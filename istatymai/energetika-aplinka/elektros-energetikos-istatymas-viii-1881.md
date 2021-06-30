@@ -572,13 +572,26 @@ Papildyta straipsnio punktu:
 Papildyta straipsnio punktu:
 [Nr. XIII-3020](../../pakeitimai/2020/XIII-2900.md), 2020-06-04, paskelbta TAR 2020-06-17, i. k. 2020-13237
 
-33) atlieka kitas Lietuvos Respublikos įstatymų, tiesiogiai taikomu Europos Sąjungos teisės aktu ir ratifikuota Lietuvos Respublikos tarptautine sutartimi pavestas funkcijas.
+33) nustato šio įstatymo 521 straipsnyje nurodytų nepriklausomų tiekėjų pasiūlymų palyginimo priemonių patikimumo ženklo suteikimo ir panaikinimo tvarką;
+Papildyta straipsnio punktu:
+[Nr. XIV-483](../../pakeitimai/2020/XIII-2900.md), 2021-06-30, paskelbta TAR 2021-07-13, i. k. 2021-15833
+
+34) nustato nepriklausomų tiekėjų informacijos apie jų mažmeninės elektros energijos tiekimo kainos pasiūlymus, įskaitant mažmeninės kintamosios elektros energijos kainos pasiūlymus, pateikimo Tarybai tvarką;
+Papildyta straipsnio punktu:
+[Nr. XIV-483](../../pakeitimai/2020/XIII-2900.md), 2021-06-30, paskelbta TAR 2021-07-13, i. k. 2021-15833
+
+35) suteikia ir panaikina šio įstatymo 521 straipsnyje nurodytų nepriklausomų tiekėjų pasiūlymų palyginimo priemonių patikimumo ženklą ir prižiūri šių palyginimo priemonių veikimą;
+Papildyta straipsnio punktu:
+[Nr. XIV-483](../../pakeitimai/2020/XIII-2900.md), 2021-06-30, paskelbta TAR 2021-07-13, i. k. 2021-15833
+
+36) atlieka kitas Lietuvos Respublikos įstatymų, tiesiogiai taikomu Europos Sąjungos teisės aktu ir ratifikuota Lietuvos Respublikos tarptautine sutartimi pavestas funkcijas.
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2868](../../pakeitimai/2020/XIII-2868.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09587
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIII-2900](../../pakeitimai/2020/XIII-2900.md), 2020-05-07, paskelbta TAR 2020-05-14, i. k. 2020-10395
 [Nr. XIII-3017](../../pakeitimai/2020/XIII-2900.md), 2020-06-04, paskelbta TAR 2020-06-17, i. k. 2020-13234
 [Nr. XIII-3020](../../pakeitimai/2020/XIII-2900.md), 2020-06-04, paskelbta TAR 2020-06-17, i. k. 2020-13237
+[Nr. XIV-483](../../pakeitimai/2020/XIII-2900.md), 2021-06-30, paskelbta TAR 2021-07-13, i. k. 2021-15833
 
 4. Taryba turi užtikrinti konkurenciją tarp elektros energijos rinkos dalyvių, atskirų rinkos dalyvių ir vartotojų nediskriminavimą bei nustatytos kokybės paslaugų teikimą vartotojams. Siekdama šio tikslo, Taryba kontroliuoja:
 
@@ -1336,11 +1349,12 @@ Straipsnio pakeitimai:
 
 34 straipsnis. Atsiskaitymo už elektros energijos persiuntimą perdavimo tinklais garantijos
 
-Skirstomųjų tinklų operatoriai ir vartotojai, kurių įrenginiai prijungti prie perdavimo tinklų ir kurie yra sudarę su nepriklausomu tiekėju elektros energijos tiekimo sutartį, privalo sudaryti sutartį su perdavimo sistemos operatoriumi ir laiku atsiskaityti už elektros energijos persiuntimą perdavimo tinklais ir už kitas operatoriaus teikiamas paslaugas, susijusias su elektros energijos persiuntimu, išskyrus už elektros energijos, skirtos energijos kaupimo įrenginiams įkrauti, persiuntimą, kada energijos kaupimo įrenginiams įkrauti patiektas elektros energijos kiekis, išskyrus technologinius nuostolius, vėliau yra grąžinamas į operatorių elektros tinklus. Nepriklausomas tiekėjas, kuris yra sudaręs sutartį su perdavimo sistemos operatoriumi dėl atsiskaitymo už vartotojui suteiktas persiuntimo paslaugas, skirstomųjų tinklų operatorius ar vartotojas, pažeidę su perdavimo sistemos operatoriumi sudarytą sutartį, privalo perdavimo sistemos operatoriaus reikalavimu užtikrinti visų savo prievolių įvykdymą.
+Skirstomųjų tinklų operatoriai ir vartotojai, kurių įrenginiai prijungti prie perdavimo tinklų ir kurie yra sudarę su nepriklausomu tiekėju elektros energijos pirkimo–pardavimo sutartį, privalo sudaryti sutartį su perdavimo sistemos operatoriumi ir laiku atsiskaityti už elektros energijos persiuntimą perdavimo tinklais ir už kitas operatoriaus teikiamas paslaugas, susijusias su elektros energijos persiuntimu, išskyrus už elektros energijos, skirtos energijos kaupimo įrenginiams įkrauti, persiuntimą, kada energijos kaupimo įrenginiams įkrauti patiektas elektros energijos kiekis, išskyrus technologinius nuostolius, vėliau yra grąžinamas į operatorių elektros tinklus. Nepriklausomas tiekėjas, kuris yra sudaręs sutartį su perdavimo sistemos operatoriumi dėl atsiskaitymo už vartotojui suteiktas persiuntimo paslaugas, skirstomųjų tinklų operatorius ar vartotojas, pažeidę su perdavimo sistemos operatoriumi sudarytą sutartį, privalo perdavimo sistemos operatoriaus reikalavimu užtikrinti visų savo prievolių įvykdymą.
 
 Straipsnio pakeitimai:
 [Nr. XIII-604](../../pakeitimai/2017/XIII-604.md), 2017-07-04, paskelbta TAR 2017-07-17, i. k. 2017-12305
 [Nr. XIII-1891](../../pakeitimai/2018/XIII-1456--2019-01-01.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21884
+[Nr. XIV-483](../../pakeitimai/2020/XIII-2900.md), 2021-06-30, paskelbta TAR 2021-07-13, i. k. 2021-15833
 
 ŠEŠTASIS SKIRSNIS
 ELEKTROS ENERGIJOS SKIRSTYMAS
@@ -1518,26 +1532,51 @@ Straipsnio pakeitimai:
 
 3) 2023 m. sausio 1 d. – visiems likusiems vartotojams, kuriems elektros energija tiekiama visuomenine elektros energijos kaina, įskaitant vartotojus, nurodytus šio įstatymo 69 straipsnio 14 ir 15 dalyse, ir pažeidžiamus vartotojus.
 
-2. Visuomeninis tiekėjas likus ne mažiau kaip 5 kalendoriniams mėnesiams iki elektros energijos tiekimo visuomenine elektros energijos kaina nutraukimo datos, nurodytos šio straipsnio 1 dalies 1, 2 ir 3 punktuose:
+2. Visuomeninis tiekėjas:
 
-1) raštu ir (ar) elektroninių ryšių priemonėmis informuoja šio straipsnio 1 dalies 1, 2 ir 3 punktuose nurodytus vartotojus apie sutarties su visuomeniniu tiekėju nutraukimą, jų pareigą pasirinkti nepriklausomą tiekėją, numatomą elektros energijos tiekimo visuomenine elektros energijos kaina nutraukimą vartotojams per nustatytą terminą nepasirinkus nepriklausomo tiekėjo, įskaitant informaciją apie garantinį elektros energijos tiekėją, garantinio tiekimo pradžią ir garantinio tiekimo sąlygas, numatytas šio straipsnio 5 dalyje ir šio įstatymo 44 straipsnyje, naujų sutarčių sudarymą ir ankstesnių sutarčių pasibaigimą, įskaitant garantinio tiekimo užtikrinimo atveju, taip pat apie tai, kad skirstomųjų tinklų operatorius perduos jų asmens duomenis nepriklausomiems tiekėjams elektros energijos pirkimo–pardavimo ir persiuntimo paslaugos teikimo sutarties su vartotoju sudarymo tikslu, nurodant, kokiais terminais ir kokie asmens duomenys bus perduoti to pageidaujantiems nepriklausomiems tiekėjams, ir apie tai, kad šie vartotojai turi teisę pranešti skirstomųjų tinklų operatoriui apie savo nesutikimą dėl jų asmens duomenų perdavimo nepriklausomiems tiekėjams;
+1) ne vėliau kaip iki 2021 m. rugpjūčio 1 d. raštu ir (ar) elektroninių ryšių priemonėmis informuoja šio straipsnio 1 dalies 2 ir 3 punktuose nurodytus vartotojus apie sutarties su visuomeniniu tiekėju nutraukimą, jų pareigą pasirinkti nepriklausomą tiekėją iki šio straipsnio 1 dalies 2 ar 3 punkte nurodytos datos, numatomą elektros energijos tiekimo visuomenine elektros energijos kaina nutraukimą vartotojams per nustatytą terminą nepasirinkus nepriklausomo tiekėjo, įskaitant informaciją apie garantinį elektros energijos tiekėją, garantinio tiekimo pradžią ir garantinio tiekimo sąlygas, numatytas šio straipsnio 5 dalyje ir šio įstatymo 44 straipsnyje, naujų sutarčių sudarymą ir ankstesnių sutarčių pasibaigimą, įskaitant garantinio tiekimo užtikrinimo atveju, taip pat apie tai, kad skirstomųjų tinklų operatorius perduos jų asmens duomenis nepriklausomiems tiekėjams pasiūlymo dėl elektros energijos pirkimo–pardavimo ir persiuntimo paslaugos teikimo sutarties su vartotoju sudarymo pateikimo tikslu, nurodant, kokiais terminais ir kokie asmens duomenys bus perduoti to pageidaujantiems nepriklausomiems tiekėjams, ir apie tai, kad šie vartotojai turi teisę pranešti skirstomųjų tinklų operatoriui apie savo nesutikimą dėl jų asmens duomenų perdavimo nepriklausomiems tiekėjams;
 
-2) elektroninių ryšių priemonėmis pateikdamas vartotojų objektų numerius informuoja skirstomųjų tinklų operatorių apie šio straipsnio 1 dalies 1, 2 ir 3 punktuose nurodytus vartotojus, kuriems numatomas elektros energijos tiekimo visuomenine elektros energijos kaina nutraukimas (išskyrus atvejus, kai skirstomųjų tinklų operatorius toje pačioje licencijuojamos veiklos teritorijoje kartu vykdo ir elektros energijos visuomeninio tiekimo veiklą).
+2) elektroninių ryšių priemonėmis pateikdamas vartotojų objektų numerius ne vėliau kaip iki 2021 m. rugpjūčio 1 d. informuoja skirstomųjų tinklų operatorių apie šio straipsnio 1 dalies 2 ir 3 punktuose nurodytus vartotojus ir ne vėliau kaip iki 2022 m. gegužės 1 d. – šio straipsnio 1 dalies 3 punkte nurodytus vartotojus, kuriems numatomas elektros energijos tiekimo visuomenine elektros energijos kaina nutraukimas (išskyrus atvejus, kai skirstomųjų tinklų operatorius toje pačioje licencijuojamos veiklos teritorijoje kartu vykdo ir elektros energijos visuomeninio tiekimo veiklą);
 
-3. Skirstomųjų tinklų operatorius, iš visuomeninio tiekėjo gavęs informaciją apie numatomą elektros energijos tiekimo visuomenine elektros energijos kaina nutraukimą konkretiems šio straipsnio 1 dalies 1, 2 ir 3 punktuose nurodytiems vartotojams, duomenų teikimo sutartyje nustatyta tvarka perduoda visiems to pageidaujantiems nepriklausomiems tiekėjams šių vartotojų duomenis: objekto numerį, objekto adresą, kontaktinę informaciją: telefono ryšio numerį ir elektroninio pašto adresą, jeigu tokius duomenis skirstomųjų tinklų operatorius turi, per kalendorinį mėnesį objekte suvartotos elektros energijos kiekį per 12 kalendorinių mėnesių laikotarpį, nurodytą šio straipsnio 1 dalyje. Skirstomųjų tinklų operatorius neteikia duomenų nepriklausomam tiekėjui, jeigu vartotojas nesutinka su jo duomenų perdavimu ir praneša apie tai skirstomųjų tinklų operatoriui ne vėliau kaip likus 4 kalendoriniams mėnesiams iki elektros energijos tiekimo visuomenine elektros energijos kaina nutraukimo datos, nurodytos šio straipsnio 1 dalies 1, 2 ir 3 punktuose. Nurodytus duomenis skirstomųjų tinklų operatorius perduoda nepriklausomiems tiekėjams ne anksčiau kaip likus 4 kalendoriniams mėnesiams iki elektros energijos tiekimo visuomenine elektros energijos kaina nutraukimo datos, nurodytos šio straipsnio 1 dalies 1, 2 ir 3 punktuose. Po to, kai duomenys jau perduoti nepriklausomam tiekėjui, apie savo nesutikimą tvarkyti šioje dalyje nurodytus duomenis vartotojas informuoja konkretų nepriklausomą tiekėją. Nepriklausomi tiekėjai šioje dalyje numatyta tvarka gautus duomenis turi teisę tvarkyti (įskaitant teisę juos saugoti) tiek, kiek to reikia sutarčiai su vartotoju sudaryti, tačiau ne ilgiau kaip 6 mėnesius, einančius po šio straipsnio 1 dalies 1, 2 ir 3 punktuose nurodytos visuomeninio tiekimo nutraukimo dienos.
+3) ne vėliau kaip iki 2022 m. gegužės 1 d. raštu ir (ar) elektroninių ryšių priemonėmis šio straipsnio 1 dalies 3 punkte nurodytiems vartotojams pateikia šio straipsnio 2 dalies 1 punkte nurodytą informaciją.
 
-4. Buitiniams vartotojams, nepasirinkusiems nepriklausomo elektros energijos tiekėjo ar kai jų pasirinktas nepriklausomas tiekėjas nevykdo prisiimtų įsipareigojimų tiekti elektros energiją sutartomis su buitiniais vartotojais sąlygomis, nutraukia veiklą arba elektros energijos pirkimo–pardavimo sutartį, elektros energijos tiekimą šiame įstatyme ir jo įgyvendinamuosiuose teisės aktuose nustatyta tvarka ir sąlygomis užtikrina garantinis elektros energijos tiekėjas, išskyrus šio straipsnio 1 dalyje nurodytus atvejus, kai atitinkamam vartotojui elektros energija tiekiama visuomenine elektros energijos kaina. Buitiniams vartotojams garantinis elektros energijos tiekimas užtikrinamas pagal garantinio elektros energijos tiekėjo viešai skelbiamas garantinio elektros energijos tiekimo užtikrinimo ir persiuntimo paslaugos teikimo sąlygas, kurios rengiamos Elektros energijos tiekimo ir naudojimo taisyklėse nustatyta tvarka.
+3. Skirstomųjų tinklų operatorius:
 
-5. Tinklų operatorius ne vėliau kaip prijungimo prie elektros tinklų dieną informuoja buitinį vartotoją, nepasirinkusį nepriklausomo tiekėjo, apie visuomeninį tiekėją, užtikrinsiantį elektros energijos tiekimą, ir nurodo jo kontaktinius duomenis, o visuomeninį tiekėją – apie elektros energijos tiekimo užtikrinimo buitiniam vartotojui pradžią ir pagrindą ir nurodo buitinio vartotojo duomenis, reikalingus elektros energijos tiekimui užtikrinti. Kai elektros energijos tiekimas buitiniam vartotojui turi būti užtikrinamas dėl to, kad jo pasirinktas nepriklausomas tiekėjas nevykdo prisiimtų įsipareigojimų, nutraukia veiklą arba elektros energijos pirkimo–pardavimo sutartį, visuomeninis tiekėjas (jeigu jis privalo užtikrinti elektros energijos tiekimą šio straipsnio 1 dalyje numatyta tvarka) ar garantinis elektros energijos tiekėjas šio įstatymo 44 straipsnyje numatyta tvarka elektros energijos tiekimą pradeda vykdyti šio įstatymo 44 straipsnio 2 dalies 1 punkte ar 3 dalyje nustatytais terminais. Jeigu buitinis vartotojas nesudaro elektros energijos pirkimo–pardavimo sutarties su visuomeniniu tiekėju, buitinio vartotojo ir visuomeninio tiekėjo tarpusavio santykiams taikomos energetikos ministro patvirtintame Buitinių vartotojų su tiekėjais sudaromų elektros energijos pirkimo–pardavimo ir persiuntimo paslaugos teikimo sutarčių standartinių sąlygų apraše nustatytos standartinės sutarties sąlygos.
+1) iš visuomeninio tiekėjo gavęs informaciją apie numatomą elektros energijos tiekimo visuomenine elektros energijos kaina nutraukimą konkretiems šio straipsnio 1 dalies 2 ir 3 punktuose nurodytiems vartotojams, duomenų teikimo sutartyje nustatyta tvarka perduoda visiems to pageidaujantiems nepriklausomiems tiekėjams šių vartotojų duomenis: objekto numerį, objekto adresą, kontaktinę informaciją: telefono ryšio numerį ir elektroninio pašto adresą, jeigu tokius duomenis skirstomųjų tinklų operatorius turi, vartotojo pasirinktą tarifą ar tarifo planą, įskaitant laiko zonų skaičių, per kalendorinį mėnesį objekte suvartotos elektros energijos kiekį per 12 kalendorinių mėnesių nuo 2020 m. birželio 1 d. iki 2021 m. gegužės 31 d. (kai nepriklausomiems tiekėjams perduodami šio straipsnio 1 dalies 2 ir 3 punktuose nurodytų vartotojų duomenys) ir nuo 2021 m. sausio 1 d. iki 2021 m. gruodžio 31 d. (kai nepriklausomiems tiekėjams perduodami šio straipsnio 1 dalies 3 punkte nurodytų vartotojų duomenys) laikotarpį;
 
-6. Visuomeninis tiekėjas neprivalo vykdyti šiame straipsnyje nurodytų reikalavimų, jeigu tai padaryti trukdo nuo visuomeninio tiekėjo nepriklausančios aplinkybės, tarp jų valstybės veiksmai, trečiųjų asmenų veiksmai ar nenugalimos jėgos aplinkybės, taip pat kitos aplinkybės, kurių visuomeninis tiekėjas negalėjo kontroliuoti ar kitaip valdyti. Esant tokioms aplinkybėms, visuomeninis tiekėjas, vartotojai ir (ar) tinklų operatoriai visapusiškai bendradarbiauja, siekdami pašalinti visuomeniniam elektros energijos tiekimui užtikrinti trukdančias aplinkybes. Vartotojams teikiamų visuomeninio elektros energijos tiekimo paslaugų patikimumo ir jų sąlygų priežiūrą bei kontrolę vykdo Taryba.
+2) nepriklausomiems tiekėjams perduoda vartotojų, kurių elektros įrenginiai pirmą kartą prie skirstomųjų tinklų prijungiami po 2022 m. gegužės 1 d. ir kuriems elektros energija tiekiama visuomenine elektros energijos kaina, duomenis, nurodytus šio straipsnio 3 dalies 1 punkte.
+
+4. Skirstomųjų tinklų operatorius neteikia vartotojų duomenų nepriklausomam tiekėjui, jeigu vartotojas nesutinka, kad jo duomenys būtų perduoti, ir apie tai jis ne vėliau kaip iki 2021 m. rugpjūčio 31 d. praneša skirstomųjų tinklų operatoriui, jeigu apie sutarties su visuomeniniu tiekėju nutraukimą vartotojas buvo informuotas šio straipsnio 2 dalies 1 punkte nustatyta tvarka, arba vartotojas apie tai  ne vėliau kaip iki 2022 m. gegužės 31 d. praneša skirstomųjų tinklų operatoriui, jeigu apie sutarties su visuomeniniu tiekėju nutraukimą vartotojas buvo informuotas šio straipsnio 2 dalies 3 punkte nustatyta tvarka, arba ne vėliau kaip iki vartotojo elektros įrenginių prijungimo prie skirstomųjų tinklų dienos šio straipsnio 3 dalies 2 punkte numatytais atvejais.
+
+5. Šio straipsnio 3 dalies 1 punkte nurodytus duomenis skirstomųjų tinklų operatorius perduoda nepriklausomiems tiekėjams ne anksčiau kaip 2021 m. rugsėjo 1 d., kai apie sutarties su visuomeniniu tiekėju nutraukimą vartotojas buvo informuotas šio straipsnio 2 dalies 1 punkte nustatyta tvarka, arba ne anksčiau kaip 2022 m. birželio 1 d., kai apie sutarties su visuomeniniu tiekėju nutraukimą vartotojas buvo informuotas šio straipsnio 2 dalies 3 punkte nustatyta tvarka, arba ne anksčiau kaip vartotojo elektros įrenginių prijungimo prie skirstomųjų tinklų dieną šio straipsnio 3 dalies 2 punkte numatytais atvejais.
+
+6. Kai vartotojo duomenys šio straipsnio 5 dalyje nustatyta tvarka yra perduoti nepriklausomam tiekėjui, apie savo nesutikimą tvarkyti vartotojo duomenis vartotojas informuoja konkretų nepriklausomą tiekėją. Tais atvejais, kai vartotojas nesutinka, kad nepriklausomiems tiekėjams perduoti duomenys būtų tvarkomi visų nepriklausomų tiekėjų, apie nesutikimą jis informuoja skirstomųjų tinklų operatorių, kuris, nepagrįstai nedelsdamas, ne vėliau kaip per 30 kalendorinių dienų nuo vartotojo nesutikimo gavimo dienos duomenų teikimo sutartyje nustatyta tvarka apie tai informuoja nepriklausomus tiekėjus.
+
+7. Nepriklausomi tiekėjai šiame straipsnyje nustatyta tvarka gautus vartotojų duomenis turi teisę tvarkyti (įskaitant teisę ir pareigą juos saugoti) tiek, kiek to reikia pasiūlymui dėl elektros energijos pirkimo–pardavimo ir persiuntimo paslaugos teikimo sutarties su vartotoju sudarymo pateikti, tačiau ne ilgiau kaip 6 mėnesius po šio straipsnio 1 dalies 1, 2 ir 3 punktuose nurodytos elektros energijos tiekimo visuomenine elektros energijos kaina nutraukimo datos.
+
+8. Nepriklausomi tiekėjai, pasibaigus šio straipsnio 7 dalyje nurodytam terminui, vartotojų, kuriems užtikrinamas garantinis tiekimas, kas mėnesį skirstomųjų tinklų operatoriaus atnaujinamus duomenis tvarko tiek, kiek to reikia pasiūlymui dėl elektros energijos pirkimo–pardavimo sutarties arba elektros energijos pirkimo–pardavimo ir persiuntimo paslaugos teikimo sutarties su vartotoju sudarymo pateikti, tačiau ne ilgiau kaip iki 2023 m. gruodžio 31 d.
+
+9. Nepriklausomi tiekėjai turi naudotis tik aktualiais skirstomųjų tinklų operatoriaus nepriklausomiems tiekėjams perduotais vartotojų duomenimis.
+
+10. Kol šio straipsnio 5 dalyje nustatyta tvarka ir terminais skirstomųjų tinklų operatorius vartotojų duomenų neperdavė nepriklausomiems tiekėjams, visuomeniniam tiekėjui draudžiama vartotojų, kurių duomenys bus perduoti nepriklausomiems tiekėjams, atžvilgiu atlikti bet kokius tiesioginės rinkodaros veiksmus, susijusius su vartotojų skatinimu pasirinkti su visuomeniniu tiekėju susijusį nepriklausomą tiekėją.
+
+11. Jeigu vienas asmuo vykdo visuomeninio teikimo veiklą ir nepriklausomo tiekimo veiklą, šis asmuo negali naudotis jo valdomais visuomeninio tiekimo veiklos vartotojų duomenimis nepriklausomo tiekimo veiklai.
+
+12. Buitiniams vartotojams, nepasirinkusiems nepriklausomo elektros energijos tiekėjo ar kai jų pasirinktas nepriklausomas tiekėjas nevykdo prisiimtų įsipareigojimų tiekti elektros energiją sutartomis su buitiniais vartotojais sąlygomis, nutraukia veiklą arba elektros energijos pirkimo–pardavimo ir persiuntimo paslaugos teikimo sutartį, elektros energijos tiekimą šiame įstatyme ir jo įgyvendinamuosiuose teisės aktuose nustatyta tvarka ir sąlygomis užtikrina garantinis elektros energijos tiekėjas, išskyrus šio straipsnio 1 dalyje nurodytus atvejus, kai atitinkamam vartotojui elektros energija tiekiama visuomenine elektros energijos kaina. Buitiniams vartotojams garantinis elektros energijos tiekimas užtikrinamas pagal garantinio elektros energijos tiekėjo viešai skelbiamas garantinio elektros energijos tiekimo užtikrinimo ir persiuntimo paslaugos teikimo sąlygas, kurios rengiamos Elektros energijos tiekimo ir naudojimo taisyklėse nustatyta tvarka.
+
+13. Tinklų operatorius ne vėliau kaip prijungimo prie elektros tinklų dieną informuoja buitinį vartotoją, nepasirinkusį nepriklausomo tiekėjo, apie visuomeninį tiekėją, užtikrinsiantį elektros energijos tiekimą, ir nurodo jo kontaktinius duomenis, o visuomeninį tiekėją – apie elektros energijos tiekimo užtikrinimo buitiniam vartotojui pradžią ir pagrindą ir nurodo buitinio vartotojo duomenis, reikalingus elektros energijos tiekimui užtikrinti. Kai elektros energijos tiekimas buitiniam vartotojui turi būti užtikrinamas dėl to, kad jo pasirinktas nepriklausomas tiekėjas nevykdo prisiimtų įsipareigojimų, nutraukia veiklą arba elektros energijos pirkimo–pardavimo ir persiuntimo paslaugos teikimo sutartį, visuomeninis tiekėjas (jeigu jis privalo užtikrinti elektros energijos tiekimą šio straipsnio 1 dalyje numatyta tvarka) ar garantinis elektros energijos tiekėjas šio įstatymo 44 straipsnyje numatyta tvarka elektros energijos tiekimą pradeda vykdyti šio įstatymo 44 straipsnio 2 dalies 1 punkte ar 3 dalyje nustatytais terminais. Jeigu buitinis vartotojas nesudaro elektros energijos pirkimo–pardavimo ir persiuntimo paslaugos teikimo sutarties su visuomeniniu tiekėju, buitinio vartotojo ir visuomeninio tiekėjo tarpusavio santykiams taikomos energetikos ministro patvirtintame Buitinių vartotojų su tiekėjais sudaromų elektros energijos pirkimo–pardavimo ir persiuntimo paslaugos teikimo sutarčių standartinių sąlygų apraše nustatytos standartinės sutarties sąlygos.
+
+14. Visuomeninis tiekėjas neprivalo vykdyti šiame straipsnyje nurodytų reikalavimų, jeigu tai padaryti trukdo nuo visuomeninio tiekėjo nepriklausančios aplinkybės, tarp jų valstybės veiksmai, trečiųjų asmenų veiksmai ar nenugalimos jėgos aplinkybės, taip pat kitos aplinkybės, kurių visuomeninis tiekėjas negalėjo kontroliuoti ar kitaip valdyti. Esant tokioms aplinkybėms, visuomeninis tiekėjas, vartotojai ir (ar) tinklų operatoriai visapusiškai bendradarbiauja, siekdami pašalinti visuomeniniam elektros energijos tiekimui užtikrinti trukdančias aplinkybes. Vartotojams teikiamų visuomeninio elektros energijos tiekimo paslaugų patikimumo ir jų sąlygų priežiūrą bei kontrolę vykdo Taryba.
 
 Straipsnio pakeitimai:
 [Nr. XIII-2900](../../pakeitimai/2020/XIII-2900.md), 2020-05-07, paskelbta TAR 2020-05-14, i. k. 2020-10395
+[Nr. XIV-483](../../pakeitimai/2020/XIII-2900.md), 2021-06-30, paskelbta TAR 2021-07-13, i. k. 2021-15833
 
 44 straipsnis. Elektros energijos garantinis tiekimas
 
-1. Vartotojams, nepasirinkusiems nepriklausomo elektros energijos tiekėjo ar kai jų pasirinktas nepriklausomas tiekėjas nevykdo prisiimtų įsipareigojimų tiekti elektros energiją sutartomis su vartotojais sąlygomis, nutraukia veiklą arba elektros energijos pirkimo–pardavimo sutartį, užtikrinamas garantinis tiekimas šiame straipsnyje nustatyta tvarka ir sąlygomis.
+1. Vartotojams, nepasirinkusiems nepriklausomo elektros energijos tiekėjo ar kai jų pasirinktas nepriklausomas tiekėjas nevykdo prisiimtų įsipareigojimų tiekti elektros energiją sutartomis su vartotojais sąlygomis, nutraukia veiklą arba elektros energijos pirkimo–pardavimo sutartį, arba elektros energijos pirkimo–pardavimo ir persiuntimo paslaugos teikimo sutartį, užtikrinamas garantinis tiekimas šiame straipsnyje nustatyta tvarka ir sąlygomis.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-483](../../pakeitimai/2020/XIII-2900.md), 2021-06-30, paskelbta TAR 2021-07-13, i. k. 2021-15833
 
 2. Garantinis elektros energijos tiekėjas garantinį tiekimą atlieka laikydamasis šių sąlygų:
 
@@ -1594,22 +1633,75 @@ Straipsnio pakeitimai:
 
 1. Vartotojas, šio įstatymo ir kitų teisės aktų nustatyta tvarka ir sąlygomis perkantis elektros energiją iš visuomeninio tiekėjo, privalo laiku atsiskaityti su visuomeniniu tiekėju už suvartotą elektros energiją. Vartotojas, pažeidęs su visuomeniniu tiekėju sudarytą sutartį, privalo visuomeninio tiekėjo reikalavimu pateikti visų savo prievolių tinkamo įvykdymo užtikrinimą.
 
-2. Vartotojas turi teisę vienašališkai neatlygintinai nutraukti sutartį su visuomeniniu tiekėju. Vartotojas privalo apie sutarties nutraukimą raštu įspėti visuomeninį tiekėją ne vėliau kaip prieš 3 savaites iki sutarties nutraukimo dienos ir iki sutarties nutraukimo dienos visiškai atsiskaityti su visuomeniniu tiekėju už suvartotą elektros energiją.
+2. Vartotojas turi teisę vienašališkai neatlygintinai nutraukti sutartį su visuomeniniu tiekėju. Vartotojas privalo apie sutarties nutraukimą raštu įspėti visuomeninį tiekėją ne vėliau kaip prieš 2 savaites iki sutarties nutraukimo dienos ir atsiskaityti su visuomeniniu tiekėju už iki sutarties nutraukimo dienos suvartotą elektros energiją ne vėliau kaip iki kito mėnesio, einančio po ataskaitinio laikotarpio, paskutinės kalendorinės dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-483](../../pakeitimai/2020/XIII-2900.md), 2021-06-30, paskelbta TAR 2021-07-13, i. k. 2021-15833
 
 46 straipsnis. Nepriklausomas elektros energijos tiekimas
 
-1. Jeigu yra rašytinis ar elektroninių ryšių priemonėmis pateiktas vartotojo sutikimas, nepriklausomas tiekėjas turi teisę iš skirstomųjų tinklų operatoriaus gauti vartotojo elektros energijos suvartojimo duomenis, kurie naudojami pasiūlymui dėl elektros energijos tiekimo parengti ir pateikti vartotojui. Vartotojo elektros energijos suvartojimo duomenų pateikimo nepriklausomam tiekėjui tvarka nustatoma Elektros energijos tiekimo ir naudojimo taisyklėse. Nepriklausomas tiekėjas jį pasirinkusiems vartotojams elektros energiją tiekia pagal sutartis. Vartotojo prašymu nepriklausomas tiekėjas ne vėliau kaip per 10 dienų nuo vartotojo prašymo pateikimo dienos privalo parengti ir pateikti elektros energijos pirkimo–pardavimo sutarties arba elektros energijos pirkimo–pardavimo ir persiuntimo paslaugos teikimo sutarties projektą.
+1. Jeigu yra rašytinis ar elektroninių ryšių priemonėmis pateiktas vartotojo sutikimas, nepriklausomas tiekėjas turi teisę iš skirstomųjų tinklų operatoriaus gauti vartotojo elektros energijos suvartojimo duomenis, kurie naudojami pasiūlymui dėl elektros energijos tiekimo parengti ir pateikti vartotojui. Vartotojo elektros energijos suvartojimo duomenų pateikimo nepriklausomam tiekėjui tvarka nustatoma Elektros energijos tiekimo ir naudojimo taisyklėse. Nepriklausomas tiekėjas jį pasirinkusiems vartotojams elektros energiją tiekia pagal sutartis. Vartotojo prašymu nepriklausomas tiekėjas ne vėliau kaip per 10 dienų nuo vartotojo prašymo pateikimo dienos privalo parengti ir pateikti elektros energijos pirkimo–pardavimo sutarties arba elektros energijos pirkimo–pardavimo ir persiuntimo paslaugos teikimo sutarties projektą. Šios sutartys sudaromos raštu ar, jeigu yra techninės galimybės, elektroninių ryšių priemonėmis (pasirašomos saugiu elektroniniu parašu, per elektroninės bankininkystės sistemą ar naudojant kitas technologijas), jeigu jomis galima tinkamai identifikuoti sutartį sudarantį asmenį. Šioje dalyje nurodytas sutartis gali būti siūloma sudaryti ir nuotoliniu būdu telefonu. Nuotolinių sutarčių telefonu sudarymo tvarka ir kiti reikalavimai tokioms sutartims nustatyti Lietuvos Respublikos civilinio kodekso 6.2287, 6.2288, 6.22810 ir 6.22811 straipsniuose.
 
-2. Nepriklausomų tiekėjų ir vartotojų tarpusavio santykiai grindžiami šio įstatymo 61 straipsnio 1 dalyje nurodytomis sutartimis. Su buitiniais vartotojais sudaromos elektros energijos pirkimo–pardavimo ir persiuntimo paslaugos teikimo sutartys privalo atitikti energetikos ministro patvirtintame Buitinių vartotojų su tiekėjais sudaromų elektros energijos pirkimo–pardavimo ir persiuntimo paslaugos teikimo sutarčių standartinių sąlygų apraše nustatytas sąlygas. Nepriklausomas tiekėjas neprivalo sudaryti su vartotoju sutarties ar tiekti elektros energiją vartotojui ar jo objektams, jeigu vartotojas nesutinka su tiekėjo nurodytomis nepriklausomo elektros energijos tiekimo sąlygomis. Nepriklausomo tiekėjo atsisakymas sudaryti sutartį gali būti skundžiamas šio įstatymo 78 straipsnyje nustatyta tvarka.
+2. Nepriklausomų tiekėjų ir vartotojų tarpusavio santykiai grindžiami šio įstatymo 61 straipsnio 1 dalyje nurodytomis sutartimis. Buitinis vartotojas paprastos rašytinės formos įgaliojimu gali įgalioti kitą fizinį asmenį jo vardu su nepriklausomu tiekėju sudaryti elektros energijos pirkimo–pardavimo ir persiuntimo paslaugos teikimo sutartį. Su buitiniais vartotojais sudaromos elektros energijos pirkimo–pardavimo ir persiuntimo paslaugos teikimo sutartys privalo atitikti energetikos ministro patvirtintame Buitinių vartotojų su tiekėjais sudaromų elektros energijos pirkimo–pardavimo ir persiuntimo paslaugos teikimo sutarčių standartinių sąlygų apraše nustatytas sąlygas. Nepriklausomas tiekėjas neprivalo sudaryti su vartotoju sutarties ar tiekti elektros energiją vartotojui ar jo objektams, jeigu vartotojas nesutinka su tiekėjo nurodytomis nepriklausomo elektros energijos tiekimo sąlygomis. Nepriklausomo tiekėjo atsisakymas sudaryti sutartį gali būti skundžiamas šio įstatymo 78 straipsnyje nustatyta tvarka.
 
-3. Nepriklausomas tiekėjas, prieš sudarydamas arba nutraukdamas elektros energijos pirkimo–pardavimo arba elektros energijos pirkimo–pardavimo ir persiuntimo paslaugos teikimo sutartį su vartotoju, privalo prieš 3 savaites apie tai raštu arba elektroninių ryšių priemonėmis pranešti tinklų operatoriui, prie kurio valdomų tinklų yra prijungti vartotojo įrenginiai. Šioje dalyje nustatytais terminais ir būdais nepriklausomas tiekėjas taip pat privalo informuoti vartotoją apie planuojamą sutarties su juo nutraukimą.
+21. Buitiniai vartotojai, sudarę elektros energijos pirkimo–pardavimo ir persiuntimo paslaugos teikimo sutartį su nepriklausomu tiekėju, turi teisę pateikti prašymą išdėstyti skolą už suvartotą elektros energiją, įskaitant jos persiuntimą ir su tuo susijusias paslaugas bei viešuosius interesus atitinkančias paslaugas, dalimis ne ilgesniam kaip 6 mėnesių terminui. Šio prašymo pagrindu nepriklausomas tiekėjas ir buitinis vartotojas sudaro skolos už suvartotą elektros energiją, įskaitant jos persiuntimą ir su tuo susijusias paslaugas bei viešuosius interesus atitinkančias paslaugas, padengimo dalimis grafiką ne ilgesniam kaip 6 mėnesių terminui. Pakartotinai prašymas dėl skolos už suvartotą elektros energiją, įskaitant jos persiuntimą ir su tuo susijusias paslaugas bei viešuosius interesus atitinkančias paslaugas, išdėstymo dalimis gali būti teikiamas tik tada, kai buitinis vartotojas yra atsiskaitęs su nepriklausomu tiekėju pagal anksčiau sudarytą  skolos padengimo dalimis grafiką.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2900](../../pakeitimai/2020/XIII-2900.md), 2020-05-07, paskelbta TAR 2020-05-14, i. k. 2020-10395
 
-4. Tinklų operatorius, gavęs nepriklausomo tiekėjo pranešimą apie elektros energijos pirkimo–pardavimo arba elektros energijos pirkimo–pardavimo ir persiuntimo paslaugos teikimo sutarties su vartotoju sudarymą, ne vėliau kaip prieš 2 savaites iki naujos sutarties įsigaliojimo datos informuoja apie tai ankstesnį tiekėją, vartotoją ir naują tiekėją.
+3. Nepriklausomas tiekėjas, sudaręs elektros energijos pirkimo–pardavimo sutartį arba elektros energijos pirkimo–pardavimo ir persiuntimo paslaugos teikimo sutartį su vartotoju arba prieš nutraukdamas elektros energijos pirkimo–pardavimo sutartį arba elektros energijos pirkimo–pardavimo ir persiuntimo paslaugos teikimo sutartį su vartotoju, privalo prieš 2 savaites iki su vartotoju sudarytoje sutartyje numatytos sutarties įsigaliojimo datos arba iki sutartyje nurodytos elektros energijos tiekimo pradžios datos, jeigu jos nesutampa, arba iki sutarties nutraukimo apie tai raštu ar elektroninių ryšių priemonėmis pranešti tinklų operatoriui, prie kurio valdomų tinklų yra prijungti vartotojo įrenginiai, ir šioje dalyje nustatytais terminais ir būdais informuoti vartotoją apie sutarties įsigaliojimo datą arba elektros energijos tiekimo pradžios datą, jeigu jos nesutampa, arba apie sutarties nutraukimą. Jeigu vartotojui keičiant tiekėją sutartis su ankstesniu tiekėju nebuvo nutraukta sutartyje numatytomis sąlygomis, sutartis su ankstesniu tiekėju dėl atitinkamo vartotojo objekto laikoma nutrūkusia nuo sutartyje su nauju tiekėju nurodytos elektros energijos tiekimo pradžios datos, jeigu sutartyje nebuvo susitarta kitaip. Tinklų operatorius, gavęs tiekėjo pranešimą apie elektros energijos pirkimo–pardavimo sutarties arba elektros energijos pirkimo–pardavimo ir persiuntimo paslaugos teikimo sutarties su vartotoju sudarymą, ne vėliau kaip per 3 dienas nuo tokio pranešimo gavimo informuoja apie tai ankstesnį tiekėją, vartotoją ir naują tiekėją.
+
+4. Tais atvejais, kai elektros energijos pirkimo–pardavimo sutartis arba elektros energijos pirkimo–pardavimo ir persiuntimo paslaugos teikimo sutartis su vartotoju sudaroma arba nutraukiama keičiantis vartotojo objekto savininkui, apie sutarties nutraukimą ar naujos sutarties sudarymą nepriklausomas tiekėjas šio straipsnio 3 dalyje nustatytais būdais privalo pranešti tinklų operatoriui ne vėliau kaip iki su vartotoju sudarytoje sutartyje numatytos sutarties įsigaliojimo datos arba iki sutartyje nurodytos elektros energijos tiekimo pradžios datos, jeigu jos nesutampa.
 
 5. Vartotojai, kurių įrenginiai prijungti prie perdavimo tinklų, pirkdami elektros energiją iš nepriklausomo tiekėjo, privalo perdavimo sistemos operatoriui apmokėti už elektros energijos persiuntimą perdavimo tinklais, taip pat už sistemines paslaugas ir viešuosius interesus atitinkančias paslaugas, išskyrus už elektros energijos kiekį, persiųstą energijos kaupimo įrenginiams įkrauti energija, kada energijos kaupimo įrenginiams įkrauti patiektas elektros energijos kiekis, išskyrus technologinius nuostolius, vėliau yra grąžinamas į operatorių elektros tinklus. Vartotojas, gavęs perdavimo sistemos operatoriaus ir nepriklausomo tiekėjo sutikimą bei būdamas atsakingas perdavimo sistemos operatoriui, šioje dalyje nurodytas vartotojo pinigines prievoles gali pavesti vykdyti nepriklausomam tiekėjui.
 
+6. Nepriklausomas tiekėjas privalo:
+
+1) užtikrinti, kad nepriklausomo tiekėjo – akcinės bendrovės ar uždarosios akcinės bendrovės – nuosavas kapitalas būtų ne mažesnis negu 1/2 įstatuose nurodyto įstatinio kapitalo dydžio. Jeigu nepriklausomo tiekėjo – juridinio asmens – teisinė forma kitokia negu akcinė bendrovė ar uždaroji akcinė bendrovė, visi nepriklausomo tiekėjo – juridinio asmens – turtiniai įsipareigojimai negali viršyti viso juridinio asmens turto. Šio punkto reikalavimas netaikomas nepriklausomam tiekėjui – fiziniam asmeniui;
+
+2) ne vėliau kaip per 20 darbo dienų nuo kiekvieno ketvirčio pabaigos pateikti Tarybai jos nustatytos formos ataskaitą, kurioje pateikiami duomenys, reikalingi nepriklausomo tiekėjo atitikčiai šios dalies 1 punkte nustatytam reikalavimui įvertinti;
+
+3) jeigu elektros energija tiekiama buitiniams vartotojams, pasibaigus kiekvienam mėnesiui, ne vėliau kaip per 20 darbo dienų nuo paskutinės mėnesio dienos, Tarybai pateikti nepriklausomo tiekėjo visų įvykdytų įsipareigojimų per praėjusius 3 mėnesius pajamų sumą pagal visas nepriklausomo tiekėjo su buitiniais vartotojais sudarytas elektros energijos pirkimo–pardavimo ir persiuntimo paslaugos teikimo sutartis pagrindžiančią informaciją;
+
+4) jeigu elektros energija tiekiama buitiniams vartotojams, likus ne mažiau kaip 3 darbo dienoms iki turimo prievolių įvykdymo užtikrinimo galiojimo pabaigos, pateikti Tarybai naują nepriklausomo tiekėjo prievolių įvykdymo užtikrinimą ar esamo prievolių įvykdymo užtikrinimo galiojimo termino ir (ar) sumos patikslinimą ir prievolių įvykdymo užtikrinime nurodytą prievolių įvykdymo užtikrinimo sumą pagrindžiančius dokumentus;
+
+5) užtikrinti, kad vartotojai būtų informuojami ir konsultuojami bei jų kreipimaisi nagrinėjami laikantis šiame įstatyme ir kituose energetikos sektoriaus teisės aktuose, reglamentuojančiuose nepriklausomo tiekėjo veiklą, nustatytų reikalavimų;
+
+6) jeigu elektros energija tiekiama buitiniams vartotojams, skelbti savo interneto svetainėje informaciją apie turimą prievolių įvykdymo užtikrinimo sumą ir šios sumos pokyčius;
+
+7) ne vėliau kaip per 2 darbo dienas pranešti Tarybai apie įsiteisėjusią teismo nutartį iškelti bankroto bylą ar apie priimtą kreditorių susirinkimo nutarimą dėl bankroto procedūros atlikimo ne teismo tvarka;
+
+8) siūlyti buitiniams vartotojams 12 ir 24 mėnesių elektros energijos tiekimo fiksuotos kainos sutartis. Nepriklausomas tiekėjas taip pat gali siūlyti ir kitokios trukmės elektros energijos tiekimo fiksuotos kainos sutartis.
+Papildyta straipsnio punktu:
+[Nr. XIII-2900](../../pakeitimai/2020/XIII-2900.md), 2020-05-07, paskelbta TAR 2020-05-14, i. k. 2020-10395
+
+Papildyta straipsnio dalimi:
+[Nr. XIII-2900](../../pakeitimai/2020/XIII-2900.md), 2020-05-07, paskelbta TAR 2020-05-14, i. k. 2020-10395
+
+7. Nepriklausomas tiekėjas, vykdydamas nepriklausomo elektros energijos tiekimo veiklą, Tarybos patvirtintų nepriklausomo tiekėjo veiklos rizikų valdymo gairėse nustatyta tvarka rengia ir Tarybai teikia nepriklausomo tiekėjo veiklos rizikų valdymo planą. Nepriklausomo tiekėjo veiklos rizikų valdymo plano tikslas – nustatyti, įvertinti nepriklausomo tiekėjo veiklos rizikas, numatyti rizikų valdymo priemones ir nepriklausomą elektros energijos tiekimo veiklą vykdančio asmens pasirengimą valdyti veiklos rizikas. Nepriklausomo tiekėjo veiklos rizikų valdymo planas atnaujinamas kartą per kalendorinius metus, išskyrus šio straipsnio 8 dalyje nurodytus atvejus, ir teikiamas Tarybai.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2900](../../pakeitimai/2020/XIII-2900.md), 2020-05-07, paskelbta TAR 2020-05-14, i. k. 2020-10395
+
+8. Taryba, pagal nepriklausomo tiekėjo veiklos rizikų valdymo plane pateiktą informaciją nustačiusi nepriklausomo tiekėjo veiklos rizikas, priima vieną iš šių sprendimų:
+
+1) nurodo, kad nepriklausomas tiekėjas pagerintų nepriklausomo tiekėjo veiklos rizikų valdymo procesus;
+
+2) nurodo, kad nepriklausomas tiekėjas patikslintų nepriklausomo tiekėjo veiklos rizikų valdymo planą;
+
+3) nurodo, kad nepriklausomas tiekėjas pašalintų nepriklausomo tiekėjo veiklos trūkumus, sukėlusius nepriklausomo tiekėjo veiklos rizikas.
+
+Papildyta straipsnio dalimi:
+[Nr. XIII-2900](../../pakeitimai/2020/XIII-2900.md), 2020-05-07, paskelbta TAR 2020-05-14, i. k. 2020-10395
+
+9. Nepriklausomas tiekėjas Tarybos nustatyta tvarka informuoja Tarybą apie šio straipsnio 8 dalyje nurodytų Tarybos priimtų sprendimų įgyvendinimą.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2900](../../pakeitimai/2020/XIII-2900.md), 2020-05-07, paskelbta TAR 2020-05-14, i. k. 2020-10395
+
+10. Vartotojai, sudarę fiksuotos kainos sutartį, turi teisę dalyvauti vartotojo elektros energijos paklausos pokyčio valdyme ir prisidėti prie elektros energijos sistemos lankstumo poreikių užtikrinimo.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2900](../../pakeitimai/2020/XIII-2900.md), 2020-05-07, paskelbta TAR 2020-05-14, i. k. 2020-10395
+
 Straipsnio pakeitimai:
 [Nr. XIII-2900](../../pakeitimai/2020/XIII-2900.md), 2020-05-07, paskelbta TAR 2020-05-14, i. k. 2020-10395
+[Nr. XIV-483](../../pakeitimai/2020/XIII-2900.md), 2021-06-30, paskelbta TAR 2021-07-13, i. k. 2021-15833
 
 461 straipsnis. Elektros energijos tiekimas pagal atsinaujinančių išteklių elektros energijos pirkimo–pardavimo sutartį
 
@@ -1617,9 +1709,13 @@ Straipsnio pakeitimai:
 
 2. Atsinaujinančių išteklių elektros energijos pirkimo–pardavimo sutarties sąlygas tarpusavio sutarimu suderina gamintojas, elektros energiją gaminantis iš atsinaujinančių išteklių, ir vartotojas. Su buitiniais vartotojais sudaromos sutartys privalo atitikti Energetikos ministerijos patvirtintas elektros energijos pirkimo–pardavimo sutarčių standartines sąlygas. Gamintojas, elektros energiją gaminantis iš atsinaujinančių išteklių, neprivalo sudaryti su vartotoju sutarties ar tiekti elektros energiją vartotojui ar jo objektams, jeigu vartotojas nesutinka su gamintojo, elektros energiją gaminančio iš atsinaujinančių išteklių, nurodytomis elektros energijos tiekimo sąlygomis.
 
-3. Gamintojas, elektros energiją gaminantis iš atsinaujinančių išteklių, prieš sudarydamas arba nutraukdamas atsinaujinančių išteklių elektros energijos pirkimo–pardavimo sutartį su vartotoju, privalo prieš 3 savaites apie tai raštu pranešti tinklų operatoriui, prie kurio valdomų tinklų yra prijungti vartotojo įrenginiai.
+3. Gamintojas, elektros energiją gaminantis iš atsinaujinančių išteklių, prieš sudarydamas arba nutraukdamas atsinaujinančių išteklių elektros energijos pirkimo–pardavimo sutartį su vartotoju, privalo prieš 2 savaites apie tai raštu pranešti tinklų operatoriui, prie kurio valdomų tinklų yra prijungti vartotojo įrenginiai.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-483](../../pakeitimai/2020/XIII-2900.md), 2021-06-30, paskelbta TAR 2021-07-13, i. k. 2021-15833
 
-4. Vartotojas, prieš sudarydamas arba nutraukdamas atsinaujinančių išteklių elektros energijos pirkimo–pardavimo sutartį su gamintoju, elektros energiją gaminančiu iš atsinaujinančių išteklių, privalo prieš 3 savaites apie tai raštu pranešti tinklų operatoriui, prie kurio valdomų tinklų yra prijungti vartotojo įrenginiai, taip pat visuomeniniam tiekėjui, kurio licencijoje nurodytoje teritorijoje yra buitinio vartotojo įrenginiai.
+4. Vartotojas, prieš sudarydamas arba nutraukdamas atsinaujinančių išteklių elektros energijos pirkimo–pardavimo sutartį su gamintoju, elektros energiją gaminančiu iš atsinaujinančių išteklių, privalo prieš 2 savaites apie tai raštu pranešti tinklų operatoriui, prie kurio valdomų tinklų yra prijungti vartotojo įrenginiai, taip pat visuomeniniam tiekėjui, kurio licencijoje nurodytoje teritorijoje yra buitinio vartotojo įrenginiai.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-483](../../pakeitimai/2020/XIII-2900.md), 2021-06-30, paskelbta TAR 2021-07-13, i. k. 2021-15833
 
 5. Vartotojai, kurių įrenginiai prijungti prie skirstomųjų tinklų, pirkdami elektros energiją iš gamintojo, elektros energiją gaminančio iš atsinaujinančių išteklių, privalo skirstomųjų tinklų operatoriui apmokėti už elektros energijos persiuntimą perdavimo ir skirstomaisiais tinklais, taip pat už sistemines paslaugas ir viešuosius interesus atitinkančias paslaugas, išskyrus už elektros energijos kiekį, persiųstą energijos kaupimo įrenginiams, kurių įrengtoji elektrinė galia yra ne mažesnė negu 1 MW, įkrauti energija, kada energijos kaupimo įrenginiams įkrauti patiektas elektros energijos kiekis, išskyrus technologinius nuostolius, vėliau yra grąžinamas į operatorių elektros tinklus. Vartotojas, gavęs skirstomųjų tinklų operatoriaus ir gamintojo, elektros energiją gaminančio iš atsinaujinančių išteklių, sutikimą ir būdamas atsakingas skirstomųjų tinklų operatoriui, šioje dalyje nurodytas vartotojo pinigines prievoles gali pavesti vykdyti gamintojui, elektros energiją gaminančiam iš atsinaujinančių išteklių.
 
@@ -1627,6 +1723,19 @@ Straipsnio pakeitimai:
 
 Papildyta straipsniu:
 [Nr. XIII-2868](../../pakeitimai/2020/XIII-2868.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09587
+
+462 straipsnis. Elektros energijos tiekimas pagal kintamosios kainos sutartį
+
+1. Nepriklausomi tiekėjai gali siūlyti sudaryti kintamosios elektros energijos kainos sutartis vartotojams tik tuo atveju, kai vartotojų objektuose yra įrengti išmanieji apskaitos prietaisai.
+
+2. Nepriklausomi tiekėjai, turintys daugiau kaip 200 000 vartotojų, vartotojo, kurio objekte yra įrengtas išmanusis apskaitos prietaisas, prašymu privalo sudaryti su tokiu vartotoju kintamosios kainos sutartį. Tokiu atveju nepriklausomas tiekėjas ne vėliau kaip per 10 dienų nuo vartotojo prašymo pateikimo dienos privalo parengti ir pateikti kintamosios kainos sutarties projektą. Elektros energijos tiekimui pagal kintamosios kainos sutartis taikomos šio įstatymo 46 ir 51 straipsnių nuostatos tiek, kiek jos neprieštarauja šio straipsnio nuostatoms.
+
+3. Tiekėjai privalo Elektros energijos tiekimo ir naudojimo taisyklėse nustatyta tvarka informuoti vartotojus, su kuriais ketinama sudaryti kintamosios kainos sutartį, apie kintamosios kainos sutarčių teikiamas galimybes, veiksnius, kurie turi įtakos kintamosios kainos sandarai ir kainos kitimui, su tokiomis sutartimis susijusias išlaidas ir jų keliamą riziką, taip pat apie poreikį įrengti išmaniąsias apskaitos sistemas.
+
+4. Taryba jos nustatyta tvarka iki 2032 m. gruodžio 31 d. vykdo kintamosios kainos sutarčių pagrindinių pokyčių, įskaitant pasiūlymus rinkoje, poveikį vartotojų sąskaitoms, kainų svyravimo lygį, stebėseną ir teikia viešai informaciją apie tokios stebėsenos rezultatus.
+
+Papildyta straipsniu:
+[Nr. XIV-483](../../pakeitimai/2020/XIII-2900.md), 2021-06-30, paskelbta TAR 2021-07-13, i. k. 2021-15833
 
 47 straipsnis. Atsiskaitymo garantijos nepriklausomam tiekėjui
 
@@ -1636,7 +1745,9 @@ Straipsnio dalies pakeitimai:
 
 2. Vartotojas turi teisę vienašališkai nutraukti sutartį su nepriklausomu tiekėju sutartyje nustatyta tvarka ir sąlygomis, išskyrus šio straipsnio 3 dalyje numatytus atvejus. Vartotojas privalo ne vėliau kaip per vieną mėnesį nuo šio įstatymo 51 straipsnio 7 dalyje nurodytos galutinės (uždarymo) sąskaitos gavimo dienos visiškai atsiskaityti su nepriklausomu tiekėju už suvartotą elektros energiją ir (ar) suteiktas paslaugas.
 
-3. Buitinis vartotojas turi teisę vienašališkai neatlygintinai nutraukti sutartį su nepriklausomu tiekėju. Buitinis vartotojas privalo apie sutarties nutraukimą raštu įspėti nepriklausomą tiekėją ne vėliau kaip prieš 3 savaites ir ne vėliau kaip per vieną mėnesį nuo šio įstatymo 51 straipsnio 7 dalyje nurodytos galutinės (uždarymo) sąskaitos gavimo dienos visiškai atsiskaityti su nepriklausomu tiekėju už suvartotą elektros energiją ir (ar) suteiktas paslaugas.
+3. Buitiniai vartotojai, labai mažos įmonės ir mažos įmonės, kaip jos apibrėžtos Lietuvos Respublikos smulkiojo ir vidutinio verslo plėtros įstatyme, turi teisę vienašališkai neatlygintinai nutraukti elektros energijos pirkimo–pardavimo sutartį arba elektros energijos pirkimo–pardavimo ir persiuntimo paslaugos teikimo sutartį su nepriklausomu tiekėju ir turi teisę neatlygintinai pakeisti nepriklausomą tiekėją. Buitiniai vartotojai, labai mažos įmonės ir mažos įmonės, kaip jos apibrėžtos Smulkiojo ir vidutinio verslo plėtros įstatyme, privalo apie elektros energijos pirkimo–pardavimo sutarties arba elektros energijos pirkimo–pardavimo ir persiuntimo paslaugos teikimo sutarties nutraukimą raštu įspėti nepriklausomą tiekėją ne vėliau kaip prieš 2 savaites ir ne vėliau kaip per vieną mėnesį nuo šio įstatymo 51 straipsnio 7 dalyje nurodytos galutinės (uždarymo) sąskaitos gavimo dienos visiškai atsiskaityti su nepriklausomu tiekėju už suvartotą elektros energiją ir (ar) suteiktas paslaugas.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-483](../../pakeitimai/2020/XIII-2900.md), 2021-06-30, paskelbta TAR 2021-07-13, i. k. 2021-15833
 
 48 straipsnis. Elektros energijos apskaitos organizavimas
 
@@ -1691,13 +1802,15 @@ VARTOTOJŲ TEISIŲ APSAUGA
 
 1) vartotojai turi teisę laisvai pasirinkti nepriklausomą elektros energijos tiekėją, taip pat sudaryti sutartis su keliais tiekėjais, kad būtų užtikrinti jų elektros energijos poreikiai;
 
-2) vartotojai turi teisę pakeisti tiekėją, atsižvelgdami į šiame įstatyme ir (ar) sutartyje su tiekėju nustatytus įspėjimo terminus ir kitas sąlygas. Kai vartotojas pageidauja pakeisti tiekėją laikydamasis šiame įstatyme ir (ar) sutartyje nurodytų įspėjimo terminų ir kitų sąlygų, naujas tiekėjas apie tai praneša tinklų operatoriui, prie kurio valdomų tinklų yra prijungti vartotojo įrenginiai. Atitinkamas tinklų operatorius imasi priemonių, kad būtų sudarytos sąlygos pakeitimui atlikti per ne ilgesnį kaip 3 savaičių laikotarpį;
+2) vartotojai turi teisę pakeisti tiekėją, atsižvelgdami į šiame įstatyme ir (ar) sutartyje su tiekėju nustatytus įspėjimo terminus ir kitas sąlygas. Kai vartotojas pageidauja pakeisti tiekėją laikydamasis šiame įstatyme ir (ar) sutartyje nurodytų įspėjimo terminų ir kitų sąlygų, naujas tiekėjas apie tai praneša tinklų operatoriui, prie kurio valdomų tinklų yra prijungti vartotojo įrenginiai. Atitinkamas tinklų operatorius imasi priemonių, kad būtų sudarytos sąlygos pakeitimui atlikti per ne ilgesnį kaip 2 savaičių laikotarpį;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2900](../../pakeitimai/2020/XIII-2900.md), 2020-05-07, paskelbta TAR 2020-05-14, i. k. 2020-10395
+[Nr. XIV-483](../../pakeitimai/2020/XIII-2900.md), 2021-06-30, paskelbta TAR 2021-07-13, i. k. 2021-15833
 
-3) vartotojams, kurie nepasirinko nepriklausomo elektros energijos tiekėjo ar kurių pasirinktas nepriklausomas tiekėjas nutraukia veiklą arba elektros energijos pirkimo–pardavimo sutartį, nevykdo prisiimtų įsipareigojimų, jeigu tokiems vartotojams elektros energija nėra tiekiama visuomenine elektros energijos kaina, šio įstatymo 44 straipsnyje nustatyta tvarka ir sąlygomis užtikrinamas garantinis tiekimas;
+3) vartotojams, kurie nepasirinko nepriklausomo elektros energijos tiekėjo ar kurių pasirinktas nepriklausomas tiekėjas nutraukia veiklą arba elektros energijos pirkimo–pardavimo sutartį, arba elektros energijos pirkimo–pardavimo ir persiuntimo paslaugos teikimo sutartį, nevykdo prisiimtų įsipareigojimų, jeigu tokiems vartotojams elektros energija nėra tiekiama visuomenine elektros energijos kaina, šio įstatymo 44 straipsnyje nustatyta tvarka ir sąlygomis užtikrinamas garantinis tiekimas;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-604](../../pakeitimai/2017/XIII-604.md), 2017-07-04, paskelbta TAR 2017-07-17, i. k. 2017-12305
+[Nr. XIV-483](../../pakeitimai/2020/XIII-2900.md), 2021-06-30, paskelbta TAR 2021-07-13, i. k. 2021-15833
 
 4) elektros energijos persiuntimo ir visuomeninio bei garantinio tiekimo paslaugos vartotojams teikiamos už pagrįstas, lengvai ir aiškiai palyginamas kainas, taikant skaidrias ir nediskriminuojančias sąlygas ir užtikrinant vartotojų teisę gauti nustatytos kokybės elektros energiją;
 
@@ -1805,6 +1918,10 @@ Straipsnio dalies numeracijos pakeitimas:
 
 3) vartotojų organizacijų, asociacijų, agentūrų ar panašių įstaigų kontaktinę informaciją, įskaitant interneto svetainių adresus, kuriais galima rasti informacijos apie galimas energijos vartojimo efektyvumo didinimo priemones, lyginamuosius galutinių vartotojų apibūdinimus ir (ar) objektyvias energiją naudojančios įrangos technines specifikacijas;
 
+4) nuorodas į šio įstatymo 521 straipsnyje nurodytas nepriklausomų tiekėjų pasiūlymų palyginimo priemones.
+Papildyta straipsnio punktu:
+[Nr. XIV-483](../../pakeitimai/2020/XIII-2900.md), 2021-06-30, paskelbta TAR 2021-07-13, i. k. 2021-15833
+
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2868](../../pakeitimai/2020/XIII-2868.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09587
 
@@ -1842,7 +1959,9 @@ Straipsnio dalies numeracijos pakeitimas:
 
 1. Be šiame skirsnyje nurodytų vartotojų teisių apsaugos priemonių, buitinis vartotojas taip pat turi teisę:
 
-1) vienašališkai neatlygintinai nutraukti elektros energijos pirkimo–pardavimo ir persiuntimo paslaugos teikimo sutartį, raštu ar elektroninių ryšių priemonėmis informavęs tiekėją ne vėliau kaip prieš 3 savaites iki numatomos sutarties nutraukimo dienos;
+1) vienašališkai neatlygintinai nutraukti elektros energijos pirkimo–pardavimo ir persiuntimo paslaugos teikimo sutartį, raštu ar elektroninių ryšių priemonėmis informavęs tiekėją ne vėliau kaip prieš 2 savaites iki numatomos sutarties nutraukimo dienos;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-483](../../pakeitimai/2020/XIII-2900.md), 2021-06-30, paskelbta TAR 2021-07-13, i. k. 2021-15833
 
 2) sudaryti neterminuotas elektros energijos pirkimo–pardavimo ir persiuntimo paslaugos teikimo sutartis su visuomeniniu tiekėju tais atvejais, kai buitinis vartotojas nepasirenka nepriklausomo elektros energijos tiekėjo ar jo pasirinktas nepriklausomas tiekėjas nevykdo prisiimtų įsipareigojimų ir buitinis vartotojas ketina pirkti elektros energiją iš visuomeninio tiekėjo, ir neterminuotą elektros energijos pirkimo–pardavimo ir persiuntimo paslaugos teikimo sutartį su nepriklausomu tiekėju.
 
@@ -2069,11 +2188,15 @@ Straipsnio dalies pakeitimai:
 
 1. Visi elektros energijos vartotojai, esantys Lietuvos Respublikoje, gali nevaržomai pasirinkti nepriklausomą tiekėją šiame įstatyme ir jo įgyvendinamuosiuose teisės aktuose nustatyta tvarka ir sąlygomis.
 
-2. Vartotojų perėjimas nuo reguliuojamo elektros energijos tiekimo prie sutartiniais santykiais su nepriklausomais tiekėjais pagrįsto aprūpinimo elektros energija įgyvendinamas šio įstatymo 43 straipsnyje nustatyta tvarka ir sąlygomis. Už centralizuotą vartotojų informavimą visuomenės ir kitomis informavimo priemonėmis apie elektros energijos rinkos liberalizavimą ir jo procesą yra atsakingas skirstomųjų tinklų operatorius, aptarnaujantis daugiau kaip 100 000 vartotojų.
+2. Vartotojų perėjimas nuo reguliuojamo elektros energijos tiekimo prie sutartiniais santykiais su nepriklausomais tiekėjais pagrįsto aprūpinimo elektros energija įgyvendinamas šio įstatymo 43 straipsnyje nustatyta tvarka ir sąlygomis. Už centralizuotą vartotojų informavimą visuomenės ir (ar) individualiomis informavimo priemonėmis, naudojant vartotojų kontaktinius duomenis, apie elektros energijos rinkos liberalizavimą ir jo procesą yra atsakingas skirstomųjų tinklų operatorius, aptarnaujantis daugiau kaip 100 000 vartotojų.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-483](../../pakeitimai/2020/XIII-2900.md), 2021-06-30, paskelbta TAR 2021-07-13, i. k. 2021-15833
 
 3. Visuomeninio tiekėjo pagrįstos sąnaudos, patirtos dėl šio įstatymo 43 straipsnio 2 dalyje nustatytos pareigos įgyvendinimo, įvertinamos nustatant visuomeninio tiekimo paslaugos kainos viršutinę ribą.
 
-4. Skirstomųjų tinklų operatoriaus pagrįstos sąnaudos, patirtos dėl šio įstatymo 43 straipsnio 3 dalyje ir šio straipsnio 2 dalyje nustatytų pareigų įgyvendinimo, įvertinamos nustatant skirstymo paslaugos kainos viršutinę ribą.
+4. Skirstomųjų tinklų operatoriaus pagrįstos sąnaudos, patirtos dėl šio įstatymo 43 straipsnio 3, 4 ir 5 dalyse ir šio straipsnio 2 dalyje nustatytų pareigų įgyvendinimo, įvertinamos nustatant skirstymo paslaugos kainos viršutinę ribą.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-483](../../pakeitimai/2020/XIII-2900.md), 2021-06-30, paskelbta TAR 2021-07-13, i. k. 2021-15833
 
 Straipsnio pakeitimai:
 [Nr. XIII-2900](../../pakeitimai/2020/XIII-2900.md), 2020-05-07, paskelbta TAR 2020-05-14, i. k. 2020-10395
