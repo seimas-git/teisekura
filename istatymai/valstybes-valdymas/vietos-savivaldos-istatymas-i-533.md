@@ -1159,7 +1159,9 @@ Straipsnio pakeitimai:
 
 2. Mero pavaduotojas prieš terminą netenka savo įgaliojimų savivaldybės tarybos sprendimu, jeigu už tai balsuoja visų savivaldybės tarybos narių dauguma:
 
-1) Vyriausybės arba Valstybės kontrolės siūlymu už įstatymų ar kitų teisės aktų pažeidimus, dėl kurių padaryta esminės žalos valstybės ar savivaldybės interesams ir nuosavybei;
+1) Vyriausybės siūlymu už įstatymų ar kitų teisės aktų pažeidimus, dėl kurių padaryta esminės žalos valstybės ar savivaldybės interesams ir nuosavybei;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-143](../../pakeitimai/2020/XIV-143.md), 2020-12-23, paskelbta TAR 2021-01-07, i. k. 2021-00265
 
 2) kai dėl laikinojo nedarbingumo nedirba daugiau kaip šimtą dvidešimt kalendorinių dienų iš eilės arba daugiau kaip šimtą keturiasdešimt dienų per paskutinius dvylika mėnesių;
 
@@ -1561,7 +1563,9 @@ TAR pastaba. 27 straipsnio 8 dalyje nustatyti reikalavimai taikomi asmenims, kur
 
 5) turi teisę dalyvauti savivaldybės tarybos, komitetų, kolegijos (jei ji įsteigta), komisijų posėdžiuose ir pareikšti nuomonę savo kompetencijos klausimais;
 
-6) valstybės kontrolieriaus rašytiniu prašymu gali dalyvauti ar pavesti savivaldybės kontrolės ir audito tarnybos valstybės tarnautojams ir darbuotojams, dirbantiems pagal darbo sutartis, pagal jų kompetenciją dalyvauti Valstybės kontrolės pareigūnų atliekamuose savivaldybės administravimo subjektų finansiniuose ir veiklos audituose;
+6) valstybės kontrolieriaus rašytiniu prašymu gali dalyvauti ar pavesti savivaldybės kontrolės ir audito tarnybos valstybės tarnautojams ir darbuotojams, dirbantiems pagal darbo sutartis, pagal jų kompetenciją dalyvauti Valstybės kontrolės atliekamuose savivaldybės administravimo subjektų finansiniuose, atitikties ir veiklos audituose;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-143](../../pakeitimai/2020/XIV-143.md), 2020-12-23, paskelbta TAR 2021-01-07, i. k. 2021-00265
 
 7) pats atlieka ir (arba) skiria savivaldybės kontrolės ir audito tarnybos valstybės tarnautojus ir darbuotojus, dirbančius pagal darbo sutartis, atlikti išorės finansinį ir veiklos auditą, įgyvendina įstatymuose ir kituose teisės aktuose priskirtas funkcijas;
 
@@ -1589,7 +1593,9 @@ TAR pastaba. 27 straipsnio 8 dalyje nustatyti reikalavimai taikomi asmenims, kur
 
 19) teikia Vyriausybės atstovui informaciją apie savivaldybės kontrolės ir audito tarnybos teiktas išvadas ir rekomendacijas;
 
-20) sudaro sąlygas Valstybės kontrolės pareigūnams dalyvauti atliekant savivaldybės konsoliduotųjų ataskaitų rinkinio auditą tokiu mastu, kad Valstybės kontrolės pareigūnai surinktų tinkamus ir pakankamus įrodymus, reikalingus išvadai dėl nacionalinio finansinių ataskaitų rinkinio parengti, ir teikia Valstybės kontrolei duomenis apie savivaldybės konsoliduotųjų ataskaitų rinkinio audito rezultatus.
+20) sudaro sąlygas Valstybės kontrolei dalyvauti atliekant savivaldybės konsoliduotųjų ataskaitų rinkinio auditą tokiu mastu, kad Valstybės kontrolė surinktų tinkamus ir pakankamus įrodymus, reikalingus išvadai dėl nacionalinio finansinių ataskaitų rinkinio parengti, ir teikia Valstybės kontrolei duomenis apie savivaldybės konsoliduotųjų ataskaitų rinkinio audito rezultatus.
+Straipsnio punkto pakeitimai:
+[Nr. XIV-143](../../pakeitimai/2020/XIV-143.md), 2020-12-23, paskelbta TAR 2021-01-07, i. k. 2021-00265
 
 10. Savivaldybės kontrolės ir audito tarnybos valstybės tarnautojai ir darbuotojai, dirbantys pagal darbo sutartis:
 
@@ -2278,9 +2284,10 @@ Straipsnio pakeitimai:
 
 5. Pasibaigus biudžetiniams metams, savivaldybės tarybos sprendimu gali būti atliekamas nepriklausomas finansinis ir (ar) veiklos auditas. Jeigu nepriklausomas auditas atliekamas, audito ataskaita turi būti viešai apsvarstyta savivaldybės tarybos posėdyje ne vėliau kaip iki atitinkamų biudžetinių metų rugsėjo 1 dienos.
 
-6. Prireikus valstybės kontrolieriaus sprendimu Valstybės kontrolė gali atlikti savivaldybių, taip pat savivaldybių įstaigų ir savivaldybių valdomų įmonių finansinį (teisėtumo) ir veiklos auditą.
+6. Prireikus valstybės kontrolieriaus sprendimu Valstybės kontrolė gali atlikti savivaldybių, taip pat savivaldybių įstaigų ir savivaldybių valdomų įmonių finansinį, atitikties ir veiklos auditą.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1163](../../pakeitimai/2018/XIII-1163.md), 2018-05-17, paskelbta TAR 2018-05-29, i. k. 2018-08637
+[Nr. XIV-143](../../pakeitimai/2020/XIV-143.md), 2020-12-23, paskelbta TAR 2021-01-07, i. k. 2021-00265
 
 Straipsnio pakeitimai:
 [Nr. XII-460](../../pakeitimai/2013/XII-460.md), 2013-07-02, Žin., 2013, Nr. 79-3981 (2013-07-23)
@@ -3138,3 +3145,8 @@ Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 4, 7, 12, 13, 14, 15,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-94](../../pakeitimai/2020/XIV-94.md), 2020-12-17, paskelbta TAR 2020-12-29, i. k. 2020-28943
 Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 11, 19, 25 ir 29 straipsnių pakeitimo įstatymas
+
+55.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-143](../../pakeitimai/2020/XIV-143.md), 2020-12-23, paskelbta TAR 2021-01-07, i. k. 2021-00265
+Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 19, 27 ir 51 straipsnių pakeitimo įstatymas
