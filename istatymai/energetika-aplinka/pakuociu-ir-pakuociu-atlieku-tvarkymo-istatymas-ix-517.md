@@ -23,43 +23,81 @@ Nr. X-286, 2005-06-30, Žin., 2005, Nr. 86-3206 (2005-07-16)
 
 1. Atliekų tvarkytojas – įmonė ar kitas juridinis asmuo, kuris tvarko atliekas pagal Atliekų tvarkymo įstatymo ir kitų teisės aktų reikalavimus.
 
-11. Aerobiškai skaidus plastikinis pirkinių maišelis – plastikinis pirkinių maišelis, kurio medžiagos sudėtyje yra aerobinį skilimą į mikrodaleles spartinančių priedų.
+11. Aerobiškai skaidi plastikinė pakuotė – plastikinė pakuotė, kurios medžiagos sudėtyje yra aerobinį skilimą į mikrodaleles spartinančių priedų.
+Papildyta straipsnio dalimi:
+[Nr. XIV-408](../../pakeitimai/2021/XIV-408.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14791
+
+12. Aerobiškai skaidus plastikinis pirkinių maišelis – plastikinis pirkinių maišelis, kurio medžiagos sudėtyje yra aerobinį skilimą į mikrodaleles spartinančių priedų.
 Papildyta straipsnio dalimi:
 [Nr. XII-2432](../../pakeitimai/2016/XII-2432.md), 2016-06-16, paskelbta TAR 2016-06-27, i. k. 2016-17707
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XIV-408](../../pakeitimai/2021/XIV-408.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14791
 
-2. Daugkartinis pakuočių naudojimas (toliau – pakartotinis naudojimas) – operacija, kai pakuotės (sukonstruotos taip, kad naudojimo laikotarpiu galima būtų transportuoti daugiau nei vieną kartą) yra vėl pripildomos naudojant pripildant reikalingus papildomus rinkoje esančius produktus ar jų nenaudojant ar panaudojamos tam pačiam tikslui, kuriam jos buvo pagamintos. Jei tokios daugkartinės pakuotės daugiau nebenaudojamos pagal paskirtį, jos tampa pakuočių atliekomis.
+2. Neteko galios nuo 2021-07-01
+Straipsnio dalies naikinimas:
+[Nr. XIV-408](../../pakeitimai/2021/XIV-408.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14791
 
-21. Daugkartinė pakuotė – pakuotė, skirta naudoti pagal paskirtį daugiau negu vieną kartą.
+21. Daugkartinė pakuotė – pakuotė, kuri sumanyta, sukurta ir pateikta rinkai taip, kad per jos gyvavimo ciklą ją būtų galima ne vieną kartą panaudoti vežant prekes arba iš naujo ją užpildant, arba pakartotinai naudoti tuo pačiu tikslu, kuriuo ji buvo sumanyta.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-408](../../pakeitimai/2021/XIV-408.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14791
 
-3. Energijos gavyba – degių pakuočių atliekų naudojimas energijai gauti, jas deginant atskirai ar kartu su kitomis atliekomis ir naudojant gautą šilumą.
+3. Neteko galios nuo 2021-07-01
+Straipsnio dalies naikinimas:
+[Nr. XIV-408](../../pakeitimai/2021/XIV-408.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14791
 
 4. Gamintojas (pakuočių naudotojas) – Lietuvos Respublikos teisės aktų nustatyta tvarka įregistravęs savo veiklą asmuo, gaminantis ir (ar) pakuojantis gaminius (išskyrus ūkininkavimo veikloje naudojamą šienainį), net jeigu pakavimo operacijas sutartiniais pagrindais atlieka kitas asmuo.
+
+41. Gamintojų ir importuotojų organizacijų ar užstato už vienkartines pakuotes sistemos administratorių veiklos atitiktis – gamintojų ir importuotojų organizacijų ar užstato už vienkartines pakuotes sistemos administratorių veiklos ir šių subjektų ataskaitinio laikotarpio veiklos dokumentų, nurodytų Lietuvos Respublikos atliekų tvarkymo įstatymo 3426 straipsnio 1 dalies 1 punkte ir šio įstatymo 112 straipsnio 9 dalyje, atitikimas.
+Papildyta straipsnio dalimi:
+[Nr. XIV-408](../../pakeitimai/2021/XIV-408.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14791
+
+42. Gamintojų ir importuotojų organizacijų ar užstato už vienkartines pakuotes sistemos administratorių veiklos patikrinimo techninė užduotis (toliau – veiklos patikrinimo techninė užduotis) – dokumentas, kuriame nurodomi konkretūs Tarptautinės buhalterių federacijos Tarptautinių audito ir užtikrinimo standartų valdybos parengti ir patvirtinti tarptautiniai užtikrinimo užduočių, peržiūros užduočių, susijusių paslaugų standartai ir praktiniai nurodymai arba tarptautiniai audito standartai, kuriais vadovaujantis turi būti atliekamas gamintojų ir importuotojų organizacijų ar užstato už vienkartines pakuotes sistemos administratorių veiklos atitikties patikrinimas, taip pat šio patikrinimo reikalavimai ir (ar) apimtis.
+Papildyta straipsnio dalimi:
+[Nr. XIV-408](../../pakeitimai/2021/XIV-408.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14791
 
 5. Grupinė, arba antrinė, pakuotė (toliau – grupinė pakuotė) – pakuotė, kurioje vartotojams ar gaminio naudotojams pateikiama tam tikra grupė prekinių vienetų ar kuri naudojama prekių atsargoms papildyti. Grupinę pakuotę galima pašalinti nepažeidus gaminio.
 
 6. Importuotojas – kaip ši sąvoka apibrėžta Lietuvos Respublikos atliekų tvarkymo įstatyme.
 
-61. Labai lengvas plastikinis pirkinių maišelis – plastikinis pirkinių maišelis, kurio sienelės plonesnės kaip 15 mikronų ir kuris būtinas higienos tikslais arba pateikiamas kaip nefasuotiems maisto produktams skirta pirminė pakuotė siekiant išvengti maisto švaistymo.
+61. Kombinuotoji pakuotė – iš dviejų ar daugiau skirtingų medžiagų sluoksnių, kurių negalima atskirti rankomis, pagaminta pakuotė, kurią sudaro vidinis ir išorinis medžiagų sluoksniai (vidinė talpyklė ir išorinis gaubtas) ir kuri kaip neatsiejama daugiasluoksnė skirtingų medžiagų visuma užpildoma, sandėliuojama, transportuojama ir ištuštinama kartu.
+Papildyta straipsnio dalimi:
+[Nr. XIV-408](../../pakeitimai/2021/XIV-408.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14791
+
+62. Labai lengvas plastikinis pirkinių maišelis – plastikinis pirkinių maišelis, kurio sienelės plonesnės kaip 15 mikronų ir kuris būtinas higienos tikslais arba pateikiamas kaip nefasuotiems maisto produktams skirta pirminė pakuotė siekiant išvengti maisto švaistymo.
 Papildyta straipsnio dalimi:
 [Nr. XII-2432](../../pakeitimai/2016/XII-2432.md), 2016-06-16, paskelbta TAR 2016-06-27, i. k. 2016-17707
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XIV-408](../../pakeitimai/2021/XIV-408.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14791
 
-62. Lengvasis plastikinis pirkinių maišelis – plastikinis pirkinių maišelis, kurio sienelės plonesnės kaip 50 mikronų.
+63. Lengvasis plastikinis pirkinių maišelis – plastikinis pirkinių maišelis, kurio sienelės plonesnės kaip 50 mikronų.
 Papildyta straipsnio dalimi:
 [Nr. XII-2432](../../pakeitimai/2016/XII-2432.md), 2016-06-16, paskelbta TAR 2016-06-27, i. k. 2016-17707
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XIV-408](../../pakeitimai/2021/XIV-408.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14791
 
-7. Organinis perdirbimas – aerobinis (kompostavimas) ar anaerobinis (biometanizavimas) pakuočių atliekų biologiškai skylančios dalies apdorojimas naudojant mikroorganizmus, kurio metu gaunama stabilizuota organinė liekana arba metanas. Šalinimas į sąvartyną negali būti laikomas pakuočių atliekų organinio perdirbimo būdu.
+7. Neteko galios nuo 2021-07-01
+Straipsnio dalies naikinimas:
+[Nr. XIV-408](../../pakeitimai/2021/XIV-408.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14791
 
-8. Pakuočių atliekos – pakuotės ir pakuočių medžiagos, kurios pagal Atliekų tvarkymo įstatyme pateiktą atliekų apibrėžimą priskiriamos atliekoms, išskyrus pakuočių gamybos atliekas.
+8. Pakuočių atliekos – pakuotės ir pakuočių medžiagos, kurios pagal Atliekų tvarkymo įstatyme pateiktą atliekų apibrėžimą laikomos atliekomis, išskyrus pakuočių gamybos atliekas.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-408](../../pakeitimai/2021/XIV-408.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14791
 
-9. Pakuočių atliekų naudojimas – pakuočių atliekų tvarkymo būdas, numatytas atliekų naudojimo būdų sąraše, parengtame pagal Atliekų tvarkymo įstatymo reikalavimus.
+9. Neteko galios nuo 2021-07-01
+Straipsnio dalies naikinimas:
+[Nr. XIV-408](../../pakeitimai/2021/XIV-408.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14791
 
-10. Pakuočių atliekų prevencija – pakuotes ir pakuočių atliekas sudarančių medžiagų, taip pat pakuočių ir pakuočių atliekų, susidarančių gaminant, parduodant, kitaip platinant, naudojant ar šalinant supakuotus (sufasuotus) produktus, kiekio ir kenksmingumo aplinkai mažinimas, pirmiausia siekiant kurti aplinkos neteršiančius produktus ir technologijas.
+10. Neteko galios nuo 2021-07-01
+Straipsnio dalies naikinimas:
+[Nr. XIV-408](../../pakeitimai/2021/XIV-408.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14791
 
 11. Pakuočių atliekų sutvarkymą įrodantys dokumentai – Vyriausybės ar jos įgaliotos institucijos nustatyti dokumentai, patvirtinantys susidariusių pakuočių atliekų sutvarkymą.
 
 12. Pakuočių atliekų sutvarkymas – Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka pakuočių atliekų surinkimas ir perdirbimas arba surinkimas ir naudojimas pagal Vyriausybės nustatytą užduotį (pakuočių atliekų šalinimas nėra sutvarkymas).
 
-13. Pakuočių atliekų tvarkymas – pakuočių atliekų surinkimas, vežimas, naudojimas ir šalinimas, tokios veiklos organizavimas ir stebėsena, šalinimo vietų vėlesnė priežiūra, įskaitant minėtus veiksmus, atliekamus prekiautojo atliekomis ar tarpininko.
+13. Neteko galios nuo 2021-07-01
+Straipsnio dalies naikinimas:
+[Nr. XIV-408](../../pakeitimai/2021/XIV-408.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14791
 
 14. Pakuočių atliekų tvarkymo organizavimo sutartis – trišalė sutartis tarp savivaldybės (arba tarp savivaldybės (kelių savivaldybių) įsteigto juridinio asmens, kuriam pavesta administruoti komunalinių atliekų tvarkymo sistemą) ir gamintojų ir importuotojų organizacijos, ir atliekų tvarkytojo dėl pakuočių atliekų rūšiuojamojo surinkimo, vežimo, perdirbimo, naudojimo. Pakuočių atliekų tvarkymo organizavimo sutartyje turi būti nurodyta: sutarties sudarymo, įsigaliojimo ir nutraukimo tvarka; infrastruktūros plėtros ir naudojimo sąlygos; paslaugų teikimo tvarka ir sąlygos; kainos nustatymo tvarka; atsiskaitymo tvarka; šalių teisės, pareigos ir atsakomybė už įsipareigojimų nevykdymą; pretenzijų pateikimo, nagrinėjimo ir ginčų sprendimo tvarka; sutarties galiojimo terminas, jos keitimo ar nutraukimo sąlygos ir tvarka. Pavyzdinę sutarties formą tvirtina Vyriausybė arba jos įgaliota institucija.
 
@@ -85,7 +123,9 @@ Straipsnio dalies pakeitimai:
 
 3) pakuotę sudarantys pakuotės komponentai ir pagalbiniai elementai yra šios pakuotės dalys. Pagalbiniai elementai, tiesiogiai prikabinti ar pritvirtinti prie gaminio ir atliekantys pakuotės funkciją, yra pakuotė, išskyrus atvejus, kai jie yra gaminio sudedamoji dalis ir visos dalys yra skirtos kartu naudoti ir pašalinti (šiam kriterijui paaiškinti skirti pavyzdžiai pateikti Įstatymo 1 priedo 3 punkte).
 
-22. Perdirbimas – pakuočių atliekas sudarančių medžiagų perdirbimas gamybos proceso metu, įskaitant organinį perdirbimą, bet išskyrus naudojimą energijai gauti, norint pakuočių atliekas sudarančias medžiagas panaudoti pagal pirminę ar kitokią paskirtį.
+22. Neteko galios nuo 2021-07-01
+Straipsnio dalies naikinimas:
+[Nr. XIV-408](../../pakeitimai/2021/XIV-408.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14791
 
 221. Plastikinis pirkinių maišelis – iš plastiko pagamintas maišelis (su rankenomis arba be jų), teikiamas vartotojui prekių ar produktų pardavimo vietoje.
 Papildyta straipsnio dalimi:
@@ -139,7 +179,9 @@ Straipsnio pakeitimai:
 
 1. Pakuotės turi būti projektuojamos ir gaminamos taip, kad jų tūris ir masė būtų kuo mažesni, atsižvelgiant į būtinybę nepažeisti pakuojamo gaminio ir vartotojo saugumo, higienos ir transportavimo reikalavimų, ir kad pakuotės būtų priimtinos pakuočių vartotojui, atsižvelgiant į pakuočių ir pakuočių atliekų tvarkymo prioritetus, išvardytus šio įstatymo 3 straipsnyje.
 
-2. Pakuotės turi būti projektuojamos, gaminamos, parduodamos taip, kad jas būtų galima pakartotinai naudoti, perdirbti ar kitaip panaudoti ir sumažinti neigiamą poveikį aplinkai šalinant pakuočių atliekas ir (ar) pakuočių atliekų apdorojimo liekanas.
+2. Pakuotės turi būti projektuojamos, gaminamos, parduodamos taip, kad jas būtų galima pakartotinai naudoti, perdirbti ar kitaip panaudoti vadovaujantis Atliekų tvarkymo įstatymo 3 straipsnyje nurodytu atliekų prevencijos ir tvarkymo prioritetų eiliškumu ir sumažinti neigiamą poveikį aplinkai šalinant pakuočių atliekas ir (ar) pakuočių atliekų apdorojimo liekanas.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-408](../../pakeitimai/2021/XIV-408.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14791
 
 3. Pakuotės turi būti pagamintos taip, kad kuo didesnę pakuotės masės dalį būtų galima perdirbti į produktus, atitinkančius tiems produktams Europos Sąjungoje ir (ar) Lietuvos Respublikoje taikomus standartus. Perdirbama pakuotės masės dalis priklauso nuo pakuotės medžiagų savybių.
 
@@ -173,7 +215,9 @@ Straipsnio pakeitimai:
 
 2. Pakuočių atliekos gali būti kompostuojamos, jeigu joms biologiškai skylant neigiamai neveikiamas atskiras atliekų surinkimas, kompostavimas ar kita veikla.
 
-3. Biologiškai skaidžios pakuočių atliekos turi fiziškai, chemiškai, termiškai ir biologiškai suirti taip, kad didžioji pagaminto komposto dalis galėtų skaidytis į anglies dioksidą, biomasę ir vandenį.
+3. Biologiškai skaidžios pakuočių atliekos turi fiziškai, chemiškai, termiškai ir biologiškai suirti taip, kad didžioji pagaminto komposto dalis galėtų skaidytis į anglies dioksidą, biomasę ir vandenį. Aerobiškai skaidžios plastikinės pakuotės nelaikomos biologiškai skaidžiomis.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-408](../../pakeitimai/2021/XIV-408.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14791
 
 Įstatymas papildytas straipsniu:
 [Nr. XI-1627](../../pakeitimai/2011/XI-1627.md), 2011-11-03, Žin., 2011, Nr. 138-6526 (2011-11-17)
@@ -672,20 +716,20 @@ tvarkymo įstatymo
 
 ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
-1. 1994 m. gruodžio 20 d. Europos Parlamento ir Tarybos direktyva 94/62/EB dėl pakuočių ir pakuočių atliekų (OL 1994 m. specialusis leidimas, 13 skyrius, 13 tomas, p. 349).
+1. 1994 m. gruodžio 20 d. Europos Parlamento ir Tarybos direktyva 94/62/EB dėl pakuočių ir pakuočių atliekų su paskutiniais pakeitimais, padarytais 2018 m. gegužės 30 d. Europos Parlamento ir Tarybos direktyva (ES) 2018/852.
 
-2. 2004 m. vasario 11 d. Europos Parlamento ir Tarybos direktyva 2004/12/EB, iš dalies keičianti direktyvą 94/62/EB dėl pakuočių ir pakuočių atliekų (OL 2004 m. specialusis leidimas, 13 skyrius, 34 tomas, p. 3).
+2. 2005 m. kovo 22 d. Komisijos sprendimas 2005/270/EB, nustatantis duomenų bazės sistemos formas pagal Europos Parlamento ir Tarybos direktyvą 94/62/EB dėl pakuočių ir pakuočių atliekų, su paskutiniais pakeitimais, padarytais 2019 m. balandžio 17 d. Komisijos įgyvendinimo sprendimu (ES) 2019/665.
 
-3. 2013 m. vasario 7 d. Komisijos direktyva 2013/2/ES, kuria iš dalies keičiamas Europos Parlamento ir Tarybos direktyvos 94/62/EB dėl pakuočių ir pakuočių atliekų I priedas (OL 2013 L 37, p. 10).
+3. 2008 m. lapkričio 19 d. Europos Parlamento ir Tarybos direktyva 2008/98/EB dėl atliekų ir panaikinanti kai kurias direktyvas su paskutiniais pakeitimais, padarytais 2018 m. gegužės 30 d. Europos Parlamento ir Tarybos direktyva (ES) 2018/851.
 
-4. 2015 m. balandžio 29 d. Europos Parlamento ir Tarybos direktyva (ES) 2015/720, kuria dėl lengvųjų plastikinių pirkinių maišelių sunaudojimo mažinimo iš dalies keičiama Direktyva 94/62/EB (OL 2015 L 115, p. 11).
-Papildyta punktu:
-[Nr. XII-2432](../../pakeitimai/2016/XII-2432.md), 2016-06-16, paskelbta TAR 2016-06-27, i. k. 2016-17707
+4. 2015 m. balandžio 29 d. Europos Parlamento ir Tarybos direktyva (ES) 2015/720, kuria dėl lengvųjų plastikinių pirkinių maišelių sunaudojimo mažinimo iš dalies keičiama Direktyva 94/62/EB.
 
 Įstatymas papildytas priedu:
 Nr. X-286, 2005-06-30, Žin., 2005, Nr. 86-3206 (2005-07-16)
 Priedo pakeitimai:
 [Nr. XII-545](../../pakeitimai/2013/XII-545.md), 2013-10-08, Žin., 2013, Nr. 110-5429 (2013-10-19)
+Priedo pakeitimai:
+[Nr. XIV-408](../../pakeitimai/2021/XIV-408.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14791
 
 Pakeitimai:
 
@@ -768,3 +812,8 @@ Lietuvos Respublikos pakuočių ir pakuočių atliekų tvarkymo įstatymo Nr. IX
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-287](../../pakeitimai/2021/XIV-287.md), 2021-04-29, paskelbta TAR 2021-05-04, i. k. 2021-09689
 Lietuvos Respublikos pakuočių ir pakuočių atliekų tvarkymo įstatymo Nr. IX-517 5 straipsnio pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-408](../../pakeitimai/2021/XIV-408.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14791
+Lietuvos Respublikos pakuočių ir pakuočių atliekų tvarkymo įstatymo Nr. IX-517 2, 4, 4-2, 7, 10, 11-2 straipsnių ir 2 priedo pakeitimo įstatymas
