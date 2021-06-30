@@ -196,7 +196,9 @@ SPRENDIMŲ DĖL LAISVĖS ATĖMIMO BAUSMĖS PRIPAŽINIMAS IR VYKDYMAS LIETUVOS RE
 
 2) nuteistasis sutinka, kad Lietuvos Respublika perimtų vykdyti sprendimą dėl laisvės atėmimo bausmės;
 
-3) Lietuvos Respublikos teisingumo ministerija sutinka, kad sprendimo dėl laisvės atėmimo bausmės vykdymas Lietuvos Respublikoje sudarytų palankesnes sąlygas nuteistojo socialinei reabilitacijai;
+3) Kalėjimų departamentas prie Lietuvos Respublikos teisingumo ministerijos (toliau – Kalėjimų departamentas) sutinka, kad sprendimo dėl laisvės atėmimo bausmės vykdymas Lietuvos Respublikoje sudarytų palankesnes sąlygas nuteistojo socialinei reabilitacijai;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-3349](../../pakeitimai/2021/XIII-3349.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24233
 
 4) nenustatoma šio įstatymo 8 straipsnyje nurodytų pagrindų atsisakyti pripažinti sprendimą dėl laisvės atėmimo bausmės.
 
@@ -216,29 +218,38 @@ SPRENDIMŲ DĖL LAISVĖS ATĖMIMO BAUSMĖS PRIPAŽINIMAS IR VYKDYMAS LIETUVOS RE
 
 3) jeigu pagal turimus duomenis neįmanoma nustatyti konkretaus kompetentingo teismo pagal šios dalies 1 ir 2 punktuose nustatytą tvarką, – Vilniaus miesto apylinkės teismas.
 
-2. Kitos Europos Sąjungos valstybės narės kompetentingos institucijos kreipimąsi pripažinti ir vykdyti Lietuvos Respublikoje sprendimą dėl laisvės atėmimo bausmės teismas gauna per Lietuvos Respublikos teisingumo ministeriją.
+2. Kitos Europos Sąjungos valstybės narės kompetentingos institucijos kreipimąsi pripažinti ir vykdyti Lietuvos Respublikoje sprendimą dėl laisvės atėmimo bausmės teismas gauna per Kalėjimų departamentą.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3349](../../pakeitimai/2021/XIII-3349.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24233
 
 5 straipsnis. Iniciatyva perduoti sprendimą dėl laisvės atėmimo bausmės vykdyti Lietuvos Respublikai
 
 1. Sprendimas dėl laisvės atėmimo bausmės gali būti pripažįstamas ir vykdomas Lietuvos Respublikoje tik esant kitos Europos Sąjungos valstybės narės kompetentingos institucijos kreipimuisi.
 
-2. Nuteistojo ar jo šeimos nario arba jo gynėjo prašymu Lietuvos Respublikos teisingumo ministerija gali kreiptis į kitos Europos Sąjungos valstybės narės kompetentingą instituciją, siūlydama sprendimą dėl laisvės atėmimo bausmės perduoti vykdyti Lietuvos Respublikai, jeigu tai sudarytų palankesnes sąlygas nuteistojo socialinei reabilitacijai.
+2. Nuteistojo ar jo šeimos nario arba jo gynėjo prašymu Kalėjimų departamentas gali kreiptis į kitos Europos Sąjungos valstybės narės kompetentingą instituciją ir siūlyti sprendimą dėl laisvės atėmimo bausmės perduoti vykdyti Lietuvos Respublikai, jeigu tai sudarytų palankesnes sąlygas nuteistojo socialinei reabilitacijai.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3349](../../pakeitimai/2021/XIII-3349.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24233
 
 3. Įstatymu neribojama nuteistojo ar jo šeimos nario arba jo gynėjo teisė tiesiogiai kreiptis į kitos Europos Sąjungos valstybės narės kompetentingą instituciją su prašymu inicijuoti sprendimo dėl laisvės atėmimo bausmės perdavimą vykdyti Lietuvos Respublikai.
 
 6 straipsnis. Konsultacijos dėl sprendimo dėl laisvės atėmimo bausmės perdavimo vykdyti Lietuvos Respublikai
 
-1. Jeigu kitos Europos Sąjungos valstybės narės kompetentinga institucija kreipiasi dėl konsultacijos siekdama nustatyti, ar sprendimo dėl laisvės atėmimo bausmės vykdymas Lietuvos Respublikoje sudarytų palankesnes sąlygas nuteistojo socialinei reabilitacijai, Lietuvos Respublikos teisingumo ministerija patikrina, ar nuteistasis yra Lietuvos Respublikos pilietis, ar turi gyvenamąją vietą Lietuvos Respublikoje ir socialinių, šeimos, ekonominių ar kitų svarbių ryšių, siejančių jį su Lietuvos Respublika ir sudarančių palankesnes sąlygas nuteistojo socialinei reabilitacijai. Lietuvos Respublikos teisingumo ministerija turi teisę kreiptis į kitas institucijas dėl reikalingos informacijos ar nuomonės pateikimo. Įvertinusi surinktą informaciją, Teisingumo ministerija kitos Europos Sąjungos valstybės narės kompetentingai institucijai gali pateikti pagrįstą nuomonę, kad sprendimą dėl laisvės atėmimo bausmės vykdant Lietuvos Respublikoje palankesnės sąlygos nuteistojo socialinei reabilitacijai nebus sudarytos.
+1. Jeigu kitos Europos Sąjungos valstybės narės kompetentinga institucija kreipiasi dėl konsultacijos siekdama nustatyti, ar sprendimo dėl laisvės atėmimo bausmės vykdymas Lietuvos Respublikoje sudarytų palankesnes sąlygas nuteistojo socialinei reabilitacijai, Kalėjimų departamentas patikrina, ar nuteistasis yra Lietuvos Respublikos pilietis, ar turi gyvenamąją vietą Lietuvos Respublikoje ir socialinių, šeimos, ekonominių ar kitų svarbių ryšių, siejančių jį su Lietuvos Respublika ir sudarančių palankesnes sąlygas nuteistojo socialinei reabilitacijai. Kalėjimų departamentas turi teisę kreiptis į kitas institucijas dėl reikalingos informacijos ar nuomonės pateikimo. Įvertinęs surinktą informaciją, Kalėjimų departamentas kitos Europos Sąjungos valstybės narės kompetentingai institucijai gali pateikti pagrįstą nuomonę, kad sprendimą dėl laisvės atėmimo bausmės vykdant Lietuvos Respublikoje palankesnės sąlygos nuteistojo socialinei reabilitacijai nebus sudarytos.
 
-2. Jeigu konsultacijų šio straipsnio 1 dalyje nustatyta tvarka nebuvo, Lietuvos Respublikos teisingumo ministerija pagrįstą nuomonę kitos Europos Sąjungos valstybės narės kompetentingai institucijai gali pateikti ir savo iniciatyva ne vėliau kaip per penkias darbo dienas nuo dokumentų, nurodytų šio įstatymo 7 straipsnio 1 dalyje, gavimo dienos. Kai kita Europos Sąjungos valstybės narės kompetentinga institucija, apsvarsčiusi pagrįstą nuomonę, nusprendžia, kad nėra tikslinga atšaukti Lietuvos Respublikai perduotą vykdyti sprendimą dėl laisvės atėmimo bausmės, Lietuvos Respublikos teisingumo ministerija gautus dokumentus, nurodytus šio įstatymo 7 straipsnio 1 dalyje, teismui persiunčia per tris darbo dienas nuo kitos Europos Sąjungos valstybės narės kompetentingos institucijos atsakymo gavimo dienos.
+2. Jeigu konsultacijų šio straipsnio 1 dalyje nustatyta tvarka nebuvo, Kalėjimų departamentas pagrįstą nuomonę kitos Europos Sąjungos valstybės narės kompetentingai institucijai gali pateikti ir savo iniciatyva ne vėliau kaip per penkias darbo dienas nuo dokumentų, nurodytų šio įstatymo 7 straipsnio 1 dalyje, gavimo dienos. Kai kita Europos Sąjungos valstybės narės kompetentinga institucija, apsvarsčiusi pagrįstą nuomonę, nusprendžia, kad nėra tikslinga atšaukti Lietuvos Respublikai perduotą vykdyti sprendimą dėl laisvės atėmimo bausmės, Kalėjimų departamentas gautus dokumentus, nurodytus šio įstatymo 7 straipsnio 1 dalyje, teismui persiunčia per tris darbo dienas nuo kitos Europos Sąjungos valstybės narės kompetentingos institucijos atsakymo gavimo dienos.
 
-3. Šio įstatymo 3 straipsnio 2 dalyje numatytais atvejais konsultacijos su kitos Europos Sąjungos valstybės narės kompetentinga institucija yra privalomos. Atsižvelgdama į konsultacijų rezultatus, Lietuvos Respublikos teisingumo ministerija gali nesutikti, kad sprendimo dėl laisvės atėmimo bausmės vykdymas Lietuvos Respublikoje sudarys palankesnes sąlygas nuteistojo socialinei reabilitacijai, ir nedelsdama apie tai informuoja kitos Europos Sąjungos valstybės narės kompetentingą instituciją, grąžindama jai šio įstatymo 7 straipsnio 1 dalyje nurodytus dokumentus, jeigu jie buvo gauti.
+3. Šio įstatymo 3 straipsnio 2 dalyje numatytais atvejais konsultacijos su kitos Europos Sąjungos valstybės narės kompetentinga institucija yra privalomos. Atsižvelgdamas į konsultacijų rezultatus, Kalėjimų departamentas gali nesutikti, kad sprendimo dėl laisvės atėmimo bausmės vykdymas Lietuvos Respublikoje sudarys palankesnes sąlygas nuteistojo socialinei reabilitacijai, ir nedelsdamas apie tai informuoja kitos Europos Sąjungos valstybės narės kompetentingą instituciją, ir grąžina jai šio įstatymo 7 straipsnio 1 dalyje nurodytus dokumentus, jeigu jie buvo gauti.
 
-4. Šiame straipsnyje nurodyti Lietuvos Respublikos teisingumo ministerijos veiksmai yra neskundžiami.
+4. Šiame straipsnyje nurodyti Kalėjimų departamento veiksmai yra neskundžiami.
+
+Straipsnio pakeitimai:
+[Nr. XIII-3349](../../pakeitimai/2021/XIII-3349.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24233
 
 7 straipsnis. Sprendimo dėl laisvės atėmimo bausmės pripažinimas
 
-1. Lietuvos Respublikos teisingumo ministerija, gavusi kitos Europos Sąjungos valstybės narės sprendimą dėl laisvės atėmimo bausmės ir 2008 m. lapkričio 27 d. Tarybos pamatinio sprendimo 2008/909/TVR dėl nuosprendžių baudžiamosiose bylose tarpusavio pripažinimo principo taikymo skiriant laisvės atėmimo bausmes ar su laisvės atėmimu susijusias priemones, siekiant jas vykdyti Europos Sąjungoje (toliau – Tarybos pamatinis sprendimas 2008/909/TVR), 4 straipsnyje nurodytą liudijimą, per penkias darbo dienas nuo visų dokumentų gavimo dienos persiunčia juos šio įstatymo 4 straipsnio 1 dalyje nurodytam atitinkamam teismui. Lietuvos Respublikos teisingumo ministerija šio įstatymo 4 straipsnio 1 dalyje nurodytam teismui taip pat pateikia informaciją apie šio įstatymo 6 straipsnyje nustatyta tvarka vykusias konsultacijas, jeigu jų buvo, ir prideda susijusių dokumentų nuorašus. Jeigu nuteistasis yra Lietuvos Respublikoje, jam išsiunčiamas kitos Europos Sąjungos valstybės narės kompetentingos institucijos parengtas standartinis pranešimas, supažindinantis su jos sprendimu perduoti vykdyti sprendimą dėl laisvės atėmimo bausmės Lietuvos Respublikai. Atlikusi šiuos veiksmus, Lietuvos Respublikos teisingumo ministerija apie tai informuoja kitos Europos Sąjungos valstybės narės kompetentingą instituciją. Kitos Europos Sąjungos valstybės narės kompetentingai institucijai kartu pateikiama informacija apie lygtinį paleidimą iš pataisos įstaigų reglamentuojančias Lietuvos Respublikos įstatymų nuostatas, jeigu to buvo prašoma liudijime.
+1. Kalėjimų departamentas, gavęs kitos Europos Sąjungos valstybės narės sprendimą dėl laisvės atėmimo bausmės ir Pamatinio sprendimo 2008/909/TVR 4 straipsnyje nurodytą liudijimą, per penkias darbo dienas nuo visų dokumentų gavimo dienos persiunčia juos šio įstatymo 4 straipsnio 1 dalyje nurodytam atitinkamam teismui. Kalėjimų departamentas šio įstatymo 4 straipsnio 1 dalyje nurodytam teismui taip pat pateikia informaciją apie šio įstatymo 6 straipsnyje nustatyta tvarka vykusias konsultacijas, jeigu jų buvo, ir prideda susijusių dokumentų nuorašus. Jeigu nuteistasis yra Lietuvos Respublikoje, jam išsiunčiamas kitos Europos Sąjungos valstybės narės kompetentingos institucijos parengtas standartinis pranešimas, supažindinantis su jos sprendimu perduoti vykdyti sprendimą dėl laisvės atėmimo bausmės Lietuvos Respublikai. Atlikęs šiuos veiksmus, Kalėjimų departamentas apie tai informuoja kitos Europos Sąjungos valstybės narės kompetentingą instituciją. Kitos Europos Sąjungos valstybės narės kompetentingai institucijai kartu pateikiama informacija apie lygtinį paleidimą iš pataisos įstaigų reglamentuojančias Lietuvos Respublikos įstatymų nuostatas, jeigu to buvo prašoma liudijime.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3349](../../pakeitimai/2021/XIII-3349.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24233
 
 2. Teismo pirmininkas ar jo pavaduotojas arba teismo Baudžiamųjų bylų skyriaus pirmininkas, gavę šio straipsnio 1 dalyje nurodytus dokumentus, paskiria teisėją, nagrinėsiantį šį klausimą.
 
@@ -320,13 +331,17 @@ c) jam įteikus sprendimą ir aiškiai informavus apie teisę į bylos persvarst
 
 1. Jeigu nuteistasis yra Lietuvos Respublikos teritorijoje ir yra būtina užtikrinti, kad jis liktų Lietuvos Respublikos teritorijoje tol, kol bus išspręstas klausimas ar perimti vykdyti Lietuvos Respublikoje sprendimą dėl laisvės atėmimo bausmės, prokuroro nutarimu arba ikiteisminio tyrimo teisėjo ar teismo nutartimi nuteistajam skiriama kardomoji priemonė Lietuvos Respublikos baudžiamojo proceso kodekse numatytais pagrindais, sąlygomis ir tvarka.
 
-2. Lietuvos Respublikos teisingumo ministerija, gavusi kitos Europos Sąjungos valstybės narės kompetentingos institucijos prašymą skirti nuteistajam kardomąją priemonę ir informacijos, kad nuteistasis yra Lietuvos Respublikos teritorijoje ir yra būtina skubiai užtikrinti jo dalyvavimą procese, nedelsdama persiunčia gautus dokumentus teritorinei prokuratūrai su prašymu spręsti kardomosios priemonės paskyrimo klausimą.
+2. Kalėjimų departamentas, gavęs kitos Europos Sąjungos valstybės narės kompetentingos institucijos prašymą skirti nuteistajam kardomąją priemonę ir informacijos, kad nuteistasis yra Lietuvos Respublikos teritorijoje ir yra būtina skubiai užtikrinti jo dalyvavimą procese, nedelsdamas persiunčia gautus dokumentus teritorinei prokuratūrai su prašymu spręsti kardomosios priemonės paskyrimo klausimą.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3349](../../pakeitimai/2021/XIII-3349.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24233
 
 12 straipsnis. Nuteistojo perėmimas
 
 1. Jeigu nuteistasis yra kitoje Europos Sąjungos valstybėje narėje ir įsiteisėjo Lietuvos Respublikos teismo nutartis pripažinti sprendimą dėl laisvės atėmimo bausmės, šią nutartį priėmęs teisėjas šio įstatymo 14 straipsnio 1 dalyje nustatyta tvarka kreipiasi į šio straipsnio 2 dalyje nurodytas institucijas dėl nuteistojo perėmimo iš kitos Europos Sąjungos valstybės narės.
 
-2. Nuteistojo perėmimą iš kitos Europos Sąjungos valstybės narės į Lietuvos Respubliką vykdo Viešojo saugumo tarnyba prie Lietuvos Respublikos vidaus reikalų ministerijos ir Lietuvos kriminalinės policijos biuras Lietuvos Respublikos vidaus reikalų ministro nustatyta tvarka.
+2. Nuteistojo perėmimą iš kitos Europos Sąjungos valstybės narės į Lietuvos Respubliką vykdo Viešojo saugumo tarnyba prie Lietuvos Respublikos vidaus reikalų ministerijos ir Lietuvos kriminalinės policijos biuras Lietuvos Respublikos vidaus reikalų ministro nustatyta tvarka. Perimant nuteistąjį, kuriam paskirtos priverčiamosios medicinos priemonės, dalyvauja ir priverčiamąsias medicinos priemones Lietuvos Respublikos teritorijoje vykdančios įstaigos darbuotojai Lietuvos Respublikos sveikatos apsaugos ministro nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3349](../../pakeitimai/2021/XIII-3349.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24233
 
 3. Nuteistojo perėmimas turi įvykti ne vėliau kaip per trisdešimt dienų nuo Lietuvos Respublikos teismo nutarties pripažinti sprendimą dėl laisvės atėmimo bausmės įsiteisėjimo dienos.
 
@@ -352,13 +367,18 @@ Straipsnio dalies pakeitimai:
 
 14 straipsnis. Sprendimo dėl laisvės atėmimo bausmės vykdymas Lietuvos Respublikoje ir jo teisinės pasekmės
 
-1. Įsiteisėjus Lietuvos Respublikos teismo nutarčiai pripažinti sprendimą dėl laisvės atėmimo bausmės, šią nutartį priėmęs teisėjas ne vėliau kaip per tris dienas nuo nutarties įsiteisėjimo ar bylos grąžinimo iš apeliacinės instancijos dienos surašo patvarkymą vykdyti sprendimą dėl laisvės atėmimo bausmės ir jį kartu su sprendimo dėl laisvės atėmimo bausmės ir nutarties pripažinti sprendimą dėl laisvės atėmimo bausmės nuorašais išsiunčia:
+1. Įsiteisėjus Lietuvos Respublikos teismo nutarčiai pripažinti sprendimą dėl laisvės atėmimo bausmės, šią nutartį priėmęs teisėjas ne vėliau kaip per tris dienas nuo nutarties įsiteisėjimo ar bylos grąžinimo iš apeliacinės instancijos dienos surašo patvarkymą vykdyti sprendimą dėl laisvės atėmimo bausmės ir jį kartu su sprendimo dėl laisvės atėmimo bausmės ir nutarties pripažinti sprendimą dėl laisvės atėmimo bausmės nuorašais ir gauto liudijimo kopija išsiunčia:
 
 1) jeigu nuteistasis yra kitoje Europos Sąjungos valstybėje narėje, – šio įstatymo 12 straipsnio 2 dalyje nurodytoms institucijoms;
 
 2) jeigu nuteistasis yra Lietuvos Respublikos teritorijoje, – laisvės atėmimo vietai, kurioje laikomas nuteistasis, arba policijos įstaigai, kurios veiklos teritorijoje yra nuteistojo gyvenamoji vieta.
 
-2. Šio straipsnio 1 dalyje nurodytų dokumentų nuorašai taip pat išsiunčiami sprendimo dėl laisvės atėmimo bausmės vykdymą kontroliuojančiam prokurorui ir Lietuvos Respublikos teisingumo ministerijai.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3349](../../pakeitimai/2021/XIII-3349.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24233
+
+2. Šio straipsnio 1 dalyje nurodytų dokumentų nuorašai taip pat išsiunčiami sprendimo dėl laisvės atėmimo bausmės pateikimą vykdyti kontroliuojančiam prokurorui ir Kalėjimų departamentui. Kalėjimų departamentas, kai priimamas sprendimas dėl to, kurioje bausmę vykdančioje institucijoje nuteistasis atliks bausmę, išsiunčia jai šio straipsnio 1 dalyje nurodytos nutarties ir gauto liudijimo kopiją.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3349](../../pakeitimai/2021/XIII-3349.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24233
 
 3. Jeigu nuteistasis Lietuvos Respublikos teritorijoje nerandamas, policijos įstaiga informuoja nutartį pripažinti sprendimą dėl laisvės atėmimo bausmės priėmusį teismą, kuris priima nutartį sustabdyti sprendimo dėl laisvės atėmimo bausmės vykdymą ir apie tai šio įstatymo 16 straipsnio 1 dalies 4 punkte nustatyta tvarka praneša kitos Europos Sąjungos valstybės narės kompetentingai institucijai. Nuo šio momento teisė vykdyti sprendimą dėl laisvės atėmimo bausmės sugrįžta tai Europos Sąjungos valstybei narei. Jeigu nuteistasis vėliau surandamas Lietuvos Respublikos teritorijoje, toliau sprendimas dėl laisvės atėmimo bausmės gali būti vykdomas tik gavus kitos Europos Sąjungos valstybės narės kompetentingos institucijos sutikimą.
 
@@ -424,7 +444,9 @@ Straipsnio dalies pakeitimai:
 
 2. Jeigu Lietuvos Respublikos pilietis ar nuolat Lietuvos Respublikoje gyvenantis asmuo buvo perduotas baudžiamojo persekiojimo tikslais Europos arešto orderį išdavusiai Europos Sąjungos valstybei narei su sąlyga, kad nuteistasis bus grąžintas į Lietuvos Respubliką atlikti jam paskirtą su laisvės atėmimu susijusią bausmę, dėl jo priimtas sprendimas dėl laisvės atėmimo bausmės nuteistojo pageidavimu ar Lietuvos Respublikos generalinės prokuratūros pareikalavimu perimamas vykdyti Lietuvos Respublikoje šio įstatymo nustatyta tvarka su šio straipsnio 3 dalyje numatytais ypatumais.
 
-3. Šio straipsnio 2 dalyje numatytu atveju sprendimą dėl laisvės atėmimo bausmės pripažįsta nuteistojo gyvenamosios vietos arba, kai gyvenamosios vietos neįmanoma nustatyti, Vilniaus miesto apylinkės teismas, gavęs Lietuvos Respublikos teisingumo ministerijos persiųstą kitos Europos Sąjungos valstybės narės priimtą sprendimą dėl laisvės atėmimo bausmės ir liudijimą. Teismas, priimdamas nutartį, nesprendžia, ar yra atsisakymo pripažinti sprendimą dėl laisvės atėmimo bausmės šio įstatymo 8 straipsnyje numatyti pagrindai.
+3. Šio straipsnio 2 dalyje numatytu atveju sprendimą dėl laisvės atėmimo bausmės pripažįsta nuteistojo gyvenamosios vietos apylinkės teismas arba, kai gyvenamosios vietos neįmanoma nustatyti, Vilniaus miesto apylinkės teismas, gavęs Kalėjimų departamento persiųstą kitos Europos Sąjungos valstybės narės priimtą sprendimą dėl laisvės atėmimo bausmės ir liudijimą. Teismas, priimdamas nutartį, nesprendžia, ar yra atsisakymo pripažinti sprendimą dėl laisvės atėmimo bausmės šio įstatymo 8 straipsnyje numatyti pagrindai.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3349](../../pakeitimai/2021/XIII-3349.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24233
 
 III SKYRIUS
 LIETUVOS RESPUBLIKOS TEISMŲ SPRENDIMŲ DĖL LAISVĖS ATĖMIMO BAUSMĖS PERDAVIMAS VYKDYTI KITAI EUROPOS SĄJUNGOS VALSTYBEI NAREI
@@ -439,25 +461,29 @@ LIETUVOS RESPUBLIKOS TEISMŲ SPRENDIMŲ DĖL LAISVĖS ATĖMIMO BAUSMĖS PERDAVIM
 
 3) nuosprendžiai (nutartys), kuriais (kuriomis) paskirta auklėjamojo poveikio priemonė – atidavimas į specialią auklėjimo įstaigą.
 
-2. Šio straipsnio 1 dalyje nurodytas Lietuvos Respublikos teismo sprendimas dėl laisvės atėmimo bausmės kitos Europos Sąjungos valstybės narės piliečiui, neatsižvelgiant į jo sutikimą ar nesutikimą būti perduotam, gali būti perduodamas vykdyti jo pilietybės valstybės kompetentingai institucijai, kai yra visos šios sąlygos:
+2. Šio straipsnio 1 dalyje nurodytas Lietuvos Respublikos teismo sprendimas dėl laisvės atėmimo bausmės kitos Europos Sąjungos valstybės narės piliečiui, įvertinus, ar bus sudarytos palankesnės sąlygos nuteistojo socialinei reabilitacijai jo pilietybės valstybėje, neatsižvelgiant į jo sutikimą ar nesutikimą būti perduotam, gali būti perduodamas vykdyti jo pilietybės valstybės kompetentingai institucijai, kai yra bent viena iš šių sąlygų:
 
-1) teismas pagrįstai mano, kad bausmės vykdymo perdavimas jo pilietybės valstybei sudarys palankesnes sąlygas nuteistojo socialinei reabilitacijai;
+1) šio asmens gyvenamoji vieta yra jo pilietybės valstybėje;
 
-2) šio asmens gyvenamoji vieta yra jo pilietybės valstybėje arba Migracijos departamentas prie Lietuvos Respublikos vidaus reikalų ministerijos ar Valstybės sienos apsaugos tarnyba prie Lietuvos Respublikos vidaus reikalų ministerijos yra priėmę sprendimą, kuriuo remiantis bausmę atlikęs asmuo bus įpareigotas išvykti arba išsiųstas į jo pilietybės valstybę.
-Straipsnio punkto pakeitimai:
-[Nr. XIII-1903](../../pakeitimai/2019/XIII-1903.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00887
+2) Migracijos departamentas prie Lietuvos Respublikos vidaus reikalų ministerijos ar Valstybės sienos apsaugos tarnyba prie Lietuvos Respublikos vidaus reikalų ministerijos yra priėmę sprendimą, kuriuo remiantis bausmę atlikęs asmuo bus įpareigotas išvykti arba išsiųstas į jo pilietybės valstybę.
 
-3. Šio straipsnio 1 dalyje nurodytas Lietuvos Respublikos teismo sprendimas dėl laisvės atėmimo bausmės kitos Europos Sąjungos valstybės narės piliečiui ar kitam asmeniui, turinčiam gyvenamąją vietą ar kitų glaudžių sąsajų su šia valstybe, taip pat gali būti perduodamas vykdyti šios valstybės kompetentingai institucijai, kai yra visos šios sąlygos:
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3349](../../pakeitimai/2021/XIII-3349.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24233
 
-1) teismas pagrįstai mano, kad bausmės vykdymo perdavimas kitai Europos Sąjungos valstybei narei sudarys palankesnes sąlygas nuteistojo socialinei reabilitacijai;
+3. Šio straipsnio 1 dalyje nurodytas Lietuvos Respublikos teismo sprendimas dėl laisvės atėmimo bausmės kitos Europos Sąjungos valstybės narės piliečiui ar kitam asmeniui, turinčiam gyvenamąją vietą ar kitų glaudžių sąsajų su šia valstybe, įvertinus, ar bus sudarytos palankesnės sąlygos nuteistojo socialinei reabilitacijai kitoje Europos Sąjungos valstybėje narėje, taip pat gali būti perduodamas vykdyti šios valstybės kompetentingai institucijai, kai yra visos šios sąlygos:
 
-2) nuteistasis sutinka, kad kita Europos Sąjungos valstybė narė perimtų vykdyti sprendimą dėl laisvės atėmimo bausmės;
+1) nuteistasis sutinka, kad kita Europos Sąjungos valstybė narė perimtų vykdyti sprendimą dėl laisvės atėmimo bausmės;
 
-3) kitos Europos Sąjungos valstybės narės kompetentinga institucija sutinka perimti vykdyti sprendimą dėl laisvės atėmimo bausmės.
+2) kitos Europos Sąjungos valstybės narės kompetentinga institucija sutinka perimti vykdyti sprendimą dėl laisvės atėmimo bausmės.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3349](../../pakeitimai/2021/XIII-3349.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24233
 
 4. Sprendžiant, ar kitoje Europos Sąjungos valstybėje narėje bus sudarytos palankesnės sąlygos nuteistojo socialinei reabilitacijai, šio įstatymo 21 straipsnyje nustatyta tvarka gali būti konsultuojamasi su kitos Europos Sąjungos valstybės narės kompetentinga institucija.
 
-5. Tais atvejais, kai nuteistasis pabėgo ar sugrįžo į kitą Europos Sąjungos valstybę narę dėl to, kad Lietuvos Respublikoje jam yra pradėtas baudžiamasis procesas ar buvo priimtas apkaltinamasis teismo nuosprendis, sprendimas dėl laisvės atėmimo bausmės gali būti perduodamas šiai Europos Sąjungos valstybei narei ir negavus šio straipsnio 3 dalies 2 punkte nurodyto nuteistojo sutikimo.
+5. Tais atvejais, kai nuteistasis pabėgo ar sugrįžo į kitą Europos Sąjungos valstybę narę dėl to, kad Lietuvos Respublikoje jam yra pradėtas baudžiamasis procesas ar buvo priimtas apkaltinamasis teismo nuosprendis, sprendimas dėl laisvės atėmimo bausmės gali būti perduodamas šiai Europos Sąjungos valstybei narei ir negavus šio straipsnio 3 dalies 1 punkte nurodyto nuteistojo sutikimo.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3349](../../pakeitimai/2021/XIII-3349.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24233
 
 6. Sprendimas dėl laisvės atėmimo bausmės neperduodamas vykdyti, jeigu neatliktos laisvės atėmimo bausmės dalis yra trumpesnė negu šeši mėnesiai, išskyrus atvejus, kai kitos Europos Sąjungos valstybės narės kompetentinga institucija sutinka perimti trumpesnės negu šeši mėnesiai laisvės atėmimo bausmės vykdymą.
 
@@ -473,27 +499,37 @@ Dėl Lietuvos Respublikos teismo sprendimo dėl laisvės atėmimo bausmės perda
 
 1. Jeigu bausmės vykdymo metu paaiškėja šio įstatymo 18 straipsnyje nurodytos aplinkybės, dėl kurių sprendimas dėl laisvės atėmimo bausmės gali būti perduotas vykdyti kitai Europos Sąjungos valstybei narei, bausmę (priverčiamąją medicinos priemonę ar auklėjamojo poveikio priemonę) vykdanti institucija (toliau šiame skyriuje – bausmę vykdanti institucija), savo iniciatyva arba remdamasi nuteistojo, jo šeimos nario ar jo gynėjo arba kitos Europos Sąjungos valstybės narės kompetentingos institucijos prašymu, pateikia šio įstatymo 19 straipsnio 1 punkte nurodytam teismui teikimą perduoti vykdyti kitai Europos Sąjungos valstybei narei sprendimą dėl laisvės atėmimo bausmės.
 
-2. Šio straipsnio 1 dalyje nurodytame teikime turi būti pažymėta, ar nuteistasis sutinka, kad sprendimas dėl laisvės atėmimo bausmės būtų perduotas vykdyti kitai Europos Sąjungos valstybei narei. Kartu su teikimu teismui pateikiamas užpildytas liudijimo projektas, sprendimo dėl laisvės atėmimo bausmės nuorašas, nuteistojo, jo šeimos nario ar jo gynėjo arba kitos Europos Sąjungos valstybės narės kompetentingos institucijos prašymas, duomenys, pagrindžiantys, kad kitoje Europos Sąjungos valstybėje narėje bus sudarytos palankesnės sąlygos užtikrinti nuteistojo socialinę reabilitaciją.
+2. Šio straipsnio 1 dalyje nurodytame teikime turi būti pažymėta, ar nuteistasis sutinka, kad sprendimas dėl laisvės atėmimo bausmės būtų perduotas vykdyti kitai Europos Sąjungos valstybei narei. Kartu su teikimu teismui pateikiamas užpildytas liudijimo projektas, sprendimo dėl laisvės atėmimo bausmės nuorašas, nuteistojo, jo šeimos nario ar jo gynėjo arba kitos Europos Sąjungos valstybės narės kompetentingos institucijos prašymas, informacija, pagrindžianti asmens glaudžius ryšius su kita Europos Sąjungos valstybe nare ir sudaranti prielaidą manyti, kad joje bus sudarytos palankesnės sąlygos užtikrinti nuteistojo socialinę reabilitaciją.
+
+3. Šio įstatymo 18 straipsnio 5 dalyje numatytais atvejais šio straipsnio 1 dalyje nurodytą teikimą pateikia Kalėjimų departamentas.
+
+Straipsnio pakeitimai:
+[Nr. XIII-3349](../../pakeitimai/2021/XIII-3349.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24233
 
 21 straipsnis. Konsultacijos dėl sprendimo dėl laisvės atėmimo bausmės perdavimo vykdyti kitai Europos Sąjungos valstybei narei
 
-1. Konsultacijas su kitos Europos Sąjungos valstybės narės kompetentinga institucija šio straipsnio 2 ir 3 dalyse nurodytais atvejais vykdo Lietuvos Respublikos teisingumo ministerija. Konsultacijos nevykdomos, jeigu sprendimas dėl laisvės atėmimo bausmės kitai Europos Sąjungos valstybei narei perduodamas remiantis šios valstybės kompetentingos institucijos prašymu.
+1. Konsultacijas su kitos Europos Sąjungos valstybės narės kompetentinga institucija šio straipsnio 2 ir 3 dalyse nurodytais atvejais vykdo Kalėjimų departamentas. Konsultacijos nevykdomos, jeigu sprendimas dėl laisvės atėmimo bausmės kitai Europos Sąjungos valstybei narei perduodamas remiantis šios valstybės kompetentingos institucijos prašymu.
 
-2. Šio įstatymo 18 straipsnio 3 dalies 3 punkte nurodytu atveju, kai sprendimas dėl laisvės atėmimo bausmės gali būti perduodamas vykdyti kitai Europos Sąjungos valstybei narei tik gavus jos kompetentingos institucijos sutikimą, bausmę vykdanti institucija, prieš šio įstatymo 20 straipsnio 1 dalyje nustatyta tvarka pateikdama teismui teikimą, kreipiasi į Lietuvos Respublikos teisingumo ministeriją dėl konsultacijų su kitos Europos Sąjungos valstybės narės kompetentinga institucija vykdymo.
+2. Šio įstatymo 18 straipsnio 3 dalies 2 punkte ir 6 dalyje nurodytais atvejais, kai sprendimas dėl laisvės atėmimo bausmės gali būti perduodamas vykdyti kitai Europos Sąjungos valstybei narei tik gavus jos kompetentingos institucijos sutikimą, bausmę vykdanti institucija, prieš šio įstatymo 20 straipsnio 1 dalyje nustatyta tvarka pateikdama teismui teikimą, kreipiasi į Kalėjimų departamentą dėl konsultacijų su kitos Europos Sąjungos valstybės narės kompetentinga institucija vykdymo.
 
-3. Jeigu teismui nagrinėjant šio įstatymo 20 straipsnio 1 dalyje nurodytą teikimą kyla abejonių, ar sprendimo dėl laisvės atėmimo bausmės vykdymo perdavimas kitai Europos Sąjungos valstybės narei sudarys palankesnes sąlygas nuteistojo socialinei reabilitacijai, teismas gali kreiptis į Lietuvos Respublikos teisingumo ministeriją dėl konsultacijų su kitos Europos Sąjungos valstybės narės kompetentinga institucija vykdymo.
+3. Jeigu teismui nagrinėjant šio įstatymo 20 straipsnio 1 dalyje nurodytą teikimą kyla abejonių, ar sprendimo dėl laisvės atėmimo bausmės vykdymo perdavimas kitai Europos Sąjungos valstybei narei sudarys palankesnes sąlygas nuteistojo socialinei reabilitacijai, teismas gali kreiptis į Kalėjimų departamentą dėl konsultacijų su kitos Europos Sąjungos valstybės narės kompetentinga institucija vykdymo.
 
-4. Kartu su kreipimusi Lietuvos Respublikos teisingumo ministerijai pateikiami šio įstatymo 20 straipsnyje nurodyti dokumentai.
+4. Kartu su kreipimusi Kalėjimų departamentui pateikiami šio įstatymo 20 straipsnyje nurodyti dokumentai.
 
-5. Lietuvos Respublikos teisingumo ministerija, konsultuodamasi su kitos Europos Sąjungos valstybės narės kompetentinga institucija, jai pateikia duomenis, pagrindžiančius, kad šioje valstybėje būtų sudarytos palankesnės sąlygos užtikrinti nuteistojo socialinę reabilitaciją. Gavusi kitos Europos Sąjungos valstybės narės kompetentingos institucijos atsakymą, Lietuvos Respublikos teisingumo ministerija informaciją apie konsultacijų rezultatus perduoda bausmę vykdančiai institucijai ar teismui.
+5. Kalėjimų departamentas, konsultuodamasis su kitos Europos Sąjungos valstybės narės kompetentinga institucija, jai pateikia informaciją, pagrindžiančią, kad šioje valstybėje būtų sudarytos palankesnės sąlygos užtikrinti nuteistojo socialinę reabilitaciją. Gavęs kitos Europos Sąjungos valstybės narės kompetentingos institucijos atsakymą, Kalėjimų departamentas informaciją apie konsultacijų rezultatus perduoda bausmę vykdančiai institucijai ar teismui.
 
 6. Jeigu negaunamas šio įstatymo 21 straipsnio 2 dalyje nurodytas kitos Europos Sąjungos valstybės narės kompetentingos institucijos sutikimas perimti vykdyti sprendimą dėl laisvės atėmimo bausmės, bausmę vykdanti institucija palieka šį klausimą nenagrinėtą ir apie tai informuoja nuteistąjį, jo šeimos narį ar jo gynėją.
 
-7. Kai konsultacijos šiame straipsnyje nustatyta tvarka nebuvo vykdomos, o kitos Europos Sąjungos valstybės narės kompetentinga institucija pagrįstą nuomonę, kad nėra tikslinga jai perduoti vykdyti sprendimą dėl laisvės atėmimo bausmės, pateikia po to, kai jai buvo perduoti šio įstatymo 23 straipsnio 1 dalyje nurodyti dokumentai, teismas, pasikonsultavęs su Lietuvos Respublikos teisingumo ministerija, įvertina pagrįstą nuomonę ir gali nuspręsti priimti nutartį atšaukti nutartį perduoti vykdyti sprendimą dėl laisvės atėmimo bausmės šiai valstybei. Pagrįsta nuomonė išnagrinėjama ir apie priimtą sprendimą kitos Europos Sąjungos valstybės narės kompetentinga institucija informuojama ne vėliau kaip per dešimt darbo dienų nuo pagrįstos nuomonės gavimo teisme dienos.
+7. Kai konsultacijos šiame straipsnyje nustatyta tvarka nebuvo vykdomos, o kitos Europos Sąjungos valstybės narės kompetentinga institucija pagrįstą nuomonę, kad nėra tikslinga jai perduoti vykdyti sprendimą dėl laisvės atėmimo bausmės, pateikia po to, kai jai buvo perduoti šio įstatymo 23 straipsnio 1 dalyje nurodyti dokumentai, teismas įvertina pagrįstą nuomonę ir gali nuspręsti priimti nutartį atšaukti nutartį perduoti vykdyti sprendimą dėl laisvės atėmimo bausmės šiai valstybei. Pagrįsta nuomonė išnagrinėjama ir apie priimtą sprendimą kitos Europos Sąjungos valstybės narės kompetentinga institucija informuojama ne vėliau kaip per dešimt darbo dienų nuo pagrįstos nuomonės gavimo teisme dienos.
+
+Straipsnio pakeitimai:
+[Nr. XIII-3349](../../pakeitimai/2021/XIII-3349.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24233
 
 22 straipsnis. Sprendimo perduoti kitai Europos Sąjungos valstybei narei vykdyti sprendimą dėl laisvės atėmimo bausmės priėmimas
 
-1. Teismas, gavęs šio įstatymo 20 straipsnio 1 dalyje nurodytą teikimą, rengia teismo posėdį. Į teismo posėdį teismas šaukia prokurorą, nuteistąjį, jeigu jis yra Lietuvos Respublikos teritorijoje, jo gynėją, bausmę vykdančios institucijos atstovą, tačiau šių asmenų nedalyvavimas klausimo nagrinėjimo nesustabdo, jeigu teismas nepripažįsta, kad jiems dalyvauti būtina.
+1. Teismas, gavęs šio įstatymo 20 straipsnio 1 dalyje nurodytą teikimą, per keturiolika dienų surengia teismo posėdį. Į teismo posėdį teismas šaukia prokurorą, nuteistąjį, jeigu jis yra Lietuvos Respublikos teritorijoje, jo gynėją, bausmę vykdančios institucijos atstovą, tačiau šių asmenų nedalyvavimas klausimo nagrinėjimo nesustabdo, jeigu teismas nepripažįsta, kad jiems dalyvauti būtina.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3349](../../pakeitimai/2021/XIII-3349.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24233
 
 2. Klausimo nagrinėjimas pradedamas posėdžio pirmininko pranešimu. Po to teismas išklauso į posėdį atvykusius asmenis. Teismas nuteistajam išaiškina sprendimo dėl laisvės atėmimo bausmės perdavimo vykdyti kitai Europos Sąjungos valstybei narei teisines pasekmes ir sudaro galimybę žodžiu ar raštu pareikšti savo nuomonę. Jeigu nuteistasis išreiškė savo nuomonę žodžiu, jo nuomonė įrašoma į posėdžio protokolą.
 
@@ -505,7 +541,9 @@ Dėl Lietuvos Respublikos teismo sprendimo dėl laisvės atėmimo bausmės perda
 
 4. Priėmęs nutartį, teismas ją paskelbia nuteistajam ar jo gynėjui, bausmę vykdančios institucijos atstovui ir prokurorui, kuriems taip pat įteikiami šios nutarties nuorašai. Posėdyje nedalyvavusiems asmenims teismas nedelsdamas, ne vėliau kaip kitą darbo dieną, išsiunčia šios nutarties nuorašą.
 
-5. Šio straipsnio 3 dalyje nurodytas nutartis nuteistasis ar jo gynėjas, bausmę vykdanti institucija ir prokuroras gali skųsti Lietuvos Respublikos baudžiamojo proceso kodekso 364 straipsnyje nustatyta tvarka. Jeigu sprendimu dėl laisvės atėmimo bausmės buvo paskirta priverčiamoji medicinos priemonė, šio straipsnio 3 dalyje nurodytos teismo nutartys skundžiamos pagal Lietuvos Respublikos baudžiamojo proceso kodekso 405 straipsnio 6 dalies nuostatas.
+5. Šio straipsnio 3 dalyje nurodytas nutartis nuteistasis ar jo gynėjas, bausmę vykdanti institucija, Kalėjimų departamentas šio įstatymo 20 straipsnio 3 dalyje nurodytais atvejais ir prokuroras gali skųsti Lietuvos Respublikos baudžiamojo proceso kodekso 364 straipsnyje nustatyta tvarka. Jeigu sprendimu dėl laisvės atėmimo bausmės buvo paskirta priverčiamoji medicinos priemonė, šio straipsnio 3 dalyje nurodytos teismo nutartys skundžiamos pagal Lietuvos Respublikos baudžiamojo proceso kodekso 405 straipsnio 6 dalies nuostatas.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3349](../../pakeitimai/2021/XIII-3349.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24233
 
 23 straipsnis. Sprendimo dėl laisvės atėmimo bausmės perdavimas vykdyti kitos Europos Sąjungos valstybės narės kompetentingai institucijai
 
@@ -513,7 +551,9 @@ Dėl Lietuvos Respublikos teismo sprendimo dėl laisvės atėmimo bausmės perda
 
 2. Teismas, pildydamas šio straipsnio 1 dalyje nurodytus liudijimą ir standartinį pranešimą, naudoja Lietuvos Respublikos teisingumo ministro patvirtintas pavyzdines formas.
 
-3. Iškilus sunkumų dėl kitos Europos Sąjungos valstybės narės kompetentingos institucijos nustatymo, teismas gali konsultuotis su Lietuvos Respublikos teisingumo ministerija, kuri išsiunčia visas būtinas užklausas, taip pat per Europos teisminio tinklo kontaktinius asmenis, kad gautų informaciją iš kitos Europos Sąjungos valstybės narės. Visas tolesnis susirašinėjimas tarp Lietuvos Respublikos teismo ir kitos Europos Sąjungos valstybės narės kompetentingos institucijos vyksta tiesiogiai.
+3. Iškilus sunkumų dėl kitos Europos Sąjungos valstybės narės kompetentingos institucijos nustatymo, teismas gali konsultuotis per Europos teisminio tinklo kontaktinius asmenis, kad gautų informaciją iš kitos Europos Sąjungos valstybės narės. Nepavykus gauti reikiamos informacijos, teismas gali konsultuotis su Lietuvos Respublikos teisingumo ministerija (ši išsiunčia visas būtinas užklausas). Visas tolesnis susirašinėjimas tarp Lietuvos Respublikos teismo ir kitos Europos Sąjungos valstybės narės kompetentingos institucijos vyksta tiesiogiai.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3349](../../pakeitimai/2021/XIII-3349.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24233
 
 4. Sprendimas dėl laisvės atėmimo bausmės ir liudijimas kitos Europos Sąjungos valstybės narės kompetentingai institucijai perduodami bet kokiu būdu, leidžiančiu pateikti rašytinį dokumentą, kai kita Europos Sąjungos valstybė narė gali nustatyti dokumentų autentiškumą. Dokumentus vienu metu galima perduoti tik vienai Europos Sąjungos valstybei narei.
 
@@ -529,13 +569,17 @@ Dėl Lietuvos Respublikos teismo sprendimo dėl laisvės atėmimo bausmės perda
 
 24 straipsnis. Nuteistojo perdavimas ir sprendimo dėl laisvės atėmimo bausmės perdavimo vykdyti kitai Europos Sąjungos valstybei narei teisinės pasekmės
 
-1. Teismas, gavęs kitos Europos Sąjungos valstybės narės kompetentingos institucijos pranešimą, kad yra priimtas sprendimas pripažinti ir vykdyti sprendimą dėl laisvės atėmimo bausmės, apie gautą pranešimą informuoja nuteistąjį, bausmę vykdančią instituciją, Lietuvos Respublikos teisingumo ministeriją, taip pat šio įstatymo 12 straipsnio 2 dalyje nurodytas institucijas, jeigu nuteistasis yra Lietuvos Respublikos teritorijoje. Šio įstatymo 23 straipsnio 7 dalyje nurodytais atvejais pirmiau įvertinama gauta informacija apie sprendimą dėl laisvės atėmimo bausmės vykdančios Europos Sąjungos valstybės narės teisės aktus, reglamentuojančius ankstyvą paleidimą iš laisvės atėmimo vietos.
+1. Teismas, gavęs kitos Europos Sąjungos valstybės narės kompetentingos institucijos pranešimą, kad yra priimtas sprendimas pripažinti ir vykdyti sprendimą dėl laisvės atėmimo bausmės, apie gautą pranešimą informuoja nuteistąjį, bausmę vykdančią instituciją, Kalėjimų departamentą, taip pat šio įstatymo 12 straipsnio 2 dalyje nurodytas institucijas, jeigu nuteistasis yra Lietuvos Respublikos teritorijoje. Šio įstatymo 23 straipsnio 7 dalyje nurodytais atvejais pirmiau įvertinama gauta informacija apie sprendimą dėl laisvės atėmimo bausmės vykdančios Europos Sąjungos valstybės narės teisės aktus, reglamentuojančius ankstyvą paleidimą iš laisvės atėmimo vietos.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3349](../../pakeitimai/2021/XIII-3349.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24233
 
 2. Nuteistojo, esančio Lietuvos Respublikos teritorijoje, perdavimas sprendimą dėl laisvės atėmimo bausmės vykdančiai Europos Sąjungos valstybei narei organizuojamas pagal šio įstatymo 12 straipsnio 3 ir 4 dalių nuostatas.
 
 3. Visos išlaidos, susijusios su tolesniu sprendimo dėl laisvės atėmimo bausmės vykdymu, tenka kitai Europos Sąjungos valstybei narei, išskyrus nuteistojo pristatymo į šios valstybės teritoriją išlaidas, kurios apmokamos iš Lietuvos Respublikos valstybės biudžeto lėšų.
 
-4. Jeigu perduodant nuteistąjį į sprendimą dėl laisvės atėmimo bausmės vykdysiančią Europos Sąjungos valstybę narę yra būtina gauti trečios valstybės – kitos Europos Sąjungos valstybės narės – leidimą vežti nuteistąjį tranzitu per šios valstybės teritoriją, prašymą dėl tokio leidimo pateikia Lietuvos Respublikos teisingumo ministerija. Kartu pateikiamas liudijimo nuorašas su vertimu į šios valstybės valstybinę kalbą arba į kitą kalbą, jeigu ši valstybė yra nurodžiusi, kad ji pripažins vertimą į vieną ar daugiau kitų Europos Sąjungos valstybių narių oficialiųjų kalbų. Liudijimo vertimo tikslumą užtikrina Lietuvos Respublikos teisingumo ministerija. Vykstant oro transportu, nenumatyto nusileidimo atveju informacija, reikalinga sutikimui dėl tranzito gauti, privalo būti pateikta per 72 valandas. Jeigu kita Europos Sąjungos valstybė narė informuoja, kad dėl nuteistojo anksčiau padarytos veikos vežant tranzitu jis gali būti sulaikytas ar kitaip persekiojamas toje valstybėje, Lietuvos Respublikos teisingumo ministerija įvertina, ar nėra tikslinga atsiimti tranzito prašymą.
+4. Jeigu perduodant nuteistąjį į sprendimą dėl laisvės atėmimo bausmės vykdysiančią Europos Sąjungos valstybę narę yra būtina gauti trečios valstybės – kitos Europos Sąjungos valstybės narės – leidimą vežti nuteistąjį tranzitu per šios valstybės teritoriją, prašymą dėl tokio leidimo pateikia Lietuvos Respublikos teisingumo ministerija. Kartu pateikiamas liudijimo nuorašas su vertimu į šios valstybės valstybinę kalbą arba į kitą kalbą, jeigu ši valstybė yra nurodžiusi, kad ji pripažins vertimą į vieną ar daugiau kitų Europos Sąjungos valstybių narių oficialiųjų kalbų. Liudijimo vertimą užtikrina Lietuvos Respublikos teisingumo ministerija. Vykstant oro transportu, nenumatyto nusileidimo atveju informacija, reikalinga sutikimui dėl tranzito gauti, privalo būti pateikta per 72 valandas. Jeigu kita Europos Sąjungos valstybė narė informuoja, kad dėl nuteistojo anksčiau padarytos veikos vežant tranzitu jis gali būti sulaikytas ar kitaip persekiojamas toje valstybėje, Lietuvos Respublikos teisingumo ministerija įvertina, ar nėra tikslinga atsiimti tranzito prašymą.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3349](../../pakeitimai/2021/XIII-3349.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24233
 
 5. Perdavus nuteistąjį kitai Europos Sąjungos valstybei narei, sprendimo dėl laisvės atėmimo bausmės vykdymas Lietuvos Respublikoje nutraukiamas, išskyrus šio straipsnio 8 ir 9 dalyse numatytus atvejus.
 
@@ -543,9 +587,22 @@ Dėl Lietuvos Respublikos teismo sprendimo dėl laisvės atėmimo bausmės perda
 
 7. Nuteistasis, kuriam paskirta laisvės atėmimo bausmė ar kita su laisvės atėmimu susijusi priemonė yra perduota vykdyti kitai Europos Sąjungos valstybei narei, nuo jos atlikimo malonės ar amnestijos tvarka gali būti atleistas tiek pagal Lietuvos Respublikos įstatymus, tiek pagal kitos Europos Sąjungos valstybės narės nacionalinę teisę.
 
-8. Jeigu sprendimo dėl laisvės atėmimo bausmės vykdymo kitoje Europos Sąjungos valstybėje narėje metu paaiškėja, kad nuteistasis yra Lietuvos Respublikos teismo nuosprendžiu išteisinamas, jam pakeičiama bausmė, nuteistasis yra atleidžiamas nuo baudžiamosios atsakomybės ar bausmės arba dėl kitų priežasčių sprendimas dėl laisvės atėmimo bausmės tampa nevykdytinu, bausmę vykdanti institucija nedelsdama apie tai informuoja sprendimą dėl laisvės atėmimo bausmės vykdančios Europos Sąjungos valstybės narės kompetentingą instituciją.
+8. Jeigu vykdant sprendimą dėl laisvės atėmimo bausmės kitoje Europos Sąjungos valstybėje narėje paaiškėja, kad nuteistasis yra Lietuvos Respublikos teismo nuosprendžiu išteisinamas, jam pakeičiama bausmė, nuteistasis yra atleidžiamas nuo baudžiamosios atsakomybės ar bausmės arba dėl kitų priežasčių sprendimas dėl laisvės atėmimo bausmės tampa nevykdytinas, bausmę vykdanti institucija arba Kalėjimų departamentas šio įstatymo 20 straipsnio 3 dalyje nurodytais atvejais nedelsdami apie tai informuoja sprendimą dėl laisvės atėmimo bausmės vykdančios Europos Sąjungos valstybės narės kompetentingą instituciją.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3349](../../pakeitimai/2021/XIII-3349.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24233
 
-9. Jeigu sprendimą dėl laisvės atėmimo bausmės vykdančios Europos Sąjungos valstybės narės kompetentinga institucija informuoja, kad nuteistasis pabėgo iš laisvės atėmimo vietos ar kitaip nerandamas jos teritorijoje ir dėl to ji negali vykdyti sprendimo dėl laisvės atėmimo bausmės, bausmę vykdanti institucija nedelsdama kreipiasi į nutartį perduoti vykdyti sprendimą dėl laisvės atėmimo bausmės kitai Europos Sąjungos valstybei narei priėmusį teismą su teikimu sustabdyti šios nutarties galiojimą. Lietuvos Respublikos kompetentingos institucijos atgauna sprendimo dėl laisvės atėmimo bausmės vykdymo teises nuo Lietuvos Respublikos teismo nutarties sustabdyti nutarties perduoti vykdyti sprendimą dėl laisvės atėmimo bausmės kitai Europos Sąjungos valstybei narei galiojimą priėmimo dienos. Jeigu kitos Europos Sąjungos valstybės narės kompetentinga institucija vėliau informuoja, kad nuteistasis buvo surastas tos valstybės teritorijoje ir ji gali toliau vykdyti sprendimą dėl laisvės atėmimo bausmės, bausmę vykdanti institucija nedelsdama, bet ne vėliau kaip per tris darbo dienas, kreipiasi į teismą su teikimu atšaukti nutarties perduoti vykdyti sprendimą dėl laisvės atėmimo bausmės kitai Europos Sąjungos valstybei narei galiojimo sustabdymą. Jeigu teismas sutinka tęsti sprendimo dėl laisvės atėmimo bausmės vykdymą kitoje Europos Sąjungos valstybėje narėje ir atšaukia nutarties perduoti vykdyti sprendimą dėl laisvės atėmimo bausmės kitai Europos Sąjungos valstybei narei galiojimo sustabdymą, apie tai nedelsiant, bet ne vėliau kaip kitą darbo dieną, informuojama kitos Europos Sąjungos valstybės narės kompetentinga institucija.
+9. Jeigu sprendimą dėl laisvės atėmimo bausmės vykdančios Europos Sąjungos valstybės narės kompetentinga institucija informuoja, kad nuteistasis pabėgo iš laisvės atėmimo vietos ar kitaip nerandamas jos teritorijoje ir dėl to ji negali vykdyti sprendimo dėl laisvės atėmimo bausmės, bausmę vykdanti institucija arba Kalėjimų departamentas šio įstatymo 20 straipsnio 3 dalyje nurodytais atvejais nedelsdami kreipiasi į nutartį perduoti vykdyti sprendimą dėl laisvės atėmimo bausmės kitai Europos Sąjungos valstybei narei priėmusį teismą su teikimu sustabdyti šios nutarties galiojimą. Lietuvos Respublikos kompetentingos institucijos atgauna sprendimo dėl laisvės atėmimo bausmės vykdymo teises nuo Lietuvos Respublikos teismo nutarties sustabdyti nutarties perduoti vykdyti sprendimą dėl laisvės atėmimo bausmės kitai Europos Sąjungos valstybei narei galiojimą priėmimo dienos. Jeigu kitos Europos Sąjungos valstybės narės kompetentinga institucija vėliau informuoja, kad nuteistasis buvo rastas tos valstybės teritorijoje ir ji gali toliau vykdyti sprendimą dėl laisvės atėmimo bausmės, bausmę vykdanti institucija arba Kalėjimų departamentas šio įstatymo 20 straipsnio 3 dalyje numatytais atvejais nedelsdami, bet ne vėliau kaip per tris darbo dienas, kreipiasi į teismą su teikimu atšaukti nutarties perduoti vykdyti sprendimą dėl laisvės atėmimo bausmės kitai Europos Sąjungos valstybei narei galiojimo sustabdymą. Jeigu teismas sutinka tęsti sprendimo dėl laisvės atėmimo bausmės vykdymą kitoje Europos Sąjungos valstybėje narėje ir atšaukia nutarties perduoti vykdyti sprendimą dėl laisvės atėmimo bausmės kitai Europos Sąjungos valstybei narei galiojimo sustabdymą, apie tai nedelsiant, bet ne vėliau kaip kitą darbo dieną, informuojama kitos Europos Sąjungos valstybės narės kompetentinga institucija.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3349](../../pakeitimai/2021/XIII-3349.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24233
+
+241 straipsnis. Sprendimo dėl laisvės atėmimo bausmės perdavimo vykdyti kitai Europos Sąjungos valstybei narei ypatumai, susiję su Europos arešto orderio vykdymu
+
+1. Jeigu kitos Europos Sąjungos valstybės narės pilietis ar nuolat joje gyvenantis asmuo buvo perduotas baudžiamojo persekiojimo tikslais Europos arešto orderį išdavusiai Lietuvos Respublikai su sąlyga, kad nuteistasis bus grąžintas į jį perdavusią Europos Sąjungos valstybę narę atlikti jam paskirtos su laisvės atėmimu susijusios bausmės, priimtas sprendimas dėl laisvės atėmimo bausmės perduodamas vykdyti jį perdavusiai Europos Sąjungos valstybei narei šio įstatymo nustatyta tvarka, įskaitant šio straipsnio 2 dalyje numatytus ypatumus.
+
+2. Šio straipsnio 1 dalyje nurodytu atveju dėl Lietuvos Respublikos teismo sprendimo dėl laisvės atėmimo bausmės perdavimo vykdyti kitai Europos Sąjungos valstybei narei sprendžia sprendimą dėl laisvės atėmimo bausmės priėmęs Lietuvos Respublikos teismas. Teismas, priimdamas nutartį, nesprendžia, ar yra šio įstatymo 18 straipsnyje numatytos sąlygos perduoti vykdyti sprendimą dėl laisvės atėmimo bausmės kitai Europos Sąjungos valstybei narei.
+
+Papildyta straipsniu:
+[Nr. XIII-3349](../../pakeitimai/2021/XIII-3349.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24233
 
 IV SKYRIUS
 SPRENDIMŲ DĖL SU LAISVĖS ATĖMIMU NESUSIJUSIOS BAUSMĖS AR SPRENDIMŲ DĖL PROBACIJOS PRIPAŽINIMAS IR VYKDYMAS LIETUVOS RESPUBLIKOJE
@@ -590,7 +647,9 @@ SPRENDIMŲ DĖL SU LAISVĖS ATĖMIMU NESUSIJUSIOS BAUSMĖS AR SPRENDIMŲ DĖL PR
 
 2) jeigu nuteistasis neturi gyvenamosios vietos Lietuvos Respublikoje, – Vilniaus miesto apylinkės teismas.
 
-2. Teismo pirmininkas ar jo pavaduotojas arba teismo Baudžiamųjų bylų skyriaus pirmininkas, gavęs kitos Europos Sąjungos valstybės narės kompetentingos institucijos priimtą sprendimą dėl su laisvės atėmimu nesusijusios bausmės ar sprendimą dėl probacijos bei 2008 m. lapkričio 27 d. Tarybos pamatinio sprendimo 2008/947/TVR dėl teismo sprendimų ir sprendimų dėl lygtinio nuteisimo tarpusavio pripažinimo principo taikymo siekiant užtikrinti lygtinio atleidimo priemonių ir alternatyvių sankcijų priežiūrą (toliau – Tarybos pamatinis sprendimas 2008/947/TVR) 6 straipsnyje nurodytą liudijimą, paskiria teisėją, nagrinėsiantį šį klausimą.
+2. Teismo pirmininkas ar jo pavaduotojas arba teismo Baudžiamųjų bylų skyriaus pirmininkas, gavęs kitos Europos Sąjungos valstybės narės kompetentingos institucijos priimtą sprendimą dėl su laisvės atėmimu nesusijusios bausmės ar sprendimą dėl probacijos bei Pamatinio sprendimo 2008/947/TVR 6 straipsnyje nurodytą liudijimą, paskiria teisėją, nagrinėsiantį šį klausimą.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3349](../../pakeitimai/2021/XIII-3349.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24233
 
 3. Paskirtojo teisėjo nurodymu nuteistajam, jo gynėjui, prokurorui ir probacijos tarnybai pranešama apie klausimo nagrinėjimo laiką ir pasiūloma pateikti atsiliepimus dėl sprendimo pripažinimo. Probacijos tarnybos atsiliepimas, kuriame ji pateikia siūlymus dėl alternatyviosios bausmės ar probacijos priemonės suderinimo su Lietuvos Respublikos baudžiamaisiais ir bausmių vykdymo įstatymais šio įstatymo 28 straipsnyje nustatyta tvarka, yra privalomas. Nuteistasis, jo gynėjas, prokuroras ir probacijos tarnybos atstovas į teismo posėdį nešaukiami.
 
@@ -789,7 +848,9 @@ LIETUVOS RESPUBLIKOS TEISMŲ SPRENDIMŲ DĖL SU LAISVĖS ATĖMIMU NESUSIJUSIOS B
 
 2. Gavusi teismo pranešimą, probacijos tarnyba nedelsdama nutraukia alternatyviosios bausmės ar probacijos priemonės vykdymą, išskyrus šio straipsnio 3 ir 4 dalyse numatytus atvejus.
 
-3. Jeigu kita Europos Sąjungos valstybė narė Europos Sąjungos Tarybos generaliniam sekretoriatui yra pateikusi Tarybos pamatinio sprendimo 2008/947/TVR 14 straipsnio 3 dalyje nurodytą pareiškimą, probacijos tarnyba ir teismas ex officio išlaiko įgaliojimus, susijusius su bausmės vykdymo atidėjimo ar lygtinio paleidimo iš pataisos įstaigos panaikinimu ir nuteistojo pasiuntimu atlikti likusią laisvės atėmimo bausmės dalį, ta apimtimi ir tais atvejais, dėl kurių kita Europos Sąjungos valstybė narė šiuo pareiškimu atsisakė tokių įgaliojimų.
+3. Jeigu kita Europos Sąjungos valstybė narė Europos Sąjungos Tarybos generaliniam sekretoriatui yra pateikusi Pamatinio sprendimo 2008/947/TVR 14 straipsnio 3 dalyje nurodytą pareiškimą, probacijos tarnyba ir teismas ex officio išlaiko įgaliojimus, susijusius su bausmės vykdymo atidėjimo ar lygtinio paleidimo iš pataisos įstaigos panaikinimu ir nuteistojo pasiuntimu atlikti likusią laisvės atėmimo bausmės dalį, ta apimtimi ir tais atvejais, dėl kurių kita Europos Sąjungos valstybė narė šiuo pareiškimu atsisakė tokių įgaliojimų.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3349](../../pakeitimai/2021/XIII-3349.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24233
 
 4. Jeigu kitos Europos Sąjungos valstybės narės kompetentinga institucija informuoja teismą, kad nustatė vieną ar kelis pagrindus, dėl kurių ji galėtų atsisakyti pripažinti ir vykdyti sprendimą dėl su laisvės atėmimu nesusijusios bausmės ar sprendimą dėl probacijos, tačiau galėtų sutikti perimti alternatyviosios bausmės ar probacijos priemonės priežiūrą, išskyrus įgaliojimus, susijusius su alternatyviosios bausmės ar probacijos priemonės pakeitimu, bausmės vykdymo atidėjimo ar lygtinio paleidimo iš pataisos įstaigos panaikinimu ir nuteistojo pasiuntimu atlikti likusią laisvės atėmimo bausmės dalį, sprendimą dėl su laisvės atėmimu nesusijusios bausmės ar sprendimą dėl probacijos kitai Europos Sąjungos valstybei narei perdavęs vykdyti teismas gali duoti sutikimą šios valstybės narės kompetentingai institucijai dėl alternatyviosios bausmės ar probacijos priemonės priežiūros perdavimo šiai valstybei narei tokiomis sąlygomis. Tokiu atveju probacijos tarnyba ir teismas ex officio išlaiko įgaliojimus, susijusius su alternatyviosios bausmės ar probacijos priemonės pakeitimu, bausmės vykdymo atidėjimo ar lygtinio paleidimo iš pataisos įstaigos panaikinimu ir nuteistojo pasiuntimu atlikti likusią laisvės atėmimo bausmės dalį, ta apimtimi, kiek kita Europos Sąjungos valstybė narė atsisakė šių įgaliojimų. Teismas apie alternatyviosios bausmės ar probacijos priemonės perdavimo vykdyti kitai Europos Sąjungos valstybei narei sąlygas nedelsdamas informuoja nuteistąjį, jeigu jis yra Lietuvos Respublikoje, ir probacijos tarnybą.
 
@@ -925,7 +986,9 @@ LIETUVOS RESPUBLIKOJE PASKIRTŲ TAM TIKRŲ RŪŠIŲ KARDOMŲJŲ PRIEMONIŲ AR KI
 
 3. Įtariamojo, kaltinamojo ar nuteistojo prašymu kardomoji priemonė gali būti perduota vykdyti ir kitai Europos Sąjungos valstybei narei, jeigu šios valstybės narės kompetentinga institucija sutinka su tokiu perdavimu.
 
-4. Sprendžiant dėl kardomosios priemonės perdavimo vykdyti kitai Europos Sąjungos valstybei narei, turi būti įvertinama, ar jos vykdymo šioje valstybėje narėje metu bus užtikrinta kardomosios priemonės paskirtis, taip pat atsižvelgiama į šios valstybės narės pateiktą pareiškimą pagal Tarybos pamatinio sprendimo 2009/829/TVR 8 straipsnio 2 dalį.
+4. Sprendžiant dėl kardomosios priemonės perdavimo vykdyti kitai Europos Sąjungos valstybei narei, turi būti įvertinama, ar jos vykdymo šioje valstybėje narėje metu bus užtikrinta kardomosios priemonės paskirtis, taip pat atsižvelgiama į šios valstybės narės pateiktą pareiškimą pagal Pamatinio sprendimo 2009/829/TVR 8 straipsnio 2 dalį.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3349](../../pakeitimai/2021/XIII-3349.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24233
 
 44 straipsnis. Sprendimo dėl kardomosios priemonės perdavimo vykdyti kitai Europos Sąjungos valstybei narei priėmimo ir priežiūros tvarka
 
@@ -1104,9 +1167,13 @@ Straipsnio dalies pakeitimai:
 
 1) yra pagrindas manyti, kad Europos tyrimo orderio vykdymas pažeistų pagrindines žmogaus teises ir (ar) laisves;
 
-2) Europos tyrimo orderis išduotas dėl veikos, kuri pagal Lietuvos Respublikos baudžiamąjį kodeksą nelaikoma nusikaltimu ar baudžiamuoju nusižengimu, išskyrus atvejus, kai Europos tyrimo orderis išduotas dėl 2014 m. balandžio 3 d. Europos Parlamento ir Tarybos direktyvos 2014/41/ES dėl Europos tyrimo orderio baudžiamosiose bylose D priede nurodytos nusikalstamos veikos ir Europos tyrimo orderį išdavusios valstybės baudžiamieji įstatymai už šią nusikalstamą veiką nustato ne mažesnę negu trejų metų su laisvės atėmimu susijusią bausmę;
+2) Europos tyrimo orderis išduotas dėl veikos, kuri pagal Lietuvos Respublikos baudžiamąjį kodeksą nelaikoma nusikaltimu ar baudžiamuoju nusižengimu, išskyrus atvejus, kai Europos tyrimo orderis išduotas dėl Direktyvos 2014/41/ES D priede nurodytos nusikalstamos veikos ir Europos tyrimo orderį išdavusios valstybės baudžiamieji įstatymai už šią nusikalstamą veiką nustato ne mažesnę negu trejų metų su laisvės atėmimu susijusią bausmę;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-3349](../../pakeitimai/2021/XIII-3349.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24233
 
-3) Europos tyrimo orderis išduotas 2014 m. balandžio 3 d. Europos Parlamento ir Tarybos direktyvos 2014/41/ES dėl Europos tyrimo orderio baudžiamosiose bylose 4 straipsnio b ir c punktuose nurodyto proceso metu;
+3) Europos tyrimo orderis išduotas Direktyvos 2014/41/ES 4 straipsnio b ir c punktuose nurodyto proceso metu;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-3349](../../pakeitimai/2021/XIII-3349.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24233
 
 4) Europos tyrimo orderio pripažinimas ir vykdymas pažeistų ne bis in idem principą;
 
@@ -1120,7 +1187,9 @@ Straipsnio dalies pakeitimai:
 
 9) Europos tyrimo orderyje nurodyti proceso veiksmai neatitinka Lietuvos Respublikos baudžiamojo proceso kodekso 97 straipsnyje, Lietuvos Respublikos baudžiamojo proceso kodekso XII, XIV ir XXI skyriuose ir šiame šio įstatymo skyriuje nurodytų proceso veiksmų arba jų atlikimas nebūtų leidžiamas Lietuvos Respublikoje vykstančiame baudžiamajame procese dėl analogiškos nusikalstamos veikos;
 
-10) Europos tyrimo orderį išdavė kita negu 2014 m. balandžio 3 d. Europos Parlamento ir Tarybos direktyvos 2014/41/ES dėl Europos tyrimo orderio baudžiamosiose bylose 2 straipsnio c punkte nurodyta institucija arba Europos tyrimo orderis nebuvo kompetentingos institucijos patvirtintas, kaip numatyta 2014 m. balandžio 3 d. Europos Parlamento ir Tarybos direktyvos 2014/41/ES dėl Europos tyrimo orderio baudžiamosiose bylose 2 straipsnio c punkto ii papunktyje;
+10) Europos tyrimo orderį išdavė kita negu Direktyvos 2014/41/ES 2 straipsnio c punkte nurodyta institucija arba Europos tyrimo orderis nebuvo kompetentingos institucijos patvirtintas, kaip numatyta Direktyvos 2014/41/ES 2 straipsnio c punkto ii papunktyje;
+Straipsnio punkto pakeitimai:
+[Nr. XIII-3349](../../pakeitimai/2021/XIII-3349.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24233
 
 11) Europos tyrimo orderis išduotas, kad suimtas arba su laisvės atėmimu susijusią bausmę atliekantis asmuo būtų laikinai perduotas iš Lietuvos Respublikos, ir dėl perdavimo galėtų pailgėti suėmimo ar su laisvės atėmimu susijusios bausmės trukmė;
 
@@ -1415,7 +1484,9 @@ Straipsnio pakeitimai:
 
 7. Kartu su turto (arba įrodymų) arešto aktu atsiųsti ar vėliau gauti kitos Europos Sąjungos valstybės narės kompetentingos institucijos prašymai perduoti turto (arba įrodymų) arešto akte nurodytus daiktus, dokumentus ar kitą turtą arba juos konfiskuoti nagrinėjami Lietuvos Respublikos baudžiamojo proceso kodekso ir Lietuvos Respublikos tarptautinių sutarčių nustatyta tvarka.
 
-8. Negalima atsisakyti vykdyti kartu su turto (arba įrodymų) arešto aktu atsiųsto ar vėliau gauto kitos Europos Sąjungos valstybės narės kompetentingos institucijos prašymo perduoti turto (arba įrodymų) arešto akte nurodytus daiktus, dokumentus ar kitą turtą dėl to, kad šis prašymas pateiktas dėl veikos, kuri pagal Lietuvos Respublikos baudžiamąjį kodeksą nelaikoma nusikaltimu ar baudžiamuoju nusižengimu, jeigu ši veika nustatyta 2003 m. liepos 22 d. Tarybos pamatinio sprendimo 2003/577/TVR dėl turto arba įrodymų arešto aktų vykdymo Europos Sąjungoje 3 straipsnio 2 dalyje ir kitos Europos Sąjungos valstybės narės baudžiamieji įstatymai už šią nusikalstamą veiką numato ne mažesnę negu trejų metų su laisvės atėmimu susijusią bausmę.
+8. Negalima atsisakyti vykdyti kartu su turto (arba įrodymų) arešto aktu atsiųsto ar vėliau gauto kitos Europos Sąjungos valstybės narės kompetentingos institucijos prašymo perduoti turto (arba įrodymų) arešto akte nurodytus daiktus, dokumentus ar kitą turtą dėl to, kad šis prašymas pateiktas dėl veikos, kuri pagal Lietuvos Respublikos baudžiamąjį kodeksą nelaikoma nusikaltimu ar baudžiamuoju nusižengimu, jeigu ši veika nustatyta Pamatinio sprendimo 2003/577/TVR 3 straipsnio 2 dalyje ir kitos Europos Sąjungos valstybės narės baudžiamieji įstatymai už šią nusikalstamą veiką numato ne mažesnę negu trejų metų su laisvės atėmimu susijusią bausmę.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3349](../../pakeitimai/2021/XIII-3349.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24233
 
 9. Apie turto (arba įrodymų) arešto akto vykdymo veiksmus, kurių buvo imtasi, taip pat apie sprendimą laikinai atidėti turto (arba įrodymų) arešto akto vykdymą, įskaitant numatomą atidėjimo trukmę bei motyvus, ir apie alternatyvias procesines prievartos priemones, kurios gali būti taikomos turto (arba įrodymų) arešto akte nurodytam turtui, prokuroras nedelsdamas raštu informuoja kitos Europos Sąjungos valstybės narės kompetentingą instituciją.
 
@@ -1729,27 +1800,21 @@ Skyriaus numeracijos pakeitimas:
 [Nr. XIV-34](../../pakeitimai/2020/XIV-34.md), 2020-12-03, paskelbta TAR 2020-12-15, i. k. 2020-27363
 
 87 straipsnis. Įstatymo įsigaliojimas ir taikymas
-Straipsnio numeracijos pakeitimas:
-[Nr. XII-1675](../../pakeitimai/2015/XII-1675.md), 2015-05-07, paskelbta TAR 2015-05-15, i. k. 2015-07408
-[Nr. XIII-397](../../pakeitimai/2017/XIII-397.md), 2017-06-01, paskelbta TAR 2017-06-09, i. k. 2017-09778
-[Nr. XIII-3053](../../pakeitimai/2020/XIII-3053.md), 2020-06-11, paskelbta TAR 2020-06-22, i. k. 2020-13623
-[Nr. XIV-34](../../pakeitimai/2020/XIV-34.md), 2020-12-03, paskelbta TAR 2020-12-15, i. k. 2020-27363
 
-1. Šis įstatymas, išskyrus 46 straipsnį, įsigalioja 2015 m. balandžio 1 d.
+1. Šio įstatymo II ir III skyrių nuostatos taikomos sprendimams dėl laisvės atėmimo bausmės, kurie priimti po 2011 m. gruodžio 5 d. Tais atvejais, kai sprendimas dėl laisvės atėmimo bausmės priimtas iki 2011 m. gruodžio 5 d., taikomos Lietuvos Respublikos baudžiamojo proceso kodekso 365 straipsnio ir atitinkamos tarptautinių sutarčių nuostatos.
 
-2. Šio įstatymo II ir III skyrių nuostatos taikomos sprendimams dėl laisvės atėmimo bausmės, kurie priimti po 2011 m. gruodžio 5 d. Tais atvejais, kai sprendimas dėl laisvės atėmimo bausmės priimtas iki 2011 m. gruodžio 5 d., taikomos Lietuvos Respublikos baudžiamojo proceso kodekso 365 straipsnio ir atitinkamos tarptautinių sutarčių nuostatos.
+2. Informaciją apie Lietuvos Respublikoje gautų, pripažintų ir atsisakytų pripažinti, taip pat kitoms Europos Sąjungos valstybėms narėms perduotų vykdyti ir kitose Europos Sąjungos valstybėse narėse pripažintų ar atsisakytų pripažinti sprendimų dėl laisvės atėmimo bausmės ir sprendimų dėl bausmės, nesusijusios su laisvės atėmimu, bei sprendimų dėl probacijos skaičių renka, sistemina ir kiekvienais metais iki vasario 1 dienos Kalėjimų departamentui teikia Nacionalinė teismų administracija.
 
-3. Informaciją apie Lietuvos Respublikoje gautų, pripažintų ir atsisakytų pripažinti, taip pat kitoms Europos Sąjungos valstybėms narėms perduotų vykdyti ir kitose Europos Sąjungos valstybėse narėse pripažintų ar atsisakytų pripažinti sprendimų dėl laisvės atėmimo bausmės ir sprendimų dėl su laisvės atėmimu nesusijusios bausmės, ir sprendimų dėl probacijos skaičių renka ir sistemina, taip pat nuo 2019 metų kasmet iki vasario 1 dienos Lietuvos Respublikos teisingumo ministerijai teikia Nacionalinė teismų administracija.
-Papildyta straipsnio dalimi:
-[Nr. XIII-397](../../pakeitimai/2017/XIII-397.md), 2017-06-01, paskelbta TAR 2017-06-09, i. k. 2017-09778
+3. Informaciją apie šio įstatymo II ir III skyriuose nustatyta tvarka iš kitų Europos Sąjungos valstybių narių perimtų ir kitoms Europos Sąjungos valstybėms narėms perduotų nuteistųjų skaičių renka, sistemina ir kiekvienais metais iki vasario 1 dienos Kalėjimų departamentui teikia Viešojo saugumo tarnyba prie Lietuvos Respublikos vidaus reikalų ministerijos.
 
-4. Informaciją apie šio įstatymo II ir III skyriuose nustatyta tvarka iš kitų Europos Sąjungos valstybių narių perimtų ir kitoms Europos Sąjungos valstybėms narėms perduotų nuteistųjų skaičių renka ir sistemina, taip pat nuo 2019 metų kasmet iki vasario 1 dienos Lietuvos Respublikos teisingumo ministerijai teikia Viešojo saugumo tarnyba prie Lietuvos Respublikos vidaus reikalų ministerijos.
-Papildyta straipsnio dalimi:
-[Nr. XIII-397](../../pakeitimai/2017/XIII-397.md), 2017-06-01, paskelbta TAR 2017-06-09, i. k. 2017-09778
+4. Informaciją apie kitoms Europos Sąjungos valstybėms narėms perduotų vykdyti ir kitose Europos Sąjungos valstybėse narėse įvykdytų turto (arba įrodymų) arešto akto liudijimų, taip pat iš kitų Europos Sąjungos valstybių narių gautų, pripažintų ir įvykdytų ar atsisakytų pripažinti ir įvykdyti turto (įrodymų) arešto akto liudijimų, nurodytų šio įstatymo XII, XIII ir XVI skyriuose, skaičių renka, sistemina ir kiekvienais metais iki vasario 1 dienos Lietuvos Respublikos teisingumo ministerijai teikia Lietuvos Respublikos generalinė prokuratūra.
 
-5. Informaciją apie kitoms Europos Sąjungos valstybėms narėms perduotų vykdyti ir kitose Europos Sąjungos valstybėse narėse įvykdytų turto (arba įrodymų) arešto akto liudijimų skaičių renka ir sistemina, taip pat nuo 2019 metų kasmet iki vasario 1 dienos Lietuvos Respublikos teisingumo ministerijai teikia Lietuvos Respublikos generalinė prokuratūra.
-Papildyta straipsnio dalimi:
-[Nr. XIII-397](../../pakeitimai/2017/XIII-397.md), 2017-06-01, paskelbta TAR 2017-06-09, i. k. 2017-09778
+5. Informaciją apie kitoms Europos Sąjungos valstybėms narėms perduotų vykdyti ir apie kitose Europos Sąjungos valstybėse narėse įvykdytų sprendimų konfiskuoti turtą, taip pat apie iš kitų Europos Sąjungos valstybių narių gautų, pripažintų ir įvykdytų ar atsisakytų pripažinti ar įvykdyti sprendimų konfiskuoti turtą, nurodytų šio įstatymo XIV, XV ir XVII skyriuose, skaičių renka, sistemina ir kiekvienais metais iki vasario 1 dienos Lietuvos Respublikos teisingumo ministerijai teikia Nacionalinė teismų administracija.
+
+6. Šio įstatymo XII, XIII, XIV ir XV skyrių nuostatos taikomos tik toms Europos Sąjungos valstybėms narėms, kurioms netaikomas Reglamentas (ES) 2018/1805.
+
+Straipsnio pakeitimai:
+[Nr. XIV-475](../../pakeitimai/2021/XIII-3349.md), 2021-06-30, paskelbta TAR 2021-06-30, i. k. 2021-14801
 
 88 straipsnis. Neteko galios nuo 2020-12-19
 Straipsnio naikinimas:
@@ -1760,59 +1825,34 @@ Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 Respublikos Prezidentė                                                                             Dalia Grybauskaitė
 
 Lietuvos Respublikos įstatymo
-„Dėl Europos Sąjungos valstybių
-narių sprendimų
-baudžiamosiose bylose tarpusavio
-pripažinimo ir vykdymo“
+„Dėl Europos Sąjungos valstybių narių
+sprendimų baudžiamosiose bylose
+tarpusavio pripažinimo ir vykdymo“
 priedas
 
 ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
-1. 2003 m. liepos 22 d. Tarybos pamatinis sprendimas 2003/577/TVR dėl turto arba įrodymų arešto aktų vykdymo Europos Sąjungoje (OL 2004 m. specialusis leidimas, 19 skyrius, 6 tomas, p. 185).
-Papildyta punktu:
-[Nr. XIII-397](../../pakeitimai/2017/XIII-397.md), 2017-06-01, paskelbta TAR 2017-06-09, i. k. 2017-09778
+1. 2003 m. liepos 22 d. Tarybos pamatinis sprendimas 2003/577/TVR dėl turto arba įrodymų arešto aktų vykdymo Europos Sąjungoje.
 
 2. 2006 m. spalio 6 d. Tarybos pamatinis sprendimas 2006/783/TVR dėl tarpusavio pripažinimo principo taikymo nutarimams konfiskuoti su pakeitimais, padarytais 2009 m. vasario 26 d. Tarybos pamatiniu sprendimu 2009/299/TVR.
-Papildyta punktu:
-[Nr. XIV-34](../../pakeitimai/2020/XIV-34.md), 2020-12-03, paskelbta TAR 2020-12-15, i. k. 2020-27363
 
-3. 2008 m. lapkričio 27 d. Tarybos pamatinis sprendimas 2008/909/TVR dėl nuosprendžių baudžiamosiose bylose tarpusavio pripažinimo principo taikymo skiriant laisvės atėmimo bausmes ar su laisvės atėmimu susijusias priemones, siekiant jas vykdyti Europos Sąjungoje (OL 2008 L 327, p. 27), iš dalies pakeistas 2009 m. vasario 26 d. Tarybos pamatiniu sprendimu 2009/299/TVR (OL 2009 L 81, p. 24).
-Punkto numeracijos pakeitimas:
-[Nr. XIII-397](../../pakeitimai/2017/XIII-397.md), 2017-06-01, paskelbta TAR 2017-06-09, i. k. 2017-09778
-[Nr. XIV-34](../../pakeitimai/2020/XIV-34.md), 2020-12-03, paskelbta TAR 2020-12-15, i. k. 2020-27363
+3. 2008 m. lapkričio 27 d. Tarybos pamatinis sprendimas 2008/909/TVR dėl nuosprendžių baudžiamosiose bylose tarpusavio pripažinimo principo taikymo skiriant laisvės atėmimo bausmes ar su laisvės atėmimu susijusias priemones, siekiant jas vykdyti Europos Sąjungoje, su pakeitimais, padarytais 2009 m. vasario 26 d. Tarybos pamatiniu sprendimu 2009/299/TVR.
 
-4. 2008 m. lapkričio 27 d. Tarybos pamatinis sprendimas 2008/947/TVR dėl teismo sprendimų ir sprendimų dėl lygtinio nuteisimo tarpusavio pripažinimo principo taikymo siekiant užtikrinti lygtinio atleidimo priemonių ir alternatyvių sankcijų priežiūrą (OL 2008 L 337, p. 102), iš dalies pakeistas 2009 m. vasario 26 d. Tarybos pamatiniu sprendimu 2009/299/TVR (OL 2009 L 81, p. 24).
-Punkto numeracijos pakeitimas:
-[Nr. XIII-397](../../pakeitimai/2017/XIII-397.md), 2017-06-01, paskelbta TAR 2017-06-09, i. k. 2017-09778
-[Nr. XIV-34](../../pakeitimai/2020/XIV-34.md), 2020-12-03, paskelbta TAR 2020-12-15, i. k. 2020-27363
+4. 2008 m. lapkričio 27 d. Tarybos pamatinis sprendimas 2008/947/TVR dėl teismo sprendimų ir sprendimų dėl lygtinio nuteisimo tarpusavio pripažinimo principo taikymo siekiant užtikrinti lygtinio atleidimo priemonių ir alternatyvių sankcijų priežiūrą su pakeitimais, padarytais 2009 m. vasario 26 d. Tarybos pamatiniu sprendimu 2009/299/TVR.
 
-5. 2009 m. spalio 23 d. Tarybos pamatinis sprendimas 2009/829/TVR dėl tarpusavio pripažinimo principo taikymo sprendimams dėl kardomųjų priemonių Europos Sąjungos valstybėse narėse kaip alternatyvos kardomajam kalinimui (OL 2009 L 294, p. 20).
-Punkto numeracijos pakeitimas:
-[Nr. XIII-397](../../pakeitimai/2017/XIII-397.md), 2017-06-01, paskelbta TAR 2017-06-09, i. k. 2017-09778
-[Nr. XIV-34](../../pakeitimai/2020/XIV-34.md), 2020-12-03, paskelbta TAR 2020-12-15, i. k. 2020-27363
+5. 2009 m. spalio 23 d. Tarybos pamatinis sprendimas 2009/829/TVR dėl tarpusavio pripažinimo principo taikymo sprendimams dėl kardomųjų priemonių Europos Sąjungos valstybėse narėse kaip alternatyvos kardomajam kalinimui.
 
-6. 2011 m. gruodžio 13 d. Europos Parlamento ir Tarybos direktyva 2011/99/ES dėl Europos apsaugos orderio (OL 2011 L 338, p. 2).
-Papildyta punktu:
-[Nr. XII-1675](../../pakeitimai/2015/XII-1675.md), 2015-05-07, paskelbta TAR 2015-05-15, i. k. 2015-07408
-Punkto numeracijos pakeitimas:
-[Nr. XIII-397](../../pakeitimai/2017/XIII-397.md), 2017-06-01, paskelbta TAR 2017-06-09, i. k. 2017-09778
-[Nr. XIV-34](../../pakeitimai/2020/XIV-34.md), 2020-12-03, paskelbta TAR 2020-12-15, i. k. 2020-27363
+6. 2011 m. gruodžio 13 d. Europos Parlamento ir Tarybos direktyva 2011/99/ES dėl Europos apsaugos orderio.
 
-7. 2014 m. balandžio 3 d. Europos Parlamento ir Tarybos direktyva 2014/41/ES dėl Europos tyrimo orderio baudžiamosiose bylose (OL 2014 L 130, p. 1).
-Papildyta punktu:
-[Nr. XIII-397](../../pakeitimai/2017/XIII-397.md), 2017-06-01, paskelbta TAR 2017-06-09, i. k. 2017-09778
-Punkto numeracijos pakeitimas:
-[Nr. XIV-34](../../pakeitimai/2020/XIV-34.md), 2020-12-03, paskelbta TAR 2020-12-15, i. k. 2020-27363
+7. 2014 m. balandžio 3 d. Europos Parlamento ir Tarybos direktyva 2014/41/ES dėl Europos tyrimo orderio baudžiamosiose bylose.
 
 8. 2017 m. spalio 12 d. Europos Tarybos reglamentas (ES) 2017/1939, kuriuo įgyvendinamas tvirtesnis bendradarbiavimas Europos prokuratūros įsteigimo srityje.
-Papildyta punktu:
-[Nr. XIII-3053](../../pakeitimai/2020/XIII-3053.md), 2020-06-11, paskelbta TAR 2020-06-22, i. k. 2020-13623
-Punkto numeracijos pakeitimas:
-[Nr. XIV-34](../../pakeitimai/2020/XIV-34.md), 2020-12-03, paskelbta TAR 2020-12-15, i. k. 2020-27363
 
 9. 2018 m. lapkričio 14 d. Europos Parlamento ir Tarybos reglamentas (ES) 2018/1805 dėl nutarimų įšaldyti ir nutarimų konfiskuoti turtą tarpusavio pripažinimo.
-Papildyta punktu:
-[Nr. XIV-34](../../pakeitimai/2020/XIV-34.md), 2020-12-03, paskelbta TAR 2020-12-15, i. k. 2020-27363
+
+Priedo pakeitimai:
+[Nr. XIII-3349](../../pakeitimai/2021/XIII-3349.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24233
+[Nr. XIV-475](../../pakeitimai/2021/XIII-3349.md), 2021-06-30, paskelbta TAR 2021-06-30, i. k. 2021-14801
 
 Pakeitimai:
 
@@ -1840,3 +1880,13 @@ Lietuvos Respublikos įstatymo „Dėl Europos Sąjungos valstybių narių spren
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-34](../../pakeitimai/2020/XIV-34.md), 2020-12-03, paskelbta TAR 2020-12-15, i. k. 2020-27363
 Lietuvos Respublikos įstatymo „Dėl Europos Sąjungos valstybių narių sprendimų baudžiamosiose bylose tarpusavio pripažinimo ir vykdymo“ Nr. XII-1322 1, 2 straipsnių, XIV, XV skyrių ir priedo pakeitimo, Įstatymo papildymo naujais XIV, XV, XVI, XVII skyriais ir 88 straipsnio pripažinimo netekusiu galios įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3349](../../pakeitimai/2021/XIII-3349.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24233
+Lietuvos Respublikos įstatymo „Dėl Europos Sąjungos valstybių narių sprendimų baudžiamosiose bylose tarpusavio pripažinimo ir vykdymo“ Nr. XII-1322 3, 4, 5, 6, 7, 11, 12, 14, 17, 18, 20, 21, 22, 23, 24, 26, 37, 43, 52, 67, 87 straipsnių ir priedo pakeitimo ir įstatymo papildymo 24-1 straipsniu įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-475](../../pakeitimai/2021/XIII-3349.md), 2021-06-30, paskelbta TAR 2021-06-30, i. k. 2021-14801
+Lietuvos Respublikos įstatymo „Dėl Europos Sąjungos valstybių narių sprendimų baudžiamosiose bylose tarpusavio pripažinimo ir vykdymo“ Nr. XII-1322 3, 4, 5, 6, 7, 11, 12, 14, 17, 18, 20, 21, 22, 23, 24, 26, 37, 43, 52, 67, 74 straipsnių ir priedo pakeitimo ir Įstatymo papildymo 24-1 straipsniu įstatymo Nr. XIII-3349 pavadinimo ir 22, 23 straipsnių pakeitimo įstatymas
