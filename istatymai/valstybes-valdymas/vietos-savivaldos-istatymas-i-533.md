@@ -388,9 +388,11 @@ Papildyta straipsnio punktu:
 Papildyta straipsnio punktu:
 [Nr. XIII-602](../../pakeitimai/2017/XIII-443.md), 2017-07-04, paskelbta TAR 2017-07-13, i. k. 2017-12175
 
-39) koordinuotai teikiamų paslaugų vaikams nuo gimimo iki 18 metų (turintiems didelių ir labai didelių specialiųjų ugdymosi poreikių – iki 21 metų) ir vaiko atstovams pagal įstatymą koordinavimas;
+39) koordinuotai teikiamų paslaugų vaikams nuo gimimo iki 18 metų (turintiems didelių ir labai didelių specialiųjų ugdymosi poreikių – iki mokslo metų, kuriais jiems sueina 21 metai, pabaigos, o tiems, kurie dėl ligos mokėsi su pertraukomis ir pateikė tokių pertraukų priežastį pagrindžiančius dokumentus, – iki mokslo metų, kuriais jiems sueina 23 metai, pabaigos) ir vaiko atstovams pagal įstatymą koordinavimas;
 Papildyta straipsnio punktu:
 [Nr. XIII-3293](../../pakeitimai/2020/XIII-2898.md), 2020-09-24, paskelbta TAR 2020-10-07, i. k. 2020-20887
+Straipsnio punkto pakeitimai:
+[Nr. XIV-487](../../pakeitimai/2021/XIV-487.md), 2021-06-30, paskelbta TAR 2021-07-14, i. k. 2021-15868
 
 40) kitos pagal įstatymus perduotos funkcijos.
 Straipsnio punkto numeracijos pakeitimas:
@@ -3156,3 +3158,8 @@ Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 19, 27 ir 51 straipsn
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-482](../../pakeitimai/2021/XIV-482.md), 2021-06-30, paskelbta TAR 2021-07-14, i. k. 2021-15862
 Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 29 straipsnio pakeitimo įstatymas
+
+57.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-487](../../pakeitimai/2021/XIV-487.md), 2021-06-30, paskelbta TAR 2021-07-14, i. k. 2021-15868
+Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 7 straipsnio pakeitimo įstatymas
