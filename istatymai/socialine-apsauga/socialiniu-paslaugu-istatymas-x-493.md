@@ -886,9 +886,10 @@ Straipsnio punkto pakeitimai:
 
 5) išmokos žemės ūkio veiklai ar pajamos iš žemės ūkio veiklos, išskyrus pajamas iš žemės ūkio naudmenų, kurių bendras plotas neviršija 1 hektaro;
 
-6) pensijos, socialinio draudimo senatvės arba netekto darbingumo (invalidumo) pensijų priemokos, pensijų išmokos ir vietoj pensijų mokamos kompensacijos, rentos;
+6) pensijos, išskyrus socialinio draudimo našlių pensijas, socialinio draudimo senatvės arba netekto darbingumo (invalidumo) pensijų priemokos, pensijų išmokos ir vietoj pensijų mokamos kompensacijos, rentos;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-1402](../../pakeitimai/2018/XIII-1402.md), 2018-06-29, paskelbta TAR 2018-07-05, i. k. 2018-11463
+[Nr. XIV-359](../../pakeitimai/2021/XIV-359.md), 2021-05-27, paskelbta TAR 2021-06-09, i. k. 2021-13162
 
 7) šalpos išmokos, mokamos pagal Lietuvos Respublikos šalpos pensijų įstatymą, ir slaugos ar priežiūros (pagalbos) išlaidų tikslinės kompensacijos bei tikslinis priedas, mokami pagal Tikslinių kompensacijų įstatymą;
 Straipsnio punkto pakeitimai:
@@ -1149,7 +1150,7 @@ Straipsnio dalies pakeitimai:
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                                    VALDAS ADAMKUS
 
 Lietuvos Respublikos
 socialinių paslaugų įstatymo
@@ -1267,3 +1268,8 @@ Lietuvos Respublikos socialinių paslaugų įstatymo Nr. X-493 11, 13, 19, 23, 2
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-170](../../pakeitimai/2021/XIV-170.md), 2021-01-14, paskelbta TAR 2021-01-20, i. k. 2021-00909
 Lietuvos Respublikos socialinių paslaugų įstatymo Nr. X-493 1, 2, 3 straipsnių pakeitimo ir Įstatymo papildymo 5-1 straipsniu ir priedu įstatymas
+
+21.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-359](../../pakeitimai/2021/XIV-359.md), 2021-05-27, paskelbta TAR 2021-06-09, i. k. 2021-13162
+Lietuvos Respublikos socialinių paslaugų įstatymo Nr. X-493 30 straipsnio pakeitimo įstatymas
