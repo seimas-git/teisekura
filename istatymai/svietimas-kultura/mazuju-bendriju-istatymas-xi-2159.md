@@ -175,9 +175,13 @@ Straipsnio dalies pakeitimai:
 
 2) perduodama susijusiems registrams, valstybės informacinėms sistemoms;
 
-3) teikiama valstybės ir savivaldybių institucijoms ir įstaigoms teisės aktuose nustatytoms funkcijoms atlikti pagal prašymą ir (arba) sutartis.
+3) teikiama valstybės ir savivaldybių institucijoms ir įstaigoms teisės aktuose nustatytoms funkcijoms atlikti pagal prašymą ir (arba) sutartis;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-851](../../pakeitimai/2017/XIII-851.md), 2017-12-07, paskelbta TAR 2017-12-18, i. k. 2017-20334
+
+4) teikiama žurnalistams Lietuvos Respublikos visuomenės informavimo įstatymo nustatytomis sąlygomis.
+Papildyta straipsnio punktu:
+[Nr. XIV-244](../../pakeitimai/2021/XIV-244.md), 2021-04-15, paskelbta TAR 2021-04-28, i. k. 2021-08851
 
 5. Atlyginimo už informacijos teikimą dydis neturi viršyti Juridinių asmenų dalyvių informacinės sistemos administravimo išlaidų kartu su pagrįsta investicijų grąža.
 
@@ -729,7 +733,7 @@ Vyriausybė iki šio įstatymo įsigaliojimo priima šio įstatymo įgyvendinamu
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTĖ                                                    DALIA GRYBAUSKAITĖ
+RESPUBLIKOS PREZIDENTĖ                                                      DALIA GRYBAUSKAITĖ
 
 Pakeitimai:
 
@@ -762,3 +766,8 @@ Lietuvos Respublikos mažųjų bendrijų įstatymo Nr. XI-2159 6-1 straipsnio pa
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3359](../../pakeitimai/2020/XIII-3359.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24247
 Lietuvos Respublikos mažųjų bendrijų įstatymo Nr. XI-2159 7 straipsnio pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-244](../../pakeitimai/2021/XIV-244.md), 2021-04-15, paskelbta TAR 2021-04-28, i. k. 2021-08851
+Lietuvos Respublikos mažųjų bendrijų įstatymo Nr. XI-2159 6-1 straipsnio pakeitimo įstatymas
