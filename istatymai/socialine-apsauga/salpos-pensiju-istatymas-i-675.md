@@ -110,21 +110,18 @@ Straipsnio pakeitimai:
 
 7 straipsnis. Šalpos neįgalumo ir šalpos senatvės pensijų skyrimo ir mokėjimo sąlygos
 
-1. Šalpos neįgalumo ir šalpos senatvės pensijos skiriamos ir mokamos asmenims, neturintiems teisės gauti didesnių arba tokio paties dydžio socialinio draudimo pensijų (kartu su pensijos priemoka), valstybinių pensijų, kompensacijų už ypatingas darbo sąlygas, valstybinių signataro rentų, valstybinių signataro našlių ir našlaičių rentų, rentų buvusiems sportininkams, kompensacinių išmokų profesionaliojo scenos meno įstaigų kūrybiniams darbuotojams ir kitų periodinių pensinio pobūdžio išmokų, mokamų iš Valstybinio socialinio draudimo fondo biudžeto ar valstybės biudžeto lėšų, pagal Lietuvos Respublikos pensijų kaupimo įstatymą ir Lietuvos Respublikos papildomo savanoriško pensijų kaupimo įstatymą gaunamų pensijų išmokų, užsienio valstybių pensijų ir kitų periodinių pensinio pobūdžio išmokų (toliau – pensijos ar pensijų išmokos), išskyrus:
+1. Šalpos neįgalumo ir šalpos senatvės pensijos skiriamos ir mokamos asmenims, neturintiems teisės gauti socialinio draudimo pensijų (kartu su pensijos priemoka), valstybinių pensijų, kompensacijų už ypatingas darbo sąlygas, valstybinių signataro rentų, valstybinių signataro našlių ir našlaičių rentų, rentų buvusiems sportininkams, kompensacinių išmokų profesionaliojo scenos meno įstaigų kūrybiniams darbuotojams ir kitų periodinių pensinio pobūdžio išmokų, mokamų iš Valstybinio socialinio draudimo fondo biudžeto ar valstybės biudžeto lėšų, pagal Lietuvos Respublikos pensijų kaupimo įstatymą ir Lietuvos Respublikos papildomo savanoriško pensijų kaupimo įstatymą gaunamų pensijų išmokų, užsienio valstybių pensijų ir kitų periodinių pensinio pobūdžio išmokų (toliau – pensijos ar pensijų išmokos), kurios (jeigu asmuo turi teisę gauti daugiau negu vieną pensiją ar pensijų išmoką – bendra jų suma) yra didesnės arba tokio paties dydžio kaip šalpos neįgalumo pensija arba šalpos senatvės pensija, išskyrus:
 
 1) šio įstatymo 5 straipsnio 1 ir 2 punktuose nurodytus asmenis, kurie kartu su šalpos neįgalumo pensijomis turi teisę gauti socialinio draudimo našlaičių pensijas, socialinio draudimo našlių pensijas, valstybines našlaičių pensijas ar vienišo asmens išmokas;
 
-2) šio įstatymo 5 straipsnio 3, 4 ir 5 punktuose ir šio įstatymo 6 straipsnyje nurodytus asmenis, kurie kartu su šalpos pensijomis turi teisę gauti socialinio draudimo našlių pensijas ar vienišo asmens išmokas;
+2) šio įstatymo 5 straipsnio 3, 4 ir 5 punktuose ir šio įstatymo 6 straipsnyje nurodytus asmenis, kurie kartu su šalpos pensijomis turi teisę gauti socialinio draudimo našlių pensijas ar vienišo asmens išmokas.
 
-3) šio įstatymo 15 straipsnio 13 dalyje ir šio straipsnio 2 dalyje nustatytus atvejus.
-
-2. Asmenims, nurodytiems šio įstatymo 5 straipsnio 5 punkte ir 6 straipsnyje, turintiems teisę į pensiją ar pensijų išmoką (išskyrus asmenis, turinčius teisę į socialinio draudimo našlių pensiją ar vienišo asmens išmoką), kurių dydis (bendra jų suma) (kartu su pensijos priemoka) mažesnis už šalpos pensiją, mokamas šalpos pensijos ir pensijos ar pensijų išmokos (bendros jų sumos) (kartu su pensijos priemoka) skirtumas.
-
-3. Šio įstatymo 5 straipsnio 5 punkte ir 6 straipsnyje nurodytiems asmenims šalpos pensijos skiriamos ir mokamos, jeigu jie nėra privalomai draudžiami valstybiniu pensijų socialiniu draudimu pagal Lietuvos Respublikos valstybinio socialinio draudimo įstatymą, išskyrus asmenis, nurodytus Valstybinio socialinio draudimo įstatymo 6 straipsnyje.
+2. Šio įstatymo 5 straipsnio 5 punkte ir 6 straipsnyje nurodytiems asmenims šalpos pensijos skiriamos ir mokamos, jeigu jie nėra privalomai draudžiami valstybiniu pensijų socialiniu draudimu pagal Lietuvos Respublikos valstybinio socialinio draudimo įstatymą, išskyrus asmenis, nurodytus Valstybinio socialinio draudimo įstatymo 6 straipsnyje.
 
 Straipsnio pakeitimai:
 [Nr. XIII-1401](../../pakeitimai/2018/XIII-882--2019-01-01.md), 2018-06-29, paskelbta TAR 2018-07-05, i. k. 2018-11462
 [Nr. XIV-353](../../pakeitimai/2021/XIV-353.md), 2021-05-27, paskelbta TAR 2021-06-09, i. k. 2021-13154
+[Nr. XIV-479](../../pakeitimai/2021/XIV-479.md), 2021-06-30, paskelbta TAR 2021-07-14, i. k. 2021-15857
 
 8 straipsnis. Šalpos neįgalumo ir šalpos senatvės pensijų dydžiai
 
@@ -237,7 +234,9 @@ Papildyta straipsnio dalimi:
 
 10 straipsnis. Šalpos našlaičių pensijų skyrimo ir mokėjimo sąlygos
 
-1. Šalpos našlaičių pensijos skiriamos ir mokamos asmenims, neturintiems teisės gauti didesnių arba tokio paties dydžio pensijų ar pensijų išmokų, išskyrus šio straipsnio 2 dalyje numatytą atvejį.
+1. Šalpos našlaičių pensijos skiriamos ir mokamos asmenims, neturintiems teisės gauti pensijų ar pensijų išmokų, kurios (jeigu asmuo turi teisę gauti daugiau negu vieną pensiją ar pensijų išmoką – bendra jų suma) yra didesnės arba tokio paties dydžio kaip šalpos našlaičių pensija, išskyrus šio straipsnio 2 dalyje numatytą atvejį.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-479](../../pakeitimai/2021/XIV-479.md), 2021-06-30, paskelbta TAR 2021-07-14, i. k. 2021-15857
 
 2. Asmeniui, turinčiam teisę gauti šalpos našlaičių pensiją, ši pensija skiriama ir mokama, nors šis asmuo turi teisę gauti valstybinę socialinio draudimo našlaičių pensiją, valstybinę našlaičių pensiją už mirusį kitą iš tėvų (įtėvių) ar vienišo asmens išmoką.
 Straipsnio dalies pakeitimai:
@@ -266,9 +265,10 @@ Teisę gauti šalpos kompensaciją turi:
 
 1. Šalpos kompensacijos šio įstatymo 12 straipsnyje nurodytiems asmenims skiriamos ir mokamos, kai jie sukanka amžių, penkeriais metais mažesnį už senatvės pensijos amžių, arba pripažįstami netekusiais 60 procentų ir daugiau darbingumo.
 
-2. Šalpos kompensacijos mokamos tol, kol jų gavėjai įgyja teisę gauti didesnes arba tokio paties dydžio kaip šalpos kompensacija šio įstatymo 7 straipsnio 1 dalyje nurodytas pensijas ar pensijų išmokas, išskyrus socialinio draudimo našlių pensiją ar vienišo asmens išmoką. Jeigu šalpos kompensacijos gavėjas neįgyja teisės gauti nė vienos didesnės arba tokio paties dydžio kaip šalpos kompensacija pensijos ar pensijų išmokos, nurodytos šio įstatymo 7 straipsnio 1 dalyje, išskyrus socialinio draudimo našlių pensiją ar vienišo asmens išmoką, šalpos kompensacija jam mokama tol, kol jis yra pripažintas netekusiu 60 procentų ir daugiau darbingumo (sukakusiam senatvės pensijos amžių – iki gyvos galvos).
+ 2. Šalpos kompensacijos mokamos tol, kol jų gavėjai įgyja teisę gauti šio įstatymo 7 straipsnio 1 dalyje nurodytas pensijas ar pensijų išmokas, kurios (jeigu asmuo įgyja teisę gauti daugiau negu vieną pensiją ar pensijų išmoką – bendra jų suma) yra didesnės arba tokio paties dydžio kaip šalpos kompensacija, išskyrus socialinio draudimo našlių pensiją ar vienišo asmens išmoką. Jeigu šalpos kompensacijos gavėjas neįgyja teisės gauti nė vienos iš šioje dalyje nurodytų pensijų ar pensijų išmokų, išskyrus socialinio draudimo našlių pensiją ar vienišo asmens išmoką, šalpos kompensacija jam mokama tol, kol jis yra pripažintas netekusiu 60 procentų ir daugiau darbingumo (sukakusiam senatvės pensijos amžių – iki gyvos galvos).
 Straipsnio dalies pakeitimai:
 [Nr. XIV-353](../../pakeitimai/2021/XIV-353.md), 2021-05-27, paskelbta TAR 2021-06-09, i. k. 2021-13154
+[Nr. XIV-479](../../pakeitimai/2021/XIV-479.md), 2021-06-30, paskelbta TAR 2021-07-14, i. k. 2021-15857
 
 3. Už tą patį namuose slaugomą asmenį šalpos kompensacija skiriama ir mokama tik vienam iš tėvų (įtėvių). Jeigu asmuo namuose slaugė kelis asmenis, skiriama ir mokama tik viena šalpos kompensacija.
 
@@ -292,11 +292,18 @@ V SKYRIUS
 
 3. Šalpos išmokos skiriamos arba jų mokėjimas atnaujinamas (pratęsiamas) asmenų, turinčių teisę gauti šias išmokas, arba jų įgaliotų asmenų, arba globėjų, jeigu šie asmenys pripažinti neveiksniais atitinkamoje srityje, arba jų sutuoktinių ar artimųjų giminaičių (kaip ši sąvoka apibrėžta Lietuvos Respublikos civiliniame kodekse), arba socialinių paslaugų įstaigos darbuotojų prašymu. Šalpos išmokos asmenims iki 18 metų skiriamos arba jų mokėjimas atnaujinamas (pratęsiamas) jų tėvų (įtėvių) arba globėjų ar rūpintojų, arba artimųjų giminaičių (kaip ši sąvoka apibrėžta Civiliniame kodekse), arba socialinių paslaugų įstaigos darbuotojų prašymu. Paskirtos šalpos išmokos mokamos asmenims, turintiems teisę gauti šias išmokas, arba jų atstovams.
 
-4. Šalpos išmokas mokanti įstaiga per 10 darbo dienų nuo prašymo skirti šalpos išmoką ar atnaujinti (pratęsti) šalpos išmokos mokėjimą kartu su visais reikiamais dokumentais arba papildomų dokumentų gavimo šalpos išmokas mokančioje įstaigoje dienos privalo priimti sprendimą dėl šalpos išmokos skyrimo ar mokėjimo atnaujinimo (pratęsimo) ir apie tai raštu pranešti pareiškėjui.
+4. Šalpos išmokas mokanti įstaiga per 10 darbo dienų nuo prašymo skirti šalpos išmoką ar atnaujinti (pratęsti) jos mokėjimą kartu su visais reikiamais dokumentais arba papildomų dokumentų, išskyrus šio straipsnio 51 dalyje nustatytą atvejį, gavimo šalpos išmokas mokančioje įstaigoje dienos privalo priimti sprendimą dėl šalpos išmokos skyrimo ar mokėjimo atnaujinimo (pratęsimo) ir apie tai raštu pranešti pareiškėjui.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-479](../../pakeitimai/2021/XIV-479.md), 2021-06-30, paskelbta TAR 2021-07-14, i. k. 2021-15857
 
-5. Asmenims, kuriems paskirtos šalpos išmokos, išduodami pažymėjimai, kurių formas ir išdavimo tvarką nustato Valstybinio socialinio draudimo fondo valdyba prie Socialinės apsaugos ir darbo ministerijos.
+5. Asmenims, kuriems paskirtos šalpos išmokos, išduodami pažymėjimai, kurių formas ir išdavimo tvarką nustato Valstybinio socialinio draudimo fondo valdybos prie Socialinės apsaugos ir darbo ministerijos direktorius.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1734](../../pakeitimai/2018/XIII-882--2019-01-01.md), 2018-12-11, paskelbta TAR 2018-12-20, i. k. 2018-20996
+[Nr. XIV-479](../../pakeitimai/2021/XIV-479.md), 2021-06-30, paskelbta TAR 2021-07-14, i. k. 2021-15857
+
+51. Šalpos išmokas mokanti įstaiga, gavusi prašymą skirti šalpos išmoką ar atnaujinti (pratęsti) jos mokėjimą ir nustačiusi, kad iš kompetentingų užsienio valstybių institucijų negalima gauti informacijos ir (ar) duomenų apie užsienio valstybių pensijas ar pensijų išmokas, kurias pareiškėjas gauna arba turi teisę gauti, nes Lietuvos Respublika ar užsienio valstybė nėra prisijungusi prie tarptautinės konvencijos, kito tarptautinio teisės akto, su užsienio valstybe nėra sudariusi tarptautinės sutarties ar tarptautinio tarpžinybinio susitarimo, pagal kuriuos tokią informaciją ir (ar) duomenis galėtų gauti, bei iš Lietuvos Respublikos užsienio reikalų ministerijos gavusi informaciją, kad šioje dalyje nurodytos informacijos ir (ar) duomenų negalima gauti diplomatiniais kanalais, per 10 darbo dienų nuo tokios informacijos ir kitų šalpos išmokai skirti ar jos mokėjimui atnaujinti (pratęsti) reikalingų dokumentų gavimo dienos priima sprendimą dėl šalpos išmokos skyrimo ar mokėjimo atnaujinimo (pratęsimo), nereikalaudama pateikti informacijos ir (ar) duomenų apie užsienio valstybių pensijas ar pensijų išmokas, kurias pareiškėjas gauna arba turi teisę gauti, ir apie priimtą sprendimą raštu informuoja pareiškėją.
+Papildyta straipsnio dalimi:
+[Nr. XIV-479](../../pakeitimai/2021/XIV-479.md), 2021-06-30, paskelbta TAR 2021-07-14, i. k. 2021-15857
 
 6. Asmenims, turintiems teisę gauti šalpos neįgalumo pensiją ir šalpos senatvės pensiją arba šalpos neįgalumo ar senatvės pensiją ir šalpos kompensaciją, jų pasirinkimu mokama tik viena iš šių šalpos išmokų. Kai šio įstatymo 5 straipsnio 3 ir 4 punktuose nurodyti asmenys, kuriems yra skiriamos ir mokamos šalpos neįgalumo pensijos, sukanka senatvės pensijos amžių, be atskiro jų prašymo jiems yra skiriama ir mokama atitinkamai šio įstatymo 8 straipsnio 5 dalies 1 ir 2 punktuose nurodyto dydžio šalpos senatvės pensija.
 Straipsnio dalies pakeitimai:
@@ -322,11 +329,26 @@ Straipsnio dalies pakeitimai:
 
 12. Šio straipsnio 11 dalyje nurodytiems asmenims paskirtų šalpos išmokų mokėjimas sustabdomas nuo kito mėnesio pirmos dienos po to, kai jie buvo suimti, nuteisti, pradėti priverstinai gydyti ar auklėti. Paskirtos šalpos išmokos mokėjimas atnaujinamas išnykus šio straipsnio 11 dalyje nurodytoms aplinkybėms ir pateikus prašymą atnaujinti šalpos išmokos mokėjimą.
 
-13. Asmeniui, kuriam paskirta šalpos išmoka, įgijus teisę gauti didesnio dydžio, negu jam mokama šalpos išmoka, pensiją ar pensijų išmoką (išskyrus šio įstatymo 7 straipsnio 1 dalies 1 ir 2 punktuose nustatytus atvejus), šalpos išmokos mokėjimas nutraukiamas nuo kito mėnesio pirmos dienos po to, kai paskiriama pensija ar pensijų išmoka. Asmenims, gaunantiems pensiją ar pensijų išmoką, kurių dydis (bendra jų suma) lygus šalpos neįgalumo arba šalpos senatvės pensijai, šalpos našlaičių pensijai ar šalpos kompensacijai arba yra už jas (bendrą šių šalpos išmokų sumą) mažesnis, šios šalpos išmokos skiriamos ir mokamos nuo tos dienos, nuo kurios nutrauktas pensijos ar pensijų išmokos mokėjimas, išskyrus šio įstatymo 7 straipsnio 2 dalyje nustatytą atvejį.
+13. Asmeniui, kuriam paskirta šalpos išmoka, įgijus teisę gauti pensiją ar pensijų išmoką, kuri (jeigu asmuo įgijo teisę gauti daugiau negu vieną pensiją ar pensijų išmoką – bendra jų suma) yra didesnė arba tokio paties dydžio kaip šalpos išmoka, išskyrus šio įstatymo 7 straipsnio 1 dalies 1 ir 2 punktuose nustatytus atvejus, šalpos išmokos mokėjimas nutraukiamas nuo kito mėnesio, einančio po mėnesio, kurį jam paskirta pensija ar pensijų išmoka, kuri (jeigu asmeniui paskirta daugiau negu viena pensija ar pensijų išmoka – bendra jų suma) yra didesnė arba tokio paties dydžio kaip šalpos išmoka, pirmos dienos, išskyrus šio straipsnio 151 dalies 1 punkte nustatytą atvejį, kai šalpos išmokos mokėjimas nutraukiamas nuo kito mėnesio, einančio po mėnesio, kurį gauta informacija ir (ar) duomenys apie užsienio valstybių pensijas ir pensijų išmokas. Asmeniui, gaunančiam pensiją ar pensijų išmoką, kuri (jeigu asmuo gauna daugiau negu vieną pensiją ar pensijų išmoką – bendra jų suma) yra mažesnė už šalpos neįgalumo, šalpos senatvės pensiją, šalpos našlaičių pensiją ar šalpos kompensaciją arba bendrą jų sumą, jeigu asmuo gauna daugiau negu vieną iš šių šalpos išmokų, šios šalpos išmokos skiriamos ir mokamos nuo tos dienos, nuo kurios nutrauktas pensijos ar pensijų išmokos mokėjimas, išskyrus šio straipsnio 131 dalyje nustatytą atvejį.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-479](../../pakeitimai/2021/XIV-479.md), 2021-06-30, paskelbta TAR 2021-07-14, i. k. 2021-15857
+
+131. Asmenims, nurodytiems šio įstatymo 5 straipsnio 5 punkte ir 6 straipsnyje, turintiems teisę į pensiją ar pensijų išmoką, išskyrus asmenis, turinčius teisę į socialinio draudimo našlių pensiją ar vienišo asmens išmoką, kuri (jeigu asmuo turi teisę gauti daugiau negu vieną pensiją ar pensijų išmoką – bendra jų suma) kartu su pensijos priemoka yra mažesnė už šalpos pensiją, mokamas šalpos pensijos ir pensijos ar pensijų išmokos (jeigu asmuo turi teisę gauti daugiau negu vieną pensiją ar pensijų išmoką – bendros jų sumos) kartu su pensijos priemoka skirtumas.
+Papildyta straipsnio dalimi:
+[Nr. XIV-479](../../pakeitimai/2021/XIV-479.md), 2021-06-30, paskelbta TAR 2021-07-14, i. k. 2021-15857
 
 14. Kai šio įstatymo 5 straipsnio 5 punkte arba 6 straipsnyje nurodytas asmuo tampa asmeniu, kuris privalomai draudžiamas valstybiniu pensijų socialiniu draudimu pagal Valstybinio socialinio draudimo įstatymą (išskyrus asmenis, nurodytus Valstybinio socialinio draudimo įstatymo 6 straipsnyje), jam paskirtos šalpos neįgalumo arba šalpos senatvės pensijos mokėjimas sustabdomas nuo kito mėnesio, einančio po to mėnesio, kurį ši aplinkybė atsirado, pirmos dienos. Šalpos neįgalumo arba šalpos senatvės pensijos mokėjimas, gavus šio straipsnio 3 dalyje nurodyto asmens prašymą, atnaujinamas nuo dienos, kurią šioje dalyje nurodytos aplinkybės išnyksta, jeigu asmuo turi teisę gauti šias išmokas.
 
 15. Asmeniui, kuriam paskirta šalpos išmoka, Gyvenamosios vietos deklaravimo įstatymo nustatyta tvarka deklaravus išvykimą iš Lietuvos Respublikos, paskirtos šalpos išmokos mokėjimas nutraukiamas nuo kito mėnesio pirmos dienos po to, kai atsirado ši aplinkybė, jeigu Lietuvos Respublikos tarptautinėse sutartyse ar Europos Sąjungos teisės aktuose nenustatyta kitaip.
+
+151. Šalpos išmokas mokanti įstaiga iš kompetentingų užsienio valstybių institucijų ir (ar) Užsienio reikalų ministerijos gavusi informaciją ir (ar) duomenis apie užsienio valstybių pensijas ir pensijų išmokas, turinčias įtakos šalpos išmokos, paskirtos ir mokamos vadovaujantis šio straipsnio 51 dalimi, mokėjimui, nuo kito mėnesio, einančio po mėnesio, kurį nurodyta informacija ir (ar) duomenys buvo gauti, pirmos dienos:
+
+1) nutraukia šalpos išmokos mokėjimą, išskyrus šios dalies 2 punkte nustatytą atvejį;
+
+2) šio straipsnio 131 dalyje nustatytu atveju priima sprendimą skirti ir mokėti šalpos neįgalumo pensijos arba šalpos senatvės pensijos ir užsienio valstybės pensijos ar pensijų išmokos (jeigu asmuo turi teisę gauti daugiau negu vieną pensiją ar pensijų išmoką – bendros jų sumos) skirtumą.
+
+Papildyta straipsnio dalimi:
+[Nr. XIV-479](../../pakeitimai/2021/XIV-479.md), 2021-06-30, paskelbta TAR 2021-07-14, i. k. 2021-15857
 
 16. Pasibaigus šalpos išmokos skyrimo laikotarpiui, šalpos išmokos mokėjimas nutraukiamas nuo kito mėnesio pirmos dienos po to, kai pasibaigė šalpos išmokos skyrimo laikotarpis. Jeigu asmens teisė gauti šalpos išmoką išlieka, bet prašymą pratęsti šios išmokos mokėjimą asmuo pateikia po to, kai šalpos išmokos mokėjimas jau nutrauktas, šalpos išmokos mokėjimas atnaujinamas ir šalpos išmoka išmokama už praėjusį laikotarpį, bet ne daugiau kaip už 12 mėnesių nuo tos dienos, kai buvo pateikti prašymas pratęsti šalpos išmokos mokėjimą ir reikiami dokumentai.
 
@@ -429,7 +451,9 @@ Straipsnio dalies pakeitimai:
 
 22 straipsnis. Socialinių pensijų mokėjimas
 
-1. Socialinės pensijos mokamos tol, kol pasibaigia šių pensijų skyrimo ir mokėjimo terminas arba kol socialinių pensijų gavėjai įgyja teisę gauti šalpos neįgalumo arba šalpos senatvės pensiją, šalpos našlaičių pensiją arba šalpos kompensaciją, kurių dydis (bendra jų suma) yra lygus socialinės pensijos dydžiui arba didesnis už jį.
+1. Socialinės pensijos mokamos tol, kol pasibaigia šių pensijų skyrimo ir mokėjimo terminas arba kol socialinių pensijų gavėjai įgyja teisę gauti šalpos neįgalumo arba šalpos senatvės pensiją, šalpos našlaičių pensiją arba šalpos kompensaciją, kuri (jeigu asmuo įgyja teisę gauti daugiau negu vieną šalpos išmoką – bendra jų suma) yra didesnė arba tokio paties dydžio kaip socialinė pensija.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-479](../../pakeitimai/2021/XIV-479.md), 2021-06-30, paskelbta TAR 2021-07-14, i. k. 2021-15857
 
 2. Socialinės pensijos indeksuojamos pagal naujai Lietuvos Respublikos Vyriausybės patvirtinto šalpos pensijų bazės dydžio ir iki tol galiojusio šalpos pensijų bazės dydžio santykį.
 
@@ -657,3 +681,8 @@ Lietuvos Respublikos šalpos pensijų įstatymo Nr. I-675 9 straipsnio pakeitimo
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-353](../../pakeitimai/2021/XIV-353.md), 2021-05-27, paskelbta TAR 2021-06-09, i. k. 2021-13154
 Lietuvos Respublikos šalpos pensijų įstatymo Nr. I-675 7, 10, 13 ir 22-1 straipsnių pakeitimo įstatymas
+
+26.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-479](../../pakeitimai/2021/XIV-479.md), 2021-06-30, paskelbta TAR 2021-07-14, i. k. 2021-15857
+Lietuvos Respublikos šalpos pensijų įstatymo Nr. I-675 7, 10, 13, 15 ir 22 straipsnių pakeitimo įstatymas
