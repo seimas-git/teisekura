@@ -23,7 +23,9 @@ BENDROSIOS NUOSTATOS
 
 1. Bendruomenei naudinga vaiko veikla (toliau – bendruomenei naudinga veikla) –neatlygintina laisvu nuo mokymosi metu vaiko vykdoma edukacinė, kūrybinė, meninė ar kita veikla bendruomenėje.
 
-2. Koordinuotai teikiamos paslaugos – kompleksinės pagalbos teikimas vaikui nuo gimimo iki 18 metų (turintiems didelių ir labai didelių specialiųjų ugdymosi poreikių – iki 21 metų) ir vaiko atstovams pagal įstatymą, siekiant sudaryti palankias sąlygas vaiko ir šeimos gerovei.
+2. Koordinuotai teikiamos paslaugos – kompleksinės pagalbos teikimas vaikui nuo gimimo iki 18 metų (turintiems didelių ir labai didelių specialiųjų ugdymosi poreikių – iki mokslo metų, kuriais jiems sueina 21 metai, pabaigos, o tiems, kurie dėl ligos mokėsi su pertraukomis ir pateikė tokių pertraukų priežastį pagrindžiančius dokumentus, – iki mokslo metų, kuriais jiems sueina 23 metai, pabaigos) ir vaiko atstovams pagal įstatymą, siekiant sudaryti palankias sąlygas vaiko ir šeimos gerovei.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-486](../../pakeitimai/2021/XIV-486.md), 2021-06-30, paskelbta TAR 2021-07-14, i. k. 2021-15867
 
 3. Pagalbą vaikui ir (ar) jo atstovams pagal įstatymą teikiantis specialistas (toliau – specialistas) – psichologo, socialinio pedagogo, specialiojo pedagogo, socialinio darbuotojo, sveikatos priežiūros specialisto ar kitą reikalingą kvalifikaciją turintis asmuo, teikiantis pagalbą vaikui ir (ar) vaiko atstovams pagal įstatymą.
 
@@ -769,7 +771,7 @@ VAIKO MINIMALIOS IR VIDUTINĖS PRIEŽIŪROS PRIEMONIŲ FINANSAVIMAS
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                                    VALDAS ADAMKUS
 
 Pakeitimai:
 
@@ -812,3 +814,8 @@ Lietuvos Respublikos vaiko minimalios ir vidutinės priežiūros įstatymo Nr. X
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-416](../../pakeitimai/2021/XIV-416.md), 2021-06-17, paskelbta TAR 2021-06-29, i. k. 2021-14573
 Lietuvos Respublikos vaiko minimalios ir vidutinės priežiūros įstatymo Nr. X-1238 12 straipsnio pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-486](../../pakeitimai/2021/XIV-486.md), 2021-06-30, paskelbta TAR 2021-07-14, i. k. 2021-15867
+Lietuvos Respublikos vaiko minimalios ir vidutinės priežiūros įstatymo Nr. X-1238 2 straipsnio pakeitimo įstatymas
