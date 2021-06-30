@@ -2073,6 +2073,15 @@ Pavojingųjų atliekų kiekio laikinasis laikymas, surinkimas, vežimas ir (ar) 
 
 Pavojingųjų atliekų kiekio laikinasis laikymas, surinkimas, vežimas ir (ar) apdorojimas pažeidžiant atliekų tvarkymo taisyklių reikalavimus, padarytas pakartotinai, kai pažeidžiant atliekų tvarkymo taisyklių reikalavimus laikinai laikomas, surenkamas, vežamas ir (ar) apdorojamas 25 tonų ir didesnis pavojingųjų atliekų kiekis, užtraukia baudą nuo keturiolikos tūkstančių iki trisdešimt tūkstančių eurų.
 
+851 straipsnis. Juridinių asmenų atsakomybė už Atliekų tvarkymo įstatyme nustatytų atliekas naudojančių ar šalinančių įmonių prievolių įvykdymo užtikrinimo reikalavimų ar aplinkos ministro nustatytos atliekas naudojančių ar šalinančių įmonių prievolių įvykdymo užtikrinimo tvarkos pažeidimą
+
+Atliekų tvarkymo įstatyme nustatytų atliekas naudojančių ar šalinančių įmonių prievolių įvykdymo užtikrinimo reikalavimų ar aplinkos ministro nustatytos atliekas naudojančių ar šalinančių įmonių prievolių įvykdymo užtikrinimo tvarkos pažeidimas užtraukia baudą nuo keturių tūkstančių iki šešių tūkstančių eurų.
+
+Šio straipsnio 1 dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo šešių tūkstančių iki dešimt tūkstančių eurų.
+
+Papildyta straipsniu:
+[Nr. XIV-489](../../pakeitimai/2021/XIV-489.md), 2021-06-30, paskelbta TAR 2021-07-14, i. k. 2021-15888
+
 86 straipsnis. Juridinių asmenų atsakomybė už pavojingųjų atliekų pakavimo reikalavimų pažeidimą
 
 Pavojingųjų atliekų pakavimo reikalavimų pažeidimas, kai pažeidžiant nustatytus reikalavimus supakuota mažesnis kaip 0,5 tonos pavojingųjų atliekų kiekis, užtraukia baudą nuo trijų šimtų iki šešių šimtų eurų.
@@ -2879,7 +2888,7 @@ Lietuvos Respublikos tarptautinėse sutartyse aplinkos apsaugos klausimais įtvi
 
 LIETUVOS RESPUBLIKOS
 AUKŠČIAUSIOSIOS TARYBOS
-PIRMININKO PAVADUOTOJAS                                                       BRONISLOVAS KUZMICKAS
+PIRMININKO PAVADUOTOJAS                                                        BRONISLOVAS KUZMICKAS
 
 Vilnius, 1992 m. sausio 21 d.
 Nr. I-2223
@@ -2932,6 +2941,8 @@ Priedo pakeitimai:
 [Nr. XII-287](../../pakeitimai/2013/XII-287.md), 2013-05-09, Žin., 2013, Nr. 55-2727 (2013-05-28)
 Priedo pakeitimai:
 [Nr. XIII-2799](../../pakeitimai/2020/XIII-2799.md), 2020-01-28, paskelbta TAR 2020-02-07, i. k. 2020-02851
+
+part_5e2c185096a944d8a95be0108b24fbf5_end
 
 Pakeitimai:
 
@@ -3123,3 +3134,8 @@ Lietuvos Respublikos aplinkos apsaugos įstatymo Nr. I-2223 6 straipsnio pakeiti
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-597](../../pakeitimai/2021/XIV-597.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23518
 Lietuvos Respublikos aplinkos apsaugos įstatymo Nr. I-2223 36, 37, 47 straipsnių ir priedo pakeitimo ir Įstatymo papildymo 94-1, 95-1, 100-1, 102-1, 108-2, 128-1 straipsniais įstatymas
+
+23.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-489](../../pakeitimai/2021/XIV-489.md), 2021-06-30, paskelbta TAR 2021-07-14, i. k. 2021-15888
+Lietuvos Respublikos aplinkos apsaugos įstatymo Nr. I-2223 papildymo 85-1 straipsniu įstatymas
