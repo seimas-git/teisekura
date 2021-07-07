@@ -232,7 +232,9 @@ Asmuo, norintis laikyti advokatų egzaminus, privalo pateikti Lietuvos advokatū
 
 3) dokumentą, įrodantį aukštąjį universitetinį teisinį išsilavinimą – teisės bakalauro ir teisės magistro kvalifikacinius laipsnius arba teisininko profesinį kvalifikacinį laipsnį (vienpakopį universitetinį teisinį išsilavinimą);
 
-4) asmuo, norintis laikyti advokatų kvalifikacinį egzaminą, – dokumentą, įrodantį šio Įstatymo 7 straipsnio 3 punkte nurodytą teisinio darbo stažą, arba advokato padėjėjo praktikos vadovo duotą teigiamą praktikos įvertinimą, o asmuo, norintis laikyti advokatų veiklos organizavimo egzaminą, – dokumentą, įrodantį septynerių metų teisėjo darbo stažą arba dešimties metų prokuroro darbo stažą, arba dokumentą, patvirtinantį teisės krypties socialinių mokslų daktaro ar habilituoto daktaro laipsnį, arba dokumentą, patvirtinantį, kad buvo išbrauktas iš praktikuojančių advokatų sąrašo Advokatūros įstatymo Nr. VIII-811 24 straipsnio 1, 5 ar 6 punkte nurodytais pagrindais;
+4) asmuo, norintis laikyti advokatų kvalifikacinį egzaminą, – dokumentą, įrodantį šio Įstatymo 7 straipsnio 3 punkte nurodytą teisinio darbo stažą, arba advokato padėjėjo praktikos vadovo duotą teigiamą praktikos įvertinimą, o asmuo, norintis laikyti advokatų veiklos organizavimo egzaminą, – dokumentą, įrodantį nepertraukiamą ne mažesnį kaip penkerių metų advokato veiklos stažą, įgytą iki sprendimo pripažinti jį advokatu panaikinimo, kai sprendimas pripažinti jį advokatu buvo panaikintas šio Įstatymo 13 straipsnio 1 dalies 2 ir 4 punktuose nurodytais pagrindais, arba dokumentą, patvirtinantį nepertraukiamą ne mažesnį kaip penkerių metų teisėjo darbo stažą arba nepertraukiamą ne mažesnį kaip septynerių metų prokuroro darbo stažą, arba dokumentą, patvirtinantį teisės krypties socialinių mokslų daktaro laipsnį;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-445](../../pakeitimai/2021/XIV-445.md), 2021-06-22, paskelbta TAR 2021-07-07, i. k. 2021-15449
 
 5) įmokos už advokatų egzaminų laikymą kvitą.
 
@@ -1221,7 +1223,7 @@ BAIGIAMOSIOS NUOSTATOS
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                           ROLANDAS PAKSAS
+RESPUBLIKOS PREZIDENTAS                                                            ROLANDAS PAKSAS
 
 Lietuvos Respublikos
 advokatūros įstatymo
@@ -1344,3 +1346,8 @@ Lietuvos Respublikos advokatūros įstatymo Nr. IX-2066 7, 8, 13, 14, 17, 23, 24
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3082](../../pakeitimai/2020/XIII-3082.md), 2020-06-23, paskelbta TAR 2020-06-29, i. k. 2020-14357
 Lietuvos Respublikos advokatūros įstatymo Nr. IX-2066 59 ir 60 straipsnių pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-445](../../pakeitimai/2021/XIV-445.md), 2021-06-22, paskelbta TAR 2021-07-07, i. k. 2021-15449
+Lietuvos Respublikos advokatūros įstatymo Nr. IX-2066 16 straipsnio pakeitimo įstatymas
