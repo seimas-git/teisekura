@@ -264,6 +264,10 @@ Straipsnio punkto naikinimas:
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2079](../../pakeitimai/2016/XII-2399.md), 2019-04-26, paskelbta TAR 2019-05-06, i. k. 2019-07318
 
+101) dėl užsieniečių skundų dėl atsisakymo išduoti leidimą gyventi ar dirbti Lietuvoje ar tokio leidimo panaikinimo, dėl leidimų gyventi Lietuvoje pakeitimo, dėl skundų dėl prieglobsčio panaikinimo, taip pat dėl perkeliamųjų asmenų skundų dėl perkeliamojo asmens statuso nesuteikimo ar panaikinimo; šio punkto nuostatos taikomos tais atvejais, kai yra paskelbta karo padėtis, nepaprastoji padėtis, taip pat ekstremalioji situacija ar ekstremalusis įvykis dėl masinio užsieniečių antplūdžio;
+Papildyta straipsnio punktu:
+[Nr. XIV-508](../../pakeitimai/2021/XIV-508.md), 2021-07-13, paskelbta TAR 2021-07-22, i. k. 2021-16269
+
 11) netenka galios 2018-01-01;
 
 12) pagal ypatingos valstybinės svarbos projektus įgyvendinančių institucijų pareiškimus dėl žemės paėmimo visuomenės poreikiams teisės akto teisėtumo.
@@ -1038,7 +1042,9 @@ Straipsnio pakeitimai:
 
 2) jeigu paaiškėja, kad byla buvo priimta teismo žinion pažeidžiant priskirtinumo teismams taisykles;
 
-3) pripažinęs, kad byla operatyviau ir ekonomiškiau bus išnagrinėta kitame teisme, o kai teismas sudarytas iš teismo rūmų, – to teismo kituose teismo rūmuose, konkrečiai – pagal pareiškėjo ar daugumos pareiškėjų, jei skundą (prašymą, pareiškimą) padavė ne vienas asmuo, gyvenamąją vietą ar buveinę arba pagal nekilnojamojo turto, tiesiogiai susijusio su kilusiu ginču, buvimo vietą, arba pagal ginčijamo teisės akto priėmimo ir (arba) įvykio (veiksmo), su kuriuo tiesiogiai susijęs ginčijamas teisės aktas, vietą.
+3) pripažinęs, kad byla operatyviau ir ekonomiškiau bus išnagrinėta kitame teisme, o kai teismas sudarytas iš teismo rūmų, – to teismo kituose teismo rūmuose, konkrečiai – pagal pareiškėjo ar daugumos pareiškėjų, jei skundą (prašymą, pareiškimą) padavė ne vienas asmuo, gyvenamąją vietą ar buveinę arba pagal nekilnojamojo turto, tiesiogiai susijusio su kilusiu ginču, buvimo vietą, arba pagal ginčijamo teisės akto priėmimo ir (arba) įvykio (veiksmo), su kuriuo tiesiogiai susijęs ginčijamas teisės aktas, vietą, arba atsižvelgęs į kitas faktines aplinkybes, susijusias su pagrįstu tolygaus darbo krūvio paskirstymu konkrečios kategorijos bylų nagrinėjimo atvejais.
+Straipsnio punkto pakeitimai:
+[Nr. XIV-508](../../pakeitimai/2021/XIV-508.md), 2021-07-13, paskelbta TAR 2021-07-22, i. k. 2021-16269
 
 2. Bylos perdavimo iš vieno teismo kitam teismui klausimą išsprendžia bylą perduodančio teismo teisėjų kolegija arba Lietuvos vyriausiojo administracinio teismo pirmininkas, o bylos perdavimo iš vieno teismo kitam teismui šio straipsnio 1 dalies 3 punkte nustatytais atvejais klausimą – Lietuvos vyriausiojo administracinio teismo pirmininkas bylą perduodančio teismo pirmininko teikimu. Bylos perdavimo to paties teismo kitiems teismo rūmams klausimą išsprendžia šio teismo pirmininkas.
 
@@ -3027,3 +3033,8 @@ Lietuvos Respublikos administracinių bylų teisenos įstatymo Nr. VIII-1029 112
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-364](../../pakeitimai/2021/XIV-364.md), 2021-05-27, paskelbta TAR 2021-06-09, i. k. 2021-13172
 Lietuvos Respublikos administracinių bylų teisenos įstatymo Nr. VIII-1029 112 straipsnio pakeitimo įstatymas
+
+27.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-508](../../pakeitimai/2021/XIV-508.md), 2021-07-13, paskelbta TAR 2021-07-22, i. k. 2021-16269
+Lietuvos Respublikos administracinių bylų teisenos įstatymo Nr. VIII-1029 20 ir 69 straipsnių pakeitimo įstatymas
