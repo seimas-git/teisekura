@@ -32,7 +32,11 @@ Straipsnio pakeitimai:
 
 1) pareiginės algos;
 
-2) priedo už ištarnautus Lietuvos valstybei metus.
+2) priedo už ištarnautus Lietuvos valstybei metus;
+
+3) priemokos už padidėjusį darbo krūvį.
+Papildyta straipsnio punktu:
+[Nr. XIV-509](../../pakeitimai/2021/XIV-509.md), 2021-07-13, paskelbta TAR 2021-07-22, i. k. 2021-16270
 
 3. Bendrosios kompetencijos ir specializuotų teismų teisėjų pareiginė alga apskaičiuojama atitinkamos pareiginės algos koeficientą, nustatytą šio įstatymo priedėlyje, padauginus iš bazinio dydžio.
 
@@ -45,6 +49,15 @@ Straipsnio pakeitimai:
 1. Bendrosios kompetencijos ir specializuotų teismų teisėjams mokamas priedas už ištarnautus Lietuvos valstybei metus nuo 1990 m. kovo 11 d. einant pareigas, nurodytas Valstybės tarnybos įstatymo 4 straipsnio 1–4 dalyse ir 5 dalies 1–4 punktuose (išskyrus savivaldybės tarybos narius, kurie nebuvo merais ir mero pavaduotojais). Į ištarnautus metus įskaitomi laikotarpiai, nurodyti minėto įstatymo 42 straipsnio 1 dalyje, apskaičiuoti pagal Lietuvos Respublikos Vyriausybės patvirtintas Tarnybos Lietuvos valstybei stažo skaičiavimo taisykles.
 
 2. Priedą už ištarnautus valstybei metus sudaro 3 procentai teisėjo pareiginės algos už kiekvienus trejus metus, tačiau priedo dydis neturi viršyti 30 procentų pareiginės algos.
+
+51 straipsnis. Priemoka už padidėjusį darbo krūvį
+
+1. Bendrosios kompetencijos ar specializuoto teismo teisėjui mokama ne didesnė kaip 30 procentų jo pareiginės algos dydžio priemoka už padidėjusį darbo krūvį, kai yra padidėjęs darbų mastas dėl iš anksto nenumatytų priežasčių žymiai padaugėjus gaunamų nagrinėti tam tikros kategorijos bylų per mėnesį.
+
+2. Priemokų už padidėjusį darbo krūvį skyrimo ir mokėjimo bendrosios kompetencijos ir specializuotų teismų teisėjams tvarką nustato Teisėjų taryba. Bendrosios kompetencijos ir specializuotų teismų teisėjams mokamos priemokos už padidėjusį darbo krūvį dydį nustato bendrosios kompetencijos ar  specializuoto teismo pirmininkas.
+
+Papildyta straipsniu:
+[Nr. XIV-509](../../pakeitimai/2021/XIV-509.md), 2021-07-13, paskelbta TAR 2021-07-22, i. k. 2021-16270
 
 6 straipsnis. Vienkartinė priemoka
 
@@ -61,7 +74,7 @@ Kol bus patvirtintas naujas bazinis dydis, skaičiuojant teisėjų atlyginimus, 
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                         VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                          VALDAS ADAMKUS
 
 Lietuvos Respublikos
 teisėjų atlyginimų įstatymo
@@ -217,3 +230,8 @@ Lietuvos Respublikos teisėjų atlyginimų įstatymo priedėlio pakeitimo įstat
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1689](../../pakeitimai/2018/XIII-1689.md), 2018-12-04, paskelbta TAR 2018-12-10, i. k. 2018-20188
 Lietuvos Respublikos teisėjų atlyginimų įstatymo Nr. X-1771 priedėlio pakeitimo įstatymas
+
+14.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-509](../../pakeitimai/2021/XIV-509.md), 2021-07-13, paskelbta TAR 2021-07-22, i. k. 2021-16270
+Lietuvos Respublikos teisėjų atlyginimų įstatymo Nr. X-1771 4 straipsnio pakeitimo ir Įstatymo papildymo 5-1 straipsniu įstatymas
