@@ -2545,13 +2545,21 @@ Straipsnio pakeitimai:
 
 2. Registruojant juridinius asmenis, kurių dalyviai atsako pagal juridinio asmens prievoles, papildomai turi būti nurodomi juridinio asmens dalyvio fizinio asmens vardas, pavardė, asmens kodas, gyvenamoji vieta arba juridinio asmens pavadinimas, teisinė forma, kodas, buveinė.
 
-3. Kai pasikeičia šio straipsnio 1 ir 2 dalyse nurodyti duomenys, taip pat kai pakeičiami steigimo dokumentai ar kiti šio straipsnio 1 ir 2 dalyse nurodyti duomenys, juridinis asmuo privalo pateikti nustatytos formos prašymą įregistruoti pakeitimus juridinių asmenų registre per trisdešimt dienų nuo pakeitimų padarymo dienos. Kartu su prašymu įregistruoti pakeitimą turi būti pateikti dokumentai, nurodyti šio kodekso 2.64 straipsnio 2 dalies 4 punkte ir visas pakeisto dokumento tekstas, jei dokumentas keičiamas.
+3. Kai pasikeičia šio straipsnio 1 ir 2 dalyse nurodyti duomenys, taip pat kai pakeičiami steigimo dokumentai ar kiti šio straipsnio 1 ir 2 dalyse nurodyti duomenys, juridinis asmuo privalo (išskyrus šio straipsnio 5 dalyje nurodytus atvejus, kai teismo procesinius dokumentus pateikia teismas) pateikti nustatytos formos prašymą įregistruoti pakeitimus juridinių asmenų registre per trisdešimt dienų nuo pakeitimų padarymo dienos. Kartu su prašymu įregistruoti pakeitimą turi būti pateikti dokumentai, nurodyti šio kodekso 2.64 straipsnio 2 dalies 4 punkte, ir visas pakeisto dokumento tekstas, jei dokumentas keičiamas.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-454](../pakeitimai/2021/XIV-454.md), 2021-06-29, paskelbta TAR 2021-07-08, i. k. 2021-15472
 
 4. Įstatymų nustatytais atvejais juridinių asmenų registrui pateikiamas juridinio asmens metinių finansinių ataskaitų rinkinys (metinių konsoliduotųjų finansinių ataskaitų rinkinys) ir (arba) metinis pranešimas (konsoliduotasis metinis pranešimas) ar veiklos ataskaita arba metinė ataskaita kiekvienais metais per trisdešimt dienų nuo jų patvirtinimo momento, jei įstatymai nenumato kito termino. Tais atvejais, kai yra atliktas finansinių ataskaitų auditas, kartu su audituotu metinių finansinių ataskaitų rinkiniu (metinių konsoliduotųjų finansinių ataskaitų rinkiniu) turi būti pateikta ir auditoriaus išvada.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1185](../pakeitimai/2018/XIII-850.md), 2018-05-24, paskelbta TAR 2018-06-01, i. k. 2018-09076
 
-5. Šio straipsnio 1 dalies 1–7 ir 11 punktuose išvardytų duomenų, taip pat steigimo dokumentų pakeitimai įsigalioja tik nuo jų įregistravimo juridinių asmenų registre, išskyrus įstatymų numatytas išimtis.
+5. Lietuvos Respublikos juridinių asmenų nemokumo įstatyme nustatytais atvejais, kai nemokumo procesas vykdomas teismo tvarka, šio straipsnio 1 dalies 10 ir 11 punktuose nurodyti duomenys ir kiti su juridinio asmens teisinio statuso registravimu (išregistravimu) susiję duomenys juridinių asmenų registre registruojami teismo procesinių dokumentų (nutarčių, sprendimų) pagrindu.
+Papildyta straipsnio dalimi:
+[Nr. XIV-454](../pakeitimai/2021/XIV-454.md), 2021-06-29, paskelbta TAR 2021-07-08, i. k. 2021-15472
+
+6. Šio straipsnio 1 dalies 1–7 ir 11 punktuose išvardytų duomenų, taip pat steigimo dokumentų pakeitimai įsigalioja tik nuo jų įregistravimo juridinių asmenų registre, išskyrus įstatymų numatytas išimtis.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XIV-454](../pakeitimai/2021/XIV-454.md), 2021-06-29, paskelbta TAR 2021-07-08, i. k. 2021-15472
 
 Straipsnio pakeitimai:
 [Nr. XI-595](../pakeitimai/2009/XI-595.md), 2009-12-22, Žin., 2009, Nr. 159-7202 (2009-12-31)
@@ -20341,3 +20349,8 @@ Lietuvos Respublikos civilinio kodekso 6.353 straipsnio pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-242](../pakeitimai/2021/XIV-205.md), 2021-04-15, paskelbta TAR 2021-04-28, i. k. 2021-08876
 Lietuvos Respublikos civilinio kodekso 2.72 straipsnio pakeitimo įstatymas
+
+52.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-454](../pakeitimai/2021/XIV-454.md), 2021-06-29, paskelbta TAR 2021-07-08, i. k. 2021-15472
+Lietuvos Respublikos civilinio kodekso 2.66 straipsnio pakeitimo įstatymas
