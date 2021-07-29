@@ -595,7 +595,9 @@ Papildyta straipsnio dalimi:
 
 3) priima į darbą ir atleidžia iš darbo Konkurencijos tarybos administracijos darbuotojus;
 
-4) kiekvienais metais teikia Seimui ir Vyriausybei Konkurencijos tarybos veiklos ataskaitas;
+4) kiekvienais metais teikia Seimui ir Vyriausybei Konkurencijos tarybos metinių ataskaitų rinkinį;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-279](../../pakeitimai/2021/XIV-279.md), 2021-04-29, paskelbta TAR 2021-05-04, i. k. 2021-09681
 
 5) pasirašo Konkurencijos tarybos nutarimus;
 
@@ -1246,7 +1248,9 @@ Straipsnio dalies pakeitimai:
 
 5) kitas reikšmingas aplinkybes.
 
-6. Asmenų, kuriems įsiteisėjusiu teismo sprendimu paskirtos šio įstatymo 40 straipsnio 1 dalyje nustatytos sankcijos, sąrašas skelbiamas Konkurencijos tarybos interneto svetainėje.
+6. Teismas ne vėliau kaip kitą darbo dieną nuo sprendimo taikyti šio įstatymo 40 straipsnio 1 dalyje nustatytas sankcijas įsiteisėjimo dienos pateikia Juridinių asmenų registro tvarkytojui šio sprendimo kopiją. Asmenų, kuriems įsiteisėjusiu teismo sprendimu apribota teisė eiti viešojo ir (arba) privataus juridinio asmens vadovo pareigas ar būti kolegialaus organo nariu, sąrašas skelbiamas Juridinių asmenų registro tvarkytojo interneto svetainėje, mutatis mutandis vadovaujantis Lietuvos Respublikos juridinių asmenų nemokumo įstatymo 14 straipsnio nuostatomis.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-279](../../pakeitimai/2021/XIV-279.md), 2021-04-29, paskelbta TAR 2021-05-04, i. k. 2021-09681
 
 7. Konkurencijos taryba, nustačiusi, kad nevykdomas įsiteisėjęs teismo sprendimas, kuriuo paskirtos šio įstatymo 40 straipsnio 1 dalyje nustatytos sankcijos, pateikia teismo sprendimą vykdyti antstoliui Civilinio proceso kodekso nustatyta tvarka.
 
@@ -1549,7 +1553,7 @@ Papildyta skyriumi:
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                                  VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                                    VALDAS ADAMKUS
 
 Lietuvos Respublikos
 konkurencijos įstatymo
@@ -1561,10 +1565,13 @@ priedas
 
 2. 2014 m. lapkričio 26 d. Europos Parlamento ir Tarybos direktyva 2014/104/ES dėl tam tikrų taisyklių, kuriomis reglamentuojami pagal nacionalinę teisę nagrinėjami ieškiniai dėl žalos, patirtos dėl valstybių narių ir Europos Sąjungos konkurencijos teisės nuostatų pažeidimo, atlyginimo.
 
-3. 2018 m. gruodžio 11 d. Europos Parlamento ir Tarybos direktyva (ES) 2019/1, kuria siekiama įgalinti valstybių narių konkurencijos institucijas, kad jos būtų veiksmingesnės vykdymo užtikrintojos, ir kuria užtikrinamas tinkamas vidaus rinkos veikimas.
+3. 2017 m. birželio 14 d. Europos Parlamento ir Tarybos direktyva (ES) 2017/1132 dėl tam tikrų bendrovių teisės aspektų su paskutiniais pakeitimais, padarytais 2019 m. birželio 20 d. Europos Parlamento ir Tarybos direktyva (ES) 2019/1151.
+
+4. 2018 m. gruodžio 11 d. Europos Parlamento ir Tarybos direktyva (ES) 2019/1, kuria siekiama įgalinti valstybių narių konkurencijos institucijas, kad jos būtų veiksmingesnės vykdymo užtikrintojos, ir kuria užtikrinamas tinkamas vidaus rinkos veikimas.
 
 Priedo pakeitimai:
 [Nr. XIII-3142](../../pakeitimai/2020/XIII-3142.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15130
+[Nr. XIV-279](../../pakeitimai/2021/XIV-279.md), 2021-04-29, paskelbta TAR 2021-05-04, i. k. 2021-09681
 
 Pakeitimai:
 
@@ -1657,3 +1664,8 @@ Lietuvos Respublikos konkurencijos įstatymo Nr. VIII-1099 33, 39 straipsnių pa
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3142](../../pakeitimai/2020/XIII-3142.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15130
 Lietuvos Respublikos konkurencijos įstatymo Nr. VIII-1099 1, 3, 11, 16, 17, 18, 19, 21, 22, 25, 26, 27, 29, 32, 33, 35, 36, 37, 38, 38-1, 40, 45, 53, 55, 57 straipsnių, priedo pakeitimo ir Įstatymo papildymo 39-1 straipsniu, VIII skyriumi įstatymas
+
+19.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-279](../../pakeitimai/2021/XIV-279.md), 2021-04-29, paskelbta TAR 2021-05-04, i. k. 2021-09681
+Lietuvos Respublikos konkurencijos įstatymo Nr. VIII-1099 20, 41 straipsnių ir priedo pakeitimo įstatymas
