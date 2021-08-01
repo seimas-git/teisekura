@@ -224,20 +224,23 @@ Straipsnio pakeitimai:
 
 3. Jei konsulinėje apygardoje gyvenančio neveiksnaus Lietuvos Respublikos piliečio arba Lietuvos Respublikos piliečio, kurio veiksnumas yra apribotas, teisinio atstovo nėra, konsulinis pareigūnas, atsižvelgdamas į buvimo valstybės įstatymus, be leidimo gina šio asmens teisinius interesus.
 
-20 straipsnis. Pagalba asmenims, praradusiems kelionės dokumentus, kelionės dokumentui tapus netinkamu naudoti ar pasibaigus jo galiojimo laikui
+20 straipsnis. Asmens grįžimo pažymėjimo išdavimas
 
-1. Konsulinis pareigūnas arba įgaliotas darbuotojas, Lietuvos Respublikos piliečiui praradus kelionės dokumentą, jam tapus netinkamu naudoti ar pasibaigus jo galiojimo laikui Lietuvos Respublikos piliečiui esant užsienio valstybėje, priima Lietuvos Respublikos piliečio prašymą dėl asmens grįžimo pažymėjimo išdavimo. Konsulinio pareigūno sprendimu Lietuvos Respublikos užsienio reikalų ministro nustatyta tvarka piliečiui išduodamas asmens grįžimo pažymėjimas.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-2058](../../pakeitimai/2019/XIII-2058.md), 2019-04-11, paskelbta TAR 2019-04-19, i. k. 2019-06501
+1. Konsulinis pareigūnas asmens grįžimo pažymėjimus išduoda:
 
-2. Konsulinis pareigūnas Lietuvos Respublikos užsienio reikalų ministro nustatyta tvarka išduoda asmens grįžimo pažymėjimus užsienio valstybėje gimusiems nepilnamečiams vaikams, kurių tėvai ar vienas iš tėvų yra Lietuvos Respublikos piliečiai.
+1) Lietuvos Respublikos piliečiams Lietuvos Respublikos asmens tapatybės kortelės ir paso įstatymo nustatytais atvejais;
 
-3. Konsulinis pareigūnas asmenims be pilietybės, turintiems leidimą gyventi Lietuvos Respublikoje, praradus kelionės dokumentą, jam tapus netinkamu naudoti ar pasibaigus jo galiojimo laikui, šiems asmenims esant užsienio valstybėje, Lietuvos Respublikos užsienio reikalų ministro nustatyta tvarka išduoda asmens grįžimo pažymėjimą.
+2) užsienio valstybėje gimusiems nepilnamečiams vaikams, kurių tėvai ar vienas iš tėvų yra Lietuvos Respublikos piliečiai;
 
-4. Šie pažymėjimai Lietuvos Respublikos tarptautinių sutarčių nustatytais atvejais gali būti išduoti užsieniečiams.
+3) leidimą gyventi Lietuvos Respublikoje turintiems asmenims be pilietybės, kurie būdami užsienio valstybėje prarado kelionės dokumentą, kurių kelionės dokumentas tapo netinkamas naudoti ar pasibaigė jo galiojimo laikas;
+
+4) užsieniečiams Lietuvos Respublikos tarptautinių sutarčių nustatytais atvejais.
+
+2. Asmens grįžimo pažymėjimai išduodami Lietuvos Respublikos užsienio reikalų ministro nustatyta ir su Lietuvos Respublikos vidaus reikalų ministru suderinta tvarka. Asmens grįžimo pažymėjimo formą nustato Lietuvos Respublikos vidaus reikalų ministras ir Lietuvos Respublikos užsienio reikalų ministras.
 
 Straipsnio pakeitimai:
 [Nr. XI-467](../../pakeitimai/2006/X-619.md), 2009-11-12, Žin., 2009, Nr. 141-6190 (2009-11-28), i. k. 1091010ISTA00XI-467
+[Nr. XIV-226](../../pakeitimai/2021/XIV-226.md), 2021-03-30, paskelbta TAR 2021-04-08, i. k. 2021-07287
 
 21 straipsnis. Pagalba Lietuvos Respublikos nacionalinę priklausomybę turintiems laivams ir orlaiviams
 
@@ -312,10 +315,10 @@ Straipsnio pakeitimai:
 
 251 straipsnis. Laikino kelionės dokumento išdavimas
 
-Konsulinis pareigūnas, Lietuvos Respublikos piliečiui praradus kelionės dokumentą, jam tapus netinkamu naudoti, pasibaigus jo galiojimo laikui ar Lietuvos Respublikos piliečiui, esančiam užsienio valstybėje, neturint kito galiojančio kelionės dokumento, pageidaujančiam tęsti kelionę, jo prašymu Lietuvos Respublikos užsienio reikalų ministro nustatyta tvarka išduoda laikiną kelionės dokumentą – laikiną pasą, kuris galioja ne ilgiau kaip vienus metus.
+Konsulinis pareigūnas Lietuvos Respublikos asmens tapatybės kortelės ir paso įstatymo nustatytais atvejais Lietuvos Respublikos piliečio prašymu Lietuvos Respublikos užsienio reikalų ministro nustatyta ir su Lietuvos Respublikos vidaus reikalų ministru suderinta tvarka išduoda laikiną kelionės dokumentą – laikiną pasą, kuris galioja ne ilgiau kaip vienus metus. Laikino paso formą nustato Lietuvos Respublikos vidaus reikalų ministras ir Lietuvos Respublikos užsienio reikalų ministras.
 
-Papildyta straipsniu:
-[Nr. X-619](../../pakeitimai/2006/X-619.md), 2006-05-25, Žin., 2006, Nr. 68-2492 (2006-06-17), i. k. 1061010ISTA000X-619
+Straipsnio pakeitimai:
+[Nr. XIV-226](../../pakeitimai/2021/XIV-226.md), 2021-03-30, paskelbta TAR 2021-04-08, i. k. 2021-07287
 
 26 straipsnis. Prašymo išduoti leidimą gyventi perdavimas
 
@@ -486,7 +489,7 @@ Skyriaus pakeitimai:
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                  ALGIRDAS BRAZAUSKAS
+RESPUBLIKOS PREZIDENTAS                                                     ALGIRDAS BRAZAUSKAS
 
 Lietuvos Respublikos
 konsulinio statuto
@@ -584,3 +587,10 @@ Lietuvos Respublikos konsulinio statuto 25 ir 26 straipsnių pakeitimo įstatyma
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2059](../../pakeitimai/2019/XIII-1869.md), 2019-04-11, paskelbta TAR 2019-04-19, i. k. 2019-06502
 Lietuvos Respublikos konsulinio statuto 25 ir 26 straipsnių pakeitimo įstatymo Nr. XIII-1869 1 ir 2 straipsnių pakeitimo įstatymas
+
+18.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-226](../../pakeitimai/2021/XIV-226.md), 2021-03-30, paskelbta TAR 2021-04-08, i. k. 2021-07287
+Lietuvos Respublikos konsulinio statuto 20 ir 25-1 straipsnių pakeitimo įstatymas
+
+part_3b967d24e59f450da3ab0f90584982ce_end
