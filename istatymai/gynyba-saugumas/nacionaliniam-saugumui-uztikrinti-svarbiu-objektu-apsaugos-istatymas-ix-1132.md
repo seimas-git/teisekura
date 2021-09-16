@@ -627,7 +627,7 @@ Straipsnio pakeitimai:
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                             VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                               VALDAS ADAMKUS
 
 Lietuvos Respublikos
 nacionaliniam saugumui užtikrinti
@@ -640,7 +640,9 @@ Pirmos kategorijos nacionaliniam saugumui užtikrinti svarbių įmonių SĄRAŠA
 Punkto pakeitimai:
 [Nr. XIII-3257](../../pakeitimai/2020/XIII-3090.md), 2020-06-30, paskelbta TAR 2020-07-15, i. k. 2020-15772
 
-2. Įmonė, patikėjimo teise valdanti Klaipėdos valstybinį jūrų uostą (uosto žemę, akvatoriją, krantines, hidrotechninius įrenginius, navigacijos kelius, kanalus ir kitus infrastruktūros objektus).
+2. Įmonė, valdanti Klaipėdos valstybinį jūrų uostą.
+Punkto pakeitimai:
+[Nr. XIV-529](../../pakeitimai/2021/XIV-529.md), 2021-09-16, paskelbta TAR 2021-09-17, i. k. 2021-19624
 
 3. Neteko galios nuo 2019-01-01.
 Punkto pakeitimai:
@@ -648,9 +650,13 @@ Punkto pakeitimai:
 
 4. Įmonė, teikianti oro eismo vadybos, ryšių, navigacijos ir stebėjimo, oro navigacijos informacijos bei paieškos ir gelbėjimo koordinavimo paslaugas.
 
-5. Įmonė, patikėjimo teise valdanti valstybinės reikšmės vidaus vandenų kelius.
+5. Įmonė, tvarkanti, prižiūrinti ir eksploatuojanti valstybinės reikšmės vidaus vandenų kelius.
+Punkto pakeitimai:
+[Nr. XIV-529](../../pakeitimai/2021/XIV-529.md), 2021-09-16, paskelbta TAR 2021-09-17, i. k. 2021-19624
 
-6. Įmonė, patikėjimo teise valdanti tarptautinius Vilniaus, Kauno ir Palangos oro uostus.
+6. Įmonė, valdanti tarptautinius Vilniaus, Kauno ir Palangos oro uostus.
+Punkto pakeitimai:
+[Nr. XIV-529](../../pakeitimai/2021/XIV-529.md), 2021-09-16, paskelbta TAR 2021-09-17, i. k. 2021-19624
 
 7. Įmonė, tvarkanti pagrindinius Lietuvos Respublikos registrus (Juridinių asmenų registrą, Nekilnojamojo turto kadastrą ir registrą).
 
@@ -797,9 +803,13 @@ h) Saugusis valstybinis duomenų perdavimo tinklas;
 Papildyta papunkčiu:
 [Nr. XIII-3257](../../pakeitimai/2020/XIII-3090.md), 2020-06-30, paskelbta TAR 2020-07-15, i. k. 2020-15772
 
-i) Lietuvos viešojo saugumo ir pagalbos tarnybų skaitmeninio mobiliojo radijo ryšio tinklas.
+i) Lietuvos viešojo saugumo ir pagalbos tarnybų skaitmeninio mobiliojo radijo ryšio tinklas;
 Papildyta papunkčiu:
 [Nr. XIII-3257](../../pakeitimai/2020/XIII-3090.md), 2020-06-30, paskelbta TAR 2020-07-15, i. k. 2020-15772
+
+j) valstybinės reikšmės vidaus vandens keliuose esančios apsauginės dambos, bunos, laivų šliuzai.
+Papildyta papunkčiu:
+[Nr. XIV-529](../../pakeitimai/2021/XIV-529.md), 2021-09-16, paskelbta TAR 2021-09-17, i. k. 2021-19624
 
 2. Nacionaliniam saugumui užtikrinti svarbią reikšmę turinti infrastruktūra:
 
@@ -968,3 +978,8 @@ Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaug
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-347](../../pakeitimai/2021/XIV-347.md), 2021-05-25, paskelbta TAR 2021-06-01, i. k. 2021-12503
 Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatymo Nr. IX-1132 19 straipsnio pakeitimo ir Įstatymo papildymo 13-2 straipsniu įstatymas
+
+25.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-529](../../pakeitimai/2021/XIV-529.md), 2021-09-16, paskelbta TAR 2021-09-17, i. k. 2021-19624
+Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatymo Nr. IX-1132 1 ir 4 priedų pakeitimo įstatymas
