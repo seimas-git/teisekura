@@ -22,28 +22,34 @@ Straipsnio pakeitimai:
 [Nr. IX-1214](../pakeitimai/2002/IX-1214.md), 2002-12-03, Žin., 2002, Nr. 123-5510 (2002-12-24)
 [Nr. XII-226](../pakeitimai/2013/XII-226.md), 2013-04-11, Žin., 2013, Nr. 42-2042 (2013-04-24)
 
-2 straipsnis. Vidaus vandenų transporto sąvoka
+2 straipsnis. Pagrindinės šio įstatymo sąvokos
 
-Vidaus vandenų transportas – sudėtinė Lietuvos Respublikos ūkio ir socialinės infrastruktūros dalis, skirta laivybai, žmonėms, bagažui ir (arba) kroviniams vežti vidaus vandenimis.
+1. Vidaus vandenų transportas – sudėtinė Lietuvos Respublikos ūkio ir socialinės infrastruktūros dalis, skirta laivybai, žmonėms, bagažui ir (arba) kroviniams vežti vidaus vandenimis.
+
+2. Vidaus vandenų transporto infrastruktūra – transporto infrastruktūros dalis, kurią sudaro vidaus vandenų keliai, apsauginės dambos, bunos, laivų šliuzai.
 
 Straipsnio pakeitimai:
 [Nr. X-224](../pakeitimai/2005/X-224.md), 2005-05-26, Žin., 2005, Nr. 72-2589 (2005-06-09)
 [Nr. X-1790](../pakeitimai/2008/X-1790.md), 2008-11-06, Žin., 2008, Nr. 134-5177 (2008-11-22)
+Straipsnio pakeitimai:
+[Nr. XIV-526](../pakeitimai/2021/XIV-526.md), 2021-09-16, paskelbta TAR 2021-09-17, i. k. 2021-19619
 
 3 straipsnis. Vidaus vandenų transporto objektų nuosavybė
 
-1. Vidaus vandenų transporto priemonės, uostų ir prieplaukų pastatai ir įrenginiai nuosavybės teise gali priklausyti Lietuvos Respublikos valstybei, savivaldybėms, Lietuvos Respublikos ir užsienio fiziniams bei juridiniams asmenims, kitoms organizacijoms ar jų padaliniams, užsienio valstybėms.
-Straipsnio dalies pakeitimai:
-[Nr. XII-2255](../pakeitimai/2016/XII-2255.md), 2016-03-17, paskelbta TAR 2016-03-25, i. k. 2016-06344
+1. Vidaus vandenų transporto infrastruktūra ir vidaus vandenų transporto priemonės nuosavybės teise gali priklausyti Lietuvos valstybei, savivaldybėms, Lietuvos Respublikos ir užsienio fiziniams bei juridiniams asmenims, kitoms organizacijoms ar jų padaliniams, užsienio valstybėms.
 
-2. Valstybinės reikšmės vidaus vandenų keliai ir jų infrastruktūra (hidrotechninių ir inžinerinių statinių kompleksas) nuosavybės teise priklauso tik Lietuvos valstybei.
+2. Valstybinės reikšmės vidaus vandenų keliai nuosavybės teise priklauso tik Lietuvos valstybei.
 
-3. Vietinės reikšmės vidaus vandenų keliai ir jų infrastruktūra (hidrotechninių ir inžinerinių statinių kompleksas) nuosavybės teise priklauso savivaldybėms.
+3. Valstybinės reikšmės vidaus vandenų transporto infrastruktūra, išskyrus valstybinės reikšmės vidaus vandenų kelius, gali priklausyti valstybei, uždarajai akcinei bendrovei ar akcinei bendrovei, kurių visos akcijos nuosavybės teise priklauso valstybei (toliau – valstybės valdoma bendrovė), arba uždarajai akcinei bendrovei ar akcinei bendrovei, kurių visos akcijos nuosavybės teise priklauso valstybės valdomai bendrovei.
+
+4. Vietinės reikšmės vidaus vandenų transporto infrastruktūra nuosavybės teise priklauso savivaldybėms.
 
 Straipsnio pakeitimai:
 Nr. VIII-1900, 00.08.29, Žin., 2000, Nr.75-2267 (00.09.07)
 Nr. VIII-1964, 00.09.26, Žin., 2000, Nr.85-2585 (00.10.11)
 [Nr. X-1790](../pakeitimai/2008/X-1790.md), 2008-11-06, Žin., 2008, Nr. 134-5177 (2008-11-22)
+Straipsnio pakeitimai:
+[Nr. XIV-526](../pakeitimai/2021/XIV-526.md), 2021-09-16, paskelbta TAR 2021-09-17, i. k. 2021-19619
 
 4 straipsnis. Vidaus vandenų transporto valstybinis valdymas
 
@@ -185,7 +191,9 @@ VIDAUS VANDENŲ KELIAI IR JŲ ĮRENGINIAI
 
 3. Vidaus vandenų kelius valdo, tvarko, prižiūri ir eksploatuoja vidaus vandenų kelių valdytojas.
 
-4. Valstybinės reikšmės vidaus vandenų kelių valdytojas – valstybės įmonė, kurią skiria Vyriausybė ar jos įgaliota institucija, – valdo, tvarko, prižiūri ir eksploatuoja valstybinės reikšmės vidaus vandenų kelius.
+4. Vyriausybė skiria valstybinės reikšmės vidaus vandenų kelių valdytoją, kuris tvarko, prižiūri ir eksploatuoja valstybinės reikšmės vidaus vandenų kelius.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-526](../pakeitimai/2021/XIV-526.md), 2021-09-16, paskelbta TAR 2021-09-17, i. k. 2021-19619
 
 5. Vietinės reikšmės vidaus vandenų kelių valdytojas, kurį skiria savivaldybės institucija, organizuoja vietinės reikšmės vidaus vandenų kelių valdymą, tvarkymą, priežiūrą ir eksploatavimą. Valdytojui parinkti skelbiamas konkursas arba vietinės reikšmės vidaus vandenų keliams valdyti steigiama įmonė.
 
@@ -1376,3 +1384,8 @@ Lietuvos Respublikos vidaus vandenų transporto kodekso 18 straipsnio pakeitimo 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-294](../pakeitimai/2021/XIV-294.md), 2021-05-13, paskelbta TAR 2021-05-27, i. k. 2021-11762
 Lietuvos Respublikos vidaus vandenų transporto kodekso 30 straipsnio pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-526](../pakeitimai/2021/XIV-526.md), 2021-09-16, paskelbta TAR 2021-09-17, i. k. 2021-19619
+Lietuvos Respublikos vidaus vandenų transporto kodekso 2, 3 ir 6 straipsnių pakeitimo įstatymas
