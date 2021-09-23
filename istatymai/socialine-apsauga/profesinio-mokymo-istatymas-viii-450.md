@@ -903,7 +903,9 @@ Teisės į valstybės finansuojamą profesinį mokymą neturi:
 
 38 straipsnis. Materialinė parama
 
-1. Mokiniams, kurie mokosi pagal profesinio mokymo programas siekdami įgyti pirmąją kvalifikaciją, pataisos pareigūnų profesinio mokymo įstaigų ir vidaus reikalų profesinio mokymo įstaigų mokiniams Vyriausybės nustatyta tvarka gali būti mokamos stipendijos ir teikiama kita materialinė parama.
+1. Mokiniams, kurie mokosi pagal formaliojo profesinio mokymo programas ar jų modulius, siekdami įgyti pirmąją kvalifikaciją, pataisos pareigūnų profesinio mokymo įstaigų ir vidaus reikalų profesinio mokymo įstaigų mokiniams Vyriausybės nustatyta tvarka gali būti mokamos stipendijos ir teikiama kita materialinė parama. Mokymosi stipendija nemokama mokiniams, neturintiems teisės į valstybės finansuojamą vietą, o mokiniams, kuriems laikinai atimta ar apribota laisvė, nemokama socialinė stipendija ir neteikiama kita materialinė parama.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-536](../../pakeitimai/2021/XIV-536.md), 2021-09-23, paskelbta TAR 2021-09-29, i. k. 2021-20295
 
 11. Vyriausybės nustatyta tvarka iš valstybės biudžeto lėšų tikslinės stipendijos gali būti mokamos mokiniams, įstojusiems į Vyriausybės patvirtintų prioritetinių formaliųjų profesinio mokymo programų valstybės finansuojamas vietas. Tikslinė stipendija mokama neturintiems skolų mokiniams ne rečiau kaip kartą per pusę metų visą mokymosi laikotarpį, bet ne ilgiau kaip mokymo programos nustatyta trukmė. Atitinkamų metų prioritetines formaliojo profesinio mokymo programas nustato Vyriausybė iki kiekvienų metų vasario 2 dienos, atsižvelgdama į ministerijų pasiūlymus, valstybės ūkinės, socialinės, kultūrinės ir regioninės plėtros poreikius, nacionalinės žmogiškųjų išteklių stebėsenos, užimtumo ir darbo rinkos stebėsenos informaciją bei valstybės finansines galimybes. Tikslines stipendijas administruoja Valstybinis studijų fondas.
 Papildyta straipsnio dalimi:
@@ -977,7 +979,7 @@ Straipsnio dalies pakeitimai:
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                     ALGIRDAS BRAZAUSKAS
+RESPUBLIKOS PREZIDENTAS                                                      ALGIRDAS BRAZAUSKAS
 
 Pakeitimai:
 1.
@@ -1087,3 +1089,8 @@ Lietuvos Respublikos profesinio mokymo įstatymo Nr. VIII-450 14 straipsnio pake
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3154](../../pakeitimai/2020/XIII-3154.md), 2020-06-25, paskelbta TAR 2020-06-29, i. k. 2020-14369
 Lietuvos Respublikos profesinio mokymo įstatymo Nr. VIII-450 36 ir 38 straipsnių pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-536](../../pakeitimai/2021/XIV-536.md), 2021-09-23, paskelbta TAR 2021-09-29, i. k. 2021-20295
+Lietuvos Respublikos profesinio mokymo įstatymo Nr. VIII-450 38 straipsnio pakeitimo įstatymas
