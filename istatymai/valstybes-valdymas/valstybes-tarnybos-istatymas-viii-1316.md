@@ -1308,7 +1308,7 @@ LIETUVOS RESPUBLIKOS VALSTYBĖS TARNAUTOJŲ PAREIGYBIŲ PAREIGINIŲ ALGŲ KOEFIC
  7,4–14
 
  7.1.
- patarėjas, vyriausiojo prokuroro padėjėjas, teismo pirmininko padėjėjas, teismo skyriaus pirmininko patarėjas, teisėjo vyresnysis padėjėjas, gynybos patarėjo pavaduotojas, Seimo nuolatinis atstovas Europos Sąjungoje, specialusis atašė, vyriausiasis specialistas (Seimo kanceliarijoje)
+ patarėjas, vyriausiojo prokuroro padėjėjas, teismo pirmininko padėjėjas, teismo skyriaus pirmininko patarėjas, teisėjo vyresnysis padėjėjas, gynybos patarėjo pavaduotojas, Seimo nuolatinis atstovas Europos Sąjungoje, specialusis atašė, prekybos atstovas, vyriausiasis specialistas (Seimo kanceliarijoje)
  Respublikos Prezidento atstovas spaudai,  Seimo Pirmininko atstovas spaudai, Ministro Pirmininko atstovas spaudai, ministro atstovas spaudai
  9,2–15
  8,3–14,5
@@ -1341,6 +1341,7 @@ Priedo pakeitimai:
 [Nr. XIII-2609](../../pakeitimai/2019/XIII-2609.md), 2019-12-05, paskelbta TAR 2019-12-19, i. k. 2019-20565
 [Nr. XIII-2809](../../pakeitimai/2020/XIII-2809.md), 2020-03-12, paskelbta TAR 2020-03-17, i. k. 2020-05602
 [Nr. XIV-144](../../pakeitimai/2020/XIV-144.md), 2020-12-23, paskelbta TAR 2021-01-07, i. k. 2021-00266
+[Nr. XIV-556](../../pakeitimai/2021/XIV-556.md), 2021-09-30, paskelbta TAR 2021-10-08, i. k. 2021-21224
 
 Lietuvos Respublikos
 valstybės tarnybos įstatymo
@@ -2294,3 +2295,8 @@ Lietuvos Respublikos valstybės tarnybos įstatymo Nr. VIII-1316 5, 33 straipsni
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-481](../../pakeitimai/2021/XIV-481.md), 2021-06-30, paskelbta TAR 2021-07-14, i. k. 2021-15860
 Lietuvos Respublikos valstybės tarnybos įstatymo Nr. VIII-1316 10, 11, 17, 28 ir 51 straipsnių pakeitimo įstatymas
+
+37.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-556](../../pakeitimai/2021/XIV-556.md), 2021-09-30, paskelbta TAR 2021-10-08, i. k. 2021-21224
+Lietuvos Respublikos valstybės tarnybos įstatymo Nr. VIII-1316 2, 10, 49 straipsnių ir 1 priedo pakeitimo įstatymas
