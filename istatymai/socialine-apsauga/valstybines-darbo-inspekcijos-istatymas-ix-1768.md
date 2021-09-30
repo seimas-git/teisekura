@@ -43,10 +43,11 @@ Valstybinė darbo inspekcija savo veikloje vadovaujasi Lietuvos Respublikos Kons
 
 4 straipsnis. Valstybinės darbo inspekcijos kompetencija
 
-Valstybinės darbo inspekcijos kompetencijai priskiriama nelaimingų atsitikimų darbe, profesinių ligų, darbuotojų saugos ir sveikatos, norminių darbo teisės aktų pažeidimų prevencija ir Lietuvos Respublikos darbo kodekso, darbuotojų saugą ir sveikatą bei darbo santykius reglamentuojančių įstatymų ir kitų norminių teisės aktų kontrolė įmonėse, įstaigose, organizacijose ar kitose organizacinėse struktūrose, nepaisant jų nuosavybės formos, rūšies, veiklos pobūdžio, taip pat tais atvejais, kai darbdavys yra fizinis asmuo (toliau – darbdaviai).
+Valstybinės darbo inspekcijos kompetencijai priskiriama nelaimingų atsitikimų darbe, profesinių ligų, darbuotojų saugos ir sveikatos, norminių darbo teisės aktų pažeidimų prevencija ir Lietuvos Respublikos darbo kodekso, darbuotojų saugą ir sveikatą bei darbo santykius reglamentuojančių įstatymų ir kitų norminių teisės aktų laikymosi kontrolė įmonėse, įstaigose, organizacijose ar kitose organizacinėse struktūrose, nepaisant jų nuosavybės formos, rūšies, veiklos pobūdžio, taip pat tais atvejais, kai darbdavys yra fizinis asmuo (toliau – darbdaviai), ir tais atvejais, kai savarankišką veiklą vykdo savarankiškai dirbantys asmenys, jeigu jiems taikomi darbuotojų saugos ir sveikatos norminių teisės aktų reikalavimai (toliau – savarankiškai dirbantys asmenys).
 
 Straipsnio pakeitimai:
 [Nr. XIII-1160](../../pakeitimai/2018/XIII-1160.md), 2018-05-17, paskelbta TAR 2018-05-28, i. k. 2018-08533
+[Nr. XIV-552](../../pakeitimai/2021/XIV-552.md), 2021-09-30, paskelbta TAR 2021-10-08, i. k. 2021-21219
 
 ANTRASIS SKIRSNIS
 VALSTYBINĖS DARBO INSPEKCIJOS STRUKTŪRA IR FUNKCIJOS
@@ -163,13 +164,16 @@ Nr. X-1841, 2008-11-14, Žin., 2008, Nr. 137-5385 (2008-11-29)
 
 1. Valstybinės darbo inspekcijos inspektoriai turi šias teises:
 
-1) pateikę valstybės tarnautojo pažymėjimą ir įgaliojimą, laisvai ir be išankstinio perspėjimo bet kuriuo paros metu įeiti į bet kurią darbo vietą tikrinti, ar laikomasi darbuotojų saugą ir sveikatą bei darbo santykius reglamentuojančių įstatymų ar kitų norminių teisės aktų reikalavimų;
+1) pateikę valstybės tarnautojo pažymėjimą ir sprendimą atlikti inspektavimą, laisvai ir be išankstinio perspėjimo bet kuriuo paros metu įeiti tikrinti, ar laikomasi darbuotojų saugą ir sveikatą bei darbo santykius reglamentuojančių įstatymų ar kitų norminių teisės aktų reikalavimų, į bet kurią darbo vietą ar (ir) savarankiškos veiklos vykdymo vietą, išskyrus atvejus, kai savarankiška veikla vykdoma gyvenamosiose patalpose. Jeigu savarankiška veikla vykdoma gyvenamosiose patalpose, Valstybinės darbo inspekcijos inspektoriai be išankstinio perspėjimo įeiti gali tik su gyvenamosios patalpos savininko, naudotojo sutikimu arba įeiti gali iš anksto, bet ne vėliau kaip prieš vieną darbo dieną, jį perspėję ir inspektavimo laiką suderinę su savarankiškos veiklos vykdymo laiku;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2596](../../pakeitimai/2019/XIII-2596.md), 2019-12-03, paskelbta TAR 2019-12-12, i. k. 2019-20029
+[Nr. XIV-552](../../pakeitimai/2021/XIV-552.md), 2021-09-30, paskelbta TAR 2021-10-08, i. k. 2021-21219
 
 2) gauti iš darbdavio duomenis ir dokumentus (jų nuorašus, išrašus) ir kitus įrodymus, reikalingus Valstybinės darbo inspekcijos funkcijoms atlikti;
 
-3) gauti iš darbdaviams atstovaujančių asmenų, darbdavio įgaliotų asmenų, darbuotojų, kitų tikrinamoje darbo vietoje esančių asmenų paaiškinimus žodžiu ar raštu dėl darbo, darbuotojų saugos ir sveikatos įstatymų, kitų norminių teisės aktų, reglamentuojančių darbuotojų saugą ir sveikatą bei darbo santykius, pažeidimų ar dėl Valstybinės darbo inspekcijos nurodymų nevykdymo (jeigu nėra galimybės gauti šią informaciją vietoje, darbdaviui atstovaujantis asmuo ar darbdavio įgaliotas asmuo kviečiamas į Valstybinės darbo inspekcijos struktūrinį padalinį);
+3) gauti iš darbdaviams atstovaujančių asmenų, darbdavio įgaliotų asmenų, darbuotojų, savarankiškai dirbančių asmenų, kitų tikrinamoje darbo vietoje esančių asmenų paaiškinimus žodžiu ar raštu dėl darbo, darbuotojų saugos ir sveikatos įstatymų, kitų norminių teisės aktų, reglamentuojančių darbuotojų saugą ir sveikatą bei darbo santykius, pažeidimų ar dėl Valstybinės darbo inspekcijos nurodymų nevykdymo (jeigu nėra galimybės gauti šią informaciją vietoje, darbdaviui atstovaujantis asmuo ar darbdavio įgaliotas asmuo arba savarankiškai dirbantis asmuo kviečiamas į Valstybinės darbo inspekcijos struktūrinį padalinį);
+Straipsnio punkto pakeitimai:
+[Nr. XIV-552](../../pakeitimai/2021/XIV-552.md), 2021-09-30, paskelbta TAR 2021-10-08, i. k. 2021-21219
 
 4) tiriant įvykius darbe, dėl kurių sunkiai pakenkiama darbuotojų sveikatai ar darbuotojai miršta, jeigu būtina, nemokamai naudotis darbdavio ryšio ir transporto priemonėmis;
 Straipsnio punkto pakeitimai:
@@ -184,9 +188,13 @@ Straipsnio punkto pakeitimai:
 
 7) teikti darbdaviui atstovaujančiam asmeniui, darbdavio įgaliotam asmeniui nurodymus dėl įmonėje statomų, rekonstruojamų statinių bei darbo priemonių projektų, kai paaiškėja, kad projektuose numatyti sprendimai neatitinka darbuotojų saugos ir sveikatos norminių teisės aktų reikalavimų;
 
-8) vyriausiojo valstybinio darbo inspektoriaus nustatyta tvarka uždrausti darbdaviui naudoti darbo ir asmeninės apsaugos priemones, jeigu jos neatitinka darbuotojų saugos ir sveikatos ar kitų norminių teisės aktų reikalavimų;
+8) vyriausiojo valstybinio darbo inspektoriaus nustatyta tvarka uždrausti darbdaviui ar savarankiškai dirbančiam asmeniui naudoti darbo ir asmenines apsaugos priemones, jeigu jos neatitinka darbuotojų saugos ir sveikatos ar kitų norminių teisės aktų reikalavimų;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-552](../../pakeitimai/2021/XIV-552.md), 2021-09-30, paskelbta TAR 2021-10-08, i. k. 2021-21219
 
-9) reikalauti, kad darbdaviui atstovaujantis asmuo ar darbdavio įgaliotas asmuo nedelsdamas sustabdytų darbus: kai darbuotojai neapmokyti ir (ar) neinstruktuoti saugiai dirbti, kai sugedus darbo priemonei ar susidarius avarinei situacijai yra pavojus saugai ir sveikatai, kai dirbama pažeidžiant technologinius reglamentus, neįrengus reikiamų kolektyvinės apsaugos priemonių arba kai darbuotojas (darbuotojai) neaprūpinti asmeninėmis apsaugos priemonėmis ir kitais atvejais, kai darbo aplinka kenksminga ir (ar) pavojinga sveikatai, gyvybei;
+9) vyriausiojo valstybinio darbo inspektoriaus nustatyta tvarka reikalauti, kad darbdaviui atstovaujantis asmuo ar darbdavio įgaliotas asmuo nedelsdamas sustabdytų darbus, jeigu darbuotojai neapmokyti ir (ar) neinstruktuoti saugiai dirbti; jeigu sugedus darbo priemonei ar susidarius avarinei situacijai yra pavojus darbuotojų saugai ir sveikatai; jeigu dirbama pažeidžiant technologinius reglamentus, neįrengus reikiamų kolektyvinės apsaugos priemonių arba jeigu darbuotojai neaprūpinti asmeninėmis apsaugos priemonėmis ir kitais atvejais, kai darbo aplinka kenksminga ir (ar) pavojinga sveikatai, gyvybei, arba reikalauti, kad savarankiškai dirbantis asmuo sustabdytų darbus, jeigu jis, vykdydamas savarankišką veiklą jos vykdymo vietoje, kurioje esamos apsaugos priemonės neužtikrina savarankiškai dirbančio asmens apsaugos nuo rizikos veiksnių, nenaudoja asmeninių apsaugos priemonių ar esamos kolektyvinės ir (ar) naudojamos asmeninės apsaugos priemonės neužtikrina jo saugos, taip pat kitais atvejais, kai darbo aplinka kenksminga ir (ar) pavojinga sveikatai, gyvybei;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-552](../../pakeitimai/2021/XIV-552.md), 2021-09-30, paskelbta TAR 2021-10-08, i. k. 2021-21219
 
 10) laikinai – iki 7 darbo dienų – paimti iš darbdavio dokumentus, reikalingus Valstybinės darbo inspekcijos funkcijoms atlikti, surašant ir pateikiant šių dokumentų paėmimo aktą, arba daryti šių dokumentų kopijas ar išrašus. Jei dokumentai yra paimami, Valstybinės darbo inspekcijos inspektorius darbdaviui atstovaujančio asmens prašymu privalo leisti šiam pasidaryti paimamų dokumentų kopijas. Darbdaviui atstovaujantis asmuo turi teisę reikalauti minėtų kopijų tikrumą patvirtinti Valstybinės darbo inspekcijos inspektoriaus žyma;
 
@@ -262,7 +270,9 @@ INSPEKTAVIMO TVARKA
 
 11 straipsnis. Inspektavimas
 
-1. Inspektuodami darbdavį Valstybinės darbo inspekcijos inspektoriai praneša darbdaviui atstovaujančiam asmeniui apie inspektavimą, jeigu nemano, kad toks pranešimas gali pakenkti atlikti pareigas.
+1. Valstybinės darbo inspekcijos inspektoriai praneša darbdaviui atstovaujančiam asmeniui ar (ir) savarankiškai dirbančiam asmeniui apie inspektavimą, jeigu nemano, kad toks pranešimas gali pakenkti atlikti pareigas, ir (ar) gyvenamosios patalpos savininkui, naudotojui šio Įstatymo 9 straipsnio 1 dalies 1 punkte nustatyta tvarka, jeigu savarankiška veikla vykdoma gyvenamosiose patalpose.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-552](../../pakeitimai/2021/XIV-552.md), 2021-09-30, paskelbta TAR 2021-10-08, i. k. 2021-21219
 
 2. Valstybinės darbo inspekcijos inspektoriai apie savo atvykimą praneša darbuotojų atstovams, jei inspektavimas atliekamas jų prašymu.
 
@@ -270,9 +280,10 @@ INSPEKTAVIMO TVARKA
 Straipsnio dalies pakeitimai:
 [Nr. XII-1805](../../pakeitimai/2015/XII-1805.md), 2015-06-18, paskelbta TAR 2015-06-29, i. k. 2015-10365
 
-4. Valstybinės darbo inspekcijos inspektoriai, atlikę inspektavimą ir nustatę darbo įstatymų, darbuotojų saugos ir sveikatos norminių teisės aktų pažeidimų, surašo patvirtintos formos dokumentus (reikalavimą, protokolą, aktą, nutarimą ir kt.). Jie įteikiami darbdaviui atstovaujančiam asmeniui ar darbdavio įgaliotam asmeniui pasirašytinai arba išsiunčiami paštu.
+4. Valstybinės darbo inspekcijos inspektoriai, atlikę inspektavimą ir nustatę darbo įstatymų, darbuotojų saugos ir sveikatos norminių teisės aktų pažeidimų, surašo patvirtintos formos dokumentus (reikalavimą, protokolą, aktą, nutarimą ir kt.). Jie įteikiami darbdaviui atstovaujančiam asmeniui ar darbdavio įgaliotam asmeniui arba savarankiškai dirbančiam asmeniui pasirašytinai arba išsiunčiami paštu ar elektroninių ryšių priemonėmis.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1160](../../pakeitimai/2018/XIII-1160.md), 2018-05-17, paskelbta TAR 2018-05-28, i. k. 2018-08533
+[Nr. XIV-552](../../pakeitimai/2021/XIV-552.md), 2021-09-30, paskelbta TAR 2021-10-08, i. k. 2021-21219
 
 5. Su inspektavimo rezultatais ir surašytais dokumentais darbuotojų atstovai supažindinami jų prašymu.
 
