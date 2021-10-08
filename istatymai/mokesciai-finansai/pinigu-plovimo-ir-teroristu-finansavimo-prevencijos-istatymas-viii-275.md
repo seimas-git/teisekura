@@ -314,7 +314,9 @@ Straipsnio punkto pakeitimai:
 
 9) informuoja finansų įstaigas ir kitus įpareigotuosius subjektus, teisėsaugos ir kitas valstybės institucijas apie jų pranešimų apie įtartinas pinigines operacijas ar sandorius, apie pastebėtus galimo pinigų plovimo ir (ar) teroristų finansavimo požymius ar šio įstatymo pažeidimus, analizės ir tyrimų rezultatus;
 
-10) pagal Reglamentą (ES) Nr. 1093/2010, Reglamentą (ES) Nr. 1094/2010 ir Reglamentą (ES) Nr. 1095/2010 bendradarbiauja su Europos priežiūros institucijomis ir teikia joms visą jų užduotims atlikti būtiną informaciją.
+10) pagal Reglamentą (ES) Nr. 1093/2010 bendradarbiauja su Europos bankininkystės institucija ir teikia jai visą jos užduotims atlikti būtiną informaciją.
+Straipsnio punkto pakeitimai:
+[Nr. XIV-555](../../pakeitimai/2021/XIV-555.md), 2021-09-30, paskelbta TAR 2021-10-08, i. k. 2021-21223
 
 2. Šio straipsnio 1 dalies 2 ir 3 punktuose nurodyta informacija pagal poreikį teikiama Lietuvos Respublikos Seimo Nacionalinio saugumo ir gynybos komitetui bei Teisės ir teisėtvarkos komitetui vykdant parlamentinę kontrolę.
 
@@ -1254,9 +1256,10 @@ Straipsnio dalies pakeitimai:
 
 4) finansų įstaigoms ir kitiems įpareigotiesiems subjektams tvarkant informaciją šio įstatymo 19 straipsnyje nustatytais atvejais.
 
-2. Asmens duomenys tvarkomi vadovaujantis Reglamentu (ES) 2016/679, Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatymu ir Lietuvos Respublikos asmens duomenų, tvarkomų nusikalstamų veikų prevencijos, tyrimo, atskleidimo ar baudžiamojo persekiojimo už jas, bausmių vykdymo arba nacionalinio saugumo ar gynybos tikslais, teisinės apsaugos įstatymu.
+2. Asmens duomenys tvarkomi vadovaujantis Reglamentu (ES) 2016/679, 2018 m. spalio 23 d. Europos Parlamento ir Tarybos reglamentu (ES) 2018/1725 dėl fizinių asmenų apsaugos Sąjungos institucijoms, organams, tarnyboms ir agentūroms tvarkant asmens duomenis ir dėl laisvo tokių duomenų judėjimo, kuriuo panaikinamas Reglamentas (EB) Nr. 45/2001 ir Sprendimas Nr. 1247/2002/EB, Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatymu ir Lietuvos Respublikos asmens duomenų, tvarkomų nusikalstamų veikų prevencijos, tyrimo, atskleidimo ar baudžiamojo persekiojimo už jas, bausmių vykdymo arba nacionalinio saugumo ar gynybos tikslais, teisinės apsaugos įstatymu.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
+[Nr. XIV-555](../../pakeitimai/2021/XIV-555.md), 2021-09-30, paskelbta TAR 2021-10-08, i. k. 2021-21223
 
 3. Draudžiama keistis informacija su finansų įstaigomis ir kitais įpareigotaisiais subjektais, institucijomis ir kitais asmenimis iš trečiosios valstybės, jeigu dėl to yra priimtas atskiras Europos Komisijos sprendimas.
 
@@ -1798,9 +1801,10 @@ Priežiūros institucija, svarstydama, ar taikyti šiame įstatyme nustatytas po
 
 4) Europos Komisijai, Europos priežiūros institucijoms, jeigu ši informacija reikalinga jų funkcijoms atlikti;
 
-5) prižiūrimos finansų įstaigos ir kito įpareigotojo subjekto arba įmonių grupės, kuriai priklauso prižiūrimas subjektas, auditoriams, taip pat Lietuvos ir kitos Europos Sąjungos valstybės narės institucijoms, atsakingoms už šių subjektų priežiūrą, jeigu ji reikalinga jų funkcijoms atlikti, Europos Centriniam Bankui, kai pagal 2013 m. spalio 15 d. Tarybos reglamento (ES) Nr. 1024/2013, kuriuo Europos Centriniam Bankui pavedami specialūs uždaviniai, susiję su rizikos ribojimu pagrįstos kredito įstaigų priežiūros politika (OL 2013 L 287, p. 63), nuostatas finansų rinkos priežiūros funkciją atlieka Europos Centrinis Bankas;
+5) prižiūrimos finansų įstaigos ir kito įpareigotojo subjekto arba įmonių grupės, kuriai priklauso prižiūrimas subjektas, auditoriams, taip pat Lietuvos ir kitos Europos Sąjungos valstybės narės institucijoms, atsakingoms už šių subjektų priežiūrą, jeigu ji reikalinga jų funkcijoms atlikti, Europos Centriniam Bankui, kai pagal 2013 m. spalio 15 d. Tarybos reglamento (ES) Nr. 1024/2013, kuriuo Europos Centriniam Bankui pavedami specialūs uždaviniai, susiję su rizikos ribojimu pagrįstos kredito įstaigų priežiūros politika, nuostatas finansų rinkos priežiūros funkciją atlieka Europos Centrinis Bankas;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
+[Nr. XIV-555](../../pakeitimai/2021/XIV-555.md), 2021-09-30, paskelbta TAR 2021-10-08, i. k. 2021-21223
 
 6) kitoms valstybės institucijoms, jeigu ši informacija reikalinga jų funkcijoms atlikti ir jeigu tai būtina dėl finansų įstaigų ar kitų įpareigotųjų subjektų priežiūros ar pažeidimų prevencijos, jeigu joms keliami reikalavimai saugoti informaciją yra ne mažesni, negu nustatyta šiame įstatyme.
 Straipsnio punkto pakeitimai:
@@ -1828,7 +1832,7 @@ BAIGIAMOSIOS NUOSTATOS
 
 Šiame įstatyme nurodyti dydžiai eurais yra išreiškiami užsienio valiuta pagal Europos Centrinio Banko skelbiamą orientacinį euro ir užsienio valiutos santykį, o tais atvejais, kai orientacinio euro ir užsienio valiutos santykio Europos Centrinis Bankas neskelbia, – pagal Lietuvos banko skelbiamą orientacinį euro ir užsienio valiutos santykį.
 
-51 straipsnis. Informacijos pateikimas kitoms Europos Sąjungos valstybėms narėms, Europos priežiūros institucijoms ir Europos Komisijai
+51 straipsnis. Informacijos pateikimas kitoms Europos Sąjungos valstybėms narėms, Europos bankininkystės institucijai ir Europos Komisijai
 
 1. Finansinių nusikaltimų tyrimo tarnyba informuoja Europos Komisiją apie:
 
@@ -1846,28 +1850,18 @@ BAIGIAMOSIOS NUOSTATOS
 
 7) priežiūros institucijų pavadinimus, adresus, kontaktinius duomenis (telefonų numerius, elektroninio pašto adresus).
 
-Straipsnio dalies pakeitimai:
-[Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
+2. Vyriausybė ar jos įgaliota institucija, laikydamasi Reglamento (ES) Nr. 1093/2010 nuostatų, informuoja Europos bankininkystės instituciją apie finansų įstaigoms taikytas šiame įstatyme nustatytas poveikio priemones, įskaitant informaciją apie visus su jomis susijusius skundus ir jų tyrimo rezultatus.
 
-2. Vyriausybė ar jos įgaliota institucija, laikydamasi Reglamento (ES) Nr. 1093/2010, Reglamento (ES) Nr. 1094/2010 ir Reglamento (ES) Nr. 1095/2010 nuostatų, informuoja Europos priežiūros institucijas apie finansų įstaigoms taikytas šiame įstatyme nustatytas poveikio priemones, įskaitant informaciją apie visus su jomis susijusius skundus ir jų tyrimo rezultatus.
+3. Vyriausybė ar jos įgaliota institucija informuoja kitas Europos Sąjungos valstybes nares, Europos Komisiją ir, laikydamasi Reglamento (ES) Nr. 1093/2010 nuostatų, – Europos bankininkystės instituciją apie atvejus, kai:
 
-3. Vyriausybė ar jos įgaliota institucija informuoja kitas Europos Sąjungos valstybes nares, Europos Komisiją ir, laikydamasi Reglamento (ES) Nr. 1093/2010, Reglamento (ES) Nr. 1094/2010 ir Reglamento (ES) Nr. 1095/2010 nuostatų, – Europos priežiūros institucijas apie atvejus, kai:
+1) trečiosios valstybės teisės aktai neleidžia taikyti šio įstatymo 22 straipsnio 4 dalyje nustatytų reikalavimų, atsižvelgus į visus teisinius apribojimus, kurie gali trukdyti tinkamai įgyvendinti pinigų plovimo ir (ar) teroristų finansavimo prevenciją reglamentuojančių teisės aktų nuostatas, įskaitant konfidencialumo, informacijos apsaugos ir kitus keitimosi informacija apribojimus;
 
-1) trečioji valstybė atitinka šio įstatymo 2 straipsnio 21 dalies 2 punkte nustatytus reikalavimus;
-
-2) trečioji valstybė atitinka šio įstatymo 15 straipsnio 1 dalies 1 ir 3 punktuose nustatytus reikalavimus;
-
-3) trečiosios valstybės teisės aktai neleidžia taikyti šio įstatymo 22 straipsnio 4 dalyje nustatytų reikalavimų, atsižvelgus į visus teisinius apribojimus, kurie gali trukdyti tinkamai įgyvendinti pinigų plovimo ir (ar) teroristų finansavimo prevenciją reglamentuojančių teisės aktų nuostatas, įskaitant konfidencialumo, informacijos apsaugos ir kitus keitimosi informacija apribojimus;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
-
-4) trečioji valstybė atitinka šio įstatymo 23 straipsnio 4 dalyje nustatytus reikalavimus;
-
-5) pagal šio įstatymo 27 straipsnį paskiriama nacionalinius veiksmus koordinuojanti institucija.
+2) pagal šio įstatymo 27 straipsnį paskiriama nacionalinius veiksmus koordinuojanti institucija.
 
 4. Vyriausybės įgaliotos institucijos organizuoja statistinės informacijos apie pagal šio įstatymo 51 straipsnį pateiktus prašymus ir valstybės informacinėms sistemoms ar registrams, kuriuose kaupiami duomenys apie atidarytas ir uždarytas visų rūšių sąskaitas, pateiktus prašymus dėl nusikalstamų veikų, įvardytų Reglamento (ES) 2016/794 I priede, prevencijos, tyrimo, atskleidimo ar baudžiamojo persekiojimo už jas, rinkimą ir pateikimą Europos Komisijai.
-Papildyta straipsnio dalimi:
-[Nr. XIV-291](../../pakeitimai/2021/XIV-291.md), 2021-05-13, paskelbta TAR 2021-05-27, i. k. 2021-11759
+
+Straipsnio pakeitimai:
+[Nr. XIV-555](../../pakeitimai/2021/XIV-555.md), 2021-09-30, paskelbta TAR 2021-10-08, i. k. 2021-21223
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
@@ -1884,7 +1878,9 @@ priedas
 
 2. 2015 m. gegužės 20 d. Europos Parlamento ir Tarybos reglamentas (ES) 2015/847 dėl informacijos, teikiamos pervedant lėšas, ir kuriuo panaikinamas Reglamentas (EB) Nr. 1781/2006, su paskutiniais pakeitimais, padarytais 2019 m. gruodžio 27 d. Europos Parlamento ir Tarybos reglamentu (ES) 2019/2175.
 
-3. 2015 m. gegužės 20 d. Europos Parlamento ir Tarybos direktyva (ES) 2015/849 dėl finansų sistemos naudojimo pinigų plovimui ir teroristų finansavimui prevencijos, kuria iš dalies keičiamas Europos Parlameno ir Tarybos reglamentas (ES) Nr. 648/2012 ir panaikinama Europos Parlamento ir Tarybos direktyva 2005/60/EB bei Komisijos direktyva 2006/70/EB, su paskutiniais pakeitimais, padarytais 2018 m. gegužės 30 d. Europos Parlamento ir Tarybos direktyva (ES) 2018/843.
+3. 2015 m. gegužės 20 d. Europos Parlamento ir Tarybos direktyva (ES) 2015/849 dėl finansų sistemos naudojimo pinigų plovimui ir teroristų finansavimui prevencijos, kuria iš dalies keičiamas Europos Parlameno ir Tarybos reglamentas (ES) Nr. 648/2012 ir panaikinama Europos Parlamento ir Tarybos direktyva 2005/60/EB bei Komisijos direktyva 2006/70/EB, su paskutiniais pakeitimais, padarytais 2019 m. gruodžio 18 d. Europos Parlamento ir Tarybos direktyva (ES) 2019/2177.
+Punkto pakeitimai:
+[Nr. XIV-555](../../pakeitimai/2021/XIV-555.md), 2021-09-30, paskelbta TAR 2021-10-08, i. k. 2021-21223
 
 4. 2018 m. gegužės 7 d. Europos Komisijos deleguotasis reglamentas (ES) 2018/1108, kuriuo Europos Parlamento ir Tarybos direktyva (ES) 2015/849 papildoma elektroninių pinigų išleidėjų ir mokėjimo paslaugų teikėjų pagrindinių kontaktinių punktų skyrimo kriterijų techniniais reguliavimo standartais ir jų funkcijas reglamentuojančiomis taisyklėmis.
 
@@ -2069,3 +2065,8 @@ Lietuvos Respublikos pinigų plovimo ir teroristų finansavimo prevencijos įsta
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-334](../../pakeitimai/2021/XIV-249.md), 2021-05-20, paskelbta TAR 2021-06-03, i. k. 2021-12773
 Lietuvos Respublikos pinigų plovimo ir teroristų finansavimo prevencijos įstatymo Nr. VIII-275 3 straipsnio pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-555](../../pakeitimai/2021/XIV-555.md), 2021-09-30, paskelbta TAR 2021-10-08, i. k. 2021-21223
+Lietuvos Respublikos pinigų plovimo ir teroristų finansavimo prevencijos įstatymo Nr. VIII-275 5, 24, 48, 51 straipsnių ir priedo pakeitimo įstatymas
