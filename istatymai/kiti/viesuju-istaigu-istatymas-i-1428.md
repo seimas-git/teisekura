@@ -443,15 +443,20 @@ Straipsnio pakeitimai:
 
 111 straipsnis. Viešųjų įstaigų, kurių savininkė arba dalininkė yra valstybė arba savivaldybė, bendrųjų funkcijų centralizuotas atlikimas
 
-1. Dalis viešųjų įstaigų, kurių savininkė arba dalininkė yra valstybė arba savivaldybė,  bendrųjų funkcijų (buhalterinės apskaitos, dokumentų valdymo, personalo administravimo ir kitos pagalbinio pobūdžio funkcijos), kurios padeda įgyvendinti viešajai įstaigai teisės aktuose nustatytus uždavinius (toliau –  bendrosios funkcijos), gali būti atliekamos centralizuotai.
+1. Dalis viešųjų įstaigų, kurių savininkė arba dalininkė yra valstybė arba savivaldybė, bendrųjų funkcijų (buhalterinės apskaitos, dokumentų valdymo, personalo administravimo, viešųjų pirkimų procedūrų atlikimo ir kitos pagalbinio pobūdžio funkcijos), kurios padeda įgyvendinti viešajai įstaigai teisės aktuose nustatytus uždavinius (toliau – bendrosios funkcijos), gali būti atliekamos centralizuotai.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-547](../../pakeitimai/2021/XIV-547.md), 2021-09-30, paskelbta TAR 2021-10-15, i. k. 2021-21634
 
-2. Sprendimą dėl biudžetinės įstaigos (įstaigų), kuri (kurios) centralizuotai atliktų šio straipsnio 1 dalyje nurodytas bendrąsias funkcijas, priima:
+2. Sprendimą dėl įstaigos (įstaigų), kuri (kurios) centralizuotai atliktų šio straipsnio 1 dalyje nurodytas bendrąsias funkcijas, priima:
 
 1) Vyriausybė – dėl viešosios įstaigos, kurios savininkė arba dalininkė, turinti daugiau kaip pusę balsų visuotiniame dalininkų susirinkime, yra valstybė;
 
 2) savivaldybės taryba – dėl viešosios įstaigos, kurios savininkė arba dalininkė, turinti daugiau kaip pusę balsų visuotiniame dalininkų susirinkime, yra savivaldybė;
 
 3) visuotinis dalininkų susirinkimas – dėl šios dalies 1 ir 2 punktuose nenurodytų viešųjų įstaigų, kurių dalininkė yra valstybė arba savivaldybė.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIV-547](../../pakeitimai/2021/XIV-547.md), 2021-09-30, paskelbta TAR 2021-10-15, i. k. 2021-21634
 
 3. Centralizuoto viešųjų įstaigų bendrųjų funkcijų atlikimo tvarką nustato Vyriausybė.
 
@@ -801,3 +806,8 @@ Lietuvos Respublikos viešųjų įstaigų įstatymo Nr. I-1428 2 straipsnio pake
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-246](../../pakeitimai/2021/XIV-246.md), 2021-04-15, paskelbta TAR 2021-04-28, i. k. 2021-08854
 Lietuvos Respublikos viešųjų įstaigų įstatymo Nr. I-1428 8-1 straipsnio pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-547](../../pakeitimai/2021/XIV-547.md), 2021-09-30, paskelbta TAR 2021-10-15, i. k. 2021-21634
+Lietuvos Respublikos viešųjų įstaigų įstatymo Nr. I-1428 11-1 straipsnio pakeitimo įstatymas
