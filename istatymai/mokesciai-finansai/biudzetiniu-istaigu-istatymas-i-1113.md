@@ -189,13 +189,18 @@ Straipsnio punkto pakeitimai:
 
 91 straipsnis. Biudžetinių įstaigų bendrųjų funkcijų centralizuotas atlikimas
 
-1. Dalis biudžetinių įstaigų bendrųjų funkcijų (buhalterinės apskaitos, dokumentų valdymo, personalo administravimo ir kitos pagalbinio pobūdžio funkcijos), kurios padeda įgyvendinti biudžetinei įstaigai teisės aktuose nustatytus uždavinius (toliau – bendrosios funkcijos), gali būti atliekamos centralizuotai.  Biudžetinės įstaigos bendrųjų funkcijų atlikimas gali būti centralizuotas tiek, kad nebūtų ribojama šios įstaigos vadovo galimybė atlikti pareigas, nustatytas šio įstatymo 9 straipsnyje.
+1. Dalis biudžetinių įstaigų bendrųjų funkcijų (buhalterinės apskaitos, dokumentų valdymo, personalo administravimo, viešųjų pirkimų procedūrų atlikimo ir kitos pagalbinio pobūdžio funkcijos), kurios padeda įgyvendinti biudžetinei įstaigai teisės aktuose nustatytus uždavinius (toliau – bendrosios funkcijos), gali būti atliekamos centralizuotai. Biudžetinės įstaigos bendrųjų funkcijų atlikimas gali būti centralizuotas tiek, kad nebūtų ribojama šios įstaigos vadovo galimybė atlikti pareigas, nustatytas šio įstatymo 9 straipsnyje.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-548](../../pakeitimai/2021/XIV-548.md), 2021-09-30, paskelbta TAR 2021-10-15, i. k. 2021-21635
 
-2. Vyriausybė turi teisę priimti sprendimą dėl Vyriausybės kanceliarijos, ministerijų, Vyriausybės įstaigų, Vyriausybės atstovų įstaigos, atitinkamo ministro valdymo sritims priskirtų įstaigų prie ministerijos, kitų biudžetinių įstaigų, kurių savininko teises ir pareigas įgyvendina Vyriausybė arba jos įgaliota institucija, bendrųjų funkcijų centralizuoto atlikimo ir konkrečių biudžetinių įstaigų, kurių bendrosios funkcijos bus atliekamos centralizuotai. Sprendimą dėl biudžetinės įstaigos (įstaigų), kuri (kurios) centralizuotai atliktų šioje dalyje nurodytas funkcijas, priima Vyriausybė.
+2. Vyriausybė turi teisę priimti sprendimą dėl Vyriausybės kanceliarijos, ministerijų, Vyriausybės įstaigų, Vyriausybės atstovų įstaigos, atitinkamo ministro valdymo sritims priskirtų įstaigų prie ministerijos, kitų biudžetinių įstaigų, kurių savininko teises ir pareigas įgyvendina Vyriausybė arba jos įgaliota institucija, bendrųjų funkcijų centralizuoto atlikimo ir konkrečių biudžetinių įstaigų, kurių bendrosios funkcijos bus atliekamos centralizuotai.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2237](../../pakeitimai/2019/XIII-2237.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10358
+[Nr. XIV-548](../../pakeitimai/2021/XIV-548.md), 2021-09-30, paskelbta TAR 2021-10-15, i. k. 2021-21635
 
-3. Savivaldybės taryba turi teisę priimti sprendimą dėl biudžetinių įstaigų, kurių savininkė yra savivaldybė, bendrųjų funkcijų centralizuoto atlikimo ir konkrečių biudžetinių įstaigų, kurių bendrosios funkcijos bus atliekamos centralizuotai. Sprendimą dėl biudžetinės įstaigos (įstaigų), kuri (kurios) centralizuotai atliktų šioje dalyje nurodytas funkcijas, priima savivaldybės taryba.
+3. Savivaldybės taryba turi teisę priimti sprendimą dėl biudžetinių įstaigų, kurių savininkė yra savivaldybė, bendrųjų funkcijų centralizuoto atlikimo ir konkrečių biudžetinių įstaigų, kurių bendrosios funkcijos bus atliekamos centralizuotai. Sprendimą dėl įstaigos (įstaigų), kuri (kurios) centralizuotai atliktų šioje dalyje nurodytas funkcijas, priima savivaldybės taryba.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-548](../../pakeitimai/2021/XIV-548.md), 2021-09-30, paskelbta TAR 2021-10-15, i. k. 2021-21635
 
 4. Dėl šio straipsnio 2 ir 3 dalyse nenurodytų biudžetinių įstaigų bendrųjų funkcijų centralizuoto atlikimo ir biudžetinės įstaigos (įstaigų), kuri (kurios) centralizuotai atliktų šioje dalyje nurodytas funkcijas, sprendimą turi teisę priimti šios biudžetinės įstaigos vadovas.
 
@@ -467,4 +472,9 @@ Lietuvos Respublikos biudžetinių įstaigų įstatymo Nr. I-1113 12 straipsnio 
 6.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2237](../../pakeitimai/2019/XIII-2237.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10358
+Lietuvos Respublikos biudžetinių įstaigų įstatymo Nr. I-1113 9-1 straipsnio pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-548](../../pakeitimai/2021/XIV-548.md), 2021-09-30, paskelbta TAR 2021-10-15, i. k. 2021-21635
 Lietuvos Respublikos biudžetinių įstaigų įstatymo Nr. I-1113 9-1 straipsnio pakeitimo įstatymas
