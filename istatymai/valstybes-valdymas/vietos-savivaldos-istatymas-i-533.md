@@ -225,7 +225,9 @@ Straipsnio punkto pakeitimai:
 
 25) savivaldybės saugomų teritorijų steigimas, apsauga ir tvarkymas;
 
-26) kraštovaizdžio, nekilnojamųjų kultūros vertybių ir savivaldybės įsteigtų saugomų teritorijų tvarkymas ir apsauga, savivaldybės teritorijoje esančių želdynų, želdinių apsauga, tvarkymas ir kūrimas, inventorizacijos, apskaitos, atskirųjų želdynų žemės sklypų kadastrinių matavimų ir įrašymo į Nekilnojamojo turto registrą organizavimas ir stebėsena;
+26) kraštovaizdžio, nekilnojamųjų kultūros vertybių ir savivaldybės įsteigtų saugomų teritorijų tvarkymas ir apsauga, savivaldybės želdynų ir želdinių teritorijose esančių želdynų ir želdinių apsauga, priežiūra ir tvarkymas, būklės stebėsena, želdynų kūrimo ir želdinių veisimo organizavimas ir (ar) vykdymas, želdinių ir želdynų, neatsižvelgiant į žemės, kurioje jie yra, nuosavybės formą, inventorizavimas ir apskaita, atskirųjų želdynų žemės sklypų formavimo, šių sklypų kadastro duomenų nustatymo ir jų įrašymo į Nekilnojamojo turto kadastrą organizavimas;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-203](../../pakeitimai/2021/XIV-203.md), 2021-03-23, paskelbta TAR 2021-04-08, i. k. 2021-07420
 
 27) adresų suteikimas žemės sklypams, kuriuose pagal jų naudojimo paskirtį (būdą) ar teritorijų planavimo dokumentus leidžiama pastatų statyba, pastatams, butams ir kitoms patalpoms, pavadinimų suteikimas gatvėms, savivaldybės teritorijose esantiems pastatams, statiniams ir kitiems objektams, šių adresų ir pavadinimų keitimas ar panaikinimas Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka;
 
@@ -2387,7 +2389,7 @@ Straipsnio pakeitimai:
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                             ALGIRDAS BRAZAUSKAS
+RESPUBLIKOS PREZIDENTAS                                              ALGIRDAS BRAZAUSKAS
 
 Lietuvos Respublikos
 vietos savivaldos įstatymo
@@ -3163,3 +3165,8 @@ Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 29 straipsnio pakeiti
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-487](../../pakeitimai/2021/XIV-487.md), 2021-06-30, paskelbta TAR 2021-07-14, i. k. 2021-15868
 Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 7 straipsnio pakeitimo įstatymas
+
+58.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-203](../../pakeitimai/2021/XIV-203.md), 2021-03-23, paskelbta TAR 2021-04-08, i. k. 2021-07420
+Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 6 straipsnio pakeitimo įstatymas
