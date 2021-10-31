@@ -55,7 +55,7 @@ Papildyta straipsnio dalimi:
 
 3. Šio straipsnio 1 ir 2 dalyse nurodytos valstybės paramos daugiabučiams namams atnaujinti teikimo ir atnaujinimo projektų įgyvendinimo priežiūros taisykles tvirtina Vyriausybė.
 
-4. Vyriausybės patvirtintos Daugiabučių namų atnaujinimo (modernizavimo) programos įgyvendinimą administruoja Vyriausybės įsteigta viešoji įstaiga Būsto energijos taupymo agentūra (toliau – Agentūra), kurios veikla finansuojama valstybės biudžeto lėšomis. Agentūra atlieka šias funkcijas:
+4. Vyriausybės patvirtintos Daugiabučių namų atnaujinimo (modernizavimo) programos įgyvendinimą administruoja Lietuvos Respublikos aplinkos ministerijos įgaliota institucija, kuri atlieka šias funkcijas:
 
 1) vertina savivaldybių programų atitiktį Vyriausybės patvirtintai Daugiabučių namų atnaujinimo (modernizavimo) programai;
 
@@ -63,13 +63,16 @@ Papildyta straipsnio dalimi:
 
 3) administruoja ir teikia šio straipsnio 1 ir 2 dalyse nurodytą valstybės paramą (išskyrus lengvatinių kreditų teikimą ir kredito bei palūkanų apmokėjimą už nepasiturinčius gyventojus);
 
-4) teikia ūkinę veiklą vykdantiems butų ir kitų patalpų savininkams nereikšmingą valstybės pagalbą, kuriai taikomos Europos Sąjungos valstybės pagalbos taisyklės;
+4) teikia ūkinę veiklą vykdantiems butų ir kitų patalpų savininkams nereikšmingą (de minimis) pagalbą, kuriai taikomos Europos Sąjungos nereikšmingos (de minimis) pagalbos taisyklės;
 
-5) kompensuoja bankams ar kitoms finansų įstaigoms lengvatinio kredito bendrą metinių palūkanų dalį, viršijančią šio įstatymo 3 straipsnio 1 dalies 1 punkte nurodytą lengvatinio kredito palūkanų dydį, pagal šio straipsnio 3 dalyje nurodytas taisykles;
+5) kompensuoja bankams ar kitoms finansų įstaigoms lengvatinio kredito bendrą metinių palūkanų dalį, viršijančią šio straipsnio 1 dalies 1 punkte nurodytą lengvatinio kredito palūkanų dydį, pagal šio straipsnio 3 dalyje nurodytas taisykles;
 
 6) konsultuoja daugiabučio namo atnaujinimo proceso dalyvius (daugiabučio namo butų ir kitų patalpų savininkus, bendrojo naudojimo objektų valdytojus, savivaldybes ir savivaldybių programų įgyvendinimo administratorius) atnaujinimo ir valstybės paramos teikimo klausimais, organizuoja ir vykdo visuomenės informavimą, švietimą ir mokymą;
 
 7) organizuoja ir vykdo Vyriausybės patvirtintos Daugiabučių namų atnaujinimo (modernizavimo) programos įgyvendinimo stebėseną.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIV-441](../../pakeitimai/2021/XIV-441.md), 2021-06-22, paskelbta TAR 2021-07-07, i. k. 2021-15441
 
 4 straipsnis. Valstybės paramos daugiabučiams namams atnaujinti finansavimas
 
@@ -328,4 +331,9 @@ Lietuvos Respublikos valstybės paramos daugiabučiams namams atnaujinti (modern
 5.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1996](../../pakeitimai/2019/XIII-1899.md), 2019-03-14, paskelbta TAR 2019-03-25, i. k. 2019-04589
+Lietuvos Respublikos valstybės paramos daugiabučiams namams atnaujinti (modernizuoti) įstatymo Nr. I-2455 3 straipsnio pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-441](../../pakeitimai/2021/XIV-441.md), 2021-06-22, paskelbta TAR 2021-07-07, i. k. 2021-15441
 Lietuvos Respublikos valstybės paramos daugiabučiams namams atnaujinti (modernizuoti) įstatymo Nr. I-2455 3 straipsnio pakeitimo įstatymas
