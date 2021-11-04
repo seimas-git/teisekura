@@ -1089,7 +1089,9 @@ Straipsnio pakeitimai:
 
 1) įgijusiam aukštąjį (universitetinį ar koleginį) arba jam lygiavertį biomedicinos mokslų studijų srities biologijos, botanikos, zoologijos, žemės ūkio ar miškininkystės studijų krypties arba fizinių mokslų studijų srities geologijos, aplinkotyros ir gamtinės geografijos studijų krypčių, arba technologijų mokslų studijų srities bendrosios inžinerijos, statybos inžinerijos ir inžinerijos mokslų studijų krypčių, arba socialinių mokslų studijų srities visuomeninės geografijos ir teritorijų planavimo studijų krypties, arba meno studijų srities architektūros studijų krypties išsilavinimą;
 
-2) turinčiam ne mažesnę kaip 3 metų darbo rengiant saugomų teritorijų specialiojo teritorijų planavimo dokumentus patirtį;
+2) turinčiam ne mažesnę kaip 3 metų darbo rengiant saugomų teritorijų specialiojo teritorijų planavimo dokumentus arba rengiant ne žemesnio negu savivaldybės lygmens kompleksinio teritorijų planavimo dokumentus, jeigu juose buvo sprendžiami atitinkami saugomų teritorijų specialiojo teritorijų planavimo dokumentui priskirtini uždaviniai, patirtį;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-599](../../pakeitimai/2021/XIV-599.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23520
 
 3) išlaikiusiam teisinių ir profesinių žinių egzaminą pagal aplinkos ministro patvirtintą programą. Profesinių žinių egzaminų rezultatai nustatyta tvarka kvalifikaciją kėlusiems atestuotiems specialistams, neturintiems administracinių nuobaudų profesinėje srityje ir dėl kurių nėra nustatyta profesinės etikos pažeidimų, galioja neterminuotai.
 
@@ -1517,4 +1519,9 @@ Lietuvos Respublikos saugomų teritorijų įstatymo Nr. I-301 2, 20, 27, 30, 33 
 18.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-502](../../pakeitimai/2021/XIV-502.md), 2021-06-30, paskelbta TAR 2021-07-14, i. k. 2021-15878
+Lietuvos Respublikos saugomų teritorijų įstatymo Nr. I-301 28-1 straipsnio pakeitimo įstatymas
+
+19.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-599](../../pakeitimai/2021/XIV-599.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23520
 Lietuvos Respublikos saugomų teritorijų įstatymo Nr. I-301 28-1 straipsnio pakeitimo įstatymas
