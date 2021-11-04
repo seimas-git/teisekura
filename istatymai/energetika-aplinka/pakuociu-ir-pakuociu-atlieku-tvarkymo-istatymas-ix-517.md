@@ -402,7 +402,9 @@ Straipsnio dalies pakeitimai:
 
 6. Pakuočių pardavėjai, prekybos vietose parduodami gaminius, už kurių pakuotes nustatytas užstatas, turi nurodyti užstato dydį kainos etiketėje.
 
-7. Pakuočių pardavėjai, prekybos vietose parduodami gaminius, už kurių pakuotes nustatytas užstatas, turi teikti rašytinę informaciją (ne mažesniame kaip A3 formato  (420 x 297 mm) plakate) apie tai, kaip pakuočių vartotojai gali grąžinti daugkartines pakuotes ir vienkartinių pakuočių atliekas.
+7. Pakuočių pardavėjai, prekybos vietose parduodami gaminius, už kurių pakuotes nustatytas užstatas, turi teikti rašytinę informaciją (ne mažesniame kaip A3 formato (420 x 297 mm) plakate) apie tai, kaip pakuočių vartotojai gali grąžinti daugkartines pakuotes ir vienkartinių pakuočių, įskaitant jų kamštelius ir dangtelius, atliekas.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-596](../../pakeitimai/2021/XIV-596.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23516
 
 Straipsnio pakeitimai:
 [Nr. X-1565](../../pakeitimai/2008/X-1565.md), 2008-06-03, Žin., 2008, Nr. 71-2699 (2008-06-21)
@@ -538,13 +540,16 @@ Nr. X-286, 2005-06-30, Žin., 2005, Nr. 86-3206 (2005-07-16)
 
 1. Gamintojai ir importuotojai privalo imti užstatą iš pakuočių platintojų ar pakuočių pardavėjų ir jį grąžinti pakuočių pardavėjams, kai šie grąžina pakuotes, jeigu tiekia Lietuvos Respublikos vidaus rinkai gaminius, supakuotus į daugkartinę pakuotę, kuriai taikoma užstato už daugkartines pakuotes sistema. Užstato už daugkartines pakuotes sistema taikoma toms daugkartinėms pakuotėms, apie kurias gamintojų ir importuotojų pageidavimu Vyriausybės nustatyta tvarka paskelbia aplinkos ministras.
 
-2. Gamintojai ir importuotojai privalo imti užstatą iš pakuočių platintojų ar pakuočių pardavėjų ir jį grąžinti pakuočių pardavėjams, kai šie grąžina pakuočių atliekas, jeigu tiekia Lietuvos Respublikos vidaus rinkai alų, alaus kokteilius, sidrą, kriaušių sidrą, vaisių vyną, vaisių vyno kokteilius, vaisių vyno gėrimus, kitus fermentuotus gėrimus, alkoholinius kokteilius ir nealkoholinius gėrimus (gaiviuosius gėrimus, stalo vandenį, girą), natūralų mineralinį vandenį, šaltinio vandenį, fasuotą geriamąjį vandenį, sultis, nektarą, supakuotus į šią prekinę vienkartinę pakuotę, kurios talpa didesnė negu viena dešimtoji litro, bet mažesnė negu trys litrai:
+2. Gamintojai ir importuotojai privalo imti užstatą iš pakuočių platintojų ar pakuočių pardavėjų ir jį grąžinti pakuočių pardavėjams, kai šie grąžina pakuočių atliekas, jeigu tiekia Lietuvos Respublikos vidaus rinkai alų, alaus kokteilius, sidrą, kriaušių sidrą, vaisių vyną, vaisių vyno kokteilius, vaisių vyno gėrimus, kitus fermentuotus gėrimus, alkoholinius kokteilius ir nealkoholinius gėrimus (gaiviuosius gėrimus, stalo vandenį, girą), natūralų mineralinį vandenį, šaltinio vandenį, fasuotą geriamąjį vandenį, sultis, nektarą, supakuotus į šią prekinę vienkartinę pakuotę, kurios talpa didesnė negu viena dešimtoji litro, bet ne didesnė negu trys litrai:
 
-1) stiklinę (išskyrus į stiklinę vienkartinę pakuotę supakuotus vaisių vyną, vaisių vyno gėrimus ir vaisių vyno kokteilius);
+1) stiklinę (išskyrus į stiklinę vienkartinę pakuotę supakuotus vaisių vyną, vaisių vyno gėrimus ir vaisių vyno kokteilius ir pakuotę, kurios talpa trys litrai);
 
-2) PET (polietileno tereftalatas);
+2) PET;
 
-3) metalinę.
+3) metalinę (išskyrus pakuotę, kurios talpa trys litrai).
+
+Straipsnio dalies pakeitimai:
+[Nr. XIV-596](../../pakeitimai/2021/XIV-596.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23516
 
 3. Gamintojai ir importuotojai užstato neima, jeigu:
 
@@ -552,7 +557,9 @@ Nr. X-286, 2005-06-30, Žin., 2005, Nr. 86-3206 (2005-07-16)
 
 2) patys arba per trečiuosius asmenis iš Lietuvos Respublikos teritorijos išveža arba eksportuoja gaminius, kurių pakuotėms taikoma užstato sistema pagal šio straipsnio 1 ar 2 dalį;
 
-3) vienkartinės pakuotės talpa mažesnė negu viena dešimtoji litro arba lygi trims litrams ir didesnė negu trys litrai;
+3) vienkartinės pakuotės talpa mažesnė negu viena dešimtoji litro arba didesnė negu trys litrai;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-596](../../pakeitimai/2021/XIV-596.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23516
 
 4) dėl techninių priežasčių negalima priimti vienkartinių pakuočių, kurioms taikoma užstato sistema pagal šio straipsnio 2 dalį.
 
