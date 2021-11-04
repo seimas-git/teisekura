@@ -1114,11 +1114,15 @@ Juridinių asmenų atsakomybė taikoma juridiniams asmenims, įskaitant užsieni
 
 36 straipsnis. Veikos, už kurias skiriamos ekonominės sankcijos juridiniams asmenims, ir šio įstatymo nuostatų dėl atsakomybės už juridinių asmenų padarytus pažeidimus galiojimas
 
-Juridiniams asmenims skiriamos ekonominės sankcijos už aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų pažeidimus, nurodytus šio įstatymo 55–128 straipsniuose (toliau – juridinių asmenų padaryti pažeidimai).
+Juridiniams asmenims skiriamos ekonominės sankcijos už aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų pažeidimus, nurodytus šio įstatymo  55–1281  straipsniuose (toliau – juridinių asmenų padaryti pažeidimai).
+Straipsnio dalies pakeitimai:
+[Nr. XIV-597](../../pakeitimai/2021/XIV-597.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23518
 
 Juridinių asmenų atsakomybė pagal šį įstatymą taikoma, jeigu juridinių asmenų padaryti pažeidimai pagal galiojančius įstatymus neužtraukia juridinių asmenų baudžiamosios atsakomybės.
 
-Juridiniai asmenys, padarę aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų pažeidimą, nurodytą šio įstatymo 55–128 straipsniuose, atsako pagal šio įstatymo nuostatas, galiojusias pažeidimo padarymo metu.
+Juridiniai asmenys, padarę aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų pažeidimą, nurodytą šio įstatymo 55–1281 straipsniuose, atsako pagal šio įstatymo nuostatas, galiojusias pažeidimo padarymo metu.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-597](../../pakeitimai/2021/XIV-597.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23518
 
 Šio įstatymo nuostatos, švelninančios ar panaikinančios atsakomybę už juridinių asmenų padarytus aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų pažeidimus arba kitaip lengvinančios atsakomybėn traukiamo juridinio asmens ar juridinio asmens, kuriam paskirta, bet dar nebaigta vykdyti ekonominė sankcija, teisinę padėtį, turi grįžtamąją galią. Dėl ekonominės sankcijos peržiūrėjimo juridinis asmuo kreipiasi į pareigūną, priėmusį nutarimą skirti ekonominę sankciją.
 
@@ -1150,10 +1154,11 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XIII-1109](../../pakeitimai/2018/XIII-1109.md), 2018-04-19, paskelbta TAR 2018-04-27, i. k. 2018-06746
 
-7) Valstybinės vartotojų teisių apsaugos tarnybos įgalioti pareigūnai – dėl šio įstatymo 97, 98, 100 straipsniuose, 109 straipsnio 1, 11, 12, 14, 17, 21 dalyse, 110 straipsnio 8, 9 dalyse numatytų pažeidimų;
+7) Valstybinės vartotojų teisių apsaugos tarnybos įgalioti pareigūnai – dėl šio įstatymo 97, 98, 100 straipsniuose, 109 straipsnio 1, 11, 12, 14, 17, 21 dalyse, 110 straipsnio 8, 9 dalyse, 1281 straipsnyje numatytų pažeidimų;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-756](../../pakeitimai/2017/XIII-704.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18807
 [Nr. XIII-1109](../../pakeitimai/2018/XIII-1109.md), 2018-04-19, paskelbta TAR 2018-04-27, i. k. 2018-06746
+[Nr. XIV-597](../../pakeitimai/2021/XIV-597.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23518
 
 8) Valstybinės darbo inspekcijos prie Socialinės apsaugos ir darbo ministerijos įgalioti pareigūnai – dėl šio įstatymo 109 straipsnio 1, 13, 19 dalyse numatytų pažeidimų.
 Straipsnio punkto pakeitimai:
@@ -1279,9 +1284,10 @@ Nagrinėjant bylas dėl ekonominių sankcijų skyrimo dalyvauja:
 
 47 straipsnis. Rašytinis įspėjimas
 
-Nustačius šio įstatymo 55 straipsnio 5 dalyje, 57 straipsnio 1, 3, 5 dalyse, 76 straipsnio 1 dalyje, 93 straipsnio 1, 4 dalyse, 94 straipsnio 1, 4 dalyse, 107 straipsnio 1 ir 4 dalyse, 109 straipsnio 3, 4, 6, 9, 10, 11, 12, 13, 15, 19, 20 dalyse, 112 straipsnio 1 dalyje numatytus pažeidimus, juridinis asmuo įspėjamas raštu ir jam nustatomas protingas terminas nustatytiems pažeidimams pašalinti, kuris negali būti trumpesnis kaip 7 kalendorinės dienos ir ilgesnis kaip 30 kalendorinių dienų. Išimtiniais atvejais pagal motyvuotą juridinio asmens prašymą, atsižvelgiant į objektyvias aplinkybes, terminas nustatytam pažeidimui pašalinti gali būti vieną kartą pratęstas, tačiau ne daugiau kaip 15 kalendorinių dienų.
+Nustačius šio įstatymo 55 straipsnio 5 dalyje, 57 straipsnio 1, 3, 5 dalyse, 76 straipsnio 1 dalyje, 93 straipsnio 1, 4 dalyse, 94 straipsnio 1, 4 dalyse, 941 straipsnio 1, 4 dalyse, 107 straipsnio 1, 4 dalyse, 109 straipsnio 3, 4, 6, 9, 10, 11, 12, 13, 15, 19, 20 dalyse, 112 straipsnio 1 dalyje numatytus pažeidimus, juridinis asmuo įspėjamas raštu ir jam nustatomas protingas terminas nustatytiems pažeidimams pašalinti, kuris negali būti trumpesnis kaip 7 kalendorinės dienos ir ilgesnis kaip 30 kalendorinių dienų. Išimtiniais atvejais pagal motyvuotą juridinio asmens prašymą, atsižvelgiant į objektyvias aplinkybes, terminas nustatytam pažeidimui pašalinti gali būti vieną kartą pratęstas, tačiau ne daugiau kaip 15 kalendorinių dienų.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2795](../../pakeitimai/2020/XIII-2795.md), 2020-01-28, paskelbta TAR 2020-02-07, i. k. 2020-02846
+[Nr. XIV-597](../../pakeitimai/2021/XIV-597.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23518
 
 Kai šio straipsnio 1 dalyje nurodytuose straipsniuose numatyti pažeidimai nustatomi juridinio asmens įgalioto atstovo akivaizdoje, šio straipsnio 1 dalyje nurodytas įspėjimas įteikiamas jam pasirašytinai, kitais atvejais – siunčiamas registruotu laišku Juridinių asmenų registre nurodytu buveinės adresu, išskyrus atvejus, kai juridinis asmuo nurodo kitą korespondencijos įteikimo adresą, arba elektroniniu paštu Juridinių asmenų registre nurodytu elektroninių siuntų pristatymo adresu.
 
@@ -2290,6 +2296,57 @@ Baterijų ir akumuliatorių, kuriuose viršijamas teisės aktų nustatytas gyvsi
 
 Šio straipsnio 1 dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo trijų tūkstančių iki šešių tūkstančių eurų.
 
+1001 straipsnis. Juridinių asmenų atsakomybė už iš aerobiškai skaidaus plastiko pagamintų gaminių ir draudžiamų pateikti rinkai vienkartinių plastikinių gaminių pateikimą Lietuvos Respublikos rinkai
+
+Iš aerobiškai skaidaus plastiko pagamintų gaminių pateikimas Lietuvos Respublikos rinkai užtraukia baudą nuo vieno tūkstančio septynių šimtų iki keturių tūkstančių eurų.
+
+Šio straipsnio 1 dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo trijų tūkstančių iki šešių tūkstančių eurų.
+
+Vienkartinių plastikinių ausų krapštukų, išskyrus atvejus, jeigu jiems taikomas Lietuvos Respublikos sveikatos sistemos įstatymas, pateikimas Lietuvos Respublikos rinkai užtraukia baudą nuo vieno tūkstančio septynių šimtų iki keturių tūkstančių eurų.
+
+Šio straipsnio 3 dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo trijų tūkstančių iki šešių tūkstančių eurų.
+
+Vienkartinių plastikinių stalo įrankių pateikimas Lietuvos Respublikos rinkai užtraukia baudą nuo vieno tūkstančio septynių šimtų iki keturių tūkstančių eurų.
+
+Šio straipsnio 5 dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo trijų tūkstančių iki šešių tūkstančių eurų.
+
+Vienkartinių plastikinių lėkščių pateikimas Lietuvos Respublikos rinkai užtraukia baudą nuo vieno tūkstančio septynių šimtų iki keturių tūkstančių eurų.
+
+Šio straipsnio 7 dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo trijų tūkstančių iki šešių tūkstančių eurų.
+
+Vienkartinių plastikinių šiaudelių, išskyrus atvejus, jeigu jiems taikomas Sveikatos sistemos įstatymas, pateikimas Lietuvos Respublikos rinkai užtraukia baudą nuo vieno tūkstančio septynių šimtų iki keturių tūkstančių eurų.
+
+Šio straipsnio 9 dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo trijų tūkstančių iki šešių tūkstančių eurų.
+
+Vienkartinių plastikinių gėrimų maišiklių pateikimas Lietuvos Respublikos rinkai užtraukia baudą nuo vieno tūkstančio septynių šimtų iki keturių tūkstančių eurų.
+
+Šio straipsnio 11 dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo trijų tūkstančių iki šešių tūkstančių eurų.
+
+Vienkartinių plastikinių prie oro balionėlių (išskyrus pramoniniam ir kitam profesiniam naudojimui ar paskirčiai skirtus balionus, kurie neplatinami vartotojams) tvirtinamų ir jiems laikyti skirtų lazdelių, jų detalių pateikimas Lietuvos Respublikos rinkai užtraukia baudą nuo vieno tūkstančio septynių šimtų iki keturių tūkstančių eurų.
+
+Šio straipsnio 13 dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo trijų tūkstančių iki šešių tūkstančių eurų.
+
+Vienkartinių gėrimų indelių, jų kamštelių ir dangtelių, pagamintų iš polistireninio putplasčio, gaunamo išputintus polistireno rutuliukus sulydant karštais vandens garais veikiant slėgiui, pateikimas Lietuvos Respublikos rinkai užtraukia baudą nuo vieno tūkstančio septynių šimtų iki keturių tūkstančių eurų.
+
+Šio straipsnio 15 dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo trijų tūkstančių iki šešių tūkstančių eurų.
+
+Vienkartinės gėrimų taros, jos kamštelių ir dangtelių, pagamintų iš polistireninio putplasčio, gaunamo išputintus polistireno rutuliukus sulydant karštais vandens garais veikiant slėgiui, pateikimas Lietuvos Respublikos rinkai užtraukia baudą nuo vieno tūkstančio septynių šimtų iki keturių tūkstančių eurų.
+
+Šio straipsnio 17 dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo trijų tūkstančių iki šešių tūkstančių eurų.
+
+Vienkartinės maisto taros, su dangteliais ar be jų, pagamintos iš polistireninio putplasčio, gaunamo išputintus polistireno rutuliukus sulydant karštais vandens garais veikiant slėgiui, pateikimas Lietuvos Respublikos rinkai užtraukia baudą nuo vieno tūkstančio septynių šimtų iki keturių tūkstančių eurų.
+
+Šio straipsnio 19 dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo trijų tūkstančių iki šešių tūkstančių eurų.
+
+Nustatytų reikalavimų neatitinkančios trijų litrų ir mažesnės talpos gėrimų taros su iš plastiko pagamintais kamšteliais ir dangteliais pateikimas Lietuvos Respublikos rinkai užtraukia baudą nuo vieno tūkstančio septynių šimtų iki keturių tūkstančių eurų.
+TAR pastaba. 1001 straipsnio 21 dalis įsigalioja 2024-07-03.
+
+Šio straipsnio 21 dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo trijų tūkstančių iki šešių tūkstančių eurų.
+TAR pastaba. 1001 straipsnio  22 dalis įsigalioja 2024-07-03.
+
+Papildyta straipsniu:
+[Nr. XIV-597](../../pakeitimai/2021/XIV-597.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23518
+
 101 straipsnis. Juridinių asmenų atsakomybė už elektros ir elektroninės įrangos tiekimą Lietuvos Respublikos vidaus rinkai neturint dokumento, įrodančio, kad elektros ir elektroninės įrangos atliekų tvarkymas bus finansuojamas
 
 Lietuvos Respublikos atliekų tvarkymo įstatymo nustatytos pareigos vykdant elektros ir elektroninės įrangos tiekimą Lietuvos Respublikos vidaus rinkai turėti dokumentą, įrodantį, kad elektros ir elektroninės įrangos atliekų tvarkymas bus finansuojamas, nevykdymas užtraukia baudą nuo vieno tūkstančio keturių šimtų iki trijų tūkstančių eurų.
@@ -2753,6 +2810,15 @@ Užstato už vienkartines pakuotes sistemos organizavimo plane, užstato už vie
 
 Šio straipsnio 6 dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo trijų tūkstančių iki penkių tūkstančių penkių šimtų eurų.
 
+1281 straipsnis. Juridinių asmenų atsakomybė už nustatyta tvarka nepaženklintų vienkartinių plastikinių gaminių (higieninių paketų (įklotų), tamponų, tamponų aplikatorių, drėgnųjų servetėlių, tabako gaminių su filtrais, filtrų, parduodamų naudoti kartu su tabako gaminiais, gėrimų indelių) pateikimą Lietuvos Respublikos rinkai
+
+Pagal nustatytus reikalavimus nepaženklintų vienkartinių plastikinių gaminių (higieninių paketų (įklotų), tamponų, tamponų aplikatorių, drėgnųjų servetėlių, tabako gaminių su filtrais, filtrų, parduodamų naudoti kartu su tabako gaminiais, gėrimų indelių) pateikimas Lietuvos Respublikos rinkai užtraukia baudą nuo šešių šimtų iki vieno tūkstančio dviejų šimtų eurų.
+
+Šio straipsnio 1 dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo vieno tūkstančio dviejų šimtų iki dviejų tūkstančių trijų šimtų eurų.
+
+Papildyta straipsniu:
+[Nr. XIV-597](../../pakeitimai/2021/XIV-597.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23518
+
 Papildyta skyriumi:
 [Nr. XII-2296](../../pakeitimai/2016/XII-2296.md), 2016-04-14, paskelbta TAR 2016-04-26, i. k. 2016-10400
 
@@ -2825,9 +2891,17 @@ priedas
 
 11. 2017 m. gegužės 17 d. Europos Parlamento ir Tarybos reglamentas (ES) 2017/852 dėl gyvsidabrio, kuriuo panaikinamas Reglamentas (EB) Nr. 1102/2008 (OL 2017 L 137, p. 1).
 
+111. 2019 m. birželio 5 d. Europos Parlamento ir Tarybos direktyva (ES) 2019/904 dėl tam tikrų plastikinių gaminių poveikio aplinkai mažinimo.
+Papildyta punktu:
+[Nr. XIV-597](../../pakeitimai/2021/XIV-597.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23518
+
 12. 2019 m. birželio 20 d. Europos Parlamento ir Tarybos reglamentas (ES) 2019/1021 dėl patvariųjų organinių teršalų (OL 2019 L 169, p. 45).
 Papildyta punktu:
 [Nr. XIII-2803](../../pakeitimai/2020/XIII-2799.md), 2020-01-28, paskelbta TAR 2020-02-07, i. k. 2020-02854
+
+13. 2020 m. gruodžio 17 d. Komisijos įgyvendinimo reglamentas (ES) 2020/2151, kuriuo nustatomos Europos Parlamento ir Tarybos direktyvos (ES) 2019/904 dėl tam tikrų plastikinių gaminių poveikio aplinkai mažinimo priedo D dalyje išvardytų vienkartinių plastikinių gaminių suderintų ženklinimo specifikacijų taisyklės.
+Papildyta punktu:
+[Nr. XIV-597](../../pakeitimai/2021/XIV-597.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23518
 
 Įstatymas papildytas priedu:
 [Nr. X-147](../../pakeitimai/2005/X-147.md), 2005-03-24, Žin., 2005, Nr. 47-1558 (2005-04-12)
@@ -3023,3 +3097,8 @@ Lietuvos Respublikos aplinkos apsaugos įstatymo Nr. I-2223 15, 19, 19-1, 19-2, 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-200](../../pakeitimai/2021/XIV-200.md), 2021-03-23, paskelbta TAR 2021-04-08, i. k. 2021-07417
 Lietuvos Respublikos aplinkos apsaugos įstatymo Nr. I-2223 6 straipsnio pakeitimo įstatymas
+
+22.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-597](../../pakeitimai/2021/XIV-597.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23518
+Lietuvos Respublikos aplinkos apsaugos įstatymo Nr. I-2223 36, 37, 47 straipsnių ir priedo pakeitimo ir Įstatymo papildymo 94-1, 95-1, 100-1, 102-1, 108-2, 128-1 straipsniais įstatymas
