@@ -279,9 +279,10 @@ Straipsnio punkto pakeitimai:
 
 11) tvirtina Prekybos gamtinėmis dujomis taisykles;
 
-12) nustato gamtinių dujų atsargų kaupimo ir panaudojimo buitiniams vartotojams tvarką;
+12) nustato gamtinių dujų atsargų kaupimo ir panaudojimo pažeidžiamiems vartotojams ir kitas tiekimo patikimumo užtikrinimo priemones ir jų taikymo tvarką;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
+[Nr. XIV-603](../../pakeitimai/2021/XIV-603.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23525
 
 13) nustato proporcingas laikinąsias priemones, taikytinas staiga įvykus gamtinių dujų ar visos energetikos rinkos krizei ar iškilus grėsmei asmenų, gamtinių dujų įrenginių arba gamtinių dujų sistemos vientisumo saugumui;
 
@@ -1453,7 +1454,9 @@ Straipsnio punkto pakeitimai:
 
 5. Taryba gamtinių dujų tiekimo saugumo užtikrinimo srityje prižiūri:
 
-1) tiekimo įmonių gamtinių dujų atsargų kaupimą ir laikymą;
+1) tiekimo įmonių taikomų priemonių veiksmingumą, užtikrinant patikimą gamtinių dujų tiekimą pažeidžiamiems vartotojams;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-603](../../pakeitimai/2021/XIV-603.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23525
 
 2) pagrindines gamtinių dujų tiekimo sutarčių sąlygas dėl gamtinių dujų tiekimo patikimumo užtikrinimo tarp gamtinių dujų tiekimo įmonių ir vartotojų ir gamtinių dujų įmonių veiksmus dėl dujų tiekimo patikimumo užtikrinimo tarp gamtinių dujų įmonių ir galutinių vartotojų, naudojančių gamtines dujas energijai gaminti, kai ta energija parduodama ar naudojama visuomeniniams ar gyventojų poreikiams tenkinti;
 
@@ -1468,9 +1471,10 @@ Straipsnio dalies pakeitimai:
 
 46 straipsnis. Gamtinių dujų tiekimo saugumą užtikrinančios priemonės
 
-1. Gamtinių dujų įmonės privalo būti nuolat pasirengusios veikti galimo dujų tiekimo sutrikimo atveju ir įgyvendinti nacionalinį prevencinį planą gamtinių dujų tiekimo patikimumui ir techninei gamtinių dujų sistemų saugai užtikrinti. Dujų tiekimo sutrikimo atveju ar sumažėjus gamtinių dujų tiekimui, kilus grėsmei sistemų saugumui, įvykus avarijai, iškilus grėsmei žmonių sveikatai ar saugumui, gamtinių dujų įmonės privalo įgyvendinti nacionalinį ekstremaliųjų situacijų valdymo planą ir nedelsdamos imtis visų pagrįstų priemonių gamtinių dujų tiekimo patikimumui ir techninei gamtinių dujų sistemų saugai užtikrinti. Šios priemonės turi būti pagrįstos ir proporcingos. Gamtinių dujų įmonės apie taikomas prevencines ir ekstremaliųjų situacijų valdymo priemones praneša Energetikos ministerijai. Gamtinių dujų tiekimo sutrikimo ar nutraukimo atveju vartotojams gamtinių dujų tiekimą užtikrina tiekimo įmonė, kuri tiekė gamtines dujas prieš gamtinių dujų tiekimo apribojimą ar nutraukimą, prioriteto tvarka tiekdama gamtines dujas pažeidžiamiems vartotojams.
+1. Gamtinių dujų įmonės privalo būti nuolat pasirengusios veikti galimo dujų tiekimo sutrikimo atveju ir įgyvendinti nacionalinį prevencinį planą gamtinių dujų tiekimo patikimumui ir techninei gamtinių dujų sistemų saugai užtikrinti. Dujų tiekimo sutrikimo atveju ar sumažėjus gamtinių dujų tiekimui, kilus grėsmei sistemų saugumui, įvykus avarijai, iškilus grėsmei žmonių sveikatai ar saugumui, gamtinių dujų įmonės privalo įgyvendinti nacionalinį ekstremaliųjų situacijų valdymo planą ir nedelsdamos imtis visų pagrįstų priemonių gamtinių dujų tiekimo patikimumui ir techninei gamtinių dujų sistemų saugai užtikrinti. Šios priemonės turi būti pagrįstos ir proporcingos. Gamtinių dujų įmonės apie taikomas prevencines ir ekstremaliųjų situacijų valdymo priemones praneša Energetikos ministerijai.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
+[Nr. XIV-603](../../pakeitimai/2021/XIV-603.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23525
 
 2. Gamtinių dujų įmonės ir vartotojai, kurie turi didesnės kaip 5 MW galios energijos gamybos objektų, privalo planuoti būsimą gamtinių dujų paklausą, gamtinių dujų sistemų pajėgumą. Gamtinių dujų įmonės privalo planuoti gamtinių dujų sistemų techninės būklės lygį, priemones, kaip patenkinti paklausą, kai ji yra didžiausia, spręsti gamtinių dujų trūkumo problemas, kylančias dėl vienos ar kelių gamtinių dujų tiekimo įmonių kaltės. Gamtinių dujų įmonės ne vėliau kaip iki kiekvienų metų gegužės 1 dienos parengia saugumo užtikrinimo ataskaitas ir pateikia jas Energetikos ministerijai.
 
@@ -1480,7 +1484,9 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-707](../../pakeitimai/2017/XIII-707.md), 2017-11-07, paskelbta TAR 2017-11-16, i. k. 2017-18141
 
-5. Buitinių vartotojų nenutrūkstamo gamtinių dujų tiekimo saugumo išlaidos įtraukiamos apskaičiuojant gamtinių dujų tiekimo kainą kaip atskira tiekimo kainos dalis. Nebuitiniai vartotojai pagal sutartis nenutrūkstamo gamtinių dujų tiekimo saugumo išlaidas padengia savo lėšomis.
+5. Buitinių vartotojų nenutrūkstamo gamtinių dujų tiekimo saugumo išlaidos, kurių įtraukimo į gamtinių dujų tiekimo sąnaudų metodiką tvirtina Taryba, įtraukiamos apskaičiuojant gamtinių dujų tiekimo kainą kaip atskira tiekimo kainos dalis. Nebuitiniai vartotojai pagal sutartis nenutrūkstamo gamtinių dujų tiekimo saugumo išlaidas padengia savo lėšomis.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-603](../../pakeitimai/2021/XIV-603.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23525
 
 6. Lietuvos energetikos agentūra, vadovaudamasi Reglamento (ES) 2017/1938 nuostatomis, atlieka gamtinių dujų tiekimo sutrikimų rizikos vertinimą, rengia ir teikia tvirtinti Energetikos ministerijai prevencinį ir ekstremaliųjų situacijų valdymo planus.
 Straipsnio dalies pakeitimai:
@@ -1494,24 +1500,20 @@ Straipsnio dalies pakeitimai:
 Straipsnio pakeitimai:
 [Nr. XI-2054](../../pakeitimai/2012/XI-2054.md), 2012-06-12, Žin., 2012, Nr. 68-3467 (2012-06-19)
 
-47 straipsnis. Gamtinių dujų atsargų kaupimas
+47 straipsnis. Gamtinių dujų tiekimas pažeidžiamiems vartotojams
 
-1. Siekiant patikimo gamtinių dujų tiekimo Lietuvos Respublikoje, gamtinių dujų tiekėjai privalo, o nebuitiniai vartotojai turi teisę kaupti gamtinių dujų atsargas, kurios gali būti panaudojamos tik laikantis Vyriausybės ar jos įgaliotos institucijos nustatytos tvarkos.
+1. Tiekimo įmonės privalo imtis priemonių, kuriomis būtų užtikrintas gamtinių dujų tiekimas pažeidžiamiems vartotojams kiekvienu Reglamento (ES) 2017/1938 6 straipsnio 1 dalyje nustatytu atveju.
 
-2. Gamtinių dujų tiekimo įmonės ir nebuitiniai vartotojai gamtinių dujų atsargas kaupia sudarydami sutartis su gamtinių dujų laikymo įmonėmis, registruotomis, veikiančiomis ir turinčiomis saugyklas bet kurioje valstybėje narėje, gamtinių dujų perdavimo sistema sujungtoje su Lietuvos Respublika. Gamtinių dujų tiekimo įmonės gamtinių dujų atsargas gali kaupti ir pačios.
+2. Įgyvendindamos šio straipsnio 1 dalyje nustatytą reikalavimą, tiekimo įmonės visų pirma turi naudoti gamtinių dujų rinkos priemones, taip pat turi teisę kaupti gamtinių dujų atsargas pažeidžiamiems vartotojams, kurios gali būti panaudojamos tik laikantis Vyriausybės ar jos įgaliotos institucijos nustatytos tvarkos.
 
-3. Vyriausybė ar jos įgaliota institucija, atsižvelgdama į buitinių vartotojų gamtinių dujų suvartojimą Reglamento (ES) Nr. 2017/1938 6 straipsnio 1 dalyje nustatytais atvejais ir į būtinybę užtikrinti nepertraukiamą gamtinių dujų tiekimą, nustato gamtinių dujų tiekėjams privalomą sukaupti gamtinių dujų kiekį ir šio kiekio sukaupimo terminus.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
+3. Tiekimo įmonės gamtinių dujų atsargas pažeidžiamiems vartotojams kaupia pačios arba sudarydamos sutartis su gamtinių dujų įmonėmis, registruotomis, veikiančiomis ir (ar) turinčiomis saugyklas bet kurioje valstybėje narėje, gamtinių dujų perdavimo sistema sujungtoje su Lietuvos Respublika.
 
-4. Gamtinių dujų atsargų kaupimo išlaidų įtraukimo į gamtinių dujų tiekimo sąnaudas metodiką patvirtina Taryba.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-1971](../../pakeitimai/2019/XIII-1971.md), 2019-02-14, paskelbta TAR 2019-02-26, i. k. 2019-03169
-
-5. Neteko galios nuo 2012-06-19.
+4. Gamtinių dujų tiekimo sutrikimo ar nutraukimo atveju vartotojams gamtinių dujų tiekimą užtikrina tiekimo įmonė, kuri tiekė gamtines dujas prieš gamtinių dujų tiekimo apribojimą ar nutraukimą, prioriteto tvarka tiekdama gamtines dujas pažeidžiamiems vartotojams.
 
 Straipsnio pakeitimai:
 [Nr. XI-2054](../../pakeitimai/2012/XI-2054.md), 2012-06-12, Žin., 2012, Nr. 68-3467 (2012-06-19)
+Straipsnio pakeitimai:
+[Nr. XIV-603](../../pakeitimai/2021/XIV-603.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23525
 
 48 straipsnis. Gamtinių dujų perdavimo sistemos sujungimas su Europos Sąjungos gamtinių dujų perdavimo sistemomis
 
@@ -1754,7 +1756,9 @@ Straipsnio dalies pakeitimai:
 
 3) kyla avarija ar ekstremalioji energetikos situacija, dėl kurių neįmanoma tęsti gamtinių dujų perdavimo, skirstymo ar tiekimo konkretiems vartotojams, jeigu tenkinami Energetikos įstatyme nustatyti apribojimų ekstremaliųjų energetikos situacijų metu taikymo pagrindai;
 
-4) nutraukiamas ar apribojamas gamtinių dujų tiekimas į Lietuvos Respublikos teritoriją ir gamtinių dujų įmonės neturi pakankamo gamtinių dujų atsargų rezervo.
+4) nutraukiamas ar apribojamas gamtinių dujų tiekimas į Lietuvos Respublikos teritoriją. Pažeidžiamiems vartotojams gamtinių dujų tiekimas gali būti apribojamas ar nutraukiamas tik išnaudojus šio įstatymo 47 straipsnyje numatytas priemones.
+Straipsnio punkto pakeitimai:
+[Nr. XIV-603](../../pakeitimai/2021/XIV-603.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23525
 
 6. Gamtinių dujų įmonė, raštu įspėjusi vartotoją ne vėliau kaip prieš 5 dienas, turi teisę nutraukti gamtinių dujų perdavimą, skirstymą ar tiekimą tuo atveju, kai:
 
@@ -1876,7 +1880,7 @@ Asmenys, pažeidę šio įstatymo reikalavimus, atsako įstatymų nustatyta tvar
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTĖ                                                       DALIA GRYBAUSKAITĖ
+RESPUBLIKOS PREZIDENTĖ                                                        DALIA GRYBAUSKAITĖ
 
 Lietuvos Respublikos
 gamtinių dujų įstatymo
