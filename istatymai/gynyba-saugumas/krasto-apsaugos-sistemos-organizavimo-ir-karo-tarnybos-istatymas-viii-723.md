@@ -217,6 +217,10 @@ Papildyta straipsnio dalimi:
 Papildyta straipsnio dalimi:
 [Nr. XIV-437](../../pakeitimai/2021/XIV-437.md), 2021-06-22, paskelbta TAR 2021-06-30, i. k. 2021-14794
 
+40. Lietuvos kariuomenės veteranas – Lietuvos Respublikos pilietis profesinės karo tarnybos karys, atliekantis nuolatinę karo tarnybą kariuomenėje, karys savanoris ar kitas savanoriškos nenuolatinės karo tarnybos karys, atliekantis krašto apsaugos savanorių karo tarnybą, ištarnavęs Lietuvos kariuomenėje ne mažiau kaip 20 metų arba nepertraukiamai ne mažiau kaip 30 dienų dalyvavęs tarptautinėse operacijose ar specialiosiose misijose, arba garbingai atlikdamas tarnybą paleistas iš karo tarnybos dėl sveikatos sutrikimo, kuris atsirado dėl priežasčių, susijusių su tarnybinių pareigų vykdymu, ar dėl priežasčių, susijusių su kario statusu, arba Sovietų Socialistinių Respublikų Sąjungos (toliau – SSRS) karinės agresijos laikotarpiu, 1991 m. sausio 11 d. – rugpjūčio 21 d., tarnaudamas krašto apsaugos sistemoje gynęs Lietuvos laisvę ir nepriklausomybę ir krašto apsaugos sistemoje tarnavęs iki 1993 m. rugpjūčio 31 d., iki Rusijos kariuomenės išvedimo iš Lietuvos Respublikos teritorijos.
+Papildyta straipsnio dalimi:
+[Nr. XIV-670](../../pakeitimai/2021/XIV-670.md), 2021-11-18, paskelbta TAR 2021-11-25, i. k. 2021-24297
+
 Straipsnio pakeitimai:
 Nr. VIII-1289, 99.07.07, Žin., 1999, Nr.64-2069 (99.07.23)
 [Nr. IX-1359](../../pakeitimai/2003/IX-1359.md), 2003-03-13, Žin., 2003, Nr. 32-1308 (2003-04-02)
@@ -582,9 +586,14 @@ Straipsnio punkto numeracijos pakeitimas:
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XII-1445](../../pakeitimai/2014/XII-1168--2015-01-01.md), 2014-12-16, paskelbta TAR 2014-12-29, i. k. 2014-20786
 
-22) vykdo kitus įstatymų, Vyriausybės ir Ministro Pirmininko jam suteiktus įgaliojimus.
+22) suteikia Lietuvos Respublikos piliečiui profesinės karo tarnybos kariui, kariui savanoriui ar kitam savanoriškos nenuolatinės karo tarnybos kariui Lietuvos kariuomenės veterano vardą pagal nustatytą Lietuvos kariuomenės veterano vardo suteikimo tvarką ir patvirtintus Lietuvos kariuomenės veterano vardo suteikimo nuostatus. Lietuvos kariuomenės veterano vardo netenkama teismo sprendimu;
+Papildyta straipsnio punktu:
+[Nr. XIV-670](../../pakeitimai/2021/XIV-670.md), 2021-11-18, paskelbta TAR 2021-11-25, i. k. 2021-24297
+
+23) vykdo kitus įstatymų, Vyriausybės ir Ministro Pirmininko jam suteiktus įgaliojimus.
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XII-1445](../../pakeitimai/2014/XII-1168--2015-01-01.md), 2014-12-16, paskelbta TAR 2014-12-29, i. k. 2014-20786
+[Nr. XIV-670](../../pakeitimai/2021/XIV-670.md), 2021-11-18, paskelbta TAR 2021-11-25, i. k. 2021-24297
 
 3. Krašto apsaugos ministras duoda užduotis ir leidžia įsakymus bei įsakymais patvirtintus kitus teisės aktus visoms krašto apsaugos sistemos institucijoms.
 
@@ -1212,6 +1221,10 @@ Papildyta straipsnio punktu:
 
 9. Karys privalo laikytis karių etikos kodekso reikalavimų. Šį kodeksą tvirtina krašto apsaugos ministras kariuomenės vado teikimu.
 
+10. Lietuvos Respublikos piliečiui profesinės karo tarnybos kariui, ištarnavusiam Lietuvos kariuomenėje ne mažiau kaip 20 metų arba nepertraukiamai ne mažiau kaip 30 dienų dalyvavusiam tarptautinėse operacijose ar specialiosiose misijose, arba garbingai atliekant tarnybą paleistam iš karo tarnybos dėl sveikatos sutrikimo, kuris atsirado dėl priežasčių, susijusių su tarnybinių pareigų vykdymu, ar dėl priežasčių, susijusių su kario statusu, arba SSRS karinės agresijos laikotarpiu, 1991 m. sausio 11 d. – rugpjūčio 21 d., tarnaujant krašto apsaugos sistemoje gynusiam Lietuvos laisvę ir nepriklausomybę ir tarnavusiam iki 1993 m. rugpjūčio 31 d., iki Rusijos kariuomenės išvedimo iš Lietuvos Respublikos teritorijos, vadovaujantis krašto apsaugos ministro patvirtintais Lietuvos kariuomenės veterano vardo suteikimo nuostatais suteikiamas Lietuvos kariuomenės veterano vardas.
+Papildyta straipsnio dalimi:
+[Nr. XIV-670](../../pakeitimai/2021/XIV-670.md), 2021-11-18, paskelbta TAR 2021-11-25, i. k. 2021-24297
+
 Straipsnio pakeitimai:
 Nr. VIII-1668, 00.05.09, Žin., 2000, Nr.42-1194 (00.05.24)
 [Nr. IX-2560](../../pakeitimai/2004/IX-2560.md), 2004-11-11, Žin., 2004, Nr. 169-6215 (2004-11-23)
@@ -1228,6 +1241,10 @@ Nr. VIII-1668, 00.05.09, Žin., 2000, Nr.42-1194 (00.05.24)
 3. Karių savanorių ir kitų savanoriškos nenuolatinės karo tarnybos karių pratybos, mokymai ir tarnybos užduočių vykdymas laikomi valstybinių pareigų atlikimu. Darbdaviai privalo atleisti karius savanorius ir kitus savanoriškos nenuolatinės karo tarnybos karius nuo darbo ar darbo santykiams prilygintų teisinių santykių vykdymo jų pratybų, mokymų metu ar pašaukus juos vykdyti užduočių. Karius savanorius ir kitus savanoriškos nenuolatinės karo tarnybos karius, siunčiamus atlikti tarnybos tarptautinių operacijų kariniame vienete, darbdaviai privalo atleisti nuo darbo ar darbo santykiams prilygintų teisinių santykių vykdymo jų rengimosi tarnybai tarptautinėse operacijose ir tarnybos tarptautinėse operacijose metu.
 
 4. Kariui savanoriui ar kitam savanoriškos nenuolatinės karo tarnybos kariui, pavyzdingai ištarnavusiam ne mažiau kaip 10 metų arba ypač pasižymėjusiam vykdant tarnybos užduotis, gali būti suteiktas Garbės savanorio ar Savanoriškos nenuolatinės karo tarnybos garbės kario vardas. Garbės savanorio ar Savanoriškos nenuolatinės karo tarnybos garbės kario vardo suteikimo ir Garbės ženklo nuostatus tvirtina krašto apsaugos ministras.
+
+5. Lietuvos Respublikos piliečiui kariui savanoriui ar kitam savanoriškos nenuolatinės karo tarnybos kariui, atliekančiam krašto apsaugos savanorių karo tarnybą, ištarnavusiam Lietuvos kariuomenėje ne mažiau kaip 20 metų arba nepertraukiamai ne mažiau kaip 30 dienų dalyvavusiam tarptautinėse operacijose ar specialiosiose misijose, arba garbingai atliekant tarnybą paleistam iš karo tarnybos dėl sveikatos sutrikimo, kuris atsirado dėl priežasčių, susijusių su tarnybinių pareigų vykdymu, ar dėl priežasčių, susijusių su kario statusu, arba SSRS karinės agresijos laikotarpiu, 1991 m. sausio 11 d. – rugpjūčio 21 d., tarnaujant krašto apsaugos sistemoje gynusiam Lietuvos laisvę ir nepriklausomybę ir tarnavusiam iki 1993 m. rugpjūčio 31 d., iki Rusijos kariuomenės išvedimo iš Lietuvos Respublikos teritorijos, vadovaujantis krašto apsaugos ministro patvirtintais Lietuvos kariuomenės veterano vardo suteikimo nuostatais suteikiamas Lietuvos kariuomenės veterano vardas.
+Papildyta straipsnio dalimi:
+[Nr. XIV-670](../../pakeitimai/2021/XIV-670.md), 2021-11-18, paskelbta TAR 2021-11-25, i. k. 2021-24297
 
 Straipsnio pakeitimai:
 [Nr. X-1084](../../pakeitimai/2007/X-1084.md), 2007-04-12, Žin., 2007, Nr. 46-1718 (2007-04-26)
@@ -2079,7 +2096,7 @@ Skirsnio pavadinimo pakeitimas:
 5) generolai, admirolai.
 
 3. Nustatomi šie karių laipsniai:
-Sausumos, specialiųjų operacijų                                             Karinių jūrų pajėgų karių
+Sausumos, specialiųjų operacijų                                           Karinių jūrų pajėgų karių
 ir karinių oro pajėgų karių
 
 1) kareivių ir jūreivių
@@ -3633,3 +3650,8 @@ Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įs
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-512](../../pakeitimai/2021/XIV-512.md), 2021-08-10, paskelbta TAR 2021-08-11, i. k. 2021-17356
 Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo Nr. VIII-723 18 straipsnio pakeitimo įstatymas
+
+40.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-670](../../pakeitimai/2021/XIV-670.md), 2021-11-18, paskelbta TAR 2021-11-25, i. k. 2021-24297
+Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo Nr. VIII-723 2, 10, 21 ir 22 straipsnių pakeitimo įstatymas
