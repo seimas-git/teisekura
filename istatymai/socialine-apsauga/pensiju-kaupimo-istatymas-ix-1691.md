@@ -600,7 +600,9 @@ Straipsnio pakeitimai:
 
 8. Asmuo turi teisę vienašališkai atsisakyti įsigyti pensijų anuitetą, apie tai raštu pranešęs pensijų anuitetų mokėtojui per 10 darbo dienų nuo dienos, kai pensijų anuitetų mokėtojas šio straipsnio 5 dalyje nustatyta tvarka pateikia (išsiunčia) jam sprendimą dėl pensijų anuiteto mokėjimo. Jeigu pensijų anuitetų mokėtojas per 10 darbo dienų nuo dienos, kai asmeniui šio straipsnio 5 dalyje nustatyta tvarka pateikiamas (išsiunčiamas) sprendimas dėl pensijų anuiteto mokėjimo, negauna asmens atsisakymo įsigyti pensijų anuitetą, laikoma, kad asmuo nepasinaudojo teise vienašališkai atsisakyti įsigyti pensijų anuitetą. Asmeniui vienašališkai atsisakius įsigyti pensijų anuitetą, pensijų anuitetų mokėtojui neatsiranda pareigų, susijusių su jo priimto sprendimo dėl pensijų anuiteto mokėjimo vykdymu. Jeigu asmuo atsisako įsigyti pensijų anuitetą, jis kartu vienašališkai atsisako ir pensijų išmokos sutarties su pensijų kaupimo bendrove. Vienašališkai atsisakęs pensijų anuiteto, asmuo tęsia dalyvavimą pensijų kaupime tol, kol jo dalyvavimas baigsis šio įstatymo 4 straipsnio 8 dalyje nurodytais pagrindais. Pensijų anuitetų mokėtojas per 3 darbo dienas nuo šioje dalyje nustatyto vienašališko atsisakymo įsigyti pensijų anuitetą termino pabaigos praneša pensijų kaupimo bendrovei su ja suderinta informacijos pateikimo tvarka apie dalyvio vienašališką atsisakymą arba neatsisakymą įsigyti pensijų anuitetą.
 
-9. Pensijų anuitetas mokamas kas mėnesį. Pensijų anuitetas pervedamas į prašyme dėl pensijų anuiteto įsigijimo nurodytą asmeninę pensijų išmokos gavėjo sąskaitą kredito ar mokėjimo įstaigoje arba pensijų anuiteto gavėjo pasirinkimu jis gali būti pristatomas kitu VSDF valdybos nustatytu būdu. Pensijų anuitetas į pensijų anuitetų gavėjo sąskaitą kredito ar mokėjimo įstaigoje pervedamas nemokamai. Jeigu pensijų anuiteto gavėjas pasirenka gauti pensijų anuitetą kitu VSDF valdybos nustatytu būdu, jis padengia su pensijų anuiteto mokėjimu susijusias išlaidas.
+9. Pensijų anuitetas mokamas kas mėnesį. Pensijų anuitetas pervedamas į prašyme dėl pensijų anuiteto įsigijimo nurodytą asmeninę pensijų išmokos gavėjo sąskaitą kredito ar mokėjimo įstaigoje arba pensijų anuiteto gavėjo pasirinkimu jis gali būti pristatomas kitu VSDF valdybos nustatytu būdu. Pensijų anuitetas į pensijų anuitetų gavėjo sąskaitą kredito ar mokėjimo įstaigoje, esančioje Lietuvos Respublikos teritorijoje, pervedamas nemokamai. Jeigu pensijų anuiteto gavėjas pasirenka gauti pensijų anuitetą į sąskaitą kredito ar mokėjimo įstaigoje, esančioje ne Lietuvos Respublikos teritorijoje, arba kitu VSDF valdybos nustatytu būdu, jis padengia su pensijų anuiteto mokėjimu susijusias išlaidas.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-659](../../pakeitimai/2021/XIV-659.md), 2021-11-18, paskelbta TAR 2021-11-25, i. k. 2021-24261
 
 10. Standartinis pensijų anuitetas pradedamas mokėti nuo sprendime dėl pensijų anuiteto mokėjimo nurodytos dienos, kurią gautas dalyvio prašymas dėl pensijų išmokos sutarties sudarymo.
 
@@ -1043,7 +1045,7 @@ PENSIJŲ KAUPIMO ĮMOKOS DYDŽIAI
  3
  1,5
 
-part_5af656ccea9a4ca98fbb44f730be590e_end
+part_a45080f1492244e3adf98db2d136330a_end
 
 Pakeitimai:
 
@@ -1173,3 +1175,8 @@ Lietuvos Respublikos pensijų kaupimo įstatymo Nr. IX-1691 35-10 ir 35-11 strai
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-105](../../pakeitimai/2020/XIV-105.md), 2020-12-22, paskelbta TAR 2020-12-28, i. k. 2020-28790
 Lietuvos Respublikos pensijų kaupimo įstatymo Nr. IX-1691 14 straipsnio pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-659](../../pakeitimai/2021/XIV-659.md), 2021-11-18, paskelbta TAR 2021-11-25, i. k. 2021-24261
+Lietuvos Respublikos pensijų kaupimo įstatymo Nr. IX-1691 33 ir 35-6 straipsnių pakeitimo įstatymas
