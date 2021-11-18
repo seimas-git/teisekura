@@ -10,15 +10,21 @@ Vilnius
 
 1 straipsnis. Įstatymo paskirtis
 
-Šis įstatymas reglamentuoja žemės, statinių ir kitų nekilnojamųjų daiktų (toliau – nekilnojamieji daiktai), daiktinių teisių į nekilnojamuosius daiktus, šių teisių suvaržymų, įstatymų nustatytų juridinių faktų registravimą nekilnojamojo turto registre, Lietuvos Respublikos nekilnojamojo turto registro (toliau – nekilnojamojo turto registras) statusą, šio registro steigimą, tvarkymą, reorganizavimą ir likvidavimą, Nekilnojamojo turto registro tvarkytojo teises, pareigas bei atsakomybę.
+Šis įstatymas reglamentuoja žemės, statinių ir kitų nekilnojamųjų daiktų (toliau – nekilnojamieji daiktai), daiktinių teisių į nekilnojamuosius daiktus, šių teisių suvaržymų, įstatymų nustatytų juridinių faktų, teritorijų, kuriose taikomos specialiosios žemės naudojimo sąlygos, registravimą Lietuvos Respublikos nekilnojamojo turto registre (toliau – nekilnojamojo turto registras), nekilnojamojo turto registro statusą, šio registro steigimą, tvarkymą, reorganizavimą ir likvidavimą, Nekilnojamojo turto registro tvarkytojo teises, pareigas bei atsakomybę.
+
+Straipsnio pakeitimai:
+[Nr. XIII-2184](../../pakeitimai/2019/XIII-2184.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09967
 
 2 straipsnis. Nekilnojamojo turto registro paskirtis
 
-Nekilnojamojo turto registras steigiamas nekilnojamiesiems daiktams, nuosavybės bei kitoms daiktinėms teisėms į šiuos daiktus, šių teisių suvaržymams, įstatymų nustatytiems juridiniams faktams registruoti, oficialiai informacijai apie registre sukauptus duomenis teikti.
+Nekilnojamojo turto registras steigiamas nekilnojamiesiems daiktams, nuosavybės bei kitoms daiktinėms teisėms į šiuos daiktus, šių teisių suvaržymams, įstatymų nustatytiems juridiniams faktams, teritorijoms, kuriose taikomos specialiosios žemės naudojimo sąlygos, registruoti, oficialiai informacijai apie registre sukauptus duomenis teikti.
+
+Straipsnio pakeitimai:
+[Nr. XIII-2184](../../pakeitimai/2019/XIII-2184.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09967
 
 3 straipsnis. Nekilnojamųjų daiktų, daiktinių teisių į juos, šių teisių suvaržymų, juridinių faktų, teritorijų, kuriose taikomos specialiosios žemės naudojimo sąlygos, įregistravimo momentas
 
-Nekilnojamieji daiktai, daiktinės teisės į juos, šių teisių suvaržymai, juridiniai faktai laikomi įregistruotais, kai atitinkami duomenys įrašomi į Nekilnojamojo turto registro duomenų bazę. Duomenų įrašymo į Nekilnojamojo turto registro duomenų bazę tvarką nustato Nekilnojamojo turto registro nuostatai. Juos tvirtina Lietuvos Respublikos Vyriausybė.
+Nekilnojamieji daiktai, daiktinės teisės į juos, šių teisių suvaržymai, juridiniai faktai, teritorijos, kuriose taikomos specialiosios žemės naudojimo sąlygos, laikomi įregistruotais, kai atitinkami duomenys įrašomi į Nekilnojamojo turto registro duomenų bazę. Duomenų įrašymo į Nekilnojamojo turto registro duomenų bazę tvarką nustato Nekilnojamojo turto registro nuostatai. Juos tvirtina Lietuvos Respublikos Vyriausybė.
 
 Straipsnio pakeitimai:
 [Nr. XIII-2184](../../pakeitimai/2019/XIII-2184.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09967
@@ -54,7 +60,9 @@ Centrinio registratoriaus funkcijos yra administruoti nekilnojamojo turto regist
 
 1. Teritorinis registratorius yra Centrinio registratoriaus įsteigtas Nekilnojamojo turto registro tvarkytojo padalinys, veikiantis Centrinio registratoriaus nustatytoje teritorijoje.
 
-2. Teritoriniai registratoriai tvarko nekilnojamojo turto registrą, įregistruoja nekilnojamuosius daiktus, daiktines teises į juos, šių teisių suvaržymus, juridinius faktus. Tai atlieka teritorinių registratorių darbuotojai, turintys Nekilnojamojo turto registro nuostatų nustatyta tvarka suteiktą kvalifikaciją.
+2. Teritoriniai registratoriai tvarko nekilnojamojo turto registrą, įregistruoja nekilnojamuosius daiktus, daiktines teises į juos, šių teisių suvaržymus, juridinius faktus, teritorijas, kuriose taikomos specialiosios žemės naudojimo sąlygos. Tai atlieka teritorinių registratorių darbuotojai, turintys Nekilnojamojo turto registro nuostatuose nustatyta tvarka suteiktą kvalifikaciją.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2184](../../pakeitimai/2019/XIII-2184.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09967
 
 9 straipsnis. Nekilnojamojo turto registre registruojami nekilnojamieji daiktai
 
@@ -202,7 +210,18 @@ Straipsnio punkto pakeitimai:
 
 20) kitus juridinius faktus, jei jų registravimą nekilnojamojo turto registre numato įstatymai.
 
-16 straipsnis. Nekilnojamojo turto registre įregistruotų daiktinių teisių į nekilnojamąjį daiktą ir juridinių faktų išregistravimas
+151 straipsnis. Teritorijų, kuriose taikomos specialiosios žemės naudojimo sąlygos, registravimas
+
+1. Nekilnojamojo turto registre registruojamos pagal Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatymą nustatytos teritorijos, kuriose taikomos specialiosios žemės naudojimo sąlygos.
+
+2. Teritorijų, kuriose taikomos specialiosios žemės naudojimo sąlygos, registro įrašų sudarymo tvarką ir turinį nustato Nekilnojamojo turto registro nuostatai.
+
+Papildyta straipsniu:
+[Nr. XIII-2184](../../pakeitimai/2019/XIII-2184.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09967
+
+16 straipsnis. Nekilnojamojo turto registre įregistruotų daiktinių teisių į nekilnojamąjį daiktą, juridinių faktų, teritorijų, kuriose taikomos specialiosios žemės naudojimo sąlygos, išregistravimas
+Pakeistas straipsnio pavadinimas:
+[Nr. XIII-2184](../../pakeitimai/2019/XIII-2184.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09967
 
 1. Nekilnojamojo turto registre įregistruota daiktinė teisė į nekilnojamąjį daiktą išregistruojama, jeigu pateikiami įstatymų nustatyti dokumentai, patvirtinantys, kad ta daiktinė teisė pasibaigė arba pasikeitė daiktinės teisės turėtojas.
 
@@ -210,7 +229,13 @@ Straipsnio punkto pakeitimai:
 
 3. Žyma apie sudarytą sandorį ar priimtą sprendimą, kurio pagrindu keičiasi nuosavybės teisės į nekilnojamąjį daiktą turėtojas, panaikinama, kai nekilnojamojo turto registre įregistruojama asmens nuosavybės teisė, atsiradusi tuo pačiu teisiniu pagrindu kaip ir žyma.
 
-4. Nekilnojamojo turto registre įregistruotų daiktinių teisių į nekilnojamąjį daiktą ir juridinių faktų išregistravimo tvarką nustato Nekilnojamojo turto registro nuostatai.
+31. Nekilnojamojo turto registre įregistruota teritorija, kurioje taikomos specialiosios žemės naudojimo sąlygos, išregistruojama Specialiųjų žemės naudojimo sąlygų įstatyme nustatytais atvejais ir jeigu pateikiami įstatymų nustatyti dokumentai, patvirtinantys teritorijos, kurioje taikomos specialiosios žemės naudojimo sąlygos, panaikinimą.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2184](../../pakeitimai/2019/XIII-2184.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09967
+
+4. Nekilnojamojo turto registre įregistruotų daiktinių teisių į nekilnojamąjį daiktą, juridinių faktų, teritorijų, kuriose taikomos specialiosios žemės naudojimo sąlygos, išregistravimo tvarką nustato Nekilnojamojo turto registro nuostatai.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2184](../../pakeitimai/2019/XIII-2184.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09967
 
 17 straipsnis. Informacija apie sudarytus ir patvirtintus daiktinių teisių į nekilnojamąjį daiktą sandorius
 Pakeistas straipsnio pavadinimas:
@@ -249,24 +274,25 @@ Straipsnio pakeitimai:
 
 2. Dokumente, kurio pagrindu nekilnojamojo turto registre registruojama bendrosios dalinės nuosavybės teisė į nekilnojamąjį daiktą, turi būti nurodyta, kokios to daikto dalys priklauso kiekvienam iš bendraturčių. Jeigu dokumente, kurio pagrindu prašoma atlikti registraciją, kiekvieno bendraturčio bendrosios dalinės nuosavybės teisės dalies konkretus dydis nenurodytas, nekilnojamojo turto registre registruojamos lygios bendraturčių nuosavybės teisės dalys.
 
-21 straipsnis. Nekilnojamojo daikto, daiktinių teisių į jį, šių teisių suvaržymų ir juridinių faktų registravimo vieta
+21 straipsnis. Nekilnojamojo daikto, daiktinių teisių į jį, šių teisių suvaržymų, juridinių faktų, teritorijų, kuriose taikomos specialiosios žemės naudojimo sąlygos, registravimo vieta
 
 1. Nekilnojamasis daiktas registruojamas Nekilnojamojo turto registro nuostatų nustatyta tvarka.
 
-2. Daiktines teises į nekilnojamąjį daiktą, šių teisių suvaržymus ir juridinius faktus registruoja bet kuris Nekilnojamojo turto registro tvarkytojo teritorinis registratorius Nekilnojamojo turto registro nuostatų nustatyta tvarka.
+2. Daiktines teises į nekilnojamąjį daiktą, šių teisių suvaržymus, juridinius faktus, teritorijas, kuriose taikomos specialiosios žemės naudojimo sąlygos, registruoja bet kuris Nekilnojamojo turto registro tvarkytojo teritorinis registratorius Nekilnojamojo turto registro nuostatų nustatyta tvarka.
 
 Straipsnio pakeitimai:
 [Nr. XIV-666](../../pakeitimai/2021/XIII-2726--2022-01-01.md), 2021-11-18, paskelbta TAR 2021-11-25, i. k. 2021-24266
+[Nr. XIV-667](../../pakeitimai/2021/XIV-667.md), 2021-11-18, paskelbta TAR 2021-11-25, i. k. 2021-24270
 
-22 straipsnis. Daiktinių teisių į nekilnojamąjį daiktą, šių teisių suvaržymų ir juridinių faktų įregistravimo nekilnojamojo turto registre teisiniai pagrindai
+22 straipsnis. Daiktinių teisių į nekilnojamąjį daiktą, šių teisių suvaržymų, juridinių faktų, teritorijų, kuriose taikomos specialiosios žemės naudojimo sąlygos, įregistravimo nekilnojamojo turto registre teisiniai pagrindai
 
-Daiktinių teisių į nekilnojamąjį daiktą atsiradimą, juridinius faktus patvirtinantys dokumentai, kuriais remiantis šios teisės, jų suvaržymai bei juridiniai faktai registruojami nekilnojamojo turto registre, yra:
+Daiktinių teisių į nekilnojamąjį daiktą atsiradimą, juridinius faktus ir teritorijų, kuriose taikomos specialiosios žemės naudojimo sąlygos, nustatymą patvirtinantys dokumentai, kuriais remiantis šios teisės, jų suvaržymai bei juridiniai faktai, teritorijos, kuriose taikomos specialiosios žemės naudojimo sąlygos, registruojami nekilnojamojo turto registre, yra:
 
 1) valstybės institucijos sprendimas;
 
 2) teismo sprendimas, nutartis, nutarimas, nuosprendis;
 
-3) įstatymų nustatytų institucijų ar pareigūnų sprendimas areštuoti turtą, o įsigaliojus Turto arešto aktų registro įstatymui – turto arešto aktų registro dokumentai;
+3) įstatymų nustatytų institucijų ar pareigūnų sprendimas areštuoti turtą, o įsigaliojus Turto arešto aktų registro įstatymui, – turto arešto aktų registro dokumentai;
 
 4) nekilnojamojo daikto savininko santuokos, ištuokos, vardo, pavardės pakeitimo, mirties liudijimas;
 
@@ -280,68 +306,88 @@ Daiktinių teisių į nekilnojamąjį daiktą atsiradimą, juridinius faktus pat
 
 9) kitų valstybės kadastrų ir registrų dokumentai;
 
-10) kiti įstatymų nustatyti dokumentai.
+10) kiti įstatymų nustatyti dokumentai;
 
-23 straipsnis. Prašymų įregistruoti daiktines teises į nekilnojamąjį daiktą, šių teisių suvaržymus, juridinius faktus padavimo tvarka
+11) įstatymų nustatyti dokumentai, patvirtinantys teritorijų, kuriose taikomos specialiosios žemės naudojimo sąlygos, nustatymą.
 
-1. Prašymą įregistruoti nuosavybės teisę į nekilnojamąjį daiktą paduoda jį įgijęs asmuo, o kai registruojamos kitos daiktinės teisės, taip pat šių teisių į nekilnojamuosius daiktus suvaržymai, – šių teisių turėtojas arba asmuo, suinteresuotas jų įregistravimu. Prašymą įregistruoti juridinius faktus paduoda įgaliota institucija ar jų įregistravimu suinteresuotas asmuo. Prašymą asmuo paduoda pats arba per savo atstovą, turintį įstatymų nustatyta tvarka išduotą įgaliojimą.
+Straipsnio pakeitimai:
+[Nr. XIII-2184](../../pakeitimai/2019/XIII-2184.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09967
 
-2. Kartu su prašymu turi būti pateikiami dokumentai, patvirtinantys prašomų įregistruoti daiktinių teisių, šių teisių suvaržymų, juridinių faktų atsiradimą. Dokumentai turi būti pateikti dviem egzemplioriais; vienas iš jų turi būti dokumento originalas arba įstatymų nustatyta tvarka patvirtintas jo nuorašas.
+23 straipsnis. Prašymų įregistruoti daiktines teises į nekilnojamąjį daiktą, šių teisių suvaržymus, juridinius faktus, teritorijų, kuriose taikomos specialiosios žemės naudojimo sąlygos, padavimo tvarka
+Pakeistas straipsnio pavadinimas:
+[Nr. XIII-2184](../../pakeitimai/2019/XIII-2184.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09967
+
+1. Prašymą įregistruoti nuosavybės teisę į nekilnojamąjį daiktą paduoda jį įgijęs asmuo, o kai registruojamos kitos daiktinės teisės, taip pat šių teisių į nekilnojamuosius daiktus suvaržymai ar teritorijos, kuriose taikomos specialiosios žemės naudojimo sąlygos, – šių teisių turėtojas arba asmuo, suinteresuotas jų įregistravimu. Prašymą įregistruoti juridinius faktus paduoda įgaliota institucija ar jų įregistravimu suinteresuotas asmuo. Prašymą Nekilnojamojo turto registro nuostatuose nustatyta tvarka asmuo paduoda pats arba per savo atstovą, turintį įstatymų nustatyta tvarka išduotą įgaliojimą. Prašymas įregistruoti ar išregistruoti nekilnojamąjį daiktą, daiktinę teisę, daiktinių teisių suvaržymus, juridinius faktus ar teritorijas, kuriose taikomos specialiosios žemės naudojimo sąlygos, gali būti pateikiamas asmeniškai, paštu, elektroninių ryšių priemonėmis. Elektroninių ryšių priemonėmis teikiamą prašymą asmuo turi pasirašyti saugiu elektroniniu parašu, patvirtintu kvalifikuotu sertifikatu (toliau – saugus elektroninis parašas).
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2184](../../pakeitimai/2019/XIII-2184.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09967
+
+2. Kartu su prašymu turi būti pateikiami dokumentai, patvirtinantys prašomų įregistruoti daiktinių teisių, šių teisių suvaržymų, juridinių faktų atsiradimą, teritorijų, kuriose taikomos specialiosios žemės naudojimo sąlygos, nustatymą. Dokumento, patvirtinančio nekilnojamojo daikto įgijimą nuosavybėn, daiktinių teisių, šių teisių suvaržymų, juridinių faktų atsiradimą, teritorijų, kuriose taikomos specialiosios žemės naudojimo sąlygos, nustatymą pateikiamas tik originalas arba įstatymų nustatyta tvarka patvirtintas jo nuorašas. Dokumentai gali būti rašytiniai ir elektroniniai. Elektroniniai dokumentai turi būti pasirašyti saugiu elektroniniu parašu arba gali būti skaitmenine forma pateikiamos rašytinių dokumentų kopijos, patvirtintos saugiu elektroniniu parašu.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2184](../../pakeitimai/2019/XIII-2184.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09967
 
 3. Dokumentai, kurių pagrindu patvirtinamos, atsiranda, baigiasi, perleidžiamos ar suvaržomos daiktinės teisės į nekilnojamąjį daiktą, šių teisių suvaržymai, juridiniai faktai, turi atitikti teisės aktų reikalavimus, juose turi būti įregistravimui nekilnojamojo turto registre būtini duomenys.
 
 4. Dokumentai, kurių pagrindu prašoma atlikti registraciją, turi būti surašyti įskaitomai, juose turi būti pilni asmenų, susijusių su registracija, vardai, pavardės, pavadinimai, adresai, kodai bei nekilnojamojo daikto, susijusio su registracija, unikalus numeris, kuris suteikiamas Nekilnojamojo turto kadastro nuostatų nustatyta tvarka. Įregistravimo nekilnojamojo turto registre pagrindu negali būti dokumentai, kuriuose yra ištaisytų, prirašytų, užbrauktų žodžių ir kitų dokumente neaptartų taisymų, bei pieštuku surašyti dokumentai, taip pat fiziškai sugadinti dokumentai, jei dėl to negalima padaryti vienareikšmės išvados dėl jų turinio.
 
-24 straipsnis. Prašymų įregistruoti daiktines teises į nekilnojamąjį daiktą, šių teisių suvaržymus, juridinius faktus registravimas
+5. Kai daiktinė teisė į nekilnojamąjį daiktą, šios teisės suvaržymai, juridiniai faktai atsiranda nuo notarine forma patvirtinto sandorio sudarymo arba išduodamo paveldėjimo teisės liudijimo ir (ar) nuosavybės teisės liudijimo, prašymas įregistruoti daiktines teises, šių teisių suvaržymus, juridinius faktus ir dokumentus, patvirtinančius daiktinių teisių, šių teisių suvaržymų, juridinių faktų atsiradimą, teritoriniam registratoriui gali būti perduodamas tik iš notaro biuro nuotolinio ryšio priemonėmis (toliau – per notarą). Asmens prašymą įregistruoti daiktines teises, šių teisių suvaržymus, juridinius faktus notaras teritoriniam registratoriui Centrinio registratoriaus nustatyta tvarka perduoda nedelsdamas, bet ne vėliau kaip per 24 valandas nuo sandorio patvirtinimo ar paveldėjimo teisės liudijimo ir (ar) nuosavybės teisės liudijimo išdavimo.
+Papildyta straipsnio dalimi:
+[Nr. XII-1833](../../pakeitimai/2015/XII-1833.md), 2015-06-23, paskelbta TAR 2015-07-01, i. k. 2015-10609
 
-1. Asmenų paduoti prašymai įregistruoti daiktines teises į nekilnojamąjį daiktą, šių teisių suvaržymus, juridinius faktus registruojami prašymų registravimo knygoje. Ją pildo teritorinio registratoriaus darbuotojai.
+24 straipsnis. Prašymų įregistruoti daiktines teises į nekilnojamąjį daiktą, šių teisių suvaržymus, juridinius faktus, teritorijas, kuriose taikomos specialiosios žemės naudojimo sąlygos, registravimas
 
-2. Prašymų registravimo knygoje kaupiami duomenys apie tai, kokie asmenys, kada, kokiu pagrindu prašė nekilnojamojo turto registre įregistruoti daiktines teises į nekilnojamąjį daiktą, šių teisių suvaržymus bei juridinius faktus ir koks teritorinio registratoriaus įgaliotų asmenų sprendimas buvo priimtas. Prašymų registravimo knygos formą, turinį ir pildymo tvarką nustato Nekilnojamojo turto registro nuostatai.
+1. Asmenų paduoti prašymai įregistruoti daiktines teises į nekilnojamąjį daiktą, šių teisių suvaržymus, juridinius faktus, teritorijas, kuriose taikomos specialiosios žemės naudojimo sąlygos, registruojami prašymų registravimo knygoje. Ją pildo teritorinio registratoriaus darbuotojai.
+
+2. Prašymų registravimo knygoje kaupiami duomenys apie tai, kokie asmenys, kada, kokiu pagrindu prašė nekilnojamojo turto registre įregistruoti daiktines teises į nekilnojamąjį daiktą, šių teisių suvaržymus, juridinius faktus, teritorijas, kuriose taikomos specialiosios žemės naudojimo sąlygos, ir koks teritorinio registratoriaus įgaliotų asmenų sprendimas buvo priimtas. Prašymų registravimo knygos formą, turinį ir pildymo tvarką nustato Nekilnojamojo turto registro nuostatai.
 
 3. Prašymai prašymų registravimo knygoje registruojami nedelsiant jų padavimo eilės tvarka.
 
 4. Jeigu prašymą padavęs asmuo pageidauja, jam išduodama pažyma, patvirtinanti prašymo įregistravimo faktą, datą ir laiką.
 
+Straipsnio pakeitimai:
+[Nr. XIII-2184](../../pakeitimai/2019/XIII-2184.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09967
+
 25 straipsnis. Neteko galios nuo 2015-11-01
 Straipsnio naikinimas:
 [Nr. XII-1833](../../pakeitimai/2015/XII-1833.md), 2015-06-23, paskelbta TAR 2015-07-01, i. k. 2015-10609
 
-26 straipsnis. Prašymų įregistruoti daiktines teises į nekilnojamąjį daiktą, šių teisių suvaržymus, juridinius faktus nagrinėjimas ir sprendimų priėmimas
+26 straipsnis. Prašymų įregistruoti daiktines teises į nekilnojamąjį daiktą, šių teisių suvaržymus, juridinius faktus, teritorijas, kuriose taikomos specialiosios žemės naudojimo sąlygos, nagrinėjimas ir sprendimų priėmimas
 
 1. Prašymas įregistruoti daiktinę teisę į nekilnojamąjį daiktą, šios teisės suvaržymus, juridinius faktus turi būti išnagrinėtas, sprendimas dėl jo priimtas ir duomenys į Nekilnojamojo turto registro duomenų bazę turi būti įrašyti ne vėliau kaip per penkias darbo dienas po prašymo padavimo dienos, o kai kartu prašoma įregistruoti ir nekilnojamąjį daiktą arba pakeisti jo kadastro duomenis, – ne vėliau kaip per penkias darbo dienas nuo dienos, kurią baigiasi Nekilnojamojo turto kadastro nuostatuose nustatytas prašymų įregistruoti nekilnojamąjį daiktą ar pakeisti jo kadastro duomenis nagrinėjimo terminas. Asmens pageidavimu prašymas gali būti išnagrinėtas ir duomenys į Nekilnojamojo turto registro duomenų bazę įrašyti skubos tvarka – per tris, dvi arba vieną darbo dieną. Daiktinės teisės – hipoteka ir turtinės teisės į nekilnojamąjį daiktą įkeitimas – turi būti įregistruotos ne vėliau kaip per vieną darbo dieną nuo pranešimo apie patvirtintą hipotekos ar įkeitimo sandorį arba nustatytą priverstinę hipoteką ar priverstinį įkeitimą gavimo dienos.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-666](../../pakeitimai/2021/XIII-2726--2022-01-01.md), 2021-11-18, paskelbta TAR 2021-11-25, i. k. 2021-24266
 
-2. Prašymus įregistruoti daiktines teises į nekilnojamąjį daiktą, šių teisių suvaržymus, juridinius faktus nagrinėja ir sprendimus priima teritorinio registratoriaus įgalioti darbuotojai.
+2. Prašymus įregistruoti daiktines teises į nekilnojamąjį daiktą, šių teisių suvaržymus, juridinius faktus, teritorijas, kuriose taikomos specialiosios žemės naudojimo sąlygos, nagrinėja ir sprendimus priima teritorinio registratoriaus įgalioti darbuotojai.
 
 3. Išnagrinėjęs prašymą, teritorinio registratoriaus įgaliotas darbuotojas gali priimti vieną iš šių sprendimų:
 
-1) prašymą tenkinti – daiktines teises į nekilnojamąjį daiktą, šių teisių suvaržymus, juridinius faktus įregistruoti nekilnojamojo turto registre;
+1) prašymą tenkinti – daiktines teises į nekilnojamąjį daiktą, šių teisių suvaržymus, juridinius faktus, teritorijas, kuriose taikomos specialiosios žemės naudojimo sąlygos, įregistruoti nekilnojamojo turto registre;
 
-2) prašymą atmesti – atsisakyti daiktines teises į nekilnojamąjį daiktą, šių teisių suvaržymus, juridinius faktus įregistruoti nekilnojamojo turto registre;
+2) prašymą atmesti – atsisakyti daiktines teises į nekilnojamąjį daiktą, šių teisių suvaržymus, juridinius faktus, teritorijas, kuriose taikomos specialiosios žemės naudojimo sąlygos, įregistruoti nekilnojamojo turto registre;
 
-3) sprendimo priėmimą atidėti dėl aplinkybių, kurios trukdo nekilnojamojo turto registre įregistruoti daiktines teises į nekilnojamąjį daiktą, šių teisių suvaržymus, juridinius faktus. Šiame sprendime teritorinio registratoriaus įgaliotas darbuotojas nustato ne ilgesnį kaip vieno mėnesio terminą aplinkybėms, trukdančioms įregistruoti daiktines teises, šių teisių suvaržymus, juridinius faktus, pašalinti.
+3) sprendimo priėmimą atidėti dėl aplinkybių, kurios trukdo nekilnojamojo turto registre įregistruoti daiktines teises į nekilnojamąjį daiktą, šių teisių suvaržymus, juridinius faktus, teritorijas, kuriose taikomos specialiosios žemės naudojimo sąlygos. Šiame sprendime teritorinio registratoriaus įgaliotas darbuotojas nustato ne ilgesnį kaip vieno mėnesio terminą aplinkybėms, trukdančioms įregistruoti daiktines teises, šių teisių suvaržymus, juridinius faktus, pašalinti.
 
-4. Sprendimų dėl daiktinių teisių į nekilnojamąjį daiktą, šių teisių suvaržymų, juridinių faktų įregistravimo priėmimo tvarką ir jų formą nustato Nekilnojamojo turto registro nuostatai.
+4. Sprendimų dėl daiktinių teisių į nekilnojamąjį daiktą, šių teisių suvaržymų, juridinių faktų, teritorijų, kuriose taikomos specialiosios žemės naudojimo sąlygos, įregistravimo priėmimo tvarką ir jų formą nustato Nekilnojamojo turto registro nuostatai.
 
-5. Kai priimamas sprendimas prašymą tenkinti, ne vėliau kaip per 24 valandas po sprendimo priėmimo teritorinio registratoriaus įgalioti darbuotojai į Nekilnojamojo turto registro duomenų bazę įrašo duomenis apie įregistruotas daiktines teises į nekilnojamąjį daiktą, šių teisių suvaržymus, juridinius faktus.
+5. Kai priimamas sprendimas prašymą tenkinti, ne vėliau kaip per 24 valandas po sprendimo priėmimo teritorinio registratoriaus įgalioti darbuotojai į Nekilnojamojo turto registro duomenų bazę įrašo duomenis apie įregistruotas daiktines teises į nekilnojamąjį daiktą, šių teisių suvaržymus, juridinius faktus, teritorijas, kuriose taikomos specialiosios žemės naudojimo sąlygos.
 
-6. Kai priimamas sprendimas prašymą atmesti arba sprendimo priėmimą atidėti dėl aplinkybių, kurios trukdo įregistruoti daiktinę teisę, daiktinės teisės suvaržymus ar juridinius faktus, notarui, per kurį pateiktas asmens prašymas, arba prašymą pateikusiam asmeniui (kai prašymas pateiktas šio įstatymo 17 straipsnio 3 dalyje nustatytu atveju) teritorinis registratorius Nekilnojamojo turto registro nuostatuose nustatyta tvarka ne vėliau kaip per šio straipsnio 1 dalyje nustatytus terminus įteikia arba išsiunčia sprendimą atsisakyti įregistruoti daiktinę teisę, daiktinės teisės suvaržymus ar juridinius faktus arba sprendimą dėl sprendimo priėmimo atidėjimo. Notaras ne vėliau kaip kitą darbo dieną apie gautą sprendimą informuoja prašymą pateikusį asmenį.
+6. Kai priimamas sprendimas prašymą atmesti arba sprendimo priėmimą atidėti dėl aplinkybių, kurios trukdo įregistruoti daiktinę teisę, daiktinės teisės suvaržymus ar juridinius faktus, notarui, per kurį pateiktas asmens prašymas, arba prašymą pateikusiam asmeniui (kai prašymas pateiktas šio įstatymo 17 straipsnio 3 dalyje nustatytu atveju) teritorinis registratorius Nekilnojamojo turto registro nuostatų nustatyta tvarka ne vėliau kaip per šio straipsnio 1 dalyje nustatytus terminus įteikia arba išsiunčia sprendimą atsisakyti įregistruoti daiktinę teisę, daiktinės teisės suvaržymus ar juridinius faktus arba sprendimą dėl sprendimo priėmimo atidėjimo. Notaras ne vėliau kaip kitą darbo dieną apie gautą sprendimą informuoja prašymą pateikusį asmenį.
 
 Straipsnio pakeitimai:
 [Nr. XIII-2184](../../pakeitimai/2019/XIII-2184.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09967
+[Nr. XIV-667](../../pakeitimai/2021/XIV-667.md), 2021-11-18, paskelbta TAR 2021-11-25, i. k. 2021-24270
 
-27 straipsnis. Pranešimas apie daiktinių teisių į nekilnojamąjį daiktą, šių teisių suvaržymų, juridinių faktų įregistravimą nekilnojamojo turto registre
+27 straipsnis. Pranešimas apie daiktinių teisių į nekilnojamąjį daiktą, šių teisių suvaržymų, juridinių faktų, teritorijų, kuriose taikomos specialiosios žemės naudojimo sąlygos, įregistravimą nekilnojamojo turto registre
 
-Nekilnojamojo turto registro tvarkytojas, įregistravęs daiktines teises į nekilnojamąjį daiktą, šių teisių suvaržymus, juridinius faktus, asmeniui, padavusiam prašymą dėl įregistravimo, įteikia arba išsiunčia (prašyme nurodytu adresu) Nekilnojamojo turto registro nuostatų nustatytos formos ir turinio išrašą iš nekilnojamojo turto registro.
+Nekilnojamojo turto registro tvarkytojas, įregistravęs daiktines teises į nekilnojamąjį daiktą, šių teisių suvaržymus, juridinius faktus, teritorijas, kuriose taikomos specialiosios žemės naudojimo sąlygos, prašymą pateikusio asmens pageidavimu išduodami Nekilnojamojo turto registro nuostatuose nustatytos formos ir turinio registro išrašai.
+
+Straipsnio pakeitimai:
+[Nr. XIII-2184](../../pakeitimai/2019/XIII-2184.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09967
 
 28 straipsnis. Registravimui pateiktų dokumentų grąžinimas
 
 Nekilnojamojo turto registro tvarkytojui pateiktų registravimui dokumentų grąžinimo tvarką nustato Nekilnojamojo turto registro nuostatai.
 
-29 straipsnis. Nekilnojamojo turto registro tvarkytojo teisė atsisakyti įregistruoti daiktines teises į nekilnojamąjį daiktą, šių teisių suvaržymus, juridinius faktus
+29 straipsnis. Nekilnojamojo turto registro tvarkytojo teisė atsisakyti įregistruoti daiktines teises į nekilnojamąjį daiktą, šių teisių suvaržymus, juridinius faktus, teritorijas, kuriose taikomos specialiosios žemės naudojimo sąlygos
 
-Nekilnojamojo turto registro tvarkytojas atsisako įregistruoti daiktines teises į nekilnojamąjį daiktą, šių teisių suvaržymus, juridinius faktus, jeigu prašymo nagrinėjimo metu nustatoma nors viena iš šių aplinkybių:
+Nekilnojamojo turto registro tvarkytojas atsisako įregistruoti daiktines teises į nekilnojamąjį daiktą, šių teisių suvaržymus, juridinius faktus, teritorijas, kuriose taikomos specialiosios žemės naudojimo sąlygos, jeigu prašymo nagrinėjimo metu nustatoma nors viena iš šių aplinkybių:
 
 1) asmenys, padavę prašymą, neturėjo teisės jį paduoti;
 
@@ -355,11 +401,14 @@ Nekilnojamojo turto registro tvarkytojas atsisako įregistruoti daiktines teises
 
 6) prašyme ar Nekilnojamojo turto registro tvarkytojui pateiktame dokumente nėra Nekilnojamojo turto registro nuostatuose numatytų duomenų, būtinų nekilnojamajam daiktui bei daiktinių teisių į jį įgijėjams identifikuoti;
 
-7) įstatymai nenumato galimybės prašomas įregistruoti daiktines teises į nekilnojamąjį daiktą, šių teisių suvaržymus ar juridinius faktus registruoti nekilnojamojo turto registre;
+7) įstatymai nenumato galimybės prašomas įregistruoti daiktines teises į nekilnojamąjį daiktą, šių teisių suvaržymus, juridinius faktus, teritorijas, kuriose taikomos specialiosios žemės naudojimo sąlygos, registruoti nekilnojamojo turto registre;
 
 8) Nekilnojamojo turto registro tvarkytojui pateikto dokumento duomenys apie nekilnojamąjį daiktą nesutampa su į nekilnojamojo turto kadastrą įrašytais duomenimis apie tą nekilnojamąjį daiktą;
 
-9) jau yra priimtas Nekilnojamojo turto registro tvarkytojo sprendimas atsisakyti (sprendimo priėmimą atidėti) įregistruoti tas pačias daiktines teises į nekilnojamąjį daiktą, šių teisių suvaržymus, juridinius faktus tų pačių dokumentų pagrindu.
+9) jau yra priimtas Nekilnojamojo turto registro tvarkytojo sprendimas atsisakyti (sprendimo priėmimą atidėti) įregistruoti tas pačias daiktines teises į nekilnojamąjį daiktą, šių teisių suvaržymus, juridinius faktus, teritorijas, kuriose taikomos specialiosios žemės naudojimo sąlygos, tų pačių dokumentų pagrindu.
+
+Straipsnio pakeitimai:
+[Nr. XIII-2184](../../pakeitimai/2019/XIII-2184.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09967
 
 30 straipsnis. Teritorinių registratorių priimtų sprendimų skundimas
 
@@ -393,7 +442,9 @@ Nekilnojamojo turto registro tvarkytojas atsisako įregistruoti daiktines teises
 
 1. Suinteresuoti asmenys, sužinoję, kad į nekilnojamojo turto registrą įrašyti duomenys neatitinka dokumentų, kurių pagrindu šie duomenys buvo įrašyti, gali pareikalauti, kad teritorinis registratorius netikslius ir klaidingus duomenis patikslintų ir ištaisytų arba neišsamius papildytų.
 
-2. Techninės klaidos gali būti ištaisytos suinteresuoto asmens prašymu arba kai Nekilnojamojo turto registro tvarkytojas pastebėjo klaidą, jei nėra pagrindo manyti, kad toks ištaisymas pažeis teisių į tą nekilnojamąjį daiktą turėtojų ar trečiųjų asmenų teisėtus interesus. Techninės klaidos taisomos neatlygintinai ir apie klaidos ištaisymą pranešama prašymą ištaisyti duomenis padavusiam asmeniui bei asmeniui, tiesiogiai susijusiam su taisomais duomenimis apie nekilnojamojo turto registre įregistruotas daiktines teises į nekilnojamąjį daiktą, šių teisių suvaržymus, juridinius faktus.
+2. Techninės klaidos gali būti ištaisytos suinteresuoto asmens prašymu arba kai Nekilnojamojo turto registro tvarkytojas pastebėjo klaidą, jeigu nėra pagrindo manyti, kad toks ištaisymas pažeis teisių į tą nekilnojamąjį daiktą turėtojų ar trečiųjų asmenų teisėtus interesus. Techninės klaidos taisomos neatlygintinai ir apie klaidos ištaisymą pranešama prašymą ištaisyti duomenis padavusiam asmeniui bei asmeniui, tiesiogiai susijusiam su taisomais duomenimis apie nekilnojamojo turto registre įregistruotas daiktines teises į nekilnojamąjį daiktą, šių teisių suvaržymus, juridinius faktus, teritorijas, kuriose taikomos specialiosios žemės naudojimo sąlygos.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2184](../../pakeitimai/2019/XIII-2184.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09967
 
 3. Teritorinis registratorius prašymą ištaisyti nekilnojamojo turto registre įrašytus duomenis turi išnagrinėti per penkias darbo dienas, ištaisyti ar papildyti nekilnojamojo turto registro duomenis ir raštu apie tai pranešti prašymą pateikusiam asmeniui. Teritorinis registratorius, atsisakęs tenkinti prašymą, jį padavusiam asmeniui turi raštu pranešti atsisakymo motyvus.
 
@@ -413,7 +464,10 @@ Nekilnojamojo turto registro tvarkytojas atsisako įregistruoti daiktines teises
 
 35 straipsnis. Nekilnojamojo turto registro sandara
 
-Nekilnojamojo turto registrą sudaro atskirų nekilnojamųjų daiktų registro įrašai.
+Nekilnojamojo turto registrą sudaro atskirų nekilnojamųjų daiktų ir teritorijų, kuriose taikomos specialiosios žemės naudojimo sąlygos, registro įrašai.
+
+Straipsnio pakeitimai:
+[Nr. XIII-2184](../../pakeitimai/2019/XIII-2184.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09967
 
 36 straipsnis. Nekilnojamojo turto registro duomenų turinys
 
@@ -429,13 +483,19 @@ Straipsnio dalies pakeitimai:
 
 4. Nekilnojamojo turto registro ketvirtojoje dalyje daromos šio įstatymo 15 straipsnyje numatytos žymos ir įrašomi kiti papildomi duomenys.
 
-5. Nekilnojamojo turto registro duomenų detalų turinį ir nekilnojamųjų daiktų registro įrašų sudarymo ir įforminimo tvarką nustato Nekilnojamojo turto registro tvarkytojas.
+41. Nekilnojamojo turto registro penktojoje dalyje Nekilnojamojo turto registro nuostatuose nustatyta tvarka įrašomi erdviniai duomenys apie teritorijas, kuriose taikomos specialiosios žemės naudojimo sąlygos.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2184](../../pakeitimai/2019/XIII-2184.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09967
+
+5. Nekilnojamojo turto registro duomenų detalų turinį, nekilnojamųjų daiktų ir teritorijų, kuriose taikomos specialiosios žemės naudojimo sąlygos, registro įrašų sudarymo ir įforminimo tvarką nustato Nekilnojamojo turto registro tvarkytojas.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2184](../../pakeitimai/2019/XIII-2184.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09967
 
 37 straipsnis. Nekilnojamojo turto registro duomenų bazė
 
 1. Nekilnojamojo turto registro duomenų ir nekilnojamojo turto kadastro duomenų originalai kaupiami ir saugomi Nekilnojamojo turto registro duomenų bazėje. Nekilnojamojo turto registro duomenų bazės duomenų struktūrą ir jų teikimo vartotojams tvarką nustato Nekilnojamojo turto registro nuostatai.
 
-2. Nekilnojamojo turto registro duomenų bazės išrašai ar kiti dokumentai, parengti remiantis šios duomenų bazės duomenimis, yra vienintelė oficiali informacija, įrodanti nekilnojamojo daikto, daiktinių teisių į jį, šių teisių suvaržymų, juridinių faktų įregistravimo nekilnojamojo turto registre faktą.
+2. Nekilnojamojo turto registro duomenų bazės išrašai ar kiti dokumentai, parengti remiantis šios duomenų bazės duomenimis, yra vienintelė oficiali informacija, įrodanti nekilnojamojo daikto, daiktinių teisių į jį, šių teisių suvaržymų, juridinių faktų ir teritorijų, kuriose taikomos specialiosios žemės naudojimo sąlygos, įregistravimo nekilnojamojo turto registre faktą.
 
 Straipsnio pakeitimai:
 [Nr. XIII-2184](../../pakeitimai/2019/XIII-2184.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09967
@@ -469,9 +529,12 @@ Straipsnio pakeitimai:
 
 Nekilnojamojo turto registro bylos Centrinio registratoriaus nustatyta tvarka saugomos teritorinio registratoriaus, kuriame buvo įregistruotas nekilnojamasis daiktas į nekilnojamojo turto registrą, archyve.
 
-41 straipsnis. Atlyginimas už daiktinių teisių į nekilnojamąjį daiktą, šių teisių suvaržymų, juridinių faktų įregistravimą
+41 straipsnis. Atlyginimas už daiktinių teisių į nekilnojamąjį daiktą, šių teisių suvaržymų, juridinių faktų, teritorijų, kuriose taikomos specialiosios žemės naudojimo sąlygos, įregistravimą (išregistravimą)
 
-Atlyginimo už daiktinių teisių į nekilnojamąjį daiktą, šių teisių suvaržymų, juridinių faktų įregistravimą dydį ir tvarką nustato Vyriausybė.
+Atlyginimo už daiktinių teisių į nekilnojamąjį daiktą, šių teisių suvaržymų, juridinių faktų, teritorijų, kuriose taikomos specialiosios žemės naudojimo sąlygos, įregistravimą (išregistravimą) dydį ir tvarką nustato Vyriausybė.
+
+Straipsnio pakeitimai:
+[Nr. XIII-2184](../../pakeitimai/2019/XIII-2184.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09967
 
 42 straipsnis. Nekilnojamojo turto registro duomenų, Nekilnojamojo turto registrui pateiktų dokumentų kopijų ir Nekilnojamojo turto registro informacijos teikimas
 
@@ -540,18 +603,25 @@ Straipsnio pakeitimai:
 
 43 straipsnis. Atlyginimas už naudojimąsi nekilnojamojo turto registro duomenimis
 
-Atlyginimo už naudojimąsi nekilnojamojo turto registro duomenimis dydį ir tvarką nustato Vyriausybė.
+Atlyginimo už naudojimąsi nekilnojamojo turto registro duomenimis dydį ir tvarką nustato Vyriausybė. Teritorijų, kuriose taikomos specialiosios žemės naudojimo sąlygos, paieškos ir peržiūros paslaugos teikiamos neatlygintinai.
+
+Straipsnio pakeitimai:
+[Nr. XIII-2184](../../pakeitimai/2019/XIII-2184.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09967
 
 44 straipsnis. Nekilnojamojo turto registro lėšos
 
-Nekilnojamojo turto registras tvarkomas lėšomis, gautomis už nekilnojamojo daikto, daiktinių teisių į jį, šių teisių suvaržymų bei juridinių faktų įregistravimą ir naudojimąsi nekilnojamojo turto registro duomenimis. Nekilnojamojo turto registrui tvarkyti gali būti skiriama valstybės biudžeto lėšų.
+Nekilnojamojo turto registras tvarkomas lėšomis, gautomis už nekilnojamojo daikto, daiktinių teisių į jį, šių teisių suvaržymų, juridinių faktų, teritorijų, kuriose taikomos specialiosios žemės naudojimo sąlygos, įregistravimą (išregistravimą) ir naudojimąsi nekilnojamojo turto registro duomenimis. Nekilnojamojo turto registrui tvarkyti gali būti skiriama valstybės biudžeto lėšų.
+
+Straipsnio pakeitimai:
+[Nr. XIII-2184](../../pakeitimai/2019/XIII-2184.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09967
 
 45 straipsnis. Nekilnojamojo turto registro reorganizavimas ir likvidavimas
 
-Nekilnojamojo turto registras reorganizuojamas ir likviduojamas įstatymu. Likvidavus nekilnojamojo turto registrą, dokumentai, pagal kuriuos buvo įregistruotas nekilnojamasis daiktas, daiktinės teisės į jį, šių teisių suvaržymai, juridiniai faktai, Archyvų įstatymo nustatyta tvarka perduodami Valstybės archyvui, o reorganizavus nekilnojamojo turto registrą – naujajam registrui.
+Nekilnojamojo turto registras reorganizuojamas ir likviduojamas įstatymu. Likvidavus nekilnojamojo turto registrą, dokumentai, pagal kuriuos buvo įregistruotas nekilnojamasis daiktas, daiktinės teisės į jį, šių teisių suvaržymai, juridiniai faktai, teritorijos, kuriose taikomos specialiosios žemės naudojimo sąlygos, Archyvų įstatymo nustatyta tvarka perduodami Valstybės archyvui, o reorganizavus nekilnojamojo turto registrą – naujajam registrui.
 
 Straipsnio pakeitimai:
 [Nr. IX-1583](../../pakeitimai/2003/IX-1583.md), 2003-05-27, Žin., 2003, Nr. 57-2531 (2003-06-13), i. k. 1031010ISTA0IX-1583
+[Nr. XIII-2184](../../pakeitimai/2019/XIII-2184.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09967
 
 46 straipsnis. Nekilnojamojo turto registro integravimas į Lietuvos Respublikos kadastrų ir registrų informacinę sistemą
 
