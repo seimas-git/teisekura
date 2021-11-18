@@ -64,6 +64,10 @@ Papildyta straipsnio dalimi:
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIII-2705](../../pakeitimai/2019/XIII-2705.md), 2019-12-19, paskelbta TAR 2019-12-27, i. k. 2019-21326
 
+4. Asmenų, dalyvaujančių įstatymu pripažintos nesaugia branduolinės elektrinės statyboje trečiojoje šalyje ar jos veikloje, su tokios elektrinės veikla susijusios elektros energetikos infrastruktūros plėtros projektuose, arba jų kontroliuojamų asmenų ir nacionaliniam saugumui užtikrinti svarbių įmonių sudarytiems sandoriams dėl Lietuvos Respublikoje įgyvendinamų energetikos sistemos projektų yra taikoma Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatymo 13 straipsnyje numatyta sandorių atitikties nacionalinio saugumo interesams patikra.
+Papildyta straipsnio dalimi:
+[Nr. XIV-669](../../pakeitimai/2021/XIV-669.md), 2021-11-18, paskelbta TAR 2021-12-03, i. k. 2021-25105
+
 5 straipsnis. Apsaugos priemonių įgyvendinimo nuostatos ir etapai
 
 1. Lietuvos Respublikos Seimui įstatymu pripažinus trečiosios šalies branduolinę elektrinę nesaugia, Lietuvos Respublikos Vyriausybė arba jos įgaliota institucija ne vėliau kaip per tris mėnesius parengia ir patvirtina šio įstatymo 4 straipsnyje nurodytų apsaugos priemonių įgyvendinimo planą (toliau – priemonių planas), koordinuoja ir prižiūri jo įgyvendinimą.
@@ -88,3 +92,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2705](../../pakeitimai/2019/XIII-2705.md), 2019-12-19, paskelbta TAR 2019-12-27, i. k. 2019-21326
 Lietuvos Respublikos būtinųjų priemonių, skirtų apsisaugoti nuo trečiųjų šalių nesaugių branduolinių elektrinių keliamų grėsmių, įstatymo Nr. XIII-306 3 ir 4 straipsnių pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-669](../../pakeitimai/2021/XIV-669.md), 2021-11-18, paskelbta TAR 2021-12-03, i. k. 2021-25105
+Lietuvos Respublikos būtinųjų priemonių, skirtų apsisaugoti nuo trečiųjų šalių nesaugių branduolinių elektrinių keliamų grėsmių, įstatymo Nr. XIII-306 4 straipsnio pakeitimo įstatymas
