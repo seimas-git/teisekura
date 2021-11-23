@@ -43,10 +43,11 @@ Straipsnio pakeitimai:
 
 3 straipsnis. Vienišo asmens išmokos dydis
 
-Vienišo asmens išmokos dydis – 32 eurai.
+Vienišo asmens išmokos dydis – vienas Lietuvos Respublikos Valstybinio socialinio draudimo fondo biudžeto atitinkamų metų rodiklių patvirtinimo įstatyme nustatytas našlių pensijos bazinis dydis.
 
 Straipsnio pakeitimai:
 [Nr. XIV-352](../../pakeitimai/2021/XIV-352.md), 2021-05-27, paskelbta TAR 2021-06-09, i. k. 2021-13152
+[Nr. XIV-679](../../pakeitimai/2021/XIV-679.md), 2021-11-23, paskelbta TAR 2021-11-26, i. k. 2021-24470
 
 4 straipsnis. Vienišo asmens išmokos mokėjimo šaltinis
 
