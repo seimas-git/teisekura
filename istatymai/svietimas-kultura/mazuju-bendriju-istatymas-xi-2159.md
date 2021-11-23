@@ -663,7 +663,9 @@ Straipsnio dalies pakeitimai:
 
 3. Mažosios bendrijos narių susirinkimas negali priimti sprendimo likviduoti nemokią mažąją bendriją.
 
-4. Bankrutavusi mažoji bendrija likviduojama Lietuvos Respublikos įmonių bankroto įstatyme nustatyta tvarka.
+4. Bankrutavusi mažoji bendrija likviduojama Lietuvos Respublikos juridinių asmenų nemokumo įstatymo nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-689](../../pakeitimai/2021/XIV-689.md), 2021-11-23, paskelbta TAR 2021-12-03, i. k. 2021-25116
 
 5. Nuo sprendimo likviduoti mažąją bendriją priėmimo dienos ji įgyja likviduojamos mažosios bendrijos statusą. Kai sprendimą likviduoti mažąją bendriją priima teismas, likviduojamos mažosios bendrijos statusas įgyjamas nuo sprendimo įsiteisėjimo dienos.
 
@@ -771,3 +773,8 @@ Lietuvos Respublikos mažųjų bendrijų įstatymo Nr. XI-2159 7 straipsnio pake
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-244](../../pakeitimai/2021/XIV-244.md), 2021-04-15, paskelbta TAR 2021-04-28, i. k. 2021-08851
 Lietuvos Respublikos mažųjų bendrijų įstatymo Nr. XI-2159 6-1 straipsnio pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-689](../../pakeitimai/2021/XIV-689.md), 2021-11-23, paskelbta TAR 2021-12-03, i. k. 2021-25116
+Lietuvos Respublikos mažųjų bendrijų įstatymo Nr. XI-2159 13, 21, 23 ir 30 straipsnių pakeitimo įstatymas
