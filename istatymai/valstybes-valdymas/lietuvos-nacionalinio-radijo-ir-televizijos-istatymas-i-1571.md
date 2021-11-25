@@ -401,7 +401,9 @@ LRT TURTAS, FINANSINĖ IR ŪKINĖ VEIKLA
 
 4. LRT netaikomas bankroto procesas.
 
-5. LRT iš valstybės biudžeto skiriamų lėšų dydis kiekvienais metais sudaro už praeitų metų faktiškai gautų 1 procento valstybės biudžeto ir savivaldybių biudžetų pajamų iš gyventojų pajamų mokesčio ir 1,3 procento iš akcizo pajamų. LRT skiriamų asignavimų dydis neturi būti mažesnis už 2019 metais LRT skirtus valstybės biudžeto asignavimus.
+5. LRT iš valstybės biudžeto skiriamų lėšų dydis kiekvienais metais sudaro užpraeitų metų faktiškai gautų 1 procento valstybės biudžeto ir savivaldybių biudžetų pajamų iš gyventojų pajamų mokesčio ir 1,3 procento iš akcizo pajamų. LRT skiriamų asignavimų dydis neturi būti mažesnis už 2019 metais LRT skirtus valstybės biudžeto asignavimus.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-645](../../pakeitimai/2021/XIV-645.md), 2021-11-16, paskelbta TAR 2021-11-25, i. k. 2021-24254
 
 20 straipsnis. LRT reorganizavimas ir likvidavimas
 
@@ -409,7 +411,7 @@ LRT reorganizuojama ar likviduojama Lietuvos Respublikos įstatymu.
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                    ALGIRDAS BRAZAUSKAS
+RESPUBLIKOS PREZIDENTAS                                                     ALGIRDAS BRAZAUSKAS
 
 Pakeitimai:
 1.
@@ -534,3 +536,8 @@ Lietuvos Respublikos Lietuvos nacionalinio radijo ir televizijos įstatymo Nr. I
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2929](../../pakeitimai/2020/XIII-2929.md), 2020-05-07, paskelbta TAR 2020-05-22, i. k. 2020-10874
 Lietuvos Respublikos Lietuvos nacionalinio radijo ir televizijos įstatymo Nr. I-1571 pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-645](../../pakeitimai/2021/XIV-645.md), 2021-11-16, paskelbta TAR 2021-11-25, i. k. 2021-24254
+Lietuvos Respublikos Lietuvos nacionalinio radijo ir televizijos įstatymo Nr. I-1571 19 straipsnio pakeitimo įstatymas
