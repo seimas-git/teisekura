@@ -122,7 +122,9 @@ BENDROSIOS NUOSTATOS
 
 53. Vidutinės tikimybės potvynis – 1 procento pasikartojimo tikimybės potvynis, kai, remiantis hidrologiniais skaičiavimais, tokių pat charakteristikų potvynis gali pasikartoti vieną kartą per šimtą metų.
 
-54. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos aplinkos apsaugos įstatyme, Lietuvos Respublikos aplinkos oro apsaugos įstatyme, Lietuvos Respublikos atliekų tvarkymo įstatyme, Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatyme, Lietuvos Respublikos aviacijos įstatyme, Lietuvos Respublikos branduolinės energijos įstatyme, Lietuvos Respublikos civilinės saugos įstatyme, Lietuvos Respublikos elektroninių ryšių įstatyme, Lietuvos Respublikos elektros energetikos įstatyme, Lietuvos Respublikos energetikos įstatyme, Lietuvos Respublikos gamtinių dujų įstatyme, Lietuvos Respublikos geležinkelių transporto eismo saugos įstatyme, Lietuvos Respublikos geležinkelių transporto kodekse, Lietuvos Respublikos geodezijos ir kartografijos įstatyme, Lietuvos Respublikos geriamojo vandens įstatyme, Lietuvos Respublikos geriamojo vandens tiekimo ir nuotekų tvarkymo įstatyme, Lietuvos Respublikos gyvūnų gerovės ir apsaugos įstatyme, Lietuvos Respublikos kelių įstatyme, Lietuvos Respublikos Klaipėdos valstybinio jūrų uosto įstatyme, Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatyme, Lietuvos Respublikos melioracijos įstatyme, Lietuvos Respublikos miškų įstatyme, Lietuvos Respublikos nekilnojamojo kultūros paveldo apsaugos įstatyme, Lietuvos Respublikos nekilnojamojo turto kadastro įstatyme, Lietuvos Respublikos nekilnojamojo turto registro įstatyme, Lietuvos Respublikos pajūrio juostos įstatyme, Lietuvos Respublikos planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatyme, Lietuvos Respublikos priešgaisrinės saugos įstatyme, Lietuvos Respublikos radiacinės saugos įstatyme, Lietuvos Respublikos saugios laivybos įstatyme, Lietuvos Respublikos saugomų gyvūnų, augalų ir grybų rūšių įstatyme, Lietuvos Respublikos saugomų teritorijų įstatyme, Lietuvos Respublikos statybos įstatyme, Lietuvos Respublikos šilumos ūkio įstatyme, Lietuvos Respublikos švietimo įstatyme, Lietuvos Respublikos teritorijų planavimo įstatyme, Lietuvos Respublikos triukšmo valdymo įstatyme, Lietuvos Respublikos vadovybės apsaugos įstatyme, Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatyme, Lietuvos Respublikos valstybės sienos ir jos apsaugos įstatyme, Lietuvos Respublikos vandens įstatyme, Lietuvos Respublikos visuomenės sveikatos priežiūros įstatyme, Lietuvos Respublikos žemės gelmių įstatyme, Lietuvos Respublikos žemės įstatyme, Lietuvos Respublikos žmonių palaikų laidojimo įstatyme, Lietuvos Respublikos žuvininkystės įstatyme.
+54. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos aplinkos apsaugos įstatyme, Lietuvos Respublikos aplinkos oro apsaugos įstatyme, Lietuvos Respublikos atliekų tvarkymo įstatyme, Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatyme, Lietuvos Respublikos aviacijos įstatyme, Lietuvos Respublikos branduolinės energijos įstatyme, Lietuvos Respublikos cheminių medžiagų ir cheminių mišinių įstatyme, Lietuvos Respublikos civilinės saugos įstatyme, Lietuvos Respublikos elektroninių ryšių įstatyme, Lietuvos Respublikos elektros energetikos įstatyme, Lietuvos Respublikos energetikos įstatyme, Lietuvos Respublikos gamtinių dujų įstatyme, Lietuvos Respublikos geležinkelių transporto eismo saugos įstatyme, Lietuvos Respublikos geležinkelių transporto kodekse, Lietuvos Respublikos geodezijos ir kartografijos įstatyme, Lietuvos Respublikos geriamojo vandens įstatyme, Lietuvos Respublikos geriamojo vandens tiekimo ir nuotekų tvarkymo įstatyme, Lietuvos Respublikos gyvūnų gerovės ir apsaugos įstatyme, Lietuvos Respublikos kelių įstatyme, Lietuvos Respublikos Klaipėdos valstybinio jūrų uosto įstatyme, Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatyme, Lietuvos Respublikos melioracijos įstatyme, Lietuvos Respublikos miškų įstatyme, Lietuvos Respublikos nekilnojamojo kultūros paveldo apsaugos įstatyme, Lietuvos Respublikos nekilnojamojo turto kadastro įstatyme, Lietuvos Respublikos nekilnojamojo turto registro įstatyme, Lietuvos Respublikos pajūrio juostos įstatyme, Lietuvos Respublikos planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatyme, Lietuvos Respublikos priešgaisrinės saugos įstatyme, Lietuvos Respublikos radiacinės saugos įstatyme, Lietuvos Respublikos saugios laivybos įstatyme, Lietuvos Respublikos saugomų gyvūnų, augalų ir grybų rūšių įstatyme, Lietuvos Respublikos saugomų teritorijų įstatyme, Lietuvos Respublikos statybos įstatyme, Lietuvos Respublikos šilumos ūkio įstatyme, Lietuvos Respublikos švietimo įstatyme, Lietuvos Respublikos teritorijų planavimo įstatyme, Lietuvos Respublikos triukšmo valdymo įstatyme, Lietuvos Respublikos vadovybės apsaugos įstatyme, Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatyme, Lietuvos Respublikos valstybės sienos ir jos apsaugos įstatyme, Lietuvos Respublikos vandens įstatyme, Lietuvos Respublikos visuomenės sveikatos priežiūros įstatyme, Lietuvos Respublikos žemės gelmių įstatyme, Lietuvos Respublikos žemės įstatyme, Lietuvos Respublikos žmonių palaikų laidojimo įstatyme, Lietuvos Respublikos žuvininkystės įstatyme.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-634](../../pakeitimai/2021/XIV-634.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24229
 
 3 straipsnis. Apsaugos, sanitarinės apsaugos, aerodromo triukšmo apsauginių zonų nustatymo principai
 
@@ -2370,7 +2372,9 @@ Paviršiniuose vandens telkiniuose draudžiama:
 
 2) įrengti brastas;
 
-3) šalinti iš vandens telkinių dugno riedulius, išskyrus atvejus, kai tai būtina vykdant šio straipsnio 8 punkte nurodytas veiklas;
+3) šalinti iš vandens telkinių dugno riedulius, išskyrus atvejus, kai tai būtina vykdant šio straipsnio 7 punkte nurodytas veiklas;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-634](../../pakeitimai/2021/XIV-634.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24229
 
 4) paviršinius vandens telkinius, išskyrus dirbtinius vandens telkinius, paversti kitomis žemės naudmenomis;
 
@@ -2392,7 +2396,9 @@ c) organizuojama ir vykdoma verslinė žvejyba naudojant motorines transporto pr
 
 d) organizuojama ir vykdoma mėgėjų žvejyba naudojant ne kelių transporto priemones žvejų ir įrangos gabenimui į žvejybos vietą ir iš jos;
 
-7) reguliuoti (tvenkti (patvenkti) ir kitais būdais keisti vandens lygį, gylį ir (arba) krantų liniją) upes ir ežerus, išskyrus atvejus, kai:
+7) reguliuoti (tvenkti (patvenkti) ir kitais būdais keisti vandens lygį, gylį ir (arba) krantų liniją) upes, ežerus ir tarpinius vandenis, išskyrus atvejus, kai:
+Straipsnio punkto pakeitimai:
+[Nr. XIV-634](../../pakeitimai/2021/XIV-634.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24229
 
 a) atliekami paviršinių vandens telkinių tvarkymo darbai;
 
@@ -2607,9 +2613,12 @@ POŽEMINIO VANDENS VANDENVIEČIŲ APSAUGOS ZONOS IR JOSE TAIKOMOS SPECIALIOSIOS 
 
 2. Požeminio vandens vandenvietės apsaugos zonos 3-iąją juostą gali sudaryti:
 
-1) 3a sektorius – kaptažo sritis eksploatuojamame sluoksnyje;
+1) 3a sektorius – kaptažo sritis gruntinio vandens sluoksnyje;
 
-2) 3b sektorius – kaptažo sritis gruntinio vandens sluoksnyje.
+2) 3b sektorius – kaptažo sritis eksploatuojamame sluoksnyje.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIV-634](../../pakeitimai/2021/XIV-634.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24229
 
 106 straipsnis. Specialiosios žemės naudojimo sąlygos požeminio vandens vandenviečių apsaugos zonose
 
@@ -4168,3 +4177,8 @@ Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatymo Nr. XIII
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3331](../../pakeitimai/2020/XIII-3331.md), 2020-10-15, paskelbta TAR 2020-10-29, i. k. 2020-22473
 Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatymo Nr. XIII-2166 19 ir 22 straipsnių pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-634](../../pakeitimai/2021/XIV-634.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24229
+Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatymo Nr. XIII-2166 2, 98 ir 105 straipsnių pakeitimo įstatymas
