@@ -29,6 +29,10 @@ BENDROSIOS NUOSTATOS
 
 6. Politinio (asmeninio) pasitikėjimo valstybės tarnautojas – valstybės tarnautojas, priimtas į pareigas jį pasirinkusio valstybės politiko ar kolegialios valstybės institucijos įgaliojimų laikui arba kituose įstatymuose nustatytam laikui.
 
+61. Prekybos atstovas – karjeros valstybės tarnautojas, priimtas ar perkeltas į prekybos atstovo pareigas Lietuvos Respublikos prekybos atstovybėje užsienyje ir padedantis įgyvendinti valstybės ekonomikos politiką.
+Papildyta straipsnio dalimi:
+[Nr. XIV-556](../../pakeitimai/2021/XIV-556.md), 2021-09-30, paskelbta TAR 2021-10-08, i. k. 2021-21224
+
 7. Statutinis valstybės tarnautojas – valstybės tarnautojas, kurio tarnybą reglamentuoja įstatymu patvirtintas statutas arba Lietuvos Respublikos diplomatinės tarnybos įstatymas, nustatantys priėmimo į valstybės tarnybą, tarnybos atlikimo, darbo užmokesčio, socialinių garantijų, atleidimo, atsakomybės ir kitas su tarnybos ypatumais susijusias sąlygas.
 
 8. Valstybės ir savivaldybių institucijos ir įstaigos – atstovaujamosios, valstybės vadovo, vykdomosios, teisminės valdžios institucijos, teisėsaugos institucijos ir įstaigos, auditą, kontrolę (priežiūrą) atliekančios institucijos ir įstaigos, kitos valstybės ir savivaldybių institucijos ir įstaigos, kurios finansuojamos iš valstybės ar savivaldybių biudžetų bei valstybės pinigų fondų ir kurioms Lietuvos Respublikos viešojo administravimo įstatymo nustatyta tvarka yra suteikti viešojo administravimo įgaliojimai.
@@ -37,9 +41,10 @@ BENDROSIOS NUOSTATOS
 
 10. Valstybės tarnautojas – fizinis asmuo, einantis pareigas valstybės tarnyboje.
 
-11. Valstybės tarnyba – valstybės ir savivaldybių institucijose ir įstaigose pareigas einančių asmenų profesinė veikla, kuria atliekamos viešojo administravimo funkcijos arba užtikrinamas diplomatinės tarnybos institucijų funkcionavimas, arba padedama valstybės ar vietos valdžią įgyvendinantiems asmenims atlikti jiems nustatytas funkcijas, išskyrus ūkinio ir (ar) techninio pobūdžio funkcijas.
+11. Valstybės tarnyba – valstybės ir savivaldybių institucijose ir įstaigose pareigas einančių asmenų profesinė veikla, kuria atliekamos viešojo administravimo funkcijos arba užtikrinamas diplomatinės tarnybos institucijų ar prekybos atstovybių užsienyje funkcionavimas, arba padedama valstybės ar vietos valdžią įgyvendinantiems asmenims atlikti jiems nustatytas funkcijas, išskyrus ūkinio ir (ar) techninio pobūdžio funkcijas.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2989](../../pakeitimai/2020/XIII-2989.md), 2020-05-28, paskelbta TAR 2020-06-11, i. k. 2020-12821
+[Nr. XIV-556](../../pakeitimai/2021/XIV-556.md), 2021-09-30, paskelbta TAR 2021-10-08, i. k. 2021-21224
 
 3 straipsnis. Pagrindiniai valstybės tarnautojų veiklos ir tarnybinės etikos principai
 
@@ -298,6 +303,10 @@ Straipsnio punkto pakeitimai:
 7) savivaldybės institucijoje – savivaldybės meras.
 
 4. Jeigu kiti įstatymai (išskyrus Seimo statute, Lietuvos Respublikos Prezidento įstatyme ir Lietuvos Respublikos Vyriausybės įstatyme nustatytas šių institucijų kanclerių priėmimo į pareigas sąlygas, Korupcijos prevencijos įstatymą, Lietuvos Respublikos valstybės ir tarnybos paslapčių įstatymą ir Vietos savivaldos įstatyme, Lietuvos Respublikos savivaldybių administracinės priežiūros įstatyme, Lietuvos Respublikos laikino tiesioginio valdymo savivaldybės teritorijoje įstatyme nustatytas įstaigos vadovų priėmimo į pareigas sąlygas) nustato kitokias priėmimo į valstybės tarnautojo pareigas sąlygas, taikomos šio įstatymo nuostatos.
+
+41. Į prekybos atstovo pareigas priimama arba su rašytiniu sutikimu perkeliama ne ilgiau kaip 3 metams, o kai yra tarnybinė būtinybė, šis terminas gali būti pratęstas vieną kartą iki vienų metų. Perkėlimo į prekybos atstovo pareigas, atšaukimo iš jų tvarką, tarnybos užsienyje ypatumus ir kitas prekybos atstovų veiklos sąlygas nustato Vyriausybė ar jos įgaliota institucija.
+Papildyta straipsnio dalimi:
+[Nr. XIV-556](../../pakeitimai/2021/XIV-556.md), 2021-09-30, paskelbta TAR 2021-10-08, i. k. 2021-21224
 
 5. Su valstybės tarnautojais darbo sutartys nesudaromos.
 
@@ -1091,7 +1100,13 @@ Straipsnio dalies pakeitimai:
 
 9. Valstybės tarnautojai, kuriuos valstybės ar savivaldybių institucijos ar įstaigos siunčia į užsienio komandiruotę, draudžiami draudimu nuo nelaimingų atsitikimų ir draudimu ligos atvejui. Draudimo išlaidas apmoka valstybės tarnautoją į užsienio komandiruotę siunčianti valstybės ar savivaldybės institucija ar įstaiga iš savo biudžeto lėšų.
 
-10. Kiti įstatymai gali nustatyti ir kitų garantijų.
+10. Prekybos atstovams ir kartu su jais užsienyje gyvenantiems šeimos nariams taikomos specialiesiems atašė nustatytos socialinės ir kitos garantijos.
+Papildyta straipsnio dalimi:
+[Nr. XIV-556](../../pakeitimai/2021/XIV-556.md), 2021-09-30, paskelbta TAR 2021-10-08, i. k. 2021-21224
+
+11. Kiti įstatymai gali nustatyti ir kitų garantijų.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XIV-556](../../pakeitimai/2021/XIV-556.md), 2021-09-30, paskelbta TAR 2021-10-08, i. k. 2021-21224
 
 50 straipsnis. Nuotolinis darbas
 
@@ -1348,9 +1363,9 @@ LIETUVOS RESPUBLIKOS VALSTYBĖS TARNAUTOJŲ PAREIGYBIŲ PAREIGINIŲ ALGŲ KOEFIC
  10.
  specialistas, teismo administracijos sekretorius, teismo posėdžių sekretorius
 
- 5,6–11
- 5,3–10,5
- 5–9,5
+ 6,1–11
+ 5,8–10,5
+ 5,5–9,5
 
 Priedo pakeitimai:
 [Nr. XIII-1789](../../pakeitimai/2018/XIII-1370.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21118
@@ -1360,6 +1375,7 @@ Priedo pakeitimai:
 [Nr. XIV-144](../../pakeitimai/2020/XIV-144.md), 2020-12-23, paskelbta TAR 2021-01-07, i. k. 2021-00266
 [Nr. XIV-556](../../pakeitimai/2021/XIV-556.md), 2021-09-30, paskelbta TAR 2021-10-08, i. k. 2021-21224
 [Nr. XIV-619](../../pakeitimai/2021/XIV-619.md), 2021-11-11, paskelbta TAR 2021-11-12, i. k. 2021-23537
+[Nr. XIV-711](../../pakeitimai/2021/XIV-556--2022-01-01.md), 2021-11-25, paskelbta TAR 2021-12-03, i. k. 2021-25137
 
 Lietuvos Respublikos
 valstybės tarnybos įstatymo
@@ -2328,3 +2344,8 @@ Lietuvos Respublikos valstybės tarnybos įstatymo Nr. VIII-1316 5, 21, 49 strai
 Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
 [Nr. KT201-A-N15/2021](../../pakeitimai/2021/KT201-A-N15_2021.md), 2021-12-22, paskelbta TAR 2021-12-22, i. k. 2021-26640
 Dėl Lietuvos Respublikos valstybės tarnybos įstatymo (2018 m. birželio 29 d. redakcija) 40 straipsnio 1 dalies 3 punkto, 41 straipsnio 2 dalies atitikties Lietuvos Respublikos Konstitucijai
+
+40.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-711](../../pakeitimai/2021/XIV-556--2022-01-01.md), 2021-11-25, paskelbta TAR 2021-12-03, i. k. 2021-25137
+Lietuvos Respublikos valstybės tarnybos įstatymo Nr. VIII-1316 1 priedo pakeitimo įstatymas
