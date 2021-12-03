@@ -28,7 +28,9 @@ Straipsnio dalies pakeitimai:
 
 2. Institucijų teikiamos paslaugos - juridinę galią turinčių dokumentų bei jų dublikatų išdavimas, taip pat jų perregistravimas ir kitos paslaugos.
 
-3. Vietinė rinkliava - savivaldybės tarybos sprendimu nustatyta privaloma įmoka, galiojanti tos savivaldybės teritorijoje.
+3. Vietinė rinkliava – savivaldybės tarybos sprendimu ir jos nustatyta tvarka nustatyta privaloma įmoka, galiojanti tos savivaldybės teritorijoje.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-702](../../pakeitimai/2021/XIV-702.md), 2021-11-23, paskelbta TAR 2021-12-03, i. k. 2021-25130
 
 3 straipsnis. Rinkliavų mokėtojai
 
@@ -321,9 +323,9 @@ Straipsnio pakeitimai:
 
 12 straipsnis. Vietinių rinkliavų nustatymas
 
-Savivaldybės taryba savo sprendimu tvirtina vietinės rinkliavos nuostatus, kuriuose nustato:
+1. Savivaldybės taryba savo sprendimu tvirtina vietinės rinkliavos nuostatus, kuriuose nustato:
 
-1) vietinės rinkliavos dydį;
+1) vietinės rinkliavos dydį ir, jeigu ji pasirenka šio įstatymo 11 straipsnio 1 dalies 2 ir (ar) 3 punktuose nurodytus leidimus išduoti organizuodama viešąjį konkursą, viešojo konkurso organizavimo ir vietinės rinkliavos dydžio nustatymo tvarką;
 
 2) vietinės rinkliavos mokėjimo tvarką;
 
@@ -335,9 +337,12 @@ Savivaldybės taryba savo sprendimu tvirtina vietinės rinkliavos nuostatus, kur
 
 6) vietinės rinkliavos, nustatytos šio įstatymo 11 straipsnio 1 dalies 8 punkte, mokėtojui numatytos teikti paslaugos kokybės reikalavimus ir (ar) teikimo sąlygas (apimtį, asortimentą, terminus, periodiškumą ir kita), taip pat kriterijus ir subjektą, įgaliotą vertinti (nustatyti), ar yra (nėra) pažeisti šios paslaugos teikimo kokybės reikalavimai ir (ar) teikimo sąlygos.
 
+2. Jeigu savivaldybės taryba yra nusprendusi šio įstatymo 11 straipsnio 1 dalies 2 ir (ar) 3 punktuose nurodytus leidimus išduoti organizuodama viešąjį konkursą ir yra nustačiusi šių leidimų išdavimo viešojo konkurso organizavimo tvarką, vietinės rinkliavos dydžiu laikoma didžiausia viešajame konkurse pasiūlyta suma.
+
 Straipsnio pakeitimai:
 [Nr. XIII-377](../../pakeitimai/2017/XIII-377.md), 2017-05-23, paskelbta TAR 2017-05-30, i. k. 2017-09157
 [Nr. XIII-2495](../../pakeitimai/2020/XIII-2477.md), 2019-10-17, paskelbta TAR 2019-10-29, i. k. 2019-17225
+[Nr. XIV-702](../../pakeitimai/2021/XIV-702.md), 2021-11-23, paskelbta TAR 2021-12-03, i. k. 2021-25130
 
 13 straipsnis. Vietinių rinkliavų dydžiai
 
@@ -648,3 +653,8 @@ Lietuvos Respublikos rinkliavų įstatymo Nr. VIII-1725 1, 6, 6-1, 8 straipsnių
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3391](../../pakeitimai/2020/XIII-3391.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24540
 Lietuvos Respublikos rinkliavų įstatymo Nr. VIII-1725 6 straipsnio pakeitimo įstatymas
+
+19.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-702](../../pakeitimai/2021/XIV-702.md), 2021-11-23, paskelbta TAR 2021-12-03, i. k. 2021-25130
+Lietuvos Respublikos rinkliavų įstatymo Nr. VIII-1725 2 ir 12 straipsnių pakeitimo įstatymas
