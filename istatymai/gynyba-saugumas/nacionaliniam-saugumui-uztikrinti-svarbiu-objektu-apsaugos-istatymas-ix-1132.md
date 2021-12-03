@@ -353,7 +353,9 @@ Papildyta straipsniu:
 
 13 straipsnis. Sandorių atitikties nacionalinio saugumo interesams patikra
 
-1. Nacionaliniam saugumui užtikrinti svarbios įmonės Komisijos darbo tvarkos apraše nustatyta tvarka privalo pranešti Komisijai apie ketinamus sudaryti sandorius ar esminius jau sudarytų sandorių pakeitimus, kai sandorio vertė viršija 10 procentų praėjusių finansinių metų metinių įmonės pajamų, išskyrus šio straipsnio 8 dalyje nurodytus sandorius. Šioje dalyje nurodyta sandorio vertė skaičiuojama be pridėtinės vertės mokesčio. Apie sandorio sudarymą taip pat privalo pranešti ypatingos svarbos informacinės infrastruktūros valdytojai pagal Viešųjų pirkimų įstatymą ar Pirkimų, atliekamų vandentvarkos, energetikos, transporto ar pašto paslaugų srities perkančiųjų subjektų, įstatymą, neatsižvelgdami į sandorio vertę, jeigu konkurso metu buvo keliami reikalavimai dėl tiekėjų, subtiekėjų, prekių, paslaugų ar darbų atitikties nacionalinio saugumo interesams.
+1. Nacionaliniam saugumui užtikrinti svarbios įmonės Komisijos darbo tvarkos apraše nustatyta tvarka privalo pranešti Komisijai apie ketinamus sudaryti sandorius ar esminius jau sudarytų sandorių pakeitimus, kai sandorio vertė viršija 10 procentų praėjusių finansinių metų metinių įmonės pajamų, išskyrus šio straipsnio 8 dalyje nurodytus sandorius. Šioje dalyje nurodyta sandorio vertė skaičiuojama be pridėtinės vertės mokesčio. Apie sandorio sudarymą taip pat privalo pranešti ypatingos svarbos informacinės infrastruktūros valdytojai pagal Viešųjų pirkimų įstatymą ar Pirkimų, atliekamų vandentvarkos, energetikos, transporto ar pašto paslaugų srities perkančiųjų subjektų, įstatymą, neatsižvelgdami į sandorio vertę, jeigu konkurso metu buvo keliami reikalavimai dėl tiekėjų, subtiekėjų, prekių, paslaugų ar darbų atitikties nacionalinio saugumo interesams. Nacionaliniam saugumui užtikrinti svarbios įmonės Komisijos darbo tvarkos apraše nustatyta tvarka privalo pranešti Komisijai apie ketinamus sudaryti sandorius, nurodytus Lietuvos Respublikos būtinųjų priemonių, skirtų apsisaugoti nuo trečiųjų šalių nesaugių branduolinių elektrinių keliamų grėsmių, įstatymo 4 straipsnio 4 dalyje, ar esminius tokių jau sudarytų sandorių pakeitimus, neatsižvelgdamos į sandorio vertę.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-668](../../pakeitimai/2021/XIV-668.md), 2021-11-18, paskelbta TAR 2021-12-03, i. k. 2021-25102
 
 2. Pirmos ir antros kategorijos nacionaliniam saugumui užtikrinti svarbios įmonės taip pat privalo informuoti Komisiją apie ketinamus sudaryti sandorius, kai sandorio šaliai sandorio pagrindu yra suteikiamos šio straipsnio 4 dalies 1 punkte, o trečiajam asmeniui – šio straipsnio 4 dalies 1 punkto a papunktyje nurodytos teisės, išskyrus šio straipsnio 8 dalyje nurodytus sandorius. Kreipdamosi į Komisiją dėl šioje dalyje nurodytų ketinamų sudaryti sandorių pirmos ir antros kategorijos nacionaliniam saugumui užtikrinti svarbios įmonės Komisijai privalo pateikti vertinimą, pagrindžiantį, kad ketinamu sudaryti sandoriu sandorio šaliai yra suteikiamos šio straipsnio 4 dalies 1 punkte, o trečiajam asmeniui – šio straipsnio 4 dalies 1 punkto a papunktyje nurodytos teisės, ir kitą Komisijos darbo tvarkos apraše nustatytą informaciją.
 
@@ -992,3 +994,8 @@ Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaug
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-642](../../pakeitimai/2021/XIV-642.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24253
 Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatymo Nr. IX-1132 13-2 ir 19 straipsnių pakeitimo įstatymas
+
+27.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-668](../../pakeitimai/2021/XIV-668.md), 2021-11-18, paskelbta TAR 2021-12-03, i. k. 2021-25102
+Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatymo Nr. IX-1132 13 straipsnio pakeitimo įstatymas
