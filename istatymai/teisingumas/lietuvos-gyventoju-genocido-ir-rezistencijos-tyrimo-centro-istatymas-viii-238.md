@@ -111,7 +111,11 @@ a) inicijuoja, rengia ar dalyvauja rengiant įstatymų ir kitų okupacijos padar
 
 b) teikia siūlymus dėl asmenų, represuotų už pasipriešinimą okupaciniams režimams, teisių atkūrimo ar pakartotinio bylų tyrimo atsiradus naujų duomenų apie jų veiklą, siūlo iš naujo ištirti šių asmenų bylas;
 
-4) remdamasis istoriniais šaltiniais ir Lietuvos gyventojų registro duomenimis, inicijuoja ir organizuoja okupacijų laikotarpiu žuvusių, dingusių be žinios, represuotų, persekiotų, nukentėjusių Lietuvos gyventojų, pasipriešinimo okupacijoms dalyvių, laisvės kovotojų palaikų paiešką; Lietuvos Respublikos teritorijoje ir užsienyje ieško šių asmenų giminaičių; organizuoja okupacijų laikotarpiu žuvusių, dingusių be žinios, represuotų, persekiotų, nukentėjusių Lietuvos gyventojų, pasipriešinimo okupacijoms dalyvių, laisvės kovotojų palaikų identifikavimą; šiuo tikslu organizuoja tvarkymą ar tvarko rastų neatpažintų ieškomų okupacijų laikotarpiu žuvusių, dingusių be žinios, represuotų, persekiotų, nukentėjusių Lietuvos gyventojų, pasipriešinimo okupacijoms dalyvių, laisvės kovotojų ir jų giminaičių genetinių (DNR), biologinių mėginių bazę, identifikavimui reikalingus duomenis.
+4) remdamasis istoriniais šaltiniais ir Lietuvos gyventojų registro duomenimis, inicijuoja ir organizuoja okupacijų laikotarpiu žuvusių, dingusių be žinios, represuotų, persekiotų, nukentėjusių Lietuvos gyventojų, pasipriešinimo okupacijoms dalyvių, laisvės kovotojų palaikų paiešką; Lietuvos Respublikos teritorijoje ir užsienyje ieško šių asmenų giminaičių; organizuoja okupacijų laikotarpiu žuvusių, dingusių be žinios, represuotų, persekiotų, nukentėjusių Lietuvos gyventojų, pasipriešinimo okupacijoms dalyvių, laisvės kovotojų palaikų identifikavimą; šiuo tikslu organizuoja tvarkymą ar tvarko rastų neatpažintų ieškomų okupacijų laikotarpiu žuvusių, dingusių be žinios, represuotų, persekiotų, nukentėjusių Lietuvos gyventojų, pasipriešinimo okupacijoms dalyvių, laisvės kovotojų ir jų giminaičių genetinių (DNR), biologinių mėginių bazę, identifikavimui reikalingus duomenis;
+
+5) atlieka Lietuvos Respublikos laisvės gynėjo teisinio statuso įstatyme nurodytos Laisvės gynėjo teisinio statuso pripažinimo komisijos sekretoriato funkcijas.
+Papildyta straipsnio punktu:
+[Nr. XIV-728](../../pakeitimai/2021/XIV-728.md), 2021-12-07, paskelbta TAR 2021-12-15, i. k. 2021-25846
 
 Straipsnio pakeitimai:
 [Nr. XIII-2322](../../pakeitimai/2019/XIII-2322.md), 2019-07-11, paskelbta TAR 2019-07-26, i. k. 2019-12366
