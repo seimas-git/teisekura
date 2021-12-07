@@ -17,7 +17,9 @@ Vilnius
 
 2. Duomenų šaltiniai – motorinės transporto priemonės kilmės ir (ar) patvirtinimo dokumentai, Lietuvos Respublikos kelių transporto priemonių registro duomenų išrašai.
 
-3. Registracija – Lietuvos Respublikos saugaus eismo automobilių keliais įstatymo nustatyta tvarka M1 klasei ir N1 klasei priskirtos motorinės transporto priemonės  įregistravimas Kelių transporto priemonių registre arba duomenų apie pasikeitusį Kelių transporto priemonių registre įregistruotos M1 klasei ir N1 klasei priskirtos motorinės transporto priemonės valdytoją įrašymas į šį registrą, išskyrus atvejus, kai keičiami transporto priemonės valdytojo duomenys: juridinio asmens pavadinimas arba fizinio asmens vardas ir (ar) pavardė, o po duomenų pakeitimo faktinis motorinės transporto priemonės valdytojas nesikeičia.
+3. Registracija – Lietuvos Respublikos saugaus eismo automobilių keliais įstatymo nustatyta tvarka M1 klasei ir N1 klasei priskirtos motorinės transporto priemonės įregistravimas Kelių transporto priemonių registre arba duomenų apie pasikeitusį Kelių transporto priemonių registre įregistruotos M1 klasei ir N1 klasei priskirtos motorinės transporto priemonės valdytoją įrašymas į šį registrą, išskyrus atvejus, kai keičiami transporto priemonės valdytojo duomenys: juridinio asmens pavadinimas arba fizinio asmens vardas ir (ar) pavardė, tačiau faktinis į šį registrą įrašytas motorinės transporto priemonės valdytojas pakeitus valdytojo duomenis nesikeičia, arba į šį registrą įrašomas naujas motorinės transporto priemonės valdytojas buvusio valdytojo, kuris buvo motorinės transporto priemonės savininkas, mirties atveju.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-727](../../pakeitimai/2021/XIV-727.md), 2021-12-07, paskelbta TAR 2021-12-15, i. k. 2021-25845
 
 4. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos kelių transporto kodekse, Lietuvos Respublikos mokesčių administravimo įstatyme ir Saugaus eismo automobilių keliais įstatyme.
 
@@ -280,3 +282,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3423](../../pakeitimai/2020/XIII-3423.md), 2020-11-10, paskelbta TAR 2020-11-18, i. k. 2020-24250
 Lietuvos Respublikos motorinių transporto priemonių registracijos mokesčio įstatymo Nr. XIII-2690 3 straipsnio pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-727](../../pakeitimai/2021/XIV-727.md), 2021-12-07, paskelbta TAR 2021-12-15, i. k. 2021-25845
+Lietuvos Respublikos motorinių transporto priemonių registracijos mokesčio įstatymo Nr. XIII-2690 2 straipsnio pakeitimo įstatymas
