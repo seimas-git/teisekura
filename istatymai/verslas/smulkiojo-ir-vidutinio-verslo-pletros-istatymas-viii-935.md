@@ -278,7 +278,9 @@ Valstybės institucijos ir įstaigos ar savivaldybės, nustatydamos priemones, p
 
 1. Įgyvendinti finansines paramos priemones, išskyrus subsidijas, kai jas įgyvendina įstaigos, kurioms viešojo administravimo įgaliojimai suteikti Vyriausybės nutarimu, priimtu vadovaujantis tiesiogiai taikomu Europos Sąjungos teisės aktu, ratifikuota Lietuvos Respublikos tarptautine sutartimi, nustatančiais Europos Sąjungos ar atskirų valstybių narių finansinės paramos Lietuvai teikimo mastą, principus ar bendrąsias taisykles, Vyriausybė paveda finansų įstaigoms, kurių 100 procentų akcijų nuosavybės teise priklauso valstybei, kai valstybės, kaip 100 procentų akcijų savininkės, teises ir pareigas įgyvendina Vyriausybės įgaliota institucija.
 
-2. Šio įstatymo 2 straipsnio 1 dalyje nurodytas administracines paslaugas smulkiajam ir vidutiniam verslui teikia viešoji įstaiga „Versli Lietuva“.
+2. Šio įstatymo 2 straipsnio 1 dalyje nurodytas administracines paslaugas smulkiajam ir vidutiniam verslui teikia viešoji įstaiga Inovacijų agentūra.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-739](../../pakeitimai/2021/XIV-739.md), 2021-12-09, paskelbta TAR 2021-12-15, i. k. 2021-25852
 
 3. Šio įstatymo 2 straipsnio 1 dalyje nurodytų administracinių paslaugų smulkiajam ir vidutiniam verslui teikimas yra finansuojamas iš Lietuvos Respublikos ekonomikos ir inovacijų ministerijai (toliau – Ekonomikos ir inovacijų ministerija) skirtų valstybės biudžeto asignavimų ir (ar) kitų lėšų.
 Straipsnio dalies pakeitimai:
@@ -426,3 +428,8 @@ Lietuvos Respublikos smulkiojo ir vidutinio verslo plėtros įstatymo Nr. VIII-9
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2212](../../pakeitimai/2019/XIII-2212.md), 2019-06-13, paskelbta TAR 2019-06-19, i. k. 2019-09827
 Lietuvos Respublikos smulkiojo ir vidutinio verslo plėtros įstatymo Nr. VIII-935 2, 8 ir 9 straipsnių pakeitimo įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-739](../../pakeitimai/2021/XIV-739.md), 2021-12-09, paskelbta TAR 2021-12-15, i. k. 2021-25852
+Lietuvos Respublikos smulkiojo ir vidutinio verslo plėtros įstatymo Nr. VIII-935 8 straipsnio pakeitimo įstatymas
