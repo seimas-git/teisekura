@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: TAR 2020-07-10, i. k. 2020-15500
+
 LIETUVOS RESPUBLIKOS
 INOVACIJŲ SKATINIMO FONDO
 ĮSTATYMAS
@@ -25,7 +27,9 @@ Vilnius
 
 4. Grąžinamoji subsidija – įgyvendinant atsakingosios ministerijos tvirtinamas priemones subjektams teikiamo finansavimo forma, kai jų projektams įgyvendinti skiriamos finansavimo lėšos, kurias visas arba jų dalį projektų finansavimo sutartyse nustatytomis sąlygomis projektų vykdytojai privalo grąžinti.
 
-5. Valstybės technologijų ir inovacijų politiką įgyvendinanti institucija – Vyriausybės įgaliota institucija, nurodyta Lietuvos Respublikos technologijų ir inovacijų įstatymo 14 straipsnyje.
+5. Valstybės technologijų ir inovacijų politiką įgyvendinanti institucija – viešoji įstaiga Inovacijų agentūra.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-740](../../pakeitimai/2021/XIV-740.md), 2021-12-09, paskelbta TAR 2021-12-15, i. k. 2021-25853
 
 6. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos finansų įstaigų įstatyme, Lietuvos Respublikos mokslo ir studijų įstatyme, Lietuvos Respublikos nacionalinių plėtros įstaigų įstatyme, Lietuvos Respublikos smulkiojo ir vidutinio verslo plėtros įstatyme, Lietuvos Respublikos valstybės ir savivaldybės įmonių įstatyme, Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatyme, Lietuvos Respublikos valstybės skolos įstatyme ir Technologijų ir inovacijų įstatyme.
 
@@ -136,3 +140,12 @@ Valstybės technologijų ir inovacijų politiką įgyvendinanti institucija atli
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 Respublikos Prezidentas                                                                                          Gitanas Nausėda
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-740](../../pakeitimai/2021/XIV-740.md), 2021-12-09, paskelbta TAR 2021-12-15, i. k. 2021-25853
+Lietuvos Respublikos inovacijų skatinimo fondo įstatymo Nr. XIII-3167 2 straipsnio pakeitimo įstatymas
+
+part_bc8d5b43104d4de08af7a1becc3d278c_end
