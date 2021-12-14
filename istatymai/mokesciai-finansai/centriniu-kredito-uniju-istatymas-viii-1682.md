@@ -17,7 +17,9 @@ BENDROSIOS NUOSTATOS
 
 2. Šiuo įstatymu įgyvendinami Įstatymo priede nurodyti Europos Sąjungos teisės aktai.
 
-3. Šio įstatymo nuostatos taikomos atsižvelgiant į 2013 m. spalio 15 d. Tarybos reglamento (ES) Nr. 1024/2013, kuriuo Europos Centriniam Bankui pavedami specialūs uždaviniai, susiję su rizikos ribojimu pagrįstos kredito įstaigų priežiūros politika (OL 2013 L 287, p. 63) (toliau – Reglamentas (ES) Nr. 1024/2013), ir jo įgyvendinamųjų teisės aktų nuostatas.
+3. Šio įstatymo nuostatos taikomos atsižvelgiant į 2013 m. spalio 15 d. Tarybos reglamento (ES) Nr. 1024/2013, kuriuo Europos Centriniam Bankui pavedami specialūs uždaviniai, susiję su rizikos ribojimu pagrįstos kredito įstaigų priežiūros politika, ir jo įgyvendinamųjų teisės aktų nuostatas.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-765](../../pakeitimai/2021/XIV-765.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26894
 
 2 straipsnis. Pagrindinės šio įstatymo sąvokos
 
@@ -31,7 +33,9 @@ BENDROSIOS NUOSTATOS
 
 5. Centrinės kredito unijos nario palūkanų apyvarta centrinėje kredito unijoje (toliau – apyvarta) – finansiniais metais centrinės kredito unijos nario gautų iš centrinės kredito unijos palūkanų pajamų ir centrinei kredito unijai sumokėtų palūkanų išlaidų suma.
 
-6. Europos bankininkystės institucija – 2010 m. lapkričio 24 d. Europos Parlamento ir Tarybos reglamentu (ES) Nr. 1093/2010, kuriuo įsteigiama Europos priežiūros institucija (Europos bankininkystės institucija), iš dalies keičiamas Sprendimas Nr. 716/2009/EB ir panaikinamas Komisijos sprendimas 2009/78/EB (OL 2010 L 331, p. 12), įsteigta institucija.
+6. Europos bankininkystės institucija – 2010 m. lapkričio 24 d. Europos Parlamento ir Tarybos reglamentu (ES) Nr. 1093/2010, kuriuo įsteigiama Europos priežiūros institucija (Europos bankininkystės institucija), iš dalies keičiamas Sprendimas Nr. 716/2009/EB ir panaikinamas Komisijos sprendimas 2009/78/EB (su visais pakeitimais) įsteigta institucija.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-765](../../pakeitimai/2021/XIV-765.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26894
 
 7. Kredito unija – kaip ši sąvoka apibrėžta Lietuvos Respublikos kredito unijų įstatyme.
 
@@ -53,9 +57,10 @@ BENDROSIOS NUOSTATOS
 
 12. Papildomas pajus – centrinės kredito unijos nario įsigytas pajus, nesuteikiantis balso teisės centrinės kredito unijos visuotiniame narių susirinkime, tačiau suteikiantis teisę gauti dividendus.
 
-13. Kitos šio įstatymo sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos finansų įstaigų įstatyme (toliau – Finansų įstaigų įstatymas), Lietuvos Respublikos finansinio tvarumo įstatyme (toliau – Finansinio tvarumo įstatymas), Lietuvos Respublikos vertybinių popierių įstatyme, 2013 m. birželio 26 d. Europos Parlamento ir Tarybos reglamente (ES) Nr. 575/2013 dėl prudencinių reikalavimų kredito įstaigoms ir investicinėms įmonėms ir kuriuo iš dalies keičiamas Reglamentas (ES) Nr. 648/2012 (OL 2013 L 176, p. 1) (toliau – Reglamentas (ES) Nr. 575/2013) ir 2012 m. liepos 4 d. Europos Parlamento ir Tarybos reglamente (ES) Nr. 648/2012 dėl ne biržos išvestinių finansinių priemonių, pagrindinių sandorio šalių ir sandorių duomenų saugyklų (OL 2012 L 201, p. 1).
+13. Kitos šio įstatymo sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos finansų įstaigų įstatyme, Lietuvos Respublikos finansinio tvarumo įstatyme, Lietuvos Respublikos vertybinių popierių įstatyme, 2013 m. birželio 26 d. Europos Parlamento ir Tarybos reglamente (ES) Nr. 575/2013 dėl prudencinių reikalavimų kredito įstaigoms ir investicinėms įmonėms ir kuriuo iš dalies keičiamas Reglamentas (ES) Nr. 648/2012 (su visais pakeitimais) ir 2012 m. liepos 4 d. Europos Parlamento ir Tarybos reglamente (ES) Nr. 648/2012 dėl ne biržos išvestinių finansinių priemonių, pagrindinių sandorio šalių ir sandorių duomenų saugyklų (su visais pakeitimais).
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2023](../../pakeitimai/2019/XIII-2023.md), 2019-03-26, paskelbta TAR 2019-04-03, i. k. 2019-05394
+[Nr. XIV-765](../../pakeitimai/2021/XIV-765.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26894
 
 3 straipsnis. Centrinės kredito unijos pavadinimas, teisinė forma, jos veiklą reglamentuojantys teisės aktai
 
@@ -190,7 +195,11 @@ CENTRINĖS KREDITO UNIJOS STEIGIMAS IR LICENCIJAVIMAS
 
 13) dokumentai ir informacija, patvirtinantys, kad yra įdiegtos veiksmingos kredito unijų likvidumo palaikymo ir centrinės kredito unijos ir jos narių kredito unijų mokumo užtikrinimo sistemos. Kredito unijų likvidumo palaikymo ir centrinės kredito unijos ir jos narių mokumo užtikrinimo sistemos laikomos veiksmingomis, jeigu šių sistemų veikimą reguliuojančios centrinės kredito unijos priimtos taisyklės, sukauptų arba galimų operatyviai sukaupti lėšų kiekis, sprendimų dėl lėšų suteikimo priėmimo ir jų įgyvendinimo mechanizmai gali užtikrinti kelių didžiausių sistemos dalyvių likvidumą ir mokumą jiems susidūrus su reikšmingos apimties nepalankiais įvykiais;
 
-14) kitų valstybės institucijų išduotos išvados, leidimai ar kiti dokumentai dėl pasirengimo teikti licencines finansines paslaugas, jeigu to reikalauja kiti įstatymai.
+14) kitų valstybės institucijų išduotos išvados, leidimai ar kiti dokumentai dėl pasirengimo teikti licencines finansines paslaugas, jeigu to reikalauja kiti įstatymai;
+
+15) organizacinės vidaus struktūros aprašymas.
+Papildyta straipsnio punktu:
+[Nr. XIV-765](../../pakeitimai/2021/XIV-765.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26894
 
 7. Priežiūros institucija turi teisę patikrinti vietoje, ar centrinė kredito unija yra pasirengusi teikti finansines paslaugas.
 
@@ -329,9 +338,10 @@ CENTRINĖS KREDITO UNIJOS NARIAI
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2131](../../pakeitimai/2019/XIII-2131.md), 2019-05-28, paskelbta TAR 2019-05-31, i. k. 2019-08709
 
-5. Centrinė kredito unija, grąžindama asmeniui, kurio narystė centrinėje kredito unijoje pasibaigė, pajinius įnašus, turi teisę atidėti pajinių įnašų visos sumos grąžinimą ar apriboti pajinių įnašų dalies sumos grąžinimą neribotam laikui, jeigu toks atidėjimas ar apribojimas yra pagrįstas ir proporcingas atsižvelgiant į 2014 m. sausio 7 d. Komisijos deleguotojo reglamento (ES) Nr. 241/2014, kuriuo papildomos Europos Parlamento ir Tarybos reglamento (ES) Nr. 575/2013 nuostatos, susijusios su įstaigų nuosavų lėšų reikalavimų techniniais reguliavimo standartais (OL 2014 L 74, p. 8) (toliau – Reglamentas (ES) Nr. 241/2014), 10 straipsnio 3 dalies nuostatas. Apie sprendimą atsiskaityti, atidėti pajinių įnašų visos sumos grąžinimą ar apriboti pajinių įnašų dalies sumos grąžinimą asmeniui, kurio narystė centrinėje kredito unijoje pasibaigė, centrinė kredito unija nedelsdama privalo raštu pranešti priežiūros institucijai. Išnykus pajinių įnašų grąžinimo atidėjimo ar apribojimo pagrindui, centrinė kredito unija privalo nedelsdama spręsti klausimą dėl pajinių įnašų visos ar dalies sumos grąžinimo.
+5. Centrinė kredito unija, grąžindama asmeniui, kurio narystė centrinėje kredito unijoje pasibaigė, pajinius įnašus, turi teisę atidėti pajinių įnašų visos sumos grąžinimą ar apriboti pajinių įnašų dalies sumos grąžinimą neribotam laikui, jeigu toks atidėjimas ar apribojimas yra pagrįstas ir proporcingas atsižvelgiant į 2014 m. sausio 7 d. Komisijos deleguotojo reglamento (ES) Nr. 241/2014, kuriuo papildomos Europos Parlamento ir Tarybos reglamento (ES) Nr. 575/2013 nuostatos, susijusios su įstaigų nuosavų lėšų reikalavimų techniniais reguliavimo standartais, 10 straipsnio 3 dalies nuostatas. Apie sprendimą atsiskaityti, atidėti pajinių įnašų visos sumos grąžinimą ar apriboti pajinių įnašų dalies sumos grąžinimą asmeniui, kurio narystė centrinėje kredito unijoje pasibaigė, centrinė kredito unija nedelsdama privalo raštu pranešti priežiūros institucijai. Išnykus pajinių įnašų grąžinimo atidėjimo ar apribojimo pagrindui, centrinė kredito unija privalo nedelsdama spręsti klausimą dėl pajinių įnašų visos ar dalies sumos grąžinimo.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2131](../../pakeitimai/2019/XIII-2131.md), 2019-05-28, paskelbta TAR 2019-05-31, i. k. 2019-08709
+[Nr. XIV-765](../../pakeitimai/2021/XIV-765.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26894
 
 6. Centrinė kredito unija gali atsiskaityti su asmeniu, kurio narystė centrinėje kredito unijoje pasibaigė, tik gavusi priežiūros institucijos leidimą grąžinti pajinius įnašus. Priežiūros institucijos leidimas grąžinti pajinius įnašus išduodamas vadovaujantis Reglamento (ES) Nr. 575/2013 ir Reglamento (ES) Nr. 241/2014 nuostatomis.
 Straipsnio dalies pakeitimai:
@@ -793,7 +803,9 @@ CENTRINĖS KREDITO UNIJOS VEIKLOS RIZIKA IR JOS APRIBOJIMAS, CENTRINĖS KREDITO 
 
 3. Centrinės kredito unijos veiklos riziką ribojančių reikalavimų ir kapitalo rezervų dydžiai, jų apskaičiavimo metodika nustatomi vadovaujantis Reglamentu (ES) Nr. 575/2013 ir priežiūros institucijos teisės aktais.
 
-4. Paskirstymui iš kapitalo rezervų taikomi priežiūros institucijos vadovaujantis Europos Sąjungos teisės aktais nustatyti apribojimai.
+4. Neteko galios nuo 2022-01-01.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-765](../../pakeitimai/2021/XIV-765.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26894
 
 35 straipsnis. Skolinimas
 
@@ -991,7 +1003,9 @@ Straipsnio naikinimas:
 
 5) nevykdyti tam tikros veiklos, nesudaryti tam tikrų sandorių arba sumažinti tokios veiklos ar sandorių apimtis, įskaitant sandorius dėl centrinės kredito unijos veiklą papildančių paslaugų pirkimo, dėl kitų juridinių asmenų įstatinio kapitalo ir (arba) balsavimo teisių dalių ar nekilnojamojo turto įsigijimo ar sumažinti investicijas į veiklą, kuri kelia pernelyg didelę riziką centrinės kredito unijos patikimumui;
 
-6) sumažinti su centrinės kredito unijos veikla, produktais ir sistemomis susijusią riziką;
+6) sumažinti su centrinės kredito unijos veikla, produktais ir sistemomis, įskaitant tretiesiems asmenims perduotą veiklą, susijusią riziką;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-765](../../pakeitimai/2021/XIV-765.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26894
 
 7) sumažinti kintamąją atlygio dalį, mokamą centrinės kredito unijos vadovams ir darbuotojams, jeigu tai nesuderinama su patikimos kapitalo bazės išlaikymu;
 
@@ -1019,7 +1033,11 @@ Straipsnio naikinimas:
 
 19) sustabdyti vienos arba kelių finansinių paslaugų teikimą;
 
-20) atlikti kitus veiksmus ar neatlikti tam tikrų veiksmų, kad būtų pašalinti teisės aktų pažeidimai ar centrinės kredito unijos veiklos trūkumai arba kad centrinės kredito unijos veikla būtų stabili ir patikima.
+20) atlikti kitus veiksmus ar neatlikti tam tikrų veiksmų, kad būtų pašalinti teisės aktų pažeidimai ar centrinės kredito unijos veiklos trūkumai arba kad centrinės kredito unijos veikla būtų stabili ir patikima;
+
+21) pateikti priežiūros institucijai reikalavimų laikymosi atkūrimo planą, parengtą pagal šio įstatymo ir Reglamento (ES) Nr. 575/2013 reikalavimus, ir nustatyti galutinį šio plano įgyvendinimo terminą, įskaitant to plano patobulinimus atsižvelgiant į jo taikymo sritį ir galutinį įgyvendinimo terminą.
+Papildyta straipsnio punktu:
+[Nr. XIV-765](../../pakeitimai/2021/XIV-765.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26894
 
 3. Šio straipsnio 2 dalyje nustatyti privalomi nurodymai gali būti duodami, kai yra bent vienas iš šių pagrindų:
 
@@ -1031,7 +1049,7 @@ Straipsnio naikinimas:
 
 4. Centrinė kredito unija privalo įvykdyti šio straipsnio 2 dalyse nustatytus privalomus nurodymus priežiūros institucijos nustatytais terminais ir nedelsdama apie tai raštu pranešti priežiūros institucijai.
 
-5. Priežiūros institucija, nustačiusi, kad centrinė kredito unija pažeidžia šio įstatymo, Reglamento (ES) Nr. 575/2013, 2014 m. gegužės 15 d. Europos Parlamento ir Tarybos reglamento (ES) Nr. 600/2014 dėl finansinių priemonių rinkų, kuriuo iš dalies keičiamas Reglamentas (ES) Nr. 648/2012 (OL 2014, L 173, p. 84), 3, 4, 5, 6, 7, 14, 15, 16, 17, 24, 25 ir 26 straipsnių reikalavimus, arba turėdama duomenų, kad artimiausiu metu dėl sparčiai blogėjančios finansinės būklės centrinė kredito unija juos pažeis, turi teisę centrinei kredito unijai duoti šio straipsnio 2 dalies 14 ir 15 punktuose nustatytus ir šiuos privalomus nurodymus:
+5. Priežiūros institucija, nustačiusi, kad centrinė kredito unija pažeidžia šio įstatymo, Reglamento (ES) Nr. 575/2013, 2014 m. gegužės 15 d. Europos Parlamento ir Tarybos reglamento (ES) Nr. 600/2014 dėl finansinių priemonių rinkų, kuriuo iš dalies keičiamas Reglamentas (ES) Nr. 648/2012, 3, 4, 5, 6, 7, 14, 15, 16, 17, 24, 25 ir 26 straipsnių reikalavimus, arba turėdama duomenų, kad artimiausiu metu dėl sparčiai blogėjančios finansinės būklės centrinė kredito unija juos pažeis, turi teisę centrinei kredito unijai duoti šio straipsnio 2 dalies 14 ir 15 punktuose nustatytus ir šiuos privalomus nurodymus:
 
 1) įgyvendinti vieną ar daugiau gaivinimo plane, parengtame pagal Finansinio tvarumo įstatymo 4–11 straipsnių nuostatas, nustatytų procedūrų ar priemonių arba gaivinimo planą atnaujinti, kai šioje dalyje nustatytų nurodymų taikymą paskatinusios aplinkybės skiriasi nuo galiojančiame gaivinimo plane nustatytų prielaidų, ir įgyvendinti vieną ar daugiau atnaujintame gaivinimo plane nustatytų procedūrų ar priemonių per priežiūros institucijos nustatytą laikotarpį, užtikrinant, kad būtų pašalintos šioje dalyje nustatytų priemonių taikymą paskatinusios aplinkybės;
 
@@ -1043,25 +1061,42 @@ Straipsnio naikinimas:
 
 5) pakeisti centrinės kredito unijos teisinę ir organizacinę ar veiklos struktūrą.
 
+Straipsnio dalies pakeitimai:
+[Nr. XIV-765](../../pakeitimai/2021/XIV-765.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26894
+
 6. Priežiūros institucija, spręsdama dėl privalomų nurodymų davimo pagal šio straipsnio 2 ir 5 dalis, vadovaujasi Lietuvos banko įstatymo nustatyta tvarka, taip pat taikytinais Europos Sąjungos teisės aktais.
 
 7. Priežiūros institucija, nustačiusi, kad centrinė kredito unija atitinka šio straipsnio 5 dalyje nurodytas sąlygas, nedelsdama apie tai turi pranešti finansų sektoriaus subjektų pertvarkymo institucijai (toliau – pertvarkymo institucija). Tokiu atveju (įskaitant atvejus, kai priežiūros institucija atlieka patikrinimus pagal šio įstatymo 52 straipsnį) priežiūros institucija turi teisę gauti visą informaciją, būtiną pertvarkymo planui, parengtam pagal Finansinio tvarumo įstatymą, atnaujinti, galimam centrinės kredito unijos pertvarkymui pasirengti ir jos turtui bei įsipareigojimams įvertinti. Priežiūros institucija šią informaciją turi pateikti pertvarkymo institucijai.
 
 8. Šio straipsnio 5 dalyje nustatyti nurodymai gali būti duodami kartu su šio straipsnio 2 dalyje nustatytais nurodymais.
 
-9. Pagal šio straipsnio 2 dalį priežiūros institucija, nustatydama tinkamą individualaus centrinės kredito unijos kapitalo reikalavimo dydį arba tinkamus kapitalo rezervų dydžius, taip pat specialius likvidumo reikalavimus, atsižvelgia į kiekybinius ir kokybinius priežiūrinio tikrinimo ir vertinimo rezultatus, sisteminės rizikos įvertinimą, centrinės kredito unijos valdymo struktūrą, rizikos nustatymo, valdymo, vidaus kontrolės procesus.
+9. Šio straipsnio 2 dalies 10 punkte nustatytas privalomas nurodymas gali būti duodamas tik tuo atveju, jeigu centrinė kredito unija iš esmės tos pačios prašomos informacijos priežiūros institucijai nėra pateikusi arba neteikia kitais būdais ar forma.
+Papildyta straipsnio dalimi:
+[Nr. XIV-765](../../pakeitimai/2021/XIV-765.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26894
 
-10. Priežiūros institucija nuomonę dėl indėlių draudžiamojo įvykio, kaip jis apibrėžtas Indėlių ir įsipareigojimų investuotojams draudimo įstatyme, patvirtinimo raštu pateikia ne vėliau kaip per 5 darbo dienas po to, kai nustato, kad priežiūros institucijos išduotą licenciją turinti centrinė kredito unija dėl su savo finansine padėtimi tiesiogiai susijusių priežasčių negali įvykdyti pagrįsto reikalavimo grąžinti indėlį ir to negalės padaryti artimiausiu metu.
+10. Pagal šio straipsnio 2 dalies 2 ir 11 punktus priežiūros institucija, nustatydama tinkamą individualaus centrinės kredito unijos kapitalo reikalavimo dydį arba tinkamus kapitalo rezervų dydžius, taip pat specialius likvidumo reikalavimus, atsižvelgia į kiekybinius ir kokybinius priežiūrinio tikrinimo ir vertinimo rezultatus, centrinės kredito unijos valdymo struktūrą, rizikos nustatymo, valdymo, vidaus kontrolės procesus.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-765](../../pakeitimai/2021/XIV-765.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26894
+
+11. Priežiūros institucija nuomonę dėl indėlių draudžiamojo įvykio, kaip jis apibrėžtas Indėlių ir įsipareigojimų investuotojams draudimo įstatyme, patvirtinimo raštu pateikia ne vėliau kaip per 5 darbo dienas po to, kai nustato, kad priežiūros institucijos išduotą licenciją turinti centrinė kredito unija dėl su savo finansine padėtimi tiesiogiai susijusių priežasčių negali įvykdyti pagrįsto reikalavimo grąžinti indėlį ir to negalės padaryti artimiausiu metu.
 Papildyta straipsnio dalimi:
 [Nr. XIV-109](../../pakeitimai/2020/XIV-109.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28964
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XIV-765](../../pakeitimai/2021/XIV-765.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26894
 
-11. Priežiūros institucijos nustatyta tvarka priežiūros institucijos tarnautojai turi teisę dalyvauti centrinės kredito unijos organų ir centrinės kredito unijos komitetų darbe – dalyvauti susirinkimuose ar posėdžiuose stebėtojų teisėmis ar kitaip stebėti centrinės kredito unijos organų, komitetų ir centrinės kredito unijos vadovų veiklą.
+12. Priežiūros institucijos nustatyta tvarka priežiūros institucijos tarnautojai turi teisę dalyvauti centrinės kredito unijos organų ir centrinės kredito unijos komitetų darbe – dalyvauti susirinkimuose ar posėdžiuose stebėtojų teisėmis ar kitaip stebėti centrinės kredito unijos organų, komitetų ir centrinės kredito unijos vadovų veiklą.
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-109](../../pakeitimai/2020/XIV-109.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28964
+[Nr. XIV-765](../../pakeitimai/2021/XIV-765.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26894
 
-12. Priežiūros institucija savo nustatyta tvarka ir vadovaudamasi asmens duomenų apsaugą reglamentuojančiais teisės aktais turi teisę kaupti ir kitaip tvarkyti duomenis apie centrinės kredito unijos skolininkus. Centrinė kredito unija priežiūros institucijai privalo teikti duomenis apie savo skolininkus ir turi teisę naudotis šiais duomenimis priežiūros institucijos teisės aktų nustatyta tvarka.
+13. Priežiūros institucija savo nustatyta tvarka ir vadovaudamasi asmens duomenų apsaugą reglamentuojančiais teisės aktais turi teisę kaupti ir kitaip tvarkyti duomenis apie centrinės kredito unijos skolininkus. Centrinė kredito unija priežiūros institucijai privalo teikti duomenis apie savo skolininkus ir turi teisę naudotis šiais duomenimis priežiūros institucijos teisės aktų nustatyta tvarka.
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-109](../../pakeitimai/2020/XIV-109.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28964
+[Nr. XIV-765](../../pakeitimai/2021/XIV-765.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26894
+
+14. Priežiūros institucija pertvarkymo instituciją informuoja apie pagal šio straipsnio 2 dalies 2 punktą nustatytus papildomus kapitalo reikalavimo dydžius.
+Papildyta straipsnio dalimi:
+[Nr. XIV-765](../../pakeitimai/2021/XIV-765.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26894
 
 Straipsnio pakeitimai:
 [Nr. XIII-1233](../../pakeitimai/2018/XIII-1233.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09841
@@ -1240,7 +1275,9 @@ CENTRINĖS KREDITO UNIJOS PABAIGA
 
 1. Centrinė kredito unija reorganizuojama ir likviduojama Civilinio kodekso, šio įstatymo, Finansų įstaigų įstatymo ir, jeigu šis įstatymas nenustato kitaip, Kooperatinių bendrovių (kooperatyvų) įstatymo nustatyta tvarka.
 
-2. Centrinė kredito unija negali būti pertvarkoma.
+2. Centrinė kredito unija negali būti pertvarkoma į kitos teisinės formos juridinį asmenį.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-765](../../pakeitimai/2021/XIV-765.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26894
 
 62 straipsnis. Centrinės kredito unijos reorganizavimas
 
@@ -1427,14 +1464,10 @@ Straipsnio pakeitimai:
 70 straipsnis. Kreditorių reikalavimų tenkinimo eilė
 
 1. Pirmąja eile tenkinami darbuotojų reikalavimai, susiję su darbo santykiais.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-2229](../../pakeitimai/2019/XIII-2229.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10343
 
 2. Antrąja eile tenkinami reikalavimai dėl apdraustųjų indėlių, taip pat valstybės įmonės „Indėlių ir investicijų draudimas“ reikalavimai dėl išlaidų, susijusių su Indėlių draudimo fondo lėšų panaudojimu pagal Indėlių ir įsipareigojimų investuotojams draudimo įstatymą ir (ar) Finansinio tvarumo įstatymą.
 
 3. Trečiąja eile tenkinami reikalavimai dėl mokesčių ir kitų mokėjimų į biudžetą bei valstybinio socialinio draudimo ir privalomojo sveikatos draudimo įmokų, dėl suteiktų paskolų, gautų valstybės vardu ir su valstybės garantija, taip pat Garantinio fondo administratoriaus ir (ar) valstybei atstovaujančių institucijų atgręžtiniai reikalavimai.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-2229](../../pakeitimai/2019/XIII-2229.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10343
 
 4. Ketvirtąja eile tenkinami fizinių asmenų ir labai mažų, mažų ir vidutinių įmonių, kaip jos apibrėžtos Lietuvos Respublikos smulkiojo ir vidutinio verslo plėtros įstatyme, reikalavimai dėl indėlių dalies, viršijančios draudžiamą sumą, numatytą Indėlių ir įsipareigojimų investuotojams draudimo įstatymo 4 straipsnyje, ir fizinių asmenų ir labai mažų, mažų ir vidutinių įmonių reikalavimai dėl indėlių, kurie būtų laikomi reikalavimus atitinkančiais indėliais, jeigu būtų laikomi centrinėje kredito unijoje.
 
@@ -1446,18 +1479,18 @@ Straipsnio dalies pakeitimai:
 
 2) skolos priemonės nėra išvestinės finansinės priemonės ir jų sudedamąja dalimi nėra įterptosios išvestinės finansinės priemonės. Šiame punkte nurodytomis skolos priemonėmis, kurių sudedamąja dalimi yra įterptosios išvestinės finansinės priemonės, nelaikomos kintamosios palūkanų normos skolos priemonės, jeigu kintamoji palūkanų norma nustatyta taikant plačiai naudojamą pagrindinę palūkanų normą, ir emitento nacionaline valiuta neišreikštos skolos priemonės, jeigu pagrindinė skolos suma, grąžinama jos dalis ir palūkanos išreikštos ta pačia valiuta;
 
-3) sutartiniuose dokumentuose, susijusiuose su emisija, ir prospekte, kai jis rengiamas, nustatyta, kad skolos priemonės turėtojo reikalavimas bus tenkinamas šioje dalyje nustatyta šeštąja eile.
+3) sutartiniuose dokumentuose ir prospekte, susijusiame su emisija, kai jis rengiamas, nustatyta, kad skolos priemonės turėtojo reikalavimas bus tenkinamas šioje dalyje nustatyta šeštąja eile.
 
-7. Septintąja eile tenkinami kreditorių reikalavimai dėl centrinei kredito unijai suteiktų pasitikėtinių (subordinuotų) paskolų ir centrinės kredito unijos išleistų ne nuosavybės vertybinių popierių, kurie turi visus pasitikėtinės (subordinuotos) paskolos požymius, išskyrus šio straipsnio 8 dalyje nurodytus reikalavimus.
+7. Septintąja eile tenkinami kreditorių reikalavimai dėl centrinei kredito unijai suteiktų pasitikėtinių (subordinuotų) paskolų ir centrinės kredito unijos išleistų ne nuosavybės vertybinių popierių, kurie turi visus pasitikėtinės (subordinuotos) paskolos požymius, išskyrus šio straipsnio 8 ir 9 dalyse nurodytus reikalavimus.
 
-8. Aštuntąja eile tenkinami kreditorių reikalavimai dėl centrinės kredito unijos išleistų ne nuosavybės vertybinių popierių, kurie turi visus pasitikėtinės (subordinuotos) paskolos požymius ir kurių įsigijimo sandoriuose numatyta, kad pagal juos reikalavimai tenkinami tik po kitų centrinės kredito unijos kreditorių reikalavimų, įskaitant reikalavimus dėl centrinei kredito unijai suteiktų pasitikėtinių (subordinuotų) paskolų ir kitų centrinės kredito unijos išleistų ne nuosavybės vertybinių popierių, kurie turi visus pasitikėtinės (subordinuotos) paskolos požymius.
+8. Aštuntąja eile tenkinami kreditorių reikalavimai dėl kapitalo priemonių, atitinkančių Reglamento (ES) Nr. 575/2013 63 straipsnyje nustatytas sąlygas. Jeigu šioje dalyje nurodyta kapitalo priemonė tik iš dalies pripažįstama nuosavomis lėšomis, visi iš tokios priemonės kylantys reikalavimai tenkinami šioje dalyje nustatyta eile.
 
-9. Devintąja eile tenkinami centrinės kredito unijos stebėtojų tarybos, valdybos ir centrinės kredito unijos administracijos vadovų reikalavimai.
-TAR pastaba. 70 straipsnyje nustatyta kreditorių reikalavimų tenkinimo eilė taikoma bankroto procedūroms, pradėtoms po įstatymo Nr. XIII-2023 įsigaliojimo dienos (2019-04-04), išskyrus šiuos kreditorių reikalavimus:
-kreditorių reikalavimų, atsiradusių dėl 70 straipsnio 6 dalyje nurodytų ir toje dalyje nustatytus reikalavimus atitinkančių skolos priemonių, kurias centrinė kredito unija išleido iki įstatymo Nr. XIII-2023 įsigaliojimo dienos (2019-04-04), tenkinimo eilei nustatyti taikomos iki šio įstatymo įsigaliojimo galiojusios Centrinių kredito unijų įstatymo 70 straipsnio nuostatos.
+9. Devintąja eile tenkinami kreditorių reikalavimai dėl kapitalo priemonių, atitinkančių Reglamento (ES) Nr. 575/2013 52 straipsnio 1 dalyje nustatytas sąlygas. Jeigu šioje dalyje nurodyta kapitalo priemonė tik iš dalies pripažįstama nuosavomis lėšomis, visi iš tokios priemonės kylantys reikalavimai tenkinami šioje dalyje nustatyta eile.
+TAR pastaba. 70 straipsnio nuostatos dėl kreditorių reikalavimų tenkinimo eilės taikomos pertvarkymo procedūroms, vykdomoms pagal Lietuvos Respublikos finansinio tvarumo įstatymą, ir bankroto procesams, kurie pradėti po įstatymo Nr. XIV-765 įsigaliojimo dienos (2022-01-01), išskyrus Lietuvos Respublikos centrinių kredito unijų įstatymo Nr. VIII-1682 2, 70 straipsnių ir priedo pakeitimo įstatymo Nr. XIII-2023 4 straipsnio 2 dalyje nustatytą atvejį.
 
 Straipsnio pakeitimai:
 [Nr. XIII-2023](../../pakeitimai/2019/XIII-2023.md), 2019-03-26, paskelbta TAR 2019-04-03, i. k. 2019-05394
+[Nr. XIV-765](../../pakeitimai/2021/XIV-765.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26894
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
@@ -1469,15 +1502,18 @@ priedas
 
 ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
-1. 1986 m. gruodžio 8 d. Tarybos direktyva 86/635/EEB dėl bankų ir kitų finansų įstaigų metinės finansinės atskaitomybės ir konsoliduotos finansinės atskaitomybės (OL 2004 m. specialusis leidimas, 6 skyrius, 1 tomas, p. 157), su paskutiniais pakeitimais, padarytais 2003 m. birželio 23 d. Europos Parlamento ir Tarybos direktyva 2003/51/EB (OL 2004 m. specialusis leidimas, 17 skyrius, 1 tomas, p. 273).
+1. 1986 m. gruodžio 8 d. Tarybos direktyva 86/635/EEB dėl bankų ir kitų finansų įstaigų metinės finansinės atskaitomybės ir konsoliduotos finansinės atskaitomybės su paskutiniais pakeitimais, padarytais 2003 m. birželio 23 d. Europos Parlamento ir Tarybos direktyva 2003/51/EB.
 
-2. 2013 m. birželio 26 d. Europos Parlamento ir Tarybos direktyva 2013/36/ES dėl galimybės verstis kredito įstaigų veikla ir dėl riziką ribojančios kredito įstaigų ir investicinių įmonių priežiūros, kuria iš dalies keičiama Direktyva 2002/87/EB ir panaikinamos direktyvos 2006/48/EB bei 2006/49/EB (OL 2013 L 176, p. 338).
+2. 2013 m. birželio 26 d. Europos Parlamento ir Tarybos direktyva 2013/36/ES dėl galimybės verstis kredito įstaigų veikla ir dėl riziką ribojančios kredito įstaigų ir investicinių įmonių priežiūros, kuria iš dalies keičiama Direktyva 2002/87/EB ir panaikinamos direktyvos 2006/48/EB bei 2006/49/EB, su paskutiniais pakeitimais, padarytais 2019 m. gegužės 20 d. Europos Parlamento ir Tarybos direktyva (ES) 2019/878.
 
-3. 2014 m. balandžio 16 d. Europos Parlamento ir Tarybos direktyva 2014/49/ES dėl indėlių garantijų sistemų (OL 2014 L 173, p. 149).
+3. 2014 m. balandžio 16 d. Europos Parlamento ir Tarybos direktyva 2014/49/ES dėl indėlių garantijų sistemų.
 
-4. 2014 m. gegužės 15 d. Europos Parlamento ir Tarybos direktyva 2014/59/ES, kuria nustatoma kredito įstaigų ir investicinių įmonių gaivinimo ir pertvarkymo sistema ir iš dalies keičiamos Tarybos direktyva 82/891/EEB, direktyvos 2001/24/EB, 2002/47/EB, 2004/25/EB, 2005/56/EB, 2007/36/EB, 2011/35/ES, 2012/30/ES bei 2013/36/ES ir Europos Parlamento ir Tarybos reglamentai (ES) Nr. 1093/2010 bei (ES) Nr. 648/2012 (OL 2014 L 173, p. 190), su paskutiniais pakeitimais, padarytais 2017 m. gruodžio 12 d. Europos Parlamento ir Tarybos direktyva (ES) 2017/2399 (OL 2017 L 345, p. 96).
-Punkto pakeitimai:
-[Nr. XIII-2023](../../pakeitimai/2019/XIII-2023.md), 2019-03-26, paskelbta TAR 2019-04-03, i. k. 2019-05394
+4. 2014 m. gegužės 15 d. Europos Parlamento ir Tarybos direktyva 2014/59/ES, kuria nustatoma kredito įstaigų ir investicinių įmonių gaivinimo ir pertvarkymo sistema ir iš dalies keičiamos Tarybos direktyva 82/891/EEB, direktyvos 2001/24/EB, 2002/47/EB, 2004/25/EB, 2005/56/EB, 2007/36/EB, 2011/35/ES, 2012/30/ES bei 2013/36/ES ir Europos Parlamento ir Tarybos reglamentai (ES) Nr. 1093/2010 bei (ES) Nr. 648/2012, su paskutiniais pakeitimais, padarytais 2019 m. gegužės 20 d. Europos Parlamento ir Tarybos direktyva (ES) 2019/879.
+
+Priedo pakeitimai:
+[Nr. XIV-765](../../pakeitimai/2021/XIV-765.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26894
+
+part_b4ae92e6bea94c4296276b79a7899a1b_end
 
 Pakeitimai:
 
@@ -1644,3 +1680,8 @@ Lietuvos Respublikos centrinių kredito unijų įstatymo Nr. VIII-1682 8 ir 9 st
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-109](../../pakeitimai/2020/XIV-109.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28964
 Lietuvos Respublikos centrinių kredito unijų įstatymo Nr. VIII-1682 49 ir 55 straipsnių pakeitimo įstatymas
+
+19.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-765](../../pakeitimai/2021/XIV-765.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26894
+Lietuvos Respublikos centrinių kredito unijų įstatymo Nr. VIII-1682 1, 2, 8, 15, 34, 49, 61, 70 straipsnių ir priedo pakeitimo įstatymas
