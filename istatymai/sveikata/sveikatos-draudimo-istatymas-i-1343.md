@@ -683,7 +683,9 @@ Nr. XI-1961, 2012-04-12, Žin., 2012, Nr. 48-2330 (2012-04-24)
 
 1. Asmenų, nurodytų šio straipsnio 2 dalyje, privalomojo sveikatos draudimo įmokas apskaičiuoja ir sumoka draudėjai Valstybinio socialinio draudimo įstatymo nustatyta tvarka.
 
-2. Asmenys, nurodyti Valstybinio socialinio draudimo įstatymo 4 straipsnio 1–5 dalyse, moka 6,98 procento dydžio privalomojo sveikatos draudimo įmokas nuo Valstybinio socialinio draudimo įstatymo nustatyta tvarka asmeniui apskaičiuotų pajamų, nuo kurių skaičiuojamos socialinio draudimo įmokos.
+2. Asmenys, nurodyti Valstybinio socialinio draudimo įstatymo 4 straipsnio 1–5 dalyse, ir 4 straipsnio 6 dalyje nurodyti asmenys, atlygintinai einantys renkamąsias ar skiriamąsias pareigas, moka 6,98 procento dydžio privalomojo sveikatos draudimo įmokas nuo Valstybinio socialinio draudimo įstatymo nustatyta tvarka asmeniui apskaičiuotų pajamų, nuo kurių skaičiuojamos socialinio draudimo įmokos.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-751](../../pakeitimai/2021/XIII-3315.md), 2021-12-14, paskelbta TAR 2021-12-22, i. k. 2021-26583
 
 3. Asmenys, gaunantys pajamas pagal autorinę sutartį, pajamas iš sporto ar atlikėjo veiklos, išskyrus asmenis, kurie verčiasi atitinkama individualia veikla, taip pat asmenys, gaunantys tantjemas arba atlygį už veiklą stebėtojų taryboje ar valdyboje, paskolų komitete, mokamą vietoj tantjemų arba kartu su tantjemomis, moka 6,98 procento dydžio privalomojo sveikatos draudimo įmokas nuo pajamų, nuo kurių skaičiuojamos socialinio draudimo įmokos. Už meno kūrėjo statusą turinčius asmenis, negaunančius pajamų pagal autorinę sutartį ir nepriklausančius asmenims, nurodytiems šio Įstatymo 6 straipsnio 4 dalyje, šio straipsnio 2 ir 4–10 dalyse, privalomojo sveikatos draudimo įmokas sumoka Lietuvos Respublikos atitinkamų metų valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatyme nurodytas draudėjas (valstybės biudžeto asignavimų valdytojas) iš Meno kūrėjų socialinės apsaugos programos lėšų Vyriausybės nustatyta tvarka. Šios įmokos dydis – 6,98 procento minimaliosios mėnesinės algos, galiojančios mėnesio, už kurį mokama įmoka, paskutinę dieną.
 
@@ -1907,3 +1909,13 @@ Lietuvos Respublikos sveikatos draudimo įstatymo Nr. I-1343 10 straipsnio pakei
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-433](../../pakeitimai/2021/XIV-433.md), 2021-06-22, paskelbta TAR 2021-07-02, i. k. 2021-15169
 Lietuvos Respublikos sveikatos draudimo įstatymo Nr. I-1343 15, 21, 22 ir 23 straipsnių pakeitimo įstatymas
+
+39.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3315](../../pakeitimai/2021/XIII-3315.md), 2020-10-01, paskelbta TAR 2020-10-13, i. k. 2020-21253
+Lietuvos Respublikos sveikatos draudimo įstatymo Nr. I-1343 13-1, 28, 30 ir 35 straipsnių pakeitimo įstatymas
+
+40.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-751](../../pakeitimai/2021/XIII-3315.md), 2021-12-14, paskelbta TAR 2021-12-22, i. k. 2021-26583
+Lietuvos Respublikos sveikatos draudimo įstatymo Nr. I-1343 17 straipsnio pakeitimo įstatymas
