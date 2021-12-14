@@ -73,7 +73,9 @@ Straipsnio dalies pakeitimai:
 
 2) Valstybinio socialinio draudimo įstatyme nustatyta tvarka ir terminais iki pirmosios laikinojo nedarbingumo ar profesinės reabilitacijos programos dienos arba iki jų prilyginimo pagal šio įstatymo 5 straipsnio 4 dalį asmenims, kuriems suteiktos nėštumo ir gimdymo, tėvystės ar vaiko priežiūros atostogos, yra sumokėję ligos socialinio draudimo ir (ar) motinystės socialinio draudimo įmokas už einamąjį kalendorinį mėnesį, jeigu jų teisė į ligos, profesinės reabilitacijos, motinystės, tėvystės ar vaiko priežiūros išmoką atsirado veiklos vykdymo pradžios kalendorinį mėnesį ar ligos socialinio draudimo ir (ar) motinystės socialinio draudimo įmokos už praėjusį mėnesį nebuvo mokėtos dėl to, kad šie asmenys praėjusį mėnesį buvo laikinai nedarbingi arba gavo šio įstatymo nustatytas ligos, profesinės reabilitacijos, motinystės, tėvystės ar vaiko priežiūros išmokas;
 
-3) teisę į naują ligos, profesinės reabilitacijos, motinystės, tėvystės ar vaiko priežiūros išmoką įgyja be pertraukos kitą dieną po ankstesnės ligos, profesinės reabilitacijos, motinystės, tėvystės ar vaiko priežiūros išmokos mokėjimo pabaigos, o ligos socialinio draudimo ir (ar) motinystės socialinio draudimo įmokas anksčiau paskirtai ligos, profesinės reabilitacijos, motinystės, tėvystės ar vaiko priežiūros išmokai gauti yra sumokėję šio straipsnio 1 ar 2 punkte nustatyta tvarka.
+3) teisę į naują ligos, profesinės reabilitacijos, motinystės, tėvystės ar vaiko priežiūros išmoką įgyja be pertraukos kitą dieną po ankstesnės ligos, profesinės reabilitacijos, motinystės, tėvystės ar vaiko priežiūros išmokos mokėjimo pabaigos, o ligos socialinio draudimo ir (ar) motinystės socialinio draudimo įmokas anksčiau paskirtai ligos, profesinės reabilitacijos, motinystės, tėvystės ar vaiko priežiūros išmokai gauti yra sumokėję šios dalies 1 ar 2 punkte nustatyta tvarka.
+Straipsnio punkto pakeitimai:
+[Nr. XIV-752](../../pakeitimai/2021/XIV-752.md), 2021-12-14, paskelbta TAR 2021-12-22, i. k. 2021-26584
 
 Papildyta straipsnio dalimi:
 [Nr. XIII-831](../../pakeitimai/2017/XIII-245.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20050
@@ -358,10 +360,11 @@ Straipsnio dalies pakeitimai:
 
 5. Ligos išmoka, mokama iš Valstybinio socialinio draudimo fondo lėšų, per mėnesį negali būti mažesnė negu 11,64 procento šalies vidutinio mėnesinio darbo užmokesčio, galiojusio užpraeitą ketvirtį iki laikinojo nedarbingumo nustatymo mėnesio.
 
-6. Savarankiškai dirbantiems asmenims, nurodytiems Valstybinio socialinio draudimo įstatymo 5 straipsnio 2 dalyje, įgijusiems teisę gauti ligos išmoką, ši išmoka mokama neatsižvelgiant į pajamas, gautas vykdant jų, kaip Valstybinio socialinio draudimo įstatymo 5 straipsnio 2 dalyje nurodytų savarankiškai dirbančių asmenų, veiklą. Mokant ligos išmoką, neatsižvelgiama į meno kūrėjo statusą turinčio asmens draudimo valstybės lėšomis sumas.
+6. Tik savarankiškai dirbantiems asmenims, nurodytiems Valstybinio socialinio draudimo įstatymo 5 straipsnio 2 dalyje, įgijusiems teisę gauti ligos išmoką, ši išmoka mokama neatsižvelgiant į pajamas, gautas vykdant jų, kaip Valstybinio socialinio draudimo įstatymo 5 straipsnio 2 dalyje nurodytų savarankiškai dirbančių asmenų, veiklą. Turintiems darbo ar tarnybos santykius su darbdaviu (darbdaviais) ir vykdantiems savarankišką veiklą apdraustiesiems asmenims, įgijusiems teisę gauti ligos išmoką, ši išmoka mokama, jeigu šie asmenys laikinojo nedarbingumo metu nedirbo ir nevykdė veiklos kaip asmenys, nurodyti Valstybinio socialinio draudimo įstatymo 5 straipsnio 2 dalyje. Mokant ligos išmoką, neatsižvelgiama į meno kūrėjo statusą turinčio asmens draudimo valstybės lėšomis sumas, o jeigu meno kūrėjo statusą turintis asmuo gauna nedarbo socialinio draudimo išmoką, jam ligos išmoka pagal šį įstatymą nemokama.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-125](../../pakeitimai/2020/XIV-125.md), 2020-12-23, paskelbta TAR 2020-12-29, i. k. 2020-28981
 [Nr. XIV-375](../../pakeitimai/2021/XIV-375.md), 2021-06-08, paskelbta TAR 2021-06-15, i. k. 2021-13640
+[Nr. XIV-752](../../pakeitimai/2021/XIV-752.md), 2021-12-14, paskelbta TAR 2021-12-22, i. k. 2021-26584
 
 7. Kai ligos išmokos gavimo laikotarpiu apdraustajam asmeniui išmokamos su darbo santykiais susijusios kompensacinio ar skatinamojo pobūdžio vienkartinės išmokos, ligos išmoka mokama neatsižvelgiant į tai, kad nuo šių išmokų mokamos valstybinio socialinio draudimo įmokos.
 
@@ -684,7 +687,9 @@ VALSTYBINIO SOCIALINIO DRAUDIMO FONDO LĖŠOS LIGOS SOCIALINIAM DRAUDIMUI IR MOT
 
 1. Ligos socialiniam draudimui ir motinystės socialiniam draudimui skirtos lėšos įtraukiamos į Valstybinio socialinio draudimo fondo biudžetą įstatymų nustatyta tvarka pagal Lietuvos Respublikos valstybinio socialinio draudimo fondo biudžeto atitinkamų metų rodiklių patvirtinimo įstatymo nustatytus šių valstybinio socialinio draudimo rūšių įmokų tarifus.
 
-2. Ligos socialinio draudimo ir motinystės socialinio draudimo pajamas sudaro šiai draudimo rūšiai draudėjų ir apdraustųjų asmenų mokamos privalomosios valstybinio socialinio draudimo įmokos, delspinigiai ir baudos. Ligos socialinio draudimo ir motinystės socialinio draudimo pajamų dalį gali sudaryti lėšos, skirtos iš Valstybinio socialinio draudimo rezervinio fondo Vyriausybės tvirtinamuose Valstybinio socialinio draudimo rezervinio fondo sudarymo ir valdymo nuostatuose nustatyta tvarka.
+2. Ligos socialinio draudimo ir motinystės socialinio draudimo pajamas sudaro šiai draudimo rūšiai draudėjų ir apdraustųjų asmenų mokamos privalomosios valstybinio socialinio draudimo įmokos, delspinigiai, palūkanos ir baudos. Ligos socialinio draudimo ir motinystės socialinio draudimo pajamų dalį gali sudaryti valstybės biudžeto lėšos ir lėšos, skirtos iš Valstybinio socialinio draudimo rezervinio fondo Vyriausybės tvirtinamuose Valstybinio socialinio draudimo rezervinio fondo sudarymo ir valdymo nuostatuose nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-752](../../pakeitimai/2021/XIV-752.md), 2021-12-14, paskelbta TAR 2021-12-22, i. k. 2021-26584
 
 3. Ligos socialinio draudimo ir motinystės socialinio draudimo išlaidas sudaro lėšos, skirtos šio įstatymo 5 straipsnyje nurodytoms ligos, profesinės reabilitacijos, motinystės, tėvystės ir vaiko priežiūros išmokoms mokėti.
 
@@ -1066,3 +1071,8 @@ Lietuvos Respublikos ligos ir motinystės socialinio draudimo įstatymo Nr. IX-1
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-375](../../pakeitimai/2021/XIV-375.md), 2021-06-08, paskelbta TAR 2021-06-15, i. k. 2021-13640
 Lietuvos Respublikos ligos ir motinystės socialinio draudimo įstatymo Nr. IX-110 11-1, 14, 18, 21, 24, 33 straipsnių pakeitimo ir Įstatymo papildymo 6-1 straipsniu įstatymas
+
+27.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-752](../../pakeitimai/2021/XIV-752.md), 2021-12-14, paskelbta TAR 2021-12-22, i. k. 2021-26584
+Lietuvos Respublikos ligos ir motinystės socialinio draudimo įstatymo Nr. IX-110 2, 4, 6, 8, 9, 10, 11, 11-1, 14, 16, 22, 23 ir 30 straipsnių pakeitimo įstatymas
