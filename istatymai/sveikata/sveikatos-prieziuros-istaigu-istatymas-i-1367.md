@@ -753,29 +753,28 @@ Nr. VIII-1943, 2000.09.19, Žin., 2000, Nr.85-2579 (2000.10.11)
 
 1. LNSS savivaldybių visuomenės sveikatos priežiūros biudžetinė įstaiga yra savivaldybės visuomenės sveikatos biuras.
 
-2. LNSS valstybės visuomenės sveikatos priežiūros biudžetinės įstaigos, kurių steigėja yra Sveikatos apsaugos ministerija:
+2. LNSS valstybės visuomenės sveikatos priežiūros biudžetinės įstaigos, kurių valstybės, kaip biudžetinių įstaigų savininkės, teises ir pareigas įgyvendina Sveikatos apsaugos ministerija:
 
 1) Nacionalinis visuomenės sveikatos centras prie Sveikatos apsaugos ministerijos (toliau – Nacionalinis visuomenės sveikatos centras);
-Straipsnio punkto pakeitimai:
-[Nr. XII-1715](../../pakeitimai/2015/XII-1715.md), 2015-05-14, paskelbta TAR 2015-05-26, i. k. 2015-08058
 
-2) Nacionalinė visuomenės sveikatos priežiūros laboratorija;
+2) Radiacinės saugos centras;
 
-3) Užkrečiamųjų ligų ir AIDS centras;
+3) Sveikatos apsaugos ministerijos Ekstremalių sveikatai situacijų centras;
 
-4) Radiacinės saugos centras;
+4) Higienos institutas;
 
-5) Ekstremalių situacijų sveikatai centras;
+5) kitos visuomenės sveikatos priežiūros įstaigos, įsteigtos kitų įstatymų ir teisės aktų nustatyta tvarka.
 
-6) Valstybinis psichikos sveikatos centras;
+Straipsnio dalies pakeitimai:
+[Nr. XIV-794](../../pakeitimai/2021/XIV-794.md), 2021-12-16, paskelbta TAR 2021-12-28, i. k. 2021-27370
 
-7) Sveikatos mokymo ir ligų prevencijos centras;
+3. Šio straipsnio 2 dalies 1, 2 ir 3 punktuose nurodytos visuomenės sveikatos priežiūros biudžetinės įstaigos gali įgyvendinti valstybės, kaip LNSS valstybės visuomenės sveikatos priežiūros biudžetinių įstaigų savininkės, teises ir pareigas.
+Papildyta straipsnio dalimi:
+[Nr. XIV-794](../../pakeitimai/2021/XIV-794.md), 2021-12-16, paskelbta TAR 2021-12-28, i. k. 2021-27370
 
-8) Higienos institutas;
-
-9) kitos visuomenės sveikatos priežiūros įstaigos, įsteigtos kitų įstatymų ir teisės aktų nustatyta tvarka.
-
-3. LNSS savivaldybių ir valstybės visuomenės sveikatos priežiūros biudžetinių įstaigų pavyzdinius nuostatus tvirtina Sveikatos apsaugos ministerija.
+4. LNSS savivaldybių ir valstybės visuomenės sveikatos priežiūros biudžetinių įstaigų pavyzdinius nuostatus tvirtina Sveikatos apsaugos ministerija.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XIV-794](../../pakeitimai/2021/XIV-794.md), 2021-12-16, paskelbta TAR 2021-12-28, i. k. 2021-27370
 
 Straipsnio pakeitimai:
 [Nr. XI-767](../../pakeitimai/2010/XI-767.md), 2010-04-20, Žin., 2010, Nr. 51-2477 (2010-05-04)
@@ -1908,3 +1907,8 @@ Lietuvos Respublikos sveikatos priežiūros įstaigų įstatymo Nr. I-1367 2, 27
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1061](../../pakeitimai/2022/XIV-1061.md), 2022-04-28, paskelbta TAR 2022-05-06, i. k. 2022-09670
 Lietuvos Respublikos sveikatos priežiūros įstaigų įstatymo Nr. I-1367 45, 50 ir 54 straipsnių pakeitimo įstatymas
+
+34.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-794](../../pakeitimai/2021/XIV-794.md), 2021-12-16, paskelbta TAR 2021-12-28, i. k. 2021-27370
+Lietuvos Respublikos sveikatos priežiūros įstaigų įstatymo Nr. I-1367 24 straipsnio pakeitimo įstatymas
