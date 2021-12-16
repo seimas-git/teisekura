@@ -276,7 +276,9 @@ Straipsnio dalies pakeitimai:
 
 1. Jeigu centrinio mokesčių administratoriaus nustatyta tvarka priimamas sprendimas išduoti leidimą steigti akcizais apmokestinamų prekių sandėlį, jo savininkas vietos mokesčių administratoriui, kurio veiklos teritorijoje bus šis sandėlis, privalo pateikti piniginį užstatą arba akcizais apmokestinamų prekių sandėlio savininko prievolių įvykdymo užtikrinimo dokumentą. Piniginio užstato arba prievolių įvykdymo užtikrinimo sumos dydį apskaičiuoja mokesčių administratorius, priimdamas sprendimą išduoti leidimą steigti akcizais apmokestinamų prekių sandėlį. Jeigu akcizais apmokestinamų prekių sandėlyje numatoma verstis licencijuojama veikla, šio sandėlio savininkas privalo turėti atitinkamą licenciją (atitinkamas licencijas). Leidimas akcizais apmokestinamų prekių sandėlio savininkui išduodamas ir sandėlis veiklą pradėti gali tik tada, kai yra pateikiamas piniginis užstatas arba akcizais apmokestinamų prekių sandėlio savininko prievolių įvykdymo užtikrinimo dokumentas ir kai savininkas turi nustatytos formos licenciją (licencijas). Piniginio užstato ir akcizais apmokestinamų prekių sandėlio savininko prievolių įvykdymo užtikrinimo sumos dydžio apskaičiavimo ir tikslinimo tvarką, taip pat atvejus, kada nereikalaujama pateikti piniginio užstato ir (arba) akcizais apmokestinamų prekių sandėlio savininko prievolių įvykdymo užtikrinimo dokumento, nustato Vyriausybė ar jos įgaliota institucija.
 
-2. Akcizais apmokestinamų prekių sandėlio savininkas privalo Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka tvarkyti visų operacijų, atliekamų sandėlyje ar tiesioginio pristatymo vietoje, akcizais apmokestinamų prekių apskaitą ir teikti centrinio mokesčių administratoriaus nustatyta tvarka parengtas ataskaitas vietos mokesčių administratoriui. Akcizais apmokestinamų prekių sandėlio savininkas privalo laikytis Vyriausybės ar jos įgaliotos institucijos nustatytų apskaitos priemonių reikalavimų.
+2. Akcizais apmokestinamų prekių sandėlio savininkas privalo tvarkyti visų akcizais apmokestinamų prekių sandėlyje atliekamų operacijų apskaitą. Akcizais apmokestinamų prekių sandėlyje atliekamų operacijų apskaitos tvarką (įskaitant privalomas naudoti matavimo, apskaitos priemones, jų naudojimo reikalavimus) nustato Vyriausybė ar jos įgaliota institucija.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-777](../../pakeitimai/2021/XIV-446.md), 2021-12-16, paskelbta TAR 2021-12-28, i. k. 2021-27358
 
 3. Akcizais apmokestinamų prekių sandėlyje, taikant akcizų mokėjimo laikino atidėjimo režimą, galima laikyti tik tų rūšių akcizais apmokestinamas prekes, kurios nurodytos leidime steigti akcizais apmokestinamų prekių sandėlį. Akcizais apmokestinamų prekių sandėlyje laikyti, taip pat į jį atgabenti ar iš jo išgabenti prekes, kurioms nėra taikomas akcizų mokėjimo laikino atidėjimo režimas (t. y. prekes, kurios nėra akcizų objektas, taip pat prekes, kurios pagal šį įstatymą yra akcizų objektas, tačiau už kurias akcizai jau yra sumokėti), nedraudžiama.
 
@@ -314,11 +316,17 @@ Straipsnio dalies pakeitimai:
 
 6) mokesčių administratoriaus sprendimu, jeigu leidimas steigti akcizais apmokestinamų prekių sandėlį išduotas vadovaujantis šio įstatymo 4 straipsnio 4 dalies 1 punktu ir po 6 mėnesių akcizais apmokestinamų prekių sandėlio veiklos paaiškėja, kad per šiuos 6 mėnesius vidutinė akcizų už akcizais apmokestinamų prekių sandėlyje vienu metu per dieną laikomą akcizais apmokestinamų prekių kiekį suma daugiau kaip 10 procentų mažesnė už šio įstatymo 4 straipsnio 4 dalies 1 punkte nurodytą sumą;
 
-7) mokesčių administratoriaus sprendimu, jeigu 3 mėnesius nuo leidimo steigti akcizais apmokestinamų prekių sandėlį išdavimo dienos jame nevykdoma jokia veikla, numatyta prašyme išduoti leidimą steigti akcizais apmokestinamų prekių sandėlį;
+7) mokesčių administratoriaus sprendimu, jeigu 6 mėnesius iš eilės jame nevykdoma jokia veikla, numatyta prašyme išduoti leidimą steigti akcizais apmokestinamų prekių sandėlį;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-777](../../pakeitimai/2021/XIV-446.md), 2021-12-16, paskelbta TAR 2021-12-28, i. k. 2021-27358
 
-8) mokesčių administratoriaus sprendimu, jeigu per 3 mėnesius nuo leidimo steigti akcizais apmokestinamų prekių sandėlį išdavimo dienos akcizais apmokestinamų prekių sandėlio savininkas nepateikia piniginio užstato ar akcizais apmokestinamų prekių sandėlio savininko prievolių įvykdymo užtikrinimo dokumento, jeigu teisės aktų nustatyta tvarka toks dokumentas turėjo būti pateiktas;
+8) mokesčių administratoriaus sprendimu, jeigu per 3 mėnesius nuo leidimo steigti akcizais apmokestinamų prekių sandėlį suteikimo dienos akcizais apmokestinamų prekių sandėlio savininkas nepateikia piniginio užstato ar akcizais apmokestinamų prekių sandėlio savininko prievolių įvykdymo užtikrinimo dokumento, jeigu teisės aktų nustatyta tvarka toks dokumentas turėjo būti pateiktas;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-777](../../pakeitimai/2021/XIV-446.md), 2021-12-16, paskelbta TAR 2021-12-28, i. k. 2021-27358
 
-9) mokesčių administratoriaus sprendimu, jeigu per 10 darbo dienų nuo termino, per kurį mokesčių administratoriaus rašytiniu nurodymu turėjo būti pateiktas akcizais apmokestinamų prekių sandėlio savininko prievolių įvykdymo užtikrinimo dokumentas, šis dokumentas nepateikiamas;
+9) mokesčių administratoriaus sprendimu, jeigu per 10 darbo dienų nuo piniginio užstato arba akcizais apmokestinamų prekių sandėlio savininko prievolių įvykdymo užtikrinimo dokumento galiojimo pabaigos nepateikiamas naujas atitinkamas dokumentas;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-777](../../pakeitimai/2021/XIV-446.md), 2021-12-16, paskelbta TAR 2021-12-28, i. k. 2021-27358
 
 10) mokesčių administratoriaus sprendimu, jeigu per 3 mėnesius nuo leidimo steigti akcizais apmokestinamų prekių sandėlį išdavimo dienos sandėlyje neįrengiamos teisės aktų reikalaujamos apskaitos priemonės, nesilaikoma kompiuterinės buhalterinės apskaitos ir interneto ryšio su Valstybine mokesčių inspekcija įdiegimo grafiko;
 
@@ -336,17 +344,17 @@ Straipsnio dalies pakeitimai:
 
 1. Registruotas gavėjas turi teisę iš kitos valstybės narės verslo tikslams gauti akcizais apmokestinamų prekių, kurioms taikomas akcizų mokėjimo laikino atidėjimo režimas, tačiau jis neturi teisės laikyti, gaminti, perdirbti, maišyti, išgabenti akcizais apmokestinamų prekių, kurioms taikomas akcizų mokėjimo laikino atidėjimo režimas.
 
-2. Registruodamasis registruotu gavėju, asmuo vietos mokesčių administratoriui, kurio veiklos teritorijoje jis registruotas mokesčių mokėtoju, privalo pateikti piniginį užstatą arba registruoto gavėjo prievolių įvykdymo užtikrinimo dokumentą. Registruoti gavėjai registruojami ir išregistruojami centrinio mokesčių administratoriaus nustatyta tvarka. Registruotam gavėjui suteikiamas atskiras identifikacinis numeris, kuris nurodomas registruoto gavėjo pažymėjime. Registruoto gavėjo pažymėjimo formą ir jo išdavimo tvarką nustato centrinis mokesčių administratorius. Piniginio užstato ir registruoto gavėjo prievolių įvykdymo užtikrinimo sumos dydžio apskaičiavimo tvarką, taip pat atvejus, kai piniginio užstato ir (arba) registruoto gavėjo prievolių įvykdymo užtikrinimo dokumento pateikti nereikalaujama, nustato Vyriausybė ar jos įgaliota institucija.
+2. Registruodamasis kaip registruotas gavėjas, asmuo mokesčių administratoriui privalo pateikti piniginį užstatą arba registruoto gavėjo prievolių įvykdymo užtikrinimo dokumentą. Registruoti gavėjai registruojami ir išregistruojami centrinio mokesčių administratoriaus nustatyta tvarka. Registruotam gavėjui suteikiamas atskiras identifikacinis numeris, kuris nurodomas registruoto gavėjo pažymėjime. Registruoto gavėjo pažymėjimo formą ir jo išdavimo tvarką nustato centrinis mokesčių administratorius. Piniginio užstato ir registruoto gavėjo prievolių įvykdymo užtikrinimo sumos dydžio apskaičiavimo tvarką, taip pat atvejus, kai piniginio užstato ir (arba) registruoto gavėjo prievolių įvykdymo užtikrinimo dokumento pateikti nereikalaujama, nustato Vyriausybė ar jos įgaliota institucija.
 
 3. Registruotas gavėjas turi teisę gauti tik tų rūšių akcizais apmokestinamų prekių, kurioms taikomas akcizų mokėjimo laikino atidėjimo režimas ir kurios nurodytos registruoto gavėjo pažymėjime.
 
-4. Registruotas gavėjas privalo tvarkyti iš kitos valstybės narės gautų akcizais apmokestinamų prekių apskaitą, laikydamasis centrinio mokesčių administratoriaus nustatytos tvarkos, taip pat teikti vietos mokesčių administratoriui centrinio mokesčių administratoriaus nustatyta tvarka ir terminais parengtas gautų iš kitos valstybės narės akcizais apmokestinamų prekių ataskaitas.
+4. Registruotas gavėjas privalo tvarkyti iš kitos valstybės narės gautų akcizais apmokestinamų prekių apskaitą.
 
-5. Mokesčių administratorius turi teisę registruotą gavėją išregistruoti iš registruotų gavėjų sąrašo šiais atvejais:
+5. Mokesčių administratorius turi teisę registruotą gavėją išregistruoti šiais atvejais:
 
-1) registruotas gavėjas per 6 mėnesius nuo įregistravimo registruotu gavėju dienos verslo tikslams negavo iš kitos valstybės narės akcizais apmokestinamų prekių, kurioms taikomas akcizų mokėjimo laikino atidėjimo režimas;
+1) registruotas gavėjas 6 mėnesius iš eilės verslo tikslams negavo iš kitos valstybės narės akcizais apmokestinamų prekių, kurioms taikomas akcizų mokėjimo laikino atidėjimo režimas;
 
-2) registruotas gavėjas per nustatytą terminą nepateikia registruoto gavėjo prievolių įvykdymo užtikrinimo dokumento, kai toks dokumentas turi būti pateiktas teisės aktų nustatyta tvarka;
+2) registruotas gavėjas per 10 darbo dienų nuo piniginio užstato arba mokestinių prievolių įvykdymo užtikrinimo dokumento galiojimo pabaigos nepateikia naujo atitinkamo dokumento;
 
 3) registruotam gavėjui panaikinamos teisės aktų nustatytos licencijos, suteikiančios teisę verstis veikla, susijusia su akcizais apmokestinamomis prekėmis;
 
@@ -354,25 +362,31 @@ Straipsnio dalies pakeitimai:
 
 6. Šio straipsnio 1 dalyje nurodytiems asmenims, kurie retkarčiais iš kitų valstybių narių gauna akcizais apmokestinamų prekių, kurioms taikomas akcizų mokėjimo laikino atidėjimo režimas, šiame straipsnyje nurodytas registruoto gavėjo statusas suteikiamas vienam tokių prekių gavimui arba centrinio mokesčių administratoriaus nustatytais atvejais tam tikram akcizais apmokestinamų prekių kiekiui, vienam siuntėjui ir konkrečiam laikotarpiui.
 
+Straipsnio pakeitimai:
+[Nr. XIV-777](../../pakeitimai/2021/XIV-446.md), 2021-12-16, paskelbta TAR 2021-12-28, i. k. 2021-27358
+
 8 straipsnis. Registruoti siuntėjai, jų teisės ir prievolės
 
 1. Registruotas siuntėjas turi teisę tik išgabenti importuotas akcizais apmokestinamas prekes, taikydamas joms akcizų mokėjimo laikino atidėjimo režimą, į bet kurią šio įstatymo 14 straipsnio 1 dalyje ir 15 straipsnio 1 dalyje nurodytą paskirties vietą.
 
-2. Registruodamasis registruotu siuntėju, asmuo vietos mokesčių administratoriui, kurio veiklos teritorijoje jis registruotas mokesčių mokėtoju, privalo pateikti piniginį užstatą arba registruoto siuntėjo prievolių įvykdymo užtikrinimo dokumentą. Registruoti siuntėjai registruojami ir išregistruojami centrinio mokesčių administratoriaus nustatyta tvarka. Registruotam siuntėjui suteikiamas atskiras identifikacinis numeris, kuris nurodomas registruoto siuntėjo pažymėjime. Registruoto siuntėjo pažymėjimo formą ir jo išdavimo tvarką nustato centrinis mokesčių administratorius. Piniginio užstato ir registruoto siuntėjo prievolių įvykdymo užtikrinimo sumos dydžio apskaičiavimo tvarką, taip pat atvejus, kai piniginio užstato ir (arba) registruoto siuntėjo prievolių įvykdymo užtikrinimo dokumento pateikti nereikalaujama, nustato Vyriausybė ar jos įgaliota institucija.
+2. Registruodamasis kaip registruotas siuntėjas, asmuo mokesčių administratoriui privalo pateikti piniginį užstatą arba registruoto siuntėjo prievolių įvykdymo užtikrinimo dokumentą. Registruoti siuntėjai registruojami ir išregistruojami centrinio mokesčių administratoriaus nustatyta tvarka. Registruotam siuntėjui suteikiamas atskiras identifikacinis numeris, kuris nurodomas registruoto siuntėjo pažymėjime. Registruoto siuntėjo pažymėjimo formą ir jo išdavimo tvarką nustato centrinis mokesčių administratorius. Piniginio užstato ir registruoto siuntėjo prievolių įvykdymo užtikrinimo sumos dydžio apskaičiavimo tvarką, taip pat atvejus, kai piniginio užstato ir (arba) registruoto siuntėjo prievolių įvykdymo užtikrinimo dokumento pateikti nereikalaujama, nustato Vyriausybė ar jos įgaliota institucija.
 
 3. Registruotas siuntėjas turi teisę išgabenti tik tų rūšių akcizais apmokestinamas prekes, kurioms taikomas akcizų mokėjimo laikino atidėjimo režimas ir kurios nurodytos registruoto siuntėjo pažymėjime.
 
-4. Registruotas siuntėjas privalo tvarkyti išgabentų akcizais apmokestinamų prekių apskaitą, laikydamasis centrinio mokesčių administratoriaus nustatytos tvarkos, taip pat teikti vietos mokesčių administratoriui centrinio mokesčių administratoriaus nustatyta tvarka ir terminais parengtas išsiųstų akcizais apmokestinamų prekių ataskaitas.
+4. Registruotas siuntėjas privalo tvarkyti išgabentų akcizais apmokestinamų prekių apskaitą.
 
-5. Mokesčių administratorius turi teisę registruotą siuntėją išregistruoti iš registruotų siuntėjų sąrašo šiais atvejais:
+5. Mokesčių administratorius turi teisę registruotą siuntėją išregistruoti šiais atvejais:
 
-1) registruotas siuntėjas per 6 mėnesius nuo įregistravimo registruotu siuntėju dienos neišgabeno importuotų akcizais apmokestinamų prekių, kurioms taikomas akcizų mokėjimo laikino atidėjimo režimas;
+1) registruotas siuntėjas 6 mėnesius iš eilės neišgabeno importuotų akcizais apmokestinamų prekių, kurioms taikomas akcizų mokėjimo laikino atidėjimo režimas;
 
-2) registruotas siuntėjas per nustatytą terminą nepateikia registruoto siuntėjo prievolių įvykdymo užtikrinimo dokumento, kai toks dokumentas turi būti pateiktas teisės aktų nustatyta tvarka;
+2) registruotas siuntėjas per 10 darbo dienų nuo piniginio užstato arba mokestinių prievolių įvykdymo užtikrinimo dokumento galiojimo pabaigos nepateikia naujo atitinkamo dokumento;
 
 3) registruotam siuntėjui panaikinamos teisės aktų nustatytos licencijos, suteikiančios teisę verstis veikla, susijusia su akcizais apmokestinamomis prekėmis;
 
 4) registruoto siuntėjo rašytiniu prašymu.
+
+Straipsnio pakeitimai:
+[Nr. XIV-777](../../pakeitimai/2021/XIV-446.md), 2021-12-16, paskelbta TAR 2021-12-28, i. k. 2021-27358
 
 9 straipsnis. Prievolės mokėti akcizus Lietuvos Respublikoje atsiradimas
 
@@ -802,7 +816,7 @@ ETILO ALKOHOLIS IR ALKOHOLINIAI GĖRIMAI
 
 23 straipsnis. Alui taikomi akcizų tarifai
 
-1. Alui taikomas 7,82 euro už 1 procentą faktinės tūrinės alkoholio koncentracijos procentais akcizų tarifas, kuris nustatomas už produkto hektolitrą.
+1. Alui taikomas 8,60 euro už 1 procentą faktinės tūrinės alkoholio koncentracijos procentais akcizų tarifas, kuris nustatomas už produkto hektolitrą.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1120](../../pakeitimai/2014/XII-1120.md), 2014-09-23, paskelbta TAR 2014-10-03, i. k. 2014-13632
 [Nr. XII-1358](../../pakeitimai/2014/XII-1358.md), 2014-11-25, paskelbta TAR 2014-12-03, i. k. 2014-18645
@@ -825,9 +839,9 @@ Straipsnio pakeitimai:
 
 Vynui iš šviežių vynuogių ir kitiems fermentuotiems gėrimams taikomi akcizų tarifai:
 
-1) vynui ir kitiems fermentuotiems gėrimams, kurių faktinė tūrinė etilo alkoholio koncentracija (kitų fermentuotų gėrimų atveju – gauta tik fermentuojant) procentais yra ne didesnė kaip 8,5 procento, – 78 eurai už produkto hektolitrą;
+1) vynui ir kitiems fermentuotiems gėrimams, kurių faktinė tūrinė etilo alkoholio koncentracija (kitų fermentuotų gėrimų atveju – gauta tik fermentuojant) procentais yra ne didesnė kaip 8,5 procento, – 93 eurai už produkto hektolitrą;
 
-2) šio straipsnio 1 punkte nenurodytiems gėrimams – 181 euras už produkto hektolitrą.
+2) šio straipsnio 1 punkte nenurodytiems gėrimams – 199 eurai už produkto hektolitrą.
 
 Straipsnio pakeitimai:
 [Nr. XI-1633](../../pakeitimai/2011/XI-1633.md), 2011-11-08, Žin., 2011, Nr. 141-6614 (2011-11-22)
@@ -843,13 +857,14 @@ Straipsnio pakeitimai:
 
 Tarpiniams produktams taikomi tokie akcizų tarifai:
 
-1) tarpiniams produktams, kurių faktinė tūrinė alkoholio koncentracija procentais yra ne didesnė kaip 15 procentų, – 200 eurų už produkto hektolitrą;
+1) tarpiniams produktams, kurių faktinė tūrinė alkoholio koncentracija procentais yra ne didesnė kaip 15 procentų, – 216 eurų už produkto hektolitrą;
 
-2) tarpiniams produktams, kurių faktinė tūrinė alkoholio koncentracija procentais yra didesnė kaip 15 procentų, – 285 eurai už produkto hektolitrą.
+2) tarpiniams produktams, kurių faktinė tūrinė alkoholio koncentracija procentais yra didesnė kaip 15 procentų, – 308 eurai už produkto hektolitrą.
 
 Straipsnio pakeitimai:
 [Nr. XI-1633](../../pakeitimai/2011/XI-1633.md), 2011-11-08, Žin., 2011, Nr. 141-6614 (2011-11-22)
 [Nr. XII-457](../../pakeitimai/2013/XII-457.md), 2013-07-02, Žin., 2013, Nr. 76-3846 (2013-07-16)
+
 Straipsnio pakeitimai:
 [Nr. XII-1120](../../pakeitimai/2014/XII-1120.md), 2014-09-23, paskelbta TAR 2014-10-03, i. k. 2014-13632
 [Nr. XII-1358](../../pakeitimai/2014/XII-1358.md), 2014-11-25, paskelbta TAR 2014-12-03, i. k. 2014-18645
@@ -859,7 +874,7 @@ Straipsnio pakeitimai:
 
 26 straipsnis. Etilo alkoholiui taikomi akcizų tarifai
 
-1. Etilo alkoholiui taikomas 2 163 eurų už gryno etilo alkoholio hektolitrą akcizų tarifas.
+1. Etilo alkoholiui taikomas 2 310 eurų už gryno etilo alkoholio hektolitrą akcizų tarifas.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1120](../../pakeitimai/2014/XII-1120.md), 2014-09-23, paskelbta TAR 2014-10-03, i. k. 2014-13632
 [Nr. XII-1358](../../pakeitimai/2014/XII-1358.md), 2014-11-25, paskelbta TAR 2014-12-03, i. k. 2014-18645
@@ -932,7 +947,7 @@ APDOROTAS TABAKAS
 
 2. Cigaretėms taikomas toks akcizų tarifas:
 
-1) specifinis elementas – 74,3 euro;
+1) specifinis elementas – 79,6 euro;
 Straipsnio punkto pakeitimai:
 [Nr. XII-1358](../../pakeitimai/2014/XII-1358.md), 2014-11-25, paskelbta TAR 2014-12-03, i. k. 2014-18645
 [Nr. XII-2145](../../pakeitimai/2015/XII-2145.md), 2015-12-08, paskelbta TAR 2015-12-10, i. k. 2015-19628
@@ -943,7 +958,7 @@ Straipsnio punkto pakeitimai:
 
 2) vertybinis elementas – 25 procentai.
 
-3. Šio straipsnio 1 dalyje cigaretėms nustatytas kombinuotasis akcizų tarifas turi būti ne mažesnis kaip 122,5 euro už 1 000 cigarečių.
+3. Šio straipsnio 1 dalyje cigaretėms nustatytas kombinuotasis akcizų tarifas turi būti ne mažesnis kaip 130 eurų už 1 000 cigarečių.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1358](../../pakeitimai/2014/XII-1358.md), 2014-11-25, paskelbta TAR 2014-12-03, i. k. 2014-18645
 [Nr. XII-2145](../../pakeitimai/2015/XII-2145.md), 2015-12-08, paskelbta TAR 2015-12-10, i. k. 2015-19628
@@ -966,9 +981,9 @@ Straipsnio pakeitimai:
 
 31 straipsnis. Kitam apdorotam tabakui taikomi akcizų tarifai
 
-1. Cigarams ir cigarilėms taikomas 66 eurų už kilogramą produkto akcizų tarifas.
+1. Cigarams ir cigarilėms taikomas 79 eurų už kilogramą produkto akcizų tarifas.
 
-2. Rūkomajam tabakui taikomas 97 eurų už kilogramą produkto akcizų tarifas.
+2. Rūkomajam tabakui taikomas 104,6 euro už kilogramą produkto akcizų tarifas.
 
 Straipsnio pakeitimai:
 [Nr. XI-1185](../../pakeitimai/2010/XI-1185.md), 2010-11-30, Žin., 2010, Nr. 148-7560 (2010-12-18)
@@ -1133,7 +1148,7 @@ Straipsnio punkto pakeitimai:
 Straipsnio pakeitimai:
 [Nr. XI-1185](../../pakeitimai/2010/XI-1185.md), 2010-11-30, Žin., 2010, Nr. 148-7560 (2010-12-18)
 
-44 straipsnis. Energinių produktų, kuriems taikomos akcizų lengvatos, žymėjimas, tiekimas ir naudojimas
+44 straipsnis. Energinių produktų, kuriems taikomos akcizų lengvatos, žymėjimas ir kontrolė
 
 1. Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka žymimi:
 
@@ -1141,9 +1156,10 @@ Straipsnio pakeitimai:
 
 2) kiti energiniai produktai, kuriems taikomos akcizų lengvatos, Vyriausybės ar jos įgaliotos institucijos nustatytais atvejais.
 
-2. Šio straipsnio 1 dalyje, taip pat šio įstatymo 43 straipsnio 1 dalies 1 ir 2 punktuose nurodytų energinių produktų tiekimo tvarką nustato Vyriausybė ar jos įgaliota institucija.
+2. Energinių produktų, kuriems taikomos akcizų lengvatos, žymėjimo kontrolės tvarką nustato Lietuvos Respublikos energetikos ministerija kartu su Lietuvos Respublikos vidaus reikalų ministerija.
 
-3. Už energinių produktų žymėjimo ir (arba) tiekimo tvarkos nesilaikymą, taip pat tais atvejais, kai žymėti energiniai produktai panaudojami kaip degalai (variklių kuras) ir (arba) kaip šildymui skirtas kuras, tačiau kitaip negu tam tikslui, kuriam šiuos energinius produktus naudojant yra nustatyta akcizų lengvata, įstatymų nustatyta tvarka taikomos sankcijos.
+Straipsnio pakeitimai:
+[Nr. XIV-777](../../pakeitimai/2021/XIV-446.md), 2021-12-16, paskelbta TAR 2021-12-28, i. k. 2021-27358
 
 KETVIRTASIS SKIRSNIS
 ELEKTROS ENERGIJOS APMOKESTINIMAS
@@ -1165,7 +1181,10 @@ Straipsnio pakeitimai:
 
 46 straipsnis. Akcizų už elektros energiją mokėtojai
 
-Akcizų už elektros energiją mokėtojai yra asmenys, kuriems šio įstatymo 45 straipsnyje nustatytais pagrindais atsiranda prievolė mokėti akcizus. Asmenys akcizų už elektros energiją mokėtojais registruojami centrinio mokesčių administratoriaus nustatyta tvarka.
+Akcizų už elektros energiją mokėtojai yra asmenys, kuriems šio įstatymo 45 straipsnyje nustatytais pagrindais atsiranda prievolė mokėti akcizus.
+
+Straipsnio pakeitimai:
+[Nr. XIV-777](../../pakeitimai/2021/XIV-446.md), 2021-12-16, paskelbta TAR 2021-12-28, i. k. 2021-27358
 
 47 straipsnis. Elektros energijai taikomi akcizų tarifai
 
@@ -1436,14 +1455,15 @@ Akcizų už elektroninių cigarečių skystį mokėtojai yra registruoti akcizų
 
 2. Tais atvejais, kai akcizai už kaitinamojo tabako produktus ir elektroninių cigarečių skystį, kurie vadovaujantis šio straipsnio nuostatomis yra atleidžiami nuo akcizų, yra sumokėti, jie grąžinami centrinio mokesčių administratoriaus nustatyta tvarka.
 
+3. Nuo akcizų atleidžiami kaitinamojo tabako produktai, jeigu jie sunaikinti prižiūrint kompetentingai institucijai. Šios nuostatos įgyvendinamos centrinio mokesčių administratoriaus (dėl Valstybinės mokesčių inspekcijos kontroliuojamų prekių) ir Sąjungos muitinės kodekso, jį papildančių ir įgyvendinančių Europos Sąjungos teisės aktų (dėl muitinės kontroliuojamų prekių) nustatyta tvarka. Jeigu už sunaikintus kaitinamojo tabako produktus akcizai jau buvo sumokėti, akcizų suma įskaitoma arba grąžinama Mokesčių administravimo įstatymo nustatyta tvarka. Šios dalies nuostatos netaikomos sunaikintiems kaitinamojo tabako produktams, kurie pagaminti ar laikomi (įskaitant saugojimą) pažeidžiant teisės aktų reikalavimus arba yra neteisėtai atgabenti.
+Papildyta straipsnio dalimi:
+[Nr. XIV-777](../../pakeitimai/2021/XIV-446.md), 2021-12-16, paskelbta TAR 2021-12-28, i. k. 2021-27358
+
 65 straipsnis. Kaitinamojo tabako produktams ir elektroninių cigarečių skysčiui taikomi akcizų tarifai
 
-1. Kaitinamojo tabako produktams taikomas 45,6 euro už 1 000 vienetų kaitinamojo tabako produktų akcizų tarifas.
-TAR pastaba. Lietuvos Respublikos akcizų įstatymo 65 straipsnio 1 dalis (2019 m. gruodžio 5 d. redakcija) įsigaliojo 2020 m. kovo 1 d., prieštarauja Lietuvos Respublikos Konstitucijos 5 straipsnio 2 daliai, 70 straipsnio 1 daliai, konstituciniams teisinės valstybės, atsakingo valdymo principams.
-Straipsnio dalies pakeitimai:
-[Nr. KT67-N6/2021](../../pakeitimai/2021/XIV-724.md), 2021-05-13, paskelbta TAR 2022-07-01, i. k. 2022-14281
+1. Kaitinamojo tabako produktams taikomas 60,2 euro už 1 000 vienetų kaitinamojo tabako produktų akcizų tarifas.
 
-2. Elektroninių cigarečių skysčiui taikomas 0,15 euro už mililitrą skysčio akcizų tarifas.
+2. Elektroninių cigarečių skysčiui taikomas 0,19 euro už mililitrą skysčio akcizų tarifas.
 
 Straipsnio pakeitimai:
 [Nr. XIV-446](../../pakeitimai/2021/XIV-446.md), 2021-06-29, paskelbta TAR 2021-07-07, i. k. 2021-15450
@@ -1561,7 +1581,7 @@ Akcizų už neapdorotą tabaką mokėtojai yra asmenys, kurie gavo iš kitos val
 
 74 straipsnis. Neapdorotam tabakui taikomas akcizų tarifas
 
-Neapdorotam tabakui taikomas 97 eurų už kilogramą neapdoroto tabako akcizų tarifas.
+Neapdorotam tabakui taikomas 104,6 euro už kilogramą neapdoroto tabako akcizų tarifas.
 
 Straipsnio pakeitimai:
 [Nr. XIV-446](../../pakeitimai/2021/XIV-446.md), 2021-06-29, paskelbta TAR 2021-07-07, i. k. 2021-15450
@@ -1611,7 +1631,7 @@ Punkto pakeitimai:
 
 7. KN 1507–1518, 3824 90 97 pozicijose klasifikuojami produktai, jeigu jie skirti naudoti kaip variklių degalai arba kaip šildymui skirtas kuras.
 
-part_e914d3b663e3410aa111876cbdb2b19f_end
+part_9c85dc721b52479ab3420f8a3054cf1a_end
 
 Lietuvos Respublikos
 akcizų įstatymo
