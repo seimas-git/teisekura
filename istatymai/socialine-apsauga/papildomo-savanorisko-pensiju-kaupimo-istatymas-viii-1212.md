@@ -1124,8 +1124,10 @@ Priežiūros institucija atlieka šias funkcijas:
 
 3) stebi, analizuoja, tikrina ir kitaip prižiūri valdymo įmonių ir depozitoriumų veiklą;
 
-4) atlieka Reglamente (ES) 2019/2088 kompetentingai institucijai nustatytas funkcijas;
+4) atlieka Reglamente (ES) 2019/2088 ir Reglamente (ES) 2020/852 kompetentingai institucijai nustatytas funkcijas;
 Papildyta straipsnio punktu:
+[Nr. XIV-806](../../pakeitimai/2021/XIV-806.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27384
+Straipsnio punkto pakeitimai:
 [Nr. XIV-806](../../pakeitimai/2021/XIV-806.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27384
 
 5) atlieka kitas šiame ir kituose įstatymuose nustatytas funkcijas.
@@ -1216,7 +1218,7 @@ Papildyta straipsniu:
 
 6) nustatyta tvarka nevykdomi arba netinkamai vykdomi priežiūros institucijos pagal šio įstatymo 58 straipsnį duoti privalomi nurodymai;
 
-7) pažeidžiami Reglamente (ES) Nr. 1286/2014 ir Reglamente (ES) 2019/2088 nustatyti reikalavimai;
+7) pažeidžiami Reglamente (ES) Nr. 1286/2014, Reglamente (ES) 2019/2088 ir Reglamento (ES) 2020/852 5, 6 ir 7 straipsniuose nustatyti reikalavimai;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-806](../../pakeitimai/2021/XIV-806.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27384
 
@@ -1295,6 +1297,10 @@ priedas
 1. 2014 m. lapkričio 26 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 1286/2014 dėl mažmeninių investicinių produktų paketų ir draudimo principu pagrįstų investicinių produktų (MIPP ir DIP) pagrindinės informacijos dokumentų su paskutiniais pakeitimais, padarytais 2019 m. birželio 20 d. Europos Parlamento ir Tarybos reglamentu (ES) 2019/1156.
 
 2. 2019 m. lapkričio 27 d. Europos Parlamento ir Tarybos reglamentas (ES) 2019/2088 dėl su tvarumu susijusios informacijos atskleidimo finansinių paslaugų sektoriuje su paskutiniais pakeitimais, padarytais 2020 m. birželio 18 d. Europos Parlamento ir Tarybos reglamentu (ES) 2020/852.
+
+3. 2020 m. birželio 18 d. Europos Parlamento ir Tarybos reglamentas (ES) 2020/852 dėl sistemos tvariam investavimui palengvinti sukūrimo, kuriuo iš dalies keičiamas Reglamentas (ES) 2019/2088.
+Papildyta punktu:
+[Nr. XIV-806](../../pakeitimai/2021/XIV-806.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27384
 
 Priedo pakeitimai:
 [Nr. XIII-2657](../../pakeitimai/2019/XIII-2657.md), 2019-12-12, paskelbta TAR 2019-12-20, i. k. 2019-20831
