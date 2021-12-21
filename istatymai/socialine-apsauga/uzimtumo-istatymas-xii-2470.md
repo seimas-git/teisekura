@@ -257,7 +257,9 @@ Užimtu yra laikomas asmuo, kuris vykdo šią neatlygintiną veiklą:
 
 10 straipsnis. Savanoriška praktika
 
-1. Asmenys iki 29 metų turi teisę sudaryti savanoriškos praktikos sutartis su įmonėmis, įstaigomis, organizacijomis ar kitomis organizacinėmis struktūromis (toliau – įmonė), kuriose atliekama savanoriška praktika.
+1. Asmenys turi teisę sudaryti savanoriškos praktikos sutartis su įmonėmis, įstaigomis, organizacijomis ar kitomis organizacinėmis struktūromis (toliau – įmonė), kuriose atliekama savanoriška praktika.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-811](../../pakeitimai/2021/XIV-811.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27389
 
 2. Jaunesni kaip 18 metų asmenys turi teisę sudaryti savanoriškos praktikos sutartį, jeigu tam neprieštarauja vaiko atstovas pagal įstatymą.
 
@@ -2073,3 +2075,8 @@ Lietuvos Respublikos užimtumo įstatymo Nr. XII-2470 5-1, 25, 35, 41, 42, 43 ir
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-379](../../pakeitimai/2021/XIV-351.md), 2021-06-08, paskelbta TAR 2021-06-14, i. k. 2021-13523
 Lietuvos Respublikos užimtumo įstatymo Nr. XII-2470 56 ir 57 straipsnių pakeitimo įstatymas
+
+26.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-811](../../pakeitimai/2021/XIV-811.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27389
+Lietuvos Respublikos užimtumo įstatymo Nr. XII-2470 10 straipsnio pakeitimo įstatymas
