@@ -999,8 +999,6 @@ Straipsnio dalies pakeitimai:
 
 47 straipsnis. Pagrindinės informacijos investuotojams dokumentas
 
-1. Valdymo įmonė ir investicinė bendrovė-valdytoja parengia kiekvieno savo valdomo kolektyvinio investavimo subjekto pagrindinės informacijos investuotojams dokumentą. Rengiant ir teikiant pagrindinės informacijos investuotojams dokumentą, vadovaujamasi Kolektyvinio investavimo subjektų įstatyme arba Reglamente (ES) Nr. 1286/2014 nustatytais reikalavimais.
-1 dalies redakcija nuo 2022-01-01:
 1. Valdymo įmonė ir investicinė bendrovė-valdytoja parengia kiekvieno savo valdomo kolektyvinio investavimo subjekto pagrindinės informacijos investuotojams dokumentą. Rengiant ir teikiant pagrindinės informacijos investuotojams dokumentą, laikomasi Reglamente (ES) Nr. 1286/2014 nustatytų reikalavimų.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2656](../../pakeitimai/2019/XIII-2656.md), 2019-12-12, paskelbta TAR 2019-12-20, i. k. 2019-20828
@@ -1031,9 +1029,9 @@ Straipsnio dalies pakeitimai:
 
 501 straipsnis. Su tvarumu susijusios informacijos teikimo investuotojams tvarka
 
-Prieš pradedant investuoti valdymo įmonė investuotojams turi pateikti informaciją, nurodytą Reglamente (ES) 2019/2088.
+Prieš pradedant investuoti valdymo įmonė investuotojams turi pateikti informaciją, nurodytą Reglamente (ES) 2019/2088 ir Reglamento (ES) 2020/852 5, 6 ir 7 straipsniuose.
 
-Papildyta straipsniu:
+Straipsnio pakeitimai:
 [Nr. XIV-803](../../pakeitimai/2021/XIV-803.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27381
 
 IV SKYRIUS
@@ -1077,9 +1075,11 @@ VALDYMO ĮMONIŲ IR KOLEKTYVINIO INVESTAVIMO SUBJEKTŲ AUDITAS IR METŲ IR PUSME
 
 4) veiklos apžvalga;
 
-41) informacija, nurodyta Reglamente (ES) 2019/2088;
-TAR pastaba. 52 straipsnio 2 dalies 41 punkto nuostatos taikomos rengiant 2021 metų informuotiesiems investuotojams skirtų kolektyvinio investavimo subjektų metų veiklos ataskaitas.
+41) informacija, nurodyta Reglamente (ES) 2019/2088 ir Reglamento (ES) 2020/852 5, 6 ir 7 straipsniuose;
+TAR pastaba. 52 straipsnio 2 dalies 41 punkto nuostatos taikomos rengiant 2022 ir vėlesnių metų informuotiesiems investuotojams skirtų kolektyvinio investavimo subjektų metų veiklos ataskaitas.
 Papildyta straipsnio punktu:
+[Nr. XIV-803](../../pakeitimai/2021/XIV-803.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27381
+Straipsnio punkto pakeitimai:
 [Nr. XIV-803](../../pakeitimai/2021/XIV-803.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27381
 
 5) kita svarbi informacija, iš kurios investuotojai galėtų daryti pagrįstas išvadas dėl investicinio fondo veiklos ir jos rezultatų.
@@ -1090,9 +1090,11 @@ Papildyta straipsnio punktu:
 
 2) metinis pranešimas;
 
-21) informacija, nurodyta Reglamente (ES) 2019/2088;
-TAR pastaba. 52 straipsnio 3 dalies 21 punkto nuostatos taikomos rengiant 2021 metų informuotiesiems investuotojams skirtų kolektyvinio investavimo subjektų metų veiklos ataskaitas.
+21) informacija, nurodyta Reglamente (ES) 2019/2088 ir Reglamento (ES) 2020/852 5, 6 ir 7 straipsniuose;
+TAR pastaba. 52 straipsnio 3 dalies 21 punkto nuostatos taikomos rengiant 2022 ir vėlesnių metų informuotiesiems investuotojams skirtų kolektyvinio investavimo subjektų metų veiklos ataskaitas.
 Papildyta straipsnio punktu:
+[Nr. XIV-803](../../pakeitimai/2021/XIV-803.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27381
+Straipsnio punkto pakeitimai:
 [Nr. XIV-803](../../pakeitimai/2021/XIV-803.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27381
 
 3) kita svarbi informacija, iš kurios investuotojai galėtų daryti pagrįstas išvadas dėl investicinės bendrovės veiklos ir jos rezultatų.
@@ -1255,7 +1257,7 @@ VALDYMO ĮMONIŲ IR KOLEKTYVINIO INVESTAVIMO SUBJEKTŲ VEIKLOS PRIEŽIŪRA
 
 3) tikrina kolektyvinio investavimo subjekto turto saugotojų veiklą;
 
-4) atlieka kitas šiame įstatyme, kituose Lietuvos Respublikos teisės aktuose ir Reglamente (ES) 2019/2088 kompetentingai institucijai nustatytas funkcijas.
+4) atlieka kitas šiame įstatyme, kituose Lietuvos Respublikos teisės aktuose, Reglamente (ES) 2019/2088 ir Reglamente (ES) 2020/852 kompetentingai institucijai nustatytas funkcijas.
 Straipsnio punkto pakeitimai:
 [Nr. XIV-803](../../pakeitimai/2021/XIV-803.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27381
 
@@ -1336,7 +1338,7 @@ ATSAKOMYBĖ UŽ ŠIO ĮSTATYMO PAŽEIDIMUS
 
 6) nevykdomi arba netinkamai vykdomi priežiūros institucijos pagal šio įstatymo 63 straipsnį duoti privalomi nurodymai;
 
-7) pažeidžiami Reglamente (ES) Nr. 1286/2014 ir Reglamente (ES) 2019/2088 nustatyti reikalavimai;
+7) pažeidžiami Reglamente (ES) Nr. 1286/2014, Reglamente (ES) 2019/2088 ir Reglamento (ES) 2020/852 5, 6 ir 7 straipsniuose nustatyti reikalavimai;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-803](../../pakeitimai/2021/XIV-803.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27381
 
@@ -1398,6 +1400,10 @@ priedas
 2. 2014 m. lapkričio 26 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 1286/2014 dėl mažmeninių investicinių produktų paketų ir draudimo principu pagrįstų investicinių produktų (MIPP ir DIP) pagrindinės informacijos dokumentų su paskutiniais pakeitimais, padarytais 2019 m. birželio 20 d. Europos Parlamento ir Tarybos reglamentu (ES) 2019/1156.
 
 3. 2019 m. lapkričio 27 d. Europos Parlamento ir Tarybos reglamentas (ES) 2019/2088 dėl su tvarumu susijusios informacijos atskleidimo finansinių paslaugų sektoriuje su paskutiniais pakeitimais, padarytais 2020 m. birželio 18 d. Europos Parlamento ir Tarybos reglamentu (ES) 2020/852.
+
+4. 2020 m. birželio 18 d. Europos Parlamento ir Tarybos reglamentas (ES) 2020/852 dėl sistemos tvariam investavimui palengvinti sukūrimo, kuriuo iš dalies keičiamas Reglamentas (ES) 2019/2088.
+Papildyta punktu:
+[Nr. XIV-803](../../pakeitimai/2021/XIV-803.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27381
 
 Priedo pakeitimai:
 [Nr. XIV-803](../../pakeitimai/2021/XIV-803.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27381
