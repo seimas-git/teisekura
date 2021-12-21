@@ -938,6 +938,9 @@ Straipsnio dalies pakeitimai:
 2) jeigu nėra pareigų, į kurias valstybės tarnautojas gali būti perkeltas Valstybės ir tarnybos paslapčių įstatymo nustatyta tvarka jam uždraudus dirbti ar susipažinti su įslaptinta informacija, arba valstybės tarnautojas nesutinka būti perkeltas į kitas pareigas. Šiuo atveju valstybės tarnautojas nušalinamas Valstybės ir tarnybos paslapčių įstatymo nustatyta tvarka atliekamo patikrinimo laikotarpiui;
 
 3) jeigu šio straipsnio 3 dalyje nurodyti asmenys gauna informacijos, kad valstybės tarnautojas įtariamas ar kaltinamas padaręs tyčinį sunkų arba labai sunkų nusikaltimą arba įtariamas ar kaltinamas padaręs nusikaltimą arba baudžiamąjį nusižengimą valstybės tarnybai ar viešiesiems interesams. Šiuo atveju valstybės tarnautojas nušalinamas iki baudžiamojo proceso pabaigos;
+TAR pastaba. Pripažinti, kad Lietuvos Respublikos valstybės tarnybos įstatymo (2018 m. birželio 29 d. redakcija, TAR, 2018-07-16, Nr. 12037) 40 straipsnio 1 dalies 3 punktas tiek, kiek pagal jį asmenys, priimantys sprendimą dėl valstybės tarnautojo nušalinimo nuo pareigų, gavę informacijos, kad valstybės tarnautojas įtariamas ar kaltinamas padaręs tyčinį sunkų arba labai sunkų nusikaltimą arba įtariamas ar kaltinamas padaręs nusikaltimą arba baudžiamąjį nusižengimą valstybės tarnybai ar viešiesiems interesams, visais atvejais privalo nušalinti tokį valstybės tarnautoją nuo pareigų, taip pat visais atvejais privalo nušalinti jį nuo pareigų iki baudžiamojo proceso pabaigos, prieštarauja Lietuvos Respublikos Konstitucijos 33 straipsnio 1 dalies nuostatai „piliečiai turi teisę <...> lygiomis sąlygomis stoti į Lietuvos Respublikos valstybinę tarnybą“, 48 straipsnio 1 dalies nuostatai „kiekvienas žmogus gali laisvai pasirinkti darbą“, konstituciniam teisinės valstybės principui.
+Straipsnio punkto pakeitimai:
+[Nr. KT201-A-N15/2021](../../pakeitimai/2021/KT201-A-N15_2021.md), 2021-12-22, paskelbta TAR 2021-12-22, i. k. 2021-26640
 
 4) kitų įstatymų nustatytų subjektų sprendimu šių įstatymų nustatytomis sąlygomis ir tvarka.
 
@@ -956,6 +959,9 @@ Straipsnio dalies pakeitimai:
 1. Nušalinimo terminui pasibaigus, valstybės tarnautojas grąžinamas į eitas pareigas, jeigu po nušalinimo nėra pagrindo atleisti jį iš pareigų.
 
 2. Už nušalinimo laikotarpį valstybės tarnautojui darbo užmokestis nemokamas. Valstybės tarnautojas, nuo tarnybos nušalintas nepagrįstai ar nepasitvirtinus aplinkybėms, lėmusioms nušalinimą, grąžinamas į eitas pareigas ir per 10 darbo dienų, kai valstybės tarnautojas vėl pradėjo eiti pareigas, jam išmokamas darbo užmokestis už laikotarpį, kurį jis buvo nušalintas nuo tarnybos, taip pat delspinigiai, kurių dydį tvirtina Lietuvos Respublikos socialinės apsaugos ir darbo ministras. Delspinigiai nemokami, jeigu valstybės tarnautojui žala atlyginta kitų įstatymų nustatyta tvarka. Delspinigių dydį socialinės apsaugos ir darbo ministras tvirtina kiekvienais metais iki vasario 1 dienos, atsižvelgdamas į Lietuvos statistikos departamento paskelbtą vartotojų kainų indeksą per praėjusius kalendorinius metus (lygindamas praėjusių metų gruodžio mėnesį su užpraeitų metų gruodžio mėnesiu).
+TAR pastaba. Pripažinti, kad Lietuvos Respublikos valstybės tarnybos įstatymo (2018 m. birželio 29 d. redakcija, TAR, 2018-07-16, Nr. 12037) 41 straipsnio 2 dalis tiek, kiek pagal ją sudarytos prielaidos neapibrėžtą, taigi ir ilgą, laiką nemokėti darbo užmokesčio pagal šio įstatymo 40 straipsnio 1 dalies 3 punktą nuo pareigų nušalintam valstybės tarnautojui, prieštarauja Lietuvos Respublikos Konstitucijos 48 straipsnio 1 dalies nuostatai „kiekvienas žmogus <...> turi teisę <...> gauti teisingą apmokėjimą už darbą“, konstituciniam teisinės valstybės principui.
+Straipsnio dalies pakeitimai:
+[Nr. KT201-A-N15/2021](../../pakeitimai/2021/KT201-A-N15_2021.md), 2021-12-22, paskelbta TAR 2021-12-22, i. k. 2021-26640
 
 3. Sprendimą nušalinti valstybės tarnautoją nuo pareigų priėmusio subjekto reikalavimu nušalintas valstybės tarnautojas grąžina valstybės tarnautojo pažymėjimą, visas jam patikėtas su jo pareigų vykdymu susijusias priemones ir jo žinioje esančius dokumentus.
 
@@ -2317,3 +2323,8 @@ Lietuvos Respublikos valstybės tarnybos įstatymo Nr. VIII-1316 2, 10, 49 strai
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-619](../../pakeitimai/2021/XIV-619.md), 2021-11-11, paskelbta TAR 2021-11-12, i. k. 2021-23537
 Lietuvos Respublikos valstybės tarnybos įstatymo Nr. VIII-1316 5, 21, 49 straipsnių ir 1 priedo pakeitimo įstatymas
+
+39.
+Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
+[Nr. KT201-A-N15/2021](../../pakeitimai/2021/KT201-A-N15_2021.md), 2021-12-22, paskelbta TAR 2021-12-22, i. k. 2021-26640
+Dėl Lietuvos Respublikos valstybės tarnybos įstatymo (2018 m. birželio 29 d. redakcija) 40 straipsnio 1 dalies 3 punkto, 41 straipsnio 2 dalies atitikties Lietuvos Respublikos Konstitucijai
