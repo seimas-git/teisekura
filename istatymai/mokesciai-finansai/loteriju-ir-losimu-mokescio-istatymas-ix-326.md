@@ -46,9 +46,10 @@ Straipsnio pakeitimai:
 Pakeistas straipsnio pavadinimas:
 [Nr. XIV-799](../../pakeitimai/2021/XIV-581.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27377
 
-1. Organizuojant loterijas, loterijų ir lošimų mokesčio bazei taikomas 13 procentų mokesčio tarifas.
+1. Organizuojant loterijas, loterijų ir lošimų mokesčio bazei taikomas 18 procentų mokesčio tarifas.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-602](../../pakeitimai/2021/XIV-581.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23523
+[Nr. XIV-799](../../pakeitimai/2021/XIV-581.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27377
 
 2. Organizuojant lošimus lošimo automatais, stalo lošimus, bingą, totalizatorių, lažybas ir nuotolinius lošimus, loterijų ir lošimų mokesčio bazei taikomas 20 procentų mokesčio tarifas.
 TAR pastaba. Nuostata, kad Lietuvos Respublikos loterijų ir lošimų mokesčio įstatymo 5 straipsnio (2019 m. gruodžio 10 d. redakcija) 2, 2-1, 3 dalys įsigaliojo 2020 m. sausio 1 d., prieštarauja Lietuvos Respublikos Konstitucijos 5 straipsnio 2 daliai, 70 straipsnio 1 daliai, konstituciniams teisinės valstybės, atsakingo valdymo principams.
