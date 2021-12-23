@@ -589,7 +589,9 @@ KOORDINATORIAUS SKYRIMAS, FUNKCIJOS IR PRIEŽIŪROS INSTITUCIJŲ BENDRADARBIAVIM
 
 3. Lietuvos Respublikos priežiūros institucija turi teisę taikyti priemones, užtikrinančias tinkamą papildomą prižiūrimų finansų konglomerato įmonių priežiūrą, įskaitant teisę pareikalauti įsteigti finansų kontroliuojančiąją bendrovę, kaip ši sąvoka apibrėžta Lietuvos Respublikos finansų įstaigų įstatyme, arba mišrios veiklos finansų kontroliuojančiąją įmonę, kurios buveinė būtų valstybėje narėje, ir šį įstatymą taikyti tokios įmonės vadovaujamoms prižiūrimoms finansų konglomerato įmonėms. Šios priemonės gali būti taikomos, jeigu joms pritaria koordinatorius, pasikonsultavęs su kitomis kompetentingomis institucijomis.
 
-4. Lietuvos Respublikos priežiūros institucija užtikrina, kad šio straipsnio 3 dalyje nurodytos priemonės padės pasiekti papildomos priežiūros tikslus, ir apie šias priemones praneša kitoms priežiūros institucijoms ir Europos Komisijai.
+4. Lietuvos Respublikos priežiūros institucija užtikrina, kad šio straipsnio 3 dalyje nurodytos priemonės padės pasiekti papildomos priežiūros tikslus, ir apie šias priemones praneša kitoms priežiūros institucijoms, Europos bankininkystės institucijai ir Europos Komisijai.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-830](../../pakeitimai/2021/XIV-830.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27722
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
@@ -602,7 +604,9 @@ priedas
 
 ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
-1. 2002 m. gruodžio 16 d. Europos Parlamento ir Tarybos direktyva 2002/87/EB dėl finansiniam konglomeratui priklausančių kredito įstaigų, draudimo įmonių ir investicinių firmų papildomos priežiūros ir iš dalies keičianti Tarybos direktyvas 73/239/EEB, 79/267/EEB, 92/49/EEB, 92/96/EEB, 93/6/EEB ir 93/22/EEB bei Europos Parlamento ir Tarybos direktyvas 98/78/EB bei 2000/12/EB, su paskutiniais pakeitimais, padarytais 2011 m. lapkričio 16 d. Europos Parlamento ir Tarybos direktyva 2011/89/ES.
+1. 2002 m. gruodžio 16 d. Europos Parlamento ir Tarybos direktyva 2002/87/EB dėl finansiniam konglomeratui priklausančių kredito įstaigų, draudimo įmonių ir investicinių firmų papildomos priežiūros ir iš dalies keičianti Tarybos direktyvas 73/239/EEB, 79/267/EEB, 92/49/EEB, 92/96/EEB, 93/6/EEB ir 93/22/EEB bei Europos Parlamento ir Tarybos direktyvas 98/78/EB bei 2000/12/EB, su paskutiniais pakeitimais, padarytais 2019 m. lapkričio 27 d. Europos Parlamento ir Tarybos direktyva (ES) 2019/2034.
+Punkto pakeitimai:
+[Nr. XIV-830](../../pakeitimai/2021/XIV-830.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27722
 
 2. 2013 m. birželio 26 d. Europos Parlamento ir Tarybos direktyva 2013/36/ES dėl galimybės verstis kredito įstaigų veikla ir dėl riziką ribojančios kredito įstaigų ir investicinių įmonių priežiūros, kuria iš dalies keičiama Direktyva 2002/87/EB ir panaikinamos direktyvos 2006/48/EB bei 2006/49/EB, su paskutiniais pakeitimais, padarytais 2019 m. gegužės 20 d. Europos Parlamento ir Tarybos direktyva (ES) 2019/878.
 
@@ -640,3 +644,8 @@ Lietuvos Respublikos įmonių, priklausančių finansų konglomeratui, papildomo
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-768](../../pakeitimai/2021/XIV-768.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26897
 Lietuvos Respublikos įmonių, priklausančių finansų konglomeratui, papildomos priežiūros įstatymo Nr. IX-2387 1, 2, 12 straipsnių, priedo pakeitimo ir Įstatymo papildymo antruoju-1 skirsniu įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-830](../../pakeitimai/2021/XIV-830.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27722
+Lietuvos Respublikos įmonių, priklausančių finansų konglomeratui, papildomos priežiūros įstatymo Nr. IX-2387 19 straipsnio ir priedo pakeitimo įstatymas
