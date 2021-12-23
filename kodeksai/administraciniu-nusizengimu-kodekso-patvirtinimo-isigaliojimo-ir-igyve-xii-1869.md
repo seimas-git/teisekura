@@ -1551,6 +1551,17 @@ Papildyta straipsnio dalimi:
 Straipsnio pakeitimai:
 [Nr. XIII-2830](../pakeitimai/2020/XIII-2830.md), 2020-03-31, paskelbta TAR 2020-04-02, i. k. 2020-06899
 
+961 straipsnis. Lietuvos Respublikos užimtumo įstatyme nustatytų skaidriai dirbančių asmenų identifikavimo reikalavimų pažeidimas
+
+1. Lietuvos Respublikos užimtumo įstatyme nustatytų skaidriai dirbančių asmenų identifikavimo reikalavimų pažeidimas
+užtraukia baudą darbdaviams ar kitiems atsakingiems asmenims, taip pat įmonės Lietuvos Respublikoje, priimančios užsieniečius laikinai dirbti, vadovui ar jo įgaliotam asmeniui nuo penkių šimtų iki vieno tūkstančio vieno šimto eurų.
+
+2. Šio straipsnio 1 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
+užtraukia baudą darbdaviams ar kitiems atsakingiems asmenims, taip pat įmonės Lietuvos Respublikoje, priimančios užsieniečius laikinai dirbti, vadovui ar jo įgaliotam asmeniui nuo vieno tūkstančio vieno šimto iki dviejų tūkstančių penkių šimtų penkiasdešimt eurų.
+
+Papildyta straipsniu:
+[Nr. XIV-860](../pakeitimai/2021/XIV-860.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27755
+
 97 straipsnis. Nelaimingo atsitikimo darbe nuslėpimas, nustatytos pranešimo ir ištyrimo tvarkos pažeidimas
 
 1. Pranešimo apie nelaimingus atsitikimus darbe ar profesines ligas arba nelaimingų atsitikimų darbe ir profesinių ligų ištyrimo tvarkos pažeidimas
@@ -6385,6 +6396,17 @@ užtraukia baudą nuo vieno šimto keturiasdešimt iki šešių šimtų eurų.
 6. Šio straipsnio 5 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
 užtraukia baudą nuo trijų šimtų iki vieno tūkstančio keturių šimtų penkiasdešimt eurų.
 
+3621 straipsnis. Lietuvos Respublikos statybos įstatyme nustatytų statybvietėje esančių asmenų identifikavimo reikalavimų pažeidimas
+
+1. Lietuvos Respublikos statybos įstatyme nustatytų statybvietėje esančių asmenų identifikavimo reikalavimų pažeidimas
+užtraukia baudą statybvietėje esantiems darbuotojams, kitiems statybvietėje esantiems asmenims nuo penkiasdešimt iki vieno šimto penkiasdešimt eurų, rangovams ar statytojams (užsakovams) fiziniams asmenims, savarankiškai dirbantiems asmenims – nuo penkių šimtų iki vieno tūkstančio vieno šimto eurų ir rangovų ar statytojų (užsakovų) juridinių asmenų vadovams ar kitiems atsakingiems asmenims – nuo vieno tūkstančio vieno šimto iki dviejų tūkstančių penkių šimtų penkiasdešimt eurų.
+
+2. Šio straipsnio 1 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
+užtraukia baudą statybvietėje esantiems darbuotojams, kitiems statybvietėje esantiems asmenims nuo vieno šimto penkiasdešimt iki dviejų šimtų penkiasdešimt eurų, rangovams ar statytojams (užsakovams) fiziniams asmenims, savarankiškai dirbantiems asmenims – nuo vieno tūkstančio vieno šimto iki dviejų tūkstančių penkių šimtų penkiasdešimt eurų ir rangovų ar statytojų (užsakovų) juridinių asmenų vadovams ar kitiems atsakingiems asmenims – nuo keturių tūkstančių iki šešių tūkstančių eurų.
+
+Papildyta straipsniu:
+[Nr. XIV-860](../pakeitimai/2021/XIV-860.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27755
+
 363 straipsnis. Statinio projektavimas, vadovavimas statinio projekto rengimui, statinio projekto ar statinio ekspertizės atlikimas, vadovavimas statinio projekto ar statinio ekspertizei, statinio statyba, vadovavimas statinio statybai, statinio statybos techninės priežiūros atlikimas neturint teisės verstis šia veikla, neapsidraudus ar neapdraustam privalomuoju civilinės atsakomybės draudimu
 
 Statinio projektavimas, vadovavimas rengiant statinio projektą, statinio projekto ar statinio ekspertizės atlikimas, vadovavimas atliekant statinio projekto ar statinio ekspertizę, statinio statyba ar vadovavimas statinio statybai, statinio statybos techninės priežiūros atlikimas neturint teisės verstis šia veikla, neapsidraudus ar neapdraustam privalomuoju civilinės atsakomybės draudimu
@@ -9848,7 +9870,7 @@ Straipsnio punkto pakeitimai:
 [Nr. XIII-1110](../pakeitimai/2018/XIII-1110.md), 2018-04-19, paskelbta TAR 2018-04-27, i. k. 2018-06748
 [Nr. XIV-297](../pakeitimai/2021/XIV-201.md), 2021-05-13, paskelbta TAR 2021-05-27, i. k. 2021-11768
 
-58) Valstybinės darbo inspekcijos prie Socialinės apsaugos ir darbo ministerijos – dėl šio kodekso 471 straipsnyje, 72 straipsnio 3 dalyje, 95, 96, 97, 98, 981, 99, 100, 101, 102, 103, 104, 105, 106, 127, 150, 224 straipsniuose, 234 straipsnio 4 dalyje, 308 straipsnio 1, 2, 11, 16, 19, 20, 21, 22 dalyse, 3081 straipsnio 4, 6, 7 dalyse, 454 straipsnio 7 dalyje, 455, 505, 507 straipsniuose, 542 straipsnio 2, 3 dalyse numatytų administracinių nusižengimų;
+58) Valstybinės darbo inspekcijos prie Socialinės apsaugos ir darbo ministerijos – dėl šio kodekso 471 straipsnyje, 72 straipsnio 3 dalyje, 95, 96, 961, 97, 98, 981, 99, 100, 101, 102, 103, 104, 105, 106, 127, 150, 224 straipsniuose, 234 straipsnio 4 dalyje, 308 straipsnio 1, 2, 11, 16, 19, 20, 21, 22 dalyse, 3081 straipsnio 4, 6, 7 dalyse, 3621 straipsnyje, 454 straipsnio 7 dalyje, 455, 505, 507 straipsniuose, 542 straipsnio 2, 3 dalyse numatytų administracinių nusižengimų;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-383](../pakeitimai/2017/XIII-383.md), 2017-05-25, paskelbta TAR 2017-06-02, i. k. 2017-09474
 [Nr. XIII-1110](../pakeitimai/2018/XIII-1110.md), 2018-04-19, paskelbta TAR 2018-04-27, i. k. 2018-06748
@@ -9858,6 +9880,7 @@ Straipsnio punkto pakeitimai:
 [Nr. XIII-2804](../pakeitimai/2020/XIII-2800.md), 2020-01-28, paskelbta TAR 2020-02-07, i. k. 2020-02855
 [Nr. XIII-2476](../pakeitimai/2020/XIII-2476.md), 2019-10-10, paskelbta TAR 2019-10-17, i. k. 2019-16487
 [Nr. XIII-2870](../pakeitimai/2020/XIII-2476.md), 2020-04-28, paskelbta TAR 2020-04-30, i. k. 2020-09208
+[Nr. XIV-860](../pakeitimai/2021/XIV-860.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27755
 
 59) Valstybės dokumentų technologinės apsaugos tarnybos prie Finansų ministerijos – dėl šio kodekso 505, 507, 550, 551 straipsniuose numatytų administracinių nusižengimų;
 
@@ -9892,7 +9915,7 @@ Straipsnio punkto pakeitimai:
 
 65) Valstybinės ligonių kasos prie Sveikatos apsaugos ministerijos ir teritorinių ligonių kasų – dėl šio kodekso 56, 57, 58, 505, 507 straipsniuose numatytų administracinių nusižengimų;
 
-66) Valstybinės mokesčių inspekcijos – dėl šio kodekso 93, 95, 99, 127, 132, 137, 143, 150, 151, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 170, 172, 173, 174, 176, 180, 187, 188, 1881, 189, 190, 191, 192, 194, 1981, 205, 207 straipsniuose, 209 straipsnio 1, 2, 3, 4, 5, 6, 7, 8 dalyse, 214, 224, 431, 449, 4491, 450, 505, 507, 546 straipsniuose numatytų administracinių nusižengimų;
+66) Valstybinės mokesčių inspekcijos – dėl šio kodekso 93, 95, 961, 99, 127, 132, 137, 143, 150, 151, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 170, 172, 173, 174, 176, 180, 187, 188, 1881, 189, 190, 191, 192, 194, 1981, 205, 207 straipsniuose, 209 straipsnio 1, 2, 3, 4, 5, 6, 7, 8 dalyse, 214, 224, 3621, 431, 449, 4491, 450, 505, 507, 546 straipsniuose numatytų administracinių nusižengimų;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-1835](../pakeitimai/2018/XIII-1184.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21857
 [Nr. XIII-2445](../pakeitimai/2019/XIII-2027.md), 2019-09-26, paskelbta TAR 2019-10-14, i. k. 2019-16284
@@ -9900,6 +9923,7 @@ Straipsnio punkto pakeitimai:
 [Nr. XIII-2587](../pakeitimai/2019/XIII-2587.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20556
 [Nr. XIII-3219](../pakeitimai/2020/XIII-3219.md), 2020-06-30, paskelbta TAR 2020-07-15, i. k. 2020-15755
 [Nr. XIV-412](../pakeitimai/2021/XIV-201.md), 2021-06-17, paskelbta TAR 2021-07-02, i. k. 2021-15166
+[Nr. XIV-860](../pakeitimai/2021/XIV-860.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27755
 
 67) Valstybinės teritorijų planavimo ir statybos inspekcijos prie Aplinkos ministerijos – dėl šio kodekso 350, 351, 352, 353, 354, 355, 356, 3561, 3562, 357, 3571, 358, 361, 362, 363, 364, 3641, 505, 507 straipsniuose numatytų administracinių nusižengimų;
 Straipsnio punkto pakeitimai:
@@ -12615,3 +12639,8 @@ Lietuvos Respublikos administracinių nusižengimų kodekso 573 ir 589 straipsni
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-914](../pakeitimai/2022/XIV-914.md), 2022-01-20, paskelbta TAR 2022-01-28, i. k. 2022-01358
 Lietuvos Respublikos administracinių nusižengimų kodekso 602, 683 straipsnių ir priedo pakeitimo įstatymas
+
+156.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-860](../pakeitimai/2021/XIV-860.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27755
+Lietuvos Respublikos administracinių nusižengimų kodekso papildymo 362-1 straipsniu ir 589 straipsnio pakeitimo įstatymo Nr. XIV-464 pakeitimo įstatymas
