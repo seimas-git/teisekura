@@ -311,11 +311,15 @@ Vilnius
 11 straipsnis. Atskaitomybė
 
 1. Vyriausybė, pasibaigus biudžetiniams metams teikdama Seimui nacionalinį finansinių ataskaitų rinkinį, kartu pateikia Finansų ministerijos nustatyta tvarka parengtą informaciją apie valstybės skolą.
-TAR pastaba. 11 straipsnio 1 dalis galioja iki 2021 m. gruodžio 31 d. Ataskaitų rinkiniams, rengiamiems už iki 2022 metų prasidedančius ataskaitinius laikotarpius, taikomos 11 straipsnio 1 dalies nuostatos.
+TAR pastaba. 11 straipsnio 1 dalis galioja iki 2022 m. gruodžio 31 d. Ataskaitų rinkiniams, rengiamiems už iki 2023 metų prasidedančius ataskaitinius laikotarpius, taikomos 11 straipsnio 1 dalies nuostatos.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-845](../../pakeitimai/2021/XIV-845.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27744
 
 2. Informacija apie valstybės skolą teikiama metiniame nacionaliniame finansinių ataskaitų rinkinyje Viešojo sektoriaus atskaitomybės įstatymo nustatyta tvarka.
-TAR pastaba. 11 straipsnio 2 dalis įsigalioja 2022 m. sausio 1 d.
-11 straipsnio 2 dalies nuostatos taikomos rengiant 2022 metų ir vėliau prasidedančių ataskaitinių laikotarpių metinių nacionalinių finansinių ataskaitų rinkinius.
+TAR pastaba. 11 straipsnio 2 dalis įsigalioja 2023 m. sausio 1 d.
+11 straipsnio 2 dalies nuostatos taikomos rengiant 2023 metų ir vėliau prasidedančių ataskaitinių laikotarpių metinių nacionalinių finansinių ataskaitų rinkinius.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-845](../../pakeitimai/2021/XIV-845.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27744
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
@@ -469,3 +473,8 @@ Lietuvos Respublikos valstybės skolos įstatymo Nr. I-1508 4 straipsnio pakeiti
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3031](../../pakeitimai/2020/XIII-3031.md), 2020-06-09, paskelbta TAR 2020-06-19, i. k. 2020-13469
 Lietuvos Respublikos valstybės skolos įstatymo Nr. I-1508 pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-845](../../pakeitimai/2021/XIV-845.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27744
+Lietuvos Respublikos valstybės skolos įstatymo Nr. I-1508 pakeitimo įstatymo Nr. XIII-3031 2 straipsnio pakeitimo įstatymas
