@@ -1803,7 +1803,9 @@ Skyriaus numeracijos pakeitimas:
 
 1. Šio įstatymo II ir III skyrių nuostatos taikomos sprendimams dėl laisvės atėmimo bausmės, kurie priimti po 2011 m. gruodžio 5 d. Tais atvejais, kai sprendimas dėl laisvės atėmimo bausmės priimtas iki 2011 m. gruodžio 5 d., taikomos Lietuvos Respublikos baudžiamojo proceso kodekso 365 straipsnio ir atitinkamos tarptautinių sutarčių nuostatos.
 
-2. Informaciją apie Lietuvos Respublikoje gautų, pripažintų ir atsisakytų pripažinti, taip pat kitoms Europos Sąjungos valstybėms narėms perduotų vykdyti ir kitose Europos Sąjungos valstybėse narėse pripažintų ar atsisakytų pripažinti sprendimų dėl laisvės atėmimo bausmės ir sprendimų dėl bausmės, nesusijusios su laisvės atėmimu, bei sprendimų dėl probacijos skaičių renka, sistemina ir kiekvienais metais iki vasario 1 dienos Kalėjimų departamentui teikia Nacionalinė teismų administracija.
+2. Informaciją apie Lietuvos Respublikoje gautų, pripažintų ir atsisakytų pripažinti, taip pat kitoms Europos Sąjungos valstybėms narėms perduotų vykdyti ir kitose Europos Sąjungos valstybėse narėse pripažintų ar atsisakytų pripažinti sprendimų dėl laisvės atėmimo bausmės ir sprendimų dėl bausmės, nesusijusios su laisvės atėmimu, bei sprendimų dėl probacijos skaičių renka ir sistemina Nacionalinė teismų administracija. Kiekvienais metais iki vasario 1 d. susistemintą informaciją apie Lietuvos Respublikoje gautus, pripažintus ir atsisakytus pripažinti, taip pat kitoms Europos Sąjungos valstybėms narėms perduotus vykdyti ir kitose Europos Sąjungos valstybėse narėse pripažintus ar atsisakytus pripažinti sprendimus dėl laisvės atėmimo bausmės Nacionalinė teismų administracija pateikia Kalėjimų departamentui, o informaciją apie Lietuvos Respublikoje gautus, pripažintus ir atsisakytus pripažinti, taip pat kitoms Europos Sąjungos valstybėms narėms perduotus vykdyti ir kitose Europos Sąjungos valstybėse narėse pripažintus ar atsisakytus pripažinti sprendimus dėl bausmės, nesusijusios su laisvės atėmimu, ir sprendimus dėl probacijos – Lietuvos probacijos tarnybai.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-884](../../pakeitimai/2021/XIV-884.md), 2021-12-23, paskelbta TAR 2022-01-06, i. k. 2022-00175
 
 3. Informaciją apie šio įstatymo II ir III skyriuose nustatyta tvarka iš kitų Europos Sąjungos valstybių narių perimtų ir kitoms Europos Sąjungos valstybėms narėms perduotų nuteistųjų skaičių renka, sistemina ir kiekvienais metais iki vasario 1 dienos Kalėjimų departamentui teikia Viešojo saugumo tarnyba prie Lietuvos Respublikos vidaus reikalų ministerijos.
 
@@ -1890,3 +1892,10 @@ Lietuvos Respublikos įstatymo „Dėl Europos Sąjungos valstybių narių spren
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-475](../../pakeitimai/2021/XIII-3349.md), 2021-06-30, paskelbta TAR 2021-06-30, i. k. 2021-14801
 Lietuvos Respublikos įstatymo „Dėl Europos Sąjungos valstybių narių sprendimų baudžiamosiose bylose tarpusavio pripažinimo ir vykdymo“ Nr. XII-1322 3, 4, 5, 6, 7, 11, 12, 14, 17, 18, 20, 21, 22, 23, 24, 26, 37, 43, 52, 67, 74 straipsnių ir priedo pakeitimo ir Įstatymo papildymo 24-1 straipsniu įstatymo Nr. XIII-3349 pavadinimo ir 22, 23 straipsnių pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-884](../../pakeitimai/2021/XIV-884.md), 2021-12-23, paskelbta TAR 2022-01-06, i. k. 2022-00175
+Lietuvos Respublikos įstatymo „Dėl Europos Sąjungos valstybių narių sprendimų baudžiamosiose bylose tarpusavio pripažinimo ir vykdymo“ Nr. XII-1322 87 straipsnio pakeitimo įstatymas
+
+part_dc0205ef6f45494698840b000df681a4_end
