@@ -217,7 +217,9 @@ Diplomatinė atstovybė, konsulinė įstaiga ir specialioji misija finansuojamos
 
 3. Specialiosios misijos nariais gali būti paskirti diplomatai ar kiti asmenys, atitinkantys šio įstatymo 6 straipsnyje nustatytus nepriekaištingos reputacijos reikalavimus ir, jeigu taikoma, atitinkantys teisės aktų nustatytus reikalavimus, būtinus išduodant leidimą dirbti ar susipažinti su įslaptinta informacija arba teisei dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, suteikti.
 
-4. Su diplomatinės atstovybės, konsulinės įstaigos ar specialiosios misijos darbuotojais, kurie nėra valstybės tarnautojai ar kariai, (administratoriais, raštvedžiais, sekretoriais, specialiaisiais kurjeriais, ūkvedžiais, vairuotojais, vyresniaisiais specialiaisiais kurjeriais, valytojais, kiemsargiais) Užsienio reikalų ministerija ar jos įgaliotos diplomatinės atstovybės, konsulinės įstaigos, specialiosios misijos, atsižvelgdamos į Lietuvos Respublikos darbo kodekso 68 straipsnio 4 dalį, sudaro terminuotas darbo sutartis. Užsienio reikalų ministras tvirtina tipines šių pareigybių aprašymų formas, kuriose nurodomi bendri specialieji reikalavimai, taikomi pareigybei, ir bendros (konkrečiam darbui atlikti reikalingos) darbo funkcijos, (toliau – tipinė pareigybės aprašymo forma) ir darbuotojų pareigybių aprašymus, kuriuose gali būti nurodyti ir kiti, negu nurodyta tipinėje pareigybės aprašymo formoje, specialieji reikalavimai, taikomi konkrečiai pareigybei, ir funkcijos.
+4. Su diplomatinės atstovybės, konsulinės įstaigos ar specialiosios misijos darbuotojais, kurie nėra valstybės tarnautojai ar kariai, (administratoriais, raštvedžiais, sekretoriais, specialiaisiais kurjeriais, ūkvedžiais, vairuotojais, vyresniaisiais specialiaisiais kurjeriais, valytojais, kiemsargiais) Užsienio reikalų ministerija ar jos įgaliotos diplomatinės atstovybės, konsulinės įstaigos, specialiosios misijos, atsižvelgdamos į Lietuvos Respublikos darbo kodekso 68 straipsnio 4 dalį, sudaro terminuotas darbo sutartis. Užsienio reikalų ministras tvirtina šių pareigybių skaičių, tipines šių pareigybių aprašymų formas, kuriose nurodomi bendri specialieji reikalavimai, taikomi pareigybei, ir bendros (konkrečiam darbui atlikti reikalingos) darbo funkcijos, (toliau – tipinė pareigybės aprašymo forma) ir darbuotojų pareigybių aprašymus, kuriuose gali būti nurodyti ir kiti, negu nurodyta tipinėje pareigybės aprašymo formoje, specialieji reikalavimai, taikomi konkrečiai pareigybei, ir funkcijos.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-864](../../pakeitimai/2021/XIV-864.md), 2021-12-23, paskelbta TAR 2022-01-06, i. k. 2022-00167
 
 5. Lietuvos Respublikos specialiųjų atašė, tarp jų ir Lietuvos Respublikos gynybos atašė, ir jų pavaduotojų skyrimą ir veiklą reglamentuoja Vyriausybės patvirtinti Lietuvos Respublikos specialiųjų atašė nuostatai.
 
@@ -1546,6 +1548,8 @@ LIETUVOS RESPUBLIKOS DIPLOMATŲ PAREIGYBIŲ GRUPĖS IR PAREIGINIŲ ALGŲ KOEFICI
  Atašė
  6,6–11,0
 
+part_831634e06cde420c8d86b6c0711e8736_end
+
 Lietuvos Respublikos
 diplomatinės tarnybos įstatymo
 2 priedas
@@ -1578,6 +1582,8 @@ PRIEDAS UŽ DIPLOMATINĮ RANGĄ
 
  Atašė
  1,8
+
+part_c36581baa1dd491cbde71bf9e28ffe7f_end
 
 Lietuvos Respublikos
 diplomatinės tarnybos įstatymo
@@ -1637,6 +1643,8 @@ SU DARBU UŽSIENYJE SUSIJUSIŲ IŠLAIDŲ KOMPENSACIJA
 
 Priedo pakeitimai:
 [Nr. XIII-1800](../../pakeitimai/2018/XIII-1393.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21804
+
+part_1fb0a05cd4034a9fbfccf25e9370cf43_end
 
 Pakeitimai:
 1.
@@ -1800,3 +1808,8 @@ Lietuvos Respublikos diplomatinės tarnybos įstatymo Nr. VIII-1012 92 ir 95 str
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-157](../../pakeitimai/2021/XIV-157.md), 2021-01-12, paskelbta TAR 2021-01-20, i. k. 2021-00904
 Lietuvos Respublikos diplomatinės tarnybos įstatymo Nr. VIII-1012 23, 28, 45, 65, 91, 92 ir 95 straipsnių pakeitimo įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-864](../../pakeitimai/2021/XIV-864.md), 2021-12-23, paskelbta TAR 2022-01-06, i. k. 2022-00167
+Lietuvos Respublikos diplomatinės tarnybos įstatymo Nr. VIII-1012 17 straipsnio pakeitimo įstatymas
