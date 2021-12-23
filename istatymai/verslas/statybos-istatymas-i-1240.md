@@ -540,7 +540,9 @@ Straipsnio dalies pakeitimai:
 23. Skundus dėl sprendimų dėl kvalifikacijos atestato ir (ar) teisės pripažinimo dokumento išdavimo (neišdavimo), sprendimo dėl kvalifikacijos atestato ir (ar) teisės pripažinimo dokumento galiojimo sustabdymo ar galiojimo panaikinimo teisėtumo nagrinėja aplinkos ministro sudaryta komisija aplinkos ministro nustatyta tvarka.
 
 KETVIRTASIS SKIRSNIS
-STATYBOS DALYVIAI, JŲ PAREIGOS IR TEISĖS
+STATYBOS DALYVIAI, JŲ PAREIGOS IR TEISĖS. STATYBVIETĖJE ESANČIŲ ASMENŲ IDENTIFIKAVIMAS
+Pakeistas skirsnio pavadinimas:
+[Nr. XIV-858](../../pakeitimai/2021/XIV-462.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27753
 
 13 straipsnis. Statybos dalyviai
 
@@ -993,6 +995,31 @@ Straipsnio dalies pakeitimai:
 [Nr. XIV-340](../../pakeitimai/2021/XIV-340.md), 2021-05-20, paskelbta TAR 2021-06-04, i. k. 2021-12948
 
 10. Juridiniai asmenys, pageidaujantys gauti arba pakeisti kvalifikacijos atestatą ir (ar) teisės pripažinimo dokumentą, turi teisę prašymą ir nustatytus dokumentus atestavimą atliekančios organizacijos nustatyta tvarka pateikti per atstumą, elektroninėmis priemonėmis arba tiesiogiai kreipdamiesi į atestavimą atliekančią organizaciją, o jeigu yra techninių galimybių, elektroninėmis priemonėmis atlikti ir kitas su atestavimu susijusias procedūras bei gauti kvalifikacijos atestatą ir (ar) teisės pripažinimo dokumentą elektronine forma.
+
+221 straipsnis. Statybvietėje esančių asmenų identifikavimas
+
+1. Statybvietėje statybos darbus atliekantys asmenys, nurodyti Lietuvos Respublikos valstybinio socialinio draudimo įstatymo 151 straipsnio 1 dalyje, privalo turėti galiojantį Valstybinio socialinio draudimo įstatymo 151 straipsnyje nustatyta tvarka suformuotą skaidriai dirbančio asmens identifikavimo kodą (toliau – kodas), o tais atvejais, kai jiems kodas negali būti suformuotas, privalo turėti kode užšifruojamus duomenis, nurodytus Valstybinio socialinio draudimo įstatymo 151 straipsnio 8 dalyje, pagrindžiančius dokumentus (toliau – kode užšifruojamus duomenis pagrindžiantys dokumentai) ir pateikti jį (juos):
+
+1) patikrinimo metu Lietuvos Respublikos užimtumo įstatymo 55 straipsnyje nurodytoms institucijoms;
+
+2) statybos patikrinimo metu Valstybinei teritorijų planavimo ir statybos inspekcijai prie Aplinkos ministerijos;
+
+3) prieš patenkant į statybvietę ir statybvietėje pareikalavus statytojui (užsakovui) ar jo vienam įgaliotam rangovui ar jų įgaliotiems asmenims.
+
+2. Statybvietėje gali būti asmenys, kurie:
+
+1) turi kodą arba, kai jiems kodas negali būti suformuotas, – kode užšifruojamus duomenis pagrindžiančius dokumentus, arba
+
+2) statytojo (užsakovo) ar jo vieno įgalioto rangovo nustatyta tvarka užregistravo atvykimo į statybvietę pradžios laiką ir priežastį ir turi statytojo (užsakovo) ar jo vieno įgalioto rangovo nustatytą identifikavimo priemonę.
+
+3. Statytojas (užsakovas) ar jo vienas įgaliotas rangovas nustato kitų statybvietėje esančių asmenų, kurie nenurodyti šio straipsnio 1 dalyje, identifikavimo priemonę, prireikus – jos išdavimo tvarką, registruoja šių asmenų buvimo statybvietėje pradžios ir pabaigos laiką ir priežastį.
+
+4. Statytojas (užsakovas) arba jo vienas įgaliotas rangovas privalo užtikrinti, kad visi statybvietėje esantys fiziniai asmenys turėtų kodus (kai jiems kodas negali būti suformuotas, – kode užšifruojamus duomenis pagrindžiančius dokumentus) arba identifikavimo priemonę ir jį (ją) pateiktų šio straipsnio 1 ir 2 dalyse nustatytais atvejais ir tvarka.
+
+5. Statytojas (užsakovas) ar jo įgaliotas rangovas, nevykdantis šio straipsnio 4 dalyje nustatytų pareigų arba netinkamai jas vykdantis, atsako šio įstatymo ir Lietuvos Respublikos administracinių nusižengimų kodekso nustatyta tvarka.
+
+Papildyta straipsniu:
+[Nr. XIV-858](../../pakeitimai/2021/XIV-462.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27753
 
 PENKTASIS SKIRSNIS
 STATYBINIAI TYRIMAI. STATINIO PROJEKTAVIMAS
@@ -2485,3 +2512,13 @@ Lietuvos Respublikos statybos įstatymo Nr. I-1240 12 straipsnio pakeitimo įsta
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-718](../../pakeitimai/2021/XIV-718.md), 2021-11-25, paskelbta TAR 2021-12-08, i. k. 2021-25447
 Lietuvos Respublikos statybos įstatymo Nr. I-1240 27 ir 27-1 straipsnių pakeitimo įstatymas
+
+18.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-462](../../pakeitimai/2021/XIV-462.md), 2021-06-29, paskelbta TAR 2021-07-08, i. k. 2021-15521
+Lietuvos Respublikos statybos įstatymo Nr. I-1240 ketvirtojo skirsnio pavadinimo pakeitimo ir Įstatymo papildymo 22-1 straipsniu įstatymas
+
+19.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-858](../../pakeitimai/2021/XIV-462.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27753
+Lietuvos Respublikos statybos įstatymo Nr. I-1240 ketvirtojo skirsnio pavadinimo pakeitimo ir Įstatymo papildymo 22-1 straipsniu įstatymo Nr. XIV-462 pakeitimo įstatymas
