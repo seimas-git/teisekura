@@ -6169,9 +6169,10 @@ XIII skyrius
 
 3.210 straipsnis. Asmenys, turintys teisę įvaikinti
 
-1. Įvaikintojais gali būti pilnamečiai abiejų lyčių darbingo amžiaus asmenys, tinkamai pasirengę įvaikinti. Išimtiniais atvejais teismas gali leisti įvaikinti ir vyresnio amžiaus asmenims.
+1. Įvaikintojais gali būti pilnamečiai abiejų lyčių darbingo amžiaus asmenys, Vyriausybės patvirtintuose Įvaikinimo organizavimo nuostatuose nustatyta tvarka tinkamai pasirengę įvaikinti. Išimtiniais atvejais teismas gali leisti įvaikinti ir vyresnio amžiaus asmenims.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-241](../pakeitimai/2017/XIII-241.md), 2017-03-30, paskelbta TAR 2017-04-07, i. k. 2017-05912
+[Nr. XIV-888](../pakeitimai/2021/XIV-888.md), 2021-12-23, paskelbta TAR 2022-01-04, i. k. 2022-00070
 
 2. Teisę įvaikinti turi sutuoktiniai. Išimtiniais atvejais leidžiama įvaikinti nesusituokusiam asmeniui ar vienam iš sutuoktinių.
 
@@ -6341,7 +6342,9 @@ Straipsnio dalies pakeitimai:
 
 2) vaiko, kuriam paskirtas nuolatinis globėjas (rūpintojas) ir nustatyta globa (rūpyba) šeimoje, globėjas (rūpintojas) duoda teismui rašytinį sutikimą įvaikinti. Atsisakymas duoti sutikimą įvaikinti turi būti motyvuotas;
 
-3) atsisakymo duoti šios dalies 2 punkte nurodytą rašytinį sutikimą įvaikinti motyvai yra pagrįsti.
+3) atsisakymo duoti šios dalies 2 punkte nurodytą rašytinį sutikimą įvaikinti motyvai yra nepagrįsti.
+Straipsnio punkto pakeitimai:
+[Nr. XIV-888](../pakeitimai/2021/XIV-888.md), 2021-12-23, paskelbta TAR 2022-01-04, i. k. 2022-00070
 
 3. Teismas turi teisę vaiko interesais priimti sprendimą įvaikinti be globėjo (rūpintojo) sutikimo.
 
@@ -6569,15 +6572,18 @@ Straipsnio dalies pakeitimai:
 
 2. Administratoriaus įgaliojimai pasibaigia panaikinus globą arba rūpybą, taip pat teismo nutartimi jį nušalinus ar jį pakeitus kitu asmeniu.
 
-3.246 straipsnis. Globėjo ir rūpintojo atleidimas nuo pareigų atlikimo
+3.246 straipsnis. Globėjo ir rūpintojo atleidimas ir nušalinimas nuo pareigų
 
-1. Nepilnamečio globėjas ar rūpintojas gali būti teismo nutartimi atleistas nuo globėjo ar rūpintojo pareigų, jeigu nepilnametis grąžinamas tėvams arba įtėviams.
+1. Globėjas ar rūpintojas gali būti atleistas nuo pareigų, jeigu jų negali atlikti dėl savo ar artimųjų giminaičių ligos, savo turtinės padėties pablogėjimo ar dėl kitų svarbių priežasčių.
 
-2. Globėjas ar rūpintojas gali būti teismo nutartimi atleistas nuo pareigų atlikimo, jeigu jų negali atlikti dėl savo ar artimųjų giminaičių ligos, savo turtinės padėties pablogėjimo ar dėl kitų svarbių priežasčių.
+2. Globėjas ar rūpintojas, kurie netinkamai atlieka pareigas, neužtikrina globotinio ar rūpintinio teisių ir interesų apsaugos, naudojasi savo teisėmis savanaudiškais tikslais, gali būti nušalinti nuo globėjo ar rūpintojo pareigų. Jeigu šiais globėjo ar rūpintojo veiksmais buvo padaryta žalos neveiksniam tam tikroje srityje ar ribotai veiksniam tam tikroje srityje asmeniui, globėjas ar rūpintojas privalo ją atlyginti.
 
-3. Globėjas ar rūpintojas, kurie netinkamai atlieka pareigas, neužtikrina globotinio ar rūpintinio teisių ir interesų apsaugos, naudojasi savo teisėmis savanaudiškais tikslais, gali būti teismo nutartimi nušalinti nuo globėjo ar rūpintojo pareigų. Jeigu šiais globėjo ar rūpintojo veiksmais buvo padaryta žala neveiksniam tam tikroje srityje ar ribotai veiksniam tam tikroje srityje asmeniui, globėjas ar rūpintojas privalo ją atlyginti. Kreiptis į teismą dėl globėjo ar rūpintojo nušalinimo turi teisę pats neveiksnus tam tikroje srityje ar ribotai veiksnus tam tikroje srityje asmuo, globos (rūpybos) institucijos arba prokuroras.
-Straipsnio dalies pakeitimai:
-[Nr. XII-1566](../pakeitimai/2015/XII-1566.md), 2015-03-26, paskelbta TAR 2015-04-10, i. k. 2015-05573
+3. Globėjas ar rūpintojas gali būti atleidžiamas ar nušalinamas nuo pareigų teismo nutartimi, išskyrus atvejus, kai nustatyta vaiko laikinoji globa ar rūpyba. Šiais atvejais globėjas ar rūpintojas gali būti atleidžiamas ar nušalinamas nuo pareigų savivaldybės administracijos direktoriaus sprendimu, gavus valstybinės vaiko teisių apsaugos institucijos teikimą.
+
+4. Kreiptis į teismą dėl globėjo ar rūpintojo atleidimo nuo pareigų turi teisę pats globėjas ar rūpintojas, globos ir rūpybos institucijos. Kreiptis į teismą dėl globėjo ar rūpintojo nušalinimo nuo pareigų turi teisę pats neveiksnus tam tikroje srityje ar ribotai veiksnus tam tikroje srityje asmuo, globos ir rūpybos institucijos arba prokuroras, dėl vaiko globėjo nušalinimo nuo pareigų – globos ir rūpybos institucijos arba prokuroras, o dėl vaiko rūpintojo nušalinimo nuo pareigų – globos ir rūpybos institucijos arba prokuroras, arba rūpintinis.
+
+Straipsnio pakeitimai:
+[Nr. XIV-888](../pakeitimai/2021/XIV-888.md), 2021-12-23, paskelbta TAR 2022-01-04, i. k. 2022-00070
 
 3.247 straipsnis. Globos ir rūpybos pasibaigimas
 
@@ -6632,9 +6638,10 @@ Papildyta straipsnio punktu:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1290](../pakeitimai/2018/XIII-645.md), 2018-06-26, paskelbta TAR 2018-06-27, i. k. 2018-10591
 
-3. Vaikus, kuriems reikalinga globa (rūpyba), nustato, šių vaikų apskaitą tvarko ir užtikrina valstybinė vaiko teisių apsaugos institucija. Ši institucija, nustačiusi vaiką, kuriam reikalinga globa (rūpyba), privalo per tris darbo dienas nuo teismo leidimo paimti vaiką iš jo atstovų pagal įstatymą išdavimo dienos pateikti savivaldybės administracijai nurodymą nustatyti vaikui laikinąją globą (rūpybą) ir paskirti konkretų laikinąjį globėją (rūpintoją).
+3. Vaikus, kuriems reikalinga globa (rūpyba), nustato, šių vaikų apskaitą tvarko ir užtikrina valstybinė vaiko teisių apsaugos institucija. Ši institucija, nustačiusi vaiką, kuriam reikalinga globa (rūpyba) šio kodekso 3.254 straipsnio 2 ar 3 punkte nurodytais pagrindais, privalo per tris darbo dienas nuo teismo leidimo paimti vaiką iš jo atstovų pagal įstatymą išdavimo dienos, o nustačiusi vaiką, kuriam reikalinga globa (rūpyba) šio kodekso 3.254 straipsnio 1, 4 ar 5 punkte nurodytais pagrindais, – per tris darbo dienas nuo vaiko, kuriam reikalinga globa (rūpyba), nustatymo dienos pateikti savivaldybės administracijai nurodymą nustatyti vaikui laikinąją globą (rūpybą) ir paskirti laikinąjį globėją (rūpintoją). Valstybinė vaiko teisių apsaugos institucija apie kreipimąsi į teismą dėl leidimo paimti vaiką iš jo atstovų pagal įstatymą per vieną darbo dieną nuo kreipimosi į teismą dienos informuoja savivaldybės administraciją.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1290](../pakeitimai/2018/XIII-645.md), 2018-06-26, paskelbta TAR 2018-06-27, i. k. 2018-10591
+[Nr. XIV-888](../pakeitimai/2021/XIV-888.md), 2021-12-23, paskelbta TAR 2022-01-04, i. k. 2022-00070
 
 4. Valstybinė vaiko teisių apsaugos institucija yra likusio be tėvų globos vaiko atstovė pagal įstatymus tol, kol šiam vaikui paskiriamas globėjas ar rūpintojas.
 Straipsnio dalies pakeitimai:
@@ -6687,6 +6694,10 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1290](../pakeitimai/2018/XIII-645.md), 2018-06-26, paskelbta TAR 2018-06-27, i. k. 2018-10591
 
+3. Šio straipsnio 2 dalies nuostata dėl bendros laikinosios globos (rūpybos) trukmės netaikoma, kai nepilnamečių tėvų vaikui nustatyta laikinoji globa šio kodekso 3.158 straipsnio 2 dalyje nurodytu atveju.
+Papildyta straipsnio dalimi:
+[Nr. XIV-888](../pakeitimai/2021/XIV-888.md), 2021-12-23, paskelbta TAR 2022-01-04, i. k. 2022-00070
+
 Straipsnio pakeitimai:
 [Nr. XII-1879](../pakeitimai/2016/XII-1879.md), 2015-06-25, paskelbta TAR 2015-07-09, i. k. 2015-11177
 
@@ -6713,7 +6724,9 @@ Papildyta straipsnio punktu:
 
 3.2541 straipsnis. Vaiko paėmimas iš jo atstovų pagal įstatymą
 
-1. Kai yra šio kodekso 3.254 straipsnyje nustatyti pagrindai, valstybinė vaiko teisių apsaugos institucija Vaiko teisių apsaugos pagrindų įstatymo nustatyta tvarka gali paimti vaiką iš jo atstovų pagal įstatymą.
+1. Kai yra šio kodekso 3.254 straipsnio 2 ar 3 punkte nustatyti pagrindai, valstybinė vaiko teisių apsaugos institucija Vaiko teisių apsaugos pagrindų įstatymo nustatyta tvarka gali paimti vaiką iš jo atstovų pagal įstatymą.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-888](../pakeitimai/2021/XIV-888.md), 2021-12-23, paskelbta TAR 2022-01-04, i. k. 2022-00070
 
 2. Valstybinė vaiko teisių apsaugos institucija, paėmusi vaiką šio straipsnio 1 dalyje nurodytu atveju, privalo per tris darbo dienas, o išimtiniais atvejais, kai tai objektyviai neįmanoma, – per penkias darbo dienas, kreiptis į teismą dėl leidimo paimti vaiką iš jo atstovų pagal įstatymą. Prašymas išduoti leidimą paimti vaiką iš jo atstovų pagal įstatymą nagrinėjamas Civilinio proceso kodekso XXXIX skyriuje nustatyta tvarka.
 Straipsnio dalies pakeitimai:
@@ -6812,32 +6825,32 @@ Straipsnio dalies pakeitimai:
 
 1. Likęs be tėvų globos vaikas apgyvendinamas vaikų globos institucijoje tik išimtiniais atvejais, kai nėra galimybės jo globoti (juo rūpintis) šeimoje, globos centre arba šeimynoje.
 
-2. Vaiko iki trejų metų globa vaikų globos institucijoje įstatymų nustatyta tvarka gali būti nustatyta tik išimtiniais atvejais tam pritarus valstybinei vaiko teisių apsaugos institucijai. Valstybinė vaiko teisių apsaugos institucija pritaria vaiko iki trejų metų globai vaikų globos institucijoje tik išimtiniais atvejais, nustačiusi bent vieną iš šių priežasčių:
+2. Vaiko iki trejų metų globa vaikų globos institucijoje įstatymų nustatyta tvarka gali būti nustatyta tik išimtiniais atvejais, tam pritarus valstybinei vaiko teisių apsaugos institucijai. Valstybinė vaiko teisių apsaugos institucija vaiko iki trejų metų globai vaikų globos institucijoje pritaria tik išimtiniais atvejais, nustačiusi bent vieną iš šių priežasčių:
 
-1) vaikui reikalingos specializuotos sveikatos priežiūros ir (ar) slaugos paslaugos, kurių teikimas negali būti užtikrinamas vaikui nustatant globą šeimoje, globos centre ar šeimynoje;
+1) vaikui reikalingos specializuotos sveikatos priežiūros ir (ar) slaugos paslaugos, kurių teikimas negali būti užtikrinamas vaikui nustačius globą šeimoje, globos centre arba šeimynoje;
 
 2) vaiko išskyrimas su broliais, seserimis pažeistų jo geriausius interesus;
 
-3) globa nustatoma dėl skubaus vaiko paėmimo iš jo atstovų pagal įstatymą ir nėra galimybių vaikui nustatyti globą šeimoje, globos centre arba šeimynoje.
+3) globa nustatoma dėl skubaus vaiko paėmimo iš jo atstovų pagal įstatymą ir nėra galimybių vaikui nustatyti globą šeimoje, globos centre arba šeimynoje;
 
-3. Vaiko iki trejų metų globa vaikų globos institucijoje šio straipsnio 2 dalies 3 punkte nurodytu pagrindu gali tęstis ne ilgiau kaip tris mėnesius. Išnykus šio straipsnio 2 dalies 1 ir (ar) 2 punktuose nurodytoms priežastims, vaiko iki trejų metų globa vaikų globos institucijoje gali tęstis ne ilgiau kaip tris mėnesius nuo šių aplinkybių išnykimo momento.
+4) vaiko išskyrimas su jo nepilnamečiais tėvais, globojamais (rūpinamais) vaikų globos institucijoje, pažeistų jo geriausius interesus.
 
-4. Vaiko globą (rūpybą) vaikų globos institucijoje nustato įstatymai ir kiti teisės aktai.
+3. Vaiko iki trejų metų globa vaikų globos institucijoje šio straipsnio 2 dalies 3 punkte nurodytu pagrindu gali tęstis ne ilgiau kaip tris mėnesius. Vaiko iki trejų metų globa vaikų globos institucijoje šio straipsnio 2 dalies 4 punkte nurodytu pagrindu gali tęstis tol, kol tęsiasi nepilnamečių jo tėvų globa (rūpyba). Išnykus šio straipsnio 2 dalies 1 ir (ar) 2 punktuose nurodytoms priežastims, vaiko iki trejų metų globa vaikų globos institucijoje gali tęstis ne ilgiau kaip tris mėnesius nuo šių aplinkybių išnykimo momento.
+
+4. Vaiko globą (rūpybą) vaikų globos institucijoje nustato įstatymai ir kiti teisės aktai, reglamentuojantys vaiko globą (rūpybą).
 
 Straipsnio pakeitimai:
 [Nr. XII-1879](../pakeitimai/2016/XII-1879.md), 2015-06-25, paskelbta TAR 2015-07-09, i. k. 2015-11177
 [Nr. XIII-1290](../pakeitimai/2018/XIII-645.md), 2018-06-26, paskelbta TAR 2018-06-27, i. k. 2018-10591
+[Nr. XIV-888](../pakeitimai/2021/XIV-888.md), 2021-12-23, paskelbta TAR 2022-01-04, i. k. 2022-00070
 
 3.262 straipsnis. Vaiko laikinosios globos (rūpybos) nustatymas
 
-1. Vaiko laikinoji globa (rūpyba) nustatoma nuo šio kodekso 3.250 straipsnio 3 dalyje nurodyto valstybinės vaiko teisių apsaugos institucijos nurodymo įregistravimo savivaldybės administracijoje dienos savivaldybės administracijos direktoriaus sprendimu. Savivaldybės administracijos direktoriaus sprendimas dėl vaiko laikinosios globos (rūpybos) nustatymo priimamas per tris darbo dienas nuo valstybinės vaiko teisių apsaugos institucijos nurodymo įregistravimo dienos. Vaiko laikinoji globa (rūpyba) vaikų globos institucijoje nustatoma tik tais atvejais, kai globa (rūpyba) šeimoje, globos centre ar šeimynoje negalima arba tai prieštarautų vaiko interesams.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-1290](../pakeitimai/2018/XIII-645.md), 2018-06-26, paskelbta TAR 2018-06-27, i. k. 2018-10591
-
-2. Vaikų laikinoji globa (rūpyba) organizuojama pagal vaikų laikinosios globos (rūpybos) nuostatus, kuriuos tvirtina Vyriausybė ar jos įgaliota valstybės institucija.
+Vaiko laikinoji globa (rūpyba) nustatoma per tris darbo dienas nuo šio kodekso 3.250 straipsnio 3 dalyje nurodyto valstybinės vaiko teisių apsaugos institucijos nurodymo įregistravimo savivaldybės administracijoje dienos savivaldybės administracijos direktoriaus sprendimu.
 
 Straipsnio pakeitimai:
 [Nr. XIII-241](../pakeitimai/2017/XIII-241.md), 2017-03-30, paskelbta TAR 2017-04-07, i. k. 2017-05912
+[Nr. XIV-888](../pakeitimai/2021/XIV-888.md), 2021-12-23, paskelbta TAR 2022-01-04, i. k. 2022-00070
 
 3.263 straipsnis. Vaiko nuolatinės globos (rūpybos) nustatymas
 
@@ -6848,7 +6861,9 @@ Straipsnio pakeitimai:
 
 3.264 straipsnis. Vaiko globėjo (rūpintojo) skyrimas
 
-1. Jeigu nustatoma vaiko laikinoji globa (rūpyba), vaiko globėjas (rūpintojas) skiriamas savivaldybės administracijos direktoriaus sprendimu. Rekomendacijas dėl globėjo (rūpintojo) skyrimo savivaldybės administracijos direktoriui gali pateikti globos centras, valstybinė vaiko teisių apsaugos institucija, kitos valstybinės institucijos ir įstaigos, nevyriausybinės organizacijos, dirbančios vaiko teisių apsaugos srityje.
+1. Jeigu nustatoma vaiko laikinoji globa (rūpyba), vaiko globėjas (rūpintojas) skiriamas savivaldybės administracijos direktoriaus sprendimu. Kai valstybinės vaiko teisių apsaugos institucijos nurodyme nustatyti vaikui laikinąją globą (rūpybą) ir paskirti laikinąjį globėją (rūpintoją) nenurodytas konkretus asmuo, rekomendaciją dėl globėjo (rūpintojo) paskyrimo savivaldybės administracijos direktoriui pateikia globos centras.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-888](../pakeitimai/2021/XIV-888.md), 2021-12-23, paskelbta TAR 2022-01-04, i. k. 2022-00070
 
 2. Savivaldybės administracijos direktoriaus sprendime dėl vaiko globėjo (rūpintojo) skyrimo nurodoma: institucijos, priėmusios sprendimą, pavadinimas, sprendimo priėmimo data, vaiko globos (rūpybos) rūšis, vaiko globėjas (rūpintojas), budintis globotojas, kai vaiko globa (rūpyba) nustatoma globos centre, globojamas (rūpinamas) vaikas, vaiko globos (rūpybos) vieta, institucija, atsakinga už globojamam (rūpinamam) vaikui nuosavybės teise priklausančio turto apsaugą, kitos svarbios aplinkybės, turinčios reikšmės vaiko globai (rūpybai) ir jos nustatymui. Jei tai būtina siekiant apsaugoti geriausius vaiko interesus, nustatant vaiko laikinąją globą (rūpybą), globėju ar rūpintoju arba budinčiu globotoju skiriamo fizinio asmens duomenys šio asmens rašytiniu prašymu ir (ar) vaiko laikinąją globą (rūpybą) nustatančio subjekto sprendimu gali būti neatskleidžiami vaiko tėvams (tėvui arba motinai), kurių globos vaikas neteko. Tokiais atvejais globėjas (rūpintojas) šio kodekso 3.271 straipsnio 5 ir 6 punktuose nustatytas pareigas įgyvendina tarpininkaujant valstybinei vaiko teisių apsaugos institucijai.
 
@@ -6914,56 +6929,49 @@ Straipsnio pakeitimai:
 
 3.268 straipsnis. Vaiko globėjo (rūpintojo) parinkimo tvarka
 
-1. Vaiko globėjas (rūpintojas) parenkamas atsižvelgiant į jo asmenines savybes, sveikatos būklę, sugebėjimą būti globėju (rūpintoju), jo santykius su netekusiu tėvų globos vaiku bei vaiko interesus.
+1. Vaiko globėjas (rūpintojas) parenkamas atsižvelgiant į jo asmenines savybes, sveikatos būklę, sugebėjimą būti globėju (rūpintoju), jo santykius su netekusiu tėvų globos vaiku ir vaiko interesus.
 
-2. Asmuo, norintis tapti vaiko globėju (rūpintoju), savivaldybės administracijai pateikia šiuos dokumentus:
+2. Asmuo, norintis tapti vaiko globėju (rūpintoju), valstybinei vaiko teisių apsaugos institucijai pateikia šiuos dokumentus:
 
 1) prašymą, kuriame nurodoma pageidaujamų globoti ir auklėti vaikų skaičius, jų amžius, globos rūšis;
 
-2) Vyriausybės įgaliotos institucijos nustatytos formos sveikatos pažymėjimą;
+2) Vyriausybės įgaliotos institucijos nustatytos formos savo ir kartu gyvenančių vyresnių kaip šešiolikos metų asmenų sveikatos pažymėjimą;
 
 3) kartu gyvenančių vyresnių kaip šešiolikos metų asmenų rašytinį sutikimą.
 
-Straipsnio dalies pakeitimai:
-[Nr. XIII-1290](../pakeitimai/2018/XIII-645.md), 2018-06-26, paskelbta TAR 2018-06-27, i. k. 2018-10591
+3. Valstybinė vaiko teisių apsaugos institucija, siekdama apsaugoti geriausius vaiko interesus, turi įvertinti, ar asmuo, norintis tapti vaiko globėju (rūpintoju), atitinka šio kodekso 3.269 straipsnyje nustatytus reikalavimus, jo sutuoktinis ar kartu gyvenantis santuokos neįregistravęs asmuo – šio kodekso 3.269 straipsnio 2, 4, 5, 6, 8, 9 ir 10 punktuose nustatytus reikalavimus, o kiti kartu su juo gyvenantys vyresni kaip šešiolikos metų asmenys – šio kodekso 3.269 straipsnio 4, 5, 6, 8 ir 9 punktuose nustatytus reikalavimus.
 
-3.269 straipsnis. Asmuo, kuris negali būti skiriamas vaiko globėju (rūpintoju)
+Straipsnio pakeitimai:
+[Nr. XIV-888](../pakeitimai/2021/XIV-888.md), 2021-12-23, paskelbta TAR 2022-01-04, i. k. 2022-00070
 
-Vaiko globėju (rūpintoju) negali būti skiriamas asmuo:
+3.269 straipsnis. Asmenys, kurie gali būti skiriami vaiko globėju (rūpintoju)
 
-1) neturintis dvidešimt vienerių metų, išskyrus atvejus, kai globoti pageidauja artimasis giminaitis;
+Vaiko globėju (rūpintoju) gali būti skiriamas asmuo:
 
-2) pripažintas neveiksniu šioje srityje arba ribotai veiksniu šioje srityje;
-Straipsnio punkto pakeitimai:
-[Nr. XII-1566](../pakeitimai/2015/XII-1566.md), 2015-03-26, paskelbta TAR 2015-04-10, i. k. 2015-05573
+1) ne jaunesnis negu dvidešimt vienerių metų, išskyrus atvejus, kai globoti pageidauja artimasis giminaitis;
 
-3) nuo kurio yra atskirtas vaikas;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-241](../pakeitimai/2017/XIII-241.md), 2017-03-30, paskelbta TAR 2017-04-07, i. k. 2017-05912
+2) nepripažintas neveiksniu šioje srityje arba ribotai veiksniu šioje srityje;
 
-4) kuriam yra ar buvo apribota tėvų valdžia;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-241](../pakeitimai/2017/XIII-241.md), 2017-03-30, paskelbta TAR 2017-04-07, i. k. 2017-05912
+3) nuo kurio nėra atskirtas vaikas;
 
-5) jeigu anksčiau jo, kaip vaiko globėjo (rūpintojo), įgaliojimai buvo nutraukti šio kodekso 3.246 straipsnio 3 dalyje nustatytais pagrindais;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-1290](../pakeitimai/2018/XIII-645.md), 2018-06-26, paskelbta TAR 2018-06-27, i. k. 2018-10591
+4) kuriam nėra ar nebuvo apribota tėvų valdžia;
 
-6) nuteistas už tyčinį nusikaltimą žmoniškumui, žmogaus gyvybei, laisvei, seksualinio apsisprendimo laisvei ir neliečiamumui, vaikui ir šeimai, visuomenės saugumui, dorovei, nusikaltimą, pavojingą žmogaus gyvybei ir sveikatai, sunkų sveikatos sutrikdymą, taip pat nusikaltimą, susijusį su disponavimu narkotinėmis ar psichotropinėmis, nuodingosiomis ar stipriai veikiančiomis medžiagomis, neatsižvelgiant į tai, ar teistumas yra išnykęs, ar panaikintas įstatymų nustatyta tvarka. Dėl asmens, nuteisto už kitas nusikalstamas veikas, teisės būti vaiko globėju (rūpintoju) sprendžiama, įvertinus padarytos nusikalstamos (nusikalstamų) veikos (veikų) pobūdį ir pavojingumą bei atsižvelgus į vaiko interesus.
-Straipsnio punkto pakeitimai:
-[Nr. XIII-241](../pakeitimai/2017/XIII-241.md), 2017-03-30, paskelbta TAR 2017-04-07, i. k. 2017-05912
+5) jeigu anksčiau jo, kaip vaiko globėjo (rūpintojo), įgaliojimai nebuvo nutraukti šio kodekso 3.246 straipsnio 2 dalyje nustatytais pagrindais;
 
-7) sulaukęs šešiasdešimt penkerių metų arba vyresnis, išskyrus artimąjį giminaitį, jei jis nori laikinai globoti jaunesnį kaip dešimties metų vaiką;
+6) kuris nėra teistas už tyčinį nusikaltimą žmoniškumui, žmogaus gyvybei, laisvei, seksualinio apsisprendimo laisvei ir neliečiamumui, vaikui ir šeimai, visuomenės saugumui, dorovei, nusikaltimą, pavojingą žmogaus gyvybei ir sveikatai, sunkų sveikatos sutrikdymą, taip pat nusikaltimą, susijusį su disponavimu narkotinėmis ar psichotropinėmis, nuodingosiomis ar stipriai veikiančiomis medžiagomis, neatsižvelgiant į tai, ar teistumas yra išnykęs, ar panaikintas įstatymų nustatyta tvarka. Dėl asmens, kuris buvo nuteistas už kitas nusikalstamas veikas ar kuriam buvo paskirtos administracinės nuobaudos ir (ar) administracinio poveikio priemonės, teisės būti vaiko globėju (rūpintoju) sprendžiama, įvertinus padarytos (padarytų) nusikalstamos (nusikalstamų) veikos (veikų) ar administracinio (administracinių) nusižengimo (nusižengimų) pobūdį, pavojingumą ir atsižvelgus į vaiko interesus;
 
-8) turintis psichikos ir elgesio sutrikimą ar sergantis kitomis ligomis, kurių sąrašą tvirtina Vyriausybė ar jos įgaliota institucija;
-Straipsnio punkto pakeitimai:
-[Nr. XII-1566](../pakeitimai/2015/XII-1566.md), 2015-03-26, paskelbta TAR 2015-04-10, i. k. 2015-05573
-[Nr. XIII-241](../pakeitimai/2017/XIII-241.md), 2017-03-30, paskelbta TAR 2017-04-07, i. k. 2017-05912
-[Nr. XIII-1923](../pakeitimai/2019/XIII-1923.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00856
+7) iki šešiasdešimt penkerių metų, išskyrus artimąjį giminaitį, jei jis nori laikinai globoti jaunesnį kaip dešimties metų vaiką;
 
-9) su kuriuo dėl netinkamo sutarties vykdymo buvo nutraukta tarpusavio bendradarbiavimo ir paslaugų teikimo sutartis, sudaryta su globos centru.
-Papildyta straipsnio punktu:
-[Nr. XIII-241](../pakeitimai/2017/XIII-241.md), 2017-03-30, paskelbta TAR 2017-04-07, i. k. 2017-05912
+8) neturintis psichikos ir elgesio sutrikimų ar nesergantis kitomis ligomis, kurių sąrašą tvirtina Vyriausybė ar jos įgaliota institucija;
+
+9) jeigu jo ir globos centro tarpusavio bendradarbiavimo ir paslaugų teikimo sutartis nebuvo nutraukta dėl netinkamo jos vykdymo;
+
+10) kuris Vyriausybės patvirtintuose Vaiko globos organizavimo nuostatuose nustatyta tvarka yra tinkamai pasirengęs globoti (rūpinti) vaiką;
+
+11) kurio sutuoktinis ar kartu gyvenantis santuokos neįregistravęs asmuo atitinka šio straipsnio 2, 4, 5, 6, 8, 9 ir 10 punktuose nustatytus reikalavimus, o kiti kartu gyvenantys vyresni kaip šešiolikos metų asmenys – šio straipsnio 4, 5, 6, 8 ir 9 punktuose nustatytus reikalavimus. Dėl vaiko globėjo (rūpintojo), kurio sutuoktinis ar kartu gyvenantis santuokos neįregistravęs asmuo arba kiti kartu gyvenantys vyresni kaip šešiolikos metų asmenys neatitinka šio straipsnio 8 punkte nustatyto reikalavimo, skyrimo valstybinė vaiko teisių apsaugos institucija sprendžia, įvertinusi šių asmenų sveikatos sutrikimo (sutrikimų) pobūdį, pavojingumą ir atsižvelgusi į vaiko interesus.
+
+Straipsnio pakeitimai:
+[Nr. XIV-888](../pakeitimai/2021/XIV-888.md), 2021-12-23, paskelbta TAR 2022-01-04, i. k. 2022-00070
 
 3.270 straipsnis. Pasirengimas vaiko globai (rūpybai)
 
@@ -7030,10 +7038,11 @@ Globojamam vaikui išlaikyti skirtomis lėšomis disponuoja vaiko globėjas (rū
 
 3.2761 straipsnis. Vaikų globos (rūpybos) apskaita
 
-Vaikų, kuriems nustatyta globa (rūpyba), globėjų (rūpintojų), asmenų, pasirengusių globoti (rūpinti) vaiką, ir globėjų (rūpintojų), nušalintų nuo vaiko globėjo (rūpintojo) pareigų, centralizuotą apskaitą tvarko Vyriausybės įgaliota institucija Vyriausybės nustatyta tvarka.
+Vaikų globos (rūpybos) apskaita tvarkoma centralizuotai Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka. Į centralizuotą vaikų globos (rūpybos) apskaitą įtraukiami duomenys apie vaikus, kuriems nustatyta globa (rūpyba), globėjus (rūpintojus), globėjus (rūpintojus), nušalintus nuo vaiko globėjo (rūpintojo) pareigų, asmenis, su kuriais sudaryta tarpusavio bendradarbiavimo ir paslaugų teikimo sutartis buvo nutraukta dėl netinkamo jos vykdymo, asmenis, pasirengusius globoti (rūpinti) vaiką.
 
 Straipsnio pakeitimai:
 [Nr. XIII-1290](../pakeitimai/2018/XIII-645.md), 2018-06-26, paskelbta TAR 2018-06-27, i. k. 2018-10591
+[Nr. XIV-888](../pakeitimai/2021/XIV-888.md), 2021-12-23, paskelbta TAR 2022-01-04, i. k. 2022-00070
 
 XIX skyrius
 PILNAMEČIŲ ASMENŲ GLOBA IR RŪPYBA
