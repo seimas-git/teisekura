@@ -431,7 +431,14 @@ b) už darbą atliekant savivaldybės tarybos nario pareigas ne tarnybos (darbo)
 
 c) už dalyvavimą Europos Sąjungos, tarptautinių organizacijų, užsienio valstybių, Lietuvos arba bendrai finansuojamuose paramos teikimo ir (arba) Lietuvos vystomojo bendradarbiavimo projektuose, kuriuose vykdoma su valstybės arba savivaldybės institucijos ar įstaigos misija ir tikslais susijusi veikla, jeigu už tą darbo laiką neturi būti mokamas valstybės tarnautojo darbo užmokestis iš valstybės ar savivaldybių biudžeto lėšų;
 
-d) kitą teisės aktų nustatyta tvarka mokamą atlyginimą;
+d) už veiklą einant valstybės ar savivaldybės valdomos įmonės ar jos dukterinės bendrovės kolegialaus organo nario pareigas. Už šiame papunktyje nurodytą veiklą atlyginama valstybės ar savivaldybės valdomos įmonės ar jos dukterinės bendrovės lėšomis Vyriausybės nustatyta tvarka;
+TAR pastaba. 17 straipsnio 1 dalies 1 punkto d papunkčio nuostatos taikomos ir valstybės tarnautojams, kurie į valstybės ar savivaldybės valdomos įmonės ar jos dukterinės bendrovės kolegialaus organo nario pareigas paskirti (išrinkti) iki 2022-05-01., jeigu jie veiklą, eidami nurodytas pareigas, vykdo 2022-05-01 ar vėliau.
+Papildyta papunkčiu:
+[Nr. XIV-863](../../pakeitimai/2021/XIV-863.md), 2021-12-23, paskelbta TAR 2022-01-06, i. k. 2022-00166
+
+e) kitą teisės aktų nustatyta tvarka mokamą atlyginimą;
+Papunkčio numeracijos pakeitimas:
+[Nr. XIV-863](../../pakeitimai/2021/XIV-863.md), 2021-12-23, paskelbta TAR 2022-01-06, i. k. 2022-00166
 
 2) į šio ir kitų įstatymų nustatytas atostogas;
 
@@ -443,9 +450,10 @@ d) kitą teisės aktų nustatyta tvarka mokamą atlyginimą;
 
 6) būti atleisti nuo tarnybinių pareigų dalyvauti Seimo, Respublikos Prezidento, Europos Parlamento ar savivaldybių tarybų rinkimuose įstatymų nustatyta tvarka paskelbus juos kandidatais, už tą laikotarpį negaudami darbo užmokesčio;
 
-7) valstybės tarnautoją į pareigas priimančio asmens sprendimu būti paskirti (išrinkti) eiti su valstybės ar savivaldybės atstovavimu susijusias pareigas įmonių, įstaigų, organizacijų, nepaisant jų nuosavybės formos, teisinės formos, rūšies bei veiklos pobūdžio, kolegialiuose organuose;
+7) būti paskirti (išrinkti) eiti pareigas įmonių, įstaigų, organizacijų, nepaisant jų nuosavybės formos, teisinės formos, rūšies bei veiklos pobūdžio, kolegialiuose organuose;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2610](../../pakeitimai/2019/XIII-2610.md), 2019-12-05, paskelbta TAR 2019-12-19, i. k. 2019-20634
+[Nr. XIV-863](../../pakeitimai/2021/XIV-863.md), 2021-12-23, paskelbta TAR 2022-01-06, i. k. 2022-00166
 
 8) tobulinti kvalifikaciją valstybės ir savivaldybių biudžetų lėšomis ar kitomis teisėtomis lėšomis;
 
