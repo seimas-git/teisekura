@@ -878,7 +878,9 @@ Straipsnio dalies pakeitimai:
 
 3) šios dalies 2 punkte nurodytų paslaugų, susijusių su prekių gabenimu iš pirmosios paskirties vietos į kitą paskirties vietą Europos Sąjungos teritorijoje, jeigu ši vieta yra žinoma apmokestinimo momentu, vertę.
 
-16. Kai reimportuojamos laikinai išvežtos už Europos Sąjungos teritorijos ribų remontuoti, perdirbti, pritaikyti ar panašioms operacijoms atlikti prekės, neatsižvelgiant į šio straipsnio 15 dalies nuostatas, jų apmokestinamąją vertę sudaro už Europos Sąjungos teritorijos ribų suteiktų atitinkamų paslaugų vertė, nustatyta vadovaujantis šio straipsnio nuostatomis.
+16. Kai reimportuojamos laikinai išvežtos už Europos Sąjungos teritorijos ribų remontuoti, perdirbti, pritaikyti ar panašioms operacijoms atlikti prekės, neatsižvelgiant į šio straipsnio 15 dalies nuostatas, jų apmokestinamąją vertę sudaro už Europos Sąjungos teritorijos ribų suteiktų atitinkamų paslaugų vertė, nustatyta vadovaujantis šio straipsnio nuostatomis. Iš šios apskaičiuotos vertės atimama paslaugų, kurios pagal šio Įstatymo 13 straipsnio arba kitos valstybės narės apmokestinimą PVM reglamentuojančių teisės aktų nuostatas laikomos suteiktomis šalies ar Europos Sąjungos teritorijoje, apmokestinamoji vertė.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-778](../../pakeitimai/2021/XIV-778.md), 2021-12-16, paskelbta TAR 2021-12-28, i. k. 2021-27359
 
 17. Į importuojamų prekių apmokestinamąją vertę neįtraukiamos įvairios nuolaidos, žinomos prievolės apskaičiuoti importo PVM atsiradimo momentu.
 
@@ -3587,6 +3589,10 @@ pridėtinės vertės mokesčio įstatymo
 
 5. 2008 m. vasario 12 d. Tarybos direktyva 2008/9/EB, nustatanti Direktyvoje 2006/112/EB numatyto pridėtinės vertės mokesčio grąžinimo apmokestinamiesiems asmenims, kurie nėra įsisteigę PVM grąžinančioje valstybėje narėje, o yra įsisteigę kitoje valstybėje narėje, išsamias taisykles.
 
+51. 2009 m. spalio 19 d. Tarybos direktyva 2009/132/EB dėl Direktyvos 2006/112/EB 143 straipsnio b ir c punktų taikymo, neapmokestinant galutinio tam tikrų prekių importo pridėtinės vertės mokesčiu, su paskutiniais pakeitimais, padarytais 2017 m. gruodžio 5 d. Tarybos direktyva (ES) 2017/2455.
+Papildyta punktu:
+[Nr. XIV-778](../../pakeitimai/2021/XIV-778.md), 2021-12-16, paskelbta TAR 2021-12-28, i. k. 2021-27359
+
 6. 2011 m. gegužės 30 d. Tarybos įgyvendinimo sprendimas 2011/335/ES, kuriuo leidžiama Lietuvos Respublikai taikyti priemonę, kuria nukrypstama nuo Tarybos direktyvos 2006/112/EB dėl pridėtinės vertės mokesčio bendros sistemos 287 straipsnio.
 
 Priedo pakeitimai:
@@ -3951,3 +3957,8 @@ Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo Nr. IX-751 19 stra
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-429](../../pakeitimai/2021/XIII-3346.md), 2021-06-22, paskelbta TAR 2021-06-30, i. k. 2021-14645
 Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo Nr. IX-751 19 straipsnio pakeitimo įstatymas
+
+24.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-778](../../pakeitimai/2021/XIV-778.md), 2021-12-16, paskelbta TAR 2021-12-28, i. k. 2021-27359
+Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo Nr. IX-751 4-1, 15, 40, 47 straipsnių ir 2 priedo pakeitimo įstatymas
