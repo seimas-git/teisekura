@@ -1124,7 +1124,13 @@ Priežiūros institucija atlieka šias funkcijas:
 
 3) stebi, analizuoja, tikrina ir kitaip prižiūri valdymo įmonių ir depozitoriumų veiklą;
 
-4) atlieka kitas šiame ir kituose įstatymuose nustatytas funkcijas.
+4) atlieka Reglamente (ES) 2019/2088 kompetentingai institucijai nustatytas funkcijas;
+Papildyta straipsnio punktu:
+[Nr. XIV-806](../../pakeitimai/2021/XIV-806.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27384
+
+5) atlieka kitas šiame ir kituose įstatymuose nustatytas funkcijas.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XIV-806](../../pakeitimai/2021/XIV-806.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27384
 
 Straipsnio pakeitimai:
 [Nr. XIII-1237](../../pakeitimai/2018/XIII-1237.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09844
@@ -1210,7 +1216,9 @@ Papildyta straipsniu:
 
 6) nustatyta tvarka nevykdomi arba netinkamai vykdomi priežiūros institucijos pagal šio įstatymo 58 straipsnį duoti privalomi nurodymai;
 
-7) pažeidžiami Reglamente (ES) Nr. 1286/2014 nustatyti reikalavimai;
+7) pažeidžiami Reglamente (ES) Nr. 1286/2014 ir Reglamente (ES) 2019/2088 nustatyti reikalavimai;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-806](../../pakeitimai/2021/XIV-806.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27384
 
 8) valdymo įmonės vadovais paskiriami arba vadovų pareigas eina vienas ar keli asmenys, neatitinkantys Kolektyvinio investavimo subjektų įstatyme nustatytų reputacijos, kvalifikacijos ir darbo patirties reikalavimų;
 
@@ -1284,10 +1292,13 @@ priedas
 
 ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
-1. 2014 m. lapkričio 26 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 1286/2014 dėl mažmeninių investicinių produktų paketų ir draudimo principu pagrįstų investicinių produktų (MIPP ir DIP) pagrindinės informacijos dokumentų (OL 2014 L 352, p. 1) su paskutiniais pakeitimais, padarytais 2019 m. birželio 20 d. Europos Parlamento ir Tarybos reglamentu (ES) 2019/1156 (OL 2019 L 188, p. 55).
+1. 2014 m. lapkričio 26 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 1286/2014 dėl mažmeninių investicinių produktų paketų ir draudimo principu pagrįstų investicinių produktų (MIPP ir DIP) pagrindinės informacijos dokumentų su paskutiniais pakeitimais, padarytais 2019 m. birželio 20 d. Europos Parlamento ir Tarybos reglamentu (ES) 2019/1156.
+
+2. 2019 m. lapkričio 27 d. Europos Parlamento ir Tarybos reglamentas (ES) 2019/2088 dėl su tvarumu susijusios informacijos atskleidimo finansinių paslaugų sektoriuje su paskutiniais pakeitimais, padarytais 2020 m. birželio 18 d. Europos Parlamento ir Tarybos reglamentu (ES) 2020/852.
 
 Priedo pakeitimai:
 [Nr. XIII-2657](../../pakeitimai/2019/XIII-2657.md), 2019-12-12, paskelbta TAR 2019-12-20, i. k. 2019-20831
+[Nr. XIV-806](../../pakeitimai/2021/XIV-806.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27384
 
 Pakeitimai:
 
@@ -1391,3 +1402,8 @@ Lietuvos Respublikos papildomo savanoriško pensijų kaupimo įstatymo Nr. VIII-
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2855](../../pakeitimai/2020/XIII-2855.md), 2020-04-21, paskelbta TAR 2020-04-29, i. k. 2020-08969
 Lietuvos Respublikos papildomo savanoriško pensijų kaupimo įstatymo Nr. VIII-1212 2 ir 3 straipsnių pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-806](../../pakeitimai/2021/XIV-806.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27384
+Lietuvos Respublikos papildomo savanoriško pensijų kaupimo įstatymo Nr. VIII-1212 57, 58-2 straipsnių ir priedo pakeitimo įstatymas
