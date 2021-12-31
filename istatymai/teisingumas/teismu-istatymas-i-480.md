@@ -891,15 +891,29 @@ Straipsnio dalies pakeitimai:
 
 6. Per atranką Atrankos komisija išnagrinėja pretendentų į laisvas arba atsilaisvinsiančias apylinkės teismo teisėjų vietas dokumentus, o po to atranka vyksta žodžiu (pokalbis). Per pokalbį su kiekvienu atrankoje dalyvaujančiu pretendentu į laisvas arba atsilaisvinsiančias apylinkės teismo teisėjų vietas Atrankos komisija nustato, kurie pretendentai į laisvas arba atsilaisvinsiančias apylinkės teismo teisėjų vietas yra tinkamiausi būti apylinkės teismo teisėjais, ir savo išvadą dėl pretendentų į laisvas arba atsilaisvinsiančias apylinkės teismo teisėjų vietas pateikia Respublikos Prezidentui.
 
-7. Atrenkant pretendentus į laisvas arba atsilaisvinsiančias apylinkės teismo teisėjų vietas, įvertinamos kiekvieno pretendento profesinės žinios ir įgūdžiai, gebėjimas teorines žinias ir įgūdžius taikyti praktiškai, darbo teisėju arba kito teisinio darbo stažas, kiti kiekybiniai ir kokybiniai teisinės veiklos rodikliai, etikos reikalavimų laikymasis profesinėje ir kitoje veikloje, mokslinė ir pedagoginė veikla, papildomai gali būti atsižvelgiama į teismo, kuriame teisėjas dirba ir į kurį pretenduoja, teisėjų kolektyvų nuomonę.
-
-8. Atrankos komisija savo išvadoje dėl pretendentų į laisvas arba atsilaisvinsiančias apylinkės teismo teisėjų vietas Respublikos Prezidentui motyvuotai nurodo vieną ar kelis asmenis, tinkamiausius būti apylinkės teismo teisėjais.
-
-9. Pretendentas, dalyvavęs atrankoje į laisvas arba atsilaisvinsiančias apylinkės teismo teisėjų vietas, turi teisę per septynias dienas po Atrankos komisijos išvadų paskelbimo pateikti Aukščiausiajam Teismui skundą dėl esminių procedūrinių pažeidimų, galėjusių turėti įtakos objektyviam atrankoje dalyvavusių pretendentų įvertinimui. Aukščiausiasis Teismas, priėmęs skundą, turi teisę sustabdyti teisėjo skyrimo į tą apylinkės teismą procedūrą, apie tokį sprendimą nedelsiant pranešdamas Respublikos Prezidento kanceliarijai. Šiuos skundus Aukščiausiajame Teisme nagrinėja trijų teisėjų kolegija. Skundą dėl esminių procedūrinių pažeidimų, galėjusių turėti įtakos objektyviam atrankoje dalyvavusių pretendentų įvertinimui, Aukščiausiasis Teismas turi išnagrinėti ne vėliau kaip per trisdešimt dienų nuo skundo gavimo dienos. Aukščiausiasis Teismas, pripažinęs, kad atrankos į laisvas arba atsilaisvinsiančias apylinkės teismo teisėjų vietas metu buvo padaryta esminių procedūrinių pažeidimų, turėjusių įtakos objektyviam atrankoje dalyvavusių pretendentų įvertinimui, gali įpareigoti Atrankos komisiją iš naujo įvertinti atrankoje dalyvavusį ir skundą pateikusį pretendentą arba Atrankos komisijos išvadą panaikinti. Tokiu atveju atranka į to apylinkės teismo laisvas arba atsilaisvinsiančias teisėjų vietas atliekama iš naujo.
+7. Atrenkant pretendentus į laisvas arba atsilaisvinsiančias apylinkės teismo teisėjų vietas, įvertinamos kiekvieno pretendento asmeninės būdo ir pažintinės savybės, profesinės žinios ir įgūdžiai, gebėjimas teorines žinias ir įgūdžius taikyti praktiškai, darbo teisėju arba kito teisinio darbo stažas, kiti kiekybiniai ir kokybiniai teisinės veiklos rodikliai, etikos reikalavimų laikymasis profesinėje ir kitoje veikloje, mokslinė ir pedagoginė veikla, papildomai gali būti atsižvelgiama į teismo, kuriame teisėjas dirba ir į kurį pretenduoja, teisėjų kolektyvų nuomonę.
+TAR pastaba. 551 straipsnio 7 dalies nuostatos taikomos asmenims, dalyvaujantiems pretendentų į laisvas arba atsilaisvinančias apylinkės teismo teisėjų vietas, teisėjų karjeros siekiančių asmenų, kandidatų į teismo pirmininko, teismo pirmininko pavaduotojo ar skyriaus pirmininko pareigas atrankose, paskelbtose po 2022-01-01.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2372](../../pakeitimai/2019/XIII-2372.md), 2019-07-16, paskelbta TAR 2019-08-05, i. k. 2019-12836
 
-10. Atrankos komisijos išvados dėl pretendentų į laisvas arba atsilaisvinsiančias teisėjų vietas Respublikos Prezidento nesaisto.
+8. Pretendentų į laisvas arba atsilaisvinsiančias apylinkės teismo teisėjų vietas asmenines būdo ir pažintines savybes vertina Atrankos komisija. Nustatant asmenines būdo ir pažintines savybes, asmens kompetencijų vertinimui, atskleidžiančiam asmens pasirengimą būti teisėju, atlikti pasitelkiami ekspertai. Ekspertai pasitelkiami ir asmens kompetencijų vertinimas atliekamas Teisėjų tarybos nustatyta tvarka. Asmens kompetencijų vertinimas atliekamas iš naujo, jei nuo ankstesnio vertinimo praėjo daugiau kaip penkeri metai arba asmens prašymu, kai nuo ankstesnio vertinimo praėjo daugiau kaip treji metai. Asmens kompetencijų vertinimo rezultatai pateikiami Nacionalinės teismų administracijos direktoriui arba jo įgaliotam asmeniui, taip pat pretendentui į laisvas arba atsilaisvinsiančias apylinkės teismo teisėjų vietas. Su asmens kompetencijų vertinimo rezultatais susipažinti ir juos naudoti gali Respublikos Prezidentas, vidinį teismų administravimą ir teismų administracinės veiklos priežiūrą atliekantys subjektai, Nacionalinės teismų administracijos direktorius ar jų įgalioti asmenys, Atrankos komisijos, Nuolatinės teisėjų veiklos vertinimo komisijos prie Teisėjų tarybos (toliau – Vertinimo komisija), Teisėjų etikos ir drausmės komisijos, Teisėjų garbės teismo ir Teisėjų tarybos nariai, kai tai būtina teisės aktuose nustatytoms jų funkcijoms atlikti. Kiti asmenys susipažinti su asmens kompetencijų vertinimo rezultatais ir juos naudoti gali tik įstatymų numatytais atvejais ir pagrindais.
+TAR pastaba. 551 straipsnio 8 dalies nuostatos taikomos asmenims, dalyvaujantiems pretendentų į laisvas arba atsilaisvinančias apylinkės teismo teisėjų vietas, teisėjų karjeros siekiančių asmenų, kandidatų į teismo pirmininko, teismo pirmininko pavaduotojo ar skyriaus pirmininko pareigas atrankose, paskelbtose po 2022-01-01.
+Papildyta straipsnio dalimi:
+[Nr. XIII-2372](../../pakeitimai/2019/XIII-2372.md), 2019-07-16, paskelbta TAR 2019-08-05, i. k. 2019-12836
+
+9. Atrankos komisija savo išvadoje dėl pretendentų į laisvas arba atsilaisvinsiančias apylinkės teismo teisėjų vietas Respublikos Prezidentui motyvuotai nurodo vieną ar kelis asmenis, tinkamiausius būti apylinkės teismo teisėjais.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XIII-2372](../../pakeitimai/2019/XIII-2372.md), 2019-07-16, paskelbta TAR 2019-08-05, i. k. 2019-12836
+
+10. Pretendentas, dalyvavęs atrankoje į laisvas arba atsilaisvinsiančias apylinkės teismo teisėjų vietas, turi teisę per septynias dienas po Atrankos komisijos išvadų paskelbimo pateikti Aukščiausiajam Teismui skundą dėl esminių procedūrinių pažeidimų, galėjusių turėti įtakos objektyviam atrankoje dalyvavusių pretendentų įvertinimui. Aukščiausiasis Teismas, priėmęs skundą, turi teisę sustabdyti teisėjo skyrimo į tą apylinkės teismą procedūrą, apie tokį sprendimą nedelsiant pranešdamas Respublikos Prezidento kanceliarijai. Šiuos skundus Aukščiausiajame Teisme nagrinėja trijų teisėjų kolegija. Skundą dėl esminių procedūrinių pažeidimų, galėjusių turėti įtakos objektyviam atrankoje dalyvavusių pretendentų įvertinimui, Aukščiausiasis Teismas turi išnagrinėti ne vėliau kaip per trisdešimt dienų nuo skundo gavimo dienos. Aukščiausiasis Teismas, pripažinęs, kad atrankos į laisvas arba atsilaisvinsiančias apylinkės teismo teisėjų vietas metu buvo padaryta esminių procedūrinių pažeidimų, turėjusių įtakos objektyviam atrankoje dalyvavusių pretendentų įvertinimui, gali įpareigoti Atrankos komisiją iš naujo įvertinti atrankoje dalyvavusį ir skundą pateikusį pretendentą arba Atrankos komisijos išvadą panaikinti. Tokiu atveju atranka į to apylinkės teismo laisvas arba atsilaisvinsiančias teisėjų vietas atliekama iš naujo.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2372](../../pakeitimai/2019/XIII-2372.md), 2019-07-16, paskelbta TAR 2019-08-05, i. k. 2019-12836
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XIII-2372](../../pakeitimai/2019/XIII-2372.md), 2019-07-16, paskelbta TAR 2019-08-05, i. k. 2019-12836
+
+11. Atrankos komisijos išvados dėl pretendentų į laisvas arba atsilaisvinsiančias teisėjų vietas Respublikos Prezidento nesaisto.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XIII-2372](../../pakeitimai/2019/XIII-2372.md), 2019-07-16, paskelbta TAR 2019-08-05, i. k. 2019-12836
 
 Įstatymas papildytas straipsniu:
 [Nr. IX-1302](../../pakeitimai/2003/IX-1302.md), 2003-01-21, Žin., 2003, Nr. 17-700 (2003-02-19)
@@ -1133,13 +1147,10 @@ Straipsnio pakeitimai:
 
 691 straipsnis. Teisėjų karjeros siekiančių asmenų atranka
 
-1. Teisėjų karjeros siekiančių asmenų atranka į laisvas teisėjų vietas vyksta pagal Teisėjų karjeros siekiančių asmenų atrankos nuostatus, kuriuos tvirtina Teisėjų taryba. Atrenkant teisėjų karjeros siekiančius asmenis, įvertinami kiekvieno pretendento darbo teisėju kokybė, dalykinės ir asmeninės savybės, organizaciniai gebėjimai bei pirmenybę suteikiantys privalumai. Teisėjų karjeros siekiančių asmenų vertinimo kriterijus nustato Teisėjų taryba.
+1. Atrenkant teisėjų karjeros siekiančius asmenis, įvertinami kiekvieno pretendento darbo pobūdis ir kokybė, asmeninės būdo ir pažintinės savybės ir pirmenybę suteikiantys privalumai. Asmeninės būdo ir pažintinės savybės vertinamos šio Įstatymo 551 straipsnio 8 dalyje nustatyta tvarka. Teisėjų karjeros siekiančių asmenų vertinimo kriterijus nustato Teisėjų taryba.
 
-2. Kai teisės krypties socialinių mokslų daktarai ir habilituoti daktarai, prokurorai, advokatai siekia tapti apygardos administracinio teismo, apygardos teismo, Vyriausiojo administracinio teismo, Apeliacinio teismo ir Aukščiausiojo Teismo teisėjais, įvertinamos tik jų asmeninės savybės ir bendrieji gebėjimai.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-2775](../../pakeitimai/2020/XIII-2775.md), 2020-01-14, paskelbta TAR 2020-01-29, i. k. 2020-02010
-
-3. Teisėjų karjeros siekiančius asmenis atrenka šio Įstatymo 551 straipsnio 1 dalyje nurodyta Atrankos komisija. Teisėjų karjeros siekiančių asmenų atrankai taikomi šio Įstatymo 551 straipsnio reikalavimai.
+2. Teisėjų karjeros siekiančius asmenis atrenka Atrankos komisija pagal Teisėjų karjeros siekiančių asmenų vertinimo kriterijus šio Įstatymo 551 straipsnyje nustatyta tvarka.
+TAR pastaba. 691 straipsnis taikomas asmenims, dalyvaujantiems pretendentų į laisvas arba atsilaisvinančias apylinkės teismo teisėjų vietas, teisėjų karjeros siekiančių asmenų, kandidatų į teismo pirmininko, teismo pirmininko pavaduotojo ar skyriaus pirmininko pareigas atrankose, paskelbtose po 2022 m. sausio 1 d.
 
 Įstatymas papildytas straipsniu:
 [Nr. IX-1302](../../pakeitimai/2003/IX-1302.md), 2003-01-21, Žin., 2003, Nr. 17-700 (2003-02-19)
@@ -1147,6 +1158,8 @@ Straipsnio pakeitimai:
 [Nr. IX-2240](../../pakeitimai/2004/IX-2240.md), 2004-05-18, Žin., 2004, Nr. 84-3042 (2004-05-25)
 [Nr. X-611](../../pakeitimai/2006/X-611.md), 2006-05-23, Žin., 2006, Nr. 60-2121 (2006-05-27)
 [Nr. X-1685](../../pakeitimai/2008/X-1685.md), 2008-07-03, Žin., 2008, Nr. 81-3186 (2008-07-17)
+Straipsnio pakeitimai:
+[Nr. XIII-2372](../../pakeitimai/2019/XIII-2372.md), 2019-07-16, paskelbta TAR 2019-08-05, i. k. 2019-12836
 
 70 straipsnis. Apygardos teismo, apygardos administracinio teismo teisėjo skyrimas
 
@@ -1233,7 +1246,10 @@ Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
 ir Vyriausiojo administracinio teismo pirmininko, pirmininko
 pavaduotojo, skyriaus pirmininko skyrimo tvarka
 
-1. Kandidatūras į laisvas arba atsilaisvinsiančias apylinkės teismo, apygardos administracinio teismo, apygardos teismo, Vyriausiojo administracinio teismo pirmininko, pirmininko pavaduotojo, skyriaus pirmininko vietas parenka šio Įstatymo 551 straipsnio 1 dalyje nurodyta Atrankos komisija pagal Teisėjų tarybos patvirtintus Teisėjų karjeros siekiančių asmenų atrankos nuostatus ir Teisėjų karjeros siekiančių asmenų vertinimo kriterijus.
+1. Kandidatūras į laisvas arba atsilaisvinsiančias apylinkės teismo, apygardos administracinio teismo, apygardos teismo, Vyriausiojo administracinio teismo pirmininko, pirmininko pavaduotojo, skyriaus pirmininko vietas atrenka Atrankos komisija pagal Teisėjų karjeros siekiančių asmenų vertinimo kriterijus šio Įstatymo 551 straipsnyje nustatyta tvarka. Kandidatų asmeninės būdo ir pažintinės savybės vertinamos šio Įstatymo 551 straipsnio 8 dalyje nustatyta tvarka.
+TAR pastaba. 76 straipsnio 1 dalies nuostatos taikomos asmenims, dalyvaujantiems pretendentų į laisvas arba atsilaisvinančias apylinkės teismo teisėjų vietas, teisėjų karjeros siekiančių asmenų, kandidatų į teismo pirmininko, teismo pirmininko pavaduotojo ar skyriaus pirmininko pareigas atrankose, paskelbtose po 2022-01-01.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2372](../../pakeitimai/2019/XIII-2372.md), 2019-07-16, paskelbta TAR 2019-08-05, i. k. 2019-12836
 
 2. Kandidatūros į apylinkės teismo, apygardos administracinio teismo, apygardos teismo ir Vyriausiojo administracinio teismo pirmininko, pirmininko pavaduotojo, skyriaus pirmininko pareigas svarstomos Teisėjų taryboje šio Įstatymo 56 straipsnio 3, 4, 5 ir 6 dalyse nustatyta tvarka.
 
@@ -1264,7 +1280,10 @@ Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
 
 78 straipsnis. Apeliacinio teismo pirmininko, skyriaus pirmininko skyrimo tvarka
 
-1. Kandidatūras į laisvas arba atsilaisvinsiančias Apeliacinio teismo pirmininko, skyriaus pirmininko vietas atrenka šio Įstatymo 551 straipsnio 1 dalyje nurodyta Atrankos komisija pagal Teisėjų tarybos patvirtintus Teisėjų karjeros siekiančių asmenų atrankos nuostatus ir Teisėjų karjeros siekiančių asmenų vertinimo kriterijus.
+1. Kandidatūras į laisvas arba atsilaisvinsiančias Apeliacinio teismo pirmininko, skyriaus pirmininko vietas atrenka Atrankos komisija pagal Teisėjų karjeros siekiančių asmenų vertinimo kriterijus šio Įstatymo 551 straipsnyje nustatyta tvarka. Kandidatų asmeninės būdo ir pažintinės savybės vertinamos šio Įstatymo 551 straipsnio 8 dalyje nustatyta tvarka.
+TAR pastaba. 78 straipsnio 1 dalies nuostatos taikomos asmenims, dalyvaujantiems pretendentų į laisvas arba atsilaisvinančias apylinkės teismo teisėjų vietas, teisėjų karjeros siekiančių asmenų, kandidatų į teismo pirmininko, teismo pirmininko pavaduotojo ar skyriaus pirmininko pareigas atrankose, paskelbtose po 2022-01-01.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-2372](../../pakeitimai/2019/XIII-2372.md), 2019-07-16, paskelbta TAR 2019-08-05, i. k. 2019-12836
 
 2. Kandidatūros į Apeliacinio teismo pirmininko, skyriaus pirmininko pareigas svarstomos Teisėjų taryboje šio Įstatymo 56 straipsnio 3, 4, 5 ir 6 dalyse nustatyta tvarka.
 
@@ -2458,7 +2477,7 @@ Dalies numeracijos pakeitimas:
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                         ALGIRDAS BRAZAUSKAS
+RESPUBLIKOS PREZIDENTAS                                                          ALGIRDAS BRAZAUSKAS
 
 Pakeitimai:
 1.
