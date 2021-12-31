@@ -73,7 +73,10 @@ Papildyta straipsnio dalimi:
 
 4 straipsnis. Asmenys, draudžiami nelaimingų atsitikimų darbe socialiniu draudimu
 
-Nelaimingų atsitikimų darbe socialiniu draudimu privalomai draudžiami asmenys, nurodyti Lietuvos Respublikos valstybinio socialinio draudimo įstatymo (toliau – Valstybinio socialinio draudimo įstatymas) 4 straipsnio 1–4 dalyse ir 6 straipsnio 4, 5, 8, 9, 10 dalyse.
+Nelaimingų atsitikimų darbe socialiniu draudimu privalomai draudžiami asmenys, nurodyti Lietuvos Respublikos valstybinio socialinio draudimo įstatymo (toliau – Valstybinio socialinio draudimo įstatymas) 4 straipsnio 1–4 dalyse ir 6 straipsnio 4, 5, 8, 10 dalyse.
+
+Straipsnio pakeitimai:
+[Nr. XIII-3027](../../pakeitimai/2021/XIII-3027.md), 2020-06-04, paskelbta TAR 2020-06-19, i. k. 2020-13465
 
 5 straipsnis. Draudėjai
 
@@ -85,7 +88,9 @@ Nelaimingų atsitikimų darbe socialiniu draudimu privalomai draudžiami asmenys
 
 3) socialinės ir psichologinės reabilitacijos įstaigos;
 
-4) bausmių vykdymo institucijos ir įstaigos;
+4) Neteko galios nuo 2022-01-01
+Straipsnio punkto naikinimas:
+[Nr. XIII-3027](../../pakeitimai/2021/XIII-3027.md), 2020-06-04, paskelbta TAR 2020-06-19, i. k. 2020-13465
 
 5) įmonės ar įstaigos, kuriose mokiniai, studentai ir Užimtumo tarnybos prie Lietuvos Respublikos socialinės apsaugos ir darbo ministerijos siųsti mokytis ar reabilituotis asmenys atlieka profesinės veiklos praktiką;
 Straipsnio punkto pakeitimai:
@@ -107,13 +112,16 @@ Straipsnio punkto pakeitimai:
 
 3) dirbant darbą, už kurį mokamas darbo užmokestis, nuo kurio mokamos arba turi būti mokamos nelaimingų atsitikimų darbe socialinio draudimo įmokos.
 
-2. Draudžiamaisiais įvykiais pripažįstami apdraustiesiems asmenims, nurodytiems Valstybinio socialinio draudimo įstatymo 6 straipsnio 4, 5, 8, 9 ir 10 dalyse (išskyrus pataisos pareigūnų švietimo įstaigose pagal profesinio mokymo programas besimokančius asmenis (kursantus), vidaus reikalų profesinio mokymo įstaigoje ar vidaus reikalų profesinio mokymo įstaigos įvadinio mokymo kursuose besimokančius asmenis, kurie yra pasirašę stojimo į vidaus tarnybą sutartį (kursantus), bei atliekančius karo tarnybą studijuojant karo mokymo įstaigoje asmenis (kariūnus), įvykę nelaimingi atsitikimai darbe arba nustatytos profesinės ligos, kuriuos ištyrus nustatoma, kad jie įvyko esant visoms šioms sąlygoms:
+2. Draudžiamaisiais įvykiais pripažįstami apdraustiesiems asmenims, nurodytiems Valstybinio socialinio draudimo įstatymo 6 straipsnio 4, 5, 8 ir 10 dalyse (išskyrus pataisos pareigūnų švietimo įstaigose pagal profesinio mokymo programas besimokančius asmenis (kursantus), vidaus reikalų profesinio mokymo įstaigoje ar vidaus reikalų profesinio mokymo įstaigos įvadinio mokymo kursuose besimokančius asmenis (kursantus), kurie yra pasirašę stojimo į vidaus tarnybą sutartį, bei atliekančius karo tarnybą studijuojant karo mokymo įstaigoje asmenis (kariūnus), įvykę nelaimingi atsitikimai darbe arba nustatytos profesinės ligos, kuriuos ištyrus nustatoma, kad jie įvyko esant visoms šioms sąlygoms:
 
 1) dirbant draudėjo nustatytu darbo laiku, taip pat atskiru draudėjo nurodymu paskirtu dirbti laiku bei dirbant tarnybinių komandiruočių laiku;
 
 2) dirbant draudėjo pavestus darbus (įskaitant ir darbo vietos parengimą bei sutvarkymą);
 
 3) dirbant darbą, už kurį mokamas darbo užmokestis, nuo kurio mokamos arba turi būti mokamos nelaimingų atsitikimų darbe socialinio draudimo įmokos, arba kai nelaimingų atsitikimų darbe socialinio draudimo įmokas moka Lietuvos Respublikos biudžeto sandaros įstatyme nurodyti valstybės biudžeto asignavimų valdytojai.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3027](../../pakeitimai/2021/XIII-3027.md), 2020-06-04, paskelbta TAR 2020-06-19, i. k. 2020-13465
 
 3. Draudžiamaisiais įvykiais pripažįstami ir su pareigūno tarnybinių pareigų atlikimu susiję įvykiai, kurių metu pareigūnas patiria rizikos veiksnio (cheminio, fizikinio, biologinio, fizinio arba ergonominio) ar kelių veiksnių poveikį, kurio padarinys yra pareigūno mirtis ar sveikatos sutrikdymas. Draudžiamaisiais įvykiais taip pat pripažįstami apdraustiesiems asmenims, kurie mokosi pataisos pareigūnų švietimo įstaigoje pagal profesinio mokymo programas (kursantams), vidaus reikalų profesinio mokymo įstaigoje ar vidaus reikalų profesinio mokymo įstaigos įvadinio mokymo kursuose ir yra pasirašę stojimo į vidaus tarnybą sutartį (kursantams) arba atlieka karo tarnybą studijuodami karo mokymo įstaigoje (kariūnams), įvykę nelaimingi atsitikimai darbe arba nustatytos profesinės ligos jų mokymo ir pratybų laiku.
 
@@ -204,7 +212,9 @@ DRAUDIMO IŠMOKOS
 
 4. Apdraustajam asmeniui mirus dėl draudžiamojo įvykio, jo šeimos nariams lygiomis dalimis mokama periodinė draudimo išmoka šio įstatymo 26 straipsnyje nustatyta tvarka.
 
-5. Laisvės atėmimu nuteistiems asmenims šio straipsnio 2 dalies 2 ir 3 punktuose nurodytos išmokos skiriamos ir mokamos paleidus juos iš bausmės atlikimo įstaigos.
+5. Neteko galios nuo 2022-01-01
+Straipsnio dalies naikinimas:
+[Nr. XIII-3027](../../pakeitimai/2021/XIII-3027.md), 2020-06-04, paskelbta TAR 2020-06-19, i. k. 2020-13465
 
 6. Šiame straipsnyje nustatytos išmokos apskaičiuojamos ir mokamos Nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo išmokų nuostatuose nustatyta tvarka.
 
@@ -336,6 +346,15 @@ Valstybinio socialinio draudimo fondo valdybos teritorinis skyrius atitinkamai p
 
 5. Apdraustajam asmeniui mirus, vienkartinė draudimo išmoka skiriama asmeniui (asmenims), turinčiam (turintiems) teisę į šią išmoką, pagal jo (jų) prašymą (prašymus) dėl vienkartinės draudimo išmokos skyrimo, kuris (kurie) pateikiamas (pateikiami) ne vėliau kaip per 3 mėnesius nuo nelaimingo atsitikimo darbe, pakeliui į darbą ar iš darbo arba ūmios profesinės ligos pripažinimo draudžiamuoju įvykiu dienos. Tuo atveju, kai kreipiamasi dėl vienkartinės draudimo išmokos skyrimo po apdraustojo asmens mirties gimusiam (gimusiems) jo vaikui (vaikams), kuris (kurie) gimė po nelaimingo atsitikimo darbe, pakeliui į darbą ar iš darbo arba ūmios profesinės ligos pripažinimo draudžiamuoju įvykiu dienos, prašymas turi būti pateiktas ne vėliau kaip per 3 mėnesius nuo vaiko (vaikų) gimimo dienos.
 
+6. Netekto darbingumo periodinės kompensacijos ar periodinės draudimo išmokos apdraustajam asmeniui mirus mokėjimas stabdomas, kai kompensacijos ar išmokos gavėjas įsiteisėjusiu teismo sprendimu yra pripažintas nežinia kur esančiu arba gauti duomenys apie aplinkybes, sudarančias pagrindą nuspręsti, kad kompensacijos ar išmokos gavėjas prarado teisę gauti kompensaciją ar išmoką. Kompensacijos ar išmokos mokėjimas sustabdomas nuo mėnesio, einančio po to mėnesio, kurį atsirado šioje dalyje nurodytos aplinkybės, pirmos dienos. Išnykus šioje dalyje nustatytoms aplinkybėms, kompensacijos ar išmokos mokėjimas pratęsiamas nuo mokėjimo sustabdymo dienos, jeigu teisė gauti kompensaciją ar išmoką jos gavėjui buvo išlikusi. Jeigu paaiškėja, kad asmuo, kuriam kompensacijos ar išmokos mokėjimas buvo sustabdytas, yra miręs (paskelbtas mirusiu), jo įpėdiniams, kuriems paveldėjimo tvarka pereina mirusio (paskelbto mirusiu) asmens turtas, pateikusiems paveldėjimo teisės liudijimą, arba (ir) mirusį (paskelbtą mirusiu) kompensacijos gavėją pergyvenusiam sutuoktiniui, pateikusiam nuosavybės teisės į sutuoktinių bendro turto dalį liudijimą, išmokama mirusiam (paskelbtam mirusiu) asmeniui priklausiusi kompensacija ar išmoka nuo jos mokėjimo sustabdymo dienos iki jo mirties (paskelbimo mirusiu) dienos, bet ne daugiau kaip už 3 metus.
+Papildyta straipsnio dalimi:
+[Nr. XIV-753](../../pakeitimai/2021/XIII-3027.md), 2021-12-14, paskelbta TAR 2021-12-22, i. k. 2021-26585
+
+7. Periodinės draudimo išmokos apdraustajam asmeniui mirus mokėjimas stabdomas, jeigu asmuo neatitinka šio įstatymo 26 straipsnio 1 dalies 1 punkte nustatytų sąlygų. Išmokų mokėjimas atnaujinamas atsiradus šio įstatymo 26 straipsnio 1 dalies 1 punkte nurodytoms išmokų mokėjimo sąlygoms Nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo išmokų nuostatuose nustatytais terminais ir tvarka nuo teisės į šios išmokos mokėjimo atnaujinimą atsiradimo dienos.
+TAR pastaba. 25 straipsnio 7 dalyje nustatyti periodinės draudimo išmokos apdraustajam asmeniui mirus sustabdymas ir atnaujinimas taikomi ir tiems asmenims, kuriems šios išmokos buvo paskirtos, sustabdytos ar atnaujintos iki įstatymo Nr. XIV-753 įsigaliojimo (2022-01-01).
+Papildyta straipsnio dalimi:
+[Nr. XIV-753](../../pakeitimai/2021/XIII-3027.md), 2021-12-14, paskelbta TAR 2021-12-22, i. k. 2021-26585
+
 26 straipsnis. Periodinė draudimo išmoka apdraustajam asmeniui mirus
 
 1. Jeigu apdraustasis asmuo dėl nelaimingo atsitikimo darbe, pakeliui į darbą ar iš darbo arba ūmios profesinės ligos, pripažintų draudžiamaisiais įvykiais, miršta, teisę į periodinę draudimo išmoką turi nedarbingi asmenys, kurie buvo mirusiojo išlaikomi arba jo mirties dieną turėjo teisę gauti jo išlaikymą, taip pat mirusiojo vaikas (vaikai), gimęs (gimę) praėjus ne daugiau kaip 300 dienų po jo mirties. Periodinę draudimo išmoką taip pat turi teisę gauti mirusiojo vaikai (įvaikiai), kurie buvo mirusiojo išlaikomi arba po jo mirties dienos įgijo teisę į jo išlaikymą. Išmoka mokama:
@@ -363,6 +382,11 @@ Straipsnio punkto pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1339](../../pakeitimai/2018/XIII-948.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11434
 
+4. Periodinės draudimo išmokos apdraustajam asmeniui mirus mokėjimas nutraukiamas mirusiojo sutuoktiniui (sutuoktinei) sudarius kitą santuoką.
+TAR pastaba. 26 straipsnio 4 dalies nuostatos taikomos ir tiems asmenims, kuriems periodinės draudimo išmokos apdraustajam asmeniui mirus buvo paskirtos iki įstatymo  Nr. XIV-753 įsigaliojimo (2022-01-01).
+Papildyta straipsnio dalimi:
+[Nr. XIV-753](../../pakeitimai/2021/XIII-3027.md), 2021-12-14, paskelbta TAR 2021-12-22, i. k. 2021-26585
+
 27 straipsnis. Vienkartinė draudimo išmoka apdraustajam asmeniui mirus
 
 1. Apdraustajam asmeniui mirus dėl nelaimingo atsitikimo darbe, pakeliui į darbą ar iš darbo arba ūmios profesinės ligos, pripažintų draudžiamaisiais įvykiais, mirusiojo šeimai išmokama vienkartinė draudimo išmoka, lygi vidutinio šalies darbo užmokesčio (D), galiojusio mirties dėl nelaimingo atsitikimo darbe, pakeliui į darbą ar iš darbo arba ūmios profesinės ligos mėnesį, 46,55 dydžių. Ši išmoka lygiomis dalimis išmokama kiekvienam mirusiojo šeimos nariui.
@@ -379,9 +403,10 @@ NELAIMINGŲ ATSITIKIMŲ DARBE SOCIALINIO DRAUDIMO LĖŠOS
 
 1. Nelaimingų atsitikimų darbe socialiniam draudimui skirtos lėšos įstatymų nustatyta tvarka įtraukiamos į Valstybinio socialinio draudimo fondo biudžetą.
 
-2. Nelaimingų atsitikimų darbe socialinio draudimo pajamas sudaro draudėjų, valstybės biudžeto asignavimų valdytojų šiai draudimo rūšiai mokamos valstybinio socialinio draudimo įmokos, delspinigiai, baudos ir atgręžtinio reikalavimo tvarka iš kaltų asmenų ar jų draudimo įstaigų gautos lėšos. Nelaimingų atsitikimų darbe socialinio draudimo pajamų dalį gali sudaryti lėšos iš Valstybinio socialinio draudimo rezervinio fondo. Jeigu einamaisiais metais šiai draudimo rūšiai yra panaudojamos Valstybinio socialinio draudimo rezervinio fondo lėšos, tai ateinančiais metais valstybinio socialinio draudimo įmokos tarifas šiai draudimo rūšiai didinamas ta dalimi, kurios reikia Valstybinio socialinio draudimo rezervinio fondo panaudotoms lėšoms atkurti.
+2. Nelaimingų atsitikimų darbe socialinio draudimo pajamas sudaro draudėjų, valstybės biudžeto asignavimų valdytojų šiai draudimo rūšiai mokamos valstybinio socialinio draudimo įmokos, palūkanos, delspinigiai, baudos ir atgręžtinio reikalavimo tvarka iš kaltų asmenų ar jų draudimo įstaigų gautos lėšos. Nelaimingų atsitikimų darbe socialinio draudimo pajamų dalį gali sudaryti valstybės biudžeto lėšos ir lėšos iš Valstybinio socialinio draudimo rezervinio fondo.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-827](../../pakeitimai/2017/XIII-827.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20025
+[Nr. XIV-753](../../pakeitimai/2021/XIII-3027.md), 2021-12-14, paskelbta TAR 2021-12-22, i. k. 2021-26585
 
 29 straipsnis. Nelaimingų atsitikimų darbe socialinio draudimo įmokos tarifai
 
@@ -407,10 +432,13 @@ Nelaimingų atsitikimų darbe socialinio draudimo įmokų mokėjimo tvarką nust
 
 31 straipsnis. Lėšų išieškojimas iš kaltų asmenų
 
-Jeigu ištyrus nelaimingą atsitikimą darbe, pakeliui į darbą ar iš darbo nustatoma, kad jis įvyko dėl trečiojo asmens kaltės, Valstybinio socialinio draudimo fondo valdybos teritorinis skyrius atgręžtinio reikalavimo teise išreikalauja išmokėtas išmokų sumas iš kalto asmens Civilinio kodekso nustatyta tvarka. Išmokų sumas, įskaitytinas į atlygintinos žalos, mokamos pagal Lietuvos Respublikos transporto priemonių valdytojų civilinės atsakomybės privalomojo draudimo įstatymą, dydį Valstybinio socialinio draudimo fondo biudžetui kompensuoja draudimo bendrovės.
+1. Jeigu ištyrus nelaimingą atsitikimą darbe, pakeliui į darbą ar iš darbo nustatoma, kad jis įvyko dėl trečiojo asmens kaltės, Valstybinio socialinio draudimo fondo valdybos teritorinis skyrius atgręžtinio reikalavimo teise išreikalauja išmokėtas išmokų sumas iš kalto asmens Civilinio kodekso nustatyta tvarka. Išmokų sumas, įskaitytinas į atlygintinos žalos, mokamos pagal Lietuvos Respublikos transporto priemonių valdytojų civilinės atsakomybės privalomojo draudimo įstatymą, dydį Valstybinio socialinio draudimo fondo biudžetui kompensuoja draudimo bendrovės.
+
+2. Jeigu ištyrus nelaimingą atsitikimą darbe, pakeliui į darbą ar iš darbo nustatoma, kad draudėjas, nesilaikydamas teisės aktų nustatytos tvarkos, pranešimą apie nukentėjusio asmens įdarbinimą pateikė įvykus nelaimingam atsitikimui, išmokėtos išmokų sumos atgręžtinio reikalavimo teise išreikalaujamos iš šio draudėjo.
 
 Straipsnio pakeitimai:
 [Nr. XIII-2890](../../pakeitimai/2020/XIII-2890.md), 2020-05-07, paskelbta TAR 2020-05-21, i. k. 2020-10791
+[Nr. XIV-753](../../pakeitimai/2021/XIII-3027.md), 2021-12-14, paskelbta TAR 2021-12-22, i. k. 2021-26585
 
 IV SKYRIUS
 BAIGIAMOSIOS NUOSTATOS
@@ -428,7 +456,7 @@ Ginčai dėl šio įstatymo taikymo sprendžiami įstatymų nustatyta tvarka.
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                           VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                             VALDAS ADAMKUS
 
 Pakeitimai:
 
@@ -657,3 +685,13 @@ Lietuvos Respublikos nelaimingų atsitikimų darbe ir profesinių ligų socialin
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2890](../../pakeitimai/2020/XIII-2890.md), 2020-05-07, paskelbta TAR 2020-05-21, i. k. 2020-10791
 Lietuvos Respublikos nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatymo Nr. VIII-1509 3, 6, 8, 9, 17, 23, 31 ir 32 straipsnių pakeitimo įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3027](../../pakeitimai/2021/XIII-3027.md), 2020-06-04, paskelbta TAR 2020-06-19, i. k. 2020-13465
+Lietuvos Respublikos nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatymo Nr. VIII-1509 4, 5, 6 ir 11 straipsnių pakeitimo įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-753](../../pakeitimai/2021/XIII-3027.md), 2021-12-14, paskelbta TAR 2021-12-22, i. k. 2021-26585
+Lietuvos Respublikos nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatymo Nr. VIII-1509 2, 25, 26, 28 ir 31 straipsnių pakeitimo įstatymas
