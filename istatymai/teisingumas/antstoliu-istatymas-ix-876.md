@@ -55,7 +55,9 @@ Straipsnio dalies pakeitimai:
 
 6) jis buvo atleistas iš darbo, pareigų ar neteko teisės verstis tam tikra veikla dėl to, kad neatitiko įstatymuose keliamo nepriekaištingos reputacijos reikalavimo, arba buvo atleistas iš teisėjo, prokuroro, advokato, advokato padėjėjo, notaro, kandidato į notarus (asesoriaus), notaro atstovo, teismo antstolio, antstolio, antstolio atstovo, antstolio padėjėjo pareigų arba iš valstybės tarnybos už profesinės ar tarnybinės veiklos pažeidimus ir nuo atleidimo dienos nepraėjo penkeri metai.
 
-2. Lietuvos Respublikos teisingumo ministerija turi teisę gauti iš visų teisėsaugos institucijų, Lietuvos Respublikos sveikatos priežiūros įstaigų, valstybės ir savivaldybių institucijų, valstybės registrų ir informacinių sistemų informaciją, dokumentus ar duomenis (įskaitant asmens duomenis), reikalingus įsitikinti, kad asmuo atitinka šio straipsnio 1 dalyje nustatytus reikalavimus.
+2. Lietuvos Respublikos teisingumo ministerija turi teisę gauti iš visų teisėsaugos institucijų, valstybės ir savivaldybių institucijų, valstybės registrų ir informacinių sistemų informaciją, dokumentus ar duomenis (įskaitant asmens duomenis), reikalingus įsitikinti, kad asmuo atitinka šio straipsnio 1 dalyje nustatytus reikalavimus.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-612](../../pakeitimai/2021/XIV-612.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23534
 
 Straipsnio pakeitimai:
 [Nr. XIII-3216](../../pakeitimai/2020/XIII-3216.md), 2020-06-30, paskelbta TAR 2020-07-15, i. k. 2020-15753
@@ -186,7 +188,9 @@ Straipsnio pakeitimai:
 
 2) jo prašymu;
 
-3) kai dėl sveikatos būklės pagal medicininės komisijos išvadą negali dirbti antstoliu;
+3) Neteko galios nuo 2022-01-01
+Straipsnio punkto naikinimas:
+[Nr. XIV-612](../../pakeitimai/2021/XIV-612.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23534
 
 4) įsiteisėjus teismo nuosprendžiui, kuriuo antstolis nuteistas už nusikalstamą veiką arba pripažintas kaltu dėl nusikalstamos veikos padarymo, bet atleistas nuo baudžiamosios atsakomybės;
 Straipsnio punkto pakeitimai:
@@ -660,7 +664,9 @@ Straipsnio dalies pakeitimai:
 
 2. Antstolių kvalifikacijos kėlimo nuostatus Lietuvos antstolių rūmų prezidiumo teikimu tvirtina teisingumo ministras.
 
-39 straipsnis. Antstolių atestavimas ir sveikatos tikrinimas
+39 straipsnis. Antstolių atestavimas
+Pakeistas straipsnio pavadinimas:
+[Nr. XIV-612](../../pakeitimai/2021/XIV-612.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23534
 
 1. Siekiant patikrinti antstolių kvalifikaciją ir profesines žinias, rengiama eilinė ir neeilinė antstolių atestacijos. Eilinė antstolių atestacija vyksta kas ketveri metai. Antstolius atestuoja Antstolių atestavimo komisija. Šios komisijos personalinę sudėtį, Antstolių atestavimo komisijos nuostatus ir Antstolių atestavimo taisykles tvirtina teisingumo ministras.
 Straipsnio dalies pakeitimai:
@@ -678,7 +684,9 @@ Straipsnio dalies pakeitimai:
 
 3) antstolio neatestuoti ir pasiūlyti teisingumo ministrui spręsti klausimą dėl asmens atleidimo iš antstolių.
 
-5. Antstolis privalo kas penkerius metus tikrintis sveikatą sveikatos apsaugos ministro ir teisingumo ministro nustatyta tvarka.
+5. Neteko galios nuo 2022-01-01
+Straipsnio dalies naikinimas:
+[Nr. XIV-612](../../pakeitimai/2021/XIV-612.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23534
 
 Straipsnio pakeitimai:
 [Nr. X-1837](../../pakeitimai/2008/X-1837.md), 2008-11-14, Žin., 2008, Nr. 138-5444 (2008-12-02), i. k. 1081010ISTA00X-1837
@@ -866,7 +874,7 @@ BAIGIAMOSIOS NUOSTATOS
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                             VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                               VALDAS ADAMKUS
 
 Pakeitimai:
 
@@ -959,3 +967,8 @@ Lietuvos Respublikos antstolių įstatymo Nr. IX-876 10, 12, 15, 18, 21, 29 ir 3
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3216](../../pakeitimai/2020/XIII-3216.md), 2020-06-30, paskelbta TAR 2020-07-15, i. k. 2020-15753
 Lietuvos Respublikos antstolių įstatymo Nr. IX-876 5, 6, 8, 11, 12, 13, 14, 15, 22, 27, 28, 29, 30, 34, 35, 36, 39, 47 ir 49 straipsnių pakeitimo įstatymas
+
+19.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-612](../../pakeitimai/2021/XIV-612.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23534
+Lietuvos Respublikos antstolių įstatymo Nr. IX-876 5, 12 ir 39 straipsnių pakeitimo įstatymas
