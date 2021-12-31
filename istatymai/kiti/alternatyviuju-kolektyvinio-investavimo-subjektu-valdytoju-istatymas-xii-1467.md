@@ -661,8 +661,10 @@ INVESTUOTOJAMS IR PRIEŽIŪROS INSTITUCIJAI TEIKIAMA INFORMACIJA
 
 18) šio įstatymo 19 ir 20 straipsniuose nurodytos informacijos apie kolektyvinio investavimo subjektus atskleidimo taisykles;
 
-19) informaciją, nurodytą Reglamente (ES) 2019/2088.
+19) informaciją, nurodytą Reglamente (ES) 2019/2088 ir Reglamento (ES) 2020/852 5, 6 ir 7 straipsniuose.
 Papildyta straipsnio punktu:
+[Nr. XIV-802](../../pakeitimai/2021/XIV-802.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27380
+Straipsnio punkto pakeitimai:
 [Nr. XIV-802](../../pakeitimai/2021/XIV-802.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27380
 
 2. Valdymo įmonė privalo informuoti investuotojus, prieš jiems įsigyjant kolektyvinio investavimo subjekto investicinių vienetų arba akcijų, apie visus su depozitoriumu sudarytus susitarimus, kurių pagrindu depozitoriumas atleidžiamas nuo atsakomybės, ir nedelsdama – apie šių susitarimų pakeitimus.
@@ -738,8 +740,10 @@ VALDYMO ĮMONĖS IR KOLEKTYVINIO INVESTAVIMO SUBJEKTŲ METŲ VEIKLOS ATASKAITOS 
 
 7) auditoriaus išvada, nurodyta šio įstatymo 23 straipsnio 2 dalyje;
 
-8) informaciją, nurodytą Reglamente (ES) 2019/2088;
+8) informaciją, nurodytą Reglamente (ES) 2019/2088 ir Reglamento (ES) 2020/852 5, 6 ir 7 straipsniuose;
 Papildyta straipsnio punktu:
+[Nr. XIV-802](../../pakeitimai/2021/XIV-802.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27380
+Straipsnio punkto pakeitimai:
 [Nr. XIV-802](../../pakeitimai/2021/XIV-802.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27380
 
 9) kita svarbi informacija, iš kurios investuotojai galėtų daryti pagrįstas išvadas dėl kolektyvinio investavimo subjekto ir jo veiklos rezultatų.
@@ -1700,7 +1704,7 @@ DEPOZITORIUMO IR VALDYMO ĮMONIŲ PRIEŽIŪRA
 
 11. Jeigu priežiūros institucija nesutinka su priemonėmis, kurių kitos valstybės narės priežiūros institucija ėmėsi pagal šio straipsnio 3–10 dalių nuostatas, priežiūros institucija turi teisę kreiptis su prašymu imtis veiksmų pagal Reglamentą (ES) Nr. 1095/2010 į Europos vertybinių popierių ir rinkų instituciją, o ši gali imtis veiksmų atsižvelgdama į įgaliojimus, suteiktus jai remiantis Reglamento (ES) Nr. 1095/2010 19 straipsniu.
 
-12. Priežiūros institucija priežiūros funkcijas atlieka vadovaudamasi šiuo įstatymu, Finansinių priemonių rinkų įstatymu, Lietuvos Respublikos Lietuvos banko įstatymu ir turi šiame ir kituose Lietuvos Respublikos įstatymuose, taip pat Reglamente (ES) Nr. 345/2013, Reglamente (ES) Nr. 346/2013, Reglamente (ES) Nr. 2017/1131, Reglamente (ES) 2019/1156 ir Reglamente (ES) 2019/2088 kompetentingai institucijai nustatytas teises ir pareigas.
+12. Priežiūros institucija priežiūros funkcijas atlieka vadovaudamasi šiuo įstatymu, Finansinių priemonių rinkų įstatymu, Lietuvos Respublikos Lietuvos banko įstatymu ir turi šiame ir kituose Lietuvos Respublikos įstatymuose, taip pat Reglamente (ES) Nr. 345/2013, Reglamente (ES) Nr. 346/2013, Reglamente (ES) Nr. 2017/1131, Reglamente (ES) 2019/1156, Reglamente (ES) 2019/2088 ir Reglamente (ES) 2020/852 kompetentingai institucijai nustatytas teises ir pareigas.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2658](../../pakeitimai/2019/XIII-2658.md), 2019-12-12, paskelbta TAR 2019-12-20, i. k. 2019-20834
 [Nr. XIV-802](../../pakeitimai/2021/XIV-802.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27380
@@ -1719,7 +1723,7 @@ Straipsnio dalies pakeitimai:
 
 4) valdymo įmonės priimančiosios valstybės narės, kurioje valdymo įmonė valdo ir (ar) platina kolektyvinio investavimo subjekto investicinius vienetus ar akcijas, priežiūros institucijos reikalavimu pateikia informaciją, reikalingą norint prižiūrėti, kaip valdymo įmonė laikosi taikomų taisyklių, už kurių laikymosi priežiūrą yra atsakinga ta kompetentinga institucija;
 
-5) kitas šiame ir kituose Lietuvos Respublikos įstatymuose, Reglamente (ES) Nr. 345/2013, Reglamente (ES) Nr. 346/2013, Reglamente (ES) Nr. 2017/1131, Reglamente (ES) 2019/1156 ir Reglamente (ES) 2019/2088 nustatytas funkcijas.
+5) kitas šiame ir kituose Lietuvos Respublikos įstatymuose, Reglamente (ES) Nr. 345/2013, Reglamente (ES) Nr. 346/2013, Reglamente (ES) Nr. 2017/1131, Reglamente (ES) 2019/1156, Reglamente (ES) 2019/2088 ir Reglamente (ES) 2020/852 nustatytas funkcijas.
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2658](../../pakeitimai/2019/XIII-2658.md), 2019-12-12, paskelbta TAR 2019-12-20, i. k. 2019-20834
 [Nr. XIV-802](../../pakeitimai/2021/XIV-802.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27380
@@ -1732,7 +1736,7 @@ Straipsnio punkto pakeitimai:
 
 3) imtis visų reikalingų teisės aktuose nustatytų priemonių dėl valdymo įmonių, jeigu šios pažeidžia Lietuvos Respublikos teisės aktuose nustatytus reikalavimus.
 
-3. Priežiūros institucija, įgyvendindama Reglamento (ES) Nr. 345/2013, Reglamento (ES) Nr. 346/2013, Reglamento (ES) 2019/1156 ir Reglamento (ES) 2019/2088 jai pavestas funkcijas, turi šio straipsnio 2 dalies 1 ir 2 punktuose, šio įstatymo 60 straipsnio 1 dalies 8, 9 punktuose, taip pat Lietuvos banko įstatymo 42 straipsnio 4 dalies 2, 3, 6, 7, 8, 9, 10, 11 punktuose ir 8, 9 dalyse nustatytas teises.
+3. Priežiūros institucija, įgyvendindama Reglamento (ES) Nr. 345/2013, Reglamento (ES) Nr. 346/2013, Reglamento (ES) 2019/1156, Reglamento (ES) 2019/2088 ir Reglamento (ES) 2020/852 jai pavestas funkcijas, turi šio straipsnio 2 dalies 1 ir 2 punktuose, šio įstatymo 60 straipsnio 1 dalies 8, 9 punktuose, taip pat Lietuvos banko įstatymo 42 straipsnio 4 dalies 2, 3, 6, 7, 8, 9, 10, 11 punktuose ir 8, 9 dalyse nustatytas teises.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2658](../../pakeitimai/2019/XIII-2658.md), 2019-12-12, paskelbta TAR 2019-12-20, i. k. 2019-20834
 [Nr. XIV-802](../../pakeitimai/2021/XIV-802.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27380
@@ -1818,7 +1822,7 @@ ATSAKOMYBĖ UŽ ŠIO ĮSTATYMO PAŽEIDIMUS
 
 9) panaikina valdymo įmonei išduotos licencijos galiojimą.
 
-2. Priežiūros institucija valdymo įmonėms, pažeidusioms Reglamento (ES) Nr. 345/2013, Reglamento (ES) Nr. 346/2013, Reglamento (ES) Nr. 231/2013, Reglamento (ES) Nr. 2017/1131, Reglamento (ES) 2019/1156 ar Reglamento (ES) 2019/2088 nuostatas, turi teisę:
+2. Priežiūros institucija valdymo įmonėms, pažeidusioms Reglamento (ES) Nr. 345/2013, Reglamento (ES) Nr. 346/2013, Reglamento (ES) Nr. 231/2013, Reglamento (ES) Nr. 2017/1131, Reglamento (ES) 2019/1156, Reglamento (ES) 2019/2088 ar Reglamento (ES) 2020/852 5, 6 ir 7 straipsnių nuostatas, turi teisę:
 
 1) taikyti šio straipsnio 1 dalies 1, 2, 3, 4 ir 5 punktuose nurodytas poveikio priemones;
 
@@ -1850,7 +1854,7 @@ Straipsnio dalies pakeitimai:
 
 4) valdymo įmonė nebeatitinka reikalavimų, kuriais remiantis buvo išduota licencija;
 
-5) pažeisti Reglamente (EB) Nr. 1060/2009, Reglamente (ES) Nr. 2017/1131, Reglamente (ES) 2019/1156 ar Reglamente (ES) 2019/2088 nustatyti reikalavimai;
+5) pažeisti Reglamente (EB) Nr. 1060/2009, Reglamente (ES) Nr. 2017/1131, Reglamente (ES) 2019/1156, Reglamente (ES) 2019/2088 ar Reglamento (ES) 2020/852 5, 6 ir 7 straipsniuose nustatyti reikalavimai;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2658](../../pakeitimai/2019/XIII-2658.md), 2019-12-12, paskelbta TAR 2019-12-20, i. k. 2019-20834
 [Nr. XIV-802](../../pakeitimai/2021/XIV-802.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27380
@@ -1928,6 +1932,10 @@ priedas
 9. 2019 m. birželio 20 d. Europos Parlamento ir Tarybos reglamentas (ES) 2019/1156 dėl palankesnių sąlygų tarpvalstybiniu mastu platinti kolektyvinio investavimo subjektų investicinius vienetus ar akcijas sudarymo, kuriuo iš dalies keičiami reglamentai (ES) Nr. 345/2013, (ES) Nr. 346/2013 ir (ES) Nr. 1286/2014.
 
 10. 2019 m. lapkričio 27 d. Europos Parlamento ir Tarybos reglamentas (ES) 2019/2088 dėl su tvarumu susijusios informacijos atskleidimo finansinių paslaugų sektoriuje su paskutiniais pakeitimais, padarytais 2020 m. birželio 18 d. Europos Parlamento ir Tarybos reglamentu (ES) 2020/852.
+
+11. 2020 m. birželio 18 d. Europos Parlamento ir Tarybos reglamentas (ES) 2020/852 dėl sistemos tvariam investavimui palengvinti sukūrimo, kuriuo iš dalies keičiamas Reglamentas (ES) 2019/2088.
+Papildyta punktu:
+[Nr. XIV-802](../../pakeitimai/2021/XIV-802.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27380
 
 Priedo pakeitimai:
 [Nr. XIV-802](../../pakeitimai/2021/XIV-802.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27380
