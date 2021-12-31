@@ -30,6 +30,13 @@ BENDROSIOS NUOSTATOS
 
 4. Biudžetinės įstaigos interneto svetainėje turi būti Civilinio kodekso 2.44 straipsnyje nurodyta informacija.
 
+21 straipsnis. Lietuvos Respublikos prekybos atstovybė
+
+Lietuvos Respublikos prekybos atstovybė – Lietuvos Respublikos ekonomikos ir inovacijų ministerijos atstovybė, veikianti užsienyje ir padedanti įgyvendinti valstybės ekonomikos politiką (toliau – prekybos atstovybė).
+
+Papildyta straipsniu:
+[Nr. XIV-557](../../pakeitimai/2021/XIII-3310.md), 2021-09-30, paskelbta TAR 2021-10-08, i. k. 2021-21225
+
 3 straipsnis. Biudžetinės įstaigos teisės ir pareigos
 
 1. Biudžetinė įstaiga gali turėti ir įgyti tik tokias civilines teises ir pareigas, kurios neprieštarauja biudžetinės įstaigos nuostatams ir jos veiklos tikslams.
@@ -44,6 +51,10 @@ Papildyta straipsnio dalimi:
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIII-935](../../pakeitimai/2017/XIII-935.md), 2017-12-19, paskelbta TAR 2017-12-29, i. k. 2017-21610
 
+41. Ekonomikos ir inovacijų ministerija, jos savininko teises ir pareigas įgyvendinančios institucijos pritarimu, gali steigti ir panaikinti prekybos atstovybes.
+Papildyta straipsnio dalimi:
+[Nr. XIV-557](../../pakeitimai/2021/XIII-3310.md), 2021-09-30, paskelbta TAR 2021-10-08, i. k. 2021-21225
+
 5. Biudžetinei įstaigai draudžiama:
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIII-935](../../pakeitimai/2017/XIII-935.md), 2017-12-19, paskelbta TAR 2017-12-29, i. k. 2017-21610
@@ -52,7 +63,9 @@ Straipsnio dalies numeracijos pakeitimas:
 Straipsnio punkto pakeitimai:
 [Nr. XIII-935](../../pakeitimai/2017/XIII-935.md), 2017-12-19, paskelbta TAR 2017-12-29, i. k. 2017-21610
 
-2) steigti atstovybes;
+2) steigti atstovybes (išskyrus prekybos atstovybes);
+Straipsnio punkto pakeitimai:
+[Nr. XIV-557](../../pakeitimai/2021/XIII-3310.md), 2021-09-30, paskelbta TAR 2021-10-08, i. k. 2021-21225
 
 3) užtikrinti kitų asmenų prievolių vykdymą.
 
@@ -478,3 +491,13 @@ Lietuvos Respublikos biudžetinių įstaigų įstatymo Nr. I-1113 9-1 straipsnio
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-548](../../pakeitimai/2021/XIV-548.md), 2021-09-30, paskelbta TAR 2021-10-15, i. k. 2021-21635
 Lietuvos Respublikos biudžetinių įstaigų įstatymo Nr. I-1113 9-1 straipsnio pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIII-3310](../../pakeitimai/2021/XIII-3310.md), 2020-10-01, paskelbta TAR 2020-10-13, i. k. 2020-21248
+Lietuvos Respublikos biudžetinių įstaigų įstatymo Nr. I-1113 III skyriaus pavadinimo, 11, 13 ir 14 straipsnių pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-557](../../pakeitimai/2021/XIII-3310.md), 2021-09-30, paskelbta TAR 2021-10-08, i. k. 2021-21225
+Lietuvos Respublikos biudžetinių įstaigų įstatymo Nr. I-1113 3 straipsnio pakeitimo ir Įstatymo papildymo 2-1 straipsniu įstatymas
