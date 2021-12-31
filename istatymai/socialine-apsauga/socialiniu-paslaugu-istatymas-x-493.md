@@ -1153,9 +1153,11 @@ Straipsnio dalies pakeitimai:
 [Nr. XI-777](../../pakeitimai/2010/XI-777.md), 2010-04-22, Žin., 2010, Nr. 53-2598 (2010-05-08), i. k. 1101010ISTA00XI-777
 [Nr. XIII-3344](../../pakeitimai/2020/XIII-3342.md), 2020-11-05, paskelbta TAR 2020-11-13, i. k. 2020-23926
 
-41. Socialinės paslaugos senyvo amžiaus asmenims, suaugusiems asmenims su negalia, vaikams su negalia, iki 2007 m. sausio 1 d. pradėjusiems gauti ilgalaikę socialinę globą apskričių viršininkų socialinių paslaugų įstaigose ir nepertraukiamai ją gavusiems iki 2020 m. spalio 31 d. imtinai, nuo 2020 m. lapkričio 1 d. finansuojamos iš valstybės biudžeto lėšų, netaikant šio įstatymo aštuntojo skirsnio nuostatų.
+41. Socialinės paslaugos senyvo amžiaus asmenims, suaugusiems asmenims su negalia, vaikams su negalia, iki 2007 m. sausio 1 d. pradėjusiems gauti ilgalaikę socialinę globą apskričių viršininkų socialinių paslaugų įstaigose ir nepertraukiamai ją gavusiems iki 2020 m. spalio 31 d. imtinai, nuo 2020 m. lapkričio 1 d. socialinės apsaugos ir darbo ministro nustatyta tvarka finansuojamos iš valstybės biudžeto lėšų, netaikant šio įstatymo aštuntojo skirsnio nuostatų.
 Papildyta straipsnio dalimi:
 [Nr. XIII-3344](../../pakeitimai/2020/XIII-3342.md), 2020-11-05, paskelbta TAR 2020-11-13, i. k. 2020-23926
+Straipsnio dalies pakeitimai:
+[Nr. XIV-877](../../pakeitimai/2021/XIV-877.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27777
 
 5. Socialinės paslaugos asmenims, iki 2007 m. sausio 1 d. pradėjusiems jas gauti apskrities viršininko socialinių paslaugų įstaigose, kurių savininko teisės ir pareigos yra perduotos savivaldybėms, finansuojamos iš valstybės biudžeto specialiųjų tikslinių dotacijų savivaldybių biudžetams, netaikant šio įstatymo aštuntojo skirsnio nuostatų.
 Papildyta straipsnio dalimi:
