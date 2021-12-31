@@ -1227,7 +1227,7 @@ INFORMACIJOS ATSKLEIDIMAS
 
 2) aktualias pensijų fondo ypatybes, įskaitant išmokų rūšį;
 
-3) tai, ar taikant investavimo metodą atsižvelgiama į aplinkos, klimato kaitos, socialinius ir organizacijos valdymo veiksnius ir kaip tai daroma, bei tai, kaip įgyvendinamas Reglamentas (ES) 2019/2088, ir
+3) tai, ar taikant investavimo metodą atsižvelgiama į aplinkos, klimato kaitos, socialinius ir organizacijos valdymo veiksnius ir kaip tai daroma, bei tai, kaip įgyvendinamas Reglamentas (ES) 2019/2088 ir Reglamento (ES) 2020/852 5, 6 ir 7 straipsniai, ir
 Straipsnio punkto pakeitimai:
 [Nr. XIV-805](../../pakeitimai/2021/XIV-805.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27383
 
@@ -1296,8 +1296,10 @@ PENSIJŲ ASOCIACIJŲ VEIKLOS PRIEŽIŪRA
 
 3) stebi, analizuoja, tikrina ir kitaip prižiūri pensijų asociacijų veiklą, taip pat kaip laikomasi reikalavimų, taikomų techniniams atidėjiniams ir jų finansavimui, reguliuojamoms nuosavoms lėšoms, turimai mokumo atsargai, būtinajai mokumo atsargai, investavimui, investicijų valdymui, valdymo sistemai ir pensijų fondo dalyviams bei išmokų gavėjams teiktinai informacijai;
 
-4) atlieka Reglamente (ES) 2019/2088 kompetentingai institucijai nustatytas funkcijas;
+4) atlieka Reglamente (ES) 2019/2088 ir Reglamente (ES) 2020/852 kompetentingai institucijai nustatytas funkcijas;
 Papildyta straipsnio punktu:
+[Nr. XIV-805](../../pakeitimai/2021/XIV-805.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27383
+Straipsnio punkto pakeitimai:
 [Nr. XIV-805](../../pakeitimai/2021/XIV-805.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27383
 
 5) atlieka kitas šiame ir kituose įstatymuose, kurių laikymosi priežiūra priskirta priežiūros institucijos kompetencijai, nustatytas funkcijas.
@@ -1410,7 +1412,7 @@ Priežiūros institucija taiko šias poveikio priemones:
 
 10) nustatyta tvarka nevykdomi arba netinkamai vykdomi priežiūros institucijos pagal šio įstatymo 61 straipsnį duoti privalomi nurodymai;
 
-11) pažeisti Reglamente (EB) Nr. 1060/2009 ar Reglamente (ES) 2019/2088 nustatyti reikalavimai;
+11) pažeisti Reglamente (EB) Nr. 1060/2009, Reglamente (ES) 2019/2088 ar Reglamento (ES) 2020/852 5, 6 ir 7 straipsniuose nustatyti reikalavimai;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-805](../../pakeitimai/2021/XIV-805.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27383
 
@@ -1571,8 +1573,14 @@ priedas
 
 7. 2019 m. lapkričio 27 d. Europos Parlamento ir Tarybos reglamentas (ES) 2019/2088 dėl su tvarumu susijusios informacijos atskleidimo finansinių paslaugų sektoriuje su paskutiniais pakeitimais, padarytais 2020 m. birželio 18 d. Europos Parlamento ir Tarybos reglamentu (ES) 2020/852.
 
+8. 2020 m. birželio 18 d. Europos Parlamento ir Tarybos reglamentas (ES) 2020/852 dėl sistemos tvariam investavimui palengvinti sukūrimo, kuriuo iš dalies keičiamas Reglamentas (ES) 2019/2088.
+Papildyta punktu:
+[Nr. XIV-805](../../pakeitimai/2021/XIV-805.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27383
+
 Priedo pakeitimai:
 [Nr. XIV-805](../../pakeitimai/2021/XIV-805.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27383
+
+part_4defdbc1cb4e48498f0bf06040161ed8_end
 
 Pakeitimai:
 
