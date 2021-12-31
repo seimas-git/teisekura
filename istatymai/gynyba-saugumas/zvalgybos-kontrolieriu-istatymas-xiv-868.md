@@ -465,3 +465,5 @@ BAIGIAMOSIOS NUOSTATOS
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 Respublikos Prezidentas                                                                                          Gitanas Nausėda
+
+part_ad40c60252a241a1b74b2e5651de5e44_end
