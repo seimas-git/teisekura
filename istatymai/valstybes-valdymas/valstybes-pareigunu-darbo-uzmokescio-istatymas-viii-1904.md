@@ -70,9 +70,13 @@ Papildyta straipsnio punktu:
 Straipsnio punkto pakeitimai:
 [Nr. XIII-939](../../pakeitimai/2017/XIII-768.md), 2017-12-19, paskelbta TAR 2017-12-29, i. k. 2017-21626
 
-13) Vyriausybės atstovams.
+13) Vyriausybės atstovams;
 Papildyta straipsnio punktu:
 [Nr. XIII-1481](../../pakeitimai/2019/XIII-1481.md), 2018-09-18, paskelbta TAR 2018-09-24, i. k. 2018-14925
+
+14) žvalgybos kontrolieriams.
+Papildyta straipsnio punktu:
+[Nr. XIV-873](../../pakeitimai/2021/XIV-873.md), 2021-12-23, paskelbta TAR 2021-12-25, i. k. 2021-26910
 
 Straipsnio pakeitimai:
 Nr. VIII-2057, 00.10.17, Žin., 2000, Nr.92-2887 (00.10.31)
@@ -499,6 +503,17 @@ IV. VALSTYBĖS PAREIGŪNŲ PAREIGINĖS ALGOS
  Vyriausybės atstovas
  13
 
+ 15.
+ Žvalgybos kontrolierių įstaiga:
+
+ 15.1.
+ įstaigos vadovas
+ 15,5
+
+ 15.2.
+ žvalgybos kontrolieriai
+ 14,5
+
 Pastaba. Komisijų ir tarybų, kurių posėdžiai vyksta periodiškai, nariams pareiginės algos dydis apskaičiuojamas proporcingai dirbtam laikui.
 
 V. ŽVALGYBOS PAREIGŪNŲ PAREIGINĖS ALGOS
@@ -605,6 +620,7 @@ Priedo pakeitimai:
 [Nr. XIII-1972](../../pakeitimai/2019/XIII-1481.md), 2019-02-14, paskelbta TAR 2019-02-26, i. k. 2019-03170
 [Nr. XIII-2431](../../pakeitimai/2019/XIII-2431.md), 2019-09-19, paskelbta TAR 2019-10-09, i. k. 2019-16069
 [Nr. XIII-2751](../../pakeitimai/2019/XIII-2431.md), 2019-12-20, paskelbta TAR 2019-12-30, i. k. 2019-21567
+[Nr. XIV-873](../../pakeitimai/2021/XIV-873.md), 2021-12-23, paskelbta TAR 2021-12-25, i. k. 2021-26910
 
 Pakeitimai:
 
@@ -972,3 +988,8 @@ Lietuvos Respublikos valstybės politikų ir valstybės pareigūnų darbo apmok�
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2751](../../pakeitimai/2019/XIII-2431.md), 2019-12-20, paskelbta TAR 2019-12-30, i. k. 2019-21567
 Lietuvos Respublikos valstybės politikų ir valstybės pareigūnų darbo apmokėjimo įstatymo Nr. VIII-1904 5 straipsnio ir priedėlio pakeitimo įstatymas
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-873](../../pakeitimai/2021/XIV-873.md), 2021-12-23, paskelbta TAR 2021-12-25, i. k. 2021-26910
+Lietuvos Respublikos valstybės politikų ir valstybės pareigūnų darbo apmokėjimo įstatymo Nr. VIII-1904 2 straipsnio ir priedėlio pakeitimo įstatymas
