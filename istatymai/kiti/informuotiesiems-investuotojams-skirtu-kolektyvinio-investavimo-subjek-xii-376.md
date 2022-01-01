@@ -530,7 +530,9 @@ KOLEKTYVINIO INVESTAVIMO SUBJEKTŲ VEIKLOS REIKALAVIMAI
 
 2. Kiekvieno kolektyvinio investavimo subjekto turtas visą laiką turi būti atskirtas nuo valdymo įmonės, vadovų, kitų valdymo įmonės valdomų kolektyvinio investavimo subjektų ir kitų asmenų turto ir įtrauktas į apskaitą atskirai.
 
-3. Valdymo įmonės valdomo kolektyvinio investavimo subjekto, investicinės bendrovės-valdytojos finansinis turtas (pinigai, indėliai, finansinės priemonės ir kita) turi būti laikomas ir įtraukiamas į apskaitą pas turto saugotoją atidarytoje sąskaitoje (sąskaitose) atskirai nuo valdymo įmonei, investicinei bendrovei-valdytojai ir turto saugotojui priklausančio turto. Finansinio turto saugotoju gali būti tik licencijuota kredito įstaiga, turinti teisę Lietuvos Respublikoje ar kitoje valstybėje narėje teikti investicines paslaugas, arba licencijuota finansų maklerio įmonė, turinti teisę Lietuvos Respublikoje ar kitoje valstybėje narėje teikti papildomas paslaugas – saugoti ir administruoti finansines priemones klientų sąskaita – ir turinti ne mažesnį kaip 730 000 eurų pradinį kapitalą, ir turinti buveinę ar padalinį Lietuvos Respublikoje. Valdymo įmonė, gavusi savo valdomo kolektyvinio investavimo subjekto dalyvio lėšas, investicinė bendrovė-valdytoja, gavusi savo dalyvio lėšas, privalo nedelsdamos jas pervesti į sąskaitą (sąskaitas), atidarytą (atidarytas) pas turto saugotoją.
+3. Valdymo įmonės valdomo kolektyvinio investavimo subjekto, investicinės bendrovės-valdytojos finansinis turtas (pinigai, indėliai, finansinės priemonės ir kita) turi būti laikomas ir įtraukiamas į apskaitą pas turto saugotoją atidarytoje (atidarytose) sąskaitoje (sąskaitose) atskirai nuo valdymo įmonei, investicinei bendrovei-valdytojai ir turto saugotojui priklausančio turto. Finansinio turto saugotoju gali būti tik licencijuota kredito įstaiga, turinti teisę Lietuvos Respublikoje ar kitoje valstybėje narėje teikti investicines paslaugas, arba Lietuvos Respublikoje buveinę ar padalinį turinti licencijuota finansų maklerio įmonė, turinti teisę Lietuvos Respublikoje ar kitoje valstybėje narėje teikti papildomas paslaugas – saugoti ir administruoti finansines priemones klientų sąskaita – ir turinti ne mažesnį kaip 750 000 eurų pradinį kapitalą. Valdymo įmonė, gavusi savo valdomo kolektyvinio investavimo subjekto dalyvio lėšas, investicinė bendrovė-valdytoja, gavusi savo dalyvio lėšas, privalo nedelsdamos jas pervesti į sąskaitą (sąskaitas), atidarytą (atidarytas) pas turto saugotoją.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-834](../../pakeitimai/2021/XIV-834.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27726
 
 4. Valdymo įmonė ar investicinė bendrovė-valdytoja, siekdamos užtikrinti šiame straipsnyje nustatytų reikalavimų įgyvendinimą, privalo:
 
@@ -1459,3 +1461,8 @@ Lietuvos Respublikos informuotiesiems investuotojams skirtų kolektyvinio invest
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-803](../../pakeitimai/2021/XIV-803.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27381
 Lietuvos Respublikos informuotiesiems investuotojams skirtų kolektyvinio investavimo subjektų įstatymo Nr. XII-376 52, 61, 65 straipsnių, priedo pakeitimo ir Įstatymo papildymo 50-1 straipsniu įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-834](../../pakeitimai/2021/XIV-834.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27726
+Lietuvos Respublikos informuotiesiems investuotojams skirtų kolektyvinio investavimo subjektų įstatymo Nr. XII-376 19 straipsnio pakeitimo įstatymas
