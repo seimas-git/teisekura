@@ -1,10 +1,5 @@
 Įstatymas paskelbtas: Žin. 2008, Nr. 6-212, i. k. 1071010ISTA00X-1409
 
-TAR pastaba. Įstatymo Nr. XIII-2217 nuostatos taikomos pažeidimams, padarytiems po šio įstatymo įsigaliojimo (2019-09-01).
-Lietuvos Respublikos Seimas, Įstatymas
-[Nr. XIII-2217](../../pakeitimai/2019/XIII-2217.md), 2019-06-13, paskelbta TAR 2019-06-25, i. k. 2019-10159
-Lietuvos Respublikos nesąžiningos komercinės veiklos vartotojams draudimo įstatymo Nr. X-1409 13, 14, 16 ir 20 straipsnių pakeitimo įstatymas
-
 LIETUVOS RESPUBLIKOS  NESĄŽININGOS KOMERCINĖS VEIKLOS VARTOTOJAMS DRAUDIMO  ĮSTATYMAS
 
 2007 m. gruodžio 21 d. Nr. X-1409
@@ -449,7 +444,9 @@ Straipsnio pakeitimai:
 
 9) sprendimo apskundimo terminai ir tvarka.
 
-3. Tarnybos nutarimai per tris darbo dienas nuo jų priėmimo registruotu paštu išsiunčiami asmenims, dėl kurių šie nutarimai priimti.
+3. Tarnybos nutarimai per tris darbo dienas nuo jų priėmimo išsiunčiami asmenims, dėl kurių šie nutarimai priimti, ir paskelbiami Tarnybos interneto svetainėje nepažeidžiant asmens duomenų apsaugos, valstybės, tarnybos, komercinės, banko, profesinės ir kitų įstatymų saugomų paslapčių apsaugos reikalavimų, taip pat vartotojo teisės į privataus gyvenimo neliečiamumą. Tarnybos interneto svetainėje kartu su Tarnybos nutarimais nurodoma informacija apie nukentėjusių vartotojų teisių gynimo tvarką, susijusią su jų teisės į pažeistų teisių gynimą įgyvendinimu. Tarnybos nutarimai Tarnybos interneto svetainėje nustojami skelbti praėjus trejiems metams nuo jų priėmimo dienos. Tarnybos nutarime išdėstyti teisiniai argumentai visais atvejais yra vieši.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-887](../../pakeitimai/2021/XIV-887.md), 2021-12-23, paskelbta TAR 2022-01-04, i. k. 2022-00068
 
 22 straipsnis. Nutarimų vykdymas
 
@@ -514,3 +511,8 @@ Lietuvos Respublikos nesąžiningos komercinės veiklos vartotojams draudimo įs
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2217](../../pakeitimai/2019/XIII-2217.md), 2019-06-13, paskelbta TAR 2019-06-25, i. k. 2019-10159
 Lietuvos Respublikos nesąžiningos komercinės veiklos vartotojams draudimo įstatymo Nr. X-1409 13, 14, 16 ir 20 straipsnių pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-887](../../pakeitimai/2021/XIV-887.md), 2021-12-23, paskelbta TAR 2022-01-04, i. k. 2022-00068
+Lietuvos Respublikos nesąžiningos komercinės veiklos vartotojams draudimo įstatymo Nr. X-1409 2, 5, 6, 7, 13, 14, 16, 20, 21, 23 straipsnių ir priedo pakeitimo ir Įstatymo papildymo 12-1 straipsniu įstatymas
