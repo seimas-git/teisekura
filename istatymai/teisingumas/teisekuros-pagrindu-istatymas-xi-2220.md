@@ -503,7 +503,9 @@ TEISĖS AKTŲ PRIĖMIMAS, PASIRAŠYMAS, REGISTRAVIMAS, SKELBIMAS IR ĮSIGALIOJIM
 
 2. Priimtas teisės aktas negali būti taisomas, išskyrus po teisės akto priėmimo pastebėtas rašybos ir gramatines klaidas, nekeičiančias teisės akto turinio ir prasmės.
 
-3. Priimtus teisės aktus pasirašo tam įgaliojimus turintys subjektai teisės aktų nustatyta tvarka. Priimti teisės aktai, išskyrus įstatymus ir kitus Respublikos Prezidento pasirašomus teisės aktus, gali būti pasirašomi Teisės aktų informacinėje sistemoje saugiu elektroniniu parašu.
+3. Priimtus teisės aktus pasirašo tam įgaliojimus turintys subjektai teisės aktų nustatyta tvarka. Priimti teisės aktai gali būti pasirašomi saugiu elektroniniu parašu.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-857](../../pakeitimai/2021/XIV-857.md), 2021-12-23, paskelbta TAR 2022-01-04, i. k. 2022-00065
 
 19 straipsnis. Teisės aktų registravimas ir skelbimas
 
@@ -827,3 +829,8 @@ Lietuvos Respublikos teisėkūros pagrindų įstatymo Nr. XI-2220 papildymo 5-1,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3243](../../pakeitimai/2020/XIII-3171.md), 2020-06-30, paskelbta TAR 2020-07-16, i. k. 2020-15880
 Lietuvos Respublikos teisėkūros pagrindų įstatymo Nr. XI-2220 20 straipsnio pakeitimo ir Įstatymo papildymo ketvirtuoju-1 skirsniu įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-857](../../pakeitimai/2021/XIV-857.md), 2021-12-23, paskelbta TAR 2022-01-04, i. k. 2022-00065
+Lietuvos Respublikos teisėkūros pagrindų įstatymo Nr. XI-2220 18 straipsnio pakeitimo įstatymas
