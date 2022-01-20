@@ -114,7 +114,9 @@ Nevyriausybinių organizacijų plėtros valstybės politika formuojama ir įgyve
 
 3. Personalinę Nevyriausybinių organizacijų tarybos sudėtį tvirtina socialinės apsaugos ir darbo ministras. Nevyriausybinių organizacijų tarybos nario kadencijos trukmė – dveji metai.
 
-4. Nevyriausybinių organizacijų tarybos pirmininką ir pirmininko pavaduotoją vienų metų kadencijai iš Nevyriausybinių organizacijų tarybos narių visų jos narių balsų dauguma slaptu balsavimu renka Nevyriausybinių organizacijų taryba Tarybos nuostatuose nustatyta tvarka. Nevyriausybinių organizacijų tarybos pirmininku išrinkus valstybės institucijos ar įstaigos atstovą arba Lietuvos savivaldybių asociacijos atstovą, pirmininko pavaduotoju turi būti renkamas nevyriausybinių organizacijų atstovas. Nevyriausybinių organizacijų tarybos pirmininku išrinkus nevyriausybinių organizacijų atstovą, pirmininko pavaduotoju renkamas valstybės institucijos ar įstaigos atstovas ar Lietuvos savivaldybių asociacijos atstovas.
+4. Nevyriausybinių organizacijų tarybos pirmininką ir pirmininko pavaduotoją dvejų metų kadencijai iš Nevyriausybinių organizacijų tarybos narių visų jos narių balsų dauguma slaptu balsavimu renka Nevyriausybinių organizacijų taryba Tarybos nuostatuose nustatyta tvarka. Nevyriausybinių organizacijų tarybos pirmininku renkamas nevyriausybinių organizacijų atstovas, o pirmininko pavaduotoju – valstybės institucijos ar įstaigos atstovas arba Lietuvos savivaldybių asociacijos atstovas.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-916](../../pakeitimai/2022/XIV-916.md), 2022-01-20, paskelbta TAR 2022-01-27, i. k. 2022-01289
 
 5. Nevyriausybinių organizacijų taryba nagrinėja nevyriausybinių organizacijų plėtros klausimus ir teikia Lietuvos Respublikos Seimui, Vyriausybei, ministerijoms, valstybės ir savivaldybių institucijoms ir įstaigoms pasiūlymus dėl nevyriausybinių organizacijų plėtros valstybės politikos, jos įgyvendinimo, nevyriausybinių organizacijų programų ir projektų finansavimo prioritetų. Nevyriausybinių organizacijų taryba kas dveji metai atlieka nevyriausybinių organizacijų veiklos Lietuvos Respublikoje vertinimą ir paskelbia vertinimo rezultatus, atlieka kitas Tarybos nuostatuose nustatytas funkcijas.
 
@@ -126,7 +128,9 @@ Nevyriausybinių organizacijų plėtros valstybės politika formuojama ir įgyve
 
 3. Savivaldybės nevyriausybinių organizacijų taryba sudaroma taip, kad ne daugiau kaip 1/2 tarybos narių būtų savivaldybės institucijų ir įstaigų atstovai ir ne mažiau kaip 1/2 tarybos narių būtų nevyriausybinių organizacijų, veikiančių savivaldybės teritorijoje, atstovai. Savivaldybės nevyriausybinių organizacijų tarybos nario kadencijos trukmė – dveji metai. Nevyriausybinių organizacijų atstovus į savivaldybės nevyriausybinių organizacijų tarybą pasiūlo savivaldybės teritorijoje veikiančios nevyriausybinių organizacijų asociacijos. Jeigu savivaldybės teritorijoje nėra veikiančių nevyriausybinių organizacijų asociacijų, nevyriausybinių organizacijų atstovus savivaldybės nevyriausybinių organizacijų tarybos nuostatuose nustatyta tvarka pasiūlo savivaldybės teritorijoje veikiančios nevyriausybinės organizacijos.
 
-4. Savivaldybės nevyriausybinių organizacijų tarybos pirmininką ir pirmininko pavaduotoją vienų metų kadencijai iš savivaldybės nevyriausybinių organizacijų tarybos narių visų jos narių balsų dauguma slaptu balsavimu renka savivaldybės nevyriausybinių organizacijų taryba savivaldybės nevyriausybinių organizacijų tarybos nuostatuose nustatyta tvarka. Savivaldybės nevyriausybinių organizacijų tarybos pirmininku išrinkus savivaldybės institucijos ar įstaigos atstovą, pirmininko pavaduotoju turi būti renkamas nevyriausybinių organizacijų atstovas. Savivaldybės nevyriausybinių organizacijų tarybos pirmininku išrinkus nevyriausybinių organizacijų atstovą, pirmininko pavaduotoju renkamas savivaldybės institucijos ar įstaigos atstovas.
+4. Savivaldybės nevyriausybinių organizacijų tarybos pirmininką ir pirmininko pavaduotoją dvejų metų kadencijai iš savivaldybės nevyriausybinių organizacijų tarybos narių visų jos narių balsų dauguma slaptu balsavimu renka savivaldybės nevyriausybinių organizacijų taryba savivaldybės nevyriausybinių organizacijų tarybos nuostatuose nustatyta tvarka. Savivaldybės nevyriausybinių organizacijų tarybos pirmininku renkamas nevyriausybinių organizacijų atstovas, o pirmininko pavaduotoju – savivaldybės institucijos ar įstaigos atstovas.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-916](../../pakeitimai/2022/XIV-916.md), 2022-01-20, paskelbta TAR 2022-01-27, i. k. 2022-01289
 
 5. Savivaldybės nevyriausybinių organizacijų taryba:
 
@@ -140,7 +144,9 @@ Nevyriausybinių organizacijų plėtros valstybės politika formuojama ir įgyve
 
 5) atlieka kitas savivaldybės nevyriausybinių organizacijų tarybos nuostatuose nustatytas funkcijas.
 
-6. Savivaldybės, kurios teritorijoje yra iki 100 000 gyventojų, tarybos sprendimu, suderintu su savivaldybės teritorijoje veikiančiomis  bendruomeninėmis organizacijomis, savivaldybės nevyriausybinių organizacijų tarybai gali būti pavesta atlikti ir savivaldybės bendruomeninių organizacijų tarybos funkcijas.
+6. Savivaldybės, kurios teritorijoje yra iki 100 000 gyventojų, tarybos sprendimu savivaldybės nevyriausybinių organizacijų tarybai gali būti Bendruomeninių organizacijų plėtros įstatymo 8 straipsnio 6 dalyje nustatyta tvarka pavesta atlikti ir savivaldybės bendruomeninių organizacijų tarybos funkcijas.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-916](../../pakeitimai/2022/XIV-916.md), 2022-01-20, paskelbta TAR 2022-01-27, i. k. 2022-01289
 
 III SKYRIUS
 NEVYRIAUSYBINIŲ ORGANIZACIJŲ FINANSAVIMAS
@@ -159,7 +165,13 @@ NEVYRIAUSYBINIŲ ORGANIZACIJŲ FINANSAVIMAS
 
 5) Vyriausybės nustatyta tvarka sudaromoms strateginės valstybės ir nevyriausybinių organizacijų partnerystės sutartims įgyvendinti.
 
-2. Nevyriausybinėms organizacijoms finansavimą pagal įgyvendinamas programas ir priemones skiria asignavimų valdytojai.
+2. Nevyriausybinėms organizacijoms finansavimą pagal įgyvendinamas programas ir priemones skiria asignavimų valdytojai. Asignavimų valdytojai, įgyvendinantys socialinės srities, nevyriausybinių organizacijų plėtros, žmogaus teisių apsaugos arba švietimo politikos srities programas bei priemones, gali įgalioti viešąją įstaigą Europos socialinio fondo agentūrą administruoti tas programas ir priemones, pagal kurias skiriamas finansavimas nevyriausybinėms organizacijoms.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-916](../../pakeitimai/2022/XIV-916.md), 2022-01-20, paskelbta TAR 2022-01-27, i. k. 2022-01289
+
+21. Viešosios įstaigos Europos socialinio fondo agentūros veikla atliekant šio straipsnio 2 dalyje nurodytas funkcijas finansuojama iš asignavimų valdytojams skirtų valstybės biudžeto asignavimų ir (arba) kitų lėšų.
+Papildyta straipsnio dalimi:
+[Nr. XIV-916](../../pakeitimai/2022/XIV-916.md), 2022-01-20, paskelbta TAR 2022-01-27, i. k. 2022-01289
 
 3. Vyriausybė ar jos įgaliota institucija nustato nevyriausybinių organizacijų finansavimo iš valstybės biudžeto ir šių lėšų administravimo tvarką, projektų vertinimo procedūras, lėšų pervedimo ir atsiskaitymo už gautą finansavimą tvarką. Asignavimų valdytojai, įgyvendindami nevyriausybinių organizacijų finansavimo programas ir priemones, tvirtina finansavimo konkursų nuostatus, kuriuose nustato finansavimo kryptis, siekiamus tikslus ir projektų įgyvendinimo rezultatų vertinimo tvarką.
 
@@ -173,19 +185,20 @@ Asignavimų valdytojai, skirstydami nevyriausybinių organizacijų veiklos finan
 
 9 straipsnis. Nevyriausybinių organizacijų fondas
 
-1. Nevyriausybinių organizacijų fondas (toliau – fondas) sudaromas siekiant kaupti lėšas ir jas paskirstyti nevyriausybinėms organizacijoms, įskaitant bendruomenines organizacijas, taip pat nevyriausybinių organizacijų plėtros valstybės politikai formuoti ir įgyvendinti. Nevyriausybinių organizacijų plėtros valstybės politikai formuoti ir įgyvendinti gali būti skiriama ne daugiau negu 20 procentų Fondo lėšų. Fondo lėšos konkurso būdu gali būti skiriamos:
+1. Nevyriausybinių organizacijų fondas (toliau – Fondas) sudaromas siekiant paskirstyti lėšas nevyriausybinėms organizacijoms, taip pat nevyriausybinių organizacijų plėtros valstybės politikai formuoti ir įgyvendinti. Nevyriausybinių organizacijų plėtros valstybės politikai formuoti ir įgyvendinti gali būti skiriama ne daugiau kaip 20 procentų Fondo lėšų. Fondo lėšos konkurso būdu gali būti skiriamos:
 
-1) nevyriausybinių organizacijų, įskaitant bendruomenines organizacijas, instituciniams gebėjimams stiprinti;
+1) nevyriausybinių organizacijų instituciniams gebėjimams stiprinti;
 
-2) Fondo nuostatuose numatytoms nevyriausybinių organizacijų, įskaitant bendruomenines organizacijas, veikloms finansuoti Fondo nuostatuose nustatyta tvarka.
+2) Fondo nuostatuose numatytoms nevyriausybinių organizacijų veikloms finansuoti Fondo nuostatuose nustatyta tvarka.
 
-2. Fondo lėšos sudaromos iš nuolatinių Lietuvos Respublikos gyventojų pajamų mokesčio valstybės biudžete liekančios dalies, Socialinės apsaugos ir darbo ministerijai skiriamų asignavimų ir iš kitų teisėtai gautų lėšų. Planuojant kiekvienų metų valstybės biudžeto asignavimus, Fondui numatoma Vyriausybės nustatyta gyventojų pajamų mokesčio atitinkama dalis, kuri negali būti mažesnė negu 20 procentų, skaičiuojant nuo užpraėjusių metų gyventojų paskirtos gyventojų pajamų mokesčio ne pelno subjektams dalies.
+2. Fondo lėšos sudaromos iš Socialinės apsaugos ir darbo ministerijai skiriamų asignavimų ir iš kitų teisėtai gautų lėšų.
 
-3. Fondas administruojamas pagal šį įstatymą ir kitus teisės aktus, nustatančius valstybės biudžeto lėšų naudojimo principus ir tvarką, ir Vyriausybės patvirtintus Fondo nuostatus. Fondą administruoja Socialinės apsaugos ir darbo ministerija. Fondo lėšos laikomos atskiroje Socialinės apsaugos ir darbo ministerijos sąskaitoje ir įtraukiamos į apskaitą pagal atskirą priemonę. Fondo lėšos negali būti perduodamos į valstybės biudžetą arba naudojamos kitoms valstybės reikmėms finansuoti. Per biudžetinius metus nepanaudotos Fondo lėšos lieka Fondo sąskaitoje ir naudojamos kitais biudžetiniais metais.
+3. Fondas administruojamas pagal šį įstatymą ir kitus teisės aktus, nustatančius valstybės biudžeto lėšų naudojimo principus ir tvarką, ir Vyriausybės patvirtintus Fondo nuostatus. Fondą administruoja Socialinės apsaugos ir darbo ministerija, Fondo strateginių programų įgyvendinimą administruoja viešoji įstaiga Europos socialinio fondo agentūra. Fondo lėšos negali būti naudojamos kitoms, negu nurodyta šio straipsnio 1 dalyje, valstybės reikmėms finansuoti.
 
 4. Sprendimus dėl Fondo strateginių programų krypčių ir lėšų tam tikroms Fondo veiklos kryptims skyrimo Fondo nuostatuose nustatyta tvarka priima Fondo taryba. Fondo tarybą sudaro septyni nariai: trys nevyriausybinių organizacijų atstovai, trys valstybės institucijų ir įstaigų atstovai ir vienas nevyriausybinių organizacijų srities mokslininkas. Fondo tarybos nariu gali būti skiriamas Lietuvos Respublikos valstybės tarnybos įstatyme nustatytus nepriekaištingos reputacijos reikalavimus atitinkantis asmuo. Fondo tarybos institucinę sudėtį socialinės apsaugos ir darbo ministro teikimu trejiems metams tvirtina Vyriausybė. Personalinę Fondo tarybos sudėtį tvirtina socialinės apsaugos ir darbo ministras. Fondo tarybos sudarymo tvarka, Fondo tarybos narių kompetencijos reikalavimai nustatomi Fondo nuostatuose. Fondo tarybos narių, kurie nėra valstybės institucijų ir įstaigų atstovai, darbas apmokamas Lietuvos Respublikos valstybės ir savivaldybių įstaigų darbuotojų darbo apmokėjimo ir komisijų narių atlygio už darbą įstatymo nustatyta tvarka.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-3191](../../pakeitimai/2020/XIII-3191.md), 2020-06-26, paskelbta TAR 2020-07-10, i. k. 2020-15513
+
+Straipsnio pakeitimai:
+[Nr. XIV-916](../../pakeitimai/2022/XIV-916.md), 2022-01-20, paskelbta TAR 2022-01-27, i. k. 2022-01289
 
 10 straipsnis. Finansavimo neskyrimo pagrindai
 
@@ -255,3 +268,8 @@ Lietuvos Respublikos nevyriausybinių organizacijų plėtros įstatymo Nr. XII-7
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3191](../../pakeitimai/2020/XIII-3191.md), 2020-06-26, paskelbta TAR 2020-07-10, i. k. 2020-15513
 Lietuvos Respublikos nevyriausybinių organizacijų plėtros įstatymo Nr. XII-717 9 straipsnio pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-916](../../pakeitimai/2022/XIV-916.md), 2022-01-20, paskelbta TAR 2022-01-27, i. k. 2022-01289
+Lietuvos Respublikos nevyriausybinių organizacijų plėtros įstatymo Nr. XII-717 2, 5, 6, 7, 8 ir 9 straipsnių pakeitimo įstatymas
