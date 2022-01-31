@@ -2011,7 +2011,9 @@ Straipsnio punkto pakeitimai:
 
 7) jis gavo pabėgėlio statusą Lietuvos Respublikoje;
 
-8) jis pragyveno Lietuvos Respublikoje be pertraukos pastaruosius 5 metus ir turėjo leidimą laikinai gyventi;
+8) jis pragyveno Lietuvos Respublikoje teisėtai be pertraukos pastaruosius 5 metus turėdamas šiame Įstatyme nurodytą teisę gyventi Lietuvos Respublikoje suteikiantį ar patvirtinantį dokumentą arba nacionalinę vizą;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-893](../../pakeitimai/2015/XI-392--2015-03-01.md), 2022-01-11, paskelbta TAR 2022-01-19, i. k. 2022-00750
 
 81) pragyveno Europos Sąjungos valstybėje narėje be pertraukos pastaruosius 5 metus, iš kurių ne mažiau kaip 2 metus be pertraukos – Lietuvos Respublikoje, ir turėjo leidimą laikinai gyventi, išduotą pagal šio Įstatymo 40 straipsnio 1 dalies 41 punktą;
 
@@ -2031,7 +2033,9 @@ Straipsnio punkto pakeitimai:
 
 5) leidimas nuolat gyventi yra prarastas;
 
-3. Užsienietis, kuriam išduodamas leidimas nuolat gyventi, turi atitikti šio Įstatymo 26 straipsnio 1 dalies 1–3 punktuose nustatytas sąlygas. Leidimą nuolat gyventi išduodant užsieniečiui šio straipsnio 1 dalies 8 ir 81 punktuose nustatytais pagrindais, pragyventas laikotarpis apskaičiuojamas vidaus reikalų ministro nustatyta tvarka.
+3. Užsienietis, kuriam išduodamas leidimas nuolat gyventi, turi atitikti šio Įstatymo 26 straipsnio 1 dalies 1–3 punktuose nustatytas sąlygas. Teisėtai pragyvento laikotarpio nustatymo ir apskaičiavimo tvarką išduodant užsieniečiui leidimą nuolat gyventi šio straipsnio 1 dalies 8 ir 81 punktuose nustatytais pagrindais nustato vidaus reikalų ministras.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-893](../../pakeitimai/2015/XI-392--2015-03-01.md), 2022-01-11, paskelbta TAR 2022-01-19, i. k. 2022-00750
 
 4. Leidimas nuolat gyventi užsieniečiui įforminamas 5 metams, o praėjus šiam terminui – keičiamas.
 
@@ -2049,6 +2053,10 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1921](../../pakeitimai/2015/XI-392--2015-03-01.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00854
 [Nr. XIII-3412](../../pakeitimai/2015/XI-392--2015-03-01.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24582
+
+81. Leidimą nuolat gyventi išduodant užsieniečiui šio straipsnio 1 dalies 8 punkte nustatytu pagrindu, į pragyventą Lietuvos Respublikoje laikotarpį neįskaičiuojami laikotarpiai, kai užsieniečio atvykimo į Lietuvos Respubliką tikslas yra trumpalaikis, susijęs su laikina nenuolatinio pobūdžio veikla.
+Papildyta straipsnio dalimi:
+[Nr. XIV-893](../../pakeitimai/2015/XI-392--2015-03-01.md), 2022-01-11, paskelbta TAR 2022-01-19, i. k. 2022-00750
 
 9. Leidimą nuolat gyventi išduodant užsieniečiui šio straipsnio 1 dalies 8 punkte nustatytu pagrindu, į pragyventą Lietuvos Respublikoje laikotarpį įskaičiuojama tik pusė laiko, pragyvento Lietuvos Respublikoje turint leidimą laikinai gyventi, išduotą vadovaujantis šio Įstatymo 40 straipsnio 1 dalies 6 punkto ir 46 straipsnio nuostatomis. Ši nuostata netaikoma užsieniečiui, kuris Lietuvos Respublikoje baigė studijas ir įgijo aukštojo mokslo kvalifikaciją.
 Straipsnio dalies pakeitimai:
@@ -2367,11 +2375,12 @@ Papildyta straipsniu:
 
 1. Užsienietis gali įsidarbinti Lietuvos Respublikoje pagal darbo sutartį arba, kai jo nuolatinė darbo vieta yra užsienyje, gali būti atsiųstas laikinai dirbti į Lietuvos Respubliką.
 
-11. Šio Įstatymo 11 straipsnio 2–5 dalyse nurodytas užsienietis teisėto buvimo Lietuvos Respublikoje laikotarpiu gali dirbti Lietuvos Respublikoje, jeigu jam yra išduotas leidimas dirbti arba jis atitinka šio Įstatymo 58 straipsnio 7–13 ar 15 punktuose nustatytas atleidimo nuo pareigos įsigyti leidimą dirbti sąlygas.
+11. Šio Įstatymo 11 straipsnio 2–5 dalyse nurodytas užsienietis teisėto buvimo Lietuvos Respublikoje laikotarpiu gali dirbti Lietuvos Respublikoje, jeigu jam yra išduotas leidimas dirbti arba jis atitinka šio Įstatymo 58 straipsnio 6–13 ar 15 punktuose nustatytas atleidimo nuo pareigos įsigyti leidimą dirbti sąlygas.
 Papildyta straipsnio dalimi:
 [Nr. XIII-2338](../../pakeitimai/2015/XI-392--2015-03-01.md), 2019-07-16, paskelbta TAR 2019-07-26, i. k. 2019-12401
 Straipsnio dalies pakeitimai:
 [Nr. XIII-3412](../../pakeitimai/2015/XI-392--2015-03-01.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24582
+[Nr. XIV-893](../../pakeitimai/2015/XI-392--2015-03-01.md), 2022-01-11, paskelbta TAR 2022-01-19, i. k. 2022-00750
 
 2. Darbdavys gali sudaryti darbo sutartį tik su užsieniečiu, turinčiu leidimą dirbti, išskyrus šio Įstatymo 58 straipsnyje nurodytus atvejus.
 Straipsnio dalies pakeitimai:
@@ -3332,7 +3341,9 @@ Straipsnio pakeitimai:
 
 981 straipsnis. Europos Sąjungos valstybės narės piliečio arba jo šeimos nario keliamos grėsmės valstybės saugumui ar viešajai tvarkai vertinimas
 
-1. Europos Sąjungos valstybės narės piliečio arba jo šeimos nario keliamos grėsmės valstybės saugumui ar viešajai tvarkai vertinimas kiekvienu konkrečiu atveju turi būti grindžiamas tik atitinkamo asmens elgesiu. Asmens elgesys turi kelti realią ir akivaizdžią grėsmę. Vertinimas negali būti grindžiamas aplinkybėmis, nesusijusiomis su konkrečiu atveju, bendrąja prevencija ar vien nusikalstamos veikos padarymu.
+1. Europos Sąjungos valstybės narės piliečio arba jo šeimos nario keliamos grėsmės valstybės saugumui ar viešajai tvarkai vertinimas kiekvienu konkrečiu atveju turi būti grindžiamas tik atitinkamo asmens elgesiu. Asmens elgesys turi kelti realią, akivaizdžią ir pakankamai rimtą grėsmę. Vertinimas negali būti grindžiamas aplinkybėmis, nesusijusiomis su konkrečiu atveju, bendrąja prevencija ar vien nusikalstamos veikos padarymu.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-893](../../pakeitimai/2015/XI-392--2015-03-01.md), 2022-01-11, paskelbta TAR 2022-01-19, i. k. 2022-00750
 
 2. Sprendimas, kuriuo Europos Sąjungos valstybės narės pilietis arba jo šeimos narys dėl jo keliamos grėsmės valstybės saugumui ar viešajai tvarkai neįleidžiamas į Lietuvos Respubliką ar jam panaikinama teisė gyventi Lietuvos Respublikoje, turi būti pagrįstas objektyviais duomenimis (faktais) ir būti proporcingas.
 
