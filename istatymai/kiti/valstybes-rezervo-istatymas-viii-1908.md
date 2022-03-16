@@ -31,7 +31,9 @@ BENDROSIOS NUOSTATOS
 
 2) valstybės lėšomis įsigytos materialinių išteklių atsargos;
 
-3) materialinių išteklių atsargos, kurių pirkimas valstybės lėšomis nustatytas pagal preliminariąsias viešojo pirkimo–pardavimo sutartis (toliau – preliminariosios sutartys).
+3) materialinių išteklių atsargos, kurių pirkimas valstybės lėšomis nustatytas pagal preliminariąsias viešojo pirkimo–pardavimo sutartis (toliau – preliminariosios sutartys) ir (arba) rezervavimo sutartis.
+Straipsnio punkto pakeitimai:
+[Nr. XIV-933](../../pakeitimai/2022/XIV-933.md), 2022-03-10, paskelbta TAR 2022-03-16, i. k. 2022-04821
 
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2258](../../pakeitimai/2019/XIII-2258.md), 2019-06-27, paskelbta TAR 2019-07-03, i. k. 2019-10928
@@ -43,7 +45,9 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XII-1320](../../pakeitimai/2014/XII-1320.md), 2014-11-11, paskelbta TAR 2014-11-18, i. k. 2014-17044
 
-4. Valstybės rezervo kaupimas – valstybės rezervo lėšų pervedimas į atskirą valstybės iždo sąskaitą Lietuvos banke bei materialinių išteklių įsigijimas ir perdavimas valstybės rezervo atsakingajam saugotojui.
+4. Valstybės rezervo kaupimas – valstybės rezervo lėšų pervedimas į atskirą valstybės iždo sąskaitą Lietuvos banke, materialinių išteklių įsigijimas ir perdavimas valstybės rezervo atsakingajam saugotojui, taip pat materialinių išteklių atsargų rezervavimas, prireikus perdavimas valstybės rezervo tvarkytojui.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-933](../../pakeitimai/2022/XIV-933.md), 2022-03-10, paskelbta TAR 2022-03-16, i. k. 2022-04821
 
 5. Valstybės rezervo koordinatorius – Lietuvos Respublikos Vyriausybės (toliau – Vyriausybė) įgaliota institucija, koordinuojanti valstybės rezervo tvarkytojų veiklą.
 
@@ -51,19 +55,25 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2497](../../pakeitimai/2019/XIII-2497.md), 2019-10-17, paskelbta TAR 2019-10-31, i. k. 2019-17362
 
+61. Valstybės rezervo materialinių išteklių atsargų rezervavimo sutartis (toliau –rezervavimo sutartis) – Lietuvos Respublikos viešųjų pirkimų įstatymo, Lietuvos Respublikos viešųjų pirkimų, atliekamų gynybos ir saugumo srityje, įstatymo nustatyta tvarka sudaroma pirkimo sutartis, pagal kurią tiekėjas už sutartyje nustatytą atlyginimą rezervuoja valstybės rezervo tvarkytojui materialinių išteklių atsargas ir prireikus jas perduoda nuosavybės teise už sutartyje nustatytą kainą.
+Papildyta straipsnio dalimi:
+[Nr. XIV-933](../../pakeitimai/2022/XIV-933.md), 2022-03-10, paskelbta TAR 2022-03-16, i. k. 2022-04821
+
 7. Valstybės rezervo naudojimas – valstybės rezervo lėšų ir materialinių išteklių atsargų panaudojimas šio įstatymo nustatytais atvejais ir tvarka.
 
 8. Valstybės rezervo sudarymas – valstybės rezervo lėšų dydžio, materialinių išteklių atsargų nomenklatūros ir kiekio bei sukaupimo terminų ir saugojimo sąlygų nustatymas.
 
-9. Valstybės rezervo tvarkymas – valstybės rezervo lėšų naudojimas, valstybės rezervo materialinių išteklių atsargų įsigijimas, apskaita, laikymas saugojimo vietose, jų keitimas, atnaujinimas, nurašymas, naudojimas, atkūrimas, preliminariųjų sutarčių sudarymas ir vykdymo priežiūra.
+9. Valstybės rezervo tvarkymas – valstybės rezervo lėšų naudojimas, valstybės rezervo materialinių išteklių atsargų įsigijimas, apskaita, laikymas saugojimo vietose, jų keitimas, atnaujinimas, nurašymas, naudojimas, atkūrimas, preliminariųjų ir (arba) rezervavimo sutarčių sudarymas ir vykdymo priežiūra.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2497](../../pakeitimai/2019/XIII-2497.md), 2019-10-17, paskelbta TAR 2019-10-31, i. k. 2019-17362
+[Nr. XIV-933](../../pakeitimai/2022/XIV-933.md), 2022-03-10, paskelbta TAR 2022-03-16, i. k. 2022-04821
 
 10. Valstybės rezervo tvarkytojas – Vyriausybės įgaliota valstybės institucija, organizuojanti valstybės rezervo atitinkamos rūšies materialinių išteklių atsargų sudarymą, kaupimą ir tvarkymą.
 
-11. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos civilinės saugos įstatyme, Lietuvos Respublikos mobilizacijos ir priimančiosios šalies paramos įstatyme, Lietuvos Respublikos nepaprastosios padėties įstatyme, Lietuvos Respublikos karo padėties įstatyme, Lietuvos Respublikos viešųjų pirkimų įstatyme, Lietuvos Respublikos viešųjų pirkimų, atliekamų gynybos ir saugumo srityje, įstatyme.
+11. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos civilinės saugos įstatyme, Lietuvos Respublikos mobilizacijos ir priimančiosios šalies paramos įstatyme, Lietuvos Respublikos nepaprastosios padėties įstatyme, Lietuvos Respublikos karo padėties įstatyme, Viešųjų pirkimų įstatyme, Viešųjų pirkimų, atliekamų gynybos ir saugumo srityje, įstatyme.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2497](../../pakeitimai/2019/XIII-2497.md), 2019-10-17, paskelbta TAR 2019-10-31, i. k. 2019-17362
+[Nr. XIV-933](../../pakeitimai/2022/XIV-933.md), 2022-03-10, paskelbta TAR 2022-03-16, i. k. 2022-04821
 
 3 straipsnis. Valstybės rezervo sudarymo, kaupimo ir tvarkymo teisiniai pagrindai
 
@@ -118,9 +128,10 @@ valstybės rezervO SUDARYMAS, KAUPIMAS IR TVARKYMAS
 
 8 straipsnis. Valstybės rezervo sudarymo, kaupimo ir tvarkymo sąlygos
 
-1. Vyriausybė tvirtina valstybės rezervo lėšų dydį ir sukaupimo terminus, valstybės rezervo materialinių išteklių atsargų nomenklatūrą ir jos sudarymo principus, valstybės rezervo materialinių išteklių atsargų kiekį, sukaupimo terminus ir valstybės rezervo atsakinguosius saugotojus, taip pat pagal preliminariąsias sutartis planuojamų prireikus įsigyti materialinių išteklių nomenklatūrą ir kiekius.
+1. Vyriausybė tvirtina valstybės rezervo lėšų dydį ir sukaupimo terminus, valstybės rezervo materialinių išteklių atsargų nomenklatūrą ir jos sudarymo principus, valstybės rezervo materialinių išteklių atsargų kiekį, sukaupimo terminus ir valstybės rezervo atsakinguosius saugotojus, taip pat pagal preliminariąsias ir (arba) rezervavimo sutartis planuojamų prireikus įsigyti materialinių išteklių nomenklatūrą ir kiekius.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2497](../../pakeitimai/2019/XIII-2497.md), 2019-10-17, paskelbta TAR 2019-10-31, i. k. 2019-17362
+[Nr. XIV-933](../../pakeitimai/2022/XIV-933.md), 2022-03-10, paskelbta TAR 2022-03-16, i. k. 2022-04821
 
 2. Valstybės rezervo materialinių išteklių atsargos turi atitikti Lietuvos Respublikoje nustatytus jų saugos, nekenksmingumo sveikatai ir aplinkai bei kokybės reikalavimus ir tikti ilgalaikiam saugojimui. Materialinių išteklių atitiktis nustatytiems saugos, nekenksmingumo sveikatai ir aplinkai bei kokybės reikalavimams tvirtinama įstatymų ir kitų teisės aktų nustatyta tvarka.
 
@@ -135,16 +146,19 @@ Straipsnio pakeitimai:
 
 10 straipsnis. Valstybės rezervo materialinių išteklių atsargų saugojimas ir užtikrinimas
 
-1. Valstybės rezervo materialinių išteklių atsargos saugomos Lietuvos Respublikos teritorijoje. Valstybės rezervo materialinių išteklių atsargos saugomos:
+1. Valstybės rezervo materialinių išteklių atsargos saugomos ir (arba) rezervavimo atveju laikomos Lietuvos Respublikos teritorijoje. Valstybės rezervo materialinių išteklių atsargos saugomos:
 
 1) joms saugoti skirtuose statiniuose, kurių projektavimo techninės ir specialiosios sąlygos ir statinio techninės charakteristikos privalo atitikti Vyriausybės ar jos įgaliotos institucijos nustatytus saugomų valstybės rezervo materialinių išteklių atsargų kokybės, saugumo ir panaudojimo galimybių reikalavimus;
 
 2) valstybės rezervo atsakingųjų saugotojų sandėliuose, vadovaujantis valstybės rezervo tvarkytojo ir valstybės rezervo atsakingojo saugotojo pasaugos sutartyje nustatyta materialinių išteklių atsargų saugojimo tvarka.
 
-2. Materialinių išteklių atsargos, kurių pirkimas numatytas pagal preliminariąsias sutartis, nėra nuolatos saugomos; jų tiekimas šiame įstatyme numatytais atvejais užtikrinamas valstybės rezervo tvarkytojo ir tiekėjo sudarytos preliminariosios sutarties sąlygomis.
+2. Materialinių išteklių atsargos, kurių pirkimas numatytas pagal preliminariąsias ir (arba) rezervavimo sutartis, nėra nuolatos saugomos; jų tiekimas šiame įstatyme numatytais atvejais užtikrinamas valstybės rezervo tvarkytojo ir tiekėjo sudarytos preliminariosios ir (arba) rezervavimo sutarties sąlygomis.
+
+3. Materialinių išteklių atsargos, kurių pirkimas numatytas pagal rezervavimo sutartis, rezervuojamos ir laikomos atskiruose statiniuose (atskirose patalpose) arba atskirtose jų patalpose ir susidarius ekstremaliajai situacijai, krizės atveju, paskelbus mobilizaciją ir (arba) įvedus nepaprastąją ar karo padėtį, negali būti be Vyriausybės ar jos įgaliotos institucijos leidimo naudojamos jokiems kitiems tikslams.
 
 Straipsnio pakeitimai:
 [Nr. XIII-2497](../../pakeitimai/2019/XIII-2497.md), 2019-10-17, paskelbta TAR 2019-10-31, i. k. 2019-17362
+[Nr. XIV-933](../../pakeitimai/2022/XIV-933.md), 2022-03-10, paskelbta TAR 2022-03-16, i. k. 2022-04821
 
 11 straipsnis. Valstybės rezervo materialinių išteklių atsargų atnaujinimas
 
@@ -208,15 +222,17 @@ Straipsnio pakeitimai:
 
 3. Vyriausybė ar jos pavedimu valstybės rezervo tvarkytojas nustato valstybės, savivaldybių institucijas, įstaigas ar įmones, kurioms paskirstomos valstybės rezervo lėšos ir materialinių išteklių atsargos. Naftos produktų ir naftos valstybės atsargas skirsto Vyriausybė ar jos įgaliota institucija.
 
-4. Susidarius ekstremaliajai situacijai, krizės atveju, paskelbus mobilizaciją ir (arba) įvedus nepaprastąją ar karo padėtį, valstybės rezervo tvarkytojas už šių situacijų administravimą atsakingų institucijų prašymu turi teisę pats priimti sprendimą panaudoti jo tvarkomas arba pagal jo sudarytas preliminariąsias sutartis užtikrinamas valstybės rezervo materialinių išteklių atsargas. Valstybės rezervo tvarkytojo sprendimai panaudoti valstybės rezervą turi būti nedelsiant pateikti Vyriausybei. Jeigu Vyriausybė šiems sprendimams nepritaria, žalą, atsiradusią dėl nepagrįsto valstybės rezervo panaudojimo, valstybės rezervo tvarkytojas atlygina įstatymų nustatyta tvarka. Valstybės rezervo tvarkytojas, priėmęs sprendimą panaudoti valstybės rezervą, turi iš karto po sprendimo priėmimo, vadovaudamasis preliminariąja sutartimi, su atitinkamu tiekėju sudaryti valstybės rezervo materialinių išteklių atsargų pirkimo sutartį.
+4. Susidarius ekstremaliajai situacijai, krizės atveju, paskelbus mobilizaciją ir (arba) įvedus nepaprastąją ar karo padėtį, valstybės rezervo tvarkytojas už šių situacijų administravimą atsakingų institucijų prašymu turi teisę pats priimti sprendimą panaudoti jo tvarkomas arba pagal jo sudarytas preliminariąsias ir (arba) rezervavimo sutartis užtikrinamas valstybės rezervo materialinių išteklių atsargas. Valstybės rezervo tvarkytojo sprendimai panaudoti valstybės rezervą turi būti nedelsiant pateikti Vyriausybei. Jeigu Vyriausybė šiems sprendimams nepritaria, žalą, atsiradusią dėl nepagrįsto valstybės rezervo panaudojimo, valstybės rezervo tvarkytojas atlygina įstatymų nustatyta tvarka. Valstybės rezervo tvarkytojas, priėmęs sprendimą panaudoti valstybės rezervą, turi iš karto po sprendimo priėmimo, vadovaudamasis preliminariąja sutartimi, su atitinkamu tiekėju sudaryti valstybės rezervo materialinių išteklių atsargų pirkimo sutartį ir (arba) imtis veiksmų, kad, vadovaujantis rezervavimo sutartimi, materialinių išteklių atsargos jam būtų perduotos nuosavybės teise.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2258](../../pakeitimai/2019/XIII-2258.md), 2019-06-27, paskelbta TAR 2019-07-03, i. k. 2019-10928
 [Nr. XIII-2497](../../pakeitimai/2019/XIII-2497.md), 2019-10-17, paskelbta TAR 2019-10-31, i. k. 2019-17362
+[Nr. XIV-933](../../pakeitimai/2022/XIV-933.md), 2022-03-10, paskelbta TAR 2022-03-16, i. k. 2022-04821
 
-5. Šio straipsnio 1 dalyje nustatytais atvejais naudojamų valstybės rezervo materialinių išteklių atsargų, naftos produktų ir naftos valstybės atsargų gabenimą į panaudojimo vietą organizuoja ekstremaliųjų situacijų operacijų centrai arba už krizės valdymą atsakinga institucija, paskirta Lietuvos Respublikos nacionalinio saugumo pagrindų įstatymo nustatyta tvarka, o į panaudojimo vietą gabena valstybės, savivaldybių institucijos, įstaigos, įmonės ar kiti subjektai, dalyvaujantys likviduojant ekstremaliąją situaciją ar krizę, arba valstybės ir savivaldybių institucijos, prašančios suteikti pagalbą, arba preliminariosiose sutartyse nurodyti subjektai.
+5. Šio straipsnio 1 dalyje nustatytais atvejais naudojamų valstybės rezervo materialinių išteklių atsargų, naftos produktų ir naftos valstybės atsargų gabenimą į panaudojimo vietą organizuoja ekstremaliųjų situacijų operacijų centrai arba už krizės valdymą atsakinga institucija, paskirta Lietuvos Respublikos nacionalinio saugumo pagrindų įstatymo nustatyta tvarka, o į panaudojimo vietą gabena valstybės, savivaldybių institucijos, įstaigos, įmonės ar kiti subjektai, dalyvaujantys likviduojant ekstremaliąją situaciją ar krizę, arba valstybės ir savivaldybių institucijos, prašančios suteikti pagalbą, arba preliminariosiose ir (arba) rezervavimo sutartyse nurodyti subjektai.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2258](../../pakeitimai/2019/XIII-2258.md), 2019-06-27, paskelbta TAR 2019-07-03, i. k. 2019-10928
 [Nr. XIII-2497](../../pakeitimai/2019/XIII-2497.md), 2019-10-17, paskelbta TAR 2019-10-31, i. k. 2019-17362
+[Nr. XIV-933](../../pakeitimai/2022/XIV-933.md), 2022-03-10, paskelbta TAR 2022-03-16, i. k. 2022-04821
 
 6. Šio straipsnio 1 dalyje nustatytais atvejais valstybės rezervo materialinių išteklių atsargų perdavimo, priėmimo ir gabenimo į panaudojimo vietą tvarką nustato valstybės rezervo tvarkytojai, o naftos produktų ir naftos valstybės atsargų panaudojimo tvarka nustatoma naftos produktų tiekimo ir vartojimo apribojimų taikymo plane.
 
@@ -261,11 +277,15 @@ Valstybės rezervo koordinatorius:
 
 5) sudaro pasaugos sutartis su valstybės rezervo atsakingaisiais saugotojais;
 
-6) sudaro preliminariąsias sutartis dėl valstybės rezervo materialinių išteklių poreikių tenkinimo ir atlieka preliminariųjų sutarčių vykdymo priežiūrą šio įstatymo 181 straipsnyje nustatyta tvarka, prireikus šių sutarčių pagrindu įsigyja valstybės rezervo materialinių išteklių atsargas;
+6) sudaro preliminariąsias ir (arba) rezervavimo sutartis dėl valstybės rezervo materialinių išteklių poreikių tenkinimo ir atlieka preliminariųjų ir (arba) rezervavimo sutarčių vykdymo priežiūrą šio įstatymo 181 straipsnyje nustatyta tvarka, prireikus šių sutarčių pagrindu įsigyja valstybės rezervo materialinių išteklių atsargas;
 Papildyta straipsnio punktu:
 [Nr. XIII-2497](../../pakeitimai/2019/XIII-2497.md), 2019-10-17, paskelbta TAR 2019-10-31, i. k. 2019-17362
+Straipsnio punkto pakeitimai:
+[Nr. XIV-933](../../pakeitimai/2022/XIV-933.md), 2022-03-10, paskelbta TAR 2022-03-16, i. k. 2022-04821
 
-7) pagal pirkimo dokumentus moka už pirktas valstybės rezervo materialinių išteklių atsargas;
+7) pagal pirkimo dokumentus moka už pirktas valstybės rezervo materialinių išteklių atsargas arba už jų rezervavimą;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-933](../../pakeitimai/2022/XIV-933.md), 2022-03-10, paskelbta TAR 2022-03-16, i. k. 2022-04821
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIII-2497](../../pakeitimai/2019/XIII-2497.md), 2019-10-17, paskelbta TAR 2019-10-31, i. k. 2019-17362
 
@@ -318,16 +338,16 @@ Straipsnio pakeitimai:
 
 181 straipsnis. Tiekėjo pareigos ir pareigų laikymosi priežiūra
 
-1. Tiekėjas, sudaręs preliminariąją sutartį su valstybės rezervo tvarkytoju, užtikrina, kad valstybės rezervo materialinių išteklių atsargos sudarius pirkimo sutartį preliminariosios sutarties pagrindu būtų laiku perduotos Vyriausybės ar jos pavedimu valstybės rezervo tvarkytojo nustatytiems subjektams, sudaro galimybę valstybės rezervo tvarkytojui kartą per metus patikrinti tiekėjo galimybes užtikrinti preliminariojoje sutartyje nustatyto kiekio ir rūšies valstybės rezervo materialinių išteklių atsargų tiekimą ir jų pristatymą per preliminariojoje sutartyje nustatytą terminą (toliau – tiekimas ir pristatymas).
+1. Tiekėjas, sudaręs preliminariąją arba rezervavimo sutartį su valstybės rezervo tvarkytoju, užtikrina, kad valstybės rezervo materialinių išteklių atsargos sudarius pirkimo sutartį preliminariosios sutarties pagrindu arba pagal rezervavimo sutartį būtų laiku perduotos Vyriausybės ar jos pavedimu valstybės rezervo tvarkytojo nustatytiems subjektams, sudaro galimybę valstybės rezervo tvarkytojui ne rečiau kaip du kartus per metus patikrinti tiekėjo galimybes užtikrinti preliminariojoje arba rezervavimo sutartyje nustatyto kiekio ir rūšies valstybės rezervo materialinių išteklių atsargų tiekimą ir jų pristatymą per preliminariojoje arba rezervavimo sutartyje nustatytą terminą (toliau – tiekimas ir pristatymas).
 
-2. Tikrinant tiekėjo galimybes užtikrinti tiekimą ir pristatymą, valstybės rezervo tvarkytojo prašymu tiekėjas per valstybės rezervo tvarkytojo nustatytą ne trumpesnį kaip 5 darbo dienų terminą privalo pateikti dokumentus, patvirtinančius tiekėjo galimybę užtikrinti tiekimą ir pristatymą. Tiekėjo motyvuotu prašymu šioje dalyje nurodytas 5 darbo dienų terminas valstybės rezervo tvarkytojo sprendimu vieną kartą gali būti pratęstas ne daugiau kaip 5 darbo dienomis. Tiekėjas, negalėdamas pateikti dokumentų, patvirtinančių tiekėjo galimybę užtikrinti tiekimą ir pristatymą, turi teisę pateikti kitus faktinius duomenis, patvirtinančius galimybę užtikrinti tiekimą ir pristatymą. Valstybės rezervo tvarkytojas, atsižvelgdamas į preliminariojoje sutartyje nurodytų valstybės rezervo materialinių išteklių atsargų kiekį ir rūšį, pristatymo terminus, vertina, ar tiekėjo pateikti dokumentai arba kiti faktiniai duomenys patvirtina tiekėjo galimybę užtikrinti tiekimą ir pristatymą.
+2. Tikrinant tiekėjo galimybes užtikrinti tiekimą ir pristatymą, valstybės rezervo tvarkytojo prašymu tiekėjas per valstybės rezervo tvarkytojo nustatytą ne trumpesnį kaip 5 darbo dienų terminą privalo pateikti dokumentus, patvirtinančius tiekėjo galimybę užtikrinti tiekimą ir pristatymą. Tiekėjo motyvuotu prašymu šioje dalyje nurodytas 5 darbo dienų terminas valstybės rezervo tvarkytojo sprendimu vieną kartą gali būti pratęstas ne daugiau kaip 5 darbo dienomis. Tiekėjas, negalėdamas pateikti dokumentų, patvirtinančių tiekėjo galimybę užtikrinti tiekimą ir pristatymą, turi teisę pateikti kitus faktinius duomenis, patvirtinančius galimybę užtikrinti tiekimą ir pristatymą. Valstybės rezervo tvarkytojas, atsižvelgdamas į preliminariojoje arba rezervavimo sutartyje nurodytų valstybės rezervo materialinių išteklių atsargų kiekį ir rūšį, pristatymo terminus, vertina, ar tiekėjo pateikti dokumentai arba kiti faktiniai duomenys patvirtina tiekėjo galimybę užtikrinti tiekimą ir pristatymą.
 
-3. Valstybės rezervo tvarkytojas privalo vienašališkai nutraukti preliminariąją sutartį su tiekėju, kuris  per valstybės rezervo tvarkytojo nustatytą terminą nepateikia dokumentų ir (arba) faktinių duomenų, patvirtinančių tiekėjo galimybę užtikrinti tiekimą ir pristatymą, ir neprašo pratęsti termino  reikalingiems  dokumentams ar kitiems faktiniams duomenims pateikti arba, pratęsus terminą, nepateikia reikiamų dokumentų ir (arba) faktinių duomenų, arba pateikia dokumentus ir (arba) faktinius duomenis, kurie nepatvirtina tiekėjo galimybės užtikrinti tiekimą ir pristatymą. Nutraukiant preliminariąją sutartį, laikomasi Viešųjų pirkimų įstatyme ir Viešųjų pirkimų, atliekamų gynybos ir saugumo srityje, įstatyme nustatytos preliminariųjų sutarčių nutraukimo tvarkos.
+3. Valstybės rezervo tvarkytojas privalo vienašališkai nutraukti preliminariąją arba rezervavimo sutartį su tiekėju, kuris per valstybės rezervo tvarkytojo nustatytą terminą nepateikia dokumentų ir (arba) faktinių duomenų, patvirtinančių tiekėjo galimybę užtikrinti tiekimą ir pristatymą, ir neprašo pratęsti termino reikalingiems dokumentams ar kitiems faktiniams duomenims pateikti arba, pratęsus terminą, nepateikia reikiamų dokumentų ir (arba) faktinių duomenų, arba pateikia dokumentus ir (arba) faktinius duomenis, kurie nepatvirtina tiekėjo galimybės užtikrinti tiekimą ir pristatymą. Nutraukiant preliminariąją arba rezervavimo sutartį, laikomasi Viešųjų pirkimų įstatyme ir Viešųjų pirkimų, atliekamų gynybos ir saugumo srityje, įstatyme nustatytos preliminariųjų ir pirkimų sutarčių nutraukimo tvarkos.
 
-4. Kiti tiekėjo įsipareigojimai ir atsakomybė, atsižvelgiant į preliminariojoje sutartyje nurodomą tiekimą ir pristatymą, nustatomi valstybės rezervo tvarkytojo ir tiekėjo sudarytoje preliminariojoje sutartyje.
+4. Kiti tiekėjo įsipareigojimai ir atsakomybė, atsižvelgiant į preliminariojoje arba rezervavimo sutartyje nurodomą tiekimą ir pristatymą, nustatomi valstybės rezervo tvarkytojo ir tiekėjo sudarytoje preliminariojoje arba rezervavimo sutartyje.
 
-Papildyta straipsniu:
-[Nr. XIII-2497](../../pakeitimai/2019/XIII-2497.md), 2019-10-17, paskelbta TAR 2019-10-31, i. k. 2019-17362
+Straipsnio pakeitimai:
+[Nr. XIV-933](../../pakeitimai/2022/XIV-933.md), 2022-03-10, paskelbta TAR 2022-03-16, i. k. 2022-04821
 
 KETVIRTASIS SKIRSNIS
 BAIGIAMOSIOS NUOSTATOS
@@ -373,3 +393,8 @@ Lietuvos Respublikos valstybės rezervo įstatymo Nr. VIII-1908 2, 4 ir 13 strai
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2497](../../pakeitimai/2019/XIII-2497.md), 2019-10-17, paskelbta TAR 2019-10-31, i. k. 2019-17362
 Lietuvos Respublikos valstybės rezervo įstatymo Nr. VIII-1908 2, 4, 8, 9, 10, 11, 12, 13, 17, 18 straipsnių pakeitimo ir Įstatymo papildymo 18-1 straipsniu įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-933](../../pakeitimai/2022/XIV-933.md), 2022-03-10, paskelbta TAR 2022-03-16, i. k. 2022-04821
+Lietuvos Respublikos valstybės rezervo įstatymo Nr. VIII-1908 2, 8, 10, 13, 17 ir 18-1 straipsnių pakeitimo įstatymas
