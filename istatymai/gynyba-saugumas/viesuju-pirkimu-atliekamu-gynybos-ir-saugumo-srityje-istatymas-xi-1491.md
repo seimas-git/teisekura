@@ -280,7 +280,6 @@ BENDROSIOS NUOSTATOS
 7. Mažos vertės pirkimus gali atlikti komisija arba perkančiosios organizacijos vadovo įgalioti šios organizacijos darbuotojai, kaip nustatyta perkančiosios organizacijos patvirtintose mažos vertės pirkimų taisyklėse. Perkančioji organizacija turi užtikrinti, kad mažos vertės pirkimus atliekantys asmenys būtų nepriekaištingos reputacijos, nešališki, negalėtų teikti jokios informacijos tretiesiems asmenims apie tiekėjų pateiktų pasiūlymų turinį, išskyrus Lietuvos Respublikos teisės aktų nustatytus atvejus. Tais atvejais, kai atliekami mažos vertės pirkimai, kuriuose naudojama įslaptinta informacija, tokius pirkimus atliekantys asmenys turi turėti leidimus dirbti ar susipažinti su įslaptinta informacija, žymima ne žemesne slaptumo žyma, negu konkrečiame pirkime naudojamos įslaptintos informacijos slaptumo žyma.
 
 8. Komisijos posėdžiai gali vykti Centrinės viešųjų pirkimų informacinės sistemos priemonėmis.
-TAR pastaba. 10 straipsnio 8 dalis įsigalioja 2020 m. liepos 1 d.
 
 11 straipsnis. Įgaliojimų suteikimas centrinei perkančiajai organizacijai
 
@@ -341,12 +340,10 @@ TAR pastaba. 10 straipsnio 8 dalis įsigalioja 2020 m. liepos 1 d.
 8. Paraiškos dalyvauti pirkime perkančiajai organizacijai pateikiamos raštu ar telefonu. Tuo atveju, kai perkančioji organizacija leidžia paraiškas pateikti telefonu, jų patvirtinimas raštu turi būti pateiktas iki nustatyto paraiškų pateikimo termino pabaigos.
 
 9. Perkančioji organizacija turi teisę reikalauti, kad faksu pateiktos paraiškos dalyvauti pirkime būtų patvirtintos pakartotinai atsiunčiant jas paštu ar elektroninėmis priemonėmis. Toks reikalavimas nurodomas skelbime apie pirkimą. Skelbime taip pat turi būti nurodyta vėliausia tokio patvirtinimo data.
-TAR pastaba. 12 straipsnio 9 dalis įsigalioja 2019 m. balandžio 18 d.
 
 10. Vykdant pirkimo sutartis, sąskaitos faktūros teikiamos tik elektroniniu būdu. Elektroninės sąskaitos faktūros, atitinkančios Europos elektroninių sąskaitų faktūrų standartą, teikiamos tiekėjo laisvai pasirinktomis priemonėmis. Šio standarto neatitinkančios elektroninės sąskaitos faktūros gali būti teikiamos tik naudojantis informacinės sistemos „E. sąskaita“ priemonėmis. Perkančioji organizacija elektronines sąskaitas faktūras priima ir apdoroja naudodamasi informacinės sistemos „E. sąskaita“ priemonėmis, išskyrus šio straipsnio 12 dalyje nustatytus atvejus ir kai pirkimas ar pirkimo sutarties vykdymas yra susijęs su įslaptinta informacija arba jiems valstybės saugumo aspektus reglamentuojančiuose įstatymuose ir jų įgyvendinamuosiuose teisės aktuose taikomi specialūs saugumo reikalavimai ir jeigu atitinkamų esminių valstybės saugumo interesų negalima apsaugoti kitomis priemonėmis negu šio įstatymo reikalavimų netaikymas.
 
 11. Informacinė sistema „E. sąskaita“ turi sudaryti galimybes perkančiosioms organizacijoms priimti ir apdoroti elektronines sąskaitas faktūras, atitinkančias Europos elektroninių sąskaitų faktūrų standartą.
-TAR pastaba. 12 straipsnio 11 dalis įsigalioja 2019 m. balandžio 18 d.
 
 12. Jeigu mobilizacijos, karo ir nepaprastosios padėties atveju yra Centrinės viešųjų pirkimų informacinės sistemos ar informacinės sistemos „E. sąskaita“ pažeidimų, dėl kurių perkančioji organizacija ir tiekėjas negali bendrauti ir keistis informacija naudodamiesi šiomis sistemomis, atliekant pirkimus gali būti naudojamos kitos šiame straipsnyje keliamus reikalavimus atitinkančios elektroninės priemonės. Vykdant pirkimo sutartis, sąskaitos faktūros gali būti teikiamos ne elektroninėmis priemonėmis.
 
@@ -987,6 +984,27 @@ PIRKIMO DOKUMENTAI
 
 8. Pirkimo procedūras atliekant atviro konkurso būdu, vietoj kvalifikaciją patvirtinančių dokumentų perkančioji organizacija gali prašyti tiekėjų pateikti minimalių kvalifikacinių reikalavimų atitikties deklaraciją, kurios formą tvirtina Viešųjų pirkimų tarnyba. Tokiais atvejais atitiktį minimaliems kvalifikaciniams reikalavimams patvirtinančių dokumentų reikalaujama tik iš to tiekėjo, kurio pasiūlymas pagal vertinimo rezultatus gali būti pripažintas laimėjusiu.
 
+9. Mobilizacijos, karo, nepaprastosios padėties atveju ar kai Lietuvos Respublikos Vyriausybė, įvertinusi riziką, kad veiksniai, dėl kurių buvo ar gali būti paskelbta mobilizacija, įvesta karo ar nepaprastoji padėtis, kelia grėsmę nacionaliniam saugumui, yra priėmusi sprendimą dėl šios nuostatos taikymo, perkančioji organizacija gali atmesti paraišką ar pasiūlymą, jeigu yra bent viena iš šių sąlygų:
+
+1) tiekėjas, jo subtiekėjas, ūkio subjektai, kurių pajėgumais remiamasi, tiekėjo siūlomų prekių (įskaitant jų sudedamąsias dalis) gamintojas ar juos kontroliuojantys asmenys yra juridiniai asmenys, registruoti Viešųjų pirkimų įstatymo 92 straipsnio 15 dalyje numatytame sąraše nurodytose valstybėse ar teritorijose;
+
+2) tiekėjas, jo subtiekėjas, ūkio subjektas, kurio pajėgumais remiamasi, tiekėjo siūlomų prekių (įskaitant jų sudedamąsias dalis) gamintojas ar juos kontroliuojantys asmenys yra fiziniai asmenys, nuolat gyvenantys Viešųjų pirkimų įstatymo 92 straipsnio 15 dalyje numatytame sąraše nurodytose valstybėse ar teritorijose arba turintys šių valstybių pilietybę;
+
+3) prekių (įskaitant jų sudedamąsias dalis) kilmė yra ar paslaugos teikiamos iš Viešųjų pirkimų įstatymo 92 straipsnio 15 dalyje numatytame sąraše nurodytų valstybių ar teritorijų;
+
+4) Lietuvos Respublikos Vyriausybė, vadovaudamasi Nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatyme įtvirtintais kriterijais, yra priėmusi sprendimą, patvirtinantį, kad šios dalies 1 ir 2 punktuose nurodyti subjektai ar su jais ketinamas sudaryti (sudarytas) sandoris neatitinka nacionalinio saugumo interesų;
+
+5) perkančioji organizacija turi kompetentingų institucijų informacijos, kad šios dalies 1 ir 2 punktuose nurodyti subjektai turi interesų, galinčių kelti grėsmę nacionaliniam saugumui.
+TAR pastaba. Iki įstatymo Nr. XIV-956 įsigaliojimo (2022-03-24) pradėtoms pirkimo procedūroms, sudarytoms pirkimo ir preliminariosioms sutartims taikomos Viešųjų pirkimų, atliekamų gynybos ir saugumo srityje, įstatymo 33 straipsnio 9 dalies nuostatos.
+
+Papildyta straipsnio dalimi:
+[Nr. XIV-956](../../pakeitimai/2022/XIV-956.md), 2022-03-17, paskelbta TAR 2022-03-23, i. k. 2022-05376
+
+10. Perkančioji organizacija, tikrindama paraiškos ar pasiūlymo atitiktį šio straipsnio 9 dalies 1 ir 2 punktų reikalavimams, iš tiekėjo reikalauja Viešųjų pirkimų įstatymo 51 straipsnio 12 dalyje nurodytų dokumentų.
+TAR pastaba. Iki įstatymo Nr. XIV-956 įsigaliojimo (2022-03-24) pradėtoms pirkimo procedūroms, sudarytoms pirkimo ir preliminariosioms sutartims taikomos Viešųjų pirkimų, atliekamų gynybos ir saugumo srityje, įstatymo 33 straipsnio 10 dalies nuostatos.
+Papildyta straipsnio dalimi:
+[Nr. XIV-956](../../pakeitimai/2022/XIV-956.md), 2022-03-17, paskelbta TAR 2022-03-23, i. k. 2022-05376
+
 34 straipsnis. Sąlygos, kuriomis draudžiamas ir ribojamas tiekėjų dalyvavimas pirkime
 
 1. Perkančioji organizacija atmeta paraiškas ir pasiūlymus, jeigu tiekėjas:
@@ -1458,7 +1476,12 @@ b) dėl pradinio tiekėjo reorganizavimo, restruktūrizavimo ar bankroto proced�
 
 2) paaiškėjo, kad tiekėjas, su kuriuo sudaryta pirkimo sutartis ar preliminarioji sutartis, turėjo būti pašalintas iš pirkimo procedūros pagal šio įstatymo 34 straipsnio 1 dalį;
 
-3) paaiškėjo, kad su tiekėju neturėjo būti sudaryta pirkimo sutartis ar preliminarioji sutartis dėl to, kad Europos Sąjungos Teisingumo Teismas procese pagal Sutarties dėl Europos Sąjungos veikimo 258 straipsnį pripažino, kad nebuvo įvykdyti įsipareigojimai pagal Europos Sąjungos steigiamąsias sutartis ir Direktyvą 2009/81/ES.
+3) paaiškėjo, kad su tiekėju neturėjo būti sudaryta pirkimo sutartis ar preliminarioji sutartis dėl to, kad Europos Sąjungos Teisingumo Teismas procese pagal Sutarties dėl Europos Sąjungos veikimo 258 straipsnį pripažino, kad nebuvo įvykdyti įsipareigojimai pagal Europos Sąjungos steigiamąsias sutartis ir Direktyvą 2009/81/ES;
+
+4) paaiškėjo šio įstatymo 33 straipsnio 9 dalyje nurodytos aplinkybės.
+TAR pastaba. Iki įstatymo Nr. XIV-956 įsigaliojimo (2022-03-24) pradėtoms pirkimo procedūroms, sudarytoms pirkimo ir preliminariosioms sutartims taikomos Viešųjų pirkimų, atliekamų gynybos ir saugumo srityje, įstatymo 54 straipsnio 1 dalies 4 punkto nuostatos.
+Papildyta straipsnio punktu:
+[Nr. XIV-956](../../pakeitimai/2022/XIV-956.md), 2022-03-17, paskelbta TAR 2022-03-23, i. k. 2022-05376
 
 2. Nutraukiant pirkimo sutartį, preliminariąją sutartį ar sutartį, kuria keičiama pirkimo sutartis ar preliminarioji sutartis, šio straipsnio 1 dalyje nurodytais pagrindais, laikomasi šių reikalavimų:
 
@@ -1903,3 +1926,8 @@ Lietuvos Respublikos viešųjų pirkimų, atliekamų gynybos ir saugumo srityje,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2621](../../pakeitimai/2019/XIII-2430.md), 2019-12-05, paskelbta TAR 2019-12-20, i. k. 2019-20802
 Lietuvos Respublikos viešųjų pirkimų, atliekamų gynybos ir saugumo srityje, įstatymo Nr. XI-1491 17 straipsnio pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-956](../../pakeitimai/2022/XIV-956.md), 2022-03-17, paskelbta TAR 2022-03-23, i. k. 2022-05376
+Lietuvos Respublikos viešųjų pirkimų, atliekamų gynybos ir saugumo srityje, įstatymo Nr. XI-1491 4, 6, 17, 24, 33, 34, 40, 44 ir 54 straipsnių pakeitimo įstatymas
