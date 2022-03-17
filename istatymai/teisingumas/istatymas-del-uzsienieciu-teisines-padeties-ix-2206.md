@@ -3703,7 +3703,13 @@ Pakeistas skyriaus pavadinimas:
 
 4. Užsieniečiams, perkeltiems į Lietuvos Respublikos teritoriją bendradarbiaujant su kitomis Europos Sąjungos valstybėmis narėmis, trečiosiomis valstybėmis, Europos Sąjungos institucijomis ar tarptautinėmis organizacijomis, ir nelydimiems nepilnamečiams užsieniečiams taikomos šio straipsnio nuostatos dėl Lietuvos valstybės paramos integracijai.
 
-5. Lietuvos valstybės paramos šiame straipsnyje nurodytų užsieniečių integracijai teikimo sąlygas ir tvarką bei pašalpų, išmokų ir kompensacijų dydžius nustato Lietuvos Respublikos Vyriausybė.
+5. Užsieniečiai, kuriems buvo suteikta laikinoji apsauga Lietuvos Respublikoje, turi šio straipsnio 1 dalies 2 ir 5 punktuose nurodytas teises. Šio straipsnio 1 dalies 5 punkte nurodyta Lietuvos valstybės parama užsieniečių integracijai mokama ne ilgiau kaip 6 mėnesius nuo laikinosios apsaugos Lietuvos Respublikoje užsieniečiams suteikimo dienos.
+Papildyta straipsnio dalimi:
+[Nr. XIV-946](../../pakeitimai/2015/XI-392--2015-03-01.md), 2022-03-17, paskelbta TAR 2022-03-22, i. k. 2022-05124
+
+6. Lietuvos valstybės paramos šiame straipsnyje nurodytų užsieniečių integracijai teikimo sąlygas ir tvarką bei pašalpų, išmokų ir kompensacijų dydžius nustato Lietuvos Respublikos Vyriausybė.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XIV-946](../../pakeitimai/2015/XI-392--2015-03-01.md), 2022-03-17, paskelbta TAR 2022-03-22, i. k. 2022-05124
 
 Straipsnio pakeitimai:
 [Nr. XII-2080](../../pakeitimai/2015/XI-392--2015-03-01.md), 2015-11-26, paskelbta TAR 2015-11-27, i. k. 2015-18919
