@@ -3420,6 +3420,16 @@ PVM įskaitomas į valstybės biudžetą.
 Straipsnio pakeitimai:
 [Nr. XI-114](../../pakeitimai/2008/XI-114.md), 2008-12-23, Žin., 2008, Nr. 149-6034 (2008-12-30)
 
+1252 straipsnis. PVM kompensavimas iš biudžeto
+
+1. Iš valstybės biudžeto kompensuojamas už šio Įstatymo 19 straipsnio 3 dalies 1 punkte nurodytas prekes apskaičiuotas PVM – 9 procentinių punktų tarifo dydžio.
+
+2. Šio straipsnio nuostatų taikymo tvarką nustato Lietuvos Respublikos Vyriausybė.
+TAR pastaba. 1252 straipsnio nuostatos taikomas nuo 2022-01-01 iki 2022-04-30 faktiškai patiektoms prekėms.
+
+Papildyta straipsniu:
+[Nr. XIV-942](../../pakeitimai/2022/XIV-942.md), 2022-03-17, paskelbta TAR 2022-03-22, i. k. 2022-05121
+
 126 straipsnis. Įstatymo įsigaliojimas
 
 1. Šis Įstatymas įsigalioja nuo 2002 m. liepos 1 d., išskyrus 19 straipsnio 3 dalies 2, 3, 4, 5, 6 ir 7 punktus, 130 straipsnį ir XII skyriaus ketvirtąjį skirsnį.
@@ -3986,3 +3996,8 @@ Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo Nr. IX-751 4-1, 15
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-820](../../pakeitimai/2021/XIV-820.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27708
 Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo Nr. IX-751 36, 47 straipsnių ir 2 priedo pakeitimo įstatymas
+
+26.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-942](../../pakeitimai/2022/XIV-942.md), 2022-03-17, paskelbta TAR 2022-03-22, i. k. 2022-05121
+Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo Nr. IX-751 papildymo 125-2 straipsniu ir 125-2 straipsnio pripažinimo netekusiu galios įstatymas
