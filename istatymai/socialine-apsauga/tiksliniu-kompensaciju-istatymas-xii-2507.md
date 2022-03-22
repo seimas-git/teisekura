@@ -27,7 +27,9 @@ BENDROSIOS NUOSTATOS
 
 3) užsieniečiams, turintiems Lietuvos Respublikos ilgalaikio gyventojo leidimą gyventi Europos Sąjungoje;
 
-4) užsieniečiams, kuriems suteiktas prieglobstis Lietuvos Respublikoje.
+4) užsieniečiams, kuriems suteiktas prieglobstis arba laikinoji apsauga Lietuvos Respublikoje;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-950](../../pakeitimai/2022/XIV-950.md), 2022-03-17, paskelbta TAR 2022-03-22, i. k. 2022-05128
 
 5) Australijos, Japonijos, Jungtinių Amerikos Valstijų, Kanados, Naujosios Zelandijos, Pietų Korėjos piliečiams ir jų šeimos nariams, kuriems išduoti leidimai laikinai gyventi Lietuvos Respublikoje.
 5 punkto redakcija, įsigaliojanti Jungtinės Didžiosios Britanijos ir Šiaurės Airijos Karalystės išstojimo iš Europos Sąjungos dieną:
@@ -229,7 +231,12 @@ priedas
 
 ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
-1. 2014 m. balandžio 16 d. Europos Parlamento ir Tarybos direktyva 2014/54/ES dėl priemonių, kad darbuotojai galėtų lengviau naudotis laisvo darbuotojų judėjimo teisėmis (OL 2014 L 128, p. 8).
+1. 2001 m. liepos 20 d. Tarybos direktyva 2001/55/EB dėl minimalių normų suteikiant perkeltiesiems asmenims laikiną apsaugą esant masiniam jų srautui ir dėl priemonių, skatinančių valstybių narių tarpusavio pastangų priimant tokius asmenis ir atsakant už tokio veiksmo padarinius pusiausvyrą.
+
+2. 2014 m. balandžio 16 d. Europos Parlamento ir Tarybos direktyva 2014/54/ES dėl priemonių, kad darbuotojai galėtų lengviau naudotis laisvo darbuotojų judėjimo teisėmis.
+
+Priedo pakeitimai:
+[Nr. XIV-950](../../pakeitimai/2022/XIV-950.md), 2022-03-17, paskelbta TAR 2022-03-22, i. k. 2022-05128
 
 Pakeitimai:
 
@@ -262,3 +269,10 @@ Lietuvos Respublikos tikslinių kompensacijų įstatymo Nr. XII-2507 5 ir 7 stra
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2347](../../pakeitimai/2019/XIII-2347.md), 2019-07-16, paskelbta TAR 2019-07-29, i. k. 2019-12438
 Lietuvos Respublikos tikslinių kompensacijų įstatymo Nr. XII-2507 1 straipsnio pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-950](../../pakeitimai/2022/XIV-950.md), 2022-03-17, paskelbta TAR 2022-03-22, i. k. 2022-05128
+Lietuvos Respublikos tikslinių kompensacijų įstatymo Nr. XII-2507 1 straipsnio ir priedo pakeitimo įstatymas
+
+part_a8e5ae3c69504d7cb9d75726cd814662_end
