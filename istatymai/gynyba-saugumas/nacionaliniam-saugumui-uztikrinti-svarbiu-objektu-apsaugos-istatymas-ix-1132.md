@@ -283,11 +283,15 @@ Straipsnio pakeitimai:
 
 9) savivaldybės, kurios teritorijoje esančioje apsaugos zonoje investuotojas siekia vykdyti (vykdo) veiklą ar įsigyti turto, vykdomoji institucija;
 
-10) Nacionaliniam saugumui užtikrinti svarbi įmonė dėl apsaugos zonos teritorijoje veikiančio investuotojo, kai įmonės veiklos teritorija yra toje pačioje apsaugos zonoje.
+10) nacionaliniam saugumui užtikrinti svarbi įmonė.
+Straipsnio punkto pakeitimai:
+[Nr. XIV-957](../../pakeitimai/2022/XIV-957.md), 2022-03-17, paskelbta TAR 2022-03-23, i. k. 2022-05379
 
 5. Komisija patikrą, kreipdamasi į šio straipsnio 7 dalyje nurodytas institucijas, pradeda ne vėliau kaip kitą darbo dieną po to, kai iš investuotojo arba pareiškėjo gauna kreipimąsi ir kartu su kreipimusi pateiktus visus Komisijos darbo tvarkos apraše nurodytus dokumentus ir informaciją. Kai dėl patikros į Komisiją kreipiasi šio straipsnio 4 dalyje nurodyti subjektai, Komisija praneša investuotojui apie numatomą pradėti patikrą ir nurodo, kad investuotojas per 10 darbo dienų nuo tokio pranešimo gavimo dienos Komisijai turi pateikti Komisijos darbo tvarkos apraše nurodytus dokumentus ir informaciją, ir pradeda patikrą ne vėliau kaip kitą darbo dieną, iš investuotojo gavusi visus Komisijos darbo tvarkos apraše nurodytus dokumentus ir informaciją.
 
-6. Apie pradėtą patikrą Komisija ne vėliau kaip kitą darbo dieną praneša investuotojui, pareiškėjui, taip pat Vyriausybei, Vyriausybės paskirtai institucijai, atliekančiai Reglamente (ES) 2019/452 ir šiame įstatyme nurodytas ryšių palaikymo punkto funkcijas (toliau – Ryšių palaikymo punktas), ir patikrą inicijavusiam subjektui. Investuotojas, pareiškėjas ar šio straipsnio 4 dalyje nurodytas subjektas, teikdami Komisijos darbo tvarkos apraše nurodytus dokumentus ir informaciją, raštu gali nurodyti, kad ši informacija sudaro komercinę (gamybinę) paslaptį ar yra konfidenciali, o Vyriausybė ir (arba) Komisija privalo užtikrinti šios informacijos konfidencialumą.
+6. Apie pradėtą patikrą Komisija ne vėliau kaip kitą darbo dieną praneša investuotojui, pareiškėjui, taip pat Vyriausybei, tais atvejais, kai atliekama tiesioginių užsienio investicijų į Europos Sąjungą patikra, – Vyriausybės paskirtai institucijai, atliekančiai Reglamente (ES) 2019/452 ir šiame įstatyme nurodytas ryšių palaikymo punkto funkcijas (toliau – Ryšių palaikymo punktas), ir patikrą inicijavusiam subjektui. Investuotojas, pareiškėjas ar šio straipsnio 4 dalyje nurodytas subjektas, teikdami Komisijos darbo tvarkos apraše nurodytus dokumentus ir informaciją, raštu gali nurodyti, kad ši informacija sudaro komercinę (gamybinę) paslaptį ar yra konfidenciali, o Vyriausybė ir (arba) Komisija privalo užtikrinti šios informacijos konfidencialumą.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-957](../../pakeitimai/2022/XIV-957.md), 2022-03-17, paskelbta TAR 2022-03-23, i. k. 2022-05379
 
 7. Atliekant patikrą, taip pat įgyvendinant šio įstatymo 19 straipsnyje nustatytas funkcijas, Komisijai išvadas dėl investuotojo atitikties nacionalinio saugumo interesams pagal savo kompetenciją teikia Lietuvos Respublikos valstybės saugumo departamentas, Lietuvos Respublikos užsienio reikalų ministerija, Lietuvos Respublikos vidaus reikalų ministerija, Policijos departamentas prie Lietuvos Respublikos vidaus reikalų ministerijos, Lietuvos Respublikos generalinė prokuratūra, Komisijos sprendimu – kitos institucijos. Vadovaujantis Reglamentu (ES) 2019/452, Ryšių palaikymo punktas Komisijai teikia gautas iš Europos Komisijos ar Europos Sąjungos valstybės narės pastabas, nuomonę arba prašymą pateikti papildomą informaciją dėl atliekamos patikros.
 
@@ -353,13 +357,16 @@ Papildyta straipsniu:
 
 13 straipsnis. Sandorių atitikties nacionalinio saugumo interesams patikra
 
-1. Nacionaliniam saugumui užtikrinti svarbios įmonės Komisijos darbo tvarkos apraše nustatyta tvarka privalo pranešti Komisijai apie ketinamus sudaryti sandorius ar esminius jau sudarytų sandorių pakeitimus, kai sandorio vertė viršija 10 procentų praėjusių finansinių metų metinių įmonės pajamų, išskyrus šio straipsnio 8 dalyje nurodytus sandorius. Šioje dalyje nurodyta sandorio vertė skaičiuojama be pridėtinės vertės mokesčio. Apie sandorio sudarymą taip pat privalo pranešti ypatingos svarbos informacinės infrastruktūros valdytojai pagal Viešųjų pirkimų įstatymą ar Pirkimų, atliekamų vandentvarkos, energetikos, transporto ar pašto paslaugų srities perkančiųjų subjektų, įstatymą, neatsižvelgdami į sandorio vertę, jeigu konkurso metu buvo keliami reikalavimai dėl tiekėjų, subtiekėjų, prekių, paslaugų ar darbų atitikties nacionalinio saugumo interesams. Nacionaliniam saugumui užtikrinti svarbios įmonės Komisijos darbo tvarkos apraše nustatyta tvarka privalo pranešti Komisijai apie ketinamus sudaryti sandorius, nurodytus Lietuvos Respublikos būtinųjų priemonių, skirtų apsisaugoti nuo trečiųjų šalių nesaugių branduolinių elektrinių keliamų grėsmių, įstatymo 4 straipsnio 4 dalyje, ar esminius tokių jau sudarytų sandorių pakeitimus, neatsižvelgdamos į sandorio vertę.
+1. Nacionaliniam saugumui užtikrinti svarbios įmonės Komisijos darbo tvarkos apraše nustatyta tvarka privalo pranešti Komisijai apie ketinamus sudaryti sandorius ar jau sudarytų sandorių pakeitimus (išskyrus išimtinai techninio (redakcinio) pobūdžio pakeitimus), kai sandorio vertė viršija 10 procentų praėjusių finansinių metų metinių įmonės pajamų, išskyrus šio straipsnio 8 dalyje nurodytus sandorius. Šioje dalyje nurodyta sandorio vertė skaičiuojama be pridėtinės vertės mokesčio. Apie sandorio sudarymą taip pat privalo pranešti ypatingos svarbos informacinės infrastruktūros valdytojai pagal Viešųjų pirkimų įstatymą ar Pirkimų, atliekamų vandentvarkos, energetikos, transporto ar pašto paslaugų srities perkančiųjų subjektų, įstatymą, neatsižvelgdami į sandorio vertę, jeigu konkurso metu buvo keliami reikalavimai dėl tiekėjų, subtiekėjų, prekių, paslaugų ar darbų atitikties nacionalinio saugumo interesams. Nacionaliniam saugumui užtikrinti svarbios įmonės Komisijos darbo tvarkos apraše nustatyta tvarka privalo pranešti Komisijai apie ketinamus sudaryti sandorius, nurodytus Lietuvos Respublikos būtinųjų priemonių, skirtų apsisaugoti nuo trečiųjų šalių nesaugių branduolinių elektrinių keliamų grėsmių, įstatymo 4 straipsnio 4 dalyje, ar tokių jau sudarytų sandorių pakeitimus (išskyrus išimtinai techninio (redakcinio) pobūdžio pakeitimus), neatsižvelgdamos į sandorio vertę.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-668](../../pakeitimai/2021/XIV-668.md), 2021-11-18, paskelbta TAR 2021-12-03, i. k. 2021-25102
+[Nr. XIV-957](../../pakeitimai/2022/XIV-957.md), 2022-03-17, paskelbta TAR 2022-03-23, i. k. 2022-05379
 
 2. Pirmos ir antros kategorijos nacionaliniam saugumui užtikrinti svarbios įmonės taip pat privalo informuoti Komisiją apie ketinamus sudaryti sandorius, kai sandorio šaliai sandorio pagrindu yra suteikiamos šio straipsnio 4 dalies 1 punkte, o trečiajam asmeniui – šio straipsnio 4 dalies 1 punkto a papunktyje nurodytos teisės, išskyrus šio straipsnio 8 dalyje nurodytus sandorius. Kreipdamosi į Komisiją dėl šioje dalyje nurodytų ketinamų sudaryti sandorių pirmos ir antros kategorijos nacionaliniam saugumui užtikrinti svarbios įmonės Komisijai privalo pateikti vertinimą, pagrindžiantį, kad ketinamu sudaryti sandoriu sandorio šaliai yra suteikiamos šio straipsnio 4 dalies 1 punkte, o trečiajam asmeniui – šio straipsnio 4 dalies 1 punkto a papunktyje nurodytos teisės, ir kitą Komisijos darbo tvarkos apraše nustatytą informaciją.
 
-3. Komisija, gavusi šio straipsnio 1, 2 ar 7 dalyje nurodytą pranešimą, ne vėliau kaip per 10 darbo dienų jį apsvarsto ir informuoja nacionaliniam saugumui užtikrinti svarbią įmonę, ypatingos svarbos informacinės infrastruktūros valdytoją arba atitinkamai šio įstatymo 12 straipsnio 4 dalyje nurodytą subjektą, ar ketina pradėti sandorio patikrą. Jeigu Komisija nustato, kad šioje dalyje nurodytam sprendimui priimti reikia gauti ar išnagrinėti papildomą informaciją iš nacionaliniam saugumui užtikrinti svarbios įmonės, valstybės ar savivaldybių institucijų ar kitų asmenų, ji ne vėliau kaip kitą darbo dieną kreipiasi į šiuos subjektus dėl papildomos informacijos gavimo ir nurodo, kad asmuo per 10 darbo dienų nuo tokio pranešimo gavimo dienos turi pateikti Komisijos prašomą informaciją. Komisija, gavusi šioje dalyje nurodytą informaciją, ne vėliau kaip per 8 darbo dienas turi nuspręsti, ar ketina pradėti sandorio patikrą. Jeigu Komisija patikros nepradeda, laikoma, kad sandoris, dėl kurio buvo kreiptasi, gali būti sudaromas.
+3. Komisija, gavusi šio straipsnio 1, 2 ar 7 dalyje nurodytą pranešimą, ne vėliau kaip per 10 darbo dienų jį apsvarsto ir informuoja nacionaliniam saugumui užtikrinti svarbią įmonę, ypatingos svarbos informacinės infrastruktūros valdytoją arba atitinkamai šio įstatymo 12 straipsnio 4 dalyje nurodytą subjektą, ar ketina pradėti sandorio patikrą. Jeigu Komisija nustato, kad šioje dalyje nurodytam sprendimui priimti reikia gauti ar išnagrinėti papildomą informaciją iš nacionaliniam saugumui užtikrinti svarbios įmonės, valstybės ar savivaldybių institucijų ar kitų asmenų, ji ne vėliau kaip kitą darbo dieną kreipiasi į šiuos subjektus dėl papildomos informacijos gavimo ir nurodo, kad asmuo per 10 darbo dienų nuo tokio pranešimo gavimo dienos turi pateikti Komisijos prašomą informaciją. Komisija, gavusi šioje dalyje nurodytą informaciją, ne vėliau kaip per 8 darbo dienas turi nuspręsti, ar ketina pradėti sandorio patikrą. Komisijai nusprendus pradėti sandorio patikrą, iki galutinio sprendimo dėl sandorio atitikties nacionalinio saugumo interesams priėmimo planuojamas sudaryti sandoris negali būti sudaromas, o jau sudaryto sandorio vykdymas sustabdomas, nebent Komisija sprendime dėl patikros pradėjimo nurodo kitaip. Jeigu Komisija patikros nepradeda, laikoma, kad sandoris, dėl kurio buvo kreiptasi, gali būti sudaromas.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-957](../../pakeitimai/2022/XIV-957.md), 2022-03-17, paskelbta TAR 2022-03-23, i. k. 2022-05379
 
 4. Komisijos atliekama sandorio patikra susideda iš:
 
@@ -370,6 +377,11 @@ a) sandorio šaliai sandorio pagrindu yra suteikiama teisė aptarnauti, gauti pr
 b) sandorio šaliai sandorio pagrindu yra suteikiama teisė dalyvauti įgyvendinant ypatingos valstybinės svarbos projektą ar valstybei svarbų projektą;
 
 c) sandorio šaliai sandorio pagrindu yra suteikiama teisė eksploatuoti ar valdyti nacionaliniam saugumui užtikrinti svarbius įrenginius ir turtą arba atlikti kitus reikšmingus, galinčius kelti riziką ar grėsmę nacionaliniam saugumui veiksmus, galinčius turėti įtakos nacionaliniam saugumui užtikrinti svarbiems įrenginiams ir turtui;
+
+d) sandorio šaliai yra suteikiama kitokio pobūdžio prieiga prie nacionaliniam saugumui užtikrinti svarbių įrenginių ir turto, kuri kelia riziką ar grėsmę nacionaliniam saugumui.
+TAR pastaba. 13 straipsnio 4 dalies 1 punkto d papunktis taikomas iki įstatymo Nr. XIV-957 įsigaliojimo (2022-03-24) gautiems prašymams dėl sandorių atitikties nacionalinio saugumo interesams įvertinimo tuo atveju, jeigu iki įstatymo Nr. XIV-957 įsigaliojimo (2022-03-24) Nacionaliniam saugumui užtikrinti svarbių objektų apsaugos koordinavimo komisija nėra priėmusi Nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatymo 13  straipsnio 3 dalyje nurodyto sprendimo pradėti sandorio patikrą.
+Papildyta papunkčiu:
+[Nr. XIV-957](../../pakeitimai/2022/XIV-957.md), 2022-03-17, paskelbta TAR 2022-03-23, i. k. 2022-05379
 
 2) sandorio šalies patikros ar trečiojo asmens patikros, kuri atliekama vertinant sandorio šalį ar trečiąjį asmenį pagal šio įstatymo 11 straipsnyje nustatytus kriterijus ir mutatis mutandis laikantis šio įstatymo 12 straipsnyje nustatytos investuotojų atitikties nacionalinio saugumo interesams patikros tvarkos bei sandorio šaliai ar trečiajam asmeniui mutatis mutandis taikant šio įstatymo 10 straipsnio 4, 5 ir 6 dalyse nustatytas išimtis, kai nėra atliekama investuotojo patikra.
 
@@ -597,7 +609,9 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XIII-3257](../../pakeitimai/2020/XIII-3090.md), 2020-06-30, paskelbta TAR 2020-07-15, i. k. 2020-15772
 
-10) teikia informaciją, nuomonę, išvadas ir rekomendacijas dėl kitų nacionalinio saugumo interesams užtikrinti būtinų priemonių, susijusių su nacionaliniam saugumui užtikrinti svarbių objektų apsauga;
+10) teikia informaciją, nuomonę, išvadas, rekomendacijas, taip pat įpareigojimus investuotojui, nacionaliniam saugumui užtikrinti svarbiai įmonei, sandorio šaliai ar trečiajam asmeniui dėl kitų nacionalinio saugumo interesams užtikrinti būtinų priemonių, susijusių su nacionaliniam saugumui užtikrinti svarbių objektų apsauga;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-957](../../pakeitimai/2022/XIV-957.md), 2022-03-17, paskelbta TAR 2022-03-23, i. k. 2022-05379
 
 11) teikia Vyriausybės įgaliotai institucijai rekomendacijas dėl nacionaliniam saugumui užtikrinti svarbios įmonės naujo saugumo plano parengimo, esamo saugumo plano koregavimo ar vykdymo;
 Straipsnio punkto pakeitimai:
@@ -680,6 +694,8 @@ Punkto pakeitimai:
 Papildyta punktu:
 [Nr. XIII-3090](../../pakeitimai/2020/XIII-3090.md), 2020-06-23, paskelbta TAR 2020-06-25, i. k. 2020-13967
 
+part_d60def054dec43c09ffe18d2645724e0_end
+
 Lietuvos Respublikos
 nacionaliniam saugumui užtikrinti
 svarbių objektų apsaugos įstatymo
@@ -761,6 +777,8 @@ Papildyta straipsnio dalimi:
 Papildyta punktu:
 [Nr. XIV-233](../../pakeitimai/2021/XIV-233.md), 2021-04-01, paskelbta TAR 2021-04-08, i. k. 2021-07424
 
+part_3a335abf39554411a98521e454bed5f8_end
+
 Lietuvos Respublikos
 nacionaliniam saugumui užtikrinti
 svarbių objektų apsaugos įstatymo
@@ -779,6 +797,8 @@ trečios kategorijos nacionaliniam saugumui užtikrinti svarbių įmonių SĄRA�
 5. Įmonė, teikianti penktosios kartos judriojo ryšio (5G) paslaugas ar valdanti šioms paslaugoms teikti reikalingą infrastruktūrą. Vyriausybė ar jos įgaliota institucija nustato kriterijus, pagal kuriuos įmonė laikoma teikianti penktosios kartos judriojo ryšio (5G) paslaugas ar valdanti šioms paslaugoms teikti reikalingą infrastruktūrą.
 Papildyta straipsnio dalimi:
 [Nr. XIII-3257](../../pakeitimai/2020/XIII-3090.md), 2020-06-30, paskelbta TAR 2020-07-15, i. k. 2020-15772
+
+part_e0e079efed30447f95509d42db560b82_end
 
 Lietuvos Respublikos
 nacionaliniam saugumui užtikrinti
@@ -850,6 +870,8 @@ n) aerodromai pagal Vyriausybės nutarimu patvirtintą sąrašą;
 o) elektros energijos kaupimo įrenginiai, įrengti įgyvendinant Lietuvos Respublikos elektros energetikos sistemos sujungimo su kontinentinės Europos elektros tinklais darbui sinchroniniu režimu įstatymą.
 Papildyta papunkčiu:
 [Nr. XIV-233](../../pakeitimai/2021/XIV-233.md), 2021-04-01, paskelbta TAR 2021-04-08, i. k. 2021-07424
+
+part_6b366cd6de5f46f5a8a7b7fb99dff3c5_end
 
 Lietuvos Respublikos
 nacionaliniam saugumui užtikrinti
@@ -999,3 +1021,10 @@ Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaug
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-668](../../pakeitimai/2021/XIV-668.md), 2021-11-18, paskelbta TAR 2021-12-03, i. k. 2021-25102
 Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatymo Nr. IX-1132 13 straipsnio pakeitimo įstatymas
+
+28.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-957](../../pakeitimai/2022/XIV-957.md), 2022-03-17, paskelbta TAR 2022-03-23, i. k. 2022-05379
+Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatymo Nr. IX-1132 12, 13 ir 19 straipsnių pakeitimo įstatymas
+
+part_7653337d23c74cb2a89010377b923ed0_end
