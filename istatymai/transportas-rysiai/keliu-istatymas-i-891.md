@@ -173,7 +173,9 @@ Straipsnio dalies pakeitimai:
 
 4) teikia Susisiekimo ministerijai pasiūlymus dėl valstybinės reikšmės kelių tinklo plėtros, modernizavimo ir priežiūros užtikrinimo programų rengimo;
 
-5) atlieka planuojamų valstybinės reikšmės kelių tiesimo, statybos ir rekonstrukcijos projektų analizę;
+5) atlieka planuojamų valstybinės reikšmės kelių tiesimo, statybos ir rekonstrukcijos projektų analizę, Lietuvos Respublikos Vyriausybės nustatytais atvejais ir jos nustatyta tvarka pasirenka geriausią projekto įgyvendinimo galimybę ir šio pasirinkimo rezultatus paskelbia savo interneto svetainėje;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-979](../../pakeitimai/2022/XIV-979.md), 2022-03-24, paskelbta TAR 2022-03-30, i. k. 2022-06314
 
 6) atlieka valstybinės reikšmės kelių projektavimo, tiesimo, statybos, rekonstravimo, taisymo (remonto) ir priežiūros darbų, kurie finansuojami valstybės biudžeto lėšomis ar iš kitų finansavimo šaltinių, kokybės vertinimą, kokybės kontrolinius patikrinimus ir techninę, ekonominę ir aplinkos apsaugos stebėseną.
 
@@ -646,3 +648,8 @@ Lietuvos Respublikos kelių įstatymo Nr. I-891 4, 5, 7, 9, 10, 18 ir 20 straips
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-866](../../pakeitimai/2021/XIV-866.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27772
 Lietuvos Respublikos kelių įstatymo Nr. I-891 20 straipsnio pakeitimo įstatymas
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-979](../../pakeitimai/2022/XIV-979.md), 2022-03-24, paskelbta TAR 2022-03-30, i. k. 2022-06314
+Lietuvos Respublikos kelių įstatymo Nr. I-891 5 straipsnio pakeitimo įstatymas
