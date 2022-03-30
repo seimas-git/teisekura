@@ -1165,7 +1165,9 @@ GINKLŲ IR ŠAUDMENŲ laikymas, saugojimas, nešiojimasis, GABENIMAS ir naudojim
 
 7. Medžioklės plotuose medžioklei skirti ginklai ir šaudmenys naudojami šio įstatymo ir medžioklę reglamentuojančių teisės aktų nustatyta tvarka. Medžioklei taip pat gali būti naudojami teisėtai turimi A, B kategorijų trumpieji šaunamieji ginklai.
 
-8. Šaulio tarnybai skirti ginklai ir šoviniai mokymų ir pratybų metu naudojami Lietuvos šaulių sąjungos vado nustatyta tvarka, o atliekant nustatytą šaulio tarnybą, šaunamieji ginklai naudojami Karinės jėgos naudojimo statuto nustatytais pagrindais.
+8. Šaulio tarnybai skirti ginklai ir šoviniai mokymų ir pratybų metu naudojami Lietuvos šaulių sąjungos vado nustatyta tvarka, o atliekant nustatytą šaulio tarnybą, šaunamieji ginklai naudojami Karinės jėgos naudojimo statuto ir Lietuvos šaulių sąjungos įstatymo nustatytais pagrindais.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-972](../../pakeitimai/2022/XIV-972.md), 2022-03-24, paskelbta TAR 2022-03-30, i. k. 2022-06309
 
 9. Sportui, profesinei veiklai vykdyti, kolekcijoms sudaryti, parodoms, mokymui, moksliniam tyrimui šio įstatymo 3 straipsnio 6–10 punktuose nurodyti ginklai, B, C, D kategorijų ginklai, šaudmenys naudojami šią veiklą reglamentuojančių teisės aktų nustatyta tvarka.
 
@@ -1690,3 +1692,8 @@ Dėl Lietuvos Respublikos ginklų ir šaudmenų kontrolės įstatymo 18 straipsn
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-283](../../pakeitimai/2021/XIV-283.md), 2021-04-29, paskelbta TAR 2021-05-04, i. k. 2021-09685
 Lietuvos Respublikos ginklų ir šaudmenų kontrolės įstatymo Nr. IX-705 2, 11, 13, 16, 17, 18, 19, 21, 24, 25, 30, 40 ir 41 straipsnių pakeitimo įstatymas
+
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-972](../../pakeitimai/2022/XIV-972.md), 2022-03-24, paskelbta TAR 2022-03-30, i. k. 2022-06309
+Lietuvos Respublikos ginklų ir šaudmenų kontrolės įstatymo Nr. IX-705 34 straipsnio pakeitimo įstatymas
