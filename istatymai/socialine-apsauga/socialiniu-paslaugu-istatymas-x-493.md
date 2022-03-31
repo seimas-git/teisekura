@@ -1121,6 +1121,10 @@ Straipsnio dalies pakeitimai:
 
 5. Socialinė globa likusiems be tėvų globos vaikams finansuojama iš savivaldybės biudžeto lėšų ir iš valstybės biudžeto lėšų, skirtų globos (rūpybos) išmokai pagal Išmokų vaikams įstatymą mokėti.
 
+51. Institucinė socialinė globa iš užsienio valstybės (-ių), kurią (-ias), Užsienio reikalų ministerijos Socialinių paslaugų priežiūros departamentui pateiktais duomenimis, ištiko humanitarinė krizė, atvykusiems nelydimiems nepilnamečiams užsieniečiams ar likusiems be tėvų globos vaikams finansuojama iš valstybės biudžeto lėšų, skiriamų socialinės apsaugos ir darbo ministro nustatyta tvarka, ir iš valstybės biudžeto lėšų, skirtų globos (rūpybos) išmokai pagal Išmokų vaikams įstatymą mokėti.
+Papildyta straipsnio dalimi:
+[Nr. XIV-952](../../pakeitimai/2022/XIV-952.md), 2022-03-17, paskelbta TAR 2022-03-22, i. k. 2022-05130
+
 6. Vaikų priežiūra ar globa (rūpyba) vaikus globojančioje šeimoje, pas budintį globotoją, taip pat globos centro vykdoma vaikų globa (rūpyba) ir kitos teikiamos socialinės paslaugos finansuojamos iš savivaldybių biudžetų lėšų ir iš valstybės biudžeto lėšų, skirtų išmokoms vaikams, o kai vaikui nustatyta nuolatinė ar laikinoji globa (rūpyba), – ir iš lėšų, skirtų vaikų globos (rūpybos) išmokoms, globos (rūpybos) tiksliniams priedams pagal Išmokų vaikams įstatymą mokėti.
 
 7. Valstybės biudžeto specialių tikslinių dotacijų savivaldybių biudžetams panaudojimą socialinėms paslaugoms finansuoti reglamentuoja Vyriausybės ar jos įgaliotos institucijos patvirtinta socialinių paslaugų finansavimo ir lėšų apskaičiavimo metodika.
