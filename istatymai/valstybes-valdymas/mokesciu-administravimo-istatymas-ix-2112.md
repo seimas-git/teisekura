@@ -871,9 +871,11 @@ Straipsnio pakeitimai:
 
 3) juridinis asmuo ir (ar) jo vadovas arba individualia veikla užsiimantis asmuo per paskutinius trejus metus iki jo vertinimo dienos priimtu ir įsigaliojusiu apkaltinamuoju nuosprendžiu nebuvo nuteistas už sukčiavimą, neteisėtą praturtėjimą, nusikalstamą veiką ekonomikai ir verslo tvarkai, nusikalstamą veiką finansų sistemai, ir
 
-4) juridinio asmens vadovui ar kitam atsakingam asmeniui arba individualia veikla užsiimančiam asmeniui per paskutinius vienus metus iki jo vertinimo dienos nebuvo paskirta 1 500 eurų ar didesnė bauda už padarytą administracinį nusižengimą, numatytą Lietuvos Respublikos administracinių nusižengimų kodekso 95, 99, 127, 132, 134, 137, 142, 143, 150, 151, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 176, 187, 188, 1881, 189, 190, 191, 192, 193, 195, 198, 205, 207, 208, 209, 210, 211, 212, 213, 214, 215, 218, 223, 505, 546 straipsniuose, ir (ar) jam nebuvo paskirta bauda už šiame punkte nurodytuose Administracinių nusižengimų kodekso straipsniuose numatytą administracinį nusižengimą, padarytą pakartotinai. Šiame punkte pakartotinis administracinis nusižengimas suprantamas taip, kaip tai nustatyta Administracinių nusižengimų kodekso 40 straipsnyje.
+4) juridinio asmens vadovui ar kitam atsakingam asmeniui arba individualia veikla užsiimančiam asmeniui per paskutinius vienus metus iki jo vertinimo dienos nebuvo paskirta 1 500 eurų ar didesnė bauda už padarytą administracinį nusižengimą, numatytą Lietuvos Respublikos administracinių nusižengimų kodekso 95, 961, 99, 127, 132, 134, 137, 142, 143, 150, 151, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 176, 187, 188, 1881, 189, 190, 191, 192, 193, 195, 198, 205, 207, 208, 209, 210, 211, 212, 213, 214, 215, 218, 223, 3621, 505, 546 straipsniuose, ir (ar) jam nebuvo paskirta bauda už šiame punkte nurodytuose Administracinių nusižengimų kodekso straipsniuose numatytą administracinį nusižengimą, padarytą pakartotinai. Šiame punkte pakartotinis administracinis nusižengimas suprantamas taip, kaip tai nustatyta Administracinių nusižengimų kodekso 40 straipsnyje.
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2352](../../pakeitimai/2019/XIII-2352.md), 2019-07-16, paskelbta TAR 2019-07-29, i. k. 2019-12442
+[Nr. XIV-465](../../pakeitimai/2021/XIV-465.md), 2021-06-29, paskelbta TAR 2021-07-08, i. k. 2021-15524
+[Nr. XIV-861](../../pakeitimai/2021/XIV-465.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27779
 
 2. Šio straipsnio 1 dalyje nurodytų fizinio asmens duomenų, kuriems taikytinas 2016 m. balandžio 27 d. Europos Parlamento ir Tarybos reglamentas (ES) 2016/679 dėl fizinių asmenų apsaugos tvarkant asmens duomenis ir dėl laisvo tokių duomenų judėjimo ir kuriuo panaikinama Direktyva 95/46/EB (Bendrasis duomenų apsaugos reglamentas) (OL 2016 L 119, p. 1), valdytoja yra Valstybinė mokesčių inspekcija, šie duomenys tvarkomi ir naudojami šio įstatymo 25 straipsnio 1 dalies 7, 9, 10, 11, 16, 17 ir 19 punktuose bei 26 straipsnio 1 dalies 2, 3, 4, 7, 8, 9, 10, 11 ir 12 punktuose nurodytoms mokesčių administratoriaus funkcijoms atlikti ir 33 straipsnyje nurodytoms teisėms įgyvendinti, taip pat siekiant užtikrinti Lietuvos Respublikos viešųjų pirkimų įstatymo 46 straipsnio nuostatų, reglamentuojančių tiekėjo pašalinimo iš pirkimo procedūros pagrindus, įgyvendinimą bei siekiant užtikrinti Lietuvos Respublikos labdaros ir paramos įstatymo 13 straipsnio nuostatų, reglamentuojančių paramos gavėjo statuso suteikimą ir panaikinimą, įgyvendinimą. Fizinio asmens duomenų tvarkymo terminas yra dešimt metų.
 TAR pastaba. 401 straipsnio nuostatos taikomos tais atvejais, kai yra vertinami teisės pažeidimai, padaryti nuo 2019 m. sausio 1 d.
@@ -2894,6 +2896,8 @@ Priedo pakeitimai:
 [Nr. XIII-374](../../pakeitimai/2017/XIII-374.md), 2017-05-23, paskelbta TAR 2017-05-30, i. k. 2017-09154
 [Nr. XIII-1441](../../pakeitimai/2018/XIII-1155.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11753
 
+part_a52b3e127b4d49b0af8fbdc0ae3b7cd1_end
+
 Pakeitimai:
 
 1.
@@ -3161,3 +3165,13 @@ Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 40 straipsn
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2733](../../pakeitimai/2019/XIII-2733.md), 2019-12-19, paskelbta TAR 2020-01-06, i. k. 2020-00108
 Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 103 straipsnio pakeitimo įstatymas
+
+30.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-465](../../pakeitimai/2021/XIV-465.md), 2021-06-29, paskelbta TAR 2021-07-08, i. k. 2021-15524
+Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 40-1 straipsnio pakeitimo įstatymas
+
+31.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-861](../../pakeitimai/2021/XIV-465.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27779
+Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 40-1 straipsnio pakeitimo įstatymo Nr. XIV-465 pakeitimo įstatymas
