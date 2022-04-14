@@ -89,7 +89,9 @@ Vilnius
 
 5) pilietybė – Lietuvos Respublikos.
 
-5. Duomenys asmens tapatybės kortelėje ir pase įrašomi lietuviškais rašmenimis, piliečio vardas (vardai) ir pavardė – Lietuvos Respublikos įstatymų ir kitų teisės aktų, reglamentuojančių vardų ir pavardžių rašymą asmens dokumentuose, nustatyta tvarka.
+5. Duomenys asmens tapatybės kortelėje ir pase rašomi lietuviškais rašmenimis, piliečio vardas (vardai) ir pavardė ‒ Lietuvos Respublikos asmens vardo ir pavardės rašymo dokumentuose įstatymo ir kitų teisės aktų, reglamentuojančių vardų ir pavardžių rašymą dokumentuose, nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1017](../../pakeitimai/2022/XIV-1017.md), 2022-04-14, paskelbta TAR 2022-04-21, i. k. 2022-08107
 
 6. Asmens tapatybės kortelėse elektroniniu būdu fiksuojami šio straipsnio 1 dalyje ir 4 dalies 5 punkte nurodyti asmens duomenys, piliečio biometriniai duomenys tapatybei patvirtinti – veido atvaizdas ir dviejų pirštų atspaudai, taip pat gali būti fiksuojami asmens elektroninės atpažinties sertifikatas ir kvalifikuotas elektroninio parašo sertifikatas. Kvalifikuotame elektroninio parašo sertifikate gali būti įrašyti šio straipsnio 1 dalyje ir 4 dalies 5 punkte nurodyti asmens duomenys ir vidaus reikalų ministro nustatyti techniniai duomenys.
 
@@ -244,3 +246,8 @@ Lietuvos Respublikos asmens tapatybės kortelės ir paso įstatymo Nr. XII-1519 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-225](../../pakeitimai/2021/XIV-225.md), 2021-03-30, paskelbta TAR 2021-04-08, i. k. 2021-07286
 Lietuvos Respublikos asmens tapatybės kortelės ir paso įstatymo Nr. XII-1519 pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1017](../../pakeitimai/2022/XIV-1017.md), 2022-04-14, paskelbta TAR 2022-04-21, i. k. 2022-08107
+Lietuvos Respublikos asmens tapatybės kortelės ir paso įstatymo Nr. XII-1519 5 straipsnio pakeitimo įstatymas
