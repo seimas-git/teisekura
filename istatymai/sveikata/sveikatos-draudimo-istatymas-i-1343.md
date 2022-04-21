@@ -215,17 +215,34 @@ Papildyta straipsnio punktu:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-612](../../pakeitimai/2017/XIII-612.md), 2017-07-11, paskelbta TAR 2017-07-17, i. k. 2017-12334
 
-5. Lietuvos Respublikos privalomosios pradinės karo tarnybos karių, taip pat privalomosios karo tarnybos karių, paskelbus mobilizaciją pašauktų į karinius mokymus įgyti pagrindinio karinio parengtumo, užsieniečių, pateikusių prašymą suteikti jiems prieglobstį Lietuvos Respublikoje, taip pat užsieniečių, kuriems suteikta laikinoji apsauga Lietuvos Respublikoje, ir visuomenei pavojingą veiką padariusių asmenų, kuriems teismo nutartimi paskirtos priverčiamosios medicininio pobūdžio priemonės, sveikatos priežiūra apmokama iš valstybės biudžeto lėšų Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka.
-Straipsnio dalies pakeitimai:
-[Nr. XII-1643](../../pakeitimai/2015/XII-1643.md), 2015-04-23, paskelbta TAR 2015-04-30, i. k. 2015-06584
-[Nr. XIII-1950](../../pakeitimai/2019/XIII-1950.md), 2019-01-12, paskelbta TAR 2019-01-21, i. k. 2019-00893
-[Nr. XIII-2698](../../pakeitimai/2019/XIII-2625.md), 2019-12-17, paskelbta TAR 2019-12-30, i. k. 2019-21416
+5. Valstybės biudžeto lėšomis apmokama šio straipsnio 1 dalyje nenurodytų:
 
-6. Privalomojo sveikatos draudimo fondas disponuoja valstybės biudžeto lėšomis, skirtomis šio straipsnio 4 dalyje nurodytų asmenų privalomajam sveikatos draudimui ir asmenų, nurodytų šio straipsnio 5 dalyje, sveikatos priežiūros paslaugoms apmokėti, išskyrus atvejus, kai šios paslaugos teikiamos krašto apsaugos ministro ar vidaus reikalų ministro valdymo srities sveikatos priežiūros įstaigose.
+1) Lietuvos Respublikos privalomosios pradinės karo tarnybos karių ir privalomosios karo tarnybos karių, paskelbus mobilizaciją pašauktų į karinius mokymus įgyti pagrindinio karinio parengtumo, sveikatos priežiūra;
+
+2) baudžiamojo įstatymo uždraustą veiką padariusių asmenų, kuriems teismo nutartimi paskirtos priverčiamosios medicinos priemonės, ir asmenų, atliekančių arešto, terminuoto laisvės atėmimo ir laisvės atėmimo iki gyvos galvos bausmes Lietuvos Respublikoje, sveikatos priežiūra;
+
+3) užsieniečių, pateikusių prašymą suteikti jiems prieglobstį Lietuvos Respublikoje, ir užsieniečių, kuriems suteikta laikinoji apsauga Lietuvos Respublikoje, būtinoji medicinos pagalba ir kitos būtinos asmens sveikatos priežiūros paslaugos, kurių nesuteikus paciento sveikatos būklė galėtų pablogėti tiek, kad jam prireiktų skubiosios medicinos pagalbos paslaugų (toliau – būtinosios paslaugos);
+
+4) užsieniečių, kuriems Lietuvos Respublikos įstatymo „Dėl užsieniečių teisinės padėties“ 40 straipsnio 1 dalies 8 punkte nurodytu pagrindu suteiktas leidimas laikinai gyventi Lietuvos Respublikoje, būtinoji medicinos pagalba ir būtinosios paslaugos;
+
+5) nelegaliai Lietuvos Respublikos sieną kirtusių užsieniečių būtinoji medicinos pagalba ir būtinosios paslaugos;
+
+6) užsieniečių, gyvenančių užsienio šalyje, kurioje vyksta ginkluotas konfliktas, dėl kurio Lietuvos Respublikoje paskelbta nepaprastoji padėtis ar ekstremalioji situacija, ir pasitraukusių iš šios užsienio šalies į Lietuvos Respubliką, būtinoji medicinos pagalba ir būtinosios paslaugos;
+
+7) šios dalies 3–6 punktuose nurodytų užsieniečių vaikų iki 18 metų būtinoji medicinos pagalba, būtinosios paslaugos, skiepijimas pagal Nacionalinę imunoprofilaktikos programą ir profilaktiniai sveikatos tikrinimai.
+
 Straipsnio dalies pakeitimai:
 [Nr. XII-1643](../../pakeitimai/2015/XII-1643.md), 2015-04-23, paskelbta TAR 2015-04-30, i. k. 2015-06584
 [Nr. XIII-1950](../../pakeitimai/2019/XIII-1950.md), 2019-01-12, paskelbta TAR 2019-01-21, i. k. 2019-00893
 [Nr. XIII-2698](../../pakeitimai/2019/XIII-2625.md), 2019-12-17, paskelbta TAR 2019-12-30, i. k. 2019-21416
+[Nr. XIV-1042](../../pakeitimai/2022/XIV-1042.md), 2022-04-21, paskelbta TAR 2022-04-28, i. k. 2022-08797
+
+6. Privalomojo sveikatos draudimo fondas disponuoja valstybės biudžeto lėšomis, skirtomis šio straipsnio 4 dalyje nurodytų asmenų privalomajam sveikatos draudimui ir šio straipsnio 5 dalyje nurodytų asmenų sveikatos priežiūros paslaugoms apmokėti, išskyrus atvejus, kai šios paslaugos teikiamos teisingumo ministro, krašto apsaugos ministro ar vidaus reikalų ministro valdymo srities sveikatos priežiūros įstaigose.
+Straipsnio dalies pakeitimai:
+[Nr. XII-1643](../../pakeitimai/2015/XII-1643.md), 2015-04-23, paskelbta TAR 2015-04-30, i. k. 2015-06584
+[Nr. XIII-1950](../../pakeitimai/2019/XIII-1950.md), 2019-01-12, paskelbta TAR 2019-01-21, i. k. 2019-00893
+[Nr. XIII-2698](../../pakeitimai/2019/XIII-2625.md), 2019-12-17, paskelbta TAR 2019-12-30, i. k. 2019-21416
+[Nr. XIV-1042](../../pakeitimai/2022/XIV-1042.md), 2022-04-21, paskelbta TAR 2022-04-28, i. k. 2022-08797
 
 Straipsnio pakeitimai:
 Nr. IX-2163, 2004-04-22, Žin., 2004, Nr. 68-2370 (2004-04-29)
@@ -247,7 +264,9 @@ Nr. XII-1001, 2014-07-10, paskelbta TAR 2014-07-22, i. k. 2014-10432
 
 1. Draudžiamųjų privalomuoju sveikatos draudimu registrą steigia ir jo nuostatus tvirtina Vyriausybė.
 
-2. Draudžiamųjų privalomuoju sveikatos draudimu registro objektai yra privalomuoju sveikatos draudimu draudžiami asmenys, nurodyti šio Įstatymo 6 straipsnio 1 ir 2 dalyse.
+2. Draudžiamųjų privalomuoju sveikatos draudimu registro objektai yra privalomuoju sveikatos draudimu draudžiami asmenys, nurodyti šio Įstatymo 6 straipsnio 1 ir 2 dalyse, taip pat valstybės biudžeto lėšomis apmokamą būtinąją medicinos pagalbą, būtinąsias paslaugas ir kitą sveikatos priežiūrą gaunantys asmenys, nurodyti šio Įstatymo 6 straipsnio 5 dalyje.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1042](../../pakeitimai/2022/XIV-1042.md), 2022-04-21, paskelbta TAR 2022-04-28, i. k. 2022-08797
 
 3. Draudžiamųjų privalomuoju sveikatos draudimu registras tvarkomas ir jo duomenys teikiami vadovaujantis Valstybės registrų įstatymu, Pacientų teisių ir žalos sveikatai atlyginimo įstatymu, šio registro nuostatais ir kitais teisės aktais.
 
@@ -282,10 +301,11 @@ Papildyta straipsnio dalimi:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-612](../../pakeitimai/2017/XIII-612.md), 2017-07-11, paskelbta TAR 2017-07-17, i. k. 2017-12334
 
-5. Asmenys, nelaikomi apdraustaisiais privalomuoju sveikatos draudimu pagal šio Įstatymo 6 straipsnio 3 dalį, patys moka asmens sveikatos priežiūros įstaigai už jiems suteiktas asmens sveikatos priežiūros paslaugas (išskyrus nuolatiniams Lietuvos Respublikos gyventojams suteiktas būtinosios medicinos pagalbos paslaugas, už kurias mokama iš Privalomojo sveikatos draudimo fondo biudžetui skirtų valstybės biudžeto lėšų).
+5. Asmenys, nelaikomi apdraustaisiais privalomuoju sveikatos draudimu pagal šio Įstatymo 6 straipsnio 3 dalį, patys moka asmens sveikatos priežiūros įstaigai už jiems suteiktas asmens sveikatos priežiūros paslaugas (išskyrus valstybės biudžeto lėšomis apmokamas nuolatiniams Lietuvos Respublikos gyventojams suteiktas būtinosios medicinos pagalbos paslaugas ir būtinąsias paslaugas).
 Straipsnio dalies pakeitimai:
 [Nr. XII-1388](../../pakeitimai/2014/XII-1140.md), 2014-12-04, paskelbta TAR 2014-12-12, i. k. 2014-19561
 [Nr. XIII-612](../../pakeitimai/2017/XIII-612.md), 2017-07-11, paskelbta TAR 2017-07-17, i. k. 2017-12334
+[Nr. XIV-1042](../../pakeitimai/2022/XIV-1042.md), 2022-04-21, paskelbta TAR 2022-04-28, i. k. 2022-08797
 
 6. Neteko galios nuo 2018-01-01.
 Straipsnio dalies pakeitimai:
@@ -1919,3 +1939,8 @@ Lietuvos Respublikos sveikatos draudimo įstatymo Nr. I-1343 13-1, 28, 30 ir 35 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-751](../../pakeitimai/2021/XIII-3315.md), 2021-12-14, paskelbta TAR 2021-12-22, i. k. 2021-26583
 Lietuvos Respublikos sveikatos draudimo įstatymo Nr. I-1343 17 straipsnio pakeitimo įstatymas
+
+41.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1042](../../pakeitimai/2022/XIV-1042.md), 2022-04-21, paskelbta TAR 2022-04-28, i. k. 2022-08797
+Lietuvos Respublikos sveikatos draudimo įstatymo Nr. I-1343 6, 7 ir 8 straipsnių pakeitimo įstatymas
