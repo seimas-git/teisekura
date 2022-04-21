@@ -3844,6 +3844,10 @@ Straipsnio pakeitimai:
 
 3) įstatymų numatytais atvejais kreipiamasi į Konstitucinį Teismą, – kol bus gautas Konstitucinio Teismo nutarimas;
 
+31) įstatymų numatytais atvejais kreipiamasi į administracinį teismą dėl konkretaus norminio administracinio akto (ar jo dalies), kuris turėtų būti taikomas nagrinėjamoje byloje, teisėtumo, – kol bus gautas įsiteisėjęs administracinio teismo sprendimas;
+Papildyta straipsnio punktu:
+[Nr. XIV-1046](../pakeitimai/2022/XIV-1011.md), 2022-04-21, paskelbta TAR 2022-04-26, i. k. 2022-08414
+
 4) įstatymų numatytais atvejais kreipiamasi į kompetentingą Europos Sąjungos teisminę instituciją dėl Europos Sąjungos teisės aktų aiškinimo ar galiojimo, – kol bus gautas šios institucijos prejudicinis sprendimas.
 Straipsnio punkto pakeitimai:
 [Nr. XIII-3051](../pakeitimai/2020/XIII-3051.md), 2020-06-11, paskelbta TAR 2020-06-22, i. k. 2020-13619
@@ -3977,7 +3981,9 @@ Straipsnio pakeitimai:
 
 1. Kai bylos negalima nagrinėti tame teisiamajame posėdyje dėl to, kad kas nors iš šauktų asmenų neatvyko, bylos nagrinėjimas turi būti atidėtas, bet ne ilgiau kaip vienam mėnesiui.
 
-2. Bylos nagrinėjimas taip pat atidedamas šio Kodekso 234 straipsnio 5 dalies 3, 4 punktuose ir 254 straipsnio 2 dalyje numatytais atvejais.
+2. Bylos nagrinėjimas taip pat atidedamas šio Kodekso 234 straipsnio 5 dalies 3, 31, 4 punktuose ir 254 straipsnio 2 dalyje numatytais atvejais.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1046](../pakeitimai/2022/XIV-1011.md), 2022-04-21, paskelbta TAR 2022-04-26, i. k. 2022-08414
 
 3. Jei bylos nagrinėjimas buvo atidėtas, nagrinėjimas teisme pradedamas iš pradžių.
 
@@ -6136,11 +6142,12 @@ Straipsnio pakeitimai:
 
 2. Jeigu proceso dalyvis, kurio dalyvavimą žodiniame teismo posėdyje teismas pripažįsta būtinu, dėl ligos ar dėl kitos svarbios priežasties neatvyko į teismo posėdį, kasacinės bylos nagrinėjimas atidedamas.
 
-3. Kasacinės bylos nagrinėjimas taip pat atidedamas, jei prireikia kreiptis į Lietuvos Respublikos Konstitucinį Teismą, kad šis nuspręstų, ar įstatymas arba kitas teisės aktas neprieštarauja Lietuvos Respublikos Konstitucijai, arba jei prireikia kreiptis į kompetentingą Europos Sąjungos teisminę instituciją prejudicinio sprendimo Europos Sąjungos teisės aktų aiškinimo ar galiojimo klausimu, arba jei prireikia prašyti Europos žmogaus teisių teismo konsultacinės išvados dėl principinių klausimų, susijusių su Žmogaus teisių ir pagrindinių laisvių apsaugos konvencijoje ar jos protokoluose apibrėžtų teisių ir laisvių aiškinimu ar taikymu.
+3. Kasacinės bylos nagrinėjimas taip pat atidedamas, jei prireikia kreiptis į Lietuvos Respublikos Konstitucinį Teismą, kad šis nuspręstų, ar įstatymas arba kitas teisės aktas neprieštarauja Lietuvos Respublikos Konstitucijai, arba jei prireikia kreiptis į administracinį teismą, kad šis nuspręstų dėl konkretaus norminio administracinio akto (ar jo dalies), kuris turėtų būti taikomas nagrinėjamoje byloje, teisėtumo, arba jei prireikia kreiptis į kompetentingą Europos Sąjungos teisminę instituciją prejudicinio sprendimo Europos Sąjungos teisės aktų aiškinimo ar galiojimo klausimu, arba jei prireikia prašyti Europos žmogaus teisių teismo konsultacinės išvados dėl principinių klausimų, susijusių su Žmogaus teisių ir pagrindinių laisvių apsaugos konvencijoje ar jos protokoluose apibrėžtų teisių ir laisvių aiškinimu ar taikymu.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1773](../pakeitimai/2015/XII-1773.md), 2015-06-11, paskelbta TAR 2015-06-16, i. k. 2015-09616
 [Nr. XIII-1436](../pakeitimai/2018/XIII-1436.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11746
 [Nr. XIII-3051](../pakeitimai/2020/XIII-3051.md), 2020-06-11, paskelbta TAR 2020-06-22, i. k. 2020-13619
+[Nr. XIV-1046](../pakeitimai/2022/XIV-1011.md), 2022-04-21, paskelbta TAR 2022-04-26, i. k. 2022-08414
 
 Straipsnio pakeitimai:
 [Nr. IX-1490](../pakeitimai/2003/IX-1490--teismu-istatymas-i-480.md), 2003-04-08, Žin., 2003, Nr. 39-1765 (2003-04-25)
@@ -7778,3 +7785,13 @@ Lietuvos Respublikos baudžiamojo proceso kodekso 151 straipsnio pakeitimo įsta
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-786](../pakeitimai/2021/XIV-700.md), 2021-12-16, paskelbta TAR 2021-12-28, i. k. 2021-27363
 Lietuvos Respublikos baudžiamojo proceso kodekso 167 straipsnio pakeitimo įstatymas
+
+60.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1011](../pakeitimai/2022/XIV-1011.md), 2022-04-12, paskelbta TAR 2022-04-20, i. k. 2022-08022
+Lietuvos Respublikos baudžiamojo proceso kodekso 106 straipsnio pakeitimo įstatymas
+
+61.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1046](../pakeitimai/2022/XIV-1011.md), 2022-04-21, paskelbta TAR 2022-04-26, i. k. 2022-08414
+Lietuvos Respublikos baudžiamojo proceso kodekso 234, 244 ir 381 straipsnių pakeitimo įstatymas
