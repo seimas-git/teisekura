@@ -1812,7 +1812,9 @@ Visuomenės dalyvavimą formuojant švietimo politiką ir priimant švietimo spr
 
 3) Lietuvos neformaliojo suaugusiųjų švietimo taryba svarsto pagrindines Lietuvos neformaliojo švietimo plėtros perspektyvas, atlieka neformaliojo suaugusiųjų švietimo sistemos plėtotės projektų analizę. Lietuvos neformaliojo suaugusiųjų švietimo tarybos nuostatus tvirtina Vyriausybė;
 
-4) Aukštojo mokslo taryba yra Švietimo ir mokslo ministerijos patariamoji institucija strateginiais aukštojo mokslo plėtros klausimais. Aukštojo mokslo tarybos nuostatus tvirtina Vyriausybė.
+4) Neteko galios nuo 2022-12-01
+Straipsnio punkto naikinimas:
+[Nr. XIV-1041](../../pakeitimai/2022/XIV-1041.md), 2022-04-21, paskelbta TAR 2022-04-28, i. k. 2022-08796
 
 Straipsnio pakeitimai:
 [Nr. XIII-889](../../pakeitimai/2017/XIII-889.md), 2017-12-14, paskelbta TAR 2017-12-27, i. k. 2017-21312
@@ -2341,3 +2343,8 @@ Lietuvos Respublikos švietimo įstatymo Nr. I-1489 23 ir 49 straipsnių pakeiti
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1261](../../pakeitimai/2022/XIV-895.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15488
 Lietuvos Respublikos švietimo įstatymo Nr. I-1489 24, 38 ir 47 straipsnių pakeitimo įstatymas
+
+37.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1041](../../pakeitimai/2022/XIV-1041.md), 2022-04-21, paskelbta TAR 2022-04-28, i. k. 2022-08796
+Lietuvos Respublikos švietimo įstatymo Nr. I-1489 62 straipsnio pakeitimo įstatymas
