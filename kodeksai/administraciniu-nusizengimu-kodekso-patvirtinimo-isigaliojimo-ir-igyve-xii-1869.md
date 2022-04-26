@@ -7324,7 +7324,9 @@ užtraukia baudą vairuotojams nuo vieno šimto septyniasdešimt iki dviejų ši
 6. Nustatyto greičio viršijimas daugiau kaip penkiasdešimt kilometrų per valandą
 užtraukia baudą vairuotojams nuo keturių šimtų penkiasdešimt iki penkių šimtų penkiasdešimt eurų ir neturintiems teisės vairuoti transporto priemones asmenims – nuo keturių šimtų penkiasdešimt iki septynių šimtų eurų.
 
-7. Už šio straipsnio 4 dalyje numatytą administracinį nusižengimą pradedantiesiems vairuotojams, transporto priemonių, kurių didžiausioji leidžiamoji masė didesnė negu 3,5 t arba kuriose yra daugiau kaip 9 sėdimos vietos, motociklų vairuotojams privaloma skirti teisės vairuoti transporto priemones atėmimą nuo trijų iki šešių mėnesių. Už šio straipsnio 5 dalyje numatytą administracinį nusižengimą pradedantiesiems vairuotojams, transporto priemonių, kurių didžiausioji leidžiamoji masė didesnė negu 3,5 t arba kuriose yra daugiau kaip 9 sėdimos vietos, motociklų vairuotojams privaloma skirti teisės vairuoti transporto priemones atėmimą nuo šešių mėnesių iki vienų metų. Už šio straipsnio 6 dalyje numatytą administracinį nusižengimą vairuotojams privaloma skirti teisės vairuoti transporto priemones atėmimą nuo vieno iki šešių mėnesių, o pradedantiesiems vairuotojams, transporto priemonių, kurių didžiausioji leidžiamoji masė didesnė negu 3,5 t arba kuriose yra daugiau kaip 9 sėdimos vietos, motociklų vairuotojams privaloma skirti teisės vairuoti transporto priemones atėmimą nuo vienų metų iki vienų metų ir šešių mėnesių.
+7. Už šio straipsnio 4 dalyje numatytą administracinį nusižengimą pradedantiesiems vairuotojams, transporto priemonių, kurių didžiausioji leidžiamoji masė didesnė negu 3,5 t arba kuriose yra daugiau kaip 9 sėdimos vietos, vairuotojams privaloma skirti teisės vairuoti transporto priemones atėmimą nuo trijų iki šešių mėnesių. Už šio straipsnio 5 dalyje numatytą administracinį nusižengimą pradedantiesiems vairuotojams, transporto priemonių, kurių didžiausioji leidžiamoji masė didesnė negu 3,5 t arba kuriose yra daugiau kaip 9 sėdimos vietos, vairuotojams privaloma skirti teisės vairuoti transporto priemones atėmimą nuo šešių mėnesių iki vienų metų. Už šio straipsnio 6 dalyje numatytą administracinį nusižengimą vairuotojams privaloma skirti teisės vairuoti transporto priemones atėmimą nuo vieno iki šešių mėnesių, o pradedantiesiems vairuotojams, transporto priemonių, kurių didžiausioji leidžiamoji masė didesnė negu 3,5 t arba kuriose yra daugiau kaip 9 sėdimos vietos, vairuotojams privaloma skirti teisės vairuoti transporto priemones atėmimą nuo vienų metų iki vienų metų ir šešių mėnesių.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1054](../pakeitimai/2022/XIV-1054.md), 2022-04-26, paskelbta TAR 2022-05-04, i. k. 2022-09430
 
 417 straipsnis. Kelio ženklų, žmonių vežimo reikalavimų nesilaikymas ar kitas Kelių eismo taisyklių pažeidimas
 
@@ -12754,3 +12756,8 @@ Lietuvos Respublikos administracinių nusižengimų kodekso 425 straipsnio pakei
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1012](../pakeitimai/2022/XIV-539.md), 2022-04-12, paskelbta TAR 2022-04-20, i. k. 2022-08023
 Lietuvos Respublikos administracinių nusižengimų kodekso 666 straipsnio pakeitimo įstatymas
+
+168.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1054](../pakeitimai/2022/XIV-1054.md), 2022-04-26, paskelbta TAR 2022-05-04, i. k. 2022-09430
+Lietuvos Respublikos administracinių nusižengimų kodekso 416 straipsnio pakeitimo įstatymas
