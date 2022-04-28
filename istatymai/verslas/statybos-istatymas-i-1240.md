@@ -1217,8 +1217,8 @@ Straipsnio punkto pakeitimai:
 6) leidimas pakeisti statinio ar jo dalies paskirtį – keičiant ypatingojo ar neypatingojo pastato (patalpos, patalpų) ar inžinerinio statinio paskirtį (išskyrus krašto apsaugos tikslams skirtose teritorijose esantį neypatingąjį pastatą (patalpą, patalpas) ar inžinerinį statinį), kai atliekami statinio paprastojo remonto darbai arba neatliekami jokie statybos darbai;
 
 7) leidimas nugriauti statinį – ypatingojo ar neypatingojo statinio griovimui, išskyrus atvejus, kai statinys griaunamas vykdant teismo sprendimą ar Valstybinės teritorijų planavimo ir statybos inspekcijos prie Aplinkos ministerijos privalomąjį nurodymą, griaunamas krašto apsaugos tikslams skirtose teritorijose esantis neypatingasis statinys arba nedarant fizinės įtakos kitiems savininkams priklausančio turto būklei išardomos (pašalinamos) statinio dalys, likusios po statinio avarijos ar stichinės nelaimės, pašalinamos sunykusio, sugriuvusio statinio likusios dalys, nugriaunamas atskirai stovintis neypatingasis statinys, pastatytas ne anksčiau kaip prieš 50 metų ir nepatenkantis į kultūros paveldo objekto teritoriją ar kultūros paveldo vietovę;
+27 straipsnio 1 dalies 7 punkto redakcija, įsigaliojanti 2027-01-01:
 
-TAR pastaba. 27 straipsnio 1 dalies 7 punkto redakcija galioja nuo 2027-01-01:
 7) leidimas nugriauti statinį – ypatingojo ar neypatingojo statinio griovimui, išskyrus atvejus, kai statinys griaunamas vykdant teismo sprendimą ar Valstybinės teritorijų planavimo ir statybos inspekcijos prie Aplinkos ministerijos privalomąjį nurodymą, griaunamas krašto apsaugos tikslams skirtose teritorijose esantis neypatingasis statinys arba nedarant fizinės įtakos kitiems savininkams priklausančio turto būklei išardomos (pašalinamos) statinio dalys, likusios po statinio avarijos ar stichinės nelaimės, pašalinamos sunykusio, sugriuvusio statinio likusios dalys, nugriaunamas atskirai stovintis neypatingasis statinys;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-340](../../pakeitimai/2021/XIV-340.md), 2021-05-20, paskelbta TAR 2021-06-04, i. k. 2021-12948
@@ -1422,6 +1422,10 @@ Straipsnio dalies pakeitimai:
 
 Papildyta straipsnio dalimi:
 [Nr. XIV-340](../../pakeitimai/2021/XIV-340.md), 2021-05-20, paskelbta TAR 2021-06-04, i. k. 2021-12948
+
+34. Lietuvos Respublikoje įvedus nepaprastąją padėtį, statiniai, kurie Vyriausybės sprendimu pripažįstami statiniais, tiesiogiai susijusiais su nepaprastosios padėties įvedimo tikslais ir priemonėmis, gali būti pradėti statyti neturint statybą leidžiančio dokumento.
+Papildyta straipsnio dalimi:
+[Nr. XIV-1066](../../pakeitimai/2022/XIV-1066.md), 2022-04-28, paskelbta TAR 2022-05-06, i. k. 2022-09675
 
 271 straipsnis. Statinių projektus tikrinančių subjektų kompetencija
 
@@ -2673,3 +2677,8 @@ Lietuvos Respublikos statybos įstatymo Nr. I-1240 12, 16, 17, 18, 22 ir 51 stra
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-703](../../pakeitimai/2021/XIV-383.md), 2021-11-23, paskelbta TAR 2021-12-03, i. k. 2021-25132
 Lietuvos Respublikos statybos įstatymo Nr. I-1240 17, 24, 27, 27-1, 28, 34, 39, 42, 44, 45, 47, 55, 56, 67 straipsnių ir vienuoliktojo skirsnio pavadinimo pakeitimo įstatymas
+
+22.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1066](../../pakeitimai/2022/XIV-1066.md), 2022-04-28, paskelbta TAR 2022-05-06, i. k. 2022-09675
+Lietuvos Respublikos statybos įstatymo Nr. I-1240 24, 27 ir 28 straipsnių pakeitimo įstatymas
