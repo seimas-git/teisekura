@@ -1001,9 +1001,10 @@ Straipsnio dalies pakeitimai:
 
 47 straipsnis. Pagrindinės informacijos investuotojams dokumentas
 
-1. Valdymo įmonė ir investicinė bendrovė-valdytoja parengia kiekvieno savo valdomo kolektyvinio investavimo subjekto pagrindinės informacijos investuotojams dokumentą. Rengiant ir teikiant pagrindinės informacijos investuotojams dokumentą, laikomasi Reglamente (ES) Nr. 1286/2014 nustatytų reikalavimų.
+1. Valdymo įmonė ir investicinė bendrovė-valdytoja parengia kiekvieno savo valdomo kolektyvinio investavimo subjekto pagrindinės informacijos investuotojams dokumentą. Rengiant ir teikiant pagrindinės informacijos investuotojams dokumentą, laikomasi Kolektyvinio investavimo subjektų įstatyme arba Reglamente (ES) Nr. 1286/2014 nustatytų reikalavimų.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2656](../../pakeitimai/2019/XIII-2656.md), 2019-12-12, paskelbta TAR 2019-12-20, i. k. 2019-20828
+[Nr. XIV-1035](../../pakeitimai/2022/XIV-1035.md), 2022-04-21, paskelbta TAR 2022-04-28, i. k. 2022-08781
 
 2. Šio straipsnio 1 dalyje nustatytas reikalavimas netaikomas tais atvejais, kai kolektyvinio investavimo subjekto steigimo dokumente ir prospekte yra nurodyta, kad šio kolektyvinio investavimo subjekto investicinius vienetus, akcijas gali įgyti tik profesionalieji investuotojai.
 
@@ -1466,3 +1467,8 @@ Lietuvos Respublikos informuotiesiems investuotojams skirtų kolektyvinio invest
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-834](../../pakeitimai/2021/XIV-834.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27726
 Lietuvos Respublikos informuotiesiems investuotojams skirtų kolektyvinio investavimo subjektų įstatymo Nr. XII-376 19 straipsnio pakeitimo įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1035](../../pakeitimai/2022/XIV-1035.md), 2022-04-21, paskelbta TAR 2022-04-28, i. k. 2022-08781
+Lietuvos Respublikos informuotiesiems investuotojams skirtų kolektyvinio investavimo subjektų įstatymo Nr. XII-376 47 straipsnio ir priedo pakeitimo įstatymas
