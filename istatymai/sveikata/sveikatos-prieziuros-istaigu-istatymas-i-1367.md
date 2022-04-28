@@ -1208,21 +1208,25 @@ Straipsnio punkto pakeitimai:
 
 11) jeigu ji priklauso LNSS ir teikia pirminės ambulatorinės asmens sveikatos priežiūros paslaugas, užtikrinti nepertraukiamą (visomis dienomis ištisą parą) pirminės ambulatorinės asmens sveikatos priežiūros paslaugų (išskyrus pirminės ambulatorinės psichikos sveikatos ir odontologijos priežiūros paslaugas) teikimą sveikatos apsaugos ministro nustatyta tvarka;
 
-12) naudoti, instaliuoti ir prižiūrėti medicinos priemones 2017 m. balandžio 5 d. Europos Parlamento ir Tarybos reglamento (ES) 2017/745 dėl medicinos priemonių, kuriuo iš dalies keičiama Direktyva 2001/83/EB, Reglamentas (EB) Nr. 178/2002 ir Reglamentas (EB) Nr. 1223/2009, ir kuriuo panaikinamos Tarybos direktyvos 90/385/EEB ir 93/42/EEB (OL 2017 L 117, p. 1) (toliau – Reglamentas (ES) 2017/745), arba in vitro diagnostikos medicinos priemonių saugos techninio reglamento, kurį tvirtina sveikatos apsaugos ministras (toliau – IVD reglamentas), Sveikatos sistemos įstatymo ir sveikatos apsaugos ministro nustatyta tvarka;
+12) naudoti, instaliuoti ir prižiūrėti medicinos priemones 2017 m. balandžio 5 d. Europos Parlamento ir Tarybos reglamento (ES) 2017/745 dėl medicinos priemonių, kuriuo iš dalies keičiama Direktyva 2001/83/EB, Reglamentas (EB) Nr. 178/2002 ir Reglamentas (EB) Nr. 1223/2009 ir kuriuo panaikinamos Tarybos direktyvos 90/385/EEB ir 93/42/EEB, arba 2017 m. balandžio 5 d. Europos Parlamento ir Tarybos reglamento (ES) 2017/746 dėl in vitro diagnostikos medicinos priemonių, kuriuo panaikinama Direktyva 98/79/EB ir Komisijos sprendimas 2010/227/ES, Sveikatos sistemos įstatymo ir sveikatos apsaugos ministro nustatyta tvarka;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2756](../../pakeitimai/2020/XIII-2756.md), 2019-12-20, paskelbta TAR 2020-01-03, i. k. 2020-00040
+[Nr. XIV-1061](../../pakeitimai/2022/XIV-1061.md), 2022-04-28, paskelbta TAR 2022-05-06, i. k. 2022-09670
 
-13) Reglamento (ES) 2017/745 arba IVD reglamento, sveikatos apsaugos ministro ar jo įgaliotos institucijos nustatyta tvarka registruoti ir teikti informaciją apie naudojamas medicinos priemones ir sveikatos priežiūros technologijas, susijusias su medicinos priemonėmis;
+13) Reglamento (ES) 2017/745 arba Reglamento (ES) 2017/746, sveikatos apsaugos ministro ar jo įgaliotos institucijos nustatyta tvarka registruoti ir teikti informaciją apie naudojamas medicinos priemones ir sveikatos priežiūros technologijas, susijusias su medicinos priemonėmis;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2756](../../pakeitimai/2020/XIII-2756.md), 2019-12-20, paskelbta TAR 2020-01-03, i. k. 2020-00040
+[Nr. XIV-1061](../../pakeitimai/2022/XIV-1061.md), 2022-04-28, paskelbta TAR 2022-05-06, i. k. 2022-09670
 
-14) Reglamento (ES) 2017/745 arba IVD reglamento, sveikatos apsaugos ministro ar jo įgaliotos institucijos nustatyta tvarka pranešti apie incidentus;
+14) Reglamento (ES) 2017/745 arba Reglamento (ES) 2017/746, sveikatos apsaugos ministro ar jo įgaliotos institucijos nustatyta tvarka pranešti apie incidentus;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2756](../../pakeitimai/2020/XIII-2756.md), 2019-12-20, paskelbta TAR 2020-01-03, i. k. 2020-00040
+[Nr. XIV-1061](../../pakeitimai/2022/XIV-1061.md), 2022-04-28, paskelbta TAR 2022-05-06, i. k. 2022-09670
 
-15) sužinojusi, kad medicinos priemonės neatitinka Reglamento (ES) 2017/745 arba IVD reglamento, Sveikatos sistemos įstatymo ar sveikatos apsaugos ministro nustatytų reikalavimų, nedelsdama nutraukti jų naudojimą, informuoti apie tai sveikatos apsaugos ministro įgaliotą instituciją, galimus šių medicinos priemonių vartotojus, pacientus, kitus susijusius medicinos priemonių rinkos subjektus ir imtis kitų reikiamų veiksmų keliamam pavojui pašalinti;
+15) sužinojusi, kad medicinos priemonės neatitinka Reglamento (ES) 2017/745 arba Reglamento (ES) 2017/746, Sveikatos sistemos įstatymo ar sveikatos apsaugos ministro nustatytų reikalavimų, nedelsdama nutraukti jų naudojimą, informuoti apie tai sveikatos apsaugos ministro įgaliotą instituciją, galimus šių medicinos priemonių naudotojus, pacientus, kitus susijusius medicinos priemonių rinkos subjektus ir imtis kitų reikiamų veiksmų keliamam pavojui pašalinti;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2756](../../pakeitimai/2020/XIII-2756.md), 2019-12-20, paskelbta TAR 2020-01-03, i. k. 2020-00040
+[Nr. XIV-1061](../../pakeitimai/2022/XIV-1061.md), 2022-04-28, paskelbta TAR 2022-05-06, i. k. 2022-09670
 
 16) pasiūlyti pacientui artimiausią objektyviai įmanomą asmens sveikatos priežiūros paslaugos suteikimo datą ir laiką ir registruoti visus pacientus jų kreipimosi į asmens sveikatos priežiūros įstaigą momentu, neribojant registravimosi terminų, sveikatos apsaugos ministro nustatyta tvarka.
 
@@ -1339,21 +1343,25 @@ Straipsnio punkto pakeitimai:
 
 4) išsaugoti fizinių ir juridinių asmenų komercinę paslaptį;
 
-5) naudoti, instaliuoti ir prižiūrėti medicinos priemones Reglamento (ES) 2017/745 arba IVD reglamento, Sveikatos sistemos įstatymo ir sveikatos apsaugos ministro nustatyta tvarka;
+5) naudoti, instaliuoti ir prižiūrėti medicinos priemones Reglamento (ES) 2017/745 arba Reglamento (ES) 2017/746, Sveikatos sistemos įstatymo ir sveikatos apsaugos ministro nustatyta tvarka;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2756](../../pakeitimai/2020/XIII-2756.md), 2019-12-20, paskelbta TAR 2020-01-03, i. k. 2020-00040
+[Nr. XIV-1061](../../pakeitimai/2022/XIV-1061.md), 2022-04-28, paskelbta TAR 2022-05-06, i. k. 2022-09670
 
-6) Reglamento (ES) 2017/745 arba IVD reglamento, sveikatos apsaugos ministro ar jo įgaliotos institucijos nustatyta tvarka registruoti ir teikti informaciją apie naudojamas medicinos priemones ir sveikatos priežiūros technologijas, susijusias su medicinos priemonėmis;
+6) Reglamento (ES) 2017/745 arba Reglamento (ES) 2017/746, sveikatos apsaugos ministro ar jo įgaliotos institucijos nustatyta tvarka registruoti ir teikti informaciją apie naudojamas medicinos priemones ir sveikatos priežiūros technologijas, susijusias su medicinos priemonėmis;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2756](../../pakeitimai/2020/XIII-2756.md), 2019-12-20, paskelbta TAR 2020-01-03, i. k. 2020-00040
+[Nr. XIV-1061](../../pakeitimai/2022/XIV-1061.md), 2022-04-28, paskelbta TAR 2022-05-06, i. k. 2022-09670
 
-7) Reglamento (ES) 2017/745 arba IVD reglamento, sveikatos apsaugos ministro ar jo įgaliotos institucijos nustatyta tvarka pranešti apie incidentus;
+7) Reglamento (ES) 2017/745 arba Reglamento (ES) 2017/746, sveikatos apsaugos ministro ar jo įgaliotos institucijos nustatyta tvarka pranešti apie incidentus;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2756](../../pakeitimai/2020/XIII-2756.md), 2019-12-20, paskelbta TAR 2020-01-03, i. k. 2020-00040
+[Nr. XIV-1061](../../pakeitimai/2022/XIV-1061.md), 2022-04-28, paskelbta TAR 2022-05-06, i. k. 2022-09670
 
-8) sužinojus, kad medicinos priemonės neatitinka Reglamento (ES) 2017/745 arba IVD reglamento, Sveikatos sistemos įstatymo ar sveikatos apsaugos ministro nustatytų reikalavimų,  nedelsiant nutraukti jų naudojimą, informuoti apie tai sveikatos apsaugos ministro įgaliotą instituciją, galimus šių medicinos priemonių vartotojus, pacientus, kitus susijusius medicinos priemonių rinkos subjektus ir imtis kitų reikiamų veiksmų keliamam pavojui pašalinti.
+8) sužinojus, kad medicinos priemonės neatitinka Reglamento (ES) 2017/745 arba Reglamento (ES) 2017/746, Sveikatos sistemos įstatymo ar sveikatos apsaugos ministro nustatytų reikalavimų, nedelsiant nutraukti jų naudojimą, informuoti apie tai sveikatos apsaugos ministro įgaliotą instituciją, galimus šių medicinos priemonių naudotojus, pacientus, kitus susijusius medicinos priemonių rinkos subjektus ir imtis kitų reikiamų veiksmų keliamam pavojui pašalinti.
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2756](../../pakeitimai/2020/XIII-2756.md), 2019-12-20, paskelbta TAR 2020-01-03, i. k. 2020-00040
+[Nr. XIV-1061](../../pakeitimai/2022/XIV-1061.md), 2022-04-28, paskelbta TAR 2022-05-06, i. k. 2022-09670
 
 Straipsnio dalies pakeitimai:
 [Nr. XII-2229](../../pakeitimai/2015/XII-2229.md), 2015-12-22, paskelbta TAR 2016-01-05, i. k. 2016-00087
@@ -1479,9 +1487,10 @@ Straipsnio punkto pakeitimai:
 
 4) įstaigos ar jos padalinio patalpos, jų eksploatavimas neatitinka teisės aktų ar normatyvinių dokumentų reikalavimų;
 
-5) medicinos priemonės naudojamos, instaliuojamos ir prižiūrimos nesilaikant Reglamento (ES) 2017/745 arba IVD reglamento, Sveikatos sistemos įstatymo ir sveikatos apsaugos ministro nustatytų reikalavimų.
+5) medicinos priemonės naudojamos, instaliuojamos ir prižiūrimos nesilaikant Reglamento (ES) 2017/745 arba Reglamento (ES) 2017/746, Sveikatos sistemos įstatymo ir sveikatos apsaugos ministro nustatytų reikalavimų.
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2756](../../pakeitimai/2020/XIII-2756.md), 2019-12-20, paskelbta TAR 2020-01-03, i. k. 2020-00040
+[Nr. XIV-1061](../../pakeitimai/2022/XIV-1061.md), 2022-04-28, paskelbta TAR 2022-05-06, i. k. 2022-09670
 
 Straipsnio dalies pakeitimai:
 [Nr. XII-1715](../../pakeitimai/2015/XII-1715.md), 2015-05-14, paskelbta TAR 2015-05-26, i. k. 2015-08058
@@ -1894,3 +1903,8 @@ Lietuvos Respublikos sveikatos priežiūros įstaigų įstatymo Nr. I-1367 5 ir 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-814](../../pakeitimai/2021/XIV-814.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27704
 Lietuvos Respublikos sveikatos priežiūros įstaigų įstatymo Nr. I-1367 2, 27, 32 ir 33 straipsnių pakeitimo įstatymas
+
+33.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1061](../../pakeitimai/2022/XIV-1061.md), 2022-04-28, paskelbta TAR 2022-05-06, i. k. 2022-09670
+Lietuvos Respublikos sveikatos priežiūros įstaigų įstatymo Nr. I-1367 45, 50 ir 54 straipsnių pakeitimo įstatymas
