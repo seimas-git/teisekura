@@ -3803,19 +3803,21 @@ Straipsnio pakeitimai:
 [Nr. XII-1871](../pakeitimai/2016/XII-1871.md), 2015-06-25, paskelbta TAR 2015-07-10, i. k. 2015-11240
 [Nr. XIII-791](../pakeitimai/2017/XIII-791.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18856
 
-222 straipsnis. Apgaulingas apskaitos tvarkymas
+222 straipsnis. Apgaulingas finansinės apskaitos tvarkymas ir (arba) organizavimas
 
-1. Tas, kas apgaulingai tvarkė teisės aktų reikalaujamą buhalterinę apskaitą arba paslėpė, sunaikino ar sugadino apskaitos dokumentus, jeigu dėl to negalima visiškai ar iš dalies nustatyti asmens veiklos, jo turto, nuosavo kapitalo ar įsipareigojimų dydžio ar struktūros,
+1. Tas, kas apgaulingai tvarkė ir (arba) organizavo teisės aktų reikalaujamą finansinę apskaitą arba paslėpė, sunaikino ar sugadino finansinės apskaitos dokumentus ir (arba) finansinės apskaitos registrus, jeigu dėl to negalima visiškai ar iš dalies nustatyti asmens veiklos, jo turto, nuosavo kapitalo ar įsipareigojimų dydžio ar struktūros,
 baudžiamas bauda arba areštu, arba laisvės atėmimu iki ketverių metų.
 
 2. Už šiame straipsnyje numatytas veikas atsako ir juridinis asmuo.
 
 Straipsnio pakeitimai:
 [Nr. IX-2314](../pakeitimai/2004/IX-2314.md), 2004-07-05, Žin., 2004, Nr. 108-4030 (2004-07-13)
+Straipsnio pakeitimai:
+[Nr. XIV-692](../pakeitimai/2021/XIV-692.md), 2021-11-23, paskelbta TAR 2021-12-03, i. k. 2021-25119
 
-223 straipsnis. Aplaidus apskaitos tvarkymas
+223 straipsnis. Aplaidus finansinės apskaitos tvarkymas ir (arba) organizavimas
 
-1. Tas, kas privalėjo tvarkyti, bet netvarkė teisės aktų reikalaujamos buhalterinės apskaitos arba aplaidžiai tvarkė teisės aktų reikalaujamą buhalterinę apskaitą, arba įstatymų nustatytą laiką nesaugojo buhalterinės apskaitos dokumentų, jeigu dėl to negalima visiškai ar iš dalies nustatyti asmens veiklos, jo turto, nuosavo kapitalo ar įsipareigojimų dydžio ar struktūros,
+1. Tas, kas privalėjo tvarkyti ir (arba) organizuoti, bet netvarkė ir (arba) neorganizavo teisės aktų reikalaujamos finansinės apskaitos arba aplaidžiai tvarkė ir (arba) organizavo teisės aktų reikalaujamą finansinę apskaitą, arba įstatymų nustatytą laiką nesaugojo finansinės apskaitos dokumentų ir (arba) finansinės apskaitos registrų, jeigu dėl to negalima visiškai ar iš dalies nustatyti asmens veiklos, jo turto, nuosavo kapitalo ar įsipareigojimų dydžio ar struktūros,
 baudžiamas viešaisiais darbais arba bauda, arba laisvės apribojimu, arba areštu, arba laisvės atėmimu iki dvejų metų.
 
 2. Už šiame straipsnyje numatytas veikas atsako ir juridinis asmuo.
@@ -3823,6 +3825,8 @@ baudžiamas viešaisiais darbais arba bauda, arba laisvės apribojimu, arba are�
 Straipsnio pakeitimai:
 [Nr. IX-2314](../pakeitimai/2004/IX-2314.md), 2004-07-05, Žin., 2004, Nr. 108-4030 (2004-07-13)
 [Nr. XI-1472](../pakeitimai/2011/XI-1472.md), 2011-06-21, Žin., 2011, Nr. 81-3959 (2011-07-05)
+Straipsnio pakeitimai:
+[Nr. XIV-692](../pakeitimai/2021/XIV-692.md), 2021-11-23, paskelbta TAR 2021-12-03, i. k. 2021-25119
 
 224 straipsnis. Netikrų ar suklastotų pašto ženklų, važiavimo ar kitokių bilietų, banderolių ar kitų oficialių žymėjimo ženklų pagaminimas, laikymas ar realizavimas
 
@@ -6140,3 +6144,8 @@ Lietuvos Respublikos baudžiamojo kodekso XX skyriaus pavadinimo pakeitimo ir Ko
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-699](../pakeitimai/2021/XIV-699.md), 2021-11-23, paskelbta TAR 2021-12-03, i. k. 2021-25127
 Lietuvos Respublikos baudžiamojo kodekso 189 ir 216 straipsnių pakeitimo įstatymas
+
+46.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-692](../pakeitimai/2021/XIV-692.md), 2021-11-23, paskelbta TAR 2021-12-03, i. k. 2021-25119
+Lietuvos Respublikos baudžiamojo kodekso 222 ir 223 straipsnių pakeitimo įstatymas
