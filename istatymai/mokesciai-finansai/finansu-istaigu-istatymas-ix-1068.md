@@ -397,6 +397,10 @@ Papildyta straipsnio dalimi:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-99](../../pakeitimai/2016/XIII-99.md), 2016-12-15, paskelbta TAR 2016-12-23, i. k. 2016-29411
 
+7. Finansų įstaigos, teikiančios šio Įstatymo 3 straipsnio 1 dalies 2 ir 3 punktuose nurodytas finansines paslaugas ir atitinkančios priežiūros institucijos nustatyta tvarka apskaičiuotą reikšmingumo kriterijų pagal užimamą rinkos dalį, priežiūros institucijai privalo teikti duomenis apie šio Įstatymo 3 straipsnio 1 dalies 2 ir 3 punktuose nurodytų finansinių paslaugų gavėjus ir turi teisę naudotis šiais duomenimis priežiūros institucijos nustatyta tvarka. Priežiūros institucija savo nustatyta tvarka ir vadovaudamasi asmens duomenų apsaugą reglamentuojančiais teisės aktais turi teisę kaupti ir kitaip tvarkyti duomenis apie šio Įstatymo 3 straipsnio 1 dalies 2 ir 3 punktuose nurodytų finansinių paslaugų gavėjus.
+Papildyta straipsnio dalimi:
+[Nr. XIV-766](../../pakeitimai/2021/XIII-2732.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26895
+
 ANTRASIS SKIRSNIS
 FINANSŲ ĮSTAIGOS STEIGIMAS, REGISTRAVIMAS, LICENCIJAVIMAS
 
@@ -1456,3 +1460,5 @@ Lietuvos Respublikos finansų įstaigų įstatymo Nr. IX-1068 31 straipsnio pake
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-766](../../pakeitimai/2021/XIII-2732.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26895
 Lietuvos Respublikos finansų įstaigų įstatymo Nr. IX-1068 2, 4, 44 straipsnių ir priedo pakeitimo įstatymas
+
+part_83ce497e6aa64ab1843155e8d3a83020_end
