@@ -3420,14 +3420,8 @@ PVM įskaitomas į valstybės biudžetą.
 Straipsnio pakeitimai:
 [Nr. XI-114](../../pakeitimai/2008/XI-114.md), 2008-12-23, Žin., 2008, Nr. 149-6034 (2008-12-30)
 
-1252 straipsnis. PVM kompensavimas iš biudžeto
-
-1. Iš valstybės biudžeto kompensuojamas už šio Įstatymo 19 straipsnio 3 dalies 1 punkte nurodytas prekes apskaičiuotas PVM – 9 procentinių punktų tarifo dydžio.
-
-2. Šio straipsnio nuostatų taikymo tvarką nustato Lietuvos Respublikos Vyriausybė.
-TAR pastaba. 1252 straipsnio nuostatos taikomas nuo 2022-01-01 iki 2022-04-30 faktiškai patiektoms prekėms.
-
-Papildyta straipsniu:
+1252 straipsnis. Neteko galios nuo 2022-05-01.
+Straipsnio pakeitimai:
 [Nr. XIV-942](../../pakeitimai/2022/XIV-942.md), 2022-03-17, paskelbta TAR 2022-03-22, i. k. 2022-05121
 
 126 straipsnis. Įstatymo įsigaliojimas
