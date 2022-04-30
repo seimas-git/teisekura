@@ -434,7 +434,9 @@ Straipsnio dalies pakeitimai:
 
 6. Kontrolieriumi skiriamas nepriekaištingos reputacijos asmuo, turintis mokslo (meno) daktaro laipsnį ir vadovaujamo darbo patirties.
 
-7. Kontrolieriaus pareigos nesuderinamos su jokiomis kitomis renkamomis arba skiriamomis pareigomis valstybės ir savivaldybių institucijose, taip pat su darbu kitose įstaigose, įmonėse, organizacijose. Kontrolierius negali gauti jokio kito atlyginimo, išskyrus atlyginimą už kūrybinę veiklą.
+7. Kontrolieriaus pareigos nesuderinamos su jokiomis kitomis renkamomis arba skiriamomis pareigomis valstybės ir savivaldybių institucijose, taip pat su darbu kitose įstaigose, įmonėse, organizacijose. Kontrolierius negali gauti jokio kito atlyginimo, išskyrus atlyginimą už kūrybinę veiklą ir dalyvavimą Europos Sąjungos, tarptautinių organizacijų, užsienio valstybių finansuojamuose projektuose, kurie yra susiję su akademine etika ir Lietuvos Respublikos akademinės etikos ir procedūrų kontrolieriaus tarnybos veiklos tobulinimu ir kuriuose nedalyvauja Lietuvos mokslo ir studijų institucijose dirbantys asmenys.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-977](../../pakeitimai/2022/XIV-977.md), 2022-03-24, paskelbta TAR 2022-03-30, i. k. 2022-06313
 
 8. Kontrolieriaus veikla grindžiama teisėtumo, nešališkumo, teisingumo ir viešumo principais.
 
@@ -2520,3 +2522,8 @@ Lietuvos Respublikos mokslo ir studijų įstatymo Nr. XI-242 15, 73 straipsnių 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-738](../../pakeitimai/2021/XIV-738.md), 2021-12-09, paskelbta TAR 2021-12-15, i. k. 2021-25851
 Lietuvos Respublikos mokslo ir studijų įstatymo Nr. XI-242 14, 84 straipsnių pakeitimo ir Įstatymo papildymo 18-1 straipsniu įstatymas
+
+48.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-977](../../pakeitimai/2022/XIV-977.md), 2022-03-24, paskelbta TAR 2022-03-30, i. k. 2022-06313
+Lietuvos Respublikos mokslo ir studijų įstatymo Nr. XI-242 17 straipsnio pakeitimo įstatymas
