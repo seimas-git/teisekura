@@ -686,13 +686,15 @@ Straipsnio pakeitimai:
 
 101 straipsnis. Privalomasis civilinės atsakomybės draudimas
 
-1. Geležinkelio įmonių (vežėjų) ir šio Kodekso 28 straipsnio 3 dalyje nurodytų įmonių civilinė atsakomybė privalo būti draudžiama privalomuoju civilinės atsakomybės draudimu, kurio objektas yra draudėjo turtiniai interesai, susiję su draudėjo civiline atsakomybe trečiajam asmeniui už žalą, atsiradusią dėl draudėjo vykdomos keleivių, bagažo ir (ar) krovinių vežimo vietiniais ir (ar) tarptautiniais maršrutais Europos Sąjungos teritorijoje, kombinuotojo keleivių vežimo vietiniais maršrutais ir (ar) geležinkelių riedmenų naudojimo viešojoje geležinkelių infrastruktūroje veiklos.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-1857](../pakeitimai/2016/XII-2488.md), 2018-12-20, paskelbta TAR 2019-01-03, i. k. 2019-00093
+1. Geležinkelio įmonių (vežėjų) civilinė atsakomybė privalo būti draudžiama privalomuoju civilinės atsakomybės draudimu, kurio objektas yra draudėjo turtiniai interesai, susiję su draudėjo civiline atsakomybe trečiajam asmeniui už žalą, atsiradusią dėl draudėjo vykdomos keleivių, bagažo ir (ar) krovinių vežimo vietiniais ir (ar) tarptautiniais maršrutais Europos Sąjungos teritorijoje, kombinuotojo keleivių vežimo vietiniais maršrutais veiklos, o šio Kodekso 28 straipsnio 3 dalyje nurodytų įmonių civilinė atsakomybė privalo būti draudžiama privalomuoju civilinės atsakomybės draudimu, kurio objektas yra draudėjo turtiniai interesai, susiję su draudėjo civiline atsakomybe trečiajam asmeniui už žalą, atsiradusią dėl draudėjo geležinkelių riedmenų naudojimo viešojoje geležinkelių infrastruktūroje veiklos.
 
-2. Minimali geležinkelio įmonės (vežėjo) privalomojo civilinės atsakomybės draudimo suma turi būti 290 000 eurų vienam draudžiamajam įvykiui ir 725 000 eurų visiems draudžiamiesiems įvykiams per metus.
+2. Minimali geležinkelio įmonės (vežėjo) privalomojo civilinės atsakomybės draudimo suma turi būti:
 
-3. Minimali šio Kodekso 28 straipsnio 3 dalyje nurodytos įmonės privalomojo civilinės atsakomybės draudimo suma turi būti 58 000 eurų vienam draudžiamajam įvykiui ir 145 000 eurų visiems draudžiamiesiems įvykiams per metus.
+1) iki 2026 m. gruodžio 31 d. – 500 000 eurų vienam draudžiamajam įvykiui ir 2 mln. eurų visiems draudžiamiesiems įvykiams per metus;
+
+2) nuo 2027 m. sausio 1 d. – 1 mln. eurų vienam draudžiamajam įvykiui ir 5 mln. eurų visiems draudžiamiesiems įvykiams per metus.
+
+3. Minimali šio Kodekso 28 straipsnio 3 dalyje nurodytos įmonės privalomojo civilinės atsakomybės draudimo suma turi būti 100 000 eurų vienam draudžiamajam įvykiui ir 500 000 eurų visiems draudžiamiesiems įvykiams per metus.
 
 4. Draudžiamasis įvykis yra geležinkelio įmonės (vežėjo) ar šio Kodekso 28 straipsnio 3 dalyje nurodytų įmonių civilinės atsakomybės atsiradimas dėl draudimo sutarties galiojimo metu geležinkelio įmonės (vežėjo) ar šio Kodekso 28 straipsnio 3 dalyje nurodytų įmonių vykdytos keleivių, bagažo ir (ar) krovinių vežimo vietiniais ir (ar) tarptautiniais maršrutais Europos Sąjungos teritorijoje, kombinuotojo keleivių vežimo vietiniais maršrutais ar geležinkelių riedmenų naudojimo viešojoje geležinkelių infrastruktūroje veiklos pasekmių, net jeigu šios pasekmės atsirado pasibaigus draudimo sutarčiai, jeigu draudėjui ar draudikui pareikštas reikalavimas atlyginti žalą atitinka visas šias sąlygas:
 
@@ -702,22 +704,15 @@ Straipsnio dalies pakeitimai:
 
 3) yra pareikštas dėl žalos, kuri atsirado dėl geležinkelio įmonės (vežėjo) vykdomos keleivių, bagažo vežimo vietiniais ir (ar) tarptautiniais maršrutais Europos Sąjungos teritorijoje, kombinuotojo keleivių vežimo vietiniais maršrutais veiklos ir (ar) geležinkelio įmonės (vežėjo) vykdomos krovinių vežimo vietiniais ir (ar) tarptautiniais maršrutais Europos Sąjungos teritorijoje veiklos ar šio Kodekso 28 straipsnio 3 dalyje nurodytų įmonių vykdomos geležinkelių riedmenų naudojimo viešojoje geležinkelių infrastruktūroje veiklos.
 
-Straipsnio dalies pakeitimai:
-[Nr. XIII-1857](../pakeitimai/2016/XII-2488.md), 2018-12-20, paskelbta TAR 2019-01-03, i. k. 2019-00093
-
 5. Vienu draudžiamuoju įvykiu laikomas įvykis, kai geležinkelio įmonė (vežėjas) ar šio Kodekso 28 straipsnio 3 dalyje nurodytos įmonės tais pačiais neteisėtais veiksmais padarė žalą, neatsižvelgiant į tai, kad dėl tokio įvykio buvo padaryta žalos daugiau negu vienam nukentėjusiam trečiajam asmeniui. Jeigu žalos padarymo momento neįmanoma nustatyti, laikoma, kad žala padaryta tuo momentu, kai geležinkelio įmonei (vežėjui) ar šio Kodekso 28 straipsnio 3 dalyje nurodytoms įmonėms ar draudikui buvo pareikštas pirmasis reikalavimas atlyginti žalą.
 
 6. Jeigu trečiajam asmeniui dėl geležinkelio įmonės (vežėjo) vykdomos keleivių, bagažo ir (ar) krovinių vežimo vietiniais ir (ar) tarptautiniais maršrutais Europos Sąjungos teritorijoje, kombinuotojo keleivių vežimo vietiniais maršrutais ar šio Kodekso 28 straipsnio 3 dalyje nurodytų įmonių vykdomos geležinkelių riedmenų naudojimo viešojoje geležinkelių infrastruktūroje veiklos padaryta žala padidėjo po to, kai trečiasis asmuo pareiškė draudėjui ar draudikui šio straipsnio 4 dalyje nustatytas sąlygas atitinkantį reikalavimą, vėlesnis reikalavimo atlyginti padidėjusią žalą pateikimas yra draudžiamasis įvykis, jeigu jis pateiktas nepažeidžiant Civilinio kodekso 1.125 straipsnio 8 dalyje nustatyto ieškinio senaties termino.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-1857](../pakeitimai/2016/XII-2488.md), 2018-12-20, paskelbta TAR 2019-01-03, i. k. 2019-00093
 
 7. Draudikas yra atleidžiamas nuo išmokos mokėjimo, jeigu:
 
 1) žala atsirado dėl geležinkelio įmonės (vežėjo) ar šio Kodekso 28 straipsnio 3 dalyje nurodytų įmonių ir (ar) trečiųjų asmenų veiksmų siekiant neteisėtai gauti draudimo išmoką;
 
 2) žala atsirado dėl kitos geležinkelio įmonės (vežėjo) ar šio Kodekso 28 straipsnio 3 dalyje nurodytų įmonių veiklos, nesusijusios su keleivių, bagažo ir (ar) krovinių vežimu vietiniais ir (ar) tarptautiniais maršrutais, kombinuotuoju keleivių vežimu vietiniais maršrutais ar geležinkelių riedmenų naudojimu;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-1857](../pakeitimai/2016/XII-2488.md), 2018-12-20, paskelbta TAR 2019-01-03, i. k. 2019-00093
 
 3) atsirado finansinė žala, kuri nėra susijusi su žalos padarymu trečiojo asmens turtui, sveikatai, gyvybei ir (ar) neatsirado kaip žalos nukentėjusio trečiojo asmens turtui, sveikatai, gyvybei pasekmė;
 
@@ -739,15 +734,25 @@ Straipsnio punkto pakeitimai:
 
 12) žala atsirado dėl geležinkelio įmonės (vežėjo) ar šio Kodekso 28 straipsnio 3 dalyje nurodytų įmonių veiklos geležinkelio keliais, kuriais geležinkelių transporto eismas draudžiamas, vykdymo;
 
-13) žala atsirado dėl šio Kodekso 28 straipsnio 3 dalyje nurodytų įmonių vežamų krovinių netekimo, dingimo ar sunaikinimo.
+13) žala atsirado dėl geležinkelio įmonės (vežėjo) vežamų krovinių netekimo, dingimo ar sunaikinimo;
 
-8. Privalomojo civilinės atsakomybės draudimo tvarką nustato Vyriausybė ar jos įgaliotos institucijos.
-TAR pastaba. 101 straipsnis netaikomas draudimo sutartims, sudarytoms iki 2015-11-01.
+14) žala atsirado dėl ilgalaikio ir (ar) tęstinio, ir (ar) laipsniško temperatūros, dujų, garų, dūmų, suodžių, dulkių, drėgmės, kritulių, vandens sklidimo, vibracijos, triukšmo ar kitokio panašaus veiksnio ir (ar) jo sukelto poveikio (ilgalaikio ir (ar) tęstinio);
+
+15) žala atsirado dėl bet kokio vabzdžių, graužikų, parazitų, bakterijų, virusų, grybelių, sporų poveikio;
+
+16) žala atsirado dėl ilgalaikių organinių teršalų poveikio;
+
+17) žala atsirado tiesiogiai ar netiesiogiai dėl nelegalaus bet kokių informacinių sistemų blokavimo, įsilaužimo į jas, operacijų trukdymo, bet kokio tipo kompiuterių viruso.
+
+8. Draudikas yra atleidžiamas nuo išmokos dalies, viršijančios Reglamente (EB) Nr. 1371/2007 nustatytą sumą, mokėjimo tuo atveju, kai žala atsirado dėl rankinio ir (ar) registruoto bagažo sugadinimo ar praradimo.
+
+9. Privalomojo civilinės atsakomybės draudimo taisykles nustato Vyriausybė ar jos įgaliotos institucijos.
+
 Kodeksas papildytas straipsniu:
 [Nr. XII-235](../pakeitimai/2013/XII-235.md), 2013-04-18, Žin., 2013, Nr. 46-2242 (2013-05-07)
-
 Straipsnio pakeitimai:
 [Nr. XII-1725](../pakeitimai/2015/XII-1725.md), 2015-05-19, paskelbta TAR 2015-05-28, i. k. 2015-08225
+[Nr. XIV-772](../pakeitimai/2021/XIV-632.md), 2021-12-14, paskelbta TAR 2021-12-28, i. k. 2021-27357
 
 11 straipsnis. Neteko galios nuo 2021-01-01
 Straipsnio naikinimas:
@@ -2161,6 +2166,8 @@ Krovinių siuntėjai (gavėjai), per nustatytą laiką neatsiskaitę už vežim�
 1. Ieškiniai dėl reikalavimų, kylančių iš vežimo sutarties, pareiškiami teismui, jeigu šalių sutartys nenustato kitaip. Ieškovas iki ieškinio pareiškimo gali pateikti pretenziją geležinkelio įmonei (vežėjui). Pretenzija turi būti išnagrinėta per 3 mėnesius nuo jos pateikimo geležinkelio įmonei (vežėjui) dienos.
 
 2. Ieškiniai dėl reikalavimų, atsirandančių iš vežimo sutarties, gali būti pareiškiami per vienus metus nuo dienos, kurią ieškovas sužinojo ar turėjo sužinoti apie savo teisių pažeidimą. Pretenzijos pareiškimas pratęsia ieškinio senaties terminą 3 mėnesiams.
+
+part_ff6f40c1d8df4aa9ab4655218ebc3f11_end
 
 Lietuvos Respublikos
 geležinkelių transporto kodekso
