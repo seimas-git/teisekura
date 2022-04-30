@@ -1715,10 +1715,11 @@ Straipsnio dalies pakeitimai:
 
 106 straipsnis. Advokato darbo apmokėjimas
 
-1. Kai įtariamajam, kaltinamajam ar nuteistajam buvo paskirta valstybės garantuojama teisinė pagalba, advokatui apmokama įstatymo, reglamentuojančio valstybės garantuojamos teisinės pagalbos teikimą, nustatyta tvarka. Kitais atvejais advokatui moka įtariamasis, kaltinamasis ar nuteistasis arba jų pavedimu ar sutikimu – kiti asmenys.
+1. Kai įtariamajam, kaltinamajam ar nuteistajam buvo paskirta valstybės garantuojama teisinė pagalba, advokatui arba advokato padėjėjui apmokama įstatymo, reglamentuojančio valstybės garantuojamos teisinės pagalbos teikimą, nustatyta tvarka. Kitais atvejais advokatui arba advokato padėjėjui moka įtariamasis, kaltinamasis ar nuteistasis arba jų pavedimu ar sutikimu – kiti asmenys.
 
-2. Pripažinęs kaltinamąjį kaltu, teismas, priimdamas nuosprendį, priima sprendimą iš kaltinamojo išieškoti valstybės garantuojamos teisinės pagalbos išlaidas, susidariusias dėl būtino gynėjo dalyvavimo, atsižvelgdamas į kaltinamojo turtinę padėtį, išskyrus šio Kodekso 51 straipsnio 1 dalies 1 ir 2 punktuose nurodytus atvejus. Be to, teismas turi teisę nuspręsti iš kaltinamojo išieškoti nukentėjusiojo ir civilinio ieškovo patirtas išlaidas advokato, kuris dalyvavo byloje kaip nukentėjusiojo ar civilinio ieškovo atstovas, paslaugoms apmokėti.
-TAR PASTABA. Pripažinti, kad Lietuvos Respublikos baudžiamojo proceso kodekso 106 straipsnis (su 2020 m. birželio 26 d. pakeitimu; TAR, 2020-07-03, Nr. 15006) tiek, kiek pagal jį asmeniui, dėl kurio priimtas išteisinamasis nuosprendis, atsižvelgiant į bylos aplinkybes, nėra atlyginamos būtinos ir pagristos išlaidos advokatui, prieštarauja Lietuvos Respublikos Konstitucijos 30 straipsnio 1 daliai, 31 straipsnio 6 daliai, konstituciniam teisinės valstybės principui.
+2. Pripažinęs kaltinamąjį kaltu, teismas, priimdamas nuosprendį, priima sprendimą iš kaltinamojo išieškoti valstybės garantuojamos teisinės pagalbos išlaidas, susidariusias dėl būtino gynėjo dalyvavimo, atsižvelgdamas į kaltinamojo turtinę padėtį, išskyrus šio Kodekso 51straipsnio 1 dalies 1 ir 2 punktuose nurodytus atvejus. Be to, teismas turi teisę nuspręsti iš kaltinamojo išieškoti nukentėjusiojo ir civilinio ieškovo patirtas išlaidas advokato arba advokato padėjėjo, kuris dalyvavo byloje kaip nukentėjusiojo ar civilinio ieškovo atstovas, paslaugoms apmokėti.
+
+3. Kai asmuo išteisinamas, teismas, priimdamas nuosprendį ar nutartį, priima sprendimą dėl asmens patirtų būtinų ir pagrįstų išlaidų advokato arba advokato padėjėjo, kuris dalyvavo byloje kaip šio asmens gynėjas, paslaugoms apmokėti, atsižvelgiant į bylos aplinkybes, atlyginimo iš valstybės lėšų teisės aktų nustatyta tvarka.
 
 Straipsnio pakeitimai:
 [Nr. X-81](../pakeitimai/2005/X-81.md), 2005-01-20, Žin., 2005, Nr. 18-575 (2005-02-08)
@@ -1726,6 +1727,7 @@ Straipsnio pakeitimai:
 Straipsnio pakeitimai:
 [Nr. XIII-165](../pakeitimai/2017/XII-2480.md), 2016-12-20, paskelbta TAR 2016-12-29, i. k. 2016-29859
 [Nr. KT45-A-N3/2021](../pakeitimai/2021/KT45-A-N3_2021.md), 2021-03-19, paskelbta TAR 2021-03-19, i. k. 2021-05546
+[Nr. XIV-1011](../pakeitimai/2022/XIV-1011.md), 2022-04-12, paskelbta TAR 2022-04-20, i. k. 2022-08022
 
 II dalis
 Nusikalstama veika padarytos žalos atlyginimas
@@ -7094,6 +7096,8 @@ Straipsnio pakeitimai:
 2. Teismas, išnagrinėjęs atnaujintą baudžiamąją bylą, gali teismų nuosprendžius ar nutartis panaikinti iš dalies.
 
 3. Šiame straipsnyje nurodytos teismo nutartys yra galutinės ir neskundžiamos.
+
+part_7753471a3f4b4dae9468076f2636a6ef_end
 
 Lietuvos Respublikos
 baudžiamojo proceso kodekso
