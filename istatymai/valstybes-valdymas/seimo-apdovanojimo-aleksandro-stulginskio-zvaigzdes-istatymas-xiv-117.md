@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: TAR 2020-12-29, i. k. 2020-28975
+
 LIETUVOS RESPUBLIKOS
 SEIMO APDOVANOJIMO – ALEKSANDRO STULGINSKIO ŽVAIGŽDĖS
 ĮSTATYMAS
@@ -80,9 +82,13 @@ priima šį įstatymą.
 
 3. Apdovanojimą Komisijos teikimu iki kiekvienų metų balandžio 15 dienos skiria Seimas Seimo nutarimu.
 
-4. Apdovanojimas kiekvienais metais įteikiamas gegužės 15 dieną Seimo posėdyje, o jeigu posėdis tą dieną nevyksta, – artimiausiame Seimo posėdyje.
+4. Apdovanojimas kiekvienais metais paprastai įteikiamas gegužės 15 dieną Seimo posėdyje, o jeigu posėdis tą dieną nevyksta, – artimiausiame Seimo posėdyje. Prireikus Seimo valdyba gali nustatyti kitą apdovanojimo įteikimo datą ir vietą.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1072](../../pakeitimai/2022/XIV-1072.md), 2022-05-10, paskelbta TAR 2022-05-16, i. k. 2022-10291
 
-5. Apdovanojimą ir liudijimą įteikia Seimo Pirmininkas arba vienas iš Seimo Pirmininko pavaduotojų.
+5. Apdovanojimą ir liudijimą įteikia Seimo Pirmininkas arba vienas iš Seimo Pirmininko pavaduotojų, arba Seimo valdybos sprendimu paskirtas asmuo.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1072](../../pakeitimai/2022/XIV-1072.md), 2022-05-10, paskelbta TAR 2022-05-16, i. k. 2022-10291
 
 6. Kandidatai, kuriems apdovanojimas nebuvo skirtas, šiam apdovanojimui gauti gali būti siūlomi pakartotinai.
 
@@ -103,3 +109,10 @@ priima šį įstatymą.
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 Respublikos Prezidentas                                                                                          Gitanas Nausėda
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1072](../../pakeitimai/2022/XIV-1072.md), 2022-05-10, paskelbta TAR 2022-05-16, i. k. 2022-10291
+Lietuvos Respublikos Seimo apdovanojimo – Aleksandro Stulginskio žvaigždės įstatymo Nr. XIV-117 6 straipsnio pakeitimo įstatymas
