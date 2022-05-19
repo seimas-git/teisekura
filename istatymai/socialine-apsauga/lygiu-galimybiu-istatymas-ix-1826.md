@@ -39,6 +39,10 @@ Straipsnio dalies pakeitimai:
 
 7. Priekabiavimas – nepageidaujamas elgesys, kai lyties, rasės, tautybės, pilietybės, kalbos, kilmės, socialinės padėties, tikėjimo, įsitikinimų ar pažiūrų, amžiaus, lytinės orientacijos, negalios, etninės priklausomybės, religijos pagrindu siekiama įžeisti arba įžeidžiamas asmens orumas ir siekiama sukurti arba sukuriama bauginanti, priešiška, žeminanti ar įžeidžianti aplinka.
 
+71. Seksualinis priekabiavimas – ši sąvoka suprantama taip, kaip ji apibrėžta Lietuvos Respublikos moterų ir vyrų lygių galimybių įstatyme.
+Papildyta straipsnio dalimi:
+[Nr. XIV-1109](../../pakeitimai/2022/XIV-1109.md), 2022-05-19, paskelbta TAR 2022-06-01, i. k. 2022-11867
+
 8. Socialinė padėtis – fizinio asmens įgytas išsilavinimas, kvalifikacija ar mokymasis ir studijos mokslo ir studijų institucijose, turima nuosavybė, gaunamos pajamos, teisės aktuose nustatytos valstybės paramos poreikis ir (arba) kiti su asmens finansine (ekonomine) padėtimi susiję veiksniai.
 
 9. Tiesioginė diskriminacija – elgesys su asmeniu, kai lyties, rasės, tautybės, pilietybės, kalbos, kilmės, socialinės padėties, tikėjimo, įsitikinimų ar pažiūrų, amžiaus, lytinės orientacijos, negalios, etninės priklausomybės, religijos pagrindu jam taikomos mažiau palankios sąlygos, negu panašiomis aplinkybėmis yra, buvo ar būtų taikomos kitam asmeniui, išskyrus:
@@ -90,10 +94,11 @@ Straipsnio punkto pakeitimai:
 
 4 straipsnis. Įrodinėjimo pareiga
 
-Teismuose ar kitose kompetentingose institucijose nagrinėjant fizinių, juridinių asmenų, kitų organizacijų ir jų padalinių skundus, pareiškimus, prašymus, pranešimus ar ieškinius dėl diskriminacijos lyties, rasės, tautybės, pilietybės, kalbos, kilmės, socialinės padėties, tikėjimo, įsitikinimų ar pažiūrų, amžiaus, lytinės orientacijos, negalios, etninės priklausomybės, religijos pagrindu, pareiškėjui nurodžius aplinkybes, leidžiančias daryti prielaidą dėl tiesioginės ar netiesioginės diskriminacijos buvimo, preziumuojama, kad tiesioginės ar netiesioginės diskriminacijos, priekabiavimo ar nurodymo diskriminuoti faktas buvo. Skundžiamas asmuo turi įrodyti, kad lygių galimybių principas nebuvo pažeistas.
+Teismuose ar kitose kompetentingose institucijose nagrinėjant fizinių, juridinių asmenų, kitų organizacijų ir jų padalinių skundus, pareiškimus, prašymus, pranešimus ar ieškinius dėl diskriminacijos lyties, rasės, tautybės, pilietybės, kalbos, kilmės, socialinės padėties, tikėjimo, įsitikinimų ar pažiūrų, amžiaus, lytinės orientacijos, negalios, etninės priklausomybės, religijos pagrindu, pareiškėjui nurodžius aplinkybes, leidžiančias daryti prielaidą dėl tiesioginės ar netiesioginės diskriminacijos, priekabiavimo, seksualinio priekabiavimo, nurodymo diskriminuoti, persekiojimo, priešiško elgesio ar neigiamų padarinių dėl skundo dėl diskriminacijos pateikimo, dalyvavimo byloje dėl diskriminacijos ar pranešimo apie diskriminaciją buvimo, preziumuojama, kad tiesioginės ar netiesioginės diskriminacijos, priekabiavimo, seksualinio priekabiavimo, nurodymo diskriminuoti, persekiojimo, priešiško elgesio ar neigiamų padarinių dėl skundo dėl diskriminacijos pateikimo, dalyvavimo byloje dėl diskriminacijos ar pranešimo apie diskriminaciją faktas buvo. Skundžiamas asmuo turi įrodyti, kad lygių galimybių principas nebuvo pažeistas.
 
 Straipsnio pakeitimai:
 [Nr. XIII-618](../../pakeitimai/2017/XIII-618.md), 2017-07-11, paskelbta TAR 2017-07-24, i. k. 2017-12573
+[Nr. XIV-1109](../../pakeitimai/2022/XIV-1109.md), 2022-05-19, paskelbta TAR 2022-06-01, i. k. 2022-11867
 
 II SKYRIUS
 LYGIŲ GALIMYBIŲ ĮGYVENDINIMAS
@@ -127,7 +132,13 @@ Straipsnio dalies pakeitimai:
 
 2. Švietimo įstaigos, kiti švietimo teikėjai bei mokslo ir studijų institucijos pagal kompetenciją privalo užtikrinti, kad švietimo programose, vadovėliuose ir mokymo priemonėse nebūtų diskriminavimo ir diskriminavimo propagavimo lyties, rasės, tautybės, pilietybės, kalbos, kilmės, socialinės padėties, tikėjimo, įsitikinimų ar pažiūrų, amžiaus, lytinės orientacijos, negalios, etninės priklausomybės, religijos pagrindu.
 
-3. Švietimo įstaigos, kiti švietimo teikėjai bei mokslo ir studijų institucijos privalo užtikrinti, kad šiose įstaigose ir institucijose nebūtų priekabiaujama ir nebūtų duodami nurodymai priekabiauti lyties, rasės, tautybės, pilietybės, kalbos, kilmės, socialinės padėties, tikėjimo, įsitikinimų ar pažiūrų, amžiaus, lytinės orientacijos, negalios, etninės priklausomybės, religijos pagrindu šio straipsnio 1 dalyje nustatytais atvejais.
+3. Švietimo įstaigos, kiti švietimo teikėjai bei mokslo ir studijų institucijos privalo užtikrinti, kad šiose įstaigose ir institucijose nebūtų priekabiaujama, seksualiai priekabiaujama ir nebūtų duodami nurodymai diskriminuoti lyties, rasės, tautybės, pilietybės, kalbos, kilmės, socialinės padėties, tikėjimo, įsitikinimų ar pažiūrų, amžiaus, lytinės orientacijos, negalios, etninės priklausomybės, religijos pagrindu šio straipsnio 1 dalyje nustatytais atvejais.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1109](../../pakeitimai/2022/XIV-1109.md), 2022-05-19, paskelbta TAR 2022-06-01, i. k. 2022-11867
+
+4. Švietimo įstaigos, kiti švietimo teikėjai bei mokslo ir studijų institucijos privalo imtis priemonių, kad mokiniai, studentai ar darbuotojai, pateikę skundą dėl diskriminacijos, dalyvaujantys byloje dėl diskriminacijos ar pranešę apie diskriminaciją, jų atstovai ar asmenys, liudijantys ar teikiantys paaiškinimus dėl diskriminacijos, nebūtų persekiojami ir būtų apsaugoti nuo priešiško elgesio ar neigiamų padarinių.
+Papildyta straipsnio dalimi:
+[Nr. XIV-1109](../../pakeitimai/2022/XIV-1109.md), 2022-05-19, paskelbta TAR 2022-06-01, i. k. 2022-11867
 
 Straipsnio pakeitimai:
 [Nr. XIII-618](../../pakeitimai/2017/XIII-618.md), 2017-07-11, paskelbta TAR 2017-07-24, i. k. 2017-12573
@@ -146,34 +157,43 @@ Straipsnio pakeitimai:
 
 5) už tokį patį ar vienodos vertės darbą mokėti vienodą darbo užmokestį;
 
-6) užtikrinti, kad darbuotojas ar valstybės tarnautojas darbo vietoje nepatirtų priekabiavimo ir nebūtų duodami nurodymai diskriminuoti;
+6) užtikrinti, kad siekiantys įsidarbinti asmenys, darbuotojai ar valstybės tarnautojai darbo vietoje nepatirtų priekabiavimo, seksualinio priekabiavimo ir nebūtų duodami nurodymai diskriminuoti;
 
-7) užtikrinti, kad siekiantis įsidarbinti asmuo, darbuotojas, valstybės tarnautojas nepatirtų seksualinio priekabiavimo;
+7) imtis priemonių, kad darbuotojai, valstybės tarnautojai, pateikę skundą dėl diskriminacijos, dalyvaujantys byloje dėl diskriminacijos ar pranešę apie diskriminaciją, jų atstovai ar asmenys, liudijantys ir teikiantys paaiškinimus dėl diskriminacijos, nebūtų persekiojami ir būtų apsaugoti nuo priešiško elgesio ar neigiamų padarinių;
 
-8) imtis priemonių, kad darbuotojas, valstybės tarnautojas, pateikę skundą dėl diskriminacijos ar dalyvaujantys byloje dėl diskriminacijos, jų atstovas ar asmuo, liudijantys ir teikiantys paaiškinimus dėl diskriminacijos, nebūtų persekiojami ir būtų apsaugoti nuo priešiško elgesio ar neigiamų pasekmių;
-
-9) imtis tinkamų priemonių, kad neįgaliesiems būtų sudarytos sąlygos gauti darbą, dirbti, siekti karjeros arba mokytis, įskaitant tinkamą patalpų pritaikymą, jeigu dėl tokių priemonių nebus neproporcingai apsunkinamos darbdavio pareigos.
+8) imtis tinkamų priemonių, kad neįgaliesiems būtų sudarytos sąlygos gauti darbą, dirbti, siekti karjeros arba mokytis, įskaitant tinkamą patalpų pritaikymą, jeigu dėl tokių priemonių nebus neproporcingai apsunkinamos darbdavio pareigos.
 
 Straipsnio pakeitimai:
 [Nr. XIII-618](../../pakeitimai/2017/XIII-618.md), 2017-07-11, paskelbta TAR 2017-07-24, i. k. 2017-12573
+[Nr. XIV-1109](../../pakeitimai/2022/XIV-1109.md), 2022-05-19, paskelbta TAR 2022-06-01, i. k. 2022-11867
 
 8 straipsnis. Lygių galimybių įgyvendinimas vartotojų teisių apsaugos srityje
 
-Įgyvendindamas lygias galimybes, prekių pardavėjas, gamintojas ar paslaugų teikėjas, nepaisydamas lyties, rasės, tautybės, pilietybės, kalbos, kilmės, socialinės padėties, tikėjimo, įsitikinimų ar pažiūrų, amžiaus, lytinės orientacijos, negalios, etninės priklausomybės, religijos, privalo:
+1. Įgyvendindamas lygias galimybes, prekių pardavėjas, gamintojas ar paslaugų teikėjas, nepaisydamas lyties, rasės, tautybės, pilietybės, kalbos, kilmės, socialinės padėties, tikėjimo, įsitikinimų ar pažiūrų, amžiaus, lytinės orientacijos, negalios, etninės priklausomybės, religijos, privalo:
 
 1) visiems vartotojams sudaryti vienodas sąlygas gauti tokius pačius gaminius, prekes ir paslaugas, įskaitant aprūpinimą būstu, ir taikyti vienodas apmokėjimo sąlygas ir garantijas už tokius pačius ir vienodos vertės gaminius, prekes ir paslaugas;
 
 2) suteikdamas vartotojams informaciją apie gaminius, prekes ir paslaugas arba jas reklamuodamas, užtikrinti, kad šioje informacijoje nebūtų išreiškiamas pažeminimas, paniekinimas arba teisių apribojimas ar privilegijų teikimas lyties, rasės, tautybės, pilietybės, kalbos, kilmės, socialinės padėties, tikėjimo, įsitikinimų ar pažiūrų, amžiaus, lytinės orientacijos, negalios, etninės priklausomybės, religijos pagrindu ir nebūtų formuojamos visuomenės nuostatos, kad dėl šių požymių asmuo yra pranašesnis ar menkesnis už kitą.
 
+2. Prekių pardavėjai, gamintojai ar paslaugų teikėjai privalo užtikrinti, kad šio straipsnio 1 dalyje nustatytais atvejais nebūtų priekabiaujama, seksualiai priekabiaujama ir nebūtų duodami nurodymai diskriminuoti lyties, rasės, tautybės, pilietybės, kalbos, kilmės, socialinės padėties, tikėjimo, įsitikinimų ar pažiūrų, amžiaus, lytinės orientacijos, negalios, etninės priklausomybės, religijos pagrindu.
+
+3. Prekių pardavėjai, gamintojai ar paslaugų teikėjai privalo užtikrinti, kad asmenys, kurie pateikė skundą dėl diskriminacijos, dalyvauja byloje dėl diskriminacijos arba pranešė apie diskriminaciją, nebūtų persekiojami ir būtų apsaugoti nuo priešiško elgesio ar neigiamų padarinių.
+
 Straipsnio pakeitimai:
 [Nr. XIII-618](../../pakeitimai/2017/XIII-618.md), 2017-07-11, paskelbta TAR 2017-07-24, i. k. 2017-12573
+[Nr. XIV-1109](../../pakeitimai/2022/XIV-1109.md), 2022-05-19, paskelbta TAR 2022-06-01, i. k. 2022-11867
 
 9 straipsnis. Draudimas diskriminuoti organizacijose ir asociacijose
 
-Draudžiama diskriminacija lyties, rasės, tautybės, pilietybės, kalbos, kilmės, socialinės padėties, tikėjimo, įsitikinimų ar pažiūrų, amžiaus, lytinės orientacijos, negalios, etninės priklausomybės, religijos pagrindu priimant į darbuotojų ir darbdavių organizacijas ar kitas organizacijas (asociacijas), kurių nariai turi tam tikrą profesiją, dalyvaujant organizacijų (asociacijų) veikloje, įskaitant tokių organizacijų (asociacijų) teikiamą naudą.
+1. Draudžiama diskriminacija lyties, rasės, tautybės, pilietybės, kalbos, kilmės, socialinės padėties, tikėjimo, įsitikinimų ar pažiūrų, amžiaus, lytinės orientacijos, negalios, etninės priklausomybės, religijos pagrindu priimant į darbuotojų ir darbdavių organizacijas ar kitas organizacijas (asociacijas), kurių nariai turi tam tikrą profesiją, dalyvaujant organizacijų (asociacijų) veikloje, įskaitant tokių organizacijų (asociacijų) teikiamą naudą.
+
+2. Organizacijos ir asociacijos privalo užtikrinti, kad šio straipsnio 1 dalyje nustatytais atvejais nebūtų priekabiaujama, seksualiai priekabiaujama ir nebūtų duodami nurodymai diskriminuoti lyties, rasės, tautybės, pilietybės, kalbos, kilmės, socialinės padėties, tikėjimo, įsitikinimų ar pažiūrų, amžiaus, lytinės orientacijos, negalios, etninės priklausomybės, religijos pagrindu.
+
+3. Organizacijos ir asociacijos privalo užtikrinti, kad asmenys, kurie pateikė skundą dėl diskriminacijos, dalyvauja byloje dėl diskriminacijos arba pranešė apie diskriminaciją, nebūtų persekiojami ir būtų apsaugoti nuo priešiško elgesio ar neigiamų padarinių.
 
 Straipsnio pakeitimai:
 [Nr. XIII-618](../../pakeitimai/2017/XIII-618.md), 2017-07-11, paskelbta TAR 2017-07-24, i. k. 2017-12573
+[Nr. XIV-1109](../../pakeitimai/2022/XIV-1109.md), 2022-05-19, paskelbta TAR 2022-06-01, i. k. 2022-11867
 
 III SKYRIUS
 LYGIŲ GALIMYBIŲ PAŽEIDIMAS
@@ -508,23 +528,23 @@ Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 RESPUBLIKOS PREZIDENTAS                                                                   ROLANDAS PAKSAS
 
 Lietuvos Respublikos
-lygių galimybių kontrolieriaus
-įstatymo
+lygių galimybių įstatymo
 priedas
 
-Įgyvendinami Europos Sąjungos teisės aktai
+ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
-1. 2000 m. birželio 29 d. Tarybos direktyva 2000/43/EB, įgyvendinanti vienodo požiūrio principą asmenims nepriklausomai nuo jų rasės arba etninės priklausomybės (OL 2004 m. specialusis leidimas, 20 skyrius, 1 tomas, p. 23).
+1. 2000 m. birželio 29 d. Tarybos direktyva 2000/43/EB, įgyvendinanti vienodo požiūrio principą asmenims nepriklausomai nuo jų rasės arba etninės priklausomybės.
 
-2. 2000 m. lapkričio 27 d. Tarybos direktyva 2000/78/EB, nustatanti vienodo požiūrio užimtumo ir profesinėje srityje bendruosius pagrindus (OL 2004 m. specialusis leidimas, 5 skyrius, 4 tomas, p. 79).
+2. 2000 m. lapkričio 27 d. Tarybos direktyva 2000/78/EB, nustatanti vienodo požiūrio užimtumo ir profesinėje srityje bendruosius pagrindus.
 
-3. 2006 m. liepos 5 d. Europos Parlamento ir Tarybos direktyva 2006/54/EB dėl moterų ir vyrų lygių galimybių ir vienodo požiūrio į moteris ir vyrus užimtumo bei profesinės veiklos srityje principo įgyvendinimo (nauja redakcija) (OL 2006 L 204, p. 23).
+3. 2006 m. liepos 5 d. Europos Parlamento ir Tarybos direktyva 2006/54/EB dėl moterų ir vyrų lygių galimybių ir vienodo požiūrio į moteris ir vyrus užimtumo bei profesinės veiklos srityje principo įgyvendinimo (nauja redakcija).
 
-4. 2010 m. liepos 7 d. Europos Parlamento ir Tarybos direktyva 2010/41/ES dėl vienodo požiūrio į savarankiškai dirbančius vyrus ir moteris principo taikymo, kuria panaikinama Tarybos direktyva 86/613/EEB (OL 2010 L 180, p. 1).
+4. 2010 m. liepos 7 d. Europos Parlamento ir Tarybos direktyva 2010/41/ES dėl vienodo požiūrio į savarankiškai dirbančius vyrus ir moteris principo taikymo, kuria panaikinama Tarybos direktyva 86/613/EEB.
 
-5. 2014 m. balandžio 16 d. Europos Parlamento ir Tarybos direktyva 2014/54/ES dėl priemonių, kad darbuotojai galėtų lengviau naudotis laisvo darbuotojų judėjimo teisėmis (OL 2014 L 128, p. 8).
-Papildyta punktu:
-[Nr. XIII-618](../../pakeitimai/2017/XIII-618.md), 2017-07-11, paskelbta TAR 2017-07-24, i. k. 2017-12573
+5. 2014 m. balandžio 16 d. Europos Parlamento ir Tarybos direktyva 2014/54/ES dėl priemonių, kad darbuotojai galėtų lengviau naudotis laisvo darbuotojų judėjimo teisėmis.
+
+Priedo pakeitimai:
+[Nr. XIV-1109](../../pakeitimai/2022/XIV-1109.md), 2022-05-19, paskelbta TAR 2022-06-01, i. k. 2022-11867
 
 Pakeitimai:
 
@@ -572,3 +592,10 @@ Lietuvos Respublikos lygių galimybių įstatymo Nr. IX-1826 1, 16 ir 17 straips
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-425](../../pakeitimai/2021/XIV-425.md), 2021-06-17, paskelbta TAR 2021-06-29, i. k. 2021-14588
 Lietuvos Respublikos lygių galimybių įstatymo Nr. IX-1826 24, 27 ir 29 straipsnių pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1109](../../pakeitimai/2022/XIV-1109.md), 2022-05-19, paskelbta TAR 2022-06-01, i. k. 2022-11867
+Lietuvos Respublikos lygių galimybių įstatymo Nr. IX-1826 2, 4, 6, 7, 8, 9 straipsnių ir priedo pakeitimo įstatymas
+
+part_4a7c9507e4344e77bf92c75e581cf9e7_end
