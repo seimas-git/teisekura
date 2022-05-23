@@ -340,16 +340,11 @@ Papildyta straipsniu:
 
 15 straipsnis. Vyriausybės rezervo lėšos
 
-1. Valstybės biudžete sudaromas Vyriausybės rezervas. Jis turi būti ne didesnis kaip 1 procentas patvirtintų valstybės biudžeto asignavimų sumos, išskyrus atvejus, kai rengiant Lietuvos Respublikos tam tikrų metų valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatymo projektą yra paskelbta valstybės lygio ekstremalioji situacija. Konkretų Vyriausybės rezervo dydį kasmet nustato Seimas Valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatyme. Vyriausybės rezervo lėšos skirstomos Vyriausybės nutarimu.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-120](../../pakeitimai/2020/XIV-120.md), 2020-12-23, paskelbta TAR 2020-12-29, i. k. 2020-28976
+1. Valstybės biudžete sudaromas Vyriausybės rezervas. Jis turi būti ne didesnis kaip 1 procentas patvirtintų valstybės biudžeto asignavimų sumos, išskyrus atvejus, kai rengiant Lietuvos Respublikos tam tikrų metų valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatymo projektą yra paskelbta valstybės lygio ekstremalioji situacija ir (arba) įvesta nepaprastoji padėtis. Konkretų Vyriausybės rezervo dydį kasmet nustato Seimas Valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatyme. Vyriausybės rezervo lėšos skirstomos Vyriausybės nutarimu.
 
 2. Vyriausybės rezervo lėšos naudojamos:
 
-1) ekstremaliosioms situacijoms ar krizėms likviduoti, jų padariniams šalinti ir padarytiems nuostoliams iš dalies padengti, inter alia, fizinių ir juridinių asmenų, patyrusių ekstremaliosios situacijos ar krizės padarinių, rėmimui Vyriausybės patvirtintomis priemonėmis;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-2259](../../pakeitimai/2019/XIII-2259.md), 2019-06-27, paskelbta TAR 2019-07-03, i. k. 2019-10929
-[Nr. XIV-120](../../pakeitimai/2020/XIV-120.md), 2020-12-23, paskelbta TAR 2020-12-29, i. k. 2020-28976
+1) ekstremaliosioms situacijoms ar krizėms likviduoti, jų padariniams šalinti ir padarytiems nuostoliams iš dalies padengti, inter alia, fiziniams ir juridiniams asmenims, patyrusiems ekstremaliosios situacijos ar krizės padarinių, remti Vyriausybės patvirtintomis priemonėmis;
 
 2) įsipareigojimams, susijusiems su dalyvavimu tarptautinėse operacijose, vykdyti;
 
@@ -358,22 +353,20 @@ Straipsnio punkto pakeitimai:
 4) žymių Lietuvos visuomenės veikėjų laidotuvių išlaidoms padengti;
 
 5) Vyriausybės nustatyto dydžio savivaldybių apmokėtoms Lietuvos Nepriklausomybės Akto signataro antkapio pastatymo, kapavietės sutvarkymo, antkapio atributikos pagaminimo ir įmontavimo išlaidoms kompensuoti;
-Papildyta straipsnio punktu:
-[Nr. XIII-809](../../pakeitimai/2017/XIII-809.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20003
 
 6) humanitarinei pagalbai teikti;
-Straipsnio punkto numeracijos pakeitimas:
-[Nr. XIII-809](../../pakeitimai/2017/XIII-809.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20003
 
-7) perkeliamųjų asmenų perkėlimo į Lietuvos Respubliką išlaidoms apmokėti.
-Papildyta straipsnio punktu:
-[Nr. XIII-2080](../../pakeitimai/2019/XIII-2080.md), 2019-04-26, paskelbta TAR 2019-05-06, i. k. 2019-07319
+7) perkeliamųjų asmenų perkėlimo į Lietuvos Respubliką išlaidoms apmokėti;
+
+8) dėl nepaprastosios padėties atsiradusioms išlaidoms iš dalies apmokėti ir (arba) jos padariniams šalinti.
 
 3. Vyriausybės rezervo lėšų skyrimo ir naudojimo tvarką nustato Vyriausybė.
 
 Straipsnio pakeitimai:
 [Nr. XI-1209](../../pakeitimai/2010/XI-1209.md), 2010-12-09, Žin., 2010, Nr. 153-7781 (2010-12-28)
 [Nr. XII-796](../../pakeitimai/2014/XII-796.md), 2014-03-20, paskelbta TAR 2014-04-03, i. k. 2014-04028
+Straipsnio pakeitimai:
+[Nr. XIV-1099](../../pakeitimai/2022/XIV-1099.md), 2022-05-17, paskelbta TAR 2022-05-23, i. k. 2022-10749
 
 16 straipsnis. Neteko galios nuo 2012-10-31.
 Straipsnio pakeitimai:
@@ -600,17 +593,21 @@ Straipsnio pakeitimai:
 
 1. Savivaldybės gali sudaryti savivaldybės administracijos direktoriaus rezervą, kuris turi būti ne didesnis kaip 1 procentas patvirtintų savivaldybės biudžeto asignavimų sumos. Konkretų savivaldybės administracijos direktoriaus rezervo dydį kasmet nustato savivaldybės taryba, tvirtindama atitinkamų metų savivaldybės biudžetą. Savivaldybės administracijos direktoriaus rezervo lėšas skirsto savivaldybės administracijos direktorius.
 
+1 dalies redakcija nuo 2023-01-01:
+1. Savivaldybės sudaro savivaldybės administracijos direktoriaus rezervą, kuris turi būti ne mažesnis kaip 0,25 procento ir ne didesnis kaip 1 procentas patvirtintų savivaldybės biudžeto pajamų (neįskaitant valstybės dotacijų savivaldybių biudžetams). Savivaldybės administracijos direktoriaus rezervas gali būti didesnis kaip 1 procentas, kai yra paskelbta valstybės ir (arba) savivaldybės lygio ekstremalioji situacija ir (arba) įvesta nepaprastoji padėtis. Konkretų savivaldybės administracijos direktoriaus rezervo dydį kasmet nustato savivaldybės taryba, tvirtindama tam tikrų metų savivaldybės biudžetą. Savivaldybės administracijos direktoriaus rezervo lėšas skirsto savivaldybės administracijos direktorius.
+
 2. Savivaldybės administracijos direktoriaus rezervo lėšos naudojamos savivaldybės tarybos nustatyta tvarka:
 
 1) ekstremaliosioms situacijoms ir (arba) ekstremaliesiems įvykiams likviduoti, jų padariniams šalinti ir padarytiems nuostoliams iš dalies apmokėti;
 
-2) gaisrų ir stichinių nelaimių padariniams likviduoti ir jų padarytiems nuostoliams iš dalies apmokėti.
+2) gaisrų, stichinių nelaimių ir kitų įvykių padariniams likviduoti ir jų padarytiems nuostoliams iš dalies apmokėti;
 
-Straipsnio dalies pakeitimai:
-[Nr. XII-1884](../../pakeitimai/2015/XII-1884.md), 2015-06-25, paskelbta TAR 2015-07-03, i. k. 2015-10782
+3) dėl nepaprastosios padėties atsiradusioms išlaidoms iš dalies apmokėti ir (arba) jos padariniams šalinti.
 
 Straipsnio pakeitimai:
 [Nr. XI-2069](../../pakeitimai/2012/XI-2069.md), 2012-06-14, Žin., 2012, Nr. 76-3923 (2012-06-30)
+Straipsnio pakeitimai:
+[Nr. XIV-1099](../../pakeitimai/2022/XIV-1099.md), 2022-05-17, paskelbta TAR 2022-05-23, i. k. 2022-10749
 
 26 straipsnis. Savivaldybių biudžetų rengimas ir tvirtinimas
 
@@ -1272,3 +1269,8 @@ Lietuvos Respublikos biudžeto sandaros įstatymo Nr. I-430 2, 5, 6, 10, 14, 18,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3309](../../pakeitimai/2021/XIII-3309.md), 2020-10-01, paskelbta TAR 2020-10-13, i. k. 2020-21246
 Lietuvos Respublikos biudžeto sandaros įstatymo Nr. I-430 3, 35 ir 38 straipsnių pakeitimo įstatymas
+
+26.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1099](../../pakeitimai/2022/XIV-1099.md), 2022-05-17, paskelbta TAR 2022-05-23, i. k. 2022-10749
+Lietuvos Respublikos biudžeto sandaros įstatymo Nr. I-430 15 ir 25 straipsnių pakeitimo įstatymas
