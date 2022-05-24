@@ -485,9 +485,10 @@ Papildyta straipsnio punktu:
 
 1) diplomatų sutuoktiniai, kurie atsistatydino savo noru iš karjeros valstybės tarnautojo arba įstaigos vadovo pareigų dėl išvykimo kartu su sutuoktiniu, paskirtu dirbti užsienyje, – per 3 mėnesius po sutuoktinio perkėlimo laikotarpio pabaigos arba per 3 mėnesius nuo prašymo atkurti karjeros valstybės tarnautojo statusą arba įstaigos vadovo statusą pateikimo dienos, jeigu toks prašymas pateikiamas nepasibaigus sutuoktinio perkėlimo laikotarpiui;
 
-2) asmenys, kurie atsistatydino savo noru iš karjeros valstybės tarnautojo ar įstaigos vadovo pareigų dėl terminuotos diplomato tarnybos sutarties sudarymo pagal Diplomatinės tarnybos įstatymo 28 straipsnio 2, 3 ir 4 dalis, – per 3 mėnesius nuo terminuotos diplomato tarnybos sutarties pabaigos.
+2) asmenys, kurie atsistatydino savo noru iš karjeros valstybės tarnautojo ar įstaigos vadovo pareigų dėl terminuotos diplomato tarnybos sutarties sudarymo pagal Diplomatinės tarnybos įstatymo 28 straipsnio 2 ir 4 dalis, – per 3 mėnesius nuo terminuotos diplomato tarnybos sutarties pabaigos.
 Straipsnio punkto pakeitimai:
 [Nr. XIII-1789](../../pakeitimai/2018/XIII-1370.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21118
+[Nr. XIV-1125](../../pakeitimai/2022/XIV-1125.md), 2022-05-24, paskelbta TAR 2022-06-10, i. k. 2022-12617
 
 4. Jeigu nėra galimybės atkurti įstaigos vadovo statuso šio straipsnio 2 ir 3 dalyse nurodytiems asmenims, turintiems teisę atkurti įstaigos vadovo (išskyrus įstaigos vadovą, priimamą į pareigas politinio (asmeninio) pasitikėjimo pagrindu ar įstatymuose nustatytai kadencijai) statusą, nuo šio straipsnio 2 dalyje nurodytų aplinkybių atsiradimo dienos Vyriausybės nustatyta tvarka 3 mėnesius siūlomos lygiavertės ar žemesnės karjeros valstybės tarnautojo pareigos toje pačioje ar kitoje valstybės ar savivaldybės institucijoje ar įstaigoje, o nuo šio straipsnio 3 dalyje nurodytų aplinkybių atsiradimo dienos Vyriausybės nustatyta tvarka 3 mėnesius siūlomos lygiavertės karjeros valstybės tarnautojo pareigos toje pačioje ar kitoje valstybės ar savivaldybės institucijoje ar įstaigoje.
 
@@ -1446,7 +1447,7 @@ Priedo pakeitimai:
 [Nr. XIV-619](../../pakeitimai/2021/XIV-619.md), 2021-11-11, paskelbta TAR 2021-11-12, i. k. 2021-23537
 [Nr. XIV-711](../../pakeitimai/2021/XIV-556--2022-01-01.md), 2021-11-25, paskelbta TAR 2021-12-03, i. k. 2021-25137
 
-part_636b9ce3283e4fb09ece8eff3a14574a_end
+part_7f28de126a0f44239e5b9ef1af7fa867_end
 
 Lietuvos Respublikos
 valstybės tarnybos įstatymo
@@ -2432,3 +2433,8 @@ Lietuvos Respublikos valstybės tarnybos įstatymo Nr. VIII-1316 8, 11, 14, 16, 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1111](../../pakeitimai/2022/XIV-1111.md), 2022-05-19, paskelbta TAR 2022-05-27, i. k. 2022-11335
 Lietuvos Respublikos valstybės tarnybos įstatymo Nr. VIII-1316 6 straipsnio pakeitimo įstatymas
+
+43.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1125](../../pakeitimai/2022/XIV-1125.md), 2022-05-24, paskelbta TAR 2022-06-10, i. k. 2022-12617
+Lietuvos Respublikos valstybės tarnybos įstatymo Nr. VIII-1316 17 straipsnio pakeitimo įstatymas
