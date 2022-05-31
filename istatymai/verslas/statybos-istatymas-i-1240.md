@@ -1573,7 +1573,9 @@ Papildyta straipsniu:
 
 1) asmuo neturi teisės būti šio statinio statytoju;
 
-2) yra nukrypimų nuo esminių statinio projekto sprendinių arba konstatuota savavališka statyba;
+2) yra nukrypimų nuo esminių statinio projekto sprendinių, per nustatytą terminą nepašalinti statybos užbaigimo procedūrų metu nustatyti pažeidimai ar trūkumai arba konstatuota savavališka statyba;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1066](../../pakeitimai/2022/XIV-1066.md), 2022-04-28, paskelbta TAR 2022-05-06, i. k. 2022-09675
 
 3) statybos užbaigimo aktą išduodančiam subjektui nepateikti visi privalomi pateikti dokumentai;
 
