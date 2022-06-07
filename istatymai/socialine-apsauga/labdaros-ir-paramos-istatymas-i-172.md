@@ -141,6 +141,10 @@ Straipsnio punkto pakeitimai:
 [Nr. XII-2679](../../pakeitimai/2016/XII-2202.md), 2016-10-12, paskelbta TAR 2016-10-17, i. k. 2016-25273
 [Nr. XIV-1389](../../pakeitimai/2022/XIV-1389.md), 2022-07-19, paskelbta TAR 2022-07-20, i. k. 2022-15860
 
+11. Paramos dalyko, nurodyto šio įstatymo 4 straipsnio 2 dalies 2 punkte, gavėjais gali būti šie juridiniai asmenys: nevyriausybinės organizacijos, kaip jos apibrėžtos Lietuvos Respublikos nevyriausybinių organizacijų plėtros įstatyme, profesinės sąjungos arba profesinių sąjungų susivienijimai.
+Papildyta straipsnio dalimi:
+[Nr. XIV-1129](../../pakeitimai/2024/XIV-1129.md), 2022-06-07, paskelbta TAR 2022-06-17, i. k. 2022-13117
+
 2. Paramos dalyko, nurodyto šio įstatymo 4 straipsnio 3 dalies 1 punkte, gavėjais gali būti fiziniai asmenys, kuriems Meno kūrėjo ir meno kūrėjų organizacijų statuso įstatymo nustatyta tvarka yra suteiktas meno kūrėjo statusas.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-104](../../pakeitimai/2020/XIV-104.md), 2020-12-22, paskelbta TAR 2020-12-30, i. k. 2020-29107
