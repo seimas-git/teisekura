@@ -297,9 +297,10 @@ Papildyta straipsnio dalimi:
 
 3. Asmenys, nurodyti šio Įstatymo 6 straipsnio 4 dalyje, apdraustaisiais laikomi nuo šio Įstatymo 6 straipsnio 4 dalyje nurodyto statuso įgijimo dienos iki jo netekimo dienos.
 
-4. Asmenys, nurodyti šio Įstatymo 6 straipsnio 4 dalyje ir 17 straipsnio 2–11 dalyse (išskyrus draudėjus), šio Įstatymo 9–12 straipsniuose nurodytas paslaugas, kompensuojamuosius vaistus ir medicinos pagalbos priemones, už kuriuos mokama iš Privalomojo sveikatos draudimo fondo biudžeto, gauna dar vieną mėnesį po to, kai nustoja galioti privalomasis sveikatos draudimas pagal šio Įstatymo 8 straipsnio 1 ir 3 dalis. Ši garantija neatleidžia nuo prievolės mokėti šio Įstatymo 17 straipsnyje nustatyto dydžio įmokas. Jeigu įmokos nesumokamos, asmenys, kuriems tą mėnesį Privalomojo sveikatos draudimo fondo biudžeto lėšomis buvo suteiktos asmens sveikatos priežiūros paslaugos, atlygina Privalomojo sveikatos draudimo fondo biudžetui padarytą žalą.
+4. Asmenys, nurodyti šio Įstatymo 6 straipsnio 4 dalyje ir 17 straipsnio 2–11 dalyse (išskyrus draudėjus), šio Įstatymo 9–12 straipsniuose nurodytas paslaugas, kompensuojamuosius vaistus ir medicinos pagalbos priemones, už kuriuos mokama iš Privalomojo sveikatos draudimo fondo biudžeto, gauna dar vieną mėnesį po to, kai nustoja galioti privalomasis sveikatos draudimas pagal šio Įstatymo 8 straipsnio 1 ir 3 dalis. Ši garantija neatleidžia nuo prievolės mokėti šio Įstatymo 17 straipsnyje nustatyto dydžio įmokas.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-612](../../pakeitimai/2017/XIII-612.md), 2017-07-11, paskelbta TAR 2017-07-17, i. k. 2017-12334
+[Nr. XIV-1144](../../pakeitimai/2022/XIV-657.md), 2022-06-21, paskelbta TAR 2022-06-28, i. k. 2022-13883
 
 5. Asmenys, nelaikomi apdraustaisiais privalomuoju sveikatos draudimu pagal šio Įstatymo 6 straipsnio 3 dalį, patys moka asmens sveikatos priežiūros įstaigai už jiems suteiktas asmens sveikatos priežiūros paslaugas (išskyrus valstybės biudžeto lėšomis apmokamas nuolatiniams Lietuvos Respublikos gyventojams suteiktas būtinosios medicinos pagalbos paslaugas ir būtinąsias paslaugas).
 Straipsnio dalies pakeitimai:
@@ -880,16 +881,8 @@ Straipsnio pakeitimai:
 
 3) šio Įstatymo II skyriuje nustatytoms privalomojo sveikatos draudimo paslaugų išlaidoms kompensuoti;
 
-4) Vyriausybės nutarimu šio straipsnio 2 dalyje nurodytiems pagrindinės Privalomojo sveikatos draudimo fondo biudžeto rezervo lėšų dalies naudojimo tikslams, kai pagrindinė Privalomojo sveikatos draudimo fondo biudžeto rezervo lėšų dalis einamaisiais biudžetiniais metais jau panaudota ar jos neužtenka šio straipsnio 2 dalyje nurodytoms išlaidoms padengti.
-Papildyta straipsnio punktu:
-[Nr. XIV-433](../../pakeitimai/2021/XIV-433.md), 2021-06-22, paskelbta TAR 2021-07-02, i. k. 2021-15169
-
 4. Valstybinė ligonių kasa ir teritorinės ligonių kasos Privalomojo sveikatos draudimo fondo biudžeto ir jo rezervo lėšas laiko konkurso būdu pasirinktame banke arba investuoja šio straipsnio 5 dalyje nustatyta tvarka.
 Straipsnio dalies pakeitimai:
-[Nr. XIII-874](../../pakeitimai/2017/XIII-612.md), 2017-12-12, paskelbta TAR 2017-12-20, i. k. 2017-20564
-
-5. Valstybinei ligonių kasai priėmus sprendimą investuoti laikinai laisvas (šio Įstatymo nustatyta tvarka nepaskirstytas ir mokėjimams atlikti nenaudojamas) Privalomojo sveikatos draudimo fondo lėšas, jos pervedamos į Finansų ministerijos vardu atidarytą Lietuvos banko sąskaitą. Šias lėšas neatlygintinai valdo ir sprendimus dėl jų investavimo finansų ministro nustatyta tvarka priima Finansų ministerija, garantuodama, kad investuotos lėšos ir investavimo metu gautos pajamos Valstybinės ligonių kasos pageidavimu būtų grąžinamos į Privalomojo sveikatos draudimo fondo sąskaitą. Pajamos, gautos investuojant, naudojamos tik šiame Įstatyme nustatytoms Privalomojo sveikatos draudimo fondo biudžeto išlaidoms apmokėti. Valstybinė ligonių kasa Finansų ministerijos investavimo išlaidas kompensuoja šio Įstatymo 21 straipsnio 1 dalies 6 punkte numatytomis lėšomis.
-Papildyta straipsnio dalimi:
 [Nr. XIII-874](../../pakeitimai/2017/XIII-612.md), 2017-12-12, paskelbta TAR 2017-12-20, i. k. 2017-20564
 
 Straipsnio pakeitimai:
@@ -1944,3 +1937,23 @@ Lietuvos Respublikos sveikatos draudimo įstatymo Nr. I-1343 17 straipsnio pakei
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1042](../../pakeitimai/2022/XIV-1042.md), 2022-04-21, paskelbta TAR 2022-04-28, i. k. 2022-08797
 Lietuvos Respublikos sveikatos draudimo įstatymo Nr. I-1343 6, 7 ir 8 straipsnių pakeitimo įstatymas
+
+42.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-657](../../pakeitimai/2022/XIV-657.md), 2021-11-18, paskelbta TAR 2021-11-25, i. k. 2021-24259
+Lietuvos Respublikos sveikatos draudimo įstatymo Nr. I-1343 20, 23, 29 ir 32 straipsnių pakeitimo įstatymas
+
+43.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-849](../../pakeitimai/2022/XIV-657.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27749
+Lietuvos Respublikos sveikatos draudimo įstatymo Nr. I-1343 13-1, 28, 30 ir 35 straipsnių pakeitimo įstatymo Nr. XIII-3315 5 straipsnio pakeitimo įstatymas
+
+44.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1107](../../pakeitimai/2022/XIV-657.md), 2022-05-19, paskelbta TAR 2022-06-01, i. k. 2022-11865
+Lietuvos Respublikos sveikatos draudimo įstatymo Nr. I-1343 6 straipsnio pakeitimo įstatymas
+
+45.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1144](../../pakeitimai/2022/XIV-657.md), 2022-06-21, paskelbta TAR 2022-06-28, i. k. 2022-13883
+Lietuvos Respublikos sveikatos draudimo įstatymo Nr. I-1343 8 straipsnio pakeitimo įstatymas
