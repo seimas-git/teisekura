@@ -128,7 +128,11 @@ Straipsnio punkto pakeitimai:
 
 3) krašto apsaugos sistemos karių ir statutinių valstybės tarnautojų uniformų skiriamuosiuose ženkluose;
 
-4) ant pašto ženklų.
+4) ant pašto ženklų;
+
+5) ant motorinių transporto priemonių ir jų priekabų valstybinio registracijos numerio ženklų.
+Papildyta straipsnio punktu:
+[Nr. XIV-1148](../../pakeitimai/2022/XIV-1148.md), 2022-06-21, paskelbta TAR 2022-06-28, i. k. 2022-13887
 
 4. Valstybės herbas nuolat iškabintas:
 
@@ -493,4 +497,9 @@ Lietuvos Respublikos valstybės herbo, kitų herbų ir herbinių ženklų įstat
 4.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2922](../../pakeitimai/2020/XIII-2922.md), 2020-05-07, paskelbta TAR 2020-05-22, i. k. 2020-10929
+Lietuvos Respublikos valstybės herbo, kitų herbų ir herbinių ženklų įstatymo Nr. I-130 5 straipsnio pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1148](../../pakeitimai/2022/XIV-1148.md), 2022-06-21, paskelbta TAR 2022-06-28, i. k. 2022-13887
 Lietuvos Respublikos valstybės herbo, kitų herbų ir herbinių ženklų įstatymo Nr. I-130 5 straipsnio pakeitimo įstatymas
