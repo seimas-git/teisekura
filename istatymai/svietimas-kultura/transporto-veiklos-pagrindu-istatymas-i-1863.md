@@ -212,7 +212,9 @@ Straipsnio pakeitimai:
 
 12 straipsnis. Kombinuotieji krovinių ir keleivių vežimai
 
-1. Kombinuotasis krovinių vežimas – krovinių vežimas ne mažiau kaip dviejų rūšių transporto priemonėmis, kai tas pats krovinys, esantis sunkvežimyje, priekaboje ar puspriekabėje (su vilkiku ar be jo), keičiamoje talpykloje arba 20 ar daugiau pėdų konteineryje, didžiąją maršruto dalį yra vežamas geležinkelių, vidaus vandenų arba jūrų transportu, o pradinę ir (arba) galutinę maršruto dalį – kelių transporto priemonėmis.
+1. Kombinuotasis vežimas – krovinių vežimas iš vienos Europos Sąjungos valstybės narės teritorijos į kitos Europos Sąjungos valstybės narės teritoriją ne mažiau kaip dviejų rūšių – geležinkelių, vidaus vandenų arba jūrų transporto priemonėmis, o pradinę ir (arba) galutinę maršruto dalį – kelių transporto priemonėmis, kai tas pats krovinys, esantis sunkvežimyje, priekaboje ar puspriekabėje su vilkiku ar be jo, keičiamoje talpykloje arba 20 ar daugiau pėdų konteineryje, yra vežamas didesniu kaip 100 km atstumu, matuojant tiesia linija, arba kai krovinys yra vežamas iš krovinio pakrovimo vietos iki artimiausios geležinkelio pakrovimo stoties ar iš artimiausios geležinkelio iškrovimo stoties iki krovinio iškrovimo vietos, arba iš vidaus vandenų ar jūrų uosto ne didesniu kaip 150 km spindulio, matuojant tiesia linija, atstumu.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1168](../../pakeitimai/2022/XIV-1168.md), 2022-06-23, paskelbta TAR 2022-07-11, i. k. 2022-15162
 
 2. Kombinuotasis keleivių vežimas – keleivių vežimas ne mažiau kaip dviejų transporto rūšių transporto priemonėmis, kai toks vežimas vykdomas vienos keleivių vežimo sutarties pagrindu.
 
@@ -561,7 +563,7 @@ TAR pastaba. 1 priedo 2.7 papunktyje nurodyti duomenys Lietuvos policijos genera
 Papildyta priedu:
 [Nr. XII-2483](../../pakeitimai/2016/XII-2483.md), 2016-06-23, paskelbta TAR 2016-07-04, i. k. 2016-18452
 
-part_30053e31fbd245c58a2e81958887a142_end
+part_fa6878261d474129bce4509fea5cbadd_end
 
 Lietuvos Respublikos
 transporto veiklos pagrindų įstatymo
@@ -707,3 +709,8 @@ Lietuvos Respublikos transporto veiklos pagrindų įstatymo Nr. I-1863 19-1 stra
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-524](../../pakeitimai/2021/XIV-524.md), 2021-09-16, paskelbta TAR 2021-09-17, i. k. 2021-19617
 Lietuvos Respublikos transporto veiklos pagrindų įstatymo Nr. I-1863 2, 4, 6, 9, 14, 15 ir 18 straipsnių pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1168](../../pakeitimai/2022/XIV-1168.md), 2022-06-23, paskelbta TAR 2022-07-11, i. k. 2022-15162
+Lietuvos Respublikos transporto veiklos pagrindų įstatymo Nr. I-1863 12 straipsnio pakeitimo įstatymas
