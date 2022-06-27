@@ -155,9 +155,10 @@ Straipsnio dalies pakeitimai:
 
 1) asmenys, gaunantys Lietuvos Respublikos įstatymų nustatytą bet kurios rūšies pensiją ar šalpos kompensaciją;
 
-2) Užimtumo tarnyboje įsiregistravę bedarbiai ir asmenys, dalyvaujantys Užimtumo tarnybos organizuojamose profesinio mokymo priemonėse, jeigu su jais nesudaromos darbo sutartys;
+2) Užimtumo tarnyboje įsiregistravę bedarbiai, darbo rinkai besirengiantys asmenys ir asmenys, dalyvaujantys Užimtumo tarnybos organizuojamose paramos mokymuisi priemonėse, jeigu su jais nesudaromos darbo sutartys;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-953](../../pakeitimai/2017/XIII-612.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21664
+[Nr. XIV-1107](../../pakeitimai/2022/XIV-657.md), 2022-05-19, paskelbta TAR 2022-06-01, i. k. 2022-11865
 
 3) nedirbantys darbingo amžiaus asmenys, turintys įstatymų nustatytą būtinąjį pensijų socialinio draudimo stažą socialinio draudimo senatvės pensijai gauti arba turintys iki 2017 m. gruodžio 31 d. įgytą ne mažesnį kaip 30 metų pensijų socialinio draudimo stažą socialinio draudimo senatvės pensijai gauti;
 Straipsnio punkto pakeitimai:
@@ -708,7 +709,9 @@ Nr. XI-1961, 2012-04-12, Žin., 2012, Nr. 48-2330 (2012-04-24)
 Straipsnio dalies pakeitimai:
 [Nr. XIV-751](../../pakeitimai/2021/XIII-3315.md), 2021-12-14, paskelbta TAR 2021-12-22, i. k. 2021-26583
 
-3. Asmenys, gaunantys pajamas pagal autorinę sutartį, pajamas iš sporto ar atlikėjo veiklos, išskyrus asmenis, kurie verčiasi atitinkama individualia veikla, taip pat asmenys, gaunantys tantjemas arba atlygį už veiklą stebėtojų taryboje ar valdyboje, paskolų komitete, mokamą vietoj tantjemų arba kartu su tantjemomis, moka 6,98 procento dydžio privalomojo sveikatos draudimo įmokas nuo pajamų, nuo kurių skaičiuojamos socialinio draudimo įmokos. Už meno kūrėjo statusą turinčius asmenis, negaunančius pajamų pagal autorinę sutartį ir nepriklausančius asmenims, nurodytiems šio Įstatymo 6 straipsnio 4 dalyje, šio straipsnio 2 ir 4–10 dalyse, privalomojo sveikatos draudimo įmokas sumoka Lietuvos Respublikos atitinkamų metų valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatyme nurodytas draudėjas (valstybės biudžeto asignavimų valdytojas) iš Meno kūrėjų socialinės apsaugos programos lėšų Vyriausybės nustatyta tvarka. Šios įmokos dydis – 6,98 procento minimaliosios mėnesinės algos, galiojančios mėnesio, už kurį mokama įmoka, paskutinę dieną.
+3. Asmenys, gaunantys pajamas pagal autorinę sutartį, pajamas iš sporto ar atlikėjo veiklos, išskyrus asmenis, kurie verčiasi atitinkama individualia veikla, taip pat asmenys, gaunantys tantjemas arba atlygį už veiklą stebėtojų taryboje ar valdyboje, paskolų komitete, mokamą vietoj tantjemų arba kartu su tantjemomis, moka 6,98 procento dydžio privalomojo sveikatos draudimo įmokas nuo pajamų, nuo kurių skaičiuojamos socialinio draudimo įmokos. Už meno kūrėjo statusą turinčius asmenis, negaunančius pajamų pagal autorinę sutartį ir nepriklausančius asmenims, nurodytiems šio Įstatymo 6 straipsnio 4 dalyje, šio straipsnio 2 ir 4–10 dalyse, privalomojo sveikatos draudimo įmokas sumoka Lietuvos Respublikos atitinkamų metų valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatyme nurodytas draudėjas (valstybės biudžeto asignavimų valdytojas) iš Meno kūrėjų socialinės apsaugos programos lėšų Vyriausybės nustatyta tvarka. Už sportininkus, pagal Lietuvos Respublikos sporto įstatymą gaunančius valstybės stipendiją, neturinčius draudžiamųjų pajamų ir nepriklausančius asmenims, nurodytiems šio Įstatymo 6 straipsnio 4 dalyje, šio straipsnio 2 ir 4–10 dalyse, privalomojo sveikatos draudimo įmokas sumoka valstybės sporto politiką įgyvendinanti institucija iš atitinkamai programai skiriamų lėšų šios programos finansavimą reglamentuojančių teisės aktų nustatyta tvarka. Šių įmokų dydis – 6,98 procento minimaliosios mėnesinės algos, galiojančios mėnesio, už kurį mokama įmoka, paskutinę dieną.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1174](../../pakeitimai/2022/XIV-1107.md), 2022-06-27, paskelbta TAR 2022-06-28, i. k. 2022-13890
 
 4. 6,98 procento dydžio privalomojo sveikatos draudimo įmokas nuo sumos, nuo kurios skaičiuojamos socialinio draudimo įmokos, moka asmenys, kurie verčiasi:
 
@@ -1957,3 +1960,8 @@ Lietuvos Respublikos sveikatos draudimo įstatymo Nr. I-1343 6 straipsnio pakeit
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1144](../../pakeitimai/2022/XIV-657.md), 2022-06-21, paskelbta TAR 2022-06-28, i. k. 2022-13883
 Lietuvos Respublikos sveikatos draudimo įstatymo Nr. I-1343 8 straipsnio pakeitimo įstatymas
+
+46.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1174](../../pakeitimai/2022/XIV-1107.md), 2022-06-27, paskelbta TAR 2022-06-28, i. k. 2022-13890
+Lietuvos Respublikos sveikatos draudimo įstatymo Nr. I-1343 17 straipsnio pakeitimo įstatymas
