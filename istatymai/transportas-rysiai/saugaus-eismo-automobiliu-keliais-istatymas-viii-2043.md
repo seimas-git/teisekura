@@ -352,9 +352,10 @@ Straipsnio dalies numeracijos pakeitimas:
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIII-1932](../../pakeitimai/2019/XIII-1932.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00863
 
-65. Specialioji transporto priemonė – policijos, greitosios medicinos pagalbos, priešgaisrinės apsaugos ir gelbėjimo tarnybos, dujų įmonės avarinės tarnybos, aplinkos apsaugos valstybinės kontrolės institucijos motorinė transporto priemonė su specialiaisiais šviesos ir garso signalais arba tik su specialiaisiais šviesos signalais, Kalėjimų departamentui prie Lietuvos Respublikos teisingumo ministerijos pavaldžios įstaigos transporto priemonė su specialiaisiais šviesos ir garso signalais arba tik su specialiaisiais šviesos signalais, pritaikyta suimtiesiems ir nuteistiesiems konvojuoti į gydymo įstaigas, vidaus reikalų ministro valdymo srities statutinės įstaigos, prokuratūros, Valstybės saugumo departamento, Specialiųjų tyrimų tarnybos, Antrojo operatyvinių tarnybų departamento prie Krašto apsaugos ministerijos, Lietuvos Respublikos vadovybės apsaugos tarnybos, Lietuvos kariuomenės Specialiųjų operacijų pajėgų, Karo policijos, muitinės, Lietuvos transporto saugos administracijos specialiomis spalvomis nudažyta ar nenudažyta motorinė transporto priemonė su specialiaisiais šviesos ir garso signalais arba tik su specialiaisiais šviesos signalais.
+65. Specialioji transporto priemonė – policijos, greitosios medicinos pagalbos, priešgaisrinės apsaugos ir gelbėjimo tarnybos, dujų įmonės avarinės tarnybos, aplinkos apsaugos valstybinės kontrolės institucijos motorinė transporto priemonė su specialiaisiais šviesos ir garso signalais arba tik su specialiaisiais šviesos signalais, laisvės atėmimo vietų įstaigos transporto priemonė su specialiaisiais šviesos ir garso signalais arba tik su specialiaisiais šviesos signalais, pritaikyta suimtiesiems ir nuteistiesiems konvojuoti į gydymo įstaigas, vidaus reikalų ministro valdymo srities statutinės įstaigos, prokuratūros, Lietuvos Respublikos valstybės saugumo departamento, Lietuvos Respublikos specialiųjų tyrimų tarnybos, Antrojo operatyvinių tarnybų departamento prie Krašto apsaugos ministerijos, Lietuvos Respublikos vadovybės apsaugos tarnybos, Lietuvos kariuomenės Specialiųjų operacijų pajėgų, Karo policijos, muitinės, Lietuvos transporto saugos administracijos specialiomis spalvomis nudažyta ar nenudažyta motorinė transporto priemonė su specialiaisiais šviesos ir garso signalais arba tik su specialiaisiais šviesos signalais.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2920](../../pakeitimai/2020/XIII-2920.md), 2020-05-07, paskelbta TAR 2020-05-22, i. k. 2020-10921
+[Nr. XIV-1226](../../pakeitimai/2022/XIV-1226.md), 2022-06-28, paskelbta TAR 2022-07-15, i. k. 2022-15592
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIII-1932](../../pakeitimai/2019/XIII-1932.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00863
 
@@ -2412,6 +2413,11 @@ Lietuvos Respublikos saugaus eismo automobilių keliais įstatymo Nr. VIII-2043 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1445](../../pakeitimai/2022/XIV-1445.md), 2022-10-10, paskelbta TAR 2022-10-19, i. k. 2022-21161
 Lietuvos Respublikos saugaus eismo automobilių keliais įstatymo Nr. VIII-2043 2, 3, 10, 13, 15, 17, 19, 20, 22, 24, 25, 27-1, 29, 30 ir 33 straipsnių pakeitimo įstatymas
+
+35.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1226](../../pakeitimai/2022/XIV-1226.md), 2022-06-28, paskelbta TAR 2022-07-15, i. k. 2022-15592
+Lietuvos Respublikos saugaus eismo automobilių keliais įstatymo Nr. VIII-2043 2 straipsnio pakeitimo įstatymas
 
 Priedo pakeitimai:
 [Nr. XI-261](../../pakeitimai/2009/XI-261.md), 2009-05-14, Žin., 2009, Nr. 61-2405 (2009-05-26)
