@@ -37,7 +37,9 @@ Taikomi šie mokesčio tarifai:
 
 1) indėlininkų indėlių, įsipareigojimų investuotojams draudimą atliekančiai valstybės įmonei – 0,05 procento;
 
-2) valstybės įmonėms prie pataisos įstaigų – 0,1 procento;
+2) nuteistųjų užimtumą darbine veikla organizuojančiai valstybės įmonei – 0,1 procento;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1221](../../pakeitimai/2022/XIV-1221.md), 2022-06-28, paskelbta TAR 2022-07-15, i. k. 2022-15586
 
 3) kitoms valstybės įmonėms – 2 procentai.
 
@@ -117,3 +119,8 @@ Lietuvos Respublikos mokesčio už valstybės turto naudojimą patikėjimo teise
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2156](../../pakeitimai/2015/XII-2156.md), 2015-12-10, paskelbta TAR 2015-12-16, i. k. 2015-19853
 Lietuvos Respublikos mokesčio už valstybės turto naudojimą patikėjimo teise įstatymo Nr. IX-2332 7 straipsnio pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1221](../../pakeitimai/2022/XIV-1221.md), 2022-06-28, paskelbta TAR 2022-07-15, i. k. 2022-15586
+Lietuvos Respublikos mokesčio už valstybės turto naudojimą patikėjimo teise įstatymo Nr. IX-2332 5 straipsnio pakeitimo įstatymas
