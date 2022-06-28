@@ -659,9 +659,10 @@ Straipsnio dalies pakeitimai:
 
 3. Statyba krašto apsaugos tikslams skirtoje teritorijoje ir stambiems projektams skirtose teritorijose esančiuose žemės sklypuose vykdoma pagal valstybei svarbių projektų teritorijų planavimo dokumentus arba savivaldybės lygmens bendrojo plano ir (ar) vietovės lygmens bendrojo plano, jeigu jis parengtas, sprendinius, vadovaujantis Statybos įstatymo nuostatomis.
 
-4. 30 m aukščio ir aukštesnių ypatingųjų inžinerinių statinių, atsinaujinančių išteklių energetikos objektų statyba turi būti numatyta teritorijų planavimo dokumentuose (išskyrus saulės šviesos energijos elektrines ir kitus Atsinaujinančių išteklių energetikos įstatyme numatytus atvejus).
+4. 30 m aukščio ir aukštesnių ypatingųjų inžinerinių statinių, atsinaujinančių išteklių energetikos objektų statyba turi būti numatyta teritorijų planavimo dokumentuose, išskyrus Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatyme numatytus atvejus.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-921](../../pakeitimai/2022/XIV-921.md), 2022-01-20, paskelbta TAR 2022-01-28, i. k. 2022-01362
+[Nr. XIV-1246](../../pakeitimai/2022/XIV-1246.md), 2022-06-28, paskelbta TAR 2022-07-07, i. k. 2022-14912
 
 5. Savivaldybės administracijos direktoriaus patvirtintais žemės sklypų formavimo ir pertvarkymo projektais:
 
@@ -1660,3 +1661,8 @@ Lietuvos Respublikos teritorijų planavimo įstatymo Nr. I-1120 2, 20 ir 23 stra
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-384](../../pakeitimai/2021/XIV-384.md), 2021-06-10, paskelbta TAR 2021-06-17, i. k. 2021-13828
 Lietuvos Respublikos teritorijų planavimo įstatymo Nr. I-1120 40 straipsnio pakeitimo įstatymas
+
+21.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1246](../../pakeitimai/2022/XIV-1246.md), 2022-06-28, paskelbta TAR 2022-07-07, i. k. 2022-14912
+Lietuvos Respublikos teritorijų planavimo įstatymo Nr. I-1120 20 straipsnio pakeitimo įstatymas
