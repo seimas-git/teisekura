@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: TAR 2014-03-31, i. k. 2014-03680
+
 LIETUVOS RESPUBLIKOS
 ĮSTATYMAS
 DĖL LIETUVOS RESPUBLIKOS VYRIAUSYBĖS IR NORVEGIJOS KARALYSTĖS VYRIAUSYBĖS SUSITARIMO DĖL NUOSPRENDŽIŲ BAUDŽIAMOSIOSE BYLOSE, KURIAIS PASKIRTOS LAISVĖS ATĖMIMO BAUSMĖS AR SU LAISVĖS ATĖMIMU SUSIJUSIOS PRIEMONĖS, PRIPAŽINIMO IR VYKDYMO RATIFIKAVIMO
@@ -15,13 +17,17 @@ Lietuvos Respublikos Seimas, vadovaudamasis Lietuvos Respublikos Konstitucijos 6
 
 1) nuteisto asmens gyvenamosios vietos apylinkės teismas;
 
-2) jeigu nuteistas asmuo atlieka bausmę Lietuvos Respublikos pataisos įstaigoje, – bausmės atlikimo vietos apylinkės teismas;
+2) jeigu nuteistas asmuo atlieka bausmę Lietuvos Respublikos laisvės atėmimo vietų įstaigoje, – bausmės atlikimo vietos apylinkės teismas;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1239](../../pakeitimai/2022/XIV-1239.md), 2022-06-28, paskelbta TAR 2022-07-15, i. k. 2022-15606
 
 3) jeigu pagal turimus duomenis neįmanoma nustatyti konkretaus kompetentingo teismo, – Vilniaus miesto apylinkės teismas.
 
 2. Lietuvos Respublikos Seimas pareiškia, kad Susitarimo 4 straipsnyje, 5 straipsnyje (išskyrus šio straipsnio 1 dalyje numatytą tolesnio susižinojimo funkciją), 6 straipsnio 4 dalyje, 13 straipsnyje (prašymo gavimo funkcija), 15 straipsnio 3 dalyje, 19 straipsnio a punkte nuosprendį vykdančiai valstybei (vykdančiajai valstybei) numatytoms funkcijoms atlikti kompetentinga institucija paskiriama Lietuvos Respublikos teisingumo ministerija.
 
-3. Lietuvos Respublikos Seimas pareiškia, kad Susitarimo 19 straipsnio f, g, h, i punktuose nuosprendį vykdančiai valstybei (vykdančiajai valstybei) numatytoms funkcijoms atlikti paskiriamas Kalėjimų departamentas prie Lietuvos Respublikos teisingumo ministerijos.
+3. Lietuvos Respublikos Seimas pareiškia, kad Susitarimo 19 straipsnio f, g, h, i punktuose nuosprendį vykdančiai valstybei (vykdančiajai valstybei) numatytoms funkcijoms atlikti paskiriama Lietuvos kalėjimų tarnyba.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1239](../../pakeitimai/2022/XIV-1239.md), 2022-06-28, paskelbta TAR 2022-07-15, i. k. 2022-15606
 
 4. Lietuvos Respublikos Seimas, vadovaudamasis Susitarimo 2 straipsniu, pareiškia, kad kai Lietuvos Respublika yra nuosprendžio vykdymą perduodanti valstybė (išduodančioji valstybė), išskyrus šio straipsnio 5 ir 6 dalyse nustatytus atvejus, kompetentingomis institucijomis paskiriami:
 
@@ -31,7 +37,9 @@ Lietuvos Respublikos Seimas, vadovaudamasis Lietuvos Respublikos Konstitucijos 6
 
 5. Lietuvos Respublikos Seimas pareiškia, kad Susitarimo 4 straipsnio 2, 3 ir 6 dalyse, 14 straipsnio 2 dalyje, 24 straipsnyje nuosprendžio vykdymą perduodančiai valstybei (išduodančiajai valstybei) numatytoms funkcijoms atlikti kompetentinga institucija paskiriama Lietuvos Respublikos teisingumo ministerija.
 
-6. Lietuvos Respublikos Seimas pareiškia, kad Susitarimo 4 straipsnio 5 dalyje, 19 straipsnio f, h, i punktuose nuosprendžio vykdymą perduodančiai valstybei (išduodančiajai valstybei) numatytoms funkcijoms atlikti paskiriamas Kalėjimų departamentas prie Lietuvos Respublikos teisingumo ministerijos. Kalėjimų departamentas prie Lietuvos Respublikos teisingumo ministerijos kartu su šio straipsnio 4 dalyje numatytomis kompetentingomis institucijomis paskiriami Susitarimo 6 straipsnio 3 dalyje nuosprendžio vykdymą perduodančiai valstybei (išduodančiajai valstybei) numatytai funkcijai atlikti.
+6. Lietuvos Respublikos Seimas pareiškia, kad Susitarimo 4 straipsnio 5 dalyje, 19 straipsnio f, h, i punktuose nuosprendžio vykdymą perduodančiai valstybei (išduodančiajai valstybei) numatytoms funkcijoms atlikti paskiriama Lietuvos kalėjimų tarnyba. Lietuvos kalėjimų tarnyba kartu su šio straipsnio 4 dalyje numatytomis kompetentingomis institucijomis paskiriamos Susitarimo 6 straipsnio 3 dalyje nuosprendžio vykdymą perduodančiai valstybei (išduodančiajai valstybei) numatytai funkcijai atlikti.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1239](../../pakeitimai/2022/XIV-1239.md), 2022-06-28, paskelbta TAR 2022-07-15, i. k. 2022-15606
 
 7. Lietuvos Respublikos Seimas pareiškia, kad:
 
@@ -42,3 +50,10 @@ Lietuvos Respublikos Seimas, vadovaudamasis Lietuvos Respublikos Konstitucijos 6
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 Respublikos Prezidentė                                                                             Dalia Grybauskaitė
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1239](../../pakeitimai/2022/XIV-1239.md), 2022-06-28, paskelbta TAR 2022-07-15, i. k. 2022-15606
+Lietuvos Respublikos įstatymo „Dėl Lietuvos Respublikos Vyriausybės ir Norvegijos Karalystės Vyriausybės susitarimo dėl nuosprendžių baudžiamosiose bylose, kuriais paskirtos laisvės atėmimo bausmės ar su laisvės atėmimu susijusios priemonės, pripažinimo ir vykdymo ratifikavimo“ Nr. XII-800 2 straipsnio pakeitimo įstatymas
