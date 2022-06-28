@@ -593,7 +593,9 @@ Straipsnio dalies pakeitimai:
 
 4) tvirtina žvalgybos institucijos struktūrinių padalinių nuostatus, žvalgybos pareigūnų ir darbuotojų pareiginius nuostatus;
 
-5) priima į tarnybą (darbą) ir atleidžia iš tarnybos (darbo) žvalgybos pareigūnus ir darbuotojus, sprendžia jų perkėlimo į kitas pareigas, siuntimo į tarnybinę komandiruotę, nušalinimo nuo pareigų ir kitus klausimus, susijusius su jų teisiniu statusu ir tarnybos (darbo) eiga;
+5) priima į tarnybą (darbą) ir atleidžia iš tarnybos (darbo) žvalgybos pareigūnus ir darbuotojus, informuoja žvalgybos pareigūnus apie jų tarnybos sąlygas, sprendžia jų perkėlimo į kitas pareigas, siuntimo į tarnybinę komandiruotę, nušalinimo nuo pareigų ir kitus klausimus, susijusius su jų teisiniu statusu ir tarnybos (darbo) eiga;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1194](../../pakeitimai/2022/XIV-1194.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15185
 
 6) žvalgybos pareigūnams suteikia tarnybinius rangus, išskyrus rangus, kuriuos suteikia Respublikos Prezidentas ar krašto apsaugos ministras;
 
@@ -1643,6 +1645,10 @@ Papildyta straipsnio dalimi:
 Papildyta straipsnio dalimi:
 [Nr. XII-2621](../../pakeitimai/2016/XII-2382.md), 2016-09-20, paskelbta TAR 2016-09-28, i. k. 2016-24162
 
+5. Žvalgybos institucijos direktoriaus nustatyta tvarka žvalgybos pareigūnai informuojami apie jų tarnybos sąlygas.
+Papildyta straipsnio dalimi:
+[Nr. XIV-1194](../../pakeitimai/2022/XIV-1194.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15185
+
 71 straipsnis. Specialiosios žvalgybos pareigūnų ir slaptųjų bendradarbių socialinės garantijos
 
 Žvalgybos pareigūnams ir slaptiesiems bendradarbiams specialiąsias socialines garantijas nustato Vyriausybė.
@@ -1803,3 +1809,8 @@ Lietuvos Respublikos žvalgybos įstatymo Nr. VIII-1861 27 straipsnio pakeitimo 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-869](../../pakeitimai/2021/XIV-869.md), 2021-12-23, paskelbta TAR 2021-12-25, i. k. 2021-26906
 Lietuvos Respublikos žvalgybos įstatymo Nr. VIII-1861 16-1, 23 straipsnių pakeitimo ir Įstatymo papildymo 22-1 straipsniu įstatymas
+
+20.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1194](../../pakeitimai/2022/XIV-1194.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15185
+Lietuvos Respublikos žvalgybos įstatymo Nr. VIII-1861 31 ir 70 straipsnių pakeitimo įstatymas
