@@ -514,7 +514,9 @@ Straipsnio dalies pakeitimai:
 
 7. Asmuo, įgijęs teisę į vienkartinę pensijų išmoką ar periodines pensijų išmokas pagal šio straipsnio 3 ir 4 dalis, gali vietoj vienkartinės pensijų išmokos ar periodinių pensijų išmokų šio įstatymo nustatyta tvarka įsigyti pensijų anuitetą.
 
-8. Šio straipsnio 3–6 dalyse nurodyti dydžiai, nuo kurių priklauso asmeniui mokėtinos pensijų išmokos rūšis, kas 5 metus indeksuojami vidutinės metinės infliacijos, apskaičiuotos pagal Lietuvos statistikos departamento skelbiamą suderintą vartotojų kainų indeksą, suminį 5 paskutinių metų rodiklį. Euro tikslumu suapvalintus naujus dydžius, pradedant 2025 metais taikomais dydžiais, ne vėliau kaip iki metų, einančių prieš taikymo metus, lapkričio 30 dienos savo interneto svetainėse paskelbia Socialinės apsaugos ir darbo ministerija ir pensijų anuitetų mokėtojas.
+8. Šio straipsnio 3–6 dalyse nurodyti dydžiai, nuo kurių priklauso asmeniui mokėtinos pensijų išmokos rūšis, kas 3 metus indeksuojami vidutinės metinės infliacijos, apskaičiuotos pagal Lietuvos statistikos departamento skelbiamą suderintą vartotojų kainų indeksą, suminį 3 paskutinių kalendorinių metų rodiklį. Euro tikslumu suapvalintus naujus dydžius, pradedant 2023 metais taikomais dydžiais, ne vėliau kaip iki metų, einančių prieš taikymo metus, lapkričio 30 dienos savo interneto svetainėse paskelbia Socialinės apsaugos ir darbo ministerija ir pensijų anuitetų mokėtojas.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1251](../../pakeitimai/2022/XIV-1251.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15193
 
 9. Pensijų anuitetų mokėtojas yra VSDF valdyba. Vienkartines ir periodines išmokas jų gavėjams moka pensijų kaupimo bendrovės.
 TAR pastaba. 29 straipsnis įsigalioja 2020 m. liepos 1 d.
@@ -1045,7 +1047,7 @@ PENSIJŲ KAUPIMO ĮMOKOS DYDŽIAI
  3
  1,5
 
-part_a45080f1492244e3adf98db2d136330a_end
+part_d8c49221dd5f42459fefab5670edb273_end
 
 Pakeitimai:
 
@@ -1180,3 +1182,8 @@ Lietuvos Respublikos pensijų kaupimo įstatymo Nr. IX-1691 14 straipsnio pakeit
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-659](../../pakeitimai/2021/XIV-659.md), 2021-11-18, paskelbta TAR 2021-11-25, i. k. 2021-24261
 Lietuvos Respublikos pensijų kaupimo įstatymo Nr. IX-1691 33 ir 35-6 straipsnių pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1251](../../pakeitimai/2022/XIV-1251.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15193
+Lietuvos Respublikos pensijų kaupimo įstatymo Nr. IX-1691 29 straipsnio pakeitimo įstatymas
