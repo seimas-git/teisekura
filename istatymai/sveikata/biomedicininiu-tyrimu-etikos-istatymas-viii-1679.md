@@ -216,7 +216,9 @@ Straipsnio punkto pakeitimai:
 
 6) sveikatos priežiūros įstaigų, kuriose atliekamas biomedicininis tyrimas, darbuotojai, pavaldūs tyrėjui;
 
-7) įkalinimo įstaigose ar kitose laisvės atėmimo vietose esantys asmenys.
+7) laisvės atėmimo vietų įstaigoje ir laikinojo sulaikymo vietose esantys asmenys.
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1216](../../pakeitimai/2022/XIV-1216.md), 2022-06-28, paskelbta TAR 2022-07-15, i. k. 2022-15581
 
 2. Lietuvos bioetikos komitetas ar regioninis biomedicininių tyrimų etikos komitetas, vertindamas dokumentus dėl leidimo atlikti biomedicininį tyrimą išdavimo, pažeidžiamais asmenimis gali pripažinti ir kitas asmenų grupes.
 Straipsnio dalies pakeitimai:
@@ -870,5 +872,10 @@ Lietuvos Respublikos biomedicininių tyrimų etikos įstatymo Nr. VIII-1679 1, 2
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1064](../../pakeitimai/2022/XIV-1064.md), 2022-04-28, paskelbta TAR 2022-05-06, i. k. 2022-09674
 Lietuvos Respublikos biomedicininių tyrimų etikos įstatymo Nr. VIII-1679 1, 2, 6, 7, 11, 12, 20, 21, 22, 24-1, 24-2 straipsnių ir priedo pakeitimo įstatymas
+
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1216](../../pakeitimai/2022/XIV-1216.md), 2022-06-28, paskelbta TAR 2022-07-15, i. k. 2022-15581
+Lietuvos Respublikos biomedicininių tyrimų etikos įstatymo Nr. VIII-1679 6 straipsnio pakeitimo įstatymas
 
 part_4b8b2e7bd9904401a7e1cf9ad664ef38_end
