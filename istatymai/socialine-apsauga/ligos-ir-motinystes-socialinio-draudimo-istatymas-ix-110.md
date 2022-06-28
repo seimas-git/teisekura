@@ -1075,3 +1075,8 @@ Lietuvos Respublikos ligos ir motinystės socialinio draudimo įstatymo Nr. IX-1
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1176](../../pakeitimai/2022/XIV-752--2022-07-01.md), 2022-06-27, paskelbta TAR 2022-06-28, i. k. 2022-13892
 Lietuvos Respublikos ligos ir motinystės socialinio draudimo įstatymo Nr. IX-110 3 ir 4 straipsnių pakeitimo įstatymas
+
+29.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1191](../../pakeitimai/2022/XIV-1191.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15182
+Lietuvos Respublikos ligos ir motinystės socialinio draudimo įstatymo Nr. IX-110 2, 4, 6, 8, 9, 10, 11, 11-1, 14, 16, 22, 23 ir 30 straipsnių pakeitimo įstatymo Nr. XIV-752 pavadinimo, 14 straipsnio pakeitimo ir 11 straipsnio pripažinimo netekusiu galios įstatymas
