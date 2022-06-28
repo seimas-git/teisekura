@@ -1057,7 +1057,9 @@ SANITARINĖS APSAUGOS ZONOS IR JOSE TAIKOMOS SPECIALIOSIOS ŽEMĖS NAUDOJIMO SĄ
 
 Atsižvelgiant į planuojamą ir (ar) vykdomą ūkinę veiklą, nustatomos šios sanitarinės apsaugos zonos:
 
-1) gamybinių objektų – objektų, kuriuose vykdoma gamybinė veikla, susijusi su prekių ir gaminių (vartojimo prekių, tarpinių produktų arba gamybos priemonių) gamyba, išskyrus branduolinės energetikos objektus;
+1) gamybinių objektų – objektų, kuriuose vykdoma gamybinė veikla, susijusi su prekių ir gaminių (vartojimo prekių, tarpinių produktų arba gamybos priemonių) gamyba, išskyrus branduolinės energetikos objektus ir vėjo elektrines;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1245](../../pakeitimai/2022/XIV-1245.md), 2022-06-28, paskelbta TAR 2022-07-07, i. k. 2022-14929
 
 2) komunalinių objektų – objektų, kuriuose vykdoma ūkinė veikla, susijusi su nuotekų ir atliekų tvarkymu, žmonių palaikų laidojimu ir kremavimu, išskyrus branduolinės energetikos objektus;
 
@@ -1482,7 +1484,9 @@ c) įveisti miško plotus, nenumatytus savivaldybių teritorijų miškų išdės
 
 d) atlikti tiesioginius žemės gelmių geologinius tyrimus;
 
-14) įrengti saulės šviesos energijos elektrines ant pastatų, kurie yra kultūros paveldo objektai, stogų ir (ar) fasadų;
+14) neteko galios nuo 2022-07-08;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1245](../../pakeitimai/2022/XIV-1245.md), 2022-06-28, paskelbta TAR 2022-07-07, i. k. 2022-14929
 
 15) įrengti išorinę reklamą:
 
@@ -1937,7 +1941,9 @@ c) įveisti miško plotus, nenumatytus savivaldybių teritorijų miškų išdės
 
 d) atlikti tiesioginius žemės gelmių geologinius tyrimus;
 
-12) įrengti saulės šviesos energijos elektrines ant pastatų, kurie yra kultūros paveldo objektai, stogų ir (ar) fasadų;
+12) neteko galios nuo 2022-07-08;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1245](../../pakeitimai/2022/XIV-1245.md), 2022-06-28, paskelbta TAR 2022-07-07, i. k. 2022-14929
 
 13) įrengti išorinę reklamą kaimuose ir viensėdžiuose, nesusijusią su gamtos ir kultūros vertybėmis, lankomais objektais. Šiems leidžiamiems darbams vykdyti turi būti gautas už valstybinio parko apsaugą atsakingos institucijos pritarimas šio straipsnio 4 dalyje nurodyta tvarka;
 
@@ -2085,7 +2091,9 @@ c) įveisti miško plotus, nenumatytus savivaldybių teritorijų miškų išdės
 
 d) atlikti tiesioginius žemės gelmių geologinius tyrimus;
 
-12) įrengti saulės šviesos energijos elektrines ant pastatų, kurie yra kultūros paveldo objektai, stogų ir (ar) fasadų;
+12) neteko galios nuo 2022-07-08;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1245](../../pakeitimai/2022/XIV-1245.md), 2022-06-28, paskelbta TAR 2022-07-07, i. k. 2022-14929
 
 13) įrengti išorinę reklamą kaimuose ir viensėdžiuose, nesusijusią su gamtos ir kultūros vertybėmis, lankomais objektais. Šiems leidžiamiems darbams vykdyti turi būti gautas už biosferos rezervato apsaugą atsakingos institucijos pritarimas šio straipsnio 4 dalyje nurodyta tvarka;
 
@@ -3437,7 +3445,7 @@ Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 Respublikos Prezidentė                                                                                       Dalia Grybauskaitė
 
-part_81842afe7dbc48ed88c9852331502eee_end
+part_d83237996329494486d1c04dfbbb0a0e_end
 part_1f58dedaf4fc46b7b2cd42537b54ea02_end
 
 Lietuvos Respublikos specialiųjų žemės
@@ -3982,10 +3990,10 @@ Gamybinių objektų sanitarinės apsaugos zonų dydIS
  31.0, 31.03
  100
 
- 48. 48.1.     48.2.   48.3. 48.4.
- Elektros gamyba, garo tiekimas ir oro kondicionavimas: katilinių, šiluminių elektrinių, kogeneracinių elektrinių, kurių suminė vardinė (nominali) įrenginių šiluminė galia yra 50 MW ir didesnė; vėjo elektrinės, kurių įrengtoji galia nuo 30 kW iki 300 kW;  vėjo elektrinės, kurių įrengtoji galia nuo 300 kW iki 2 MW; vėjo elektrinės, kurių įrengtoji galia 2 MW ir didesnė
+ 48.
+ Elektros gamyba, garo tiekimas ir oro kondicionavimas: katilinių, šiluminių elektrinių, kogeneracinių elektrinių, kurių suminė vardinė (nominali) įrenginių šiluminė galia yra 50 MW ir didesnė
  35.11, 35.3
-   100     200   315 440
+ 100
 
  49.
  Dujų gamyba:
@@ -4026,8 +4034,9 @@ Gamybinių objektų sanitarinės apsaugos zonų dydIS
 
 Priedo pakeitimai:
 [Nr. XIII-3264](../../pakeitimai/2020/XIII-3264.md), 2020-06-30, paskelbta TAR 2020-07-15, i. k. 2020-15776
+[Nr. XIV-1245](../../pakeitimai/2022/XIV-1245.md), 2022-06-28, paskelbta TAR 2022-07-07, i. k. 2022-14929
 
-part_d53bb9ff9533402b97aa99b10592a35c_end
+part_06b2b85e6f84416d9942193e30bd5b7d_end
 
 Lietuvos Respublikos specialiųjų
 žemės naudojimo sąlygų įstatymo
@@ -4211,3 +4220,8 @@ Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatymo Nr. XIII
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-643](../../pakeitimai/2021/XIV-643.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24263
 Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatymo Nr. XIII-2166 44, 45, 46, 77, 83 straipsnių ir III skyriaus vienuoliktojo skirsnio pavadinimo pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1245](../../pakeitimai/2022/XIV-1245.md), 2022-06-28, paskelbta TAR 2022-07-07, i. k. 2022-14929
+Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatymo Nr. XIII-2166 50, 69, 84, 86 straipsnių ir 2 priedo pakeitimo įstatymas
