@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: TAR 2020-06-29, i. k. 2020-14343
+
 LIETUVOS RESPUBLIKOS
 ORGANIZUOTO NUSIKALSTAMUMO PREVENCIJOS
 ĮSTATYMAS
@@ -66,7 +68,9 @@ Organizuoto nusikalstamumo prevencijos uždaviniai yra:
 
 4) bendradarbiauja su kitomis valstybės institucijomis ir įstaigomis, užsienio valstybių teisėsaugos ir žvalgybinio pobūdžio veiklą vykdančiomis institucijomis, Europos Sąjungos institucijomis ir tarptautinėmis organizacijomis.
 
-5. Finansinių nusikaltimų tyrimo tarnyba prie Lietuvos Respublikos vidaus reikalų ministerijos, Kalėjimų departamentas prie Lietuvos Respublikos teisingumo ministerijos, Muitinės departamentas prie Lietuvos Respublikos finansų ministerijos, Specialiųjų tyrimų tarnyba, Valstybės sienos apsaugos tarnyba prie Lietuvos Respublikos vidaus reikalų ministerijos, Antrasis operatyvinių tarnybų departamentas prie Lietuvos Respublikos krašto apsaugos ministerijos, Valstybės saugumo departamentas pagal kompetenciją dalyvauja įgyvendinant organizuoto nusikalstamumo prevenciją, t. y.:
+5. Finansinių nusikaltimų tyrimo tarnyba prie Lietuvos Respublikos vidaus reikalų ministerijos, Lietuvos kalėjimų tarnyba, Muitinės departamentas prie Lietuvos Respublikos finansų ministerijos, Lietuvos Respublikos specialiųjų tyrimų tarnyba, Valstybės sienos apsaugos tarnyba prie Lietuvos Respublikos vidaus reikalų ministerijos, Antrasis operatyvinių tarnybų departamentas prie Krašto apsaugos ministerijos, Lietuvos Respublikos valstybės saugumo departamentas pagal kompetenciją dalyvauja įgyvendinant organizuoto nusikalstamumo prevenciją, t. y.:
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1209](../../pakeitimai/2022/XIV-1209.md), 2022-06-28, paskelbta TAR 2022-07-15, i. k. 2022-15573
 
 1) analizuoja ir vertina organizuoto nusikalstamumo priežastis ir sąlygas, teikia duomenis Policijos departamentui dėl organizuotos nusikalstamos grupės ir jos narių įtraukimo į Sąrašą;
 
@@ -322,3 +326,10 @@ BAIGIAMOSIOS NUOSTATOS
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 Respublikos Prezidentas                                                                                          Gitanas Nausėda
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1209](../../pakeitimai/2022/XIV-1209.md), 2022-06-28, paskelbta TAR 2022-07-15, i. k. 2022-15573
+Lietuvos Respublikos organizuoto nusikalstamumo prevencijos įstatymo Nr. XIII-3068 4 straipsnio pakeitimo įstatymas
