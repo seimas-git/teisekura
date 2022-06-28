@@ -335,7 +335,9 @@ Straipsnio dalies pakeitimai:
 
 2) teikti pagalbą nusikaltimų aukoms ir (arba) smurtą artimoje aplinkoje patyrusiems asmenims;
 
-3) užtikrinti neįgaliųjų ar kitų socialinę atskirtį patiriančių asmenų grupių (prekybos žmonėmis aukų, asmenų, turinčių psichikos ir elgesio sutrikimų dėl psichoaktyviųjų medžiagų vartojimo, nuteistųjų ir asmenų, paleistų iš laisvės atėmimo vietų, bei kitoms socialinę atskirtį patiriančių asmenų grupėms priklausančių asmenų) ir užsieniečių socialinę integraciją;
+3) užtikrinti neįgaliųjų ar kitų socialinę atskirtį patiriančių asmenų grupių (prekybos žmonėmis aukų, asmenų, turinčių psichikos ir elgesio sutrikimų dėl psichoaktyviųjų medžiagų vartojimo, nuteistųjų ir asmenų, paleistų iš laisvės atėmimo vietų įstaigos, bei kitoms socialinę atskirtį patiriančių asmenų grupėms priklausančių asmenų) ir užsieniečių socialinę integraciją;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1235](../../pakeitimai/2022/XIV-1235.md), 2022-06-28, paskelbta TAR 2022-07-15, i. k. 2022-15601
 
 4) teikti pagalbą ir (arba) socialines paslaugas asmenims, dėl amžiaus, neįgalumo ar kitų socialinių problemų negalintiems pasirūpinti savo asmeniniu gyvenimu ir dalyvauti visuomenės gyvenime ar patiriantiems skurdą ir socialinę atskirtį;
 
@@ -1200,4 +1202,9 @@ Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir dis
 21.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1683](../../pakeitimai/2022/XIV-1683.md), 2022-12-15, paskelbta TAR 2022-12-30, i. k. 2022-27545
+Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatymo Nr. VIII-729 14 straipsnio pakeitimo įstatymas
+
+22.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1235](../../pakeitimai/2022/XIV-1235.md), 2022-06-28, paskelbta TAR 2022-07-15, i. k. 2022-15601
 Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatymo Nr. VIII-729 14 straipsnio pakeitimo įstatymas
