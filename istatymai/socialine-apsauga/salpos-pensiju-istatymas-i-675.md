@@ -342,7 +342,9 @@ Straipsnio dalies pakeitimai:
 
 1) kuriems paskirta kardomoji priemonė – suėmimas;
 
-2) atliekantiems laisvės atėmimo bausmes laisvės atėmimo bausmę vykdančiose pataisos įstaigose, išskyrus atviras kolonijas ir pataisos įstaigų ar kardomojo kalinimo vietų specialiuosius padalinius (pusiaukelės namus);
+2) atliekantiems laisvės atėmimo bausmes uždaro ir pusiau atviro tipo bausmės atlikimo vietose;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1225](../../pakeitimai/2022/XIV-1225.md), 2022-06-28, paskelbta TAR 2022-07-15, i. k. 2022-15591
 
 3) kuriems paskirtos Lietuvos Respublikos baudžiamajame kodekse nustatytos priverčiamosios medicinos priemonės stacionarinio stebėjimo bendro, sustiprinto ar griežto stebėjimo sąlygomis specializuotose psichikos sveikatos priežiūros įstaigose ar auklėjamojo poveikio priemonė – atidavimas į specialią auklėjimo įstaigą.
 
@@ -756,5 +758,10 @@ Lietuvos Respublikos šalpos pensijų įstatymo Nr. I-675 1 straipsnio ir priedo
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1365](../../pakeitimai/2022/XIV-1365.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15460
 Lietuvos Respublikos šalpos pensijų įstatymo Nr. I-675 15 ir 16 straipsnių pakeitimo įstatymas
+
+33.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1225](../../pakeitimai/2022/XIV-1225.md), 2022-06-28, paskelbta TAR 2022-07-15, i. k. 2022-15591
+Lietuvos Respublikos šalpos pensijų įstatymo Nr. I-675 15 straipsnio pakeitimo įstatymas
 
 part_fd31069eae57422fb111ef0cb533d002_end
