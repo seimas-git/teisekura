@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: TAR 2021-07-02, i. k. 2021-15163
+
 LIETUVOS RESPUBLIKOS
 NESĄŽININGOS PREKYBOS PRAKTIKOS ŽEMĖS ŪKIO IR MAISTO PRODUKTŲ TIEKIMO GRANDINĖJE DRAUDIMO
 ĮSTATYMAS
@@ -534,7 +536,9 @@ c) kai tiekėjui vėluojama sumokėti daugiau kaip 60 kalendorinių dienų nuo n
 
 12. Motyvuotu pažeidėjo prašymu Agentūra turi teisę baudos ar jos dalies sumokėjimą atidėti iki 6 mėnesių, jeigu pažeidėjas sumokėti baudos laiku negali dėl objektyvių priežasčių.
 
-13. Vyriausybė patvirtina baudų už šio įstatymo pažeidimus skyrimo tvarkos aprašą.
+13. Vyriausybė patvirtina baudų už šio įstatymo pažeidimus apskaičiavimo ir skyrimo tvarkos aprašą.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1183](../../pakeitimai/2022/XIV-1183.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15165
 
 14. Agentūros sprendimas dėl baudos skyrimo yra vykdomasis dokumentas, vykdomas Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka.
 
@@ -577,7 +581,7 @@ Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 Respublikos Prezidentas                                                                                          Gitanas Nausėda
 
 part_9819f34d9b494d98bfc776be8ce35dde_end
-part_6b6903b7516a48b3b432431f56563dc4_end
+part_afd6956235a64ab498923f35035b247a_end
 
 Lietuvos Respublikos
 nesąžiningos prekybos praktikos
@@ -588,3 +592,10 @@ priedas
 ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
 1. 2019 m. balandžio 17 d. Europos Parlamento ir Tarybos direktyva (ES) 2019/633 dėl įmonių vienų kitoms taikomos nesąžiningos prekybos praktikos žemės ūkio ir maisto produktų tiekimo grandinėje.
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1183](../../pakeitimai/2022/XIV-1183.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15165
+Lietuvos Respublikos nesąžiningos prekybos praktikos žemės ūkio ir maisto produktų tiekimo grandinėje draudimo įstatymo Nr. XIV-409 21 straipsnio pakeitimo įstatymas
