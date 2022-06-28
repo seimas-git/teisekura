@@ -270,7 +270,9 @@ Straipsnio dalies pakeitimai:
 
 1. Savivaldybės patikėjimo teise valdo, naudoja ir disponuoja:
 
-1) valstybės turtu, kuris pagal Lietuvos Respublikos valstybės turto perdavimo savivaldybių nuosavybėn įstatymą priskirtas savivaldybių nuosavybei, bet dar neperduotas jų nuosavybėn. Jeigu savivaldybės atsisako perimti nuosavybėn joms perduodamą valstybės turtą, Vyriausybės nutarimu šis turtas gali būti perduotas valstybės institucijoms, valstybės įmonėms, įstaigoms ir organizacijoms;
+1) valstybės turtu, kuris pagal Lietuvos Respublikos valstybės turto perėmimo savivaldybių nuosavybėn įstatymą priskirtas savivaldybių nuosavybei, bet dar neperimtas jų nuosavybėn. Jeigu valstybės turtas, priskirtas savivaldybių nuosavybei, nenaudojamas savivaldybės funkcijoms atlikti ir (arba) savivaldybė atsisako jį perimti savo nuosavybėn, vadovaujantis Vyriausybės nustatyta tvarka šis turtas gali būti perduotas patikėjimo teise valdyti, naudoti ir juo disponuoti centralizuotai valdomo valstybės turto valdytojui, valstybės institucijoms, valstybės įmonėms, įstaigoms ir organizacijoms;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1253](../../pakeitimai/2022/XIV-1253.md), 2022-06-28, paskelbta TAR 2022-07-07, i. k. 2022-14920
 
 2) valstybės turtu, kuris Vyriausybės nutarimais savivaldybėms perduodamas valstybinėms (valstybės perduotoms savivaldybėms) funkcijoms įgyvendinti.
 
@@ -1159,3 +1161,8 @@ Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir dis
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3360](../../pakeitimai/2020/XIII-3360.md), 2020-11-05, paskelbta TAR 2020-11-12, i. k. 2020-23807
 Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatymo Nr. VIII-729 15 straipsnio pakeitimo įstatymas
+
+18.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1253](../../pakeitimai/2022/XIV-1253.md), 2022-06-28, paskelbta TAR 2022-07-07, i. k. 2022-14920
+Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatymo Nr. VIII-729 11 straipsnio pakeitimo įstatymas
