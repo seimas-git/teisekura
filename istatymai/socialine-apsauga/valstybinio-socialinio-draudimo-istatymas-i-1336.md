@@ -341,9 +341,10 @@ Straipsnio pakeitimai:
 
 2) pašalpos, kurią apdraustajam asmeniui mirus draudėjas išmoka jo sutuoktiniui, vaikams (įvaikiams) arba tėvams (įtėviams);
 
-3) išmokų už buto nuomą, elektros, šiluminę energiją, karštą ir šaltą vandenį, komunalines ir ryšių paslaugas, asmeninio transporto naudojimą, darbuotojų maitinimą ir išmokų, skirtų kompensuoti išlaidas darbuotojams, kurių darbas atliekamas kelionėje, lauko sąlygomis, susijęs su važiavimu arba yra kilnojamojo pobūdžio, mokamų įstatymuose nustatyto dydžio ir nustatytais atvejais;
+3) įstatymuose nustatyto dydžio ir nustatytais atvejais mokamų išmokų už buto nuomą, elektros, šiluminę energiją, karštą ir šaltą vandenį, komunalines ir ryšių paslaugas, asmeninio transporto naudojimą, darbuotojų maitinimą ir išmokų, skirtų darbuotojų, kurių darbas atliekamas kelionėje, susijęs su važiavimu, išlaidoms kompensuoti;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-139](../../pakeitimai/2016/XII-2280.md), 2016-12-20, paskelbta TAR 2016-12-29, i. k. 2016-29843
+[Nr. XIV-1188](../../pakeitimai/2022/XIV-1188.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15175
 
 4) išmokų, skirtų komandiruočių išlaidoms atlyginti, neapmokestinamų gyventojų pajamų mokesčiu, ir komandiruočių išlaidų už asmenis, vykstančius į užsienį tarnybiniais reikalais, kai apmokamas tik vykimas ir grįžimas (iš jų vizos įforminimas, draudimas ligos atveju ir kitos būtinosios išlaidos, susijusios su valstybių sienų kirtimu), mokamų teisės aktuose nustatyto dydžio ir nustatytais atvejais;
 
@@ -2084,3 +2085,8 @@ Lietuvos Respublikos valstybinio socialinio draudimo įstatymo Nr. I-1336 6 ir 1
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1302](../../pakeitimai/2022/XIV-1302.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15629
 Lietuvos Respublikos valstybinio socialinio draudimo įstatymo Nr. I-1336 2 straipsnio pakeitimo įstatymas
+
+49.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1188](../../pakeitimai/2022/XIV-1188.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15175
+Lietuvos Respublikos valstybinio socialinio draudimo įstatymo Nr. I-1336 11 straipsnio pakeitimo įstatymas
