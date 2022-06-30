@@ -8701,7 +8701,9 @@ Straipsnio pakeitimai:
 
 2. Svetimo daikto hipoteka gali būti atlygintina.
 
-3. Svetimo daikto hipotekos atveju kreditorius neturi teisės perleisti reikalavimo teisės trečiajam asmeniui be įkeisto turto savininko sutikimo.
+3. Svetimo daikto hipotekos atveju kreditorius neturi teisės perleisti reikalavimo teisės trečiajam asmeniui be įkeisto turto savininko sutikimo, išskyrus kituose Lietuvos Respublikos įstatymuose nustatytus atvejus.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1330](../pakeitimai/2022/XIV-1330.md), 2022-06-30, paskelbta TAR 2022-07-13, i. k. 2022-15395
 
  Straipsnio pakeitimai:
 [Nr. XI-1842](../pakeitimai/2011/XI-1842.md), 2011-12-22, Žin., 2012, Nr. 6-178 (2012-01-10)
@@ -11005,6 +11007,10 @@ KREDITORIAUS INTERESŲ GYNIMAS
 4. Sandorio pripažinimas negaliojančiu sukelia teisines pasekmes tik ieškinį dėl sandorio pripažinimo negaliojančiu pareiškusiam kreditoriui ir tik tiek, kiek būtina kreditoriaus teisių pažeidimui pašalinti.
 
 5. Sandorio pripažinimas negaliojančiu neturi įtakos sąžiningų trečiųjų asmenų teisėms į turtą, kuris buvo pripažinto negaliojančiu sandorio objektas.
+
+6. Kreditorius neturi teisės ginčyti skolininko sudarytų sandorių su patikėtiniu pagal Lietuvos Respublikos pakeitimo vertybiniais popieriais ir padengtųjų obligacijų įstatymo nuostatas.
+Papildyta straipsnio dalimi:
+[Nr. XIV-1330](../pakeitimai/2022/XIV-1330.md), 2022-06-30, paskelbta TAR 2022-07-13, i. k. 2022-15395
 
 6.67 straipsnis. Nesąžiningumo prezumpcija
 
@@ -19917,6 +19923,10 @@ Turto patikėjimas
 
 2. Turto perdavimas kitam asmeniui patikėjimo teise nepakeičia turto nuosavybės teisės. Perduoto turto savininku ir toliau lieka patikėtojas.
 
+3. Investuotojų į vertybinius popierius patikėtinio reikalavimus gali nustatyti kiti Lietuvos Respublikos įstatymai.
+Papildyta straipsnio dalimi:
+[Nr. XIV-1330](../pakeitimai/2022/XIV-1330.md), 2022-06-30, paskelbta TAR 2022-07-13, i. k. 2022-15395
+
 6.954 straipsnis. Turto patikėjimo teisės turinys
 
 1. Turto patikėjimo teisės turinį nustato šio kodekso 4.106 straipsnis.
@@ -19975,7 +19985,9 @@ Patikėjimo teisės steigėju (patikėtoju) gali būti turto savininkas arba kit
 
 1. Turtas, perduotas patikėtiniui patikėjimo teise, turi būti atskirtas nuo patikėtojo ir patikėtinio turto. Patikėtinis privalo sudaryti ir tvarkyti jam perduoto turto apskaitą (balansą), o atsiskaitymams atlikti turi atidaryti atskirą banko sąskaitą.
 
-2. Išieškoti pagal patikėtojo kreditorių ieškinius iš turto, perduoto patikėjimo teise, draudžiama, išskyrus atvejus, kai patikėtojui iškeliama bankroto byla ar jis tampa nemokus. Iškėlus patikėtojui bankroto bylą ar jam tapus nemokiam, turto patikėjimo teisė baigiasi, o turtas turi būti grąžintas patikėtojui.
+2. Išieškoti pagal patikėtojo kreditorių ieškinius iš turto, perduoto patikėjimo teise, draudžiama, išskyrus atvejus, kai patikėtojui iškeliama bankroto byla ar jis tampa nemokus. Iškėlus patikėtojui bankroto bylą ar jam tapus nemokiam, turto patikėjimo teisė baigiasi, o turtas turi būti grąžintas patikėtojui, išskyrus kituose Lietuvos Respublikos įstatymuose nustatytus atvejus.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1330](../pakeitimai/2022/XIV-1330.md), 2022-06-30, paskelbta TAR 2022-07-13, i. k. 2022-15395
 
 6.962 straipsnis. Įkeisto turto perdavimas patikėjimo teise
 
@@ -20039,7 +20051,10 @@ Straipsnio punkto pakeitimai:
 
 6.968 straipsnis. Turto patikėjimo teisės ypatumai
 
-Įstatymai gali nustatyti turto patikėjimo teisės ypatumus, kai patikėtinis yra valstybės arba savivaldybės įmonės, įstaigos ar organizacijos, taip pat kai turto patikėjimo teisė atsiranda ne sutarties, o kitais pagrindais.
+Įstatymai gali nustatyti turto patikėjimo teisės ypatumus, kai patikėjimo teise perduodamas valstybės ar savivaldybės turtas, taip pat kai turto patikėjimo teisė atsiranda ne sutarties, o kitais pagrindais ir kitais atvejais.
+
+Straipsnio pakeitimai:
+[Nr. XIV-1330](../pakeitimai/2022/XIV-1330.md), 2022-06-30, paskelbta TAR 2022-07-13, i. k. 2022-15395
 
 LI skyrius
 JUNGTINĖ VEIKLA (partnerystė)
@@ -21053,3 +21068,8 @@ Lietuvos Respublikos civilinio kodekso 2.137, 2.138, 2.138-1, 2.143, 2.144, 2.14
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1357](../pakeitimai/2022/XIV-1357.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15452
 Lietuvos Respublikos civilinio kodekso 2.24 straipsnio pakeitimo įstatymas
+
+62.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1330](../pakeitimai/2022/XIV-1330.md), 2022-06-30, paskelbta TAR 2022-07-13, i. k. 2022-15395
+Lietuvos Respublikos civilinio kodekso 4.181, 6.66, 6.953, 6.961 ir 6.968 straipsnių pakeitimo įstatymas
