@@ -548,7 +548,7 @@ ELEKTRONINIŲ CIGAREČIŲ, ELEKTRONINIŲ CIGAREČIŲ PILDYKLIŲ, RŪKOMŲJŲ ŽO
 
 3. Gaminant skystį naudojamos tik labai grynos sudedamosios dalys. Kitų medžiagų negu gaminio (pagal gaminio prekių ženklą ir rūšį) sudedamųjų dalių ir jį vartojant susidarančių išsiskiriančių medžiagų skystyje gali būti tik toks kiekis, kurio technologiškai negalima išvengti gamybos metu.
 
-4. Draudžiama pateikti rinkai elektronines cigaretes ir elektroninių cigarečių pildykles, jeigu skystyje yra šių priedų:
+4. Draudžiama pateikti rinkai elektronines cigaretes ir elektroninių cigarečių pildykles su skysčiu, pritaikytu elektroninėms cigaretėms pildyti, jeigu šiame skystyje yra šių priedų:
 
 1) vitaminų arba kitų priedų, kurie sudaro įspūdį, kad elektroninės cigaretės ir elektroninių cigarečių pildyklės yra naudingos ar mažiau kenksmingos sveikatai;
 
@@ -556,7 +556,12 @@ ELEKTRONINIŲ CIGAREČIŲ, ELEKTRONINIŲ CIGAREČIŲ PILDYKLIŲ, RŪKOMŲJŲ ŽO
 
 3) priedų, nudažančių išsiskiriančias medžiagas;
 
-4) priedų, kurie nesudeginto pavidalo turi KMR savybių.
+4) priedų, kurie nesudeginto pavidalo turi KMR savybių;
+
+5) kvapiųjų medžiagų, išskyrus tabako kvapą ir (ar) skonį.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIV-909](../../pakeitimai/2022/XIV-909.md), 2022-01-18, paskelbta TAR 2022-01-28, i. k. 2022-01408
 
 Straipsnio pakeitimai:
 [Nr. XIV-295](../../pakeitimai/2021/XIV-295.md), 2021-05-13, paskelbta TAR 2021-05-27, i. k. 2021-11763
@@ -1764,3 +1769,8 @@ Lietuvos Respublikos tabako, tabako gaminių ir su jais susijusių gaminių kont
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-582](../../pakeitimai/2021/XIV-295--2022-05-01.md), 2021-10-14, paskelbta TAR 2021-10-28, i. k. 2021-22388
 Lietuvos Respublikos tabako, tabako gaminių ir su jais susijusių gaminių kontrolės įstatymo Nr. I-1143 1, 2, 3, 9-1, 10, 11, 12, 14, 25, 26 straipsnių ir II skyriaus pavadinimo, II skyriaus pirmojo skirsnio pavadinimo, IV skyriaus pavadinimo pakeitimo įstatymas
+
+23.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-909](../../pakeitimai/2022/XIV-909.md), 2022-01-18, paskelbta TAR 2022-01-28, i. k. 2022-01408
+Lietuvos Respublikos tabako, tabako gaminių ir su jais susijusių gaminių kontrolės įstatymo Nr. I-1143 9-2 straipsnio pakeitimo įstatymas
