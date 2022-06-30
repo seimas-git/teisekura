@@ -136,6 +136,10 @@ c) turi administraciją, valdymo ar priežiūros organą, kurio daugiau kaip pus
 
 3) šios dalies 1 ir (arba) 2 punktuose nurodytų viešųjų ar privačiųjų juridinių asmenų asociacija.
 
+251. Pirkimų specialisto pažymėjimas – dokumentas, patvirtinantis asmens turimas nustatyto turinio viešųjų pirkimų žinias.
+Papildyta straipsnio dalimi:
+[Nr. XIV-545](../../pakeitimai/2021/XIV-545.md), 2021-09-30, paskelbta TAR 2021-10-15, i. k. 2021-21632
+
 26. Prekių viešojo pirkimo–pardavimo sutartis (toliau – prekių pirkimo sutartis) – viešojo pirkimo–pardavimo sutartis, kurios dalykas yra prekės (prekių pirkimas, nuoma, finansinė nuoma (lizingas), pirkimas išsimokėtinai, numatant jas įsigyti ar to nenumatant), taip pat įsigyjamų prekių pristatymo, montavimo, diegimo ir kitos jų parengimo naudoti paslaugos, jeigu šios paslaugos tik papildo prekių tiekimą.
 
 27. Preliminarioji viešojo pirkimo–pardavimo sutartis (toliau – preliminarioji sutartis) – vienos ar kelių perkančiųjų organizacijų ir vieno ar kelių tiekėjų sudaryta sutartis, kurios tikslas – nustatyti sąlygas, įskaitant kainą ir, kur to reikia, numatomą kiekį, taikomas viešojo pirkimo–pardavimo sutartims, kurios bus sudarytos per tam tikrą nurodytą laikotarpį.
@@ -2743,7 +2747,6 @@ Papildyta straipsnio dalimi:
 5. Viešųjų pirkimų tarnyba priima sprendimus savarankiškai ir nešališkai.
 
 6. Asmenys už šio įstatymo 95 straipsnio 6 dalyje nurodytą žinių patikrinimo atlikimą, pirkimų specialisto pažymėjimo išdavimą, jo galiojimo pratęsimą sumoka Lietuvos Respublikos Vyriausybės nustatyto dydžio valstybės rinkliavą.
-TAR pastaba. 6 dalis įsigalioja 2022-07-01.
 
 Straipsnio pakeitimai:
 [Nr. XIV-545](../../pakeitimai/2021/XIV-545.md), 2021-09-30, paskelbta TAR 2021-10-15, i. k. 2021-21632
@@ -2800,6 +2803,10 @@ Straipsnio pakeitimai:
 4) teikia metodinę pagalbą, rengia rekomendacijas ir gaires šio įstatymo taikymo ir įgyvendinimo, taip pat pirkimų planavimo ir jų atlikimo klausimais, moko perkančiąsias organizacijas ir organizuoja jų mokymą, neatlygintinai konsultuoja perkančiąsias organizacijas ir tiekėjus šio įstatymo taikymo klausimais;
 
 41) nustato pirkimų specialisto žinių patikrinimo turinio reikalavimus ir juos skelbia savo interneto svetainėje;
+Papildyta straipsnio punktu:
+[Nr. XIV-545](../../pakeitimai/2021/XIV-545.md), 2021-09-30, paskelbta TAR 2021-10-15, i. k. 2021-21632
+
+42) atlieka žinių patikrinimą pirkimų specialisto pažymėjimui gauti;
 Papildyta straipsnio punktu:
 [Nr. XIV-545](../../pakeitimai/2021/XIV-545.md), 2021-09-30, paskelbta TAR 2021-10-15, i. k. 2021-21632
 
@@ -2870,6 +2877,10 @@ Straipsnio dalies pakeitimai:
 [Nr. XIII-2158](../../pakeitimai/2019/XIII-2158.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09411
 
 5. Viešųjų pirkimų tarnyba nenagrinėja skundų ir pranešimų dėl galimų pirkimų ar pirkimo sutarčių vykdymo pažeidimų. Šiuose skunduose ir pranešimuose pateikta informacija naudojama viešųjų pirkimų analizei, kurios rezultatų pagrindu gali būti pradėtas perkančiosios organizacijos veiklos patikrinimas, vadovaujantis šio straipsnio 2 dalies 5 punktu.
+
+6. Šio straipsnio 1 dalies 42 punkte nurodytas žinių patikrinimas atliekamas, pirkimų specialisto pažymėjimas išduodamas, pažymėjimo galiojimo terminas pratęsiamas Viešųjų pirkimų tarnybos nustatyta tvarka. Asmuo, siekiantis gauti pirkimų specialisto pažymėjimą arba pratęsti jo galiojimą, turi Viešųjų pirkimų tarnybos nustatyta tvarka registruotis Viešųjų pirkimų tarnyboje pirkimų specialisto žinioms patikrinti, pasirinkdamas žinių patikrinimo datą ir laiką 20 darbo dienų nuo registracijos dienos laikotarpiu. Jeigu asmens žinios įvertinamos teigiamai, Viešųjų pirkimų tarnyba ne vėliau kaip per 3 darbo dienas nuo patikrinimo dienos išduoda 5 metus galiojantį pirkimų specialisto pažymėjimą arba pratęsia jo galiojimą 5 metų terminui.
+Papildyta straipsnio dalimi:
+[Nr. XIV-545](../../pakeitimai/2021/XIV-545.md), 2021-09-30, paskelbta TAR 2021-10-15, i. k. 2021-21632
 
 96 straipsnis. Perkančiųjų organizacijų registracija ir pirkimų ataskaitos
 
@@ -3257,6 +3268,8 @@ LIETUVOS RESPUBLIKOS VIEŠŲJŲ PIRKIMŲ ĮSTATYMO 2 STRAIPSNIO 7 DALYJE NURODYT
 Priedo pakeitimai:
 [Nr. XIII-2158](../../pakeitimai/2019/XIII-2158.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09411
 
+part_953bdf781df349f2a1716337035da7f0_end
+
 Lietuvos Respublikos
 viešųjų pirkimų įstatymo
 2 priedas
@@ -3327,6 +3340,8 @@ SOCIALINĖS IR KITOS SPECIALIOSIOS PASLAUGOS
  50116510-9 [Padangų restauravimo paslaugos]; 71550000-8 [Kalvystės paslaugos]
  Įvairios paslaugos
 
+part_975efef4a8e7434d8dc8526d5b5995ea_end
+
 Lietuvos Respublikos
 viešųjų pirkimų įstatymo
 3 priedas
@@ -3381,6 +3396,8 @@ Papunkčio pakeitimai:
 
 13) kitą, ne centrinės valdžios perkančiosios organizacijos nuomone, reikalingą informaciją
 
+part_2b02daa354ea423d99b27bf9a7b2e963_end
+
 Lietuvos Respublikos
 viešųjų pirkimų įstatymo
 4 priedas
@@ -3402,6 +3419,8 @@ Pasiūlymų, paraiškų, projekto konkursų planų ir projektų elektroninės ga
 6) laikantis šių reikalavimų gauti ir peržiūrėti duomenys ir toliau būtų prieinami tik tiems asmenims, kurie yra įgalioti susipažinti su tokiais duomenimis;
 
 7) būtų galima tiksliai nustatyti draudimo susipažinti su duomenimis ir šio priedo 2, 3, 4, 5 ir 6 punktuose nurodytų reikalavimų pažeidimus ar bandymus padaryti tokius pažeidimus
+
+part_7745c5d4dad845b399637b1583efceb5_end
 
 Lietuvos Respublikos
 viešųjų pirkimų įstatymo
@@ -3432,6 +3451,8 @@ LIETUVOS RESPUBLIKOS VIEŠŲJŲ PIRKIMŲ ĮSTATYMO 17 STRAIPSNIO 2 DALIES 2 PUNK
 11. Tarptautinės darbo organizacijos 1999 m. birželio 17 d. konvencija Nr. 182 dėl nepriimtino vaikų darbo uždraudimo ir neatidėliotinų veiksmų tokiam darbui panaikinti.
 
 12. 2001 m. gegužės 22 d. Stokholmo konvencija dėl patvariųjų organinių teršalų.
+
+part_2050762db9474ddcac2846c790f719b0_end
 
 Lietuvos Respublikos
 viešųjų pirkimų įstatymo
@@ -3655,6 +3676,8 @@ LIETUVOS RESPUBLIKOS VIEŠŲJŲ PIRKIMŲ ĮSTATYMO 4 STRAIPSNIO 1 DALIES 1 PUNKT
  98 skyrius:
  Įvairūs kiti dirbiniai
 
+part_c6aba8096a204fe0af9261f02436ca74_end
+
 Lietuvos Respublikos
 viešųjų pirkimų įstatymo
 7 priedas
@@ -3680,6 +3703,8 @@ Punkto pakeitimai:
 7. 2014 m. balandžio 16 d. Europos Parlamento ir Tarybos direktyva 2014/55/ES dėl elektroninių sąskaitų faktūrų naudojimo viešuosiuose pirkimuose (OL 2014 L 133, p. 1).
 Papildyta punktu:
 [Nr. XIII-2158](../../pakeitimai/2019/XIII-2158.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09411
+
+part_327026af453e46c48d521f775f9228dc_end
 
 Pakeitimai:
 
