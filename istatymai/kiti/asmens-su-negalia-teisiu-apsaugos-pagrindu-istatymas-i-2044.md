@@ -44,9 +44,11 @@ Straipsnio pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XIV-215](../../pakeitimai/2021/XIV-215.md), 2021-03-25, paskelbta TAR 2021-03-31, i. k. 2021-06552
 
-4. Asmeninis asistentas – fizinis asmuo, teikiantis asmeninę pagalbą neįgaliajam, su kuriuo jis nėra susijęs artimais giminystės ryšiais.
+4. Asmeninis asistentas – fizinis asmuo, teikiantis asmeninę pagalbą neįgaliajam, su kuriuo jis nėra susijęs artimais giminystės ryšiais (nėra neįgaliojo tėvas (įtėvis) ar motina (įmotė), vaikas (įvaikis), senelis (-ė), vaikaitis (-ė), brolis, sesuo), santuokiniais ryšiais (nėra neįgaliojo sutuoktinis) ar su kuriuo negyvena ir netvarko bendro ūkio neįregistravęs santuokos, taip pat nėra neįgaliojo globėjas ar rūpintojas arba neįgaliojo aprūpintojas.
 Papildyta straipsnio dalimi:
 [Nr. XIV-215](../../pakeitimai/2021/XIV-215.md), 2021-03-25, paskelbta TAR 2021-03-31, i. k. 2021-06552
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1363](../../pakeitimai/2022/XIV-1363.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15457
 
 5. Darbingumo lygis – asmens pajėgumas įgyvendinti anksčiau įgytą profesinę kompetenciją ar įgyti naują profesinę kompetenciją arba atlikti mažesnės profesinės kompetencijos reikalaujančius darbus.
 Straipsnio dalies numeracijos pakeitimas:
@@ -60,57 +62,72 @@ Straipsnio dalies numeracijos pakeitimas:
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-215](../../pakeitimai/2021/XIV-215.md), 2021-03-25, paskelbta TAR 2021-03-31, i. k. 2021-06552
 
-8. Neįgalumas – dėl asmens kūno sandaros ir funkcijų sutrikimo bei nepalankių aplinkos veiksnių sąveikos atsiradęs ilgalaikis sveikatos būklės pablogėjimas, dalyvavimo visuomenės gyvenime ir veiklos galimybių sumažėjimas.
+8. Neįgaliojo aprūpintojas – fizinis asmuo, Neįgalumo ir darbingumo nustatymo tarnybos prie Socialinės apsaugos ir darbo ministerijos direktoriaus ar jo įgalioto asmens sprendimu paskirtas namuose slaugomam ar prižiūrimam pilnamečiam neįgaliajam, kuriam iki pilnametystės buvo nustatytas specialusis nuolatinės slaugos poreikis arba specialusis nuolatinės priežiūros (pagalbos) poreikis dėl psichikos ir (ar) elgesio sutrikimų ir kuris dėl negalios negali savimi pasirūpinti ir (ar) įgalioti kitą asmenį jam atstovauti, laikinai aprūpinti.
+Papildyta straipsnio dalimi:
+[Nr. XIV-1363](../../pakeitimai/2022/XIV-1363.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15457
+
+9. Neįgalumas – dėl asmens kūno sandaros ir funkcijų sutrikimo bei nepalankių aplinkos veiksnių sąveikos atsiradęs ilgalaikis sveikatos būklės pablogėjimas, dalyvavimo visuomenės gyvenime ir veiklos galimybių sumažėjimas.
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-215](../../pakeitimai/2021/XIV-215.md), 2021-03-25, paskelbta TAR 2021-03-31, i. k. 2021-06552
+[Nr. XIV-1363](../../pakeitimai/2022/XIV-1363.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15457
 
-9. Neįgalumo lygis – kompleksiškai įvertinus nustatytas asmens sveikatos būklės, savarankiškumo kasdienėje veikloje ir galimybių ugdytis netekimo mastas.
+10. Neįgalumo lygis – kompleksiškai įvertinus nustatytas asmens sveikatos būklės, savarankiškumo kasdienėje veikloje ir galimybių ugdytis netekimo mastas.
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-215](../../pakeitimai/2021/XIV-215.md), 2021-03-25, paskelbta TAR 2021-03-31, i. k. 2021-06552
+[Nr. XIV-1363](../../pakeitimai/2022/XIV-1363.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15457
 
-10. Neįgalusis – asmuo, kuriam šio Įstatymo nustatyta tvarka nustatytas neįgalumo lygis arba 55 procentų ir mažesnis darbingumo lygis, arba specialiųjų poreikių lygis.
+11. Neįgalusis – asmuo, kuriam šio Įstatymo nustatyta tvarka nustatytas neįgalumo lygis arba 55 procentų ir mažesnis darbingumo lygis, arba specialiųjų poreikių lygis.
 Straipsnio dalies pakeitimai:
 [Nr. XI-791](../../pakeitimai/2010/XI-791.md), 2010-04-29, Žin., 2010, Nr. 60-2958 (2010-05-25), i. k. 1101010ISTA00XI-791
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-215](../../pakeitimai/2021/XIV-215.md), 2021-03-25, paskelbta TAR 2021-03-31, i. k. 2021-06552
+[Nr. XIV-1363](../../pakeitimai/2022/XIV-1363.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15457
 
-11. Profesinė reabilitacija – asmens darbingumo, profesinės kompetencijos bei pajėgumo dalyvauti darbo rinkoje atkūrimas arba didinimas ugdymo, socialinio, psichologinio, reabilitacijos ir kitomis poveikio priemonėmis.
+12. Profesinė reabilitacija – asmens darbingumo, profesinės kompetencijos bei pajėgumo dalyvauti darbo rinkoje atkūrimas arba didinimas ugdymo, socialinio, psichologinio, reabilitacijos ir kitomis poveikio priemonėmis.
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-215](../../pakeitimai/2021/XIV-215.md), 2021-03-25, paskelbta TAR 2021-03-31, i. k. 2021-06552
+[Nr. XIV-1363](../../pakeitimai/2022/XIV-1363.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15457
 
-12. Specialusis poreikis – specialiosios pagalbos reikmė, atsirandanti dėl asmens įgimtų ar įgytų ilgalaikių sveikatos sutrikimų (neįgalumo ar darbingumo netekimo) ir nepalankių aplinkos veiksnių.
+13. Specialusis poreikis – specialiosios pagalbos reikmė, atsirandanti dėl asmens įgimtų ar įgytų ilgalaikių sveikatos sutrikimų (neįgalumo ar darbingumo netekimo) ir nepalankių aplinkos veiksnių.
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-215](../../pakeitimai/2021/XIV-215.md), 2021-03-25, paskelbta TAR 2021-03-31, i. k. 2021-06552
+[Nr. XIV-1363](../../pakeitimai/2022/XIV-1363.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15457
 
-13. Specialiosios pagalbos priemonės – specialiojo poreikio tenkinimo priemonės, kurių tikslas – jas gaunančiam neįgaliajam užtikrinti lygias ugdymo, profesines, socialines bei visaverčio integravimosi į visuomenę galimybes.
+14. Specialiosios pagalbos priemonės – specialiojo poreikio tenkinimo priemonės, kurių tikslas – jas gaunančiam neįgaliajam užtikrinti lygias ugdymo, profesines, socialines bei visaverčio integravimosi į visuomenę galimybes.
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-215](../../pakeitimai/2021/XIV-215.md), 2021-03-25, paskelbta TAR 2021-03-31, i. k. 2021-06552
+[Nr. XIV-1363](../../pakeitimai/2022/XIV-1363.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15457
 
-14. Specialiųjų poreikių lygis – asmens, sukakusio senatvės pensijos amžių, savarankiškumo netekimo mastas, nustatomas atsižvelgiant į asmens specialiuosius poreikius.
+15. Specialiųjų poreikių lygis – asmens, sukakusio senatvės pensijos amžių, savarankiškumo netekimo mastas, nustatomas atsižvelgiant į asmens specialiuosius poreikius.
 Papildyta straipsnio dalimi:
 [Nr. XIII-1261](../../pakeitimai/2018/XIII-1261.md), 2018-06-14, paskelbta TAR 2018-06-26, i. k. 2018-10487
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-215](../../pakeitimai/2021/XIV-215.md), 2021-03-25, paskelbta TAR 2021-03-31, i. k. 2021-06552
+[Nr. XIV-1363](../../pakeitimai/2022/XIV-1363.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15457
 
-15. Specialiųjų ugdymosi poreikių asmuo – asmuo, kurio galimybės dalyvauti ugdymo procese ir visuomenės gyvenime yra ribotos dėl įgimtų ar įgytų ilgalaikių sveikatos sutrikimų (neįgalumo ar darbingumo netekimo).
+16. Specialiųjų ugdymosi poreikių asmuo – asmuo, kurio galimybės dalyvauti ugdymo procese ir visuomenės gyvenime yra ribotos dėl įgimtų ar įgytų ilgalaikių sveikatos sutrikimų (neįgalumo ar darbingumo netekimo).
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIII-1261](../../pakeitimai/2018/XIII-1261.md), 2018-06-14, paskelbta TAR 2018-06-26, i. k. 2018-10487
 [Nr. XIV-215](../../pakeitimai/2021/XIV-215.md), 2021-03-25, paskelbta TAR 2021-03-31, i. k. 2021-06552
+[Nr. XIV-1363](../../pakeitimai/2022/XIV-1363.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15457
 
-16. Socialinė reabilitacija – socialinio poveikio priemonių visuma, skatinanti neįgaliųjų socialinį savarankiškumą, dalyvavimo galimybių didėjimą ir veiklos ribojimo mažėjimą siekiant užtikrinti lygias teises ir galimybes dalyvauti visuomenės gyvenime.
+17. Socialinė reabilitacija – socialinio poveikio priemonių visuma, skatinanti neįgaliųjų socialinį savarankiškumą, dalyvavimo galimybių didėjimą ir veiklos ribojimo mažėjimą siekiant užtikrinti lygias teises ir galimybes dalyvauti visuomenės gyvenime.
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIII-1261](../../pakeitimai/2018/XIII-1261.md), 2018-06-14, paskelbta TAR 2018-06-26, i. k. 2018-10487
 [Nr. XIV-215](../../pakeitimai/2021/XIV-215.md), 2021-03-25, paskelbta TAR 2021-03-31, i. k. 2021-06552
+[Nr. XIV-1363](../../pakeitimai/2022/XIV-1363.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15457
 
-17. Techninės pagalbos priemonės – bet koks neįgaliųjų naudojamas specialus ar standartinis gaminys, įrankis, įranga ar techninė sistema, padedantys išvengti, kompensuoti, sumažinti arba pašalinti sutrikusių funkcijų įtaką sveikatos būklei, asmens savarankiškumui, ugdymuisi, darbinei veiklai.
+18. Techninės pagalbos priemonės – bet koks neįgaliųjų naudojamas specialus ar standartinis gaminys, įrankis, įranga ar techninė sistema, padedantys išvengti, kompensuoti, sumažinti arba pašalinti sutrikusių funkcijų įtaką sveikatos būklei, asmens savarankiškumui, ugdymuisi, darbinei veiklai.
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIII-1261](../../pakeitimai/2018/XIII-1261.md), 2018-06-14, paskelbta TAR 2018-06-26, i. k. 2018-10487
 [Nr. XIV-215](../../pakeitimai/2021/XIV-215.md), 2021-03-25, paskelbta TAR 2021-03-31, i. k. 2021-06552
+[Nr. XIV-1363](../../pakeitimai/2022/XIV-1363.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15457
 
-18. Ugdymas – mokymas, lavinimas, įgūdžių, gebėjimų ir vertybinių nuostatų formavimas.
+19. Ugdymas – mokymas, lavinimas, įgūdžių, gebėjimų ir vertybinių nuostatų formavimas.
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIII-1261](../../pakeitimai/2018/XIII-1261.md), 2018-06-14, paskelbta TAR 2018-06-26, i. k. 2018-10487
 [Nr. XIV-215](../../pakeitimai/2021/XIV-215.md), 2021-03-25, paskelbta TAR 2021-03-31, i. k. 2021-06552
+[Nr. XIV-1363](../../pakeitimai/2022/XIV-1363.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15457
 
 3 straipsnis. Pagrindiniai neįgaliųjų socialinės integracijos principai
 
@@ -122,7 +139,9 @@ Neįgaliųjų socialinė integracija organizuojama vadovaujantis šiais principa
 
 3) diskriminavimo prevencijos – neįgalieji apsaugomi nuo bet kokios diskriminacijos ar išnaudojimo;
 
-4) visapusiško dalyvavimo – visais lygmenimis visi su neįgaliųjų gyvenimu ir veikla susiję klausimai sprendžiami derinant su jais ir (ar) jų atstovais pagal įstatymą bei atsižvelgiant į jų patirtį;
+4) visapusiško dalyvavimo – visais lygmenimis visi su neįgaliųjų gyvenimu ir veikla susiję klausimai sprendžiami derinant su jais ir (ar) jų atstovais pagal įstatymą, ir (ar) jų aprūpintojais bei atsižvelgiant į jų patirtį;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1363](../../pakeitimai/2022/XIV-1363.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15457
 
 5) savarankiškumo ir pasirinkimo laisvės užtikrinimo – neįgalieji nuolat skatinami būti savarankiški;
 
@@ -155,10 +174,11 @@ Straipsnio dalies pakeitimai:
 
 6 straipsnis. Informacijos teikimas
 
-Visos valstybės ir savivaldybių institucijos ir įstaigos teikia neįgaliesiems, jų šeimos nariams arba jų atstovams pagal įstatymą, specialistams, dirbantiems neįgaliųjų socialinės integracijos srityje, informaciją apie įgyvendinamas ir numatomas įgyvendinti neįgaliųjų socialinės integracijos politikos priemones ir projektus, teikiamas paslaugas ir materialinę paramą. Visa informacija neįgaliesiems turi būti teikiama jiems prieinama forma.
+Visos valstybės ir savivaldybių institucijos bei įstaigos teikia neįgaliesiems, jų šeimos nariams arba jų atstovams pagal įstatymą, arba jų aprūpintojams, taip pat specialistams, dirbantiems neįgaliųjų socialinės integracijos srityje, informaciją apie įgyvendinamas ir numatomas įgyvendinti neįgaliųjų socialinės integracijos politikos priemones ir projektus, teikiamas paslaugas ir materialinę paramą. Visa informacija neįgaliesiems turi būti teikiama jiems prieinama forma.
 
 Straipsnio pakeitimai:
 [Nr. XIII-3119](../../pakeitimai/2020/XIII-3119.md), 2020-06-25, paskelbta TAR 2020-07-09, i. k. 2020-15356
+[Nr. XIV-1363](../../pakeitimai/2022/XIV-1363.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15457
 
 7 straipsnis. Neįgaliųjų asmens sveikatos priežiūra
 
@@ -270,7 +290,9 @@ Pakeistas skirsnio pavadinimas:
 
 4) Neįgaliųjų reikalų departamentas prie Socialinės apsaugos ir darbo ministerijos (toliau – Neįgaliųjų reikalų departamentas), įtraukdamas neįgaliųjų asociacijas, pagal kompetenciją organizuoja neįgaliųjų socialinės integracijos politikos įgyvendinimą ir koordinuoja neįgaliųjų socialinės integracijos politikos įgyvendinimo priemonių ir projektų įgyvendinimą, organizuoja neįgaliųjų socialinės integracijos veiklos rezultatų stebėseną, dalyvauja rengiant Jungtinių Tautų neįgaliųjų teisių konvencijos įgyvendinimo stebėsenos ataskaitas;
 
-5) Neįgalumo ir darbingumo nustatymo tarnyba prie Socialinės apsaugos ir darbo ministerijos (toliau – Tarnyba) pagal kompetenciją dalyvauja formuojant ir įgyvendinant neįgaliųjų socialinės integracijos politiką dėl neįgalumo lygio, darbingumo lygio, profesinės reabilitacijos paslaugų poreikio, specialiųjų poreikių ir specialiųjų poreikių lygio nustatymo;
+5) Neįgalumo ir darbingumo nustatymo tarnyba prie Socialinės apsaugos ir darbo ministerijos (toliau – Tarnyba) pagal kompetenciją dalyvauja formuojant ir įgyvendinant neįgaliųjų socialinės integracijos politiką dėl neįgalumo lygio, darbingumo lygio, profesinės reabilitacijos paslaugų poreikio, specialiųjų poreikių ir specialiųjų poreikių lygio nustatymo, neįgaliojo aprūpintojo skyrimo;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1363](../../pakeitimai/2022/XIV-1363.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15457
 
 6) savivaldybės vykdo neįgaliųjų socialinės integracijos, neįgaliųjų specialiųjų poreikių tenkinimo vertinant asmens savarankiškumą kasdienėje veikloje ir teikiant asmeninę pagalbą, bendrąsias ir specialiąsias socialines paslaugas, sąlygų neįgaliesiems integruotis į bendruomenę sudarymo ir bendradarbiavimo su neįgaliųjų asociacijomis priemones ir projektus ir planuoja juos savivaldybės planavimo dokumentuose;
 Straipsnio punkto pakeitimai:
@@ -293,23 +315,24 @@ Straipsnio pakeitimai:
 [Nr. XII-2357](../../pakeitimai/2016/XII-2357.md), 2016-05-17, paskelbta TAR 2016-05-24, i. k. 2016-13918
 
 KETVIRTASIS SKIRSNIS
-NEĮGALUMO LYGIO, DARBINGUMO LYGIO, SPECIALIŲJŲ POREIKIŲ LYGIO, SPECIALIOJO NUOLATINĖS SLAUGOS POREIKIO, SPECIALIOJO NUOLATINĖS PRIEŽIŪROS (PAGALBOS) POREIKIO, SPECIALIOJO LENGVOJO AUTOMOBILIO ĮSIGIJIMO IR JO TECHNINIO PRITAIKYMO IŠLAIDŲ KOMPENSACIJOS POREIKIO NUSTATYMAS, PROFESINĖS REABILITACIJOS PASLAUGŲ TEIKIMAS, PROFESINĖS REABILITACIJOS IŠMOKA IR GINČŲ SPRENDIMAS
+NEĮGALUMO LYGIO, DARBINGUMO LYGIO, SPECIALIŲJŲ POREIKIŲ LYGIO, SPECIALIOJO NUOLATINĖS SLAUGOS POREIKIO, SPECIALIOJO NUOLATINĖS PRIEŽIŪROS (PAGALBOS) POREIKIO, SPECIALIOJO LENGVOJO AUTOMOBILIO ĮSIGIJIMO IR JO TECHNINIO PRITAIKYMO IŠLAIDŲ KOMPENSACIJOS POREIKIO NUSTATYMAS, NEĮGALIOJO APRŪPINTOJO SKYRIMAS, PROFESINĖS REABILITACIJOS PASLAUGŲ TEIKIMAS, PROFESINĖS REABILITACIJOS IŠMOKA IR GINČŲ SPRENDIMAS
 Pakeistas skirsnio pavadinimas:
 [Nr. XIII-1261](../../pakeitimai/2018/XIII-1261.md), 2018-06-14, paskelbta TAR 2018-06-26, i. k. 2018-10487
+[Nr. XIV-1363](../../pakeitimai/2022/XIV-1363.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15457
 
 18 straipsnis. Neįgalumo lygį, darbingumo lygį, specialiųjų poreikių lygį, specialųjį nuolatinės slaugos poreikį, specialųjį nuolatinės priežiūros (pagalbos) poreikį, specialųjį lengvojo automobilio įsigijimo ir jo techninio pritaikymo išlaidų kompensacijos poreikį nustatanti įstaiga
 
 1. Neįgalumo lygį, darbingumo lygį, specialiųjų poreikių lygį, specialųjį nuolatinės slaugos poreikį, specialųjį nuolatinės priežiūros (pagalbos) poreikį, specialųjį lengvojo automobilio įsigijimo ir jo techninio pritaikymo išlaidų kompensacijos poreikį nustato Tarnyba.
 
-2. Tarnyba priima sprendimus dėl:
+2. Tarnybos direktorius ar jo įgaliotas asmuo priima sprendimus dėl:
 
 1) neįgalumo lygio, jo atsiradimo laiko, termino;
 
 2) darbingumo lygio, jo priežasties, atsiradimo laiko, termino;
 
-3) profesinės reabilitacijos paslaugų poreikio asmenims iki 18 metų, kurie yra (buvo) draudžiami valstybiniu socialiniu draudimu, ir asmenims, vyresniems kaip 18 metų;
+3) profesinės reabilitacijos paslaugų poreikio asmeniui iki 18 metų, kuris yra (buvo) draudžiamas valstybiniu socialiniu draudimu, ir asmeniui, vyresniam kaip 18 metų;
 
-4) neįgaliųjų darbo pobūdžio ir sąlygų;
+4) neįgaliojo darbo pobūdžio ir sąlygų;
 
 5) specialiojo nuolatinės slaugos poreikio, specialiojo nuolatinės priežiūros (pagalbos) poreikio, specialiojo lengvojo automobilio įsigijimo ir jo techninio pritaikymo išlaidų kompensacijos poreikio ir šių poreikių terminų nustatymo;
 
@@ -317,9 +340,12 @@ Pakeistas skirsnio pavadinimas:
 
 7) specialiųjų poreikių lygio ir jo termino nustatymo;
 
-8) neįgaliesiems rekomenduojamų specialiosios pagalbos priemonių.
-Papildyta straipsnio punktu:
-[Nr. XIV-215](../../pakeitimai/2021/XIV-215.md), 2021-03-25, paskelbta TAR 2021-03-31, i. k. 2021-06552
+8) neįgaliajam rekomenduojamų specialiosios pagalbos priemonių;
+
+9) neįgaliojo aprūpintojo skyrimo.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1363](../../pakeitimai/2022/XIV-1363.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15457
 
 Straipsnio pakeitimai:
 [Nr. XIII-1261](../../pakeitimai/2018/XIII-1261.md), 2018-06-14, paskelbta TAR 2018-06-26, i. k. 2018-10487
@@ -372,9 +398,13 @@ Straipsnio dalies pakeitimai:
 
 4. Darbingumo lygis nustatomas įvertinus asmens sveikatos būklę ir galimybes atlikti turimos kvalifikacijos darbus, įgyti naują kvalifikaciją ar dirbti darbus, nereikalaujančius profesinės kvalifikacijos po to, kai yra panaudotos visos galimos medicininės ir profesinės reabilitacijos bei specialiosios pagalbos priemonės.
 
-5. Kai dėl asmens sunkių organizmo funkcinių sutrikimų profesinė reabilitacija nėra galima arba dėl asmens amžiaus netikslinga, darbingumo lygis nustatomas vadovaujantis medicininiais kriterijais.
+5. Asmeniui, kuriam iki pilnametystės buvo nustatytas sunkaus neįgalumo lygis dėl sunkaus arba gilaus protinio atsilikimo, nuo pilnametystės sukakties dienos nustatomas 0 procentų darbingumo lygis. Jeigu su šiuo Tarnybos sprendimu nesutinkama, asmens darbingumo lygis nustatomas vadovaujantis darbingumo lygio nustatymo kriterijais ir šio lygio nustatymo tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1363](../../pakeitimai/2022/XIV-1363.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15457
 
-6. Darbingumo lygis nustatomas remiantis asmenį gydančių gydytojų, profesinės reabilitacijos ir kitų specialistų pateiktais dokumentais. Nustatant darbingumo lygį turi teisę dalyvauti asmuo, kurio darbingumo lygis vertinamas, ir (ar) jo atstovas pagal įstatymą. Darbingumo lygį nustatanti institucija gali nuspręsti pakviesti asmenį ir (ar) jo atstovą pagal įstatymą dalyvauti nustatant darbingumo lygį.
+6. Darbingumo lygis nustatomas remiantis asmenį gydančių gydytojų, profesinės reabilitacijos ir kitų specialistų pateiktais dokumentais. Nustatant darbingumo lygį turi teisę dalyvauti asmuo, kurio darbingumo lygis vertinamas, ir (ar) jo atstovas pagal įstatymą, ir (ar) jo aprūpintojas. Darbingumo lygį nustatanti institucija gali nuspręsti pakviesti asmenį ir (ar) jo atstovą pagal įstatymą, ir (ar) jo aprūpintoją dalyvauti nustatant darbingumo lygį.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1363](../../pakeitimai/2022/XIV-1363.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15457
 
 7. Darbingumas įvertinamas procentais, jo lygis nustatomas 5 punktų intervalais.
 Straipsnio dalies pakeitimai:
@@ -474,6 +504,53 @@ Straipsnio dalies pakeitimai:
 
 Papildyta straipsniu:
 [Nr. XIII-1261](../../pakeitimai/2018/XIII-1261.md), 2018-06-14, paskelbta TAR 2018-06-26, i. k. 2018-10487
+
+202 straipsnis. Neįgaliojo aprūpintojo skyrimas, jo teisės ir pareigos
+
+1. Fizinis asmuo skiriamas namuose slaugomo ar prižiūrimo pilnamečio neįgaliojo, kuriam iki pilnametystės buvo nustatytas specialusis nuolatinės slaugos poreikis arba specialusis nuolatinės priežiūros (pagalbos) poreikis dėl psichikos ir (ar) elgesio sutrikimų ir kuris dėl negalios negali savimi pasirūpinti ir (ar) įgalioti kitą asmenį jam atstovauti (toliau – slaugomas ar prižiūrimas asmuo), aprūpintoju 36 mėnesiams nuo slaugomo ar prižiūrimo asmens pilnametystės sukakties dienos Tarnybos direktoriaus ar jo įgalioto asmens sprendimu per 20 darbo dienų, kai Tarnyba gauna fizinio asmens rašytinį prašymą paskirti jį neįgaliojo aprūpintoju ir dokumentus ar jų kopijas, kuriais patvirtinama viena iš šių sąlygų:
+
+1) jis yra slaugomo ar prižiūrimo asmens tėvas (įtėvis) ar motina (įmotė), išskyrus atvejį, kai tėvo (įtėvio) ar motinos (įmotės) valdžia teismo sprendimu laikinai ar neterminuotai apribota, senelis (-ė), pilnamečiai brolis ar sesuo;
+
+2) jis iki slaugomo ar prižiūrimo asmens pilnametystės teismo sprendimu paskirtas slaugomo ar prižiūrimo asmens globėju ar rūpintoju.
+
+2. Slaugomam ar prižiūrimam asmeniui tuo pačiu metu gali būti paskirtas tik vienas neįgaliojo aprūpintojas.
+
+3. Tarnybos direktorius ar jo įgaliotas asmuo sprendimą dėl neįgaliojo aprūpintojo skyrimo pripažįsta netekusiu galios per 5 darbo dienas, kai Tarnyba gauna dokumentus ar jų kopijas ir (ar) informacijos, kuriais patvirtinami šie faktai ar aplinkybės:
+
+1) neįgaliojo aprūpintojas raštu yra atsisakęs būti slaugomo ar prižiūrimo neįgaliojo aprūpintoju;
+
+2) yra pasikeitusi slaugomo ar prižiūrimo asmens sveikatos ir (ar) funkcinė būklė ir jis pats yra išreiškęs valią (žodžiu, raštu, veiksmu ar kitokia valios išraiškos forma) – yra atsisakęs paskirto neįgaliojo aprūpintojo;
+
+3) Tarnyba iš savivaldybės administracijos, kitų įstaigų, institucijų, organizacijų ar fizinių asmenų yra gavusi rašytinę informaciją, kuria įrodoma, jog paskirtas neįgaliojo aprūpintojas jo neaprūpina, ir Tarnybos direktoriaus nustatyta tvarka yra įvertinusi šios informacijos pagrįstumą.
+
+4. Tarnybos direktoriaus ar jo įgalioto asmens sprendimas dėl neįgaliojo aprūpintojo skyrimo netenka galios, jeigu:
+
+1) slaugomam ar prižiūrimam asmeniui teismas paskiria globėją ar rūpintoją;
+
+2) neįgaliojo aprūpintojas miršta;
+
+3) slaugomas ar prižiūrimas asmuo miršta.
+
+5. Tarnybos direktoriaus ar jo įgalioto asmens sprendimui dėl neįgaliojo aprūpintojo skyrimo netekus galios šio straipsnio 3 dalyje ir 4 dalies 2 punkte nurodytais pagrindais, tam slaugomam ar prižiūrimam asmeniui šio straipsnio 1 dalyje nustatyta tvarka gali būti paskirtas kitas jo aprūpintojas. Neįgaliojo aprūpintojas skiriamas laikotarpiui, likusiam iki datos, kai sukanka 36 mėnesiai nuo slaugomo ar prižiūrimo asmens pilnametystės sukakties dienos. Tarnybos direktoriaus ar jo įgalioto asmens sprendimas dėl neįgaliojo aprūpintojo skyrimo įsigalioja nuo fizinio asmens rašytinio prašymo paskirti jį neįgaliojo aprūpintoju ir reikiamų dokumentų ar jų kopijų gavimo Tarnyboje dienos.
+
+6. Neįgaliojo aprūpintojo skyrimo ir jo veiklos priežiūros tvarką nustato Tarnybos direktorius.
+
+7. Neįgaliojo aprūpintojo teisės yra:
+
+1) kreiptis į viešojo administravimo subjektus dėl neįgaliųjų socialinės integracijos paslaugų ir priemonių slaugomam ar prižiūrimam asmeniui teikimo;
+
+2) gauti, tvarkyti ir naudoti slaugomam ar prižiūrimam asmeniui paskirtas ir išmokėtas tikslines kompensacijas, šalpos ir kitas išmokas, socialinio draudimo pensijas;
+
+3) gauti informaciją apie slaugomam ar prižiūrimam asmeniui nustatytus neįgalumo lygį, darbingumo lygį, specialiuosius poreikius, rekomenduojamas specialiosios pagalbos priemones.
+
+8. Neįgaliojo aprūpintojo pareigos yra:
+
+1) aprūpinti slaugomą ar prižiūrimą asmenį (juo rūpintis, tenkinti jo būtinus individualius poreikius);
+
+2) gaunamas, administruojamas slaugomam ar prižiūrimam asmeniui skirtas tikslines kompensacijas, šalpos ir kitas išmokas, socialinio draudimo pensijas naudoti tik tam slaugomam ar prižiūrimam asmeniui aprūpinti.
+
+Papildyta straipsniu:
+[Nr. XIV-1363](../../pakeitimai/2022/XIV-1363.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15457
 
 21 straipsnis. Profesinės reabilitacijos paslaugų poreikio tenkinimas
 
@@ -610,13 +687,17 @@ Straipsnio dalies pakeitimai:
 
 1. Asmeninės pagalbos poreikis nustatomas individualiai kiekvienam neįgaliajam, vertinant kompleksiškai sveikatos būklę ar organizmo funkcinius sutrikimus, galimybes atlikti darbus ir vykdyti veiklas, kurie yra būtini siekiant gyventi savarankiškai ir veikti visose gyvenimo srityse.
 
-2. Neįgaliojo, pageidaujančio gauti asmeninę pagalbą, asmeninės pagalbos poreikį neįgaliojo prašymu nustato socialiniai darbuotojai, paskirti savivaldybės vykdomosios institucijos nustatyta tvarka. Asmeninės pagalbos poreikio nustatymo ir asmeninės pagalbos teikimo tvarką nustato socialinės apsaugos ir darbo ministras. Sprendimą dėl asmeninės pagalbos skyrimo, sustabdymo, atnaujinimo, pratęsimo ir nutraukimo priima socialinio darbuotojo, nustačiusio asmeninės pagalbos poreikį, teikimu savivaldybės vykdomoji institucija. Asmeninės pagalbos poreikis nustatomas vieniems metams nuo sprendimo dėl asmeninės pagalbos skyrimo priėmimo dienos.
+2. Neįgaliojo, pageidaujančio gauti asmeninę pagalbą, asmeninės pagalbos poreikį jo prašymu nustato socialiniai darbuotojai, paskirti savivaldybės vykdomosios institucijos nustatyta tvarka. Asmeninės pagalbos poreikio nustatymo ir asmeninės pagalbos teikimo tvarką nustato socialinės apsaugos ir darbo ministras. Sprendimą dėl asmeninės pagalbos skyrimo, sustabdymo, atnaujinimo, pratęsimo ir nutraukimo priima socialinio darbuotojo, nustačiusio asmeninės pagalbos poreikį, teikimu savivaldybės vykdomoji institucija ar jos įgaliotas asmuo. Asmeninės pagalbos poreikis nustatomas vieniems metams nuo sprendimo dėl asmeninės pagalbos skyrimo priėmimo dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1363](../../pakeitimai/2022/XIV-1363.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15457
 
 3. Asmeninis asistentas, pradėdamas teikti asmeninio asistento paslaugas, turi būti išklausęs įžanginius individualios priežiūros personalo mokymus, jeigu neturi Lietuvos Respublikos socialinių paslaugų įstatymo 20 straipsnio 3 dalyje nustatyto išsilavinimo arba nėra įgijęs socialinio darbuotojo padėjėjo, lankomosios priežiūros ar asmeninio asistento kvalifikacijos pagal socialinių darbuotojų padėjėjo, lankomosios priežiūros ar asmeninio asistento profesinio mokymo programą. Įžanginiai individualios priežiūros personalo mokymai vykdomi pagal individualios priežiūros personalo profesinės kompetencijos tobulinimo programas socialinės apsaugos ir darbo ministro nustatyta tvarka.
 
 4. Už asmeninės pagalbos teikimo organizavimą ir jos kokybės užtikrinimą atsako savivaldybių institucijos.
 
-5. Neįgaliojo mokėjimo už asmeninę pagalbą dydis negali viršyti 20 procentų asmeninės pagalbos teikimo išlaidų dydžio ir negali būti didesnis negu 20 procentų neįgaliojo pajamų, nustatytų ir apskaičiuojamų vadovaujantis Socialinių paslaugų įstatymo 30 straipsniu. Asmeninė pagalba teikiama nemokamai neįgaliajam, kurio pajamos yra mažesnės negu 2 valstybės remiamų pajamų dydžiai. Neįgaliojo mokėjimo už asmeninę pagalbą dydį nustato savivaldybės vykdomoji institucija, vadovaudamasi Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka.
+5. Neįgaliojo mokėjimo už asmeninę pagalbą dydis negali viršyti 20 procentų asmeninės pagalbos teikimo išlaidų dydžio ir negali būti didesnis negu 20 procentų neįgaliojo pajamų, nustatomų ir apskaičiuojamų vadovaujantis Socialinių paslaugų įstatymo 30 straipsniu. Asmeninė pagalba teikiama nemokamai neįgaliajam, kurio pajamos yra mažesnės negu 2 valstybės remiamų pajamų dydžiai. Neįgaliojo mokėjimo už asmeninę pagalbą dydį nustato savivaldybės vykdomoji institucija ar jos įgaliotas asmuo Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1363](../../pakeitimai/2022/XIV-1363.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15457
 
 6. Valstybės biudžeto lėšų asmeninei pagalbai teikti paskirstymo, pervedimo, naudojimo, atsiskaitymo ir kontrolės tvarką nustato socialinės apsaugos ir darbo ministras.
 
@@ -865,4 +946,9 @@ Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1283](../../pakeitimai/2022/XIV-1283.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15430
 Lietuvos Respublikos neįgaliųjų socialinės integracijos įstatymo Nr. I-2044 1 straipsnio ir priedo pakeitimo įstatymas
 
-part_6a87ed6bdf9e410780e2db48445fe8ed_end
+32.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1363](../../pakeitimai/2022/XIV-1363.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15457
+Lietuvos Respublikos neįgaliųjų socialinės integracijos įstatymo Nr. I-2044 2, 3, 6, 16, 18, 20, 25-1 straipsnių, ketvirtojo skirsnio pavadinimo pakeitimo ir Įstatymo papildymo 20-2 straipsniu įstatymas
+
+part_09eb7a937d85451aad248624ce098c6b_end
