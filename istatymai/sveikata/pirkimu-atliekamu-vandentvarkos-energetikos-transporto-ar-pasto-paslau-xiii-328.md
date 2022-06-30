@@ -103,6 +103,10 @@ Papildyta straipsnio dalimi:
 
 21. Pirkimo subtiekimo sutartis (toliau – subtiekimo sutartis) – laimėjusio dalyvio ir vieno arba kelių ūkio subjektų (toliau – subtiekėjai) arba subtiekėjo ir vieno arba kelių ūkio subjektų (toliau kartu – subtiekėjai) raštu ar žodžiu sudaroma sutartis dėl ekonominės naudos tiekti prekes, teikti paslaugas ar atlikti darbus, nurodytus perkančiojo subjekto su laimėjusiu dalyviu sudarytoje pirkimo sutartyje.
 
+211. Pirkimų specialisto pažymėjimas – dokumentas, patvirtinantis asmens turimas nustatyto turinio pirkimų žinias.
+Papildyta straipsnio dalimi:
+[Nr. XIV-546](../../pakeitimai/2021/XIV-546.md), 2021-09-30, paskelbta TAR 2021-10-15, i. k. 2021-21633
+
 22. Prekių pirkimo–pardavimo sutartis (toliau – prekių pirkimo sutartis) – pirkimo sutartis, kurios dalykas yra prekės (prekių pirkimas, nuoma, finansinė nuoma (lizingas), pirkimas išsimokėtinai, numatant jas įsigyti ar to nenumatant), taip pat įsigyjamų prekių pristatymo, montavimo, diegimo ir kitos jų parengimo naudoti paslaugos, jeigu šios paslaugos tik papildo prekių tiekimą.
 
 23. Preliminarioji pirkimo–pardavimo sutartis (toliau – preliminarioji sutartis) – vieno ar kelių perkančiųjų subjektų ir vieno ar kelių tiekėjų sudaryta sutartis, kurios tikslas – nustatyti sąlygas, įskaitant kainą ir, kur to reikia, numatomą kiekį, taikomas pirkimo sutartims, kurios bus sudarytos per tam tikrą nurodytą laikotarpį.
@@ -2494,6 +2498,10 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsnio punktu:
 [Nr. XIV-546](../../pakeitimai/2021/XIV-546.md), 2021-09-30, paskelbta TAR 2021-10-15, i. k. 2021-21633
 
+42) atlieka žinių patikrinimą pirkimų specialisto pažymėjimui gauti;
+Papildyta straipsnio punktu:
+[Nr. XIV-546](../../pakeitimai/2021/XIV-546.md), 2021-09-30, paskelbta TAR 2021-10-15, i. k. 2021-21633
+
 5) renka, kaupia ir analizuoja informaciją apie pirkimus, sudarytas pirkimų sutartis, preliminariąsias sutartis ir pirkimo sutarčių įvykdymo rezultatus, pirkimų ginčus, nustatytus pirkimų tvarkos pažeidimus ir pirkimų praktikoje pasitaikančias problemas. Šią informaciją, išskyrus konfidencialią, skelbia Viešųjų pirkimų tarnybos interneto svetainėje ir (arba) Centrinėje viešųjų pirkimų informacinėje sistemoje ir teikia Europos Komisijai, valstybės ir savivaldybių institucijoms ir įstaigoms;
 
 6) analizuoja ir vertina pirkimų sistemą, pastebėjusi jos trūkumų rengia ir šio įstatymo 100 straipsnio 1 dalyje nurodytai ministerijai teikia pasiūlymus, kaip ją tobulinti;
@@ -2549,6 +2557,10 @@ Straipsnio dalies pakeitimai:
 [Nr. XIII-2159](../../pakeitimai/2019/XIII-2159.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09412
 
 4. Viešųjų pirkimų tarnyba skundų ir pranešimų dėl pirkimų ar pirkimo sutarčių vykdymo galimų pažeidimų nenagrinėja. Šiuose skunduose ir pranešimuose pateikta informacija naudojama pirkimų analizei, kurios rezultatų pagrindu gali būti pradėtas perkančiojo subjekto veiklos patikrinimas vadovaujantis šio straipsnio 2 dalies 5 punktu.
+
+5. Šio straipsnio 1 dalies 42 punkte nurodytas žinių patikrinimas atliekamas, pirkimų specialisto pažymėjimas išduodamas, pažymėjimo galiojimo terminas pratęsiamas Viešųjų pirkimų tarnybos nustatyta tvarka. Asmuo, siekiantis gauti pirkimų specialisto pažymėjimą arba pratęsti jo galiojimą, turi Viešųjų pirkimų tarnybos nustatyta tvarka registruotis Viešųjų pirkimų tarnyboje pirkimų specialisto žinioms patikrinti, pasirinkdamas žinių patikrinimo datą ir laiką 20 darbo dienų nuo registracijos dienos laikotarpiu. Jeigu asmens žinios įvertinamos teigiamai, Viešųjų pirkimų tarnyba ne vėliau kaip per 3 darbo dienas nuo patikrinimo dienos išduoda 5 metus galiojantį pirkimų specialisto pažymėjimą arba pratęsia jo galiojimą 5 metų terminui. Asmenys už šioje dalyje nurodytą žinių patikrinimo atlikimą, pirkimų specialisto pažymėjimo išdavimą, jo galiojimo pratęsimą sumoka Lietuvos Respublikos Vyriausybės nustatyto dydžio valstybės rinkliavą.
+Papildyta straipsnio dalimi:
+[Nr. XIV-546](../../pakeitimai/2021/XIV-546.md), 2021-09-30, paskelbta TAR 2021-10-15, i. k. 2021-21633
 
 102 straipsnis. Perkančiųjų subjektų registracija ir pirkimų ataskaitos
 
@@ -2780,6 +2792,9 @@ Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 Respublikos Prezidentė                                                                                       Dalia Grybauskaitė
 
+part_552f8eab929646aabc9175b710e91076_end
+part_df4f6b6f3c384d668ef6f0b1bd9193d0_end
+
 Lietuvos Respublikos
 pirkimų, atliekamų vandentvarkos,
 energetikos, transporto ar pašto
@@ -2993,6 +3008,8 @@ Specialiosiomis arba išimtinėmis teisėmis, nurodytomis Lietuvos Respublikos p
 
 5. Viešojo paslaugų pirkimo sutarčių, kaip apibrėžta 2007 m. spalio 23 d. Europos Parlamento ir Tarybos Reglamente (EB) Nr. 1370/2007 dėl keleivinio geležinkelių ir kelių transporto viešųjų paslaugų, panaikinančiame Tarybos reglamentus (EEB) Nr. 1191/69 ir (EEB) Nr. 1107/70 (OL 2007 L 315, p. 1), keleivinio miesto autobusų, tramvajų, geležinkelių ar metro transporto viešosioms paslaugoms teikti sudarymas konkurso tvarka pagal šio reglamento 5 straipsnio 3 dalį, jeigu šių sutarčių trukmė atitinka šio reglamento 4 straipsnio 3 ar 4 dalyje nustatytą viešojo paslaugų pirkimo sutarčių trukmę.
 
+part_2e218b9face345fc9480493ed0066ed7_end
+
 Lietuvos Respublikos
 pirkimų, atliekamų vandentvarkos,
 energetikos, transporto ar pašto
@@ -3011,6 +3028,8 @@ LIETUVoS RESPUBLIKOS Pirkimų, atliekamų vandentvarkos, energetikos, transporto
 4. 2009 m. liepos 13 d. Europos Parlamento ir Tarybos direktyva 2009/73/EB dėl gamtinių dujų vidaus rinkos bendrųjų taisyklių, panaikinanti Direktyvą 2003/55/EB (OL 2009 L 211, p. 94), taikoma perkantiesiems subjektams, veikiantiems dujų ar šilumos perdavimo ar paskirstymo srityje.
 
 5. 2012 m. lapkričio 21 d. Europos Parlamento ir Tarybos direktyva 2012/34/ES, kuria sukuriama bendra Europos geležinkelių erdvė (OL 2009 L 343, p. 32), taikoma perkantiesiems subjektams, veikiantiems krovininio geležinkelių transporto srityje, ir perkantiesiems subjektams, veikiantiems tarptautinio keleivių vežimo geležinkelių transportu srityje.
+
+part_643cc70a8b974fedb661750f5718604c_end
 
 Lietuvos Respublikos
 pirkimų, atliekamų vandentvarkos,
@@ -3085,6 +3104,8 @@ SOCIALINĖS IR KITOS SPECIALIOSIOS PASLAUGOS
  50116510-9 [Padangų restauravimo paslaugos]; 71550000-8 [Kalvystės paslaugos]
  Įvairios paslaugos
 
+part_1cc48c6aa6084599a38d37360a5d4976_end
+
 Lietuvos Respublikos
 pirkimų, atliekamų vandentvarkos,
 energetikos, transporto ar pašto
@@ -3140,6 +3161,8 @@ Papunkčio pakeitimai:
 
 12) kitą, perkančiojo subjekto nuomone, reikalingą informaciją.
 
+part_6e799d49d635405cb266e5dcc62f52e1_end
+
 Lietuvos Respublikos
 pirkimų, atliekamų vandentvarkos,
 energetikos, transporto ar pašto
@@ -3164,6 +3187,8 @@ Pasiūlymų, paraiškų, projekto konkursų planų ir projektų elektroninės ga
 6. Laikantis šių reikalavimų gauti ir peržiūrėti duomenys ir toliau būtų prieinami tik tiems asmenims, kurie yra įgalioti susipažinti su tokiais duomenimis.
 
 7. Būtų galima tiksliai nustatyti draudimo susipažinti su duomenimis ir šio priedo 2–6 punktuose nurodytų reikalavimų pažeidimus ar bandymus padaryti tokius pažeidimus.
+
+part_0a650ac365944c7aae3c2eb714cb8b6a_end
 
 Lietuvos Respublikos
 pirkimų, atliekamų vandentvarkos,
@@ -3197,6 +3222,8 @@ LIETUVoS RESPUBLIKOS Pirkimų, atliekamų vandentvarkos, energetikos, transporto
 11. Tarptautinės darbo organizacijos 1999 m. birželio 17 d. konvencija Nr. 182 dėl nepriimtino vaikų darbo uždraudimo ir neatidėliotinų veiksmų tokiam darbui panaikinti.
 
 12. 2001 m. gegužės 22 d. Stokholmo konvencija dėl patvariųjų organinių teršalų (Stokholmo POT konvencija).
+
+part_5a6ee2baab454cb7aad2ebf9cde9b108_end
 
 Lietuvos Respublikos
 pirkimų, atliekamų vandentvarkos,
@@ -3260,3 +3287,5 @@ Lietuvos Respublikos pirkimų, atliekamų vandentvarkos, energetikos, transporto
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-955](../../pakeitimai/2022/XIV-955.md), 2022-03-17, paskelbta TAR 2022-03-23, i. k. 2022-05374
 Lietuvos Respublikos pirkimų, atliekamų vandentvarkos, energetikos, transporto ar pašto paslaugų srities perkančiųjų subjektų, įstatymo Nr. XIII-328 2, 29, 37, 39, 48, 50, 52, 58, 98 ir 100 straipsnių pakeitimo įstatymas
+
+part_f246b6a4c42140168e72fdd39b9088b9_end
