@@ -380,7 +380,9 @@ Straipsnio punkto pakeitimai:
 
 35) visuomenės sveikatos priežiūra savivaldybės teritorijoje esančiose ikimokyklinio ugdymo, bendrojo ugdymo mokyklose ir profesinio mokymo įstaigose ugdomų mokinių pagal ikimokyklinio, priešmokyklinio, pradinio, pagrindinio ir vidurinio ugdymo programas, visuomenės sveikatos stiprinimas, visuomenės sveikatos stebėsena;
 
-36) radiacinė sauga;
+36) Neteko galios nuo 2022-07-12
+Straipsnio punkto naikinimas:
+[Nr. XIV-1264](../../pakeitimai/2022/XIV-1264.md), 2022-06-30, paskelbta TAR 2022-07-11, i. k. 2022-15194
 
 37) neveiksnių asmenų būklės peržiūrėjimo užtikrinimas;
 Papildyta straipsnio punktu:
@@ -3195,3 +3197,8 @@ Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 14 ir 15 straipsnių 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-998](../../pakeitimai/2022/XIV-997.md), 2022-03-31, paskelbta TAR 2022-04-07, i. k. 2022-07249
 Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 4, 7, 12, 13, 14, 15, 16, 19, 20, 24, 26, 27, 29, 32, 32-1, 33, 35-1, 53 straipsnių, devintojo skirsnio pakeitimo ir Įstatymo papildymo 15-1 straipsniu įstatymo Nr. XIII-3380 21 straipsnio pakeitimo įstatymas
+
+61.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1264](../../pakeitimai/2022/XIV-1264.md), 2022-06-30, paskelbta TAR 2022-07-11, i. k. 2022-15194
+Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 7 straipsnio pakeitimo įstatymas
