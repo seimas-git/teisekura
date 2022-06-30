@@ -91,9 +91,10 @@ MELIORACIJOS PROJEKTAVIMAS, STATYBA, EKSPERTIZĖ, MELIORUOTOS ŽEMĖS IR MELIORA
 Straipsnio dalies pakeitimai:
 [Nr. XIII-3131](../../pakeitimai/2020/XIII-3131.md), 2020-06-25, paskelbta TAR 2020-07-09, i. k. 2020-15376
 
-2. Melioracijos darbų ir melioracijos statinių naudojimo valstybinę priežiūrą atlieka valstybės įmonė Valstybinis žemėtvarkos institutas.
+2. Melioracijos darbų ir melioracijos statinių naudojimo valstybinę priežiūrą atlieka valstybės įmonė Žemės ūkio duomenų centras.
 Straipsnio dalies pakeitimai:
 [Nr. XI-787](../../pakeitimai/2010/XI-787.md), 2010-04-27, Žin., 2010, Nr. 54-2650 (2010-05-11), i. k. 1101010ISTA00XI-787
+[Nr. XIV-1308](../../pakeitimai/2022/XIV-1308.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15635
 
 3. Valstybei nuosavybės teise priklausančius melioracijos statinius patikėjimo teise valdo ir naudoja savivaldybės.
 
@@ -166,3 +167,8 @@ Lietuvos Respublikos melioracijos įstatymo 7 ir 8 straipsnių pakeitimo įstaty
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3131](../../pakeitimai/2020/XIII-3131.md), 2020-06-25, paskelbta TAR 2020-07-09, i. k. 2020-15376
 Lietuvos Respublikos melioracijos įstatymo Nr. I-323 4, 7 ir 8 straipsnių pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1308](../../pakeitimai/2022/XIV-1308.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15635
+Lietuvos Respublikos melioracijos įstatymo Nr. I-323 7 straipsnio pakeitimo įstatymas
