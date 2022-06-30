@@ -416,7 +416,9 @@ STRATEGINIO VALDYMO SISTEMOS VALDYSENA
 
 2. Savivaldybių strateginius plėtros planus tvirtina savivaldybių tarybos.
 
-3. Savivaldybių strateginių plėtros planų įgyvendinimą, stebėseną, vertinimą ir ataskaitų rengimą organizuoja savivaldybių administracijų direktoriai.
+3. Savivaldybių strateginių plėtros planų įgyvendinimą, stebėseną, vertinimą ir ataskaitų rengimą organizuoja savivaldybių merai.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1273](../../pakeitimai/2022/XIV-1273.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15620
 
 23 straipsnis. Savivaldybių bendrųjų planų rengimas, tvirtinimas, įgyvendinimas, stebėsena, vertinimas ir atsiskaitymas už pasiektą pažangą
 
@@ -465,3 +467,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-836](../../pakeitimai/2021/XIV-836.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27728
 Lietuvos Respublikos strateginio valdymo įstatymo Nr. XIII-3096 pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1273](../../pakeitimai/2022/XIV-1273.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15620
+Lietuvos Respublikos strateginio valdymo įstatymo Nr. XIII-3096 22 straipsnio pakeitimo įstatymas
