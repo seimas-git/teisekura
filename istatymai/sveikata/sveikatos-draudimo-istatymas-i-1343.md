@@ -754,7 +754,9 @@ Straipsnio dalies pakeitimai:
 
 7. Mažųjų bendrijų vadovai, kurie pagal Mažųjų bendrijų įstatymą nėra tų mažųjų bendrijų nariai, moka 6,98 procento dydžio privalomojo sveikatos draudimo įmokas nuo pajamų, nuo kurių skaičiuojamos socialinio draudimo įmokos.
 
-8. Asmenys, kurie nepriskiriami šio straipsnio 2, 3 dalyse, 4 dalies 1 punkte ir 5, 6, 7, 9 ir 10 dalyse bei šio Įstatymo 6 straipsnio 4 dalyje išvardytiems asmenims ir kurių žemės ūkio valdos ar ūkio ekonominis dydis pagal valstybės įmonės Žemės ūkio informacijos ir kaimo verslo centro atliktus skaičiavimus už praėjusių metų laikotarpį nuo sausio 1 dienos iki gruodžio 31 dienos yra ne didesnis kaip 2 ekonominio dydžio vienetai, kas mėnesį moka už save 2,33 procento minimaliosios mėnesinės algos, galiojančios mėnesio, už kurį mokama įmoka, paskutinę dieną, dydžio privalomojo sveikatos draudimo įmokas.
+8. Asmenys, kurie nepriskiriami šio straipsnio 2, 3 dalyse, 4 dalies 1 punkte ir 5, 6, 7, 9 ir 10 dalyse bei šio Įstatymo 6 straipsnio 4 dalyje išvardytiems asmenims ir kurių žemės ūkio valdos ar ūkio ekonominis dydis pagal žemės ūkio ministro nustatyta tvarka atliktus skaičiavimus už praėjusių metų laikotarpį nuo sausio 1 dienos iki gruodžio 31 dienos yra ne didesnis kaip 2 ekonominio dydžio vienetai, kas mėnesį moka už save 2,33 procento minimaliosios mėnesinės algos, galiojančios mėnesio, už kurį mokama įmoka, paskutinę dieną, dydžio privalomojo sveikatos draudimo įmokas.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1303](../../pakeitimai/2022/XIII-874.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15630
 
 9. Asmenys, gaunantys Valstybinio socialinio draudimo fondo lėšomis pagal Ligos ir motinystės socialinio draudimo įstatymą mokamas išmokas, iš kurių Gyventojų pajamų mokesčio įstatymo nustatyta tvarka turi būti išskaitomas gyventojų pajamų mokestis, nuo šių pajamų moka 6 procentų dydžio privalomojo sveikatos draudimo įmokas.
 
