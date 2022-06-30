@@ -140,7 +140,7 @@ Socialinio draudimo pensiją sudaro bendroji ir individualioji dalys.
 
 8 straipsnis. Socialinio draudimo pensijų dydžių mato rodiklių indeksavimas
 
-1. Kiekvienais metais nuo sausio 1 dienos bazinės pensijos ir apskaitos vieneto vertės dydžiai, išskyrus našlių pensijos bazinį dydį, lygų vienišo asmens išmokos, mokamos pagal Lietuvos Respublikos vienišo asmens išmokos įstatymą, dydžiui, kurie taikomi skiriant ir mokant šiame įstatyme nustatytų rūšių pensijas, indeksuojami pagal praėjusiais metais apskaičiuotą ir patvirtintą indeksavimo koeficientą (toliau – IK). IK išreiškiamas keturių skaitmenų po kablelio tikslumu.
+1. Kiekvienais metais nuo sausio 1 dienos bazinės pensijos, apskaitos vieneto vertės ir našlių pensijos bazinis dydžiai, kurie taikomi skiriant ir mokant šiame įstatyme nustatytų rūšių pensijas, indeksuojami pagal praėjusiais metais apskaičiuotą ir patvirtintą indeksavimo koeficientą (toliau – IK). IK išreiškiamas keturių skaitmenų po kablelio tikslumu.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-881](../../pakeitimai/2017/XII-2512.md), 2017-12-12, paskelbta TAR 2017-12-19, i. k. 2017-20433
 [Nr. XIV-356](../../pakeitimai/2021/XIV-356.md), 2021-05-27, paskelbta TAR 2021-06-09, i. k. 2021-13159
@@ -163,7 +163,7 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1728](../../pakeitimai/2018/XIII-1361--2019-01-01.md), 2018-12-11, paskelbta TAR 2018-12-20, i. k. 2018-20993
 
-6. IK apskaičiavimo tvarką nustato Lietuvos Respublikos Vyriausybė ar jos įgaliota institucija. IK ir pagal jį indeksuoti bazinės pensijos, apskaitos vieneto vertės dydžiai euro cento tikslumu tvirtinami atitinkamų metų Valstybinio socialinio draudimo fondo biudžeto rodiklių patvirtinimo įstatymu.
+6. IK apskaičiavimo tvarką nustato Lietuvos Respublikos Vyriausybė ar jos įgaliota institucija. IK ir pagal jį indeksuoti bazinės pensijos, apskaitos vieneto vertės ir našlių pensijos bazinis dydžiai euro cento tikslumu tvirtinami atitinkamų metų Valstybinio socialinio draudimo fondo biudžeto rodiklių patvirtinimo įstatymu.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-881](../../pakeitimai/2017/XII-2512.md), 2017-12-12, paskelbta TAR 2017-12-19, i. k. 2017-20433
 [Nr. XIII-2650](../../pakeitimai/2019/XIII-2650.md), 2019-12-12, paskelbta TAR 2019-12-21, i. k. 2019-20991
@@ -1028,7 +1028,7 @@ Straipsnio pakeitimai:
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                        ALGIRDAS BRAZAUSKAS
+RESPUBLIKOS PREZIDENTAS                                         ALGIRDAS BRAZAUSKAS
 
 Lietuvos Respublikos
 socialinio draudimo
@@ -1040,6 +1040,8 @@ pensijų įstatymo
 1. 2009 m. gegužės 25 d. Tarybos direktyva 2009/50/EB dėl trečiųjų šalių piliečių atvykimo ir apsigyvenimo sąlygų siekiant dirbti aukštos kvalifikacijos darbą (OL 2009 L 155, p. 17).
 
 2. 2011 m. gruodžio 13 d. Europos Parlamento ir Tarybos direktyva 2011/98/ES dėl vienos prašymų išduoti vieną leidimą trečiųjų šalių piliečiams gyventi ir dirbti valstybės narės teritorijoje pateikimo procedūros ir dėl valstybėje narėje teisėtai gyvenančių trečiųjų šalių darbuotojų bendrų teisių (OL 2011 L 343, p. 1).
+
+part_4b6c4cfd462d4f3f981ba93ee80ede4d_end
 
 Lietuvos Respublikos
 socialinio draudimo
@@ -1095,6 +1097,8 @@ Punkto pakeitimai:
 
 5. Šio įstatymo 3 straipsnio 2 dalyje ir 42 straipsnio 1 dalyje nurodytiems asmenims į stažą įskaitomi tik tie šiame priede išvardyti laikotarpiai, kuriais šie asmenys dirbo Lietuvos įmonėse.
 
+part_60e975074bfa40459b0eef7193ef59a6_end
+
 Lietuvos Respublikos
 socialinio draudimo
 pensijų įstatymo
@@ -1140,6 +1144,8 @@ NETEKTO DARBINGUMO LYGIO DAUGIKLIŲ DYDŽIAI
 
  100
  1,500
+
+part_a3c279b1fc074dbc9c41aea9eb5a0619_end
 
 Lietuvos Respublikos
 socialinio draudimo
@@ -1233,6 +1239,8 @@ METŲ KAUPIMO DALYVIO DAUGIKLIŲ DYDŽIAI
  2016
  445 Eur
  0,7849
+
+part_dad674e54af7401b9318008beebe278f_end
 
 Lietuvos Respublikos
 socialinio draudimo
@@ -1356,6 +1364,8 @@ BŪTINASIS STAŽAS SENATVĖS PENSIJAI
 
  2027
  35
+
+part_6ee92f93a7db4b72915837974c434b6f_end
 
 Lietuvos Respublikos
 socialinio draudimo
@@ -1548,6 +1558,8 @@ MINIMALUSIS IR BŪTINASIS STAŽAS NETEKTO DARBINGUMO PENSIJAI
  15 metų
  35 metai
 
+part_8e924ab8d8a34ad3bc0deeb409f8024a_end
+
 Lietuvos Respublikos socialinio
 draudimo pensijų įstatymo
 7 priedas
@@ -1690,6 +1702,8 @@ Moterys
 
 Papildyta priedu:
 [Nr. XIII-881](../../pakeitimai/2017/XII-2512.md), 2017-12-12, paskelbta TAR 2017-12-19, i. k. 2017-20433
+
+part_09acc3616be745e98d53ac8cdb417649_end
 
 Pakeitimai:
 
