@@ -160,6 +160,10 @@ Straipsnio dalies pakeitimai:
 
 14. Šio įstatymo reglamentuojamiems santykiams netaikomi Lietuvos Respublikos akcinių bendrovių įstatymo nustatyti apribojimai, susiję su draudimu bendrovėms skolinantis iš akcininkų įkeisti akcininkams savo turtą ir su metinių palūkanų normos ribojimu.
 
+15. Jeigu valstybės garantija užtikrintos reikalavimo teisės perleidžiamos pagal Lietuvos Respublikos pakeitimo vertybiniais popieriais ir padengtųjų obligacijų įstatymą, valstybės garantija, kuria užtikrinamos šios perleidžiamos reikalavimo teisės, galioja neatsižvelgiant į tai, kad valstybės garantija reikalavimo teisių perleidimas draudžiamas ar ribojamas.
+Papildyta straipsnio dalimi:
+[Nr. XIV-1342](../../pakeitimai/2022/XIV-1342.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15416
+
 4 straipsnis. Vyriausybės skolinimosi valstybės vardu ir valstybės garantijų suteikimo tikslai
 
 1. Vyriausybė valstybės vardu gali skolintis šiems tikslams:
@@ -485,3 +489,8 @@ Lietuvos Respublikos valstybės skolos įstatymo Nr. I-1508 pakeitimo įstatymo 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-660](../../pakeitimai/2021/XIV-660.md), 2021-11-18, paskelbta TAR 2021-11-25, i. k. 2021-24264
 Lietuvos Respublikos valstybės skolos įstatymo Nr. I-1508 2 straipsnio pakeitimo įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1342](../../pakeitimai/2022/XIV-1342.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15416
+Lietuvos Respublikos valstybės skolos įstatymo Nr. I-1508 3 straipsnio pakeitimo įstatymas
