@@ -39,6 +39,10 @@ Straipsnio punkto pakeitimai:
 [Nr. XII-1762](../../pakeitimai/2015/IX-2092--2015-07-01.md), 2015-06-09, paskelbta TAR 2015-06-15, i. k. 2015-09298
 
 4) tarptautinių institucijų sprendimus dėl žalos atlyginimo (kompensacijos išmokėjimo), jei yra nustatytas piniginės kompensacijos dydis;
+4 punkto redakcija nuo 2011 m. gruodžio 19 d. Niujorke priimto Jungtinių Tautų vaiko teisių konvencijos fakultatyvaus protokolo dėl pranešimų procedūros įsigaliojimo Lietuvos Respublikai dienos:
+4) tarptautinių institucijų sprendimus dėl žalos atlyginimo (kompensacijos išmokėjimo), jei yra nustatytas piniginės kompensacijos dydis, ir šalių taikius susitarimus, kuriems preliminariai pritarė Lietuvos Respublikos Vyriausybė;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1377](../../pakeitimai/2022/XIV-1377.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15469
 
 5) šio įstatymo 3 straipsnio 7 dalyje nurodytas taikos sutartis;
 
@@ -55,7 +59,9 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XII-1762](../../pakeitimai/2015/IX-2092--2015-07-01.md), 2015-06-09, paskelbta TAR 2015-06-15, i. k. 2015-09298
 
-5. Valstybės institucija ar pareigūnas, gavę tarptautinių institucijų sprendimus dėl piniginės kompensacijos išmokėjimo, nedelsdami juos pateikia Teisingumo ministerijai. Šie sprendimai turi būti įvykdyti ne vėliau kaip per 3 mėnesius nuo tada, kai juos gauna Teisingumo ministerija, jei tarptautinės teisės aktai nenustato kitaip.
+5. Valstybės institucija ar pareigūnas, gavę tarptautinių institucijų sprendimus dėl piniginės kompensacijos išmokėjimo, nedelsdami juos pateikia Teisingumo ministerijai. Šie sprendimai turi būti įvykdyti ne vėliau kaip per 3 mėnesius nuo jų gavimo Teisingumo ministerijoje dienos, jei tarptautinės teisės aktai ar tarptautinių institucijų sprendimai nenustato kitaip.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1377](../../pakeitimai/2022/XIV-1377.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15469
 
 6. Vykdant šio straipsnio 2 dalyje nurodytus dokumentus, lėšos iš šio straipsnio 1 dalyje numatytų asignavimų pervedamos į žalą patyrusio asmens asmeninę mokėjimo sąskaitą. Jeigu žalą patyręs asmuo yra suimtas ar atlieka laisvės atėmimo bausmę, lėšos gali būti pervedamos į laisvės atėmimo vietos įstaigos administruojamą šio asmens asmeninę sąskaitą. Dėl šio straipsnio 2 dalyje nurodytų dokumentų priverstinio vykdymo asmuo gali kreiptis, jeigu Teisingumo ministerija pagal asmens prašymą lėšas pervesti į jo asmeninę mokėjimo sąskaitą arba laisvės atėmimo vietos įstaigos administruojamą jo asmeninę sąskaitą šių dokumentų neįvykdė per šio straipsnio 3, 4 ir 5 dalyse nustatytus terminus.
 Straipsnio dalies pakeitimai:
@@ -96,9 +102,10 @@ Papildyta straipsniu:
 
 3 straipsnis. Žalos atlyginimas ne teismo tvarka
 
-1. Asmuo turi teisę kreiptis į Teisingumo ministeriją dėl žalos, atsiradusios dėl neteisėto nuteisimo, neteisėto kardomojo kalinimo (suėmimo), neteisėto sulaikymo, neteisėto procesinių prievartos priemonių pritaikymo, neteisėto administracinės nuobaudos – arešto paskyrimo, atlyginimo (Lietuvos Respublikos civilinio kodekso 6.272 straipsnio 1 dalis) ne teismo tvarka ne vėliau kaip per 3 metus nuo to laiko, kai jis sužinojo arba turėjo sužinoti, kad įstatymų nustatyta tvarka nustatyta, jog nuteisimas, kardomasis kalinimas (suėmimas), sulaikymas, procesinių prievartos priemonių pritaikymas ar administracinės nuobaudos – arešto paskyrimas yra neteisėti. Asmuo, dėl kurio tarptautinė institucija yra priėmusi sprendimą dėl žalos atlyginimo (kompensacijos išmokėjimo), tačiau nėra nustačiusi piniginės kompensacijos dydžio, turi teisę kreiptis į Teisingumo ministeriją dėl žalos dydžio nustatymo ir žalos atlyginimo. Teisingumo ministerija turi teisę įvykdyti tarptautinių institucijų sprendimus dėl žalos atlyginimo (kompensacijos išmokėjimo) ir tuo atveju, kai nėra asmens prašymo.
+1. Asmuo turi teisę kreiptis į Teisingumo ministeriją dėl žalos, atsiradusios dėl neteisėto nuteisimo, neteisėto kardomojo kalinimo (suėmimo), neteisėto sulaikymo, neteisėto procesinių prievartos priemonių pritaikymo, neteisėto administracinės nuobaudos – arešto paskyrimo, atlyginimo (Lietuvos Respublikos civilinio kodekso 6.272 straipsnio 1 dalis) ne teismo tvarka ne vėliau kaip per 3 metus nuo to laiko, kai jis sužinojo arba turėjo sužinoti, kad įstatymų nustatyta tvarka nustatyta, jog nuteisimas, kardomasis kalinimas (suėmimas), sulaikymas, procesinių prievartos priemonių pritaikymas ar administracinės nuobaudos – arešto paskyrimas yra neteisėti. Asmuo, dėl kurio tarptautinė institucija yra priėmusi sprendimą dėl žalos atlyginimo (kompensacijos išmokėjimo), tačiau nėra nustačiusi piniginės kompensacijos dydžio, ne vėliau kaip per 3 metus nuo sprendimo priėmimo dienos turi teisę kreiptis į Teisingumo ministeriją dėl žalos dydžio nustatymo ir žalos atlyginimo.
 Straipsnio dalies pakeitimai:
 [Nr. IX-2092](../../pakeitimai/2004/IX-2092.md), 2004-03-30, Žin., 2004, Nr. 55-1888 (2004-04-16), i. k. 1041010ISTA0IX-2092
+[Nr. XIV-1377](../../pakeitimai/2022/XIV-1377.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15469
 
 2. Ne teismo tvarka neatlyginama žala asmeniui:
 
@@ -131,13 +138,17 @@ Straipsnio dalies pakeitimai:
 
 5. Teisingumo ministerija, nagrinėdama asmens prašymą atlyginti žalą ne teismo tvarka, turi teisę iš valstybės institucijų, įstaigų, kitų juridinių bei fizinių asmenų gauti žalos dydžiui apskaičiuoti reikalingą informaciją.
 
-6. Teisingumo ministerija ne vėliau kaip per 3 mėnesius nuo asmens prašymo atlyginti žalą ne teismo tvarka ir visų žalos dydžiui apskaičiuoti reikalingų dokumentų gavimo turi asmeniui pateikti motyvuotą rašytinį siūlymą dėl žalos atlyginimo ne teismo tvarka ir nustatyti protingą, bet ne ilgesnį negu vieno mėnesio terminą, per kurį asmuo gali atvykti į Teisingumo ministeriją pasirašyti taikos sutartį, arba motyvuotą rašytinį atsisakymą atlyginti žalą ne teismo tvarka. Jei asmuo per nustatytą terminą neatvyksta pasirašyti taikos sutarties, laikoma, kad jis nesutiko su siūlomu žalos atlyginimu. Jei asmuo negalėjo atvykti dėl svarbių priežasčių, Teisingumo ministerija nustato papildomą terminą taikos sutarčiai pasirašyti.
+6. Teisingumo ministerija ne vėliau kaip per 3 mėnesius nuo asmens prašymo atlyginti žalą ne teismo tvarka ir visų žalos dydžiui apskaičiuoti reikalingų dokumentų gavimo dienos turi asmeniui pateikti motyvuotą rašytinį siūlymą dėl žalos atlyginimo ne teismo tvarka ir nustatyti protingą, bet ne ilgesnį negu vieno mėnesio terminą, per kurį asmuo gali pasirašyti taikos sutartį, arba motyvuotą rašytinį atsisakymą atlyginti žalą ne teismo tvarka. Jei asmuo per nustatytą terminą nepasirašo taikos sutarties, laikoma, kad jis nesutiko su siūlomu žalos atlyginimu. Jei asmuo negalėjo pasirašyti taikos sutarties dėl svarbių priežasčių, Teisingumo ministerija nustato papildomą terminą taikos sutarčiai pasirašyti.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1377](../../pakeitimai/2022/XIV-1377.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15469
 
 7. Taikos sutartį pasirašo teisingumo ministras arba jo įgaliotas asmuo ir Teisingumo ministerijai prašymą atlyginti žalą ne teismo tvarka pateikęs asmuo arba jo atstovas. Sutarties formą nustato teisingumo ministras.
 
 8. Jei Teisingumo ministerijai prašymą atlyginti žalą ne teismo tvarka pateikęs asmuo kreipiasi į teismą dėl žalos, atsiradusios dėl tų pačių neteisėtų veiksmų, atlyginimo, Teisingumo ministerija sustabdo asmens prašymo atlyginti žalą ne teismo tvarka nagrinėjimą iki teismo sprendimo dėl žalos atlyginimo įsiteisėjimo, bylos nutraukimo arba pareiškimo palikimo nenagrinėto.
 
-9. Asmuo, kuris nesutiko su Teisingumo ministerijos siūlymu dėl žalos atlyginimo ne teismo tvarka, atsisakė žalos atlyginimo ne teismo tvarka ar šio straipsnio 6 dalyje nustatytu laiku neatvyko pasirašyti taikos sutarties, turi teisę kreiptis į teismą dėl žalos atlyginimo Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka.
+9. Asmuo, kuris nesutiko su Teisingumo ministerijos siūlymu dėl žalos atlyginimo ne teismo tvarka, atsisakė žalos atlyginimo ne teismo tvarka ar nepasirašė šio straipsnio 6 dalyje nurodytos taikos sutarties, turi teisę kreiptis į teismą dėl žalos atlyginimo Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1377](../../pakeitimai/2022/XIV-1377.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15469
 
 10. Ne vėliau kaip per 3 dienas nuo ieškinio dėl žalos, atsiradusios dėl neteisėto nuteisimo, neteisėto kardomojo kalinimo (suėmimo), neteisėto sulaikymo, neteisėto procesinių prievartos priemonių pritaikymo, neteisėto administracinės nuobaudos – arešto paskyrimo, atlyginimo, taip pat dėl žalos atlyginimo tarptautinės institucijos sprendimo pagrindu priėmimo teismas išsiunčia Teisingumo ministerijai gauto ieškinio nuorašą. Teismas ne vėliau kaip per 3 dienas nuo sprendimo dėl žalos, atsiradusios dėl neteisėto nuteisimo, neteisėto kardomojo kalinimo (suėmimo), neteisėto sulaikymo, neteisėto procesinių prievartos priemonių pritaikymo, neteisėto administracinės nuobaudos – arešto paskyrimo, atlyginimo, taip pat sprendimo dėl žalos atlyginimo tarptautinės institucijos sprendimo pagrindu priėmimo ar taikos sutarties patvirtinimo šių dokumentų nuorašus išsiunčia Teisingumo ministerijai.
 Straipsnio dalies pakeitimai:
@@ -145,10 +156,11 @@ Straipsnio dalies pakeitimai:
 
 4 straipsnis. Ne teismo tvarka atlyginamos žalos dydžio nustatymas
 
-1. Asmeniui, kuriam žala atsirado dėl neteisėto nuteisimo, neteisėto kardomojo kalinimo (suėmimo), neteisėto sulaikymo, neteisėto procesinių prievartos priemonių pritaikymo, neteisėto administracinės nuobaudos – arešto paskyrimo (Lietuvos Respublikos civilinio kodekso 6.272 straipsnio 1 dalis), taip pat asmeniui, dėl kurio tarptautinė institucija yra priėmusi sprendimą dėl žalos atlyginimo (kompensacijos išmokėjimo), tačiau nėra nustačiusi piniginės kompensacijos dydžio, ne teismo tvarka atlyginama reali turtinė žala, t. y. turto netekimas arba sužalojimas, turėtos išlaidos, negautos pajamos (negautas darbo užmokestis ar kitos darbinės pajamos atskaičius mokesčius ir privalomojo valstybinio socialinio draudimo bei privalomojo sveikatos draudimo įmokas; pašalpos; pensijos), kurias asmuo būtų gavęs, jeigu nebūtų buvę neteisėtų veiksmų, taip pat neturtinė žala, apskaičiuota šio straipsnio nustatyta tvarka. Ne teismo tvarka atlyginamos turtinės žalos dydis negali viršyti 2 900 eurų, o neturtinės žalos dydis negali viršyti 1 500 eurų. Teisingumo ministerija, atlygindama žalą dėl negauto darbo užmokesčio, sumoka privalomojo valstybinio socialinio draudimo įmokas (mokamas darbdavio ir darbuotojo) į Valstybinio socialinio draudimo fondo biudžetą už laikotarpį, per kurį asmuo negavo darbo užmokesčio dėl neteisėtų veiksmų. Privalomojo valstybinio socialinio draudimo įmokos neįskaičiuojamos į asmeniui atlyginamos turtinės žalos sumą.
+1. Asmeniui, kuriam žala atsirado dėl neteisėto nuteisimo, neteisėto kardomojo kalinimo (suėmimo), neteisėto sulaikymo, neteisėto procesinių prievartos priemonių pritaikymo, neteisėto administracinės nuobaudos – arešto paskyrimo (Lietuvos Respublikos civilinio kodekso 6.272 straipsnio 1 dalis), taip pat asmeniui, dėl kurio tarptautinė institucija yra priėmusi sprendimą dėl žalos atlyginimo (kompensacijos išmokėjimo), tačiau nėra nustačiusi piniginės kompensacijos dydžio, ne teismo tvarka atlyginama reali turtinė žala, t. y. turto netekimas arba sužalojimas, turėtos išlaidos, negautos pajamos (negautas darbo užmokestis ar kitos darbinės pajamos, atskaičius mokesčius ir privalomojo valstybinio socialinio draudimo bei privalomojo sveikatos draudimo įmokas; pašalpos; pensijos), kurias asmuo būtų gavęs, jeigu nebūtų buvę neteisėtų veiksmų, taip pat neturtinė žala, apskaičiuota šio straipsnio nustatyta tvarka. Ne teismo tvarka atlyginamos turtinės žalos dydis negali viršyti 2 900 eurų, o neturtinės žalos dydis negali viršyti 1 500 eurų. Teisingumo ministerija, atlygindama žalą dėl negauto darbo užmokesčio, sumoka pagal Lietuvos Respublikos valstybinio socialinio draudimo įstatymą ir Lietuvos Respublikos gyventojų pajamų mokesčio įstatymą darbdavio ir darbuotojo mokėtinas įmokas ir mokesčius už laikotarpį, per kurį asmuo negavo darbo užmokesčio dėl neteisėtų veiksmų. Privalomojo valstybinio socialinio draudimo įmokos ir gyventojų pajamų mokestis neįskaičiuojami į asmeniui atlyginamos turtinės žalos sumą.
 Straipsnio dalies pakeitimai:
 [Nr. IX-2092](../../pakeitimai/2004/IX-2092.md), 2004-03-30, Žin., 2004, Nr. 55-1888 (2004-04-16), i. k. 1041010ISTA0IX-2092
 [Nr. XII-1257](../../pakeitimai/2014/XII-1257.md), 2014-10-16, paskelbta TAR 2014-10-27, i. k. 2014-14861
+[Nr. XIV-1377](../../pakeitimai/2022/XIV-1377.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15469
 
 2. Asmeniui, dirbusiam pagal darbo sutartį, žalos dydis už neteisėto kalinimo, neteisėto kardomojo kalinimo (suėmimo), neteisėto sulaikymo ar neteisėtos administracinės nuobaudos – arešto laiką apskaičiuojamas pagal vidutinį darbo užmokestį, kuris apskaičiuojamas Lietuvos Respublikos Vyriausybės nustatyta tvarka.
 
@@ -195,7 +207,9 @@ Straipsnio dalies pakeitimai:
 
 2. Bylose, iškeltose dėl sutartinių santykių, valstybei teisme, arbitraže atstovauja sutartį pasirašiusi institucija. Jeigu ši institucija likviduota ar reorganizuota, valstybei atstovauja šios institucijos teisių ir (ar) funkcijų perėmėjas, o kai jo nėra, – Lietuvos Respublikos Vyriausybė ar jos įgaliota institucija.
 
-3. Europos Sąjungos Teisingumo Teisme ir Europos laisvosios prekybos asociacijos teisme Lietuvos valstybei atstovauja Lietuvos Respublikos Vyriausybė ar jos įgaliota valstybės institucija (įstaiga). Europos Žmogaus Teisių Teisme, Jungtinių Tautų Žmogaus teisių komitete nagrinėjant bylas prieš Lietuvos Respubliką valstybei atstovauja Lietuvos Respublikos Vyriausybės atstovas Europos Žmogaus Teisių Teisme.
+3. Europos Sąjungos Teisingumo Teisme ir Europos laisvosios prekybos asociacijos teisme Lietuvos valstybei atstovauja Lietuvos Respublikos Vyriausybė ar jos įgaliota valstybės institucija (įstaiga). Europos Žmogaus Teisių Teisme, Jungtinių Tautų Žmogaus teisių komitete, Lietuvos Respublikos Vyriausybės pavedimu – ir kituose Jungtinių Tautų komitetuose nagrinėjant bylas prieš Lietuvos Respubliką valstybei atstovauja Lietuvos Respublikos Vyriausybės atstovas Europos Žmogaus Teisių Teisme.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1377](../../pakeitimai/2022/XIV-1377.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15469
 
 4. Atstovaujant valstybei, laikomasi šių principų:
 
@@ -317,4 +331,9 @@ Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-370](../../pakeitimai/2021/XIV-370.md), 2021-05-27, paskelbta TAR 2021-06-09, i. k. 2021-13178
 Lietuvos Respublikos žalos, atsiradusios dėl valdžios institucijų neteisėtų veiksmų, atlyginimo ir atstovavimo valstybei ir Lietuvos Respublikos Vyriausybei įstatymo Nr. IX-895 1, 3 straipsnių pakeitimo ir įstatymo papildymo 2-1 straipsniu įstatymas
 
-part_19fa5b06dfad4c37adc2b9df878e67c9_end
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1377](../../pakeitimai/2022/XIV-1377.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15469
+Lietuvos Respublikos žalos, atsiradusios dėl valdžios institucijų neteisėtų veiksmų, atlyginimo ir atstovavimo valstybei ir Lietuvos Respublikos Vyriausybei įstatymo Nr. IX-895 2, 3, 4 ir 5-1 straipsnių pakeitimo įstatymas
+
+part_7ca4a315255d49e5a6e87733044041e1_end
