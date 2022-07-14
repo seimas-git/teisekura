@@ -132,9 +132,10 @@ Straipsnio dalies pakeitimai:
 
 10 straipsnis. Antstolio veiklos apribojimas
 
-1. Antstolis, vykdydamas šiame Įstatyme numatytą veiklą, negali eiti kitų mokamų pareigų įmonėse, įstaigose ir organizacijose ar dirbti kito darbo, išskyrus darbą antstolių savivaldos institucijose ir mokslinę, kūrybinę ar pedagoginę veiklą, darbą visų lygių rinkimų ir referendumo komisijose. Be to, antstolis negali būti renkamas (skiriamas) įmonės, kurios veikla yra susijusi su skolų išieškojimu, turto saugojimu, turto vertinimu, teisinėmis konsultacijomis, tarpininkavimo paslaugų teikimu, valdymo organų nariu. Atlikdamas šiame Įstatyme nustatytas funkcijas, antstolis negali naudotis juridinio asmens, kurio dalyvis yra jis pats, jo sutuoktinis (sugyventinis) ar artimasis giminaitis, paslaugomis, taip pat negali naudotis sutuoktinio (sugyventinio) ar artimųjų giminaičių paslaugomis.
+1. Antstolis, vykdydamas šiame Įstatyme numatytą veiklą, negali eiti kitų mokamų pareigų įmonėse, įstaigose ir organizacijose ar dirbti kito darbo, išskyrus darbą antstolių savivaldos institucijose ir mokslinę, kūrybinę ar pedagoginę veiklą, savanoriškos nenuolatinės karo tarnybos atlikimą, darbą visų lygių rinkimų ir referendumo komisijose. Be to, antstolis negali būti renkamas (skiriamas) įmonės, kurios veikla yra susijusi su skolų išieškojimu, turto saugojimu, turto vertinimu, teisinėmis konsultacijomis, tarpininkavimo paslaugų teikimu, valdymo organų nariu. Atlikdamas šiame Įstatyme nustatytas funkcijas, antstolis negali naudotis juridinio asmens, kurio dalyvis yra jis pats, jo sutuoktinis (sugyventinis) ar artimasis giminaitis, paslaugomis, taip pat negali naudotis sutuoktinio (sugyventinio) ar artimųjų giminaičių paslaugomis.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2722](../../pakeitimai/2019/XIII-2722.md), 2019-12-19, paskelbta TAR 2019-12-30, i. k. 2019-21593
+[Nr. XIV-1361](../../pakeitimai/2022/XIV-1361.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15455
 
 2. Antstolis gali būti arbitru, kai ginčai sprendžiami arbitraže, ir gauti už tai atlygį. Atlikdamas arbitro funkcijas, antstolis privalo vengti interesų konflikto ar kitų aplinkybių, kurios galėtų kelti abejonių jo objektyvumu ir nešališkumu atliekant įstatymų nustatytas funkcijas. Antstolis negali būti arbitru ginčuose, kylančiuose iš santykių, dėl kurių jis jau yra atlikęs įstatymų nustatytas funkcijas. Be to, antstolis negali atlikti įstatymų nustatytų funkcijų dėl tų santykių, iš kurių kilusiame ginče jis buvo arbitru.
 
@@ -560,7 +561,9 @@ Straipsnio dalies pakeitimai:
 
 32 straipsnis. Antstolio padėjėjo veiklos apribojimas
 
-1. Antstolio padėjėjas negali eiti kitų mokamų pareigų įmonėse, įstaigose ir organizacijose ar dirbti kito darbo, išskyrus mokslinę, kūrybinę ar pedagoginę veiklą, darbą visų lygių rinkimų ir referendumo komisijose, taip pat negali būti renkamas (skiriamas) įmonės, kurios veikla yra susijusi su skolų išieškojimu, turto saugojimu, turto vertinimu, teisinėmis konsultacijomis, tarpininkavimo paslaugų teikimu, valdymo organų nariu.
+1. Antstolio padėjėjas negali eiti kitų mokamų pareigų įmonėse, įstaigose ir organizacijose ar dirbti kito darbo, išskyrus mokslinę, kūrybinę ar pedagoginę veiklą, savanoriškos nenuolatinės karo tarnybos atlikimą, darbą visų lygių rinkimų ir referendumo komisijose, taip pat negali būti renkamas (skiriamas) įmonės, kurios veikla yra susijusi su skolų išieškojimu, turto saugojimu, turto vertinimu, teisinėmis konsultacijomis, tarpininkavimo paslaugų teikimu, valdymo organų nariu.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1361](../../pakeitimai/2022/XIV-1361.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15455
 
 2. Antstolio padėjėjas gali būti arbitru, kai ginčai sprendžiami arbitraže, ir gauti už tai atlygį. Atlikdamas arbitro funkcijas, antstolio padėjėjas privalo vengti interesų konflikto ar kitų aplinkybių, kurios galėtų kelti abejonių jo objektyvumu ir nešališkumu atliekant įstatymų nustatytas funkcijas. Antstolio padėjėjas negali būti arbitru ginčuose, kylančiuose iš tų santykių, dėl kurių jis jau yra atlikęs įstatymų nustatytas funkcijas. Be to, antstolio padėjėjas negali atlikti įstatymų nustatytų funkcijų dėl tų santykių, iš kurių kilusiame ginče jis buvo arbitru.
 
@@ -972,3 +975,8 @@ Lietuvos Respublikos antstolių įstatymo Nr. IX-876 5, 6, 8, 11, 12, 13, 14, 15
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-612](../../pakeitimai/2021/XIV-612.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23534
 Lietuvos Respublikos antstolių įstatymo Nr. IX-876 5, 12 ir 39 straipsnių pakeitimo įstatymas
+
+20.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1361](../../pakeitimai/2022/XIV-1361.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15455
+Lietuvos Respublikos antstolių įstatymo Nr. IX-876 10 ir 32 straipsnių pakeitimo įstatymas
