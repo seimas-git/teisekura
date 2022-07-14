@@ -31,11 +31,15 @@ BENDROSIOS NUOSTATOS
 Straipsnio punkto pakeitimai:
 [Nr. XIV-950](../../pakeitimai/2022/XIV-950.md), 2022-03-17, paskelbta TAR 2022-03-22, i. k. 2022-05128
 
-5) Australijos, Japonijos, Jungtinių Amerikos Valstijų, Kanados, Naujosios Zelandijos, Pietų Korėjos piliečiams ir jų šeimos nariams, kuriems išduoti leidimai laikinai gyventi Lietuvos Respublikoje.
+5) Australijos, Japonijos, Jungtinių Amerikos Valstijų, Kanados, Naujosios Zelandijos, Pietų Korėjos piliečiams ir jų šeimos nariams, kuriems išduoti leidimai laikinai gyventi Lietuvos Respublikoje;
 5 punkto redakcija, įsigaliojanti Jungtinės Didžiosios Britanijos ir Šiaurės Airijos Karalystės išstojimo iš Europos Sąjungos dieną:
-5) Australijos, Japonijos, Jungtinių Amerikos Valstijų, Kanados, Naujosios Zelandijos, Pietų Korėjos piliečiams ir jų šeimos nariams, kuriems išduoti leidimai laikinai gyventi Lietuvos Respublikoje, ir Jungtinės Didžiosios Britanijos ir Šiaurės Airijos Karalystės piliečiams ir jų šeimos nariams, kuriems išduoti dokumentai, suteikiantys teisę gyventi Lietuvos Respublikoje.
+5) Australijos, Japonijos, Jungtinių Amerikos Valstijų, Kanados, Naujosios Zelandijos, Pietų Korėjos piliečiams ir jų šeimos nariams, kuriems išduoti leidimai laikinai gyventi Lietuvos Respublikoje, ir Jungtinės Didžiosios Britanijos ir Šiaurės Airijos Karalystės piliečiams ir jų šeimos nariams, kuriems išduoti dokumentai, suteikiantys teisę gyventi Lietuvos Respublikoje;
 Papildyta straipsnio punktu:
 [Nr. XIII-2347](../../pakeitimai/2019/XIII-2347.md), 2019-07-16, paskelbta TAR 2019-07-29, i. k. 2019-12438
+
+6) užsieniečiams, kuriems leidimas laikinai gyventi Lietuvos Respublikoje išduotas kaip ketinantiems dirbti Lietuvos Respublikoje aukštos profesinės kvalifikacijos reikalaujantį darbą.
+Papildyta straipsnio punktu:
+[Nr. XIV-1286](../../pakeitimai/2022/XIV-1286.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15435
 
 4. Šis įstatymas taip pat taikomas asmenims, kuriems taikomi Europos Sąjungos socialinės apsaugos sistemų koordinavimo reglamentai.
 
@@ -235,6 +239,10 @@ priedas
 
 2. 2014 m. balandžio 16 d. Europos Parlamento ir Tarybos direktyva 2014/54/ES dėl priemonių, kad darbuotojai galėtų lengviau naudotis laisvo darbuotojų judėjimo teisėmis.
 
+3. 2021 m. spalio 20 d. Europos Parlamento ir Tarybos direktyva (ES) 2021/1883 dėl trečiųjų šalių piliečių atvykimo ir apsigyvenimo siekiant dirbti aukštos kvalifikacijos darbą sąlygų, kuria panaikinama Tarybos direktyva 2009/50/EB.
+Papildyta punktu:
+[Nr. XIV-1286](../../pakeitimai/2022/XIV-1286.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15435
+
 Priedo pakeitimai:
 [Nr. XIV-950](../../pakeitimai/2022/XIV-950.md), 2022-03-17, paskelbta TAR 2022-03-22, i. k. 2022-05128
 
@@ -273,6 +281,11 @@ Lietuvos Respublikos tikslinių kompensacijų įstatymo Nr. XII-2507 1 straipsni
 7.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-950](../../pakeitimai/2022/XIV-950.md), 2022-03-17, paskelbta TAR 2022-03-22, i. k. 2022-05128
+Lietuvos Respublikos tikslinių kompensacijų įstatymo Nr. XII-2507 1 straipsnio ir priedo pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1286](../../pakeitimai/2022/XIV-1286.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15435
 Lietuvos Respublikos tikslinių kompensacijų įstatymo Nr. XII-2507 1 straipsnio ir priedo pakeitimo įstatymas
 
 part_a8e5ae3c69504d7cb9d75726cd814662_end
