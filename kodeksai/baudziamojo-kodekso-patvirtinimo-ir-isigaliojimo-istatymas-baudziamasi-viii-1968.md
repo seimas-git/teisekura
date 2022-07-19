@@ -2999,11 +2999,12 @@ Tas, kas necenzūriniais žodžiais, įžūliais veiksmais, grasinimais, patyči
 baudžiamas viešaisiais darbais arba bauda, arba laisvės apribojimu, arba areštu.
 
 XXVI SKYRIUS
-NUSIKALTIMAI ASMENŲ RINKIMŲ TEISĖMS IR LIETUVOS RESPUBLIKOS PREZIDENTO, SEIMO, EUROPOS PARLAMENTO BEI SAVIVALDYBIŲ TARYBŲ RINKIMŲ AR REFERENDUMŲ TVARKAI, POLITINIŲ PARTIJŲ IR POLITINIŲ KAMPANIJŲ FINANSAVIMO TVARKAI
+NUSIKALTIMAI ASMENŲ RINKIMŲ TEISĖMS IR LIETUVOS RESPUBLIKOS PREZIDENTO, SEIMO, EUROPOS PARLAMENTO, SAVIVALDYBIŲ TARYBŲ IR MERŲ RINKIMŲ AR REFERENDUMŲ TVARKAI, POLITINIŲ ORGANIZACIJŲ, ANALITINIŲ CENTRŲ IR POLITINIŲ KAMPANIJŲ FINANSAVIMO TVARKAI
 Skyriaus pavadinimo pakeitimai:
 [Nr. X-1233](../pakeitimai/2007/X-1233.md), 2007-06-28, Žin., 2007, Nr. 81-3309 (2007-07-21)
 Pakeistas skyriaus pavadinimas:
 [Nr. XIII-2563](../pakeitimai/2019/XIII-2563.md), 2019-11-28, paskelbta TAR 2019-12-10, i. k. 2019-19871
+[Nr. XIV-1384](../pakeitimai/2022/XIV-1384.md), 2022-07-19, paskelbta TAR 2022-07-20, i. k. 2022-15855
 
 172 straipsnis. Trukdymas pasinaudoti rinkimų ar referendumo teise
 
@@ -3058,15 +3059,15 @@ Straipsnio pakeitimai:
 [Nr. IX-1495](../pakeitimai/2003/IX-1495.md), 2003-04-10, Žin., 2003, Nr. 38-1733 (2003-04-24)
 [Nr. XI-2393](../pakeitimai/2012/XI-2393.md), 2012-11-08, Žin., 2012, Nr. 133-6759 (2012-11-17)
 
-1751 straipsnis. Neteisėtas politinių partijų ir politinių kampanijų finansavimas
+1751 straipsnis. Neteisėtas politinių organizacijų, analitinių centrų ar politinių kampanijų finansavimas
 
-1. Tas, kas neteisėtai teikė lėšas ar kitokią paramą, kurių vertė viršija 500 MGL dydžio sumą, politinei partijai ar politinei kampanijai tiesiogiai ar netiesiogiai finansuoti arba šias lėšas ar paramą neteisėtai priėmė ar panaudojo politinės partijos ar politinės kampanijos veikloje,
+1. Tas, kas neteisėtai teikė lėšas ar kitokią paramą, kurių vertė viršija 500 MGL dydžio sumą, politinei organizacijai, analitiniam centrui ar politinei kampanijai tiesiogiai ar netiesiogiai finansuoti arba šias lėšas ar paramą neteisėtai priėmė ar panaudojo politinės organizacijos, analitinio centro ar politinės kampanijos veikloje,
 baudžiamas bauda arba laisvės atėmimu iki ketverių metų.
 
 2. Už šiame straipsnyje numatytas veikas atsako ir juridinis asmuo.
 
-Papildyta straipsniu:
-[Nr. XIII-2563](../pakeitimai/2019/XIII-2563.md), 2019-11-28, paskelbta TAR 2019-12-10, i. k. 2019-19871
+Straipsnio pakeitimai:
+[Nr. XIV-1384](../pakeitimai/2022/XIV-1384.md), 2022-07-19, paskelbta TAR 2022-07-20, i. k. 2022-15855
 
 XXVII SKYRIUS
 NUSIKALTIMAI IR BAUDŽIAMIEJI NUSIŽENGIMAI ASMENS SOCIALINĖMS TEISĖMS
@@ -5138,11 +5139,14 @@ baudžiamas areštu arba laisvės atėmimu iki penkerių metų.
 
 3. Už šio straipsnio 1 dalyje numatytą veiką asmuo atsako tik tuo atveju, kai yra nukentėjusio asmens skundas ar jo teisėto atstovo pareiškimas, ar prokuroro reikalavimas.
 
-295 straipsnis. Neteisėtas specialios technikos įrengimas ar panaudojimas informacijai rinkti
+295 straipsnis. Neteisėtas techninių priemonių įrengimas ar panaudojimas informacijai rinkti
 
-Tas, kas neteisėtai įrengė ar panaudojo specialią techniką žmogui sekti, informacijai apie valstybės, savivaldybės instituciją, įstaigą ar jų tarnautoją, politinę partiją, visuomeninę organizaciją ar jų narį, kitą juridinį ar fizinį asmenį rinkti,
+Tas, kas neteisėtai įrengė ar panaudojo technines priemones informacijai apie valstybės, savivaldybės instituciją, įstaigą ar jų tarnautoją, politinę organizaciją ar asociaciją arba jų narį, kitą juridinį ar fizinį asmenį rinkti,
 
 baudžiamas bauda arba areštu, arba laisvės atėmimu iki ketverių metų.
+
+Straipsnio pakeitimai:
+[Nr. XIV-1384](../pakeitimai/2022/XIV-1384.md), 2022-07-19, paskelbta TAR 2022-07-20, i. k. 2022-15855
 
 296 straipsnis. Tarnybos paslapties pagrobimas ar kitoks neteisėtas įgijimas
 
@@ -5542,7 +5546,7 @@ Straipsnio dalies pakeitimai:
 Straipsnio pakeitimai:
 [Nr. XI-1520](../pakeitimai/2011/XI-1520.md), 2011-06-23, Žin., 2011, Nr. 86-4162 (2011-07-13)
 
-part_76851eec9d2e46509080c37085106dde_end
+part_27e44d84642e48338f3997bf83e6e1bd_end
 
 Lietuvos Respublikos
 baudžiamojo kodekso
@@ -6216,3 +6220,8 @@ Lietuvos Respublikos baudžiamojo kodekso 60, 129, 135, 138, 169, 170, 170-1 ir 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1117](../pakeitimai/2022/XIV-1117.md), 2022-05-24, paskelbta TAR 2022-06-01, i. k. 2022-11875
 Lietuvos Respublikos baudžiamojo kodekso 9-1, 118 ir 119 straipsnių pakeitimo įstatymas
+
+49.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1384](../pakeitimai/2022/XIV-1384.md), 2022-07-19, paskelbta TAR 2022-07-20, i. k. 2022-15855
+Lietuvos Respublikos baudžiamojo kodekso XXVI skyriaus pavadinimo, 175-1 ir 295 straipsnių pakeitimo įstatymas
