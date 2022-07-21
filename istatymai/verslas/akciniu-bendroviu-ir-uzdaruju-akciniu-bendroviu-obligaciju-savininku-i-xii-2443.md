@@ -13,6 +13,10 @@ Vilnius
 
 2. Šis įstatymas obligacijų išleidimui ir atsiskaitymui už jas taikomas tiek, kiek to nereguliuoja Lietuvos Respublikos akcinių bendrovių įstatymas (toliau – Akcinių bendrovių įstatymas) ir Lietuvos Respublikos vertybinių popierių įstatymas (toliau – Vertybinių popierių įstatymas).
 
+3. Šis įstatymas netaikomas pakeitimo vertybiniais popieriais bendrovių leidžiamiems skolos vertybiniams popieriams, išskyrus Lietuvos Respublikos pakeitimo vertybiniais popieriais ir padengtųjų obligacijų įstatymo 18 ir 23 straipsniuose nurodytus atvejus.
+Papildyta straipsnio dalimi:
+[Nr. XIV-1333](../../pakeitimai/2022/XIV-1333.md), 2022-06-30, paskelbta TAR 2022-07-13, i. k. 2022-15398
+
 2 straipsnis. Pagrindinės šio įstatymo sąvokos
 
 1. Obligacijų savininkų patikėtinis – asmuo, kuris atstovauja obligacijų savininkams, veikia jų naudai ir gina jų interesus palaikydamas ryšius su bendrove ir trečiaisiais asmenimis.
@@ -266,4 +270,9 @@ Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2363](../../pakeitimai/2019/XIII-2363.md), 2019-07-16, paskelbta TAR 2019-07-19, i. k. 2019-11985
 Lietuvos Respublikos akcinių bendrovių ir uždarųjų akcinių bendrovių obligacijų savininkų interesų gynimo įstatymo Nr. XII-2443 3 straipsnio pakeitimo įstatymas
 
-part_3fedf8fe84ff461f83aca39867a9effc_end
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1333](../../pakeitimai/2022/XIV-1333.md), 2022-06-30, paskelbta TAR 2022-07-13, i. k. 2022-15398
+Lietuvos Respublikos akcinių bendrovių ir uždarųjų akcinių bendrovių obligacijų savininkų interesų gynimo įstatymo Nr. XII-2443 1 straipsnio pakeitimo įstatymas
+
+part_1ccb556d9d16484f967b3085fb474bfa_end
