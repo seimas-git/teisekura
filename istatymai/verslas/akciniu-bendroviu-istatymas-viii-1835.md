@@ -31,10 +31,15 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XIII-1883](../../pakeitimai/2018/XIII-1883.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00239
 
-5. Įstatymo nuostatos yra suderintos su šio Įstatymo priede pateiktais Europos Sąjungos teisės aktais.
+5. Šis Įstatymas specialiosios paskirties bendrovėms, nurodytoms Lietuvos Respublikos pakeitimo vertybiniais popieriais ir padengtųjų obligacijų įstatyme, taikomas tiek, kiek Pakeitimo vertybiniais popieriais ir padengtųjų obligacijų įstatyme nenustatyta kitaip.
+Papildyta straipsnio dalimi:
+[Nr. XIV-1332](../../pakeitimai/2022/XIV-1332.md), 2022-06-30, paskelbta TAR 2022-07-13, i. k. 2022-15397
+
+6. Įstatymo nuostatos yra suderintos su šio Įstatymo priede pateiktais Europos Sąjungos teisės aktais.
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XII-2062](../../pakeitimai/2015/XII-2062.md), 2015-11-24, paskelbta TAR 2015-12-02, i. k. 2015-19173
 [Nr. XIII-1883](../../pakeitimai/2018/XIII-1883.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00239
+[Nr. XIV-1332](../../pakeitimai/2022/XIV-1332.md), 2022-06-30, paskelbta TAR 2022-07-13, i. k. 2022-15397
 
 Straipsnio pakeitimai:
 [Nr. X-715](../../pakeitimai/2006/X-715.md), 2006-06-22, Žin., 2006, Nr. 77-2964 (2006-07-14)
@@ -717,8 +722,6 @@ Straipsnio dalies pakeitimai:
 
 3. Akcininkas gali balsuoti raštu užpildydamas bendrąjį balsavimo biuletenį. Užpildytas bendrasis balsavimo biuletenis bendrovei gali būti perduotas elektroninių ryšių priemonėmis, jeigu užtikrinamas perduodamos informacijos saugumas ir galima nustatyti akcininko tapatybę.
 
-4. Bendrovė gali sudaryti galimybę akcininkams visuotiniame akcininkų susirinkime dalyvauti ir balsuoti elektroninių ryšių priemonėmis.
-4 dalies redakcija nuo 2020-09-03:
 4. Bendrovė gali sudaryti galimybę akcininkams visuotiniame akcininkų susirinkime dalyvauti ir balsuoti elektroninių ryšių priemonėmis. Akcinė bendrovė, kurios akcijomis leista prekiauti reguliuojamoje rinkoje, privalo užtikrinti, kad tais atvejais, kai akcininkas ar jo įgaliotinis visuotiniame akcininkų susirinkime dalyvavo ir balsavo elektroninių ryšių priemonėmis, jam nedelsiant būtų išsiųstas balsavimo elektroninių ryšių priemonėmis rezultato gavimo patvirtinimas ir akcininko ar jo įgaliotinio prašymu, kuris gali būti pateiktas ne vėliau kaip per 7 dienas nuo visuotinio akcininkų susirinkimo dienos, būtų pateiktas patvirtinimas, kad jo balsas užregistruotas ir įskaitytas tinkamai (nebent jis jau turi šią informaciją). Jeigu šioje dalyje nurodytą patvirtinimą gauna juridinis asmuo, kuris, vadovaujantis Finansinių priemonių rinkų įstatymu, yra atidaręs ir tvarko akcininko asmeninę vertybinių popierių sąskaitą, jis nedelsdamas bet kokiomis priemonėmis šį patvirtinimą perduoda akcininkui ar jo įgaliotiniui. Jeigu perduodant patvirtinimą yra daugiau negu vienas juridinis asmuo, kuris, vadovaujantis Finansinių priemonių rinkų įstatymu, turi teisę atidaryti ir tvarkyti finansinių priemonių asmenines sąskaitas, taikomos Finansinių priemonių rinkų įstatymo 89 straipsnio 9–11 dalys.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2249](../../pakeitimai/2019/XIII-2249.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11167
@@ -3435,7 +3438,7 @@ Priedo pakeitimai:
 Priedo pakeitimai:
 [Nr. XIV-688](../../pakeitimai/2021/XIV-688.md), 2021-11-23, paskelbta TAR 2021-12-03, i. k. 2021-25115
 
-part_a83e74f421334b9eb3777a90428f5701_end
+part_af5475a7bfbb42ebb5002455ab0c9852_end
 
 Pakeitimai:
 
@@ -3698,3 +3701,8 @@ Lietuvos Respublikos akcinių bendrovių įstatymo Nr. VIII-1835 2, 55 ir 78 str
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-688](../../pakeitimai/2021/XIV-688.md), 2021-11-23, paskelbta TAR 2021-12-03, i. k. 2021-25115
 Lietuvos Respublikos akcinių bendrovių įstatymo Nr. VIII-1835 20, 37-2, 39, 47-2, 58, 59, 63, 74, 76 straipsnių ir priedo pakeitimo įstatymas
+
+20.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1332](../../pakeitimai/2022/XIV-1332.md), 2022-06-30, paskelbta TAR 2022-07-13, i. k. 2022-15397
+Lietuvos Respublikos akcinių bendrovių įstatymo Nr. VIII-1835 1 straipsnio pakeitimo įstatymas
