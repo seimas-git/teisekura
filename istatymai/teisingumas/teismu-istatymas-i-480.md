@@ -643,6 +643,13 @@ Straipsnio pakeitimai:
 Papildyta straipsniu:
 [Nr. XIII-2372](../../pakeitimai/2019/XIII-2372.md), 2019-07-16, paskelbta TAR 2019-08-05, i. k. 2019-12836
 
+442 straipsnis. Teisėjo informavimas apie jo darbo sąlygas
+
+Teisėjas informuojamas apie jo darbo sąlygas Teisėjų tarybos nustatyta tvarka.
+
+Papildyta straipsniu:
+[Nr. XIV-1195](../../pakeitimai/2022/XIV-1195.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15186
+
 ANTRASIS SKIRSNIS
 TEISĖJŲ NEPRIKLAUSOMUMO GARANTIJOS
 
@@ -2954,3 +2961,8 @@ Lietuvos Respublikos teismų įstatymo Nr. I-480 7, 36, 39, 45, 48, 53-1, 53-2, 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-919](../../pakeitimai/2022/XIV-919.md), 2022-01-20, paskelbta TAR 2022-01-26, i. k. 2022-01147
 Lietuvos Respublikos teismų įstatymo Nr. I-480 63 straipsnio pakeitimo įstatymas
+
+23.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1195](../../pakeitimai/2022/XIV-1195.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15186
+Lietuvos Respublikos teismų įstatymo Nr. I-480 papildymo 44-2 straipsniu įstatymas
