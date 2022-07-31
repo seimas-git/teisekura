@@ -1019,7 +1019,9 @@ Straipsnio pakeitimai:
 
 71 straipsnis. Neleistinumas teisėjui pakartotinai dalyvauti nagrinėjant bylas
 
-1. Teisėjas, dalyvavęs nagrinėjant civilinę bylą pirmosios instancijos teisme, negali dalyvauti nagrinėjant tą bylą apeliacinės instancijos teisme ir kasaciniame teisme, taip pat nagrinėjant bylą pirmosios instancijos teisme, jeigu panaikintas sprendimas, buvo priimtas jam dalyvaujant.
+1. Teisėjas, dalyvavęs nagrinėjant civilinę bylą pirmosios instancijos teisme, negali dalyvauti nagrinėjant tą bylą apeliacinės instancijos teisme ir kasaciniame teisme, taip pat nagrinėjant bylą pirmosios instancijos teisme, jeigu panaikintas sprendimas buvo priimtas jam dalyvaujant.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1353](../pakeitimai/2022/XIV-1353.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15449
 
 2. Teisėjas, dalyvavęs nagrinėjant civilinę bylą apeliacinės instancijos teisme, negali dalyvauti nagrinėjant tą bylą kasaciniame teisme ir pirmosios instancijos teisme, taip pat apeliacinės instancijos teisme, jeigu panaikintas sprendimas ar nutartis, kuriais byla išspręsta iš esmės, buvo priimti jam dalyvaujant apeliacinės instancijos teisme.
 
@@ -6974,7 +6976,9 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XIII-1291](../pakeitimai/2018/XIII-607.md), 2018-06-26, paskelbta TAR 2018-06-27, i. k. 2018-10595
 
-4) jeigu įvaikinti prašo vienas iš sutuoktinių, – notaro patvirtintas kito sutuoktinio rašytinis sutikimas įvaikinti, išskyrus įstatymų numatytus atvejus;
+4) jeigu įvaikinti prašo vienas iš sutuoktinių, – kito sutuoktinio rašytinis sutikimas įvaikinti, išskyrus įstatymų numatytus atvejus;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1353](../pakeitimai/2022/XIV-1353.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15449
 
 5) duomenys, kad įvaikintojas yra įrašytas į asmenų, norinčių įvaikinti, sąrašą ir kad įvaikinamasis yra įrašytas į įvaikinamų vaikų sąrašą, išskyrus Civiliniame kodekse nustatytus atvejus;
 Straipsnio punkto pakeitimai:
@@ -11645,3 +11649,8 @@ Lietuvos Respublikos civilinio proceso kodekso 494, 496-1, 500 ir 501 straipsni�
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1331](../pakeitimai/2022/XIV-1331.md), 2022-06-30, paskelbta TAR 2022-07-13, i. k. 2022-15396
 Lietuvos Respublikos civilinio proceso kodekso 746 straipsnio pakeitimo įstatymas
+
+56.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1353](../pakeitimai/2022/XIV-1353.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15449
+Lietuvos Respublikos civilinio proceso kodekso 71 ir 482 straipsnio pakeitimo įstatymas
