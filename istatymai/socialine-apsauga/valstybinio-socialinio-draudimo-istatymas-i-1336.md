@@ -539,9 +539,13 @@ Straipsnio dalies pakeitimai:
 
 3) savarankiškai dirbantiems asmenims, nurodytiems šio įstatymo 5 straipsnio 2 ar 3 dalyje, išskyrus šeimynos dalyvius;
 
-4) komandiruotam į Lietuvos Respubliką asmeniui, kuris nėra draudžiamas pagal šį įstatymą, tačiau informacija apie jį pateikta Lietuvos Respublikos įstatymo „Dėl užsieniečių teisinės padėties“ 62 straipsnio 7 dalyje nustatyta tvarka (toliau šiame straipsnyje – komandiruotas užsienietis).
+4) komandiruotam į Lietuvos Respubliką asmeniui, kuris nėra draudžiamas pagal šį įstatymą, tačiau informacija apie jį pateikta Lietuvos Respublikos įstatymo „Dėl užsieniečių teisinės padėties“ 62 straipsnio 8 dalyje nustatyta tvarka (toliau šiame straipsnyje – komandiruotas užsienietis).
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1288](../../pakeitimai/2022/XIV-1288.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15437
 
-2. Atskiras kodas asmeniui suformuojamas pagal kiekvieną šio straipsnio 1 dalies 1, 2 ir 3 punktuose nurodytą jo, kaip apdraustojo asmens, ar komandiruoto užsieniečio kategoriją pas kiekvieną jo draudėją (komandiruoto užsieniečio atveju – pas kiekvieną įmonę, įstaigą, organizaciją ar kitą organizacinę struktūrą Lietuvoje, kuri priima užsienietį laikinai dirbti ir teikia informaciją Lietuvos Respublikos įstatymo „Dėl užsieniečių teisinės padėties“ 62 straipsnio 7 dalyje nustatyta tvarka (toliau šiame straipsnyje – komandiruoto užsieniečio draudėjas). Kodas suformuojamas Fondo valdybos informacinėje sistemoje šio straipsnio 1 dalies 1, 2 ir 3 punktuose nurodytam apdraustajam asmeniui, jo draudėjui, komandiruotam užsieniečiui ar komandiruoto užsieniečio draudėjui pateikus prašymą Fondo valdybos direktoriaus nustatyta tvarka, kai joje įrašomi šie duomenys:
+2. Atskiras kodas asmeniui suformuojamas pagal kiekvieną šio straipsnio 1 dalies 1, 2 ir 3 punktuose nurodytą jo, kaip apdraustojo asmens, ar komandiruoto užsieniečio kategoriją pas kiekvieną jo draudėją (komandiruoto užsieniečio atveju – pas kiekvieną įmonę, įstaigą, organizaciją ar kitą organizacinę struktūrą arba fizinį asmenį Lietuvos Respublikoje, į kurią (pas kurį) komandiruojamas laikinai dirbti užsienietis ir kuri (kuris) teikia informaciją Lietuvos Respublikos įstatymo „Dėl užsieniečių teisinės padėties“ 62 straipsnio 8 dalyje nustatyta tvarka (toliau šiame straipsnyje – komandiruoto užsieniečio draudėjas). Kodas suformuojamas Fondo valdybos informacinėje sistemoje šio straipsnio 1 dalies 1, 2 ir 3 punktuose nurodytam apdraustajam asmeniui, jo draudėjui, komandiruotam užsieniečiui ar komandiruoto užsieniečio draudėjui pateikus prašymą Fondo valdybos direktoriaus nustatyta tvarka, kai joje įrašomi šie duomenys:
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1288](../../pakeitimai/2022/XIV-1288.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15437
 
 1) mažosios bendrijos vadovo statuso įgijimo data;
 
@@ -1137,7 +1141,9 @@ Straipsnio pakeitimai:
 
 Valstybinė mokesčių inspekcija šio įstatymo ir Mokesčių administravimo įstatymo nustatytais pagrindais ir tvarka vykdo šias su socialinio draudimo įmokų apskaičiavimo kontrole, ginčų nagrinėjimu susijusias funkcijas:
 
-1) registruoja draudėjus, išskyrus draudėjus, kuriems taikomas automatinis draudėjų registravimas, ir teikia jiems informaciją apie socialinio draudimo įmokų mokėjimo prievoles;
+1) registruoja draudėjus (išskyrus draudėjus, kuriems taikomas automatinis draudėjų registravimas, taip pat draudėjus – fizinius asmenis, nevykdančius individualios veiklos, bet pagal darbo sutartį įdarbinančius kitus fizinius asmenis) ir teikia jiems informaciją apie socialinio draudimo įmokų mokėjimo prievoles;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1288](../../pakeitimai/2022/XIV-1288.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15437
 
 2) tikrina draudėjų ir apdraustųjų asmenų socialinio draudimo įmokų apskaičiavimą, taip pat šių įmokų sumokėjimą, kiek tai susiję su tikrinamais draudėjais, skiria baudas už tikrinant nustatytus pažeidimus;
 
@@ -2016,3 +2022,8 @@ Lietuvos Respublikos valstybinio socialinio draudimo įstatymo Nr. I-1336 6 ir 1
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1175](../../pakeitimai/2022/XIV-1120.md), 2022-06-27, paskelbta TAR 2022-06-28, i. k. 2022-13891
 Lietuvos Respublikos valstybinio socialinio draudimo įstatymo Nr. I-1336 6 ir 12 straipsnių pakeitimo įstatymas
+
+44.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1288](../../pakeitimai/2022/XIV-1288.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15437
+Lietuvos Respublikos valstybinio socialinio draudimo įstatymo Nr. I-1336 15-1 ir 36 straipsnių pakeitimo įstatymas
