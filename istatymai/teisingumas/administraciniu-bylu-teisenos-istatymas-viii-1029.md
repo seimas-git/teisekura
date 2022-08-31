@@ -201,7 +201,9 @@ Straipsnio punkto pakeitimai:
 
 8) ginčų tarp nepavaldžių vienas kitam viešojo administravimo subjektų dėl kompetencijos ar įstatymų pažeidimo, išskyrus civilinius ginčus, priskirtus bendrosios kompetencijos teismams;
 
-9) rinkimų įstatymų ir Lietuvos Respublikos referendumo įstatymo (toliau – Referendumo įstatymas) pažeidimo;
+9) Lietuvos Respublikos rinkimų kodekso ir Lietuvos Respublikos referendumo konstitucinio įstatymo pažeidimų;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1383](../../pakeitimai/2022/XIV-1383.md), 2022-07-19, paskelbta TAR 2022-07-20, i. k. 2022-15853
 
 10) viešųjų įstaigų, valstybės ar savivaldybės įmonių ir asociacijų, turinčių viešojo administravimo įgaliojimus, priimtų sprendimų ir veiksmų (neveikimo) viešojo administravimo srityje teisėtumo, taip pat dėl šių subjektų vilkinimo atlikti veiksmus;
 
@@ -261,7 +263,9 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto naikinimas:
 [Nr. XIII-3049](../../pakeitimai/2016/XII-2399.md), 2020-06-11, paskelbta TAR 2020-06-22, i. k. 2020-13617
 
-9) pagal skundus dėl apylinkės rinkimų komisijos sprendimo arba apylinkės referendumo komisijos sprendimo dėl rinkėjų sąraše ar piliečių, turinčių teisę dalyvauti referendume, sąraše padarytų klaidų;
+9) Neteko galios nuo 2022-09-01
+Straipsnio punkto naikinimas:
+[Nr. XIV-1383](../../pakeitimai/2022/XIV-1383.md), 2022-07-19, paskelbta TAR 2022-07-20, i. k. 2022-15853
 
 10) dėl užsieniečių skundų dėl atsisakymo išduoti leidimą gyventi ar dirbti Lietuvoje ar tokio leidimo panaikinimo, dėl leidimų gyventi Lietuvoje pakeitimo, dėl skundų dėl prieglobsčio nesuteikimo ar panaikinimo, taip pat dėl perkeliamųjų asmenų skundų dėl perkeliamojo asmens statuso nesuteikimo ar panaikinimo;
 Straipsnio punkto pakeitimai:
@@ -336,9 +340,10 @@ BENDROSIOS NUOSTATOS DĖL SKUNDŲ (PRAŠYMŲ, PAREIŠKIMŲ)
 
 6. Kitais atvejais skundas (prašymas, pareiškimas) gali būti paduodamas pasirinktinai: administracinių ginčų komisijai arba tiesiogiai administraciniam teismui.
 
-7. Skundas (prašymas, pareiškimas) teismui gali būti siunčiamas paštu, išskyrus šio įstatymo 20 straipsnio 2 dalies 9 punkte ir 21 straipsnio 1 dalies 3 punkte nurodytus ginčus, ir elektronine forma elektroninių ryšių priemonėmis. Jeigu skundas (prašymas, pareiškimas) siunčiamas faksimiliniu laišku arba kitomis elektroninių ryšių priemonėmis (išskyrus atvejus, kai asmens tapatybė patvirtinama Lietuvos Respublikos teismų įstatyme (toliau – Teismų įstatymas) nustatytais būdais), ne vėliau kaip per tris kalendorines dienas turi būti pateiktas skundo (prašymo, pareiškimo) originalas.
+7. Skundas (prašymas, pareiškimas) teismui gali būti siunčiamas paštu, išskyrus šio įstatymo 21 straipsnio 1 dalies 3 punkte nurodytus ginčus, ir elektronine forma elektroninių ryšių priemonėmis. Jeigu skundas (prašymas, pareiškimas) siunčiamas faksimiliniu laišku arba kitomis elektroninių ryšių priemonėmis (išskyrus atvejus, kai asmens tapatybė patvirtinama Lietuvos Respublikos teismų įstatyme nustatytais būdais), ne vėliau kaip per tris kalendorines dienas turi būti pateiktas skundo (prašymo, pareiškimo) originalas.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-417](../../pakeitimai/2021/XIV-417.md), 2021-06-17, paskelbta TAR 2021-06-29, i. k. 2021-14574
+[Nr. XIV-1383](../../pakeitimai/2022/XIV-1383.md), 2022-07-19, paskelbta TAR 2022-07-20, i. k. 2022-15853
 
 24 straipsnis. Skundo (prašymo, pareiškimo) forma ir turinys
 
@@ -519,7 +524,9 @@ Skundai (prašymai, pareiškimai) administraciniuose teismuose priimami ir nagri
 
 2) pensijų skyrimo ar atsisakymo jas skirti;
 
-3) rinkimų įstatymų ir Referendumo įstatymo pažeidimų;
+3) Rinkimų kodekso ir Referendumo konstitucinio įstatymo pažeidimų;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1383](../../pakeitimai/2022/XIV-1383.md), 2022-07-19, paskelbta TAR 2022-07-20, i. k. 2022-15853
 
 4) valstybės tarnautojų ir pareigūnų kreipimųsi, kai tai susiję su tarnybos teisiniais santykiais;
 
@@ -790,9 +797,10 @@ Straipsnio dalies numeracijos pakeitimas:
 
 51 straipsnis. Teisė sudaryti taikos sutartį
 
-1. Bet kurioje proceso stadijoje ginčo šalys gali baigti bylą taikos sutartimi, jeigu ją sudaryti galima atsižvelgiant į ginčo pobūdį. Taikos sutartis turi neprieštarauti imperatyvioms įstatymų ir kitų teisės aktų nuostatoms, viešajam interesui, nepažeisti trečiųjų suinteresuotų asmenų teisių ar teisėtų interesų. Taikos sutartis negali būti sudaroma bylose dėl norminių administracinių aktų teisėtumo, bylose pagal skundus dėl rinkimų įstatymų ir Referendumo įstatymo pažeidimų, bylose dėl savivaldybės tarybos prašymų pateikti išvadą, ar savivaldybės tarybos narys, savivaldybės tarybos narys – meras, kuriems pradėta įgaliojimų netekimo procedūra, sulaužė priesaiką ir (ar) nevykdė įstatymuose nustatytų įgaliojimų. Taikos sutarties dalykas turi būti to paties pobūdžio, kaip ir skunde (prašyme) nurodyti reikalavimai. Taikos sutartimi gali būti išspręstas visas ginčas ar jo dalis (atskiri reikalavimai). Teismas imasi priemonių ginčo šalims sutaikyti tik tuo atveju, kai yra ginčo šalių sutikimas pradėti derybas dėl taikos sutarties sudarymo.
+1. Bet kurioje proceso stadijoje ginčo šalys gali baigti bylą taikos sutartimi, jeigu ją sudaryti galima atsižvelgiant į ginčo pobūdį. Taikos sutartis turi neprieštarauti imperatyvioms įstatymų ir kitų teisės aktų nuostatoms, viešajam interesui, nepažeisti trečiųjų suinteresuotų asmenų teisių ar teisėtų interesų. Taikos sutartis negali būti sudaroma bylose dėl norminių administracinių aktų teisėtumo, bylose pagal skundus dėl Rinkimų kodekso ir Referendumo konstitucinio įstatymo pažeidimų, bylose dėl savivaldybės tarybos prašymų pateikti išvadą, ar savivaldybės tarybos narys, savivaldybės tarybos narys – meras, kuriems pradėta įgaliojimų netekimo procedūra, sulaužė priesaiką ir (ar) nevykdė jiems įstatymuose nustatytų įgaliojimų. Taikos sutarties dalykas turi būti to paties pobūdžio, kaip ir skunde (prašyme) nurodyti reikalavimai. Taikos sutartimi gali būti išspręstas visas ginčas ar jo dalis (atskiri reikalavimai). Teismas imasi priemonių ginčo šalims sutaikyti tik tuo atveju, kai yra ginčo šalių sutikimas pradėti derybas dėl taikos sutarties sudarymo.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1834](../../pakeitimai/2016/XII-2399.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21856
+[Nr. XIV-1383](../../pakeitimai/2022/XIV-1383.md), 2022-07-19, paskelbta TAR 2022-07-20, i. k. 2022-15853
 
 2. Taikos sutartis pridedama prie bylos. Teismas, prieš tvirtindamas taikos sutartį, išaiškina ginčo šalims šių procesinių veiksmų pasekmes. Nutartimi dėl taikos sutarties patvirtinimo teismas patvirtina taikos sutartį ir nutraukia bylą. Šioje nutartyje turi būti nurodytos tvirtinamos taikos sutarties sąlygos.
 
@@ -1195,7 +1203,9 @@ Pakeistas straipsnio pavadinimas:
 
 1. Byla administracinio teismo posėdyje nagrinėjama tik tada, kai proceso dalyviams apie posėdžio laiką ir vietą iš anksto pranešta šaukimu, pranešimu arba viešo paskelbimo būdu.
 
-2. Bylose dėl rinkimų įstatymų ir Referendumo įstatymo pažeidimo, taip pat bylose dėl ginčų, kuriems nagrinėti įstatymas nustato specialius terminus, šaukimai proceso dalyviams gali būti įteikti prieš vieną kalendorinę dieną iki posėdžio pradžios.
+2. Bylose dėl Rinkimų kodekso ir Referendumo konstitucinio įstatymo pažeidimų, taip pat bylose dėl ginčų, kuriems nagrinėti įstatymas nustato specialius terminus, šaukimai proceso dalyviams gali būti įteikti prieš vieną kalendorinę dieną iki posėdžio pradžios.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1383](../../pakeitimai/2022/XIV-1383.md), 2022-07-19, paskelbta TAR 2022-07-20, i. k. 2022-15853
 
 3. Proceso dalyvių neatvykimas į teismo posėdį, jeigu jiems buvo apie teismo posėdį tinkamai pranešta, nėra kliūtis bylai nagrinėti ir sprendimui priimti.
 
@@ -1917,31 +1927,28 @@ Papildyta skirsniu:
 [Nr. XII-2399](../../pakeitimai/2016/XII-2399.md), 2016-06-02, paskelbta TAR 2016-06-15, i. k. 2016-16849
 
 TREČIASIS SKIRSNIS
-SKUNDAI DĖL RINKIMŲ ĮSTATYMŲ AR REFERENDUMO ĮSTATYMO PAŽEIDIMŲ
-
-123 straipsnis. Skundo dėl rinkimų ar dalyvavimo referendume teisės atkūrimo padavimas
-
-1. Lietuvos Respublikos Prezidento rinkimų įstatyme (toliau – Prezidento rinkimų įstatymas), Lietuvos Respublikos Seimo rinkimų įstatyme (toliau – Seimo rinkimų įstatymas), Referendumo įstatyme, Lietuvos Respublikos savivaldybių tarybų rinkimų įstatyme (toliau – Savivaldybių tarybų rinkimų įstatymas) nurodyti asmenys, nesutikdami su apylinkės rinkimų komisijos arba apylinkės referendumo komisijos sprendimais, priimtais pagal skundus dėl rinkėjų sąraše ar piliečių, turinčių teisę dalyvauti referendume, sąraše padarytų klaidų, dėl kurių rinkėjas negali įgyvendinti savo teisės rinkti (neteisingai įrašytas į sąrašą arba išbrauktas iš sąrašo, taip pat kai sąraše netiksliai nurodyti duomenys apie rinkėją), gali apylinkės rinkimų komisijos ar apylinkės referendumo komisijos sprendimą apskųsti apygardos administraciniam teismui per rinkimų įstatymuose ir Referendumo įstatyme nustatytus terminus. Skundas paduodamas raštu, faksimiliniu laišku arba elektronine forma elektroninių ryšių priemonėmis.
-
-2. Jeigu kreipiamasi į teismą prieš tai nepateikus skundo apylinkės komisijai, teisėjas perduoda skundą tam tikrai komisijai ir apie tai praneša pareiškėjui.
+SKUNDAI DĖL RINKIMŲ KODEKSO AR REFERENDUMO KONSTITUCINIO ĮSTATYMO PAŽEIDIMŲ
 
 124 straipsnis. Skundo dėl Lietuvos Respublikos vyriausiosios rinkimų komisijos sprendimų padavimas
 
-1. Prezidento rinkimų įstatyme, Seimo rinkimų įstatyme, Referendumo įstatyme, Savivaldybių tarybų rinkimų įstatyme nustatyti asmenys šiuose įstatymuose nurodytais pagrindais ir per nurodytus terminus gali apskųsti Lietuvos Respublikos vyriausiosios rinkimų komisijos sprendimus.
+1. Rinkimų kodekse, Referendumo konstituciniame įstatyme nustatyti asmenys šiuose įstatymuose nurodytais pagrindais ir per nurodytus terminus gali apskųsti Lietuvos Respublikos vyriausiosios rinkimų komisijos sprendimus.
 
 2. Skundai paduodami raštu, faksimiliniu laišku arba elektronine forma elektroninių ryšių priemonėmis Lietuvos vyriausiajam administraciniam teismui.
 
-125 straipsnis. Skundo dėl rinkimų įstatymų ar Referendumo įstatymo pažeidimo išnagrinėjimo terminai ir tvarka
+125 straipsnis. Skundo dėl Rinkimų kodekso, Referendumo konstitucinio įstatymo ar kitų įstatymų pažeidimo išnagrinėjimo terminai ir tvarka
 
-1. Skundą dėl rinkimų įstatymų ir Referendumo įstatymo pažeidimo administracinis teismas išnagrinėja per rinkimų įstatymuose ir Referendumo įstatyme nustatytus terminus.
+1. Skundą dėl Rinkimų kodekso ar Referendumo konstitucinio įstatymo pažeidimo ar skundą dėl rinkimų komisijų sprendimų įstatymų nustatytais atvejais administracinis teismas išnagrinėja per šiuose įstatymuose nustatytus terminus.
 
 2. Skundą administracinis teismas nagrinėja pranešęs pareiškėjui ir atitinkamai rinkimų komisijai. Nurodytų asmenų neatvykimas į teismo posėdį, jeigu jiems apie teismo posėdį buvo pranešta, nėra kliūtis bylai nagrinėti ir sprendimui priimti.
 
-126 straipsnis. Teismo sprendimas dėl rinkimų įstatymų ar Referendumo įstatymo pažeidimo
+126 straipsnis. Teismo sprendimas dėl Rinkimų kodekso, Referendumo konstitucinio įstatymo ar kitų įstatymų pažeidimo
 
-1. Administracinio teismo sprendimas pagal skundą dėl rinkimų įstatymų ar Referendumo įstatymo pažeidimo įsiteisėja nuo paskelbimo.
+1. Administracinio teismo sprendimas pagal skundą dėl Rinkimų kodekso ar Referendumo konstitucinio įstatymo pažeidimo ar pagal skundą dėl rinkimų komisijų sprendimų įstatymų nustatytais atvejais įsiteisėja nuo paskelbimo.
 
 2. Priėmus sprendimą, jo patvirtintos kopijos (nuorašai, skaitmeninės kopijos) nedelsiant nusiunčiamos paštu ar elektroninių ryšių priemonėmis atitinkamai rinkimų komisijai ir pareiškėjui.
+
+Skirsnio pakeitimai:
+[Nr. XIV-1383](../../pakeitimai/2022/XIV-1383.md), 2022-07-19, paskelbta TAR 2022-07-20, i. k. 2022-15853
 
 TREČIASIS1 SKIRSNIS
 GRUPĖS SKUNDAS
@@ -3075,3 +3082,8 @@ Lietuvos Respublikos administracinių bylų teisenos įstatymo Nr. VIII-1029 20 
 Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
 [Nr. KT20-A-N1/2022](../../pakeitimai/2022/KT20-A-N1_2022.md), 2022-02-10, paskelbta TAR 2022-02-10, i. k. 2022-02427
 Dėl Lietuvos Respublikos administracinių bylų teisenos įstatymo (2016 m. birželio 2 d. redakcija) 158 straipsnio 2 dalies atitikties Lietuvos Respublikos Konstitucijai
+
+32.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1383](../../pakeitimai/2022/XIV-1383.md), 2022-07-19, paskelbta TAR 2022-07-20, i. k. 2022-15853
+Lietuvos Respublikos administracinių bylų teisenos įstatymo Nr. VIII-1029 17, 20, 23, 36, 51, 77, 120, 121, 122 straipsnių ir II dalies II skyriaus trečiojo skirsnio pakeitimo įstatymas
