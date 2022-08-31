@@ -141,7 +141,9 @@ Saugomi asmenys turi teisę:
 
 1) motyvuotai prašyti, kad būtų paskirta apsauga jų šeimos nariams;
 
-2) motyvuotai prašyti, kad būtų sustiprinta jų, taip pat jų gyvenamosios ir (ar) darbo vietos apsauga;
+2) motyvuotai prašyti, kad būtų sustiprinta jų, taip pat jų gyvenamosios ir (ar) darbo vietos apsauga arba kad apsauga būtų taikoma ir kitu laiku, kaip nustatyta šio įstatymo 9 straipsnio 1 dalyje;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1181](../../pakeitimai/2022/XIV-1181.md), 2022-06-28, paskelbta TAR 2022-07-07, i. k. 2022-14911
 
 3) į privataus gyvenimo neliečiamumą. Pareigūnams draudžiama pažeisti asmeninio saugomų asmenų gyvenimo, jų tarpusavio santykių su šeimos nariais ar kitais asmenimis privatumą, išskyrus atvejus, kai šios teisės užtikrinimas iš esmės pakenktų saugomo asmens saugumui;
 
@@ -169,9 +171,13 @@ Saugomi asmenys privalo:
 
 9 straipsnis. Saugomų asmenų ir saugomų objektų saugumo užtikrinimas
 
-1. Vadovybės apsaugos tarnyba saugo vadovybę 24 valandas per parą. Kitų saugomų asmenų apsaugos laikas nustatomas atsižvelgiant į jų saugumo užtikrinimo būtinybę ir poreikį.
+1. Vadovybės apsaugos tarnyba saugo Respublikos Prezidentą (asmenį, laikinai einantį Respublikos Prezidento pareigas) 24 valandas per parą. Kiti vadovybei priskiriami asmenys saugomi užsienio vizitų, oficialių susitikimų metu ir kai vykdo funkcijas, dėl kurių jiems skirta apsauga. Jeigu kyla grėsmė šių asmenų saugumui, Vyriausybės nustatyta tvarka jie gali būti saugomi ir kitu laiku. Kitų saugomų asmenų apsaugos laikas nustatomas atsižvelgiant į jų saugumo užtikrinimo būtinybę ir poreikį.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1181](../../pakeitimai/2022/XIV-1181.md), 2022-06-28, paskelbta TAR 2022-07-07, i. k. 2022-14911
 
-2. Saugomų asmenų ir saugomų objektų saugumas užtikrinamas atsižvelgiant į nustatytą saugumo lygį. Saugomų asmenų ir saugomų objektų saugumo užtikrinimo lygius tvirtina Vadovybės apsaugos tarnybos direktorius.
+2. Vadovybės gyvenamoji vieta saugoma 24 valandas per parą. Saugomų asmenų ir saugomų objektų saugumas užtikrinamas atsižvelgiant į nustatytą saugumo lygį. Saugomų asmenų ir saugomų objektų saugumo užtikrinimo lygius tvirtina Vadovybės apsaugos tarnybos direktorius.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1181](../../pakeitimai/2022/XIV-1181.md), 2022-06-28, paskelbta TAR 2022-07-07, i. k. 2022-14911
 
 3. Vadovybės apsaugos tarnyba, užtikrindama saugomų asmenų ir saugomų objektų saugumą, saugomuose objektuose, išskyrus oro uostus, nustato specialų režimą. Apie saugomame objekte nustatytą specialų režimą Vadovybės apsaugos tarnyba praneša saugomo objekto administracijai. Oro uostuose specialus režimas nustatomas suderinus su oro uosto administracija, atstovybėse – suderinus su Lietuvos Respublikos užsienio reikalų ministerija.
 
@@ -1713,4 +1719,9 @@ Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1193](../../pakeitimai/2022/XIV-1193.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15184
 Lietuvos Respublikos vadovybės apsaugos įstatymo Nr. IX-1183 58 straipsnio pakeitimo įstatymas
 
-part_9628c66d24d349e1bca91aad7926fbee_end
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1181](../../pakeitimai/2022/XIV-1181.md), 2022-06-28, paskelbta TAR 2022-07-07, i. k. 2022-14911
+Lietuvos Respublikos vadovybės apsaugos įstatymo Nr. IX-1183 7 ir 9 straipsnių pakeitimo įstatymas
+
+part_d454bbd77a3e44fbbce90b5c56254185_end
