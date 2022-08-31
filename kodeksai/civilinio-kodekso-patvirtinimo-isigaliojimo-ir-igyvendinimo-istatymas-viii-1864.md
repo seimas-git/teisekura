@@ -2667,7 +2667,9 @@ Už juridinio asmens dokumentų, duomenų bei kitos juridinių asmenų registrui
 
 4) juridinis asmuo per penkerius metus neatnaujino savo duomenų juridinių asmenų registre ir yra pagrindas manyti, kad šis juridinis asmuo jokios veiklos nevykdo;
 
-5) politinė partija Politinių partijų įstatymo nustatyta tvarka vienerius metus nepateikė savo narių sąrašo;
+5) politinė organizacija Politinių organizacijų įstatymo nustatyta tvarka vienerius metus nepateikė savo narių sąrašo;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1385](../pakeitimai/2022/XIV-1385.md), 2022-07-19, paskelbta TAR 2022-07-20, i. k. 2022-15856
 
 6) akcinės bendrovės ar uždarosios akcinės bendrovės įstatinis kapitalas yra mažesnis už įstatymuose nustatytą minimalų įstatinio kapitalo dydį;
 
@@ -21073,3 +21075,8 @@ Lietuvos Respublikos civilinio kodekso 2.24 straipsnio pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1330](../pakeitimai/2022/XIV-1330.md), 2022-06-30, paskelbta TAR 2022-07-13, i. k. 2022-15395
 Lietuvos Respublikos civilinio kodekso 4.181, 6.66, 6.953, 6.961 ir 6.968 straipsnių pakeitimo įstatymas
+
+63.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1385](../pakeitimai/2022/XIV-1385.md), 2022-07-19, paskelbta TAR 2022-07-20, i. k. 2022-15856
+Lietuvos Respublikos civilinio kodekso 2.70 straipsnio pakeitimo įstatymas
