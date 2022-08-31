@@ -747,7 +747,9 @@ Notarai atlieka šiuos notarinius veiksmus:
 
 5) liudija parašo dokumentuose tikrumą;
 
-6) liudija dokumentų vertimo iš vienos kalbos į kitą tikrumą;
+6) Neteko galios nuo 2022-09-01
+Straipsnio punkto naikinimas:
+[Nr. XIV-1354](../../pakeitimai/2022/XIV-1354.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15450
 
 7) tvirtina faktą, kad fizinis asmuo yra gyvas ir yra tam tikroje vietovėje;
 
@@ -1486,3 +1488,8 @@ Lietuvos Respublikos notariato įstatymo Nr. I-2882 3 ir 23 straipsnių pakeitim
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1362](../../pakeitimai/2022/XIV-1362.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15456
 Lietuvos Respublikos notariato įstatymo Nr. I-2882 20 ir 62 straipsnių pakeitimo įstatymas
+
+14.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1354](../../pakeitimai/2022/XIV-1354.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15450
+Lietuvos Respublikos notariato įstatymo Nr. I-2882 26 straipsnio pakeitimo įstatymas
