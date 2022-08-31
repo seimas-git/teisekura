@@ -179,7 +179,9 @@ Straipsnio punkto pakeitimai:
 
 8) nepasiturintys gyventojai, gaunantys socialinę pašalpą;
 
-9) vienas iš tėvų (įtėvių), globėjas ar rūpintojas, slaugantis namuose asmenį, kuriam nustatytas neįgalumo lygis (vaiką invalidą), arba asmenį, pripažintą nedarbingu (iki 2005 m. liepos 1 d. – I grupės invalidu) iki 24 metų, arba asmenį, pripažintą nedarbingu (iki 2005 m. liepos 1 d. – I grupės invalidu) iki 26 metų dėl ligų, atsiradusių iki 24 metų, arba asmenį, kuriam nustatytas specialusis nuolatinės slaugos poreikis (iki 2005 m. liepos 1 d. – visiška negalia);
+9) vienas iš tėvų (įtėvių), globėjas ar rūpintojas, neįgaliojo aprūpintojas, slaugantys namuose asmenį, kuriam nustatytas neįgalumo lygis (vaiką invalidą), arba asmenį, kuriam nustatytas specialusis nuolatinės slaugos poreikis. Ši nuostata taip pat taikoma vienam iš tėvų (įtėvių), globėjui ar rūpintojui, slaugantiems namuose visiškos negalios invalidą, pripažintą tokiu iki 2005 m. liepos 1 d.;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1367](../../pakeitimai/2022/XIV-1367.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15462
 
 10) asmenys, teisės aktų nustatyta tvarka pripažinti neįgaliaisiais;
 
@@ -1965,3 +1967,8 @@ Lietuvos Respublikos sveikatos draudimo įstatymo Nr. I-1343 8 straipsnio pakeit
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1174](../../pakeitimai/2022/XIV-1107.md), 2022-06-27, paskelbta TAR 2022-06-28, i. k. 2022-13890
 Lietuvos Respublikos sveikatos draudimo įstatymo Nr. I-1343 17 straipsnio pakeitimo įstatymas
+
+47.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1367](../../pakeitimai/2022/XIV-1367.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15462
+Lietuvos Respublikos sveikatos draudimo įstatymo Nr. I-1343 6 straipsnio pakeitimo įstatymas
