@@ -169,7 +169,7 @@ POLITINIŲ ORGANIZACIJŲ STEIGIMAS, REGISTRAVIMAS IR PABAIGA
 
 4. Reorganizuojant politinę organizaciją prijungimo ar išdalijimo būdu, kai įvykdytos reorganizavimo sąlygos, prisijungusi prie kitos politinės organizacijos ir nutraukusi savo veiklą politinė organizacija pateikia Teisingumo ministerijai dokumentus dėl išregistravimo, o tęsianti veiklą politinė organizacija, perimanti nutraukusios veiklą politinės organizacijos teises ir pareigas, pateikia dokumentus dėl duomenų ir steigimo dokumentų (jeigu jie buvo keičiami) pakeitimų įregistravimo. Nutraukusi veiklą politinė organizacija išregistruojama ir tęsiančios veiklą politinės organizacijos duomenų ir steigimo dokumentų pakeitimai įregistruojami vienu metu.
 
-5. Jeigu politinėje organizacijoje liko mažiau narių negu jai įsteigti reikalaujamas steigėjų skaičius, per 30 dienų apie tokį narių skaičiaus sumažėjimą politinė organizacija arba Teisingumo ministerija, šio įstatymo 8 straipsnio 9 dalyje nustatyta tvarka nustačiusi, kad politinės organizacijos narių skaičius neatitinka šio įstatymo reikalavimų, turi pranešti Juridinių asmenų registro tvarkytojui Juridinių asmenų registro nuostatuose nustatyta tvarka. Politinė organizacija likviduojama Civilinio kodekso nustatyta tvarka, jeigu per šešis mėnesius po narių skaičiaus sumažėjimo politinės organizacijos nariai nenusprendžia politinės organizacijos reorganizuoti ar pertvarkyti.
+5. Jeigu politinėje organizacijoje liko mažiau narių negu jai įsteigti reikalaujamas steigėjų skaičius, per 30 dienų apie tokį narių  skaičiaus sumažėjimą politinė organizacija arba Teisingumo ministerija, šio įstatymo 8 straipsnio 9 dalyje nustatyta tvarka nustačiusi, kad politinės organizacijos narių skaičius neatitinka šio įstatymo reikalavimų, turi pranešti Juridinių asmenų registro tvarkytojui Juridinių asmenų registro nuostatuose nustatyta tvarka. Politinė organizacija likviduojama Civilinio kodekso nustatyta tvarka, jeigu per šešis mėnesius po narių skaičiaus sumažėjimo politinės organizacijos nariai nenusprendžia politinės organizacijos reorganizuoti ar pertvarkyti.
 
 6. Įstatymų nustatyta tvarka patenkinus visus likviduojamos politinės organizacijos kreditorių reikalavimus likusios politinės organizacijos lėšos pervedamos į valstybės biudžetą, o turtas perduodamas valstybei iki politinės organizacijos išregistravimo iš Juridinių asmenų registro.
 
@@ -184,7 +184,7 @@ Visos politinės organizacijos Lietuvos Respublikos teritorijoje veikia laisvai 
 
 1. Politinių partijų organizacinė struktūra grindžiama tik teritoriniu principu. Darbovietėse negali būti steigiami ir veikti politinių organizacijų padaliniai.
 
-2. Konstitucijoje ir įstatymuose nustatytais atvejais nurodyti asmenys negali būti politinių organizacijų nariais arba turi sustabdyti narystę politinėje organizacijoje.
+2. Konstitucijoje ir įstatymuose  nustatytais atvejais nurodyti asmenys negali būti politinių organizacijų nariais arba turi sustabdyti narystę politinėje organizacijoje.
 
 3. Asmuo, kurio narystė politinėje organizacijoje sustabdyta, negali rinkti politinės organizacijos ir jos padalinių organų ir būti į juos renkamas, vykdyti jų pavedimų ar kitaip dalyvauti politinės organizacijos veikloje.
 
@@ -360,7 +360,7 @@ FINANSINĖ APSKAITA IR KONTROLĖ
 
 2. Už politinės organizacijos apskaitą atsakingas asmuo pasibaigus kalendoriniams metams parengia politinės organizacijos metinį finansinių ataskaitų rinkinį. Kartu su politinės organizacijos metiniu finansinių ataskaitų rinkiniu parengiami jo priedai: valstybės biudžeto asignavimų panaudojimo ataskaita, politinės organizacijos veiklos finansavimo ataskaita, kurioje nurodomi politinės organizacijos veiklos finansavimo šaltiniai ir išlaidos, taip pat informacija apie paskleistą politinę reklamą ir jos finansavimo šaltiniai.
 
-3. Politinės organizacijos metinį finansinių ataskaitų rinkinį sudaro:
+3. Politinės organizacijos  metinį  finansinių ataskaitų rinkinį sudaro:
 
 1) finansinės būklės ataskaita;
 
@@ -376,7 +376,7 @@ FINANSINĖ APSKAITA IR KONTROLĖ
 
 24 straipsnis. Politinių organizacijų ir analitinių centrų finansavimo kontrolė
 
-1. Politinių organizacijų ir analitinių centrų finansavimą pagal kompetenciją įstatymų nustatyta tvarka kontroliuoja Vyriausioji rinkimų komisija ir kitos institucijos.
+1. Politinių organizacijų ir analitinių centrų  finansavimą pagal kompetenciją įstatymų nustatyta tvarka kontroliuoja Vyriausioji rinkimų komisija ir kitos institucijos.
 
 2. Vyriausioji rinkimų komisija:
 
@@ -526,7 +526,7 @@ ANALITINIAI CENTRAI
 
 4. Analitiniams centrams draudžiama priimti finansavimą iš politinio fondo, apie kurį yra duomenų, leidžiančių pagrįstai manyti, kad šis politinis fondas finansuojamas lėšomis iš asmenų, kurių veikla nesuderinama su Lietuvos Respublikos valstybės interesais, konstitucinėmis vertybėmis ir nacionaliniu saugumu, arba kurio perduodamos analitiniam centrui lėšos yra suformuotos iš privačių asmenų perduotų lėšų ar kitokio turto.
 
-5. Analitinis centras, gavęs lėšų iš neleistinų finansavimo šaltinių, kai lėšų šaltinis yra žinomas, per 5 darbo dienas nuo tokių lėšų gavimo dienos turi šias lėšas grąžinti jas pervedusiam asmeniui, nurodydamas atsisakymo priimti lėšas priežastis. Jeigu šioje dalyje nurodytų lėšų šaltinis per 10 darbo dienų nenustatomas, lėšos pervedamos į valstybės biudžetą. Vyriausiosios rinkimų komisijos sprendimu iš neleistinų finansavimo šaltinių analitinio centro gautų lėšų grąžinimas ar pervedimas į valstybės biudžetą sustabdomas, jeigu dėl neleistino analitinio centro finansavimo yra pradėtas (vykdomas) baudžiamasis procesas ar pagal šio įstatymo 29 straipsnį atliekamas analitinio centro veiklos tyrimas. Vyriausiosios rinkimų komisijos sprendimu iš neleistinų finansavimo šaltinių analitinio centro gautų lėšų grąžinimas jas pervedusiam asmeniui ar pervedimas į valstybės biudžetą tęsiamas, kai nutraukiamas ikiteisminis tyrimas, byla ar procesas arba analitinio centro veiklos tyrimas, taip pat kai įsiteisėja išteisinamasis nuosprendis arba įsiteisėja apkaltinamasis nuosprendis, tačiau šios lėšos nėra konfiskuojamos. Ikiteisminį tyrimą ar analitinio centro veiklos tyrimą pradėjusi ar jį nutraukusi institucija apie tai informuoja Vyriausiąją rinkimų komisiją.
+5. Analitinis centras, gavęs lėšų iš neleistinų finansavimo šaltinių, kai lėšų šaltinis yra žinomas,  per 5 darbo dienas nuo tokių lėšų gavimo dienos turi šias lėšas grąžinti jas pervedusiam asmeniui, nurodydamas atsisakymo priimti lėšas priežastis. Jeigu šioje dalyje nurodytų lėšų šaltinis per 10 darbo dienų nenustatomas, lėšos pervedamos į valstybės biudžetą. Vyriausiosios rinkimų komisijos sprendimu iš neleistinų finansavimo šaltinių analitinio centro gautų lėšų grąžinimas ar pervedimas į valstybės biudžetą sustabdomas, jeigu dėl neleistino analitinio centro finansavimo yra pradėtas (vykdomas) baudžiamasis procesas ar pagal šio įstatymo 29 straipsnį atliekamas analitinio centro veiklos tyrimas. Vyriausiosios rinkimų komisijos sprendimu iš neleistinų finansavimo šaltinių analitinio centro gautų lėšų grąžinimas jas pervedusiam asmeniui ar pervedimas į valstybės biudžetą tęsiamas, kai nutraukiamas ikiteisminis tyrimas, byla ar procesas arba analitinio centro veiklos tyrimas, taip pat kai įsiteisėja išteisinamasis nuosprendis arba įsiteisėja apkaltinamasis nuosprendis, tačiau šios lėšos nėra konfiskuojamos. Ikiteisminį tyrimą ar analitinio centro veiklos tyrimą pradėjusi ar jį nutraukusi institucija apie tai informuoja Vyriausiąją rinkimų komisiją.
 
 6. Jeigu analitinis centras priėmė lėšas iš neleistinų analitinių centrų finansavimo šaltinių ir jas panaudojo, Vyriausioji rinkimų komisija priima sprendimą, kuriuo įpareigoja analitinį centrą tokio pat dydžio sumą, kokią analitinis centras priėmė ar panaudojo iš neleistinų analitinių centrų finansavimo šaltinių, per 20 darbo dienų pervesti į valstybės biudžetą.
 
@@ -653,7 +653,7 @@ Pripažinti netekusiu galios Lietuvos Respublikos politinių partijų įstatymą
 
 3. Vyriausybė iki 2022 m. rugpjūčio 31 d. priima šio įstatymo įgyvendinamuosius teisės aktus.
 
-4. Šio įstatymo 13 straipsnio 4 dalies nuostata netaikoma organizuojant 2023 metų savivaldybių tarybų ir merų rinkimus. 2023 metų savivaldybių tarybų ir merų rinkimuose gali dalyvauti ne vėliau kaip prieš 85 dienas iki šių rinkimų dienos įregistruotos politinės organizacijos. Politinių komitetų, ketinančių dalyvauti 2023 metų savivaldybių tarybų ir merų rinkimuose, steigėjai Teisingumo ministerijai turi pateikti pažymą apie gyvenamosios vietos deklaravimą, patvirtinančią, kad steigiamo komiteto nariai ne trumpiau negu pusę metų gyvena konkrečioje savivaldybėje.
+4. Šio įstatymo 13 straipsnio 4 dalies nuostata netaikoma organizuojant 2023 metų savivaldybių tarybų ir merų rinkimus. 2023 metų savivaldybių tarybų ir merų rinkimuose gali dalyvauti ne vėliau kaip prieš 85 dienas iki šių rinkimų dienos  įregistruotos politinės organizacijos. Politinių komitetų, ketinančių dalyvauti 2023 metų savivaldybių tarybų ir merų rinkimuose, steigėjai Teisingumo ministerijai turi pateikti pažymą apie gyvenamosios vietos deklaravimą, patvirtinančią, kad steigiamo komiteto nariai ne trumpiau negu pusę metų gyvena konkrečioje savivaldybėje.
 
 5. Šio įstatymo 21 straipsnio 1 dalyje nustatytus kriterijus atitinkanti politinė partija, kuri iki šio įstatymo įsigaliojimo, vadovaujantis Lietuvos Respublikos politinių partijų įstatymu, buvo parlamentinė partija, įregistruota po 2020 m. Seimo rinkimų, ir turėjo teisę gauti valstybės biudžeto asignavimus, teisę į šiuos asignavimus turi iki pirmų po šio įstatymo įsigaliojimo vyksiančių eilinių Seimo rinkimų rezultatų oficialaus paskelbimo dienos, bet ne ilgiau kaip iki 2025 m. sausio 1 d., jeigu ji neįgyja teisės gauti valstybės biudžeto asignavimų pagal šį įstatymą. Valstybės biudžeto asignavimai perskaičiuojami po kiekvienų rinkimų ir jų dydis lygus mažiausiems politinei partijai, turinčiai frakciją Seime, praėjusiais kalendoriniais metais skirtiems valstybės biudžeto asignavimams, padaugintiems iš politinės partijos, kuri įsteigta po 2020 metų Seimo rinkimų, ir mažiausiai finansuojamos politinės partijos, turinčios frakciją Seime, frakcijų narių skaičiaus santykio. Valstybės biudžeto asignavimų mokėjimas nutraukiamas, jeigu juos gaunanti politinė partija tais pačiais kalendoriniais metais, kuriais jai buvo skirti valstybės biudžeto asignavimai, yra reorganizuojama susijungimo būdu su kita politine partija, kuriai valstybės biudžeto asignavimai yra skiriami šio įstatymo 21 straipsnio 1–5 dalyse nustatyta tvarka.
 
