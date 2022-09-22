@@ -1091,6 +1091,10 @@ Straipsnio pakeitimai:
 
 2. Ne iš Europos Sąjungos valstybių narių, Europos ekonominės erdvės valstybių ir kitų Europos Tarybos konvenciją dėl televizijos be sienų ratifikavusių Europos valstybių teikiamas audiovizualinės žiniasklaidos paslaugas, radijo ir (ar) televizijos programas ir (ar) atskiras programas leidžiama transliuoti ir retransliuoti, platinti internete ar laikyti kataloguose Lietuvos Respublikoje nepažeidžiant šio ir kitų įstatymų nuostatų.
 
+21. Lietuvos Respublikoje draudžiama retransliuoti ir (ar) platinti internete Rusijos Federacijos ar Baltarusijos Respublikos įsteigtų, tiesiogiai ar netiesiogiai valdomų, kontroliuojamų ar finansuojamų subjektų radijo programas, televizijos programas ir (ar) atskiras programas, išskyrus atvejus, kai Komisija suteikia leidimą retransliuoti ir (ar) platinti tokias programas arba kai jos retransliuojamos ir (ar) platinamos iš Europos Sąjungos valstybių narių ar Europos konvenciją dėl televizijos be sienų ratifikavusių valstybių.
+Papildyta straipsnio dalimi:
+[Nr. XIV-1425](../../pakeitimai/2022/XIV-1425.md), 2022-09-22, paskelbta TAR 2022-09-28, i. k. 2022-19594
+
 3. Iš Europos Sąjungos valstybių narių, Europos ekonominės erdvės valstybių teikiamų audiovizualinės žiniasklaidos paslaugų, transliuojamų, retransliuojamų arba internete platinamų televizijos programų ar atskirų programų, kai perduodama tik atskira programa, ar užsakomųjų audiovizualinės žiniasklaidos paslaugų kataloguose esančių programų laisvas priėmimas (retransliavimas ir kitoks platinimas ar skleidimas) Lietuvos Respublikoje laikinai sustabdomas, kai:
 
 1) šios programos akivaizdžiai, rimtai ir sunkiai pažeidžia šio įstatymo 17 straipsnio, 19 straipsnio 1 dalies 3, 4 ar 5 punkto reikalavimus po to, kai buvo nustatytos visos šios sąlygos:
@@ -2205,7 +2209,7 @@ Priedo pakeitimai:
 [Nr. XI-1046](../../pakeitimai/2010/XI-1046.md), 2010-09-30, Žin., 2010, Nr. 123-6260 (2010-10-18)
 [Nr. XII-557](../../pakeitimai/2013/XII-557.md), 2013-10-15, Žin., 2013, Nr. 115-5732 (2013-11-07)
 
-part_c83e88cbdd9e4593a113e85975042171_end
+part_ec35b735b7e64db08822805042ba79c1_end
 
 Pakeitimai:
 
@@ -2540,3 +2544,8 @@ Lietuvos Respublikos visuomenės informavimo įstatymo Nr. I-1418 28, 48, 50 ir 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1079](../../pakeitimai/2022/XIV-1079.md), 2022-05-12, paskelbta TAR 2022-05-27, i. k. 2022-11314
 Lietuvos Respublikos visuomenės informavimo įstatymo Nr. I-1418 47 straipsnio pakeitimo įstatymas
+
+30.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1425](../../pakeitimai/2022/XIV-1425.md), 2022-09-22, paskelbta TAR 2022-09-28, i. k. 2022-19594
+Lietuvos Respublikos visuomenės informavimo įstatymo Nr. I-1418 34-1 straipsnio pakeitimo įstatymas
