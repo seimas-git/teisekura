@@ -3458,6 +3458,27 @@ Straipsnio pakeitimai:
 Straipsnio pakeitimai:
 [Nr. XIV-942](../../pakeitimai/2022/XIV-942.md), 2022-03-17, paskelbta TAR 2022-03-22, i. k. 2022-05121
 
+1253 straipsnis. PVM kompensavimas iš biudžeto
+
+1. Iš valstybės biudžeto kompensuojamas už šio Įstatymo 19 straipsnio 3 dalies 1 punkte nurodytas prekes apskaičiuotas PVM – 9 procentinių punktų tarifo dydžio.
+
+2. Šio straipsnio nuostatų taikymo tvarką nustato Lietuvos Respublikos Vyriausybė.
+TAR pastaba. 1253 straipsnis netenka galios 2023-05-01.
+
+Papildyta straipsniu:
+[Nr. XIV-1427](../../pakeitimai/2022/XIV-1427.md), 2022-09-27, paskelbta TAR 2022-09-29, i. k. 2022-19804
+
+1254 straipsnis. PVM kompensavimas iš biudžeto
+
+1. Iš valstybės biudžeto kompensuojamas už šio Įstatymo 19 straipsnio 3 dalies 1 punkte nurodytas prekes apskaičiuotas PVM – 9 procentinių punktų tarifo dydžio.
+
+2. Šio straipsnio nuostatų taikymo tvarką nustato Lietuvos Respublikos Vyriausybė.
+TAR pastaba. Įstatymas papildomas 1254 straipsniu 2023-10-01.
+1254 straipsnis netenka galios 2024-05-01.
+
+Papildyta straipsniu:
+[Nr. XIV-1427](../../pakeitimai/2022/XIV-1427.md), 2022-09-27, paskelbta TAR 2022-09-29, i. k. 2022-19804
+
 126 straipsnis. Įstatymo įsigaliojimas
 
 1. Šis Įstatymas įsigalioja nuo 2002 m. liepos 1 d., išskyrus 19 straipsnio 3 dalies 2, 3, 4, 5, 6 ir 7 punktus, 130 straipsnį ir XII skyriaus ketvirtąjį skirsnį.
@@ -4037,3 +4058,8 @@ Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo Nr. IX-751 papildy
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1056](../../pakeitimai/2022/XIV-1056.md), 2022-04-26, paskelbta TAR 2022-05-04, i. k. 2022-09433
 Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo Nr. IX-751 papildymo 50-1 straipsniu ir 2 priedo pakeitimo įstatymas
+
+28.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1427](../../pakeitimai/2022/XIV-1427.md), 2022-09-27, paskelbta TAR 2022-09-29, i. k. 2022-19804
+Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo Nr. IX-751 papildymo 125-3, 125-4 straipsniais ir 125-3, 125-4 straipsnių pripažinimo netekusiais galios įstatymas
