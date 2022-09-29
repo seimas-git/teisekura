@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: TAR 2022-09-16, i. k. 2022-19004
+
 LIETUVOS RESPUBLIKOS
 POLITINIŲ ORGANIZACIJŲ
 ĮSTATYMAS
@@ -647,11 +649,15 @@ Pripažinti netekusiu galios Lietuvos Respublikos politinių partijų įstatymą
 
 38 straipsnis. Įstatymo įsigaliojimas, įgyvendinimas ir taikymas
 
-1. Šis įstatymas, išskyrus šio straipsnio 3 dalį, įsigalioja 2022 m. rugsėjo 1 d.
+1. Neteko galios nuo 2022-09-30
+Straipsnio dalies naikinimas:
+[Nr. XIV-1429](../../pakeitimai/2022/XIV-1429.md), 2022-09-27, paskelbta TAR 2022-09-29, i. k. 2022-19809
 
 2. Iki šio įstatymo įsigaliojimo įsteigtos politinės partijos per 12 mėnesių nuo šio įstatymo įsigaliojimo suderina savo įstatus su šio įstatymo nuostatomis ir įstatų pakeitimus įregistruoja Juridinių asmenų registre.
 
-3. Vyriausybė iki 2022 m. rugpjūčio 31 d. priima šio įstatymo įgyvendinamuosius teisės aktus.
+3. Vyriausybė iki 2022 m. rugsėjo 30 d. priima šio įstatymo įgyvendinamuosius teisės aktus.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1429](../../pakeitimai/2022/XIV-1429.md), 2022-09-27, paskelbta TAR 2022-09-29, i. k. 2022-19809
 
 4. Šio įstatymo 13 straipsnio 4 dalies nuostata netaikoma organizuojant 2023 metų savivaldybių tarybų ir merų rinkimus. 2023 metų savivaldybių tarybų ir merų rinkimuose gali dalyvauti ne vėliau kaip prieš 85 dienas iki šių rinkimų dienos  įregistruotos politinės organizacijos. Politinių komitetų, ketinančių dalyvauti 2023 metų savivaldybių tarybų ir merų rinkimuose, steigėjai Teisingumo ministerijai turi pateikti pažymą apie gyvenamosios vietos deklaravimą, patvirtinančią, kad steigiamo komiteto nariai ne trumpiau negu pusę metų gyvena konkrečioje savivaldybėje.
 
@@ -714,3 +720,10 @@ Pripažinti netekusiu galios Lietuvos Respublikos politinių partijų įstatymą
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 Respublikos Prezidentas                                                                                          Gitanas Nausėda
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1429](../../pakeitimai/2022/XIV-1429.md), 2022-09-27, paskelbta TAR 2022-09-29, i. k. 2022-19809
+Lietuvos Respublikos politinių organizacijų įstatymo Nr. XIV-1415 38 straipsnio pakeitimo įstatymas
