@@ -780,7 +780,9 @@ Straipsnio dalies pakeitimai:
 
 3. Jeigu pasibaigus paskirtos socialinės pašalpos teikimo laikotarpiui kreipiamasi vėliau kaip po 2 mėnesių nuo anksčiau paskirtos socialinės pašalpos teikimo laikotarpio pabaigos, socialinė pašalpa skiriama nuo prašymo-paraiškos pateikimo mėnesio pirmos dienos.
 
-4. Kompensacijos skiriamos 3 mėnesiams nuo mėnesio, kurį bendrai gyvenantys asmenys arba vienas gyvenantis asmuo įgijo teisę į kompensacijas, pirmos dienos, tačiau ne daugiau kaip už 2 praėjusius mėnesius iki prašymo-paraiškos pateikimo mėnesio, jeigu bendrai gyvenantys asmenys arba vienas gyvenantis asmuo kreipimosi dėl kompensacijų ir sprendimo priėmimo metu, taip pat laikotarpiu, už kurį skiriamos kompensacijos, turi teisę gauti kompensacijas.
+4. Kompensacijos skiriamos 3 mėnesiams nuo mėnesio, kurį bendrai gyvenantys asmenys arba vienas gyvenantis asmuo įgijo teisę į kompensacijas, pirmos dienos, tačiau ne daugiau kaip už 2 praėjusius mėnesius iki prašymo-paraiškos pateikimo mėnesio, o jeigu dėl kompensacijų kreipiamasi likus vienam mėnesiui iki šildymo sezono pradžios mėnesio ar vėliau arba šildymo sezono metu, kompensacijos skiriamos visam šildymo sezono laikotarpiui, jeigu bendrai gyvenantys asmenys arba vienas gyvenantis asmuo kreipimosi dėl kompensacijų ir sprendimo priėmimo metu, taip pat laikotarpiu, už kurį skiriamos kompensacijos, turi teisę gauti kompensacijas.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1428](../../pakeitimai/2022/XIV-1428.md), 2022-09-27, paskelbta TAR 2022-09-29, i. k. 2022-19806
 
 5. Jeigu pasibaigus paskirtos kompensacijos teikimo laikotarpiui dėl tolesnio jos skyrimo bendrai gyvenantys asmenys arba vienas gyvenantis asmuo per 3 mėnesius kreipiasi su prašymu-paraiška pateikdami naujus dokumentus ir duomenis apie bendrai gyvenančius asmenis arba vieną gyvenantį asmenį bei jų (jo) pajamas, kompensacijos skiriamos nuo prašymą-paraišką pateikusio asmens nurodyto vieno iš 3 mėnesių, einančių po kompensacijų gavimo laikotarpio pabaigos, jeigu bendrai gyvenantys asmenys arba vienas gyvenantis asmuo kreipimosi dėl kompensacijų metu ir laikotarpiu, už kurį skiriamos kompensacijos, turi teisę jas gauti.
 
@@ -1370,3 +1372,8 @@ Lietuvos Respublikos piniginės socialinės paramos nepasiturintiems gyventojams
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1108](../../pakeitimai/2022/XIV-1108.md), 2022-05-19, paskelbta TAR 2022-06-01, i. k. 2022-11866
 Lietuvos Respublikos piniginės socialinės paramos nepasiturintiems gyventojams įstatymo Nr. IX-1675 3, 6, 7, 9, 10, 11, 15, 17, 21 ir 23 straipsnių pakeitimo įstatymo Nr. XIII-2883 11 straipsnio pakeitimo įstatymas
+
+30.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1428](../../pakeitimai/2022/XIV-1428.md), 2022-09-27, paskelbta TAR 2022-09-29, i. k. 2022-19806
+Lietuvos Respublikos piniginės socialinės paramos nepasiturintiems gyventojams įstatymo Nr. IX-1675 21 straipsnio pakeitimo įstatymas
