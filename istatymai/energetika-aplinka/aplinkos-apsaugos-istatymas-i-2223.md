@@ -101,9 +101,13 @@ Papildyta straipsnio punktu:
 Papildyta straipsnio punktu:
 [Nr. XII-2358](../../pakeitimai/2016/XII-2296.md), 2016-05-17, paskelbta TAR 2016-05-24, i. k. 2016-13919
 
-33) radiologinis aplinkos monitoringas – suprantama, kaip apibrėžta Lietuvos Respublikos aplinkos monitoringo įstatyme.
+33) radiologinis aplinkos monitoringas – suprantama, kaip apibrėžta Lietuvos Respublikos aplinkos monitoringo įstatyme;
 Papildyta straipsnio punktu:
 [Nr. XIII-3363](../../pakeitimai/2020/XIII-3097.md), 2020-11-05, paskelbta TAR 2020-11-20, i. k. 2020-24519
+
+34) kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžiamos Lietuvos Respublikos civilinės saugos įstatyme, Lietuvos Respublikos energetikos įstatyme.
+Papildyta straipsnio punktu:
+[Nr. XIV-1433](../../pakeitimai/2022/XIV-1267.md), 2022-09-29, paskelbta TAR 2022-10-04, i. k. 2022-20225
 
 Straipsnio pakeitimai:
 Nr. I-1352, 96.05.28, Žin., 1996, Nr.57-1335 (96.06.19)
@@ -788,7 +792,7 @@ Aplinkos ministro įgaliota institucija savo interneto svetainėje skelbia įreg
 
 2) LOJ taisyklėse nustatyta tvarka atlikus įrenginio eksploatavimo atitikties LOJ taisyklių reikalavimams įvertinimą, nustatoma, kad reikia laikytis griežtesnių ar papildomų įrenginio eksploatavimo sąlygų arba užtikrinti naujo ar pakeisto aplinkos apsaugos normatyvo ar aplinkos apsaugos standarto laikymąsi ir (ar) atitiktį naujai ar pakeistai aplinkos kokybės normai;
 
-3) nustatoma, kad fizinio ar juridinio asmens pateikti įrenginio registracijos duomenys arba pateikti patikslinti įrenginio registracijos duomenys netikslūs, neišsamūs (ne visi) ar klaidingi, tačiau šie trūkumai nėra tokie, dėl kurių būtų pripažinta, kad įrenginys neprivalo būti įregistruotas.
+3) nustatoma, kad fizinio ar juridinio asmens pateikti įrenginio registracijos duomenys arba pateikti patikslinti įrenginio registracijos duomenys netikslūs, neišsamūs (ne visi) ar klaidingi, tačiau šie trūkumai nėra tokie, dėl kurių būtų pripažinta, kad įrenginys neprivalo būti įregistruotas;
 
 Kai šio straipsnio septintojoje dalyje nurodytas aplinkybes LOJ taisyklėse nustatyta tvarka nustato aplinkos ministro įgaliota institucija, ji raštu informuoja fizinį ar juridinį asmenį apie pareigą tikslinti įrenginio registracijos duomenis ir nustato protingą terminą, per kurį turi būti pateikti patikslinti duomenys. Kai šio straipsnio septintojoje dalyje nurodytas aplinkybes nustato fizinis ar juridinis asmuo, jis privalo LOJ taisyklėse nustatyta tvarka ir terminais pateikti aplinkos ministro įgaliotai institucijai patikslintus įrenginio registracijos duomenis.
 
@@ -806,6 +810,15 @@ Aplinkos ministro įgaliota institucija išregistruoja įrenginį, kai yra bent 
 
 Papildyta straipsniu:
 [Nr. XIII-704](../../pakeitimai/2017/XIII-704.md), 2017-11-07, paskelbta TAR 2017-11-14, i. k. 2017-17965
+
+194 straipsnis. Ūkinės veiklos objektų eksploatavimas paskelbus ekstremaliąją energetikos padėtį arba ekstremaliąją situaciją
+
+Šio įstatymo 19 straipsnio antrojoje dalyje nustatytos sąlygos gali būti laikinai netaikomos ūkinės veiklos objektą eksploatuojančiam ir (ar) ūkinę veiklą vykdančiam fiziniam ar juridiniam asmeniui, kai tai būtina gresiančiai ar susidariusiai ekstremaliajai energetikos padėčiai arba valstybės lygio ekstremaliajai situacijai, taip pat savivaldybės lygio ekstremaliajai situacijai šilumos energijos gamybos ir šilumos tiekimo srityje valdyti, likviduoti ir (ar) jų padariniams šalinti. Konkrečios laikinosios ūkinės veiklos objekto eksploatavimo ir (ar) ūkinės veiklos vykdymo sąlygos, pagal kurias gali būti eksploatuojamas ūkinės veiklos objektas ir (ar) vykdoma ūkinė veikla gresiant arba susidarius ekstremaliajai energetikos padėčiai arba ekstremaliajai situacijai, nustatomos ekstremalių situacijų komisijos ar ekstremaliosios situacijos operacijų vadovo sprendimu, priimtu Civilinės saugos įstatymo nustatyta tvarka, arba Vyriausybės ar jos įgaliotos valstybės institucijos arba savivaldybės administracijos direktoriaus sprendimu, priimtu Energetikos įstatymo nustatyta tvarka. Šioje dalyje nustatyta išimtis negali būti taikoma platesniu mastu ir ilgesnį laikotarpį, negu būtina gresiančiai ar susidariusiai ekstremaliajai energetikos padėčiai arba valstybės lygio ekstremaliajai situacijai, taip pat savivaldybės lygio ekstremaliajai situacijai šilumos energijos gamybos ir šilumos tiekimo srityje valdyti, likviduoti ir (ar) jų padariniams šalinti. Fizinis ar juridinis asmuo, eksploatuojantis ūkinės veiklos objektą ir (ar) vykdantis ūkinę veiklą pagal šioje dalyje nustatyta tvarka nustatytas laikinąsias ūkinės veiklos objekto eksploatavimo ir (ar) ūkinės veiklos vykdymo sąlygas, privalo taikyti visas įmanomas neigiamą poveikį aplinkai ir žmonių sveikatai mažinančias priemones.
+
+Apie šio straipsnio pirmojoje dalyje priimtą sprendimą dėl laikinųjų ūkinės veiklos objekto eksploatavimo ir (ar) ūkinės veiklos vykdymo sąlygų šį sprendimą priėmęs subjektas informuoja Aplinkos ministeriją per 10 darbo dienų nuo sprendimo priėmimo dienos, o Aplinkos ministerija, gavusi nurodytą informaciją apie nustatytas laikinąsias ūkinės veiklos objekto eksploatavimo ir (ar) ūkinės veiklos vykdymo sąlygas, nedelsdama informuoja Europos Komisiją apie šio straipsnio pirmojoje dalyje nustatytos išimties taikymą, kai tokią informaciją pateikti būtina pagal Europos Sąjungos aplinkos apsaugos teisės aktus.
+
+Papildyta straipsniu:
+[Nr. XIV-1433](../../pakeitimai/2022/XIV-1267.md), 2022-09-29, paskelbta TAR 2022-10-04, i. k. 2022-20225
 
 20 straipsnis. Cheminių medžiagų ir cheminių mišinių tvarkymas
 
@@ -3234,3 +3247,13 @@ Lietuvos Respublikos aplinkos apsaugos įstatymo Nr. I-2223 papildymo 85-1 strai
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1369](../../pakeitimai/2022/XIV-1369.md), 2022-06-30, paskelbta TAR 2022-07-11, i. k. 2022-15199
 Lietuvos Respublikos aplinkos apsaugos įstatymo Nr. I-2223 15, 19, 19-1, 19-2, 19-3, 37, 47, 55, 56, 81, 89 straipsnių ir priedo pakeitimo ir Įstatymo papildymo 20-1, 58-1 straipsniais įstatymas
+
+25.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1267](../../pakeitimai/2022/XIV-1267.md), 2022-06-30, paskelbta TAR 2022-07-07, i. k. 2022-14923
+Lietuvos Respublikos aplinkos apsaugos įstatymo Nr. I-2223 25 straipsnio pakeitimo įstatymas
+
+26.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1433](../../pakeitimai/2022/XIV-1267.md), 2022-09-29, paskelbta TAR 2022-10-04, i. k. 2022-20225
+Lietuvos Respublikos aplinkos apsaugos įstatymo Nr. I-2223 1 straipsnio pakeitimo, Įstatymo papildymo 19-4 straipsniu ir 19-4 straipsnio pakeitimo įstatymas
