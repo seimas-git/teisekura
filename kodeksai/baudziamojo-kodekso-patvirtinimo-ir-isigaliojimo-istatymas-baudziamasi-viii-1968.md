@@ -1285,9 +1285,10 @@ Straipsnio pakeitimai:
 
 1. Teismas gali uždrausti asmeniui naudotis specialiomis teisėmis (teise vairuoti kelių, oro ar vandens transporto priemones, teise laikyti ir nešioti ginklą, teise medžioti, teise žvejoti ir pan.) tais atvejais, kai naudodamasis šiomis teisėmis asmuo padarė nusikalstamą veiką.
 
-2. Teismas uždraudžia naudotis specialiomis teisėmis nuo vienerių iki penkerių metų. Šis terminas skaičiuojamas metais, mėnesiais ir dienomis.
+2. Teismas uždraudžia naudotis specialiomis teisėmis nuo vienerių iki penkerių metų. Už šio kodekso 281 straipsnio 2, 4, 6 dalyse ar 2811 straipsnyje numatytas nusikalstamas veikas gali būti uždraudžiama naudotis teise vairuoti kelių transporto priemones nuo vienerių iki septynerių metų asmeniui, kuriam šių nusikalstamų veikų padarymo metu šio kodekso nustatyta tvarka jau buvo uždrausta naudotis teise vairuoti kelių transporto priemones dėl nusikalstamos veikos, jo padarytos neblaivaus ar apsvaigusio nuo narkotinių, psichotropinių ar kitų psichiką veikiančių medžiagų. Šioje dalyje nurodyti terminai skaičiuojami metais, mėnesiais ir dienomis.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1929](../pakeitimai/2019/XIII-1929.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00859
+[Nr. XIV-1447](../pakeitimai/2022/XIV-1447.md), 2022-10-10, paskelbta TAR 2022-10-19, i. k. 2022-21163
 
 3. Teismas, uždrausdamas asmeniui naudotis specialiomis teisėmis, konkrečiai nurodo, kokia teise ar teisėmis naudotis uždrausta, ir šio draudimo terminą.
 
@@ -5553,7 +5554,7 @@ Straipsnio dalies pakeitimai:
 Straipsnio pakeitimai:
 [Nr. XI-1520](../pakeitimai/2011/XI-1520.md), 2011-06-23, Žin., 2011, Nr. 86-4162 (2011-07-13)
 
-part_a2fefd56720a4fdca09935feb6ecabcb_end
+part_98c94c24c23d48cd985649b37f1f1a9e_end
 
 Lietuvos Respublikos
 baudžiamojo kodekso
@@ -6237,3 +6238,8 @@ Lietuvos Respublikos baudžiamojo kodekso XXVI skyriaus pavadinimo, 175-1 ir 295
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1451](../pakeitimai/2022/XIV-1451.md), 2022-10-11, paskelbta TAR 2022-10-19, i. k. 2022-21166
 Lietuvos Respublikos baudžiamojo kodekso 250, 251 ir 252 straipsnių pakeitimo įstatymas
+
+51.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1447](../pakeitimai/2022/XIV-1447.md), 2022-10-10, paskelbta TAR 2022-10-19, i. k. 2022-21163
+Lietuvos Respublikos baudžiamojo kodekso 68 straipsnio pakeitimo įstatymas
