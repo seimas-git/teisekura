@@ -5491,10 +5491,6 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XII-2112](../pakeitimai/2016/XII-1879.md), 2015-12-03, paskelbta TAR 2015-12-14, i. k. 2015-19698
 
-5. Notaras ne vėliau kaip kitą darbo dieną po pareiškimo dėl tėvystės pripažinimo ar pareiškimo dėl tėvystės pripažinimo atšaukimo patvirtinimo dienos privalo šį pareiškimą elektroninių ryšių priemonėmis išsiųsti notaro biuro buvimo vietos civilinės metrikacijos įstaigai.
-Papildyta straipsnio dalimi:
-[Nr. XII-2112](../pakeitimai/2016/XII-1879.md), 2015-12-03, paskelbta TAR 2015-12-14, i. k. 2015-19698
-
 3.144 straipsnis. Tėvystės pripažinimas be motinos sutikimo
 
 1. Jei vaiko motina yra mirusi, neveiksni šioje srityje ar dėl kitų priežasčių negali paduoti pareiškimo pripažinti tėvystę su vaiko tėvu, ar tėvystės pripažinti nesutinka nepilnamečio, neveiksnaus šioje srityje ar ribotai veiksnaus šioje srityje vyro, laikančio save vaiko tėvu, tėvai ar globėjai (rūpintojai), ar raštiškai sutikimo nepatvirtina vaikas, kuriam yra suėję dešimt metų, pareiškimas dėl tėvystės pripažinimo gali būti pagrindas tėvystei registruoti, jei šį pareiškimą patvirtina teismas.
@@ -19672,15 +19668,18 @@ Atsiskaitymai
 Pirmasis skirsnis
 BendrOSIOS nuostatOS
 
-6.929 straipsnis. Atsiskaitymas grynaisiais ir negrynaisiais pinigais
+6.929 straipsnis. Atsiskaitymai ir kiti mokėjimai grynaisiais ir negrynaisiais pinigais
 
-1. Atsiskaitymai dalyvaujant fiziniams asmenims, kurie nesiverčia ūkine komercine veikla, gali būti atliekami grynaisiais pinigais, neribojant sumos, arba negrynaisiais pinigais.
+1. Atsiskaitymai, taip pat bet kokie kiti mokėjimai tarp asmenų gali būti atliekami grynaisiais pinigais arba negrynaisiais pinigais.
 
-2. Atsiskaitymai tarp juridinių asmenų, taip pat atsiskaitymai dalyvaujant fiziniams asmenims, užsiimantiems ūkine komercine veikla, vykdomi negrynaisiais pinigais, o įstatymų nustatytais atvejais ir tvarka – ir grynaisiais pinigais.
+2. Įstatymuose gali būti nustatyta, kad atsiskaitymai, taip pat bet kokie kiti mokėjimai tarp asmenų gali būti atliekami tik negrynaisiais pinigais, taip pat gali būti ribojami atsiskaitymų ir bet kokių kitų mokėjimų grynaisiais pinigais dydžiai.
 
-3. Atsiskaitymas negrynaisiais pinigais atliekamas per bankus, kuriuose yra atidarytos atitinkamos sąskaitos, jeigu ko kita nenustatyta įstatyme arba ko neriboja naudojamos atsiskaitymų formos.
+3. Atsiskaitymai, taip pat bet kokie kiti mokėjimai negrynaisiais pinigais atliekami per įstatymuose nustatytus mokėjimo paslaugų teikėjus, jeigu ko kita nenustatyta įstatymuose arba ko neriboja naudojamos atsiskaitymų formos.
 
 4. Atsiskaitymus čekiais ir vekseliais atitinkamai reglamentuoja čekių ir vekselių įstatymai.
+
+Straipsnio pakeitimai:
+[Nr. XIV-1166](../pakeitimai/2022/XIV-1166.md), 2022-06-23, paskelbta TAR 2022-07-07, i. k. 2022-14904
 
 6.930 straipsnis. Atsiskaitymų negrynaisiais pinigais priemonės
 
@@ -20148,7 +20147,11 @@ Partnerio kreditoriai turi teisę reikalauti atidalyti partnerio dalį iš bendr
 
 6) pasibaigus jungtinės veiklos sutarties terminui;
 
-7) atidalijus vieno iš partnerių dalį iš bendro turto pagal jo kreditorių reikalavimą, išskyrus šios dalies 1 punkte nustatytas išimtis.
+7) atidalijus vieno iš partnerių dalį iš bendro turto pagal jo kreditorių reikalavimą, išskyrus šios dalies 1 punkte nustatytas išimtis;
+
+8) kitais įstatymų numatytais atvejais.
+Papildyta straipsnio punktu:
+[Nr. XIV-1435](../pakeitimai/2022/XIV-1166.md), 2022-09-29, paskelbta TAR 2022-10-04, i. k. 2022-20226
 
 2. Pasibaigus jungtinės veiklos sutarčiai, visiems partneriams bendrai naudoti perduoti daiktai grąžinami juos perdavusiems partneriams be atlyginimo, jeigu ko kita nenustato šalių susitarimas.
 
@@ -21080,3 +21083,33 @@ Lietuvos Respublikos civilinio kodekso 4.181, 6.66, 6.953, 6.961 ir 6.968 straip
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1385](../pakeitimai/2022/XIV-1385.md), 2022-07-19, paskelbta TAR 2022-07-20, i. k. 2022-15856
 Lietuvos Respublikos civilinio kodekso 2.70 straipsnio pakeitimo įstatymas
+
+64.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1166](../pakeitimai/2022/XIV-1166.md), 2022-06-23, paskelbta TAR 2022-07-07, i. k. 2022-14904
+Lietuvos Respublikos civilinio kodekso 6.929 straipsnio pakeitimo įstatymas
+
+65.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1201](../pakeitimai/2022/XIV-1166.md), 2022-06-28, paskelbta TAR 2022-07-15, i. k. 2022-15563
+Lietuvos Respublikos civilinio kodekso 2.138 ir 5.28 straipsnių pakeitimo įstatymas
+
+66.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1346](../pakeitimai/2022/XIV-1166.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15441
+Lietuvos Respublikos civilinio kodekso 1.65, 1.117, 3.51, 3.52, 3.53, 3.61, 3.66, 3.67, 3.73, 3.77, 3.79, 3.85, 3.103, 3.140, 3.144, 3.188, 5.7, 6.492, 6.493 straipsnių pakeitimo ir kodekso papildymo 3.54-1, 3.54-2, 3.54-3, 3.54-4, 3.76-1 straipsniais įstatymas
+
+67.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1351](../pakeitimai/2022/XIV-1166.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15446
+Lietuvos Respublikos civilinio kodekso 3.142, 3.143 ir 4.197 straipsnių pakeitimo įstatymas
+
+68.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1356](../pakeitimai/2022/XIV-1166.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15490
+Lietuvos Respublikos civilinio kodekso 4.84 straipsnio pakeitimo įstatymas
+
+69.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1435](../pakeitimai/2022/XIV-1166.md), 2022-09-29, paskelbta TAR 2022-10-04, i. k. 2022-20226
+Lietuvos Respublikos civilinio kodekso 6.978 straipsnio pakeitimo įstatymas
