@@ -70,7 +70,9 @@ Asmens mirties faktą nustato:
 
 2) gydytojas patologas;
 
-3) gydytojas teisės medicinos ekspertas;
+3) gydytojas teismo medicinos ekspertas;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1085](../../pakeitimai/2022/XIV-1085.md), 2022-05-12, paskelbta TAR 2022-05-27, i. k. 2022-11381
 
 4) gydytojų konsiliumas;
 
@@ -214,7 +216,9 @@ MEDICININIO MIRTIES LIUDIJIMO IŠDAVIMO TVARKA
 
 1) mirčiai įvykus ne stacionarinėje asmens sveikatos priežiūros įstaigoje, – ambulatorinę medicinos pagalbą teikiantis gydytojas;
 
-2) lavono teisės medicinos ekspertizę atlikęs gydytojas teisės medicinos ekspertas;
+2) lavono teismo medicinos ekspertinį tyrimą atlikęs gydytojas teismo medicinos ekspertas;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1085](../../pakeitimai/2022/XIV-1085.md), 2022-05-12, paskelbta TAR 2022-05-27, i. k. 2022-11381
 
 3) lavono patologoanatominį tyrimą atlikęs gydytojas patologas;
 
@@ -228,7 +232,9 @@ MEDICININIO MIRTIES LIUDIJIMO IŠDAVIMO TVARKA
 
 2) kai reikia atlikti papildomą lavono arba jo audinių tyrimą mirties priežasčiai nustatyti arba patikslinti.
 
-4. Laikinas medicininis mirties liudijimas ne vėliau kaip per vieną mėnesį turi būti pakeistas galutiniu.
+4. Laikinas medicininis mirties liudijimas ne vėliau kaip per tris mėnesius turi būti pakeistas galutiniu medicininiu mirties liudijimu.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1085](../../pakeitimai/2022/XIV-1085.md), 2022-05-12, paskelbta TAR 2022-05-27, i. k. 2022-11381
 
 5. Medicininio mirties liudijimo išdavimo tvarką nustato sveikatos apsaugos ministras.
 Straipsnio dalies pakeitimai:
@@ -236,7 +242,9 @@ Straipsnio dalies pakeitimai:
 
 14 straipsnis. Medicininio mirties liudijimo rekvizitai
 
-1. Medicininį mirties liudijimą sudaro dvi dalys. Jose įrašyta informacija turi būti vienoda.
+1. Medicininio mirties liudijimo mirties priežasčių dalis turi atitikti Pasaulio sveikatos organizacijos rekomenduojamą standartą.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1085](../../pakeitimai/2022/XIV-1085.md), 2022-05-12, paskelbta TAR 2022-05-27, i. k. 2022-11381
 
 2. Medicininiame mirties liudijime turi būti nurodomi šie mirusiojo duomenys:
 
@@ -270,18 +278,16 @@ Straipsnio dalies pakeitimai:
 
 15 straipsnis. Medicininio mirties liudijimo išdavimas
 
-1. Medicininį mirties liudijimą išduoda asmens sveikatos priežiūros įstaigos. Jis išduodamas asmenims, pateikusiems asmens dokumentus ir pasirašiusiems liudijimo dalį. Pasirašyta liudijimo dalis saugoma liudijimą išdavusioje įstaigoje sveikatos apsaugos ministro nustatyta tvarka.
-Straipsnio dalies pakeitimai:
-[Nr. XII-2044](../../pakeitimai/2015/XII-2044.md), 2015-11-19, paskelbta TAR 2015-11-27, i. k. 2015-18918
+1. Medicininį mirties liudijimą išduoda šio Įstatymo 13 straipsnio 1 dalyje nurodyti asmenys.
 
-2. Medicininis mirties liudijimas išduodamas tą pačią dieną, kurią dėl jo kreipiamasi į asmens sveikatos priežiūros įstaigą.
+2. Medicininis mirties liudijimas išduodamas tą pačią dieną, kurią dėl jo kreipiamasi į asmens sveikatos priežiūros įstaigą, kurioje medicinos praktika verčiasi medicininius mirties liudijimus išduodantis gydytojas.
 
-3. Medicininius mirties liudijimus išduodančios asmens sveikatos priežiūros įstaigos privalo užtikrinti, kad liudijimai būtų išduodami ir poilsio bei švenčių dienomis.
+3. Asmens sveikatos priežiūros įstaigos, kuriose medicinos praktika verčiasi medicininius mirties liudijimus išduodantis gydytojas, privalo užtikrinti, kad medicininiai mirties liudijimai būtų išduodami ir poilsio bei švenčių dienomis.
 
 4. Asmens sveikatos priežiūros įstaiga nedelsdama, ne vėliau kaip kitą darbo dieną po medicininio mirties liudijimo išrašymo dienos, privalo medicininį mirties liudijimą elektroninių ryšių priemonėmis perduoti mirusio asmens gyvenamosios vietos, o kai asmuo neturi gyvenamosios vietos, – asmens mirties vietos civilinės metrikacijos įstaigai.
-TAR pastaba. Iki 2018 m. kovo 1 d. sveikatos priežiūros įstaigos, nesinaudojančios valstybės elektronine sveikatos paslaugų ir bendradarbiavimo infrastruktūros informacine sistema, sudarytą medicininį mirties liudijimą perduoda civilinės metrikacijos įstaigoms Lietuvos Respublikos teisingumo ministro ir Lietuvos Respublikos sveikatos apsaugos ministro nustatyta tvarka.
-Papildyta straipsnio dalimi:
-[Nr. XII-2119](../../pakeitimai/2015/XII-2119.md), 2015-12-03, paskelbta TAR 2015-12-14, i. k. 2015-19712
+
+Straipsnio pakeitimai:
+[Nr. XIV-1085](../../pakeitimai/2022/XIV-1085.md), 2022-05-12, paskelbta TAR 2022-05-27, i. k. 2022-11381
 
 151 straipsnis. Mirties atvejų ir jų priežasčių valstybės registras
 
@@ -350,3 +356,8 @@ Lietuvos Respublikos žmogaus mirties nustatymo ir kritinių būklių įstatymo 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2302](../../pakeitimai/2019/XIII-2302.md), 2019-07-09, paskelbta TAR 2019-07-24, i. k. 2019-12185
 Lietuvos Respublikos žmogaus mirties nustatymo ir kritinių būklių įstatymo Nr. VIII-157 2, 3, 9, 10 ir 11 straipsnių pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1085](../../pakeitimai/2022/XIV-1085.md), 2022-05-12, paskelbta TAR 2022-05-27, i. k. 2022-11381
+Lietuvos Respublikos žmogaus mirties nustatymo ir kritinių būklių įstatymo Nr. VIII-157 4, 13, 14 ir 15 straipsnių pakeitimo įstatymas
