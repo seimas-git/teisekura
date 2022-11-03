@@ -2059,10 +2059,11 @@ Straipsnio pakeitimai:
 
 128 straipsnis. Pranešimas apie įtariamojo suėmimą
 
-1. Paskiriant suėmimą dalyvavęs prokuroras nedelsdamas privalo apie įtariamojo suėmimą pranešti vienam iš suimtojo nurodytų šeimos narių, artimųjų giminaičių arba kitam suimtojo nurodytam asmeniui. Jeigu suimtasis jokio asmens nenurodo, prokuroras savo nuožiūra turi pranešti vienam iš įtariamojo šeimos narių ar artimųjų giminaičių, jei šį pavyksta nustatyti. Jeigu suimtasis yra nepilnametis, prokuroras nedelsdamas privalo apie nepilnamečio įtariamojo suėmimą pranešti nepilnamečio tėvams arba kitiems atstovams pagal įstatymą, o kai toks pranešimas prieštarautų suimto nepilnamečio interesams, – kitam tinkamam pilnamečiui asmeniui. Be to, suimtam įtariamajam turi būti nedelsiant sudaryta galimybė pačiam susisiekti su vienu iš jo nurodytų šeimos narių, artimųjų giminaičių arba kitu suimtojo nurodytu asmeniu. Prokuroras motyvuotu nutarimu laikinai gali atsisakyti pranešti apie paskirtą suėmimą arba neleisti susisiekti su suimtojo nurodytu asmeniu, jeigu tai pakenktų ikiteisminio tyrimo sėkmei arba sukeltų pavojų suimtojo šeimos narių, artimųjų giminaičių ar kitų asmenų saugumui. Šiuo atveju, taip pat tais atvejais, kai suimtas nepilnametis neturi tėvų ar kitų atstovų pagal įstatymą ar jų nepavyksta nustatyti arba kai pranešimas šiems asmenims prieštarautų suimto nepilnamečio interesams, apie nepilnamečio įtariamojo suėmimą būtina nedelsiant pranešti valstybinei vaiko teisių apsaugos institucijai. Prokuroro nutarimas per penkias dienas nuo nutarimo nuorašo įteikimo įtariamajam ar jo gynėjui dienos gali būti apskųstas ikiteisminio tyrimo teisėjui. Ikiteisminio tyrimo teisėjas privalo šį skundą išnagrinėti per septynias dienas nuo jo gavimo ir priimti nutartį. Ikiteisminio tyrimo teisėjo priimta nutartis neskundžiama.
+1. Paskiriant suėmimą dalyvavęs prokuroras nedelsdamas privalo apie įtariamojo suėmimą pranešti vienam iš suimtojo nurodytų šeimos narių, artimųjų giminaičių arba kitam suimtojo nurodytam asmeniui. Jeigu suimtasis jokio asmens nenurodo, prokuroras savo nuožiūra turi pranešti vienam iš įtariamojo šeimos narių ar artimųjų giminaičių, jei šį pavyksta nustatyti. Jeigu suimtasis yra nepilnametis, prokuroras nedelsdamas privalo apie nepilnamečio įtariamojo suėmimą pranešti nepilnamečio tėvams arba kitiems atstovams pagal įstatymą, o kai toks pranešimas prieštarautų suimto nepilnamečio interesams, – kitam tinkamam pilnamečiam asmeniui. Be to, suimtam įtariamajam turi būti nedelsiant sudaryta galimybė pačiam susisiekti su vienu iš jo nurodytų šeimos narių, artimųjų giminaičių arba kitu suimtojo nurodytu asmeniu. Kai pagrįstai manoma, kad toks pranešimas arba susisiekimas keltų akivaizdų pavojų suimtojo šeimos narių, artimųjų giminaičių ar kitų asmenų gyvybei, sveikatai ar laisvei arba akivaizdžiai pakenktų vykstančiam baudžiamajam procesui, prokuroras motyvuotu nutarimu laikinai gali atsisakyti pranešti apie paskirtą suėmimą arba neleisti susisiekti su suimtojo nurodytu asmeniu. Šiuo atveju, taip pat tais atvejais, kai suimtas nepilnametis neturi tėvų ar kitų atstovų pagal įstatymą ar jų nepavyksta nustatyti arba kai pranešimas šiems asmenims prieštarautų suimto nepilnamečio interesams, apie nepilnamečio įtariamojo suėmimą būtina nedelsiant pranešti valstybinei vaiko teisių apsaugos institucijai. Prokuroro nutarimas per penkias dienas nuo nutarimo nuorašo įteikimo įtariamajam ar jo gynėjui dienos gali būti apskųstas ikiteisminio tyrimo teisėjui. Ikiteisminio tyrimo teisėjas privalo šį skundą išnagrinėti per septynias dienas nuo jo gavimo ir priimti nutartį. Ikiteisminio tyrimo teisėjo priimta nutartis neskundžiama.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2194](../pakeitimai/2015/XII-2194.md), 2015-12-17, paskelbta TAR 2015-12-30, i. k. 2015-20993
 [Nr. XIII-357](../pakeitimai/2017/XIII-357.md), 2017-05-11, paskelbta TAR 2017-05-24, i. k. 2017-08713
+[Nr. XIV-1475](../pakeitimai/2022/XI-1862--2022-12-01.md), 2022-11-03, paskelbta TAR 2022-11-15, i. k. 2022-22948
 
 2. Prokuroras nutarties skirti suėmimą arba pratęsti suėmimo terminus nuorašus išsiunčia į suėmimo vietą.
 
@@ -2333,7 +2334,9 @@ Straipsnio pakeitimai:
 
 141 straipsnis. Atidavimas į sveikatos priežiūros įstaigą
 
-1. Jeigu tiriant ar nagrinėjant baudžiamąją bylą prireikia įtariamajam daryti teismo medicinos ar teismo psichiatrijos ekspertizę, įtariamasis ikiteisminio tyrimo teisėjo ar teismo nutartimi gali būti atiduotas į ekspertizės įstaigą ir laikomas ten iki ekspertizės akto pateikimo prokurorui arba teismui. Buvimo ekspertizės įstaigoje laikas įskaitomas į suėmimo laiką.
+1. Jeigu tiriant ar nagrinėjant baudžiamąją bylą prireikia įtariamajam daryti teismo medicinos ar stacionarinę teismo psichiatrijos ekspertizę, įtariamasis ikiteisminio tyrimo teisėjo ar teismo nutartimi gali būti atiduotas į ekspertizės įstaigą ir laikomas ten iki ekspertizės akto pateikimo prokurorui arba teismui. Buvimo ekspertizės įstaigoje laikas įskaitomas į suėmimo laiką.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1475](../pakeitimai/2022/XI-1862--2022-12-01.md), 2022-11-03, paskelbta TAR 2022-11-15, i. k. 2022-22948
 
 2. Jei teismo psichiatrijos ekspertizė nustato, kad įtariamasis dėl psichinės ligos yra pavojingas visuomenei, teisėjo nutartimi jo buvimo laikas ekspertizės įstaigoje gali būti pratęstas arba įtariamasis gali būti perkeltas į kitą specialią įstaigą, kol teismas nuspręs dėl priverčiamųjų medicinos priemonių skyrimo. Buvimo kitoje specialioje įstaigoje laikas pratęsiamas teisėjo nutartimi ir yra įskaitomas į suėmimo laiką.
 
@@ -2348,14 +2351,20 @@ Straipsnio pakeitimai:
 
 142 straipsnis. Atvesdinimas
 
-1. Įtariamasis, kaltinamasis, nukentėjusysis ir kiekvienas šaukiamas kaip liudytojas asmuo privalo šaukiami atvykti pas ikiteisminio tyrimo pareigūną, prokurorą ar į teismą. Be pateisinamos priežasties neatvykęs pas ikiteisminio tyrimo pareigūną, prokurorą ar į teismą įtariamasis, kaltinamasis, nukentėjusysis ar liudytojas gali būti atvesdinami. Jeigu įtariamojo ar kaltinamojo buvimo vieta nežinoma, ikiteisminio tyrimo pareigūno, prokuroro nutarimu ar teismo nutartimi skelbiama įtariamojo ar kaltinamojo paieška. Ikiteisminio tyrimo pareigūnas privalo apie įtariamojo paieškos paskelbimą nedelsdamas raštu pranešti prokurorui.
+1. Įtariamasis, kaltinamasis, nukentėjusysis ir kiekvienas šaukiamas kaip liudytojas asmuo privalo šaukiami atvykti pas ikiteisminio tyrimo pareigūną, prokurorą ar į teismą. Be pateisinamos priežasties neatvykęs pas ikiteisminio tyrimo pareigūną, prokurorą ar į teismą įtariamasis, kaltinamasis, nukentėjusysis ar liudytojas gali būti atvesdinami.
 
-2. Asmenį atvesdina policija ikiteisminio tyrimo pareigūno, prokuroro nutarimu, ikiteisminio tyrimo teisėjo ar teismo nutartimi.
+2. Įtariamasis ar kaltinamasis, kuriam tiriant ar nagrinėjant baudžiamąją bylą prireikia daryti teismo medicinos ar ambulatorinę teismo psichiatrijos ekspertizę ir kuris atsisako atvykti ar be pateisinamos priežasties neatvyksta pas teismo ekspertą ar į ekspertizės įstaigą, gali būti atvesdintas teismo medicinos ar ambulatorinei teismo psichiatrijos ekspertizei atlikti.
+
+3. Jeigu įtariamojo ar kaltinamojo buvimo vieta nežinoma, ikiteisminio tyrimo pareigūno, prokuroro nutarimu ar teismo nutartimi skelbiama įtariamojo ar kaltinamojo paieška. Ikiteisminio tyrimo pareigūnas privalo apie įtariamojo paieškos paskelbimą nedelsdamas raštu pranešti prokurorui.
+
+4. Asmenį atvesdina policija ikiteisminio tyrimo pareigūno, prokuroro nutarimu, ikiteisminio tyrimo teisėjo ar teismo nutartimi. Atvesdinamas asmuo turi būti pristatytas į atvesdinimo vietą per įmanomai trumpiausią laiką, bet ne vėliau kaip per penkias valandas. Atvesdinimo laikas skaičiuojamas nuo faktinio asmens laisvės apribojimo pradžios momento.
 
 Straipsnio pakeitimai:
 [Nr. IX-1496](../pakeitimai/2003/IX-1496.md), 2003-04-10, Žin., 2003, Nr. 38-1734 (2003-04-24)
 [Nr. X-1236](../pakeitimai/2007/X-1236.md), 2007-06-28, Žin., 2007, Nr. 81-3312 (2007-07-21)
 [Nr. XI-1014](../pakeitimai/2010/XI-1014.md), 2010-09-21, Žin., 2010, Nr. 113-5742 (2010-09-25)
+Straipsnio pakeitimai:
+[Nr. XIV-1475](../pakeitimai/2022/XI-1862--2022-12-01.md), 2022-11-03, paskelbta TAR 2022-11-15, i. k. 2022-22948
 
 143 straipsnis. Asmens apžiūra
 
@@ -5371,6 +5380,8 @@ Straipsnio pakeitimai:
 [Nr. XI-1862](../pakeitimai/2011/XI-1862.md), 2011-12-22, Žin., 2012, Nr. 4-109 (2012-01-06)
 
 Straipsnio pakeitimai:
+[Nr. XI-1862](../pakeitimai/2011/XI-1862.md), 2011-12-22, Žin., 2012, Nr. 4-109 (2012-01-06)
+Straipsnio pakeitimai:
 [Nr. XIII-2265](../pakeitimai/2019/XIII-2265.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11182
 
 340 straipsnis. Nedelstinas paskelbto nuosprendžio vykdymas
@@ -7140,7 +7151,7 @@ Straipsnio pakeitimai:
 
 3. Šiame straipsnyje nurodytos teismo nutartys yra galutinės ir neskundžiamos.
 
-part_424d0454a04d4e718aab0fb0a713a9d6_end
+part_8152b7371ac940798bfd1408a562d06d_end
 
 Lietuvos Respublikos
 baudžiamojo proceso kodekso
@@ -7852,3 +7863,13 @@ Lietuvos Respublikos baudžiamojo proceso kodekso 71-1, 73, 77, 77-1, 212, 254, 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1359](../pakeitimai/2022/XIV-1359.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15453
 Lietuvos Respublikos baudžiamojo proceso kodekso 140 straipsnio pakeitimo įstatymas
+
+64.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1200](../pakeitimai/2022/XI-1862--2022-12-01.md), 2022-06-28, paskelbta TAR 2022-07-15, i. k. 2022-15562
+Lietuvos Respublikos baudžiamojo proceso kodekso 69, 69-1, 101, 128, 165, 188, 189, 189-1, 235, 246, 308, 333, 339, 342, 357, 358, 360, 362, 365, 377, 453, 454 ir 460 straipsnių pakeitimo įstatymas
+
+65.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1475](../pakeitimai/2022/XI-1862--2022-12-01.md), 2022-11-03, paskelbta TAR 2022-11-15, i. k. 2022-22948
+Lietuvos Respublikos baudžiamojo proceso kodekso 128, 141, 142 straipsnių pakeitimo ir Kodekso papildymo 174-1 straipsniu įstatymas
