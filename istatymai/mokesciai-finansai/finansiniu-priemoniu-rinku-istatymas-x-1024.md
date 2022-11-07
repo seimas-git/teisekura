@@ -384,7 +384,9 @@ Papildyta straipsnio dalimi:
 
 43. Organizuotos prekybos sistema – daugiašalė sistema, kuri nėra reguliuojama rinka ar daugiašalė prekybos sistema ir kurioje daugiašaliai trečiųjų asmenų ketinimai dėl obligacijų, struktūrizuotų finansinių produktų, apyvartinių taršos leidimų arba išvestinių finansinių priemonių pirkimo ir pardavimo derinami siekiant sudaryti sandorius.
 
-44. Pagrindinė sandorio šalis – kaip tai apibrėžta Reglamento (ES) Nr. 648/2012 2 straipsnio 1 dalyje.
+44. Pagrindinė sandorio šalis – kaip tai apibrėžta Reglamento (ES) Nr. 648/2012 2 straipsnio 1 punkte.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1455](../../pakeitimai/2022/XIV-1455.md), 2022-10-27, paskelbta TAR 2022-11-07, i. k. 2022-22566
 
 45. Papildomos paslaugos:
 
@@ -3812,3 +3814,8 @@ Lietuvos Respublikos finansinių priemonių rinkų įstatymo Nr. X-1024 15, 102,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-821](../../pakeitimai/2021/XIV-821.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27710
 Lietuvos Respublikos finansinių priemonių rinkų įstatymo Nr. X-1024 2, 3, 6, 8, 9, 13, 14, 15, 16, 23, 29, 30, 31, 33, 35, 37, 39, 49, 50, 51, 72, 73, 76, 93, 97, 99, 102, 107, 111, 112, 114 straipsnių, priedo pakeitimo, Įstatymo papildymo 14-1, 14-2, 15-1, 15-2, 15-3, 15-4, 15-5, 15-6, 44-1, 107-1, 111-1 straipsniais ir V skyriaus pripažinimo netekusiu galios įstatymas
+
+17.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1455](../../pakeitimai/2022/XIV-1455.md), 2022-10-27, paskelbta TAR 2022-11-07, i. k. 2022-22566
+Lietuvos Respublikos finansinių priemonių rinkų įstatymo Nr. X-1024 2, 3, 93, 111 straipsnių ir priedo pakeitimo ir Įstatymo papildymo VI-1 skyriumi įstatymas
