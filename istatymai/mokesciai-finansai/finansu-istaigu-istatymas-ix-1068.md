@@ -1470,4 +1470,9 @@ Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1336](../../pakeitimai/2022/XIV-1336.md), 2022-06-30, paskelbta TAR 2022-07-13, i. k. 2022-15401
 Lietuvos Respublikos finansų įstaigų įstatymo Nr. IX-1068 4 straipsnio pakeitimo įstatymas
 
-part_a6c3b67e8bd9493582778d4752202e3a_end
+31.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1492](../../pakeitimai/2022/XIV-1492.md), 2022-11-08, paskelbta TAR 2022-11-09, i. k. 2022-22680
+Lietuvos Respublikos finansų įstaigų įstatymo Nr. IX-1068 2, 3, 4, 7, 9, 10, 14, 16, 19, 20, 26 straipsnių ir priedo pakeitimo įstatymo Nr. XIV-828 13 straipsnio pakeitimo įstatymas
+
+part_156179abf68f4aeda47653ca4a237c01_end
