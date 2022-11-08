@@ -1894,7 +1894,10 @@ Papildyta straipsnio punktu:
 Straipsnio dalies pakeitimai:
 [Nr. XII-2169](../../pakeitimai/2015/XII-1823.md), 2015-12-15, paskelbta TAR 2015-12-21, i. k. 2015-20139
 
-4. Profesinės karo tarnybos karininkas krašto apsaugos ministro įsakymu gali būti iki 3 metų perkeltas į Lietuvos šaulių sąjungos vado, jo pavaduotojo ar rinktinės vado pareigas.
+4. Profesinės karo tarnybos karininkas Ministro Pirmininko teikimu, suderintu su krašto apsaugos ministru, Vyriausybės nutarimu gali būti iki 3 metų perkeltas į Lietuvos šaulių sąjungos vado ar jo pavaduotojo pareigas. Profesinės karo tarnybos karininkas krašto apsaugos ministro įsakymu, suderintu su Lietuvos šaulių sąjungos vadu, Lietuvos šaulių sąjungos Centro valdybos pritarimu gali būti iki 3 metų perkeltas į Lietuvos šaulių sąjungos rinktinės vado ar Lietuvos šaulių sąjungos Mokymų ir nekinetinių operacijų centro viršininko pareigas.
+TAR pastaba. 4 dalies pirmojo sakinio nuostata taikoma nuo 2022 m. gruodžio 1 d., antrojo sakinio nuostata – nuo 2023 m. sausio 1 d.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1507](../../pakeitimai/2022/XIV-1507.md), 2022-11-08, paskelbta TAR 2022-11-21, i. k. 2022-23355
 
 5. Kai yra tarnybinė būtinybė valstybės institucijose ar įstaigose vykdyti funkcijas, kurioms atlikti reikia specialių karybos žinių, ir kai valstybės institucijų ar įstaigų vadovai šį klausimą suderina, krašto apsaugos ministro įsakymu profesinės karo tarnybos karys, išskyrus profesinės karo tarnybos karį, turintį žvalgybos pareigūno statusą, gali būti laikinai, iki 3 metų, perkeltas į karjeros valstybės tarnautojo pareigas kitoje valstybės institucijoje ar įstaigoje, jeigu profesinės karo tarnybos karys atitinka Valstybės tarnybos įstatyme nustatytus priėmimo į valstybės tarnautojo pareigas bendruosius reikalavimus ir pareigybės, į kurią jis perkeliamas, aprašyme nustatytus specialiuosius reikalavimus. Tarnybinio būtinumo atveju profesinės karo tarnybos kario perkėlimo į karjeros valstybės tarnautojo pareigas terminas, valstybės institucijų ar įstaigų vadovams suderinus, gali būti pratęstas, tačiau ne ilgiau kaip 2 metams. Profesinės karo tarnybos kario perkėlimo į karjeros valstybės tarnautojo pareigas laikotarpis įskaitomas į profesinės karo tarnybos stažą. Perkėlimo laikotarpiu valstybės institucija ar įstaiga, į kurią profesinės karo tarnybos karys perkeltas, moka šiam kariui ne mažesnį negu šiame įstatyme nustatyta tvarka apskaičiuotą tarnybinį atlyginimą, taiko profesinės karo tarnybos kariams nustatytą aprūpinimą (išskyrus aprūpinimą apranga), kitas garantijas. Į karjeros valstybės tarnautojo pareigas perkeltam profesinės karo tarnybos kariui taikomi karių tarnybai nustatyti apribojimai, o pažeidęs drausmę karys atsako Kariuomenės drausmės statuto nustatyta tvarka. Profesinės karo tarnybos karių, turinčių žvalgybos pareigūno statusą, perkėlimą į kitas valstybės institucijas ar įstaigas nustato Žvalgybos įstatymas.
 Straipsnio dalies pakeitimai:
@@ -3323,7 +3326,7 @@ Papildyta priedu:
 Priedo pakeitimai:
 [Nr. XIV-1179](../../pakeitimai/2022/XIV-1122.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15164
 
-part_124c6f4d1ce14aa1b10ef66aa2f03cf9_end
+part_f4699f79cabf4048b11e55005ac513aa_end
 
 Lietuvos Respublikos
 krašto apsaugos sistemos organizavimo
@@ -3837,5 +3840,10 @@ Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įs
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1179](../../pakeitimai/2022/XIV-1122.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15164
 Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo Nr. VIII-723 pakeitimo įstatymas
+
+44.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1507](../../pakeitimai/2022/XIV-1507.md), 2022-11-08, paskelbta TAR 2022-11-21, i. k. 2022-23355
+Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo Nr. VIII-723 42 straipsnio pakeitimo įstatymas
 
 part_c0733c34aeee45b3bda56f58cd62ee8e_end
