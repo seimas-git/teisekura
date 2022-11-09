@@ -537,3 +537,8 @@ Lietuvos Respublikos sutelktinio finansavimo įstatymo Nr. XII-2690 6, 7, 8, 9, 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2359](../../pakeitimai/2019/XIII-2359--sutelktinio-finansavimo-istatymas-xii-2690.md), 2019-07-16, paskelbta TAR 2019-07-19, i. k. 2019-11981
 Lietuvos Respublikos sutelktinio finansavimo įstatymo Nr. XII-2690 4 straipsnio įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1491](../../pakeitimai/2022/XIV-823.md), 2022-11-08, paskelbta TAR 2022-11-09, i. k. 2022-22679
+Lietuvos Respublikos sutelktinio finansavimo įstatymo Nr. XII-2690 pripažinimo netekusiu galios įstatymo Nr. XIV-823 2 straipsnio pakeitimo įstatymas
