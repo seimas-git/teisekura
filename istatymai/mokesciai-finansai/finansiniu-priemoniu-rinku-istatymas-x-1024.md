@@ -3684,9 +3684,11 @@ Papildyta punktu:
 Papildyta punktu:
 [Nr. XIV-821](../../pakeitimai/2021/XIV-821.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27710
 
-21. 2020 m. spalio 7 d. Europos Parlamento ir Tarybos reglamentas (ES) 2020/1503 dėl Europos sutelktinio finansavimo paslaugų verslui teikėjų, kuriuo iš dalies keičiamas Reglamentas (ES) 2017/1129 ir Direktyva (ES) 2019/1937.
+21. 2020 m. spalio 7 d. Europos Parlamento ir Tarybos reglamentas (ES) 2020/1503 dėl Europos sutelktinio finansavimo paslaugų verslui teikėjų, kuriuo iš dalies keičiamas Reglamentas (ES) 2017/1129 ir Direktyva (ES) 2019/1937, su paskutiniais pakeitimais, padarytais 2022 m. liepos 12 d. Komisijos deleguotuoju reglamentu (ES) 2022/1988.
 Papildyta punktu:
 [Nr. XIV-821](../../pakeitimai/2021/XIV-821.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27710
+Punkto pakeitimai:
+[Nr. XIV-1495](../../pakeitimai/2022/XIV-1495.md), 2022-11-08, paskelbta TAR 2022-11-09, i. k. 2022-22683
 
 Priedo pakeitimai:
 [Nr. XII-2057](../../pakeitimai/2015/XII-2057.md), 2015-11-24, paskelbta TAR 2015-12-02, i. k. 2015-19168
@@ -3819,3 +3821,8 @@ Lietuvos Respublikos finansinių priemonių rinkų įstatymo Nr. X-1024 2, 3, 6,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1455](../../pakeitimai/2022/XIV-1455.md), 2022-10-27, paskelbta TAR 2022-11-07, i. k. 2022-22566
 Lietuvos Respublikos finansinių priemonių rinkų įstatymo Nr. X-1024 2, 3, 93, 111 straipsnių ir priedo pakeitimo ir Įstatymo papildymo VI-1 skyriumi įstatymas
+
+18.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1495](../../pakeitimai/2022/XIV-1495.md), 2022-11-08, paskelbta TAR 2022-11-09, i. k. 2022-22683
+Lietuvos Respublikos finansinių priemonių rinkų įstatymo Nr. X-1024 priedo pakeitimo įstatymas
