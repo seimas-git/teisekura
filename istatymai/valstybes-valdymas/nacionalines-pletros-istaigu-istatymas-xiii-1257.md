@@ -310,3 +310,8 @@ Lietuvos Respublikos nacionalinių plėtros įstaigų įstatymo Nr. XIII-1257 pa
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-538](../../pakeitimai/2021/XIV-538.md), 2021-09-23, paskelbta TAR 2021-09-29, i. k. 2021-20297
 Lietuvos Respublikos nacionalinių plėtros įstaigų įstatymo Nr. XIII-1257 2, 6, 11-1 straipsnių pakeitimo ir Įstatymo papildymo 17-1 straipsniu įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1498](../../pakeitimai/2022/XIV-1498.md), 2022-11-08, paskelbta TAR 2022-11-09, i. k. 2022-22686
+Lietuvos Respublikos nacionalinių plėtros įstaigų įstatymo Nr. XIII-1257 10 straipsnio pakeitimo įstatymo Nr. XIV-833 2 straipsnio pakeitimo įstatymas
