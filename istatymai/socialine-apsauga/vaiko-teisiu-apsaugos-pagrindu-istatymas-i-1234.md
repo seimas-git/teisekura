@@ -948,7 +948,9 @@ VAIKO TEISIŲ APSAUGĄ UŽTIKRINANČIOS INSTITUCIJOS
 
 1) kartu su kitomis valstybės ir savivaldybių institucijomis bei įstaigomis užtikrina tinkamą vaiko teisių apsaugą pagal šio įstatymo reikalavimus;
 
-2) analizuoja valstybės ir savivaldybių institucijų bei įstaigų pateiktą informaciją vaiko teisių apsaugos klausimais, vertina vaiko teisių apsaugos būklę šalyje;
+2) analizuoja valstybės ir savivaldybių institucijų bei įstaigų pateiktą informaciją vaiko teisių apsaugos klausimais ir statistinius rodiklius apie vaikus pagal Vyriausybės patvirtintą sąrašą, vertina vaiko teisių apsaugos būklę šalyje;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1512](../../pakeitimai/2022/XIV-1033.md), 2022-11-10, paskelbta TAR 2022-11-21, i. k. 2022-23363
 
 3) rengia ir teikia Vyriausybei teisės aktų projektus, duoda pavedimus Valstybės vaiko teisių apsaugos ir įvaikinimo tarnybai dėl vaiko teisių apsaugos įgyvendinimo užtikrinimo, pasiūlymus savivaldybių institucijoms dėl tinkamo vaiko teisių apsaugos užtikrinimo;
 
