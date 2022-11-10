@@ -282,9 +282,11 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XIII-2035](../../pakeitimai/2019/XIII-2035.md), 2019-04-11, paskelbta TAR 2019-04-19, i. k. 2019-06546
 
-4. Jeigu vaiko laikino apgyvendinimo paslaugą teikia juridinis asmuo, už šią paslaugą atlyginama pagal Socialinių paslaugų įstatymą kaip už socialinę priežiūrą.
+4. Jeigu vaiko laikino apgyvendinimo paslaugą teikia juridinis asmuo, už šią paslaugą atlyginama pagal Socialinių paslaugų įstatymą.
 Papildyta straipsnio dalimi:
 [Nr. XIII-2035](../../pakeitimai/2019/XIII-2035.md), 2019-04-11, paskelbta TAR 2019-04-19, i. k. 2019-06546
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1512](../../pakeitimai/2022/XIV-1033.md), 2022-11-10, paskelbta TAR 2022-11-21, i. k. 2022-23363
 
 15 straipsnis. Vaiko teisė į gyvenamąsias patalpas
 
@@ -1208,3 +1210,18 @@ Lietuvos Respublikos vaiko teisių apsaugos pagrindų įstatymo Nr. I-1234 1, 2,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-890](../../pakeitimai/2021/XIV-890.md), 2021-12-23, paskelbta TAR 2022-01-04, i. k. 2022-00072
 Lietuvos Respublikos vaiko teisių apsaugos pagrindų įstatymo Nr. I-1234 30, 36, 36-3, 36-4, 36-5 ir 42 straipsnių pakeitimo įstatymas
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1033](../../pakeitimai/2022/XIV-1033.md), 2022-04-21, paskelbta TAR 2022-04-28, i. k. 2022-08777
+Lietuvos Respublikos vaiko teisių apsaugos pagrindų įstatymo Nr. I-1234 18 straipsnio pakeitimo įstatymas
+
+17.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1376](../../pakeitimai/2022/XIV-1033.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15468
+Lietuvos Respublikos vaiko teisių apsaugos pagrindų įstatymo Nr. I-1234 1, 4 ir 29 straipsnių pakeitimo įstatymas
+
+18.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1512](../../pakeitimai/2022/XIV-1033.md), 2022-11-10, paskelbta TAR 2022-11-21, i. k. 2022-23363
+Lietuvos Respublikos vaiko teisių apsaugos pagrindų įstatymo Nr. I-1234 14, 48 straipsnių pakeitimo įstatymas
