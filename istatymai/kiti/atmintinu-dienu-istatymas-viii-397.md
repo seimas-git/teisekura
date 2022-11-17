@@ -416,7 +416,9 @@ Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-459](../../pakeitimai/2021/XIV-459.md), 2021-06-29, paskelbta TAR 2021-07-07, i. k. 2021-15456
 [Nr. XIV-1110](../../pakeitimai/2022/XIV-1110.md), 2022-05-19, paskelbta TAR 2022-05-27, i. k. 2022-11333
 
-57) spalio 1-oji – Tarptautinė pagyvenusių žmonių diena;
+57) spalio 1-oji – Tarptautinė pagyvenusių žmonių diena, Besimokančių senjorų diena;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1544](../../pakeitimai/2022/XIV-1544.md), 2022-11-17, paskelbta TAR 2022-11-29, i. k. 2022-24194
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XII-1497](../../pakeitimai/2014/XII-1497.md), 2014-12-18, paskelbta TAR 2014-12-29, i. k. 2014-20792
 [Nr. XII-2592](../../pakeitimai/2016/XII-2592.md), 2016-06-30, paskelbta TAR 2016-07-15, i. k. 2016-20669
@@ -859,4 +861,9 @@ Lietuvos Respublikos atmintinų dienų įstatymo Nr. VIII-397 1 straipsnio pakei
 17.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1110](../../pakeitimai/2022/XIV-1110.md), 2022-05-19, paskelbta TAR 2022-05-27, i. k. 2022-11333
+Lietuvos Respublikos atmintinų dienų įstatymo Nr. VIII-397 1 straipsnio pakeitimo įstatymas
+
+18.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1544](../../pakeitimai/2022/XIV-1544.md), 2022-11-17, paskelbta TAR 2022-11-29, i. k. 2022-24194
 Lietuvos Respublikos atmintinų dienų įstatymo Nr. VIII-397 1 straipsnio pakeitimo įstatymas
