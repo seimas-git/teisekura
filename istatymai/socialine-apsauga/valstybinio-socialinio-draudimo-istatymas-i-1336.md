@@ -55,9 +55,10 @@ Straipsnio dalies pakeitimai:
 [Nr. XIII-823](../../pakeitimai/2017/XIII-823.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20047
 [Nr. XIV-750](../../pakeitimai/2021/XIII-2737.md), 2021-12-14, paskelbta TAR 2021-12-22, i. k. 2021-26582
 
-16. Vidutinis šalies darbo užmokestis (toliau – VDU) – Lietuvos statistikos departamento paskelbtas užpraeitų metų III ir IV ketvirčių ir praėjusių metų I ir II ketvirčių šalies ūkio darbuotojų vidutinio mėnesinio bruto darbo užmokesčio vidurkis (įtraukiant ir individualiųjų įmonių darbo užmokesčio duomenis). VDU tvirtinamas atitinkamų metų Valstybinio socialinio draudimo fondo biudžeto rodiklių patvirtinimo įstatymu.
+16. Vidutinis šalies darbo užmokestis (toliau – VDU) – Valstybės duomenų agentūros paskelbtas užpraeitų metų III ir IV ketvirčių ir praėjusių metų I ir II ketvirčių šalies ūkio darbuotojų vidutinio mėnesinio bruto darbo užmokesčio vidurkis (įtraukiant ir individualiųjų įmonių darbo užmokesčio duomenis). VDU tvirtinamas atitinkamų metų Valstybinio socialinio draudimo fondo biudžeto rodiklių patvirtinimo įstatymu.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-139](../../pakeitimai/2016/XII-2280.md), 2016-12-20, paskelbta TAR 2016-12-29, i. k. 2016-29843
+[Nr. XIV-1552](../../pakeitimai/2022/XIV-1552.md), 2022-11-22, paskelbta TAR 2022-11-29, i. k. 2022-24196
 
 17. Žemės ūkio valdos ar ūkio ekonominis dydis – dydis, nustatomas bendrąjį standartinį gamybinį pelną, apskaičiuotą Lietuvos Respublikos žemės ūkio ministro nustatyta tvarka, padalijus iš ekonominio dydžio vieneto, kuris lygus 1 200 eurų.
 
@@ -149,10 +150,11 @@ Straipsnio dalies pakeitimai:
 
 4. Lietuvos Respublikos kariuomenės privalomosios pradinės karo tarnybos kariai ir asmenys, atliekantys alternatyviąją krašto apsaugos tarnybą, valstybės lėšomis draudžiami pensijų, motinystės, nedarbo ir nelaimingų atsitikimų darbe ir profesinių ligų socialiniu draudimu, skaičiuojant socialinio draudimo įmokas nuo Vyriausybės patvirtintos minimaliosios mėnesinės algos.
 
-5. Profesinių mokyklų mokiniai, aukštųjų mokyklų studentai ir asmenys, Užimtumo tarnybos prie Lietuvos Respublikos socialinės apsaugos ir darbo ministerijos (toliau – Užimtumo tarnyba) siųsti į profesinį mokymą ar profesinę reabilitaciją, – jų profesinės veiklos praktikos įstaigoje ar įmonėje laikotarpiu, taip pat asmenys, kurie mokosi pataisos pareigūnų profesinio mokymo įstaigoje ir yra pasirašę stojimo į vidaus tarnybą sutartį (kursantai) arba mokosi vidaus reikalų profesinio mokymo įstaigoje ir yra pasirašę stojimo į vidaus tarnybą sutartį (kursantai), arba atlieka karo tarnybą studijuodami karo mokymo įstaigoje (kariūnai), – jų mokymosi ir pratybų laikotarpiu valstybės lėšomis draudžiami tik nelaimingų atsitikimų darbe ir profesinių ligų socialiniu draudimu, socialinio draudimo įmokas skaičiuojant nuo Vyriausybės patvirtintos minimaliosios mėnesinės algos.
+5. Profesinių mokyklų mokiniai, aukštųjų mokyklų studentai ir asmenys, Užimtumo tarnybos prie Lietuvos Respublikos socialinės apsaugos ir darbo ministerijos (toliau – Užimtumo tarnyba) siųsti į profesinį mokymą ar profesinę reabilitaciją, – jų profesinės veiklos praktikos įstaigoje ar įmonėje laikotarpiu, taip pat asmenys, kurie mokosi bausmių vykdymo sistemos profesinio mokymo įstaigoje ir yra pasirašę stojimo į vidaus tarnybą sutartį (kursantai) arba mokosi vidaus reikalų profesinio mokymo įstaigoje ir yra pasirašę stojimo į vidaus tarnybą sutartį (kursantai), arba atlieka karo tarnybą studijuodami karo mokymo įstaigoje (kariūnai), – jų mokymosi ir pratybų laikotarpiu valstybės lėšomis draudžiami tik nelaimingų atsitikimų darbe ir profesinių ligų socialiniu draudimu, socialinio draudimo įmokas skaičiuojant nuo Vyriausybės patvirtintos minimaliosios mėnesinės algos.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-947](../../pakeitimai/2018/XIII-947.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21639
 [Nr. XIII-1391](../../pakeitimai/2018/XIII-823--2019-01-01.md), 2018-06-29, paskelbta TAR 2018-07-16, i. k. 2018-12061
+[Nr. XIV-1228](../../pakeitimai/2022/XIV-658--2023-01-01.md), 2022-06-28, paskelbta TAR 2022-07-15, i. k. 2022-15594
 
 6. Tradicinių ir kitų valstybės pripažintų religinių bendruomenių ir bendrijų dvasininkai ir vienuoliai valstybės lėšomis draudžiami pensijų socialiniu draudimu. Šioje dalyje nurodyti asmenys draudžiami valstybės lėšomis tik tuo atveju, kai jie neturi būtinojo pensijų socialinio draudimo stažo socialinio draudimo senatvės pensijai skirti, negauna socialinio draudimo pensijos ir kai jų draudžiamųjų pajamų suma per kalendorinius metus yra mažesnė už atitinkamų metų 12 Vyriausybės patvirtintų minimaliųjų mėnesinių algų sumą, sumokant valstybės lėšomis trūkstamą iki 12 Vyriausybės patvirtintų minimaliųjų mėnesinių algų sumos socialinio draudimo įmokų sumą.
 Straipsnio dalies pakeitimai:
@@ -399,7 +401,9 @@ Straipsnio punkto pakeitimai:
 
 3) gauna su socialinio draudimo santykiais susijusią (socialinio draudimo) senatvės ar netekto darbingumo (invalidumo) pensiją iš kitos Europos Sąjungos valstybės narės, Europos ekonominės erdvės valstybės, Šveicarijos Konfederacijos arba šalies, su kuria Lietuvos Respublika yra sudariusi tarptautinę sutartį dėl socialinės apsaugos taikymo;
 
-4) yra laisvės atėmimo vietose arba jiems Baudžiamojo kodekso nustatyta tvarka teismo nuosprendžiu yra paskirtos priverčiamosios stacionarinio stebėjimo medicinos priemonės ar auklėjamojo poveikio priemonės specializuotose psichikos sveikatos priežiūros įstaigose;
+4) yra laisvės atėmimo vietų įstaigoje arba jiems Baudžiamojo kodekso nustatyta tvarka teismo nuosprendžiu yra paskirtos priverčiamosios stacionarinio stebėjimo medicinos priemonės ar auklėjamojo poveikio priemonės specializuotose psichikos sveikatos priežiūros įstaigose;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1228](../../pakeitimai/2022/XIV-658--2023-01-01.md), 2022-06-28, paskelbta TAR 2022-07-15, i. k. 2022-15594
 
 5) neteko galios nuo 2018-01-01;
 Straipsnio punkto pakeitimai:
@@ -488,13 +492,15 @@ Straipsnio punkto pakeitimai:
 
 3) Nedarbo socialinio draudimo įstatyme nustatytos nedarbo socialinio draudimo ir dalinio darbo išmokos;
 
-4) Nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatyme nustatytos ligos dėl nelaimingo atsitikimo darbe arba profesinės ligos išmokos, netekto darbingumo vienkartinės ir periodinės kompensacijos bei vienkartinės ir periodinės draudimo išmokos apdraustajam mirus.
+4) Nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatyme nustatytos ligos dėl nelaimingo atsitikimo darbe arba profesinės ligos išmokos, netekto darbingumo vienkartinės ir periodinės kompensacijos bei periodinės draudimo išmokos apdraustajam mirus.
 
 3. Valstybės biudžeto lėšomis finansuojami papildomai Fondo biudžetui nustatyti įpareigojimai ir (ar) su asmens draudžiamosiomis pajamomis nesusijusios išmokos:
 
 1) Socialinio draudimo pensijų įstatyme nustatyta bendroji socialinio draudimo pensijos dalis;
 
-2) Ligos ir motinystės socialinio draudimo įstatyme nustatytos išmokos dėl Vyriausybės paskelbtos ekstremaliosios situacijos ir (ar) karantino bei motinystės, tėvystės ir vaiko priežiūros išmokų skirtumai, mokami dėl Vyriausybės paskelbtos ekstremaliosios situacijos ir (ar) karantino dėl COVID-19 ligos (koronaviruso infekcijos) ir (ar) jos plitimo grėsmės.
+2) Ligos ir motinystės socialinio draudimo įstatyme nustatytos išmokos dėl Vyriausybės paskelbtos ekstremaliosios situacijos ir (ar) karantino bei motinystės, tėvystės ir vaiko priežiūros išmokų skirtumai mokami dėl Vyriausybės paskelbtos ekstremaliosios situacijos ir (ar) karantino dėl COVID-19 ligos (koronaviruso infekcijos) ir (ar) jos plitimo grėsmės;
+
+3) Nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatyme nustatytos vienkartinės draudimo išmokos apdraustajam mirus.
 
 Straipsnio pakeitimai:
 [Nr. XIV-123](../../pakeitimai/2020/XIII-3011.md), 2020-12-23, paskelbta TAR 2020-12-29, i. k. 2020-28979
@@ -933,7 +939,9 @@ Straipsnio punkto naikinimas:
 
 31 straipsnis. Fondo valdyba
 
-1. Fondo valdyba yra viešojo administravimo įstaiga, organizuojanti socialinį draudimą ir vykdanti operatyvų Fondo lėšų tvarkymą ir apskaitą, užtikrindama priskaičiuotų socialinio draudimo įmokų sumų, baudų, delspinigių surinkimą į Fondą ir jų išieškojimą, teisingą duomenų apie apdraustuosius asmenis tvarkymą bei įstatymuose nustatytų socialinio draudimo išmokų ir kitų išmokų, kurių mokėjimas pavestas Fondo valdybos teritoriniams skyriams, paskyrimą ir mokėjimą gavėjams, taip pat vykdanti valstybės informacinių technologijų paslaugų teikėjo funkcijas. Fondo valdyba užtikrina Fondo lėšų naudojimo teisėtumą, ekonomiškumą, efektyvumą ir rezultatyvumą. Fondo valdyba yra biudžetinė įstaiga, turinti antspaudą su savo pavadinimu ir Lietuvos valstybės herbu, spaudą su savo pavadinimu ir įstatymų nustatyta tvarka patvirtinta simbolika, specialiųjų lėšų sąskaitas Lietuvos Respublikoje registruotose kredito įstaigose ir sudaranti Fondo konsoliduotųjų ataskaitų rinkinį.
+1. Fondo valdyba yra viešojo administravimo įstaiga, organizuojanti socialinį draudimą ir vykdanti operatyvų Fondo lėšų tvarkymą ir apskaitą, užtikrindama priskaičiuotų socialinio draudimo įmokų sumų, baudų, delspinigių surinkimą į Fondą ir jų išieškojimą, teisingą duomenų apie apdraustuosius asmenis tvarkymą ir įstatymuose nustatytų socialinio draudimo išmokų ir kitų išmokų, kurių mokėjimas pavestas Fondo valdybos teritoriniams skyriams, paskyrimą ir mokėjimą gavėjams, taip pat vykdanti valstybės informacinių technologijų paslaugų teikėjo funkcijas. Fondo valdyba užtikrina Fondo lėšų naudojimo teisėtumą, ekonomiškumą, efektyvumą ir rezultatyvumą. Fondo valdyba yra biudžetinė įstaiga, turinti antspaudą su savo pavadinimu ir Lietuvos valstybės herbu, spaudą su savo pavadinimu ir įstatymų nustatyta tvarka patvirtinta simbolika, sąskaitas valstybės ižde ir (arba), kaip nustatyta Lietuvos Respublikos valstybės iždo įstatyme, finansų įstaigose ir sudaranti Fondo konsoliduotųjų ataskaitų rinkinį.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-658](../../pakeitimai/2021/XIV-658.md), 2021-11-18, paskelbta TAR 2021-11-25, i. k. 2021-24260
 
 2. Fondo valdyba steigiama Vyriausybės ir yra išlaikoma iš Fondo lėšų bei veikia pagal šį įstatymą ir socialinės apsaugos ir darbo ministro tvirtinamus Valstybinio socialinio draudimo fondo valdybos nuostatus. Fondo valdyba turi teisę gauti apmokėjimą iš kitų šaltinių už kitų valstybės pavestų funkcijų vykdymą.
 
@@ -1050,7 +1058,9 @@ Straipsnio dalies pakeitimai:
 
 3. Fondo valdybos teritoriniai skyriai steigiami socialinio draudimo funkcijoms vykdyti, atsižvelgiant į klientų srautus ir jų poreikius. Fondo valdybos teritorinių skyrių veiklą reglamentuoja jų nuostatai.
 
-4. Fondo valdybos teritoriniai skyriai yra biudžetinės įstaigos, turinčios antspaudą su savo pavadinimu ir Lietuvos valstybės herbu, spaudą su savo pavadinimu ir įstatymų nustatyta tvarka patvirtinta simbolika, specialiųjų lėšų sąskaitas Lietuvos Respublikoje registruotose kredito įstaigose ir sudarančios Fondo valdybos atitinkamo teritorinio skyriaus finansinių ir biudžeto vykdymo ataskaitų rinkinius.
+4. Fondo valdybos teritoriniai skyriai yra biudžetinės įstaigos, turinčios antspaudą su savo pavadinimu ir Lietuvos valstybės herbu, spaudą su savo pavadinimu ir įstatymų nustatyta tvarka patvirtinta simbolika, sąskaitas valstybės ižde ir (arba), kaip nustatyta Valstybės iždo įstatyme, finansų įstaigose ir sudarančios Fondo valdybos atitinkamo teritorinio skyriaus finansinių ir biudžeto vykdymo ataskaitų rinkinius.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-658](../../pakeitimai/2021/XIV-658.md), 2021-11-18, paskelbta TAR 2021-11-25, i. k. 2021-24260
 
 34 straipsnis. Fondo valdybos teritorinių skyrių funkcijos
 
@@ -2046,3 +2056,8 @@ Lietuvos Respublikos valstybinio socialinio draudimo įstatymo Nr. I-1336 6 stra
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1552](../../pakeitimai/2022/XIV-1552.md), 2022-11-22, paskelbta TAR 2022-11-29, i. k. 2022-24196
 Lietuvos Respublikos valstybinio socialinio draudimo įstatymo Nr. I-1336 2, 12 ir 19 straipsnių pakeitimo įstatymas
+
+47.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1228](../../pakeitimai/2022/XIV-658--2023-01-01.md), 2022-06-28, paskelbta TAR 2022-07-15, i. k. 2022-15594
+Lietuvos Respublikos valstybinio socialinio draudimo įstatymo Nr. I-1336 6 ir 11 straipsnių pakeitimo įstatymas
