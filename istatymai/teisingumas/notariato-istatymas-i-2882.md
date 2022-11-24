@@ -118,7 +118,9 @@ Notarų atestacijos komisija uždarame posėdyje priima vieną iš šių nutarim
 
 3) notaras netinka eiti notaro pareigas.
 
-Notarų atestacijos komisijos nutarimas gali būti skundžiamas Vilniaus apygardos administraciniam teismui Lietuvos Respublikos administracinių bylų teisenos įstatymo (toliau – Administracinių bylų teisenos įstatymas) nustatyta tvarka.
+Notarų atestacijos komisijos nutarimas gali būti skundžiamas pirmosios instancijos administraciniam teismui Lietuvos Respublikos administracinių bylų teisenos įstatymo nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1600](../../pakeitimai/2022/XIV-1600.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25178
 
 Straipsnio pakeitimai:
 Nr. I-597, 94.09.22, Žin., 1994, Nr. 78-1463 (94.10.07)
@@ -1658,3 +1660,8 @@ Lietuvos Respublikos notariato įstatymo Nr. I-2882 7 straipsnio pakeitimo įsta
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1714](../../pakeitimai/2022/XIV-1714.md), 2022-12-20, paskelbta TAR 2022-12-30, i. k. 2022-27559
 Lietuvos Respublikos notariato įstatymo Nr. I-2882 3, 4, 6, 6-2, 8, 10-1, 10-3, 10-4, 19, 20, 22, 22-1, 24, 27-1, 28, 34, 46, 60, 62 straipsnių pakeitimo, Įstatymo papildymo 28-2 straipsniu ir VII skyriumi ir 9, 10, 10-2 straipsnių pripažinimo netekusiais galios įstatymas
+
+18.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1600](../../pakeitimai/2022/XIV-1600.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25178
+Lietuvos Respublikos notariato įstatymo Nr. I-2882 4 straipsnio pakeitimo įstatymas
