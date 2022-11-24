@@ -1619,11 +1619,17 @@ Valstybinė vartotojų teisių apsaugos tarnyba, konstatavusi, kad pardavėjas, 
 
 1. Valstybinė vartotojų teisių apsaugos tarnyba turi teisę duoti interneto prieigos paslaugų teikėjams, teikiantiems paslaugas pardavėjams, paslaugų teikėjams, kurie šiomis paslaugomis naudojasi vykdydami veiklą, kuria šiurkščiai ar sistemingai pažeidžiami vartotojų apsaugos reikalavimai, nustatyti šiame įstatyme, Civiliniame kodekse, Lietuvos Respublikos nesąžiningos komercinės veiklos vartotojams draudimo įstatyme ar Produktų saugos įstatyme, privalomus nurodymus panaikinti galimybę pasiekti informaciją, blokuojant interneto domeno vardą, identifikuojantį interneto svetainę, tol, kol nepašalinami pažeidimai. Šioje dalyje nurodytais interneto prieigos paslaugų teikėjais laikomi fiziniai arba juridiniai asmenys, įskaitant Lietuvos Respublikoje įregistruotus užsienio juridinio asmens filialus ar atstovybes, kurie teikia interneto prieigos paslaugas.
 
-2. Valstybinė vartotojų teisių apsaugos tarnyba, siekdama įgyvendinti šio įstatymo 12 straipsnio 2 dalies 6 punkte nurodytą teisę, privalo pateikti prašymą išduoti leidimą atlikti veiksmus Vilniaus apygardos administraciniam teismui. Prašyme turi būti nurodytas pažeidimą padariusio asmens vardas ir pavardė arba pavadinimas (jei jie žinomi), interneto svetainę identifikuojantis domeno vardas, įstatymų pažeidimų esmė ir numatomi atlikti veiksmai (privalomi nurodymai).
+2. Valstybinė vartotojų teisių apsaugos tarnyba, siekdama įgyvendinti šio įstatymo 12 straipsnio 2 dalies 6 punkte nurodytą teisę, privalo pirmosios instancijos administraciniam teismui pateikti prašymą išduoti leidimą atlikti veiksmus. Prašyme turi būti nurodyta pažeidimą padariusio asmens vardas ir pavardė arba pavadinimas (jei jie žinomi), interneto svetainę identifikuojantis domeno vardas, įstatymų pažeidimų esmė ir numatomi atlikti veiksmai (privalomi nurodymai).
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1608](../../pakeitimai/2022/XIV-1608.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25189
 
-3. Vilniaus apygardos administracinis teismas Valstybinės vartotojų teisių apsaugos tarnybos prašymą išduoti leidimą atlikti veiksmus išnagrinėja ir priima motyvuotą nutartį šį prašymą patenkinti arba atmesti ne vėliau kaip per 5 dienas nuo prašymo gavimo dienos.
+3. Teismas Valstybinės vartotojų teisių apsaugos tarnybos prašymą išduoti leidimą atlikti veiksmus išnagrinėja ir priima motyvuotą nutartį šį prašymą patenkinti arba atmesti ne vėliau kaip per 5 dienas nuo prašymo gavimo dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1608](../../pakeitimai/2022/XIV-1608.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25189
 
-4. Jeigu Valstybinė vartotojų teisių apsaugos tarnyba nesutinka su Vilniaus apygardos administracinio teismo nutartimi atmesti prašymą, ji turi teisę per 7 dienas nuo tokios nutarties priėmimo dienos apskųsti šią nutartį Lietuvos vyriausiajam administraciniam teismui. Lietuvos vyriausiasis administracinis teismas turi išnagrinėti skundą dėl Vilniaus apygardos administracinio teismo nutarties ne vėliau kaip per 7  dienas nuo skundo gavimo dienos.
+4. Jeigu Valstybinė vartotojų teisių apsaugos tarnyba nesutinka su pirmosios instancijos administracinio teismo nutartimi atmesti prašymą, ji turi teisę per 7 dienas nuo tokios nutarties priėmimo dienos apskųsti šią nutartį Lietuvos vyriausiajam administraciniam teismui. Lietuvos vyriausiasis administracinis teismas turi išnagrinėti skundą dėl pirmosios instancijos administracinio teismo nutarties ne vėliau kaip per 7 dienas nuo skundo gavimo dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1608](../../pakeitimai/2022/XIV-1608.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25189
 
 5. Pašalinus pažeidimą ir apie tai pateikus informaciją Valstybinei vartotojų teisių apsaugos tarnybai, prieiga prie užblokuoto interneto domeno vardo, identifikuojančio interneto svetainę, atnaujinama per 7 dienas nuo informacijos apie pašalintą pažeidimą gavimo dienos.
 
@@ -1907,3 +1913,8 @@ Lietuvos Respublikos vartotojų teisių apsaugos įstatymo Nr. I-657 22 straipsn
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1472](../../pakeitimai/2022/XIV-1472.md), 2022-11-03, paskelbta TAR 2022-11-16, i. k. 2022-23019
 Lietuvos Respublikos vartotojų teisių apsaugos įstatymo Nr. I-657 13-1, 30, 32, 33, 34 straipsnių ir priedo pakeitimo įstatymas
+
+24.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1608](../../pakeitimai/2022/XIV-1608.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25189
+Lietuvos Respublikos vartotojų teisių apsaugos įstatymo Nr. I-657 49-1 straipsnio pakeitimo įstatymas
