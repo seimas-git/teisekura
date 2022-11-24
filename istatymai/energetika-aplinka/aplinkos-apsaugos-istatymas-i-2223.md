@@ -2612,14 +2612,14 @@ Pakuočių apskaitos nevykdymas užtraukia baudą nuo septynių šimtų iki vien
 
 Šio straipsnio 1 dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo keturiolikos tūkstančių iki dvidešimt trijų tūkstančių eurų.
 
-1081 straipsnis. Juridinių asmenų atsakomybė už lengvųjų plastikinių pirkinių maišelių, išskyrus labai lengvus plastikinius pirkinių maišelius, neatlygintiną dalijimą prekių ar produktų pardavimo vietose
+1081 straipsnis. Juridinių asmenų atsakomybė už lengvųjų ir labai lengvų plastikinių pirkinių maišelių neatlygintiną dalijimą prekių ar produktų pardavimo vietose
 
-Lengvųjų plastikinių pirkinių maišelių, išskyrus labai lengvus plastikinius pirkinių maišelius, neatlygintinas dalijimas prekių ar produktų pardavimo vietose užtraukia baudą nuo vieno tūkstančio iki trijų tūkstančių eurų.
+Lengvųjų ir (arba) labai lengvų plastikinių pirkinių maišelių, išskyrus labai lengvus plastikinius pirkinių maišelius, į kuriuos pakuojami šviežia mėsa, jos produktai ir šviežios žuvys, jų produktai, neatlygintinas dalijimas prekių ar produktų pardavimo vietose užtraukia baudą nuo vieno tūkstančio iki trijų tūkstančių eurų.
 
 Šio straipsnio 1 dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo trijų tūkstančių iki penkių tūkstančių eurų.
 
-Papildyta straipsniu:
-[Nr. XIII-2799](../../pakeitimai/2020/XIII-2799.md), 2020-01-28, paskelbta TAR 2020-02-07, i. k. 2020-02851
+Straipsnio pakeitimai:
+[Nr. XIV-1564](../../pakeitimai/2022/XIV-1564.md), 2022-11-24, paskelbta TAR 2022-12-02, i. k. 2022-24644
 
 1082 straipsnis. Juridinių asmenų atsakomybė už atliekų ir šiukšlių, kurios susidarė naudojant gamintojų ir importuotojų pateiktus Lietuvos Respublikos rinkai užpildytus vienkartinius plastikinius gaminius, tvarkymo finansavimo neorganizavimą
 
@@ -3143,8 +3143,6 @@ Priedo pakeitimai:
 Priedo pakeitimai:
 [Nr. XIII-2799](../../pakeitimai/2020/XIII-2799.md), 2020-01-28, paskelbta TAR 2020-02-07, i. k. 2020-02851
 [Nr. XIV-1369](../../pakeitimai/2022/XIV-1369.md), 2022-06-30, paskelbta TAR 2022-07-11, i. k. 2022-15199
-
-part_7526434d49614f699b9c1f2800148ddd_end
 
 Pakeitimai:
 
