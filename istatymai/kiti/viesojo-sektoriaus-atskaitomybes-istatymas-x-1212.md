@@ -1,10 +1,5 @@
 Įstatymas paskelbtas: Žin. 2007, Nr. 77-3046, i. k. 1071010ISTA00X-1212
 
-TAR pastaba. Įstatymas taikomas 2023 metų ir vėlesnių ataskaitinių laikotarpių ataskaitų rinkiniams, išskyrus išteklių fondų teikiamus ataskaitų rinkinius.
-Lietuvos Respublikos Seimas, Įstatymas
-[Nr. XIV-840](../../pakeitimai/2021/XIII-3308.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27732
-Lietuvos Respublikos viešojo sektoriaus atskaitomybės įstatymo Nr. X-1212 pakeitimo įstatymo Nr. XIII-3308 1 ir 2 straipsnių pakeitimo įstatymas
-
 Nauja redakcija nuo 2023-01-01:
 [Nr. XIII-3308](../../pakeitimai/2021/XIII-3308.md), 2020-10-01, paskelbta TAR 2020-10-13, i. k. 2020-21245
 
@@ -457,9 +452,10 @@ ATASKAITŲ RINKINIŲ RENGIMAS, PASIRAŠYMAS, AUDITAS, TEIKIMAS, SKELBIMAS
 Straipsnio dalies pakeitimai:
 [Nr. XIV-840](../../pakeitimai/2021/XIII-3308.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27732
 
-4. Savivaldybės metinių ataskaitų rinkinio ataskaitas pasirašo savivaldybės meras, administracijos direktorius ir už ataskaitų parengimą atsakingas asmuo.
+4. Savivaldybės metinių ataskaitų rinkinio ataskaitas pasirašo meras ir už ataskaitų parengimą atsakingas asmuo.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-840](../../pakeitimai/2021/XIII-3308.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27732
+[Nr. XIV-1612](../../pakeitimai/2022/XIV-1274.md), 2022-11-24, paskelbta TAR 2022-12-08, i. k. 2022-25037
 
 5. Valstybės metinių ataskaitų rinkinio ataskaitas pasirašo Ministras Pirmininkas ir finansų ministras.
 
@@ -764,3 +760,13 @@ Lietuvos Respublikos viešojo sektoriaus atskaitomybės įstatymo Nr. X-1212 pak
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-840](../../pakeitimai/2021/XIII-3308.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27732
 Lietuvos Respublikos viešojo sektoriaus atskaitomybės įstatymo Nr. X-1212 pakeitimo įstatymo Nr. XIII-3308 1 ir 2 straipsnių pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1274](../../pakeitimai/2022/XIV-1274.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15621
+Lietuvos Respublikos viešojo sektoriaus atskaitomybės įstatymo Nr. X-1212 pakeitimo įstatymo Nr. XIII-3308 1 straipsnio pakeitimo įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1612](../../pakeitimai/2022/XIV-1274.md), 2022-11-24, paskelbta TAR 2022-12-08, i. k. 2022-25037
+Lietuvos Respublikos viešojo sektoriaus atskaitomybės įstatymo Nr. X-1212 pakeitimo įstatymo Nr. XIII-3308 15 straipsnio pakeitimo įstatymo Nr. XIV-1274 pakeitimo įstatymas
