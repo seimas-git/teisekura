@@ -1771,7 +1771,9 @@ Informacijai, kurią priežiūros institucija gauna priežiūros tikslu, apsaugo
 
 7) atlikti kitus veiksmus arba neatlikti tam tikrų veiksmų, kad būtų pašalinti teisės aktų pažeidimai ar veiklos trūkumai.
 
-4. Priežiūros institucija, nustačiusi arba turėdama pagrindą įtarti teisės aktų pažeidimus arba valdymo įmonės veiklos trūkumus, taip pat jeigu kyla grėsmė valdymo įmonės veiklos stabilumui ir patikimumui arba visuomenės, investuotojų ir (arba) dalyvių interesams, turi teisę mutatis mutandis vadovaudamasi Lietuvos banko įstatymo 421 straipsnyje nustatyta tvarka, taikoma teismo leidimams, prašyti teismo nutartimi laikinai areštuoti asmenų turtą. Priežiūros institucijos prašymus areštuoti turtą nagrinėja Vilniaus apygardos administracinis teismas.
+4. Priežiūros institucija, nustačiusi arba turėdama pagrindą įtarti teisės aktų pažeidimus arba valdymo įmonės veiklos trūkumus, taip pat jeigu kyla grėsmė valdymo įmonės veiklos stabilumui ir patikimumui arba visuomenės, investuotojų ir (arba) dalyvių interesams, turi teisę mutatis mutandis vadovaudamasi Lietuvos banko įstatymo 421 straipsnyje nustatyta tvarka, taikoma teismo leidimams, prašyti teismo nutartimi laikinai areštuoti asmenų turtą. Priežiūros institucijos prašymus areštuoti turtą nagrinėja pirmosios instancijos administracinis teismas.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1576](../../pakeitimai/2022/XIV-1576.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25126
 
 5. Valdymo įmonės privalo vykdyti šio straipsnio 3 dalyje nustatytus privalomus nurodymus priežiūros institucijos nustatytais terminais ir nedelsdamos, ne vėliau kaip kitą darbo dieną po nurodymo įvykdymo, apie tai raštu pranešti priežiūros institucijai.
 
@@ -1997,4 +1999,7 @@ Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-826](../../pakeitimai/2021/XIV-826.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27718
 Lietuvos Respublikos alternatyviųjų kolektyvinio investavimo subjektų valdytojų įstatymo Nr. XII-1467 10, 24 straipsnių ir priedo pakeitimo įstatymas
 
-part_adf21b1cf14f4c3ebb540f4f48676ee4_end
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1576](../../pakeitimai/2022/XIV-1576.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25126
+Lietuvos Respublikos alternatyviųjų kolektyvinio investavimo subjektų valdytojų įstatymo Nr. XII-1467 58 straipsnio pakeitimo įstatymas
