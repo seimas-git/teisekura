@@ -40,7 +40,11 @@ BENDROSIOS NUOSTATOS
 
 6) kredito sutartims, kurios sudaromos pagal Lietuvos Respublikos valstybės paramos daugiabučiams namams atnaujinti (modernizuoti) įstatymą;
 
-7) kitoms, negu šios dalies 6 punkte nurodytos, kredito sutartims, pagal kurias teisės aktų nustatytais atvejais, kai siekiama bendro intereso, tam tikrai ribotai visuomenės daliai suteikiamas kreditas taikant mažesnę negu rinkoje vyraujanti palūkanų normą arba visai nemokant palūkanų, arba kitomis sąlygomis, kurios būtų palankesnės kredito gavėjui negu rinkoje vyraujančios sąlygos, ir taikant ne didesnę negu rinkoje vyraujanti palūkanų normą, išskyrus šio įstatymo 4 ir 7 straipsniuose nustatytus reikalavimus, kurie taikomi šiame punkte nurodytoms kredito sutartims.
+7) kitoms, negu šios dalies 6 punkte nurodytos, kredito sutartims, pagal kurias teisės aktų nustatytais atvejais, kai siekiama bendro intereso, tam tikrai ribotai visuomenės daliai suteikiamas kreditas taikant mažesnę negu rinkoje vyraujanti palūkanų normą arba visai nemokant palūkanų, arba kitomis sąlygomis, kurios būtų palankesnės kredito gavėjui negu rinkoje vyraujančios sąlygos, ir taikant ne didesnę negu rinkoje vyraujanti palūkanų normą, išskyrus šio įstatymo 4 ir 7 straipsniuose nustatytus reikalavimus, kurie taikomi šiame punkte nurodytoms kredito sutartims;
+
+8) kredito sutartims, kurios yra susijusios su nemokamai atidėtu esamos skolos mokėjimu ir kurioms netaikomas šio straipsnio 1 dalies 1 punktas.
+Papildyta straipsnio punktu:
+[Nr. XIV-1476](../../pakeitimai/2022/XIV-1476.md), 2022-11-03, paskelbta TAR 2022-11-16, i. k. 2022-23021
 
 3. Kai kredito davėjas ir (arba) paskolos davėjas ir kredito gavėjas susitaria dėl atidėto mokėjimo, kredito grąžinimo metodo pakeitimo arba kitokių kredito restruktūrizavimo būdų, kai kredito gavėjas nebevykdo savo įsipareigojimų pagal galiojančią su tuo pačiu kredito davėju ir (arba) paskolos davėju sudarytą kredito sutartį arba netinkamai juos vykdo ir buvo imtasi šio įstatymo 21 straipsnio 1 ir 2 dalyse nustatytų priemonių, tokiai kredito sutarčiai netaikomi šio įstatymo 8, 12, 13 straipsniai, jeigu:
 
@@ -84,7 +88,9 @@ Papildyta straipsnio dalimi:
 
 11. Kredito davėjas – asmuo, išskyrus fizinį asmenį ir pelno nesiekiantį juridinį asmenį, kuris verslo tikslais teikia arba įsipareigoja suteikti kreditą.
 
-12. Kredito davėjų arba tarpusavio skolinimo platformos operatorių grupė (toliau – grupė) – kredito davėjų grupė arba tarpusavio skolinimo platformos operatorių grupė, kurių finansinės ataskaitos turi būti sujungiamos ir teikiamos kaip įmonių grupės konsoliduotųjų finansinių ataskaitų rinkinys, kaip nustatyta Lietuvos Respublikos įmonių grupių konsoliduotosios finansinės atskaitomybės įstatyme.
+12. Kredito davėjų arba tarpusavio skolinimo platformos operatorių grupė (toliau – grupė) – kredito davėjų grupė arba tarpusavio skolinimo platformos operatorių grupė, kurių finansinės ataskaitos turi būti sujungiamos ir teikiamos kaip įmonių grupės konsoliduotųjų finansinių ataskaitų rinkinys, kaip nustatyta Lietuvos Respublikos įmonių grupių konsoliduotosios atskaitomybės įstatyme.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1476](../../pakeitimai/2022/XIV-1476.md), 2022-11-03, paskelbta TAR 2022-11-16, i. k. 2022-23021
 
 13. Kredito gavėjas – fizinis asmuo, kuris siekia sudaryti arba sudaro kredito sutartį asmeninėms, šeimos, namų ūkio, bet ne verslo ar profesinėms reikmėms.
 
@@ -144,7 +150,9 @@ Papildyta straipsnio dalimi:
 
 33. Valstybė narė – Europos Sąjungos valstybė narė, taip pat Europos ekonominės erdvės valstybė.
 
-34. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos finansų įstaigų įstatyme, Lietuvos Respublikos įmonių finansinės atskaitomybės įstatyme, Lietuvos Respublikos įmonių, priklausančių finansų konglomeratui, papildomos priežiūros įstatyme, Lietuvos Respublikos civiliniame kodekse, Lietuvos Respublikos akcinių bendrovių įstatyme, Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatyme, Lietuvos Respublikos mokėjimų įstatyme, Lietuvos Respublikos statybos įstatyme, Lietuvos Respublikos turto ir verslo vertinimo pagrindų įstatyme ir Lietuvos Respublikos užimtumo rėmimo įstatyme.
+34. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos finansų įstaigų įstatyme, Lietuvos Respublikos įmonių atskaitomybės įstatyme, Lietuvos Respublikos įmonių, priklausančių finansų konglomeratui, papildomos priežiūros įstatyme, Lietuvos Respublikos civiliniame kodekse, Lietuvos Respublikos akcinių bendrovių įstatyme, Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatyme, Lietuvos Respublikos mokėjimų įstatyme, Lietuvos Respublikos statybos įstatyme, Lietuvos Respublikos turto ir verslo vertinimo pagrindų įstatyme ir Lietuvos Respublikos užimtumo rėmimo įstatyme.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1476](../../pakeitimai/2022/XIV-1476.md), 2022-11-03, paskelbta TAR 2022-11-16, i. k. 2022-23021
 
 II SKYRIUS
 INFORMAVIMAS PRIEŠ SUDARANT KREDITO SUTARTĮ
@@ -253,7 +261,9 @@ Kredito davėjas ir kredito tarpininkas, jeigu kredito sutartį siūlo sudaryti 
 
 7. Jeigu su kredito gavėju bendraujama telefonu, kaip nustatyta Vartotojų teisių apsaugos įstatymo 36 straipsnio 12 ir 13 dalyse, jam būtinai turi būti pateikta bent informacija apie pagrindinius kredito ypatumus, kredito palūkanų normą ir kitas išlaidas, kredito įmokų mokėjimo periodiškumą ir skaičių bei kiekvienos kredito įmokos sumą.
 
-8. Kredito davėjas ir (arba) kredito tarpininkas, pateikdami kredito gavėjui įpareigojantį pasiūlymą suteikti kreditą, kredito gavėjo prašymu kartu neatlygintinai pateikia kredito sutarties projekto kopiją.
+8. Kredito davėjas ir (arba) kredito tarpininkas, pateikdami kredito gavėjui įpareigojantį pasiūlymą suteikti kreditą, informuoja kredito gavėją apie jo teisę gauti kredito sutarties projekto kopiją ir kredito gavėjo prašymu kartu neatlygintinai pateikia kredito sutarties projekto kopiją.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1476](../../pakeitimai/2022/XIV-1476.md), 2022-11-03, paskelbta TAR 2022-11-16, i. k. 2022-23021
 
 8 straipsnis. Apsvarstymo laikotarpis
 
@@ -318,7 +328,9 @@ BENDRA KREDITO KAINA IR KREDITO GAVĖJO KREDITINGUMAS
 
 1) kredito davėjas, prieš priimdamas sprendimą suteikti kreditą kredito gavėjui, įvertina kredito gavėjo kreditingumą, atsižvelgdamas į veiksnius, kurie svarbūs tikrinant, ar kredito gavėjas galės vykdyti įsipareigojimus pagal kredito sutartį, ypač į tokius kaip kredito gavėjo tvarios pajamos, jo kredito istorija, pajamų kitimo (augimo ir mažėjimo) galimybė, visi turimi finansiniai įsipareigojimai;
 
-2) skolinimas grindžiamas kredito gavėjo finansinių įsipareigojimų pagal kredito ir kitas sutartis ir pajamų santykio ribojimu;
+2) skolinimas grindžiamas kredito gavėjo skolinių įsipareigojimų pagal kredito ir kitas sutartis ir pajamų santykio ribojimu;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1476](../../pakeitimai/2022/XIV-1476.md), 2022-11-03, paskelbta TAR 2022-11-16, i. k. 2022-23021
 
 3) skolinimas grindžiamas bendros kredito sumos ir įkeičiamo nekilnojamojo turto rinkos vertės arba kainos santykio ribojimu ir (arba) bendros kredito sumos ir įsigyjamo nekilnojamojo turto rinkos vertės arba kainos santykio ribojimu;
 
@@ -585,7 +597,9 @@ Straipsnio punkto pakeitimai:
 
 3. Kredito gavėjas, sudaręs kredito užsienio valiuta sutartį, kredito užsienio valiuta sutarties vykdymo metu turi teisę neatlygintinai konvertuoti užsienio valiutą į eurus ir, jeigu kredito užsienio valiuta sutarties sudarymo metu dėl to susitarė kredito davėjas ir kredito gavėjas, – į valiutą, kuria kredito gavėjas gauna pajamas.
 
-4. Užsienio valiuta konvertuojama pagal kredito sutartyje nurodytą šalių sutartą konvertavimo dieną Europos Centrinio Banko paskelbtą orientacinį euro ir užsienio valiutos santykį, o tais atvejais, kai orientacinio euro ir užsienio valiutos santykio Europos Centrinis Bankas neskelbia, – pagal Lietuvos banko skelbiamą orientacinį euro ir užsienio valiutos santykį.
+4. Užsienio valiuta konvertuojama pagal Europos Centrinio Banko paskelbtą orientacinį euro ir užsienio valiutos santykį, galiojantį konvertavimo dieną, o tais atvejais, kai orientacinio euro ir užsienio valiutos santykio Europos Centrinis Bankas neskelbia, – pagal Lietuvos banko skelbiamą orientacinį euro ir užsienio valiutos santykį, galiojantį konvertavimo dieną, išskyrus atvejus, kai kredito sutartyje nustatyta kitaip.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1476](../../pakeitimai/2022/XIV-1476.md), 2022-11-03, paskelbta TAR 2022-11-16, i. k. 2022-23021
 
 5. Standartinėje informacijoje apie kreditą ir kredito užsienio valiuta sutartyje turi būti aiškiai nurodytos pagal šį straipsnį kredito gavėjui taikomos priemonės, skirtos užsienio valiutos kurso svyravimo rizikai sumažinti ir (arba) jai valdyti. Jeigu kredito užsienio valiuta sutartyje nėra nuostatos dėl užsienio valiutos kurso rizikos, kylančios kredito gavėjui, kai užsienio valiutos kurso pokytis yra mažesnis negu 20 procentų, ribojimo, teikiant standartinę informaciją apie kreditą, pateikiamas pavyzdys, kuriuo paaiškinama, kokį poveikį gali turėti 20 procentų užsienio valiutos kurso pokytis.
 TAR pastaba. 24 straipsnio nuostatos netaikomos kredito sutartims, sudarytoms iki įstatymo Nr. XIII-1476 įsigaliojimo dienos (2019-01-01).
@@ -692,7 +706,9 @@ KREDITO DAVĖJŲ IR KREDITO TARPININKŲ VEIKLOS REIKALAVIMAI
 
 1) kredito tarpininkas pateikia prašymą išbraukti jį iš šio straipsnio 1 arba 2 dalyje nurodyto viešojo sąrašo;
 
-2) jeigu paskutinius 6 mėnesius kredito tarpininkas nebevykdo kredito tarpininko veiklos arba nepradeda jos vykdyti per 6 mėnesius nuo jo įrašymo į šio straipsnio 1 arba 2 dalyje nurodytą viešąjį sąrašą dienos;
+2) paskutinius 6 mėnesius kredito tarpininkas nebevykdo kredito tarpininko veiklos ir neteikia konsultacinių paslaugų arba nepradeda vykdyti kredito tarpininko veiklos ir teikti konsultacinių paslaugų per 6 mėnesius nuo jo įrašymo į šio straipsnio 1 arba 2 dalyje nurodytą viešąjį sąrašą dienos;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1476](../../pakeitimai/2022/XIV-1476.md), 2022-11-03, paskelbta TAR 2022-11-16, i. k. 2022-23021
 
 3) kredito tarpininkui iškelta bankroto byla arba bankroto procesas pradėtas ne teismo tvarka, jis likviduojamas ar pasibaigia kitais įstatymų nustatytais pagrindais;
 
@@ -702,7 +718,9 @@ KREDITO DAVĖJŲ IR KREDITO TARPININKŲ VEIKLOS REIKALAVIMAI
 
 9. Kredito tarpininkas, priežiūros institucijos sprendimu išbrauktas iš šio straipsnio 1 arba 2 dalyje nurodyto viešojo sąrašo šio straipsnio 7 dalies 1 ir 2 punktuose nurodytais atvejais, gali būti vėl įrašytas į šiuos viešuosius sąrašus šiame įstatyme nustatyta tvarka. Kredito tarpininkas, priežiūros institucijos sprendimu išbrauktas iš šio straipsnio 1 arba 2 dalyje nurodyto viešojo sąrašo šio straipsnio 7 dalies 4 punkte nurodytu atveju, gali būti vėl įrašytas į šiuos viešuosius sąrašus ne anksčiau kaip po vienų metų nuo sprendimo išbraukti jį iš šio straipsnio 1 arba 2 dalyje nurodyto viešojo sąrašo įsigaliojimo dienos.
 
-10. Kredito tarpininkas, paskutinius 6 mėnesius nebevykdantis kredito tarpininko veiklos arba nepradėjęs jos vykdyti per 6 mėnesius nuo jo įrašymo į šio straipsnio 1 arba 2 dalyje nurodytą viešąjį sąrašą dienos, apie tai nedelsdamas privalo raštu pranešti priežiūros institucijai.
+10. Kredito tarpininkas, paskutinius 6 mėnesius nebevykdantis kredito tarpininko veiklos ir nebeteikiantis konsultacinių paslaugų arba nepradėjęs vykdyti kredito tarpininko veiklos ir teikti konsultacinių paslaugų per 6 mėnesius nuo jo įrašymo į šio straipsnio 1 arba 2 dalyje nurodytą viešąjį sąrašą dienos, apie tai nedelsdamas privalo raštu pranešti priežiūros institucijai.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1476](../../pakeitimai/2022/XIV-1476.md), 2022-11-03, paskelbta TAR 2022-11-16, i. k. 2022-23021
 
 11. Šio straipsnio 1 ir 2 dalyje nurodytus viešuosius sąrašus priežiūros institucija tvarko savo nustatyta tvarka. Priežiūros institucija šio straipsnio 1 ir 2 dalyje nurodytus viešuosius sąrašus skelbia savo interneto svetainėje.
 
@@ -738,7 +756,9 @@ KREDITO DAVĖJŲ IR KREDITO TARPININKŲ VEIKLOS REIKALAVIMAI
 
 31 straipsnis. Reikalavimai kredito davėjo ir kredito tarpininko vadovams bei kredito davėjo dalyviams
 
-1. Vadovu, fiziniu arba juridiniu asmeniu ar kartu veikiančiu asmeniu, kuriam priklausančių balsavimo teisių arba įstatinio kapitalo dalis yra lygi arba viršija 20 procentų arba kuris gali daryti tiesioginį ir (arba) netiesioginį lemiamą poveikį, kaip tai apibrėžta Įmonių grupių konsoliduotosios finansinės atskaitomybės įstatyme, kredito davėjui, negali būti asmuo, atitinkantis bent vieną iš šių sąlygų:
+1. Vadovu, fiziniu arba juridiniu asmeniu ar kartu veikiančiu asmeniu, kuriam priklausančių balsavimo teisių arba įstatinio kapitalo dalis yra lygi arba viršija 20 procentų arba kuris gali daryti tiesioginį ir (arba) netiesioginį lemiamą poveikį, kaip tai apibrėžta Įmonių grupių konsoliduotosios atskaitomybės įstatyme, kredito davėjo veiklai, negali būti asmuo, atitinkantis bent vieną iš šių sąlygų:
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1476](../../pakeitimai/2022/XIV-1476.md), 2022-11-03, paskelbta TAR 2022-11-16, i. k. 2022-23021
 
 1) fizinis asmuo yra pripažintas kaltu padaręs, sunkų, labai sunkų nusikaltimą arba nusikaltimą ar baudžiamąjį nusižengimą nuosavybei, turtinėms teisėms ir turtiniams interesams, ekonomikai ir verslo tvarkai, finansų sistemai, visuomenės saugumui, valstybės tarnybai ir viešiesiems interesams ar juos atitinkančias nusikalstamas veikas pagal kitų valstybių baudžiamuosius įstatymus, jeigu jo teistumas už pirmiau nurodytus nusikaltimus nėra išnykęs ar panaikintas arba nepraėjo 3 metai nuo teismo nuosprendžio, kuriuo fizinis asmuo yra pripažintas kaltu dėl šiame punkte nurodytų baudžiamųjų nusižengimų padarymo, įsiteisėjimo;
 
@@ -751,13 +771,25 @@ KREDITO DAVĖJŲ IR KREDITO TARPININKŲ VEIKLOS REIKALAVIMAI
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1251](../../pakeitimai/2018/XIII-1251.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09919
 
-2. Šio straipsnio 1 dalyje nurodytais kartu veikiančiais asmenimis laikomi du arba daugiau asmenų, kurie, remdamiesi aiškiai sudarytu ar numanomu žodiniu arba rašytiniu susitarimu, įgyvendina arba siekia įgyvendinti savo teises, turimas pagal toje dalyje nurodytą kredito davėjo ar kredito tarpininko įstatinio kapitalo ir (arba) balsavimo teisių dalį.
+2. Šio straipsnio 1 dalyje nurodytais kartu veikiančiais asmenimis laikomi du arba daugiau asmenų, kurie, remdamiesi aiškiai sudarytu ar numanomu žodiniu arba rašytiniu susitarimu, įgyvendina arba siekia įgyvendinti savo teises, turimas pagal šio straipsnio 1 dalyje nurodytą kredito davėjo įstatinio kapitalo ir (arba) balsavimo teisių dalį.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1476](../../pakeitimai/2022/XIV-1476.md), 2022-11-03, paskelbta TAR 2022-11-16, i. k. 2022-23021
+
+21. Jeigu kredito davėjo kvalifikuotąją įstatinio kapitalo ir (arba) balsavimo teisių dalį turi juridinis asmuo, šio juridinio asmens organų, išskyrus dalyvių susirinkimą, nariu negali būti asmuo, atitinkantis šio straipsnio 1 dalies 1 punkte nurodytą sąlygą.
+Papildyta straipsnio dalimi:
+[Nr. XIV-1476](../../pakeitimai/2022/XIV-1476.md), 2022-11-03, paskelbta TAR 2022-11-16, i. k. 2022-23021
 
 3. Juridinio asmens vadovas ir valdymo organo nariai turi turėti kvalifikaciją ir patirtį, užtikrinančią tinkamą šiame įstatyme nustatytų pareigų vykdymą. Juridinio asmens vadovo ir valdymo organo narių kvalifikacija ir patirtis vertinama atsižvelgiant į asmens išsilavinimo lygį ir pobūdį, kvalifikacijos tobulinimą, profesinės veiklos ar darbo patirties pobūdį ir trukmę bei į kitus veiksnius, kurie gali turėti įtakos asmens kvalifikacijai ir patirčiai. Juridinio asmens vadovo ir valdymo organo narių kvalifikacijos ir darbo patirties reikalavimai vertinami priežiūros institucijos priimtų teisės aktų nustatyta tvarka.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1251](../../pakeitimai/2018/XIII-1251.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09919
 
-4. Kredito davėjas ir kredito tarpininkas privalo iš anksto pranešti priežiūros institucijai apie visus būsimus šio straipsnio 1 dalyje nurodytų asmenų pasikeitimus, kartu pateikdamas priežiūros institucijos nustatytą informaciją, reikalingą įvertinti, ar naujai skiriamas arba planuojamas rinkti vadovas ir (arba) kitas asmuo atitinka šio straipsnio 1 ir 3 dalyse nustatytas sąlygas. Naujai paskirtas arba išrinktas vadovas gali pradėti eiti pareigas, o kitas asmuo – įsigyti šio straipsnio 1 dalyje nurodytą kredito davėjo balsavimo teisių arba įstatinio kapitalo dalį, leidžiančią daryti tiesioginį ir (arba) netiesioginį lemiamą poveikį juridiniam asmeniui, tik tada, kai priežiūros institucija pritaria jo kandidatūrai arba įsigijimo sandoriui.
+4. Fizinis arba juridinis asmuo ar kartu veikiantys asmenys, nusprendę įsigyti kredito davėjo balsavimo teisių ir (arba) įstatinio kapitalo dalį, lygią arba viršijančią 20 procentų, arba tokią dalį, kuri leistų fiziniam arba juridiniam asmeniui ar kartu veikiantiems asmenims daryti tiesioginį ir (arba) netiesioginį lemiamą poveikį kredito davėjo veiklai, privalo pateikti priežiūros institucijai informaciją, reikalingą įvertinti, ar šie asmenys atitinka šio straipsnio 1 dalyje nustatytus reikalavimus. Kredito davėjo balsavimo teisių arba įstatinio kapitalo dalies, lygios arba viršijančios 20 procentų, arba tokios dalies, kuri leistų fiziniam arba juridiniam asmeniui ar kartu veikiantiems asmenims daryti tiesioginį ir (arba) netiesioginį lemiamą poveikį kredito davėjo veiklai, negali įsigyti fizinis arba juridinis asmuo ar kartu veikiantys asmenys, jeigu jie atitinka bent vieną iš šio straipsnio 1 dalies 1–4 punktuose nurodytų sąlygų ir jeigu negautas priežiūros institucijos pritarimas įsigijimo sandoriui.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1476](../../pakeitimai/2022/XIV-1476.md), 2022-11-03, paskelbta TAR 2022-11-16, i. k. 2022-23021
+
+41. Kredito davėjas ir kredito tarpininkas privalo pranešti priežiūros institucijai apie būsimą kredito davėjo ar kredito tarpininko vadovo pasikeitimą ir pateikti informaciją, reikalingą įvertinti, ar naujai skiriamas arba planuojamas rinkti kredito davėjo ar kredito tarpininko vadovas atitinka šio straipsnio 1 ir 3 dalyse nustatytus reikalavimus. Kredito davėjo ir kredito tarpininko vadovas gali pradėti eiti pareigas, jeigu jis atitinka šio straipsnio 1 ir 3 dalyse nustatytus reikalavimus ir tik po to, kai priežiūros institucija pritaria jo kandidatūrai.
+Papildyta straipsnio dalimi:
+[Nr. XIV-1476](../../pakeitimai/2022/XIV-1476.md), 2022-11-03, paskelbta TAR 2022-11-16, i. k. 2022-23021
 
 5. Priežiūros institucija privalo priimti sprendimą pritarti arba atsisakyti pritarti vadovo kandidatūrai arba įsigijimo sandoriui per 30 darbo dienų nuo prašymo pateikimo ir visų reikalingų dokumentų, duomenų ir (arba) informacijos gavimo dienos.
 
@@ -796,21 +828,27 @@ Straipsnio dalies pakeitimai:
 
 33 straipsnis. Teisių ir pareigų pagal kredito sutartis perleidimas
 
-1. Kredito davėjas turi teisę perleisti teises ir pareigas pagal su kredito gavėjais sudarytas galiojančias kredito sutartis tik į viešąjį kredito davėjų sąrašą įrašytam asmeniui, išskyrus šio straipsnio 4 dalyje nustatytą atvejį.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-1340](../../pakeitimai/2022/XIV-1340.md), 2022-06-30, paskelbta TAR 2022-07-13, i. k. 2022-15405
+1. Kredito davėjas turi teisę perleisti teises ir pareigas pagal su kredito gavėjais sudarytas galiojančias kredito sutartis tik į viešąjį kredito davėjų sąrašą įrašytam asmeniui, išskyrus šio straipsnio 4 ir 5 dalyse nustatytus atvejus.
 
 2. Priežiūros institucija, priimdama sprendimą išbraukti kredito davėją iš viešojo kredito davėjų sąrašo šio įstatymo 51 straipsnio 5 punkte nurodytu pagrindu, įpareigoja kredito davėją perleisti teises ir pareigas pagal galiojančias kredito sutartis kitam į viešąjį kredito davėjų sąrašą įrašytam kredito davėjui.
 
 3. Priežiūros institucija detalizuoja šio straipsnio nuostatų įgyvendinimo tvarką.
 
 4. Šio straipsnio 1 dalyje nustatytas reikalavimas netaikomas, kai specialiosios paskirties bendrovė ar bet koks ne Lietuvos Respublikoje įsteigtas subjektas iš kredito davėjo perima teises ir pareigas pagal kredito sutartis, kaip nustatyta Lietuvos Respublikos pakeitimo vertybiniais popieriais ir padengtųjų obligacijų įstatyme.
-Papildyta straipsnio dalimi:
-[Nr. XIV-1340](../../pakeitimai/2022/XIV-1340.md), 2022-06-30, paskelbta TAR 2022-07-13, i. k. 2022-15405
+
+5. Šio straipsnio 1 dalyje nustatytas reikalavimas netaikomas kredito davėjo teisių ir pareigų pagal kredito sutartis perleidimui Lietuvos bankui, Europos Centriniam Bankui ir kitiems Europos centrinių bankų sistemos nacionaliniams centriniams bankams, kai jie atlieka savo funkcijas ir operacijas, nustatytas jų veiklą reglamentuojančiuose teisės aktuose (toliau šiame straipsnyje – funkcijos ir operacijos)
+
+6. Lietuvos bankui, Europos Centriniam Bankui ir kitiems Europos centrinių bankų sistemos nacionaliniams centriniams bankams, kai jie, atlikdami savo funkcijas ir operacijas, perima teises ir pareigas pagal kredito sutartis, taikomos tik šio įstatymo nuostatos, reglamentuojančios kredito davėjo pareigų vykdymą ir kredito gavėjo teisių įgyvendinimą.
+TAR pastaba. 33 straipsnio nuostatos taikomos iki įstatymo Nr. XIV-1476 įsigaliojimo dienos (2022-12-01) sudarytoms kredito sutartims.
+
+Straipsnio pakeitimai:
+[Nr. XIV-1476](../../pakeitimai/2022/XIV-1476.md), 2022-11-03, paskelbta TAR 2022-11-16, i. k. 2022-23021
 
 34 straipsnis. Kredito davėjo finansinių ataskaitų rinkiniai
 
-1. Jeigu pagal Įmonių finansinės atskaitomybės įstatymą kredito davėjas privalo sudaryti metinius finansinių ataskaitų rinkinius, jie turi būti audituoti.
+1. Jeigu pagal Įmonių atskaitomybės įstatymą kredito davėjas privalo sudaryti metinius finansinių ataskaitų rinkinius, jie turi būti audituoti.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1476](../../pakeitimai/2022/XIV-1476.md), 2022-11-03, paskelbta TAR 2022-11-16, i. k. 2022-23021
 
 2. Metinių finansinių ataskaitų rinkinio sudarymui, finansiniam auditui ir jo atlikimo tvarkai mutatis mutandis taip pat taikomi Lietuvos Respublikos audito įstatyme ir Finansų įstaigų įstatyme nustatyti reikalavimai.
 
@@ -1037,10 +1075,10 @@ KREDITO TARPININKŲ VEIKLA KITOSE VALSTYBĖSE NARĖSE
 
 43 straipsnis. Kitoje valstybėje narėje įsteigto kredito tarpininko, veikiančio Lietuvos Respublikoje, priežiūra
 
-1. Priežiūros institucija prižiūri, kaip kredito tarpininkas, įsteigęs filialą Lietuvos Respublikoje, laikosi šio įstatymo 4, 6, 7, 9, 10, 11, 13, 32 straipsniuose, 35 straipsnio 1 dalyje, 36, 44, 56, 57 straipsniuose nustatytų reikalavimų ir juos detalizuojančių priežiūros institucijos teisės aktų. Šiuo tikslu priežiūros institucija turi teisę atlikti kredito tarpininko filialo patikrinimus, įpareigoti kredito tarpininką atlikti veiksmus, reikalingus užtikrinti, kad kredito tarpininko filialas, įsteigtas Lietuvos Respublikoje, laikytųsi šioje dalyje nurodytų teisės aktų reikalavimų, ir sudaryti sąlygas buveinės valstybės narės priežiūros institucijai užtikrinti, kad būtų vykdomos šio įstatymo 35 straipsnio 2 ir 4 dalyse nustatytos pareigos.
-TAR pastaba. 1 dalies nuostatos netaikomos kredito sutartims, sudarytoms iki įstatymo Nr. XIII-1476 įsigaliojimo dienos (2019-01-01).
+1. Priežiūros institucija prižiūri, kaip kredito tarpininkas, įsteigęs filialą Lietuvos Respublikoje, laikosi šio įstatymo 4, 6, 7, 9, 10, 11, 13, 32 straipsniuose, 35 straipsnio 1 dalyje, 36, 44, 56, 57 straipsniuose nustatytų reikalavimų ir juos detalizuojančių priežiūros institucijos teisės aktų. Šiuo tikslu priežiūros institucija turi teisę atlikti kredito tarpininko filialo patikrinimus, įpareigoti kredito tarpininką atlikti veiksmus, reikalingus užtikrinti, kad kredito tarpininko filialas, įsteigtas Lietuvos Respublikoje, laikytųsi šioje dalyje nurodytų teisės aktų reikalavimų, ir sudaryti sąlygas buveinės valstybės narės priežiūros institucijai užtikrinti, kad būtų vykdomos šio įstatymo 35 straipsnio 2, 3 ir 4 dalyse nustatytos pareigos.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1476](../../pakeitimai/2018/XIII-1476.md), 2018-09-13, paskelbta TAR 2018-09-24, i. k. 2018-14922
+[Nr. XIV-1476](../../pakeitimai/2022/XIV-1476.md), 2022-11-03, paskelbta TAR 2022-11-16, i. k. 2022-23021
 
 2. Nustačiusi, kad kitos valstybės narės kredito tarpininkas, įsteigęs filialą Lietuvos Respublikoje, nesilaiko šio straipsnio 1 dalyje nustatytų reikalavimų ir juos detalizuojančių priežiūros institucijos teisės aktų, priežiūros institucija raštu nurodo kredito tarpininko filialui per protingą, bet ne ilgesnį kaip 14 dienų, terminą pašalinti teisės aktų pažeidimus.
 
@@ -1271,9 +1309,6 @@ Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 Respublikos Prezidentė                                                                                       Dalia Grybauskaitė
 
-part_15c823146e0c4217a0ce061b6353a718_end
-part_49c1ba3329654520ab24db7acd5ef98e_end
-
 Lietuvos Respublikos
 su nekilnojamuoju turtu susijusio
 kredito įstatymo
@@ -1314,3 +1349,8 @@ Lietuvos Respublikos su nekilnojamuoju turtu susijusio kredito įstatymo Nr. XII
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1340](../../pakeitimai/2022/XIV-1340.md), 2022-06-30, paskelbta TAR 2022-07-13, i. k. 2022-15405
 Lietuvos Respublikos su nekilnojamuoju turtu susijusio kredito įstatymo Nr. XII-2769 32, 33 straipsnių ir priedo pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1476](../../pakeitimai/2022/XIV-1476.md), 2022-11-03, paskelbta TAR 2022-11-16, i. k. 2022-23021
+Lietuvos Respublikos su nekilnojamuoju turtu susijusio kredito įstatymo Nr. XII-2769 2, 3, 7, 12, 24, 28, 31, 33, 34 ir 43 straipsnių pakeitimo įstatymas
