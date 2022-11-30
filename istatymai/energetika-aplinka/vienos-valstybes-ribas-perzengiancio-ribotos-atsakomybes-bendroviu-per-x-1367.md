@@ -19,6 +19,10 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XII-2063](../../pakeitimai/2015/XII-2063.md), 2015-11-24, paskelbta TAR 2015-12-02, i. k. 2015-19175
 
+41. Šio įstatymo nuostatos netaikomos Finansinio tvarumo įstatymo 1 straipsnio 21 dalyje nurodytiems subjektams, kuriems taikomos 2020 m. gruodžio 16 d. Europos Parlamento ir Tarybos reglamento (ES) 2021/23 dėl pagrindinių sandorio šalių gaivinimo ir pertvarkymo sistemos, kuriuo iš dalies keičiami reglamentai (ES) Nr. 1095/2010, (ES) Nr. 648/2012, (ES) Nr. 600/2014, (ES) Nr. 806/2014 ir (ES) 2015/2365 ir direktyvos 2002/47/EB, 2004/25/EB, 2007/36/EB, 2014/59/ES ir (ES) 2017/1132, V antraštinės dalies nuostatos.
+Papildyta straipsnio dalimi:
+[Nr. XIV-1460](../../pakeitimai/2022/XIV-1460.md), 2022-10-27, paskelbta TAR 2022-11-07, i. k. 2022-22571
+
 5. Šiuo įstatymu siekiama užtikrinti Europos Sąjungos teisės akto, nurodyto šio įstatymo priede, nuostatų taikymą.
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XII-2063](../../pakeitimai/2015/XII-2063.md), 2015-11-24, paskelbta TAR 2015-12-02, i. k. 2015-19175
@@ -265,3 +269,8 @@ Lietuvos Respublikos vienos valstybės ribas peržengiančio ribotos atsakomybė
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2063](../../pakeitimai/2015/XII-2063.md), 2015-11-24, paskelbta TAR 2015-12-02, i. k. 2015-19175
 Lietuvos Respublikos vienos valstybės ribas peržengiančio ribotos atsakomybės bendrovių jungimosi įstatymo Nr. X-1367 1 straipsnio ir priedo pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1460](../../pakeitimai/2022/XIV-1460.md), 2022-10-27, paskelbta TAR 2022-11-07, i. k. 2022-22571
+Lietuvos Respublikos vienos valstybės ribas peržengiančio ribotos atsakomybės bendrovių jungimosi įstatymo Nr. X-1367 1 straipsnio pakeitimo įstatymas
