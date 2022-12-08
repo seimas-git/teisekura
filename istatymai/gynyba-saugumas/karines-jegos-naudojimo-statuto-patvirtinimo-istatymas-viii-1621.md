@@ -47,7 +47,9 @@ Straipsnio dalies pakeitimai:
 
 5. Svarbus karinis turtas – kovos veiksmų taisyklėse nurodytas Lietuvos kariuomenės valdomas ir (arba) naudojamas materialusis ir (arba) nematerialusis turtas, būtinas karinei operacijai sėkmingai įvykdyti arba karinio vieneto saugumui užtikrinti, kurio netekus karinis vienetas negalėtų vykdyti ir (arba) įvykdyti karinės operacijos arba kiltų grėsmė karinio vieneto ar asmenų saugumui.
 
-6. Kitos Statute vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatyme, Lietuvos Respublikos tarptautinių operacijų, pratybų ir kitų karinio bendradarbiavimo renginių įstatyme, Lietuvos Respublikos karo policijos įstatyme (toliau – Karo policijos įstatymas), Lietuvos Respublikos ginklų ir šaudmenų kontrolės įstatyme ir kituose teisės aktuose.
+6. Kitos Statute vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos ginklų ir šaudmenų kontrolės įstatyme, Lietuvos Respublikos karo policijos įstatyme, Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatyme, Lietuvos Respublikos krizių valdymo ir civilinės saugos įstatyme, Lietuvos Respublikos nacionalinio saugumo pagrindų įstatyme, Lietuvos Respublikos tarptautinių operacijų, pratybų ir kitų karinio bendradarbiavimo renginių įstatyme ir kituose teisės aktuose.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1647](../../pakeitimai/2022/XIV-1647.md), 2022-12-08, paskelbta TAR 2022-12-23, i. k. 2022-26595
 
 3 straipsnis. Statuto taikymas
 
@@ -202,9 +204,11 @@ Straipsnio punkto pakeitimai:
 
 1. Teikiant pagalbą ekstremaliųjų situacijų atvejais, kai tai yra būtina gelbėjimo ir kitų neatidėliotinų darbų užduotims atlikti, kariai, nesukeldami grėsmės žmogaus gyvybei, gali naudoti sprogmenis.
 
-11. Ekstremaliųjų situacijų atvejais, kai ekstremaliojo įvykio mastas sparčiai didėja ir kai, siekiant išvengti grėsmės visuomenės rimčiai, yra būtina padėti policijos, Valstybės sienos apsaugos tarnybos prie Lietuvos Respublikos vidaus reikalų ministerijos ar Viešojo saugumo tarnybos prie Vidaus reikalų ministerijos pajėgoms vykdyti jų funkcijas, ir šiuo tikslu pasitelkiami kariniai vienetai, teikiantys pagalbą šioms valstybės institucijoms, Vyriausybei gavus Vyriausybės ekstremalių situacijų komisijos motyvuotą rašytinį prašymą ir pateikus siūlymą Seimui, Seimo sprendimu kariams gali būti suteikiamos šio straipsnio 12 dalyje nurodytos teisės. Tarp Seimo sesijų neatidėliotinais atvejais tokį sprendimą, Vyriausybei gavus Vyriausybės ekstremalių situacijų komisijos motyvuotą rašytinį prašymą ir pateikus siūlymą Respublikos Prezidentui, turi teisę priimti Respublikos Prezidentas. Šis Respublikos Prezidento sprendimas įsigalioja nuo priėmimo ir turi būti nedelsiant vykdomas. Respublikos Prezidentas teikia šį sprendimą tvirtinti artimiausiame Seimo posėdyje. Seimas gali patvirtinti arba pakeisti Respublikos Prezidento sprendimą.
+11. Ekstremaliųjų situacijų atvejais, kai ekstremaliojo įvykio mastas sparčiai didėja ir kai siekiant išvengti grėsmės visuomenės rimčiai yra būtina padėti policijos, Valstybės sienos apsaugos tarnybos prie Lietuvos Respublikos vidaus reikalų ministerijos ar Viešojo saugumo tarnybos prie Vidaus reikalų ministerijos pajėgoms vykdyti jų funkcijas ir šiuo tikslu pasitelkiami kariniai vienetai, teikiantys pagalbą šioms valstybės institucijoms, Vyriausybei gavus Nacionalinio saugumo komisijos motyvuotą rašytinį prašymą ir pateikus siūlymą Seimui, Seimo sprendimu kariams gali būti suteikiamos šio straipsnio 12 dalyje nurodytos teisės. Tarp Seimo sesijų neatidėliotinais atvejais tokį sprendimą, Vyriausybei gavus Nacionalinio saugumo komisijos motyvuotą rašytinį prašymą ir pateikus siūlymą Respublikos Prezidentui, turi teisę priimti Respublikos Prezidentas. Šis Respublikos Prezidento sprendimas įsigalioja nuo priėmimo ir turi būti nedelsiant vykdomas. Respublikos Prezidentas teikia šį sprendimą tvirtinti artimiausiame Seimo posėdyje. Seimas gali patvirtinti arba pakeisti Respublikos Prezidento sprendimą.
 Papildyta straipsnio dalimi:
 [Nr. XIV-511](../../pakeitimai/2021/XIV-511.md), 2021-08-10, paskelbta TAR 2021-08-11, i. k. 2021-17355
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1647](../../pakeitimai/2022/XIV-1647.md), 2022-12-08, paskelbta TAR 2022-12-23, i. k. 2022-26595
 
 12. Šio straipsnio 11 dalyje nustatytais atvejais ir tvarka kariams gali būti suteikiamos šios teisės:
 
@@ -339,4 +343,7 @@ Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-511](../../pakeitimai/2021/XIV-511.md), 2021-08-10, paskelbta TAR 2021-08-11, i. k. 2021-17355
 Lietuvos Respublikos karinės jėgos naudojimo statuto 13 ir 14 straipsnių pakeitimo įstatymas
 
-part_9302495267e54ac4902236da4bd569af_end
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1647](../../pakeitimai/2022/XIV-1647.md), 2022-12-08, paskelbta TAR 2022-12-23, i. k. 2022-26595
+Lietuvos Respublikos karinės jėgos naudojimo statuto 2 ir 13 straipsnių pakeitimo įstatymas
