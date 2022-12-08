@@ -280,6 +280,13 @@ Straipsnio pakeitimai:
 [Nr. IX-461](../../pakeitimai/2001/IX-461.md), 2001-07-12, Žin., 2001, Nr. 66-2407 (2001-08-01)
 [Nr. IX-1065](../../pakeitimai/2002/IX-1065.md), 2002-09-05, Žin., 2002, Nr. 91-3888 (2002-09-18)
 
+201 straipsnis. Vyriausybės pareiga užtikrinti veiksmingą įstatymų ir kitų Seimo priimtų teisės aktų vykdymą
+
+Vyriausybė užtikrina veiksmingą įstatymų ir kitų Seimo priimtų teisės aktų vykdymą priimdama jiems įgyvendinti reikalingus teisės aktus. Vyriausybė gali įgalioti priimti teisės aktą atitinkamos valdymo srities ministrą, Vyriausybės įstaigą ar įstaigą prie ministerijos, jeigu teisės aktu reglamentuojamų santykių Lietuvos Respublikos Konstitucija tiesiogiai nepriskiria Vyriausybės įgaliojimams.
+
+Papildyta straipsniu:
+[Nr. XIV-1653](../../pakeitimai/2022/XIV-1653.md), 2022-12-08, paskelbta TAR 2022-12-23, i. k. 2022-26611
+
 21 straipsnis. Pasitikėjimo Vyriausybe patikrinimas
 
 Vyriausybė turi teisę teikti siūlymą Seimui balsuoti dėl pasitikėjimo Vyriausybe.
@@ -351,7 +358,11 @@ Vyriausybė:
 
 1) koordinuoja Vyriausybės atstovų veiklą ir prižiūri, kaip jie vykdo įstatymo nustatytus įgaliojimus;
 
-2) teikia rekomendacijas savivaldybėms socialinės apsaugos, sveikatos, švietimo ir kultūros plėtojimo bei kitais klausimais.
+2) teikia rekomendacijas savivaldybėms socialinės apsaugos, sveikatos, švietimo ir kultūros plėtojimo bei kitais klausimais;
+
+3) įstatymų nustatytais atvejais skiria užduotis ir koordinuoja su krizių valdymo ir civilinės saugos sistemos uždavinių įgyvendinimu susijusių funkcijų atlikimą.
+Papildyta straipsnio punktu:
+[Nr. XIV-1653](../../pakeitimai/2022/XIV-1653.md), 2022-12-08, paskelbta TAR 2022-12-23, i. k. 2022-26611
 
 Straipsnio pakeitimai:
 [Nr. X-1182](../../pakeitimai/2007/X-1182.md), 2007-06-14, Žin., 2007, Nr. 72-2831 (2007-06-30)
@@ -819,9 +830,11 @@ Vyriausybės darbo tvarką nustato Vyriausybės patvirtintas darbo reglamentas.
 
 5. Vyriausybė Lietuvos Respublikos pozicijas dėl pasiūlymų priimti Europos Sąjungos teisės aktus ir dėl kitų Europos Sąjungos dokumentų prireikus svarsto Vyriausybės pasitarimuose.
 
-6. Karo, nepaprastosios padėties, mobilizacijos, karantino, ekstremaliosios situacijos ar ekstremaliojo įvykio metu ar kai būtina neatidėliotinai spręsti klausimus, būtinus valstybės karinės gynybos ir kitoms gyvybiškai svarbioms valstybės funkcijoms užtikrinti, ir jeigu šiais atvejais teisės akto projekto nepriėmimas nedelsiant lemtų neigiamų pasekmių valstybės ir visuomenės saugumui ir stabilumui atsiradimą, taip pat kai reikia skelbti gedulą, Vyriausybės posėdžiai ir pasitarimai gali vykti nuotoliniu būdu realiuoju laiku elektroninių ryšių priemonėmis (toliau – nuotolinis būdas). Šiuo būdu priimant Vyriausybės nutarimus, sprendimus ir rezoliucijas, turi būti užtikrintas Vyriausybės nario tapatybės ir jo balsavimo rezultatų nustatymas.
+6. Karo, nepaprastosios padėties, mobilizacijos, karantino, ekstremaliosios situacijos ar ekstremaliojo įvykio metu, taip pat kai būtina neatidėliotinai spręsti klausimus ar siekiant užtikrinti Vyriausybės narių ar asmenų, kuriems tokią teisę numato Lietuvos Respublikos Konstitucija, kiti įstatymai ir Vyriausybės darbo reglamentas, dalyvavimą, Vyriausybės posėdžiai ir pasitarimai gali vykti nuotoliniu būdu realiuoju laiku elektroninių ryšių priemonėmis (toliau – nuotolinis būdas). Šiuo būdu priimant Vyriausybės nutarimus, sprendimus ir rezoliucijas, turi būti užtikrintas Vyriausybės nario tapatybės ir jo balsavimo rezultatų nustatymas.
 Papildyta straipsnio dalimi:
 [Nr. XIII-2817](../../pakeitimai/2020/XIII-2817.md), 2020-03-17, paskelbta TAR 2020-03-18, i. k. 2020-05698
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1653](../../pakeitimai/2022/XIV-1653.md), 2022-12-08, paskelbta TAR 2022-12-23, i. k. 2022-26611
 
 Straipsnio pakeitimai:
 Nr. VIII-1980, 2000 10 10, Žin., 2000, Nr. 92-2843 (2000 10 31)
@@ -961,11 +974,11 @@ Nr. VIII-1980, 2000 10 10, Žin., 2000, Nr. 92-2843 (2000 10 31)
 
 441 straipsnis. Vyriausybės kanceliarija
 
-1. Vyriausybės kanceliarija yra Vyriausybės įsteigta biudžetinė įstaiga, padedanti vykdyti Vyriausybės ir Ministro Pirmininko funkcijas. Vyriausybės kanceliarijai vadovauja Vyriausybės kancleris.
+1. Vyriausybės kanceliarija yra Vyriausybės įsteigta biudžetinė įstaiga, padedanti atlikti Vyriausybės ir Ministro Pirmininko funkcijas. Vyriausybės kanceliarijai vadovauja Vyriausybės kancleris.
 
-2. Vyriausybės kanceliarijos nuostatus tvirtina Vyriausybė.
+2. Vyriausybės kanceliarijoje gali būti steigiamas centras (-ai) bendriems ministerijų, taip pat kitų valstybės ir savivaldybių institucijų ir įstaigų veiksmams koordinuoti, reikiamoms viešojo administravimo subjektų kompetencijoms sutelkti, padėti Vyriausybei ir kitiems viešojo administravimo subjektams valdyti valstybės lygio situacijas ar procesus (toliau – centras). Centrui vadovauja centro vadovas arba Vyriausybės kanclerio paskirtas Vyriausybės kanclerio pavaduotojas.
 
-3. Vyriausybės kancleris turi du pavaduotojus: Vyriausybės kanclerio pirmasis pavaduotojas yra politinio (asmeninio) pasitikėjimo valstybės tarnautojas; Vyriausybės kanclerio pavaduotojas yra karjeros valstybės tarnautojas. Vyriausybės kanclerio pavaduotojas yra pavaldus Vyriausybės kancleriui ir atskaitingas Ministrui Pirmininkui.
+3. Vyriausybės kancleris turi du pavaduotojus: Vyriausybės kanclerio pirmasis pavaduotojas yra politinio (asmeninio) pasitikėjimo valstybės tarnautojas; Vyriausybės kanclerio pavaduotojas yra karjeros valstybės tarnautojas. Nusprendus Vyriausybės kanceliarijoje įsteigti centrą, Vyriausybės kancleris gali turėti papildomą pavaduotoją, jeigu jis skiriamas vadovauti centrui. Vyriausybės kanclerio pavaduotojas yra pavaldus Vyriausybės kancleriui ir atskaitingas Ministrui Pirmininkui.
 
 Įstatymas papildytas straipsniu:
 [Nr. IX-842](../../pakeitimai/2002/IX-842.md), 2002-04-16, Žin., 2002, Nr. 41-1527 (2002-04-19)
@@ -973,6 +986,8 @@ Straipsnio pakeitimai:
 [Nr. X-1182](../../pakeitimai/2007/X-1182.md), 2007-06-14, Žin., 2007, Nr. 72-2831 (2007-06-30)
 [Nr. XI-319](../../pakeitimai/2009/XI-319.md), 2009-07-07, Žin., 2009, Nr. 85-3576 (2009-07-18)
 [Nr. XII-153](../../pakeitimai/2013/XII-153.md), 2013-01-17, Žin., 2013, Nr. 11-497 (2013-01-30)
+Straipsnio pakeitimai:
+[Nr. XIV-1653](../../pakeitimai/2022/XIV-1653.md), 2022-12-08, paskelbta TAR 2022-12-23, i. k. 2022-26611
 
 45 straipsnis. Vyriausybės kancleris
 
@@ -1370,3 +1385,8 @@ Lietuvos Respublikos Vyriausybės įstatymo Nr. I-464 5 straipsnio pakeitimo įs
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-549](../../pakeitimai/2021/XIV-549.md), 2021-09-30, paskelbta TAR 2021-10-15, i. k. 2021-21636
 Lietuvos Respublikos vyriausybės įstatymo Nr. I-464 22 ir 30-1 straipsnių pakeitimo įstatymas
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1653](../../pakeitimai/2022/XIV-1653.md), 2022-12-08, paskelbta TAR 2022-12-23, i. k. 2022-26611
+Lietuvos Respublikos Vyriausybės įstatymo Nr. I-464 23, 37 ir 44-1 straipsnių pakeitimo ir Įstatymo papildymo 20-1 straipsniu įstatymas
