@@ -63,7 +63,9 @@ Straipsnio dalies pakeitimai:
 
 15. Valstybės narės subjektas – valstybės narės pilietis ar kitas fizinis asmuo, kuris naudojasi Europos Sąjungos teisės aktuose jam suteiktomis judėjimo valstybėse narėse teisėmis, arba valstybėje narėje įsteigtas juridinis asmuo ar kita organizacija, jų padaliniai.
 
-16. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos energetikos įstatyme (toliau – Energetikos įstatymas).
+16. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos energetikos įstatyme ir Lietuvos Respublikos krizių valdymo ir civilinės saugos įstatyme.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1648](../../pakeitimai/2022/XIV-1648.md), 2022-12-08, paskelbta TAR 2022-12-23, i. k. 2022-26596
 
 ANTRASIS SKIRSNIS
 ATSARGŲ KAUPIMO ĮGYVENDINIMO IR PRIEŽIŪROS SUBJEKTAI
@@ -335,15 +337,21 @@ EKSTREMALIOJI ENERGETIKOS PADĖTIS
 
 17 straipsnis. Ekstremalioji energetikos padėtis
 
-1. Ekstremaliosios energetikos padėties atveju Vyriausybė, Energetikos ministerija ir Vyriausybės ekstremalių situacijų komisija (toliau – Ekstremalių situacijų komisija) imasi Lietuvos Respublikos civilinės saugos įstatyme, Energetikos įstatyme ir šiame įstatyme nustatytų veiksmų.
+1. Ekstremaliosios energetikos padėties atveju Vyriausybė, Energetikos ministerija, Valstybinė energetikos reguliavimo taryba, savivaldybių administracijos ir Nacionalinis krizių valdymo centras imasi Lietuvos Respublikos krizių valdymo ir civilinės saugos įstatyme, Energetikos įstatyme, šiame įstatyme ir kituose ekstremaliųjų situacijų valdymą reglamentuojančiuose teisės aktuose nustatytų veiksmų.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1648](../../pakeitimai/2022/XIV-1648.md), 2022-12-08, paskelbta TAR 2022-12-23, i. k. 2022-26596
 
-2. Ekstremaliosios energetikos padėties naftos sektoriuje atveju Vyriausybė, Energetikos ministerija ir Ekstremalių situacijų komisija, siekdamos greitai, veiksmingai ir skaidriai leisti naudoti atsargas, laikantis naftos produktų tiekimo ir vartojimo apribojimų ekstremaliosios energetikos padėties laikotarpiu, imasi Vartotojų aprūpinimo energija ir (ar) energijos ištekliais esant ekstremaliai energetikos padėčiai tvarkoje nustatytų priemonių.
+2. Neteko galios nuo 2023-01-01
+Straipsnio dalies naikinimas:
+[Nr. XIV-1648](../../pakeitimai/2022/XIV-1648.md), 2022-12-08, paskelbta TAR 2022-12-23, i. k. 2022-26596
 
 3. Esant ekstremaliajai energetikos padėčiai, Agentūra ir įpareigotosios įmonės privalo imtis visų būtinų priemonių, kad būtų išlaikytas iki šios padėties paskelbimo veikęs naftos produktų tiekimo (prekybos ir paskirstymo) vartotojams tinklas ir būtų galimybė aprūpinti naftos produktais tą pačią šalies teritoriją, kuri buvo aprūpinama iki ekstremaliosios energetikos padėties paskelbimo.
 
 4. Esant ekstremaliajai energetikos padėčiai, ūkio subjektai neturi teisės taikyti Agentūrai ir įpareigotosioms įmonėms naftos produktų krovos ir transportavimo tarifų, didesnių už tarifus, galiojusius iki ekstremaliosios energetikos padėties paskelbimo, o naftos produktų kainos negali viršyti Šiaurės Vakarų Europos rinkos kainų arba Roterdamo regiono kainų (įvertinant transportavimo, krovos ir draudimo sąnaudas).
 
-5. Esant ekstremaliajai energetikos padėčiai, naftos produktų tiekimo ir vartojimo apribojimai turi būti mažiausiai taikomi įmonėms, kurios iš naftos produktų gamina elektros energiją ir (ar) šilumos energiją, strateginę reikšmę nacionaliniam saugumui turintiems objektams, valstybės institucijoms, nurodytoms Vyriausybei ar jos įgaliotai institucijai pasitarus su Ekstremalių situacijų komisija, taip pat įmonėms, kurios gamina, išgauna, importuoja, krauna arba transportuoja naftos produktus ar naftą vidaus vartojimui. Vadovaujantis šio įstatymo 18 straipsnyje nurodytu Naftos produktų tiekimo ir vartojimo apribojimų taikymo planu ir užtikrinant dienos vidaus suvartojimo poreikio tenkinimą, šio įstatymo 10 straipsnio 4 dalyje nustatyta tvarka į Lietuvos Respubliką privalo būti įvežtos kitose valstybėse narėse pagal šį įstatymą laikomos atsargos.
+5. Esant ekstremaliajai energetikos padėčiai, naftos produktų tiekimo ir vartojimo apribojimai turi būti mažiausiai taikomi įmonėms, kurios iš naftos produktų gamina elektros energiją ir (ar) šilumos energiją, strateginę reikšmę nacionaliniam saugumui turintiems objektams, Nacionalinio krizių valdymo centro nurodytoms valstybės institucijoms, taip pat įmonėms, kurios gamina, išgauna, importuoja, krauna arba transportuoja naftos produktus ar naftą vidaus vartojimui. Vadovaujantis šio įstatymo 18 straipsnyje nurodytu Naftos produktų tiekimo ir vartojimo apribojimų taikymo planu ir užtikrinant dienos vidaus suvartojimo poreikio tenkinimą, šio įstatymo 10 straipsnio 4 dalyje nustatyta tvarka į Lietuvos Respubliką privalo būti įvežtos kitose valstybėse narėse pagal šį įstatymą laikomos atsargos.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1648](../../pakeitimai/2022/XIV-1648.md), 2022-12-08, paskelbta TAR 2022-12-23, i. k. 2022-26596
 
 6. Jeigu sukauptas atsargų kiekis yra mažesnis už pagal šį įstatymą privalomus sukaupti atsargų kiekius, atsargos naudojamos tokiais kiekiais, kokie yra nedelsiant būtini pradiniam reagavimui į ekstremaliąją energetikos padėtį, apie tai nedelsiant informuojant Europos Komisiją ir Tarptautinę energetikos agentūrą.
 TAR pastaba. 6 dalis taikoma nuo 1974 m. lapkričio 18 d. Susitarimo dėl tarptautinės energetikos programos įsigaliojimo Lietuvos Respublikai dienos.
@@ -560,3 +568,8 @@ Lietuvos Respublikos naftos produktų ir naftos valstybės atsargų įstatymo Nr
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1139](../../pakeitimai/2022/XIV-1139.md), 2022-06-21, paskelbta TAR 2022-06-28, i. k. 2022-13823
 Lietuvos Respublikos naftos produktų ir naftos valstybės atsargų įstatymo Nr. IX-986 10 straipsnio pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1648](../../pakeitimai/2022/XIV-1648.md), 2022-12-08, paskelbta TAR 2022-12-23, i. k. 2022-26596
+Lietuvos Respublikos naftos produktų ir naftos valstybės atsargų įstatymo Nr. IX-986 2 ir 17 straipsnių pakeitimo įstatymas
