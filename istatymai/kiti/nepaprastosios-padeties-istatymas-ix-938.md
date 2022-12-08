@@ -339,7 +339,9 @@ Straipsnio punkto pakeitimai:
 
 7) draudimas be specialaus leidimo atvykti į teritoriją, kurioje įvesta nepaprastoji padėtis, arba pakeisti nuolatinę gyvenamąją vietą;
 
-8) užsieniečių buvimo ir tranzito per Lietuvos Respublikos teritoriją apribojimas, jų priežiūros bei vizų režimo sugriežtinimas;
+8) užsieniečių atvykimo, buvimo, tranzito per Lietuvos Respublikos teritoriją ir teisės gyventi Lietuvos Respublikoje apribojimas, jų priežiūros ir kontrolės sugriežtinimas, prašymų ir (ar) sprendimų dėl Lietuvos Respublikos pilietybės priėmimo, paslaugų užsieniečiams teikimo ar sandorių su užsieniečiais sudarymo apribojimas ar sustabdymas;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1650](../../pakeitimai/2022/XIV-1650.md), 2022-12-08, paskelbta TAR 2022-12-23, i. k. 2022-26607
 
 9) nustatant leidimų tvarką, ne ūkinės veiklos ir privačių suėjimų, į kuriuos susirenka daugiau nei 50 žmonių, ribojimas;
 
@@ -500,3 +502,8 @@ Lietuvos Respublikos nepaprastosios padėties įstatymo Nr. IX-938 2, 9, 10 ir 2
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-93](../../pakeitimai/2020/XIV-93.md), 2020-12-17, paskelbta TAR 2020-12-29, i. k. 2020-28942
 Lietuvos Respublikos nepaprastosios padėties įstatymo Nr. IX-938 2, 12, 15, 22 ir 31 straipsnių pakeitimo įstatymas
+
+18.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1650](../../pakeitimai/2022/XIV-1650.md), 2022-12-08, paskelbta TAR 2022-12-23, i. k. 2022-26607
+Lietuvos Respublikos nepaprastosios padėties įstatymo Nr. IX-938 2, 3, 6, 7, 12, 13, 14, 15, 16, 20, 21, 22, 24, 27, 28, 29 ir 31 straipsnių pakeitimo įstatymas
