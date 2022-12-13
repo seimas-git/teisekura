@@ -1158,8 +1158,9 @@ Straipsnio punkto pakeitimai:
 
 15) sąnaudos dėl turto ir įsipareigojimų, išskyrus sąnaudas dėl išvestinių finansinių priemonių, įsigytų rizikai drausti, perkainojimo, atlikto teisės aktų nustatyta tvarka;
 
-16) socialinis mokestis;
-TAR pastaba. 16 punkto nuostatos taikomos apskaičiuojant 2006 metų ir 2007 metų mokestinių laikotarpių apmokestinamąjį pelną (Įstatymas Nr. X-232).
+16) Neteko galios nuo 2022-12-23
+Straipsnio punkto naikinimas:
+[Nr. XIV-1664](../../pakeitimai/2022/XIV-1052.md), 2022-12-13, paskelbta TAR 2022-12-22, i. k. 2022-26368
 
 17) neapmokestinamosioms pajamoms tenkantys leidžiami atskaitymai ir ribojamų dydžių leidžiami atskaitymai;
 
@@ -2824,3 +2825,13 @@ Lietuvos Respublikos pelno mokesčio įstatymo Nr. IX-675 2, 4, 38-3 ir 58 strai
 Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
 [Nr. KT67-N6/2021](../../pakeitimai/2021/XIV-726.md), 2021-05-13, paskelbta TAR 2022-07-01, i. k. 2022-14281
 Dėl Lietuvos Respublikos įstatymų nuostatų, susijusių su mokesčių teisinio reguliavimo pakeitimais, atitikties Lietuvos Respublikos Konstitucijai
+
+23.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1052](../../pakeitimai/2022/XIV-1052.md), 2022-04-26, paskelbta TAR 2022-05-06, i. k. 2022-09665
+Lietuvos Respublikos pelno mokesčio įstatymo Nr. IX-675 12 straipsnio pakeitimo įstatymas
+
+24.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1664](../../pakeitimai/2022/XIV-1052.md), 2022-12-13, paskelbta TAR 2022-12-22, i. k. 2022-26368
+Lietuvos Respublikos pelno mokesčio įstatymo Nr. IX-675 31 straipsnio pakeitimo įstatymas
