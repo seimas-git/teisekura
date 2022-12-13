@@ -3216,6 +3216,10 @@ BAIGIAMOSIOS NUOSTATOS
 
 2. Šio įstatymo III skyriaus septintasis skirsnis ir 142 straipsnis įsigalioja 2023 m. sausio 1 d.
 
+21. Šio įstatymo III skyriaus septintasis skirsnis įsigalioja 2023 m. rugpjūčio 1 d.
+Papildyta straipsnio dalimi:
+[Nr. XIV-1625](../../pakeitimai/2022/XIV-1625.md), 2022-12-06, paskelbta TAR 2022-12-13, i. k. 2022-25402
+
 3. Šio įstatymo 143 straipsnis įsigalioja 2025 m. sausio 1 d.
 
 4. Vyriausybė, kitos šiame įstatyme nurodytos institucijos iki 2019 m. gruodžio 31 d. pagal kompetenciją priima šio įstatymo įgyvendinamuosius teisės aktus, išskyrus šio straipsnio 5 dalyje nurodytus teisės aktus.
@@ -3445,7 +3449,7 @@ Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 Respublikos Prezidentė                                                                                       Dalia Grybauskaitė
 
-part_d83237996329494486d1c04dfbbb0a0e_end
+part_c3bfd837094d450abb9cba72d0396d31_end
 part_1f58dedaf4fc46b7b2cd42537b54ea02_end
 
 Lietuvos Respublikos specialiųjų žemės
@@ -4225,3 +4229,8 @@ Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatymo Nr. XIII
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1245](../../pakeitimai/2022/XIV-1245.md), 2022-06-28, paskelbta TAR 2022-07-07, i. k. 2022-14929
 Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatymo Nr. XIII-2166 50, 69, 84, 86 straipsnių ir 2 priedo pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1625](../../pakeitimai/2022/XIV-1625.md), 2022-12-06, paskelbta TAR 2022-12-13, i. k. 2022-25402
+Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatymo Nr. XIII-2166 140 ir 141 straipsnių pakeitimo įstatymas
