@@ -898,7 +898,9 @@ Straipsnio dalies pakeitimai:
 
 2. Informacija, kuri turi būti nurodyta pirkimo skelbimuose, skelbimų, įskaitant klaidų ištaisymo skelbimus, standartinės formos ir skelbimų reikalavimai nustatyti:
 
-1) tarptautinio pirkimo atveju – 2015 m. lapkričio 11 d. Komisijos įgyvendinimo reglamente (ES) 2015/1986, kuriuo nustatomos standartinės formos, naudojamos skelbiant su viešaisiais pirkimais susijusius pranešimus, ir panaikinamas Įgyvendinimo reglamentas (EB) Nr. 842/2011 (OL 2015 L 296, p. 1);
+1) tarptautinio pirkimo atveju – 2019 m. rugsėjo 23 d. Komisijos įgyvendinimo reglamente (ES) 2019/1780, kuriuo nustatomos viešųjų pirkimų skelbimo standartinės formos ir panaikinamas Įgyvendinimo reglamentas (ES) 2015/1986 (e. formos);
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1669](../../pakeitimai/2022/XIV-1392.md), 2022-12-13, paskelbta TAR 2022-12-29, i. k. 2022-27253
 
 2) supaprastinto pirkimo atveju – Viešųjų pirkimų tarnybos priimtuose teisės aktuose.
 
@@ -3281,7 +3283,7 @@ LIETUVOS RESPUBLIKOS VIEŠŲJŲ PIRKIMŲ ĮSTATYMO 2 STRAIPSNIO 7 DALYJE NURODYT
 Priedo pakeitimai:
 [Nr. XIII-2158](../../pakeitimai/2019/XIII-2158.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09411
 
-part_95ba6588aed54030a9b748dd85f74e85_end
+part_8a5087be424d400b8cc104a2792d82d2_end
 
 Lietuvos Respublikos
 viešųjų pirkimų įstatymo
@@ -4019,3 +4021,13 @@ Lietuvos Respublikos viešųjų pirkimų įstatymo Nr. I-1491 2, 17, 25, 27, 35,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1186](../../pakeitimai/2022/XIV-1186.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15171
 Lietuvos Respublikos viešųjų pirkimų įstatymo Nr. I-1491 papildymo 10-1 straipsniu įstatymas
+
+20.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1392](../../pakeitimai/2022/XIV-1392.md), 2022-07-19, paskelbta TAR 2022-07-25, i. k. 2022-16119
+Lietuvos Respublikos viešųjų pirkimų įstatymo Nr. I-1491 23 straipsnio pakeitimo įstatymas
+
+21.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1669](../../pakeitimai/2022/XIV-1392.md), 2022-12-13, paskelbta TAR 2022-12-29, i. k. 2022-27253
+Lietuvos Respublikos viešųjų pirkimų įstatymo Nr. I-1491 pakeitimo įstatymas
