@@ -3436,16 +3436,17 @@ Straipsnio pakeitimai:
 
 1. Asmenims, pažeidusiems šio Įstatymo nuostatas, delspinigiai skaičiuojami Mokesčių administravimo įstatymo nustatyta tvarka.
 
-2. Jeigu nustatoma, kad PVM mokėtojas nepagrįstai sumažino apskaičiuotą mokėtiną į biudžetą PVM sumą (padidino apskaičiuotą grąžintiną iš biudžeto PVM sumą), apskaičiuojama papildomai mokėtina PVM suma, kuria atitinkamai didinama mokėtina į biudžetą PVM suma (mažinama grąžintina iš biudžeto PVM suma), ir skiriama nuo 10 iki 50 procentų apskaičiuotos papildomai mokėtinos PVM sumos dydžio bauda.
+2. Jeigu nustatoma, kad PVM mokėtojas nepagrįstai sumažino apskaičiuotą mokėtiną į biudžetą PVM sumą (padidino apskaičiuotą grąžintiną iš biudžeto PVM sumą), apskaičiuojama papildomai mokėtina PVM suma, kuria atitinkamai didinama mokėtina į biudžetą PVM suma (mažinama grąžintina iš biudžeto PVM suma), ir skiriama nuo 20 iki 100 procentų apskaičiuotos papildomai mokėtinos PVM sumos dydžio bauda.
 
-3. Jeigu nustatoma, kad apmokestinamasis asmuo arba bet koks kitas asmuo, nesantis PVM mokėtoju, tačiau šio Įstatymo nustatyta tvarka privalėjęs mokėti į biudžetą PVM, jo nesumokėjo, apskaičiuojama mokėtina į biudžetą PVM suma ir skiriama nuo 10 iki 50 procentų apskaičiuotos PVM sumos dydžio bauda.
+3. Jeigu nustatoma, kad apmokestinamasis asmuo arba bet koks kitas asmuo, nesantis PVM mokėtoju, tačiau šio Įstatymo nustatyta tvarka privalėjęs mokėti į biudžetą PVM, jo nesumokėjo, apskaičiuojama mokėtina į biudžetą PVM suma ir skiriama nuo 20 iki 100 procentų apskaičiuotos PVM sumos dydžio bauda.
 
 4. Šio straipsnio 2 ar 3 dalyje nurodytais atvejais skirdamas baudą, konkretų jos dydį mokesčių administratorius nustato vadovaudamasis Mokesčių administravimo įstatyme nustatytomis baudų skyrimo taisyklėmis.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-1332](../../pakeitimai/2018/XIII-1332.md), 2018-06-28, paskelbta TAR 2018-06-30, i. k. 2018-10975
+TAR pastaba. Iki įstatymo Nr. XIV-1661 įsigaliojimo dienos (2023-05-01) padarytų Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo pažeidimų tyrimui ir baudų už šiuos pažeidimus skyrimui taikomos iki 2023-04-30 galiojusios Pridėtinės vertės mokesčio įstatymo 123 straipsnio nuostatos.
 
 Straipsnio pakeitimai:
 [Nr. IX-1960](../../pakeitimai/2004/IX-1960.md), 2004-01-15, Žin., 2004, Nr. 17-505 (2004-01-31)
+Straipsnio pakeitimai:
+[Nr. XIV-1661](../../pakeitimai/2022/XIV-1661.md), 2022-12-13, paskelbta TAR 2022-12-22, i. k. 2022-26365
 
 124 straipsnis. Neteko galios nuo 2004-05-01.
 Straipsnio pakeitimai:
@@ -4088,3 +4089,8 @@ Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo Nr. IX-751 19 stra
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1629](../../pakeitimai/2022/XIV-1484.md), 2022-12-08, paskelbta TAR 2022-12-21, i. k. 2022-26093
 Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo Nr. IX-751 71 straipsnio pakeitimo įstatymas
+
+32.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1661](../../pakeitimai/2022/XIV-1661.md), 2022-12-13, paskelbta TAR 2022-12-22, i. k. 2022-26365
+Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo Nr. IX-751 123 straipsnio pakeitimo įstatymas
