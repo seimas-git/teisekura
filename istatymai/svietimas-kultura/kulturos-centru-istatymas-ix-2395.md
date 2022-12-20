@@ -54,6 +54,11 @@ KULTŪROS CENTRŲ TINKLAS, FUNKCIJOS, VEIKLOS TEISINIO REGULIAVIMO YPATUMAI
 
 3. Savivaldybė, kurios teritorijoje veiklą vykdo tik vienas daugiasritis ar specializuotas savivaldybės kultūros centras, užtikrindama šio įstatymo 5 straipsnyje nurodytų savivaldybių kultūros centrų funkcijų įgyvendinimą, gali pasitelkti kitus kultūros centrus ir (ar) kultūros paslaugų teikėjus.
 
+4. Kiekviena savivaldybė, pasitelkdama jos teritorijoje veiklą vykdančius daugiasričius ir (ar) specializuotus savivaldybių kultūros centrus, o šio straipsnio 3 dalyje nurodytais atvejais – kitus kultūros centrus ir (ar) kultūros paslaugų teikėjus, turi užtikrinti, kad būtų įgyvendinamos visos šio įstatymo 5 straipsnyje nurodytos savivaldybių kultūros centrų funkcijos.
+
+Straipsnio pakeitimai:
+[Nr. XIV-1718](../../pakeitimai/2022/XIV-1718.md), 2022-12-20, paskelbta TAR 2022-12-30, i. k. 2022-27562
+
 4 straipsnis. Lietuvos nacionalinio kultūros centro funkcijos
 
 Lietuvos nacionalinis kultūros centras atlieka šias funkcijas:
