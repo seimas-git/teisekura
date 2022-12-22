@@ -534,11 +534,11 @@ Straipsnio dalies pakeitimai:
 
 2. Konstitucijos keitimo įstatymas įsigalioja ne anksčiau kaip po vieno mėnesio nuo priėmimo.
 
-3. Lietuvos Respublikos mokesčių įstatymai, nustatantys naujus mokesčius, naujus mokesčio tarifus, mokesčio lengvatas, sankcijas už mokesčių įstatymų pažeidimus arba iš esmės pakeičiantys apmokestinimo tam tikru mokesčiu tvarką ar apmokestinimo teisinio reglamentavimo bei taikymo principus, įsigalioja ne anksčiau kaip po šešių mėnesių nuo oficialaus paskelbimo dienos. Ši nuostata netaikoma su atitinkamų metų valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatymu susijusiems Lietuvos Respublikos mokesčių įstatymų pakeitimo (papildymo) įstatymams, teisės aktams, kuriais Lietuvos nacionalinė teisė derinama su Europos Sąjungos teise, taip pat Lietuvos Respublikos mokesčių įstatymams, reikalingiems susidarius išskirtinėms aplinkybėms, kaip jos apibrėžtos Lietuvos Respublikos fiskalinės sutarties įgyvendinimo konstituciniame įstatyme.
-TAR pastaba. Lietuvos Respublikos teisėkūros pagrindų įstatymo 20 straipsnio 3 dalies (2020 m. birželio 23 d. redakcija, TAR, 2020-06-29, Nr. 14360) nuostata „su atitinkamų metų valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatymu susijusiems Lietuvos Respublikos mokesčių įstatymų pakeitimo (papildymo) įstatymams“ prieštarauja Lietuvos Respublikos Konstitucijos 5 straipsnio 2 daliai, 70 straipsnio 1 daliai, konstituciniams teisinės valstybės, atsakingo valdymo principams.
+3. Lietuvos Respublikos mokesčių įstatymai, nustatantys naujus mokesčius, naujus mokesčio tarifus, mokesčio lengvatas, sankcijas už mokesčių įstatymų pažeidimus arba iš esmės pakeičiantys apmokestinimo tam tikru mokesčiu tvarką ar apmokestinimo teisinio reglamentavimo bei taikymo principus, įsigalioja ne anksčiau kaip po šešių mėnesių nuo oficialaus paskelbimo dienos. Ši nuostata netaikoma su atitinkamų metų valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatymu susijusiems Lietuvos Respublikos mokesčių įstatymų pakeitimo (papildymo) įstatymams, jei šiais pakeitimais (papildymais) nėra sunkinama mokesčių mokėtojų padėtis, teisės aktams, kuriais Lietuvos nacionalinė teisė derinama su Europos Sąjungos teise, taip pat Lietuvos Respublikos mokesčių įstatymams, reikalingiems susidarius išskirtinėms aplinkybėms, kaip jos apibrėžtos Lietuvos Respublikos fiskalinės sutarties įgyvendinimo konstituciniame įstatyme.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-3085](../../pakeitimai/2020/XIII-3085.md), 2020-06-23, paskelbta TAR 2020-06-29, i. k. 2020-14360
 [Nr. KT67-N6/2021](../../pakeitimai/2021/KT67-N6_2021.md), 2021-05-13, paskelbta TAR 2022-07-01, i. k. 2022-14281
+[Nr. XIV-1662](../../pakeitimai/2022/XIV-1662.md), 2022-12-13, paskelbta TAR 2022-12-22, i. k. 2022-26366
 
 4. Teisės aktai, keičiantys ar nustatantys naują ūkio subjektų veiklos ar jos priežiūros teisinį reguliavimą, paprastai įsigalioja gegužės 1 dieną arba lapkričio 1 dieną, tačiau visais atvejais ne anksčiau kaip po trijų mėnesių nuo jų oficialaus paskelbimo dienos. Ši nuostata netaikoma, kai teisinis reguliavimas nustatomas arba keičiamas pagal Europos Sąjungos teisės aktuose nustatytus įpareigojimus, Lietuvos Respublikos tarptautinių sutarčių reikalavimus, taip pat kai nustatomas ūkio subjektams palankesnis teisinis reguliavimas.
 
@@ -841,3 +841,8 @@ Lietuvos Respublikos teisėkūros pagrindų įstatymo Nr. XI-2220 18 straipsnio 
 Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
 [Nr. KT67-N6/2021](../../pakeitimai/2021/KT67-N6_2021.md), 2021-05-13, paskelbta TAR 2022-07-01, i. k. 2022-14281
 Dėl Lietuvos Respublikos įstatymų nuostatų, susijusių su mokesčių teisinio reguliavimo pakeitimais, atitikties Lietuvos Respublikos Konstitucijai
+
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1662](../../pakeitimai/2022/XIV-1662.md), 2022-12-13, paskelbta TAR 2022-12-22, i. k. 2022-26366
+Lietuvos Respublikos teisėkūros pagrindų įstatymo Nr. XI-2220 20 straipsnio pakeitimo įstatymas
