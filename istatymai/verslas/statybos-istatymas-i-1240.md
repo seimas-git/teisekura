@@ -49,6 +49,10 @@ Straipsnio dalies pakeitimai:
 
 7. Darnusis standartas – kaip apibrėžta Reglamente (ES) Nr. 305/2011.
 
+71. Deklaracijos apie statybos užbaigimą tvirtinimas – dalis statinio statybos užbaigimo procedūros, per kurią statinio projekto (jo dalies) ekspertizės rangovas ar statinio (jo dalies) ekspertizės rangovas savo ekspertine išvada pritaria statytojo (užsakovo) parengtai statinio užbaigimo deklaracijai, kuria deklaruojama, kad pastatytas statinys atitinka statinio projektą, normatyvinių statybos techninių dokumentų, normatyvinių statinio saugos ir paskirties dokumentų ir kitų teisės aktų reikalavimus.
+Papildyta straipsnio dalimi:
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
+
 8. Ekonomiškai pagrįsta statinio naudojimo trukmė – laikotarpis, per kurį tikslinga naudoti statinį palaikant jo naudojimo savybes, atitinkančias esminius statinių reikalavimus, atsižvelgiant į visus tarpusavyje susijusius aspektus: statinio projektavimo, statybos, naudojimo ir naudojamo statinio draudimo išlaidas, išlaidas, kurių reikia siekiant išvengti naudojimo sutrikimų; statinio griūties riziką ir pasekmes jo naudojimo laikotarpiu; planuojamą dalinį atnaujinimą; valymo, statinio priežiūros ir remonto išlaidas.
 
 9. Ekspertizės rangovas – Lietuvos Respublikoje įsteigtas ar užsienio valstybės juridinis asmuo, kita užsienio organizacija ar jų padalinys, turintys šio įstatymo nustatytą teisę atlikti statinio projekto ar statinio ekspertizę.
@@ -105,7 +109,9 @@ Straipsnio dalies pakeitimai:
 
 33. Normatyvinis statybos techninis dokumentas – dokumentas, kuriuo nustatomi statinio projektavimo, statybos, statybos užbaigimo, statinio naudojimo, priežiūros ir nugriovimo reikalavimai, taisyklės, bendrieji principai ir charakteristikos. Tai statybos techninis reglamentas, statybos bei statinių naudojimo ir priežiūros taisyklės, standartas, techninis įvertinimas, metodiniai nurodymai, rekomendacija.
 
-34. Paskirtoji įstaiga – įstaiga, Lietuvos Respublikos aplinkos ministerijos (toliau – Aplinkos ministerija) įgaliota atlikti trečiosios šalies užduotis vertinant ir tikrinant statybos produktų eksploatacinių savybių pastovumą.
+34. Paskirtoji įstaiga – Lietuvos Respublikoje įsteigtas juridinis asmuo, Europos Sąjungos valstybės narės, Šveicarijos Konfederacijos arba valstybės, pasirašiusios Europos ekonominės erdvės sutartį, juridinis asmuo ar kita užsienio organizacija, juridinio asmens ar kitos organizacijos padalinys, aplinkos ministro nustatyta tvarka Vyriausybės įgaliotos įstaigos paskirtas atlikti trečiosios šalies užduotis vertinant ir tikrinant statybos produktų eksploatacinių savybių pastovumą.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 
 35. Paslėpti statybos darbai – vėliau atliktais darbais (tarp jų – statybos darbais, kuriais sumontuotos (įrengtos) paslėptos statinio konstrukcijos) paslėptas statybos darbų rezultatas.
 
@@ -122,6 +128,10 @@ Straipsnio dalies pakeitimai:
 41. Patalpa – sienomis ir kitomis atitvaromis apribota statinio erdvė.
 
 42. Pateikimas į rinką – kaip apibrėžta Reglamente (ES) Nr. 305/2011.
+
+421. Pažymos apie statinio statybą be nukrypimų nuo esminių statinio projekto sprendinių tvirtinimas – esant nebaigtai statinio statybai atliekama procedūra, per kurią statinio projekto (jo dalies) ekspertizės rangovas ar statinio (jo dalies) ekspertizės rangovas savo ekspertine išvada pritaria statytojo (užsakovo) parengtai pažymai apie statinio statybą be nukrypimų nuo esminių statinio projekto sprendinių, kuria patvirtinama, kad statomas statinys atitinka statinio projektą, normatyvinių statybos techninių dokumentų, normatyvinių statinio saugos ir paskirties dokumentų ir kitų teisės aktų reikalavimus.
+Papildyta straipsnio dalimi:
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 
 43. Platintojas – kaip apibrėžta Reglamente (ES) Nr. 305/2011.
 
@@ -193,7 +203,9 @@ Straipsnio dalies pakeitimai:
 
 74. Statinio saugos ir paskirties reikalavimų valstybinės priežiūros institucijos – valstybės institucijos, turinčios valdymo įgaliojimus ir vykdančios Lietuvos Respublikos įstatymų ar Vyriausybės nutarimų nustatytą tam tikros srities veiklą ar atliekančios statybos darbų, kuriais įgyvendinami statinio saugos ir paskirties reikalavimai, valstybinę priežiūrą.
 
-75. Statinio statybos rangovas (toliau – rangovas) – Lietuvos Respublikos ar užsienio valstybės fizinis asmuo, juridinis asmuo ar kita užsienio organizacija ar jų padalinys, turintys šio įstatymo nustatytą teisę užsiimti statyba ir vykdantys statybą rangos sutarties pagrindu.
+75. Statinio statybos rangovas (toliau – rangovas) – Lietuvos Respublikos ar užsienio valstybės fizinis asmuo, juridinis asmuo ar kita užsienio organizacija arba jų padalinys, turintys šio įstatymo nustatytą teisę užsiimti statyba ir vykdantys statybą rangos sutarties pagrindu. Statybos rangos sutartis nesudaroma, kai statytojas (užsakovas) kartu yra ir statybos rangovas.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 
 76. Statinio statybos techninė priežiūra – statytojo (užsakovo) organizuojama statinio statybos priežiūra, kurios tikslas – kontroliuoti, ar statinys statomas pagal statinio projektą, statybos rangos sutarties sąlygas, taip pat normatyvinių statybos techninių dokumentų, normatyvinių statinio saugos ir paskirties dokumentų ir kitų teisės aktų reikalavimus.
 
@@ -215,7 +227,9 @@ Straipsnio dalies pakeitimai:
 
 85. Statyba – veikla, kurios tikslas – pastatyti (sumontuoti, nutiesti) naują, rekonstruoti, suremontuoti ar nugriauti esamą statinį. Ši sąvoka taip pat apima kultūros paveldo statinių tvarkomuosius statybos darbus ar statinių statybą kultūros paveldo objektų teritorijose.
 
-86. Statyba ūkio būdu – statybos organizavimo būdas, kai statybos darbai atliekami ir statinys sukuriamas statytojo rizika, nesudarius statybos rangos sutarties, naudojant tik statytojo darbo jėgą.
+86. Statyba ūkio būdu – fizinio asmens pagal šio įstatymo reikalavimus pasirinktas statybos organizavimo būdas, kai statybos darbai atliekami ir statinys sukuriamas statytojo (užsakovo) rizika, nesudarius statybos rangos sutarties, naudojant tik statytojo (užsakovo) darbo jėgą.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 
 87. Statybą leidžiantis dokumentas – dokumentas, kuriuo kompetentinga institucija suteikia statytojui (užsakovui) teisę įgyvendinti statinio projektą.
 
@@ -303,7 +317,9 @@ Straipsnio dalies pakeitimai:
 
 2. Reglamente (ES) Nr. 305/2011 nustatyti esminiai statinių reikalavimai (vienas, keli ar visi) išsamiai apibrėžiami ir statinio techniniai parametrai pagal statinių ar statybos produktų charakteristikų lygius ir klases nustatomi pagal Vyriausybės nustatytą kompetenciją Vyriausybės įgaliotų institucijų teisės aktuose.
 
-3. Statinių klasifikavimą pagal jų naudojimo paskirtį, naujų nekilnojamojo turto kadastro objektų formavimo (kaip atskirus nekilnojamojo turto objektus suformuojant patalpas statinyje, statinius ir (ar) patalpas padalijant, atidalijant, sujungiant, perdalijant) tvarką nustato Vyriausybės įgaliota institucija.
+3. Statinių klasifikavimą pagal jų naudojimo paskirtį pagal jai būdingus funkcinius, inžinerinius, socialinius, turtinių vienetų kiekio, užimamo sklypo ir kitus požymius, naujų nekilnojamojo turto kadastro objektų formavimo (kaip atskirus nekilnojamojo turto objektus suformuojant patalpas statinyje, statinius ir (ar) patalpas padalijant, atidalijant, sujungiant, perdalijant) tvarką nustato Vyriausybės įgaliota institucija.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 
 5 straipsnis. Esminiai statinio architektūros reikalavimai
 
@@ -408,9 +424,10 @@ Straipsnio punkto pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-340](../../pakeitimai/2021/XIV-340.md), 2021-05-20, paskelbta TAR 2021-06-04, i. k. 2021-12948
 
-8. Teisę rengti ir išduoti nacionalinius techninius įvertinimus turi aplinkos ministro nustatyta tvarka paskirtos techninio vertinimo įstaigos, kurios yra Lietuvos Respublikoje įsteigti juridiniai asmenys, atitinkantys aplinkos ministro nustatytus nepriklausomumo, nešališkumo, darbuotojų kompetencijos, bendros administracinės tvarkos, turėtinų priemonių ir įrenginių, būtinų statybos produktų eksploatacinėms savybėms tose produktų srityse, kurioms paskirta įstaiga, vertinti, reikalavimus.
+8. Teisę rengti ir išduoti nacionalinius techninius įvertinimus turi aplinkos ministro nustatyta tvarka paskirtos techninio vertinimo įstaigos, kurios yra Lietuvos Respublikoje įsteigti juridiniai asmenys, Europos Sąjungos valstybės narės, Šveicarijos Konfederacijos arba valstybės, pasirašiusios Europos ekonominės erdvės sutartį, juridinis asmuo ar kita užsienio organizacija, juridinio asmens ar kitos organizacijos padaliniai, atitinkantys aplinkos ministro nustatytus nepriklausomumo, nešališkumo, darbuotojų kompetencijos, bendros administracinės tvarkos, turėtinų priemonių ir įrenginių, būtinų statybos produktų eksploatacinėms savybėms tose produktų srityse, kurioms paskirta įstaiga, vertinti, reikalavimus.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-340](../../pakeitimai/2021/XIV-340.md), 2021-05-20, paskelbta TAR 2021-06-04, i. k. 2021-12948
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 
 9 straipsnis. Tarptautinių, Europos organizacijų ir užsienio valstybių normatyvinių statybos techninių dokumentų taikymas
 
@@ -443,7 +460,6 @@ Straipsnio dalies pakeitimai:
 111 straipsnis. Statybos sektoriaus pažangos ir plėtros politiką įgyvendinanti įstaiga
 
 1. Statybos sektoriaus pažangos ir plėtros politiką pagal šiame įstatyme nustatytą kompetenciją įgyvendina Vyriausybės įgaliota įstaiga.
-TAR pastaba. 11-1 straipsnio 1 dalis įsigalioja 2023-05-01.
 
 2.  Vyriausybės įgaliota įstaiga atlieka šias funkcijas:
 
@@ -456,7 +472,6 @@ TAR pastaba. 11-1 straipsnio 1 dalis įsigalioja 2023-05-01.
 4) atlieka statinių statybos techninės veiklos pagrindinių sričių vadovų (išskyrus architektus), įrašytų į teismo ekspertų sąrašą ir teikiančių teismo ekspertizės paslaugas, kvalifikacijos, kurios pagrindu asmuo įrašytas į teismo ekspertų sąrašą, patikrinimą;
 
 5) pripažįsta užsienyje įgytas statybos inžinieriaus profesines kvalifikacijas aplinkos ministro nustatyta tvarka;
-TAR pastaba. 11-1 straipsnio 2 dalies 5 punktas įsigalioja 2023-05-01.
 
 6) kuria, tvarko, plėtoja priemones ir (ar) paslaugas, reikalingas statybos sektoriui skaitmeninti, statinio informacinio modeliavimo metodų taikymo plėtrai, jų naudai vertinti ir stebėti;
 
@@ -467,10 +482,8 @@ TAR pastaba. 11-1 straipsnio 2 dalies 5 punktas įsigalioja 2023-05-01.
 9)  atlieka tyrimus, reikalingus visuomenei aktualiems sektoriaus pažangos ir plėtros politikos formavimo ir įgyvendinimo sprendimams pagrįsti ir priimti;
 
 10) aplinkos ministro nustatyta tvarka skiria paskirtąsias įstaigas, sustabdo jų paskyrimo galiojimą, panaikina paskyrimo galiojimo sustabdymą ir paskyrimą;
-TAR pastaba. 11-1 straipsnio 2 dalies 10 punktas įsigalioja 2023-05-01.
 
 11) aplinkos ministro nustatyta tvarka vertina ir stebi techninio vertinimo įstaigų veiklą, skiria techninio vertinimo įstaigas, sustabdo jų paskyrimo galiojimą, panaikina paskyrimo galiojimo sustabdymą ir paskyrimą;
-TAR pastaba. 11-1 straipsnio 2 dalies 11 punktas įsigalioja 2023-05-01.
 
 12) atlieka šiame ir kituose įstatymuose jai pavestas funkcijas.
 
@@ -509,7 +522,9 @@ Straipsnio dalies pakeitimai:
 
 1) turėti šio įstatymo 2 straipsnio 1 arba 92 dalyje nurodytą išsilavinimą;
 
-2) turėti profesinės patirties atitinkamoje veiklos srityje, kai darbo trukmė skaičiuojama pradedant nuo šio įstatymo 2 straipsnio 1 arba 92 dalyje nurodyto išsilavinimo įgijimo dienos: ypatingojo statinio projekto vadovo, ypatingojo statinio projekto vykdymo priežiūros vadovo, ypatingojo statinio statybos techninės priežiūros vadovo, statinio projekto ekspertizės vadovo, statinio projekto dalies ekspertizės vadovo, statinio ekspertizės vadovo ar statinio dalies ekspertizės vadovo – 5 metai; ypatingojo statinio projekto dalies vadovo, ypatingojo statinio projekto dalies vykdymo priežiūros vadovo, ypatingojo statinio statybos vadovo, ypatingojo statinio specialiųjų statybos darbų vadovo, ypatingojo statinio specialiųjų statybos darbų techninės priežiūros vadovo – 3 metai; neypatingojo statinio statybos techninės veiklos pagrindinių sričių vadovo – 2 metai profesinės patirties atitinkamoje statybos techninės veiklos srityje.
+2) turėti profesinės patirties atitinkamoje veiklos srityje, kai darbo trukmė skaičiuojama pradedant nuo šio įstatymo 2 straipsnio 1 arba 92 dalyje nurodyto išsilavinimo įgijimo dienos: ypatingojo statinio projekto vadovo, ypatingojo statinio projekto vykdymo priežiūros vadovo, ypatingojo statinio statybos techninės priežiūros vadovo, statinio projekto ekspertizės vadovo, statinio projekto dalies ekspertizės vadovo, statinio ekspertizės vadovo ar statinio dalies ekspertizės vadovo – 5 metai; ypatingojo statinio projekto dalies vadovo, ypatingojo statinio projekto dalies vykdymo priežiūros vadovo, ypatingojo statinio statybos vadovo, ypatingojo statinio specialiųjų statybos darbų vadovo, ypatingojo statinio specialiųjų statybos darbų techninės priežiūros vadovo – 3 metai; neypatingojo statinio statybos techninės veiklos pagrindinių sričių vadovo – 2 metai profesinės patirties atitinkamoje statybos techninės veiklos srityje; darbo patirties valstybės ir savivaldybių institucijose vykdant veiklą architektūros, statybos ir (ar) statybos valstybinės priežiūros srityse, jeigu pagal einamas pareigas jis tiesiogiai dalyvavo išduodant, rengiant, derinant ar tvirtinant tam tikrus statinio projektavimo ar statybos sričių dokumentus (projektinius pasiūlymus, specialiuosius architektūros reikalavimus, specialiuosius reikalavimus, statybą leidžiančius dokumentus, statybos užbaigimo aktus, deklaracijas apie statybos užbaigimą), rengiant normatyvinius statybos techninius ar normatyvinius statinio saugos ir paskirties dokumentus, rengiant architektus ar statybos inžinierius studijų ir mokslo įstaigoje, turint mokslo laipsnį ar pedagoginį vardą. Kai šie asmenys siekia eiti ypatingojo ir neypatingojo statinio statybos techninės veiklos pagrindinių sričių vadovų pareigas, išskyrus statinio projekto ekspertizės, statinio projekto dalies ekspertizės, statinio ekspertizės ar statinio dalies ekspertizės vadovų pareigas, darbo patirties valstybės ir savivaldybių institucijose trukmė skaičiuojama kaip ir profesinės patirties trukmė.
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 
 6. Fizinis asmuo, pageidaujantis gauti vienos ar kelių statybos techninės veiklos pagrindinių sričių vadovo kvalifikacijos atestatą, turi atitikti šio straipsnio 5 dalyje nustatytus minimalius kvalifikacinius reikalavimus, pateikti aplinkos ministro nustatytos formos prašymą ir būtinus dokumentus atestavimą atliekančiai organizacijai.
 
@@ -529,7 +544,9 @@ Straipsnio dalies pakeitimai:
 
 14. Atestavimą atliekanti organizacija, atsižvelgdama į pažeidimo pobūdį, pasekmes, aplinkybes, kuriomis padarytas pažeidimas, išskyrus šios dalies 3 punktą, sustabdo kvalifikacijos atestato ir (ar) teisės pripažinimo dokumento galiojimą 6 mėnesiams ir nustato jo turėtojui terminą pažeidimams, dėl kurių sustabdomas kvalifikacijos atestato ir (ar) teisės pripažinimo dokumento galiojimas, pašalinti šiais atvejais:
 
-1) kai asmuo, vadovaudamas statybos techninės veiklos pagrindinėms sritims, pažeidė šio įstatymo, normatyvinių statybos techninių dokumentų, normatyvinių statinio saugos ir paskirties dokumentų ir kitų teisės aktų reikalavimus, nesusijusius su esminių statinio projekto sprendinių reikalavimais arba esminiais statinių reikalavimais ar susijusius su esminių statinio projekto sprendinių reikalavimais arba esminiais statinių reikalavimais, tačiau dėl to neatsirado ar negalėjo atsirast žala;
+1) kai asmuo, vadovaudamas statybos techninės veiklos pagrindinėms sritims, vykdydamas teismo eksperto veiklą arba tvirtindamas pažymą  apie  statinio statybą be nukrypimų nuo esminių statinio projekto sprendinių arba deklaraciją apie statybos užbaigimą, pažeidė šio įstatymo, normatyvinių statybos techninių dokumentų, normatyvinių statinio saugos ir paskirties dokumentų ir kitų teisės aktų reikalavimus, nesusijusius su esminių statinio projekto sprendinių reikalavimais arba esminiais statinių reikalavimais ar susijusius su esminių statinio projekto sprendinių reikalavimais arba esminiais statinių reikalavimais, tačiau dėl to neatsirado ar negalėjo atsirasti žala;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 
 2) kai asmuo netobulino kvalifikacijos pagal šio straipsnio 12 dalyje nustatytus reikalavimus ir po atestavimą atliekančios organizacijos įspėjimo per 2 mėnesius nepateikė kvalifikacijos tobulinimą įrodančių dokumentų;
 
@@ -592,9 +609,11 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-383](../../pakeitimai/2021/XIV-383.md), 2021-06-10, paskelbta TAR 2021-06-17, i. k. 2021-13827
 
-24. Viešoji įstaiga Statybos sektoriaus vystymo agentūra aplinkos ministro nustatyta tvarka šviečia, konsultuoja fizinius ir juridinius asmenis ir nagrinėja prašymus, skundus statinių statybos techninės veiklos pagrindinių sričių vadovų kvalifikacinių reikalavimų, kvalifikacijos atestatų ir kilmės valstybėje turimos teisės pripažinimo dokumentų išdavimo, keitimo, galiojimo sustabdymo, galiojimo sustabdymo panaikinimo ir galiojimo panaikinimo klausimais, atlieka šių vadovų atitikties kvalifikaciniams reikalavimams stebėseną.
+24. Vyriausybės įgaliota įstaiga aplinkos ministro nustatyta tvarka šviečia, konsultuoja fizinius ir juridinius asmenis ir nagrinėja prašymus, skundus statinių statybos techninės veiklos pagrindinių sričių vadovų kvalifikacinių reikalavimų, kvalifikacijos atestatų ir kilmės valstybėje turimos teisės pripažinimo dokumentų išdavimo, keitimo, galiojimo sustabdymo, galiojimo sustabdymo panaikinimo ir galiojimo panaikinimo klausimais, atlieka šių vadovų atitikties kvalifikaciniams reikalavimams stebėseną.
 Papildyta straipsnio dalimi:
 [Nr. XIV-383](../../pakeitimai/2021/XIV-383.md), 2021-06-10, paskelbta TAR 2021-06-17, i. k. 2021-13827
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 
 KETVIRTASIS SKIRSNIS
 STATYBOS DALYVIAI, JŲ PAREIGOS IR TEISĖS.
@@ -656,13 +675,19 @@ Straipsnio punkto pakeitimai:
 
 14) nepradėti statybos, kol apie statybos pradžią nepateikta informacija šios dalies 12 punkte nustatyta tvarka;
 
-15) kai statinio statybai nereikia statybą leidžiančio dokumento, iki statybos pradžios dėl statinio statybos kitų statinių apsaugos zonose arba kitose teritorijose, kuriose taikomi teisės aktuose nustatyti norminiai atstumai iki kitų statinių ar kitokie teisės aktuose nustatyti statinių statybos ribojimai dėl kitų (esamų) statinių, gauti tų statinių savininkų arba statinių valdytojų, naudotojų sutikimus, kai jie įgalioti tokius sutikimus suteikti. Kai pastato (patalpos, patalpų) ar kito statinio paskirties keitimui nėra reikalingas statybą leidžiantis dokumentas ir atliekami statinio paprastojo remonto darbai arba neatliekami jokie statybos darbai, tokius sutikimus privaloma gauti iki pastato (patalpos, patalpų) ar kito statinio paskirties pakeitimo.
+15) kai statinio statybai nereikia statybą leidžiančio dokumento, iki statybos pradžios dėl statinio statybos kitų statinių apsaugos zonose arba kitose teritorijose, kuriose taikomi teisės aktuose nustatyti norminiai atstumai iki kitų statinių ar kitokie teisės aktuose nustatyti statinių statybos ribojimai dėl kitų (esamų) statinių, gauti tų statinių savininkų arba statinių valdytojų, naudotojų sutikimus, kai jie įgalioti tokius sutikimus suteikti. Kai pastato (patalpos, patalpų) ar kito statinio paskirties keitimui nėra reikalingas statybą leidžiantis dokumentas ir atliekami statinio paprastojo remonto darbai arba neatliekami jokie statybos darbai, tokius sutikimus privaloma gauti iki pastato (patalpos, patalpų) ar kito statinio paskirties pakeitimo;
+
+16) šio įstatymo 34 straipsnio 4 ir 41 dalyse nustatytais atvejais užsakyti statinio ekspertizę.
+Papildyta straipsnio punktu:
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 
 2. Statytojas (užsakovas) turi teisę:
 
 1) pasirinkti statinio projektavimo organizavimo būdą – statinio projektavimą pavesti statinio projektuotojui pagal su juo sudarytą statinio projektavimo darbų rangos sutartį arba statinio projektavimo organizavimą pavesti statinio projektavimo valdytojui pagal pavedimo sutartį, arba pasirinkti kitus statinio projektavimo organizavimo būdus, kurie neprieštarautų Lietuvos Respublikos įstatymams ir kitiems teisės aktams; paskirti statinio projekto vadovą ar pavesti tai atlikti statinio projektuotojui;
 
-2) pasirinkti statybos organizavimo būdą: rangos, ūkio ar mišrų (dalį darbų atliekant rangos, dalį – ūkio būdu), statinio statybos valdymo ar kitus būdus, kurie neprieštarautų Lietuvos Respublikos įstatymams ir kitiems teisės aktams;
+2) pasirinkti statybos organizavimo būdą: rangos, ūkio ar mišrų (dalį darbų atliekant rangos, dalį – ūkio būdu), kuris neprieštarautų šiam įstatymui ir jo įgyvendinamiesiems teisės aktams. Ūkio ar mišrų statybos organizavimo būdą turi teisę pasirinkti fiziniai asmenys, atliekantys statinių paprastąjį remontą, fiziniai asmenys, statantys naują, rekonstruojantys, remontuojantys ar griaunantys vieną vieno buto iki 300 m2 statinio projekte nurodyto statinio bendrojo ploto gyvenamąjį namą ar nesudėtingąjį statinį ir jų priklausinius viename žemės sklype;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 
 3) pasirinkti statinio projektuotojus, statinio projektavimo valdytojus, rangovus, statinio statybos valdytojus ir statybos produktų gamintojus, importuotojus, platintojus savo nuožiūra ar konkurso tvarka (jeigu teisės aktuose nenumatyta kitaip), o statinio projektavimo ir statybos darbams, kurių pirkimas yra privalomas, – Lietuvos Respublikos viešųjų pirkimų įstatymo, Lietuvos Respublikos pirkimų, atliekamų vandentvarkos, energetikos, transporto ar pašto paslaugų srities perkančiųjų subjektų, įstatymo arba Viešųjų pirkimų, atliekamų gynybos ir saugumo srityje, įstatymo nustatyta tvarka.
 Straipsnio punkto pakeitimai:
@@ -782,7 +807,9 @@ Straipsnio punkto pakeitimai:
 
 4) patikrinti, ar pateiktas ekspertizei statinio projektas yra nustatytos sudėties, ar pridėti statinio projekto rengimo dokumentai ir dalinių statinio projekto ekspertizių aktai (kai dalines statinio projekto ekspertizes atlieka ne pats ekspertizės rangovas), specialiųjų statinio projektų ekspertizių aktai;
 
-5) paskirstyti statinio projekto dalis dalinių statinio projekto ekspertizių vadovams, kad jie patikrintų statinio projekto dalių komplektiškumą, atitiktį Lietuvos Respublikos įstatymų, kitų teisės aktų, normatyvinių statybos techninių dokumentų ir normatyvinių statinio saugos ir paskirties dokumentų nuostatoms;
+5) paskirstyti statinio projekto dalis dalinių statinio projekto ekspertizių vadovams, kad jie patikrintų statinio projekto dalių komplektiškumą, atitiktį Lietuvos Respublikos įstatymų, kitų teisės aktų, normatyvinių statybos techninių dokumentų ir normatyvinių statinio saugos ir paskirties dokumentų nuostatoms;  kai statinio projekto (jo dalies) ekspertizės rangovas turi  patvirtinti pažymą apie statinio statybą be nukrypimų nuo esminių statinio projekto sprendinių arba deklaraciją apie statybos užbaigimą, – paskirti statinio projekto (jo dalies) ekspertizės vadovą Lietuvos Respublikos statybos leidimų ir statybos valstybinės priežiūros informacinėje sistemoje „Infostatyba“ patvirtinti šią pažymą arba deklaraciją. Statinio projekto (jo dalies) ekspertizės rangovas ar statinio projekto (jo dalies) ekspertizės vadovas privalo nusišalinti nuo pažymos apie  statinio statybą be nukrypimų nuo esminių statinio projekto sprendinių arba deklaracijos apie statybos užbaigimą tvirtinimo, jeigu jį sieja artimų asmenų, kurie suprantami taip, kaip apibrėžiami Lietuvos Respublikos viešųjų ir privačių interesų derinimo įstatyme, ryšiai su statytoju (užsakovu), kai statytojas (užsakovas) yra fizinis asmuo, arba su statytojo (užsakovo) vadovu ar dalininku, kai statytojas (užsakovas) yra juridinis asmuo. Statinio projekto (jo dalies) ekspertizės vadovui nusišalinus nuo pažymos apie  statinio statybą be nukrypimų nuo esminių statinio projekto sprendinių arba  deklaracijos apie statybos užbaigimą tvirtinimo, statinio projekto (jo dalies) ekspertizės  rangovas turi paskirti kitą statinio projekto (jo dalies) ekspertizės vadovą. Jeigu to padaryti negalima, statinio projekto (jo dalies) ekspertizės rangovas privalo informuoti apie tai statytoją (užsakovą);
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 
 6) statytojo (užsakovo) ar statinio projektavimo valdytojo, statinio projekto vadovo ar statinio projekto dalių vadovų pageidavimu organizuoti pasitarimą ir jo metu supažindinti statytoją (užsakovą) ar statinio projektavimo valdytoją, statinio projekto vadovą ar statinio projekto dalių vadovus su ekspertizės privalomomis pastabomis (nurodymais), jas aptarti prieš pasirašant statinio projekto ekspertizės aktą (aptarimo eiga ir rezultatai protokoluojami);
 
@@ -796,9 +823,10 @@ Straipsnio punkto pakeitimai:
 
 1) atlikti statinio ekspertizę pagal ją inicijavusio viešojo administravimo subjekto (ar kito asmens) parengtą užduotį aplinkos ministro nustatyta tvarka;
 
-2) Lietuvos Respublikos įstatymų ir kitų teisės aktų nustatyta tvarka paskirti statinio (dalies) ekspertizės vadovą (vadovus), o kai statinio (dalies) ekspertizės rangovas turi patvirtinti pažymą apie statinio statybą be nukrypimų nuo esminių statinio projekto sprendinių arba deklaraciją apie statybos užbaigimą, įgalioti statinio (dalies) ekspertizės vadovą (vadovus) Lietuvos Respublikos statybos leidimų ir statybos valstybinės priežiūros informacinėje sistemoje „Infostatyba“ patvirtinti pažymą apie statinio statybą be nukrypimų nuo esminių statinio projekto sprendinių arba deklaraciją apie statybos užbaigimą;
+2) šio įstatymo ir jo įgyvendinamųjų teisės aktų nustatyta tvarka paskirti statinio (jo dalies) ekspertizės vadovą (vadovus); kai statinio (jo dalies) ekspertizės rangovas turi patvirtinti pažymą apie statinio statybą be nukrypimų nuo esminių statinio projekto sprendinių arba deklaraciją apie statybos užbaigimą, paskirti statinio (jo dalies) ekspertizės vadovą (vadovus) Lietuvos Respublikos statybos leidimų ir statybos valstybinės priežiūros informacinėje sistemoje „Infostatyba“ patvirtinti pažymą apie statinio statybą be nukrypimų nuo esminių statinio projekto sprendinių arba deklaraciją apie statybos užbaigimą. Statinio (jo dalies) ekspertizės rangovas ar statinio (jo dalies) ekspertizės vadovas privalo nusišalinti nuo pažymos apie statinio statybą be nukrypimų nuo esminių statinio projekto sprendinių arba deklaracijos apie statybos užbaigimą tvirtinimo, jeigu jį sieja artimų asmenų, kurie suprantami taip, kaip apibrėžiami Viešųjų ir privačių interesų derinimo įstatyme, ryšiai su statytoju (užsakovu), kai statytojas (užsakovas) yra fizinis asmuo, arba su statytojo (užsakovo) vadovu ar dalininku, kai statytojas (užsakovas) yra juridinis asmuo;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-703](../../pakeitimai/2021/XIV-383.md), 2021-11-23, paskelbta TAR 2021-12-03, i. k. 2021-25132
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 
 3) pasirašyti statinio ekspertizės aktą (privalomi įmonės vadovo ar jo įgalioto kito įmonės darbuotojo ir statinio ekspertizės vadovo parašai), prisiimdamas atsakomybę, kad statinio ekspertizės aktas atitinka Lietuvos Respublikos įstatymų, kitų teisės aktų, normatyvinių statybos techninių dokumentų ir normatyvinių statinio saugos ir paskirties dokumentų nuostatas;
 
@@ -810,7 +838,11 @@ Straipsnio punkto pakeitimai:
 
 7) pateikti statinio ekspertizės aktą viešojo administravimo subjektui ar kitam asmeniui, inicijavusiam statinio ekspertizę;
 
-8) išnagrinėti viešojo administravimo subjekto ar kito asmens, inicijavusio statinio ekspertizę, prieštaravimus dėl statinio ekspertizės akto, gautus po statinio ekspertizės akto pateikimo jiems, ir atsakyti jiems raštu.
+8) išnagrinėti viešojo administravimo subjekto ar kito asmens, inicijavusio statinio ekspertizę, prieštaravimus dėl statinio ekspertizės akto, gautus po statinio ekspertizės akto pateikimo jiems, ir atsakyti jiems raštu;
+
+9) kai statinio projekto ar statinio ekspertizė atliekama pakartotinai, išnagrinėti pirminę ekspertizę atlikusio ekspertizės rangovo Lietuvos Respublikos statybos leidimų ir statybos valstybinės priežiūros informacinėje sistemoje „Infostatyba“ pateiktas pastabas ir į jas atsižvelgti arba atmesti, nurodant argumentus.
+Papildyta straipsnio punktu:
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 
 7. Statinio projekto ar statinio ekspertizės rangovas turi teisę:
 
@@ -820,15 +852,22 @@ Straipsnio punkto pakeitimai:
 
 3) užsakyti dalines statinio projekto ekspertizes atlikti subrangovams, sudarydamas su jais projekto (statinio) ekspertizės subrangos sutartis. Statinio projekto ar statinio ekspertizės rangovas (subrangovas) turi teisę sudaryti sutartį statinio projekto ar statinio ekspertizei atlikti statinių projektų ar statinių, nurodytų statinio projekto ar statinio ekspertizės rangovo kvalifikacijos atestate ar kilmės valstybėje turimos teisės pripažinimo dokumente.
 
-8. Statinio projekto ar statinio ekspertizės rangovas (subrangovas) neturi teisės atlikti:
+8. Statinio projekto ar statinio ekspertizės rangovas (subrangovas) neturi teisės:
 
-1) jo ar jo subrangovų parengto statinio projekto ar jo dalių ekspertizės;
+1) atlikti jo ar jo subrangovų parengto statinio projekto ar jo dalių ekspertizės;
 
-2) statinio, pastatyto ar statomo pagal jo ar jo subrangovų parengtą statinio projektą, ekspertizės;
+2) atlikti statinio, pastatyto ar statomo pagal jo ar jo subrangovų parengtą statinio projektą, ekspertizės;
 
-3) statinio, kurio statybos rangovas (subrangovas) jis yra (buvo), ekspertizės;
+3) atlikti statinio, kurio statybos rangovas (subrangovas) jis yra (buvo), ekspertizės;
 
-4) statinio, kurio savininkas (naudotojas) jis yra (buvo), ekspertizės.
+4) atlikti statinio, kurio savininkas (naudotojas) jis yra (buvo), ekspertizės;
+
+5) atlikti statinio, kurio statytojas (užsakovas) yra jis, jo vadovas ar jo dalininkai, ekspertizės;
+
+6) tvirtinti statinio, kurio statytojas (užsakovas) yra jis, jo vadovas ar jo dalininkai,  pažymos  apie  šio statinio statybą be nukrypimų nuo esminių statinio projekto sprendinių arba  deklaracijos apie šio statinio statybos užbaigimą.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 
 9. Statinio projekto ir statinio ekspertizės rangovas turi ir kitų teisių ir pareigų, numatytų Lietuvos Respublikos civiliniame kodekse, kituose Lietuvos Respublikos įstatymuose ir rangos sutartyse.
 
@@ -909,7 +948,9 @@ Straipsnio dalies pakeitimai:
 
 3) atlikti kitų statybos dalyvių funkcijas, išskyrus paties statomo statinio statybos techninę priežiūrą ir šio statinio projekto bei šio statinio ekspertizę.
 
-9. Jeigu statytojas (užsakovas) vykdo statybą ūkio būdu, jis turi šio įstatymo nustatytas statytojo (užsakovo) ir rangovo pareigas, išskyrus pareigą paskirti (pasamdyti) statinio statybos vadovą, jeigu jis yra fizinis asmuo, kuris pagal šio įstatymo reikalavimus turi teisę vadovauti statybai.
+9. Jeigu statytojas (užsakovas) vykdo statybą ūkio būdu, jis turi šio įstatymo nustatytas statytojo (užsakovo) ir rangovo pareigas, išskyrus pareigą paskirti (pasamdyti) statinio statybos vadovą, jeigu statytojas (užsakovas) yra fizinis asmuo. Kai statytojas (užsakovas) yra fizinis asmuo ir vykdo statybą ūkio būdu, jo, kaip statytojo (užsakovo), darbo jėga laikytina jo ir jo artimų asmenų, kurie suprantami taip, kaip apibrėžiami Viešųjų ir privačių interesų derinimo įstatyme, darbo jėga.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 
 10. Rangovas turi ir kitų teisių bei pareigų, numatytų Lietuvos Respublikos civiliniame kodekse ir kituose Lietuvos Respublikos įstatymuose.
 
@@ -1033,7 +1074,9 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-340](../../pakeitimai/2021/XIV-340.md), 2021-05-20, paskelbta TAR 2021-06-04, i. k. 2021-12948
 
-1) kai nustatoma, kad asmuo, vykdydamas kvalifikacijos atestate ir (ar) teisės pripažinimo dokumente nurodytą veiklą, pažeidė normatyvinių statybos techninių dokumentų, normatyvinių statinio saugos ir paskirties dokumentų reikalavimus, kurie nesusiję su esminių statinio projekto sprendinių reikalavimais arba esminiais statinių reikalavimais, tačiau dėl to neatsirado ar negalėjo atsirasti žala;
+1) kai nustatoma, kad asmuo, vykdydamas kvalifikacijos atestate ir (ar) teisės pripažinimo dokumente nurodytą veiklą arba tvirtindamas pažymą apie statinio statybą be nukrypimų nuo esminių statinio projekto sprendinių arba deklaraciją apie statybos užbaigimą, pažeidė normatyvinių statybos techninių dokumentų, normatyvinių statinio saugos ir paskirties dokumentų reikalavimus, kurie nesusiję su esminių statinio projekto sprendinių reikalavimais arba esminiais statinių reikalavimais, tačiau dėl to neatsirado ar negalėjo atsirasti žala;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 
 2) už statybos defektų, paaiškėjusių statinio garantiniu laikotarpiu, nepašalinimą po atestavimą atliekančios organizacijos įspėjimo per ne ilgesnį kaip 3 mėnesių terminą (ypatingojo statinio statybos rangovo atveju);
 
@@ -1051,7 +1094,9 @@ Straipsnio dalies pakeitimai:
 
 7. Atestavimą atliekanti organizacija panaikina kvalifikacijos atestato ir (ar) teisės pripažinimo dokumento galiojimą šiais atvejais:
 
-1) už Lietuvos Respublikos įstatymų, normatyvinių statybos techninių dokumentų, normatyvinių statinio saugos ir paskirties dokumentų reikalavimų šiurkščius pažeidimus. Šiurkščiais pažeidimais laikomi Lietuvos Respublikos įstatymų, kitų teisės aktų pažeidimai, susiję su esminių statinio projekto sprendinių reikalavimais arba esminiais statinių reikalavimais, dėl kurių įvyko nelaimingas atsitikimas, atsirado ar galėjo atsirasti žala;
+1) už Lietuvos Respublikos įstatymų, normatyvinių statybos techninių dokumentų, normatyvinių statinio saugos ir paskirties dokumentų reikalavimų šiurkščius pažeidimus vykdant kvalifikacijos atestate ir (ar) teisės pripažinimo dokumente nurodytą veiklą arba tvirtinant pažymą apie  statinio statybą be nukrypimų nuo esminių statinio projekto sprendinių arba deklaraciją apie statybos užbaigimą. Šiurkščiais pažeidimais laikomi Lietuvos Respublikos įstatymų, kitų teisės aktų pažeidimai, susiję su esminių statinio projekto sprendinių reikalavimais arba esminiais statinių reikalavimais, dėl kurių įvyko nelaimingas atsitikimas, atsirado ar galėjo atsirasti žala;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 
 2) kai paaiškėja, kad buvo pateikti suklastoti, melagingi duomenys kvalifikacijos atestatui gauti;
 
@@ -1283,7 +1328,9 @@ STATYBĄ LEIDŽIANTYS DOKUMENTAI. STATYBOS UŽBAIGIMAS
 
 5) leidimas atlikti statinio paprastąjį remontą – branduolinės energetikos objekto statinių paprastajam remontui; kultūros paveldo statinio paprastajam remontui, kai keičiama statinio išvaizda, išskyrus atvejus, kai būtina skubiai sutvarkyti stichinės nelaimės sukeltus padarinius; įrengiant, pertvarkant, išmontuojant pastato dujų, šildymo ar elektros bendrąsias inžinerines sistemas (išskyrus vienbutį gyvenamąjį namą ir pagalbinio ūkio paskirties statinį, nesudėtingąjį statinį); aplinkos ministro nustatytais atvejais statinio paprastajam remontui mieste, konservacinės apsaugos prioriteto ar kompleksinėje saugomoje teritorijoje, kultūros ir aplinkos ministrų nustatytais atvejais kultūros paveldo objekto teritorijoje, kultūros paveldo vietovėje ar kitoje teritorijoje – kai keičiama pastato išvaizda, išskyrus atvejus, kai būtina skubiai atlikti statybos darbus, reikalingus avarijos grėsmei, jos ar stichinės nelaimės padariniams pašalinti;
 
-6) leidimas pakeisti statinio ar jo dalies paskirtį – keičiant ypatingojo ar neypatingojo pastato (patalpos, patalpų) ar inžinerinio statinio paskirtį (išskyrus krašto apsaugos tikslams skirtose teritorijose esantį ypatingąjį ir neypatingąjį pastatą (patalpą, patalpas) ar inžinerinį statinį), kai atliekami statinio paprastojo remonto darbai arba neatliekami jokie statybos darbai;
+6) leidimas pakeisti statinio ar jo dalies paskirtį – keičiant ypatingojo ar neypatingojo pastato (patalpos, patalpų) ar inžinerinio statinio paskirtį (išskyrus krašto apsaugos tikslams skirtose teritorijose esantį ypatingąjį ir neypatingąjį pastatą (patalpą, patalpas) ar inžinerinį statinį), nesudėtingojo pastato paskirtį į gyvenamosios paskirties, kai atliekami statinio paprastojo remonto darbai arba statybos darbai neatliekami;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 
 7) leidimas nugriauti statinį – ypatingojo ar neypatingojo statinio griovimui, išskyrus atvejus, kai statinys griaunamas vykdant teismo sprendimą ar Valstybinės teritorijų planavimo ir statybos inspekcijos prie Aplinkos ministerijos privalomąjį nurodymą, griaunamas krašto apsaugos tikslams skirtose teritorijose esantis ypatingasis ir neypatingasis statinys arba nedarant fizinės įtakos kitiems savininkams priklausančio turto būklei išardomos (pašalinamos) statinio dalys, likusios po statinio avarijos ar stichinės nelaimės, pašalinamos sunykusio, sugriuvusio statinio likusios dalys, nugriaunamas atskirai stovintis neypatingasis statinys, pastatytas ne anksčiau kaip prieš 50 metų ir nepatenkantis į kultūros paveldo objekto teritoriją ar kultūros paveldo vietovę;
 27 straipsnio 1 dalies 7 punkto redakcija, įsigaliojanti 2027-01-01:
@@ -1380,6 +1427,10 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-340](../../pakeitimai/2021/XIV-340.md), 2021-05-20, paskelbta TAR 2021-06-04, i. k. 2021-12948
 
+91. Jeigu savivaldybės administracija tikrindama statinio projektą nustato, kad gali būti pažeisti esminiai statinio architektūros reikalavimai, nurodyti šio įstatymo 5 straipsnio 1 dalyje, savivaldybės meras ar jo įgaliotas savivaldybės administracijos valstybės tarnautojas gali prašyti regioninės architektūros tarybos, sudaromos Architektūros įstatyme nustatyta tvarka, įvertinti ir pateikti išvadą, ar statinio projektas atitinka šio įstatymo 5 straipsnio 1 dalies reikalavimus. Šiuo atveju regioninės architektūros tarybos išvados parengimas finansuojamas Architektūros įstatyme nustatyta tvarka.
+Papildyta straipsnio dalimi:
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
+
 10. Šio įstatymo 24 straipsnio 1 dalies 4–12 punktuose nurodytų statinio projektų sprendinių atitiktį nustatytiems reikalavimams aplinkos ministro nustatyta tvarka tikrina savivaldybės administracija, kai statybą leidžiantį dokumentą išduoda savivaldybės meras ar jo įgaliotas savivaldybės administracijos valstybės tarnautojas. Savivaldybių administracijos paveldosaugos padaliniai tikrina statinio projektų atitiktį nekilnojamojo kultūros paveldo apsaugą ir tvarkybą reglamentuojantiems teisės aktams, kai tvarkomieji statybos darbai projektuojami savivaldybės tarybos saugomais paskelbtuose kultūros paveldo objektuose, saugomais paskelbtuose kultūros paveldo vietovėse ir jų apsaugos zonose esančiuose statiniuose (išskyrus ten esančius regioninio ir nacionalinio reikšmingumo lygmens kultūros paveldo objektus, valstybės saugomus kultūros paveldo objektus, paminklus). Kultūros paveldo departamentas prie Kultūros ministerijos tikrina statinio projektų atitiktį nekilnojamojo kultūros paveldo apsaugą ir tvarkybą reglamentuojantiems teisės aktams, kai tvarkomieji statybos darbai projektuojami valstybės saugomais paskelbtuose objektuose, jų teritorijose ir apsaugos zonose, regioninio bei nacionalinio reikšmingumo lygmens kultūros paveldo objektuose ir jų teritorijose, valstybės saugomomis paskelbtose kultūros paveldo vietovėse ir jų apsaugos zonose (išskyrus ten esančius savivaldybės tarybos saugomais paskelbtus kultūros paveldo objektus), regioninio bei nacionalinio reikšmingumo lygmens kultūros paveldo vietovėse ir jų apsaugos zonose (išskyrus ten esančius savivaldybės tarybos saugomais paskelbtus kultūros paveldo objektus), kultūriniuose rezervatuose ir draustiniuose, kompleksiniuose (kraštovaizdžio) draustiniuose, istoriniuose nacionaliniuose, istoriniuose regioniniuose parkuose esančiuose statiniuose (išskyrus ten esančius savivaldybės tarybos saugomais paskelbtus kultūros paveldo objektus). Šio įstatymo 24 straipsnio 1 dalies 4 ir 12 punktuose nurodytų statinio projektų sprendinių atitiktį nustatytiems reikalavimams aplinkos ministro nustatyta tvarka tikrina ir Nacionalinis visuomenės sveikatos centras prie Sveikatos apsaugos ministerijos. Šio įstatymo 24 straipsnio 1 dalies 4 ir 9 punktuose nurodytų statinio projektų sprendinių atitiktį nustatytiems reikalavimams pagal kompetenciją tikrina ir Valstybinė energetikos reguliavimo taryba, kai pertvarkoma daugiabučio namo ar jo dalies šildymo ir apsirūpinimo karštu vandeniu bendroji inžinerinė sistema (keičiamas šildymo būdas, atsijungiama nuo (prisijungiama prie) šilumos perdavimo tinklų).
 Straipsnio dalies pakeitimai:
 [Nr. XIII-706](../../pakeitimai/2017/XIII-706.md), 2017-11-07, paskelbta TAR 2017-11-14, i. k. 2017-17968
@@ -1394,6 +1445,10 @@ Straipsnio dalies pakeitimai:
 1) 20 darbo dienų – ypatingojo statinio statybos ir rekonstravimo atveju;
 
 2) 10 darbo dienų – kitais, negu nurodyti šios dalies 1 punkte, atvejais.
+
+121. Šio straipsnio 91 dalyje nurodytu atveju, kai savivaldybės meras ar jo įgaliotas savivaldybės administracijos valstybės tarnautojas kreipiasi į regioninę architektūros tarybą, šio straipsnio 12 dalyje nurodytas savivaldybės administracijai skirtas statinio projekto tikrinimo terminas pratęsiamas 20 darbo dienų. Savivaldybės administracijai skirtas statinio projekto tikrinimo terminas pratęsiamas aplinkos ministro nustatyta tvarka.
+Papildyta straipsnio dalimi:
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 
 13. Šio straipsnio 1 dalies 1–7 punktuose nurodyti statybą leidžiantys dokumentai išduodami savivaldybės administracijos valstybės tarnautojui statybą leidžiančių dokumentų duomenis per 3 darbo dienas praėjus nustatytam statinio projekto patikrinimo terminui registruojant ir šio straipsnio 151 dalyje nurodytus jų duomenis (dokumentus) paskelbiant Lietuvos Respublikos statybos leidimų ir statybos valstybinės priežiūros informacinėje sistemoje „Infostatyba“, jeigu per statinio projektui patikrinti nustatytą terminą negauta statinio projektą turėjusių patikrinti subjektų nepritarimų statinio projektui, arba anksčiau, jeigu gauti visų statinio projektą turėjusių patikrinti subjektų pritarimai statinio projektui. Gavus nepritarimą (nepritarimų) ir (ar) kai valstybinės žemės nuomos sutartyje nėra nuostatų, suteikiančių galimybę valstybinėje žemėje statyti ir (ar) rekonstruoti statinius, ir (ar) nuomininkui nesumokėjus į valstybės biudžetą atlyginimo už teisę statyti valstybinėje žemėje, kai toks mokėjimas privalomas vadovaujantis Žemės įstatymo 91 straipsnio 3, 4 ir 5 dalimis, statybą leidžiantis dokumentas neišduodamas ir statytojas apie tai per 3 darbo dienas praėjus statinio projekto patikrinimo terminui per Lietuvos Respublikos statybos leidimų ir statybos valstybinės priežiūros informacinę sistemą „Infostatyba“ informuojamas nurodant neišdavimo priežastis ir pateikiant nepritarimo (nepritarimų) kopiją (kopijas). Šiame straipsnyje nustatyta tvarka pakartotinai teikto pakeisto pagal pastabas statinio projekto tikrinimo procedūras atlieka institucijos ar subjektai, nepritarę statinio projektui, taip pat institucijos ar subjektai, kurių kompetencija – statinio projekto sprendinių, kuriems įtaką daro pakeisto statinio projekto sprendiniai, patikrinimas; šiuo atveju tikrinimo procedūros atliekamos per 10 darbo dienų, skaičiuojant nuo dienos, kurią Lietuvos Respublikos statybos leidimų ir statybos valstybinės priežiūros informacinėje sistemoje „Infostatyba“ pakartotinis prašymas išduoti statybą leidžiantį dokumentą pažymimas kaip priimtas.
 Straipsnio dalies pakeitimai:
@@ -1436,7 +1491,9 @@ Straipsnio punkto pakeitimai:
 Papildyta straipsnio punktu:
 [Nr. XIV-340](../../pakeitimai/2021/XIV-340.md), 2021-05-20, paskelbta TAR 2021-06-04, i. k. 2021-12948
 
-17. Statytojas (užsakovas) turi teisę kreiptis į Valstybinę teritorijų planavimo ir statybos inspekciją prie Aplinkos ministerijos su prašymu išduoti statybą leidžiantį dokumentą, jeigu jis nesutinka su tuo, kad, visiems statinio projektą tikrinusiems subjektams šiam statinio projektui pritarus, statybą leidžiantį dokumentą atsisakoma išduoti, per 10 darbo dienų nuo atsisakymo išduoti statybą leidžiantį dokumentą gavimo dienos.
+17. Neteko galios nuo 2023-05-01.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 
 18. Savivaldybės meras ar jo įgaliotas išduoti statybą leidžiantį dokumentą savivaldybės administracijos valstybės tarnautojas, nagrinėdamas prašymą dėl statybą leidžiančio dokumento išdavimo, privalo statybos techniniame reglamente nustatyta tvarka patikrinti, ar nėra požymių, kad prašymą pateikęs asmuo siekia gauti statybą leidžiantį dokumentą, įteisinantį jau atliktus savavališkus statybos darbus, dėl kurių nėra surašytas savavališkos statybos aktas. Nustatęs tokius požymius, jis privalo sustabdyti statybą leidžiančio dokumento išdavimo procedūras ir informuoti apie tai Valstybinę teritorijų planavimo ir statybos inspekciją prie Aplinkos ministerijos ir prašymą pateikusį asmenį. Gavusi šioje dalyje nurodytą informaciją, Valstybinė teritorijų planavimo ir statybos inspekcija prie Aplinkos ministerijos per 20 darbo dienų nuo statybą leidžiančio dokumento išdavimo procedūros sustabdymo atlieka gautos informacijos patikrinimą ir apie patikrinimo rezultatus informuoja informaciją pateikusį asmenį. Statybą leidžiančio dokumento išdavimo procedūros atnaujinamos praėjus 20 darbo dienų nuo jų sustabdymo arba anksčiau, kai yra gaunamas atsakymas iš Valstybinės teritorijų planavimo ir statybos inspekcijos prie Aplinkos ministerijos. Jeigu iš Valstybinės teritorijų planavimo ir statybos inspekcijos prie Aplinkos ministerijos gaunama informacija apie surašytą savavališkos statybos aktą ir yra nustatoma, kad nėra pateiktas dokumentas, patvirtinantis nurodytos įmokos už savavališkos statybos įteisinimą šio įstatymo 1 priede, sumokėjimą, ir dokumentai, pagrindžiantys šios įmokos apskaičiavimo dydį, statybą leidžiantis dokumentas neišduodamas.
 Straipsnio dalies pakeitimai:
@@ -1628,7 +1685,9 @@ Papildyta straipsniu:
 
 1) atlikus visus statybos darbus ir išdavus statybos užbaigimo aktą (kai jis privalomas). Statybos užbaigimo aktas surašomas tik tuo atveju, kai statytojas pateikia Nekilnojamojo turto kadastro tvarkytojo po išankstinės patikros suderintą statinio kadastro duomenų bylą;
 
-2) atlikus visus statybos darbus, aplinkos ministro nustatyta tvarka surašius deklaraciją apie statybos užbaigimą (kai ji privaloma), statinio (dalies) ekspertizės rangovui patvirtinus deklaraciją apie statybos užbaigimą ir ją įregistravus Lietuvos Respublikos statybos leidimų ir statybos valstybinės priežiūros informacinėje sistemoje „Infostatyba“. Deklaracija apie statybos užbaigimą patvirtinama tik tuo atveju, kai statytojas pateikia Nekilnojamojo turto kadastro tvarkytojo po išankstinės patikros suderintą statinio kadastro duomenų bylą;
+2) atlikus visus statybos darbus, aplinkos ministro nustatyta tvarka surašius deklaraciją apie statybos užbaigimą (kai ji privaloma), statinio projekto (jo dalies) ekspertizės rangovui arba statinio (jo dalies) ekspertizės rangovui patvirtinus deklaraciją apie statybos užbaigimą ir ją įregistravus Lietuvos Respublikos statybos leidimų ir statybos valstybinės priežiūros informacinėje sistemoje „Infostatyba“. Deklaracija apie statybos užbaigimą patvirtinama tik tuo atveju, kai statytojas (užsakovas) pateikia Nekilnojamojo turto kadastro tvarkytojo po išankstinės patikros suderintą statinio kadastro duomenų bylą;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 
 3) atlikus visus statybos darbus, statytojo (užsakovo) ar jo teises ir pareigas perėmusio asmens pageidavimu aplinkos ministro nustatyta tvarka surašius deklaraciją apie statybos užbaigimą (kai deklaracija ir statybos užbaigimo aktas neprivalomi) ir ją įregistravus Lietuvos Respublikos statybos leidimų ir statybos valstybinės priežiūros informacinėje sistemoje „Infostatyba“;
 
@@ -1636,23 +1695,25 @@ Papildyta straipsniu:
 
 2. Statybos užbaigimo aktas Teritorijų planavimo ir statybos valstybinės priežiūros įstatymo nustatyta tvarka surašomas šiais atvejais:
 
-1) užbaigus ypatingųjų statinių (išskyrus nurodytuosius šio straipsnio 3 dalies 1 punkte), kurių statybai buvo išduoti šio įstatymo 27 straipsnio 1 dalies 1 ir 2 punktuose nurodyti statybą leidžiantys dokumentai, statybą;
+1) užbaigus ypatingųjų statinių, kurių statybai buvo išduoti šio įstatymo 27 straipsnio 1 dalies 1 ir 2 punktuose nurodyti statybą leidžiantys dokumentai, statybą;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 
 2) užbaigus statinių, kurių statybai buvo išduoti šio įstatymo 27 straipsnio 1 dalies 3 punkte nurodyti statybą leidžiantys dokumentai, statybą;
 
 3) užbaigus daugiabučio namo šildymo ir apsirūpinimo karštu vandeniu bendrosios inžinerinės sistemos pertvarkymą (visame pastate ar jo dalyje pakeitus šildymo būdą, prisijungus prie centralizuotų šilumos perdavimo tinklų ar atsijungus nuo jų), taip pat kai šie darbai atliekami kartu su kitais kapitalinio ar paprastojo remonto darbais.
 
-3. Deklaracija apie statybos užbaigimą surašoma, statinio (dalies) ekspertizės rangovas tvirtina deklaraciją apie statybos užbaigimą ir ši deklaracija Lietuvos Respublikos statybos leidimų ir statybos valstybinės priežiūros informacinėje sistemoje „Infostatyba“ registruojama šiais atvejais:
-
-1) užbaigus ypatingųjų statinių pagal aplinkos ministro patvirtintą sąrašą, kurių statybai buvo išduoti šio įstatymo 27 straipsnio 1 dalies 1 ir 2 punktuose nurodyti statybą leidžiantys dokumentai, statybą;
-
-2) keičiant statinių ar jų dalies paskirtį, kai atliekami tik statinio paprastojo remonto darbai arba statybos darbai iš viso neatliekami, ar užbaigus kitus, negu nurodyti šio straipsnio 2 dalyje ir 3 dalies 1 punkte, statybos darbus, kuriems buvo išduoti šio įstatymo 27 straipsnio 1 dalies 1–7 punktuose nurodyti statybą leidžiantys dokumentai.
+3. Deklaracija apie statybos užbaigimą surašoma, statinio projekto (jo dalies) ekspertizės rangovas arba statinio (jo dalies) ekspertizės rangovas tvirtina deklaraciją apie statybos užbaigimą ir ši deklaracija Lietuvos Respublikos statybos leidimų ir statybos valstybinės priežiūros informacinėje sistemoje „Infostatyba“ registruojama užbaigus kitus, negu nurodyti šio straipsnio 2 dalyje, statybos darbus, kuriems buvo išduoti šio įstatymo 27 straipsnio 1 dalies 1–7 punktuose nurodyti statybą leidžiantys dokumentai, išskyrus šio įstatymo 27 straipsnio 1 dalies 5 punkte nurodytus branduolinės energetikos objekto statinių paprastojo remonto ir aplinkos ministro nustatytus atvejus.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 
 4. Šio straipsnio 2 ir 3 dalyse nenurodytais atvejais deklaracija apie statybos užbaigimą surašoma ir registruojama Lietuvos Respublikos statybos leidimų ir statybos valstybinės priežiūros informacinėje sistemoje „Infostatyba“ tik statytojo (užsakovo) ar jo teises ir pareigas perėmusio asmens pageidavimu.
 
 5. Atlikus statybos užbaigimo procedūras, statinį ir daiktines teises į jį privaloma įregistruoti Nekilnojamojo turto registre ne vėliau kaip per 3 mėnesius nuo statybos užbaigimo akto gavimo dienos, deklaracijos apie statybos užbaigimą įregistravimo dienos Lietuvos Respublikos statybos leidimų ir statybos valstybinės priežiūros informacinėje sistemoje „Infostatyba“. Statybos užbaigimo aktas ir deklaracija apie statybos užbaigimą surašomi visų statytojų (užsakovų) vardu.
 
-6. Šio straipsnio 3 dalyje nurodyta deklaracija apie statybos užbaigimą Lietuvos Respublikos statybos leidimų ir statybos valstybinės priežiūros informacinėje sistemoje „Infostatyba“ įregistruojama, kai statinio (dalies) ekspertizės rangovas Lietuvos Respublikos statybos leidimų ir statybos valstybinės priežiūros informacinėje sistemoje „Infostatyba“ patvirtina deklaraciją.
+6. Šio straipsnio 3 dalyje nurodyta deklaracija apie statybos užbaigimą Lietuvos Respublikos statybos leidimų ir statybos valstybinės priežiūros informacinėje sistemoje „Infostatyba“ įregistruojama, kai statinio projekto (jo dalies) ekspertizės rangovas arba statinio (jo dalies) ekspertizės rangovas šioje informacinėje sistemoje patvirtina deklaraciją.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 
 7. Statybos užbaigimo aktas neišduodamas, jeigu:
 
@@ -1670,7 +1731,9 @@ Straipsnio punkto pakeitimai:
 
 6) Nekilnojamojo turto registre arba Lietuvos Respublikos statybos leidimų ir statybos valstybinės priežiūros informacinėje sistemoje „Infostatyba“ yra registruota juridinių faktų dėl statybą leidžiančio dokumento galiojimo sustabdymo arba draudimo vykdyti statybą.
 
-8. Deklaracija apie statybos užbaigimą negali būti surašoma ir statinio ekspertizės rangovas negali tvirtinti deklaracijos apie statybos užbaigimą, jeigu:
+8. Deklaracija apie statybos užbaigimą negali būti surašoma ir statinio projekto (jo dalies) ekspertizės rangovas arba statinio (jo dalies) ekspertizės rangovas negali tvirtinti deklaracijos apie statybos užbaigimą, jeigu:
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 
 1) asmuo neturi teisės būti šio statinio statytoju;
 
@@ -1787,13 +1850,19 @@ Straipsnio dalies pakeitimai:
 
 2. Šio straipsnio 1 dalyje nurodytų statinių projektų ekspertizė atliekama dėl naujų statinių statybos, statinių rekonstravimo, kapitalinio remonto, atnaujinimo (modernizavimo) projektų, statinių projektų, kuriuose numatyta nesudėtingąjį ar neypatingąjį statinį pertvarkyti į ypatingąjį statinį, ir statinių projektų, kuriuose numatyti kultūros paveldo statinio tvarkomieji paveldosaugos darbai, taip pat aplinkos ministro nustatytais atvejais, kai gavus statybą leidžiantį dokumentą keičiami šioje dalyje nurodytų projektų sprendiniai, kuriais įgyvendinami aplinkos prieinamumo reikalavimai.
 
-3. Statinio ekspertizę, išskyrus aplinkos ministro nustatytus atvejus, organizuoja ir deklaraciją apie statybos užbaigimą šio įstatymo 28 straipsnio 3 dalyje nustatytais atvejais statinio (dalies) ekspertizės rangovui tvirtinti teikia statytojas (užsakovas).
+3. Statinio ekspertizę, išskyrus aplinkos ministro nustatytus atvejus, organizuoja statytojas (užsakovas).
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 
 4. Statinio ekspertizė atliekama viešojo administravimo subjektų, pagal kompetenciją atliekančių statybos valstybinę priežiūrą arba statinių naudojimo priežiūrą, iniciatyva, kai:
 
 1) įvyko statinio avarija ar yra nustatyta jos grėsmė, pastebėta statinio deformacijų;
 
 2) gautas statytojo (užsakovo) ar statinio naudotojo skundas arba yra prielaidų, kad statinys neatitinka esminių statinių reikalavimų, nustatytų Reglamente (ES) Nr. 305/2011.
+
+41. Šio straipsnio 4 dalyje nurodytais atvejais pagal kompetenciją statybos valstybinę priežiūrą arba statinių naudojimo priežiūrą atliekančio viešojo administravimo subjekto pareigūnai surašo statytojui (užsakovui) ar statinio naudotojui privalomąjį nurodymą per nustatytą terminą, kuris negali būti ilgesnis kaip vienas mėnuo, užsakyti atlikti statinio ekspertizę. Šiuo atveju statinio ekspertizė turi būti atlikta per privalomajame nurodyme nustatytą terminą, kuris negali būti trumpesnis kaip 10 darbo dienų ir ilgesnis kaip trys mėnesiai nuo statinio ekspertizės užsakymo dienos. Šį terminą valstybinę priežiūrą arba statinių naudojimo priežiūrą atliekantis viešojo administravimo subjektas, gavęs statytojo (užsakovo) ar statinio naudotojo rašytinį motyvuotą prašymą, kad statinio ekspertizės neįmanoma atlikti per tris mėnesius nuo jos užsakymo dienos, gali pratęsti, bet ne ilgiau kaip dviem mėnesiams. Statytojui (užsakovui) ar statinio naudotojui, neįvykdžiusiam privalomojo nurodymo, taikoma administracinė atsakomybė už statybos valstybinę priežiūrą arba statinių naudojimo priežiūrą atliekančių pareigūnų nurodymų nevykdymą. Statytojui (užsakovui) ar statinio naudotojui per privalomajame nurodyme nustatytą terminą neužsakius statinio ekspertizės, ją nedelsdamas, bet ne vėliau kaip per 5 darbo dienas užsako pagal kompetenciją statybos valstybinę priežiūrą arba statinių naudojimo priežiūrą atliekantis viešojo administravimo subjektas. Už statinio ekspertizės atlikimą moka statytojas (užsakovas) ar statinio naudotojas.
+Papildyta straipsnio dalimi:
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 
 5. Kitais, negu nurodyti šio straipsnio 1, 2, 3 ir 4 dalyse, atvejais statinio projekto ekspertizė ir statinio ekspertizė neprivalomos, tačiau šios ekspertizės gali būti atliekamos statytojo (užsakovo) ar statinio naudotojo iniciatyva.
 
@@ -1806,7 +1875,9 @@ Straipsnio pakeitimai:
 
 35 straipsnis. Statinio statybos techninė priežiūra
 
-1. Statinio statybos techninė priežiūra privaloma (išskyrus atvejus, kai ne didesnių kaip 300 m2 bendrojo ploto nesublokuotų vieno buto gyvenamųjų namų, pagalbinio ūkio paskirties pastatų, nesudėtingųjų statinių statyba vykdoma ūkio būdu), kai statybos darbai turi būti vykdomi vadovaujantis šiais dokumentais: statybos projektu, rekonstravimo projektu, pastato atnaujinimo (modernizavimo) projektu, kapitalinio remonto projektu, griovimo projektu, griovimo aprašu.
+1. Statinio statybos techninė priežiūra privaloma (išskyrus atvejus, kai statinių statyba vykdoma ūkio būdu), kai statybos darbai turi būti vykdomi vadovaujantis šiais dokumentais: statybos projektu, rekonstravimo projektu, pastato atnaujinimo (modernizavimo) projektu, kapitalinio remonto projektu, griovimo projektu, griovimo aprašu.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 
 2. Statinio statybos techninės priežiūros atlikimo tvarką nustato Vyriausybės įgaliota institucija.
 
@@ -1816,7 +1887,9 @@ Straipsnio pakeitimai:
 
 2. Statytojas (užsakovas) turi teisę pavesti statinio projektuotojui statinio projekto vykdymo priežiūrą ir statinio statybos techninę priežiūrą.
 
-3. Statinio projekto vykdymo priežiūrą (statybos metu) statinio projektuotojo pavedimu atlieka statinio projekto rengėjas pagal statytojo (užsakovo) ir statinio projektuotojo sutartį. Statinio projektuotojo rašytiniu sutikimu arba kai statinio projektuotojo nebėra (nebeveikia statinio projektą parengusi projektavimo įmonė, statinio projektuotojas fizinis asmuo jau nesiverčia projektavimo veikla, neturi šios veiklos verslo liudijimo ar statinio projekto vadovo atestato arba yra miręs), statinio projekto vykdymo priežiūrą gali atlikti kitas statytojo (užsakovo) pasirinktas statinio projektuotojas. Jeigu statinio projektuotojas nevykdo ar pažeidžia statinio projekto vykdymo priežiūros reikalavimus (nustatytus Vyriausybės įgaliotos institucijos), statytojas (užsakovas) turi teisę nutraukti statinio projekto vykdymo priežiūros sutartį ar pasirinkti kitą statinio projektuotoją (neprojektavusį statomo statinio) šiai priežiūrai atlikti.
+3. Statinio projekto vykdymo priežiūrą (statybos metu) statinio projektuotojo pavedimu atlieka statinio projekto rengėjas pagal statytojo (užsakovo) ir statinio projektuotojo sutartį. Statinio projektuotojo rašytiniu sutikimu arba kai statinio projektuotojo nebėra (projektavimo įmonės (juridinio asmens) veikla pasibaigusi, statinio projektuotojas fizinis asmuo jau nesiverčia projektavimo veikla, neturi šios veiklos verslo liudijimo ar statinio projekto vadovo atestato arba yra miręs), arba kai statinio projektuotojas atitinka Lietuvos Respublikos viešųjų pirkimų įstatyme, Lietuvos Respublikos pirkimų, atliekamų vandentvarkos, energetikos, transporto ar pašto paslaugų srities perkančiųjų subjektų, įstatyme ar Lietuvos Respublikos viešųjų pirkimų, atliekamų gynybos ir saugumo srityje, įstatyme nustatytus tiekėjo pašalinimo pagrindus, statinio projekto vykdymo priežiūrą gali atlikti kitas statytojo (užsakovo) pasirinktas statinio projektuotojas. Jeigu statinio projektuotojas nevykdo ar pažeidžia statinio projekto vykdymo priežiūros reikalavimus (nustatytus Vyriausybės įgaliotos institucijos), statytojas (užsakovas) turi teisę nutraukti statinio projekto vykdymo priežiūros sutartį ar pasirinkti kitą statinio projektuotoją (neprojektavusį statomo statinio) atlikti šią priežiūrą.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 
 4. Statinio projekto vykdymo priežiūros vadovą samdo (skiria) statytojas (užsakovas) arba statinio projektuotojas (tas, kas skyrė ar pasamdė statinio projekto vadovą).
 
@@ -1851,7 +1924,9 @@ Straipsnio pakeitimai:
 
 39 straipsnis. Nebaigto statinio registravimas ir perleidimas
 
-1. Nebaigtas statyti ar rekonstruoti ypatingasis ar neypatingasis statinys ir daiktinės teisės į jį, taip pat nebaigtas rekonstruoti į ypatingąjį ar neypatingąjį statinį nesudėtingasis statinys ir daiktinės teisės į jį ne vėliau kaip per 3 metus nuo statybos pradžios turi būti įregistruoti Nekilnojamojo turto registre statytojo (užsakovo) Lietuvos Respublikos statybos leidimų ir statybos valstybinės priežiūros informacinėje sistemoje „Infostatyba“ užpildytos pažymos apie statinio statybą be nukrypimų nuo esminių statinio projekto sprendinių, aplinkos ministro nustatyta tvarka patvirtintos statinio ekspertizės rangovo, pagrindu, o išardytas Nekilnojamojo turto registre registruotas nebaigtas statyti ar rekonstruoti statinys gali būti išregistruotas iš Nekilnojamojo turto registro statytojo (užsakovo) Lietuvos Respublikos statybos leidimų ir statybos valstybinės priežiūros informacinėje sistemoje „Infostatyba“ užpildytos pažymos apie nebaigto statyti ar rekonstruoti statinio išardymą pagrindu. Pažymos apie statinio statybą be nukrypimų nuo esminių statinio projekto sprendinių ir pažymos apie tai, kad nebaigtas statyti ar rekonstruoti statinys nugriautas, išduodamos tik pateikus Nekilnojamojo turto kadastro tvarkytojo po išankstinės patikros suderintą statinio (patalpos) kadastro duomenų bylą.
+1. Nebaigtas statyti ar rekonstruoti ypatingasis ar neypatingasis statinys ir daiktinės teisės į jį, taip pat nebaigtas rekonstruoti į ypatingąjį ar neypatingąjį statinį nesudėtingasis statinys ir daiktinės teisės į jį ne vėliau kaip per 3 metus nuo statybos pradžios turi būti įregistruoti Nekilnojamojo turto registre statytojo (užsakovo) Lietuvos Respublikos statybos leidimų ir statybos valstybinės priežiūros informacinėje sistemoje „Infostatyba“ užpildytos pažymos apie statinio statybą be nukrypimų nuo esminių statinio projekto sprendinių, aplinkos ministro nustatyta tvarka patvirtintos statinio projekto (jo dalies) ekspertizės rangovo arba statinio (jo dalies) ekspertizės rangovo, pagrindu, o išardytas Nekilnojamojo turto registre registruotas nebaigtas statyti ar rekonstruoti statinys gali būti išregistruotas iš Nekilnojamojo turto registro statytojo (užsakovo) Lietuvos Respublikos statybos leidimų ir statybos valstybinės priežiūros informacinėje sistemoje „Infostatyba“ užpildytos pažymos apie nebaigto statyti ar rekonstruoti statinio išardymą pagrindu. Pažymos apie statinio statybą be nukrypimų nuo esminių statinio projekto sprendinių ir pažymos apie tai, kad nebaigtas statyti ar rekonstruoti statinys nugriautas, išduodamos tik pateikus Nekilnojamojo turto kadastro tvarkytojo po išankstinės patikros suderintą statinio (patalpos) kadastro duomenų bylą.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 
 2. Nebaigtas statyti ar rekonstruoti nesudėtingasis statinys (išskyrus atvejį, kai jis rekonstruojamas į ypatingąjį ar neypatingąjį statinį) ir daiktinės teisės į jį statytojo (užsakovo) pageidavimu gali būti įregistruojami Nekilnojamojo turto registre Lietuvos Respublikos statybos leidimų ir statybos valstybinės priežiūros informacinėje sistemoje „Infostatyba“ užpildytos pažymos apie nebaigto statyti nesudėtingojo statinio statybą pagrindu Lietuvos Respublikos nekilnojamojo turto kadastro įstatymo ir Lietuvos Respublikos nekilnojamojo turto registro įstatymo nustatyta tvarka.
 
@@ -1861,7 +1936,9 @@ Straipsnio pakeitimai:
 
 5. Šio straipsnio 1 dalyje nurodyta pažyma negali būti pildoma ir tvirtinama, jeigu egzistuoja šio įstatymo 28 straipsnio 8 dalyje nurodytos aplinkybės.
 
-6. Šio straipsnio 1 dalyje nurodytą pažymą panaikina:
+6. Šio straipsnio 1 dalyje nurodytas pažymas panaikina:.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 
 1) statytojas (užsakovas), išskyrus atvejus, kai Nekilnojamojo turto registre daiktinės teisės į statinį įregistruotos ne tik statytojo (užsakovo) vardu;
 
@@ -2019,7 +2096,11 @@ STATINIŲ NAUDOJIMAS IR PRIEŽIŪRA
 
 4) suremontuoti, rekonstruoti arba nugriauti statinius, jeigu tolesnis jų naudojimas kelia pavojų žmonių gyvybei, sveikatai ar aplinkai;
 
-5) leisti statinių naudojimo priežiūrą atliekančių viešojo administravimo subjektų pareigūnams, atliekantiems savo funkcijas, Lietuvos Respublikos įstatymų nustatyta tvarka patekti į naudojamą statinį, butą ir kitas gyvenamąsias patalpas ir apžiūrėti juos; pateikti šiems pareigūnams su statinio, buto ir kitų gyvenamųjų patalpų naudojimu ir jų technine priežiūra susijusius dokumentus.
+5) leisti statinių naudojimo priežiūrą atliekančių viešojo administravimo subjektų pareigūnams, atliekantiems savo funkcijas, Lietuvos Respublikos įstatymų nustatyta tvarka patekti į naudojamą statinį, butą ir kitas gyvenamąsias patalpas ir apžiūrėti juos; pateikti šiems pareigūnams su statinio, buto ir kitų gyvenamųjų patalpų naudojimu ir jų technine priežiūra susijusius dokumentus;
+
+6) šio įstatymo 34 straipsnio 4 ir 41 dalyse nustatytais atvejais užsakyti statinio ekspertizę.
+Papildyta straipsnio punktu:
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 
 2. Pastatytą naują ypatingąjį ar neypatingąjį statinį (jo dalį) galima naudoti tik šio įstatymo 28 straipsnyje nustatyta tvarka užbaigus šio statinio (jo dalies) statybą. Šios dalies nuostatos neprivalomos statant vieno ir dviejų butų gyvenamuosius namus, tiesiant inžinerinius tinklus ir susisiekimo komunikacijas.
 Straipsnio dalies pakeitimai:
@@ -2272,9 +2353,13 @@ JURIDINIŲ ASMENŲ ATSAKOMYBĖ UŽ ĮSTATYMO PAŽEIDIMUS
 
 2. Už tokius pačius veiksmus, padarytus juridinio asmens, bausto bauda už šio straipsnio 1 dalyje numatytus pažeidimus, skiriama bauda nuo keturių tūkstančių trijų šimtų keturiasdešimt keturių iki aštuonių tūkstančių šešių šimtų aštuoniasdešimt aštuonių eurų.
 
-55 straipsnis. Juridinių asmenų atsakomybė už teisės aktų, nustatančių statinio projektavimo, statinio projekto ekspertizės ir statinio ekspertizės  reikalavimus, pažeidimus
+55 straipsnis. Juridinių asmenų atsakomybė už teisės aktų, nustatančių statinio projektavimo, statinio projekto ekspertizės, statinio ekspertizės, deklaracijos apie statybos užbaigimo ar pažymos apie statinio statybą be nukrypimų nuo esminių statinio projekto sprendinių tvirtinimo reikalavimų, pažeidimus
+Pakeistas straipsnio pavadinimas:
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 
-1. Už statinio projekto, kurio sprendiniai prieštarauja esminiams su statinio sauga ar saugiu naudojimu susijusiems statinio reikalavimams ar teritorijų planavimo dokumentų sprendiniams, pateikimą statinio projekto užsakovui ar tokio statinio projekto ekspertizės akto su teigiamu statinio projekto įvertinimu pateikimą statinio projekto ekspertizės užsakovui skiriama bauda statinio projektuotojams arba statinio projekto ekspertizės rangovams nuo aštuonių šimtų šešiasdešimt aštuonių iki keturių tūkstančių trijų šimtų keturiasdešimt keturių eurų. Už tokius pačius veiksmus, padarytus juridinio asmens, bausto bauda už šioje dalyje numatytus pažeidimus, skiriama bauda nuo vieno tūkstančio septynių šimtų trisdešimt septynių iki aštuonių tūkstančių šešių šimtų aštuoniasdešimt aštuonių eurų.
+1. Už statinio projekto, kurio sprendiniai prieštarauja esminiams su statinio sauga ar saugiu naudojimu susijusiems statinio reikalavimams ar teritorijų planavimo dokumentų sprendiniams, pateikimą statinio projekto užsakovui, tokio statinio projekto ekspertizės akto su teigiamu statinio projekto įvertinimu pateikimą statinio projekto ekspertizės užsakovui, deklaracijos apie statybos užbaigimą ar pažymos apie statinio statybą be nukrypimų nuo esminių statinio projekto sprendinių, neatitinkančių teisės aktuose nustatytų reikalavimų, patvirtinimą skiriama bauda statinio projektuotojams, statinio (jo dalies) ekspertizės rangovams arba statinio projekto (jo dalies) ekspertizės rangovams nuo aštuonių šimtų šešiasdešimt aštuonių iki keturių tūkstančių trijų šimtų keturiasdešimt keturių eurų. Už tokius pačius veiksmus, padarytus juridinio asmens, bausto bauda už šioje dalyje numatytus pažeidimus, skiriama bauda nuo vieno tūkstančio septynių šimtų trisdešimt septynių iki aštuonių tūkstančių šešių šimtų aštuoniasdešimt aštuonių eurų.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 
 2. Už statinio ekspertizės akto, neatitinkančio teisės aktų nustatytų reikalavimų, pateikimą statinio ekspertizės užsakovui, deklaracijos apie statybos užbaigimą ar pažymos apie statinio statybą be nukrypimų nuo esminių statinio projekto sprendinių, neatitinkančių teisės aktų nustatytų reikalavimų, patvirtinimą skiriama bauda statinio ekspertizės rangovams nuo vieno tūkstančio vieno šimto penkiasdešimt aštuonių iki keturių tūkstančių trijų šimtų keturiasdešimt keturių eurų. Už tokius pačius veiksmus, padarytus juridinio asmens, bausto bauda už šioje dalyje numatytus pažeidimus, skiriama bauda nuo dviejų tūkstančių aštuonių šimtų devyniasdešimt šešių iki aštuonių tūkstančių šešių šimtų aštuoniasdešimt aštuonių eurų.
 Straipsnio dalies pakeitimai:
@@ -2418,26 +2503,45 @@ MOKĖJIMO PRINCIPAI
 
 1. Įmoką už savavališkos statybos įteisinimą (toliau – įmoka) moka statytojai (užsakovai), statinių (jų dalių) savininkai, valdytojai, naudotojai, žemės sklypų (jų dalių) savininkai, valdytojai, naudotojai, įgyvendinantys šiame įstatyme numatytą galimybę gauti statybą leidžiantį dokumentą savavališkos statybos atveju.
 
-2. Įmokos dydis kinta atsižvelgiant į savavališkai atliktų statybos darbų, įskaitant panaudotus statybos produktus, sąnaudų vertę. Įmoka negali būti mažesnė kaip 86 eurai ir negali viršyti 300 000 eurų ir 70 procentų savavališkai atliktų statybos darbų sąnaudų vertės (V). Įmokos dydis apskaičiuojamas pagal formulę Į = V2/144 810 Eur, čia:
-
-1) Į – įmokos dydis;
-
-2) V – sąnaudų vertė.
-
-3. Tais atvejais, kai savavališkos statybos darbai, dėl kurių nebuvo surašytas savavališkos statybos aktas, buvo įteisinti išduodant statybą leidžiantį dokumentą ir šią aplinkybę Valstybinė teritorijų planavimo ir statybos inspekcija prie Aplinkos ministerijos nustato išdavus statybą leidžiantį dokumentą, mokėtinos įmokos dydis apskaičiuojamas pagal formulę  Į= V2/144 810 Eur *  a/b, čia:
+2. Įmokos dydis kinta atsižvelgiant į savavališkai atliktų statybos darbų, įskaitant panaudotus statybos produktus, sąnaudų vertę. Įmoka negali viršyti 300 000 eurų ir 70 procentų savavališkai atliktų statybos darbų sąnaudų vertės (V). Įmokos dydis apskaičiuojamas pagal formulę Į = x+y+V2/200 000 Eur, čia:
 
 1) Į – įmokos dydis;
 
 2) V – sąnaudų vertė;
 
-3) a – laikotarpis nuo savavališkos statybos darbų pradžios iki statybą leidžiančio dokumento išdavimo;
+3) x – 100 eurų nesudėtingojo statinio atveju, 500 eurų neypatingojo statinio atveju, 5 000 eurų ypatingojo statinio atveju;
 
-4) b – laikotarpis nuo savavališkos statybos darbų pradžios iki statybos užbaigimo, o jeigu statybos užbaigimo procedūros nebuvo atliktos, – iki fakto, kad nebuvo sumokėta įmoka, nustatymo momento.
-Šiame punkte nurodyti laikotarpiai a ir b skaičiuojami naudojant tuos pačius laiko matavimo vienetus (pvz., dienas, mėnesius ir kt.). Apskaičiuojant įmokos vertę, taikomos šio priedo 2 punkte nustatytos minimalios ir maksimalios įmokų vertės.
+4) y – 100 eurų paprastojo remonto atveju, 500 eurų kapitalinio remonto atveju, 1 000 eurų rekonstravimo atveju, 2 000 eurų naujo statinio statybos atveju.
 
-4. Sąnaudų vertė nustatoma atliekant statinio ar statinio projekto ekspertizę pagal statybos darbų įkainius ir statybos produktų kainas savavališkos statybos akto surašymo metu arba, kai savavališkos statybos aktas nėra surašytas, pagal statybos darbų įkainius ir statybos produktų kainas, fakto, kad savavališki statybos darbai buvo įteisinti išduodant statybą leidžiantį dokumentą, nustatymo metu. Kai savavališkos statybos aktas nėra surašytas, sąnaudų vertės apskaičiavimas atliekamas įvertinant Valstybinės teritorijų planavimo ir statybos inspekcijos prie Aplinkos ministerijos dokumento, kuriame konstatuojamas įmokos už savavališkos statybos įteisinimą nesumokėjimo faktas, surašymo metu esančią statinio būklę.
+Punkto pakeitimai:
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 
-5. Statinio ar statinio projekto ekspertizė atliekama asmens, kuris siekia įteisinti savavališką statybą, iniciatyva ir lėšomis.
+3. Kai savavališkos statybos darbai, dėl kurių nebuvo surašytas savavališkos statybos aktas, įteisinti išduodant statybą leidžiantį dokumentą ir šią aplinkybę Valstybinė teritorijų planavimo ir statybos inspekcija prie Aplinkos ministerijos nustato, mokėtinos įmokos dydis apskaičiuojamas pagal formulę Į = x+y+V2/200 000 Eur * a / b, čia:
+
+1) Į – įmokos dydis;
+
+2) V – sąnaudų vertė;
+
+3) x – 100 eurų nesudėtingojo statinio atveju, 500 eurų neypatingojo statinio atveju, 5 000 eurų ypatingojo statinio atveju;
+
+4) y – 100 eurų paprastojo remonto atveju, 500 eurų kapitalinio remonto atveju, 1 000 eurų rekonstravimo atveju, 2 000 eurų naujo statinio statybos atveju;
+
+5) a – laikotarpis nuo savavališkos statybos darbų pradžios iki statybą leidžiančio dokumento išdavimo;
+
+6) b – laikotarpis nuo savavališkos statybos darbų pradžios iki statybos užbaigimo, jeigu statybos užbaigimo procedūros neatliktos, – iki fakto, kad nebuvo sumokėta įmoka nustatymo momento.
+
+Šiame punkte nurodyti laikotarpiai a ir b skaičiuojami naudojant tuos pačius laiko matavimo vienetus (pavyzdžiui, dienas, mėnesius ir kt.). Apskaičiuojant įmokos vertę, taikomos šio priedo 2 punkte nustatytos minimalios ir maksimalios įmokų vertės.
+
+Punkto pakeitimai:
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
+
+4. Sąnaudų vertė nustatoma atliekant statinio (jo dalies) ar statinio projekto (jo dalies) ekspertizę pagal statybos darbų įkainius ir statybos produktų kainas savavališkos statybos akto surašymo metu arba, kai savavališkos statybos aktas nėra surašytas, pagal statybos darbų įkainius ir statybos produktų kainas, fakto, kad savavališki statybos darbai buvo įteisinti išduodant statybą leidžiantį dokumentą, nustatymo metu. Kai savavališkos statybos aktas nėra surašytas, sąnaudų vertės apskaičiavimas atliekamas įvertinant Valstybinės teritorijų planavimo ir statybos inspekcijos prie Aplinkos ministerijos dokumento, kuriame konstatuojamas įmokos už savavališkos statybos įteisinimą nesumokėjimo faktas, surašymo metu esančią statinio būklę.
+Punkto pakeitimai:
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
+
+5. Statinio (jo dalies) ar statinio projekto (jo dalies) ekspertizė atliekama asmens, kuris siekia įteisinti savavališką statybą, iniciatyva ir lėšomis.
+Punkto pakeitimai:
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 
 6. Priklausančią mokėti įmoką apskaičiuoja statybą leidžiantį dokumentą išduodanti institucija pagal asmens, kuris siekia įteisinti savavališką statybą, pateiktą statinio ar statinio projekto ekspertizės aktą.
 
