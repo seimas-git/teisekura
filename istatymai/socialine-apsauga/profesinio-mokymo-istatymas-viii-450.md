@@ -823,7 +823,9 @@ Straipsnio pakeitimai:
 
 1) planuoja mokinių priėmimą į profesinio mokymo įstaigas, kuriose teisės aktų nustatyta tvarka įgyvendina savivaldybės kaip savininkės ar dalininkės teises ir pareigas;
 
-2) vykdo profesinio mokymo įstaigų, kuriose teisės aktų nustatyta tvarka įgyvendina savivaldybės kaip savininkės ar dalininkės teises ir pareigas, vadovų kvalifikacijos tobulinimą;
+2) organizuoja profesinio mokymo įstaigų, kuriose teisės aktų nustatyta tvarka įgyvendina savivaldybės, kaip savininkės ar dalininkės, teises ir pareigas, vadovų kvalifikacijos tobulinimą;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1732](../../pakeitimai/2022/XIV-1732.md), 2022-12-22, paskelbta TAR 2023-01-04, i. k. 2023-00147
 
 3) organizuoja profesinio mokymo įstaigų mokinių pagrindinio ugdymo pasiekimų patikrinimą ir brandos egzaminus;
 
@@ -1186,3 +1188,8 @@ Lietuvos Respublikos profesinio mokymo įstatymo Nr. VIII-450 18 ir 19 straipsni
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1224](../../pakeitimai/2022/XIV-1000--2023-01-01.md), 2022-06-28, paskelbta TAR 2022-07-15, i. k. 2022-15590
 Lietuvos Respublikos profesinio mokymo įstatymo Nr. VIII-450 15, 18, 21, 26, 28, 29, 36, 37 ir 38 straipsnių pakeitimo įstatymas
+
+14.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1732](../../pakeitimai/2022/XIV-1732.md), 2022-12-22, paskelbta TAR 2023-01-04, i. k. 2023-00147
+Lietuvos Respublikos profesinio mokymo įstatymo Nr. VIII-450 2, 6, 7, 13, 14, 17, 18, 20, 23, 26, 28, 29, 32, 33, 35, 36, 38, 39 straipsnių pakeitimo ir 11 straipsnio pripažinimo netekusiu galios įstatymas
