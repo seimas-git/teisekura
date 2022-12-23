@@ -1046,7 +1046,10 @@ Straipsnio pakeitimai:
 [Nr. XII-153](../../pakeitimai/2013/XII-153.md), 2013-01-17, Žin., 2013, Nr. 11-497 (2013-01-30)
 
 VIENUOLIKTASIS SKIRSNIS
-KLAUSIMŲ, SUSIJUSIŲ SU LIETUVOS RESPUBLIKOS NARYSTE  EUROPOS SĄJUNGOJE, SPRENDIMAS
+KLAUSIMŲ, SUSIJUSIŲ SU LIETUVOS RESPUBLIKOS NARYSTE EUROPOS SĄJUNGOJE IR KITAIS LIETUVOS RESPUBLIKOS TARPTAUTINIAIS ĮSIPAREIGOJIMAIS, SPRENDIMAS
+
+Pakeistas skirsnio pavadinimas:
+[Nr. XIV-1768](../../pakeitimai/2022/XIV-1768.md), 2022-12-23, paskelbta TAR 2022-12-30, i. k. 2022-27582
 
 47 straipsnis. Lietuvos Respublikos pozicijos dėl pasiūlymo priimti Europos Sąjungos teisės aktą ar dėl kito Europos Sąjungos dokumento rengimas, derinimas ir pristatymas
 
@@ -1087,13 +1090,17 @@ Vyriausybė, pateikdama Lietuvos Respublikos poziciją dėl pasiūlymo priimti E
 
 Vyriausybė pagal savo kompetenciją yra atsakinga už Europos Sąjungos teisės perkėlimą į nacionalinę teisę ir jos įgyvendinimą. Europos Sąjungos teisės aktai į Lietuvos Respublikos nacionalinę teisę perkeliami ir įgyvendinami Vyriausybės nustatyta tvarka.
 
-52 straipsnis. Pareigūnų ir patariamųjų institucijų narių, kuriuos į pareigas Europos Sąjungos institucijose teikia Lietuvos Respublika, kandidatūrų siūlymas
+52 straipsnis. Pareigūnų ir patariamųjų institucijų narių, kuriuos į pareigas Europos Sąjungos institucijose ir Europos Žmogaus Teisių Teisme teikia Lietuvos Respublika, kandidatūrų siūlymas
+Pakeistas straipsnio pavadinimas:
+[Nr. XIV-1768](../../pakeitimai/2022/XIV-1768.md), 2022-12-23, paskelbta TAR 2022-12-30, i. k. 2022-27582
 
 1. Vyriausybė siūlo kandidatus į aukščiausius Europos Sąjungos pareigūnus. Jų skyrimą numato sutartys, kuriomis yra grindžiama Europos Sąjunga.
 
 2. Vyriausybė, Respublikos Prezidentui pritarus, siūlydama kandidatus į Europos Komisijos narius ir Audito Rūmų narius Seimo statuto nustatyta tvarka konsultuojasi su Seimu.
 
-3. Vyriausybė, Respublikos Prezidentui pritarus, siūlydama kandidatus į Europos Bendrijų Teisingumo Teismo ir Pirmosios instancijos teismo teisėjus Seimo statuto nustatyta tvarka konsultuojasi su Seimu.
+3. Vyriausybė, Respublikos Prezidentui pritarus, siūlydama kandidatus į Europos Sąjungos Teisingumo Teismo teisėjus ir generalinius advokatus bei Europos Žmogaus Teisių Teismo teisėjus (toliau – kandidatai) Seimo statuto nustatyta tvarka konsultuojasi su Seimu.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1768](../../pakeitimai/2022/XIV-1768.md), 2022-12-23, paskelbta TAR 2022-12-30, i. k. 2022-27582
 
 4. Vyriausybė, siūlydama kandidatus į Regionų komiteto narius, teisės aktų nustatyta tvarka konsultuojasi su Lietuvos savivaldybių asociacija.
 
@@ -1101,6 +1108,19 @@ Vyriausybė pagal savo kompetenciją yra atsakinga už Europos Sąjungos teisės
 
 Straipsnio pakeitimai:
 [Nr. X-1726](../../pakeitimai/2008/X-1726.md), 2008-09-22, Žin., 2008, Nr. 117-4442 (2008-10-11)
+
+53 straipsnis. Kandidatų atranka
+
+1. Kai Lietuvos Respublika turi pasiūlyti kandidatus, juos Vyriausybės nustatyta atrankos tvarka atrenka Ministro Pirmininko potvarkiu konkrečiai atrankai sudaryta darbo grupė. Apie kandidatų atranką skelbiama viešai.
+
+2. Šio straipsnio 1 dalyje nurodytą darbo grupę sudaro 7 nariai: Konstitucinio Teismo deleguotas teisėjas (darbo grupės pirmininkas), Lietuvos Aukščiausiojo Teismo deleguotas teisėjas, Lietuvos vyriausiojo administracinio teismo deleguotas teisėjas, Teisėjų tarybos deleguotas teisėjas, Lietuvos advokatūros Advokatų tarybos deleguotas atstovas, Lietuvos Respublikos Seimo kontrolierių įstaigos (nacionalinės žmogaus teisių institucijos) deleguotas atstovas, Lietuvos teisininkų draugijos deleguotas atstovas.
+
+3. Šio straipsnio 1 dalyje nurodyta darbo grupė, atlikusi atranką, informuoja teisingumo ministrą apie kandidatus, atitinkančius Europos Sąjungos Teisingumo Teismo teisėjo ar generalinio advokato ir Europos Žmogaus Teisių Teismo teisėjo pareigoms eiti keliamus reikalavimus. Teisingumo ministras informuoja Ministrą Pirmininką apie atrinktus kandidatus. Ministras Pirmininkas, įvertinęs kandidatūras, Vyriausybei teikia motyvuotą siūlymą dėl konkrečių kandidatų.
+
+4. Vyriausybė, įgyvendindama Žmogaus teisių ir pagrindinių laisvių apsaugos konvencijos 26 straipsnį, nustato kandidatų į Europos Žmogaus Teisių Teismo ad hoc teisėjų sąrašą atrankos tvarką.
+
+Papildyta straipsniu:
+[Nr. XIV-1768](../../pakeitimai/2022/XIV-1768.md), 2022-12-23, paskelbta TAR 2022-12-30, i. k. 2022-27582
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
@@ -1390,3 +1410,8 @@ Lietuvos Respublikos vyriausybės įstatymo Nr. I-464 22 ir 30-1 straipsnių pak
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1653](../../pakeitimai/2022/XIV-1653.md), 2022-12-08, paskelbta TAR 2022-12-23, i. k. 2022-26611
 Lietuvos Respublikos Vyriausybės įstatymo Nr. I-464 23, 37 ir 44-1 straipsnių pakeitimo ir Įstatymo papildymo 20-1 straipsniu įstatymas
+
+17.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1768](../../pakeitimai/2022/XIV-1768.md), 2022-12-23, paskelbta TAR 2022-12-30, i. k. 2022-27582
+Lietuvos Respublikos Vyriausybės įstatymo Nr. I-464 vienuoliktojo skirsnio pavadinimo, 52 straipsnio pakeitimo ir Įstatymo papildymo 53 straipsniu įstatymas
