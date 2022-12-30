@@ -321,7 +321,9 @@ Teisė naudoti Lietuvos valstybės vardą ir teisė naudotis Lietuvos Respubliko
 
 7) regionų plėtros taryboms;
 
-8) kitiems subjektams, jeigu tokio perdavimo tvarka ir sąlygos nustatytos Lietuvos Respublikos Prezidento įstatyme, Lietuvos Respublikos neįgaliųjų socialinės integracijos įstatyme, Lietuvos Respublikos švietimo įstatyme, Lietuvos Respublikos šeimynų įstatyme, Lietuvos Respublikos Lietuvos šaulių sąjungos įstatyme, Lietuvos Respublikos investicijų įstatyme, Lietuvos Respublikos koncesijų įstatyme, Lietuvos Respublikos valstybės įmonės Lietuvos oro uostų valdomų oro uostų koncesijos įstatyme, Lietuvos Respublikos tarptautinėse sutartyse ar tarptautiniuose susitarimuose.
+8) kitiems subjektams, jeigu tokio perdavimo tvarka ir sąlygos nustatytos Lietuvos Respublikos Prezidento įstatyme, Lietuvos Respublikos neįgaliųjų socialinės integracijos įstatyme, Lietuvos Respublikos švietimo įstatyme, Lietuvos Respublikos šeimynų įstatyme, Lietuvos Respublikos Lietuvos šaulių sąjungos įstatyme, Lietuvos Respublikos investicijų įstatyme, Lietuvos Respublikos koncesijų įstatyme, Lietuvos Respublikos valstybės įmonės Lietuvos oro uostų valdomų oro uostų koncesijos įstatyme, Lietuvos Respublikos įstatyme „Dėl užsieniečių teisinės padėties“, Lietuvos Respublikos tarptautinėse sutartyse ar tarptautiniuose susitarimuose.
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1683](../../pakeitimai/2022/XIV-1683.md), 2022-12-15, paskelbta TAR 2022-12-30, i. k. 2022-27545
 
 Straipsnio dalies pakeitimai:
 [Nr. XIII-3047](../../pakeitimai/2020/XIII-3047.md), 2020-06-11, paskelbta TAR 2020-06-25, i. k. 2020-13963
@@ -364,7 +366,9 @@ Straipsnio dalies pakeitimai:
 
 5. Valstybės ar savivaldybės turto panaudos sutartyje turi būti nustatyta pagal panaudos sutartį perduodamo turto naudojimo paskirtis, panaudos gavėjo pareiga savo lėšomis atlikti nekilnojamojo daikto einamąjį ar statinio kapitalinį remontą, kito ilgalaikio materialiojo turto remontą, apmokėti visas turto išlaikymo išlaidas ir kitos Civiliniame kodekse nustatytos panaudos sąlygos. Panaudos davėjas privalo nutraukti panaudos sutartį, jeigu panaudos gavėjas nevykdo veiklos, dėl kurios buvo perduotas valstybės ar savivaldybės turtas, arba šį turtą naudoja ne pagal paskirtį. Panaudos davėjas gali nutraukti panaudos sutartį, jeigu panaudos gavėjas nevykdo įsipareigojimų savo lėšomis atlikti nekilnojamojo daikto einamąjį ar statinio kapitalinį remontą arba kito ilgalaikio materialiojo turto remontą. Panaudos gavėjui, pagerinusiam pagal panaudos sutartį perduotą turtą, už turto pagerinimą neatlyginama.
 
-6. Asmenys, kuriems valstybės ir savivaldybių turtas perduotas neatlygintinai naudotis, negali jo išnuomoti ar kitaip perduoti naudotis tretiesiems asmenims.
+6. Asmenys, kuriems valstybės ir savivaldybių turtas perduotas neatlygintinai naudotis, negali jo išnuomoti ar kitaip perduoti naudotis tretiesiems asmenims, išskyrus įstatyme „Dėl užsieniečių teisinės padėties“ numatytus atvejus.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1683](../../pakeitimai/2022/XIV-1683.md), 2022-12-15, paskelbta TAR 2022-12-30, i. k. 2022-27545
 
 Straipsnio pakeitimai:
 [Nr. XIII-2398](../../pakeitimai/2019/XIII-2398.md), 2019-07-25, paskelbta TAR 2019-07-26, i. k. 2019-12398
@@ -1192,3 +1196,8 @@ Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir dis
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1631](../../pakeitimai/2022/XIV-1631.md), 2022-12-08, paskelbta TAR 2022-12-21, i. k. 2022-26095
 Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatymo Nr. VIII-729 15, 23 ir 23-1 straipsnių pakeitimo įstatymas
+
+21.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1683](../../pakeitimai/2022/XIV-1683.md), 2022-12-15, paskelbta TAR 2022-12-30, i. k. 2022-27545
+Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatymo Nr. VIII-729 14 straipsnio pakeitimo įstatymas
