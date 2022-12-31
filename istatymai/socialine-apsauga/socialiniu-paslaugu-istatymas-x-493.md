@@ -209,9 +209,10 @@ Straipsnio dalies pakeitimai:
 
 3. Socialinė priežiūra yra visuma paslaugų, kuriomis asmeniui (šeimai) teikiama kompleksinė pagalba, kuriai nereikia nuolatinės specialistų priežiūros.
 
-4. Socialinei priežiūrai priskiriamos pagalbos į namus, socialinių įgūdžių ugdymo ir palaikymo, vaikų dienos socialinės priežiūros, laikino apnakvindinimo bei kitos paslaugos.
+4. Socialinei priežiūrai priskiriamos pagalbos į namus, socialinių įgūdžių ugdymo ir palaikymo, vaikų dienos socialinės priežiūros, laikino apnakvindinimo, socialinės reabilitacijos neįgaliesiems bendruomenėje ir kitos paslaugos.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2945](../../pakeitimai/2020/XIII-2945.md), 2020-05-21, paskelbta TAR 2020-05-29, i. k. 2020-11671
+[Nr. XIV-877](../../pakeitimai/2021/XIV-877.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27777
 
 5. Socialinė globa yra visuma paslaugų, kuriomis asmeniui teikiama kompleksinė pagalba, kuriai reikia nuolatinės specialistų priežiūros.
 
@@ -1107,6 +1108,10 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-647](../../pakeitimai/2018/XIII-647.md), 2017-09-28, paskelbta TAR 2017-10-10, i. k. 2017-16082
 
+13. Socialinės reabilitacijos neįgaliesiems bendruomenėje paslaugos teikiamos nemokamai.
+Papildyta straipsnio dalimi:
+[Nr. XIV-877](../../pakeitimai/2021/XIV-877.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27777
+
 30 straipsnis. Asmens (šeimos) pajamos ir jų apskaičiavimas
 
 1. Nustatant asmens finansines galimybes mokėti už socialines paslaugas, įskaitomos šios asmens gaunamos pajamos:
@@ -1257,7 +1262,7 @@ SOCIALINIŲ PASLAUGŲ FINANSAVIMAS
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2945](../../pakeitimai/2020/XIII-2945.md), 2020-05-21, paskelbta TAR 2020-05-29, i. k. 2020-11671
 
-2. Socialinė priežiūra šeimoms ir vaikų dienos socialinė priežiūra finansuojama iš savivaldybės biudžeto lėšų ir iš valstybės biudžeto dotacijų savivaldybių biudžetams. Kompleksinės paslaugos šeimai, jų organizavimas ir teikimas finansuojamas iš Europos Sąjungos struktūrinių fondų lėšų ir (ar) valstybės biudžeto dotacijų savivaldybių biudžetams, ir (ar) savivaldybių biudžetų lėšų.
+2. Socialinė priežiūra šeimoms, vaikų dienos socialinė priežiūra, socialinė reabilitacija neįgaliesiems bendruomenėje finansuojama iš savivaldybės biudžeto lėšų ir iš valstybės biudžeto dotacijų savivaldybių biudžetams. Kompleksinės paslaugos šeimai, jų organizavimas ir teikimas finansuojamas iš Europos Sąjungos struktūrinių fondų lėšų ir (ar) valstybės biudžeto dotacijų savivaldybių biudžetams, ir (ar) savivaldybių biudžetų lėšų.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2945](../../pakeitimai/2020/XIII-2945.md), 2020-05-21, paskelbta TAR 2020-05-29, i. k. 2020-11671
 [Nr. XIV-877](../../pakeitimai/2021/XIV-877.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27777
@@ -1505,3 +1510,5 @@ Lietuvos Respublikos socialinių paslaugų įstatymo Nr. X-493 1, 2, 3, 4, 6, 8,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-952](../../pakeitimai/2022/XIV-952.md), 2022-03-17, paskelbta TAR 2022-03-22, i. k. 2022-05130
 Lietuvos Respublikos socialinių paslaugų įstatymo Nr. X-493 2, 23, 24 ir 34 straipsnių pakeitimo įstatymas
+
+part_af4b9d6ed9d640649b1243c8b4061e57_end
