@@ -2212,19 +2212,19 @@ Straipsnio pakeitimai:
 
 Valstybinė ir teritorinės ligonių kasos pagal kompetenciją užtikrina nustatytų rūšių asmens sveikatos priežiūros paslaugų apmokėjimą, kontroliuoja jų kiekį ir kokybę, atlieka privalomojo sveikatos draudimo lėšų naudojimo finansinę bei ekonominę analizę, teikia lėšas valstybės ir savivaldybių fondams, vykdo įstatymų ir ligonių kasų nuostatų nustatytas funkcijas.
 
-77 straipsnis. Vidaus reikalų ministro valdymo srities įstaiga, vykdanti sveikatinimo veiklą, Lietuvos kariuomenės padaliniai, vykdantys sveikatinimo veiklą, ir laisvės atėmimo vietų sveikatos priežiūros įstaigos
+77 straipsnis. Vidaus reikalų ministro valdymo srities įstaiga, vykdanti sveikatinimo veiklą, Lietuvos kariuomenės ir laisvės atėmimo vietų įstaigos padaliniai, vykdantys sveikatinimo veiklą
 
 1. Vidaus reikalų ministro valdymo srities įstaiga, vykdanti sveikatinimo veiklą, steigiama įstatymų nustatyta tvarka. Vidaus reikalų ministro valdymo srities įstaigos, vykdančios sveikatinimo veiklą, nuostatus tvirtina vidaus reikalų ministras, suderinęs su sveikatos apsaugos ministru. Jos veikla finansuojama iš Vidaus reikalų ministerijai skirtų valstybės biudžeto lėšų, taip pat iš Privalomojo sveikatos draudimo fondo biudžeto lėšų.
 
 2. Lietuvos kariuomenės padalinius, vykdančius sveikatinimo veiklą, steigia ir jų nuostatus tvirtina krašto apsaugos ministras, suderinęs su sveikatos apsaugos ministru. Jų veikla finansuojama iš Krašto apsaugos ministerijai skirtų valstybės biudžeto lėšų, išskyrus privalomuoju sveikatos draudimu apdraustiems asmenims teikiamas pirminės asmens sveikatos priežiūros paslaugas, kurios finansuojamos iš Privalomojo sveikatos draudimo fondo biudžeto lėšų.
 
-3. Laisvės atėmimo vietų sveikatos priežiūros įstaigos ir (ar) laisvės atėmimo įstaigų asmens sveikatos priežiūros padaliniai steigiami įstatymų nustatyta tvarka.
+3. Laisvės atėmimo vietų įstaigos padaliniai, vykdantys sveikatinimo veiklą, steigiami įstatymų nustatyta tvarka.
 
-4. Asmens sveikatos priežiūra laisvės atėmimo vietų įstaigose finansuojama iš Privalomojo sveikatos draudimo fondo biudžeto ir iš valstybės biudžeto lėšų.
+4. Asmens sveikatos priežiūra laisvės atėmimo vietų įstaigoje finansuojama iš Privalomojo sveikatos draudimo fondo biudžeto ir iš valstybės biudžeto lėšų.
 
-5. Vidaus reikalų ministro valdymo srities įstaiga, vykdanti sveikatinimo veiklą, Lietuvos kariuomenės padaliniai, vykdantys sveikatinimo veiklą, laisvės atėmimo vietų sveikatos priežiūros įstaigos ir (ar) laisvės atėmimo įstaigų asmens sveikatos priežiūros padaliniai:
+5. Vidaus reikalų ministro valdymo srities įstaiga, vykdanti sveikatinimo veiklą, Lietuvos kariuomenės ir laisvės atėmimo vietų įstaigos padaliniai, vykdantys sveikatinimo veiklą:
 
-1) įgyvendina šio ir kitų įstatymų Vidaus reikalų ministerijos, Krašto apsaugos ministerijos ir Teisingumo ministerijos specialiajai kompetencijai priskiriamą sveikatinimo veiklą;
+1) įgyvendina šiame ir kituose įstatymuose Vidaus reikalų ministerijos, Krašto apsaugos ministerijos ir Teisingumo ministerijos specialiajai kompetencijai priskiriamą sveikatinimo veiklą;
 
 2) vykdo įstatymų ir šių institucijų bei įstaigų nuostatuose numatytas kitas funkcijas.
 
@@ -2233,6 +2233,7 @@ Straipsnio pakeitimai:
 [Nr. XI-2402](../../pakeitimai/2012/XI-2402.md), 2012-11-08, Žin., 2012, Nr. 135-6876 (2012-11-22)
 Straipsnio pakeitimai:
 [Nr. XIII-2701](../../pakeitimai/2019/XIII-2701.md), 2019-12-17, paskelbta TAR 2019-12-30, i. k. 2019-21419
+[Nr. XIV-1212](../../pakeitimai/2022/XIV-1113.md), 2022-06-28, paskelbta TAR 2022-07-15, i. k. 2022-15577
 
 78 straipsnis. Neteko galios nuo 2000-07-26.
 Straipsnio pakeitimai:
