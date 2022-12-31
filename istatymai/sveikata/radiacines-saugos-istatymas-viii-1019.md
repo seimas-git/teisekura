@@ -805,13 +805,14 @@ ASMENŲ ATESTAVIMAS IR PRIPAŽINIMAS
 
 1) turintiems licenciją ar laikinąjį leidimą vykdyti veiklą su jonizuojančiosios spinduliuotės šaltiniais ir atliekantiems savo darbo vietų stebėsenos matavimus ir (ar) savo darbuotojų apšvitos dozių įvertinimą naudojant darbo vietų stebėsenos matavimų rezultatus;
 
-2) atliekantiems aplinkos monitoringo radiologinius tyrimus ir matavimus Lietuvos Respublikos aplinkos monitoringo įstatyme nustatytais pagrindais;
+2) atliekantiems aplinkos tyrimus, jeigu tokie tyrimai yra akredituoti įstaigos, priklausančios Europos akreditacijos organizacijai;
 
-3) atliekantiems aplinkos tyrimus, jeigu tokie tyrimai yra akredituoti įstaigos, priklausančios Europos akreditacijos organizacijai;
+3) kurių atliktų matavimų ir (ar) apšvitos dozių įvertinimo rezultatai naudojami moksliniams tyrimams;
 
-4) kurių atliktų matavimų ir (ar) apšvitos dozių įvertinimo rezultatai naudojami moksliniams tyrimams;
+4) turintiems kitos valstybės narės reguliuojančiosios institucijos išduotą dokumentą, įrodantį, kad jie turi teisę atlikti matavimus ir (ar) apšvitos dozių įvertinimą.
 
-5) turintiems kitos valstybės narės reguliuojančiosios institucijos išduotą dokumentą, įrodantį, kad jie turi teisę atlikti matavimus ir (ar) apšvitos dozių įvertinimą.
+Straipsnio dalies pakeitimai:
+[Nr. XIII-3364](../../pakeitimai/2020/XIII-3364.md), 2020-11-05, paskelbta TAR 2020-11-20, i. k. 2020-24520
 
 3. Asmenys, įskaitant dozimetrijos tarnybas, siekiantys atlikti matavimus ir (ar) apšvitos dozių įvertinimą, ir (ar) aplinkos tyrimus, turi atitikti šiuos reikalavimus:
 
