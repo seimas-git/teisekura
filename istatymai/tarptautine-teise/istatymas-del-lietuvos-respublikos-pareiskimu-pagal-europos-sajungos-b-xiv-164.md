@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: TAR 2021-01-20, i. k. 2021-00905
+
 LIETUVOS RESPUBLIKOS
 ĮSTATYMAS
 DĖL LIETUVOS RESPUBLIKOS PAREIŠKIMŲ PAGAL EUROPOS SĄJUNGOS BEI EUROPOS ATOMINĖS ENERGIJOS BENDRIJOS IR JUNGTINĖS DIDŽIOSIOS BRITANIJOS IR ŠIAURĖS AIRIJOS KARALYSTĖS PREKYBOS IR BENDRADARBIAVIMO SUSITARIMĄ
@@ -13,7 +15,9 @@ Vilnius
 
 1) c punkte nurodyta vykdančiąja teismine institucija skiriamas Vilniaus apygardos teismas;
 
-2) d punkte nurodytomis išduodančiomis teisminėmis institucijomis skiriami apygardos teismai pagal apkaltinamąjį nuosprendį, kuriuo skiriama laisvės atėmimo bausmė, ar nutartį panaikinti bausmės vykdymo atidėjimą arba nutartį dėl lygtinai iš pataisos įstaigos paleisto asmens pasiuntimo į pataisos įstaigą atlikti likusios laisvės atėmimo bausmės priėmusio teismo veiklos teritoriją, kai arešto orderis išduodamas dėl nuosprendžiu paskirtos laisvės atėmimo bausmės vykdymo, ir Lietuvos Respublikos generalinė prokuratūra, kai arešto orderis išduotas baudžiamojo persekiojimo tikslais.
+2) d punkte nurodytomis išduodančiomis teisminėmis institucijomis skiriami apygardos teismai pagal apkaltinamąjį nuosprendį, kuriuo skiriama laisvės atėmimo bausmė, ar nutartį panaikinti bausmės vykdymo atidėjimą arba nutartį dėl lygtinai paleisto iš laisvės atėmimo vietų įstaigos asmens pasiuntimo atlikti likusios laisvės atėmimo bausmės priėmusio teismo veiklos teritoriją, kai arešto orderis išduodamas dėl nuosprendžiu paskirtos laisvės atėmimo bausmės vykdymo, ir Lietuvos Respublikos generalinė prokuratūra, kai arešto orderis išduotas baudžiamojo persekiojimo tikslais.
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1240](../../pakeitimai/2022/XIV-1240.md), 2022-06-28, paskelbta TAR 2022-07-15, i. k. 2022-15607
 
 3. Seimas, vadovaudamasis Susitarimo trečios dalies VII antraštinės dalies 79 straipsnio 4 dalimi, pareiškia, kad, remiantis abipusiškumo principu, dvigubo baudžiamumo sąlyga, nurodyta Susitarimo trečios dalies VII antraštinės dalies 79 straipsnio 2 dalyje, netaikoma esant Susitarimo trečios dalies VII antraštinės dalies 79 straipsnio 4 dalyje nurodytoms sąlygoms.
 
@@ -41,4 +45,9 @@ Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 Respublikos Prezidentas                                                                                          Gitanas Nausėda
 
-part_af959ffe614241489ae89d7cf616323b_end
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1240](../../pakeitimai/2022/XIV-1240.md), 2022-06-28, paskelbta TAR 2022-07-15, i. k. 2022-15607
+Lietuvos Respublikos įstatymo „Dėl Lietuvos Respublikos pareiškimų pagal Europos Sąjungos bei Europos atominės energijos bendrijos ir Jungtinės Didžiosios Britanijos ir Šiaurės Airijos Karalystės prekybos ir bendradarbiavimo susitarimą“ Nr. XIV-164 1 straipsnio pakeitimo įstatymas
