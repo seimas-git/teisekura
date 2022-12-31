@@ -472,9 +472,11 @@ PINIGŲ PLOVIMO IR (AR) TERORISTŲ FINANSAVIMO PREVENCIJOS PRIEMONĖS
 
 5) vykdydami ir priimdami pinigų pervedimus – vadovaudamiesi 2015 m. gegužės 20 d. Europos Parlamento ir Tarybos reglamentu (ES) 2015/847 dėl informacijos, teikiamos pervedant lėšas, kuriuo panaikinamas Reglamentas (EB) Nr. 1781/2006, nuostatomis;
 
-6) prieš atlikdami virtualiosios valiutos keitimo operacijas ar sandorius virtualiąja valiuta lėšomis, kurių suma lygi arba viršija 1 000 eurų ar ją atitinkančią sumą užsienio ar virtualiąja valiuta, arba prieš įnešdami į depozitinę virtualiųjų valiutų piniginę arba iš jos išimdami virtualiąją valiutą, kurios suma lygi arba viršija 1 000 eurų arba ją atitinkančią sumą užsienio ar virtualiąja valiuta, nesvarbu, ar sandoris sudaromas atliekant vieną ar kelias tarpusavyje susijusias operacijas (virtualiosios valiutos vertė nustatoma piniginės operacijos atlikimo ar sandorio sudarymo momentu), išskyrus atvejus, kai kliento ir naudos gavėjo tapatybė jau yra nustatyta;
+6) prieš atlikdami virtualiosios valiutos keitimo operacijas ar sandorius virtualiąja valiuta lėšomis, kurių suma lygi arba viršija 700 eurų ar ją atitinkančią sumą užsienio ar virtualiąja valiuta, arba prieš įnešdami į depozitinę virtualiųjų valiutų piniginę arba iš jos išimdami virtualiąją valiutą, kurios suma lygi arba viršija 700 eurų arba ją atitinkančią sumą užsienio ar virtualiąja valiuta, nesvarbu, ar sandoris sudaromas atliekant vieną ar kelias tarpusavyje susijusias operacijas (virtualiosios valiutos vertė nustatoma piniginės operacijos atlikimo ar sandorio sudarymo momentu), išskyrus atvejus, kai kliento ir naudos gavėjo tapatybė jau yra nustatyta;
 Papildyta straipsnio punktu:
 [Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1374](../../pakeitimai/2022/XIV-1374.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15464
 
 7) kai kyla abejonių dėl anksčiau gautų kliento ir naudos gavėjo tapatybės duomenų teisingumo ar autentiškumo;
 Straipsnio punkto numeracijos pakeitimas:
@@ -551,9 +553,11 @@ Straipsnio punkto pakeitimai:
 
 8) šio straipsnio 10 dalyje nurodytais atvejais vienu metu atsiima kelis laimėjimus, kurių suma viršija 1 000 eurų arba ją atitinkančią sumą užsienio valiuta;
 
-9) per parą atlieka kelias virtualiosios valiutos keitimo operacijas ar sandorius virtualiąja valiuta lėšomis, kurių suma lygi arba viršija 1 000 eurų arba ją atitinkančią sumą užsienio ar virtualiąja valiuta, arba per parą atlieka kelias virtualiosios valiutos įnešimo į depozitinę virtualiųjų valiutų piniginę arba išėmimo iš jos operacijas, kurių suma lygi arba viršija 1 000 eurų arba ją atitinkančią sumą užsienio ar virtualiąja valiuta;
+9) per parą atlieka kelias virtualiosios valiutos keitimo operacijas ar sandorius virtualiąja valiuta lėšomis, kurių suma lygi arba viršija 700 eurų arba ją atitinkančią sumą užsienio ar virtualiąja valiuta, arba per parą atlieka kelias virtualiosios valiutos įnešimo į depozitinę virtualiųjų valiutų piniginę arba išėmimo iš jos operacijas, kurių suma lygi arba viršija 700 eurų arba ją atitinkančią sumą užsienio ar virtualiąja valiuta;
 Papildyta straipsnio punktu:
 [Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1374](../../pakeitimai/2022/XIV-1374.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15464
 
 10) per parą atlieka kelias virtualiosios valiutos įgijimo iš pirminį virtualiosios valiutos siūlymą (ICO) vykdančio asmens operacijas, kurių suma lygi arba viršija 3 000 eurų arba ją atitinkančią sumą virtualiąja valiuta.
 Papildyta straipsnio punktu:
@@ -1380,7 +1384,16 @@ Straipsnio dalies pakeitimai:
 
 2. Šio įstatymo 25 straipsnio 1 dalyje nurodyta informacija turi būti pasiekiama per Juridinių asmenų dalyvių informacinę sistemą (JADIS) ir Europos centrinę platformą, įsteigtą pagal Europos Parlamento ir Tarybos direktyvos (ES) 2017/1132 22 straipsnio 1 dalį, 8 metus nuo informacijos apie naudos gavėjus išbraukimo iš Juridinių asmenų dalyvių informacinės sistemos (JADIS) dienos.
 
-3. Juridinių asmenų dalyvių informacinėje sistemoje (JADIS) kaupiama informacija apie naudos gavėjus visiems teisės aktų nustatytomis sąlygomis turintiems teisę ją gauti fiziniams ir juridiniams asmenims teikiama neatlygintinai.
+3. Juridinių asmenų dalyvių informacinėje sistemoje (JADIS) kaupiama informacija apie naudos gavėjus visiems teisės aktų nustatytomis sąlygomis turintiems teisę ją gauti fiziniams ir juridiniams asmenims teikiama už atlyginimą, išskyrus atvejus, kai ji:
+
+1) teikiama juridinių asmenų naudos gavėjams, kai Juridinių asmenų dalyvių informacinėje sistemoje (JADIS) tvarkomi duomenys apie juos;
+
+2) perduodama susijusiems registrams, valstybės informacinėms sistemoms;
+
+3) teikiama valstybės ir savivaldybių institucijoms ir įstaigoms teisės aktuose nustatytoms funkcijoms atlikti pagal prašymą ir (arba) sutartis;
+
+4) teikiama žurnalistams Lietuvos Respublikos visuomenės informavimo įstatymo nustatytomis sąlygomis.
+
 Straipsnio dalies pakeitimai:
 [Nr. XIV-915](../../pakeitimai/2022/XIV-915.md), 2022-01-20, paskelbta TAR 2022-01-27, i. k. 2022-01288
 
