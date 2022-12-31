@@ -1,5 +1,8 @@
 Įstatymas paskelbtas: TAR 2014-12-31, i. k. 2014-21281
 
+Nauja redakcija nuo 2021-08-02:
+[Nr. XIV-225](../../pakeitimai/2021/XIV-225.md), 2021-03-30, paskelbta TAR 2021-04-08, i. k. 2021-07286
+
 LIETUVOS RESPUBLIKOS
 ASMENS TAPATYBĖS KORTELĖS IR PASO
 ĮSTATYMAS
@@ -206,7 +209,9 @@ Straipsnio pakeitimai:
 
 2. Teisėsaugos institucijos ir įstaigos, o kai pilietis yra užsienyje, – Lietuvos Respublikos diplomatinė atstovybė ar konsulinė įstaiga, nustačiusios, kad pilietis naudojasi paskelbta negaliojančia asmens tapatybės kortele ir (ar) paskelbtu negaliojančiu pasu arba kito piliečio asmens tapatybės kortele ir (ar) pasu, privalo šiuos dokumentus paimti ir perduoti Migracijos departamentui.
 
-3. Iš suimto piliečio, taip pat iš piliečio, kuris nuteistas laisvės atėmimo bausme, asmens tapatybės kortelę ir (ar) pasą paima teisėsaugos institucija arba teismas. Piliečiui, kuris paleistas iš suėmimo, lygtinai paleistas iš pataisos įstaigos, kuris atliko bausmę, asmens tapatybės kortelė ir (ar) pasas grąžinami.
+3. Iš suimto piliečio, taip pat iš piliečio, kuris nuteistas laisvės atėmimo bausme, asmens tapatybės kortelę ir (ar) pasą paima teisėsaugos institucija arba teismas. Piliečiui, kuris paleistas iš suėmimo, lygtinai paleistas iš laisvės atėmimo vietų įstaigos, kuris atliko bausmę, asmens tapatybės kortelė ir (ar) pasas grąžinami.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1236](../../pakeitimai/2022/XIV-225--2023-01-01.md), 2022-06-28, paskelbta TAR 2022-07-15, i. k. 2022-15603
 
 10 straipsnis. Atsakomybė
 
@@ -263,4 +268,7 @@ Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1017](../../pakeitimai/2022/XIV-1017.md), 2022-04-14, paskelbta TAR 2022-04-21, i. k. 2022-08107
 Lietuvos Respublikos asmens tapatybės kortelės ir paso įstatymo Nr. XII-1519 5 straipsnio pakeitimo įstatymas
 
-part_361eb9e338354c389bf5ddc2c873c106_end
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1236](../../pakeitimai/2022/XIV-225--2023-01-01.md), 2022-06-28, paskelbta TAR 2022-07-15, i. k. 2022-15603
+Lietuvos Respublikos asmens tapatybės kortelės ir paso įstatymo Nr. XII-1519 9 straipsnio pakeitimo įstatymas
