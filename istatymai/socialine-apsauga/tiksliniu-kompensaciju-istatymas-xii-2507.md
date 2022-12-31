@@ -153,7 +153,9 @@ Straipsnio punkto pakeitimai:
 
 2) asmens, turinčio teisę gauti tikslinę kompensaciją, kardomojo kalinimo (suėmimo) metu;
 
-3) jeigu asmuo, turintis teisę gauti tikslinę kompensaciją, atlieka laisvės atėmimo bausmę (išskyrus atvejus, kai bausmė atliekama atvirose kolonijose, pataisos įstaigos ar kardomojo kalinimo vietos specialiame padalinyje – pusiaukelės namuose);
+3) jeigu asmuo, turintis teisę gauti tikslinę kompensaciją, atlieka laisvės atėmimo bausmę  uždaro arba pusiau atviro tipo bausmės atlikimo vietoje;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1232](../../pakeitimai/2022/XIV-1232.md), 2022-06-28, paskelbta TAR 2022-07-15, i. k. 2022-15598
 
 4) jeigu asmeniui, turinčiam teisę gauti tikslinę kompensaciją, taikomos Lietuvos Respublikos baudžiamojo kodekso 98 straipsnio 1 dalyje nustatytos priverčiamosios stacionarinio stebėjimo specializuotose psichikos sveikatos priežiūros įstaigose medicinos priemonės ar auklėjamojo poveikio priemonė – atidavimas į specialią auklėjimo įstaigą;
 
@@ -306,5 +308,10 @@ Lietuvos Respublikos tikslinių kompensacijų įstatymo Nr. XII-2507 1 straipsni
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1364](../../pakeitimai/2022/XIV-1364.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15458
 Lietuvos Respublikos tikslinių kompensacijų įstatymo Nr. XII-2507 5 ir 9 straipsnių pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1232](../../pakeitimai/2022/XIV-1232.md), 2022-06-28, paskelbta TAR 2022-07-15, i. k. 2022-15598
+Lietuvos Respublikos tikslinių kompensacijų įstatymo Nr. XII-2507 7 straipsnio pakeitimo įstatymas
 
 part_a8e5ae3c69504d7cb9d75726cd814662_end
