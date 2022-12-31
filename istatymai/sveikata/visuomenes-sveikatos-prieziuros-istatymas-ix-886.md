@@ -243,10 +243,11 @@ Nr. X-1150, 2007-05-24, Žin., 2007, Nr. 64-2455 (2007-06-09)
 
 Nacionalinis visuomenės sveikatos centras:
 
-1) vykdo asmens sveikatos priežiūros, papildomosios ir alternatyviosios sveikatos priežiūros, švietimo, stacionarių socialinių paslaugų įstaigų, interneto kavinių ir klubų, keleivių vežimo traukiniais, laivais ir keltais vidaus maršrutais, policijos areštinių ir laisvės atėmimo vietų, juridinių asmenų, valstybės įmonių, savivaldybės įmonių, viešųjų įstaigų, taip pat užsienio valstybių juridinių asmenų ar kitų organizacijų filialų (toliau – įmonė), gaminančių kosmetikos gaminius, kirpyklų, kosmetikos, tatuiruočių kabinetų, grožio salonų, soliariumų, baseinų, skalbyklų, pirčių, saunų, sporto klubų teikiamų paslaugų, apgyvendinimo paslaugų, sveikatingumo paslaugų, kurias teikiant naudojami papildomosios ir alternatyviosios sveikatos priežiūros produktai, gyvūnai ir kiti gyvi organizmai ir kurios nelicencijuojamos pagal Lietuvos Respublikos papildomosios ir alternatyviosios sveikatos priežiūros įstatymą, žmogaus palaikų laidojimo paslaugų (žmogaus palaikų laikymo, paruošimo šarvoti, šarvojimo) teikimo veiklos, balzamavimo ir kremavimo veiklos valstybinę visuomenės sveikatos saugos kontrolę;
+1) vykdo asmens sveikatos priežiūros, papildomosios ir alternatyviosios sveikatos priežiūros, švietimo, stacionarių socialinių paslaugų įstaigų, interneto kavinių ir klubų, keleivių vežimo traukiniais, laivais ir keltais vidaus maršrutais, policijos areštinių ir laisvės atėmimo vietų įstaigos, juridinių asmenų, valstybės įmonių, savivaldybės įmonių, viešųjų įstaigų, taip pat užsienio valstybių juridinių asmenų ar kitų organizacijų filialų (toliau – įmonė), gaminančių kosmetikos gaminius, kirpyklų, kosmetikos, tatuiruočių kabinetų, grožio salonų, soliariumų, baseinų, skalbyklų, pirčių, saunų, sporto klubų teikiamų paslaugų, apgyvendinimo paslaugų, sveikatingumo paslaugų, kurias teikiant naudojami papildomosios ir alternatyviosios sveikatos priežiūros produktai, gyvūnai ir kiti gyvi organizmai ir kurios nelicencijuojamos pagal Lietuvos Respublikos papildomosios ir alternatyviosios sveikatos priežiūros įstatymą, žmogaus palaikų laidojimo paslaugų (žmogaus palaikų laikymo, paruošimo šarvoti, šarvojimo) teikimo veiklos, balzamavimo ir kremavimo veiklos valstybinę visuomenės sveikatos saugos kontrolę;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2773](../../pakeitimai/2020/XIII-2773.md), 2020-01-14, paskelbta TAR 2020-01-29, i. k. 2020-02008
 [Nr. XIV-406](../../pakeitimai/2021/XIV-406.md), 2021-06-17, paskelbta TAR 2021-06-29, i. k. 2021-14509
+[Nr. XIV-1213](../../pakeitimai/2022/XIV-1213.md), 2022-06-28, paskelbta TAR 2022-07-15, i. k. 2022-15578
 
 2) pagal asmenų prašymus, pranešimus, skundus vykdo visuomenės sveikatos saugos reglamentų (higienos normų), kurių kontrolė nėra pavesta kitiems viešojo administravimo subjektams, laikymosi kontrolę (valstybinę visuomenės sveikatos saugos kontrolę) pagal sveikatos apsaugos ministro nustatytą kontroliuojamų sričių sąrašą;
 
@@ -1067,3 +1068,8 @@ Lietuvos Respublikos visuomenės sveikatos priežiūros įstatymo Nr. IX-886 15 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-406](../../pakeitimai/2021/XIV-406.md), 2021-06-17, paskelbta TAR 2021-06-29, i. k. 2021-14509
 Lietuvos Respublikos visuomenės sveikatos priežiūros įstatymo Nr. IX-886 15 ir 21 straipsnių pakeitimo įstatymas
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1213](../../pakeitimai/2022/XIV-1213.md), 2022-06-28, paskelbta TAR 2022-07-15, i. k. 2022-15578
+Lietuvos Respublikos visuomenės sveikatos priežiūros įstatymo Nr. IX-886 15 straipsnio pakeitimo įstatymas
