@@ -418,11 +418,12 @@ Straipsnio pakeitimai:
 
 Apygardos teismai, kaip pirmosios instancijos teismai, nagrinėja civilines bylas:
 
-1) kuriose ieškinio suma didesnė kaip keturiasdešimt tūkstančių eurų, išskyrus šeimos ir darbo teisinių santykių bylas ir bylas dėl neturtinės žalos atlyginimo;
-TAR pastaba. 1 punktas taikomas ieškiniams (pradiniams ar priešieškiniams), pareiškimams, skundams, atskiriesiems skundams, prašymams ir trečiųjų asmenų savarankiškiems reikalavimams, pareikštiems po 2017 m. liepos 1 d.
+1) kuriose ieškinio suma didesnė kaip šimtas tūkstančių eurų, išskyrus šeimos ir darbo teisinių santykių bylas ir bylas dėl neturtinės žalos atlyginimo;
 Straipsnio punkto pakeitimai:
 [Nr. XII-1241](../pakeitimai/2014/XII-771--2015-01-01.md), 2014-10-16, paskelbta TAR 2014-10-28, i. k. 2014-15011
 [Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
+TAR pastaba. 1 punkto nuostatos taikomos nagrinėjant ieškinius (pareiškimus, prašymus, skundus), paduotus po 2023 m. sausio 1 d.
+[Nr. XIV-1349](../pakeitimai/2022/XIV-1202.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15470
 
 2) dėl autorinių neturtinių teisinių santykių;
 
@@ -556,7 +557,10 @@ Straipsnio pakeitimai:
 
 35 straipsnis. Bylos priėmimo kitame teisme tvarka
 
-1. Kiekvieną bylą, iš vieno teismo perduotą nagrinėti kitam teismui šio Kodekso 34 straipsnyje numatytais atvejais ir tvarka, turi besąlygiškai priimti savo žinion tas teismas, kuriam ji perduota, ir jokie ginčai dėl to tarp teismų neleidžiami. Aukštesnės pakopos teismas, konstatavęs, kad byla, vadovaujantis šio Kodekso 34 straipsnio 2 dalies 4 punktu, jam perduota neteisėtai, nutartimi ją perduoda nagrinėti pagal teismingumą. Dėl šios nutarties gali būti duodamas atskirasis skundas.
+1. Kiekvieną bylą, iš vieno teismo perduotą nagrinėti kitam teismui šio Kodekso 34 straipsnyje numatytais atvejais ir tvarka, turi besąlygiškai priimti savo žinion tas teismas, kuriam ji perduota, ir jokie ginčai dėl to tarp teismų neleidžiami.
+Straipsnio dalies pakeitimai:
+TAR pastaba. 1 dalies nuostatos taikomos nagrinėjant ieškinius (pareiškimus, prašymus, skundus), paduotus po 2023 m. sausio 1 d.
+[Nr. XIV-1349](../pakeitimai/2022/XIV-1202.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15470
 
 2. Įsiteisėjus teismo nutarčiai dėl bylos perdavimo nagrinėti kitam teismui, byloje priimti teismų sprendimai ir nutartys negali būti naikinami tuo pagrindu, kad teismas išnagrinėjo bylą pažeisdamas teismingumo taisykles.
 
@@ -917,7 +921,9 @@ Straipsnio pakeitimai:
 
 1. Apygardos teismo pirmininkui konstatavus esminį darbo krūvio skirtumą apylinkės teismuose, esančiuose to apygardos teismo veiklos teritorijoje, apygardos teismo pirmininko nutartimi atsitiktine tvarka atrinktos bylos gali būti priskirtos nagrinėti kito apylinkės teismo, esančio to paties apygardos teismo veiklos teritorijoje, teisėjams.
 
-2. Lietuvos apeliacinio teismo pirmininkui konstatavus esminį darbo krūvio skirtumą apygardų teismuose, Lietuvos apeliacinio teismo pirmininko nutartimi atsitiktine tvarka atrinktos bylos, nagrinėtinos pirmosios instancijos ir (arba) apeliacinės instancijos tvarka, gali būti priskirtos nagrinėti kito apygardos teismo teisėjams.
+2. Lietuvos apeliacinio teismo pirmininkui konstatavus esminį darbo krūvio skirtumą apylinkės teismuose, esančiuose skirtingų apygardos teismų veiklos teritorijose, apygardų teismuose, Lietuvos apeliacinio teismo pirmininko nutartimi atsitiktine tvarka atrinktos šiems teismams pagal kompetenciją priskirtos nagrinėti bylos gali būti priskirtos nagrinėti kito apygardos teismo veiklos teritorijoje veikiančio apylinkės teismo teisėjams arba kito apygardos teismo teisėjams.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1582](../pakeitimai/2022/XIV-1202.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25132
 
 3. Nagrinėti kito teismo teisėjams gali būti priskiriamos bylos, kurios dar nėra paskirtos konkrečiam teisėjui (teisėjų kolegijai).
 
@@ -925,7 +931,9 @@ Straipsnio pakeitimai:
 
 5. Nagrinėti kito teismo teisėjams priskirtos bylos paskirstomos ir teisėjų kolegijos, kai bylą nagrinėja ne vienas teisėjas, sudaromos Teismų įstatymo nustatyta tvarka iš teismo, kurio teisėjams jos priskirtos, teisėjų. Teisėją skiria, reikiamais atvejais teisėjų kolegiją sudaro ir jos pirmininką bei pranešėją skiria, įstatymų numatytais atvejais pakeičia teismo, kuriame dirba teisėjas (teisėjai), pirmininkas arba Civilinių bylų skyriaus pirmininkas. Kitus su nagrinėti kito teismo teisėjams priskirtomis bylomis susijusius procesinius klausimus, kuriuos spręsti įstatymuose priskirta teismo pirmininkui, Civilinių bylų skyriaus pirmininkui arba jų paskirtam teisėjui, sprendžia atitinkamai teismo, kuriam byla teisminga, pirmininkas, Civilinių bylų skyriaus pirmininkas arba jų paskirtas teisėjas.
 
-6. Šiame straipsnyje nustatytais pagrindais pirmiausiai nagrinėti kito teismo teisėjams priskiriamos bylos, kurios šio kodekso nustatytais atvejais gali būti nagrinėjamos rašytinio proceso tvarka, taip pat bylos, kurias nagrinėja vienas teisėjas.
+6. Šiame straipsnyje nustatytais pagrindais pirmiausiai nagrinėti kito teismo teisėjams priskiriamos bylos, kurios šio kodekso nustatytais atvejais gali būti nagrinėjamos rašytinio proceso tvarka, taip pat bylos, kurias nagrinėja vienas teisėjas. Kitam apylinkės teismui nagrinėti gali būti priskiriamos bylos, nagrinėtinos pirmosios instancijos tvarka, o kitam apygardos teismui – pirmosios ir (arba) apeliacinės instancijos tvarka nagrinėtinos bylos.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1582](../pakeitimai/2022/XIV-1202.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25132
 
 Papildyta straipsniu:
 [Nr. XII-2247](../pakeitimai/2015/XII-2247.md), 2015-12-23, paskelbta TAR 2016-01-04, i. k. 2016-00049
@@ -1184,7 +1192,10 @@ Straipsnio dalies pakeitimai:
 
 6. Už skundus dėl arbitražo sprendimo mokamas penkių šimtų eurų žyminis mokestis.
 
-7. Šiame straipsnyje nurodytus procesinius dokumentus ir jų priedus pateikiant teismui tik elektroninių ryšių priemonėmis, mokama 75 procentai už atitinkamą procesinį dokumentą mokėtinos žyminio mokesčio sumos, bet ne mažiau kaip penki eurai.
+7. Šiame straipsnyje nurodytus procesinius dokumentus ir jų priedus pateikiant teismui tik elektroninių ryšių priemonėmis bei išreiškus pageidavimą procesinius dokumentus gauti tik šiomis priemonėmis, mokama 75 procentai už atitinkamą procesinį dokumentą mokėtinos žyminio mokesčio sumos, bet ne mažiau kaip penki eurai.
+Straipsnio dalies pakeitimai:
+TAR pastaba. 7 dalies nuostatos taikomos nagrinėjant ieškinius (pareiškimus, prašymus, skundus), paduotus po 2023 m. sausio 1 d.
+[Nr. XIV-1349](../pakeitimai/2022/XIV-1202.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15470
 
 8. Jeigu prieš kreipdamosi į teismą šalys ginčą sprendė mediacijos būdu, mokama 75 procentai šio straipsnio 1 dalyje nurodytos mokėtinos žyminio mokesčio sumos, bet ne mažiau kaip penki eurai. Šioje dalyje nurodytu atveju teismui turi būti pateikti rašytiniai įrodymai apie ginčo sprendimą mediacijos būdu. Šioje dalyje nurodyta žyminio mokesčio lengvata netaikoma, jeigu paaiškėja, kad šalis prašymą perduoti ginčą spręsti mediacijos būdu pareiškė nesąžiningai arba nesąžiningai naudojosi mediacija, arba mediacijos metu reiškė nesąžiningus prašymus. Šioje dalyje nurodyta žyminio mokesčio lengvata taip pat netaikoma, kai Lietuvos Respublikos mediacijos įstatymo nustatyta tvarka buvo vykdoma privalomoji mediacija.
 Papildyta straipsnio dalimi:
@@ -1212,7 +1223,9 @@ Straipsnio pakeitimai:
 
 2. Taikytinas indeksas apskaičiuojamas laikotarpiui nuo įstatymo, kuriame nustatytas žyminis mokestis ir teismo baudos, įsigaliojimo mėnesio iki kiekvieno ketvirčio pradžios.
 
-3. Vyriausybės įgaliota institucija teismų taikomus indeksus skelbia vieną kartą per ketvirtį teisės aktams oficialiai skelbti nustatyta tvarka.
+3. Vyriausybės įgaliota institucija teismų taikomus indeksus skelbia vieną kartą per ketvirtį Oficialiosios statistikos portale.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1349](../pakeitimai/2022/XIV-1202.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15470
 
 4. Paskelbtas indeksas taikomas nuo atitinkamo ketvirčio antro mėnesio 1 dienos.
 
@@ -1322,7 +1335,14 @@ Straipsnio pakeitimai:
 
 2. Jeigu ieškinio reikalavimai padidinami, trūkstama žyminio mokesčio suma primokama pagal padidintą ieškinio sumą.
 
-3. Jeigu šalis žyminio mokesčio neprimoka, ieškinys gali būti paliktas nenagrinėtas visas arba ta reikalavimų dalis, už kurią žyminis mokestis neprimokėtas.
+3. Jeigu šalis bylos nagrinėjimo metu atsisako procesinius dokumentus gauti tik elektroninių ryšių priemonėmis ir buvo taikyta šio Kodekso 80 straipsnio 7 dalyje nurodyta žyminio mokesčio lengvata, šalis primoka trūkstamą žyminio mokesčio dalį.
+Papildyta straipsnio dalimi:
+TAR pastaba. 3 dalies nuostatos taikomos nagrinėjant ieškinius (pareiškimus, prašymus, skundus), paduotus po 2023 m. sausio 1 d.
+[Nr. XIV-1349](../pakeitimai/2022/XIV-1202.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15470
+
+4. Jeigu šalis žyminio mokesčio neprimoka, ieškinys gali būti paliktas nenagrinėtas visas arba ta reikalavimų dalis, už kurią žyminis mokestis neprimokėtas.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XIV-1349](../pakeitimai/2022/XIV-1202.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15470
 
 87 straipsnis. Žyminio mokesčio grąžinimas
 
@@ -1738,9 +1758,17 @@ Straipsnio dalies pakeitimai:
 
 5) aplinkybės, patvirtinančios procesinio dokumento dalyką, ir įrodymai, patvirtinantys šias aplinkybes;
 
-6) priedai, pridedami prie pateikiamo procesinio dokumento;
+6) dalyvaujančio byloje asmens nuomonė dėl bylos nagrinėjimo naudojant informacines ir elektroninių ryšių technologijas (per vaizdo konferencijas, telekonferencijas ir kitaip);
+Papildyta straipsnio punktu:
+[Nr. XIV-1582](../pakeitimai/2022/XIV-1202.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25132
 
-7) procesinį dokumentą paduodančio asmens parašas ir dokumento surašymo data.
+7) priedai, pridedami prie pateikiamo procesinio dokumento;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XIV-1582](../pakeitimai/2022/XIV-1202.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25132
+
+8) procesinį dokumentą paduodančio asmens parašas ir dokumento surašymo data.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XIV-1582](../pakeitimai/2022/XIV-1202.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25132
 
 3. Procesiniame dokumente, kuriuo atsisakoma pareikšto ieškinio, atskirojo, apeliacinio ar kasacinio skundo, turi būti pažymėta, kad pareiškėjui žinomos atsisakymo procesinės pasekmės. Procesiniame dokumente, kuriuo teismo prašoma patvirtinti šalių sudarytą taikos sutartį, turi būti pažymėta, kad pareiškėjams žinomos taikos sutarties patvirtinimo pasekmės.
 
@@ -1795,7 +1823,10 @@ Straipsnio pakeitimai:
 
 4. Klaidingas procesinio dokumento pavadinimo nurodymas, teismo pavadinimo nenurodymas, atsiskaitomosios sąskaitos numerio ar kredito įstaigos rekvizitų nenurodymas, procesinio dokumento surašymo datos nenurodymas arba kiti netikslumai, kurie nesudaro esminių kliūčių tolesnei proceso eigai, nėra kliūtis atlikti procesinius veiksmus, kurių yra prašoma pateiktame procesiniame dokumente, ir nėra pagrindas taikyti šio straipsnio 2 dalį.
 
-5. Teismo nutartis pašalinti procesinio dokumento trūkumus yra įteikiama tik šį dokumentą pateikusiam asmeniui. Ši nutartis gali būti skundžiama atskiruoju skundu. Atskiruoju skundu taip pat gali būti skundžiama teismo nutartis, kuria procesinis dokumentas grąžintas dėl to, kad nepašalinti jo trūkumai.
+5. Teismo nutartis pašalinti procesinio dokumento trūkumus yra įteikiama tik šį dokumentą pateikusiam asmeniui. Ši nutartis atskiruoju skundu neskundžiama. Atskiruoju skundu gali būti skundžiama teismo nutartis, kuria procesinis dokumentas grąžintas dėl to, kad nepašalinti jo trūkumai.
+Straipsnio dalies pakeitimai:
+TAR pastaba. 5 dalies nuostatos taikomos nagrinėjant ieškinius (pareiškimus, prašymus, skundus), paduotus po 2023 m. sausio 1 d.
+[Nr. XIV-1349](../pakeitimai/2022/XIV-1202.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15470
 
 6. Jeigu procesinis dokumentas paduodamas teismui, kuris nekompetentingas jį nagrinėti, šio teismo pirmininkas, jo pavaduotojas, Civilinių bylų skyriaus pirmininkas ar jų paskirtas teisėjas, mutatis mutandis taikydami šio Kodekso 137 straipsnio nuostatas, nutartimi atsisako tokį dokumentą priimti ir grąžina jį padavusiam asmeniui, nurodydami, į kurią instituciją ar teismą pareiškėjui reikia kreiptis.
 
@@ -1910,24 +1941,27 @@ Straipsnio pakeitimai:
 Straipsnio pakeitimai:
 [Nr. XI-1480](../pakeitimai/2011/XI-1480.md), 2011-06-21, Žin., 2011, Nr. 85-4126 (2011-07-13)
 
-125 straipsnis. Procesinių dokumentų įteikimas sukarintoms organizacijoms ir laisvės atėmimo vietose laikomiems asmenims
+125 straipsnis. Procesinių dokumentų įteikimas sukarintoms organizacijoms ir laisvės atėmimo vietų įstaigoje laikomiems asmenims
 
 1. Procesiniai dokumentai sukarintoms organizacijoms šio Kodekso nustatyta tvarka įteikiami atitinkamos organizacijos ar jos padalinio vadui arba budėtojui.
 
-2. Laisvės atėmimo vietose laikomiems asmenims procesiniai dokumentai įteikiami per atitinkamos laisvės atėmimo vietos administraciją.
+2. Laisvės atėmimo vietų įstaigoje laikomiems asmenims procesiniai dokumentai įteikiami per laisvės atėmimo vietų įstaigos administraciją.
 
 Straipsnio pakeitimai:
 [Nr. XI-1480](../pakeitimai/2011/XI-1480.md), 2011-06-21, Žin., 2011, Nr. 85-4126 (2011-07-13)
+Straipsnio pakeitimai:
+[Nr. XIV-1202](../pakeitimai/2022/XIV-1202.md), 2022-06-28, paskelbta TAR 2022-07-15, i. k. 2022-15564
 
 126 straipsnis. Atsakomybė už pareigų, susijusių su procesinių dokumentų įteikimu, nevykdymą
 
-Kai dalyvaujančio byloje asmens atstovas, kartu su fiziniu asmeniu gyvenantis pilnametis šeimos narys, įgaliotas asmuo su byla susijusiems procesiniams dokumentams gauti, juridinio asmens vadovas, kitas juridinių asmenų registre nurodytas valdymo organo narys, juridinio asmens atstovas teisme, juridinio asmens raštinės darbuotojas ar darbovietės administracija, sukarintos organizacijos ar jos padalinio vadas arba budėtojas, laisvės atėmimo vietos administracija be svarbių priežasčių atsisako priimti pagal šio Kodekso nuostatas įteikiamus procesinius dokumentus arba, priėmę procesinius dokumentus, pagal šio Kodekso reikalavimus nepraneša apie gautus procesinius dokumentus ar neperduoda jų adresatui, arba nevykdo kitų šiame Kodekse nustatytų pareigų, susijusių su procesinių dokumentų įteikimu, teismas turi teisę skirti jiems baudą iki trijų šimtų eurų.
+Kai dalyvaujančio byloje asmens atstovas, kartu su fiziniu asmeniu gyvenantis pilnametis šeimos narys, įgaliotas asmuo su byla susijusiems procesiniams dokumentams gauti, juridinio asmens vadovas, kitas juridinių asmenų registre nurodytas valdymo organo narys, juridinio asmens atstovas teisme, juridinio asmens raštinės darbuotojas ar darbovietės administracija, sukarintos organizacijos ar jos padalinio vadas arba budėtojas, laisvės atėmimo vietų įstaigos administracija be svarbių priežasčių atsisako priimti pagal šio Kodekso nuostatas įteikiamus procesinius dokumentus arba, juos priėmę, pagal šio Kodekso reikalavimus nepraneša apie tai ar šių dokumentų neperduoda  adresatui, arba nevykdo kitų šiame Kodekse nustatytų pareigų, susijusių su procesinių dokumentų įteikimu, teismas turi teisę skirti jiems baudą iki trijų šimtų eurų.
 Straipsnio pakeitimai:
 [Nr. XI-1480](../pakeitimai/2011/XI-1480.md), 2011-06-21, Žin., 2011, Nr. 85-4126 (2011-07-13)
 
 Straipsnio pakeitimai:
 [Nr. XII-1241](../pakeitimai/2014/XII-771--2015-01-01.md), 2014-10-16, paskelbta TAR 2014-10-28, i. k. 2014-15011
 [Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
+[Nr. XIV-1202](../pakeitimai/2022/XIV-1202.md), 2022-06-28, paskelbta TAR 2022-07-15, i. k. 2022-15564
 
 127 straipsnis. Procesinių dokumentų įteikimas teisme
 
@@ -2006,7 +2040,9 @@ Straipsnio pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XII-2479](../pakeitimai/2016/XII-2479.md), 2016-06-23, paskelbta TAR 2016-06-30, i. k. 2016-17983
 
-3) teismo posėdžio ar atskiro procesinio veiksmo atlikimo vieta ir laikas;
+3) teismo posėdžio ar atskiro procesinio veiksmo atlikimo vieta ir laikas, o tuo atveju, kai posėdis organizuojamas naudojant informacines ir elektroninių ryšių technologijas (per vaizdo konferencijas, telekonferencijas ir kitaip), – prisijungimo prie posėdžio duomenys;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1582](../pakeitimai/2022/XIV-1202.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25132
 
 4) bylos, apie kurią adresatas informuojamas ar į kurią šaukiamas, pavadinimas;
 
@@ -2425,7 +2461,9 @@ Straipsnio pakeitimai:
 
 154 straipsnis. Teismo posėdžių skyrimas ir vieta
 
-1. Teismo posėdžių vietą, datą ir laiką skiria teismas. Apie tą dieną vykstančius teismo posėdžius skelbiama teismo, o kai teismas sudarytas iš teismo rūmų, – teismo rūmų, į kuriuos paskirti teisėjas ar teisėjai nagrinėja bylą, skelbimų lentoje.
+1. Teismo posėdžių vietą, datą ir laiką skiria teismas. Siekiant užtikrinti teismo posėdžių viešumą, apie tą dieną vykstančius teismo posėdžius skelbiama teismo, o kai teismas sudarytas iš teismo rūmų, – teismo rūmų, į kuriuos paskirti teisėjas ar teisėjai nagrinėja bylą, skelbimų lentoje ir specialiame interneto tinklalapyje.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1582](../pakeitimai/2022/XIV-1202.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25132
 
 2. Teismo posėdžiai vyksta teismo, nagrinėjančio bylą, patalpose, o kai teismas sudarytas iš teismo rūmų, – teismo rūmų, į kuriuos yra paskirti bylą nagrinėjantis teisėjas ar teisėjai, patalpose.
 
@@ -2559,7 +2597,10 @@ Straipsnio dalies pakeitimai:
 
 3. Atidėdamas bylos nagrinėjimą, teismas gali apklausti atvykusius liudytojus, jeigu teismo posėdyje yra dalyvaujantys byloje asmenys arba jeigu jų nėra be svarbių priežasčių. Apklausti liudytojai paprastai iš naujo į teismo posėdį nešaukiami, tačiau išimtiniais atvejais teismo nutartimi jie gali būti antrą kartą šaukiami į kitą teismo posėdį.
 
-4. Bylos nagrinėjimą atidėjus, byla nagrinėjama iš pradžių. Kai dalyvaujantys byloje asmenys neprieštarauja, bylos nagrinėjimas gali būti pradėtas nuo to procesinio veiksmo, kurį atlikus bylos nagrinėjimas buvo atidėtas.
+4. Bylos nagrinėjimą atidėjus, byla pradedama nagrinėti nuo to procesinio veiksmo, kurį atlikus jos nagrinėjimas buvo atidėtas. Dalyvaujančių byloje asmenų prašymu byla, kurios nagrinėjimas buvo atidėtas, gali būti nagrinėjama iš pradžių.
+Straipsnio dalies pakeitimai:
+TAR pastaba. 4 dalies nuostatos taikomos nagrinėjant ieškinius (pareiškimus, prašymus, skundus), paduotus po 2023 m. sausio 1 d.
+[Nr. XIV-1349](../pakeitimai/2022/XIV-1202.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15470
 
 1623 straipsnis. Bylos sustabdymas
 
@@ -2746,12 +2787,18 @@ Straipsnio pakeitimai:
 
 1752 straipsnis. Vaizdo konferencijų, telekonferencijų naudojimas
 
-1. Proceso dalyvių dalyvavimas teismo posėdžiuose ir liudytojo apklausa jo buvimo vietoje gali būti užtikrinami naudojant informacines ir elektroninių ryšių technologijas (per vaizdo konferencijas, telekonferencijas ir kitaip). Teisingumo ministro nustatyta tvarka naudojant šias technologijas, turi būti užtikrintas patikimas proceso dalyvių tapatybės nustatymas ir duomenų (įrodymų) objektyvus fiksavimas ir pateikimas.
+1. Bylų nagrinėjimas ir byloje dalyvaujančių asmenų bei kitų proceso dalyvių dalyvavimas teismo posėdžiuose gali būti užtikrinamas naudojant informacines ir elektroninių ryšių technologijas (per vaizdo konferencijas, telekonferencijas ir kitaip) teisingumo ministro nustatyta tvarka, suderinta su Teisėjų taryba. Naudojant šias technologijas, turi būti užtikrintas patikimas byloje dalyvaujančių asmenų ir kitų proceso dalyvių tapatybės nustatymas, duomenų (įrodymų) objektyvus fiksavimas ir pateikimas, galimybė naudotis procesinėmis teisėmis ir bylos nagrinėjimo teisme viešumas, taip pat konfidencialus byloje dalyvaujančių asmenų bendravimas su advokatu (atstovu).
 
-2. Įrodymams rinkti gali būti naudojamos informacinės ir elektroninių ryšių technologijos (vaizdo konferencijos, telekonferencijos ir kita)
+2. Kai byla žodinio proceso tvarka nagrinėjama naudojant saugias informacines ir elektroninių ryšių technologijas (per vaizdo konferencijas, telekonferencijas ir kitaip), teisėjų kolegijos nariai teismo posėdyje gali dalyvauti iš skirtingų teismo (teismo rūmų) patalpų.
 
-Skirsnis papildytas straipsniu:
+3. Bylą nagrinėjant naudojant informacines ir elektroninių ryšių technologijas (per vaizdo konferencijas, telekonferencijas ir kitaip), byloje dalyvaujantys asmenys ir kiti proceso dalyviai gali būti skirtingose teismo (teismo rūmų) ar ne teismo patalpose.
+
+4. Įrodymams rinkti gali būti naudojamos informacinės ir elektroninių ryšių technologijos (vaizdo konferencijos, telekomunikacijos ir kita).
+
+Straipsnio pakeitimai:
 [Nr. XI-1480](../pakeitimai/2011/XI-1480.md), 2011-06-21, Žin., 2011, Nr. 85-4126 (2011-07-13)
+Straipsnio pakeitimai:
+[Nr. XIV-1582](../pakeitimai/2022/XIV-1202.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25132
 
 II DALIS
 PROCESAS PIRMOSIOS INSTANCIJOS TEISME
@@ -2869,10 +2916,11 @@ Antrasis skirsnis
 
 5. Šalies apklausai prilyginama atstovo, vieno iš bendrininkų (procesinio bendrininkavimo atveju) bei tikrojo ūkinės bendrijos nario arba individualios (personalinės) įmonės savininko, kai šalimi byloje yra ūkinė bendrija arba individuali (personalinė) įmonė, apklausa. Trečiojo asmens apklausai prilyginama atstovo bei tikrojo ūkinės bendrijos nario arba individualios (personalinės) įmonės savininko, kai trečiuoju asmeniu byloje yra ūkinė bendrija arba individuali (personalinė) įmonė, apklausa.
 
-6. Prieš atliekant šalies ar trečiojo asmens apklausą, šalis ir trečiasis asmuo, turintys procesinį veiksnumą, taip pat jų atstovai pagal įstatymą prisiekia padėję ranką ant Lietuvos Respublikos Konstitucijos šiais žodžiais: „Aš, (vardas, pavardė), garbingai ir sąžiningai pasižadu sakyti byloje tiesą.“ Prisiekusi šalis ar trečiasis asmuo, taip pat jų atstovai pagal įstatymą pasirašo priesaikos tekstą, išskyrus atvejus, kai apklausa vyksta naudojant informacines ir elektroninių ryšių technologijas. Už priesaikos sulaužymą teismas šaliai ar trečiajam asmeniui, taip pat jų atstovams pagal įstatymą turi teisę skirti iki trijų šimtų eurų baudą.
+6. Prieš atliekant šalies ar trečiojo asmens apklausą, šalis ir trečiasis asmuo, turintys procesinį veiksnumą, taip pat jų atstovai pagal įstatymą prisiekia šiais žodžiais: „Aš, (vardas, pavardė), garbingai ir sąžiningai pasižadu sakyti byloje tiesą.“ Prisiekusi šalis ar trečiasis asmuo, taip pat jų atstovai pagal įstatymą pasirašo priesaikos tekstą. Tais atvejais, kai teismo posėdis ar apklausa vyksta naudojant informacines ir elektroninių ryšių technologijas (per vaizdo konferencijas, telekonferencijas ir kitaip), priesaikos tekstas nepasirašomas. Už priesaikos sulaužymą teismas šaliai ar trečiajam asmeniui, taip pat jų atstovams pagal įstatymą turi teisę skirti iki trijų šimtų eurų baudą.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1241](../pakeitimai/2014/XII-771--2015-01-01.md), 2014-10-16, paskelbta TAR 2014-10-28, i. k. 2014-15011
 [Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
+[Nr. XIV-1582](../pakeitimai/2022/XIV-1202.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25132
 
 Straipsnio pakeitimai:
 [Nr. XI-1480](../pakeitimai/2011/XI-1480.md), 2011-06-21, Žin., 2011, Nr. 85-4126 (2011-07-13)
@@ -2943,10 +2991,11 @@ Straipsnio pakeitimai:
 
 3. Teismas nustato liudytojo asmens tapatybę, išaiškina liudytojo teises ir pareigas bei atsakomybę už priesaikos sulaužymą ir kitų liudytojo pareigų nevykdymą ar netinkamą vykdymą.
 
-4. Prieš duodamas parodymus, liudytojas žodžiu prisiekia padėjęs ranką ant Lietuvos Respublikos Konstitucijos šiais žodžiais: „Aš, (vardas, pavardė), garbingai ir sąžiningai pasižadu sakyti byloje tiesą, nieko nenuslėpdamas, nepridėdamas ir nepakeisdamas.“ Prisiekęs liudytojas pasirašo priesaikos tekstą, išskyrus atvejus, kai parodymai duodami naudojant informacines ir elektroninių ryšių technologijas. Liudytojo pasirašytas priesaikos tekstas pridedamas prie bylos. Liudytojo, kurio konfidencialumas užtikrintas Pranešėjų apsaugos įstatymo nustatyta tvarka, priesaikos tekstas laikomas voke ir saugomas atskirai nuo bylos medžiagos.
+4. Prieš duodamas parodymus, liudytojas žodžiu prisiekia šiais žodžiais: „Aš, (vardas, pavardė), garbingai ir sąžiningai pasižadu sakyti byloje tiesą, nieko nenuslėpdamas, nepridėdamas ir nepakeisdamas.“ Prisiekęs liudytojas pasirašo priesaikos tekstą. Liudytojo pasirašytas priesaikos tekstas pridedamas prie bylos. Liudytojo, kurio konfidencialumas užtikrinamas Pranešėjų apsaugos įstatymo nustatyta tvarka, priesaikos tekstas laikomas voke ir saugomas atskirai nuo bylos medžiagos. Tais atvejais, kai teismo posėdis vyksta ar parodymai duodami naudojant informacines ir elektroninių ryšių technologijas (per vaizdo konferencijas, telekonferencijas ir kitaip), priesaikos tekstas nepasirašomas.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 [Nr. XIII-1846](../pakeitimai/2018/XIII-535--2019-01-01.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21876
+[Nr. XIV-1582](../pakeitimai/2022/XIV-1202.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25132
 
 5. Išsiaiškinęs liudytojo santykius su šalimis, trečiaisiais asmenimis bei kitas aplinkybes, turinčias reikšmės liudytojo parodymams įvertinti (liudytojo išsilavinimą, veiklos sritį ar kt.), teismas pasiūlo liudytojui teisingai pasakyti teismui viską, ką jis žino byloje, ir vengti pateikti informaciją, kurios šaltinio jis negali nurodyti.
 
@@ -3165,7 +3214,9 @@ Straipsnio pakeitimai:
 
 217 straipsnis. Eksperto apklausa
 
-1. Eksperto išvada balsu perskaitoma teismo posėdyje. Prieš perskaitant eksperto išvadą, ekspertizę atlikęs teismo posėdyje dalyvaujantis ekspertas (ekspertai) prisiekia padėjęs (padėję) ranką ant Lietuvos Respublikos Konstitucijos šiais žodžiais: „Aš, (vardas, pavardė), garbingai prisiekiu, kad sąžiningai vykdysiu savo pareigą remiantis visomis turimomis žiniomis pateikti objektyvią ir pagrįstą išvadą byloje“. Jeigu ekspertizė atliekama ne teismo posėdžio metu, eksperto pasirašytas priesaikos tekstas yra ekspertizės akto sudedamoji dalis. Į Lietuvos Respublikos teismo ekspertų sąrašą įrašyti ekspertai, prisiekę įrašant juos į Lietuvos Respublikos teismo ekspertų sąrašą, neturi prisiekti teisme ir laikomi įspėtais dėl atsakomybės už melagingos išvados ir paaiškinimų davimą.
+1. Eksperto išvada balsu perskaitoma teismo posėdyje. Prieš perskaitant eksperto išvadą, ekspertizę atlikęs teismo posėdyje dalyvaujantis ekspertas (ekspertai) prisiekia šiais žodžiais: „Aš, (vardas, pavardė), garbingai prisiekiu, kad sąžiningai vykdysiu savo pareigą remiantis visomis turimomis žiniomis pateikti objektyvią ir pagrįstą išvadą byloje.“ Jeigu ekspertizė atliekama ne teismo posėdžio metu, eksperto pasirašytas priesaikos tekstas yra ekspertizės akto sudedamoji dalis. Į Lietuvos Respublikos teismo ekspertų sąrašą įrašyti ekspertai, prisiekę įrašant juos į Lietuvos Respublikos teismo ekspertų sąrašą, neturi prisiekti teisme ir laikomi įspėtais dėl atsakomybės už melagingos išvados ir paaiškinimų davimą.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1582](../pakeitimai/2022/XIV-1202.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25132
 
 2. Teismas turi teisę pasiūlyti ekspertui, kad jis savo išvadą išaiškintų žodžiu. Žodinis išaiškinimas įrašomas į teismo posėdžio protokolą.
 
@@ -3482,7 +3533,9 @@ Paskirtu laiku posėdžio pirmininkas pradeda teismo posėdį ir paskelbia, kuri
 
 1. Posėdžio pirmininkas išaiškina vertėjui jo pareigą išversti asmenų, nemokančių valstybinės kalbos, kuria vyksta procesas, paaiškinimus, parodymus, pareiškimus, o asmenims, nemokantiems kalbos, kuria vyksta procesas, – paaiškinimų, parodymų, pareiškimų, balsu perskaitomų dokumentų turinį, taip pat posėdžio pirmininko patvarkymus, teismo nutartis ir sprendimą.
 
-2. Prieš atlikdamas savo pareigas, vertėjas, padėjęs ranką ant Lietuvos Respublikos Konstitucijos, prisiekia šiais žodžiais: „Aš, (vardas, pavardė), pasižadu sąžiningai vykdyti vertėjo pareigas pasitelkdamas (pasitelkdama) visus savo sugebėjimus“. Prisiekęs vertėjas pasirašo priesaikos tekstą ir šis pridedamas prie bylos.
+2. Prieš atlikdamas savo pareigas, vertėjas prisiekia šiais žodžiais: „Aš, (vardas, pavardė), pasižadu sąžiningai vykdyti vertėjo pareigas pasitelkdamas (pasitelkdama) visus savo sugebėjimus.“ Prisiekęs vertėjas pasirašo priesaikos tekstą ir šis pridedamas prie bylos. Tais atvejais, kai teismo posėdis vyksta ar vertėjas jame dalyvauja naudodamasis informacinėmis ir elektroninių ryšių technologijomis (per vaizdo konferencijas, telekonferencijas ir kitaip), vertėjas priesaikos teksto nepasirašo.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1582](../pakeitimai/2022/XIV-1202.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25132
 
 3. Vertėjas įspėjamas, kad už priesaikos sulaužymą jis atsako Baudžiamojo kodekso nustatyta tvarka.
 
@@ -3985,7 +4038,10 @@ Straipsnio pakeitimai:
 
 1. Teismas turi teisę dalyvaujančių byloje asmenų prašymu ar savo iniciatyva, atsižvelgdamas į turtinę abiejų šalių padėtį ar kitas aplinkybes, sprendimo įvykdymą atidėti ar išdėstyti, taip pat pakeisti sprendimo vykdymo tvarką. Jeigu teismo sprendimui, kuriuo iš Lietuvos valstybės priteistos mokėtinos sumos, įvykdyti reikalingos sumos nenumatytos patvirtintame valstybės biudžete, šio sprendimo įvykdymas atsakovo prašymu gali būti atidėtas kitiems biudžetiniams metams. Skubiai vykdytino sprendimo ar jo dalies įvykdymą atidėti ar išdėstyti negalima.
 
-2. Jeigu šio straipsnio 1 dalyje nurodyti klausimai nebuvo išspręsti teismo sprendimu, jie išnagrinėjami teismo posėdyje, pranešus dalyvaujantiems byloje asmenims. Šių asmenų neatvykimas nekliudo išspręsti teismui iškeltą klausimą.
+2. Jeigu šio straipsnio 1 dalyje nurodyti klausimai nebuvo išspręsti teismo sprendimu, jie išnagrinėjami rašytinio proceso tvarka, pranešus apie tai dalyvaujantiems byloje asmenims, išskyrus atvejus, kai šiuos klausimus žodinio proceso tvarka prašo išspręsti bent vienas dalyvaujantis byloje asmuo arba teismas pripažįsta, kad juos būtina nagrinėti žodinio proceso tvarka.
+Straipsnio dalies pakeitimai:
+TAR pastaba. 2 dalies nuostatos taikomos nagrinėjant ieškinius (pareiškimus, prašymus, skundus), paduotus po 2023 m. sausio 1 d.
+[Nr. XIV-1349](../pakeitimai/2022/XIV-1202.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15470
 
 3. Dėl teismo nutarties sprendimo vykdymo atidėjimo ar išdėstymo, taip pat sprendimo vykdymo tvarkos pakeitimo gali būti duodamas atskirasis skundas.
 
@@ -4868,7 +4924,10 @@ Straipsnio pakeitimai:
 
 350 straipsnis. Kasacinio skundo priėmimo tvarka
 
-1. Kasacinio skundo priėmimo klausimą sprendžia Lietuvos Aukščiausiojo Teismo pirmininko ar šio teismo Civilinių bylų skyriaus pirmininko iš trijų teisėjų sudaryta atrankos kolegija. Kasacinis skundas laikomas priimtu, jeigu už jį balsavo bent vienas iš atrankos kolegijos narių. Kasacinio skundo priėmimo klausimas išsprendžiamas priimant nutartį rašytinio proceso tvarka. Teisėjo dalyvavimas atrankos kolegijoje, sprendžiant joje tam tikro kasacinio skundo priėmimo klausimą, netrukdo jam nagrinėti bylą pagal tą kasacinį skundą kasacine tvarka.
+1. Kasacinio skundo priėmimo klausimą sprendžia Lietuvos Aukščiausiojo Teismo pirmininko ar šio teismo Civilinių bylų skyriaus pirmininko nutartimi iš trijų teisėjų sudaryta atrankos kolegija. Kasacinis skundas laikomas priimtu, jeigu už jį balsavo bent vienas iš atrankos kolegijos narių. Kasacinio skundo priėmimo klausimas išsprendžiamas priimant nutartį rašytinio proceso tvarka. Teisėjo dalyvavimas atrankos kolegijoje, sprendžiant tam tikro kasacinio skundo priėmimo klausimą, netrukdo jam nagrinėti bylą pagal tą kasacinį skundą kasacine tvarka.
+Straipsnio dalies pakeitimai:
+TAR pastaba. 1 dalies nuostatos taikomos nagrinėjant ieškinius (pareiškimus, prašymus, skundus), paduotus po 2023 m. sausio 1 d.
+[Nr. XIV-1349](../pakeitimai/2022/XIV-1202.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15470
 
 2. Kasacinį skundą atsisakoma priimti, jeigu jis:
 
@@ -4897,6 +4956,11 @@ Straipsnio pakeitimai:
 7. Apie priimto kasacinio skundo įrašymą į Lietuvos Aukščiausiajame Teisme kasacine tvarka nagrinėtinų bylų sąrašą pranešama šalims. Kartu su pranešimu apie kasacinio skundo įrašymą į šį sąrašą šalims ir tretiesiems asmenims išsiunčiama kasacinio skundo kopija.
 
 8. Išsprendus kasacinio skundo priėmimo klausimą, kasacinio skundo papildyti ar pakeisti negalima.
+
+9. Šio straipsnio 1 dalyje nurodyta nutartis dėl tam tikram veiklos laikotarpiui sudarytos atrankos kolegijos paskelbiama Lietuvos Aukščiausiojo Teismo interneto tinklalapyje likus ne mažiau kaip 6 darbo dienoms iki šios kolegijos veiklos pradžios. Nutartis, kuria atrankos kolegijos sudėtis pakeičiama tam tikram veiklos laikotarpiui, paskelbiama Lietuvos Aukščiausiojo Teismo interneto tinklalapyje tą pačią dieną, kurią buvo priimta. Apie šią nutartį ne vėliau kaip kitą darbo dieną po jos priėmimo pranešama dalyvaujantiems byloje asmenims, kurių paduoti procesiniai dokumentai nebuvo išnagrinėti iki atrankos kolegijos sudėties pakeitimo. Nutartis, kuria atrankos kolegijos sudėtis pakeista konkrečioje byloje, ne vėliau kaip kitą darbo dieną išsiunčiama dalyvaujantiems byloje asmenims.
+Papildyta straipsnio dalimi:
+TAR pastaba. 9 dalies nuostatos taikomos nagrinėjant ieškinius (pareiškimus, prašymus, skundus), paduotus po 2023 m. sausio 1 d.
+[Nr. XIV-1349](../pakeitimai/2022/XIV-1202.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15470
 
 Straipsnio pakeitimai:
 [Nr. XI-1480](../pakeitimai/2011/XI-1480.md), 2011-06-21, Žin., 2011, Nr. 85-4126 (2011-07-13)
@@ -7575,7 +7639,11 @@ Straipsnio dalies pakeitimai:
 
 515 straipsnis. Pareiškimo nagrinėjimas
 
-Pareiškimą dėl civilinės būklės akto įregistravimo, akto įrašo atkūrimo, papildymo, pakeitimo, ištaisymo ar anuliavimo teismas nagrinėja žodinio proceso tvarka.
+Pareiškimą dėl civilinės būklės akto įregistravimo, akto įrašo atkūrimo, papildymo, pakeitimo, ištaisymo ar anuliavimo teismas nagrinėja rašytinio proceso tvarka, išskyrus atvejus, kai šį klausimą žodinio proceso tvarka prašo išspręsti bent vienas dalyvaujantis byloje asmuo arba teismas pripažįsta, kad žodinis bylos nagrinėjimas būtinas.
+
+Straipsnio pakeitimai:
+TAR pastaba. 515 straipsnio nuostatos taikomos nagrinėjant ieškinius (pareiškimus, prašymus, skundus), paduotus po 2023 m. sausio 1 d.
+[Nr. XIV-1349](../pakeitimai/2022/XIV-1202.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15470
 
 516 straipsnis. Teismo sprendimas
 
@@ -8063,7 +8131,11 @@ termino atnaujinimo
 
 577 straipsnis. Bylų nagrinėjimo tvarka
 
-Pareiškimas dėl praleisto įstatymų nustatyto termino atnaujinimo teisinę reikšmę turintiems veiksmams atlikti ne teisme yra nagrinėjamas žodinio proceso tvarka.
+Pareiškimas dėl praleisto įstatymų nustatyto termino atnaujinimo teisinę reikšmę turintiems veiksmams atlikti ne teisme yra nagrinėjamas rašytinio proceso tvarka, išskyrus atvejus, kai šį klausimą žodinio proceso tvarka prašo išspręsti bent vienas dalyvaujantis byloje asmuo arba teismas pripažįsta, kad žodinis bylos nagrinėjimas būtinas.
+
+Straipsnio pakeitimai:
+TAR pastaba. 577 straipsnio nuostatos taikomos nagrinėjant ieškinius (pareiškimus, prašymus, skundus), paduotus po 2023 m. sausio 1 d.
+[Nr. XIV-1349](../pakeitimai/2022/XIV-1202.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15470
 
 578 straipsnis. Teismo nutartis
 
@@ -8128,7 +8200,9 @@ Straipsnio pakeitimai:
 
 6. Teismas gali įpareigoti pareiškėją pateikti papildomų bylai išspręsti reikalingų įrodymų. Teismas taip pat turi teisę rinkti tokius įrodymus savo iniciatyva.
 
-7. Kai sprendžiamas klausimas, susijęs su vaiko teisėmis, leidimo išdavimo klausimą teismas turi spręsti atsižvelgdamas išimtinai į vaiko interesus. Kai sprendžiamas klausimas dėl leidimo perleisti nuosavybės teisę į šeimos turtą, šeimos turtą įkeisti ar kitaip suvaržyti teises į jį, teismas, atsižvelgdamas į aplinkybes, turi teisę reikalauti, kad pareiškėjas pateiktų įrodymus, patvirtinančius šeimos turtinę padėtį (pajamas, santaupas, kitą turtą, prievoles), duomenis apie perleidžiamą šeimos turtą, duomenis iš valstybinės vaiko teisių apsaugos institucijos apie vaiko tėvus, taip pat būsimo sandorio preliminarias sąlygas ir jo įvykdymo galimybes bei vaiko teisių apsaugos galimybes sandorio neįvykdymo atveju ir kitus įrodymus.
+7. Kai sprendžiamas klausimas, susijęs su vaiko teisėmis, dėl leidimo išdavimo teismas turi spręsti atsižvelgdamas išimtinai į vaiko interesus.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1349](../pakeitimai/2022/XIV-1202.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15470
 
 8. Teismui nagrinėjant bylą dėl teismo leidimo pratęsti asmens priverstinį hospitalizavimą ir (ar) priverstinį gydymą arba bylą dėl teismo leidimo pratęsti asmens būtinąjį hospitalizavimą ir (ar) būtinąjį izoliavimą, būtina, kad asmeniui, kurio priverstinį hospitalizavimą ir (ar) priverstinį gydymą arba būtinąjį hospitalizavimą ir (ar) būtinąjį izoliavimą prašoma pratęsti, atstovautų advokatas.
 
@@ -8506,7 +8580,15 @@ Straipsnio pakeitimai:
 
 608 straipsnis. Praleisto termino vykdomajam dokumentui pateikti vykdyti atnaujinimas
 
-Išieškotojui, kuris praleido terminą vykdomajam dokumentui pateikti vykdyti dėl priežasčių, teismo pripažintų svarbiomis, praleistas terminas teismo gali būti atnaujintas šio Kodekso 576–578 straipsniuose nustatyta tvarka, jeigu ko kita nenustato įstatymai.
+1. Išieškotojui, kuris praleido terminą vykdomajam dokumentui pateikti vykdyti dėl priežasčių, antstolio pripažintų svarbiomis, praleistas terminas antstolio gali būti atnaujintas, jeigu ko kita nenustato įstatymai. Išieškotojas, pageidaujantis, kad būtų atnaujintas šis terminas, kartu su vykdomuoju dokumentu antstoliui pateikia prašymą atnaujinti praleistą terminą. Prie šio prašymo turi būti pridėti įrodymai, patvirtinantys aplinkybes, sudarančias pagrindą atnaujinti terminą.
+
+2. Praleisto termino vykdomajam dokumentui pateikti vykdyti atnaujinimo klausimą antstolis išsprendžia patvarkymu. Šis patvarkymas gali būti skundžiamas šio Kodekso 510 straipsnyje nustatyta tvarka.
+
+3. Jei antstolis nusprendžia tenkinti šio straipsnio 1 dalyje nurodytą prašymą, tuo pačiu patvarkymu išsprendžiamas ir vykdomojo dokumento priėmimo vykdyti klausimas. Jei antstolis atsisako prašymą atnaujinti praleistą terminą tenkinti, vykdomasis dokumentas grąžinamas išieškotojui.
+
+Straipsnio pakeitimai:
+TAR pastaba. 608 straipsnio nuostatos taikomos nagrinėjant ieškinius (pareiškimus, prašymus, skundus), paduotus po 2023 m. sausio 1 d.
+[Nr. XIV-1349](../pakeitimai/2022/XIV-1202.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15470
 
 609 straipsnis. Vykdymo išlaidos
 
@@ -10280,9 +10362,11 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XIII-1460](../pakeitimai/2018/XIII-1460.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11774
 
-9) laisvės atėmimo vietos įstaigoje atidarytoje nuteistojo asmeninėje sąskaitoje esančios piniginės lėšos, neviršijančios pusės Lietuvos Respublikos bausmių vykdymo kodekso 92 straipsnio 2 dalyje nustatytų dydžių;
+9) laisvės atėmimo vietų įstaigoje atidarytoje nuteistojo asmeninėje sąskaitoje esančios piniginės lėšos, neviršijančios pusės Lietuvos Respublikos bausmių vykdymo kodekso 38 straipsnio 3 dalyje nustatytų dydžių;
 Papildyta straipsnio punktu:
 [Nr. XIII-1460](../pakeitimai/2018/XIII-1460.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11774
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1202](../pakeitimai/2022/XIV-1202.md), 2022-06-28, paskelbta TAR 2022-07-15, i. k. 2022-15564
 
 10) vienišo asmens išmoka, mokama pagal Lietuvos Respublikos vienišo asmens išmokos įstatymą.
 Papildyta straipsnio punktu:
