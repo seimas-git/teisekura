@@ -1001,7 +1001,7 @@ Straipsnio dalies pakeitimai:
 
 47 straipsnis. Pagrindinės informacijos investuotojams dokumentas
 
-1. Valdymo įmonė ir investicinė bendrovė-valdytoja parengia kiekvieno savo valdomo kolektyvinio investavimo subjekto pagrindinės informacijos investuotojams dokumentą. Rengiant ir teikiant pagrindinės informacijos investuotojams dokumentą, laikomasi Kolektyvinio investavimo subjektų įstatyme arba Reglamente (ES) Nr. 1286/2014 nustatytų reikalavimų.
+1. Valdymo įmonė ir investicinė bendrovė-valdytoja parengia kiekvieno savo valdomo kolektyvinio investavimo subjekto pagrindinės informacijos investuotojams dokumentą. Rengiant ir teikiant pagrindinės informacijos investuotojams dokumentą, laikomasi Reglamente (ES) Nr. 1286/2014 nustatytų reikalavimų.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2656](../../pakeitimai/2019/XIII-2656.md), 2019-12-12, paskelbta TAR 2019-12-20, i. k. 2019-20828
 [Nr. XIV-1035](../../pakeitimai/2022/XIV-1035.md), 2022-04-21, paskelbta TAR 2022-04-28, i. k. 2022-08781
@@ -1400,7 +1400,9 @@ priedas
 
 1. 2009 m. liepos 13 d. Europos Parlamento ir Tarybos direktyva 2009/65/EB dėl įstatymų ir kitų teisės aktų, susijusių su kolektyvinio investavimo į perleidžiamuosius vertybinius popierius subjektais (KIPVPS), derinimo su paskutiniais pakeitimais, padarytais 2019 m. lapkričio 27 d. Europos Parlamento ir Tarybos direktyva (ES) 2019/2162.
 
-2. 2014 m. lapkričio 26 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 1286/2014 dėl mažmeninių investicinių produktų paketų ir draudimo principu pagrįstų investicinių produktų (MIPP ir DIP) pagrindinės informacijos dokumentų su paskutiniais pakeitimais, padarytais 2019 m. birželio 20 d. Europos Parlamento ir Tarybos reglamentu (ES) 2019/1156.
+2. 2014 m. lapkričio 26 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 1286/2014 dėl mažmeninių investicinių produktų paketų ir draudimo principu pagrįstų investicinių produktų (MIPP ir DIP) pagrindinės informacijos dokumentų su paskutiniais pakeitimais, padarytais 2021 m. gruodžio 15 d. Europos Parlamento ir Tarybos reglamentu (ES) 2021/2259.
+Punkto pakeitimai:
+[Nr. XIV-1035](../../pakeitimai/2022/XIV-1035.md), 2022-04-21, paskelbta TAR 2022-04-28, i. k. 2022-08781
 
 3. 2019 m. lapkričio 27 d. Europos Parlamento ir Tarybos reglamentas (ES) 2019/2088 dėl su tvarumu susijusios informacijos atskleidimo finansinių paslaugų sektoriuje su paskutiniais pakeitimais, padarytais 2020 m. birželio 18 d. Europos Parlamento ir Tarybos reglamentu (ES) 2020/852.
 
@@ -1472,3 +1474,5 @@ Lietuvos Respublikos informuotiesiems investuotojams skirtų kolektyvinio invest
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1035](../../pakeitimai/2022/XIV-1035.md), 2022-04-21, paskelbta TAR 2022-04-28, i. k. 2022-08781
 Lietuvos Respublikos informuotiesiems investuotojams skirtų kolektyvinio investavimo subjektų įstatymo Nr. XII-376 47 straipsnio ir priedo pakeitimo įstatymas
+
+part_e9808fcc2c6541b895a07a5482358210_end
