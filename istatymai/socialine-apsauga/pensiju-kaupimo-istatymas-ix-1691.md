@@ -815,7 +815,9 @@ TAR pastaba. 355 straipsnis įsigalioja 2020 m. liepos 1 d.
 
 4) kitos teisėtai gautos lėšos.
 
-3. Pensijų anuitetų fondo lėšos kaupiamos kredito įstaigos sąskaitose atskirai nuo kitų VSDF valdybos ir VSDF administravimo įstaigų valdomų lėšų. Į šias lėšas negali būti nukreipiamas išieškojimas pagal prievoles, nesusijusias su pensijų anuitetų mokėjimo veikla, ir bet kokių laikinųjų apsaugos priemonių taikymas.
+3. Pensijų anuitetų fondo lėšos laikomos, kaip nustatyta Lietuvos Respublikos valstybės iždo įstatyme, įstaigos tvarkomose sąskaitose valstybės ižde ir (arba) finansų įstaigos sąskaitose atskirai nuo kitų VSDF valdybos ir VSDF administravimo įstaigų valdomų lėšų. Į šias lėšas negali būti nukreipiamas išieškojimas pagal prievoles, nesusijusias su pensijų anuitetų mokėjimo veikla, ir bet kokių laikinųjų apsaugos priemonių taikymas.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-659](../../pakeitimai/2021/XIV-659.md), 2021-11-18, paskelbta TAR 2021-11-25, i. k. 2021-24261
 
 4. Pensijų anuitetų fondo lėšos gali būti naudojamos tik:
 
@@ -1046,8 +1048,6 @@ PENSIJŲ KAUPIMO ĮMOKOS DYDŽIAI
  2023 ir vėlesni
  3
  1,5
-
-part_d8c49221dd5f42459fefab5670edb273_end
 
 Pakeitimai:
 
