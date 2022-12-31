@@ -29,7 +29,9 @@ Angliavandenilių išteklių mokesčio mokėtojai yra Lietuvos ir užsienio apmo
 
 1. Angliavandenilių išteklių mokestis apskaičiuojamas nuo mokestinio laikotarpio vidutinės mokesčio mokėtojo apskaičiuotos išgautų tradicinių ir išsklaidytųjų angliavandenilių (naftos ir (ar) dujų) išteklių pardavimo kainos už kubinį metrą gavybos vietoje. Jeigu per mokestinį laikotarpį mokesčio mokėtojas angliavandenilių (naftos ir (ar) dujų) išteklius pardavė skirtingomis kainomis, vidutinė šių išteklių pardavimo kaina už kubinį metrą gavybos vietoje mokesčio mokėtojo apskaičiuojama pagal šių kainų vidurkį.
 
-2. Kai angliavandenilių išteklių mokesčio neįmanoma apskaičiuoti šio straipsnio 1 dalyje nustatyta tvarka, angliavandenilių (naftos ir dujų) išteklių mokestis yra apskaičiuojamas nuo praėjusio mokestinio laikotarpio vidutinės Lietuvos statistikos departamento apskaičiuotos ir paskelbtos išgautų angliavandenilių (naftos ir dujų) išteklių pardavimo kainos už kubinį metrą gavybos vietoje.
+2. Kai angliavandenilių išteklių mokesčio neįmanoma apskaičiuoti šio straipsnio 1 dalyje nustatyta tvarka, angliavandenilių (naftos ir dujų) išteklių mokestis yra apskaičiuojamas nuo praėjusio mokestinio laikotarpio vidutinės Valstybės duomenų agentūros apskaičiuotos ir paskelbtos išgautų angliavandenilių (naftos ir dujų) išteklių pardavimo kainos už kubinį metrą gavybos vietoje.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1707](../../pakeitimai/2022/XIV-1707.md), 2022-12-20, paskelbta TAR 2022-12-30, i. k. 2022-27555
 
 3. Angliavandenilių išteklių gavybos vietoje turi būti įrengti atitinkami apskaitos prietaisai, matuojantys išgaunamų angliavandenilių išteklių kiekį. Apskaitos prietaisų įrengimo ir kontrolės tvarką nustato Lietuvos Respublikos aplinkos ministerija (toliau – Aplinkos ministerija), suderinusi su Lietuvos Respublikos finansų ministerija.
 
@@ -79,7 +81,9 @@ Straipsnio dalies pakeitimai:
 
 1. Angliavandenilių išteklių mokestis įskaitomas: 90 procentų – į valstybės biudžetą, 10 procentų – į savivaldybės, kurios teritorijoje išgaunami angliavandenilių ištekliai, biudžetą, iš jų 50 procentų skiriama savivaldybės teritorijų planavimo dokumentų rengimui ir jų sprendinių įgyvendinimui, viešojo intereso paslaugų infrastruktūros savivaldybės teritorijoje įgyvendinimui, viešųjų pastatų statybai ir modernizavimui, viešųjų ir rekreacinių erdvių įrengimui ir 50 procentų – Savivaldybių aplinkos apsaugos rėmimo specialiajai programai finansuoti.
 
-2. Šio įstatymo 10 straipsnio 1 dalyje nustatyta bauda yra įskaitoma: 90 procentų – į valstybės biudžetą ir teisės aktų nustatyta tvarka naudojama Aplinkos apsaugos rėmimo programai finansuoti, 10 procentų – į savivaldybės, kurios teritorijoje yra išgaunami angliavandenilių ištekliai, biudžetą ir teisės aktų nustatyta tvarka naudojama Savivaldybių aplinkos apsaugos rėmimo specialiajai programai finansuoti.
+2. Šio įstatymo 10 straipsnio 1 dalyje nustatyta bauda įskaitoma: 90 procentų – į valstybės biudžetą, 10 procentų – į savivaldybės, kurios teritorijoje išgaunami angliavandenilių ištekliai, biudžetą ir naudojama Savivaldybių aplinkos apsaugos rėmimo specialiajai programai finansuoti.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1707](../../pakeitimai/2022/XIV-1707.md), 2022-12-20, paskelbta TAR 2022-12-30, i. k. 2022-27555
 
 LIETUVOS RESPUBLIKOS
 AUKŠČIAUSIOSIOS TARYBOS PIRMININKAS                           VYTAUTAS LANDSBERGIS
@@ -113,3 +117,8 @@ Lietuvos Respublikos naftos ir dujų išteklių mokesčio įstatymo Nr. I-2944 p
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2158](../../pakeitimai/2015/XII-2158.md), 2015-12-10, paskelbta TAR 2015-12-16, i. k. 2015-19856
 Lietuvos Respublikos angliavandenilių išteklių mokesčio įstatymo Nr. I-2944 8 straipsnio pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1707](../../pakeitimai/2022/XIV-1707.md), 2022-12-20, paskelbta TAR 2022-12-30, i. k. 2022-27555
+Lietuvos Respublikos angliavandenilių išteklių mokesčio įstatymo Nr. I-2944 6 ir 12 straipsnių pakeitimo įstatymas
