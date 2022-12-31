@@ -38,7 +38,9 @@ BENDROSIOS NUOSTATOS
 
 1. Civilinės būklės aktų įrašų duomenys teikiami Lietuvos Respublikos gyventojų registro duomenų gavėjams Lietuvos Respublikos gyventojų registro įstatymo nustatyta tvarka.
 
-2. Civilinės būklės akto įrašą liudijantys išrašai išduodami asmeniui, kuriam įregistruotas civilinės būklės aktas, arba jo atstovui Civilinės būklės aktų registravimo taisyklėse nustatyta tvarka. Mirusio asmens civilinės būklės aktų įrašus liudijantys išrašai išduodami mirusiojo sutuoktiniui, artimiesiems giminaičiams ir įpėdiniams.
+2. Civilinės būklės akto įrašą liudijantys išrašai išduodami asmeniui, kuriam įregistruotas civilinės būklės aktas, arba jo atstovui Civilinės būklės aktų registravimo taisyklėse nustatyta tvarka. Mirusio asmens civilinės būklės aktų įrašus liudijantys išrašai išduodami mirusiojo sutuoktiniui, artimiesiems giminaičiams ir įpėdiniams. Civilinės būklės akto įrašą liudijantį išrašą atsiima asmuo, turintis teisę gauti tokį išrašą, jo atstovas arba prašyme, kurį tas asmuo pateikė civilinės metrikacijos įstaigai ar konsulinei įstaigai, nurodytas asmuo, jei civilinės būklės akto įrašą liudijantis išrašas atsiimamas civilinės metrikacijos įstaigoje ar konsulinėje įstaigoje.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1352](../../pakeitimai/2022/XIV-1352.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15448
 
 5 straipsnis. Civilinės būklės aktų registravimo terminai
 
@@ -116,7 +118,9 @@ TĖVYSTĖS PRIPAŽINIMO, TĖVYSTĖS (MOTINYSTĖS) NUSTATYMO AR NUGINČIJIMO IR �
 
 13 straipsnis. Tėvystės pripažinimo, tėvystės (motinystės) nustatymo ar nuginčijimo ir įvaikinimo registravimo tvarka
 
-1. Civilinės metrikacijos įstaiga tėvystės (motinystės) nustatymą, tėvystės (motinystės) nuginčijimą ir įvaikinimą registruoja savo iniciatyva (ex officio), remdamasi teismo sprendimu. Tėvystės pripažinimą civilinės metrikacijos įstaiga registruoja savo iniciatyva (ex officio), remdamasi notaro ar teismo patvirtintu pareiškimu dėl tėvystės pripažinimo.
+1. Civilinės metrikacijos įstaiga tėvystės (motinystės) nustatymą, tėvystės (motinystės) nuginčijimą, tėvystės pripažinimą ir įvaikinimą registruoja savo iniciatyva (ex officio), remdamasi teismo sprendimu, notaro ar teismo patvirtintu pareiškimu dėl tėvystės pripažinimo ar notaro patvirtintu pareiškimu dėl vaiko kilmės iš tėvo nustatymo. Tėvystės pripažinimą civilinės metrikacijos įstaiga taip pat registruoja remdamasi vyro, laikančio save tėvu, kartu su vaiko motina pateiktu prašymu įregistruoti tėvystės pripažinimą.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1352](../../pakeitimai/2022/XIV-1352.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15448
 
 2. Registruojant tėvystės pripažinimą, tėvystės (motinystės) nustatymą ar nuginčijimą ir įvaikinimą, Civilinės būklės aktų registravimo taisyklėse nustatyta tvarka pakeičiamas ar papildomas gimimo įrašas.
 
@@ -141,21 +145,13 @@ Straipsnio dalies pakeitimai:
 
 4. Prašymas įregistruoti santuoką netenka galios, jeigu bent vienas iš jį padavusių asmenų nustatytu laiku neatvyksta įregistruoti santuokos arba šis prašymas atsiimamas.
 
-16 straipsnis. Prašymo įregistruoti santuoką viešas skelbimas
+16 straipsnis. Neteko galios nuo 2023-01-01
+Straipsnio naikinimas:
+[Nr. XIV-1352](../../pakeitimai/2022/XIV-1352.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15448
 
-1. Apie prašymą įregistruoti santuoką civilinės metrikacijos įstaiga skelbia viešai teisingumo ministro nustatyta tvarka ne vėliau kaip likus dviem savaitėms iki santuokos registravimo dienos.
-
-2. Skelbime apie prašymą įregistruoti santuoką nurodomi norinčių susituokti asmenų vardai, pavardės, gimimo data ir būsimos santuokos registravimo laikas.
-
-17 straipsnis. Pareiškimas dėl kliūčių sudaryti santuoką
-
-1. Bet kuris suinteresuotas asmuo turi teisę raštu pareikšti civilinės metrikacijos įstaigai, paskelbusiai apie prašymą įregistruoti santuoką, kad yra Lietuvos Respublikos civiliniame kodekse nustatytų kliūčių sudaryti santuoką.
-
-2. Civilinės metrikacijos įstaiga, gavusi pareiškimą dėl kliūčių sudaryti santuoką, sustabdo santuokos įregistravimą ir įpareigoja pareiškimą padavusį asmenį per tris dienas nuo pareiškimo padavimo dienos pateikti rašytinius pareiškime nurodytų faktų įrodymus. Jeigu asmuo per nurodytą terminą šių įrodymų nepateikia, santuoka registruojama bendra tvarka.
-
-3. Jeigu, pateikus šio straipsnio 2 dalyje numatytus rašytinius įrodymus, kyla ginčas, civilinės metrikacijos įstaiga išaiškina norintiems susituokti asmenims jų teisę kreiptis į teismą dėl pareiškimo dėl kliūčių sudaryti santuoką paneigimo. Šiuo atveju santuoka įregistruojama tik po to, kai norintys susituokti asmenys pateikia civilinės metrikacijos įstaigai įsiteisėjusį teismo sprendimą, kuriuo pareiškimas dėl kliūčių sudaryti santuoką yra paneigtas kaip nepagrįstas.
-
-4. Jeigu pareiškimą dėl kliūčių sudaryti santuoką padavęs asmuo per šio straipsnio 2 dalyje nustatytą terminą nepateikia civilinės metrikacijos įstaigai rašytinių pareiškime nurodytų faktų įrodymų, taip pat jeigu teismas sprendimu pareiškimą dėl kliūčių sudaryti santuoką pripažįsta nepagrįstu, norintys susituokti asmenys, o po santuokos įregistravimo − sutuoktiniai turi teisę per vienus metus nuo šio straipsnio 2 dalyje nustatyto termino pabaigos ar teismo sprendimo įsiteisėjimo dienos reikalauti tiesioginių nuostolių atlyginimo iš pareiškimą dėl kliūčių sudaryti santuoką padavusio asmens, išskyrus atvejus, kai pareiškimą buvo padavę vieno iš sutuoktinių tėvai ar vienas iš tėvų arba prokuroras.
+17 straipsnis. Neteko galios nuo 2023-01-01
+Straipsnio naikinimas:
+[Nr. XIV-1352](../../pakeitimai/2022/XIV-1352.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15448
 
 18 straipsnis. Santuokos registravimo laikas
 
@@ -184,7 +180,9 @@ SANTUOKOS NUTRAUKIMO REGISTRAVIMAS
 
 22 straipsnis. Santuokos nutraukimo registravimo tvarka
 
-1. Santuokos nutraukimą registruoja civilinės metrikacijos įstaiga savo iniciatyva (ex officio), remdamasi teismo sprendimu.
+1. Santuokos nutraukimą registruoja civilinės metrikacijos įstaiga savo iniciatyva (ex officio), remdamasi teismo sprendimu ar notaro pateiktais duomenimis apie patvirtintą sutartį dėl santuokos nutraukimo pasekmių.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1352](../../pakeitimai/2022/XIV-1352.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15448
 
 2. Santuokos nutraukimas registruojamas sudarant santuokos nutraukimo įrašą.
 
@@ -273,3 +271,8 @@ Lietuvos Respublikos civilinės būklės aktų registravimo įstatymo Nr. XII-21
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1016](../../pakeitimai/2022/XIV-1016.md), 2022-04-14, paskelbta TAR 2022-04-21, i. k. 2022-08106
 Lietuvos Respublikos civilinės būklės aktų registravimo įstatymo Nr. XII-2111 6, 12 ir 25 straipsnių pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1352](../../pakeitimai/2022/XIV-1352.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15448
+Lietuvos Respublikos civilinės būklės aktų registravimo įstatymo Nr. XII-2111 4, 13, 22 straipsnių pakeitimo ir 16, 17 straipsnių pripažinimo netekusiais galios įstatymas
