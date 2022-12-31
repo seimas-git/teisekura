@@ -637,6 +637,10 @@ Straipsnio punkto pakeitimai:
 
 5. Šio įstatymo 23–29 straipsniai taikomi tik vartojimo ginčus nagrinėjančioms institucijoms.
 
+6. Vartojimo ginčus nagrinėjančios institucijos nagrinėja visus vartotojų reikalavimus, kylančius iš vartojimo teisinių santykių, dėl kurių gali būti sprendžiama teisme, įskaitant turtinės ir (ar) neturtinės žalos atlyginimo, taip pat netesybų klausimus. Sprendžiant turtinės ir (ar) neturtinės žalos atlyginimo klausimus, taikomos Civilinio kodekso nuostatos dėl civilinės atsakomybės.
+Papildyta straipsnio dalimi:
+[Nr. XIV-1611](../../pakeitimai/2022/XIV-1611.md), 2022-11-24, paskelbta TAR 2022-12-08, i. k. 2022-25036
+
 221 straipsnis. Vartojimo ginčų komisijos
 
 1. Šio įstatymo Valstybinei vartotojų teisių apsaugos tarnybai priskirtiems ginčams nagrinėti sudaromos nuolatinės vartojimo ginčų komisijos. Vartojimo ginčų komisijos nagrinėja vartojimo ginčus atskirose vartojimo prekių ir paslaugų srityse arba Lietuvos Respublikos teritorijos administraciniuose vienetuose. Vartojimo ginčų komisijų sudarymo ir darbo tvarka, jų nagrinėjami vartojimo ginčai nustatomi vartojimo ginčų komisijų nuostatuose. Šiuos nuostatus tvirtina teisingumo ministras.
@@ -1854,3 +1858,8 @@ Lietuvos Respublikos vartotojų teisių apsaugos įstatymo Nr. I-657 12, 22-2, 2
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-886](../../pakeitimai/2021/XIV-886.md), 2021-12-23, paskelbta TAR 2022-01-04, i. k. 2022-00067
 Lietuvos Respublikos vartotojų teisių apsaugos įstatymo Nr. I-657 2, 40 straipsnių ir priedo pakeitimo įstatymas
+
+22.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1611](../../pakeitimai/2022/XIV-1611.md), 2022-11-24, paskelbta TAR 2022-12-08, i. k. 2022-25036
+Lietuvos Respublikos vartotojų teisių apsaugos įstatymo Nr. I-657 22 straipsnio pakeitimo įstatymas
