@@ -198,6 +198,10 @@ Straipsnio punkto pakeitimai:
 Papildyta straipsnio punktu:
 [Nr. XIII-2973](../../pakeitimai/2020/XIII-2477.md), 2020-05-21, paskelbta TAR 2020-06-04, i. k. 2020-12204
 
+32) dokumentų išduoti arba pakeisti leidimą gyventi Lietuvos Respublikoje tvarkymą ir leidimo gyventi Lietuvos Respublikoje išdavimą arba keitimą bendra tvarka užsieniečiams, kurie Lietuvos Respublikoje užbaigė studijas arba mokslinius tyrimus ir eksperimentinės plėtros darbus. Valstybės rinkliava už dokumentų dėl leidimo gyventi Lietuvos Respublikoje išdavimo arba pakeitimo tvarkymą ir leidimo gyventi Lietuvos Respublikoje išdavimą arba keitimą bendra tvarka neimama vieną kartą šių asmenų pasirinkimu;
+Papildyta straipsnio punktu:
+[Nr. XIV-1284](../../pakeitimai/2022/XIV-1284.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15433
+
 Straipsnio pakeitimai:
 [Nr. IX-1077](../../pakeitimai/2002/IX-1077.md), 2002-09-17, Žin., 2002, Nr. 95-4086 (2002-10-02)
 [Nr. X-359](../../pakeitimai/2005/X-359.md), 2005-09-29, Žin., 2005, Nr. 121-4333 (2005-10-11)
@@ -212,7 +216,9 @@ Straipsnio pakeitimai:
 
 1. Nuo valstybės rinkliavos už paso ar asmens tapatybės kortelės išdavimą ar keitimą ir lietuvių kilmę ar teisę atkurti Lietuvos Respublikos pilietybę patvirtinančių dokumentų išdavimą ar keitimą yra atleidžiami asmenys, kurie dėl šių paslaugų kreipiasi per Lietuvos Respublikos diplomatines atstovybes ar konsulines įstaigas užsienyje ir yra sumokėję konsulinį mokestį už konsulinių veiksmų, numatytų Lietuvos Respublikos konsulinio mokesčio įstatymo 3 straipsnio 1 ar 15 punkte, atlikimą.
 
-2. Nuo valstybės rinkliavos už dokumentų išduoti, pakeisti leidimą gyventi Lietuvos Respublikoje tvarkymą yra atleidžiami asmenys, kurie dėl dokumentų dėl leidimo gyventi Lietuvos Respublikoje išdavimo priėmimo ir perdavimo kreipiasi per Lietuvos Respublikos diplomatines atstovybes ar konsulines įstaigas užsienyje ir yra sumokėję konsulinį mokestį už konsulinių veiksmų, numatytų Konsulinio mokesčio įstatymo 3 straipsnio 16 punkte, atlikimą.
+2. Neteko galios nuo 2023-01-01
+Straipsnio dalies naikinimas:
+[Nr. XIV-1284](../../pakeitimai/2022/XIV-1284.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15433
 
 3. Nuo valstybės rinkliavos už civilinės būklės aktų įregistravimą, civilinės būklės aktų įrašus liudijančių išrašų išdavimą ir daugiakalbės standartinės formos pagal 2016 m. liepos 6 d. Europos Parlamento ir Tarybos reglamentą (ES) 2016/1191, kuriuo skatinamas laisvas piliečių judėjimas supaprastinant tam tikrų viešųjų dokumentų pateikimo Europos Sąjungoje reikalavimus ir iš dalies keičiamas Reglamentas (ES) Nr. 1024/2012, išdavimą yra atleidžiami asmenys, kurie dėl šių paslaugų kreipiasi per Lietuvos Respublikos diplomatines atstovybes ar konsulines įstaigas užsienyje ir yra sumokėję konsulinį mokestį už konsulinių veiksmų, numatytų Konsulinio mokesčio įstatymo 3 straipsnio 5 punkte, atlikimą.
 
@@ -228,6 +234,10 @@ Straipsnio pakeitimai:
 1. Valstybės rinkliavos už paso, asmens tapatybės kortelės išdavimą, keitimą bendra tvarka Lietuvos Respublikos piliečiams, kuriems nesukako 18 metų, dydis sumažinamas 50 procentų, o piliečiams, kuriems sukako senatvės pensijos amžius, nustatytas Lietuvos Respublikos valstybinių socialinio draudimo pensijų įstatyme, dydis sumažinamas 80 procentų. Šiems asmenims valstybės rinkliava mažinama jų pasirinkimu tik už vieno iš šių dokumentų išdavimą, keitimą bendra tvarka.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2477](../../pakeitimai/2020/XIII-2477.md), 2019-10-10, paskelbta TAR 2019-10-29, i. k. 2019-17214
+
+11. Valstybės rinkliavos už dokumentų dėl leidimo gyventi Lietuvos Respublikoje išdavimo ar pakeitimo tvarkymą ir leidimo gyventi Lietuvos Respublikoje išdavimą ar pakeitimą bendra tvarka užsieniečiams, kurie priimti studijuoti į Lietuvos mokslo ir studijų instituciją pagal studijų programą (programas) arba į doktorantūrą, dydis sumažinamas 50 procentų.
+Papildyta straipsnio dalimi:
+[Nr. XIV-1284](../../pakeitimai/2022/XIV-1284.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15433
 
 2. Savivaldybės taryba turi teisę savo biudžeto sąskaita paskiriems valstybės rinkliavos mokėtojams sumažinti valstybės rinkliavos dydį arba iš viso nuo jos atleisti tais atvejais, kai valstybės rinkliava įskaitoma į tos savivaldybės biudžetą.
 
@@ -658,3 +668,8 @@ Lietuvos Respublikos rinkliavų įstatymo Nr. VIII-1725 6 straipsnio pakeitimo �
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-702](../../pakeitimai/2021/XIV-702.md), 2021-11-23, paskelbta TAR 2021-12-03, i. k. 2021-25130
 Lietuvos Respublikos rinkliavų įstatymo Nr. VIII-1725 2 ir 12 straipsnių pakeitimo įstatymas
+
+20.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1284](../../pakeitimai/2022/XIV-1284.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15433
+Lietuvos Respublikos rinkliavų įstatymo Nr. VIII-1725 6, 6-1, 7 ir 8 straipsnių pakeitimo įstatymas
