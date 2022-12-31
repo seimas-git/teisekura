@@ -125,7 +125,9 @@ Straipsnio dalies pakeitimai:
 
 6. Priešo okupuotoje Lietuvos Respublikos teritorijoje vietos savivaldos institucijos savo veiklą nutraukia, jeigu jos negali atlikti savo funkcijų, įtvirtintų Lietuvos Respublikos įstatymuose, arba yra verčiamos padėti okupavusiai valstybei kovoti su Lietuvos Respublikos ginkluotosiomis pajėgomis ar pilietiniu pasipriešinimu agresijai, taip pat talkinti okupacinei administracijai taikant priemones, kurių tikslas – išnaudoti okupuotos teritorijos gyventojus karo tikslams ir karo įrengimų apsaugai.
 
-7. Nepriskirti ginkluotosioms pajėgoms policijos, civilinės saugos, priešgaisrinės apsaugos ir gelbėjimo institucijų bei Kalėjimų departamento prie Lietuvos Respublikos Teisingumo ministerijos pareigūnai priešo okupuotoje Lietuvos Respublikos teritorijoje toliau atlieka savo funkcijas, įtvirtintas Lietuvos Respublikos įstatymuose. Šie pareigūnai privalo nutraukti savo veiklą, jeigu jie yra okupacinės administracijos verčiami padėti kovoti su Lietuvos Respublikos ginkluotosiomis pajėgomis ar pilietiniu pasipriešinimu agresijai, dalyvauti veiksmuose prieš ginkluotos gynybos ir pasipriešinimo agresijai dalyvius arba talkinti okupacinei administracijai taikant priemones, kurių tikslas – išnaudoti okupuotos teritorijos gyventojus karo tikslams ir karo įrengimų apsaugai.
+7. Nepriskirti ginkluotosioms pajėgoms policijos, civilinės saugos, priešgaisrinės apsaugos ir gelbėjimo institucijų bei bausmių vykdymo sistemos pareigūnai priešo okupuotoje Lietuvos Respublikos teritorijoje toliau atlieka savo funkcijas, įtvirtintas Lietuvos Respublikos įstatymuose. Šie pareigūnai privalo nutraukti savo veiklą, jeigu jie yra okupacinės administracijos verčiami padėti kovoti su Lietuvos Respublikos ginkluotosiomis pajėgomis ar pilietiniu pasipriešinimu agresijai, dalyvauti veiksmuose prieš ginkluotos gynybos ir pasipriešinimo agresijai dalyvius arba talkinti okupacinei administracijai taikant priemones, kurių tikslas – išnaudoti okupuotos teritorijos gyventojus karo tikslams ir karo įrengimų apsaugai.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1218](../../pakeitimai/2022/XIV-1218.md), 2022-06-28, paskelbta TAR 2022-07-15, i. k. 2022-15583
 
 11 straipsnis. Draudimas kolaboruoti
 
@@ -193,3 +195,8 @@ Lietuvos Respublikos ginkluotos gynybos ir pasipriešinimo agresijai įstatymo N
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3233](../../pakeitimai/2020/XIII-3233.md), 2020-06-30, paskelbta TAR 2020-07-16, i. k. 2020-15867
 Lietuvos Respublikos ginkluotos gynybos ir pasipriešinimo agresijai įstatymo Nr. VIII-1856 2 ir 10 straipsnių pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1218](../../pakeitimai/2022/XIV-1218.md), 2022-06-28, paskelbta TAR 2022-07-15, i. k. 2022-15583
+Lietuvos Respublikos ginkluotos gynybos ir pasipriešinimo agresijai įstatymo Nr. VIII-1856 10 straipsnio pakeitimo įstatymas
