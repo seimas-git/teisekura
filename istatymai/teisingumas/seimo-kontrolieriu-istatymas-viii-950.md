@@ -291,9 +291,13 @@ Straipsnio punkto pakeitimai:
 
 3. Laisvės apribojimo vieta yra bet kuri Lietuvos Respublikos jurisdikcijai priklausanti ar jos kontroliuojama vieta, kurioje asmenų laisvė yra arba gali būti apribota, vadovaujantis valdžios įstaigos sprendimu ar jai paraginus arba su jos pritarimu ar sutikimu. Laisvės apribojimo vietomis laikytinos:
 
-1) pataisos įstaigos;
+1) laisvės atėmimo vietų įstaiga;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1227](../../pakeitimai/2022/XIV-1227.md), 2022-06-28, paskelbta TAR 2022-07-15, i. k. 2022-15593
 
-2) tardymo izoliatoriai;
+2) neteko galios nuo 2023-01-01;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1227](../../pakeitimai/2022/XIV-1227.md), 2022-06-28, paskelbta TAR 2022-07-15, i. k. 2022-15593
 
 3) areštinės;
 
@@ -568,3 +572,8 @@ Lietuvos Respublikos Seimo kontrolierių įstatymo Nr. VIII-950 13, 17, 18 ir 21
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-872](../../pakeitimai/2021/XIV-424.md), 2021-12-23, paskelbta TAR 2021-12-25, i. k. 2021-26909
 Lietuvos Respublikos Seimo kontrolierių įstatymo Nr. VIII-950 11 ir 12 straipsnių pakeitimo įstatymas
+
+19.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1227](../../pakeitimai/2022/XIV-1227.md), 2022-06-28, paskelbta TAR 2022-07-15, i. k. 2022-15593
+Lietuvos Respublikos Seimo kontrolierių įstatymo Nr. VIII-950 19-1 straipsnio pakeitimo įstatymas
