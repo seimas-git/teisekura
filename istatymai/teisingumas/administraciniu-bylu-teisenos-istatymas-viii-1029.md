@@ -144,7 +144,9 @@ Teismas turi išaiškinti proceso dalyviams jų procesines teises ir pareigas, �
 
 6. Asmenys, teismo posėdžio metu pažeidę techninių priemonių naudojimo reikalavimus, atsako šio įstatymo 83 straipsnyje nustatyta tvarka. Asmenims, pažeidusiems reikalavimus, taikomus techninių priemonių panaudojimo teismo posėdyje rezultatų naudojimui, taikoma įstatymų nustatyta atsakomybė.
 
-7. Proceso dalyvių, liudytojo, specialisto, eksperto, vertėjo dalyvavimas teismo posėdžiuose gali būti užtikrinamas naudojant informacines ir elektroninių ryšių technologijas (per vaizdo konferencijas, telekonferencijas ir kitaip). Lietuvos Respublikos teisingumo ministro (toliau – teisingumo ministras) nustatyta tvarka naudojant šias technologijas, turi būti užtikrintas patikimas proceso dalyvių tapatybės nustatymas ir paaiškinimų, parodymų, klausimų ir prašymų pateikimo objektyvumas.
+7. Bylų nagrinėjimas ir proceso dalyvių, liudytojų, specialistų, ekspertų, vertėjų dalyvavimas teismo posėdžiuose gali būti užtikrinamas naudojant informacines ir elektroninių ryšių technologijas (per vaizdo konferencijas, telekonferencijas ir kitaip) teisingumo ministro nustatyta tvarka, suderinta su Teisėjų taryba. Naudojant šias technologijas, turi būti užtikrintas patikimas proceso dalyvių, liudytojų, specialistų, ekspertų, vertėjų tapatybės nustatymas, duomenų (įrodymų) objektyvus fiksavimas ir pateikimas, galimybė naudotis procesinėmis teisėmis ir bylos nagrinėjimo teisme viešumas, taip pat konfidencialus byloje dalyvaujančių asmenų bendravimas su advokatu (atstovu).
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1571](../../pakeitimai/2022/XIV-1350.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25122
 
 Straipsnio pakeitimai:
 [Nr. XIII-609](../../pakeitimai/2016/XII-2399.md), 2017-07-04, paskelbta TAR 2017-07-19, i. k. 2017-12430
@@ -514,7 +516,9 @@ Skundai (prašymai, pareiškimai) administraciniuose teismuose priimami ir nagri
 
 2. Už apeliacinį skundą dėl teismo sprendimo mokamas 15 eurų žyminis mokestis.
 
-3. Šiame straipsnyje nurodytus skundus (prašymus, pareiškimus) paduodant teismui tik elektroninių ryšių priemonėmis, mokama 75 procentai už atitinkamą skundą (prašymą, pareiškimą) mokėtinos žyminio mokesčio sumos.
+3. Šiame straipsnyje nurodytus skundus (prašymus, pareiškimus) ir jų priedus paduodant teismui tik elektroninių ryšių priemonėmis, taip pat išreiškus pageidavimą procesinius dokumentus gauti tik šiomis priemonėmis, mokama 75 procentai už atitinkamą skundą (prašymą, pareiškimą) mokėtinos žyminio mokesčio sumos. Jeigu pareiškėjas bylos nagrinėjimo metu atsisako procesinius dokumentus gauti tik elektroninių ryšių priemonėmis, pareiškėjas primoka trūkstamą žyminio mokesčio dalį.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1350](../../pakeitimai/2022/XIV-1350.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15445
 
 36 straipsnis. Neapmokestinami skundai (prašymai, pareiškimai)
 
@@ -580,7 +584,11 @@ Administracinis teismas, atsižvelgdamas į turtinę fizinio asmens ar fizinių 
 
 7) kai atsisakoma priimti teismui paduotą apeliacinį skundą;
 
-8) kai žyminis mokestis sumokėtas už skundą (prašymą, pareiškimą), kuris žyminiu mokesčiu neapmokestinamas.
+8) kai žyminis mokestis sumokėtas už skundą (prašymą, pareiškimą), kuris žyminiu mokesčiu neapmokestinamas;
+
+9) skundą (prašymą, pareiškimą) palikus nenagrinėtą, kai pareiškėjas neprimoka trūkstamos žyminio mokesčio dalies.
+Papildyta straipsnio punktu:
+[Nr. XIV-1350](../../pakeitimai/2022/XIV-1350.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15445
 
 2. Jeigu teismas nutartimi patvirtina ginčo šalių sudarytą taikos sutartį, grąžinama 50 procentų sumokėto žyminio mokesčio.
 
@@ -1033,7 +1041,9 @@ Straipsnio punkto numeracijos pakeitimas:
 
 1) teisėjų kolegijos nariai, kolegijos pirmininkas;
 
-2) posėdžio laikas ir vieta;
+2) posėdžio laikas ir vieta, informacija, ar posėdis organizuojamas naudojant informacines ir elektroninių ryšių technologijas (per vaizdo konferencijas, telekonferencijas ir kitaip);
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1571](../../pakeitimai/2022/XIV-1350.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25122
 
 3) pavedimas ne vėliau kaip per tris darbo dienas nuo nutarties priėmimo išsiųsti šaukimus proceso dalyviams, byloje dalyvaujantiems liudytojui, specialistui, ekspertui ir vertėjui arba kitaip pranešti apie posėdį;
 
@@ -1134,9 +1144,10 @@ Straipsnio pakeitimai:
 
 4. Atidėjus bylos nagrinėjimą ir kartu paskiriant kitą teismo posėdžio laiką ir vietą, apie tai pasirašytinai paskelbiama atvykusiems asmenims. Kitiems proceso dalyviams, taip pat atidėjus bylos nagrinėjimą nepaskiriant kito teismo posėdžio laiko ir vietos, apie posėdį gali būti pranešama teismo pranešimais be grąžintinos teismui pranešimo atplėšiamosios dalies, kurioje adresatas pasirašo, kad pranešimas įteiktas. Pranešimo turinys turi atitikti šaukimo rekvizitus. Pranešimo nuorašas paliekamas byloje. Pranešimai pristatomi paštu ar per kurjerius, o šio straipsnio 3 dalyje nurodytais atvejais – elektroninių ryšių priemonėmis arba paskelbiant specialiame interneto tinklalapyje. Pranešimo išsiuntimas arba paskelbimas specialiame interneto tinklalapyje prilygsta šaukimo įteikimui ir laikoma, kad nurodytiems proceso dalyviams pranešta apie bylos nagrinėjimo laiką ir vietą.
 
-5. Apie tos dienos teismo posėdžius skelbiama teismo, o kai teismas sudarytas iš teismo rūmų, – teismo rūmų, į kuriuos paskirti teisėjai ar teisėjas nagrinėja bylą, skelbimų lentoje.
+5. Siekiant užtikrinti teismo posėdžių viešumą, apie tos dienos teismo posėdžius skelbiama teismo rūmų, kuriuose nagrinėjama byla, skelbimų lentoje ir specialiame interneto tinklalapyje.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2655](../../pakeitimai/2016/XII-2399.md), 2016-09-27, paskelbta TAR 2016-10-06, i. k. 2016-24695
+[Nr. XIV-1571](../../pakeitimai/2022/XIV-1350.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25122
 
 73 straipsnis. Šaukimo turinys
 
@@ -1221,7 +1232,9 @@ Papildyta straipsnio dalimi:
 
 1. Pirmosios instancijos teismas, nagrinėdamas bylą, privalo ištirti įrodymus byloje: išklausyti proceso šalių paaiškinimų, liudytojų parodymų, specialistų paaiškinimų ir ekspertų išvadų, susipažinti su rašytiniais įrodymais, apžiūrėti daiktinius įrodymus.
 
-2. Pirmosios instancijos teisme byla nagrinėjama žodžiu ir esant nepasikeitusiai teisėjų sudėčiai. Jeigu atidėjus bylos nagrinėjimą proceso metu bent vienas iš teisėjų pakeičiamas, byla turi būti nagrinėjama nuo pat pradžios, išskyrus atvejus, kai proceso dalyviai neprieštarauja, kad byla būtų nagrinėjama toliau nuo to procesinio veiksmo, kurį atlikus ji buvo atidėta. Jeigu byla nagrinėjama nuo pat pradžios, teisme apklausti liudytojai iš naujo į posėdį paprastai nešaukiami.
+2. Pirmosios instancijos teisme byla nagrinėjama žodinio proceso tvarka ir esant nepasikeitusiai teisėjų sudėčiai. Jeigu atidėjus bylos nagrinėjimą proceso metu bent vienas iš teisėjų pakeičiamas, byla turi būti nagrinėjama nuo pat pradžios, išskyrus atvejus, kai proceso dalyviai neprieštarauja, kad byla būtų nagrinėjama toliau nuo to procesinio veiksmo, kurį atlikus ji buvo atidėta. Jeigu byla nagrinėjama nuo pat pradžios, teisme apklausti liudytojai iš naujo į posėdį paprastai nešaukiami.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1571](../../pakeitimai/2022/XIV-1350.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25122
 
 3. Bylos nagrinėjimas teisme vyksta nepertraukiamai, išskyrus atvejus, kai skelbiama pertrauka, kuri negali būti ilgesnė kaip penkios darbo dienos. Kol byla nebaigta nagrinėti, tos sudėties teismas neturi teisės nagrinėti kitų bylų, išskyrus atvejus, kai bylos nagrinėjimas atidedamas, sustabdomas arba padaroma teismo posėdžio pertrauka, atidedamas sprendimo priėmimas ir paskelbimas.
 
@@ -1305,9 +1318,13 @@ Papildyta straipsniu:
 
 4. Teismo posėdžio pirmininkas paskelbia teismo sudėtį, praneša, kas yra teismo posėdžių sekretorius (jeigu jis yra), kas yra specialistas, ekspertas, vertėjas, ir išaiškina proceso dalyviams jų teisę pareikšti nušalinimus, taip pat kitas procesines jų teises ir pareigas, jeigu jos nebuvo išaiškintos anksčiau.
 
-5. Jeigu teismo posėdyje dalyvauja vertėjas, specialistas ar ekspertas, posėdžio pirmininkas išaiškina jų pareigas ir administracinę bei baudžiamąją atsakomybę už žinomai melagingą vertimą ar žinomai melagingos išvados davimą. Dėl to iš vertėjo, specialisto ar eksperto paimamas rašytinis pasižadėjimas. Teismas taip pat išsprendžia proceso šalių (jų atstovų) prašymus. Iš posėdžių salės pašalinami iki apklausos atvykę liudytojai.
+5. Jeigu teismo posėdyje dalyvauja vertėjas, specialistas ar ekspertas, posėdžio pirmininkas išaiškina jų pareigas ir administracinę bei baudžiamąją atsakomybę už žinomai melagingą vertimą ar žinomai melagingos išvados davimą. Dėl to iš vertėjo, specialisto ar eksperto paimamas rašytinis pasižadėjimas. Tais atvejais, kai teismo posėdis vyksta naudojant informacines ir elektroninių ryšių technologijas (per vaizdo konferencijas, telekonferencijas ir kitaip) arba vertėjas, specialistas ar ekspertas jame dalyvauja naudodamiesi informacinėmis ir elektroninių ryšių technologijomis (per vaizdo konferencijas, telekonferencijas ir kitaip), vertėjas, specialistas ar ekspertas pasižadėjimą pasako žodžiu. Teismas taip pat išsprendžia proceso šalių (jų atstovų) prašymus. Iš posėdžių salės pašalinami iki apklausos atvykę liudytojai.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1571](../../pakeitimai/2022/XIV-1350.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25122
 
-6. Bylos nagrinėjimas iš esmės pradedamas teisėjo pranešimu, kuriame nurodomas ginčo dalykas, pagrindai, ginčo ribos ir kitos esminės bylos aplinkybės. Po to žodis suteikiamas pareiškėjui (pareiškėjams), atsakovui (atsakovams), trečiajam suinteresuotam asmeniui (asmenims) ir (ar) jų atstovams. Kalbėjimo trukmė neribojama, tačiau teismo posėdžio pirmininkas gali įspėti kurią nors iš proceso šalių ar jų atstovų, jeigu šie nukrypsta nuo bylos esmės. Proceso šalims (jų atstovams) gali būti užduodami klausimai: pirma klausimus užduoda teisėjas (teisėjai), po to – kitos proceso šalys (jų atstovai). Po proceso šalių pasisakymų ištiriami kiti įrodymai: išklausomi liudytojų parodymai, specialistų paaiškinimai ir ekspertų išvados, apžiūrimi daiktiniai įrodymai, peržiūrimos nuotraukos, vaizdo įrašai, išklausomi garso įrašai. Byloje esantys procesiniai dokumentai, įteikti šio įstatymo nustatyta tvarka, teismo posėdžio metu neskelbiami, išskyrus atvejus, kai bent vienas iš proceso dalyvių prašo juos paskelbti. Prieš liudytojui duodant parodymus, posėdžio pirmininkas nustato jo asmens tapatybę, išaiškina liudytojo teises ir pareigas ir įspėja jį dėl atsakomybės už atsisakymą ar vengimą duoti parodymus ir už žinomai melagingus parodymus. Iš liudytojo paimamas pasižadėjimas. Prieš baigiant bylos nagrinėjimą iš esmės, išsprendžiami nauji proceso šalių prašymai.
+6. Bylos nagrinėjimas iš esmės pradedamas teisėjo pranešimu, kuriame nurodomas ginčo dalykas, pagrindai, ginčo ribos ir kitos esminės bylos aplinkybės. Po to žodis suteikiamas pareiškėjui (pareiškėjams), atsakovui (atsakovams), trečiajam suinteresuotam asmeniui (asmenims) ir (ar) jų atstovams. Kalbėjimo trukmė neribojama, tačiau teismo posėdžio pirmininkas gali įspėti kurią nors iš proceso šalių ar jų atstovų, jeigu šie nukrypsta nuo bylos esmės. Proceso šalims (jų atstovams) gali būti užduodami klausimai: pirma klausimus užduoda teisėjas (teisėjai), po to – kitos proceso šalys (jų atstovai). Po proceso šalių pasisakymų ištiriami kiti įrodymai: išklausomi liudytojų parodymai, specialistų paaiškinimai ir ekspertų išvados, apžiūrimi daiktiniai įrodymai, peržiūrimos nuotraukos, vaizdo įrašai, išklausomi garso įrašai. Byloje esantys procesiniai dokumentai, įteikti šio įstatymo nustatyta tvarka, teismo posėdžio metu neskelbiami, išskyrus atvejus, kai bent vienas iš proceso dalyvių prašo juos paskelbti. Prieš liudytojui duodant parodymus, posėdžio pirmininkas nustato jo asmens tapatybę, išaiškina liudytojo teises ir pareigas ir įspėja jį dėl atsakomybės už atsisakymą ar vengimą duoti parodymus ir už žinomai melagingus parodymus. Iš liudytojo paimamas pasižadėjimas. Tais atvejais, kai teismo posėdis vyksta naudojant informacines ir elektroninių ryšių technologijas (per vaizdo konferencijas, telekonferencijas ir kitaip) ar liudytojas jame dalyvauja naudodamasis informacinėmis ir elektroninių ryšių technologijomis (per vaizdo konferencijas, telekonferencijas ir kitaip), liudytojas pasižadėjimą pasako žodžiu. Prieš baigiant bylos nagrinėjimą iš esmės, išsprendžiami nauji proceso šalių prašymai.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1571](../../pakeitimai/2022/XIV-1350.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25122
 
 7. Teismas, matydamas, kad bylos nagrinėjimo teisme metu ginčo šalys linkusios abipusėmis nuolaidomis išspręsti ginčą taikiai, pasiūlo ginčo šalims sudaryti taikos sutartį. Jeigu taikos sutarties sudaryti nepavyksta, teismas turi teisę tęsti žodinį bylos nagrinėjimą ir išspręsti bylą iš esmės.
 
@@ -1366,9 +1383,11 @@ Straipsnio dalies pakeitimai:
 [Nr. XII-2655](../../pakeitimai/2016/XII-2399.md), 2016-09-27, paskelbta TAR 2016-10-06, i. k. 2016-24695
 [Nr. XIII-1833](../../pakeitimai/2016/XII-2399.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21854
 
-6. Kai teismo sprendimo priėmimas ir paskelbimas buvo atidėtas šio straipsnio 5 dalyje nustatyta tvarka ir nė vienas iš proceso dalyvių neatvyko į teismo sprendimo paskelbimą, sprendimo paskelbimui yra prilyginamas bylą išnagrinėjusio teisėjo (teisėjų kolegijos narių) pasirašyto teismo sprendimo pateikimas teismo, o kai teismas sudarytas iš teismo rūmų, – teismo rūmų, į kuriuos paskirti teisėjai ar teisėjas išnagrinėjo bylą, raštinei teismo nurodytą teismo sprendimo paskelbimo dieną.
+6. Kai teismo sprendimo priėmimas ir paskelbimas buvo atidėtas šio straipsnio 5 dalyje nustatyta tvarka ir nė vienas iš proceso dalyvių neatvyko į teismo sprendimo paskelbimą, sprendimo paskelbimui yra prilyginamas bylą išnagrinėjusio teisėjo (teisėjų kolegijos narių) pasirašyto teismo sprendimo pateikimas teismo rūmų, kuriems priskirta byla, raštinei teismo nurodytą teismo sprendimo paskelbimo dieną.
 Papildyta straipsnio dalimi:
 [Nr. XII-2399](../../pakeitimai/2016/XII-2399.md), 2016-06-02, paskelbta TAR 2016-06-15, i. k. 2016-16849
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1571](../../pakeitimai/2022/XIV-1350.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25122
 
 7. Administracinio teismo sprendimas priimamas ir paskelbiamas Lietuvos Respublikos vardu.
 Straipsnio dalies numeracijos pakeitimas:
@@ -1653,7 +1672,9 @@ Teismas skundą (prašymą, pareiškimą) palieka nenagrinėtą:
 
 5) jeigu į posėdį neatvyko pareiškėjas, o teismas nelaiko esant galima išspręsti bylą pagal esančią byloje medžiagą, kai apie tai pareiškėjui buvo pranešta;
 
-6) jeigu bylos nagrinėjimo pirmosios instancijos teisme metu paaiškėja, kad skundas (prašymas, pareiškimas) neatitinka jo turiniui keliamų reikalavimų arba kad nesumokėtas žyminis mokestis. Šiuo pagrindu skundas (prašymas, pareiškimas) gali būti paliekamas nenagrinėtas tik tuo atveju, jeigu pareiškėjas per teismo nustatytą terminą trūkumų nepašalina;
+6) jeigu bylos nagrinėjimo pirmosios instancijos teisme metu paaiškėja, kad skundas (prašymas, pareiškimas) neatitinka jo turiniui keliamų reikalavimų arba kad nesumokėtas žyminis mokestis ar neprimokėta trūkstama žyminio mokesčio dalis. Šiuo pagrindu skundas (prašymas, pareiškimas) gali būti paliekamas nenagrinėtas tik tuo atveju, jeigu pareiškėjas per teismo nustatytą terminą trūkumų nepašalina;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1350](../../pakeitimai/2022/XIV-1350.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15445
 
 7) šio įstatymo 1263 straipsnyje nurodytu atveju;
 Papildyta straipsnio punktu:
@@ -3094,3 +3115,13 @@ Lietuvos Respublikos administracinių bylų teisenos įstatymo Nr. VIII-1029 17,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1474](../../pakeitimai/2022/XIV-1474.md), 2022-11-03, paskelbta TAR 2022-11-15, i. k. 2022-22947
 Lietuvos Respublikos administracinių bylų teisenos įstatymo Nr. VIII-1029 158 straipsnio pakeitimo įstatymas
+
+34.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1350](../../pakeitimai/2022/XIV-1350.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15445
+Lietuvos Respublikos administracinių bylų teisenos įstatymo Nr. VIII-1029 35, 38 ir 105 straipsnių pakeitimo įstatymas
+
+35.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1571](../../pakeitimai/2022/XIV-1350.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25122
+Lietuvos Respublikos administracinių bylų teisenos įstatymo Nr. VIII-1029 13, 20, 21, 22, 23, 24, 31, 43, 45, 51, 63, 67, 68, 69, 71, 72, 73, 77, 78, 81, 84, 99, 122-1, 127, 128, 129, 130, 131-1, 131-2, 132, 134 ir 157 straipsnių pakeitimo įstatymas
