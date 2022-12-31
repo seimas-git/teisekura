@@ -320,10 +320,9 @@ Konsulinis pareigūnas Lietuvos Respublikos asmens tapatybės kortelės ir paso 
 Straipsnio pakeitimai:
 [Nr. XIV-226](../../pakeitimai/2021/XIV-226.md), 2021-03-30, paskelbta TAR 2021-04-08, i. k. 2021-07287
 
-26 straipsnis. Prašymo išduoti leidimą gyventi perdavimas
-
-Konsulinis pareigūnas arba įgaliotas darbuotojas priima asmens prašymą išduoti leidimą gyventi Lietuvos Respublikoje ir jį perduoda Migracijos departamentui.
-
+26 straipsnis. Neteko galios nuo 2023-01-01
+Straipsnio naikinimas:
+[Nr. XIV-1290](../../pakeitimai/2022/XIV-1290.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15440
 Straipsnio pakeitimai:
 [Nr. XIII-2058](../../pakeitimai/2019/XIII-2058.md), 2019-04-11, paskelbta TAR 2019-04-19, i. k. 2019-06501
 [Nr. XIII-2059](../../pakeitimai/2019/XIII-1869.md), 2019-04-11, paskelbta TAR 2019-04-19, i. k. 2019-06502
@@ -593,4 +592,9 @@ Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-226](../../pakeitimai/2021/XIV-226.md), 2021-03-30, paskelbta TAR 2021-04-08, i. k. 2021-07287
 Lietuvos Respublikos konsulinio statuto 20 ir 25-1 straipsnių pakeitimo įstatymas
 
-part_3b967d24e59f450da3ab0f90584982ce_end
+19.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1290](../../pakeitimai/2022/XIV-1290.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15440
+Lietuvos Respublikos konsulinio statuto 23 straipsnio pakeitimo ir 26 straipsnio pripažinimo netekusiu galios įstatymas
+
+part_87dd203648d845569436e60092c9eecf_end
