@@ -269,13 +269,15 @@ Susisiekimo ministerija:
 Straipsnio punkto pakeitimai:
 [Nr. XII-2341](../../pakeitimai/2016/XII-2341.md), 2016-05-12, paskelbta TAR 2016-05-24, i. k. 2016-13907
 
-2) sudaro ir tvarko ne aglomeracijose esančių pagrindinių kelių ruožų, pagrindinių geležinkelio kelių ruožų ir stambių oro uostų strateginius triukšmo žemėlapius ir Vyriausybės nustatyta tvarka įgyvendina ne aglomeracijose esančių pagrindinių kelių ruožų, pagrindinių geležinkelio kelių ruožų ir stambių oro uostų triukšmo prevencijos ir mažinimo priemones;
+2) sudaro ir tvarko ne aglomeracijose esančių pagrindinių geležinkelio kelių ruožų ir stambių oro uostų strateginius triukšmo žemėlapius ir Vyriausybės nustatyta tvarka įgyvendina ne aglomeracijose esančių pagrindinių geležinkelio kelių ruožų ir stambių oro uostų triukšmo prevencijos ir mažinimo priemones;
 Straipsnio punkto pakeitimai:
 [Nr. XII-2341](../../pakeitimai/2016/XII-2341.md), 2016-05-12, paskelbta TAR 2016-05-24, i. k. 2016-13907
+[Nr. XIV-694](../../pakeitimai/2021/XIV-694.md), 2021-11-23, paskelbta TAR 2021-12-02, i. k. 2021-25032
 
-3) nustato pavaldžių viešojo administravimo institucijų ir įmonių, kurių savininko teises ir pareigas įgyvendina, kompetenciją triukšmo valdymo srityje ir prižiūri, kaip ji įgyvendinama;
+3) nustato pavaldžių viešojo administravimo subjektų, įmonių, kurių savininko teises ir pareigas įgyvendina, ir akcinės bendrovės Lietuvos automobilių kelių direkcijos kompetenciją triukšmo valdymo srityje ir prižiūri, kaip ji įgyvendinama;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-3091](../../pakeitimai/2020/XIII-3091.md), 2020-06-23, paskelbta TAR 2020-06-25, i. k. 2020-13969
+[Nr. XIV-694](../../pakeitimai/2021/XIV-694.md), 2021-11-23, paskelbta TAR 2021-12-02, i. k. 2021-25032
 
 4) kartu su Aplinkos ministerija rengia ir tvirtina orlaivių triukšmo ribojimo taisykles;
 
@@ -477,7 +479,9 @@ strateginis triukšmo kartografavimas IR PREVENCIJOS PRIEMONIŲ PLANAVIMAS
 
 4) triukšmo veikiamoje zonoje gyvenančių žmonių, ugdomų mokinių, stacionarinėse asmens sveikatos priežiūros įstaigose gydomų pacientų skaičių.
 
-4. Aglomeracijų strateginius triukšmo žemėlapius, aglomeracijose esančių pagrindinių kelių ruožų, pagrindinių geležinkelio kelių ruožų ir stambių oro uostų strateginius triukšmo žemėlapius sudaro savivaldybių, kuriose yra aglomeracijų, vykdomosios institucijos, kiti joms pavaldūs viešojo administravimo subjektai. Ne aglomeracijose esančių pagrindinių kelių ruožų, pagrindinių geležinkelio kelių ruožų ir stambių oro uostų strateginius triukšmo žemėlapius sudaro Susisiekimo ministerija.
+4. Aglomeracijų strateginius triukšmo žemėlapius, aglomeracijose esančių pagrindinių kelių ruožų, pagrindinių geležinkelio kelių ruožų ir stambių oro uostų strateginius triukšmo žemėlapius sudaro savivaldybių, kuriose yra aglomeracijų, vykdomosios institucijos, kiti joms pavaldūs viešojo administravimo subjektai. Ne aglomeracijose esančių pagrindinių geležinkelio kelių ruožų ir stambių oro uostų strateginius triukšmo žemėlapius sudaro Susisiekimo ministerija, o ne aglomeracijose esančių pagrindinių kelių ruožų – akcinė bendrovė Lietuvos automobilių kelių direkcija.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-694](../../pakeitimai/2021/XIV-694.md), 2021-11-23, paskelbta TAR 2021-12-02, i. k. 2021-25032
 
 5. Sudarant aglomeracijų strateginius triukšmo žemėlapius, aglomeracijose esančių pagrindinių kelių ruožų, pagrindinių geležinkelio kelių ruožų ir stambių oro uostų strateginius triukšmo žemėlapius įvertinami šalia aglomeracijų esantys triukšmo šaltiniai, jeigu šių triukšmo šaltinių skleidžiamas triukšmas daro įtaką aglomeracijų akustinei aplinkai.
 
@@ -502,9 +506,10 @@ Straipsnio pakeitimai:
 
 1) savivaldybių, kuriose yra aglomeracijų, tarybų tvirtinamus aglomeracijų triukšmo prevencijos veiksmų planus;
 
-2) Vyriausybės nustatyta tvarka Susisiekimo ministerijos ar jos įgaliotų pavaldžių įstaigų ir įmonių, kurių savininko teises ir pareigas įgyvendina, tvirtinamus ne aglomeracijose esančių pagrindinių kelių ruožų, pagrindinių geležinkelio kelių ruožų ir stambių oro uostų triukšmo prevencijos veiksmų planus.
+2) Vyriausybės nustatyta tvarka Susisiekimo ministerijos, jos įgaliotų viešojo administravimo subjektų, įmonių, kurių savininko teises ir pareigas įgyvendina, ar akcinės bendrovės Lietuvos automobilių kelių direkcijos tvirtinamus ne aglomeracijose esančių pagrindinių kelių ruožų, pagrindinių geležinkelio kelių ruožų ir stambių oro uostų triukšmo prevencijos veiksmų planus.
 Straipsnio punkto pakeitimai:
 [Nr. XIII-3091](../../pakeitimai/2020/XIII-3091.md), 2020-06-23, paskelbta TAR 2020-06-25, i. k. 2020-13969
+[Nr. XIV-694](../../pakeitimai/2021/XIV-694.md), 2021-11-23, paskelbta TAR 2021-12-02, i. k. 2021-25032
 
 2. Šio straipsnio 1 dalyje nurodyti triukšmo prevencijos veiksmų planai Vyriausybės nustatyta tvarka sudaromi ir patvirtinami ne rečiau kaip kas penkerius metus. Triukšmo prevencijos veiksmų planai sudaromi ir patvirtinami ne anksčiau negu strateginiai triukšmo žemėlapiai.
 
@@ -782,3 +787,8 @@ Lietuvos Respublikos triukšmo valdymo įstatymo Nr. IX-2499 24 straipsnio pakei
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3091](../../pakeitimai/2020/XIII-3091.md), 2020-06-23, paskelbta TAR 2020-06-25, i. k. 2020-13969
 Lietuvos Respublikos triukšmo valdymo įstatymo Nr. IX-2499 9 ir 18 straipsnių pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-694](../../pakeitimai/2021/XIV-694.md), 2021-11-23, paskelbta TAR 2021-12-02, i. k. 2021-25032
+Lietuvos Respublikos triukšmo valdymo įstatymo Nr. IX-2499 9, 17 ir 18 straipsnių pakeitimo įstatymas
