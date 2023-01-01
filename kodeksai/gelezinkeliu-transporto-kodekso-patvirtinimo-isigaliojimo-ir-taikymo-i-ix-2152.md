@@ -571,7 +571,9 @@ Straipsnio pakeitimai:
 
 2. Pasiūlymus Vyriausybei dėl viešosios geležinkelių infrastruktūros objektų, Lietuvos valstybei nuosavybės teise priklausančių geležinkelių paslaugų įrenginių uždarymo (likvidavimo), jų užkonservavimo ir naujų objektų statybos teikia Lietuvos Respublikos susisiekimo ministras, atsižvelgdamas į viešosios geležinkelių infrastruktūros valdytojo pasiūlymus, jeigu tokie pasiūlymai buvo pateikti, ar (ir) savivaldybė, kurios teritorijoje yra atitinkamas viešosios geležinkelių infrastruktūros objektas ar Lietuvos valstybei nuosavybės teise priklausantis geležinkelių paslaugų įrenginys. Teikime turi būti nurodytos objektų statybos ar (ir) uždarymo (likvidavimo), jų užkonservavimo priežastys, teikiamų pasiūlymų ekonominis, socialinis bei aplinkosauginis pagrindimas.
 
-3. Žemė naujų viešosios geležinkelių infrastruktūros objektų, Lietuvos valstybei nuosavybės teise priklausančių geležinkelių paslaugų įrenginių statybai suteikiama Lietuvos Respublikos žemės įstatymo nustatyta tvarka.
+3. Žemė naujų viešosios geležinkelių infrastruktūros objektų, Lietuvos valstybei nuosavybės teise priklausančių geležinkelių paslaugų įrenginių statybai suteikiama Lietuvos Respublikos žemės įstatymo nustatyta tvarka. Visuomenės poreikiams paimta ir kaip valstybinė žemė Nekilnojamojo turto registre įregistruota žemė, kurioje numatoma statyti naujus ar rekonstruoti esamus viešosios geležinkelių infrastruktūros objektus ar Lietuvos valstybei nuosavybės teise priklausančius geležinkelių paslaugų įrenginius, Nacionalinės žemės tarnybos prie Žemės ūkio ministerijos vadovo sprendimu, suderintu su Lietuvos Respublikos žemės ūkio ministerija, Vyriausybės nustatyta tvarka perduodama valdyti, naudoti ir ja disponuoti patikėjimo teise viešosios geležinkelių infrastruktūros valdytojui.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1050](../pakeitimai/2022/XIV-1050.md), 2022-04-26, paskelbta TAR 2022-05-06, i. k. 2022-09663
 
 Straipsnio pakeitimai:
 [Nr. XIII-1858](../pakeitimai/2016/XII-2488.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00218
@@ -1065,9 +1067,10 @@ Straipsnio pakeitimai:
 Pakeistas straipsnio pavadinimas:
 [Nr. XIII-1858](../pakeitimai/2016/XII-2488.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00218
 
-1. Viešosios geležinkelių infrastruktūros objektų, Lietuvos valstybei nuosavybės teise priklausančių geležinkelių paslaugų įrenginių užimamą valstybinę žemę Nacionalinė žemės tarnyba prie Žemės ūkio ministerijos pagal patikėjimo sutartis Vyriausybės nustatyta tvarka perduoda valdyti, naudoti ir disponuoti ja patikėjimo teise viešosios geležinkelių infrastruktūros valdytojui.
+1. Viešosios geležinkelių infrastruktūros objektų, Lietuvos valstybei nuosavybės teise priklausančių geležinkelių paslaugų įrenginių užimama valstybinė žemė Nacionalinės žemės tarnybos prie Žemės ūkio ministerijos vadovo sprendimu, suderintu su Žemės ūkio ministerija, Vyriausybės nustatyta tvarka perduodama valdyti, naudoti ir ja disponuoti patikėjimo teise viešosios geležinkelių infrastruktūros valdytojui.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1858](../pakeitimai/2016/XII-2488.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00218
+[Nr. XIV-1050](../pakeitimai/2022/XIV-1050.md), 2022-04-26, paskelbta TAR 2022-05-06, i. k. 2022-09663
 
 2. Viešosios geležinkelių infrastruktūros objektų užimamos valstybinės žemės sklypus (ar jų dalis), nenaudojamus viešosios geležinkelių infrastruktūros valdytojo veiklai vykdyti, viešosios geležinkelių infrastruktūros valdytojas gali išnuomoti Vyriausybės nustatyta tvarka šiais atvejais ir sąlygomis:
 
@@ -2300,7 +2303,7 @@ Krovinių siuntėjai (gavėjai), per nustatytą laiką neatsiskaitę už vežim�
 
 2. Ieškiniai dėl reikalavimų, atsirandančių iš vežimo sutarties, gali būti pareiškiami per vienus metus nuo dienos, kurią ieškovas sužinojo ar turėjo sužinoti apie savo teisių pažeidimą. Pretenzijos pareiškimas pratęsia ieškinio senaties terminą 3 mėnesiams.
 
-part_9eddbf2946de494ba294856050f0e1d1_end
+part_2b2b032baa0647149da322a29af9e9af_end
 
 Lietuvos Respublikos
 geležinkelių transporto kodekso
@@ -2479,3 +2482,8 @@ Lietuvos Respublikos geležinkelių transporto kodekso 30-3 ir 30-4 straipsnių 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-772](../pakeitimai/2021/XIV-632.md), 2021-12-14, paskelbta TAR 2021-12-28, i. k. 2021-27357
 Lietuvos Respublikos geležinkelių transporto kodekso 3, 4, 4-1, 7-1, 10-1, 12, 14, 17, 19, 20, 21, 23, 24-1, 25, 25-2, 26, 28, 29, 29-1, 29-2, 29-3, 29-5, 29-6, 29-7, 29-8, 30-1, 30-2, 33 straipsnių ir priedo pakeitimo, Kodekso papildymo 25-3, 29-9, 29-10 straipsniais ir 25-1 straipsnio pripažinimo netekusiu galios įstatymas
+
+24.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1050](../pakeitimai/2022/XIV-1050.md), 2022-04-26, paskelbta TAR 2022-05-06, i. k. 2022-09663
+Lietuvos Respublikos geležinkelių transporto kodekso 9 ir 23-1 straipsnių pakeitimo įstatymas
