@@ -315,7 +315,9 @@ Lietuvos Respublikos Vyriausybė:
 
 2) geodezininko kvalifikacijos tobulinimo programas.
 
-3. Valstybės įmonė Distancinių tyrimų ir geoinformatikos centras „GIS-Centras“:
+3. Valstybės įmonė Žemės ūkio duomenų centras:
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1306](../../pakeitimai/2022/XIV-1306.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15633
 
 1) vykdo šio įstatymo 4 straipsnio 1 dalies 9 punkte nurodytus valstybinius geodezijos ir kartografijos darbus;
 
@@ -864,4 +866,9 @@ Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-362](../../pakeitimai/2021/XIV-362.md), 2021-05-27, paskelbta TAR 2021-06-09, i. k. 2021-13164
 Lietuvos Respublikos geodezijos ir kartografijos įstatymo Nr. IX-415 pakeitimo įstatymas
 
-part_acbd622ae6214fb19c4516326ca51a64_end
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1306](../../pakeitimai/2022/XIV-1306.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15633
+Lietuvos Respublikos geodezijos ir kartografijos įstatymo Nr. IX-415 10 straipsnio pakeitimo įstatymas
+
+part_b8c80ad71a16441ebce79d772843330d_end
