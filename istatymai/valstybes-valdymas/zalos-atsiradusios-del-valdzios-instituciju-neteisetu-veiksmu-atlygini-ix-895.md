@@ -38,8 +38,6 @@ Straipsnio dalies pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XII-1762](../../pakeitimai/2015/IX-2092--2015-07-01.md), 2015-06-09, paskelbta TAR 2015-06-15, i. k. 2015-09298
 
-4) tarptautinių institucijų sprendimus dėl žalos atlyginimo (kompensacijos išmokėjimo), jei yra nustatytas piniginės kompensacijos dydis;
-4 punkto redakcija nuo 2011 m. gruodžio 19 d. Niujorke priimto Jungtinių Tautų vaiko teisių konvencijos fakultatyvaus protokolo dėl pranešimų procedūros įsigaliojimo Lietuvos Respublikai dienos:
 4) tarptautinių institucijų sprendimus dėl žalos atlyginimo (kompensacijos išmokėjimo), jei yra nustatytas piniginės kompensacijos dydis, ir šalių taikius susitarimus, kuriems preliminariai pritarė Lietuvos Respublikos Vyriausybė;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-1377](../../pakeitimai/2022/XIV-1377.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15469
