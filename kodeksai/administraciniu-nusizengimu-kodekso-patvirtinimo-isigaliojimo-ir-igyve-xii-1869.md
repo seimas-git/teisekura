@@ -10405,9 +10405,12 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XIII-3230](../pakeitimai/2020/XIII-3172.md), 2020-06-30, paskelbta TAR 2020-07-16, i. k. 2020-15864
 
-45) Nacionalinės žemės tarnybos prie Žemės ūkio ministerijos – dėl šio kodekso 110, 112, 113, 257, 258, 261 straipsniuose, 276 straipsnio 3, 4 dalyse, 333, 334, 364, 505, 507 straipsniuose numatytų administracinių nusižengimų;
+45) Nacionalinės žemės tarnybos prie Aplinkos ministerijos – dėl šio kodekso 110, 112, 113, 257, 258, 261 straipsniuose, 276 straipsnio 3, 4 dalyse, 333, 334, 364, 505, 507 straipsniuose numatytų administracinių nusižengimų;
+45 punkto redakcija nuo 2024-01-01:
+45) Nacionalinės žemės tarnybos prie Aplinkos ministerijos – dėl šio kodekso 364, 505, 507 straipsniuose numatytų administracinių nusižengimų;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-973](../pakeitimai/2017/XII-2482--2018-01-01.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21758
+[Nr. XIV-1398](../pakeitimai/2022/XIV-852.md), 2022-07-19, paskelbta TAR 2022-07-25, i. k. 2022-16124
 
 46) Nacionalinio kibernetinio saugumo centro – dėl šio kodekso 479 straipsnio 1, 2, 4 dalyse, 480, 4801, 507 straipsniuose numatytų administracinių nusižengimų;
 Straipsnio punkto pakeitimai:
@@ -10556,8 +10559,11 @@ Straipsnio punkto pakeitimai:
 [Nr. XIV-1660](../pakeitimai/2022/XIII-3318--2023-01-01.md), 2022-12-13, paskelbta TAR 2022-12-22, i. k. 2022-26364
 
 67) Valstybinės teritorijų planavimo ir statybos inspekcijos prie Aplinkos ministerijos – dėl šio kodekso 350, 351, 352, 353, 354, 355, 356, 3561, 3562, 357, 3571, 358, 361, 362, 363, 364, 3641, 505, 507 straipsniuose numatytų administracinių nusižengimų;
+67 punkto redakcija nuo 2024-01-01:
+67) Valstybinės teritorijų planavimo ir statybos inspekcijos prie Aplinkos ministerijos – dėl šio kodekso 110, 112, 113, 257, 258, 261 straipsniuose, 276 straipsnio 3, 4 dalyse, 333, 334, 350, 351, 352, 353, 354, 355, 356, 3561, 3562, 357, 3571, 358, 361, 362, 363, 364, 3641, 505, 507 straipsniuose numatytų administracinių nusižengimų;
 Straipsnio punkto pakeitimai:
 [Nr. XII-2581](../pakeitimai/2016/XII-2530.md), 2016-06-30, paskelbta TAR 2016-07-13, i. k. 2016-20334
+[Nr. XIV-1398](../pakeitimai/2022/XIV-852.md), 2022-07-19, paskelbta TAR 2022-07-25, i. k. 2022-16124
 
 68) Valstybinės vaistų kontrolės tarnybos prie Sveikatos apsaugos ministerijos – dėl šio kodekso 60 straipsnio 3 dalyje, 62, 63, 66, 661, 67, 68 straipsniuose, 224 straipsnio 1 dalyje, 505, 507 straipsniuose numatytų administracinių nusižengimų;
 Straipsnio punkto pakeitimai:
