@@ -45,7 +45,9 @@ BENDROSIOS NUOSTATOS
 
 12. Saugotini želdiniai – medžiai ir krūmai, atitinkantys Lietuvos Respublikos Vyriausybės patvirtintus augimo vietos, rūšies ir matmenų kriterijus, pagal kuriuos medžiai ir krūmai priskiriami saugotiniems, ir (ar) savivaldybės atstovaujamosios institucijos sprendimu saugotinais paskelbti dendrologiškai, ekologiškai, estetiškai vertingi, kultūros paveldui ir kraštovaizdžiui reikšmingi medžiai ir krūmai, kuriems kirsti, kitaip pašalinti iš augimo vietos ar intensyviai genėti reikalingas leidimas ar sprendimas.
 
-13. Savivaldybės želdynų ir želdinių teritorijos – želdiniais ar želdynais užimti žemės plotai, esantys savivaldybės patikėjimo ar panaudos teise valdomoje valstybinėje žemėje ir savivaldybei nuosavybės teise priklausančioje žemėje, taip pat valstybinės žemės valdytojos Nacionalinės žemės tarnybos prie Žemės ūkio ministerijos valdomoje valstybinėje žemėje miestuose, miesteliuose ir kurortuose.
+13. Savivaldybės želdynų ir želdinių teritorijos – želdiniais ar želdynais užimti žemės plotai, esantys savivaldybės patikėjimo ar panaudos teise valdomoje valstybinėje žemėje ir savivaldybei nuosavybės teise priklausančioje žemėje, taip pat Nacionalinės žemės tarnybos prie Aplinkos ministerijos valdomoje valstybinėje žemėje miestuose, miesteliuose ir kurortuose.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1326](../../pakeitimai/2022/XIV-1326.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15654
 
 14. Skveras – ne mažesnis kaip 0,03 hektaro dekoratyvinis ar trumpalaikiam poilsiui skirtas urbanizuotoje ir (ar) urbanizuojamoje teritorijoje esantis atskirasis želdynas su vyraujančiomis atviromis erdvėmis.
 
@@ -674,3 +676,8 @@ Lietuvos Respublikos želdynų įstatymo Nr. X-1241 8, 9 ir 13 straipsnių pakei
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-199](../../pakeitimai/2021/XIV-199.md), 2021-03-23, paskelbta TAR 2021-04-08, i. k. 2021-07437
 Lietuvos Respublikos želdynų įstatymo Nr. X-1241 pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1326](../../pakeitimai/2022/XIV-1326.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15654
+Lietuvos Respublikos želdynų įstatymo Nr. X-1241 2 straipsnio pakeitimo įstatymas
