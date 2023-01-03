@@ -97,7 +97,9 @@ ir tvarka
 
 3. Už žemę, pagal šio įstatymo 12 straipsnį priskirtą valstybės išperkamai žemei, taip pat už žemę, kurios susigrąžinti turėtoje vietoje piliečiai nepageidauja, valstybė jiems atlygina pagal šio įstatymo 16 straipsnį.
 
-4. Žemė grąžinama natūra nedelsiant. Piliečiams, kuriems teismo sprendimu atnaujinti šio įstatymo 10 straipsnio 1 ir 4 dalyse nurodyti praleisti terminai, žemė grąžinama natūra tik pagal žemės reformos žemėtvarkos projektus Vyriausybės nustatyta tvarka, išskyrus atvejus, kai šie piliečiai prašymus atkurti nuosavybės teises ir nuosavybės teises bei giminystės ryšį su savininku patvirtinančius dokumentus pateikė iki Nacionalinės žemės tarnybos prie Žemės ūkio ministerijos vadovo arba jo įgalioto teritorinio padalinio vadovo sprendimo dėl žemės reformos žemėtvarkos projekto rengimui parinktos teritorijos ribų patvirtinimo priėmimo. Toje Lietuvos valstybės teritorijos dalyje, kur buvo likusi rėžių sistema, žemė grąžinama bei kompensuojama natūra pagal sudarytus žemės reformos žemėtvarkos projektus. Tokiu pat būdu perduodamas neatlygintinai nuosavybėn lygiavertis savininko turėtajam žemės sklypas.
+4. Žemė grąžinama natūra. Piliečiams, kuriems teismo sprendimu atnaujinti šio įstatymo 10 straipsnio 1 ir 4 dalyse nurodyti praleisti terminai, žemė grąžinama natūra tik pagal žemės reformos žemėtvarkos projektus Vyriausybės nustatyta tvarka, išskyrus atvejus, kai šie piliečiai prašymus atkurti nuosavybės teises ir nuosavybės teises bei giminystės ryšį su savininku patvirtinančius dokumentus pateikė iki Nacionalinės žemės tarnybos prie Aplinkos ministerijos vadovo arba jo įgalioto teritorinio padalinio vadovo sprendimo dėl žemės reformos žemėtvarkos projekto rengimui parinktos teritorijos ribų patvirtinimo priėmimo. Lietuvos valstybės teritorijos dalyje, kurioje buvo likusi rėžių sistema, žemė grąžinama ir kompensuojama natūra pagal žemės reformos žemėtvarkos projektus. Tokiu pat būdu perduodamas neatlygintinai nuosavybėn lygiavertis savininko turėtam žemės sklypas.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1318](../../pakeitimai/2022/XIV-1318.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15646
 
 5. Piliečiai, kuriems žemė grąžinama natūra arba perduodamas neatlygintinai nuosavybėn lygiavertis turėtajam žemės sklypas, privalo laikytis specialiųjų žemės naudojimo sąlygų ir pagal žemės reformos žemėtvarkos projektus nustatytų žemės servitutų.
 
@@ -105,7 +107,9 @@ ir tvarka
 
 7. Žemė, kurioje nutiestos komunikacijos, taip pat žemė, esanti išžvalgytų naudingųjų iškasenų nenaudojamų telkinių teritorijose, saugomose teritorijose, grąžinama piliečiams ribotam tiksliniam naudojimui.
 
-8. Prie vienkiemių ir 1940–1990 metų ginkluoto pasipriešinimo dalyvių-karių savanorių tėviškių sunaikintų sodybų, esančių gyventojų asmeniniam ūkiui, tarnybinių dalų ir valstiečių ūkiui skirtoje teritorijoje, šių vienkiemių ir sunaikintų sodybų savininkams pageidaujant, grąžinama natūra ne mažiau kaip 3 ha žemės ūkio naudmenų, o likusi žemės sklypo dalis yra valstybės išperkama ir už ją atlyginama pagal šio įstatymo 16 straipsnį. Kai įstatymo nustatyta tvarka žemės sklypas, kurį savininkas nori atgauti natūra, išskyrus šioje dalyje pirmiau išvardytus atvejus, yra skirtas ir naudojamas gyventojų asmeniniam ūkiui arba valstiečių ūkiui, už jį savininkui, norinčiam, kad būtų atkurta nuosavybės teisė natūra, ar asmeniui, šiuo metu naudojančiam ar įgijusiam nuosavybėn iš valstybės šį žemės sklypą, skiriamas iki 30 procentų didesnio žemės sklypo plotas iš laisvos žemės fondo žemės, esančios teritorijoje, kurią apima vietinis žemės reformos žemėtvarkos projektas. Jeigu piliečiai, kuriems nuosavybės teisės atkuriamos į tose teritorijose esančią žemę, yra 1918–1920 m. nepriklausomybės kovų kariai savanoriai, pasipriešinimo (rezistencijos) dalyviai, politiniai kaliniai, tremtiniai ar Vyčio Kryžiaus ordinu apdovanoti asmenys, jų sutuoktiniai, tėvai (įtėviai), vaikai (įvaikiai), Nacionalinės žemės tarnybos prie Žemės ūkio ministerijos vadovo arba jo įgalioto teritorinio padalinio vadovo sprendimu jiems siūlomas žemės sklypo plotas iš apskrities teritorijoje esančio laisvos žemės fondo padidinamas iki 100 procentų. Jeigu apskrities teritorijoje laisvos žemės fonde nėra pakankamo žemės ploto, šių asmenų pageidavimu toks žemės sklypas suformuojamas kitos pageidaujamos apskrities teritorijoje. Šiems asmenims gali būti taikomos ir kitos įstatymų nustatytos lengvatos.
+8. Prie vienkiemių ir 1940–1990 metų ginkluoto pasipriešinimo dalyvių-karių savanorių tėviškių sunaikintų sodybų, esančių gyventojų asmeniniam ūkiui, tarnybinių dalų ir valstiečių ūkiui skirtoje teritorijoje, šių vienkiemių ir sunaikintų sodybų savininkams pageidaujant, grąžinama natūra ne mažiau kaip 3 ha žemės ūkio naudmenų, o likusi žemės sklypo dalis valstybės išperkama ir už ją atlyginama pagal šio įstatymo 16 straipsnį. Kai šio įstatymo nustatyta tvarka žemės sklypas, kurį savininkas nori atgauti natūra, išskyrus šioje dalyje išvardytus atvejus, skirtas ir naudojamas gyventojų asmeniniam ūkiui arba valstiečių ūkiui, už jį savininkui, norinčiam, kad būtų atkurta nuosavybės teisė natūra, ar asmeniui, naudojančiam ar įgijusiam nuosavybėn iš valstybės šį žemės sklypą, skiriamas iki 30 procentų didesnio žemės sklypo plotas iš laisvos žemės fondo žemės, esančios teritorijoje, kurią apima vietinis žemės reformos žemėtvarkos projektas. Jeigu piliečiai, kuriems nuosavybės teisės atkuriamos į tose teritorijose esančią žemę, yra 1918–1920 m. nepriklausomybės kovų kariai savanoriai, pasipriešinimo (rezistencijos) dalyviai, politiniai kaliniai, tremtiniai ar Vyčio Kryžiaus ordinu apdovanoti asmenys, jų sutuoktiniai, tėvai (įtėviai), vaikai (įvaikiai), Nacionalinės žemės tarnybos prie Aplinkos ministerijos vadovo arba jo įgalioto teritorinio padalinio vadovo sprendimu jiems siūlomas žemės sklypo plotas iš apskrities teritorijoje esančio laisvos žemės fondo padidinamas iki 100 procentų. Jeigu apskrities teritorijoje laisvos žemės fonde nėra pakankamo žemės ploto, šių asmenų pageidavimu toks sklypas suformuojamas kitos pageidaujamos apskrities teritorijoje. Šiems asmenims gali būti taikomos ir kitos įstatymų nustatytos lengvatos.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1318](../../pakeitimai/2022/XIV-1318.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15646
 
 9. Žemė, kurioje įveisti pramoniniai sodai, uogynai bei medelynai, grąžinama natūra piliečiams. Šios žemės naudotojai, jeigu žemės savininkas pageidauja ir atsiskaito su naudotojais už medžius ir vaiskrūmius (nesusitarus kitaip), privalo žemę atlaisvinti per trejus metus. Sugrąžintos žemės savininkai su tos žemės naudotojais už medžius ir vaiskrūmius atsiskaito Vyriausybės nustatyta tvarka.
 
@@ -427,7 +431,9 @@ Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
 
 17 straipsnis. Institucijos, nagrinėjančios piliečių prašymus atkurti nuosavybės teises
 
-1. Piliečių prašymus atkurti nuosavybės teises į žemę, mišką ir vandens telkinius nagrinėja Nacionalinė žemės tarnyba prie Žemės ūkio ministerijos.
+1. Piliečių prašymus atkurti nuosavybės teises į žemę, mišką ir vandens telkinius nagrinėja Nacionalinė žemės tarnyba prie Aplinkos ministerijos.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1318](../../pakeitimai/2022/XIV-1318.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15646
 
 2. Piliečių prašymus atkurti nuosavybės teises į gyvenamuosius namus, jų dalis, butus, ūkinės komercinės paskirties pastatus Vyriausybės nustatyta tvarka nagrinėja savivaldybės administracijos direktorius ar kita Vyriausybės įgaliota institucija.
 
@@ -754,3 +760,8 @@ Lietuvos Respublikos piliečių nuosavybės teisių į išlikusį nekilnojamąj�
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1242](../../pakeitimai/2022/XIV-1242.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15190
 Lietuvos Respublikos piliečių nuosavybės teisių į išlikusį nekilnojamąjį turtą atkūrimo įstatymo Nr.VIII-359 21 straipsnio pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1318](../../pakeitimai/2022/XIV-1318.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15646
+Lietuvos Respublikos piliečių nuosavybės teisių į išlikusį nekilnojamąjį turtą atkūrimo įstatymo Nr. VIII-359 4 ir 17 straipsnių pakeitimo įstatymas
