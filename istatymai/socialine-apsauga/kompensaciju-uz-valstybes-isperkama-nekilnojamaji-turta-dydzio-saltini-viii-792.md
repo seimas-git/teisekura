@@ -82,7 +82,9 @@ Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
 
 8 straipsnis. Atlyginimo už valstybės išperkamą išlikusį nekilnojamąjį turtą pinigais tvarka
 
-1. Piniginės kompensacijos už valstybės išperkamą išlikusį nekilnojamąjį turtą išmokamos ir piliečių sąrašai kompensacijoms mokėti sudaromi Vyriausybės nustatyta tvarka. Piliečių sąrašus kompensacijoms už išperkamą žemę, mišką ir vandens telkinius tvirtina Nacionalinės žemės tarnybos prie Žemės ūkio ministerijos vadovas arba jo įgaliotas teritorinio padalinio vadovas. Piliečių sąrašus kompensacijoms už išperkamus ūkinės komercinės paskirties pastatus, gyvenamuosius namus, jų dalis, butus tvirtina savivaldybių administracijų direktoriai.
+1. Piniginės kompensacijos už valstybės išperkamą išlikusį nekilnojamąjį turtą išmokamos ir piliečių sąrašai kompensacijoms mokėti sudaromi Vyriausybės nustatyta tvarka. Piliečių sąrašus kompensacijoms už išperkamą žemę, mišką ir vandens telkinius tvirtina Nacionalinės žemės tarnybos prie Aplinkos ministerijos vadovas arba jo įgaliotas teritorinio padalinio vadovas. Piliečių sąrašus kompensacijoms už išperkamus ūkinės komercinės paskirties pastatus, gyvenamuosius namus, jų dalis, butus tvirtina savivaldybių administracijų direktoriai.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1324](../../pakeitimai/2022/XIV-1324.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15652
 
 2. Piliečiams neišmokėtos piniginių kompensacijų sumos indeksuojamos kiekvienais metais atsižvelgiant į praėjusių metų infliaciją.
 
@@ -157,7 +159,9 @@ Straipsnio pakeitimai:
 
 1. Piliečių nuosavybės teisių į išlikusį nekilnojamąjį turtą įstatymo 4 straipsnio 8 dalyje nurodytiems piliečiams siūlomo lygiaverčio turėtajam žemės sklypo plotas gali būti iki 30 arba iki 100 procentų padidintas Vyriausybės nustatyta tvarka Nacionalinės žemės tarnybos prie Žemės ūkio ministerijos vadovo arba jo įgalioto teritorinio padalinio vadovo sprendimu.
 
-2. Lietuvos Respublikos piliečiams 1918–1920 m. nepriklausomybės kovų kariams savanoriams, pasipriešinimo (rezistencijos) dalyviams, politiniams kaliniams, tremtiniams ir Vyčio Kryžiaus ordinu apdovanotiems asmenims, jų sutuoktiniams, tėvams (įtėviams), vaikams (įvaikiams), kuriems atkurtos arba atkuriamos nuosavybės teisės į žemę, priskirtą valstybės išperkamai žemei ir naudojamą asmeniniam arba valstiečių ūkiui, tarnybinėms daloms, Nacionalinės žemės tarnybos prie Žemės ūkio ministerijos vadovo arba jo įgalioto teritorinio padalinio vadovo sprendimu atlyginimo dydis pinigais padidinamas 15 procentų.
+2. Lietuvos Respublikos piliečiams 1918–1920 m. nepriklausomybės kovų kariams savanoriams, pasipriešinimo (rezistencijos) dalyviams, politiniams kaliniams, tremtiniams ir Vyčio Kryžiaus ordinu apdovanotiems asmenims, jų sutuoktiniams, tėvams (įtėviams), vaikams (įvaikiams), kuriems atkurtos arba atkuriamos nuosavybės teisės į žemę, priskirtą valstybės išperkamai žemei ir naudojamą asmeniniam arba valstiečių ūkiui, tarnybinėms daloms, Nacionalinės žemės tarnybos prie Aplinkos ministerijos vadovo arba jo įgalioto teritorinio padalinio vadovo sprendimu atlyginimo dydis pinigais padidinamas 15 procentų.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1324](../../pakeitimai/2022/XIV-1324.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15652
 
 Straipsnio pakeitimai:
 [Nr. XI-913](../../pakeitimai/2010/XI-913.md), 2010-06-18, Žin., 2010, Nr. 72-3617 (2010-06-22)
@@ -267,3 +271,8 @@ Lietuvos Respublikos kompensacijų už valstybės išperkamą nekilnojamąjį tu
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1188](../../pakeitimai/2018/XIII-1188.md), 2018-05-24, paskelbta TAR 2018-06-05, i. k. 2018-09344
 Lietuvos Respublikos kompensacijų už valstybės išperkamą nekilnojamąjį turtą dydžio, šaltinių, mokėjimo terminų bei tvarkos, taip pat valstybės garantijų ir lengvatų, numatytų piliečių nuosavybės teisių į išlikusį nekilnojamąjį turtą atkūrimo įstatyme, įstatymo Nr. VIII-792 9 straipsnio pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1324](../../pakeitimai/2022/XIV-1324.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15652
+Lietuvos Respublikos kompensacijų už valstybės išperkamą nekilnojamąjį turtą dydžio, šaltinių, mokėjimo terminų bei tvarkos, taip pat valstybės garantijų ir lengvatų, numatytų Piliečių nuosavybės teisių į išlikusį nekilnojamąjį turtą atkūrimo įstatyme, įstatymo Nr. VIII-792 8 ir 10 straipsnių pakeitimo įstatymas
