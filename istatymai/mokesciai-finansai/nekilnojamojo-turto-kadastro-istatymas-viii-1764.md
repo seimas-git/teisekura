@@ -99,9 +99,15 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-665](../../pakeitimai/2021/XIV-665.md), 2021-11-18, paskelbta TAR 2021-11-25, i. k. 2021-24265
 
-4. Lietuvos Respublikos žemės ūkio ministerija formuoja valstybės politiką Nekilnojamojo turto kadastro srityje.
+4. Lietuvos Respublikos aplinkos ministerija formuoja valstybės politiką Nekilnojamojo turto kadastro srityje.
 Papildyta straipsnio dalimi:
 [Nr. XIII-2183](../../pakeitimai/2019/XIII-2183.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09965
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1320](../../pakeitimai/2022/XIV-1320.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15648
+
+5. Nekilnojamojo turto kadastro valdytoja yra Aplinkos ministerija.
+Papildyta straipsnio dalimi:
+[Nr. XIV-1320](../../pakeitimai/2022/XIV-1320.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15648
 
 5 straipsnis. Nekilnojamojo turto kadastro objektai
 
@@ -809,3 +815,8 @@ Lietuvos Respublikos nekilnojamojo turto kadastro įstatymo Nr. VIII-1764 1, 2, 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-665](../../pakeitimai/2021/XIV-665.md), 2021-11-18, paskelbta TAR 2021-11-25, i. k. 2021-24265
 Lietuvos Respublikos nekilnojamojo turto kadastro įstatymo Nr. VIII-1764 2, 3, 4, 6, 8, 11, 12, 13, 14, 17 ir 19 straipsnių pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1320](../../pakeitimai/2022/XIV-1320.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15648
+Lietuvos Respublikos nekilnojamojo turto kadastro įstatymo Nr. VIII-1764 4 straipsnio pakeitimo įstatymas
