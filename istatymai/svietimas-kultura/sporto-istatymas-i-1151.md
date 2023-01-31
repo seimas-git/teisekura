@@ -355,13 +355,17 @@ Sporto finansavimą sudaro:
 
 1) organizuoja ir atlieka projektų atranką (vertina administracinę atitiktį ir turinio bei išlaidų pagrįstumą), priima sprendimus dėl projektų atitikties švietimo, mokslo ir sporto ministro nustatytiems administracinės atitikties kriterijams, rengia išvadas dėl projektų tinkamumo finansuoti vertinimo ir teikia jas komisijai;
 
-2) viešųjų pirkimų būdu organizuoja ir atlieka programų atranką;
+2) švietimo, mokslo ir sporto ministro nustatyta tvarka organizuoja ir atlieka programų atranką;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1757](../../pakeitimai/2022/XIV-1757.md), 2022-12-22, paskelbta TAR 2023-01-04, i. k. 2023-00155
 
 3) priima sprendimus dėl valstybės biudžeto lėšų skyrimo programoms ir projektams įgyvendinti;
 
 4) sudaro valstybės biudžeto lėšomis finansuojamų programų ir projektų įgyvendinimo sutartis;
 
-5) vykdo programų ir projektų įgyvendinimo priežiūrą, įskaitant prevencinę viešųjų pirkimų kontrolę ir stebėseną, išlaidų pagrįstumo ir teisėtumo vertinimą įgyvendinamose programose ir projektuose ir dėl jų priima sprendimus;
+5) vykdo programų ir projektų įgyvendinimo priežiūrą, išlaidų pagrįstumo ir teisėtumo vertinimą įgyvendinamose programose ir projektuose ir dėl jų priima sprendimus;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1757](../../pakeitimai/2022/XIV-1757.md), 2022-12-22, paskelbta TAR 2023-01-04, i. k. 2023-00155
 
 6) prižiūri projektų tęstinumo įsipareigojimų vykdymą įgyvendinus projektus;
 
@@ -797,3 +801,8 @@ Lietuvos Respublikos sporto įstatymo Nr. I-1151 pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1173](../../pakeitimai/2022/XIV-908.md), 2022-06-27, paskelbta TAR 2022-06-28, i. k. 2022-13889
 Lietuvos Respublikos sporto įstatymo Nr. I-1151 pakeitimo įstatymo Nr. XIV-908 1 ir 2 straipsnių pakeitimo įstatymas
+
+20.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1757](../../pakeitimai/2022/XIV-1757.md), 2022-12-22, paskelbta TAR 2023-01-04, i. k. 2023-00155
+Lietuvos Respublikos sporto įstatymo Nr. I-1151 17 straipsnio pakeitimo įstatymas
