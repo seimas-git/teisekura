@@ -751,20 +751,26 @@ Straipsnio dalies pakeitimai:
 
 1. Asmuo turi teisę rinktis valstybinę, savivaldybės ar nevalstybinę mokyklą ir ją keisti.
 
-2. Priėmimo į valstybinę ir savivaldybės bendrojo ugdymo mokyklą tvarką nustato savininko teises ir pareigas įgyvendinanti institucija (dalyvių susirinkimas), vadovaudamasi švietimo ir mokslo ministro patvirtintais bendraisiais priėmimo kriterijais.
+2. Priėmimo į valstybinę ir savivaldybės bendrojo ugdymo mokyklą mokytis pagal priešmokyklinio ugdymo, bendrojo ugdymo programas, ikimokyklinio ugdymo mokyklą mokytis pagal priešmokyklinio ugdymo programą tvarką nustato savininko teises ir pareigas įgyvendinanti institucija (dalyvių susirinkimas), vadovaudamasi švietimo, mokslo ir sporto ministro patvirtintais priėmimo kriterijais.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1726](../../pakeitimai/2022/XIV-1726.md), 2022-12-22, paskelbta TAR 2023-01-04, i. k. 2023-00140
 
 21. Prašymų dėl priėmimo į valstybines ir savivaldybių mokyklas, vykdančias ikimokyklinio, priešmokyklinio, pradinio, pagrindinio, vidurinio ugdymo programas, pateikimas, mokinių eilės sudarymas, priimtų mokinių sąrašų patvirtinimas, informacijos apie priėmimą į mokyklą pateikimas, kvietimas pasirašyti mokymo sutartį ir jos pasirašymas, mokinių duomenų tvarkymas vykdomi centralizuotai, švietimo, mokslo ir sporto ministro nustatyta tvarka.
 TAR pastaba. Straipsnio papildymas 21  dalimi įsigalioja 2026-01-01.
 Papildyta straipsnio dalimi:
 [Nr. XIII-2894](../../pakeitimai/2021/XIII-2894.md), 2020-05-07, paskelbta TAR 2020-05-21, i. k. 2020-10796
 
-3. Į valstybinę ir savivaldybės bendrojo ugdymo mokyklą pirmumo teise privalo būti priimamas asmuo, gyvenantis mokyklos savininko teises ir pareigas įgyvendinančios institucijos (dalyvių susirinkimo) tai mokyklai priskirtoje aptarnavimo teritorijoje. Tėvų (globėjų, rūpintojų) ir vaiko pageidavimu vaikas gali būti priimtas į kitą bendrojo ugdymo mokyklą tuo atveju, jeigu joje yra laisvų vietų.
+3. Į valstybinę ir savivaldybės bendrojo ugdymo mokyklą mokytis pagal priešmokyklinio, bendrojo ugdymo programas, ikimokyklinio ugdymo mokyklą mokytis pagal priešmokyklinio ugdymo programą pirmumo teise privalo būti priimamas asmuo, gyvenantis mokyklos savininko teises ir pareigas įgyvendinančios institucijos (dalyvių susirinkimo) tai mokyklai priskirtoje aptarnavimo teritorijoje. Tėvų (globėjų, rūpintojų) ir vaiko pageidavimu vaikas gali būti priimtas į kitą bendrojo ugdymo mokyklą tuo atveju, jeigu joje yra laisvų vietų.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1726](../../pakeitimai/2022/XIV-1726.md), 2022-12-22, paskelbta TAR 2023-01-04, i. k. 2023-00140
 
 4. Į valstybinę ir savivaldybės ikimokyklinio ugdymo mokyklą ir bendrojo ugdymo mokyklą, skirtą mokiniams, turintiems specialiųjų ugdymosi poreikių, ugdyti, į ikimokyklinio ugdymo mokyklos grupę ir bendrojo ugdymo mokyklos klasę, skirtą mokiniams, turintiems specialiųjų ugdymosi poreikių, ugdyti, priimami asmenys, turintys didelių ir labai didelių specialiųjų ugdymosi poreikių.
 
 5. Priėmimo į nevalstybinę mokyklą, vykdančią formaliojo ir (ar) neformaliojo vaikų švietimo programas, tvarką nustato savininkas (dalyvių susirinkimas), vadovaudamasis šio įstatymo nustatytais priėmimo į atitinkamas programas reikalavimais.
 
-6. Priėmimo į valstybinę ir savivaldybės ikimokyklinio ugdymo, formalųjį švietimą papildančio ugdymo mokyklą ir neformaliojo vaikų švietimo mokyklą tvarką nustato savininko teises ir pareigas įgyvendinanti institucija (dalyvių susirinkimas).
+6. Priėmimo į valstybinę ir savivaldybės ikimokyklinio ugdymo mokyklą mokytis pagal ikimokyklinio ugdymo programą, formalųjį švietimą papildančio ugdymo mokyklą ir neformaliojo vaikų švietimo mokyklą kriterijus ir tvarką nustato savininko teises ir pareigas įgyvendinanti institucija (dalyvių susirinkimas).
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1726](../../pakeitimai/2022/XIV-1726.md), 2022-12-22, paskelbta TAR 2023-01-04, i. k. 2023-00140
 
 7. Priėmimą į aukštąsias mokyklas nustato Mokslo ir studijų įstatymas.
 
@@ -2353,3 +2359,8 @@ Lietuvos Respublikos švietimo įstatymo Nr. I-1489 62 straipsnio pakeitimo įst
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1223](../../pakeitimai/2022/XIV-796.md), 2022-06-28, paskelbta TAR 2022-07-15, i. k. 2022-15589
 Lietuvos Respublikos švietimo įstatymo Nr. I-1489 35 straipsnio pakeitimo įstatymas
+
+39.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1726](../../pakeitimai/2022/XIV-1726.md), 2022-12-22, paskelbta TAR 2023-01-04, i. k. 2023-00140
+Lietuvos Respublikos švietimo įstatymo Nr. I-1489 7, 8, 9, 10, 11, 14, 16, 19, 20, 21, 23, 29, 36, 38, 39, 41, 43, 44, 46, 49, 52, 53, 56, 57, 58, 59, 62, 63, 64, 67, 69, 70 straipsnių pakeitimo ir Įstatymo papildymo 56-4 straipsniu įstatymas
