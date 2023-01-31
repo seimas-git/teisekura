@@ -446,31 +446,23 @@ TAR pastaba. 11-1 straipsnio 1 dalis įsigalioja 2023-05-01.
 2.  Vyriausybės įgaliota įstaiga atlieka šias funkcijas:
 
 1) dalyvauja planuojant, koordinuojant ir (ar) įgyvendinant su planavimo, statybos technine veikla susijusius paramos atkuriant nuo karo, stichinių ir kitų nelaimių nukentėjusių valstybių infrastruktūros ir kitus objektus, teritorijas, projektus ir priemones;
-TAR pastaba. 11-1 straipsnio 2 dalies 1 punktas įsigalioja 2023-02-01.
 
 2) rengia, įgyvendina arba dalyvauja rengiant ir (ar) įgyvendinant statybos sektoriaus pažangos ir plėtros skatinimo projektus ir priemones, statybos sektoriaus skaitmeninimo, statybos dalyvių kompetencijos didinimo, statinių tvarumo vertinimo srityse nacionaliniu ir (ar) tarptautiniu lygmeniu;
-TAR pastaba. 11-1 straipsnio 2 dalies 2 punktas įsigalioja 2023-02-01.
 
 3) atlieka statinių statybos techninės veiklos pagrindinių sričių vadovų (išskyrus architektus), pastatų energinio sertifikavimo ekspertų, statybos rangovų, statinio projekto (jo dalies) ekspertizės ir statinio (jo dalies) ekspertizės rangovų veiklos priežiūrą, apimančią šių subjektų atitikties kvalifikaciniams reikalavimams tikrinimą, privalomųjų nurodymų pateikti reikalingą informaciją ir dokumentus, pašalinti tikrinant nustatytas neatitiktis teikimą;
-TAR pastaba. 11-1 straipsnio 2 dalies 3 punktas įsigalioja 2023-02-01.
 
 4) atlieka statinių statybos techninės veiklos pagrindinių sričių vadovų (išskyrus architektus), įrašytų į teismo ekspertų sąrašą ir teikiančių teismo ekspertizės paslaugas, kvalifikacijos, kurios pagrindu asmuo įrašytas į teismo ekspertų sąrašą, patikrinimą;
-TAR pastaba. 11-1 straipsnio 2 dalies 4 punktas įsigalioja 2023-02-01.
 
 5) pripažįsta užsienyje įgytas statybos inžinieriaus profesines kvalifikacijas aplinkos ministro nustatyta tvarka;
 TAR pastaba. 11-1 straipsnio 2 dalies 5 punktas įsigalioja 2023-05-01.
 
 6) kuria, tvarko, plėtoja priemones ir (ar) paslaugas, reikalingas statybos sektoriui skaitmeninti, statinio informacinio modeliavimo metodų taikymo plėtrai, jų naudai vertinti ir stebėti;
-TAR pastaba. 11-1 straipsnio 2 dalies 6 punktas įsigalioja 2023-02-01.
 
 7) kuria, tvarko ir teikia su statybos sektoriaus skaitmeninimu susijusius duomenis, klasifikatorius, informaciją, jų tvarkymo priemones ir paslaugas, jas plėtoja ir techniškai aptarnauja;
-TAR pastaba. 11-1 straipsnio 2 dalies 7 punktas įsigalioja 2023-02-01.
 
 8) vykdo statybos ir su juo susijusiuose sektoriuose vykstančių procesų stebėseną ir vertinimą, atsižvelgdama į statybos sektoriaus pažangos ir plėtros politikos formavimo ir įgyvendinimo poreikius, rengia ir teikia pasiūlymus politiką formuojančioms institucijoms dėl statybos sektoriaus pažangos ir plėtros politikos formavimo ir įgyvendinimo;
-TAR pastaba. 11-1 straipsnio 2 dalies 8 punktas įsigalioja 2023-02-01.
 
 9)  atlieka tyrimus, reikalingus visuomenei aktualiems sektoriaus pažangos ir plėtros politikos formavimo ir įgyvendinimo sprendimams pagrįsti ir priimti;
-TAR pastaba. 11-1 straipsnio 2 dalies 9 punktas įsigalioja 2023-02-01.
 
 10) aplinkos ministro nustatyta tvarka skiria paskirtąsias įstaigas, sustabdo jų paskyrimo galiojimą, panaikina paskyrimo galiojimo sustabdymą ir paskyrimą;
 TAR pastaba. 11-1 straipsnio 2 dalies 10 punktas įsigalioja 2023-05-01.
@@ -479,7 +471,6 @@ TAR pastaba. 11-1 straipsnio 2 dalies 10 punktas įsigalioja 2023-05-01.
 TAR pastaba. 11-1 straipsnio 2 dalies 11 punktas įsigalioja 2023-05-01.
 
 12) atlieka šiame ir kituose įstatymuose jai pavestas funkcijas.
-TAR pastaba. 11-1 straipsnio 2 dalies 12 punktas įsigalioja 2023-02-01.
 
 3.  Vyriausybės įgaliotos įstaigos funkcijos, nurodytos šio straipsnio 2 dalyje, finansuojamos valstybės biudžeto lėšomis, pajamomis, gautomis iš įstaigos vykdomos veiklos, fizinių ar juridinių asmenų teikiamos paramos, kitomis teisėtai gautomis lėšomis.
 
@@ -507,9 +498,10 @@ STATYBOS TECHNINĖS VEIKLOS PAGRINDINĖS SRITYS
 
 3. Statybos techninės veiklos pagrindinių sričių vadovų funkcijas nustato aplinkos ministras.
 
-4. Eiti ypatingųjų ir neypatingųjų statinių statybos techninės veiklos pagrindinių sričių vadovų pareigas, nurodytas šio straipsnio 2 dalyje, turi teisę Lietuvos Respublikos piliečiai ir kiti fiziniai asmenys, nenurodyti šio straipsnio 7 dalyje, – atestuoti architektai (išskyrus statinio statybos vadovo, statinio specialiųjų statybos darbų vadovo pareigas) ir statybos inžinieriai (išskyrus statinio projekto architektūrinės dalies vadovo, statinio projekto architektūrinės dalies vykdymo priežiūros vadovo pareigas). Šias pareigas siekiantiems eiti asmenims taikomą kvalifikacijos atestatų išdavimo, keitimo, galiojimo sustabdymo, galiojimo sustabdymo panaikinimo, galiojimo panaikinimo tvarką nustato aplinkos ministras, vadovaudamasis šio straipsnio 10, 11, 12, 13, 14, 15, 16 ir 18 dalyse ir Lietuvos Respublikos viešojo administravimo įstatyme nustatytais reikalavimais. Atestavimą atlieka viešoji įstaiga Statybos sektoriaus vystymo agentūra, išskyrus architektų atestavimą, kurį atlieka Lietuvos Respublikos architektų rūmai (toliau – atestavimą atliekanti organizacija).
+4. Eiti ypatingųjų ir neypatingųjų statinių statybos techninės veiklos pagrindinių sričių vadovų pareigas, nurodytas šio straipsnio 2 dalyje, turi teisę Lietuvos Respublikos piliečiai ir kiti fiziniai asmenys, nenurodyti šio straipsnio 7 dalyje, – atestuoti architektai (išskyrus statinio statybos vadovo, statinio specialiųjų statybos darbų vadovo pareigas) ir statybos inžinieriai (išskyrus statinio projekto architektūrinės dalies vadovo, statinio projekto architektūrinės dalies vykdymo priežiūros vadovo pareigas). Šias pareigas siekiantiems eiti asmenims taikomą kvalifikacijos atestatų išdavimo, keitimo, galiojimo sustabdymo, galiojimo sustabdymo panaikinimo, galiojimo panaikinimo tvarką nustato aplinkos ministras, vadovaudamasis šio straipsnio 10, 11, 12, 13, 14, 15, 16 ir 18 dalyse ir Lietuvos Respublikos viešojo administravimo įstatyme nustatytais reikalavimais. Atestavimą, išskyrus architektų atestavimą, atlieka Vyriausybės įgaliota įstaiga. Architektų atestavimą atlieka Lietuvos Respublikos architektų rūmai (toliau – atestavimą atliekanti organizacija).
 Straipsnio dalies pakeitimai:
 [Nr. XIV-383](../../pakeitimai/2021/XIV-383.md), 2021-06-10, paskelbta TAR 2021-06-17, i. k. 2021-13827
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 
 5. Fiziniai asmenys, pageidaujantys eiti ypatingojo ir neypatingojo statinio statybos techninės veiklos pagrindinių sričių vadovų pareigas, turi atitikti minimalius kvalifikacinius reikalavimus:
 
@@ -549,7 +541,9 @@ Straipsnio punkto pakeitimai:
 
 15. Atestavimą atliekanti organizacija kvalifikacijos atestato ir (ar) teisės pripažinimo dokumento galiojimą panaikina šiais atvejais:
 
-1) už Lietuvos Respublikos įstatymų, normatyvinių statybos techninių dokumentų, normatyvinių statinio saugos ir paskirties dokumentų reikalavimų šiurkščius pažeidimus. Šiurkščiais pažeidimais laikomi Lietuvos Respublikos įstatymų, kitų teisės aktų pažeidimai, susiję su esminiais statinio projekto sprendiniais arba esminiais statinių reikalavimais, dėl kurių atsirado ar galėjo atsirasti žala;
+1) už Lietuvos Respublikos įstatymų, normatyvinių statybos techninių dokumentų, normatyvinių statinio saugos ir paskirties dokumentų reikalavimų šiurkščius pažeidimus vadovaujant pagrindinėms statybos techninės veiklos sritims, vykdant teismo eksperto veiklą ar tvirtinant pažymą  apie  statinio statybą be nukrypimų nuo esminių statinio projekto sprendinių arba deklaraciją apie statybos užbaigimą. Šiurkščiais pažeidimais laikomi Lietuvos Respublikos įstatymų, kitų teisės aktų pažeidimai, susiję su esminiais statinio projekto sprendiniais arba esminiais statinių reikalavimais, dėl kurių atsirado ar galėjo atsirasti žala;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 
 2) kai paaiškėja, kad kvalifikacijos atestatui ar teisės pripažinimo dokumentui gauti buvo pateikti suklastoti, melagingi dokumentai ar duomenys;
 
@@ -579,9 +573,10 @@ Papildyta straipsnio punktu:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-340](../../pakeitimai/2021/XIV-340.md), 2021-05-20, paskelbta TAR 2021-06-04, i. k. 2021-12948
 
-19. Eiti branduolinės energetikos objekto statinių statybos techninės veiklos pagrindinių sričių vadovų pareigas, nurodytas šio straipsnio 2 dalyje, turi teisę atestuoti architektai ir statybos inžinieriai. Šias pareigas einantiems asmenims taikomą kvalifikacijos atestatų išdavimo, keitimo, galiojimo sustabdymo, galiojimo sustabdymo panaikinimo ir kvalifikacijos atestatų galiojimo panaikinimo tvarką, egzaminų programas, suderinęs su Valstybine atominės energetikos saugos inspekcija, nustato aplinkos ministras, vadovaudamasis šio straipsnio 10, 11, 12, 13, 14, 15, 16, 17 ir 18 dalyse nustatytais reikalavimais, o atestavimą atlieka viešoji įstaiga Statybos sektoriaus vystymo agentūra.
+19. Eiti branduolinės energetikos objekto statinių statybos techninės veiklos pagrindinių sričių vadovų pareigas, nurodytas šio straipsnio 2 dalyje, turi teisę atestuoti architektai ir statybos inžinieriai. Šias pareigas einantiems asmenims taikomą kvalifikacijos atestatų išdavimo, keitimo, galiojimo sustabdymo, galiojimo sustabdymo panaikinimo ir kvalifikacijos atestatų galiojimo panaikinimo tvarką, egzaminų programas, suderinęs su Valstybine atominės energetikos saugos inspekcija, nustato aplinkos ministras, vadovaudamasis šio straipsnio 10, 11, 12, 13, 14, 15, 16, 17 ir 18 dalyse nustatytais reikalavimais. Atestavimą atlieka Vyriausybės įgaliota įstaiga.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-383](../../pakeitimai/2021/XIV-383.md), 2021-06-10, paskelbta TAR 2021-06-17, i. k. 2021-13827
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 
 20. Eiti statybos techninės veiklos pagrindinių sričių vadovų pareigas, nurodytas šio straipsnio 2 dalyje, ypatinguosiuose ar neypatinguosiuose statiniuose (išskyrus kultūros paveldo objektus ir kultūros paveldo statinius), esančiuose kultūros paveldo objekto teritorijoje, jo apsaugos zonoje, kultūros paveldo vietovėje, turi teisę atestuoti architektai ir statybos inžinieriai. Šias pareigas einančių asmenų kvalifikacijos atestatų išdavimo, keitimo, galiojimo sustabdymo, galiojimo sustabdymo panaikinimo ir galiojimo panaikinimo tvarką, egzaminų programas, suderinęs su kultūros ministru, nustato aplinkos ministras, laikydamasis šio straipsnio 10, 11, 12, 13, 14, 15, 16, 17 ir 18 dalyse nustatytų reikalavimų. Atestavimą atlieka atestavimą atliekanti organizacija.
 Straipsnio dalies pakeitimai:
@@ -755,15 +750,17 @@ Straipsnio dalies pakeitimai:
 
 2) Europos Sąjungos valstybės narės, Šveicarijos Konfederacijos arba valstybės, pasirašiusios Europos ekonominės erdvės sutartį, juridiniai asmenys, kitos organizacijos ar jų padaliniai, pripažinus jų kilmės valstybėje turimą teisę užsiimti atitinkama veikla.
 
-2. Šio straipsnio 1 dalyje nurodytų juridinių asmenų, kitų užsienio organizacijų ar jų padalinių kvalifikacijos atestatų ir kilmės valstybėje turimos teisės pripažinimo dokumentų išdavimo, keitimo, galiojimo sustabdymo, galiojimo sustabdymo panaikinimo, kvalifikacijos atestatų ir kilmės valstybėje turimos teisės pripažinimo dokumentų galiojimo panaikinimo tvarką nustato aplinkos ministras, vadovaudamasis šio įstatymo 22 straipsnyje nustatytais reikalavimais. Atestavimą ir teisės pripažinimą atlieka viešoji įstaiga Statybos sektoriaus vystymo agentūra.
+2. Šio straipsnio 1 dalyje nurodytų juridinių asmenų, kitų užsienio organizacijų ar jų padalinių kvalifikacijos atestatų ir kilmės valstybėje turimos teisės pripažinimo dokumentų išdavimo, keitimo, galiojimo sustabdymo, galiojimo sustabdymo panaikinimo, kvalifikacijos atestatų ir kilmės valstybėje turimos teisės pripažinimo dokumentų galiojimo panaikinimo tvarką nustato aplinkos ministras, vadovaudamasis šio įstatymo 22 straipsnyje nustatytais reikalavimais. Atestavimą ir teisės pripažinimą atlieka Vyriausybės įgaliota įstaiga.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-383](../../pakeitimai/2021/XIV-383.md), 2021-06-10, paskelbta TAR 2021-06-17, i. k. 2021-13827
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 
 3. Lietuvos Respublikoje įsteigti juridiniai asmenys, kitos užsienio organizacijos ir jų padaliniai, pageidaujantys būti statinio projekto (dalies) ekspertizės rangovais ir statinio (dalies) ekspertizės rangovais, turi atitikti minimalius kvalifikacinius reikalavimus:
 
-1) neturi būti pradėtas bankroto procesas (šią informaciją patikrina viešoji įstaiga Statybos sektoriaus vystymo agentūra), kreiptasi į teismą dėl kvalifikacijos atestato galiojimo sustabdymo, galiojimo panaikinimo ar kitokio apribojimo;
+1) neturi būti pradėtas bankroto procesas (šią informaciją patikrina Vyriausybės įgaliota įstaiga), kreiptasi į teismą dėl kvalifikacijos atestato galiojimo sustabdymo, galiojimo panaikinimo ar kitokio apribojimo;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-383](../../pakeitimai/2021/XIV-383.md), 2021-06-10, paskelbta TAR 2021-06-17, i. k. 2021-13827
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 
 2) privalo turėti ne mažesnę kaip vienų metų veiklos patirtį ypatingųjų statinių projektavimo ar ypatingųjų statinių ekspertizės srityje. Statinio projekto (dalies) ekspertizės rangovas ar statinio (dalies) ekspertizės rangovas atitinka šį reikalavimą, jeigu jam po reorganizavimo perėjo rangovo, kuris iki reorganizavimo atitiko šį reikalavimą, teisės ir pareigos;
 
@@ -835,13 +832,15 @@ Straipsnio punkto pakeitimai:
 
 10. Už šiame straipsnyje nurodytų pareigų nevykdymą ar netinkamą vykdymą statinio projekto ir statinio ekspertizės rangovas atsako Lietuvos Respublikos civilinio kodekso ir šio įstatymo, o statinio projekto ir statinio ekspertizės aktą pasirašantys asmenys – šio įstatymo, Lietuvos Respublikos civilinio kodekso ir Lietuvos Respublikos administracinių nusižengimų kodekso nustatyta tvarka.
 
-11. Branduolinės energetikos objekto statinių projekto ekspertizės rangovams ir statinio ekspertizės rangovams taikomą kvalifikacijos atestatų ir kilmės valstybėje turimos teisės pripažinimo dokumentų išdavimo, keitimo, galiojimo sustabdymo, galiojimo sustabdymo panaikinimo, kvalifikacijos atestatų ir kilmės valstybėje turimos teisės pripažinimo dokumentų galiojimo panaikinimo tvarką, suderinusi su Valstybine atominės energetikos saugos inspekcija, nustato Vyriausybės įgaliota institucija, vadovaudamasi šio įstatymo 22 straipsnyje nustatytais reikalavimais. Atestavimą ir teisės pripažinimą atlieka viešoji įstaiga Statybos sektoriaus vystymo agentūra.
+11. Branduolinės energetikos objekto statinių projekto ekspertizės rangovams ir statinio ekspertizės rangovams taikomą kvalifikacijos atestatų ir kilmės valstybėje turimos teisės pripažinimo dokumentų išdavimo, keitimo, galiojimo sustabdymo, galiojimo sustabdymo panaikinimo, kvalifikacijos atestatų ir kilmės valstybėje turimos teisės pripažinimo dokumentų galiojimo panaikinimo tvarką, suderinusi su Valstybine atominės energetikos saugos inspekcija, nustato Vyriausybės įgaliota institucija, vadovaudamasi šio įstatymo 22 straipsnyje nustatytais reikalavimais. Atestavimą ir teisės pripažinimą atlieka Vyriausybės įgaliota įstaiga.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-383](../../pakeitimai/2021/XIV-383.md), 2021-06-10, paskelbta TAR 2021-06-17, i. k. 2021-13827
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 
-12. Ypatingųjų ar neypatingųjų statinių, esančių kultūros paveldo objekto teritorijoje, jo apsaugos zonoje, kultūros paveldo vietovėje, statinių projektų ekspertizės rangovų ir statinio ekspertizės rangovų kvalifikacijos atestatų ir kilmės valstybėje turimos teisės pripažinimo dokumentų išdavimo, keitimo, galiojimo sustabdymo, galiojimo sustabdymo panaikinimo ir galiojimo panaikinimo tvarką, suderinęs su kultūros ministru, nustato aplinkos ministras, laikydamasis šio įstatymo 22 straipsnyje nustatytų reikalavimų. Atestavimą ir teisės pripažinimą atlieka viešoji įstaiga Statybos sektoriaus vystymo agentūra.
+12. Ypatingųjų ar neypatingųjų statinių, esančių kultūros paveldo objekto teritorijoje, jo apsaugos zonoje, kultūros paveldo vietovėje, statinių projektų ekspertizės rangovų ir statinio ekspertizės rangovų kvalifikacijos atestatų ir kilmės valstybėje turimos teisės pripažinimo dokumentų išdavimo, keitimo, galiojimo sustabdymo, galiojimo sustabdymo panaikinimo ir galiojimo panaikinimo tvarką, suderinęs su kultūros ministru, nustato aplinkos ministras, laikydamasis šio įstatymo 22 straipsnyje nustatytų reikalavimų. Atestavimą ir teisės pripažinimą atlieka Vyriausybės įgaliota įstaiga.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-383](../../pakeitimai/2021/XIV-383.md), 2021-06-10, paskelbta TAR 2021-06-17, i. k. 2021-13827
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 
 18 straipsnis. Teisė būti rangovu. Rangovo pareigos ir teisės
 
@@ -857,9 +856,10 @@ Straipsnio dalies pakeitimai:
 
 3. Ypatingojo statinio statybos rangovas turi atitikti šiuos kvalifikacinius reikalavimus:
 
-1) neturi būti pradėtas bankroto procesas (šią informaciją patikrina viešoji įstaiga Statybos sektoriaus vystymo agentūra), kreiptasi į teismą dėl kvalifikacijos atestato galiojimo sustabdymo, galiojimo panaikinimo ar kitokio apribojimo;
+1) neturi būti pradėtas bankroto procesas (šią informaciją patikrina Vyriausybės įgaliota įstaiga), kreiptasi į teismą dėl kvalifikacijos atestato galiojimo sustabdymo, galiojimo panaikinimo ar kitokio apribojimo;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-383](../../pakeitimai/2021/XIV-383.md), 2021-06-10, paskelbta TAR 2021-06-17, i. k. 2021-13827
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 
 2) darbams turi vadovauti aplinkos ministro nustatyta tvarka atestuoti statybos techninės veiklos pagrindinių sričių vadovai, dirbantys pagal darbo sutartį ypatingojo statinio statybos vadovas ir (ar) ypatingojo statinio specialiųjų statybos darbų vadovai pagrindiniams specialiesiems statybos darbams;
 
@@ -871,15 +871,17 @@ Straipsnio punkto pakeitimai:
 
 6) rangovas, siekiantis turėti teisę atlikti visus bendruosius statybos darbus, privalo turėti ne mažesnę kaip 2 metų veiklos patirtį statybos srityje, kiti rangovai – ne mažesnę kaip vienų metų veiklos patirtį statybos srityje. Rangovas atitinka veiklos patirties statybos srityje reikalavimą, jeigu jam po reorganizavimo perėjo rangovo, kuris iki reorganizavimo atitiko šį reikalavimą, teisės ir pareigos.
 
-4. Šio straipsnio 2 dalyje nurodytiems juridiniams asmenims, kitoms užsienio organizacijoms ir jų padaliniams taikomą kvalifikacijos atestatų ir kilmės valstybėje turimos teisės pripažinimo dokumentų išdavimo, keitimo, galiojimo sustabdymo, galiojimo sustabdymo panaikinimo, kvalifikacijos atestatų ir kilmės valstybėje turimos teisės pripažinimo dokumentų galiojimo panaikinimo tvarką nustato aplinkos ministras, laikydamasis šio įstatymo 22 straipsnyje nustatytų reikalavimų. Atestavimą ir teisės pripažinimą atlieka viešoji įstaiga Statybos sektoriaus vystymo agentūra.
+4. Šio straipsnio 2 dalyje nurodytiems juridiniams asmenims, kitoms užsienio organizacijoms ir jų padaliniams taikomą kvalifikacijos atestatų ir kilmės valstybėje turimos teisės pripažinimo dokumentų išdavimo, keitimo, galiojimo sustabdymo, galiojimo sustabdymo panaikinimo, kvalifikacijos atestatų ir kilmės valstybėje turimos teisės pripažinimo dokumentų galiojimo panaikinimo tvarką nustato aplinkos ministras, laikydamasis šio įstatymo 22 straipsnyje nustatytų reikalavimų. Atestavimą ir teisės pripažinimą atlieka Vyriausybės įgaliota įstaiga.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-383](../../pakeitimai/2021/XIV-383.md), 2021-06-10, paskelbta TAR 2021-06-17, i. k. 2021-13827
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 
 5. Branduolinės energetikos objekto statinių statybos rangovams taikomus kvalifikacinius reikalavimus, kvalifikacijos atestatų ir kilmės valstybėje turimos teisės pripažinimo dokumentų išdavimo, keitimo, galiojimo sustabdymo, galiojimo sustabdymo panaikinimo, kvalifikacijos atestatų ir kilmės valstybėje turimos teisės pripažinimo dokumentų galiojimo panaikinimo tvarką, suderinusi su Valstybine atominės energetikos saugos inspekcija, nustato Vyriausybės įgaliota institucija, laikydamasi šio įstatymo 22 straipsnyje nustatytų reikalavimų. Atestavimą ir teisės pripažinimą atlieka Vyriausybės įgaliota institucija.
 
-6. Ypatingųjų ar neypatingųjų statinių, esančių kultūros paveldo objekto teritorijoje, jo apsaugos zonoje, kultūros paveldo vietovėje, statybos rangovų kvalifikacijos atestatų išdavimo ir kilmės valstybėje turimos teisės pripažinimo tvarką, išduoto kvalifikacijos atestato ir teisės pripažinimo dokumento keitimo, galiojimo sustabdymo, galiojimo sustabdymo panaikinimo ir galiojimo panaikinimo tvarką, suderinęs su kultūros ministru, nustato aplinkos ministras, laikydamasis šio įstatymo 22 straipsnyje nustatytų reikalavimų. Atestavimą ir teisės pripažinimą atlieka viešoji įstaiga Statybos sektoriaus vystymo agentūra.
+6. Ypatingųjų ar neypatingųjų statinių, esančių kultūros paveldo objekto teritorijoje, jo apsaugos zonoje, kultūros paveldo vietovėje, statybos rangovų kvalifikacijos atestatų išdavimo ir kilmės valstybėje turimos teisės pripažinimo tvarką, išduoto kvalifikacijos atestato ir teisės pripažinimo dokumento keitimo, galiojimo sustabdymo, galiojimo sustabdymo panaikinimo ir galiojimo panaikinimo tvarką, suderinęs su kultūros ministru, nustato aplinkos ministras, laikydamasis šio įstatymo 22 straipsnyje nustatytų reikalavimų. Atestavimą ir teisės pripažinimą atlieka Vyriausybės įgaliota įstaiga.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-383](../../pakeitimai/2021/XIV-383.md), 2021-06-10, paskelbta TAR 2021-06-17, i. k. 2021-13827
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 
 7. Rangovas privalo:
 
@@ -1077,9 +1079,11 @@ Straipsnio dalies pakeitimai:
 
 10. Juridiniai asmenys, pageidaujantys gauti arba pakeisti kvalifikacijos atestatą ir (ar) teisės pripažinimo dokumentą, turi teisę prašymą ir nustatytus dokumentus atestavimą atliekančios organizacijos nustatyta tvarka pateikti per atstumą, elektroninėmis priemonėmis arba tiesiogiai kreipdamiesi į atestavimą atliekančią organizaciją, o jeigu yra techninių galimybių, elektroninėmis priemonėmis atlikti ir kitas su atestavimu susijusias procedūras bei gauti kvalifikacijos atestatą ir (ar) teisės pripažinimo dokumentą elektronine forma.
 
-11. Viešoji įstaiga Statybos sektoriaus vystymo agentūra aplinkos ministro nustatyta tvarka šviečia, konsultuoja fizinius ir juridinius asmenis ir nagrinėja prašymus, skundus statinių projektuotojų, statybos rangovų, statinio projekto ekspertizės ir statinio ekspertizės rangovų, statinio statybos techninių prižiūrėtojų, statinio statybos techninės priežiūros rangovų kvalifikacinių reikalavimų, kvalifikacijos atestatų ir kilmės valstybėje turimos teisės pripažinimo dokumentų išdavimo, keitimo, galiojimo sustabdymo, galiojimo sustabdymo panaikinimo ir galiojimo panaikinimo klausimais, atlieka statinių projektuotojų, statybos rangovų, statinio projekto ekspertizės ir statinio ekspertizės rangovų, statinio statybos techninių prižiūrėtojų, statinio statybos techninės priežiūros rangovų atitikties kvalifikaciniams reikalavimams stebėseną.
+11. Vyriausybės įgaliota įstaiga aplinkos ministro nustatyta tvarka šviečia, konsultuoja fizinius ir juridinius asmenis ir nagrinėja prašymus, skundus statinių projektuotojų, statybos rangovų, statinio projekto ekspertizės ir statinio ekspertizės rangovų, statinio statybos techninių prižiūrėtojų, statinio statybos techninės priežiūros rangovų kvalifikacinių reikalavimų, kvalifikacijos atestatų ir kilmės valstybėje turimos teisės pripažinimo dokumentų išdavimo, keitimo, galiojimo sustabdymo, galiojimo sustabdymo panaikinimo ir galiojimo panaikinimo klausimais, atlieka statinių projektuotojų, statybos rangovų, statinio projekto ekspertizės ir statinio ekspertizės rangovų, statinio statybos techninių prižiūrėtojų, statinio statybos techninės priežiūros rangovų atitikties kvalifikaciniams reikalavimams stebėseną.
 Papildyta straipsnio dalimi:
 [Nr. XIV-383](../../pakeitimai/2021/XIV-383.md), 2021-06-10, paskelbta TAR 2021-06-17, i. k. 2021-13827
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 
 221 straipsnis. Statybvietėje esančių asmenų identifikavimas
 
@@ -2104,9 +2108,10 @@ Straipsnio dalies pakeitimai:
 
 4. Energinio naudingumo sertifikavimas neprivalomas šio straipsnio 2 dalyje išvardytiems pastatams.
 
-5. Pastato energinio naudingumo sertifikatas galioja ne ilgiau kaip 10 metų. Minimalius privalomus pastatų energinio naudingumo reikalavimus, pastatų energinio naudingumo sertifikavimo tvarką ir sąlygas, pastatų energinio naudingumo sertifikavimo priežiūros tvarką nustato Vyriausybė arba jos įgaliota institucija. Valstybės ir savivaldybių institucijų, įstaigų ir įmonių statomi nauji, o nuo 2021 m. sausio 1 d. – visi statomi nauji pastatai turi būti energijos beveik nevartojantys pastatai, kaip jie suprantami pagal Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymą. Reikalavimus energijos beveik nevartojantiems pastatams nustato Vyriausybė arba jos įgaliotos institucijos. Pastatų energinio naudingumo sertifikatai registruojami ir sertifikavimo priežiūra atliekama naudojantis išduotų pastatų energinio naudingumo sertifikatų informacine sistema, kurios valdytoja yra Aplinkos ministerija, o tvarkytoja – pastatų energinio naudingumo sertifikavimą prižiūrinti institucija. Pastatų energinio naudingumo sertifikavimo ekspertas turi sumokėti pastatų energinio naudingumo sertifikavimą prižiūrinčiai institucijai aplinkos ministro nustatytą įmoką už pastato energinio naudingumo sertifikato patikrinimo procedūras kiekvieną kartą, kai šis sertifikatas teikiamas registruoti, taip pat įmoką už išduotų pastatų energinio naudingumo sertifikatų informacinės sistemos tvarkymą kiekvieną kartą, kai registruojamas pastato energinio naudingumo sertifikatas. Nustatant šios įmokos dydį, turi būti laikomasi nuostatos, kad ji turi padengti ekonomiškai pagrįstas paslaugos teikimo sąnaudas. Teikiamų paslaugų sąnaudos nustatomos pagal šių paslaugų ataskaitinius metinius duomenis ir argumentuotas normatyvines išlaidas. Įmoką už paslaugas nustatant pirmą kartą, šios paslaugos teikimo sąnaudos nustatomos lyginant jas su panašios paslaugos teikimo sąnaudomis. Pastatų energinio naudingumo sertifikavimą prižiūrinčias institucijas ir jų funkcijas sertifikavimo priežiūros srityje nustato aplinkos ministras. Pastatų energinio naudingumo sertifikavimą prižiūrinčios institucijos funkcijas atlieka viešoji įstaiga Statybos sektoriaus vystymo agentūra.
+5. Pastato energinio naudingumo sertifikatas galioja ne ilgiau kaip 10 metų. Minimalius privalomus pastatų energinio naudingumo reikalavimus, pastatų energinio naudingumo sertifikavimo tvarką ir sąlygas, pastatų energinio naudingumo sertifikavimo priežiūros tvarką nustato Vyriausybė arba jos įgaliota institucija. Valstybės ir savivaldybių institucijų, įstaigų ir įmonių statomi nauji, o nuo 2021 m. sausio 1 d. – visi statomi nauji pastatai turi būti energijos beveik nevartojantys pastatai, kaip jie suprantami pagal Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymą. Reikalavimus energijos beveik nevartojantiems pastatams nustato Vyriausybė arba jos įgaliotos institucijos. Pastatų energinio naudingumo sertifikatai registruojami ir sertifikavimo priežiūra atliekama naudojantis išduotų pastatų energinio naudingumo sertifikatų informacine sistema, kurios valdytoja yra Aplinkos ministerija, o tvarkytoja – pastatų energinio naudingumo sertifikavimą prižiūrinti institucija. Pastatų energinio naudingumo sertifikavimo ekspertas turi sumokėti pastatų energinio naudingumo sertifikavimą prižiūrinčiai institucijai aplinkos ministro nustatytą įmoką už pastato energinio naudingumo sertifikato patikrinimo procedūras kiekvieną kartą, kai šis sertifikatas teikiamas registruoti, taip pat įmoką už išduotų pastatų energinio naudingumo sertifikatų informacinės sistemos tvarkymą kiekvieną kartą, kai registruojamas pastato energinio naudingumo sertifikatas. Nustatant šios įmokos dydį, turi būti laikomasi nuostatos, kad ji turi padengti ekonomiškai pagrįstas paslaugos teikimo sąnaudas. Teikiamų paslaugų sąnaudos nustatomos pagal šių paslaugų ataskaitinius metinius duomenis ir argumentuotas normatyvines išlaidas. Įmoką už paslaugą nustatant pirmą kartą, šios paslaugos teikimo sąnaudos nustatomos lyginant jas su panašios paslaugos teikimo sąnaudomis. Pastatų energinio naudingumo sertifikavimą prižiūrinčias institucijas ir jų funkcijas sertifikavimo priežiūros srityje nustato aplinkos ministras. Pastatų energinio naudingumo sertifikavimą prižiūrinčios institucijos funkcijas atlieka Vyriausybės įgaliota įstaiga.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-383](../../pakeitimai/2021/XIV-383.md), 2021-06-10, paskelbta TAR 2021-06-17, i. k. 2021-13827
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 
 6. Pastatų energinio naudingumo sertifikavimą prižiūrinti institucija per 5 darbo dienas nuo pastato energinio naudingumo sertifikato įregistravimo dienos išsiunčia kadastro tvarkytojui pranešimą apie išduotą pastato ar jo dalies (buto, kitos paskirties atskiro naudojimo patalpos) energinio naudingumo sertifikatą. Šiame pranešime nurodoma:
 
@@ -2126,9 +2131,10 @@ Straipsnio dalies pakeitimai:
 
 7. Kadastro tvarkytojas pagal pastatų energinio naudingumo sertifikavimą prižiūrinčios institucijos pateiktą pranešimą apie išduotą pastato ar jo dalies (buto, kitos paskirties atskiro naudojimo patalpos) energinio naudingumo sertifikatą į nekilnojamojo turto kadastrą įrašo pastato ar jo dalies (buto, kitos paskirties atskiro naudojimo patalpos) energinio naudingumo klasę ir skaičiuojamosios šiluminės energijos sąnaudas pastato ar jo dalies (buto, kitos paskirties atskiro naudojimo patalpos) vieno kvadratinio metro šildomo ploto šildymui per metus.
 
-8. Pastatų energinio naudingumo sertifikavimą atlieka atestuoti fiziniai asmenys – pastatų energinio naudingumo sertifikavimo ekspertai. Pastatų energinio naudingumo sertifikavimo ekspertų kvalifikacinius reikalavimus, atestavimo, kvalifikacijos atestatų išdavimo, keitimo, galiojimo sustabdymo, galiojimo sustabdymo panaikinimo ir kvalifikacijos atestatų panaikinimo tvarką nustato Vyriausybės įgaliota institucija. Atestavimą atlieka viešoji įstaiga Statybos sektoriaus vystymo agentūra.
+8. Pastatų energinio naudingumo sertifikavimą atlieka atestuoti fiziniai asmenys – pastatų energinio naudingumo sertifikavimo ekspertai. Pastatų energinio naudingumo sertifikavimo ekspertų kvalifikacinius reikalavimus, atestavimo, kvalifikacijos atestatų išdavimo, keitimo, galiojimo sustabdymo, galiojimo sustabdymo panaikinimo ir kvalifikacijos atestatų panaikinimo tvarką nustato Vyriausybės įgaliota institucija. Atestavimą atlieka Vyriausybės įgaliota įstaiga.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-383](../../pakeitimai/2021/XIV-383.md), 2021-06-10, paskelbta TAR 2021-06-17, i. k. 2021-13827
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 
 9. Fizinis asmuo, norintis įgyti teisę būti pastatų energinio naudingumo sertifikavimo ekspertu, turi atitikti Vyriausybės įgaliotos institucijos nustatytus kvalifikacinius reikalavimus, baigti mokymo kursus ir išlaikyti egzaminą pagal Vyriausybės įgaliotos institucijos patvirtintą mokymo programą, taip pat pateikti prašymą ir nustatytus dokumentus atestavimą atliekančiai organizacijai. Europos Sąjungos valstybės narės, Šveicarijos Konfederacijos arba valstybės, pasirašiusios Europos ekonominės erdvės sutartį, piliečių ar kitų fizinių asmenų, kurie naudojasi Europos Sąjungos teisės aktuose jiems suteiktomis judėjimo valstybėse narėse teisėmis, kvalifikacija (išsilavinimas ir darbo patirtis) pripažįstama Vyriausybės įgaliotos institucijos nustatyta tvarka.
 
@@ -2166,9 +2172,11 @@ Straipsnio dalies pakeitimai:
 
 16. Atestavimą atliekanti organizacija gali pareikšti įspėjimą kvalifikacijos atestato turėtojui, kai kvalifikacijos atestato turėtojas padaro neesminių (nenurodytų šio straipsnio 13 ir 14 dalyse) pažeidimų. Jeigu kvalifikacijos atestato turėtojui per kalendorinius metus pareiškiami du įspėjimai, atestavimą atliekanti organizacija gali sustabdyti kvalifikacijos atestato galiojimą šio straipsnio 13 dalyje nurodytam laikotarpiui.
 
-17. Viešoji įstaiga Statybos sektoriaus vystymo agentūra aplinkos ministro nustatyta tvarka šviečia, konsultuoja fizinius ir juridinius asmenis ir nagrinėja prašymus, skundus pastatų energinio naudingumo sertifikavimo, pastatų energinio naudingumo sertifikavimo ekspertų kvalifikacinių reikalavimų, atestavimo, kvalifikacijos atestatų išdavimo, keitimo, galiojimo sustabdymo, galiojimo sustabdymo panaikinimo ir kvalifikacijos atestatų panaikinimo klausimais, atlieka šių ekspertų atitikties kvalifikaciniams reikalavimams stebėseną.
+17. Vyriausybės įgaliota įstaiga aplinkos ministro nustatyta tvarka šviečia, konsultuoja fizinius ir juridinius asmenis ir nagrinėja prašymus, skundus pastatų energinio naudingumo sertifikavimo, pastatų energinio naudingumo sertifikavimo ekspertų kvalifikacinių reikalavimų, atestavimo, kvalifikacijos atestatų išdavimo, keitimo, galiojimo sustabdymo, galiojimo sustabdymo panaikinimo ir kvalifikacijos atestatų panaikinimo klausimais, atlieka šių ekspertų atitikties kvalifikaciniams reikalavimams stebėseną.
 Papildyta straipsnio dalimi:
 [Nr. XIV-383](../../pakeitimai/2021/XIV-383.md), 2021-06-10, paskelbta TAR 2021-06-17, i. k. 2021-13827
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 
 TRYLIKTASIS SKIRSNIS
 BAIGIAMOSIOS NUOSTATOS
