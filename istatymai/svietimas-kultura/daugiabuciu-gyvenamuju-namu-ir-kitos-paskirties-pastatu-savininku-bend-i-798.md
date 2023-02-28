@@ -304,7 +304,9 @@ BENDRIJOS VALDYMAS
 
 11 straipsnis. Visuotinio susirinkimo šaukimo ir organizavimo tvarka. Sprendimų priėmimas
 
-1. Visuotinius susirinkimus šaukia bendrijos pirmininkas arba bendrijos valdyba bendrijos įstatuose nustatyta tvarka. Visuotinis susirinkimas turi būti sušauktas ir tais atvejais, kai to reikalauja revizijos komisija (revizorius) arba daugiau kaip ketvirtadalis bendrijos narių (jeigu bendrija jungia kelis daugiabučius namus, – daugiau kaip ketvirtadalis bendrijos narių kiekviename pastate arba daugiau kaip ketvirtadalis bendrijos narių bent viename pastate, jeigu visuotinis susirinkimas šaukiamas pasibaigus valdymo organų kadencijai). Jeigu bendrijos valdymo organas per mėnesį nuo reikalavimo sušaukti visuotinį susirinkimą pateikimo dienos susirinkimo nesušaukia, jį gali sušaukti revizijos komisija (revizorius) arba daugiau kaip ketvirtadalis bendrijos narių (jeigu bendrija jungia kelis daugiabučius namus, – daugiau kaip ketvirtadalis bendrijos narių kiekviename pastate arba daugiau kaip ketvirtadalis bendrijos narių bent viename pastate, jeigu visuotinis susirinkimas šaukiamas pasibaigus valdymo organų kadencijai).
+1. Visuotinius susirinkimus šaukia bendrijos pirmininkas arba bendrijos valdyba bendrijos įstatuose nustatyta tvarka. Visuotinis susirinkimas turi būti sušauktas ir tais atvejais, kai to reikalauja revizijos komisija (revizorius) arba daugiau kaip penktadalis bendrijos narių (jeigu bendrija jungia kelis daugiabučius namus, – daugiau kaip penktadalis bendrijos narių kiekviename pastate arba daugiau kaip penktadalis bendrijos narių bent viename pastate, jeigu visuotinis susirinkimas šaukiamas pasibaigus valdymo organų kadencijai). Jeigu bendrijos valdymo organas per mėnesį nuo reikalavimo sušaukti visuotinį susirinkimą pateikimo dienos susirinkimo nesušaukia, jį gali sušaukti revizijos komisija (revizorius) arba daugiau kaip penktadalis bendrijos narių (jeigu bendrija jungia kelis daugiabučius namus, – daugiau kaip penktadalis bendrijos narių kiekviename pastate arba daugiau kaip penktadalis bendrijos narių bent viename pastate, jeigu visuotinis susirinkimas šaukiamas pasibaigus valdymo organų kadencijai).
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1710](../../pakeitimai/2022/XIV-1710.md), 2022-12-20, paskelbta TAR 2022-12-29, i. k. 2022-27300
 
 2. Pranešimą apie šaukiamą visuotinį susirinkimą šio straipsnio 1 dalyje nurodytas susirinkimo organizatorius (iniciatorius) turi ne vėliau kaip prieš 14 dienų iki susirinkimo dienos paskelbti bendrijos skelbimų lentoje arba kitose gerai matomose vietose, nurodyti susirinkimo vietą, datą ir laiką, kartu paskelbti susirinkimo darbotvarkę ir siūlomų sprendimų projektus arba nurodyti vietą, kur ir kokiu laiku galima susipažinti su sprendimų projektais. Jeigu visuotinio susirinkimo darbotvarkėje numatyta rinkti ar atšaukti bendrijos valdymo organą, keisti bendrijos įstatus ar svarstyti bendrijos reorganizavimo ar likvidavimo klausimus, metinę bendrijos pajamų ir išlaidų sąmatą, apie visuotinį susirinkimą bendrijos nariams pranešama raštu. Jeigu susirinkimo darbotvarkėje numatyta priimti šio įstatymo 12 straipsnio 1 dalyje numatytus sprendimus, apie visuotinį susirinkimą raštu pranešama visiems to pastato (tų pastatų), kuriame (kuriuose) įsteigta bendrija, butų ir kitų patalpų savininkams.
 
@@ -314,7 +316,9 @@ Straipsnio dalies pakeitimai:
 
 4. Visuotiniame susirinkime dalyvaujantys bendrijos nariai registruojami pasirašytinai susirinkimo dalyvių sąraše. Visuotinio susirinkimo dalyvių sąrašą pasirašo visuotinio susirinkimo pirmininkas ir sekretorius. Bendrijos nariai bendrijos įstatuose nustatyta tvarka gali iš anksto raštu pareikšti savo nuomonę dėl susirinkime svarstomų klausimų. Iš anksto raštu pareiškę nuomonę bendrijos nariai yra laikomi dalyvaujančiais visuotiniame susirinkime, registruojami visuotinio susirinkimo dalyvių sąraše ir jų balsai įskaitomi į balsavimo rezultatus.
 
-5. Visuotinis susirinkimas yra teisėtas ir gali priimti sprendimus, kai jame dalyvauja daugiau kaip pusė bendrijos narių. Jeigu kvorumo nėra, laikoma, kad visuotinis susirinkimas neįvyko, ir ne anksčiau kaip po dviejų savaičių turi būti sušauktas pakartotinis visuotinis susirinkimas, kuris turi teisę svarstyti ir priimti sprendimus pagal neįvykusio susirinkimo darbotvarkę. Pakartotinis visuotinis susirinkimas yra teisėtas, kai jame dalyvauja daugiau kaip ketvirtadalis bendrijos narių.
+5. Visuotinis susirinkimas yra teisėtas ir gali priimti sprendimus, kai jame dalyvauja daugiau kaip pusė bendrijos narių. Jeigu kvorumo nėra, laikoma, kad visuotinis susirinkimas neįvyko, ir ne anksčiau kaip po dviejų savaičių turi būti sušauktas pakartotinis visuotinis susirinkimas, kuris turi teisę svarstyti ir priimti sprendimus pagal neįvykusio susirinkimo darbotvarkę. Pakartotinis visuotinis susirinkimas yra teisėtas, kai jame dalyvauja daugiau kaip penktadalis bendrijos narių. Garažų savininkų bendrijų pakartotiniam visuotiniam susirinkimui kvorumo reikalavimas netaikomas.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1779](../../pakeitimai/2022/XIV-1710.md), 2022-12-23, paskelbta TAR 2022-12-30, i. k. 2022-27592
 
 6. Visuotinio susirinkimo sprendimai yra teisėti, kai už juos balsuoja daugiau kaip pusė susirinkime dalyvaujančių bendrijos narių, išskyrus šio straipsnio 7 dalyje numatytus atvejus.
 
@@ -707,3 +711,13 @@ Lietuvos Respublikos daugiabučių gyvenamųjų namų ir kitos paskirties pastat
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1434](../../pakeitimai/2022/XIV-1434.md), 2022-09-29, paskelbta TAR 2022-10-05, i. k. 2022-20263
 Lietuvos Respublikos daugiabučių gyvenamųjų namų ir kitos paskirties pastatų savininkų bendrijų įstatymo Nr. I-798 2, 4, 5, 6, 7, 8, 11 ir 14 straipsnių pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1710](../../pakeitimai/2022/XIV-1710.md), 2022-12-20, paskelbta TAR 2022-12-29, i. k. 2022-27300
+Lietuvos Respublikos daugiabučių gyvenamųjų namų ir kitos paskirties pastatų savininkų bendrijų įstatymo Nr. I-798 11 straipsnio pakeitimo įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1779](../../pakeitimai/2022/XIV-1710.md), 2022-12-23, paskelbta TAR 2022-12-30, i. k. 2022-27592
+Lietuvos Respublikos daugiabučių gyvenamųjų namų ir kitos paskirties pastatų savininkų bendrijų įstatymo Nr. I-798 11 straipsnio pakeitimo įstatymas
