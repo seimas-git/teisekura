@@ -44,7 +44,9 @@ Straipsnio punkto pakeitimai:
 
 6) tvarkyti supirktą netauriųjų metalų laužą ir atliekas pagal Lietuvos Respublikos atliekų tvarkymo įstatymą ir kitus teisės aktus, reglamentuojančius atliekų tvarkymą;
 
-7) Statistikos departamento prie Lietuvos Respublikos Vyriausybės nustatyta tvarka teikti jam informaciją apie supirktą ir realizuotą netauriųjų metalų laužą ir atliekas.
+7) Neteko galios nuo 2023-03-01
+Straipsnio punkto naikinimas:
+[Nr. XIV-1701](../../pakeitimai/2022/XIV-1701.md), 2022-12-20, paskelbta TAR 2022-12-29, i. k. 2022-27283
 
 2. Supirkėjui draudžiama pirkti netauriųjų metalų laužą ir atliekas, nurodytas Vyriausybės ar jos įgaliotos institucijos patvirtintame Draudžiamų supirkti netauriųjų metalų laužo ir atliekų sąraše.
 
@@ -81,3 +83,8 @@ Lietuvos Respublikos skirtų realizuoti netauriųjų metalų laužo ir atliekų 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-777](../../pakeitimai/2017/XIII-777.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18831
 Lietuvos Respublikos netauriųjų metalų laužo ir atliekų supirkimo įstatymo Nr. IX-565 3 ir 4 straipsnių pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1701](../../pakeitimai/2022/XIV-1701.md), 2022-12-20, paskelbta TAR 2022-12-29, i. k. 2022-27283
+Lietuvos Respublikos netauriųjų metalų laužo ir atliekų supirkimo įstatymo Nr. IX-565 3 straipsnio pakeitimo įstatymas
