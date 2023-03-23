@@ -174,17 +174,18 @@ Straipsnio dalies pakeitimai:
 Straipsnio pakeitimai:
 [Nr. XIII-3206](../../pakeitimai/2020/XIII-3206.md), 2020-06-29, paskelbta TAR 2020-07-09, i. k. 2020-15399
 
-8 straipsnis. Valstybinės maisto ir veterinarijos tarnybos ir jai pavaldžių įstaigų pareigūnai ir darbuotojai
+8 straipsnis. Valstybinės maisto ir veterinarijos tarnybos vadovas ir vyriausiasis veterinaras
 
-1. Valstybinės maisto ir veterinarijos tarnybos vadovas yra valstybės pareigūnas, kurį žemės ūkio ministro teikimu ketveriems metams priima į pareigas ir iš jų atleidžia Vyriausybė.
+1. Valstybinės maisto ir veterinarijos tarnybos vadovas priimamas į pareigas ir atleidžiamas iš jų Lietuvos Respublikos valstybės tarnybos įstatymo nustatyta tvarka.
 
-2. Asmuo, priimamas į Valstybinės maisto ir veterinarijos tarnybos vadovo pareigas, turi turėti suteiktą veterinarijos gydytojo kvalifikaciją ir atitikti bendruosius reikalavimus, keliamus asmeniui, priimamam į valstybės tarnautojo pareigas. Valstybinės maisto ir veterinarijos tarnybos vadovas gali būti skiriamas eiti pareigas ne daugiau kaip dvi kadencijas iš eilės. Valstybinės maisto ir veterinarijos tarnybos vadovas yra atsakingas ir atskaitingas Vyriausybei ir žemės ūkio ministrui.
+2. Valstybinės maisto ir veterinarijos tarnybos vadovas yra atsakingas ir atskaitingas Vyriausybei ir žemės ūkio ministrui.
 
-3. Valstybinės maisto ir veterinarijos tarnybos vadovo pavaduotojus valstybės tarnybą reglamentuojančių teisės aktų nustatyta tvarka priima į pareigas ir iš jų atleidžia Valstybinės maisto ir veterinarijos tarnybos vadovas.
+3. Lietuvos Respublikos vyriausiasis veterinaras – Valstybinės maisto ir veterinarijos tarnybos vadovo į pareigas priimamas valstybės tarnautojas, atsakingas už veterinarijos politikos įgyvendinimą.
 
-4. Kitus Valstybinės maisto ir veterinarijos tarnybos pareigūnus ir darbuotojus teisės aktų nustatyta tvarka priima į pareigas ir iš jų atleidžia Valstybinės maisto ir veterinarijos tarnybos vadovas.
+4. Asmuo, priimamas į vyriausiojo veterinaro pareigas, turi turėti veterinarijos gydytojo kvalifikaciją ir atitikti pareigybės aprašyme nustatytus specialiuosius reikalavimus.
 
-5. Valstybinei maisto ir veterinarijos tarnybai pavaldžių įstaigų vadovus ir jų pavaduotojus priima į pareigas ir iš jų atleidžia Valstybinės maisto ir veterinarijos tarnybos vadovas.
+Straipsnio pakeitimai:
+[Nr. XIV-1824](../../pakeitimai/2023/XIV-1824.md), 2023-03-23, paskelbta TAR 2023-03-29, i. k. 2023-05490
 
 9 straipsnis. Valstybinės maisto ir veterinarijos tarnybos pareigūnų pareigos
 
@@ -545,4 +546,7 @@ Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1090](../../pakeitimai/2022/XIV-1090.md), 2022-05-12, paskelbta TAR 2022-05-27, i. k. 2022-11327
 Lietuvos Respublikos veterinarijos įstatymo Nr. I-2110 2, 17 straipsnių ir priedo pakeitimo įstatymas
 
-part_3fb0710cb00b41e9be94b8c71cffb4d9_end
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1824](../../pakeitimai/2023/XIV-1824.md), 2023-03-23, paskelbta TAR 2023-03-29, i. k. 2023-05490
+Lietuvos Respublikos veterinarijos įstatymo Nr. I-2110 8 straipsnio pakeitimo įstatymas
