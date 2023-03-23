@@ -167,7 +167,13 @@ Susisiekimo ministerija:
 
 3) rengia ir tvirtina Energijos vartojimo efektyvumo ir aplinkos apsaugos reikalavimų, taikomų įsigyjant kelių transporto priemones, nustatymo ir atvejų, kada juos privaloma taikyti, tvarkos aprašą;
 
-4) atlieka kitas šio įstatymo nustatytas funkcijas.
+4) tvirtina mažos taršos zonų nustatymo rekomendacijas;
+Papildyta straipsnio punktu:
+[Nr. XIV-1825](../../pakeitimai/2023/XIV-1825.md), 2023-03-23, paskelbta TAR 2023-03-29, i. k. 2023-05496
+
+5) atlieka kitas šio įstatymo nustatytas funkcijas.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XIV-1825](../../pakeitimai/2023/XIV-1825.md), 2023-03-23, paskelbta TAR 2023-03-29, i. k. 2023-05496
 
 7 straipsnis. Aplinkos ministerijos kompetencija
 
@@ -615,7 +621,9 @@ ALTERNATYVIŲJŲ DEGALŲ NAUDOJIMAS TRANSPORTE
 
 14. Energetikos ministras nustato elektromobilių įkrovimo prieigų prijungimo prie elektros energijos tinklų tvarką ir sąlygas.
 
-15. Savivaldybių tarybos nustato ir pagal poreikį periodiškai atnaujina mažos taršos transporto zonas miestuose, atsižvelgdamos į darnaus judumo mieste planus ir valstybinio aplinkos oro monitoringo ir (ar) savivaldybės aplinkos oro monitoringo duomenis savivaldybių teritorijose.
+15. Savivaldybių tarybos nustato ir pagal poreikį periodiškai atnaujina mažos taršos zonas miestuose, turinčiuose kurorto arba kurortinės teritorijos statusą ar daugiau negu 50 tūkst. gyventojų, atsižvelgdamos į mažos taršos zonų nustatymo rekomendacijas, valstybinio aplinkos oro monitoringo ir (ar) savivaldybės aplinkos oro monitoringo duomenis savivaldybių teritorijose.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1825](../../pakeitimai/2023/XIV-1825.md), 2023-03-23, paskelbta TAR 2023-03-29, i. k. 2023-05496
 
 16. Nuo 2023 m. sausio 1 d. visose statomose arba rekonstruojamose degalinėse turi būti įrengta bent viena viešoji didelės arba labai didelės galios elektromobilių įkrovimo prieiga.
 
@@ -857,7 +865,9 @@ BAIGIAMOSIOS NUOSTATOS
 
 6. Savivaldybės ne vėliau kaip iki 2022 m. sausio 1 d. šio įstatymo 23 straipsnio 11 dalyje nustatyta tvarka parengia arba atnaujina savivaldybės teritorijoje esančiuose vietinės reikšmės keliuose iki 2030 metų numatomų įrengti viešųjų elektromobilių įkrovimo prieigų planus.
 
-7. Savivaldybių tarybos ne vėliau kaip iki 2023 m. sausio 1 d. šio įstatymo 23 straipsnio 15 dalyje nustatyta tvarka nustato mažos taršos zonas miestuose.
+7. Savivaldybių tarybos ne vėliau kaip iki 2025 m. sausio 1 d. nustato šio įstatymo 23 straipsnio 15 dalyje nustatyta tvarka mažos taršos zonas miestuose.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1825](../../pakeitimai/2023/XIV-1825.md), 2023-03-23, paskelbta TAR 2023-03-29, i. k. 2023-05496
 
 8. Visų esamų viešųjų ir pusiau viešųjų elektromobilių įkrovimo prieigų operatoriai per 3 mėnesius nuo šio įstatymo įsigaliojimo dienos turi kreiptis į Viešųjų ir pusiau viešųjų elektromobilių įkrovimo prieigų informacinės sistemos tvarkytoją dėl unikalių identifikacinių kodų suteikimo ir įregistravimo Viešųjų ir pusiau viešųjų elektromobilių įkrovimo prieigų informacinėje sistemoje šio įstatymo 25 straipsnyje nustatyta tvarka, po šio įstatymo įsigaliojimo dienos naujai įrengiamų viešųjų ir pusiau viešųjų elektromobilių įkrovimo prieigų operatoriai – per 30 darbo dienų nuo viešųjų ir pusiau viešųjų elektromobilių įkrovimo prieigų prijungimo prie elektros energijos tinklų dienos.
 
@@ -904,4 +914,9 @@ Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1372](../../pakeitimai/2022/XIV-1372.md), 2022-06-30, paskelbta TAR 2022-07-07, i. k. 2022-14928
 Lietuvos Respublikos alternatyviųjų degalų įstatymo Nr. XIV-196 2, 15, 18 ir 24 straipsnių pakeitimo įstatymas
 
-part_3558d25de4dd45eab2685ce3631c2193_end
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1825](../../pakeitimai/2023/XIV-1825.md), 2023-03-23, paskelbta TAR 2023-03-29, i. k. 2023-05496
+Lietuvos Respublikos alternatyviųjų degalų įstatymo Nr. XIV-196 6, 23 ir 35 straipsnių pakeitimo įstatymas
+
+part_0ee8a118bece4263944b7ecf49392568_end
