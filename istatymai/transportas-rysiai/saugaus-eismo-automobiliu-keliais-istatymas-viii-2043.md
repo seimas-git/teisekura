@@ -1,5 +1,10 @@
 Įstatymas paskelbtas: Žin. 2000, Nr. 92-2883, i. k. 1001010ISTAIII-2043
 
+TAR pastaba. Įstatymo Nr. XIV-1858 nuostatos pradedamos taikyti, kai 2023 m. naujai išrinktos savivaldybių tarybos susirenka į pirmuosius posėdžius. Iki 2023 m. naujai išrinktų savivaldybių tarybų pirmųjų posėdžių taikomos iki 2023 m. kovo 31 d. galiojusios Lietuvos Respublikos saugaus eismo automobilių keliais įstatymo nuostatos.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1858](../../pakeitimai/2023/XIV-1858.md), 2023-03-28, paskelbta TAR 2023-03-30, i. k. 2023-05789
+Lietuvos Respublikos saugaus eismo automobilių keliais įstatymo Nr. VIII-2043 10, 11-1 ir 33 straipsnių pakeitimo įstatymas
+
 Nauja įstatymo redakcija nuo 2008-07-01 (25 straipsnio 6 dalis įsigaliojo nuo 2009-07-01):
 [Nr. X-1337](../../pakeitimai/2007/X-1337.md), 2007-11-22, Žin., 2007, Nr. 128-5213 (2007-12-07)
 
@@ -841,7 +846,9 @@ Papildyta straipsnio dalimi:
 
 7. Neteko galios nuo 2010 m. liepos 1 d.
 
-8. Užtikrindamas eismo saugumą, savivaldybės administracijos direktorius:
+8. Užtikrindamas eismo saugumą, savivaldybės meras arba jo įgaliotas savivaldybės administracijos direktorius:
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1858](../../pakeitimai/2023/XIV-1858.md), 2023-03-28, paskelbta TAR 2023-03-30, i. k. 2023-05789
 
 1) vadovaudamasis nacionalinėse plėtros programose suplanuotomis valstybinės eismo saugumo užtikrinimo politikos įgyvendinimo priemonėmis, tvirtina savivaldybės eismo saugumo užtikrinimo priemones ir projektus;
 Straipsnio punkto pakeitimai:
@@ -851,9 +858,10 @@ Straipsnio punkto pakeitimai:
 
 3) sprendžia eismo organizavimo klausimus miestų ir kaimų gyvenamosiose vietovėse, vietinės reikšmės keliuose;
 
-4) rūpinasi vietinės reikšmės kelių ir gatvių priežiūra, transporto infrastruktūros objektų projektavimu, statyba, gatvių tiesimu, taisymu ir rekonstravimu, organizuoja kelių saugumo audito, juodųjų dėmių nustatymo, tyrimo ir šalinimo atlikimą vietinės reikšmės keliuose ir gatvėse, organizuoja medicinos pagalbos teikimą eismo įvykiuose nukentėjusiems asmenims, gali organizuoti savivaldybei priklausančių vietinės reikšmės kelių ir gatvių poveikio kelių saugumui vertinimą, reguliarų kelio saugumo patikrinimą, kelių darbo vietų aptvėrimo saugumo patikrinimą ir viso kelių tinklo saugumo vertinimą;
+4) organizuoja vietinės reikšmės kelių ir gatvių priežiūrą, transporto infrastruktūros objektų projektavimą, statybą, gatvių tiesimą, taisymą ir rekonstravimą, kelių saugumo audito, juodųjų dėmių nustatymo, tyrimo ir šalinimo atlikimą vietinės reikšmės keliuose ir gatvėse, medicinos pagalbos teikimą eismo įvykiuose nukentėjusiems asmenims, gali organizuoti savivaldybei priklausančių vietinės reikšmės kelių ir gatvių poveikio kelių saugumui vertinimą, reguliarų kelio saugumo patikrinimą, kelių darbo vietų aptvėrimo saugumo patikrinimą ir viso kelių tinklo saugumo vertinimą;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-784](../../pakeitimai/2021/XIV-265.md), 2021-12-16, paskelbta TAR 2021-12-28, i. k. 2021-27361
+[Nr. XIV-1858](../../pakeitimai/2023/XIV-1858.md), 2023-03-28, paskelbta TAR 2023-03-30, i. k. 2023-05789
 
 5) įgyvendina švietėjišką mokomąją veiklą eismo saugumo srityje;
 
@@ -1047,7 +1055,9 @@ Straipsnio pakeitimai:
 
 4) gali būti atliekamas krašto ir rajoninių kelių poveikio kelių saugumui vertinimas, reguliarus kelio saugumo patikrinimas, kelių darbo vietų aptvėrimo saugumo patikrinimas ir viso kelių tinklo saugumo vertinimas;
 
-5) savivaldybės administracijos direktoriaus nustatyta tvarka gali būti atliekamas savivaldybėms priklausančių vietinės reikšmės kelių ir gatvių poveikio kelių saugumui vertinimas, reguliarus kelio saugumo patikrinimas, kelių darbo vietų aptvėrimo saugumo patikrinimas ir viso kelių tinklo saugumo vertinimas.
+5) savivaldybės mero arba jo įgalioto savivaldybės administracijos direktoriaus nustatyta tvarka gali būti atliekamas savivaldybėms priklausančių vietinės reikšmės kelių ir gatvių poveikio kelių saugumui vertinimas, reguliarus kelio saugumo patikrinimas, kelių darbo vietų aptvėrimo saugumo patikrinimas ir viso kelių tinklo saugumo vertinimas.
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1858](../../pakeitimai/2023/XIV-1858.md), 2023-03-28, paskelbta TAR 2023-03-30, i. k. 2023-05789
 
 2. Prieš patvirtinant kelių infrastruktūros projektą, susisiekimo ministro nustatyta tvarka atliekamas naujo kelio ar svarbaus esamo kelių tinklo pakeitimo poveikio kelių saugumui vertinimas. Valstybinės reikšmės kelių poveikio kelių saugumui vertinimą susisiekimo ministro nustatyta tvarka organizuoja planuojamo kelio savininkas (valdytojas). Poveikio kelių saugumui vertinimo išvada privaloma kelio savininkui (valdytojui). Jeigu kelio savininkas (valdytojas) nesutinka su poveikio kelių saugumui vertinimo išvada arba jos dalimi, kelio savininkas (valdytojas) pateikia poveikio kelių saugumui vertinimo išvadą pateikusiam subjektui nesutikimo argumentus (nesutikimo argumentai įforminami kelio savininko (valdytojo) protokolu arba raštu ir pridedami prie poveikio kelių saugumui vertinimo išvados) ir jų pagrindu gali neatsižvelgti į poveikio kelių saugumui vertinimo išvadą arba jos dalį.
 
@@ -1977,7 +1987,9 @@ Straipsnio dalies pakeitimai:
 
 3) vizito saugumą užtikrinančios institucijos prašymu, jei vieta, kurioje stovi transporto priemonė, turi būti atlaisvinta dėl rengiamo Lietuvos Respublikos oficialaus svečio vizito.
 
-5. Sprendimą dėl priverstinio transporto priemonės nuvežimo šio straipsnio 1 dalyje nustatytais pagrindais ir sprendimą dėl uždraudimo toliau važiuoti šio straipsnio 2 ir 3 dalyse nustatytais pagrindais gali priimti padarytą administracinį nusižengimą ar nusikalstamą veiką tirti įgaliotos institucijos pareigūnai. Šio straipsnio 4 dalies 1 punkte nustatytais atvejais sprendimą dėl priverstinio transporto priemonės nuvežimo priima policijos arba savivaldybių vykdomųjų institucijų pareigūnai, šio straipsnio 4 dalies 2 punkte nustatytais atvejais – policijos arba Priešgaisrinės apsaugos ir gelbėjimo departamento prie Vidaus reikalų ministerijos pareigūnai, o šio straipsnio 4 dalies 3 punkte nustatytais atvejais – policijos pareigūnai.
+5. Sprendimą dėl priverstinio transporto priemonės nuvežimo šio straipsnio 1 dalyje nustatytais pagrindais ir sprendimą dėl uždraudimo toliau važiuoti šio straipsnio 2 ir 3 dalyse nustatytais pagrindais gali priimti padarytą administracinį nusižengimą ar nusikalstamą veiką tirti įgaliotos institucijos pareigūnai. Šio straipsnio 4 dalies 1 punkte nustatytais atvejais sprendimą dėl priverstinio transporto priemonės nuvežimo priima policijos arba savivaldybių administracijų įgalioti pareigūnai, šio straipsnio 4 dalies 2 punkte nustatytais atvejais – policijos arba Priešgaisrinės apsaugos ir gelbėjimo departamento prie Vidaus reikalų ministerijos pareigūnai, o šio straipsnio 4 dalies 3 punkte nustatytais atvejais – policijos pareigūnai.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1858](../../pakeitimai/2023/XIV-1858.md), 2023-03-28, paskelbta TAR 2023-03-30, i. k. 2023-05789
 
 6. Pareigūnai, priėmę sprendimą dėl priverstinio transporto priemonės nuvežimo, apie jį praneša transporto priemonės savininkui (valdytojui).
 
@@ -2432,6 +2444,11 @@ Lietuvos Respublikos saugaus eismo automobilių keliais įstatymo Nr. VIII-2043 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-662](../../pakeitimai/2021/XIV-662.md), 2021-11-18, paskelbta TAR 2021-12-02, i. k. 2021-25028
 Lietuvos Respublikos saugaus eismo automobilių keliais įstatymo Nr. VIII-2043 1, 6, 10 ir 11 straipsnių pakeitimo įstatymas
+
+37.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1858](../../pakeitimai/2023/XIV-1858.md), 2023-03-28, paskelbta TAR 2023-03-30, i. k. 2023-05789
+Lietuvos Respublikos saugaus eismo automobilių keliais įstatymo Nr. VIII-2043 10, 11-1 ir 33 straipsnių pakeitimo įstatymas
 
 Priedo pakeitimai:
 [Nr. XI-261](../../pakeitimai/2009/XI-261.md), 2009-05-14, Žin., 2009, Nr. 61-2405 (2009-05-26)
