@@ -2249,9 +2249,9 @@ Tas, kas būdamas įgaliotas atstovauti Lietuvos Respublikai palaikant santykius
 
 baudžiamas laisvės atėmimu iki aštuonerių metų.
 
-1231 straipsnis. Tarptautinių sankcijų pažeidimas
+1231 straipsnis. Tarptautinių sankcijų arba Lietuvos Respublikos įstatymuose nustatytų ribojamųjų priemonių pažeidimas
 
-1. Tas, kas pažeidė Lietuvos Respublikoje įgyvendinamas tarptautines sankcijas ir dėl to padarė didelės žalos Lietuvos Respublikos interesams,
+1. Tas, kas pažeidė Lietuvos Respublikoje įgyvendinamas tarptautines sankcijas arba Lietuvos Respublikos įstatymuose nustatytas ribojamąsias priemones ir dėl to padarė didelės žalos Lietuvos Respublikos interesams,
 baudžiamas bauda arba areštu, arba laisvės atėmimu iki penkerių metų.
 
 2. Už šiame straipsnyje numatytą veiką atsako ir juridinis asmuo.
@@ -2260,6 +2260,8 @@ Kodeksas papildytas straipsniu:
 [Nr. IX-2169](../pakeitimai/2004/IX-2169.md), 2004-04-27, Žin., 2004, Nr. 72-2492 (2004-04-30)
 Straipsnio pakeitimai:
 [Nr. XI-1472](../pakeitimai/2011/XI-1472.md), 2011-06-21, Žin., 2011, Nr. 81-3959 (2011-07-05)
+Straipsnio pakeitimai:
+[Nr. XIV-1866](../pakeitimai/2023/XIV-1866.md), 2023-03-30, paskelbta TAR 2023-04-05, i. k. 2023-06473
 
 124 straipsnis. Neteisėtas disponavimas informacija, kuri yra valstybės paslaptis
 
@@ -5564,7 +5566,7 @@ Straipsnio dalies pakeitimai:
 Straipsnio pakeitimai:
 [Nr. XI-1520](../pakeitimai/2011/XI-1520.md), 2011-06-23, Žin., 2011, Nr. 86-4162 (2011-07-13)
 
-part_543dedcf8e014f12b29f67a4c4ca9a84_end
+part_f73f57e92f5946e3bbcbf049495b8f90_end
 
 Lietuvos Respublikos
 baudžiamojo kodekso
@@ -6263,3 +6265,8 @@ Lietuvos Respublikos baudžiamojo kodekso 51, 67, 72-4 ir 82 straipsnių pakeiti
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1749](../pakeitimai/2022/XIV-1199.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27570
 Lietuvos Respublikos baudžiamojo kodekso XXII skyriaus pavadinimo ir 154 straipsnio pakeitimo įstatymas
+
+54.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1866](../pakeitimai/2023/XIV-1866.md), 2023-03-30, paskelbta TAR 2023-04-05, i. k. 2023-06473
+Lietuvos Respublikos baudžiamojo kodekso 123-1 straipsnio pakeitimo įstatymas
