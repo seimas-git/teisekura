@@ -29,7 +29,9 @@ Vilnius
 
 3) pripažintiems netekusiais 45–55 procentų darbingumo (iki 2005 m. liepos 1 d. – III grupės invalidais) – 2 503 eurai.
 
-3. Vienkartinės pašalpos išmokamos iš valstybės biudžeto. Pašalpas skiria ir moka šiame įstatyme nurodytų asmenų gyvenamosios vietos savivaldybės. Savivaldybėms skiriami 2 procentai nuo pašalpoms mokėti skirtų lėšų administravimo išlaidoms padengti. Vienkartinių pašalpų mokėjimo tvarką nustato Lietuvos Respublikos Vyriausybė.
+3. Vienkartinės pašalpos mokamos, jų skyrimo ir mokėjimo administravimo išlaidos apmokamos iš Lietuvos Respublikos valstybės biudžeto lėšų. Vienkartines pašalpas skiria ir moka šiame įstatyme nurodytų asmenų gyvenamosios vietos savivaldybės administracija. Savivaldybių administracijoms vienkartinių pašalpų skyrimo ir mokėjimo administravimo išlaidoms padengti skiriami 2 procentai nuo vienkartinėms pašalpoms mokėti skirtų lėšų. Vienkartinių pašalpų mokėjimo tvarką nustato Lietuvos Respublikos Vyriausybė.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1846](../../pakeitimai/2023/XIV-1846.md), 2023-03-28, paskelbta TAR 2023-03-30, i. k. 2023-05746
 
 Straipsnio pakeitimai:
 [Nr. X-295](../../pakeitimai/2005/X-295--valstybes-paramos-ginkluoto-pasipriesinimo-rezistencijos-dalyviams-ist-viii-541.md), 2005-06-30, Žin., 2005, Nr. 85-3139 (2005-07-14), i. k. 1051010ISTA000X-295
@@ -66,4 +68,9 @@ Lietuvos Respublikos valstybės paramos ginkluoto pasipriešinimo (rezistencijos
 3.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-1209](../../pakeitimai/2014/XII-1209.md), 2014-10-07, paskelbta TAR 2014-10-15, i. k. 2014-14116
+Lietuvos Respublikos valstybės paramos ginkluoto pasipriešinimo (rezistencijos) dalyviams įstatymo Nr. VIII-541 3 straipsnio pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1846](../../pakeitimai/2023/XIV-1846.md), 2023-03-28, paskelbta TAR 2023-03-30, i. k. 2023-05746
 Lietuvos Respublikos valstybės paramos ginkluoto pasipriešinimo (rezistencijos) dalyviams įstatymo Nr. VIII-541 3 straipsnio pakeitimo įstatymas
