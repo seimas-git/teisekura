@@ -1063,7 +1063,7 @@ Papildyta straipsnio punktu:
 Papildyta straipsnio punktu:
 [Nr. XII-2722](../../pakeitimai/2016/XII-2510.md), 2016-11-03, paskelbta TAR 2016-11-15, i. k. 2016-26833
 
-2. Šio straipsnio 1 dalies 1 punkte nurodytais atvejais kariniai vienetai gali būti pasiųsti padėti civilinės saugos pajėgoms krašto apsaugos ministro įsakymu, krašto apsaugos ministrui gavus Nacionalinio saugumo komisijos arba savivaldybės, kurios teritorijoje yra ekstremaliosios situacijos židinys, administracijos direktoriaus rašytinį prašymą. Karinių vienetų ir civilinės saugos pajėgų veiksmai koordinuojami pagal kariuomenės vado ar jo įgaliotų karinių vienetų vadų ir civilinės saugos pajėgų vadovų iš anksto patvirtintus sąveikos planus, išskyrus atvejus, kai siekiant išvengti grėsmės visuomenės rimčiai yra būtina padėti policijos, Valstybės sienos apsaugos tarnybos ar Viešojo saugumo tarnybos pajėgoms vykdyti jų funkcijas. Kai siekiant išvengti grėsmės visuomenės rimčiai yra būtina padėti policijos, Valstybės sienos apsaugos tarnybos ar Viešojo saugumo tarnybos pajėgoms vykdyti jų funkcijas ir kai šiuo tikslu pasitelkiami kariniai vienetai, karinių vienetų ir šių civilinės saugos pajėgų veiksmus koordinuoja ekstremaliosios situacijos operacijų vadovas.
+2. Šio straipsnio 1 dalies 1 punkte nurodytais atvejais kariniai vienetai gali būti pasiųsti padėti civilinės saugos pajėgoms krašto apsaugos ministro įsakymu, krašto apsaugos ministrui gavus Nacionalinio saugumo komisijos arba savivaldybės, kurios teritorijoje yra ekstremaliosios situacijos židinys, mero rašytinį prašymą. Karinių vienetų ir civilinės saugos pajėgų veiksmai koordinuojami pagal kariuomenės vado ar jo įgaliotų karinių vienetų vadų ir civilinės saugos pajėgų vadovų iš anksto patvirtintus sąveikos planus, išskyrus atvejus, kai siekiant išvengti grėsmės visuomenės rimčiai yra būtina padėti policijos, Valstybės sienos apsaugos tarnybos ar Viešojo saugumo tarnybos pajėgoms vykdyti jų funkcijas. Kai siekiant išvengti grėsmės visuomenės rimčiai yra būtina padėti policijos, Valstybės sienos apsaugos tarnybos ar Viešojo saugumo tarnybos pajėgoms vykdyti jų funkcijas ir kai šiuo tikslu pasitelkiami kariniai vienetai, karinių vienetų ir šių civilinės saugos pajėgų veiksmus koordinuoja ekstremaliosios situacijos operacijų vadovas.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-512](../../pakeitimai/2021/XIV-512.md), 2021-08-10, paskelbta TAR 2021-08-11, i. k. 2021-17356
 [Nr. XIV-1646](../../pakeitimai/2022/XIV-1646.md), 2022-12-08, paskelbta TAR 2022-12-23, i. k. 2022-26594
@@ -3335,7 +3335,7 @@ Papildyta priedu:
 Priedo pakeitimai:
 [Nr. XIV-1179](../../pakeitimai/2022/XIV-1122.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15164
 
-part_f4699f79cabf4048b11e55005ac513aa_end
+part_83a75f5c39c54408a8abbf461780079a_end
 
 Lietuvos Respublikos
 krašto apsaugos sistemos organizavimo
