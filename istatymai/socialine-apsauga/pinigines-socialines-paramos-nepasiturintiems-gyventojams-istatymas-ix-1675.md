@@ -811,7 +811,9 @@ Straipsnio dalies pakeitimai:
 
 13. Piniginė socialinė parama šio įstatymo 23 straipsnio 1 dalies 3 ir 4 punktuose ir 23 straipsnio 2 dalies 2–11 punktuose nustatytais atvejais skiriama iš naujo nuo kito mėnesio, kai pasikeitė aplinkybės, o nutraukiama nuo informacijos iš atitinkamų institucijų gavimo mėnesio pirmos dienos.
 
-14. Sprendimas dėl piniginės socialinės paramos skyrimo priimamas nurodant šio įstatymo 8 straipsnio 1 dalies sąlygą (sąlygas), kuriai (kurioms) esant paskirta piniginė socialinė parama, ne vėliau kaip per mėnesį nuo prašymo-paraiškos ir visų reikalingų dokumentų gavimo dienos savivaldybės administracijos nustatyta tvarka.
+14. Sprendimas dėl piniginės socialinės paramos skyrimo priimamas nurodant šio įstatymo 8 straipsnio 1 dalies sąlygą (sąlygas), kuriai (kurioms) esant paskirta piniginė socialinė parama, ne vėliau kaip per mėnesį nuo prašymo-paraiškos ir visų reikalingų dokumentų gavimo dienos savivaldybės mero nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1844](../../pakeitimai/2023/XIV-1844.md), 2023-03-28, paskelbta TAR 2023-03-30, i. k. 2023-05744
 
 15. Prašymą-paraišką pateikęs asmuo apie priimtą sprendimą dėl piniginės socialinės paramos skyrimo ar neskyrimo yra informuojamas asmens prašyme-paraiškoje nurodytu informavimo būdu ne vėliau kaip per 5 darbo dienas nuo sprendimo priėmimo dienos. Jeigu piniginė socialinė parama neskiriama, nurodoma neskyrimo priežastis ir šio sprendimo apskundimo tvarka. Pateikti dokumentai grąžinami prašymą-paraišką pateikusiam asmeniui, o jo byloje paliekamos šių dokumentų kopijos.
 
@@ -1035,9 +1037,12 @@ NETEISĖTAI GAUTOS PINIGINĖS SOCIALINĖS PARAMOS IŠIEŠKOJIMAS
 
 3. Jeigu neteisėtai gauta piniginė socialinė parama negrąžinta arba neišskaičiuota, likusi skola išieškoma Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka, jeigu su išieškojimu susijusios administravimo išlaidos neviršija išieškotinos sumos.
 
-27 straipsnis. Dėl savivaldybės administracijos valstybės tarnautojų ir (ar) darbuotojų, dirbančių pagal darbo sutartis, kaltės neteisėtai išmokėtos piniginės socialinės paramos išieškojimas
+27 straipsnis. Dėl savivaldybės administracijos valstybės tarnautojų kaltės neteisėtai išmokėtos piniginės socialinės paramos išieškojimas
 
-Dėl savivaldybės administracijos valstybės tarnautojų ir (ar) darbuotojų, dirbančių pagal darbo sutartis, kaltės neteisėtai išmokėtos piniginės socialinės paramos lėšos išieškomos Lietuvos Respublikos įstatymų nustatyta tvarka.
+Dėl savivaldybės administracijos valstybės tarnautojų kaltės neteisėtai išmokėtos piniginės socialinės paramos lėšos išieškomos Lietuvos Respublikos įstatymų nustatyta tvarka.
+
+Straipsnio pakeitimai:
+[Nr. XIV-1844](../../pakeitimai/2023/XIV-1844.md), 2023-03-28, paskelbta TAR 2023-03-30, i. k. 2023-05744
 
 Pastaba. Devintasis skirsnis galioja iki 2014 m. gruodžio 31 d.
 DEVINTASIS SKIRSNIS
@@ -1377,3 +1382,8 @@ Lietuvos Respublikos piniginės socialinės paramos nepasiturintiems gyventojams
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1428](../../pakeitimai/2022/XIV-1428.md), 2022-09-27, paskelbta TAR 2022-09-29, i. k. 2022-19806
 Lietuvos Respublikos piniginės socialinės paramos nepasiturintiems gyventojams įstatymo Nr. IX-1675 21 straipsnio pakeitimo įstatymas
+
+31.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1844](../../pakeitimai/2023/XIV-1844.md), 2023-03-28, paskelbta TAR 2023-03-30, i. k. 2023-05744
+Lietuvos Respublikos piniginės socialinės paramos nepasiturintiems gyventojams įstatymo Nr. IX-1675 21 ir 27 straipsnių pakeitimo įstatymas
