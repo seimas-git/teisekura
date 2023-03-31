@@ -59,7 +59,10 @@ KOMPENSACIJŲ NEPRIKLAUSOMYBĖS GYNĖJAMS, NUKENTĖJUSIEMS NUO 1991 M. SAUSIO 11
 
 4 straipsnis. Kompensacijų už būstą ir laidojimo išlaidų kompensacijų administravimas
 
-1. Kompensacijas už būstą skiria ir išmoka kompensacijų už būstą gavėjų deklaruotos gyvenamosios vietos savivaldybės administracija savivaldybės administracijos direktoriaus nustatyta tvarka.
+1. Kompensacijas už būstą skiria ir išmoka kompensacijų už būstą gavėjų deklaruotos gyvenamosios vietos savivaldybės administracija savivaldybės mero nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+TAR pastaba. pradedamos taikyti, kai 2023 m. naujai išrinktos savivaldybių tarybos susirenka į pirmuosius posėdžius. Iki pirmųjų 2023 m. naujai išrinktų savivaldybių tarybų posėdžių taikomos iki šio įstatymo įsigaliojimo dienos galiojusios Lietuvos Respublikos kompensacijų nepriklausomybės gynėjams, nukentėjusiems nuo 1991 m. sausio 11–13 d. ir po to vykdytos SSRS agresijos, bei jų šeimoms įstatymo nuostatos. Iki šio įstatymo taikymo dienos pradėtos prašymų dėl kompensacijų už vieno būsto, kuriame deklaruota asmens gyvenamoji vieta, šildymą, karštą vandenį, geriamąjį vandenį ir nuotekas, dujas, kietąjį ir skystąjį kurą, elektros energiją, laidinio telefono abonentinį (mėnesinį) mokestį, žemės, esančios po daugiaaukščiu gyvenamuoju namu, mokestį ir kitas paslaugas skyrimo nagrinėjimo ir nurodytų kompensacijų skyrimo procedūros baigiamos pagal iki šio įstatymo įsigaliojimo dienos galiojusias Kompensacijų nepriklausomybės gynėjams, nukentėjusiems nuo 1991 m. sausio 11–13 d. ir po to vykdytos SSRS agresijos, bei jų šeimoms įstatymo nuostatas.
+[Nr. XIV-1848](../../pakeitimai/2023/XIV-1848.md), 2023-03-28, paskelbta TAR 2023-03-30, i. k. 2023-05749
 
 2. Laidojimo išlaidų kompensaciją nepriklausomybės gynėją laidojančiam asmeniui skiria ir išmoka nepriklausomybės gynėjo, pripažinto nedarbingu ar iš dalies darbingu (iki 2005 m. liepos 1 d. – invalidu) dėl 1991 m. sausio 11–13 d. ir po to vykdytos SSRS agresijos, paskutinės buvusios deklaruotos gyvenamosios vietos savivaldybės administracija Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka.
 
@@ -108,3 +111,8 @@ Lietuvos Respublikos kompensacijų nepriklausomybės gynėjams, nukentėjusiems 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2601](../../pakeitimai/2016/XII-2601.md), 2016-09-13, paskelbta TAR 2016-09-19, i. k. 2016-23695
 Lietuvos Respublikos kompensacijų nepriklausomybės gynėjams, nukentėjusiems nuo 1991 m. sausio 11–13 d. ir po to vykdytos SSRS agresijos, bei jų šeimoms įstatymo Nr. I-954 pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1848](../../pakeitimai/2023/XIV-1848.md), 2023-03-28, paskelbta TAR 2023-03-30, i. k. 2023-05749
+Lietuvos Respublikos kompensacijų nepriklausomybės gynėjams, nukentėjusiems nuo 1991 m. sausio 11–13 d. ir po to vykdytos SSRS agresijos, bei jų šeimoms įstatymo Nr. I-954 4 straipsnio pakeitimo įstatymas
