@@ -1,9 +1,9 @@
 Įstatymas paskelbtas: Žin. 1990, Nr. 24-596, i. k. 0901010ISTA000I-430
 
-TAR pastaba. Įstatymas Nr. XIV-1761 taikomas rengiant 2023 ir vėlesnių metų Lietuvos Respublikos valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatymo ir savivaldybių biudžetų projektus.
+TAR pastaba. Įstatymų Nr. XIV-1271 ir Nr. XIV-1764 nuostatos pradedamos taikyti, kai naujai išrinktos savivaldybių tarybos susirenka į pirmąjį posėdį.
 Lietuvos Respublikos Seimas, Įstatymas
-[Nr. XIV-1761](../../pakeitimai/2022/XIII-3309--2023-01-01.md), 2022-12-23, paskelbta TAR 2022-12-30, i. k. 2022-27576
-Lietuvos Respublikos biudžeto sandaros įstatymo Nr. I-430 10, 17, 18, 21 ir 26 straipsnių pakeitimo įstatymas
+[Nr. XIV-1764](../../pakeitimai/2022/XIV-1271.md), 2022-12-23, paskelbta TAR 2022-12-30, i. k. 2022-27579
+Lietuvos Respublikos biudžeto sandaros įstatymo Nr. I-430 11, 25, 26, 27, 31 ir 34 straipsnių pakeitimo įstatymo Nr. XIV-1271 3 straipsnio pakeitimo įstatymas
 
 Nauja įstatymo redakcija nuo 2004-01-07:
 [Nr. IX-1946](../../pakeitimai/2003/IX-1946.md), 2003-12-23, Žin., 2004, Nr. 4-47 (2004-01-07)
@@ -269,7 +269,9 @@ Papildyta straipsniu:
 
 2. Informacija apie patvirtintą valstybės biudžetą, jo pajamas ir asignavimus, jų vykdymą skelbiama Finansų ministerijos interneto svetainėje.
 
-3. Informaciją apie patvirtintus savivaldybių biudžetus, jų vykdymą skelbia savivaldybės administracijos direktorius vietinėje spaudoje.
+3. Informaciją apie patvirtintus savivaldybių biudžetus, jų vykdymą skelbia savivaldybės meras (toliau – meras) vietinėje spaudoje.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1271](../../pakeitimai/2022/XIV-1271.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15618
 
 Straipsnio pakeitimai:
 [Nr. X-1354](../../pakeitimai/2007/X-1354.md), 2007-12-06, Žin., 2007, Nr. 132-5357 (2007-12-15)
@@ -602,11 +604,11 @@ Straipsnio pakeitimai:
 [Nr. XI-1209](../../pakeitimai/2010/XI-1209.md), 2010-12-09, Žin., 2010, Nr. 153-7781 (2010-12-28)
 [Nr. XI-2274](../../pakeitimai/2012/XI-2274.md), 2012-10-16, Žin., 2012, Nr. 126-6323 (2012-10-31)
 
-25 straipsnis. Savivaldybės administracijos direktoriaus rezervas
+25 straipsnis. Mero rezervas
 
-1. Savivaldybės sudaro savivaldybės administracijos direktoriaus rezervą, kuris turi būti ne mažesnis kaip 0,25 procento ir ne didesnis kaip 1 procentas patvirtintų savivaldybės biudžeto pajamų (neįskaitant valstybės dotacijų savivaldybių biudžetams). Savivaldybės administracijos direktoriaus rezervas gali būti didesnis kaip 1 procentas, kai yra paskelbta valstybės ir (arba) savivaldybės lygio ekstremalioji situacija ir (arba) įvesta nepaprastoji padėtis. Konkretų savivaldybės administracijos direktoriaus rezervo dydį kasmet nustato savivaldybės taryba, tvirtindama tam tikrų metų savivaldybės biudžetą. Savivaldybės administracijos direktoriaus rezervo lėšas skirsto savivaldybės administracijos direktorius.
+1. Savivaldybės sudaro mero rezervą, kuris turi būti ne mažesnis kaip 0,25 procento ir ne didesnis kaip 1 procentas patvirtintų savivaldybės biudžeto pajamų (neįskaitant valstybės dotacijų savivaldybių biudžetams). Mero rezervas gali būti didesnis kaip 1 procentas, kai yra paskelbta valstybės ir (arba) savivaldybės lygio ekstremalioji situacija ir (arba) įvesta nepaprastoji padėtis. Konkretų mero rezervo dydį kasmet nustato savivaldybės taryba, tvirtindama tam tikrų metų savivaldybės biudžetą. Mero rezervo lėšas skirsto meras.
 
-2. Savivaldybės administracijos direktoriaus rezervo lėšos naudojamos savivaldybės tarybos nustatyta tvarka:
+2. Mero rezervo lėšos naudojamos savivaldybės tarybos nustatyta tvarka:
 
 1) ekstremaliosioms situacijoms ir (arba) ekstremaliesiems įvykiams likviduoti, jų padariniams šalinti ir padarytiems nuostoliams iš dalies apmokėti;
 
@@ -615,19 +617,24 @@ Straipsnio pakeitimai:
 3) dėl nepaprastosios padėties atsiradusioms išlaidoms iš dalies apmokėti ir (arba) jos padariniams šalinti.
 
 Straipsnio pakeitimai:
-[Nr. XI-2069](../../pakeitimai/2012/XI-2069.md), 2012-06-14, Žin., 2012, Nr. 76-3923 (2012-06-30)
-Straipsnio pakeitimai:
 [Nr. XIV-1099](../../pakeitimai/2022/XIV-1099.md), 2022-05-17, paskelbta TAR 2022-05-23, i. k. 2022-10749
+[Nr. XIV-1271](../../pakeitimai/2022/XIV-1271.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15618
 
 26 straipsnis. Savivaldybių biudžetų rengimas ir tvirtinimas
 
-1. Savivaldybių biudžetų projektus rengia savivaldybių vykdomosios institucijos, remdamosi šiuo Įstatymu, Fiskalinės sutarties įgyvendinimo konstituciniu įstatymu, kitais įstatymais, Seimo patvirtintais savivaldybių biudžetų finansiniais rodikliais, Vyriausybės patvirtintomis biudžetų sudarymo ir vykdymo taisyklėmis, Oficialiosios statistikos portale skelbiamais duomenimis, patvirtintais savivaldybių planavimo dokumentais, taip pat savivaldybių biudžetų asignavimų valdytojų programomis ir jų sąmatų projektais.
+1. Savivaldybių biudžetų projektus rengia merai, remdamiesi šiuo Įstatymu, Fiskalinės sutarties įgyvendinimo konstituciniu įstatymu, kitais įstatymais, Seimo patvirtintais savivaldybių biudžetų finansiniais rodikliais, Vyriausybės patvirtintomis biudžetų sudarymo ir vykdymo taisyklėmis, Oficialiosios statistikos portale skelbiamais duomenimis, patvirtintais savivaldybių planavimo dokumentais, taip pat savivaldybių biudžetų asignavimų valdytojų programomis ir jų sąmatų projektais.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1761](../../pakeitimai/2022/XIII-3309--2023-01-01.md), 2022-12-23, paskelbta TAR 2022-12-30, i. k. 2022-27576
+[Nr. XIV-1271](../../pakeitimai/2022/XIV-1271.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15618
+[Nr. XIV-1764](../../pakeitimai/2022/XIV-1271.md), 2022-12-23, paskelbta TAR 2022-12-30, i. k. 2022-27579
 
-2. Savivaldybių vykdomosios institucijos parengtus biudžetų projektus teikia savivaldybių taryboms savivaldybių tarybų reglamento nustatyta tvarka.
+2. Merai parengtus biudžetų projektus teikia savivaldybių taryboms savivaldybių tarybų reglamento nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1271](../../pakeitimai/2022/XIV-1271.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15618
 
-3. Savivaldybių tarybos svarsto biudžetų projektus atsižvelgdamos į savivaldybių vykdomųjų institucijų pranešimus, tarybos komitetų pasiūlymus ir išvadas.
+3. Savivaldybių tarybos svarsto biudžetų projektus atsižvelgdamos į merų pranešimus, tarybos komitetų pasiūlymus ir išvadas.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1271](../../pakeitimai/2022/XIV-1271.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15618
 
 4. Savivaldybių biudžetus tvirtina savivaldybių tarybos. Biudžetas tvirtinamas savivaldybės tarybos sprendimu. Sprendime nurodoma:
 
@@ -643,9 +650,10 @@ Papildyta straipsnio punktu:
 
 5. Savivaldybių tarybos biudžetus patvirtina per du mėnesius nuo valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo. Jeigu savivaldybių biudžetų projektai laiku nepatvirtinami, biudžetai vykdomi šio Įstatymo 29 straipsnyje nustatyta tvarka.
 
-6. Patvirtintus biudžetus savivaldybių administracijų direktoriai pateikia Finansų ministerijai.
+6. Patvirtintus biudžetus merai pateikia Finansų ministerijai.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2024](../../pakeitimai/2015/XII-1884.md), 2015-11-17, paskelbta TAR 2015-11-24, i. k. 2015-18615
+[Nr. XIV-1271](../../pakeitimai/2022/XIV-1271.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15618
 
 7. Jeigu savivaldybė nustatytu laiku nepatvirtina biudžeto, lėšos iš valstybės biudžeto atitinkamai savivaldybei iki biudžeto patvirtinimo laikinai nepervedamos.
 
@@ -663,7 +671,9 @@ BIUDŽETŲ VYKDYMAS
 Straipsnio dalies pakeitimai:
 [Nr. XIV-600](../../pakeitimai/2021/XIV-600.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23521
 
-3. Savivaldybių biudžetų vykdymą organizuoja savivaldybių administracijų direktoriai.
+3. Savivaldybių biudžetų vykdymą organizuoja merai.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1271](../../pakeitimai/2022/XIV-1271.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15618
 
 4. Savivaldybių biudžetų mokėjimo operacijų vykdymą organizuoja savivaldybių administracijos per finansų įstaigas arba valstybės iždą.
 Straipsnio dalies pakeitimai:
@@ -712,7 +722,9 @@ Straipsnio pakeitimai:
 
 1. Jeigu nevykdomas valstybės biudžetas, tai yra gaunama mažiau pajamų, negu buvo numatyta, ir nepakanka laikinai laisvų valstybės piniginių išteklių, iki bus nustatyta tvarka priimtas Lietuvos Respublikos tam tikrų metų valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatymo pakeitimas, programos finansuojamos finansų ministro nustatyta tvarka (išskyrus programų asignavimų dalį, kurią sudaro Europos Sąjungos finansinės paramos ir bendrojo finansavimo bei kitos gaunamos tarptautinės finansinės paramos lėšos). Ši nuostata netaikoma programų dalims, kurios finansuojamos iš biudžetinių įstaigų pajamų, jeigu jos yra įmokėtos.
 
-2. Jeigu nevykdomi savivaldybių biudžetai, tai yra gaunama mažiau pajamų, negu buvo numatyta, finansavimas iš savivaldybių biudžetų vykdomas savivaldybių tarybų nustatyta tvarka. Jeigu numatoma, kad nustatytas pajamų planas iki metų pabaigos nebus įvykdytas, sprendimus dėl šiuose biudžetuose numatytų programų finansavimo tvarkos savivaldybės administracijos direktoriaus teikimu priima savivaldybės taryba.
+2. Jeigu nevykdomi savivaldybių biudžetai, tai yra gaunama mažiau pajamų, negu buvo numatyta, finansavimas iš savivaldybių biudžetų vykdomas savivaldybių tarybų nustatyta tvarka. Jeigu numatoma, kad nustatytas pajamų planas iki metų pabaigos nebus įvykdytas, sprendimus dėl šiuose biudžetuose numatytų programų finansavimo tvarkos mero teikimu priima savivaldybės taryba.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1271](../../pakeitimai/2022/XIV-1271.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15618
 
 3. Asignavimų valdytojams pervedamos valstybės biudžeto arba savivaldybės biudžeto asignavimų sumos programoms finansuoti mažinamos faktiškai negautomis (palyginti su planu) biudžetinių įstaigų pajamomis į valstybės biudžetą arba savivaldybės biudžetą.
 
@@ -786,10 +798,11 @@ Straipsnio pakeitimai:
 
 34 straipsnis. Valstybės biudžeto ir savivaldybių biudžetų tarpusavio atsiskaitymai
 
-Seimui priėmus įstatymus arba Vyriausybei priėmus nutarimus vykdant įstatymus, dėl kurių keičiasi valstybės ir savivaldybių biudžetų einamųjų biudžetinių metų įsipareigojimai, valstybės institucijos ir įstaigos bei savivaldybių vykdomosios institucijos patikslina valstybės biudžeto ir savivaldybių biudžetų tarpusavio atsiskaitymus.
+Seimui priėmus įstatymus arba Vyriausybei priėmus nutarimus vykdant įstatymus, dėl kurių keičiasi valstybės ir savivaldybių biudžetų einamųjų biudžetinių metų įsipareigojimai, valstybės institucijos ir įstaigos bei merai patikslina valstybės biudžeto ir savivaldybių biudžetų tarpusavio atsiskaitymus.
 
 Straipsnio pakeitimai:
 [Nr. XIV-600](../../pakeitimai/2021/XIV-600.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23521
+[Nr. XIV-1271](../../pakeitimai/2022/XIV-1271.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15618
 
 35 straipsnis. Valstybės ir savivaldybių biudžetų vykdymo ataskaitų rinkiniai
 
@@ -905,8 +918,6 @@ priedas
 
 Įstatymas papildytas priedu:
 [Nr. XI-2274](../../pakeitimai/2012/XI-2274.md), 2012-10-16, Žin., 2012, Nr. 126-6323 (2012-10-31)
-
-part_8ae39d05ced24a288b692dac41ef5528_end
 
 Pakeitimai:
 
@@ -1298,3 +1309,13 @@ Lietuvos Respublikos biudžeto sandaros įstatymo Nr. I-430 3, 35 ir 38 straipsn
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1761](../../pakeitimai/2022/XIII-3309--2023-01-01.md), 2022-12-23, paskelbta TAR 2022-12-30, i. k. 2022-27576
 Lietuvos Respublikos biudžeto sandaros įstatymo Nr. I-430 10, 17, 18, 21 ir 26 straipsnių pakeitimo įstatymas
+
+29.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1271](../../pakeitimai/2022/XIV-1271.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15618
+Lietuvos Respublikos biudžeto sandaros įstatymo Nr. I-430 11, 25, 26, 27, 31 ir 34 straipsnių pakeitimo įstatymas
+
+30.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1764](../../pakeitimai/2022/XIV-1271.md), 2022-12-23, paskelbta TAR 2022-12-30, i. k. 2022-27579
+Lietuvos Respublikos biudžeto sandaros įstatymo Nr. I-430 11, 25, 26, 27, 31 ir 34 straipsnių pakeitimo įstatymo Nr. XIV-1271 3 straipsnio pakeitimo įstatymas
