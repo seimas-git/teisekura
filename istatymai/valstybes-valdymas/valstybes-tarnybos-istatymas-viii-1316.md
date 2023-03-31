@@ -37,7 +37,9 @@ Papildyta straipsnio dalimi:
 
 8. Valstybės ir savivaldybių institucijos ir įstaigos – atstovaujamosios, valstybės vadovo, vykdomosios, teisminės valdžios institucijos, teisėsaugos institucijos ir įstaigos, auditą, kontrolę (priežiūrą) atliekančios institucijos ir įstaigos, kitos valstybės ir savivaldybių institucijos ir įstaigos, kurios finansuojamos iš valstybės ar savivaldybių biudžetų bei valstybės pinigų fondų ir kurioms Lietuvos Respublikos viešojo administravimo įstatymo nustatyta tvarka yra suteikti viešojo administravimo įgaliojimai.
 
-9. Valstybės politikai – asmenys, įstatymų nustatyta tvarka išrinkti ar paskirti į Lietuvos Respublikos Prezidento, Seimo Pirmininko, Seimo nario, Ministro Pirmininko, ministro, savivaldybės tarybos nario, savivaldybės tarybos nario – mero (toliau – savivaldybės meras), savivaldybės mero pavaduotojo pareigas.
+9. Valstybės politikai – asmenys, įstatymų nustatyta tvarka išrinkti ar paskirti į Lietuvos Respublikos Prezidento, Seimo Pirmininko, Seimo nario, Ministro Pirmininko, ministro, savivaldybės tarybos nario, savivaldybės mero (toliau – meras) pareigas.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1270](../../pakeitimai/2022/XIV-1270.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15616
 
 10. Valstybės tarnautojas – fizinis asmuo, einantis pareigas valstybės tarnyboje.
 
@@ -164,11 +166,12 @@ Papildyta straipsnio punktu:
 Papildyta straipsnio dalimi:
 [Nr. XIII-1789](../../pakeitimai/2018/XIII-1370.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21118
 
-9. Kai savivaldybės teritorijoje įvedamas tiesioginis valdymas, šio įstatymo nuostatos, reglamentuojančios savivaldybės administracijos direktoriaus, direktoriaus pavaduotojo statusą ir savivaldybės mero politinio (asmeninio) pasitikėjimo valstybės tarnautojų atleidimą iš pareigų, taikomos tiek, kiek šių santykių nereglamentuoja Lietuvos Respublikos tiesioginio valdymo savivaldybės teritorijoje įstatymas.
+9. Kai savivaldybės teritorijoje įvedamas tiesioginis valdymas, šio įstatymo nuostatos, reglamentuojančios savivaldybės administracijos direktoriaus statusą ir mero politinio (asmeninio) pasitikėjimo valstybės tarnautojų atleidimą iš pareigų, taikomos tiek, kiek šių santykių nereglamentuoja Lietuvos Respublikos tiesioginio valdymo savivaldybės teritorijoje įstatymas.
 Papildyta straipsnio dalimi:
 [Nr. XIV-95](../../pakeitimai/2020/XIII-3399.md), 2020-12-17, paskelbta TAR 2020-12-29, i. k. 2020-28946
 Straipsnio dalies pakeitimai:
 [Nr. XIV-95](../../pakeitimai/2020/XIII-3399.md), 2020-12-17, paskelbta TAR 2020-12-29, i. k. 2020-28946
+[Nr. XIV-1270](../../pakeitimai/2022/XIV-1270.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15616
 
 10. Lietuvos Respublikos Seimo nuolatiniam atstovui, Seimo nuolatinio atstovo pavaduotojui šio įstatymo nuostatos taikomos tiek, kiek jų statuso nereglamentuoja Lietuvos Respublikos Seimo nuolatinio atstovo įstatymas.
 Papildyta straipsnio dalimi:
@@ -226,9 +229,17 @@ Straipsnio dalies pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2235](../../pakeitimai/2019/XIII-2235.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10354
 
-5) savivaldybės administracijos direktoriaus, jo pavaduotojo ir savivaldybės kontrolieriaus – savivaldybės taryba;
+5) savivaldybės kontrolieriaus – savivaldybės taryba;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1270](../../pakeitimai/2022/XIV-1270.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15616
 
-6) valstybės institucijų ir įstaigų vadovų – juos į pareigas priimantis asmuo arba juos į pareigas paskyrusios kolegialios institucijos vadovas.
+6) savivaldybės administracijos direktoriaus – meras;
+Papildyta straipsnio punktu:
+[Nr. XIV-1270](../../pakeitimai/2022/XIV-1270.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15616
+
+7) valstybės institucijų ir įstaigų vadovų – juos į pareigas priimantis asmuo arba juos į pareigas paskyrusios kolegialios institucijos vadovas.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XIV-1270](../../pakeitimai/2022/XIV-1270.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15616
 
 5. Valstybės ir savivaldybių institucijų ir įstaigų valstybės tarnautojų pareigybių sąraše gali būti tik tos valstybės tarnautojų pareigybės, kurios nurodytos šio įstatymo 1 priede arba nustatytos pagal kitus įstatymus. Tuo atveju, kai pareigybės pavadinimas nustatomas pagal kitus įstatymus, valstybės ar savivaldybių institucijos ar įstaigos valstybės tarnautojų pareigybių sąraše ir valstybės tarnautojo pareigybės aprašyme valstybės tarnautojo pareigybė nurodoma pagal kitą įstatymą.
 
@@ -293,7 +304,9 @@ Straipsnio punkto pakeitimai:
 
 6) valstybės institucijose ir įstaigose – aukštesnių pagal pavaldumą valstybės institucijų ir įstaigų vadovai;
 
-7) savivaldybės administracijos direktorių (direktoriaus pavaduotoją) ir savivaldybės kontrolierių – savivaldybės taryba.
+7) savivaldybės kontrolierių – savivaldybės taryba.
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1270](../../pakeitimai/2022/XIV-1270.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15616
 
 3. Į politinio (asmeninio) pasitikėjimo valstybės tarnautojų pareigas priima:
 
@@ -1454,6 +1467,7 @@ Priedo pakeitimai:
 [Nr. XIV-619](../../pakeitimai/2021/XIV-619.md), 2021-11-11, paskelbta TAR 2021-11-12, i. k. 2021-23537
 [Nr. XIV-711](../../pakeitimai/2021/XIV-556--2022-01-01.md), 2021-11-25, paskelbta TAR 2021-12-03, i. k. 2021-25137
 [Nr. XIV-1652](../../pakeitimai/2022/XIV-1270.md), 2022-12-08, paskelbta TAR 2022-12-23, i. k. 2022-26609
+[Nr. XIV-1270](../../pakeitimai/2022/XIV-1270.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15616
 
 part_96f956bdf46240fa96fdf6e75843b189_end
 
