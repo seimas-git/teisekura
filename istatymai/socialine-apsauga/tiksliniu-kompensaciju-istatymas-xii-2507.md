@@ -183,9 +183,11 @@ Straipsnio dalies pakeitimai:
 Pakeistas straipsnio pavadinimas:
 [Nr. XIV-1364](../../pakeitimai/2022/XIV-1364.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15458
 
-1. Permokėta tikslinės kompensacijos suma arba asmeniui, kuriam paskirta tikslinė kompensacija, priklausiusi, tačiau slaugančiam asmeniui ar neįgaliojo aprūpintojui neteisėtai išmokėta tikslinės kompensacijos suma grąžinama savivaldybės administracijos direktoriaus nustatyta tvarka.
+1. Permokėta tikslinės kompensacijos suma arba asmeniui, kuriam paskirta tikslinė kompensacija, priklausiusi, tačiau slaugančiam asmeniui neteisėtai išmokėta tikslinės kompensacijos suma grąžinama savivaldybės mero nustatyta tvarka.
+TAR pastaba. 1 dalies nuostatos pradedamos taikyti, kai 2023 m. naujai išrinktos savivaldybių tarybos susirenka į pirmuosius posėdžius. Iki pirmųjų 2023 m. naujai išrinktų savivaldybių tarybų posėdžių taikomos iki šio įstatymo įsigaliojimo dienos galiojusios Lietuvos Respublikos tikslinių kompensacijų įstatymo nuostatos.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1364](../../pakeitimai/2022/XIV-1364.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15458
+[Nr. XIV-1851](../../pakeitimai/2023/XIV-1851.md), 2023-03-28, paskelbta TAR 2023-03-30, i. k. 2023-05755
 
 2. Jeigu slaugantis asmuo ar neįgaliojo aprūpintojas negrąžina jam neteisėtai išmokėtos tikslinės kompensacijos sumos, ji išieškoma iš slaugančio asmens ar neįgaliojo aprūpintojo teismo tvarka. Permokėta, tačiau negrąžinta tikslinės kompensacijos suma išskaitoma iš asmeniui, kuriam paskirta tikslinė kompensacija, priklausančios tikslinės kompensacijos. Išskaitoma suma per mėnesį negali viršyti 20 procentų asmeniui priklausančios tikslinės kompensacijos. Rašytiniu asmens, kuriam mokama tikslinė kompensacija, prašymu gali būti išskaitoma daugiau kaip 20 procentų tikslinės kompensacijos per mėnesį. Jeigu tikslinės kompensacijos mokėjimas nutraukiamas, tačiau visa permokėta tikslinės kompensacijos suma neišskaityta, likusi permokos suma gali būti išskaitoma iš bet kurios kitos asmens gaunamos išmokos, kurią moka savivaldybės administracija, arba išieškoma teismo tvarka.
 Straipsnio dalies pakeitimai:
@@ -313,5 +315,10 @@ Lietuvos Respublikos tikslinių kompensacijų įstatymo Nr. XII-2507 5 ir 9 stra
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1232](../../pakeitimai/2022/XIV-1232.md), 2022-06-28, paskelbta TAR 2022-07-15, i. k. 2022-15598
 Lietuvos Respublikos tikslinių kompensacijų įstatymo Nr. XII-2507 7 straipsnio pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1851](../../pakeitimai/2023/XIV-1851.md), 2023-03-28, paskelbta TAR 2023-03-30, i. k. 2023-05755
+Lietuvos Respublikos tikslinių kompensacijų įstatymo Nr. XII-2507 9 straipsnio pakeitimo įstatymas
 
 part_a8e5ae3c69504d7cb9d75726cd814662_end
