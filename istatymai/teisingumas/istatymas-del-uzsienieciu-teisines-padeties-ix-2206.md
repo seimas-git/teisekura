@@ -917,7 +917,10 @@ Straipsnio dalies pakeitimai:
 
 2. Skiriant atstovą nelydimam nepilnamečiam užsieniečiui, į teismą dėl teismo leidimo paimti vaiką iš jo atstovų pagal įstatymą nesikreipiama.
 
-3. Jeigu nelydimo nepilnamečio užsieniečio atstovu paskiriamas juridinis asmuo, jis ne vėliau kaip kitą darbo dieną nuo savivaldybės administracijos direktoriaus įsakymo dėl vaiko laikinosios globos (rūpybos) nustatymo priėmimo dienos paskiria atsakingą darbuotoją, kuris vykdo nelydimo nepilnamečio užsieniečio atstovo pareigas.
+3. Jeigu nelydimo nepilnamečio užsieniečio atstovu paskiriamas juridinis asmuo, jis ne vėliau kaip kitą darbo dieną nuo savivaldybės mero potvarkio dėl vaiko laikinosios globos (rūpybos) nustatymo priėmimo dienos paskiria atsakingą darbuotoją, kuris vykdo nelydimo nepilnamečio užsieniečio atstovo pareigas.
+TAR pastaba. 3 dalies nuostatos pradedamos taikyti, kai 2023 m. naujai išrinktos savivaldybių tarybos susirenka į pirmuosius posėdžius. Iki pirmųjų 2023 m. naujai išrinktų savivaldybių tarybų posėdžių taikomos iki šio įstatymo įsigaliojimo dienos galiojusios Lietuvos Respublikos įstatymo „Dėl užsieniečių teisinės padėties“ nuostatos.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1852](../../pakeitimai/2015/XI-392--2015-03-01.md), 2023-03-28, paskelbta TAR 2023-03-30, i. k. 2023-05756
 
 4. Nelydimi nepilnamečiai užsieniečiai, neatsižvelgiant į jų buvimo Lietuvos Respublikos teritorijoje teisėtumą, turi šias teises:
 
