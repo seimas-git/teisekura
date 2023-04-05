@@ -5789,9 +5789,10 @@ Straipsnio dalies pakeitimai:
 
 3. Klausimus dėl baudos, turtinės žalos atlyginimo ar pašalinimo, įmokos į Nukentėjusių nuo nusikaltimų asmenų fondą, turto konfiskavimo, išplėstinio turto konfiskavimo vykdymo ar proceso išlaidų išieškojimo perdavimo vykdyti Europos Sąjungos valstybės narės kompetentingai institucijai pagal šio Kodekso 342 straipsnį nagrinėja ir nutartimi išsprendžia nuosprendį priėmęs teismas. Šiems klausimams spręsti gali būti rengiamas teismo posėdis. Į teismo posėdį reikiamais atvejais teismas šaukia prokurorą, gynėją ir kitus proceso dalyvius, tačiau šių asmenų neatvykimas klausimo sprendimo nesustabdo.
 
-4. Klausimus dėl nuosprendžio vykdymo metu kylančių abejonių ir neaiškumų pagal šio Kodekso 361 straipsnį, taip pat klausimus, numatytus Lietuvos Respublikos bausmių vykdymo kodekse, nagrinėja ir nutartimi išsprendžia nuosprendį priėmęs teismas. Lietuvos Respublikos probacijos įstatyme nurodytus klausimus nagrinėja ir nutartimi išsprendžia nuteistojo gyvenamosios vietos apylinkės teismas. Šioje dalyje nurodytiems klausimams spręsti gali būti rengiamas teismo posėdis. Į teismo posėdį reikiamais atvejais teismas šaukia prokurorą, gynėją ir kitus proceso dalyvius, tačiau šių asmenų neatvykimas klausimo sprendimo nesustabdo.
+4. Klausimus dėl nuosprendžio vykdymo metu kylančių abejonių ir neaiškumų pagal šio Kodekso 361 straipsnį, taip pat Lietuvos Respublikos bausmių vykdymo kodekse numatytus klausimus, išskyrus Bausmių vykdymo kodekso 76 straipsnio 5 dalyje numatytuosius, nagrinėja ir nutartimi išsprendžia nuosprendį priėmęs teismas. Klausimus dėl prevencijos priemonių taikymo nuteistajam pagal Bausmių vykdymo kodekso 76 straipsnio 5 dalį motyvuotu laisvės atėmimo vietų įstaigos direktoriaus teikimu nagrinėja ir nutartimi išsprendžia vietovės, kurioje yra nuteistojo bausmės atlikimo vieta, apylinkės teismas. Lietuvos Respublikos probacijos įstatyme nurodytus klausimus nagrinėja ir nutartimi išsprendžia nuteistojo gyvenamosios vietos apylinkės teismas. Šioje dalyje nurodytiems klausimams spręsti gali būti rengiamas teismo posėdis. Į teismo posėdį reikiamais atvejais teismas šaukia prokurorą, gynėją ir kitus proceso dalyvius, tačiau šių asmenų neatvykimas klausimo sprendimo nesustabdo.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1820](../pakeitimai/2015/XII-1820.md), 2015-06-23, paskelbta TAR 2015-07-07, i. k. 2015-11076
+[Nr. XIV-1863](../pakeitimai/2023/XIV-1863.md), 2023-03-30, paskelbta TAR 2023-04-05, i. k. 2023-06470
 
 5. Tais atvejais, kai šiame straipsnyje nurodytiems klausimams spręsti teismo posėdis nerengiamas, teismas ne vėliau kaip per tris dienas nuo teikimo ar prašymo gavimo teisme dienos suinteresuotiems asmenims praneša apie gauto teikimo, prašymo ar teismo iniciatyva nagrinėjamo klausimo nagrinėjimo laiką ir apie teisę per keturiolika dienų nuo pranešimo išsiuntimo dienos pateikti atsiliepimą, pareiškimus dėl nušalinimo ir kitus prašymus. Šiame straipsnyje nurodyti klausimai teisme, kai teismo posėdis nerengiamas, turi būti išnagrinėti per septynias dienas nuo atsiliepimų pateikimo termino pabaigos.
 
@@ -7214,7 +7215,7 @@ Straipsnio pakeitimai:
 
 3. Šiame straipsnyje nurodytos teismo nutartys yra galutinės ir neskundžiamos.
 
-part_f3fb3ba3f7d74564ac3075d0dfc1a162_end
+part_514485fde2a2483b8283d6f5c9031efc_end
 
 Lietuvos Respublikos
 baudžiamojo proceso kodekso
@@ -7941,3 +7942,8 @@ Lietuvos Respublikos baudžiamojo proceso kodekso 128, 141, 142 straipsnių pake
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1750](../pakeitimai/2022/XIV-1200.md), 2022-12-22, paskelbta TAR 2022-12-29, i. k. 2022-27303
 Lietuvos Respublikos baudžiamojo proceso kodekso papildymo 229-1 straipsniu įstatymas
+
+67.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1863](../pakeitimai/2023/XIV-1863.md), 2023-03-30, paskelbta TAR 2023-04-05, i. k. 2023-06470
+Lietuvos Respublikos baudžiamojo proceso kodekso 362 straipsnio pakeitimo įstatymas
