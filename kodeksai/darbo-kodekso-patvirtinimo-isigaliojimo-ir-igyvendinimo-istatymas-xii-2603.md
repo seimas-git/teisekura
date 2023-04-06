@@ -3485,7 +3485,9 @@ DALYVAVIMAS JURIDINIO ASMENS VALDYME
 
 2. Darbuotojų atstovų paskirti nariai turi tokias pačias teises ir pareigas, kaip ir kiti juridinio asmens kolegialaus valdymo ar priežiūros organo nariai.
 
-3. Darbuotojų dalyvavimą priimant sprendimus Europos bendrovėse, Europos kooperatinėse bendrovėse ir bendrovėse po vienos valstybės ribas peržengiančio ribotos atsakomybės bendrovių jungimosi veiksiančiose ribotos atsakomybės bendrovėse nustato specialūs įstatymai.
+3. Darbuotojų dalyvavimą priimant sprendimus Europos bendrovėse, Europos kooperatinėse bendrovėse ir bendrovėse, po vienos valstybės ribas peržengiančio ribotos atsakomybės bendrovių pertvarkymo, jungimosi ar skaidymo veiksiančiose ribotos atsakomybės bendrovėse nustato specialūs įstatymai.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1875](../pakeitimai/2023/XIV-1875.md), 2023-04-06, paskelbta TAR 2023-04-19, i. k. 2023-07540
 
 211 straipsnis. Darbuotojų atstovų teisės skirti juridinio asmens kolegialaus valdymo ar priežiūros organo narius įgyvendinimas
 
@@ -4181,8 +4183,6 @@ Draudžiama skelbti lokautą greitosios medicinos pagalbos tarnybose, stichinės
 
 5. Lokauto padaryta žala kitiems fiziniams ar juridiniams asmenims atlyginama įstatymų nustatyta tvarka.
 
-part_9a495bf6e2bc47069d5a1d5a6fbf7d9f_end
-
 Lietuvos Respublikos
 darbo kodekso
 priedas
@@ -4398,3 +4398,8 @@ Lietuvos Respublikos darbo kodekso 3 straipsnio pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1690](../pakeitimai/2022/XIV-1032.md), 2022-12-15, paskelbta TAR 2022-12-29, i. k. 2022-27268
 Lietuvos Respublikos darbo kodekso 135 straipsnio pakeitimo įstatymas
+
+35.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1875](../pakeitimai/2023/XIV-1875.md), 2023-04-06, paskelbta TAR 2023-04-19, i. k. 2023-07540
+Lietuvos Respublikos darbo kodekso 210 straipsnio pakeitimo įstatymas
