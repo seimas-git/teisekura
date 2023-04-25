@@ -306,6 +306,10 @@ Straipsnio dalies pakeitimai:
 
 3. Jeigu nutiestas ar tiesiamas kelias kai kuriuose ruožuose (iškasose, pylimuose) netelpa nustatyto pločio juostoje, tai šios juostos ribos nustatomos ne arčiau kaip po metrą nuo pylimo pado, iškasos ar kelio griovių išorinių kraštų.
 
+4. Jeigu urbanizuotose teritorijose esančių kelių, įrašytų į valstybinės reikšmės kelių sąrašą ar vietinės reikšmės kelių sąrašą, ar jų ruožų kelio juostos dėl užstatymo ar kitų priežasčių neatitinka šio straipsnio 1 ir 2 dalyse nurodyto minimalaus pločio ir nėra galimybės jų paplatinti, šios kelio juostos susisiekimo ministro ar jo įgaliotos institucijos nustatyta tvarka nustatomos siauresnės (faktiškai esamo pločio) su visais tame kelyje ar jo ruože esančiais kelio elementais.
+Papildyta straipsnio dalimi:
+[Nr. XIV-1890](../../pakeitimai/2023/XIV-1890.md), 2023-04-25, paskelbta TAR 2023-05-05, i. k. 2023-08611
+
 12 straipsnis. Kelio apsaugos zona
 
 Siekiant sudaryti saugias eismo sąlygas, nuo kelio briaunų į abi puses nustatoma kelio apsaugos zona. Kelių apsaugos zonų dydis nustatytas Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatyme.
@@ -668,3 +672,8 @@ Lietuvos Respublikos kelių įstatymo Nr. I-891 17 straipsnio pakeitimo įstatym
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1780](../../pakeitimai/2021/XIV-661.md), 2022-12-23, paskelbta TAR 2022-12-30, i. k. 2022-27593
 Lietuvos Respublikos kelių įstatymo Nr. I-891 4, 5, 7, 9, 10, 13, 18 ir 20 straipsnių pakeitimo įstatymo Nr. XIV-661 8 straipsnio pakeitimo įstatymas
+
+22.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1890](../../pakeitimai/2023/XIV-1890.md), 2023-04-25, paskelbta TAR 2023-05-05, i. k. 2023-08611
+Lietuvos Respublikos kelių įstatymo Nr. I-891 11 straipsnio pakeitimo įstatymas
