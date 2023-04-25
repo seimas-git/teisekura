@@ -1189,7 +1189,9 @@ FINANSŲ RINKOS POLITIKOS FORMAVIMO PATARIAMOJI KOMISIJA
 
 3) Lietuvos banko valdybos pirmininkas;
 
-4) Lietuvos banko už finansų rinkos priežiūrą atsakingo padalinio vadovas.
+4) Lietuvos banko valdybos narys, kuruojantis finansų rinkos priežiūros sritį.
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1894](../../pakeitimai/2023/XIV-1894.md), 2023-04-25, paskelbta TAR 2023-05-05, i. k. 2023-08613
 
 3. Komisijos sprendimu, nagrinėjant atitinkamus Komisijos posėdžių darbotvarkės klausimus, patariamojo balso teise gali būti kviečiami posėdžiuose dalyvauti asocijuotų verslo struktūrų atstovai.
 
@@ -1475,4 +1477,9 @@ Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1492](../../pakeitimai/2022/XIV-1492.md), 2022-11-08, paskelbta TAR 2022-11-09, i. k. 2022-22680
 Lietuvos Respublikos finansų įstaigų įstatymo Nr. IX-1068 2, 3, 4, 7, 9, 10, 14, 16, 19, 20, 26 straipsnių ir priedo pakeitimo įstatymo Nr. XIV-828 13 straipsnio pakeitimo įstatymas
 
-part_156179abf68f4aeda47653ca4a237c01_end
+32.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1894](../../pakeitimai/2023/XIV-1894.md), 2023-04-25, paskelbta TAR 2023-05-05, i. k. 2023-08613
+Lietuvos Respublikos finansų įstaigų įstatymo Nr. IX-1068 48 straipsnio pakeitimo įstatymas
+
+part_efbc8fbea32a4d3ebcc9c79d3eb9c3fe_end
