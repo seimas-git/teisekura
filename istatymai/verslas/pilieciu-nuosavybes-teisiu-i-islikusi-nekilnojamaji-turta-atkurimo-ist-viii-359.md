@@ -267,7 +267,9 @@ Straipsnio punkto pakeitimai:
 
 7) pagal įstatymus suteikta ir naudojama gyventojų asmeniniam ūkiui, taip pat suteikta tarnybinėms daloms. Šios žemės sklypų dydžiai ir jų ribos nustatomi naujai parengtuose žemės reformos žemėtvarkos projektuose;
 
-8) suteikta kaimo vietovėje mokslo ir studijų institucijoms, šių institucijų įsteigtoms viešosioms įstaigoms, organizuojančioms praktinį mokymą ir tyrimus, profesinio mokymo, valstybinėms socialinės globos bei rūpybos įstaigoms, valstybiniams specializuotiems sėklininkystės, veislininkystės ūkiams ir specializuotą veislininkystės bei sėklininkystės veiklą vykdančioms valstybės kontroliuojamoms akcinėms bendrovėms ir uždarosioms akcinėms bendrovėms, kuriose valstybei priklauso daugiau kaip ½ akcijų. Šios žemės naudotojų sąrašą ir jų naudojamų žemės sklypų dydžius nustato Vyriausybė;
+8) suteikta mokslo ir studijų institucijoms, šių institucijų įsteigtoms viešosioms įstaigoms, organizuojančioms praktinį mokymą ir tyrimus, profesinio mokymo, valstybinėms socialinės globos bei rūpybos įstaigoms, valstybinėms įstaigoms ir organizacijoms, valstybiniams specializuotiems sėklininkystės, veislininkystės ūkiams ir specializuotą veislininkystės bei sėklininkystės veiklą vykdančioms valstybės kontroliuojamoms akcinėms bendrovėms ir uždarosioms akcinėms bendrovėms, kuriose valstybei priklauso daugiau kaip 1/2 akcijų. Šios žemės naudotojų sąrašą ir jų naudojamų žemės sklypų dydžius nustato Vyriausybė;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1900](../../pakeitimai/2023/XIV-1900.md), 2023-04-25, paskelbta TAR 2023-05-04, i. k. 2023-08466
 
 9) yra su įrengtais tvenkiniais, pramoninės žuvininkystės tvenkiniais (įskaitant užtvankos įrenginių užimtą žemę);
 
@@ -771,3 +773,8 @@ Lietuvos Respublikos piliečių nuosavybės teisių į išlikusį nekilnojamąj�
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1826](../../pakeitimai/2023/XIV-1826.md), 2023-03-23, paskelbta TAR 2023-03-30, i. k. 2023-05726
 Lietuvos Respublikos piliečių nuosavybės teisių į išlikusį nekilnojamąjį turtą atkūrimo įstatymo Nr. VIII-359 21 straipsnio pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1900](../../pakeitimai/2023/XIV-1900.md), 2023-04-25, paskelbta TAR 2023-05-04, i. k. 2023-08466
+Lietuvos Respublikos piliečių nuosavybės teisių į išlikusį nekilnojamąjį turtą atkūrimo įstatymo Nr. VIII-359 12 straipsnio pakeitimo įstatymas
