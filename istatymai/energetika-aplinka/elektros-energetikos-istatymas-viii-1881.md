@@ -2742,9 +2742,10 @@ Straipsnio dalies pakeitimai:
 
 2. Vartotojas turi teisę vienašališkai nutraukti sutartį su nepriklausomu tiekėju sutartyje nustatyta tvarka ir sąlygomis, išskyrus šio straipsnio 3 dalyje numatytus atvejus. Vartotojas privalo ne vėliau kaip per vieną mėnesį nuo šio įstatymo 51 straipsnio 7 dalyje nurodytos galutinės (uždarymo) sąskaitos gavimo dienos visiškai atsiskaityti su nepriklausomu tiekėju už suvartotą elektros energiją ir (ar) suteiktas paslaugas.
 
-3. Buitiniai vartotojai, labai mažos įmonės ir mažos įmonės, kaip jos apibrėžtos Lietuvos Respublikos smulkiojo ir vidutinio verslo plėtros įstatyme, turi teisę vienašališkai neatlygintinai nutraukti elektros energijos pirkimo–pardavimo sutartį arba elektros energijos pirkimo–pardavimo ir persiuntimo paslaugos teikimo sutartį su nepriklausomu tiekėju ir turi teisę neatlygintinai pakeisti nepriklausomą tiekėją. Buitiniai vartotojai, labai mažos įmonės ir mažos įmonės, kaip jos apibrėžtos Smulkiojo ir vidutinio verslo plėtros įstatyme, privalo apie elektros energijos pirkimo–pardavimo sutarties arba elektros energijos pirkimo–pardavimo ir persiuntimo paslaugos teikimo sutarties nutraukimą raštu įspėti nepriklausomą tiekėją ne vėliau kaip prieš 2 savaites ir ne vėliau kaip per vieną mėnesį nuo šio įstatymo 51 straipsnio 7 dalyje nurodytos galutinės (uždarymo) sąskaitos gavimo dienos visiškai atsiskaityti su nepriklausomu tiekėju už suvartotą elektros energiją ir (ar) suteiktas paslaugas.
+3. Buitiniai vartotojai, labai mažos įmonės ir mažos įmonės, kaip jos apibrėžtos Lietuvos Respublikos smulkiojo ir vidutinio verslo plėtros įstatyme, turi teisę vienašališkai nutraukti elektros energijos pirkimo–pardavimo sutartį arba elektros energijos pirkimo–pardavimo ir persiuntimo paslaugos teikimo sutartį su nepriklausomu tiekėju ir turi teisę pakeisti nepriklausomą tiekėją apie tai raštu įspėdami nepriklausomą tiekėją ne vėliau kaip prieš 2 savaites ir ne vėliau kaip per vieną mėnesį nuo šio įstatymo 51 straipsnio 7 dalyje nurodytos galutinės (uždarymo) sąskaitos gavimo dienos visiškai atsiskaitydami su nepriklausomu tiekėju už suvartotą elektros energiją ir (ar) suteiktas paslaugas. Elektros energijos pirkimo–pardavimo sutartyse arba elektros energijos pirkimo–pardavimo ir persiuntimo paslaugos teikimo sutartyse, sudarytose su buitiniais vartotojais, labai mažomis įmonėmis ir mažomis įmonėmis, kaip jos apibrėžtos Smulkiojo ir vidutinio verslo plėtros įstatyme, draudžiama numatyti sutarties nutraukimo, tiekėjo keitimo mokesčius ir (ar) netesybas, kurie būtų taikomi šioje dalyje nurodytiems vartotojams už vienašališką elektros energijos pirkimo–pardavimo sutarties arba elektros energijos pirkimo–pardavimo ir persiuntimo paslaugos teikimo sutarties nutraukimą.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-483](../../pakeitimai/2020/XIII-2900.md), 2021-06-30, paskelbta TAR 2021-07-13, i. k. 2021-15833
+[Nr. XIV-1914](../../pakeitimai/2020/XIII-2900.md), 2023-04-27, paskelbta TAR 2023-05-05, i. k. 2023-08618
 
 48 straipsnis. Elektros energijos apskaitos organizavimas ir išmaniųjų apskaitos sistemų diegimas
 
@@ -3037,6 +3038,10 @@ Papildyta straipsnio punktu:
 
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2868](../../pakeitimai/2020/XIII-2868.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09587
+
+71. Nepriklausomas tiekėjas buitiniam vartotojui kartu su sąskaita privalo pateikti informaciją apie sąskaitos išrašymo dieną šio įstatymo 521 straipsnyje nurodytoje nepriklausomų tiekėjų pasiūlymų palyginimo priemonėje šio nepriklausomo tiekėjo siūlomą mažiausią elektros energijos tiekimo kainą, taikomą buitinio vartotojo sutartyje pasirinktam elektros energijos tiekimo planui.
+Papildyta straipsnio dalimi:
+[Nr. XIV-1914](../../pakeitimai/2020/XIII-2900.md), 2023-04-27, paskelbta TAR 2023-05-05, i. k. 2023-08618
 
 8. Kai vartotojai aprūpinami elektros energija, kuria prekiaujama elektros biržoje ar kuri yra importuota iš asmenų, esančių ne valstybėje narėje, teikiant šio straipsnio 7 dalyje numatytą informaciją gali būti naudojami apibendrinti praėjusių metų biržos ar asmens, esančio ne valstybėje narėje, duomenys.
 Straipsnio dalies pakeitimai:
