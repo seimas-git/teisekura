@@ -366,7 +366,9 @@ Straipsnio dalies pakeitimai:
 
 5. Regioninės architektūros tarybos atlieka šias funkcijas:
 
-1) teikia valstybės ir savivaldybių institucijoms rekomendacijas dėl teritorijų planavimo dokumentų, architektūrinių, nekilnojamojo architektūrinio ir urbanistinio paveldo bei šiame įstatyme nurodytų objektų projektinių pasiūlymų, architektūrinių ir urbanistinių idėjų sprendinių, statinių projektų, statinių architektūros atitikties architektūros kokybės reikalavimams ir kitais architektūros kokybės klausimais;
+1) teikia valstybės ir savivaldybių institucijoms išvadas ir (ar) rekomendacijas dėl teritorijų planavimo dokumentų, architektūrinių, nekilnojamojo architektūrinio ir urbanistinio paveldo bei šiame įstatyme nurodytų objektų projektinių pasiūlymų, architektūrinių ir urbanistinių idėjų sprendinių, statinių projektų, statinių architektūros atitikties architektūros kokybės reikalavimams ir kitais architektūros kokybės klausimais;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1756](../../pakeitimai/2022/XIV-1756.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27574
 
 2) suinteresuotų asmenų prašymu ar savo iniciatyva teikia išvadas ir pasiūlymus dėl teritorijų planavimo dokumentų, projektinių pasiūlymų, architektūrinių ir urbanistinių idėjų sprendinių, statinių projektų sprendinių atitikties architektūros kokybės reikalavimams ir kitais architektūros kokybės klausimais;
 
@@ -466,4 +468,7 @@ Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1371](../../pakeitimai/2022/XIV-1371.md), 2022-06-30, paskelbta TAR 2022-07-11, i. k. 2022-15201
 Lietuvos Respublikos architektūros įstatymo Nr. XIII-425 18 straipsnio pakeitimo įstatymas
 
-part_5802acda44574fe1b2f68aa08b8677a1_end
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1756](../../pakeitimai/2022/XIV-1756.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27574
+Lietuvos Respublikos architektūros įstatymo Nr. XIII-425 18 straipsnio pakeitimo įstatymas
