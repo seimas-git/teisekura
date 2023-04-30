@@ -362,7 +362,9 @@ Straipsnio dalies naikinimas:
 
 4. Radioaktyviųjų atliekų, susidarančių vykdant branduolinės energetikos srities veiklą, ir kitų radioaktyviųjų atliekų, teisės aktų nustatyta tvarka perduotų į branduolinės energetikos objektus, apskaitos ypatumus nustato Valstybinės atominės energetikos saugos inspekcijos viršininkas.
 
-5. Branduolinės energijos įstatyme nustatytais atvejais radioaktyviųjų atliekų tvarkytojui saugoti gali būti perduodamos branduolinės ir (ar) radioaktyviosios medžiagos. Tokių branduolinių ir (ar) radioaktyviųjų medžiagų saugojimo tvarką ir sąlygas nustato radioaktyviųjų atliekų tvarkytojas, suderinęs su Valstybine atominės energetikos saugos inspekcija.
+5. Branduolinės energijos įstatyme nustatytais atvejais radioaktyviųjų atliekų tvarkytojui saugoti privalo būti perduodamos branduolinės ir (ar) radioaktyviosios medžiagos. Tokios branduolinės ir (ar) radioaktyviosios medžiagos tvarkomos ir saugomos, kol jos nėra grąžintos savininkui ar perduotos nuosavybės teise kitam asmeniui, turinčiam įstatymų nustatytą licenciją ar leidimą tokias medžiagas valdyti, vadovaujantis Valstybinės atominės energetikos saugos inspekcijos nustatytais branduolinės saugos reikalavimais dėl radioaktyviųjų atliekų tvarkymo, iki jų dėjimo į atliekyną. Šių branduolinių ir (ar) radioaktyviųjų medžiagų tvarkymo ir saugojimo išlaidas apmoka branduolines ar radioaktyviąsias medžiagas nuosavybės teise valdantis asmuo, kuris nustatyta tvarka ir terminais nesikreipė dėl licencijos ar leidimo galiojimo sustabdymo panaikinimo arba kuriam buvo panaikintas licencijos ar leidimo galiojimas.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1883](../../pakeitimai/2023/XIV-1883.md), 2023-04-18, paskelbta TAR 2023-04-21, i. k. 2023-07768
 
 PENKTASIS SKIRSNIS
 ESAMŲ RADIOAKTYVIŲJŲ ATLIEKŲ TVARKYMO ĮRENGINIŲ IR ANKSTESNĖS VEIKLOS JUOSE ĮVERTINIMAS
@@ -437,7 +439,9 @@ Prieš pradedant eksploatuoti radioaktyviųjų atliekų tvarkymo įrenginį, lic
 
 2. Radioaktyviųjų atliekų tvarkymo įrenginio eksploatavimo metu:
 
-1) licencijos turėtojas, suderinęs su Valstybine atominės energetikos saugos inspekcija, nustato ir prireikus tikslina eksploatavimo ribas ir sąlygas, pagrįstas bandymais, eksploatavimo patirtimi ir šio įstatymo 15 straipsnyje nurodytu saugos vertinimu;
+1) licencijos turėtojas, suderinęs su Valstybine atominės energetikos saugos inspekcija, nustato ir prireikus tikslina taisyklių, nustatančių branduolinės energetikos objekto ir jo konstrukcijų, sistemų ir komponentų veikimo režimus ir veikimo parametrų ribines vertes bei mažiausią operatyvinių darbuotojų skaičių ir jų veiksmus, rinkinį (toliau – branduolinės energetikos objekto eksploatavimo parametrų ribinės vertės ir sąlygos), kurio laikantis užtikrinamas saugus branduolinės energetikos objekto eksploatavimas, pagrįstas bandymais, eksploatavimo patirtimi ir šio įstatymo 15 straipsnyje nurodytu saugos vertinimu. Licencijos turėtojas pagal Valstybinės atominės energetikos saugos inspekcijos viršininko nustatytus reikalavimus parengia branduolinės energetikos objekto eksploatavimo parametrų ribinių verčių ir sąlygų aprašą ir jį suderina su Valstybine atominės energetikos saugos inspekcija;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1883](../../pakeitimai/2023/XIV-1883.md), 2023-04-18, paskelbta TAR 2023-04-21, i. k. 2023-07768
 
 2) įrenginys turi būti eksploatuojamas, techniškai prižiūrimas, kontroliuojamas, inspektuojamas ir bandomas pagal nustatytas procedūras, normas ir taisykles bei licencijos sąlygas. Tokiu būdu gauti atliekyno įvertinimo rezultatai naudojami ankstesnių prielaidų, rengiant saugos vertinimus pagal šio įstatymo 15 straipsnį, pagrįstumui patikrinti ir nagrinėti;
 
@@ -623,4 +627,7 @@ Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3121](../../pakeitimai/2020/XIII-3121.md), 2020-06-25, paskelbta TAR 2020-07-09, i. k. 2020-15364
 Lietuvos Respublikos radioaktyviųjų atliekų tvarkymo įstatymo Nr. VIII-1190 2, 4, ir 5 straipsnių pakeitimo įstatymas
 
-part_4da19803f12b4089954382e6f5b29670_end
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1883](../../pakeitimai/2023/XIV-1883.md), 2023-04-18, paskelbta TAR 2023-04-21, i. k. 2023-07768
+Lietuvos Respublikos radioaktyviųjų atliekų tvarkymo įstatymo Nr. VIII-1190 11 ir 17 straipsnių pakeitimo įstatymas
