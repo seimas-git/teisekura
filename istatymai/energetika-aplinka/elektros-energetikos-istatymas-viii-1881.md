@@ -2993,6 +2993,10 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1667](../../pakeitimai/2020/XIII-2900.md), 2022-12-13, paskelbta TAR 2022-12-21, i. k. 2022-26105
 
+31. Nepriklausomas tiekėjas turi teisę vienašališkai mažinti elektros energijos tiekimo kainą buitiniams vartotojams. Apie šį ketinimą buitiniai vartotojai turi būti informuojami raštu ir (ar) elektroninių ryšių priemonėmis. Šiuo atveju šio straipsnio 3 dalies nuostatos netaikomos, išskyrus atvejus, kai kartu yra keičiamos kitos sutarties sąlygos.
+Papildyta straipsnio dalimi:
+[Nr. XIV-1914](../../pakeitimai/2020/XIII-2900.md), 2023-04-27, paskelbta TAR 2023-05-05, i. k. 2023-08618
+
 4. Tiekėjai ir elektros tinklų operatoriai sudaro tinkamas ir pakankamas sąlygas vartotojų prieigai prie informacijos ir duomenų apie mokėjimus už jiems patiektą elektros energiją ir (ar) su elektros energijos tiekimu ir persiuntimu susijusias paslaugas. Tinkamomis ir pakankamomis prieigos priemonėmis laikoma elektroninės ar popierinės sąskaitos pateikimas vartotojui arba elektroninė prieiga prie vartotojo mokėjimo duomenų ar kitos pagrįstos priemonės. Jeigu vartotojas pageidauja gauti popierines sąskaitas, tiekėjai ir tinklų operatoriai neturi teisės vartotojui taikyti tokios sąskaitos pateikimo mokesčio. Tiekėjai ir (ar) elektros tinklų operatoriai be papildomo mokesčio vartotojams pateikdami elektroninę ar popierinę sąskaitą ar suteikdami elektroninę prieigą prie informacijos ir duomenų apie mokėjimus už jiems patiektą elektros energiją:
 
 1) nurodo esamas faktines elektros energijos ir (ar) su elektros energijos tiekimu ir persiuntimu susijusių paslaugų kainas, tarifus ir faktinį energijos suvartojimą už sąskaitoje ar per elektroninę prieigą pasiekiamuose vartotojo mokėjimo duomenyse nurodytą ataskaitinį laikotarpį;
