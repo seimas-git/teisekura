@@ -1,10 +1,5 @@
 Įstatymas paskelbtas: Žin. 1994, Nr. 34-620, i. k. 0941010ISTA000I-446
 
-TAR pastaba. Įstatymu Nr. XIV-1311 keičiamos 2023-04-01 įsigaliojančios  nuostatos  pradedamos taikyti, kai naujai išrinktos savivaldybių tarybos susirenka į pirmąjį posėdį.
-Lietuvos Respublikos Seimas, Įstatymas
-[Nr. XIV-1311](../../pakeitimai/2022/XIV-1311.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15638
-Lietuvos Respublikos žemės įstatymo Nr. I-446 pakeitimo įstatymas
-
 Nauja redakcija nuo 2023-01-04:
 [Nr. XIV-1311](../../pakeitimai/2022/XIV-1311.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15638
 
@@ -26,7 +21,9 @@ BENDROSIOS NUOSTATOS
 
 2 straipsnis. Pagrindinės šio įstatymo sąvokos
 
-1. Karinės infrastruktūros projektas – karinei infrastruktūrai reikalingas žemės valdos projektas, nustatantis valstybinės žemės sklypo (-ų) formavimą, pertvarkymą ir (ar) naudojimo sąlygas (paskirtį, naudojimo būdą, servitutus).
+1. Karinės infrastruktūros projektas – karinei infrastruktūrai reikalingas žemės valdos projektas, kuriame nustatomas žemės sklypo (-ų) formavimas, pertvarkymas, paėmimas visuomenės poreikiams, naudojimo sąlygos (paskirtis, naudojimo būdas, servitutai).
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1929](../../pakeitimai/2023/XIV-1877.md), 2023-05-09, paskelbta TAR 2023-05-19, i. k. 2023-09515
 
 2. Pagrindinė žemės naudojimo paskirtis – teritorijos gamtinių ypatumų, tradicinės žmonių veiklos, socialinės ir ekonominės plėtros poreikio nulemta pagrindinio žemės naudojimo kryptis, numatyta teritorijų planavimo dokumente ar žemės valdos projekte, nuo kurios priklauso šios teritorijos planavimo ir žemės naudojimo sąlygos.
 
@@ -398,7 +395,9 @@ Bendroji dalinė valstybės ir savivaldybių arba kitų asmenų žemės nuosavyb
 
 2. Laisvos valstybinės žemės fondo žemė perleidžiama nuosavybėn, perduodama naudotis ar išnuomojama atlikus būtinus teritorijų planavimo, žemės tvarkymo darbus, nustačius žemės sklypų pagrindinę žemės naudojimo paskirtį, naudojimo būdą, nurodžius Specialiųjų žemės naudojimo sąlygų įstatyme nurodytas teritorijas, į kurias patenka šie žemės sklypai, ir suformuotus žemės sklypus įregistravus Nekilnojamojo turto registre Civilinio kodekso, šio ir kitų įstatymų nustatyta tvarka.
 
-3. Perduotuose naudotis ar išnuomotuose valstybinės žemės sklypuose, valstybinės žemės plotuose, kuriuose nesuformuoti žemės sklypai, jų patikėtinių ir naudotojų lėšomis atliekami žemės sklypų formavimo, žemės tvarkymo darbai, būtini šiems žemės sklypams naudoti pagal teritorijų planavimo dokumentuose ar žemės valdos projektuose nustatytą pagrindinę žemės naudojimo paskirtį (kelių tiesimas, melioracijos sistemų rekonstrukcija ir kiti darbai).
+3. Perduotuose naudotis ar išnuomotuose valstybinės žemės sklypuose, valstybinės žemės plotuose, kuriuose nesuformuoti žemės sklypai, jų patikėtinių ir naudotojų lėšomis atliekami žemės sklypų formavimo (išskyrus šio įstatymo 22 straipsnio 2 dalies 8 punkte nustatytą atvejį), žemės tvarkymo darbai, būtini šiems žemės sklypams naudoti pagal teritorijų planavimo dokumentuose ar žemės valdos projektuose nustatytą pagrindinę žemės naudojimo paskirtį (kelių tiesimas, melioracijos sistemų rekonstrukcija ir kiti darbai).
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1877](../../pakeitimai/2023/XIV-1877.md), 2023-04-06, paskelbta TAR 2023-04-19, i. k. 2023-07542
 
 III skyrius
 Savivaldybių žemė
@@ -528,7 +527,15 @@ IV skyrius
 
 6) valstybinės, savivaldybių ir privačios žemės sklypams, kai Investicijų įstatyme nustatytais atvejais servitutai reikalingi stambiems projektams arba valstybei svarbiems projektams įgyvendinti;
 
-7) valstybinės žemės sklypams, taip pat savivaldybių ir privačios žemės sklypams, kai įgyvendinant ypatingos valstybinės svarbos projektą numatomas servitutas, suteikiantis teisę tiesti inžinerinius tinklus ar kelius bei takus, jais naudotis ir juos prižiūrėti.
+7) valstybinės žemės sklypams, taip pat savivaldybių ir privačios žemės sklypams, kai įgyvendinant ypatingos valstybinės svarbos projektą numatomas servitutas, suteikiantis teisę tiesti inžinerinius tinklus ar kelius bei takus, jais naudotis ir juos prižiūrėti;
+
+8) valstybinės žemės sklypams, taip pat savivaldybių ir privačios žemės sklypams, jeigu šiuos valstybinės žemės sklypus išnuomojant, perduodant neatlygintinai naudotis ar patikėjimo teise valdyti, o savivaldybių ir privačios žemės sklypus perleidžiant iš valstybės į savivaldybės ar privačią nuosavybę bei atkuriant nuosavybės teises, teritorijų planavimo dokumento ar žemės valdos projekto rengimo metu nebuvo suprojektuoti sprendiniai dėl patekimo per šiuos žemės sklypus į kitą žemės sklypą ar statinį arba sprendiniai buvo suprojektuoti, tačiau nebuvo priimti administraciniai aktai, reikalingi šiems sprendiniams įgyvendinti.
+Papildyta straipsnio punktu:
+[Nr. XIV-1877](../../pakeitimai/2023/XIV-1877.md), 2023-04-06, paskelbta TAR 2023-04-19, i. k. 2023-07542
+
+21. Savivaldybių ir privačios žemės sklypams servitutai administraciniu aktu nustatomi tik tada, kai servitutas negali būti suprojektuotas laisvos valstybinės žemės fondo žemei (tais atvejais, kai viešpataujančiuoju tampantis daiktas nesiriboja su laisvos valstybinės žemės fondo žeme arba ribojasi su ja, bet dėl laisvoje valstybinėje žemėje esančių šlaitų, griovių, pelkėtų vietų, miško ar kitų vietovės ypatumų servituto nustatymas šiai žemei neužtikrintų tinkamo viešpataujančiuoju tampančio daikto naudojimo pagal paskirtį). Teritorijų planavimo dokumentų arba žemės valdos projektų ir žemės sklypų planų rengimas šio straipsnio 2 dalies 8 punkte nustatytu atveju finansuojamas valstybės ir (ar) savivaldybių biudžetų lėšomis Vyriausybės nustatyta tvarka. Fizinių ir (ar) juridinių asmenų pageidavimu teritorijų planavimo dokumentai arba žemės valdos projektai ir žemės sklypų planai gali būti rengiami jų lėšomis.
+Papildyta straipsnio dalimi:
+[Nr. XIV-1877](../../pakeitimai/2023/XIV-1877.md), 2023-04-06, paskelbta TAR 2023-04-19, i. k. 2023-07542
 
 3. Sprendimo nustatyti servitutą negalima priimti, jeigu iki teritorijų planavimo dokumento ar žemės valdos projekto patvirtinimo neišreikšta viešpataujančiuoju tampančio daikto savininko valia dėl servituto reikalingumo. Viešpataujančiuoju tampančio daikto savininkas savo valią išreiškia Nacionalinei žemės tarnybai pateikdamas prašymą dėl siūlomo servituto pagal parengtą teritorijų planavimo dokumentą ar žemės valdos projektą nustatymo. Kai siūloma nustatyti servitutą išnuomotiems ar perduotiems neatlygintinai naudotis valstybinės žemės sklypams, taip pat savivaldybių ir privačios žemės sklypams, kad būtų galima privažiuoti ar prieiti prie kapinių, rekreacinių ir kitų gyventojams bendrai naudoti skirtų teritorijų, gamtos ir kultūros paveldo teritorinių kompleksų ir objektų, taip pat centralizuotiems (bendrojo naudojimo) inžinerinės infrastruktūros tinklams (požeminėms ir antžeminėms komunikacijoms), keliams ir takams tiesti, jais naudotis ir juos aptarnauti, prašymą dėl siūlomo servituto pagal teritorijų planavimo dokumentą ar žemės valdos projektą nustatymo pateikia esamų statinių, prie kurių reikia prieiti ar privažiuoti, savininkai arba patikėjimo teisės subjektai; kai rekreacinėse bei kitose gyventojų bendram naudojimui skirtose teritorijose, gamtos ir kultūros paveldo teritorinių kompleksų ir objektų teritorijose statinių nėra, – šiose teritorijose esančių žemės sklypų savininkai arba valstybinės žemės patikėtiniai, o kai žemės sklype numatoma tiesti centralizuotus (bendrojo naudojimo) inžinerinės infrastruktūros tinklus (požemines ir antžemines komunikacijas), kelius ir takus, – šių darbų užsakovas. Kai siūloma nustatyti servitutą prieiti ar privažiuoti prie gamtos ir kultūros paveldo teritorinių kompleksų ir objektų, įrašytų į Vyriausybės įgaliotos institucijos patvirtintą sąrašą, valią dėl servituto reikalingumo išreiškia valstybės ar savivaldybės institucija, atsakinga už šių kompleksų ir objektų apsaugą. Kai siūloma nustatyti servitutą prieiti ar privažiuoti, tiesti inžinerinės infrastruktūros tinklus (požemines ir antžemines komunikacijas), kelius ir takus prie žemės sklypų, reikalingų karinei infrastruktūrai, nurodytai Lietuvos Respublikos mobilizacijos ir priimančiosios šalies paramos įstatymo 6 straipsnio 10 punkte nurodytame sąraše (toliau – žemės sklypai, reikalingi karinei infrastruktūrai), valią dėl servituto reikalingumo išreiškia Krašto apsaugos ministerija ar kita krašto apsaugos sistemos institucija, naudojanti valstybinės žemės sklypą. Jeigu viešpataujančiuoju tampančio daikto patikėtinis yra Nacionalinė žemės tarnyba, jos valia išreiškiama priimant sprendimą dėl servituto nustatymo.
 Straipsnio dalies pakeitimai:
@@ -559,10 +566,6 @@ Straipsnio dalies pakeitimai:
 2. Sprendimą pakeisti pagrindinę žemės naudojimo paskirtį ir (ar) būdą (-us) priima detalųjį planą, specialiojo teritorijų planavimo dokumentą ar žemės valdos projektą tvirtinanti institucija kartu su sprendimu patvirtinti detalųjį planą, specialiojo teritorijų planavimo dokumentą ar žemės valdos projektą, o urbanizuotoje ir urbanizuojamoje teritorijoje, kuriai detalieji planai neparengti, sprendimą pakeisti žemės sklypo pagrindinę žemės naudojimo paskirtį ir (ar) būdą pagal savivaldybės lygmens bendrąjį planą ir (ar) vietovės lygmens bendrąjį planą, jeigu šis parengtas, priima meras. Pagrindinės žemės naudojimo paskirties ir (ar) būdo keitimo tvarką ir sąlygas nustato Vyriausybė.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1311](../../pakeitimai/2022/XIV-1311.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15638
-
-3. Sprendimą pakeisti valstybinės žemės sklypo, reikalingo karinei infrastruktūrai, pagrindinę žemės naudojimo paskirtį ir (ar) būdą (-us) priima Vyriausybė, tvirtindama karinės infrastruktūros projektą.
-Papildyta straipsnio dalimi:
-[Nr. XIV-1538](../../pakeitimai/2022/XIV-1311.md), 2022-11-17, paskelbta TAR 2022-11-29, i. k. 2022-24188
 
 4. Žemės ūkio paskirties žemėje įveisiant mišką, Vyriausybės nustatytais atvejais pagrindinė žemės naudojimo paskirtis nekeičiama arba keičiama pagal teritorijų planavimo dokumentus ar žemės valdos projektus.
 Straipsnio dalies numeracijos pakeitimas:
@@ -1070,7 +1073,11 @@ Straipsnio dalies numeracijos pakeitimas:
 
 6) įsiterpęs valstybinės žemės plotas Vyriausybės nustatyta tvarka ir atvejais sujungiamas su besiribojančiu žemės sklypu, jeigu laisvoje valstybinėje žemėje negalima suformuoti racionalaus dydžio ir ribų žemės sklypo;
 
-7) suformuojami nauji valstybinės žemės sklypai, išskyrus atvejus, kai sklypai formuojami Žemės reformos įstatymo nustatyta tvarka.
+7) suformuojami nauji valstybinės žemės sklypai, išskyrus atvejus, kai sklypai formuojami Žemės reformos įstatymo nustatyta tvarka;
+
+8) kai nustatomi servitutai šio įstatymo 22 straipsnio 2 dalies 8 punkte nustatytu atveju.
+Papildyta straipsnio punktu:
+[Nr. XIV-1877](../../pakeitimai/2023/XIV-1877.md), 2023-04-06, paskelbta TAR 2023-04-19, i. k. 2023-07542
 
 2. Žemės sklypų formavimo ir pertvarkymo projektų rengimą organizuoja savivaldybės administracijos direktorius.
 
@@ -1172,7 +1179,9 @@ Straipsnio punkto pakeitimai:
 
 1. Žemėtvarkos schemų rengimas gali būti finansuojamas iš valstybės ir savivaldybių biudžetų lėšų, jeigu šios schemos reikalingos Žemės ūkio, maisto ūkio ir kaimo plėtros įstatyme nustatytiems tikslams įgyvendinti.
 
-2. Valstybinės ir savivaldybės žemės sklypų formavimo ir pertvarkymo projektai rengiami projektą organizavusių asmenų lėšomis. Valstybinės žemės sklypų formavimo ir pertvarkymo projektai Vyriausybės nustatytais atvejais rengiami asmenų, naudojančių arba pageidaujančių įsigyti žemės sklypus ar norinčių naudotis šiais žemės sklypais, lėšomis. Privačių žemės sklypų formavimo ir pertvarkymo projektai rengiami žemės sklypų savininkų lėšomis.
+2. Valstybinės ir savivaldybės žemės sklypų formavimo ir pertvarkymo projektai rengiami projektą inicijavusių asmenų lėšomis. Valstybinės žemės sklypų formavimo ir pertvarkymo projektai Vyriausybės nustatytais atvejais rengiami asmenų, naudojančių arba pageidaujančių įsigyti žemės sklypus ar norinčių naudotis šiais žemės sklypais, lėšomis. Privačių žemės sklypų formavimo ir pertvarkymo projektai rengiami žemės sklypų savininkų lėšomis, išskyrus šio įstatymo 22 straipsnio 2 dalies 8 punkte nustatytą atvejį.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1877](../../pakeitimai/2023/XIV-1877.md), 2023-04-06, paskelbta TAR 2023-04-19, i. k. 2023-07542
 
 3. Žemės paėmimo visuomenės poreikiams projektai rengiami valstybės ar savivaldybės institucijų ar įstaigų, kurios suinteresuotos žemės paėmimu visuomenės poreikiams, užsakymu iš šioms institucijoms skiriamų biudžeto lėšų.
 
@@ -1229,7 +1238,9 @@ VIII skyrius
 
 2. Visuomenės poreikiams reikalingam konkrečiam objektui statyti (įrengti) konkrečios vietos ir ploto motyvuotas pagrindimas turi būti atliktas rengiant vietovės lygmens kompleksinio teritorijų planavimo dokumentą ar specialiojo teritorijų planavimo dokumentą. Konkrečios vietos ir ploto motyvuotas pagrindimas gali būti sudedamoji vietovės lygmens kompleksinio teritorijų planavimo dokumento ar specialiojo teritorijų planavimo dokumento dalis arba gali būti parengtas kaip atskiras dokumentas, teikiamas kartu su vietovės lygmens kompleksinio teritorijų planavimo dokumentu ar specialiojo teritorijų planavimo dokumentu.
 
-3. Vyriausybės teikimu Lietuvos Respublikos Seimas gali pripažinti tam tikrą energetikos infrastruktūros, transporto infrastruktūros ar krašto apsaugos sričių projektą ypatingos valstybinės svarbos projektu. Kai žemės paėmimas visuomenės poreikiams yra reikalingas tokiam ypatingos valstybinės svarbos projektui įgyvendinti, vadovaujamasi Žemės paėmimo visuomenės poreikiams įgyvendinant ypatingos valstybinės svarbos projektus įstatymu. Tokiais atvejais šio skyriaus nuostatos ir jas įgyvendinantys šio įstatymo įgyvendinamieji teisės aktai netaikomi.
+3. Vyriausybės teikimu Lietuvos Respublikos Seimas gali pripažinti tam tikrą energetikos infrastruktūros, transporto infrastruktūros ar krašto apsaugos sričių projektą ypatingos valstybinės svarbos projektu. Pagal Žemės paėmimo visuomenės poreikiams įgyvendinant ypatingos valstybinės svarbos projektus įstatymą ypatingos valstybinės svarbos projektais taip pat yra laikomi ir karinės infrastruktūros, reikalingos priimančiosios šalies paramai užtikrinti ir įtrauktos į Vyriausybės pagal Mobilizacijos ir priimančiosios šalies paramos įstatymą patvirtintą sąrašą, pritaikymo ir (ar) sukūrimo projektai. Kai žemės paėmimas visuomenės poreikiams yra reikalingas ypatingos valstybinės svarbos projektui įgyvendinti, vadovaujamasi Žemės paėmimo visuomenės poreikiams įgyvendinant ypatingos valstybinės svarbos projektus įstatymu. Tokiais atvejais šio skyriaus nuostatos ir jas įgyvendinantys šio įstatymo įgyvendinamieji teisės aktai netaikomi.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1929](../../pakeitimai/2023/XIV-1877.md), 2023-05-09, paskelbta TAR 2023-05-19, i. k. 2023-09515
 
 46 straipsnis. Žemės paėmimo visuomenės poreikiams tvarka
 
@@ -1811,3 +1822,13 @@ Lietuvos Respublikos žemės įstatymo Nr. I-446 pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1538](../../pakeitimai/2022/XIV-1311.md), 2022-11-17, paskelbta TAR 2022-11-29, i. k. 2022-24188
 Lietuvos Respublikos žemės įstatymo Nr. I-446 pakeitimo įstatymo Nr. XIV-1311 1 ir 2 straipsnių pakeitimo įstatymas
+
+28.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1877](../../pakeitimai/2023/XIV-1877.md), 2023-04-06, paskelbta TAR 2023-04-19, i. k. 2023-07542
+Lietuvos Respublikos žemės įstatymo Nr. I-446 13, 22, 40 ir 42 straipsnių pakeitimo įstatymas
+
+29.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1929](../../pakeitimai/2023/XIV-1877.md), 2023-05-09, paskelbta TAR 2023-05-19, i. k. 2023-09515
+Lietuvos Respublikos žemės įstatymo Nr. I-446 2 ir 45 straipsnių pakeitimo įstatymas
