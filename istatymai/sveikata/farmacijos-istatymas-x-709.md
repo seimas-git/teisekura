@@ -161,9 +161,11 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XIV-1639](../../pakeitimai/2022/XIV-1639.md), 2022-12-08, paskelbta TAR 2022-12-21, i. k. 2022-26102
 
-232. Kompensuojamosios medicinos pagalbos priemonės – medicinos priemonės (kaip ši sąvoka suprantama Lietuvos Respublikos sveikatos sistemos įstatyme), kurios įrašytos į Kompensuojamųjų medicinos pagalbos priemonių kainyną ir kurių įsigijimo išlaidos ar jų dalis privalomuoju sveikatos draudimu apdraustiems asmenims yra kompensuojama iš Privalomojo sveikatos draudimo fondo biudžeto lėšų.
+232. Kompensuojamosios medicinos pagalbos priemonės – medicinos priemonės (kaip ši sąvoka suprantama Lietuvos Respublikos sveikatos sistemos įstatyme) ir specialiosios medicininės paskirties maisto produktai, kurie įrašyti į Kompensuojamųjų medicinos pagalbos priemonių kainyną ir kurių įsigijimo išlaidos ar jų dalis privalomuoju sveikatos draudimu apdraustiems asmenims yra kompensuojama iš Privalomojo sveikatos draudimo fondo biudžeto lėšų.
 Papildyta straipsnio dalimi:
 [Nr. XIV-1639](../../pakeitimai/2022/XIV-1639.md), 2022-12-08, paskelbta TAR 2022-12-21, i. k. 2022-26102
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1943](../../pakeitimai/2023/XIV-1943.md), 2023-05-11, paskelbta TAR 2023-05-23, i. k. 2023-09686
 
 24. Kraujo vaistinis preparatas (toliau – kraujo preparatas) – vaistinis preparatas iš žmogaus kraujo ar plazmos, gaminamas pramoniniu būdu tokią teisę turinčių asmenų.
 Straipsnio dalies pakeitimai:
