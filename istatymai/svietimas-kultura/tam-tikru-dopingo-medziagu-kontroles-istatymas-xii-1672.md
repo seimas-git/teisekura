@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: TAR 2015-05-15, i. k. 2015-07406
+
 LIETUVOS RESPUBLIKOS
 TAM TIKRŲ DOPINGO MEDŽIAGŲ KONTROLĖS
 ĮSTATYMAS
@@ -19,9 +21,19 @@ Vilnius
 
 3) augimo hormono išsiskyrimą skatinančios medžiagos, turinčios poveikį raumenų, sausgyslių ar raiščių baltymų sintezei (degradacijai), vaskuliarizacijai, energijos panaudojimui, regeneracijos gebėjimams ar skaidulų tipo pasikeitimui;
 
-4) eritropoezę skatinančios medžiagos.
+4) eritropoezę skatinančios medžiagos;
 
-2. Šio straipsnio 1 dalyje nurodytų tam tikrų dopingo medžiagų sąrašus tvirtina Lietuvos Respublikos sveikatos apsaugos ministras.
+5) nepatvirtintos medžiagos, kaip jos apibrėžtos  Pasauliniame antidopingo kodekse;
+Papildyta straipsnio punktu:
+[Nr. XIV-1984](../../pakeitimai/2023/XIV-1984.md), 2023-05-23, paskelbta TAR 2023-05-31, i. k. 2023-10703
+
+6) antiestrogeninės medžiagos (antiestrogenai ir selektyvūs estrogenų receptorių moduliatoriai (SERM), nurodytos Pasauliniame antidopingo kodekse.
+Papildyta straipsnio punktu:
+[Nr. XIV-1984](../../pakeitimai/2023/XIV-1984.md), 2023-05-23, paskelbta TAR 2023-05-31, i. k. 2023-10703
+
+2. Šio straipsnio 1 dalyje nurodytų tam tikrų dopingo medžiagų sąrašus tvirtina nacionalinė antidopingo organizacija.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1984](../../pakeitimai/2023/XIV-1984.md), 2023-05-23, paskelbta TAR 2023-05-31, i. k. 2023-10703
 
 3 straipsnis. Tam tikrų dopingo medžiagų ribota apyvarta
 
@@ -48,3 +60,10 @@ Asmenys, pažeidę šio įstatymo reikalavimus, atsako Lietuvos Respublikos įst
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 Respublikos Prezidentė                                                                                       Dalia Grybauskaitė
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1984](../../pakeitimai/2023/XIV-1984.md), 2023-05-23, paskelbta TAR 2023-05-31, i. k. 2023-10703
+Lietuvos Respublikos tam tikrų dopingo medžiagų kontrolės įstatymo Nr. XII-1672 2 straipsnio pakeitimo įstatymas
