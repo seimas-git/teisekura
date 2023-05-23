@@ -200,7 +200,9 @@ Straipsnio dalies pakeitimai:
 
 1) yra turtas, kai draudimo sutartis sudaroma dėl pastatų ar pastatų ir juose esančio turto, jei šis turtas draudžiamas ta pačia draudimo sutartimi;
 
-2) yra registruota bet kurios rūšies transporto priemonė, dėl kurios sudaryta draudimo sutartis. Teikiant transporto priemonių valdytojų civilinės atsakomybės privalomojo draudimo paslaugas, pagal šį punktą Europos ekonominės erdvės valstybe, kurioje yra draudimo rizika, taip pat laikoma ta Europos ekonominės erdvės valstybė, į kurią įvežama transporto priemonė, kurios įprastinė buvimo vieta yra kitoje Europos ekonominės erdvės valstybėje, per 30 dienų nuo pirkėjo patvirtinimo, kad transporto priemonė pristatyta;
+2) yra registruota bet kurios rūšies transporto priemonė, dėl kurios sudaryta draudimo sutartis. Teikiant transporto priemonių valdytojų civilinės atsakomybės privalomojo draudimo paslaugas, pagal šį punktą Europos ekonominės erdvės valstybe, kurioje yra draudimo rizika, priklausomai nuo draudėjo pasirinkimo, laikoma arba Europos ekonominės erdvės valstybė, kurioje transporto priemonė yra registruota, arba Europos ekonominės erdvės valstybė, į kurią įvežama transporto priemonė, kurios įprastinė buvimo vieta yra kitoje Europos ekonominės erdvės valstybėje, per 30 dienų nuo pirkėjo patvirtinimo, kad transporto priemonė pristatyta;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1974](../../pakeitimai/2023/XIV-1974.md), 2023-05-23, paskelbta TAR 2023-05-30, i. k. 2023-10367
 
 3) draudėjas ne ilgesniam kaip 4 mėnesių terminui sudarė draudimo sutartį dėl kelionės ar atostogų draudimo rizikų, nesvarbu, kuriai draudimo grupei priklausytų šios draudimo rizikos;
 
