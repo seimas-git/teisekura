@@ -306,10 +306,11 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XIII-2691](../../pakeitimai/2019/XIII-2352--2020-07-01.md), 2019-12-17, paskelbta TAR 2019-12-30, i. k. 2019-21547
 
-7. Už administracinius nusižengimus Administracinių nusižengimų kodekso nustatyta tvarka paskirtų baudų administravimui ir išieškojimui tiesiogiai taikomi šio Įstatymo 26 straipsnio 1 dalies 12 punktas, 105 straipsnio 3 dalis, 106 straipsnio 2 dalis, 107 straipsnio 6 dalis, 113 straipsnio 2 ir 5 dalys ir mutatis mutandis yra taikytini šio Įstatymo 26 straipsnis (išskyrus 1 dalies 9 punktą), 84, 85 straipsniai, 87 straipsnio 1, 3, 4, 41 ir 5 dalys, 88 straipsnio 1, 2 ir 7 dalys, 108–112 straipsniai, 113 straipsnio 3 ir 4 dalys, IX, X skyriai, o asmenims, kuriems paskirtos baudos už administracinius nusižengimus, šioje dalyje nurodytų šio Įstatymo straipsnių nuostatos taikomos taip pat kaip ir mokesčių mokėtojams.
+7. Už administracinius nusižengimus Administracinių nusižengimų kodekso nustatyta tvarka paskirtų baudų administravimui ir išieškojimui tiesiogiai taikomi šio Įstatymo 26 straipsnio 1 dalies 12 punktas, 105 straipsnio 3 dalis, 106 straipsnio 2 dalis, 107 straipsnio 6 dalis, 113 straipsnio 2 ir 5 dalys ir mutatis mutandis yra taikytini šio Įstatymo 26 straipsnis (išskyrus 1 dalies 9 punktą), 84, 85 straipsniai, 87 straipsnio 1, 3, 4, 41 ir 5 dalys, 88 straipsnio 1, 2 ir 7 dalys, 93 straipsnio 1 dalies 8 punktas, 108–112 straipsniai, 113 straipsnio 3 ir 4 dalys, IX, X skyriai, o asmenims, kuriems paskirtos baudos už administracinius nusižengimus, šioje dalyje nurodytų šio Įstatymo straipsnių nuostatos taikomos taip pat kaip ir mokesčių mokėtojams.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2312](../../pakeitimai/2016/XII-2312.md), 2016-04-14, paskelbta TAR 2016-04-26, i. k. 2016-10422
 [Nr. XIII-3010](../../pakeitimai/2020/XIII-3010.md), 2020-06-04, paskelbta TAR 2020-06-09, i. k. 2020-12618
+[Nr. XIV-1948](../../pakeitimai/2023/XIV-1598.md), 2023-05-11, paskelbta TAR 2023-05-23, i. k. 2023-09689
 
 8. Pagal vykdomuosius dokumentus, kai pagal Civilinio proceso kodeksą vykdymo procese valstybei atstovauja Valstybinė mokesčių inspekcija, laiku nesumokėtų valstybės naudai išieškotinų sumų įskaitymui iki vykdomųjų dokumentų pateikimo vykdyti Civilinio proceso kodekso nustatyta tvarka mutatis mutandis taikoma šio Įstatymo 87 straipsnio 1 dalis.
 Papildyta straipsnio dalimi:
@@ -3324,3 +3325,18 @@ Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 40-1 ir 41 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1658](../../pakeitimai/2022/XIV-1658.md), 2022-12-13, paskelbta TAR 2022-12-22, i. k. 2022-26362
 Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 2, 3, 12, 13, 25, 26, 32, 33, 38, 39, 40-1, 87, 88, 99, 104-2, 126, 139, 140, 164 straipsnių, priedo pakeitimo ir Įstatymo papildymo 61-3 straipsniu įstatymas
+
+36.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1598](../../pakeitimai/2023/XIV-1598.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25172
+Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 159 straipsnio pakeitimo įstatymas
+
+37.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1659](../../pakeitimai/2023/XIV-1598.md), 2022-12-13, paskelbta TAR 2022-12-22, i. k. 2022-26363
+Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 2, 40-1, 81 straipsnių ir priedo pakeitimo ir Įstatymo papildymo 61-3 straipsniu įstatymo Nr. XIV-761 pavadinimo, 3, 5 straipsnių pakeitimo ir 2 straipsnio pripažinimo netekusiu galios įstatymas
+
+38.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1948](../../pakeitimai/2023/XIV-1598.md), 2023-05-11, paskelbta TAR 2023-05-23, i. k. 2023-09689
+Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 14 straipsnio pakeitimo įstatymas
