@@ -104,7 +104,9 @@ Nr. I-1268, 96.04.02, Žin., 1996, Nr. 35-871 (96.04.19)
 
 1. Zonoje įmonėms draudžiamos šios kapitalo investavimo ir veiklos sritys:
 
-1) ūkinė komercinė veikla, susijusi su valstybės saugumo ir gynybos užtikrinimu, taip pat ginklų, šaudmenų, sprogmenų gamyba, laikymu ar pardavimu;
+1) Neteko galios nuo 2024-01-01
+Straipsnio punkto naikinimas:
+[Nr. XIV-1976](../../pakeitimai/2023/XIV-1976.md), 2023-05-23, paskelbta TAR 2023-05-30, i. k. 2023-10369
 
 2) cheminių medžiagų, įrašytų į autorizuotinų cheminių medžiagų sąrašą, nurodytą 2006 m. gruodžio 18 d. Europos Parlamento ir Tarybos reglamento (EB) Nr. 1907/2006 dėl cheminių medžiagų registracijos, įvertinimo, autorizacijos ir apribojimų (REACH), įsteigiančio Europos cheminių medžiagų agentūrą, iš dalies keičiančio Direktyvą 1999/45/EB bei panaikinančio Tarybos reglamentą (EEB) Nr. 793/93, Komisijos reglamentą (EB) Nr. 1488/94, Tarybos direktyvą 76/769/EEB ir Komisijos direktyvas 91/155/EEB, 93/67/EEB, 93/105/EB bei 2000/21/EB, su paskutiniais pakeitimais, padarytais 2021 m. rugpjūčio 4 d. Komisijos reglamentu (ES) 2021/1297, (toliau – Reglamentas (EB) Nr. 1907/2006) XIV priede, ar į kandidatinį labai didelį susirūpinimą keliančių cheminių medžiagų autorizacijos sąrašą pagal Reglamento (EB) Nr. 1907/2006 59 straipsnį, gamyba ir laikymas, išskyrus atvejus, kai šias medžiagas laiko įmonės, naudojančios jas savo gaminių gamyboje;
 
@@ -626,4 +628,9 @@ Lietuvos Respublikos laisvųjų ekonominių zonų pagrindų įstatymo Nr. I-976 
 8.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-835](../../pakeitimai/2021/XIV-835.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27727
+Lietuvos Respublikos laisvųjų ekonominių zonų pagrindų įstatymo Nr. I-976 8 straipsnio pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1976](../../pakeitimai/2023/XIV-1976.md), 2023-05-23, paskelbta TAR 2023-05-30, i. k. 2023-10369
 Lietuvos Respublikos laisvųjų ekonominių zonų pagrindų įstatymo Nr. I-976 8 straipsnio pakeitimo įstatymas
