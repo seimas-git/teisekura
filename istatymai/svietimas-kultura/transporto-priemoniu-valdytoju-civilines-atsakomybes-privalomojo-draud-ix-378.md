@@ -964,13 +964,12 @@ Straipsnio pakeitimai:
 ŠEŠTASIS SKIRSNIS
 BAIGIAMOSIOS NUOSTATOS
 
-44 straipsnis. Neteko galios nuo 2015-01-01
-Straipsnio naikinimas:
-[Nr. XII-1116](../../pakeitimai/2014/XII-1116.md), 2014-09-23, paskelbta TAR 2014-10-02, i. k. 2014-13413
+44 straipsnis. Įgaliojimas Biurui
 
-45 straipsnis. Informacija, teikiama Europos Bendrijų Komisijai
+Biuras, atsižvelgdamas į žalos atlyginimo institucijų teises, pareigas ir tarpusavio atsiskaitymą dėl žalos atlyginimo nukentėjusiems tretiesiems asmenims, kai draudimo įmonė bankrutuoja ar yra likviduojama, siekia iki 2023 m. gruodžio 23 d. sudaryti susitarimą su kitų Europos Sąjungos valstybių narių įgaliotomis institucijomis, atsakingomis už žalos atlyginimą, ir apie sudarytą susitarimą informuoti Europos Komisiją.
 
-Finansų ministerija informuoja Europos Bendrijų Komisiją apie šio įstatymo 11 straipsnio 1 dalyje nustatytus draudimo sumų pereinamuosius laikotarpius.
+Skirsnio pakeitimai:
+[Nr. XIV-1973](../../pakeitimai/2023/XIV-1973.md), 2023-05-23, paskelbta TAR 2023-05-30, i. k. 2023-10366
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
@@ -982,9 +981,13 @@ priedas
 
 ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
-3. 2009 m. rugsėjo 16 d. Europos Parlamento ir Tarybos direktyva 2009/103/EB dėl motorinių transporto priemonių valdytojų civilinės atsakomybės draudimo ir privalomojo tokios atsakomybės draudimo patikrinimo (OL 2009 L 263, p. 11).
+3. 2009 m. rugsėjo 16 d. Europos Parlamento ir Tarybos direktyva 2009/103/EB dėl motorinių transporto priemonių valdytojų civilinės atsakomybės draudimo ir privalomojo tokios atsakomybės draudimo patikrinimo su pakeitimais, padarytais 2021 m. lapkričio 24 d. Europos Parlamento ir Tarybos direktyva (ES) 2021/2118.
+Punkto pakeitimai:
+[Nr. XIV-1973](../../pakeitimai/2023/XIV-1973.md), 2023-05-23, paskelbta TAR 2023-05-30, i. k. 2023-10366
 
-4. 2009 m. lapkričio 25 d. Europos Parlamento ir Tarybos direktyva 2009/138/EB dėl draudimo ir perdraudimo veiklos pradėjimo ir jos vykdymo (Mokumas II) (OL 2009 L 335, p. 1).
+4. 2009 m. lapkričio 25 d. Europos Parlamento ir Tarybos direktyva 2009/138/EB dėl draudimo ir perdraudimo veiklos pradėjimo ir jos vykdymo (Mokumas II).
+Punkto pakeitimai:
+[Nr. XIV-1973](../../pakeitimai/2023/XIV-1973.md), 2023-05-23, paskelbta TAR 2023-05-30, i. k. 2023-10366
 
 Priedo pakeitimai:
 [Nr. XIII-769](../../pakeitimai/2017/XIII-769.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18822
@@ -1048,3 +1051,8 @@ Lietuvos Respublikos transporto priemonių valdytojų civilinės atsakomybės pr
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-769](../../pakeitimai/2017/XIII-769.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18822
 Lietuvos Respublikos transporto priemonių valdytojų civilinės atsakomybės privalomojo draudimo įstatymo Nr. IX-378 11, 14, 15, 19 straipsnių ir priedo pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1973](../../pakeitimai/2023/XIV-1973.md), 2023-05-23, paskelbta TAR 2023-05-30, i. k. 2023-10366
+Lietuvos Respublikos transporto priemonių valdytojų civilinės atsakomybės privalomojo draudimo įstatymo Nr. IX-378 šeštojo skirsnio ir priedo pakeitimo įstatymas
