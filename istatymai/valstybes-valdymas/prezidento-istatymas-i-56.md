@@ -150,7 +150,9 @@ Straipsnio dalies pakeitimai:
 
 4. Respublikos Prezidento kanceliarijos nuostatus ir struktūrą tvirtina Respublikos Prezidentas.
 
-5. Didžiausią leistiną Respublikos Prezidento politinio (asmeninio) pasitikėjimo valstybės tarnautojų, Respublikos Prezidento kanceliarijos valstybės tarnautojų ir pagal darbo sutartis dirbančių darbuotojų pareigybių skaičių Lietuvos Respublikos valstybės tarnybos įstatymo nustatyta tvarka tvirtina Respublikos Prezidentas ar jo įgaliotas asmuo.
+5. Respublikos Prezidento politinio (asmeninio) pasitikėjimo valstybės tarnautojų, Respublikos Prezidento kanceliarijos valstybės tarnautojų ir pagal darbo sutartis dirbančių darbuotojų pareigybių skaičių ir pareigybių sąrašą Lietuvos Respublikos valstybės tarnybos įstatymo nustatyta tvarka nustato Respublikos Prezidentas ar jo įgaliotas asmuo.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2014](../../pakeitimai/2023/XIV-2014.md), 2023-05-25, paskelbta TAR 2023-06-09, i. k. 2023-11593
 
 14 straipsnis. Respublikos Prezidento valstybinis aprūpinimas
 
