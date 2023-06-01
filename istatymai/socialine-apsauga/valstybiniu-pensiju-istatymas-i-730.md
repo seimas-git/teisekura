@@ -368,7 +368,9 @@ Straipsnio punkto pakeitimai:
 TAR pastaba. punkto nuostatospradedamos taikyti, kai 2023 m. naujai išrinktos savivaldybių tarybos susirenka į pirmuosius posėdžius. Iki pirmųjų 2023 m. naujai išrinktų savivaldybių tarybų posėdžių taikomos iki šio įstatymo įsigaliojimo dienos galiojusios Lietuvos Respublikos valstybinių pensijų įstatymo nuostatos.
 [Nr. XIV-1847](../../pakeitimai/2023/XIV-1847.md), 2023-03-28, paskelbta TAR 2023-03-30, i. k. 2023-05747
 
-2) Politiniai kaliniai, tremtiniai ir buvę beglobiai vaikai, pateikę Lietuvos Respublikos teisėsaugos institucijų išduotus dokumentus (reabilitacijos pažymas), patvirtinančius politinių kalinių ir tremtinių  teisių atkūrimą, arba Lietuvos gyventojų genocido ir rezistencijos tyrimo centro išduotus nuo okupacijų nukentėjusio asmens – politinio kalinio, tremtinio ar buvusio beglobio vaiko teisinio statuso pažymėjimus;
+2) politiniai kaliniai, pateikę Lietuvos Aukščiausiojo Teismo ar Lietuvos Respublikos generalinės prokuratūros išduotus dokumentus (reabilitacijos pažymėjimus) arba Lietuvos gyventojų genocido ir rezistencijos tyrimo centro išduotus nuo okupacijų nukentėjusio asmens – politinio kalinio teisinio statuso pažymėjimus; tremtiniai, pateikę Lietuvos ypatingojo archyvo išduotas pažymas apie tremtį arba Lietuvos gyventojų genocido ir rezistencijos tyrimo centro išduotus nuo okupacijų nukentėjusio asmens – tremtinio teisinio statuso pažymėjimus; buvę beglobiai vaikai, pateikę Lietuvos gyventojų genocido ir rezistencijos tyrimo centro išduotus nuo okupacijų nukentėjusio asmens – buvusio beglobio vaiko teisinio statuso pažymėjimus;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2028](../../pakeitimai/2023/XIV-2028.md), 2023-06-01, paskelbta TAR 2023-06-14, i. k. 2023-11847
 
 3) pasipriešinimo 1940–1990 metų okupacijoms (rezistencijos) dalyviai – laisvės kovų dalyviai, kuriems įstatymų nustatyta tvarka yra pripažintas šis statusas;
 
@@ -1049,4 +1051,9 @@ Lietuvos Respublikos valstybinių pensijų įstatymo Nr. I-730 3 straipsnio pake
 18.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1847](../../pakeitimai/2023/XIV-1847.md), 2023-03-28, paskelbta TAR 2023-03-30, i. k. 2023-05747
+Lietuvos Respublikos valstybinių pensijų įstatymo Nr. I-730 11 straipsnio pakeitimo įstatymas
+
+19.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2028](../../pakeitimai/2023/XIV-2028.md), 2023-06-01, paskelbta TAR 2023-06-14, i. k. 2023-11847
 Lietuvos Respublikos valstybinių pensijų įstatymo Nr. I-730 11 straipsnio pakeitimo įstatymas
