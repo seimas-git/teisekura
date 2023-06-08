@@ -109,9 +109,10 @@ ASMENS SVEIKATOS PRIEŽIŪROS PRAKTIKA
 
 5. Kineziterapeuto profesinė kvalifikacija įgyjama kartu su reabilitacijos studijų krypties sveikatos mokslų profesinio bakalauro kvalifikaciniu laipsniu baigus kolegines pirmosios pakopos kineziterapijos studijas arba kartu su reabilitacijos studijų krypties sveikatos mokslų profesinio bakalauro kvalifikaciniu laipsniu baigus universitetines pirmosios pakopos kineziterapijos studijas arba įgijus jai lygiavertę aukštojo mokslo kvalifikaciją.
 
-6. Gydomojo masažo specialisto profesinė kvalifikacija įgyjama baigus masažuotojo formaliojo profesinio mokymo programą ir papildomą gydomojo masažo profesinio mokymo modulį.
+6. Gydomojo masažo specialisto profesinė kvalifikacija įgyjama baigus gydomojo masažo specialisto formaliojo profesinio mokymo programą.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-427](../../pakeitimai/2021/XIV-427.md), 2021-06-17, paskelbta TAR 2021-06-29, i. k. 2021-14592
+[Nr. XIV-2043](../../pakeitimai/2023/XIV-2043.md), 2023-06-08, paskelbta TAR 2023-06-22, i. k. 2023-12408
 
 7. Medicinos biologo profesinė kvalifikacija įgyjama kartu su medicinos studijų krypties sveikatos mokslų magistro kvalifikaciniu laipsniu baigus universitetines antrosios pakopos medicinos biologijos ar laboratorinės medicinos biologijos studijas arba įgijus jai lygiavertę aukštojo mokslo kvalifikaciją.
 
@@ -427,3 +428,8 @@ Lietuvos Respublikos asmens sveikatos priežiūros praktikos įstatymo Nr. XIII-
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-427](../../pakeitimai/2021/XIV-427.md), 2021-06-17, paskelbta TAR 2021-06-29, i. k. 2021-14592
 Lietuvos Respublikos asmens sveikatos priežiūros praktikos įstatymo Nr. XIII-3222 2 ir 3 straipsnių pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2043](../../pakeitimai/2023/XIV-2043.md), 2023-06-08, paskelbta TAR 2023-06-22, i. k. 2023-12408
+Lietuvos Respublikos asmens sveikatos priežiūros praktikos įstatymo Nr. XIII-3222 3 straipsnio pakeitimo įstatymas
