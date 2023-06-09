@@ -168,7 +168,10 @@ Straipsnio punkto pakeitimai:
 
 15 straipsnis. Respublikos Prezidento darbo užmokestis
 
-Respublikos Prezidento mėnesinis darbo užmokestis yra lygus Lietuvos Respublikos valstybės politikų, teisėjų, valstybės pareigūnų ir valstybės tarnautojų pareiginės algos 55 baziniams dydžiams.
+Respublikos Prezidento darbo užmokestis yra 5,8 Lietuvos Respublikos pareiginės algos (atlyginimo) bazinio dydžio nustatymo ir asignavimų darbo užmokesčiui perskaičiavimo įstatyme nustatyto pareiginės algos (atlyginimo) bazinio dydžio.
+
+Straipsnio pakeitimai:
+[Nr. XIV-2014](../../pakeitimai/2023/XIV-2014.md), 2023-05-25, paskelbta TAR 2023-06-09, i. k. 2023-11593
 
 16 straipsnis. Respublikos Prezidento socialinės garantijos ligos atveju
 
@@ -378,3 +381,8 @@ Lietuvos Respublikos Prezidento įstatymo Nr. I-56 14, 17, 19 ir 23 straipsnių 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2917](../../pakeitimai/2020/XIII-2917.md), 2020-05-07, paskelbta TAR 2020-05-22, i. k. 2020-10918
 Lietuvos Respublikos Prezidento įstatymo Nr. I-56 23 straipsnio pakeitimo įstatymas
+
+14.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2014](../../pakeitimai/2023/XIV-2014.md), 2023-05-25, paskelbta TAR 2023-06-09, i. k. 2023-11593
+Lietuvos Respublikos Prezidento įstatymo Nr. I-56 13 ir 15 straipsnių pakeitimo įstatymas
