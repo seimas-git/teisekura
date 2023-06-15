@@ -351,7 +351,9 @@ Pakeistas skirsnio pavadinimas:
 
 1) Žemės ūkio ministerijai;
 
-2) viešajai įstaigai Kaimo verslo ir rinkų plėtros agentūrai, kuri atlieka Nesąžiningos prekybos praktikos žemės ūkio ir maisto produktų tiekimo grandinėje draudimo įstatymo priežiūros institucijos funkcijas;
+2) žemės ūkio ministro įgaliotai institucijai, kuri atlieka Nesąžiningos prekybos praktikos žemės ūkio ir maisto produktų tiekimo grandinėje draudimo įstatymo priežiūros institucijos funkcijas;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2066](../../pakeitimai/2023/XIV-2066.md), 2023-06-15, paskelbta TAR 2023-06-26, i. k. 2023-12749
 
 3) Lietuvos Respublikos konkurencijos tarybai, kuri atlieka Lietuvos Respublikos mažmeninės prekybos įmonių nesąžiningų veiksmų draudimo įstatymo priežiūros institucijos funkcijas.
 
@@ -440,3 +442,8 @@ Lietuvos Respublikos atsiskaitymo už žemės ūkio produkciją įstatymo Nr. VI
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-411](../../pakeitimai/2021/XIV-411.md), 2021-06-17, paskelbta TAR 2021-07-02, i. k. 2021-15165
 Lietuvos Respublikos atsiskaitymo už žemės ūkio produkciją įstatymo Nr. VIII-1422 1, 2, 4, 5, 6, 7, 8, 11, 12, 13, 14 straipsnių ir septintojo skirsnio pavadinimo pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2066](../../pakeitimai/2023/XIV-2066.md), 2023-06-15, paskelbta TAR 2023-06-26, i. k. 2023-12749
+Lietuvos Respublikos atsiskaitymo už žemės ūkio produkciją įstatymo Nr. VIII-1422 14 straipsnio pakeitimo įstatymas
