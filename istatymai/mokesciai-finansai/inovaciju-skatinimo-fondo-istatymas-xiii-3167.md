@@ -23,7 +23,9 @@ Vilnius
 
 2. Fondo investicijos – Fondo lėšos, naudojamos fundamentinius mokslinius tyrimus ir (arba) taikomuosius mokslinius tyrimus, ir (arba) eksperimentinę plėtrą, ir (arba) inovacinę veiklą vykdantiems subjektams (toliau – subjektai) skatinti, taikant skatinamąsias finansines priemones bei dotacijas ir (ar) subsidijas, kurios prisideda prie skatinamųjų finansinių priemonių įgyvendinimo.
 
-3. Fondo valdytojas – uždaroji akcinė bendrovė „Investicijų ir verslo garantijos“ (INVEGA).
+3. Fondo valdytojas – finansų įstaiga, kuriai Vyriausybė pavedė vykdyti nacionalinės plėtros įstaigos veiklą ir kuri valdo Fondą.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2079](../../pakeitimai/2023/XIV-2079.md), 2023-06-20, paskelbta TAR 2023-06-27, i. k. 2023-12871
 
 4. Grąžinamoji subsidija – įgyvendinant atsakingosios ministerijos tvirtinamas priemones subjektams teikiamo finansavimo forma, kai jų projektams įgyvendinti skiriamos finansavimo lėšos, kurias visas arba jų dalį projektų finansavimo sutartyse nustatytomis sąlygomis projektų vykdytojai privalo grąžinti.
 
@@ -31,7 +33,9 @@ Vilnius
 Straipsnio dalies pakeitimai:
 [Nr. XIV-740](../../pakeitimai/2021/XIV-740.md), 2021-12-09, paskelbta TAR 2021-12-15, i. k. 2021-25853
 
-6. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos finansų įstaigų įstatyme, Lietuvos Respublikos mokslo ir studijų įstatyme, Lietuvos Respublikos nacionalinių plėtros įstaigų įstatyme, Lietuvos Respublikos smulkiojo ir vidutinio verslo plėtros įstatyme, Lietuvos Respublikos valstybės ir savivaldybės įmonių įstatyme, Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatyme, Lietuvos Respublikos valstybės skolos įstatyme ir Technologijų ir inovacijų įstatyme.
+6. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžiamos Lietuvos Respublikos finansų įstaigų įstatyme, Lietuvos Respublikos mokslo ir studijų įstatyme, Lietuvos Respublikos nacionalinės plėtros įstaigos įstatyme, Lietuvos Respublikos smulkiojo ir vidutinio verslo plėtros įstatyme, Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatyme, Lietuvos Respublikos valstybės skolos įstatyme ir Lietuvos Respublikos technologijų ir inovacijų įstatyme.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2079](../../pakeitimai/2023/XIV-2079.md), 2023-06-20, paskelbta TAR 2023-06-27, i. k. 2023-12871
 
 3 straipsnis. Fondo paskirtis ir lėšų investavimo tikslai
 
@@ -146,6 +150,11 @@ Pakeitimai:
 1.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-740](../../pakeitimai/2021/XIV-740.md), 2021-12-09, paskelbta TAR 2021-12-15, i. k. 2021-25853
+Lietuvos Respublikos inovacijų skatinimo fondo įstatymo Nr. XIII-3167 2 straipsnio pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2079](../../pakeitimai/2023/XIV-2079.md), 2023-06-20, paskelbta TAR 2023-06-27, i. k. 2023-12871
 Lietuvos Respublikos inovacijų skatinimo fondo įstatymo Nr. XIII-3167 2 straipsnio pakeitimo įstatymas
 
 part_bc8d5b43104d4de08af7a1becc3d278c_end
