@@ -819,7 +819,7 @@ Straipsnio punkto pakeitimai:
 
 7) nurodoma auditoriaus (auditorių) arba audito įmonės (įmonių) buveinė (buveinės) (adresas (adresai).
 
-3. Be reikalavimų, nustatytų šio straipsnio 2 dalyje, auditoriaus išvadoje turi būti pažymėta, ar yra pateikta į metinį pranešimą (konsoliduotąjį metinį pranešimą) įtrauktina informacija, kaip nurodyta Įmonių atskaitomybės įstatyme (Įmonių grupių konsoliduotosios atskaitomybės įstatyme).
+3. Be reikalavimų, nustatytų šio straipsnio 2 dalyje, auditoriaus išvadoje turi būti pažymėta, ar yra pateikta į metinį pranešimą (konsoliduotąjį metinį pranešimą) įtrauktina informacija, kaip nurodyta Įmonių atskaitomybės įstatyme (Įmonių grupių konsoliduotosios atskaitomybės įstatyme), ir informacija dėl pelno mokesčio informacijos ataskaitos, kaip nurodyta Įmonių atskaitomybės įstatyme.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2024](../../pakeitimai/2023/XIV-1588.md), 2023-06-01, paskelbta TAR 2023-06-14, i. k. 2023-11843
 
@@ -1860,7 +1860,7 @@ priedas
 Priedo pakeitimai:
 [Nr. XIV-2024](../../pakeitimai/2023/XIV-1588.md), 2023-06-01, paskelbta TAR 2023-06-14, i. k. 2023-11843
 
-part_777125f567504341a22f4c50e7ec26de_end
+part_98b6e673a4ae44218fc1a3526df80ae2_end
 
 Pakeitimai:
 
