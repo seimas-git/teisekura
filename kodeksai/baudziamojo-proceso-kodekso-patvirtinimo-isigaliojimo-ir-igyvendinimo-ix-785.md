@@ -438,7 +438,9 @@ Papildyta straipsniu:
 
 28 straipsnis. Nukentėjusysis
 
-1. Nukentėjusysis yra fizinis asmuo, kuriam nusikalstama veika padarė fizinės, turtinės ar neturtinės žalos, arba nuo nusikalstamos veikos mirusio fizinio asmens šeimos narys ar artimasis giminaitis, kurie dėl to asmens mirties patyrė fizinės, turtinės ar neturtinės žalos. Asmuo pripažįstamas nukentėjusiuoju ikiteisminio tyrimo pareigūno, prokuroro nutarimu ar teismo nutartimi.
+1. Nukentėjusysis yra fizinis asmuo, kuriam nusikalstama veika padarė fizinės, turtinės ar neturtinės žalos, arba dėl nusikalstamos veikos mirusio arba priverstinai pradanginto fizinio asmens šeimos narys ar artimasis giminaitis, kurie dėl to asmens mirties ar priverstinio dingimo patyrė fizinės, turtinės ar neturtinės žalos. Asmuo pripažįstamas nukentėjusiuoju ikiteisminio tyrimo pareigūno, prokuroro nutarimu ar teismo nutartimi.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2086](../pakeitimai/2023/XIV-2086.md), 2023-06-22, paskelbta TAR 2023-07-05, i. k. 2023-13987
 
 2. Nukentėjusysis ir jo atstovas turi teisę: gauti informaciją apie su juo susijusio baudžiamojo proceso padėtį; teikti įrodymus; pateikti prašymus; pareikšti nušalinimus; dalyvauti vertinant jo specialius apsaugos poreikius; ikiteisminio tyrimo metu ir teisme susipažinti su byla; dalyvauti bylą nagrinėjant teisme; apskųsti ikiteisminio tyrimo pareigūno, prokuroro, ikiteisminio tyrimo teisėjo ir teismo veiksmus, taip pat apskųsti teismo nuosprendį ar nutartį; pasakyti baigiamąją kalbą. Nukentėjusysis taip pat turi teisę atsisakyti gauti informaciją apie su juo susijusio baudžiamojo proceso padėtį, nebent toks atsisakymas pažeistų įtariamojo ar kaltinamojo teises.
 Straipsnio dalies pakeitimai:
@@ -7222,8 +7224,6 @@ Straipsnio pakeitimai:
 
 3. Šiame straipsnyje nurodytos teismo nutartys yra galutinės ir neskundžiamos.
 
-part_8365e57c40d24b8bb80357fadb0170ae_end
-
 Lietuvos Respublikos
 baudžiamojo proceso kodekso
 priedas
@@ -7964,3 +7964,8 @@ Lietuvos Respublikos baudžiamojo proceso kodekso 308 straipsnio pakeitimo įsta
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1927](../pakeitimai/2023/XIV-1927.md), 2023-04-27, paskelbta TAR 2023-05-04, i. k. 2023-08477
 Lietuvos Respublikos baudžiamojo proceso kodekso 122, 151, 167 ir 225 straipsnių pakeitimo įstatymas
+
+70.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2086](../pakeitimai/2023/XIV-2086.md), 2023-06-22, paskelbta TAR 2023-07-05, i. k. 2023-13987
+Lietuvos Respublikos baudžiamojo proceso kodekso 28 straipsnio pakeitimo įstatymas
