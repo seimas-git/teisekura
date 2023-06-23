@@ -62,7 +62,9 @@ Straipsnio pakeitimai:
 
 1. Nedarbo draudimo išmoka skiriama bedarbiais Užimtumo tarnyboje registruotiems asmenims ir pradedama mokėti nuo aštuntos po bedarbio statuso įgijimo dienos, išskyrus šio straipsnio 2 ir 3 dalyse nurodytus atvejus.
 
-2. Bedarbiams, nurodytiems šio įstatymo 5 straipsnio 1 dalies 1 punkte, atleistiems iš darbo (tarnybos) dėl darbuotojo (tarnautojo) kaltės, nedarbo draudimo išmoka pradedama mokėti praėjus 3 mėnesiams nuo įsiregistravimo Užimtumo tarnyboje dienos, tačiau negu anksčiau nei nuo bedarbio statuso įgijimo dienos.
+2. Bedarbiams, nurodytiems šio įstatymo 5 straipsnio 1 dalies 1 punkte, atleistiems iš darbo (tarnybos) dėl darbuotojo (tarnautojo) kaltės, nedarbo draudimo išmoka pradedama mokėti praėjus 3 mėnesiams nuo įsiregistravimo Užimtumo tarnyboje dienos, tačiau ne anksčiau negu nuo bedarbio statuso įgijimo dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2072](../../pakeitimai/2023/XIV-2072.md), 2023-06-15, paskelbta TAR 2023-06-23, i. k. 2023-12584
 
 3. Bedarbiams, gaunantiems ligos, profesinės reabilitacijos, motinystės, tėvystės, vaiko priežiūros ar ligos dėl nelaimingo atsitikimo darbe ar profesinės ligos socialinio draudimo išmoką, paskirtą iki bedarbio statuso įgijimo dienos, nedarbo draudimo išmoka pradedama mokėti ne anksčiau, negu baigiasi šių išmokų mokėjimo laikas.
 
@@ -459,3 +461,8 @@ Lietuvos Respublikos nedarbo socialinio draudimo įstatymo Nr. IX-1904 2 ir 19 s
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1532](../../pakeitimai/2022/XIV-1532.md), 2022-11-17, paskelbta TAR 2022-11-29, i. k. 2022-24176
 Lietuvos Respublikos nedarbo socialinio draudimo įstatymo Nr. IX-1904 5, 6, 8, 10, 11 ir 18 straipsnių pakeitimo įstatymas
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2072](../../pakeitimai/2023/XIV-2072.md), 2023-06-15, paskelbta TAR 2023-06-23, i. k. 2023-12584
+Lietuvos Respublikos nedarbo socialinio draudimo įstatymo Nr. IX-1904 6, 8 ir 12 straipsnių pakeitimo įstatymas
