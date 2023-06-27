@@ -9,13 +9,13 @@ LIETUVOS RESPUBLIKOS ELEKTROS ENERGETIKOS SISTEMOS SUJUNGIMO SU KONTINENTINĖS E
 Vilnius
 
 Lietuvos Respublikos Seimas,
-vadovaudamasis Seimo 2018 m. birželio 21 d. nutarimu Nr. XIII-1288 nauja redakcija išdėstytos Nacionalinės energetinės nepriklausomybės strategijos nuostata, kad Lietuvos Respublika savo energetinį saugumą sieja su kompleksine šalies energetikos sistemų integracija į Europos Sąjungos energetikos sistemas ir bendrą Europos vidaus energijos rinką;
+vadovaudamasis Lietuvos Respublikos Seimo 2018 m. birželio 21 d. nutarimu  Nr. XIII-1288 nauja redakcija išdėstytos Nacionalinės energetinės nepriklausomybės strategijos nuostata, kad Lietuvos Respublika savo energetinį saugumą sieja su kompleksine šalies energetikos sistemų integracija į Europos Sąjungos energetikos sistemas ir bendrą Europos vidaus energijos rinką;
 atsižvelgdamas į Europos Komisijos komunikatą „Europos energetinio saugumo strategija“ (COM/2014/0330), kuriame yra akcentuojamas Baltijos šalių energijos tiekimo saugumo klausimas, susijęs su elektros energijos tinklo veikimo priklausomybe nuo išorės operatoriaus;
 įvertindamas tai, kad Baltijos šalys yra pareiškusios savo valią elektros energetikos sistemas sujungti su kontinentinės Europos elektros tinklais darbui sinchroniniu režimu;
 atsižvelgdamas į Baltijos šalių, Lenkijos Respublikos ir Europos Komisijos 2018 m. birželio 28 d. pasirašytą politinį susitarimą dėl Baltijos šalių elektros energetikos sistemų sinchronizacijos su kontinentinės Europos elektros tinklais per Lenkijos Respublikos elektros energetikos sistemą;
 pripažindamas Lietuvos Respublikos energetinę nepriklausomybę strateginiu valstybės tikslu, kurį elektros energetikos sektoriuje galima pasiekti tik Lietuvos Respublikos elektros energetikos sistemą integravus į Europos elektros energetikos sistemas;
 atsižvelgdamas į tai, kad tinkamai įgyvendinti 2019 m. birželio 5 d. Europos Parlamento ir Tarybos reglamentą (ES) 2019/943 dėl elektros energijos vidaus rinkos, 2019 m. birželio 5 d. Europos Parlamento ir Tarybos direktyvą (ES) 2019/944 dėl elektros energijos vidaus rinkos bendrųjų taisyklių, kuria iš dalies keičiama Direktyva 2012/27/ES, ir 2011 m. spalio 25 d. Europos Parlamento ir Tarybos reglamento (ES) Nr. 1227/2011 dėl didmeninės energijos rinkos vientisumo ir skaidrumo reikalavimus Europos Sąjungos valstybių narių elektros energetikos sistemų ir elektros energijos rinkų organizavimui ir integracijai galima tik sujungus Lietuvos Respublikos elektros energetikos sistemą su kontinentinės Europos elektros tinklais darbui sinchroniniu režimu;
-atsižvelgdamas į Baltijos energijos rinkos jungčių planą (BEMIP), kuriame Baltijos šalių elektros energetikos sistemų sujungimas su kontinentinės Europos elektros tinklais darbui sinchroniniu režimu iki 2025 m. yra pripažintas vienu iš esminių tikslų;
+atsižvelgdamas į Baltijos energijos rinkos jungčių planą (BEMIP), kuriame Baltijos šalių elektros energetikos sistemų sujungimas su Europos elektros tinklais darbui sinchroniniu režimu iki 2025 m. yra pripažintas vienu iš esminių tikslų;
 atsižvelgdamas į Baltijos energijos rinkos jungčių plano (BEMIP) aukšto lygio grupės (BEMIP HLG) 2018 m. rugsėjo 14 d. priimtą sprendimą dėl elektros energetikos sistemų sinchronizacijos su kontinentinės Europos tinklais scenarijaus įgyvendinimo;
 suprasdamas, kad visavertė integracija į Europos elektros energetikos sistemas yra įmanoma tik užtikrinus būtinų elektros jungčių nutiesimą, kitos reikalingos perdavimo tinklo infrastruktūros įrengimą ir Lietuvos Respublikos elektros energetikos sistemos sujungimą su kontinentinės Europos elektros tinklais darbui sinchroniniu režimu;
 palaikydamas ir skatindamas Lietuvos Respublikos elektros energetikos sistemos sujungimą su kontinentinės Europos elektros tinklais darbui sinchroniniu režimu kartu su kitų Baltijos šalių elektros energetikos sistemomis, kaip bendrą Baltijos regiono iniciatyvą ir energetinio saugumo interesą;
@@ -24,9 +24,13 @@ siekdamas užtikrinti Lietuvos Respublikos nacionalinį saugumą ir elektros ene
 siekdamas sisteminio ir koordinuoto visų elektros energetikos projektų, užtikrinančių Lietuvos Respublikos energetikos sistemos sujungimą su kontinentinės Europos elektros tinklais darbui sinchroniniu režimu, įgyvendinimo;
 siekdamas visa apimtimi įgyvendinti tiesiogiai taikomas ir perdavimo sistemos operatoriui privalomas Europos Sąjungos tinklo kodeksų nuostatas ir efektyviai išnaudoti elektros energijos kaupimo įrenginių sistemą perdavimo sistemos operatoriaus technologinių nuostolių sąnaudų mažinimui ir kitoms elektros energetikos sistemos saugumui užtikrinti būtinoms su dažnio reguliavimu nesusijusioms papildomoms paslaugoms, kuriomis siekiama įgyvendinti šio įstatymo tikslus, teikti, jeigu perdavimo sistemos operatorius neturi galimybės tokių paslaugų įsigyti iš elektros energijos rinkos dalyvių;
 siekdamas visų susijusių šalies ūkio subjektų bendradarbiavimo ir įsitraukimo vykdant elektros energetikos sistemos sinchronizacijos projektą;
+atsižvelgdamas į tai, kad Rusijos Federacija, 2014 metais karine jėga įvykdžiusi Ukrainos teritorijos dalies okupaciją ir aneksiją, o 2022 m. vasario 24 d. pradėjusi vykdyti atvirą karinę agresiją prieš Ukrainą ir jos žmones, pažeidė tarptautinės teisės normas;
+primindamas, kad Lietuvos Respublikos Seimas 2022 m. vasario 24 d. rezoliucijoje Nr. XIV-930 „Dėl Rusijos ir Baltarusijos agresijos prieš Ukrainą“ išreiškė įsitikinimą, kad Rusijos Federacijos veiksmai turi reikšmingai neigiamą poveikį ne tik Europos Sąjungos ir NATO, ypač rytinių jų narių, bet ir visos Europos saugumui;
+atsižvelgdamas į Lietuvos Respublikos Seimo 2022 m. kovo 22 d. rezoliuciją Nr. XIV-967 „Dėl energetinių išteklių importo nutraukimo iš šalių, vykdančių karinę agresiją prieš Ukrainą, ir Lietuvos energetikos sistemos stiprinimo“, kuria pabrėžiamas poreikis spartinti Lietuvos energetiniam saugumui strateginį Lietuvos elektros energetikos sistemos sinchronizacijos su kontinentinės Europos tinklais projektą,
 priima Lietuvos Respublikos elektros energetikos sistemos sujungimo su kontinentinės Europos elektros tinklais darbui sinchroniniu režimu įstatymą.
 Preambulės pakeitimai:
 [Nr. XIV-1913](../../pakeitimai/2023/XIV-1913.md), 2023-04-27, paskelbta TAR 2023-05-05, i. k. 2023-08617
+[Nr. XIV-2074](../../pakeitimai/2023/XIV-2074.md), 2023-06-15, paskelbta TAR 2023-06-27, i. k. 2023-12869
 
 1 straipsnis. Įstatymo paskirtis
 
@@ -38,9 +42,13 @@ Preambulės pakeitimai:
 
 2. Elektros energetikos sistemos sinchronizacija – Lietuvos Respublikos elektros energetikos sistemos sujungimas su kontinentinės Europos elektros tinklais darbui sinchroniniu režimu.
 
-3. Elektros energetikos sistemos sinchronizacijos projektas – visuma šio įstatymo ir jo įgyvendinamųjų teisės aktų nustatyta tvarka ir sąlygomis planuojamų ir vykdomų elektros energetikos projektų (tarp jų vystymo, planavimo, bandymų, organizavimo, statybos ir kitokio įgyvendinimo, paslaugų, darbų ir kitų projektų) ir veiksmų, reikalingų elektros energetikos sistemos sinchronizacijai įgyvendinti.
+3. Elektros energetikos sistemos sinchronizacijos projektas – visuma šio įstatymo ir jo įgyvendinamųjų teisės aktų nustatyta tvarka ir sąlygomis planuojamų ir vykdomų elektros energetikos projektų (tarp jų vystymo, planavimo, bandymų, organizavimo, statybos ir kitokio įgyvendinimo, paslaugų, darbų ir kitų projektų) ir veiksmų, reikalingų elektros energetikos sistemos sinchronizacijai įgyvendinti, įskaitant Lietuvos Respublikos elektros energetikos sistemos saugumą, stabilumą didinančių ir rinkos integraciją užtikrinančių projektų įgyvendinimą.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2074](../../pakeitimai/2023/XIV-2074.md), 2023-06-15, paskelbta TAR 2023-06-27, i. k. 2023-12869
 
-4. Elektros energetikos sistemos sinchronizacijos projekto inžinerinės infrastruktūros vystymo planai – specialiojo teritorijų planavimo dokumentai, kuriuose nustatomos elektros energetikos sistemos sinchronizacijai įgyvendinti reikalingos elektros tinklų inžinerinės infrastruktūros plėtros kryptys, numatomos jų plėtrai reikalingos teritorijos ir planuojamų teritorijų naudojimo, tvarkymo ir (ar) apsaugos priemonės.
+4. Elektros energetikos sistemos sinchronizacijos projekto inžinerinės infrastruktūros vystymo planai – specialiojo teritorijų planavimo dokumentai, kuriuose nustatomos elektros energetikos sistemos sinchronizacijos projektui įgyvendinti reikalingos elektros tinklų inžinerinės infrastruktūros plėtros kryptys, numatomos jų plėtrai reikalingos teritorijos ir planuojamų teritorijų naudojimo, tvarkymo ir (ar) apsaugos priemonės.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2074](../../pakeitimai/2023/XIV-2074.md), 2023-06-15, paskelbta TAR 2023-06-27, i. k. 2023-12869
 
 41. Elektros energijos kaupimo įrenginių sistema – visuma vienoje teritorijoje ar skirtingose teritorijose įrengtų elektros energijos kaupimo įrenginių, kartu valdomų naudojant centralizuotą įrenginių valdymo sistemą ir skirtų izoliuoto elektros energetikos sistemos darbo rezervo užtikrinimo paslaugai teikti, perdavimo sistemos operatoriaus technologinių nuostolių sąnaudų mažinimo funkcijai atlikti ir kitoms elektros energetikos sistemos saugumui užtikrinti būtinoms su dažnio reguliavimu nesusijusioms papildomoms paslaugoms, kuriomis siekiama įgyvendinti šio įstatymo tikslus, teikti, jeigu perdavimo sistemos operatorius neturi galimybės tokių paslaugų įsigyti iš elektros energijos rinkos dalyvių.
 Papildyta straipsnio dalimi:
@@ -48,7 +56,9 @@ Papildyta straipsnio dalimi:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1913](../../pakeitimai/2023/XIV-1913.md), 2023-04-27, paskelbta TAR 2023-05-05, i. k. 2023-08617
 
-5. Izoliuotas elektros energetikos sistemos darbas – elektros energetikos sistemos veikimas atskirai nuo kitų valstybių elektros energetikos sistemų, įskaitant nuo kontinentinės Europos elektros tinklų ir nuo IPS / UPS sistemos.
+5. Izoliuotas elektros energetikos sistemos darbas – elektros energetikos sistemos veikimas išjungus kintamosios srovės jungtis su kitų valstybių elektros energetikos sistemomis, įskaitant kintamosios srovės jungtis su kontinentinės Europos elektros tinklais ir IPS / UPS sistema.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2074](../../pakeitimai/2023/XIV-2074.md), 2023-06-15, paskelbta TAR 2023-06-27, i. k. 2023-12869
 
 6. Izoliuoto elektros energetikos sistemos darbo bandymas – perdavimo sistemos operatoriaus atliekamas nuo IPS / UPS sistemos atskirtos elektros energetikos sistemos veikimo bandymas.
 
@@ -70,7 +80,9 @@ Pagrindiniai šio įstatymo tikslai:
 
 1) užtikrinti sklandžią Lietuvos Respublikos elektros energetikos sistemos desinchronizaciją nuo IPS / UPS sistemos ir sklandų sujungimą bei tolesnį elektros energetikos sistemos darbą sinchroniniu režimu su kontinentinės Europos elektros tinklais;
 
-2) užtikrinti būtinas technines ir organizacines priemones, kad Lietuvos Respublikos elektros energetikos sistema iki 2025 metų būtų parengta sujungimui su kontinentinės Europos elektros tinklais darbui sinchroniniu režimu per Lenkijos Respublikos elektros energetikos sistemą;
+2) užtikrinti būtinas technines ir organizacines priemones, kad Lietuvos Respublikos elektros energetikos sistema iki 2024 metų būtų parengta sujungimui su kontinentinės Europos elektros tinklais darbui sinchroniniu režimu per Lenkijos Respublikos elektros energetikos sistemą ir kad šiam tikslui pasiekti būtų įgyvendinti Lietuvos Respublikos elektros energetikos sistemos saugumą didinantys projektai, o po elektros energetikos sistemos sinchronizacijos ir elektros energetikos sistemos stabilumą, integraciją su Europos Sąjungos elektros energijos vidaus rinka užtikrinantys projektai;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2074](../../pakeitimai/2023/XIV-2074.md), 2023-06-15, paskelbta TAR 2023-06-27, i. k. 2023-12869
 
 3) užtikrinti būtinas technines ir organizacines priemones, reikalingas saugiam ir patikimam Lietuvos Respublikos elektros energetikos sistemos darbui sinchroniniu režimu su kontinentinės Europos elektros tinklais;
 
@@ -78,7 +90,9 @@ Pagrindiniai šio įstatymo tikslai:
 
 5) nustatyti Lietuvos Respublikos elektros energetikos sistemos sujungimo su kontinentinės Europos tinklais darbui sinchroniniu režimu ir desinchronizacijos nuo IPS / UPS sistemos būtinąsias sąlygas;
 
-6) nustatyti būtinuosius reikalavimus Lietuvos Respublikos Vyriausybės tvirtinamam Elektros energetikos sistemos sinchronizacijos veiksmų ir priemonių planui;
+6) nustatyti būtinuosius reikalavimus Lietuvos Respublikos Vyriausybės tvirtinamam Elektros energetikos sistemos sinchronizacijos projekto veiksmų ir priemonių planui;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2074](../../pakeitimai/2023/XIV-2074.md), 2023-06-15, paskelbta TAR 2023-06-27, i. k. 2023-12869
 
 7) nustatyti elektros energetikos sistemos sinchronizacijos projekte dalyvaujančių subjektų teises ir pareigas ar apibrėžti būtinuosius reikalavimus šių teisių ir pareigų reglamentavimui šio įstatymo įgyvendinamaisiais teisės aktais.
 
@@ -88,45 +102,54 @@ Pagrindiniai šio įstatymo tikslai:
 
 2. Šiuo įstatymu elektros energetikos sistemos sinchronizacijos projektas yra pripažįstamas ypatingos valstybinės svarbos projektu.
 
-3. Lietuvos Respublikos elektros energetikos sistema turi būti išplėtota taip, kad 2025 metais ją būtų galima sujungti su kontinentinės Europos elektros tinklais darbui sinchroniniu režimu.
+3. Lietuvos Respublikos elektros energetikos sistema turi būti išplėtota taip, kad 2024 metais ją būtų galima sujungti su kontinentinės Europos elektros tinklais darbui sinchroniniu režimu.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2074](../../pakeitimai/2023/XIV-2074.md), 2023-06-15, paskelbta TAR 2023-06-27, i. k. 2023-12869
 
 5 straipsnis. Lietuvos Respublikos elektros energetikos sistemos sujungimo su kontinentinės Europos elektros tinklais darbui sinchroniniu režimu būtinosios sąlygos
 
-Siekiant užtikrinti, kad Lietuvos Respublikos elektros energetikos sistema būtų laiku ir tinkamai sujungta su kontinentinės Europos elektros tinklais darbui sinchroniniu režimu, nustatomos šios elektros energetikos sistemos sinchronizacijai būtinosios sąlygos:
+1. Siekiant užtikrinti, kad Lietuvos Respublikos elektros energetikos sistema būtų laiku ir tinkamai sujungta su kontinentinės Europos elektros tinklais darbui sinchroniniu režimu, nustatomos šios elektros energetikos sistemos sinchronizacijai būtinosios sąlygos:
 
-1) parengta perdavimo tinklų infrastruktūra, leidžianti užtikrinti darbą su kontinentinės Europos elektros tinklais sinchroniniu režimu;
+1) parengta perdavimo tinklų infrastruktūra, leidžianti prisijungti prie kontinentinės Europos elektros tinklų darbui sinchroniniu režimu;
 
-2) įgyvendintos Europos elektros perdavimo sistemos operatorių asociacijos (ENTSO-E) kontinentinės Europos regioninės grupės (RGCE) išduotos sujungimo su kontinentinės Europos elektros tinklais sąlygos;
+2) įgyvendintos Europos elektros perdavimo sistemos operatorių asociacijos (ENTSO-E) kontinentinės Europos regioninės grupės (RGCE) išduotos sujungimo su kontinentinės Europos elektros tinklais sąlygos, leidžiančios prisijungti prie kontinentinės Europos elektros tinklų darbui sinchroniniu režimu;
 
 3) susitarta su Lenkijos Respublikos elektros perdavimo sistemos operatoriumi dėl tarpininkavimo vykdant elektros energetikos sistemos sinchronizaciją;
 
 4) su Šiaurės Europos šalių perdavimo sistemų operatoriais susitarta dėl elektros energetikos sistemos sinchronizacijos palaikymo;
 
-5) nustatytas būtinų dažnio išlaikymo, atkūrimo, pakaitos rezervų, patikimai prieinamų gamybinių pajėgumų galios paslaugų ir kitų papildomų paslaugų, įskaitant su dažnio reguliavimu nesusijusias papildomas paslaugas, poreikis Lietuvos Respublikos elektros energetikos sistemai dirbant izoliuotu režimu, vertinamas tiek Lietuvos Respublikos elektros energetikos sistemos mastu, tiek ir bendradarbiaujant su kitų Baltijos šalių perdavimo sistemų operatoriais;
-Straipsnio punkto pakeitimai:
-[Nr. XIV-234](../../pakeitimai/2021/XIV-234.md), 2021-04-01, paskelbta TAR 2021-04-08, i. k. 2021-07426
+5) nustatytas būtinų dažnio išlaikymo, atkūrimo, pakaitos rezervų, patikimai prieinamų gamybinių pajėgumų galios paslaugų ir kitų papildomų paslaugų, įskaitant su dažnio reguliavimu nesusijusias papildomas paslaugas, poreikis Lietuvos Respublikos elektros energetikos sistemai dirbant izoliuotu režimu ar sinchroniniu režimu su kontinentinės Europos elektros tinklais, kuris turi būti vertinamas tiek Lietuvos Respublikos elektros energetikos sistemos mastu, tiek ir bendradarbiaujant su kitų Baltijos šalių perdavimo sistemų operatoriais;
 
 6) nustatytas Lietuvos elektros energetikos sistemos sujungimui su kontinentinės Europos elektros tinklais darbui sinchroniniu režimu būtinas elektros energijos gamybos šaltinių poreikis, atsižvelgiant į Europos elektros perdavimo sistemos operatorių asociacijos (ENTSO-E) kontinentinės Europos regioninės grupės (RGCE) išduotas sujungimo su kontinentinės Europos elektros tinklais sąlygas. Elektros energijos gamybos šaltiniai turi būti techniškai įrengiami taip, kad atitiktų Lietuvos Respublikos elektros energetikos sistemos darbo sinchroniniu režimu su kontinentinės Europos elektros tinklais reikalavimus;
 
-7) nustatyti Lietuvos Respublikos elektros energetikos sistemos patikimumo užtikrinimo reikalavimai, atsižvelgiant į Europos elektros perdavimo sistemos operatorių asociacijos (ENTSO-E) kontinentinės Europos regioninės grupės (RGCE) išduotas sujungimo su kontinentinės Europos elektros tinklais sąlygas;
+7) nustatyti Lietuvos Respublikos elektros energetikos sistemos patikimumo užtikrinimo reikalavimai, atsižvelgiant į Europos elektros perdavimo sistemos operatorių asociacijos  (ENTSO-E) kontinentinės Europos regioninės grupės (RGCE) išduotas sujungimo su kontinentinės Europos elektros tinklais sąlygas;
 
 8) užtikrintas Europos Sąjungos tinklo kodeksuose nustatytų reikalavimų tinklų naudotojams įgyvendinimas;
 
 9) suderintos su kitų Baltijos šalių elektros perdavimo sistemų operatoriais Baltijos šalių elektros perdavimo sistemų operatyvinio valdymo sąlygos;
 
-10) užtikrinta tinklų naudotojų (išskyrus buitinius elektros energijos vartotojus) parengtis dirbti avariniu režimu teisės aktų nustatyta tvarka ir sąlygomis;
+10) užtikrinta tinklų naudotojų (išskyrus buitinius elektros energijos vartotojus) parengtis dirbti avariniu režimu teisės aktų, reguliuojančių reikalavimus elektros tinklų naudotojams, nustatyta tvarka ir sąlygomis;
 
 11) užtikrintas elektros energetikos sistemos sinchronizacijos projekto įgyvendinimo finansavimas;
 
 12) užtikrintas reikiamos kvalifikacijos perdavimo sistemos operatoriaus specialistų, reikalingų šio įstatymo 3 straipsnyje nurodytiems tikslams įgyvendinti, pritraukimas, mokymas ir išlaikymas.
 
+2. 2024 metais Lietuvos Respublikos elektros energetikos sistema turi būti parengta susijungimui ir darbui sinchroniniu režimu su kontinentinės Europos elektros tinklais, todėl turi būti įgyvendinti Lietuvos Respublikos elektros energetikos sistemos saugumą didinantys projektai, o po elektros energetikos sistemos sinchronizacijos ir elektros energetikos sistemos stabilumą, integraciją su Europos Sąjungos elektros energijos vidaus rinka užtikrinantys projektai Elektros energetikos sistemos sinchronizacijos projekto veiksmų ir priemonių plane nustatytais terminais ir tvarka.
+
+Straipsnio pakeitimai:
+[Nr. XIV-2074](../../pakeitimai/2023/XIV-2074.md), 2023-06-15, paskelbta TAR 2023-06-27, i. k. 2023-12869
+
 6 straipsnis. Lietuvos Respublikos elektros energetikos sistemos desinchronizacijos nuo IPS / UPS sistemos būtinosios sąlygos
 
-Siekiant laiku užtikrinti tinkamą Lietuvos Respublikos elektros energetikos sistemos desinchronizaciją nuo IPS / UPS sistemos, nustatomos šios būtinosios sąlygos:
+Perdavimo sistemos operatorius, veikdamas Elektros energetikos sistemos sinchronizacijos projekto veiksmų ir priemonių plane nustatytais terminais ir tvarka, atlieka Lietuvos Respublikos elektros energetikos sistemos desinchronizacijai nuo IPS / UPS sistemos reikalingus veiksmus. Siekiant laiku užtikrinti tinkamą Lietuvos Respublikos elektros energetikos sistemos desinchronizaciją nuo IPS / UPS sistemos, nustatomos šios būtinosios sąlygos:
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2074](../../pakeitimai/2023/XIV-2074.md), 2023-06-15, paskelbta TAR 2023-06-27, i. k. 2023-12869
 
 1) parengtos Lietuvos Respublikos elektros energetikos sistemos desinchronizacijos nuo IPS / UPS sistemos teisinės ir techninės sąlygos, kurios pagal poreikį ir galimybes yra aptariamos ar suderinamos su suinteresuotais kitų šalių perdavimo sistemų operatoriais;
 
-2) parengta perdavimo tinklų infrastruktūra, leidžianti Lietuvos Respublikos elektros energetikos sistemą desinchronizuoti nuo IPS / UPS sistemos;
+2) parengta perdavimo tinklų infrastruktūra Lietuvos Respublikos elektros energetikos sistemos desinchronizacijai nuo IPS / UPS sistemos;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2074](../../pakeitimai/2023/XIV-2074.md), 2023-06-15, paskelbta TAR 2023-06-27, i. k. 2023-12869
 
 3) pasirengta Lietuvos Respublikos elektros energetikos sistemos desinchronizacijai nuo trečiųjų šalių elektros energetikos sistemų, įskaitant Rusijos Federacijos Kaliningrado (Karaliaučiaus) srities elektros energetikos sistemą;
 
@@ -196,15 +219,16 @@ Papildyta straipsniu:
 
 1. Lietuvos Respublikos elektros energetikos sistema, ją sujungus su kontinentinės Europos elektros tinklais darbui sinchroniniu režimu, turi būti parengta izoliuotam elektros energetikos sistemos darbui.
 
-2. Siekiant užtikrinti pasirengimą izoliuotam elektros energetikos sistemos darbui avariniais atvejais iki sujungimo su kontinentinės Europos elektros tinklais darbui sinchroniniu režimu, privalo būti nustatyta:
+2. Siekiant užtikrinti pasirengimą izoliuotam elektros energetikos sistemos darbui, privalo būti nustatyta:
 
-1) papildomos paslaugos, įskaitant su dažnio reguliavimu nesusijusias papildomas paslaugas, kurias nustato perdavimo sistemos operatorius ir tarp kurių turi būti įtraukta parengtis užtikrinti izoliuotą elektros energetikos sistemos darbą, ir kurios būtinos elektros energetikos sistemos sinchronizacijai įgyvendinti;
-Straipsnio punkto pakeitimai:
-[Nr. XIV-234](../../pakeitimai/2021/XIV-234.md), 2021-04-01, paskelbta TAR 2021-04-08, i. k. 2021-07426
+1) papildomos paslaugos, įskaitant su dažnio reguliavimu nesusijusias papildomas paslaugas, kurias nustato perdavimo sistemos operatorius ir tarp kurių turi būti įtraukta parengtis užtikrinti izoliuotą elektros energetikos sistemos darbą, įskaitant elektros energijos gamybos įrenginių prieinamumo užtikrinimą, ir kurios būtinos elektros energetikos sistemos sinchronizacijai įgyvendinti;
 
 2) perdavimo sistemos operatoriaus techniniai reikalavimai tinklų naudotojams, reikalingi izoliuotam elektros energetikos sistemos darbui vykdyti;
 
-3) valstybinę energetikos kontrolę atliekančios institucijos, nurodytos Lietuvos Respublikos energetikos įstatyme, nustatyta parengties užtikrinti izoliuotą elektros energetikos sistemos darbą vertinimo ir patikros tvarka.
+3) valstybinę energetikos kontrolę atliekančios institucijos, nurodytos Energetikos įstatyme, nustatyta parengties užtikrinti izoliuotą elektros energetikos sistemos darbą vertinimo ir patikros tvarka.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2074](../../pakeitimai/2023/XIV-2074.md), 2023-06-15, paskelbta TAR 2023-06-27, i. k. 2023-12869
 
 3. Asmenys, teikiantys dažnio išlaikymo, atkūrimo ir (ar) pakaitos rezervų paslaugas, teisės aktų nustatyta tvarka ir sąlygomis privalomai dalyvauja teikiant kitas perdavimo sistemos operatoriaus nustatytas papildomas paslaugas, būtinas elektros energetikos sistemos sinchronizacijai įgyvendinti ir atitinkančias tokių asmenų technines galimybes.
 Straipsnio dalies pakeitimai:
@@ -257,9 +281,10 @@ Straipsnio pakeitimai:
 
 13 straipsnis. Elektros energetikos sistemos sinchronizacijos projekto įgyvendinimas
 
-1. Elektros energetikos sistemos sinchronizacijos projektą, išskyrus priemones šio įstatymo 6 straipsnio 5 punkte nustatytai būtinajai sąlygai įgyvendinti, pagal sudarytus tarpvalstybinius susitarimus ir priimtus sprendimus dėl elektros energetikos sistemos sinchronizacijos scenarijaus įgyvendina perdavimo sistemos operatorius, vadovaudamasis šiuo įstatymu, Elektros energetikos sistemos sinchronizacijos projekto veiksmų ir priemonių planu, kitais Lietuvos Respublikos teisės aktais ir Europos elektros perdavimo sistemos operatorių asociacijos (ENTSO-E) kontinentinės Europos regioninės grupės (RGCE) išduotomis sujungimo su kontinentinės Europos elektros tinklais darbui sinchroniniu režimu sąlygomis. Priemones šio įstatymo 6 straipsnio 5 punkte nustatytai būtinajai sąlygai įgyvendinti įgyvendina paskirtasis kaupimo sistemos operatorius, vadovaudamasis šiuo įstatymu ir kitais Lietuvos Respublikos teisės aktais. Elektros energetikos sistemos sinchronizacijos projekto įgyvendinimą pagal kompetenciją prižiūri ir koordinuoja Lietuvos Respublikos energetikos ministerija, bendradarbiaudama su kitomis valstybės ir savivaldybių institucijomis ir asmenimis Elektros energetikos sistemos sinchronizacijos projekto veiksmų ir priemonių plane nustatyta tvarka ir sąlygomis.
+1. Elektros energetikos sistemos sinchronizacijos projektą, įskaitant elektros energetikos sistemos desinchronizaciją nuo IPS / UPS sistemos, išskyrus priemones šio įstatymo 6 straipsnio 5 punkte nustatytai būtinajai sąlygai įgyvendinti, pagal sudarytus tarpvalstybinius susitarimus ir priimtus sprendimus dėl elektros energetikos sistemos sinchronizacijos scenarijaus įgyvendina perdavimo sistemos operatorius, vadovaudamasis šiuo įstatymu, Elektros energetikos sistemos sinchronizacijos projekto veiksmų ir priemonių planu, kitais Lietuvos Respublikos teisės aktais, Vyriausybės sprendimais ir Europos elektros perdavimo sistemos operatorių asociacijos  (ENTSO-E) kontinentinės Europos regioninės grupės (RGCE) išduotomis sujungimo su kontinentinės Europos elektros tinklais darbui sinchroniniu režimu sąlygomis. Priemones šio įstatymo 6 straipsnio 5 punkte nustatytai būtinajai sąlygai įgyvendinti įgyvendina paskirtasis kaupimo sistemos operatorius, vadovaudamasis šiuo įstatymu ir kitais Lietuvos Respublikos teisės aktais. Elektros energetikos sistemos sinchronizacijos projekto įgyvendinimą pagal kompetenciją prižiūri ir koordinuoja Lietuvos Respublikos energetikos ministerija, bendradarbiaudama su kitomis valstybės ir savivaldybių institucijomis ir asmenimis Elektros energetikos sistemos sinchronizacijos projekto veiksmų ir priemonių plane nustatyta tvarka ir sąlygomis. Elektros energetikos sistemos sinchronizacijos projekto įgyvendinimo procesą vertina Vyriausybės nutarimu sudaryta tarpinstitucinė komisija, kuri stebi šio projekto įgyvendinimo eigą, nagrinėja su elektros energetikos sistemos sinchronizacijos projekto įgyvendinimu susijusią informaciją ir prireikus teikia rekomendacijas šioje dalyje ir šio straipsnio 3 dalyje nurodytiems subjektams dėl Elektros energetikos sistemos sinchronizacijos projekto veiksmų ir priemonių plano, Elektros energetikos sistemos sinchronizacijos projekto įgyvendinimo, įskaitant elektros energetikos sistemos desinchronizacijos nuo IPS / UPS sistemos ir sujungimo su kontinentinės Europos elektros tinklais darbui sinchroniniu režimu spartinimą ir (ar) dėl kitų su šio projekto įgyvendinimu susijusių klausimų. Šios komisijos darbas organizuojamas Vyriausybės darbo reglamente nustatyta tvarka.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-234](../../pakeitimai/2021/XIV-234.md), 2021-04-01, paskelbta TAR 2021-04-08, i. k. 2021-07426
+[Nr. XIV-2074](../../pakeitimai/2023/XIV-2074.md), 2023-06-15, paskelbta TAR 2023-06-27, i. k. 2023-12869
 
 2. Konkrečių elektros energetikos projektų, vykdomų įgyvendinant elektros energetikos sistemos sinchronizacijos projektą ir esančių neatsiejama šio projekto dalimi, sąrašą Lietuvos Respublikos energetikos ministerijos teikimu tvirtina Lietuvos Respublikos Vyriausybė.
 
@@ -333,3 +358,8 @@ Lietuvos Respublikos elektros energetikos sistemos sujungimo su kontinentinės E
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1913](../../pakeitimai/2023/XIV-1913.md), 2023-04-27, paskelbta TAR 2023-05-05, i. k. 2023-08617
 Lietuvos Respublikos elektros energetikos sistemos sujungimo su kontinentinės Europos elektros tinklais darbui sinchroniniu režimu įstatymo Nr. XI-2052 preambulės, 2, 6, 6-1, 12, 13 ir 13-1 straipsnių pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2074](../../pakeitimai/2023/XIV-2074.md), 2023-06-15, paskelbta TAR 2023-06-27, i. k. 2023-12869
+Lietuvos Respublikos elektros energetikos sistemos sujungimo su kontinentinės Europos elektros tinklais darbui sinchroniniu režimu įstatymo Nr. XI-2052 preambulės, 2, 3, 4, 5, 6, 8 ir 13 straipsnių pakeitimo įstatymas
