@@ -223,7 +223,9 @@ Straipsnio punkto pakeitimai:
 
 12. Šio įstatymo IX skyriaus nuostatos taikomos kredito įstaigoms.
 
-13. Šio įstatymo X skyriaus ir 91 straipsnio nuostatos taikomos įgyvendinant 2009 m. rugsėjo 16 d. Europos Parlamento ir Tarybos reglamento (EB) Nr. 924/2009 dėl tarptautinių mokėjimų Bendrijoje, panaikinančio Reglamentą (EB) Nr. 2560/2001 (toliau – Reglamentas (EB) Nr. 924/2009), 9, 10, 11, 12 ir 13 straipsnių, Reglamento (ES) Nr. 260/2012 10, 11 ir 12 straipsnių ir 2015 m. balandžio 29 d. Europos Parlamento ir Tarybos reglamento (ES) Nr. 2015/751 dėl tarpbankinių mokesčių už kortele grindžiamas mokėjimo operacijas (toliau – Reglamentas (ES) Nr. 2015/751) 13 ir 14 straipsnių nuostatas.
+13. Šio įstatymo X skyriaus ir 91 straipsnio nuostatos taikomos įgyvendinant Reglamento (ES) Nr. 260/2012 10, 11 ir 12 straipsnių, Reglamento (ES) 2015/751 13 ir 14 straipsnių ir Reglamento (ES) 2021/1230 8, 9, 10, 11 ir 12 straipsnių nuostatas.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1895](../../pakeitimai/2023/XIV-1895.md), 2023-04-25, paskelbta TAR 2023-05-05, i. k. 2023-08614
 
 14. Tais atvejais, kai mokėjimo paslaugos teikiamos pagal sutartis, sudarytas naudojant nuotolinio ryšio priemones, ir taikomas Lietuvos Respublikos vartotojų teisių apsaugos įstatymas, vietoj Vartotojų teisių apsaugos įstatymo 36 straipsnio 5–9 dalyse, išskyrus 36 straipsnio 7 dalies 3–8 punktus, 8 dalies 1, 4 ir 5 punktus ir 9 dalies 2 punktą, nustatytų informacijos reikalavimų taikomos šio įstatymo 13 ir 20 straipsnių nuostatos.
 
@@ -1360,9 +1362,10 @@ X SKYRIUS
 
 1. Priežiūros institucija yra Lietuvos bankas.
 
-2. Priežiūros institucija prižiūri, kaip laikomasi šio įstatymo, su jo įgyvendinimu susijusių teisės aktų, Reglamento (EB) Nr. 924/2009, Reglamento (ES) Nr. 260/2012 ir Reglamento (ES) 2015/751 (toliau šiame skyriuje – šis įstatymas ir (arba) kiti teisės aktai) reikalavimų, ir savo nustatyta tvarka nagrinėja asmenų pateiktus skundus dėl galimo šio įstatymo ir (arba) kitų teisės aktų pažeidimo (toliau – teisės akto pažeidimas).
+2. Priežiūros institucija prižiūri, kaip laikomasi šio įstatymo, su jo įgyvendinimu susijusių teisės aktų, Reglamento (ES) Nr. 260/2012, Reglamento (ES) 2015/751 ir Reglamento (ES) 2021/1230 (toliau šiame skyriuje – šis įstatymas ir (arba) kiti teisės aktai) reikalavimų, ir savo nustatyta tvarka nagrinėja asmenų pateiktus skundus dėl galimo šio įstatymo ir (arba) kitų teisės aktų pažeidimo (toliau – teisės akto pažeidimas).
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1301](../../pakeitimai/2018/XIII-1092.md), 2018-06-27, paskelbta TAR 2018-07-04, i. k. 2018-11306
+[Nr. XIV-1895](../../pakeitimai/2023/XIV-1895.md), 2023-04-25, paskelbta TAR 2023-05-05, i. k. 2023-08614
 
 3. Priežiūros institucija priežiūros funkcijas atlieka vadovaudamasi Lietuvos Respublikos Lietuvos banko įstatymu, šiuo įstatymu ir kitais finansų rinką reglamentuojančiais teisės aktais, kurių laikymosi priežiūra priskirta priežiūros institucijos kompetencijai.
 
@@ -1576,18 +1579,21 @@ priedas
 
 ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
-1. 2009 m. rugsėjo 16 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 924/2009 dėl tarptautinių mokėjimų Bendrijoje, panaikinantis Reglamentą (EB) Nr. 2560/2001 (OL 2009 L 266, p. 11).
+1. 2012 m. kovo 14 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 260/2012, kuriuo nustatomi kredito pervedimų ir tiesioginio debeto operacijų eurais techniniai ir komerciniai reikalavimai ir iš dalies keičiamas Reglamentas (EB) Nr. 924/2009.
 
-2. 2012 m. kovo 14 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 260/2012, kuriuo nustatomi kredito pervedimų ir tiesioginio debeto operacijų eurais techniniai ir komerciniai reikalavimai ir iš dalies keičiamas Reglamentas (EB) Nr. 924/2009 (OL 2012 L 94, p. 22).
+2. 2014 m. liepos 23 d. Europos Parlamento ir Tarybos direktyva 2014/92/ES dėl mokesčių, susijusių su mokėjimo sąskaitomis, palyginamumo, mokėjimo sąskaitų perkėlimo ir galimybės naudotis būtiniausias savybes turinčiomis mokėjimo sąskaitomis.
 
-3. 2014 m. liepos 23 d. Europos Parlamento ir Tarybos direktyva 2014/92/ES dėl mokesčių, susijusių su mokėjimo sąskaitomis, palyginamumo, mokėjimo sąskaitų perkėlimo ir galimybės naudotis būtiniausias savybes turinčiomis mokėjimo sąskaitomis (OL 2014 L 257, p. 214).
+3. 2015 m. balandžio 29 d. Europos Parlamento ir Tarybos reglamentas (ES) 2015/751 dėl tarpbankinių mokesčių už kortele grindžiamas mokėjimo operacijas.
 
-4. 2015 m. balandžio 29 d. Europos Parlamento ir Tarybos reglamentas (ES) 2015/751 dėl tarpbankinių mokesčių už kortele grindžiamas mokėjimo operacijas (OL 2015 L 123, p. 1).
+4. 2015 m. lapkričio 25 d. Europos Parlamento ir Tarybos direktyva (ES) 2015/2366 dėl mokėjimo paslaugų vidaus rinkoje, kuria iš dalies keičiamos direktyvos 2002/65/EB, 2009/110/EB ir 2013/36/ES bei Reglamentas (ES) Nr. 1093/2010 ir panaikinama Direktyva 2007/64/EB.
 
-5. 2015 m. lapkričio 25 d. Europos Parlamento ir Tarybos direktyva (ES) 2015/2366 dėl mokėjimo paslaugų vidaus rinkoje, kuria iš dalies keičiamos direktyvos 2002/65/EB, 2009/110/EB ir 2013/36/ES bei Reglamentas (ES) Nr. 1093/2010 ir panaikinama Direktyva 2007/64/EB (OL 2015 L 337, p. 35).
+5. 2021 m. liepos 14 d. Europos Parlamento ir Tarybos reglamentas (ES) 2021/1230 dėl tarptautinių mokėjimų Sąjungoje (kodifikuota redakcija).
+
+___________________
 
 Priedo pakeitimai:
 [Nr. XI-1340](../../pakeitimai/2011/XI-1340.md), 2011-04-21, Žin., 2011, Nr. 52-2515 (2011-05-03), i. k. 1111010ISTA0XI-1340
+[Nr. XIV-1895](../../pakeitimai/2023/XIV-1895.md), 2023-04-25, paskelbta TAR 2023-05-05, i. k. 2023-08614
 
 Pakeitimai:
 
@@ -1665,3 +1671,8 @@ Lietuvos Respublikos mokėjimų įstatymo Nr. VIII-1370 pakeitimo įstatymo Nr. 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2488](../../pakeitimai/2019/XIII-2488.md), 2019-10-17, paskelbta TAR 2019-10-29, i. k. 2019-17215
 Lietuvos Respublikos mokėjimų įstatymo Nr. VIII-1370 pakeitimo įstatymo Nr. XIII-1092 2 straipsnio pakeitimo įstatymas
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1895](../../pakeitimai/2023/XIV-1895.md), 2023-04-25, paskelbta TAR 2023-05-05, i. k. 2023-08614
+Lietuvos Respublikos mokėjimų įstatymo Nr. VIII-1370 3, 76 straipsnių ir priedo pakeitimo įstatymas
