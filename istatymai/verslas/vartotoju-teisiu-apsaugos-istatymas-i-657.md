@@ -336,9 +336,6 @@ Straipsnio dalies pakeitimai:
 1. Valstybinė vartotojų teisių apsaugos tarnyba atlieka šias funkcijas:
 
 1) prižiūri, kaip verslininkai laikosi šiame įstatyme ir Civiliniame kodekse nustatytų vartotojų teisių apsaugos reikalavimų, taip pat ar rinkai tiekiami ne maisto produktai atitinka ne maisto produktų saugą, kokybę, ženklinimą nustatančių teisės aktų reikalavimus;
-Straipsnio punkto pakeitimai:
-[Nr. XII-1866](../../pakeitimai/2015/XII-1866.md), 2015-06-25, paskelbta TAR 2015-07-03, i. k. 2015-10766
-[Nr. XIV-467](../../pakeitimai/2021/XIV-467.md), 2021-06-29, paskelbta TAR 2021-07-14, i. k. 2021-15845
 
 2) koordinuoja vartotojų teisių apsaugos institucijų, atsakingų už tam tikros vartojimo srities reguliavimą, veiklą vartotojų teisių apsaugos srityje (analizuoja sukauptą, periodiškai iš valstybės ir savivaldybių institucijų gaunamą informaciją apie vartotojų teisių apsaugą; teikia pasiūlymus dėl vartotojų teisių apsaugos tobulinimo);
 
@@ -347,12 +344,8 @@ Straipsnio punkto pakeitimai:
 4) dėl įstatymų ir kitų teisės aktų, susijusių su vartotojų teisių apsauga, projektų teikia išvadas ir pasiūlymus;
 
 5) ne teismo tvarka sprendžia vartotojų ir pardavėjų, paslaugų teikėjų ginčus;
-Straipsnio punkto pakeitimai:
-[Nr. XII-2083](../../pakeitimai/2015/XII-1866.md), 2015-11-26, paskelbta TAR 2015-12-07, i. k. 2015-19362
 
 6) atlieka vartojimo sutarčių nesąžiningų sąlygų kontrolę;
-Straipsnio punkto pakeitimai:
-[Nr. XIV-550](../../pakeitimai/2021/XIV-550.md), 2021-09-30, paskelbta TAR 2021-10-08, i. k. 2021-21217
 
 7) taiko įstatymų nustatytas poveikio priemones;
 
@@ -363,64 +356,39 @@ Straipsnio punkto pakeitimai:
 10) kuria ir tvarko vartotojų teisių apsaugos duomenų bazę;
 
 11) kartu su kitomis valstybės institucijomis organizuoja ir atlieka keitimąsi informacija su Europos Komisija ir valstybėmis narėmis (RAPEX sistema) Europos Sąjungos teisės aktų nustatyta tvarka, taip pat savo interneto svetainėje skelbia apie Valstybinės vartotojų teisių apsaugos tarnybos uždraustus tiekti rinkai pavojingus Lietuvos Respublikoje pagamintus ar iš Europos Sąjungos valstybių narių ar kitų valstybių tiekiamus ne maisto produktus;
-Straipsnio punkto pakeitimai:
-[Nr. XII-1866](../../pakeitimai/2015/XII-1866.md), 2015-06-25, paskelbta TAR 2015-07-03, i. k. 2015-10766
 
 12) įgyvendina Reglamentą (ES) 2017/2394 ir Reglamentą (ES) Nr. 524/2013;
-Straipsnio punkto pakeitimai:
-[Nr. XII-2083](../../pakeitimai/2015/XII-1866.md), 2015-11-26, paskelbta TAR 2015-12-07, i. k. 2015-19362
-[Nr. XIII-2514](../../pakeitimai/2019/XIII-2514.md), 2019-11-14, paskelbta TAR 2019-11-26, i. k. 2019-18819
 
 13) atstovauja Lietuvos Respublikai tarptautinėse organizacijose vartotojų teisių gynimo srityje;
 
 14) organizuoja vartotojų nuomonių, elgsenos, prekių ir paslaugų kainų bei kitus tyrimus;
-Papildyta straipsnio punktu:
-[Nr. XIII-2093](../../pakeitimai/2019/XIII-2093.md), 2019-04-26, paskelbta TAR 2019-05-07, i. k. 2019-07404
 
 15) atlieka kitas įstatymų ir kitų teisės aktų nustatytas funkcijas.
-Straipsnio punkto numeracijos pakeitimas:
-[Nr. XIII-2093](../../pakeitimai/2019/XIII-2093.md), 2019-04-26, paskelbta TAR 2019-05-07, i. k. 2019-07404
 
 2. Valstybinė vartotojų teisių apsaugos tarnyba turi teisę:
 
 1) gauti iš valstybės ir savivaldybių institucijų, atsakingų už atitinkamą valdymo sritį, informaciją, susijusią su vartotojų teisių apsauga;
 
 2) gauti iš valstybės ir savivaldybių institucijų, taip pat iš įstaigų, finansų rinkos dalyvių, elektroninių ryšių paslaugų teikėjų, kitų juridinių ir fizinių asmenų informaciją, duomenis ir dokumentus, reikalingus įstatymų, už kurių laikymosi priežiūrą atsakinga Valstybinė vartotojų teisių apsaugos tarnyba, pažeidimams tirti, neatsižvelgiant į informacijos, duomenų ir dokumentų saugojimo laikmeną ar saugojimo vietą, įskaitant banko paslaptį ar jai prilygintą paslaptį sudarančią informaciją (kad asmuo yra banko ar kito finansų rinkos dalyvio klientas, jam teikiamos finansinės paslaugos, jo turimų sąskaitų numeriai) ir elektroninių ryšių paslaugų teikėjų turimą informaciją apie elektroninių ryšių paslaugų abonentus ar registruotus elektroninių ryšių paslaugų naudotojus, taip pat paimti dokumentus ir daiktus, kurie turi įrodomąją reikšmę;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-2514](../../pakeitimai/2019/XIII-2514.md), 2019-11-14, paskelbta TAR 2019-11-26, i. k. 2019-18819
 
 3) atlikti pardavėjų, paslaugų teikėjų veiklos, įskaitant elektroninių sąsajų naudojimą, patikrinimą;
-Straipsnio punkto pakeitimai:
-[Nr. XII-2083](../../pakeitimai/2015/XII-1866.md), 2015-11-26, paskelbta TAR 2015-12-07, i. k. 2015-19362
-[Nr. XIII-2514](../../pakeitimai/2019/XIII-2514.md), 2019-11-14, paskelbta TAR 2019-11-26, i. k. 2019-18819
 
 4) reikalauti, kad gamintojai, importuotojai, pardavėjai ir paslaugų teikėjai ar jų atstovai atvyktų į Valstybinę vartotojų teisių apsaugos tarnybą ir duotų paaiškinimus žodžiu ar raštu;
 
 5) atlikti prekių ir paslaugų kontrolinius pirkimus. Juos atliekant, sprendimo atlikti neplaninį patikrinimą kopija verslininkui turi būti pateikta iš karto po atlikto kontrolinio pirkimo. Atliekant kontrolinius pirkimus gali būti daromas vaizdo ir (ar) garso įrašas. Jeigu atliekant prekių kontrolinį pirkimą pažeidimo požymių nenustatyta, kontrolinio pirkimo metu sumokėti pinigai grąžinami Valstybinei vartotojų teisių apsaugos tarnybai, o prekės – verslininkui. Kontrolinių pirkimų atlikimo tvarką nustato teisingumo ministras;
-Papildyta straipsnio punktu:
-[Nr. XIII-2093](../../pakeitimai/2019/XIII-2093.md), 2019-04-26, paskelbta TAR 2019-05-07, i. k. 2019-07404
 
-6) duoti šio įstatymo 491 straipsnyje nurodytus privalomus nurodymus panaikinti galimybę pasiekti informaciją, blokuojant interneto domeno vardą, identifikuojantį interneto svetainę;
-Papildyta straipsnio punktu:
-[Nr. XIII-2093](../../pakeitimai/2019/XIII-2093.md), 2019-04-26, paskelbta TAR 2019-05-07, i. k. 2019-07404
+6) duoti šio įstatymo 491 straipsnyje nurodytus privalomus nurodymus pašalinti ar panaikinti galimybę pasiekti informaciją Lietuvos Respublikos elektroninių ryšių įstatymo 98 straipsnyje nustatyta tvarka;
 
 7) taikyti laikinąsias priemones pagal šio įstatymo 441 straipsnį;
-Papildyta straipsnio punktu:
-[Nr. XIII-2514](../../pakeitimai/2019/XIII-2514.md), 2019-11-14, paskelbta TAR 2019-11-26, i. k. 2019-18819
 
 8) sudaryti komisijas, darbo grupes teisės aktams rengti ar kitiems Valstybinės vartotojų teisių apsaugos tarnybos kompetencijos klausimams spręsti, įtraukti į jas kitų institucijų (suderinus su jų vadovais) specialistus;
-Straipsnio punkto numeracijos pakeitimas:
-[Nr. XIII-2093](../../pakeitimai/2019/XIII-2093.md), 2019-04-26, paskelbta TAR 2019-05-07, i. k. 2019-07404
-[Nr. XIII-2514](../../pakeitimai/2019/XIII-2514.md), 2019-11-14, paskelbta TAR 2019-11-26, i. k. 2019-18819
 
 9) kitas įstatymų ir kitų teisės aktų nustatytas teises.
-Straipsnio punkto numeracijos pakeitimas:
-[Nr. XIII-2093](../../pakeitimai/2019/XIII-2093.md), 2019-04-26, paskelbta TAR 2019-05-07, i. k. 2019-07404
-[Nr. XIII-2514](../../pakeitimai/2019/XIII-2514.md), 2019-11-14, paskelbta TAR 2019-11-26, i. k. 2019-18819
 
-3. Valstybinė vartotojų teisių apsaugos tarnyba, atlikdama šio straipsnio 1 dalies 5–8 punktuose nustatytas funkcijas, turi teisę gauti iš registrų, valstybės informacinių sistemų, fizinių ar juridinių asmenų, kitų organizacijų ar jų padalinių šioms funkcijoms atlikti reikalingą informaciją, dokumentus ir duomenis, įskaitant asmens duomenis.
-Papildyta straipsnio dalimi:
-[Nr. XIII-2779](../../pakeitimai/2020/XIII-2779.md), 2020-01-14, paskelbta TAR 2020-01-29, i. k. 2020-02014
+3. Valstybinė vartotojų teisių apsaugos tarnyba, atlikdama šio straipsnio 1 dalies  5–8 punktuose nustatytas funkcijas, turi teisę gauti iš registrų, valstybės informacinių sistemų, fizinių ar juridinių asmenų, kitų organizacijų ar jų padalinių šioms funkcijoms atlikti reikalingą informaciją, dokumentus ir duomenis, įskaitant asmens duomenis.
+
+Straipsnio pakeitimai:
+[Nr. XIV-2145](../../pakeitimai/2023/XIV-2145.md), 2023-06-29, paskelbta TAR 2023-07-05, i. k. 2023-14041
 
 121 straipsnis. Vartotojų teisių informacinė sistema
 
@@ -1617,28 +1585,10 @@ Valstybinė vartotojų teisių apsaugos tarnyba, konstatavusi, kad pardavėjas, 
 
 491 straipsnis. Privalomi nurodymai interneto prieigos paslaugų teikėjams
 
-1. Valstybinė vartotojų teisių apsaugos tarnyba turi teisę duoti interneto prieigos paslaugų teikėjams, teikiantiems paslaugas pardavėjams, paslaugų teikėjams, kurie šiomis paslaugomis naudojasi vykdydami veiklą, kuria šiurkščiai ar sistemingai pažeidžiami vartotojų apsaugos reikalavimai, nustatyti šiame įstatyme, Civiliniame kodekse, Lietuvos Respublikos nesąžiningos komercinės veiklos vartotojams draudimo įstatyme ar Produktų saugos įstatyme, privalomus nurodymus panaikinti galimybę pasiekti informaciją, blokuojant interneto domeno vardą, identifikuojantį interneto svetainę, tol, kol nepašalinami pažeidimai. Šioje dalyje nurodytais interneto prieigos paslaugų teikėjais laikomi fiziniai arba juridiniai asmenys, įskaitant Lietuvos Respublikoje įregistruotus užsienio juridinio asmens filialus ar atstovybes, kurie teikia interneto prieigos paslaugas.
+Valstybinė vartotojų teisių apsaugos tarnyba turi teisę Elektroninių ryšių įstatymo 98 straipsnyje nustatyta tvarka duoti privalomus nurodymus pašalinti informaciją, kuria šiurkščiai ar sistemingai pažeidžiami vartotojų apsaugos reikalavimai, nustatyti šiame įstatyme, Civiliniame kodekse, Lietuvos Respublikos nesąžiningos komercinės veiklos vartotojams draudimo įstatyme ar Produktų saugos įstatyme, ar panaikinti galimybę pasiekti šią informaciją.
 
-2. Valstybinė vartotojų teisių apsaugos tarnyba, siekdama įgyvendinti šio įstatymo 12 straipsnio 2 dalies 6 punkte nurodytą teisę, privalo pirmosios instancijos administraciniam teismui pateikti prašymą išduoti leidimą atlikti veiksmus. Prašyme turi būti nurodyta pažeidimą padariusio asmens vardas ir pavardė arba pavadinimas (jei jie žinomi), interneto svetainę identifikuojantis domeno vardas, įstatymų pažeidimų esmė ir numatomi atlikti veiksmai (privalomi nurodymai).
-Straipsnio dalies pakeitimai:
-[Nr. XIV-1608](../../pakeitimai/2022/XIV-1608.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25189
-
-3. Teismas Valstybinės vartotojų teisių apsaugos tarnybos prašymą išduoti leidimą atlikti veiksmus išnagrinėja ir priima motyvuotą nutartį šį prašymą patenkinti arba atmesti ne vėliau kaip per 5 dienas nuo prašymo gavimo dienos.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-1608](../../pakeitimai/2022/XIV-1608.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25189
-
-4. Jeigu Valstybinė vartotojų teisių apsaugos tarnyba nesutinka su pirmosios instancijos administracinio teismo nutartimi atmesti prašymą, ji turi teisę per 7 dienas nuo tokios nutarties priėmimo dienos apskųsti šią nutartį Lietuvos vyriausiajam administraciniam teismui. Lietuvos vyriausiasis administracinis teismas turi išnagrinėti skundą dėl pirmosios instancijos administracinio teismo nutarties ne vėliau kaip per 7 dienas nuo skundo gavimo dienos.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-1608](../../pakeitimai/2022/XIV-1608.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25189
-
-5. Pašalinus pažeidimą ir apie tai pateikus informaciją Valstybinei vartotojų teisių apsaugos tarnybai, prieiga prie užblokuoto interneto domeno vardo, identifikuojančio interneto svetainę, atnaujinama per 7 dienas nuo informacijos apie pašalintą pažeidimą gavimo dienos.
-
-6. Valstybinės vartotojų teisių apsaugos tarnybos atstovas turi teisę dalyvauti nagrinėjant skundą, kai skundas nagrinėjamas žodinio proceso tvarka. Lietuvos vyriausiojo administracinio teismo priimta nutartis yra galutinė ir neskundžiama. Teismai, nagrinėdami prašymus ir skundus dėl leidimo atlikti veiksmus išdavimo, privalo užtikrinti pateiktos informacijos ir planuojamų veiksmų slaptumą.
-
-7. Privalomų nurodymų taikymo interneto prieigos paslaugų teikėjams tvarką nustato Vyriausybė ar jos įgaliota institucija.
-
-Papildyta straipsniu:
-[Nr. XIII-2093](../../pakeitimai/2019/XIII-2093.md), 2019-04-26, paskelbta TAR 2019-05-07, i. k. 2019-07404
+Straipsnio pakeitimai:
+[Nr. XIV-2145](../../pakeitimai/2023/XIV-2145.md), 2023-06-29, paskelbta TAR 2023-07-05, i. k. 2023-14041
 
 DEŠIMTASIS SKIRSNIS
 REGLAMENTO (ES) 2017/2394 ĮGYVENDINIMAS
@@ -1726,8 +1676,6 @@ Priedo pakeitimai:
 [Nr. XIII-1096](../../pakeitimai/2018/XIII-1096.md), 2018-04-17, paskelbta TAR 2018-04-27, i. k. 2018-06735
 [Nr. XIII-1600](../../pakeitimai/2018/XIII-1600.md), 2018-11-06, paskelbta TAR 2018-11-12, i. k. 2018-18211
 [Nr. XIV-467](../../pakeitimai/2021/XIV-467.md), 2021-06-29, paskelbta TAR 2021-07-14, i. k. 2021-15845
-
-part_b01a2a18d68d4bb99e045d064fa0accb_end
 
 Pakeitimai:
 
@@ -1918,3 +1866,8 @@ Lietuvos Respublikos vartotojų teisių apsaugos įstatymo Nr. I-657 13-1, 30, 3
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1608](../../pakeitimai/2022/XIV-1608.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25189
 Lietuvos Respublikos vartotojų teisių apsaugos įstatymo Nr. I-657 49-1 straipsnio pakeitimo įstatymas
+
+25.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2145](../../pakeitimai/2023/XIV-2145.md), 2023-06-29, paskelbta TAR 2023-07-05, i. k. 2023-14041
+Lietuvos Respublikos vartotojų teisių apsaugos įstatymo Nr. I-657 12 ir 49-1 straipsnių pakeitimo įstatymas
