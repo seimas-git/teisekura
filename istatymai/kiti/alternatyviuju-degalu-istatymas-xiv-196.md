@@ -28,7 +28,9 @@ BENDROSIOS NUOSTATOS
 
 4. DAEI apskaitos vienetų sistema – Lietuvos Respublikos energetikos ministerijos paskirtos institucijos, įstaigos ar įmonės valdoma duomenų bazė, kurioje kaupiama ir tvarkoma informacija apie skirtus ir perleistus DAEI apskaitos vienetus ir kurioje degalų ir transporto sektoriaus gamtinių dujų tiekėjai teikia įpareigojimų vykdymo ataskaitas.
 
-5. DAEI apskaitos vienetų sistemos dalyvis – degalų tiekėjas ar transporto sektoriaus gamtinių dujų tiekėjas, kuriam šio įstatymo 16 straipsnyje nustatyta tvarka taikomas įpareigojimas, arba degalus iš atsinaujinančių energijos išteklių, išskyrus elektros energiją, tiekiantis subjektas, kuris DAEI apskaitos vienetų sistemoje dalyvauja savanoriškai.
+5. DAEI apskaitos vienetų sistemos dalyvis – degalų tiekėjas ar transporto sektoriaus gamtinių dujų tiekėjas, kuriam šio įstatymo 16 straipsnyje nustatyta tvarka taikomas įpareigojimas, viešosios elektromobilių įkrovimo prieigos operatorius arba kitus degalus iš atsinaujinančių energijos išteklių tiekiantis subjektas.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1372](../../pakeitimai/2022/XIV-1372.md), 2022-06-30, paskelbta TAR 2022-07-07, i. k. 2022-14928
 
 6. Degalai iš atsinaujinančių energijos išteklių – degalai, gaminami iš atsinaujinančių energijos išteklių, ir energijos šaltiniai, kuriais transporto sektoriuje galima pakeisti naftos degalus: biodegalai, biodujos, elektros energija ir nebiologiniai skystieji ir dujiniai degalai iš atsinaujinančių energijos išteklių.
 
@@ -416,7 +418,9 @@ KETVIRTASIS SKIRSNIS
 
 2. DAEI apskaitos vienetų sistemos dalyviai, vadovaudamiesi DAEI apskaitos vienetų sistemos administravimo tvarkos aprašu, privalo:
 
-1) registruotis DAEI apskaitos vienetų sistemoje;
+1) registruotis DAEI apskaitos vienetų sistemoje, kaip numatyta šio įstatymo 16 straipsnio 4 dalyje arba kai subjektai siekia įgyti DAEI apskaitos vienetus už į vidaus rinką patiektus degalus iš atsinaujinančių energijos išteklių;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1372](../../pakeitimai/2022/XIV-1372.md), 2022-06-30, paskelbta TAR 2022-07-07, i. k. 2022-14928
 
 2) mokėti šio straipsnio 10 dalyje nustatytas įmokas;
 
@@ -427,6 +431,10 @@ KETVIRTASIS SKIRSNIS
 5) tiekdami arba parduodami benziną ar dyzeliną, kuriame biodegalų koncentracija viršija 10 procentų, skaičiuojant pagal bendrą degalų ir biodegalų mišinio energinę vertę, DAEI apskaitos vienetų sistemoje nurodyti subjektus, kuriems degalų ir biodegalų mišinys buvo parduotas;
 
 6) per 14 kalendorinių dienų nuo degalų iš atsinaujinančių energijos išteklių išvežimo už Lietuvos Respublikos teritorijos ribų dienos informuoti DAEI apskaitos vienetų sistemos administratorių apie degalų iš atsinaujinančių energijos išteklių, už kuriuos buvo skirti DAEI apskaitos vienetai, išvežimą už Lietuvos Respublikos teritorijos ribų.
+
+21. DAEI apskaitos vienetai skiriami viešųjų elektromobilių įkrovimo prieigų operatoriams tik tuo atveju, jeigu jie yra įregistruoti Viešųjų ir pusiau viešųjų elektromobilių įkrovimo prieigų informacinėje sistemoje.
+Papildyta straipsnio dalimi:
+[Nr. XIV-1372](../../pakeitimai/2022/XIV-1372.md), 2022-06-30, paskelbta TAR 2022-07-07, i. k. 2022-14928
 
 3. Subjektams, kurie verčiasi didmenine prekyba nefasuotais naftos produktais, atsiranda prievolė registruotis DAEI apskaitos vienetų sistemoje ir teikti informaciją pagal šio straipsnio 2 dalies 5 punktą, kai subjektai parduoda benziną ir (ar) dyzeliną, už kuriuos jau yra sumokėtas akcizas ir kuriuose biodegalų koncentracija viršija 10 procentų, skaičiuojant pagal bendrą degalų ir biodegalų mišinio energinę vertę.
 
@@ -442,7 +450,9 @@ KETVIRTASIS SKIRSNIS
 
 5) per 30 kalendorinių dienų nuo degalų patiekimo vidaus rinkai dienos turi būti pateikiamas biodegalų siuntos tvarumo charakteristikas patvirtinančio dokumento numeris kartu su informacija apie bendrą degalų ir energijos būvio ciklo metu išmetamų šiltnamio efektą sukeliančių dujų intensyvumą, išreikštą gramais anglies dioksido ekvivalentu megadžauliui (gCO2ekv./MJ);
 
-6) gamtinių dujų transporto sektoriui tiekėjai turi pateikti atsinaujinančių išteklių energijos kilmės garantijos, įrodančios degalų iš atsinaujinančių energijos išteklių patiekimą galutiniam vartotojui, kopiją;
+6) gamtinių dujų transporto sektoriui tiekėjai ir viešųjų elektromobilių įkrovimo prieigų operatoriai turi pateikti atsinaujinančių išteklių energijos kilmės garantijos, įrodančios degalų iš atsinaujinančių energijos išteklių patiekimą galutiniam vartotojui, kopiją;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1372](../../pakeitimai/2022/XIV-1372.md), 2022-06-30, paskelbta TAR 2022-07-07, i. k. 2022-14928
 
 7) kita DAEI apskaitos vienetų sistemos administravimo tvarkos apraše nurodyta informacija.
 
@@ -450,7 +460,9 @@ KETVIRTASIS SKIRSNIS
 
 6. DAEI apskaitos vienetų sistemos valdytoja yra Energetikos ministerijos įgaliota institucija, įstaiga ar įmonė.
 
-7. DAEI apskaitos vienetų sistemos valdytojas turi teisę pagal duomenų teikimo sutartis gauti informaciją iš Valstybinės mokesčių inspekcijos prie Lietuvos Respublikos finansų ministerijos duomenų bazių ir Muitinės departamento prie Lietuvos Respublikos finansų ministerijos Integruotoje muitinės informacinėje sistemoje registruotus duomenis, susijusius su degalų vežimu, tiekimu vidaus rinkai ir prievolės mokėti akcizus atsiradimu.
+7. DAEI apskaitos vienetų sistemos valdytojas turi teisę pagal duomenų teikimo sutartis gauti informaciją iš Valstybinės mokesčių inspekcijos prie Lietuvos Respublikos finansų ministerijos duomenų bazių, Muitinės departamento prie Lietuvos Respublikos finansų ministerijos Integruotoje muitinės informacinėje sistemoje registruotus duomenis, susijusius su degalų vežimu, tiekimu vidaus rinkai ir prievolės mokėti akcizus atsiradimu, ir duomenis iš elektros energijos skirstomųjų tinklų operatorių apie elektros energiją, patiektą į transporto priemones per viešąsias elektromobilių įkrovimo prieigas.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1372](../../pakeitimai/2022/XIV-1372.md), 2022-06-30, paskelbta TAR 2022-07-07, i. k. 2022-14928
 
 8. DAEI apskaitos vienetų sistemoje esanti informacija nėra vieša. DAEI apskaitos vienetų sistemoje esanti informacija gali būti neatlygintinai teikiama šio įstatymo 19 straipsnyje nustatytoms priežiūrą vykdančioms institucijoms, Energetikos ministerijai ir kitoms institucijoms, kai ši informacija yra reikalinga įstatymuose ar kituose teisės aktuose nustatytoms institucijų pareigoms vykdyti ar DAEI apskaitos vienetų sistemos dalyviui, kai jam teikiama informacija yra tiesiogiai susijusi su jo paties vykdoma veikla.
 
@@ -640,6 +652,10 @@ Straipsnio dalies pakeitimai:
 1. Viešųjų elektromobilių įkrovimo prieigų operatoriai turi sudaryti sąlygas elektromobilį įkrauti neturint tiesioginės sutarties su elektros energijos tiekėju ir (ar) elektromobilių įkrovimo prieigos operatoriumi, sudarant galimybę už elektromobilio įkrovimo paslaugą atsiskaityti vietoje, neturint išankstinių specialių identifikacinių kortelių ar kitų priemonių.
 
 2. Viešųjų, pusiau viešųjų ir privačių elektromobilių įkrovimo prieigų operatoriai turi teisę sudaryti elektros tiekimo įkrovimo prieigai sutartis su bet kuriuo pasirinktu nepriklausomu elektros energijos tiekėju, elektros energijos gamintoju pagal dvišales elektros energijos pirkimo–pardavimo sutartis arba su atsinaujinančių išteklių energijos bendrijomis Elektros energetikos įstatymo nustatyta tvarka.
+
+21. Elektros energija iš atsinaujinančių energijos išteklių, patiekta į transporto priemones per viešųjų elektromobilių įkrovimo prieigų operatorių valdomas įkrovimo prieigas, energetikos ministro nustatyta tvarka įskaičiuojama į atsinaujinančių energijos išteklių dalies transporto sektoriuje tikslą, užtikrinant, kad į suvartotą energiją iš atsinaujinančių energijos išteklių būtų atsižvelgiama tik vieną kartą.
+Papildyta straipsnio dalimi:
+[Nr. XIV-1372](../../pakeitimai/2022/XIV-1372.md), 2022-06-30, paskelbta TAR 2022-07-07, i. k. 2022-14928
 
 3. Viešųjų, pusiau viešųjų ir privačių elektromobilių įkrovimo prieigų operatoriai turi užtikrinti, kad jų valdomos elektromobilių įkrovimo prieigos būtų tinkamai įrengtos ir prižiūrimos visą jų eksploatavimo laikotarpį, vadovaujantis elektros įrenginių įrengimo, eksploatavimo techninę saugą, elektromagnetinį suderinamumą, elektrotechnikos gaminių saugą reglamentuojančiais teisės aktais, ir nekeltų grėsmės prieigų naudotojams ir (ar) jų transporto priemonėms.
 
@@ -918,5 +934,3 @@ Lietuvos Respublikos alternatyviųjų degalų įstatymo Nr. XIV-196 2, 15, 18 ir
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1825](../../pakeitimai/2023/XIV-1825.md), 2023-03-23, paskelbta TAR 2023-03-29, i. k. 2023-05496
 Lietuvos Respublikos alternatyviųjų degalų įstatymo Nr. XIV-196 6, 23 ir 35 straipsnių pakeitimo įstatymas
-
-part_0ee8a118bece4263944b7ecf49392568_end
