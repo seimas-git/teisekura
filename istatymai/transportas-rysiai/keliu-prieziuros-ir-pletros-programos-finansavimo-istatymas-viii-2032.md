@@ -32,7 +32,9 @@ Straipsnio dalies pakeitimai:
 
 4. Stacionarioji Kelių eismo taisyklių pažeidimų fiksavimo įranga – tam tikrose vietose nejudamai įtvirtinta įranga (greičio matuokliai, vaizdo kameros su duomenų perdavimo įranga ir kt.), skirta Kelių eismo taisyklių pažeidimams fiksuoti.
 
-5. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos kelių transporto kodekse, Lietuvos Respublikos kelių įstatyme (toliau – Kelių įstatymas), Lietuvos Respublikos saugaus eismo automobilių keliais įstatyme (toliau – Saugaus eismo automobilių keliais įstatymas) ir Lietuvos Respublikos žemės ūkio, maisto ūkio ir kaimo plėtros įstatyme.
+5. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžiamos Lietuvos Respublikos kelių transporto kodekse, Lietuvos Respublikos kelių įstatyme, Lietuvos Respublikos saugaus eismo automobilių keliais įstatyme, Lietuvos Respublikos žemės ūkio, maisto ūkio, kaimo plėtros įstatyme, Lietuvos Respublikos alternatyviųjų degalų įstatyme.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1704](../../pakeitimai/2022/XIV-1704.md), 2022-12-20, paskelbta TAR 2022-12-29, i. k. 2022-27296
 
 3 straipsnis. Neteko galios nuo 2022-01-01.
 Straipsnio pakeitimai:
@@ -90,7 +92,11 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2242](../../pakeitimai/2019/XIII-2242.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10367
 
-9) vietinio (miesto ir priemiestinio) reguliaraus susisiekimo maršrutais (nurodytais leidimuose) važiuojančiomis keleivinėmis transporto priemonėmis ar jų junginiais.
+9) vietinio (miesto ir priemiestinio) reguliaraus susisiekimo maršrutais (nurodytais leidimuose) važiuojančiomis keleivinėmis transporto priemonėmis ar jų junginiais;
+
+10) grynaisiais elektromobiliais ir vandenilio dujomis varomais automobiliais.
+Papildyta straipsnio punktu:
+[Nr. XIV-1704](../../pakeitimai/2022/XIV-1704.md), 2022-12-20, paskelbta TAR 2022-12-29, i. k. 2022-27296
 
 7 straipsnis. Mokestis už naudojimąsi keliais važiuojant didžiagabaritėmis ir (ar) sunkiasvorėmis transporto priemonėmis
 
@@ -363,8 +369,6 @@ Priedo pakeitimai:
 [Nr. XII-1310](../../pakeitimai/2014/XII-1310.md), 2014-11-06, paskelbta TAR 2014-11-18, i. k. 2014-17042
 [Nr. XII-2347](../../pakeitimai/2016/XII-2315.md), 2016-05-12, paskelbta TAR 2016-05-24, i. k. 2016-13914
 
-part_00399d8819344d679ac3ed4162be44bb_end
-
 Lietuvos Respublikos
 kelių priežiūros ir
 plėtros programos
@@ -445,8 +449,6 @@ KELIŲ NAUDOTOJO MOKESČIO RIBINIAI TARIFAI
 *** Specialiosios paskirties transporto priemonės – transporto priemonės ar jų junginiai, kurių sąrašą, įgyvendindama Europos Sąjungos teisės aktus, nustatančius motorinių transporto priemonių ir jų priekabų ir tokioms transporto priemonėms skirtų sistemų, sudedamųjų dalių ir atskirų techninių mazgų patvirtinimo pagrindus, tvirtina Lietuvos Respublikos susisiekimo ministerija arba jos įgaliota institucija.
 Priedo pakeitimai:
 [Nr. XII-1310](../../pakeitimai/2014/XII-1310.md), 2014-11-06, paskelbta TAR 2014-11-18, i. k. 2014-17042
-
-part_1e19b874a13b492cb4668d57f3a7cd62_end
 
 Lietuvos Respublikos
 kelių priežiūros ir
@@ -692,8 +694,6 @@ Punkto pakeitimai:
 Priedo pakeitimai:
 [Nr. XII-1310](../../pakeitimai/2014/XII-1310.md), 2014-11-06, paskelbta TAR 2014-11-18, i. k. 2014-17042
 
-part_3a804eb8080b413fb24350b538e2f327_end
-
 Lietuvos Respublikos
 kelių priežiūros ir plėtros
 programos finansavimo
@@ -789,8 +789,6 @@ Punkto pakeitimai:
 
 5.2. važiuojamojoje kelio dalyje, kai asfalto danga paklota mažiau kaip prieš 5 metus.
 
-part_13500aa429c2408e89328812418bd17d_end
-
 Lietuvos Respublikos
 kelių priežiūros ir plėtros
 programos finansavimo
@@ -804,8 +802,6 @@ Punkto pakeitimai:
 [Nr. XII-2347](../../pakeitimai/2016/XII-2315.md), 2016-05-12, paskelbta TAR 2016-05-24, i. k. 2016-13914
 
 2. 1999 m. birželio 17 d. Europos Parlamento ir Tarybos direktyva 1999/62/EB dėl sunkiasvorių krovininių transporto priemonių apmokestinimo už naudojimąsi tam tikra infrastruktūra (OL 2004 m. specialusis leidimas, 7 skyrius, 4 tomas, p. 372) su paskutiniais pakeitimais, padarytais 2011 m. rugsėjo 27 d. Europos Parlamento ir Tarybos direktyva 2011/76/EB (OL 2011 L 269, p. 1).
-
-part_ce02f3a5172f4814bcc7f54fcd934107_end
 
 Pakeitimai:
 1.
@@ -1030,3 +1026,8 @@ Lietuvos Respublikos kelių priežiūros ir plėtros programos finansavimo įsta
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1702](../../pakeitimai/2022/XIV-1702.md), 2022-12-20, paskelbta TAR 2022-12-29, i. k. 2022-27285
 Lietuvos Respublikos kelių priežiūros ir plėtros programos finansavimo įstatymo Nr. VIII-2032 2, 6, 9 straipsnių ir 2, 5 priedų pakeitimo įstatymo Nr. XIII-3420 pakeitimo įstatymas
+
+17.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1704](../../pakeitimai/2022/XIV-1704.md), 2022-12-20, paskelbta TAR 2022-12-29, i. k. 2022-27296
+Lietuvos Respublikos kelių priežiūros ir plėtros programos finansavimo įstatymo Nr. VIII-2032 2 ir 6 straipsnių pakeitimo įstatymas
