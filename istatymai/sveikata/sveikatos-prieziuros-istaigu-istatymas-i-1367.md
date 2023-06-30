@@ -1105,7 +1105,9 @@ Straipsnio dalies pakeitimai:
 
 5) šeimos gydytojų kabinetai;
 
-6) greitosios medicinos pagalbos stotys ar skyriai;
+6) neteko galios nuo 2023-07-01;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1112](../../pakeitimai/2022/XIV-793--2022-09-01.md), 2022-05-19, paskelbta TAR 2022-06-01, i. k. 2022-11873
 
 7) palaikomojo gydymo ir slaugos ligoninės;
 
@@ -1120,6 +1122,10 @@ Straipsnio dalies pakeitimai:
 2) kraujo donorystės įstaigos;
 
 3) specializuotos ligoninės, medicininės reabilitacijos ir sanatorinio gydymo įstaigos;
+
+4) Greitosios medicinos pagalbos tarnyba.
+Papildyta straipsnio punktu:
+[Nr. XIV-1112](../../pakeitimai/2022/XIV-793--2022-09-01.md), 2022-05-19, paskelbta TAR 2022-06-01, i. k. 2022-11873
 
 Straipsnio dalies pakeitimai:
 [Nr. XIV-455](../../pakeitimai/2021/XIV-455.md), 2021-06-29, paskelbta TAR 2021-07-08, i. k. 2021-15473
