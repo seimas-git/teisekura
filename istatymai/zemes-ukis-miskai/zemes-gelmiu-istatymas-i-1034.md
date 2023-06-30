@@ -595,9 +595,13 @@ X ir Y – svertinės reikšmės, kurių dydis negali skirtis daugiau kaip 3 kar
 
 23 straipsnis. Mažasis karjeras
 
-1. Savivaldybės administracija gali įrengti po vieną iki 1 hektaro ploto ir iki 3 metrų gylio smėlio ar žvyro mažąjį karjerą, o žemės savininkas – iki 0,5 hektaro ploto ir iki 3 metrų gylio smėlio ar žvyro mažąjį karjerą, kuris užimtų ne daugiau negu 1 proc. žemės savininko ar kito naudotojo savivaldybės teritorijoje turimos žemės ploto. Valstybinio parko žemės ūkio funkcinio prioriteto zonoje galima įrengti iki 0,2 hektaro ploto ir iki 3 metrų gylio smėlio ar žvyro mažąjį karjerą.
+1. Savivaldybės administracija gali įrengti po vieną iki 1 hektaro ploto ir iki 3 metrų gylio smėlio ar žvyro mažąjį karjerą, o žemės savininkas – iki 0,5 hektaro ploto ir iki 3 metrų gylio smėlio ar žvyro mažąjį karjerą, kuris užimtų ne daugiau negu 1 proc. žemės savininko ar kito naudotojo savivaldybės teritorijoje turimos žemės ploto. Valstybinio parko žemės ūkio funkcinio prioriteto zonoje galima įrengti iki 0,2 hektaro ploto ir iki 3 metrų gylio smėlio ar žvyro mažąjį karjerą. Miškų urėdija gali įrengti iki 0,5 hektaro ploto ir iki 3 metrų gylio smėlio ar žvyro mažąjį karjerą miškų urėdijos regioninio padalinio girininkijos teritorijoje (išskyrus saugomas teritorijas).
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1955](../../pakeitimai/2023/XIV-1955.md), 2023-05-11, paskelbta TAR 2023-05-23, i. k. 2023-09699
 
-2. Smėlio ar žvyro ištekliai, išgauti mažajame karjere, naudojami savivaldybės funkcijoms atlikti ir aplinkos ministro nustatyta tvarka asmeninėms žemės savininko reikmėms.
+2. Smėlio ar žvyro ištekliai, išgauti mažajame karjere, naudojami savivaldybės funkcijoms atlikti ir aplinkos ministro nustatyta tvarka asmeninėms žemės savininko reikmėms. Miškų urėdijos įrengtame mažajame karjere išgauti smėlio ar žvyro ištekliai naudojami miškų urėdijos ūkio reikmėms – valstybinėms funkcijoms, nustatytoms Miškų įstatymo 5 straipsnio 5 dalyje, atlikti.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1955](../../pakeitimai/2023/XIV-1955.md), 2023-05-11, paskelbta TAR 2023-05-23, i. k. 2023-09699
 
 3. Mažųjų karjerų įrengimo ir naudojimo tvarką nustato aplinkos ministras.
 
@@ -773,8 +777,6 @@ Lietuvos Respublikos
 3. 2011 m. gruodžio 13 d. Europos Parlamento ir Tarybos direktyva 2011/92/ES dėl tam tikrų valstybės ir privačių projektų poveikio aplinkai vertinimo (OL 2012 L 26, p. 1) su paskutiniais pakeitimais, padarytais 2014 m. balandžio 16 d. Europos Parlamento ir Tarybos direktyva 2014/52/ES, kuria iš dalies keičiama Direktyva 2011/92/ES dėl tam tikrų valstybės ir privačių projektų poveikio aplinkai vertinimo (OL 2014 L 124, p. 1).
 
 4. 2013 m. birželio 12 d. Europos Parlamento ir Tarybos direktyva 2013/30/ES dėl naftos ir dujų operacijų jūroje saugos, kuria iš dalies keičiama Direktyva 2004/35/EB (OL 2013 L 178, p. 66).
-
-part_a653b0f128e042fb88eb86dc1fe16513_end
 
 Pakeitimai:
 
