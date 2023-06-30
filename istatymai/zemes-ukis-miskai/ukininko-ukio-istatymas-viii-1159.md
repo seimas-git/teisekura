@@ -206,7 +206,9 @@ Straipsnio dalies pakeitimai:
 
 11 straipsnis. Ūkininko sodybos statybos sąlygos
 
-1. Nerengiant detaliųjų planų žemės ūkio paskirties žemėje ūkininkas gali statyti vieną ūkininko sodybą, išskyrus miestams po 1995 m. birželio 1 d. nustatyta tvarka priskirtose teritorijose. Ūkininko sodyba ar pagalbinio ūkio ir kitos paskirties (fermų, ūkio, šiltnamių, kaimo turizmo) pastatai statomi nuosavybės teise priklausančiame žemės ūkio paskirties žemės sklype, ne mažesniame kaip 0,5 hektaro.
+1. Neurbanizuotoje ir neurbanizuojamoje teritorijoje (išskyrus miestams po 1995 m. birželio 1 d. nustatyta tvarka priskirtas teritorijas) esančioje žemės ūkio paskirties žemėje ūkininkas, kuris pastaruosius 3 metus yra deklaravęs pajamas iš žemės ūkio veiklos, gali statyti vieną ūkininko sodybą (vieną gyvenamosios paskirties pastatą su pagalbinio ūkio paskirties pastatais). Reikalavimas pastaruosius 3 metus deklaruoti pajamas iš žemės ūkio veiklos netaikomas kitos paskirties pastatų, reikalingų ūkininko veiklai vykdyti, statybai. Ūkininko sodyba (gyvenamosios paskirties pastatas su pagalbinio ūkio paskirties pastatais) statoma nuosavybės teise priklausančiame žemės ūkio paskirties žemės sklype, ne mažesniame kaip 2 hektarai, išskyrus atvejus, kai kituose įstatymuose, teritorijų planavimo dokumentuose nustatyta kitaip. Kitos paskirties pastatai, reikalingi ūkininko veiklai vykdyti, gali būti statomi ir nuosavybės teise priklausančiame žemės ūkio paskirties žemės sklype, ne mažesniame kaip 0,5 hektaro, išskyrus atvejus, kai kituose įstatymuose, teritorijų planavimo dokumentuose nustatyta kitaip. Saugomose teritorijose ūkininko sodybos pastatų statyba turi būti numatyta saugomų teritorijų specialiojo teritorijų planavimo dokumentais nustatytose vietose. Kai žemės ūkio paskirties žemės sklypo dalis yra Europos ekologinio tinklo „Natura 2000“ teritorijoje, nepatenkančioje į nacionalinę saugomą teritoriją, ūkininko sodybos pastatų statyba galima ne mažesnėje kaip 2 ha jo dalyje, esančioje už šios Europos ekologinio tinklo „Natura 2000“ teritorijos ribų.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1796](../../pakeitimai/2023/XIV-1796.md), 2023-03-16, paskelbta TAR 2023-03-17, i. k. 2023-04815
 
 2. Leidimas statyti ūkininko sodybą išduodamas vadovaujantis Lietuvos Respublikos statybos įstatymu.
 
@@ -268,3 +270,8 @@ Lietuvos Respublikos ūkininko ūkio įstatymo Nr. VIII-1159 6, 8 ir 9 straipsni
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3205](../../pakeitimai/2020/XIII-3205.md), 2020-06-29, paskelbta TAR 2020-07-09, i. k. 2020-15398
 Lietuvos Respublikos ūkininko ūkio įstatymo Nr. VIII-1159 7, 8 ir 8-1 straipsnių pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1796](../../pakeitimai/2023/XIV-1796.md), 2023-03-16, paskelbta TAR 2023-03-17, i. k. 2023-04815
+Lietuvos Respublikos ūkininko ūkio įstatymo Nr. VIII-1159 11 straipsnio pakeitimo įstatymas
