@@ -43,7 +43,9 @@ Straipsnio pakeitimai:
 
 3. Farmacinė veikla – juridinių ir (ar) fizinių asmenų vykdoma sveikatinimo veikla, kurią reglamentuoja Lietuvos Respublikos farmacijos įstatymas.
 
-4. Greitosios medicinos pagalbos paslaugos – greitosios medicinos pagalbos įstaigų teikiamos asmens sveikatos priežiūros paslaugos, siekiant laiku suteikti pacientui reikalingą medicinos pagalbą jo buvimo vietoje ir prireikus transportuoti sergantį ar sužeistą pacientą į asmens sveikatos priežiūros įstaigą. Greitosios medicinos pagalbos paslaugos laikomos paslaugomis, skirtomis gyvybei gelbėti ir išsaugoti.
+4. Greitosios medicinos pagalbos paslaugos – Greitosios medicinos pagalbos tarnybos teikiamos asmens sveikatos priežiūros paslaugos, siekiant laiku suteikti pacientui reikalingą medicinos pagalbą jo buvimo vietoje ir prireikus transportuoti sergantį ar sužeistą pacientą į asmens sveikatos priežiūros įstaigą. Greitosios medicinos pagalbos paslaugos laikomos paslaugomis, skirtomis gyvybei gelbėti ir išsaugoti.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1113](../../pakeitimai/2022/XIV-1113.md), 2022-05-19, paskelbta TAR 2022-06-01, i. k. 2022-11874
 
 5. Lietuvos nacionalinė sveikatos sistema – valstybės sveikatos reikalų, institucijų, sveikatinimo veiklos ir jos išteklių tvarkymo sistema.
 
@@ -549,6 +551,17 @@ Straipsnio punkto pakeitimai:
 2. Būtinosios medicinos pagalbos mastą ir teikimo tvarką nustato Sveikatos apsaugos ministerija.
 
 3. Gelbstint asmenų, kuriems dėl nelaimingo atsitikimo, avarijų, ekologinių ir gaivalinių nelaimių arba dėl ūmaus susirgimo yra būtina medicinos pagalba, gyvybę, pirmąją medicinos pagalbą privalo nedelsiant suteikti sveikatos priežiūros, farmacijos specialistai bei kiti asmenys, buvę kartu su nukentėjusiaisiais ar ligoniais nelaimingų atsitikimų ar gyvybei pavojingo ūmaus susirgimo vietose. Sveikatos priežiūros, farmacijos specialistų bei kitų asmenų, privalančių suteikti pirmąją medicinos pagalbą, sąrašą ir kompetenciją nustato Sveikatos apsaugos ministerija.
+
+191 straipsnis. Greitosios medicinos pagalbos paslaugų teikimo organizavimas
+
+1. Greitosios medicinos pagalbos paslaugas Lietuvoje teikia viena Greitosios medicinos pagalbos tarnyba (toliau – GMP tarnyba).  GMP tarnyba yra viešoji įstaiga, kurios savininkė yra valstybė (Sveikatos apsaugos ministerija įgyvendina valstybės, kaip viešosios įstaigos savininkės, teises ir pareigas). GMP tarnybos buveinės adresą nustato sveikatos apsaugos ministras.
+
+2. GMP tarnyba greitosios medicinos pagalbos paslaugas teikia per teritorinius padalinius (toliau – GMP teritoriniai padaliniai). GMP teritorinių padalinių skaičių, GMP teritorinių padalinių aptarnaujamas teritorijas Lietuvoje ir greitosios medicinos pagalbos paslaugas teikiančių brigadų skaičių aptarnaujamose teritorijose nustato sveikatos apsaugos ministras.
+
+3. Greitosios medicinos pagalbos paslaugų teikimo reikalavimus ir tvarką nustato sveikatos apsaugos ministras.
+
+Papildyta straipsniu:
+[Nr. XIV-1113](../../pakeitimai/2022/XIV-1113.md), 2022-05-19, paskelbta TAR 2022-06-01, i. k. 2022-11874
 
 20 straipsnis. Sveikatos priežiūros technologijų taikymo ypatumai
 
