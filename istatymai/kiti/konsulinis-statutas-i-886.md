@@ -284,13 +284,14 @@ Papildyta straipsniu:
 ANTRASIS SKIRSNIS
 KITOS KONSULINĖS FUNKCIJOS
 
-23 straipsnis. Vizų ir joms prilyginamų dokumentų išdavimas
+23 straipsnis. Šengeno vizų ir joms prilyginamų dokumentų išdavimas
 
-1. Konsulinis pareigūnas arba įgaliotas darbuotojas priima prašymus išduoti vizas ar joms prilyginamus dokumentus. Konsulinis pareigūnas teisės aktų nustatytomis sąlygomis ir tvarka prašymus nagrinėja ir priima sprendimus dėl jų.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-2058](../../pakeitimai/2019/XIII-2058.md), 2019-04-11, paskelbta TAR 2019-04-19, i. k. 2019-06501
+1. Konsulinis pareigūnas arba įgaliotas darbuotojas priima prašymus išduoti Šengeno vizas ar joms prilyginamus dokumentus. Konsulinis pareigūnas teisės aktų nustatytomis sąlygomis ir tvarka prašymus nagrinėja ir priima sprendimus dėl jų.
 
-2. Konsulinis pareigūnas yra atsakingas už vizų ar joms prilyginamų dokumentų išdavimo teisėtumą, o jo sprendimas atsisakyti išduoti vizą ar jai prilyginamą dokumentą negali būti skundžiamas administracine tvarka.
+2. Konsulinis pareigūnas yra atsakingas už Šengeno vizų ar joms prilyginamų dokumentų išdavimo teisėtumą, o jo sprendimas atsisakyti išduoti Šengeno vizą ar jai prilyginamą dokumentą negali būti skundžiamas administracine tvarka.
+
+Straipsnio pakeitimai:
+[Nr. XIV-1290](../../pakeitimai/2022/XIV-1290.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15440
 
 24 straipsnis. Neteko galios nuo 2012-12-29
 Straipsnio naikinimas:
@@ -596,5 +597,3 @@ Lietuvos Respublikos konsulinio statuto 20 ir 25-1 straipsnių pakeitimo įstaty
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1290](../../pakeitimai/2022/XIV-1290.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15440
 Lietuvos Respublikos konsulinio statuto 23 straipsnio pakeitimo ir 26 straipsnio pripažinimo netekusiu galios įstatymas
-
-part_87dd203648d845569436e60092c9eecf_end
