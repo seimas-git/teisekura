@@ -447,10 +447,11 @@ Straipsnio dalies pakeitimai:
 
 1. Rengiant teisės akto, kuriuo numatoma reglamentuoti iki tol nereglamentuotus santykius, taip pat kuriuo iš esmės keičiamas teisinis reguliavimas, projektą, privalo būti atliekamas numatomo teisinio reguliavimo poveikio vertinimas. Šio vertinimo išsamumas turi būti proporcingas galimoms numatomo teisinio reguliavimo pasekmėms. Sprendimą dėl numatomo teisinio reguliavimo poveikio vertinimo priima teisės akto projekto rengėjas.
 
-2. Atliekant numatomo teisinio reguliavimo poveikio vertinimą, nustatomas galimas teigiamas ir neigiamas poveikis to teisinio reguliavimo sričiai, asmenims ar jų grupėms, kuriems bus taikomas numatomas teisinis reguliavimas. Atsižvelgiant į teisės akte numatomo naujo teisinio reguliavimo pobūdį, mastą, turi būti įvertinamas poveikis ekonomikai, konkurencijai, valstybės finansams, socialinei aplinkai, viešajam administravimui, teisinei sistemai, kriminogeninei situacijai, korupcijos mastui, aplinkai, administracinei naštai, regionų plėtrai, reglamentuojamoms profesijoms ir kitoms sritims.
+2. Atliekant numatomo teisinio reguliavimo poveikio vertinimą, nustatomas galimas teigiamas ir neigiamas poveikis to teisinio reguliavimo sričiai, asmenims ar jų grupėms, kuriems bus taikomas numatomas teisinis reguliavimas. Atsižvelgiant į teisės akte numatomo naujo teisinio reguliavimo pobūdį, mastą, turi būti įvertinamas poveikis ekonomikai, konkurencijai, valstybės finansams, socialinei aplinkai ir lygioms galimybėms, viešajam administravimui, teisinei sistemai, kriminogeninei situacijai, korupcijos mastui, aplinkai ir klimato kaitai, administracinei naštai, regionų plėtrai, reglamentuojamoms profesijoms ir kitoms sritims.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2220](../../pakeitimai/2019/XIII-1743--2019-07-01.md), 2019-06-13, paskelbta TAR 2019-06-25, i. k. 2019-10162
 [Nr. XIII-2986](../../pakeitimai/2020/XIII-2986.md), 2020-05-28, paskelbta TAR 2020-06-11, i. k. 2020-12791
+[Nr. XIV-1630](../../pakeitimai/2022/XIV-1630.md), 2022-12-08, paskelbta TAR 2022-12-21, i. k. 2022-26094
 
 3. Įstatymo ar kito Seimo teisės akto projekte numatomo teisinio reguliavimo poveikio vertinimo rezultatai pateikiami aiškinamajame rašte arba atskiru dokumentu. Rengiant kitus teisės aktų projektus, numatomo teisinio reguliavimo poveikio vertinimo rezultatai pateikiami Vyriausybės ar jos įgaliotos institucijos, savivaldybės tarybos ar jos įgaliotos institucijos nustatyta tvarka.
 
@@ -846,3 +847,8 @@ Dėl Lietuvos Respublikos įstatymų nuostatų, susijusių su mokesčių teisini
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1662](../../pakeitimai/2022/XIV-1662.md), 2022-12-13, paskelbta TAR 2022-12-22, i. k. 2022-26366
 Lietuvos Respublikos teisėkūros pagrindų įstatymo Nr. XI-2220 20 straipsnio pakeitimo įstatymas
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1630](../../pakeitimai/2022/XIV-1630.md), 2022-12-08, paskelbta TAR 2022-12-21, i. k. 2022-26094
+Lietuvos Respublikos teisėkūros pagrindų įstatymo Nr. XI-2220 15 straipsnio pakeitimo įstatymas
