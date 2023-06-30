@@ -1,107 +1,96 @@
 Įstatymas paskelbtas: Žin. 2008, Nr. 131-5022, i. k. 1081010ISTA00X-1771
 
-Nauja redakcija nuo 2022-01-01:
-[Nr. XIV-708](../../pakeitimai/2021/XIV-708.md), 2021-11-25, paskelbta TAR 2021-12-03, i. k. 2021-25134
+Nauja redakcija nuo 2023-07-01:
+[Nr. XIV-2015](../../pakeitimai/2023/XIV-2015.md), 2023-05-25, paskelbta TAR 2023-06-09, i. k. 2023-11594
 
 LIETUVOS RESPUBLIKOS
-TEISĖJŲ DARBO APMOKĖJIMO ĮSTATYMAS
+TEISĖJŲ ATLYGINIMŲ
+ĮSTATYMAS
 
 2008 m. lapkričio 6 d. Nr. X-1771
 Vilnius
 
 1 straipsnis. Įstatymo paskirtis
 
-Šis įstatymas nustato Lietuvos Respublikos teisėjų atlyginimų dydžius ir jų darbo apmokėjimo sąlygas.
+Šis įstatymas nustato Lietuvos Respublikos teisėjų atlyginimų dydžius ir atlyginimų mokėjimo sąlygas.
 
 2 straipsnis. Įstatymo taikymas
 
-Šiame įstatyme nustatyti atlyginimai taikomi šių teismų pirmininkams, pirmininkų pavaduotojams, skyrių pirmininkams ir teisėjams (toliau – teisėjai):
+Šiame įstatyme nustatytas atlyginimas mokamas šių teismų pirmininkams, pirmininkų pavaduotojams, skyrių pirmininkams ir teisėjams (toliau – teisėjai):
 
 1) Lietuvos Respublikos Konstitucinio Teismo;
 
 2) bendrosios kompetencijos ir specializuotų teismų: Lietuvos Aukščiausiojo Teismo, Lietuvos vyriausiojo administracinio teismo, Lietuvos apeliacinio teismo, apygardų teismų, apygardų administracinių teismų, apylinkių teismų.
 
-3 straipsnis. Teisėjų atlyginimo ir pareiginės algos bazinis dydis
+3 straipsnis. Teisėjų atlyginimas
 
-Teisėjų atlyginimams skaičiuoti taikomas Lietuvos Respublikos Seimo patvirtintas tam tikrų metų Lietuvos Respublikos valstybės politikų, teisėjų, valstybės pareigūnų, valstybės tarnautojų, valstybės ir savivaldybių biudžetinių įstaigų darbuotojų pareiginės algos (atlyginimo) bazinis dydis (toliau – bazinis dydis). Ateinančių finansinių metų bazinis dydis, atsižvelgus į praėjusių metų vidutinę metinę infliaciją (skaičiuojant nacionalinį vartotojų kainų indeksą), minimaliosios mėnesinės algos dydį ir kitų vidutinio darbo užmokesčio viešajame sektoriuje dydžiui bei kitimui poveikį turinčių veiksnių įtaką, nustatomas nacionalinėje kolektyvinėje sutartyje. Nacionalinėje kolektyvinėje sutartyje sulygtą bazinį dydį tvirtina Seimas. Jeigu nacionalinė kolektyvinė sutartis nesudaryta arba nepakeista iki einamųjų metų birželio 1 dienos, ateinančių finansinių metų bazinį dydį Lietuvos Respublikos Vyriausybės teikimu, įvertinęs šiame straipsnyje numatytas aplinkybes ir į jas atsižvelgęs, tvirtina Seimas. Tvirtinamas naujas bazinis dydis negali būti mažesnis už esamą bazinį dydį, išskyrus atvejus, kai Lietuvos Respublikos fiskalinės sutarties įgyvendinimo konstituciniame įstatyme nustatyta tvarka nustatomos ir paskelbiamos išskirtinės aplinkybės.
+1. Konstitucinio Teismo teisėjų atlyginimą sudaro:
 
-4 straipsnis. Teisėjų atlyginimas
+1) pareiginė alga;
 
-1. Konstitucinio Teismo teisėjų atlyginimas apskaičiuojamas šio įstatymo priede nustatytą atlyginimo koeficientą padauginus iš bazinio dydžio.
+2) mokėjimas už darbą poilsio ir švenčių dienomis ir pavadavimą.
 
 2. Bendrosios kompetencijos ir specializuotų teismų teisėjų atlyginimą sudaro:
 
 1) pareiginė alga;
 
-2) priedas už tarnybos Lietuvos valstybei stažą;
+2) mokėjimas už darbą ir budėjimą poilsio ir švenčių dienomis ir pavadavimą.
 
-3) mokėjimas už darbą ir budėjimą poilsio ir švenčių dienomis, pavadavimą;
+3. Konstitucinio Teismo, bendrosios kompetencijos ir specializuotų teismų teisėjų pareiginė alga apskaičiuojama šio įstatymo priede nustatytą atitinkamos pareiginės algos koeficientą padauginus iš Lietuvos Respublikos pareiginės algos (atlyginimo) bazinio dydžio nustatymo ir asignavimų darbo užmokesčiui perskaičiavimo įstatyme nustatyto pareiginės algos (atlyginimo) bazinio dydžio.
 
-4) priemoka už padidėjusį darbo krūvį.
+4. Konstitucinio Teismo, bendrosios kompetencijos ir specializuotų teismų teisėjų pareiginė alga indeksuojama Pareiginės algos (atlyginimo) bazinio dydžio nustatymo ir asignavimų darbo užmokesčiui perskaičiavimo įstatymo nustatyta tvarka.
 
-3. Bendrosios kompetencijos ir specializuotų teismų teisėjų pareiginė alga apskaičiuojama  šio įstatymo priede nustatytą pareiginės algos koeficientą padauginus iš bazinio dydžio.
+5. Duomenys apie teisėjų atlyginimą yra vieši. Šie duomenys teikiami Lietuvos Respublikos teisės gauti informaciją ir duomenų pakartotinio naudojimo įstatymo nustatyta tvarka.
 
-4. Duomenys apie teisėjų atlyginimus yra vieši. Jie teikiami Lietuvos Respublikos teisės gauti informaciją ir duomenų pakartotinio naudojimo įstatymo nustatyta tvarka.
+4 straipsnis. Mokėjimas už Konstitucinio Teismo, bendrosios kompetencijos ir specializuotų teismų teisėjų darbą poilsio ir švenčių dienomis ir pavadavimą bei bendrosios kompetencijos ir specializuotų teismų teisėjų budėjimą
 
-5 straipsnis. Priedas už tarnybos Lietuvos valstybei stažą
+1. Konstitucinio Teismo teisėjams už darbą poilsio ir švenčių dienomis mokama, kai jie atlieka Lietuvos Respublikos Konstitucinio Teismo įstatyme nustatytas funkcijas, kurių iš anksto negalima suplanuoti ir numatyti ir kurių negalima atidėti kitai darbo dienai (toliau – neatidėliotini veiksmai).
 
-1. Bendrosios kompetencijos ir specializuotų teismų teisėjams mokamas priedas už tarnybos Lietuvos valstybei stažą, nurodytą Lietuvos Respublikos valstybės tarnybos įstatymo 47 straipsnio 1 ir 2 dalyse. Tarnybos Lietuvos valstybei stažo skaičiavimo tvarką nustato Vyriausybė.
+2. Bendrosios kompetencijos ir specializuotų teismų teisėjams už darbą poilsio ir švenčių dienomis mokama, kai jie atlieka Lietuvos Respublikos baudžiamojo proceso kodekse, Lietuvos Respublikos civilinio proceso kodekse ir kituose įstatymuose nustatytus neatidėliotinus veiksmus.
 
-2. Priedą už tarnybos Lietuvos valstybei stažą sudaro vienas procentas bendrosios kompetencijos ar specializuoto teismo teisėjo pareiginės algos už kiekvienus tarnybos Lietuvos valstybei metus, tačiau šio priedo dydis neturi viršyti 30 procentų pareiginės algos.
+3. Bendrosios kompetencijos ir specializuotų teismų teisėjams už budėjimą poilsio ir švenčių dienomis mokama, kai pagal bendrosios kompetencijos ar specializuoto teismo pirmininko ar jo įgalioto bendrosios kompetencijos ar specializuoto teismo teisėjo patvirtintą bendrosios kompetencijos ar specializuoto teismo teisėjų budėjimo grafiką bendrosios kompetencijos ar specializuoto teismo teisėjas turi būti nurodytoje vietoje (bendrosios kompetencijos ar specializuotame teisme arba namuose) poilsio ir švenčių dienomis, kad prireikus galėtų atlikti neatidėliotinus veiksmus.
 
-6 straipsnis. Mokėjimas už bendrosios kompetencijos ir specializuotų teismų teisėjų darbą ir budėjimą poilsio ir švenčių dienomis bei pavadavimą
+4. Bendrosios kompetencijos ar specializuoto teismo teisėjui jo pasirinkimu už darbą ir budėjimą bendrosios kompetencijos ar specializuotame teisme poilsio ir švenčių dienomis mokamas dvigubo bendrosios kompetencijos ar specializuoto teismo teisėjo pareiginės algos dydžio atlygis arba jam artimiausią mėnesį suteikiamas dvigubos trukmės poilsio laikas, arba šis poilsio laikas pridedamas prie kasmetinių atostogų. Konstitucinio Teismo teisėjui jo pasirinkimu už darbą Konstituciniame Teisme poilsio ir švenčių dienomis mokamas dvigubo Konstitucinio Teismo teisėjo pareiginės algos dydžio atlygis arba jam artimiausią mėnesį suteikiamas dvigubos trukmės poilsio laikas, arba šis poilsio laikas pridedamas prie kasmetinių atostogų. Už suteiktą poilsio laiką Konstitucinio Teismo, bendrosios kompetencijos ar specializuoto teismo teisėjui mokamas jo pareiginės algos dydžio atlygis.
 
-1. Bendrosios kompetencijos ir specializuotų teismų teisėjams už darbą poilsio ir švenčių dienomis mokama, kai jie atlieka Lietuvos Respublikos baudžiamojo proceso kodekse, Lietuvos Respublikos civilinio proceso kodekse ir kituose įstatymuose nustatytas teisėjo funkcijas, kurių iš anksto nebuvo galima suplanuoti ir numatyti ir kurių dėl teisinių ir (ar) faktinių kliūčių negalima atlikti kitu laiku ar atidėti kitai darbo dienai (toliau – neatidėliotini veiksmai).
+5. Bendrosios kompetencijos ar specializuoto teismo teisėjui už budėjimą poilsio ir švenčių dienomis namuose mokamas 50 procentų jo pareiginės algos dydžio atlygis proporcingai budėtam laikui. Už darbą atvykus į bendrosios kompetencijos ar specializuotą teismą atlikti neatidėliotinų veiksmų poilsio ir švenčių dienomis mokama šio straipsnio 4 dalyje nustatyta tvarka.
 
-2. Bendrosios kompetencijos ir specializuotų teismų teisėjams už budėjimą poilsio ir švenčių dienomis mokama, kai pagal bendrosios kompetencijos ar specializuoto teismo pirmininko ar jo įgalioto bendrosios kompetencijos ar specializuoto teismo teisėjo patvirtintą bendrosios kompetencijos ar specializuoto teismo teisėjų budėjimo grafiką bendrosios kompetencijos ar specializuoto teismo teisėjas turi būti nurodytoje vietoje (bendrosios kompetencijos ar specializuotame teisme arba namuose) poilsio ir švenčių dienomis, kad prireikus galėtų atlikti neatidėliotinus veiksmus.
+6. Konstitucinio Teismo teisėjui už darbą poilsio ir švenčių dienomis, bendrosios kompetencijos ir specializuotų teismų teisėjams už darbą ir budėjimą poilsio ir švenčių dienomis mokama pagal darbo laiko apskaitos žiniaraščiuose žymimą laiką. Budėjimo namuose laikas į darbo laiką neįskaičiuojamas, išskyrus laiką, per kurį, atvykus į bendrosios kompetencijos ar specializuotą teismą, faktiškai atliekami neatidėliotini veiksmai.
 
-3. Už darbą ir budėjimą bendrosios kompetencijos ar specializuotame teisme poilsio ir švenčių dienomis bendrosios kompetencijos ar specializuoto teismo teisėjo pasirinkimu mokamas dvigubo bendrosios kompetencijos ar specializuoto teismo teisėjo pareiginės algos su priedu už tarnybos Lietuvos valstybei stažą dydžio atlygis arba jam artimiausią mėnesį suteikiamas dvigubos trukmės poilsio laikas, arba šis poilsio laikas pridedamas prie kasmetinių atostogų. Už suteiktą poilsio laiką bendrosios kompetencijos ar specializuoto teismo teisėjui mokamas jo pareiginės algos su priedu už tarnybos Lietuvos valstybei stažą dydžio atlygis.
+7. Kai Konstitucinio Teismo įstatymo nustatyta tvarka Konstitucinio Teismo pirmininko pareigas laikinai eina Konstitucinio Teismo pirmininko paskirtas šio teismo teisėjas, o kai Konstitucinio Teismo pirmininko ar jo paskirto eiti šias pareigas teisėjo nėra, – vyriausias pagal amžių Konstitucinio Teismo teisėjas arba Aukščiausiojo Teismo, Apeliacinio teismo ar apygardos teismo pirmininką Lietuvos Respublikos teismų įstatymo nustatyta tvarka pavaduoja didesnį šiame teisme teisėjo darbo stažą turintis skyriaus pirmininkas, jiems mokama atitinkamai Konstitucinio Teismo, Aukščiausiojo Teismo, Apeliacinio teismo ar apygardos teismo pirmininko pareiginė alga. Kai bendrosios kompetencijos ar specializuoto teismo pirmininką, pirmininko pavaduotoją ar skyriaus pirmininką Teismų įstatymo nustatyta tvarka pavaduoja didžiausią darbo stažą šiame teisme turintis bendrosios kompetencijos ar specializuoto teismo teisėjas, jam mokama atitinkamai bendrosios kompetencijos ar specializuoto teismo pirmininko, pirmininko pavaduotojo ar skyriaus pirmininko pareiginė alga.
 
-4. Už budėjimą poilsio ir švenčių dienomis namuose bendrosios kompetencijos ar specializuoto teismo teisėjui mokama 50 procentų jo pareiginės algos su priedu už tarnybos Lietuvos valstybei stažą dydžio atlygis proporcingai budėtam laikui. Už darbą atvykus į bendrosios kompetencijos ar specializuotą teismą atlikti neatidėliotinų veiksmų poilsio ir švenčių dienomis mokama šio straipsnio 3 dalyje nustatyta tvarka.
-
-5. Bendrosios kompetencijos ir specializuotų teismų teisėjams už darbą ir budėjimą poilsio ir švenčių dienomis mokama pagal darbo laiko apskaitos žiniaraščiuose pažymėtą laiką. Budėjimo namuose laikas į darbo laiką neįskaičiuojamas, išskyrus laiką, per kurį, atvykus į bendrosios kompetencijos ar specializuotą teismą, faktiškai atlikti neatidėliotini veiksmai.
-
-6. Kai Aukščiausiojo Teismo, Apeliacinio teismo ar apygardos teismo pirmininką Lietuvos Respublikos teismų įstatymo nustatyta tvarka pavaduoja didesnį šiame teisme teisėjo darbo stažą turintis skyriaus pirmininkas, apskaičiuojant jo atlyginimą taikomas atitinkamai Aukščiausiojo Teismo, Apeliacinio teismo ar apygardos teismo pirmininko pareiginės algos koeficientas. Kai bendrosios kompetencijos ar specializuoto teismo pirmininką, pirmininko pavaduotoją ar skyriaus pirmininką Teismų įstatymo nustatyta tvarka pavaduoja didžiausią darbo stažą šiame teisme turintis bendrosios kompetencijos ar specializuoto teismo teisėjas, apskaičiuojant jo atlyginimą taikomas atitinkamai bendrosios kompetencijos ar specializuoto teismo pirmininko, pirmininko pavaduotojo ar skyriaus pirmininko pareiginės algos koeficientas.
-
-7. Mokėjimo už bendrosios kompetencijos ir specializuotų teismų teisėjų darbą ir budėjimą poilsio ir švenčių dienomis bei pavadavimą tvarką nustato Teisėjų taryba.
-
-7 straipsnis. Priemoka už padidėjusį darbo krūvį
-
-1. Bendrosios kompetencijos ar specializuoto teismo teisėjui mokama ne didesnė kaip 30 procentų jo pareiginės algos dydžio priemoka už padidėjusį darbo krūvį, kai yra padidėjęs darbų mastas atliekant kito to paties bendrosios kompetencijos ar specializuoto teismo (ar tų pačių teismo rūmų) teisėjo funkcijas (kai laikinai neužimtos to paties bendrosios kompetencijos ar specializuoto teismo teisėjo pareigos bendrosios kompetencijos ar specializuotame teisme (ar tuose pačiuose teismo rūmuose) arba kai to paties bendrosios kompetencijos ar specializuoto teismo (ar tų pačių teismo rūmų) teisėjas laikinai negali eiti bendrosios kompetencijos ar specializuoto teismo teisėjo pareigų) arba kai dėl iš anksto nenumatytų priežasčių yra žymiai padidėjęs gaunamų tam tikros kategorijos bylų skaičius per mėnesį.
-
-2. Priemokų už padidėjusį darbo krūvį skyrimo ir mokėjimo bendrosios kompetencijos ir specializuotų teismų teisėjams tvarką nustato Teisėjų taryba. Bendrosios kompetencijos ir specializuotų teismų teisėjams mokamos priemokos už padidėjusį darbo krūvį dydį nustato bendrosios kompetencijos ar specializuoto teismo pirmininkas.
+8. Mokėjimo už bendrosios kompetencijos ir specializuotų teismų teisėjų darbą ir budėjimą poilsio ir švenčių dienomis ir pavadavimą tvarką nustato Teisėjų taryba.
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                          VALDAS ADAMKUS
 
 Lietuvos Respublikos
-teisėjų darbo apmokėjimo įstatymo
+teisėjų atlyginimų įstatymo
 priedas
 
-LIETUVOS RESPUBLIKOS KONSTITUCINIO TEISMO TEISĖJŲ ATLYGINIMO IR BENDROSIOS KOMPETENCIJOS IR SPECIALIZUOTŲ TEISMŲ TEISĖJŲ PAREIGINĖS ALGOS KOEFICIENTAI
+LIETUVOS RESPUBLIKOS KONSTITUCINIO TEISMO IR BENDROSIOS KOMPETENCIJOS IR SPECIALIZUOTŲ TEISMŲ TEISĖJŲ PAREIGINĖS ALGOS KOEFICIENTAI
 
 I SKYRIUS
-LIETUVOS RESPUBLIKOS KONSTITUCINIO TEISMO TEISĖJŲ ATLYGINIMO KOEFICIENTAI
+LIETUVOS RESPUBLIKOS KONSTITUCINIO TEISMO TEISĖJŲ PAREIGINĖS ALGOS KOEFICIENTAI
 
  Eil. Nr.
  Pareigybė
- Atlyginimo koeficientas
+ Pareiginės algos koeficientas (baziniais dydžiais)
 
  1.
  Konstitucinio Teismo pirmininkas (ar pirmininką pavaduojantis Konstitucinio Teismo teisėjas)
- 32,3
+ 4,9
 
  2.
  Konstitucinio Teismo teisėjas
- 29,35
+ 4,4
 
 II SKYRIUS
 BENDROSIOS KOMPETENCIJOS IR SPECIALIZUOTŲ TEISMŲ TEISĖJŲ PAREIGINĖS ALGOS KOEFICIENTAI
 
  Eil. Nr.
  Teismo pavadinimas
- Pareiginės algos koeficientas
+ Pareiginės algos koeficientas (baziniais dydžiais)
 
  pirmininko ar pirmininką pavaduojančio teisėjo  (kai nėra pirmininko pavaduotojo pareigybės)
  pirmininko pavaduotojo ar jį pavaduojančio teisėjo
@@ -110,45 +99,47 @@ BENDROSIOS KOMPETENCIJOS IR SPECIALIZUOTŲ TEISMŲ TEISĖJŲ PAREIGINĖS ALGOS K
 
  1.
  Lietuvos Aukščiausiasis Teismas
- 21,7
+ 4,9
  –
- 20,2
- 19,2
+ 4,4
+ 4,1
 
  2.
  Lietuvos vyriausiasis administracinis teismas
- 20,9
- 19,7
+ 4,7
+ 4,2
  –
- 18,7
+ 4,0
 
  3.
  Lietuvos apeliacinis teismas
- 20,2
+ 4,5
  –
- 19,2
- 18,2
+ 4,1
+ 3,8
 
  4.
  Apygardos teismas
- 19,2
+ 4,2
  –
- 18,2
- 17,2
+ 3,8
+ 3,6
 
  5.
  Apygardos administracinis teismas
- 19,2
- 18,2
+ 4,2
+ 3,8
  –
- 17,2
+ 3,6
 
  6.
  Apylinkės teismas
- 18,2
- 17,2
+ 4,1
+ 3,6
  –
- 16,2
+ 3,5
+
+_____________________“.
 
 Pakeitimai:
 
@@ -227,4 +218,7 @@ Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-708](../../pakeitimai/2021/XIV-708.md), 2021-11-25, paskelbta TAR 2021-12-03, i. k. 2021-25134
 Lietuvos Respublikos teisėjų atlyginimų įstatymo Nr. X-1771 pakeitimo įstatymas
 
-part_ad85159a6d104d78bb2e96533e31a294_end
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2015](../../pakeitimai/2023/XIV-2015.md), 2023-05-25, paskelbta TAR 2023-06-09, i. k. 2023-11594
+Lietuvos Respublikos teisėjų darbo apmokėjimo įstatymo Nr. X-1771 pakeitimo įstatymas
