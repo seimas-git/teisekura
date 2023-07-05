@@ -248,7 +248,9 @@ Straipsnio dalies numeracijos pakeitimas:
 [Nr. XII-2705](../../pakeitimai/2016/XII-2705.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26486
 [Nr. XIII-1062](../../pakeitimai/2018/XIII-1062.md), 2018-03-29, paskelbta TAR 2018-04-11, i. k. 2018-05880
 
-44. Šilumos punktas – prie šilumos įvado prijungtas pastato šildymo ir karšto vandens sistemos įrenginys, su šilumnešiu gaunamą šilumą transformuojantis pristatymui į pastato šildymo prietaisus. Daugiabučio namo šilumos punkto įrenginiai, būtini namo tinkamam eksploatavimui ir naudojimui, yra neatskiriama namo dalis ir šio namo butų ir patalpų savininkų bendroji dalinė nuosavybė, kurią draudžiama perduoti tretiesiems asmenims (kurie nėra šio namo butų ir patalpų savininkai).
+44. Šilumos punktas – prie šilumos įvado prijungtas pastato šildymo ir karšto vandens sistemos įrenginys, su šilumnešiu gaunamą šilumą transformuojantis pristatymui į pastato šildymo prietaisus. Daugiabučio namo šilumos punkto įrenginiai, būtini namo tinkamam eksploatavimui ir naudojimui, yra neatskiriama namo dalis ir šio namo butų ir patalpų savininkų bendroji dalinė nuosavybė, kurią draudžiama perduoti nuosavybės teise tretiesiems asmenims.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2111](../../pakeitimai/2023/XIV-1876.md), 2023-06-29, paskelbta TAR 2023-07-05, i. k. 2023-14002
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XII-2705](../../pakeitimai/2016/XII-2705.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26486
 [Nr. XIII-1062](../../pakeitimai/2018/XIII-1062.md), 2018-03-29, paskelbta TAR 2018-04-11, i. k. 2018-05880
@@ -317,12 +319,6 @@ Straipsnio dalies numeracijos pakeitimas:
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XII-2705](../../pakeitimai/2016/XII-2705.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26486
 [Nr. XIII-1062](../../pakeitimai/2018/XIII-1062.md), 2018-03-29, paskelbta TAR 2018-04-11, i. k. 2018-05880
-
-Straipsnio pakeitimai:
-[Nr. XI-250](../../pakeitimai/2009/XI-250.md), 2009-05-12, Žin., 2009, Nr. 61-2402 (2009-05-26)
-[Nr. XI-592](../../pakeitimai/2009/XI-592.md), 2009-12-21, Žin., 2010, Nr. 1-6 (2010-01-05)
-[Nr. XI-1608](../../pakeitimai/2011/XI-1608.md), 2011-09-29, Žin., 2011, Nr. 123-5816 (2011-10-13)
-[Nr. XII-492](../../pakeitimai/2013/XII-492.md), 2013-07-02, Žin., 2013, Nr. 78-3937 (2013-07-20)
 
 ANTRASIS SKIRSNIS
 ŠILUMOS ŪKIO VALDYMAS
@@ -1316,3 +1312,13 @@ Lietuvos Respublikos šilumos ūkio įstatymo Nr. IX-1565 1, 2, 12, 17, 20, 22, 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1298](../../pakeitimai/2022/XIV-1298.md), 2022-06-30, paskelbta TAR 2022-07-07, i. k. 2022-14926
 Lietuvos Respublikos šilumos ūkio įstatymo Nr. IX-1565 2, 20, 23, 24 ir 32 straipsnių pakeitimo įstatymas
+
+18.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1876](../../pakeitimai/2023/XIV-1876.md), 2023-04-06, paskelbta TAR 2023-04-19, i. k. 2023-07541
+Lietuvos Respublikos šilumos ūkio įstatymo Nr. IX-1565 1, 2, 3, 7, 8, 9, 10, 10-1, 12, 15, 17, 20, 22, 30, 32, 34, 35, 36, 37 straipsnių, aštuntojo ir vienuoliktojo skirsnių pavadinimų pakeitimo ir Įstatymo papildymo 8-2, 10-2, 29-1 straipsniais įstatymas
+
+19.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2111](../../pakeitimai/2023/XIV-1876.md), 2023-06-29, paskelbta TAR 2023-07-05, i. k. 2023-14002
+Lietuvos Respublikos šilumos ūkio įstatymo Nr. IX-1565 2 straipsnio pakeitimo įstatymas
