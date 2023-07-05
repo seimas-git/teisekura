@@ -25,7 +25,9 @@ Straipsnio dalies pakeitimai:
 
 2 straipsnis. Įstatymo taikymas
 
-1. Šiuo įstatymu draudžiama ūkio subjektams atlikti veiksmus, kurie riboja ar gali riboti konkurenciją, nesvarbu, kokio pobūdžio jų ūkinė veikla, išskyrus atvejus, kai šiame įstatyme ar kituose įstatymuose, skirtuose atskiroms ūkinės veiklos sritims, numatomos išimtys.
+1. Šiuo įstatymu draudžiama ūkio subjektams atlikti veiksmus, kurie riboja ar gali riboti konkurenciją, nesvarbu, kokio pobūdžio jų ūkinė veikla, išskyrus atvejus, kai šiame įstatyme ar kituose įstatymuose, skirtuose atskiroms ūkinės veiklos sritims, numatomos išimtys. Šiuo įstatymu taip pat draudžiama viešojo administravimo subjektams priimti sprendimus, ribojančius konkurenciją, išskyrus šiame įstatyme, Lietuvos Respublikos vietos savivaldos įstatyme ar kituose įstatymuose nustatytus atvejus.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2110](../../pakeitimai/2023/XIV-2110.md), 2023-06-29, paskelbta TAR 2023-07-05, i. k. 2023-14001
 
 2. Šis įstatymas taikomas ir ne Lietuvos Respublikoje registruotų ūkio subjektų veiklai, jeigu dėl šios veiklos ribojama konkurencija Lietuvos Respublikos vidaus rinkoje.
 
@@ -1776,3 +1778,8 @@ Lietuvos Respublikos konkurencijos įstatymo Nr. VIII-1099 26, 27, 32, 33, 35, 3
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2035](../../pakeitimai/2023/XIV-1596.md), 2023-06-08, paskelbta TAR 2023-06-22, i. k. 2023-12397
 Lietuvos Respublikos konkurencijos įstatymo Nr. VIII-1099 3, 8, 20, 21, 36, 54, 55, 56, 57 straipsnių, VII skyriaus pavadinimo, priedo pakeitimo ir Įstatymo papildymo 55-1 straipsniu įstatymas
+
+22.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2110](../../pakeitimai/2023/XIV-2110.md), 2023-06-29, paskelbta TAR 2023-07-05, i. k. 2023-14001
+Lietuvos Respublikos konkurencijos įstatymo Nr. VIII-1099 2 straipsnio pakeitimo įstatymas
