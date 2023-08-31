@@ -461,8 +461,6 @@ Priedo pakeitimai:
 [Nr. XIV-710](../../pakeitimai/2021/XIV-710.md), 2021-11-25, paskelbta TAR 2021-12-03, i. k. 2021-25136
 [Nr. XIV-1559](../../pakeitimai/2022/XIV-1234.md), 2022-11-24, paskelbta TAR 2022-12-08, i. k. 2022-25030
 
-part_cfa541262737476d8e95aaa2e4148e6a_end
-
 Lietuvos Respublikos
 valstybės ir savivaldybių įstaigų darbuotojų
 darbo apmokėjimo ir komisijų narių atlygio
@@ -568,8 +566,6 @@ Priedo pakeitimai:
 [Nr. XIV-710](../../pakeitimai/2021/XIV-710.md), 2021-11-25, paskelbta TAR 2021-12-03, i. k. 2021-25136
 [Nr. XIV-1559](../../pakeitimai/2022/XIV-1234.md), 2022-11-24, paskelbta TAR 2022-12-08, i. k. 2022-25030
 
-part_daecafa9795a45f39c1264feb8416f8c_end
-
 Lietuvos Respublikos
 valstybės ir savivaldybių įstaigų darbuotojų
 darbo apmokėjimo ir komisijų narių atlygio
@@ -609,8 +605,6 @@ Priedo pakeitimai:
 [Nr. XIV-710](../../pakeitimai/2021/XIV-710.md), 2021-11-25, paskelbta TAR 2021-12-03, i. k. 2021-25136
 [Nr. XIV-1559](../../pakeitimai/2022/XIV-1234.md), 2022-11-24, paskelbta TAR 2022-12-08, i. k. 2022-25030
 
-part_27a3b4f3cae14de09f1e7132b37e55d0_end
-
 Lietuvos Respublikos
 valstybės ir savivaldybių įstaigų darbuotojų
 darbo apmokėjimo ir komisijų narių atlygio
@@ -643,8 +637,6 @@ Priedo pakeitimai:
 [Nr. XIV-127](../../pakeitimai/2020/XIV-127.md), 2020-12-23, paskelbta TAR 2020-12-29, i. k. 2020-28983
 [Nr. XIV-710](../../pakeitimai/2021/XIV-710.md), 2021-11-25, paskelbta TAR 2021-12-03, i. k. 2021-25136
 [Nr. XIV-1559](../../pakeitimai/2022/XIV-1234.md), 2022-11-24, paskelbta TAR 2022-12-08, i. k. 2022-25030
-
-part_6518c64e98164cdfb326d7e3a545e711_end
 
 Lietuvos Respublikos
 valstybės ir savivaldybių įstaigų
@@ -892,9 +884,10 @@ Punkto pakeitimai:
 
 14. Jeigu mokytojo, dirbančio pagal ikimokyklinio ugdymo programą, ir meninio ugdymo mokytojų, dirbančių pagal ikimokyklinio ir (arba) priešmokyklinio ugdymo programas, veikla atitinka du ir daugiau šio priedo 13 punkte nustatytų kriterijų, jų pareiginės algos pastoviosios dalies koeficientas didinamas ne daugiau kaip 25 procentais. Pareiginės algos pastoviosios dalies koeficientų didinimo dėl veiklos sudėtingumo kriterijai, nurodyti šio priedo 13 punkte, atsižvelgiant į veiklos sudėtingumo mastą, detalizuojami biudžetinės įstaigos darbo apmokėjimo sistemoje.
 
-15. Mokytojų, dirbančių pagal ikimokyklinio ugdymo programą, išskyrus nurodytus šio priedo 16 punkte, darbo laikas per savaitę yra 36 valandos, iš jų 32 valandos per savaitę skiriamos tiesioginiam darbui su mokiniais, 4 valandos – netiesioginiam darbui su mokiniais (darbams planuoti, dokumentams, susijusiems su ugdymu, rengti, bendradarbiauti su mokytojais, tėvais (globėjais) ugdymo klausimais ir kt.).
+15. Mokytojų, dirbančių pagal ikimokyklinio ugdymo programą, išskyrus mokytojus, nurodytus šio priedo 16 punkte, darbo laikas per savaitę yra 36 valandos, iš jų 31 valanda skiriama tiesioginiam darbui su mokiniais, 5 valandos – netiesioginiam darbui su mokiniais (darbams planuoti, dokumentams, susijusiems su ugdymu, rengti, bendradarbiauti su mokytojais, tėvais (globėjais) ugdymo klausimais ir kt.).
 Punkto pakeitimai:
 [Nr. XIV-710](../../pakeitimai/2021/XIV-710.md), 2021-11-25, paskelbta TAR 2021-12-03, i. k. 2021-25136
+[Nr. XIV-1559](../../pakeitimai/2022/XIV-1234.md), 2022-11-24, paskelbta TAR 2022-12-08, i. k. 2022-25030
 
 16. Mokytojų, dirbančių pagal ikimokyklinio ugdymo programą mokyklose (ikimokyklinio ugdymo grupėse), skirtose mokiniams, dėl įgimtų ar įgytų sutrikimų turintiems didelių ar labai didelių specialiųjų ugdymosi poreikių, sanatorijų mokyklose (ikimokyklinio ugdymo grupėse), sutrikusio vystymosi kūdikių namuose, darbo laikas per savaitę yra 30 valandų, iš jų 24 valandos skiriamos tiesioginiam darbui su mokiniais, 6 valandos – netiesioginiam darbui su mokiniais (darbams planuoti, dokumentams, susijusiems su ugdymu, rengti, bendradarbiauti su mokytojais, tėvais (globėjais) ugdymo klausimais ir kt.).
 Punkto pakeitimai:
@@ -1003,9 +996,10 @@ Punkto pakeitimai:
 
 20. Jeigu mokytojo, dirbančio pagal priešmokyklinio ugdymo programą, veikla atitinka du ir daugiau šio priedo 19 punkte nustatytų kriterijų, jo pareiginės algos pastoviosios dalies koeficientas didinamas ne daugiau kaip 25 procentais. Pareiginės algos pastoviosios dalies koeficientų didinimo dėl veiklos sudėtingumo kriterijai, nurodyti šio priedo 19 punkte, atsižvelgiant į veiklos sudėtingumo apimtį, detalizuojami biudžetinės įstaigos darbo apmokėjimo sistemoje.
 
-21. Mokytojų, dirbančių pagal priešmokyklinio ugdymo programą, išskyrus nurodytus šio priedo 22 punkte, darbo laikas per savaitę yra 36 valandos, iš jų 32 valandos skiriamos tiesioginiam darbui su mokiniais, 4 valandos – netiesioginiam darbui su mokiniais (darbams planuoti, dokumentams, susijusiems su ugdymu, rengti, bendradarbiauti su mokytojais, tėvais (globėjais) ugdymo klausimais ir kt.).
+21. Mokytojų, dirbančių pagal priešmokyklinio ugdymo programą, išskyrus mokytojus, nurodytus šio priedo 22 punkte, darbo laikas per savaitę yra 36 valandos, iš jų 31 valanda skiriama tiesioginiam darbui su mokiniais, 5 valandos – netiesioginiam darbui su mokiniais (darbams planuoti, dokumentams, susijusiems su ugdymu, rengti, bendradarbiauti su mokytojais, tėvais (globėjais) ugdymo klausimais ir kt.).
 Punkto pakeitimai:
 [Nr. XIV-710](../../pakeitimai/2021/XIV-710.md), 2021-11-25, paskelbta TAR 2021-12-03, i. k. 2021-25136
+[Nr. XIV-1559](../../pakeitimai/2022/XIV-1234.md), 2022-11-24, paskelbta TAR 2022-12-08, i. k. 2022-25030
 
 22. Mokytojų, dirbančių pagal priešmokyklinio ugdymo programą mokyklose (priešmokyklinio ugdymo grupėse), skirtose mokiniams, dėl įgimtų ar įgytų sutrikimų turintiems didelių ar labai didelių specialiųjų ugdymosi poreikių, sanatorijų mokyklose (priešmokyklinio ugdymo grupėse), sutrikusio vystymosi kūdikių namuose, darbo laikas per savaitę yra 30 valandų, iš jų 24 valandos skiriamos tiesioginiam darbui su mokiniais, 6 valandos – netiesioginiam darbui su mokiniais (darbams planuoti, dokumentams, susijusiems su ugdymu, rengti, bendradarbiauti su mokytojais, tėvais (globėjais, rūpintojais) ugdymo klausimais ir kt.).
 Punkto pakeitimai:
@@ -1703,5 +1697,3 @@ Lietuvos Respublikos valstybės ir savivaldybių įstaigų darbuotojų darbo apm
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1559](../../pakeitimai/2022/XIV-1234.md), 2022-11-24, paskelbta TAR 2022-12-08, i. k. 2022-25030
 Lietuvos Respublikos valstybės ir savivaldybių įstaigų darbuotojų darbo apmokėjimo ir komisijų narių atlygio už darbą įstatymo Nr. XIII-198 10, 11, 14 straipsnių ir 1, 2, 3, 4, 5 priedų pakeitimo įstatymas
-
-part_db801440f7984293b3909b73906cca0d_end
