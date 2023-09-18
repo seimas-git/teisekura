@@ -1387,3 +1387,8 @@ Lietuvos Respublikos piniginės socialinės paramos nepasiturintiems gyventojams
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1844](../../pakeitimai/2023/XIV-1844.md), 2023-03-28, paskelbta TAR 2023-03-30, i. k. 2023-05744
 Lietuvos Respublikos piniginės socialinės paramos nepasiturintiems gyventojams įstatymo Nr. IX-1675 21 ir 27 straipsnių pakeitimo įstatymas
+
+32.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2153](../../pakeitimai/2023/XIV-2153.md), 2023-09-12, paskelbta TAR 2023-09-18, i. k. 2023-18278
+Lietuvos Respublikos piniginės socialinės paramos nepasiturintiems gyventojams įstatymo Nr. IX-1675 3, 6, 7, 9, 10, 11, 15, 17, 21 ir 23 straipsnių pakeitimo įstatymo Nr. XIII-2883 11 straipsnio pakeitimo įstatymas
