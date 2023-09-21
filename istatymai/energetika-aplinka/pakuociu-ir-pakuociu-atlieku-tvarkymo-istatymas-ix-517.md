@@ -290,7 +290,9 @@ Straipsnio punkto pakeitimai:
 
 2. Be šio straipsnio 1 dalyje nustatytų pareigų, pakuotes ir supakuotus gaminius Lietuvos Respublikos vidaus rinkai tiekiantys gamintojai ir importuotojai privalo imtis visų priemonių, kad tuščios prekinės, grupinės, transporto pakuotės ir šių pakuočių atliekos būtų tvarkomos vadovaujantis šio įstatymo 3 straipsnyje nustatytais prioritetais.
 
-3. Gamintojai ir importuotojai privalo Mokesčio už aplinkos teršimą įstatymo nustatyta tvarka mokėti mokestį už aplinkos teršimą pakuočių atliekomis, jeigu nevykdo Vyriausybės ar jos įgaliotos institucijos nustatytų pakuočių atliekų tvarkymo užduočių.
+3. Gamintojai ir importuotojai Lietuvos Respublikos mokesčio už aplinkos teršimą įstatymo nustatyta tvarka moka mokestį už aplinkos teršimą pakuočių atliekomis.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2176](../../pakeitimai/2023/XIV-2176.md), 2023-09-21, paskelbta TAR 2023-10-03, i. k. 2023-19351
 
 4. Siekdami įvykdyti šio straipsnio 1 dalies 2 punkte nustatytą pareigą, gamintojai ir importuotojai gali diegti savivaldybės organizuojamą komunalinių atliekų tvarkymo sistemą papildančias pakuočių atliekų surinkimo sistemas.
 
@@ -980,3 +982,8 @@ Lietuvos Respublikos pakuočių ir pakuočių atliekų tvarkymo įstatymo Nr. IX
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1563](../../pakeitimai/2022/XIV-1563.md), 2022-11-24, paskelbta TAR 2022-12-02, i. k. 2022-24643
 Lietuvos Respublikos pakuočių ir pakuočių atliekų tvarkymo įstatymo Nr. IX-517 8-2 straipsnio pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2176](../../pakeitimai/2023/XIV-2176.md), 2023-09-21, paskelbta TAR 2023-10-03, i. k. 2023-19351
+Lietuvos Respublikos pakuočių ir pakuočių atliekų tvarkymo įstatymo Nr. IX-517 7 straipsnio pakeitimo įstatymas
