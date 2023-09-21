@@ -188,7 +188,7 @@ Straipsnio dalies pakeitimai:
 
 3. Mokesčio mokėtojai, kurie patys išveža iš Lietuvos Respublikos teritorijos gaminius ir (ar) pripildytas pakuotes arba kurių gaminius ir (ar) pripildytas pakuotes iš Lietuvos Respublikos teritorijos išveža tretieji asmenys, yra atleidžiami nuo mokesčio už aplinkos teršimą gaminių ir (ar) pakuočių atliekomis už tokį gaminių ir (ar) pripildytų pakuočių kiekį, koks buvo išvežtas iš Lietuvos Respublikos teritorijos per mokestinį laikotarpį, Vyriausybės ar jos įgaliotų institucijų nustatyta tvarka pateikus dokumentus, patvirtinančius išvežtą iš Lietuvos Respublikos teritorijos gaminių ir (ar) pripildytų pakuočių kiekį.
 
-4. Mokesčio mokėtojai atleidžiami nuo mokesčio už aplinkos teršimą gaminių ir (ar) pakuočių atliekomis už tą gaminių ir (ar) pripildytų pakuočių kiekį, kuris proporcingas įvykdytos gaminių ir (ar) pakuočių atliekų naudojimo ir (ar) perdirbimo užduoties daliai. Norėdami pasinaudoti šia mokesčio lengvata, mokesčio mokėtojai Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka turi turėti dokumentus, patvirtinančius gaminių ir (ar) pakuočių atliekų naudojimo ir (ar) perdirbimo užduoties įvykdymą.
+4. Mokesčio mokėtojai atleidžiami nuo mokesčio už aplinkos teršimą gaminių ir (ar) pakuočių atliekomis už tą gaminių ir (ar) pripildytų pakuočių, išskyrus kombinuotas, plastikines ir polietileno tereftalato (toliau – PET) pakuotes, kiekį, kuris proporcingas įvykdytos gaminių ir (ar) pakuočių atliekų naudojimo ir (ar) perdirbimo užduoties daliai. Mokesčio mokėtojai atleidžiami nuo mokesčio už aplinkos teršimą kombinuotų, plastikinių, PET pakuočių atliekomis už tą pripildytų kombinuotų, plastikinių, PET pakuočių kiekį, kuris buvo perdirbtas. Norėdami pasinaudoti šia mokesčio lengvata, mokesčio mokėtojai Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka turi turėti dokumentus, patvirtinančius gaminių ir (ar) pakuočių atliekų naudojimo ir (ar) perdirbimo užduoties įvykdymą, kombinuotų, plastikinių, PET pakuočių atliekų perdirbimą.
 
 5. Mokesčio mokėtojai, turintys dokumentus, įrodančius, kad buvo deginamos biodujos, atleidžiami nuo mokesčio už aplinkos teršimą iš stacionariųjų taršos šaltinių už išmetamą į aplinkos orą leidime nustatytą teršalo kiekį, susidarantį naudojant biodujas.
 
@@ -208,6 +208,7 @@ Straipsnio dalies pakeitimai:
 
 Straipsnio pakeitimai:
 [Nr. XIV-1709](../../pakeitimai/2022/XIV-876.md), 2022-12-20, paskelbta TAR 2022-12-30, i. k. 2022-27558
+[Nr. XIV-2174](../../pakeitimai/2023/XIV-2174.md), 2023-09-21, paskelbta TAR 2023-10-03, i. k. 2023-19346
 
 7 straipsnis. Mokesčio tarifų nustatymo ir jų indeksavimo tvarka
 
@@ -1097,4 +1098,9 @@ Lietuvos Respublikos mokesčio už aplinkos teršimą įstatymo Nr. VIII-1183 7 
 14.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1709](../../pakeitimai/2022/XIV-876.md), 2022-12-20, paskelbta TAR 2022-12-30, i. k. 2022-27558
+Lietuvos Respublikos mokesčio už aplinkos teršimą įstatymo Nr. VIII-1183 pakeitimo įstatymo Nr. XIII-3158 2 straipsnio pakeitimo įstatymas
+
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2174](../../pakeitimai/2023/XIV-2174.md), 2023-09-21, paskelbta TAR 2023-10-03, i. k. 2023-19346
 Lietuvos Respublikos mokesčio už aplinkos teršimą įstatymo Nr. VIII-1183 pakeitimo įstatymo Nr. XIII-3158 2 straipsnio pakeitimo įstatymas
