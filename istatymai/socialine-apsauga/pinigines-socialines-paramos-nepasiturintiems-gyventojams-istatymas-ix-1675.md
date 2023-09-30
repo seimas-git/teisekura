@@ -175,9 +175,11 @@ Piniginės socialinės paramos rūšys yra šios:
 
 Bendrai gyvenantys asmenys arba vienas gyvenantis asmuo turi teisę į socialinę pašalpą, jeigu kreipimosi dėl socialinės pašalpos metu atitinka visus šiame straipsnyje nurodytus reikalavimus:
 
-1) vidutinės pajamos, nurodytos ir apskaičiuotos pagal šio įstatymo 17 ir 18 straipsnius, tenkančios vienam iš bendrai gyvenančių asmenų arba vienam gyvenančiam asmeniui per mėnesį, yra mažesnės kaip 1,1 valstybės remiamų pajamų dydžio;
+1) bendrai gyvenančių asmenų arba vieno gyvenančio asmens nuosavybės teise turimo turto, nurodyto šio įstatymo 14 straipsnyje, vertė neviršija turto vertės normatyvo. Jeigu bendrai gyvenančių asmenų arba vieno gyvenančio asmens nuosavybės teise turimo turto, nurodyto šio įstatymo 14 straipsnyje, vertė viršija turto vertės normatyvą, nustatant teisę į socialinę pašalpą, kai kreiptasi pirmą kartą arba praėjus ne mažiau kaip 24 mėnesiams nuo paskutinio mėnesio, už kurį socialinė pašalpa buvo paskirta, šis reikalavimas 3 mėnesius netaikomas;
 
-2) kiekvienas vyresnis kaip 18 metų bendrai gyvenantis asmuo, vienas gyvenantis asmuo arba vaikas (įvaikis) nuo 16 iki 18 metų atitinka bent vieną iš šio įstatymo 8 straipsnyje nurodytų sąlygų, kurioms esant bendrai gyvenantys asmenys arba vienas gyvenantis asmuo turi teisę į piniginę socialinę paramą.
+2) vidutinės pajamos, nurodytos ir apskaičiuotos pagal šio įstatymo 17 ir 18 straipsnius, tenkančios vienam iš bendrai gyvenančių asmenų arba vienam gyvenančiam asmeniui per mėnesį, yra mažesnės kaip 1,1 valstybės remiamų pajamų dydžio;
+
+3) kiekvienas vyresnis kaip 18 metų bendrai gyvenantis asmuo, vienas gyvenantis asmuo arba vaikas (įvaikis) nuo 16 iki 18 metų atitinka bent vieną iš šio įstatymo 8 straipsnyje nurodytų sąlygų, kurioms esant bendrai gyvenantys asmenys arba vienas gyvenantis asmuo turi teisę į piniginę socialinę paramą.
 
 Straipsnio pakeitimai:
 [Nr. XIII-2883](../../pakeitimai/2018/XIII-1403.md), 2020-05-07, paskelbta TAR 2020-05-20, i. k. 2020-10665
@@ -186,9 +188,11 @@ Straipsnio pakeitimai:
 
 1. Gyvenamąją vietą būste deklaravę arba būstą nuomojantys bendrai gyvenantys asmenys arba vienas gyvenantis asmuo turi teisę į kompensacijas, jeigu kreipimosi dėl kompensacijų metu atitinka visus šiuos reikalavimus:
 
-1) kiekvienas vyresnis kaip 18 metų bendrai gyvenantis asmuo, vienas gyvenantis asmuo arba vaikas (įvaikis) nuo 16 iki 18 metų atitinka bent vieną iš šio įstatymo 8 straipsnyje nurodytų sąlygų, kurioms esant bendrai gyvenantys asmenys arba vienas gyvenantis asmuo turi teisę į piniginę socialinę paramą;
+1) bendrai gyvenančių asmenų arba vieno gyvenančio asmens nuosavybės teise turimo turto, nurodyto šio įstatymo 14 straipsnyje, vertė neviršija turto vertės normatyvo. Jeigu bendrai gyvenančių asmenų arba vieno gyvenančio asmens nuosavybės teise turimo turto, nurodyto šio įstatymo 14 straipsnyje, vertė viršija turto vertės normatyvą, nustatant teisę į kompensacijas, kai kreiptasi pirmą kartą arba praėjus ne mažiau kaip 24 mėnesiams nuo paskutinio mėnesio, už kurį kompensacijos buvo paskirtos,  šis reikalavimas 3 mėnesius netaikomas;
 
-2) įsiskolinusieji už būsto šildymą ir (ar) karštą vandenį, ir (ar) geriamąjį vandenį su energijos, kuro, vandens tiekėjais yra sudarę sutartį (sutartis) dėl dalies skolos apmokėjimo, kas mėnesį grąžinant ne daugiau kaip 20 procentų bendrai gyvenančių asmenų arba vieno gyvenančio asmens pajamų, arba teismas yra priteisęs apmokėti skolą..
+2) kiekvienas vyresnis kaip 18 metų bendrai gyvenantis asmuo, vienas gyvenantis asmuo arba vaikas (įvaikis) nuo 16 iki 18 metų atitinka bent vieną iš šio įstatymo 8 straipsnyje nurodytų sąlygų, kurioms esant bendrai gyvenantys asmenys arba vienas gyvenantis asmuo turi teisę į piniginę socialinę paramą;
+
+3) įsiskolinusieji už būsto šildymą ir (ar) karštą vandenį, ir (ar) geriamąjį vandenį su energijos, kuro, vandens tiekėjais yra sudarę sutartį (sutartis) dėl dalies skolos apmokėjimo, kas mėnesį grąžinant ne daugiau kaip 20 procentų bendrai gyvenančių asmenų arba vieno gyvenančio asmens pajamų, arba teismas yra priteisęs apmokėti skolą.
 
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2883](../../pakeitimai/2018/XIII-1403.md), 2020-05-07, paskelbta TAR 2020-05-20, i. k. 2020-10665
@@ -944,11 +948,11 @@ Straipsnio punkto pakeitimai:
 
 3. Patikrinus bendrai gyvenančių asmenų arba vieno gyvenančio asmens gyvenimo sąlygas ir surašius buities ir gyvenimo sąlygų patikrinimo aktą, savivaldybės administracijai suteikiama teisė savivaldybės tarybos nustatyta tvarka:
 
-1) skirti socialinę pašalpą, jeigu vieno iš bendrai gyvenančių asmenų arba vieno gyvenančio asmens vidutinės pajamos per mėnesį yra mažesnės kaip 1,1 valstybės remiamų pajamų dydžio, tačiau bendrai gyvenantys asmenys arba vienas gyvenantis asmuo neatitinka šio įstatymo 6 straipsnio 2 punkte nustatyto reikalavimo;
+1) skirti socialinę pašalpą, jeigu vieno iš bendrai gyvenančių asmenų arba vieno gyvenančio asmens vidutinės pajamos per mėnesį yra mažesnės kaip 1,1 valstybės remiamų pajamų dydžio, tačiau bendrai gyvenantys asmenys arba vienas gyvenantis asmuo neatitinka šio įstatymo 6 straipsnio 1 ar 3 punkte nustatytų reikalavimų;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2883](../../pakeitimai/2018/XIII-1403.md), 2020-05-07, paskelbta TAR 2020-05-20, i. k. 2020-10665
 
-2) skirti kompensacijas, jeigu išlaidos už būsto šildymą, už faktinį geriamojo vandens ir (ar) karšto vandens kiekį atitinka šio įstatymo 11 straipsnyje nustatytus kompensuojamus dydžius, tačiau bendrai gyvenantys asmenys arba vienas gyvenantis asmuo neatitinka šio įstatymo 7 straipsnio 1 dalies 1 punkte nustatyto reikalavimo;
+2) skirti kompensacijas, jeigu išlaidos už būsto šildymą, už faktinį geriamojo vandens ir (ar) karšto vandens kiekį atitinka šio įstatymo 11 straipsnyje nustatytus kompensuojamus dydžius, tačiau bendrai gyvenantys asmenys arba vienas gyvenantis asmuo neatitinka šio įstatymo 7 straipsnio 1 dalies 1 ar 2 punkte nustatytų reikalavimų;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2883](../../pakeitimai/2018/XIII-1403.md), 2020-05-07, paskelbta TAR 2020-05-20, i. k. 2020-10665
 
@@ -960,7 +964,7 @@ Straipsnio punkto pakeitimai:
 
 5) skirti socialinę pašalpą bendrai gyvenantiems asmenims atskirai, kai santuokos nutraukimo bylos nagrinėjimo metu yra ginčas;
 
-6) skirti socialinę pašalpą, jeigu vieno iš bendrai gyvenančių asmenų arba vieno gyvenančio asmens vidutinės pajamos per mėnesį yra lygios 1,1 valstybės remiamų pajamų dydžio arba bendrai gyvenančių asmenų arba vieno gyvenančio asmens vidutinės pajamos per mėnesį ne daugiau kaip 50 procentų viršija 1,1 valstybės remiamų pajamų dydžio, arba apskaičiuota socialinė pašalpa yra mažesnė už šio įstatymo 22 straipsnio 9 dalyje nustatytą dydį ir bendrai gyvenantys asmenys arba vienas gyvenantis asmuo atitinka šio įstatymo 6 straipsnio 2 punkte nustatytą reikalavimą: vienam gyvenančiam asmeniui ir dviem bendrai gyvenantiems asmenims – 25 procentų valstybės remiamų pajamų dydžio; trims ir keturiems bendrai gyvenantiems asmenims – 50 procentų valstybės remiamų pajamų dydžio; penkiems ir daugiau bendrai gyvenančių asmenų – 70 procentų valstybės remiamų pajamų dydžio;
+6) skirti socialinę pašalpą, jeigu vieno iš bendrai gyvenančių asmenų arba vieno gyvenančio asmens vidutinės pajamos per mėnesį yra lygios 1,1 valstybės remiamų pajamų dydžio arba bendrai gyvenančių asmenų arba vieno gyvenančio asmens vidutinės pajamos per mėnesį ne daugiau kaip 50 procentų viršija 1,1 valstybės remiamų pajamų dydžio, arba apskaičiuota socialinė pašalpa yra mažesnė už šio įstatymo 22 straipsnio 9 dalyje nustatytą dydį ir bendrai gyvenantys asmenys arba vienas gyvenantis asmuo atitinka šio įstatymo 6 straipsnio 1 ir 3 punktuose nustatytus reikalavimus: vienam gyvenančiam asmeniui ir dviem bendrai gyvenantiems asmenims – 25 procentų valstybės remiamų pajamų dydžio; trims ir keturiems bendrai gyvenantiems asmenims – 50 procentų valstybės remiamų pajamų dydžio; penkiems ir daugiau bendrai gyvenančių asmenų – 70 procentų valstybės remiamų pajamų dydžio;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2883](../../pakeitimai/2018/XIII-1403.md), 2020-05-07, paskelbta TAR 2020-05-20, i. k. 2020-10665
 
