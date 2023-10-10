@@ -5492,7 +5492,9 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2269](../pakeitimai/2019/XIII-2225.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11190
 
-8) dėl baudžiamojo poveikio priemonės – teisės dirbti tam tikrą darbą arba užsiimti tam tikra veikla atėmimo – probacijos tarnybai ir asmens darbovietės administracijai ir, jeigu šiam asmeniui atimta teisė užsiimti tam tikra veikla, – institucijai, išduodančiai leidimus tokiai veiklai;
+8) dėl baudžiamojo poveikio priemonių – viešųjų teisių atėmimo ar teisės dirbti tam tikrą darbą arba užsiimti tam tikra veikla atėmimo – probacijos tarnybai ir asmens darbovietės administracijai, viešųjų teisių atėmimą vykdančiai institucijai Vyriausiajai rinkimų komisijai – dėl teisės būti išrinktam atėmimo ir, jeigu šiam asmeniui atimta teisė užsiimti tam tikra veikla, – institucijai, išduodančiai leidimus tokiai veiklai, institucijai, registruojančiai tokią veiklą;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2188](../pakeitimai/2023/XIV-2188.md), 2023-10-10, paskelbta TAR 2023-10-25, i. k. 2023-20769
 
 9) dėl baudžiamojo poveikio priemonės – įmokos į Nukentėjusiųjų nuo nusikaltimų asmenų fondą – Nukentėjusiųjų nuo nusikaltimų asmenų fondo administratoriui;
 
@@ -7969,3 +7971,8 @@ Lietuvos Respublikos baudžiamojo proceso kodekso 122, 151, 167 ir 225 straipsni
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2086](../pakeitimai/2023/XIV-2086.md), 2023-06-22, paskelbta TAR 2023-07-05, i. k. 2023-13987
 Lietuvos Respublikos baudžiamojo proceso kodekso 28 straipsnio pakeitimo įstatymas
+
+71.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2188](../pakeitimai/2023/XIV-2188.md), 2023-10-10, paskelbta TAR 2023-10-25, i. k. 2023-20769
+Lietuvos Respublikos baudžiamojo proceso kodekso 342 straipsnio pakeitimo įstatymas
