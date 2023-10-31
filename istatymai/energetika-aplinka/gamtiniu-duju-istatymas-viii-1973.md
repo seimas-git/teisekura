@@ -1500,6 +1500,10 @@ Straipsnio dalies pakeitimai:
 
 32. Perdavimo sistemos operatorius ir skirstymo sistemos operatorius negali šių sistemų naudotojams suteikti teisės naudotis perdavimo sistema ir skirstymo sistema tiekti gamtines dujas į (per) Lietuvos Respublikos teritoriją tiesiogiai iš valstybių, kurios pagal Nacionalinio saugumo strategiją kelia grėsmę Lietuvos Respublikos nacionaliniam saugumui ir nacionalinio saugumo interesų užtikrinimui. Šis reikalavimas nėra taikomas gamtinių dujų tranzitui į Rusijos Federacijos Kaliningrado sritį.
 
+33. Klaipėdos SGD paskirstymo stoties ir mažos apimties SGD pakartotinio dujinimo įrenginių valdytojai negali šių įrenginių naudoti mažos apimties SGD perkrovai ir pakartotiniam dujinimui, kai SGD tiekiamos iš valstybių, kurios pagal Nacionalinio saugumo strategiją kelia grėsmę Lietuvos Respublikos nacionaliniam saugumui ir nacionalinio saugumo interesų užtikrinimui.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2196](../../pakeitimai/2023/XIV-2196.md), 2023-10-26, paskelbta TAR 2023-10-31, i. k. 2023-21353
+
 4. Nebuitiniai vartotojai, kurie naudoja gamtines dujas energijai gaminti, kai ta energija parduodama ar naudojama visuomeniniams ar gyventojų poreikiams tenkinti, privalo turėti Energetikos įstatyme nustatyto laikotarpio energijos išteklių rezervo atsargas.
 
 5. Buitinių vartotojų nenutrūkstamo gamtinių dujų tiekimo saugumo išlaidos, kurių įtraukimo į gamtinių dujų tiekimo sąnaudų metodiką tvirtina Taryba, įtraukiamos apskaičiuojant gamtinių dujų tiekimo kainą kaip atskira tiekimo kainos dalis. Nebuitiniai vartotojai pagal sutartis nenutrūkstamo gamtinių dujų tiekimo saugumo išlaidas padengia savo lėšomis.
@@ -2098,3 +2102,8 @@ Lietuvos Respublikos gamtinių dujų įstatymo Nr. VIII-1973 2, 46, 47 ir 52 str
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1644](../../pakeitimai/2022/XIV-1644.md), 2022-12-08, paskelbta TAR 2022-12-23, i. k. 2022-26588
 Lietuvos Respublikos gamtinių dujų įstatymo Nr. VIII-1973 2, 45, 46, 57 ir 62 straipsnių pakeitimo įstatymas
+
+22.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2196](../../pakeitimai/2023/XIV-2196.md), 2023-10-26, paskelbta TAR 2023-10-31, i. k. 2023-21353
+Lietuvos Respublikos gamtinių dujų įstatymo Nr. VIII-1973 46 straipsnio pakeitimo įstatymas
