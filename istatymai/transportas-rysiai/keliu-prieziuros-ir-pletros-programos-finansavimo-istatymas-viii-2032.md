@@ -94,10 +94,6 @@ Straipsnio punkto pakeitimai:
 
 9) vietinio (miesto ir priemiestinio) reguliaraus susisiekimo maršrutais (nurodytais leidimuose) važiuojančiomis keleivinėmis transporto priemonėmis ar jų junginiais;
 
-10) grynaisiais elektromobiliais ir vandenilio dujomis varomais automobiliais.
-Papildyta straipsnio punktu:
-[Nr. XIV-1704](../../pakeitimai/2022/XIV-1704.md), 2022-12-20, paskelbta TAR 2022-12-29, i. k. 2022-27296
-
 7 straipsnis. Mokestis už naudojimąsi keliais važiuojant didžiagabaritėmis ir (ar) sunkiasvorėmis transporto priemonėmis
 
 1. Transporto priemonių ar jų junginių, kurių techniniai parametrai viršija didžiausiuosius leidžiamus naudojantis keliais transporto priemonės ar jų junginio techninius parametrus, valdytojai moka mokestį už naudojimąsi valstybinės reikšmės ir vietinės reikšmės viešaisiais keliais važiuojant didžiagabaritėmis ir (ar) sunkiasvorėmis transporto priemonėmis. Mokesčio už naudojimąsi valstybinės reikšmės keliais važiuojant didžiagabaritėmis ir (ar) sunkiasvorėmis transporto priemonėmis mokėjimo, administravimo, priežiūros tvarką ir dydžius, neviršydama šio įstatymo 3 priede nustatytų ribinių tarifų, nustato Vyriausybė. Mokesčio už naudojimąsi vietinės reikšmės viešaisiais keliais važiuojant didžiagabaritėmis ir (ar) sunkiasvorėmis transporto priemonėmis dydį, neviršydamos šio įstatymo 3 priede nustatytų ribinių tarifų, ir mokesčio mokėjimo, administravimo ir priežiūros tvarką nustato savivaldybių tarybos.
@@ -221,7 +217,9 @@ Straipsnio punkto numeracijos pakeitimas:
 
 12) želdinių gyvenamųjų vietovių gatvių raudonosiose linijose įrengimui saugaus eismo tikslais ir priežiūrai finansuoti;
 
-13) darnaus judumo priemonėms (esamiems šaligatviams, pėsčiųjų takams, pėsčiųjų viadukams ir tiltams, pėsčiųjų estakadoms, pėsčiųjų perėjoms (įskaitant požemines) pritaikyti specialiųjų poreikių turintiems žmonėms; viešojo transporto infrastruktūrai; viešojo transporto eismui organizuoti; dviračių statymo infrastruktūrai; stovėjimo aikštelėms, skirtoms motorinėms transporto priemonėms arba dviračiams palikti, siekiant tęsti kelionę viešuoju transportu, įrengti, jeigu už naudojimąsi jomis neimamas atlygis; elektrinių transporto priemonių (išskyrus elektromobilius) viešosioms įkrovimo prieigoms; šaligatviams, pėsčiųjų ir (ar) dviračių takams įrengti, projektuoti, tiesti, rekonstruoti, taisyti (remontuoti) ir prižiūrėti; pėsčiųjų, dviračių takų įrenginiams (tvorelėms ir pan.)) įgyvendinti, rekonstruoti, taisyti (remontuoti) ir prižiūrėti;
+13) darnaus judumo priemonėms (esamiems šaligatviams, pėsčiųjų takams, pėsčiųjų viadukams ir tiltams, pėsčiųjų estakadoms, pėsčiųjų perėjoms (įskaitant požemines) pritaikyti specialiųjų poreikių turintiems žmonėms; viešojo transporto infrastruktūrai; viešojo transporto eismui organizuoti; dviračių statymo infrastruktūrai; transporto priemonių stovėjimo aikštelėms ir (ar) automobilių saugykloms kurortuose ir kurortinėse teritorijose įrengti; stovėjimo aikštelėms, skirtoms motorinėms transporto priemonėms arba dviračiams palikti, siekiant tęsti kelionę viešuoju transportu, įrengti, jeigu už naudojimąsi jomis neimamas atlygis; elektrinių transporto priemonių (išskyrus elektromobilius) viešosioms įkrovimo prieigoms; šaligatviams, pėsčiųjų ir (ar) dviračių takams įrengti, projektuoti, tiesti, rekonstruoti, taisyti (remontuoti) ir prižiūrėti; pėsčiųjų, dviračių takų įrenginiams (tvorelėms ir pan.)) įgyvendinti, rekonstruoti, taisyti (remontuoti) ir prižiūrėti;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2227](../../pakeitimai/2023/XIV-1674.md), 2023-11-09, paskelbta TAR 2023-11-21, i. k. 2023-22372
 
 14) inžinerinėms saugaus eismo priemonėms (važiuojamajai kelio daliai siaurinti; įvažiavimų į teritorijas zonoms pertvarkyti; važiuojamajai kelio daliai iškreivinti; iškiliosioms greičio mažinimo priemonėms (greičio mažinimo kalneliams) įrengti; kelio įrenginiams (saugos salelėms, sankryžoms, pėsčiųjų perėjoms); greičio mažinimo priemonėms ties gyvenamosios teritorijos pradžia, siekiant sumažinti galimą per didelį transporto priemonių greitį ir parodyti, kad keičiasi važiavimo režimas (miesto vartai), įrengti; kelio ženklams įrengti; kelio dangai ženklinti; šviesoforams įrengti; tvoroms, kelio apsauginių atitvarų sistemoms, signaliniams stulpeliams įrengti; kelio veidrodžiams įrengti; elektroniniams įrenginiams (greičio kontrolės priemonėms, informacinėms momentinio važiavimo greičio švieslentėms, kintamosios informacijos ženklams (stendams)  įrengti ir prižiūrėti; apšvietimui keliuose) ir kitoms priemonėms įgyvendinti, rekonstruoti, taisyti (remontuoti) ir prižiūrėti;
 
@@ -1031,3 +1029,18 @@ Lietuvos Respublikos kelių priežiūros ir plėtros programos finansavimo įsta
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1704](../../pakeitimai/2022/XIV-1704.md), 2022-12-20, paskelbta TAR 2022-12-29, i. k. 2022-27296
 Lietuvos Respublikos kelių priežiūros ir plėtros programos finansavimo įstatymo Nr. VIII-2032 2 ir 6 straipsnių pakeitimo įstatymas
+
+18.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1674](../../pakeitimai/2023/XIV-1674.md), 2022-12-13, paskelbta TAR 2022-12-29, i. k. 2022-27265
+Lietuvos Respublikos kelių priežiūros ir plėtros programos finansavimo įstatymo Nr. VIII-2032 9 ir 9-1 straipsnių pakeitimo įstatymas
+
+19.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2037](../../pakeitimai/2023/XIV-1674.md), 2023-06-08, paskelbta TAR 2023-06-22, i. k. 2023-12399
+Lietuvos Respublikos kelių priežiūros ir plėtros programos finansavimo įstatymo Nr. VIII-2032 6, 8, 9 straipsnių ir 2, 5 priedų pakeitimo įstatymas
+
+20.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2227](../../pakeitimai/2023/XIV-1674.md), 2023-11-09, paskelbta TAR 2023-11-21, i. k. 2023-22372
+Lietuvos Respublikos kelių priežiūros ir plėtros programos finansavimo įstatymo Nr. VIII-2032 9 straipsnio pakeitimo įstatymas
