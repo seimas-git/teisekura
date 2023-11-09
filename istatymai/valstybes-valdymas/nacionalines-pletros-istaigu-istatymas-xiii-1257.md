@@ -202,7 +202,10 @@ NPĮ VEIKLOS REIKALAVIMAI
 
 10 straipsnis. Reikalavimai NPĮ vadovams
 
-NPĮ vadovai turi atitikti Lietuvos Respublikos sutelktinio finansavimo įstatymo 8 straipsnio 1 dalyje nustatytus reikalavimus ir jų tinkamumo vertinimui mutatis mutandis taikomos Lietuvos Respublikos sutelktinio finansavimo įstatymo 8 straipsnio 4, 5 ir 6 dalių nuostatos.
+NPĮ vadovai turi atitikti Lietuvos Respublikos su nekilnojamuoju turtu susijusio kredito įstatymo 31 straipsnio 1 dalyje nustatytus reikalavimus ir jų tinkamumo vertinimui mutatis mutandis taikomos Su nekilnojamuoju turtu susijusio kredito įstatymo 31 straipsnio 4–8 dalių nuostatos.
+
+Straipsnio pakeitimai:
+[Nr. XIV-833](../../pakeitimai/2023/XIV-833.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27725
 
 11 straipsnis. NPĮ veiklos vidaus kontrolė
 
