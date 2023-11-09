@@ -96,7 +96,7 @@ Straipsnio dalies pakeitimai:
 
 3) lėšų priėmimas išduodant korteles ar kitas priemones, kurios naudojamos įsigyjant prekes arba paslaugas tik iš šias korteles ar kitas priemones išdavusio asmens;
 
-4) sutelktinio finansavimo sandorių sudarymas per sutelktinio finansavimo platformą, kaip tai apibrėžta Lietuvos Respublikos sutelktinio finansavimo įstatyme, arba sutelktinio finansavimo paslaugų teikimas per sutelktinio finansavimo platformą, kaip tai apibrėžta 2020 m. spalio 7 d. Europos Parlamento ir Tarybos reglamente (ES) 2020/1503 dėl Europos sutelktinio finansavimo paslaugų verslui teikėjų, kuriuo iš dalies keičiamas Reglamentas (ES) 2017/1129 ir Direktyva (ES) 2019/1937, jeigu projekto savininkas nesiverčia sandorių, turinčių galimos rizikos požymių, sudarymu;
+4) sutelktinio finansavimo paslaugų teikimas per sutelktinio finansavimo platformą, kaip tai apibrėžta 2020 m. spalio 7 d. Europos Parlamento ir Tarybos reglamente (ES) 2020/1503 dėl Europos sutelktinio finansavimo paslaugų verslui teikėjų, kuriuo iš dalies keičiamas Reglamentas (ES) 2017/1129 ir Direktyva (ES) 2019/1937, jeigu projekto savininkas nesiverčia sandorių, turinčių galimos rizikos požymių, sudarymu;
 Papildyta straipsnio punktu:
 [Nr. XII-2691](../../pakeitimai/2016/XII-2691.md), 2016-11-03, paskelbta TAR 2016-11-15, i. k. 2016-26829
 Straipsnio punkto pakeitimai:
@@ -339,7 +339,7 @@ Straipsnio punkto pakeitimai:
 Papildyta straipsnio punktu:
 [Nr. XI-203](../../pakeitimai/2009/XI-203.md), 2009-03-19, Žin., 2009, Nr. 38-1442 (2009-04-04), i. k. 1091010ISTA00XI-203
 
-21) sutelktinio finansavimo platformos operatoriaus veikla, kaip tai apibrėžta Lietuvos Respublikos sutelktinio finansavimo įstatyme, arba sutelktinio finansavimo paslaugų teikėjo veikla, kaip tai apibrėžta Reglamente (ES) 2020/1503;
+21) sutelktinio finansavimo paslaugų teikėjo veikla, kaip tai apibrėžta Reglamente (ES) 2020/1503;
 Papildyta straipsnio punktu:
 [Nr. XII-2691](../../pakeitimai/2016/XII-2691.md), 2016-11-03, paskelbta TAR 2016-11-15, i. k. 2016-26829
 Straipsnio punkto pakeitimai:
@@ -1481,5 +1481,3 @@ Lietuvos Respublikos finansų įstaigų įstatymo Nr. IX-1068 2, 3, 4, 7, 9, 10,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1894](../../pakeitimai/2023/XIV-1894.md), 2023-04-25, paskelbta TAR 2023-05-05, i. k. 2023-08613
 Lietuvos Respublikos finansų įstaigų įstatymo Nr. IX-1068 48 straipsnio pakeitimo įstatymas
-
-part_efbc8fbea32a4d3ebcc9c79d3eb9c3fe_end
