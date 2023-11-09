@@ -657,7 +657,7 @@ Skirsnio pavadinimas keistas:
 
 42 straipsnis. Lietuvos banko tikslas, funkcijos, teisės ir pareigos atliekant finansų rinkos priežiūrą
 
-1. Prižiūrimi finansų rinkos dalyviai yra bankai, užsienio valstybių bankų filialai, įsteigti Lietuvos Respublikoje, centrinės kredito unijos, kredito unijos, draudimo įmonės, perdraudimo įmonės, užsienio valstybių draudimo ir perdraudimo įmonių filialai, įsteigti Lietuvos Respublikoje, draudimo brokerių įmonės ir užsienio valstybių draudimo ir perdraudimo tarpininkų filialai, įsteigti Lietuvos Respublikoje, elektroninių pinigų įstaigos, elektroninių pinigų įstaigų tarpininkai ir užsienio valstybių elektroninių pinigų įstaigų filialai, įsteigti Lietuvos Respublikoje, finansų maklerio įmonės, finansų maklerio įmonės priklausomi tarpininkai, finansų patarėjo įmonės, reguliuojamos rinkos operatoriai, informacijos apie sandorius paslaugų teikėjai, lyginamojo indekso administratoriai, prižiūrimi duomenų tiekėjai, valdymo įmonės, investicinės bendrovės, Europos asmeninės pensijos produkto teikėjai ir Europos asmeninės pensijos produkto platintojai, depozitoriumai, užsienio valstybių finansų maklerio įmonės ir valdymo įmonių filialai, įsteigti Lietuvos Respublikoje, profesinių pensijų asociacijos (toliau – pensijų asociacijos), pensijų anuitetų mokėtojai, kontroliuojančiosios investicinės bendrovės, investicinės kontroliuojančiosios bendrovės, mišrią veiklą vykdančios kontroliuojančiosios bendrovės ir emitentai, mokėjimo įstaigos ir mokėjimo įstaigų tarpininkai, vartojimo kredito davėjai, vartojimo kredito tarpininkai, kredito davėjai, tarpusavio skolinimo platformos operatoriai ir kredito tarpininkai, sutelktinio finansavimo platformų operatoriai, sutelktinio finansavimo paslaugų teikėjai, mokėjimo ir vertybinių popierių atsiskaitymo sistemų operatoriai, nacionalinės plėtros įstaigos, valiutos keityklų operatoriai, mišrios veiklos finansų kontroliuojančiosios įmonės, įsteigtos Lietuvos Respublikoje, finansų kontroliuojančiosios bendrovės, įsteigtos Lietuvos Respublikoje, pagrindinės sandorio šalys, padengtųjų obligacijų bendrovės, pakeitimo vertybiniais popieriais bendrovės, pakeitimo vertybiniais popieriais iniciatoriai, pakeitimo vertybiniais popieriais rėmėjai, pirminiai skolintojai ir trečiosios šalys, tikrinančios pakeitimo vertybiniais popieriais atitiktį paprastiems, skaidriems ir standartizuotiems kriterijams (toliau – PSS kriterijai).
+1. Prižiūrimi finansų rinkos dalyviai yra bankai, užsienio valstybių bankų filialai, įsteigti Lietuvos Respublikoje, centrinės kredito unijos, kredito unijos, draudimo įmonės, perdraudimo įmonės, užsienio valstybių draudimo ir perdraudimo įmonių filialai, įsteigti Lietuvos Respublikoje, draudimo brokerių įmonės ir užsienio valstybių draudimo ir perdraudimo tarpininkų filialai, įsteigti Lietuvos Respublikoje, elektroninių pinigų įstaigos, elektroninių pinigų įstaigų tarpininkai ir užsienio valstybių elektroninių pinigų įstaigų filialai, įsteigti Lietuvos Respublikoje, finansų maklerio įmonės, finansų maklerio įmonės priklausomi tarpininkai, finansų patarėjo įmonės, reguliuojamos rinkos operatoriai, informacijos apie sandorius paslaugų teikėjai, lyginamojo indekso administratoriai, prižiūrimi duomenų tiekėjai, valdymo įmonės, investicinės bendrovės, Europos asmeninės pensijos produkto teikėjai ir Europos asmeninės pensijos produkto platintojai, depozitoriumai, užsienio valstybių finansų maklerio įmonės ir valdymo įmonių filialai, įsteigti Lietuvos Respublikoje, profesinių pensijų asociacijos (toliau – pensijų asociacijos), pensijų anuitetų mokėtojai, kontroliuojančiosios investicinės bendrovės ir emitentai, mokėjimo įstaigos ir mokėjimo įstaigų tarpininkai, vartojimo kredito davėjai, vartojimo kredito tarpininkai, kredito davėjai, tarpusavio skolinimo platformos operatoriai ir kredito tarpininkai, sutelktinio finansavimo paslaugų teikėjai, mokėjimo ir vertybinių popierių atsiskaitymo sistemų operatoriai, nacionalinės plėtros įstaigos ir valiutos keityklų operatoriai, mišrios veiklos finansų kontroliuojančiosios įmonės, įsteigtos Lietuvos Respublikoje, finansų kontroliuojančiosios bendrovės, įsteigtos Lietuvos Respublikoje, pagrindinės sandorio šalys, padengtųjų obligacijų bendrovės, pakeitimo vertybiniais popieriais bendrovės ir pakeitimo vertybiniais popieriais iniciatoriai, pakeitimo vertybiniais popieriais rėmėjai, pirminiai skolintojai ir trečiosios šalys, tikrinančios pakeitimo vertybiniais popieriais atitiktį paprastiems, skaidriems ir standartizuotiems kriterijams (toliau – PSS kriterijai).
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1854](../../pakeitimai/2018/XIII-1854.md), 2018-12-20, paskelbta TAR 2019-01-02, i. k. 2019-00019
 [Nr. XIII-2852](../../pakeitimai/2020/XIII-2852.md), 2020-04-21, paskelbta TAR 2020-04-29, i. k. 2020-08966
@@ -665,6 +665,7 @@ Straipsnio dalies pakeitimai:
 [Nr. XIV-822](../../pakeitimai/2021/XIV-822.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27713
 [Nr. XIV-1337](../../pakeitimai/2022/XIV-1337.md), 2022-06-30, paskelbta TAR 2022-07-13, i. k. 2022-15402
 [Nr. XIV-1452](../../pakeitimai/2022/XIV-1452.md), 2022-10-27, paskelbta TAR 2022-11-07, i. k. 2022-22563
+[Nr. XIV-1461](../../pakeitimai/2022/XIV-1338.md), 2022-10-27, paskelbta TAR 2022-11-07, i. k. 2022-22572
 
 2. Lietuvos bankas, prižiūrėdamas, kaip prižiūrimi finansų rinkos dalyviai laikosi finansų rinką reglamentuojančiuose teisės aktuose nustatytų reikalavimų:
 
@@ -700,7 +701,7 @@ Straipsnio punkto pakeitimai:
 [Nr. XIII-2517](../../pakeitimai/2019/XIII-2517.md), 2019-11-14, paskelbta TAR 2019-11-26, i. k. 2019-18821
 [Nr. XIV-1452](../../pakeitimai/2022/XIV-1452.md), 2022-10-27, paskelbta TAR 2022-11-07, i. k. 2022-22563
 
-11) atlieka sutelktinio finansavimo platformos operatorių priežiūrą ir kitas Lietuvos Respublikos sutelktinio finansavimo įstatymo Lietuvos bankui priskirtas funkcijas, taip pat atlieka sutelktinio finansavimo paslaugų teikėjų priežiūrą ir kitas Reglamento (ES) 2020/1503 kompetentingai institucijai priskirtas funkcijas;
+11) atlieka sutelktinio finansavimo paslaugų teikėjų priežiūrą ir kitas Reglamento (ES) 2020/1503 kompetentingai institucijai priskirtas funkcijas;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-822](../../pakeitimai/2021/XIV-822.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27713
 
@@ -1570,7 +1571,7 @@ FINANSŲ RINKOS DALYVIAI, MOKANTYS ĮMOKAS FINANSŲ RINKOS PRIEŽIŪROS IŠLAIDO
  434 Eur
 
  20.
- Sutelktinio finansavimo platformos operatoriai arba sutelktinio finansavimo paslaugų teikėjai
+ Sutelktinio finansavimo paslaugų teikėjai
  –
  3 000 Eur
 
@@ -1671,13 +1672,13 @@ Priedo pakeitimai:
 [Nr. XIII-1231](../../pakeitimai/2018/XIII-1231.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09837
 [Nr. XIII-1876](../../pakeitimai/2018/XIII-1876.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00226
 [Nr. XIV-771](../../pakeitimai/2021/XIV-771.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26900
-[Nr. XIV-822](../../pakeitimai/2021/XIV-822.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27713
 [Nr. XIV-1337](../../pakeitimai/2022/XIV-1337.md), 2022-06-30, paskelbta TAR 2022-07-13, i. k. 2022-15402
 [Nr. XIV-1452](../../pakeitimai/2022/XIV-1452.md), 2022-10-27, paskelbta TAR 2022-11-07, i. k. 2022-22563
+[Nr. XIV-822](../../pakeitimai/2021/XIV-822.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27713
 Pakeistas priedo pavadinimas:
 [Nr. XII-2058](../../pakeitimai/2015/XII-2058.md), 2015-11-24, paskelbta TAR 2015-12-02, i. k. 2015-19169
 
-part_bcfac5f71096403e805ec3b0e8edd99d_end
+part_db9506ffb4944e529e06793c55835cdd_end
 
 Lietuvos Respublikos
 Lietuvos banko įstatymo
@@ -2150,3 +2151,13 @@ Lietuvos Respublikos Lietuvos banko įstatymo Nr. I-678 3 priedo pakeitimo įsta
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1452](../../pakeitimai/2022/XIV-1452.md), 2022-10-27, paskelbta TAR 2022-11-07, i. k. 2022-22563
 Lietuvos Respublikos Lietuvos banko įstatymo Nr. I-678 8, 11, 21-1, 42 straipsnių, 1, 3 priedų pakeitimo ir Įstatymo papildymo 2-1 priedu įstatymas
+
+33.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1338](../../pakeitimai/2022/XIV-1338.md), 2022-06-30, paskelbta TAR 2022-07-13, i. k. 2022-15403
+Lietuvos Respublikos Lietuvos banko įstatymo Nr. I-678 11, 42, 43, 43-1, 43-2, 43-3, 43-7 straipsnių ir 1, 3 priedų pakeitimo įstatymo Nr. XIV-822 2 straipsnio pakeitimo įstatymas
+
+34.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1461](../../pakeitimai/2022/XIV-1338.md), 2022-10-27, paskelbta TAR 2022-11-07, i. k. 2022-22572
+Lietuvos Respublikos Lietuvos banko įstatymo Nr. I-678 11, 42, 43, 43-1, 43-2, 43-3, 43-7 straipsnių ir 1, 3 priedų pakeitimo įstatymo Nr. XIV-822 2 straipsnio pakeitimo įstatymas
