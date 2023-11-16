@@ -457,7 +457,9 @@ Straipsnio dalies pakeitimai:
 
 20. Tas pats fizinis arba juridinis asmuo, taip pat juridinio asmens statuso neturinti valstybės narės organizacija, išskyrus savininko teises ir pareigas įgyvendinančias valstybės ar savivaldybės institucijas ir įstaigas, negali būti daugiau kaip dviejų valstybės ar savivaldybės profesinio mokymo įstaigų dalininku, turinčiu daugiau kaip pusę balsų dalininkų susirinkime.
 
-21. Visuotiniame dalininkų susirinkime priimant sprendimus, numatytus Viešųjų įstaigų įstatymo 10 straipsnio 1 dalies 8, 9, 10, 11 punktuose, valstybė arba savivaldybė, arba jos kartu, jeigu ir valstybė, ir savivaldybė yra tos pačios profesinio mokymo įstaigos dalininkės, turi sprendžiamojo balso teisę. Negali būti priimtas kitoks sprendimas, negu tas, už kurį balsuoja valstybė ar savivaldybė, o jeigu jų balsai pasiskirsto po lygiai, sprendžiamojo balso teisę turi valstybė.
+21. Visuotiniame dalininkų susirinkime priimant sprendimus, numatytus Viešųjų įstaigų įstatymo 12 straipsnio 1 dalies 7–10 punktuose, valstybė arba savivaldybė, arba jos kartu, jeigu ir valstybė, ir savivaldybė yra tos pačios profesinio mokymo įstaigos dalininkės, turi sprendžiamojo balso teisę. Negali būti priimtas kitoks sprendimas, negu tas, už kurį balsuoja valstybė ar savivaldybė, o jeigu jų balsai pasiskirsto po lygiai, sprendžiamojo balso teisę turi valstybė.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2257](../../pakeitimai/2023/XIV-1732--2024-01-01.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22989
 
 18 straipsnis. Profesinio mokymo planavimas ir priėmimas mokytis
 
