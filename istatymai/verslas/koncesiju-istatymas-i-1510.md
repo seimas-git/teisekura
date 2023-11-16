@@ -1476,7 +1476,9 @@ Straipsnio dalies pakeitimai:
 
 2) bendra atskirų pakeitimų vertė neviršija 10 procentų pradinės koncesijos sutarties vertės;
 
-3) jeigu koncesijos sutarties vertė buvo peržiūrėta pagal joje numatytas kainų peržiūros sąlygas, tai taikant šios dalies 1 ir 2 punktus atsižvelgiama į patikslintą sutarties vertę. Jeigu koncesijos sutartyje nebuvo numatytos kainų peržiūros sąlygos, vertė apskaičiuojama atsižvelgiant į Lietuvos statistikos departamento skelbiamą šalies praėjusių metų vidutinę metinę infliaciją.
+3) jeigu koncesijos sutarties vertė buvo peržiūrėta pagal joje numatytas kainų peržiūros sąlygas, taikant šios dalies 1 ir 2 punktus atsižvelgiama į patikslintą sutarties vertę. Jeigu koncesijos sutartyje nebuvo numatytos kainų peržiūros sąlygos, vertė apskaičiuojama atsižvelgiant į Valstybės duomenų agentūros skelbiamą šalies praėjusių metų vidutinę metinę infliaciją.
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2250](../../pakeitimai/2023/XIV-2250.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22981
 
 4. Koncesijos sutartis gali būti keičiama, kai pakeitimas, neatsižvelgiant į jo piniginę vertę, iš anksto buvo numatytas koncesijos dokumentuose, aiškiai, tiksliai ir nedviprasmiškai suformuluotose koncesijos sutarties peržiūros sąlygose ar pasirinkimo galimybėse. Neleidžiami tokie pakeitimai ar pasirinkimo galimybės, dėl kurių iš esmės pasikeistų koncesijos sutarties pobūdis.
 Straipsnio dalies pakeitimai:
@@ -2246,3 +2248,8 @@ Lietuvos Respublikos koncesijų įstatymo Nr. I-1510 3, 22 ir 23 straipsnių ir 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1676](../../pakeitimai/2022/XIV-1676.md), 2022-12-13, paskelbta TAR 2022-12-29, i. k. 2022-27267
 Lietuvos Respublikos koncesijų įstatymo Nr. I-1510 pakeitimo įstatymas
+
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2250](../../pakeitimai/2023/XIV-2250.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22981
+Lietuvos Respublikos koncesijų įstatymo Nr. I-1510 58, 62 ir 65 straipsnių pakeitimo įstatymas
