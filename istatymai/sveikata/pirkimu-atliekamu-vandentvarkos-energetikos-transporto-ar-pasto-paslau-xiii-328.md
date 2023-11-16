@@ -1772,7 +1772,9 @@ b) informaciją apie derybų ir dialogo su dalyviais eigą ir pažangą;
 
 9. Tiekėjų kvalifikacijos vertinimo sistemą sudaręs ir taikantis perkantysis subjektas gali pašalinti tiekėją iš kvalifikuotų tiekėjų sąrašo tik remdamasis šio įstatymo 61 straipsnio 2 dalyje nurodytais kriterijais. Apie tokį ketinimą perkantysis subjektas turi raštu, motyvuodamas savo sprendimą, pranešti tiekėjui prieš 15 dienų iki jo pašalinimo iš kvalifikuotų tiekėjų sąrašo.
 
-10. Susipažinti su visa su pirkimais susijusia informacija gali tik Komisijos nariai, Komisijos posėdžiuose dalyvaujantys stebėtojai ir perkančiojo subjekto ar jo įgaliotojo subjekto pakviesti ekspertai, Viešųjų pirkimų tarnybos atstovai, perkančiojo subjekto vadovas, jo įgalioti asmenys, kiti asmenys ir institucijos, turinčios tokią teisę pagal jų veiklą reglamentuojančius Lietuvos Respublikos įstatymus, taip pat Lietuvos Respublikos Vyriausybės nutarimu įgalioti Europos Sąjungos ar atskirų valstybių finansinę paramą administruojantys viešieji juridiniai asmenys. Kiti asmenys gali susipažinti tik su ta su pirkimais susijusia informacija, kurią atskleisti leidžia šis įstatymas.
+10. Susipažinti su visa su pirkimais susijusia informacija gali tik Komisijos nariai, Komisijos posėdžiuose dalyvaujantys stebėtojai ir perkančiojo subjekto ar jo įgaliotojo subjekto pakviesti ekspertai, Viešųjų pirkimų tarnybos atstovai, perkančiojo subjekto vadovas, jo įgalioti asmenys, kiti asmenys ir institucijos, turinčios tokią teisę pagal jų veiklą reglamentuojančius Lietuvos Respublikos įstatymus, taip pat Europos Sąjungos ar atskirų valstybių finansinę paramą administruojantys ir (ar) audituojantys viešieji juridiniai asmenys, kuriems šie įgaliojimai suteikti Viešojo administravimo įstatymo nustatyta tvarka. Kiti asmenys gali susipažinti tik su ta su pirkimais susijusia informacija, kurią atskleisti leidžia šis įstatymas.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2252](../../pakeitimai/2023/XIV-2252.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22983
 
 Straipsnio pakeitimai:
 [Nr. XIV-1672](../../pakeitimai/2022/XIV-1394.md), 2022-12-13, paskelbta TAR 2022-12-29, i. k. 2022-27262
@@ -2898,7 +2900,9 @@ Straipsnio pakeitimai:
 
 3. Į Europos Komisijai teikiamą stebėsenos ataskaitą taip pat įtraukiama šio įstatymo 101 straipsnio 1 dalies 12 punkte nurodyta informacija.
 
-4. Viešųjų pirkimų tarnybos prašymu šio įstatymo 100 straipsnio 3 dalyje nurodytos pirkimų priežiūrą atliekančios institucijos ir Lietuvos Respublikos Vyriausybės nutarimu įgalioti Europos Sąjungos ar atskirų valstybių finansinę paramą administruojantys viešieji juridiniai asmenys Viešųjų pirkimų tarnybai pateikia informaciją apie nustatytus šio įstatymo pažeidimus, sukčiavimo, korupcijos atliekant pirkimus atvejus ir kitą turimą informaciją, reikalingą Europos Komisijai teikiamai stebėsenos ataskaitai parengti.
+4. Viešųjų pirkimų tarnybos prašymu šio įstatymo 100 straipsnio 3 dalyje nurodytos pirkimų priežiūrą atliekančios institucijos ir Europos Sąjungos ar atskirų valstybių finansinę paramą administruojantys ir (ar) audituojantys viešieji juridiniai asmenys, kuriems šie įgaliojimai suteikti Viešojo administravimo įstatymo nustatyta tvarka, Viešųjų pirkimų tarnybai pateikia informaciją apie nustatytus šio įstatymo pažeidimus, sukčiavimo, korupcijos atliekant pirkimus atvejus ir kitą turimą informaciją, reikalingą Europos Komisijai teikiamai stebėsenos ataskaitai parengti.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2252](../../pakeitimai/2023/XIV-2252.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22983
 
 105 straipsnis. Europos Sąjungos teisės pažeidimo nagrinėjimas
 
@@ -3588,3 +3592,8 @@ Lietuvos Respublikos pirkimų, atliekamų vandentvarkos, energetikos, transporto
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1673](../../pakeitimai/2022/XIV-546--2023-01-01.md), 2022-12-13, paskelbta TAR 2022-12-29, i. k. 2022-27264
 Lietuvos Respublikos pirkimų, atliekamų vandentvarkos, energetikos, transporto ar pašto paslaugų srities perkančiųjų subjektų, įstatymo Nr. XIII-328 2, 29, 31, 34, 37, 39, 48, 49, 63, 66, 68, 90, 94, 99, 101, 102, 114 straipsnių pakeitimo ir Įstatymo papildymo 90-1 straipsniu įstatymo Nr. XIV-546 2, 3, 12, 13, 19 straipsnių pakeitimo, Įstatymo papildymo 13-1 straipsniu ir 11, 18 straipsnių pripažinimo netekusiais galios įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2252](../../pakeitimai/2023/XIV-2252.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22983
+Lietuvos Respublikos pirkimų, atliekamų vandentvarkos, energetikos, transporto ar pašto paslaugų srities perkančiųjų subjektų, įstatymo Nr. XIII-328 68 ir 104 straipsnių pakeitimo įstatymas
