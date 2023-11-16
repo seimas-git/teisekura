@@ -77,7 +77,9 @@ BENDROSIOS NUOSTATOS
 
 9) Valstybės pažangos taryba;
 
-10) viešoji įstaiga Vyriausybės strateginės analizės centras (toliau – Vyriausybės strateginės analizės centras);
+10) Vyriausybės strateginės analizės centras;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2255](../../pakeitimai/2023/XIV-2255.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22986
 
 11) Teisėjų taryba;
 
@@ -107,7 +109,9 @@ BENDROSIOS NUOSTATOS
 
 1) valstybės valdymas, regioninė politika ir viešasis administravimas;
 
-2) aplinka, miškai ir klimato kaita;
+2) aplinka, miškai, klimato kaita ir žemės tvarkymas;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2255](../../pakeitimai/2023/XIV-2255.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22986
 
 3) energetika;
 
@@ -133,7 +137,9 @@ BENDROSIOS NUOSTATOS
 
 14) užsienio politika;
 
-15) žemės ir maisto ūkis, kaimo plėtra, žuvininkystė, veterinarija ir žemės tvarkymas.
+15) žemės ir maisto ūkis, kaimo plėtra, žuvininkystė ir veterinarija.
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2255](../../pakeitimai/2023/XIV-2255.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22986
 
 28. Valstybės vystymosi kryptis – ilgalaikiai – ilgesnės negu 20 metų trukmės – valstybės raidos prioritetai, skirti valstybės pažangos vizijai įgyvendinti.
 
@@ -472,3 +478,8 @@ Lietuvos Respublikos strateginio valdymo įstatymo Nr. XIII-3096 pakeitimo įsta
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1273](../../pakeitimai/2022/XIV-1273.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15620
 Lietuvos Respublikos strateginio valdymo įstatymo Nr. XIII-3096 22 straipsnio pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2255](../../pakeitimai/2023/XIV-2255.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22986
+Lietuvos Respublikos strateginio valdymo įstatymo Nr. XIII-3096 3 straipsnio pakeitimo įstatymas
