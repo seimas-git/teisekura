@@ -1440,7 +1440,9 @@ Taryba stebi ir vertina perdavimo ir skirstomųjų tinklų patikimumą. Patikimu
 
 2) numatomo elektros energijos poreikio lygis ateityje ir tiekimo galimybės;
 
-3) elektros energijos gamybos pajėgumų plėtra;
+3) elektros energijos gamybos pajėgumų plėtra ir investicijos į elektros energijos gamybos ir energijos kaupimo pajėgumus, siekiant užtikrinti elektros energijos tiekimo saugumą;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2282](../../pakeitimai/2020/XIII-2900.md), 2023-11-23, paskelbta TAR 2023-11-29, i. k. 2023-23024
 
 4) priemonės elektros energijos poreikiui piko metu tenkinti ir balansavimo priemonės;
 
@@ -1717,7 +1719,9 @@ Papildyta straipsniu:
 
 4. Viešųjų įstaigų įstatymas, Asociacijų įstatymas, Daugiabučių gyvenamųjų namų ir kitos paskirties pastatų savininkų bendrijų įstatymas, Sodininkų bendrijų įstatymas ar kitas konkrečios teisinės formos juridinį asmenį reglamentuojantis įstatymas piliečių energetikos bendrijai taikomi tiek, kiek šiame įstatyme nenustatyta kitaip.
 
-5. Piliečių energetikos bendrijos dalininkais, nariais ar dalyviais gali būti fiziniai asmenys, taip pat labai mažos ir mažos įmonės, kaip jos apibrėžtos Smulkiojo ir vidutinio verslo plėtros įstatyme, savivaldybės ir (ar) savivaldybių įstaigos, kai dalininkais ar nariais nedraudžia būti šio straipsnio 1 dalyje nurodyti įstatymai. Šie subjektai, būdami piliečių energetikos bendrijos dalininkai, nariai ar dalyviai, nepraranda savo, kaip buitinių vartotojų, gaminančių vartotojų arba aktyviųjų vartotojų, turimų teisių ir pareigų, išskyrus vartotojo teisę rinktis energijos tiekėją, kuri gali būti apribota teise rinktis piliečių energetikos bendrijos energijos tiekėją balsuojant dėl piliečių energetikos bendrijos energijos tiekėjo piliečių energetinės bendrijos įstatuose nustatyta tvarka.
+5. Piliečių energetikos bendrijos dalininkais, nariais ar dalyviais gali būti fiziniai ir juridiniai asmenys, kai to nedraudžia juridinių asmenų, nurodytų šio straipsnio 1 dalyje, teisinę formą reglamentuojantys įstatymai. Šie subjektai, būdami piliečių energetikos bendrijos dalininkai, nariai ar dalyviai, nepraranda savo, kaip buitinių vartotojų, gaminančių vartotojų arba aktyviųjų vartotojų, turimų teisių ir pareigų, išskyrus vartotojo teisę rinktis energijos tiekėją, kuri gali būti apribota teise rinktis piliečių energetikos bendrijos energijos tiekėją balsuojant dėl piliečių energetikos bendrijos energijos tiekėjo piliečių energetinės bendrijos įstatuose nustatyta tvarka. Įgyvendinant piliečių energetikos bendrijos teises ir pareigas, teisę priimti sprendimus piliečių energetikos bendrijoje turi fiziniai asmenys, labai mažos ir mažos įmonės, kaip jos apibrėžtos Smulkiojo ir vidutinio verslo plėtros įstatyme, ir savivaldybių tarybos, kaip tai apibrėžta Lietuvos Respublikos vietos savivaldos įstatyme.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2282](../../pakeitimai/2020/XIII-2900.md), 2023-11-23, paskelbta TAR 2023-11-29, i. k. 2023-23024
 
 6. Viešoji įstaiga, asociacija, daugiabučių gyvenamųjų namų ir kitos paskirties pastatų savininkų bendrija, sodininkų bendrija ar kitos teisinės formos juridiniai asmenys, kurie pagal tą teisinę formą reglamentuojančius įstatymus yra pelno nesiekiantys asmenys, įgyja piliečių energetikos bendrijos teisinį statusą Tarybos nustatyta tvarka ir sąlygomis pateikę prašymą dėl piliečių energetikos bendrijos statuso suteikimo.
 
@@ -2132,7 +2136,9 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsnio punktu:
 [Nr. XIV-627](../../pakeitimai/2020/XIII-2900.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24219
 
-3. Rengdamas 10 metų perdavimo tinklų plėtros planą, perdavimo sistemos operatorius daro ir šiame plane nurodo pagrįstas prielaidas apie elektros energijos gamybos, tiekimo, vartojimo ir tarpsisteminių elektros energijos srautų tendencijas, atsižvelgdamas į regioniniams ir visos Europos Sąjungos tinklams skirtų investicijų planus.
+3. Rengdamas 10 metų perdavimo tinklų plėtros planą, perdavimo sistemos operatorius, remdamasis turimais duomenimis, šiame plane prognozuoja elektros energijos gamybos, tiekimo, vartojimo, energijos kaupimo ir tarpsisteminius elektros energijos srautus, atsižvelgdamas į regioniniams ir visos Europos Sąjungos tinklams skirtų investicijų planus.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2282](../../pakeitimai/2020/XIII-2900.md), 2023-11-23, paskelbta TAR 2023-11-29, i. k. 2023-23024
 
 4. Taryba dėl perdavimo sistemos operatoriaus pateikto 10 metų perdavimo tinklų plėtros plano vykdo skaidrias ir viešas konsultacijas su visais suinteresuotais tinklų naudotojais. Taryba savo interneto svetainėje skelbia konsultacijų rezultatus, visų pirma galimą investicijų į tinklų plėtrą poreikį.
 
@@ -2770,7 +2776,9 @@ Straipsnio dalies pakeitimai:
 
 6. Vartotojui įdiegta išmanioji apskaitos sistema turi atitikti Elektros įrenginių įrengimo bendrosiose taisyklėse nustatytus minimalius techninius, funkcijų ir sąveikumo reikalavimus.
 
-7. Išmaniosios apskaitos sistemos diegiamos vadovaujantis skirstomųjų tinklų operatoriaus parengtu planu dviem etapais. Pirmuoju etapu per išmaniųjų apskaitos sistemų ilgalaikių sąnaudų ir numatomos naudos rinkai ir atskiriems vartotojams ekonominiame vertinime numatytą laikotarpį išmaniosios apskaitos sistemos diegiamos vartotojų grupėms, atitinkančioms šiame vertinime nurodytus kriterijus, įskaitant kriterijus, susijusius su atitinkamu elektros energijos suvartojimu. Antruoju etapu likusiai vartotojų grupei išmaniosios apskaitos sistemos diegiamos, kai nustoja galioti vartotojo apskaitos prietaiso, kuris nėra išmanusis apskaitos prietaisas (toliau – įprastas apskaitos prietaisas), teisinis metrologinis patvirtinimas, jeigu išmaniųjų apskaitos sistemų ilgalaikių sąnaudų ir numatomos naudos rinkai ir atskiriems vartotojams ekonominiame vertinime nenumatyta kitaip. Skirstomųjų tinklų operatorius savo interneto svetainėje nurodo tvarką, pagal kurią vartotojai gali susipažinti su išmaniųjų apskaitos sistemų diegimo planu, ir skelbia informaciją apie išmaniųjų apskaitos sistemų diegimo etapų pradžią ir pabaigą.
+7. Išmaniosios apskaitos sistemos diegiamos vadovaujantis skirstomųjų tinklų operatoriaus parengtu planu laikotarpiui iki 10 metų dviem etapais. Pirmuoju etapu per išmaniųjų apskaitos sistemų ilgalaikių sąnaudų ir numatomos naudos rinkai ir atskiriems vartotojams ekonominiame vertinime numatytą laikotarpį išmaniosios apskaitos sistemos diegiamos vartotojų grupėms, atitinkančioms šiame vertinime nurodytus kriterijus, įskaitant kriterijus, susijusius su elektros energijos suvartojimu. Antruoju etapu išmaniosios apskaitos sistemos diegiamos kitiems vartotojams, kai nustoja galioti vartotojo apskaitos prietaiso, kuris nėra išmanusis apskaitos prietaisas (toliau – įprastas apskaitos prietaisas), teisinis metrologinis patvirtinimas, arba pagal atskirą skirstomųjų tinklų operatoriaus nustatytą planą, jeigu išmaniųjų apskaitos sistemų ilgalaikių sąnaudų ir numatomos naudos rinkai ir atskiriems vartotojams ekonominiame vertinime nenumatyta kitaip. Skirstomųjų tinklų operatorius savo interneto svetainėje paskelbia tvarkos aprašą, pagal kurį vartotojai gali susipažinti su išmaniųjų apskaitos sistemų diegimo planu, ir informaciją apie išmaniųjų apskaitos sistemų diegimo etapų pradžią ir pabaigą. Prieš įdiegiant išmaniąją apskaitos sistemą arba jos įrengimo metu skirstomųjų tinklų operatorius vartotojams teikia informaciją apie visas išmaniosios apskaitos sistemos galimybes, susijusias su išmaniojo apskaitos prietaiso rodmenų valdymu ir energijos vartojimo stebėjimu. Tarybai patvirtinus teigiamus išmaniųjų apskaitos sistemų ilgalaikių sąnaudų ir numatomos naudos rinkai ir atskiriems vartotojams ekonominio vertinimo rezultatus, išmaniosios apskaitos sistemos turi būti įdiegtos bent 80 procentų vartotojų per 7 metus po šio vertinimo atlikimo arba ne vėliau kaip iki 2024 m. gruodžio 31 d., jeigu išmaniosios apskaitos sistemos pradėtos diegti iki 2019 m. liepos 4 d.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2282](../../pakeitimai/2020/XIII-2900.md), 2023-11-23, paskelbta TAR 2023-11-29, i. k. 2023-23024
 
 8. Pirmuoju etapu išmaniosios apskaitos sistemos diegiamos be atskiro vartotojo sutikimo ar prašymo. Skirstomųjų tinklų operatoriui pabaigus išmaniųjų apskaitos sistemų diegimo pirmąjį etapą, vartotojas įgyja teisę prašyti įdiegti išmaniąją apskaitos sistemą anksčiau, negu nustoja galioti vartotojo įprasto apskaitos prietaiso teisinis metrologinis patvirtinimas. Išmanioji apskaitos sistema diegiama vartotojo prašymu, tokiam vartotojui padengus Tarybos nustatytą išlaidų, susijusių su išmaniosios apskaitos sistemos diegimu, dalį, kuri negali būti mažesnė kaip 50 procentų, arba nemokamai, kai tokį prašymą pateikia pažeidžiamas vartotojas ar vartotojas, kuris yra neįgalusis, kaip jis apibrėžtas Lietuvos Respublikos neįgaliųjų socialinės integracijos įstatyme. Skirstomųjų tinklų operatorius užtikrina, kad išmanioji apskaitos sistema būtų įdiegiama per protingą terminą, ne ilgesnį kaip 4 mėnesiai nuo vartotojo prašymo gavimo dienos.
 
@@ -3082,6 +3090,10 @@ Straipsnio dalies numeracijos pakeitimas:
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XII-2704](../../pakeitimai/2016/XII-2704.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26485
 [Nr. XIII-604](../../pakeitimai/2017/XIII-604.md), 2017-07-04, paskelbta TAR 2017-07-17, i. k. 2017-12305
+
+13. Dėl teisės aktų projektų, kuriais siūloma keisti šio straipsnio 7 dalyje nustatytus sąskaitų turinio reikalavimus, yra konsultuojamasi su vartotojų asociacijomis Teisėkūros pagrindų įstatymo nustatyta tvarka.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2282](../../pakeitimai/2020/XIII-2900.md), 2023-11-23, paskelbta TAR 2023-11-29, i. k. 2023-23024
 
 52 straipsnis. Buitinių vartotojų teisių apsaugos priemonės
 
@@ -3444,7 +3456,9 @@ Straipsnio pakeitimai:
 
 611 straipsnis. Vartotojo ir paklausos telkėjo sutartis
 
-1. Vartotojas, nusprendęs dalyvauti telkiant elektros energijos paklausą, turintis tam tinkamą elektros apskaitos prietaisą, sudaro sutartį su paklausos telkėju dėl paklausos telkimo paslaugų. Vartotojas turi teisę sudaryti tokią sutartį su nepriklausomu paklausos telkėju arba su tiekėju, kuris vartotojui tiekia elektros energiją, kaip nurodyta šio įstatymo 41 straipsnio 4 dalyje. Sutartį su nepriklausomu paklausos telkėju vartotojas gali sudaryti be tiekėjo, kuris vartotojui tiekia elektros energiją, sutikimo.
+1. Vartotojas, nepriklausomai nuo pasirinkto elektros energijos rinkos dalyvio, turi teisę iš jo pirkti ir (ar) jam parduoti elektros energijos paslaugas, įskaitant dalyvavimą telkiant elektros energijos paklausą, kai tai nėra susiję su vartotojui pagal su nepriklausomu tiekėju sudarytą elektros energijos tiekimo sutartį teikiama elektros energijos tiekimo paslauga. Vartotojas, nusprendęs dalyvauti telkiant elektros energijos paklausą, turintis tam tinkamą elektros apskaitos prietaisą, sudaro sutartį su paklausos telkėju dėl paklausos telkimo paslaugų. Vartotojas turi teisę sudaryti tokią sutartį su nepriklausomu paklausos telkėju arba su tiekėju, kuris vartotojui tiekia elektros energiją, kaip nurodyta šio įstatymo 41 straipsnio 4 dalyje. Sutartį su nepriklausomu paklausos telkėju vartotojas gali sudaryti be tiekėjo, kuris vartotojui tiekia elektros energiją, sutikimo.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2282](../../pakeitimai/2020/XIII-2900.md), 2023-11-23, paskelbta TAR 2023-11-29, i. k. 2023-23024
 
 2. Vartotojo ir paklausos telkėjo sutartis yra konfidenciali ir gali būti atskleista tik perdavimo sistemos operatoriui ir tinklų operatoriui, prie kurio valdomų tinklų yra prijungti vartotojo įrenginiai, ir priežiūros institucijoms. Vartotojas turi teisę kitiems asmenims atskleisti informaciją apie sutarties su paklausos telkėju sudarymo faktą, tačiau negali atskleisti šios sutarties nuostatų ir sąlygų turinio, negavęs paklausos telkėjo rašytinio sutikimo.
 
