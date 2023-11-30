@@ -180,9 +180,12 @@ Straipsnio pakeitimai:
 
 13 straipsnis. Trečiojo amžiaus universitetas
 
-1. Trečiojo amžiaus universitetas – neformaliojo suaugusiųjų švietimo ir tęstinio mokymosi teikėjas, jo padalinys arba neformaliojo suaugusiųjų švietimo ir tęstinio mokymosi programa, teikiantys vyresnio amžiaus asmenų neformalųjį švietimą ir tęstinį mokymąsi, tenkinantys jų žinių, kompetencijos plėtotės ir kultūrinius poreikius.
+1. Trečiojo amžiaus universitetas – neformaliojo suaugusiųjų švietimo ir tęstinio mokymosi teikėjas, jo padalinys, senatvės pensijos amžių sukakusiems asmenims teikiantis neformalųjį švietimą ir tęstinį mokymąsi, tenkinantis jų žinių, kompetencijų plėtotės ir kultūrinius poreikius.
 
-2. Trečiojo amžiaus universitetas vyresnio amžiaus asmenų neformaliajam švietimui ir tęstiniam mokymuisi vykdyti, jų žinių, kompetencijos plėtotės ir kultūriniams poreikiams tenkinti gali gauti konkurso būdu valstybės paramą.
+2. Trečiojo amžiaus universitetams ir kitiems neformaliojo suaugusiųjų švietimo ir tęstinio mokymosi teikėjams asmenų, sukakusių senatvės pensijos amžių, neformaliajam švietimui ir tęstiniam mokymuisi vykdyti, jų žinių, kompetencijų plėtotės ir pilietiniams, socialiniams, kultūriniams poreikiams tenkinti skirtas finansavimas iš valstybės biudžeto skiriamas švietimo, mokslo ir sporto ministro nustatyta tvarka ir (arba) iš savivaldybės biudžeto savivaldybės mero nustatyta tvarka.
+
+Straipsnio pakeitimai:
+[Nr. XIV-1932](../../pakeitimai/2023/XIV-1932.md), 2023-05-09, paskelbta TAR 2023-05-15, i. k. 2023-09151
 
 14 straipsnis. Andragogo profesija
 
