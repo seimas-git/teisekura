@@ -819,7 +819,10 @@ Straipsnio pakeitimai:
 
 172 straipsnis. Apmokestinamųjų pajamų mažinimas dėl filmo arba jo dalies gamybai neatlygintinai suteiktų lėšų
 
-1. Apskaičiuojant pelno mokestį, šio straipsnio nustatyta tvarka iš apmokestinamųjų pajamų gali būti atimamos neatlygintinai Lietuvos filmo gamintojui laikotarpiu nuo 2019 m. sausio 1 d. iki 2023 m. gruodžio 31 d. suteiktos lėšos filmo ar jo dalies gamybai Lietuvos Respublikoje, kai:
+1. Apskaičiuojant pelno mokestį, šiame straipsnyje nustatyta tvarka iš apmokestinamųjų pajamų gali būti atimamos neatlygintinai Lietuvos filmo gamintojui laikotarpiu nuo 2019 m. sausio 1 d. iki 2028 m. gruodžio 31 d. suteiktos lėšos filmo ar jo dalies gamybai Lietuvos Respublikoje, kai:
+TAR pastaba: 1 dalies nuostatos taikomos apskaičiuojant ir deklaruojant 2024 metų ir vėlesnių mokestinių laikotarpių pelno mokestį.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2296](../../pakeitimai/2023/XIV-2296.md), 2023-12-05, paskelbta TAR 2023-12-14, i. k. 2023-24166
 
 1) filmas atitinka Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos nustatytus kultūrinio turinio ir gamybos vertinimo kriterijus ir
 
@@ -1746,10 +1749,11 @@ Straipsnio dalies pakeitimai:
 
 3. Šio straipsnio 1 dalyje nurodytas faktiškai patirtų išlaidų dydis turi būti sumažintas tam tikslui panaudotų nacionalinio biudžeto, Valstybinio socialinio draudimo fondo biudžeto, Privalomojo sveikatos draudimo fondo biudžeto, kitų valstybės pinigų fondų, savivaldybių fondų, Europos Sąjungos ir kitos finansinės paramos lėšų suma, jeigu tokios lėšos ar tokia parama buvo gauta.
 
-4. Šiame straipsnyje nustatyta tvarka apmokestinamasis pelnas gali būti sumažintas tik per 2009–2023 metų mokestinius laikotarpius patirtomis išlaidomis.
-TAR pastaba. 4 dalies nuostatos taikomos apskaičiuojant 2018 metų ir vėlesnių metų mokestinių laikotarpių pelno mokestį.
+4. Šiame straipsnyje nustatyta tvarka apmokestinamasis pelnas gali būti sumažintas tik per 2009–2028 metų mokestinius laikotarpius patirtomis išlaidomis.
+TAR pastaba: 4 dalies nuostatos taikomos apskaičiuojant ir deklaruojant 2024 metų ir vėlesnių mokestinių laikotarpių pelno mokestį.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-842](../../pakeitimai/2017/XIII-842.md), 2017-12-07, paskelbta TAR 2017-12-22, i. k. 2017-20681
+[Nr. XIV-2296](../../pakeitimai/2023/XIV-2296.md), 2023-12-05, paskelbta TAR 2023-12-14, i. k. 2023-24166
 
 5. Ilgalaikis turtas, dėl kurio įsigijimo šiame straipsnyje nustatyta tvarka buvo sumažintas apmokestinamasis pelnas, vieneto veikloje turi būti naudojamas ne trumpiau negu 3 metus. Jeigu toks ilgalaikis turtas naudojamas vieneto veikloje trumpiau, išskyrus vieneto pabaigą ir atvejus, kai turtas nebenaudojamas ar perleidžiamas dėl teisės aktų reikalavimų, prarandamas dėl nenugalimos jėgos (force majeure) ar nusikalstamos trečiųjų asmenų veiklos, dėl sumažinto apmokestinamojo pelno neapskaičiuotas pelno mokestis turi būti sumokėtas į valstybės biudžetą perskaičiuojant ir apmokestinant praėjusių mokestinių laikotarpių apmokestinamuosius pelnus. Toks perskaičiavimas neatliekamas, kai ilgalaikis turtas naudojamas vieneto veikloje trumpiau negu 3 metus dėl to, kad reorganizavimo ar perleidimo atvejais pereina įsigyjančiajam vienetui, tačiau tik tuo atveju, jeigu įsigyjantysis vienetas perimtą turtą naudoja iki tol, kol sueis 3 metai nuo ilgalaikio turto naudojimo jį perleidusiame vienete pradžios. Įsigyjantysis vienetas, perėmęs ilgalaikį turtą reorganizavimo ar perleidimo atvejais ar dėl teisės aktų reikalavimų, gali tęsti apmokestinamojo pelno sumažinimą, kaip tai būtų daręs ilgalaikį turtą perleidęs ir galimybių dėl tokio ilgalaikio turto įsigijimo sumažinti apmokestinamąjį pelną netekęs vienetas.
 
@@ -2870,3 +2874,8 @@ Lietuvos Respublikos pelno mokesčio įstatymo Nr. IX-675 31 straipsnio pakeitim
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2038](../../pakeitimai/2023/XIV-2038.md), 2023-06-08, paskelbta TAR 2023-06-22, i. k. 2023-12400
 Lietuvos Respublikos pelno mokesčio įstatymo Nr. IX-675 2 straipsnio pakeitimo įstatymas
+
+27.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2296](../../pakeitimai/2023/XIV-2296.md), 2023-12-05, paskelbta TAR 2023-12-14, i. k. 2023-24166
+Lietuvos Respublikos pelno mokesčio įstatymo Nr. IX-675 17-2 ir 46-1 straipsnių pakeitimo įstatymas
