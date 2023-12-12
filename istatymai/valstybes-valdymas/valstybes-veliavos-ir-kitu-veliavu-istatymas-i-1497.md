@@ -1,10 +1,5 @@
 Įstatymas paskelbtas: Lietuvos aidas 1991, Nr. 132-0; Žin. 1991, Nr.20-517, i. k. 0911010ISTA00I-1497
 
-TAR pastaba. Įsigaliojus (2019-07-01) įstatymui Nr. XIII-2140, statutinių institucijų veiklą reglamentuojančiuose teisės aktuose vartojama sąvoka „štandartas“ atitinka šiame įstatyme vartojamą sąvoką „statutinės institucijos vėliava“.
-Lietuvos Respublikos Seimas, Įstatymas
-[Nr. XIII-2140](../../pakeitimai/2019/XIII-2140.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09399
-Lietuvos Respublikos valstybės vėliavos ir kitų vėliavų įstatymo Nr. I-1497 1, 2, 4, 13 straipsnių ir penktojo skirsnio pavadinimo pakeitimo įstatymas
-
 Nauja redakcija nuo 2004-09-01:
 [Nr. IX-2331](../../pakeitimai/2004/IX-2331.md), 2004-07-08, Žin. 2004, Nr. 115-4274 (2004-07-24), i. k. 1041010ISTA0IX-2331
 
@@ -177,10 +172,11 @@ LIETUVOS VALSTYBĖS VĖLIAVA
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1020](../../pakeitimai/2018/XIII-1020.md), 2018-01-12, paskelbta TAR 2018-01-22, i. k. 2018-00964
 
-2. Valstybės švenčių dienomis Lietuvos valstybės vėliava keliama prie, virš ar ant šių pastatų: prie kitų valstybės ir savivaldybių institucijų bei įstaigų, kitų įstaigų, įmonių ir organizacijų, nesvarbu, kokia jų nuosavybės forma, taip pat gyvenamųjų namų.
+2. Valstybės švenčių dienomis Lietuvos valstybės vėliava keliama prie, virš ar ant šių pastatų: prie kitų valstybės ir savivaldybių institucijų bei įstaigų, kitų įstaigų, įmonių ir organizacijų, nesvarbu, kokia jų nuosavybės forma, taip pat gyvenamųjų namų, išskyrus gyvenamuosius namus, kuriuose nėra nuolat gyvenama.
 Straipsnio dalies pakeitimai:
 [Nr. X-604](../../pakeitimai/2006/X-604.md), 2006-05-11, Žin., 2006, Nr. 60-2119 (2006-05-27), i. k. 1061010ISTA000X-604
 [Nr. XI-1621](../../pakeitimai/2011/XI-1621.md), 2011-10-13, Žin., 2011, Nr. 129-6110 (2011-10-27), i. k. 1111010ISTA0XI-1621
+[Nr. XIV-2320](../../pakeitimai/2023/XIV-2320.md), 2023-12-12, paskelbta TAR 2023-12-22, i. k. 2023-25074
 
 3. Lietuvos valstybės vėliava taip pat keliama:
 
@@ -569,3 +565,8 @@ Lietuvos Respublikos valstybės vėliavos ir kitų vėliavų įstatymo Nr. I-149
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2140](../../pakeitimai/2019/XIII-2140.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09399
 Lietuvos Respublikos valstybės vėliavos ir kitų vėliavų įstatymo Nr. I-1497 1, 2, 4, 13 straipsnių ir penktojo skirsnio pavadinimo pakeitimo įstatymas
+
+19.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2320](../../pakeitimai/2023/XIV-2320.md), 2023-12-12, paskelbta TAR 2023-12-22, i. k. 2023-25074
+Lietuvos Respublikos valstybės vėliavos ir kitų vėliavų įstatymo Nr. I-1497 5 straipsnio pakeitimo įstatymas
