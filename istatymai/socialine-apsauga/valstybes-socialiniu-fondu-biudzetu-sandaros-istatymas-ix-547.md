@@ -1,9 +1,9 @@
 Įstatymas paskelbtas: Žin. 2001, Nr. 91-3190, i. k. 1011010ISTA00IX-547
 
-TAR pastaba. Įstatymas Nr. XIV-1966  taikomas rengiant ir tvirtinant 2024 metų ir vėlesnių metų valstybės socialinių fondų biudžetų projektus, taip pat vykdant 2024 metų ir vėlesnių metų valstybės socialinių fondų biudžetus ir atsiskaitant už jų vykdymą. 2023 metų Valstybinio socialinio draudimo fondo biudžetas, 2023 metų Garantinio fondo lėšų sąmata ir 2023 metų Ilgalaikio darbo išmokų fondo lėšų sąmata vykdomi pagal įstatymų nuostatas, galiojusias iki įstatymo Nr.  XIV-1966  įsigaliojimo dienos (2023-07-02).
+TAR pastaba. 2023-12-14 įstatymas Nr. XIV-2326 taikomas rengiant 2025 ir vėlesnių metų Valstybės socialinių fondų biudžetų rodiklių patvirtinimo įstatymo projektus.
 Lietuvos Respublikos Seimas, Įstatymas
-[Nr. XIV-1966](../../pakeitimai/2023/XIV-1966.md), 2023-05-23, paskelbta TAR 2023-05-30, i. k. 2023-10359
-Lietuvos Respublikos valstybinio socialinio draudimo fondo biudžeto sandaros įstatymo Nr. IX-547 pakeitimo įstatymas
+[Nr. XIV-2326](../../pakeitimai/2023/XIV-2326.md), 2023-12-14, paskelbta TAR 2023-12-23, i. k. 2023-25313
+Lietuvos Respublikos valstybės socialinių fondų biudžetų sandaros įstatymo Nr. IX-547 2, 3, 4 ir 10 straipsnių pakeitimo įstatymas
 
 Nauja redakcija nuo 2023-07-02:
 [Nr. XIV-1966](../../pakeitimai/2023/XIV-1966.md), 2023-05-23, paskelbta TAR 2023-05-30, i. k. 2023-10359
@@ -51,7 +51,9 @@ BENDROSIOS NUOSTATOS
 
 12. Valstybinio socialinio draudimo fondas (toliau – VSDF) – valstybės socialinis fondas, kuriame kaupiamos turto ir įsipareigojimų, susijusių su šio fondo administravimo įstaigų administruojamomis socialinio draudimo įmokomis ir išmokomis, sumos ir kitos sumos, susijusios su šio fondo administravimo įstaigų atliekamomis funkcijomis, kurios joms pavestos teisės aktais, reglamentuojančiais šio fondo veiklą.
 
-13. Valstybinio socialinio draudimo fondo biudžeto struktūrinio postūmio užduotis (toliau – VSDF biudžeto struktūrinio postūmio užduotis) – Lietuvos Respublikos valstybės socialinių fondų biudžetų rodiklių patvirtinimo įstatymu tvirtinama tam tikrų kalendorinių metų Valstybinio socialinio draudimo fondo biudžeto struktūrinio rezultato rodiklio postūmio, palyginti su prieš tai buvusiais kalendoriniais metais, užduotis, matuojama kaip procentas nuo bendrojo vidaus produkto to meto kainomis.
+13. Neteko galios nuo 2024-03-01
+Straipsnio dalies naikinimas:
+[Nr. XIV-2326](../../pakeitimai/2023/XIV-2326.md), 2023-12-14, paskelbta TAR 2023-12-23, i. k. 2023-25313
 
 14. Valstybinio socialinio draudimo fondo biudžeto struktūrinio rezultato rodiklis (toliau – VSDF biudžeto struktūrinio rezultato rodiklis) – pagal ekonominį ciklą patikslintas Valstybinio socialinio draudimo fondo biudžeto rezultato rodiklis, parodantis, koks būtų Valstybinio socialinio draudimo fondo biudžeto rezultatas, jeigu faktinis bendrasis vidaus produktas būtų lygus potencialiam bendrajam vidaus produktui, kai netaikytos laikinojo poveikio priemonės – su ekonomikos cikliniais svyravimais nesusiję veiksniai, kurie paveikia Valstybinio socialinio draudimo fondo biudžeto rodiklius tik nurodytu laikotarpiu, sumažindami (ar padidindami) Valstybinio socialinio draudimo fondo biudžeto rezultato rodiklį ar Valstybinio socialinio draudimo fondo biudžeto sukauptą skolą (vienkartinis poveikis) arba pagerindami (ar pablogindami) Valstybinio socialinio draudimo fondo biudžeto būklę jo būklės ateityje sąskaita.
 
@@ -70,7 +72,9 @@ VALSTYBĖS SOCIALINIŲ FONDŲ BIUDŽETŲ PAJAMOS IR SĄNAUDOS
 
 2. Valstybės socialinių fondų biudžetų pajamų ir sąnaudų klasifikaciją pagal jų pobūdį ir paskirtį tvirtina Valstybinio socialinio draudimo fondo valdybos prie Socialinės apsaugos ir darbo ministerijos (toliau – VSDF valdyba) direktorius.
 
-3. Valstybės socialinių fondų biudžetų pajamos ir sąnaudos biudžetiniams metams planuojamos atsižvelgiant į kitiems biudžetiniams metams numatomus socialinio draudimo įmokų tarifus, socialinių išmokų dydžius, planuojamas gauti lėšas iš valstybės biudžeto ir (ar) kitų valstybės piniginių išteklių, Lietuvos Respublikos finansų ministerijos parengtą atitinkamų metų ekonominės raidos scenarijų (toliau – ekonominės raidos scenarijus), pajamų, sąnaudų ir kitų rodiklių kitimo per paskutinius 2 metus tendencijas. Valstybės socialinių fondų biudžetų planavimo metodiką tvirtina VSDF valdybos direktorius.
+3. Valstybės socialinių fondų biudžetų pajamos ir sąnaudos biudžetiniams metams planuojamos atsižvelgiant į Lietuvos Respublikos tam tikrų metų biudžeto patvirtinimo įstatymo projektu siūlomas patvirtinti valstybės socialinių fondų biudžetų agreguotas pajamų sumas, valstybės socialinių fondų biudžetams paskirstytas agreguoto asignavimų limito dalis, kitiems biudžetiniams metams numatomus socialinio draudimo įmokų tarifus, socialinių išmokų dydžius, planuojamas gauti lėšas iš valstybės biudžeto ir (ar) kitų valstybės piniginių išteklių, Lietuvos Respublikos finansų ministerijos parengtą atitinkamų metų ekonominės raidos scenarijų (toliau – ekonominės raidos scenarijus), pajamų, sąnaudų ir kitų rodiklių kitimo per paskutinius 2 metus tendencijas. Valstybės socialinių fondų biudžetų planavimo metodiką tvirtina VSDF valdybos direktorius.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2326](../../pakeitimai/2023/XIV-2326.md), 2023-12-14, paskelbta TAR 2023-12-23, i. k. 2023-25313
 
 4 straipsnis. VSDF biudžeto pajamos
 
@@ -88,7 +92,9 @@ VALSTYBĖS SOCIALINIŲ FONDŲ BIUDŽETŲ PAJAMOS IR SĄNAUDOS
 
 2. VSDF biudžeto pajamas sudarančios socialinio draudimo įmokos skirstomos pagal socialinio draudimo rūšis, nurodytas Valstybinio socialinio draudimo įstatymo 3 straipsnio 1 dalies 1–5 punktuose.
 
-3. VSDF biudžeto pajamoms priskiriamos iš valstybės biudžeto Valstybinio socialinio draudimo įstatymo 14 straipsnio 3 dalyje ir 23 straipsnio 1 dalyje nurodytais atvejais gaunamos lėšos. Lėšų VSDF biudžetui iš valstybės biudžeto skiriama atsižvelgiant ir į VSDF finansinę padėtį, kai dėl Seimo ar Lietuvos Respublikos Vyriausybės priimtų teisės aktų padidėja VSDF sąnaudos arba sumažėja jo pajamos, o atskirų socialinio draudimo rūšių įmokų tarifai nekeičiami arba keičiami nepakankamai. Sprendimą dėl šių lėšų iš valstybės biudžeto skyrimo priima Seimas, priimdamas Lietuvos Respublikos atitinkamų metų valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatymą ir tvirtindamas atitinkamų biudžetinių metų VSDF biudžetą.
+3. VSDF biudžeto pajamoms priskiriamos iš valstybės biudžeto Valstybinio socialinio draudimo įstatymo 14 straipsnio 3 dalyje ir 23 straipsnio 1 dalyje nurodytais atvejais gaunamos lėšos. Lėšų VSDF biudžetui iš valstybės biudžeto skiriama atsižvelgiant ir į VSDF finansinę padėtį, kai dėl Seimo ar Lietuvos Respublikos Vyriausybės priimtų teisės aktų padidėja VSDF sąnaudos arba sumažėja jo pajamos, o atskirų socialinio draudimo rūšių įmokų tarifai nekeičiami arba keičiami nepakankamai. Sprendimą dėl šių lėšų iš valstybės biudžeto skyrimo priima Seimas, priimdamas tam tikrų metų biudžeto patvirtinimo įstatymą ir tvirtindamas atitinkamų biudžetinių metų VSDF biudžetą.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2326](../../pakeitimai/2023/XIV-2326.md), 2023-12-14, paskelbta TAR 2023-12-23, i. k. 2023-25313
 
 5 straipsnis. VSDF biudžeto sąnaudos
 
@@ -167,7 +173,9 @@ VALSTYBĖS SOCIALINIŲ FONDŲ BIUDŽETŲ PROJEKTŲ RENGIMAS IR TVIRTINIMAS
 
 10 straipsnis. Valstybės socialinių fondų biudžetų projektų rengimo ir teikimo Seimui tvarka
 
-1. Valstybės socialinių fondų biudžetų projektus kartu su Valstybės socialinių fondų biudžetų rodiklių patvirtinimo įstatymo projektu, vadovaudamasi šio įstatymo, Valstybinio socialinio draudimo įstatymo, Garantijų darbuotojams jų darbdaviui tapus nemokiam ir ilgalaikio darbo išmokų įstatymo nuostatomis bei socialinės apsaugos ir darbo ministro tvirtinamomis valstybės socialinių fondų biudžetų sudarymo ir vykdymo taisyklėmis, atsižvelgdama į naujausią Finansų ministerijos parengtą ir paskelbtą ekonominės raidos scenarijų, valstybės biudžeto ir savivaldybių biudžetų preliminarius pagrindinius rodiklius, rengia ir su Lietuvos Respublikos socialinės apsaugos ir darbo ministerija suderina VSDF valdyba. Kartu su Valstybės socialinių fondų biudžetų rodiklių patvirtinimo įstatymo projektu parengiamas valstybės socialinių fondų biudžetų projektų aiškinamasis raštas, kitų dvejų biudžetinių metų numatomų valstybės socialinių fondų biudžetų rodiklių prognozė ir kita informacija.
+1. Valstybės socialinių fondų biudžetų projektus kartu su Valstybės socialinių fondų biudžetų rodiklių patvirtinimo įstatymo projektu, vadovaudamasi šio įstatymo, Valstybinio socialinio draudimo įstatymo, Garantijų darbuotojams jų darbdaviui tapus nemokiam ir ilgalaikio darbo išmokų įstatymo, Biudžeto sandaros įstatymo nuostatomis bei socialinės apsaugos ir darbo ministro tvirtinamomis valstybės socialinių fondų biudžetų sudarymo ir vykdymo taisyklėmis, atsižvelgdama į naujausią Finansų ministerijos parengtą ir paskelbtą ekonominės raidos scenarijų, valstybės biudžeto ir savivaldybių biudžetų preliminarius pagrindinius rodiklius, rengia ir su Lietuvos Respublikos socialinės apsaugos ir darbo ministerija suderina VSDF valdyba. Kartu su Valstybės socialinių fondų biudžetų rodiklių patvirtinimo įstatymo projektu parengiamas valstybės socialinių fondų biudžetų projektų aiškinamasis raštas, kitų dvejų biudžetinių metų numatomų valstybės socialinių fondų biudžetų rodiklių prognozė ir kita informacija.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2326](../../pakeitimai/2023/XIV-2326.md), 2023-12-14, paskelbta TAR 2023-12-23, i. k. 2023-25313
 
 2. Valstybės socialinių fondų biudžetų projektų aiškinamajame rašte ir kitoje informacijoje pateikiama informacija apie numatomus Valstybinio socialinio draudimo įstatymo 3 straipsnio 1 dalies 1–5 punktuose nurodytų atskirų socialinio draudimo rūšių rezultatus, kitų biudžetinių metų valstybės socialinių fondų įplaukas ir išlaidas, taip pat pateikiami lydimieji dokumentai ir pagrindimai.
 
@@ -413,3 +421,8 @@ Lietuvos Respublikos valstybinio socialinio draudimo fondo biudžeto sandaros į
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1966](../../pakeitimai/2023/XIV-1966.md), 2023-05-23, paskelbta TAR 2023-05-30, i. k. 2023-10359
 Lietuvos Respublikos valstybinio socialinio draudimo fondo biudžeto sandaros įstatymo Nr. IX-547 pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2326](../../pakeitimai/2023/XIV-2326.md), 2023-12-14, paskelbta TAR 2023-12-23, i. k. 2023-25313
+Lietuvos Respublikos valstybės socialinių fondų biudžetų sandaros įstatymo Nr. IX-547 2, 3, 4 ir 10 straipsnių pakeitimo įstatymas
