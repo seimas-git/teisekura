@@ -1,10 +1,5 @@
 Įstatymas paskelbtas: Žin. 2000, Nr. 64-1928, i. k. 1001010ISTAIII-1857
 
-TAR pastaba. Įstatymo Nr. XIV-1737 nuostatos, susijusios su kariūnų materialine atsakomybe, taikomos, kai žala yra padaryta po įstatymo Nr. XIV-1737 įsigaliojimo (2023-01-05)
-Lietuvos Respublikos Seimas, Įstatymas
-[Nr. XIV-1737](../../pakeitimai/2022/XIV-1737.md), 2022-12-22, paskelbta TAR 2023-01-04, i. k. 2023-00150
-Lietuvos Respublikos karių materialinės atsakomybės įstatymo Nr. VIII-1857 2, 4, 5, 10, 19, 21, 23, 25 ir 26 straipsnių pakeitimo įstatymas
-
 LIETUVOS RESPUBLIKOS KARIŲ MATERIALINĖS ATSAKOMYBĖS ĮSTATYMAS
 
 2000 m. liepos 17 d. Nr. VIII-1857
@@ -87,7 +82,9 @@ KARIŲ MATERIALINĖ ATSAKOMYBĖ
 
 1. Profesinės karo tarnybos kariai už tarnybos turto, piniginių lėšų ar kitų materialinių vertybių praradimą, sugadinimą ar sunaikinimą, padarytą dėl neatsargumo einant tarnybines pareigas, atsako pusės jų padarytos žalos dydžio suma, bet ne didesne kaip trys profesinės karo tarnybos kario mėnesiniai tarnybiniai atlyginimai.
 
-2. Privalomosios pradinės karo tarnybos kariai už tarnybos turto, piniginių lėšų ar kitų materialinių vertybių praradimą, sugadinimą ar sunaikinimą, padarytą dėl neatsargumo einant tarnybines pareigas, atsako pusės jų padarytos žalos dydžio suma, bet ne didesne kaip du Lietuvos Respublikos Seimo patvirtinti atitinkamų metų pareiginės algos (atlyginimo) baziniai dydžiai, kurie taikomi apskaičiuojant valstybės politikų, teisėjų, valstybės pareigūnų, valstybės tarnautojų ir valstybės ir savivaldybių biudžetinių įstaigų darbuotojų pareigines algas (atlyginimus) (toliau – pareiginės algos bazinis dydis).
+2. Privalomosios pradinės karo tarnybos kariai už tarnybos turto, piniginių lėšų ar kitų materialinių vertybių praradimą, sugadinimą ar sunaikinimą, padarytą dėl neatsargumo einant tarnybines pareigas, atsako pusės jų padarytos žalos dydžio suma, bet ne didesne kaip 0,2 Lietuvos Respublikos pareiginės algos (atlyginimo) bazinio dydžio nustatymo ir asignavimų darbo užmokesčiui perskaičiavimo įstatyme nustatyto pareiginės algos (atlyginimo) bazinio dydžio (toliau – pareiginės algos bazinis dydis).
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2370](../../pakeitimai/2023/XIV-2370.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25624
 
 3. Kariai savanoriai ir kiti savanoriškos nenuolatinės karo tarnybos kariai, taip pat aktyviojo kariuomenės personalo rezervo kariai, pašaukti į tarnybą, pratybas ar mokymus, už tarnybos turto, piniginių lėšų ar kitų materialinių vertybių praradimą, sugadinimą ar sunaikinimą, padarytą dėl neatsargumo einant tarnybines pareigas, atsako pusės jų padarytos žalos dydžio suma, bet ne didesne kaip mėnesinis tarnybą aktyviajame kariuomenės personalo rezerve arba savanorišką nenuolatinę karo tarnybą atliekančio kario tarnybinis atlyginimas.
 
@@ -598,3 +595,8 @@ Lietuvos Respublikos karių materialinės atsakomybės įstatymo Nr. VIII-1857 1
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1737](../../pakeitimai/2022/XIV-1737.md), 2022-12-22, paskelbta TAR 2023-01-04, i. k. 2023-00150
 Lietuvos Respublikos karių materialinės atsakomybės įstatymo Nr. VIII-1857 2, 4, 5, 10, 19, 21, 23, 25 ir 26 straipsnių pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2370](../../pakeitimai/2023/XIV-2370.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25624
+Lietuvos Respublikos karių materialinės atsakomybės įstatymo Nr. VIII-1857 4 straipsnio pakeitimo įstatymas
