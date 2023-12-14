@@ -1,10 +1,5 @@
 Įstatymas paskelbtas: Žin. 1997, Nr. 69-1736, i. k. 0971010ISTAVIII-375
 
-TAR pastaba. Lietuvos Respublikos Lietuvos šaulių sąjungos įstatymo 12 straipsnio 1 dalis ir 30 straipsnio 1–12 dalys, 13 dalies 1–5, 7–15 punktai ir 14–17 dalys įsigalioja 2022 m. gruodžio 1 d.
-Lietuvos Respublikos Seimas, Įstatymas
-[Nr. XIV-1506](../../pakeitimai/2022/XIV-1506.md), 2022-11-08, paskelbta TAR 2022-11-21, i. k. 2022-23364
-Lietuvos Respublikos Lietuvos šaulių sąjungos įstatymo Nr. VIII-375 pakeitimo įstatymas
-
 Nauja redakcija nuo 2023-01-01:
 [Nr. XIV-1506](../../pakeitimai/2022/XIV-1506.md), 2022-11-08, paskelbta TAR 2022-11-21, i. k. 2022-23364
 
@@ -453,9 +448,13 @@ LŠS STRUKTŪRA, CENTRINĖS INSTITUCIJOS IR MOKYMŲ CENTRAS
 
 9. Jeigu LŠS vadas yra profesinės karo tarnybos karys, jis gali būti nušalintas nuo pareigų Ministro Pirmininko teikimu Vyriausybės nutarimu Krašto apsaugos sistemos organizavimo ir karo tarnybos įstatyme nustatytais atvejais. Jeigu LŠS vadas yra savanorišką nenuolatinę karo tarnybą, tarnybą aktyviajame kariuomenės personalo rezerve atliekantis karys, atsargos karys ar ne vyresnis kaip 65 metų dimisijos karys, jis Ministro Pirmininko teikimu Vyriausybės nutarimu gali būti nušalintas nuo pareigų Darbo kodekse nustatytais atvejais.
 
-10. LŠS vadui mokamos pareiginės algos dydis yra lygus Krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo 60 straipsnio 3 dalyje nustatyta tvarka apskaičiuotam tarnybiniam atlyginimui, pridėjus 3,5 Seimo patvirtinto atitinkamų metų pareiginės algos bazinio dydžio, kuris taikomas apskaičiuojant valstybės politikų, teisėjų, valstybės pareigūnų, valstybės tarnautojų ir valstybės ir savivaldybių biudžetinių įstaigų darbuotojų pareigines algas (atlyginimus), priedą už atsakomybę per mėnesį.
+10. LŠS vadui mokamos pareiginės algos dydis yra lygus Krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo 60 straipsnio 3 dalyje nustatyta tvarka apskaičiuotam tarnybiniam atlyginimui, pridėjus 0,37 Lietuvos Respublikos pareiginės algos (atlyginimo) bazinio dydžio nustatymo ir asignavimų darbo užmokesčiui perskaičiavimo įstatyme nustatyto pareiginės algos (atlyginimo) bazinio dydžio priedą už atsakomybę per mėnesį. Priedo už atsakomybę dydis perskaičiuojamas taikant Pareiginės algos (atlyginimo) bazinio dydžio nustatymo ir asignavimų darbo užmokesčiui perskaičiavimo įstatymo nustatyta tvarka nacionalinėje kolektyvinėje sutartyje sutartą, Lietuvos Respublikos atitinkamų metų valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatyme nurodytą asignavimų darbo užmokesčiui indeksavimo dydį.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2371](../../pakeitimai/2023/XIV-2371.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25625
 
-11. Vyriausybė gali skirti LŠS vadui piniginę premiją už labai gerą tarnybos įvertinimą. Ši premija gali būti skiriama ne daugiau kaip kartą per metus ir negali viršyti LŠS vadui nustatytos pareiginės algos dydžio. LŠS vado tarnybos vertinimo tvarką nustato Vyriausybė.
+11. Vyriausybė gali skirti LŠS vadui piniginę premiją už labai gerą tarnybos įvertinimą. LŠS vadui, kuris yra profesinės karo tarnybos karys, piniginė premija gali būti skiriama už labai gerą ir puikų tarnybos įvertinimą. Ši premija gali būti skiriama ne daugiau kaip kartą per metus ir negali viršyti LŠS vadui nustatytos pareiginės algos dydžio. LŠS vado tarnybos vertinimo tvarką nustato Vyriausybė.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2371](../../pakeitimai/2023/XIV-2371.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25625
 
 12. Kai LŠS vadas nepaskirtas arba jis laikinai negali eiti pareigų, arba yra nušalintas nuo pareigų, LŠS vado pareigas laikinai eina vienas iš jo pavaduotojų. Kai LŠS vadas atleidžiamas ar nušalinamas nuo pareigų, LŠS vado pavaduotojui laikinai eiti LŠS vado pareigas paveda Vyriausybė.
 
@@ -692,7 +691,9 @@ PENKTASIS SKIRSNIS
 
 2. Jeigu kompetentinga valstybės institucija pateikia informaciją, kad šaulys nepadarė veikos ir (ar) nėra aplinkybių, dėl kurių jis neatitiktų šiame įstatyme nustatytų reikalavimų, asmens narystė LŠS atnaujinama. Jeigu yra duomenų apie šaulio galimai padarytą drausminį nusižengimą, nurodytą šio įstatymo 46 straipsnyje, pradedamas drausminio nusižengimo tyrimas.
 
-3. Šaulio prašymu šaulį į LŠS priėmusio LŠS vado ar jo įgalioto rinktinės vado sprendimu narystė LŠS sustabdoma dėl objektyvių priežasčių (ligos, nėštumo ir gimdymo atostogų, kai augina vaiką (įvaikį) iki 3 metų ar neįgalų vaiką iki 18 metų, prižiūri kitus šeimos narius, kuriems nustatytas mažesnis negu 55 procentų darbingumo lygis, arba šeimos narius, sukakusius senatvės pensijos amžių, kuriems nustatytas didelių ar vidutinių specialiųjų poreikių lygis).
+3. Šaulio prašymu šaulį į LŠS priėmusio LŠS vado ar jo įgalioto rinktinės vado sprendimu narystė LŠS sustabdoma dėl objektyvių priežasčių (ligos, nėštumo ir gimdymo atostogų, kai augina vaiką (įvaikį) iki 3 metų ar vaiką su negalia iki 18 metų, prižiūri kitus šeimos narius, kuriems nustatytas mažesnis negu 55 procentų dalyvumo (iki 2023 m. gruodžio 31 d. – darbingumo) lygis, arba šeimos narius, sukakusius senatvės pensijos amžių, kuriems nustatytas 15 ar 40 procentų dalyvumo (iki 2023 m. gruodžio 31 d. – atitinkamai didelių ar vidutinių specialiųjų poreikių) lygis.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2371](../../pakeitimai/2023/XIV-2371.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25625
 
 4. Sprendimas dėl narystės LŠS sustabdymo šaulio prašymu priimamas ne vėliau kaip per 14 darbo dienų nuo prašymo gavimo dienos.
 
@@ -1030,13 +1031,13 @@ SEPTINTASIS SKIRSNIS
 
 2. Šio straipsnio 1 dalyje nustatyta kompensacija lygiomis dalimis išmokama žuvusiojo sutuoktiniui (sugyventiniui), tėvui, motinai ir kiekvienam iš žuvusio šaulio išlaikytinių. Išlaikytiniai yra nedarbingi asmenys, kurie buvo žuvusiojo išlaikomi arba jo mirties dieną turėjo teisę gauti iš jo išlaikymą, taip pat žuvusiojo vaikai, gimę po jo mirties, nepilnamečiai vaikai (įvaikiai), iki jiems sukaks 18 metų, o vaikai, kurie mokosi pagal dienines ir nuolatines mokymo formas, – iki jiems sukaks 24 metai.
 
-3. Šauliui, kuris buvo sužalotas, susižalojo ar jo sveikata buvo kitaip sutrikdyta atliekant šaulio tarnybą, susijusią su padidėjusiu pavojumi ar padidėjusia rizika šaulio gyvybei ar sveikatai, taip pat šauliui, kuris buvo sužalotas ar jo sveikata kitaip sutrikdyta dėl šaulio tarnybos atlikimo ar šaulio statuso, atsižvelgiant į netekto darbingumo ir sveikatos sutrikdymo lygį, išmokama ši kompensacija, sumažinta priklausančios išmokėti Nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatyme nustatytos netekto darbingumo vienkartinės kompensacijos ar netekto darbingumo periodinės kompensacijos, mokėtinos ne daugiau kaip 12 mėnesių, dydžiu:
+3. Šauliui, kuris buvo sužalotas, susižalojo ar jo sveikata buvo kitaip sutrikdyta atliekant šaulio tarnybą, susijusią su padidėjusiu pavojumi ar padidėjusia rizika šaulio gyvybei ar sveikatai, taip pat šauliui, kuris buvo sužalotas ar jo sveikata kitaip sutrikdyta dėl šaulio tarnybos atlikimo ar šaulio statuso, atsižvelgiant į netekto dalyvumo (iki 2023 m. gruodžio 31 d. – darbingumo) ir sveikatos sutrikdymo lygį, išmokama ši kompensacija, sumažinta priklausančios išmokėti Nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatyme nustatytos netekto dalyvumo (iki 2023 m. gruodžio 31 d. – darbingumo) vienkartinės kompensacijos ar netekto dalyvumo (iki 2023 m. gruodžio 31 d. – darbingumo) periodinės kompensacijos, mokėtinos ne daugiau kaip 12 mėnesių, dydžiu:
 
-1) netekusiam 75–100 procentų darbingumo šauliui – 46,55 Vyriausybės nustatytos minimaliosios mėnesinės algos dydžio;
+1) netekusiam 75–100 procentų dalyvumo (iki 2023 m. gruodžio 31 d. – darbingumo) šauliui – 46,55 Vyriausybės nustatytos minimaliosios mėnesinės algos dydžio;
 
-2) netekusiam 60–70 procentų darbingumo šauliui – 37,24 Vyriausybės nustatytos minimaliosios mėnesinės algos dydžio;
+2) netekusiam 60–70 procentų dalyvumo (iki 2023 m. gruodžio 31 d. – darbingumo) šauliui – 37,24 Vyriausybės nustatytos minimaliosios mėnesinės algos dydžio;
 
-3) netekusiam 45–55 procentų darbingumo šauliui – 27,93 Vyriausybės nustatytos minimaliosios mėnesinės algos dydžio;
+3) netekusiam 45–55 procentų dalyvumo (iki 2023 m. gruodžio 31 d. – darbingumo) šauliui – 27,93 Vyriausybės nustatytos minimaliosios mėnesinės algos dydžio;
 
 4) sunkaus sveikatos sutrikdymo atveju – 18,62 Vyriausybės nustatytos minimaliosios mėnesinės algos dydžio;
 
@@ -1044,19 +1045,25 @@ SEPTINTASIS SKIRSNIS
 
 6) nežymaus sveikatos sutrikdymo atveju – 9,31 Vyriausybės nustatytos minimaliosios mėnesinės algos dydžio.
 
-4. Šauliui, kuris buvo sužalotas, susižalojo ar jo sveikata buvo kitaip sutrikdyta atliekant šaulio tarnybą kitais, negu nurodyta šio straipsnio 3 dalyje, atvejais, atsižvelgiant į netekto darbingumo ir sveikatos sutrikdymo lygį, išmokama ši kompensacija:
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2371](../../pakeitimai/2023/XIV-2371.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25625
 
-1) netekusiam 75–100 procentų darbingumo šauliui – 23,28 Vyriausybės nustatytos minimaliosios mėnesinės algos dydžio;
+4. Šauliui, kuris buvo sužalotas, susižalojo ar jo sveikata buvo kitaip sutrikdyta atliekant šaulio tarnybą kitais, negu nurodyta šio straipsnio 3 dalyje, atvejais, atsižvelgiant į netekto dalyvumo (iki 2023 m. gruodžio 31 d. – darbingumo) ir sveikatos sutrikdymo lygį, išmokama ši kompensacija:
 
-2) netekusiam 60–70 procentų darbingumo šauliui – 18,62 Vyriausybės nustatytos minimaliosios mėnesinės algos dydžio;
+1) netekusiam 75–100 procentų dalyvumo (iki 2023 m. gruodžio 31 d. – darbingumo) šauliui – 23,28 Vyriausybės nustatytos minimaliosios mėnesinės algos dydžio;
 
-3) netekusiam 45–55 procentų darbingumo šauliui – 13,97 Vyriausybės nustatytos minimaliosios mėnesinės algos dydžio;
+2) netekusiam 60–70 procentų dalyvumo (iki 2023 m. gruodžio 31 d. – darbingumo) šauliui – 18,62 Vyriausybės nustatytos minimaliosios mėnesinės algos dydžio;
+
+3) netekusiam 45–55 procentų dalyvumo (iki 2023 m. gruodžio 31 d. – darbingumo) šauliui – 13,97 Vyriausybės nustatytos minimaliosios mėnesinės algos dydžio;
 
 4) sunkaus sveikatos sutrikdymo atveju – 9,31 Vyriausybės nustatytos minimaliosios mėnesinės algos dydžio;
 
 5) nesunkaus sveikatos sutrikdymo atveju – 6,99 Vyriausybės nustatytos minimaliosios mėnesinės algos dydžio;
 
 6) nežymaus sveikatos sutrikdymo atveju – 4,66 Vyriausybės nustatytos minimaliosios mėnesinės algos dydžio.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2371](../../pakeitimai/2023/XIV-2371.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25625
 
 5. Šio straipsnio 1, 3 ir 4 dalyse nurodytos kompensacijos nemokamos šiais atvejais, jeigu:
 
@@ -1123,13 +1130,19 @@ AŠTUNTASIS SKIRSNIS
 
 7. Šaulys eiti rinktinės vado pavaduotojo pareigas skiriamas LŠS vado įsakymu, LŠS su juo sudaro darbo sutartį. Rinktinės vado pavaduotojui mokamos pareiginės algos dydis yra lygus kapitono (kapitono leitenanto) laipsnį turinčiam profesinės karo tarnybos kariui pirmaisiais ir vėlesniais tarnybos metais priklausančiam tarnybiniam atlyginimui atitinkamai pagal einant šias pareigas dirbtus metus. Antrą ir kitus kartus į rinktinės vado pavaduotojo pareigas paskirtam asmeniui mokamos pareiginės algos dydis yra lygus kapitono (kapitono leitenanto) laipsnį turinčiam profesinės karo tarnybos kariui atitinkamai pagal šį laipsnį ištarnautus metus priklausančiam tarnybiniam atlyginimui.
 
-8. Vyriausybė LŠS vado teikimu gali apdovanoti piniginėmis premijomis už labai gerą tarnybos įvertinimą LŠS vado pavaduotojus, LŠS vadas – rinktinių vadus, jų pavaduotojus ir mokymų centro viršininką. Premija gali būti skiriama ne daugiau kaip kartą per metus ir negali viršyti apdovanojamam asmeniui nustatytos pareiginės algos dydžio. LŠS vado pavaduotojų, rinktinių vadų, rinktinių vadų pavaduotojų ir mokymų centro viršininko tarnybos vertinimo tvarką nustato Vyriausybė.
+8. Vyriausybė LŠS vado teikimu gali apdovanoti piniginėmis premijomis už labai gerą tarnybos įvertinimą LŠS vado pavaduotojus, LŠS vadas – rinktinių vadus, jų pavaduotojus ir mokymų centro viršininką. LŠS vado pavaduotojams, rinktinių vadams, jų pavaduotojams ir mokymų centro viršininkui, kurie yra profesinės karo tarnybos kariai, piniginė premija gali būti skiriama už labai gerą ir puikų tarnybos įvertinimą. Premija gali būti skiriama ne daugiau kaip kartą per metus ir negali viršyti apdovanojamam asmeniui nustatytos pareiginės algos dydžio. LŠS vado pavaduotojų, rinktinių vadų, rinktinių vadų pavaduotojų ir mokymų centro viršininko tarnybos vertinimo tvarką nustato Vyriausybė.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2371](../../pakeitimai/2023/XIV-2371.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25625
 
 9. LŠS vado pavaduotojai, rinktinių vadai ir mokymų centro viršininkas yra tiesiogiai pavaldūs LŠS vadui, taip pat LŠS vado pavaduotojai atskaitingi LŠS vadui ir Vyriausybei, rinktinių vadai ir mokymų centro viršininkas – LŠS vadui ir LŠS Centro valdybai.
 
-10. Eiti kitas, ne LŠS vado pavaduotojo, rinktinės vado, rinktinės vado pavaduotojo ar mokymų centro viršininko, nuolatinės šaulio tarnybos pareigas šauliai gali būti skiriami LŠS vado įsakymu, LŠS su jais sudaro darbo sutartis. Kitų, ne LŠS vado pavaduotojo, rinktinės vado ar rinktinės vado pavaduotojo, nuolatinės šaulio tarnybos pareigų, kurias einantiems šauliams darbo užmokestis mokamas iš Krašto apsaugos ministerijai skiriamų valstybės biudžeto asignavimų, skirtų LŠS veiklai finansuoti, sąrašą LŠS Centro valdybos pritarimu LŠS vado teikimu tvirtina Vyriausybė, o šias pareigas einančių šaulių pareigybių aprašymus tvirtina, darbo apmokėjimo sistemą ir pareiginės algos pastoviosios dalies dydžius nustato LŠS vadas LŠS Centro valdybos pritarimu, suderinęs su krašto apsaugos ministru, mutatis mutandis vadovaudamasis Lietuvos Respublikos valstybės ir savivaldybių įstaigų darbuotojų darbo apmokėjimo ir komisijų narių atlygio už darbą įstatymo nuostatomis, taikomomis biudžetinių įstaigų darbuotojų pareigybių aprašymams, darbo apmokėjimo sistemai ir pareiginės algos pastoviosios dalies dydžiui nustatyti. Kitų nuolatinės šaulio tarnybos pareigų, kurias einantiems šauliams darbo užmokestis mokamas ne iš valstybės biudžeto asignavimų, sąrašą LŠS Centro valdybos pritarimu nustato LŠS vadas.
+10. Eiti kitas, ne LŠS vado pavaduotojo, rinktinės vado, rinktinės vado pavaduotojo ar mokymų centro viršininko, nuolatinės šaulio tarnybos pareigas šauliai gali būti skiriami LŠS vado įsakymu, LŠS su jais sudaro darbo sutartis. Kitų, ne LŠS vado pavaduotojo, rinktinės vado ar rinktinės vado pavaduotojo, nuolatinės šaulio tarnybos pareigų, kurias einantiems šauliams darbo užmokestis mokamas iš Krašto apsaugos ministerijai skiriamų valstybės biudžeto asignavimų, skirtų LŠS veiklai finansuoti, sąrašą LŠS Centro valdybos pritarimu LŠS vado teikimu tvirtina Vyriausybė, o šias pareigas einančių šaulių pareigybių aprašymus tvirtina, darbo apmokėjimo sistemą nustato LŠS vadas LŠS Centro valdybos pritarimu, suderinęs su krašto apsaugos ministru, mutatis mutandis vadovaudamasis Lietuvos Respublikos biudžetinių įstaigų darbuotojų darbo apmokėjimo ir komisijų narių atlygio už darbą įstatymo nuostatomis, taikomomis biudžetinių įstaigų darbuotojų pareigybių aprašymams ir darbo apmokėjimo sistemai nustatyti. Kitų nuolatinės šaulio tarnybos pareigų, kurias einantiems šauliams darbo užmokestis mokamas ne iš valstybės biudžeto asignavimų, sąrašą LŠS Centro valdybos pritarimu nustato LŠS vadas.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2371](../../pakeitimai/2023/XIV-2371.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25625
 
-11. Kitas, ne LŠS vado pavaduotojo, rinktinės vado, rinktinės vado pavaduotojo ar mokymų centro viršininko, nuolatinės šaulio tarnybos pareigas einančių šaulių, kuriems darbo užmokestis mokamas iš Krašto apsaugos ministerijai skiriamų valstybės biudžeto asignavimų, skirtų LŠS veiklai finansuoti, kasmetinės veiklos vertinimas atliekamas mutatis mutandis vadovaujantis Vyriausybės ar jos įgaliotos institucijos nustatyta biudžetinių įstaigų darbuotojų, dirbančių pagal darbo sutartis, veiklos vertinimo tvarka. LŠS vadas LŠS Centro valdybos pritarimu, suderinęs su krašto apsaugos ministru, nustato pareiginės algos kintamąją dalį, skiria priemokas ir premijas kitas, ne LŠS vado pavaduotojo, rinktinės vado, rinktinės vado pavaduotojo ar mokymų centro viršininko, nuolatinės šaulio tarnybos pareigas einantiems šauliams, kuriems darbo užmokestis mokamas iš Krašto apsaugos ministerijai skiriamų valstybės biudžeto asignavimų, skirtų LŠS veiklai finansuoti. Pareiginės algos kintamosios dalies nustatymo, priemokų ir premijų skyrimo atvejai ir dydžiai nustatomi mutatis mutandis taikant Valstybės ir savivaldybių įstaigų darbuotojų darbo apmokėjimo ir komisijų narių atlygio už darbą įstatymo nuostatas, taikomas biudžetinių įstaigų darbuotojų, dirbančių pagal darbo sutartis, pareiginės algos kintamosios dalies dydžiui nustatyti, priemokoms ir premijoms skirti.
+11. Kitas, ne LŠS vado pavaduotojo, rinktinės vado, rinktinės vado pavaduotojo ar mokymų centro viršininko, nuolatinės šaulio tarnybos pareigas einančių šaulių, kuriems darbo užmokestis mokamas iš Krašto apsaugos ministerijai skiriamų valstybės biudžeto asignavimų, skirtų LŠS veiklai finansuoti, kasmetinės veiklos vertinimas atliekamas mutatis mutandis vadovaujantis Vyriausybės ar jos įgaliotos institucijos nustatyta biudžetinių įstaigų darbuotojų, dirbančių pagal darbo sutartis, veiklos vertinimo tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2371](../../pakeitimai/2023/XIV-2371.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25625
 
 12. Kai tai būtina LŠS pratyboms, mokymams ar kitiems renginiams organizuoti ar jiems vadovauti, kasdienė LŠS vado pavaduotojų, rinktinių vadų, rinktinių vadų pavaduotojų, mokymų centro viršininko, taip pat pagal darbo sutartis su LŠS dirbančių šaulių darbo laiko trukmė gali viršyti 8 darbo valandas, nepažeidžiant Darbo kodekse nustatytų maksimaliojo darbo laiko reikalavimų.
 
@@ -1346,3 +1359,8 @@ Lietuvos Respublikos Lietuvos šaulių sąjungos įstatymo Nr. VIII-375 2, 16, 1
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1506](../../pakeitimai/2022/XIV-1506.md), 2022-11-08, paskelbta TAR 2022-11-21, i. k. 2022-23364
 Lietuvos Respublikos Lietuvos šaulių sąjungos įstatymo Nr. VIII-375 pakeitimo įstatymas
+
+21.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2371](../../pakeitimai/2023/XIV-2371.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25625
+Lietuvos Respublikos Lietuvos šaulių sąjungos įstatymo Nr. VIII-375 30, 37, 48 ir 50 straipsnių pakeitimo įstatymas
