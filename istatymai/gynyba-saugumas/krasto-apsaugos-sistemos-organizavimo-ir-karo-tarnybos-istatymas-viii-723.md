@@ -31,7 +31,9 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1810](../../pakeitimai/2018/XIII-1803.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21824
 
-5. Dalinys – batalionas arba jam prilygintas (susidedantis bent iš dviejų kuopų) patvirtintos nuolatinės struktūros karinis vienetas.
+5. Dalinys – batalionas arba jam prilygintas (susidedantis bent iš dviejų kuopų ar joms prilygintų karinių vienetų) patvirtintos nuolatinės struktūros karinis vienetas.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 6. Dimisija – tikrosios karo tarnybos ar atsargos kario atleidimas nuo karo prievolės dėl amžiaus ar sveikatos būklės.
 
@@ -220,9 +222,11 @@ Papildyta straipsnio dalimi:
 Papildyta straipsnio dalimi:
 [Nr. XIV-437](../../pakeitimai/2021/XIV-437.md), 2021-06-22, paskelbta TAR 2021-06-30, i. k. 2021-14794
 
-40. Lietuvos kariuomenės veteranas – Lietuvos Respublikos pilietis profesinės karo tarnybos karys, atliekantis nuolatinę karo tarnybą kariuomenėje, karys savanoris ar kitas savanoriškos nenuolatinės karo tarnybos karys, atliekantis krašto apsaugos savanorių karo tarnybą, ištarnavęs Lietuvos kariuomenėje ne mažiau kaip 20 metų arba nepertraukiamai ne mažiau kaip 30 dienų dalyvavęs tarptautinėse operacijose ar specialiosiose misijose, arba garbingai atlikdamas tarnybą paleistas iš karo tarnybos dėl sveikatos sutrikimo, kuris atsirado dėl priežasčių, susijusių su tarnybinių pareigų vykdymu, ar dėl priežasčių, susijusių su kario statusu, arba Sovietų Socialistinių Respublikų Sąjungos (toliau – SSRS) karinės agresijos laikotarpiu, 1991 m. sausio 11 d. – rugpjūčio 21 d., tarnaudamas krašto apsaugos sistemoje gynęs Lietuvos laisvę ir nepriklausomybę ir krašto apsaugos sistemoje tarnavęs iki 1993 m. rugpjūčio 31 d., iki Rusijos kariuomenės išvedimo iš Lietuvos Respublikos teritorijos.
+40. Lietuvos kariuomenės veteranas – Lietuvos Respublikos pilietis, profesinėje karo tarnyboje ir (ar) savanoriškoje nenuolatinėje karo tarnyboje ištarnavęs ne mažiau kaip 20 metų arba nepertraukiamai ne mažiau kaip 30 dienų dalyvavęs tarptautinėse operacijose ar specialiosiose misijose, arba garbingai atlikdamas tarnybą paleistas iš karo tarnybos dėl sveikatos sutrikimo, kuris atsirado dėl priežasčių, susijusių su tarnybinių pareigų vykdymu, ar dėl priežasčių, susijusių su kario statusu, arba Sovietų Socialistinių Respublikų Sąjungos (toliau – SSRS) karinės agresijos laikotarpiu, 1991 m. sausio 11 d. – rugpjūčio 21 d., tarnaudamas krašto apsaugos sistemoje gynęs Lietuvos laisvę ir nepriklausomybę ir krašto apsaugos sistemoje tarnavęs iki 1993 m. rugpjūčio 31 d., iki Rusijos kariuomenės išvedimo iš Lietuvos Respublikos teritorijos. Lietuvos karo veterano vardas piliečiui suteikiamas krašto apsaugos ministro sprendimu.
 Papildyta straipsnio dalimi:
 [Nr. XIV-670](../../pakeitimai/2021/XIV-670.md), 2021-11-18, paskelbta TAR 2021-11-25, i. k. 2021-24297
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 Straipsnio pakeitimai:
 Nr. VIII-1289, 99.07.07, Žin., 1999, Nr.64-2069 (99.07.23)
@@ -506,6 +510,14 @@ Straipsnio punkto pakeitimai:
 [Nr. XIII-1810](../../pakeitimai/2018/XIII-1803.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21824
 [Nr. XIV-1179](../../pakeitimai/2022/XIV-1122.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15164
 
+21) tvirtina krašto apsaugos sistemos institucijų parengtus metinius veiklos planus;
+Papildyta straipsnio punktu:
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
+
+22) atsižvelgdamas į NATO standartus, prilygina karinius vienetus kuopoms;
+Papildyta straipsnio punktu:
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
+
 3) tvirtina Antrojo operatyvinių tarnybų departamento prie Krašto apsaugos ministerijos didžiausią leistiną žvalgybos pareigūnų ir darbuotojų, dirbančių pagal darbo sutartis, pareigybių skaičių;
 
 4) nustato krašto apsaugos sistemos personalo komplektavimo, mokymo ir valdymo bei kitų krašto apsaugos sistemos vidaus administravimo sričių politiką;
@@ -590,9 +602,11 @@ Straipsnio punkto numeracijos pakeitimas:
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XII-1445](../../pakeitimai/2014/XII-1168--2015-01-01.md), 2014-12-16, paskelbta TAR 2014-12-29, i. k. 2014-20786
 
-22) suteikia Lietuvos Respublikos piliečiui profesinės karo tarnybos kariui, kariui savanoriui ar kitam savanoriškos nenuolatinės karo tarnybos kariui Lietuvos kariuomenės veterano vardą pagal nustatytą Lietuvos kariuomenės veterano vardo suteikimo tvarką ir patvirtintus Lietuvos kariuomenės veterano vardo suteikimo nuostatus. Lietuvos kariuomenės veterano vardo netenkama teismo sprendimu;
+22) tvirtina Lietuvos kariuomenės veterano vardo suteikimo nuostatus; suteikia Lietuvos kariuomenės veterano vardą. Lietuvos kariuomenės veterano vardo netenkama teismo sprendimu;
 Papildyta straipsnio punktu:
 [Nr. XIV-670](../../pakeitimai/2021/XIV-670.md), 2021-11-18, paskelbta TAR 2021-11-25, i. k. 2021-24297
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 23) vykdo kitus įstatymų, Vyriausybės ir Ministro Pirmininko jam suteiktus įgaliojimus.
 Straipsnio punkto numeracijos pakeitimas:
@@ -685,9 +699,10 @@ LIETUVOS KARIUOMENĖ
 
 3. Kariuomenės dalinių, junginių, tarnybų ar kitokių karinių vienetų ir jų vadų kompetencijos ribas ir atstovavimo kariuomenei, sudarant sandorius bei kituose civiliniuose teisiniuose santykiuose, tvarką kariuomenės vado siūlymu nustato krašto apsaugos ministras.
 
-4. Kariuomenę sudaro kariuomenės pajėgos, junginiai, daliniai ir kiti kariniai vienetai. Kariuomenės vienetai komplektuojami profesinės ir nuolatinės privalomosios pradinės karo tarnybos kariais.
+4. Kariuomenę sudaro kariuomenės pajėgos, junginiai, daliniai ir kiti kariniai vienetai. Kariuomenės vienetai komplektuojami profesinės, savanoriškos nenuolatinės karo tarnybos ir nuolatinės privalomosios pradinės karo tarnybos, aktyviojo kariuomenės personalo rezervo kariais.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2429](../../pakeitimai/2016/XII-2429.md), 2016-06-16, paskelbta TAR 2016-06-23, i. k. 2016-17526
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 5. Kariuomenės pajėgų rūšys yra:
 
@@ -1171,7 +1186,9 @@ Papildyta straipsnio dalimi:
 
 8. Krašto apsaugos sistemai reikalingų specialybių, įgyjamų suteikiant aukštojo mokslo kvalifikaciją kitose Lietuvos aukštosiose mokyklose, sąrašą kariuomenės vado teikimu nustato krašto apsaugos ministras. Į konkrečias Lietuvos aukštąsias mokyklas siunčiamų kariūnų skaičius pagal Lietuvos aukštųjų mokyklų vykdomas studijų programas atitinkamais metais nustatomas Krašto apsaugos ministerijos ir atitinkamos Lietuvos aukštosios mokyklos susitarimu ir paskelbiamas priėmimo į Akademiją studijuoti pagal universitetinių studijų, karinio rengimo ir neformaliojo švietimo programas sąlygose.
 
-9. Akademijoje pagal universitetines studijų programas gali būti rengiami karybos ir nacionalinio saugumo specialistai. Akademijoje taip pat atliekami nacionaliniam saugumui ir gynybai reikšmingi moksliniai tyrimai, gali būti organizuojamas kitų tikrosios karo tarnybos karių karinis rengimas ir neformalusis švietimas.
+9. Akademijoje pagal vienos ar daugiau studijų krypčių universitetines studijų programas gali būti rengiami karybos ir nacionalinio saugumo specialistai. Akademijoje taip pat atliekami nacionaliniam saugumui ir gynybai reikšmingi moksliniai tyrimai, gali būti organizuojamas kitų tikrosios karo tarnybos karių karinis rengimas ir neformalusis švietimas.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 10. Karinis rengimas Akademijoje organizuojamas tikrosios karo tarnybos karių profesiniams įgūdžiams formuoti ir tobulinti bei kariuomenės vado teikimu krašto apsaugos ministro nustatytoms specialybėms įgyti.
 
@@ -1179,14 +1196,16 @@ Papildyta straipsnio dalimi:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1179](../../pakeitimai/2022/XIV-1122.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15164
 
-12. Mokytis į Akademiją priimami vidurinį išsilavinimą įgiję, profesinei karo tarnybai tinkantys ir krašto apsaugos ministro nustatytas priėmimo į Akademiją mokytis pagal universitetinių studijų, karinio rengimo ir neformaliojo švietimo programas sąlygas atitinkantys asmenys. Priimamas į Akademiją kariūnu asmuo pasirašo su Akademija kariūno tarnybos sutartį, kuria įsipareigoja mokytis ir vykdyti kitas kariūno pareigas, o baigęs studijas ir (ar) karinio rengimo programas – tarnauti profesinėje karo tarnyboje, jeigu studijų ir (ar) karinio rengimo programos baigimo dieną būtų į ją pakviestas. Kariūnai kviečiami į profesinę karo tarnybą atsižvelgiant į jų studijų ir karinio rengimo rezultatus ir krašto apsaugos sistemos bei karo tarnybos poreikius. Jeigu studijas arba karinio rengimo programą Akademijoje baigusiam kariūnui nepasiūloma sudaryti profesinės karo tarnybos sutarties, jis yra išleidžiamas į atsargą.
+12. Mokytis į Akademiją valstybės finansuojamose ir nefinansuojamose studijų vietose priimami ne žemesnį kaip vidurinį išsilavinimą įgiję ir kitus Lietuvos Respublikos mokslo ir studijų įstatymo 59 straipsnyje nustatytus reikalavimus atitinkantys, profesinei karo tarnybai tinkantys ir krašto apsaugos ministro nustatytas priėmimo į Akademiją mokytis pagal universitetinių studijų, karinio rengimo ir neformaliojo švietimo programas sąlygas atitinkantys asmenys. Priimamas į Akademiją kariūnu asmuo pasirašo su Akademija kariūno tarnybos sutartį, kuria įsipareigoja mokytis ir vykdyti kitas kariūno pareigas, o baigęs studijas ir (ar) karinio rengimo programas – tarnauti profesinėje karo tarnyboje, jeigu studijų ir (ar) karinio rengimo programos baigimo dieną būtų į ją pakviestas. Kariūnai kviečiami į profesinę karo tarnybą atsižvelgiant į jų studijų ir karinio rengimo rezultatus ir krašto apsaugos sistemos bei karo tarnybos poreikius. Jeigu studijas arba karinio rengimo programą Akademijoje baigusiam kariūnui nepasiūloma sudaryti profesinės karo tarnybos sutarties, jis yra išleidžiamas į atsargą.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-338](../../pakeitimai/2021/XIV-338.md), 2021-05-20, paskelbta TAR 2021-06-03, i. k. 2021-12787
 [Nr. XIV-1179](../../pakeitimai/2022/XIV-1122.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15164
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
-13. Kariūnų studijos, karinis rengimas ir neformalusis švietimas Akademijoje ir kariūnų, išsiųstų studijuoti vadovaujantis šio straipsnio 8 dalies nuostatomis, studijos kitose Lietuvos aukštosiose mokyklose apmokamos iš Krašto apsaugos ministerijai skirtų valstybės biudžeto asignavimų. Už kariūnų studijas kitose Lietuvos aukštosiose mokyklose mokama ne didesnė negu norminė studijų kaina. Kariūnams suteikiama gyvenamoji patalpa (kareivinėse). Išsiųstiems studijuoti į kitas Lietuvos aukštąsias mokyklas kariūnams gyvenamoji patalpa suteikiama krašto apsaugos ministro nustatyta tvarka. Kariūnai aprūpinami arba iš dalies aprūpinami maistu arba Akademijos statute nustatytais atvejais jiems mokama Vyriausybės nustatyto dydžio maitinimosi išlaidų piniginė kompensacija. Iš dalies maistu aprūpintiems kariūnams mokama maitinimosi išlaidų piniginė kompensacija mažinama sunaudotų maisto produktų ir maisto žaliavų, skirtų fiziologinei mitybos normai užtikrinti, kaina. Kariūnams iš Krašto apsaugos ministerijai skirtų valstybės biudžeto asignavimų skiriamos stipendijos. Kariūnų stipendijų dydžius ir mokėjimo tvarką nustato Akademijos statutas. Kariūnams Lietuvos Respublikos mokslo ir studijų įstatyme numatytos stipendijos neskiriamos. Kariūnų kelionių išlaidų atlyginimo sąlygas nustato Akademijos statutas. Kariūnų kelionių išlaidų atlyginimo tvarką, maksimalų per dieną nuvažiuojamą atstumą į abi puses, už kurį atlyginamos kelionės išlaidos, ir kelionės ne viešuoju transportu vieno kilometro atlyginamų išlaidų dydį nustato Vyriausybė arba jos įgaliota institucija.
+13. Kariūnų, išskyrus tuos, kurie iki studijų Akademijoje jau yra daugiau kaip pusę tos pačios arba aukštesnės pakopos studijų programos kreditų įgiję valstybės biudžeto lėšomis, studijos, karinis rengimas ir neformalusis švietimas Akademijoje ir kariūnų, išsiųstų studijuoti vadovaujantis šio straipsnio 8 dalies nuostatomis, studijos kitose Lietuvos aukštosiose mokyklose apmokamos iš Krašto apsaugos ministerijai skirtų valstybės biudžeto asignavimų. Už kariūnų studijas kitose Lietuvos aukštosiose mokyklose mokama ne didesnė negu norminė studijų kaina. Akademijoje studijuojančių kariūnų, kurie pakartotinai studijuoja pagal tos pačios pakopos studijų programą ir daugiau kaip pusę tos studijų programos kreditų įgijo valstybės biudžeto lėšomis arba pakartotinai studijuoja pagal žemesnės pakopos studijų programą, jeigu daugiau kaip pusę aukštesnės pakopos studijų programos kreditų įgijo valstybės biudžeto lėšomis, studijų valstybės nefinansuojamose studijų vietose kaina, susidedanti iš Mokslo ir studijų įstatymo 83 straipsnio 2 ir 3 dalyse nurodytų studijų išlaidų, ir karinio rengimo išlaidų dydis nustatomi krašto apsaugos ministro tvirtinamose priėmimo į Akademiją mokytis pagal universitetinių studijų programas sąlygų apraše ir kariūno tarnybos sutartyje. Kariūnams suteikiama gyvenamoji patalpa (kareivinėse). Išsiųstiems studijuoti į kitas Lietuvos aukštąsias mokyklas kariūnams gyvenamoji patalpa suteikiama krašto apsaugos ministro nustatyta tvarka. Kariūnai aprūpinami arba iš dalies aprūpinami maistu arba Akademijos statute nustatytais atvejais jiems mokama Vyriausybės nustatyto dydžio maitinimosi išlaidų piniginė kompensacija. Iš dalies maistu aprūpintiems kariūnams mokama maitinimosi išlaidų piniginė kompensacija mažinama sunaudotų maisto produktų ir maisto žaliavų, skirtų fiziologinei mitybos normai užtikrinti, kaina. Kariūnams iš Krašto apsaugos ministerijai skirtų valstybės biudžeto asignavimų skiriamos stipendijos. Kariūnams mokamų stipendijų rūšys, jų skaičius ir dydžiai, stipendijų skyrimo ir mokėjimo tvarka nustatomi Akademijos statute. Kariūnams Mokslo ir studijų įstatyme numatytos stipendijos neskiriamos. Kariūnų kelionių išlaidų atlyginimo sąlygos nustatomos Akademijos statute. Kariūnų kelionių išlaidų atlyginimo tvarką, maksimalų per dieną nuvažiuojamą atstumą į abi puses, už kurį atlyginamos kelionės išlaidos, ir kelionės ne viešuoju transportu vieno kilometro atlyginamų išlaidų dydį nustato Vyriausybė arba jos įgaliota institucija.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-437](../../pakeitimai/2021/XIV-437.md), 2021-06-22, paskelbta TAR 2021-06-30, i. k. 2021-14794
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 131. Kariūnams, išsiųstiems mokytis užsienio valstybių karo mokymo įstaigose ar aukštosiose mokyklose, jeigu šio straipsnio 71 dalyje nurodytuose susitarimuose nesusitarta, kad šioje dalyje numatytą stipendiją moka ir aprūpinimo sąlygas užtikrina užsienio valstybės karo mokymo įstaiga ar aukštoji mokykla, iš Krašto apsaugos ministerijai skirtų valstybės biudžeto asignavimų mokama Akademijos statute nustatyto dydžio stipendija, taikomos šio įstatymo 49 straipsnio 5, 6, 8, 9 ir 10 dalyse nustatytos aprūpinimo, išskyrus ryšių išlaidas ir netarnybinio automobilio naudojimo išmokas, sąlygos.
 Papildyta straipsnio dalimi:
@@ -1202,26 +1221,21 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1179](../../pakeitimai/2022/XIV-1122.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15164
 
-17. Akademija kartu su Akademijos statute nustatytomis sąlygomis ir tvarka atrinkta bendrojo ugdymo mokykla (toliau – atrinkta bendrojo ugdymo mokykla) gali vykdyti formalųjį švietimą papildančio ugdymo programą mokiniams, kurie mokosi pagal pagrindinio ugdymo antrosios dalies programą ir vidurinio ugdymo programą. Bendrojo ugdymo mokykla atrenkama pagal Akademijos statute nustatytus mokinių pasiekimų ir pažangos ir formaliojo švietimo bei formalųjį švietimą papildančio ugdymo programų vykdymo užtikrinimo kriterijus.
+17. Akademija Akademijos statute nustatyta tvarka gali vykdyti formalųjį švietimą papildančio ugdymo programą mokiniams, kurie mokosi pagal pagrindinio ugdymo programos antrąją dalį ir vidurinio ugdymo programą.
 Papildyta straipsnio dalimi:
 [Nr. XIV-338](../../pakeitimai/2021/XIV-338.md), 2021-05-20, paskelbta TAR 2021-06-03, i. k. 2021-12787
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
-18. Formalųjį švietimą papildančio ugdymo programą, ugdančią fizines galias ir asmens vertybines orientacijas, leidžiančią tapti aktyviu visuomenės nariu, savarankišku, atsakingu, disciplinuotu, patriotiškai nusiteikusiu žmogumi, užtikrinant asmenybės saviraiškos poreikius, tvirtina Akademijos viršininkas kartu su atrinktos bendrojo ugdymo mokyklos direktoriumi. Formalųjį švietimą papildančio ugdymo programos Akademijoje trukmė – 4 metai. Atrinkta bendrojo ugdymo mokykla kiekvienais metais pagal Akademijos viršininko ir atrinktos bendrojo ugdymo mokyklos direktoriaus nustatytas sąlygas  suformuoja ne didesnę kaip 24 mokinių klasę. Už mokinių mokymąsi pagal formaliojo švietimo programas atsako atrinkta bendrojo ugdymo mokykla.
+18. Akademija pasirašo susitarimus su bendrojo ugdymo mokyklomis dėl jų mokinių ugdymo pagal Akademijos vykdomą formalųjį švietimą papildančio ugdymo programą. Ketverių metų trukmės formalųjį švietimą papildančio ugdymo programą, ugdančią fizines galias ir asmens vertybines orientacijas, leidžiančią tapti aktyviu visuomenės nariu, savarankišku, atsakingu, disciplinuotu, patriotiškai nusiteikusiu žmogumi, užtikrinant asmenybės saviraiškos poreikius, tvirtina Akademijos viršininkas. Bendrojo ugdymo mokyklos, pasirašiusios susitarimus su Akademija, kiekvienais metais iš mokinių, pageidaujančių ugdytis pagal Akademijos vykdomą formalųjį švietimą papildančio ugdymo programą, sudaro ne didesnes kaip 30 mokinių klases.
 Papildyta straipsnio dalimi:
 [Nr. XIV-338](../../pakeitimai/2021/XIV-338.md), 2021-05-20, paskelbta TAR 2021-06-03, i. k. 2021-12787
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
-19. Pagal formalųjį švietimą papildančio ugdymo programą Akademijoje ugdomiems mokiniams vykstant atostogų, atlyginamos jų kelionių iš Akademijos į gyvenamąją vietą ir atgal į Akademiją išlaidos. Mokinių kelionių išlaidų atlyginimo tvarką, maksimalų per dieną į abi puses nuvažiuojamą atstumą, už kurį atlyginamos kelionės išlaidos, nustato Vyriausybė arba jos įgaliota institucija. Mokiniai jų ugdymo pagal formalųjį švietimą papildančio ugdymo programą Akademijoje laikotarpiu aprūpinami:
-
-1) maistu, patenkinančiu vaikų maisto medžiagų fiziologinius poreikius, ugdant sveikos mitybos įgūdžius, pagal sveikatos apsaugos ministro patvirtintas rekomenduojamas paros maistinių medžiagų ir energijos normas, atsižvelgiant į vaikų amžiaus grupes;
-
-2) gyvenamąja patalpa, atitinkančia higienos normų reikalavimus bei apgyvendinimo paslaugų sveikatos saugos reikalavimus;
-
-3) standartizuota apranga (uniforma);
-
-4) ugdymo priemonėmis ir įranga, būtina formalųjį švietimą papildančio ugdymo programai įgyvendinti.
-
-Papildyta straipsnio dalimi:
-[Nr. XIV-338](../../pakeitimai/2021/XIV-338.md), 2021-05-20, paskelbta TAR 2021-06-03, i. k. 2021-12787
+19. Pagal formalųjį švietimą papildančio ugdymo programą Akademijoje ugdomi mokiniai, esant poreikiui, iš bendrojo ugdymo mokyklos į Akademiją ir iš jos atgal į bendrojo ugdymo mokyklą, į su formalųjį švietimą papildančio ugdymo programos įgyvendinimu susijusias ekskursijas, renginius vežami Akademijos lėšomis. Mokiniai jų ugdymo pagal formalųjį švietimą papildančio ugdymo programą Akademijoje laikotarpiu aprūpinami standartizuota apranga (uniforma), ugdymo priemonėmis, įranga ir kitomis priemonėmis, būtinomis formalųjį švietimą papildančio ugdymo programai įgyvendinti.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 Straipsnio pakeitimai:
 Nr. VIII-1668, 00.05.09, Žin., 2000, Nr.42-1194 (00.05.24)
@@ -1241,7 +1255,9 @@ KARIŲ TARNYBA
 
 3. Kariai naudojasi Lietuvos Respublikos Konstitucijos garantuojamomis žmogaus teisėmis ir laisvėmis. Karių naudojimasis teisėmis į privataus gyvenimo apsaugą, tarnybos vietos garantijas, poilsį ir laisvalaikį, susivienijimų laisves, gyvenamosios vietos pasirinkimą ir laisvą kilnojimąsi, tarnybinio būsto neliečiamybę, susirinkimų, grupinių peticijų, žinių skleidimo ir nuomonės reiškimo būdus įstatymais ir įstatymų patvirtintais statutais gali būti apribojamas tik tiek, kiek yra būtina kario pareigoms atlikti, karinei drausmei ir paklusnumui bei tarnybos tikslams užtikrinti. Minties, tikėjimo ir sąžinės laisvė kariui garantuojama ir nevaržoma.
 
-4. Kario tarnybos dienos ir suminė savaitės tarnybos trukmė nėra apribota ir priklauso nuo tarnybos poreikių. Detalius tarnybos dienos reikalavimus, kariui suteikiamą paros ir savaitės poilsį, užtikrinantį jo sveikatos bei darbingumo atgavimą, nustato statutai ir kiti krašto apsaugos sistemą reglamentuojantys teisės aktai.
+4. Kario tarnybos dienos ir suminė savaitės tarnybos trukmė nėra apribota ir priklauso nuo tarnybos poreikių. Detalius tarnybos dienos reikalavimus, kariui suteikiamą paros ir savaitės poilsį, užtikrinantį jo sveikatos bei darbingumo atgavimą, nustato statutai ir kiti krašto apsaugos sistemą reglamentuojantys teisės aktai. Kai dėl priežasčių, susijusių su profesinės karo tarnybos užduočių atlikimo specifika, krašto apsaugos ministro nustatytais atvejais nustatytas poilsis negali būti suteiktas, profesinės karo tarnybos kariui, užtikrinant minimalų poilsio laiką, už nesuteiktas poilsio dienas išmokama kompensacija, kuri apskaičiuojama proporcingai kariui nustatyto to mėnesio, kurį priimtas sprendimas mokėti kompensaciją, tarnybinio atlyginimo dydžiui, mėnesio darbo dienų skaičiui ir nesuteiktų poilsio dienų skaičiui.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 5. Karys, kurio teisės, garantuotos šio įstatymo ar susijusios su kario tarnyba krašto apsaugos sistemoje, yra pažeistos, gali kreiptis į aukštesnįjį vadą ar krašto apsaugos generalinį inspektorių. Šie privalo ištirti faktus ir imtis priemonių, kad pažeidimai nedelsiant būtų pašalinti.
 
@@ -1269,9 +1285,11 @@ Papildyta straipsnio punktu:
 
 9. Karys privalo laikytis karių etikos kodekso reikalavimų. Šį kodeksą tvirtina krašto apsaugos ministras kariuomenės vado teikimu.
 
-10. Lietuvos Respublikos piliečiui profesinės karo tarnybos kariui, ištarnavusiam Lietuvos kariuomenėje ne mažiau kaip 20 metų arba nepertraukiamai ne mažiau kaip 30 dienų dalyvavusiam tarptautinėse operacijose ar specialiosiose misijose, arba garbingai atliekant tarnybą paleistam iš karo tarnybos dėl sveikatos sutrikimo, kuris atsirado dėl priežasčių, susijusių su tarnybinių pareigų vykdymu, ar dėl priežasčių, susijusių su kario statusu, arba SSRS karinės agresijos laikotarpiu, 1991 m. sausio 11 d. – rugpjūčio 21 d., tarnaujant krašto apsaugos sistemoje gynusiam Lietuvos laisvę ir nepriklausomybę ir tarnavusiam iki 1993 m. rugpjūčio 31 d., iki Rusijos kariuomenės išvedimo iš Lietuvos Respublikos teritorijos, vadovaujantis krašto apsaugos ministro patvirtintais Lietuvos kariuomenės veterano vardo suteikimo nuostatais suteikiamas Lietuvos kariuomenės veterano vardas.
+10. Lietuvos Respublikos piliečiui, profesinėje karo tarnyboje ir (ar) savanoriškoje nenuolatinėje karo tarnyboje ištarnavusiam ne mažiau kaip 20 metų arba nepertraukiamai ne mažiau kaip 30 dienų dalyvavusiam tarptautinėse operacijose ar specialiosiose misijose, arba garbingai atliekant tarnybą paleistam iš karo tarnybos dėl sveikatos sutrikimo, kuris atsirado dėl priežasčių, susijusių su tarnybinių pareigų vykdymu, ar dėl priežasčių, susijusių su kario statusu, arba SSRS karinės agresijos laikotarpiu, 1991 m. sausio 11 d. – rugpjūčio 21 d., tarnaujant krašto apsaugos sistemoje gynusiam Lietuvos laisvę ir nepriklausomybę ir tarnavusiam iki 1993 m. rugpjūčio 31 d., iki Rusijos kariuomenės išvedimo iš Lietuvos Respublikos teritorijos, suteikiamas Lietuvos kariuomenės veterano vardas.
 Papildyta straipsnio dalimi:
 [Nr. XIV-670](../../pakeitimai/2021/XIV-670.md), 2021-11-18, paskelbta TAR 2021-11-25, i. k. 2021-24297
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 Straipsnio pakeitimai:
 Nr. VIII-1668, 00.05.09, Žin., 2000, Nr.42-1194 (00.05.24)
@@ -1570,9 +1588,10 @@ Nr. VIII-1289, 99.07.07, Žin., 1999, Nr.64-2069 (99.07.23)
 
 2. Kario savanorio sutartis sudaroma ne ilgesniam kaip 4 metų laikotarpiui.
 
-3. Kario savanorio sutarties terminui pasibaigus, ji gali būti pratęsta naujam, ne ilgesniam kaip 4 metų, laikotarpiui neribotą kartų skaičių, tačiau ne ilgesniam terminui, kaip iki tos dienos, kai kariui savanoriui sukanka 60 metų.
+3. Kario savanorio sutarties terminui pasibaigus, ji gali būti pratęsta naujam, ne ilgesniam kaip 4 metų, laikotarpiui neribotą kartų skaičių, tačiau ne ilgesniam terminui, kaip iki tos dienos, kai kariui savanoriui sukanka 65 metai.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-379](../../pakeitimai/2017/XII-2510--2017-07-01.md), 2017-05-23, paskelbta TAR 2017-05-30, i. k. 2017-09160
+[Nr. XIV-2372](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25771
 
 4. Kario savanorio sutarties formą ir sutarties sudarymo tvarką nustato krašto apsaugos ministras.
 
@@ -1597,16 +1616,16 @@ Straipsnio pakeitimai:
 
 322 straipsnis. Kario savanorio ir kito savanoriškos nenuolatinės karo tarnybos kario sutarties galiojimo sustabdymas
 
-1. Karį savanorį ar kitą savanoriškos nenuolatinės karo tarnybos karį išrinkus Seimo nariu ar savivaldybės tarybos nariu, kario savanorio ar savanoriškos nenuolatinės karo tarnybos kario sutarties galiojimas laikomas sustabdytu nuo Seimo nario ar savivaldybės tarybos nario įgaliojimų pradžios.
+1. Karį savanorį ar kitą savanoriškos nenuolatinės karo tarnybos karį išrinkus Respublikos Prezidentu, Seimo nariu, Europos Parlamento nariu, savivaldybės meru ar savivaldybės tarybos nariu, kario savanorio ar savanoriškos nenuolatinės karo tarnybos kario sutarties galiojimas laikomas sustabdytu nuo Respublikos Prezidento, Seimo nario, Europos Parlamento nario, savivaldybės mero ar savivaldybės tarybos nario įgaliojimų pradžios.
 
-2. Kario savanorio ar savanoriškos nenuolatinės karo tarnybos kario sutarties galiojimas laikomas atnaujintu kitą dieną po Seimo nario ar savivaldybės tarybos nario įgaliojimų pabaigos.
+2. Kario savanorio ar savanoriškos nenuolatinės karo tarnybos kario sutarties galiojimas laikomas atnaujintu kitą dieną po Respublikos Prezidento, Seimo nario, Europos Parlamento nario, savivaldybės mero ar savivaldybės tarybos nario įgaliojimų pabaigos.
 
-3. Karys savanoris ar kitas savanoriškos nenuolatinės karo tarnybos karys, pasibaigus jo kaip Seimo nario ar savivaldybės tarybos nario įgaliojimams, apie tai informuoja karo prievolę administruojančią krašto apsaugos sistemos instituciją ne vėliau kaip per 3 darbo dienas po Seimo nario ar savivaldybės tarybos nario įgaliojimų pabaigos.
+3. Karys savanoris ar kitas savanoriškos nenuolatinės karo tarnybos karys, pasibaigus jo kaip Respublikos Prezidento, Seimo nario, Europos Parlamento nario, savivaldybės mero ar savivaldybės tarybos nario įgaliojimams, apie tai informuoja karo prievolę administruojančią krašto apsaugos sistemos instituciją ne vėliau kaip per 3 darbo dienas po Respublikos Prezidento, Seimo nario, Europos Parlamento nario, savivaldybės mero ar savivaldybės tarybos nario įgaliojimų pabaigos.
 
 4. Laikotarpis, kurio metu kario savanorio ar savanoriškos nenuolatinės karo tarnybos kario sutarties galiojimas buvo sustabdytas, į tarnybos laiką krašto apsaugos sistemoje neįskaitomas.
 
-Papildyta straipsniu:
-[Nr. XIII-2671](../../pakeitimai/2019/XIII-2671.md), 2019-12-12, paskelbta TAR 2019-12-27, i. k. 2019-21313
+Straipsnio pakeitimai:
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 33 straipsnis. Priimto į profesinę karo tarnybą kario skyrimas į pareigas
 
@@ -1674,9 +1693,15 @@ Nr. VIII-1289, 99.07.07, Žin., 1999, Nr.64-2069 (99.07.23)
 
 5) kai karys savanoris ar kitas savanoriškos nenuolatinės karo tarnybos karys pateikia prašymą stoti į profesinę karo tarnybą;
 
-6) kai nuo paskutinio vertinimo praėjo 12 mėnesių.
+6) kai nuo paskutinio vertinimo praėjo 12 mėnesių;
 
-5. Šio straipsnio 4 dalies 2 ir 3 punktuose nurodytais atvejais vertinimas yra galimas, kai nuo paskutinio vertinimo praėjo daugiau kaip 6 mėnesiai.
+7) kai profesinės karo tarnybos karys, karys savanoris ar kitas savanoriškos nenuolatinės karo tarnybos karys išleidžiamas į atsargą.
+Papildyta straipsnio punktu:
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
+
+5. Šio straipsnio 4 dalies 2, 3 ir 7 punktuose nurodytais atvejais vertinimas yra galimas, kai nuo paskutinio vertinimo praėjo daugiau kaip 6 mėnesiai.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 6. Profesinės karo tarnybos kario tarnyba nevertinama laikotarpiu, kai karys šio įstatymo 42 straipsnio 2 dalyje numatytais atvejais perkeltas į laikinąjį profesinės karo tarnybos personalo rezervą, jeigu kario tarnyba buvo įvertinta prieš jį perkeliant į laikinąjį profesinės karo tarnybos personalo rezervą.
 
@@ -1691,9 +1716,13 @@ Straipsnio pakeitimai:
 
 1. Kariams savanoriams ir kitiems savanoriškos nenuolatinės karo tarnybos kariams, aktyviojo kariuomenės personalo rezervo kariams pratybų, mokymų ar tarnybos užduočių vykdymo metu (nuo to momento, kai pagal tarnybos ar karinių mokymų įsakymą atvyksta į paskirtą vietą ir prisistato kariniam viršininkui), privalomosios pradinės karo tarnybos kariams, profesinės karo tarnybos kariams ir kariūnams draudžiama dalyvauti politinėje veikloje, kuri apima:
 
-1) narystę politinėje partijoje ar politinėje organizacijoje;
+1) narystę politinėje organizacijoje;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
-2) aktyvų karių dalyvavimą politinių partijų ir politinių organizacijų organizuotuose susirinkimuose ar kitokiuose viešuose veiksmuose, kuriais reiškiamos politinės nuostatos ar politiniai reikalavimai arba kuriais tiesiogiai remiama politinė partija ar politinė organizacija;
+2) aktyvų karių dalyvavimą politinių organizacijų organizuojamuose susirinkimuose ar kitokiuose viešuose veiksmuose, kuriais reiškiamos politinės nuostatos ar politiniai reikalavimai arba kuriais tiesiogiai remiama politinė organizacija;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 3) karių politinius pareiškimus, straipsnius ar kalbas, kuriuose viešai reiškiamas nesutikimas su demokratiškai išrinktos valstybės valdžios (Seimo, Respublikos Prezidento, Vyriausybės) paskelbta ir vykdoma politika ar viešai keliami politiniai reikalavimai valstybės valdžiai.
 
@@ -1712,7 +1741,9 @@ Straipsnio dalies pakeitimai:
 
 6. Profesinės karo tarnybos karys pagal einamas pareigas negali būti susijęs tiesioginiais pavaldumo santykiais su savo sutuoktiniu, artimuoju giminaičiu ar svainystės ryšiais susijusiu asmeniu.
 
-7. Profesinės karo tarnybos kariai negali būti renkamais ar skiriamais įmonių valdymo organų nariais, išskyrus krašto apsaugos sistemos įmones, įstaigas ar organizacijas, kurių valdymo organų nariais jie renkami ar skiriami teisės aktų nustatyta tvarka, būti profesinės sąjungos nariais, streikuoti, naudoti tarnybos laiką, turtą ir tarnybos teikiamas galimybes ne tarnybos tikslais. Profesinės karo tarnybos kariai negali dirbti pagal darbo sutartį, užsiimti individualia veikla, išskyrus šio įstatymo numatytus atvejus. Karys, kuris yra individualios įmonės savininkas, mažosios bendrijos narys, ūkinės bendrijos tikrasis narys ar narys komanditorius ar turi akcinės bendrovės akcijų arba žemės ūkio bendrovės pajų, privalo šią nuosavybę valdyti, naudoti ir disponuoti ja tokiu būdu, kad dėl jos turėjimo ar ryšių su bendrove (įmone), kurioje karys turi nuosavybės, negalėtų atsirasti privačių ir tarnybos interesų konflikto, nesusidarytų prielaidų tarnybą panaudoti asmeniniais interesais, nebūtų diskredituojamas tarnybos autoritetas ir nebūtų kliudoma profesinės karo tarnybos kariui tinkamai atlikti savo pareigas. Krašto apsaugos sistemos profesinės karo tarnybos kariai, kurie vykdo kriminalinę žvalgybą, profesinės karo tarnybos karininkai privalo įstatymų ir kitų teisės aktų nustatyta tvarka deklaruoti privačius interesus.
+7. Profesinės karo tarnybos kariai negali būti renkamais ar skiriamais įmonių valdymo organų nariais, išskyrus krašto apsaugos sistemos įmones, įstaigas ar organizacijas, kurių valdymo organų nariais jie renkami ar skiriami teisės aktų nustatyta tvarka, būti profesinės sąjungos nariais, streikuoti, naudoti tarnybos laiką, turtą ir tarnybos teikiamas galimybes ne tarnybos tikslais. Profesinės karo tarnybos kariai negali dirbti pagal darbo sutartis, užsiimti individualia veikla, išskyrus šio įstatymo numatytus atvejus. Karys, kuris yra individualios įmonės savininkas, mažosios bendrijos narys, ūkinės bendrijos tikrasis narys ar narys komanditorius ar turi akcinės bendrovės akcijų arba žemės ūkio bendrovės pajų, privalo šią nuosavybę valdyti, naudoti ir disponuoti ja tokiu būdu, kad dėl jos turėjimo ar ryšių su bendrove (įmone), kurioje karys turi nuosavybės, negalėtų atsirasti privačių ir tarnybos interesų konflikto, nesusidarytų prielaidų tarnybą panaudoti asmeniniais interesais, nebūtų diskredituojamas tarnybos autoritetas ir nebūtų kliudoma profesinės karo tarnybos kariui tinkamai atlikti savo pareigas.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 8. Priimdamas sprendimus, karys privalo teikti pirmenybę tarnybos interesams ir užtikrinti sprendimų nešališkumą. Profesinės karo tarnybos karys pats ar per kitus asmenis neturi teisės dalyvauti tokiuose komercijos tikslais daromuose veiksmuose, kurie turi ryšį su jo tarnyba ir gali tapti jo privačių bei tarnybos interesų konflikto priežastimi. Karys negali atstovauti krašto apsaugos sistemos institucijai:
 
@@ -1722,12 +1753,17 @@ Straipsnio dalies pakeitimai:
 
 9. Karys negali priimti dovanų ar paslaugų, tiesiogiai ar netiesiogiai susijusių su jo pareigų ėjimu, išskyrus krašto apsaugos sistemos ar kitų valstybės institucijų oficialiai skirtas premijas ir dovanas, taip pat dovanas ir paslaugas pagal tarptautinį protokolą ar tradicijas, kurios įprastai yra susijusios su jo pareigomis.
 
-10. Profesinės karo tarnybos kariai, kurie krašto apsaugos sistemoje eina karo medicinos gydytojo, jo padėjėjo ar paramediko pareigas, esant poreikiui gali būti siunčiami dirbti į kitą valstybės ir savivaldybių asmens sveikatos priežiūros įstaigą, paliekant tą patį tarnybinį atlyginimą, krašto apsaugos ir sveikatos apsaugos ministrų nustatyta tvarka sudarytoje dvišalėje sutartyje tarp krašto apsaugos sistemos institucijos ir asmens sveikatos priežiūros įstaigos nustatytomis sąlygomis. Teisė dirbti laisvu nuo tarnybos metu kitose sveikatos priežiūros įstaigose įgyvendinama krašto apsaugos ministro nustatytomis sąlygomis ir tvarka.
+10. Profesinės karo tarnybos kariai, kurie krašto apsaugos sistemoje eina karo medicinos gydytojo, jo padėjėjo, paramediko ar psichologo, turinčio medicinos psichologo profesinę kvalifikaciją, pareigas, esant poreikiui, gali būti siunčiami dirbti į kitą valstybės ir savivaldybių asmens sveikatos priežiūros įstaigą, paliekant tą patį tarnybinį atlyginimą, krašto apsaugos ir sveikatos apsaugos ministrų nustatyta tvarka sudarytoje dvišalėje sutartyje tarp krašto apsaugos sistemos institucijos ir asmens sveikatos priežiūros įstaigos nustatytomis sąlygomis. Teisė dirbti laisvu nuo tarnybos metu kitose sveikatos priežiūros įstaigose įgyvendinama krašto apsaugos ministro nustatytomis sąlygomis ir tvarka.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-379](../../pakeitimai/2017/XII-2510--2017-07-01.md), 2017-05-23, paskelbta TAR 2017-05-30, i. k. 2017-09160
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 11. Profesinėje karo tarnyboje negali tarnauti Lietuvos Respublikos piliečiai, kurie gauna kitų šalių valstybines pensijas už tarnybą tų šalių karinėse ar joms prilygintose struktūrose. Krašto apsaugos ministras turi teisę neatsižvelgdamas į asmens amžių priimti į profesinę karo tarnybą ne ilgiau kaip 5 metams arba įrašyti į parengtąjį kariuomenės personalo rezervą Lietuvos Respublikos piliečius, tarnavusius profesinės tarnybos kariais valstybių Šiaurės Atlanto Sutarties Organizacijos (NATO) narių karinėse ar joms prilygintose struktūrose ir gaunančius tų šalių karinę pensiją.
 12. Laisvu nuo tarnybos metu profesinės karo tarnybos kariai turi teisę užsiimti kūryba, įskaitant ir turtinių teisių į savo sukurtus kūrinius perleidimą. Krašto apsaugos ministrui ar jo įgaliotam asmeniui leidus, profesinės karo tarnybos kariai taip pat turi teisę užsiimti pedagogine veikla, įskaitant pedagoginę veiklą pagal darbo sutartį, ar užsiimti kūrybine veikla pagal darbo sutartį ir gauti už tai darbo užmokestį ar atlyginimą, jeigu tai nesukelia viešųjų ir privačių interesų konflikto tarnyboje, nesudaro prielaidų tarnybą panaudoti asmeniniais interesais, nediskredituoja tarnybos autoriteto, nekliudo profesinės karo tarnybos kariui tinkamai atlikti savo pareigas. Sprendimas leisti profesinės karo tarnybos kariui užsiimti pedagogine veikla, įskaitant pedagoginę veiklą pagal darbo sutartį, ar užsiimti kūrybine veikla pagal darbo sutartį galioja iki kario perkėlimo į kitas pareigas, tačiau ne ilgiau kaip 3 metus nuo sprendimo priėmimo dienos. Sprendimą leisti profesinės karo tarnybos kariui užsiimti pedagogine veikla, įskaitant pedagoginę veiklą pagal darbo sutartį, ar užsiimti kūrybine veikla pagal darbo sutartį priėmęs asmuo gali šį sprendimą atšaukti, jeigu atsiranda šioje dalyje nurodytų aplinkybių, dėl kurių toks leidimas negalėjo būti išduotas. Prašymai leisti užsiimti pedagogine veikla, įskaitant pedagoginę veiklą pagal darbo sutartį, ar užsiimti kūrybine veikla pagal darbo sutartį nagrinėjami, sprendimai priimami ir atšaukiami krašto apsaugos ministro nustatyta tvarka.
+
+121. Profesinės karo tarnybos kariams ne tarnybos tikslais draudžiama vykti į užsienio valstybes ar teritorijas, kurių sąrašą, įvertinusi Nacionalinio saugumo strategijoje ir kituose planavimo dokumentuose apibrėžtus rizikos veiksnius, pavojus ir grėsmes nacionaliniam saugumui, taip pat kitų nacionalinio saugumo užtikrinimo subjektų šiuo tikslu priimtus sprendimus ar suteiktą informaciją, tvirtina Vyriausybė. Atsižvelgdama į rizikos veiksnių, pavojų ir grėsmių nacionaliniam saugumui raidą ir pokyčius Vyriausybė turi teisę nustatyti atvejus (įskaitant išimtinius atvejus dėl asmeninių aplinkybių) ir tvarką, pagal kurią profesinės karo tarnybos karių vykimas į nurodytą sąrašą įrašytas užsienio valstybes ar teritorijas būtų galimas tik turint leidimą arba deklaravus informaciją apie išvykimą.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 13. Krašto apsaugos ministerija ar kita įgaliota krašto apsaugos sistemos institucija ar jos padalinys turi teisę gauti iš valstybės ir savivaldybių institucijų ir įstaigų, kitų fizinių ir juridinių asmenų bei jų padalinių, taip pat registrų, informacinių sistemų turimą informaciją, dokumentus, duomenis, įskaitant asmens duomenis, reikalingus patikrinti, ar karys atitinka šio straipsnio 1 dalies 1 punkte, 5, 7, 11 ir 12 dalyse nustatytus reikalavimus, o šioje dalyje nurodyti duomenų teikėjai Krašto apsaugos ministerijos ar kitos įgaliotos krašto apsaugos sistemos institucijos ar jos padalinio prašymu privalo tokią informaciją, dokumentus, duomenis, įskaitant asmens duomenis, pateikti.“
 Papildyta straipsnio dalimi:
@@ -1770,13 +1806,17 @@ Straipsnio pakeitimai:
 
 5) tyčine neteisėta veika krašto apsaugos sistemai padarė turtinę žalą;
 
-6) profesinės karo tarnybos karys pažeidžia šio įstatymo 36 straipsnio reikalavimus arba apribojimus;
+6) profesinės karo tarnybos karys pažeidžia šio įstatymo 36 straipsnyje, išskyrus 36 straipsnio 121 dalį, nustatytus reikalavimus arba apribojimus;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 7) pasibaigia profesinės karo tarnybos, kario savanorio ar savanoriškos nenuolatinės karo tarnybos kario sutarties terminas arba kariui sukanka šio įstatymo 45 straipsnio 4, 6 dalyse ar 32 straipsnio 3 dalyje, 321 straipsnio 3 dalyje nustatytas amžius;
 
 8) nuslėptos aplinkybės, prieštaraujančios šio įstatymo draudžiamosioms nuostatoms, ir tų aplinkybių negalima pašalinti;
 
-9) negali tarnauti profesinėje karo tarnyboje dėl neįgalumo, nustatytos priklausomybės nuo alkoholio, narkotinių, toksinių ar psichotropinių medžiagų.
+9) negali tarnauti profesinėje karo tarnyboje dėl negalios, nustatytos priklausomybės nuo alkoholio, narkotinių, toksinių ar psichotropinių medžiagų.
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 2. Profesinės karo tarnybos, kario savanorio ar savanoriškos nenuolatinės karo tarnybos kario sutartis gali būti nutraukiama ir (ar) karys atleidžiamas iš tarnybos krašto apsaugos sistemoje Krašto apsaugos ministerijos ar kariuomenės vadovybės iniciatyva arba valia, kai:
 
@@ -1787,6 +1827,10 @@ Straipsnio pakeitimai:
 3) karys nepakluso teisėtam įsakymui, savavališkai pasišalino iš tarnybos ar nevykdo pareigų, į kurias jis paskirtas (perkeltas);
 
 4) karys drausmės statuto numatytais atvejais pažeidė tarnybos drausmę ar neatliko savo pareigų;
+
+41) karys nesilaikė šio įstatymo 36 straipsnio 121 dalyje nustatyto apribojimo;
+Papildyta straipsnio punktu:
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 5) paaiškėja ir nustatoma, kad karys negali atlikti pareigų dėl sveikatos būklės;
 
@@ -1840,7 +1884,9 @@ Nr. VIII-1668, 00.05.09, Žin., 2000, Nr.42-1194 (00.05.24)
 
 40 straipsnis. Išeitinė išmoka atleidžiant karį iš tarnybos
 
-1. Kai profesinės karo tarnybos sutartis nutraukiama vadovybės iniciatyva arba valia ne dėl kario kaltės (šio įstatymo 38 straipsnio 2 dalies 1, 2, 5, 6, 12, 13 punktai), taip pat pasibaigus profesinės karo tarnybos sutarties terminui ar profesinės karo tarnybos kariui sukakus šio įstatymo nustatytą išleidimo į atsargą amžių, jam išmokama 2 mėnesių Vyriausybės nustatyta tvarka apskaičiuoto vidutinio jo atlyginimo dydžio išeitinė išmoka. Ši išmoka kariams, nepertraukiamai ištarnavusiems krašto apsaugos sistemoje daugiau kaip 5 metus, didinama pusantro karto, daugiau kaip 10 metų – du kartus, daugiau kaip 20 metų – tris kartus.
+1. Kai profesinės karo tarnybos sutartis nutraukiama vadovybės iniciatyva arba valia ne dėl kario kaltės (šio įstatymo 38 straipsnio 2 dalies 1, 2, 5, 6, 12, 13 punktai), taip pat pasibaigus profesinės karo tarnybos sutarties terminui ar profesinės karo tarnybos kariui sukakus šio įstatymo nustatytą išleidimo į atsargą amžių, jam išmokama 2 mėnesių Vyriausybės nustatyta tvarka apskaičiuoto vidutinio jo atlyginimo dydžio išeitinė išmoka. Ši išmoka kariams, nepertraukiamai ištarnavusiems krašto apsaugos sistemoje daugiau kaip 5 metus, didinama pusantro karto, daugiau kaip 10 metų – du kartus, daugiau kaip 20 metų – tris kartus. Jeigu išleistas į atsargą karys buvo pakartotinai priimtas į profesinę karo tarnybą, atleidžiant tokį karį iš tarnybos šioje dalyje nurodytais pagrindais, išeitinė išmoka jam išmokama už ištarnautus metus, skaičiuojamus nuo paskutinio priėmimo į profesinę karo tarnybą pradžios, tačiau pagal šią dalį išmokama bendra išeitinių išmokų dydžių suma negali viršyti 6 mėnesių Vyriausybės nustatyta tvarka apskaičiuoto vidutinio jo atlyginimo dydžio.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 2. Visiems kariams, su kuriais nutraukiama profesinės karo tarnybos sutartis ne dėl jų kaltės (šio įstatymo 38 straipsnio 2 dalies 1, 2, 5, 6, 12, 13 punktai) ir kurie iš anksto apie tai nebuvo įspėti, išmokama vieno mėnesio Vyriausybės nustatyta tvarka apskaičiuoto vidutinio jų atlyginimo dydžio, o kariui, auginančiam vaiką ar vaikų iki 14 metų, – 2 mėnesių Vyriausybės nustatyta tvarka apskaičiuoto vidutinio jo atlyginimo dydžio papildoma kompensacija.
 
@@ -1902,10 +1948,10 @@ Papildyta straipsnio punktu:
 Straipsnio dalies pakeitimai:
 [Nr. XII-2169](../../pakeitimai/2015/XII-1823.md), 2015-12-15, paskelbta TAR 2015-12-21, i. k. 2015-20139
 
-4. Profesinės karo tarnybos karininkas Ministro Pirmininko teikimu, suderintu su krašto apsaugos ministru, Vyriausybės nutarimu gali būti iki 3 metų perkeltas į Lietuvos šaulių sąjungos vado ar jo pavaduotojo pareigas. Profesinės karo tarnybos karininkas krašto apsaugos ministro įsakymu, suderintu su Lietuvos šaulių sąjungos vadu, Lietuvos šaulių sąjungos Centro valdybos pritarimu gali būti iki 3 metų perkeltas į Lietuvos šaulių sąjungos rinktinės vado ar Lietuvos šaulių sąjungos Mokymų ir nekinetinių operacijų centro viršininko pareigas.
-TAR pastaba. 4 dalies pirmojo sakinio nuostata taikoma nuo 2022 m. gruodžio 1 d., antrojo sakinio nuostata – nuo 2023 m. sausio 1 d.
+4. Profesinės karo tarnybos karininkas Ministro Pirmininko teikimu, suderintu su krašto apsaugos ministru, Vyriausybės nutarimu gali būti iki 4 metų perkeltas į Lietuvos šaulių sąjungos vado ar iki 3 metų – į jo pavaduotojo pareigas. Profesinės karo tarnybos karininkas krašto apsaugos ministro įsakymu, suderintu su Lietuvos šaulių sąjungos vadu, Lietuvos šaulių sąjungos Centro valdybos pritarimu gali būti iki 3 metų perkeltas į Lietuvos šaulių sąjungos rinktinės vado ar Lietuvos šaulių sąjungos Mokymų ir nekinetinių operacijų centro viršininko pareigas. Perkėlimo į Lietuvos šaulių sąjungos vado pareigas terminas, vadovaujantis šioje dalyje nustatyta tvarka, gali būti pratęstas, tačiau ne ilgiau kaip 4 metams.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1507](../../pakeitimai/2022/XIV-1507.md), 2022-11-08, paskelbta TAR 2022-11-21, i. k. 2022-23355
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 5. Kai yra tarnybinė būtinybė valstybės institucijose ar įstaigose vykdyti funkcijas, kurioms atlikti reikia specialių karybos žinių, ir kai valstybės institucijų ar įstaigų vadovai šį klausimą suderina, krašto apsaugos ministro įsakymu profesinės karo tarnybos karys, išskyrus profesinės karo tarnybos karį, turintį žvalgybos pareigūno statusą, gali būti laikinai, iki 3 metų, perkeltas į karjeros valstybės tarnautojo pareigas kitoje valstybės institucijoje ar įstaigoje, jeigu profesinės karo tarnybos karys atitinka Valstybės tarnybos įstatyme nustatytus priėmimo į valstybės tarnautojo pareigas bendruosius reikalavimus ir pareigybės, į kurią jis perkeliamas, aprašyme nustatytus specialiuosius reikalavimus. Tarnybinio būtinumo atveju profesinės karo tarnybos kario perkėlimo į karjeros valstybės tarnautojo pareigas terminas, valstybės institucijų ar įstaigų vadovams suderinus, gali būti pratęstas, tačiau ne ilgiau kaip 2 metams. Profesinės karo tarnybos kario perkėlimo į karjeros valstybės tarnautojo pareigas laikotarpis įskaitomas į profesinės karo tarnybos stažą. Perkėlimo laikotarpiu valstybės institucija ar įstaiga, į kurią profesinės karo tarnybos karys perkeltas, moka šiam kariui ne mažesnį negu šiame įstatyme nustatyta tvarka apskaičiuotą tarnybinį atlyginimą, taiko profesinės karo tarnybos kariams nustatytą aprūpinimą (išskyrus aprūpinimą apranga), kitas garantijas. Į karjeros valstybės tarnautojo pareigas perkeltam profesinės karo tarnybos kariui taikomi karių tarnybai nustatyti apribojimai, o pažeidęs drausmę karys atsako Kariuomenės drausmės statuto nustatyta tvarka. Profesinės karo tarnybos karių, turinčių žvalgybos pareigūno statusą, perkėlimą į kitas valstybės institucijas ar įstaigas nustato Žvalgybos įstatymas.
 Straipsnio dalies pakeitimai:
@@ -1940,17 +1986,17 @@ Nr. VIII-1668, 00.05.09, Žin., 2000, Nr.42-1194 (00.05.24)
 
 3. Kai yra pasibaigęs Lietuvos kariuomenės karinės medicinos ekspertizės komisijos išduotos ekspertinio nutarimo pažymos galiojimo laikas, karys nuo pareigų nušalinamas, iki bus atlikta karinė medicinos ekspertizė ir nustatytas kario tinkamumas tarnybai pagal sveikatos būklę.
 
-4. Karys gali būti nušalintas nuo pareigų:
-
-1) jei jis įtariamas drausmės pažeidimo padarymu;
-
-2) jei jis pripažintas įtariamuoju ar kaltinamuoju baudžiamojoje byloje.
+4. Neteko galios nuo 2024-01-01
+Straipsnio dalies naikinimas:
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 41. Karys nušalinamas nuo pareigų, jeigu Lietuvos Respublikos žmonių užkrečiamųjų ligų profilaktikos ir kontrolės įstatymo nustatytais atvejais ir tvarka privalėjo pasitikrinti, ar neserga užkrečiamąja liga, tačiau atsisakė pasitikrinti ar nepasitikrino be labai svarbių priežasčių (ligos, dalyvavimo giminaičių laidotuvėse, komandiruotės).
 Papildyta straipsnio dalimi:
 [Nr. XIV-437](../../pakeitimai/2021/XIV-437.md), 2021-06-22, paskelbta TAR 2021-06-30, i. k. 2021-14794
 
-5. Jeigu karys įtariamas šiurkščiu drausmės pažeidimu – piktnaudžiavimu tarnyba, tarnybos įgaliojimų viršijimu, šio įstatymo nustatytų karių tarnybai taikomų apribojimų pažeidimu, kario vardo pažeminimu arba krašto apsaugos sistemos institucijų diskreditavimu – ir dėl to pradėtas tarnybinis patikrinimas arba tarnybinis patikrinimas pradėtas dėl to, kad tikrinamas karys aktyviais veiksmais trukdo arba siekia trukdyti atlikti patikrinimą, taip pat tarnybinis patikrinimas pradėtas dėl kitų svarbių priežasčių, galinčių pakenkti tarnybos interesams, vadovo, turinčio teisę skirti karį į pareigas, įsakymu karys gali būti nušalintas nuo pareigų iki sprendimo pagal tarnybinio patikrinimo išvadą priėmimo dienos.
+5. Jeigu karys įtariamas šiurkščiu drausmės pažeidimu ir dėl to pradėtas tarnybinis patikrinimas arba tarnybinis patikrinimas pradėtas dėl kitų svarbių priežasčių, kai karys gali pakenkti tarnybos interesams, vadovo, turinčio teisę skirti karį į pareigas, įsakymu karys gali būti nušalintas nuo pareigų iki sprendimo pagal tarnybinio patikrinimo išvadą priėmimo dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 6. Jeigu karys pripažintas įtariamuoju ar kaltinamuoju baudžiamojoje byloje ir yra pagrindas kario, įtariamo padarius nusikaltimą ar baudžiamąjį nusižengimą, veikoje įžvelgti kario vardo pažeminimo arba krašto apsaugos sistemos institucijų diskreditavimo požymių, taip pat dėl kitų svarbių priežasčių, galinčių pakenkti tarnybos interesams, karys vadovo, turinčio teisę skirti karį į pareigas, įsakymu gali būti nušalintas nuo pareigų, iki bus priimtas kompetentingos institucijos atitinkamas sprendimas – bus nutrauktas ikiteisminis tyrimas ar baudžiamoji byla arba bus priimtas apkaltinamasis ar išteisinamasis nuosprendis, bet ne ilgiau kaip 6 mėnesiams.
 
@@ -1958,19 +2004,24 @@ Papildyta straipsnio dalimi:
 Papildyta straipsnio dalimi:
 [Nr. XIV-437](../../pakeitimai/2021/XIV-437.md), 2021-06-22, paskelbta TAR 2021-06-30, i. k. 2021-14794
 
-7. Nušalintas nuo pareigų profesinės karo tarnybos karys, išskyrus šio straipsnio 1 dalyje numatytą atvejį, gali būti perkeltas į laikinąjį profesinės karo tarnybos personalo rezervą.
+7. Nušalintas nuo pareigų profesinės karo tarnybos karys, išskyrus šio straipsnio 1 dalyje numatytą atvejį, perkeliamas į laikinąjį profesinės karo tarnybos personalo rezervą.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 8. Profesinės karo tarnybos kariui ir savanoriškos nenuolatinės karo tarnybos kariui nušalinimo nuo pareigų laikotarpiu tarnybinis atlyginimas ir priedai nemokami. Šiuo atveju netaikomi šio įstatymo 36 straipsnyje nustatyti apribojimai dirbti ne krašto apsaugos sistemos įmonėse, įstaigose ir organizacijose samdomais darbuotojais, patarėjais, ekspertais ar konsultantais, būti jų valdymo organų nariais, turėti kitų renkamų ar skiriamų pareigų, valdyti pagal įgaliojimą daugiau kaip 10 procentų vienos įmonės akcijų, teikti komercinio pobūdžio paslaugų ar atstovauti ne krašto apsaugos sistemos įmonių, įstaigų ir organizacijų interesams ir vykti į užsienį šiais tikslais.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2671](../../pakeitimai/2019/XIII-2671.md), 2019-12-12, paskelbta TAR 2019-12-27, i. k. 2019-21313
 
-9. Jeigu tarnybinio patikrinimo metu nustatoma, kad karys nepadarė drausmės pažeidimo, kad nėra įstatymų nustatyta tvarka pripažintas kaltu dėl nusikalstamos veikos padarymo, taip pat jeigu Lietuvos Respublikos valstybės ir tarnybos paslapčių įstatymo nustatyta tvarka atlikto patikrinimo metu nustatoma, kad kariui nėra pagrindo neišduoti ar panaikinti leidimą dirbti ar susipažinti su įslaptinta informacija, jis grąžinamas į ankstesnes pareigas. Per 10 darbo dienų, kai profesinės karo tarnybos karys ar savanoriškos nenuolatinės karo tarnybos karys vėl pradėjo eiti pareigas, jam išmokamas tarnybinis atlyginimas ir priedas už laikotarpį, kurį jis buvo nušalintas nuo pareigų, taip pat delspinigiai, išskyrus jeigu kariui žala atlyginta kitų įstatymų nustatyta tvarka. Delspinigių dydį tvirtina Lietuvos Respublikos socialinės apsaugos ir darbo ministras, atsižvelgdamas į vartotojų kainų indeksą per praėjusius kalendorinius metus.
+9. Jeigu tarnybinio patikrinimo metu nustatoma, kad karys nepadarė drausmės ar kito teisės pažeidimo, kad nėra įstatymų nustatyta tvarka pripažintas kaltu dėl nusikalstamos veikos padarymo, taip pat jeigu Lietuvos Respublikos valstybės ir tarnybos paslapčių įstatymo nustatyta tvarka atlikto patikrinimo metu nustatoma, kad kariui nėra pagrindo neišduoti ar panaikinti leidimą dirbti ar susipažinti su įslaptinta informacija, jis grąžinamas į ankstesnes pareigas. Per 10 darbo dienų, kai profesinės karo tarnybos karys ar savanoriškos nenuolatinės karo tarnybos karys vėl pradeda eiti pareigas, jam išmokamas tarnybinis atlyginimas ir priedas už laikotarpį, kurį jis buvo nušalintas nuo pareigų, taip pat delspinigiai, išskyrus atvejus, jeigu kariui žala atlyginta kitų įstatymų nustatyta tvarka. Delspinigių dydį tvirtina socialinės apsaugos ir darbo ministras.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2671](../../pakeitimai/2019/XIII-2671.md), 2019-12-12, paskelbta TAR 2019-12-27, i. k. 2019-21313
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 10. Jeigu kariui nagrinėjamoje byloje nutraukiamas ikiteisminis tyrimas ar baudžiamoji byla ar priimamas išteisinamasis nuosprendis, kariui išmokama jo tarnybinio atlyginimo ir priedų už laikotarpį, kurį jis buvo nušalintas nuo pareigų, suma.
 
-11. Laikotarpis, kurį karys buvo nušalintas nuo pareigų, į tarnybos laiką krašto apsaugos sistemoje neįskaitomas, išskyrus atvejus, kai tarnybinio patikrinimo metu pripažįstama, kad karys drausmės pažeidimo nepadarė ir nėra įstatymų nustatyta tvarka pripažintas kaltu dėl nusikalstamos veikos padarymo.
+11. Laikotarpis, kurį karys buvo nušalintas nuo pareigų, į tarnybos laiką krašto apsaugos sistemoje neįskaitomas, išskyrus atvejus, kai tarnybinio patikrinimo metu pripažįstama, kad karys drausmės ar kito teisės pažeidimo nepadarė ir nėra įstatymų nustatyta tvarka pripažintas kaltu dėl nusikalstamos veikos padarymo.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 12. Karių nušalinimo nuo pareigų tvarką nustato krašto apsaugos ministras.
 
@@ -1989,7 +2040,9 @@ Straipsnio dalies pakeitimai:
 
 3. Mokymo karo mokymo įstaigoje, Lietuvos aukštojoje mokykloje arba užsienio valstybės aukštojoje mokykloje įgyjant aukštojo mokslo kvalifikaciją, išlaidos atlyginamos tik tuo atveju, jeigu karys profesinėje karo tarnyboje neištarnauja 5 metų po mokymo baigimo. Išlaidos, susijusios su kario profesiniu parengimu ir kvalifikacijos tobulinimu, atlyginamos tik tuo atveju, jeigu karys neištarnauja profesinėje karo tarnyboje ar savanoriškoje nenuolatinėje karo tarnyboje 3 metų po profesinio parengimo ar kvalifikacijos tobulinimo pabaigos. Mokymo, profesinio parengimo ir kvalifikacijos tobulinimo išlaidos neatlyginamos, jeigu karys krašto apsaugos ministro sprendimu nutraukia profesinės karo tarnybos, kario savanorio ar savanoriškos nenuolatinės karo tarnybos kario sutartį prieš terminą dėl pripažintų svarbių priežasčių ir nuo kario valios nepriklausančių bei nepašalinamų aplinkybių.
 
-4. Iš kario išieškomos išlaidos lygiomis dalimis mažinamos proporcingai kiekvieniems ištarnautiems profesinėje karo tarnyboje ar savanoriškoje nenuolatinėje karo tarnyboje metams, atsižvelgiant į šio straipsnio 3 dalyje nurodytus privalomai ištarnautinus metus. Išieškomų mokymo išlaidų dydis negali viršyti 70 bazinės socialinės išmokos dydžių už vienus studijų metus. Išieškomų mokymo, profesinio parengimo ir kvalifikacijos tobulinimo išlaidų apskaičiavimo tvarką ir išlaidų sudėtį nustato Vyriausybė ar jos įgaliota institucija.
+4. Iš kario išieškomos išlaidos lygiomis dalimis mažinamos proporcingai ištarnautam profesinėje karo tarnyboje ar savanoriškoje nenuolatinėje karo tarnyboje laikui, atsižvelgiant į šio straipsnio 3 dalyje nurodytus privalomai ištarnautinus metus. Išieškomų mokymo išlaidų dydis negali viršyti 70 bazinės socialinės išmokos dydžių už vienus studijų metus. Išieškomų mokymo, profesinio parengimo ir kvalifikacijos tobulinimo išlaidų apskaičiavimo tvarką ir išlaidų sudėtį nustato Vyriausybė ar jos įgaliota institucija.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 5. Nutraukdamas profesinės karo tarnybos kario, kario savanorio ar savanoriškos nenuolatinės karo tarnybos kario sutartį prieš terminą, karys privalo atlyginti jam išduotos karinės aprangos likutinę vertę, išskyrus atvejus, kai jis išleidžiamas į atsargą paliekant jam teisę dėvėti uniformą.
 
@@ -2005,9 +2058,10 @@ Straipsnio pakeitimai:
 
 1. Kai profesinės karo tarnybos sutartis nutraukiama šio įstatymo 37 ir 38 straipsniuose numatytais pagrindais, išskyrus nurodytus šio straipsnio 2 dalyje, arba kai pasibaigia profesinės karo tarnybos sutarties terminas ir ji toliau nepratęsiama, karys atleidžiamas iš pareigų, jas perduoda ir ne vėliau kaip per 14 kalendorinių dienų atleidžiamas iš profesinės karo tarnybos.
 
-2. Kai profesinės karo tarnybos sutartis nutraukiama dėl neįgalumo (šio įstatymo 38 straipsnio 1 dalies 9 punktas) ir sveikatos būklės (šio įstatymo 38 straipsnio 2 dalies 5 punktas), karys atleidžiamas iš pareigų ir ne vėliau kaip per 28 dienas iš profesinės karo tarnybos išleidžiamas į atsargą.
+2. Kai profesinės karo tarnybos sutartis nutraukiama dėl negalios (šio įstatymo 38 straipsnio 1 dalies 9 punktas) ir sveikatos būklės (šio įstatymo 38 straipsnio 2 dalies 5 punktas), karys atleidžiamas iš pareigų ir ne vėliau kaip per 28 dienas iš profesinės karo tarnybos išleidžiamas į atsargą.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1158](../../pakeitimai/2014/XII-1158.md), 2014-09-25, paskelbta TAR 2014-10-03, i. k. 2014-13595
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 3. Karys per laikotarpį nuo jo atleidimo iš pareigų iki išleidimo į atsargą perduoda savo pareigas. Už šį laikotarpį jam mokamas kario tarnybinis atlyginimas.
 
@@ -2048,14 +2102,15 @@ Straipsnio pakeitimai:
 
 2. Į dimisiją perkeliami:
 
-1) profesinės karo tarnybos kariai išleidžiant juos į atsargą, jeigu išleidimo į atsargą metu jie jau yra sukakę 60 metų;
+1) profesinės karo tarnybos kariai išleidžiant juos į atsargą, jeigu išleidimo į atsargą metu jie jau yra sukakę 60 metų, o karo kapelionai – 65 metus;
 
-2) atsargos kariai, sukakę 60 metų;
+2) atsargos kariai, sukakę 60 metų, išskyrus karo kapelionus ir karius savanorius, kurie išleidžiami į dimisiją sukakę 65 metus;
 
 3) dėl sveikatos būklės tapę netinkami mobilizacijai atsargos kariai, neatsižvelgiant į jų amžių.
 
 Straipsnio dalies pakeitimai:
 [Nr. XIII-379](../../pakeitimai/2017/XII-2510--2017-07-01.md), 2017-05-23, paskelbta TAR 2017-05-30, i. k. 2017-09160
+[Nr. XIV-2372](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25771
 
 3. Perkelti į dimisiją atsargos kariai išbraukiami iš karinės įskaitos ir į tikrąją karo tarnybą paskelbus mobilizaciją nešaukiami.
 
@@ -2088,15 +2143,21 @@ Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
 
 49 straipsnis. Profesinės karo tarnybos karių, karių savanorių ir kitų savanoriškos nenuolatinės karo tarnybos karių profesinio parengimo, kvalifikacijos tobulinimo, mokymosi ir aprūpinimo sąlygos
 
-1. Profesinės karo tarnybos karių, karių savanorių ir kitų savanoriškos nenuolatinės karo tarnybos karių atrankos ir siuntimo mokytis (įgyti profesinį parengimą, tobulinti kvalifikacijos ar įgyti aukštojo mokslo kvalifikaciją) tvarką nustato krašto apsaugos ministras.
+1. Profesinės karo tarnybos karių, karių savanorių ir kitų savanoriškos nenuolatinės karo tarnybos karių atrankos ir siuntimo mokytis (įgyti profesinį parengimą, tobulinti kvalifikacijos ar įgyti aukštojo mokslo kvalifikaciją) tvarką nustato krašto apsaugos ministras. Šis straipsnis, išskyrus šio straipsnio 11 dalį, netaikomas žvalgybos pareigūnams, tarnaujantiems pagal profesinės karo tarnybos sutartis.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 2. Profesinės karo tarnybos kariams, pasiųstiems įgyti profesinį parengimą, tobulinti kvalifikacijos ar mokytis, visą profesinio parengimo, kvalifikacijos tobulinimo ar mokymosi laikotarpį mokama pareiginė alga ir paliekamos iki išsiuntimo turėtos aprūpinimo sąlygos, o kariams savanoriams ir kitiems savanoriškos nenuolatinės karo tarnybos kariams šio įstatymo 60 straipsnio 7 dalyje nustatyto dydžio tarnybinis atlyginimas.
 
 3. Profesinės karo tarnybos kariai, pasiųsti įgyti profesinį parengimą, tobulinti kvalifikacijos ar mokytis ilgiau kaip 3 mėnesiams, gali būti iš einamų pareigų perkelti į laikinąjį profesinės karo tarnybos personalo rezervą.
 
-4. Profesinės karo tarnybos kariams, kariams savanoriams ir kitiems savanoriškos nenuolatinės karo tarnybos kariams, pasiųstiems įgyti profesinį parengimą, tobulinti kvalifikacijos ar mokytis Lietuvos Respublikoje, dienpinigiai nemokami, tačiau apmokamas profesinio parengimo, kvalifikacijos tobulinimo ar mokymosi (dalyvio) mokestis, registravimosi išlaidos, kelionės į profesinio parengimo, kvalifikacijos tobulinimo ar mokymosi vietą ir atgal visų rūšių transportu (išskyrus taksi) išlaidos, gyvenamojo ploto nuomos išlaidos – ne didesnės, negu Vyriausybės nustatyta gyvenamojo ploto nuomos išlaidų Lietuvos Respublikoje norma (kai nėra galimybės apgyvendinti laikino apgyvendinimo gyvenamosiose patalpose (kareivinėse)). Šioje dalyje nurodytos išlaidos neapmokamos kariui dalyvaujant užimtumo rėmimo priemonėse, jeigu jos apmokamos iš užimtumo rėmimo politiką įgyvendinančios įstaigos lėšų.
+4. Profesinės karo tarnybos kariams, kariams savanoriams ir kitiems savanoriškos nenuolatinės karo tarnybos kariams, pasiųstiems įgyti profesinį parengimą, tobulinti kvalifikacijos ar mokytis Lietuvos Respublikoje, dienpinigiai nemokami, tačiau apmokamas profesinio parengimo, kvalifikacijos tobulinimo ar mokymosi (dalyvio) mokestis, registravimosi išlaidos, kelionės į profesinio parengimo, kvalifikacijos tobulinimo ar mokymosi vietą ir atgal viešuoju ir ne viešuoju transportu (išskyrus lengvąjį automobilį taksi ir lengvąjį automobilį, kuriuo vykdoma keleivių vežimo už atlygį pagal užsakymą veikla). Kai nėra galimybės apgyvendinti laikino apgyvendinimo gyvenamosiose patalpose (mokymosi įstaigos kareivinėse), kario prašymu apmokamos gyvenamojo ploto nuomos išlaidos – ne didesnės negu Vyriausybės nustatyta gyvenamojo ploto nuomos išlaidų Lietuvos Respublikoje norma arba kelionės iš faktinės gyvenamosios vietos į mokymosi vietą ir atgal kiekvieną mokymosi dieną išlaidos vykstant viešuoju ir ne viešuoju transportu, išskyrus lengvąjį automobilį taksi ir lengvąjį automobilį, kuriuo vykdoma keleivių vežimo už atlygį pagal užsakymą veikla.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
-5. Profesinės karo tarnybos kariams, kariams savanoriams ir kitiems savanoriškos nenuolatinės karo tarnybos kariams profesinio parengimo, kvalifikacijos tobulinimo ar mokymosi užsienio valstybėse laikotarpiu mokami dienpinigiai ir apmokamos gyvenamojo ploto nuomos išlaidos, kai nėra galimybės aprūpinti gyvenamuoju plotu, profesinio parengimo, kvalifikacijos tobulinimo ar mokymosi (dalyvio) mokestis, registravimosi išlaidos, užsienio kalbos mokėjimo lygio nustatymo, tarnybai būtinų sertifikatų išdavimo ar kvalifikacinių egzaminų, reikalingų jiems gauti, laikymo išlaidos, kelionės (transporto, įskaitant vykimą tarnybiniu, asmeniniu arba išnuomotu transportu) į profesinio parengimo, kvalifikacijos tobulinimo ar mokymosi vietą (vietas) ir iš jos (jų) išlaidos ir užsienio valstybių teritorijose mokymo reikmėms, apmokamos dokumentų, susijusių su išvykimu, tvarkymo, įskaitant vykstančiųjų į užsienį sveikatos draudimą, kelionės bagažo draudimą, civilinės atsakomybės draudimą (toliau kartu – kelionės draudimas), taip pat ryšių (pašto ir telekomunikacijų) išlaidos, neviršijant 0,16 Seimo patvirtinto atitinkamų metų pareiginės algos bazinio dydžio, kuris taikomas apskaičiuojant valstybės politikų, teisėjų, valstybės pareigūnų, valstybės tarnautojų ir valstybės ir savivaldybių biudžetinių įstaigų darbuotojų pareigines algas (atlyginimus) (toliau – bazinis dydis) per mėnesį, miesto (ekologinio) mokesčio, būtinų skiepų ir vaistų nuo užkrečiamųjų ligų įsigijimo išlaidos. Profesinio parengimo, kvalifikacijos tobulinimo ar mokymosi užsienio valstybėse laikotarpiu profesinės karo tarnybos kariams, kariams savanoriams ir kitiems savanoriškos nenuolatinės karo tarnybos kariams, kai, atsižvelgiant į atstumą tarp apgyvendinimo ir mokymosi vietų ir nesant galimybės naudotis priimančiosios šalies transportavimo paslaugomis, būtina naudoti netarnybinį automobilį, krašto apsaugos ministro ar jo įgalioto asmens sprendimu skiriama 0,39 Lietuvos statistikos departamento paskutinį kartą paskelbto šalies ūkio vidutinio mėnesinio bruto darbo užmokesčio per mėnesį dydžio mėnesinė išmoka.
+5. Profesinės karo tarnybos kariams, kariams savanoriams ir kitiems savanoriškos nenuolatinės karo tarnybos kariams profesinio parengimo, kvalifikacijos tobulinimo ar mokymosi užsienio valstybėse laikotarpiu mokami dienpinigiai ir apmokamos gyvenamojo ploto nuomos išlaidos, kai nėra galimybės aprūpinti gyvenamuoju plotu, profesinio parengimo, kvalifikacijos tobulinimo ar mokymosi (dalyvio) mokestis, registravimosi išlaidos, užsienio kalbos mokėjimo lygio nustatymo, tarnybai būtinų sertifikatų išdavimo ar kvalifikacinių egzaminų, reikalingų jiems gauti, laikymo išlaidos, kelionės (transporto, įskaitant vykimą tarnybiniu, asmeniniu arba išnuomotu transportu) į profesinio parengimo, kvalifikacijos tobulinimo ar mokymosi vietą (vietas) ir iš jos (jų) išlaidos, apmokamos dokumentų, susijusių su išvykimu, tvarkymo, įskaitant vykstančiųjų į užsienį sveikatos draudimą, kelionės bagažo draudimą, civilinės atsakomybės draudimą (toliau kartu – kelionės draudimas), taip pat ryšių (pašto ir telekomunikacijų) išlaidos, neviršijant 0,02 Lietuvos Respublikos pareiginės algos (atlyginimo) bazinio dydžio nustatymo ir asignavimų darbo užmokesčiui perskaičiavimo įstatyme nustatyto pareiginės algos (atlyginimo) bazinio dydžio (toliau – bazinis dydis) per mėnesį, miesto (ekologinio) mokesčio, būtinų skiepų ir vaistų nuo užkrečiamųjų ligų įsigijimo išlaidos. Profesinio parengimo, kvalifikacijos tobulinimo ar mokymosi užsienio valstybėse laikotarpiu profesinės karo tarnybos kariams, kariams savanoriams ir kitiems savanoriškos nenuolatinės karo tarnybos kariams, kai, atsižvelgiant į atstumą tarp apgyvendinimo ir mokymosi vietų ir nesant galimybės naudotis priimančiosios šalies transportavimo paslaugomis, būtina naudoti netarnybinį automobilį, krašto apsaugos ministro ar jo įgalioto asmens sprendimu skiriama 0,39 Valstybės duomenų agentūros paskutinį kartą paskelbto šalies ūkio vidutinio mėnesinio bruto darbo užmokesčio per mėnesį dydžio mėnesinė išmoka, jeigu mokymosi laikotarpis ilgesnis negu 30 kalendorinių dienų. Jeigu laikotarpis yra iki 30 kalendorinių dienų imtinai, apmokamos transporto viešojo ir ne viešojo transporto priemonėmis (išskyrus lengvąjį automobilį taksi ir lengvąjį automobilį, kuriuo vykdoma keleivių vežimo už atlygį pagal užsakymą veikla) išlaidos mokymo reikmėms užsienio valstybių teritorijose, neviršijant vieno Valstybės duomenų agentūros paskutinį kartą paskelbto šalies ūkio vidutinio mėnesinio bruto darbo užmokesčio per mėnesį.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 6. Profesinio parengimo, kvalifikacijos tobulinimo ar mokymosi užsienio valstybėse programose numatytų ilgesnių kaip savaitės trukmės atostogų metu, taip pat profesinės karo tarnybos kariams jų prašymu suteikus atostogas, kai atsiranda svarbių šeiminių aplinkybių (tėvų (įtėvių), vaikų (įvaikių), brolių (įbrolių), seserų (įseserių), sutuoktinio (sugyventinio), išlaikytinių sunki liga ar mirtis, vaiko (vaikų) gimimas (toliau – svarbios šeiminės aplinkybės)) apmokamos kelionės bei kelionės draudimo išlaidos į Lietuvos Respubliką ir atgal atostogų laikotarpiu. Kariai savanoriai ar kiti savanoriškos nenuolatinės karo tarnybos kariai dėl svarbių šeiminių aplinkybių gali būti atšaukiami iš profesinio parengimo, kvalifikacijos tobulinimo ar mokymosi užsienio valstybėse ir jiems apmokamos kelionės į Lietuvos Respubliką ir atgal bei kelionės draudimo išlaidos. Profesinės karo tarnybos kariams, kariams savanoriams ir kitiems savanoriškos nenuolatinės karo tarnybos kariams už dienas, išbūtas Lietuvos Respublikoje, dienpinigiai nemokami.
 
@@ -2108,7 +2169,14 @@ Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
 
 10. Krašto apsaugos ministras, atsižvelgdamas į profesinio parengimo, kvalifikacijos tobulinimo ar mokymosi užsienio valstybėse aprūpinimo sąlygas, nustato dienpinigių ir gyvenamojo ploto nuomos dydžius, neviršydamas Vyriausybės nustatytų maksimalių dienpinigių ir gyvenamojo ploto nuomos tose valstybėse išlaidų normų, taip pat kitų šiame straipsnyje nurodytų išlaidų dydžius ir apmokėjimo tvarką. Šiame straipsnyje nurodytos išlaidos neapmokamos, jeigu jas apmoka užsienio valstybė.
 
-11. Profesinės karo tarnybos karys, kuriam iki išleidimo į atsargą (kai įgyjama teisė į pareigūnų ir karių valstybinę pensiją už tarnybą) liko ne daugiau kaip 4 metai, jo prašymu ne ilgesniam kaip 12 mėnesių per ketverius metus laikotarpiui krašto apsaugos ministro nustatyta tvarka siunčiamas įgyti profesinį parengimą, tobulinti kvalifikacijos ar mokytis integracijos į darbo rinką tikslu. Šiuo laikotarpiu jam mokama pareiginė alga, paliekamos iki išsiuntimo turėtos aprūpinimo sąlygos, apmokamos profesinio parengimo, kvalifikacijos tobulinimo ar mokymosi (dalyvio) mokestis, registravimosi išlaidos, kelionės į profesinio parengimo, kvalifikacijos tobulinimo ar mokymosi vietą ir atgal visų rūšių transportu (išskyrus taksi) išlaidos, gyvenamojo ploto nuomos išlaidos – ne didesnės, nei Vyriausybės nustatyta gyvenamojo ploto nuomos išlaidų Lietuvos Respublikoje norma (kai nėra galimybės apgyvendinti laikino apgyvendinimo gyvenamosiose patalpose (kareivinėse)). Apmokamos išlaidos negali viršyti Lietuvos Respublikos užimtumo įstatyme nustatytų kvalifikacijai įgyti, tobulinti ar kompetencijai įgyti dydžių. Šioje dalyje nurodytos išlaidos neapmokamos kariui dalyvaujant užimtumo rėmimo priemonėse, jeigu jos apmokamos iš užimtumo rėmimo politiką įgyvendinančios įstaigos lėšų.
+11. Profesinės karo tarnybos karys, kuriam iki išleidimo į atsargą (kai įgyjama teisė į pareigūnų ir karių valstybinę pensiją už tarnybą ir sukanka šio įstatymo 45 straipsnyje nustatytas išleidimo į atsargą amžius) liko ne daugiau kaip 4 metai, jo prašymu ne ilgesniam kaip 12 mėnesių (nepertraukiamų ar dalimis) per 4 metus laikotarpiui krašto apsaugos ministro nustatyta tvarka siunčiamas įgyti profesinį parengimą, tobulinti kvalifikacijos ar mokytis integracijos į darbo rinką tikslu. Šiuo laikotarpiu jam mokama pareiginė alga, paliekamos iki išsiuntimo turėtos aprūpinimo sąlygos, apmokamas profesinio parengimo, kvalifikacijos tobulinimo ar mokymosi (dalyvio) mokestis, registravimosi išlaidos, kelionės į profesinio parengimo, kvalifikacijos tobulinimo ar mokymosi vietą ir atgal viešuoju ir ne viešuoju transportu (išskyrus lengvąjį automobilį taksi ir lengvąjį automobilį, kuriuo vykdoma keleivių vežimo už atlygį pagal užsakymą veikla) išlaidos. Kai nėra galimybės apgyvendinti laikino apgyvendinimo gyvenamosiose patalpose (mokymosi įstaigos kareivinėse), kario prašymu apmokamos gyvenamojo ploto nuomos išlaidos – ne didesnės, negu Vyriausybės nustatyta gyvenamojo ploto nuomos išlaidų Lietuvos Respublikoje norma, arba kelionės iš faktinės gyvenamosios vietos į mokymosi vietą ir atgal kiekvieną mokymosi dieną išlaidos vykstant viešuoju ir ne viešuoju transportu, išskyrus lengvąjį automobilį taksi ir lengvąjį automobilį, kuriuo vykdoma keleivių vežimo už atlygį pagal užsakymą veikla. Apmokamos išlaidos negali viršyti Lietuvos Respublikos užimtumo įstatyme nustatytų kvalifikacijai įgyti, tobulinti ar kompetencijai įgyti dydžių. Jeigu karys siunčiamas mokytis ir kvalifikacijai įgyti, ir kvalifikacijai tobulinti, ir kompetencijai įgyti, įskaitant aukštą pridėtinę vertę kuriančiai kvalifikacijai tobulinti ar kompetencijai įgyti, bendra visų apmokamų išlaidų suma negali viršyti Užimtumo įstatyme nustatyto kvalifikacijai įgyti dydžio. Jeigu karys siunčiamas mokytis ir kvalifikacijai įgyti, ir kvalifikacijai tobulinti, ir kompetencijai įgyti, įskaitant aukštą pridėtinę vertę kuriančiai kvalifikacijai tobulinti ar kompetencijai įgyti, ir aukštą pridėtinę vertę kuriančiai kvalifikacijai įgyti, bendra visų apmokamų išlaidų suma negali viršyti Užimtumo įstatyme nustatyto aukštą pridėtinę vertę kuriančiai kvalifikacijai įgyti dydžio. Šioje dalyje nurodytos išlaidos neapmokamos kariui dalyvaujant užimtumo rėmimo priemonėse, jeigu jos apmokamos iš užimtumo rėmimo politiką įgyvendinančios įstaigos lėšų.
+TAR pastaba: Reikalavimas, kad siunčiamam mokytis kariui būtų likę ne daugiau kaip 4 metai iki išleidimo į atsargą amžiaus sukakimo, netaikomas tiems kariams, kurie teisę į Krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo 49 straipsnio 11 dalyje nustatytą garantiją įgijo ir prašymą dėl jos taikymo pateikė iki įstatymo Nr. XIV-2368 įsigaliojimo (2024-01-01).
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
+
+12. Kelionės kiekvieną mokymosi dieną išlaidų atlyginimo tvarką ir sąlygas, taip pat mažiausią ir didžiausią atstumą, kuriuos nuvažiavus per dieną atlyginamos kelionės išlaidos, ir kelionės ne viešuoju transportu vieno kilometro atlyginamų išlaidų dydį nustato Vyriausybė arba jos įgaliota institucija.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 Straipsnio pakeitimai:
 [Nr. IX-2560](../../pakeitimai/2004/IX-2560.md), 2004-11-11, Žin., 2004, Nr. 169-6215 (2004-11-23)
@@ -2133,10 +2201,11 @@ Straipsnio dalies pakeitimai:
 
 5. Kario, kuris atleidžiamas iš tarnybos dėl šio įstatymo 38 straipsnio 1 dalies 1, 2, 3, 5 ir 6 punktuose numatytų priežasčių, pažymėjime įrašomi žodžiai „atleistas dėl įstatymo pažeidimo“.
 
-6. Profesinės karo tarnybos kariams, kariams savanoriams ir kitiems savanoriškos nenuolatinės karo tarnybos kariams, kurie nėra nepertraukiamai ištarnavę 2 metus krašto apsaugos sistemoje, taip pat kurių pažymėjimuose yra šio straipsnio 4 ir 5 dalyse nurodyti įrašai, taip pat atleistiems iš tarnybos dėl priežasčių, susijusių su priesaikos sulaužymu, teisė iškilmingomis progomis nešioti atsargos kario uniformą nesuteikiama.
+6. Profesinės karo tarnybos kariams, kariams savanoriams ir kitiems savanoriškos nenuolatinės karo tarnybos kariams, kurie nėra įgiję pagrindinio karinio parengtumo, nėra nepertraukiamai ištarnavę 2 metų krašto apsaugos sistemoje, taip pat kurių pažymėjimuose yra šio straipsnio 4 ir 5 dalyse nurodyti įrašai, taip pat atleistiems iš tarnybos dėl priežasčių, susijusių su priesaikos sulaužymu, teisė iškilmingomis progomis dėvėti atsargos kario uniformą nesuteikiama.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2671](../../pakeitimai/2019/XIII-2671.md), 2019-12-12, paskelbta TAR 2019-12-27, i. k. 2019-21313
 [Nr. XIV-1179](../../pakeitimai/2022/XIV-1122.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15164
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 Straipsnio pakeitimai:
 Nr. VIII-1289, 99.07.07, Žin., 1999, Nr.64-2069 (99.07.23)
@@ -2254,40 +2323,41 @@ Nr. VIII-1289, 99.07.07, Žin., 1999, Nr.64-2069 (99.07.23)
 
 2. Atrankoje aukštesniam laipsniui gauti taikos metu dalyvauja kariai, ištarnavę:
 
-1) jaunesniuoju eiliniu, jaunesniuoju jūreiviu – ne mažiau kaip 6 mėnesius nuolatinėje privalomojoje pradinėje karo tarnyboje ar pagal profesinės karo tarnybos sutartį arba ne mažiau kaip 8 mėnesius pagal kario savanorio ar savanoriškos nenuolatinės karo tarnybos kario sutartį, jeigu per tuos metus ištarnavo ne mažiau kaip 20 tarnybos dienų;
+1) jaunesniuoju eiliniu, jaunesniuoju jūreiviu – ne mažiau kaip 6 mėnesius nuolatinėje privalomojoje pradinėje karo tarnyboje ar pagal profesinės karo tarnybos sutartį arba ne mažiau kaip 8 mėnesius pagal kario savanorio, savanoriškos nenuolatinės karo tarnybos kario sutartį ar aktyviojo kariuomenės personalo rezervo tarnyboje, jeigu per tuos metus ištarnavo ne mažiau kaip 20 tarnybos dienų;
 
-2) eiliniu, jūreiviu, vyresniuoju eiliniu, vyresniuoju jūreiviu – ne mažiau kaip vienus metus pagal profesinės karo tarnybos sutartį arba ne mažiau kaip vienus metus ir 3 mėnesius pagal kario savanorio ar savanoriškos nenuolatinės karo tarnybos kario sutartį, jeigu per tuos metus ištarnavo ne mažiau kaip 30 tarnybos dienų;
+2) eiliniu, jūreiviu, vyresniuoju eiliniu, vyresniuoju jūreiviu – ne mažiau kaip vienus metus pagal profesinės karo tarnybos sutartį arba ne mažiau kaip vienus metus ir 3 mėnesius pagal kario savanorio, savanoriškos nenuolatinės karo tarnybos kario sutartį ar aktyviojo kariuomenės personalo rezervo tarnyboje, jeigu per tuos metus ištarnavo ne mažiau kaip 30 tarnybos dienų;
 
-3) grandiniu, seržantu, seržantu specialistu – ne mažiau kaip 2 metus pagal profesinės karo tarnybos sutartį arba ne mažiau kaip 3 metus pagal kario savanorio ar savanoriškos nenuolatinės karo tarnybos kario sutartį, jeigu per tuos metus ištarnavo ne mažiau kaip 80 tarnybos dienų;
+3) grandiniu, seržantu, seržantu specialistu – ne mažiau kaip 2 metus pagal profesinės karo tarnybos sutartį arba ne mažiau kaip 3 metus pagal kario savanorio, savanoriškos nenuolatinės karo tarnybos kario sutartį ar aktyviojo kariuomenės personalo rezervo tarnyboje, jeigu per tuos metus ištarnavo ne mažiau kaip 80 tarnybos dienų;
 
-4) vyresniuoju seržantu, vyresniuoju seržantu specialistu, štabo seržantu, štabo laivūnu, viršila, laivūnu – ne mažiau kaip 3 metus pagal profesinės karo tarnybos sutartį arba 6 metus pagal kario savanorio ar savanoriškos nenuolatinės karo tarnybos kario sutartį, jeigu per tuos metus ištarnavo ne mažiau kaip 180 tarnybos dienų;
+4) vyresniuoju seržantu, vyresniuoju seržantu specialistu, štabo seržantu, štabo laivūnu, viršila, laivūnu – ne mažiau kaip 3 metus pagal profesinės karo tarnybos sutartį arba 6 metus pagal kario savanorio, savanoriškos nenuolatinės karo tarnybos kario sutartį ar aktyviojo kariuomenės personalo rezervo tarnyboje, jeigu per tuos metus ištarnavo ne mažiau kaip 180 tarnybos dienų;
 
-5) leitenantu – ne mažiau kaip 2 metus pagal profesinės karo tarnybos sutartį arba ne mažiau kaip 4 metus pagal kario savanorio ar savanoriškos nenuolatinės karo tarnybos kario sutartį, jeigu per tuos metus ištarnavo ne mažiau kaip 120 tarnybos dienų;
+5) leitenantu – ne mažiau kaip 2 metus pagal profesinės karo tarnybos sutartį arba ne mažiau kaip 4 metus pagal kario savanorio, savanoriškos nenuolatinės karo tarnybos kario sutartį ar aktyviojo kariuomenės personalo rezervo tarnyboje, jeigu per tuos metus ištarnavo ne mažiau kaip 120 tarnybos dienų;
 
-6) vyresniuoju leitenantu – ne mažiau kaip 3 metus pagal profesinės karo tarnybos sutartį arba ne mažiau kaip 6 metus pagal kario savanorio ar savanoriškos nenuolatinės karo tarnybos kario sutartį, jeigu per tuos metus ištarnavo ne mažiau kaip 180 tarnybos dienų;
+6) vyresniuoju leitenantu – ne mažiau kaip 3 metus pagal profesinės karo tarnybos sutartį arba ne mažiau kaip 6 metus pagal kario savanorio, savanoriškos nenuolatinės karo tarnybos kario sutartį ar aktyviojo kariuomenės personalo rezervo tarnyboje, jeigu per tuos metus ištarnavo ne mažiau kaip 180 tarnybos dienų;
 
-7) kapitonu, kapitonu leitenantu – ne mažiau kaip 4 metus pagal profesinės karo tarnybos sutartį arba ne mažiau kaip 8 metus pagal kario savanorio ar savanoriškos nenuolatinės karo tarnybos kario sutartį, jeigu per tuos metus ištarnavo ne mažiau kaip 240 tarnybos dienų;
+7) kapitonu, kapitonu leitenantu – ne mažiau kaip 4 metus pagal profesinės karo tarnybos sutartį arba ne mažiau kaip 8 metus pagal kario savanorio, savanoriškos nenuolatinės karo tarnybos kario sutartį ar aktyviojo kariuomenės personalo rezervo tarnyboje, jeigu per tuos metus ištarnavo ne mažiau kaip 240 tarnybos dienų;
 
-8) majoru, komandoru leitenantu – ne mažiau kaip 5 metus pagal profesinės karo tarnybos sutartį arba ne mažiau kaip 10 metų pagal kario savanorio ar savanoriškos nenuolatinės karo tarnybos kario sutartį, jeigu per tuos metus ištarnavo ne mažiau kaip 300 tarnybos dienų;
+8) majoru, komandoru leitenantu – ne mažiau kaip 5 metus pagal profesinės karo tarnybos sutartį arba ne mažiau kaip 10 metų pagal kario savanorio, savanoriškos nenuolatinės karo tarnybos kario sutartį ar aktyviojo kariuomenės personalo rezervo tarnyboje, jeigu per tuos metus ištarnavo ne mažiau kaip 300 tarnybos dienų;
 
-9) pulkininku leitenantu, komandoru – ne mažiau kaip 5 metus pagal profesinės karo tarnybos sutartį arba ne mažiau kaip 10 metų pagal kario savanorio ar savanoriškos nenuolatinės karo tarnybos kario sutartį, jeigu per tuos metus ištarnavo ne mažiau kaip 300 tarnybos dienų.
+9) pulkininku leitenantu, komandoru – ne mažiau kaip 5 metus pagal profesinės karo tarnybos sutartį arba ne mažiau kaip 10 metų pagal kario savanorio, savanoriškos nenuolatinės karo tarnybos kario sutartį ar aktyviojo kariuomenės personalo rezervo tarnyboje, jeigu per tuos metus ištarnavo ne mažiau kaip 300 tarnybos dienų.
 
 Straipsnio dalies pakeitimai:
 [Nr. XII-1641](../../pakeitimai/2015/XII-1563.md), 2015-04-23, paskelbta TAR 2015-05-07, i. k. 2015-06839
 [Nr. XIII-2671](../../pakeitimai/2019/XIII-2671.md), 2019-12-12, paskelbta TAR 2019-12-27, i. k. 2019-21313
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
-21. Savanoriškos nenuolatinės karo tarnybos kariui tapus profesinės karo tarnybos kariu arba profesinės karo tarnybos kariui tapus savanoriškos nenuolatinės karo tarnybos kariu, šio straipsnio 2 dalyje nustatytas tarnybos laikotarpis aukštesniam laipsniui gauti yra skaičiuojamas perskaičiuojant ištarnautą laikotarpį ankstesnėje tarnyboje proporcingai pagal tam laipsniui nustatytas sąlygas:
+21. Savanoriškos nenuolatinės karo tarnybos ar aktyviojo kariuomenės personalo rezervo kariui tapus profesinės karo tarnybos kariu arba profesinės karo tarnybos kariui tapus savanoriškos nenuolatinės karo tarnybos ar aktyviojo kariuomenės personalo rezervo kariu, šio straipsnio 2 dalyje nustatytas tarnybos laikotarpis aukštesniam laipsniui gauti yra skaičiuojamas perskaičiuojant ištarnautą laikotarpį ankstesnėje tarnyboje proporcingai pagal tam laipsniui nustatytas sąlygas:
 
-1) kariui ištarnavus jaunesniuoju eiliniu, jaunesniuoju jūreiviu savanoriškoje nenuolatinėje karo tarnyboje ir jam tapus profesinės karo tarnybos kariu, turint šį laipsnį ištarnautas laikotarpis dalijamas iš 1,3 koeficiento. Nėra įskaitomas laikotarpis, per kurį karys neištarnavo šio straipsnio 2 dalies 1 punkte nustatyto minimalaus tarnybos dienų skaičiaus. Profesinės karo tarnybos kariui tapus savanoriškos nenuolatinės karo tarnybos kariu, turint šį laipsnį ištarnautas laikotarpis dauginamas iš 1,3 koeficiento ir už kiekvieną ištarnautą mėnesį skaičiuojama 2,5 tarnybos dienos;
+1) kariui ištarnavus jaunesniuoju eiliniu, jaunesniuoju jūreiviu savanoriškoje nenuolatinėje karo tarnyboje ar aktyviojo kariuomenės personalo rezervo tarnyboje ir jam tapus profesinės karo tarnybos kariu, turint šį laipsnį ištarnautas laikotarpis dalijamas iš 1,3 koeficiento. Nėra įskaitomas laikotarpis, per kurį karys neištarnavo šio straipsnio 2 dalies 1 punkte nustatyto minimalaus tarnybos dienų skaičiaus. Profesinės karo tarnybos kariui tapus savanoriškos nenuolatinės karo tarnybos ar aktyviojo kariuomenės personalo rezervo kariu, turint šį laipsnį ištarnautas laikotarpis dauginamas iš 1,3 koeficiento ir už kiekvieną ištarnautą mėnesį skaičiuojama 2,5 tarnybos dienos;
 
-2) kariui ištarnavus eiliniu, jūreiviu, vyresniuoju eiliniu, vyresniuoju jūreiviu savanoriškoje nenuolatinėje karo tarnyboje ir jam tapus profesinės karo tarnybos kariu, turint šį laipsnį ištarnautas laikotarpis dalijamas iš 1,25 koeficiento. Nėra įskaitomas laikotarpis, per kurį karys neištarnavo šio straipsnio 2 dalies 2 punkte nustatyto minimalaus tarnybos dienų skaičiaus. Profesinės karo tarnybos kariui tapus savanoriškos nenuolatinės karo tarnybos kariu, turint šį laipsnį ištarnautas laikotarpis dauginamas iš 1,25 koeficiento ir už kiekvieną ištarnautą mėnesį skaičiuojamos 2 tarnybos dienos;
+2) kariui ištarnavus eiliniu, jūreiviu, vyresniuoju eiliniu, vyresniuoju jūreiviu savanoriškoje nenuolatinėje karo tarnyboje ar aktyviojo kariuomenės personalo rezervo tarnyboje ir jam tapus profesinės karo tarnybos kariu, turint šį laipsnį ištarnautas laikotarpis dalijamas iš 1,25 koeficiento. Nėra įskaitomas laikotarpis, per kurį karys neištarnavo šio straipsnio 2 dalies 2 punkte nustatyto minimalaus tarnybos dienų skaičiaus. Profesinės karo tarnybos kariui tapus savanoriškos nenuolatinės karo tarnybos ar aktyviojo kariuomenės personalo rezervo kariu, turint šį laipsnį ištarnautas laikotarpis dauginamas iš 1,25 koeficiento ir už kiekvieną ištarnautą mėnesį skaičiuojamos 2 tarnybos dienos;
 
-3) kariui ištarnavus grandiniu, seržantu, seržantu specialistu savanoriškoje nenuolatinėje karo tarnyboje ir jam tapus profesinės karo tarnybos kariu, turint šį laipsnį ištarnautas laikotarpis dalijamas iš 1,5 koeficiento. Nėra įskaitomas laikotarpis, per kurį karys neištarnavo šio straipsnio 2 dalies 3 punkte nustatyto minimalaus tarnybos dienų skaičiaus. Profesinės karo tarnybos kariui tapus savanoriškos nenuolatinės karo tarnybos kariu, turint šį laipsnį ištarnautas laikotarpis dauginamas iš 1,5 koeficiento ir už kiekvieną ištarnautą mėnesį skaičiuojama 2,2 tarnybos dienos;
+3) kariui ištarnavus grandiniu, seržantu, seržantu specialistu savanoriškoje nenuolatinėje karo tarnyboje ar aktyviojo kariuomenės personalo rezervo tarnyboje ir jam tapus profesinės karo tarnybos kariu, turint šį laipsnį ištarnautas laikotarpis dalijamas iš 1,5 koeficiento. Nėra įskaitomas laikotarpis, per kurį karys neištarnavo šio straipsnio 2 dalies 3 punkte nustatyto minimalaus tarnybos dienų skaičiaus. Profesinės karo tarnybos kariui tapus savanoriškos nenuolatinės karo tarnybos ar aktyviojo kariuomenės personalo rezervo kariu, turint šį laipsnį ištarnautas laikotarpis dauginamas iš 1,5 koeficiento ir už kiekvieną ištarnautą mėnesį skaičiuojama 2,2 tarnybos dienos;
 
-4) kariui (nuo vyresniojo seržanto iki pulkininko leitenanto (komandoro)) ištarnavus savanoriškoje nenuolatinėje karo tarnyboje ir jam tapus profesinės karo tarnybos kariu, turint šį laipsnį ištarnautas laikotarpis dalijamas iš 2 koeficientų. Nėra įskaitomas laikotarpis, per kurį karys neištarnavo šio straipsnio 2 dalies 4–9 punktuose nustatyto minimalaus tarnybos dienų skaičiaus. Profesinės karo tarnybos kariui tapus savanoriškos nenuolatinės karo tarnybos kariu, turint šį laipsnį ištarnautas laikotarpis dauginamas iš 2 koeficientų ir už kiekvieną ištarnautą mėnesį skaičiuojama 2,5 tarnybos dienos.
+4) kariui (nuo vyresniojo seržanto iki pulkininko leitenanto (komandoro)) ištarnavus savanoriškoje nenuolatinėje karo tarnyboje ar aktyviojo kariuomenės personalo rezervo tarnyboje ir jam tapus profesinės karo tarnybos kariu, turint šį laipsnį ištarnautas laikotarpis dalijamas iš 2 koeficientų. Nėra įskaitomas laikotarpis, per kurį karys neištarnavo šio straipsnio 2 dalies 4–9 punktuose nustatyto minimalaus tarnybos dienų skaičiaus. Profesinės karo tarnybos kariui tapus savanoriškos nenuolatinės karo tarnybos ar aktyviojo kariuomenės personalo rezervo kariu, turint šį laipsnį ištarnautas laikotarpis dauginamas iš 2 koeficientų ir už kiekvieną ištarnautą mėnesį skaičiuojama 2,5 tarnybos dienos.
 
-Papildyta straipsnio dalimi:
-[Nr. XIV-1179](../../pakeitimai/2022/XIV-1122.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15164
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 3. Atsižvelgiant į krašto apsaugos sistemos poreikius, tam tikram labiausiai pasižymėjusių tarnyboje karių skaičiui gali būti leista dalyvauti atrankoje aukštesniam laipsniui gauti ir pirma šio straipsnio 2 dalyje nustatyto laiko, jeigu jie ištarnavę bent pusę šio laiko, o einantiems pareigas, kurioms nustatytas reikalavimas turėti specialiąją karinę specialybę, ir turintiems vyresniojo leitenanto laipsnį, – bent trečdalį šio laiko. Ne aukštesnį kaip pulkininko leitenanto laipsnį turinčiam karo kapelionui, jį paskyrus kariuomenės generaliniu vikaru (vyriausiuoju kapelionu), gali būti suteiktas aukštesnis laipsnis, netaikant šio straipsnio 2 dalies ir šios dalies sąlygų.
 Straipsnio dalies pakeitimai:
@@ -2302,9 +2372,12 @@ Straipsnio dalies pakeitimai:
 
 4. Vyresniųjų karininkų, generolų (admirolų) laipsniai suteikiami kariams, turintiems aukštąjį ir specialųjį karinį išsilavinimą bei mokantiems bent vieną iš NATO oficialių darbo kalbų (anglų arba prancūzų).
 
-5. Pulkininko (jūrų kapitono) laipsnis gali būti suteikiamas kariui, ištarnavusiam dalinio, junginio vadu arba jo pavaduotoju (štabo viršininku) ne mažiau kaip vienus metus. Šis reikalavimas netaikomas kariams, einantiems pareigas, kurioms nustatytas reikalavimas turėti karinę specialybę, ir turintiems ne žemesnį kaip magistro (ar jam prilygintą) kvalifikacinį laipsnį.
+5. Pulkininko (jūrų kapitono) laipsnis gali būti suteikiamas kariui, turinčiam ne žemesnį kaip magistro kvalifikacinį laipsnį arba lygiavertę aukštojo mokslo kvalifikaciją ir ištarnavusiam dalinio, junginio vadu ne mažiau kaip 2 metus. Reikalavimas ištarnauti dalinio, junginio vadu ne mažiau kaip 2 metus netaikomas kariams, einantiems pareigas, kurioms nustatytas reikalavimas turėti karinę specialybę.
+TAR pastaba: nustatytas reikalavimas būti įgijus ne žemesnį kaip magistro kvalifikacinį laipsnį arba lygiavertę aukštojo mokslo kvalifikaciją netaikomas kariams, kuriems pulkininko (jūrų kapitono) laipsnis suteiktas iki šio įstatymo įsigaliojimo.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-379](../../pakeitimai/2017/XII-2510--2017-07-01.md), 2017-05-23, paskelbta TAR 2017-05-30, i. k. 2017-09160
+[Nr. XIV-1179](../../pakeitimai/2022/XIV-1122.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15164
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 6. (Neteko galios nuo 2008 m. balandžio 3 d.)
 
@@ -2326,10 +2399,11 @@ Straipsnio dalies pakeitimai:
 
 11. Karo metu, atsižvelgdamas į to meto aplinkybes, krašto apsaugos ministras turi teisę nustatyti ginkluotosiose pajėgose kovojantiems kariams kitokias aukštesnių karinių laipsnių suteikimo sąlygas.
 
-12. Aktyviojo kariuomenės personalo rezervo kariams, atsargos kariams ir dimisijos kariams aukštesni laipsniai nesuteikiami, išskyrus į atsargą išleistus jaunesniųjų karininkų vadų mokymus baigusius karius, kuriems, vadovaujantis Karo prievolės įstatymo 13 straipsnio 1 dalimi, suteikiamas atsargos jaunesniojo karininko laipsnis.
+12. Atsargos kariams ir dimisijos kariams aukštesni laipsniai nesuteikiami, išskyrus aktyviojo kariuomenės personalo rezervo karius ir į atsargą išleistus jaunesniųjų karininkų vadų mokymų programas baigusius karius, kuriems, vadovaujantis Karo prievolės įstatymu, suteikiamas jaunesniojo karininko laipsnis.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2671](../../pakeitimai/2019/XIII-2671.md), 2019-12-12, paskelbta TAR 2019-12-27, i. k. 2019-21313
 [Nr. XIV-1179](../../pakeitimai/2022/XIV-1122.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15164
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 13. Lietuvos Respublikos piliečiui, turinčiam Šiaurės Atlanto Sutarties Organizacijos (NATO) ir Europos Sąjungos valstybių narių kariuomenės atsargos karinį laipsnį ir priimtam į profesinę karo tarnybą, savanorių karo tarnybą ar kitą savanorišką nenuolatinę karo tarnybą, karinis laipsnis suteikiamas atsižvelgiant į krašto apsaugos ministro paskirtos patariamosios komisijos išvadas ir rekomendacijas (įvertinimą, ar karinė kvalifikacija pagal Lietuvos kariuomenės reikalavimus atitinka krašto apsaugos sistemos poreikius).
 Straipsnio dalies pakeitimai:
@@ -2493,10 +2567,15 @@ Straipsnio dalies pakeitimai:
 
 14. Karo prievolininkams, nepertraukiamai dalyvaujantiems jaunesniųjų karininkų vadų mokymuose 2 mėnesius, suteikiamos 3 kalendorinių dienų atostogos, įskaitant kelionės dienas, o už kiekvienus 2 paskesnius nepertraukiamo dalyvavimo šiuose mokymuose mėnesius papildomai suteikiamos 3 kalendorinės dienos atostogų, įskaitant kelionės dienas, tačiau bendra kasmetinių atostogų trukmė negali būti ilgesnė kaip 9 kalendorinės dienos.
 
-15. Kai privalomosios pradinės karo tarnybos kariui gimsta vaikas, kario prašymu karinio vieneto, kuriame jis tarnauja, vado sprendimu jam suteikiamos tėvystės atostogos, kuriomis galima pasinaudoti darbo įstatymų nustatyta tvarka, taip pat krašto apsaugos ministro nustatyta tvarka suteikiamos nuo 3 iki 7 kalendorinių dienų atostogos dėl kitų šeiminių aplinkybių. Atostogų dienomis privalomosios pradinės karo tarnybos kariai maistu neaprūpinami, už šias dienas jiems mokami Vyriausybės nustatyto dydžio dienpinigiai.
+15. Kai privalomosios pradinės karo tarnybos kariui gimsta vaikas, kario prašymu karinio vieneto, kuriame jis tarnauja, vado sprendimu jam suteikiamos tėvystės atostogos, kuriomis galima pasinaudoti darbo įstatymų nustatyta tvarka, taip pat krašto apsaugos ministro nustatyta tvarka suteikiamos nuo 3 iki 7 kalendorinių dienų atostogos dėl kitų šeiminių aplinkybių.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1641](../../pakeitimai/2015/XII-1563.md), 2015-04-23, paskelbta TAR 2015-05-07, i. k. 2015-06839
 [Nr. XIII-1312](../../pakeitimai/2018/XIII-1208.md), 2018-06-27, paskelbta TAR 2018-06-30, i. k. 2018-10965
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
+
+151. Atostogų, nurodytų šio straipsnio 12, 14 ir 15 dalyse, dienomis privalomosios pradinės karo tarnybos kariai maistu neaprūpinami, už šias dienas jiems mokami Vyriausybės nustatyto dydžio dienpinigiai.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 16. Kariūnų, studijuojančių Akademijoje ir išsiųstų studijuoti Lietuvos aukštosiose mokyklose, atostogų trukmę mutatis mutandis reglamentuoja Mokslo ir studijų įstatymas. Kariūnų, išsiųstų studijuoti užsienio valstybių karo mokymo įstaigose ar aukštosiose mokyklose, atostogų trukmė nustatoma pagal švietimo įstaigos, kurioje mokosi kariūnai, mokymo ir (ar) studijų programas.
 Straipsnio dalies pakeitimai:
@@ -2509,11 +2588,12 @@ Straipsnio dalies pakeitimai:
 
 19. Paskelbus karo ar nepaprastąją padėtį arba mobilizaciją, atostogaujantys kariai, išskyrus tuos, kuriems suteiktos nėštumo ir gimdymo atostogos, privalo nedelsdami grįžti į savo tarnybos vietą.
 
-20. Profesinės karo tarnybos kariams, auginantiems neįgalų vaiką iki aštuoniolikos metų arba du vaikus iki dvylikos metų, suteikiama viena papildoma poilsio diena per mėnesį (arba sutrumpinamas darbo laikas dviem valandomis per savaitę), o auginantiems tris ir daugiau vaikų iki dvylikos metų, – dvi dienos per mėnesį (arba sutrumpinamas darbo laikas keturiomis valandomis per savaitę), mokant kariui Vyriausybės nustatyta tvarka apskaičiuotą vidutinį jo atlyginimą.
+20. Profesinės karo tarnybos kariams, auginantiems vieną vaiką iki 12 metų, suteikiama viena papildoma poilsio diena per 3 mėnesius (arba sutrumpinamas darbo laikas 8 valandomis per 3 mėnesius), auginantiems vaiką su negalia iki 18 metų arba 2 vaikus iki 12 metų, suteikiama viena papildoma poilsio diena per mėnesį (arba sutrumpinamas darbo laikas 2 valandomis per savaitę), o auginantiems 3 ir daugiau vaikų iki 12 metų arba auginantiems 2 vaikus iki 12 metų, kai vienas arba abu vaikai yra su negalia, – 2 dienos per mėnesį (arba sutrumpinamas darbo laikas 4 valandomis per savaitę), mokant kariui Vyriausybės nustatyta tvarka apskaičiuotą vidutinį jo atlyginimą.
 Papildyta straipsnio dalimi:
 [Nr. XIII-1312](../../pakeitimai/2018/XIII-1208.md), 2018-06-27, paskelbta TAR 2018-06-30, i. k. 2018-10965
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2671](../../pakeitimai/2019/XIII-2671.md), 2019-12-12, paskelbta TAR 2019-12-27, i. k. 2019-21313
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 21. Teisės į šio straipsnio 20 dalyje nustatytas papildomas poilsio dienas neturintiems profesinės karo tarnybos kariams, auginantiems vaiką iki keturiolikos metų, kuris mokosi pagal priešmokyklinio ugdymo, pradinio ugdymo ar pagrindinio ugdymo programas, suteikiama ne mažiau kaip pusė darbo dienos laisvo nuo darbo laiko per metus pirmąją mokslo metų dieną, mokant kariui Vyriausybės nustatyta tvarka apskaičiuotą vidutinį jo atlyginimą.
 Papildyta straipsnio dalimi:
@@ -2537,31 +2617,37 @@ Pakeistas skirsnio pavadinimas:
 
 60 straipsnis. Karių tarnybos apmokėjimas
 
-1. Privalomosios pradinės karo tarnybos kariams krašto apsaugos ministro nustatyta tvarka kiekvieną mėnesį mokama 3,7 bazinės socialinės išmokos dydžio išmoka buitinėms išlaidoms. Jiems taip pat gali būti mokamos 3,7 bazinės socialinės išmokos dydžio premijos už pavyzdingą tarnybą. Šios premijos skiriamos ištarnavus visą Lietuvos Respublikos karo prievolės įstatyme nustatytą privalomosios pradinės karo tarnybos laikotarpį.
+1. Privalomosios pradinės karo tarnybos kariams krašto apsaugos ministro nustatyta tvarka kiekvieną mėnesį mokama 4,6 bazinės socialinės išmokos dydžio išmoka buitinėms išlaidoms. Jiems taip pat gali būti mokamos 3,7 bazinės socialinės išmokos dydžio premijos už pavyzdingą tarnybą. Šios premijos skiriamos ištarnavus visą Karo prievolės įstatyme nustatytą privalomosios pradinės karo tarnybos laikotarpį.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1179](../../pakeitimai/2022/XIV-1122.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15164
 
 2. Profesinės karo tarnybos karių tarnybos apmokėjimo tvarką nustato šis įstatymas. Šis straipsnis netaikomas žvalgybos pareigūnams, tarnaujantiems pagal profesinės karo tarnybos sutartį. Šių karių tarnybos apmokėjimą, kitas išmokas ir skatinimą nustato Žvalgybos įstatymas.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1810](../../pakeitimai/2018/XIII-1803.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21824
 
-3. Profesinės karo tarnybos karių pareiginę algą sudaro tarnybinis atlyginimas ir šio straipsnio 4 dalyje nustatyti priedai ir priemokos. Tarnybinis atlyginimas apskaičiuojamas šio įstatymo 1 priede nustatytą tarnybinio atlyginimo koeficientą, kuris priklauso nuo kario laipsnio ir pagal šį laipsnį ištarnautų metų, padauginus iš bazinio dydžio. Kai tarnybinio atlyginimo koeficientas nebekinta, jis padidinamas 0,1 bazinio dydžio ir taikomas 3 metus. Pasibaigus pirmam 3 metų laikotarpiui, kas trejus po to einančius tarnybos metus paskutinis taikytas tarnybinio atlyginimo koeficientas papildomai didinamas 0,2 bazinio dydžio. Jeigu profesinės karo tarnybos kariui suteikus aukštesnį kario laipsnį apskaičiuotas tarnybinis atlyginimas yra mažesnis už kariui taikytą tarnybinį atlyginimą, profesinės karo tarnybos kariui paliekamas iki aukštesnio kario laipsnio suteikimo nustatytas tarnybinis atlyginimas, iki jis susilygina su už aukštesnį kario laipsnį apskaičiuotu tarnybiniu atlyginimu.
+3. Profesinės karo tarnybos karių pareiginę algą sudaro tarnybinis atlyginimas ir šio straipsnio 4 dalyje nustatyti priedai ir priemokos. Tarnybinis atlyginimas apskaičiuojamas šio įstatymo 1 priede nustatytą tarnybinio atlyginimo koeficientą, kuris priklauso nuo kario laipsnio ir pagal šį laipsnį ištarnautų metų, padauginus iš bazinio dydžio. Kai tarnybinio atlyginimo koeficientas nebekinta, jis padidinamas 0,02 bazinio dydžio ir taikomas 3 metus. Pasibaigus pirmam 3 metų laikotarpiui, kas trejus po to einančius tarnybos metus paskutinis taikytas tarnybinio atlyginimo koeficientas papildomai didinamas 0,03 bazinio dydžio. Jeigu profesinės karo tarnybos kariui suteikus aukštesnį kario laipsnį apskaičiuotas tarnybinis atlyginimas yra mažesnis už kariui taikytą tarnybinį atlyginimą, profesinės karo tarnybos kariui paliekamas iki aukštesnio kario laipsnio suteikimo nustatytas tarnybinis atlyginimas, iki jis susilygina su už aukštesnį kario laipsnį apskaičiuotu tarnybiniu atlyginimu.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1312](../../pakeitimai/2018/XIII-1208.md), 2018-06-27, paskelbta TAR 2018-06-30, i. k. 2018-10965
 [Nr. XIII-2671](../../pakeitimai/2019/XIII-2671.md), 2019-12-12, paskelbta TAR 2019-12-27, i. k. 2019-21313
 [Nr. XIII-3436](../../pakeitimai/2020/XIII-3436.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24612
 [Nr. XIV-1179](../../pakeitimai/2022/XIV-1122.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15164
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 4. Profesinės karo tarnybos kariams skiriami:
 
-1) priedas už atsakomybę. Kariuomenės vadui už atsakomybę mokamas 4,5 bazinio dydžio priedas per mėnesį, Gynybos štabo viršininkui, pajėgų vadams, Lietuvos kariuomenės vyriausiajam puskarininkiui – 3 bazinių dydžių per mėnesį, principinėje kariuomenės struktūroje nurodytų nuolatinių kariuomenės junginių vadams, dalinių ir jiems prilygintų karinių vienetų vadams (viršininkams), Akademijos, Divizijos generolo Stasio Raštikio Lietuvos kariuomenės mokyklos, Lietuvos kariuomenės Generolo Adolfo Ramanausko kovinio rengimo centro viršininkams (vadams), Gynybos štabo ir pajėgų vyriausiesiems puskarininkiams – 2 bazinių dydžių per mėnesį, kuopų ir joms prilygintų padalinių vadams, junginių ir jiems prilygintų karinių vienetų, Akademijos ir Divizijos generolo Stasio Raštikio Lietuvos kariuomenės mokyklos vyriausiesiems puskarininkiams – vieno bazinio dydžio per mėnesį, dalinių ir jiems prilygintų karinių vienetų, Lietuvos kariuomenės Generolo Adolfo Ramanausko kovinio rengimo centro vyriausiajam puskarininkiui ir Divizijos generolo Stasio Raštikio Lietuvos kariuomenės mokyklos Puskarininkių mokyklos viršininkui – 0,5 bazinio dydžio per mėnesį. Šis priedas mokamas ir profesinės karo tarnybos kariams, laikinai einantiems šiame punkte nurodytas pareigas. Jeigu profesinės karo tarnybos karys, kuriam yra skirtas priedas už atsakomybę, laikinai eina kitas šiame punkte nurodytas pareigas, už kurias jam skiriamas didesnis priedas už atsakomybę, šiuo laikotarpiu jam mokamas didesnis priedas;
+1) priedas už atsakomybę. Kariuomenės vadui už atsakomybę mokamas 0,47 bazinio dydžio priedas per mėnesį, Gynybos štabo viršininkui, pajėgų vadams, Lietuvos kariuomenės vyriausiajam puskarininkiui – 0,32 bazinio dydžio per mėnesį, principinėje kariuomenės struktūroje nurodytų nuolatinių kariuomenės junginių vadams, dalinių ir jiems prilygintų karinių vienetų vadams (viršininkams), Akademijos, Divizijos generolo Stasio Raštikio Lietuvos kariuomenės mokyklos, Lietuvos kariuomenės Generolo Adolfo Ramanausko kovinio rengimo centro viršininkams (vadams), Gynybos štabo ir pajėgų vyriausiesiems puskarininkiams – 0,21 bazinio dydžio per mėnesį, kuopų ir joms prilygintų padalinių vadams, junginių ir jiems prilygintų karinių vienetų, Akademijos ir Divizijos generolo Stasio Raštikio Lietuvos kariuomenės mokyklos vyriausiesiems puskarininkiams – 0,11 bazinio dydžio per mėnesį, dalinių ir jiems prilygintų karinių vienetų, Lietuvos kariuomenės Generolo Adolfo Ramanausko kovinio rengimo centro vyriausiajam puskarininkiui ir Divizijos generolo Stasio Raštikio Lietuvos kariuomenės mokyklos Puskarininkių mokyklos viršininkui – 0,06 bazinio dydžio per mėnesį. Šis priedas mokamas ir profesinės karo tarnybos kariams, laikinai einantiems šiame punkte nurodytas pareigas. Jeigu profesinės karo tarnybos karys, kuriam yra skirtas priedas už atsakomybę, laikinai eina kitas šiame punkte nurodytas pareigas, už kurias jam skiriamas didesnis priedas už atsakomybę, šiuo laikotarpiu jam mokamas didesnis priedas;
 
-2) priedas už ypatingą pareigų specifiką. Profesinės karo tarnybos karių tiesiogiai vykdomos pareigos, susijusios su ypatinga pareigų specifika, šias pareigas atitinkančių priedų dydžiai nustatyti šio įstatymo 2 priede. Profesinės karo tarnybos kariams, atliekantiems kelias su ypatinga pareigų specifika susijusias pareigas, už kurias nustatyti skirtingo dydžio priedai, mokamas didesnis priedas. Priedas profesinės karo tarnybos kariams, atliekantiems skrydžius orlaivio įgulos sudėtyje ir krašto apsaugos ministro ar jo įgalioto asmens pasiųstiems atlikti tarnybinės užduoties tarptautinės operacijos vietovėje, didinamas 0,17 bazinio dydžio už kiekvieną tarnybos dieną, kai siunčiama iki 90 kalendorinių dienų laikotarpiui. Priedas profesinės karo tarnybos kariams, vykdantiems pratybas ar kovinį budėjimą kartu su laivo įgula bei atliekantiems tarnybą karinių jūrų pajėgų karo laive, plaukiojančiame Lietuvos Respublikos teritorinėje jūroje ar išskirtinėje ekonominėje zonoje, taip pat kitų valstybių teritorinėje jūroje ar išskirtinėje ekonominėje zonoje arba atviroje jūroje, didinamas 0,2 bazinio dydžio už kiekvieną plaukiojimo dieną (išskyrus dienas, kai įplaukiama į kitų valstybių uostus), kai išplaukiama ne trumpiau kaip vienai kalendorinei dienai. Profesinės karo tarnybos kariams, vykdantiems pareigas, susijusias su ypatinga specifika, priedo dydžius ir skyrimo tvarką, atsižvelgdamas į atliekamų veiksmų sudėtingumą, kiekį ir trukmę, nustato Lietuvos kariuomenės vadas, neviršydamas šio įstatymo 2 priede nustatytų dydžių. Priedas profesinės karo tarnybos kariams, atliekantiems šio įstatymo 2 priede nustatytas užduotis, kurioms atlikti reikia ypatingos psichologinės ir fizinės ištvermės, apskaičiuojamas proporcingai nustatytam koeficientui, mėnesio kalendorinių dienų skaičiui ir dienų skaičiui, kai Lietuvos Respublikos teritorijoje tiesiogiai buvo vykdomos užduotys, kurioms atlikti reikia ypatingos psichologinės ir fizinės ištvermės. Profesinės karo tarnybos kariams gali būti mokamas tik vienas šio įstatymo 2 priede nustatytas priedas;
+2) priedas už ypatingą pareigų specifiką. Profesinės karo tarnybos karių tiesiogiai vykdomos pareigos, susijusios su ypatinga pareigų specifika, šias pareigas atitinkančių priedų dydžiai nustatyti šio įstatymo 2 priede. Profesinės karo tarnybos kariams, atliekantiems kelias su ypatinga pareigų specifika susijusias pareigas, už kurias nustatyti skirtingo dydžio priedai, mokamas didesnis priedas. Priedas profesinės karo tarnybos kariams, atliekantiems skrydžius orlaivio įgulos sudėtyje ir krašto apsaugos ministro ar jo įgalioto asmens pasiųstiems atlikti tarnybinės užduoties tarptautinės operacijos vietovėje, didinamas 0,02 bazinio dydžio už kiekvieną tarnybos dieną, kai siunčiama iki 90 kalendorinių dienų laikotarpiui. Priedas profesinės karo tarnybos kariams, vykdantiems pratybas ar kovinį budėjimą kartu su laivo įgula bei atliekantiems tarnybą karinių jūrų pajėgų karo laive, plaukiojančiame Lietuvos Respublikos teritorinėje jūroje ar išskirtinėje ekonominėje zonoje, taip pat kitų valstybių teritorinėje jūroje ar išskirtinėje ekonominėje zonoje arba atviroje jūroje, didinamas 0,03 bazinio dydžio už kiekvieną plaukiojimo dieną (išskyrus dienas, kai įplaukiama į kitų valstybių uostus), kai išplaukiama ne trumpiau kaip vienai kalendorinei dienai. Profesinės karo tarnybos kariams, vykdantiems pareigas, susijusias su ypatinga specifika, priedo dydžius ir skyrimo tvarką, atsižvelgdamas į atliekamų veiksmų sudėtingumą, kiekį ir trukmę, nustato Lietuvos kariuomenės vadas, neviršydamas šio įstatymo 2 priede nustatytų dydžių. Priedas profesinės karo tarnybos kariams, atliekantiems šio įstatymo 2 priede nustatytas užduotis, kurioms atlikti reikia ypatingos psichologinės ir fizinės ištvermės, apskaičiuojamas proporcingai nustatytam koeficientui, mėnesio kalendorinių dienų skaičiui ir dienų skaičiui, kai Lietuvos Respublikos teritorijoje tiesiogiai buvo vykdomos užduotys, kurioms atlikti reikia ypatingos psichologinės ir fizinės ištvermės. Profesinės karo tarnybos kariams gali būti mokamas tik vienas šio įstatymo 2 priede nustatytas priedas;
 
-3) priedas už karinių specialybių kvalifikacines kategorijas – 2,5 bazinio dydžio per mėnesį už pirmą kvalifikacinę kategoriją, 2 bazinių dydžių per mėnesį už antrą kvalifikacinę kategoriją, 1,5 bazinio dydžio per mėnesį už trečią kvalifikacinę kategoriją, vieno bazinio dydžio per mėnesį už ketvirtą kvalifikacinę kategoriją ir 0,5 bazinio dydžio per mėnesį už penktą kvalifikacinę kategoriją. Specialiųjų karinių specialybių kariams priedas už karinių specialybių kvalifikacines kategorijas – 2 bazinių dydžių per mėnesį už pirmą kvalifikacinę kategoriją ir vieno bazinio dydžio per mėnesį už antrą kvalifikacinę kategoriją. Profesinės karo tarnybos kariams, kuriems suteiktos kelios kvalifikacinės kategorijos, už kurias nustatyti skirtingo dydžio priedai, mokamas didesnis priedas. Šio priedo skyrimo tvarką nustato krašto apsaugos ministras;
+3) priedas už karinių specialybių kvalifikacines kategorijas – 0,27 bazinio dydžio per mėnesį už pirmą kvalifikacinę kategoriją, 0,21 bazinio dydžio per mėnesį už antrą kvalifikacinę kategoriją, 0,16 bazinio dydžio per mėnesį už trečią kvalifikacinę kategoriją, 0,11 bazinio dydžio per mėnesį už ketvirtą kvalifikacinę kategoriją ir 0,06 bazinio dydžio per mėnesį už penktą kvalifikacinę kategoriją. Specialiųjų karinių specialybių kariams priedas už karinių specialybių kvalifikacines kategorijas – 0,21 bazinio dydžio per mėnesį už pirmą kvalifikacinę kategoriją ir 0,11 bazinio dydžio per mėnesį už antrą kvalifikacinę kategoriją. Profesinės karo tarnybos kariams, kuriems suteiktos kelios kvalifikacinės kategorijos, už kurias nustatyti skirtingo dydžio priedai, mokamas didesnis priedas. Šio priedo skyrimo tvarką nustato krašto apsaugos ministras;
 
-4) iki vieno tarnybinio atlyginimo dydžio priemoka per mėnesį, trūkstant darbo rinkoje atitinkamų profesijų, atsižvelgiant į Vyriausybės ar jos įgaliotos institucijos nustatytą atskirų profesijų, kurių darbuotojų trūksta Lietuvos Respublikoje, sąrašą. Šios priemokos dydžius ir skyrimo tvarką nustato krašto apsaugos ministras, atsižvelgdamas į profesijų trūkumą krašto apsaugos sistemos institucijose ir (ar) tarnybos vietovę.
+4) iki vieno tarnybinio atlyginimo dydžio priemoka per mėnesį, trūkstant darbo rinkoje atitinkamų profesijų, atsižvelgiant į Vyriausybės ar jos įgaliotos institucijos nustatytą atskirų profesijų, kurių darbuotojų trūksta Lietuvos Respublikoje, sąrašą. Šios priemokos dydžius ir skyrimo tvarką nustato krašto apsaugos ministras, atsižvelgdamas į profesijų trūkumą krašto apsaugos sistemos institucijose ir (ar) tarnybos vietovę;
+
+5) priemoka už pavadavimą, kai raštu pavedama laikinai atlikti ir kito profesinės karo tarnybos kario, valstybės tarnautojo ar darbuotojo, dirbančio pagal darbo sutartį, pareigybei nustatytas funkcijas. Priemokos skyrimo sąlygas ir tvarką nustato krašto apsaugos ministras, tačiau ši priemoka negali būti mažesnė kaip 0,1 bazinio dydžio ir didesnė kaip 0,25 bazinio dydžio per mėnesį, apskaičiuojama proporcingai nustatytam priemokos už pavadavimą dydžiui, mėnesio darbo dienų skaičiui ir dienų skaičiui atliekant nustatytas funkcijas.
 
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1179](../../pakeitimai/2022/XIV-1122.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15164
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 5. Profesinės karo tarnybos kariams, nepriekaištingai atliekantiems tarnybines pareigas ir ne mažiau kaip 6 mėnesius ištarnavusiems krašto apsaugos sistemoje, gali būti du kartus per metus (Kalėdų ir Velykų proga) išmokamos iki vieno tarnybinio atlyginimo dydžio šventinės premijos. Šventinės premijos Kalėdų ir Velykų progomis nemokamos, jeigu profesinės karo tarnybos karys yra perkeltas į laikinąjį profesinės karo tarnybos personalo rezervą ir jam nemokamas tarnybinis atlyginimas.
 
@@ -2569,13 +2655,19 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1179](../../pakeitimai/2022/XIV-1122.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15164
 
-7. Karių savanorių ir kitų savanoriškos nenuolatinės karo tarnybos karių, taip pat aktyviojo kariuomenės personalo rezervo karių, pašauktų į pratybas, mokymus ar vykdyti tarnybos užduočių, tarnybinį atlyginimą, mokamą už tarnybos dienas, sudaro šio įstatymo 1 priede atitinkamam profesinės karo tarnybos kario laipsniui pirmaisiais tarnybos metais taikomas tarnybinio atlyginimo koeficientas, padaugintas iš bazinio dydžio. Jeigu kario savanorio ar kito savanoriškos nenuolatinės karo tarnybos kario, taip pat aktyviojo kariuomenės personalo rezervo kario, pašaukto į pratybas, mokymus ar vykdyti tarnybos užduočių, gaunamas vidutinis darbo užmokestis yra didesnis negu kariams savanoriams ir kitiems savanoriškos nenuolatinės karo tarnybos kariams, taip pat aktyviojo kariuomenės personalo rezervo kariams apskaičiuotas tarnybinis atlyginimas, jam išmokamas jo vidutinio darbo užmokesčio dydžio atlyginimas, neviršijantis dviejų Lietuvos statistikos departamento paskutinį kartą paskelbto šalies ūkio vidutinio mėnesinio bruto darbo užmokesčio dydžių.
+7. Karių savanorių ir kitų savanoriškos nenuolatinės karo tarnybos karių, taip pat aktyviojo kariuomenės personalo rezervo karių, pašauktų į pratybas, mokymus ar vykdyti tarnybos užduočių, tarnybinį atlyginimą, mokamą už tarnybos dienas, sudaro šio įstatymo 1 priede atitinkamam profesinės karo tarnybos kario laipsniui pirmaisiais tarnybos metais taikomas tarnybinio atlyginimo koeficientas, padaugintas iš bazinio dydžio, ir priedas už tarnybą kareivinių režimu, kurio koeficientas 0,21 bazinio dydžio. Priedas apskaičiuojamas proporcingai nustatytam koeficientui, mėnesio kalendorinių dienų skaičiui ir dienų skaičiui, kai buvo atliekama tarnyba kareivinių režimu. Jeigu kario savanorio ar kito savanoriškos nenuolatinės karo tarnybos kario, taip pat aktyviojo kariuomenės personalo rezervo kario, pašaukto į pratybas, mokymus ar vykdyti tarnybos užduočių, gaunamas vidutinis darbo užmokestis yra didesnis negu kariams savanoriams ir kitiems savanoriškos nenuolatinės karo tarnybos kariams, taip pat aktyviojo kariuomenės personalo rezervo kariams apskaičiuotas tarnybinis atlyginimas, jam išmokamas jo vidutinio darbo užmokesčio dydžio atlyginimas, neviršijantis 2 Valstybės duomenų agentūros paskutinį kartą paskelbto šalies ūkio vidutinio mėnesinio bruto darbo užmokesčio dydžių.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1803](../../pakeitimai/2018/XIII-1803.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21811
 [Nr. XIII-2671](../../pakeitimai/2019/XIII-2671.md), 2019-12-12, paskelbta TAR 2019-12-27, i. k. 2019-21313
+[Nr. XIV-1179](../../pakeitimai/2022/XIV-1122.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15164
+[Nr. XIV-2369](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25622
 
 8. Krašto apsaugos ministras už ypatingą pasižymėjimą tarnyboje gali apdovanoti karius iki vieno tarnybinio atlyginimo dydžio premijomis ar vardinėmis dovanomis.
 Straipsnio dalies pakeitimai:
+[Nr. XIV-1179](../../pakeitimai/2022/XIV-1122.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15164
+
+81. Profesinės karo tarnybos kariams, kariams savanoriams ir kitiems savanoriškos nenuolatinės karo tarnybos kariams už kiekvieną 5 metų tarnybos laikotarpį mokama šio įstatymo 3 priede nustatyto dydžio išmoka, priklausanti nuo ištarnautų pagal profesinės karo tarnybos arba kario savanorio ir kitą savanoriškos nenuolatinės karo tarnybos sutartį metų ir paskutinių 5 paeiliui einančių metų tarnybos vertinimo aritmetinio vidurkio, išskyrus atvejus, kai jų tarnybos įvertinimo vidurkis yra patenkinamas arba nepatenkinamas. Tarnybos vertinimo aritmetinis vidurkis apskaičiuojamas taikant penkių balų sistemą: kai kariai buvo įvertinti puikiai – 5 balai, labai gerai – 4 balai, gerai – 3 balai, patenkinamai – 2 balai, nepatenkinamai – 1 balas. Apskaičiuoto tarnybos vertinimo vidurkio reikšmė apvalinama iki sveiko skaičiaus pagal aritmetinę skaičių apvalinimo taisyklę: jeigu po paskutinio skaitmens, iki kurio apvalinama, skaitmuo yra 5 arba didesnis negu 5, prie paskutinio skaitmens pridedamas vienetas, jeigu skaitmuo po paskutinio skaitmens, iki kurio apvalinama, yra mažesnis negu 5, paskutinis skaitmuo paliekamas nepakeistas. Išmokos dydis apskaičiuojamas pagal bazinį dydį, nustatytą tiems metams, kuriais karys įgyja teisę gauti šią išmoką.
+Papildyta straipsnio dalimi:
 [Nr. XIV-1179](../../pakeitimai/2022/XIV-1122.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15164
 
 9. Neteko galios nuo 2022-08-01
@@ -2584,14 +2676,15 @@ Straipsnio dalies naikinimas:
 
 10. Pirmą kartą į pareigas profesinėje karo tarnyboje paskirtiems kariams, baigusiems karo mokymo įstaigą arba Lietuvos ar užsienio valstybės aukštąją mokyklą ir karinio rengimo programą Akademijoje, mokama vienkartinė išmoka, išskyrus atvejus, kai jie įvertinti patenkinamai arba nepatenkinamai. Išmokos dydis priklauso nuo kariūno vertinimo, kurio tvarką ir kriterijus, vertindamas kariūno mokymosi rezultatus ir gebėjimą tinkamai eiti vadovaujamas pareigas, nustato krašto apsaugos ministras, rezultatų:
 
-1) 7,3 bazinio dydžio – įvertinus puikiai;
+1) 0,77 bazinio dydžio – įvertinus puikiai;
 
-2) 5,5 bazinio dydžio – įvertinus labai gerai;
+2) 0,58 bazinio dydžio – įvertinus labai gerai;
 
-3) 3,3 bazinio dydžio – įvertinus gerai.
+3) 0,35 bazinio dydžio – įvertinus gerai.
 
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1179](../../pakeitimai/2022/XIV-1122.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15164
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 11. Neteko galios nuo 2022-08-01
 Straipsnio dalies naikinimas:
@@ -2599,11 +2692,11 @@ Straipsnio dalies naikinimas:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2671](../../pakeitimai/2019/XIII-2671.md), 2019-12-12, paskelbta TAR 2019-12-27, i. k. 2019-21313
 
-12. Išmokos ir premijos, numatytos šio straipsnio 1, 5, 6, 8 ir 10 dalyse, mokamos ar dovanos perkamos iš Krašto apsaugos ministerijai skirtų asignavimų. Premijos, numatytos šio straipsnio 5, 6 ir 8 dalyse, mokamos krašto apsaugos ministro nustatyta tvarka iš Krašto apsaugos ministerijos sutaupytų darbo užmokesčio lėšų.
+12. Išmokos ir premijos, numatytos šio straipsnio 1, 5, 6, 8, 81 ir 10 dalyse, mokamos ar dovanos perkamos iš Krašto apsaugos ministerijai skirtų asignavimų. Premijos, numatytos šio straipsnio 5, 6 ir 8 dalyse, mokamos krašto apsaugos ministro nustatyta tvarka iš Krašto apsaugos ministerijos sutaupytų darbo užmokesčio lėšų.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1179](../../pakeitimai/2022/XIV-1122.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15164
 
-13. Išmoka, numatyta šio straipsnio 10 dalyje, išmokama per 30 kalendorinių dienų po teisės į šią išmoką įgijimo.
+13. Išmokos, numatytos šio straipsnio 81 ir 10 dalyse, išmokamos per 30 kalendorinių dienų po teisės į šias išmokas įgijimo.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2671](../../pakeitimai/2019/XIII-2671.md), 2019-12-12, paskelbta TAR 2019-12-27, i. k. 2019-21313
 [Nr. XIV-1179](../../pakeitimai/2022/XIV-1122.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15164
@@ -2656,7 +2749,9 @@ Straipsnio dalies pakeitimai:
 
 16. Profesinės karo tarnybos kariui apmokama patalpų nuoma Lietuvos Respublikos atstovybėse ar kituose biuruose, sumokami mokesčiai už nuomojamų patalpų komunalines ir ryšių paslaugas ir kiti mokesčiai, susiję su nuomojamos patalpos išlaikymu. Patalpų nuomos, mokesčių už nuomojamų patalpų komunalines ir ryšių paslaugas ir kitų mokesčių, susijusių su nuomojamos patalpos išlaikymu, išlaidų metams dydžius nustato Vyriausybė ar jos įgaliota institucija.
 
-17. Profesinės karo tarnybos kariui, naudojančiam netarnybinį automobilį tarnybos reikmėms, kompensuojamos degalų įsigijimo ir automobilio amortizacijos išlaidos. Kompensuojamų išlaidų dydį ir kompensavimo atvejus, taip pat automobilio, naudojamo tarnybos reikmėms, nuomos ir veiklos nuomos išlaidų atlyginimo sąlygas, tvarką ir pareigų, kurias einantiems kariams suteikiama teisė nuomotis automobilį, sąrašą nustato krašto apsaugos ministras. Kompensuojamų išlaidų dydis negali viršyti 0,39 Lietuvos statistikos departamento paskutinį kartą paskelbto šalies ūkio vidutinio mėnesinio bruto darbo užmokesčio dydžio.
+17. Profesinės karo tarnybos kariui, naudojančiam netarnybinį automobilį tarnybos reikmėms, kompensuojamos degalų įsigijimo ir automobilio amortizacijos išlaidos. Kompensuojamų išlaidų dydį ir kompensavimo atvejus, taip pat automobilio, naudojamo tarnybos reikmėms, nuomos ir veiklos nuomos išlaidų atlyginimo sąlygas, tvarką ir pareigų, kurias einantiems kariams suteikiama teisė nuomotis automobilį, sąrašą nustato krašto apsaugos ministras. Kompensuojamų išlaidų dydis negali viršyti 0,39 Valstybės duomenų agentūros paskutinį kartą paskelbto šalies ūkio vidutinio mėnesinio bruto darbo užmokesčio dydžio.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 18. Profesinės karo tarnybos kariui krašto apsaugos ministro nustatyta tvarka apmokamos ar kompensuojamos važiavimo tarnybos tikslais keleivių vežimą vietinio (miesto ir priemiestinio) reguliaraus susisiekimo maršrutais vykdančiomis transporto priemonėmis išlaidos tais atvejais, kai toks važiavimas nėra laikomas komandiruote. Šioje dalyje nurodytos išlaidos neapmokamos ir nekompensuojamos, jeigu profesinės karo tarnybos kariui kompensuojamos ar atlyginamos šio straipsnio 17 dalyje nurodytos išlaidos.
 
@@ -2696,20 +2791,23 @@ Straipsnio dalies pakeitimai:
 
 3. Jeigu pasirengimas tarptautinei operacijai trunka ne ilgiau kaip 90 dienų, kariams mokami Vyriausybės nustatyto dydžio dienpinigiai. Tarptautinių operacijų kariniams vienetams priskiriamų karinių jūrų pajėgų laivų įgulų nariams dienpinigiai mokami tik už buvimo kitų valstybių uostuose laiką.
 
-4. Jeigu pasirengimas tarptautinei operacijai trunka ilgiau kaip 90 dienų, kariams kas mėnesį mokama kompensacija už tarnybos užsienyje specifiką nuo 1,17 iki 2,72 bazinio dydžio. Kompensacijos dydžius, atsižvelgdamas į tarnybos vietą, rengimosi dalyvauti tarptautinėje operacijoje trukmę, tarnybos sudėtingumą ir sąlygas, nustato krašto apsaugos ministras.
+4. Jeigu pasirengimas tarptautinei operacijai trunka ilgiau kaip 90 dienų, kariams kas mėnesį už tarnybos užsienyje specifiką mokama nuo 0,13 iki 0,29 bazinio dydžio kompensacija. Kompensacijos dydžius, atsižvelgdamas į tarnybos vietą, rengimosi dalyvauti tarptautinėje operacijoje trukmę, tarnybos sudėtingumą ir sąlygas, nustato krašto apsaugos ministras.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1803](../../pakeitimai/2018/XIII-1803.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21811
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
-5. Kariams, dalyvaujantiems tarptautinėje operacijoje, už tarnybos užsienyje specifiką kas mėnesį mokama nuo 15 iki 30 bazinių dydžių kompensacija. Kompensacijų dydžius, atsižvelgdamas į tarptautinės operacijos vietovę, pobūdį, sudėtingumą ir karinio vieneto atliekamas funkcijas, nustato krašto apsaugos ministras.
+5. Kariams, dalyvaujantiems tarptautinėje operacijoje, už tarnybos užsienyje specifiką kas mėnesį mokama nuo 1,57 iki 3,13 bazinio dydžio kompensacija. Kompensacijų dydžius, atsižvelgdamas į tarptautinės operacijos vietovę, pobūdį, sudėtingumą ir karinio vieneto atliekamas funkcijas, nustato krašto apsaugos ministras.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1803](../../pakeitimai/2018/XIII-1803.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21811
 [Nr. XIV-1179](../../pakeitimai/2022/XIV-1122.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15164
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 6. Jeigu kariai siunčiami vykdyti tarnybinės užduoties tarptautinės operacijos vietovėje ne ilgiau kaip 30 kalendorinių dienų laikotarpiui, jiems taikomos šio straipsnio 3 dalies nuostatos. Kariams, siunčiamiems vykdyti tarnybinės užduoties tarptautinės operacijos vietovėje ilgiau kaip 30 kalendorinių dienų, bet ne ilgiau kaip 90 kalendorinių dienų, taikomos šio straipsnio 5 dalies nuostatos.
 
-7. Kariams, dalyvaujantiems tarptautinėje operacijoje, kas mėnesį mokama 0,16 bazinio dydžio kompensacija ryšio išlaidoms padengti. Kariams, besirengiantiems tarptautinei operacijai, dalyvaujantiems tarptautinėje operacijoje, vykdantiems tarnybinę užduotį tarptautinės operacijos vietovėje, tarnybos vietoje suteikiama gyvenamoji patalpa, jie aprūpinami maistu, o neaprūpintiesiems maistu išmokama ne didesnė negu Vyriausybės nustatyto karių buvimo vietos valstybei patvirtintos dienpinigių dydžio maitinimosi išlaidų piniginė kompensacija.
+7. Kariams, dalyvaujantiems tarptautinėje operacijoje, kas mėnesį mokama 0,02 bazinio dydžio kompensacija ryšio išlaidoms padengti. Kariams, besirengiantiems tarptautinei operacijai, dalyvaujantiems tarptautinėje operacijoje, vykdantiems tarnybinę užduotį tarptautinės operacijos vietovėje, tarnybos vietoje suteikiama gyvenamoji patalpa, jie aprūpinami maistu, o neaprūpintiesiems maistu išmokama ne didesnė negu Vyriausybės nustatyto karių buvimo vietos valstybei patvirtintos dienpinigių dydžio maitinimosi išlaidų piniginė kompensacija.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1803](../../pakeitimai/2018/XIII-1803.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21811
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 8. Kariams savanoriams ir kitiems savanoriškos nenuolatinės karo tarnybos kariams, dalyvaujantiems tarptautinėje operacijoje, taip pat rengimosi tarptautinei operacijai metu mokamas atitinkamo kario laipsnio profesinės karo tarnybos kariui pirmaisiais tarnybos metais nustatyto dydžio tarnybinis atlyginimas ir taikomos šio straipsnio atitinkamai 3, 4 ar 5 dalies, taip pat 7 ir 9 dalių nuostatos.
 Straipsnio dalies pakeitimai:
@@ -2724,7 +2822,9 @@ Papildyta straipsniu:
 
 1. Krašto apsaugos sistemos valstybės tarnautojams, žvalgybos pareigūnams ir darbuotojams, dirbantiems pagal darbo sutartis, siunčiamiems už Lietuvos Respublikos teritorijos ir išskirtinės ekonominės zonos ribų dalyvauti tarptautinėse operacijose, pasirengti dalyvauti tarptautinėse operacijose, taip pat vykdyti tarnybinių užduočių tarptautinės operacijos vietovėje, mokamas Lietuvos Respublikos Vyriausybės nustatyta tvarka apskaičiuotas vidutinis darbo užmokestis.
 
-2. Krašto apsaugos sistemos valstybės tarnautojams, žvalgybos pareigūnams ir darbuotojams, dirbantiems pagal darbo sutartis, už Lietuvos Respublikos teritorijos ir išskirtinės ekonominės zonos ribų dalyvaujantiems tarptautinėse operacijose, besirengiantiems dalyvauti tarptautinėse operacijose, vykdantiems tarnybines užduotis tarptautinės operacijos vietovėje, mutatis mutandis taikomos šio įstatymo 611 straipsnio 3, 4, 5, 6, 7 ir 9 dalyse, o krašto apsaugos sistemos valstybės tarnautojams ir darbuotojams, dirbantiems pagal darbo sutartis, mutatis mutandis taikomos šio įstatymo 67 straipsnio 6, 7, 8, 9, 10, 11, 12, 13 ir 14 dalyse nustatytos garantijos, taip pat šio įstatymo 68 straipsnio 5 dalyje nustatyta garantija, susijusi su palaikų parvežimu mirties (žūties) tarnybos tarptautinės operacijos kariniame vienete, tarptautinėje operacijoje ar pasirengimo tarptautinei operacijai už Lietuvos Respublikos teritorijos ribų metu. Šio įstatymo 67 straipsnyje nustatytos kompensacijos apskaičiuojamos pagal teisės į kompensaciją atsiradimo momentu taikytiną vidutinį žuvusio (mirusio) asmens ar asmens, kurio sveikata buvo sutrikdyta, darbo užmokestį.
+2. Krašto apsaugos sistemos valstybės tarnautojams, žvalgybos pareigūnams ir darbuotojams, dirbantiems pagal darbo sutartis, už Lietuvos Respublikos teritorijos ir išskirtinės ekonominės zonos ribų dalyvaujantiems tarptautinėse operacijose, besirengiantiems dalyvauti tarptautinėse operacijose, vykdantiems tarnybines užduotis tarptautinės operacijos vietovėje, mutatis mutandis taikomos šio įstatymo 611 straipsnio 3, 4, 5, 6, 7 ir 9 dalyse, o krašto apsaugos sistemos valstybės tarnautojams ir darbuotojams, dirbantiems pagal darbo sutartis, mutatis mutandis taikomos šio įstatymo 67 straipsnio 6, 7, 8, 9, 10, 11, 12 ir 13 dalyse nustatytos garantijos, taip pat šio įstatymo 68 straipsnio 5 dalyje nustatyta garantija, susijusi su palaikų parvežimu mirties (žūties) tarnybos tarptautinės operacijos kariniame vienete, tarptautinėje operacijoje ar pasirengimo tarptautinei operacijai už Lietuvos Respublikos teritorijos ribų metu. Šio įstatymo 67 straipsnyje nustatytos kompensacijos apskaičiuojamos pagal teisės į kompensaciją atsiradimo momentu taikytiną vidutinį žuvusio (mirusio) asmens ar asmens, kurio sveikata buvo sutrikdyta, darbo užmokestį.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 Papildyta straipsniu:
 [Nr. XIII-1810](../../pakeitimai/2018/XIII-1803.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21824
@@ -2849,9 +2949,10 @@ Straipsnio dalies naikinimas:
 Straipsnio dalies pakeitimai:
 [Nr. XII-2489](../../pakeitimai/2016/XII-2489.md), 2016-06-23, paskelbta TAR 2016-06-30, i. k. 2016-17982
 
-3. Profesinės karo tarnybos kariams, siunčiamiems vykdyti užduočių į kitą vietovę Lietuvos Respublikos teritorijoje, atlyginamos kelionės į tarnybos vietą ir atgal visų rūšių transportu (išskyrus taksi) išlaidos, gyvenamojo ploto nuomos išlaidos – ne didesnės, negu Vyriausybės nustatyta gyvenamojo ploto nuomos išlaidų Lietuvos Respublikoje norma (kai nėra galimybės apgyvendinti laikino apgyvendinimo gyvenamosiose patalpose (kareivinėse)).
+3. Profesinės karo tarnybos kariams, siunčiamiems vykdyti užduočių į kitą vietovę Lietuvos Respublikos teritorijoje, atlyginamos kelionės į tarnybos vietą ir atgal viešuoju ir ne viešuoju transportu (išskyrus lengvąjį automobilį taksi ir lengvąjį automobilį, kuriuo vykdoma keleivių vežimo už atlygį pagal užsakymą veikla) išlaidos, gyvenamojo ploto nuomos išlaidos – ne didesnės negu Vyriausybės nustatyta gyvenamojo ploto nuomos išlaidų Lietuvos Respublikoje norma (kai nėra galimybės apgyvendinti laikino apgyvendinimo gyvenamosiose patalpose (kareivinėse)).
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1179](../../pakeitimai/2022/XIV-1122.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15164
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 4. Profesinės karo tarnybos kariams kelionės iš gyvenamosios vietos į tarnybą ir atgal išlaidos bet kokios rūšies transportu, išskyrus šio straipsnio 41 dalyje nurodytus atvejus, atlyginamos, jeigu jie, jų šeimos nariai tarnybos vietos savivaldybėje neturi nuosavybės teise priklausančių, techninius ir higienos reikalavimus atitinkančių gyvenamųjų patalpų ar jų dalies.
 Straipsnio dalies pakeitimai:
@@ -2882,9 +2983,11 @@ Straipsnio dalies naikinimas:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2671](../../pakeitimai/2019/XIII-2671.md), 2019-12-12, paskelbta TAR 2019-12-27, i. k. 2019-21313
 
-9. Karo medicinos gydytojams, pasirašiusiems pirmąją profesinės karo tarnybos sutartį ir paskirtiems į karinius vienetus, esančius vietovėse, nutolusiose nuo trijų didžiausių Lietuvos Respublikos miestų daugiau kaip 30 kilometrų, kuriuose trūksta gydytojų, skiriama vienkartinė iki 150 bazinių dydžių išmoka. Išmoka turi būti grąžinta, jeigu karo medicinos gydytojas ištarnauja kariniame vienete, į kurį buvo paskirtas, mažiau kaip 3 metus, išskyrus atvejus, kai profesinės karo tarnybos sutartį prieš terminą nutraukia krašto apsaugos ministro sprendimu dėl pripažintų svarbių priežasčių ir nuo kario valios nepriklausančių bei nepašalinamų aplinkybių arba krašto apsaugos ministro ar jo įgalioto vado sprendimu perkeliamas į kitas pareigas. Šios išmokos dydį, atsižvelgdamas į tose vietovėse trūkstamų specialybių gydytojams savivaldybių tarybų sprendimais nustatytas garantijas ir (ar) tų vietovių atstumą nuo trijų didžiausių Lietuvos Respublikos miestų, skyrimo, mokėjimo ir grąžinimo tvarką nustato krašto apsaugos ministras.
+9. Karo medicinos gydytojams, pasirašiusiems pirmąją profesinės karo tarnybos sutartį ir paskirtiems į karinius vienetus, esančius vietovėse, nutolusiose nuo trijų didžiausių Lietuvos Respublikos miestų daugiau kaip 30 kilometrų, kuriose trūksta gydytojų, skiriama vienkartinė iki 15,63 bazinio dydžio išmoka. Išmoka turi būti grąžinta, jeigu karo medicinos gydytojas ištarnauja kariniame vienete, į kurį buvo paskirtas, mažiau kaip 3 metus, išskyrus atvejus, kai profesinės karo tarnybos sutartį prieš terminą nutraukia krašto apsaugos ministro sprendimu dėl pripažintų svarbių priežasčių ir nuo kario valios nepriklausančių bei nepašalinamų aplinkybių arba krašto apsaugos ministro ar jo įgalioto vado sprendimu perkeliamas į kitas pareigas. Šios išmokos dydį, atsižvelgdamas į tose vietovėse trūkstamų specialybių gydytojams savivaldybių tarybų sprendimais nustatytas garantijas ir (ar) tų vietovių atstumą nuo trijų didžiausių Lietuvos Respublikos miestų, skyrimo, mokėjimo ir grąžinimo tvarką nustato krašto apsaugos ministras.
 Papildyta straipsnio dalimi:
 [Nr. XIV-1179](../../pakeitimai/2022/XIV-1122.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15164
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 Straipsnio pakeitimai:
 Nr. VIII-1289, 99.07.07, Žin., 1999, Nr.64-2069 (99.07.23)
@@ -2893,10 +2996,11 @@ Nr. VIII-1289, 99.07.07, Žin., 1999, Nr.64-2069 (99.07.23)
 
 65 straipsnis. Karių sveikatinimo veikla kariuomenės padaliniuose
 
-1. Iš Krašto apsaugos ministerijai skirtų asignavimų organizuojama ir vykdoma sveikatinimo veikla, išskyrus šio straipsnio 2 dalyje nurodytas paslaugas, kurios mastą ir specialiuosius reikalavimus, taip pat vaistinių preparatų ir medicinos pagalbos priemonių teikimo atvejus nustato krašto apsaugos ministras ir sveikatos apsaugos ministras, šiems asmenims:
+1. Iš Krašto apsaugos ministerijai skirtų asignavimų organizuojama ir vykdoma sveikatinimo veikla, išskyrus šio straipsnio 2 dalyje nurodytas paslaugas, kurios mastą ir specialiuosius reikalavimus, taip pat vaistinių preparatų ir medicinos pagalbos priemonių teikimo ir (ar) kompensavimo atvejus nustato krašto apsaugos ministras ir sveikatos apsaugos ministras, o kompensavimo tvarką ir dydžius – krašto apsaugos ministras, šiems asmenims:
 
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1179](../../pakeitimai/2022/XIV-1122.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15164
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 1) tikrosios karo tarnybos kariams;
 Straipsnio punkto pakeitimai:
@@ -2909,12 +3013,13 @@ Straipsnio punkto pakeitimai:
 
 3) į tarptautines operacijas ar specialiąsias misijas tarnybos atlikti (dirbti) siunčiamiems, jose dalyvaujantiems ir dalyvavusiems krašto apsaugos sistemos valstybės tarnautojams ir darbuotojams, dirbantiems pagal darbo sutartis;
 
-4) išleistiems į atsargą kariams ir atleistiems iš tarnybos žvalgybos pareigūnams – pareigūnų ir karių valstybinės pensijos už tarnybą ir pareigūnų ir karių valstybinės netekto darbingumo pensijos gavėjams – ne ilgiau kaip 2 metus po jų išleidimo į atsargą ar atleidimo iš tarnybos dienos;
+4) išleistiems į atsargą kariams ir atleistiems iš tarnybos žvalgybos pareigūnams – pareigūnų ir karių valstybinės pensijos (išskyrus pareigūnų ir karių valstybinę našlių ir našlaičių pensiją) gavėjams – ne ilgiau kaip 2 metus po jų išleidimo į atsargą ar atleidimo iš tarnybos dienos;
 Straipsnio punkto pakeitimai:
 [Nr. XII-1823](../../pakeitimai/2015/XII-1823.md), 2015-06-23, paskelbta TAR 2015-07-01, i. k. 2015-10574
 [Nr. XII-2722](../../pakeitimai/2016/XII-2510.md), 2016-11-03, paskelbta TAR 2016-11-15, i. k. 2016-26833
 [Nr. XIII-1810](../../pakeitimai/2018/XIII-1803.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21824
 [Nr. XIV-1179](../../pakeitimai/2022/XIV-1122.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15164
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 5) užsienio valstybių kariams ir karinėms pajėgoms priskirtiems civiliams tarnautojams, atvykstantiems į Lietuvos Respubliką pagal tarptautines bendradarbiavimo programas;
 
@@ -2962,21 +3067,30 @@ Straipsnio pakeitimai:
 
 2. Reintegracija taikoma grįžusiems iš tarptautinės operacijos, specialiosios misijos ar ilgalaikio plaukiojimo kariams, krašto apsaugos sistemos valstybės tarnautojams, žvalgybos pareigūnams, tarnaujantiems pagal žvalgybos pareigūno tarnybos sutartis, ir darbuotojams, dirbantiems pagal darbo sutartis, taip pat jų sutuoktiniui, vaikams (įvaikiams), tėvams (įtėviams), asmenims, kurių globėju ar rūpintoju jie paskirti, kario, krašto apsaugos sistemos valstybės tarnautojo, žvalgybos pareigūno, tarnaujančio pagal žvalgybos pareigūno tarnybos sutartį, ir darbuotojo sutuoktinio vaikams (įvaikiams), asmenims, kurių globėju ar rūpintoju jie paskirti, su kariu bendrai gyvenantiems asmenims, nurodytiems Lietuvos Respublikos piniginės socialinės paramos nepasiturintiems gyventojams įstatyme. Reintegracijos tvarką ir priemones nustato krašto apsaugos ministras. Šios paslaugos finansuojamos iš Krašto apsaugos ministerijai skirtų asignavimų.
 
-3. Tikrosios karo tarnybos, atsargos ir dimisijos kariams, kurių sveikata sutriko dėl priežasčių, susijusių su tarnybinių pareigų vykdymu, arba kai jų sveikata sutrikdyta dėl priežasčių, susijusių su kario statusu, iš Krašto apsaugos ministerijai skirtų asignavimų kompensuojamos neįgaliesiems skirtų techninių pagalbos priemonių įsigijimo, jų pritaikymo kario poreikiams, priežiūros ir remonto išlaidos.
+3. Tikrosios karo tarnybos, atsargos ir dimisijos kariams, kurių sveikata sutriko dėl priežasčių, susijusių su tarnybinių pareigų vykdymu, arba kai jų sveikata sutrikdyta dėl priežasčių, susijusių su kario statusu, iš Krašto apsaugos ministerijai skirtų asignavimų kompensuojamos asmenims su negalia skirtų techninių pagalbos priemonių įsigijimo, jų pritaikymo kario poreikiams, priežiūros ir remonto išlaidos.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
-4. Tikrosios karo tarnybos, atsargos ir dimisijos kariams, kurie įgijo teisę į šio įstatymo 67 straipsnio 6–12 dalyse nustatytas garantijas šio įstatymo 67 straipsnyje nustatytomis sąlygomis, iš Krašto apsaugos ministerijai skirtų asignavimų kompensuojamos:
+4. Tikrosios karo tarnybos, atsargos ir dimisijos kariams, turintiems sveikatos sutrikimų, dėl kurių jie įgijo teisę į šio įstatymo 67 straipsnio 6–11 dalyse nustatytas garantijas šio įstatymo 67 straipsnyje nustatytomis sąlygomis, iš Krašto apsaugos ministerijai skirtų asignavimų kompensuojamos:
+
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 1) paslaugų, suteiktų kariui jo pasirinktos sveikatinimo veiklą vykdančios įstaigos, sporto veiklą vykdančios įstaigos, išlaidos;
 
 2) ne krašto apsaugos sistemos psichologų, psichoterapeutų ir psichiatrų suteiktų paslaugų, įskaitant ir šių paslaugų, suteiktų kario sutuoktiniui, sugyventiniui, partneriui, tėvui (įtėviui), motinai (įmotei), vaikui (įvaikiui), išlaikytiniui, kurio globėju ar rūpintoju yra paskirtas karys, išlaidos;
 
-3) sporto inventoriaus ir įrangos įsigijimo, priežiūros, remonto ir nuomos išlaidos;
+3) sveikatinimo reikmenų, sporto inventoriaus ir įrangos įsigijimo, priežiūros, remonto ir nuomos išlaidos;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 4) kario ir jį lydinčio asmens kelionių į Lietuvos Respublikoje ar užsienio valstybėje organizuojamus sporto ir kitus renginius, skirtus sveikatos sutrikimų turinčių asmenų socializacijai stiprinti, sveikai gyvensenai skatinti, taip pat su šiomis kelionėmis susijusios apgyvendinimo ir maitinimo išlaidos;
 
 5) maisto papildų įsigijimo išlaidos.
 
-5. Šio straipsnio 4 dalyje nurodytų visų išlaidų suma, skiriama vienam kariui, negali viršyti 3 Vyriausybės patvirtintos minimaliosios mėnesinės algos dydžių per metus.
+5. Šio straipsnio 4 dalyje nurodytų visų išlaidų suma, skiriama vienam kariui, negali viršyti 3 Vyriausybės patvirtintos minimaliosios mėnesinės algos dydžių per kalendorinius metus.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 6. Šio straipsnio 3 ir 4 dalyse nurodytų išlaidų kompensavimo tvarką nustato Vyriausybė arba jos įgaliota institucija.
 
@@ -3003,59 +3117,49 @@ Straipsnio pakeitimai:
 
 67 straipsnis. Vienkartinės kompensacijos kario žūties (mirties) ar sveikatos sutrikimo atveju
 
-1. Kariui žuvus (mirus) ar sutrikus jo sveikatai dėl priežasčių, susijusių su tarnybinių pareigų vykdymu, arba kai karys nužudytas ar jo sveikata sutrikdyta dėl priežasčių, susijusių su kario statusu, iš Krašto apsaugos ministerijai skirtų asignavimų išmokama šio straipsnio nustatytomis sąlygomis ir tvarka šio straipsnio 6, 7, 8, 9, 10, 11, 12, 13 ir 14 dalyse nustatyto dydžio vienkartinė kompensacija. Šio straipsnio 6, 7, 8, 9, 10, 11 ir 12 dalyse nustatyta vienkartinė kompensacija mažinama priklausančios išmokėti Lietuvos Respublikos nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatyme nustatytos netekto darbingumo vienkartinės kompensacijos ar netekto darbingumo periodinės kompensacijos, mokėtinos ne daugiau kaip 12 mėnesių, dydžiu ir pagal šio straipsnio 13 dalį išmokėtos kompensacijos dydžiu. Šio straipsnio 14 dalyje nustatyta vienkartinė kompensacija mažinama priklausančios išmokėti Nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatyme nustatytos vienkartinės socialinio draudimo išmokos apdraustajam mirus dydžiu.
+1. Kariui žuvus (mirus) ar sutrikus jo sveikatai dėl priežasčių, susijusių su tarnybinių pareigų vykdymu, arba kai karys nužudytas ar jo sveikata sutrikdyta dėl priežasčių, susijusių su kario statusu, taip pat sutrikus kario sveikatai dėl nelaimingo atsitikimo tarnyboje arba nelaimingo atsitikimo pakeliui į tarnybą ar iš tarnybos, iš Krašto apsaugos ministerijai skirtų asignavimų išmokama šiame straipsnyje nustatytomis sąlygomis ir tvarka šio straipsnio 6, 7, 8, 9, 10, 11, 12 ir 13 dalyse nustatyto dydžio vienkartinė kompensacija. Šio straipsnio 6, 7, 8, 9, 10 ir 11 dalyse nustatyta vienkartinė kompensacija mažinama priklausančios išmokėti Lietuvos Respublikos nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatyme nustatytos netekto dalyvumo vienkartinės kompensacijos ar netekto dalyvumo (iki 2023 m. gruodžio 31 d. – darbingumo) periodinės kompensacijos, mokėtinos ne daugiau kaip 12 mėnesių, dydžiu ir pagal šio straipsnio 12 dalį išmokėtos kompensacijos dydžiu. Šio straipsnio 13 dalyje nustatyta vienkartinė kompensacija mažinama priklausančios išmokėti Nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatyme nustatytos vienkartinės socialinio draudimo išmokos apdraustajam mirus dydžiu.
 
-2. Kariui žuvus (mirus) dėl priežasčių, susijusių su kario statusu, išskyrus šio straipsnio 1 dalyje nustatytus atvejus, iš Krašto apsaugos ministerijai skirtų asignavimų išmokama šio straipsnio nustatytomis sąlygomis ir tvarka šio straipsnio 15 dalyje nustatyto dydžio vienkartinė kompensacija, kuri mažinama priklausančios išmokėti Nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatyme nustatytos vienkartinės socialinio draudimo išmokos apdraustajam mirus dydžiu.
+2. Kariui žuvus (mirus) dėl priežasčių, susijusių su kario statusu, išskyrus šio straipsnio 1 dalyje nustatytus atvejus, iš Krašto apsaugos ministerijai skirtų asignavimų išmokama šiame straipsnyje nustatytomis sąlygomis ir tvarka šio straipsnio 14 dalyje nustatyto dydžio vienkartinė kompensacija, kuri mažinama priklausančios išmokėti Nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatyme nustatytos vienkartinės socialinio draudimo išmokos apdraustajam mirus dydžiu.
 
 3. Šiame straipsnyje nustatytos vienkartinės kompensacijos nemokamos, jeigu karys žuvo (mirė) ar jo sveikata sutriko darant nusikalstamą veiką, nevykdant teisėto įsakymo, nesilaikant saugumo technikos ar pareigybės nuostatų reikalavimų, eismo įvykio metu, jeigu šis karys vairavo transporto priemonę neturėdamas teisės ją vairuoti arba perdavė transporto priemonę vairuoti asmeniui, apsvaigusiam nuo alkoholio, narkotinių, psichotropinių ar psichiką veikiančių medžiagų arba neturinčiam teisės ją vairuoti, taip pat jeigu kario žūties (mirties) ar sveikatos sutrikimo priežastis buvo apsvaigimas nuo alkoholio, narkotinių, psichotropinių ar psichiką veikiančių medžiagų, jeigu karys nusižudė, kėsinosi nusižudyti ar tyčia susižalojo.
 
-4. Kario sveikatos sutrikimo sunkumo laipsnį nustato Lietuvos kariuomenės Karinės medicinos ekspertizės komisija, sudaroma ir veikianti Vyriausybės nustatyta tvarka. Kario žūties (mirties) ar sveikatos sutrikimo priežastinį ryšį su tarnybinių pareigų vykdymu ar kario statusu nustato krašto apsaugos ministro sudaryta tarnybinio tyrimo komisija, išskyrus šio straipsnio 13 dalyje nustatytus atvejus. Tarnybinio tyrimo komisijos darbo tvarką ir kario žūties (mirties) ar sveikatos sutrikimo priežastinio ryšio su tarnybinių pareigų vykdymu ar kario statusu nustatymo kriterijus nustato krašto apsaugos ministras.
+4. Kario sveikatos sutrikimo sunkumo laipsnį nustato Lietuvos kariuomenės Karinės medicinos ekspertizės komisija, sudaroma ir veikianti Vyriausybės nustatyta tvarka. Kario žūties (mirties) ar sveikatos sutrikimo priežastinį ryšį su tarnybinių pareigų vykdymu ar kario statusu nustato krašto apsaugos ministro sudaryta tarnybinio tyrimo komisija, išskyrus šio straipsnio 12 dalyje nustatytus atvejus. Tarnybinio tyrimo komisijos darbo tvarką ir kario žūties (mirties) ar sveikatos sutrikimo priežastinio ryšio su tarnybinių pareigų vykdymu ar kario statusu nustatymo kriterijus nustato krašto apsaugos ministras.
 
 5. Kario žūties (mirties) ar sveikatos sutrikimo priežastinis ryšys su tarnybinių pareigų vykdymu ar kario statusu nustatomas, jeigu nuo kario mirties fakto ar sveikatos sutrikimo nustatymo nepraėjo daugiau kaip 3 metai. Tarnybinio tyrimo ir Lietuvos kariuomenės Karinės medicinos ekspertizės komisijų sprendimai gali būti skundžiami teismui per 10 dienų nuo jų įteikimo kariui arba kitiems šio straipsnio 15 dalyje nurodytiems asmenims ar jų atstovams.
 
-6. Dėl sveikatos sutrikimo netekusiam 75–100 procentų darbingumo kariui mokama 46,55 atitinkamo kario laipsnio profesinės karo tarnybos kariui pirmaisiais tarnybos metais nustatyto dydžio tarnybinių atlyginimų vienkartinė kompensacija. Kariūnui mokama 46,55 profesinės karo tarnybos eiliniui pirmaisiais tarnybos metais nustatyto dydžio tarnybinių atlyginimų vienkartinė kompensacija. Vienkartinė kompensacija krašto apsaugos ministro sprendimu gali būti išmokama dalimis, bet ne ilgiau kaip per 12 mėnesių nuo sprendimo dėl vienkartinės kompensacijos išmokėjimo priėmimo dienos.
+6. Dėl sveikatos sutrikimo netekusiam 75–100 procentų dalyvumo (iki 2023 m. gruodžio 31 d. – darbingumo) kariui mokama 46,55 sveikatos sutrikimo dieną turėto atitinkamo kario laipsnio profesinės karo tarnybos kariui pirmaisiais tarnybos metais nustatyto dydžio tarnybinių atlyginimų vienkartinė kompensacija. Kariūnui mokama 46,55 profesinės karo tarnybos eiliniui pirmaisiais tarnybos metais nustatyto dydžio tarnybinio atlyginimo vienkartinė kompensacija. Vienkartinė kompensacija krašto apsaugos ministro sprendimu gali būti išmokama dalimis, bet ne ilgiau kaip per 12 mėnesių nuo sprendimo dėl vienkartinės kompensacijos išmokėjimo priėmimo dienos.
 
-7. Dėl sveikatos sutrikimo netekusiam 60–70 procentų darbingumo kariui mokama 37,24 atitinkamo kario laipsnio profesinės karo tarnybos kariui pirmaisiais tarnybos metais nustatyto dydžio tarnybinių atlyginimų vienkartinė kompensacija. Kariūnui mokama 37,24 profesinės karo tarnybos eiliniui pirmaisiais tarnybos metais nustatyto dydžio tarnybinių atlyginimų vienkartinė kompensacija. Vienkartinė kompensacija krašto apsaugos ministro sprendimu gali būti išmokama dalimis, bet ne ilgiau kaip per 12 mėnesių nuo sprendimo dėl vienkartinės kompensacijos išmokėjimo priėmimo dienos.
+7. Dėl sveikatos sutrikimo netekusiam 60–70 procentų dalyvumo (iki 2023 m. gruodžio 31 d. – darbingumo) kariui mokama 37,24 sveikatos sutrikimo dieną turėto atitinkamo kario laipsnio profesinės karo tarnybos kariui pirmaisiais tarnybos metais nustatyto dydžio tarnybinių atlyginimų vienkartinė kompensacija. Kariūnui mokama 37,24 profesinės karo tarnybos eiliniui pirmaisiais tarnybos metais nustatyto dydžio tarnybinio atlyginimo vienkartinė kompensacija. Vienkartinė kompensacija krašto apsaugos ministro sprendimu gali būti išmokama dalimis, bet ne ilgiau kaip per 12 mėnesių nuo sprendimo dėl vienkartinės kompensacijos išmokėjimo priėmimo dienos.
 
-8. Dėl sveikatos sutrikimo netekusiam 45–55 procentų darbingumo kariui mokama 27,93 atitinkamo kario laipsnio profesinės karo tarnybos kariui pirmaisiais tarnybos metais nustatyto dydžio tarnybinių atlyginimų vienkartinė kompensacija. Kariūnui mokama 27,93 profesinės karo tarnybos eiliniui pirmaisiais tarnybos metais nustatyto dydžio tarnybinių atlyginimų vienkartinė kompensacija. Vienkartinė kompensacija krašto apsaugos ministro sprendimu gali būti išmokama dalimis, bet ne ilgiau kaip per 12 mėnesių nuo sprendimo dėl vienkartinės kompensacijos išmokėjimo priėmimo dienos.
+8. Dėl sveikatos sutrikimo netekusiam 45–55 procentų dalyvumo (iki 2023 m. gruodžio 31 d. – darbingumo) kariui mokama 27,93 sveikatos sutrikimo dieną turėto atitinkamo kario laipsnio profesinės karo tarnybos kariui pirmaisiais tarnybos metais nustatyto dydžio tarnybinių atlyginimų vienkartinė kompensacija. Kariūnui mokama 27,93 profesinės karo tarnybos eiliniui pirmaisiais tarnybos metais nustatyto dydžio tarnybinio atlyginimo vienkartinė kompensacija. Vienkartinė kompensacija krašto apsaugos ministro sprendimu gali būti išmokama dalimis, bet ne ilgiau kaip per 12 mėnesių nuo sprendimo dėl vienkartinės kompensacijos išmokėjimo priėmimo dienos.
 
-9. Dėl sveikatos sutrikimo netekusiam iki 40 procentų darbingumo kariui mokama 23,28 atitinkamo kario laipsnio profesinės karo tarnybos kariui pirmaisiais tarnybos metais nustatyto dydžio tarnybinių atlyginimų vienkartinė kompensacija. Kariūnui mokama 23,28 profesinės karo tarnybos eiliniui pirmaisiais tarnybos metais nustatyto dydžio tarnybinių atlyginimų vienkartinė kompensacija. Vienkartinė kompensacija krašto apsaugos ministro sprendimu gali būti išmokama dalimis, bet ne ilgiau kaip per 12 mėnesių nuo sprendimo dėl vienkartinės kompensacijos išmokėjimo priėmimo dienos.
+9. Jeigu sunkaus sveikatos sutrikimo atveju karys po gydymo (pasibaigus laikinojo nedarbingumo terminui) nėra pripažintas asmeniu su negalia, tačiau liko liekamųjų reiškinių (sutriko motorinės ir (ar) sensorinės, ir (ar) psichinės, ir (ar) organų funkcijos) ir dėl to sumažėjo kario tinkamumas tarnybai pagal sveikatos būklę, kuris nustatomas praėjus 12 mėnesių nuo laikinojo nedarbingumo termino pabaigos, jam mokama 18,62 sveikatos sutrikimo dieną turėto atitinkamo kario laipsnio profesinės karo tarnybos kariui pirmaisiais tarnybos metais nustatyto dydžio tarnybinio atlyginimo vienkartinė kompensacija. Jeigu sunkaus sveikatos sutrikimo atveju kariūnas po gydymo (pasibaigus laikinojo nedarbingumo terminui) nėra pripažintas asmeniu su negalia, tačiau liko liekamųjų reiškinių (sutriko motorinės ir (ar) sensorinės, ir (ar) psichinės, ir (ar) organų funkcijos) ir dėl to sumažėjo kariūno tinkamumas tarnybai pagal sveikatos būklę, kuris nustatomas praėjus 12 mėnesių nuo laikinojo nedarbingumo termino pabaigos, jam mokama 18,62 profesinės karo tarnybos eiliniui pirmaisiais tarnybos metais nustatyto dydžio tarnybinio atlyginimo vienkartinė kompensacija. Vienkartinė kompensacija krašto apsaugos ministro sprendimu gali būti išmokama dalimis, bet ne ilgiau kaip per 12 mėnesių nuo sprendimo dėl vienkartinės kompensacijos išmokėjimo priėmimo dienos.
+TAR pastaba: Kariams, kuriems iki įstatymo Nr. XIV-2368 įsigaliojimo (2024-01-01) dėl sveikatos sutrikimo nustatytas iki 40 procentų netektas darbingumas, iki šio įstatymo įsigaliojimo galiojusi Krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo 67 straipsnio 9 dalyje nustatyta garantija taikoma iki įstatymo XIV-2368 įsigaliojimo (2024-01-01)  nustatyta tvarka.
 
-10. Jeigu sunkaus sveikatos sutrikimo atveju karys po gydymo (pasibaigus laikinojo nedarbingumo terminui) netapo neįgalus, tačiau liko liekamųjų reiškinių (sutriko motorinės ir (ar) sensorinės, ir (ar) psichinės, ir (ar) organų funkcijos) ir dėl to sumažėjo kario tinkamumas tarnybai pagal sveikatos būklę, kuris nustatomas praėjus 12 mėnesių nuo laikinojo nedarbingumo termino pabaigos, jam mokama 18,62 atitinkamo kario laipsnio profesinės karo tarnybos kariui pirmaisiais tarnybos metais nustatyto dydžio tarnybinio atlyginimo vienkartinė kompensacija. Jeigu sunkaus sveikatos sutrikimo atveju kariūnas po gydymo netapo neįgalus, tačiau liko liekamųjų reiškinių (sutriko motorinės ir (ar) sensorinės, ir (ar) psichinės, ir (ar) organų funkcijos) ir dėl to sumažėjo kariūno tinkamumas tarnybai pagal sveikatos būklę, kuris nustatomas praėjus 12 mėnesių nuo laikinojo nedarbingumo termino pabaigos, jam mokama 18,62 profesinės karo tarnybos eiliniui pirmaisiais tarnybos metais nustatyto dydžio tarnybinio atlyginimo vienkartinė kompensacija. Vienkartinė kompensacija krašto apsaugos ministro sprendimu gali būti išmokama dalimis, bet ne ilgiau kaip per 12 mėnesių nuo sprendimo dėl vienkartinės kompensacijos išmokėjimo priėmimo dienos. Šioje dalyje nustatyta vienkartinė kompensacija nemokama, jeigu vienkartinė kompensacija kariui išmokėta šio straipsnio 8 ar 9 dalyje numatytais atvejais.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-437](../../pakeitimai/2021/XIV-437.md), 2021-06-22, paskelbta TAR 2021-06-30, i. k. 2021-14794
+10. Jeigu apysunkio sveikatos sutrikimo atveju karys po gydymo (pasibaigus laikinojo nedarbingumo terminui) nėra pripažintas asmeniu su negalia, tačiau liko liekamųjų reiškinių (sutriko motorinės ir (ar) sensorinės, ir (ar) psichinės, ir (ar) organų funkcijos) ir dėl to sumažėjo kario tinkamumas tarnybai pagal sveikatos būklę, kuris nustatomas praėjus 6 mėnesiams nuo laikinojo nedarbingumo termino pabaigos, jam mokama 13,97 sveikatos sutrikimo dieną turėto atitinkamo kario laipsnio profesinės karo tarnybos kariui pirmaisiais tarnybos metais nustatyto dydžio tarnybinio atlyginimo vienkartinė kompensacija. Jeigu apysunkio sveikatos sutrikimo atveju kariūnas po gydymo (pasibaigus laikinojo nedarbingumo terminui) nėra pripažintas asmeniu su negalia, tačiau liko liekamųjų reiškinių (sutriko motorinės ir (ar) sensorinės, ir (ar) psichinės, ir (ar) organų funkcijos) ir dėl to sumažėjo kariūno tinkamumas tarnybai pagal sveikatos būklę, kuris nustatomas praėjus 6 mėnesiams nuo laikinojo nedarbingumo termino pabaigos, jam mokama 13,97 profesinės karo tarnybos eiliniui pirmaisiais tarnybos metais nustatyto dydžio tarnybinio atlyginimo vienkartinė kompensacija. Vienkartinė kompensacija krašto apsaugos ministro sprendimu gali būti išmokama dalimis, bet ne ilgiau kaip per 12 mėnesių nuo sprendimo dėl vienkartinės kompensacijos išmokėjimo priėmimo dienos.
 
-11. Jeigu apysunkio sveikatos sutrikimo atveju karys po gydymo (pasibaigus laikinojo nedarbingumo terminui) netapo neįgalus, tačiau liko liekamųjų reiškinių (sutriko motorinės ir (ar) sensorinės, ir (ar) psichinės, ir (ar) organų funkcijos) ir dėl to sumažėjo kario tinkamumas tarnybai pagal sveikatos būklę, kuris nustatomas praėjus 6 mėnesiams nuo laikinojo nedarbingumo termino pabaigos, jam mokama 13,97 atitinkamo kario laipsnio profesinės karo tarnybos kariui pirmaisiais tarnybos metais nustatyto dydžio tarnybinių atlyginimų vienkartinė kompensacija. Jeigu apysunkio sveikatos sutrikimo atveju kariūnas po gydymo (pasibaigus laikinojo nedarbingumo terminui) netapo neįgalus, tačiau liko liekamųjų reiškinių (sutriko motorinės ir (ar) sensorinės, ir (ar) psichinės, ir (ar) organų funkcijos) ir dėl to sumažėjo kariūno tinkamumas tarnybai pagal sveikatos būklę, kuris nustatomas praėjus 6 mėnesiams nuo laikinojo nedarbingumo termino pabaigos, jam mokama 13,97 profesinės karo tarnybos eiliniui pirmaisiais tarnybos metais nustatyto dydžio tarnybinio atlyginimo vienkartinė kompensacija. Vienkartinė kompensacija krašto apsaugos ministro sprendimu gali būti išmokama dalimis, bet ne ilgiau kaip per 12 mėnesių nuo sprendimo dėl vienkartinės kompensacijos išmokėjimo priėmimo dienos. Šioje dalyje nustatyta vienkartinė kompensacija nemokama, jeigu vienkartinė kompensacija kariui išmokėta šio straipsnio 8 ar 9 dalyje numatytais atvejais.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-437](../../pakeitimai/2021/XIV-437.md), 2021-06-22, paskelbta TAR 2021-06-30, i. k. 2021-14794
+11. Jeigu lengvo sveikatos sutrikimo atveju karys po gydymo (pasibaigus laikinojo nedarbingumo terminui) nėra pripažintas asmeniu su negalia, tačiau liko liekamųjų reiškinių (sutriko motorinės ir (ar) sensorinės, ir (ar) psichinės, ir (ar) organų funkcijos) ir dėl to sumažėjo kario tinkamumas tarnybai pagal sveikatos būklę, kuris nustatomas praėjus 3 mėnesiams nuo laikinojo nedarbingumo termino pabaigos, kariui mokama 9,31 sveikatos sutrikimo dieną turėto atitinkamo kario laipsnio profesinės karo tarnybos kariui pirmaisiais tarnybos metais nustatyto dydžio tarnybinio atlyginimo vienkartinė kompensacija. Jeigu lengvo sveikatos sutrikimo atveju kariūnas po gydymo (pasibaigus laikinojo nedarbingumo terminui) nėra pripažintas asmeniu su negalia, tačiau liko liekamųjų reiškinių (sutriko motorinės ir (ar) sensorinės, ir (ar) psichinės, ir (ar) organų funkcijos) ir dėl to sumažėjo kariūno tinkamumas tarnybai pagal sveikatos būklę, kuris nustatomas praėjus 3 mėnesiams nuo laikinojo nedarbingumo termino pabaigos, jam mokama 9,31 profesinės karo tarnybos eiliniui pirmaisiais tarnybos metais nustatyto dydžio tarnybinio atlyginimo vienkartinė kompensacija. Vienkartinė kompensacija krašto apsaugos ministro sprendimu gali būti išmokama dalimis, bet ne ilgiau kaip per 12 mėnesių nuo sprendimo dėl vienkartinės kompensacijos išmokėjimo priėmimo dienos.
 
-12. Jeigu lengvo sveikatos sutrikimo atveju karys po gydymo netapo neįgalus, tačiau liko liekamųjų reiškinių (sutriko motorinės ir (ar) sensorinės, ir (ar) psichinės, ir (ar) organų funkcijos) ir dėl to sumažėjo kario tinkamumas tarnybai pagal sveikatos būklę, kuris nustatomas praėjus 3 mėnesiams nuo laikinojo nedarbingumo termino pabaigos, kariui mokama 9,31 atitinkamo kario laipsnio profesinės karo tarnybos kariui pirmaisiais tarnybos metais nustatyto dydžio tarnybinio atlyginimo vienkartinė kompensacija. Jeigu lengvo sveikatos sutrikimo atveju kariūnas netapo neįgalus, tačiau liko liekamųjų reiškinių (sutriko motorinės ir (ar) sensorinės, ir (ar) psichinės, ir (ar) organų funkcijos) ir dėl to sumažėjo kariūno tinkamumas tarnybai pagal sveikatos būklę, kuris nustatomas praėjus 3 mėnesiams nuo laikinojo nedarbingumo termino pabaigos, jam mokama 9,31 profesinės karo tarnybos eiliniui pirmaisiais tarnybos metais nustatyto dydžio tarnybinio atlyginimo vienkartinė kompensacija. Vienkartinė kompensacija krašto apsaugos ministro sprendimu gali būti išmokama dalimis, bet ne ilgiau kaip per 12 mėnesių nuo sprendimo dėl vienkartinės kompensacijos išmokėjimo priėmimo dienos. Šioje dalyje nustatyta vienkartinė kompensacija nemokama, jeigu vienkartinė kompensacija kariui išmokėta šio straipsnio 8 ar 9 dalyje numatytais atvejais.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-437](../../pakeitimai/2021/XIV-437.md), 2021-06-22, paskelbta TAR 2021-06-30, i. k. 2021-14794
+12. Jeigu sunkaus, apysunkio ar lengvo sveikatos sutrikimo atveju kariui po gydymo ir laikinojo nedarbingumo termino pabaigos neliko liekamųjų reiškinių (nėra motorinių ir (ar) sensorinių, ir (ar) psichinių, ir (ar) organų funkcijų sutrikimų) arba liko liekamųjų reiškinių, tačiau dėl to nesumažėjo kario tinkamumas tarnybai pagal sveikatos būklę, arba liko liekamųjų reiškinių ir dėl to sumažėjo kario tinkamumas tarnybai pagal sveikatos būklę, tačiau karys neįgijo teisės į šiame straipsnyje nustatytą vienkartinę kompensaciją, ir įvykis, sukėlęs sveikatos sutrikimą, įvyko tarnybos metu, įskaitant vykimą į tarnybos vietą ir grįžimą iš jos, ir nelaimingo atsitikimo tyrimo išvadoje nurodyta, kad įvykis pripažintas nelaimingu atsitikimu tarnyboje arba nelaimingu atsitikimu pakeliui į tarnybą ar iš tarnybos, kariui mokama atitinkamai 1,87, 1,09 arba 0,32 sveikatos sutrikimo dieną turėto atitinkamo kario laipsnio profesinės karo tarnybos kariui pirmaisiais tarnybos metais nustatyto dydžio tarnybinio atlyginimo vienkartinė kompensacija, neviršijanti Nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatyme numatyto maksimalaus vienkartinės netekto dalyvumo (iki 2023 m. gruodžio 31 d. – darbingumo) kompensacijos, mokamos terminuotai netekus iki 20 procentų dalyvumo (iki 2023 m. gruodžio 31 d. – darbingumo), dydžio. Kariūnui mokama atitinkamai 1,87, 1,09 arba 0,32 profesinės karo tarnybos eiliniui pirmaisiais tarnybos metais nustatyto dydžio tarnybinio atlyginimo vienkartinė kompensacija. Vienkartinė kompensacija krašto apsaugos ministro ar jo įgalioto asmens sprendimu išmokama per 5 darbo dienas nuo sprendimo dėl vienkartinės kompensacijos išmokėjimo priėmimo dienos. Kompensacija nemokama, jeigu karys įgijo teisę į kompensaciją pagal Nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatymą.
 
-13. Jeigu sunkaus, apysunkio ar lengvo sveikatos sutrikimo atveju kariui po gydymo ir laikinojo nedarbingumo termino pabaigos neliko liekamųjų reiškinių (nėra motorinių ir (ar) sensorinių, ir (ar) psichinių, ir (ar) organų funkcijų sutrikimų) arba liko liekamųjų reiškinių, tačiau nesumažėjo kario tinkamumas tarnybai pagal sveikatos būklę, ir įvykis, sukėlęs sveikatos sutrikimą, įvyko tarnybos metu, įskaitant vykimą į tarnybos vietą ir grįžimą iš jos, ir nelaimingo atsitikimo tyrimo išvadoje nurodyta, kad įvykis susijęs su tarnyba, kariui mokama atitinkamai 1,87, 1,09 arba 0,32 atitinkamo kario laipsnio profesinės karo tarnybos kariui pirmaisiais tarnybos metais nustatyto dydžio tarnybinio atlyginimo vienkartinė kompensacija, neviršijanti Nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatyme numatyto maksimalaus vienkartinės netekto darbingumo kompensacijos, mokamos terminuotai netekus iki 20 procentų darbingumo, dydžio. Kariūnui mokama atitinkamai 1,87, 1,09 arba 0,32 profesinės karo tarnybos eiliniui pirmaisiais tarnybos metais nustatyto dydžio tarnybinio atlyginimo vienkartinė kompensacija. Vienkartinė kompensacija krašto apsaugos ministro sprendimu išmokama ne ilgiau kaip per 5 darbo dienas nuo sprendimo dėl vienkartinės kompensacijos išmokėjimo priėmimo dienos. Kompensacija nemokama, jeigu karys įgijo teisę į kompensaciją pagal Nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatymą.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-437](../../pakeitimai/2021/XIV-437.md), 2021-06-22, paskelbta TAR 2021-06-30, i. k. 2021-14794
+13. Kariui žuvus (mirus) dėl priežasčių, susijusių su tarnybinių pareigų vykdymu, ar kai karys nužudytas dėl priežasčių, susijusių su kario statusu, mokama 93,1 atitinkamo kario laipsnio profesinės karo tarnybos kariui pirmaisiais tarnybos metais nustatyto dydžio tarnybinio atlyginimo vienkartinė kompensacija, bet ne mažiau kaip po 77,58 Vyriausybės nustatytų minimaliųjų mėnesinių algų kiekvienam kario išlaikytiniui. Kariūnui žuvus (mirus) dėl priežasčių, susijusių su tarnybinių pareigų vykdymu, ar kai kariūnas nužudytas dėl priežasčių, susijusių su kario statusu, mokama 93,1 profesinės karo tarnybos eiliniui pirmaisiais tarnybos metais nustatyto dydžio tarnybinių atlyginimų vienkartinė kompensacija, bet ne mažiau kaip po 77,58 Vyriausybės nustatytų minimaliųjų mėnesinių algų kiekvienam kariūno išlaikytiniui. Vienkartinė kompensacija krašto apsaugos ministro sprendimu gali būti išmokama dalimis, bet ne ilgiau kaip per 12 mėnesių nuo sprendimo dėl vienkartinės kompensacijos išmokėjimo priėmimo dienos.
 
-14. Kariui žuvus (mirus) dėl priežasčių, susijusių su tarnybinių pareigų vykdymu, ar kai karys nužudytas dėl priežasčių, susijusių su kario statusu, mokama 93,1 atitinkamo kario laipsnio profesinės karo tarnybos kariui pirmaisiais tarnybos metais nustatyto dydžio tarnybinių atlyginimų vienkartinė kompensacija, bet ne mažiau kaip po 77,58 Vyriausybės nustatytų minimaliųjų mėnesinių algų kiekvienam kario išlaikytiniui. Kariūnui žuvus (mirus) dėl priežasčių, susijusių su tarnybinių pareigų vykdymu, ar kai kariūnas nužudytas dėl priežasčių, susijusių su kario statusu, mokama 93,1 profesinės karo tarnybos eiliniui pirmaisiais tarnybos metais nustatyto dydžio tarnybinių atlyginimų vienkartinė kompensacija, bet ne mažiau kaip po 77,58 Vyriausybės nustatytų minimaliųjų mėnesinių algų kiekvienam kariūno išlaikytiniui. Vienkartinė kompensacija krašto apsaugos ministro sprendimu gali būti išmokama dalimis, bet ne ilgiau kaip per 12 mėnesių nuo sprendimo dėl vienkartinės kompensacijos išmokėjimo priėmimo dienos.
+14. Kariui žuvus (mirus) dėl priežasčių, susijusių su kario statusu, išskyrus šio straipsnio 1 dalyje numatytus atvejus, mokama 9,31 atitinkamo kario laipsnio profesinės karo tarnybos kariui pirmaisiais tarnybos metais nustatyto dydžio tarnybinio atlyginimo vienkartinė kompensacija. Kariūnui žuvus (mirus) dėl priežasčių, susijusių su kario statusu, išskyrus šio straipsnio 1 dalyje numatytus atvejus, mokama 9,31 profesinės karo tarnybos eiliniui pirmaisiais tarnybos metais nustatyto dydžio tarnybinių atlyginimų vienkartinė kompensacija. Vienkartinė kompensacija krašto apsaugos ministro sprendimu gali būti išmokama dalimis, bet ne ilgiau kaip per 12 mėnesių nuo sprendimo dėl vienkartinės kompensacijos išmokėjimo priėmimo dienos.
 
-15. Kariui žuvus (mirus) dėl priežasčių, susijusių su kario statusu, išskyrus šio straipsnio 1 dalyje numatytus atvejus, mokama 9,31 atitinkamo kario laipsnio profesinės karo tarnybos kariui pirmaisiais tarnybos metais nustatyto dydžio tarnybinių atlyginimų vienkartinė kompensacija. Kariūnui žuvus (mirus) dėl priežasčių, susijusių su kario statusu, išskyrus šio straipsnio 1 dalyje numatytus atvejus, mokama 9,31 profesinės karo tarnybos eiliniui pirmaisiais tarnybos metais nustatyto dydžio tarnybinių atlyginimų vienkartinė kompensacija. Vienkartinė kompensacija krašto apsaugos ministro sprendimu gali būti išmokama dalimis, bet ne ilgiau kaip per 12 mėnesių nuo sprendimo dėl vienkartinės kompensacijos išmokėjimo priėmimo dienos.
+15. Pagal šio straipsnio 13 ir 14 dalis vienkartinė kompensacija lygiomis dalimis išmokama žuvusiojo (mirusiojo) sutuoktiniui, tėvui, motinai ir kiekvienam kario išlaikytiniui. Išlaikytiniai yra nedarbingi asmenys, kurie buvo žuvusiojo (mirusiojo) išlaikomi arba jo žūties (mirties) dieną turėjo teisę gauti iš jo išlaikymą; taip pat žuvusiojo (mirusiojo) vaikai, gimę po jo žūties (mirties); vaikai, iki jiems sukaks 18 metų, o vaikai, kurie mokosi bendrojo ugdymo mokyklose, profesinio mokymo įstaigose, aukštosiose mokyklose pagal nuolatinės ar ištęstinės studijų formų programas, – iki jiems sukaks 24 metai, taip pat asmenys su negalia.
 
-16. Pagal šio straipsnio 14 ir 15 dalis vienkartinė kompensacija lygiomis dalimis išmokama žuvusiojo (mirusiojo) sutuoktiniui, tėvui, motinai ir kiekvienam kario išlaikytiniui. Išlaikytiniai yra nedarbingi asmenys, kurie buvo žuvusiojo (mirusiojo) išlaikomi arba jo žūties (mirties) dieną turėjo teisę gauti iš jo išlaikymą; taip pat žuvusiojo (mirusiojo) vaikai, gimę po jo žūties (mirties); vaikai, iki jiems sukaks 18 metų, o vaikai, kurie mokosi bendrojo ugdymo mokyklose, profesinio mokymo įstaigose, aukštosiose mokyklose pagal nuolatinės ar ištęstinės studijų formų programas, – iki jiems sukaks 24 metai, taip pat neįgalūs asmenys.
+16. Krašto apsaugos ministerija gali drausti savo civilinę atsakomybę kario žūties (mirties) ir sveikatos sutrikimo atvejais.
 
-17. Krašto apsaugos ministerija gali drausti savo civilinę atsakomybę kario žūties (mirties) ir sveikatos sutrikimo atvejais.
+17. Šiame straipsnyje nurodytų vienkartinių kompensacijų išmokėjimo tvarką nustato Vyriausybė arba jos įgaliota institucija.
 
-18. Šiame straipsnyje nurodytų vienkartinių kompensacijų išmokėjimo tvarką nustato Vyriausybė arba jos įgaliota institucija.
-
-19. Šiame straipsnyje nustatytos vienkartinių kompensacijų išmokėjimo sąlygos karo padėties ar ginkluotos gynybos nuo agresijos (karo) metu negalioja.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-3235](../../pakeitimai/2020/XIII-3235.md), 2020-06-30, paskelbta TAR 2020-07-16, i. k. 2020-15869
+18. Šiame straipsnyje nustatytos vienkartinių kompensacijų išmokėjimo sąlygos karo padėties ar ginkluotos gynybos nuo agresijos (karo) metu negalioja.
 
 Straipsnio pakeitimai:
 [Nr. XII-1641](../../pakeitimai/2015/XII-1563.md), 2015-04-23, paskelbta TAR 2015-05-07, i. k. 2015-06839
 [Nr. XII-2722](../../pakeitimai/2016/XII-2510.md), 2016-11-03, paskelbta TAR 2016-11-15, i. k. 2016-26833
 [Nr. XIII-1312](../../pakeitimai/2018/XIII-1208.md), 2018-06-27, paskelbta TAR 2018-06-30, i. k. 2018-10965
 [Nr. XIII-1803](../../pakeitimai/2018/XIII-1803.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21811
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 68 straipsnis. Socialinės ir kitos su karo tarnyba susijusios garantijos
 
@@ -3065,7 +3169,9 @@ Straipsnio pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2671](../../pakeitimai/2019/XIII-2671.md), 2019-12-12, paskelbta TAR 2019-12-27, i. k. 2019-21313
 
-3. Karo prievolininkams, nurodytiems šio įstatymo 65 straipsnio 1 dalies 2 punkte, tapusiems laikinai nedarbingais (išskyrus laikinąjį nedarbingumą dėl nelaimingo atsitikimo darbe (tarnyboje) pratybų, mokymų arba kitų tarnybos užduočių vykdymo metu ir neįgijusiems teisės į ligos išmoką pagal Lietuvos Respublikos ligos ir motinystės socialinio draudimo įstatymą, laikinojo nedarbingumo laikotarpiu, tačiau ne ilgiau kaip 4 mėnesius, iš Krašto apsaugos ministerijai skirtų lėšų mokama Lietuvos Respublikos ligos ir motinystės socialinio draudimo įstatyme nustatyto dydžio ligos išmoka, taikant šiame įstatyme nustatytą maksimalaus kompensuojamojo uždarbio dydį. Karo prievolininkams, atlikusiems nuolatinę privalomąją karo tarnybą arba paleistiems iš šios tarnybos, ši išmoka mokama nuo Vyriausybės patvirtintos minimaliosios mėnesinės algos.
+3. Karo prievolininkams, nurodytiems šio įstatymo 65 straipsnio 1 dalies 2 punkte, tapusiems laikinai nedarbingais (išskyrus laikinąjį nedarbingumą dėl nelaimingo atsitikimo tarnyboje, nelaimingo atsitikimo pakeliui į tarnybą ar iš tarnybos) pratybų, mokymų arba kitų tarnybos užduočių vykdymo metu ir neįgijusiems teisės į ligos išmoką pagal Lietuvos Respublikos ligos ir motinystės socialinio draudimo įstatymą, laikinojo nedarbingumo laikotarpiu, tačiau ne ilgiau kaip 4 mėnesius, iš Krašto apsaugos ministerijai skirtų lėšų mokama Ligos ir motinystės socialinio draudimo įstatyme nustatyto dydžio ligos išmoka, taikant šiame įstatyme nustatytą maksimalaus kompensuojamojo uždarbio dydį. Karo prievolininkams, atlikusiems privalomąją karo tarnybą arba paleistiems iš šios tarnybos, ši išmoka mokama nuo Vyriausybės patvirtintos minimaliosios mėnesinės algos. Kariams savanoriams, kitiems savanoriškos nenuolatinės karo tarnybos kariams ir aktyviojo kariuomenės personalo rezervo kariams, kurie tapo laikinai nedarbingi (išskyrus laikinąjį nedarbingumą dėl nelaimingo atsitikimo tarnyboje, nelaimingo atsitikimo pakeliui į tarnybą ar iš tarnybos) dalyvaudami pratybose, mokymuose arba vykdydami kitas tarnybos užduotis ir įgijo teisę į ligos išmoką pagal Ligos ir motinystės socialinio draudimo įstatymą, už 2 pirmąsias kalendorines nedarbingumo dienas, sutampančias su tarnybos grafiku, iš Krašto apsaugos ministerijai skirtų asignavimų mokama Ligos ir motinystės socialinio draudimo įstatyme nustatyto dydžio ligos išmoka.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 4. Tikrosios karo tarnybos metu su tarnyba susijusiomis aplinkybėmis žuvę (mirę) kariai laidojami valstybės lėšomis. Valstybės finansuojamų laidojimo išlaidų dydžius ir išlaidų apmokėjimo tvarkos aprašą tvirtina Vyriausybė arba jos įgaliota institucija.
 Straipsnio dalies pakeitimai:
@@ -3133,19 +3239,10 @@ Straipsnio pakeitimai:
 
 70 straipsnis. Karių pensijos
 
-1. Profesinės karo tarnybos kariai, kurie yra ištarnavę įstatymo nustatytą metų skaičių ir išleisti į atsargą, įgyja teisę gauti pareigūnų ir karių valstybinę pensiją.
-Straipsnio dalies pakeitimai:
-[Nr. XII-2510](../../pakeitimai/2016/XII-2510.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20647
+Kariai įgyja teisę gauti pareigūnų ir karių valstybinę pensiją šios pensijos skyrimą reglamentuojančiuose teisės aktuose nustatytomis sąlygomis ir tvarka.
 
-2. Dėl priežasčių, susijusių su tarnyba, tapę neįgaliais kariai įgyja teisę gauti pareigūnų ir karių valstybinę netekto darbingumo pensiją.
-Straipsnio dalies pakeitimai:
-[Nr. XII-1158](../../pakeitimai/2014/XII-1158.md), 2014-09-25, paskelbta TAR 2014-10-03, i. k. 2014-13595
-
-3. Pensijų skyrimo ir mokėjimo kariams sąlygas bei tvarką nustato pensijų skyrimo ir mokėjimo tvarką reglamentuojantys įstatymai.
-
-4. Neteko galios nuo 2018-07-01
-Straipsnio dalies naikinimas:
-[Nr. XIII-1312](../../pakeitimai/2018/XIII-1208.md), 2018-06-27, paskelbta TAR 2018-06-30, i. k. 2018-10965
+Straipsnio pakeitimai:
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 7 skirsnis. Neteko galios nuo 2019-01-01
 Skirsnio naikinimas:
@@ -3157,6 +3254,13 @@ BAIGIAMOSIOS NUOSTATOS
 78 straipsnis. Šio įstatymo įgyvendinimo tvarka
 
 Atskirų šio įstatymo normų įgyvendinimo tvarką nustato Krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo įgyvendinimo įstatymas.
+
+781 straipsnis. Baziniais dydžiais nustatytų dydžių perskaičiavimas
+
+Šiame įstatyme baziniais dydžiais nustatyti tarnybinio atlyginimo, priedų, priemokų ir šio įstatymo 611 straipsnio 4 ir 5 dalyse nustatytų kompensacijų dydžiai perskaičiuojami taikant Pareiginės algos (atlyginimo) bazinio dydžio nustatymo ir asignavimų darbo užmokesčiui perskaičiavimo įstatymo nustatyta tvarka nacionalinėje kolektyvinėje sutartyje sutartą, Lietuvos Respublikos atitinkamų metų valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatyme nurodytą asignavimų darbo užmokesčiui indeksavimo dydį.
+
+Papildyta straipsniu:
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
 79 straipsnis. Netekę galios įstatymai
 
@@ -3180,188 +3284,237 @@ ir karo tarnybos įstatymo
 1 priedas
 
 profesinės karo tarnybos karių tarnybiniO atlyginimO KOEFICIENTAI
+
 (baziniais dydžiais)
 
- Eil. Nr.
- Karių laipsniai
+ Eil.  Nr.
+
+Karių laipsniai
+
  Koeficientas
 
- tarnybos metai pagal laipsnį
+tarnybos metai pagal laipsnį
 
- 1-ieji
- 2-ieji
- 3-ieji
- 4-ieji
- 5-ieji ir tolesni
+1-ieji
+
+2-ieji
+
+3-ieji
+
+4-ieji
+
+5-ieji ir tolesni
 
  1.
- Generolas, admirolas
- 30
- 30
- 30
- 30
- 30
+
+Generolas, admirolas
+
+3,31
+
+3,31
+
+3,31
+
+3,31
+
+3,31
 
  2.
- Generolas leitenantas, viceadmirolas
- 28
- 28,3
- 28,3
- 28,3
- 28,3
+
+Generolas leitenantas, viceadmirolas
+
+3,08
+
+3,11
+
+3,11
+
+3,11
+
+3,11
 
  3.
- Generolas majoras, kontradmirolas
- 25,4
- 25,7
- 25,7
- 25,7
- 25,7
+
+Generolas majoras, kontradmirolas
+
+2,80
+
+2,83
+
+2,83
+
+2,83
+
+2,83
 
  4.
- Brigados generolas, flotilės admirolas
- 23
- 23,3
- 23,3
- 23,3
- 23,3
+
+Brigados generolas, flotilės admirolas
+
+2,54
+
+2,57
+
+2,57
+
+2,57
+
+2,57
 
  5.
- Pulkininkas, jūrų kapitonas
- 20
- 20,3
- 20,6
- 20,9
- 20,9
+
+Pulkininkas, jūrų kapitonas
+
+2,21
+
+2,24
+
+2,27
+
+2,30
+
+2,30
 
  6.
- Pulkininkas leitenantas, komandoras
- 17,1
- 17,4
- 17,7
- 18
- 18,3
+
+Pulkininkas leitenantas, komandoras
+
+1,89
+
+1,92
+
+1,95
+
+1,98
+
+2,01
 
  7.
- Majoras, komandoras leitenantas
- 15
- 15,3
- 15,6
- 15,9
- 16,2
+
+Majoras, komandoras leitenantas
+
+1,66
+
+1,69
+
+1,72
+
+1,75
+
+1,78
 
  8.
  Kapitonas, kapitonas leitenantas
- 13
- 13,2
- 13,4
- 13,6
- 13,6
+ 1,43
+ 1,45
+ 1,47
+ 1,49
+ 1,49
 
  9.
  Vyresnysis leitenantas
- 11,7
- 11,9
- 12,1
- 12,1
- 12,1
+ 1,29
+ 1,31
+ 1,33
+ 1,33
+ 1,33
 
  10.
  Leitenantas
- 9,8
- 10
- 10
- 10
- 10
+ 1,08
+ 1,10
+ 1,10
+ 1,10
+ 1,10
 
  11.
  Seržantas majoras, vyresnysis laivūnas
- 14,4
- 14,7
- 15
- 15
- 15
+ 1,60
+ 1,63
+ 1,66
+ 1,66
+ 1,66
 
  12.
  Viršila, laivūnas
- 12,2
- 12,4
- 12,6
- 12,6
- 12,6
+ 1,35
+ 1,37
+ 1,39
+ 1,39
+ 1,39
 
  13.
  Štabo seržantas, štabo laivūnas, štabo seržantas specialistas, štabo laivūnas specialistas
- 10,9
- 11,1
- 11,3
- 11,3
- 11,3
+ 1,20
+ 1,22
+ 1,24
+ 1,24
+ 1,24
 
  14.
  Vyresnysis seržantas, vyresnysis seržantas specialistas
- 10
- 10,2
- 10,4
- 10,4
- 10,4
+ 1,11
+ 1,13
+ 1,15
+ 1,15
+ 1,15
 
  15.
  Seržantas, seržantas specialistas
- 9
- 9,2
- 9,2
- 9,2
- 9,2
+ 1,00
+ 1,02
+ 1,02
+ 1,02
+ 1,02
 
  16.
  Grandinis
- 8,4
- 8,6
- 8,6
- 8,6
- 8,6
+ 0,93
+ 0,95
+ 0,95
+ 0,95
+ 0,95
 
  17.
  Vyresnysis eilinis, vyresnysis jūreivis
- 7,8
- 7,8
- 7,8
- 7,8
- 7,8
+ 0,86
+ 0,86
+ 0,86
+ 0,86
+ 0,86
 
  18.
  Eilinis, jūreivis
- 7,1
- 7,1
- 7,1
- 7,1
- 7,1
+ 0,79
+ 0,79
+ 0,79
+ 0,79
+ 0,79
 
  19.
  Jaunesnysis eilinis, jaunesnysis jūreivis
- 6,9
- 6,9
- 6,9
- 6,9
- 6,9
+ 0,77
+ 0,77
+ 0,77
+ 0,77
+ 0,77
 
-_______________
+_______________________
 
 Papildyta priedu:
 [Nr. XIII-1312](../../pakeitimai/2018/XIII-1208.md), 2018-06-27, paskelbta TAR 2018-06-30, i. k. 2018-10965
 Priedo pakeitimai:
 [Nr. XIV-1179](../../pakeitimai/2022/XIV-1122.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15164
 [Nr. XIV-1922](../../pakeitimai/2023/XIV-1922.md), 2023-04-27, paskelbta TAR 2023-05-04, i. k. 2023-08473
-
-part_81ecee97689b42299ab64cc1ff841874_end
+[Nr. XIV-1923](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-04-27, paskelbta TAR 2023-05-04, i. k. 2023-08474
+[Nr. XIV-2369](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25622
 
 Lietuvos Respublikos
 krašto apsaugos sistemos organizavimo
 ir karo tarnybos įstatymo
 2 priedas
 
-profesinės karo tarnybos karių tiesiogiai vykdomos Pareigos, susijusios su ypatinga specifika, UŽDUOTYS, KURIOMS ATLIKTI REIKIA YPATINGOS PSICHOLOGINĖS IR FIZINĖS IŠTVERMĖS, ir šias pareigas BEI UŽDUOTIS atitinkančių priedų dydžiai
+PROFESINĖS KARO TARNYBOS KARIŲ TIESIOGIAI VYKDOMOS PAREIGOS, SUSIJUSIOS SU YPATINGA SPECIFIKA, UŽDUOTYS, KURIOMS ATLIKTI REIKIA YPATINGOS PSICHOLOGINĖS IR FIZINĖS IŠTVERMĖS, IR ŠIAS PAREIGAS BEI UŽDUOTIS ATITINKANČIŲ PRIEDŲ DYDŽIAI
 
 (baziniais dydžiais)
 
@@ -3369,35 +3522,164 @@ profesinės karo tarnybos karių tiesiogiai vykdomos Pareigos, susijusios su ypa
  Koeficientas
 
  1.1. Specialiosios operacijos ir karinis rengimasis joms
- 2,5–3,5
+ 0,27–0,37
 
- 1.2. Skrydžiai orlaivio įgulos sudėtyje 1.3. Pratybos ir kovinis budėjimas kartu su laivo įgula 1.4. Nardymas ir kiti veiksmai po vandeniu 1.5. Išminavimo ir sprogdinimo darbai 1.6. Šuoliai parašiutu 1.7. Nusileidimas iš sraigtasparnių virve 1.8. Nusileidimas / kopimas virve į aukštus objektus 1.9. Laivų šturmas (iš vandens) 1.10. Persikėlimas per gilias (nuo 2 m) vandens kliūtis
- 1–2 1–2 1–2 1–2 1–2 1–2 1–2 1–2 1–2
+ 1.2. Skrydžiai orlaivio įgulos sudėtyje
+ 0,11–0,21
 
- 1.11. Bazinis karinis rengimas mokomuosiuose batalionuose (instruktoriai) 1.12. Tarnybinio šuns priežiūra ne tarnybos metu
- 0,5–1   0,5–1
+ 1.3. Pratybos ir kovinis budėjimas kartu su laivo įgula
+ 0,11–0,21
+
+ 1.4. Nardymas ir kiti veiksmai po vandeniu
+ 0,11–0,21
+
+ 1.5. Išminavimo ir sprogdinimo darbai
+ 0,11–0,21
+
+ 1.6. Šuoliai parašiutu
+ 0,11–0,21
+
+ 1.7. Nusileidimas iš sraigtasparnių virve
+ 0,11–0,21
+
+ 1.8. Nusileidimas / kopimas virve į aukštus objektus
+ 0,11–0,21
+
+ 1.9. Laivų šturmas (iš vandens)
+ 0,11–0,21
+
+ 1.10. Persikėlimas per gilias (nuo 2 m) vandens kliūtis
+ 0,11–0,21
+
+ 1.11. Bazinis karinis rengimas mokomuosiuose batalionuose (instruktoriai)
+ 0,06–0,11
+
+ 1.12. Tarnybinio šuns priežiūra ne tarnybos metu
+ 0,06–0,11
 
  2. Užduotys, kurioms atlikti reikia ypatingos psichologinės ir fizinės ištvermės
  Koeficientas
 
- 2.1. Pagalba kitoms valstybės ir savivaldybių  institucijoms
- 3
+ 2.1. Pagalba kitoms valstybės ir savivaldybių institucijoms
+ 0,32
 
  2.2. Lauko pratybos kareivinių režimu
- 3,5
+ 0,37
 
- 2.3. Tarnyba kareivinių režimu aukštesniu nei įprastiniu budrumo lygiu
- 2,5
+ 2.3. Tarnyba kareivinių režimu aukštesniu negu įprastiniu budrumo lygiu
+ 0,27
 
  2.4. Budėjimas greitojo reagavimo pajėgose
- 1“
+ 0,11
+
+_____________________
 
 Papildyta priedu:
 [Nr. XIII-1312](../../pakeitimai/2018/XIII-1208.md), 2018-06-27, paskelbta TAR 2018-06-30, i. k. 2018-10965
 Priedo pakeitimai:
 [Nr. XIV-1179](../../pakeitimai/2022/XIV-1122.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15164
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
-part_fc6cb421d45349cbb3fe28a902a33cbd_end
+Lietuvos Respublikos
+krašto apsaugos sistemos organizavimo
+ir karo tarnybos įstatymo
+3 priedas
+
+PROFESINĖS KARO TARNYBOS KARIŲ, KARIŲ SAVANORIŲ AR KITŲ SAVANORIŠKOS NENUOLATINĖS KARO TARNYBOS KARIŲ KIEKVIENŲ
+5 METŲ TARNYBOS IŠMOKŲ DYDŽIAI
+
+ Eil. Nr.
+ Ištarnauta metų pagal profesinės karo tarnybos arba kario savanorio ir kitą savanoriškos nenuolatinės karo tarnybos sutartį
+ Paskutinių 5 metų profesinės karo tarnybos karių, karių savanorių ar kitų savanoriškos nenuolatinės karo tarnybos karių išmokų koeficientai (baziniais dydžiais), priklausantys nuo tarnybos vertinimo vidurkio
+
+ profesinės karo tarnybos karių išmokų dydžiai
+ karių savanorių ir kitų savanoriškos nenuolatinės karo tarnybos karių išmokų dydžiai
+
+ puikiai
+ labai gerai
+ gerai
+ puikiai
+ labai gerai
+ gerai
+
+ 1.
+ 5 metai
+ 3,13
+ 2,09
+ 1,05
+ 0,63
+ 0,42
+ 0,21
+
+ 2.
+ 10 metų
+ 3,34
+ 2,30
+ 1,26
+ 0,84
+ 0,63
+ 0,42
+
+ 3.
+ 15 metų
+ 3,55
+ 2,51
+ 1,46
+ 1,05
+ 0,84
+ 0,63
+
+ 4.
+ 20 metų
+ 3,76
+ 2,71
+ 1,67
+ 1,26
+ 1,05
+ 0,84
+
+ 5.
+ 25 metai
+ 3,96
+ 2,92
+ 1,88
+ 1,46
+ 1,26
+ 1,05
+
+ 6.
+ 30 metų
+ 4,17
+ 3,13
+ 2,09
+ 1,67
+ 1,46
+ 1,26
+
+ 7.
+ 35 metai
+ 4,38
+ 3,34
+ 2,30
+ 1,88
+ 1,67
+ 1,46
+
+ 8.
+ 40 metų
+ 4,59
+ 3,55
+ 2,51
+ 2,09
+ 1,88
+ 1,67
+
+____________________
+
+Papildyta priedu:
+[Nr. XIV-1179](../../pakeitimai/2022/XIV-1122.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15164
+Priedo pakeitimai:
+[Nr. XIV-2369](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25622
 
 Pakeitimai:
 
@@ -3650,8 +3932,6 @@ Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
 2002-07-02, Žin., 2002, Nr. 69-2832 (2002-07-05)
 DĖL LIETUVOS RESPUBLIKOS KRAŠTO APSAUGOS SISTEMOS ORGANIZAVIMO IR KARO TARNYBOS ĮSTATYMO 48 STRAIPSNIO 2 DALIES ATITIKTIES LIETUVOS RESPUBLIKOS KONSTITUCIJAI
 
-part_d52a9b31439c4e788d5394c120126b27_end
-
 Pakeitimai:
 
 1.
@@ -3884,4 +4164,22 @@ Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1922](../../pakeitimai/2023/XIV-1922.md), 2023-04-27, paskelbta TAR 2023-05-04, i. k. 2023-08473
 Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo Nr. VIII-723 13, 52, 54 straipsnių ir 1 priedo pakeitimo įstatymas
 
-part_c0733c34aeee45b3bda56f58cd62ee8e_end
+47.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1923](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-04-27, paskelbta TAR 2023-05-04, i. k. 2023-08474
+Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo Nr. VIII-723 pakeitimo įstatymo Nr. XIV-1179 28 ir 29 straipsnių pakeitimo įstatymas
+
+48.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
+Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo Nr. VIII-723 pakeitimo įstatymas
+
+49.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2369](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25622
+Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo Nr. VIII-723 pakeitimo įstatymo Nr. XIV-1179 19, 28, 29, 31 ir 32 straipsnių pakeitimo įstatymas
+
+50.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2372](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25771
+Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo Nr. VIII-723 32 ir 47 straipsnių pakeitimo įstatymas
