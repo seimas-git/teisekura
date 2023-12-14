@@ -1,10 +1,5 @@
 Įstatymas paskelbtas: Žin. 1999, Nr. 110-3207, i. k. 0991010ISTAIII-1509
 
-TAR pastaba. Įstatymas  Nr. XIV-1969 taikomas rengiant ir tvirtinant 2024 metų ir vėlesnių metų valstybės socialinių fondų biudžetų projektus, taip pat vykdant 2024 metų ir vėlesnių metų valstybės socialinių fondų biudžetus ir atsiskaitant už jų vykdymą. 2023 metų Valstybinio socialinio draudimo fondo biudžetas vykdomas pagal Lietuvos Respublikos nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatymo nuostatas, galiojusias iki įstatymo Nr. XIV-1969 įsigaliojimo dienos (2023-07-02).
-Lietuvos Respublikos Seimas, Įstatymas
-[Nr. XIV-1969](../../pakeitimai/2023/XIV-1969.md), 2023-05-23, paskelbta TAR 2023-05-30, i. k. 2023-10362
-Lietuvos Respublikos nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatymo Nr. VIII-1509 3 ir 29 straipsnių pakeitimo įstatymas
-
 Nauja redakcija nuo 2017-01-01:
 [Nr. XII-2472](../../pakeitimai/2016/XII-2472.md), 2016-06-21, paskelbta TAR 2016-07-05, i. k. 2016-18827
 
@@ -36,9 +31,13 @@ Straipsnio dalies pakeitimai:
 
 2. Apdraustojo asmens draudžiamosios pajamos – visos asmens pajamos ir kitos sumos, nuo kurių buvo mokamos arba turėjo būti mokamos valstybinio socialinio draudimo įmokos nelaimingų atsitikimų darbe socialiniam draudimui, taip pat priskaičiuotos ligos dėl nelaimingo atsitikimo darbe (tarnyboje), pakeliui į darbą (tarnybą) ar iš darbo (tarnybos) arba profesinės ligos išmokos, nustatytos šiame įstatyme, priskaičiuotos ligos (įskaitant darbdavio mokamas 2 pirmąsias ligos dienas), profesinės reabilitacijos, motinystės, tėvystės, vaiko priežiūros išmokos, nustatytos Lietuvos Respublikos ligos ir motinystės socialinio draudimo įstatyme (toliau – Ligos ir motinystės socialinio draudimo įstatymas), bei priskaičiuotos nedarbo socialinio draudimo išmokos ir dalinio darbo išmokos, nustatytos Lietuvos Respublikos nedarbo socialinio draudimo įstatyme.
 
-3. Darbingumo netekimas – darbingumo netekimas dėl nelaimingo atsitikimo darbe (tarnyboje), pakeliui į darbą (tarnybą) ar iš darbo (tarnybos) arba dėl susirgimo profesine liga. Netektas darbingumas išreiškiamas procentais. Jeigu nukentėjusysis miršta dėl nelaimingo atsitikimo darbe (tarnyboje), pakeliui į darbą (tarnybą) ar iš darbo (tarnybos) arba dėl ūmios profesinės ligos, laikoma, kad netekta 100 procentų darbingumo. Darbingumo netekimą dėl nelaimingo atsitikimo darbe (tarnyboje), pakeliui į darbą (tarnybą) ar iš darbo (tarnybos) arba susirgimo profesine liga Lietuvos Respublikos Vyriausybės (toliau – Vyriausybė) ar jos įgaliotos institucijos nustatyta tvarka nustato Neįgalumo ir darbingumo nustatymo tarnyba prie Socialinės apsaugos ir darbo ministerijos (toliau – Neįgalumo ir darbingumo nustatymo tarnyba).
+3. Neteko galios nuo 2024-01-01
+Straipsnio dalies naikinimas:
+[Nr. XIV-2363](../../pakeitimai/2023/XIV-2363.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25616
 
-4. Darbingumo netekimo koeficientas (d) – vieneto dalimis išreikštas dydis, apskaičiuojamas netekto darbingumo procentą dalijant iš 100.
+4. Neteko galios nuo 2024-01-01
+Straipsnio dalies naikinimas:
+[Nr. XIV-2363](../../pakeitimai/2023/XIV-2363.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25616
 
 5. Darbo (tarnybos) vieta (toliau – darbo vieta) – vieta, kurioje asmuo dirba ar privalo dirbti darbo sutartyje sulygtą darbą arba atlieka viešojo administravimo funkcijas.
 
@@ -48,13 +47,16 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1339](../../pakeitimai/2018/XIII-948.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11434
 
-8. Kompensavimo koeficientas (k) nelaimingo atsitikimo darbe (tarnyboje), pakeliui į darbą (tarnybą) ar iš darbo (tarnybos) arba ūmios profesinės ligos atveju – asmens vidutinių mėnesinių draudžiamųjų pajamų per paskutinius paeiliui einančius 12 mėnesių, skaičiuojant atgal nuo pabaigos užpraeito kalendorinio mėnesio, buvusio prieš nelaimingo atsitikimo darbe (tarnyboje), pakeliui į darbą (tarnybą) ar iš darbo (tarnybos) arba ūmios profesinės ligos nustatymo mėnesį, santykis su nelaimingo atsitikimo darbe, pakeliui į darbą ar iš darbo arba susirgimo ūmia profesine liga nustatymo metu galiojančiu užpraeito ketvirčio šalies vidutiniu mėnesiniu darbo užmokesčiu. Šis koeficientas taip pat taikomas skaičiuojant netekto darbingumo periodinę kompensaciją, kai asmuo, kuriam nustatyta lėtinė profesinė liga, pagal Socialinio draudimo pensijų įstatymą neturi teisės gauti socialinio draudimo netekto darbingumo (invalidumo) arba socialinio draudimo senatvės pensijos arba kai šis koeficientas yra didesnis negu apskaičiuotasis šio straipsnio 7 dalyje nustatyta tvarka.
+8. Kompensavimo koeficientas (k) nelaimingo atsitikimo darbe (tarnyboje), pakeliui į darbą (tarnybą) ar iš darbo (tarnybos) arba ūmios profesinės ligos atveju – asmens vidutinių mėnesinių draudžiamųjų pajamų per paskutinius paeiliui einančius 12 mėnesių, skaičiuojant atgal nuo pabaigos užpraeito kalendorinio mėnesio, buvusio prieš nelaimingo atsitikimo darbe (tarnyboje), pakeliui į darbą (tarnybą) ar iš darbo (tarnybos) arba ūmios profesinės ligos nustatymo mėnesį, santykis su nelaimingo atsitikimo darbe, pakeliui į darbą ar iš darbo arba susirgimo ūmia profesine liga nustatymo metu galiojančiu užpraeito ketvirčio šalies vidutiniu mėnesiniu darbo užmokesčiu. Šis koeficientas taip pat taikomas skaičiuojant netekto dalyvumo periodinę kompensaciją, kai asmuo, kuriam nustatyta lėtinė profesinė liga, pagal Socialinio draudimo pensijų įstatymą neturi teisės gauti socialinio draudimo netekto darbingumo (invalidumo), socialinio draudimo negalios arba socialinio draudimo senatvės pensijos arba kai šis koeficientas yra didesnis negu apskaičiuotasis šio straipsnio 7 dalyje nustatyta tvarka.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1339](../../pakeitimai/2018/XIII-948.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11434
+[Nr. XIV-2363](../../pakeitimai/2023/XIV-2363.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25616
 
 9. Kompensavimo koeficiento (k) ribos – šio įstatymo nustatytoms išmokoms apskaičiuoti taikomas kompensavimo koeficientas, ne mažesnis kaip 0,25 ir ne didesnis kaip 3.
 
-10. Nelaimingas atsitikimas darbe (tarnyboje) (toliau – nelaimingas atsitikimas darbe) – įvykis darbe (tarnyboje), įskaitant eismo įvykį, atliekant darbo (tarnybos) funkcijas ar būnant darbo vietoje (papildomų, specialių pertraukų ar pertraukų pailsėti ir pavalgyti metu, kai darbuotojas yra darbo vietoje, įmonės patalpose ar jos teritorijoje), dėl kurio darbuotojas patiria žalą sveikatai ir netenka darbingumo nors vienai dienai arba dėl kurio darbuotojas miršta, nustatyta tvarka ištirtas ir pripažintas nelaimingu atsitikimu darbe. Nelaimingu atsitikimu darbe taip pat pripažįstamas su pareigūno tarnybinių pareigų atlikimu susijęs įvykis, kurio metu pareigūnas patiria rizikos veiksnio (cheminio, fizikinio, biologinio, fizinio arba ergonominio) ar kelių veiksnių poveikį, kurio padarinys yra pareigūno mirtis ar sveikatos sutrikdymas.
+10. Nelaimingas atsitikimas darbe (tarnyboje) (toliau – nelaimingas atsitikimas darbe) – įvykis darbe (tarnyboje), įskaitant eismo įvykį, atliekant darbo (tarnybos) funkcijas ar būnant darbo vietoje, dėl kurio darbuotojas patiria žalą sveikatai ir tampa laikinai nedarbingas nors vienai dienai, netenka dalyvumo arba dėl kurio darbuotojas miršta, nustatyta tvarka ištirtas ir pripažintas nelaimingu atsitikimu darbe. Nelaimingu atsitikimu darbe taip pat pripažįstamas su pareigūno tarnybinių pareigų atlikimu susijęs įvykis, kurio metu pareigūnas patiria rizikos veiksnio (cheminio, fizikinio, biologinio, fizinio arba ergonominio) ar kelių veiksnių poveikį, kurio padarinys yra pareigūno mirtis ar sveikatos sutrikdymas.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2363](../../pakeitimai/2023/XIV-2363.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25616
 
 11. Nelaimingas atsitikimas pakeliui į darbą (tarnybą) ar iš darbo (tarnybos) (toliau – nelaimingas atsitikimas pakeliui į darbą ar iš darbo) – įvykis, įskaitant eismo įvykį, darbuotojui vykstant į darbą (tarnybą) ar iš darbo (tarnybos) darbuotojo darbo dienomis kelyje tarp darbo vietos ir:
 
@@ -65,6 +67,14 @@ Straipsnio dalies pakeitimai:
 3) vietos ne darbovietės teritorijoje, kurioje darbuotojas gali būti pertraukos pailsėti ar pavalgyti metu;
 
 4) kitos darbovietės.
+
+111. Netektas dalyvumas – procentais išreiškiamas sumažėjęs asmens pajėgumas veiksmingai dalyvauti visuomenės gyvenime dėl nelaimingo atsitikimo darbe (tarnyboje), pakeliui į darbą (tarnybą) ar iš darbo (tarnybos) arba dėl susirgimo profesine liga. Jeigu nukentėjusysis miršta dėl nelaimingo atsitikimo darbe (tarnyboje), pakeliui į darbą (tarnybą) ar iš darbo (tarnybos) arba dėl ūmios profesinės ligos, laikoma, kad netekta 100 procentų dalyvumo. Dėl nelaimingo atsitikimo darbe (tarnyboje), pakeliui į darbą (tarnybą) ar iš darbo (tarnybos) arba susirgimo profesine liga netekto dalyvumo procentą nustato Asmens su negalia teisių apsaugos agentūra prie Lietuvos Respublikos socialinės apsaugos ir darbo ministerijos.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2363](../../pakeitimai/2023/XIV-2363.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25616
+
+112. Netekto dalyvumo koeficientas (d) – vieneto dalimis išreiškiamas dydis, apskaičiuojamas netekto dalyvumo procentą dalijant iš 100.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2363](../../pakeitimai/2023/XIV-2363.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25616
 
 12. Nukentėjusysis – apdraustasis asmuo, kurio sveikatai yra padaryta žala dėl draudžiamuoju įvykiu pripažinto nelaimingo atsitikimo darbe, pakeliui į darbą ar iš darbo arba dėl draudžiamuoju įvykiu pripažintos nustatytos profesinės ligos.
 
@@ -122,9 +132,10 @@ Straipsnio punkto pakeitimai:
 
 3) dirbant darbą, už kurį mokamas darbo užmokestis, nuo kurio mokamos arba turi būti mokamos nelaimingų atsitikimų darbe socialinio draudimo įmokos.
 
-2. Draudžiamaisiais įvykiais pripažįstami apdraustiesiems asmenims, nurodytiems Valstybinio socialinio draudimo įstatymo 6 straipsnio 4, 5, 8 ir 10 dalyse (išskyrus bausmių vykdymo sistemos įstaigose pagal profesinio mokymo programas besimokančius asmenis (kursantus), vidaus reikalų profesinio mokymo įstaigoje ar vidaus reikalų profesinio mokymo įstaigos įvadinio mokymo kursuose besimokančius asmenis (kursantus), kurie yra pasirašę stojimo į vidaus tarnybą sutartį, bei atliekančius karo tarnybą studijuojant karo mokymo įstaigoje asmenis (kariūnus), įvykę nelaimingi atsitikimai darbe arba nustatytos profesinės ligos, kuriuos ištyrus nustatoma, kad jie įvyko esant visoms šioms sąlygoms:
+2. Draudžiamaisiais įvykiais pripažįstami apdraustiesiems asmenims, nurodytiems Valstybinio socialinio draudimo įstatymo 6 straipsnio 4, 5, 8 ir 10 dalyse (išskyrus bausmių vykdymo sistemos įstaigose pagal profesinio mokymo programas besimokančius asmenis (kursantus), vidaus reikalų profesinio mokymo įstaigoje, muitinės pareigūnų profesinio mokymo įstaigoje ar vidaus reikalų profesinio mokymo įstaigos įvadinio mokymo kursuose besimokančius asmenis (kursantus), kurie yra pasirašę stojimo į vidaus tarnybą sutartį, bei atliekančius karo tarnybą studijuojant karo mokymo įstaigoje asmenis (kariūnus)), įvykę nelaimingi atsitikimai darbe arba nustatytos profesinės ligos, kuriuos ištyrus nustatoma, kad jie įvyko esant visoms šioms sąlygoms:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1222](../../pakeitimai/2022/XIV-753.md), 2022-06-28, paskelbta TAR 2022-07-15, i. k. 2022-15587
+[Nr. XIV-2363](../../pakeitimai/2023/XIV-2363.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25616
 
 1) dirbant draudėjo nustatytu darbo laiku, taip pat atskiru draudėjo nurodymu paskirtu dirbti laiku bei dirbant tarnybinių komandiruočių laiku;
 
@@ -135,9 +146,10 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-3027](../../pakeitimai/2021/XIII-3027.md), 2020-06-04, paskelbta TAR 2020-06-19, i. k. 2020-13465
 
-3. Draudžiamaisiais įvykiais pripažįstami ir su pareigūno tarnybinių pareigų atlikimu susiję įvykiai, kurių metu pareigūnas patiria rizikos veiksnio (cheminio, fizikinio, biologinio, fizinio arba ergonominio) ar kelių veiksnių poveikį, kurio padarinys yra pareigūno mirtis ar sveikatos sutrikdymas. Draudžiamaisiais įvykiais taip pat pripažįstami apdraustiesiems asmenims, kurie mokosi bausmių vykdymo sistemos įstaigose pagal profesinio mokymo programas (kursantams), vidaus reikalų profesinio mokymo įstaigoje ar vidaus reikalų profesinio mokymo įstaigos įvadinio mokymo kursuose ir yra pasirašę stojimo į vidaus tarnybą sutartį (kursantams) arba atlieka karo tarnybą studijuodami karo mokymo įstaigoje (kariūnams), įvykę nelaimingi atsitikimai darbe arba nustatytos profesinės ligos jų mokymo ir pratybų laiku.
+3. Draudžiamaisiais įvykiais pripažįstami ir su pareigūno tarnybinių pareigų atlikimu susiję įvykiai, kurių metu pareigūnas patiria rizikos veiksnio (cheminio, fizikinio, biologinio, fizinio arba ergonominio) ar kelių veiksnių poveikį, kurio padarinys yra pareigūno mirtis ar sveikatos sutrikdymas. Draudžiamaisiais įvykiais taip pat pripažįstami apdraustiesiems asmenims, kurie mokosi bausmių vykdymo sistemos įstaigose pagal profesinio mokymo programas (kursantams), vidaus reikalų profesinio mokymo įstaigoje, muitinės pareigūnų profesinio mokymo įstaigoje ar vidaus reikalų profesinio mokymo įstaigos įvadinio mokymo kursuose ir yra pasirašę stojimo į vidaus tarnybą sutartį (kursantams) arba atlieka karo tarnybą studijuodami karo mokymo įstaigoje (kariūnams), įvykę nelaimingi atsitikimai darbe arba nustatytos profesinės ligos jų mokymo ir pratybų laiku.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1222](../../pakeitimai/2022/XIV-753.md), 2022-06-28, paskelbta TAR 2022-07-15, i. k. 2022-15587
+[Nr. XIV-2363](../../pakeitimai/2023/XIV-2363.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25616
 
 4. Draudžiamaisiais įvykiais pripažįstamos nustatytos lėtinės profesinės ligos, kai nustatoma, kad nukentėjusieji, įsigaliojus šiam įstatymui, buvo draudžiami nelaimingų atsitikimų darbe socialiniu draudimu kaip šio įstatymo 4 straipsnyje nurodyti apdraustieji asmenys.
 
@@ -214,13 +226,16 @@ DRAUDIMO IŠMOKOS
 
 1. Šiame straipsnyje nustatytos išmokos visiškai ar iš dalies kompensuoja apdraustiesiems asmenims, o jų mirties atveju – jų šeimos nariams dėl draudžiamųjų įvykių prarastas pajamas.
 
-2. Apdraustajam asmeniui, dėl įvykio, pripažinto draudžiamuoju šio įstatymo 6 straipsnyje nustatyta tvarka, netekusiam dalies ar viso darbingumo, pagal šį įstatymą iš Valstybinio socialinio draudimo fondo biudžeto nelaimingų atsitikimų darbe socialiniam draudimui skirtų lėšų išmokama:
+2. Apdraustajam asmeniui, dėl įvykio, pripažinto draudžiamuoju šio įstatymo 6 straipsnyje nustatyta tvarka, tapusiam laikinai nedarbingam, netekusiam dalies ar viso dalyvumo, pagal šį įstatymą iš Valstybinio socialinio draudimo fondo biudžeto nelaimingų atsitikimų darbe socialiniam draudimui skirtų lėšų išmokama:
 
 1) ligos dėl nelaimingo atsitikimo darbe, pakeliui į darbą ar iš darbo arba profesinės ligos išmoka (toliau – ligos išmoka);
 
-2) netekto darbingumo vienkartinė kompensacija;
+2) netekto dalyvumo vienkartinė kompensacija;
 
-3) netekto darbingumo periodinė kompensacija.
+3) netekto dalyvumo periodinė kompensacija.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2363](../../pakeitimai/2023/XIV-2363.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25616
 
 3. Apdraustajam asmeniui mirus dėl draudžiamojo įvykio, kiekvienam jo šeimos nariui išmokama vienkartinė draudimo išmoka šio įstatymo 27 straipsnyje nustatyta tvarka.
 
@@ -253,7 +268,9 @@ Straipsnio pakeitimai:
 
 14 straipsnis. Ligos išmokos mokėjimo trukmė
 
-1. Ligos išmoka mokama už visą laikotarpį, patvirtintą nedarbingumo pažymėjimu, išduotu pagal Elektroninių nedarbingumo pažymėjimų bei elektroninių nėštumo ir gimdymo atostogų pažymėjimų išdavimo taisykles nuo pirmos laikinojo nedarbingumo dienos iki darbingumo atgavimo dienos arba darbingumo lygio nustatymo dienos, taip pat ir už gydymosi laiką sveikatos priežiūros įstaigoje, teikiančioje ortopedines ir (ar) protezavimo paslaugas. Tuo atveju, kai Neįgalumo ir darbingumo nustatymo tarnyba nustato profesinės reabilitacijos paslaugų poreikį, ligos išmoka mokama iki pirmos dalyvavimo profesinės reabilitacijos programoje dienos.
+1. Ligos išmoka mokama už visą laikotarpį, patvirtintą nedarbingumo pažymėjimu, išduotu pagal Elektroninių nedarbingumo pažymėjimų bei elektroninių nėštumo ir gimdymo atostogų pažymėjimų išdavimo taisykles nuo pirmos laikinojo nedarbingumo dienos iki darbingumo atgavimo dienos arba dalyvumo (darbingumo) lygio nustatymo dienos, taip pat ir už gydymosi laiką sveikatos priežiūros įstaigoje, teikiančioje ortopedines ir (ar) protezavimo paslaugas. Kai Asmens su negalia teisių apsaugos agentūra prie Lietuvos Respublikos socialinės apsaugos ir darbo ministerijos (toliau – Agentūra) nustato profesinės reabilitacijos paslaugų poreikį, ligos išmoka mokama iki pirmos dalyvavimo profesinės reabilitacijos programoje dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2363](../../pakeitimai/2023/XIV-2363.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25616
 
 2. Apdraustajam asmeniui tapus laikinai nedarbingam dėl paūmėjusios profesinės ligos ar dėl nelaimingo atsitikimo darbe, pakeliui į darbą ar iš darbo pasekmių kasmetinių atostogų metu, ligos išmoka mokama už visas laikinojo nedarbingumo dienas, patvirtintas nedarbingumo pažymėjimu.
 
@@ -263,8 +280,10 @@ Straipsnio pakeitimai:
 
 1. Apdraustajam asmeniui tapus laikinai nedarbingam dėl įvykio, pripažinto draudžiamuoju šio įstatymo 6 straipsnyje nustatyta tvarka, jam mokama ligos išmoka, kurios dydis yra 77,58 procento kompensuojamojo uždarbio, taikomo ligos išmokoms skaičiuoti. Ši išmoka mokama pagal darbo dienų skaičių (taikoma 5 darbo dienų darbo savaitė).
 
-2. Kol nelaimingas atsitikimas darbe bus ištirtas, ligos išmoka nuo trečios laikinojo nedarbingumo dienos mokama Ligos ir motinystės socialinio draudimo įstatyme nustatyta tvarka. Pripažinus įvykį draudžiamuoju, ligos išmoka perskaičiuojama šiame įstatyme nustatyta tvarka ir išmokamas mokėtinos pagal šį įstatymą ir išmokėtosios išmokų skirtumas, tačiau tais atvejais, kai pagal Ligos ir motinystės socialinio draudimo įstatymą išmokėta ligos išmoka yra didesnė negu pagal šį įstatymą apskaičiuota ligos išmoka dėl nelaimingo atsitikimo darbe (ar jai lygi), išmokėtoji išmoka neperskaičiuojama.
-TAR pastaba. 15 straipsnio nuostatos taikomos skiriant ir mokant ligos išmokas asmenims, tapusiems laikinai nedarbingais ir įgijusiems teisę į ligos išmoką po įstatymo Nr. XIII-1339 įsigaliojimo (2019-01-01).
+2. Kol nelaimingas atsitikimas darbe ar profesinė liga bus pripažinti draudžiamaisiais įvykiais, ligos išmoka nuo trečios laikinojo nedarbingumo dienos mokama Ligos ir motinystės socialinio draudimo įstatyme nustatyta tvarka. Pripažinus įvykį draudžiamuoju, ligos išmoka už laikinojo nedarbingumo laikotarpį nuo atitinkamai nelaimingo atsitikimo darbe dienos arba nuo profesinės ligos nustatymo dienos perskaičiuojama šiame įstatyme nustatyta tvarka ir išmokamas mokėtinos pagal šį įstatymą ir išmokėtosios ligos išmokų skirtumas, tačiau tais atvejais, kai pagal Ligos ir motinystės socialinio draudimo įstatymą išmokėta ligos išmoka yra didesnė negu pagal šį įstatymą apskaičiuota ligos išmoka (ar jai lygi), išmokėtoji ligos išmoka neperskaičiuojama.
+TAR pastaba: 15 straipsnio 2 dalies nuostatos taikomos ir asmenims, iki įstatymo Nr. XIV-2363 įsigaliojimo (2024-01-01 tapusiems laikinai nedarbingiems dėl profesinės ligos, kuri draudžiamuoju įvykiu pripažįstama po įstatymo Nr. XIV-2363 įsigaliojimo (2024-01-01).
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2363](../../pakeitimai/2023/XIV-2363.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25616
 
 Straipsnio pakeitimai:
 [Nr. XIII-1339](../../pakeitimai/2018/XIII-948.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11434
@@ -284,85 +303,101 @@ Straipsnio pakeitimai:
 
 Išmokų sumos, kurios priklausė nukentėjusiajam asmeniui ir kurių jis dėl mirties negavo, išmokamos asmenims, kuriems paveldėjimo tvarka pereina mirusiojo asmens turtas, pateikus paveldėjimo teisės liudijimą.
 
-19 straipsnis. Netekto darbingumo vienkartinė kompensacija
+19 straipsnis. Netekto dalyvumo vienkartinė kompensacija
 
-1. Jeigu nukentėjusysis dėl draudžiamojo įvykio terminuotai netenka iki 20 procentų darbingumo, jam išmokama netekto darbingumo vienkartinė kompensacija, kurios dydis yra 7,76 procento jo 24 mėnesių kompensuojamojo uždarbio, taikomo vienkartinei kompensacijai apskaičiuoti.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-1339](../../pakeitimai/2018/XIII-948.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11434
+1. Jeigu nukentėjusysis dėl draudžiamojo įvykio terminuotai netenka iki 20 procentų dalyvumo, jam išmokama netekto dalyvumo vienkartinė kompensacija, kurios dydis yra 7,76 procento jo 24 mėnesių kompensuojamojo uždarbio, taikomo vienkartinei kompensacijai apskaičiuoti.
 
-2. Jeigu nukentėjusysis dėl draudžiamojo įvykio terminuotai netenka daugiau kaip 20, bet mažiau kaip 30 procentų darbingumo, jam išmokama netekto darbingumo vienkartinė kompensacija, kurios dydis yra 15,52 procento jo 24 mėnesių kompensuojamojo uždarbio, taikomo vienkartinei kompensacijai apskaičiuoti.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-1339](../../pakeitimai/2018/XIII-948.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11434
+2. Jeigu nukentėjusysis dėl draudžiamojo įvykio terminuotai netenka daugiau kaip 20, bet mažiau kaip 30 procentų dalyvumo, jam išmokama netekto dalyvumo vienkartinė kompensacija, kurios dydis yra 15,52 procento jo 24 mėnesių kompensuojamojo uždarbio, taikomo vienkartinei kompensacijai apskaičiuoti.
 
-3. Jeigu nukentėjusiajam nustatytas neterminuotas darbingumo netekimas, nurodytas šio straipsnio 1 ir 2 dalyse, netekto darbingumo vienkartinė kompensacija išmokama trigubai didesnė, negu nurodyta atitinkamai šio straipsnio 1 ar 2 dalyje.
+3. Jeigu nukentėjusiajam nustatytas neterminuotas netektas dalyvumas, nurodytas šio straipsnio 1 ar 2 dalyje, netekto dalyvumo vienkartinė kompensacija išmokama trigubai didesnė, negu nurodyta atitinkamai šio straipsnio 1 ar 2 dalyje.
 
-4. Kompensuojamasis uždarbis netekto darbingumo vienkartinei kompensacijai apskaičiuojamas Nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo išmokų nuostatuose nustatyta tvarka pagal nukentėjusiojo draudžiamąsias pajamas, turėtas per paeiliui einančius 12 kalendorinių mėnesių, buvusių iki praeito kalendorinio mėnesio prieš nelaimingo atsitikimo darbe, pakeliui į darbą ar iš darbo arba profesinės ligos nustatymo mėnesį.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-827](../../pakeitimai/2017/XIII-827.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20025
+4. Kompensuojamasis uždarbis netekto dalyvumo vienkartinei kompensacijai apskaičiuojamas Nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo išmokų nuostatuose nustatyta tvarka pagal nukentėjusiojo draudžiamąsias pajamas, turėtas per paeiliui einančius 12 kalendorinių mėnesių, buvusių iki praeito kalendorinio mėnesio prieš nelaimingo atsitikimo darbe, pakeliui į darbą ar iš darbo arba profesinės ligos nustatymo mėnesį.
 
-5. Mėnesio kompensuojamasis uždarbis netekto darbingumo vienkartinei kompensacijai apskaičiuoti negali būti mažesnis už 15 procentų vidutinio šalies darbo užmokesčio (D) ir negali viršyti vidutinio šalies darbo užmokesčio (D), galiojančio nelaimingo atsitikimo darbe, pakeliui į darbą ar iš darbo arba susirgimo ūmia profesine liga nustatymo mėnesį, dviejų dydžių.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-827](../../pakeitimai/2017/XIII-827.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20025
+5. Mėnesio kompensuojamasis uždarbis netekto dalyvumo vienkartinei kompensacijai apskaičiuoti negali būti mažesnis už 15 procentų vidutinio šalies darbo užmokesčio (D) ir negali viršyti vidutinio šalies darbo užmokesčio (D), galiojančio nelaimingo atsitikimo darbe, pakeliui į darbą ar iš darbo arba susirgimo ūmia profesine liga nustatymo mėnesį, dviejų dydžių.
 
-6. Jeigu nukentėjusiojo, kuriam jau buvo išmokėta netekto darbingumo vienkartinė kompensacija, netektas darbingumas pasikeičia ir neviršija šiame straipsnyje nustatytų dydžių, o naujai apskaičiuota vienkartinė kompensacija yra didesnė už gautąją, išmokamas naujai apskaičiuotos ir jau išmokėtos kompensacijos skirtumas.
+6. Jeigu nukentėjusiojo, kuriam jau buvo išmokėta netekto dalyvumo (iki 2023 m. gruodžio 31 d. – darbingumo) vienkartinė kompensacija (toliau kartu – netekto dalyvumo (darbingumo) vienkartinė kompensacija), netektas dalyvumas (iki 2023 m. gruodžio 31 d. – darbingumas) pasikeičia ir neviršija šiame straipsnyje nustatytų dydžių, o naujai apskaičiuota netekto dalyvumo vienkartinė kompensacija yra didesnė už gautąją, išmokamas naujai apskaičiuotos ir jau išmokėtos kompensacijos skirtumas.
 
-7. Netekto darbingumo vienkartinė kompensacija skiriama pasibaigus Neįgalumo ir darbingumo nustatymo tarnybos sprendimo apskundimo terminui Nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo išmokų nuostatuose nustatyta tvarka.
+7. Netekto dalyvumo vienkartinė kompensacija skiriama pasibaigus Agentūros sprendimo apskundimo terminui Nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo išmokų nuostatuose nustatyta tvarka.
 
-20 straipsnis. Netekto darbingumo periodinė kompensacija
+Straipsnio pakeitimai:
+[Nr. XIV-2363](../../pakeitimai/2023/XIV-2363.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25616
 
-1. Jeigu nustatoma, kad nukentėjusysis dėl draudžiamojo įvykio neteko nuo 30 iki 45 procentų darbingumo, jam mokama netekto darbingumo periodinė kompensacija. Asmeniui, dėl draudžiamojo įvykio netekusiam 45 ir daugiau procentų darbingumo, mokama netekto darbingumo periodinė kompensacija:
+20 straipsnis. Netekto dalyvumo periodinė kompensacija
 
-1) jeigu gavėjas dėl to paties draudžiamojo įvykio neturi teisės į tokio paties dydžio arba didesnę netekto darbingumo socialinio draudimo pensiją;
+1. Jeigu nustatoma, kad nukentėjusysis dėl draudžiamojo įvykio neteko nuo 30 iki 45 procentų dalyvumo, jam mokama netekto dalyvumo periodinė kompensacija. Asmeniui, dėl draudžiamojo įvykio netekusiam 45 ir daugiau procentų dalyvumo, mokama netekto dalyvumo periodinė kompensacija:
 
-2) jeigu gavėjui dėl to paties draudžiamojo įvykio mokama netekto darbingumo socialinio draudimo pensija yra mažesnė už apskaičiuotą netekto darbingumo periodinę kompensaciją. Šiuo atveju gavėjui mokama netekto darbingumo periodinė kompensacija, kurios dydis yra nustatomas kaip šiame punkte nurodytų išmokų skirtumas.
+1) jeigu gavėjas dėl to paties draudžiamojo įvykio neturi teisės į tokio paties dydžio arba didesnę socialinio draudimo netekto darbingumo (invalidumo) ar negalios pensiją;
 
-2. Netekto darbingumo periodinė kompensacija nukentėjusiajam mokama kas mėnesį už praėjusį mėnesį. Ji apskaičiuojama kaip darbingumo netekimo koeficiento (d) (šio įstatymo 3 straipsnio 4 dalis), kompensavimo koeficiento (k) (šio įstatymo 3 straipsnio 7, 8, 9 dalys) ir 77,58 procento vidutinio šalies darbo užmokesčio (D), galiojančio mėnesį, už kurį mokama kompensacija, sandaugos pusė, tai yra pagal formulę 0,5 x d x k x 0,7758 x D.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-827](../../pakeitimai/2017/XIII-827.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20025
-[Nr. XIII-1722](../../pakeitimai/2018/XIII-1339.md), 2018-12-11, paskelbta TAR 2018-12-20, i. k. 2018-20976
+2) jeigu gavėjui dėl to paties draudžiamojo įvykio mokama socialinio draudimo netekto darbingumo (invalidumo) ar negalios pensija yra mažesnė už apskaičiuotą netekto dalyvumo periodinę kompensaciją. Šiuo atveju gavėjui mokama netekto dalyvumo periodinė kompensacija, kurios dydis yra nustatomas kaip šiame punkte nurodytų išmokų skirtumas.
 
-21 straipsnis. Kompensacijų mokėjimas pasikeitus nukentėjusiojo nedarbingumui
+2. Netekto dalyvumo periodinė kompensacija nukentėjusiajam mokama kas mėnesį už praėjusį mėnesį. Ji apskaičiuojama kaip netekto dalyvumo koeficiento (d) (šio įstatymo 3 straipsnio 112 dalis), kompensavimo koeficiento (k) (šio įstatymo 3 straipsnio 7, 8, 9 dalys) ir 77,58 procento vidutinio šalies darbo užmokesčio (D), galiojančio mėnesį, už kurį mokama kompensacija, sandaugos pusė, tai yra pagal formulę 0,5 × d × k × 0,7758 × D.
 
-1. Jeigu Neįgalumo ir darbingumo nustatymo tarnyba iš naujo nustato, kad nukentėjusysis, turėjęs teisę gauti netekto darbingumo vienkartinę kompensaciją, neteko 30 ir daugiau procentų darbingumo, periodinė netekto darbingumo kompensacija mokama šio įstatymo 20 straipsnyje nustatyta tvarka nuo netekto darbingumo pasikeitimo dienos.
+Straipsnio pakeitimai:
+[Nr. XIV-2363](../../pakeitimai/2023/XIV-2363.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25616
 
-2. Jeigu Neįgalumo ir darbingumo nustatymo tarnyba iš naujo nustato, kad nukentėjusysis, turėjęs teisę gauti netekto darbingumo periodinę kompensaciją (šio įstatymo 20 straipsnis), neteko mažiau kaip 30 procentų darbingumo, jam išmokama netekto darbingumo vienkartinė kompensacija (šio įstatymo 19 straipsnis), o netekto darbingumo periodinės kompensacijos mokėjimas nutraukiamas nuo netekto darbingumo pasikeitimo dienos.
+21 straipsnis. Kompensacijų mokėjimas pasikeitus nukentėjusiojo netekto dalyvumo procentams
 
-3. Jeigu nukentėjusiojo, gaunančio netekto darbingumo periodinę kompensaciją, netektas darbingumas pakartotinai sumažėja iki šio įstatymo 19 straipsnyje nustatytų dydžių, netekto darbingumo vienkartinė kompensacija už tą patį nelaimingą atsitikimą darbe, pakeliui į darbą ar iš darbo arba susirgimą profesine liga mokama šio įstatymo 19 straipsnio 6 dalyje nustatyta tvarka.
+1. Jeigu Agentūra iš naujo nustato, kad nukentėjusysis, turėjęs teisę gauti netekto dalyvumo (darbingumo) vienkartinę kompensaciją, neteko 30 ir daugiau procentų dalyvumo, netekto dalyvumo periodinė kompensacija mokama šio įstatymo 20 straipsnyje nustatyta tvarka nuo netekto dalyvumo pasikeitimo dienos.
 
-4. Jeigu nukentėjusiojo, gavusio netekto darbingumo periodinę ir vienkartinę kompensacijas (ar vienkartinės kompensacijos skirtumą), netektas darbingumas, nepraėjus 24 mėnesiams nuo teisės į vienkartinę kompensaciją atsiradimo dienos, pakartotinai padidėja iki 30 ir daugiau procentų, iš apskaičiuotos netekto darbingumo periodinės kompensacijos sumos Nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo išmokų nuostatuose nustatyta tvarka išskaičiuojama išmokėtos netekto darbingumo vienkartinės kompensacijos (ar jos skirtumo) dalis už likusį iki 24 mėnesių laikotarpį.
+2. Jeigu Agentūra iš naujo nustato, kad nukentėjusysis, turėjęs teisę gauti netekto dalyvumo periodinę kompensaciją (iki 2023 m. gruodžio 31 d. – netekto darbingumo periodinę kompensaciją) (toliau kartu – netekto dalyvumo (darbingumo) kompensacija) (šio įstatymo 20 straipsnis), neteko mažiau kaip 30 procentų dalyvumo, jam išmokama netekto dalyvumo vienkartinė kompensacija (šio įstatymo 19 straipsnis), o netekto dalyvumo (darbingumo) periodinės kompensacijos mokėjimas nutraukiamas nuo netekto dalyvumo pasikeitimo dienos.
 
-5. Nukentėjusiajam dėl kelių įvykių Neįgalumo ir darbingumo nustatymo tarnyba nustato darbingumo netekimo procentą dėl kiekvieno įvykio.
+3. Jeigu nukentėjusiojo, gaunančio netekto dalyvumo (darbingumo) periodinę kompensaciją, netektas dalyvumas pakartotinai sumažėja iki šio įstatymo 19 straipsnyje nustatytų dydžių, netekto dalyvumo vienkartinė kompensacija už tą patį nelaimingą atsitikimą darbe, pakeliui į darbą ar iš darbo arba susirgimą profesine liga mokama šio įstatymo 19 straipsnio 6 dalyje nustatyta tvarka.
 
-22 straipsnis. Netekto darbingumo periodinės kompensacijos mokėjimo trukmė
+4. Jeigu nukentėjusiojo, gavusio netekto dalyvumo (darbingumo) periodinę ir netekto dalyvumo (darbingumo) vienkartinę kompensacijas (ar nurodytos vienkartinės kompensacijos skirtumą), netektas dalyvumas, nepraėjus 24 mėnesiams nuo teisės į netekto dalyvumo vienkartinę kompensaciją atsiradimo dienos, pakartotinai padidėja iki 30 ir daugiau procentų, iš apskaičiuotos netekto dalyvumo periodinės kompensacijos sumos Nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo išmokų nuostatuose nustatyta tvarka išskaičiuojama išmokėtos netekto dalyvumo (darbingumo) vienkartinės kompensacijos (ar jos skirtumo) dalis už likusį iki 24 mėnesių laikotarpį.
 
-Netekto darbingumo periodinė kompensacija mokama iki Neįgalumo ir darbingumo nustatymo tarnybos nustatyto darbingumo netekimo termino pabaigos.
+5. Nukentėjusiajam dėl kelių įvykių Agentūra nustato netekto dalyvumo procentą dėl kiekvieno įvykio.
+
+Straipsnio pakeitimai:
+[Nr. XIV-2363](../../pakeitimai/2023/XIV-2363.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25616
+
+22 straipsnis. Netekto dalyvumo periodinės kompensacijos mokėjimo trukmė
+
+Netekto dalyvumo periodinė kompensacija mokama iki Agentūros nustatyto netekto dalyvumo procentų (iki 2023 m. gruodžio 31 d. – Neįgalumo ir darbingumo nustatymo tarnybos prie Socialinės apsaugos ir darbo ministerijos nustatyto netekto darbingumo procentų) termino pabaigos.
+
+Straipsnio pakeitimai:
+[Nr. XIV-2363](../../pakeitimai/2023/XIV-2363.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25616
 
 23 straipsnis. Draudimo išmokos dydžio sumažinimas
 
-Valstybinio socialinio draudimo fondo valdybos teritorinis skyrius atitinkamai sumažina nukentėjusiajam išmoką dėl nelaimingo atsitikimo darbe, pakeliui į darbą ar iš darbo arba nustatytos profesinės ligos, jeigu Neįgalumo ir darbingumo nustatymo tarnyba iš naujo nustato, kad nukentėjusiojo netektas darbingumas sumažėjo. Jeigu darbingumo netekimas dėl draudžiamojo įvykio buvo nustatytas teismo sprendimu, draudimo išmoka šiame straipsnyje nustatytu atveju gali būti atitinkamai sumažinta tik teismo sprendimu.
+Valstybinio socialinio draudimo fondo valdybos teritorinis skyrius atitinkamai sumažina nukentėjusiajam išmoką dėl nelaimingo atsitikimo darbe, pakeliui į darbą ar iš darbo arba nustatytos profesinės ligos, jeigu Agentūra iš naujo nustato, kad nukentėjusiojo netekto dalyvumo procentai sumažėjo. Jeigu dalyvumo netekimas dėl draudžiamojo įvykio buvo nustatytas teismo sprendimu, draudimo išmoka šiame straipsnyje nustatytu atveju gali būti atitinkamai sumažinta tik teismo sprendimu.
 
 Straipsnio pakeitimai:
 [Nr. XIII-2890](../../pakeitimai/2020/XIII-2890.md), 2020-05-07, paskelbta TAR 2020-05-21, i. k. 2020-10791
+[Nr. XIV-2363](../../pakeitimai/2023/XIV-2363.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25616
 
 24 straipsnis. Draudimo išmokos dydžio padidinimas
 
-Valstybinio socialinio draudimo fondo valdybos teritorinis skyrius atitinkamai padidina išmokos dydį apdraustajam asmeniui, netekusiam darbingumo dėl nelaimingo atsitikimo darbe, pakeliui į darbą ar iš darbo, arba jeigu Neįgalumo ir darbingumo nustatymo tarnyba iš naujo nustato, kad apdraustojo asmens netektas darbingumas padidėjo.
+Valstybinio socialinio draudimo fondo valdybos teritorinis skyrius atitinkamai padidina išmokos dydį apdraustajam asmeniui, netekusiam dalyvumo dėl nelaimingo atsitikimo darbe, pakeliui į darbą ar iš darbo, arba jeigu Agentūra iš naujo nustato, kad apdraustojo asmens netekto dalyvumo procentai padidėjo.
+
+Straipsnio pakeitimai:
+[Nr. XIV-2363](../../pakeitimai/2023/XIV-2363.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25616
 
 25 straipsnis. Draudimo išmokų skyrimo ir mokėjimo terminai
 
 1. Ligos išmoka skiriama nuo laikinojo nedarbingumo nustatymo dienos, jeigu dėl jos kreipiamasi per 3 metus nuo laikinojo nedarbingumo pabaigos.
 
-2. Netekto darbingumo vienkartinė kompensacija skiriama, jeigu dėl jos kreipiamasi per 3 metus nuo tos dienos, kai Neįgalumo ir darbingumo nustatymo tarnyba nustato darbingumo netekimą.
+2. Netekto dalyvumo vienkartinė kompensacija skiriama, jeigu dėl jos kreipiamasi per 3 metus nuo tos dienos, kai Agentūra nustato dalyvumo netekimą.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2363](../../pakeitimai/2023/XIV-2363.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25616
 
-3. Netekto darbingumo periodinė kompensacija skiriama nuo Neįgalumo ir darbingumo nustatymo tarnybos darbingumo netekimo nustatymo dienos, jeigu dėl jos kreipiamasi per 3 metus nuo teisės į šią išmoką atsiradimo dienos. Jeigu apdraustasis asmuo dėl netekto darbingumo periodinės kompensacijos kreipiasi praėjus 3 metams, išmoka už praėjusį laiką jam mokama už 12 mėnesių, skaičiuojant atgal nuo kreipimosi dienos.
+3. Netekto dalyvumo periodinė kompensacija skiriama nuo Agentūros netekto dalyvumo procentų nustatymo dienos, jeigu dėl jos kreipiamasi per 3 metus nuo teisės į šią išmoką atsiradimo dienos. Jeigu apdraustasis asmuo dėl netekto dalyvumo periodinės kompensacijos skyrimo kreipiasi praėjus 3 metams, nurodyta kompensacija už praėjusį laiką jam mokama už 12 mėnesių, skaičiuojant atgal nuo kreipimosi dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2363](../../pakeitimai/2023/XIV-2363.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25616
+
+31. Netekto dalyvumo periodinės kompensacijos mokėjimas apdraustojo asmens prašymu Nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo išmokų nuostatuose nustatyta tvarka gali būti stabdomas, o sustabdytas – atnaujinamas, jeigu teisė gauti netekto dalyvumo periodinę kompensaciją jos gavėjui buvo išlikusi laikotarpiu, kuriuo jos mokėjimas buvo sustabdytas. Netekto dalyvumo periodinės kompensacijos mokėjimas atnaujinamas nuo apdraustojo asmens prašyme atnaujinti netekto dalyvumo periodinės kompensacijos mokėjimą nurodytos dienos, bet ne anksčiau negu nuo šios kompensacijos mokėjimo sustabdymo dienos, jeigu dėl netekto dalyvumo periodinės kompensacijos mokėjimo atnaujinimo kreipiamasi per 3 metus nuo šios kompensacijos mokėjimo sustabdymo dienos. Jeigu apdraustasis asmuo dėl netekto dalyvumo periodinės kompensacijos mokėjimo atnaujinimo kreipiasi praėjus 3 ir daugiau metų nuo šios kompensacijos mokėjimo sustabdymo dienos, jos mokėjimas atnaujinamas ir nurodyta kompensacija išmokama už praėjusį, bet ne ilgesnį kaip už 12 mėnesių, laikotarpį, skaičiuojant atgal nuo kreipimosi atnaujinti netekto dalyvumo periodinės kompensacijos mokėjimą dienos. Šioje dalyje nustatyta tvarka atnaujinus netekto dalyvumo periodinės kompensacijos mokėjimą, laikotarpiu, kai nurodytos kompensacijos gavėjui vadovaujantis Socialinio draudimo pensijų įstatymo 20 straipsniu asmeniui paskirta ir mokama išankstinė senatvės pensija, jam netekto dalyvumo periodinė kompensacija nėra skiriama ir mokama ir jos ar iki 2023 m. gruodžio 31 d. paskirtos netekto darbingumo periodinės kompensacijos mokėjimo terminas nepratęsiamas išankstinės pensijos gavimo laikotarpiu.
+TAR pastaba: 25 straipsnio 31 dalis taikoma ir asmenims, iki įstatymo Nr. XIV-2363 įsigaliojimo (2024-01-01) įgijusiems teisę į netekto darbingumo periodinę kompensaciją, kuri, įsigaliojus šiam įstatymui, nėra baigta mokėti.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2363](../../pakeitimai/2023/XIV-2363.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25616
 
 4. Apdraustajam asmeniui mirus, periodinė draudimo išmoka skiriama turinčiam teisę į ją asmeniui nuo teisės į draudimo išmoką atsiradimo dienos, jeigu dėl jos kreipiamasi per 3 metus nuo teisės į šią išmoką atsiradimo dienos. Jeigu, apdraustajam asmeniui mirus, turintis teisę į periodinę draudimo išmoką asmuo dėl jos kreipiasi praėjus 3 metams nuo teisės į šią išmoką atsiradimo dienos, išmoka už praėjusį laiką mokama už 12 mėnesių, skaičiuojant atgal nuo kreipimosi dienos, jeigu ši išmoka nebuvo paskirta nė vienam iš 26 straipsnio 1 dalyje nurodytų asmenų. Kai, apdraustajam asmeniui mirus, asmuo, turintis teisę į periodinę draudimo išmoką, kreipiasi dėl šios išmokos po to, kai ji buvo paskirta kitiems asmenims, turintiems teisę ją gauti, periodinė draudimo išmoka perskaičiuojama ir mokama visiems gavėjams nuo mėnesio, einančio po to mėnesio, kurį gautas paskutinis prašymas, pirmos dienos.
 
 5. Apdraustajam asmeniui mirus, vienkartinė draudimo išmoka skiriama asmeniui (asmenims), turinčiam (turintiems) teisę į šią išmoką, pagal jo (jų) prašymą (prašymus) dėl vienkartinės draudimo išmokos skyrimo, kuris (kurie) pateikiamas (pateikiami) ne vėliau kaip per 3 mėnesius nuo nelaimingo atsitikimo darbe, pakeliui į darbą ar iš darbo arba ūmios profesinės ligos pripažinimo draudžiamuoju įvykiu dienos. Tuo atveju, kai kreipiamasi dėl vienkartinės draudimo išmokos skyrimo po apdraustojo asmens mirties gimusiam (gimusiems) jo vaikui (vaikams), kuris (kurie) gimė po nelaimingo atsitikimo darbe, pakeliui į darbą ar iš darbo arba ūmios profesinės ligos pripažinimo draudžiamuoju įvykiu dienos, prašymas turi būti pateiktas ne vėliau kaip per 3 mėnesius nuo vaiko (vaikų) gimimo dienos.
 
-6. Netekto darbingumo periodinės kompensacijos ar periodinės draudimo išmokos apdraustajam asmeniui mirus mokėjimas stabdomas, kai kompensacijos ar išmokos gavėjas įsiteisėjusiu teismo sprendimu yra pripažintas nežinia kur esančiu arba gauti duomenys apie aplinkybes, sudarančias pagrindą nuspręsti, kad kompensacijos ar išmokos gavėjas prarado teisę gauti kompensaciją ar išmoką. Kompensacijos ar išmokos mokėjimas sustabdomas nuo mėnesio, einančio po to mėnesio, kurį atsirado šioje dalyje nurodytos aplinkybės, pirmos dienos. Išnykus šioje dalyje nustatytoms aplinkybėms, kompensacijos ar išmokos mokėjimas pratęsiamas nuo mokėjimo sustabdymo dienos, jeigu teisė gauti kompensaciją ar išmoką jos gavėjui buvo išlikusi. Jeigu paaiškėja, kad asmuo, kuriam kompensacijos ar išmokos mokėjimas buvo sustabdytas, yra miręs (paskelbtas mirusiu), jo įpėdiniams, kuriems paveldėjimo tvarka pereina mirusio (paskelbto mirusiu) asmens turtas, pateikusiems paveldėjimo teisės liudijimą, arba (ir) mirusį (paskelbtą mirusiu) kompensacijos gavėją pergyvenusiam sutuoktiniui, pateikusiam nuosavybės teisės į sutuoktinių bendro turto dalį liudijimą, išmokama mirusiam (paskelbtam mirusiu) asmeniui priklausiusi kompensacija ar išmoka nuo jos mokėjimo sustabdymo dienos iki jo mirties (paskelbimo mirusiu) dienos, bet ne daugiau kaip už 3 metus.
+6. Netekto dalyvumo periodinės kompensacijos ar periodinės draudimo išmokos apdraustajam asmeniui mirus mokėjimas stabdomas, kai netekto dalyvumo periodinės kompensacijos ar periodinės draudimo išmokos gavėjas įsiteisėjusiu teismo sprendimu yra pripažintas nežinia kur esančiu arba gauti duomenys apie aplinkybes, sudarančias pagrindą nuspręsti, kad netekto dalyvumo periodinės kompensacijos ar periodinės draudimo išmokos gavėjas prarado teisę gauti netekto dalyvumo kompensaciją ar periodinę draudimo išmoką. Netekto dalyvumo periodinės kompensacijos ar periodinės draudimo išmokos mokėjimas sustabdomas nuo mėnesio, einančio po to mėnesio, kurį atsirado šioje dalyje nurodytos aplinkybės, pirmos dienos. Išnykus šioje dalyje nustatytoms aplinkybėms, netekto dalyvumo periodinės kompensacijos ar periodinės draudimo išmokos mokėjimas atnaujinamas nuo mokėjimo sustabdymo dienos, jeigu teisė gauti netekto dalyvumo periodinę kompensaciją ar periodinę draudimo išmoką jos gavėjui buvo išlikusi. Jeigu paaiškėja, kad asmuo, kuriam netekto dalyvumo periodinės kompensacijos ar periodinės draudimo išmokos mokėjimas buvo sustabdytas, yra miręs (paskelbtas mirusiu), jo įpėdiniams, kuriems paveldėjimo tvarka pereina mirusio (paskelbto mirusiu) asmens turtas, pateikusiems paveldėjimo teisės liudijimą, arba (ir) mirusį (paskelbtą mirusiu) netekto dalyvumo periodinės kompensacijos gavėją pergyvenusiam sutuoktiniui, pateikusiam nuosavybės teisės į sutuoktinių bendro turto dalį liudijimą, išmokama mirusiam (paskelbtam mirusiu) asmeniui priklausiusi netekto dalyvumo periodinė kompensacija ar periodinė draudimo išmoka nuo jos mokėjimo sustabdymo dienos iki jo mirties (paskelbimo mirusiu) dienos, bet ne daugiau kaip už 3 metus.
 Papildyta straipsnio dalimi:
 [Nr. XIV-753](../../pakeitimai/2021/XIII-3027.md), 2021-12-14, paskelbta TAR 2021-12-22, i. k. 2021-26585
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2363](../../pakeitimai/2023/XIV-2363.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25616
 
 7. Periodinės draudimo išmokos apdraustajam asmeniui mirus mokėjimas stabdomas, jeigu asmuo neatitinka šio įstatymo 26 straipsnio 1 dalies 1 punkte nustatytų sąlygų. Išmokų mokėjimas atnaujinamas atsiradus šio įstatymo 26 straipsnio 1 dalies 1 punkte nurodytoms išmokų mokėjimo sąlygoms Nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo išmokų nuostatuose nustatytais terminais ir tvarka nuo teisės į šios išmokos mokėjimo atnaujinimą atsiradimo dienos.
 TAR pastaba. 25 straipsnio 7 dalyje nustatyti periodinės draudimo išmokos apdraustajam asmeniui mirus sustabdymas ir atnaujinimas taikomi ir tiems asmenims, kuriems šios išmokos buvo paskirtos, sustabdytos ar atnaujintos iki įstatymo Nr. XIV-753 įsigaliojimo (2022-01-01).
@@ -371,21 +406,25 @@ Papildyta straipsnio dalimi:
 
 26 straipsnis. Periodinė draudimo išmoka apdraustajam asmeniui mirus
 
-1. Jeigu apdraustasis asmuo dėl nelaimingo atsitikimo darbe, pakeliui į darbą ar iš darbo arba ūmios profesinės ligos, pripažintų draudžiamaisiais įvykiais, miršta, teisę į periodinę draudimo išmoką turi nedarbingi asmenys, kurie buvo mirusiojo išlaikomi arba jo mirties dieną turėjo teisę gauti jo išlaikymą, taip pat mirusiojo vaikas (vaikai), gimęs (gimę) praėjus ne daugiau kaip 300 dienų po jo mirties. Periodinę draudimo išmoką taip pat turi teisę gauti mirusiojo vaikai (įvaikiai), kurie buvo mirusiojo išlaikomi arba po jo mirties dienos įgijo teisę į jo išlaikymą. Išmoka mokama:
+1. Jeigu apdraustasis asmuo dėl nelaimingo atsitikimo darbe, pakeliui į darbą ar iš darbo arba ūmios profesinės ligos, pripažintų draudžiamaisiais įvykiais, miršta, teisę į periodinę draudimo išmoką turi asmenys, kurie buvo mirusiojo išlaikomi arba jo mirties dieną turėjo teisę gauti jo išlaikymą, taip pat mirusiojo vaikas (vaikai), gimęs (gimę) po jo mirties. Periodinę draudimo išmoką taip pat turi teisę gauti mirusiojo vaikai (įvaikiai), kurie buvo mirusiojo išlaikomi arba po jo mirties dienos įgijo teisę į jo išlaikymą. Išmoka mokama:
 
-1) vaikams (įvaikiams) – kol jiems sukaks 18 metų, taip pat nustatyta tvarka įregistruotose švietimo įstaigose pagal bendrojo ugdymo programą ar formaliojo profesinio mokymo programą besimokantiems mokiniams ir pagal nuolatinės formos studijų programą studijuojantiems studentams – iki mokymosi ar studijų pagal šias programas baigimo, bet ne ilgiau kaip iki jiems sukaks 24 metai;
+1) vaikams (įvaikiams) – kol jiems sukaks 18 metų, taip pat pagal bendrojo ugdymo programą ar formaliojo profesinio mokymo programą besimokantiems mokiniams ir pagal nuolatinės formos studijų programą studijuojantiems studentams – iki mokymosi ar studijų pagal šias programas baigimo, bet ne ilgiau kaip iki jiems sukaks 24 metai;
 
-2) mirusiojo sutuoktiniui ar tėvui (motinai), įtėviui (įmotei), nepaisant amžiaus ir darbingumo, jeigu jis (ji) nedirba ir prižiūri mirusiojo vaikus (įvaikius), vaikaičius, brolius ar seseris, kol šiems sukaks 8 metai;
+2) mirusiojo sutuoktiniui ar tėvui (motinai), įtėviui (įmotei), nepaisant amžiaus ir dalyvumo, jeigu jis (ji) nedirba ir prižiūri mirusiojo vaikus (įvaikius), vaikaičius, brolius ar seseris, kol šiems sukaks 8 metai;
 
-3) mirusiojo sutuoktiniui, sukakusiam Socialinio draudimo pensijų įstatymo nustatytą senatvės pensijos amžių, – iki gyvos galvos;.
-Straipsnio punkto pakeitimai:
-[Nr. XIII-1339](../../pakeitimai/2018/XIII-948.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11434
+3) mirusiojo sutuoktiniui, sukakusiam Socialinio draudimo pensijų įstatymo nustatytą socialinio draudimo senatvės pensijos amžių (toliau – senatvės pensijos amžius), – iki gyvos galvos;
 
-4) mirusiojo sutuoktiniui, kuris pripažintas nedarbingu ar iš dalies darbingu (iki 2005 m. liepos 1 d. – invalidu), ir mirusiojo vaikams (įvaikiams), vyresniems kaip 18 metų, jeigu jie pripažinti neįgaliaisiais (iki 2005 m. liepos 1 d. – invalidais) iki 18 metų, – kol jie yra nedarbingi ar iš dalies darbingi (invalidai);
+4) mirusiojo sutuoktiniui, kuris pripažintas asmeniu su negalia (iki 2023 m. gruodžio 31 d. – nedarbingu ar iš dalies darbingu, iki 2005 m. liepos 1 d. – invalidu), ir mirusiojo vaikams (įvaikiams), vyresniems kaip 18 metų, jeigu jie pripažinti asmenimis su negalia (iki 2023 m. gruodžio 31 d. – neįgaliaisiais, iki 2005 m. liepos 1 d. – invalidais) iki pilnametystės – laikotarpiu, kuriuo jiems nustatyta negalia;
 
-5) kitiems pripažintiems nedarbingais ar iš dalies darbingais (iki 2005 m. liepos 1 d. – invalidais) arba sukakusiems senatvės pensijos amžių asmenims, kurie buvo mirusiojo išlaikomi arba jo mirties dieną turėjo gauti jo išlaikymą. Šių asmenų išlaikymo ar teisių į išlaikymą faktas nustatomas teismo sprendimu, o jų nedarbingumo faktas nustatomas Neįgalumo ir darbingumo nustatymo tarnybos arba teismo sprendimu.
+5) kitiems asmenims su negalia (iki 2023 m. gruodžio 31 d. pripažintiems nedarbingais ar iš dalies darbingais, iki 2005 m. liepos 1 d. – invalidais) arba sukakusiems senatvės pensijos amžių asmenims, kurie buvo mirusiojo išlaikomi arba jo mirties dieną turėjo gauti jo išlaikymą. Šių asmenų išlaikymo ar teisių į išlaikymą faktas nustatomas teismo sprendimu, o jų dalyvumo faktas nustatomas Agentūros arba teismo sprendimu. Asmenims su negalia ši išmoka mokama laikotarpiu, kuriuo jiems nustatyta negalia.
+TAR pastaba: 26 straipsnio 1 dalis taikoma ir asmenims, nurodytiems Nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatymo 26 straipsnio 1 dalies 5 punkte, kurie teisę į periodinę draudimo išmoką įgijo iki įstatymo Nr. XIV-2363 įsigaliojimo (2024-01-01).
 
-2. Šio straipsnio 1 dalyje nurodytiems asmenims kas mėnesį mokama periodinė draudimo išmoka, lygi periodinei netekto darbingumo kompensacijai (šio įstatymo 20 straipsnis), padalytai iš vienetu padidinto šio straipsnio 1 dalyje nustatytų asmenų skaičiaus.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2363](../../pakeitimai/2023/XIV-2363.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25616
+
+2. Šio straipsnio 1 dalyje nurodytiems asmenims kas mėnesį mokama periodinė draudimo išmoka, lygi periodinei netekto dalyvumo kompensacijai (šio įstatymo 20 straipsnis), padalytai iš vienetu padidinto šio straipsnio 1 dalyje nustatytų asmenų skaičiaus.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2363](../../pakeitimai/2023/XIV-2363.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25616
 
 3. Šiame straipsnyje nurodyta išmoka mokama neatsižvelgiant į jos gavėjų kitas gaunamas pajamas, išskyrus atvejus, kai dėl to paties draudžiamojo įvykio išmokos gavėjui yra mokama socialinio draudimo našlių ar socialinio draudimo našlaičių pensija:
 
@@ -408,7 +447,9 @@ Straipsnio dalies pakeitimai:
 [Nr. XIII-827](../../pakeitimai/2017/XIII-827.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20025
 [Nr. XIII-1339](../../pakeitimai/2018/XIII-948.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11434
 
-2. Mirusiojo šeimos nariais laikomi jo sutuoktinis, nepilnamečiai vaikai (įvaikiai), iki jiems sukaks 18 metų, taip pat nustatyta tvarka įregistruotose švietimo įstaigose pagal bendrojo ugdymo programą ar formaliojo profesinio mokymo programą besimokantys mokiniai ir pagal nuolatinės formos studijų programą studijuojantys studentai – iki mokymosi ar studijų pagal šias programas baigimo, bet ne ilgiau kaip iki jiems sukaks 24 metai, mirusiojo vaikai (įvaikiai), vyresni kaip 18 metų, jeigu jie pripažinti neįgaliaisiais (iki 2005 m. liepos 1 d. – invalidais) iki 18 metų, mirusiojo vaikai, gimę po jo mirties, tėvas (įtėvis) ir motina (įmotė).
+2. Mirusiojo šeimos nariais laikomi jo sutuoktinis, nepilnamečiai vaikai (įvaikiai), iki jiems sukaks 18 metų, taip pat pagal bendrojo ugdymo programą ar formaliojo profesinio mokymo programą besimokantys mokiniai ir pagal nuolatinės formos studijų programą studijuojantys studentai – iki mokymosi ar studijų pagal šias programas baigimo, bet ne ilgiau kaip iki jiems sukaks 24 metai, mirusiojo vaikai (įvaikiai), vyresni kaip 18 metų, jeigu jie pripažinti asmenimis su negalia (iki 2023 m. gruodžio 31 d. – neįgaliaisiais, iki 2005 m. liepos 1 d. – invalidais) iki pilnametystės – laikotarpiu, kuriuo jiems nustatyta negalia, mirusiojo vaikas (vaikai), gimęs (gimę) po jo mirties, tėvas (įtėvis) ir motina (įmotė).
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2363](../../pakeitimai/2023/XIV-2363.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25616
 
 III SKYRIUS
 NELAIMINGŲ ATSITIKIMŲ DARBE SOCIALINIO DRAUDIMO LĖŠOS
@@ -721,3 +762,8 @@ Lietuvos Respublikos nelaimingų atsitikimų darbe ir profesinių ligų socialin
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1969](../../pakeitimai/2023/XIV-1969.md), 2023-05-23, paskelbta TAR 2023-05-30, i. k. 2023-10362
 Lietuvos Respublikos nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatymo Nr. VIII-1509 3 ir 29 straipsnių pakeitimo įstatymas
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2363](../../pakeitimai/2023/XIV-2363.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25616
+Lietuvos Respublikos nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatymo Nr. VIII-1509 3, 6, 11, 14, 15, 19, 20, 21, 22, 23, 24, 25, 26 ir 27 straipsnių pakeitimo įstatymas
