@@ -501,7 +501,9 @@ Straipsnio punkto pakeitimai:
 
 19) sprendimų dėl disponavimo savivaldybei nuosavybės teise priklausančiu turtu priėmimas, šio turto valdymo, naudojimo ir disponavimo juo tvarkos taisyklių nustatymas, išskyrus atvejus, kai tvarka yra nustatyta įstatymuose ar jų pagrindu priimtuose kituose teisės aktuose;
 
-20) sprendimų dėl savivaldybei priskirtos valstybinės žemės ir kito valstybės turto valdymo, naudojimo ir disponavimo juo patikėjimo teise priėmimas;
+20) sprendimų dėl savivaldybei patikėjimo teise perduotos valstybinės žemės valdymo, naudojimo ir disponavimo ja, išskyrus šio įstatymo 27 straipsnio 2 dalies 29 punkte nurodytus sutikimus ir sprendimus, ir sprendimų dėl sutikimo perimti kitą valstybės turtą savivaldybės nuosavybėn priėmimas;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2332](../../pakeitimai/2023/XIV-2006.md), 2023-12-14, paskelbta TAR 2023-12-22, i. k. 2023-25086
 
 21) sprendimų dėl savivaldybės prisiimamų įsipareigojimų pagal paskolų, finansinės nuomos (lizingo), kitų įsipareigojamųjų skolos dokumentų sutartis ir garantijų teikimo už savivaldybės valdomų įmonių prisiimamus įsipareigojimus pagal paskolų, finansinės nuomos (lizingo) ir kitų įsipareigojamųjų skolos dokumentų sutartis priėmimas, laikantis Lietuvos Respublikos fiskalinės sutarties įgyvendinimo konstituciniame įstatyme numatytų ir Lietuvos Respublikos tam tikrų metų valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatyme nustatytų limitų ir gavus savivaldybės kontrolės ir audito tarnybos išvadą;
 Straipsnio punkto pakeitimai:
@@ -557,7 +559,9 @@ Straipsnio punkto pakeitimai:
 
 7) savivaldybės ir vietovės lygmens specialiojo teritorijų planavimo dokumentų tvirtinimas, išskyrus įstatymų nustatytus atvejus;
 
-8) sprendimų dėl žemės sklypų pagrindinės žemės naudojimo paskirties ir (ar) būdo keitimo priėmimas.
+8) Neteko galios nuo 2024-01-02
+Straipsnio punkto naikinimas:
+[Nr. XIV-2332](../../pakeitimai/2023/XIV-2006.md), 2023-12-14, paskelbta TAR 2023-12-22, i. k. 2023-25086
 
 4. Jeigu teisės aktuose yra nustatyta papildomų įgaliojimų savivaldybei, sprendimų dėl tokių įgaliojimų vykdymo priėmimo iniciatyva, neperžengiant nustatytų įgaliojimų, priklauso savivaldybės tarybai.
 
@@ -910,7 +914,19 @@ Straipsnio punkto pakeitimai:
 
 27) organizuoja savivaldybės tarybos narių, valstybės tarnautojų ir darbuotojų, dirbančių pagal darbo sutartis, kvalifikacijos tobulinimą;
 
+28) priima sprendimus dėl žemės sklypų pagrindinės žemės naudojimo paskirties ir (ar) būdo keitimo;
+Papildyta straipsnio punktu:
+[Nr. XIV-2332](../../pakeitimai/2023/XIV-2006.md), 2023-12-14, paskelbta TAR 2023-12-22, i. k. 2023-25086
+
+29) išduoda sutikimus dėl savivaldybės patikėjimo teise valdomos valstybinės žemės naudojimo, susijusius su statytojo teisės įgyvendinimu, susisiekimo komunikacijų, inžinerinių tinklų tiesimu, veikla vandens telkiniuose ir žemės gelmių tyrimu, ir priima sprendimus dėl sandoriu nustatomų servitutų patikėjimo teise valdomuose valstybinės žemės sklypuose nustatymo.
+Papildyta straipsnio punktu:
+[Nr. XIV-2332](../../pakeitimai/2023/XIV-2006.md), 2023-12-14, paskelbta TAR 2023-12-22, i. k. 2023-25086
+
 3. Meras turi nuolat bendrauti su savivaldybės nuolatiniais gyventojais. Meras reglamento nustatyta tvarka atsiskaito savivaldybės bendruomenei už savo veiklą. Ši informacija apie mero veiklos rezultatus įtraukiama į šio įstatymo 62 straipsnyje nurodytą savivaldybės metinių ataskaitų rinkinį.
+
+4. Šio straipsnio 2 dalies 12, 13, 28 ir 29 punktuose nustatytas funkcijas meras, merą pavaduojantis vicemeras arba laikinai mero pareigas einantis savivaldybės tarybos narys turi teisę įgalioti atlikti savivaldybės administracijos direktorių.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2332](../../pakeitimai/2023/XIV-2006.md), 2023-12-14, paskelbta TAR 2023-12-22, i. k. 2023-25086
 
 28 straipsnis. Savivaldybės tarybos priimto teisės akto grąžinimas pakartotinai svarstyti, jo svarstymas ir priėmimas
 
@@ -948,7 +964,9 @@ Straipsnio dalies pakeitimai:
 
 2) mero įgaliojimai sustabdyti teismo nutartimi.
 
-2. Merą pavaduojantis vicemeras vykdo visus mero įgaliojimus, išskyrus nustatytuosius šio įstatymo 27 straipsnio 2 dalies 4, 5, 7, 12, 13, 15, 19, 20 ir 21 punktuose. Vicemerui pavaduojant merą, šio įstatymo 27 straipsnio 2 dalies 12, 13 ir 15 punktuose nustatytus mero įgaliojimus vykdo savivaldybės taryba, o šio įstatymo 27 straipsnio 2 dalies 4, 5 ir 7 punktuose nustatytus mero įgaliojimus – laikinai savivaldybės tarybos paskirtas tarybos narys.
+2. Merą pavaduojantis vicemeras vykdo visus mero įgaliojimus, išskyrus nustatytuosius šio įstatymo 27 straipsnio 2 dalies 4, 5, 7, 15, 19, 20 ir 21 punktuose. Vicemerui pavaduojant merą, šio įstatymo 27 straipsnio 2 dalies 15 punkte nustatytus mero įgaliojimus vykdo savivaldybės taryba, o šio įstatymo 27 straipsnio 2 dalies 4, 5 ir 7 punktuose nustatytus mero įgaliojimus – laikinai savivaldybės tarybos paskirtas tarybos narys.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2332](../../pakeitimai/2023/XIV-2006.md), 2023-12-14, paskelbta TAR 2023-12-22, i. k. 2023-25086
 
 3. Mero pareigas laikinai eina savivaldybės tarybos posėdyje dalyvaujančių tarybos narių balsų dauguma paskirtas tarybos narys, kai:
 
@@ -956,7 +974,9 @@ Straipsnio dalies pakeitimai:
 
 2) išrinktas neprisiekęs meras netenka mandato ar mero rinkimų rezultatai pripažįstami negaliojančiais.
 
-4. Mero pareigas laikinai einantis savivaldybės tarybos paskirtas tarybos narys vykdo visus mero įgaliojimus, išskyrus nustatytuosius šio įstatymo 27 straipsnio 2 dalies 12, 13, 15, 20 ir 21 punktuose. Šiuo atveju mero įgaliojimus, nustatytus šio įstatymo 27 straipsnio 2 dalies 12, 13 ir 15 punktuose, vykdo savivaldybės taryba.
+4. Mero pareigas laikinai einantis savivaldybės tarybos paskirtas tarybos narys vykdo visus mero įgaliojimus, išskyrus nustatytuosius šio įstatymo 27 straipsnio 2 dalies 15, 20 ir 21 punktuose. Šiuo atveju mero įgaliojimus, nustatytus šio įstatymo 27 straipsnio 2 dalies 15 punkte, vykdo savivaldybės taryba.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2332](../../pakeitimai/2023/XIV-2006.md), 2023-12-14, paskelbta TAR 2023-12-22, i. k. 2023-25086
 
 5. Savivaldybės tarybos nariui laikinai einant mero pareigas jo kaip savivaldybės tarybos nario teisės ir pareigos laikinai sustabdomos.
 
@@ -1039,7 +1059,9 @@ Straipsnio punkto pakeitimai:
 
 9) karo komendanto prašymu teikia jam dokumentus ir informaciją, būtiną pasirengti Lietuvos Respublikos karo padėties įstatyme nustatytoms karo komendanto funkcijoms atlikti ir jas atliekant;
 
-10) kaip įstaigos vadovas, atlieka kitus tiesioginius mero pavedimus.
+10) kaip įstaigos vadovas, pats vykdo mero suteiktus įgaliojimus ir atlieka kitus tiesioginius mero pavedimus arba įstatymų nustatytais atvejais paveda tai atlikti kitiems savivaldybės administracijos valstybės tarnautojams.
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2332](../../pakeitimai/2023/XIV-2006.md), 2023-12-14, paskelbta TAR 2023-12-22, i. k. 2023-25086
 
 7. Kai savivaldybės teritorijoje įvedamas tiesioginis valdymas, savivaldybės administracijos direktoriaus įgaliojimų klausimas sprendžiamas Tiesioginio valdymo savivaldybės teritorijoje įstatymo nustatyta tvarka.
 
