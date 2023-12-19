@@ -645,9 +645,10 @@ Straipsnio pakeitimai:
 
 1. Draudžiama laidoti kapinėse, jei dėl tolesnio laidojimo jose galėtų kilti pavojus visuomenės sveikatai.
 
-2. Sprendimą dėl draudimo laidoti kapinių dalyje arba visoje jų teritorijoje priima savivaldybės, kurios teritorijoje yra kapinės, administracijos direktorius, vadovaudamasis Nacionalinio visuomenės sveikatos centro siūlymu.
+2. Sprendimą dėl draudimo laidoti kapinių dalyje arba visoje jų teritorijoje priima savivaldybės, kurios teritorijoje yra kapinės, meras, vadovaudamasis Nacionalinio visuomenės sveikatos centro siūlymu.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1711](../../pakeitimai/2015/XII-1711.md), 2015-05-14, paskelbta TAR 2015-05-26, i. k. 2015-08051
+[Nr. XIV-2418](../../pakeitimai/2023/XIV-2418.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25639
 
 Straipsnio pakeitimai:
 [Nr. XI-1762](../../pakeitimai/2011/XI-1762.md), 2011-12-01, Žin., 2011, Nr. 153-7199 (2011-12-15)
@@ -876,3 +877,8 @@ Lietuvos Respublikos žmonių palaikų laidojimo įstatymo Nr. X-1404 15 straips
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1086](../../pakeitimai/2022/XIV-1086.md), 2022-05-12, paskelbta TAR 2022-05-27, i. k. 2022-11322
 Lietuvos Respublikos žmonių palaikų laidojimo įstatymo Nr. X-1404 2, 3, 5, 6, 11, 11-1, 13, 17, 21, 25, 27 ir 33 straipsnių pakeitimo įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2418](../../pakeitimai/2023/XIV-2418.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25639
+Lietuvos Respublikos žmonių palaikų laidojimo įstatymo Nr. X-1404 28 straipsnio pakeitimo įstatymas
