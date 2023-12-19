@@ -1158,9 +1158,10 @@ Pakeistas straipsnio pavadinimas:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-295](../../pakeitimai/2021/XIV-295.md), 2021-05-13, paskelbta TAR 2021-05-27, i. k. 2021-11763
 
-2. Lietuvos Respublikoje juridiniams asmenims ir užsienio juridinių asmenų filialams, gaminantiems tabako gaminius ir (ar) su jais susijusius gaminius arba kurių pagrindinė veikla yra prekyba tabako gaminiais ir (ar) su jais susijusiais gaminiais, draudžiama bet kokia forma ir bet kokiomis priemonėmis remti visus renginius, veiklas, asmenis ir visuomenės informavimo priemones.
+2. Lietuvos Respublikoje juridiniams asmenims ir užsienio juridinių asmenų filialams, kurie gamina tabako gaminius ir (ar) su jais susijusius gaminius arba kurių pagrindinė veikla yra prekyba tabako gaminiais ir (ar) su jais susijusiais gaminiais, draudžiama bet kokia forma ir bet kokiomis priemonėmis remti visus renginius, veiklas, asmenis ir visuomenės informavimo priemones. Šioje dalyje nurodytiems subjektams leidžiama teikti valstybės institucijoms ir įstaigoms paramą, skirtą kovai su tabako gaminių ir (ar) su jais susijusių gaminių kontrabanda ir nelegalia prekyba, vadovaujantis Lietuvos Respublikos labdaros ir paramos įstatymu.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-69](../../pakeitimai/2016/XIII-69.md), 2016-12-08, paskelbta TAR 2016-12-14, i. k. 2016-28885
+[Nr. XIV-2403](../../pakeitimai/2023/XIV-1620.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25915
 
 Straipsnio pakeitimai:
 [Nr. X-390](../../pakeitimai/2005/X-390.md), 2005-11-15, Žin., 2005, Nr. 142-5105 (2005-12-03)
@@ -1823,3 +1824,18 @@ Lietuvos Respublikos tabako, tabako gaminių ir su jais susijusių gaminių kont
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2083](../../pakeitimai/2023/XIV-2083.md), 2023-06-22, paskelbta TAR 2023-07-05, i. k. 2023-13985
 Lietuvos Respublikos tabako, tabako gaminių ir su jais susijusių gaminių kontrolės įstatymo Nr. I-1143 2, 4-1, 8-4, 8-5, 9-11 straipsnių ir 2 priedo pakeitimo įstatymas
+
+27.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2144](../../pakeitimai/2023/XIV-1620.md), 2023-06-29, paskelbta TAR 2023-07-05, i. k. 2023-14040
+Lietuvos Respublikos tabako, tabako gaminių ir su jais susijusių gaminių kontrolės įstatymo Nr. I-1143 19-1 straipsnio pakeitimo įstatymas
+
+28.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1620](../../pakeitimai/2023/XIV-1620.md), 2022-11-24, paskelbta TAR 2022-12-08, i. k. 2022-25044
+Lietuvos Respublikos tabako, tabako gaminių ir su jais susijusių gaminių kontrolės įstatymo Nr. I-1143 2, 17, 26 straipsnių pakeitimo ir Įstatymo papildymo 15-1 straipsniu įstatymas
+
+29.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2403](../../pakeitimai/2023/XIV-1620.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25915
+Lietuvos Respublikos tabako, tabako gaminių ir su jais susijusių gaminių kontrolės įstatymo Nr. I-1143 18 straipsnio pakeitimo įstatymas
