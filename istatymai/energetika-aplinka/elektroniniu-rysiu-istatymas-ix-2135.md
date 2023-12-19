@@ -2204,6 +2204,10 @@ Viešųjų elektroninių ryšių paslaugų teikėjai privalo užtikrinti, kad ab
 
 8. Saugojimo laikotarpiui, nurodytam šio straipsnio 3, 4, 5 dalyse ir šio įstatymo 96 straipsnio 3 dalyje, pasibaigus, sukaupti duomenys turi būti sunaikinti.
 
+81. Siekiant užtikrinti viešųjų elektroninių ryšių paslaugų gavėjų teisių ir teisėtų interesų apsaugą ir užkardyti nusikalstamas veikas, daromas naudojant apsimestines trumpąsias žinutes (SMS) (toliau – trumposios žinutės), viešųjų elektroninių ryšių tinklų ir (arba) viešųjų elektroninių ryšių paslaugų teikėjai privalo įgyvendinti tinkamas technines ir (ar) organizacines priemones tokioms trumposioms žinutėms atpažinti, žymėti ir (ar) stabdyti. Apsimestinių trumpųjų žinučių identifikavimo tvarką nustato Ryšių reguliavimo tarnyba. Šioje dalyje nurodytais tikslais viešųjų elektroninių ryšių tinklų ir (arba) viešųjų elektroninių ryšių paslaugų teikėjai kaip vieną iš priemonių turi teisę taikyti automatinį trumpųjų žinučių filtravimą.pas
+Papildyta straipsnio dalimi:
+[Nr. XIV-2386](../../pakeitimai/2023/XIV-1586.md), 2023-12-19, paskelbta TAR 2023-12-23, i. k. 2023-25336
+
 79 straipsnis. Abonento teisė susipažinti su viešųjų elektroninių ryšių tinklų ir (arba) viešųjų elektroninių ryšių paslaugų teikėjų tvarkomais abonento duomenimis ir kontroliuoti šių duomenų tvarkymą
 
 1. Prieš įtraukiant abonentų duomenis į spausdintus ar elektroninius viešai prieinamus abonentų sąrašus arba abonentų sąrašus, prieinamus per informacijos tarnybas, abonentai turi būti nemokamai informuojami, kokiems tikslams rengiami abonentų sąrašai, į kuriuos numatoma įtraukti jų duomenis, taip pat jiems turi būti pranešama apie tolesnes šių duomenų naudojimo galimybes, pagrįstas elektroninių abonentų sąrašų paieškos funkcijomis.
