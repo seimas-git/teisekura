@@ -1048,6 +1048,13 @@ BAIGIAMOSIOS NUOSTATOS
 
 2. Šio straipsnio 1 dalyje nurodytas privalomojo nurodymo pateikimo vykdyti terminas sustabdomas, iki teisme bus išnagrinėta byla dėl privalomojo nurodymo teisėtumo arba privalomojo nurodymo įvykdymo termino pratęsimo.
 
+341 straipsnis. Inspekcijos pareigūnų profesinės civilinės atsakomybės draudimas
+
+Inspekcijos pareigūnų profesinė civilinė atsakomybė už žalą, padarytą atliekant tarnybines funkcijas fiziniams ir (ar) juridiniams asmenims, draudžiama civilinės atsakomybės draudimu iš Inspekcijai skirtų asignavimų.
+
+Papildyta straipsniu:
+[Nr. XIV-2414](../../pakeitimai/2023/XIV-2414.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25635
+
 35 straipsnis. Atsakomybė už šio įstatymo pažeidimus
 
 1. Juridiniai ir fiziniai asmenys, pažeidę šio įstatymo reikalavimus, atsako Lietuvos Respublikos įstatymų nustatyta tvarka.
