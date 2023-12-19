@@ -157,6 +157,10 @@ Straipsnio dalies pakeitimai:
 
 47. Magistralinio dujotiekio vietovės klasės vienetas (toliau – vietovės klasės vienetas) – bet kuri išilgai magistralinio dujotiekio vamzdyno besitęsiančios teritorijos atkarpa, esanti po 200 metrų į abi puses nuo magistralinio dujotiekio vamzdyno ašies ir besitęsianti 1 600 metrų išilgai magistralinio dujotiekio vamzdyno.
 
+471. Mažo ar vidutinio slėgio dujotiekio gyvavimo ciklas – visuma procesų, sudarančių mažo ar vidutinio slėgio dujotiekio raidos ciklą (planavimas, projektavimas, įrengimas, naudojimas ir išmontavimas) per šio dujotiekio gyvavimo laiką.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2421](../../pakeitimai/2024/XIV-2421.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25642
+
 48. Mažo ir (ar) vidutinio slėgio dujotiekių įrengimo projektas – visuma teisės aktų nustatytų dokumentų, kuriuose pateikiami mažo ir (ar) vidutinio slėgio dujotiekių ir jų įrengimo sprendiniai.
 
 49. Mažo ir (ar) vidutinio slėgio dujotiekių įrengimo rangovas – Lietuvos Respublikos ar kitos valstybės narės fizinis asmuo arba juridinis asmuo, kita organizacija ar jų padalinys, turintys šiame įstatyme nustatytą teisę įrengti mažo ir (ar) vidutinio slėgio dujotiekius.
@@ -574,12 +578,16 @@ Straipsnio pakeitimai:
 
 131 straipsnis. Mažo ir (ar) vidutinio slėgio dujotiekių projektavimas ir įrengimas
 
-1. Gamtinių dujų sistema, išskyrus šio straipsnio 2 dalyje nurodytus objektus, statoma Lietuvos Respublikos statybos įstatymo ir jo įgyvendinamųjų teisės aktų nustatyta tvarka. Šio straipsnio 2 dalyje nurodyti objektai projektuojami, įrengiami bei informacija apie įrengtus objektus (techniniai bei buvimo vietos duomenys) skelbiama viešai Lietuvos Respublikos energetikos ministerijos (toliau – Energetikos ministerija) nustatyta tvarka.
+1. Gamtinių dujų sistema, išskyrus šio straipsnio 2 dalyje nurodytus objektus, statoma Statybos įstatyme ir jo įgyvendinamuosiuose teisės aktuose nustatyta tvarka. Šio straipsnio 2 dalyje nurodyti objektai projektuojami, įrengiami ir informacija apie įrengtus objektus (techniniai ir buvimo vietos duomenys) skelbiama viešai Lietuvos Respublikos energetikos ministerijos nustatyta tvarka.
 
 2. Mažo ir vidutinio slėgio dujotiekiai laikomi kilnojamaisiais daiktais.
 
-Papildyta straipsniu:
-[Nr. XIII-267](../../pakeitimai/2016/XII-2782.md), 2017-03-30, paskelbta TAR 2017-04-07, i. k. 2017-05921
+3. Vyriausybės ar jos įgaliotos institucijos nustatytais atvejais gamtinių dujų sistemos duomenys, taip pat mažo ir vidutinio slėgio dujotiekių gyvavimo ciklą apibūdinantys duomenys kuriami, tvarkomi, valdomi ir viešinami skaitmenine forma.
+
+4. Vyriausybė ar jos įgaliota institucija nustato gamtinių dujų sistemos duomenų, mažo ir vidutinio slėgio dujotiekių gyvavimo ciklą apibūdinančių duomenų kūrimo, tvarkymo, valdymo, viešinimo, duomenų struktūros reikalavimus. Nustatydama šiuos reikalavimus, Vyriausybė ar jos įgaliota institucija nurodo atvejus ir nustato tvarką, kada skaitmeniniai duomenys kuriami, tvarkomi, valdomi taikant statinio informacinį modeliavimą ir Nacionalinį statybos informacijos klasifikatorių, kaip jie apibrėžiami Statybos įstatyme.
+
+Straipsnio pakeitimai:
+[Nr. XIV-2421](../../pakeitimai/2024/XIV-2421.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25642
 
 132 straipsnis. Teisė būti mažo ir (ar) vidutinio slėgio dujotiekių projektuotoju. Projektuotojo teisės ir pareigos
 
