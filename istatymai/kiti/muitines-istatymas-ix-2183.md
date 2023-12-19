@@ -256,7 +256,9 @@ Straipsnio punkto numeracijos pakeitimas:
 
 1. Teritorinė muitinė – suderinus su finansų ministru Muitinės departamento generalinio direktoriaus įsteigta ir jam atskaitinga muitinės įstaiga, įgyvendinanti muitinės įgyvendinamus teisės aktus Muitinės departamento nustatytoje veiklos zonoje ir atliekanti Muitinės departamento jai pavestas muitinės funkcijas. Teritorinė muitinė yra biudžetinė įstaiga.
 
-2. Specialioji muitinės įstaiga – suderinus su finansų ministru Muitinės departamento generalinio direktoriaus įsteigta ir jam atskaitinga muitinės įstaiga, atliekanti specialias muitinės įgyvendinamų teisės aktų ir (ar) Muitinės departamento jai pavestas muitinės funkcijas. Specialioji muitinės įstaiga yra biudžetinė įstaiga.
+2. Specialioji muitinės įstaiga – suderinus su finansų ministru Muitinės departamento generalinio direktoriaus įsteigta ir jam atskaitinga muitinės įstaiga, atliekanti specialias muitinės įgyvendinamų teisės aktų ir (ar) Muitinės departamento jai pavestas muitinės funkcijas, pretendentų mokytis muitinės pareigūnų profesinio mokymo įstaigoje atranką ir organizuojanti jų profesinį mokymą. Specialioji muitinės įstaiga yra biudžetinė įstaiga.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2407](../../pakeitimai/2023/XIV-2407.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25920
 
 3. Teritorinei muitinei ir specialiajai muitinės įstaigai vadovauja jos direktorius. Juos skiria ir atleidžia Muitinės departamento generalinis direktorius.
 
@@ -955,3 +957,8 @@ Lietuvos Respublikos muitinės įstatymo Nr. IX-2183 papildymo 56-1 straipsniu �
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3347](../../pakeitimai/2020/XIII-3347.md), 2020-11-05, paskelbta TAR 2020-11-13, i. k. 2020-23934
 Lietuvos Respublikos muitinės įstatymo Nr. IX-2183 24 straipsnio pakeitimo įstatymas
+
+14.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2407](../../pakeitimai/2023/XIV-2407.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25920
+Lietuvos Respublikos muitinės įstatymo Nr. IX-2183 16 straipsnio pakeitimo įstatymas
