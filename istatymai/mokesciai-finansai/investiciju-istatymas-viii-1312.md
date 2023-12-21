@@ -115,12 +115,12 @@ Papildyta straipsnio dalimi:
 
 25. Stambus projektas – duomenų apdorojimo, interneto serverių (prieglobos) paslaugų ir susijusios veiklos arba apdirbamosios gamybos investicijų projektas, dėl kurio įgyvendinimo yra sudaryta ir galioja stambaus projekto investicijų sutartis, pagal kurią investuotojas įsipareigoja, kad per penkerius metus nuo jos įsigaliojimo dienos įgyvendindamas šį investicijų projektą:
 
-1) sukurs Lietuvos Respublikoje ne mažiau kaip 150, o kai investuojama Vilniuje – ne mažiau kaip 200 naujų darbo vietų, dėl kurių įstatymų nustatyta tvarka bus sudarytos viso darbo laiko darbo sutartys, ir kiekvieną sukurtą darbo vietą išlaikys ne trumpiau kaip penkerius metus nuo pirmosios darbuotojo priėmimo į sukurtą darbo vietą dienos;
+1) sukurs Lietuvos Respublikoje ne mažiau kaip 150, o kai investuojama Vilniuje, – ne mažiau kaip 200 naujų darbo vietų, dėl kurių darbo santykius reguliuojančių įstatymų nustatyta tvarka bus sudarytos viso darbo laiko darbo sutartys, ir kiekvieną sukurtą darbo vietą išlaikys ne trumpiau kaip penkerius metus nuo pirmosios darbuotojo priėmimo į sukurtą darbo vietą dienos ir investuos Lietuvos Respublikoje ne mažiau kaip 20 milijonų eurų, o kai investuojama Vilniuje, – ne mažiau kaip 30 milijonų eurų vertės privačių kapitalo investicijų arba
 
-2) investuos Lietuvos Respublikoje ne mažiau kaip 20 milijonų eurų, o kai investuojama Vilniuje – ne mažiau kaip 30 milijonų eurų vertės privačių kapitalo investicijų.
+2) sukurs Lietuvos Respublikoje nuo 20 iki 149, o kai investuojama Vilniuje, – nuo 20 iki 199 naujų darbo vietų, dėl kurių darbo santykius reguliuojančių įstatymų nustatyta tvarka bus sudarytos viso darbo laiko darbo sutartys, ir kiekvieną sukurtą darbo vietą išlaikys ne trumpiau kaip penkerius metus nuo pirmosios darbuotojo priėmimo į sukurtą darbo vietą dienos, užtikrindamas, kad 20 investicijų projektu sukurtų naujų darbo vietų įdarbintų asmenų atitinkamo mokestinio laikotarpio vidutinis bruto darbo užmokestis (taikoma kiekvienam darbuotojui atskirai) būtų ne mažesnis kaip 1,25 Valstybės duomenų agentūros paskutinio skelbiamo savivaldybės, kurioje investuojama, vidutinio mėnesinio bruto darbo užmokesčio, įskaitant individualias įmones, dydžio, o šį skaičių viršijančiose investiciniu projektu sukurtose naujose darbo vietose įdarbintų asmenų atitinkamo mokestinio laikotarpio vidutinis bruto darbo užmokestis (taikoma kiekvienam darbuotojui atskirai) bus ne mažesnis kaip Valstybės duomenų agentūros paskutinis skelbiamas savivaldybės, kurioje investuojama, vidutinis mėnesinis bruto darbo užmokestis, įskaitant individualias įmones, ir investuos Lietuvos Respublikoje ne mažiau kaip 20 milijonų eurų, o kai investuojama Vilniuje, – ne mažiau kaip 30 milijonų eurų vertės privačių kapitalo investicijų (visi šiame punkte nurodyti kriterijai taikomi tik apdirbamosios gamybos investicijų projektams).
 
-Papildyta straipsnio dalimi:
-[Nr. XIII-3161](../../pakeitimai/2020/XIII-3161.md), 2020-06-26, paskelbta TAR 2020-07-10, i. k. 2020-15492
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2442](../../pakeitimai/2024/XIV-2442.md), 2023-12-21, paskelbta TAR 2023-12-29, i. k. 2023-25935
 
 26. Laisvosios ekonominės zonos įmonė – ūkio subjektas, kuris įgyvendina investicinį projektą laisvojoje ekonominėje zonoje ir kuriam suteiktas laisvosios ekonominės zonos įmonės statusas.
 Papildyta straipsnio dalimi:
@@ -354,7 +354,9 @@ Straipsnio punkto pakeitimai:
 
 6) investuojama į inovacijas, žinių ekonomikos branduolius – klasterius (geografines tarpusavyje sujungtas tam tikros srities įmonių santalkas);
 
-7) investuojama į įsteigimą naujų ne trumpiau kaip trejus metus išlaikomų darbo vietų, kuriose įdarbintų ne mažiau kaip 20 asmenų atitinkamų metų vidutinis bruto darbo užmokestis (taikoma kiekvienam asmeniui atskirai) būtų ne mažesnis kaip Lietuvos statistikos departamento skelbiamas savivaldybės, kurioje investuojama, vidutinis mėnesinis bruto darbo užmokestis, įskaitant individualias įmones;
+7) investuojama į įsteigimą naujų ne trumpiau kaip trejus metus išlaikomų darbo vietų, kuriose įdarbintų ne mažiau kaip 20 asmenų atitinkamų metų vidutinis bruto darbo užmokestis (taikoma kiekvienam asmeniui atskirai) būtų ne mažesnis kaip Valstybės duomenų agentūros skelbiamas savivaldybės, kurioje investuojama, vidutinis mėnesinis bruto darbo užmokestis, įskaitant individualias įmones;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2442](../../pakeitimai/2024/XIV-2442.md), 2023-12-21, paskelbta TAR 2023-12-29, i. k. 2023-25935
 
 8) investuojama į stambų projektą šio įstatymo ketvirtajame2 skirsnyje nustatyta tvarka.
 
@@ -413,7 +415,9 @@ Straipsnio pakeitimai:
 
 1. Šiame straipsnyje nustatytos specialios investavimo ir verslo Lietuvos Respublikoje sąlygos taikomos investuotojui, atitinkančiam visus šiuos kriterijus:
 
-1) investuotojas šio įstatymo 13 straipsnio 1 dalies 6 punkto pagrindu su Lietuvos Respublikos Vyriausybe ar jos įgaliota institucija yra sudaręs investicijų sutartį, pagal kurią investuotojas įsipareigoja investuoti į sukūrimą naujų darbo vietų Lietuvos Respublikoje (toliau šiame straipsnyje – pagal investicijų sutartį Lietuvos Respublikoje numatytos sukurti darbo vietos), kuriose pagal darbo sutartis įdarbintų asmenų mėnesinio darbo užmokesčio vidurkis būtų ne mažesnis negu 1,5 iki investicijų sutarties sudarymo Lietuvos statistikos departamento paskutinio paskelbto savivaldybės, kurioje investuojama, vidutinio mėnesinio darbo užmokesčio dydžio;
+1) investuotojas šio įstatymo 13 straipsnio 1 dalies 6 punkto pagrindu su Lietuvos Respublikos Vyriausybe ar jos įgaliota institucija yra sudaręs investicijų sutartį, pagal kurią investuotojas įsipareigoja investuoti į sukūrimą naujų darbo vietų Lietuvos Respublikoje (toliau šiame straipsnyje – pagal investicijų sutartį Lietuvos Respublikoje numatytos sukurti darbo vietos), kuriose pagal darbo sutartis įdarbintų asmenų mėnesinio darbo užmokesčio vidurkis būtų ne mažesnis negu 1,5 iki investicijų sutarties sudarymo Valstybės duomenų agentūros paskutinio paskelbto savivaldybės, kurioje investuojama, vidutinio mėnesinio darbo užmokesčio dydžio;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2442](../../pakeitimai/2024/XIV-2442.md), 2023-12-21, paskelbta TAR 2023-12-29, i. k. 2023-25935
 
 2) įmonių grupės, kaip ji apibrėžiama Lietuvos Respublikos įmonių grupių konsoliduotosios finansinės atskaitomybės įstatyme, kuriai priklauso investuotojas, ar (ir) įmonių, kurių kontroliuojantis asmuo, kaip jis apibrėžiamas Lietuvos Respublikos konkurencijos įstatyme, yra investuotojas (toliau šiame straipsnyje – investuotojo įmonių grupė), ar (ir) investuotojo metinės pajamos bent vienais finansiniais metais per pastaruosius trejus metus buvo ne mažesnės kaip 2 500 000 eurų.
 
@@ -606,7 +610,9 @@ INVESTAVIMO Į STAMBIUS PROJEKTUS SKATINIMAS
 
 3) investuotojas turi patirties, techninių ir žmogiškųjų išteklių, reikiamų stambiam projektui įgyvendinti ir stambaus projekto investicijų sutarčiai įvykdyti;
 
-4) investicijų projektas yra įvertintas ne mažesniu kaip Lietuvos Respublikos Vyriausybės nustatytu minimaliu investicijų projekto kvalifikaciniu balu, apskaičiuotu vertinant sukurtų naujų darbo vietų skaičių, aukštos profesinės kvalifikacijos darbuotojų procentą nuo visų naujų darbo vietų skaičiaus, naujų darbo vietų darbo užmokesčio vidurkį, lyginamą su Lietuvos statistikos departamento skelbiamu savivaldybės, kurioje įgyvendinamas stambus projektas, darbo užmokesčio vidurkiu, bendrą eksporto dalį procentais, stambaus projekto įgyvendinimo vietą, stambaus projekto įtaką ilgalaikei Lietuvos Respublikos ūkio plėtrai, konkurencingumui ir visuomenės gerovės didinimui.
+4) investicijų projektas yra įvertintas ne mažesniu kaip Lietuvos Respublikos Vyriausybės nustatytu minimaliu investicijų projekto kvalifikaciniu balu, apskaičiuotu vertinant sukurtų naujų darbo vietų skaičių, aukštos profesinės kvalifikacijos darbuotojų procentą nuo visų naujų darbo vietų skaičiaus, naujų darbo vietų darbo užmokesčio vidurkį, lyginamą su Valstybės duomenų agentūros skelbiamu savivaldybės, kurioje įgyvendinamas stambus projektas, darbo užmokesčio vidurkiu, bendrą eksporto dalį procentais, stambaus projekto įgyvendinimo vietą, stambaus projekto įtaką ilgalaikei Lietuvos Respublikos ūkio plėtrai, konkurencingumui ir visuomenės gerovės didinimui.
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2442](../../pakeitimai/2024/XIV-2442.md), 2023-12-21, paskelbta TAR 2023-12-29, i. k. 2023-25935
 
 4. Stambaus projekto investicijų sutartyje turi būti nustatyta:
 
@@ -614,7 +620,9 @@ INVESTAVIMO Į STAMBIUS PROJEKTUS SKATINIMAS
 
 2) investuotojo įsipareigojimai dėl investicijų, kaip tai nurodyta šio įstatymo 2 straipsnio 25 dalyje;
 
-3) investuotojo įsipareigojimai dėl numatomų sukurti naujų darbo vietų, kaip tai nurodyta šio įstatymo 2 straipsnio 25 dalyje;
+3) investuotojo įsipareigojimai dėl numatomų sukurti naujų darbo vietų ir (ar) darbo užmokesčio dydžio, kaip tai nurodyta šio įstatymo 2 straipsnio 25 dalyje;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2442](../../pakeitimai/2024/XIV-2442.md), 2023-12-21, paskelbta TAR 2023-12-29, i. k. 2023-25935
 
 4) stambaus projekto įgyvendinimo metu numatomos taikyti šio įstatymo 155 straipsnyje nustatytos specialios investavimo ir verslo sąlygos bei valstybės pagalbos teikimo sąlygos;
 
@@ -636,7 +644,9 @@ INVESTAVIMO Į STAMBIUS PROJEKTUS SKATINIMAS
 
 8. Lietuvos Respublikos Vyriausybės įgaliota institucija, atlikdama stambaus projekto investicijų sutarties priežiūrą, turi teisę netrukdomai patekti į stambaus projekto įgyvendinimo vietą, teikti investuotojui, viešojo administravimo subjektams, kitiems juridiniams asmenims ir jų padaliniams, kitoms juridinio asmens statuso neturinčioms organizacijoms ir jų padaliniams, fiziniams asmenims privalomuosius nurodymus pateikti su stambaus projekto investicijų sutarties vykdymu susijusią informaciją ir dokumentus, būtinus atliekant stambaus projekto investicijų sutarties priežiūrą, išskyrus tuos dokumentus, kuriuos pagal kompetenciją gali gauti pati Lietuvos Respublikos Vyriausybės įgaliota institucija. Šie privalomieji nurodymai gali būti skundžiami teisės aktų nustatyta tvarka.
 
-9. Savivaldybės skatinamos rengti, keisti ar koreguoti savivaldybės ir (ar) vietovės lygmens teritorijų planavimo dokumentus, iš anksto numatyti teritorijas ir įtvirtinti sprendinius, reikalingus stambiems projektams pritraukti ir įgyvendinti. Įsigaliojus stambaus projekto investicijų sutarčiai, kuria numatoma įgyvendinti stambų projektą iš anksto savivaldybės suplanuotoje teritorijoje, ir įtraukus stambų projektą į stambių projektų sąrašą, ne anksčiau kaip kitais biudžetiniais metais po stambaus projekto investicijų sutarties įsigaliojimo gali būti skiriama speciali tikslinė iki 5 procentų stambaus projekto vertės valstybės biudžeto dotacija savivaldybės biudžetui savivaldybės viešajai infrastruktūrai plėtoti. Valstybės biudžeto specialios tikslinės dotacijos savivaldybės biudžetui skyrimo, grąžinimo ir apskaičiavimo tvarką nustato Lietuvos Respublikos ekonomikos ir inovacijų ministras. Ši dotacija neskiriama tais atvejais, kai stambus projektas įgyvendinamas laisvosios ekonominės zonos teritorijoje.
+9. Savivaldybės skatinamos rengti, keisti ar koreguoti savivaldybės ir (ar) vietovės lygmens teritorijų planavimo dokumentus, iš anksto numatyti teritorijas ir įtvirtinti sprendinius, reikalingus stambiems projektams pritraukti ir įgyvendinti. Įsigaliojus stambaus projekto investicijų sutarčiai, kuria numatoma įgyvendinti stambų projektą iš anksto savivaldybės suplanuotoje teritorijoje, ir įtraukus stambų projektą į stambių projektų sąrašą, ne anksčiau kaip kitais biudžetiniais metais po stambaus projekto investicijų sutarties įsigaliojimo gali būti skiriama speciali tikslinė iki 5 procentų stambaus projekto vertės valstybės biudžeto dotacija savivaldybės biudžetui savivaldybės viešajai infrastruktūrai, kuri suprantama taip, kaip savivaldybės infrastruktūra, apibrėžta Lietuvos Respublikos savivaldybių infrastruktūros plėtros įstatyme, plėtoti. Valstybės biudžeto specialios tikslinės dotacijos savivaldybės biudžetui savivaldybės viešajai infrastruktūrai plėtoti skyrimo, grąžinimo ir apskaičiavimo tvarką nustato Lietuvos Respublikos ekonomikos ir inovacijų ministras. Ši dotacija neskiriama tais atvejais, kai stambus projektas įgyvendinamas laisvosios ekonominės zonos teritorijoje.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2442](../../pakeitimai/2024/XIV-2442.md), 2023-12-21, paskelbta TAR 2023-12-29, i. k. 2023-25935
 
 155 straipsnis. Stambiems projektams taikomos specialios investavimo ir verslo sąlygos
 
