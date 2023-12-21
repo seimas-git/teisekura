@@ -1074,7 +1074,9 @@ Straipsnio dalies pakeitimai:
 
 8. Į turtą, perduotą pagal patikėjimo sutartį, negali būti nukreipiamas išieškojimas pagal valstybės ar savivaldybės viešosios įstaigos prievoles, įskaitant prievoles, atsiradusias šį turtą valdant, naudojant ir juo disponuojant.
 
-9. Valstybės ir savivaldybių viešosios įstaigos Vyriausybės nustatyta tvarka, kai yra valstybės ar savivaldybės institucijos, perdavusios turtą patikėjimo teise pagal patikėjimo sutartį, rašytinis sutikimas, priima sprendimus dėl valstybės ar savivaldybių nekilnojamųjų daiktų, kurie joms perduoti patikėjimo teise pagal patikėjimo sutartis, pripažinimo nereikalingais arba netinkamais (negalimais) naudoti.
+9. Valstybės ir savivaldybių viešosios įstaigos Vyriausybės nustatyta tvarka, kai yra valstybės ar savivaldybės institucijos, perdavusios turtą patikėjimo teise pagal patikėjimo sutartį, rašytinis sutikimas, priima sprendimus dėl turto, kuris joms perduotas patikėjimo teise pagal patikėjimo sutartis, pripažinimo nereikalingu arba netinkamu (negalimu) naudoti.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2453](../../pakeitimai/2023/XIV-2453.md), 2023-12-21, paskelbta TAR 2023-12-29, i. k. 2023-25944
 
 Straipsnio pakeitimai:
 [Nr. XIII-2443](../../pakeitimai/2019/XIII-2378.md), 2019-09-26, paskelbta TAR 2019-10-09, i. k. 2019-16070
@@ -2013,3 +2015,8 @@ Lietuvos Respublikos sveikatos priežiūros įstaigų įstatymo Nr. I-1367 36 st
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2247](../../pakeitimai/2023/XIV-2205.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22977
 Lietuvos Respublikos sveikatos priežiūros įstaigų įstatymo Nr. I-1367 10 ir 15-2 straipsnių pakeitimo įstatymas
+
+42.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2453](../../pakeitimai/2023/XIV-2453.md), 2023-12-21, paskelbta TAR 2023-12-29, i. k. 2023-25944
+Lietuvos Respublikos sveikatos priežiūros įstaigų įstatymo Nr. I-1367 15-1, 15-2, 15-3, 36 ir 45 straipsnių pakeitimo įstatymas
