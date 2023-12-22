@@ -420,7 +420,9 @@ Straipsnio pakeitimai:
 
 4) tinkamai ir laiku atlikti užduotis ar pavedimus;
 
-5) pranešti aukštesniajam prokurorui apie neteisėtus prašymus ar pavedimus, kilusius ar galimus viešųjų ir privačių interesų konfliktus;
+5) pranešti aukštesniajam prokurorui apie neteisėtus prašymus ar pavedimus, kilusius ar galimus interesų konfliktus;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2321](../../pakeitimai/2023/XIV-1605.md), 2023-12-12, paskelbta TAR 2023-12-22, i. k. 2023-25078
 
 6) laikytis Prokurorų etikos kodekso;
 
@@ -568,7 +570,9 @@ Straipsnio pakeitimai:
 
 1) jis neatitinka priėmimo į tarnybą prokuratūroje reikalavimų;
 
-2) jo tarnyba prokuratūroje sukeltų viešųjų ir privačių interesų konfliktą;
+2) jo tarnyba prokuratūroje sukeltų interesų konfliktą;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2321](../../pakeitimai/2023/XIV-1605.md), 2023-12-12, paskelbta TAR 2023-12-22, i. k. 2023-25078
 
 3) tarp jo ir prokuratūroje tarnaujančių jo sutuoktinio, artimojo giminaičio ar svainystės ryšiais susijusio asmens būtų tiesioginis pavaldumas;
 
@@ -1116,7 +1120,9 @@ Straipsnio pakeitimai:
 
 2) buvimą apsvaigusiam nuo alkoholio, narkotinių, psichotropinių ar kitų psichiką veikiančių medžiagų tarnybos metu arba ne tarnybos metu viešojoje vietoje, kai prokuroro elgesys žeidžia žmogaus orumą, diskredituoja prokuratūros autoritetą ir visuomenės pasitikėjimą prokuratūra;
 
-3) Lietuvos Respublikos viešųjų ir privačių interesų derinimo valstybinėje tarnyboje įstatymo reikalavimų pažeidimą;
+3) Lietuvos Respublikos viešųjų ir privačių interesų derinimo įstatymo nuostatų pažeidimą;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2321](../../pakeitimai/2023/XIV-1605.md), 2023-12-12, paskelbta TAR 2023-12-22, i. k. 2023-25078
 
 4) neatvykimą du kartus į Atestacijos komisijos posėdį be svarbios priežasties;
 
@@ -1912,3 +1918,13 @@ Lietuvos Respublikos prokuratūros įstatymo Nr. I-599 37-5 straipsnio pakeitimo
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1677](../../pakeitimai/2022/XIV-1677.md), 2022-12-13, paskelbta TAR 2022-12-22, i. k. 2022-26370
 Lietuvos Respublikos prokuratūros įstatymo Nr. I-599 49, 50, 52 straipsnių pakeitimo ir Įstatymo papildymo 50-1 straipsniu įstatymas
+
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1605](../../pakeitimai/2023/XIV-1605.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25184
+Lietuvos Respublikos prokuratūros įstatymo Nr. I-599 26 straipsnio pakeitimo įstatymas
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2321](../../pakeitimai/2023/XIV-1605.md), 2023-12-12, paskelbta TAR 2023-12-22, i. k. 2023-25078
+Lietuvos Respublikos prokuratūros įstatymo Nr. I-599 16-1, 20, 25, 27, 39, 40, 49, 50-1, 60 straipsnių ir 1 priedo pakeitimo įstatymas
