@@ -579,10 +579,11 @@ Eismo saugumo užtikrinimą reglamentuoja šis įstatymas, kiti Lietuvos Respubl
 
 Eismo saugumas užtikrinamas:
 
-1) nustatant Vyriausybės įgaliojimus, valstybės ir savivaldybių institucijų, įstaigų,  valstybės įmonių ir akcinės bendrovės Lietuvos automobilių kelių direkcijos kompetenciją eismo saugumo užtikrinimo srityje;
+1) nustatant Vyriausybės įgaliojimus, valstybės ir savivaldybių institucijų, įstaigų, akcinės bendrovės Lietuvos automobilių kelių direkcijos ir akcinės bendrovės „Regitra“ kompetenciją eismo saugumo užtikrinimo srityje;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-3089](../../pakeitimai/2020/XIII-3089.md), 2020-06-23, paskelbta TAR 2020-06-25, i. k. 2020-13966
 [Nr. XIV-662](../../pakeitimai/2021/XIV-662.md), 2021-11-18, paskelbta TAR 2021-12-02, i. k. 2021-25028
+[Nr. XIV-2458](../../pakeitimai/2023/XIV-1445--2024-07-01.md), 2023-12-23, paskelbta TAR 2023-12-29, i. k. 2023-25950
 
 2) reguliuojant ir kontroliuojant juridinių ir fizinių asmenų veiklą eismo saugumo užtikrinimo srityje;
 
@@ -808,7 +809,13 @@ Papildyta straipsnio dalimi:
 
 3) nustato sveikatos sutrikimus, dėl kurių ribojama teisė arba draudžiama vairuoti tam tikros kategorijos motorines transporto priemones;
 
-4) gali atlikti kitas funkcijas, susijusias su eismo saugumo užtikrinimu.
+4) nustato vairavimo esant neblaiviam prevencijos programą;
+Papildyta straipsnio punktu:
+[Nr. XIV-1445](../../pakeitimai/2022/XIV-1445.md), 2022-10-10, paskelbta TAR 2022-10-19, i. k. 2022-21161
+
+5) gali atlikti kitas funkcijas, susijusias su eismo saugumo užtikrinimu.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XIV-1445](../../pakeitimai/2022/XIV-1445.md), 2022-10-10, paskelbta TAR 2022-10-19, i. k. 2022-21161
 
 4. Užtikrindama eismo saugumą, Švietimo, mokslo ir sporto ministerija ar jos įgaliotos institucijos:
 
@@ -827,32 +834,22 @@ Straipsnio dalies pakeitimai:
 
 1) suderinusi su Susisiekimo ministerija, nustato motorinių transporto priemonių vairuotojų egzaminavimo sąlygas ir tvarką;
 
-2) kaupia duomenis apie išduotus motorinių transporto priemonių vairuotojų pažymėjimus;
+2) nustato motorinių transporto priemonių ir jų priekabų registravimo ir apskaitos tvarką;
 
-3) nustato motorinių transporto priemonių ir jų priekabų registravimo ir apskaitos tvarką;
+3) suderinusi su Susisiekimo ministerija, nustato motorinės transporto priemonės vairuotojo pažymėjimo išdavimo, teisės vairuoti transporto priemones atėmimo ir grąžinimo tvarką;
 
-4) organizuoja motorinių transporto priemonių ir jų priekabų registravimą ir apskaitą;
+4) nustato laikinųjų valstybinio  numerio ženklų, skirtų motorinėms transporto priemonėms, priekaboms, savivaldžių automobilių bandymams ženklinti, išdavimo ir naudojimo tvarką;
 
-5) suderinusi su Susisiekimo ministerija, nustato motorinės transporto priemonės vairuotojo pažymėjimo išdavimo, teisės vairuoti transporto priemones atėmimo ir grąžinimo tvarką;
+5) suderinusi su Susisiekimo ministerija, nustato specialiųjų transporto priemonių vairuotojų papildomo mokymo tvarką;
 
-6) nustato laikinųjų valstybinio numerio ženklų, skirtų motorinėms transporto priemonėms, priekaboms, savivaldžių automobilių bandymams ženklinti, išdavimo ir jų naudojimo tvarką;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-856](../../pakeitimai/2017/XIII-107.md), 2017-12-07, paskelbta TAR 2017-12-18, i. k. 2017-20338
+6) nustato vairuotojų kvalifikacijos kortelių išdavimo tvarką;
 
-7) suderinusi su Susisiekimo ministerija, nustato specialiųjų transporto priemonių vairuotojų papildomo mokymo tvarką;
+7) nustato leidimų naudoti kelių transporto priemones su stiklais, kurių šviesos laidumas mažesnis, negu leistina, išdavimo sąlygas ir tvarką;
 
-8) nustato vairuotojo kvalifikacijos kortelių išdavimo tvarką;
-Papildyta straipsnio punktu:
-[Nr. XIV-917](../../pakeitimai/2022/XIV-917.md), 2022-01-20, paskelbta TAR 2022-01-28, i. k. 2022-01359
+8) gali atlikti kitas funkcijas, susijusias su eismo saugumo užtikrinimu.
 
-9) nustato leidimų naudoti kelių transporto priemones su stiklais, kurių šviesos laidumas mažesnis, negu leistina, išdavimo sąlygas ir tvarką;
-Papildyta straipsnio punktu:
-[Nr. XIV-1445](../../pakeitimai/2022/XIV-1445.md), 2022-10-10, paskelbta TAR 2022-10-19, i. k. 2022-21161
-
-10) gali atlikti kitas funkcijas, susijusias su eismo saugumo užtikrinimu.
-Straipsnio punkto numeracijos pakeitimas:
-[Nr. XIV-917](../../pakeitimai/2022/XIV-917.md), 2022-01-20, paskelbta TAR 2022-01-28, i. k. 2022-01359
-[Nr. XIV-1445](../../pakeitimai/2022/XIV-1445.md), 2022-10-10, paskelbta TAR 2022-10-19, i. k. 2022-21161
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2458](../../pakeitimai/2023/XIV-1445--2024-07-01.md), 2023-12-23, paskelbta TAR 2023-12-29, i. k. 2023-25950
 
 6. Užtikrindama eismo saugumą, Žemės ūkio ministerija ar jos įgaliotos institucijos:
 
@@ -935,7 +932,9 @@ Straipsnio punkto pakeitimai:
 [Nr. XIII-692](../../pakeitimai/2017/XIII-107.md), 2017-10-19, paskelbta TAR 2017-10-27, i. k. 2017-16995
 [Nr. XIV-1084](../../pakeitimai/2022/XIV-1084.md), 2022-05-12, paskelbta TAR 2022-05-27, i. k. 2022-11321
 
-7) kaupia ir analizuoja duomenis apie KET pažeidimus ir eismo įvykius;
+7) Neteko galios nuo 2024-07-01
+Straipsnio punkto naikinimas:
+[Nr. XIV-1445](../../pakeitimai/2022/XIV-1445.md), 2022-10-10, paskelbta TAR 2022-10-19, i. k. 2022-21161
 
 8) teikia eismo įvykio metu nukentėjusiems asmenims pirmąją pagalbą tuo atveju, kai šalia nėra kvalifikuoto medicinos darbuotojo;
 
@@ -1043,10 +1042,26 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XIV-2211](../../pakeitimai/2023/XIV-2049.md), 2023-10-31, paskelbta TAR 2023-11-10, i. k. 2023-21807
 
-13. Tikrinantys pareigūnai, atlikdami savo funkcijas, neturi kelti grėsmės eismo saugumui.
+13. Užtikrindama eismo saugumą, akcinė bendrovė „Regitra“:
+
+1) atlieka motorinių transporto priemonių ir (ar) jų priekabų savininkų apskaitą (priima ir tvarko nuosavybės teisės į motorines transporto priemones ir (ar) jų priekabas įgijimo arba perleidimo deklaravimo dokumentus, tvarko Transporto priemonių savininkų apskaitos informacinę sistemą);
+
+2) atlieka motorinių transporto priemonių ir (ar) jų priekabų registraciją (išduoda dokumentus, liudijančius transporto priemonės ir (ar) priekabos įregistravimą, ir valstybinio registracijos numerio ženklus, sustabdo ar panaikina motorinės transporto priemonės ir (ar) priekabos leidimą dalyvauti viešajame eisme, tvarko Lietuvos Respublikos kelių transporto priemonių registrą);
+
+3) atlieka motorinių transporto priemonių vairuotojų registraciją (vykdo vairavimo egzaminavimą ir išduoda bei keičia motorinių transporto priemonių vairuotojų pažymėjimus, grąžina teisę vairuoti motorines transporto priemones, tvarko Lietuvos Respublikos kelių transporto priemonių vairuotojų registrą);
+
+4) išduoda ir traukia į apskaitą vairuotojų kvalifikacijos korteles;
+
+5) išduoda ir traukia į apskaitą laikinuosius valstybinio  numerio ženklus, skirtus motorinėms transporto priemonėms, priekaboms, savivaldžių automobilių bandymams ir dalyvavimui viešajame eisme ženklinti.
+
+Papildyta straipsnio dalimi:
+[Nr. XIV-2458](../../pakeitimai/2023/XIV-1445--2024-07-01.md), 2023-12-23, paskelbta TAR 2023-12-29, i. k. 2023-25950
+
+14. Tikrinantys pareigūnai, atlikdami savo funkcijas, neturi kelti grėsmės eismo saugumui.
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIII-692](../../pakeitimai/2017/XIII-107.md), 2017-10-19, paskelbta TAR 2017-10-27, i. k. 2017-16995
 [Nr. XIII-3089](../../pakeitimai/2020/XIII-3089.md), 2020-06-23, paskelbta TAR 2020-06-25, i. k. 2020-13966
+[Nr. XIV-2458](../../pakeitimai/2023/XIV-1445--2024-07-01.md), 2023-12-23, paskelbta TAR 2023-12-29, i. k. 2023-25950
 
 Straipsnio pakeitimai:
 [Nr. XI-261](../../pakeitimai/2009/XI-261.md), 2009-05-14, Žin., 2009, Nr. 61-2405 (2009-05-26)
@@ -1567,9 +1582,10 @@ Papildyta straipsnio dalimi:
 
 2. Teisė vairuoti motorines transporto priemones, traktorius, savaeiges mašinas nesuteikiama, jei nėra pasibaigęs šios teisės atėmimo, įstatymų nustatyta tvarka paskirto asmeniui už KET pažeidimus, tarp jų ir už transporto priemonės vairavimą neturint tam teisės, terminas.
 
-3. Asmens teisę vairuoti tam tikrų kategorijų motorines transporto priemones, kai teisė vairuoti transporto priemones nėra atimta, patvirtina įrašas apie išduotą vairuotojo pažymėjimą Lietuvos Respublikos kelių transporto priemonių vairuotojų registre ar valstybės įmonės „Regitra“ išduotas vairuotojo pažymėjimas, kurio duomenys tvarkomi Lietuvos Respublikos kelių transporto priemonių vairuotojų registre, ir šio įstatymo 13 straipsnio 9 dalyje nurodyti užsienio valstybėse išduoti vairuotojo pažymėjimai.
+3. Asmens teisę vairuoti tam tikrų kategorijų motorines transporto priemones, kai teisė vairuoti transporto priemones nėra atimta, patvirtina įrašas apie išduotą vairuotojo pažymėjimą Lietuvos Respublikos kelių transporto priemonių vairuotojų registre ar akcinės bendrovės „Regitra“ išduotas vairuotojo pažymėjimas, kurio duomenys tvarkomi Lietuvos Respublikos kelių transporto priemonių vairuotojų registre, ir šio įstatymo 13 straipsnio 9 dalyje nurodyti užsienio valstybėse išduoti vairuotojo pažymėjimai.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-974](../../pakeitimai/2017/XIII-974.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21733
+[Nr. XIV-2458](../../pakeitimai/2023/XIV-1445--2024-07-01.md), 2023-12-23, paskelbta TAR 2023-12-29, i. k. 2023-25950
 
 31. Asmeniui, nesumokėjusiam visų jam paskirtų baudų už padarytus Kelių eismo taisyklių pažeidimus (kai nustatytas terminas jas sumokėti pasibaigęs), vairuotojo pažymėjimas neišduodamas ir nekeičiamas.
 Papildyta straipsnio dalimi:
@@ -1653,7 +1669,9 @@ Straipsnio pakeitimai:
 
 6. Vairuotojų, kuriuos įdarbina Lietuvos Respublikos vežėjai vežti krovinius arba keleivius Europos Sąjungos teritorijos keliais, kvalifikaciją arba kvalifikacijos tobulinimą patvirtina vairuotojo pažymėjime įrašyti suderintas Europos Sąjungos kodas (95) ir data, iki kurios galioja vairuotojo kvalifikacija, arba vairuotojo kvalifikacijos kortelė. Vairuotojų, kurie nėra Europos Sąjungos valstybių narių ir Europos ekonominės erdvės valstybių piliečiai ir kuriuos įdarbina Lietuvos Respublikos vežėjai vežti krovinius Europos Sąjungos teritorijos keliais, kvalifikaciją arba kvalifikacijos tobulinimą patvirtina susisiekimo ministro įgaliotos institucijos išduodami vairuotojo liudijimai. Asmenims, vairuotojo pažymėjimą gavusiems Lietuvos Respublikoje, į vairuotojo pažymėjimą šalia atitinkamų kategorijų įrašomi suderintas Europos Sąjungos kodas (95) ir data, iki kurios galioja vairuotojo kvalifikacija.
 
-7. Jeigu Europos Sąjungos kodo (95) negalima nurodyti vairuotojo pažymėjime, vairuotojui išduodama vairuotojo kvalifikacijos kortelė. Lietuvos Respublikoje pripažįstamos kitų Europos Sąjungos valstybių narių išduotos vairuotojo kvalifikacijos kortelės. Valstybės įmonė „Regitra“, išduodama vairuotojo kvalifikacijos kortelę, patikrina teisės vairuoti tam tikros kategorijos transporto priemones galiojimą, nurodytą vairuotojo pažymėjime.
+7. Jeigu Europos Sąjungos kodo (95) negalima nurodyti vairuotojo pažymėjime, vairuotojui išduodama vairuotojo kvalifikacijos kortelė. Lietuvos Respublikoje pripažįstamos kitų Europos Sąjungos valstybių narių išduotos vairuotojų kvalifikacijos kortelės. Akcinė bendrovė „Regitra“, išduodama vairuotojo kvalifikacijos kortelę, patikrina teisės vairuoti tam tikros kategorijos transporto priemones galiojimą, nurodytą vairuotojo pažymėjime.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2458](../../pakeitimai/2023/XIV-1445--2024-07-01.md), 2023-12-23, paskelbta TAR 2023-12-29, i. k. 2023-25950
 
 8. Vairuotojai, turintys vairuotojo kvalifikacijos pažymėjimą arba vairuotojo profesinės kvalifikacijos periodinio tobulinimo pažymėjimą, arba šio įstatymo 14 straipsnio 5 dalyje nurodyti vairuotojai, kurie nustojo verstis komerciniu krovinių arba keleivių vežimu ir kurie neatitinka šio straipsnio 5 dalies reikalavimų, prieš pradėdami vėl verstis komerciniu krovinių arba keleivių vežimu, privalo užbaigti periodinį profesinį vairuotojų mokymą.
 
@@ -1674,7 +1692,9 @@ Papildyta straipsniu:
 
 5) B1 kategorija – keturračiai;
 
-6) B kategorija – automobiliai, kurių didžiausioji leidžiamoji masė ne didesnė kaip 3 500 kg ir kurie skirti ir suprojektuoti vežti ne daugiau kaip aštuonis keleivius, neįskaitant vairuotojo; šie automobiliai gali būti sujungti su priekaba, kurios didžiausioji leidžiamoji masė ne didesnė kaip 750 kg; šie automobiliai taip pat gali būti sujungti su priekaba, kurios didžiausioji leidžiamoji masė didesnė kaip 750 kg, tačiau šio junginio didžiausioji leidžiamoji masė turi būti ne didesnė kaip 4 250 kg; automobilio ir priekabos, kurios didžiausioji leidžiamoji masė didesnė kaip 750 kg, junginį, kurio didžiausioji leidžiamoji masė didesnė kaip 3 500 kg, leidžiama vairuoti tik išlaikius įgūdžių ir elgsenos patikrinimo egzaminą valstybės įmonėje „Regitra“;
+6) B kategorija – automobiliai, kurių didžiausioji leidžiamoji masė ne didesnė kaip 3 500 kg ir kurie skirti ir suprojektuoti vežti ne daugiau kaip aštuonis keleivius, neįskaitant vairuotojo; šie automobiliai gali būti sujungti su priekaba, kurios didžiausioji leidžiamoji masė ne didesnė kaip 750 kg; šie automobiliai taip pat gali būti sujungti su priekaba, kurios didžiausioji leidžiamoji masė didesnė kaip 750 kg, tačiau šio junginio didžiausioji leidžiamoji masė turi būti ne didesnė kaip 4 250 kg; automobilio ir priekabos, kurios didžiausioji leidžiamoji masė didesnė kaip 750 kg, junginį, kurio didžiausioji leidžiamoji masė didesnė kaip 3 500 kg, leidžiama vairuoti tik išlaikius įgūdžių ir elgsenos patikrinimo egzaminą akcinėje bendrovėje „Regitra“;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2458](../../pakeitimai/2023/XIV-1445--2024-07-01.md), 2023-12-23, paskelbta TAR 2023-12-29, i. k. 2023-25950
 
 7) BE kategorija – B kategorijos automobilio ir priekabos, kurios didžiausioji leidžiamoji masė ne didesnė kaip 3 500 kg, junginiai;
 
@@ -1787,7 +1807,9 @@ Papildyta straipsnio dalimi:
 
 4. Asmeniui, iš kurio pagal įstatymus teisė vairuoti transporto priemones buvo atimta dėl teisės pažeidimo padarymo vieniems metams ir ilgiau, teisė vairuoti transporto priemones grąžinama tik pasibaigus šios teisės atėmimo laikui ir baigus papildomą vairuotojų mokymą bei perlaikius vairavimo egzaminą, išskyrus asmenį, kuriam teisė vairuoti transporto priemones buvo atimta už tai, kad jis padarė teisės pažeidimą būdamas neblaivus arba apsvaigęs nuo narkotinių, psichotropinių ar kitų psichiką veikiančių medžiagų.
 
-5. Asmeniui, iš kurio pagal įstatymus teisė vairuoti transporto priemones buvo atimta už tai, kad jis padarė teisės pažeidimą būdamas neblaivus arba apsvaigęs nuo narkotinių, psichotropinių ar kitų psichiką veikiančių medžiagų, teisė vairuoti transporto priemones grąžinama tik pasibaigus šios teisės atėmimo laikui, Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka po medicininės ir švietėjiškos atestacijos, baigus papildomą vairuotojų mokymą ir perlaikius vairavimo egzaminą. Reikalavimas perlaikyti vairavimo egzaminą netaikomas, jeigu dėl šioje dalyje nurodyto teisės pažeidimo padarymo teisė vairuoti transporto priemones buvo atimta trumpesniam negu vieni metai laikui.
+5. Asmeniui, iš kurio pagal įstatymus teisė vairuoti transporto priemones buvo atimta už tai, kad jis padarė teisės pažeidimą būdamas neblaivus arba apsvaigęs nuo narkotinių, psichotropinių ar kitų psichiką veikiančių medžiagų, teisė vairuoti transporto priemones grąžinama tik pasibaigus šios teisės atėmimo laikui, Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka po medicininės ir švietėjiškos atestacijos, baigus vairavimo esant neblaiviam prevencijos programą, papildomą vairuotojų mokymą ir perlaikius vairavimo egzaminą. Reikalavimas baigti vairavimo esant neblaiviam prevencijos programą netaikomas, jeigu asmeniui nepaskirta administracinio poveikio priemonė – draudimas vairuoti transporto priemones, kuriose neįrengti antialkoholiniai variklio užraktai. Reikalavimas perlaikyti vairavimo egzaminą netaikomas, jeigu dėl šioje dalyje nurodyto teisės pažeidimo padarymo teisė vairuoti transporto priemones buvo atimta trumpesniam negu vieni metai laikui.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1445](../../pakeitimai/2022/XIV-1445.md), 2022-10-10, paskelbta TAR 2022-10-19, i. k. 2022-21161
 
 6. Pasibaigus teisės vairuoti transporto priemones atėmimo laikui, asmeniui, kuriam paskirta administracinio poveikio priemonė – draudimas vairuoti transporto priemones, kuriose neįrengti antialkoholiniai variklio užraktai, įvykdžius šio straipsnio 5 dalyje nurodytas teisės vairuoti grąžinimo sąlygas, šio draudimo laikotarpiu grąžinama teisė vairuoti tik transporto priemones, kuriose įrengti antialkoholiniai variklio užraktai.
 
@@ -1866,7 +1888,9 @@ Straipsnio pakeitimai:
 
 1. Kiekviena motorinė transporto priemonė, priekaba turi būti su tam skirtoje vietoje vertikalioje plokštumoje pritvirtintais, registruojant jai priskirtais valstybinio numerio ženklais.
 
-2. Valstybinio numerio ženklus draudžiama uždengti apsauginėmis medžiagomis, lankstyti ar kitaip keisti jų formą, jie neturi būti apgadinti, užteršti ar surūdiję. Tuo atveju, kai vežamas prie motorinės transporto priemonės ir (ar) priekabos galinės dalies pritvirtintas dviratis (dviračiai) uždengia valstybinio numerio ženklą, motorinės transporto priemonės ir (ar) priekabos gale gerai matomoje vietoje turi būti pritvirtinta valstybės įmonės „Regitra“ išduota lentelė su valstybiniu numeriu.
+2. Valstybinio  numerio ženklus draudžiama uždengti apsauginėmis medžiagomis, lankstyti ar kitaip keisti jų formą, jie neturi būti apgadinti, užteršti ar surūdiję. Tuo atveju, kai vežamas prie motorinės transporto priemonės ir (ar) priekabos galinės dalies pritvirtintas dviratis (dviračiai) uždengia valstybinio  numerio ženklą, motorinės transporto priemonės ir (ar) priekabos gale gerai matomoje vietoje turi būti pritvirtinta akcinės bendrovės „Regitra“ išduota lentelė su valstybiniu registracijos numeriu.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2458](../../pakeitimai/2023/XIV-1445--2024-07-01.md), 2023-12-23, paskelbta TAR 2023-12-29, i. k. 2023-25950
 
 3. Transporto priemonė, į Lietuvos Respubliką atvykusi iš kitos valstybės, turi būti paženklinta tos valstybės, kurioje ji įregistruota, skiriamuoju ženklu, jei šio ženklo nėra valstybiniame numeryje. Į Lietuvos Respubliką atvykstančių užsienyje registruotų transporto priemonių skiriamieji ženklai nustatomi tarptautinėmis sutartimis.
 
@@ -1895,11 +1919,12 @@ Pakeistas straipsnio pavadinimas:
 Straipsnio dalies naikinimas:
 [Nr. XIII-3218](../../pakeitimai/2020/XIII-3218.md), 2020-06-30, paskelbta TAR 2020-07-15, i. k. 2020-15754
 
-4. Vidaus reikalų ministro nustatyta tvarka nustačius, kad neatlikta ar negalioja motorinės transporto priemonės ir (ar) priekabos privalomoji techninė apžiūra arba kad motorinė transporto priemonė ir (ar) priekaba neapdrausta transporto priemonių valdytojų civilinės atsakomybės privalomuoju draudimu ir (ar) nesumokėti valstybės nustatyti su transporto priemone ar jos dalyvavimu viešajame eisme susiję mokesčiai, arba kad neatliktos išleidimo į laisvą apyvartą muitinės procedūros, vidaus reikalų ministro nustatyta tvarka leidimas tokiai motorinei transporto priemonei ir (ar) priekabai dalyvauti viešajame eisme sustabdomas (išskyrus motorines transporto priemones ir (ar) priekabas, turinčias leidimą nuvykti į transporto priemonių techninės apžiūros įmonę privalomosios techninės apžiūros atlikti). Vidaus reikalų ministro nustatyta tvarka nustačius, kad motorinės transporto priemonės ir (ar) priekabos savininkas ir valdytojas išregistruoti iš Juridinių asmenų registro (kai motorinės transporto priemonės ir (ar) priekabos savininkas ar valdytojas yra juridinis asmuo) arba mirę, po 14 dienų nuo šių aplinkybių paaiškėjimo dienos, jeigu per šį laikotarpį neįregistruojamas naujas transporto priemonės savininkas ar valdytojas, vidaus reikalų ministro nustatyta tvarka sustabdomas leidimas tokiai motorinei transporto priemonei ir (ar) priekabai dalyvauti viešajame eisme. Šiuo atveju informacija apie ketinimą sustabdyti leidimą transporto priemonei ir (ar) priekabai dalyvauti viešajame eisme viešai skelbiama vidaus reikalų ministro nustatyta tvarka. Pašalinus priežastis, lėmusias motorinės transporto priemonės ir (ar) priekabos leidimo dalyvauti viešajame eisme sustabdymą (motorinės transporto priemonės ir (ar) priekabos savininko ir valdytojo išregistravimo iš Juridinių asmenų registro ar mirties atveju, įregistravus naują motorinės transporto priemonės ir (ar) priekabos savininką ar valdytoją Lietuvos Respublikos kelių transporto priemonių registre), Lietuvos Respublikos kelių transporto priemonių registro tvarkytojas panaikina šio leidimo sustabdymą ir motorinė transporto priemonė ir (ar) priekaba vėl gali dalyvauti viešajame eisme. Motorinės transporto priemonės ir (ar) priekabos savininko ir valdytojo išregistravimo iš Juridinių asmenų registro ar mirties atveju, iki bus įregistruotas naujas motorinės transporto priemonės ir (ar) priekabos savininkas, bet ne ilgesniam kaip vienų metų laikotarpiui nuo motorinės transporto priemonės ir (ar) priekabos savininko ir valdytojo išregistravimo iš Juridinių asmenų registro ar mirties aplinkybių nustatymo, gali būti registruojamas tik motorinės transporto priemonės ir (ar) priekabos valdytojas. Sustabdžius leidimą motorinei transporto priemonei ir (ar) priekabai dalyvauti viešajame eisme, leidimo sustabdymo metu šių transporto priemonių ir (ar) priekabų valstybinio registracijos numerio ženklai laikomi negaliojančiais.
+4. Vidaus reikalų ministro nustatyta tvarka nustačius, kad neatlikta ar negalioja motorinės transporto priemonės ir (ar) priekabos privalomoji techninė apžiūra arba kad motorinė transporto priemonė ir (ar) priekaba neapdrausta transporto priemonių valdytojų civilinės atsakomybės privalomuoju draudimu ir (ar) nesumokėti valstybės nustatyti su transporto priemone ar jos dalyvavimu viešajame eisme susiję mokesčiai, arba kad neatliktos išleidimo į laisvą apyvartą muitinės procedūros, vidaus reikalų ministro nustatyta tvarka Lietuvos Respublikos kelių transporto priemonių registro tvarkytojas sustabdo leidimą tokiai motorinei transporto priemonei ir (ar) priekabai dalyvauti viešajame eisme (išskyrus motorines transporto priemones ir (ar) priekabas, turinčias leidimą nuvykti į transporto priemonių techninės apžiūros įmonę privalomosios techninės apžiūros atlikti). Vidaus reikalų ministro nustatyta tvarka nustačius, kad motorinės transporto priemonės ir (ar) priekabos savininkas ir valdytojas išregistruoti iš Juridinių asmenų registro (kai motorinės transporto priemonės ir (ar) priekabos savininkas ar valdytojas yra juridinis asmuo) arba mirę, po 14 dienų nuo šių aplinkybių paaiškėjimo dienos, jeigu per šį laikotarpį neįregistruojamas naujas transporto priemonės savininkas ar valdytojas, vidaus reikalų ministro nustatyta tvarka Lietuvos Respublikos kelių transporto priemonių registro tvarkytojas sustabdo leidimą tokiai motorinei transporto priemonei ir (ar) priekabai dalyvauti viešajame eisme. Šiuo atveju informacija apie ketinimą sustabdyti leidimą transporto priemonei ir (ar) priekabai dalyvauti viešajame eisme viešai skelbiama vidaus reikalų ministro nustatyta tvarka. Pašalinus priežastis, lėmusias motorinės transporto priemonės ir (ar) priekabos leidimo dalyvauti viešajame eisme sustabdymą (motorinės transporto priemonės ir (ar) priekabos savininko ir valdytojo išregistravimo iš Juridinių asmenų registro ar mirties atveju, įregistravus naują motorinės transporto priemonės ir (ar) priekabos savininką ar valdytoją Lietuvos Respublikos kelių transporto priemonių registre), Lietuvos Respublikos kelių transporto priemonių registro tvarkytojas panaikina šio leidimo sustabdymą ir motorinė transporto priemonė ir (ar) priekaba vėl gali dalyvauti viešajame eisme. Motorinės transporto priemonės ir (ar) priekabos savininko ir valdytojo išregistravimo iš Juridinių asmenų registro ar mirties atveju, iki bus įregistruotas naujas motorinės transporto priemonės ir (ar) priekabos savininkas, bet ne ilgesniam kaip vienų metų laikotarpiui nuo motorinės transporto priemonės ir (ar) priekabos savininko ir valdytojo išregistravimo iš Juridinių asmenų registro ar mirties aplinkybių nustatymo, gali būti registruojamas tik motorinės transporto priemonės ir (ar) priekabos valdytojas. Sustabdžius leidimą motorinei transporto priemonei ir (ar) priekabai dalyvauti viešajame eisme, leidimo sustabdymo metu šių transporto priemonių ir (ar) priekabų valstybinio registracijos numerio ženklai laikomi negaliojančiais.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-692](../../pakeitimai/2017/XIII-107.md), 2017-10-19, paskelbta TAR 2017-10-27, i. k. 2017-16995
 [Nr. XIII-1539](../../pakeitimai/2019/XIII-1539.md), 2018-10-18, paskelbta TAR 2018-10-25, i. k. 2018-16597
 [Nr. XIII-3218](../../pakeitimai/2020/XIII-3218.md), 2020-06-30, paskelbta TAR 2020-07-15, i. k. 2020-15754
+[Nr. XIV-2458](../../pakeitimai/2023/XIV-1445--2024-07-01.md), 2023-12-23, paskelbta TAR 2023-12-29, i. k. 2023-25950
 
 5. Neteko galios nuo 2018-05-20
 Straipsnio dalies naikinimas:
@@ -1956,9 +1981,11 @@ Straipsnio pakeitimai:
 
 8. Lietuvos Respublikos kelių transporto priemonių vairuotojų registro valdytoja – Vidaus reikalų ministerija.
 
-9. Eismo įvykių informacinės sistemos valdytojas – Policijos departamentas prie Vidaus reikalų ministerijos.
+9. Eismo įvykių informacinės sistemos valdytoja – Susisiekimo ministerija.
 Papildyta straipsniu:
 [Nr. XII-360](../../pakeitimai/2013/XII-360.md), 2013-06-13, Žin., 2013, Nr. 68-3401 (2013-06-28)
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1445](../../pakeitimai/2022/XIV-1445.md), 2022-10-10, paskelbta TAR 2022-10-19, i. k. 2022-21161
 
 Straipsnio pakeitimai:
 [Nr. XIII-403](../../pakeitimai/2017/XIII-403.md), 2017-06-01, paskelbta TAR 2017-06-09, i. k. 2017-09787
@@ -2608,6 +2635,11 @@ Lietuvos Respublikos saugaus eismo automobilių keliais įstatymo Nr. VIII-2043 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2451](../../pakeitimai/2023/XIV-2049.md), 2023-12-21, paskelbta TAR 2023-12-29, i. k. 2023-26031
 Lietuvos Respublikos saugaus eismo automobilių keliais įstatymo Nr. VIII-2043 2, 3, 10, 13, 15, 17, 19, 20, 22, 24, 25, 27-1, 29, 30 ir 33 straipsnių pakeitimo įstatymo Nr. XIV-1445 17 straipsnio pakeitimo įstatymas
+
+42.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2458](../../pakeitimai/2023/XIV-1445--2024-07-01.md), 2023-12-23, paskelbta TAR 2023-12-29, i. k. 2023-25950
+Lietuvos Respublikos saugaus eismo automobilių keliais įstatymo Nr. VIII-2043 6, 10, 22, 22-1, 23, 26 ir 27 straipsnių pakeitimo įstatymas
 
 Priedo pakeitimai:
 [Nr. XI-261](../../pakeitimai/2009/XI-261.md), 2009-05-14, Žin., 2009, Nr. 61-2405 (2009-05-26)
