@@ -51,7 +51,9 @@ Straipsnio dalies pakeitimai:
 
 12. Fizinio aktyvumo pratybos – fizinio aktyvumo specialisto vadovaujama aktyvi fizinė asmens veikla, nesiekiant pasirengti aukšto meistriškumo sporto varžyboms ir (ar) dalyvauti jose.
 
-13. Fizinio aktyvumo projektas – dokumentas, kuriame aprašoma laikina juridinio asmens veikla, siekiant unikalių ir konkrečių, su fiziniu aktyvumu susijusių kiekybinių ir (ar) kokybinių rezultatų, nurodomi šios veiklos tikslai, uždaviniai ir priemonės, jų įgyvendinimo terminai, laukiami rezultatai ir jiems pasiekti reikalingos lėšos ir jų šaltiniai.
+13. Fizinio aktyvumo projektas – dokumentas, kuriame aprašoma laikina, ne nuolatinio pobūdžio juridinio asmens veikla, siekiant konkrečių, su fiziniu aktyvumu susijusių kiekybinių ir (ar) kokybinių rezultatų, nurodomi šios veiklos tikslai, uždaviniai ir priemonės, jų įgyvendinimo terminai, laukiami rezultatai ir jiems pasiekti reikalingos lėšos ir jų šaltiniai.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2429](../../pakeitimai/2023/XIV-2429.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25651
 
 14. Fizinio aktyvumo specialistas – nustatytus reikalavimus atitinkantis specialistas, vadovaujantis asmens fizinio aktyvumo veiklai ir (arba) šviečiantis visuomenę sporto, fizinio aktyvumo ir taip pasiekiamo sveikatos stiprinimo klausimais.
 
@@ -71,7 +73,9 @@ Straipsnio dalies pakeitimai:
 
 22. Sporto bazė – statinys ar jo dalis, kurioje leidžiama fizinio aktyvumo ar aukšto meistriškumo sporto veikla.
 
-23. Sporto bazių pagerinimo projektas – dokumentas, kuriame aprašoma laikina juridinio asmens veikla, siekiant unikalių ir konkrečių, su sporto bazių pagerinimu susijusių kiekybinių ir (ar) kokybinių rezultatų, nurodomi šios veiklos tikslai, uždaviniai ir priemonės, jų įgyvendinimo terminai, laukiami rezultatai ir jiems pasiekti reikalingos lėšos ir jų šaltiniai.
+23. Sporto bazių pagerinimo projektas – dokumentas, kuriame aprašoma laikina, ne nuolatinio pobūdžio juridinio asmens veikla, siekiant konkrečių, su sporto bazių pagerinimu susijusių kiekybinių ir (ar) kokybinių rezultatų, nurodomi šios veiklos tikslai, uždaviniai ir priemonės, jų įgyvendinimo terminai, laukiami rezultatai ir jiems pasiekti reikalingos lėšos ir jų šaltiniai.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2429](../../pakeitimai/2023/XIV-2429.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25651
 
 24. Sporto klubas – juridinis asmuo ar jo padalinys, kurio tikslas – vienyti asmenis fiziniam aktyvumui, sveikai gyvensenai ir (ar) sportininkus, siekti kokybinių ir kiekybinių fizinio aktyvumo ir (ar) aukšto meistriškumo sporto rezultatų.
 
@@ -87,7 +91,9 @@ Straipsnio dalies pakeitimai:
 
 30. Strateginė sporto šaka – Lietuvos Respublikos švietimo, mokslo ir sporto ministro nustatytus kriterijus atitinkanti sporto šaka, kurios plėtojimui remti valstybė teikia prioritetą.
 
-31. Tarptautinių aukšto meistriškumo sporto varžybų projektas (toliau – tarptautinių sporto varžybų projektas) – dokumentas, kuriame aprašoma laikina juridinio asmens veikla, siekiant unikalių ir konkrečių, su tarptautinių aukšto meistriškumo sporto varžybų organizavimu Lietuvoje susijusių kiekybinių ir (ar) kokybinių rezultatų, nurodomi šios veiklos tikslai, uždaviniai ir priemonės, jų įgyvendinimo terminai, laukiami rezultatai ir jiems pasiekti reikalingos lėšos ir jų šaltiniai.
+31. Tarptautinių aukšto meistriškumo sporto varžybų projektas (toliau – tarptautinių sporto varžybų projektas) – dokumentas, kuriame aprašoma laikina juridinio asmens veikla, siekiant konkrečių, su tarptautinių aukšto meistriškumo sporto varžybų organizavimu Lietuvoje susijusių kiekybinių ir (ar) kokybinių rezultatų, nurodomi šios veiklos tikslai, uždaviniai ir priemonės, jų įgyvendinimo terminai, laukiami rezultatai ir jiems pasiekti reikalingos lėšos ir jų šaltiniai.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2429](../../pakeitimai/2023/XIV-2429.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25651
 
 32. Tarptautinė sporto šakos federacija – nevyriausybinė organizacija, pasaulio ar Europos mastu nustatanti pagrindines sporto šakos taisykles ir narystės pagrindu vienijanti keliose valstybėse įsteigtas ir tose valstybėse veiklą vykdančias šios sporto šakos federacijas.
 Straipsnio dalies pakeitimai:
@@ -806,3 +812,8 @@ Lietuvos Respublikos sporto įstatymo Nr. I-1151 pakeitimo įstatymo Nr. XIV-908
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1757](../../pakeitimai/2022/XIV-1757.md), 2022-12-22, paskelbta TAR 2023-01-04, i. k. 2023-00155
 Lietuvos Respublikos sporto įstatymo Nr. I-1151 17 straipsnio pakeitimo įstatymas
+
+21.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2429](../../pakeitimai/2023/XIV-2429.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25651
+Lietuvos Respublikos sporto įstatymo Nr. I-1151 2 straipsnio pakeitimo įstatymas
