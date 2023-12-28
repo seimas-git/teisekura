@@ -770,3 +770,8 @@ Lietuvos Respublikos viešojo sektoriaus atskaitomybės įstatymo Nr. X-1212 pak
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1612](../../pakeitimai/2022/XIV-1274.md), 2022-11-24, paskelbta TAR 2022-12-08, i. k. 2022-25037
 Lietuvos Respublikos viešojo sektoriaus atskaitomybės įstatymo Nr. X-1212 pakeitimo įstatymo Nr. XIII-3308 15 straipsnio pakeitimo įstatymo Nr. XIV-1274 pakeitimo įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2385](../../pakeitimai/2023/XIV-2385.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25631
+Lietuvos Respublikos viešojo sektoriaus atskaitomybės įstatymo Nr. X-1212 pakeitimo įstatymo Nr. XIII-3308 2 straipsnio pakeitimo įstatymas
