@@ -45,7 +45,9 @@ Straipsnio naikinimas:
 
 1. Zonos valdymo bendrovė veikia pagal Akcinių bendrovių įstatymą ir savo įstatus.
 
-2. Zonos valdymo bendrovės valdymo organai yra visuotinis akcininkų susirinkimas, valdyba ir administracija.
+2. Zonos valdymo bendrovės valdymo organai yra visuotinis akcininkų susirinkimas, valdyba ir bendrovės vadovas.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2398](../../pakeitimai/2023/XIV-2398.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25632
 
 3. Kaip zonos valdymo bendrovė gali būti įregistruota jau veikianti akcinė arba uždaroji akcinė bendrovė, pakeitusi ir nustatyta tvarka įregistravusi bendrovės įstatus.
 
@@ -64,7 +66,9 @@ Straipsnio naikinimas:
 Straipsnio dalies pakeitimai:
 [Nr. XI-738](../../pakeitimai/2010/XI-738.md), 2010-04-13, Žin., 2010, Nr. 48-2288 (2010-04-27), i. k. 1101010ISTA00XI-738
 
-6. Zonos valdymo bendrovės valdybos pirmininkas gali būti ir administracijos vadovu.
+6. Zonos valdymo bendrovės valdybos pirmininkas gali būti ir bendrovės vadovu.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2398](../../pakeitimai/2023/XIV-2398.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25632
 
 7. Zonos valdymo bendrovės valdyba atlieka šias zonos valdymo funkcijas:
 
@@ -90,14 +94,20 @@ Straipsnio dalies pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. X-262](../../pakeitimai/2005/X-262.md), 2005-06-21, Žin., 2005, Nr. 84-3106 (2005-07-12), i. k. 1051010ISTA000X-262
 
-11) suderinusi su Muitinės departamentu prie Finansų ministerijos, skelbia zonos teritorijos dalis laisvosiomis teritorijomis ir nustato šių teritorijų ribas.
+11) suderinusi su Muitinės departamentu prie Lietuvos Respublikos finansų ministerijos, skelbia zonos teritorijos dalis laisvosiomis teritorijomis ir nustato šių teritorijų ribas.
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2398](../../pakeitimai/2023/XIV-2398.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25632
 
 Straipsnio dalies pakeitimai:
 [Nr. IX-671](../../pakeitimai/2001/IX-671.md), 2001-12-18, Žin., 2001, Nr. 112-4087 (2001-12-30), i. k. 1011010ISTA00IX-671
 
-8. Zonos valdymo bendrovės administracija organizuoja ir vykdo zonos veiklą pagal bendrovės valdybos patvirtintą darbo reglamentą.
+8. Zonos valdymo bendrovės vadovas organizuoja ir vykdo zonos veiklą pagal bendrovės valdybos patvirtintą darbo reglamentą.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2398](../../pakeitimai/2023/XIV-2398.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25632
 
-9. Zonos valdymo bendrovės administracija:
+9. Zonos valdymo bendrovės vadovas:
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2398](../../pakeitimai/2023/XIV-2398.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25632
 
 1) atstovauja zonos valdymo bendrovei;
 
@@ -126,16 +136,19 @@ Straipsnio punkto pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. IX-671](../../pakeitimai/2001/IX-671.md), 2001-12-18, Žin., 2001, Nr. 112-4087 (2001-12-30), i. k. 1011010ISTA00IX-671
 
-10. Zonos valdymo bendrovė, jos valdymo organai ir vadovai atsako įstatymų nustatyta tvarka.
+10) dirba kitą valdybos jam pavestą darbą.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2398](../../pakeitimai/2023/XIV-2398.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25632
 
 8 straipsnis. Zonos valdymo bendrovės likvidavimas bei naujos bendrovės sudarymas
 
 1. Zonos valdymo bendrovė gali būti likviduojama Akcinių bendrovių įstatymo nustatytais atvejais.
 
-2. Atsiradus įstatymo nustatytam pagrindui likviduoti zonos valdymo bendrovę, naujai zonos valdymo bendrovei sudaryti Vyriausybė priima sprendimą skelbti tarptautinį konkursą steigėjų grupei parinkti. Šį konkursą organizuoja Lietuvos Respublikos ūkio ministerija, o naują konkurso komisiją ir nuostatus tvirtina Vyriausybė.
+2. Atsiradus įstatymo nustatytam pagrindui likviduoti zonos valdymo bendrovę, naujai zonos valdymo bendrovei sudaryti Vyriausybė priima sprendimą skelbti tarptautinį konkursą steigėjų grupei parinkti. Šį konkursą organizuoja Lietuvos Respublikos ekonomikos ir inovacijų ministerija, o naują konkurso komisiją sudaro ir nuostatus tvirtina Vyriausybė.
 Straipsnio dalies pakeitimai:
 [Nr. VIII-334](../../pakeitimai/1997/VIII-334.md), 1997-06-26, Žin., 1997, Nr. 65-1556 (1997-07-09), i. k. 0971010ISTAVIII-334
 [Nr. XI-738](../../pakeitimai/2010/XI-738.md), 2010-04-13, Žin., 2010, Nr. 48-2288 (2010-04-27), i. k. 1101010ISTA00XI-738
+[Nr. XIV-2398](../../pakeitimai/2023/XIV-2398.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25632
 
 3. Pagrindinės konkurso sąlygos:
 
@@ -208,3 +221,8 @@ Lietuvos Respublikos Kauno laisvosios ekonominės zonos įstatymo Nr. I-1591 3 s
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-518](../../pakeitimai/2017/XIII-518.md), 2017-06-27, paskelbta TAR 2017-06-30, i. k. 2017-11227
 Lietuvos Respublikos Kauno laisvosios ekonominės zonos įstatymo Nr. I-1591 7 straipsnio pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2398](../../pakeitimai/2023/XIV-2398.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25632
+Lietuvos Respublikos Kauno laisvosios ekonominės zonos įstatymo Nr. I-1591 3, 7 ir 8 straipsnių pakeitimo įstatymas
