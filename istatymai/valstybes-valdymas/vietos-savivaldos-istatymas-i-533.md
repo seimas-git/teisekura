@@ -314,7 +314,9 @@ SAVIVALDYBĖS TARYBOS NARIAI
 3. Savivaldybės tarybos narys visas valstybės politiko ir savivaldybės bendruomenės atstovo teises įgyja tik po to, kai prisiekia šio įstatymo nustatyta tvarka.
 
 4. Nustatomas toks išrinkto savivaldybės tarybos nario priesaikos tekstas:
-„Aš, (vardas, pavardė), prisiekiu gerbti ir vykdyti Konstituciją ir įstatymus, sąžiningai ir garbingai atlikti savo pareigas ir susilaikyti nuo veiksmų, pažeidžiančių savivaldybės gyventojų teises ir viešuosius interesus. Tepadeda man Dievas!“.
+„Aš, (vardas, pavardė), prisiekiu gerbti ir vykdyti Lietuvos Respublikos Konstituciją ir įstatymus, sąžiningai ir garbingai atlikti savo pareigas ir susilaikyti nuo veiksmų, pažeidžiančių savivaldybės gyventojų teises ir viešuosius interesus. Tepadeda man Dievas!“.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2460](../../pakeitimai/2023/XIV-2006.md), 2023-12-23, paskelbta TAR 2023-12-29, i. k. 2023-25954
 
 5. Prisiekti leidžiama ir be paskutinio sakinio.
 
@@ -818,8 +820,9 @@ Straipsnio dalies pakeitimai:
 26 straipsnis. Mero priesaika
 
 1. Nustatomas toks išrinkto mero priesaikos tekstas:
-
-„Aš, (vardas, pavardė), prisiekiu gerbti ir vykdyti Konstituciją ir įstatymus, sąžiningai ir garbingai atlikti savo pareigas ir susilaikyti nuo veiksmų, pažeidžiančių savivaldybės gyventojų teises ir viešuosius interesus. Tepadeda man Dievas!“.
+„Aš, (vardas, pavardė), prisiekiu gerbti ir vykdyti Lietuvos Respublikos Konstituciją ir įstatymus, sąžiningai ir garbingai atlikti savo pareigas ir susilaikyti nuo veiksmų, pažeidžiančių savivaldybės gyventojų teises ir viešuosius interesus. Tepadeda man Dievas!“.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2460](../../pakeitimai/2023/XIV-2006.md), 2023-12-23, paskelbta TAR 2023-12-29, i. k. 2023-25954
 
 2. Prisiekti leidžiama ir be paskutinio sakinio.
 
@@ -887,7 +890,7 @@ Straipsnio dalies pakeitimai:
 
 26) savo kompetencijos klausimais gali sudaryti darbo grupes iš savivaldybės tarybos narių šių sutikimu, savivaldybės administracijos valstybės tarnautojų ir darbuotojų, dirbančių pagal darbo sutartis, kitų savivaldybės teritorijoje veikiančių asmenų ir visuomenės atstovų;
 
-27) organizuoja savivaldybės tarybos narių, valstybės tarnautojų ir darbuotojų, dirbančių pagal darbo sutartis, kvalifikacijos tobulinimą.
+27) organizuoja savivaldybės tarybos narių, valstybės tarnautojų ir darbuotojų, dirbančių pagal darbo sutartis, kvalifikacijos tobulinimą;
 
 3. Meras turi nuolat bendrauti su savivaldybės nuolatiniais gyventojais. Meras reglamento nustatyta tvarka atsiskaito savivaldybės bendruomenei už savo veiklą. Ši informacija apie mero veiklos rezultatus įtraukiama į šio įstatymo 62 straipsnyje nurodytą savivaldybės metinių ataskaitų rinkinį.
 
@@ -2597,3 +2600,28 @@ Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 55 straipsnio pakeiti
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1730](../../pakeitimai/2022/XIV-1730.md), 2022-12-22, paskelbta TAR 2023-01-04, i. k. 2023-00145
 Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 6 ir 7 straipsnių pakeitimo įstatymas
+
+75.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2006](../../pakeitimai/2023/XIV-2006.md), 2023-05-25, paskelbta TAR 2023-06-09, i. k. 2023-11584
+Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 20, 35, 67 ir 68 straipsnių pakeitimo įstatymas
+
+76.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2246](../../pakeitimai/2023/XIV-2006.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22976
+Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 6, 15, 18, 21, 25, 27, 29, 33, 34, 38, 39, 43, 55, 60 ir 68 straipsnių pakeitimo įstatymas
+
+77.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2332](../../pakeitimai/2023/XIV-2006.md), 2023-12-14, paskelbta TAR 2023-12-22, i. k. 2023-25086
+Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 15, 27, 30 ir 34 straipsnių pakeitimo įstatymas
+
+78.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2328](../../pakeitimai/2023/XIV-2006.md), 2023-12-14, paskelbta TAR 2023-12-23, i. k. 2023-25315
+Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 15, 35 ir 66 straipsnių pakeitimo įstatymas
+
+79.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2460](../../pakeitimai/2023/XIV-2006.md), 2023-12-23, paskelbta TAR 2023-12-29, i. k. 2023-25954
+Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 8 ir 26 straipsnių pakeitimo įstatymas
