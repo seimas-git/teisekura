@@ -197,7 +197,9 @@ Papildyta straipsnio dalimi:
 
 4) atitinka minimalius patikimo mokesčių mokėtojo kriterijus;
 
-5) siekia išmatuojamo teigiamo socialinio poveikio visuomenei ar jos daliai, steigimo dokumente arba steigėjų patvirtintame dokumente yra nurodžiusi siekiamo socialinio poveikio tikslą (sprendžiamą socialinę problemą), išmatuojamo socialinio poveikio rodiklius, šių rodiklių vertinimo metodiką ir vieną kartą per kalendorinius metus vertina praėjusių kalendorinių metų veiklos socialinį poveikį, ir veiklą siekiant socialinio poveikio organizuoja konsultuodamasi (suteikdama galimybę teikti nuomonę ir pasiūlymus) su asmenimis, kuriems daromas socialinis poveikis organizacijos vykdoma veikla, ir su visuomene. Socialinio poveikio rezultatai turi būti patvirtinti nevyriausybinės organizacijos steigėjų ir skelbiami viešai. Socialinio poveikio matavimas taikomas tik toms nevyriausybinėms organizacijoms, kurių pagrindinis tikslas – teikti viešąsias paslaugas.
+5) siekia išmatuojamo teigiamo socialinio poveikio visuomenei ar jos daliai, steigimo dokumente arba steigėjų ar dalyvių patvirtintame dokumente yra nurodžiusi siekiamo socialinio poveikio tikslą (sprendžiamą socialinę problemą), išmatuojamo socialinio poveikio rodiklius, šių rodiklių vertinimo metodiką ir vieną kartą per kalendorinius metus vertina praėjusių kalendorinių metų veiklos socialinį poveikį, ir veiklą siekiant socialinio poveikio organizuoja konsultuodamasi (suteikdama galimybę teikti nuomonę ir pasiūlymus) su asmenimis, kuriems daromas socialinis poveikis organizacijos vykdoma veikla, ir su visuomene. Socialinio poveikio rezultatai turi būti patvirtinti nevyriausybinės organizacijos steigėjų ar dalyvių ir skelbiami viešai. Socialinio poveikio matavimas taikomas tik toms nevyriausybinėms organizacijoms, kurių pagrindinis tikslas – teikti viešąsias paslaugas.
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2461](../../pakeitimai/2023/XIV-2461.md), 2023-12-23, paskelbta TAR 2023-12-29, i. k. 2023-25956
 
 3. Vyriausybės įgaliota institucija, vertindama nevyriausybinės organizacijos, siekiančios būti pripažinta viešosios naudos nevyriausybine organizacija, veiklą, įvertina jos įstatus, Juridinių asmenų registrui pateiktas dvejų praėjusių ataskaitinių metų veiklos ataskaitas ir pateiktus vienų praėjusių kalendorinių metų veiklos socialinio poveikio rezultatus, jeigu nevyriausybinės organizacijos pagrindinis tikslas – teikti viešąsias paslaugas.
 
@@ -294,3 +296,8 @@ Lietuvos Respublikos nevyriausybinių organizacijų plėtros įstatymo Nr. XII-7
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-916](../../pakeitimai/2022/XIV-916.md), 2022-01-20, paskelbta TAR 2022-01-27, i. k. 2022-01289
 Lietuvos Respublikos nevyriausybinių organizacijų plėtros įstatymo Nr. XII-717 2, 5, 6, 7, 8 ir 9 straipsnių pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2461](../../pakeitimai/2023/XIV-2461.md), 2023-12-23, paskelbta TAR 2023-12-29, i. k. 2023-25956
+Lietuvos Respublikos nevyriausybinių organizacijų plėtros įstatymo Nr. XII-717 8 straipsnio pakeitimo įstatymas
