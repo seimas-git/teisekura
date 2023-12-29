@@ -59,7 +59,9 @@ Straipsnio punkto pakeitimai:
 
 1) kuriems Meno kūrėjo ir meno kūrėjų organizacijų statuso įstatymo nustatyta tvarka yra suteiktas meno kūrėjo statusas, teikiamos paramos dalykas yra piniginės lėšos, sudarančios pajamų mokesčio dalį iki 1,2 procento gyventojo pajamų mokesčio, mokėtino pagal metinę pajamų mokesčio deklaraciją, sumos, o jeigu nuolatinis Lietuvos gyventojas metinės pajamų mokesčio deklaracijos neteikia, – iki 1,2 procento mokestį išskaičiuojančio asmens išskaičiuoto pajamų mokesčio sumos;
 
-2) kurie Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka ir atvejais tiesiogiai dalyvauja likviduojant ekstremaliąją situaciją ir šalinant jos padarinius, teikiamos paramos dalykas yra piniginės lėšos, suteiktos paslaugos ir bet koks kitas turtas, įskaitant pagamintas ar įsigytas prekes.
+2) Neteko galios nuo 2023-12-30
+Straipsnio punkto naikinimas:
+[Nr. XIV-2465](../../pakeitimai/2023/XIV-2465.md), 2023-12-23, paskelbta TAR 2023-12-29, i. k. 2023-25958
 
 Straipsnio dalies pakeitimai:
 [Nr. XIV-104](../../pakeitimai/2020/XIV-104.md), 2020-12-22, paskelbta TAR 2020-12-30, i. k. 2020-29107
@@ -141,13 +143,16 @@ Straipsnio punkto pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-104](../../pakeitimai/2020/XIV-104.md), 2020-12-22, paskelbta TAR 2020-12-30, i. k. 2020-29107
 
-21. Paramos dalyko, nurodyto šio įstatymo 4 straipsnio 3 dalies 2 punkte, gavėjais gali būti fiziniai asmenys, kurie Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka ir atvejais tiesiogiai dalyvauja likviduojant ekstremaliąją situaciją ir šalinant jos padarinius. Fiziniai asmenys, kurie Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka ir atvejais tiesiogiai dalyvauja likviduojant ekstremaliąją situaciją ir šalinant jos padarinius, turi paramos gavėjo statusą ir jiems netaikomos šio įstatymo 13 straipsnio nuostatos.
+21. Neteko galios nuo 2023-12-30
+Straipsnio dalies naikinimas:
+[Nr. XIV-2465](../../pakeitimai/2023/XIV-2465.md), 2023-12-23, paskelbta TAR 2023-12-29, i. k. 2023-25958
 Papildyta straipsnio dalimi:
 [Nr. XIV-104](../../pakeitimai/2020/XIV-104.md), 2020-12-22, paskelbta TAR 2020-12-30, i. k. 2020-29107
 
-3. Šio straipsnio 1 ir 2 dalyse nurodyti asmenys tampa paramos gavėjais ir įgyja teisę gauti paramą tik šio įstatymo nustatyta tvarka gavę paramos gavėjo statusą. Šio straipsnio 21 dalyje nurodyti asmenys tampa paramos gavėjais ir įgyja teisę gauti paramą, kai Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka ir atvejais tiesiogiai dalyvauja likviduojant ekstremaliąją situaciją ir šalinant jos padarinius.
+3. Šio straipsnio 1 ir 2 dalyse nurodyti asmenys tampa paramos gavėjais ir įgyja teisę gauti paramą tik šio įstatymo nustatyta tvarka gavę paramos gavėjo statusą.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-104](../../pakeitimai/2020/XIV-104.md), 2020-12-22, paskelbta TAR 2020-12-30, i. k. 2020-29107
+[Nr. XIV-2465](../../pakeitimai/2023/XIV-2465.md), 2023-12-23, paskelbta TAR 2023-12-29, i. k. 2023-25958
 
 4. Paramos gavėjais gali būti Lietuvos Respublikos Vyriausybės (toliau – Vyriausybė) ar jos įgaliotos institucijos patvirtintame sąraše nurodytos užsienyje įsteigtos lietuvių bendruomenės ir kitos lietuviškos įstaigos ar organizacijos.
 
@@ -174,9 +179,10 @@ Straipsnio dalies pakeitimai:
 
 5. Paramos gavėjo prisiimami įsipareigojimai paramos teikėjui turi būti nurodyti sutartyje, kuria įforminamas paramos teikimas.
 
-6. Šio straipsnio nuostatos netaikomos fiziniams asmenims, kuriems Meno kūrėjo ir meno kūrėjų organizacijų statuso įstatymo nustatyta tvarka yra suteiktas meno kūrėjo statusas, ir šio įstatymo 7 straipsnio 21 dalyje nurodytiems fiziniams asmenims.
+6. Šio straipsnio nuostatos netaikomos fiziniams asmenims, kuriems Meno kūrėjo ir meno kūrėjų organizacijų statuso įstatymo nustatyta tvarka yra suteiktas meno kūrėjo statusas.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-104](../../pakeitimai/2020/XIV-104.md), 2020-12-22, paskelbta TAR 2020-12-30, i. k. 2020-29107
+[Nr. XIV-2465](../../pakeitimai/2023/XIV-2465.md), 2023-12-23, paskelbta TAR 2023-12-29, i. k. 2023-25958
 
 9 straipsnis. Labdaros ir paramos teikimo būdai
 
@@ -199,7 +205,9 @@ Straipsnio punkto pakeitimai:
 
 1) kuriems Meno kūrėjo ir meno kūrėjų organizacijų statuso įstatymo nustatyta tvarka yra suteiktas meno kūrėjo statusas, parama teikiama skiriant iki 1,2 procento gyventojo metinės pajamų mokesčio, mokėtino pagal metinę pajamų mokesčio deklaraciją, sumos, o jeigu nuolatinis Lietuvos gyventojas metinės pajamų mokesčio deklaracijos neteikia, – iki 1,2 procento mokestį išskaičiuojančio asmens išskaičiuoto pajamų mokesčio sumos;
 
-2) kurie Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka ir atvejais tiesiogiai dalyvauja likviduojant ekstremaliąją situaciją ir šalinant jos padarinius, parama teikiama šio straipsnio 1 dalies 1, 3, 4 ir 5 punktuose nurodytais būdais.
+2) Neteko galios nuo 2023-12-30
+Straipsnio punkto naikinimas:
+[Nr. XIV-2465](../../pakeitimai/2023/XIV-2465.md), 2023-12-23, paskelbta TAR 2023-12-29, i. k. 2023-25958
 
 Straipsnio dalies pakeitimai:
 [Nr. XIV-104](../../pakeitimai/2020/XIV-104.md), 2020-12-22, paskelbta TAR 2020-12-30, i. k. 2020-29107
@@ -366,7 +374,9 @@ Pakeistas straipsnio pavadinimas:
 
 3. Fiziniai asmenys, kuriems Meno kūrėjo ir meno kūrėjų organizacijų statuso įstatymo nustatyta tvarka yra suteiktas meno kūrėjo statusas ir kurie pagal šį įstatymą turi teisę gauti paramą, privalo atskirai tvarkyti pagal šį įstatymą gaunamos paramos apskaitą (joje nurodyti gautos paramos vertę ir kaip ši parama buvo panaudota) ir Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka ir terminais pateikti Valstybinei mokesčių inspekcijai metinę ataskaitą apie gautą paramą ir jos panaudojimą.
 
-31. Fiziniai asmenys, kurie Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka ir atvejais tiesiogiai dalyvauja likviduojant ekstremaliąją situaciją ir šalinant jos padarinius, turi teisę netvarkyti pagal šį įstatymą gaunamos ir panaudojamos paramos apskaitos, neprivalo atsiskaityti už gaunamą paramą ir (ar) jos panaudojimą ir jiems netaikomos šio straipsnio nuostatos.
+31. Neteko galios nuo 2023-12-30
+Straipsnio dalies naikinimas:
+[Nr. XIV-2465](../../pakeitimai/2023/XIV-2465.md), 2023-12-23, paskelbta TAR 2023-12-29, i. k. 2023-25958
 Papildyta straipsnio dalimi:
 [Nr. XIV-104](../../pakeitimai/2020/XIV-104.md), 2020-12-22, paskelbta TAR 2020-12-30, i. k. 2020-29107
 
@@ -635,3 +645,8 @@ Lietuvos Respublikos labdaros ir paramos įstatymo Nr. I-172 7 straipsnio pakeit
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1389](../../pakeitimai/2022/XIV-1389.md), 2022-07-19, paskelbta TAR 2022-07-20, i. k. 2022-15860
 Lietuvos Respublikos labdaros ir paramos įstatymo Nr. I-172 5, 7, 9-1 ir 10 straipsnių pakeitimo įstatymas
+
+32.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2465](../../pakeitimai/2023/XIV-2465.md), 2023-12-23, paskelbta TAR 2023-12-29, i. k. 2023-25958
+Lietuvos Respublikos labdaros ir paramos įstatymo Nr. I-172 4, 7, 8, 9 ir 11 straipsnių pakeitimo įstatymas
