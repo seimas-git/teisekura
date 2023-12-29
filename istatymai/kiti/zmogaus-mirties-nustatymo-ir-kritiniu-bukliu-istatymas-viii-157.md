@@ -68,17 +68,18 @@ Asmens mirties faktą nustato:
 
 1) asmens sveikatos priežiūros specialybių gydytojai;
 
-2) gydytojas patologas;
+2) gydytojų konsiliumas;
 
-3) gydytojas teismo medicinos ekspertas;
-Straipsnio punkto pakeitimai:
-[Nr. XIV-1085](../../pakeitimai/2022/XIV-1085.md), 2022-05-12, paskelbta TAR 2022-05-27, i. k. 2022-11381
+3) skubiosios nestacionarinės medicinos pagalbos įstaigų slaugos specialistai;
 
-4) gydytojų konsiliumas;
+4) slaugos specialistas, tiesiogiai atlikęs mirusio asmens sveikatos priežiūrą nesant gydytojo;
 
-5) skubios nestacionarinės medicinos pagalbos įstaigų slaugos specialistai;
+5) paramedikai;
 
-6) slaugos specialistas, tiesiogiai atlikęs mirusio asmens sveikatos priežiūrą nesant gydytojo.
+6) skubiosios medicinos pagalbos paramedikai.
+
+Straipsnio pakeitimai:
+[Nr. XIV-2432](../../pakeitimai/2023/XIV-2432.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25933
 
 5 straipsnis. Negrįžtamo žmogaus kraujotakos ir kvėpavimo nutrūkimo nustatymo sąlygos ir tvarka
 
@@ -361,3 +362,8 @@ Lietuvos Respublikos žmogaus mirties nustatymo ir kritinių būklių įstatymo 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1085](../../pakeitimai/2022/XIV-1085.md), 2022-05-12, paskelbta TAR 2022-05-27, i. k. 2022-11381
 Lietuvos Respublikos žmogaus mirties nustatymo ir kritinių būklių įstatymo Nr. VIII-157 4, 13, 14 ir 15 straipsnių pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2432](../../pakeitimai/2023/XIV-2432.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25933
+Lietuvos Respublikos žmogaus mirties nustatymo ir kritinių būklių įstatymo Nr. VIII-157 4 straipsnio pakeitimo įstatymas
