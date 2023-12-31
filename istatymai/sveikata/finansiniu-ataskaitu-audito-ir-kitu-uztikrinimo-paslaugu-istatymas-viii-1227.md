@@ -1446,7 +1446,9 @@ Straipsnio dalies pakeitimai:
 
 3. Savanoriškai neįvykdytas Įstaigos sprendimas dėl piniginės baudos vykdomas Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka.
 
-4. Kai Įstaiga priima sprendimą dėl šio įstatymo 56 straipsnio 4 dalies 5 punkte numatytos poveikio priemonės skyrimo, Įstaigos įgaliotas asmuo pateikia Vilniaus apygardos administraciniam teismui prašymą dėl šio sprendimo sankcionavimo. Prašyme turi būti nurodyti šio įstatymo 56 straipsnio 4 dalies 5 punkte nurodytų asmenų duomenys ir įtariamų pažeidimų pobūdis. Prie prašymo turi būti pridėti įrodymai, patvirtinantys įtariamus pažeidimus. Prašymas turi būti išnagrinėtas ir nutartis priimta ne vėliau kaip per 30 dienų nuo prašymo pateikimo momento. Jeigu Įstaiga nesutinka su Vilniaus apygardos administracinio teismo nutartimi atmesti prašymą, ji turi teisę per 7 dienas apskųsti nutartį Lietuvos vyriausiajam administraciniam teismui.
+4. Kai Įstaiga priima sprendimą dėl šio įstatymo 56 straipsnio 4 dalies 5 punkte numatytos poveikio priemonės skyrimo, Įstaigos įgaliotas asmuo pateikia pirmosios instancijos administraciniam teismui prašymą dėl šio sprendimo sankcionavimo. Prašyme turi būti nurodyti šio įstatymo 56 straipsnio 4 dalies 5 punkte nurodytų asmenų duomenys ir įtariamų pažeidimų pobūdis. Prie prašymo turi būti pridėti įrodymai, patvirtinantys įtariamus pažeidimus. Prašymas turi būti išnagrinėtas ir nutartis priimta ne vėliau kaip per 30 dienų nuo prašymo pateikimo momento. Jeigu Įstaiga nesutinka su teismo nutartimi atmesti prašymą, ji turi teisę per 7 dienas apskųsti nutartį Lietuvos vyriausiajam administraciniam teismui.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1588](../../pakeitimai/2023/XIV-1588.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25153
 
 5. Įstaiga, priėmusi sprendimą, kaip nustatyta šio straipsnio 4 dalyje, skirti šio įstatymo 56 straipsnio 4 dalies 5 punkte nustatytą poveikio priemonę, pagal Lietuvos banko bei Auditorių rūmų kas 6 mėnesius teikiamą informaciją tikrina, kaip yra vykdoma šio įstatymo 56 straipsnio 4 dalies 5 punkte nustatyta poveikio priemonė.
 
@@ -1859,8 +1861,6 @@ priedas
 
 Priedo pakeitimai:
 [Nr. XIV-2024](../../pakeitimai/2023/XIV-1588.md), 2023-06-01, paskelbta TAR 2023-06-14, i. k. 2023-11843
-
-part_98b6e673a4ae44218fc1a3526df80ae2_end
 
 Pakeitimai:
 
