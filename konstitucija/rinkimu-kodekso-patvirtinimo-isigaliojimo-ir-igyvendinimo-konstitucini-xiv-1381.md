@@ -1016,13 +1016,16 @@ KITOS RINKIMŲ KOMISIJOS
 
 1. Už darbo dieną rinkimų komisijose nustatomas atlyginimas pagal šiuos tarifus:
 
-1) apygardų, savivaldybių rinkimų komisijų pirmininkams – 0,62 Seimo patvirtinto tų metų pareiginės algos (atlyginimo) bazinio dydžio, kuris taikomas apskaičiuojant valstybės politikų, teisėjų, valstybės pareigūnų, valstybės tarnautojų, valstybės ir savivaldybių biudžetinių įstaigų darbuotojų pareigines algas (toliau – pareiginės algos bazinis dydis);
+1) apygardų, savivaldybių rinkimų komisijų pirmininkams – 0,067 Lietuvos Respublikos pareiginės algos (atlyginimo) bazinio dydžio nustatymo ir asignavimų darbo užmokesčiui perskaičiavimo įstatyme nustatyto pareiginės algos (atlyginimo) bazinio dydžio (toliau – pareiginės algos bazinis dydis);
 
-2) apygardų, savivaldybių rinkimų komisijų pirmininkų pavaduotojams, šių komisijų sekretoriams ir komisijų nariams – 0,5 pareiginės algos bazinio dydžio;
+2) apygardų, savivaldybių rinkimų komisijų pirmininkų pavaduotojams, šių komisijų sekretoriams ir komisijų nariams – 0,054 pareiginės algos bazinio dydžio;
 
-3) apylinkių rinkimų komisijų pirmininkams – 0,5 pareiginės algos bazinio dydžio;
+3) apylinkių rinkimų komisijų pirmininkams – 0,054 pareiginės algos bazinio dydžio;
 
-4) apylinkių rinkimų komisijų pirmininkų pavaduotojams, komisijų sekretoriams ir komisijų nariams – 0,4 pareiginės algos bazinio dydžio.
+4) apylinkių rinkimų komisijų pirmininkų pavaduotojams, komisijų sekretoriams ir komisijų nariams – 0,043 pareiginės algos bazinio dydžio.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2216](../pakeitimai/2023/XIV-2185--2024-01-01.md), 2023-11-07, paskelbta TAR 2023-11-10, i. k. 2023-21811
 
 2. Rinkimų komisijų nariams, pirmininkams, pirmininko pavaduotojams ir šių komisijų sekretoriams už darbą rinkimų komisijose atlyginama pagal darbo laiko apskaitos žiniaraščių duomenis neviršijant tai rinkimų komisijai nustatytų asignavimų darbo užmokesčiui. Darbo laiko apskaitos žiniaraščių rinkimų komisijose pildymo tvarką nustato Vyriausioji rinkimų komisija. Už darbo laiko apskaitos žiniaraščiuose pateiktų duomenų teisingumą atsako rinkimų komisijos pirmininkas. Darbui rinkimų komisijose netaikomi Darbo kodekse nustatyti darbo trukmės ribojimai.
 
@@ -1047,7 +1050,9 @@ BALSAVIMO KOMISIJOS
 
 5. Balsavimo komisijoms taikomi rinkimų komisijų veiklos principai.
 
-6. Balsavimo komisijų pirmininkai už darbo dieną balsavimo komisijose gauna 0,62 pareiginės algos bazinio dydžio atlyginimą, balsavimo komisijų nariai – 0,5 pareiginės algos bazinio dydžio atlyginimą.
+6. Balsavimo komisijų pirmininkai už darbo dieną balsavimo komisijose gauna 0,067 pareiginės algos bazinio dydžio atlyginimą, balsavimo komisijų nariai – 0,054 pareiginės algos bazinio dydžio atlyginimą.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2216](../pakeitimai/2023/XIV-2185--2024-01-01.md), 2023-11-07, paskelbta TAR 2023-11-10, i. k. 2023-21811
 
 VII SKYRIUS
 ASMENŲ, TURINČIŲ TEISĘ RINKTI, SĄRAŠAS. RINKĖJŲ SĄRAŠAI
@@ -3499,8 +3504,10 @@ Straipsnio punkto pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2185](../pakeitimai/2023/XIV-2185.md), 2023-10-10, paskelbta TAR 2023-10-25, i. k. 2023-20808
 
-6. Vyriausiosios rinkimų komisijos sprendimai dėl šio straipsnio 2 dalyje nurodytų skundų, taip pat dėl rinkimų politinės kampanijos dalyvio statuso praradimo, rinkėjų parašų rinkimo reikalavimų pažeidimo arba šios komisijos neveikimas per 3 dienas nuo jos sprendimo įsigaliojimo dienos arba nuo tos dienos, kai sprendimas turėjo būti priimtas, gali būti skundžiami Lietuvos vyriausiajam administraciniam teismui. Šis teismas šiuos skundus išnagrinėja per 3 dienas. Vyriausiosios rinkimų komisijos sprendimai dėl kitų šiame skirsnyje nurodytų sprendimų skundžiami Vilniaus apygardos administraciniam teismui įstatymų nustatyta tvarka.
+6. Vyriausiosios rinkimų komisijos sprendimai dėl šio straipsnio 2 dalyje nurodytų skundų, taip pat dėl rinkimų politinės kampanijos dalyvio statuso praradimo, rinkėjų parašų rinkimo reikalavimų pažeidimo arba šios komisijos neveikimas per 3 dienas nuo jos sprendimo įsigaliojimo dienos arba nuo tos dienos, kai sprendimas turėjo būti priimtas, gali būti skundžiami Lietuvos vyriausiajam administraciniam teismui. Šis teismas šiuos skundus išnagrinėja per 3 dienas. Vyriausiosios rinkimų komisijos sprendimai dėl kitų šiame skirsnyje nurodytų sprendimų skundžiami Regionų administraciniam teismui įstatymų nustatyta tvarka.
 Papildyta straipsnio dalimi:
+[Nr. XIV-2185](../pakeitimai/2023/XIV-2185.md), 2023-10-10, paskelbta TAR 2023-10-25, i. k. 2023-20808
+Straipsnio dalies pakeitimai:
 [Nr. XIV-2185](../pakeitimai/2023/XIV-2185.md), 2023-10-10, paskelbta TAR 2023-10-25, i. k. 2023-20808
 
 186 straipsnis. Skundų nagrinėjimo terminai apygardos, savivaldybės rinkimų komisijoje
@@ -3682,3 +3689,8 @@ Lietuvos Respublikos rinkimų kodekso 32, 64, 69, 76, 78, 79, 80, 81, 85, 87, 88
 Lietuvos Respublikos Seimas, Konstitucinis įstatymas
 [Nr. XIV-2217](../pakeitimai/2023/XIV-2217.md), 2023-11-07, paskelbta TAR 2023-11-10, i. k. 2023-21812
 Lietuvos Respublikos rinkimų kodekso 57 ir 61 straipsnių pakeitimo konstitucinis įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Konstitucinis įstatymas
+[Nr. XIV-2216](../pakeitimai/2023/XIV-2185--2024-01-01.md), 2023-11-07, paskelbta TAR 2023-11-10, i. k. 2023-21811
+Lietuvos Respublikos rinkimų kodekso 51 ir 52 straipsnių pakeitimo konstitucinis įstatymas
