@@ -99,7 +99,9 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1269](../../pakeitimai/2018/XIII-1269.md), 2018-06-14, paskelbta TAR 2018-06-26, i. k. 2018-10514
 
-6. Valstybinių parkų, valstybinių draustinių ir biosferos stebėsenos (monitoringo) teritorijose esančių draustinių, taip pat rekreacinių zonų teritorijose privačion nuosavybėn gali būti parduodami tik namų valdų, asmeninio ūkio, taip pat mėgėjų sodo ir sodininkų bendrijų bendrojo naudojimo žemės sklypai bei tarp privačios žemės sklypų įsiterpę žemės ūkio veiklai tinkami naudoti ne didesni kaip 1 ha žemės plotai. Šie įsiterpę žemės plotai privačion nuosavybėn be aukciono gali būti parduodami tik gretimų žemės sklypų savininkams, nesilaikant šio įstatymo 10 straipsnyje nustatytos eilės.
+6. Valstybinių draustinių, valstybinių parkų ir biosferos stebėsenos teritorijose esančių draustinių, rekreacinių zonų teritorijose esanti valstybinė žemė neparduodama, išskyrus atvejus, kai parduodami namų valdų, asmeninio ūkio, taip pat mėgėjų sodo ir sodininkų bendrijų bendrojo naudojimo žemės sklypai bei tarp privačios žemės sklypų įsiterpę žemės ūkio veiklai tinkami naudoti ne didesni kaip 1 ha žemės plotai. Šie įsiterpę žemės plotai privačion nuosavybėn be aukciono gali būti parduodami tik gretimų žemės sklypų savininkams, nesilaikant šio įstatymo 10 straipsnyje nustatytos eilės.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2125](../../pakeitimai/2023/XIV-2125.md), 2023-06-29, paskelbta TAR 2023-07-11, i. k. 2023-14313
 
 7. Sodininkų bendrijoms, šių bendrijų nariams ir kitiems asmenims valstybinė žemė parduodama Vyriausybės nustatyta tvarka. Sodininkų bendrijai skirtoje mėgėjų sodo teritorijoje ne aukciono būdu parduodama žemė, reikalinga bendro naudojimo statinių išdėstymui, rekreacijai. Fiziniams asmenims mėgėjų sodo teritorijoje ne aukciono būdu parduodami jų naudojami žemės sklypai. Tais atvejais, kai keičiant mėgėjų sodo teritorijos žemės valdos projektą ar teritorijų planavimo dokumentą atskiro žemės sklypo neįmanoma suformuoti ir atliekamos žemės nenumatoma naudoti sodininkų bendrijos bei visuomenės poreikiams, ji ne aukciono būdu pirmiausia parduodama sodų sklypų, kurie tiesiogiai ribojasi su parduodamu sklypu, savininkams, o jeigu šie atsisako, – kitiems sodų sklypų savininkams uždaro aukciono būdu arba, jeigu jis neįvyksta, atviro aukciono būdu.
 
@@ -121,13 +123,17 @@ Nr. VIII-1757, 00.06.27, Žin., 2000, Nr.56-1649 (00.07.12)
 
 2. Asmenims prie nuosavybės teise priklausančių pastatų ir statinių parduodami teritorijų planavimo dokumentuose ar žemės valdos projektuose nustatytų ploto ir ribų žemės sklypai. Kaimo gyvenamojoje vietovėje ir po 1995 m. birželio 1 d. miestams priskirtoje teritorijoje parduodami ne didesni kaip 2,0 ha sodybos (namų valdos) žemės sklypai. Kai pagal įstatymus atskiros sodybos (namų valdos) naudojamo žemės sklypo plotas ir ribos nebuvo nustatyti ir nėra parengtų techninės apskaitos bylų, parduodama atskiros sodybos (namų valdos) žemė, kurią užima sodybos statiniai, sodas, kiti sodybos želdiniai, kiemas ir sodyboje nuolat daržui naudojamas žemės sklypas. Paprastai parduodamas žemės sklypas turi būti sodybos teritorijoje, atitikti sodybos (namų valdos) eksploatacijos reikalavimus ir turi būti nustatytas teritorijų planavimo dokumentuose ar žemės valdos projektuose.
 
-3. Miesto gyvenamosiose vietovėse (iki 1995 m. birželio 1 d. miestams priskirtoje teritorijoje), išskyrus Neringos miestą, fiziniams asmenims, turintiems nuosavybės teise priklausančius gyvenamuosius namus, parduodami jų namų valdų naudojami žemės sklypai, pažymėti namų valdos techninės apskaitos bylose, teritorijų planavimo dokumentuose ar žemės valdos projektuose nustatytų ribų, bet ne didesni kaip 0,2 ha Vilniuje, Kaune, Klaipėdoje, Šiauliuose, Panevėžyje, Alytuje, Marijampolėje, Druskininkuose, Palangoje, Birštone ir ne didesni kaip 0,3 ha – kituose miestuose. Parduodamo žemės sklypo plotas Nacionalinės žemės tarnybos prie Aplinkos ministerijos (toliau – Nacionalinė žemės tarnyba) vadovo ar jo įgalioto teritorinio padalinio vadovo sprendimu gali būti padidintas, bet ne daugiau kaip atitinkamai iki 0,3 ha arba iki 0,4 ha ir parduotas visas naudojamas namų valdos žemės sklypas, jeigu šio žemės sklypo arba jo dalies pagal teritorijų planavimo dokumentus ar žemės valdos projektus nenumatoma panaudoti miesto ūkio, visuomenės poreikiams ar individualiai statybai suformavus atskirą atidalijamą žemės sklypą.
+3. Miesto gyvenamosiose vietovėse (iki 1995 m. birželio 1 d. miestams priskirtoje teritorijoje), išskyrus Neringos miestą, fiziniams asmenims, turintiems nuosavybės teise priklausančius gyvenamuosius namus, parduodami jų namų valdų naudojami žemės sklypai, pažymėti namų valdos techninės apskaitos bylose, teritorijų planavimo dokumentuose ar žemės valdos projektuose nustatytų ribų, bet ne didesni kaip 0,2 ha Vilniuje, Kaune, Klaipėdoje, Šiauliuose, Panevėžyje, Alytuje, Marijampolėje, Druskininkuose, Palangoje, Birštone ir ne didesni kaip 0,3 ha – kituose miestuose. Parduodamo žemės sklypo plotas Nacionalinės žemės tarnybos prie Aplinkos ministerijos (toliau – Nacionalinė žemės tarnyba) vadovo arba jo įgalioto viešojo administravimo funkcijas vykdančiame Nacionalinės žemės tarnybos padalinyje vadovaujamas pareigas einančio valstybės tarnautojo sprendimu gali būti padidintas, bet ne daugiau kaip atitinkamai iki 0,3 ha arba iki 0,4 ha ir parduotas visas naudojamas namų valdos žemės sklypas, jeigu šio žemės sklypo arba jo dalies pagal teritorijų planavimo dokumentus ar žemės valdos projektus nenumatoma panaudoti miesto ūkio, visuomenės poreikiams ar individualiai statybai suformavus atskirą atidalijamą žemės sklypą.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1312](../../pakeitimai/2022/XIV-1312.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15639
+[Nr. XIV-2125](../../pakeitimai/2023/XIV-2125.md), 2023-06-29, paskelbta TAR 2023-07-11, i. k. 2023-14313
+[Nr. XIV-2339](../../pakeitimai/2023/XIV-2125.md), 2023-12-14, paskelbta TAR 2023-12-23, i. k. 2023-25319
 
-4. Jeigu gyvenamasis namas priklauso keliems savininkams, fiziniams asmenims parduodamas bendras namų valdos naudojamas žemės sklypas, pažymėtas namų valdos techninės apskaitos byloje ir teritorijų planavimo dokumentuose ar žemės valdos projektuose, bet ne didesnis kaip 0,2 ha Vilniuje, Kaune, Klaipėdoje, Šiauliuose, Panevėžyje, Alytuje, Marijampolėje, Druskininkuose, Palangoje, Birštone ir ne didesnis kaip 0,3 ha – kituose miestuose. Parduodamo žemės sklypo plotas Nacionalinės žemės tarnybos vadovo ar jo įgalioto teritorinio padalinio vadovo sprendimu gali būti padidintas iki naudojamo namų valdos žemės sklypo viso ploto, bet negali būti didesnis kaip atitinkamai 0,2 ha arba 0,3 ha kiekvienam gyvenamojo namo dalies savininkui, jeigu šio žemės sklypo arba jo dalies pagal teritorijų planavimo dokumentus ar žemės valdos projektus nenumatoma panaudoti miesto ūkio, visuomenės poreikiams ar individualiai statybai suformavus atskirą atidalijamą žemės sklypą.
+4. Jeigu gyvenamasis namas priklauso keliems savininkams, fiziniams asmenims parduodamas bendras namų valdos naudojamas žemės sklypas, pažymėtas namų valdos techninės apskaitos byloje ir teritorijų planavimo dokumentuose ar žemės valdos projektuose, bet ne didesnis kaip 0,2 ha Vilniuje, Kaune, Klaipėdoje, Šiauliuose, Panevėžyje, Alytuje, Marijampolėje, Druskininkuose, Palangoje, Birštone ir ne didesnis kaip 0,3 ha – kituose miestuose. Parduodamo žemės sklypo plotas Nacionalinės žemės tarnybos vadovo arba jo įgalioto viešojo administravimo funkcijas vykdančiame Nacionalinės žemės tarnybos padalinyje vadovaujamas pareigas einančio valstybės tarnautojo sprendimu gali būti padidintas iki naudojamo namų valdos žemės sklypo viso ploto, bet negali būti didesnis kaip atitinkamai 0,2 ha arba 0,3 ha kiekvienam gyvenamojo namo dalies savininkui, jeigu šio žemės sklypo arba jo dalies pagal teritorijų planavimo dokumentus ar žemės valdos projektus nenumatoma panaudoti miesto ūkio, visuomenės poreikiams ar individualiai statybai suformavus atskirą atidalijamą žemės sklypą.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1312](../../pakeitimai/2022/XIV-1312.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15639
+[Nr. XIV-2125](../../pakeitimai/2023/XIV-2125.md), 2023-06-29, paskelbta TAR 2023-07-11, i. k. 2023-14313
+[Nr. XIV-2339](../../pakeitimai/2023/XIV-2125.md), 2023-12-14, paskelbta TAR 2023-12-23, i. k. 2023-25319
 
 5. Sodininkų bendrijų nariams ir kitiems sodų sklypų naudotojams mėgėjų sodo teritorijoje parduodami žemės sklypai formuojami pagal žemės valdos projektą ar teritorijų planavimo dokumentą ir turi būti ne didesni kaip 0,12 ha, išskyrus atvejus, kai žemė parduodama šio įstatymo 8 straipsnio 7 dalyje nustatyta tvarka ir sąlygomis.
 
@@ -295,9 +301,11 @@ Straipsnio pakeitimai:
 
 7. Asmeninio ūkio žemės sklypai paprastai projektuojami fizinių asmenų turėtoje žemės valdoje, jeigu ši yra asmeniniam ūkiui skirtoje teritorijoje.
 
-8. Į piliečiui grąžinamos natūra žemės, miško arba perduodamą neatlygintinai nuosavybėn lygiavertį turėtam žemės, miško sklypui plotą įskaitomas tokio pat dydžio jo privatizuojamas namų valdos (išskyrus namų valdas, už kurias nustatyta tvarka įmokėtos įmokos) žemės sklypas bei nustatyta tvarka skirtas ir naudojamas piliečio asmeniniam ūkiui žemės sklypas (išskyrus skirtus ir naudojamus piliečio asmeniniam ūkiui žemės sklypus, už kuriuos nustatyta tvarka ir sąlygomis įmokėtos įmokos). Piliečių, kuriems sugrąžinta žemė arba kurie turi teisę susigrąžinti didesnį kaip 3 ha žemės ūkio naudmenų plotą toje kadastro vietovėje, kurioje yra jų naudojama asmeninio ūkio žemė, naudojamas asmeninio ūkio žemės sklypas gali būti mažinamas iki Nacionalinės žemės tarnybos vadovo ar jo įgalioto teritorinio padalinio vadovo sprendimu nustatyto dydžio ir įskaitomas į jiems sugrąžinamos žemės plotą.
+8. Į piliečiui grąžinamos natūra žemės, miško arba perduodamą neatlygintinai nuosavybėn lygiavertį turėtam žemės, miško sklypui plotą įskaitomas tokio pat dydžio jo privatizuojamas namų valdos (išskyrus namų valdas, už kurias nustatyta tvarka įmokėtos įmokos) žemės sklypas bei nustatyta tvarka skirtas ir naudojamas piliečio asmeniniam ūkiui žemės sklypas (išskyrus skirtus ir naudojamus piliečio asmeniniam ūkiui žemės sklypus, už kuriuos nustatyta tvarka ir sąlygomis įmokėtos įmokos). Piliečių, kuriems sugrąžinta žemė arba kurie turi teisę susigrąžinti didesnį kaip 3 ha žemės ūkio naudmenų plotą toje kadastro vietovėje, kurioje yra jų naudojama asmeninio ūkio žemė, naudojamas asmeninio ūkio žemės sklypas gali būti mažinamas iki Nacionalinės žemės tarnybos vadovo arba jo įgalioto viešojo administravimo funkcijas vykdančiame Nacionalinės žemės tarnybos padalinyje vadovaujamas pareigas einančio valstybės tarnautojo sprendimu nustatyto dydžio ir įskaitomas į jiems sugrąžinamos žemės plotą.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1312](../../pakeitimai/2022/XIV-1312.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15639
+[Nr. XIV-2125](../../pakeitimai/2023/XIV-2125.md), 2023-06-29, paskelbta TAR 2023-07-11, i. k. 2023-14313
+[Nr. XIV-2339](../../pakeitimai/2023/XIV-2125.md), 2023-12-14, paskelbta TAR 2023-12-23, i. k. 2023-25319
 
 9. Rengiant žemės reformos žemėtvarkos projektą, asmeninio ūkio žemės sklypų vietos ir ribos gali būti keičiamos pagal Piliečių nuosavybės teisių į išlikusį nekilnojamąjį turtą atkūrimo įstatymą ir siekiant sukurti racionalių ribų žemės sklypus teritorijoje, kurią apima vietinis (kadastro vietovės) žemės reformos žemėtvarkos projektas. Asmeninio ūkio žemės sklypų, kurie buvo nuolat naudojami iki 1993 m. gruodžio 31 d., ribos ir vieta rengiant žemės reformos žemėtvarkos projektą gali būti keičiamos toje šių nuolat naudojamų žemės sklypų užimtoje teritorijoje Vyriausybės nustatyta tvarka. Kai naudojama asmeninio ūkio žemė yra bendruose plotuose, šie žemės sklypai projektuojami iš toje kadastro vietovėje esančios laisvos žemės fondo, o jeigu laisvos žemės fondo toje kadastro vietovėje nepakanka, šie sklypai projektuojami asmeniniam ūkiui naudojamoje teritorijoje.
 
@@ -324,17 +332,23 @@ IV skyrius
 
 16 straipsnis. Žemės reformos vykdytojai, jų teisės ir pareigos
 
-1. Žemės reformą įgyvendina Nacionalinė žemės tarnyba. Sprendimus grąžinti, perduoti, suteikti nuosavybėn neatlygintinai ir parduoti valstybinę žemę priima Nacionalinės žemės tarnybos vadovas ar jo įgaliotas teritorinio padalinio vadovas. Valstybinė žemė išnuomojama ar perduodama naudotis Civilinio kodekso ir Žemės įstatymo nustatyta tvarka.
+1. Žemės reformą įgyvendina Nacionalinė žemės tarnyba. Sprendimus grąžinti, perduoti, suteikti nuosavybėn neatlygintinai ir parduoti valstybinę žemę priima Nacionalinės žemės tarnybos vadovas arba jo įgaliotas viešojo administravimo funkcijas vykdančiame Nacionalinės žemės tarnybos padalinyje vadovaujamas pareigas einantis valstybės tarnautojas. Valstybinė žemė išnuomojama ar perduodama naudotis Civilinio kodekso ir Žemės įstatymo nustatyta tvarka.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1312](../../pakeitimai/2022/XIV-1312.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15639
+[Nr. XIV-2125](../../pakeitimai/2023/XIV-2125.md), 2023-06-29, paskelbta TAR 2023-07-11, i. k. 2023-14313
+[Nr. XIV-2339](../../pakeitimai/2023/XIV-2125.md), 2023-12-14, paskelbta TAR 2023-12-23, i. k. 2023-25319
 
 2. Žemės reformos žemėtvarkos projektų sudarymo techninių instrukcijų, normatyvų ir standartų parengimą, projektų autorių aprūpinimą žemėtvarkos, dirvožemių ir kitų tyrinėjimų kartografine ir geodezine medžiaga, taip pat žemės reformos informacijos kaupimą organizuoja Vyriausybės įgaliota institucija.
 
-3. Žemės reformos žemėtvarkos projektus gali rengti Europos Sąjungos valstybių narių ar Europos ekonominės erdvės valstybių (toliau – valstybė narė) piliečiai, kiti fiziniai asmenys, kurie naudojasi Europos Sąjungos teisės aktų jiems suteiktomis judėjimo valstybėse narėse teisėmis, valstybėje narėje įsteigti juridiniai asmenys ar kitos organizacijos, ar jų padaliniai. Valstybių narių piliečiai, kiti fiziniai asmenys, kurie naudojasi Europos Sąjungos teisės aktų jiems suteiktomis judėjimo teisėmis, gali rengti žemės reformos žemėtvarkos projektus turėdami jiems nustatyta tvarka išduotus kvalifikacijos pažymėjimus žemės reformos žemėtvarkos projektams rengti (toliau – kvalifikacijos pažymėjimas) arba kitos valstybės narės išduotą kvalifikacijos pažymėjimą ar kitą dokumentą, kuriuo suteikiama teisė rengti žemės reformos žemėtvarkos projektus. Valstybėse narėse įsteigti juridiniai asmenys ar kitos organizacijos, ar jų padaliniai gali rengti žemės reformos žemėtvarkos projektus, kai jų specialistas, dirbantis pagal darbo ar civilinę sutartį ir rengiantis žemės reformos žemėtvarkos projektus, turi jam nustatyta tvarka išduotą kvalifikacijos pažymėjimą arba kitos valstybės narės išduotą kvalifikacijos pažymėjimą ar kitą dokumentą, kuriuo suteikiama teisė rengti žemės reformos žemėtvarkos projektus. Tuo atveju, jeigu valstybės narės pilietis, kitas fizinis asmuo turi kitos valstybės narės kompetentingos institucijos išduotą kvalifikacijos pažymėjimą arba kitą dokumentą, įrodantį, kad jis turi teisę rengti žemės reformos žemėtvarkos projektus, reikalavimas tokį pažymėjimą gauti iš naujo netaikomas.
+3. Žemės reformos žemėtvarkos projektus gali rengti Europos Sąjungos valstybių narių ar Europos ekonominės erdvės valstybių (toliau – valstybė narė) piliečiai, kiti fiziniai asmenys, kurie naudojasi Europos Sąjungos teisės aktų jiems suteiktomis judėjimo valstybėse narėse teisėmis, valstybėje narėje įsteigti juridiniai asmenys ar kitos organizacijos, ar jų padaliniai. Valstybių narių piliečiai, kiti fiziniai asmenys, kurie naudojasi Europos Sąjungos teisės aktų jiems suteiktomis judėjimo teisėmis, gali rengti žemės reformos žemėtvarkos projektus turėdami jiems nustatyta tvarka išduotus kvalifikacijos pažymėjimus žemės reformos žemėtvarkos projektams rengti (toliau – kvalifikacijos pažymėjimas) arba kitos valstybės narės išduotą kvalifikacijos pažymėjimą ar kitą dokumentą, kuriuo suteikiama teisė rengti žemės reformos žemėtvarkos projektus. Valstybėse narėse įsteigti juridiniai asmenys ar kitos organizacijos, ar jų padaliniai gali rengti žemės reformos žemėtvarkos projektus, kai jų specialistas, dirbantis pagal darbo ar civilinę sutartį ir rengiantis žemės reformos žemėtvarkos projektus, turi jam nustatyta tvarka išduotą kvalifikacijos pažymėjimą arba kitos valstybės narės išduotą kvalifikacijos pažymėjimą ar kitą dokumentą, kuriuo suteikiama teisė rengti žemės reformos žemėtvarkos projektus. Jeigu valstybės narės pilietis, kitas fizinis asmuo turi kitos valstybės narės kompetentingos institucijos išduotą kvalifikacijos pažymėjimą arba kitą dokumentą, įrodantį, kad jis turi teisę rengti žemės reformos žemėtvarkos projektus, reikalavimas tokį pažymėjimą gauti iš naujo netaikomas. Šio įstatymo 20 straipsnio 2 dalyje nurodytą žemės reformos žemėtvarkos projekto sprendinių koregavimą gali atlikti ir Žemės įstatymo 41 straipsnio 3 dalies 2 punkte nurodyti asmenys, turintys kvalifikacijos pažymėjimus žemės reformos žemėtvarkos projektams rengti.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2125](../../pakeitimai/2023/XIV-2125.md), 2023-06-29, paskelbta TAR 2023-07-11, i. k. 2023-14313
 
 4. Kvalifikacijos pažymėjimai išduodami ne vėliau kaip per 30 kalendorinių dienų nuo visų dokumentų kvalifikacijos pažymėjimui gauti pateikimo dienos. Tuo atveju, jeigu į tinkamai pateiktą prašymą išduoti kvalifikacijos pažymėjimą kartu su visais kvalifikacijos pažymėjimui išduoti reikalingais dokumentais neatsakoma per šioje dalyje nustatytą terminą, laikoma, kad toks pažymėjimas yra išduotas.
 
-5. Kvalifikacijos pažymėjimai išduodami neterminuotam laikui asmenims, turintiems aukštąjį išsilavinimą, ne mažesnę kaip trejų metų darbo patirtį žemės reformos žemėtvarkos projektų rengimo srityje, kvalifikacijos tobulinimo kursuose išklausiusiems ne mažiau kaip 20 valandų paskaitų žemės reformos žemėtvarkos projektų rengimo tema, išlaikiusiems profesinių žinių, susijusių su žemės reformos žemėtvarkos projektų rengimu, patikrinimo testą. Iki 2015 m. birželio 30 d. kvalifikacijos pažymėjimas gali būti išduotas ir aukštesnįjį išsilavinimą turinčiam asmeniui, jeigu jis atitinka kitus šioje dalyje nustatytus kvalifikacinius reikalavimus. Profesinių žinių, susijusių su žemės reformos žemėtvarkos projektų rengimu, patikrinimo testas organizuojamas Vyriausybės nustatyta tvarka.
+5. Kvalifikacijos pažymėjimai išduodami neterminuotam laikui asmenims, turintiems aukštąjį išsilavinimą, ne mažesnę kaip 3 metų darbo patirtį žemės reformos žemėtvarkos projektų rengimo srityje, išlaikiusiems profesinių žinių, susijusių su žemės reformos žemėtvarkos projektų rengimu, patikrinimo testą. Profesinių žinių, susijusių su žemės reformos žemėtvarkos projektų rengimu, patikrinimo testas organizuojamas Vyriausybės nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2125](../../pakeitimai/2023/XIV-2125.md), 2023-06-29, paskelbta TAR 2023-07-11, i. k. 2023-14313
 
 6. Kvalifikacijos pažymėjimo turėtojas privalo per trejus metus nuo kvalifikacijos pažymėjimo išdavimo ir vėliau kas treji metai tobulinti kvalifikaciją pagal Vyriausybės įgaliotos institucijos patvirtintas mokymo programas.
 
@@ -358,35 +372,46 @@ Nr. VIII-1757, 00.06.27, Žin., 2000, Nr.56-1649 (00.07.12)
 
 17 straipsnis. Prašymų įsigyti valstybinės žemės ar ja naudotis nagrinėjimas
 
-Prašymus susigrąžinti nuosavybėn, gauti nuosavybėn neatlygintinai ir pirkti valstybinę žemę, mišką ir vandens telkinius nagrinėja ir sprendimus priima Nacionalinė žemės tarnyba. Prašymus išsinuomoti valstybinę žemę ir naudotis valstybine žeme nagrinėja ir sprendimus priima Nacionalinė žemės tarnyba, savivaldybių institucijos ar kita įstatymų nustatyta institucija Civilinio kodekso ir Žemės įstatymo nustatyta tvarka.
+Prašymus susigrąžinti nuosavybėn, gauti nuosavybėn neatlygintinai ir pirkti valstybinę žemę, mišką ir vandens telkinius nagrinėja ir sprendimus priima Nacionalinė žemės tarnyba. Prašymus išsinuomoti valstybinę žemę ir naudotis valstybine žeme nagrinėja ir sprendimus priima Nacionalinė žemės tarnyba, savivaldybių tarybos ar kita įstatymų nustatyta institucija Civilinio kodekso ir Žemės įstatymo nustatyta tvarka.
 
-Straipsnio pakeitimai:
-Nr. VIII-1757, 00.06.27, Žin., 2000, Nr.56-1649 (00.07.12)
-[Nr. IX-496](../../pakeitimai/2001/IX-496.md), 2001-08-03, Žin., 2001, Nr. 71-2524 (2001-08-17)
-[Nr. IX-1170](../../pakeitimai/2002/IX-1170.md), 2002-11-05, Žin., 2002, Nr. 112-4974 (2002-11-22)
-[Nr. XI-914](../../pakeitimai/2010/XI-914.md), 2010-06-18, Žin., 2010, Nr. 72-3618 (2010-06-22)
 Straipsnio pakeitimai:
 [Nr. XIV-1312](../../pakeitimai/2022/XIV-1312.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15639
+[Nr. XIV-2125](../../pakeitimai/2023/XIV-2125.md), 2023-06-29, paskelbta TAR 2023-07-11, i. k. 2023-14313
 
-18 straipsnis. Skundų dėl žemės reformos vykdytojų sprendimų pateikimo ir nagrinėjimo tvarka
+18 straipsnis. Skundų dėl žemės reformos vykdytojų sprendimų ir (ar) dėl valstybinės žemės patikėtinių veiklos, susijusios su valstybinės žemės patikėjimo teisės įgyvendinimu, pateikimo ir nagrinėjimo tvarka
+Pakeistas straipsnio pavadinimas:
+[Nr. XIV-2125](../../pakeitimai/2023/XIV-2125.md), 2023-06-29, paskelbta TAR 2023-07-11, i. k. 2023-14313
 
 1. Sprendimus dėl valstybinės žemės įsigijimo, nuomos ar perdavimo neatlygintinai naudotis asmenys gali skųsti teismui.
 
-2. Skundus dėl žemės reformos metu suformuotų žemės sklypų tinkamumo, žemės privatizavimui, nuomai ir perdavimui neatlygintinai naudotis parengtų dokumentų ir įstatymų, kitų teisės aktų reikalavimų neatitikties iki sprendimo dėl valstybinės žemės įsigijimo, nuomos ar perdavimo neatlygintinai naudotis priėmimo nagrinėja Nacionalinės žemės tarnybos teritoriniai padaliniai.
+2. Skundus dėl žemės reformos metu suformuotų žemės sklypų tinkamumo, žemės privatizavimui, nuomai ir perdavimui neatlygintinai naudotis parengtų dokumentų ir įstatymų, kitų teisės aktų reikalavimų neatitikties iki sprendimo dėl valstybinės žemės įsigijimo, nuomos ar perdavimo neatlygintinai naudotis priėmimo nagrinėja Nacionalinės žemės tarnybos administracijos padaliniai.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2125](../../pakeitimai/2023/XIV-2125.md), 2023-06-29, paskelbta TAR 2023-07-11, i. k. 2023-14313
 
-3. Nacionalinės žemės tarnybos teritorinių padalinių vadovų sprendimai ir veiksmai ar neveikimas, išskyrus sprendimus atkurti nuosavybės teises, suteikti žemės sklypą nuosavybėn neatlygintinai, parduoti, išnuomoti ar perduoti naudotis neatlygintinai žemės sklypą, skundžiami Nacionalinės žemės tarnybos vadovui išankstinio ginčų nagrinėjimo ne teismo tvarka.
+3. Nacionalinės žemės tarnybos vadovo arba jo įgalioto viešojo administravimo funkcijas vykdančiame Nacionalinės žemės tarnybos padalinyje vadovaujamas pareigas einančio valstybės tarnautojo sprendimai ir veiksmai ar neveikimas, išskyrus sprendimus atkurti nuosavybės teises, suteikti žemės sklypą nuosavybėn neatlygintinai, parduoti, išnuomoti ar perduoti naudotis neatlygintinai žemės sklypą, skundžiami Nacionalinės žemės tarnybos vadovui išankstinio ginčų nagrinėjimo ne teismo tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2125](../../pakeitimai/2023/XIV-2125.md), 2023-06-29, paskelbta TAR 2023-07-11, i. k. 2023-14313
+[Nr. XIV-2339](../../pakeitimai/2023/XIV-2125.md), 2023-12-14, paskelbta TAR 2023-12-23, i. k. 2023-25319
 
 4. Nacionalinės žemės tarnybos vadovo priimtas sprendimas gali būti skundžiamas Administracinių bylų teisenos įstatymo nustatyta tvarka.
 
-5. Nacionalinės žemės tarnybos vadovui paduoto skundo dėl Nacionalinės žemės tarnybos teritorinio padalinio vadovo priimto sprendimo, veiksmų ar neveikimo forma ir turinys turi atitikti Administracinių bylų teisenos įstatymo nustatytus reikalavimus.
+5. Neteko galios nuo 2024-01-01
+Straipsnio dalies naikinimas:
+[Nr. XIV-2125](../../pakeitimai/2023/XIV-2125.md), 2023-06-29, paskelbta TAR 2023-07-11, i. k. 2023-14313
 
-6. Skundas Nacionalinės žemės tarnybos vadovui paduodamas per 20 darbo dienų nuo skundžiamo Nacionalinės žemės tarnybos teritorinio padalinio vadovo sprendimo įteikimo suinteresuotam asmeniui, atliktų veiksmų ar atsisakymo juos atlikti (neveikimo) dienos. Jeigu suinteresuotas asmuo praleidžia nustatytą skundo padavimo terminą dėl priežasčių, kurias Nacionalinės žemės tarnybos vadovas pripažįsta svarbiomis, šis terminas Nacionalinės žemės tarnybos vadovo sprendimu gali būti atnaujintas. Su pareiškimu dėl skundo padavimo termino atnaujinimo turi būti pateikiamas ir skundas, kurio padavimo terminas praleistas.
+6. Skundas Nacionalinės žemės tarnybos vadovui paduodamas per 20 darbo dienų nuo skundžiamo Nacionalinės žemės tarnybos vadovo arba jo įgalioto viešojo administravimo funkcijas vykdančiame Nacionalinės žemės tarnybos padalinyje vadovaujamas pareigas einančio valstybės tarnautojo sprendimo įteikimo suinteresuotam asmeniui, atliktų veiksmų ar atsisakymo juos atlikti (neveikimo) dienos. Jeigu suinteresuotas asmuo praleidžia nustatytą skundo padavimo terminą dėl priežasčių, kurias Nacionalinės žemės tarnybos vadovas pripažįsta svarbiomis, šis terminas Nacionalinės žemės tarnybos vadovo sprendimu gali būti atnaujintas. Su pareiškimu dėl skundo padavimo termino atnaujinimo turi būti pateikiamas ir skundas, kurio padavimo terminas praleistas.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2125](../../pakeitimai/2023/XIV-2125.md), 2023-06-29, paskelbta TAR 2023-07-11, i. k. 2023-14313
+[Nr. XIV-2339](../../pakeitimai/2023/XIV-2125.md), 2023-12-14, paskelbta TAR 2023-12-23, i. k. 2023-25319
 
 7. Nacionalinės žemės tarnybos vadovui paduoti skundai turi būti išnagrinėti per 20 darbo dienų.
 
 8. Skundų nagrinėjimo taisykles tvirtina Nacionalinės žemės tarnybos vadovas.
 
-9. Jeigu nustatoma, kad sprendimai dėl nuosavybės teisių į žemę atkūrimo ar valstybinės žemės suteikimo nuosavybėn neatlygintinai, pardavimo, nuomos, perdavimo neatlygintinai naudotis priimti pažeidžiant įstatymų nustatytą tvarką ir jeigu dėl to nekyla ginčų, sprendimą gali panaikinti arba pakeisti jį priėmęs Nacionalinės žemės tarnybos vadovas ar jo įgaliotas teritorinio padalinio vadovas.
+9. Jeigu nustatoma, kad sprendimai dėl nuosavybės teisių į žemę atkūrimo ar valstybinės žemės suteikimo nuosavybėn neatlygintinai, pardavimo, nuomos, perdavimo neatlygintinai naudotis priimti pažeidžiant įstatymų nustatytą tvarką ir jeigu dėl to nekyla ginčų, sprendimą gali panaikinti arba pakeisti jį priėmęs Nacionalinės žemės tarnybos vadovas arba jo įgaliotas viešojo administravimo funkcijas vykdančiame Nacionalinės žemės tarnybos padalinyje vadovaujamas pareigas einantis valstybės tarnautojas.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2125](../../pakeitimai/2023/XIV-2125.md), 2023-06-29, paskelbta TAR 2023-07-11, i. k. 2023-14313
+[Nr. XIV-2339](../../pakeitimai/2023/XIV-2125.md), 2023-12-14, paskelbta TAR 2023-12-23, i. k. 2023-25319
 
 10. Institucija, atstovaujanti valstybei sudarant valstybinės žemės perleidimo, nuomos ar panaudos sandorius, privalo kontroliuoti, kaip vykdomos sandorių sąlygos, o nustačiusi, kad kita sandorio šalis jų nevykdo, – inicijuoti sandorio nutraukimą įstatymų nustatyta tvarka arba taikyti kitus įstatymų nustatytus šalių teisių ir interesų gynimo būdus.
 Straipsnio pakeitimai:
@@ -396,6 +421,10 @@ Nr. VIII-1757, 00.06.27, Žin., 2000, Nr.56-1649 (00.07.12)
 [Nr. IX-1171](../../pakeitimai/2002/IX-1170.md), 2002-11-05, Žin., 2002, Nr. 112-4975 (2002-11-22)
 [Nr. XI-914](../../pakeitimai/2010/XI-914.md), 2010-06-18, Žin., 2010, Nr. 72-3618 (2010-06-22)
 
+11. Skundus dėl valstybinės žemės patikėtinių veiklos, susijusios su valstybinės žemės patikėjimo teisės įgyvendinimu, Nacionalinė žemės tarnyba nagrinėja Žemės įstatymo nustatyta tvarka.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2125](../../pakeitimai/2023/XIV-2125.md), 2023-06-29, paskelbta TAR 2023-07-11, i. k. 2023-14313
+
 Straipsnio pakeitimai:
 [Nr. XIV-1312](../../pakeitimai/2022/XIV-1312.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15639
 
@@ -404,21 +433,29 @@ V skyrius
 
 19 straipsnis. Žemės reformos žemėtvarkos projektų sudarymas ir žemės servitutų nustatymas
 
-1. Žemės reformai reikalingi žemės reformos žemėtvarkos projektai rengiami ir tvirtinami Vyriausybės nustatyta tvarka pagal aplinkos ministro patvirtintą metodiką, suderintą su žemės ūkio ministru. Kai priėmus sprendimą dėl žemės reformos žemėtvarkos projektui rengti parinktos teritorijos ribų patvirtinimo pateikta iki 10 prašymų atkurti nuosavybės teises į žemę, mišką ir vandens telkinius, suteikti nuosavybėn neatlygintinai, parduoti, išnuomoti, perduoti neatlygintinai naudotis ar patikėjimo teise valstybinę žemę, aplinkos ministro, suderinus su žemės ūkio ministru, nustatyta tvarka pagal šio įstatymo 10 straipsnyje nustatytą eiliškumą rengiami žemės sklypų planai, kurie prilyginami žemės reformos žemėtvarkos projektams.
+1. Žemės reformai reikalingi žemės reformos žemėtvarkos projektai rengiami ir tvirtinami Vyriausybės nustatyta tvarka pagal aplinkos ministro tvirtinamą metodiką. Kai priėmus sprendimą dėl žemės reformos žemėtvarkos projektui rengti parinktos teritorijos ribų patvirtinimo pateikta iki 10 prašymų atkurti nuosavybės teises į žemę, mišką ir vandens telkinius, suteikti nuosavybėn neatlygintinai, parduoti, išnuomoti, perduoti neatlygintinai naudotis ar patikėjimo teise valstybinę žemę, aplinkos ministro nustatyta tvarka pagal šio įstatymo 10 straipsnyje nustatytą eiliškumą rengiami žemės sklypų planai, kurie prilyginami žemės reformos žemėtvarkos projektams.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1312](../../pakeitimai/2022/XIV-1312.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15639
+[Nr. XIV-2125](../../pakeitimai/2023/XIV-2125.md), 2023-06-29, paskelbta TAR 2023-07-11, i. k. 2023-14313
 
 2. Žemės reformos žemėtvarkos projektai, kuriuose projektuojami žemės sklypai piliečių nuosavybės teisėms atkurti ir naudojami asmeninio ūkio žemės sklypai, rengiami ir įgyvendinami valstybės lėšomis, o kitais atvejais – fizinių ar juridinių asmenų, užsienio organizacijų, juridinių asmenų ar užsienio organizacijų filialų lėšomis, išskyrus Žemės įstatymo 22 straipsnio 2 dalies 8 punkte nustatytą atvejį. Žemės reformos žemėtvarkos projektai, kuriuose suprojektuoti žemės sklypai piliečių nuosavybės teisėms atkurti ir naudojami asmeninio ūkio žemės sklypai, fizinių asmenų pageidavimu gali būti įgyvendinami jų lėšomis. Asmenų lėšomis atliekamų žemės reformos žemėtvarkos projektų rengimo ir įgyvendinimo darbų apmokėjimo tvarką nustato Vyriausybė.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1878](../../pakeitimai/2023/XIV-1878.md), 2023-04-06, paskelbta TAR 2023-04-19, i. k. 2023-07543
 
-3. Žemės sklypų, suprojektuotų grąžinti natūra bendrosios nuosavybės teise, padalijimo projektai rengiami piliečių lėšomis žemės ūkio ministro kartu su aplinkos ministru nustatyta tvarka.
+3. Žemės sklypų, suprojektuotų grąžinti natūra bendrosios nuosavybės teise, padalijimo projektai rengiami piliečių lėšomis aplinkos ministro nustatyta tvarka.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1312](../../pakeitimai/2022/XIV-1312.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15639
+[Nr. XIV-2125](../../pakeitimai/2023/XIV-2125.md), 2023-06-29, paskelbta TAR 2023-07-11, i. k. 2023-14313
 
-4. Žemės reformos žemėtvarkos projektams rengti parinktų teritorijų ribas ir šių projektų parengimo terminus tvirtina Nacionalinės žemės tarnybos vadovas ar jo įgaliotas teritorinio padalinio vadovas.
+31. Žemės reformos žemėtvarkos projektai ar jiems prilyginami žemės sklypų planai, kuriuose projektuojami žemės sklypai, piliakalniams ir kitoms nekilnojamosioms kultūros vertybėms tvarkyti ir apsaugoti gali būti rengiami ir įgyvendinami valstybės lėšomis, kai gauti savivaldybių administracijų prašymai perduoti savivaldybėms šiuos sklypus patikėjimo teise.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2125](../../pakeitimai/2023/XIV-2125.md), 2023-06-29, paskelbta TAR 2023-07-11, i. k. 2023-14313
+
+4. Žemės reformos žemėtvarkos projektams rengti parinktų teritorijų ribas ir šių projektų parengimo terminus tvirtina Nacionalinės žemės tarnybos vadovas arba jo įgaliotas viešojo administravimo funkcijas vykdančiame Nacionalinės žemės tarnybos padalinyje vadovaujamas pareigas einantis valstybės tarnautojas.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1312](../../pakeitimai/2022/XIV-1312.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15639
+[Nr. XIV-2125](../../pakeitimai/2023/XIV-2125.md), 2023-06-29, paskelbta TAR 2023-07-11, i. k. 2023-14313
+[Nr. XIV-2339](../../pakeitimai/2023/XIV-2125.md), 2023-12-14, paskelbta TAR 2023-12-23, i. k. 2023-25319
 
 5. Žemės reformos žemėtvarkos projektuose suprojektuojami grąžinamos, perduodamos arba suteikiamos nuosavybėn neatlygintinai žemės sklypai, tarp jų ir fizinių ar juridinių asmenų, užsienio organizacijų, juridinių asmenų ar užsienio organizacijų filialų naudojami nuosavybės teise ir reikalingi turimiems pastatams bei statiniams eksploatuoti, taip pat leistos pirkti ir nuomoti iš valstybės žemės sklypai, nustatomi jų plotai ir ribos, suprojektuojamas bendrojo naudojimo kelių tinklas, žemės sklypams nustatoma pagrindinė žemės naudojimo paskirtis, žemės servitutai ir žemės naudojimo sąlygos.
 
@@ -440,15 +477,20 @@ Nr. VIII-1757, 00.06.27, Žin., 2000, Nr.56-1649 (00.07.12)
 [Nr. XI-914](../../pakeitimai/2010/XI-914.md), 2010-06-18, Žin., 2010, Nr. 72-3618 (2010-06-22)
 [Nr. XII-414](../../pakeitimai/2013/XII-414.md), 2013-06-27, Žin., 2013, Nr. 76-3831 (2013-07-16)
 
-20 straipsnis. Žemės reformos žemėtvarkos projektų svarstymo, derinimo ir tvirtinimo tvarka
+20 straipsnis. Žemės reformos žemėtvarkos projektų svarstymo, derinimo, tikrinimo, tvirtinimo ir koregavimo tvarka
 
-Apie žemės reformos žemėtvarkos projektus skelbiama viešai, šie projektai svarstomi ir derinami žemės reformos žemėtvarkos projektų rengimo metodikoje nustatyta tvarka, nepažeidžiant fizinių ir juridinių asmenų ar jų grupių, savivaldybių ir valstybės interesų ir teisių, užtikrinant gamtos ir jos išteklių apsaugą, atsižvelgiant į aplinkosaugos ir paveldosaugos reikalavimus. Suderintus žemės reformos žemėtvarkos projektus tvirtina Nacionalinės žemės tarnybos vadovas ar jo įgaliotas teritorinio padalinio vadovas.
-Straipsnio pakeitimai:
-[Nr. XI-914](../../pakeitimai/2010/XI-914.md), 2010-06-18, Žin., 2010, Nr. 72-3618 (2010-06-22)
-[Nr. XII-414](../../pakeitimai/2013/XII-414.md), 2013-06-27, Žin., 2013, Nr. 76-3831 (2013-07-16)
+1. Apie žemės reformos žemėtvarkos projektus skelbiama viešai. Šie projektai svarstomi ir derinami žemės reformos žemėtvarkos projektų rengimo metodikoje nustatyta tvarka, atsižvelgiant į fizinių ir juridinių asmenų ar jų grupių, savivaldybių ir valstybės interesus ir nepažeidžiant jų teisių, užtikrinant gamtos ir jos išteklių apsaugą, atsižvelgiant į aplinkosaugos ir paveldosaugos reikalavimus. Suderintus ir Nacionalinės žemės tarnybos patikrintus žemės reformos žemėtvarkos projektus tvirtina Nacionalinės žemės tarnybos vadovas arba jo įgaliotas viešojo administravimo funkcijas vykdančiame Nacionalinės žemės tarnybos padalinyje vadovaujamas pareigas einantis valstybės tarnautojas.
+
+2. Patvirtinto žemės reformos žemėtvarkos projekto sprendinių koregavimą aplinkos ministro tvirtinamoje žemės reformos žemėtvarkos projektų rengimo metodikoje nustatyta tvarka Nacionalinė žemės tarnyba organizuoja šiais atvejais:
+
+1) nustačius žemės reformos žemėtvarkos projekto sprendinių technines klaidas – skaičiavimo, faktinių duomenų neatitikties šio projekto sprendiniams ar kitas klaidas, kurias galima ištaisyti nepažeidžiant teisės aktų reikalavimų ir nesuvaržant trečiųjų asmenų teisių ir teisėtų interesų, arba gavus šių asmenų rašytinius pritarimus (susitarimus) dėl šio projekto sprendinių koregavimo;
+
+2) kai formuojant žemės sklypą Žemės įstatymo 22 straipsnio 2 dalies 8 punkte nurodytais atvejais nebuvo žemės reformos žemėtvarkos projekte nustatyti servitutai. Nustatant servitutus šiame punkte nurodytais atvejais, žemės sklypo, kuriame nustatomas servitutas, savininko arba valstybinės ar savivaldybės žemės patikėtinio sutikimas dėl žemės reformos žemėtvarkos projekto sprendinių ir jų įgyvendinimo neprivalomas.
 
 Straipsnio pakeitimai:
 [Nr. XIV-1312](../../pakeitimai/2022/XIV-1312.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15639
+[Nr. XIV-2125](../../pakeitimai/2023/XIV-2125.md), 2023-06-29, paskelbta TAR 2023-07-11, i. k. 2023-14313
+[Nr. XIV-2339](../../pakeitimai/2023/XIV-2125.md), 2023-12-14, paskelbta TAR 2023-12-23, i. k. 2023-25319
 
 21 straipsnis. Žemės sklypų ženklinimas ir žemės nuosavybės bei žemės naudojimo teisės dokumentų išdavimas
 
@@ -703,3 +745,13 @@ Lietuvos Respublikos žemės reformos įstatymo Nr. I-1607 15 straipsnio pakeiti
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1878](../../pakeitimai/2023/XIV-1878.md), 2023-04-06, paskelbta TAR 2023-04-19, i. k. 2023-07543
 Lietuvos Respublikos žemės reformos įstatymo Nr. I-1607 19 straipsnio pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2125](../../pakeitimai/2023/XIV-2125.md), 2023-06-29, paskelbta TAR 2023-07-11, i. k. 2023-14313
+Lietuvos Respublikos žemės reformos įstatymo Nr. I-1607 8, 9, 15, 16, 17, 18, 19 ir 20 straipsnių pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2339](../../pakeitimai/2023/XIV-2125.md), 2023-12-14, paskelbta TAR 2023-12-23, i. k. 2023-25319
+Lietuvos Respublikos žemės reformos įstatymo Nr. I-1607 8, 9, 15, 16, 17, 18, 19 ir 20 straipsnių pakeitimo įstatymo Nr. XIV-2125 2, 3, 4, 6, 7 ir 8 straipsnių pakeitimo įstatymas
