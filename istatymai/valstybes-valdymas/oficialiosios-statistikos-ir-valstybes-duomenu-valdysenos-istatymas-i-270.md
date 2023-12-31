@@ -129,11 +129,15 @@ Straipsnio dalies pakeitimai:
 
 5 straipsnis. Valstybės duomenų agentūra
 
-1. Valstybės duomenų agentūra yra Lietuvos Respublikos Vyriausybės įstaiga, dalyvaujanti formuojant valstybės politiką finansų ministrui pavestose oficialiosios statistikos valdymo srityje ir valstybės duomenų valdysenos srityje, įgyvendinanti šią politiką ir koordinuojanti oficialiosios statistikos rengimą pagal Oficialiosios statistikos programos I dalies nuostatas, o valstybės duomenų tvarkymą – pagal Valstybės duomenų valdysenos programą. Valstybės duomenų agentūra yra Valstybės duomenų valdysenos informacinės sistemos, skirtos šio įstatymo 21 straipsnio 1 dalyje nustatytiems tikslams įgyvendinti, valdytoja ir tvarkytoja.
+1. Valstybės duomenų agentūra yra Lietuvos Respublikos Vyriausybės įstaiga, dalyvaujanti formuojant valstybės politiką finansų ministrui pavestoje oficialiosios statistikos valdymo srityje ir ekonomikos ir inovacijų ministrui pavestoje valstybės duomenų valdysenos srityje, įgyvendinanti šią politiką ir koordinuojanti oficialiosios statistikos rengimą pagal Oficialiosios statistikos programos I dalies nuostatas, o valstybės duomenų tvarkymą – pagal Valstybės duomenų valdysenos programą. Valstybės duomenų agentūra yra Valstybės duomenų valdysenos informacinės sistemos, skirtos šio įstatymo 21 straipsnio 1 dalyje nustatytiems tikslams įgyvendinti, valdytoja ir tvarkytoja.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2437](../../pakeitimai/2023/XIV-2251.md), 2023-12-21, paskelbta TAR 2023-12-29, i. k. 2023-26026
 
 2. Valstybės duomenų agentūra atlieka šias funkcijas:
 
-1) rengia ir teikia finansų ministrui tvirtinti Oficialiosios statistikos programos I dalį, Valstybės duomenų valdysenos programą, Oficialiosios statistikos programos I dalies vykdymo ataskaitą ir Valstybės duomenų valdysenos programos vykdymo ataskaitą;
+1) rengia ir teikia finansų ministrui tvirtinti Oficialiosios statistikos programos I dalį ir Oficialiosios statistikos programos I dalies vykdymo ataskaitą, o ekonomikos ir inovacijų ministrui - Valstybės duomenų valdysenos programą ir Valstybės duomenų valdysenos programos vykdymo ataskaitą;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2437](../../pakeitimai/2023/XIV-2251.md), 2023-12-21, paskelbta TAR 2023-12-29, i. k. 2023-26026
 
 2) atlieka statistinius tyrimus, teikia išvadas dėl kitų oficialiąją statistiką tvarkančių įstaigų parengtų statistinių tyrimų, vykdomų pagal Oficialiosios statistikos programos I dalies nuostatas, statistinių formuliarų, statistinių rodiklių sąrašų ir metodikų projektų;
 
@@ -240,7 +244,9 @@ OFICIALIOSIOS STATISTIKOS ORGANIZAVIMAS IR STATISTINĖS INFORMACIJOS SKLAIDA, ST
 
 2) Lietuvos bankas;
 
-3) kitos oficialiąją statistiką tvarkančios įstaigos – valstybės ir savivaldybių institucijos ir įstaigos, kurioms oficialiosios statistikos rengimo funkcija priskirta teisės aktų, valstybės įmonės, viešosios įstaigos, kurioms oficialiosios statistikos rengimo funkcija priskirta Lietuvos Respublikos įstatymų, o pavedimai rengti konkrečios srities statistinę informaciją nustatyti Europos Sąjungos teisės aktuose, Lietuvos Respublikos įstatymuose, Vyriausybės nutarimuose, jeigu jų atliekami statistiniai tyrimai yra įtraukti į Oficialiosios statistikos programos I dalį (toliau – kitos oficialiąją statistiką tvarkančios įstaigos).
+3) kitos oficialiąją statistiką tvarkančios įstaigos – valstybės ir savivaldybių institucijos ir įstaigos, kurioms oficialiosios statistikos rengimo funkcija priskirta teisės aktų, valstybės valdomos įmonės, viešosios įstaigos, kurios Viešojo administravimo įstatymo nustatyta tvarka įgaliotos atlikti viešąjį administravimą, teikia viešąsias paslaugas ar atlieka kitas įstatymuose nustatytas funkcijas ir kurioms oficialiosios statistikos rengimo funkcija priskirta Lietuvos Respublikos įstatymų, o pavedimai rengti konkrečios srities statistinę informaciją nustatyti Europos Sąjungos teisės aktuose, Lietuvos Respublikos įstatymuose, Vyriausybės nutarimuose, jeigu jų atliekami statistiniai tyrimai yra įtraukti į Oficialiosios statistikos programos I dalį (toliau – kitos oficialiąją statistiką tvarkančios įstaigos).
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2251](../../pakeitimai/2023/XIV-2251.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22982
 
 2. Valstybės duomenų agentūra ir kitos oficialiąją statistiką tvarkančios įstaigos, rengiančios Europos statistiką, nurodytą Europos statistikos programoje, priklauso Europos statistikos sistemai ir bendradarbiauja rengdamos, tobulindamos ir skleisdamos šią statistiką.
 
@@ -456,7 +462,9 @@ VALSTYBĖS DUOMENŲ VALDYMO IR TVARKYMO ORGANIZAVIMAS IR VALSTYBĖS DUOMENŲ NAU
 
 2. Valstybės duomenų valdysenos informacinė sistema užtikrina Valstybės duomenų agentūros statistinės informacijos rengimą ir valstybės duomenų tvarkymą šio įstatymo 21 straipsnio 1 dalyje nustatytais tikslais bendroje techninėje, organizacinėje ir fizinėje aplinkoje ir sudaro galimybę gauti valstybės duomenis vieno langelio principu.
 
-3. Valstybės ir savivaldybių institucijoms ir įstaigoms, taip pat valstybės ir savivaldybės įmonėms ir viešosioms įstaigoms, kurių savininkė arba dalininkė yra valstybė arba savivaldybė ir kurios Viešojo administravimo įstatymo nustatyta tvarka įgaliotos atlikti viešąjį administravimą, teikia viešąsias paslaugas ar atlieka kitas įstatymuose nustatytas funkcijas, statutinėms įstaigoms ir kitoms biudžetinėms įstaigoms, regionų plėtros taryboms skirtingų registrų ir (ar) informacinių sistemų sujungti ar kitaip apdoroti, apibendrinti duomenys, būtini šio įstatymo 21 straipsnio 1 dalyje nustatytiems tikslams pasiekti, turi būti prieinami per Valstybės duomenų valdysenos informacinę sistemą.
+3. Valstybės ir savivaldybių institucijoms ir įstaigoms, taip pat valstybės ir savivaldybių valdomoms įmonėms ir viešosioms įstaigoms, kurios Viešojo administravimo įstatymo nustatyta tvarka įgaliotos atlikti viešąjį administravimą, teikia viešąsias paslaugas ar atlieka kitas įstatymuose nustatytas funkcijas, statutinėms įstaigoms ir kitoms biudžetinėms įstaigoms, regionų plėtros taryboms skirtingų registrų ir (ar) informacinių sistemų sujungti ar kitaip apdoroti, apibendrinti duomenys, būtini šio įstatymo 21 straipsnio 1 dalyje nustatytiems tikslams pasiekti, turi būti prieinami per Valstybės duomenų valdysenos informacinę sistemą.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2251](../../pakeitimai/2023/XIV-2251.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22982
 
 4. Valstybės duomenų valdysenos informacinės sistemos priemonėmis sudaromos galimybės gauti valstybės duomenis šio įstatymо 21 straipsnio 1 dalyje nustatytiems tikslams.
 
@@ -488,7 +496,9 @@ Straipsnio dalies pakeitimai:
 
 5) mokslinių tyrimų, eksperimentinės plėtros ir inovacinės veiklos;
 
-6) valstybės ir savivaldybių institucijų ir įstaigų, taip pat valstybės ir savivaldybės įmonių ir viešųjų įstaigų, kurių savininkė arba dalininkė yra valstybė arba savivaldybė ir kurios Viešojo administravimo įstatymo nustatyta tvarka įgaliotos atlikti viešąjį administravimą, teikia viešąsias paslaugas ar atlieka kitas įstatymuose nustatytas funkcijas, statutinių įstaigų ir kitų biudžetinių įstaigų, regionų plėtros tarybų analitikos ir strateginių procesų valdymo, atliekant jų nuostatuose nustatytas funkcijas;
+6) valstybės ir savivaldybių institucijų ir įstaigų, taip pat valstybės ir savivaldybių valdomų įmonių ir viešųjų įstaigų, kurios Viešojo administravimo įstatymo nustatyta tvarka įgaliotos atlikti viešąjį administravimą, teikia viešąsias paslaugas ar atlieka kitas įstatymuose nustatytas funkcijas, statutinių įstaigų ir kitų biudžetinių įstaigų, regionų plėtros tarybų analitikos ir strateginių procesų valdymo, atliekant jų nuostatuose nustatytas funkcijas;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2251](../../pakeitimai/2023/XIV-2251.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22982
 
 7) ekstremaliųjų situacijų ir įvykių, nepaprastosios padėties ir krizių operatyvaus valdymo pagal šio straipsnio 4 dalį;
 
@@ -562,13 +572,17 @@ Straipsnio punkto pakeitimai:
 
 6) kita reikiama informacija apie atliekamus darbus.
 
-2. Kiekvienų metų Valstybės duomenų valdysenos programą tvirtina finansų ministras.
+2. Kiekvienų metų Valstybės duomenų valdysenos programą tvirtina ekonomikos ir inovacijų ministras.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2437](../../pakeitimai/2023/XIV-2251.md), 2023-12-21, paskelbta TAR 2023-12-29, i. k. 2023-26026
 
 25 straipsnis. Valstybės duomenų valdymo platformos naudojimas
 
 1. Valstybės duomenų valdymo platforma yra daugiafunkcė ir integrali technologinių sprendimų, techninių ir programinių priemonių visuma, skirta šio straipsnio 2 dalyje nurodytiems subjektams techninei, organizacinei ir fizinei duomenų valdymo, tvarkymo ir (ar) mainų aplinkai užtikrinti. Valstybės duomenų valdymo platformos saugumas užtikrinamas Valstybės duomenų agentūros nustatytomis administracinėmis ir techninėmis priemonėmis, kuriomis užtikrinama tvarkomų duomenų, įskaitant asmens duomenis, apsauga ir užkertamas kelias atsitiktiniam ar neteisėtam jų sunaikinimui, praradimui, pakeitimui, atskleidimui, kitokiam neteisėtam jų tvarkymui.
 
-2. Valstybės duomenų valdymo platforma gali būti naudojama valstybės ir savivaldybių institucijų ir įstaigų, taip pat valstybės ir savivaldybės įmonių ir viešųjų įstaigų, kurių savininkė arba dalininkė yra valstybė ar savivaldybė, statutinių įstaigų ir kitų biudžetinių įstaigų, regionų plėtros tarybų funkcijoms atlikti, įgyvendinant įstatymuose ar kituose teisės aktuose nustatytus uždavinius, taip pat kitų subjektų funkcijoms atlikti, jiems įgyvendinant visuomenės interesams svarbius uždavinius.
+2. Valstybės duomenų valdymo platforma gali būti naudojama valstybės ir savivaldybių institucijų ir įstaigų, taip pat valstybės ir savivaldybių valdomų įmonių ir viešųjų įstaigų, kurios Viešojo administravimo įstatymo nustatyta tvarka įgaliotos atlikti viešąjį administravimą, teikia viešąsias paslaugas ar atlieka kitas įstatymuose nustatytas funkcijas, statutinių įstaigų ir kitų biudžetinių įstaigų, regionų plėtros tarybų funkcijoms atlikti, įgyvendinant įstatymuose ar kituose teisės aktuose nustatytus uždavinius, taip pat kitų subjektų funkcijoms atlikti, jiems įgyvendinant visuomenės interesams svarbius uždavinius.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2251](../../pakeitimai/2023/XIV-2251.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22982
 
 3. Valstybės duomenų valdymo platforma finansuojama iš Lietuvos Respublikos valstybės biudžeto lėšų.
 
@@ -674,3 +688,13 @@ Lietuvos Respublikos oficialiosios statistikos įstatymo Nr. I-270 pakeitimo įs
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1774](../../pakeitimai/2022/XIV-1396.md), 2022-12-23, paskelbta TAR 2022-12-30, i. k. 2022-27590
 Lietuvos Respublikos oficialiosios statistikos įstatymo Nr. I-270 pakeitimo įstatymo Nr. XIV-1396 1 straipsnio pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2251](../../pakeitimai/2023/XIV-2251.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22982
+Lietuvos Respublikos oficialiosios statistikos ir valstybės duomenų valdysenos įstatymo Nr. I-270 9, 20, 21 ir 25 straipsnių pakeitimo įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2437](../../pakeitimai/2023/XIV-2251.md), 2023-12-21, paskelbta TAR 2023-12-29, i. k. 2023-26026
+Lietuvos Respublikos oficialiosios statistikos ir valstybės duomenų valdysenos įstatymo Nr. I-270 5 ir 24 straipsnių pakeitimo įstatymas
