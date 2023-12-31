@@ -1362,7 +1362,9 @@ Informacijos, kurią priežiūros institucija gauna priežiūros tikslu, apsauga
 
 5) atlikti kitus veiksmus arba neatlikti tam tikrų veiksmų, kad būtų pašalinti teisės aktų pažeidimai arba veiklos trūkumai.
 
-4. Priežiūros institucija, nustačiusi arba turėdama pagrindą įtarti teisės aktų pažeidimus arba pensijų asociacijos veiklos trūkumus, taip pat jeigu kyla grėsmė pensijų asociacijos veiklos stabilumui ir patikimumui arba visuomenės, pensijų fondo dalyvių ir (arba) išmokų gavėjų interesams, mutatis mutandis vadovaudamasi Lietuvos banko įstatymo 421 straipsnyje nustatyta tvarka, taikoma teismo leidimams, turi teisę prašyti teismo nutartimi laikinai areštuoti asmenų turtą. Priežiūros institucijos prašymus areštuoti turtą nagrinėja Vilniaus apygardos administracinis teismas.
+4. Priežiūros institucija, nustačiusi arba turėdama pagrindą įtarti teisės aktų pažeidimus arba pensijų asociacijos veiklos trūkumus, taip pat jeigu kyla grėsmė pensijų asociacijos veiklos stabilumui ir patikimumui arba visuomenės, pensijų fondo dalyvių ir (arba) išmokų gavėjų interesams, mutatis mutandis vadovaudamasi Lietuvos banko įstatymo 421 straipsnyje nustatyta tvarka, taikoma teismo leidimams, turi teisę prašyti teismo nutartimi laikinai areštuoti asmenų turtą. Priežiūros institucijos prašymus areštuoti turtą nagrinėja pirmosios instancijos administracinis teismas.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1604](../../pakeitimai/2022/XIV-1604.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25183
 
 5. Pensijų asociacija privalo vykdyti šio straipsnio 3 dalyje nustatytus privalomus nurodymus priežiūros institucijos nustatytais terminais ir nedelsdama, ne vėliau kaip kitą darbo dieną po nurodymo įvykdymo, apie tai raštu pranešti priežiūros institucijai.
 
@@ -1580,8 +1582,6 @@ Papildyta punktu:
 Priedo pakeitimai:
 [Nr. XIV-805](../../pakeitimai/2021/XIV-805.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27383
 
-part_4defdbc1cb4e48498f0bf06040161ed8_end
-
 Pakeitimai:
 
 1.
@@ -1659,3 +1659,8 @@ Lietuvos Respublikos profesinių pensijų kaupimo įstatymo Nr. X-745 pakeitimo 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-805](../../pakeitimai/2021/XIV-805.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27383
 Lietuvos Respublikos profesinių pensijų kaupimo įstatymo Nr. X-745 56, 59, 63 straipsnių ir priedo pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1604](../../pakeitimai/2022/XIV-1604.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25183
+Lietuvos Respublikos profesinių pensijų kaupimo įstatymo Nr. X-745 61 straipsnio pakeitimo įstatymas
