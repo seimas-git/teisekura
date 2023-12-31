@@ -188,7 +188,7 @@ Straipsnio pakeitimai:
 
 Biudžeto asignavimų valdytojas turi teisę:
 
-1) biudžetiniais metais keisti patvirtintų jo vadovaujamos įstaigos, jam pavaldžių biudžetinių įstaigų ir kitų subjektų vykdomoms programoms patvirtintų biudžetų lėšų pagal ekonominę klasifikaciją paskirtį (valstybės biudžeto asignavimų valdytojas Vyriausybės nustatyta tvarka apie tai praneša Finansų ministerijai, o savivaldybės biudžeto asignavimų valdytojas – savivaldybės administracijai jos nustatyta tvarka), neviršydamas patvirtintų tam tikrai programai asignavimų sumų. Asignavimai darbo užmokesčiui yra maksimalūs ir gali būti naudojami tik su darbo užmokesčiu susijusioms išlaidoms ir darbdavių išmokoms, kurios pervedamos ne per socialinio draudimo sistemą, finansuoti. Nepanaudota asignavimų tęstinei veiklai suma, jeigu nėra įsiskolinimų, gali būti naudojama investicijų projektams, kurie finansuojami iš tęstinės veiklos lėšų, arba pažangos priemonėms, jeigu pažangos priemonėms numatyta skirti lėšų atitinkamų metų valstybės arba savivaldybių biudžetuose, papildomai finansuoti, išskyrus kituose įstatymuose, reglamentuojančiuose savivaldybių biudžetų lėšų naudojimą, nustatytus atvejus;
+1) biudžetiniais metais keisti patvirtintų jo vadovaujamos įstaigos, jam pavaldžių biudžetinių įstaigų ir kitų subjektų vykdomoms programoms patvirtintų biudžetų lėšų pagal ekonominę klasifikaciją paskirtį (valstybės biudžeto asignavimų valdytojas Vyriausybės nustatyta tvarka apie tai praneša Finansų ministerijai, o savivaldybės biudžeto asignavimų valdytojas – savivaldybės administracijai jos nustatyta tvarka), neviršydamas patvirtintų tam tikrai programai asignavimų sumų. Asignavimus darbo užmokesčiui asignavimų valdytojas gali didinti tik iš sutaupytų asignavimų ir tik tais atvejais, jeigu toks padidinimas nelemia papildomo asignavimų poreikio kitais biudžetiniais metais. Nepanaudota asignavimų tęstinei veiklai suma, jeigu nėra įsiskolinimų, gali būti naudojama investicijų projektams, kurie finansuojami iš tęstinės veiklos lėšų, arba pažangos priemonėms, jeigu pažangos priemonėms numatyta skirti lėšų atitinkamų metų valstybės arba savivaldybių biudžetuose, papildomai finansuoti, išskyrus kituose įstatymuose, reglamentuojančiuose savivaldybių biudžetų lėšų naudojimą, nustatytus atvejus;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-2245](../../pakeitimai/2023/XIV-2245.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22975
 
@@ -261,12 +261,9 @@ Straipsnio pakeitimai:
 Straipsnio pakeitimai:
 [Nr. XIII-809](../../pakeitimai/2017/XIII-809.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20003
 
-101 straipsnis. Biudžetinių įstaigų skolinimasis
-
-Biudžetinės įstaigos savo vardu negali prisiimti jokių skolinių įsipareigojimų pagal įsipareigojamuosius skolos dokumentus, įskaitant paskolos, finansinės nuomos (lizingo) sutartis, bet jomis neapsiribojant.
-
-Papildyta straipsniu:
-[Nr. XIII-809](../../pakeitimai/2017/XIII-809.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20003
+101 straipsnis. Neteko galios nuo 2024-01-01
+Straipsnio naikinimas:
+[Nr. XIV-2245](../../pakeitimai/2023/XIV-2245.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22975
 
 11 straipsnis. Informacijos apie biudžetus viešumas
 
