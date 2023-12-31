@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: TAR 2023-06-09, i. k. 2023-11589
+
 LIETUVOS RESPUBLIKOS
 PAREIGINĖS ALGOS (ATLYGINIMO) BAZINIO DYDŽIO NUSTATYMO IR ASIGNAVIMŲ DARBO UŽMOKESČIUI PERSKAIČIAVIMO
 ĮSTATYMAS
@@ -11,7 +13,10 @@ Vilnius
 
 2 straipsnis. Įstatymo taikymas
 
-Šis įstatymas taikomas apskaičiuojant valstybės politikų, valstybės pareigūnų, prokurorų, žvalgybos pareigūnų, Lietuvos Respublikos vadovybės apsaugos tarnybos pareigūnų, Lietuvos Respublikos specialiųjų tyrimų tarnybos pareigūnų, Lietuvos Respublikos Konstitucinio Teismo, bendrosios kompetencijos ir specializuotų teismų teisėjų, valstybės tarnautojų, įskaitant statutinius valstybės tarnautojus, regionų plėtros tarybų administracijų direktorių ir šių administracijų darbuotojų, valstybės ir savivaldybių biudžetinių įstaigų, finansuojamų iš valstybės biudžeto, savivaldybių biudžetų, Valstybinio socialinio draudimo fondo biudžeto ir kitų valstybės įsteigtų pinigų fondų lėšų (toliau – įstaigos), darbuotojų pareigines algas (atlyginimus), karių tarnybinius atlyginimus, įstatymų pagrindais sudarytų komisijų (grupių, tarybų, Teisėjų garbės teismo, darbo arbitražo, Lietuvos mokslo tarybos valdybos ir ekspertų komitetų), finansuojamų iš valstybės biudžeto ir savivaldybių biudžetų, pirmininkų, pirmininkų pavaduotojų ir narių atlygį už darbą ir perskaičiuojant asignavimus darbo užmokesčiui.
+Šis įstatymas taikomas apskaičiuojant valstybės politikų, valstybės pareigūnų, prokurorų, žvalgybos pareigūnų, Lietuvos Respublikos vadovybės apsaugos tarnybos pareigūnų, Lietuvos Respublikos specialiųjų tyrimų tarnybos pareigūnų, Lietuvos Respublikos Konstitucinio Teismo, bendrosios kompetencijos ir specializuotų teismų teisėjų, valstybės tarnautojų, įskaitant statutinius valstybės tarnautojus, regionų plėtros tarybų administracijų direktorių ir šių administracijų darbuotojų, valstybės ir savivaldybių biudžetinių įstaigų, finansuojamų iš valstybės biudžeto, savivaldybių biudžetų, Valstybinio socialinio draudimo fondo biudžeto ir kitų valstybės įsteigtų pinigų fondų lėšų (toliau – įstaigos), darbuotojų, viešųjų įstaigų, kurių savininkė ar dalininkė, turinti daugiau negu pusę balsų visuotiniame dalininkų susirinkime, yra valstybė ar savivaldybė, vadovų ir darbuotojų pareigines algas (atlyginimus), karių tarnybinius atlyginimus, įstatymų pagrindais sudarytų komisijų (grupių, tarybų, Teisėjų garbės teismo, darbo arbitražo, Lietuvos mokslo tarybos valdybos ir ekspertų komitetų), finansuojamų iš valstybės biudžeto ir savivaldybių biudžetų, pirmininkų, pirmininkų pavaduotojų ir narių atlygį už darbą ir perskaičiuojant asignavimus darbo užmokesčiui.
+
+Straipsnio pakeitimai:
+[Nr. XIV-2410](../../pakeitimai/2023/XIV-2410.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25928
 
 3 straipsnis. Pareiginės algos (atlyginimo) bazinis dydis
 
@@ -207,7 +212,7 @@ PAREIGYBIŲ GRUPIŲ IR PAREIGYBIŲ SĄRAŠAS
  Lietuvos radijo ir televizijos komisijos narys
 
  2.33.
- Lietuvos mokslo tarybos pirmininkas, pirmininko pavaduotojas
+ Lietuvos mokslo tarybos pirmininkas
 
  2.34.
  Lietuvos kultūros tarybos pirmininkas
@@ -222,13 +227,13 @@ PAREIGYBIŲ GRUPIŲ IR PAREIGYBIŲ SĄRAŠAS
  Lietuvos Respublikos generalinis prokuroras, jo pavaduotojas ir prokurorai
 
  2.38.
- Kitų Lietuvos Respublikos Seimo, Lietuvos Respublikos Prezidento, Lietuvos Respublikos Vyriausybės paskirtų institucijų ir įstaigų, finansuojamų iš valstybės biudžeto, vadovai (išskyrus Lietuvos policijos generalinį komisarą ir Lietuvos Respublikos specialiųjų tyrimų tarnybos direktorių) ir Seimo, Respublikos Prezidento, kitų pagal specialius įstatymus paskirtų valstybinių (nuolatinių) komisijų ir tarybų pirmininkai (išskyrus Valstybinės energetikos reguliavimo tarybos pirmininką ir narius, Lietuvos Respublikos ryšių reguliavimo tarnybos tarybos pirmininką)
+ Kiti Lietuvos Respublikos Seimo, Lietuvos Respublikos Prezidento, Lietuvos Respublikos Vyriausybės paskirti institucijų ir įstaigų, finansuojamų iš valstybės biudžeto, vadovai ir Seimo, Respublikos Prezidento, kiti pagal specialius įstatymus paskirti valstybinių (nuolatinių) komisijų ir tarybų pirmininkai (išskyrus Valstybinės energetikos reguliavimo tarybos pirmininką, Lietuvos Respublikos ryšių reguliavimo tarnybos tarybos pirmininką)
 
  2.39.
- Kitų Lietuvos Respublikos Seimo, Lietuvos Respublikos Prezidento, Lietuvos Respublikos Vyriausybės paskirtų institucijų ir įstaigų, finansuojamų iš valstybės biudžeto, vadovų pavaduotojai (išskyrus Lietuvos policijos generalinio komisaro pavaduotojus ir Lietuvos Respublikos specialiųjų tyrimų tarnybos direktoriaus pavaduotojus) ir Seimo, Respublikos Prezidento, kitų pagal specialius įstatymus paskirtų valstybinių (nuolatinių) komisijų ir tarybų pirmininkų pavaduotojai (išskyrus Valstybinės energetikos reguliavimo tarybos pirmininko pavaduotojus, Lietuvos Respublikos ryšių reguliavimo tarnybos tarybos pirmininko pavaduotojus).
+ Kiti Lietuvos Respublikos Seimo, Lietuvos Respublikos Prezidento, Lietuvos Respublikos Vyriausybės paskirti institucijų ir įstaigų, finansuojamų iš valstybės biudžeto, vadovų pavaduotojai ir Seimo, Respublikos Prezidento, kiti pagal specialius įstatymus paskirti valstybinių (nuolatinių) komisijų ir tarybų pirmininkų pavaduotojai (išskyrus Valstybinės energetikos reguliavimo tarybos pirmininko pavaduotojus, Lietuvos Respublikos ryšių reguliavimo tarnybos tarybos pirmininko pavaduotojus)
 
  2.40.
- Kitų Lietuvos Respublikos Seimo, Lietuvos Respublikos Prezidento, Lietuvos Respublikos Vyriausybės paskirtų institucijų ir įstaigų, finansuojamų iš valstybės biudžeto, nariai (valstybės pareigūnai) ir Seimo, Respublikos Prezidento, kitų pagal specialius įstatymus paskirtų valstybinių (nuolatinių) komisijų ir tarybų nariai (išskyrus Valstybinės energetikos reguliavimo tarybos narius, Lietuvos Respublikos ryšių reguliavimo tarnybos tarybos narius)
+ Kiti Lietuvos Respublikos Seimo, Lietuvos Respublikos Prezidento, Lietuvos Respublikos Vyriausybės paskirti institucijų ir įstaigų, finansuojamų iš valstybės biudžeto, nariai (valstybės pareigūnai) ir Seimo, Respublikos Prezidento, kiti pagal specialius įstatymus paskirti valstybinių (nuolatinių) komisijų ir tarybų nariai (išskyrus Valstybinės energetikos reguliavimo tarybos narius, Lietuvos Respublikos ryšių reguliavimo tarnybos tarybos narius)
 
  3.
  Teisėjai
@@ -243,3 +248,13 @@ PAREIGYBIŲ GRUPIŲ IR PAREIGYBIŲ SĄRAŠAS
  Bendrosios kompetencijos ir specializuotų teismų pirmininkai, jų pavaduotojai, skyrių pirmininkai ir teisėjai
 
 _______________________
+
+Priedo pakeitimai:
+[Nr. XIV-2410](../../pakeitimai/2023/XIV-2410.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25928
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2410](../../pakeitimai/2023/XIV-2410.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25928
+Lietuvos Respublikos pareiginės algos (atlyginimo) bazinio dydžio nustatymo ir asignavimų darbo užmokesčiui perskaičiavimo įstatymo Nr. XIV-2011 2, 4, 5 straipsnio ir priedo pakeitimo įstatymas
