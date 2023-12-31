@@ -92,9 +92,10 @@ Tautinio paveldo produktų valstybinę apsaugą užtikrina šios institucijos:
 
 1) Lietuvos Respublikos Vyriausybė (toliau – Vyriausybė);
 
-2) Lietuvos Respublikos žemės ūkio ministerija (toliau – Žemės ūkio ministerija) ir viešoji įstaiga Kaimo verslo ir rinkų plėtros agentūra (toliau – Agentūra);
+2) Lietuvos Respublikos žemės ūkio ministerija ir Žemės ūkio agentūra prie Žemės ūkio ministerijos (toliau – Agentūra);
 Straipsnio punkto pakeitimai:
 [Nr. XIII-1215](../../pakeitimai/2018/XIII-1215.md), 2018-05-31, paskelbta TAR 2018-06-11, i. k. 2018-09730
+[Nr. XIV-2062](../../pakeitimai/2023/XIV-2062.md), 2023-06-15, paskelbta TAR 2023-06-26, i. k. 2023-12743
 
 3) savivaldybių institucijos.
 
@@ -406,3 +407,8 @@ Lietuvos Respublikos tautinio paveldo produktų įstatymo Nr. X-1207 11 straipsn
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3124](../../pakeitimai/2020/XIII-3124.md), 2020-06-25, paskelbta TAR 2020-07-09, i. k. 2020-15368
 Lietuvos Respublikos tautinio paveldo produktų įstatymo Nr. X-1207 4, 6, 7 ir 8 straipsnių pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2062](../../pakeitimai/2023/XIV-2062.md), 2023-06-15, paskelbta TAR 2023-06-26, i. k. 2023-12743
+Lietuvos Respublikos tautinio paveldo produktų įstatymo Nr. X-1207 5 straipsnio pakeitimo įstatymas
