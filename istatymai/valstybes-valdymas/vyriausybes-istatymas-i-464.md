@@ -37,9 +37,10 @@ Vyriausybė savo veiklą grindžia kolegialumo, demokratijos, teisėtumo ir vie�
 
 5 straipsnis. Vyriausybės atsakomybė ir atskaitomybė
 
-1. Vyriausybė solidariai atsako Seimui už bendrą savo veiklą. Vyriausybė ne rečiau kaip kartą per metus pateikia Seimui metinę Vyriausybės veiklos ataskaitą.
+1. Vyriausybė solidariai atsako Lietuvos Respublikos Seimui už bendrą savo veiklą. Vyriausybė ne rečiau kaip kartą per metus pateikia Seimui valstybės pažangos ataskaitą.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-788](../../pakeitimai/2021/XIV-788.md), 2021-12-16, paskelbta TAR 2021-12-28, i. k. 2021-27364
+[Nr. XIV-2244](../../pakeitimai/2023/XIV-2003.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22974
 
 2. Seimo reikalavimu Seimo statuto nustatyta tvarka Vyriausybė arba atskiri ministrai atsiskaito Seime už savo veiklą.
 
@@ -188,7 +189,9 @@ Ministras Pirmininkas ir ministrai negali būti patraukti baudžiamojon atsakomy
 
 13 straipsnis. Kitos Vyriausybės narių garantijos
 
-1. Vyriausybės narių atlyginimo už darbą dydį nustato Lietuvos Respublikos valstybės politikų ir valstybės pareigūnų darbo apmokėjimo įstatymas.
+1. Neteko galios nuo 2024-01-01
+Straipsnio dalies naikinimas:
+[Nr. XIV-2003](../../pakeitimai/2023/XIV-2003.md), 2023-05-25, paskelbta TAR 2023-06-09, i. k. 2023-11579
 
 2. Atlyginimą Ministrui Pirmininkui apskaičiuoja ir išmoka Vyriausybės kanceliarija, o ministrams – ministerijos. Vyriausybės nariai draudžiami valstybiniu socialiniu draudimu Valstybinio socialinio draudimo įstatymo nustatyta tvarka.
 
@@ -304,9 +307,10 @@ Vyriausybė:
 
 2) vykdo įstatymus ir Seimo nutarimus dėl įstatymų įgyvendinimo, taip pat Respublikos Prezidento dekretus, tvirtina norminių teisės aktų koncepcijas, rengia Valstybės pažangos strategiją ir teikia ją tvirtinti Seimui;
 
-3) įgyvendina Vyriausybės programą, tvirtina Vyriausybės programos nuostatų įgyvendinimo planą ir prioritetinių darbų sąrašą, koordinuoja ministerijų ir Vyriausybės įstaigų, kitų Vyriausybės įsteigtų biudžetinių įstaigų, kurių savininko teises ir pareigas įgyvendina Vyriausybė, veiklą;
+3) įgyvendina Vyriausybės programą, tvirtina Vyriausybės programos nuostatų įgyvendinimo planą, koordinuoja ministerijų ir Vyriausybės įstaigų, kitų Vyriausybės įsteigtų biudžetinių įstaigų, kurių savininko teises ir pareigas įgyvendina Vyriausybė, veiklą;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-1371](../../pakeitimai/2018/XIII-1371.md), 2018-06-29, paskelbta TAR 2018-07-16, i. k. 2018-12038
+[Nr. XIV-2244](../../pakeitimai/2023/XIV-2003.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22974
 
 4) rengia ir teikia Seimui valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatymo projektą; organizuoja valstybės biudžeto vykdymą, teikia Seimui valstybės metinių ataskaitų rinkinį; taip pat teikia Seimui Valstybinio socialinio draudimo fondo, Privalomojo sveikatos draudimo fondo biudžetų rodiklių patvirtinimo įstatymų projektus bei valstybės socialinių fondų, Pensijų anuitetų fondo, Privalomojo sveikatos draudimo fondo metinių ataskaitų rinkinius ir nacionalinį metinių ataskaitų rinkinį;
 Straipsnio punkto pakeitimai:
@@ -318,16 +322,18 @@ Straipsnio punkto pakeitimai:
 
 7) teikia Seimui siūlymus dėl ministerijų steigimo ir panaikinimo;
 
-8) steigia, reorganizuoja ir likviduoja Vyriausybės įstaigas, steigia įstaigas prie ministerijų ir paveda ministerijoms įgyvendinti įstaigų prie ministerijų savininko teises ir pareigas (išskyrus sutikimų dėl tokių įstaigų reorganizavimo ir likvidavimo priėmimą), steigia, reorganizuoja ir likviduoja kitas biudžetines įstaigas, kurių savininko teises ir pareigas įgyvendina Vyriausybė ar Vyriausybės įgaliota valstybės valdymo institucija;
+8) steigia, reorganizuoja ir likviduoja Vyriausybės įstaigas, steigia įstaigas prie ministerijų ir paveda ministerijoms įgyvendinti įstaigų prie ministerijų savininko teises ir pareigas (išskyrus sutikimų dėl tokių įstaigų reorganizavimo ir likvidavimo priėmimą), steigia, reorganizuoja ir likviduoja kitas biudžetines įstaigas, kurių savininko teises ir pareigas įgyvendina Vyriausybė ar Vyriausybės įgaliota valstybės institucija ar įstaiga;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-1371](../../pakeitimai/2018/XIII-1371.md), 2018-06-29, paskelbta TAR 2018-07-16, i. k. 2018-12038
+[Nr. XIV-2244](../../pakeitimai/2023/XIV-2003.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22974
 
-9) tvirtina ministerijų, Vyriausybės kanceliarijos, Vyriausybės įstaigų, įstaigų prie ministerijų, Vyriausybės atstovų įstaigos, kitų Vyriausybės įsteigtų biudžetinių įstaigų, kurių savininko teises ir pareigas įgyvendina Vyriausybė arba ministerijos, nuostatus, Vyriausybės įstaigų bei kitų Vyriausybės įsteigtų biudžetinių įstaigų, kurių savininko teises ir pareigas įgyvendina Vyriausybė, administracijos struktūrą arba paveda ją tvirtinti Vyriausybės įstaigos arba kitos Vyriausybės įsteigtos biudžetinės įstaigos vadovui, jei kiti įstatymai nenustato kitos jos tvirtinimo tvarkos; tvirtinti įstaigų prie ministerijų nuostatus ir jų administracijos struktūrą Vyriausybė gali pavesti atitinkamos valdymo srities ministrui, jei kiti įstatymai nenustato kitos jų tvirtinimo tvarkos;
+9) tvirtina ministerijų, Vyriausybės kanceliarijos, Vyriausybės įstaigų, įstaigų prie ministerijų, Vyriausybės atstovų įstaigos, kitų Vyriausybės įsteigtų biudžetinių įstaigų, kurių savininko teises ir pareigas įgyvendina Vyriausybė arba ministerijos, nuostatus; tvirtinti įstaigų prie ministerijų ir kitų Vyriausybės įsteigtų biudžetinių įstaigų, kurių savininko teises ir pareigas įgyvendina ministerijos, nuostatus Vyriausybė gali pavesti atitinkamos valdymo srities ministrui, jeigu kiti įstatymai nenustato kitos jų tvirtinimo tvarkos;
 Straipsnio punkto pakeitimai:
 [Nr. XII-1862](../../pakeitimai/2015/XII-1862.md), 2015-06-25, paskelbta TAR 2015-07-03, i. k. 2015-10824
 [Nr. XIII-1431](../../pakeitimai/2018/XIII-1431.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11739
 [Nr. XIII-1371](../../pakeitimai/2018/XIII-1371.md), 2018-06-29, paskelbta TAR 2018-07-16, i. k. 2018-12038
 [Nr. XIII-2234](../../pakeitimai/2019/XIII-2234.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10353
+[Nr. XIV-2244](../../pakeitimai/2023/XIV-2003.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22974
 
 10) kartu su Respublikos Prezidentu vykdo užsienio politiką; užmezga diplomatinius santykius ir palaiko ryšius su užsienio valstybėmis bei tarptautinėmis organizacijomis; atsižvelgdama į Seimo Užsienio reikalų komiteto rekomendacijas, teikia Respublikos Prezidentui siūlymus dėl Lietuvos Respublikos diplomatinių atstovų užsienio valstybėse ir prie tarptautinių organizacijų skyrimo bei atšaukimo;
 
@@ -337,10 +343,11 @@ Straipsnio punkto pakeitimai:
 
 13) turi teisę kreiptis į Konstitucinį Teismą su prašymu ištirti, ar Lietuvos Respublikos įstatymai ar kiti Seimo priimti teisės aktai neprieštarauja Lietuvos Respublikos Konstitucijai;
 
-14) skiria į pareigas ir atleidžia iš jų Vyriausybės atstovus, Vyriausybės įgaliotinį ir jo pavaduotoją, priima į pareigas ir atleidžia iš jų Vyriausybės įstaigų vadovus, kitus įstatymų nustatytus valstybės tarnautojus ir pareigūnus, juos skatina; atitinkamos valdymo srities ministro teikimu Vyriausybės į pareigas priimtiems ar paskirtiems valstybės tarnautojams ir pareigūnams skiria tarnybines nuobaudas;
+14) skiria į pareigas ir atleidžia iš jų Vyriausybės atstovus, Vyriausybės įgaliotinį ir jo pavaduotoją, priima į pareigas ir atleidžia iš jų Vyriausybės įstaigų vadovus, kitus įstatymų nustatytus valstybės tarnautojus ir pareigūnus, juos skatina; atitinkamos valdymo srities ministro teikimu Vyriausybės į pareigas priimtiems ar paskirtiems valstybės tarnautojams ir pareigūnams skiria tarnybines nuobaudas, jeigu įstatymai nenustato kitaip;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-1371](../../pakeitimai/2018/XIII-1371.md), 2018-06-29, paskelbta TAR 2018-07-16, i. k. 2018-12038
 [Nr. XIII-2234](../../pakeitimai/2019/XIII-2234.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10353
+[Nr. XIV-2003](../../pakeitimai/2023/XIV-2003.md), 2023-05-25, paskelbta TAR 2023-06-09, i. k. 2023-11579
 
 15) sudaro Vyriausybės komitetus ir Vyriausybės komisijas;
 
@@ -460,7 +467,9 @@ Straipsnio punkto pakeitimai:
 
 8) teikia Vyriausybei įstaigų prie ministerijos nuostatų projektus; Vyriausybės pavedimu tvirtina įstaigų prie ministerijos nuostatus ir jų administracijos struktūrą;
 
-9) tvirtina ministerijos administracijos struktūrą ir valstybės tarnautojų ir darbuotojų, dirbančių pagal darbo sutartis ir gaunančių darbo užmokestį iš valstybės biudžeto ir valstybės pinigų fondų, pareigybių sąrašą, neviršydamas darbo užmokesčiui nustatytų lėšų ir ministerijai Vyriausybės patvirtinto didžiausio leistino valstybės tarnautojų ir darbuotojų, dirbančių pagal darbo sutartis ir gaunančių darbo užmokestį iš valstybės biudžeto ir valstybės pinigų fondų, pareigybių skaičiaus;
+9) Neteko galios nuo 2024-01-01
+Straipsnio punkto naikinimas:
+[Nr. XIV-2003](../../pakeitimai/2023/XIV-2003.md), 2023-05-25, paskelbta TAR 2023-06-09, i. k. 2023-11579
 
 10) tvirtina ministerijos administracijos padalinių nuostatus ir valstybės tarnautojų ir darbuotojų, dirbančių pagal darbo sutartis ir gaunančių darbo užmokestį iš valstybės biudžeto ir valstybės pinigų fondų, pareigybių aprašymus;
 
@@ -482,7 +491,9 @@ Straipsnio punkto pakeitimai:
 
 16) nustato viceministrų veiklos, ministerijos kanclerio administravimo sritis;
 
-17) tvirtina didžiausią leistiną valstybės tarnautojų ir darbuotojų, dirbančių pagal darbo sutartis ir gaunančių darbo užmokestį iš valstybės biudžeto ir valstybės pinigų fondų, pareigybių skaičių jo valdymo sritims priskirtose atskirose įstaigose prie ministerijos ir kitose institucijose ir įstaigose, neviršydamas Vyriausybės patvirtinto bendro didžiausio leistino valstybės tarnautojų ir darbuotojų, dirbančių pagal darbo sutartis ir gaunančių darbo užmokestį iš valstybės biudžeto ir valstybės pinigų fondų, pareigybių skaičiaus jo valdymo sritims priskirtose įstaigose prie ministerijos ir kitose priskirtose institucijose ir įstaigose;
+17) Neteko galios nuo 2024-01-01
+Straipsnio punkto naikinimas:
+[Nr. XIV-2003](../../pakeitimai/2023/XIV-2003.md), 2023-05-25, paskelbta TAR 2023-06-09, i. k. 2023-11579
 
 18) atlieka kitas įstatymų ir Vyriausybės nutarimų pavestas funkcijas.
 
@@ -511,7 +522,9 @@ Nr. VIII-1980, 2000 10 10, Žin., 2000, Nr. 92-2843 (2000 10 31)
 
 4. Vyriausybės komisijos sudaromos Vyriausybės pavestoms užduotims atlikti.
 
-5. Vyriausybės komisijos gali būti sudaromos iš valstybės ir savivaldybių institucijų ir įstaigų, asociacijų, mokslo ir studijų institucijų atstovų, nepriklausomų ekspertų, prireikus ir kitų asmenų. Savivaldybių institucijų ir įstaigų atstovai į Vyriausybės komisijas deleguojami savivaldybių tarybų, Seimo nariai – Seimo Pirmininko arba Seimo valdybos, o Seimo kanceliarijos darbuotojai – Seimo kanclerio. Sudarydama Vyriausybės komisijas, Vyriausybė nustato jų užduotis, personalinę sudėtį. Vyriausybė gali pavesti Ministrui Pirmininkui, ministrui, Vyriausybės kancleriui ar Vyriausybės įstaigos vadovui patvirtinti Vyriausybės komisijos personalinę sudėtį. Vyriausybės komisijų darbo organizavimo tvarką nustato Vyriausybės darbo reglamentas.
+5. Vyriausybės komisijos gali būti sudaromos iš valstybės ir savivaldybių institucijų ir įstaigų, asociacijų, mokslo ir studijų institucijų atstovų, nepriklausomų ekspertų, prireikus ir kitų asmenų. Savivaldybių institucijų ir įstaigų atstovai į Vyriausybės komisijas deleguojami savivaldybių tarybų ar savivaldybių merų, o Seimo kanceliarijos valstybės tarnautojai ir darbuotojai, dirbantys pagal darbo sutartį, – Seimo kanclerio. Sudarydama Vyriausybės komisijas, Vyriausybė nustato jų užduotis, personalinę sudėtį. Vyriausybė gali pavesti Ministrui Pirmininkui, ministrui, Vyriausybės kancleriui ar Vyriausybės įstaigos vadovui patvirtinti Vyriausybės komisijos personalinę sudėtį. Vyriausybės komisijų darbo organizavimo tvarką nustato Vyriausybės darbo reglamentas.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2003](../../pakeitimai/2023/XIV-2003.md), 2023-05-25, paskelbta TAR 2023-06-09, i. k. 2023-11579
 
 Straipsnio pakeitimai:
 [Nr. X-1182](../../pakeitimai/2007/X-1182.md), 2007-06-14, Žin., 2007, Nr. 72-2831 (2007-06-30)
@@ -521,7 +534,9 @@ Straipsnio pakeitimai:
 
 28 straipsnis. Ministro Pirmininko sudaromos darbo grupės
 
-1. Ministras Pirmininkas gali sudaryti darbo grupes jo pavestoms užduotims atlikti. Šios darbo grupės gali būti sudaromos iš valstybės ir savivaldybių institucijų ir įstaigų, asociacijų, mokslo ir studijų institucijų atstovų, nepriklausomų ekspertų, prireikus ir kitų asmenų. Savivaldybių institucijų ir įstaigų atstovai į Ministro Pirmininko darbo grupes deleguojami savivaldybių tarybų, Seimo nariai – Seimo Pirmininko arba Seimo valdybos, o Seimo kanceliarijos darbuotojai – Seimo kanclerio.
+1. Ministras Pirmininkas gali sudaryti darbo grupes jo pavestoms užduotims atlikti. Šios darbo grupės gali būti sudaromos iš valstybės ir savivaldybių institucijų ir įstaigų, asociacijų, mokslo ir studijų institucijų atstovų, nepriklausomų ekspertų, prireikus ir kitų asmenų. Savivaldybių institucijų ir įstaigų atstovai į Ministro Pirmininko darbo grupes deleguojami savivaldybių tarybų ar savivaldybių merų, o Seimo kanceliarijos valstybės tarnautojai ir darbuotojai, dirbantys pagal darbo sutartį, – Seimo kanclerio.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2003](../../pakeitimai/2023/XIV-2003.md), 2023-05-25, paskelbta TAR 2023-06-09, i. k. 2023-11579
 
 2. Darbo grupei vadovauja Ministro Pirmininko paskirtas asmuo.
 
@@ -538,147 +553,114 @@ MINISTERIJOS, VYRIAUSYBĖS ĮSTAIGOS IR ĮSTAIGOS PRIE MINISTERIJŲ
 Skirsnio pavadinimas keistas:
 [Nr. XI-863](../../pakeitimai/2010/XI-863.md), 2010-06-03, Žin., 2010, Nr. 71-3541 (2010-06-19)
 
-281 straipsnis. Kitų įstatymų taikymas ministerijų, Vyriausybės įstaigų, įstaigų prie ministerijų steigimui, pertvarkymui, pabaigai, veiklai ir valdymui
+281 straipsnis. Kitų įstatymų taikymas ministerijų, Vyriausybės kanceliarijos, Vyriausybės įstaigų ir įstaigų prie ministerijų steigimui, pertvarkymui, pabaigai, veiklai ir valdysenai
 
-Lietuvos Respublikos biudžetinių įstaigų įstatymas ministerijų, Vyriausybės įstaigų, įstaigų prie ministerijų steigimui, pertvarkymui, pabaigai, veiklai ir valdymui taikomas tiek, kiek to nereglamentuoja šis įstatymas.
+Lietuvos Respublikos biudžetinių įstaigų įstatymas ministerijų, Vyriausybės kanceliarijos, Vyriausybės įstaigų ir įstaigų prie ministerijų steigimui, pertvarkymui, pabaigai, veiklai ir valdysenai taikomas tiek, kiek to nereglamentuoja šis įstatymas.
 
-Įstatymas papildytas straipsniu:
-[Nr. XI-863](../../pakeitimai/2010/XI-863.md), 2010-06-03, Žin., 2010, Nr. 71-3541 (2010-06-19)
+Straipsnio pakeitimai:
+[Nr. XIV-2244](../../pakeitimai/2023/XIV-2003.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22974
 
 29 straipsnis. Ministerijos
 
-1. Ministerija steigiama formuoti valstybės politiką, taip pat organizuoti, koordinuoti ir kontroliuoti jos įgyvendinimą ministrui pavestose valdymo srityse. Valstybės politikos įgyvendinimo funkcijos ministerijai gali būti pavestos tik įstatymų nustatytais atvejais ir nustatytam terminui.
+1. Ministerija steigiama valstybės politikai formuoti, taip pat jos įgyvendinimui organizuoti, koordinuoti ir kontroliuoti ministrui pavestose valdymo srityse. Valstybės politikos įgyvendinimo funkcijos ministerijai gali būti pavestos tik įstatymų nustatytais atvejais.
 
 2. Lietuvos Respublikoje yra šios ministerijos:
 
-1) Aplinkos ministerija;
+1) Lietuvos Respublikos aplinkos ministerija;
 
-2) Ekonomikos ir inovacijų ministerija;
+2) Lietuvos Respublikos ekonomikos ir inovacijų ministerija;
 
-3) Energetikos ministerija;
+3) Lietuvos Respublikos energetikos ministerija;
 
-4) Finansų ministerija;
+4) Lietuvos Respublikos finansų ministerija;
 
-5) Krašto apsaugos ministerija;
+5) Lietuvos Respublikos krašto apsaugos ministerija;
 
-6) Kultūros ministerija;
+6) Lietuvos Respublikos kultūros ministerija;
 
-7) Socialinės apsaugos ir darbo ministerija;
+7) Lietuvos Respublikos socialinės apsaugos ir darbo ministerija;
 
-8) Susisiekimo ministerija;
+8) Lietuvos Respublikos susisiekimo ministerija;
 
-9) Sveikatos apsaugos ministerija;
+9) Lietuvos Respublikos sveikatos apsaugos ministerija;
 
-10) Švietimo, mokslo ir sporto ministerija;
+10) Lietuvos Respublikos švietimo, mokslo ir sporto ministerija;
 
-11) Teisingumo ministerija;
+11) Lietuvos Respublikos teisingumo ministerija;
 
-12) Užsienio reikalų ministerija;
+12) Lietuvos Respublikos užsienio reikalų ministerija;
 
-13) Vidaus reikalų ministerija;
+13) Lietuvos Respublikos vidaus reikalų ministerija;
 
-14) Žemės ūkio ministerija.
-
-Straipsnio dalies pakeitimai:
-[Nr. XIII-1544](../../pakeitimai/2018/XIII-1371--2019-01-01.md), 2018-10-18, paskelbta TAR 2018-10-30, i. k. 2018-17328
+14) Lietuvos Respublikos žemės ūkio ministerija.
 
 3. Ministerijas Vyriausybės siūlymu steigia ir panaikina Seimas, priimdamas įstatymą.
 
 4. Ministerijai vadovauja ministras.
 
-5. Ministerija yra viešasis juridinis asmuo, turintis sąskaitą banke ir antspaudą su valstybės herbu bei savo pavadinimu.
+5. Ministerija yra biudžetinė įstaiga, turinti sąskaitą banke ir antspaudą su valstybės herbu ir savo pavadinimu. Ministerija gali turėti savo simboliką, jeigu tai numatyta jos nuostatuose.
 
 6. Ministerija savo veiklą grindžia Lietuvos Respublikos Konstitucija, įstatymais, Lietuvos Respublikos tarptautinėmis sutartimis, Vyriausybės nutarimais, kitais teisės aktais.
 
-7. Ministerija yra biudžetinė įstaiga, finansuojama iš valstybės biudžeto.
+7. Ministerijos nuostatus tvirtina Vyriausybė.
 
-8. Ministerijos nuostatus tvirtina Vyriausybė.
+8. Ministerijos veikla organizuojama vadovaujantis Vyriausybės patvirtinta Strateginio valdymo metodika parengtu ir ministro patvirtintu ministrui pavestų valdymo sričių strateginiu veiklos planu, prireikus ir kitais Lietuvos Respublikos strateginio valdymo įstatyme nurodytais veiklos lygmens planavimo dokumentais.
 
-9. Ministerija turi savo administraciją. Jai vadovauja ministerijos kancleris.
-
-10. Ministerijos veikla organizuojama vadovaujantis ministro patvirtintais strateginiais ir metiniais veiklos planais, kitais planavimo dokumentais. Ministerijų strateginiai ir metiniai veiklos planai skelbiami ministerijų interneto tinklalapiuose.
-
-11. Krašto apsaugos sistemos veiklą reglamentuojantys įstatymai gali numatyti Krašto apsaugos ministerijos valdymo struktūros ypatumus.
+9. Krašto apsaugos sistemos veiklą reglamentuojantys įstatymai gali numatyti Krašto apsaugos ministerijos struktūros ypatumus.
 
 Straipsnio pakeitimai:
-Nr. VIII-1980, 2000 10 10, Žin., 2000, Nr. 92-2843 (2000 10 31)
-Nr. VIII-2050, 2000 10 17, Žin., 2000, Nr. 89-2755 (2000 10 25)
-[Nr. IX-842](../../pakeitimai/2002/IX-842.md), 2002-04-16, Žin., 2002, Nr. 41-1527 (2002-04-19)
-[Nr. X-1182](../../pakeitimai/2007/X-1182.md), 2007-06-14, Žin., 2007, Nr. 72-2831 (2007-06-30)
-[Nr. X-1467](../../pakeitimai/2008/X-1467.md), 2008-03-20, Žin., 2008, Nr. 38-1379 (2008-04-03)
-[Nr. X-1726](../../pakeitimai/2008/X-1726.md), 2008-09-22, Žin., 2008, Nr. 117-4442 (2008-10-11)
-[Nr. XI-129](../../pakeitimai/2009/XI-129.md), 2009-01-12, Žin., 2009, Nr. 10-351 (2009-01-27)
-[Nr. XI-185](../../pakeitimai/2009/XI-185.md), 2009-03-10, Žin., 2009, Nr. 29-1139 (2009-03-17)
-[Nr. XI-863](../../pakeitimai/2010/XI-863.md), 2010-06-03, Žin., 2010, Nr. 71-3541 (2010-06-19)
+[Nr. XIV-2244](../../pakeitimai/2023/XIV-2003.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22974
 
 291 straipsnis. Vyriausybės įstaigos
 
-1. Vyriausybės įstaiga steigiama dalyvauti formuojant politiką ministrui pavestose valdymo srityse ir ją įgyvendinti.
+1. Vyriausybės įstaiga steigiama dalyvauti formuojant politiką ministrui pavestose valdymo srityse ir jai įgyvendinti.
 
-2. Vyriausybės įstaiga yra viešasis juridinis asmuo, turintis sąskaitą banke ir antspaudą su valstybės herbu ir savo pavadinimu.
+2. Vyriausybės įstaiga yra biudžetinė įstaiga, turinti sąskaitą banke ir antspaudą su valstybės herbu ir savo pavadinimu.
 
-3. Vyriausybės įstaiga yra iš valstybės biudžeto ir kitų valstybės pinigų fondų išlaikoma biudžetinė įstaiga, kuriai lėšos skiriamos ir administruojamos Biudžeto sandaros įstatymo nustatyta tvarka.
+3. Vyriausybės įstaiga veikia pagal Vyriausybės patvirtintus nuostatus.
 
-4. Vyriausybės įstaiga veikia pagal Vyriausybės patvirtintus nuostatus.
+4. Konkrečios Vyriausybės įstaigos veiklą ar tam tikrą sritį, kurioje veikia Vyriausybės įstaiga, reglamentuojantis įstatymas Vyriausybės įstaigai gali suteikti specialias teises, užtikrinančias jai pavestų funkcijų atlikimo nepriklausomumą.
 
-5. Specialus Vyriausybės įstaigos veiklą reglamentuojantis įstatymas Vyriausybės įstaigai gali suteikti specialias teises, užtikrinančias jai pavestų funkcijų atlikimo nepriklausomumą.
+5. Vyriausybės įstaigos veikla organizuojama vadovaujantis Vyriausybės patvirtinta Strateginio valdymo metodika parengtu Vyriausybės įstaigos strateginiu veiklos planu, prireikus ir kitais Strateginio valdymo įstatyme nurodytais veiklos lygmens planavimo dokumentais. Vyriausybės įstaigos strateginį veiklos planą tvirtina atitinkamos valdymo srities ministras ar atitinkamų valdymo sričių ministrai bendru įsakymu. Prireikus detalizuoti Vyriausybės įstaigos strateginio veiklos plano įgyvendinimą, yra rengiamas Vyriausybės įstaigos metinis veiklos planas, kurį tvirtina Vyriausybės įstaigos vadovas, suderinęs su atitinkamos valdymo srities ministru ar atitinkamų valdymo sričių ministrais. Konkrečios Vyriausybės įstaigos veiklą ar tam tikrą sritį, kurioje veikia Vyriausybės įstaiga, reglamentuojantis įstatymas gali nustatyti kitokią planavimo dokumentų, kuriais vadovaujantis organizuojama Vyriausybės įstaigos veikla, tvirtinimo tvarką.
 
-6. Vyriausybės įstaiga Vyriausybės sprendimu gali turėti kolegiją. Šios kolegijos sudarymo tvarką ir kompetenciją nustato Vyriausybė.
+6. Vyriausybės įstaigos vadovas yra atskaitingas Vyriausybei ir ministrui, kuriam pavestoje valdymo srityje veikia Vyriausybės įstaiga.
 
-7. Vyriausybės įstaiga veikia pagal Vyriausybės nustatyta tvarka parengtus strateginį ir metinį veiklos planus. Vyriausybės įstaigos strateginį veiklos planą tvirtina atitinkamos valdymo srities ministras ar atitinkamų valdymo sričių ministrai bendru įsakymu, o metinį veiklos planą – Vyriausybės įstaigos vadovas, suderinęs su atitinkamos valdymo srities ministru ar atitinkamų valdymo sričių ministrais, jeigu specialus Vyriausybės įstaigos veiklą reglamentuojantis įstatymas nenustato kitaip.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-3409](../../pakeitimai/2020/XIII-3409.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24576
-
-8. Vyriausybės įstaigai vadovauja jos vadovas, priimamas į pareigas ir atleidžiamas iš jų Valstybės tarnybos įstatymo nustatyta tvarka.
-
-9. Vyriausybės nustatyta tvarka Vyriausybės įstaigos vadovas atsiskaito už įstaigos veiklą, Vyriausybės ar atsakingo už pavestą valdymo sritį ministro reikalavimu atsiskaito už savo veiklą.
-Įstatymas papildytas straipsniu:
-[Nr. XI-863](../../pakeitimai/2010/XI-863.md), 2010-06-03, Žin., 2010, Nr. 71-3541 (2010-06-19), atitaisymas skelbtas: Žin., 2010, Nr. 87
+7. Atostogas, papildomas poilsio dienas Vyriausybės įstaigos vadovui suteikia, į komandiruotes jį siunčia ir kitus sprendimus, susijusius su Vyriausybės įstaigos vadovo tarnybos santykiais, išskyrus šio įstatymo 26 straipsnio 3 dalies 14 punkte nurodytus sprendimus, priima Vyriausybės paskirtas atitinkamos valdymo srities ministras.
 
 Straipsnio pakeitimai:
 [Nr. XIII-1371](../../pakeitimai/2018/XIII-1371.md), 2018-06-29, paskelbta TAR 2018-07-16, i. k. 2018-12038
+[Nr. XIV-2244](../../pakeitimai/2023/XIV-2003.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22974
 
 30 straipsnis. Įstaigos prie ministerijos
 
 1. Įstaiga prie ministerijos steigiama valstybės politikai ministrui pavestose valdymo srityse įgyvendinti ir šios politikos formavimui ir įgyvendinimui aptarnauti. Įstatymų nustatytais atvejais įstaigai prie ministerijos gali būti pavesta vykdyti dalyvavimo formuojant valstybės politiką ministrui pavestoje srityje funkcijas.
 
-2. Įstaiga prie ministerijos yra iš valstybės biudžeto ir kitų valstybės pinigų fondų išlaikoma biudžetinė įstaiga, kuriai lėšos skiriamos ir administruojamos Biudžeto sandaros įstatymo nustatyta tvarka.
+2. Įstaiga prie ministerijos yra biudžetinė įstaiga.
 
-3. Įstaiga prie ministerijos veikia pagal Vyriausybės patvirtintus nuostatus. Vyriausybė įstaigos prie ministerijos nuostatus gali pavesti tvirtinti atitinkamos valdymo srities ministrui.
+3. Įstaiga prie ministerijos veikia pagal Vyriausybės arba Vyriausybės pavedimu ministro patvirtintus nuostatus.
 
-4. Įstaiga prie ministerijos veikia pagal Vyriausybės nustatyta tvarka parengtą ir atitinkamos valdymo srities ministro patvirtintą metinį veiklos planą.
-
-5. Įstaigos prie ministerijos vadovą Valstybės tarnybos įstatymo nustatyta tvarka priima į pareigas ir atleidžia iš jų atitinkamos valdymo srities ministras. Įstaigos prie ministerijos vadovas yra tiesiogiai pavaldus ir atskaitingas atitinkamos valdymo srities ministrui. Įstatymai gali nustatyti kitokį įstaigų prie ministerijų vadovų priėmimą, kadencijos trukmę, pavaldumą ir atskaitomybę.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-1371](../../pakeitimai/2018/XIII-1371.md), 2018-06-29, paskelbta TAR 2018-07-16, i. k. 2018-12038
-
-6. Įstaiga prie ministerijos gali turėti kolegiją. Šios kolegijos sudarymo tvarką ir kompetenciją nustato Vyriausybė.
-Papildyta straipsnio dalimi:
-[Nr. XIII-1371](../../pakeitimai/2018/XIII-1371.md), 2018-06-29, paskelbta TAR 2018-07-16, i. k. 2018-12038
+4. Įstaigos prie ministerijos veikla organizuojama vadovaujantis Vyriausybės patvirtinta Strateginio valdymo metodika parengtu metiniu veiklos planu ir kitais Strateginio valdymo įstatyme nurodytais veiklos lygmens planavimo dokumentais. Įstaigos prie ministerijos metinį veiklos planą tvirtina atitinkamos valdymo srities ministras arba jo pavedimu įstaigos prie ministerijos vadovas.
 
 Straipsnio pakeitimai:
-Nr. VIII-1980, 2000 10 10, Žin., 2000, Nr. 92-2843 (2000 10 31)
-[Nr. IX-842](../../pakeitimai/2002/IX-842.md), 2002-04-16, Žin., 2002, Nr. 41-1527 (2002-04-19)
-[Nr. X-1182](../../pakeitimai/2007/X-1182.md), 2007-06-14, Žin., 2007, Nr. 72-2831 (2007-06-30)
-[Nr. X-1726](../../pakeitimai/2008/X-1726.md), 2008-09-22, Žin., 2008, Nr. 117-4442 (2008-10-11)
-[Nr. XI-863](../../pakeitimai/2010/XI-863.md), 2010-06-03, Žin., 2010, Nr. 71-3541 (2010-06-19)
+[Nr. XIV-2244](../../pakeitimai/2023/XIV-2003.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22974
 
-301 straipsnis. Vyriausybės įsteigtos kitos įstaigos
+301 straipsnis. Vyriausybės įsteigtos kitos biudžetinės įstaigos
 
-1. Vyriausybė gali steigti įstaigas, kurios centralizuotai atlieka dalį viešojo sektoriaus subjektų bendrųjų funkcijų (buhalterinės apskaitos, dokumentų valdymo, personalo administravimo, viešųjų pirkimų procedūrų atlikimo ir kitos pagalbinio pobūdžio funkcijos), kurios padeda įgyvendinti įstaigai teisės aktuose nustatytus uždavinius. Šių funkcijų apimtį nustato Vyriausybė.
+1. Vyriausybė gali steigti biudžetines įstaigas, kurios valstybės lygiu centralizuotai atlieka dalį viešojo sektoriaus subjektų vidaus administravimo funkcijų, padedančių užtikrinti savarankišką šių subjektų funkcionavimą. Šių funkcijų apimtį nustato Vyriausybė.
 
-2. Šio straipsnio 1 dalyje nurodytų įstaigų nuostatus ar įstatus tvirtina Vyriausybė ar jos pavedimu atitinkamos valdymo srities ministras, o jų struktūrą – Vyriausybė arba jos pavedimu atitinkamos valdymo srities ministras ar atitinkamos įstaigos vadovas.
+2. Vyriausybės įsteigta kita biudžetinė įstaiga veikia pagal Vyriausybės arba Vyriausybės pavedimu ministro patvirtintus nuostatus.
+
+3. Vyriausybės įsteigtos kitos biudžetinės įstaigos veikla organizuojama vadovaujantis Vyriausybės patvirtinta Strateginio valdymo metodika parengtu metiniu veiklos planu ir kitais Strateginio valdymo įstatyme nurodytais veiklos lygmens planavimo dokumentais. Šios įstaigos metinį veiklos planą Vyriausybės pavedimu tvirtina ministras arba ministro pavedimu įstaigos vadovas.
 
 Straipsnio pakeitimai:
 [Nr. XIV-549](../../pakeitimai/2021/XIV-549.md), 2021-09-30, paskelbta TAR 2021-10-15, i. k. 2021-21636
+[Nr. XIV-2244](../../pakeitimai/2023/XIV-2003.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22974
 
 302 straipsnis. Vyriausybės strateginės analizės centras
 
-1. Vyriausybės strateginės analizės centras yra viešoji įstaiga, kurios savininkė yra valstybė, o savininko teises ir pareigas įgyvendina Vyriausybė arba jos įgaliota institucija.
+1. Vyriausybės strateginės analizės centras yra ekspertinė institucija, teikianti Vyriausybei ir ministerijoms nepriklausomą, tiriamąja veikla grįstą informaciją, reikalingą įrodymais pagrįstiems viešosios politikos sprendimams priimti.
 
-2. Vyriausybės strateginės analizės centras yra ekspertinė institucija, teikianti Vyriausybei ir ministerijoms nepriklausomą, tiriamąja veikla grįstą informaciją, reikalingą įrodymais pagrįstiems viešosios politikos sprendimams priimti. Vyriausybės strateginės analizės centras veikia pagal Vyriausybės tvirtinamus įstatus.
-
-3. Vyriausybės strateginės analizės centras:
+2. Vyriausybės strateginės analizės centras:
 
 1) atlieka tyrimus ir vertinimus, rengia prognozes strateginiais klausimais;
 
@@ -688,18 +670,18 @@ Straipsnio pakeitimai:
 
 4) konsultuoja valstybės ir savivaldybių institucijas ir įstaigas metodiniais klausimais dėl įrodymais grįstų sprendimų projektų rengimo;
 
-5) renka, apdoroja jo funkcijoms atlikti reikalingus duomenis, pagal kompetenciją teikia statistinę informaciją Vyriausybei ir ministerijoms;
+5) renka, apdoroja savo funkcijoms atlikti reikalingus duomenis, pagal kompetenciją teikia statistinę informaciją Vyriausybei ir ministerijoms;
 
-6) atlieka Lietuvos Respublikos technologijų ir inovacijų įstatyme, Lietuvos Respublikos mokslo ir studijų įstatyme, Lietuvos Respublikos profesinio mokymo įstatyme, Lietuvos Respublikos užimtumo įstatyme ir kituose teisės aktuose nustatytas funkcijas.
+6) atlieka Lietuvos Respublikos mokslo ir studijų įstatyme, Lietuvos Respublikos profesinio mokymo įstatyme, Lietuvos Respublikos užimtumo įstatyme ir kituose teisės aktuose nustatytas funkcijas.
 
-4. Vyriausybės strateginės analizės centro lėšas sudaro valstybės biudžeto asignavimai, pajamos už suteiktas paslaugas, lėšos, gautos kaip parama, ir kitos gautos lėšos.
+3. Vyriausybės strateginės analizės centro lėšas sudaro valstybės biudžeto asignavimai, pajamos už suteiktas paslaugas, lėšos, gautos kaip parama, ir kitos gautos lėšos.
 
-5. Vyriausybės strateginės analizės centras turi teisę gauti iš valstybės ir savivaldybių institucijų, įstaigų, įmonių ir kitų organizacijų, valstybės registrų ir informacinių sistemų visą jo funkcijoms atlikti reikalingą informaciją.
+4. Vyriausybės strateginės analizės centras turi teisę gauti iš valstybės ir savivaldybių institucijų, įstaigų, įmonių ir kitų organizacijų, valstybės registrų ir informacinių sistemų visą savo funkcijoms atlikti reikalingą informaciją.
 
-6. Vyriausybės strateginės analizės centras gali būti organizacijų, veikiančių su jo veikla susijusiose srityse, narys.
+5. Vyriausybės strateginės analizės centro funkcijas atlieka Vyriausybės įgaliota institucija ar įstaiga.
 
-Papildyta straipsniu:
-[Nr. XIII-2366](../../pakeitimai/2019/XIII-2366.md), 2019-07-16, paskelbta TAR 2019-07-29, i. k. 2019-12445
+Straipsnio pakeitimai:
+[Nr. XIV-2244](../../pakeitimai/2023/XIV-2003.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22974
 
 31 straipsnis. Ministro politinio (asmeninio) pasitikėjimo valstybės tarnautojai ir visuomeniniai konsultantai
 
@@ -707,7 +689,9 @@ Papildyta straipsniu:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1804](../../pakeitimai/2018/XIII-1371--2019-01-01.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21812
 
-2. Viceministrų skaičių ministro teikimu tvirtina Vyriausybė. Ministerijoje negali būti daugiau negu keturi viceministrai.
+2. Ministerijoje negali būti daugiau negu keturi viceministrai.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2244](../../pakeitimai/2023/XIV-2003.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22974
 
 3. Viceministrai nustatytose veiklos srityse:
 
@@ -731,44 +715,36 @@ Nr. VIII-1980, 2000 10 10, Žin., 2000, Nr. 92-2843 (2000 10 31)
 
 311 straipsnis. Ministerijos kancleris
 
-1. Ministerijos kancleris yra politinio (asmeninio) pasitikėjimo valstybės tarnautojas, ministerijos administracijos vadovas, kurį priima į pareigas ir atleidžia iš jų ministras. Užsienio reikalų ministerijos kancleris gali būti ir diplomatas.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-1371](../../pakeitimai/2018/XIII-1371.md), 2018-06-29, paskelbta TAR 2018-07-16, i. k. 2018-12038
-[Nr. XIII-1804](../../pakeitimai/2018/XIII-1371--2019-01-01.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21812
+1. Ministerijos kancleris yra politinio (asmeninio) pasitikėjimo valstybės tarnautojas. Ministerijos kanclerį priima į pareigas ir atleidžia iš jų ministras. Užsienio reikalų ministerijos kancleris gali būti ir diplomatas.
 
 2. Ministerijos kancleris:
 
-1) koordinuoja ir kontroliuoja ministerijos administracijos padalinių veiklą, užtikrina, kad įgyvendinant ministerijos strateginius veiklos planus optimaliai būtų valdomi ir panaudojami finansiniai, materialiniai, intelektiniai ir informacijos ištekliai; ministro pavedimu koordinuoja ir kontroliuoja įstaigų prie ministerijos veiklą;
+1) koordinuoja ir kontroliuoja ministerijos struktūrinių padalinių veiklą, užtikrina, kad įgyvendinant ministrui pavestų valdymo sričių strateginį veiklos planą būtų optimaliai valdomi ir panaudojami finansiniai, materialiniai, intelektiniai ir informacijos ištekliai; ministro pavedimu koordinuoja ir kontroliuoja įstaigų prie ministerijos veiklą;
 
 2) kontroliuoja ministerijos administracinę ūkinę veiklą;
 
-3) organizuoja ir koordinuoja ministerijos strateginių veiklos planų rengimą ir jų įgyvendinimą;
+3) organizuoja ir koordinuoja ministrui pavestų valdymo sričių strateginio veiklos plano rengimą ir jo įgyvendinimą;
 
-4) dalyvauja organizuojant ir koordinuojant Ministro Pirmininko ir Vyriausybės pavedimų vykdymą, teisės aktų projektų rengimą ir derinimą, vadovaudamasis strateginiu veiklos planu ir kitais strateginio planavimo dokumentais, užtikrina ministerijos rengiamų teisės aktų projektų ir kitų sprendimų suderinamumą;
+4) dalyvauja organizuojant ir koordinuojant Ministro Pirmininko ir Vyriausybės pavedimų vykdymą, teisės aktų projektų rengimą ir derinimą, vadovaudamasis ministrui pavestų valdymo sričių strateginiu veiklos planu ir kitais planavimo dokumentais, užtikrina ministerijos rengiamų teisės aktų projektų ir kitų sprendimų suderinamumą;
 
-5) organizuoja ministerijos nuostatų, ministerijos administracijos padalinių nuostatų, valstybės tarnautojų ir darbuotojų, dirbančių pagal darbo sutartis ir gaunančių darbo užmokestį iš valstybės biudžeto ir valstybės pinigų fondų, pareigybių sąrašo, pareigybių aprašymų ir ministro įsakymų projektų rengimą;
+5) organizuoja ministerijos nuostatų, ministerijos struktūrinių padalinių nuostatų, valstybės tarnautojų ir darbuotojų, dirbančių pagal darbo sutartis ir gaunančių darbo užmokestį iš valstybės biudžeto ir valstybės pinigų fondų, pareigybių sąrašo, pareigybių aprašymų ir ministro įsakymų projektų rengimą, ministro pavedimu tvirtina ministerijos struktūrinių padalinių nuostatus ir valstybės tarnautojų ir darbuotojų, dirbančių pagal darbo sutartis ir gaunančių darbo užmokestį iš valstybės biudžeto ir valstybės pinigų fondų, pareigybių aprašymus;
 
-6) ministro pavedimu įstatymų nustatyta tvarka priima į pareigas ir atleidžia iš jų ministerijos valstybės tarnautojus ir darbuotojus, dirbančius pagal darbo sutartis ir gaunančius darbo užmokestį iš valstybės biudžeto ir valstybės pinigų fondų, taip pat juos skatina, skiria pašalpas, skiria valstybės tarnautojams tarnybines nuobaudas ar priima sprendimus dėl darbo pareigų pažeidimo;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-1371](../../pakeitimai/2018/XIII-1371.md), 2018-06-29, paskelbta TAR 2018-07-16, i. k. 2018-12038
+6) ministro pavedimu įstatymų nustatyta tvarka priima į pareigas ir atleidžia iš jų ministerijos valstybės tarnautojus, darbuotojus, dirbančius pagal darbo sutartis ir gaunančius darbo užmokestį iš valstybės biudžeto ir valstybės pinigų fondų, taip pat juos skatina, skiria jiems pašalpas, skiria tarnybines nuobaudas valstybės tarnautojams arba priima sprendimus dėl darbuotojų, dirbančių pagal darbo sutartis ir gaunančių darbo užmokestį iš valstybės biudžeto ir valstybės pinigų fondų, padaryto darbo pareigų pažeidimo;
 
 7) atlieka kitas įstatymų, Vyriausybės nutarimų ir ministro pavestas funkcijas.
 
-3. Jeigu ministerijos kanclerio laikinai nėra, visas arba dalį jo funkcijų ministras paveda atlikti vienam iš ministerijos administracijos padalinių vadovų.
+3. Jeigu ministerijos kanclerio laikinai nėra, visas arba dalį jo funkcijų ministras paveda atlikti vienam iš ministerijos struktūrinių padalinių vadovų.
 
-4. Ministerijos kancleris, o kai jo laikinai nėra, ministro paskirtas ministerijos administracijos padalinio vadovas pagal savo kompetenciją priima potvarkius. Ministerijos kancleris saugo ministerijos antspaudą ir atsako už antspaudo naudojimą. Ministras saugoti ministerijos antspaudą gali įgalioti kitą ministerijos valstybės tarnautoją. Šiuo atveju už antspaudo naudojimą atsako ministro įgaliotas ministerijos valstybės tarnautojas.
+4. Ministerijos kancleris, o kai jo laikinai nėra, ministro paskirtas ministerijos struktūrinio padalinio vadovas pagal savo kompetenciją priima potvarkius. Ministerijos kancleris saugo ministerijos antspaudą ir atsako už jo naudojimą. Ministras saugoti ministerijos antspaudą gali įgalioti kitą ministerijos valstybės tarnautoją. Šiuo atveju už antspaudo naudojimą atsako ministro įgaliotas ministerijos valstybės tarnautojas.
 
-Įstatymas papildytas straipsniu:
-[Nr. IX-842](../../pakeitimai/2002/IX-842.md), 2002-04-16, Žin., 2002, Nr. 41-1527 (2002-04-19)
 Straipsnio pakeitimai:
-[Nr. IX-2521](../../pakeitimai/2004/IX-2521.md), 2004-11-02, Žin., 2004, Nr. 167-6100 (2004-11-17)
-[Nr. X-1182](../../pakeitimai/2007/X-1182.md), 2007-06-14, Žin., 2007, Nr. 72-2831 (2007-06-30)
-[Nr. XI-185](../../pakeitimai/2009/XI-185.md), 2009-03-10, Žin., 2009, Nr. 29-1139 (2009-03-17)
-[Nr. XI-863](../../pakeitimai/2010/XI-863.md), 2010-06-03, Žin., 2010, Nr. 71-3541 (2010-06-19)
+[Nr. XIV-2244](../../pakeitimai/2023/XIV-2003.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22974
 
 32 straipsnis. Ministerijų kolegijos
 
-1. Ministerijoje yra sudaroma kolegija kaip ministro patariamoji institucija. Kolegijos nariai yra ministras (kolegijos pirmininkas), viceministrai ir ministerijos kancleris. Į kolegijos sudėtį gali būti įtraukiami kiti ministerijos bei kitų institucijų atstovai.
+1. Ministerijoje gali būti sudaroma kolegija kaip ministro patariamoji institucija. Kolegijos nariai yra ministras (kolegijos pirmininkas), viceministrai ir ministerijos kancleris. Į kolegijos sudėtį gali būti įtraukiami kiti ministerijos ir kitų institucijų atstovai.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2244](../../pakeitimai/2023/XIV-2003.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22974
 
 2. Kolegijos narių skaičių nustato ir kolegijos personalinę sudėtį bei darbo reglamentą tvirtina ministras. Jis taip pat teikia klausimus kolegijai svarstyti.
 
@@ -1005,13 +981,19 @@ Straipsnio pakeitimai:
 
 4) padeda Ministrui Pirmininkui koordinuoti strateginių Europos Sąjungos politikos klausimų įgyvendinimą;
 
-5) vadovaudamasis Vyriausybės patvirtinta Strateginio planavimo metodika, rengia ir, suderinęs su Ministru Pirmininku, tvirtina Vyriausybės kanceliarijos strateginį veiklos planą, padeda Vyriausybei koordinuoti ministerijų ir kitų valstybės institucijų veiklą įgyvendinant strateginio planavimo dokumentus, Vyriausybės programą ir sprendžiant kitus krašto reikalus;
+5) vadovaudamasis Vyriausybės patvirtinta Strateginio valdymo metodika, tvirtina Vyriausybės kanceliarijos strateginį veiklos planą, prireikus detalizuoti jo įgyvendinimą – ir Vyriausybės kanceliarijos metinį veiklos planą, padeda Vyriausybei koordinuoti ministerijų ir kitų valstybės institucijų veiklą įgyvendinant Vyriausybės programą ir kitus planavimo dokumentus;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2244](../../pakeitimai/2023/XIV-2003.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22974
 
 6) organizuoja Vyriausybės posėdžių rengimą, dalyvauja juose ir užtikrina, kad būtų rašomi posėdžių protokolai, priimami ir įstatymų nustatyta tvarka skelbiami Vyriausybės nutarimai, Ministro Pirmininko potvarkiai, Vyriausybės sprendimai ir Vyriausybės rezoliucijos;
 
-7) pritarus Ministrui Pirmininkui, tvirtina Vyriausybės kanceliarijos struktūrą ir Vyriausybės kanceliarijos padalinių nuostatus, valstybės tarnautojų ir darbuotojų, dirbančių pagal darbo sutartis ir gaunančių darbo užmokestį iš valstybės biudžeto ir valstybės pinigų fondų, pareigybių sąrašą, neviršydamas darbo užmokesčiui nustatytų lėšų ir Vyriausybės kanceliarijai Vyriausybės patvirtinto didžiausio leistino valstybės tarnautojų ir darbuotojų, dirbančių pagal darbo sutartis ir gaunančių darbo užmokestį iš valstybės biudžeto ir valstybės pinigų fondų, pareigybių skaičiaus;
+7) pritarus Ministrui Pirmininkui, tvirtina Vyriausybės kanceliarijos struktūrą;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2003](../../pakeitimai/2023/XIV-2003.md), 2023-05-25, paskelbta TAR 2023-06-09, i. k. 2023-11579
 
-8) įstatymų nustatyta tvarka priima į pareigas ir atleidžia iš jų Vyriausybės kanceliarijos karjeros valstybės tarnautojus ir darbuotojus, dirbančius pagal darbo sutartis ir gaunančius darbo užmokestį iš valstybės biudžeto ir valstybės pinigų fondų, juos skatina, skiria jiems pašalpas, skiria valstybės tarnautojams tarnybines nuobaudas ar priima sprendimus dėl darbo pareigų pažeidimo, tvirtina jų pareigybių aprašymus; Ministro Pirmininko pavedimu priima į pareigas ir atleidžia iš jų Ministro Pirmininko politinio (asmeninio) pasitikėjimo valstybės tarnautojus, juos skatina, skiria jiems tarnybines nuobaudas ir pašalpas, tvirtina jų pareigybių aprašymus, suteikia jiems atostogas ir siunčia į komandiruotes;
+8) įstatymų nustatyta tvarka priima į pareigas ir atleidžia iš jų Vyriausybės kanceliarijos karjeros valstybės tarnautojus, darbuotojus, dirbančius pagal darbo sutartis ir gaunančius darbo užmokestį iš valstybės biudžeto ir valstybės pinigų fondų, juos skatina, skiria jiems pašalpas, skiria tarnybines nuobaudas valstybės tarnautojams arba priima sprendimus dėl darbuotojų, dirbančių pagal darbo sutartis ir gaunančių darbo užmokestį iš valstybės biudžeto ir valstybės pinigų fondų, padaryto darbo pareigų pažeidimo, tvirtina jų pareigybių aprašymus; Ministro Pirmininko pavedimu priima į pareigas ir atleidžia iš jų Ministro Pirmininko politinio (asmeninio) pasitikėjimo valstybės tarnautojus, juos skatina, skiria jiems tarnybines nuobaudas ir pašalpas, tvirtina jų pareigybių aprašymus, suteikia jiems atostogas ir siunčia juos į komandiruotes;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2244](../../pakeitimai/2023/XIV-2003.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22974
 
 9) saugo Vyriausybės antspaudą ir atsako už antspaudo naudojimą;
 
