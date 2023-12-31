@@ -640,10 +640,11 @@ Papildyta straipsniu:
 
 20 straipsnis. Sprendimų, priimtų taikant šį įstatymą, teisminė kontrolė
 
-Šio įstatymo pagrindu Komisijos, viešojo administravimo subjektų priimti sprendimai gali būti skundžiami Vilniaus apygardos administraciniam teismui Lietuvos Respublikos administracinių bylų teisenos įstatymo nustatyta tvarka. Toks skundas turi būti išnagrinėtas ne vėliau kaip per 45 dienas nuo skundo priėmimo dienos, o apeliacinis skundas dėl pirmosios instancijos administracinio teismo sprendimo – ne vėliau kaip per 30 dienų nuo apeliacinio skundo priėmimo dienos.
+Šio įstatymo pagrindu Komisijos, viešojo administravimo subjektų priimti sprendimai gali būti skundžiami pirmosios instancijos administraciniam teismui Lietuvos Respublikos administracinių bylų teisenos įstatymo nustatyta tvarka. Toks skundas turi būti išnagrinėtas ne vėliau kaip per 45 dienas nuo skundo priėmimo dienos, o apeliacinis skundas dėl pirmosios instancijos administracinio teismo sprendimo – ne vėliau kaip per 30 dienų nuo apeliacinio skundo priėmimo dienos.
 
 Straipsnio pakeitimai:
 [Nr. XIII-3257](../../pakeitimai/2020/XIII-3090.md), 2020-06-30, paskelbta TAR 2020-07-15, i. k. 2020-15772
+[Nr. XIV-1599](../../pakeitimai/2022/XIV-1599.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25173
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
@@ -693,8 +694,6 @@ Punkto pakeitimai:
 12. Įmonė, patikėjimo teise valdanti valstybinės reikšmės automobilių kelius.
 Papildyta punktu:
 [Nr. XIII-3090](../../pakeitimai/2020/XIII-3090.md), 2020-06-23, paskelbta TAR 2020-06-25, i. k. 2020-13967
-
-part_d60def054dec43c09ffe18d2645724e0_end
 
 Lietuvos Respublikos
 nacionaliniam saugumui užtikrinti
@@ -777,8 +776,6 @@ Papildyta straipsnio dalimi:
 Papildyta punktu:
 [Nr. XIV-233](../../pakeitimai/2021/XIV-233.md), 2021-04-01, paskelbta TAR 2021-04-08, i. k. 2021-07424
 
-part_3a335abf39554411a98521e454bed5f8_end
-
 Lietuvos Respublikos
 nacionaliniam saugumui užtikrinti
 svarbių objektų apsaugos įstatymo
@@ -797,8 +794,6 @@ trečios kategorijos nacionaliniam saugumui užtikrinti svarbių įmonių SĄRA�
 5. Įmonė, teikianti penktosios kartos judriojo ryšio (5G) paslaugas ar valdanti šioms paslaugoms teikti reikalingą infrastruktūrą. Vyriausybė ar jos įgaliota institucija nustato kriterijus, pagal kuriuos įmonė laikoma teikianti penktosios kartos judriojo ryšio (5G) paslaugas ar valdanti šioms paslaugoms teikti reikalingą infrastruktūrą.
 Papildyta straipsnio dalimi:
 [Nr. XIII-3257](../../pakeitimai/2020/XIII-3090.md), 2020-06-30, paskelbta TAR 2020-07-15, i. k. 2020-15772
-
-part_e0e079efed30447f95509d42db560b82_end
 
 Lietuvos Respublikos
 nacionaliniam saugumui užtikrinti
@@ -870,8 +865,6 @@ n) aerodromai pagal Vyriausybės nutarimu patvirtintą sąrašą;
 o) elektros energijos kaupimo įrenginiai, įrengti įgyvendinant Lietuvos Respublikos elektros energetikos sistemos sujungimo su kontinentinės Europos elektros tinklais darbui sinchroniniu režimu įstatymą.
 Papildyta papunkčiu:
 [Nr. XIV-233](../../pakeitimai/2021/XIV-233.md), 2021-04-01, paskelbta TAR 2021-04-08, i. k. 2021-07424
-
-part_6b366cd6de5f46f5a8a7b7fb99dff3c5_end
 
 Lietuvos Respublikos
 nacionaliniam saugumui užtikrinti
@@ -1027,4 +1020,7 @@ Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-957](../../pakeitimai/2022/XIV-957.md), 2022-03-17, paskelbta TAR 2022-03-23, i. k. 2022-05379
 Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatymo Nr. IX-1132 12, 13 ir 19 straipsnių pakeitimo įstatymas
 
-part_7653337d23c74cb2a89010377b923ed0_end
+29.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1599](../../pakeitimai/2022/XIV-1599.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25173
+Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatymo Nr. IX-1132 20 straipsnio pakeitimo įstatymas
