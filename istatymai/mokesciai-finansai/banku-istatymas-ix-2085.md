@@ -347,7 +347,7 @@ Straipsnio dalies pakeitimai:
 
 4. Licencija taip pat gali būti atšaukiama ar jos galiojimas gali būti sustabdomas šio Įstatymo dešimtajame skirsnyje nustatytais pagrindais ir tvarka.
 
-5. Atšaukus licenciją, bankas neturi teisės teikti finansinių paslaugų, išskyrus atsiskaitymą su banko kreditoriais, vykdant pagal Finansinio tvarumo įstatymo 47 straipsnio nuostatas duotus įpareigojimus arba atliekant indėlių draudimo išmokų mokėjimus pagal Indėlių ir įsipareigojimų investuotojams draudimo įstatymo 161 straipsnį, ir šio Įstatymo vienuoliktajame ir dvyliktajame skirsniuose nustatyta tvarka turi būti sprendžiamas klausimas dėl banko likvidavimo ar bankroto bylos jam kėlimo.
+5. Atšaukus licenciją, bankas neturi teisės teikti finansinių paslaugų, išskyrus atsiskaitymą su banko kreditoriais, vykdant pagal Finansinio tvarumo įstatymo 47 straipsnio nuostatas duotus įpareigojimus, atliekant indėlių draudimo išmokų mokėjimus pagal Indėlių ir įsipareigojimų investuotojams draudimo įstatymo 161 straipsnį arba banko turtą, teises ir įsipareigojimus perleidžiant pagal Finansinio tvarumo įstatymo VIII skyrių, kiek būtina, kad banko turto, teisių ir įsipareigojimų įsigyjantis asmuo, turintis kredito įstaigos licenciją, galėtų teikti su perimtu turtu, teisėmis ir įsipareigojimais susijusias finansines paslaugas, ir šio Įstatymo vienuoliktajame ir dvyliktajame skirsniuose nustatyta tvarka turi būti sprendžiamas klausimas dėl banko likvidavimo ar bankroto bylos jam kėlimo.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2055](../../pakeitimai/2015/XII-2055.md), 2015-11-19, paskelbta TAR 2015-12-02, i. k. 2015-19165
 [Nr. XIV-1695](../../pakeitimai/2022/XIV-1695.md), 2022-12-20, paskelbta TAR 2022-12-30, i. k. 2022-27552
@@ -2084,6 +2084,10 @@ TAR pastaba. Įstatymo Nr. XIV-292 nuostatos taikomos 771 straipsnio 2 dalyje nu
 
 5. Norint gauti priežiūros institucijos sutikimą sudaryti šio straipsnio 2 dalies 3 punkte nurodytą sandorį, priežiūros institucijai pateikiamas prašymas dėl sutikimo išdavimo, atsakingo organo sprendimas dėl sandorio ir kiti priežiūros institucijos teisės aktuose nustatyti dokumentai ir duomenys.
 
+51. Kai šio straipsnio 2 dalyje nurodytus sandorius siekiama sudaryti Finansinio tvarumo įstatyme nustatytais pertvarkymo ar turto, teisių ir įsipareigojimų perleidimo tikslais, atsižvelgiant į būtiną proceso skubą, gali būti nukrypstama nuo šio straipsnio 3, 4 ir 5 dalyse nustatytų reikalavimų, jei pateiktos informacijos pakanka priežiūros institucijos sprendimui dėl sutikimo priimti.
+Papildyta straipsnio dalimi:
+[Nr. XIV-1695](../../pakeitimai/2022/XIV-1695.md), 2022-12-20, paskelbta TAR 2022-12-30, i. k. 2022-27552
+
 6. Sprendimą dėl sutikimo sudaryti sandorį, galintį daryti įtaką sisteminei rizikai, išdavimo priežiūros institucija priima šio Įstatymo ir priežiūros institucijos teisės aktų nustatyta tvarka, įvertinusi gautus dokumentus ir duomenis ir atsižvelgdama į sisteminės rizikos lygio vertinimo kriterijus. Šie kriterijai apima šio straipsnio 2 dalyje nurodytuose sandoriuose dalyvaujančių subjektų ir finansinės grupės, kurios nariu yra sandoryje dalyvaujantis subjektas:
 
 1) bendro jungtinio turto ir kapitalo dydį;
@@ -2096,13 +2100,19 @@ TAR pastaba. Įstatymo Nr. XIV-292 nuostatos taikomos 771 straipsnio 2 dalyje nu
 
 5) šios dalies 2, 3 ir 4 punktuose išvardytų kriterijų reikšmių, turto ir kapitalo dydžių pokyčius sudarius sandorį.
 
+61. Jeigu sandorį, galintį daryti neigiamą įtaką sisteminei rizikai, planuojama vykdyti, kai nustatoma, kad bankas atitinka sąlygas, pagal kurias gali būti pripažintas nemokiu, arba kai pagal Finansinio tvarumo įstatymo 42 straipsnio 3 dalį nustatoma, kad bankas žlunga arba gali žlugti, priežiūros institucija taip pat įvertina sandorio nevykdymo galimas pasekmes Lietuvos finansų sistemos stabilumui ir viešajam interesui.
+Papildyta straipsnio dalimi:
+[Nr. XIV-1695](../../pakeitimai/2022/XIV-1695.md), 2022-12-20, paskelbta TAR 2022-12-30, i. k. 2022-27552
+
 7. Prašymas išduoti sutikimą sudaryti sandorį, galintį daryti įtaką sisteminei rizikai, išnagrinėjamas ir sprendimas priimamas ne vėliau kaip per 3 mėnesius nuo prašymo dėl sutikimo išdavimo gavimo dienos.
 
 8. Priežiūros institucija motyvuotai atsisako išduoti šiame straipsnyje nurodytą sutikimą sudaryti sandorį, galintį daryti įtaką sisteminei rizikai, jeigu:
 
 1) pateikti dokumentai ar duomenys neatitinka šio Įstatymo ir priežiūros institucijos teisės aktų nustatytų reikalavimų, pateikti ne visi dokumentai ar duomenys, dokumentai ar duomenys yra neteisingi ir per priežiūros institucijos nustatytą terminą trūkumai nepašalinti;
 
-2) priežiūros institucija nustato, kad šio straipsnio 2 dalyje nurodyti sandoriai gali daryti neigiamą įtaką sisteminės rizikos lygiui Lietuvos Respublikos kredito įstaigų sistemoje.
+2) priežiūros institucija nustato, kad šio straipsnio 2 dalyje nurodyti sandoriai gali daryti neigiamą įtaką sisteminės rizikos lygiui Lietuvos Respublikos kredito įstaigų sistemoje, išskyrus atvejus, kai tai yra pateisinama Finansinio tvarumo įstatyme nustatytais pertvarkymo ar turto, teisių ir įsipareigojimų perleidimo tikslais.
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1695](../../pakeitimai/2022/XIV-1695.md), 2022-12-20, paskelbta TAR 2022-12-30, i. k. 2022-27552
 
 9. Jeigu šio straipsnio 2 dalyje nurodyti sandoriai apima subjektus, turtą arba finansines paslaugas ne tik Lietuvos Respublikoje, šio straipsnio 8 dalyje nurodytas priežiūros institucijos sprendimas taikomas tik Lietuvos Respublikoje planuotai vykdyti sandorio daliai.
 
@@ -2240,7 +2250,9 @@ Straipsnio pakeitimai:
 
 3) bankas negali arba, remiantis objektyviais tokį vertinimą pagrindžiančiais veiksniais, nustatoma, kad artimiausiu metu negalės suėjus terminui apmokėti savo skolų arba įvykdyti kitų įsipareigojimų.
 
-2. Banko bankroto bylą teismas iškelia tik pertvarkymo institucijos iniciatyva arba jeigu į teismą kreipiasi kiti įstatymuose nurodyti asmenys ir yra įvykdytos Finansinio tvarumo įstatymo 102 straipsnyje nustatytos sąlygos. Jeigu pertvarkymo institucija Finansinio tvarumo įstatymo 102 straipsnyje nustatyta tvarka teismui nepateikia informacijos apie jos ketinimus imtis pertvarkymo veiksmų, teismas dėl bankroto bylos bankui iškėlimo sprendžia tik gavęs priežiūros institucijos išvadą dėl banko nemokumo.
+2. Banko bankroto bylą teismas iškelia tik pertvarkymo institucijos iniciatyva arba jeigu į teismą kreipiasi kiti įstatymuose nurodyti asmenys ir yra įvykdytos Finansinio tvarumo įstatymo 102 straipsnyje nustatytos sąlygos. Jeigu pertvarkymo institucija Finansinio tvarumo įstatymo 102 straipsnyje nustatyta tvarka teismui nepateikia informacijos apie ketinimus imtis pertvarkymo veiksmų, teismas dėl bankroto bylos bankui iškėlimo sprendžia tik gavęs priežiūros institucijos išvadą dėl banko nemokumo. Teismas atsisako iškelti bankui bankroto bylą, jeigu pertvarkymo institucija informuoja teismą, kad ji ketina bankui taikyti Finansinio tvarumo įstatymo VIII skyriuje nurodytą turto, teisių ir įsipareigojimų perleidimą.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1695](../../pakeitimai/2022/XIV-1695.md), 2022-12-20, paskelbta TAR 2022-12-30, i. k. 2022-27552
 
 Straipsnio pakeitimai:
 [Nr. XII-2055](../../pakeitimai/2015/XII-2055.md), 2015-11-19, paskelbta TAR 2015-12-02, i. k. 2015-19165
@@ -2267,9 +2279,10 @@ Straipsnio punkto pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2228](../../pakeitimai/2019/XIII-2228.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10342
 
-6. Jeigu banko, kuriam iškelta bankroto byla, kreditorių pagal teismo patvirtintą sąrašą yra daugiau kaip 50, visas Juridinių asmenų nemokumo įstatyme nustatytas kreditorių susirinkimo teises, išskyrus teisę sudaryti ir keisti kreditorių komitetą, turi tik kreditorių komitetas. Kreditorių komitetas sudaromas iš ne daugiau kaip 15 narių. Vienas iš kreditorių komiteto narių turi būti valstybės įmonė „Indėlių ir investicijų draudimas“.
+6. Jeigu banko, kuriam iškelta bankroto byla, kreditorių pagal teismo patvirtintą sąrašą yra daugiau kaip 50, visas Juridinių asmenų nemokumo įstatyme nustatytas kreditorių susirinkimo teises, išskyrus teisę sudaryti ir keisti kreditorių komitetą, turi tik kreditorių komitetas. Kreditorių komitetas sudaromas iš ne daugiau kaip 15 narių. Vienas iš kreditorių komiteto narių turi būti Lietuvos Respublikos Vyriausybės paskirtas juridinis asmuo, įgyvendinantis valstybės politiką indėlių ir įsipareigojimų investuotojams draudimo srityje.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2228](../../pakeitimai/2019/XIII-2228.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10342
+[Nr. XIV-1695](../../pakeitimai/2022/XIV-1695.md), 2022-12-20, paskelbta TAR 2022-12-30, i. k. 2022-27552
 
 7. Banko administratorius privalo priežiūros institucijai jos nustatyta tvarka ir terminais reguliariai teikti informaciją apie banko bankroto proceso eigą.
 Straipsnio dalies pakeitimai:
@@ -2352,7 +2365,10 @@ Straipsnio pakeitimai:
 
 1. Pirmąja eile tenkinami darbuotojų reikalavimai, susiję su darbo santykiais.
 
-2. Antrąja eile tenkinami reikalavimai dėl apdraustųjų indėlių, taip pat valstybės įmonės „Indėlių ir investicijų draudimas“ reikalavimai dėl išlaidų, susijusių su Indėlių draudimo fondo lėšų panaudojimu pagal Indėlių ir įsipareigojimų investuotojams draudimo įstatymą ir (ar) Finansinio tvarumo įstatymą.
+2. Antrąja eile tenkinami reikalavimai dėl apdraustųjų indėlių, Vyriausybės paskirto juridinio asmens, įgyvendinančio valstybės politiką indėlių ir įsipareigojimų investuotojams draudimo srityje, reikalavimai dėl išlaidų, susijusių su Indėlių draudimo fondo lėšų panaudojimu pagal Indėlių ir įsipareigojimų investuotojams draudimo įstatymą ir (arba) Finansinio tvarumo įstatymą, taip pat valstybės reikalavimai dėl pagal Finansinio tvarumo įstatymo VIII skyrių suteiktos valstybės pagalbos turto, teisių ir įsipareigojimų perleidimui finansuoti.
+TAR pastaba. 87 straipsnio 2 dalies nuostatos taikomos bankų pertvarkymo procedūroms, vykdomoms pagal Lietuvos Respublikos finansinio tvarumo įstatymą nuo 2024-01-01, ir bankroto procesams, pradėtiems nuo 2024-01-01.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1695](../../pakeitimai/2022/XIV-1695.md), 2022-12-20, paskelbta TAR 2022-12-30, i. k. 2022-27552
 
 3. Trečiąja eile tenkinami reikalavimai dėl mokesčių ir kitų mokėjimų į biudžetą bei valstybinio socialinio draudimo ir privalomojo sveikatos draudimo įmokų, dėl suteiktų paskolų, gautų valstybės vardu ir su valstybės garantija, taip pat Garantinio fondo administratoriaus ir (ar) valstybei atstovaujančių institucijų atgręžtiniai reikalavimai.
 
@@ -2505,8 +2521,6 @@ Priedo pakeitimai:
 [Nr. XI-1883](../../pakeitimai/2011/XI-1883.md), 2011-12-22, Žin., 2011, Nr. 163-7772 (2011-12-31)
 Priedo pakeitimai:
 [Nr. XIV-763](../../pakeitimai/2021/XIV-763.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26892
-
-part_31b8f6b10c3949bca45cbc896acfcbe8_end
 
 Pakeitimai:
 
