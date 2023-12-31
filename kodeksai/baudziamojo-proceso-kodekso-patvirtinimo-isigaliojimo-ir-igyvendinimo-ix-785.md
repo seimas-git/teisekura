@@ -806,15 +806,19 @@ Straipsnio dalies pakeitimai:
 
 55 straipsnis. Įgaliotieji atstovai
 
-1. Nukentėjusiojo, civilinio ieškovo, civilinio atsakovo, liudytojo, užstato davėjo, asmens, kurio nuosavybės teisės laikinai apribotos ar konfiskuotas turtas, asmens, kurį siekiama įpareigoti atskleisti informacijos šaltinio paslaptį, įgaliotuoju atstovu laikomas asmuo, teikiantis teisinę pagalbą šiems proceso dalyviams, ginantis jų teises ir teisėtus interesus.
+1. Nukentėjusiojo, nepilnamečio, kurio interesais pateiktas skundas, pareiškimas ar pranešimas apie nusikalstamą veiką, civilinio ieškovo, civilinio atsakovo, liudytojo, užstato davėjo, asmens, kurio nuosavybės teisės laikinai apribotos ar konfiskuotas turtas, asmens, kurį siekiama įpareigoti atskleisti informacijos šaltinio paslaptį, įgaliotuoju atstovu laikomas asmuo, teikiantis teisinę pagalbą šiems proceso dalyviams, ginantis jų teises ir teisėtus interesus.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2292](../pakeitimai/2023/XIV-2292.md), 2023-11-23, paskelbta TAR 2023-11-30, i. k. 2023-23071
 
 2. Įgaliotuoju atstovu gali būti advokatas arba advokato pavedimu advokato padėjėjas, o ikiteisminio tyrimo pareigūno, prokuroro ar teisėjo leidimu – ir kitas aukštąjį teisinį išsilavinimą turintis asmuo, kurį proceso dalyvis įgaliojo atstovauti savo interesams. Juridinio asmens atstovu gali būti juridinio asmens vadovas arba įgaliotas darbuotojas ar advokatas.
 
 3. Įgaliotajam atstovui leidžiama dalyvauti procese, kai ikiteisminio tyrimo pareigūnas ar prokuroras dėl atstovo dalyvavimo procese priima nutarimą, o teismas – nutartį. Atstovas gali dalyvauti procese kartu su atstovaujamu asmeniu. Atstovas, išskyrus liudytojo atstovą, taip pat gali dalyvauti vietoj atstovaujamo asmens. Liudytojo įgaliotojo atstovo neatvykimas netrukdo toliau tęsti proceso veiksmus. Atstovaujamas asmuo gali bet kuriuo metu atsisakyti atstovo paslaugų arba pasirinkti kitą atstovą.
 
-4. Ikiteisminio tyrimo pareigūnas, prokuroras motyvuotu nutarimu ar teismas motyvuota nutartimi pripažįsta, kad įgaliotojo atstovo dalyvavimas būtinas bylose dėl nusikalstamų veikų žmogaus sveikatai, laisvei, seksualinio apsisprendimo laisvei ir neliečiamumui, vaikui ir šeimai ar dorovei, kai nuo šių veikų nukentėjo nepilnametis, taip pat kitais atvejais, kai be įgaliotojo atstovo pagalbos nepilnamečio nukentėjusiojo teisės ir teisėti interesai nebūtų reikiamai ginami. Tokiais atvejais dėl įgaliotojo atstovo dalyvavimo atitinkamai taikomos šio Kodekso 51 ir 52 straipsnių nuostatos.
+4. Įgaliotojo atstovo dalyvavimas būtinas bylose dėl nusikalstamų veikų žmogaus sveikatai, laisvei, seksualinio apsisprendimo laisvei ir neliečiamumui, vaikui ir šeimai ar dorovei, kai nuo šių veikų nukentėjo nepilnametis ir kai yra gautas skundas, pareiškimas ar pranešimas apie šias nusikalstamas veikas, jeigu be įgaliotojo atstovo pagalbos nepilnamečio teisės ir teisėti interesai nebūtų reikiamai ginami, taip pat kitais atvejais, kai ikiteisminio tyrimo pareigūnas, prokuroras motyvuotu nutarimu ar teismas motyvuota nutartimi pripažįsta, kad įgaliotojo atstovo dalyvavimas būtinas, nes be įgaliotojo atstovo pagalbos nepilnamečio nukentėjusiojo teisės ir teisėti interesai nebūtų reikiamai ginami. Tokiais atvejais dėl įgaliotojo atstovo dalyvavimo atitinkamai taikomos šio Kodekso 51 ir 52 straipsnių nuostatos.
 Papildyta straipsnio dalimi:
 [Nr. XII-1148](../pakeitimai/2014/XII-1148.md), 2014-09-25, paskelbta TAR 2014-10-06, i. k. 2014-13716
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2292](../pakeitimai/2023/XIV-2292.md), 2023-11-23, paskelbta TAR 2023-11-30, i. k. 2023-23071
 
 5. Įstatymų, reglamentuojančių valstybės garantuojamos teisinės pagalbos teikimą, numatytais atvejais nukentėjusysis ir civilinis ieškovas turi teisę gauti valstybės garantuojamą teisinę pagalbą.
 Straipsnio dalies numeracijos pakeitimas:
@@ -7976,3 +7980,8 @@ Lietuvos Respublikos baudžiamojo proceso kodekso 28 straipsnio pakeitimo įstat
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2188](../pakeitimai/2023/XIV-2188.md), 2023-10-10, paskelbta TAR 2023-10-25, i. k. 2023-20769
 Lietuvos Respublikos baudžiamojo proceso kodekso 342 straipsnio pakeitimo įstatymas
+
+72.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2292](../pakeitimai/2023/XIV-2292.md), 2023-11-23, paskelbta TAR 2023-11-30, i. k. 2023-23071
+Lietuvos Respublikos baudžiamojo proceso kodekso 55 straipsnio pakeitimo įstatymas
