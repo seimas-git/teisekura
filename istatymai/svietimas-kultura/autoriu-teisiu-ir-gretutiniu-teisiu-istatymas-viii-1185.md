@@ -2348,11 +2348,15 @@ Straipsnio dalies pakeitimai:
 [Nr. XIV-460](../../pakeitimai/2021/XIV-460.md), 2021-06-29, paskelbta TAR 2021-07-07, i. k. 2021-15457
 [Nr. XIV-970](../../pakeitimai/2022/XIV-970.md), 2022-03-24, paskelbta TAR 2022-03-30, i. k. 2022-06306
 
-9. Lietuvos radijo ir televizijos komisijos sprendimą taikyti privalomus nurodymus interneto prieigos paslaugų teikėjams, privalomus nurodymus mokėjimo, kredito ar kitai finansų įstaigai nutraukti mokėjimus ar kitas finansines operacijas, susijusias su subjektu, vykdančiu veiklą, kuria autorių teisių saugomas turinys neteisėtai viešai paskelbiamas viešo naudojimo kompiuterių tinklais (internete), turi sankcionuoti Vilniaus apygardos administracinis teismas, išskyrus sprendimus taikyti privalomus nurodymus interneto prieigos paslaugų teikėjams dinaminio blokavimo atveju. Šioje dalyje dinaminiu blokavimu laikomas nurodymas blokuoti interneto prieigos paslaugų teikėjams esamus ir būsimus interneto domeno vardus, identifikuojančius interneto svetaines, kurios naudojamos neteisėtai viešai paskelbti autorių teisių saugomą turinį (t. y. interneto svetainių esamas ir būsimas kopijas). Laikoma, kad Vilniaus apygardos administracinio teismo sankcija Lietuvos radijo ir televizijos komisijos sprendimui taikyti privalomus nurodymus interneto prieigos paslaugų teikėjams galioja ir vėlesniems komisijos sprendimams taikyti dinaminį blokavimą. Prašymas sankcionuoti Lietuvos radijo ir televizijos komisijos sprendimą turi būti pagrįstas objektyviais duomenimis (faktais), juos pagrindžiančiais dokumentais ir teisės aktų normomis, jame turi būti nurodytas interneto svetainę identifikuojantis domeno vardas ir numatomi atlikti veiksmai (privalomi nurodymai).
+9. Lietuvos radijo ir televizijos komisijos sprendimą taikyti privalomus nurodymus interneto prieigos paslaugų teikėjams, privalomus nurodymus mokėjimo, kredito ar kitai finansų įstaigai nutraukti mokėjimus ar kitas finansines operacijas, susijusias su subjektu, vykdančiu veiklą, kuria autorių teisių saugomas turinys neteisėtai viešai paskelbiamas viešo naudojimo kompiuterių tinklais (internete), turi sankcionuoti pirmosios instancijos administracinis teismas, išskyrus sprendimus taikyti privalomus nurodymus interneto prieigos paslaugų teikėjams dinaminio blokavimo atveju. Šioje dalyje dinaminiu blokavimu laikomas nurodymas blokuoti interneto prieigos paslaugų teikėjams esamus ir būsimus interneto domeno vardus, identifikuojančius interneto svetaines, kurios naudojamos neteisėtai viešai paskelbti autorių teisių saugomą turinį (t. y. interneto svetainių esamas ir būsimas kopijas). Laikoma, kad teismo sankcija Lietuvos radijo ir televizijos komisijos sprendimui taikyti privalomus nurodymus interneto prieigos paslaugų teikėjams galioja ir vėlesniems komisijos sprendimams taikyti dinaminį blokavimą. Prašymas sankcionuoti Lietuvos radijo ir televizijos komisijos sprendimą turi būti pagrįstas objektyviais duomenimis (faktais), juos pagrindžiančiais dokumentais ir teisės aktų normomis, jame turi būti nurodytas interneto svetainę identifikuojantis domeno vardas ir numatomi atlikti veiksmai (privalomi nurodymai).
 Papildyta straipsnio dalimi:
 [Nr. XIV-970](../../pakeitimai/2022/XIV-970.md), 2022-03-24, paskelbta TAR 2022-03-30, i. k. 2022-06306
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1579](../../pakeitimai/2022/XIV-1579.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25129
 
-10. Vilniaus apygardos administracinis teismas Lietuvos radijo ir televizijos komisijos prašymą sankcionuoti Lietuvos radijo ir televizijos komisijos sprendimą išnagrinėja ir priima motyvuotą nutartį šį prašymą patenkinti arba atmesti ne vėliau kaip per 3 kalendorines dienas nuo prašymo gavimo dienos. Jeigu Lietuvos radijo ir televizijos komisija nesutinka su Vilniaus apygardos administracinio teismo nutartimi atmesti prašymą, ji turi teisę per 7 kalendorines dienas nuo tokios nutarties priėmimo dienos apskųsti šią nutartį Lietuvos vyriausiajam administraciniam teismui. Lietuvos vyriausiasis administracinis teismas turi išnagrinėti skundą dėl Vilniaus apygardos administracinio teismo nutarties ne vėliau kaip per 7 kalendorines dienas nuo skundo priėmimo dienos.
+10. Pirmosios instancijos administracinis teismas Lietuvos radijo ir televizijos komisijos prašymą sankcionuoti Lietuvos radijo ir televizijos komisijos sprendimą išnagrinėja ir priima motyvuotą nutartį šį prašymą patenkinti arba atmesti ne vėliau kaip per 3 kalendorines dienas nuo prašymo gavimo dienos. Jeigu Lietuvos radijo ir televizijos komisija nesutinka su teismo nutartimi atmesti prašymą, ji turi teisę per 7 kalendorines dienas nuo tokios nutarties priėmimo dienos apskųsti šią nutartį Lietuvos vyriausiajam administraciniam teismui. Lietuvos vyriausiasis administracinis teismas turi išnagrinėti skundą dėl pirmosios instancijos administracinio teismo nutarties ne vėliau kaip per 7 kalendorines dienas nuo skundo priėmimo dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1579](../../pakeitimai/2022/XIV-1579.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25129
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-970](../../pakeitimai/2022/XIV-970.md), 2022-03-24, paskelbta TAR 2022-03-30, i. k. 2022-06306
 
@@ -2830,7 +2834,7 @@ Priedo pakeitimai:
 Pakeistas priedo pavadinimas:
 [Nr. XIII-1612](../../pakeitimai/2018/XIII-1612.md), 2018-11-08, paskelbta TAR 2018-11-19, i. k. 2018-18615
 
-part_73d67a05e1a84161ad41725a9005be2e_end
+part_9a0bc97443d04f5b94da01373f97971a_end
 
 Lietuvos Respublikos
 autorių teisių ir gretutinių
@@ -3100,3 +3104,8 @@ Lietuvos Respublikos autorių teisių ir gretutinių teisių įstatymo Nr. VIII-
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-970](../../pakeitimai/2022/XIV-970.md), 2022-03-24, paskelbta TAR 2022-03-30, i. k. 2022-06306
 Lietuvos Respublikos autorių teisių ir gretutinių teisių įstatymo Nr. VIII-1185 1, 2, 3, 5, 11, 15, 21, 22, 23, 25, 32, 40, 42, 46, 48, 51, 53, 55, 56, 58, 59, 63, 65, 68, 70, 72-9, 72-10, 72-12, 72-13, 72-30, 72-31, 75, 78, 80, 87, 89, 91, 92, 93, 95, 96 straipsnių, 3 priedo pakeitimo ir Įstatymo papildymo 15-1, 15-2, 21-1, 22-1, 22-2, 40-1, 40-2, 40-3, 57-1, 65-1 straipsniais, VIII ir IX skyriais įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1579](../../pakeitimai/2022/XIV-1579.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25129
+Lietuvos Respublikos autorių teisių ir gretutinių teisių įstatymo Nr. VIII-1185 78 straipsnio pakeitimo įstatymas
