@@ -1,10 +1,5 @@
 Įstatymas paskelbtas: Žin. 1994, Nr. 59-1153, i. k. 0941010ISTA000I-549
 
-TAR pastaba. Įstatymas  Nr. XIV-1968 taikomas rengiant ir tvirtinant 2024 metų ir vėlesnių metų valstybės socialinių fondų biudžetų projektus, taip pat vykdant 2024 metų ir vėlesnių metų valstybės socialinių fondų biudžetus ir atsiskaitant už jų vykdymą. Valstybinio socialinio draudimo fondo 2023 metų biudžetas pensijų socialinio draudimo srityje vykdomas pagal Lietuvos Respublikos socialinio draudimo pensijų įstatymo nuostatas, galiojusias iki  įstatymo Nr. XIV-1968 įsigaliojimo dienos (2023-07-02).
-Lietuvos Respublikos Seimas, Įstatymas
-[Nr. XIV-1968](../../pakeitimai/2023/XIV-1968.md), 2023-05-23, paskelbta TAR 2023-05-30, i. k. 2023-10361
-Lietuvos Respublikos socialinio draudimo pensijų įstatymo Nr. I-549 2 ir 8 straipsnių pakeitimo įstatymas
-
 Nauja redakcija nuo 2018-01-01:
 [Nr. XII-2512](../../pakeitimai/2017/XII-2512.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20649
 
@@ -20,7 +15,20 @@ BENDROSIOS NUOSTATOS
 
 1. Šis įstatymas nustato socialinio draudimo pensijų rūšis ir jų skyrimo, apskaičiavimo bei mokėjimo sąlygas.
 
-2. Šis įstatymas taikomas asmenims, atitinkantiems šio įstatymo nustatytus pensijų socialinio draudimo stažo reikalavimus atitinkamos rūšies socialinio draudimo pensijai skirti ir sukakusiems šio įstatymo nustatytą senatvės pensijos amžių, pripažintiems nedarbingais arba iš dalies darbingais, o tokiems asmenims mirus, – jų sutuoktiniams ir vaikams (įvaikiams).
+2. Šis įstatymas taikomas:
+
+1) asmenims, atitinkantiems šio įstatymo nustatytus pensijų socialinio draudimo stažo bei kitus šio įstatymo nustatytus reikalavimus atitinkamos rūšies socialinio draudimo pensijai skirti ir bent vieną iš šių sąlygų:
+
+a) jie yra sukakę šiame įstatyme nustatytą socialinio draudimo senatvės pensijos amžių (toliau – senatvės pensijos amžius) arba jiems iki šiame įstatyme nustatyto senatvės pensijos amžiaus yra likę ne daugiau kaip 5 metai;
+
+b) jie yra asmenys, kuriems Lietuvos Respublikos asmens su negalia teisių apsaugos pagrindų įstatymo nustatyta tvarka nustatytas 55 procentų ar mažesnis dalyvumo lygis (toliau – asmuo su negalia);
+
+c) jie yra asmenys, kurie iki 2005 m. birželio 30 d. buvo pripažinti invalidais, ar asmenys, kuriems nuo 2005 m. liepos 1 d. iki 2023 m. gruodžio 31 d. buvo nustatytas 55 procentų ar mažesnis darbingumo lygis (toliau – nedarbingais ar iš dalies darbingais pripažinti asmenys);
+
+2) mirus šios dalies 1 punkte nurodytiems asmenims arba juos paskelbus mirusiais – jų sutuoktiniams ir vaikams (įvaikiams).
+
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2361](../../pakeitimai/2023/XIV-2361.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25612
 
 3. Šis įstatymas nustato iki 1994 m. gruodžio 31 d. paskirtų pensijų mokėjimo tvarką, iki pasibaigs jų mokėjimo terminas ar bus paskirta pensija pagal šį įstatymą, ir kompensacijų už ypatingas darbo sąlygas skyrimo, apskaičiavimo bei mokėjimo tvarką.
 
@@ -28,18 +36,19 @@ BENDROSIOS NUOSTATOS
 
 2 straipsnis. Pagrindinės šio įstatymo sąvokos
 
-1. Bendroji socialinio draudimo pensijos dalis (toliau – bendroji dalis, bendroji pensijos dalis) – socialinio draudimo pensijos dalis, skirta pagal šį įstatymą paskirtų socialinio draudimo netekto darbingumo (invalidumo) ir senatvės pensijų gavėjų minimalioms pajamoms užtikrinti.
+1. Bendroji socialinio draudimo pensijos dalis (toliau – bendroji dalis, bendroji pensijos dalis) – socialinio draudimo pensijos dalis, skirta pagal šį įstatymą paskirtų socialinio draudimo netekto darbingumo (toliau – netekto darbingumo pensija), negalios ir senatvės pensijų bei pagal šį įstatymą mokamų invalidumo pensijų gavėjų minimalioms pajamoms užtikrinti.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-678](../../pakeitimai/2021/XIV-356.md), 2021-11-23, paskelbta TAR 2021-11-26, i. k. 2021-24469
+[Nr. XIV-2361](../../pakeitimai/2023/XIV-2361.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25612
 
 2. Būtinasis pensijų socialinio draudimo stažas (toliau – būtinasis stažas) – šio įstatymo tam tikros rūšies socialinio draudimo pensijai nustatyto pensijų socialinio draudimo stažo trukmė metais. Būtinasis stažas taikomas:
 
-1) asmenų, įgijusių pensijų socialinio draudimo stažą, didesnį už būtinąjį stažą senatvės pensijai skirti, bendrajai socialinio draudimo pensijos daliai didinti;
+1) asmenų, įgijusių pensijų socialinio draudimo stažą, didesnį už būtinąjį stažą socialinio draudimo senatvės pensijai skirti, bendrajai pensijos daliai didinti;
 
-2) socialinio draudimo netekto darbingumo ir senatvės pensijų gavėjams pagal Lietuvos Respublikos šalpos pensijų įstatymą mokamoms pensijų priemokoms apskaičiuoti.
+2) socialinio draudimo negalios, netekto darbingumo, pagal šį įstatymą mokamų invalidumo pensijų ir senatvės pensijų gavėjams pagal Lietuvos Respublikos šalpos pensijų įstatymą mokamoms pensijų priemokoms apskaičiuoti.
 
 Straipsnio dalies pakeitimai:
-[Nr. XIV-678](../../pakeitimai/2021/XIV-356.md), 2021-11-23, paskelbta TAR 2021-11-26, i. k. 2021-24469
+[Nr. XIV-2361](../../pakeitimai/2023/XIV-2361.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25612
 
 3. Individualioji socialinio draudimo pensijos dalis (toliau – individualioji dalis, individualioji pensijos dalis) – socialinio draudimo pensijos dalis, kurios dydis nustatomas pagal per visą pensijų socialinio draudimo laikotarpį už asmenį priskaičiuotų ir (ar) asmens sumokėtų pensijų socialinio draudimo įmokų dydį.
 Straipsnio dalies pakeitimai:
@@ -47,13 +56,19 @@ Straipsnio dalies pakeitimai:
 
 4. Kaupiamoji pensijų įmoka – privalomosios pensijų socialinio draudimo įmokos dalis, pagal Lietuvos Respublikos pensijų kaupimo įstatymą (toliau – Pensijų kaupimo įstatymas) kaupiama asmens pensijų sąskaitoje jo pasirinktoje pensijų kaupimo bendrovėje.
 
-5. Laikinieji pensijos apskaitos vienetai – pensijos apskaitos vienetai, laikinai naudojami apskaičiuojant individualiąją socialinio draudimo netekto darbingumo pensijos dalį, siekiant nepaveikti šios pensijos dalies dydžio, kai asmuo dalyvauja pensijų kaupime pagal Pensijų kaupimo įstatymą.
+5. Laikinieji pensijos apskaitos vienetai – pensijos apskaitos vienetai, laikinai naudojami individualiajai socialinio draudimo negalios (netekto darbingumo) pensijos daliai apskaičiuoti, siekiant nepaveikti šios pensijos dalies dydžio, kai asmuo dalyvauja pensijų kaupime pagal Pensijų kaupimo įstatymą.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2361](../../pakeitimai/2023/XIV-2361.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25612
 
 6. Minimalusis pensijų socialinio draudimo stažas (toliau – minimalusis stažas) – šio įstatymo nustatytas pensijų socialinio draudimo stažas, kurį turint įgyjama teisė gauti tam tikrą socialinio draudimo pensiją.
 
-7. Netekto darbingumo pensijos apskaitos vienetai – šio įstatymo nustatyta tvarka nedarbingu ar iš dalies darbingu pripažintam asmeniui skiriami papildomi pensijos apskaitos vienetai nuo netekto darbingumo pensijos skyrimo dienos iki senatvės pensijos amžiaus sukakties, naudojami individualiajai socialinio draudimo pensijos daliai apskaičiuoti.
+7. Negalios (netekto darbingumo) pensijos apskaitos vienetai – šio įstatymo nustatyta tvarka asmeniui, pripažintam asmeniu su negalia (iki 2023 m. gruodžio 31 d. – nedarbingu ar iš dalies darbingu asmeniu), nuo socialinio draudimo negalios ar netekto darbingumo pensijos skyrimo dienos iki senatvės pensijos amžiaus sukakties dienos skiriami papildomi pensijos apskaitos vienetai, naudojami individualiajai pensijos daliai apskaičiuoti.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2361](../../pakeitimai/2023/XIV-2361.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25612
 
-8. Pakaitinis pensijos apskaitos vienetas – sąlyginis matas, kuris šio įstatymo nustatyta tvarka apskaičiuojamas pagal pensijos apskaitos vienetų, įgytų iki asmenį pripažįstant nedarbingu ar iš dalies darbingu, vidurkį ir naudojamas netekto darbingumo pensijos apskaitos vienetų skaičiui nustatyti.
+8. Pakaitinis pensijos apskaitos vienetas – sąlyginis matas, kuris šio įstatymo nustatyta tvarka apskaičiuojamas pagal pensijos apskaitos vienetų, įgytų iki asmenį pripažįstant asmeniu su negalia (iki 2023 m. gruodžio 31 d. – nedarbingu ar iš dalies darbingu), vidurkį ir naudojamas negalios (netekto darbingumo) pensijos apskaitos vienetų skaičiui nustatyti.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2361](../../pakeitimai/2023/XIV-2361.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25612
 
 9. Pensijos apskaitos vienetas (toliau – apskaitos vienetas) – santykinis matas, naudojamas asmens individualiajai socialinio draudimo pensijos daliai apskaičiuoti.
 
@@ -74,7 +89,9 @@ Straipsnio dalies pakeitimai:
 
 16. Socialinio draudimo našlių pensijos bazinis dydis (toliau – našlių pensijos bazinis dydis) – šio įstatymo nustatyta tvarka patvirtintas našlių pensijos mato dydis pinigais.
 
-17. Socialinio draudimo netekto darbingumo pensija (toliau – netekto darbingumo pensija) – socialinio draudimo pensija, skiriama asmeniui, kuriam Lietuvos Respublikos neįgaliųjų socialinės integracijos įstatymo (toliau – Neįgaliųjų socialinės integracijos įstatymas) nustatyta tvarka yra nustatytas darbingumo lygis ir kuris turi šio įstatymo nustatytą pensijų draudimo minimalųjį stažą, reikalingą netekto darbingumo pensijai gauti.
+17. Socialinio draudimo negalios pensija (toliau – negalios pensija) – socialinio draudimo pensija, skiriama ir mokama asmeniui su negalia, kuris turi šio įstatymo nustatytą minimalųjį stažą, reikalingą šiai pensijai skirti.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2361](../../pakeitimai/2023/XIV-2361.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25612
 
 18. Socialinio draudimo pensijos naujinimas – kasmet atliekamas naujo socialinio draudimo pensijos dydžio apskaičiavimas, įvertinus per praėjusius po pensijos paskyrimo kalendorinius metus asmens papildomai įgytą stažą ir papildomai įgytus apskaitos vienetus.
 
@@ -84,15 +101,18 @@ Straipsnio dalies pakeitimai:
 
 21. Socialinio draudimo senatvės pensija (toliau – senatvės pensija) – socialinio draudimo pensija, skiriama asmeniui, sukakusiam šio įstatymo nustatytą senatvės pensijos amžių ir turinčiam šio įstatymo nustatytą pensijų draudimo minimalųjį stažą, reikalingą senatvės pensijai gauti.
 
-22. Socialinio draudimo senatvės pensija neįgaliajam (toliau – senatvės pensija neįgaliajam) – senatvės pensija, šio įstatymo nustatyta tvarka mokama asmeniui, kuris senatvės pensijos amžių sukanka netekto darbingumo pensijos gavimo laikotarpiu.
+22. Socialinio draudimo senatvės pensija asmeniui su negalia (toliau – senatvės pensija asmeniui su negalia) – senatvės pensija, šio įstatymo nustatyta tvarka skiriama ir mokama asmeniui, kuris senatvės pensijos amžių sukanka negalios (netekto darbingumo) pensijos gavimo laikotarpiu arba kuris asmeniu su negalia pripažįstamas sukakęs senatvės pensijos amžių.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2361](../../pakeitimai/2023/XIV-2361.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25612
 
 23. Neteko galios 2018-01-01.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-881](../../pakeitimai/2017/XII-2512.md), 2017-12-12, paskelbta TAR 2017-12-19, i. k. 2017-20433
 
-24. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžiamos Lietuvos Respublikos valstybinio socialinio draudimo įstatyme, Neįgaliųjų socialinės integracijos įstatyme, Pensijų kaupimo įstatyme, kituose įstatymuose ir Valstybės duomenų agentūros elektroniniame statistikos terminų žodyne.
+24. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžiamos Lietuvos Respublikos valstybinio socialinio draudimo įstatyme, Asmens su negalia teisių apsaugos pagrindų įstatyme ir Pensijų kaupimo įstatyme.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1968](../../pakeitimai/2023/XIV-1968.md), 2023-05-23, paskelbta TAR 2023-05-30, i. k. 2023-10361
+[Nr. XIV-2361](../../pakeitimai/2023/XIV-2361.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25612
 
 3 straipsnis. Teisė gauti socialinio draudimo pensiją
 
@@ -121,7 +141,9 @@ Pagal šį įstatymą skiriamos šios socialinio draudimo pensijos:
 
 1) senatvės;
 
-2) netekto darbingumo;
+2) negalios;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2361](../../pakeitimai/2023/XIV-2361.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25612
 
 3) našlių;
 
@@ -129,18 +151,16 @@ Pagal šį įstatymą skiriamos šios socialinio draudimo pensijos:
 
 6 straipsnis. Pensijų mokėjimas asmenims, turintiems teisę gauti daugiau negu vieną pensiją
 
-1. Asmenims, kuriems mokamos netekto darbingumo (invalidumo) pensijos ir kurie gaudami šią pensiją nuo 2018 m. sausio 1 d. sukanka senatvės pensijos amžių ir įgyja teisę gauti senatvės pensiją, mokama didesnioji iš šių pensijų: arba senatvės pensija, apskaičiuota šio įstatymo 17 ir 18 straipsniuose nustatyta tvarka, arba senatvės pensija neįgaliajam, apskaičiuota šio įstatymo 34 straipsnyje nustatyta tvarka. Kartu su senatvės pensija, skiriama ir mokama pagal šio įstatymo 14 arba 20 straipsnį, ar senatvės pensija neįgaliajam, apskaičiuota pagal šio įstatymo 34 straipsnį, pensijų kaupime dalyvavusiems asmenims mokama kaupiamoji pensijų išmoka pagal Pensijų kaupimo įstatymo nuostatas. Kartu su senatvės pensija, senatvės pensija neįgaliajam ar netekto darbingumo pensija gali būti mokamos našlių ir (ar) našlaičių pensijos, jeigu įstatymuose nenustatyta kitaip. Asmenims, tuo pačiu metu turintiems teisę gauti ir netekto darbingumo (invalidumo) pensiją, ir senatvės pensiją, mokama didesnioji iš šių pensijų arba asmens prašymu – viena iš šių pensijų.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-881](../../pakeitimai/2017/XII-2512.md), 2017-12-12, paskelbta TAR 2017-12-19, i. k. 2017-20433
-[Nr. XIII-1728](../../pakeitimai/2018/XIII-1361--2019-01-01.md), 2018-12-11, paskelbta TAR 2018-12-20, i. k. 2018-20993
+1. Asmenims, kuriems mokamos netekto darbingumo (invalidumo) pensijos ir kurie gaudami šią pensiją po 2018 m. sausio 1 d. sukanka senatvės pensijos amžių ir įgyja teisę gauti senatvės pensiją, mokama didesnioji iš šių pensijų: arba senatvės pensija, apskaičiuota šio įstatymo 17 ir 18 straipsniuose nustatyta tvarka, arba iki 2023 m. gruodžio 31 d. paskirta socialinio draudimo senatvės pensija neįgaliajam (toliau – senatvės pensija neįgaliajam), arba senatvės pensija asmeniui su negalia, apskaičiuota šio įstatymo 34 straipsnyje nustatyta tvarka. Kartu su senatvės pensija, skiriama ir mokama pagal šio įstatymo 14 arba 20 straipsnį, ar senatvės pensija neįgaliajam arba senatvės pensija asmeniui su negalia, apskaičiuota pagal šio įstatymo 34 straipsnį, pensijų kaupime dalyvavusiems asmenims mokama kaupiamoji pensijų išmoka pagal Pensijų kaupimo įstatymo nuostatas. Kartu su senatvės pensija, senatvės pensija neįgaliajam, senatvės pensija asmeniui su negalia ar negalios, netekto darbingumo, invalidumo pensija gali būti mokamos našlių ir (ar) našlaičių pensijos, jeigu kituose įstatymuose nenustatyta kitaip. Asmenims, tuo pačiu metu turintiems teisę gauti ir negalios, netekto darbingumo ar invalidumo pensiją, ir senatvės pensiją, senatvės pensiją neįgaliajam ar senatvės pensiją asmeniui su negalia, mokama didesnioji iš šių pensijų arba asmens prašymu – viena iš šių pensijų.
 
 2. Asmenims, tuo pačiu metu turintiems teisę gauti našlių pensijas ir našlaičių pensijas, mokama didesnioji pensija arba jų pasirinkimu viena iš šių pensijų.
 
-3. Asmenims, turintiems teisę gauti arba gaunantiems valstybines maitintojo netekimo pensijas ar valstybines socialinio draudimo maitintojo netekimo pensijas už mirusį iki 1994 m. gruodžio 31 d. maitintoją ir tuo pačiu metu turintiems teisę gauti socialinio draudimo senatvės, netekto darbingumo, invalidumo, ištarnauto laiko, našlių arba našlaičių pensiją, mokama jų pasirinkimu viena iš šių pensijų, išskyrus našlaičių pensiją, kuri mokama kartu su maitintojo netekimo pensija už kitą mirusį iki 1994 m. gruodžio 31 d. tėvą (motiną).
-Straipsnio dalies pakeitimai:
-[Nr. XIII-881](../../pakeitimai/2017/XII-2512.md), 2017-12-12, paskelbta TAR 2017-12-19, i. k. 2017-20433
+3. Asmenims, turintiems teisę gauti arba gaunantiems valstybines maitintojo netekimo pensijas ar valstybines socialinio draudimo maitintojo netekimo pensijas už mirusį iki 1994 m. gruodžio 31 d. maitintoją ir tuo pačiu metu turintiems teisę gauti socialinio draudimo senatvės, negalios, netekto darbingumo, invalidumo, ištarnauto laiko, našlių arba našlaičių pensiją, mokama jų pasirinkimu viena iš šių pensijų, išskyrus našlaičių pensiją, kuri mokama kartu su maitintojo netekimo pensija už kitą mirusį iki 1994 m. gruodžio 31 d. tėvą (motiną).
 
-4. Asmenys, turintys teisę gauti socialinio draudimo pensiją, nepraranda teisės gauti valstybines pensijas ar kitas pensijų išmokas, jeigu įstatymuose nenustatyta kitaip.
+4. Asmenys, turintys teisę gauti socialinio draudimo pensiją, nepraranda teisės gauti valstybines pensijas ar kitas pensijų išmokas, jeigu šių pensijų ir kitų pensijų išmokų skyrimą ir mokėjimą nustatančiuose įstatymuose nenustatyta kitaip.
+
+Straipsnio pakeitimai:
+[Nr. XIV-2361](../../pakeitimai/2023/XIV-2361.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25612
 
 7 straipsnis. Socialinio draudimo pensijos sandara
 
@@ -219,11 +239,15 @@ Papildyta straipsnio dalimi:
 
 4. Šio straipsnio 3 dalyje nurodytų išmokų gavimo laikas į stažą įskaitomas tik įstatymų nustatyta tvarka privalomai draustiems ligos ir motinystės socialiniu draudimu, nelaimingų atsitikimų darbe ir profesinių ligų socialiniu draudimu bei nedarbo socialiniu draudimu (iki 2005 m. sausio 1 d. – socialiniu draudimu nuo nedarbo) asmenims. Įskaitant į stažą šio straipsnio 3 dalyje nurodytus laikotarpius, laikoma, kad nuo šių išmokų buvo skaičiuojamos pensijų socialinio draudimo įmokos pagal pensijų socialinio draudimo įmokų tarifą (įskaitant kaupiamąją pensijų įmoką). Įgyto stažo trukmė apskaičiuojama pagal šio straipsnio 1 dalies nuostatas.
 
-5. Į stažą, skiriant senatvės pensiją ar netekto darbingumo pensiją pagal šio įstatymo nuostatas, kalendorine trukme, bet ne ilgiau, negu asmuo sukako senatvės pensijos amžių, įskaitomi pagal Lietuvos Respublikos valstybinių socialinio draudimo pensijų įstatymą (toliau – Pensijų įstatymas) ar pagal pensijų įstatymus, galiojusius Lietuvos Respublikoje iki 1994 m. gruodžio 31 d., paskirtų netekto darbingumo (invalidumo) pensijų gavimo metai (ar jų dalis, jeigu pensiją asmuo gavo ne visus metus).
+5. Į stažą, skiriant ir naujinant senatvės pensiją ar negalios pensiją pagal šio įstatymo nuostatas, kalendorine trukme, bet ne ilgiau, negu asmuo sukako senatvės pensijos amžių, įskaitomi pagal Lietuvos Respublikos valstybinių socialinio draudimo pensijų įstatymą (toliau – Pensijų įstatymas), pagal pensijų įstatymus, galiojusius Lietuvos Respublikoje iki 1994 m. gruodžio 31 d., paskirtų netekto darbingumo (invalidumo) pensijų ir pagal šį įstatymą paskirtos negalios pensijos gavimo metai (ar jų dalis, jeigu pensiją asmuo gavo ne visus metus).
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2361](../../pakeitimai/2023/XIV-2361.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25612
 
 6. Nuo Pensijų įstatymo įsigaliojimo, tai yra nuo 1995 m. sausio 1 d., iki šio įstatymo įsigaliojimo įgytas stažas nustatomas ir apskaičiuojamas pagal teisės aktų nuostatas, galiojusias iki 2017 m. gruodžio 31 d.
 
-7. Laikotarpiai, buvę iki Pensijų įstatymo įsigaliojimo, tai yra iki 1994 m. gruodžio 31 d., kurie yra prilyginami stažui, skiriant senatvės pensiją ar netekto darbingumo pensiją pagal šio įstatymo nuostatas ir tikslinant iki šio įstatymo įsigaliojimo paskirtų senatvės ir netekto darbingumo (invalidumo) pensijų dydžius (šio įstatymo 50 straipsnis), nurodyti šio įstatymo 2 priede. Šie laikotarpiai į stažą įskaitomi kalendorine trukme.
+7. Laikotarpiai, buvę iki Pensijų įstatymo įsigaliojimo, tai yra iki 1994 m. gruodžio 31 d., kurie yra prilyginami stažui, skiriant senatvės pensiją ar negalios pensiją pagal šio įstatymo nuostatas ir tikslinant iki šio įstatymo įsigaliojimo paskirtų senatvės ir netekto darbingumo (invalidumo) pensijų dydžius (šio įstatymo 50 straipsnis), nurodyti šio įstatymo 2 priede. Šie laikotarpiai į stažą įskaitomi kalendorine trukme.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2361](../../pakeitimai/2023/XIV-2361.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25612
 
 8. Stažu, įgytu dirbant Lietuvos įmonėse, laikomi šio straipsnio 1, 4, 5, 6 dalyse nurodyti laikotarpiai, šio įstatymo 2 priedo 1.1, 1.3, 2.1, 2.2, 2.3, 2.5, 2.6, 2.9, 2.13, 2.14 papunkčiuose nurodyti draudimo, darbo, tarnybos ir (ar) bendradarbiavimo Lietuvos teritorijoje laikotarpiai, 1.2 papunktyje nurodytų kūrybinių sąjungų narių kūrybinės veiklos laikotarpiai, 2.4 papunktyje nurodyti mokymosi laikotarpiai, 2.10 papunktyje nurodytų pensijų gavimo laikotarpiai, 2.11, 2.12 papunkčiuose nurodyti slaugos laikotarpiai ir būtinosios karinės tarnybos sovietinėje armijoje laikotarpis.
 
@@ -261,11 +285,16 @@ Straipsnio dalies pakeitimai:
 Straipsnio pakeitimai:
 [Nr. XIII-1361](../../pakeitimai/2018/XIII-1361.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11460
 
-13 straipsnis. Apskaitos vienetų skaičiaus nustatymas už laikotarpius, kai asmuo gavo netekto darbingumo pensiją
+13 straipsnis. Apskaitos vienetų skaičiaus nustatymas už laikotarpius, kai asmuo gavo negalios (netekto darbingumo) pensiją
 
-1. Kalendoriniais metais, kai asmuo gavo netekto darbingumo pensiją, įgytų apskaitos vienetų skaičiumi laikomas tų metų asmens pakaitinių pensijos apskaitos vienetų vidurkis (šio įstatymo 31 straipsnis). Jeigu netekto darbingumo pensija asmeniui buvo mokama ne visus kalendorinius metus, tais metais įgytu apskaitos vienetų skaičiumi laikomas proporcingai mažesnis dydis.
+1. Kalendoriniais metais, kai asmuo gavo negalios (netekto darbingumo) pensiją, įgytų apskaitos vienetų skaičiumi laikomas tų metų asmens pakaitinių pensijos apskaitos vienetų vidurkis (šio įstatymo 31 straipsnis). Jeigu negalios (netekto darbingumo) pensija asmeniui buvo mokama ne visus kalendorinius metus, tais metais įgytu apskaitos vienetų skaičiumi laikomas proporcingai mažesnis dydis.
 
-2. Jeigu asmuo netekto darbingumo pensijos gavimo metais pagal šio įstatymo 12 straipsnį įgyja apskaitos vienetų skaičių, didesnį už pakaitinių pensijos apskaitos vienetų vidurkį, tais metais įgytu apskaitos vienetų skaičiumi laikomas didesnysis apskaitos vienetų skaičius.
+2. Jeigu asmuo negalios (netekto darbingumo) pensijos gavimo metais pagal šio įstatymo 12 straipsnį įgyja apskaitos vienetų skaičių, didesnį už pakaitinių pensijos apskaitos vienetų vidurkį, tais metais įgytu apskaitos vienetų skaičiumi laikomas didesnysis apskaitos vienetų skaičius.
+
+3. Apskaitos vienetų skaičius nustatomas tik už negalios (netekto darbingumo) pensijos gavimo laikotarpius, buvusius iki asmens senatvės pensijos amžiaus sukakties dienos.
+
+Straipsnio pakeitimai:
+[Nr. XIV-2361](../../pakeitimai/2023/XIV-2361.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25612
 
 II SKYRIUS
 SENATVĖS PENSIJOS
@@ -342,7 +371,9 @@ Straipsnio punkto pakeitimai:
 
 5) atitinka kitas šio įstatymo nustatytas sąlygas senatvės pensijai gauti, išskyrus senatvės pensijos amžiaus reikalavimą.
 
-2. Motinoms, kurios pagimdė ir išaugino iki 8 metų penkis ir daugiau vaikų, taip pat tėvams (įtėviams), kurie ne mažiau kaip 15 metų slaugė namuose savo neįgalius (invalidus) vaikus (įvaikius), nepaisant vaikų (įvaikių) neįgalumo lygio, arba savo vaikus (įvaikius), pripažintus netekusiais 60 procentų ir daugiau darbingumo (iki 2004 m. balandžio 1 d. – I ar II grupės invalidais nuo vaikystės arba iki 2005 m. liepos 1 d. tapusius I ar II grupės invalidais iki 18 metų), jeigu šie jų vaikai (įvaikiai) buvo pripažinti neįgaliaisiais (iki 2005 m. liepos 1 d. – invalidais) iki 18 metų, bei asmenims, kurie ne mažiau kaip 15 metų slaugė namuose neįgaliuosius, kuriems nustatytas specialusis nuolatinės slaugos poreikis (visiškos negalios invalidus), išankstinė senatvės pensija, jeigu jie atitinka šio straipsnio 1 dalies 1, 3, 4, 5 punktuose nurodytas sąlygas, gali būti paskirta ir tuo atveju, jeigu kreipimosi dėl išankstinės senatvės pensijos dieną šie asmenys turi ne mažesnį kaip pusė būtinojo stažo senatvės pensijai skirti, galiosiančio tais metais, kuriais asmuo sukaks senatvės pensijos amžių, stažą.
+2. Motinoms, kurios pagimdė ir išaugino iki 8 metų 5 ir daugiau vaikų, taip pat tėvams (įtėviams), kurie ne mažiau kaip 15 metų slaugė namuose savo vaikus (įvaikius), kuriems nustatytas neįgalumo lygis (iki 2005 m. liepos 1 d. – invalidumas), nepaisant jų neįgalumo lygio (iki 2005 m. liepos 1 d – invalidumo grupės), arba savo vaikus (įvaikius), pripažintus netekusiais 60 procentų ir daugiau dalyvumo (iki 2023 m. gruodžio 31 d. – pripažintus netekusiais 60 procentų ir daugiau darbingumo, iki 2004 m. balandžio 1 d. – I ar II grupės invalidais nuo vaikystės arba iki 2005 m. liepos 1 d. – tapusius I ar II grupės invalidais iki 18 metų), jeigu šiems vaikams (įvaikiams) buvo nustatytas neįgalumo lygis arba šie jų vaikai (įvaikiai) buvo pripažinti asmenimis su negalia (iki 2023 m. gruodžio 31 d. – neįgaliaisiais, iki 2005 m. liepos 1 d. – invalidais) iki 18 metų, bei asmenims, kurie ne mažiau kaip 15 metų slaugė namuose asmenis, kuriems nustatytas individualios pagalbos teikimo išlaidų kompensacijos pirmo ar antro lygio poreikis (iki 2023 m. gruodžio 31 d. – specialusis nuolatinės slaugos poreikis, iki 2005 m. liepos 1 d. – pripažintus visiškos negalios invalidus), išankstinė senatvės pensija, jeigu jie atitinka šio straipsnio 1 dalies 1, 3, 4, 5 punktuose nurodytas sąlygas, gali būti paskirta ir tuo atveju, jeigu kreipimosi dėl išankstinės senatvės pensijos dieną šie asmenys turi ne mažesnį kaip pusė būtinojo stažo senatvės pensijai skirti, galiosiančio tais metais, kuriais asmuo sukaks senatvės pensijos amžių, stažą.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2361](../../pakeitimai/2023/XIV-2361.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25612
 
 21 straipsnis. Išankstinės senatvės pensijos mokėjimo sustabdymas ir mokėjimo atnaujinimas
 
@@ -372,9 +403,9 @@ Straipsnio punkto pakeitimai:
 
 23 straipsnis. Socialinio draudimo pensijų apskaičiavimas asmeniui, gavusiam išankstinę senatvės pensiją
 
-1. Skiriant netekto darbingumo pensiją asmeniui, gavusiam išankstinę senatvės pensiją, netekto darbingumo pensijos dydis apskaičiuojamas šio įstatymo nustatyta tvarka ir nemažinamas dėl to, kad asmuo gavo išankstinę senatvės pensiją.
+1. Skiriant negalios (netekto darbingumo) pensiją asmeniui, gavusiam išankstinę senatvės pensiją, negalios (netekto darbingumo) pensijos dydis apskaičiuojamas šio įstatymo nustatyta tvarka ir nemažinamas dėl to, kad asmuo gavo išankstinę senatvės pensiją, išskyrus atvejį, kai išankstinę senatvės pensiją gavusiam asmeniui negalios (netekto darbingumo) pensija buvo paskirta iki senatvės pensijos amžiaus sukakties dienos, tačiau jos mokėjimas tęsiamas jam sukakus senatvės pensijos amžių. Tokiu atveju iki senatvės pensijos amžiaus sukakties dienos asmeniui paskirtos negalios pensijos dydis nuo pirmosios dienos mėnesio, einančio po to mėnesio, kurį asmuo sukako senatvės pensijos amžių, apskaičiuojamas sumažinant jį dydžiu, kuris lygus 0,32 procento šios pensijos, padauginto iš visų mėnesių, kuriais asmuo gavo išankstinę senatvės pensiją, skaičiaus. Šioje dalyje nustatytu atveju negalios pensijos dydis asmeniui sukakus senatvės pensijos amžių nemažinamas, jeigu išankstinę senatvės pensiją asmuo gavo ne ilgiau kaip 3 metus ir jo stažas, skiriant išankstinę senatvės pensiją, įskaitytas pagal šį įstatymą ir Europos Sąjungos socialinės apsaugos sistemų koordinavimo reglamentų nuostatas, yra ne mažesnis, kaip nurodytas šio straipsnio 2 dalyje.
 
-2. Skiriant senatvės pensiją asmeniui, gavusiam išankstinę senatvės pensiją, senatvės pensijos dydis apskaičiuojamas pagal šio įstatymo 17 ir 18 straipsnius ir mažinamas dydžiu, kuris lygus 0,32 procento šios pensijos, padauginto iš visų mėnesių, kuriais asmuo gavo išankstinę senatvės pensiją, skaičiaus. Senatvės pensijos dydis nemažinamas, jeigu išankstinę senatvės pensiją asmuo gavo ne ilgiau kaip 3 metus ir jo stažas, skiriant išankstinę senatvės pensiją įskaitytas pagal šį įstatymą ir Europos Sąjungos socialinės apsaugos sistemų koordinavimo reglamentų nuostatas, yra ne mažesnis kaip:
+2. Skiriant senatvės pensiją asmeniui, gavusiam išankstinę senatvės pensiją, senatvės pensijos dydis apskaičiuojamas pagal šio įstatymo 17 ir 18 straipsnius ir mažinamas dydžiu, kuris lygus 0,32 procento šios pensijos, padauginto iš visų mėnesių, kuriais asmuo gavo išankstinę senatvės pensiją, skaičiaus. Senatvės pensijos dydis nemažinamas, jeigu išankstinę senatvės pensiją asmuo gavo ne ilgiau kaip 3 metus ir jo stažas, skiriant išankstinę senatvės pensiją, įskaitytas pagal šį įstatymą ir Europos Sąjungos socialinės apsaugos sistemų koordinavimo reglamentų nuostatas, yra ne mažesnis kaip:
 
 1) 2021 m. ir anksčiau – 40 metų;
 
@@ -398,12 +429,13 @@ Straipsnio punkto pakeitimai:
 
 11) 2031 m. ir vėliau – 42 metai 6 mėnesiai.
 
-3. Išankstinę senatvės pensiją gavusiam asmeniui, kuriam sukakus senatvės pensijos amžių mokama senatvės pensija neįgaliajam, šio įstatymo 34 straipsnyje nustatyta tvarka apskaičiuotos senatvės pensijos neįgaliajam bendroji ir individualioji dalys mažinamos dydžiu, kuris lygus 0,32 procento šios pensijos, padauginto iš visų mėnesių, kuriais asmuo gavo išankstinę senatvės pensiją, skaičiaus. Senatvės pensijos neįgaliajam dydis nemažinamas, jeigu išankstinę senatvės pensiją asmuo gavo ne ilgiau kaip 3 metus ir jo stažas, skiriant išankstinę senatvės pensiją įskaitytas pagal šį įstatymą ir Europos Sąjungos socialinės apsaugos sistemų koordinavimo reglamentų nuostatas, yra ne mažesnis, kaip nurodytas šio straipsnio 2 dalyje.
+3. Išankstinę senatvės pensiją gavusiam asmeniui, kuriam sukakus senatvės pensijos amžių mokama senatvės pensija neįgaliajam arba senatvės pensija asmeniui su negalia, šio įstatymo 34 straipsnyje nustatyta tvarka apskaičiuotos senatvės pensijos neįgaliajam arba senatvės pensijos asmeniui su negalia bendroji ir individualioji dalys mažinamos dydžiu, kuris lygus 0,32 procento šios pensijos, padauginto iš visų mėnesių, kuriais asmuo gavo išankstinę senatvės pensiją, skaičiaus. Senatvės pensijos neįgaliajam ir senatvės pensijos asmens su negalia dydis nemažinamas, jeigu išankstinę senatvės pensiją asmuo gavo ne ilgiau kaip 3 metus ir jo stažas, skiriant išankstinę senatvės pensiją, įskaitytas pagal šį įstatymą ir Europos Sąjungos socialinės apsaugos sistemų koordinavimo reglamentų nuostatas, yra ne mažesnis, kaip nurodytas šio straipsnio 2 dalyje.
 
 Straipsnio pakeitimai:
 [Nr. XIII-881](../../pakeitimai/2017/XII-2512.md), 2017-12-12, paskelbta TAR 2017-12-19, i. k. 2017-20433
 [Nr. XIII-3203](../../pakeitimai/2020/XIII-3203.md), 2020-06-29, paskelbta TAR 2020-07-09, i. k. 2020-15396
 [Nr. XIII-3395](../../pakeitimai/2020/XIII-3203.md), 2020-11-10, paskelbta TAR 2020-11-18, i. k. 2020-24263
+[Nr. XIV-2361](../../pakeitimai/2023/XIV-2361.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25612
 
 24 straipsnis. Senatvės pensijos atidėtas skyrimas ir mokėjimas
 
@@ -414,88 +446,87 @@ Straipsnio pakeitimai:
 3. Atidėti senatvės pensijos skyrimą galima tik pilniems metams, bet ne ilgiau kaip 5 metams.
 
 III SKYRIUS
-netekto darbingumo pensijos
+SOCIALINIO DRAUDIMO PENSIJOS, SKIRIAMOS ASMENIMS SU NEGALIA
 
-25 straipsnis. Teisė gauti netekto darbingumo pensiją
+25 straipsnis. Socialinio draudimo pensijos, skiriamos asmenims su negalia
 
-Teisę gauti netekto darbingumo pensiją turi šio įstatymo nustatytas sąlygas atitinkantys asmenys, kuriems Neįgaliųjų socialinės integracijos įstatymo nustatyta tvarka nustatytas darbingumo lygis ir kurie pripažinti nedarbingais arba iš dalies darbingais, turinčiais nustatytą ne mažesnį negu 45 procentų netekto darbingumo lygį (toliau – nedarbingi arba iš dalies darbingi asmenys), taip pat asmenys, sergantys hipofiziniu nanizmu.
+Asmenims su negalia, vadovaujantis šiuo įstatymu, skiriamos šios socialinio draudimo pensijos:
 
-26 straipsnis. Darbingumo lygio ir netekto darbingumo procentų nustatymas
+1) darbingo amžiaus asmenims su negalia – šio įstatymo 5 straipsnio 2 punkte nurodyta socialinio draudimo negalios pensija;
 
-1. Asmens darbingumo lygį, jo priežastį, atsiradimo laiką, terminą ir asmens netekto darbingumo procentus nustato Neįgalumo ir darbingumo nustatymo tarnyba prie Socialinės apsaugos ir darbo ministerijos (toliau šiame straipsnyje – Tarnyba).
+2) sukakusiems senatvės pensijos amžių asmenims su negalia – šio įstatymo 5 straipsnio 1 punkte nurodyta socialinio draudimo senatvės pensija, kuri apskaičiuojama šio įstatymo 34 straipsnyje nustatyta tvarka.
 
-2. Valstybinio socialinio draudimo fondo administravimo įstaigos teisės aktų nustatyta tvarka turi teisę ginčyti Tarnybos sprendimus dėl darbingumo lygio, jo priežasties, atsiradimo laiko ir termino.
+26 straipsnis. Teisė gauti negalios pensiją
 
-27 straipsnis. Netekto darbingumo pensijos skyrimo sąlygos
+Teisę gauti negalios pensiją turi asmenys, kurie atitinka šiame įstatyme nustatytas sąlygas negalios pensijai skirti ir yra:
 
-1. Asmuo, kuriam nustatomas darbingumo lygis ir kuris pripažįstamas nedarbingu arba iš dalies darbingu, įgyja teisę gauti netekto darbingumo pensiją, jeigu pripažinimo nedarbingu arba iš dalies darbingu ar vėlesnę dieną jis turi minimalųjį stažą netekto darbingumo pensijai gauti.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-881](../../pakeitimai/2017/XII-2512.md), 2017-12-12, paskelbta TAR 2017-12-19, i. k. 2017-20433
+1) asmenys su negalia arba
 
-2. Neteko galios 2018-01-01.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-881](../../pakeitimai/2017/XII-2512.md), 2017-12-12, paskelbta TAR 2017-12-19, i. k. 2017-20433
+2) asmenys, sergantys hipofiziniu nanizmu.
 
-3. Asmuo, kuris serga hipofiziniu nanizmu ir kuriam nėra nustatytas darbingumo lygis arba kuris yra pripažintas netekusiu 45–65 procentų darbingumo, įgyja teisę gauti netekto darbingumo pensiją kaip asmuo, netekęs 70 procentų darbingumo, jeigu atitinka šio įstatymo 28 straipsnio 3 dalyje nustatytą sąlygą.
+27 straipsnis. Negalios pensijos skyrimo sąlygos
 
-28 straipsnis. Minimalusis ir būtinasis stažas netekto darbingumo pensijai
+1. Asmuo su negalia įgyja teisę gauti negalios pensiją, jeigu dalyvumo lygio nustatymo ar vėlesnę dieną jis turi minimalųjį stažą negalios pensijai gauti.
 
-1. Asmeniui, kuris pripažintas nedarbingu arba iš dalies darbingu, nustatomas toks minimalusis stažas netekto darbingumo pensijai: kol asmeniui sukanka 22 metai – 2 mėnesiai; sukakusiam 22 metus minimalusis stažas kasmet didinamas 2 mėnesiais per metus; sukakusiam 36 metus minimalusis stažas kasmet didinamas 6 mėnesiais per metus (šio įstatymo 6 priedas), bet negali viršyti minimaliojo stažo, nustatyto senatvės pensijai (šio įstatymo 16 straipsnio 1 dalis).
+2. Asmuo, sergantis hipofiziniu nanizmu, įgyja teisę gauti negalios pensiją kaip asmuo, netekęs 70 procentų dalyvumo, jeigu atitinka šio įstatymo 28 straipsnio 3 dalyje nustatytą sąlygą ir:
 
-2. Būtinasis stažas netekto darbingumo pensijai nustatomas taip: kol asmeniui sukanka 24 metai – vieni metai; sukakusiam 24 metus būtinasis stažas didinamas 4 mėnesiais kiekvienais asmens amžiaus metais; sukakusiam 30 metų būtinasis stažas didinamas 6 mėnesiais kiekvienais asmens amžiaus metais; sukakusiam 34 metus būtinasis stažas didinamas 8 mėnesiais kiekvienais asmens amžiaus metais; sukakusiam 40 metų būtinasis stažas didinamas 12 mėnesių kiekvienais asmens amžiaus metais (šio įstatymo 6 priedas), bet negali viršyti būtinojo stažo, nustatyto senatvės pensijai (šio įstatymo 57 straipsnio 2 dalis, 5 priedas).
+1) yra asmuo, kuriam iki 2023 m. gruodžio 31 d. nebuvo nustatytas darbingumo lygis, o po 2024 m. sausio 1 d. – dalyvumo lygis, arba
 
-3. Asmenims, sergantiems hipofiziniu nanizmu, netekto darbingumo pensija skiriama, kai jie sukanka 10 metų mažesnį amžių negu šiame įstatyme nustatytas senatvės pensijos amžius.
+2) yra asmuo, kuris iki 2023 m. gruodžio 31 d. buvo pripažintas netekusiu 45–65 procentų darbingumo arba po 2024 m. sausio 1 d. pripažintas netekusiu 45–65 procentų dalyvumo.
 
-29 straipsnis. Netekto darbingumo pensijos bendrosios dalies apskaičiavimas
+28 straipsnis. Minimalusis ir būtinasis stažas negalios pensijai
 
-Netekto darbingumo pensijos bendrosios dalies dydis apskaičiuojamas pagal formulę  d ·β · B, kurioje:
+1. Asmeniui, kuris iki 2023 m. gruodžio 31 d. buvo pripažintas netekusiu 45–100 procentų darbingumo arba po 2024 m. sausio 1 d. pripažintas asmeniu su negalia, nustatomas toks minimalusis stažas negalios pensijai: kol asmeniui sukanka 22 metai – 2 mėnesiai; sukakusiam 22 metus minimalusis stažas kasmet didinamas 2 mėnesiais per metus; sukakusiam 36 metus minimalusis stažas kasmet didinamas 6 mėnesiais per metus (šio įstatymo 6 priedas), bet negali viršyti minimaliojo stažo, nustatyto senatvės pensijai (šio įstatymo 16 straipsnio 1 dalis).
+
+2. Būtinasis stažas negalios pensijai nustatomas taip: kol asmeniui sukanka 24 metai – vieni metai; sukakusiam 24 metus būtinasis stažas didinamas 4 mėnesiais kiekvienais asmens amžiaus metais; sukakusiam 30 metų būtinasis stažas didinamas 6 mėnesiais kiekvienais asmens amžiaus metais; sukakusiam 34 metus būtinasis stažas didinamas 8 mėnesiais kiekvienais asmens amžiaus metais; sukakusiam 40 metų būtinasis stažas didinamas 12 mėnesių kiekvienais asmens amžiaus metais (šio įstatymo 6 priedas), bet negali viršyti būtinojo stažo, nustatyto senatvės pensijai (šio įstatymo 57 straipsnio 2 dalis, 5 priedas).
+
+3. Asmenims, sergantiems hipofiziniu nanizmu, negalios pensija skiriama, kai jie sukanka 10 metų mažesnį amžių negu šiame įstatyme nustatytas senatvės pensijos amžius.
+
+29 straipsnis. Negalios pensijos bendrosios dalies apskaičiavimas
+
+Negalios pensijos bendrosios dalies dydis apskaičiuojamas pagal formulę d · β · B, kurioje:
 
 1) B – tą mėnesį, už kurį mokama pensija, galiojantis bazinės pensijos dydis;
 
-2) d – netekto darbingumo lygio daugiklis, nurodytas šio įstatymo 3 priede;
+2) d – netekto dalyvumo lygio daugiklis, nurodytas šio įstatymo 3 priede;
 
-3) β – asmens įgyto stažo ir teisės gauti netekto darbingumo pensiją atsiradimo metais galiojančio būtinojo stažo senatvės pensijai santykis (šio įstatymo 57 straipsnio 2 dalis, 5 priedas). Jeigu asmens įgyto stažo ir būtinojo stažo senatvės pensijai santykis yra mažesnis už vienetą, laikoma, kad jis lygus vienetui. Jeigu taikant Lietuvos Respublikos tarptautinių sutarčių nuostatas teisė gauti netekto darbingumo pensiją Lietuvoje nustatoma atsižvelgiant į kitoje valstybėje įgytą stažą, β lygus asmens įgyto stažo, už kurį skiriama pensija Lietuvoje, ir tam asmeniui nustatyto minimaliojo stažo netekto darbingumo pensijai gauti (šio įstatymo 28 straipsnio 1 dalis) santykiui.
-Straipsnio punkto pakeitimai:
-[Nr. XIV-678](../../pakeitimai/2021/XIV-356.md), 2021-11-23, paskelbta TAR 2021-11-26, i. k. 2021-24469
+3) β – asmens įgyto stažo ir teisės gauti negalios pensiją atsiradimo metais galiojančio būtinojo stažo senatvės pensijai santykis (šio įstatymo 57 straipsnio 2 dalis, 5 priedas). Jeigu asmens įgyto stažo ir būtinojo stažo senatvės pensijai santykis yra mažesnis už vienetą, laikoma, kad jis lygus vienetui. Jeigu, taikant Lietuvos Respublikos tarptautinių sutarčių nuostatas, teisė gauti negalios pensiją Lietuvoje nustatoma atsižvelgiant į kitoje valstybėje įgytą stažą, β lygus asmens įgyto stažo, už kurį skiriama pensija Lietuvoje, ir tam asmeniui nustatyto minimaliojo stažo negalios pensijai gauti (šio įstatymo 28 straipsnio 1 dalis) santykiui.
 
-30 straipsnis. Netekto darbingumo pensijos individualiosios dalies apskaičiavimas
+30 straipsnis. Negalios pensijos individualiosios dalies apskaičiavimas
 
-1. Netekto darbingumo pensijos individualiosios dalies dydis apskaičiuojamas pagal formulę N· p · d, kurioje:
+1. Negalios pensijos individualiosios dalies dydis apskaičiuojamas pagal formulę N · p · d, kurioje:
 
-1) N – asmens apskaitos vienetų skaičius, taikomas netekto darbingumo pensijai, apskaičiuotas kaip apskaitos vienetų, įgytų iki mėnesio, kurį asmuo įgijo teisę gauti netekto darbingumo pensiją, pirmosios dienos, netekto darbingumo pensijos apskaitos vienetų ir laikinųjų pensijos apskaitos vienetų suma;
+1) N – asmens apskaitos vienetų skaičius, taikomas negalios pensijai, apskaičiuotas kaip apskaitos vienetų, įgytų iki mėnesio, kurį asmuo įgijo teisę gauti negalios pensiją, pirmosios dienos, negalios (netekto darbingumo) pensijos apskaitos vienetų ir laikinųjų pensijos apskaitos vienetų, pridedamų prie asmens įgytų apskaitos vienetų ir negalios (netekto darbingumo) pensijos apskaitos vienetų iki mėnesio, kurį asmuo sukanka senatvės pensijos amžių, paskutinės dienos, suma;
 
-2) p – tą mėnesį, už kurį mokama pensija, galiojanti apskaitos vieneto vertė;
+2) p – tą mėnesį, už kurį mokama negalios pensija, galiojanti apskaitos vieneto vertė;
 
-3) d – netekto darbingumo lygio daugiklis, nurodytas šio įstatymo 3 priede, atitinkantis asmens darbingumo lygį tą mėnesį, už kurį mokama pensija.
+3) d – netekto dalyvumo lygio daugiklis, nurodytas šio įstatymo 3 priede, atitinkantis asmens dalyvumo lygį tą mėnesį, už kurį mokama pensija.
 
-2. Netekto darbingumo pensijos apskaitos vienetų skaičius nustatomas pakaitinių pensijos apskaitos vienetų vidurkį (šio įstatymo 31 straipsnis) padauginus iš skirtumo tarp asmeniui nustatyto senatvės pensijos amžiaus ir asmens amžiaus teisės gauti netekto darbingumo pensiją atsiradimo dieną (jei pensija skiriama nuo vėlesnės dienos, – iš skirtumo tarp asmeniui nustatyto senatvės pensijos amžiaus ir asmens amžiaus pensijos skyrimo dieną). Tais atvejais, kai pagal šį įstatymą paskirtos netekto darbingumo pensijos mokėjimas asmeniui buvo nutrauktas pasibaigus jam nustatytam darbingumo lygio terminui ir šis asmuo nedarbingu ar iš dalies darbingu vėl pripažįstamas nuo dienos, vėlesnės negu po šios pensijos mokėjimo nutraukimo dienos einanti diena, netekto darbingumo pensijos apskaitos vienetų skaičius apskaičiuojamas iš naujo šioje dalyje nustatyta tvarka pagal asmens amžių tą dieną, kurią jis vėl įgyja teisę gauti netekto darbingumo pensiją.
-
-Straipsnio pakeitimai:
-[Nr. XIII-881](../../pakeitimai/2017/XII-2512.md), 2017-12-12, paskelbta TAR 2017-12-19, i. k. 2017-20433
+2. Negalios (netekto darbingumo) pensijos apskaitos vienetų skaičius nustatomas pakaitinių pensijos apskaitos vienetų vidurkį (šio įstatymo 31 straipsnis) padauginus iš skirtumo tarp asmeniui nustatyto senatvės pensijos amžiaus ir asmens amžiaus teisės gauti negalios pensiją atsiradimo dieną (jeigu pensija skiriama nuo vėlesnės dienos, – iš skirtumo tarp asmeniui nustatyto senatvės pensijos amžiaus ir asmens amžiaus pensijos skyrimo dieną). Tais atvejais, kai pagal šį įstatymą paskirtos negalios (netekto darbingumo) pensijos mokėjimas asmeniui buvo nutrauktas pasibaigus jam nustatytam dalyvumo lygio (darbingumo lygio) terminui ir šiam asmeniui nustatomas dalyvumo lygis nuo dienos, vėlesnės negu po šios pensijos mokėjimo nutraukimo dienos einanti diena, negalios (netekto darbingumo) pensijos apskaitos vienetų skaičius apskaičiuojamas iš naujo šioje dalyje nustatyta tvarka pagal asmens amžių tą dieną, kurią jis vėl įgyja teisę gauti negalios pensiją.
 
 31 straipsnis. Pakaitinių pensijos apskaitos vienetų vidurkio nustatymas
 
-1. Jei darbingumo lygio nustatymo metu asmuo dar nesukakęs 22 metų, pakaitinių pensijos apskaitos vienetų vidurkis nustatomas šia tvarka:
+1. Jeigu dalyvumo lygio nustatymo metu asmuo dar nesukakęs 22 metų, pakaitinių pensijos apskaitos vienetų vidurkis nustatomas šia tvarka:
 
-1) įvertinami kiekvienų kalendorinių metų, buvusių iki darbingumo lygio nustatymo metų, asmens įgyti apskaitos vienetai (įskaitant ir darbingumo lygio nustatymo metus);
+1) įvertinami kiekvienų kalendorinių metų, buvusių iki dalyvumo lygio nustatymo metų, asmens įgyti apskaitos vienetai (įskaitant ir dalyvumo lygio nustatymo metus);
 
 2) pakaitinių pensijos apskaitos vienetų vidurkiu laikomas didžiausias iš šių dydžių, bet jis negali būti mažesnis negu 0,5.
 
-2. Jei darbingumo lygio nustatymo metu asmuo sukakęs 22 metus, tačiau nesukakęs 26 metų, pakaitinių pensijos apskaitos vienetų vidurkis nustatomas šia tvarka:
+2. Jeigu dalyvumo lygio nustatymo metu asmuo sukakęs 22 metus, tačiau nesukakęs 26 metų, pakaitinių pensijos apskaitos vienetų vidurkis nustatomas šia tvarka:
 
-1) įvertinami kiekvienų kalendorinių metų, buvusių iki darbingumo lygio nustatymo metų, asmens įgyti apskaitos vienetai (įskaitant ir darbingumo lygio nustatymo metus);
+1) įvertinami kiekvienų kalendorinių metų, buvusių iki dalyvumo lygio nustatymo metų, asmens įgyti apskaitos vienetai (įskaitant ir dalyvumo lygio nustatymo metus);
 
-2) nustatomi didžiausi dvejų metų apskaitos vienetų dydžiai (jei yra tik vienų metų įgyti apskaitos vienetai, antruoju dydžiu laikomas nulis);
+2) nustatomi didžiausi dvejų metų apskaitos vienetų dydžiai (jeigu yra tik vienų metų įgyti apskaitos vienetai, antruoju dydžiu laikomas nulis);
 
 3) didžiausių dvejų metų apskaitos vienetų dydžių vidurkis laikomas pakaitinių pensijos apskaitos vienetų vidurkiu, tačiau negali būti mažesnis negu 0,5.
 
-3. Jei darbingumo lygio nustatymo metu asmuo sukakęs 26 metus ir daugiau, pakaitinių pensijos apskaitos vienetų vidurkis nustatomas šia tvarka:
+3. Jeigu dalyvumo lygio nustatymo metu asmuo sukakęs 26 metus ir daugiau, pakaitinių pensijos apskaitos vienetų vidurkis nustatomas šia tvarka:
 
-1) pakaitinių pensijos apskaitos vienetų vidurkiui apskaičiuoti sumuojami visi asmens įgyti apskaitos vienetai, pradedant nuo tų metų pradžios, kuriais asmeniui sukako 24 metai;
+1) pakaitinių pensijos apskaitos vienetų vidurkiui apskaičiuoti sumuojami visi asmens įgyti apskaitos vienetai, pradedant nuo tų metų, kuriais asmeniui sukako 24 metai, pradžios;
 
-2) gauta suma dalijama iš tiek metų, kiek praėjo nuo tų metų, kuriais asmeniui sukako 24 metai, pradžios iki darbingumo lygio nustatymo dienos (įskaitant ir atitinkamą dalį metų, kuriais asmeniui nustatytas darbingumo lygis);
+2) gauta suma dalijama iš tiek metų, kiek praėjo nuo tų metų, kuriais asmeniui sukako 24 metai, pradžios iki dalyvumo lygio nustatymo dienos, bet ne ilgiau kaip iki senatvės pensijos amžiaus sukakties dienos (įskaitant ir atitinkamą dalį metų, kuriais asmeniui nustatytas dalyvumo lygis);
 
-3) jei asmuo apskaitos vienetų turi įgijęs iki 24 metų sukakties, į pakaitinių pensijos apskaitos vienetų vidurkio skaičiavimą gali būti įtraukti didžiausi trejų metų apskaitos vienetų dydžiai (jei yra tik vienų ar dvejų metų įgyti apskaitos vienetai, kitais dydžiais laikomas nulis). Tokiu atveju įgytų apskaitos vienetų suma dalijama iš tiek metų, kiek praėjo nuo tų metų, kuriais asmeniui sukako 21 metai, pradžios iki darbingumo lygio nustatymo dienos (įskaitant ir atitinkamą dalį metų, kuriais asmeniui nustatytas darbingumo lygis);
+3) jeigu asmuo apskaitos vienetų turi įgijęs iki 24 metų sukakties, į pakaitinių pensijos apskaitos vienetų vidurkio skaičiavimą įtraukiami didžiausi trejų metų apskaitos vienetų dydžiai (jeigu yra tik vienų ar dvejų metų įgyti apskaitos vienetai, kitais dydžiais laikomas nulis). Tokiu atveju įgytų apskaitos vienetų suma dalijama iš tiek metų, kiek praėjo nuo tų metų, kuriais asmeniui sukako 21 metai, pradžios iki dalyvumo lygio nustatymo dienos, bet ne ilgiau kaip iki senatvės pensijos amžiaus sukakties dienos (įskaitant ir atitinkamą dalį metų, kuriais asmeniui nustatytas dalyvumo lygis);
 
 4) pakaitinių pensijos apskaitos vienetų vidurkiu laikomas didesnis iš dydžių, apskaičiuotų pagal šios dalies 2 ar 3 punktą.
 
@@ -503,49 +534,67 @@ Straipsnio pakeitimai:
 
 32 straipsnis. Laikinųjų pensijos apskaitos vienetų nustatymas
 
-Laikinieji pensijos apskaitos vienetai apskaičiuojami kaip skirtumas tarp apskaitos vienetų, kurie būtų įgyti per asmens draudimo laikotarpį iki netekto darbingumo pensijos paskyrimo, jei asmuo nebūtų dalyvavęs pensijų kaupime, ir asmens įgytų apskaitos vienetų.
+Laikinieji pensijos apskaitos vienetai apskaičiuojami kaip skirtumas tarp apskaitos vienetų, kurie būtų įgyti per asmens draudimo laikotarpį iki negalios (netekto darbingumo) pensijos paskyrimo, jeigu asmuo nebūtų dalyvavęs pensijų kaupime, ir asmens įgytų apskaitos vienetų.
 
-33 straipsnis. Netekto darbingumo pensijos dydžio naujinimas
+33 straipsnis. Negalios (netekto darbingumo) pensijos dydžio naujinimas
 
-1. Nuo kiekvienų kalendorinių metų sausio 1 dienos, pradedant 2019 metais, netekto darbingumo pensijos dydis kasmet naujinamas, įvertinant asmens įgytą stažą ir apskaitos vienetų skaičių:
+1. Nuo kiekvienų kalendorinių metų sausio 1 dienos negalios (netekto darbingumo) pensijos dydis kasmet naujinamas, įvertinant asmens įgytą stažą ir apskaitos vienetų skaičių:
 
-1) jeigu asmeniui naudinga, netekto darbingumo pensijos bendroji dalis apskaičiuojama šio įstatymo 29 straipsnyje nustatyta tvarka, įskaitant papildomai įgytą stažą ir taikant tam asmeniui būtinojo stažo senatvės pensijai reikalavimus einamųjų metų sausio 1 dieną;
-Straipsnio punkto pakeitimai:
-[Nr. XIV-678](../../pakeitimai/2021/XIV-356.md), 2021-11-23, paskelbta TAR 2021-11-26, i. k. 2021-24469
+1) jeigu asmeniui naudinga, negalios (netekto darbingumo) pensijos bendroji dalis apskaičiuojama šio įstatymo 29 straipsnyje nustatyta tvarka, įskaitant papildomai įgytą stažą ir taikant tam asmeniui būtinojo stažo senatvės pensijai reikalavimus einamųjų metų sausio 1 dieną;
 
-2) netekto darbingumo pensijos individualioji dalis apskaičiuojama šio įstatymo 30 straipsnyje nustatyta tvarka, didinant įgytų iki tų metų sausio 1 dienos apskaitos vienetų skaičių šio įstatymo 13 straipsnyje nustatyta tvarka, o netekto darbingumo pensijos apskaitos vienetų skaičių mažinant pakaitinių pensijos apskaitos vienetų vidurkio dydžiu.
+2) jeigu asmeniui naudinga, negalios (netekto darbingumo) pensijos individualioji dalis apskaičiuojama šio įstatymo 30 straipsnyje nustatyta tvarka, didinant įgytų iki tų metų sausio 1 dienos apskaitos vienetų skaičių šio įstatymo 13 straipsnyje nustatyta tvarka, o negalios (netekto darbingumo) pensijos apskaitos vienetų skaičių mažinant pakaitinių pensijos apskaitos vienetų vidurkio dydžiu. Tais atvejais, kai negalios (netekto darbingumo) pensijos mokėjimas tęsiamas asmeniui sukakus senatvės pensijos amžių, negalios (netekto darbingumo) pensijos dydis naujinamas už kiekvienus kalendorinius metus papildomai įskaitant pagal šio įstatymo 12 straipsnį apskaičiuotų apskaitos vienetų skaičių.
 
-2. Naujas netekto darbingumo pensijos dydis, atnaujintas atsižvelgiant į praėjusiais kalendoriniais metais asmens įgytą stažą ir apskaitos vienetų skaičių, apskaičiuojamas ir naujo dydžio netekto darbingumo pensija pradedama mokėti ne vėliau kaip atitinkamų kalendorinių metų liepos mėnesį. Kartu su naujo dydžio netekto darbingumo pensija gavėjui išmokamas nuo kalendorinių metų sausio 1 dienos susidaręs netekto darbingumo pensijų dydžių skirtumas.
+2. Naujas negalios (netekto darbingumo) pensijos dydis, atnaujintas atsižvelgiant į praėjusiais kalendoriniais metais asmens įgytą stažą ir apskaitos vienetų skaičių, apskaičiuojamas ir naujo dydžio negalios (netekto darbingumo) pensija pradedama mokėti ne vėliau kaip atitinkamų kalendorinių metų liepos mėnesį. Kartu su naujo dydžio negalios (netekto darbingumo) pensija gavėjui išmokamas nuo kalendorinių metų sausio 1 dienos susidaręs negalios (netekto darbingumo) pensijų dydžių skirtumas.
 
-Straipsnio pakeitimai:
-[Nr. XIII-1728](../../pakeitimai/2018/XIII-1361--2019-01-01.md), 2018-12-11, paskelbta TAR 2018-12-20, i. k. 2018-20993
+34 straipsnis. Senatvės pensija asmeniui su negalia
 
-34 straipsnis. Senatvės pensija neįgaliajam
+1. Kai asmuo, gaunantis pagal šį įstatymą paskirtą negalios (netekto darbingumo) pensiją, apskaičiuotą kaip asmenims, netekusiems 65 procentų ir mažiau dalyvumo (darbingumo), įgyja teisę gauti senatvės pensiją, jam skiriama ir mokama senatvės pensija, kuri apskaičiuojama tokia tvarka:
 
-1. Kai asmuo, gaunantis pagal šį įstatymą paskirtą netekto darbingumo pensiją, įgyja teisę gauti senatvės pensiją, jam skiriama ir mokama didesnioji iš šių pensijų: senatvės pensija, apskaičiuojama šio įstatymo nustatyta tvarka, arba senatvės pensija neįgaliajam, kuri apskaičiuojama tokia tvarka:
+1) senatvės pensijos bendroji dalis apskaičiuojama šio įstatymo 17, 23 ir 24 straipsniuose nustatyta tvarka, įskaitant į stažą iki senatvės pensijos amžiaus sukakties buvusius negalios (netekto darbingumo) pensijos gavimo metus ir taikant būtinojo stažo reikalavimą, nustatytą senatvės pensijai;
 
-1) senatvės pensijos neįgaliajam bendroji dalis apskaičiuojama šio įstatymo 17 straipsnyje nustatyta tvarka, įskaitant į stažą iki senatvės pensijos amžiaus sukakties buvusius netekto darbingumo pensijos gavimo metus ir taikant būtinojo stažo reikalavimą, nustatytą senatvės pensijai, bei gautą dydį dauginant iš netekto darbingumo lygio daugiklio d (šio įstatymo 3 priedas), pagal kurį iki senatvės pensijos amžiaus sukakties buvo apskaičiuota netekto darbingumo pensija;
+2) senatvės pensijos individualioji dalis apskaičiuojama šio įstatymo 18, 23 ir 24 straipsniuose nustatyta tvarka, asmens įgytais apskaitos vienetais laikant dydį, apskaičiuotą pagal šio įstatymo 12, 13 ir 51 straipsnius, o jeigu asmuo netekto darbingumo (invalidumo) pensiją gavo 2017 m. gruodžio mėnesį, – pagal šio įstatymo 12, 13 ir 47 straipsnius, neįskaitant laikinųjų pensijos apskaitos vienetų.
 
-2) senatvės pensijos neįgaliajam individualioji dalis apskaičiuojama šio įstatymo 18 straipsnyje nustatyta tvarka, neįskaitant laikinųjų pensijos apskaitos vienetų, o likusius netekto darbingumo pensijos apskaitos vienetus pridedant prie įgytų apskaitos vienetų bei gautą dydį dauginant iš netekto darbingumo lygio daugiklio d (šio įstatymo 3 priedas), pagal kurį iki senatvės pensijos amžiaus sukakties buvo apskaičiuota netekto darbingumo pensija.
+2. Kai asmuo, gaunantis pagal šį įstatymą paskirtą negalios (netekto darbingumo) pensiją, apskaičiuotą kaip asmenims, netekusiems 70 procentų ir daugiau dalyvumo (darbingumo), įgyja teisę gauti senatvės pensiją, jam skiriama ir mokama senatvės pensija asmeniui su negalia, kuri apskaičiuojama tokia tvarka:
 
-2. Senatvės pensija neįgaliajam naujinama šio įstatymo 19 straipsnyje nustatyta tvarka.
+1) senatvės pensijos asmeniui su negalia bendroji dalis apskaičiuojama šio straipsnio 1  dalyje nustatyta tvarka apskaičiuotą senatvės pensijos bendrosios dalies dydį dauginant iš netekto dalyvumo lygio daugiklio d (šio įstatymo 3priedas), pagal kurį iki senatvės pensijos amžiaus sukakties buvo apskaičiuota negalios (netekto darbingumo) pensija;
 
-Straipsnio pakeitimai:
-[Nr. XIII-881](../../pakeitimai/2017/XII-2512.md), 2017-12-12, paskelbta TAR 2017-12-19, i. k. 2017-20433
+2) senatvės pensijos asmeniui su negalia individualioji dalis apskaičiuojama šio straipsnio 1 dalyje nustatyta tvarka apskaičiuotą senatvės pensijos individualiosios dalies dydį dauginant iš netekto dalyvumo lygio daugiklio d (šio įstatymo 3 priedas), pagal kurį iki senatvės pensijos amžiaus sukakties buvo apskaičiuota negalios (netekto darbingumo) pensija;
+
+3) pagal šio straipsnio 2 dalies 1 ir 2 punktus apskaičiuota senatvės pensija asmeniui su negalia, kuriam darbingumo lygis buvo nustatytas iki senatvės pensijos amžiaus sukakties, mokama neterminuotai. Kai šiam asmeniui dalyvumo lygis nustatomas po senatvės pensijos amžiaus sukakties dienos, senatvės pensija asmeniui su negalia mokama vadovaujantis šio straipsnio 4 ir 5 dalių nuostatomis. Kai asmeniui iki senatvės pensijos amžiaus sukakties nustatyto dalyvumo lygio terminas baigiasi po senatvės pensijos amžiaus sukakties dienos, senatvės pensija asmeniui su negalia mokama vadovaujantis šio straipsnio 4 ir 5 dalių nuostatomis.
+
+3. Kai senatvės pensijos gavėjas po senatvės pensijos paskyrimo pripažįstamas asmeniu su negalia ir jam nustatomas 70 procentų ir didesnis netekto dalyvumo lygis, jam nuo dalyvumo lygio nustatymo dienos be jo prašymo, jeigu jam tai naudinga, pradedama mokėti senatvės pensija asmeniui su negalia, kuri apskaičiuojama tokia tvarka:
+
+1) senatvės pensijos asmeniui su negalia bendroji pensijos dalis apskaičiuojama asmeniui paskirtos ir mokamos senatvės pensijos bendrosios pensijos dalies dydį dauginant iš netekto dalyvumo lygio daugiklio d (šio įstatymo 3 priedas);
+
+2) senatvės pensijos asmeniui su negalia individualioji pensijos dalis apskaičiuojama asmeniui paskirtos ir mokamos senatvės pensijos individualiosios pensijos dydį dauginant iš netekto dalyvumo lygio daugiklio d (šio įstatymo 3 priedas).
+
+4. Kai senatvės pensijos asmeniui su negalia gavėjui pakartotinai nustatomas dalyvumo lygis ir jam nustatomas:
+
+1) didesnis netekto dalyvumo lygis (procentais), senatvės pensija asmeniui su negalia be asmens prašymo perskaičiuojama atsižvelgiant į iš naujo nustatytą netekto dalyvumo lygį (procentais). Naujo dydžio senatvės pensija asmeniui su negalia pradedama mokėti nuo iš naujo nustatyto netekto dalyvumo lygio (procentais) nustatymo dienos;
+
+2) mažesnis kaip 70 procentų netekto dalyvumo lygis, asmeniui, jeigu jam tai naudinga, be asmens prašymo nuo mažesnio netekto dalyvumo lygio (procentais) nustatymo dienos, o jeigu senatvės pensija asmeniui su negalia už tą mėnesį jau išmokėta, – nuo kito mėnesio pirmos dienos atnaujinamas senatvės pensijos mokėjimas, jeigu asmeniui iki dalyvumo lygio nustatymo dienos senatvės pensija buvo paskirta. Jeigu asmeniui nustatomas mažesnis, negu buvo nustatytas, netekto dalyvumo lygis (procentais), tačiau didesnis kaip 70 procentų netekto dalyvumo lygis, jam mokama senatvės pensija asmeniui su negalia, apskaičiuota pagal nustatytą netekto dalyvumo lygį (procentais).
+
+5. Šio straipsnio 3 ir 4 dalyse nustatyta tvarka apskaičiuotos senatvės pensijos asmeniui su negalia mokamos iki nustatyto dalyvumo lygio termino pabaigos. Pasibaigus šiam terminui, asmens prašymu skiriama ir pradedama mokėti senatvės pensija, jeigu ji nebuvo paskirta, arba be asmens prašymo atnaujinamas anksčiau paskirtos senatvės pensijos mokėjimas. Jeigu senatvės pensijos gavėjui vėl nustatomas 70 procentų ir didesnis netekto dalyvumo lygis, jam, vadovaujantis šio straipsnio 3 dalimi, pradedama mokėti senatvės pensija asmeniui su negalia.
+
+6. Senatvės pensija asmeniui su negalia (senatvės pensija neįgaliajam) naujinama šio įstatymo 19 straipsnyje nustatyta tvarka. Jeigu senatvės pensijos ar senatvės pensijos asmeniui su negalia mokėjimo sustabdymo laikotarpiu asmuo įgijo papildomo stažo ir apskaitos vienetų, atnaujinus šios pensijos mokėjimą pagal šio straipsnio 4 dalies 2 punktą ar šio straipsnio 5 dalį, ji naujinama šio įstatymo 19 straipsnyje nustatyta tvarka.
+
+Skyriaus pakeitimai:
+[Nr. XIV-2361](../../pakeitimai/2023/XIV-2361.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25612
 
 IV SKYRIUS
 NAŠLIŲ IR NAŠLAIČIŲ PENSIJOS
 
 35 straipsnis. Teisė gauti našlių ir našlaičių pensiją
 
-1. Teisę gauti našlių ir našlaičių pensiją turi šio įstatymo 36 ir 38 straipsniuose nurodyti mirusiojo (paskelbto mirusiu) asmens sutuoktinis ir vaikai (įvaikiai), jeigu asmuo mirties (paskelbimo mirusiu) dieną atitiko šias sąlygas:
+1. Teisę gauti našlių ir našlaičių pensiją turi šio įstatymo 36 ir 38 straipsniuose nurodyti mirusio (paskelbto mirusiu) asmens sutuoktinis ir vaikai (įvaikiai), jeigu asmuo mirties (paskelbimo mirusiu) dieną atitiko šias sąlygas:
 
-1) buvo įgijęs teisę gauti netekto darbingumo (invalidumo) pensiją ar senatvės pensiją (atsižvelgiant į mirusiojo (paskelbto mirusiu) amžių) arba gavo vieną iš šių pensijų;
+1) buvo įgijęs teisę gauti negalios, netekto darbingumo, invalidumo ar senatvės pensiją (atsižvelgiant į mirusio (paskelbto mirusiu) asmens amžių) arba gavo vieną iš šių pensijų;
 
-2) minimalųjį stažą atitinkamos rūšies pensijai gauti mirusysis (paskelbtas mirusiu) įgijo dirbdamas Lietuvos, Europos Sąjungos ar Europos ekonominės erdvės susitarimą pasirašiusių valstybių narių įmonėse, įstaigose ar organizacijose (išskyrus asmenis, iki mirties (paskelbimo mirusiu) dienos gavusius netekto darbingumo (invalidumo) ar senatvės pensiją, paskirtą ir (ar) mokėtą pagal Pensijų įstatymą ar pagal pensijų įstatymus, galiojusius Lietuvos Respublikoje iki 1994 m. gruodžio 31 d., bei reabilituotus politinius kalinius ir tremtinius, kurie dalį stažo įgijo kalinimo metu ar tremtyje ir kuriems sąlyga įgyti minimalųjį stažą dirbant Lietuvos, Europos Sąjungos ar Europos ekonominės erdvės susitarimą pasirašiusių valstybių narių įmonėse, įstaigose ar organizacijose netaikoma).
+2) minimalųjį stažą atitinkamos rūšies pensijai gauti miręs (paskelbtas mirusiu) asmuo įgijo dirbdamas Lietuvos, Europos Sąjungos ar Europos ekonominės erdvės susitarimą pasirašiusių valstybių narių įmonėse, įstaigose ar organizacijose (išskyrus asmenis, iki mirties (paskelbimo mirusiu) dienos gavusius negalios, netekto darbingumo, invalidumo ar senatvės pensiją, paskirtą ir (ar) mokėtą pagal Pensijų įstatymą ar pagal pensijų įstatymus, galiojusius Lietuvos Respublikoje iki 1994 m. gruodžio 31 d., bei reabilituotus politinius kalinius ir tremtinius, kurie dalį stažo įgijo kalinimo metu ar tremtyje ir kuriems sąlyga įgyti minimalųjį stažą dirbant Lietuvos, Europos Sąjungos ar Europos ekonominės erdvės susitarimą pasirašiusių valstybių narių įmonėse, įstaigose ar organizacijose netaikoma).
 
 Straipsnio dalies pakeitimai:
 [Nr. XIII-881](../../pakeitimai/2017/XII-2512.md), 2017-12-12, paskelbta TAR 2017-12-19, i. k. 2017-20433
+[Nr. XIV-2361](../../pakeitimai/2023/XIV-2361.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25612
 
 2. Šio straipsnio 1 dalyje nustatytos sąlygos, skiriant našlių pensiją šio įstatymo 36 straipsnyje nurodytam mirusio asmens sutuoktiniui, netaikomos, jeigu asmuo mirė iki 1991 m. birželio 1 d.
 
@@ -561,13 +610,18 @@ Straipsnio dalies pakeitimai:
 
 1) sukakę senatvės pensijos amžių našlė arba našlys, neatsižvelgiant į jų amžių sutuoktinio mirties metu;
 
-2) pripažinti nedarbingais ar iš dalies darbingais (iki 2005 m. liepos 1 d. – invalidais) našlė arba našlys, jeigu jie atitinka vieną iš šių sąlygų:
+2) pripažinti asmenimis su negalia (iki 2023 m. gruodžio 31 d. – nedarbingais ar iš dalies darbingais, iki 2005 m. liepos 1 d. – invalidais) našlė arba našlys, jeigu jie atitinka vieną iš šių sąlygų:
 
-a) buvo pripažinti nedarbingais ar iš dalies darbingais (iki 2005 m. liepos 1 d. – invalidais) iki sutuoktinio mirties arba pripažinti nedarbingais ar iš dalies darbingais (iki 2005 m. liepos 1 d. – invalidais) per 5 metus po sutuoktinio mirties;
+a) buvo pripažinti asmenimis su negalia (iki 2023 m. gruodžio 31 d. – nedarbingais ar iš dalies darbingais, iki 2005 m. liepos 1 d. – invalidais) iki sutuoktinio mirties arba per 5 metus po sutuoktinio mirties;
 
-b) buvo pripažinti nedarbingais ar iš dalies darbingais (iki 2005 m. liepos 1 d. – invalidais) tuo metu, kai slaugė namuose mirusiojo vaikus (įvaikius) iki 18 metų, pripažintus neįgaliaisiais (iki 2005 m. liepos 1 d. – invalidais), taip pat mirusiojo vaikus (įvaikius), kuriems nustatyta 75–100 procentų netekto darbingumo (iki 2005 m. liepos 1 d. – I invalidumo grupė), jeigu šie vaikai (įvaikiai) buvo pripažinti neįgaliaisiais (iki 2005 m. liepos 1 d. – invalidais), iki jiems sukako 18 metų.
+b) buvo pripažinti asmenimis su negalia (iki 2023 m. gruodžio 31 d. – nedarbingais ar iš dalies darbingais, iki 2005 m. liepos 1 d. – invalidais) tuo metu, kai slaugė namuose mirusiojo vaikus (įvaikius) iki 18 metų, kuriems buvo nustatytas neįgalumo lygis, arba pripažintus asmenimis su negalia (iki 2023 m. gruodžio 31 d. – neįgaliaisiais, iki 2005 m. liepos 1 d. – invalidais), taip pat mirusiojo vaikus (įvaikius), kuriems nustatytas 75–100 procentų netekto dalyvumo lygis (iki 2023 m. gruodžio 31 d. – 75–100 procentų netekto darbingumo lygis, iki 2005 m. liepos 1 d. – I invalidumo grupė), jeigu šiems vaikams (įvaikiams) neįgalumo lygis nustatytas arba šie vaikai (įvaikiai) buvo pripažinti asmenimis su negalia (iki 2023 m. gruodžio 31 d. – neįgaliaisiais, iki 2005 m. liepos 1 d. – invalidais), iki jiems sukako 18 metų.
 
-2. Teisė gauti našlių pensiją išlieka, kai po našlių pensijos paskyrimo darbingais pripažinti našlė arba našlys vėl pripažįstami nedarbingais ar iš dalies darbingais nepraėjus 3 metams nuo dienos, kurią buvo nutrauktas našlių pensijos mokėjimas. Jeigu našlys arba našlė senatvės pensijos amžių sukanka našlių pensijos gavimo laikotarpiu, teisė gauti jiems paskirtą ir iki pat senatvės pensijos amžiaus sukakties mokėtą našlių pensiją išlieka iki gyvos galvos.
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2361](../../pakeitimai/2023/XIV-2361.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25612
+
+2. Našlei ir našliui teisė gauti našlių pensiją išlieka, kai po našlių pensijos paskyrimo nurodytos pensijos mokėjimas nutraukiamas, nes našlei ar našliui nustatytas didesnis negu 55 procentų dalyvumo lygis, tačiau nepraėjus 3 metams nuo dienos, kurią buvo nutrauktas našlių pensijos mokėjimas, jie pripažįstami asmenimis su negalia. Jeigu našlys arba našlė senatvės pensijos amžių sukanka našlių pensijos gavimo laikotarpiu, teisė gauti jiems paskirtą ir iki pat senatvės pensijos amžiaus sukakties mokėtą našlių pensiją išlieka iki gyvos galvos.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2361](../../pakeitimai/2023/XIV-2361.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25612
 
 3. Našlė arba našlys, neturėję su mirusiu sutuoktiniu vaikų, turi teisę gauti našlių pensiją tik tuo atveju, jei nuo santuokos įregistravimo nustatyta tvarka iki sutuoktinio mirties dienos praėjo ne mažiau kaip vieni metai.
 
@@ -581,47 +635,43 @@ b) buvo pripažinti nedarbingais ar iš dalies darbingais (iki 2005 m. liepos 1 
 
 38 straipsnis. Asmenys, turintys teisę gauti našlaičių pensiją
 
-1. Teisę gauti našlaičių pensiją turi mirusiojo (paskelbto mirusiu) vaikai ir įvaikiai iki 18 metų, taip pat vyresni, jeigu jie nedarbingais ar iš dalies darbingais (iki 2005 m. liepos 1 d. – invalidais) pripažinti iki dienos (įskaitytinai), kurią jiems sukanka 24 metai, taip pat tie, kurie dėl ligos ar traumos, atsiradusios, iki jiems sukako 24 metai, padarinių nedarbingais ar iš dalies darbingais (iki 2005 m. liepos 1 d. – invalidais) pripažinti po 24 metų sukakties dienos, tačiau ne vėliau kaip iki dienos (įskaitytinai), kurią jiems sukanka 26 metai, ir jeigu jie nuo pripažinimo nedarbingais ar iš dalies darbingais (invalidais) dienos nuolat yra nedarbingi ar iš dalies darbingi (invalidai).
-Straipsnio dalies pakeitimai:
-[Nr. XIII-881](../../pakeitimai/2017/XII-2512.md), 2017-12-12, paskelbta TAR 2017-12-19, i. k. 2017-20433
+1. Teisę gauti našlaičių pensiją turi mirusio (paskelbto mirusiu) asmens vaikai ir įvaikiai iki 18 metų, taip pat vyresni mirusio (paskelbto mirusiu) asmens vaikai ir įvaikiai, pripažinti asmenimis su negalia (iki 2023 m. gruodžio 31 d. – nedarbingais ar iš dalies darbingais, iki 2005 m. liepos 1 d. – invalidais) iki dienos (įskaitytinai), kurią jiems sukanka 24 metai, taip pat tie, kurie dėl ligos ar traumos, atsiradusios, iki jiems sukako 24 metai, padarinių asmenimis su negalia (iki 2023 m. gruodžio 31 d. – nedarbingais ar iš dalies darbingais, iki 2005 m. liepos 1 d. – invalidais) pripažinti po 24 metų sukakties dienos, tačiau ne vėliau kaip iki dienos (įskaitytinai), kurią jiems sukanka 26 metai, ir jeigu jie nuo pripažinimo asmenimis su negalia (iki 2023 m. gruodžio 31 d. – nedarbingais ar iš dalies darbingais, iki 2005 m. liepos 1 d. – invalidais) dienos nuolat yra pripažinti asmenimis su negalia (iki 2023 m. gruodžio 31 d. – nedarbingais ar iš dalies darbingais, iki 2005 m. liepos 1 d. – invalidais).
 
-2. Švietimo įstaigų bendrojo ugdymo programų ar formaliojo profesinio ugdymo programų mokiniai ir nuolatinių studijų programų studentai, sukakę 18 metų, turi teisę gauti našlaičių pensiją iki mokymosi arba studijų pagal šias programas baigimo (išskyrus bendrojo ugdymo programų mokinius, kurie turi teisę gauti našlaičių pensiją iki tų metų, kuriais jie baigia mokytis pagal šias programas, rugpjūčio 31 d.), bet ne ilgiau, iki jiems sukaks 24 metai.
+2. Bendrojo ugdymo programų ar formaliojo profesinio ugdymo programų mokiniai ir nuolatinių studijų programų studentai, sukakę 18 metų, turi teisę gauti našlaičių pensiją iki mokymosi arba studijų pagal šias programas baigimo (išskyrus bendrojo ugdymo programų mokinius, kurie turi teisę gauti našlaičių pensiją iki tų metų, kuriais jie baigia mokytis pagal šias programas, rugpjūčio 31 d.), bet ne ilgiau, iki jiems sukaks 24 metai.
 
 3. Teisė gauti našlaičių pensiją išlieka:
 
-1) kai nedarbingu ar iš dalies darbingu (iki 2005 m. liepos 1 d. – invalidu) pripažintas našlaitis senatvės pensijos amžių sukanka našlaičių pensijos gavimo laikotarpiu;
+1) kai nedarbingu ar iš dalies darbingu (iki 2005 m. liepos 1 d. – invalidu) pripažintas našlaitis senatvės pensijos amžių sukako iki 2023 m. gruodžio 31 d. našlaičių pensijos gavimo laikotarpiu;
 
 2) šio straipsnio 2 dalyje nustatytus reikalavimus atitinkantiems našlaičiams, kurie tais pačiais kalendoriniais metais baigė bendrojo ugdymo programą ir įstojo į švietimo įstaigą mokytis pagal formaliojo profesinio ugdymo programą ar studijuoti pagal nuolatinių studijų programą, – laikotarpiu nuo rugsėjo 1 dienos iki dienos, kurią švietimo įstaigoje prasideda mokslo ar studijų metai pagal formaliojo profesinio ugdymo programą ar nuolatinių studijų programą, pagal kurią mokytis ar studijuoti įstojo našlaitis.
-TAR pastaba. 3 dalies 2 punkto nuostatos taikomos ir socialinio draudimo našlaičių pensijos jas turintiems teisę gauti našlaičiams, 2020 metais įstojusiems į švietimo įstaigas, kuriose mokslo ar studijų metai prasidėjo vėliau negu 2020 m. rugsėjo 1 d., mokytis pagal formaliojo profesinio ugdymo programas ar studijuoti pagal nuolatinių studijų programas, skiriamos ir (ar) mokamos nuo 2020 m. rugsėjo 1 d.
 
-Straipsnio dalies pakeitimai:
-[Nr. XIII-3370](../../pakeitimai/2020/XIII-3370.md), 2020-11-05, paskelbta TAR 2020-11-13, i. k. 2020-23937
+4. Našlaičiui teisė gauti našlaičių pensiją išlieka, kai nurodytos pensijos mokėjimas nutraukiamas, nes našlaičiui nustatytas didesnis negu 55 procentų dalyvumo lygis, tačiau, nepraėjus 3 metams nuo dienos, kurią buvo nutrauktas našlaičių pensijos mokėjimas, jis pripažįstamas asmeniu su negalia. Tokiu atveju našlaičių pensija vėl pradedama mokėti nuo dienos, nuo kurios našlaičiui vėl nustatytas dalyvumo lygis.
+
+Straipsnio pakeitimai:
+[Nr. XIV-2361](../../pakeitimai/2023/XIV-2361.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25612
 
 39 straipsnis. Našlaičių pensijos apskaičiavimas ir dydis
 
-1. Asmeniui, turinčiam teisę gauti našlaičių pensiją, ši pensija apskaičiuojama pagal mirusio asmens gautos ar galėjusios priklausyti pensijos bendrosios ir individualiosios dalių dydį:
+1. Asmeniui, turinčiam teisę gauti našlaičių pensiją, ši pensija apskaičiuojama pagal mirusio (paskelbto mirusiu) asmens gautos ar galėjusios priklausyti pensijos bendrosios ir individualiosios dalių dydį:
 
-1) mirus senatvės, netekto darbingumo (invalidumo) ar išankstinės senatvės pensijos gavėjui, našlaičių pensija apskaičiuojama pagal mirusiojo gautos pensijos bendrosios ir individualiosios dalių dydžius;
+1) mirus (paskelbus mirusiu) senatvės, negalios, netekto darbingumo (invalidumo) ar išankstinės senatvės pensijos gavėjui (gavėją), našlaičių pensija apskaičiuojama pagal mirusio (paskelbto mirusiu) asmens gautos pensijos bendrosios ir individualiosios dalių dydžius;
 
-2) mirus asmeniui, kuris jau buvo sukakęs senatvės pensijos amžių, bet negavo senatvės pensijos, našlaičių pensija apskaičiuojama pagal mirusiajam galėjusios priklausyti senatvės pensijos bendrosios ir individualiosios dalių dydžius;
+2) mirus asmeniui (asmenį paskelbus mirusiu), kuris jau buvo sukakęs senatvės pensijos amžių, bet negavo senatvės pensijos, našlaičių pensija apskaičiuojama pagal mirusiam (paskelbtam mirusiu) asmeniui galėjusios priklausyti senatvės pensijos bendrosios ir individualiosios dalių dydžius;
 
-3) mirus asmeniui (asmenį paskelbus mirusiu), kuris nebuvo sukakęs senatvės pensijos amžiaus, našlaičių pensija apskaičiuojama pagal mirusiajam (paskelbtam mirusiu) galėjusios priklausyti netekto darbingumo pensijos bendrosios ir individualiosios dalių dydžius, apskaičiuotus asmenims, netekusiems 65 procentų darbingumo (jei asmuo mirė (paskelbtas mirusiu) iki 2005 m. liepos 1 d., – II grupės invalidumo pensijos dydį);
-Straipsnio punkto pakeitimai:
-[Nr. XIII-881](../../pakeitimai/2017/XII-2512.md), 2017-12-12, paskelbta TAR 2017-12-19, i. k. 2017-20433
+3) mirus asmeniui (asmenį paskelbus mirusiu), kuris nebuvo sukakęs senatvės pensijos amžiaus, našlaičių pensija apskaičiuojama pagal mirusiam (paskelbtam mirusiu) asmeniui galėjusios priklausyti negalios pensijos bendrosios ir individualiosios dalių dydžius, apskaičiuotus asmenims, netekusiems 65 procentų dalyvumo, jeigu asmuo mirė (paskelbtas mirusiu) iki 2023 m. gruodžio 31 d. – pagal netekto darbingumo pensijos bendrosios ir individualiosios dalių dydžius, apskaičiuotus asmenims, netekusiems 65 procentų darbingumo, o jeigu asmuo mirė (paskelbtas mirusiu) iki 2005 m. liepos 1 d., – II grupės invalidumo pensijos dydį;
 
-4) mirus (paskelbus mirusiu) netekto darbingumo (invalidumo) pensijos gavėjui, kuris buvo pripažintas netekusiu 45–60 procentų darbingumo (iki 2005 m. liepos 1 d. – III grupės invalidu), našlaičių pensija apskaičiuojama pagal mirusiajam (paskelbtam mirusiu) galėjusios priklausyti netekto darbingumo pensijos bendrosios ir individualiosios dalių dydžius, apskaičiuotus asmenims, netekusiems 65 procentų darbingumo (II grupės invalidumo pensijos dydį).
-Papildyta straipsnio punktu:
-[Nr. XIII-881](../../pakeitimai/2017/XII-2512.md), 2017-12-12, paskelbta TAR 2017-12-19, i. k. 2017-20433
+4) mirus (paskelbus mirusiu) negalios pensijos gavėjui, kuris buvo pripažintas netekusiu 45–60 procentų dalyvumo, našlaičių pensija apskaičiuojama pagal mirusiam (paskelbtam mirusiu) asmeniui galėjusios priklausyti negalios pensijos bendrosios ir individualiosios dalių dydžius, apskaičiuotus asmenims, netekusiems 65 procentų dalyvumo, o mirus (paskelbus mirusiu) netekto darbingumo (invalidumo) pensijos gavėjui, kuris buvo pripažintas netekusiu 45–60 procentų darbingumo (iki 2005 m. liepos 1 d. – III grupės invalidu), našlaičių pensija apskaičiuojama pagal mirusiam (paskelbtam mirusiu) asmeniui galėjusios priklausyti netekto darbingumo pensijos bendrosios ir individualiosios dalių dydžius, apskaičiuotus asmenims, netekusiems 65 procentų darbingumo (II grupės invalidumo pensijos dydį).
 
-2. Našlaičių pensijos dydis yra 50 procentų šio straipsnio 1 dalyje nurodytų pensijų bendrosios ir individualiosios dalių dydžio. Jeigu našlaičių pensijos skiriamos dviem ir daugiau vaikų (įvaikių), kiekvienam skiriama po lygiai, bet ne daugiau kaip 100 procentų viso apskaičiuotos netekto darbingumo (invalidumo) ar senatvės pensijos bendrosios ir individualiosios dalių dydžio. Jeigu, paskyrus našlaičių pensiją, dėl jos skyrimo ar mokėjimo atnaujinimo kreipiasi kitas našlaitis (kiti našlaičiai) ir dėl to mažėja netekto darbingumo (invalidumo) ar senatvės pensijos dalis, tenkanti vienam našlaičiui, našlaičių pensija perskaičiuojama nuo mėnesio, einančio po to mėnesio, kurį gautas naujas prašymas su visais reikiamais dokumentais, pirmos dienos.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-881](../../pakeitimai/2017/XII-2512.md), 2017-12-12, paskelbta TAR 2017-12-19, i. k. 2017-20433
+2. Našlaičių pensijos dydis yra 50 procentų šio straipsnio 1 dalyje nurodytų pensijų bendrosios ir individualiosios dalių dydžio. Jeigu našlaičių pensijos skiriamos dviem ir daugiau vaikų (įvaikių), kiekvienam skiriama po lygiai, bet ne daugiau kaip 100 procentų viso apskaičiuotos negalios, netekto darbingumo (invalidumo) ar senatvės pensijos bendrosios ir individualiosios dalių dydžio. Jeigu, paskyrus našlaičių pensiją, dėl jos skyrimo ar mokėjimo atnaujinimo kreipiasi kitas našlaitis (kiti našlaičiai) ir dėl to mažėja negalios, netekto darbingumo (invalidumo) ar senatvės pensijos dalis, tenkanti vienam našlaičiui, našlaičių pensija perskaičiuojama nuo mėnesio, einančio po to mėnesio, kurį gautas naujas prašymas su visais reikiamais dokumentais, pirmos dienos.
 
-3. Mirus asmeniui, kuris išankstinę senatvės pensiją buvo gavęs anksčiau, našlaičių pensija apskaičiuojama atsižvelgiant į mirusiojo gautos senatvės, netekto darbingumo ar invalidumo pensijos dydį arba į mirusiajam galėjusios priklausyti netekto darbingumo (jei asmuo mirė iki 2005 m. liepos 1 d. – invalidumo) ar senatvės pensijos dydį (atsižvelgiant į mirusiojo amžių), apskaičiuotą šio įstatymo 23 straipsnyje nustatyta tvarka.
+3. Mirus asmeniui (paskelbus mirusiu asmenį), kuris išankstinę senatvės pensiją buvo gavęs anksčiau, našlaičių pensija apskaičiuojama atsižvelgiant į mirusio (paskelbto mirusiu) asmens gautos negalios, senatvės, netekto darbingumo ar invalidumo pensijos dydį arba į mirusiam (paskelbtam mirusiu) asmeniui galėjusios priklausyti negalios (jeigu asmuo mirė (buvo paskelbtas mirusiu) iki 2023 m. gruodžio 31 d. – netekto darbingumo, o jeigu asmuo mirė (buvo paskelbtas mirusiu) iki 2005 m. liepos 1 d. – invalidumo) ar senatvės pensijos dydį (atsižvelgiant į mirusio (paskelbto mirusiu) asmens amžių), apskaičiuotą šio įstatymo 23 straipsnyje nustatyta tvarka.
 
-4. Našlaičių pensijos abiejų tėvų (įtėvių) netekusiems našlaičiams skiriamos už kiekvieną iš mirusių tėvų (įtėvių).
+4. Našlaičių pensijos abiejų tėvų (įtėvių) netekusiems našlaičiams skiriamos už kiekvieną iš mirusių (paskelbtų mirusiais) tėvų (įtėvių).
 
 5. Indeksavus bazinės pensijos dydį ir apskaitos vieneto vertę, našlaičių pensijos yra atitinkamai apskaičiuojamos pagal naujus šių rodiklių dydžius.
+
+Straipsnio pakeitimai:
+[Nr. XIV-2361](../../pakeitimai/2023/XIV-2361.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25612
 
 V SKYRIUS
 SOCIALINIO DRAUDIMO PENSIJŲ SKYRIMAS, MOKĖJIMAS, TIKSLINIMAS IR GINČŲ DĖL PENSIJŲ NAGRINĖJIMAS
@@ -642,13 +692,17 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-881](../../pakeitimai/2017/XII-2512.md), 2017-12-12, paskelbta TAR 2017-12-19, i. k. 2017-20433
 
-5. Jei pateikiami papildomi laikotarpių, buvusių iki pensijos paskyrimo, stažo ir (ar) darbo užmokesčio duomenys, asmens senatvės ar netekto darbingumo pensijos bendroji ir (ar) individualioji dalys (šio įstatymo 17, 18, 29 ir 30 straipsniai) nustatomos iš naujo, atsižvelgiant į papildomus stažo ir (ar) darbo užmokesčio duomenis.
+5. Jeigu pateikiami papildomi laikotarpių, buvusių iki pensijos paskyrimo, stažo ir (ar) darbo užmokesčio duomenys, asmens senatvės, senatvės pensijos asmeniui su negalia, negalios ar netekto darbingumo pensijos bendroji ir (ar) individualioji dalys (šio įstatymo 17, 18, 29, 30 ir 34 straipsniai) nustatomos iš naujo, atsižvelgiant į papildomus stažo ir (ar) darbo užmokesčio duomenis.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2361](../../pakeitimai/2023/XIV-2361.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25612
 
 41 straipsnis. Socialinio draudimo pensijų skyrimo ir mokėjimo terminai
 
 1. Kreiptis dėl pensijos paskyrimo galima prieš tris mėnesius iki teisės gauti pensiją atsiradimo arba bet kuriuo metu po teisės gauti pensiją atsiradimo.
 
-2. Pagal šį įstatymą pensija skiriama ir mokama nuo teisės gauti pensiją atsiradimo dienos, tačiau ne daugiau kaip už 6 mėnesius iki kreipimosi dėl pensijos paskyrimo dienos, išskyrus šio straipsnio 3 dalyje numatytą atvejį.
+2. Pagal šį įstatymą pensija skiriama ir mokama nuo teisės gauti pensiją atsiradimo dienos, tačiau ne daugiau kaip už 12 mėnesių iki kreipimosi dėl pensijos paskyrimo dienos, išskyrus šio straipsnio 3 dalyje numatytą atvejį.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2361](../../pakeitimai/2023/XIV-2361.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25612
 
 3. Išankstinė senatvės pensija skiriama ir mokama nuo dienos, kurią turintis teisę gauti šią pensiją asmuo kreipėsi dėl jos paskyrimo. Išankstinė senatvės pensija mokama iki senatvės pensijos amžiaus sukakties dienos.
 
@@ -656,7 +710,9 @@ Straipsnio dalies pakeitimai:
 
 5. Pensijos skiriamos iki gyvos galvos arba laikotarpiui, kuriam pensijos gavėjui pagal šį įstatymą išlieka teisė gauti paskirtą pensiją, išskyrus šio straipsnio 6 dalyje numatytus atvejus. Valstybinio socialinio draudimo fondo administravimo įstaiga, mokanti pensiją, privalo prieš mėnesį raštu ar kitomis informavimo priemonėmis informuoti pensijos gavėją apie pensijos skyrimo termino pasibaigimą.
 
-6. Netekto darbingumo pensija asmeniui skiriama ir mokama iki šiam asmeniui nustatyto darbingumo lygio termino pabaigos. Netekto darbingumo pensija asmeniui, sergančiam hipofiziniu nanizmu, paskirta pagal šio įstatymo 27 straipsnio 3 dalį, mokama iki senatvės pensijos amžiaus sukakties dienos.
+6. Negalios pensija asmeniui skiriama ir mokama iki šiam asmeniui nustatyto dalyvumo lygio termino pabaigos. Negalios pensija asmeniui, sergančiam hipofiziniu nanizmu, paskirta pagal šio įstatymo 27 straipsnio 2 dalį, mokama iki senatvės pensijos amžiaus sukakties dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2361](../../pakeitimai/2023/XIV-2361.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25612
 
 7. Pasibaigus pensijos skyrimo terminui, jos mokėjimas nutraukiamas, jeigu pensijos gavėjas praranda teisę ją gauti. Nepasibaigus pensijos skyrimo terminui, pensijos mokėjimas stabdomas ir pensija nemokama, jeigu pensijos gavėjas neatitinka šio įstatymo 3 straipsnio 1 dalies 1 punkte nurodytos sąlygos, įsiteisėjusiu teismo sprendimu yra pripažintas nežinia kur esančiu arba gaunami duomenys apie aplinkybes, sudarančias pagrindą nuspręsti, kad pensijos gavėjas prarado teisę gauti pensiją. Pensijos mokėjimas sustabdomas nuo mėnesio, einančio po to mėnesio, kurį atsirado šioje dalyje nurodytos aplinkybės, pirmos dienos. Išnykus šioje dalyje nurodytoms aplinkybėms, pensijos mokėjimas pratęsiamas nuo jos mokėjimo sustabdymo dienos, jeigu pensijos gavėjui teisė gauti pensiją buvo išlikusi. Jeigu paaiškėja, kad pensijos gavėjas, kuriam pensijos mokėjimas buvo sustabdytas, yra miręs (paskelbtas mirusiu), jo įpėdiniams, kuriems paveldėjimo tvarka pereina mirusio (paskelbto mirusiu) asmens turtas, pateikusiems paveldėjimo teisės liudijimą, arba (ir) mirusį (paskelbtą mirusiu) pensijos gavėją pergyvenusiam sutuoktiniui, pateikusiam nuosavybės teisės į sutuoktinių bendro turto dalį liudijimą, išmokama mirusiam (paskelbtam mirusiu) pensijos gavėjui priklausiusi pensija nuo jos mokėjimo sustabdymo dienos, bet ne daugiau kaip už 3 metus nuo pensijos gavėjo mirties (paskelbimo mirusiu).
 Straipsnio dalies pakeitimai:
@@ -668,9 +724,10 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-881](../../pakeitimai/2017/XII-2512.md), 2017-12-12, paskelbta TAR 2017-12-19, i. k. 2017-20433
 
-10. Jei senatvės ar netekto darbingumo pensijos bendrosios ir (ar) individualiosios dalių dydžiai pasikeičia atsižvelgus į naujai pateiktus duomenis (šio įstatymo 40 straipsnio 5 dalis), naujo dydžio senatvės ar netekto darbingumo pensijos bendroji ir (ar) individualioji dalys (dalis) pradedamos (pradedama) mokėti nuo mėnesio, einančio po to mėnesio, kurį duomenys (visi būtini dokumentai) buvo pateikti, pirmos dienos.
+10. Jeigu senatvės, senatvės pensijos asmeniui su negalia, negalios ar netekto darbingumo pensijos bendrosios ir (ar) individualiosios dalių dydžiai pasikeičia atsižvelgus į naujai pateiktus duomenis (šio įstatymo 40 straipsnio 5 dalis), naujo dydžio senatvės, senatvės pensijos asmeniui su negalia, negalios ar netekto darbingumo pensijos bendroji ir (ar) individualioji dalys (dalis) pradedamos (pradedama) mokėti nuo mėnesio, einančio po to mėnesio, kurį duomenys (visi būtini dokumentai) buvo pateikti, pirmos dienos.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-881](../../pakeitimai/2017/XII-2512.md), 2017-12-12, paskelbta TAR 2017-12-19, i. k. 2017-20433
+[Nr. XIV-2361](../../pakeitimai/2023/XIV-2361.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25612
 
 42 straipsnis. Pensijos skyrimas asmeniui gyvenant užsienio valstybėje ir pensijos mokėjimas pensijos gavėjui persikėlus gyventi į užsienio valstybę
 
@@ -940,7 +997,9 @@ Straipsnio dalies pakeitimai:
 
 58 straipsnis. Šiame įstatyme nenumatytų pensijų, paskirtų pagal anksčiau galiojusius teisės aktus, mokėjimas
 
-1. Šio įstatymo nustatyta tvarka, kol pasibaigs jų mokėjimo terminas arba kol vietoj jų bus paskirtos senatvės, netekto darbingumo pensijos pagal šį įstatymą, toliau mokamos ir indeksuojamos šio įstatymo nustatyta tvarka:
+1. Šio įstatymo nustatyta tvarka, kol pasibaigs jų mokėjimo terminas arba kol vietoj jų asmenims bus paskirtos senatvės pensijos, senatvės pensijos asmeniui su negalia ar negalios pensijos pagal šį įstatymą, toliau mokamos ir indeksuojamos šio įstatymo nustatyta tvarka:
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2361](../../pakeitimai/2023/XIV-2361.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25612
 
 1) maitintojo netekimo pensijos, paskirtos už mirusius iki 1994 m. gruodžio 31 d. asmenis buvusia iki 1994 m. gruodžio 31 d. tvarka (toliau – maitintojo netekimo pensijos);
 
@@ -955,9 +1014,15 @@ Straipsnio dalies pakeitimai:
 
 3. Ištarnauto laiko pensijos toliau mokamos iki šio įstatymo įsigaliojimo dienos galiojusia tvarka. Jei ištarnauto laiko pensijos gavėjas po šio įstatymo įsigaliojimo pripažįstamas nedarbingu ar iš dalies darbingu arba sukanka senatvės pensijos amžių, vietoj ištarnauto laiko pensijos jam gali būti skiriama netekto darbingumo arba senatvės pensija arba ištarnauto laiko pensija perskaičiuojama į senatvės arba netekto darbingumo pensiją pagal iki šio įstatymo įsigaliojimo galiojusį Pensijų įstatymą.
 
+4. Senatvės pensijos amžių sukakusiems asmenims netekto darbingumo (invalidumo) pensijų mokėjimas tęsiamas iki šios pensijos gavėjui nustatomas dalyvumo lygis. Jeigu asmeniui, kuriam yra paskirta senatvės pensija, nustatomas 70 procentų ar didesnis netekto dalyvumo lygis, jam be jo prašymo pradedama mokėti senatvės pensija asmeniui su negalia, apskaičiuota šio įstatymo 34 straipsnio 3 dalyje nustatyta tvarka. Jeigu šiam asmeniui nustatomas 65 procentų ar mažesnis netekto dalyvumo lygis, be jo prašymo pradedama mokėti paskirtoji senatvės pensija.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2361](../../pakeitimai/2023/XIV-2361.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25612
+
 59 straipsnis. Senatvės, netekto darbingumo ir invalidumo pensijų, paskirtų iki šio įstatymo įsigaliojimo, dydžių naujinimas
 
-1. Nesukakusių senatvės pensijos amžiaus asmenų, kurie gauna netekto darbingumo ar invalidumo pensijas, paskirtas iki šio įstatymo įsigaliojimo, ir kuriems pensija nebuvo paskirta pagal šio įstatymo 49 straipsnį, pensijų dydžiai gali būti naujinami, per metus įskaitant tiek apskaitos vienetų, kiek pagal šio įstatymo 13 straipsnį apskaičiuotas dydis viršija dydį 0,78 × K, kur K – asmens draudžiamųjų pajamų koeficientas už laikotarpį po 1994 metų, pagal kurį mokama netekto darbingumo ar invalidumo pensija.
+1. Asmenų, kurie gauna netekto darbingumo ar invalidumo pensijas, paskirtas iki 2017 m. gruodžio 31 d., ir kuriems pensija nebuvo paskirta pagal šio įstatymo 49 straipsnį, pensijų dydžiai gali būti naujinami, per metus įskaitant tiek apskaitos vienetų, kiek pagal šio įstatymo 13 straipsnį apskaičiuotas dydis viršija dydį 0,78 · K, kur K – asmens draudžiamųjų pajamų koeficientas už laikotarpį po 1994 metų, pagal kurį mokama netekto darbingumo ar invalidumo pensija.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2361](../../pakeitimai/2023/XIV-2361.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25612
 
 2. Asmenims, nurodytiems šio straipsnio 1 dalyje, po šio įstatymo įsigaliojimo įgijusiems apskaitos vienetų, nuo kiekvienų kalendorinių metų sausio 1 dienos, pradedant 2019 metais, pensijų dydžiai naujinami, pridedant asmens įgytų apskaitos vienetų skaičiaus (šio straipsnio 1 dalis) ir galiojančios apskaitos vieneto vertės sandaugos dydį. Naujas netekto darbingumo ar invalidumo pensijos dydis, atnaujintas atsižvelgiant į praėjusiais kalendoriniais metais asmens įgytų apskaitos vienetų skaičių, apskaičiuojamas ir naujo dydžio netekto darbingumo ar invalidumo pensija pradedama mokėti ne vėliau kaip atitinkamų kalendorinių metų liepos mėnesį. Kartu su naujo dydžio netekto darbingumo ar invalidumo pensija gavėjui išmokamas nuo kalendorinių metų sausio 1 dienos susidaręs netekto darbingumo ar invalidumo pensijų dydžių skirtumas.
 
@@ -1108,13 +1173,12 @@ Punkto pakeitimai:
 5. Šio įstatymo 3 straipsnio 2 dalyje ir 42 straipsnio 1 dalyje nurodytiems asmenims į stažą įskaitomi tik tie šiame priede išvardyti laikotarpiai, kuriais šie asmenys dirbo Lietuvos įmonėse.
 
 Lietuvos Respublikos
-socialinio draudimo
-pensijų įstatymo
+socialinio draudimo pensijų įstatymo
 3 priedas
 
-NETEKTO DARBINGUMO LYGIO DAUGIKLIŲ DYDŽIAI
+NETEKTO DALYVUMO LYGIO DAUGIKLIŲ DYDŽIAI
 
- Netektas darbingumas, procentais
+ Netekto dalyvumo lygis, procentais
  Daugiklis
 
  45
@@ -1152,6 +1216,10 @@ NETEKTO DARBINGUMO LYGIO DAUGIKLIŲ DYDŽIAI
 
  100
  1,500
+
+_____________________
+Priedo pakeitimai:
+[Nr. XIV-2361](../../pakeitimai/2023/XIV-2361.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25612
 
 Lietuvos Respublikos
 socialinio draudimo
@@ -1374,7 +1442,7 @@ socialinio draudimo
 pensijų įstatymo
 6 priedas
 
-MINIMALUSIS IR BŪTINASIS STAŽAS NETEKTO DARBINGUMO PENSIJAI
+MINIMALUSIS IR BŪTINASIS STAŽAS SOCIALINIO DRAUDIMO NEGALIOS PENSIJAI
 
  Amžius
  Minimalusis stažas
@@ -1559,6 +1627,9 @@ MINIMALUSIS IR BŪTINASIS STAŽAS NETEKTO DARBINGUMO PENSIJAI
  65
  15 metų
  35 metai
+
+Pakeistas priedo pavadinimas:
+[Nr. XIV-2361](../../pakeitimai/2023/XIV-2361.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25612
 
 Lietuvos Respublikos socialinio
 draudimo pensijų įstatymo
@@ -2290,3 +2361,8 @@ Lietuvos Respublikos socialinio draudimo pensijų įstatymo Nr. I-549 2, 8, 17, 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1968](../../pakeitimai/2023/XIV-1968.md), 2023-05-23, paskelbta TAR 2023-05-30, i. k. 2023-10361
 Lietuvos Respublikos socialinio draudimo pensijų įstatymo Nr. I-549 2 ir 8 straipsnių pakeitimo įstatymas
+
+22.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2361](../../pakeitimai/2023/XIV-2361.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25612
+Lietuvos Respublikos socialinio draudimo pensijų įstatymo Nr. I-549 1, 2, 5, 6, 10, 13, 20, 23, 35, 36, 38, 39, 40, 41, 58, 59 straipsnių, III skyriaus ir Įstatymo 3, 6 priedų pakeitimo įstatymas
