@@ -473,7 +473,9 @@ Papildyta straipsnio dalimi:
 
 3. Įmonei įstatymų nustatytais pagrindais ir tvarka gali būti skiriamos lėšos įmonės savininko teises ir pareigas įgyvendinančios institucijos sprendimu. Sprendimą iš įmonės lėšų arba iš įmonei skirtų lėšų sukurto turto verte registruoti įmonės savininko kapitalo ar turtą, kuris pagal įstatymus gali būti tik valstybės nuosavybė, atitinkančio kapitalo dalies padidėjimą priima Vyriausybė arba savivaldybės taryba, vadovaudamasi Vyriausybės nustatyta tvarka.
 
-4. Iš įmonei skirtų lėšų sukurtas turtas laikomas dotacija, kai lėšos skiriamos infrastruktūrai įsigyti ar sukurti, taip pat įmonės valdomos infrastruktūros vertei padidinti, jeigu infrastruktūra, kuri būtų įsigyta, sukurta ar kurios vertė būtų padidinta, priskirtina turtui, kuris pagal įstatymus gali būti tik valstybės nuosavybė.
+4. Iš įmonei skirtų lėšų sukurtas turtas laikomas dotacija, kai lėšos skiriamos infrastruktūrai, informacinėms sistemoms, informacinių technologijų platformoms ir informacinių technologijų priemonėms įsigyti ar sukurti, taip pat įmonės valdomos infrastruktūros, informacinių sistemų, informacinių technologijų platformų ir informacinių technologijų priemonių vertei padidinti, jeigu infrastruktūra, informacinės sistemos, informacinių technologijų platformos ir informacinių technologijų priemonės, kurios būtų įsigytos, sukurtos ar kurių vertė būtų padidinta, priskirtinos turtui, kuris pagal įstatymus gali būti tik valstybės nuosavybė. Šioje dalyje vartojamos sąvokos yra suprantamos taip, kaip jos apibrėžiamos Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatyme.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2439](../../pakeitimai/2023/XIV-2439.md), 2023-12-21, paskelbta TAR 2023-12-29, i. k. 2023-26028
 
 5. Sprendime įmonei perduoti įmonės savininko turtą patikėjimo teise, jeigu perduodamas turtas nėra dotacija, turi būti nurodyta, kurioje nuosavo kapitalo dalyje – įmonės savininko kapitalo ar turtą, kuris pagal įstatymus gali būti tik valstybės nuosavybė, atitinkančio kapitalo – turi būti registruojamas įmonės turto vertės padidėjimas. Įmonei perduodamas patikėjimo teise valdyti turtas laikytinas dotacija, jeigu šis turtas yra trumpalaikis. Sprendime dėl turto perdavimo patikėjimo teise turi būti nurodyta, kad turtas yra dotacija.
 
@@ -586,7 +588,9 @@ Straipsnio dalies pakeitimai:
 
 11. Įmonės pelno dalis, likusi pagal šio straipsnio 9 dalies 1 punktą sumažinus įmonės pelno įmoką, turi būti skiriama Lietuvos Respublikos Seimo sprendimu pripažintiems ypatingos valstybinės svarbos arba Vyriausybės sprendimu pripažintiems valstybei svarbiems ekonominiams projektams, kuriuos ši įmonė įgyvendina arba dalyvauja juos įgyvendinant.
 
-12. Įmonė pelno įmoką į valstybės ar savivaldybės biudžetą turi pervesti ne vėliau kaip per vieną mėnesį nuo sprendimo paskirstyti pelną priėmimo dienos.
+12. Įmonė pelno įmoką į valstybės ar savivaldybės biudžetą turi pervesti ne vėliau kaip per vieną mėnesį nuo sprendimo paskirstyti pelną priėmimo dienos, išskyrus atvejus, kai pelno įmokos suma mažinamos valstybės biudžeto lėšomis finansuotinos įmonės sąnaudos, kurias įmonė patyrė dėl neatlygintino objektų registravimo registrų informacinėse sistemose, dėl jose ir (ar) valstybės informacinėse sistemose tvarkomų duomenų teikimo ir (ar) kitų su duomenų tvarkymu susijusių veiksmų, vadovaudamasi Valstybės informacinių išteklių valdymo įstatymu. Kai valstybės biudžeto lėšomis finansuotinos įmonės sąnaudos mažinamos tik pelno įmokos sumos dalimi, įmonė likusią pelno įmokos sumos dalį į valstybės biudžetą turi pervesti ne vėliau kaip per vieną mėnesį nuo informacinės sistemos valdytojo ir (ar) duomenų valdytojo arba asignavimų valdytojo (jeigu informacinės sistemos valdytojas ir duomenų valdytojas patys nevaldo asignavimų) sprendimo sumažinti mokėtiną pelno įmoką kompensuojamųjų sąnaudų suma priėmimo dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2439](../../pakeitimai/2023/XIV-2439.md), 2023-12-21, paskelbta TAR 2023-12-29, i. k. 2023-26028
 
 Straipsnio pakeitimai:
 [Nr. XI-1752](../../pakeitimai/2011/XI-1752.md), 2011-12-01, Žin., 2011, Nr. 150-7051 (2011-12-08); Žin., 2012, Nr. 20-0 (2012-02-14), i. k. 1111010ISTA0XI-1752
@@ -1122,3 +1126,8 @@ Lietuvos Respublikos valstybės ir savivaldybės įmonių įstatymo Nr. I-722 15
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1632](../../pakeitimai/2022/XIV-1632.md), 2022-12-08, paskelbta TAR 2022-12-21, i. k. 2022-26098
 Lietuvos Respublikos valstybės ir savivaldybės įmonių įstatymo Nr. I-722 10 straipsnio pakeitimo įstatymas
+
+34.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2439](../../pakeitimai/2023/XIV-2439.md), 2023-12-21, paskelbta TAR 2023-12-29, i. k. 2023-26028
+Lietuvos Respublikos valstybės ir savivaldybės įmonių įstatymo Nr. I-722 13 ir 15 straipsnių pakeitimo įstatymas
