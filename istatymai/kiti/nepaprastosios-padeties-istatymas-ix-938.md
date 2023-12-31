@@ -1,10 +1,5 @@
 Įstatymas paskelbtas: Žin. 2002, Nr. 64-2575, i. k. 1021010ISTA00IX-938
 
-TAR pastaba. Įstatymo Nr. XIV-1272 nuostatos pradedamos taikyti, kai naujai išrinktos savivaldybių tarybos susirenka į pirmąjį posėdį.
-Lietuvos Respublikos Seimas, Įstatymas
-[Nr. XIV-1822](../../pakeitimai/2022/XIV-1272.md), 2023-03-23, paskelbta TAR 2023-03-30, i. k. 2023-05724
-Lietuvos Respublikos nepaprastosios padėties įstatymo Nr. IX-938 2, 13, 15, 16, 21, 22, 27 ir 28 straipsnių pakeitimo įstatymo Nr. XIV-1272 4, 6 straipsnių pakeitimo ir 1, 5, 7 straipsnių pripažinimo netekusiais galios įstatymas
-
 LIETUVOS RESPUBLIKOS
 NEPAPRASTOSIOS PADĖTIES
 Į S T A T Y M A S
@@ -257,9 +252,14 @@ NEPAPRASTOSIOS PADĖTIES METU
 
 1. Naudojimosi Konstitucijos 22, 24, 25, 32, 35, 36 straipsniuose nustatytomis teisėmis ir laisvėmis apribojimą bei nepaprastųjų priemonių panaudojimą nustato Seimas arba Respublikos Prezidentas, vadovaudamiesi Konstitucija, šiuo ir kitais įstatymais, atsižvelgdami į grėsmės konstitucinei santvarkai, visuomenės rimčiai laipsnį ir pobūdį, kitų aplinkybių ir sąlygų visumą bei galimybes greičiausiu būdu pašalinti grėsmę, sumažinti ją bei jos sukeltus padarinius.
 
-2. Šio straipsnio 1 dalyje nurodytas naudojimosi teisėmis ir laisvėmis apribojimas ir šio Įstatymo 28 straipsnyje nustatytos nepaprastosios priemonės gali būti naudojamos tik tiek, kiek to reikalauja padėties kritiškumas. Naudojimąsi kitomis žmogaus teisėmis ir laisvėmis apriboti draudžiama.
+2. Institucijos, atsakingos už nepaprastosios padėties valdymą, vadovas, pasikonsultavęs su Lietuvos Respublikos trišale taryba, gali nustatyti streiko ribojimus teritorijoje, kurioje įvesta nepaprastoji padėtis, siekdamas suvaldyti nepaprastąją padėtį, bet ne ilgiau kaip iki nepaprastosios padėties atšaukimo. Lietuvos Respublikos trišalė taryba nuomonę dėl numatomų streiko ribojimų turi pateikti ne vėliau kaip per 48 valandas nuo prašymo dėl nuomonės pateikimo gavimo momento. Sprendimas riboti streiką turi būti peržiūrimas kas 3 mėnesius.
 
-3. Įvesti naudojimosi teisėmis ir laisvėmis apribojimai negali prieštarauti Lietuvos Respublikos įsipareigojimams pagal tarptautinę teisę.
+3. Šio straipsnio 1 ir 2 dalyse nurodytas naudojimosi teisėmis ir laisvėmis apribojimas ir šio Įstatymo 28 straipsnyje nustatytos nepaprastosios priemonės gali būti naudojamos tik tiek, kiek to reikalauja padėties kritiškumas. Naudojimąsi kitomis žmogaus teisėmis ir laisvėmis apriboti draudžiama.
+
+4. Įvesti naudojimosi teisėmis ir laisvėmis apribojimai negali prieštarauti Lietuvos Respublikos įsipareigojimams pagal tarptautinę teisę.
+
+Straipsnio pakeitimai:
+[Nr. XIV-2376](../../pakeitimai/2023/XIV-2376.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25628
 
 19 straipsnis. Žmogaus teisės naudotis privataus gyvenimo neliečiamumu apribojimas
 
@@ -552,3 +552,8 @@ Lietuvos Respublikos nepaprastosios padėties įstatymo Nr. IX-938 2, 13, 15, 16
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1822](../../pakeitimai/2022/XIV-1272.md), 2023-03-23, paskelbta TAR 2023-03-30, i. k. 2023-05724
 Lietuvos Respublikos nepaprastosios padėties įstatymo Nr. IX-938 2, 13, 15, 16, 21, 22, 27 ir 28 straipsnių pakeitimo įstatymo Nr. XIV-1272 4, 6 straipsnių pakeitimo ir 1, 5, 7 straipsnių pripažinimo netekusiais galios įstatymas
+
+21.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2376](../../pakeitimai/2023/XIV-2376.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25628
+Lietuvos Respublikos nepaprastosios padėties įstatymo Nr. IX-938 18 straipsnio pakeitimo įstatymas
