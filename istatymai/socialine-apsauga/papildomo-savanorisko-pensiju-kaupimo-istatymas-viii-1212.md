@@ -1210,7 +1210,9 @@ Straipsnio dalies pakeitimai:
 
 8) atlikti kitus veiksmus arba neatlikti tam tikrų veiksmų, kad būtų pašalinti teisės aktų pažeidimai ar veiklos trūkumai.
 
-4. Priežiūros institucija, nustačiusi arba turėdama pagrindą įtarti teisės aktų pažeidimus, valdymo įmonės veiklos trūkumus, taip pat jei kyla grėsmė valdymo įmonės veiklos stabilumui ir patikimumui arba visuomenės, investuotojų ir (arba) pensijų kaupimo dalyvių interesams, turi teisę prašyti teismo nutartimi laikinai areštuoti asmenų turtą. Priežiūros institucijos prašymus areštuoti turtą nagrinėja Vilniaus apygardos administracinis teismas.
+4. Priežiūros institucija, nustačiusi arba turėdama pagrindą įtarti teisės aktų pažeidimus, valdymo įmonės veiklos trūkumus, taip pat jei kyla grėsmė valdymo įmonės veiklos stabilumui ir patikimumui arba visuomenės, investuotojų ir (arba) pensijų kaupimo dalyvių interesams, turi teisę prašyti teismo nutartimi laikinai areštuoti asmenų turtą. Priežiūros institucijos prašymus areštuoti turtą nagrinėja pirmosios instancijos administracinis teismas.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1601](../../pakeitimai/2022/XIV-1601.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25179
 
 5. Jeigu priežiūros institucija nustato teisės aktų, reglamentuojančių riziką ribojančius reikalavimus, pažeidimus arba jeigu valdymo įmonės veikla kelia grėsmę įmonės veiklos stabilumui ir patikimumui, priežiūros institucija turi teisę valdymo įmonei nustatyti individualius veiklos riziką ribojančių normatyvų dydžius ar papildomus reikalavimus dėl veiklos rizikos ribojimo.
 
@@ -1369,8 +1371,6 @@ Priedo pakeitimai:
 [Nr. XIII-2657](../../pakeitimai/2019/XIII-2657.md), 2019-12-12, paskelbta TAR 2019-12-20, i. k. 2019-20831
 [Nr. XIV-806](../../pakeitimai/2021/XIV-806.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27384
 
-part_e9165a7dfc61446d9ebc8d9d8607637c_end
-
 Pakeitimai:
 
 1.
@@ -1493,3 +1493,8 @@ Lietuvos Respublikos papildomo savanoriško pensijų kaupimo įstatymo Nr. VIII-
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1037](../../pakeitimai/2022/XIV-1037.md), 2022-04-21, paskelbta TAR 2022-04-28, i. k. 2022-08784
 Lietuvos Respublikos papildomo savanoriško pensijų kaupimo įstatymo Nr. VIII-1212 priedo pakeitimo įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1601](../../pakeitimai/2022/XIV-1601.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25179
+Lietuvos Respublikos papildomo savanoriško pensijų kaupimo įstatymo Nr. VIII-1212 58 straipsnio pakeitimo įstatymas
