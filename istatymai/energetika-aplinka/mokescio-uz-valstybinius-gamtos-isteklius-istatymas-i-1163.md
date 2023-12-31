@@ -42,7 +42,9 @@ Straipsnio punkto pakeitimai:
 
 5 straipsnis. Mokesčio mokėtojai
 
-1. Mokesčio už valstybinius gamtos išteklius, išskyrus mokestį už medžiojamųjų gyvūnų išteklius, mokėtojai yra fiziniai ir juridiniai asmenys, išgaunantys šiuo įstatymu apmokestinamus valstybinius gamtos išteklius, kuriems išgauti reikalingas Lietuvos Respublikos aplinkos apsaugos įstatymo, kitų teisės aktų nustatyta tvarka išduotas leidimas.
+1. Mokesčio už valstybinius gamtos išteklius, išskyrus mokestį už medžiojamųjų gyvūnų išteklius, mokėtojai yra fiziniai ir juridiniai asmenys, išgaunantys šiuo įstatymu apmokestinamus valstybinius gamtos išteklius, kuriems išgauti reikalingas Lietuvos Respublikos aplinkos apsaugos įstatymo, kitų teisės aktų nustatyta tvarka išduotas leidimas, arba privalantys būti įregistruoti paviršinį vandenį naudojančių asmenų registracijos sąraše Lietuvos Respublikos vandens įstatymo nustatyta tvarka ir išgaunantys 100 m3 ar daugiau vandens per parą iš vieno paviršinio vandens telkinio ar praleidžiantys tokį kiekį paviršinio vandens per hidrotechninius statinius ir naudojantys jį hidroenergijai išgauti hidroelektrinėse.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1281](../../pakeitimai/2022/XIV-1281.md), 2022-06-30, paskelbta TAR 2022-07-07, i. k. 2022-14925
 
 2. Mokesčio už medžiojamųjų gyvūnų išteklius mokėtojai yra fiziniai ir juridiniai asmenys, turintys leidimą naudoti medžiojamųjų gyvūnų išteklius medžioklės plotų vienete pagal Lietuvos Respublikos medžioklės įstatymą, išskyrus biologinio profilio mokslo ir mokymo įstaigas, vykdančias laukinės gyvūnijos, jos gyvenamosios aplinkos ir medžioklės mokslinius tyrimus.
 
