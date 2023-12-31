@@ -769,7 +769,9 @@ Straipsnio punkto pakeitimai:
 
 2) duoti privalomus nurodymus tinklo paslaugų teikėjui skubiai panaikinti galimybę pasiekti informaciją, kuri naudojama siekiant nelegaliai siūlyti įsigyti arba pasirašyti finansinių priemonių, teikti draudimo ir (arba) finansines paslaugas.
 
-8. Lietuvos bankas, siekdamas atlikti šio straipsnio 7 dalyje nurodytus veiksmus, privalo pateikti prašymą išduoti leidimą atlikti veiksmus Vilniaus apygardos administraciniam teismui. Prašyme turi būti nurodytas įtariamą pažeidimą padariusio asmens vardas ir pavardė arba pavadinimas (jeigu jie žinomi), įtariamų finansų rinką reglamentuojančių teisės aktų pažeidimų pobūdis ir numatomi veiksmai. Prašymas turi būti išnagrinėtas ir nutartis priimta ne vėliau kaip per 3 darbo dienas nuo prašymo pateikimo momento. Lietuvos bankas, nesutinkantis su Vilniaus apygardos administracinio teismo nutartimi atmesti prašymą, turi teisę per 7 dienas apskųsti šią nutartį Lietuvos vyriausiajam administraciniam teismui. Lietuvos vyriausiasis administracinis teismas turi išnagrinėti skundą dėl Vilniaus apygardos administracinio teismo nutarties ne vėliau kaip per 7 dienas. Lietuvos banko atstovai turi teisę dalyvauti nagrinėjant skundą. Teismai, nagrinėdami prašymus ir skundus dėl teismo leidimo išdavimo, privalo užtikrinti pateiktos informacijos ir planuojamų veiksmų slaptumą.
+8. Lietuvos bankas, siekdamas atlikti šio straipsnio 7 dalyje nurodytus veiksmus, privalo pirmosios instancijos administraciniam teismui pateikti prašymą išduoti leidimą atlikti veiksmus. Prašyme turi būti nurodyta įtariamą pažeidimą padariusio asmens vardas ir pavardė arba pavadinimas (jeigu jie žinomi), įtariamų finansų rinką reglamentuojančių teisės aktų pažeidimų pobūdis ir numatomi veiksmai. Prašymas turi būti išnagrinėtas ir nutartis priimta ne vėliau kaip per 3 darbo dienas nuo prašymo pateikimo momento. Lietuvos bankas, nesutinkantis su pirmosios instancijos administracinio teismo nutartimi atmesti prašymą, turi teisę per 7 dienas apskųsti šią nutartį Lietuvos vyriausiajam administraciniam teismui. Lietuvos vyriausiasis administracinis teismas turi išnagrinėti skundą dėl pirmosios instancijos administracinio teismo nutarties ne vėliau kaip per 7 dienas. Lietuvos banko atstovai turi teisę dalyvauti nagrinėjant skundą. Teismai, nagrinėdami prašymus ir skundus dėl teismo leidimo išdavimo, privalo užtikrinti pateiktos informacijos ir planuojamų veiksmų slaptumą.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1597](../../pakeitimai/2022/XIV-1597.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25171
 
 9. Lietuvos bankas informaciją apie asmenis, kurie Lietuvos Respublikoje nelegaliai siūlo įsigyti arba pasirašyti finansinių priemonių, siūlo ir (arba) teikia draudimo arba finansines paslaugas, skelbia viešai ir praneša, kad minėtų asmenų veikla yra vykdoma nelegaliai.
 
@@ -845,7 +847,9 @@ Straipsnio pakeitimai:
 
 7. Veiksmai, nurodyti šio straipsnio 5 dalies 4, 5, 7 ir 9 punktuose ir 6 dalyje, gali būti atliekami tik turint teismo leidimą.
 
-8. Jeigu Lietuvos bankas priima sprendimą dėl veiksmų, kuriems atlikti reikalingas teismo leidimas, prašymas leisti atlikti šiuos veiksmus pateikiamas Vilniaus apygardos administraciniam teismui. Prašyme turi būti nurodytas juridinio asmens pavadinimas, įtariamų finansų rinką reglamentuojančių teisės aktų pažeidimų pobūdis ir numatomi patikrinimo veiksmai. Prie prašymo turi būti pridėti įrodymai, kuriais patvirtinami įtariami pažeidimai, finansų rinkos dalyvių veiklos trūkumai arba grėsmė finansų sistemos stabilumui ar kitiems viešiesiems interesams. Prašymą išduoti teismo leidimą rašytinio proceso tvarka nagrinėja Vilniaus apygardos administracinis teismas. Prašymas turi būti išnagrinėtas ir nutartis priimta ne vėliau kaip per 72 valandas nuo prašymo pateikimo momento. Lietuvos bankas, nesutinkantis su Vilniaus apygardos administracinio teismo teisėjo sprendimu atmesti prašymą, turi teisę per 7 dienas apskųsti teismo nutartį Lietuvos vyriausiajam administraciniam teismui. Lietuvos vyriausiasis administracinis teismas turi išnagrinėti skundą dėl Vilniaus apygardos administracinio teismo teisėjo nutarties ne vėliau kaip per 7 dienas. Lietuvos banko atstovai turi teisę dalyvauti nagrinėjant skundą, kai skundas nagrinėjamas žodinio proceso tvarka. Teismai, nagrinėdami prašymus ir skundus dėl teismo leidimo išdavimo, privalo užtikrinti pateiktos informacijos ir planuojamų veiksmų slaptumą.
+8. Jeigu Lietuvos bankas priima sprendimą dėl veiksmų, kuriems atlikti reikalingas teismo leidimas, prašymas leisti atlikti šiuos veiksmus pateikiamas pirmosios instancijos administraciniam teismui. Prašyme turi būti nurodyta juridinio asmens pavadinimas, įtariamų finansų rinką reglamentuojančių teisės aktų pažeidimų pobūdis ir numatomi patikrinimo veiksmai. Prie prašymo turi būti pridėti įrodymai, kuriais patvirtinami įtariami pažeidimai, finansų rinkos dalyvių veiklos trūkumai arba grėsmė finansų sistemos stabilumui ar kitiems viešiesiems interesams. Prašymą išduoti teismo leidimą rašytinio proceso tvarka nagrinėja pirmosios instancijos administracinis teismas. Prašymas turi būti išnagrinėtas ir nutartis priimta ne vėliau kaip per 72 valandas nuo prašymo pateikimo momento. Lietuvos bankas, nesutinkantis su pirmosios instancijos administracinio teismo teisėjo sprendimu atmesti prašymą, turi teisę per 7 dienas apskųsti teismo nutartį Lietuvos vyriausiajam administraciniam teismui. Lietuvos vyriausiasis administracinis teismas turi išnagrinėti skundą dėl pirmosios instancijos administracinio teismo teisėjo nutarties ne vėliau kaip per 7 dienas. Lietuvos banko atstovai turi teisę dalyvauti nagrinėjant skundą, kai skundas nagrinėjamas žodinio proceso tvarka. Teismai, nagrinėdami prašymus ir skundus dėl teismo leidimo išdavimo, privalo užtikrinti pateiktos informacijos ir planuojamų veiksmų slaptumą.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-1597](../../pakeitimai/2022/XIV-1597.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25171
 
 9. Lietuvos banko tarnautojų reikalavimai atliekant šio straipsnio 5 dalyje, išskyrus 5 dalies 2 punktą, nurodytus veiksmus yra privalomi. Už šių reikalavimų nevykdymą taikomos finansų rinką reglamentuojančiuose įstatymuose nustatytos poveikio priemonės.
 
@@ -1678,7 +1682,7 @@ Priedo pakeitimai:
 Pakeistas priedo pavadinimas:
 [Nr. XII-2058](../../pakeitimai/2015/XII-2058.md), 2015-11-24, paskelbta TAR 2015-12-02, i. k. 2015-19169
 
-part_db9506ffb4944e529e06793c55835cdd_end
+part_68defafc5aed4dba84a3cc907d88df65_end
 
 Lietuvos Respublikos
 Lietuvos banko įstatymo
@@ -2161,3 +2165,8 @@ Lietuvos Respublikos Lietuvos banko įstatymo Nr. I-678 11, 42, 43, 43-1, 43-2, 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1461](../../pakeitimai/2022/XIV-1338.md), 2022-10-27, paskelbta TAR 2022-11-07, i. k. 2022-22572
 Lietuvos Respublikos Lietuvos banko įstatymo Nr. I-678 11, 42, 43, 43-1, 43-2, 43-3, 43-7 straipsnių ir 1, 3 priedų pakeitimo įstatymo Nr. XIV-822 2 straipsnio pakeitimo įstatymas
+
+35.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-1597](../../pakeitimai/2022/XIV-1597.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25171
+Lietuvos Respublikos Lietuvos banko įstatymo Nr. I-678 42 ir 42-1 straipsnių pakeitimo įstatymas
