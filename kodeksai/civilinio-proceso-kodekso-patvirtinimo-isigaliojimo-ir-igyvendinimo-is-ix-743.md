@@ -4364,10 +4364,11 @@ Straipsnio pakeitimai:
 
 304 straipsnis. Apeliacinės instancijos teismo sudėtis
 
-1. Kai apeliaciniu skundu ginčijama suma yra ne didesnė negu du tūkstančiai eurų, taip pat ypatingosios teisenos bylose apeliacine tvarka bylą nagrinėja vienas teisėjas, tačiau apeliacinės instancijos teismo pirmininkas arba Civilinių bylų skyriaus pirmininkas, atsižvelgdamas į bylos sudėtingumą, turi teisę bylai nagrinėti sudaryti trijų teisėjų kolegiją. Nutartimi perduoti bylą nagrinėti trijų teisėjų kolegijai turi teisę ir bylą apeliacine tvarka nagrinėjantis teisėjas. Kitais atvejais apeliacine tvarka bylą nagrinėja trijų teisėjų kolegija.
+1. Kai apeliaciniu skundu ginčijama suma yra ne didesnė negu penki tūkstančiai eurų, taip pat ypatingosios teisenos bylose apeliacine tvarka bylą nagrinėja vienas teisėjas, tačiau apeliacinės instancijos teismo pirmininkas arba Civilinių bylų skyriaus pirmininkas, atsižvelgdamas į bylos sudėtingumą, turi teisę bylai nagrinėti sudaryti trijų teisėjų kolegiją. Nutartimi perduoti bylą nagrinėti trijų teisėjų kolegijai turi teisę ir bylą apeliacine tvarka nagrinėjantis teisėjas. Kitais atvejais apeliacine tvarka bylą nagrinėja trijų teisėjų kolegija.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1241](../pakeitimai/2014/XII-771--2015-01-01.md), 2014-10-16, paskelbta TAR 2014-10-28, i. k. 2014-15011
 [Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
+[Nr. XIV-2138](../pakeitimai/2023/XIV-2138.md), 2023-06-29, paskelbta TAR 2023-07-11, i. k. 2023-14332
 
 2. Bylą nagrinėjančio teismo siūlymu apeliacinės instancijos teismo pirmininkas bylai nagrinėti apeliacine tvarka gali sudaryti mišrią Civilinių bylų skyriaus ir Baudžiamųjų bylų skyriaus trijų teisėjų kolegiją. Teisėjų kolegija sudaroma ir bylas ji nagrinėja pagal šiame Kodekse nustatytas apeliacinės instancijos teismo kolegijų sudarymo ir bylų nagrinėjimo apeliacine tvarka taisykles.
 
@@ -6197,17 +6198,14 @@ nagrinėjimo ypatumai
 
 441 straipsnis. Proceso ypatumai
 
-1. Bylos dėl pinigų sumų, neviršijančių dviejų tūkstančių eurų, priteisimo nagrinėjamos pagal bendrąsias ginčo teisenos taisykles, išskyrus šiame straipsnyje numatytas išimtis.
-Straipsnio dalies pakeitimai:
-[Nr. XII-1241](../pakeitimai/2014/XII-771--2015-01-01.md), 2014-10-16, paskelbta TAR 2014-10-28, i. k. 2014-15011
-[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
+1. Bylos dėl pinigų sumų, neviršijančių penkių tūkstančių eurų, priteisimo nagrinėjamos pagal bendrąsias ginčo teisenos taisykles, išskyrus šiame straipsnyje numatytas išimtis.
 
-2. Jeigu ieškinio suma neviršija šio straipsnio 1 dalyje nustatytos sumos, bylą nagrinėjantis teismas turi teisę pats nuspręsti, kokia forma ir tvarka nagrinėti bylą. Byla nagrinėjama žodinio proceso tvarka, jeigu dėl to yra bent vienos šalies prašymas.
+2. Jeigu ieškinio suma neviršija šio straipsnio 1 dalyje nustatytos sumos, bylą nagrinėjantis teismas turi teisę pats nuspręsti, kokiu būdu nagrinėti bylą. Byla nagrinėjama rašytinio proceso tvarka, išskyrus atvejus, kai bylą žodinio proceso tvarka prašo nagrinėti bent viena šalis arba teismas pripažįsta, kad būtinas žodinis bylos nagrinėjimas.
 
 3. Šio straipsnio 1 dalyje nurodytose bylose teismas priima sprendimą, kuriame turi būti įžanginė ir rezoliucinė dalys, taip pat trumpai išdėstyti motyvai.
 
 Straipsnio pakeitimai:
-[Nr. XI-1480](../pakeitimai/2011/XI-1480.md), 2011-06-21, Žin., 2011, Nr. 85-4126 (2011-07-13)
+[Nr. XIV-2138](../pakeitimai/2023/XIV-2138.md), 2023-06-29, paskelbta TAR 2023-07-11, i. k. 2023-14332
 
 XXIV1 skyrius
 grupės ieškinio Bylų nagrinėjimo ypatumai
@@ -11785,3 +11783,8 @@ Lietuvos Respublikos civilinio proceso kodekso 62-1, 111, 134, 154, 175-2, 186, 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1748](../pakeitimai/2022/XIV-1202.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27568
 Lietuvos Respublikos civilinio proceso kodekso 142, 296, 297 straipsnių pakeitimo ir Kodekso papildymo 95-1 straipsniu įstatymas
+
+61.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2138](../pakeitimai/2023/XIV-2138.md), 2023-06-29, paskelbta TAR 2023-07-11, i. k. 2023-14332
+Lietuvos Respublikos civilinio proceso kodekso 62-1, 304, 441 straipsnių pakeitimo ir Kodekso papildymo 62-2, 62-3 straipsniais įstatymas
