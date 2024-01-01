@@ -844,7 +844,9 @@ Straipsnio pakeitimai:
 
 1) inicijuoja savivaldybės gyventojų poreikius atitinkančio profesinio mokymo teikėjų tinklo kūrimą;
 
-2) steigia, reorganizuoja, atlieka struktūrinius pertvarkymus, likviduoja ir pertvarko profesinio mokymo įstaigas, kuriose teisės aktų nustatyta tvarka įgyvendina savivaldybės kaip savininkės ar dalininkės teises ir pareigas, Švietimo įstatymo nustatyta tvarka.
+2) steigia, reorganizuoja, atlieka struktūrinius pertvarkymus, likviduoja ir pertvarko profesinio mokymo įstaigas, kuriose teisės aktų nustatyta tvarka įgyvendina savivaldybės kaip savininkės ar dalininkės teises ir pareigas.
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2181](../../pakeitimai/2023/XIV-1732--2024-01-01.md), 2023-09-26, paskelbta TAR 2023-10-03, i. k. 2023-19450
 
 2. Savivaldybės vykdomoji institucija:
 
