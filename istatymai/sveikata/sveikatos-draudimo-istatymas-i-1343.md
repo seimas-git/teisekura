@@ -1395,9 +1395,10 @@ Papildomojo (savanoriškojo) sveikatos draudimo institucijos yra draudimo įmon�
 
 43 straipsnis. Papildomojo (savanoriškojo) sveikatos draudimo draudiminiai įvykiai
 
-1. Papildomojo (savanoriškojo) sveikatos draudimo draudiminiai įvykiai yra apdraustojo kreipimasis į sveikatos priežiūros įstaigą dėl papildomojo (savanoriškojo) sveikatos draudimo sutartyse numatytų ir asmens sveikatos priežiūros specialisto, kuriam teisės aktais, reguliuojančiais jo profesines teises, suteikta teisė nustatyti sveikatos būklę ir diagnozuoti ligas bei sveikatos sutrikimus, diagnozuotų sveikatos sutrikimų ir (ar) sveikatos būklių, sudarančių pagrindą teikti apdraustiesiems šiose sutartyse numatytų rūšių ir masto asmens sveikatos priežiūros paslaugas bei patarnavimus. Šių paslaugų ir patarnavimų išlaidas papildomojo (savanoriškojo) sveikatos draudimo sutartyse nustatytomis sąlygomis apmoka draudikas.
+1. Papildomojo (savanoriškojo) sveikatos draudimo draudiminiai įvykiai yra asmens sveikatos priežiūros specialisto, kuriam teisės aktais, reguliuojančiais jo profesines teises, suteikta teisė nustatyti sveikatos būklę ir diagnozuoti ligas bei sveikatos sutrikimus, diagnozuotos papildomojo (savanoriškojo) sveikatos draudimo sutartyse numatytos ligos, sveikatos sutrikimai ar sveikatos būklės, kurie yra pagrindas teikti apdraustiesiems šiose sutartyse numatytų rūšių ir masto asmens sveikatos priežiūros paslaugas bei patarnavimus. Šių paslaugų ir patarnavimų išlaidas papildomojo (savanoriškojo) sveikatos draudimo sutartyse nustatytomis sąlygomis apmoka draudikas.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1942](../../pakeitimai/2023/XIV-1942.md), 2023-05-11, paskelbta TAR 2023-05-23, i. k. 2023-09693
+[Nr. XIV-2194](../../pakeitimai/2023/XIV-2194.md), 2023-10-10, paskelbta TAR 2023-10-25, i. k. 2023-20774
 
 2. Papildomojo (savanoriškojo) sveikatos draudimo lėšomis apmokamos sveikatos priežiūros paslaugų išlaidos, taip pat išlaidos kompensuojamiesiems vaistams, kurių neapmoka Privalomojo sveikatos draudimo fondo biudžetas, valstybės ar savivaldybių biudžetai. Papildomojo (savanoriškojo) sveikatos draudimo lėšomis gali būti apmokama ir ta sveikatos priežiūros paslaugų ar išlaidų kompensuojamiesiems vaistams dalis, kuri neapmokama Privalomojo sveikatos draudimo fondo biudžeto, valstybės ar savivaldybių biudžetų lėšomis.
 
