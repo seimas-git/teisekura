@@ -47,6 +47,10 @@ Straipsnio pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1113](../../pakeitimai/2022/XIV-1113.md), 2022-05-19, paskelbta TAR 2022-06-01, i. k. 2022-11874
 
+41. Ilgalaikis paciento sveikatos būklės stebėjimas – reguliarus paciento, kuriam diagnozuota sveikatos apsaugos ministro patvirtintame sąraše nurodyta lėtinė liga ir kuriam dėl tos lėtinės ligos ar jos paūmėjimo baigtos teikti stacionarinės aktyviojo gydymo asmens sveikatos priežiūros paslaugos arba specializuotos ambulatorinės asmens sveikatos priežiūros paslaugos, sveikatos būklės stebėjimas, kurį sveikatos apsaugos ministro nustatytu periodiškumu ir tvarka vykdo gydytojas specialistas, pagal poreikį skirdamas pacientui tyrimus ir (ar) gydymą ir teikdamas rekomendacijas šeimos medicinos paslaugas teikiančiam gydytojui dėl paciento sveikatos priežiūros.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2191](../../pakeitimai/2023/XIV-2191.md), 2023-10-10, paskelbta TAR 2023-10-25, i. k. 2023-20771
+
 5. Lietuvos nacionalinė sveikatos sistema – valstybės sveikatos reikalų, institucijų, sveikatinimo veiklos ir jos išteklių tvarkymo sistema.
 
 6. Medicinos priemonės techninės būklės tikrinimas – medicinos priemonių naudojimą reglamentuojančių teisės aktų ir medicinos priemonės gamintojo nustatyta tvarka ir terminais atliekama privaloma medicinos priemonės apžiūra, taip pat visų medicinos priemonės parametrų patikrinimas ir jos saugos bandymai.
@@ -1078,13 +1082,25 @@ Straipsnio dalies pakeitimai:
 
 2. Valstybės laiduojamų (nemokamų) asmens sveikatos priežiūros paslaugų teikimo LNSS įstaigose esminės sąlygos yra:
 
-1) paciento kreipimasis dėl nemokamų paslaugų gavimo į pirminės sveikatos priežiūros gydytojus, kurių specialybių sąrašą nustato Sveikatos apsaugos ministerija;
+1) paciento kreipimasis dėl valstybės laiduojamų (nemokamų) asmens sveikatos priežiūros paslaugų gavimo į LNSS įstaigos pirminės sveikatos priežiūros specialistus, kurių specialybių ir asmens sveikatos priežiūros paslaugų, dėl kurių į juos gali būti kreipiamasi, sąrašą nustato sveikatos apsaugos ministras;
 
-2) paciento kreipimasis dėl nemokamų asmens sveikatos priežiūros paslaugų gavimo į antrinės ar tretinės sveikatos priežiūros įstaigas. Šiais atvejais pacientas privalo pateikti 1 punkte nurodytų gydytojų siuntimą.
+2) paciento kreipimasis dėl šios dalies 1 punkte nenurodytų valstybės laiduojamų (nemokamų) asmens sveikatos priežiūros paslaugų gavimo į LNSS įstaigas. Šiais atvejais pacientas privalo pateikti šios dalies 1 punkte nurodytų sveikatos priežiūros specialistų siuntimą arba LNSS įstaigų gydytojų, suteikusių šios dalies 1 punkte nenurodytas valstybės laiduojamas (nemokamas) paslaugas, siuntimą paslaugų tęstinumui užtikrinti.
 
-3. Pacientas turi teisę pasirinkti Sveikatos apsaugos ministerijos ir Privalomojo sveikatos draudimo tarybos nustatyta tvarka LNSS pirminės sveikatos priežiūros įstaigą ir gydytoją, taip pat pagal šio straipsnio nustatytas sąlygas antrinės ar tretinės sveikatos priežiūros įstaigą ir gydytoją, kad suteiktų nemokamas asmens sveikatos priežiūros paslaugas.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2191](../../pakeitimai/2023/XIV-2191.md), 2023-10-10, paskelbta TAR 2023-10-25, i. k. 2023-20771
 
-4. Šio straipsnio 2 dalyje išdėstytos sąlygos netaikomos pacientams, kurie kreipėsi į LNSS įstaigą dėl būtinosios medicinos pagalbos suteikimo.
+3. Pacientas turi teisę sveikatos apsaugos ministro nustatyta tvarka pasirinkti LNSS pirminės sveikatos priežiūros įstaigą ir pirminės sveikatos priežiūros specialistus, taip pat pagal šiame straipsnyje nustatytas sąlygas antrinės ar tretinės sveikatos priežiūros įstaigą ir asmens sveikatos priežiūros specialistus, kad jam būtų teikiamos nemokamos asmens sveikatos priežiūros paslaugos.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2191](../../pakeitimai/2023/XIV-2191.md), 2023-10-10, paskelbta TAR 2023-10-25, i. k. 2023-20771
+
+4. Šio straipsnio 2 dalyje išdėstytos sąlygos netaikomos pacientams, kurie kreipėsi į LNSS įstaigą dėl:
+
+1) būtinosios medicinos pagalbos suteikimo;
+
+2) ambulatorinių antrinės ar tretinės asmens sveikatos priežiūros paslaugų teikimo sveikatos apsaugos ministro numatytais atvejais ilgalaikio paciento sveikatos būklės stebėjimo laikotarpiu arba kai šios paslaugos teikiamos pagal ligų ir sveikatos sutrikimų ankstyvosios diagnostikos programose nustatytas sąlygas, arba kitais sveikatos apsaugos ministro numatytais atvejais, atsižvelgiant į ligos ar sveikatos sutrikimo pobūdį (įskaitant užkrečiamumą).
+
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2191](../../pakeitimai/2023/XIV-2191.md), 2023-10-10, paskelbta TAR 2023-10-25, i. k. 2023-20771
 
 5.Valstybės laiduojama (nemokama) asmens sveikatos priežiūra LNSS įstaigose teikiama nemokamai, už šios priežiūros paslaugas iš paciento negali būti reikalaujama papildomo mokesčio. Jei pacientai, turintys teisę į nemokamas asmens sveikatos priežiūros paslaugas, savo iniciatyva pasirenka brangiau kainuojančias paslaugas, medžiagas, procedūras, tai šių paslaugų, medžiagų, procedūrų faktinių kainų ir nemokamų paslaugų, medžiagų, procedūrų bazinių kainų skirtumą jie apmoka patys Sveikatos apsaugos ministerijos nustatyta tvarka. Jei pacientai, turintys teisę į nemokamas asmens sveikatos priežiūros paslaugas, savo iniciatyva pasirenka papildomas paslaugas ar procedūras, šių paslaugų ar procedūrų kainą jie apmoka patys.
 
