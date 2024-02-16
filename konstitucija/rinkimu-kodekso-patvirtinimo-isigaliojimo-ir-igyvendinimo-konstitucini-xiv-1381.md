@@ -557,11 +557,13 @@ Straipsnio punkto pakeitimai:
 
 2) pagal kompetenciją nagrinėja asmenų pranešimus, skundus ir prašymus dėl politinių organizacijų ir rinkimų politinių kampanijų finansavimo, politinės reklamos, rinkėjų papirkimo ir dėl kitų pažeidimų, susijusių su rinkimais, bei nustato šių pranešimų, skundų ir prašymų priėmimo ir nagrinėjimo tvarką;
 
-3) sprendimą apie nustatytą rinkėjų papirkimo faktą paskelbia savo interneto svetainėje šio kodekso 101 straipsnyje nustatyta tvarka;
+3) pagal kompetenciją priima sprendimus dėl manipuliavimo internetinių socialinių tinklų paslaugų platformos paskyromis priemonių naudojimo vykdant rinkimų politinę kampaniją – remdamasi Lietuvos radijo ir televizijos komisijos ar (ir) žurnalistų etikos inspektoriaus sprendimais ar vertinimais dėl šių priemonių naudojimo;
 
-4) nagrinėja skundus ir priima sprendimus dėl apygardų rinkimų komisijų sprendimų, prireikus – ir dėl apylinkių rinkimų komisijų sprendimų, panaikina šio kodekso, kitų įstatymų ar kitų teisės aktų reikalavimų neatitinkančius rinkimų komisijų sprendimus;
+4) sprendimą apie nustatytą rinkėjų papirkimo faktą paskelbia savo interneto svetainėje šio kodekso 101 straipsnyje nustatyta tvarka;
 
-5) šio kodekso, kitų įstatymų ar kitų teisės aktų nustatytais atvejais priima sprendimus ir taiko atsakomybę už šio kodekso, kitų įstatymų ar kitų teisės aktų pažeidimus.
+5) nagrinėja skundus ir priima sprendimus dėl apygardų rinkimų komisijų sprendimų, prireikus – ir dėl apylinkių rinkimų komisijų sprendimų, panaikina šio kodekso, kitų įstatymų ar kitų teisės aktų reikalavimų neatitinkančius rinkimų komisijų sprendimus;
+
+6) šio kodekso, kitų įstatymų ar kitų teisės aktų nustatytais atvejais priima sprendimus ir taiko atsakomybę už šio kodekso, kitų įstatymų ar kitų teisės aktų pažeidimus.
 
 5. Įgyvendindama šio kodekso 31 straipsnio 5 punkte nustatytą uždavinį, Vyriausioji rinkimų komisija:
 
@@ -1894,7 +1896,7 @@ RINKIMŲ AGITACIJA
 
 1. Rinkimų agitacija – politinei reklamai skleisti skirta veikla.
 
-2. Rinkimų agitacija vykdoma laikantis Konstitucijos, šio kodekso ir kitų įstatymų, moralės, teisingumo, visuomenės darnos, sąžiningų ir garbingų rinkimų principų. Draudžiama vykdyti rinkimų agitaciją, neatitinkančią šioje dalyje nurodytų reikalavimų.
+2. Rinkimų agitacija vykdoma laikantis Konstitucijos, šio kodekso ir kitų įstatymų, moralės, teisingumo, visuomenės darnos, sąžiningų ir garbingų rinkimų principų. Draudžiama vykdyti rinkimų agitaciją, neatitinkančią šioje dalyje nurodytų reikalavimų, naudoti manipuliavimo internetinių socialinių tinklų paslaugų platformos paskyromis priemones.
 
 3. Vyriausioji rinkimų komisija teikia rekomendacijas dėl šio kodekso reikalavimus atitinkančios rinkimų agitacijos vykdymo ir politinės reklamos skleidimo, sprendžia visus ginčus dėl rinkimų agitacijos, taip pat sprendžia, ar paskelbta informacija yra politinė reklama, ar vykstant rinkimų agitacijai visuomenės informavimo priemonėmis paskelbta informacija yra kompromituojanti.
 
@@ -2414,7 +2416,7 @@ RINKIMŲ POLITINĖS KAMPANIJOS FINANSAVIMO KONTROLĖ
 
 5. Apibendrintus rinkimų politinių kampanijų finansavimo ir politinės reklamos stebėsenos duomenis Vyriausioji rinkimų komisija nuolat skelbia savo interneto svetainėje. Kontrolę vykdančioms institucijoms pagal kompetenciją turi būti teikiami detalūs stebėsenos duomenys, rinkimų politinės kampanijos dalyviui – tik jo rinkimų politinės kampanijos stebėsenos duomenys.
 
-6. Vyriausioji rinkimų komisija turi teisę kreiptis į Lietuvos radijo ir televizijos komisiją, Visuomenės informavimo etikos komisiją, žurnalistų etikos inspektorių dėl paskleistos informacijos turinio vertinimo politinės reklamos aspektu.
+6. Vyriausioji rinkimų komisija turi teisę kreiptis į Lietuvos radijo ir televizijos komisiją, Visuomenės informavimo etikos komisiją, žurnalistų etikos inspektorių dėl paskleistos informacijos turinio vertinimo politinės reklamos aspektu. Vyriausioji rinkimų komisija taip pat turi teisę kreiptis į Lietuvos radijo ir televizijos komisiją ir žurnalistų etikos inspektorių dėl vertinimo, ar vykdant rinkimų politinę kampaniją buvo panaudotos manipuliavimo internetinių socialinių tinklų paslaugų platformos paskyromis priemonės.
 
 7. Vyriausioji rinkimų komisija, nustačiusi, kad rinkimų politinės kampanijos dalyvis viršijo nustatytą rinkimų politinės kampanijos išlaidų dydį, savo sprendimu įpareigoja rinkimų politinės kampanijos dalyvį neprisiimti naujų turtinių prievolių dėl išlaidų rinkimų politinei kampanijai, išskyrus sutartį su audito įmone arba auditoriumi, jeigu savarankiškam rinkimų politinės kampanijos dalyviui atsiranda šio kodekso 123 straipsnio 1 dalyje nustatyta prievolė.
 
