@@ -36,7 +36,9 @@ Straipsnio pakeitimai:
 
 3. Šio įstatymo priede ir Lietuvos Respublikos valstybės tarnybos įstatymo 2 priedo 1 punkte nurodytų pareigybių pareiginė alga (atlyginimas) perskaičiuojama taikant šio straipsnio 2 dalyje sutartą indeksavimo dydį.
 
-4. Nacionalinėje kolektyvinėje sutartyje sutartas asignavimų darbo užmokesčiui indeksavimo dydis nurodomas Lietuvos Respublikos atitinkamų metų valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatyme.
+4. Nacionalinėje kolektyvinėje sutartyje sutartas asignavimų darbo užmokesčiui indeksavimo dydis nurodomas Lietuvos Respublikos tam tikrų metų biudžeto patvirtinimo įstatyme.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2410](../../pakeitimai/2023/XIV-2410.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25928
 
 5. Asignavimai darbo užmokesčiui įstaigoms neperskaičiuojami, jeigu dėl krizių ar kitų ypatingų aplinkybių atvejais iš esmės pablogėja valstybės ekonominė ir finansinė būklė.
 
@@ -50,7 +52,9 @@ Straipsnio pakeitimai:
 
 4. Lietuvos Respublikos Vyriausybė, kitos institucijos ar įstaigos iki 2023 m. gruodžio 31 d. priima šio įstatymo įgyvendinamuosius teisės aktus.
 
-5. Taikant nacionalinėje kolektyvinėje sutartyje sutartą indeksavimo dydį asignavimai darbo užmokesčiui įstaigoms pirmą kartą perskaičiuojami 2025 metais rengiant Lietuvos Respublikos 2026 metų valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatymo projektą.
+5. Taikant nacionalinėje kolektyvinėje sutartyje sutartą indeksavimo dydį asignavimai darbo užmokesčiui įstaigoms pirmą kartą perskaičiuojami 2025 metais rengiant Lietuvos Respublikos 2026 metų biudžeto patvirtinimo įstatymo projektą.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2410](../../pakeitimai/2023/XIV-2410.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25928
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
