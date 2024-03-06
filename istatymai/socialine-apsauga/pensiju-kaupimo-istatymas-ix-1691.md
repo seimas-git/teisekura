@@ -83,6 +83,10 @@ Straipsnio dalies pakeitimai:
 3) teismo sprendimu pensijų kaupimo sutartis pripažįstama negaliojančia;
 
 4) Europos Sąjungos institucijų darbuotojų ir Europos Parlamento narių pensinių teisių išsaugojimo ir perkėlimo įstatymo nustatyta tvarka dalyvio vardu sukauptos piniginės lėšos pervedamos į Europos Sąjungos institucijų pensijų sistemą.
+TAR pastaba. Pripažinti, Lietuvos Respublikos pensijų kaupimo įstatymo (2018 m. birželio 28 d. redakcija; TAR, 2018-07-05, Nr. 11459) 4 straipsnio 8 dalis tiek, kiek joje nenustatyta, kad pensijų kaupimas baigiasi, kai jis nutraukiamas pensijų fondo dalyvio iniciatyva dėl svarbių priežasčių, prieštarauja Lietuvos Respublikos Konstitucijos 23 straipsniui, konstituciniam teisinės valstybės principui.
+
+Straipsnio dalies pakeitimai:
+[Nr. KT21-N3/2024](../../pakeitimai/2024/KT21-N3_2024.md), 2024-03-07, paskelbta TAR 2024-03-07, i. k. 2024-04342
 
 5 straipsnis. Dalyvio teisės
 
@@ -101,6 +105,10 @@ Straipsnio dalies pakeitimai:
 6) testamentu palikti jam priklausančią pensijų turto dalį;
 
 7) kitas šiame ir kituose įstatymuose, standartinėse pensijų fondų taisyklėse ir pensijų kaupimo sutartyje nustatytas teises.
+TAR pastaba. Pripažinti, kad Lietuvos Respublikos pensijų kaupimo įstatymo (2018 m. birželio 28 d. redakcija; TAR, 2018-07-05, Nr. 11459) 5 straipsnio 1 dalis tiek, kiek joje nenustatyta pensijų fondo dalyvio teisė nutraukti dalyvavimą pensijų kaupime dėl svarbių priežasčių, prieštarauja Lietuvos Respublikos Konstitucijos 23 straipsniui, konstituciniam teisinės valstybės principui.
+
+Straipsnio dalies pakeitimai:
+[Nr. KT21-N3/2024](../../pakeitimai/2024/KT21-N3_2024.md), 2024-03-07, paskelbta TAR 2024-03-07, i. k. 2024-04342
 
 2. Šio straipsnio 1 dalyje nustatytas teises dalyvis turi ir tuo atveju, kai jo vardu nemokamos pensijų įmokos.
 
@@ -1187,3 +1195,8 @@ Lietuvos Respublikos pensijų kaupimo įstatymo Nr. IX-1691 33 ir 35-6 straipsni
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1251](../../pakeitimai/2022/XIV-1251.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15193
 Lietuvos Respublikos pensijų kaupimo įstatymo Nr. IX-1691 29 straipsnio pakeitimo įstatymas
+
+12.
+Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
+[Nr. KT21-N3/2024](../../pakeitimai/2024/KT21-N3_2024.md), 2024-03-07, paskelbta TAR 2024-03-07, i. k. 2024-04342
+Dėl Lietuvos Respublikos pensijų kaupimo įstatymo (2018 m. birželio 28 d. redakcija) 4 straipsnio 8 dalies, 5 straipsnio, 29 straipsnio (su 2022 m. birželio 28 d. pakeitimu) atitikties Lietuvos Respublikos Konstitucijai
