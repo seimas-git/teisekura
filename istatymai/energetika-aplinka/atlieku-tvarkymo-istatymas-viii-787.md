@@ -168,6 +168,10 @@ Straipsnio dalies numeracijos pakeitimas:
 Papildyta straipsnio dalimi:
 [Nr. XIV-595](../../pakeitimai/2021/XIV-595.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23515
 
+262. Didelę rinkos galią turinti mažmeninės prekybos įmonė (toliau – mažmeninės prekybos įmonė) – kaip apibrėžta Lietuvos Respublikos mažmeninės prekybos įmonių nesąžiningų veiksmų draudimo įstatyme.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2508](../../pakeitimai/2024/XIV-2508.md), 2024-03-21, paskelbta TAR 2024-03-27, i. k. 2024-05469
+
 27. Elektros ir elektroninė įranga – įranga, kuriai tinkamai funkcionuoti reikalingos elektros srovės arba elektromagnetiniai laukai, ir įranga, skirta kurti, perduoti arba išmatuoti tokias sroves ar laukus, skirta naudoti su ne didesne kaip 1 000 V įtampa esant kintamajai srovei ir su ne didesne kaip 1 500 V įtampa esant nuolatinei srovei. Elektros ir elektroninės įrangos kategorijų sąrašą tvirtina Aplinkos ministerija.
 
 28. Elektros ir elektroninės įrangos atliekos – elektros arba elektroninė įranga pagal šio straipsnio 6 dalį laikoma atliekomis, įskaitant visas jos sudedamąsias dalis ir komplektavimo gaminius, kurie yra ardomos elektros ir elektroninės įrangos dalis.
@@ -3195,6 +3199,16 @@ sudėtyje yra plastiko, ATLIEKŲ ir šiukšlių TVARKYMO YPATUMAI
 
 Papildyta skirsniu:
 [Nr. XIV-595](../../pakeitimai/2021/XIV-595.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23515
+
+AŠTUNTASIS12 SKIRSNIS
+MAISTO ATLIEKŲ SUSIDARYMO PREVENCIJA
+
+3441 straipsnis. Mažmeninės prekybos įmonės pareigos
+
+Mažmeninės prekybos įmonė turi parengti maisto atliekų susidarymo prevencijos planą, pasirinktinai arba vienų, arba trejų metų trukmės. Maisto atliekų susidarymo prevencijos plane nurodomas siektinas sumažinti mažmeninės prekybos įmonės veikloje susidarantis maisto atliekų kiekis per metus absoliučiaisiais arba santykiniais dydžiais ir numatomos priemonės šiam tikslui pasiekti (pavyzdžiui, maisto perdavimas labdarai ir (ar) paramai; maisto atliekų susidarymo prevencijos priemonės, įskaitant planuojamas rengti ar remti vartotojų elgsenos keitimo priemones, skirtas maisto atliekų susidarymui mažinti, visuomenės švietimo ir informavimo kampanijas, skirtas informuotumui apie maisto atliekų susidarymo prevenciją didinti, ir kitas maisto atliekų kiekį mažinančias priemones). Maisto atliekų susidarymo prevencijos planas turi būti parengtas ir paskelbtas mažmeninės prekybos įmonės interneto svetainėje iki einamųjų metų sausio 1 dienos. Mažmeninės prekybos įmonė kiekvienais metais turi parengti praėjusių metų maisto atliekų susidarymo prevencijos plano įgyvendinimo ataskaitą ir ją paskelbti savo interneto svetainėje iki einamųjų metų kovo 31 dienos.
+
+Papildyta skirsniu:
+[Nr. XIV-2508](../../pakeitimai/2024/XIV-2508.md), 2024-03-21, paskelbta TAR 2024-03-27, i. k. 2024-05469
 
 devintasis skirsnis
 ATSAKOMYBĖ
