@@ -5891,21 +5891,33 @@ Papildyta punktu:
 Punkto pakeitimai:
 [Nr. XII-2780](../pakeitimai/2016/XII-2780.md), 2016-11-10, paskelbta TAR 2016-11-16, i. k. 2016-26876
 
-34. 2017 m. kovo 15 d. Europos Parlamento ir Tarybos direktyva (ES) 2017/541 dėl kovos su terorizmu, pakeičianti Tarybos pamatinį sprendimą 2002/475/TVR ir iš dalies keičianti Tarybos sprendimą 2005/671/TVR (OL 2017 L 88, p. 6).
+34. 2016 m. gegužės 11 d. Europos Parlamento ir Tarybos direktyva (ES) 2016/800 dėl procesinių garantijų vaikams, kurie baudžiamajame procese yra įtariamieji ar kaltinamieji.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2500](../pakeitimai/2024/XIV-2500.md), 2024-03-21, paskelbta TAR 2024-03-26, i. k. 2024-05374
+
+35. 2017 m. kovo 15 d. Europos Parlamento ir Tarybos direktyva (ES) 2017/541 dėl kovos su terorizmu, pakeičianti Tarybos pamatinį sprendimą 2002/475/TVR ir iš dalies keičianti Tarybos sprendimą 2005/671/TVR (OL 2017 L 88, p. 6).
 Papildyta punktu:
 [Nr. XIII-1682](../pakeitimai/2018/XIII-1682.md), 2018-12-04, paskelbta TAR 2018-12-11, i. k. 2018-20234
+Punkto numeracijos pakeitimas:
+[Nr. XIV-2500](../pakeitimai/2024/XIV-2500.md), 2024-03-21, paskelbta TAR 2024-03-26, i. k. 2024-05374
 
-35. 2017 m. liepos 5 d. Europos Parlamento ir Tarybos direktyva (ES) 2017/1371 dėl kovos su Sąjungos finansiniams interesams kenkiančiu sukčiavimu baudžiamosios teisės priemonėmis (OL 2017 L 198, p. 29).
+36. 2017 m. liepos 5 d. Europos Parlamento ir Tarybos direktyva (ES) 2017/1371 dėl kovos su Sąjungos finansiniams interesams kenkiančiu sukčiavimu baudžiamosios teisės priemonėmis (OL 2017 L 198, p. 29).
 Papildyta punktu:
 [Nr. XIII-2334](../pakeitimai/2019/XIII-2334.md), 2019-07-16, paskelbta TAR 2019-07-26, i. k. 2019-12378
+Punkto numeracijos pakeitimas:
+[Nr. XIV-2500](../pakeitimai/2024/XIV-2500.md), 2024-03-21, paskelbta TAR 2024-03-26, i. k. 2024-05374
 
-36. 2018 m. spalio 23 d. Europos Parlamento ir Tarybos direktyva (ES) 2018/1673 dėl kovos su pinigų plovimu baudžiamosios teisės priemonėmis (OL 2018 L 284, p. 22).
+37. 2018 m. spalio 23 d. Europos Parlamento ir Tarybos direktyva (ES) 2018/1673 dėl kovos su pinigų plovimu baudžiamosios teisės priemonėmis (OL 2018 L 284, p. 22).
 Papildyta punktu:
 [Nr. XIII-3350](../pakeitimai/2020/XIII-3350.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24234
+Punkto numeracijos pakeitimas:
+[Nr. XIV-2500](../pakeitimai/2024/XIV-2500.md), 2024-03-21, paskelbta TAR 2024-03-26, i. k. 2024-05374
 
-37. 2019 m. balandžio 17 d. Europos Parlamento ir Tarybos direktyva (ES) 2019/713 dėl kovos su sukčiavimu negrynosiomis mokėjimo priemonėmis ir jų klastojimu, kuria pakeičiamas Tarybos pamatinis sprendimas 2001/413/TVR (OL 2019 L 123, p. 18).
+38. 2019 m. balandžio 17 d. Europos Parlamento ir Tarybos direktyva (ES) 2019/713 dėl kovos su sukčiavimu negrynosiomis mokėjimo priemonėmis ir jų klastojimu, kuria pakeičiamas Tarybos pamatinis sprendimas 2001/413/TVR (OL 2019 L 123, p. 18).
 Papildyta punktu:
 [Nr. XIII-3350](../pakeitimai/2020/XIII-3350.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24234
+Punkto numeracijos pakeitimas:
+[Nr. XIV-2500](../pakeitimai/2024/XIV-2500.md), 2024-03-21, paskelbta TAR 2024-03-26, i. k. 2024-05374
 
 Kodeksas papildytas priedu:
 [Nr. IX-2169](../pakeitimai/2004/IX-2169.md), 2004-04-27, Žin., 2004, Nr. 72-2492 (2004-04-30)
@@ -6494,3 +6506,8 @@ Lietuvos Respublikos baudžiamojo kodekso 270, 271-1, 277-1 straipsnių pakeitim
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2488](../pakeitimai/2024/XIV-2488.md), 2024-03-14, paskelbta TAR 2024-03-15, i. k. 2024-04809
 Lietuvos Respublikos baudžiamojo kodekso 24, 25, 32, 39-1, 249-1, 250-2, 250-4, 250-6 ir 252-1 straipsnių pakeitimo įstatymas
+
+61.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2500](../pakeitimai/2024/XIV-2500.md), 2024-03-21, paskelbta TAR 2024-03-26, i. k. 2024-05374
+Lietuvos Respublikos baudžiamojo kodekso priedo pakeitimo įstatymas
