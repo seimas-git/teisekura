@@ -183,7 +183,9 @@ APSKAITOS DOKUMENTAI IR APSKAITOS REGISTRAI
 
 4) ūkinės operacijos laikotarpis arba data, jeigu apskaitos dokumento parengimo data nesutampa su ūkinės operacijos laikotarpiu arba data;
 
-5) ūkinės operacijos rezultatas pinigine ir (arba) kiekybine išraiška. Kai ūkinės operacijos rezultatas nurodomas kiekybine išraiška, turi būti nurodyti mato vienetai;
+5) ūkinės operacijos rezultatas pinigine ir (arba) kiekybine išraiška. Taikant Lietuvos Respublikos atsiskaitymų grynaisiais pinigais sumų apvalinimo įstatymą, apskaitos dokumentuose, išskyrus pridėtinės vertės mokesčio sąskaitas faktūras, be kitų rekvizitų, turi būti nurodoma apvalinimo suma, lygi bendros mokėtinos sumos už vienu metu grąžinamas (grąžinamą) prekes (prekę), įsigyjamas ar parduodamas prekes (paslaugas) ir bendros mokėtinos sumos, pritaikius apvalinimą, skirtumui, ir bendra mokėtina suma, pritaikius apvalinimą. Kai ūkinės operacijos rezultatas nurodomas kiekybine išraiška, turi būti nurodyti mato vienetai;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2516](../../pakeitimai/2024/XIV-2516.md), 2024-03-28, paskelbta TAR 2024-04-03, i. k. 2024-06303
 
 6) apskaitos dokumento pavadinimas ir apskaitos dokumento gavėjo pavadinimas (vardas, pavardė), juridinio asmens kodas, išskyrus atvejus, kai pagal mokesčių įstatymus ar jų pagrindu priimtus teisės aktus ši informacija nėra privaloma;
 
