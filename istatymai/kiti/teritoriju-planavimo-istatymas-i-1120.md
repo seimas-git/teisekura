@@ -1146,7 +1146,7 @@ Teritorijų planavimo viešinimo procedūros yra:
 
 4) registruotais laiškais – Vyriausybės nustatyta tvarka ir atvejais informuojama apie teritorijų planavimo dokumentų rengimo pradžią ir planavimo tikslus, apie pasiūlymų teikimo tvarką ir parengtų teritorijų planavimo dokumentų viešo svarstymo vietą ir laiką;
 
-5) žodžiu ar raštu pagal suinteresuotų asmenų žodinius ir rašytinius prašymus.
+5) žodžiu ar raštu pagal suinteresuotų asmenų žodinius ir rašytinius prašymus;
 
 2. Planavimo organizatorius gali naudoti papildomus informacijos apie teritorijų planavimo procesą teikimo būdus.
 
@@ -1733,3 +1733,13 @@ Lietuvos Respublikos teritorijų planavimo įstatymo Nr. I-1120 9, 20, 23, 25, 2
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2334](../../pakeitimai/2023/XIV-2334.md), 2023-12-14, paskelbta TAR 2023-12-22, i. k. 2023-25088
 Lietuvos Respublikos teritorijų planavimo įstatymo Nr. I-1120 18, 20, 24 ir 27 straipsnių pakeitimo įstatymas
+
+27.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2420](../../pakeitimai/2024/XIV-2420.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25641
+Lietuvos Respublikos teritorijų planavimo įstatymo Nr. I-1120 7, 18, 20, 29, 31, 33, 34 ir 35 straipsnių pakeitimo įstatymas
+
+28.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2523](../../pakeitimai/2024/XIV-2420.md), 2024-03-28, paskelbta TAR 2024-04-03, i. k. 2024-06310
+Lietuvos Respublikos teritorijų planavimo įstatymo Nr. I-1120 7, 18, 20, 29, 31, 33, 34 ir 35 straipsnių pakeitimo įstatymo Nr. XIV-2420 9 straipsnio pakeitimo įstatymas
