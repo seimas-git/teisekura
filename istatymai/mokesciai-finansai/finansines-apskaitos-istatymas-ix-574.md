@@ -371,7 +371,16 @@ APSKAITOS ORGANIZAVIMAS IR TVARKYMAS
 
 2) keičiantis apskaitą tvarkančiam asmeniui, laiku perduoda apskaitos dokumentus, apskaitos registrus ir kitą apskaitai tvarkyti reikalingą informaciją subjekto vadovui arba jo nurodytam asmeniui.
 
-2. Apskaitos paslaugas teikiančio arba apskaitos funkciją atliekančio juridinio asmens vadovaujamas pareigas einančiais asmenimis, dalyviais arba apskaitos paslaugas savarankiškai teikiančiu asmeniu negali būti asmenys, kurie buvo pripažinti kaltais dėl sunkaus ar labai sunkaus nusikaltimo nuosavybei, turtinėms teisėms ir turtiniams interesams, ekonomikai ir verslo tvarkai, finansų sistemai, valstybės tarnybai ir viešiesiems interesams padarymo, kol teistumas neišnykęs arba nepanaikintas.
+2. Apskaitos paslaugas teikiančio arba apskaitos funkciją pagal šio įstatymo 16 straipsnio 1 dalį priimtus sprendimus atliekančio (toliau šiame straipsnyje – apskaitos funkciją atliekantis) juridinio asmens vadovaujamas pareigas einančiu asmeniu ar naudos gavėju arba apskaitos paslaugas savarankiškai teikiančiu asmeniu negali būti asmuo, kuris buvo:
+
+1) pripažintas kaltu padaręs Lietuvos Respublikos baudžiamajame kodekse numatytą sunkų arba labai sunkų nusikaltimą ar bet kurį iš šių nusikaltimų atitinkančią nusikalstamą veiką pagal kitų valstybių baudžiamuosius įstatymus ir po asmens teistumo išnykimo arba panaikinimo nepraėjo 8 metai;
+
+2) pripažintas kaltu padaręs Baudžiamajame kodekse numatytą nesunkų arba apysunkį nusikaltimą nuosavybei, turtinėms teisėms ir turtiniams interesams, ekonomikai ir verslo tvarkai, finansų sistemai, valstybės tarnybai ir viešiesiems interesams, visuomenės saugumui ar bet kurį iš šių nusikaltimų atitinkančią nusikalstamą veiką pagal kitų valstybių baudžiamuosius įstatymus ir po asmens teistumo išnykimo arba panaikinimo nepraėjo 5 metai;
+
+3) pripažintas kaltu padaręs kitą, negu nurodyta šios dalies 1 ir 2 punktuose, Baudžiamajame kodekse arba kitų valstybių baudžiamuosiuose įstatymuose numatytą nusikalstamą veiką ir nuo bausmės atlikimo, bausmės vykdymo atidėjimo ar atleidimo nuo bausmės atlikimo dienos nepraėjo 3 metai.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2546](../../pakeitimai/2024/XIV-2516.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07540
 
 3. Juridinis asmuo, pradėjęs teikti apskaitos paslaugas arba atlikti apskaitos funkciją ar šias veiklas nutraukęs, ne vėliau kaip per 5 darbo dienas nuo veiklos pradžios ar pabaigos privalo informuoti Juridinių asmenų registro tvarkytoją apie apskaitos paslaugų teikimo arba apskaitos funkcijos atlikimo veiklos vykdymą ar tokios veiklos vykdymo pabaigą. Fizinis asmuo, pradėjęs savarankiškai teikti apskaitos paslaugas ar šią veiklą nutraukęs, ne vėliau kaip per 5 darbo dienas nuo veiklos pradžios ar pabaigos Valstybinės mokesčių inspekcijos prie Lietuvos Respublikos finansų ministerijos viršininko nustatyta tvarka privalo informuoti Valstybinę mokesčių inspekciją apie apskaitos paslaugų teikėjo veiklos vykdymą ar tokios veiklos vykdymo pabaigą. Pateikdamas šią informaciją apskaitos paslaugų teikėjas ar atliekantis apskaitos funkciją asmuo patvirtina, kad jis pats ar jo vadovaujamas pareigas einantys asmenys, dalyviai ir naudos gavėjai yra susipažinę su pinigų plovimą ir teroristų finansavimo prevenciją reglamentuojančiais teisės aktais ir atitinka jų reikalavimus.
 Papildyta straipsnio dalimi:
