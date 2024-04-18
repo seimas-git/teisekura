@@ -129,12 +129,14 @@ Straipsnio punkto numeracijos pakeitimas:
 
 5) asmenys, gimę (įvaikinti):
 
-a) politinių kalinių ar tremtinių šeimose tremtyje (arba už Lietuvos ribų), jeigu bent vienas iš tėvų (įtėvių) tuo metu buvo politinis kalinys ar tremtinys, kuriam pasibaigė įkalinimo ar tremties (ištrėmimo, nutrėmimo) laikas, kai nėra archyvinių įrodymų, kad abiem tėvams (įtėviams) arba turėtam vieninteliam iš tėvų (įtėvių) buvo leista grįžti ir gyventi Lietuvoje;
+a) politinių kalinių ar tremtinių šeimose tremtyje arba už Lietuvos ribų, jeigu bent vienas iš tėvų (įtėvių) tuo metu buvo politinis kalinys ar tremtinys, kuriam pasibaigė įkalinimo ar tremties (ištrėmimo, nutrėmimo) laikas, kai nėra archyvinių įrodymų, kad abiem tėvams (įtėviams) arba turėtam vieninteliam iš tėvų (įtėvių) buvo leista grįžti ir gyventi Lietuvoje;
 
-b) buvusių politinių kalinių ar tremtinių šeimose už Lietuvos ribų, jeigu bent vienam iš tėvų (įtėvių) buvo suvaržytos galimybės sugrįžti į Lietuvą, ribojamas gyvenamosios vietos įregistravimas ir įsidarbinimas Lietuvoje ir dėl šių aplinkybių jis per 6 metus nuo leidimo grįžti į Lietuvą datos nebuvo sugrįžęs į Lietuvą, kai šias aplinkybes asmenys pagrindžia dokumentais (jei tokių dokumentų nėra, aplinkybės turi būti nustatomos bendrosios kompetencijos teismo sprendimu kaip juridinę reikšmę turintis faktas).
+b) 1965 m. sausio 1 d. ir vėliau buvusių politinių kalinių ar tremtinių šeimose už Lietuvos ribų, jeigu bent vienam iš tėvų (įtėvių) buvo suvaržytos galimybės grįžti į Lietuvą, buvo ribojamas gyvenamosios vietos įregistravimas ir įsidarbinimas Lietuvoje ir dėl šių aplinkybių jis per 6 metus nuo leidimo grįžti į Lietuvą datos nebuvo grįžęs į Lietuvą, kai šias aplinkybes asmenys pagrindžia dokumentais (jeigu tokių dokumentų nėra, aplinkybės turi būti nustatomos bendrosios kompetencijos teismo sprendimu kaip juridinę reikšmę turintis faktas);
 
-Papildyta straipsnio punktu:
-[Nr. XIII-2325](../../pakeitimai/2019/XIII-2325.md), 2019-07-11, paskelbta TAR 2019-07-23, i. k. 2019-12118
+c) iki 1964 m. gruodžio 31 d. buvusių politinių kalinių ar tremtinių šeimose už Lietuvos ribų, jeigu bent vienam iš tėvų (įtėvių) tuo metu buvo pasibaigęs įkalinimo ar tremties (ištrėmimo, nutrėmimo, uždraudimo grįžti į Lietuvą) laikas ir kuris iki vaiko gimimo nebuvo grįžęs nuolat gyventi į Lietuvą.
+
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2553](../../pakeitimai/2024/XIV-2553.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07556
 
 Straipsnio dalies pakeitimai:
 [Nr. XI-260](../../pakeitimai/2009/XI-260.md), 2009-05-14, Žin., 2009, Nr. 64-2546 (2009-05-30), i. k. 1091010ISTA00XI-260
@@ -343,4 +345,9 @@ Lietuvos Respublikos asmenų, nukentėjusių nuo 1939–1990 metų okupacijų, t
 10.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2032](../../pakeitimai/2023/XIV-2032.md), 2023-06-01, paskelbta TAR 2023-06-14, i. k. 2023-11849
+Lietuvos Respublikos asmenų, nukentėjusių nuo 1939–1990 metų okupacijų, teisinio statuso įstatymo Nr. VIII-342 5 straipsnio pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2553](../../pakeitimai/2024/XIV-2553.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07556
 Lietuvos Respublikos asmenų, nukentėjusių nuo 1939–1990 metų okupacijų, teisinio statuso įstatymo Nr. VIII-342 5 straipsnio pakeitimo įstatymas
