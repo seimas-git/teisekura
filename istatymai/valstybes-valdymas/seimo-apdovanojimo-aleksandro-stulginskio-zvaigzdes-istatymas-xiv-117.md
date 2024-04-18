@@ -26,7 +26,9 @@ priima šį įstatymą.
 
 3. Apdovanojimas negali būti skiriamas pareigas einantiems Respublikos Prezidentui, Seimo ir Lietuvos Respublikos Vyriausybės nariams.
 
-4. Apdovanojimas negali būti skiriamas mirusiam asmeniui, taip pat likviduotam, reorganizuotam juridiniam asmeniui ar juridiniam asmeniui, kuriam yra iškelta bankroto byla.
+4. Apdovanojimas negali būti skiriamas mirusiam asmeniui, išskyrus atvejus, kai siūlomo apdovanoti asmens kandidatūra pateikta Komisijai jam esant gyvam, taip pat likviduotam, reorganizuotam juridiniam asmeniui ar juridiniam asmeniui, kuriam yra iškelta bankroto byla.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2562](../../pakeitimai/2024/XIV-2562.md), 2024-04-18, paskelbta TAR 2024-04-24, i. k. 2024-07456
 
 5. Apdovanojimas tam pačiam asmeniui gali būti skiriamas tik vieną kartą.
 
@@ -80,7 +82,9 @@ priima šį įstatymą.
 
 2. Komisijos sprendimas, kuriuo atrenkamas kandidatas apdovanojimui gauti, priimamas ne vėliau kaip iki einamųjų metų kovo 20 dienos slaptu Komisijos narių balsavimu posėdyje balsavusių Komisijos narių balsų dauguma. Jeigu pirmojo balsavimo metu nėra išrenkami nugalėtojai, vyksta pakartotinis balsavimas. Pakartotinio balsavimo metu balsuojama dėl dviejų kandidatų, kurie surinko daugiausia balsų, o kai tiek pat balsų surenka daugiau negu du kandidatai, pakartotinio balsavimo metu balsuojama dėl visų daugiausia balsų surinkusių kandidatų.
 
-3. Apdovanojimą Komisijos teikimu iki kiekvienų metų balandžio 15 dienos skiria Seimas Seimo nutarimu.
+3. Apdovanojimą Komisijos teikimu paprastai iki kiekvienų metų balandžio 15 dienos skiria Seimas Seimo nutarimu.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2562](../../pakeitimai/2024/XIV-2562.md), 2024-04-18, paskelbta TAR 2024-04-24, i. k. 2024-07456
 
 4. Apdovanojimas kiekvienais metais paprastai įteikiamas gegužės 15 dieną Seimo posėdyje, o jeigu posėdis tą dieną nevyksta, – artimiausiame Seimo posėdyje. Prireikus Seimo valdyba gali nustatyti kitą apdovanojimo įteikimo datą ir vietą.
 Straipsnio dalies pakeitimai:
@@ -89,6 +93,10 @@ Straipsnio dalies pakeitimai:
 5. Apdovanojimą ir liudijimą įteikia Seimo Pirmininkas arba vienas iš Seimo Pirmininko pavaduotojų, arba Seimo valdybos sprendimu paskirtas asmuo.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1072](../../pakeitimai/2022/XIV-1072.md), 2022-05-10, paskelbta TAR 2022-05-16, i. k. 2022-10291
+
+51. Jeigu apdovanojamas asmuo po mirties, apdovanojimas ir liudijimas gali būti įteikiami jo šeimos nariams ar artimiesiems giminaičiams. Jeigu nėra šeimos narių ir artimųjų giminaičių, apdovanojimas ir liudijimas gali būti įteikiami fiziniam ar juridiniam asmeniui, kuris rūpinasi apdovanojamo asmens viso gyvenimo nuopelnų ir atminimo įamžinimu. Kai nėra apdovanojamo asmens šeimos narių ir artimųjų giminaičių, sprendimą, kam bus įteikiamas apdovanojimas ir liudijimas, priima Komisija.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2562](../../pakeitimai/2024/XIV-2562.md), 2024-04-18, paskelbta TAR 2024-04-24, i. k. 2024-07456
 
 6. Kandidatai, kuriems apdovanojimas nebuvo skirtas, šiam apdovanojimui gauti gali būti siūlomi pakartotinai.
 
@@ -116,3 +124,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1072](../../pakeitimai/2022/XIV-1072.md), 2022-05-10, paskelbta TAR 2022-05-16, i. k. 2022-10291
 Lietuvos Respublikos Seimo apdovanojimo – Aleksandro Stulginskio žvaigždės įstatymo Nr. XIV-117 6 straipsnio pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2562](../../pakeitimai/2024/XIV-2562.md), 2024-04-18, paskelbta TAR 2024-04-24, i. k. 2024-07456
+Lietuvos Respublikos Seimo apdovanojimo – Aleksandro Stulginskio žvaigždės įstatymo Nr. XIV-117 2 ir 6 straipsnių pakeitimo įstatymas
