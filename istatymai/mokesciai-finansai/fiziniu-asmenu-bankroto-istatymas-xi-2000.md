@@ -955,9 +955,11 @@ KREDITORIŲ REIKALAVIMŲ TENKINIMAS IR FIZINIO ASMENS BANKROTO PROCESO PABAIGA
 6. Kiekvienu etapu kiekvienos paskesnės eilės kreditorių reikalavimai tenkinami po to, kai visiškai patenkinti atitinkamo etapo pirmesnės eilės kreditorių reikalavimai. Jeigu neužtenka lėšų visiems vieno etapo vienos eilės kreditorių reikalavimams visiškai patenkinti, šie reikalavimai tenkinami proporcingai pagal kiekvienam kreditoriui priklausančią sumą.
 
 7. Plane numatyti likę nepatenkinti kreditorių reikalavimai, tarp jų įkeitimu ir (ar) hipoteka užtikrinti kreditorių reikalavimai, baigus fizinio asmens bankroto procesą, išskyrus šio įstatymo 30 straipsnio 3 dalies 2 punkte nurodytą atvejį, nurašomi, išskyrus reikalavimus dėl nusikalstama veika padarytos žalos atlyginimo, lėšų vaikui (įvaikiui) išlaikyti (alimentų) ir reikalavimus, kurie kyla iš fizinio asmens pareigos sumokėti valstybei baudas, paskirtas už fizinio asmens padarytus administracinius nusižengimus, arba nusikalstamas veikas, kitų įstatymų pažeidimus, įkeitimu ir (ar) hipoteka užtikrintus kreditorių reikalavimus, jeigu šie kreditoriai ir fizinis asmuo susitarė dėl įkeisto turto išsaugojimo fizinio asmens bankroto proceso metu, nebent šio įstatymo 4 straipsnio 4 dalies 10 punkte nurodytame susitarime susitarta kitaip.
+TAR pastaba: Pripažinti, kad Lietuvos Respublikos fizinių asmenų bankroto įstatymo Nr. XI-2000 5, 6, 7, 8, 14, 21, 23, 25, 29, 30, 31 straipsnių ir priedo pakeitimo įstatymo (TAR, 2021-07-08, Nr. 15469) 13 straipsnio 5 dalis tiek, kiek pagal ją Lietuvos Respublikos fizinių asmenų bankroto įstatymo 29 straipsnio 7 dalies (2021 m. birželio 29 d. redakcija) nuostata, pagal kurią baigus fizinio asmens bankroto procesą nenurašomi reikalavimai, kylantys iš fizinio asmens pareigos sumokėti valstybei baudas, paskirtas už fizinio asmens padarytus kitų įstatymų pažeidimus, taikoma iki šio įstatymo įsigaliojimo pradėtiems ir nebaigtiems fizinių asmenų bankrotams, prieštarauja konstituciniam teisinės valstybės principui.
 Straipsnio dalies pakeitimai:
 [Nr. KT74-N7/2021](../../pakeitimai/2021/KT74-N7_2021.md), 2021-05-19, paskelbta TAR 2021-05-19, i. k. 2021-11041
 [Nr. XIV-451](../../pakeitimai/2021/XIV-451.md), 2021-06-29, paskelbta TAR 2021-07-08, i. k. 2021-15469
+[Nr. KT36-N5/2024](../../pakeitimai/2024/KT36-N5_2024.md), 2024-04-24, paskelbta TAR 2024-04-24, i. k. 2024-07473
 
 8. Šio straipsnio 3 dalyje nurodytų kreditorių reikalavimai, susiję su darbo santykiais gali būti tenkinami iš Garantinio fondo lėšų. Šiuo atveju kreditoriaus patvirtinti reikalavimai, susiję su darbo santykiais, mažinami iš Garantinio fondo sumokėtos sumos dydžiu.
 
@@ -1123,3 +1125,8 @@ Dėl Lietuvos Respublikos fizinių asmenų bankroto įstatymo 29 straipsnio 7 da
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-451](../../pakeitimai/2021/XIV-451.md), 2021-06-29, paskelbta TAR 2021-07-08, i. k. 2021-15469
 Lietuvos Respublikos fizinių asmenų bankroto įstatymo Nr. XI-2000 5, 6, 7, 8, 14, 21, 23, 25, 29, 30, 31 straipsnių ir priedo pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
+[Nr. KT36-N5/2024](../../pakeitimai/2024/KT36-N5_2024.md), 2024-04-24, paskelbta TAR 2024-04-24, i. k. 2024-07473
+Dėl Lietuvos Respublikos fizinių asmenų bankroto įstatymo 29 straipsnio 7 dalies (2021 m. birželio 29 d. redakcija), Lietuvos Respublikos fizinių asmenų bankroto įstatymo Nr. XI-2000 5, 6, 7, 8, 14, 21, 23, 25, 29, 30, 31 straipsnių ir priedo pakeitimo įstatymo 13 straipsnio 5 dalies atitikties Lietuvos Respublikos Konstitucijai
