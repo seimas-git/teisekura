@@ -498,7 +498,9 @@ Straipsnio pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XIV-1086](../../pakeitimai/2022/XIV-1086.md), 2022-05-12, paskelbta TAR 2022-05-27, i. k. 2022-11322
 
-3. Jeigu nėra šio straipsnio 1 ir 2 dalyse nurodytų ir galinčių organizuoti laidojimą asmenų arba nežinoma, kur tokie asmenys yra, laidojimą organizuoja savivaldybė, kurios teritorijoje asmuo nuolat gyveno. Jeigu asmuo neturėjo nuolatinės gyvenamosios vietos, laidojimą organizuoja savivaldybė, kurios teritorijoje buvo nustatytas mirties faktas. Šioje dalyje nurodytais atvejais laidojantis asmuo yra savivaldybės vykdomosios institucijos įgaliotas asmuo.
+3. Jeigu nėra šio straipsnio 1 ir 2 dalyse nurodytų ir galinčių organizuoti laidojimą asmenų arba nežinoma, kur tokie asmenys yra, laidojimą organizuoja savivaldybė, kurios teritorijoje asmuo nuolat gyveno. Jeigu miršta atsakingas už kapavietės ar kolumbariumo nišos priežiūrą asmuo arba asmuo, kuriam Kapinių tvarkymo taisyklių nustatyta tvarka buvo suteikta teisė prižiūrėti neprižiūrimą kapavietę, laikantis Kapinių tvarkymo taisyklėse ir Leidimo laidoti neprižiūrimose kapavietėse išdavimo tvarkos apraše nustatytos tvarkos, šie asmenys gali būti palaidoti toje kapavietėje ar kolumbariumo nišoje, jeigu jos yra laidojimą organizuojančios savivaldybės teritorijoje. Jeigu asmuo neturėjo nuolatinės gyvenamosios vietos, laidojimą organizuoja savivaldybė, kurios teritorijoje buvo nustatytas mirties faktas. Šioje dalyje nurodytais atvejais laidojantis asmuo yra savivaldybės vykdomosios institucijos įgaliotas asmuo.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2587](../../pakeitimai/2024/XII-834--2024-06-21.md), 2024-04-25, paskelbta TAR 2024-05-03, i. k. 2024-08307
 
 4. Nenustatytos tapatybės žmogaus palaikų laidojimą organizuoja savivaldybės, kurios teritorijoje buvo nustatytas mirties faktas, vykdomoji institucija Vyriausybės įgaliotos institucijos nustatyta tvarka.
 
