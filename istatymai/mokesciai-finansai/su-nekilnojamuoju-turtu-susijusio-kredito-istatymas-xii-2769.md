@@ -563,7 +563,9 @@ TAR pastaba. 22 straipsnio 1 dalies 3 punkto nuostatos taikomos ir iki įstatymo
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2815](../../pakeitimai/2020/XIII-2815.md), 2020-03-17, paskelbta TAR 2020-03-18, i. k. 2020-05695
 
-4) kredito gavėjas pripažįstamas nedarbingu arba iš dalies darbingu Lietuvos Respublikos neįgaliųjų socialinės integracijos įstatyme nustatyta tvarka.
+4) kredito gavėjas pripažįstamas nedalyviu arba iš dalies dalyviu Lietuvos Respublikos asmens su negalia teisių apsaugos pagrindų įstatyme nustatyta tvarka.
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2580](../../pakeitimai/2024/XIV-2580.md), 2024-04-25, paskelbta TAR 2024-05-02, i. k. 2024-08221
 
 2. Atidėjus kredito įmokų mokėjimą, bendru kredito sutarties šalių sutarimu perskaičiuojamos atidėtos kredito įmokos ir sudaromas atnaujintas kredito įmokų mokėjimo grafikas.
 
@@ -1354,3 +1356,8 @@ Lietuvos Respublikos su nekilnojamuoju turtu susijusio kredito įstatymo Nr. XII
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1476](../../pakeitimai/2022/XIV-1476.md), 2022-11-03, paskelbta TAR 2022-11-16, i. k. 2022-23021
 Lietuvos Respublikos su nekilnojamuoju turtu susijusio kredito įstatymo Nr. XII-2769 2, 3, 7, 12, 24, 28, 31, 33, 34 ir 43 straipsnių pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2580](../../pakeitimai/2024/XIV-2580.md), 2024-04-25, paskelbta TAR 2024-05-02, i. k. 2024-08221
+Lietuvos Respublikos su nekilnojamuoju turtu susijusio kredito įstatymo Nr. XII-2769 3, 6, 14, 16 ir 22 straipsnių pakeitimo įstatymas
