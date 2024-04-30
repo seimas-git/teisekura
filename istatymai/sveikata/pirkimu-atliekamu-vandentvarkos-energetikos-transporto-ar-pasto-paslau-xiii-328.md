@@ -270,7 +270,9 @@ PIRKIMO VERTĖ
 
 2. Supaprastintu pirkimu laikomas pirkimas, kurio numatoma vertė yra mažesnė už šio straipsnio 1 dalyje nurodytas vertės ribas, ir šio įstatymo 13 straipsnio 8 dalyje nurodytas pirkimas.
 
-3. Mažos vertės pirkimu laikomas supaprastintas pirkimas, kai prekių ar paslaugų pirkimo numatoma vertė yra mažesnė kaip 58 000 Eur (penkiasdešimt aštuoni tūkstančiai eurų) (be pridėtinės vertės mokesčio), o darbų pirkimo numatoma vertė yra mažesnė kaip 145 000 Eur (šimtas keturiasdešimt penki tūkstančiai eurų) (be pridėtinės vertės mokesčio), ir šio įstatymo 13 straipsnio 9 dalyje nurodytas pirkimas.
+3. Mažos vertės pirkimu laikomas supaprastintas pirkimas, kai prekių ar paslaugų pirkimo numatoma vertė yra mažesnė kaip 70 000 Eur (septyniasdešimt tūkstančių eurų) (be pridėtinės vertės mokesčio), o darbų pirkimo numatoma vertė yra mažesnė kaip 174 000 Eur (vienas šimtas septyniasdešimt keturi tūkstančiai eurų) (be pridėtinės vertės mokesčio), ir šio įstatymo 13 straipsnio 9 dalyje nurodytas pirkimas.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2533](../../pakeitimai/2024/XIV-2533.md), 2024-04-11, paskelbta TAR 2024-04-19, i. k. 2024-07266
 
 13 straipsnis. Numatomos pirkimo vertės skaičiavimas
 
@@ -302,7 +304,9 @@ PIRKIMO VERTĖ
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2159](../../pakeitimai/2019/XIII-2159.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09412
 
-9. Neatsižvelgdamas į tai, kad numatoma pirkimo vertė yra lygi mažos vertės pirkimo vertės ribai arba ją viršija, perkantysis subjektas turi teisę šio įstatymo nustatyta tvarka atlikti mažos vertės pirkimą toms atskiroms pirkimo dalims, kurių bendra vertė yra mažesnė kaip 58 000 Eur (penkiasdešimt aštuoni tūkstančiai eurų) (be pridėtinės vertės mokesčio) to paties tipo prekių ar paslaugų sutarčių vertės, o perkant darbus – mažesnė kaip 145 000 Eur (šimtas keturiasdešimt penki tūkstančiai eurų) (be pridėtinės vertės mokesčio).
+9. Neatsižvelgdamas į tai, kad numatoma pirkimo vertė yra lygi mažos vertės pirkimo ribai arba ją viršija, perkantysis subjektas turi teisę šio įstatymo nustatyta tvarka atlikti mažos vertės pirkimą atskiroms pirkimo dalims, kurių bendra vertė yra mažesnė kaip 70 000 Eur (septyniasdešimt tūkstančių eurų) (be pridėtinės vertės mokesčio) to paties tipo prekių ar paslaugų sutarčių vertės, o perkant darbus – mažesnė kaip 174 000 Eur (vienas šimtas septyniasdešimt keturi tūkstančiai eurų) (be pridėtinės vertės mokesčio).
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2533](../../pakeitimai/2024/XIV-2533.md), 2024-04-11, paskelbta TAR 2024-04-19, i. k. 2024-07266
 
 10. Jeigu numatoma pirkimo vertė yra lygi tarptautinio pirkimo vertės ribai arba ją viršija ir perkantysis subjektas pasinaudoja šio straipsnio 8 ir 9 dalyse nustatytomis teisėmis, turi būti užtikrinama, kad bendra pagal šio straipsnio 8 ir 9 dalis atliekamo pirkimo dalių vertė būtų ne didesnė kaip 20 procentų bendros visų pirkimo dalių vertės.
 
@@ -2510,9 +2514,10 @@ Straipsnio dalies pakeitimai:
 
 6. Preliminarioji sutartis negali būti sudaryta ilgesniam kaip 8 metų laikotarpiui, išskyrus pagrįstus, su pirkimo objektu susijusius atvejus, kurie nurodomi skelbime apie pirkimą arba kvietime patvirtinti susidomėjimą. Tokie atvejai galėtų būti, kai dėl pirkimo objekto ypatybių tiekėjas, norėdamas įvykdyti preliminariosios sutarties sąlygas, turi panaudoti įrangą, kurios amortizacijos laikotarpis yra ilgesnis kaip 8 metai, arba kai preliminariąja sutartimi siekiama užtikrinti tinklų techninę priežiūrą, kuriai atlikti reikalingas specializuotas darbuotojų mokymas, bei paslaugų tęstinumą ir sumažinti galimų sutrikimų riziką. Pirkimo sutartis preliminariosios sutarties pagrindu gali būti sudaryta ne vėliau kaip iki preliminariosios sutarties galiojimo termino pabaigos, tačiau pati pirkimo sutartis gali galioti ir ilgiau.
 
-7. Pirkimo sutartis žodžiu gali būti sudaroma tik tada, kai supaprastinto pirkimo sutarties vertė neviršija 5 000 Eur (penkių tūkstančių eurų) (be pridėtinės vertės mokesčio).
+7. Pirkimo sutartis žodžiu gali būti sudaroma tik tada, kai supaprastinto pirkimo sutarties vertė neviršija 15 000 Eur (penkiolikos tūkstančių eurų) (be pridėtinės vertės mokesčio).
 Straipsnio dalies pakeitimai:
 [Nr. XIV-546](../../pakeitimai/2021/XIV-546.md), 2021-09-30, paskelbta TAR 2021-10-15, i. k. 2021-21633
+[Nr. XIV-2533](../../pakeitimai/2024/XIV-2533.md), 2024-04-11, paskelbta TAR 2024-04-19, i. k. 2024-07266
 
 8. Pirkimo sutartis ar preliminarioji sutartis turi būti sudaroma nedelsiant, bet ne anksčiau negu pasibaigė atidėjimo terminas, kuris negali būti trumpesnis kaip 10 dienų (supaprastintų pirkimų atveju – ne trumpesnis kaip 5 darbo dienų), o jeigu pranešimas apie sprendimą nustatyti laimėjusį pirkimo pasiūlymą nebuvo siunčiamas elektroninėmis priemonėmis, negali būti trumpesnis kaip 15 dienų. Atidėjimo terminas gali būti netaikomas, kai:
 
@@ -3597,3 +3602,8 @@ Lietuvos Respublikos pirkimų, atliekamų vandentvarkos, energetikos, transporto
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2252](../../pakeitimai/2023/XIV-2252.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22983
 Lietuvos Respublikos pirkimų, atliekamų vandentvarkos, energetikos, transporto ar pašto paslaugų srities perkančiųjų subjektų, įstatymo Nr. XIII-328 68 ir 104 straipsnių pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2533](../../pakeitimai/2024/XIV-2533.md), 2024-04-11, paskelbta TAR 2024-04-19, i. k. 2024-07266
+Lietuvos Respublikos pirkimų, atliekamų vandentvarkos, energetikos, transporto ar pašto paslaugų srities perkančiųjų subjektų, įstatymo Nr. XIII-328 12, 13 ir 94 straipsnių pakeitimo įstatymas
