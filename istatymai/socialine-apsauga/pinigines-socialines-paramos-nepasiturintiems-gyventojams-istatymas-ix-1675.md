@@ -784,7 +784,7 @@ Straipsnio dalies pakeitimai:
 
 3. Jeigu pasibaigus paskirtos socialinės pašalpos teikimo laikotarpiui kreipiamasi vėliau kaip po 2 mėnesių nuo anksčiau paskirtos socialinės pašalpos teikimo laikotarpio pabaigos, socialinė pašalpa skiriama nuo prašymo-paraiškos pateikimo mėnesio pirmos dienos.
 
-4. Kompensacijos skiriamos 3 mėnesiams nuo mėnesio, kurį bendrai gyvenantys asmenys arba vienas gyvenantis asmuo įgijo teisę į kompensacijas, pirmos dienos, tačiau ne daugiau kaip už 2 praėjusius mėnesius iki prašymo-paraiškos pateikimo mėnesio, o jeigu dėl kompensacijų kreipiamasi likus vienam mėnesiui iki šildymo sezono pradžios mėnesio ar vėliau arba šildymo sezono metu, kompensacijos skiriamos visam šildymo sezono laikotarpiui, jeigu bendrai gyvenantys asmenys arba vienas gyvenantis asmuo kreipimosi dėl kompensacijų ir sprendimo priėmimo metu, taip pat laikotarpiu, už kurį skiriamos kompensacijos, turi teisę gauti kompensacijas.
+4. Kompensacijos skiriamos 3 mėnesiams nuo mėnesio, kurį bendrai gyvenantys asmenys arba vienas gyvenantis asmuo įgijo teisę į kompensacijas, pirmos dienos, tačiau ne daugiau kaip už 2 praėjusius mėnesius iki prašymo-paraiškos pateikimo mėnesio, jeigu bendrai gyvenantys asmenys arba vienas gyvenantis asmuo kreipimosi dėl kompensacijų ir sprendimo priėmimo metu, taip pat laikotarpiu, už kurį skiriamos kompensacijos, turi teisę gauti kompensacijas.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1428](../../pakeitimai/2022/XIV-1428.md), 2022-09-27, paskelbta TAR 2022-09-29, i. k. 2022-19806
 
