@@ -691,7 +691,9 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsnio punktu:
 [Nr. XIII-1592](../../pakeitimai/2018/XIII-1554.md), 2018-10-25, paskelbta TAR 2018-11-12, i. k. 2018-18206
 
-5) akcinei bendrovei ar uždarajai akcinei bendrovei nustatant (formuojant) įstatinį kapitalą, jeigu teisės aktų nustatyta tvarka valstybės ar savivaldybės įmonė pertvarkoma į akcinę bendrovę ar uždarąją akcinę bendrovę;
+5) akcinei bendrovei ar uždarajai akcinei bendrovei nustatant (formuojant) įstatinį kapitalą, jeigu teisės aktų nustatyta tvarka valstybės ar savivaldybės įmonė, viešoji įstaiga pertvarkoma į akcinę bendrovę ar uždarąją akcinę bendrovę;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2261](../../pakeitimai/2023/XIV-2261.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22995
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIII-1592](../../pakeitimai/2018/XIII-1554.md), 2018-10-25, paskelbta TAR 2018-11-12, i. k. 2018-18206
 
@@ -1224,3 +1226,8 @@ Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir dis
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1892](../../pakeitimai/2023/XIV-1892.md), 2023-04-25, paskelbta TAR 2023-04-26, i. k. 2023-08045
 Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatymo Nr. VIII-729 10 straipsnio pakeitimo įstatymas
+
+24.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2261](../../pakeitimai/2023/XIV-2261.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22995
+Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatymo Nr. VIII-729 22 straipsnio pakeitimo įstatymas
