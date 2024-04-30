@@ -3484,7 +3484,7 @@ DALYVAVIMAS JURIDINIO ASMENS VALDYME
 
 210 straipsnis. Darbuotojų atstovų dalyvavimas juridinio asmens valdyme
 
-1. Šio kodekso, Lietuvos Respublikos biudžetinių įstaigų įstatymo ir Lietuvos Respublikos valstybės ir savivaldybės įmonių įstatymo nustatytais atvejais ir tvarka darbuotojų atstovai turi teisę skirti dalį juridinio asmens kolegialaus valdymo ar priežiūros organo, kuris skiriamas ar renkamas pagal šių juridinių asmenų veiklą reglamentuojančius teisės aktus ar steigimo dokumentus, narių.
+1. Šio kodekso, Lietuvos Respublikos biudžetinių įstaigų įstatymo, Lietuvos Respublikos valstybės ir savivaldybės įmonių įstatymo ir Lietuvos Respublikos viešųjų įstaigų įstatymo nustatytais atvejais ir tvarka darbuotojų atstovai turi teisę skirti dalį juridinio asmens kolegialaus valdymo ar priežiūros organo, kuris skiriamas ar renkamas pagal šių juridinių asmenų veiklą reglamentuojančius teisės aktus ar steigimo dokumentus, narių.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2260](../pakeitimai/2023/XIV-2260.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22993
 
