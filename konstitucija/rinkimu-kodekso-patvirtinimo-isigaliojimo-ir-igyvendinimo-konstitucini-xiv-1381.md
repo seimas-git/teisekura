@@ -3140,7 +3140,9 @@ Straipsnio pakeitimai:
 
 1) rinkimai laikomi įvykusiais, nepaisant juose dalyvavusių rinkėjų skaičiaus;
 
-2) kandidatų sąrašas gali gauti mandatų, jeigu už jį balsavo ne mažiau kaip 5 procentai rinkimuose dalyvavusių rinkėjų, o jungtinis (ar jam prilygintas) kandidatų sąrašas – jeigu už jį balsavo ne mažiau kaip 7 procentai rinkimuose dalyvavusių rinkėjų.
+2) kandidatų sąrašas arba jungtinis (ar jam prilygintas) kandidatų sąrašas gali gauti mandatų, jeigu už jį balsavo ne mažiau kaip 5 procentai rinkimuose dalyvavusių rinkėjų.
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2588](../pakeitimai/2024/XIV-2588.md), 2024-05-07, paskelbta TAR 2024-05-13, i. k. 2024-08755
 
 4. Savivaldybių tarybų rinkimų daugiamandatėje rinkimų apygardoje:
 
@@ -3164,7 +3166,9 @@ Straipsnio pakeitimai:
 
 3. Jeigu dalijant gaunama liekana, ji naudojama likusiems mandatams paskirstyti pagal liekanas.
 
-4. Pagal rinkimų kvotas nepaskirstyti mandatai skirstomi po vieną kandidatų sąrašams, gavusiems mandatų, pradedant nuo didžiausios liekanos, iki paskirstomi visi likę mandatai.
+4. Pagal rinkimų kvotas nepaskirstyti mandatai skirstomi po vieną kandidatų sąrašams, dalyvaujantiems skirstant mandatus, pradedant nuo didžiausios liekanos, iki paskirstomi visi likę mandatai.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2588](../pakeitimai/2024/XIV-2588.md), 2024-05-07, paskelbta TAR 2024-05-13, i. k. 2024-08755
 
 5. Jeigu keliems kandidatų sąrašams tenkančios liekanos yra lygios, pirmiausia įrašomas sąrašas, kurio rinkimų numeris mažesnis. Nepadalyti dalijant kvotų metodu mandatai po vieną dalijami kandidatų sąrašams pagal eilę, pradedant tuo kandidatų sąrašu, kuris įrašytas pirmasis.
 
@@ -3696,3 +3700,8 @@ Lietuvos Respublikos rinkimų kodekso 57 ir 61 straipsnių pakeitimo konstitucin
 Lietuvos Respublikos Seimas, Konstitucinis įstatymas
 [Nr. XIV-2216](../pakeitimai/2023/XIV-2185--2024-01-01.md), 2023-11-07, paskelbta TAR 2023-11-10, i. k. 2023-21811
 Lietuvos Respublikos rinkimų kodekso 51 ir 52 straipsnių pakeitimo konstitucinis įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Konstitucinis įstatymas
+[Nr. XIV-2588](../pakeitimai/2024/XIV-2588.md), 2024-05-07, paskelbta TAR 2024-05-13, i. k. 2024-08755
+Lietuvos Respublikos rinkimų kodekso 168 ir 170 straipsnių pakeitimo konstitucinis įstatymas
