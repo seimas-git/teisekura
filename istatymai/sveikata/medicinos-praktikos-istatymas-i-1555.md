@@ -401,7 +401,9 @@ GYDYTOJO PROFESINĖS TEISĖS, PAREIGOS IR ATSAKOMYBĖ. MEDICINOS PRAKTIKOS KONTR
 
 3) išduoti asmens sveikatos pažymėjimus (pažymas) teisės aktų nustatyta tvarka;
 
-4) atsisakyti teikti sveikatos priežiūros paslaugas, jei tai prieštarauja gydytojo profesinės etikos principams arba gali sukelti realų pavojų paciento ar gydytojo gyvybei, išskyrus atvejus, kai teikiama būtinoji medicinos pagalba;
+4) atsisakyti teikti sveikatos priežiūros paslaugas arba nutraukti šių paslaugų teikimą, jeigu šių paslaugų teikimas prieštarauja gydytojo profesinės etikos principams arba gali sukelti realų pavojų paciento ar gydytojo sveikatai ar gyvybei, išskyrus atvejus, kai teikiama būtinoji medicinos pagalba, taip pat kitais Lietuvos Respublikos pacientų teisių ir žalos sveikatai atlyginimo įstatyme nustatytais atvejais;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2615](../../pakeitimai/2024/XIV-2615.md), 2024-05-09, paskelbta TAR 2024-05-15, i. k. 2024-08907
 
 5) dalyvauti pagal įgytą profesinę kvalifikaciją gydytojų profesinių organizacijų veikloje, jeigu tam neprieštarauja kiti teisės aktai.
 
@@ -640,3 +642,8 @@ Lietuvos Respublikos medicinos praktikos įstatymo Nr. I-1555 1, 2 straipsnių p
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1509](../../pakeitimai/2022/XIV-1509.md), 2022-11-10, paskelbta TAR 2022-11-21, i. k. 2022-23357
 Lietuvos Respublikos medicinos praktikos įstatymo Nr. I-1555 1, 2, 3, 4 straipsnių ir priedo pakeitimo, Įstatymo papildymo nauju 1 priedu ir 2 priedu įstatymas
+
+18.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2615](../../pakeitimai/2024/XIV-2615.md), 2024-05-09, paskelbta TAR 2024-05-15, i. k. 2024-08907
+Lietuvos Respublikos medicinos praktikos įstatymo Nr. I-1555 9 straipsnio pakeitimo įstatymas
