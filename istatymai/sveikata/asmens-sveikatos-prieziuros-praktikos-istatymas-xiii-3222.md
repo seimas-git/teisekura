@@ -337,7 +337,9 @@ ASMENS SVEIKATOS PRIEŽIŪROS SPECIALISTO PROFESINĖS TEISĖS IR PAREIGOS, VEIKL
 
 11 straipsnis. Asmens sveikatos priežiūros specialisto profesinės teisės
 
-1. Asmens sveikatos priežiūros specialistas turi teisę atsisakyti teikti asmens sveikatos priežiūros paslaugas, jeigu tai prieštarauja asmens sveikatos priežiūros specialisto profesinės etikos principams arba gali sukelti realų pavojų paciento, asmens sveikatos priežiūros specialisto gyvybei, išskyrus atvejus, kai teikiama būtinoji medicinos pagalba.
+1. Asmens sveikatos priežiūros specialistas turi teisę atsisakyti teikti asmens sveikatos priežiūros paslaugas arba nutraukti šių paslaugų teikimą, jeigu šių paslaugų teikimas prieštarauja asmens sveikatos priežiūros specialisto profesinės etikos principams arba gali sukelti realų pavojų paciento, asmens sveikatos priežiūros specialisto sveikatai ar gyvybei, išskyrus atvejus, kai teikiama būtinoji medicinos pagalba, taip pat kitais Lietuvos Respublikos pacientų teisių ir žalos sveikatai atlyginimo įstatyme nustatytais atvejais.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2618](../../pakeitimai/2024/XIV-2618.md), 2024-05-09, paskelbta TAR 2024-05-15, i. k. 2024-08910
 
 2. Asmens sveikatos priežiūros specialistas turi ir kitų teisių, nustatytų kituose teisės aktuose, reglamentuojančiuose asmens sveikatos priežiūros praktiką.
 
@@ -433,3 +435,8 @@ Lietuvos Respublikos asmens sveikatos priežiūros praktikos įstatymo Nr. XIII-
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2043](../../pakeitimai/2023/XIV-2043.md), 2023-06-08, paskelbta TAR 2023-06-22, i. k. 2023-12408
 Lietuvos Respublikos asmens sveikatos priežiūros praktikos įstatymo Nr. XIII-3222 3 straipsnio pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2618](../../pakeitimai/2024/XIV-2618.md), 2024-05-09, paskelbta TAR 2024-05-15, i. k. 2024-08910
+Lietuvos Respublikos asmens sveikatos priežiūros praktikos įstatymo Nr. XIII-3222 11 straipsnio pakeitimo įstatymas
