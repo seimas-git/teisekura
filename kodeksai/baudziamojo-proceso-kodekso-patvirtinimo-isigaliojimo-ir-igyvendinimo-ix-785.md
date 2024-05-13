@@ -5712,9 +5712,10 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1200](../pakeitimai/2022/XI-1862--2022-12-01.md), 2022-06-28, paskelbta TAR 2022-07-15, i. k. 2022-15562
 
-5. Teismas, gavęs Lietuvos Respublikos bausmių vykdymo kodekso 89 straipsnyje arba Lietuvos Respublikos probacijos įstatymo 30 straipsnio 2 dalyje nurodytą laisvės atėmimo vietų įstaigos arba probacijos tarnybos teikimą, sprendimą dėl jo priima ne vėliau kaip per tris darbo dienas nuo šio teikimo gavimo dienos.
+5. Teismas, gavęs Lietuvos Respublikos bausmių vykdymo kodekso 89 straipsnyje arba Lietuvos Respublikos probacijos įstatymo 30 straipsnio 3 dalyje nurodytą laisvės atėmimo vietų įstaigos arba probacijos tarnybos teikimą, sprendimą dėl jo priima ne vėliau kaip per tris darbo dienas nuo šio teikimo gavimo dienos.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1200](../pakeitimai/2022/XI-1862--2022-12-01.md), 2022-06-28, paskelbta TAR 2022-07-15, i. k. 2022-15562
+[Nr. XIV-2591](../pakeitimai/2024/XIV-2574.md), 2024-05-07, paskelbta TAR 2024-05-13, i. k. 2024-08763
 
 6. Šio straipsnio 3, 4 ir 5 dalyse nurodytus klausimus teismas nagrinėja teismo posėdyje. Šiame posėdyje dalyvauja prokuroras ir institucijos, pateikusios teikimą, atstovas. Į teismo posėdį šaukiamas nuteistasis arba jo atstovas pagal įstatymą ir gynėjas, tačiau šių asmenų neatvykimas nesustabdo klausimo nagrinėjimo.
 
@@ -5756,7 +5757,9 @@ Straipsnio pakeitimai:
 
 6. Nuteistajam, kuris lygtinai paleistas iš laisvės atėmimo vietų įstaigos remiantis Lietuvos Respublikos bausmių vykdymo kodekso 82 straipsniu, probacijos sąlygas pakeičia arba lygtinį paleidimą panaikina ir nuteistąjį pasiunčia atlikti likusios nuosprendžiu paskirtos laisvės atėmimo bausmės dalies nuteistojo gyvenamosios vietos apylinkės teismas probacijos tarnybos teikimu šio Kodekso 362 straipsnyje nustatyta tvarka.
 
-7. Teismas, gavęs Lietuvos Respublikos probacijos įstatymo 30 straipsnio 2 dalyje nurodytą probacijos tarnybos teikimą, sprendimą dėl jo priima ne vėliau kaip per tris darbo dienas nuo šio teikimo gavimo dienos.
+7. Teismas, gavęs Lietuvos Respublikos probacijos įstatymo 30 straipsnio 3 dalyje nurodytą probacijos tarnybos teikimą, sprendimą dėl jo priima ne vėliau kaip per tris darbo dienas nuo šio teikimo gavimo dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2591](../pakeitimai/2024/XIV-2574.md), 2024-05-07, paskelbta TAR 2024-05-13, i. k. 2024-08763
 
  Straipsnio pakeitimai:
 [Nr. IX-2336](../pakeitimai/2004/IX-2336.md), 2004-07-08, Žin., 2004, Nr. 115-4276 (2004-07-24)
@@ -7994,3 +7997,13 @@ Lietuvos Respublikos baudžiamojo proceso kodekso 55 straipsnio pakeitimo įstat
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2499](../pakeitimai/2024/XIV-2499.md), 2024-03-21, paskelbta TAR 2024-03-26, i. k. 2024-05372
 Lietuvos Respublikos baudžiamojo proceso kodekso 21, 22 ir 189-1 straipsnių pakeitimo įstatymas
+
+74.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2574](../pakeitimai/2024/XIV-2574.md), 2024-04-25, paskelbta TAR 2024-05-02, i. k. 2024-08215
+Lietuvos Respublikos baudžiamojo proceso kodekso 53, 217, 307, 338, 357, 389, 392, 405 straipsnių pakeitimo ir Kodekso papildymo 357-1 straipsniu įstatymas
+
+75.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2591](../pakeitimai/2024/XIV-2574.md), 2024-05-07, paskelbta TAR 2024-05-13, i. k. 2024-08763
+Lietuvos Respublikos baudžiamojo proceso kodekso 358 ir 360 straipsnių pakeitimo įstatymas
