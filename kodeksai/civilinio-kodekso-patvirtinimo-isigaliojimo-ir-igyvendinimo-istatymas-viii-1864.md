@@ -8105,7 +8105,9 @@ Straipsnio pakeitimai:
 
 4.103 straipsnis. Statybos, pažeidžiančios teisės aktų reikalavimus, civilinės teisinės pasekmės
 
-1. Jeigu statinys (jo dalis) yra pastatytas ar statomas savavališkai arba ne savavališkai, tačiau pažeidžiant statinio projekto sprendinius ar teisės aktų reikalavimus, tai tokiu statiniu (jo dalimi) naudotis ar juo disponuoti (parduoti, padovanoti, išnuomoti ar pan.) draudžiama. Koks statinys (jo dalis) yra pastatytas ar statomas savavališkai, nustato įstatymai.
+1. Jeigu statinys (jo dalis) yra pastatytas ar statomas savavališkai arba ne savavališkai, tačiau pažeidžiant teisės aktų reikalavimus, tai tokiu statiniu (jo dalimi) naudotis ar juo disponuoti (jį parduoti, padovanoti, išnuomoti ar pan.) draudžiama. Koks statinys (jo dalis) yra pastatytas ar statomas savavališkai, nustato įstatymai.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2623](../pakeitimai/2024/XIV-2623.md), 2024-05-09, paskelbta TAR 2024-05-15, i. k. 2024-08913
 
 2. Asmenys, kurių teisės ir interesai yra pažeidžiami, ir kiti įstatymų įgalioti asmenys dėl šio straipsnio 1 dalyje nurodytų pažeidimų turi teisę kreiptis į teismą.
 
@@ -21297,3 +21299,8 @@ Lietuvos Respublikos civilinio kodekso 3.210, 3.241, 3.246, 3.250, 3.260, 3.262,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2256](../pakeitimai/2023/XIV-2256.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22987
 Lietuvos Respublikos civilinio kodekso 2.104 straipsnio pakeitimo įstatymas
+
+73.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2623](../pakeitimai/2024/XIV-2623.md), 2024-05-09, paskelbta TAR 2024-05-15, i. k. 2024-08913
+Lietuvos Respublikos civilinio kodekso 4.103 straipsnio pakeitimo įstatymas
