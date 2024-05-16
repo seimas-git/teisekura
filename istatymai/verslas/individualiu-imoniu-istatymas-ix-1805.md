@@ -89,7 +89,9 @@ Be Civilinio kodekso 2.66 straipsnyje išvardytų duomenų, juridinių asmenų r
 
 1) įregistravimo data;
 
-2) individualios įmonės savininko duomenys (vardas, pavardė, asmens kodas, gyvenamoji vieta);
+2) individualios įmonės savininko duomenys (vardas, pavardė, asmens kodas, korespondencijos adresas);
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2638](../../pakeitimai/2024/XIV-2638.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09674
 
 3) veiklos laikotarpis, jeigu jis yra ribotas;
 
@@ -239,7 +241,9 @@ Straipsnio dalies pakeitimai:
 
 4. Be kitų šiame Įstatyme ir Civiliniame kodekse nustatytų pareigų, individualios įmonės likvidatorius privalo:
 
-1) pranešti juridinių asmenų registrui apie sprendimą likviduoti individualią įmonę, pateikti sprendimą patvirtinantį dokumentą ir pranešti duomenis apie save (vardą, pavardę, asmens kodą, gyvenamąją vietą) ne vėliau kaip pirmą viešo paskelbimo apie individualios įmonės likvidavimą dieną;
+1) pranešti juridinių asmenų registrui apie sprendimą likviduoti individualią įmonę, pateikti sprendimą patvirtinantį dokumentą ir duomenis apie save (vardą, pavardę, asmens kodą, korespondencijos adresą) ne vėliau kaip pirmą viešo paskelbimo apie individualios įmonės likvidavimą dieną;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2638](../../pakeitimai/2024/XIV-2638.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09674
 
 2) sudaryti likvidavimo laikotarpio pradžios individualios įmonės balansą;
 
@@ -293,3 +297,8 @@ Lietuvos Respublikos individualių įmonių įstatymo 4, 5, 6 straipsnių pakeit
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XI-2160](../../pakeitimai/2012/XI-2160.md), 2012-06-29, Žin., 2012, Nr. 83-4334 (2012-07-14), i. k. 1121010ISTA0XI-2160
 Lietuvos Respublikos individualių įmonių įstatymo 11 straipsnio pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2638](../../pakeitimai/2024/XIV-2638.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09674
+Lietuvos Respublikos individualių įmonių įstatymo Nr. IX-1805 5 ir 13 straipsnių pakeitimo įstatymas
