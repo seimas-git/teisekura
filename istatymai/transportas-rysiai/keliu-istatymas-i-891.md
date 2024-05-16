@@ -247,6 +247,10 @@ KELIŲ TIESIMAS IR PRIEŽIŪRA
 
 3. Reikalavimus asmenims, turintiems teisę projektuoti, tiesti, statyti, rekonstruoti, taisyti (remontuoti), prižiūrėti valstybinės reikšmės kelius, nustato Susisiekimo ministerija ar jos įgaliota institucija.
 
+4. Keliai projektuojami, tiesiami, statomi, rekonstruojami, taisomi (remontuojami) ir prižiūrimi  Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka taikant statinio informacinio modeliavimo metodus sudėtingiems konstrukciniams kelių elementams: viadukams, estakadoms, tiltams, dviejų lygių sankryžoms, sankirtoms ir pan. Automobilių kelių objektams, kurie erdvinių duomenų rinkinyje išreiškiami linijiniu grafiniu elementu ir kurie savyje neturi konstrukcinių elementų (nėra sudėtingų mazgų ar kitų susikirtimų), taikomi Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka nustatyti minimalūs statinio informacinio modeliavimo metodų taikymo reikalavimai.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2663](../../pakeitimai/2024/XIV-2663.md), 2024-05-16, paskelbta TAR 2024-05-29, i. k. 2024-09622
+
 9 straipsnis. Kelių kategorijos nustatymas
 
 Kelių kategorijos nustatomos atsižvelgiant į kelių funkcinę paskirtį, transporto priemonių eismo pralaidumą ir kelių padėtį gyvenamųjų vietovių atžvilgiu bei vadovaujantis aplinkos ministro ir susisiekimo ministro nustatyta tvarka ir kriterijais. Kelio kategoriją priskiria kelio savininkai ar valdytojai: valstybinės reikšmės kelių kategorijas priskiria akcinė bendrovė Lietuvos automobilių kelių direkcija, vietinės reikšmės viešųjų kelių kategorijas – savivaldybės, o vidaus kelių – juridiniai ar fiziniai asmenys.
@@ -716,3 +720,8 @@ Lietuvos Respublikos kelių įstatymo Nr. I-891 11 straipsnio pakeitimo įstatym
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2313](../../pakeitimai/2023/XIV-2132.md), 2023-12-05, paskelbta TAR 2023-12-14, i. k. 2023-24181
 Lietuvos Respublikos kelių įstatymo Nr. I-891 17 straipsnio pakeitimo įstatymo Nr. XIII-3421 2 straipsnio pakeitimo įstatymas
+
+28.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2663](../../pakeitimai/2024/XIV-2663.md), 2024-05-16, paskelbta TAR 2024-05-29, i. k. 2024-09622
+Lietuvos Respublikos kelių įstatymo Nr. I-891 8 straipsnio pakeitimo įstatymas
