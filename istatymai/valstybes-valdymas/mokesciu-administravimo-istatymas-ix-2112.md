@@ -918,9 +918,10 @@ Straipsnio pakeitimai:
 
 3) juridinis asmuo ir (ar) jo vadovas arba individualia veikla užsiimantis asmuo per paskutinius 3 metus iki jo vertinimo dienos įsiteisėjusiu apkaltinamuoju nuosprendžiu nebuvo nuteistas už sukčiavimą, neteisėtą praturtėjimą, nusikalstamą veiką ekonomikai ir verslo tvarkai, nusikalstamą veiką finansų sistemai, ir
 
-4) juridinio asmens vadovui ar kitam atsakingam asmeniui arba individualia veikla užsiimančiam asmeniui per paskutinius vienus metus iki jo vertinimo dienos nebuvo paskirta 1 500 eurų ar didesnė bauda už padarytą administracinį nusižengimą, numatytą Administracinių nusižengimų kodekso 961, 99, 127, 132, 134, 137, 143, 150, 151, 158, 159, 160, 162, 163, 164, 165, 166, 167, 170, 171, 172, 173, 174, 176, 187, 188, 1881, 1883, 1884, 190, 192, 193, 198, 205, 207, 2071, 208, 209, 210, 211, 212, 213, 214, 215, 218, 223, 3621, 505 straipsniuose.
+4) juridinio asmens vadovui ar kitam atsakingam asmeniui arba individualia veikla užsiimančiam asmeniui per paskutinius vienus metus iki jo vertinimo dienos nebuvo paskirta 1 500 eurų ar didesnė bauda už padarytą administracinį nusižengimą, numatytą Administracinių nusižengimų kodekso 99, 127, 132, 134, 137, 143, 150, 151, 158, 159, 160, 162, 163, 164, 165, 166, 167, 170, 171, 172, 173, 174, 176, 187, 188, 1881, 1883, 1884, 190, 192, 193, 198, 205, 207, 2071, 208, 209, 210, 211, 212, 213, 214, 215, 218, 223, 3621, 505 straipsniuose.
 Straipsnio punkto pakeitimai:
 [Nr. XIV-1950](../../pakeitimai/2023/XIV-761--2024-01-01.md), 2023-05-11, paskelbta TAR 2023-05-23, i. k. 2023-09694
+[Nr. XIV-2655](../../pakeitimai/2024/XIV-2655.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09693
 
 2. Šio straipsnio 1 dalyje nurodytų fizinio asmens duomenų, kuriems taikytinas 2016 m. balandžio 27 d. Europos Parlamento ir Tarybos reglamentas (ES) 2016/679 dėl fizinių asmenų apsaugos tvarkant asmens duomenis ir dėl laisvo tokių duomenų judėjimo ir kuriuo panaikinama Direktyva 95/46/EB (Bendrasis duomenų apsaugos reglamentas), valdytoja yra Valstybinė mokesčių inspekcija, šie duomenys tvarkomi ir naudojami šio Įstatymo 25 straipsnio 1 dalies 7, 9, 10, 11, 16, 17, 19 ir 21 punktuose bei 26 straipsnio 1 dalies 2, 3, 4, 7, 8, 9, 10, 11, 12 ir 13 punktuose nurodytoms mokesčių administratoriaus funkcijoms atlikti ir 33 straipsnyje nurodytoms teisėms įgyvendinti, taip pat siekiant užtikrinti Lietuvos Respublikos viešųjų pirkimų įstatymo 46 straipsnio nuostatų, reglamentuojančių tiekėjo pašalinimo iš pirkimo procedūros pagrindus, įgyvendinimą bei siekiant užtikrinti Lietuvos Respublikos labdaros ir paramos įstatymo 13 straipsnio nuostatų, reglamentuojančių paramos gavėjo statuso suteikimą ir panaikinimą, įgyvendinimą. Fizinio asmens duomenų tvarkymo terminas yra 10 metų.
 
@@ -3388,3 +3389,8 @@ Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 148 straips
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2147](../../pakeitimai/2023/XIV-2147.md), 2023-06-29, paskelbta TAR 2023-07-05, i. k. 2023-14043
 Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 61-3 straipsnio pakeitimo įstatymas
+
+42.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2655](../../pakeitimai/2024/XIV-2655.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09693
+Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 40-1 straipsnio pakeitimo įstatymas
