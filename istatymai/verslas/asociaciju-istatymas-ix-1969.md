@@ -89,7 +89,9 @@ Papildyta straipsnio punktu:
 
 2. Asociaciją registruoti galima, jei sudaryta steigimo sutartis, sušauktas asociacijos steigiamasis susirinkimas, priimti asociacijos įstatai ir sudarytas bent vienas valdymo organas bei įvykdytos kitos steigimo sutartyje nustatytos prievolės.
 
-3. Asociacijai įregistruoti juridinių asmenų registre šiam registrui pateikiami steigimo sutartis, asociacijos įstatai ir kiti Civilinio kodekso 2.64 straipsnyje nurodyti dokumentai.
+3. Asociacijai įregistruoti juridinių asmenų registre šiam registrui pateikiami steigimo sutartis, asociacijos įstatai arba teisės akto, kuriuo tvirtinami steigiamos asociacijos įstatai, identifikacinis kodas Teisės aktų registre ir kiti Civilinio kodekso 2.64 straipsnyje nurodyti dokumentai.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2631](../../pakeitimai/2024/XIV-2631.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09666
 
 4. Asociacija laikoma įsteigta nuo įregistravimo juridinių asmenų registre.
 
@@ -390,9 +392,15 @@ Straipsnio punkto pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2102](../../pakeitimai/2023/XIV-2102.md), 2023-06-29, paskelbta TAR 2023-07-05, i. k. 2023-13996
 
-6. Įstatų pakeitimai įsigalioja nuo jų įregistravimo juridinių asmenų registre. Kartu su įstatų pakeitimais asociacija juridinių asmenų registrui turi pateikti visą pakeistų asociacijos įstatų tekstą (naują redakciją).
+6. Neteko galios nuo 2025-01-15
+Straipsnio dalies naikinimas:
+[Nr. XIV-2631](../../pakeitimai/2024/XIV-2631.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09666
 
 7. Įstatus pasirašiusių fizinių asmenų parašų tikrumas notaro netvirtinamas.
+
+8. Jeigu asociacijos steigėjos yra tik valstybė ir savivaldybės ar tik savivaldybės, šio straipsnio 4, 5 ir 7 dalys netaikomos.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2631](../../pakeitimai/2024/XIV-2631.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09666
 
 13 straipsnis. Asociacijos nariai
 
