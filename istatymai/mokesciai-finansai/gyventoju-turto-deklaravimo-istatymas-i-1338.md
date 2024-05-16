@@ -17,7 +17,7 @@ BENDROSIOS NUOSTATOS
 
 1 straipsnis. Įstatymo paskirtis
 
-Šis Įstatymas nustato gyventojams nuosavybės teise priklausančio turto ir turimų piniginių lėšų (toliau – turtas) deklaravimą, taip pat turto (įskaitant gautas pajamas) deklaravimą, aukojant politinėms partijoms ar politinės kampanijos dalyviams, kreipiantis dėl piniginės socialinės paramos skyrimo, paramos būstui įsigyti ar išsinuomoti arba finansinės paskatos pirmąjį būstą įsigyjančioms jaunoms šeimoms gavimo.
+Šis Įstatymas nustato gyventojams nuosavybės teise priklausančio turto ir turimų piniginių lėšų (toliau – turtas) deklaravimą, taip pat turto (įskaitant gautas pajamas) deklaravimą, aukojant savo rinkimų politinei kompanijai finansuoti, kreipiantis dėl piniginės socialinės paramos skyrimo, paramos būstui įsigyti ar išsinuomoti arba finansinės paskatos pirmąjį būstą įsigyjančioms jaunoms šeimoms gavimo.
 Straipsnio pakeitimai:
 [Nr. XI-819](../../pakeitimai/2010/XI-819.md), 2010-05-18, Žin., 2010, Nr. 63-3097 (2010-05-31)
 [Nr. XI-1052](../../pakeitimai/2010/XI-1052.md), 2010-10-12, Žin., 2010, Nr. 125-6377 (2010-10-23)
@@ -25,6 +25,7 @@ Straipsnio pakeitimai:
 
 Straipsnio pakeitimai:
 [Nr. XIII-1282](../../pakeitimai/2018/XIII-1282.md), 2018-06-21, paskelbta TAR 2018-06-27, i. k. 2018-10534
+[Nr. XIV-2664](../../pakeitimai/2024/XIV-2664.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09705
 
 II SKYRIUS
 TURTO DEKLARAVIMAS
@@ -35,11 +36,15 @@ TURTO DEKLARAVIMAS
 
 1) valstybės politikai ir jų šeimos nariai;
 
-2) kandidatai į valstybės politikus ir jų šeimos nariai;
+2) kandidatai į valstybės politikus;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2664](../../pakeitimai/2024/XIV-2664.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09705
 
 3) Europos Parlamento nariai, išrinkti nuo Lietuvos Respublikos (toliau – Europos Parlamento nariai), ir jų šeimos nariai;
 
-4) kandidatai į Europos Parlamento narius, renkamus nuo Lietuvos Respublikos (toliau – kandidatai į Europos Parlamento narius), ir jų šeimos nariai;
+4) kandidatai į Europos Parlamento narius, renkamus nuo Lietuvos Respublikos (toliau – kandidatai į Europos Parlamento narius);
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2664](../../pakeitimai/2024/XIV-2664.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09705
 
 5) valstybės tarnautojai ir jų šeimos nariai, antstoliai ir jų šeimos nariai, notarai ir jų šeimos nariai;
 
@@ -96,9 +101,10 @@ Straipsnio punkto pakeitimai:
 
 26) šio Įstatymo 3 straipsnio 2 dalyje nurodytą turtą turintys sulaukę 18 metų nuolatiniai Lietuvos gyventojai, taip pat sulaukę 18 metų ir vyresni asmenys, Lietuvos Respublikos įstatymo „Dėl užsieniečių teisinės padėties“ nustatyta tvarka įgiję teisę nuolat gyventi Lietuvoje;
 
-27) asmenys, aukojantys savarankiškam politinės kampanijos dalyviui, ir jų šeimos nariai, išskyrus asmenis, kurių auka (aukų suma) vienam savarankiškam politinės kampanijos dalyviui per politinę kampaniją neviršija 12 eurų;
+27) turtą, nurodytą šio Įstatymo 3 straipsnio 11 dalyje, – savo rinkimų politinei kampanijai finansuoti aukojantys kandidatai vienmandatėse rinkimų apygardose ir referendumo iniciatoriai;
 Straipsnio punkto pakeitimai:
 [Nr. XII-1136](../../pakeitimai/2014/XII-1136.md), 2014-09-23, paskelbta TAR 2014-10-02, i. k. 2014-13465
+[Nr. XIV-2664](../../pakeitimai/2024/XIV-2664.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09705
 
 28) gyventojai, pageidaujantys gauti paramą būstui įsigyti ar išsinuomoti pagal Lietuvos Respublikos paramos būstui įsigyti ar išsinuomoti įstatymą arba finansinę paskatą pirmąjį būstą įsigyjančioms jaunoms šeimoms pagal Lietuvos Respublikos finansinės paskatos pirmąjį būstą įsigyjančioms jaunoms šeimoms įstatymą, ir jų šeimos nariai;
 Straipsnio punkto pakeitimai:
@@ -132,18 +138,20 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XIV-1991](../../pakeitimai/2023/XIV-1991.md), 2023-05-25, paskelbta TAR 2023-06-09, i. k. 2023-11561
 
-37) politinės partijos nariai ir jų šeimos nariai, išskyrus asmenis, kurių politinės partijos nario mokestis per kalendorinius metus neviršija 360 eurų;
+37) politinės organizacijos nariai, išskyrus asmenis, kurių politinės organizacijos nario mokestis per kalendorinius metus neviršija 360 eurų;
 Straipsnio punkto pakeitimai:
 [Nr. XII-1136](../../pakeitimai/2014/XII-1136.md), 2014-09-23, paskelbta TAR 2014-10-02, i. k. 2014-13465
+[Nr. XIV-2664](../../pakeitimai/2024/XIV-2664.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09705
 
 38) žvalgybos kontrolieriai ir jų šeimos nariai.
 Papildyta straipsnio punktu:
 [Nr. XIV-874](../../pakeitimai/2021/XIV-874.md), 2021-12-23, paskelbta TAR 2021-12-25, i. k. 2021-26911
 
-2. Šio straipsnio 1 dalies 1–23, 29–36 ir 38 punktuose nurodyti asmenys privalo deklaruoti turtą tik tuo atveju, jeigu jie yra nuolatiniai Lietuvos gyventojai. Šio straipsnio 1 dalies 1–24, 27–35, 37 ir 38 punktuose nurodytais šeimos nariais laikomi sutuoktiniai ir kartu gyvenantys vaikai (įvaikiai) iki 18 metų, kurie privalo deklaruoti turtą tik tuo atveju, jeigu jie yra nuolatiniai Lietuvos gyventojai. Nuolatinis Lietuvos gyventojas yra fizinis asmuo, kuris laikomas nuolatiniu Lietuvos gyventoju pagal Lietuvos Respublikos gyventojų pajamų mokesčio įstatymą. Šio straipsnio 1 dalies 28 punkte nurodytų gyventojų šeimos nariais taip pat laikomi nedirbantys asmenys nuo 18 iki 24 metų, kurie mokosi bendrojo ugdymo mokyklose, profesinio mokymo įstaigose ar aukštosiose mokyklose pagal dieninės ir nuolatinės studijų formų programas, asmenys laikotarpiu nuo bendrojo ugdymo mokyklų baigimo dienos iki tų pačių metų rugsėjo 1 dienos, taip pat asmenys, teismo tvarka pripažinti šeimos nariais, ir sutuoktinių ar vienišo asmens kartu gyvenantys tėvai (įtėviai).
+2. Šio straipsnio 1 dalies 1–23, 29–36 ir 38 punktuose nurodyti asmenys privalo deklaruoti turtą tik tuo atveju, jeigu jie yra nuolatiniai Lietuvos gyventojai. Šio straipsnio 1 dalies 1, 3, 5–24, 28–35 ir 38 punktuose nurodytais šeimos nariais laikomi sutuoktiniai ir kartu gyvenantys vaikai (įvaikiai) iki 18 metų, kurie privalo deklaruoti turtą tik tuo atveju, jeigu jie yra nuolatiniai Lietuvos gyventojai. Nuolatinis Lietuvos gyventojas yra fizinis asmuo, kuris laikomas nuolatiniu Lietuvos gyventoju pagal Lietuvos Respublikos gyventojų pajamų mokesčio įstatymą. Šio straipsnio 1 dalies 28 punkte nurodytų gyventojų šeimos nariais taip pat laikomi nedirbantys asmenys nuo 18 iki 24 metų, kurie mokosi bendrojo ugdymo mokyklose, profesinio mokymo įstaigose ar aukštosiose mokyklose pagal dieninės ir nuolatinės studijų formų programas, asmenys laikotarpiu nuo bendrojo ugdymo mokyklų baigimo dienos iki tų pačių metų rugsėjo 1 dienos, taip pat asmenys, teismo tvarka pripažinti šeimos nariais, ir sutuoktinių ar vienišo asmens kartu gyvenantys tėvai (įtėviai).
 Straipsnio dalies pakeitimai:
 [Nr. XII-1587](../../pakeitimai/2015/XII-1587.md), 2015-03-26, paskelbta TAR 2015-04-13, i. k. 2015-05702
 [Nr. XIV-874](../../pakeitimai/2021/XIV-874.md), 2021-12-23, paskelbta TAR 2021-12-25, i. k. 2021-26911
+[Nr. XIV-2664](../../pakeitimai/2024/XIV-2664.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09705
 
 3. Nepilnamečių šeimos narių turtą deklaruoja vienas iš tėvų (įtėvių).
 
@@ -196,9 +204,10 @@ Straipsnio pakeitimai:
 
 3 straipsnis. Deklaruojamas turtas
 
-1. Šio Įstatymo 2 straipsnio 1 dalies 1–24, 27–38 punktuose nurodyti gyventojai privalo deklaruoti šį savo turimą turtą:
+1. Šio Įstatymo 2 straipsnio 1 dalies 1–24, 28–38 punktuose nurodyti gyventojai privalo deklaruoti šį savo turimą turtą:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-874](../../pakeitimai/2021/XIV-874.md), 2021-12-23, paskelbta TAR 2021-12-25, i. k. 2021-26911
+[Nr. XIV-2664](../../pakeitimai/2024/XIV-2664.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09705
 
 1) nekilnojamąjį daiktą, įskaitant nebaigtą statyti statinį;
 
@@ -218,6 +227,10 @@ Straipsnio dalies pakeitimai:
 [Nr. XII-1136](../../pakeitimai/2014/XII-1136.md), 2014-09-23, paskelbta TAR 2014-10-02, i. k. 2014-13465
 [Nr. XII-1216](../../pakeitimai/2014/XII-1136.md), 2014-10-09, paskelbta TAR 2014-10-30, i. k. 2014-15179
 
+11. Šio Įstatymo 2 straipsnio 1 dalies 27 punkte nurodyti gyventojai privalo deklaruoti bankuose ir kitose kredito įstaigose, taip pat ne bankuose ir kitose ne kredito įstaigose turimas lėšas (įskaitant turimas pasiskolintas lėšas).
+Papildyta straipsnio dalimi:
+[Nr. XIV-2664](../../pakeitimai/2024/XIV-2664.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09705
+
 2. Šio Įstatymo 2 straipsnio 1 dalies 26 punkte nurodyti gyventojai privalo deklaruoti šį savo turimą turtą:
 
 1) nekilnojamąjį daiktą, įskaitant nebaigtą statyti statinį, kurių nuosavybės teisės nėra įregistruotos Lietuvos Respublikos nekilnojamojo turto registre;
@@ -231,11 +244,15 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XII-1136](../../pakeitimai/2014/XII-1136.md), 2014-09-23, paskelbta TAR 2014-10-02, i. k. 2014-13465
 
-3. Deklaruojamas Lietuvos Respublikoje ir užsienio valstybėse esantis šio straipsnio 1 ir 2 dalyse nurodytas turtas.
+3. Deklaruojamas Lietuvos Respublikoje ir užsienio valstybėse esantis šio straipsnio 1, 11 ir 2 dalyse nurodytas turtas.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2664](../../pakeitimai/2024/XIV-2664.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09705
 
 4. Turtas, gautas už suteiktą pagalbą slaptai bendradarbiaujant su kriminalinės žvalgybos subjektais, žvalgybos institucijomis ir kitais įstatymų nustatytais atvejais, nedeklaruojamas.
 
-5. Šio Įstatymo 2 straipsnio 1 dalies 24, 27, 28 ir 37 punktuose nurodyti gyventojai deklaruoja ir gautas pajamas.
+5. Šio Įstatymo 2 straipsnio 1 dalies 24, 28 ir 37 punktuose nurodyti gyventojai deklaruoja ir gautas pajamas.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2664](../../pakeitimai/2024/XIV-2664.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09705
 
 Straipsnio pakeitimai:
 [Nr. XI-684](../../pakeitimai/2010/IX-1911--2010-03-02.md), 2010-02-11, Žin., 2010, Nr. 25-1178 (2010-03-02)
@@ -284,7 +301,9 @@ Straipsnio pakeitimai:
 
 6 straipsnis. Kandidatų į tam tikras pareigas, išrinktų arba paskirtų į pareigas valstybės politikų ir Europos Parlamento narių, asmenų, priimtų arba paskirtų į tam tikras pareigas, nustojusių eiti pareigas valstybės politikų ir Europos Parlamento narių, iš pareigų atleistų tam tikrų asmenų ir jų šeimos narių turto deklaravimas
 
-1. Kandidatai į valstybės politikus bei į Europos Parlamento narius ir jų šeimos nariai privalo deklaruoti kalendorinių metų, einančių prieš kalendorinius metus, kuriais kandidatuojama, gruodžio 31 dieną turimą turtą. Šiems gyventojams vietos mokesčio administratorius per 15 darbo dienų nuo deklaracijos pateikimo dienos išduoda Vyriausiosios rinkimų komisijos patvirtintos formos pagrindinių deklaracijos duomenų išrašus, kuriuos jie privalo pateikti Vyriausiajai rinkimų komisijai ar apygardos rinkimų komisijai.
+1. Kandidatai į valstybės politikus bei į Europos Parlamento narius privalo deklaruoti kalendorinių metų, einančių prieš kalendorinius metus, kuriais kandidatuojama, gruodžio 31 dieną turimą turtą. Šiems gyventojams vietos mokesčio administratorius per 15 darbo dienų nuo deklaracijos pateikimo dienos išduoda Vyriausiosios rinkimų komisijos patvirtintos formos pagrindinių deklaracijos duomenų išrašus, kuriuos jie privalo pateikti Vyriausiajai rinkimų komisijai ar apygardos rinkimų komisijai.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2664](../../pakeitimai/2024/XIV-2664.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09705
 
 2. Kandidatai į pareigas, nurodytas šio Įstatymo 2 straipsnio 1 dalies 5–23, 29–35 punktuose, išskyrus tuos, kurie yra deklaravę kalendorinių metų, einančių prieš kalendorinius metus, kuriais yra kandidatuojama į minėtas pareigas, gruodžio 31 dieną turimą turtą, privalo deklaruoti kalendorinių metų, einančių prieš kalendorinius metus, kuriais kandidatuojama, gruodžio 31 dieną turimą turtą. Šie gyventojai turto deklaracijas vietos mokesčio administratoriui pateikia per 7 kalendorines dienas nuo prašymo kandidatuoti į minėtas pareigas pateikimo dienos.
 
@@ -341,23 +360,16 @@ Straipsnio pakeitimai:
 Straipsnio pakeitimai:
 [Nr. XI-1278](../../pakeitimai/2011/XI-1278.md), 2011-03-15, Žin., 2011, Nr. 37-1757 (2011-03-29)
 
-72 straipsnis. Asmenų, aukojančių savarankiškam politinės kampanijos dalyviui, ir jų šeimos narių turto (įskaitant gautas pajamas) deklaravimas
+72 straipsnis. Kandidatų vienmandatėse rinkimų apygardose ir referendumo iniciatorių, aukojančių savo rinkimų politinei kampanijai finansuoti, turto deklaravimas
 
-1. Asmenys, prieš suteikdami auką savarankiškam politinės kampanijos dalyviui, ir jų šeimos nariai deklaruoja paskutinių praėjusių kalendorinių metų, einančių prieš metus, kuriais jie aukoja savarankiškam politinės kampanijos dalyviui, gruodžio 31 dieną turėtą turtą (įskaitant gautas pajamas), kai auka teikiama po gegužės 1 dienos, arba užpraeitų kalendorinių metų gruodžio 31 dieną turėtą turtą (įskaitant gautas pajamas), kai auka teikiama iki gegužės 1 dienos, pateikdami mokesčio administratoriui vieną deklaracijos egzempliorių. Šių gyventojų pageidavimu gali būti pateikiami du deklaracijos egzemplioriai. Vienas iš jų su žyma, kad deklaracija yra pateikta, grąžinamas deklaraciją pateikusiam gyventojui.
-Straipsnio dalies pakeitimai:
-[Nr. XII-1212](../../pakeitimai/2014/XII-1212.md), 2014-10-07, paskelbta TAR 2014-10-17, i. k. 2014-14275
+1. Kandidatai vienmandatėse rinkimų apygardose ir referendumų iniciatoriai, prieš suteikdami auką savo rinkimų politinei kampanijai finansuoti, deklaruoja paskutinių praėjusių kalendorinių metų, einančių prieš metus, kuriais jie aukoja savo rinkimų politinei kampanijai finansuoti, gruodžio 31 dieną turėtą turtą, kai auką jie teikia po gegužės 1 dienos, arba užpraeitų kalendorinių metų gruodžio 31 dieną turėtą turtą, kai auką jie teikia iki gegužės 1 dienos, pateikdami mokesčio administratoriui vieną deklaracijos egzempliorių. Šių gyventojų pageidavimu gali būti pateikiami du deklaracijos egzemplioriai. Vienas iš jų su žyma, kad deklaracija yra pateikta, grąžinamas deklaraciją pateikusiam gyventojui.
 
 2. Deklaracija pateikiama likus ne mažiau kaip 10 darbo dienų iki aukos suteikimo.
 
-3. Asmenys, šiame įstatyme nustatyta tvarka deklaravę šio straipsnio 1 dalyje nurodytų kalendorinių metų gruodžio 31 dieną turėtą turtą ir pajamas, prieš suteikdami auką savarankiškam politinės kampanijos dalyviui pakartotinai tų kalendorinių metų deklaracijos neteikia.
-Straipsnio dalies pakeitimai:
-[Nr. XII-1212](../../pakeitimai/2014/XII-1212.md), 2014-10-07, paskelbta TAR 2014-10-17, i. k. 2014-14275
+3. Kandidatai vienmandatėse rinkimų apygardose ir referendumų iniciatoriai, šiame įstatyme nustatyta tvarka deklaravę šio straipsnio 1 dalyje nurodytų kalendorinių metų gruodžio 31 dieną turėtą turtą, prieš suteikdami auką savo rinkimų politinei kampanijai finansuoti pakartotinai tų kalendorinių metų deklaracijos neteikia.
 
-Įstatymas papildytas straipsniu:
-[Nr. XI-819](../../pakeitimai/2010/XI-819.md), 2010-05-18, Žin., 2010, Nr. 63-3097 (2010-05-31)
 Straipsnio pakeitimai:
-[Nr. XI-1780](../../pakeitimai/2011/XI-1780.md), 2011-12-06, Žin., 2011, Nr. 153-7208 (2011-12-15)
-[Nr. XI-2100](../../pakeitimai/2012/XI-2100.md), 2012-06-21, Žin., 2012, Nr. 78-4022 (2012-07-04)
+[Nr. XIV-2664](../../pakeitimai/2024/XIV-2664.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09705
 
 III SKYRIUS
 BAIGIAMOSIOS NUOSTATOS
@@ -410,10 +422,10 @@ Straipsnio pakeitimai:
 
 11 straipsnis. Deklaracijai užpildyti reikalingų pažymų parengimas
 
-Bankai, kitos kredito įstaigos ir kiti Lietuvos Respublikos juridiniai asmenys šio Įstatymo 2 straipsnio 1 dalyje nurodytų gyventojų prašymu išduoda pažymas apie gyventojo turimą šio Įstatymo 3 straipsnio 1 dalies 3–5 punktuose nurodytą turtą. Pažymos parengiamos ir išduodamos nemokamai per 10 darbo dienų nuo prašymo gavimo dienos.
+Bankai, kitos kredito įstaigos ir kiti Lietuvos Respublikos juridiniai asmenys šio Įstatymo 2 straipsnio 1 dalyje nurodytų gyventojų prašymu išduoda pažymas apie gyventojo turimą šio Įstatymo 3 straipsnio 1 dalies 3–5 punktuose ir 11 dalyje nurodytą turtą. Pažymos parengiamos ir išduodamos nemokamai per 10 darbo dienų nuo prašymo gavimo dienos.
 
-Įstatymas papildytas straipsniu:
-[Nr. IX-2060](../../pakeitimai/2004/IX-2060.md), 2004-03-16, Žin., 2004, Nr. 47-1551 (2004-03-30)
+Straipsnio pakeitimai:
+[Nr. XIV-2664](../../pakeitimai/2024/XIV-2664.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09705
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
@@ -663,3 +675,8 @@ Lietuvos Respublikos gyventojų turto deklaravimo įstatymo Nr. I-1338 2, 3, 5, 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1991](../../pakeitimai/2023/XIV-1991.md), 2023-05-25, paskelbta TAR 2023-06-09, i. k. 2023-11561
 Lietuvos Respublikos gyventojų turto deklaravimo įstatymo Nr. I-1338 2 straipsnio pakeitimo įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2664](../../pakeitimai/2024/XIV-2664.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09705
+Lietuvos Respublikos gyventojų turto deklaravimo įstatymo Nr. I-1338 1, 2, 3, 6, 7-2 ir 11 straipsnių pakeitimo įstatymas
