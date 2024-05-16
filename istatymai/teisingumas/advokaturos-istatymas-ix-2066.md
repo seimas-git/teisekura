@@ -508,7 +508,9 @@ ADVOKATŲ VEIKLA ĮSTEIGIANT JURIDINĮ ASMENĮ
 
 3. Advokatų profesinės bendrijos steigimo dokumente, be Civilinio kodekso 2.47 straipsnyje nurodytų reikalavimų, turi būti nurodyta:
 
-1) advokatų profesinės bendrijos dalyvių vardai, pavardės, asmens kodai, gyvenamosios vietos adresai;
+1) advokatų profesinės bendrijos dalyvių vardai, pavardės, asmens kodai, korespondencijos adresai;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2641](../../pakeitimai/2024/XIV-2641.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09678
 
 2) advokatų profesinės bendrijos dalyvių teisės ir pareigos;
 
@@ -1476,3 +1478,8 @@ Lietuvos Respublikos advokatūros įstatymo Nr. IX-2066 43 straipsnio pakeitimo 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2290](../../pakeitimai/2023/XIV-2290.md), 2023-11-23, paskelbta TAR 2023-11-30, i. k. 2023-23068
 Lietuvos Respublikos advokatūros įstatymo Nr. IX-2066 2, 9, 16, 17, 23, 24, 35, 39, 56, 57, 59, 60, 64, 66, 67, 68, 69 straipsnių ir keturioliktojo skirsnio pakeitimo įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2641](../../pakeitimai/2024/XIV-2641.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09678
+Lietuvos Respublikos advokatūros įstatymo Nr. IX-2066 30 straipsnio pakeitimo įstatymas
