@@ -106,7 +106,9 @@ FONDO STEIGIMAS IR REGISTRAVIMAS
 
 1. Juridinių asmenų dalyvių informacinės sistemos tvarkytojui teikiami šie duomenys apie fondo, kuris yra nevyriausybinė organizacija, dalininkus:
 
-1) kiekvieno dalininko duomenys (fizinio asmens vardas, pavardė, asmens kodas, gyvenamosios vietos adresas arba adresas korespondencijai; juridinio asmens pavadinimas, teisinė forma, kodas, buveinės adresas). Teikiant duomenis apie dalininką – užsienio valstybės fizinį asmenį, papildomai nurodoma to asmens gimimo data (jeigu pagal užsienio valstybės teisės aktus asmens kodas nesuteikiamas, nurodoma tik gimimo data) ir valstybės, kuri išdavė asmens dokumentus, pavadinimas, o teikiant duomenis apie dalininką – užsienio valstybės juridinį asmenį, papildomai nurodoma valstybė, kurioje tas juridinis asmuo įregistruotas, registras, kuriame juridinis asmuo įregistruotas, ir jo įregistravimo tame registre data;
+1) kiekvieno dalininko duomenys (fizinio asmens vardas, pavardė, asmens kodas, korespondencijos adresas; juridinio asmens pavadinimas, teisinė forma, kodas, buveinės adresas). Teikiant duomenis apie dalininką – užsienio valstybės fizinį asmenį, papildomai nurodoma to asmens gimimo data (jeigu pagal užsienio valstybės teisės aktus asmens kodas nesuteikiamas, nurodoma tik gimimo data) ir valstybės, kuri išdavė asmens dokumentus, pavadinimas, o teikiant duomenis apie dalininką – užsienio valstybės juridinį asmenį, papildomai nurodoma valstybė, kurioje tas juridinis asmuo įregistruotas, registras, kuriame juridinis asmuo įregistruotas, ir jo įregistravimo tame registre data;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2644](../../pakeitimai/2024/XIV-2644.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09682
 
 2) dalininko teisių įgijimo data;
 
@@ -114,7 +116,9 @@ FONDO STEIGIMAS IR REGISTRAVIMAS
 
 4) dalininko įnašo vertė.
 
-2. Jeigu dalininkas – fizinis asmuo fondui yra nurodęs savo gyvenamosios vietos adresą  ir adresą korespondencijai, Juridinių asmenų dalyvių informacinės sistemos tvarkytojui teikiamas tik adresas korespondencijai.
+2. Neteko galios nuo 2024-09-01
+Straipsnio dalies naikinimas:
+[Nr. XIV-2644](../../pakeitimai/2024/XIV-2644.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09682
 
 3. Duomenys apie fondo dalininkus Juridinių asmenų dalyvių informacinės sistemos tvarkytojui pateikiami šios informacinės sistemos nuostatuose nustatyta tvarka.
 
