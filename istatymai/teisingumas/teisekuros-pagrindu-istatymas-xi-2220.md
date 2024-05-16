@@ -277,7 +277,9 @@ Straipsnio punkto pakeitimai:
 
 15) Lietuvos banko norminiai teisės aktai;
 
-16) savivaldybių institucijų norminiai teisės aktai, taip pat savivaldybių merų priimami teisės aktai, kuriuos skelbti Teisės aktų registre privaloma pagal teisės aktus;
+16) savivaldybių institucijų norminiai teisės aktai, savivaldybių privatizavimo komisijų sprendimai, taip pat savivaldybių institucijų priimami teisės taikymo aktai, kuriuos skelbti Teisės aktų registre privaloma pagal teisės aktus;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2634](../../pakeitimai/2024/XIV-2634.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09670
 
 17) įgaliotų atlikti viešąjį administravimą asociacijų, valstybės ar savivaldybės įmonių, viešųjų įstaigų, bendrovių, kurių savininkė ar dalininkė yra valstybė ar savivaldybė, valdymo organų ir regionų plėtros tarybų kolegijų priimti norminiai teisės aktai. Kitų asociacijų, valstybės ar savivaldybės įmonių, viešųjų įstaigų, kurių savininkė ar dalininkė yra valstybė ar savivaldybė, valdymo organų priimti teisės aktai Teisės aktų registro objektais yra tik tais atvejais, kai šiuos teisės aktus skelbti Teisės aktų registre privaloma pagal teisės aktus;
 Straipsnio punkto pakeitimai:
