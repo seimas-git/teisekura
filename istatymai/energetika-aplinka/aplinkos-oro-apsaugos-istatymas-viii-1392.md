@@ -283,6 +283,10 @@ Straipsnio dalies pakeitimai:
 
 5. Kuro degimo įrenginiuose galima deginti tik tą kurą, kurį nurodo įrenginio gamintojas įrenginio techniniuose ar eksploatacijos dokumentuose ir kurio sudėtis bei kokybė atitinka šio straipsnio 1 dalies reikalavimus.
 
+6. Draudžiama deginti kietąjį iškastinį kurą kurorto statusą turinčiose gyvenamosiose vietovėse ir miestuose, kuriuose gyvena 50 tūkstančių ar daugiau gyventojų (Vilniuje, Kaune, Klaipėdoje, Šiauliuose, Panevėžyje, Alytuje), išskyrus atvejus, kai jis deginamas kaip technologinis kuras pramoninėse krosnyse.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2661](../../pakeitimai/2024/XIV-2661.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09702
+
 TREČIASIS SKIRSNIS
 LEIDIMAS TERŠALUS IŠMESTI Į APLINKOS ORĄ
 
