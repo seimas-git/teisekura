@@ -80,9 +80,10 @@ Straipsnio pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-417](../../pakeitimai/2017/XII-2471.md), 2017-06-06, paskelbta TAR 2017-06-14, i. k. 2017-10025
 
-3. Į nedarbo draudimo išmokos mokėjimo laikotarpį neįskaitomi laikotarpiai, kai nedarbo draudimo išmokos mokėjimas buvo sustabdytas pagal šio įstatymo 9 straipsnio 1 dalį, išskyrus atvejus, kai bedarbis pagal Užimtumo įstatymą dalyvauja profesiniame mokyme ir jo pasirinkimu gauna nedarbo draudimo išmokos dydžio mokymo stipendiją arba pagal Užimtumo įstatymą yra sudaręs stažuotės sutartį ir gauna nedarbo draudimo išmokos dydžio stipendiją. Laikotarpis, už kurį bedarbis privalo grąžinti nedarbo draudimo išmoką pagal šio įstatymo 15 straipsnio 1 dalį, įskaitomas į nedarbo draudimo išmokos mokėjimo trukmę.
+3. Į nedarbo draudimo išmokos mokėjimo laikotarpį neįskaitomi laikotarpiai, kai nedarbo draudimo išmokos mokėjimas buvo sustabdytas pagal šio įstatymo 9 straipsnio 1 dalį, išskyrus atvejus, kai bedarbis pagal Užimtumo įstatymą dalyvauja paramos mokymuisi priemonėse ir pasirinkęs gauna nedarbo draudimo išmokos dydžio mokymo stipendiją arba stipendiją. Laikotarpis, už kurį bedarbis privalo grąžinti nedarbo draudimo išmoką pagal šio įstatymo 15 straipsnio 1 dalį, įskaitomas į nedarbo draudimo išmokos mokėjimo trukmę.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2652](../../pakeitimai/2019/XIII-2652.md), 2019-12-12, paskelbta TAR 2019-12-21, i. k. 2019-20993
+[Nr. XIV-2659](../../pakeitimai/2024/XIV-2659.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09700
 
 8 straipsnis. Nedarbo draudimo išmokos dydis
 
@@ -481,3 +482,8 @@ Lietuvos Respublikos nedarbo socialinio draudimo įstatymo Nr. IX-1904 6, 8 ir 1
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1970](../../pakeitimai/2023/XIV-1970.md), 2023-05-23, paskelbta TAR 2023-05-30, i. k. 2023-10363
 Lietuvos Respublikos nedarbo socialinio draudimo įstatymo Nr. IX-1904 19 straipsnio pakeitimo įstatymas
+
+18.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2659](../../pakeitimai/2024/XIV-2659.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09700
+Lietuvos Respublikos nedarbo socialinio draudimo įstatymo Nr. IX-1904 7 ir 15 straipsnių pakeitimo įstatymas
