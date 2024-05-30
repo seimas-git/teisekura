@@ -55,9 +55,11 @@ Straipsnio dalies pakeitimai:
 
 2 straipsnis. Pagrindinės šio įstatymo sąvokos
 
-1. Darbo asistentas – įmonės, įstaigos, organizacijos ar kitos organizacinės struktūros darbuotojas, padedantis neįgaliam darbuotojui atlikti darbo funkcijas.
+1. Darbo asistentas – įmonės, įstaigos, organizacijos ar kitos organizacinės struktūros darbuotojas, padedantis darbuotojui su negalia atlikti darbo funkcijas.
 Papildyta straipsnio dalimi:
 [Nr. XIV-1390](../../pakeitimai/2022/XIV-1233.md), 2022-07-19, paskelbta TAR 2022-07-25, i. k. 2022-16117
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2651](../../pakeitimai/2024/XIV-2651.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09689
 
 2. Užimtumas – atlygintina arba neatlyginta teisėta fizinio asmens savarankiška, iš dalies savarankiška arba priklausoma veikla, kuria asmuo užsidirba pragyvenimo lėšų, taip pat veikla, kuria asmuo užsiima siekdamas įgyti darbinių ar profesinių įgūdžių, arba kita tęstinė veikla, kurią asmuo vykdo įstatymų nustatytais atvejais ir tvarka.
 Straipsnio dalies numeracijos pakeitimas:
@@ -114,7 +116,9 @@ UŽIMTUMO FORMOS IR JŲ SISTEMA
 
 8) dėl asmenų, deleguotų į tarptautines ir Europos Sąjungos institucijas ar užsienio valstybių institucijas, tarnybos susiklostantys teisiniai santykiai, kurių ypatumus nustato Lietuvos Respublikos asmenų delegavimo į tarptautines ir Europos Sąjungos institucijas ar užsienio valstybių institucijas įstatymas ir kiti įstatymai;
 
-9) dėl asmenų, atlygintinai einančių narystės pagrindu renkamąsias pareigas ar paskirtų į apygardų, apylinkių rinkimų, savivaldybių rinkimų, į miestų, rajonų referendumo komisijas, tarnybos susiklostantys teisiniai santykiai, kurių ypatumus nustato Lietuvos Respublikos Seimo rinkimų įstatymas, Lietuvos Respublikos Prezidento rinkimų įstatymas, Lietuvos Respublikos rinkimų į Europos Parlamentą įstatymas, Lietuvos Respublikos savivaldybių tarybų rinkimų įstatymas ir Lietuvos Respublikos referendumo įstatymas;
+9) dėl asmenų, atlygintinai einančių narystės pagrindu renkamąsias pareigas ar paskirtų į apygardų, savivaldybių rinkimų, apylinkių rinkimų komisijas, į savivaldybių referendumo komisijas, apylinkių referendumo komisijas, tarnybos susiklostantys teisiniai santykiai, kurių ypatumus nustato Lietuvos Respublikos rinkimų kodeksas ir Lietuvos Respublikos referendumo konstitucinis įstatymas;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2651](../../pakeitimai/2024/XIV-2651.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09689
 
 10) darbas, dirbamas teismo nuteistųjų Lietuvos Respublikos bausmių vykdymo kodekse nustatyta tvarka;
 
@@ -474,7 +478,9 @@ Straipsnio punkto naikinimas:
 
 6) organizuoja užimtumo ir socialinių garantijų valstybės įmonės Ignalinos atominės elektrinės atleidžiamiems darbuotojams įgyvendinimą Lietuvos Respublikos valstybės įmonės Ignalinos atominės elektrinės darbuotojų papildomų užimtumo ir socialinių garantijų įstatymo ir jo įgyvendinamųjų teisės aktų nustatyta tvarka;
 
-7) organizuoja ir koordinuoja profesinės reabilitacijos paslaugų teikimą Lietuvos Respublikos neįgaliųjų socialinės integracijos įstatymo ir jo įgyvendinamųjų teisės aktų nustatyta tvarka;
+7) organizuoja ir koordinuoja profesinės reabilitacijos paslaugų teikimą Lietuvos Respublikos asmens su negalia teisių apsaugos pagrindų įstatymo ir jo įgyvendinamųjų teisės aktų nustatyta tvarka;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2651](../../pakeitimai/2024/XIV-2651.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09689
 
 8) išduoda leidimus dirbti Lietuvos Respublikoje ir priima sprendimus įstatymo „Dėl užsieniečių teisinės padėties“ ir jo įgyvendinamųjų teisės aktų nustatyta tvarka;
 Straipsnio punkto pakeitimai:
@@ -495,7 +501,10 @@ Straipsnio pakeitimai:
 
 17 straipsnis. Savivaldybių institucijų ir įstaigų kompetencija
 
-Savivaldybių institucijos ir įstaigos dalyvauja įgyvendinant šio įstatymo 45, 46 ir 47 straipsniuose nustatytas užimtumo rėmimo priemones bei rengia ir įgyvendina šio įstatymo 48 straipsnyje nustatytas užimtumo didinimo programas.
+Savivaldybių institucijos ir įstaigos dalyvauja įgyvendinant šio įstatymo 46 ir 47 straipsniuose nustatytas užimtumo rėmimo priemones bei rengia ir įgyvendina šio įstatymo 48 straipsnyje nustatytas užimtumo didinimo programas.
+
+Straipsnio pakeitimai:
+[Nr. XIV-2651](../../pakeitimai/2024/XIV-2651.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09689
 
 18 straipsnis. Socialiniai partneriai
 
@@ -970,7 +979,9 @@ Straipsnio dalies pakeitimai:
 
 5. Tarpininkavimo įdarbinant paslaugas trečiosios šalies piliečiui, ketinančiam dirbti Lietuvos Respublikoje pagal darbo sutartį, teikia pats teikėjas pagal tarp teikėjo ir trečiosios šalies piliečio sudarytą sutartį, kuria įsipareigoja teikti nemokamas tarpininkavimo įdarbinant paslaugas ir pateikti darbo ieškančiam trečiosios šalies piliečiui:
 
-1) darbdavio įsipareigojimą įdarbinti trečiosios šalies pilietį ne trumpesniam negu 6 mėnesių laikotarpiui pagal darbo sutartį ir mokėti mėnesinį darbo užmokestį, ne mažesnį negu 1,5 Lietuvos statistikos departamento paskutinio paskelbto kalendorinių metų vidutinio mėnesinio bruto darbo užmokesčio šalies ūkyje (įtraukiant ir individualių įmonių darbo užmokesčio duomenis) (toliau – paskutinis paskelbtas kalendorinių metų vidutinis mėnesinis BDU) dydžio, kai trečiosios šalies pilietis ketina dirbti aukštos profesinės kvalifikacijos reikalaujantį darbą, arba
+1) darbdavio įsipareigojimą įdarbinti trečiosios šalies pilietį ne trumpesniam negu 6 mėnesių laikotarpiui pagal darbo sutartį ir mokėti mėnesinį darbo užmokestį, ne mažesnį negu 1,5 Valstybės duomenų agentūros paskutinio paskelbto kalendorinių metų vidutinio mėnesinio bruto darbo užmokesčio šalies ūkyje (įtraukiant ir individualių įmonių darbo užmokesčio duomenis) (toliau – paskutinis paskelbtas kalendorinių metų vidutinis mėnesinis BDU) dydžio, kai trečiosios šalies pilietis ketina dirbti aukštos profesinės kvalifikacijos reikalaujantį darbą, arba
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2651](../../pakeitimai/2024/XIV-2651.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09689
 
 11) darbdavio įsipareigojimą įdarbinti trečiosios šalies pilietį ne trumpesniam negu 6 mėnesių laikotarpiui pagal darbo sutartį ir mokėti mėnesinį darbo užmokestį, ne mažesnį negu 1,2 paskutinio paskelbto kalendorinių metų vidutinio mėnesinio BDU dydžio, kai trečiosios šalies pilietis ketina dirbti aukštos profesinės kvalifikacijos reikalaujantį darbą pagal profesiją, kuri yra įtraukta į Aukštą pridėtinę vertę kuriančių profesijų, kurių darbuotojų trūksta Lietuvos Respublikoje, sąrašą, patvirtintą ekonomikos ir inovacijų ministro pagal šio įstatymo 481 straipsnio 7 dalį, arba
 
@@ -994,13 +1005,16 @@ Papildyta straipsniu:
 
 2) lydimoji pagalba įsidarbinus.
 
-3. Pagalba atliekant įsidarbinimo procedūras teikiama, siekiant užtikrinti darbdavio ir asmens, kuriam dėl neįgalumo reikalinga pagalba įsidarbinant, komunikavimą. Pagalba atliekant įsidarbinimo procedūras teikiama pagal poreikį ne daugiau kaip 8 valandas pas vieną darbdavį. Pagalbos atliekant įsidarbinimo procedūras vienos valandos įkainis negali viršyti 0,2 bazinės socialinės išmokos dydžio už kiekvieną neįgalų asmenį, kuris Užimtumo tarnybos buvo priskirtas vidutinių ar ribotų įsidarbinimo galimybių grupei.
+3. Pagalba atliekant įsidarbinimo procedūras teikiama, siekiant užtikrinti darbdavio ir asmens, kuriam dėl negalios reikalinga pagalba įsidarbinant, komunikavimą. Pagalba atliekant įsidarbinimo procedūras teikiama pagal poreikį ne daugiau kaip 8 valandas pas vieną darbdavį. Pagalbos atliekant įsidarbinimo procedūras vienos valandos įkainis negali viršyti 0,2 bazinės socialinės išmokos dydžio už kiekvieną asmenį su negalia, kuris Užimtumo tarnybos buvo priskirtas vidutinių ar ribotų įsidarbinimo galimybių grupei.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1390](../../pakeitimai/2022/XIV-1233.md), 2022-07-19, paskelbta TAR 2022-07-25, i. k. 2022-16117
+[Nr. XIV-2651](../../pakeitimai/2024/XIV-2651.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09689
 
-4. Lydimoji pagalba įsidarbinus teikiama darbdavio ar neįgalaus asmens prašymu, siekiant užtikrinti įdarbinimo tvarumą. Teikiant šią paslaugą, asmeniui padedama rasti būdų, kaip išspręsti darbe kylančias problemas, dėl kurių asmuo gali netekti darbo. Lydimoji pagalba teikiama pagal poreikį, tačiau ne ilgiau negu 12 kalendorinių mėnesių nuo įsidarbinimo dienos. Lydimosios pagalbos vienos valandos įkainis negali viršyti 0,2 bazinės socialinės išmokos dydžio už kiekvieną neįgalų asmenį, kuris Užimtumo tarnybos buvo priskirtas vidutinių ar ribotų įsidarbinimo galimybių grupei.
+4. Lydimoji pagalba įsidarbinus teikiama darbdavio ar asmens su negalia prašymu, siekiant užtikrinti įdarbinimo tvarumą. Teikiant šią paslaugą, asmeniui padedama rasti būdų, kaip išspręsti darbe kylančias problemas, dėl kurių asmuo gali netekti darbo. Lydimoji pagalba teikiama pagal poreikį, tačiau ne ilgiau negu 12 kalendorinių mėnesių nuo įsidarbinimo dienos. Lydimosios pagalbos vienos valandos įkainis negali viršyti 0,2 bazinės socialinės išmokos dydžio už kiekvieną asmenį su negalia, kuris Užimtumo tarnybos buvo priskirtas vidutinių ar ribotų įsidarbinimo galimybių grupei.
+
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1390](../../pakeitimai/2022/XIV-1233.md), 2022-07-19, paskelbta TAR 2022-07-25, i. k. 2022-16117
+[Nr. XIV-2651](../../pakeitimai/2024/XIV-2651.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09689
 
 5. Užimtumo tarnyba įdarbinimo su pagalba paslaugoms teikti Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka gali pasitelkti trečiuosius asmenis.
 
@@ -1042,7 +1056,9 @@ DARBO RINKOS STEBĖSENA
 
 5) kvalifikacijų ir kvalifikuotų specialistų poreikio prognozę;
 
-6) Lietuvos statistikos departamento renkamus darbo rinkos statistinius duomenis;
+6) Valstybės duomenų agentūros renkamus darbo rinkos statistinius duomenis;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2651](../../pakeitimai/2024/XIV-2651.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09689
 
 7) mokslinių tyrimų rezultatus.
 
@@ -1088,7 +1104,9 @@ UŽIMTUMO RĖMIMO PRIEMONĖS
 
 4. Paraiškas dėl šio straipsnio 1 dalies 3 ir 4 punktuose ir šio įstatymo 36 straipsnio 1 dalies 2 punkte nurodytų priemonių įgyvendinimo gali teikti darbdaviai:
 
-1) kuriems nėra iškelta bankroto byla, kurie nėra likviduojami, dėl kurių nėra priimtas kreditorių susirinkimo nutarimas bankroto procedūras vykdyti ne teismo tvarka, kuriems, vadovaujantis Lietuvos Respublikos ekonominių ir kitų tarptautinių sankcijų įgyvendinimo įstatymu, nėra pritaikytos tarptautinės finansinės sankcijos (toliau – tarptautinės finansinės sankcijos);
+1) kuriems nėra iškelta bankroto byla, kurie nėra likviduojami, dėl kurių nėra priimtas kreditorių susirinkimo nutarimas bankroto procedūras vykdyti ne teismo tvarka, kuriems, vadovaujantis Lietuvos Respublikos tarptautinių sankcijų įstatymu, nėra pritaikytos tarptautinės finansinės sankcijos (toliau – tarptautinės finansinės sankcijos);
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2651](../../pakeitimai/2024/XIV-2651.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09689
 
 2) kurie nėra įsiskolinę savo darbuotojams, neturi neatidėtų įsiskolinimų Lietuvos Respublikos valstybės biudžetui ar Valstybinio socialinio draudimo fondo biudžetui;
 
@@ -1537,9 +1555,12 @@ Straipsnio pakeitimai:
 
 2. Šio straipsnio 1 dalies 1 punkte nurodyta parama teikiama Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka Užimtumo tarnybos atrinktiems darbdaviams (toliau – subsidijos gavėjai) šio įstatymo 45 straipsnyje nurodytais atvejais, mokant subsidiją:
 
-1) techninės pagalbos priemonėms, reikalingoms darbo vietai pritaikyti neįgaliesiems, ar darbo procese naudojamiems specialiems įrenginiams (mašinoms, aparatams, prietaisams, įrankiams, įtaisams) ar kitiems specialiems reikmenims, kurių reikia neįgaliam darbuotojui darbo funkcijoms atlikti, projektuoti, gaminti, pirkti ir montuoti (įrengti);
+1) techninės pagalbos priemonėms, reikalingoms darbo vietai pritaikyti asmenims su negalia, ar darbo procese naudojamiems specialiems įrenginiams (mašinoms, aparatams, prietaisams, įrankiams, įtaisams), ar kitiems specialiems reikmenims, kurių reikia darbuotojui su negalia darbo funkcijoms atlikti, projektuoti, gaminti, pirkti ir montuoti (įrengti);
 
-2) turto valdymo teise ne mažiau kaip 36 mėnesius nuo numatomos darbo vietos pritaikymo dienos valdomam pastatui (patalpai, patalpoms) remontuoti, siekiant užtikrinti aplinkos prieinamumą neįgaliesiems (aplinkos atitiktį specialiesiems neįgaliųjų poreikiams), pritaikant darbo vietos aplinką, gamybines ir poilsio patalpas, taip pat aplinką pritaikant akliesiems, perkant, projektuojant, gaminant ir montuojant (įrengiant) specialius įrenginius ir kitą įrangą, be kurios neįgalus darbuotojas nepajėgtų patekti į darbo vietą ar pastate esančias poilsio patalpas.
+2) turto valdymo teise ne mažiau kaip 36 mėnesius nuo numatomos darbo vietos pritaikymo dienos valdomam pastatui (patalpai, patalpoms) remontuoti, siekiant užtikrinti aplinkos prieinamumą asmenims su negalia (aplinkos atitiktį asmenų su negalia poreikiams), pritaikant darbo vietos aplinką, gamybines ir poilsio patalpas, taip pat aplinką pritaikant neregiams, perkant, projektuojant, gaminant ir montuojant (įrengiant) specialius įrenginius ir kitą įrangą, be kurios darbuotojas su negalia nepajėgtų patekti į darbo vietą ar pastate esančias poilsio patalpas.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2651](../../pakeitimai/2024/XIV-2651.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09689
 
 3. Šio straipsnio 1 dalies 2 ir 3 punktuose nurodyta parama teikiama subsidijos gavėjams šio įstatymo 46 ir 47 straipsniuose nurodytais atvejais, mokant subsidiją darbo priemonėms, būtinoms tiesioginėms darbo funkcijoms steigiamoje darbo vietoje atlikti, įsigyti ar turto valdymo teise ne mažiau kaip 36 mėnesius nuo numatomos darbo vietos įsteigimo dienos valdomoms patalpoms, reikalingoms darbo vietai įrengti, remontuoti, jeigu planuojamos išlaidos patalpoms įrengti, remontuoti neviršija 50 procentų visos subsidijos steigiamoms darbo vietoms dydžio.
 
@@ -1595,15 +1616,18 @@ Straipsnio pakeitimai:
 
 9. Subsidijos gavėjas privalo:
 
-1) apmokėti ne mažiau kaip 35 procentus kiekvienos darbo vietos steigimo ar pritaikymo išlaidų, išskyrus atvejus, kai įdarbinami neįgalieji (už kiekvieną neįgalų darbuotoją, kuriam nustatytas sunkus neįgalumo lygis ar 25 procentų neviršijantis darbingumo lygis (iki 2005 m. liepos 1 d. – I grupės invalidą), – 20 procentų; už neįgalų darbuotoją, kuriam nustatytas vidutinis neįgalumo lygis ar 30–40 procentų darbingumo lygis (iki 2005 m. liepos 1 d. – II grupės invalidą), – 30 procentų), ir įsteigtą ar pritaikytą darbo vietą išlaikyti ne mažiau kaip 36 mėnesius nuo Užimtumo tarnybos siųstų asmenų įdarbinimo. Darbdavys savo sprendimu gali nustatyti didesnę, negu nurodyta šioje dalyje, nuosavų lėšų dalį, skiriamą darbo vietų steigimo ar pritaikymo išlaidoms apmokėti;
+1) apmokėti ne mažiau kaip 35 procentus kiekvienos darbo vietos steigimo ar pritaikymo išlaidų, išskyrus atvejus, kai įdarbinami asmenys su negalia (už kiekvieną darbuotoją su negalia, kuriam nustatytas sunkaus neįgalumo lygis (iki 2023 m. gruodžio 31 d. – sunkus neįgalumo lygis) ar 25 procentų neviršijantis dalyvumo lygis (iki 2023 m. gruodžio 31 d. – 0–25 procentų darbingumo lygis), – 20 procentų; už darbuotoją su negalia, kuriam nustatytas vidutinio neįgalumo lygis (iki 2023 m. gruodžio 31 d. – vidutinis neįgalumo lygis) ar 30–40 procentų dalyvumo lygis (iki 2023 m. gruodžio 31 d. – 30–40 procentų darbingumo lygis), – 30 procentų), ir įsteigtą ar pritaikytą darbo vietą išlaikyti ne mažiau kaip 36 mėnesius nuo Užimtumo tarnybos siųstų asmenų įdarbinimo. Darbdavys savo sprendimu gali nustatyti didesnę, negu nurodyta šiame punkte, nuosavų lėšų dalį, skiriamą darbo vietų steigimo ar pritaikymo išlaidoms apmokėti;
 
-2) iki vienos iš paramos darbo vietoms steigti priemonių įgyvendinimo ir finansavimo sutarties pasirašymo dienos Užimtumo tarnybai pateikti šios sutarties galiojimo užtikrinimą, kurio dydis – ne mažiau kaip 50 procentų numatytos skirti subsidijos sumos sutarties galiojimo laikotarpiu;
+2) iki vienos iš paramos darbo vietoms steigti priemonių įgyvendinimo ir finansavimo sutarties pasirašymo dienos Užimtumo tarnybai pateikti šios sutarties įvykdymo užtikrinimą, kurio dydis – ne mažiau kaip 50 procentų numatytos skirti subsidijos sumos sutarties galiojimo laikotarpiu;
 
 3) valstybės ir nuosavoms lėšoms atsidaryti specialią sąskaitą Lietuvos Respublikoje ar kitoje Europos Sąjungos valstybėje narėje veikiančioje kredito, mokėjimo ir (ar) elektroninių pinigų įstaigoje, iš kurios atsiskaitymai vykdomi atliekant mokėjimo pavedimus;
 
-4) darbo vietą įsteigti ar pritaikyti ir Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka visiškai atsiskaityti su Užimtumo tarnyba už suteiktą subsidiją ne vėliau kaip per 10 mėnesių nuo vienos iš paramos darbo vietoms steigti priemonių įgyvendinimo sutarties pasirašymo dienos;
+4) darbo vietą įsteigti ar pritaikyti ir Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka visiškai atsiskaityti su Užimtumo tarnyba už suteiktą subsidiją ne vėliau kaip per 10 mėnesių nuo vienos iš paramos darbo vietoms steigti priemonių įgyvendinimo ir finansavimo sutarties pasirašymo dienos;
 
-5) savo lėšomis apdrausti ilgalaikį materialųjį turtą, kuriam įsigyti steigiant darbo vietą ar ją pritaikant buvo naudota subsidija, maksimaliu turto atkuriamosios vertės draudimu nuo visų galimų rizikos atvejų, nuo kurių draudžia subsidijos gavėjo pasirinkta draudimo bendrovė, ne mažiau kaip 36 mėnesiams nuo darbo vietos įsteigimo ar pritaikymo dienos, o šio straipsnio 7 dalies 4 punkte nurodytais atvejais – ne trumpiau kaip iki pratęsto įsteigtos darbo vietos išlaikymo laikotarpio pabaigos, naudos gavėju nurodydamas Užimtumo tarnybą, ir raštu ar elektroninių ryšių priemonėmis pateikti jai draudimą įrodančius dokumentus (draudimo liudijimo kopiją).
+5) savo lėšomis apdrausti ilgalaikį materialųjį turtą, kuriam įsigyti steigiant darbo vietą ar ją pritaikant buvo naudota subsidija, maksimaliu turto atkuriamosios vertės draudimu nuo visų galimų rizikos atvejų, nuo kurių draudžia subsidijos gavėjo pasirinkta draudimo bendrovė, ne mažiau kaip 36 mėnesiams nuo darbo vietos įsteigimo ar pritaikymo dienos, o šio straipsnio 7 dalies 4 punkte nurodytais atvejais – ne trumpiau kaip iki pratęsto įsteigtos darbo vietos išlaikymo laikotarpio pabaigos ir raštu ar elektroninių ryšių priemonėmis pateikti Užimtumo tarnybai draudimą įrodančius dokumentus (draudimo liudijimo kopiją).
+
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2651](../../pakeitimai/2024/XIV-2651.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09689
 
 10. Subsidijos gavėjas 36 mėnesių laikotarpį nuo darbo vietos įsteigimo ar pritaikymo dienos ir šio straipsnio 7 dalies 4 punkte nurodytais atvejais pratęstą įsteigtos darbo vietos išlaikymo laikotarpį be Užimtumo tarnybos sutikimo neturi teisės:
 
@@ -1611,7 +1635,9 @@ Straipsnio pakeitimai:
 
 2) išvežti už Lietuvos Respublikos teritorijos ribų ilgalaikį materialųjį turtą, kurį įsigijo steigdamas ar pritaikydamas darbo vietas;
 
-3) keisti įdarbinto asmens darbo vietą ar darbo funkcijas, nustatyti ne visą darbo laiką arba ne visą darbo savaitę, kaip nurodyta Lietuvos Respublikos darbo kodekse, jeigu to nebuvo numatęs paraiškoje gauti subsidiją darbo vietai (vietoms) steigti ar pritaikyti, išskyrus asmenų, kuriems nustatytas iki 25 procentų darbingumo lygis ar sunkus neįgalumo lygis arba 30–40 procentų darbingumo lygis ar vidutinis neįgalumo lygis, arba 45–55 procentų darbingumo lygis ar lengvas neįgalumo lygis ir kurie dėl sveikatos būklės gali dirbti ne visą darbo dieną ar ne visą darbo savaitę, įdarbinimo atvejus.
+3) keisti įdarbinto asmens darbo vietą ar darbo funkcijas, nustatyti ne visą darbo laiką arba ne visą darbo savaitę, kaip nurodyta Lietuvos Respublikos darbo kodekse, jeigu to nebuvo numatęs paraiškoje gauti subsidiją darbo vietai (vietoms) steigti ar pritaikyti, išskyrus asmenų, kuriems nustatytas iki 25 procentų dalyvumo lygis (iki 2023 m. gruodžio 31 d. – 0–25 procentų darbingumo lygis) ar sunkaus neįgalumo lygis (iki 2023 m. gruodžio 31 d. – sunkus neįgalumo lygis) arba 30–40 procentų dalyvumo lygis (iki 2023 m. gruodžio 31 d. – 30–40 procentų darbingumo lygis) ar vidutinio neįgalumo lygis (iki 2023 m. gruodžio 31 d. – vidutinis neįgalumo lygis), arba 45–55 procentų dalyvumo lygis (iki 2023 m. gruodžio 31 d. – 45–55 procentų darbingumo lygis) ar lengvo neįgalumo lygis (iki 2023 m. gruodžio 31 d. – lengvas neįgalumo lygis) ir kurie dėl sveikatos būklės gali dirbti ne visą darbo dieną ar ne visą darbo savaitę, įdarbinimo atvejus.
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2651](../../pakeitimai/2024/XIV-2651.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09689
 
 11. Darbo vietai steigti ar pritaikyti ir asmeniui įdarbinti vienu metu gali būti taikomas tik vienas iš šio straipsnio 1 dalyje nurodytų paramos būdų. Darbdavys negali į darbo vietą, įsteigtą šio straipsnio 1 dalies 2 ir 3 punktuose nustatytos paramos lėšomis, įdarbinti asmens pagal remiamojo įdarbinimo priemones, išskyrus šio įstatymo 41 straipsnio 3 dalyje nurodytą atvejį, kai darbo vietos išlaikomos šio įstatymo 25 straipsnio 14 punkte nurodytiems užimtiems asmenims.
 
@@ -1630,7 +1656,9 @@ Darbo vietų pritaikymo subsidijavimas organizuojamas:
 
 1) šio įstatymo 25 straipsnio 1, 2 ir 3 punktuose nurodytų bedarbių neterminuotam įdarbinimui remti;
 
-2) darbingo amžiaus užimtų asmenų, kuriems nustatytas iki 25 procentų darbingumo lygis ar sunkus neįgalumo lygis arba 30–40 procentų darbingumo lygis ar vidutinis neįgalumo lygis, išlikimui darbo rinkoje remti.
+2) darbingo amžiaus užimtų asmenų, kuriems nustatytas iki 25 procentų dalyvumo lygis (iki 2023 m. gruodžio 31 d. – 0–25 procentų darbingumo lygis) ar sunkaus neįgalumo lygis (iki 2023 m. gruodžio 31 d. – sunkus neįgalumo lygis) arba 30–40 procentų dalyvumo lygis (iki 2023 m. gruodžio 31 d. – 30–40 procentų darbingumo lygis) ar vidutinio neįgalumo lygis (iki 2023 m. gruodžio 31 d. – vidutinis neįgalumo lygis), išlikimui darbo rinkoje remti.
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2651](../../pakeitimai/2024/XIV-2651.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09689
 
 Straipsnio pakeitimai:
 [Nr. XIII-941](../../pakeitimai/2017/XIII-890.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21627
@@ -1657,9 +1685,10 @@ Straipsnio pakeitimai:
 
 2) darbo vietą sau pirmą kartą steigia asmuo, kurio atleidimo iš darbo pasekmėms palengvinti naudojamos Europos prisitaikymo prie globalizacijos padarinių fondo lėšos.
 
-3. Šio straipsnio 2 dalyje nurodytiems asmenims subsidija darbo vietai (vietoms) steigti mokama šio įstatymo 44 straipsnio 3 ir 4 dalyse nurodytomis sąlygomis ir tvarka, netaikant reikalavimo apmokėti ne mažiau kaip 35 procentus darbo vietoms steigti (pritaikyti atsižvelgiant į neįgaliųjų negalią) reikalingų lėšų ir reikalavimo pateikti sutarties galiojimo užtikrinimą, jeigu darbo vieta steigiama tik sau.
+3. Šio straipsnio 2 dalyje nurodytiems asmenims subsidija darbo vietai (vietoms) steigti mokama šio įstatymo 44 straipsnio 3 ir 4 dalyse nurodytomis sąlygomis ir tvarka, netaikant reikalavimo apmokėti ne mažiau kaip 35 procentus darbo vietoms steigti (pritaikyti atsižvelgiant į asmenų negalią) reikalingų lėšų ir reikalavimo pateikti sutarties įvykdymo užtikrinimą, jeigu darbo vieta steigiama tik sau.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1390](../../pakeitimai/2022/XIV-1233.md), 2022-07-19, paskelbta TAR 2022-07-25, i. k. 2022-16117
+[Nr. XIV-2651](../../pakeitimai/2024/XIV-2651.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09689
 
 4. Užimtumo tarnyba darbo ieškantiems asmenims, siekiantiems gauti paramą verslui kurti, organizuoja konsultacijas dėl verslo kūrimo.
 
@@ -2272,3 +2301,8 @@ Lietuvos Respublikos užimtumo įstatymo Nr. XII-2470 2, 16, 20, 24, 25, 30-2, 3
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2084](../../pakeitimai/2023/XIV-2084.md), 2023-06-22, paskelbta TAR 2023-06-27, i. k. 2023-12872
 Lietuvos Respublikos užimtumo įstatymo Nr. XII-2470 37, 39-2 ir 39-3 straipsnių pakeitimo įstatymas
+
+36.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2651](../../pakeitimai/2024/XIV-2651.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09689
+Lietuvos Respublikos užimtumo įstatymo Nr. XII-2470 2, 4, 5-1, 16, 17, 20, 24, 25, 30-1, 30-2, 31, 32, 35, 38, 39-3, 40, 41, 42, 43, 44, 45, 47, 48, 48-1, 50 straipsnių, IV skyriaus pakeitimo ir Įstatymo papildymo 12-2 straipsniu įstatymas
