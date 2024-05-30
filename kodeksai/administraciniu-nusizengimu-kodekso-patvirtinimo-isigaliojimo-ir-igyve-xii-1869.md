@@ -4855,15 +4855,26 @@ užtraukia baudą asmenims nuo šešiasdešimt iki vieno šimto dvidešimt eurų
 Straipsnio dalies pakeitimai:
 [Nr. XIV-701](../pakeitimai/2021/XIV-701.md), 2021-11-23, paskelbta TAR 2021-11-25, i. k. 2021-24302
 
-5. Paviršinio vandens išgavimo ar nuotekų tvarkymo įrenginių eksploatavimo reikalavimų pažeidimas
+5. Paviršinio vandens išgavimo reikalavimų pažeidimas
 užtraukia baudą asmenims nuo devyniasdešimt iki vieno šimto septyniasdešimt eurų ir juridinių asmenų vadovams ar kitiems atsakingiems asmenims – nuo šešių šimtų iki devynių šimtų eurų.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-701](../pakeitimai/2021/XIV-701.md), 2021-11-23, paskelbta TAR 2021-11-25, i. k. 2021-24302
+[Nr. XIV-2662](../pakeitimai/2024/XIV-2662.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09703
 
 6. Šio straipsnio 4, 5 dalyse numatyti administraciniai nusižengimai, padaryti pakartotinai,
 užtraukia baudą asmenims nuo vieno šimto šešiasdešimt iki trijų šimtų eurų ir juridinių asmenų vadovams ar kitiems atsakingiems asmenims – nuo vieno tūkstančio penkių šimtų iki dviejų tūkstančių dviejų šimtų penkiasdešimt eurų.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-701](../pakeitimai/2021/XIV-701.md), 2021-11-23, paskelbta TAR 2021-11-25, i. k. 2021-24302
+
+7. Apmokėjimo už sukauptų nuotekų transportavimą dokumentų neturėjimas arba geriamojo vandens tiekimo ir (arba) nuotekų tvarkymo viešosios sutarties su geriamojo vandens tiekėju ir nuotekų tvarkytoju ar garantiniu geriamojo vandens tiekėju ir nuotekų tvarkytoju ar sutarties su nuotekų transportavimo paslaugas teikiančiu asmeniu arba individualiųjų nuotekų valymo ir (arba) kaupimo įrenginių priežiūrą vykdančiu asmeniu neturėjimas ir (ar) individualiųjų nuotekų valymo įrenginių priežiūros (eksploatacijos) vykdymas pažeidžiant aplinkos ministro tvirtinamų nuotekų kaupimo rezervuarų ir septikų įrengimo, eksploatavimo ir kontrolės tvarkos aprašą ir nuotekų valymo įrenginių taikymo reglamentą
+užtraukia baudą asmenims nuo devyniasdešimt iki vieno šimto septyniasdešimt eurų ir juridinių asmenų vadovams ar kitiems atsakingiems asmenims – nuo šešių šimtų iki devynių šimtų eurų.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2662](../pakeitimai/2024/XIV-2662.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09703
+
+8. Šio straipsnio 7 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
+užtraukia baudą asmenims nuo vieno šimto aštuoniasdešimt iki keturių šimtų eurų ir juridinių asmenų vadovams ar kitiems atsakingiems asmenims – nuo vieno tūkstančio penkių šimtų iki dviejų tūkstančių dviejų šimtų penkiasdešimt eurų.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2662](../pakeitimai/2024/XIV-2662.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09703
 
 Straipsnio pakeitimai:
 [Nr. XIII-3186](../pakeitimai/2020/XIII-3186.md), 2020-06-26, paskelbta TAR 2020-07-10, i. k. 2020-15508
@@ -5177,16 +5188,19 @@ užtraukia baudą asmenims nuo vieno šimto dešimt iki trijų šimtų eurų ir 
 
 3. Už šio straipsnio 1 dalyje numatytą administracinį nusižengimą gali būti skiriamas nusižengimo padarymo įrankių ir priemonių, saugomų rūšių laukinių augalų ar grybų, jų dalių ar gaminių iš jų konfiskavimas.
 
-286 straipsnis. Aplinkos apsaugos reikalavimų pažeidimas deginant sausą žolę, nendres, javus, nukritusius medžių lapus, šiaudus, laukininkystės ir daržininkystės atliekas
+286 straipsnis. Aplinkos apsaugos reikalavimų pažeidimas deginant augalus ar jų dalis
 
-1. Sausos žolės, nendrių, nukritusių medžių lapų, šiaudų, laukininkystės ir daržininkystės atliekų deginimas pažeidžiant aplinkos apsaugos reikalavimus
+1. Surinktų augalų ar jų dalių (išskyrus surinktus vykdant miškų ūkio veiklą) deginimas lauko sąlygomis pažeidžiant aplinkos apsaugos reikalavimus
 užtraukia baudą asmenims nuo trisdešimt iki dviejų šimtų trisdešimt eurų ir juridinių asmenų vadovams ar kitiems atsakingiems asmenims – nuo šešiasdešimt iki trijų šimtų eurų.
 
-2. Priešgaisrinės apsaugos priemonių nesiėmimas pastebėjus savo žemėje ražienų ar nesugrėbtų (nesurinktų) šiaudų gaisrą
+2. Priešgaisrinės apsaugos priemonių nesiėmimas pastebėjus augalų ar jų dalių gaisrą
 užtraukia baudą žemės savininkams, naudotojams ir valdytojams nuo trisdešimt iki vieno šimto septyniasdešimt eurų.
 
-3. Ražienų, nenupjautų ir nesugrėbtų (nesurinktų) žolių, nendrių, javų ir kitų žemės ūkio kultūrų deginimas
+3. Nenupjautų, nesugrėbtų ar kitaip nesurinktų augalų ar jų dalių deginimas, išskyrus atvejus, numatytus Lietuvos Respublikos saugomų teritorijų įstatymo nustatyta tvarka patvirtintuose gamtotvarkos planuose,
 užtraukia baudą asmenims nuo penkiasdešimt iki trijų šimtų eurų ir juridinių asmenų vadovams ar kitiems atsakingiems asmenims – nuo vieno šimto dvidešimt iki trijų šimtų penkiasdešimt eurų.
+
+Straipsnio pakeitimai:
+[Nr. XIV-2662](../pakeitimai/2024/XIV-2662.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09703
 
 287 straipsnis. Natūralių pievų ir ganyklų gadinimas
 
@@ -11115,7 +11129,7 @@ Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIII-753](../pakeitimai/2017/XIII-753.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18803
 [Nr. XIII-1293](../pakeitimai/2018/XIII-610.md), 2018-06-26, paskelbta TAR 2018-06-27, i. k. 2018-10600
 
-82) savivaldybių administracijų – dėl šio kodekso 45, 46, 48, 78, 114 straipsniuose, 144 straipsnio 1, 4, 5 dalyse, 148, 149, 150, 152, 153, 154, 155, 156, 166, 167, 168 straipsniuose, 205 straipsnio 7 dalyje, 223, 224 straipsniuose, 225 straipsnio 1 dalyje, 281, 290, 291, 292, 294, 295, 296, 297, 298, 319, 332 straipsniuose, 333 straipsnio 7 dalyje, 335, 336, 344, 346, 347, 348, 349, 350, 359, 360, 365, 366, 367, 368 straipsniuose, 369 straipsnio 1, 2, 3, 4 dalyse, 371, 414 straipsniuose, 417 straipsnio 2, 21 dalyse, 418, 419 straipsniuose, 426 straipsnio 4 dalyje, 431 straipsnyje, 434 straipsnio 2 dalyje, 439, 446, 447 straipsniuose, 448 straipsnio 1, 2, 3, 4, 5, 6, 7, 8 dalyse, 449, 4491, 457, 459, 484, 4841, 485, 488, 491, 492, 497, 498, 499, 500, 501, 502, 503, 505, 5051, 507, 5071, 516, 5171, 5172, 5173, 5174, 518, 519, 526, 5261, 529, 530, 546, 549 straipsniuose numatytų administracinių nusižengimų;
+82) savivaldybių administracijų – dėl šio kodekso 45, 46, 48, 78, 114 straipsniuose, 144 straipsnio 1, 4, 5 dalyse, 148, 149, 150, 152, 153, 154, 155, 156, 166, 167, 168 straipsniuose, 205 straipsnio 7 dalyje, 223, 224 straipsniuose, 225 straipsnio 1 dalyje, 268 straipsnio 7, 8 dalyse, 281, 286, 290, 291, 292, 294, 295, 296, 297, 298, 319, 332 straipsniuose, 333 straipsnio 7 dalyje, 335, 336, 344, 346, 347, 348, 349, 350, 359, 360, 365, 366, 367, 368 straipsniuose, 369 straipsnio 1, 2, 3, 4 dalyse, 371, 414 straipsniuose, 417 straipsnio 2, 21 dalyse, 418, 419 straipsniuose, 426 straipsnio 4 dalyje, 431 straipsnyje, 434 straipsnio 2 dalyje, 439, 446, 447 straipsniuose, 448 straipsnio 1, 2, 3, 4, 5, 6, 7, 8 dalyse, 449, 4491, 457, 459, 484, 4841, 485, 488, 491, 492, 497, 498, 499, 500, 501, 502, 503, 505, 5051, 507, 5071, 516, 5171, 5172, 5173, 5174, 518, 519, 526, 5261, 529, 530, 546, 549 straipsniuose numatytų administracinių nusižengimų;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-927](../pakeitimai/2017/XII-2482--2018-01-01.md), 2017-12-19, paskelbta TAR 2017-12-29, i. k. 2017-21600
 [Nr. XIII-1293](../pakeitimai/2018/XIII-610.md), 2018-06-26, paskelbta TAR 2018-06-27, i. k. 2018-10600
@@ -11128,6 +11142,7 @@ Straipsnio punkto pakeitimai:
 [Nr. XIV-1567](../pakeitimai/2022/XIV-1448.md), 2022-11-24, paskelbta TAR 2022-12-08, i. k. 2022-25033
 [Nr. XIV-1641](../pakeitimai/2022/XIII-3318--2023-01-01.md), 2022-12-08, paskelbta TAR 2022-12-23, i. k. 2022-26582
 [Nr. XIV-2151](../pakeitimai/2023/XIV-2151.md), 2023-07-04, paskelbta TAR 2023-07-11, i. k. 2023-14337
+[Nr. XIV-2662](../pakeitimai/2024/XIV-2662.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09703
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XII-2747](../pakeitimai/2016/XII-2746.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26867
 [Nr. XIII-753](../pakeitimai/2017/XIII-753.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18803
@@ -14236,3 +14251,8 @@ Lietuvos Respublikos administracinių nusižengimų kodekso 196 ir 589 straipsni
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2622](../pakeitimai/2024/XIV-2518.md), 2024-05-09, paskelbta TAR 2024-05-15, i. k. 2024-08912
 Lietuvos Respublikos administracinių nusižengimų kodekso 351, 352, 353, 354, 355, 357, 358, 359 straipsnių pakeitimo įstatymas
+
+229.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2662](../pakeitimai/2024/XIV-2662.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09703
+Lietuvos Respublikos administracinių nusižengimų kodekso 242, 268, 286 ir 589 straipsnių pakeitimo įstatymas
