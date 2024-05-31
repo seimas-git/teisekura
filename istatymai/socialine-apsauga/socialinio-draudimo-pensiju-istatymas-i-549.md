@@ -1014,9 +1014,11 @@ Straipsnio dalies pakeitimai:
 
 3. Ištarnauto laiko pensijos toliau mokamos iki šio įstatymo įsigaliojimo dienos galiojusia tvarka. Jei ištarnauto laiko pensijos gavėjas po šio įstatymo įsigaliojimo pripažįstamas nedarbingu ar iš dalies darbingu arba sukanka senatvės pensijos amžių, vietoj ištarnauto laiko pensijos jam gali būti skiriama netekto darbingumo arba senatvės pensija arba ištarnauto laiko pensija perskaičiuojama į senatvės arba netekto darbingumo pensiją pagal iki šio įstatymo įsigaliojimo galiojusį Pensijų įstatymą.
 
-4. Senatvės pensijos amžių sukakusiems asmenims netekto darbingumo (invalidumo) pensijų mokėjimas tęsiamas iki šios pensijos gavėjui nustatomas dalyvumo lygis. Jeigu asmeniui, kuriam yra paskirta senatvės pensija, nustatomas 70 procentų ar didesnis netekto dalyvumo lygis, jam be jo prašymo pradedama mokėti senatvės pensija asmeniui su negalia, apskaičiuota šio įstatymo 34 straipsnio 3 dalyje nustatyta tvarka. Jeigu šiam asmeniui nustatomas 65 procentų ar mažesnis netekto dalyvumo lygis, be jo prašymo pradedama mokėti paskirtoji senatvės pensija.
+4. Senatvės pensijos amžių sukakusiems asmenims netekto darbingumo (invalidumo) pensijų mokėjimas tęsiamas, iki šios pensijos gavėjas pagal šį įstatymą įgyja teisę į didesnio dydžio, negu jam mokama netekto darbingumo (invalidumo) pensija, senatvės pensiją arba senatvės pensiją asmeniui su negalia, apskaičiuotą pagal šio įstatymo 34 straipsnį. Šios nuostatos taikomos senatvės pensijos amžių sukakusiems netekto darbingumo (invalidumo) pensijų gavėjams, kuriems dalyvumo lygis nustatytas po 2024 m. sausio 1 d. Jeigu socialinio draudimo netekto darbingumo (invalidumo) pensijų gavėjai, kuriems socialinio draudimo senatvės pensija paskirta iki 2017 m. gruodžio 31 d., teisę į didesnio dydžio, negu jiems mokama socialinio draudimo netekto darbingumo (invalidumo) pensija, senatvės pensiją įgijo iki 2024 m. gegužės 31 d., socialinio draudimo senatvės pensija jiems pradedama mokėti nuo pirmos dienos mėnesio, einančio po to mėnesio, kurį asmeniui nustatytas mažesnis kaip 70 procentų netekto dalyvumo lygis.
 Papildyta straipsnio dalimi:
 [Nr. XIV-2361](../../pakeitimai/2023/XIV-2361.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25612
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2627](../../pakeitimai/2024/XIV-2627.md), 2024-05-14, paskelbta TAR 2024-05-21, i. k. 2024-09143
 
 59 straipsnis. Senatvės, netekto darbingumo ir invalidumo pensijų, paskirtų iki šio įstatymo įsigaliojimo, dydžių naujinimas
 
@@ -2366,3 +2368,8 @@ Lietuvos Respublikos socialinio draudimo pensijų įstatymo Nr. I-549 2 ir 8 str
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2361](../../pakeitimai/2023/XIV-2361.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25612
 Lietuvos Respublikos socialinio draudimo pensijų įstatymo Nr. I-549 1, 2, 5, 6, 10, 13, 20, 23, 35, 36, 38, 39, 40, 41, 58, 59 straipsnių, III skyriaus ir Įstatymo 3, 6 priedų pakeitimo įstatymas
+
+23.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2627](../../pakeitimai/2024/XIV-2627.md), 2024-05-14, paskelbta TAR 2024-05-21, i. k. 2024-09143
+Lietuvos Respublikos socialinio draudimo pensijų įstatymo Nr. I-549 58 straipsnio pakeitimo įstatymas
