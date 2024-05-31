@@ -255,16 +255,18 @@ Asmuo negali būti laikomas nepriekaištingos reputacijos, jeigu yra bent viena 
 
 1) jis yra teistas už sunkų ir (ar) labai sunkų nusikaltimą, neatsižvelgiant į tai, ar teistumas yra išnykęs, ar panaikintas, ar teistas už kitą tyčinį nusikaltimą, – jeigu teistumas neišnykęs ar nepanaikintas;
 
-2) jis buvo atleistas iš pareigų už tarnybinį nusižengimą ar iš darbo už darbo pareigų ar darbo drausmės pažeidimą ir nuo atleidimo iš pareigų ar darbo nepraėjo treji metai;
+2) jis buvo atleistas iš pareigų už tarnybinį nusižengimą ar iš darbo už darbo pareigų ar darbo drausmės pažeidimą ir nuo atleidimo iš pareigų ar darbo nepraėjo 3 metai;
 
-3) piktnaudžiauja alkoholiu, psichotropinėmis, narkotinėmis ar kitomis psichiką veikiančiomis medžiagomis;
+3) jis piktnaudžiauja alkoholiu, psichotropinėmis, narkotinėmis ar kitomis psichiką veikiančiomis medžiagomis;
 
-4) jis savo elgesiu ir (ar) veikla pažeidė švietimo, mokslo ir sporto ministro patvirtinto Pedagogų etikos kodekso reikalavimus ir po pažeidimo nustatymo nėra praėję vieni metai.
-Straipsnio punkto pakeitimai:
-[Nr. XIII-3266](../../pakeitimai/2020/XIII-3266.md), 2020-06-30, paskelbta TAR 2020-07-10, i. k. 2020-15540
+4) jis savo elgesiu ir (ar) veikla pažeidė švietimo, mokslo ir sporto ministro patvirtinto Pedagogų etikos kodekso reikalavimus ir po pažeidimo nustatymo nėra praėję vieni metai;
 
-Papildyta straipsniu:
-[Nr. XIII-592](../../pakeitimai/2017/XIII-592.md), 2017-06-30, paskelbta TAR 2017-07-12, i. k. 2017-12081
+5) jis yra ar buvo įstatymų nustatyta tvarka uždraustos organizacijos narys, jeigu nuo narystės pabaigos nepraėjo 3 metai;
+
+6) jis yra pripažintas šiurkščiai pažeidęs Lietuvos Respublikos viešųjų ir privačių interesų derinimo įstatymo reikalavimus ir nuo pažeidimo padarymo nepraėjo 3 metai.
+
+Straipsnio pakeitimai:
+[Nr. XIV-2555](../../pakeitimai/2024/XIV-2555.md), 2024-04-18, paskelbta TAR 2024-04-24, i. k. 2024-07453
 
 ANTRASIS SKIRSNIS
 ŠVIETIMO SISTEMOS SANDARA
@@ -2044,6 +2046,15 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2346](../../pakeitimai/2023/XIV-485.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25602
 
+16. Valstybinės ar savivaldybės švietimo įstaigos (išskyrus aukštąją mokyklą) vadovas nepasibaigus jo kadencijai gali būti atšaukiamas iš pareigų švietimo įstaigos (išskyrus aukštąją mokyklą) steigimo dokumentuose nustatyta tvarka tik dėl šių priežasčių:
+
+1) asmuo praranda nepriekaištingą reputaciją;
+
+2) paaiškėja, kad dalyvaudamas viešame konkurse vadovo pareigoms eiti nuslėpė ar pateikė tikrovės neatitinkančius duomenis, dėl kurių negalėjo būti priimtas į vadovo pareigas.
+
+Papildyta straipsnio dalimi:
+[Nr. XIV-2555](../../pakeitimai/2024/XIV-2555.md), 2024-04-18, paskelbta TAR 2024-04-24, i. k. 2024-07453
+
 Straipsnio pakeitimai:
 [Nr. XIII-592](../../pakeitimai/2017/XIII-592.md), 2017-06-30, paskelbta TAR 2017-07-12, i. k. 2017-12081
 [Nr. XIII-3266](../../pakeitimai/2020/XIII-3266.md), 2020-06-30, paskelbta TAR 2020-07-10, i. k. 2020-15540
@@ -2777,3 +2788,8 @@ Lietuvos Respublikos švietimo įstatymo Nr. I-1489 29 straipsnio pakeitimo įst
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2462](../../pakeitimai/2023/XIV-2428.md), 2023-12-23, paskelbta TAR 2023-12-29, i. k. 2023-26033
 Lietuvos Respublikos švietimo įstatymo Nr. I-1489 2, 4, 40 ir 70 straipsnių pakeitimo įstatymas
+
+56.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2555](../../pakeitimai/2024/XIV-2555.md), 2024-04-18, paskelbta TAR 2024-04-24, i. k. 2024-07453
+Lietuvos Respublikos švietimo įstatymo Nr. I-1489 5-1 ir 59 straipsnių pakeitimo įstatymas
