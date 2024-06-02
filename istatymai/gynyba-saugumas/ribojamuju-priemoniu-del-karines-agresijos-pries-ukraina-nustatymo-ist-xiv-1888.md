@@ -80,6 +80,10 @@ Straipsnio dalies pakeitimai:
 
 7. Sustabdoma Rusijos Federacijos ir Baltarusijos Respublikos piliečių teisė į Lietuvos Respublikos teritoriją įvežti ar iš jos išvežti grynuosius pinigus – Ukrainos grivinas.
 
+8. Uždraudžiama į Lietuvos Respubliką importuoti žemės ūkio produktus ir pašarus, kurių kilmės šalis yra Rusijos Federacija ar Baltarusijos Respublika. Draudžiamų į Lietuvos Respubliką importuoti žemės ūkio produktų ir pašarų sąrašus tvirtina Lietuvos Respublikos Vyriausybė.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2581](../../pakeitimai/2024/XIV-2581.md), 2024-04-25, paskelbta TAR 2024-05-02, i. k. 2024-08222
+
 4 straipsnis. Ribojamųjų priemonių trukmė ir peržiūra
 
 1. Šio įstatymo 3 straipsnyje nurodytos ribojamosios priemonės, išskyrus šio įstatymo 3 straipsnio 8 dalyje nurodytą ribojamąją priemonę, taikomos nuo 2024 m. gegužės 3 d. iki 2025 m. gegužės 2 d.
