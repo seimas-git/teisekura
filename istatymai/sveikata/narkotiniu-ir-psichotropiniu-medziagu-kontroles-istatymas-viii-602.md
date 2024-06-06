@@ -922,9 +922,10 @@ Pakeistas skirsnio pavadinimas:
 Straipsnio numeracijos pakeitimas:
 [Nr. XIV-162](../../pakeitimai/2021/XIV-162.md), 2021-01-12, paskelbta TAR 2021-01-25, i. k. 2021-01219
 
-1. Narkotinių ir psichotropinių medžiagų kontrolę pagal kompetenciją vykdo Valstybinė vaistų kontrolės tarnyba, Narkotikų, tabako ir alkoholio kontrolės departamentas, policijos ir muitinės įstaigos, Valstybės sienos apsaugos tarnyba prie Lietuvos Respublikos vidaus reikalų ministerijos, Nacionalinis maisto ir veterinarijos rizikos vertinimo institutas, vadovaudamiesi šiuo įstatymu ir (ar) kitais jų veiklą reglamentuojančiais teisės aktais.
+1. Narkotinių ir psichotropinių medžiagų kontrolę pagal kompetenciją vykdo Valstybinė vaistų kontrolės tarnyba, Narkotikų, tabako ir alkoholio kontrolės departamentas, policijos ir muitinės įstaigos, Valstybės sienos apsaugos tarnyba prie Lietuvos Respublikos vidaus reikalų ministerijos, Nacionalinis maisto ir veterinarijos rizikos vertinimo institutas, Nacionalinė visuomenės sveikatos priežiūros laboratorija, vadovaudamiesi šiuo įstatymu ir (ar) kitais jų veiklą reglamentuojančiais teisės aktais.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-162](../../pakeitimai/2021/XIV-162.md), 2021-01-12, paskelbta TAR 2021-01-25, i. k. 2021-01219
+[Nr. XIV-2694](../../pakeitimai/2024/XIV-2694.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10827
 
 2. Valstybinė vaistų kontrolės tarnyba kontroliuoja licencijuotą veiklą su į II ir III sąrašus įtrauktomis medžiagomis, atlikdama tikrinimus sveikatos apsaugos ministro nustatyta tvarka. Juridiniai asmenys, turintys licenciją, turi būti tikrinami ne rečiau kaip kas penkeri metai.
 
@@ -933,6 +934,10 @@ Straipsnio dalies pakeitimai:
 4. Vyriausybės įgaliota institucija vykdo specialųjį leidimą įgijusių juridinių asmenų veiklos priežiūrą ir atlieka patikrinimus vadovaudamasi šiuo įstatymu, Lietuvos Respublikos viešojo administravimo įstatymu ir Vyriausybės įgaliotos institucijos nustatyta tvarka. Juridinių asmenų, vykdančių klinikinius vaistinio preparato tyrimus su tiriamaisiais vaistiniais preparatais, kurių sudėtyje yra I, II ar III sąrašo medžiagų, priežiūrą vykdo Valstybinė vaistų kontrolės tarnyba ir Lietuvos bioetikos komitetas. Juridinių asmenų, vykdančių ikiklinikinius tyrimus (bandymus) su bandomaisiais gyvūnais, kuriuose naudojami veterinariniai vaistai ar vaistiniai preparatai, kurių sudėtyje yra II ar III sąrašo medžiagų, priežiūrą vykdo Valstybinė maisto ir veterinarijos tarnyba.
 Papildyta straipsnio dalimi:
 [Nr. XIV-162](../../pakeitimai/2021/XIV-162.md), 2021-01-12, paskelbta TAR 2021-01-25, i. k. 2021-01219
+
+5. Nacionalinė visuomenės sveikatos priežiūros laboratorija atlieka narkotinių ir psichotropinių medžiagų tyrimus žmogaus biologinėse terpėse Nacionalinio visuomenės sveikatos centro prie Sveikatos apsaugos ministerijos direktoriaus nustatyta tvarka.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2694](../../pakeitimai/2024/XIV-2694.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10827
 
 Straipsnio pakeitimai:
 [Nr. XII-1344](../../pakeitimai/2014/XII-1344.md), 2014-11-20, paskelbta TAR 2014-12-01, i. k. 2014-18285
@@ -1071,3 +1076,8 @@ Lietuvos Respublikos narkotinių ir psichotropinių medžiagų kontrolės įstat
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-162](../../pakeitimai/2021/XIV-162.md), 2021-01-12, paskelbta TAR 2021-01-25, i. k. 2021-01219
 Lietuvos Respublikos narkotinių ir psichotropinių medžiagų kontrolės įstatymo Nr. VIII-602 2, 3, 4, 8, 8-1, 9, 10, 10-1, 10-4, 12, 13, 14, 15, 16, 21, 21-1, 21-4, 21-7, 23 straipsnių, priedo pakeitimo ir Įstatymo papildymo ketvirtuoju-2 skirsniu įstatymas
+
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2694](../../pakeitimai/2024/XIV-2694.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10827
+Lietuvos Respublikos narkotinių ir psichotropinių medžiagų kontrolės įstatymo Nr. VIII-602 21-12 straipsnio pakeitimo įstatymas
