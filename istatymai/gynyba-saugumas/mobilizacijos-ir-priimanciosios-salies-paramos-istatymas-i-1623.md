@@ -435,9 +435,13 @@ PASIRENGIMAS MOBILIZACIJAI IR PRIIMANČIOSIOS ŠALIES PARAMAI TEIKTI
 
 2. Mobilizacinius ir priimančiosios šalies paramos mokymus šio įstatymo 14 straipsnio 2 dalyje nurodytiems į civilinio mobilizacinio personalo rezervą įrašytiems asmenims organizuoja ir vykdo Institucija, dalyvaujanti formuojant mobilizacijos politiką. Į šiuos mokymus mobilizacijos sistemos subjekto vadovo siūlymu, suderinus su Institucija, dalyvaujančia formuojant mobilizacijos politiką, gali būti įtraukti ir vadovaujantis šio įstatymo 14 straipsnio 3 dalimi į civilinio mobilizacinio personalo rezervą įrašyti asmenys.
 
-3. Priimančiosios šalies paramos mokymų, kuriuose dalyvauja profesinės karo tarnybos, savanoriškos nenuolatinės karo tarnybos kariai ir aktyviojo kariuomenės personalo rezervo kariai kartu su šio įstatymo 14 straipsnio 2 dalyje nurodytais į civilinio mobilizacinio personalo rezervą įrašytais asmenimis, tvarką nustato krašto apsaugos ministras. Priimančiosios šalies paramos mokymus šioje dalyje nurodytiems asmenims organizuoja ir vykdo Lietuvos kariuomenė kartu su Institucija, dalyvaujančia formuojant mobilizacijos politiką. Į šiuos mokymus mobilizacijos sistemos subjekto vadovo siūlymu, suderinus su Institucija, dalyvaujančia formuojant mobilizacijos politiką, gali būti įtraukti ir vadovaujantis šio įstatymo 14 straipsnio 3 dalimi į civilinio mobilizacinio personalo rezervą įrašyti asmenys.
+3. Priimančiosios šalies paramos mokymų, kuriuose dalyvauja profesinės karo tarnybos kariai, kariai savanoriai ir kiti savanoriškos nenuolatinės karo tarnybos kariai bei tarnybą rezerve atliekantys kariai kartu su šio įstatymo 14 straipsnio 2 dalyje nurodytais į civilinio mobilizacinio personalo rezervą įrašytais asmenimis, tvarką nustato krašto apsaugos ministras. Priimančiosios šalies paramos mokymus šioje dalyje nurodytiems asmenims organizuoja ir vykdo Lietuvos kariuomenė kartu su Institucija, dalyvaujančia formuojant mobilizacijos politiką. Į šiuos mokymus mobilizacijos sistemos subjekto vadovo siūlymu, suderinus su Institucija, dalyvaujančia formuojant mobilizacijos politiką, gali būti įtraukti ir vadovaujantis šio įstatymo 14 straipsnio 3 dalimi į civilinio mobilizacinio personalo rezervą įrašyti asmenys.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2731](../../pakeitimai/2024/XIV-2731.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11568
 
-4. Priimančiosios šalies paramos mokymų organizavimo, planavimo ir vykdymo profesinės karo tarnybos, savanoriškos nenuolatinės karo tarnybos kariams ir aktyviojo kariuomenės personalo rezervo kariams tvarką nustato, mokymo programas ir mokymo planus tvirtina Lietuvos kariuomenės vadas. Priimančiosios šalies paramos mokymus šioje dalyje nurodytiems asmenims organizuoja ir vykdo Lietuvos kariuomenė.
+4. Priimančiosios šalies paramos mokymų organizavimo, planavimo ir vykdymo profesinės karo tarnybos, savanoriškos nenuolatinės karo tarnybos kariams ir tarnybą rezerve atliekantiems kariams tvarką nustato, mokymo programas ir mokymo planus tvirtina Lietuvos kariuomenės vadas. Priimančiosios šalies paramos mokymus šioje dalyje nurodytiems asmenims organizuoja ir vykdo Lietuvos kariuomenė
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2731](../../pakeitimai/2024/XIV-2731.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11568
 
 5. Mobilizacijos sistemos subjektų vadovai užtikrina, kad mobilizaciniuose ir priimančiosios šalies paramos mokymuose dalyvautų į mokymų planus įtraukti jiems pavaldūs asmenys.
 
@@ -512,7 +516,9 @@ Paskelbus visuotinę mobilizaciją, įstatymų nustatyta tvarka taikomos (išsky
 
 3) naudojami Lietuvos kariuomenės materialiniai ištekliai;
 
-4) sustabdomas atleidimas iš profesinės karo tarnybos, savanoriškos nenuolatinės karo tarnybos, tarnybos aktyviajame kariuomenės personalo rezerve, išskyrus Karo prievolės įstatyme nustatytus paleidimo iš tarnybos paskelbus mobilizaciją atvejus;
+4) sustabdomas atleidimas iš profesinės karo tarnybos, savanoriškos nenuolatinės karo tarnybos, tarnybos rezerve, išskyrus Karo prievolės įstatyme nustatytus paleidimo iš tarnybos paskelbus mobilizaciją atvejus;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2731](../../pakeitimai/2024/XIV-2731.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11568
 
 5) teikiama priimančiosios šalies parama;
 
@@ -651,3 +657,8 @@ Lietuvos Respublikos mobilizacijos ir priimančiosios šalies paramos įstatymo 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2010](../../pakeitimai/2023/XIV-2010.md), 2023-05-25, paskelbta TAR 2023-06-09, i. k. 2023-11588
 Lietuvos Respublikos mobilizacijos ir priimančiosios šalies paramos įstatymo Nr. I-1623 8 straipsnio pakeitimo įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2731](../../pakeitimai/2024/XIV-2731.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11568
+Lietuvos Respublikos mobilizacijos ir priimančiosios šalies paramos įstatymo Nr. I-1623 2, 18 ir 22 straipsnių pakeitimo įstatymas
