@@ -39,7 +39,9 @@ BENDROSIOS NUOSTATOS
 
 9. Uždaroji teritorija – teritorija, kurioje dėl karinės jėgos naudojimo taikomi atvykimo ir išvykimo apribojimai.
 
-10. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatyme, Lietuvos Respublikos civilinės saugos įstatyme, Lietuvos Respublikos diplomatinės tarnybos įstatyme, Lietuvos Respublikos ginkluotos gynybos ir pasipriešinimo agresijai įstatyme, Lietuvos Respublikos ginklų ir šaudmenų kontrolės įstatyme, Lietuvos Respublikos įstatyme „Dėl užsieniečių teisinės padėties“, Lietuvos Respublikos karo prievolės įstatyme, Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatyme, Lietuvos Respublikos mobilizacijos ir priimančiosios šalies paramos įstatyme, Lietuvos Respublikos Lietuvos šaulių sąjungos įstatyme, Lietuvos Respublikos tarptautinių operacijų, pratybų ir kitų karinio bendradarbiavimo renginių įstatyme, Lietuvos Respublikos vadovybės apsaugos įstatyme, Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatyme, Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatyme, Lietuvos Respublikos valstybės rezervo įstatyme, Lietuvos Respublikos valstybės sienos ir jos apsaugos įstatyme, Lietuvos Respublikos valstybės tarnybos įstatyme, Lietuvos Respublikos vidaus tarnybos statute, Lietuvos Respublikos viešojo administravimo įstatyme ir Lietuvos Respublikos žvalgybos įstatyme.
+10. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžiamos Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatyme, Lietuvos Respublikos krizių valdymo ir civilinės saugos įstatyme, Lietuvos Respublikos diplomatinės tarnybos įstatyme, Lietuvos Respublikos ginkluotos gynybos ir pasipriešinimo agresijai įstatyme, Lietuvos Respublikos ginklų ir šaudmenų kontrolės įstatyme, Lietuvos Respublikos įstatyme „Dėl užsieniečių teisinės padėties“, Lietuvos Respublikos karo prievolės ir alternatyviosios krašto apsaugos tarnybos įstatyme, Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatyme, Lietuvos Respublikos mobilizacijos ir priimančiosios šalies paramos įstatyme, Lietuvos Respublikos Lietuvos šaulių sąjungos įstatyme, Lietuvos Respublikos tarptautinių operacijų, pratybų ir kitų karinio bendradarbiavimo renginių įstatyme, Lietuvos Respublikos vadovybės apsaugos įstatyme, Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatyme, Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatyme, Lietuvos Respublikos valstybės rezervo įstatyme, Lietuvos Respublikos valstybės sienos ir jos apsaugos įstatyme, Lietuvos Respublikos valstybės tarnybos įstatyme, Lietuvos Respublikos vidaus tarnybos statute, Lietuvos Respublikos viešojo administravimo įstatyme ir Lietuvos Respublikos žvalgybos įstatyme.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2730](../../pakeitimai/2024/XIV-2730.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11567
 
 3 straipsnis. Piliečių pasirengimas valstybės gynybai
 
@@ -143,7 +145,9 @@ VALSTYBĖS VALDYMO IR VIETOS SAVIVALDOS YPATUMAI
 
 2) šio įstatymo 12 straipsnio 6, 7 ir 8 dalyse nustatyta tvarka skiria į pareigas, perkelia į kitas pareigas ir atleidžia iš tarnybos ginkluotųjų pajėgų narius;
 
-3) atsižvelgdamas į ginkluotųjų pajėgų poreikius, priima sprendimą leisti atlikti karo tarnybą Karo prievolės įstatyme nurodytiems nuo karo prievolės atleistiems Lietuvos Respublikos piliečiams, raštu pareiškusiems norą atlikti tarnybą paskelbus mobilizaciją;
+3) atsižvelgdamas į ginkluotųjų pajėgų poreikius, priima sprendimą leisti atlikti karo tarnybą Karo prievolės ir alternatyviosios krašto apsaugos tarnybos įstatyme nurodytiems nuo karo prievolės atleistiems Lietuvos Respublikos piliečiams, raštu pareiškusiems norą atlikti tarnybą paskelbus mobilizaciją;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2730](../../pakeitimai/2024/XIV-2730.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11567
 
 4) informuoja Respublikos Prezidentą apie valstybės ginkluotos gynybos vykdymo eigą;
 
@@ -298,9 +302,13 @@ GINKLUOTOSIOS PAJĖGOS, GINKLUOTŲJŲ PAJĖGŲ NARIAI, JŲ TEISĖS, PAREIGOS IR 
 
 7. Ginkluotųjų pajėgų nariai į pareigas skiriami ar į kitas pareigas perkeliami atsižvelgiant į jų turimą karinę ir (ar) civilinę specialybę, kario laipsnį ir ginkluotųjų pajėgų poreikius.
 
-8. Ginkluotųjų pajėgų nariai iš karo tarnybos, vidaus tarnybos, tarnybos Vadovybės apsaugos tarnyboje ar tarnybos žvalgybos institucijoje atleidžiami juos Karo prievolės įstatyme nustatytais atvejais paleidžiant iš tarnybos paskelbus mobilizaciją.
+8. Ginkluotųjų pajėgų nariai iš karo tarnybos, vidaus tarnybos, tarnybos Vadovybės apsaugos tarnyboje ar tarnybos žvalgybos institucijoje atleidžiami juos Karo prievolės ir alternatyviosios krašto apsaugos tarnybos įstatyme nustatytais atvejais paleidžiant iš tarnybos paskelbus mobilizaciją.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2730](../../pakeitimai/2024/XIV-2730.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11567
 
-9. Lietuvos šaulių sąjungos koviniuose būriuose tarnaujantys šauliai, išstoję iš Lietuvos šaulių sąjungos, lieka ginkluotųjų pajėgų nariais ir iš karo tarnybos paleidžiami Karo prievolės įstatyme nustatytais paleidimo iš tarnybos paskelbus mobilizaciją atvejais.
+9. Lietuvos šaulių sąjungos koviniuose būriuose tarnaujantys šauliai, išstoję iš Lietuvos šaulių sąjungos, lieka ginkluotųjų pajėgų nariais ir iš karo tarnybos paleidžiami Karo prievolės ir alternatyviosios krašto apsaugos tarnybos įstatyme nustatytais paleidimo iš tarnybos paskelbus mobilizaciją atvejais.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2730](../../pakeitimai/2024/XIV-2730.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11567
 
 10. Vadovaujantis ginkluotųjų pajėgų narių sąrašu, ginkluotųjų pajėgų nariams, išskyrus partizanų vienetų narius, taikomos profesinės karo tarnybos kariams Krašto apsaugos sistemos organizavimo ir karo tarnybos įstatyme nustatytos aprūpinimo maistu arba maitinimosi išlaidų kompensavimo, karių sveikatos priežiūros ir karių socialinio draudimo garantijos. Vidaus tarnybos statute, Vadovybės apsaugos įstatyme ir Žvalgybos įstatyme nustatytos garantijos, išskyrus specialiąsias socialines garantijas žvalgybos pareigūnams, vykdantiems žvalgybą ar kontržvalgybą, ginkluotųjų pajėgų nariams netaikomos.
 
@@ -312,7 +320,9 @@ GINKLUOTOSIOS PAJĖGOS, GINKLUOTŲJŲ PAJĖGŲ NARIAI, JŲ TEISĖS, PAREIGOS IR 
 
 1) jis žuvo (mirė);
 
-2) tikrosios karo tarnybos karys, Valstybės sienos apsaugos tarnybos ir Viešojo saugumo tarnybos statutinis valstybės tarnautojas, Vadovybės apsaugos tarnybos pareigūnas, Antrajame operatyvinių tarnybų departamente pagal žvalgybos pareigūno tarnybos sutartį tarnaujantis žvalgybos pareigūnas ar šaulys, tarnaujantis Lietuvos šaulių sąjungos koviniuose būriuose, Karo prievolės įstatyme nustatytais atvejais paleidžiamas iš tarnybos paskelbus mobilizaciją;
+2) tikrosios karo tarnybos karys, Valstybės sienos apsaugos tarnybos ir Viešojo saugumo tarnybos statutinis valstybės tarnautojas, Vadovybės apsaugos tarnybos pareigūnas, Antrajame operatyvinių tarnybų departamente pagal žvalgybos pareigūno tarnybos sutartį tarnaujantis žvalgybos pareigūnas ar šaulys, tarnaujantis Lietuvos šaulių sąjungos koviniuose būriuose, Karo prievolės ir alternatyviosios krašto apsaugos tarnybos įstatyme nustatytais atvejais paleidžiamas iš tarnybos paskelbus mobilizaciją;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2730](../../pakeitimai/2024/XIV-2730.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11567
 
 3) įsiteisėja teismo nuosprendis, kuriuo ginkluoto pasipriešinimo ar partizanų vieneto narys nuteisiamas už nusikalstamą veiką ir jam skiriama bausmė, dėl kurios jis negali tęsti tarnybos ginkluotosiose pajėgose;
 
@@ -604,7 +614,9 @@ VI SKYRIUS
 
 27 straipsnis. Judėjimo laisvės apribojimas
 
-1. Karo prievolininkai, norintys išvykti iš Lietuvos Respublikos, turi gauti karo prievolę administruojančios krašto apsaugos sistemos institucijos leidimą, o atvykę į karo prievolę administruojančiai krašto apsaugos sistemos institucijai nurodytą užsienio valstybę – užsiregistruoti Lietuvos Respublikos diplomatinėje atstovybėje ar konsulinėje įstaigoje. Kai užsienio valstybėje, į kurią karo prievolininkas ketina vykti, nėra Lietuvos Respublikos diplomatinės atstovybės ar konsulinės įstaigos, karo prievolę administruojanti krašto apsaugos sistemos institucija, vadovaudamasi Lietuvos Respublikos sudarytomis tarptautinėmis sutartimis, karo prievolininkui nurodo, kurios NATO valstybės diplomatinėje atstovybėje ar konsulinėje įstaigoje užsienio valstybėje jis privalo užsiregistruoti. Leidimo karo prievolininkams išvykti iš Lietuvos Respublikos išdavimo sąlygas ir tvarką ir karo prievolininkų registravimosi užsienio valstybėje tvarką nustato krašto apsaugos ministras, suderinęs su Lietuvos Respublikos užsienio reikalų ministru.
+1. Karo prievolininkams, alternatyviosios krašto apsaugos tarnybos prievolininkams ir asmenims, įtrauktiems į civilinio mobilizacinio personalo rezervą, ne tarnybos tikslais draudžiama išvykti iš Lietuvos Respublikos. Vyriausybė ar jos įgaliota institucija turi teisę nustatyti atvejus (įskaitant išimtinius atvejus dėl asmeninių aplinkybių), kai, atsižvelgiant į karo tarnybos ir atitinkamai alternatyviosios krašto apsaugos tarnybos ar civilinio mobilizacinio personalo rezervo poreikius, šių asmenų vykimas būtų galimas, ir tvarką, pagal kurią šie asmenys galėtų išvykti. Šie asmenys gali išvykti tik turėdami leidimą. Šiuos leidimus karo prievolininkams išduoda karo prievolę administruojanti krašto apsaugos sistemos institucija, alternatyviosios krašto apsaugos tarnybos prievolininkams – alternatyviąją krašto apsaugos tarnybą administruojanti institucija, asmenims, įtrauktiems į civilinio mobilizacinio personalo rezervą, – Mobilizacijos ir pilietinio pasipriešinimo departamentas prie Krašto apsaugos ministerijos. Atvykę į užsienio valstybę šie asmenys Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka turi užsiregistruoti Lietuvos Respublikos diplomatinėje atstovybėje ar konsulinėje įstaigoje. Kai užsienio valstybėje, į kurią šie asmenys ketina vykti, nėra Lietuvos Respublikos diplomatinės atstovybės ar konsulinės įstaigos, karo prievolę administruojanti institucija, alternatyviąją krašto apsaugos tarnybą administruojanti institucija bei Mobilizacijos ir pilietinio pasipriešinimo departamentas prie Krašto apsaugos ministerijos, vadovaudamiesi Lietuvos Respublikos sudarytomis tarptautinėmis sutartimis, šiems asmenims nurodo, kurios NATO valstybės diplomatinėje atstovybėje ar konsulinėje įstaigoje užsienio valstybėje jie privalo užsiregistruoti.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2730](../../pakeitimai/2024/XIV-2730.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11567
 
 2. Lietuvos Respublikos piliečiai ir užsieniečiai, turintys teisę, vadovaujantis užsieniečių teisinę padėtį reglamentuojančiais teisės aktais, būti ar gyventi Lietuvos Respublikoje, grįžtantys į Lietuvos Respubliką iš užsienio valstybės, kuri yra priešiška ginkluoto konflikto, kuriame dalyvauja Lietuvos Respublika, šalis, arba grįžimo metu vykstantys per šios valstybės ar jos okupuotą teritoriją, ginkluotųjų pajėgų narių, policijos pareigūnų ar žvalgybos pareigūnų sulaikomi patikrinti, jeigu yra duomenų, kad jų grįžimo tikslai priešiški Lietuvos Respublikos interesams. Sulaikyti leidžiama ne ilgiau kaip 48 valandoms.
 
