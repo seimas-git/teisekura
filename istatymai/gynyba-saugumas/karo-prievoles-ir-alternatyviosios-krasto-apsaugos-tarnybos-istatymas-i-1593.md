@@ -79,6 +79,10 @@ Straipsnio dalies numeracijos pakeitimas:
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIII-2670](../../pakeitimai/2019/XIII-2670.md), 2019-12-12, paskelbta TAR 2019-12-27, i. k. 2019-21312
 
+121. Kita tarnyba rezerve – kariuomenės personalo rezervo karo prievolininkų, išskyrus atliekančius tarnybą aktyviajame rezerve, atliekama tarnyba rezerve.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2729](../../pakeitimai/2024/XIV-2729.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11565
+
 13. Netenka galios 2020-07-01.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2670](../../pakeitimai/2019/XIII-2670.md), 2019-12-12, paskelbta TAR 2019-12-27, i. k. 2019-21312
@@ -107,21 +111,34 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIII-2670](../../pakeitimai/2019/XIII-2670.md), 2019-12-12, paskelbta TAR 2019-12-27, i. k. 2019-21312
 
-19. Privalomoji karo tarnyba – karo prievolininko atliekama privalomoji pradinė karo tarnyba, tarnyba aktyviajame rezerve ar tarnyba paskelbus mobilizaciją.
+19. Privalomoji karo tarnyba – karo prievolininko atliekama privalomoji pradinė karo tarnyba, tarnyba rezerve ar tarnyba paskelbus mobilizaciją.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2670](../../pakeitimai/2019/XIII-2670.md), 2019-12-12, paskelbta TAR 2019-12-27, i. k. 2019-21312
+[Nr. XIV-2729](../../pakeitimai/2024/XIV-2729.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11565
 
 20. Privalomoji pradinė karo tarnyba – karo prievolininkų parengimas ginklu ginti valstybę vienu iš šio įstatymo 4 straipsnio 1 dalyje nurodytų būdų.
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIII-2670](../../pakeitimai/2019/XIII-2670.md), 2019-12-12, paskelbta TAR 2019-12-27, i. k. 2019-21312
 
-21. Tarnyba aktyviajame kariuomenės personalo rezerve (toliau – tarnyba aktyviajame rezerve) – į aktyvųjį rezervą paskirtų karo prievolininkų atliekama privalomoji karo tarnyba.
+21. Rezervo karys – karo prievolininkas, pašauktas į kitą tarnybą rezerve.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2729](../../pakeitimai/2024/XIV-2729.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11565
+
+22. Tarnyba aktyviajame kariuomenės personalo rezerve (toliau – tarnyba aktyviajame rezerve) – į aktyvųjį rezervą paskirtų karo prievolininkų atliekama privalomoji karo tarnyba.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2670](../../pakeitimai/2019/XIII-2670.md), 2019-12-12, paskelbta TAR 2019-12-27, i. k. 2019-21312
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XIV-2729](../../pakeitimai/2024/XIV-2729.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11565
 
-22. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatyme.
+23. Tarnyba rezerve – tarnyba aktyviajame rezerve ir kitoje tarnyboje rezerve.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2729](../../pakeitimai/2024/XIV-2729.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11565
+
+24. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatyme.
 Papildyta straipsnio dalimi:
 [Nr. XIII-2670](../../pakeitimai/2019/XIII-2670.md), 2019-12-12, paskelbta TAR 2019-12-27, i. k. 2019-21312
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XIV-2729](../../pakeitimai/2024/XIV-2729.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11565
 
 3 straipsnis. Atleidimas nuo karo prievolės
 
@@ -135,7 +152,9 @@ Papildyta straipsnio dalimi:
 
 4) asmenys, įstatymų nustatyta tvarka perkelti į dimisiją;
 
-5) pagrindinio karinio parengtumo neįgiję asmenys, kai jiems sukanka 60 metų;
+5) pagrindinio karinio parengtumo neįgiję asmenys, kai jie sukanka 60 metų, išskyrus norą atlikti kitą tarnybą rezerve pareiškusius asmenis;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2729](../../pakeitimai/2024/XIV-2729.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11565
 
 6) moterys, išskyrus tas, kurios raštu pareiškė norą tapti karo prievolininkėmis ir (ar) yra baigusios aukštojoje mokykloje medicinos, slaugos ar akušerijos studijų programas.
 
@@ -174,17 +193,21 @@ Straipsnio punkto pakeitimai:
 
 4) kai karo prievolininkas baigia kitos NATO ar Europos Sąjungos valstybės narės karo mokymo instituciją;
 
-5) Lietuvos kariuomenės vado sprendimu, kai karo prievolininkas atlieka karo tarnybą kitose NATO ar Europos Sąjungos valstybėse narėse.
+5) Lietuvos kariuomenės vado sprendimu, kai karo prievolininkas atlieka karo tarnybą kitose NATO ar Europos Sąjungos valstybėse narėse;
+
+6) ne mažiau kaip 90 dienų dalyvavus kitoje tarnyboje rezerve organizuojamuose mokymuose ir pratybose ir Lietuvos kariuomenės vadui ar jo įgaliotam asmeniui priėmus sprendimą, kad įgytas pagrindinis karinis parengtumas, arba atliekant kitą tarnybą rezerve baigus mokymus, skirtus pagrindiniam kariniam parengtumui įgyti.
+Papildyta straipsnio punktu:
+[Nr. XIV-2729](../../pakeitimai/2024/XIV-2729.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11565
 
 5 straipsnis. Nuolatinės privalomosios pradinės karo tarnybos atlikimo sąlygos
 
 1. Nuolatinė privalomoji pradinė karo tarnyba atliekama kariniuose vienetuose pagal Lietuvos kariuomenės vado patvirtintas programas.
 
-2. Karo prievolininkai į nuolatinę privalomąją pradinę karo tarnybą iš neparengtojo kariuomenės personalo rezervo šaukiami nuo 18 iki 23 metų (įskaitytinai), o raštu pareiškę norą, nuo 18 iki 38 metų (įskaitytinai). Karo prievolininkai, kuriems nuolatinė privalomoji pradinė karo tarnyba atidėta individualia tvarka šio įstatymo 15 straipsnio 1 dalies 2 punkte numatytu pagrindu, į šią tarnybą, pasibaigus šio įstatymo 15 straipsnio 1 dalies 2 punkte numatytoms aplinkybėms, šaukiami iki 26 metų (įskaitytinai), bet ne ilgiau kaip iki kitų kalendorinių metų pabaigos po šio įstatymo 15 straipsnio 1 dalies 2 punkte numatytų aplinkybių.
-TAR pastaba. Iki 3 straipsnio įsigaliojimo (2020-01-01) vyresni negu 23 metų karo prievolininkai, paskirti atlikti nuolatinę privalomąją pradinę karo tarnybą, ją atlieka iki nustatytos nuolatinės privalomosios pradinės karo tarnybos pabaigos.
+2. Karo prievolininkai į nuolatinę privalomąją pradinę karo tarnybą iš neparengtojo kariuomenės personalo rezervo, įskaitant ir pagrindinio karinio parengtumo neįgijusius karo prievolininkus, atliekančius kitą tarnybą rezerve, šaukiami nuo 18 iki 23 metų (įskaitytinai), o raštu pareiškę norą – nuo 18 iki 38 metų (įskaitytinai). Karo prievolininkai, kuriems nuolatinė privalomoji pradinė karo tarnyba atidėta individualia tvarka šio įstatymo 15 straipsnio 1 dalies 2 punkte nustatytu pagrindu, į šią tarnybą, pasibaigus šio įstatymo 15 straipsnio 1 dalies 2 punkte numatytoms aplinkybėms, šaukiami iki 26 metų (įskaitytinai), bet ne ilgiau kaip iki kitų kalendorinių metų pabaigos po šio įstatymo 15 straipsnio 1 dalies 2 punkte numatytų aplinkybių.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1607](../../pakeitimai/2015/XII-1607.md), 2015-04-14, paskelbta TAR 2015-04-20, i. k. 2015-06032
 [Nr. XIII-2670](../../pakeitimai/2019/XIII-2670.md), 2019-12-12, paskelbta TAR 2019-12-27, i. k. 2019-21312
+[Nr. XIV-2729](../../pakeitimai/2024/XIV-2729.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11565
 
 3. Nuolatinės privalomosios pradinės karo tarnybos trukmė – 9 mėnesiai.
 
@@ -316,7 +339,9 @@ Straipsnio naikinimas:
 
 1. Jaunesniųjų karininkų vadų mokymai vykdomi mokomuosiuose kariniuose vienetuose ir (ar) karinėje mokymo įstaigoje pagal Lietuvos kariuomenės vado patvirtintas programas.
 
-2. Į jaunesniųjų karininkų vadų mokymus šaukiami raštu pareiškę norą karo prievolininkai, studijuojantys aukštosiose mokyklose ar jas baigę, išskyrus Generolo Jono Žemaičio Lietuvos karo akademiją, kitas NATO ar Europos Sąjungos valstybių narių karo mokymo įstaigas, nuo 18 iki 32 metų (įskaitytinai).
+2. Į jaunesniųjų karininkų vadų mokymus šaukiami raštu pareiškę norą karo prievolininkai, studijuojantys aukštosiose mokyklose ar jas baigę, išskyrus Generolo Jono Žemaičio Lietuvos karo akademiją, kitas NATO ar Europos Sąjungos valstybių narių karo mokymo įstaigas, nuo 18 iki 32 metų (įskaitytinai). Pagrindinį karinį parengtumą įgiję karo prievolininkai į jaunesniųjų karininkų vadų mokymus šaukiami, jeigu jie atitinka šioje dalyje nurodytus reikalavimus, neturi suteikto karininko laipsnio ir nebuvo atleisti iš tikrosios karo tarnybos Krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo 38 straipsnio 1 dalies 2, 3, 4, 5, 8 ir 9 punktuose ir 2 dalies 3, 4, 6, 7, 8, 9, 10, 11 ir 12 punktuose nustatytais pagrindais, kariūno tarnybos, išskyrus kariūnus, atleistus ne dėl jų kaltės, teisėjo, prokuroro, advokato, advokato padėjėjo, notaro, kandidato į notarus (asesoriaus), notaro atstovo, antstolio, antstolio atstovo, antstolio padėjėjo pareigų, valstybės tarnybos už profesinės ar tarnybinės veiklos pažeidimus ar praradus pasitikėjimą jais.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2729](../../pakeitimai/2024/XIV-2729.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11565
 
 3. Jaunesniųjų karininkų vadų mokymų trukmė – nuo 160 iki 200 dienų.
 
@@ -510,20 +535,24 @@ Straipsnio dalies pakeitimai:
 2) šio įstatymo 29 straipsnio 8 punkte nurodytiems karo prievolininkams, iki baigsis laikinas jų sveikatos sutrikimas.
 
 IV SKYRIUS
-TARNYBA AKTYVIAJAME REZERVE
+TARNYBA REZERVE
 Pakeistas skyriaus pavadinimas:
 [Nr. XIII-2670](../../pakeitimai/2019/XIII-2670.md), 2019-12-12, paskelbta TAR 2019-12-27, i. k. 2019-21312
+[Nr. XIV-2729](../../pakeitimai/2024/XIV-2729.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11565
 
-21 straipsnis. Tarnybos aktyviajame rezerve atlikimas
+21 straipsnis. Tarnybos rezerve atlikimas
 
-1. Tarnyba aktyviajame rezerve atliekama tarnaujant kariniuose vienetuose.
+1. Tarnyba aktyviajame rezerve ir kita tarnyba rezerve atliekamos tarnaujant kariniuose vienetuose.
 
-2. Karo prievolininkai skiriami iš parengtojo kariuomenės personalo rezervo iki 60 metų, atsargos karo kapelionai – iki 65 metų.
+2. Karo prievolininkai į tarnybą aktyviajame rezerve skiriami iš parengtojo kariuomenės personalo rezervo iki 60 metų, atsargos karo kapelionai – iki 65 metų.
 
-3. Pašaukti į pratybas, mokymus ar vykdyti tarnybos užduočių tarnybą aktyviajame rezerve atliekantys karo prievolininkai Krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo nustatyta tvarka aprūpinami apranga, maistu ir tarnybine gyvenamąja patalpa, jiems mokamas atlyginimas už šias dienas, taikomos socialinės garantijos.
+3. Į kitą tarnybą rezerve šaukiami karo prievolininkai iš parengtojo kariuomenės personalo rezervo, išskyrus karo prievolininkus, paskirtus į aktyvųjį rezervą, taip pat norą atlikti kitą tarnybą rezerve pareiškę karo prievolininkai iš neparengtojo kariuomenės personalo rezervo.
+
+4. Pašaukti į mokymus, pratybas ar vykdyti tarnybos užduočių tarnybą rezerve atliekantys karo prievolininkai Krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo nustatyta tvarka aprūpinami apranga, maistu ir tarnybine gyvenamąja patalpa, jiems mokamas atlyginimas už šias dienas, taikomos socialinės garantijos.
 
 Straipsnio pakeitimai:
 [Nr. XIII-2670](../../pakeitimai/2019/XIII-2670.md), 2019-12-12, paskelbta TAR 2019-12-27, i. k. 2019-21312
+[Nr. XIV-2729](../../pakeitimai/2024/XIV-2729.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11565
 
 22 straipsnis. Neteko galios nuo 2020-07-01
 Straipsnio naikinimas:
@@ -539,6 +568,45 @@ Straipsnio naikinimas:
 
 Straipsnio pakeitimai:
 [Nr. XIII-2670](../../pakeitimai/2019/XIII-2670.md), 2019-12-12, paskelbta TAR 2019-12-27, i. k. 2019-21312
+
+231 straipsnis. Kitos tarnybos rezerve atlikimo sąlygos ir šaukimo į šią tarnybą tvarka
+
+1. Į kitą tarnybą rezerve gali būti šaukiami karo prievolininkai dalyvauti mokymuose ar pratybose iki 10 dienų per metus, vykdyti Krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo 18 straipsnio 1 dalies 1 ir 2 punktuose ir Lietuvos Respublikos karinės jėgos naudojimo statuto 9 straipsnio 1 dalyje nustatytų užduočių bei atlikti karo tarnybą mobilizacijos ir karo padėties metu. Karo prievolininkai pagrindiniam kariniam parengtumui įgyti su jų sutikimu gali būti siunčiami į kitos, negu numatyta šioje dalyje, trukmės mokymus ar pratybas. Mokymų ir pratybų programas, trukmę ir periodiškumą nustato Lietuvos kariuomenės vadas.
+
+2. Šaukimo į mokymus ir pratybas pradžią ir pabaigą nustato krašto apsaugos ministras. Apie šaukimo pradžią ir pabaigą prieš vieną mėnesį iki šaukimo į mokymus ir pratybas pradžios paskelbiama per krašto apsaugos sistemos institucijų informacinės visuomenės informavimo priemones ir (ar) visuomenės informavimo priemones. Kai priimamas sprendimas šaukti karo prievolininkus į kitą tarnybą rezerve vykdyti tarnybos užduočių, apie šaukimo pradžią paskelbiama nedelsiant, bet ne vėliau kaip per 2 darbo dienas nuo sprendimo priėmimo dienos per krašto apsaugos sistemos institucijų informacinės visuomenės informavimo ir (ar) visuomenės informavimo priemones.
+
+3. Lietuvos kariuomenės vadas, atsižvelgdamas į krašto apsaugos ministro nustatytą į mokymus ir pratybas šaukiamų karo prievolininkų skaičių, tvirtina atitinkamų kalendorinių metų mokymų ir pratybų planą, kuriame nustatomi kariniai vienetai, kuriuose bus vykdomi mokymai ir pratybos, ir mokymuose ir pratybose dalyvaujančių karo prievolininkų skaičių.
+
+4. Šaukimas vykdomas, iki pašaukiamas krašto apsaugos ministro nustatytas kitą tarnybą rezerve atliksiančių karių skaičius. Į kitą tarnybą rezerve šaukiami pagal individualias savybes, patirtį, parengimą ir turimą kvalifikaciją pareigoms, į kurias planuojama juos skirti, tinkami karo prievolininkai.
+
+5. Karo prievolininkai, pašaukti į mokymus ir pratybas ar vykdyti tarnybos užduočių, tarnybos laikotarpiu karinio vieneto vado (viršininko) skiriami į pareigas kariniame vienete ir pasibaigus tarnybos laikotarpiui atleidžiami iš jų.
+
+6. Karo prievolininkai skiriami atlikti kitą tarnybą rezerve tik teisės aktų nustatyta tvarka patikrinus jų sveikatą ir nustačius, kad jie tinkami atlikti šią tarnybą.
+
+7. Rezervo kariai atleidžiami iš pareigų nepasibaigus tarnybos laikotarpiui, kai:
+
+1) jie priimami į profesinę karo tarnybą;
+
+2) jie paskiriami į savanorišką nenuolatinę karo tarnybą;
+
+3) jie pašaukiami į privalomąją pradinę karo tarnybą;
+
+4) jie netenka Lietuvos Respublikos pilietybės;
+
+5) jie atleidžiami nuo karo prievolės;
+
+6) patikrinus sveikatos būklę paaiškėja, kad jie netinkami kitai tarnybai rezerve;
+
+7) atsiranda šio įstatymo 15 straipsnio 1 dalies 3–14 punktuose nustatytos aplinkybės;
+
+8) sutrinka jų sveikata ir sveikatos sutrikimas gali nesibaigti iki mokymų, pratybų ar tarnybos užduočių vykdymo laikotarpio pabaigos.
+
+8. Šaukimo į kitą tarnybą rezerve tvarką, taip pat pašauktų karo prievolininkų skyrimo į pareigas kariniame vienete ir atleidimo iš jų tvarką nustato krašto apsaugos ministras.
+
+9. Kita tarnyba rezerve atliekama Krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo nustatytomis sąlygomis ir tvarka.
+
+Papildyta straipsniu:
+[Nr. XIV-2729](../../pakeitimai/2024/XIV-2729.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11565
 
 24 straipsnis. Karo prievolininkų skyrimas į aktyvųjį rezervą, atleidimas iš jo, šaukimo į mokymus, pratybas ar vykdyti užduočių, atrankos ir skyrimo į pareigas kariniame vienete ir atleidimo iš jų tvarka
 
@@ -579,14 +647,15 @@ Straipsnio pakeitimai:
 Straipsnio pakeitimai:
 [Nr. XIII-2670](../../pakeitimai/2019/XIII-2670.md), 2019-12-12, paskelbta TAR 2019-12-27, i. k. 2019-21312
 
-25 straipsnis. Aktyviojo rezervo karių šaukimo į mokymus ir pratybas ar vykdyti tarnybos užduočių atidėjimas
+25 straipsnis. Šaukimo į mokymus ir pratybas ar vykdyti tarnybos užduočių atidėjimas
 
 1. Šaukimas į mokymus ir pratybas ar vykdyti tarnybos užduočių atidedamas šio įstatymo 15 straipsnio 1 dalies 3–14 punktuose nurodytiems karo prievolininkams.
 
-2. Vykdant šaukimą į mokymus ir pratybas ar vykdyti tarnybos užduočių, tarnyba atidedama aktyviojo rezervo kariams, kurių sveikatos būklę patikrinus nustatyta, kad jie dėl laikinų sveikatos sutrikimų negali dalyvauti mokymuose ir pratybose ar vykdyti tarnybos užduočių, iki baigsis laikinas jų sveikatos sutrikimas.
+2. Vykdant šaukimą į mokymus ir pratybas ar vykdyti tarnybos užduočių, tarnyba atidedama aktyviojo rezervo kariams ir į kitą tarnybą rezerve šaukiamiems karo prievolininkams, kurių sveikatos būklę patikrinus nustatyta, kad jie dėl laikinų sveikatos sutrikimų negali dalyvauti mokymuose ir pratybose ar vykdyti tarnybos užduočių, iki baigsis laikinas jų sveikatos sutrikimas.
 
 Straipsnio pakeitimai:
 [Nr. XIII-2670](../../pakeitimai/2019/XIII-2670.md), 2019-12-12, paskelbta TAR 2019-12-27, i. k. 2019-21312
+[Nr. XIV-2729](../../pakeitimai/2024/XIV-2729.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11565
 
 V SKYRIUS
 TARNYBA PASKELBUS MOBILIZACIJĄ
@@ -685,9 +754,11 @@ Karo prievolę administruojančios krašto apsaugos sistemos institucijos pagrin
 
 2) informuoti karo prievolininkus apie jų įrašymą į karinę įskaitą, išbraukimą iš jos ir su tuo susijusių duomenų tvarkymą;
 
-3) informuoti karo prievolininkus apie jų skyrimą į aktyvųjį rezervą ir atleidimą iš jo krašto apsaugos ministro nustatyta tvarka;
+3) informuoti karo prievolininkus apie jų skyrimą į tarnybą rezerve ir atleidimą iš jo krašto apsaugos ministro nustatyta tvarka;
 Papildyta straipsnio punktu:
 [Nr. XIII-2670](../../pakeitimai/2019/XIII-2670.md), 2019-12-12, paskelbta TAR 2019-12-27, i. k. 2019-21312
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2729](../../pakeitimai/2024/XIV-2729.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11565
 
 4) atlikti šaukimą į privalomąją karo tarnybą;
 Straipsnio punkto numeracijos pakeitimas:
@@ -1112,3 +1183,8 @@ Lietuvos Respublikos karo prievolės įstatymo Nr. I-1593 35 straipsnio pakeitim
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3234](../../pakeitimai/2020/XIII-3234.md), 2020-06-30, paskelbta TAR 2020-07-16, i. k. 2020-15868
 Lietuvos Respublikos karo prievolės įstatymo Nr. I-1593 3, 15, 26, 29 ir 31 straipsnių pakeitimo įstatymas
+
+17.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2729](../../pakeitimai/2024/XIV-2729.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11565
+Lietuvos Respublikos karo prievolės įstatymo Nr. I-1593 pakeitimo įstatymas
