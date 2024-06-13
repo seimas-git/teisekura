@@ -3214,7 +3214,9 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XIV-767](../../pakeitimai/2021/XIV-767.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26896
 
-12) sumažinti kintamąją atlygio dalį, mokamą finansų maklerio įmonės vadovams ir darbuotojams, jeigu tai nesuderinama su patikimos kapitalo bazės išlaikymu;
+12) sumažinti kintamąją atlygio dalį kaip procentinę grynųjų pajamų dalį, mokamą finansų maklerio įmonės vadovams ir darbuotojams, jeigu tai nesuderinama su patikimos kapitalo bazės išlaikymu;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2715](../../pakeitimai/2024/XIV-2715.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11238
 
 13) naudoti finansų maklerio įmonės grynąjį pelną nuosavoms lėšoms didinti;
 Straipsnio punkto pakeitimai:
