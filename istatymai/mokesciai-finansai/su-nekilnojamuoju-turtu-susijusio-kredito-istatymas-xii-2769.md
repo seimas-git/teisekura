@@ -78,9 +78,13 @@ Papildyta straipsnio dalimi:
 
 2) tiesiogiai vadovauja šios dalies 1 punkte nurodytiems asmenims arba prižiūri jų darbą.
 
-7. Fiksuotoji kredito palūkanų norma – kredito palūkanų norma, kuri nėra keičiama visą kredito sutarties galiojimo laikotarpį.
+7. Fiksuotoji kredito palūkanų norma – kredito davėjo ar paskolos davėjo ir kredito gavėjo susitarta viena kredito palūkanų norma, nustatyta visam kredito sutarties galiojimo laikotarpiui, arba viena ar kelios kredito palūkanų normos daliniams laikotarpiams, išimtinai taikant fiksuotą konkretų palūkanų procentinį dydį. Jeigu kredito sutartyje nustatytos ne visos kredito palūkanų normos, laikoma, kad kredito palūkanų norma yra fiksuota tik daliniams kredito sutarties laikotarpiams, kurių metu galioja konkretaus procentais išreikšto dydžio kredito palūkanų norma, dėl kurios susitarta sudarant kredito sutartį.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2719](../../pakeitimai/2024/XIV-2719.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11242
 
-8. Kintamoji kredito palūkanų norma – kredito palūkanų norma, kuri reguliariai arba pagal kredito sutartyje numatytas sąlygas ir terminus keičiama kredito sutarties galiojimo laikotarpiu.
+8. Neteko galios nuo 2025-05-01
+Straipsnio dalies naikinimas:
+[Nr. XIV-2719](../../pakeitimai/2024/XIV-2719.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11242
 
 9. Konsultacinės kredito teikimo paslaugos – asmeninių rekomendacijų kredito gavėjui teikimo dėl vieno ar daugiau sandorių, susijusių su kredito sutartimis, veikla, kuri yra atskirta nuo kredito davėjo, tarpusavio skolinimo platformos operatoriaus ir kredito tarpininko veiklos.
 
@@ -254,21 +258,43 @@ Kredito davėjas ir kredito tarpininkas, jeigu kredito sutartį siūlo sudaryti 
 
 3. Standartinė informacija apie kreditą turi būti pateikiama priežiūros institucijos nustatyta standartinės informacijos apie kreditą forma raštu popieriuje ar kitoje patvariojoje laikmenoje. Visa papildoma informacija, kurią kredito davėjas arba kredito tarpininkas pateikia kredito gavėjui, turi būti pateikta atskiru dokumentu, kuris gali būti pridedamas prie standartinės informacijos apie kreditą.
 
-4. Kredito davėjas ir (arba) kredito tarpininkas, pateikdami kredito gavėjui įpareigojantį pasiūlymą suteikti kreditą, kuris privalo būti pateikiamas raštu popieriuje ar kitoje patvariojoje laikmenoje, kartu turi pateikti standartinę informaciją apie kreditą, kai:
+4. Įgyvendindami šio straipsnio 1 dalyje nustatytą reikalavimą, kredito davėjas ir (arba) kredito tarpininkas privalo kredito gavėjui pateikti bent du pasiūlymus suteikti kreditą ir standartinę informaciją apie kreditą, kurio palūkanų norma yra kintamoji, ir standartinę informaciją apie kreditą, kurio palūkanų norma yra fiksuota bent penkerių metų laikotarpiui, o jeigu kredito davėjas dėl objektyvių priežasčių negali pateikti pasiūlymo suteikti kreditą, kurio palūkanų norma fiksuota bent penkerių metų laikotarpiui, kredito davėjas ir (arba) kredito tarpininkas, pateikdami pasiūlymą suteikti kreditą, kurio palūkanų norma yra kintamoji, privalo pasiūlyti kredito gavėjui priemonę, skirtą kintamosios kredito palūkanų normos svyravimo rizikai sumažinti ir (arba) jai valdyti bent penkerių metų laikotarpiu.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2719](../../pakeitimai/2024/XIV-2719.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11242
+
+5. Šio straipsnio 4 dalyje nustatyti reikalavimai taikomi tik šio įstatymo 2 straipsnio 1 dalies 1 punkte nurodytoms kredito sutartims ir tik tuo atveju, kai kredito davėjo visų suteiktų kreditų likusi nominalioji vertė kalendorinio ketvirčio pabaigoje yra lygi arba viršija 50 milijonų eurų 2 kalendorinius ketvirčius iš eilės. Kredito davėjas ir (arba) kredito tarpininkas privalo pradėti laikytis šių reikalavimų ne vėliau kaip per 6 mėnesius nuo tada, kai kredito davėjo veikla atitinka šioje dalyje nurodytą sąlygą.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2719](../../pakeitimai/2024/XIV-2719.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11242
+
+6. Šio straipsnio 4 dalyje nustatyti reikalavimai nebetaikomi, jeigu kredito davėjo visų suteiktų kreditų likusi nominalioji vertė kalendorinio ketvirčio pabaigoje yra mažesnė negu 50 milijonų eurų 4 kalendorinius ketvirčius iš eilės. Šie reikalavimai kredito davėjui nebetaikomi nuo kito ketvirčio, einančio po 4 šioje dalyje nurodytų kalendorinių ketvirčių, pradžios.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2719](../../pakeitimai/2024/XIV-2719.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11242
+
+7. Kredito davėjas ir (arba) kredito tarpininkas, pateikdami kredito gavėjui įpareigojantį pasiūlymą suteikti kreditą, kuris privalo būti pateikiamas raštu popieriuje ar kitoje patvariojoje laikmenoje, kartu turi pateikti standartinę informaciją apie kreditą, kai:
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XIV-2719](../../pakeitimai/2024/XIV-2719.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11242
 
 1) standartinė informacija apie kreditą kredito gavėjui nebuvo pateikta anksčiau arba
 
 2) įpareigojančio pasiūlymo suteikti kreditą turinys skiriasi nuo standartinės informacijos apie kreditą, nurodytos anksčiau pateiktoje standartinėje informacijoje apie kreditą.
 
-5. Jeigu įpareigojančiame pasiūlyme suteikti kreditą nurodyta kredito palūkanų norma arba kitos su kredito sutartimi susijusios išlaidos yra nustatomos remiantis susijusių obligacijų arba kitų ilgalaikių finansavimo priemonių pardavimo rezultatais, pagal kredito sutartį taikoma kredito palūkanų norma arba kitos su kredito sutartimi susijusios išlaidos gali skirtis nuo nurodytųjų įpareigojančiame pasiūlyme, atsižvelgiant į susijusių obligacijų arba kitų ilgalaikių finansavimo priemonių vertę.
+8. Jeigu įpareigojančiame pasiūlyme suteikti kreditą nurodyta kredito palūkanų norma arba kitos su kredito sutartimi susijusios išlaidos yra nustatomos remiantis susijusių obligacijų arba kitų ilgalaikių finansavimo priemonių pardavimo rezultatais, pagal kredito sutartį taikoma kredito palūkanų norma arba kitos su kredito sutartimi susijusios išlaidos gali skirtis nuo nurodytųjų įpareigojančiame pasiūlyme, atsižvelgiant į susijusių obligacijų arba kitų ilgalaikių finansavimo priemonių vertę.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XIV-2719](../../pakeitimai/2024/XIV-2719.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11242
 
-6. Kai kredito sutartis sudaroma naudojant nuotolinio ryšio priemones, laikoma, kad reikalavimai dėl informacijos teikimo kredito gavėjui, nustatyti Lietuvos Respublikos vartotojų teisių apsaugos įstatymo 36 straipsnio 5–9 ir 15 dalyse, yra įvykdyti, jeigu iki kredito sutarties sudarymo kredito gavėjui buvo pateikta standartinė informacija apie kreditą pagal šio straipsnio nuostatas.
+9. Kai kredito sutartis sudaroma naudojant nuotolinio ryšio priemones, laikoma, kad reikalavimai dėl informacijos teikimo kredito gavėjui, nustatyti Lietuvos Respublikos vartotojų teisių apsaugos įstatymo 36 straipsnio 5–9 ir 15 dalyse, yra įvykdyti, jeigu iki kredito sutarties sudarymo kredito gavėjui buvo pateikta standartinė informacija apie kreditą pagal šio straipsnio nuostatas.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XIV-2719](../../pakeitimai/2024/XIV-2719.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11242
 
-7. Jeigu su kredito gavėju bendraujama telefonu, kaip nustatyta Vartotojų teisių apsaugos įstatymo 36 straipsnio 12 ir 13 dalyse, jam būtinai turi būti pateikta bent informacija apie pagrindinius kredito ypatumus, kredito palūkanų normą ir kitas išlaidas, kredito įmokų mokėjimo periodiškumą ir skaičių bei kiekvienos kredito įmokos sumą.
+10. Jeigu su kredito gavėju bendraujama telefonu, kaip nustatyta Vartotojų teisių apsaugos įstatymo 36 straipsnio 12 ir 13 dalyse, jam būtinai turi būti pateikta bent informacija apie pagrindinius kredito ypatumus, kredito palūkanų normą ir kitas išlaidas, kredito įmokų mokėjimo periodiškumą ir skaičių bei kiekvienos kredito įmokos sumą.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XIV-2719](../../pakeitimai/2024/XIV-2719.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11242
 
-8. Kredito davėjas ir (arba) kredito tarpininkas, pateikdami kredito gavėjui įpareigojantį pasiūlymą suteikti kreditą, informuoja kredito gavėją apie jo teisę gauti kredito sutarties projekto kopiją ir kredito gavėjo prašymu kartu neatlygintinai pateikia kredito sutarties projekto kopiją.
+11. Kredito davėjas ir (arba) kredito tarpininkas, pateikdami kredito gavėjui įpareigojantį pasiūlymą suteikti kreditą, informuoja kredito gavėją apie jo teisę gauti kredito sutarties projekto kopiją ir kredito gavėjo prašymu kartu neatlygintinai pateikia kredito sutarties projekto kopiją.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1476](../../pakeitimai/2022/XIV-1476.md), 2022-11-03, paskelbta TAR 2022-11-16, i. k. 2022-23021
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XIV-2719](../../pakeitimai/2024/XIV-2719.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11242
 
 8 straipsnis. Apsvarstymo laikotarpis
 
@@ -422,7 +448,9 @@ KREDITO SUTARTIS
 
 4) bendra kredito suma ir jos išmokėjimo sąlygos;
 
-5) kredito palūkanų normos rūšis, dydis, apskaičiavimo tvarka. Kai teikiamas kreditas, kurio palūkanų norma yra kintamoji, turi būti nurodytas kredito davėjo taikomos maržos dydis ir kintamoji palūkanų normos dalis;
+5) kredito palūkanų normos rūšis, dydis, apskaičiavimo tvarka. Kai teikiamas kreditas, kurio palūkanų norma yra kintamoji, turi būti nurodytas kredito davėjo taikomos maržos dydis ir kintamoji palūkanų normos dalis ir, jeigu taikytina, priemonė, skirta kintamosios kredito palūkanų normos svyravimo rizikai sumažinti ir (arba) jai valdyti. Kai teikiamas kreditas, kurio palūkanų norma fiksuota daliniam laikotarpiui, turi būti nurodyta ir kintamoji kredito palūkanų norma (kredito davėjo taikomos maržos dydis ir kintamoji palūkanų normos dalis), kuri bus taikoma pasibaigus laikotarpiui, kurio metu buvo taikoma fiksuotoji kredito palūkanų norma, jeigu kredito sutarties šalys iki šio laikotarpio pabaigos nesusitars dėl kitos fiksuotosios kredito palūkanų normos;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2719](../../pakeitimai/2024/XIV-2719.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11242
 
 6) kredito palūkanų normos ir (arba) dydžio keitimo pagrindai, tvarka ir terminai, jeigu šalių susitarimu numatoma galimybė keisti palūkanų normą ir (arba) dydį. Kai teikiamas kreditas, kurio palūkanų norma yra kintamoji, taip pat turi būti nurodyti aiškūs ir konkretūs maržos didinimo ir mažinimo atvejai ir sąlygos;
 
@@ -498,13 +526,19 @@ TAR pastaba. 16 straipsnio 6 ir 7 dalys taikomos ir iki 2019 m. balandžio 30 d.
 Papildyta straipsnio dalimi:
 [Nr. XIII-1855](../../pakeitimai/2018/XIII-1855.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00217
 
-17 straipsnis. Informavimas apie kredito palūkanų normos pasikeitimus
+17 straipsnis. Informavimas apie kredito palūkanų normos pasikeitimus ir kita viešai skelbiama informacija ir duomenys
+Pakeistas straipsnio pavadinimas:
+[Nr. XIV-2719](../../pakeitimai/2024/XIV-2719.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11242
 
 1. Kredito davėjas privalo raštu popieriuje ar kitoje patvariojoje laikmenoje pateikiamu pranešimu informuoti kredito gavėją apie kredito palūkanų normos pakeitimus. Šis pranešimas pateikiamas ne vėliau kaip likus 3 dienoms iki kredito palūkanų normos pakeitimo įsigaliojimo ir jame turi būti nurodytas kredito įmokos dydis įsigaliojus pakeistai kredito palūkanų normai ir, jeigu keičiasi kredito įmokų skaičius ir mokėjimo periodiškumas, pateikiami atitinkami duomenys apie tokį pakeitimą.
 
 2. Kredito sutarties šalys kredito sutartyje gali numatyti, kad šio straipsnio 1 dalyje nurodyta informacija kredito gavėjui pateikiama periodiškai tais atvejais, kai kintamoji kredito palūkanų normos dalis keičiasi dėl indekso ar kito rodiklio reikšmės pasikeitimo, o nauja indekso ar kito rodiklio reikšmė viešai paskelbiama kredito sutartyje nurodytomis tinkamomis priemonėmis ir informaciją apie naują indekso ar kito rodiklio reikšmę galima gauti kredito davėjo patalpose, taip pat ši informacija kredito gavėjui asmeniškai pranešama kartu su naujais kredito įmokų dydžiais.
 
 3. Jeigu kredito palūkanų normos pakeitimai nustatomi aukcione kapitalo rinkose ir dėl to kredito davėjas negali informuoti kredito gavėjo apie kredito palūkanų normos pakeitimą iki pakeitimo įsigaliojimo, kredito davėjas likus pakankamai laiko iki aukciono raštu popieriuje ar kitoje patvariojoje laikmenoje pateikiamu pranešimu informuoja kredito gavėją apie būsimą procedūrą ir nurodo, kokį poveikį tai gali turėti kredito palūkanų normai.
+
+4. Pranešime apie kredito palūkanų normos pasikeitimus kredito davėjas privalo pateikti nuorodas į priežiūros institucijos interneto svetainėje viešai skelbiamus statistinius duomenis apie kredito sutartims taikomą kredito palūkanų normą, bendrą kredito kainą ir bendro pobūdžio informaciją apie kredito refinansavimą.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2719](../../pakeitimai/2024/XIV-2719.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11242
 
 171 straipsnis. Informavimas apie kredito sutarties sąlygų pakeitimą
 
@@ -523,11 +557,17 @@ Papildyta straipsnio dalimi:
 Papildyta straipsniu:
 [Nr. XIV-2897](../../pakeitimai/2024/XIV-2897.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13506
 
-18 straipsnis. Kintamoji kredito palūkanų norma
+18 straipsnis. Kintamoji kredito palūkanų norma ir fiksuotoji kredito palūkanų norma
+Pakeistas straipsnio pavadinimas:
+[Nr. XIV-2719](../../pakeitimai/2024/XIV-2719.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11242
 
 1. Kai kredito sutartyje nustatyta kintamoji kredito palūkanų norma, kredito davėjas užtikrina, kad indeksas arba kitas rodiklis, taikomas apskaičiuojant kintamosios kredito palūkanų normos kintamąją dalį, būtų aiškus, prieinamas, objektyvus ir jį galėtų patikrinti kredito sutarties šalys ir priežiūros institucija.
 
 2. Kredito davėjas privalo saugoti duomenis apie indeksus ar kitus rodiklius, kurie buvo naudojami apskaičiuojant kintamosios kredito palūkanų normos kintamąją dalį, iki įsipareigojimų pagal kredito sutartį įvykdymo dienos.
+
+3. Fiksuotoji kredito palūkanų norma turi būti protingai, pagrįstai nustatyta ir turi atitikti sąžiningos verslo praktikos reikalavimus. Fiksuotoji kredito palūkanų norma neatitinka šioje dalyje nurodytų reikalavimų, jeigu yra didesnė negu kredito davėjo siūloma kintamoji kredito palūkanų norma daugiau, negu tai būtų pagrindžiama objektyviu kredito, kurio palūkanų norma yra kintamoji, ir kredito, kurio palūkanų norma yra fiksuotoji, finansavimo ir administravimo sąnaudų kredito davėjui skirtumu bei kredito rizikos ir palūkanų normų rizikos skirtumu. Fiksuotosios kredito palūkanų normos nustatymo kriterijai ir procedūra nustatomi kredito davėjo vidaus teisės aktuose. Šioje dalyje nurodyti reikalavimai mutatis mutandis taikomi ir priemonės, skirtos kintamosios kredito palūkanų normos svyravimo rizikai sumažinti ir (arba) jai valdyti, kainai.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2719](../../pakeitimai/2024/XIV-2719.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11242
 
 19 straipsnis. Teisė atsisakyti kredito sutarties
 
@@ -549,7 +589,9 @@ Papildyta straipsniu:
 
 3. Kredito davėjas ir paskolos davėjas turi teisę į kompensaciją už galimus nuostolius, tiesiogiai susijusius su kredito ar jo dalies grąžinimu nepasibaigus kredito sutarties galiojimo laikotarpiui. Kompensacija negali viršyti 3 procentų nepasibaigus kredito sutarties galiojimo laikotarpiui grąžinamo kredito ar jo dalies sumos. Kompensacija apskaičiuojama priežiūros institucijos nustatyta tvarka.
 
-4. Šio straipsnio 3 dalyje nurodytos kompensacijos kredito davėjas ir paskolos davėjas negali reikalauti, kai kredito gavėjas kreditą ar jo dalį grąžina kintamosios kredito palūkanų normos keitimo dieną.
+4. Šio straipsnio 3 dalyje nurodytos kompensacijos kredito davėjas ir paskolos davėjas negali reikalauti, kai kredito gavėjas kreditą ar jo dalį grąžina kintamosios kredito palūkanų normos keitimo dieną ar daliniam laikotarpiui fiksuotos kredito palūkanų normos keitimo dieną.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2719](../../pakeitimai/2024/XIV-2719.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11242
 
 5. Kredito davėjas arba tarpusavio skolinimo platformos operatorius, gavęs kredito gavėjo prašymą pasinaudoti šio straipsnio 1 dalyje nustatyta teise, turi nedelsdamas raštu popieriuje ar kitoje patvariojoje laikmenoje pateikti kredito gavėjui informaciją, reikalingą galimybei kreditą ar jo dalį grąžinti nepasibaigus kredito sutarties galiojimo laikotarpiui įvertinti. Šioje informacijoje turi būti aiškiai nurodyta, kokį poveikį kredito gavėjo interesams turės jo įsipareigojimų pagal kredito sutartį įvykdymas nepasibaigus kredito sutarties galiojimo laikotarpiui ir prielaidos, kuriomis remiantis nustatomas toks poveikis. Visos taikomos prielaidos turi būti tinkamos ir pagrįstos. Jeigu kredito gavėjas pasinaudoja šio straipsnio 1 dalyje nurodyta teise nepateikęs prašymo kredito davėjui arba tarpusavio skolinimo platformos operatoriui ar kitaip jo neinformavęs, kredito davėjas ir tarpusavio skolinimo platformos operatorius šioje dalyje nurodytą informaciją kredito gavėjui pateikia raštu popieriuje ar kitoje patvariojoje laikmenoje kredito gavėjo prašymu.
 
