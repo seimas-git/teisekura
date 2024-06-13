@@ -375,6 +375,10 @@ Straipsnio dalies pakeitimai:
 
 6. Darbo skelbime (informacijos rengėjo, platintojo skelbiamame pranešime apie darbo pasiūlymą) darbdavys privalo nurodyti informaciją apie siūlomo bazinio (tarifinio) darbo užmokesčio (valandinio atlygio arba mėnesinės algos, arba pareiginės algos pastoviosios dalies) dydį ir (arba) dydžio intervalą, išskyrus įstatymuose numatytus atvejus.
 
+7. Šiame kodekse nustatytos garantijos darbuotojui taikomos, kai jis darbdaviui pateikia negalios, vaiko gimimo faktą patvirtinantį dokumentą ar kitą darbuotojo teisę į garantiją patvirtinantį dokumentą, išskyrus atvejus, kai darbdavys turi duomenis, patvirtinančius darbuotojo teisę į garantiją.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2704](../pakeitimai/2024/XIV-2628.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11228
+
 Straipsnio pakeitimai:
 [Nr. XIV-1189](../pakeitimai/2022/XIV-1189.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15178
 
@@ -399,9 +403,10 @@ Straipsnio dalies pakeitimai:
 
 5) imtis priemonių, kad darbuotojas darbo vietoje nepatirtų priekabiavimo, seksualinio priekabiavimo ir nebūtų duodami nurodymai diskriminuoti, taip pat nebūtų persekiojamas ir būtų apsaugotas nuo priešiško elgesio ar neigiamų pasekmių, jeigu pateikia skundą dėl diskriminacijos ar dalyvauja byloje dėl diskriminacijos;
 
-6) imtis tinkamų priemonių, kad neįgaliesiems būtų sudarytos sąlygos gauti darbą, dirbti, siekti karjeros arba mokytis, įskaitant tinkamą darbo sąlygų sudarymą, jeigu dėl tokių priemonių nebus neproporcingai apsunkinamos darbdavio pareigos.
+6) imtis tinkamų priemonių, kad asmenims su negalia būtų sudarytos sąlygos gauti darbą, dirbti, siekti karjeros arba mokytis, įskaitant tinkamų darbo sąlygų sudarymą, jeigu dėl tokių priemonių nebus neproporcingai apsunkinamos darbdavio pareigos.
 Straipsnio punkto pakeitimai:
 [Nr. XIV-1189](../pakeitimai/2022/XIV-1189.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15178
+[Nr. XIV-2704](../pakeitimai/2024/XIV-2628.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11228
 
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2944](../pakeitimai/2020/XIII-2944.md), 2020-05-21, paskelbta TAR 2020-06-03, i. k. 2020-12135
@@ -605,9 +610,10 @@ Nr. XIII-413, 2017-06-06, paskelbta TAR 2017-06-14, i. k. 2017-10021
 
 4. Darbo sutarties vykdymo metu darbuotojas, kurio darbo santykiai su darbdaviu trunka ne trumpiau kaip trejus metus, turi teisę pateikti prašymą raštu laikinai dirbti ne visą darbo laiką. Darbuotojo prašymas pakeisti darbo laiką, sutrumpinant darbo dieną iki keturių valandų per dieną, arba sumažinti darbo dienų skaičių iki trijų darbo dienų per darbo savaitę tenkinamas, jeigu jis pateiktas ne mažiau kaip prieš trisdešimt dienų iki jo įsigaliojimo, o ne visą darbo laiką bus dirbama ne ilgiau kaip vienus metus. Pakartotinai prašyti nustatyti ne visą darbo laiką darbuotojas turi teisę tik išdirbęs visą darbo laiką tokį laikotarpį, kurį jis dirbo ne visą darbo laiką. Darbdavys gali atsisakyti tenkinti darbuotojo prašymą laikinai dirbti ne visą darbo dieną tik dėl svarbių priežasčių.
 
-5. Šio straipsnio 4 dalyje nustatyti ribojimai dėl ne viso darbo laiko trukmės ir jo nustatymo negalioja, jei darbdavys sutinka su kitokiomis darbuotojo pasiūlytomis ne viso darbo laiko sąlygomis arba jei darbuotojo prašymas pagal sveikatos priežiūros įstaigos išvadą pagrįstas darbuotojo sveikatos būkle, neįgalumu arba būtinybe slaugyti (prižiūrėti) šeimos narį ar kartu su darbuotoju gyvenantį asmenį, taip pat jei to reikalauja nėščia, neseniai pagimdžiusi ar krūtimi maitinanti darbuotoja, darbuotojas, auginantis vaiką iki aštuonerių metų, ir darbuotojas, vienas auginantis vaiką iki keturiolikos metų arba neįgalų vaiką iki aštuoniolikos metų. Šie asmenys grįžti dirbti viso darbo laiko sąlygomis gali raštu įspėję darbdavį prieš dvi savaites, išskyrus atvejus, kai darbdavys sutinka nesilaikyti šio termino.
+5. Šio straipsnio 4 dalyje nustatyti ribojimai dėl ne viso darbo laiko nustatymo ir jo trukmės negalioja, jeigu darbdavys sutinka su kitokiomis darbuotojo pasiūlytomis ne viso darbo laiko sąlygomis arba jeigu darbuotojo prašymas pagal sveikatos priežiūros įstaigos išvadą pagrįstas darbuotojo sveikatos būkle, negalia arba būtinybe slaugyti ar prižiūrėti šeimos narį ar kartu su darbuotoju gyvenantį asmenį, taip pat jeigu to reikalauja nėščia, neseniai pagimdžiusi ar krūtimi maitinanti darbuotoja, darbuotojas, auginantis vaiką iki aštuonerių metų, ar darbuotojas, vienas auginantis vaiką iki keturiolikos metų arba vaiką su negalia iki aštuoniolikos metų. Šie darbuotojai grįžti dirbti viso darbo laiko sąlygomis gali raštu įspėję darbdavį prieš dvi savaites, išskyrus atvejus, kai darbdavys sutinka nesilaikyti šio termino.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1189](../pakeitimai/2022/XIV-1189.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15178
+[Nr. XIV-2704](../pakeitimai/2024/XIV-2628.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11228
 
 6. Darbas ne viso darbo laiko sąlygomis dirbantiems darbuotojams nesukelia ribojimų nustatant kasmetinių atostogų trukmę, apskaičiuojant darbo stažą, skiriant į aukštesnes pareigas, tobulinant kvalifikaciją, neapriboja kitų darbuotojo darbo teisių, palyginti su darbuotojais, kurie dirba tokį patį ar lygiavertį darbą viso darbo laiko sąlygomis, atsižvelgiant į darbo stažą, kvalifikaciją ir kitas aplinkybes. Už darbą ne viso darbo laiko sąlygomis mokama proporcingai dirbtam laikui arba atliktam darbui, palyginti su darbu, dirbamu viso darbo laiko sąlygomis.
 
@@ -841,10 +847,11 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1187](../pakeitimai/2022/XIV-1187.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15174
 
-2. Dirbti nuotoliniu būdu skiriama darbuotojo prašymu arba šalių susitarimu. Darbuotojo atsisakymas dirbti nuotoliniu būdu negali būti teisėta priežastis nutraukti darbo sutartį ar pakeisti darbo sąlygas. Jeigu darbdavys neįrodo, kad dėl gamybinio būtinumo ar darbo organizavimo ypatumų tai sukeltų per dideles sąnaudas, jis privalo tenkinti darbuotojo prašymą dirbti nuotoliniu būdu, kai to reikalauja nėščia, neseniai pagimdžiusi ar krūtimi maitinanti darbuotoja, darbuotojas, auginantis vaiką iki aštuonerių metų, ir darbuotojas, vienas auginantis vaiką iki keturiolikos metų arba neįgalų vaiką iki aštuoniolikos metų, arba darbuotojas, pagal sveikatos priežiūros įstaigos išvadą pateikęs prašymą, pagrįstą sveikatos būkle, neįgalumu arba būtinybe slaugyti (prižiūrėti) šeimos narį ar kartu su darbuotoju gyvenantį asmenį.
+2. Dirbti nuotoliniu būdu skiriama darbuotojo prašymu arba šalių susitarimu. Darbuotojo atsisakymas dirbti nuotoliniu būdu negali būti teisėta priežastis nutraukti darbo sutartį ar pakeisti darbo sąlygas. Jeigu darbdavys neįrodo, kad dėl gamybinio būtinumo ar darbo organizavimo ypatumų tai sukeltų per dideles sąnaudas, jis privalo tenkinti darbuotojo prašymą dirbti nuotoliniu būdu, jeigu to reikalauja nėščia, neseniai pagimdžiusi ar krūtimi maitinanti darbuotoja, darbuotojas, auginantis vaiką iki aštuonerių metų, darbuotojas, vienas auginantis vaiką iki keturiolikos metų arba vaiką su negalia iki aštuoniolikos metų, arba darbuotojas, pagal sveikatos priežiūros įstaigos išvadą pateikęs prašymą, pagrįstą sveikatos būkle, negalia arba būtinybe slaugyti ar prižiūrėti šeimos narį ar kartu su darbuotoju gyvenantį asmenį.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2944](../pakeitimai/2020/XIII-2944.md), 2020-05-21, paskelbta TAR 2020-06-03, i. k. 2020-12135
 [Nr. XIV-1189](../pakeitimai/2022/XIV-1189.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15178
+[Nr. XIV-2704](../pakeitimai/2024/XIV-2628.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11228
 
 3. Skiriant dirbti nuotoliniu būdu, raštu nustatomi darbo vietos reikalavimai (jeigu tokie keliami), darbui suteikiamos naudoti darbo priemonės, aprūpinimo jomis tvarka, naudojimosi darbo priemonėmis taisyklės, taip pat nurodomas darbovietės padalinys, skyrius ar atsakingas asmuo, kuriam darbuotojas turi atsiskaityti už atliktą darbą darbdavio nustatyta tvarka.
 
@@ -912,10 +919,11 @@ Straipsnio pakeitimai:
 
 2) darbuotojui du mėnesius iš eilės ir daugiau nemokamas visas jam priklausantis darbo užmokestis (mėnesinė alga) arba jeigu darbdavys ilgiau kaip du mėnesius iš eilės nevykdo savo įsipareigojimų, kuriuos nustato darbuotojų saugą ir sveikatą reglamentuojančios darbo teisės normos;
 
-3) darbuotojas negali tinkamai atlikti savo darbo funkcijos dėl ligos ar neįgalumo arba dėl to, kad namuose slaugo šeimos narį (vaiką, tėvą (įtėvį, rūpintoją), motiną (įmotę, rūpintoją), vyrą, žmoną) ar kartu su darbuotoju gyvenantį asmenį, kuriam nustatytas specialusis nuolatinės slaugos ar specialusis nuolatinės priežiūros (pagalbos) poreikis;
+3) darbuotojas negali tinkamai atlikti savo darbo funkcijos dėl ligos ar negalios arba dėl to, kad slaugo ar prižiūri šeimos narį (vaiką, tėvą (įtėvį, rūpintoją), motiną (įmotę, rūpintoją), sutuoktinį, sutuoktinę) ar kartu su darbuotoju gyvenantį asmenį, kuriam nustatytas individualios pagalbos teikimo išlaidų kompensacijos poreikis (iki 2023 m. gruodžio 31 d. – specialusis nuolatinės slaugos ar specialusis nuolatinės priežiūros (pagalbos) poreikis);
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2944](../pakeitimai/2020/XIII-2944.md), 2020-05-21, paskelbta TAR 2020-06-03, i. k. 2020-12135
 [Nr. XIV-1189](../pakeitimai/2022/XIV-1189.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15178
+[Nr. XIV-2704](../pakeitimai/2024/XIV-2628.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11228
 
 4) pagal neterminuotą darbo sutartį dirbantis darbuotojas sukako senatvės pensijos amžių ir įgijo teisę į visą senatvės pensiją dirbdamas pas tą darbdavį.
 Straipsnio punkto pakeitimai:
@@ -947,11 +955,12 @@ Nr. XII-2688, 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26498
 
 1) kurie toje darbovietėje buvo sužaloti arba susirgo profesine liga;
 
-2) kurie augina tris ir daugiau vaikų iki keturiolikos metų arba vieni augina vaiką iki keturiolikos metų ar neįgalų vaiką iki aštuoniolikos metų, arba vieni prižiūri kitus šeimos narius, kuriems nustatytas mažesnis negu penkiasdešimt penkių procentų darbingumo lygis, arba senatvės pensijos amžių sukakusius šeimos narius, kuriems nustatytas didelių ar vidutinių specialiųjų poreikių lygis;
+2) kurie augina tris ir daugiau vaikų iki keturiolikos metų arba vieni augina vaiką iki keturiolikos metų ar vaiką su negalia iki aštuoniolikos metų, arba vieni prižiūri kitus šeimos narius, kuriems nustatytas mažesnis negu penkiasdešimt penkių procentų dalyvumo lygis (iki 2023 m. gruodžio 31 d. – darbingumo lygis arba didelių ar vidutinių specialiųjų poreikių lygis);
 Straipsnio punkto pakeitimai:
 Nr. XIII-413, 2017-06-06, paskelbta TAR 2017-06-14, i. k. 2017-10021
 [Nr. XIII-2944](../pakeitimai/2020/XIII-2944.md), 2020-05-21, paskelbta TAR 2020-06-03, i. k. 2020-12135
 [Nr. XIV-1189](../pakeitimai/2022/XIV-1189.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15178
+[Nr. XIV-2704](../pakeitimai/2024/XIV-2628.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11228
 
 3) kurie turi ne mažiau kaip dešimties metų nepertraukiamąjį darbo stažą pas tą darbdavį, išskyrus darbuotojus, kurie sukako senatvės pensijos amžių ir įgijo teisę į visą senatvės pensiją dirbdami to darbdavio įmonėje;
 Straipsnio punkto pakeitimai:
@@ -972,11 +981,12 @@ Straipsnio punkto pakeitimai:
 
 6. Darbuotojo atsisakymas dirbti pakeistomis būtinosiomis ar papildomomis darbo sutarties sąlygomis arba keisti darbo laiko režimo rūšį ar darbo vietovę gali būti priežastis nutraukti darbo sutartį, kai darbdavio siūlymas keisti darbo sąlygas yra pagrįstas reikšmingomis ekonominio, organizacinio ar gamybinio būtinumo priežastimis.
 
-7. Darbo sutartis nutraukiama įspėjus darbuotoją prieš vieną mėnesį, o jeigu darbo santykiai tęsiasi trumpiau negu vienus metus, – prieš dvi savaites. Šie įspėjimo terminai dvigubinami darbuotojams, kuriems iki įstatymų nustatyto senatvės pensijos amžiaus likę mažiau kaip penkeri metai, ir trigubinami darbuotojams, kurie augina vaiką iki keturiolikos metų, ir darbuotojams, kurie augina neįgalų vaiką iki aštuoniolikos metų, nėščioms darbuotojoms, neįgaliems darbuotojams ir darbuotojams, pateikusiems išrašą dėl ligos, įtrauktos į Lietuvos Respublikos sveikatos apsaugos ministro įsakymu patvirtintą sunkių ligų sąrašą, taip pat darbuotojams, kuriems iki įstatymų nustatyto senatvės pensijos amžiaus liko mažiau kaip dveji metai.
+7. Darbo sutartis nutraukiama įspėjus darbuotoją prieš vieną mėnesį, o jeigu darbo santykiai tęsiasi trumpiau negu vienus metus, – prieš dvi savaites. Šie įspėjimo terminai dvigubinami darbuotojams, kuriems iki įstatymų nustatyto senatvės pensijos amžiaus likę mažiau kaip penkeri metai, ir trigubinami darbuotojams, kurie augina vaiką iki keturiolikos metų arba vaiką su negalia iki aštuoniolikos metų, nėščioms darbuotojoms, darbuotojams su negalia ir darbuotojams, pateikusiems išrašą dėl ligos, įtrauktos į sveikatos apsaugos ministro įsakymu patvirtintą sunkių ligų sąrašą, taip pat darbuotojams, kuriems iki įstatymų nustatyto senatvės pensijos amžiaus likę mažiau kaip dveji metai.
 Straipsnio dalies pakeitimai:
 Nr. XII-2688, 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26498
 [Nr. XIII-2944](../pakeitimai/2020/XIII-2944.md), 2020-05-21, paskelbta TAR 2020-06-03, i. k. 2020-12135
 [Nr. XIV-1189](../pakeitimai/2022/XIV-1189.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15178
+[Nr. XIV-2704](../pakeitimai/2024/XIV-2628.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11228
 
 8. Atleidžiamam darbuotojui turi būti išmokėta dviejų jo vidutinių darbo užmokesčių dydžio išeitinė išmoka, o jeigu darbo santykiai tęsiasi trumpiau negu vienus metus, – pusės jo vidutinio darbo užmokesčio dydžio išeitinė išmoka.
 
@@ -1747,9 +1757,10 @@ Straipsnio dalies pakeitimai:
 
 2. Su komandiruotu darbuotoju susijusius dokumentus darbdaviai privalo turėti darbo funkcijos atlikimo vietoje visą komandiruotės laikotarpį ir nedelsdami pateikti kompetentingoms institucijoms šių prašymu.
 
-3. Valstybinė darbo inspekcija nemokamai ir nedelsdama teikia informaciją ar kitaip bendradarbiauja su kitų Europos Sąjungos valstybių narių kompetentingomis institucijomis dėl šiame kodekse nurodytų sąlygų taikymo komandiruotiems darbuotojams, taip pat dėl komandiruotų darbuotojų garantijų pažeidimų. Valstybinė darbo inspekcija užtikrina, kad informacija apie Lietuvos Respublikos norminių teisės aktų, įskaitant nacionalines (tarpšakines), teritorines ir šakos (gamybos, paslaugų, profesines) kolektyvines sutartis ar atskiras jų nuostatas, kurių taikymas buvo išplėstas, nuostatas dėl komandiruotam darbuotojui taikomų sąlygų, įskaitant darbo užmokesčio sudedamąsias dalis ir papildomas darbo sutarties sąlygas, taikomas ilgesnių kaip 12 mėnesių ar 18 mėnesių (kai šio kodekso 108 straipsnio 4 dalyje numatytas laikotarpis buvo pratęstas) komandiruočių atveju, būtų prieinama užsienio valstybių jurisdikcijai priklausantiems darbdaviams ir jų darbuotojams nemokamai, atnaujinta laiku, aiškiai, skaidriai, išsamiai, nuotoliniu būdu ir elektroninėmis priemonėmis prieigos prie interneto formatu ir standartais užtikrinant neįgalių asmenų prieigą.
+3. Valstybinė darbo inspekcija nemokamai nedelsdama teikia informaciją ar kitaip bendradarbiauja su kitų Europos Sąjungos valstybių narių kompetentingomis institucijomis dėl šiame kodekse nurodytų sąlygų taikymo komandiruotiems darbuotojams, taip pat dėl komandiruotų darbuotojų garantijų pažeidimų. Valstybinė darbo inspekcija užtikrina, kad informacija apie Lietuvos Respublikos norminių teisės aktų, įskaitant nacionalines (tarpšakines), teritorines ir šakos (gamybos, paslaugų, profesines) kolektyvines sutartis ar atskiras jų nuostatas, kurių taikymas buvo išplėstas, nuostatas dėl komandiruotam darbuotojui taikomų sąlygų, įskaitant darbo užmokesčio sudedamąsias dalis ir papildomas darbo sutarties sąlygas, taikomas ilgesnių kaip dvylikos ar aštuoniolikos mėnesių (kai šio kodekso 108 straipsnio 4 dalyje numatytas laikotarpis buvo pratęstas) komandiruočių atveju, būtų nemokamai nuotoliniu būdu ir elektroninių ryšių priemonėmis prieinama užsienio valstybių jurisdikcijai priklausantiems darbdaviams ir jų darbuotojams, įskaitant asmenis su negalia, atnaujinta laiku, aiški, skaidri bei išsami.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2888](../pakeitimai/2020/XIII-2888.md), 2020-05-07, paskelbta TAR 2020-05-21, i. k. 2020-10789
+[Nr. XIV-2704](../pakeitimai/2024/XIV-2628.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11228
 
 4. Į Lietuvos Respublikos teritoriją komandiruotas darbuotojas savo pažeistas teises gali ginti darbo ginčų dėl teisės nagrinėjimo tvarka.
 
@@ -1831,9 +1842,10 @@ Straipsnio dalies numeracijos pakeitimas:
 
 113 straipsnis. Darbo laiko režimas
 
-1. Darbo laiko režimas – darbo laiko normos paskirstymas per darbo dieną (pamainą), savaitę, mėnesį ar kitą apskaitinį laikotarpį, kuris negali viršyti trijų paeiliui einančių mėnesių. Darbdavys privalo tenkinti prašymą dirbti darbuotojo pageidaujamu darbo laiko režimu, kai to reikalauja nėščia, neseniai pagimdžiusi ar krūtimi maitinanti darbuotoja, darbuotojas, auginantis vaiką iki aštuonerių metų, ir darbuotojas, vienas auginantis vaiką iki keturiolikos metų arba neįgalų vaiką iki aštuoniolikos metų, darbuotojas, pateikęs prašymą, pagrįstą sveikatos priežiūros įstaigos išvada apie jo sveikatos būklę arba būtinybe slaugyti (prižiūrėti) šeimos narį ar kartu su darbuotoju gyvenantį asmenį, jeigu dėl gamybinio būtinumo ar darbo organizavimo ypatumų tai nesudarytų darbdaviui per didelių sąnaudų.
+1. Darbo laiko režimas – darbo laiko normos paskirstymas per darbo dieną (pamainą), savaitę, mėnesį ar kitą apskaitinį laikotarpį, kuris negali viršyti trijų paeiliui einančių mėnesių. Darbdavys privalo tenkinti darbuotojo prašymą dirbti jo pageidaujamu darbo laiko režimu, kai to prašo nėščia, neseniai pagimdžiusi ar krūtimi maitinanti darbuotoja, darbuotojas, auginantis vaiką iki aštuonerių metų, darbuotojas, vienas auginantis vaiką iki keturiolikos metų arba vaiką su negalia iki aštuoniolikos metų, taip pat darbuotojas, pateikęs prašymą, pagrįstą sveikatos priežiūros įstaigos išvada apie jo sveikatos būklę arba būtinybe slaugyti ar prižiūrėti šeimos narį ar kartu su darbuotoju gyvenantį asmenį, jeigu dėl gamybinio būtinumo ar darbo organizavimo ypatumų tai nesudaro darbdaviui per didelių sąnaudų.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1189](../pakeitimai/2022/XIV-1189.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15178
+[Nr. XIV-2704](../pakeitimai/2024/XIV-2628.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11228
 
 2. Jeigu darbo teisės normos ar darbo sutartis nenustato kitaip, darbo laiko režimą vienam ar keliems darbuotojams (darbuotojų grupei) arba visiems darbuotojams darbovietėje nustato darbdavys, nustatydamas vieną iš šių darbo laiko režimo rūšių:
 
@@ -1926,6 +1938,10 @@ Straipsnio dalies pakeitimai:
 [Nr. XIII-2944](../pakeitimai/2020/XIII-2944.md), 2020-05-21, paskelbta TAR 2020-06-03, i. k. 2020-12135
 [Nr. XIV-1189](../pakeitimai/2022/XIV-1189.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15178
 
+5. Darbuotojai su negalia gali būti skiriami dirbti naktį, jeigu to jiems nedraudžia sveikatos priežiūros įstaigos išvada, tik su jų sutikimu.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2704](../pakeitimai/2024/XIV-2628.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11228
+
 118 straipsnis. Darbo laiko režimo ypatumai budint
 
 1. Kai darbuotojas atlieka savo darbo funkciją budėdamas (aktyvusis budėjimas), darbo dienos (pamainos) trukmė negali viršyti dvidešimt keturių valandų, tačiau negali viršyti darbuotojo darbo laiko normos per maksimalų trijų mėnesių apskaitinį laikotarpį.
@@ -1936,7 +1952,9 @@ Straipsnio dalies pakeitimai:
 
 4. Darbuotojo buvimas ne darbovietėje, bet esant pasirengusiam atlikti tam tikrus veiksmus ar atvykti į darbovietę kilus būtinybei įprastiniu poilsio laiku (pasyvusis budėjimas namie), nelaikomas darbo laiku, išskyrus faktiškai atliktų veiksmų laiką. Toks budėjimas negali trukti ilgesnį kaip nepertraukiamą vienos savaitės per keturias savaites laikotarpį. Dėl tokio pasyviojo budėjimo namie turi būti susitarta darbo sutartyje ir darbuotojui mokama ne mažesnė kaip dvidešimt procentų dydžio vidutinio darbo užmokesčio per mėnesį priemoka už kiekvieną budėjimo ne darbovietėje savaitę. Už faktiškai atliktus veiksmus apmokama kaip už faktiškai dirbtą darbo laiką, tačiau neviršijantį šešiasdešimt valandų per savaitę. Asmuo negali būti skiriamas pasyviam budėjimui namie tą dieną, kurią jis nepertraukiamai dirbo ne mažiau kaip vienuolika valandų iš eilės.
 
-5. Pasyviam budėjimui ir pasyviam budėjimui namuose negalima skirti asmenų iki aštuoniolikos metų. Nėščios, neseniai pagimdžiusios ir krūtimi maitinančios darbuotojos, darbuotojai, auginantys vaiką iki keturiolikos metų arba neįgalų vaiką iki aštuoniolikos metų, neįgalųjį slaugantys asmenys, neįgalieji, jeigu jiems nedraudžia Neįgalumo ir darbingumo nustatymo tarnybos prie Socialinės apsaugos ir darbo ministerijos išvada, pasyviai budėti ir pasyviai budėti namuose gali būti skiriami tik su jų sutikimu.
+5. Pasyviai budėti ir pasyviai budėti namuose negalima skirti asmenų iki aštuoniolikos metų. Nėščios, neseniai pagimdžiusios ir krūtimi maitinančios darbuotojos, darbuotojai, auginantys vaiką iki keturiolikos metų arba vaiką su negalia iki aštuoniolikos metų, asmenį su negalia slaugantys darbuotojai, taip pat darbuotojai su negalia, jeigu to jiems nedraudžia sveikatos priežiūros įstaigos išvada, gali būti skiriami pasyviai budėti ir pasyviai budėti namuose tik su jų sutikimu.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2704](../pakeitimai/2024/XIV-2628.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11228
 
 119 straipsnis. Viršvalandžiai
 
@@ -1953,6 +1971,10 @@ Straipsnio dalies pakeitimai:
 3. Per septynių paeiliui einančių kalendorinių dienų laikotarpį negali būti dirbama ilgiau kaip aštuonias valandas viršvalandžių, nebent darbuotojas savo sutikimą dirbti iki dvylikos valandų viršvalandžių per savaitę išreikštų raštu. Tokiais atvejais negali būti pažeista maksimali vidutinė keturiasdešimt aštuonių valandų darbo laiko trukmė per savaitę, skaičiuojant per apskaitinį laikotarpį. Maksimali viršvalandžių trukmė per metus – vienas šimtas aštuoniasdešimt valandų. Kolektyvinėje sutartyje gali būti susitarta dėl ilgesnės viršvalandžių trukmės.
 
 4. Dirbant viršvalandžius, negali būti pažeisti maksimaliojo darbo laiko ir minimaliojo poilsio laiko reikalavimai.
+
+5. Darbuotojai su negalia gali būti skiriami dirbti viršvalandinius darbus, jeigu to jiems nedraudžia sveikatos priežiūros įstaigos išvada, tik su jų sutikimu.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2704](../pakeitimai/2024/XIV-2628.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11228
 
 120 straipsnis. Darbo laiko apskaita
 
@@ -2076,9 +2098,11 @@ Straipsnio punkto numeracijos pakeitimas:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1189](../pakeitimai/2022/XIV-1189.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15178
 
-3. Darbuotojams iki aštuoniolikos metų, darbuotojams, vieniems auginantiems vaiką iki keturiolikos metų arba neįgalų vaiką iki aštuoniolikos metų, ir neįgaliems darbuotojams suteikiamos dvidešimt penkių darbo dienų kasmetinės atostogos (jeigu dirbama penkias darbo dienas per savaitę) arba trisdešimt darbo dienų kasmetinės atostogos (jeigu dirbama šešias darbo dienas per savaitę). Jeigu darbo dienų per savaitę skaičius yra mažesnis arba skirtingas, šioje dalyje nurodytiems darbuotojams turi būti suteiktos penkių savaičių trukmės atostogos.
+3. Darbuotojams iki aštuoniolikos metų, darbuotojams, vieniems auginantiems vaiką iki keturiolikos metų arba vaiką su negalia iki aštuoniolikos metų, ir darbuotojams su negalia suteikiamos dvidešimt penkių darbo dienų kasmetinės atostogos (jeigu dirbama penkias darbo dienas per savaitę) arba trisdešimties darbo dienų kasmetinės atostogos (jeigu dirbama šešias darbo dienas per savaitę). Jeigu darbo dienų per savaitę skaičius yra mažesnis arba skirtingas, šioje dalyje nurodytiems darbuotojams turi būti suteikiamos penkių savaičių trukmės kasmetinės atostogos.
 Papildyta straipsnio dalimi:
 [Nr. XIV-1189](../pakeitimai/2022/XIV-1189.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15178
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2704](../pakeitimai/2024/XIV-2628.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11228
 
 4. Atostogos skaičiuojamos darbo dienomis. Švenčių dienos į atostogų trukmę neįskaičiuojamos.
 Straipsnio dalies numeracijos pakeitimas:
@@ -2157,7 +2181,9 @@ Straipsnio punkto pakeitimai:
 
 1) nėščios darbuotojos ir darbuotojai, auginantys bent vieną vaiką iki trejų metų;
 
-2) darbuotojai, auginantys bent vieną vaiką iki keturiolikos metų ar neįgalų vaiką iki aštuoniolikos metų;
+2) darbuotojai, auginantys bent vieną vaiką iki keturiolikos metų ar vaiką su negalia iki aštuoniolikos metų;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2704](../pakeitimai/2024/XIV-2628.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11228
 
 3) darbuotojai, auginantys du ir daugiau vaikų;
 
@@ -2178,9 +2204,10 @@ Straipsnio punkto pakeitimai:
 
 3) darbuotojams, kurie mokosi nenutraukdami darbo, derindami kasmetines atostogas prie egzaminų, įskaitų laikymo, diplominio (bakalauro, magistro) darbo rengimo, laboratorinių darbų ir konsultacijų laiko;
 
-4) darbuotojams, slaugantiems sergančius šeimos narius ir neįgaliuosius, taip pat asmenims, sergantiems chroniškomis ligomis, kurių paūmėjimas priklauso nuo atmosferos sąlygų, esant sveikatos priežiūros įstaigos rekomendacijai, bei asmenims, kurių prašymas pagrįstas sveikatos priežiūros įstaigos išvada apie jų sveikatos būklę.
+4) darbuotojams, slaugantiems sergančius šeimos narius ir asmenis su negalia, taip pat darbuotojams, sergantiems chroniškomis ligomis, kurių paūmėjimas priklauso nuo atmosferos sąlygų, esant sveikatos priežiūros įstaigos rekomendacijai, bei darbuotojams, kurių prašymas pagrįstas sveikatos priežiūros įstaigos išvada apie jų sveikatos būklę.
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2944](../pakeitimai/2020/XIII-2944.md), 2020-05-21, paskelbta TAR 2020-06-03, i. k. 2020-12135
+[Nr. XIV-2704](../pakeitimai/2024/XIV-2628.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11228
 
 6. Kasmetinės atostogos įforminamos darbdavio nustatyta tvarka.
 
@@ -2287,7 +2314,9 @@ Straipsnio pakeitimai:
 
 1) darbuotojas, auginantis vaiką iki keturiolikos metų, – iki keturiolikos kalendorinių dienų;
 
-2) neįgalus darbuotojas, taip pat darbuotojas, auginantis neįgalų vaiką iki aštuoniolikos metų ar slaugantis neįgalų asmenį, kuriam nustatytas nuolatinės slaugos būtinumas, – iki trisdešimties kalendorinių dienų;
+2) darbuotojas su negalia, taip pat darbuotojas, auginantis vaiką su negalia iki aštuoniolikos metų arba slaugantis ar prižiūrintis asmenį su negalia, kuriam nustatytas individualios pagalbos teikimo išlaidų kompensacijos poreikis (iki 2023 m. gruodžio 31 d. – specialusis nuolatinės slaugos ar specialusis nuolatinės priežiūros (pagalbos) poreikis), – iki trisdešimties kalendorinių dienų;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2704](../pakeitimai/2024/XIV-2628.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11228
 
 3) vaiko motinos nėštumo ir gimdymo atostogų metu ir atostogų vaikui prižiūrėti metu tėvas jo pageidavimu (motina – tėvo atostogų vaikui prižiūrėti metu); šių atostogų bendra trukmė negali viršyti trijų mėnesių;
 
@@ -2314,7 +2343,9 @@ Straipsnio pakeitimai:
 
 2. Darbuotojams už ilgalaikį nepertraukiamąjį darbą pas tą patį darbdavį, už darbą sąlygomis, jeigu yra nukrypimų nuo normalių darbo sąlygų ir tokių nukrypimų negalima pašalinti, ir už ypatingą darbų pobūdį suteikiamos papildomos atostogos. Papildomų atostogų trukmę, suteikimo sąlygas ir tvarką nustato Lietuvos Respublikos Vyriausybė.
 
-3. Darbuotojams, auginantiems vieną vaiką iki dvylikos metų, suteikiama viena papildoma poilsio diena per tris mėnesius (arba sutrumpinamas darbo laikas aštuoniomis valandomis per tris mėnesius), darbuotojams, auginantiems neįgalų vaiką iki aštuoniolikos metų arba du vaikus iki dvylikos metų, suteikiama viena papildoma poilsio diena per mėnesį (arba sutrumpinamas darbo laikas dviem valandomis per savaitę), o darbuotojams, auginantiems tris ir daugiau vaikų iki dvylikos metų arba auginantiems du vaikus iki dvylikos metų, kai vienas arba abu vaikai yra neįgalūs, – dvi dienos per mėnesį (arba sutrumpinamas darbo laikas keturiomis valandomis per savaitę), mokant jiems vidutinį jų darbo užmokestį. Darbuotojų, dirbančių ilgesnėmis negu aštuonių darbo valandų pamainomis, prašymu šis papildomas poilsio laikas gali būti sumuojamas per kelis mėnesius tol, kol susidaro papildoma poilsio diena, kuri suteikiama ne vėliau kaip paskutinį sumuojamą mėnesį.
+3. Darbuotojams, auginantiems vieną vaiką iki dvylikos metų, suteikiama viena papildoma poilsio diena per tris mėnesius (arba sutrumpinamas darbo laikas aštuoniomis valandomis per tris mėnesius), darbuotojams, auginantiems vaiką su negalia iki aštuoniolikos metų arba du vaikus iki dvylikos metų, suteikiama viena papildoma poilsio diena per mėnesį (arba sutrumpinamas darbo laikas dviem valandomis per savaitę), o darbuotojams, auginantiems tris ir daugiau vaikų iki dvylikos metų arba auginantiems du vaikus iki dvylikos metų, kai vienas arba abu vaikai turi negalią, – dvi dienos per mėnesį (arba sutrumpinamas darbo laikas keturiomis valandomis per savaitę), mokant jiems vidutinį jų darbo užmokestį. Darbuotojų, dirbančių ilgesnėmis negu aštuonių darbo valandų pamainomis, prašymu šis papildomas poilsio laikas gali būti sumuojamas per kelis mėnesius tol, kol susidaro papildoma poilsio diena, kuri suteikiama ne vėliau kaip paskutinį sumuojamą mėnesį.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2704](../pakeitimai/2024/XIV-2628.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11228
 
 4. Teisės į šio straipsnio 3 dalyje nustatytas papildomas poilsio dienas neturintiems darbuotojams, auginantiems vaiką iki keturiolikos metų, kuris mokosi pagal priešmokyklinio ugdymo, pradinio ugdymo ar pagrindinio ugdymo programas, suteikiama ne mažiau kaip pusė darbuotojų darbo dienos laisvo nuo darbo laiko per metus pirmąją mokslo metų dieną, mokant jiems vidutinį jų darbo užmokestį.
 
@@ -2587,7 +2618,9 @@ DARBUOTOJŲ SAUGA IR SVEIKATA
 
 158 straipsnis. Darbuotojų saugos ir sveikatos organizavimas
 
-1. Kiekvienam darbuotojui turi būti sudarytos tinkamos, saugios ir sveikatai nekenksmingos darbo sąlygos, nustatytos Lietuvos Respublikos darbuotojų saugos ir sveikatos įstatyme. Šis įstatymas taip pat nustato darbuotojų ir darbdavių teises ir pareigas, institucinę darbuotojų saugos ir sveikatos užtikrinimo sistemą bei specialias nuostatas atskirų darbuotojų grupių apsaugai (nėščioms, neseniai pagimdžiusioms ar krūtimi maitinančioms darbuotojoms, asmenims iki aštuoniolikos metų, neįgaliesiems).
+1. Kiekvienam darbuotojui turi būti sudarytos tinkamos, saugios ir sveikatai nekenksmingos darbo sąlygos, nustatytos Lietuvos Respublikos darbuotojų saugos ir sveikatos įstatyme. Šis įstatymas taip pat nustato darbuotojų ir darbdavių teises ir pareigas, institucinę darbuotojų saugos ir sveikatos užtikrinimo sistemą bei specialias tam tikrų darbuotojų grupių (nėščių, neseniai pagimdžiusių ar krūtimi maitinančių darbuotojų, asmenų iki aštuoniolikos metų) apsaugos nuostatas.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2704](../pakeitimai/2024/XIV-2628.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11228
 
 2. Kiekvieno darbuotojo darbo vieta ir aplinka turi būti saugi ir nekenksminga sveikatai, įrengta pagal darbuotojų saugos ir sveikatos norminių teisės aktų reikalavimus.
 
@@ -4428,3 +4461,13 @@ Lietuvos Respublikos darbo kodekso 132 straipsnio pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2373](../pakeitimai/2023/XIV-2228.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25627
 Lietuvos Respublikos darbo kodekso 248 ir 258 straipsnių pakeitimo įstatymas
+
+39.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2628](../pakeitimai/2024/XIV-2628.md), 2024-05-14, paskelbta TAR 2024-05-21, i. k. 2024-09144
+Lietuvos Respublikos darbo kodekso 134 straipsnio pakeitimo įstatymas
+
+40.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2704](../pakeitimai/2024/XIV-2628.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11228
+Lietuvos Respublikos darbo kodekso 25, 26, 40, 52, 56, 57, 109, 113, 117, 118, 119, 126, 128, 137, 138 ir 158 straipsnių pakeitimo įstatymas
