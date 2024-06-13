@@ -639,7 +639,9 @@ Straipsnio punkto pakeitimai:
 
 4. Kredito sutarties šalių susitarimu gali būti nustatytas ilgesnis, negu šio straipsnio 1 dalyje nurodytas, kredito įmokų mokėjimo atidėjimo laikotarpis.
 
-5. Nuolatinę privalomąją pradinę karo tarnybą atliekantiems kredito gavėjams kredito įmokų pagal būsto kredito sutartis mokėjimas atidedamas Lietuvos Respublikos karo prievolės įstatymo nustatyta tvarka.
+5. Privalomąją pradinę karo tarnybą, išskyrus organizuojamą dalimis, arba alternatyviąją krašto apsaugos tarnybą atliekantiems kredito gavėjams kredito įmokų pagal būsto kredito sutartis mokėjimas atidedamas Lietuvos Respublikos karo prievolės ir alternatyviosios krašto apsaugos tarnybos įstatymo nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2738](../../pakeitimai/2024/XIV-2738.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11575
 
 23 straipsnis. Kredito sutarties nutraukimas arba viso kredito grąžinimas kredito davėjo ir paskolos davėjo reikalavimu
 
