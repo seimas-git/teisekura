@@ -12,10 +12,11 @@ BENDROSIOS NUOSTATOS
 
 1. Šis įstatymas nustato tikrąją karo tarnybą atliekančių ir kario statusą turinčių asmenų (toliau – karių) materialinės atsakomybės už žalą, padarytą krašto apsaugos sistemos institucijoms, sąlygas, ribas, žalos nustatymo bei atlyginimo tvarką.
 
-2. Kariams savanoriams ir kitiems savanoriškos nenuolatinės karo tarnybos kariams, taip pat aktyviojo kariuomenės personalo rezervo kariams šis įstatymas taikomas mokymų, pratybų ir užduočių vykdymo laikotarpiu.
+2. Kariams savanoriams ir kitiems savanoriškos nenuolatinės karo tarnybos kariams, taip pat aktyviojo kariuomenės personalo rezervo kariams ir rezervo kariams šis įstatymas taikomas mokymų, pratybų ir užduočių vykdymo laikotarpiu.
 Straipsnio dalies pakeitimai:
 [Nr. XI-1514](../../pakeitimai/2011/XI-1514.md), 2011-06-23, Žin., 2011, Nr. 86-4156 (2011-07-13), i. k. 1111010ISTA0XI-1514
 [Nr. XIII-2675](../../pakeitimai/2019/XIII-2675.md), 2019-12-12, paskelbta TAR 2019-12-30, i. k. 2019-21531
+[Nr. XIV-2743](../../pakeitimai/2024/XIV-2743.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11582
 
 3. Neteko galios nuo 2011-09-01
 Straipsnio dalies naikinimas:
@@ -86,7 +87,9 @@ KARIŲ MATERIALINĖ ATSAKOMYBĖ
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2370](../../pakeitimai/2023/XIV-2370.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25624
 
-3. Kariai savanoriai ir kiti savanoriškos nenuolatinės karo tarnybos kariai, taip pat aktyviojo kariuomenės personalo rezervo kariai, pašaukti į tarnybą, pratybas ar mokymus, už tarnybos turto, piniginių lėšų ar kitų materialinių vertybių praradimą, sugadinimą ar sunaikinimą, padarytą dėl neatsargumo einant tarnybines pareigas, atsako pusės jų padarytos žalos dydžio suma, bet ne didesne kaip mėnesinis tarnybą aktyviajame kariuomenės personalo rezerve arba savanorišką nenuolatinę karo tarnybą atliekančio kario tarnybinis atlyginimas.
+3. Kariai savanoriai ir kiti savanoriškos nenuolatinės karo tarnybos kariai, taip pat aktyviojo kariuomenės personalo rezervo kariai ir rezervo kariai, pašaukti į tarnybą, pratybas ar mokymus, už tarnybos turto, piniginių lėšų ar kitų materialinių vertybių praradimą, sugadinimą ar sunaikinimą, padarytą dėl neatsargumo einant tarnybines pareigas, atsako pusės jų padarytos žalos dydžio suma, bet ne didesne kaip mėnesinis tarnybą rezerve arba savanorišką nenuolatinę karo tarnybą atliekančio kario tarnybinis atlyginimas.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2743](../../pakeitimai/2024/XIV-2743.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11582
 
 4. Kariūnai už tarnybos turto, piniginių lėšų ar kitų materialinių vertybių praradimą, sugadinimą ar sunaikinimą, padarytą dėl neatsargumo einant tarnybines pareigas, atsako pusės jų padarytos žalos dydžio suma, bet ne didesne kaip dvi kariūno mėnesinės stipendijos.
 
@@ -200,7 +203,9 @@ Pakeistas straipsnio pavadinimas:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1737](../../pakeitimai/2022/XIV-1737.md), 2022-12-22, paskelbta TAR 2023-01-04, i. k. 2023-00150
 
-2. Kario savanorio ar kito savanoriškos nenuolatinės karo tarnybos kario, taip pat aktyviojo kariuomenės personalo rezervo kario mėnesiniu tarnybiniu atlyginimu, kurio dydžiu karys materialiai atsako už padarytą žalą esant ribotai materialinei atsakomybei, laikomas žalos padarymo dieną galiojęs nustatytas mėnesinis tarnybą aktyviajame kariuomenės personalo rezerve arba savanorišką nenuolatinę karo tarnybą atliekančio kario atlyginimas mokymų, pratybų, gynybos apsaugos ar kitokių karinių užduočių vykdymo laikotarpiu.
+2. Kario savanorio ar kito savanoriškos nenuolatinės karo tarnybos kario, taip pat aktyviojo kariuomenės personalo rezervo kario ir rezervo kario mėnesiniu tarnybiniu atlyginimu, kurio dydžiu karys materialiai atsako už padarytą žalą esant ribotai materialinei atsakomybei, laikomas žalos padarymo dieną galiojęs nustatytas mėnesinis tarnybą rezerve arba savanorišką nenuolatinę karo tarnybą atliekančio kario atlyginimas mokymų, pratybų, gynybos apsaugos ar kitokių karinių užduočių vykdymo laikotarpiu.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2743](../../pakeitimai/2024/XIV-2743.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11582
 
 3. Pareiginės algos baziniu dydžiu laikomas žalos padarymo dieną galiojęs pareiginės algos bazinis dydis.
 
@@ -437,11 +442,12 @@ Straipsnio dalies pakeitimai:
 [Nr. XII-250](../../pakeitimai/2013/XII-250.md), 2013-04-23, Žin., 2013, Nr. 46-2250 (2013-05-07), i. k. 1131010ISTA0XII-250
 [Nr. XIV-1737](../../pakeitimai/2022/XIV-1737.md), 2022-12-22, paskelbta TAR 2023-01-04, i. k. 2023-00150
 
-2. Kario savanorio ar kito savanoriškos nenuolatinės karo tarnybos kario, taip pat aktyviojo kariuomenės personalo rezervo kario padaryta žala, esant ribotai materialinei atsakomybei, jeigu žalos atlyginimo klausimas neišspręstas šio įstatymo 20 straipsnyje nurodytu būdu, taip pat kariui pažeidus susitarimu nustatytas žalos atlyginimo sąlygas, atlyginama vado (viršininko) įsakymu, išskaitant iš kario savanorio ar kito savanoriškos nenuolatinės karo tarnybos kario arba aktyviojo kariuomenės personalo rezervo kario tarnybinio atlyginimo, kitų pajamų ar turto.
+2. Kario savanorio ar kito savanoriškos nenuolatinės karo tarnybos kario, taip pat aktyviojo kariuomenės personalo rezervo kario ir rezervo kario padaryta žala, esant ribotai materialinei atsakomybei, jeigu žalos atlyginimo klausimas neišspręstas šio įstatymo 20 straipsnyje nurodytu būdu, taip pat kariui pažeidus susitarimu nustatytas žalos atlyginimo sąlygas, atlyginama vado (viršininko) įsakymu, išskaitant iš kario savanorio ar kito savanoriškos nenuolatinės karo tarnybos kario arba aktyviojo kariuomenės personalo rezervo kario ar rezervo kario tarnybinio atlyginimo, kitų pajamų ar turto.
 Straipsnio dalies pakeitimai:
 [Nr. XI-1514](../../pakeitimai/2011/XI-1514.md), 2011-06-23, Žin., 2011, Nr. 86-4156 (2011-07-13), i. k. 1111010ISTA0XI-1514
 [Nr. XII-250](../../pakeitimai/2013/XII-250.md), 2013-04-23, Žin., 2013, Nr. 46-2250 (2013-05-07), i. k. 1131010ISTA0XII-250
 [Nr. XIII-2675](../../pakeitimai/2019/XIII-2675.md), 2019-12-12, paskelbta TAR 2019-12-30, i. k. 2019-21531
+[Nr. XIV-2743](../../pakeitimai/2024/XIV-2743.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11582
 
 3. Visiškos materialinės atsakomybės atveju, kai žala neviršija šio įstatymo 4 straipsnyje nurodytų dydžių ir žalos atlyginimo klausimas neišspręstas šio įstatymo 20 straipsnyje nurodytu būdu, taip pat kariui pažeidus susitarimu nustatytas žalos atlyginimo sąlygas, žala atlyginama vadovaujantis vado (viršininko) įsakymu, atitinkamai išskaitant iš šio straipsnio 1 ir 2 dalyse nurodytų karių tarnybinio atlyginimo, stipendijos, kurių dydis nustatomas šio įstatymo 10 straipsnyje nustatyta tvarka, išmokos buitinėms išlaidoms, kitų pajamų ar turto. Jei žala viršija šio įstatymo 4 straipsnyje nurodytus dydžius ir nėra sudarytas susitarimas atlyginti žalą, ji atlyginama įstatymų nustatyta tvarka pagal krašto apsaugos sistemos institucijų, kuriose kariai tarnauja, ieškinius.
 Straipsnio dalies pakeitimai:
@@ -525,7 +531,9 @@ VYKDYMO TVARKA
 
 1. Vado (viršininko) įsakymas atlyginti materialinę žalą, padarytą privalomosios pradinės karo tarnybos kario, kariūno ar profesinės karo tarnybos kario, perduodamas vykdyti krašto apsaugos sistemos institucijos, kurioje kariai tarnauja, finansinės apskaitos padaliniui.
 
-2. Vado (viršininko) įsakymas atlyginti materialinę žalą, padarytą kario savanorio ar kito savanoriškos nenuolatinės karo tarnybos rezervo kario, taip pat aktyviojo kariuomenės personalo rezervo kario, kai žala neviršija šių asmenų vieno tarnybinio atlyginimo dydžio, perduodamas krašto apsaugos sistemos institucijos, kurioje tarnauja karys, finansinės apskaitos padaliniui išieškoti iš kario tarnybinio atlyginimo. Jeigu žala, padaryta kario savanorio ar kito savanoriškos nenuolatinės karo tarnybos kario, taip pat aktyviojo kariuomenės personalo rezervo kario, viršija nurodytą dydį, ji išieškoma per antstolį įstatymų nustatyta tvarka.
+2. Vado (viršininko) įsakymas atlyginti materialinę žalą, padarytą kario savanorio ar kito savanoriškos nenuolatinės karo tarnybos kario, taip pat aktyviojo kariuomenės personalo rezervo kario ar rezervo kario, kai žala neviršija šių asmenų vieno tarnybinio atlyginimo dydžio, perduodamas krašto apsaugos sistemos institucijos, kurioje tarnauja karys, finansinės apskaitos padaliniui išieškoti iš kario tarnybinio atlyginimo. Jeigu žala, padaryta kario savanorio ar kito savanoriškos nenuolatinės karo tarnybos kario, taip pat aktyviojo kariuomenės personalo rezervo kario ar rezervo kario, viršija nurodytą dydį, ji išieškoma per antstolį įstatymų nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2743](../../pakeitimai/2024/XIV-2743.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11582
 
 3. Privalomosios karo tarnybos kariui atlikus tarnybą ar pasibaigus profesinės karo tarnybos kario, kariūno, kario savanorio ar kito savanoriškos nenuolatinės karo tarnybos kario sutarčiai, likusi neišieškota žalos dalis išieškoma per antstolį vado (viršininko) įsakymo pagrindu.
 
@@ -537,7 +545,9 @@ Straipsnio pakeitimai:
 
 26 straipsnis. Išskaitymų apribojimas
 
-1. Mėnesiniai išskaitymai už padarytą žalą negali viršyti 20 procentų profesinės karo tarnybos kario, aktyviojo kariuomenės personalo rezervo kario, kario savanorio ar kito savanoriškos nenuolatinės karo tarnybos kario tarnybinio atlyginimo, kariūno stipendijos ir 50 procentų privalomosios pradinės karo tarnybos kario išmokų buitinėms išlaidoms. Kai žala padaryta nusikalstama veika ir išieškojimas nėra nukreiptas į kitą turtą arba kai atliekami ir kiti išskaitymai, jei išieškojimas nėra nukreiptas į kario turtą, išskaitymai už padarytą žalą negali viršyti 50 procentų profesinės karo tarnybos kario, aktyviojo kariuomenės personalo rezervo kario, kario savanorio ar kito savanoriškos nenuolatinės karo tarnybos kario tarnybinio atlyginimo, kariūno stipendijos ar 70 procentų privalomosios pradinės karo tarnybos kario išmokų buitinėms išlaidoms.
+1. Mėnesiniai išskaitymai už padarytą žalą negali viršyti 20 procentų profesinės karo tarnybos kario, aktyviojo kariuomenės personalo rezervo kario ar rezervo kario, kario savanorio ar kito savanoriškos nenuolatinės karo tarnybos kario tarnybinio atlyginimo, kariūno stipendijos ir 50 procentų privalomosios pradinės karo tarnybos kario išmokų buitinėms išlaidoms. Kai žala padaryta nusikalstama veika ir išieškojimas nėra nukreiptas į kitą turtą arba kai atliekami ir kiti išskaitymai, jei išieškojimas nėra nukreiptas į kario turtą, išskaitymai už padarytą žalą negali viršyti 50 procentų profesinės karo tarnybos kario, aktyviojo kariuomenės personalo rezervo kario ar rezervo kario, kario savanorio ar kito savanoriškos nenuolatinės karo tarnybos kario tarnybinio atlyginimo, kariūno stipendijos ar 70 procentų privalomosios pradinės karo tarnybos kario išmokų buitinėms išlaidoms.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2743](../../pakeitimai/2024/XIV-2743.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11582
 
 2. Neleidžiama daryti išskaitymų iš išeitinės išmokos, kompensacijų ir kitų išmokų, į kurias pagal Civilinio proceso kodekso nuostatas išieškojimas negali būti nukreipiamas.
 
@@ -600,3 +610,8 @@ Lietuvos Respublikos karių materialinės atsakomybės įstatymo Nr. VIII-1857 2
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2370](../../pakeitimai/2023/XIV-2370.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25624
 Lietuvos Respublikos karių materialinės atsakomybės įstatymo Nr. VIII-1857 4 straipsnio pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2743](../../pakeitimai/2024/XIV-2743.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11582
+Lietuvos Respublikos karių materialinės atsakomybės įstatymo Nr. VIII-1857 1, 4, 10, 21, 25  ir 26 straipsnių pakeitimo įstatymas
