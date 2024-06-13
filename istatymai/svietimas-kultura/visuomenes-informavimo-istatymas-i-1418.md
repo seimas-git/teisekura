@@ -569,12 +569,13 @@ Papildyta straipsnio dalimi:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1904](../../pakeitimai/2023/XIV-1904.md), 2023-04-25, paskelbta TAR 2023-04-27, i. k. 2023-08106
 
-10. Policija, siekdama gauti šio straipsnio 9 dalies 1 ar 2 punkte nurodytą leidimą duoti motyvuotus privalomus nurodymus pašalinti neskelbtiną informaciją arba panaikinti galimybę ją pasiekti ilgiau kaip 72 valandoms, privalo pirmosios instancijos administraciniam teismui pateikti prašymą išduoti leidimą atlikti šiuos veiksmus. Šiame prašyme turi būti nurodyta įtariamą pažeidimą padariusio asmens vardas ir pavardė arba pavadinimas (jeigu žinomi), įtariamo pažeidimo pobūdis ir veiksmai, kuriuos numatoma atlikti. Teismas prašymą išduoti leidimą atlikti šiuos veiksmus išnagrinėja ir priima motyvuotą nutartį patenkinti prašymą išduoti leidimą atlikti šiuos veiksmus arba atmesti šį prašymą. Prašymas išduoti leidimą atlikti šiuos veiksmus turi būti išnagrinėtas ir teismo nutartis priimta ne vėliau kaip per 72 valandas nuo prašymo išduoti leidimą atlikti šiuos veiksmus pateikimo momento. Jeigu policija nesutinka su teismo nutartimi atmesti prašymą išduoti leidimą atlikti šiuos veiksmus, ji turi teisę per 7 kalendorines dienas nuo šios nutarties priėmimo apskųsti ją Lietuvos vyriausiajam administraciniam teismui. Lietuvos vyriausiasis administracinis teismas skundą dėl teismo nutarties atmesti prašymą išduoti leidimą atlikti šiuos veiksmus turi išnagrinėti ne vėliau kaip per 7 kalendorines dienas nuo policijos skundo priėmimo dienos. Lietuvos vyriausiojo administracinio teismo priimta nutartis yra galutinė ir neskundžiama. Teismai, nagrinėdami prašymus ir skundus dėl leidimo atlikti šiuos veiksmus išdavimo, privalo užtikrinti pateiktos informacijos ir planuojamų atlikti veiksmų slaptumą.
+10. Policija, įgyvendindama Reglamento (ES) 2021/784 4 straipsnio 3 ir 4 dalių nuostatas dėl įvertinimo, ar iš kitos valstybės kompetentingos institucijos gautas privalomas nurodymas nepažeidžia šio reglamento ar Europos Sąjungos pagrindinių teisių chartijos garantuojamų pagrindinių teisių ir laisvių, turi teisę kreiptis į žurnalistų etikos inspektorių.
 Papildyta straipsnio dalimi:
 [Nr. XIII-1683](../../pakeitimai/2018/XIII-893--2019-01-01.md), 2018-12-04, paskelbta TAR 2018-12-10, i. k. 2018-20184
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1904](../../pakeitimai/2023/XIV-1904.md), 2023-04-25, paskelbta TAR 2023-04-27, i. k. 2023-08106
 [Nr. XIV-1609](../../pakeitimai/2022/XIV-1609.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25207
+[Nr. XIV-2725](../../pakeitimai/2024/XIV-2725.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11246
 
 11. Elektroninės informacijos prieglobos paslaugų teikėjai:
 
@@ -2880,3 +2881,13 @@ Lietuvos Respublikos visuomenės informavimo įstatymo Nr. I-1418 2, 47 ir 49 st
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2146](../../pakeitimai/2023/XIV-2146.md), 2023-06-29, paskelbta TAR 2023-07-05, i. k. 2023-14042
 Lietuvos Respublikos visuomenės informavimo įstatymo Nr. I-1418 48, 50 ir 52 straipsnių pakeitimo įstatymas
+
+36.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2725](../../pakeitimai/2024/XIV-2725.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11246
+Lietuvos Respublikos visuomenės informavimo įstatymo Nr. I-1418 19 ir 34-1 straipsnių pakeitimo įstatymas
+
+37.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2726](../../pakeitimai/2024/XIV-2725.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11247
+Lietuvos Respublikos visuomenės informavimo įstatymo Nr. I-1418 34-1 straipsnio pakeitimo įstatymo Nr. XIV-1425 2 ir 3 straipsnių pripažinimo netekusiais galios įstatymas
