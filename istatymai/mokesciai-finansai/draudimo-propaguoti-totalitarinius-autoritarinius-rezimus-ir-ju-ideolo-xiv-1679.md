@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: TAR 2022-12-22, i. k. 2022-26371
+
 LIETUVOS RESPUBLIKOS
 DRAUDIMO PROPAGUOTI TOTALITARINIUS, AUTORITARINIUS REŽIMUS IR JŲ IDEOLOGIJAS
 ĮSTATYMAS
@@ -19,7 +21,9 @@ Vilnius
 
 4. Totalitarinis režimas – politinio režimo forma, pagrįsta neribota valstybės valdžia, totalia visuomenės kontrole, žmogaus individualumo paneigimu, cenzūra, politinėmis represijomis, masiniu teroru, konstitucinių teisių ir laisvių pažeidimais, nusikaltimų žmoniškumui ir (ar) karo nusikaltimų vykdymu.
 
-5. Viešasis objektas – viešosios paskirties įrenginys, paminklas, skulptūra, obeliskas, memorialinė lenta, kitas atminimui įamžinti skirtas objektas ar kitoks valstybei ar savivaldybėms nuosavybės teise priklausantis ar jų valdomas arba valstybei ar savivaldybei nuosavybės teise priklausančioje žemėje esantis, bet savininko neturintis turtas, juridinių asmenų patikėjimo teise valdomas valstybės ar savivaldybės turtas, viešoji vieta – gatvė, aikštė, parkas, skveras ar kita visuomeninės paskirties erdvė, taip pat šių objektų pavadinimas, renginiai ir įvykiai – vardinės premijos, konkursai ir kiti šio įstatymo 3 straipsnyje numatytas nuostatas atitinkantys vieši veiksmai.
+5. Viešasis objektas – viešosios paskirties įrenginys, paminklas, skulptūra, obeliskas, memorialinė lenta, kitas atminimui įamžinti skirtas objektas ar kitoks valstybei ar savivaldybėms nuosavybės teise priklausantis ar jų valdomas arba valstybei ar savivaldybei nuosavybės teise priklausančioje žemėje esantis, bet savininko neturintis turtas, juridinių asmenų patikėjimo teise valdomas valstybės ar savivaldybės turtas, viešoji vieta – gatvė, aikštė, parkas, skveras, laidojimo vietos ar kita visuomeninės paskirties erdvė, taip pat šių objektų pavadinimas, renginiai ir įvykiai – vardinės premijos, konkursai ir kiti šio įstatymo 3 straipsnyje numatytas nuostatas atitinkantys vieši veiksmai.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2753](../../pakeitimai/2024/XIV-2753.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11257
 
 6. Šiame straipsnyje apibrėžtos sąvokos taip suprantamos tik taikant šį įstatymą.
 
@@ -51,7 +55,9 @@ Vilnius
 
 6. Komisijos darbą organizuoja Centras. Komisija dirba pagal Seimo patvirtintus Komisijos nuostatus. Komisija, atlikdama vertinimą, ar viešieji objektai atitinka šio įstatymo 3 straipsnio nuostatas, turi teisę pasitelkti istorijos, meno, kalbos ir (ar) teisės sričių ekspertų. Komisija per 20 darbo dienų atlieka vertinimą ir pateikia Centro generaliniam direktoriui parengtą išvadą dėl viešojo objekto atitikties šio įstatymo 3 straipsnio nuostatoms (toliau – išvadą). Centro generalinis direktorius, gavęs išvadą, priima vieną iš šio straipsnio 8 dalyje numatytų sprendimų (toliau – sprendimą).
 
-7. Komisija, spręsdama dėl viešųjų objektų, įrengtų kapinių arba kitų laidojimo vietų teritorijoje, atitikties šio įstatymo 3 straipsnio nuostatoms, turi gauti Lietuvos Respublikos krašto apsaugos ministerijos, Lietuvos Respublikos užsienio reikalų ministerijos ir Departamento nuomonę, o kai šioje dalyje nurodyti viešieji objektai naudojami vykdant religinių bendruomenių ir bendrijų veiklą, – Lietuvos Respublikos teisingumo ministerijos nuomonę.
+7. Komisija, spręsdama dėl kapinių, kitų laidojimo vietų arba jų teritorijoje įrengtų viešųjų objektų atitikties šio įstatymo 3 straipsnio nuostatoms, turi gauti Lietuvos Respublikos krašto apsaugos ministerijos, Lietuvos Respublikos užsienio reikalų ministerijos ir Departamento nuomonę, o kai šioje dalyje nurodyti viešieji objektai naudojami vykdant religinių bendruomenių ir bendrijų veiklą, – Lietuvos Respublikos teisingumo ministerijos nuomonę.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2753](../../pakeitimai/2024/XIV-2753.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11257
 
 8. Centro generalinis direktorius, gavęs Komisijos išvadą, ne vėliau kaip 5 darbo dienas priima vieną iš šių sprendimų:
 
@@ -118,3 +124,10 @@ Centras, nevyriausybinės organizacijos, mokslo ir studijų institucijos totalit
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 Respublikos Prezidentas                                                                                          Gitanas Nausėda
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2753](../../pakeitimai/2024/XIV-2753.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11257
+Lietuvos Respublikos draudimo propaguoti totalitarinius, autoritarinius režimus ir jų ideologijas įstatymo Nr. XIV-1679 2 ir 4 straipsnių pakeitimo įstatymas
