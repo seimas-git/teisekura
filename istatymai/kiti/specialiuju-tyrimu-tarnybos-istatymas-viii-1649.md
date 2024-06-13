@@ -1120,7 +1120,9 @@ Straipsnio pakeitimai:
 
 3) kai pareigūnai pagal kvietimą ar šaukimą yra išvykę į teismą arba į teisėsaugos ar kontrolės (priežiūros) funkcijas atliekančias institucijas;
 
-4) kai pareigūnai yra išvykę karo prievolę administruojančios krašto apsaugos sistemos institucijos nurodymu;
+4) kai pareigūnai yra išvykę karo prievolę administruojančios krašto apsaugos sistemos institucijos ar alternatyviąją krašto apsaugos tarnybą administruojančios institucijos nurodymu;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2735](../../pakeitimai/2024/XIV-2735.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11572
 
 5) artimųjų giminaičių (tėvų (įtėvių), vaikų (įvaikių), brolių (įbrolių), seserų (įseserių), senelių, vaikaičių, sutuoktinio, jo tėvų (įtėvių), vaikų (įvaikių), brolių (įbrolių), seserų (įseserių), sugyventinio, jeigu jis nurodytas pareigūno privačių interesų deklaracijoje, jo tėvų (įtėvių), vaikų (įvaikių), brolių (įbrolių) ir seserų (įseserių) mirties atveju – iki 3 darbo dienų;
 
