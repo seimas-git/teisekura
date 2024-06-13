@@ -32,17 +32,32 @@ Lietuvos Respublikos diplomatinės tarnybos teisinį pagrindą sudaro Lietuvos R
 
 4. Lietuvos Respublikos diplomatinis atstovas (toliau – diplomatinis atstovas) – asmuo, šio įstatymo nustatyta tvarka paskirtas oficialiai atstovauti Lietuvos Respublikai užsienio valstybėje ar tarptautinėje organizacijoje, reziduojantis užsienio valstybėje arba Lietuvos Respublikoje.
 
-5. Lietuvos Respublikos konsulinė įstaiga (toliau – konsulinė įstaiga) – ši sąvoka suprantama taip, kaip ji apibrėžta Konsuliniame statute.
+5. Lietuvos Respublikos diplomatinis krovinys (toliau – diplomatinis krovinys) – iš vienos Lietuvos Respublikos diplomatinės tarnybos institucijos į kitą gabenami oficialiai Lietuvos Respublikos diplomatinės tarnybos institucijų veiklai skirti daiktai arba Lietuvos Respublikos diplomatinės atstovybės, Lietuvos Respublikos konsulinės įstaigos ar Lietuvos Respublikos specialiosios misijos personalo nario ir (ar) jo šeimos narių, persikeliančių iš Lietuvos Respublikos į užsienio valstybę, iš užsienio valstybės į Lietuvos Respubliką, iš vienos užsienio valstybės į kitą užsienio valstybę arba į kitą tos pačios užsienio valstybės miestą šio įstatymo ir kitų įstatymų nustatytais pagrindais, asmeninis krovinys (asmeniniai ir (ar) įsikurti skirti daiktai), kuriems gabenti išduodamas diplomatinio krovinio sertifikatas.
+Papildyta straipsnio dalimi:
+[Nr. XV-248](../../pakeitimai/2024/XIV-2733.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11016
 
-6. Lietuvos Respublikos specialioji misija (toliau – specialioji misija) – užsienio reikalų ministro ar jo teikimu Respublikos Prezidento arba Vyriausybės paskirtas asmuo ar asmenų grupė konkretiems tarpvalstybinių santykių klausimams spręsti ar pavedimams vykdyti.
+6. Lietuvos Respublikos diplomatinis paštas (toliau – diplomatinis paštas) – oficialiai Lietuvos Respublikos diplomatinės tarnybos institucijų veiklai skirti dokumentai, siuntiniai ir kita korespondencija, įskaitant įslaptintą informaciją bet kokioje laikmenoje, kurie gabenami iš vienos Lietuvos Respublikos diplomatinės tarnybos institucijos į kitą plombuojamuose maišuose, pakuotėse ar kitokioje plombuojamoje taroje ir kuriems gabenti išduodamas diplomatinio pašto sertifikatas.
+Papildyta straipsnio dalimi:
+[Nr. XV-248](../../pakeitimai/2024/XIV-2733.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11016
 
-7. Lietuvos Respublikos specialusis atašė (toliau – specialusis atašė) – Lietuvos Respublikos diplomatinėje atstovybėje ar Lietuvos Respublikos konsulinėje įstaigoje dirbantis Lietuvos Respublikos valstybės tarnautojas, karys, valstybės pareigūnas, Lietuvos banko tarnautojas arba įstatymų nustatytais atvejais ir tvarka pagal terminuotą darbo sutartį dirbantis ministerijos, kitos valstybės institucijos ar įstaigos darbuotojas, pagal juos paskyrusios, perkėlusios arba į pareigas priėmusios ministerijos, kitos valstybės institucijos ar įstaigos kompetenciją padedantys įgyvendinti Lietuvos Respublikos užsienio politiką.
+7. Lietuvos Respublikos konsulinė įstaiga (toliau – konsulinė įstaiga) – ši sąvoka suprantama taip, kaip ji apibrėžta Konsuliniame statute.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-248](../../pakeitimai/2024/XIV-2733.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11016
+
+8. Lietuvos Respublikos specialioji misija (toliau – specialioji misija) – užsienio reikalų ministro ar jo teikimu Respublikos Prezidento arba Vyriausybės paskirtas asmuo ar asmenų grupė konkretiems tarpvalstybinių santykių klausimams spręsti ar pavedimams vykdyti.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-248](../../pakeitimai/2024/XIV-2733.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11016
+
+9. Lietuvos Respublikos specialusis atašė (toliau – specialusis atašė) – Lietuvos Respublikos diplomatinėje atstovybėje ar Lietuvos Respublikos konsulinėje įstaigoje dirbantis Lietuvos Respublikos valstybės tarnautojas, karys, valstybės pareigūnas, Lietuvos banko tarnautojas arba įstatymų nustatytais atvejais ir tvarka pagal terminuotą darbo sutartį dirbantis ministerijos, kitos valstybės institucijos ar įstaigos darbuotojas, pagal juos paskyrusios, perkėlusios arba į pareigas priėmusios ministerijos, kitos valstybės institucijos ar įstaigos kompetenciją padedantys įgyvendinti Lietuvos Respublikos užsienio politiką.
 Papildyta straipsnio dalimi:
 [Nr. XIV-1119](../../pakeitimai/2022/XIV-1119.md), 2022-05-24, paskelbta TAR 2022-06-10, i. k. 2022-12611
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-248](../../pakeitimai/2024/XIV-2733.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11016
 
-8. Lygiavertės pareigos – tai pačiai diplomatų pareigybių grupei priklausančios pareigos.
+10. Lygiavertės pareigos – tai pačiai diplomatų pareigybių grupei priklausančios pareigos.
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-1119](../../pakeitimai/2022/XIV-1119.md), 2022-05-24, paskelbta TAR 2022-06-10, i. k. 2022-12611
+[Nr. XV-248](../../pakeitimai/2024/XIV-2733.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11016
 
 4 straipsnis. Diplomatinės tarnybos vientisumas
 
@@ -269,10 +284,11 @@ Straipsnio dalies pakeitimai:
 
 3. Specialiosios misijos nariais gali būti paskirti diplomatai ar kiti asmenys, atitinkantys šio įstatymo 6 straipsnyje nustatytus nepriekaištingos reputacijos reikalavimus ir, jeigu taikoma, atitinkantys teisės aktų nustatytus reikalavimus, būtinus išduodant leidimą dirbti ar susipažinti su įslaptinta informacija arba teisei dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, suteikti.
 
-4. Su diplomatinės atstovybės, konsulinės įstaigos ar specialiosios misijos administracinio techninio personalo ir aptarnaujančio personalo nariais, kurie nėra valstybės tarnautojai ar profesinės karo tarnybos kariai, (administratoriais, padėjėjais, vyriausiaisiais specialiaisiais kurjeriais, raštvedžiais, sekretoriais, specialiaisiais kurjeriais, ūkvedžiais, vairuotojais, vyresniaisiais specialiaisiais kurjeriais, valytojais, kiemsargiais) Užsienio reikalų ministerija ar jos įgaliotos diplomatinės atstovybės, konsulinės įstaigos, specialiosios misijos, atsižvelgdamos į Lietuvos Respublikos darbo kodekso 68 straipsnio 4 dalį, sudaro terminuotas darbo sutartis. Užsienio reikalų ministras tvirtina atrankos į šias pareigas ir įdarbinimo tvarkos aprašą, šių pareigybių skaičių, tipines šių pareigybių aprašymų, kuriuose nurodomi bendri specialieji reikalavimai, taikomi pareigybei, ir bendros (konkrečiam darbui atlikti reikalingos) darbo funkcijos, formas (toliau – tipinė pareigybės aprašymo forma) ir darbuotojų pareigybių aprašymus, kuriuose gali būti nurodyti ir kiti, negu nurodyta tipinėje pareigybės aprašymo formoje, specialieji reikalavimai, taikomi konkrečiai pareigybei, ir funkcijos.
+4. Su diplomatinės atstovybės, konsulinės įstaigos ar specialiosios misijos administracinio techninio personalo ir aptarnaujančio personalo nariais, kurie nėra valstybės tarnautojai ar profesinės karo tarnybos kariai, (administratoriais, padėjėjais, vyriausiaisiais specialiaisiais kurjeriais, raštvedžiais, sekretoriais, specialiaisiais kurjeriais, ūkvedžiais, vairuotojais, vyresniaisiais specialiaisiais kurjeriais, valytojais, kiemsargiais) Užsienio reikalų ministerija ar jos įgaliotos diplomatinės atstovybės, konsulinės įstaigos, specialiosios misijos, atsižvelgdamos į Lietuvos Respublikos darbo kodekso 68 straipsnio 4 dalį, sudaro terminuotas darbo sutartis. Užsienio reikalų ministras tvirtina atrankos į šias pareigas ir įdarbinimo tvarkos aprašą, šių pareigybių skaičių, tipines šių pareigybių aprašymų, kuriuose nurodomi bendri specialieji reikalavimai, taikomi pareigybei, ir bendros (konkrečiam darbui atlikti reikalingos) darbo funkcijos, formas (toliau – tipinė pareigybės aprašymo forma). Darbuotojų pareigybių aprašymus, kuriuose gali būti nurodyti ir kiti, negu nurodyta tipinėje pareigybės aprašymo formoje, specialieji reikalavimai, taikomi konkrečiai pareigybei, ir funkcijos, tvirtina užsienio reikalų ministras arba jo įgaliotas asmuo.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-864](../../pakeitimai/2021/XIV-864.md), 2021-12-23, paskelbta TAR 2022-01-06, i. k. 2022-00167
 [Nr. XIV-1119](../../pakeitimai/2022/XIV-1119.md), 2022-05-24, paskelbta TAR 2022-06-10, i. k. 2022-12611
+[Nr. XV-248](../../pakeitimai/2024/XIV-2733.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11016
 
 5. Specialiųjų atašė, tarp jų ir Lietuvos Respublikos gynybos atašė, ir jų pavaduotojų skyrimo ir veiklos tvarka nustatoma Vyriausybės tvirtinamuose Lietuvos Respublikos specialiųjų atašė nuostatuose.
 Straipsnio dalies pakeitimai:
@@ -594,11 +610,18 @@ DIPLOMATŲ DARBO UŽMOKESTIS IR TARNYBINĖS VEIKLOS VERTINIMAS
 
 2) laikinai perkeliamam į aukštesnes pareigas diplomatui jo perkėlimo laikotarpiui nustatomas ne mažiau kaip 0,12 didesnis pareiginės algos koeficientas, negu jam iki laikino perkėlimo buvo nustatytas pareiginės algos koeficientas, bet ne didesnis, negu tai pareigybei, į kurią diplomatas laikinai perkeliamas, nustatytas maksimalus koeficientas, ir ne mažesnis, negu tai pareigybei nustatytas minimalus koeficientas;
 
-3) skiriamam į eitas pareigas, skiriamam, perkeliamam, laikinai perkeliamam į lygiavertes ar žemesnes pareigas diplomatui nustatomas tokio paties dydžio, kaip jam buvo nustatytas iki skyrimo ar perkėlimo, pareiginės algos koeficientas, o skiriamam, perkeliamam ar laikinai perkeliamam iš diplomato, neturinčio pavaldžių asmenų, pareigų į lygiavertes diplomato, turinčio pavaldžių asmenų, pareigas diplomatui – ne mažiau kaip 0,12 didesnis pareiginės algos koeficientas, negu jam iki skyrimo, perkėlimo ar laikino perkėlimo buvo nustatytas, bet ne didesnis, negu tai pareigybei nustatytas maksimalus koeficientas;
+3) skiriamam į eitas pareigas, skiriamam, perkeliamam, laikinai perkeliamam į lygiavertes ar žemesnes pareigas diplomatui nustatomas tokio paties dydžio, kaip jam buvo nustatytas iki skyrimo ar perkėlimo, pareiginės algos koeficientas, išskyrus šios dalies 4 ir 5 punktuose nurodytus atvejus;
 
-4) atkuriančiam diplomato statusą asmeniui nustatomas pareigybės, į kurią jis skiriamas, pareiginės algos koeficientų intervale esantis pareiginės algos koeficientas, bet ne mažesnis negu jam iki diplomato tarnybos sutarties nutraukimo buvo nustatytas pareiginės algos koeficientas;
+4) skiriamam, perkeliamam ar laikinai perkeliamam iš diplomato, neturinčio pavaldžių asmenų, pareigų į lygiavertes diplomato, turinčio pavaldžių asmenų, pareigas diplomatui tol, kol jis eina šias pareigas, nustatomas ne mažiau kaip 0,12 didesnis pareiginės algos koeficientas, negu jam buvo nustatytas iki skyrimo, perkėlimo ar laikino perkėlimo, bet ne didesnis, negu tai pareigybei nustatytas maksimalus koeficientas;
 
-5) diplomato tarnybinę veiklą įvertinus kaip viršijančią lūkesčius arba kaip neatitinkančią lūkesčių, šio įstatymo 41 straipsnio 5 ir 6 dalyse nustatyta tvarka.
+5) diplomatui, jo rašytiniu prašymu skiriamam, perkeliamam ar laikinai perkeliamam iš diplomato, turinčio pavaldžių asmenų, pareigų Užsienio reikalų ministerijoje į lygiavertes ar žemesnes diplomato, neturinčio pavaldžių asmenų pareigas Užsienio reikalų ministerijoje, nustatoma mažesnė pareiginė alga, taikant ne mažiau kaip 0,06 ir ne daugiau kaip 0,12 mažesnį pareiginės algos koeficientą, negu jam buvo nustatytas iki skyrimo, perkėlimo ar laikino perkėlimo, bet ne mažesnį, negu tai pareigybei nustatytą minimalų koeficientą ir ne didesnį, negu tai pareigybei nustatytą maksimalų koeficientą. Šis punktas netaikomas, kai šios dalies 4 punkte nustatyta tvarka diplomatui didesnis pareiginės algos koeficientas buvo nustatytas tol, kol jis eina atitinkamas pareigas;
+
+6) atkuriančiam diplomato statusą asmeniui nustatomas pareigybės, į kurią jis skiriamas, pareiginės algos koeficientų intervale esantis pareiginės algos koeficientas, atsižvelgiant į jo darbo užsienio ir (ar) Europos Sąjungos politikos srityje patirtį, bet ne mažesnis, negu jam iki diplomato tarnybos sutarties nutraukimo buvo nustatytas pareiginės algos koeficientas;
+
+7) diplomato tarnybinę veiklą įvertinus kaip viršijančią lūkesčius arba kaip neatitinkančią lūkesčių, – šio įstatymo 41 straipsnio 5 ir 6 dalyse nustatyta tvarka.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-248](../../pakeitimai/2024/XIV-2733.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11016
 
 4. Diplomatų, dirbusių ne visas mėnesio darbo dienas ar dirbančių ne visą darbo dieną, pareiginė alga apskaičiuojama taip: pareiginės algos dydis padalijamas iš to mėnesio darbo valandų arba darbo dienų skaičiaus pagal diplomatui nustatytą darbo laiko normą; gautas darbo valandos ar darbo dienos atlygis padauginamas iš diplomato faktiškai dirbtų valandų arba dienų skaičiaus.
 
@@ -626,7 +649,9 @@ Už darbą poilsio ir švenčių dienomis, nakties, viršvalandinį darbą ir bu
 
 41 straipsnis. Diplomatų tarnybinės veiklos vertinimas
 
-1. Diplomatų tarnybinė veikla vertinama kiekvienais metais. Vertinama diplomatų, ne trumpiau kaip 6 mėnesius per kalendorinius metus, įskaitant parengiamąjį laikotarpį, ėjusių pareigas diplomatinėje tarnyboje, tarnybinė veikla. Diplomato tarnybinės veiklos vertinimo tikslas ‒ įvertinti diplomato kompetenciją ir pasiektus veiklos rezultatus vykdant jam suformuluotas užduotis.
+1. Diplomatų tarnybinė veikla užsienio reikalų ministro nustatytu tarnybinės veiklos vertinimo laikotarpiu (toliau – vertinamasis laikotarpis) vertinama kiekvienais metais. Vertinama diplomatų, ne trumpiau kaip 6 mėnesius per vertinamąjį laikotarpį, įskaitant parengiamąjį laikotarpį, ėjusių pareigas diplomatinėje tarnyboje, tarnybinė veikla. Diplomato tarnybinės veiklos vertinimo tikslas ‒ įvertinti diplomato kompetenciją ir pasiektus veiklos rezultatus vykdant jam suformuluotas užduotis.
+Straipsnio dalies pakeitimai:
+[Nr. XV-248](../../pakeitimai/2024/XIV-2733.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11016
 
 2. Diplomato tarnybinę veiklą vertina tiesioginis vadovas ir Atestacijos komisija užsienio reikalų ministro nustatyta tvarka. Diplomato tarnybinė veikla gali būti vertinama kaip:
 
@@ -664,7 +689,9 @@ Už darbą poilsio ir švenčių dienomis, nakties, viršvalandinį darbą ir bu
 
 8. Tiesioginio vadovo rašytiniu motyvuotu siūlymu, susijusiu su diplomato veiklos rezultatais, arba, esant diplomato prašymui nustatyti jam didesnę jo pareigybei nustatytame pareiginės algos koeficientų intervale esančią pareiginę algą ir (arba) perkelti jį į aukštesnes pareigas, išskyrus šio straipsnio 5 dalies 2 punkte nurodytas pareigas, į kurias užsienio reikalų ministro nustatyta tvarka turi būti organizuojama atranka, Atestacijos komisijos siūlymu užsienio reikalų ministro sprendimu gali būti atliekamas neeilinis diplomato tarnybinės veiklos vertinimas. Neeilinis diplomato tarnybinės veiklos vertinimas taip pat atliekamas, kai eilinio tarnybinės veiklos vertinimo metu diplomato tarnybinė veikla buvo įvertinta kaip neatitinkanti lūkesčių ir buvo sudarytas jo tarnybinės veiklos gerinimo planas.
 
-9. Neeilinis diplomato tarnybinės veiklos vertinimas atliekamas ne dažniau kaip vieną kartą per kalendorinius metus, jeigu nuo eilinio diplomato tarnybinės veiklos vertinimo praėjo ne mažiau kaip 6 mėnesiai, išskyrus atvejus, kai nustatomas trumpesnis diplomato tarnybinės veiklos gerinimo plano laikotarpis, arba jeigu diplomatas ne trumpiau kaip 6 mėnesius per kalendorinius metus ėjo pareigas diplomatinėje tarnyboje, įskaitant parengiamąjį laikotarpį.
+9. Neeilinis diplomato tarnybinės veiklos vertinimas atliekamas ne dažniau kaip vieną kartą per vertinamąjį laikotarpį, jeigu nuo eilinio diplomato tarnybinės veiklos vertinimo praėjo ne mažiau kaip 6 mėnesiai, išskyrus atvejus, kai nustatomas trumpesnis diplomato tarnybinės veiklos gerinimo plano laikotarpis, arba jeigu diplomatas ne trumpiau kaip 6 mėnesius per vertinamąjį laikotarpį, įskaitant parengiamąjį laikotarpį, ėjo pareigas diplomatinėje tarnyboje.
+Straipsnio dalies pakeitimai:
+[Nr. XV-248](../../pakeitimai/2024/XIV-2733.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11016
 
 10. Diplomatas, nesutinkantis su tiesioginio vadovo pateiktu tarnybinės veiklos vertinimu, turi teisę kreiptis į Atestacijos komisiją. Atestacijos komisija įvertina diplomato, dirbančio pagal diplomato tarnybos sutartį, tarnybinę veiklą kaip atitinkančią lūkesčius ar kaip iš dalies atitinkančią lūkesčius arba siūlo užsienio reikalų ministrui priimti sprendimus, nurodytus šio straipsnio 5, 6 ir 7 dalyse. Atestacijos komisija įvertina diplomato, dirbančio pagal terminuotą diplomato tarnybos sutartį, tarnybinę veiklą kaip atitinkančią lūkesčius ar kaip iš dalies atitinkančią lūkesčius arba siūlo užsienio reikalų ministrui priimti sprendimus, nurodytus šio straipsnio 5 dalies 1 ar 3 punkte, 6 dalies 1 ar 3 punkte, 7 dalyje.
 
@@ -680,19 +707,16 @@ DIPLOMATO DARBAS IR DIPLOMATO IR JO ŠEIMOS NARIŲ TEISINĖ PADĖTIS
 
 1. Diplomatų darbui, išskyrus diplomatinius atstovus, taikomi tokie rotacijos principai:
 
-1) priimtas į diplomatinę tarnybą diplomatas Užsienio reikalų ministerijoje paprastai dirba 3 metus (į šį laikotarpį įskaitomas parengiamasis laikotarpis). Vėliau diplomatas paprastai 3 metams užsienio reikalų ministro įsakymu paskiriamas dirbti į diplomatinę atstovybę ar konsulinę įstaigą, iš kurios užsienio reikalų ministro įsakymu grąžintas į Užsienio reikalų ministeriją joje vėl paprastai dirba 3 metus iki kito paskyrimo. Į darbo Užsienio reikalų ministerijoje laikotarpį įskaitomas laikino perkėlimo į karjeros valstybės tarnautojo pareigas kitoje valstybės ar savivaldybės institucijoje ar įstaigoje šio įstatymo 43 straipsnio 4 dalyje nustatyta tvarka laikotarpis;
-Straipsnio punkto pakeitimai:
-[Nr. XIV-2303](../../pakeitimai/2023/XIV-2303.md), 2023-12-05, paskelbta TAR 2023-12-14, i. k. 2023-24169
+1) priimtas į diplomatinę tarnybą diplomatas Užsienio reikalų ministerijoje paprastai dirba 3 metus (į šį laikotarpį įskaitomas parengiamasis laikotarpis). Vėliau diplomatas paprastai 3 metams užsienio reikalų ministro įsakymu paskiriamas dirbti į diplomatinę atstovybę ar konsulinę įstaigą, iš kurios užsienio reikalų ministro įsakymu grąžintas į Užsienio reikalų ministeriją joje vėl paprastai dirba 3 metus iki kito paskyrimo. Į darbo Užsienio reikalų ministerijoje laikotarpį įskaitomas laikino perkėlimo į karjeros valstybės tarnautojo pareigas kitoje valstybės ar savivaldybės institucijoje ar įstaigoje šio įstatymo 43 straipsnio 4 dalyje nustatyta tvarka laikotarpis. Į darbo diplomatinėje atstovybėje ar konsulinėje įstaigoje laikotarpį įskaitomas diplomato laikino perkėlimo į pareigas tarptautinėje ir Europos Sąjungos institucijoje ar užsienio valstybės institucijoje Asmenų delegavimo į tarptautines ir Europos Sąjungos institucijas ar užsienio valstybių institucijas įstatymo nustatyta tvarka laikotarpis, jeigu jis ne trumpesnis negu vieni metai;
 
-2) esant tarnybinei būtinybei, diplomatas gali būti iš karto skiriamas į kitą diplomatinę atstovybę ar konsulinę įstaigą, įskaitant atvejus, kai po pirmojo paskyrimo neišdirbo 3 metų, tačiau bendras nuoseklaus paskyrimo dviejose diplomatinėse atstovybėse ar konsulinėse įstaigose terminas negali būti ilgesnis negu 6 metai, o tais atvejais, kai bent vienas iš dviejų paskyrimų yra į aukšto ar vidutinio grėsmių ir rizikų lygmens aplinkoje veikiančią diplomatinę atstovybę ar konsulinę įstaigą – ne ilgesnis negu 7 metai;
-Straipsnio punkto pakeitimai:
-[Nr. XIV-1119](../../pakeitimai/2022/XIV-1119.md), 2022-05-24, paskelbta TAR 2022-06-10, i. k. 2022-12611
+2) esant tarnybinei būtinybei, diplomatas gali būti iš karto skiriamas į kitą diplomatinę atstovybę ar konsulinę įstaigą, įskaitant atvejus, kai po pirmojo paskyrimo neišdirbo 3 metų, tačiau bendras nuoseklaus paskyrimo dviejose diplomatinėse atstovybėse ar konsulinėse įstaigose terminas negali būti ilgesnis negu 6 metai, o tais atvejais, kai bent vienas iš dviejų paskyrimų yra į aukšto ar vidutinio grėsmių ir rizikų lygmens aplinkoje veikiančią diplomatinę atstovybę ar konsulinę įstaigą, – ne ilgesnis negu 7 metai;
 
-3) esant tarnybinei būtinybei, diplomatas gali būti paliekamas dirbti Užsienio reikalų ministerijoje arba diplomatinėje atstovybėje ar konsulinėje įstaigoje ilgesniam negu 3 metų laikotarpiui arba gali būti paskirtas į diplomatinę atstovybę ar konsulinę įstaigą neišdirbęs Užsienio reikalų ministerijoje 3 metų. Bendras nuoseklaus darbo Užsienio reikalų ministerijoje arba toje pačioje diplomatinėje atstovybėje ar konsulinėje įstaigoje terminas negali būti ilgesnis negu 4 metai;
+3) esant tarnybinei būtinybei, diplomatas gali būti paliekamas dirbti Užsienio reikalų ministerijoje arba diplomatinėje atstovybėje ar konsulinėje įstaigoje ilgesniam negu 3 metų laikotarpiui arba gali būti paskirtas į diplomatinę atstovybę ar konsulinę įstaigą neišdirbęs Užsienio reikalų ministerijoje 3 metų. Bendras nuoseklaus darbo Užsienio reikalų ministerijoje einant tas pačias pareigas arba toje pačioje diplomatinėje atstovybėje ar konsulinėje įstaigoje terminas negali būti ilgesnis negu 4 metai;
 
-4) dėl diplomato ar jo šeimos narių ligos arba dėl kitų svarbių šeiminių aplinkybių diplomatas gali būti paliekamas dirbti Užsienio reikalų ministerijoje ilgesniam negu 3 metų laikotarpiui, bet ne ilgiau negu 6 metams.
-Straipsnio punkto pakeitimai:
-[Nr. XIV-1119](../../pakeitimai/2022/XIV-1119.md), 2022-05-24, paskelbta TAR 2022-06-10, i. k. 2022-12611
+4) dėl diplomato ar jo šeimos narių ligos arba dėl kitų svarbių šeiminių aplinkybių diplomatas gali būti paliekamas dirbti Užsienio reikalų ministerijoje ilgesniam negu 3 metų laikotarpiui, bet paprastai ne ilgiau negu 6 metams.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-248](../../pakeitimai/2024/XIV-2733.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11016
 
 2. Diplomatas pagal šio straipsnio 1 dalies 1, 2 ir 3 punktus, 43 straipsnio 1, 2, 3, 4 ir 6 dalis ir 44 straipsnio 1 dalį negali būti skiriamas ar perkeliamas į pareigas, kurias einant jį ir jo sutuoktinį arba partnerį, sugyventinį, jeigu jis nurodytas diplomato viešųjų ir privačių interesų deklaracijoje (toliau – sugyventinis), artimąjį giminaitį ar svainystės ryšiais susijusį asmenį sietų tiesioginio pavaldumo santykiai.
 Straipsnio dalies pakeitimai:
@@ -704,19 +728,23 @@ Papildyta straipsnio dalimi:
 
 43 straipsnis. Diplomatų perkėlimas, skyrimas ir atranka į kitas pareigas, diplomatų tarnybinis kaitumas
 
-1. Diplomatas jo rašytiniu prašymu ar sutikimu gali būti perkeliamas ar paskiriamas į kitas lygiavertes pareigas Užsienio reikalų ministerijoje, jeigu jis atitinka pareigybės, į kurią perkeliama ar skiriama, aprašyme nustatytus specialiuosius reikalavimus. Gali būti sukeistos dviejų diplomatų lygiavertės pareigos, jeigu jie to prašo.
+1. Diplomatas jo rašytiniu prašymu ar sutikimu gali būti perkeliamas ar paskiriamas į kitas lygiavertes pareigas Užsienio reikalų ministerijoje, jeigu jis atitinka pareigybės, į kurią perkeliama ar skiriama, aprašyme nustatytus specialiuosius reikalavimus. Gali būti sukeistos dviejų diplomatų lygiavertės pareigos, jeigu jie to prašo. Diplomatas jo rašytiniu prašymu arba atrankos į šio straipsnio 2 dalyje nurodytas pareigas Užsienio reikalų ministerijoje, į kurias užsienio reikalų ministro nustatyta tvarka turi būti organizuojama atranka, būdu gali būti perkeltas ar paskirtas į žemesnes pareigas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-248](../../pakeitimai/2024/XIV-2733.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11016
 
 2. Diplomatas į aukštesnes pareigas gali būti perkeliamas ar paskiriamas tarnybinės veiklos vertinimo arba atrankos būdu. Diplomatas į politikos direktoriaus, generalinio inspektoriaus, ambasadoriaus ypatingiems pavedimams, generalinio konsulo, konsulo – konsulinės įstaigos vadovo, padalinio vadovo ir padalinio vadovo pavaduotojo pareigas gali būti perkeliamas ar paskiriamas tik atrankos būdu.
 
 3. Atranką į laisvas diplomato pareigas vykdo Atestacijos komisija užsienio reikalų ministro nustatyta tvarka. Atrankos metu įvertinama kandidatų atitiktis pareigybės aprašyme nustatytiems specialiesiems reikalavimams, taip pat kompetentingos institucijos išvada apie galimas rizikas ir grėsmes nacionaliniam saugumui, kurias galėtų kelti kandidato paskyrimas į pareigas diplomatinėje atstovybėje, konsulinėje įstaigoje ar specialiojoje misijoje, jeigu tokios išvados paprašo užsienio reikalų ministras ar jo įgaliotas asmuo. Kompetentinga institucija išvadą pateikia per 7 darbo dienas nuo užsienio reikalų ministro ar jo įgalioto asmens motyvuoto prašymo gavimo dienos. Kompetentingos institucijos išvada teikiama ir kandidatui. Tais atvejais, kai kompetentingos išvados pateikimas kandidatui gali atskleisti išvadą teikiančios kompetentingos institucijos veiklos metodus ir priemones, veiklos taktiką ir (ar) padaryti žalos jos veiklai, šios kompetentingos institucijos vadovo sprendimu išvada kandidatui neteikiama.
 
-4. Esant tarnybinei būtinybei ir institucijų vadovams šį klausimą suderinus, užsienio reikalų ministro įsakymu diplomatas su jo rašytiniu sutikimu gali būti laikinai perkeltas iš Užsienio reikalų ministerijos į karjeros valstybės tarnautojo pareigas Respublikos Prezidento kanceliarijoje, Seimo kanceliarijoje, Vyriausybės kanceliarijoje ar kitoje valstybės ar savivaldybės institucijoje ar įstaigoje, jeigu diplomatas atitinka pareigybės, į kurią perkeliama, aprašyme nustatytus specialiuosius reikalavimus. Laikino perkėlimo terminas – 2 metai nuo diplomato perkėlimo dienos. Esant tarnybinei būtinybei, šis terminas gali būti pratęsiamas iki vienų metų ir bendras laikino perkėlimo laikas negali viršyti 3 metų per 5 tarnybos metus. Laikino perkėlimo laikas įskaitomas į diplomatinės tarnybos stažą. Laikinai perkeltam diplomatui paliekamas iki perkėlimo turėtas diplomatinis rangas. Laikino perkėlimo laikotarpiu valstybės ar savivaldybės institucija ar įstaiga, į kurią diplomatas perkeltas, diplomatui moka darbo užmokestį, ne mažesnį, negu jam iki perkėlimo buvo nustatytas, ir ne didesnį, negu pagal tai pareigybei, į kurią jis laikinai perkeltas, nustatytą maksimalų pareiginės algos koeficientą. Pasibaigus laikino perkėlimo laikotarpiui, diplomatas grąžinamas į Užsienio reikalų ministeriją ir, atsižvelgus į eitas karjeros valstybės tarnautojo pareigas, diplomato tarnybinės veiklos pobūdį, sudėtingumą, atsakomybės lygį, turimą diplomatinį rangą, papildomų įgūdžių ar žinių, svarbių einamoms pareigoms, turėjimą, darbo užsienio ir (ar) Europos Sąjungos politikos srityje patirtį ir į jo tarnybinės veiklos valstybės ar savivaldybės institucijoje ar įstaigoje, į kurią jis buvo perkeltas, vertinimą, Atestacijos komisijos siūlymu paskiriamas į pareigas, kurios yra ne žemesnės negu tos, kurias jis ėjo iki laikino perkėlimo į karjeros valstybės tarnautojo pareigas, o jeigu tokios galimybės nėra, Atestacijos komisijos siūlymu diplomatas gali būti skiriamas į žemesnes pareigas. Diplomatui nustatomas ne mažesnis, negu iki jo laikino perkėlimo į karjeros valstybės tarnautojo pareigas jam nustatytas pareiginės algos koeficientas, bet ne didesnis, negu pareigybei, į kurią jis skiriamas, nustatytas maksimalus, ir ne mažesnis, negu tai pareigybei nustatytas minimalus pareiginės algos koeficientas. Diplomatas gali būti iš karto skiriamas į diplomatinę atstovybę ar konsulinę įstaigą. Diplomatas negali būti grąžinamas į Užsienio reikalų ministeriją ir (ar) paskiriamas į diplomatinę atstovybę ar konsulinę įstaigą, jeigu iš karjeros valstybės tarnautojo pareigų, į kurias asmuo buvo laikinai perkeltas, jis buvo atleistas dėl jam paskirtos tarnybinės nuobaudos – atleidimo iš pareigų, diplomato tarnybos sutarties ar terminuotos diplomato tarnybos sutarties nutraukimo, prarastos Lietuvos Respublikos pilietybės, šio įstatymo 23 straipsnio 3 dalyje nurodytų aplinkybių ar kitų aplinkybių, dėl kurių diplomatą į pareigas priimantis asmuo konstatuoja diplomato neatitiktį diplomato nepriekaištingos reputacijos reikalavimams, nurodytiems šio įstatymo 6 straipsnyje. Diplomatui jo laikino perkėlimo į karjeros valstybės tarnautojo pareigas laikotarpiu mutatis mutandis taikomos ir Valstybės tarnybos įstatymo nuostatos.
+4. Esant tarnybinei būtinybei ir institucijų vadovams šį klausimą suderinus, užsienio reikalų ministro įsakymu diplomatas su jo rašytiniu sutikimu gali būti laikinai perkeltas iš Užsienio reikalų ministerijos į karjeros valstybės tarnautojo pareigas Respublikos Prezidento kanceliarijoje, Seimo kanceliarijoje, Vyriausybės kanceliarijoje ar kitoje valstybės ar savivaldybės institucijoje ar įstaigoje, jeigu diplomatas atitinka pareigybės, į kurią perkeliama, aprašyme nustatytus specialiuosius reikalavimus. Laikino perkėlimo terminas – 2 metai nuo diplomato perkėlimo dienos. Esant tarnybinei būtinybei, šis terminas gali būti pratęsiamas iki vienų metų ir bendras laikino perkėlimo laikas negali viršyti 3 metų per 5 tarnybos metus. Laikino perkėlimo laikas įskaitomas į diplomatinės tarnybos stažą. Laikinai perkeltam diplomatui paliekamas diplomatinis rangas ir, vadovaujantis šio įstatymo 61 straipsnio 31 dalimi, gali būti suteikiamas nuosekliai aukštesnis diplomatinis rangas. Laikino perkėlimo laikotarpiu valstybės ar savivaldybės institucija ar įstaiga, į kurią diplomatas perkeltas, diplomatui moka darbo užmokestį, ne mažesnį, negu jam iki perkėlimo buvo nustatytas, ir ne didesnį, negu pagal tai pareigybei, į kurią jis laikinai perkeltas, nustatytą maksimalų pareiginės algos koeficientą. Pasibaigus laikino perkėlimo laikotarpiui, diplomatas grąžinamas į Užsienio reikalų ministeriją ir, atsižvelgus į eitas karjeros valstybės tarnautojo pareigas, diplomato tarnybinės veiklos pobūdį, sudėtingumą, atsakomybės lygį, turimą diplomatinį rangą, papildomų įgūdžių ar žinių, svarbių einamoms pareigoms, turėjimą, darbo užsienio ir (ar) Europos Sąjungos politikos srityje patirtį ir į jo tarnybinės veiklos valstybės ar savivaldybės institucijoje ar įstaigoje, į kurią jis buvo perkeltas, vertinimą, Atestacijos komisijos siūlymu paskiriamas į pareigas, kurios yra ne žemesnės negu tos, kurias jis ėjo iki laikino perkėlimo į karjeros valstybės tarnautojo pareigas, o jeigu tokios galimybės nėra, Atestacijos komisijos siūlymu diplomatas gali būti skiriamas į žemesnes pareigas. Diplomatui nustatomas ne mažesnis, negu iki jo laikino perkėlimo į karjeros valstybės tarnautojo pareigas jam nustatytas pareiginės algos koeficientas, bet ne didesnis, negu pareigybei, į kurią jis skiriamas, nustatytas maksimalus, ir ne mažesnis, negu tai pareigybei nustatytas minimalus pareiginės algos koeficientas. Diplomatas gali būti iš karto skiriamas į diplomatinę atstovybę ar konsulinę įstaigą. Diplomatas negali būti grąžinamas į Užsienio reikalų ministeriją ir (ar) paskiriamas į diplomatinę atstovybę ar konsulinę įstaigą, jeigu iš karjeros valstybės tarnautojo pareigų, į kurias asmuo buvo laikinai perkeltas, jis buvo atleistas dėl jam paskirtos tarnybinės nuobaudos – atleidimo iš pareigų, diplomato tarnybos sutarties ar terminuotos diplomato tarnybos sutarties nutraukimo, prarastos Lietuvos Respublikos pilietybės, šio įstatymo 23 straipsnio 3 dalyje nurodytų aplinkybių ar kitų aplinkybių, dėl kurių diplomatą į pareigas priimantis asmuo konstatuoja diplomato neatitiktį diplomato nepriekaištingos reputacijos reikalavimams, nurodytiems šio įstatymo 6 straipsnyje. Diplomatui jo laikino perkėlimo į karjeros valstybės tarnautojo pareigas laikotarpiu mutatis mutandis taikomos ir Valstybės tarnybos įstatymo nuostatos.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2303](../../pakeitimai/2023/XIV-2303.md), 2023-12-05, paskelbta TAR 2023-12-14, i. k. 2023-24169
+[Nr. XV-248](../../pakeitimai/2024/XIV-2733.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11016
 
-5. Diplomatas Asmenų delegavimo į tarptautines ir Europos Sąjungos institucijas ar užsienio valstybių institucijas įstatymo nustatyta tvarka gali būti laikinai perkeltas į pareigas tarptautinėje ir Europos Sąjungos institucijoje ar užsienio valstybės institucijoje. Dėl tokio perkėlimo diplomato tarnybos sutartis nenutrūksta, diplomatui paliekamas diplomatinis rangas, perkėlimo laikas įskaitomas į diplomatinės tarnybos stažą. Diplomatams, laikinai perkeltiems į tarptautines ir Europos Sąjungos institucijas ar užsienio valstybės institucijas, Asmenų delegavimo į tarptautines ir Europos Sąjungos institucijas ar užsienio valstybių institucijas įstatymo nustatyta tvarka mokamas darbo užmokestis ir kitos delegavimo išlaidos. Diplomatams darbo tarptautinėje ir Europos Sąjungos institucijoje ar užsienio valstybės institucijoje laikotarpiu taikomos tarptautinių ir Europos Sąjungos institucijų darbo sąlygas reglamentuojančios taisyklės ar užsienio valstybės darbo santykius reglamentuojantys teisės aktai. Pasibaigus laikino perkėlimo laikui, diplomatas grąžinamas į Užsienio reikalų ministeriją ir, atsižvelgus į delegavimo metu eitas pareigas, diplomato tarnybinės veiklos pobūdį, sudėtingumą, atsakomybės lygį, turimą diplomatinį rangą, papildomų įgūdžių ar žinių, svarbių einamoms pareigoms, turėjimą, darbo užsienio ir (ar) Europos Sąjungos politikos srityje patirtį ir į jo veiklos tarptautinėje ir Europos Sąjungos institucijoje ar užsienio valstybės institucijoje, į kurią jis buvo laikinai perkeltas, vertinimą, Atestacijos komisijos siūlymu paskiriamas į pareigas, kurios yra ne žemesnės negu tos, kurias jis ėjo iki laikino perkėlimo į pareigas tarptautinėje ir Europos Sąjungos institucijoje ar užsienio valstybės institucijoje, o jeigu tokios galimybės nėra, Atestacijos komisijos siūlymu diplomatas gali būti skiriamas į žemesnes pareigas. Diplomatui nustatomas ne mažesnis, negu iki jo laikino perkėlimo į tarptautinę ir Europos Sąjungos instituciją ar užsienio valstybės instituciją jam nustatytas pareiginės algos koeficientas, bet ne didesnis, negu pareigybei, į kurią jis skiriamas, nustatytas maksimalus, ir ne mažesnis, negu tai pareigybei nustatytas minimalus pareiginės algos koeficientas. Diplomatas gali būti iš karto skiriamas į diplomatinę atstovybę ar konsulinę įstaigą.
+5. Diplomatas Asmenų delegavimo į tarptautines ir Europos Sąjungos institucijas ar užsienio valstybių institucijas įstatymo nustatyta tvarka gali būti laikinai perkeltas į pareigas tarptautinėje ir Europos Sąjungos institucijoje ar užsienio valstybės institucijoje. Dėl tokio perkėlimo diplomato tarnybos sutartis nenutrūksta, diplomatui paliekamas iki perkėlimo turėtas diplomatinis rangas, perkėlimo laikas įskaitomas į diplomatinės tarnybos stažą. Diplomatams, laikinai perkeltiems į tarptautines ir Europos Sąjungos institucijas ar užsienio valstybės institucijas, Asmenų delegavimo į tarptautines ir Europos Sąjungos institucijas ar užsienio valstybių institucijas įstatymo nustatyta tvarka mokamas darbo užmokestis ir kitos delegavimo išlaidos. Diplomatams darbo tarptautinėje ir Europos Sąjungos institucijoje ar užsienio valstybės institucijoje laikotarpiu taikomos tarptautinių ir Europos Sąjungos institucijų darbo sąlygas reglamentuojančios taisyklės ar užsienio valstybės darbo santykius reglamentuojantys teisės aktai. Pasibaigus laikino perkėlimo laikui, diplomatas grąžinamas į Užsienio reikalų ministeriją ir, atsižvelgus į delegavimo metu eitas pareigas, diplomato tarnybinės veiklos pobūdį, sudėtingumą, atsakomybės lygį, turimą ar šio įstatymo 61 straipsnio 3 dalyje nustatyta tvarka suteiktą diplomatinį rangą, papildomų įgūdžių ar žinių, svarbių einamoms pareigoms, turėjimą, darbo užsienio ir (ar) Europos Sąjungos politikos srityje patirtį ir į jo veiklos tarptautinėje ir Europos Sąjungos institucijoje ar užsienio valstybės institucijoje, į kurią jis buvo laikinai perkeltas, vertinimą, Atestacijos komisijos siūlymu paskiriamas į pareigas, kurios yra ne žemesnės negu tos, kurias jis ėjo iki laikino perkėlimo į pareigas tarptautinėje ir Europos Sąjungos institucijoje ar užsienio valstybės institucijoje, o jeigu tokios galimybės nėra, Atestacijos komisijos siūlymu diplomatas gali būti skiriamas į žemesnes pareigas. Diplomatui nustatomas ne mažesnis, negu iki jo laikino perkėlimo į tarptautinę ir Europos Sąjungos instituciją ar užsienio valstybės instituciją jam nustatytas pareiginės algos koeficientas, bet ne didesnis, negu pareigybei, į kurią jis skiriamas, nustatytas maksimalus, ir ne mažesnis, negu tai pareigybei nustatytas minimalus pareiginės algos koeficientas. Diplomatas gali būti iš karto skiriamas į diplomatinę atstovybę ar konsulinę įstaigą, neviršijant šio įstatymo 42 straipsnio 1 dalies 2 punkte nustatytų terminų.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2303](../../pakeitimai/2023/XIV-2303.md), 2023-12-05, paskelbta TAR 2023-12-14, i. k. 2023-24169
+[Nr. XV-248](../../pakeitimai/2024/XIV-2733.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11016
 
 6. Esant tarnybinei būtinybei, diplomatas gali būti laikinai perkeltas į kitas diplomato pareigas Užsienio reikalų ministerijoje. Perkėlimo laikotarpis negali būti ilgesnis negu 3 metai. Laikinai perkeltam į kitas pareigas diplomatui mokamas ne mažesnis kaip iki perkėlimo nustatytas darbo užmokestis.
 
@@ -774,7 +802,9 @@ Straipsnio dalies pakeitimai:
 
 2. Laikotarpis, kurį diplomato sutuoktinis arba partneris praleido užsienyje dėl to, kad jis ten gyveno kartu su diplomatu, dirbančiu diplomatinėje atstovybėje, konsulinėje įstaigoje ar specialiojoje misijoje, įskaitomas į diplomato sutuoktinio arba partnerio socialinio draudimo stažą, jeigu už šį laikotarpį buvo mokėtos nustatytos valstybinio socialinio draudimo įmokos.
 
-3. Diplomato, dirbančio diplomatinėje atstovybėje, konsulinėje įstaigoje ar specialiojoje misijoje, užsienio valstybėje kartu gyvenantis sutuoktinis arba partneris turi teisę įsidarbinti toje valstybėje, jeigu tai numatyta Lietuvos Respublikos tarptautinėse sutartyse arba leidžiama pagal tos valstybės įstatymus. Apie įsidarbinimą diplomato sutuoktinis arba partneris turi informuoti užsienio reikalų ministrą.
+3. Diplomato, dirbančio diplomatinėje atstovybėje, konsulinėje įstaigoje ar specialiojoje misijoje, užsienio valstybėje kartu gyvenantis sutuoktinis arba partneris turi teisę įsidarbinti toje valstybėje, jeigu tai numatyta Lietuvos Respublikos tarptautinėse sutartyse arba leidžiama pagal tos valstybės įstatymus. Apie įsidarbinimą diplomato sutuoktinis arba partneris turi informuoti Užsienio reikalų ministeriją.
+Straipsnio dalies pakeitimai:
+[Nr. XV-248](../../pakeitimai/2024/XIV-2733.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11016
 
 Straipsnio pakeitimai:
 [Nr. XIV-1119](../../pakeitimai/2022/XIV-1119.md), 2022-05-24, paskelbta TAR 2022-06-10, i. k. 2022-12611
@@ -797,11 +827,20 @@ DIPLOMATINIS ATSTOVAS
 
 2. Iš anksto kandidatūrą apsvarsčius Seimo Užsienio reikalų komitete, diplomatinį atstovą prie tarptautinės organizacijos Vyriausybės teikimu skiria Respublikos Prezidentas dekretu, kurį taip pat pasirašo Ministras Pirmininkas.
 
-3. Diplomatiniu atstovu gali būti skiriamas tik diplomatas, turintis Lietuvos Respublikos nepaprastojo ir įgaliotojo ambasadoriaus ar Lietuvos Respublikos nepaprastojo pasiuntinio ir įgaliotojo ministro diplomatinį rangą. Diplomatiniu atstovu paskirtas diplomatas eina ambasadoriaus pareigas pagal šį įstatymą, nepaisant to, kokios pareigos pagal tarptautinę praktiką įvardijamos Lietuvos Respublikos teisės aktuose jį skiriant.
+3. Kai diplomatinio atstovo funkcijos baigiasi šio įstatymo 53 straipsnio 1 dalies 1 punkte nustatytu pagrindu, procedūra dėl naujo diplomatinio atstovo skyrimo paprastai pradedama prieš 6 mėnesius iki pareigas einančio diplomatinio atstovo funkcijų vykdymo pabaigos. Kai diplomatinio atstovo funkcijos baigiasi šio įstatymo 53 straipsnio 1 dalies 2–5 punktuose nustatytais pagrindais, naujas diplomatinis atstovas skiriamas paprastai per 6 mėnesius nuo buvusio diplomatinio atstovo funkcijų vykdymo pabaigos.
+Papildyta straipsnio dalimi:
+[Nr. XV-248](../../pakeitimai/2024/XIV-2733.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11016
+
+4. Diplomatiniu atstovu gali būti skiriamas tik diplomatas, turintis Lietuvos Respublikos nepaprastojo ir įgaliotojo ambasadoriaus ar Lietuvos Respublikos nepaprastojo pasiuntinio ir įgaliotojo ministro diplomatinį rangą. Diplomatiniu atstovu paskirtas diplomatas eina ambasadoriaus pareigas pagal šį įstatymą, nepaisant to, kokios pareigos pagal tarptautinę praktiką įvardijamos Lietuvos Respublikos teisės aktuose jį skiriant.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1119](../../pakeitimai/2022/XIV-1119.md), 2022-05-24, paskelbta TAR 2022-06-10, i. k. 2022-12611
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-248](../../pakeitimai/2024/XIV-2733.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11016
 
-4. Informacija apie kandidato į diplomatinius atstovus skyrimo procesą keičiamasi vadovaujantis Lietuvos Respublikos valstybės ir tarnybos paslapčių įstatymu. Prašymo dėl sutikimo priimti (agremano) diplomatinį atstovą užsienio valstybėje pateikimo tvarką nustato užsienio reikalų ministras.
+5. Informacija apie kandidato į diplomatinius atstovus skyrimo procesą keičiamasi vadovaujantis Lietuvos Respublikos valstybės ir tarnybos paslapčių įstatymu. Prašymo dėl sutikimo priimti (agremano) diplomatinį atstovą užsienio valstybėje pateikimo tvarką nustato užsienio reikalų ministras.
+
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-248](../../pakeitimai/2024/XIV-2733.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11016
 
 50 straipsnis. Paskyrimo diplomatiniu atstovu terminas
 
@@ -848,7 +887,10 @@ LAIKINASIS REIKALŲ PATIKĖTINIS
 
 55 straipsnis. Laikinojo reikalų patikėtinio skyrimas
 
-Jeigu diplomatinėje atstovybėje nėra šio įstatymo 49 straipsnyje nustatyta tvarka paskirto diplomatinio atstovo, kuris vadovautų diplomatinei atstovybei, užsienio reikalų ministras skiria laikinąjį reikalų patikėtinį užsienio valstybėje ar prie tarptautinės organizacijos. Laikinasis reikalų patikėtinis skiriamas ir tada, kai diplomatinis atstovas laikinai negali eiti savo pareigų. Šiuo atveju laikinąjį reikalų patikėtinį ne ilgiau kaip vienam mėnesiui gali paskirti pats diplomatinis atstovas, o ilgesniam laikotarpiui – užsienio reikalų ministras arba jo įgaliotas asmuo.
+Jeigu diplomatinėje atstovybėje nėra šio įstatymo 49 straipsnyje nustatyta tvarka paskirto diplomatinio atstovo, kuris vadovautų diplomatinei atstovybei, užsienio reikalų ministras skiria laikinąjį reikalų patikėtinį užsienio valstybėje ar prie tarptautinės organizacijos. Laikinasis reikalų patikėtinis skiriamas ir tada, kai diplomatinis atstovas laikinai negali eiti savo pareigų. Šiuo atveju laikinąjį reikalų patikėtinį ne ilgiau kaip vienam mėnesiui gali paskirti pats diplomatinis atstovas, o ilgesniam laikotarpiui – užsienio reikalų ministras.
+
+Straipsnio pakeitimai:
+[Nr. XV-248](../../pakeitimai/2024/XIV-2733.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11016
 
 56 straipsnis. Laikinojo reikalų patikėtinio funkcijos
 
@@ -927,7 +969,13 @@ Papildyta straipsnio dalimi:
 
 2. Nuosekliai aukštesnis negu turėtas diplomatinis rangas suteikiamas ne anksčiau kaip po 4 metų, išskyrus trečiojo sekretoriaus, antrojo sekretoriaus ir pirmojo sekretoriaus diplomatinius rangus, kurie nuosekliai suteikiami ne anksčiau kaip po 3 metų, nuo turimo diplomatinio rango suteikimo (į šį laikotarpį įskaitomas parengiamasis laikotarpis), jeigu diplomatas neturi galiojančių tarnybinių nuobaudų. Ši nuostata netaikoma, jeigu diplomatas nesilaiko rotacijos principo, nustatyto šio įstatymo 42 straipsnio 1 dalies 4 punkte.
 
-3. Šio straipsnio 1 ir 2 dalyse nustatyta rangų teikimo eilė taikoma ir diplomatams, laikinai perkeltiems dirbti į tarptautines ir Europos Sąjungos institucijas ar užsienio valstybės institucijas.
+3. Diplomatui, šio įstatymo 43 straipsnio 5 dalyje nustatyta tvarka grąžinamam į Užsienio reikalų ministeriją pasibaigus jo laikino perkėlimo į tarptautinę ir Europos Sąjungos instituciją ar užsienio valstybės instituciją laikui, atsižvelgiant į jo laikino perkėlimo laikotarpį ir į šio straipsnio 2 dalyje nustatytus diplomatinių rangų suteikimo laikotarpius, gali būti suteiktas aukštesnis negu nuosekliai aukštesnis diplomatinis rangas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-248](../../pakeitimai/2024/XIV-2733.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11016
+
+31. Šio straipsnio 2 dalyje nustatyta rangų teikimo eilė taikoma ir diplomatams, laikinai perkeltiems į šio įstatymo 43 straipsnio 4 dalyje nurodytas pareigas, ir atkuriantiems diplomato statusą buvusiems diplomatams, ėjusiems politinio (asmeninio) pasitikėjimo valstybės tarnautojo pareigas Respublikos Prezidento kanceliarijoje, Seimo kanceliarijoje ar Vyriausybės kanceliarijoje.
+Papildyta straipsnio dalimi:
+[Nr. XV-248](../../pakeitimai/2024/XIV-2733.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11016
 
 4. Sprendimas suteikti nuosekliai aukštesnį diplomatinį rangą pirma laiko priimamas šio įstatymo 68 straipsnio 1 dalies 9 punkte numatytu diplomato skatinimo būdu ne anksčiau kaip po  vienų metų nuo turimo diplomatinio rango suteikimo dienos, išskyrus šio įstatymo 60 straipsnio 1 dalyje nurodytus diplomatinius rangus.
 
@@ -948,9 +996,10 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2303](../../pakeitimai/2023/XIV-2303.md), 2023-12-05, paskelbta TAR 2023-12-14, i. k. 2023-24169
 
-4. Šio straipsnio 3 dalyje nustatytas 5 metų terminas netaikomas, kai, esant tarnybinei būtinybei, diplomato statusas atkuriamas užsienio reikalų ministro nustatyta tvarka buvusiems diplomatams, nutraukusiems diplomato tarnybos sutartį šio įstatymo 92 straipsnio 9 dalyje nurodytu pagrindu ir priimtiems dirbti į tarptautinę ir Europos Sąjungos instituciją ar užsienio valstybės instituciją, taip pat buvusiems diplomatams, nutraukusiems diplomato tarnybos sutartį šio įstatymo 92 straipsnio 9 dalyje nurodytu pagrindu ir išvykusiems kartu su sutuoktiniais arba partneriais, perkeltais, paskirtais arba išrinktais dirbti į tarptautinę ir Europos Sąjungos instituciją ar užsienio valstybės instituciją. Šie asmenys teisę atkurti diplomato statusą turi per 6 mėnesius nuo darbo tarptautinėje ir Europos Sąjungos institucijoje ar užsienio valstybės institucijoje pabaigos arba per 6 mėnesius po sutuoktinio arba partnerio darbo tarptautinėje ir Europos Sąjungos institucijoje ar užsienio valstybės institucijoje pabaigos, arba per 6 mėnesius nuo prašymo atkurti diplomato statusą pateikimo dienos, jeigu toks prašymas pateikiamas nepasibaigus sutuoktinio arba partnerio darbo tarptautinėje ir Europos Sąjungos institucijoje ar užsienio valstybės institucijoje laikotarpiui.
+4. Šio straipsnio 3 dalyje nustatytas 5 metų terminas netaikomas, kai, esant tarnybinei būtinybei, diplomato statusas atkuriamas užsienio reikalų ministro nustatyta tvarka buvusiems diplomatams, nutraukusiems diplomato tarnybos sutartį šio įstatymo 92 straipsnio 9 dalyje nurodytu pagrindu ir priimtiems dirbti į tarptautinę ir Europos Sąjungos instituciją ar užsienio valstybės instituciją, buvusiems diplomatams, ėjusiems politinio (asmeninio) pasitikėjimo valstybės tarnautojo pareigas Respublikos Prezidento kanceliarijoje, Seimo kanceliarijoje ar Vyriausybės kanceliarijoje, taip pat buvusiems diplomatams, nutraukusiems diplomato tarnybos sutartį šio įstatymo 92 straipsnio 9 dalyje nurodytu pagrindu ir išvykusiems kartu su sutuoktiniais arba partneriais, perkeltais, paskirtais arba išrinktais dirbti į tarptautinę ir Europos Sąjungos instituciją ar užsienio valstybės instituciją. Šie asmenys teisę atkurti diplomato statusą turi per 6 mėnesius nuo darbo tarptautinėje ir Europos Sąjungos institucijoje ar užsienio valstybės institucijoje, Respublikos Prezidento kanceliarijoje, Seimo kanceliarijoje ar Vyriausybės kanceliarijoje pabaigos arba per 6 mėnesius po sutuoktinio arba partnerio darbo tarptautinėje ir Europos Sąjungos institucijoje ar užsienio valstybės institucijoje pabaigos, arba per 6 mėnesius nuo prašymo atkurti diplomato statusą pateikimo dienos, jeigu toks prašymas pateikiamas nepasibaigus sutuoktinio arba partnerio darbo tarptautinėje ir Europos Sąjungos institucijoje ar užsienio valstybės institucijoje laikotarpiui.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1119](../../pakeitimai/2022/XIV-1119.md), 2022-05-24, paskelbta TAR 2022-06-10, i. k. 2022-12611
+[Nr. XV-248](../../pakeitimai/2024/XIV-2733.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11016
 
 5. Per šio straipsnio 3 dalyje nustatytą 5 metų terminą diplomato statusas atkuriamas užsienio reikalų ministro nustatyta tvarka šio įstatymo 92 straipsnio 13 dalyje nurodytiems buvusiems diplomatams, išskyrus atvejus, kai valstybės politiko įgaliojimai nutrūko Konstitucijos 74 straipsnyje nustatyta tvarka, o politinio (asmeninio) pasitikėjimo valstybės tarnautojo įgaliojimai nutrūko dėl jam paskirtos tarnybinės nuobaudos – atleidimo iš pareigų, prarastos Lietuvos Respublikos pilietybės ar įsiteisėjusio teismo nuosprendžio, kuriuo jam paskirta bausmė už sunkų ar labai sunkų nusikaltimą, nusikalstamą veiką valstybės tarnybai ir viešiesiems interesams ar korupcinio pobūdžio nusikalstamą veiką arba bausmė, dėl kurios jis negali eiti pareigų.
 Straipsnio dalies pakeitimai:
@@ -973,7 +1022,10 @@ Straipsnio pakeitimai:
 [Nr. XIV-1119](../../pakeitimai/2022/XIV-1119.md), 2022-05-24, paskelbta TAR 2022-06-10, i. k. 2022-12611
 
 X SKYRIUS
-DIPLOMATINIS PASAS
+DIPLOMATINIS PASAS, DIPLOMATINIS PAŠTAS IR DIPLOMATINIAI KROVINIAI
+
+Pakeistas skyriaus pavadinimas:
+[Nr. XV-248](../../pakeitimai/2024/XIV-2733.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11016
 
 64 straipsnis. Diplomatinio paso paskirtis
 
@@ -1038,9 +1090,10 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XIV-1119](../../pakeitimai/2022/XIV-1119.md), 2022-05-24, paskelbta TAR 2022-06-10, i. k. 2022-12611
 
-2. Diplomatiniai pasai išduodami Respublikos Prezidento sutuoktiniui arba partneriui ir vaikams, Seimo Pirmininko sutuoktiniui arba partneriui, Ministro Pirmininko sutuoktiniui arba partneriui, užsienio reikalų ministro sutuoktiniui arba partneriui, Lietuvos Respublikos piliečių, išrinktų Europos Parlamento nariais, sutuoktiniams arba partneriams. Diplomatiniai pasai taip pat išduodami Seimo nario sutuoktiniui arba partneriui ir specialiosios misijos vadovo sutuoktiniui arba partneriui, jeigu šių asmenų vykimą kartu su Seimo nariu ar specialiosios misijos vadovu į užsienį lemia tarnybinės užduoties ar misijos specifika.
+2. Diplomatiniai pasai išduodami Respublikos Prezidento, Seimo Pirmininko, Ministro Pirmininko, užsienio reikalų ministro, Lietuvos Respublikos piliečių, išrinktų Europos Parlamento nariais, šeimos nariams, kaip jie apibrėžiami šio įstatymo 18 straipsnio 1 dalyje. Diplomatiniai pasai taip pat išduodami Seimo nario sutuoktiniui arba partneriui ir specialiosios misijos vadovo sutuoktiniui arba partneriui, jeigu šių asmenų vykimą kartu su Seimo nariu ar specialiosios misijos vadovu į užsienį lemia tarnybinės užduoties ar misijos specifika.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1119](../../pakeitimai/2022/XIV-1119.md), 2022-05-24, paskelbta TAR 2022-06-10, i. k. 2022-12611
+[Nr. XV-248](../../pakeitimai/2024/XIV-2733.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11016
 
 3. Diplomatiniai pasai diplomatinėse atstovybėse, konsulinėse įstaigose ar specialiosiose misijose dirbančių ar laikinai perkeltų į pareigas tarptautinėse ir Europos Sąjungos institucijose ar užsienio valstybių institucijose diplomatų, specialiųjų atašė ar jų pavaduotojų, karinių atstovų ar jų pavaduotojų, specialiųjų patarėjų ar jų pavaduotojų, asmenų, kuriems diplomatinis pasas išduotas šio straipsnio 1 dalies 19 punkto pagrindu, prašymu išduodami kartu su jais gyvenantiems jų šeimos nariams, nurodytiems šio įstatymo 18 straipsnyje. Diplomatų, specialiųjų atašė ir jų pavaduotojų, karinių atstovų ir jų pavaduotojų, specialiųjų patarėjų ir jų pavaduotojų, asmenų, kuriems diplomatinis pasas išduotas šio straipsnio 1 dalies 19 punkto pagrindu, prašymu jų šeimos nariams, nevykstantiems į užsienio valstybę gyventi kartu su jais, gali būti išduodami diplomatiniai pasai kelionėms pas diplomatą, specialųjį atašė ar jo pavaduotoją, karinį atstovą ar jo pavaduotoją, specialųjį patarėją ar jo pavaduotoją, asmenį, kuriam diplomatinis pasas išduotas šio straipsnio 1 dalies 19 punkto pagrindu.
 Straipsnio dalies pakeitimai:
@@ -1088,6 +1141,25 @@ Straipsnio dalies pakeitimai:
 2. Asmenims, nurodytiems šio įstatymo 65 straipsnio 4 dalyje, diplomatiniai pasai paliekami.
 
 3. Jeigu šio straipsnio 1 dalyje nurodyti asmenys per nustatytą terminą diplomatinių pasų negrąžina, šie pasai užsienio reikalų ministro įsakymu skelbiami negaliojančiais. Diplomatinio paso paskelbimas negaliojančiu nepanaikina pareigos jį grąžinti.
+
+671 straipsnis. Diplomatinio pašto ir diplomatinių krovinių įforminimas ir gabenimas
+
+1. Diplomatinis paštas ir diplomatiniai kroviniai įforminami ir gabenami užsienio reikalų ministro nustatyta tvarka. Diplomatinio pašto ir diplomatinio krovinio sertifikatų formas tvirtina užsienio reikalų ministras.
+
+2. Diplomatinį paštą gali gabenti:
+
+1) diplomatiniai kurjeriai;
+
+2) užsienio reikalų ministro nustatyta tvarka paskirti laikinieji diplomatiniai kurjeriai vienkartinėms užduotims atlikti (ad hoc diplomatiniai kurjeriai);
+
+3) užsienio reikalų ministro nustatyta tvarka įgalioti Lietuvos Respublikoje ar kitoje Europos Sąjungos valstybėje narėje įregistruotų civilinių orlaivių vadai, kai Užsienio reikalų ministerija yra sudariusi diplomatinio pašto gabenimo sutartį.
+
+3. Diplomatinius krovinius gali gabenti šio straipsnio 2 dalies 1 ir 2 punktuose nurodyti asmenys, taip pat užsienio reikalų ministro nustatyta tvarka – kiti asmenys ir vežėjai.
+
+4. Diplomatinio pašto siuntų, kuriose yra įslaptintos informacijos, gabenimui taikomi Valstybės ir tarnybos paslapčių įstatymo reikalavimai.
+
+Papildyta straipsniu:
+[Nr. XV-248](../../pakeitimai/2024/XIV-2733.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11016
 
 XI SKYRIUS
 DIPLOMATO SKATINIMAS IR ATSAKOMYBĖ
@@ -1448,7 +1520,9 @@ Straipsnio dalies pakeitimai:
 
 2. Pensijų, motinystės ir nedarbo socialinio draudimo įmokos už diplomatų sutuoktinius arba partnerius tuo laikotarpiu, kurį diplomato sutuoktinis arba partneris praleido užsienyje dėl to, kad jis ten gyveno kartu su diplomatu, dirbančiu diplomatinėje atstovybėje, konsulinėje įstaigoje ar specialiojoje misijoje, mokamos iš Lietuvos Respublikos valstybės biudžeto. Įmokų dydis skaičiuojamas nuo diplomato darbo užmokesčio arba, jeigu diplomato darbo užmokestis sudaro mažiau negu Vyriausybės patvirtinta minimalioji mėnesinė alga (toliau – minimalioji mėnesinė alga), – nuo minimaliosios mėnesinės algos. Šis reikalavimas netaikomas diplomato sutuoktiniui arba partneriui, sukakusiam senatvės pensijos amžių ar turinčiam Valstybinio socialinio draudimo įstatyme nurodytų draudžiamųjų pajamų.
 
-3. Už diplomato šeimos narius, nurodytus šio įstatymo 18 straipsnyje, Užsienio reikalų ministerija iš jai skirtų valstybės biudžeto asignavimų moka privalomojo sveikatos draudimo įmokas, jeigu jos turi būti mokamos vadovaujantis Sveikatos draudimo įstatymo 17 straipsnio 11 dalimi.
+3. Už diplomato šeimos narius, nurodytus šio įstatymo 18 straipsnyje, Užsienio reikalų ministerija iš jai skirtų valstybės biudžeto asignavimų moka privalomojo sveikatos draudimo įmokas, jeigu diplomato šeimos nariai turi mokėti privalomojo sveikatos draudimo įmokas už save pagal Sveikatos draudimo įstatymo 17 straipsnio 6 ar 11 dalį.
+Straipsnio dalies pakeitimai:
+[Nr. XV-248](../../pakeitimai/2024/XIV-2733.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11016
 
 Straipsnio pakeitimai:
 [Nr. XIV-1119](../../pakeitimai/2022/XIV-1119.md), 2022-05-24, paskelbta TAR 2022-06-10, i. k. 2022-12611
@@ -1670,11 +1744,14 @@ Straipsnio dalies pakeitimai:
 
 7. Diplomato tarnybos sutarties ir terminuotos diplomato tarnybos sutarties negalima nutraukti diplomato laikinojo nedarbingumo, komandiruotės, stažuotės ar atostogų metu, išskyrus atvejus, kai sutartis nutraukiama dėl šio straipsnio 1 dalyje nurodytų priežasčių. Jeigu sutartis nutraukta pažeidžiant šią nuostatą, jos nutraukimo diena laikoma kita po laikinojo nedarbingumo, komandiruotės, stažuotės, atostogų pasibaigimo darbo diena.
 
-8. Viena diplomato tarnybos sutarties ar terminuotos diplomato tarnybos sutarties šalis (išskyrus diplomatinį atstovą) gali raštu pasiūlyti kitai šaliai nutraukti sutartį šalių susitarimu. Kita šalis, jeigu sutinka su pasiūlymu, per 5 darbo dienas nuo pasiūlymo gavimo dienos turi apie tai pranešti šaliai, pateikusiai siūlymą nutraukti sutartį. Jeigu antroji šalis per šioje dalyje nustatytą laiką nepraneša sutinkanti nutraukti sutartį, laikoma, kad pasiūlymas nutraukti sutartį šalių susitarimu yra atmestas. Šalims susitarus dėl sutarties nutraukimo šalių susitarimu, sudaromas rašytinis susitarimas ir jame nurodoma sutarties nutraukimo data, susitariama dėl nepanaudotų atostogų suteikimo ir gali būti susitariama dėl kitų sąlygų.
+8. Viena diplomato tarnybos sutarties ar terminuotos diplomato tarnybos sutarties šalis (išskyrus diplomatinį atstovą) gali raštu pasiūlyti kitai šaliai nutraukti sutartį šalių susitarimu. Kita šalis, jeigu sutinka su pasiūlymu, per 10 darbo dienų nuo pasiūlymo gavimo dienos turi apie tai pranešti šaliai, pateikusiai siūlymą nutraukti sutartį. Jeigu antroji šalis per šioje dalyje nustatytą laiką nepraneša sutinkanti nutraukti sutartį, laikoma, kad pasiūlymas nutraukti sutartį šalių susitarimu yra atmestas. Šalims susitarus dėl sutarties nutraukimo šalių susitarimu, sudaromas rašytinis susitarimas ir jame nurodoma sutarties nutraukimo data, susitariama dėl nepanaudotų atostogų suteikimo ir gali būti susitariama dėl kitų sąlygų.
+Straipsnio dalies pakeitimai:
+[Nr. XV-248](../../pakeitimai/2024/XIV-2733.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11016
 
-9. Diplomatas (išskyrus diplomatinį atstovą ir diplomatą, su kuriuo sudaryta terminuota diplomato tarnybos sutartis parengiamajam laikotarpiui) turi teisę nutraukti diplomato tarnybos sutartį ar terminuotą diplomato tarnybos sutartį, pateikęs prašymą Užsienio reikalų ministerijai ne vėliau kaip prieš 20 darbo dienų. Diplomatas, su kuriuo sudaryta terminuota diplomato tarnybos sutartis parengiamajam laikotarpiui, turi teisę nutraukti terminuotą diplomato tarnybos sutartį, pateikęs prašymą ne vėliau kaip prieš 5 darbo dienas. Pasibaigus 20 darbo dienų ar 5 darbo dienų terminui, diplomatas turi teisę nutraukti darbą, o Užsienio reikalų ministerija privalo įforminti sutarties nutraukimą. Jeigu sutartį prašoma nutraukti dėl diplomato ligos ar negalios, trukdančios tinkamai atlikti funkcijas, sutartis turi būti nutraukta nuo diplomato prašyme nurodytos datos.
+9. Diplomatas (išskyrus diplomatinį atstovą ir diplomatą, su kuriuo sudaryta terminuota diplomato tarnybos sutartis parengiamajam laikotarpiui) turi teisę nutraukti diplomato tarnybos sutartį ar terminuotą diplomato tarnybos sutartį, pateikęs prašymą Užsienio reikalų ministerijai ne vėliau kaip prieš 20 darbo dienų, išskyrus atvejus, kai jį į pareigas priimantis asmuo sutinka sutrumpinti šį terminą. Diplomatas, su kuriuo sudaryta terminuota diplomato tarnybos sutartis parengiamajam laikotarpiui, turi teisę nutraukti terminuotą diplomato tarnybos sutartį, pateikęs prašymą ne vėliau kaip prieš 5 darbo dienas. Pasibaigus 20 darbo dienų ar 5 darbo dienų terminui, diplomatas turi teisę nutraukti darbą, o Užsienio reikalų ministerija privalo įforminti sutarties nutraukimą. Jeigu sutartį prašoma nutraukti dėl diplomato ligos ar negalios, trukdančios tinkamai atlikti funkcijas, sutartis turi būti nutraukta nuo diplomato prašyme nurodytos datos.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2303](../../pakeitimai/2023/XIV-2303.md), 2023-12-05, paskelbta TAR 2023-12-14, i. k. 2023-24169
+[Nr. XV-248](../../pakeitimai/2024/XIV-2733.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11016
 
 10. Diplomatas turi teisę atsiimti šio straipsnio 9 dalyje nurodytą prašymą nutraukti sutartį ne vėliau kaip per 3 kalendorines dienas nuo jo padavimo dienos. Po to jis gali atsiimti prašymą tik užsienio reikalų ministrui sutikus.
 
@@ -1726,7 +1803,9 @@ Straipsnio pakeitimai:
 
 4. Diplomatui, su kuriuo sudaryta terminuota diplomato tarnybos sutartis nutraukiama šio įstatymo 92 straipsnio 2 dalies 9 punkte nurodytu pagrindu, išmokama 2 mėnesių jo vidutinio darbo užmokesčio dydžio išeitinė išmoka, o diplomatui, kuriam atšaukimo iš pareigų dieną iki terminuotos diplomato tarnybos sutarties pasibaigimo buvo likę mažiau kaip vienas mėnuo, išmokama vieno mėnesio jo vidutinio darbo užmokesčio dydžio išeitinė išmoka. Šios išeitinės išmokos išmokamos šio straipsnio 3 dalyje nustatyta tvarka ir sąlygomis.
 
-5. Kai diplomato tarnybos sutartis ar terminuota diplomato tarnybos sutartis nutraukiama šio įstatymo 92 straipsnio 2 dalies 2 punkte arba 92 straipsnio 8 dalyje nurodytu pagrindu, diplomatui išmokama kompensacija, ne didesnė negu šio straipsnio 2 dalyje nurodyta išeitinė išmoka.
+5. Kai diplomato tarnybos sutartis ar terminuota diplomato tarnybos sutartis nutraukiama šio įstatymo 92 straipsnio 2 dalies 2 punkte nurodytu pagrindu, diplomatui išmokama kompensacija, ne didesnė negu šio straipsnio 2 dalyje nurodyta išeitinė išmoka. Kai diplomato tarnybos sutartis ar terminuota diplomato tarnybos sutartis nutraukiama šio įstatymo 92 straipsnio 8 dalyje nurodytu pagrindu, diplomatui gali būti išmokama kompensacija, ne didesnė negu šio straipsnio 2 dalyje nurodyta išeitinė išmoka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-248](../../pakeitimai/2024/XIV-2733.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11016
 
 6. Užsienio reikalų ministerija su diplomatu, su kuriuo nutraukiama diplomato tarnybos sutartis ar terminuota diplomato tarnybos sutartis, privalo visiškai atsiskaityti ne vėliau kaip jos nutraukimo dieną, išskyrus šio straipsnio 1 dalyje nurodytą išeitinę išmoką, kai atliekamas tarnybinio nusižengimo tyrimas, šio straipsnio 2 dalyje nurodytą išeitinę išmoką. Jeigu uždelsiama atsiskaityti dėl Užsienio reikalų ministerijos kaltės, diplomatui sumokamas vidutinis darbo užmokestis už uždelstą laikotarpį.
 
@@ -1803,12 +1882,12 @@ LIETUVOS RESPUBLIKOS DIPLOMATŲ PAREIGYBIŲ GRUPĖS IR MINIMALŪS PAREIGINIŲ AL
  1,74
 
  3.
- ambasadorius ypatingiems pavedimams (struktūrinio padalinio sudėtyje), departamento direktoriaus pavaduotojas, departamento patarėjas, grupės patarėjas
+ ambasadorius ypatingiems pavedimams (struktūrinio padalinio sudėtyje), departamento direktoriaus pavaduotojas, vyriausiasis patarėjas
  ambasadorius ypatingiems pavedimams, laikinasis reikalų patikėtinis, generalinis konsulas, įgaliotasis ministras
  1,44
 
  4.
- skyriaus vedėjas
+ skyriaus vedėjas  vyresnysis patarėjas
  konsulas – konsulinės įstaigos vadovas, ministras patarėjas
  1,32
 
@@ -1841,6 +1920,7 @@ _____________________
 Priedo pakeitimai:
 [Nr. XIV-1119](../../pakeitimai/2022/XIV-1119.md), 2022-05-24, paskelbta TAR 2022-06-10, i. k. 2022-12611
 [Nr. XIV-2303](../../pakeitimai/2023/XIV-2303.md), 2023-12-05, paskelbta TAR 2023-12-14, i. k. 2023-24169
+[Nr. XV-248](../../pakeitimai/2024/XIV-2733.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11016
 
 Lietuvos Respublikos
 diplomatinės tarnybos įstatymo
@@ -2034,3 +2114,13 @@ Lietuvos Respublikos diplomatinės tarnybos įstatymo Nr. VIII-1012 pakeitimo į
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2303](../../pakeitimai/2023/XIV-2303.md), 2023-12-05, paskelbta TAR 2023-12-14, i. k. 2023-24169
 Lietuvos Respublikos diplomatinės tarnybos įstatymo Nr. VIII-1012 pakeitimo įstatymas
+
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2733](../../pakeitimai/2024/XIV-2733.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11570
+Lietuvos Respublikos diplomatinės tarnybos įstatymo Nr. VIII-1012 89 straipsnio pakeitimo įstatymas
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-248](../../pakeitimai/2024/XIV-2733.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11016
+Lietuvos Respublikos diplomatinės tarnybos įstatymo Nr. VIII-1012 3, 17, 37, 41, 42, 43, 47, 49, 55, 61, 62, 65, 87, 92, 95 straipsnių, X skyriaus pavadinimo, priedo pakeitimo ir Įstatymo papildymo 67-1 straipsniu įstatymas
