@@ -129,7 +129,9 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1391](../../pakeitimai/2018/XIII-823--2019-01-01.md), 2018-06-29, paskelbta TAR 2018-07-16, i. k. 2018-12061
 
-4. Krašto apsaugos sistemos profesinės karo tarnybos kariai, taip pat kariai savanoriai, kiti aktyviojo rezervo kariai, parengtojo rezervo kariai, pašaukti į pratybas, mokymus ar vykdyti tarnybos užduočių, draudžiami pensijų, ligos, motinystės, nedarbo, nelaimingų atsitikimų darbe ir profesinių ligų socialiniu draudimu.
+4. Krašto apsaugos sistemos profesinės karo tarnybos kariai, taip pat kariai savanoriai, kiti savanoriškos nenuolatinės karo tarnybos kariai, aktyviojo kariuomenės personalo rezervo kariai, rezervo kariai, pašaukti į pratybas, mokymus ar vykdyti tarnybos užduočių, draudžiami pensijų, ligos, motinystės, nedarbo, nelaimingų atsitikimų darbe ir profesinių ligų socialiniu draudimu.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2742](../../pakeitimai/2024/XIV-2742.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11580
 
 5. Kriminalinės žvalgybos slaptieji dalyviai, kuriems pagal su jais sudarytas rašytines slapto bendradarbiavimo sutartis mokamas atlygis, šiose sutartyse nustatytu slapto bendradarbiavimo laikotarpiu draudžiami pensijų socialiniu draudimu.
 
@@ -2154,3 +2156,8 @@ Lietuvos Respublikos valstybinio socialinio draudimo įstatymo Nr. I-1336 6 stra
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2778](../../pakeitimai/2024/XIV-2778.md), 2024-06-20, paskelbta TAR 2024-06-26, i. k. 2024-11585
 Lietuvos Respublikos valstybinio socialinio draudimo įstatymo Nr. I-1336 12 ir 23 straipsnių pakeitimo įstatymas
+
+54.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2742](../../pakeitimai/2024/XIV-2742.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11580
+Lietuvos Respublikos valstybinio socialinio draudimo įstatymo Nr. I-1336 4 straipsnio pakeitimo įstatymas
