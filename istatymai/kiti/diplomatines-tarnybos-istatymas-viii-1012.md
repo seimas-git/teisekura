@@ -1558,7 +1558,9 @@ Straipsnio dalies pakeitimai:
 
 2) kai diplomatai pagal kvietimą ar šaukimą yra išvykę į teismą arba į teisėsaugos ar kontrolės (priežiūros) funkcijas atliekančias institucijas;
 
-3) kai diplomatai išvykę karo prievolę administruojančios krašto apsaugos sistemos institucijos nurodymu;
+3) kai diplomatai išvykę karo prievolę administruojančios krašto apsaugos sistemos institucijos ar alternatyviąją krašto apsaugos tarnybą administruojančios institucijos nurodymu;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2733](../../pakeitimai/2024/XIV-2733.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11570
 
 4) kai diplomatas atlieka privalomąją karo tarnybą, savanorišką nenuolatinę karo tarnybą arba alternatyviąją krašto apsaugos tarnybą, jam garantuojamos tik einamos pareigos;
 
