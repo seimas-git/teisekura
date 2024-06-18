@@ -76,7 +76,9 @@ Papildyta straipsnio dalimi:
 
 12. Kultūros paminklai – nacionalinės reikšmės kultūros paveldo objektai.
 
-13. Kultūros paveldas – karta iš kartos paveldimos, perimamos, sukurtos ir perduodamos kultūros vertybės, svarbios etniniu, istoriniu, estetiniu ar moksliniu požiūriu.
+13. Neteko galios nuo 2025-01-01
+Straipsnio dalies naikinimas:
+[Nr. XIV-2764](../../pakeitimai/2024/XIV-2764.md), 2024-06-18, paskelbta TAR 2024-06-21, i. k. 2024-11411
 
 14. Kultūros paveldo objektai – pavieniai, kompleksiniai ar į kompleksą įeinantys objektai, registruoti kaip nekilnojamosios kultūros vertybės, t. y. žemės sklypuose, sklypų dalyse, vandens, miško plotuose ar jų dalyse esantys statiniai ar kiti nekilnojamieji daiktai, kurie turi vertingųjų savybių ir kartu su jiems priskirta teritorija yra atskiri daiktinės teisės objektai ar gali jais būti.
 
@@ -140,9 +142,11 @@ Straipsnio dalies pakeitimai:
 
 41. Vertingųjų savybių keitimas – tvarkybos darbai, veikiantys vertingąsias savybes (avarijos grėsmės pašalinimas, konservavimas, pritaikymas, restauravimas, atkūrimas), taip parenkami ir atliekami pagal šio įstatymo nustatytus reikalavimus, kad būtų maksimaliai išsaugotas autentiškumas ir kultūros paveldo objektas ar vietovė būtų tinkami naudoti.
 
-42. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos saugomų teritorijų įstatyme, Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatyme, Lietuvos Respublikos statybos įstatyme, Lietuvos Respublikos teritorijų planavimo įstatyme, Lietuvos Respublikos želdynų įstatyme, Lietuvos Respublikos žemės įstatyme.
+42. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžiamos Lietuvos Respublikos kultūros politikos pagrindų įstatyme, Lietuvos Respublikos saugomų teritorijų įstatyme, Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatyme, Lietuvos Respublikos statybos įstatyme, Lietuvos Respublikos teritorijų planavimo įstatyme, Lietuvos Respublikos želdynų įstatyme, Lietuvos Respublikos žemės įstatyme.
 Papildyta straipsnio dalimi:
 [Nr. XIII-2182](../../pakeitimai/2019/XIII-2182.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09964
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2764](../../pakeitimai/2024/XIV-2764.md), 2024-06-18, paskelbta TAR 2024-06-21, i. k. 2024-11411
 
 Straipsnio pakeitimai:
 [Nr. X-1531](../../pakeitimai/2008/X-1531.md), 2008-05-08, Žin., 2008, Nr. 59-2203 (2008-05-24)
@@ -1526,3 +1530,8 @@ Lietuvos Respublikos nekilnojamojo kultūros paveldo apsaugos įstatymo Nr. I-73
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1368](../../pakeitimai/2022/XIV-1368.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15669
 Lietuvos Respublikos nekilnojamojo kultūros paveldo apsaugos įstatymo Nr. I-733 25, 30 straipsnių pakeitimo ir Įstatymo papildymo 30-1, 30-2, 30-3, 30-4, 30-5 straipsniais įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2764](../../pakeitimai/2024/XIV-2764.md), 2024-06-18, paskelbta TAR 2024-06-21, i. k. 2024-11411
+Lietuvos Respublikos nekilnojamojo kultūros paveldo apsaugos įstatymo Nr. I-733 2 straipsnio pakeitimo įstatymas
