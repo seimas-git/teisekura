@@ -552,7 +552,9 @@ Papildyta straipsnio dalimi:
 
 22 straipsnis. Įsipareigojimų pagal kredito sutartį vykdymo atidėjimas
 
-1. Kredito davėjas privalo kredito gavėjo prašymu, pateiktu raštu popieriuje ar kitoje patvariojoje laikmenoje, kredito sutarties galiojimo laikotarpiu kredito gavėjui atidėti kredito įmokų, išskyrus palūkanas, mokėjimą kredito gavėjo prašyme nurodytam, bet ne ilgesniam negu 3 mėnesių, laikotarpiui, kai kredito gavėjas nebetenkina pagal šio įstatymo 12 straipsnio 11 dalį priimtame priežiūros institucijos teisės akte nustatytų kreditingumo vertinimo ir atsakingojo skolinimo reikalavimų, susijusių su kredito gavėjo finansinių įsipareigojimų pagal kredito ir kitas sutartis vidutinio įmokos dydžio ir pajamų santykiu, ir yra bent viena iš šių aplinkybių:
+1. Kredito davėjas privalo kredito gavėjo prašymu, pateiktu raštu popieriuje ar kitoje patvariojoje laikmenoje, kredito sutarties galiojimo laikotarpiu kredito gavėjui atidėti kredito įmokų, išskyrus palūkanas, mokėjimą kredito gavėjo prašyme nurodytam, bet ne ilgesniam negu 3 mėnesių laikotarpiui, kai kredito gavėjas nebetenkina pagal šio įstatymo 12 straipsnio 11 dalį priimtame priežiūros institucijos teisės akte nustatytų kreditingumo vertinimo ir atsakingojo skolinimo reikalavimų, susijusių su kredito gavėjo skolinių įsipareigojimų pagal kredito ir kitas sutartis vidutinio įmokos dydžio ir pajamų santykiu, ir yra bent viena iš šių aplinkybių:
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2719](../../pakeitimai/2024/XIV-2719.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11242
 
 1) nutrūksta kredito gavėjo santuoka;
 
@@ -1361,3 +1363,8 @@ Lietuvos Respublikos su nekilnojamuoju turtu susijusio kredito įstatymo Nr. XII
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2580](../../pakeitimai/2024/XIV-2580.md), 2024-04-25, paskelbta TAR 2024-05-02, i. k. 2024-08221
 Lietuvos Respublikos su nekilnojamuoju turtu susijusio kredito įstatymo Nr. XII-2769 3, 6, 14, 16 ir 22 straipsnių pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2719](../../pakeitimai/2024/XIV-2719.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11242
+Lietuvos Respublikos su nekilnojamuoju turtu susijusio kredito įstatymo Nr. XII-2769 3, 7, 16, 17, 18, 20 ir 22 straipsnių pakeitimo įstatymas
