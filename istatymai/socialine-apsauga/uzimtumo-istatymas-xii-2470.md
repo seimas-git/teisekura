@@ -970,7 +970,13 @@ Straipsnio punkto pakeitimai:
 Papildyta straipsnio punktu:
 [Nr. XIV-2785](../../pakeitimai/2024/XIV-2785.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11779
 
-6) darbdavio įsipareigojimą įdarbinti trečiosios šalies pilietį pagal profesiją, kuri yra įtraukta į Aukštą pridėtinę vertę kuriančių profesijų, kurių darbuotojų trūksta Lietuvos Respublikoje, sąrašą, patvirtintą ekonomikos ir inovacijų ministro pagal šio įstatymo 481 straipsnio 7 dalį, pagal darbo sutartį ne trumpesniam negu 6 mėnesių laikotarpiui, nustatyti visą darbo laiko normą ir mokėti mėnesinį darbo užmokestį, ne mažesnį negu vieno paskutinio paskelbto kalendorinių metų vidutinio mėnesinio BDU dydžio, kai yra išnaudota kvota, nustatyta pagal įstatymo „Dėl užsieniečių teisinės padėties“ 571 straipsnį.
+6) darbdavio įsipareigojimą įdarbinti trečiosios šalies pilietį pagal profesiją, kuri yra įtraukta į Aukštą pridėtinę vertę kuriančių profesijų, kurių darbuotojų trūksta Lietuvos Respublikoje, sąrašą, patvirtintą ekonomikos ir inovacijų ministro pagal šio įstatymo 481 straipsnio 7 dalį, pagal darbo sutartį ne trumpesniam negu 6 mėnesių laikotarpiui, nustatyti visą darbo laiko normą ir mokėti mėnesinį darbo užmokestį, ne mažesnį negu vieno paskutinio paskelbto kalendorinių metų vidutinio mėnesinio BDU dydžio, kai yra išnaudota kvota, nustatyta pagal įstatymo „Dėl užsieniečių teisinės padėties“ 571 straipsnį, arba
+Papildyta straipsnio punktu:
+[Nr. XIV-2785](../../pakeitimai/2024/XIV-2785.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11779
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2785](../../pakeitimai/2024/XIV-2785.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11779
+
+7) šios dalies 3 ar 4 punkte nurodytus dokumentus, jeigu buvo nustatyta papildoma kvota pagal įstatymo „Dėl užsieniečių teisinės padėties“ 571 straipsnio 31 dalį, taikoma siūlymo nustatyti papildomą kvotą teikimo metu kolektyvinę sutartį pasirašiusių darbdavių organizacijos nariams.
 Papildyta straipsnio punktu:
 [Nr. XIV-2785](../../pakeitimai/2024/XIV-2785.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11779
 
