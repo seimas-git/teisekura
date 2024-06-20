@@ -422,9 +422,10 @@ Papildyta straipsnio dalimi:
 Papildyta straipsnio dalimi:
 [Nr. XIV-2427](../../pakeitimai/2015/XI-392--2015-03-01.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25931
 
-4. Užsieniečiai, išskyrus prašymą suteikti prieglobstį pasienio kontrolės punktuose, tranzito zonose ar netrukus po neteisėto Lietuvos Respublikos valstybės sienos kirtimo pateikusius prieglobsčio prašytojus, dėl kurių nepriimtas sprendimas įleisti juos į Lietuvos Respubliką, turi teisę pasilikti Lietuvos Respublikoje šio Įstatymo 138 straipsnyje nustatyto skundo padavimo termino laikotarpiu, o šiuo laikotarpiu pateikus prašymą dėl reikalavimo užtikrinimo priemonių, – iki atitinkamo administracinio teismo nutarties dėl reikalavimo užtikrinimo priemonių priėmimo arba kai apskųsto sprendimo vykdymas sustabdomas pagal šio Įstatymo 139 straipsnio 1 dalį. Prašymą suteikti prieglobstį pasienio kontrolės punktuose, tranzito zonose ar netrukus po neteisėto Lietuvos Respublikos valstybės sienos kirtimo pateikę prieglobsčio prašytojai, dėl kurių nepriimtas sprendimas įleisti juos į Lietuvos Respubliką, turi teisę pasilikti šio straipsnio 6 dalyje nurodytose laikino apgyvendinimo vietose šio Įstatymo 138 straipsnyje nustatyto skundo padavimo termino laikotarpiu, o šiuo laikotarpiu pateikus prašymą dėl reikalavimo užtikrinimo priemonių, – iki atitinkamo administracinio teismo nutarties dėl reikalavimo užtikrinimo priemonių priėmimo arba kai apskųsto sprendimo vykdymas sustabdomas pagal šio Įstatymo 139 straipsnio 1 dalies 2 punktą. Šioje dalyje nurodytos teisės nesuteikiamos, jeigu užsienietis pateikia paskesnį prašymą suteikti prieglobstį, kuriame nėra naujų esminių motyvų, tik siekdamas atidėti ar sutrukdyti įvykdyti sprendimą išsiųsti užsienietį iš Lietuvos Respublikos, kuriuo remiantis jis būtų artimiausiu metu išsiųstas, arba jeigu užsienietis pateikia naują paskesnį prašymą suteikti prieglobstį, kai dėl ankstesnio paskesnio prašymo suteikti prieglobstį yra priimtas galutinis sprendimas, ir nėra šio Įstatymo 130 straipsnio 1 ir 2 dalyse nurodytų priežasčių, dėl kurių negalima jo išsiųsti iš Lietuvos Respublikos.
+4. Užsieniečiai, išskyrus prašymą suteikti prieglobstį pasienio kontrolės punktuose, tranzito zonose ar netrukus po neteisėto Lietuvos Respublikos valstybės sienos kirtimo pateikusius prieglobsčio prašytojus, dėl kurių nepriimtas sprendimas įleisti juos į Lietuvos Respubliką, turi teisę pasilikti Lietuvos Respublikoje šio Įstatymo 138 straipsnyje nustatyto skundo padavimo termino laikotarpiu, o šiuo laikotarpiu pateikus prašymą dėl reikalavimo užtikrinimo priemonių, – iki Regionų administracinio teismo nutarties dėl reikalavimo užtikrinimo priemonių priėmimo arba kai apskųsto sprendimo vykdymas sustabdomas pagal šio Įstatymo 139 straipsnio 1 dalį. Prašymą suteikti prieglobstį pasienio kontrolės punktuose, tranzito zonose ar netrukus po neteisėto Lietuvos Respublikos valstybės sienos kirtimo pateikę prieglobsčio prašytojai, dėl kurių nepriimtas sprendimas įleisti juos į Lietuvos Respubliką, turi teisę pasilikti šio straipsnio 6 dalyje nurodytose laikino apgyvendinimo vietose šio Įstatymo 138 straipsnyje nustatyto skundo padavimo termino laikotarpiu, o šiuo laikotarpiu pateikus prašymą dėl reikalavimo užtikrinimo priemonių, – iki Regionų administracinio teismo nutarties dėl reikalavimo užtikrinimo priemonių priėmimo arba kai apskųsto sprendimo vykdymas sustabdomas pagal šio Įstatymo 139 straipsnio 1 dalies 2 punktą. Šioje dalyje nurodytos teisės nesuteikiamos, jeigu užsienietis pateikia paskesnį prašymą suteikti prieglobstį, kuriame nėra naujų esminių motyvų, tik siekdamas atidėti ar sutrukdyti įvykdyti sprendimą išsiųsti užsienietį iš Lietuvos Respublikos, kuriuo remiantis jis būtų artimiausiu metu išsiųstas, arba jeigu užsienietis pateikia naują paskesnį prašymą, kai dėl ankstesnio paskesnio prašymo suteikti prieglobstį yra priimtas galutinis sprendimas, ir nėra šio Įstatymo 130 straipsnio 1 ir 2 dalyse nurodytų priežasčių, dėl kurių negalima jo išsiųsti iš Lietuvos Respublikos.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2673](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-05-30, paskelbta TAR 2024-06-07, i. k. 2024-10549
+[Nr. XIV-2784](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11777
 
 5. Šio straipsnio 4 dalies nuostatos netaikomos tuo atveju, kai užsieniečio, išskyrus prieglobsčio prašytoją, buvimas Lietuvos Respublikoje kelia grėsmę valstybės saugumui arba visuomenei. Europos Sąjungos valstybės narės piliečiui, jo šeimos nariui arba kitam asmeniui, kuris pagal Europos Sąjungos teisės aktus naudojasi laisvo asmenų judėjimo teise, šio straipsnio 4 dalies nuostata netaikoma, kai jo buvimas Lietuvos Respublikoje kelia labai rimtą grėsmę valstybės saugumui.
 
@@ -912,11 +913,12 @@ Straipsnio punkto pakeitimai:
 Papildyta straipsnio punktu:
 [Nr. XII-1894](../../pakeitimai/2015/XI-392--2015-03-01.md), 2015-06-25, paskelbta TAR 2015-07-09, i. k. 2015-11180
 
-2. Šio straipsnio 1 dalies 2–5 punktuose nustatytos sąlygos netaikomos užsieniečiui, kuriam leidimas laikinai gyventi išduodamas šio Įstatymo 40 straipsnio 1 dalies 1 ar 2 punkte nustatytu pagrindu, ir šio užsieniečio šeimos nariams. Šio straipsnio 1 dalies 1–5 punktuose nustatytos sąlygos netaikomos užsieniečiui, kuriam leidimas laikinai gyventi išduodamas šio Įstatymo 40 straipsnio 1 dalies 7 (kai užsieniečiui yra nustatyta globa (rūpyba)), 8, 10, 11 ar 12 punkte nustatytu pagrindu.
+2. Šio straipsnio 1 dalies 2–5 punktuose nustatytos sąlygos netaikomos užsieniečiui, kuriam leidimas laikinai gyventi išduodamas šio Įstatymo 40 straipsnio 1 dalies 1 ar 2 punkte nustatytu pagrindu, ir šio užsieniečio šeimos nariams arba užsieniečiui, kuriam išduodamas leidimas nuolat gyventi šio Įstatymo 53 straipsnio 1 dalies 1 ar 2 punkte nustatytu pagrindu. Šio straipsnio 1 dalies 1–5 punktuose nustatytos sąlygos netaikomos užsieniečiui, kuriam leidimas laikinai gyventi išduodamas šio Įstatymo 40 straipsnio 1 dalies 7 (kai užsieniečiui yra nustatyta globa (rūpyba), 8, 10, 11 ar 12 punkte nustatytu pagrindu.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2080](../../pakeitimai/2015/XI-392--2015-03-01.md), 2015-11-26, paskelbta TAR 2015-11-27, i. k. 2015-18919
 [Nr. XIV-816](../../pakeitimai/2015/XI-392--2015-03-01.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27706
 [Nr. XIV-1277](../../pakeitimai/2015/XI-392--2015-03-01.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15427
+[Nr. XIV-2784](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11777
 
 3. Šio straipsnio 1 dalies 2–5 punktuose nustatytos sąlygos netaikomos užsieniečiui, kuriam suteiktas prieglobstis Lietuvos Respublikoje arba laikinoji apsauga, taip pat užsieniečio, kuriam suteiktas prieglobstis Lietuvos Respublikoje, šeimos nariams, kurie kreipėsi dėl leidimo gyventi išdavimo šeimos susijungimo atveju per 6 mėnesius nuo prieglobsčio Lietuvos Respublikoje suteikimo.
 Straipsnio dalies pakeitimai:
@@ -973,7 +975,9 @@ Papildyta straipsnio dalimi:
 
 4. Sprendimą dėl leidimo laikinai gyventi užsieniečiui išdavimo, keitimo ir panaikinimo priima ir leidimą laikinai gyventi užsieniečiui išduoda ir keičia Migracijos departamentas.
 
-5. Vidaus reikalų ministras nustato tvarką, reglamentuojančią prašymų išduoti ar pakeisti leidimą laikinai gyventi pateikimą ir leidimų laikinai gyventi užsieniečiams išdavimą, keitimą, panaikinimą, vertinimą, ar užsienietis atitinka leidimo laikinai gyventi išdavimo ar keitimo sąlygas, ar nėra atsisakymo išduoti ar pakeisti leidimą laikinai gyventi ir leidimo laikinai gyventi panaikinimo pagrindų, taip pat vertinimą, ar santuoka, registruota partnerystė, įvaikinimas ar įmonė yra fiktyvūs.
+5. Vidaus reikalų ministras nustato tvarką, reglamentuojančią prašymų išduoti ar pakeisti leidimą laikinai gyventi pateikimą ir leidimų laikinai gyventi užsieniečiams išdavimą, keitimą, panaikinimą, vertinimą, ar darbdavys atitinka šiame Įstatyme nustatytas sąlygas, vertinimą, ar užsienietis atitinka leidimo laikinai gyventi išdavimo ar keitimo sąlygas, vertinimą, ar nėra atsisakymo išduoti ar pakeisti leidimą laikinai gyventi ir leidimo laikinai gyventi panaikinimo pagrindų, taip pat vertinimą, ar santuoka, registruota partnerystė, įvaikinimas ar įmonė yra fiktyvūs.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2784](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11777
 
 Straipsnio pakeitimai:
 [Nr. XIII-2338](../../pakeitimai/2015/XI-392--2015-03-01.md), 2019-07-16, paskelbta TAR 2019-07-26, i. k. 2019-12401
@@ -1077,13 +1081,19 @@ Straipsnio dalies pakeitimai:
 
 3. Šio Įstatymo 40 straipsnio 2 dalyje nustatytais atvejais prašymas naujai įforminti leidimą laikinai gyventi turi būti išnagrinėtas ir leidimas laikinai gyventi naujai įformintas ne vėliau kaip per 10 darbo dienų nuo nurodyto prašymo pateikimo Migracijos departamentui dienos.
 
+31. Jeigu kyla pagrįstų įtarimų dėl užsieniečio keliamos grėsmės valstybės saugumui, Migracijos departamentas, nagrinėdamas prašymą pakeisti leidimą laikinai ar nuolat gyventi arba naujai įforminti leidimą laikinai gyventi, gali kreiptis į Valstybės saugumo departamentą dėl grėsmės valstybės saugumui įvertinimo. Tokiu atveju prašymo pakeisti leidimą laikinai ar nuolat gyventi arba naujai įforminti leidimą laikinai gyventi nagrinėjimo terminas sustabdomas šio straipsnio 5 dalyje nustatyta tvarka.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2784](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11777
+
 4. Jeigu nepakanka prašymą išduoti ar pakeisti leidimą gyventi pagrindžiančių duomenų ir (ar) dokumentų, taip pat jeigu kyla abejonių dėl darbdavio pateiktos informacijos apie užsieniečio turimą kvalifikaciją ir jos atitiktį darbo vietai arba darbo patirtį, Migracijos departamentas ne vėliau kaip per vieną mėnesį nuo prašymo išduoti ar pakeisti leidimą gyventi gavimo dienos šio straipsnio 1 dalyje nurodytais atvejais ir ne vėliau kaip per 10 darbo dienų nuo prašymo dėl leidimo nuolat gyventi pakeitimo gavimo dienos – šio straipsnio 2 dalyje nurodytais atvejais raštu apie tai informuoja šį prašymą pateikusį asmenį ir nustato pagrįstą terminą reikiamiems duomenims ir (ar) dokumentams pateikti. Prašymo išduoti ar pakeisti leidimą gyventi nagrinėjimo terminas sustabdomas nuo minėto rašto išsiuntimo dienos ir atnaujinamas nuo sprendimui dėl leidimo gyventi išdavimo ar pakeitimo priimti reikiamų duomenų ir (ar) dokumentų gavimo toje institucijoje dienos.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2338](../../pakeitimai/2015/XI-392--2015-03-01.md), 2019-07-16, paskelbta TAR 2019-07-26, i. k. 2019-12401
 
-5. Jeigu nėra gauti prašymą pateikusio užsieniečio šeimos narių ar kitų asmenų paaiškinimai arba Lietuvos Respublikos valstybės ar savivaldybių institucijos ar įstaigos, užsienio valstybės institucijos atsakymas ir prašoma informacija (paaiškinimai), būtini sprendimui dėl leidimo gyventi priimti, Migracijos departamentas sustabdo prašymo išduoti ar pakeisti leidimą gyventi nagrinėjimo terminą iki prašomos informacijos (paaiškinimų) gavimo dienos, bet ne ilgiau kaip 2 mėnesiams. Apie prašymo išduoti ar pakeisti leidimą gyventi nagrinėjimo termino sustabdymą užsienietis informuojamas raštu ne vėliau kaip per 2 darbo dienas nuo termino sustabdymo dienos.
+5. Jeigu nėra gauti prašymą pateikusio užsieniečio šeimos narių ar kitų asmenų paaiškinimai arba Lietuvos Respublikos valstybės ar savivaldybių institucijos ar įstaigos, užsienio valstybės institucijos atsakymas ir prašoma informacija (paaiškinimai), būtini sprendimui dėl leidimo gyventi ar naujai įforminti leidimą laikinai gyventi priimti, Migracijos departamentas sustabdo prašymo išduoti ar pakeisti leidimą gyventi nagrinėjimo terminą iki prašomos informacijos (paaiškinimų) gavimo dienos, bet ne ilgiau kaip 2 mėnesiams. Apie prašymo išduoti ar pakeisti leidimą gyventi nagrinėjimo termino sustabdymą užsienietis informuojamas raštu ne vėliau kaip per 2 darbo dienas nuo termino sustabdymo dienos.
 Papildyta straipsnio dalimi:
 [Nr. XIV-1277](../../pakeitimai/2015/XI-392--2015-03-01.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15427
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2784](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11777
 
 Straipsnio pakeitimai:
 [Nr. XIII-1864](../../pakeitimai/2015/XI-392--2015-03-01.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00220
@@ -1147,10 +1157,11 @@ Straipsnio punkto pakeitimai:
 
 10) užsienietis ir jo šeimos narys, kuris atvyko gyventi į Lietuvos Respubliką šeimos susijungimo pagrindu, daugiau negyvena palaikydami realius santuokinius ar šeimos santykius.
 
-11) jis turi didesnę negu vieno bazinės socialinės išmokos dydžio mokestinę nepriemoką Lietuvos Respublikos valstybės biudžetui, savivaldybių biudžetams ar fondams, į kuriuos mokamus mokesčius administruoja Valstybinė mokesčių inspekcija, ar Valstybinio socialinio draudimo fondo biudžetui (išskyrus atvejus, kai užsieniečiui mokesčių, delspinigių, baudų mokėjimas išdėstytas dalimis ar atidėtas Lietuvos Respublikos teisės aktų nustatyta tvarka arba dėl šių mokesčių, delspinigių, baudų vyksta mokestinis ginčas), nevykdo įsipareigojimų muitinei arba yra nesumokėjęs Lietuvos Respublikos įstatymų nustatyta tvarka skirtos baudos (baudų), kurios (kurių) dydis (suma) didesnis (didesnė) negu vienas bazinės socialinės išmokos dydis (išskyrus atvejus, kai baudų mokėjimas išdėstytas dalimis ar atidėtas Lietuvos Respublikos teisės aktų nustatyta tvarka arba dėl baudų vyksta ginčas);
+11) jis turi didesnę negu vieno bazinės socialinės išmokos dydžio skolą Lietuvos Respublikos valstybės biudžetui, savivaldybių biudžetams ar fondams, į kuriuos mokamus mokesčius administruoja Valstybinė mokesčių inspekcija, ar valstybės socialinių fondų biudžetams, nevykdo įsipareigojimų muitinei (išskyrus atvejus, kai užsieniečiui mokesčių, delspinigių, baudų mokėjimas išdėstytas dalimis ar atidėtas Lietuvos Respublikos teisės aktų nustatyta tvarka arba dėl šių mokesčių, delspinigių, baudų vyksta mokestinis ginčas) arba nėra pateikęs bent vienos iš privalomų teikti mokesčių deklaracijų;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-382](../../pakeitimai/2015/XI-392--2015-03-01.md), 2017-05-25, paskelbta TAR 2017-06-02, i. k. 2017-09471
 [Nr. XIII-2338](../../pakeitimai/2015/XI-392--2015-03-01.md), 2019-07-16, paskelbta TAR 2019-07-26, i. k. 2019-12401
+[Nr. XIV-2784](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11777
 
 12) yra rimtas pagrindas manyti, kad gali kilti užsieniečio nelegalios migracijos grėsmė.
 
@@ -1175,9 +1186,10 @@ Papunkčio pakeitimai:
 [Nr. XIII-3412](../../pakeitimai/2015/XI-392--2015-03-01.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24582
 [Nr. XIV-1277](../../pakeitimai/2015/XI-392--2015-03-01.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15427
 
-b) turi didesnę negu vieno bazinės socialinės išmokos dydžio mokestinę nepriemoką Lietuvos Respublikos valstybės biudžetui, savivaldybių biudžetams ar fondams, į kuriuos mokamus mokesčius administruoja Valstybinė mokesčių inspekcija, ar Valstybinio socialinio draudimo fondo biudžetui (išskyrus atvejus, kai mokesčių, delspinigių, baudų mokėjimas išdėstytas dalimis ar atidėtas Lietuvos Respublikos teisės aktų nustatyta tvarka arba dėl šių mokesčių, delspinigių, baudų vyksta mokestinis ginčas);
+b) turi didesnę negu vieno bazinės socialinės išmokos dydžio mokestinę nepriemoką Lietuvos Respublikos valstybės biudžetui, savivaldybių biudžetams ar fondams, į kuriuos mokamus mokesčius administruoja Valstybinė mokesčių inspekcija, ar valstybės socialinių fondų biudžetams (išskyrus atvejus, kai mokesčių, delspinigių, baudų mokėjimas išdėstytas dalimis ar atidėtas Lietuvos Respublikos teisės aktų nustatyta tvarka arba dėl šių mokesčių, delspinigių, baudų vyksta mokestinis ginčas);
 Papunkčio pakeitimai:
 [Nr. XIII-2338](../../pakeitimai/2015/XI-392--2015-03-01.md), 2019-07-16, paskelbta TAR 2019-07-26, i. k. 2019-12401
+[Nr. XIV-2784](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11777
 
 c) nevykdo įsipareigojimų muitinei arba yra nesumokėję Lietuvos Respublikos įstatymų nustatyta tvarka skirtos baudos (baudų), kurios (kurių) dydis (suma) didesnis (didesnė) negu vienas bazinės socialinės išmokos dydis (išskyrus atvejus, kai baudų mokėjimas išdėstytas dalimis ar atidėtas Lietuvos Respublikos teisės aktų nustatyta tvarka arba dėl baudų vyksta ginčas);
 Papunkčio pakeitimai:
@@ -1201,15 +1213,19 @@ Straipsnio punkto pakeitimai:
 [Nr. XIII-2338](../../pakeitimai/2015/XI-392--2015-03-01.md), 2019-07-16, paskelbta TAR 2019-07-26, i. k. 2019-12401
 [Nr. XIV-1277](../../pakeitimai/2015/XI-392--2015-03-01.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15427
 
+19) duomenys, kuriuos pateikė fizinis ar juridinis asmuo, kviečiantis užsienietį, neatitinka tikrovės arba buvo pateikti neteisėtai įgyti ar suklastoti dokumentai;
+Papildyta straipsnio punktu:
+[Nr. XIV-2784](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11777
+
 11. Sprendimą dėl atsisakymo išduoti ar pakeisti leidimą laikinai gyventi šio straipsnio 1 dalies 18 punkte nustatytu pagrindu užsieniečiui, kuris yra surinkęs mažiau kaip 40 studijų kreditų per pastaruosius vienerius studijų metus, Migracijos departamentas gali priimti tik po konsultacijų su mokslo ir studijų institucija, kurioje šis užsienietis studijuoja. Mokslo ir studijų institucija per 10 darbo dienų nuo Migracijos departamento paklausimo pateikia informaciją Migracijos departamentui apie pateisinamas priežastis, dėl kurių užsienietis yra surinkęs mažiau kaip 40 studijų kreditų per pastaruosius vienerius studijų metus, ir kitą su užsieniečio studijomis susijusią reikšmingą informaciją.
 Papildyta straipsnio dalimi:
 [Nr. XIII-2338](../../pakeitimai/2015/XI-392--2015-03-01.md), 2019-07-16, paskelbta TAR 2019-07-26, i. k. 2019-12401
 
-2. Užsienietis, kuriam atsisakyta išduoti ar pakeisti leidimą gyventi, gali pateikti prašymą išduoti leidimą gyventi praėjus ne mažiau kaip vieneriems metams nuo sprendimo atsisakyti išduoti ar pakeisti leidimą gyventi priėmimo. Šis apribojimas netaikomas, kai leidimą laikinai gyventi atsisakyta išduoti ar pakeisti šio straipsnio 1 dalies 16 punkte nustatytais pagrindais arba kai dėl leidimo laikinai gyventi išdavimo kitu pagrindu kreipiasi nepilnametis užsienietis, kuriam atsisakyta išduoti leidimą laikinai gyventi, arba užsieniečio, kuriam suteiktas prieglobstis Lietuvos Respublikoje, šeimos narys, kuriam atsisakyta išduoti leidimą laikinai gyventi.
-TAR pastaba: įstatymo Nr. XIV-1277 nuostatos taikomos ir tiems užsieniečiams, kuriems leidimą laikinai gyventi buvo atsisakyta išduoti iki šio įstatymo įsigaliojimo dienos.
+2. Užsienietis, kuriam atsisakyta išduoti ar pakeisti leidimą gyventi, gali pateikti prašymą išduoti leidimą gyventi praėjus ne mažiau kaip vieniems metams nuo sprendimo atsisakyti išduoti ar pakeisti leidimą gyventi priėmimo. Šis apribojimas netaikomas, kai leidimą laikinai gyventi atsisakyta išduoti ar pakeisti šio straipsnio 1 dalies 11, 16 ar 19 punkte nustatytais pagrindais arba kai dėl leidimo laikinai gyventi išdavimo kitu pagrindu kreipiasi nepilnametis užsienietis, kuriam atsisakyta išduoti leidimą laikinai gyventi, arba užsieniečio, kuriam suteiktas prieglobstis Lietuvos Respublikoje, šeimos narys, kuriam atsisakyta išduoti leidimą laikinai gyventi.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-3412](../../pakeitimai/2015/XI-392--2015-03-01.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24582
 [Nr. XIV-1277](../../pakeitimai/2015/XI-392--2015-03-01.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15427
+[Nr. XIV-2784](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11777
 
 3. (neteko galios).
 
@@ -1421,6 +1437,10 @@ Papildyta straipsnio punktu:
 Straipsnio dalies pakeitimai:
 [Nr. XII-1396](../../pakeitimai/2015/XI-392--2015-03-01.md), 2014-12-09, paskelbta TAR 2014-12-18, i. k. 2014-19923
 
+21. Leidimas laikinai gyventi užsieniečiui šio straipsnio 2 dalies 1, 2, 4 ir 5 punktuose nurodytais atvejais naujai įforminamas užsieniečio turimo, o šio straipsnio 2 dalies 6 punkte nurodytu atveju – turėto leidimo laikinai gyventi galiojimo laikotarpiui.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2784](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11777
+
 3. Užsienietis, kuriam šio straipsnio 1 dalyje nustatytais pagrindais išduodamas arba keičiamas leidimas laikinai gyventi, turi atitikti šio Įstatymo 26 straipsnyje nustatytas sąlygas.
 
 4. Leidimas laikinai gyventi įforminamas užsieniečiui pateikus galiojantį kelionės dokumentą, kurio galiojimas 3 mėnesiais turi viršyti laikotarpį, kuriam išduodamas ar keičiamas leidimas laikinai gyventi. Jeigu užsieniečio pateikto kelionės dokumento galiojimas neviršija jam išduodamo ar keičiamo leidimo laikinai gyventi galiojimo laikotarpio arba jį viršija mažiau negu 3 mėnesiais, leidimas laikinai gyventi įforminamas 3 mėnesiais trumpesniam negu kelionės dokumento galiojimas laikotarpiui ir, užsieniečiui pateikus naują galiojantį kelionės dokumentą, gali būti naujai įformintas likusiam leidimo laikinai gyventi galiojimo laikotarpiui.
@@ -1561,31 +1581,57 @@ Nr. X-924, 2006-11-28, Žin., 2006, Nr. 137-5199 (2006-12-16)
 
 2) atitinka šias sąlygas:
 
-a) pateikiamas darbdavio įsipareigojimas įdarbinti užsienietį pagal darbo sutartį ne trumpesniam negu 6 mėnesių laikotarpiui. Jeigu užsienietis bus įdarbinamas pagal laikinojo darbo sutartį, pateikiamas laikinojo įdarbinimo įmonės, įrašytos į Lietuvos Respublikos valstybinės darbo inspekcijos prie Socialinės apsaugos ir darbo ministerijos sudaromą ir jos interneto svetainėje skelbiamą laikinojo įdarbinimo įmonių sąrašą, įsipareigojimas įdarbinti užsienietį pagal laikinojo darbo sutartį ne trumpesniam negu 6 mėnesių laikotarpiui ir nustatyti visą darbo laiko normą bei darbo Lietuvos Respublikoje metu mokėti užsieniečiui mėnesinį darbo užmokestį, ne mažesnį negu Valstybės duomenų agentūros paskutinis paskelbtas kalendorinių metų vidutinis mėnesinis bruto darbo užmokesčio šalies ūkyje (įtraukiant ir individualių įmonių darbo užmokesčio duomenis) (toliau – paskutinis paskelbtas kalendorinių metų vidutinis mėnesinis BDU) dydis, o laikotarpiais tarp siuntimų – ne mažesnį negu Lietuvos Respublikos Vyriausybės patvirtinta minimalioji mėnesinė alga;
-Papunkčio pakeitimai:
-[Nr. XIV-2673](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-05-30, paskelbta TAR 2024-06-07, i. k. 2024-10549
+a) pateikiamas darbdavio įsipareigojimas įdarbinti užsienietį pagal darbo sutartį ne trumpesniam negu 6 mėnesių laikotarpiui ir nustatyti visą darbo laiko normą. Jeigu užsienietis bus įdarbinamas pagal laikinojo darbo sutartį, pateikiamas laikinojo įdarbinimo įmonės, įrašytos į Valstybinės darbo inspekcijos prie Socialinės apsaugos ir darbo ministerijos (toliau – Valstybinė darbo inspekcija) sudaromą ir jos interneto svetainėje skelbiamą laikinojo įdarbinimo įmonių sąrašą, įsipareigojimas įdarbinti užsienietį pagal laikinojo darbo sutartį ne trumpesniam negu 6 mėnesių laikotarpiui ir nustatyti visą darbo laiko normą bei darbo Lietuvos Respublikoje metu mokėti užsieniečiui mėnesinį darbo užmokestį, ne mažesnį negu Valstybės duomenų agentūros paskutinis paskelbtas kalendorinių metų vidutinis mėnesinis bruto darbo užmokesčio šalies ūkyje (įtraukiant ir individualių įmonių darbo užmokesčio duomenis) (toliau – paskutinis paskelbtas kalendorinių metų vidutinis mėnesinis BDU) dydis, o laikotarpiais tarp siuntimų – ne mažesnį negu Lietuvos Respublikos Vyriausybės patvirtinta minimalioji mėnesinė alga;
 
-b) pateikiama darbdavio informacija apie užsieniečio turimą kvalifikaciją, susijusią su atliktinu darbu; arba apie užsieniečio turimą ne mažesnę negu vienerių metų darbo patirtį per pastaruosius 3 metus, susijusią su atliktinu darbu; arba apie numatomą užsieniečiui mokėti mėnesinį darbo užmokestį, ne mažesnį negu paskutinis paskelbtas kalendorinių metų vidutinis mėnesinis BDU dydis, išskyrus šio straipsnio 2 dalyje nurodytą atvejį. Užsieniečiui, kuris atvyksta dirbti pagal laikinojo darbo sutartį, taikomos šiame punkte nurodytos sąlygos dėl užsieniečio kvalifikacijos arba darbo patirties;
+b) pateikiama darbdavio informacija arba apie užsieniečio turimą kvalifikaciją, susijusią su atliktinu darbu, ir jo turimą ne mažesnę negu vienų metų darbo patirtį per pastaruosius 3 metus, susijusią su atliktinu darbu, arba apie numatomą užsieniečiui mokėti mėnesinį darbo užmokestį, ne mažesnį negu paskutinis paskelbtas kalendorinių metų vidutinis mėnesinis BDU dydis, išskyrus šio straipsnio 2 dalyje nurodytą atvejį. Užsieniečiui, kuris atvyksta dirbti pagal laikinojo darbo sutartį, taikomos šiame punkte nurodytos sąlygos dėl užsieniečio kvalifikacijos ir darbo patirties;
 
-c) Užimtumo tarnyba prie Lietuvos Respublikos socialinės apsaugos ministerijos (toliau – Užimtumo tarnyba) socialinės apsaugos ir darbo ministro nustatyta tvarka priima sprendimą dėl užsieniečio darbo atitikties Lietuvos Respublikos darbo rinkos poreikiams, išskyrus šio straipsnio 2 dalyje nurodytus atvejus.
+c) Užimtumo tarnyba prie Lietuvos Respublikos socialinės apsaugos ir darbo ministerijos (toliau – Užimtumo tarnyba) socialinės apsaugos ir darbo ministro nustatyta tvarka priima sprendimą dėl užsieniečio darbo atitikties Lietuvos Respublikos darbo rinkos poreikiams, išskyrus šio straipsnio 2 dalyje nurodytus atvejus.
+
+11. Užsieniečių, kuriems leidimai laikinai gyventi išduodami pagal šio straipsnio 1 dalies 2 punktą, skaičius nustatomas šio Įstatymo 571 straipsnyje nustatyta tvarka (toliau – kvota).
+Papildyta straipsnio dalimi:
+[Nr. XIV-2784](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11777
 
 2. Šio straipsnio 1 dalies 2 punkto b ir c papunkčiuose nurodytos sąlygos netaikomos užsieniečiui, kuris, Lietuvos Respublikoje pabaigęs studijas ar mokymąsi pagal formaliojo profesinio mokymo programą, ketina dirbti ir kreipiasi dėl leidimo laikinai gyventi išdavimo arba keitimo šio Įstatymo 40 straipsnio 1 dalies 4 punkte nustatytu pagrindu nepraėjus 10 metų nuo studijų ar mokymosi pagal formaliojo profesinio mokymo programą baigimo. Šio straipsnio 1 dalies 2 punkto c papunktyje nurodyta sąlyga taip pat netaikoma užsieniečiui, kurio profesija yra įtraukta į Užimtumo tarnybos direktoriaus patvirtintą profesijų, kurių darbuotojų trūksta Lietuvos Respublikoje, sąrašą pagal ekonominės veiklos rūšis (toliau – Profesijų, kurių darbuotojų trūksta Lietuvos Respublikoje, sąrašas pagal ekonominės veiklos rūšis) ir nėra išnaudota kvota, nustatoma pagal šio Įstatymo 571 straipsnį, ir užsieniečiui, kuriam buvo suteikta laikinoji apsauga ir kuriam leidimas laikinai gyventi šio straipsnio 1 dalies 2 punkte nustatytu pagrindu išduodamas pirmą kartą arba keičiamas, kai užsieniečio darbdavys nepasikeitė. Ši dalis netaikoma užsieniečiui, kuris ketina dirbti pagal laikinojo darbo sutartį.
+
+21. Šio straipsnio 1 dalies 2 punkto c papunktis netaikomas užsieniečiui, kuris pabaigė studijas ar mokymąsi pagal formaliojo profesinio mokymo programą Lietuvos Respublikoje ir ketina dirbti arba kuriam buvo suteikta laikinoji apsauga, arba kuriam leidimas laikinai gyventi išduotas šio Įstatymo 40 straipsnio 1 dalies 8 punkte nustatytu pagrindu dėl šio Įstatymo 1301 straipsnio 2 dalyje nurodytų aplinkybių.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2784](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11777
+
+22. Išnaudojus kvotą pagal šio Įstatymo 571 straipsnio 3 dalį, leidimas laikinai gyventi šio straipsnio 1 dalies 2 punkto pagrindu gali būti išduotas tik užsieniečiui, dėl kurio pateikiama darbdavio informacija apie numatomą užsieniečiui mokėti mėnesinį darbo užmokestį, ne mažesnį negu 1,2 paskutinio paskelbto kalendorinių metų vidutinio mėnesinio BDU dydžio, arba užsieniečiui, kuris ketina dirbti pagal profesiją, kuri yra įtraukta į Aukštą pridėtinę vertę kuriančių profesijų, kurių darbuotojų trūksta Lietuvos Respublikoje, sąrašą, patvirtintą ekonomikos ir inovacijų ministro pagal Užimtumo įstatymo 481 straipsnio 7 dalį, dėl kurio pateikiama darbdavio informacija apie numatomą mokėti mėnesinį darbo užmokestį, ne mažesnį negu vieno paskutinio paskelbto kalendorinių metų vidutinio mėnesinio BDU dydžio.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2784](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11777
 
 3. Leidimas laikinai gyventi išduodamas arba keičiamas užsieniečio darbo Lietuvos Respublikoje laikotarpiui, bet ne ilgiau kaip 2 metams.
 
 4. Leidimas laikinai gyventi gali būti keičiamas, jeigu užsienietis ketina toliau dirbti Lietuvos Respublikoje ir atitinka šio straipsnio 1 dalies 1 ar 2 punkte nustatytas sąlygas.
 
-5. Kai pasibaigia užsieniečio darbo laikotarpis arba užsienietis nutraukia darbą Lietuvos Respublikoje, jis privalo išvykti iš Lietuvos Respublikos.
+5. Kai pasibaigia užsieniečio darbo santykiai, jis privalo išvykti iš Lietuvos Respublikos, išskyrus šio Įstatymo 11 straipsnio 2–5 dalyse ir 50 straipsnio 21 dalyje nurodytus atvejus arba kai jam išduodamas leidimas gyventi kitu šio Įstatymo nustatytu pagrindu.
 
-6. Jeigu užsienietis, kuriam leidimas laikinai gyventi išduotas pagal šio straipsnio 1 dalies 2 punktą, pageidauja pakeisti darbdavį arba darbo funkciją pas tą patį darbdavį, jis turi pateikti Migracijos departamentui prašymą leisti pakeisti darbdavį ar darbo funkciją. Patikrinęs, ar užsienietis atitinka šio straipsnio 1 dalies 2 punkte nustatytas sąlygas, o tais atvejais, kai turi būti priimtas šio straipsnio 1 dalies 2 punkto c papunktyje nurodytas Užimtumo tarnybos sprendimas, patikrinęs, ar šis sprendimas priimtas, Migracijos departamentas priima sprendimą dėl leidimo pakeisti darbdavį ar darbo funkciją ne vėliau kaip per vieną mėnesį nuo prašymo pateikimo dienos. Šis sprendimas galioja vieną mėnesį nuo jo priėmimo dienos.
+6. Jeigu užsienietis, kuriam leidimas laikinai gyventi išduotas pagal šio straipsnio 1 dalies 2 punktą, pageidauja pakeisti darbdavį arba darbo funkciją pas tą patį darbdavį, jis turi pateikti Migracijos departamentui prašymą leisti pakeisti darbdavį ar prašymą leisti pakeisti darbo funkciją. Patikrinęs, ar užsienietis atitinka šio straipsnio 1 dalies 2 punkte nustatytas sąlygas, o tais atvejais, kai turi būti priimtas šio straipsnio 1 dalies 2 punkto c papunktyje nurodytas Užimtumo tarnybos sprendimas, patikrinęs, ar šis sprendimas priimtas, Migracijos departamentas priima sprendimą dėl leidimo pakeisti darbdavį ar darbo funkciją ne vėliau kaip per vieną mėnesį nuo prašymo pateikimo dienos. Jeigu kyla pagrįstų įtarimų dėl užsieniečio keliamos grėsmės valstybės saugumui, Migracijos departamentas gali kreiptis į Valstybės saugumo departamentą dėl grėsmės valstybės saugumui įvertinimo. Tokiu atveju Migracijos departamentas sustabdo sprendimo dėl leidimo pakeisti darbdavį ar darbo funkciją priėmimo terminą, kol bus gauta Valstybės saugumo departamento išvada dėl grėsmės valstybės saugumui, bet ne ilgiau kaip 2 mėnesiams. Apie sprendimo priėmimo termino sustabdymą užsienietis informuojamas raštu ne vėliau kaip per 2 darbo dienas nuo sprendimo priėmimo termino sustabdymo dienos. Migracijos departamento sprendimas dėl leidimo pakeisti darbdavį ar darbo funkciją galioja vieną mėnesį nuo jo priėmimo dienos. Prašymą leisti pakeisti darbdavį užsienietis gali pateikti praėjus ne mažiau kaip 6 mėnesiams nuo leidimo laikinai gyventi išdavimo dienos, išskyrus šio Įstatymo 50 straipsnio 21 dalyje nurodytus atvejus.
 
-7. Jeigu su užsieniečiu ketinama sudaryti darbo keliems darbdaviams sutartį, šio straipsnio 1 dalies 2 punkto a papunktyje numatytą įsipareigojimą pateikia pirmasis darbdavys, nurodydamas ir kitus darbdavius.
-TAR pastaba: Ukrainos piliečiams, jų šeimos nariams ir asmenims be pilietybės, gyvenusiems Ukrainoje, pasitraukusiems iš Ukrainos į Lietuvos Respubliką dėl Rusijos Federacijos karinių veiksmų Ukrainoje ir pasinaudojusiems galimybe pradėti dirbti be leidimo dirbti arba be Užimtumo tarnybos prie Lietuvos Respublikos socialinės apsaugos ir darbo ministerijos priimamo sprendimo dėl užsieniečio darbo atitikties Lietuvos Respublikos darbo rinkos poreikiams, leidimas laikinai gyventi Lietuvos Respublikos įstatymo „Dėl užsieniečių teisinės padėties“ 44 straipsnio pagrindu išduodamas ir keičiamas netaikant Lietuvos Respublikos įstatymo „Dėl užsieniečių teisinės padėties“ 44 straipsnio 1 dalies 2 punkto c papunktyje nustatytos sąlygos, jeigu darbo santykiai tęsiami su tuo pačiu darbdaviu.
+7. Jeigu su užsieniečiu ketinama sudaryti darbo keliems darbdaviams sutartį, šio straipsnio 1 dalies 2 punkto a papunktyje numatytą įsipareigojimą pateikia pirmasis darbdavys, nurodydamas ir kitus darbdavius. Sudarant su užsieniečiu darbo keliems darbdaviams sutartį, sutarties sudaryme gali dalyvauti ne daugiau kaip 4 darbdaviai.
+
+8. Darbdavys, teikiantis įsipareigojimą įdarbinti užsienietį, arba visi užsieniečio darbdaviai tuo atveju, kai su užsieniečiu ketinama sudaryti darbo keliems darbdaviams sutartį, turi atitikti šias sąlygas:
+
+1) turi licencijuojamą veiklą reglamentuojančių Lietuvos Respublikos teisės aktų nustatytas licencijas ir (ar) leidimus tokiai veiklai vykdyti bei atitinka licencijuojamos veiklos vykdymo sąlygas, jeigu užsienietį ketinama įdarbinti licencijuojamai veiklai;
+
+2) jam nebuvo skirta administracinė nuobauda pagal Administracinių nusižengimų kodeksą už nepranešimą apie pasikeitusius užsieniečio duomenis ar melagingų duomenų pateikimą kviečiant užsienietį atvykti į Lietuvos Respubliką arba pagalbą kitu neteisėtu būdu užsieniečiui gauti teisę būti ar gyventi Lietuvos Respublikoje patvirtinantį dokumentą arba nuo dienos, kurią skirta bauda sumokėta ar įpareigojimas įvykdytas, praėjo daugiau kaip vieni metai;
+
+3) nenustatoma šio Įstatymo 35 straipsnio 1 dalies 16 ar 19 punkte nurodytų atsisakymo išduoti ar pakeisti leidimą laikinai gyventi pagrindų;
+
+4) vykdo veiklą, kuriai kviečia užsienietį, ne trumpiau negu pastaruosius 6 mėnesius;
+
+5) nėra rimto pagrindo manyti, kad jo įmonė yra fiktyvi arba kad gali kilti jo kviečiamų užsieniečių nelegalios migracijos grėsmė.
+
+9. Jeigu darbdavys arba nors vienas iš visų darbdavių, ketinančių įdarbinti užsienietį pagal darbo keliems darbdaviams sutartį, neatitinka bent vienos iš šio straipsnio 8 dalyje nustatytų sąlygų, įsipareigojimas įdarbinti užsienietį nepriimamas 6 mėnesius nuo šių aplinkybių nustatymo dienos.
+
+10. Šio straipsnio 8 dalies nuostatos netaikomos darbdaviui, su kuriuo sudaryta investicijų sutartis Investicijų įstatymo 131 straipsnyje nustatyta tvarka ar stambaus projekto investicijų sutartis Investicijų įstatymo 155 straipsnyje nustatyta tvarka.
 
 Straipsnio pakeitimai:
 [Nr. XII-1396](../../pakeitimai/2015/XI-392--2015-03-01.md), 2014-12-09, paskelbta TAR 2014-12-18, i. k. 2014-19923
 [Nr. XIII-3412](../../pakeitimai/2015/XI-392--2015-03-01.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24582
 [Nr. XIV-1277](../../pakeitimai/2015/XI-392--2015-03-01.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15427
+[Nr. XIV-2784](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11777
 
 441 straipsnis. Leidimo laikinai gyventi (Europos Sąjungos mėlynosios kortelės) išdavimas užsieniečiui, kuris ketina dirbti aukštos profesinės kvalifikacijos reikalaujantį darbą
 
@@ -1603,7 +1649,9 @@ Straipsnio pakeitimai:
 
 4. Užsieniečiui, kuris ketina dirbti aukštos profesinės kvalifikacijos reikalaujantį darbą, leidimas laikinai gyventi išduodamas arba keičiamas 3 metams, o jeigu darbo sutartis sudaryta trumpesniam negu 3 metų laikotarpiui, – darbo sutarties galiojimo laikotarpiui ir dar 3 mėnesiams.
 
-5. Jeigu užsienietis per pirmuosius teisėto darbo Lietuvos Respublikoje metus pageidauja pakeisti darbdavį arba, netekęs darbo ir nepraėjus 6 mėnesiams, ketina dirbti kitą aukštos profesinės kvalifikacijos reikalaujantį darbą, jis turi pateikti Migracijos departamentui prašymą leisti pakeisti darbdavį. Patikrinęs, ar užsienietis atitinka šio straipsnio 1 dalyje nustatytas sąlygas dirbti šį aukštos profesinės kvalifikacijos reikalaujantį darbą, Migracijos departamentas priima sprendimą dėl leidimo pakeisti darbdavį ne vėliau kaip per 14 kalendorinių dienų nuo prašymo pateikimo dienos. Šis sprendimas galioja vieną mėnesį nuo jo priėmimo dienos. Užsienietis, kuriam leidimas laikinai gyventi išduotas šiame straipsnyje nustatytu pagrindu, gali dirbti ir pas kitą darbdavį, jeigu nekeičiamas darbdavys, kuris įsipareigojo užsienietį įdarbinti.
+5. Jeigu nuo pirmą kartą išduoto leidimo laikinai gyventi šiame straipsnyje nurodytu pagrindu išdavimo nėra praėję 12 mėnesių ir užsienietis pageidauja pakeisti darbdavį arba jeigu nuo pirmą kartą išduoto leidimo laikinai gyventi šiame straipsnyje nurodytu pagrindu išdavimo nėra praėję 12 mėnesių ir užsienietis nutraukė darbo santykius ar neteko darbo bei nepraėjus 6 mėnesiams nuo nutrauktų darbo santykių ar darbo netekimo ketina dirbti aukštos profesinės kvalifikacijos reikalaujantį darbą pas kitą darbdavį, jis turi pateikti Migracijos departamentui prašymą leisti pakeisti darbdavį. Patikrinęs, ar užsienietis atitinka šio straipsnio 1 dalyje nustatytas sąlygas dirbti šį aukštos profesinės kvalifikacijos reikalaujantį darbą, Migracijos departamentas priima sprendimą dėl leidimo pakeisti darbdavį ne vėliau kaip per 14 kalendorinių dienų nuo prašymo pateikimo dienos. Jeigu kyla pagrįstų įtarimų dėl užsieniečio keliamos grėsmės valstybės saugumui, Migracijos departamentas gali kreiptis į Valstybės saugumo departamentą dėl grėsmės valstybės saugumui įvertinimo. Tokiu atveju Migracijos departamentas sustabdo sprendimo dėl leidimo pakeisti darbdavį priėmimo terminą, kol bus gauta Valstybės saugumo departamento išvada dėl grėsmės valstybės saugumui, bet ne ilgiau kaip 2 mėnesiams. Apie sprendimo priėmimo termino sustabdymą užsienietis informuojamas raštu ne vėliau kaip per 2 darbo dienas nuo sprendimo priėmimo termino sustabdymo dienos. Migracijos departamento sprendimas dėl leidimo pakeisti darbdavį galioja vieną mėnesį nuo jo priėmimo dienos. Užsienietis, kuriam leidimas laikinai gyventi išduotas šiame straipsnyje nustatytu pagrindu, gali atlikti ir kitą darbo funkciją pas jį įdarbinti įsipareigojusį darbdavį, taip pat gali dirbti ir pas kitą darbdavį, jeigu nekeičiamas darbdavys, kuris įsipareigojo užsienietį įdarbinti.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2784](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11777
 
 6. Užsienietis, kuris turi kitos Europos Sąjungos valstybės narės išduotą Europos Sąjungos mėlynąją kortelę, galiojančią ilgiau negu metus, gali atvykti į Lietuvos Respubliką ir pradėti dirbti. Užsienietis į Lietuvos Respubliką gali atvykti dirbti iš kitos Europos Sąjungos valstybės narės negu ta, kuri jam išdavė Europos Sąjungos mėlynąją kortelę, jeigu joje pragyveno ne trumpiau kaip 6 mėnesius kaip Europos Sąjungos mėlynosios kortelės turėtojas. Prašymą išduoti leidimą laikinai gyventi užsienietis, turintis kitos Europos Sąjungos valstybės narės išduotą Europos Sąjungos mėlynąją kortelę, ir jo šeimos nariai, turintys kitos Europos Sąjungos valstybės narės išduotą leidimą laikinai gyventi, jeigu šeimos nariai atvyko kartu su užsieniečiu, turi pateikti ne vėliau kaip per vieną mėnesį nuo užsieniečio, turinčio kitos Europos Sąjungos valstybės narės išduotą Europos Sąjungos mėlynąją kortelę, darbo Lietuvos Respublikoje pradžios. Užsieniečiui, kuris turi kitos Europos Sąjungos valstybės narės išduotą Europos Sąjungos mėlynąją kortelę ir atvyksta dirbti į Lietuvos Respubliką, leidimui laikinai gyventi išduoti taikomos šio straipsnio 1 dalyje nustatytos sąlygos, išskyrus šio straipsnio 1 dalies 2 punkte nustatytą sąlygą, kai užsieniečio profesinė veikla nereglamentuojama.
 
@@ -1943,8 +1991,9 @@ Pakeistas straipsnio pavadinimas:
 
 2) yra įmonės, kuri vykdo steigimo dokumentuose nurodytą veiklą Lietuvos Respublikoje, dalyvis ar vadovas ir jo atvykimo tikslas yra darbas toje įmonėje;
 
-3) užsiima kita teisėta veikla ar pateikia dokumentus, patvirtinančius, kad ketina užsiimti kita teisėta veikla, įskaitant individualią veiklą, kaip ji apibrėžiama Lietuvos Respublikos gyventojų pajamų mokesčio įstatyme.
-TAR pastaba. 1 dalies nuostatos taikomos nuo pereinamojo laikotarpio, nustatyto 2020 m. sausio 24 d. Briuselyje ir Londone pasirašyto Susitarimo dėl Jungtinės Didžiosios Britanijos ir Šiaurės Airijos Karalystės išstojimo iš Europos Sąjungos ir Europos atominės energijos bendrijos 126 straipsnyje, pabaigos.
+3) užsiima kita teisėta veikla ar pateikia dokumentus, patvirtinančius, kad ketina užsiimti kita teisėta veikla, įskaitant savarankiškos veiklos vykdymą.
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2784](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11777
 
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2338](../../pakeitimai/2015/XI-392--2015-03-01.md), 2019-07-16, paskelbta TAR 2019-07-26, i. k. 2019-12401
@@ -2044,15 +2093,20 @@ Papunkčio pakeitimai:
 [Nr. XIII-3412](../../pakeitimai/2015/XI-392--2015-03-01.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24582
 [Nr. XIV-1277](../../pakeitimai/2015/XI-392--2015-03-01.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15427
 
-b) turi didesnę negu vieno bazinės socialinės išmokos dydžio mokestinę nepriemoką Lietuvos Respublikos valstybės biudžetui, savivaldybių biudžetams ar fondams, į kuriuos mokamus mokesčius administruoja Valstybinė mokesčių inspekcija, ar Valstybinio socialinio draudimo fondo biudžetui (išskyrus atvejus, kai mokesčių, delspinigių, baudų mokėjimas išdėstytas dalimis ar atidėtas Lietuvos Respublikos teisės aktų nustatyta tvarka arba dėl šių mokesčių, delspinigių, baudų vyksta mokestinis ginčas);
+b) turi didesnę negu vieno bazinės socialinės išmokos dydžio mokestinę nepriemoką Lietuvos Respublikos valstybės biudžetui, savivaldybių biudžetams ar fondams, į kuriuos mokamus mokesčius administruoja Valstybinė mokesčių inspekcija, ar valstybės socialinių fondų biudžetams (išskyrus atvejus, kai mokesčių, delspinigių, baudų mokėjimas išdėstytas dalimis ar atidėtas Lietuvos Respublikos teisės aktų nustatyta tvarka arba dėl šių mokesčių, delspinigių, baudų vyksta mokestinis ginčas);
 Papunkčio pakeitimai:
 [Nr. XIII-2338](../../pakeitimai/2015/XI-392--2015-03-01.md), 2019-07-16, paskelbta TAR 2019-07-26, i. k. 2019-12401
+[Nr. XIV-2784](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11777
 
 c) nevykdo įsipareigojimų muitinei arba yra nesumokėję Lietuvos Respublikos įstatymų nustatyta tvarka skirtos baudos (baudų), kurios (kurių) dydis (suma) didesnis (didesnė) negu vienas bazinės socialinės išmokos dydis (išskyrus atvejus, kai baudų mokėjimas išdėstytas dalimis ar atidėtas Lietuvos Respublikos teisės aktų nustatyta tvarka arba dėl baudų vyksta ginčas);
 Papunkčio pakeitimai:
 [Nr. XIII-2338](../../pakeitimai/2015/XI-392--2015-03-01.md), 2019-07-16, paskelbta TAR 2019-07-26, i. k. 2019-12401
 
 d) yra likviduojami, bankrutuojantys arba nevykdo ekonominės veiklos;
+
+e) prarado licencijuojamą veiklą reglamentuojančių Lietuvos Respublikos teisės aktų nustatytas licencijas ir (ar) leidimus tokiai veiklai vykdyti arba nebeatitinka licencijuojamos veiklos vykdymo sąlygų, kai užsienietis įdarbintas licencijuojamai veiklai;
+Papildyta papunkčiu:
+[Nr. XIV-2784](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11777
 
 Straipsnio punkto pakeitimai:
 [Nr. XIII-1310](../../pakeitimai/2015/XI-392--2015-03-01.md), 2018-06-27, paskelbta TAR 2018-06-30, i. k. 2018-10963
@@ -2073,9 +2127,11 @@ Papildyta straipsnio dalimi:
 
 2. Šio straipsnio 1 dalies 4–12, 16–18 punktuose nustatytais pagrindais leidimas laikinai gyventi panaikinamas, jei tai buvo pagrindas gauti leidimą laikinai gyventi.
 
-21. Migracijos departamentas, nustatęs, kad yra šio straipsnio 1 dalies 5 punkte nustatytas leidimo laikinai gyventi panaikinimo pagrindas, kai užsienietį įdarbinusi laikinojo įdarbinimo įmonė yra išbraukta iš Valstybinės darbo inspekcijos sudaromo ir jos interneto svetainėje skelbiamo laikinojo įdarbinimo įmonių sąrašo, taip pat šio straipsnio 1 dalies 19 punkte nustatyti leidimo laikinai gyventi panaikinimo pagrindai, informuoja užsienietį apie tai, kad jam leidimas laikinai gyventi bus panaikintas, jeigu per 3 mėnesius jis nepateiks prašymo leisti pakeisti darbdavį šio Įstatymo 44 straipsnio 7 dalyje ar 441 straipsnio 5 dalyje nustatyta tvarka arba jeigu jis nepakeis darbdavio per 6 mėnesius, kai užsienietis, turintis leidimą laikinai gyventi šio Įstatymo 441 straipsnyje nustatytu pagrindu, dirba Lietuvos Respublikoje ilgiau negu vienerius metus. Jeigu užsienietis per 3 mėnesius nuo Migracijos departamento pranešimo išsiuntimo nepateikė prašymo leisti pakeisti darbdavį arba jeigu Migracijos departamentas, išnagrinėjęs užsieniečio pateiktą prašymą, priėmė sprendimą neleisti pakeisti darbdavio, arba jeigu užsienietis per 6 mėnesius neinformavo Migracijos departamento apie darbdavio keitimą, Migracijos departamentas priima sprendimą dėl leidimo laikinai gyventi panaikinimo šio straipsnio 1 dalies 5 arba 19 punkte nustatytais pagrindais.
+21. Migracijos departamentas, nustatęs, kad yra šio straipsnio 1 dalies 2 punkte nustatytas leidimo laikinai gyventi panaikinimo pagrindas, kai fizinis ar juridinis asmuo, kviečiantis užsienietį, pateikė tikrovės neatitinkančius duomenis arba pateikė neteisėtai įgytus ar suklastotus dokumentus, arba šio straipsnio 1 dalies 5 punkte nustatytas leidimo laikinai gyventi panaikinimo pagrindas, kai užsienietį įdarbinusi laikinojo įdarbinimo įmonė yra išbraukta iš Valstybinės darbo inspekcijos sudaromo ir jos interneto svetainėje skelbiamo laikinojo įdarbinimo įmonių sąrašo, taip pat šio straipsnio 1 dalies 19 punkte nustatyti leidimo laikinai gyventi panaikinimo pagrindai, informuoja užsienietį apie tai, kad jam leidimas laikinai gyventi bus panaikintas, jeigu per 3 mėnesius jis nepateiks prašymo leisti pakeisti darbdavį šio Įstatymo 44 straipsnio 7 dalyje ar 441 straipsnio 5 dalyje nustatyta tvarka arba jeigu jis nepakeis darbdavio per 6 mėnesius, kai užsienietis, turintis leidimą laikinai gyventi šio Įstatymo 441 straipsnyje nustatytu pagrindu, dirba Lietuvos Respublikoje ilgiau negu vienus metus. Jeigu užsienietis per 3 mėnesius nuo Migracijos departamento pranešimo išsiuntimo nepateikė prašymo leisti pakeisti darbdavį arba jeigu Migracijos departamentas, išnagrinėjęs užsieniečio pateiktą prašymą, priėmė sprendimą neleisti pakeisti darbdavio, arba jeigu užsienietis per 6 mėnesius neinformavo Migracijos departamento apie darbdavio keitimą, Migracijos departamentas priima sprendimą dėl leidimo laikinai gyventi panaikinimo šio straipsnio 1 dalies 2, 5 arba 19 punkte nustatytais pagrindais.
 Papildyta straipsnio dalimi:
 [Nr. XIV-1277](../../pakeitimai/2015/XI-392--2015-03-01.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15427
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2784](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11777
 
 3. Jeigu užsieniečio leidimas laikinai gyventi panaikinamas, jo šeimos narių, gyvenančių kartu su juo, leidimas laikinai gyventi taip pat panaikinamas, išskyrus atvejus, kai jie turi teisę gyventi Lietuvos Respublikoje kitu šio Įstatymo nustatytu pagrindu.
 
@@ -2169,12 +2225,18 @@ Papildyta straipsnio punktu:
 
 5) leidimas nuolat gyventi yra prarastas;
 
+6) leidimas nuolat gyventi buvo panaikintas ir paskelbtas negaliojančiu, tačiau, apskundus sprendimą panaikinti leidimą nuolat gyventi, teismas pritaikė reikalavimo užtikrinimo priemones dėl apskųsto sprendimo vykdymo sustabdymo.
+Papildyta straipsnio punktu:
+[Nr. XIV-2784](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11777
+
 3. Užsienietis, kuriam išduodamas leidimas nuolat gyventi, turi atitikti šio Įstatymo 26 straipsnio 1 dalies 1–3 punktuose nustatytas sąlygas. Teisėtai pragyvento laikotarpio nustatymo ir apskaičiavimo tvarką išduodant užsieniečiui leidimą nuolat gyventi šio straipsnio 1 dalies 8–82 punktuose nustatytais pagrindais nustato vidaus reikalų ministras.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-893](../../pakeitimai/2015/XI-392--2015-03-01.md), 2022-01-11, paskelbta TAR 2022-01-19, i. k. 2022-00750
 [Nr. XIV-1277](../../pakeitimai/2015/XI-392--2015-03-01.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15427
 
-4. Leidimas nuolat gyventi užsieniečiui įforminamas 5 metams, o praėjus šiam terminui – keičiamas.
+4. Leidimas nuolat gyventi užsieniečiui išduodamas ir keičiamas 5 metams, išskyrus šio straipsnio 2 dalies 6 punkte nurodytą atvejį – leidimas nuolat gyventi keičiamas užsieniečio turėto leidimo nuolat gyventi galiojimo laikotarpiui.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2784](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11777
 
 5. Neteko galios nuo 2015-03-01
 Straipsnio dalies naikinimas:
@@ -2187,10 +2249,11 @@ Straipsnio dalies pakeitimai:
 
 7. Šeimos nariams, atvykstantiems gyventi kartu su užsieniečiu, nurodytu šio straipsnio 1 dalies 1 ir 2 punktuose, ir kartu gyvenantiems, išduodamas leidimas nuolat gyventi.
 
-8. Asmenims, kuriems sukako 75 metai, asmenims, kuriems nustatytas 0–25 procentų darbingumo lygis (iki 2007 m. birželio 30 d. – I grupės invalidai), ir asmenims, kuriems teisės aktų nustatyta tvarka yra nustatyti specialieji poreikiai, taip pat sunkių lėtinių psichikos ir elgesio sutrikimų turintiems asmenims, vaikams ir užsieniečiams, kurių anksčiau turėtas leidimas nuolat gyventi buvo panaikintas šio Įstatymo 54 straipsnio 1 dalies 3 ar 4 punkte nustatytais pagrindais, šio Įstatymo 53 straipsnio 6 dalies reikalavimai netaikomi.
+8. Asmenims, kuriems sukako 65 metai, asmenims, kuriems nustatytas 0–55 procentų dalyvumo lygis (iki 2023 m. gruodžio 31 d. – 0–55 procentų darbingumo lygis), ir asmenims, kuriems Lietuvos Respublikos asmens su negalia teisių apsaugos pagrindų įstatymo nustatyta tvarka yra nustatyti individualieji pagalbos poreikiai (iki 2023 m. gruodžio 31 d. – specialieji poreikiai), taip pat sunkių lėtinių psichikos ir elgesio sutrikimų turintiems asmenims, vaikams ir užsieniečiams, kurių anksčiau turėtas leidimas nuolat gyventi buvo panaikintas šio Įstatymo 54 straipsnio 1 dalies 3 ar 4 punkte nustatytais pagrindais, šio straipsnio 6 dalyje nustatyti reikalavimai netaikomi.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1921](../../pakeitimai/2015/XI-392--2015-03-01.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00854
 [Nr. XIII-3412](../../pakeitimai/2015/XI-392--2015-03-01.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24582
+[Nr. XIV-2784](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11777
 
 81. Leidimą nuolat gyventi išduodant užsieniečiui šio straipsnio 1 dalies 8 punkte nustatytu pagrindu, į pragyventą Lietuvos Respublikoje laikotarpį neįskaičiuojami laikotarpiai, kai užsieniečio atvykimo į Lietuvos Respubliką tikslas yra trumpalaikis, susijęs su laikina nenuolatinio pobūdžio veikla.
 Papildyta straipsnio dalimi:
@@ -2306,41 +2369,17 @@ UŽSIENIEČIŲ DARBAS LIETUVOS RESPUBLIKOJE
 
 1. Užsienietis, kuris ketina dirbti Lietuvos Respublikoje ir kuris pagal šio Įstatymo 58 straipsnį nėra atleidžiamas nuo pareigos įsigyti leidimą dirbti, privalo įsigyti leidimą dirbti, jeigu:
 
-1) užsienietis ketina pasinaudoti šio Įstatymo 62 straipsnio 2 dalyje nustatyta teise dirbti ir jo profesija neįtraukta į Profesijų, kurių darbuotojų trūksta Lietuvos Respublikoje, sąrašą pagal ekonominės veiklos rūšis;
+1) atvyksta į Lietuvos Respubliką dirbti sezoninio darbo;
 
-2) užsienietis ketina pasinaudoti šio Įstatymo 62 straipsnio 2 dalyje nustatyta teise dirbti ir jo profesija įtraukta į Profesijų, kurių darbuotojų trūksta Lietuvos Respublikoje, sąrašą pagal ekonominės veiklos rūšis, ir yra išnaudota kvota, nustatoma pagal šio Įstatymo 571 straipsnį;
+2) yra užsienio valstybėje, kuri nėra Europos Sąjungos ar Europos laisvosios prekybos asociacijos valstybė narė, įsteigtos įmonės darbuotojas, dirbantis pagal neterminuotą darbo sutartį, šios įmonės komandiruojamas laikinai dirbti į Lietuvos Respubliką ir yra apdraustas socialiniu draudimu toje valstybėje narėje.
 
-3) atvyksta į Lietuvos Respubliką dirbti sezoninio darbo;
+2. Leidimo dirbti užsieniečiams išdavimo tvarką nustato socialinės apsaugos ir darbo ministras, suderinęs su vidaus reikalų ministru.
 
-4) yra užsienio valstybėje, kuri nėra Europos Sąjungos ar Europos laisvosios prekybos asociacijos valstybė narė, įsteigtos įmonės darbuotojas, dirbantis pagal neterminuotą darbo sutartį, šios įmonės komandiruojamas laikinai dirbti į Lietuvos Respubliką ir yra apdraustas socialiniu draudimu toje valstybėje narėje.
+3. Leidimą dirbti (prireikus jo dublikatą) užsieniečiui išduoda ir panaikina, leidimo dirbti galiojimo laiką pratęsia Užimtumo tarnyba.
 
-Straipsnio dalies pakeitimai:
-[Nr. XIV-1277](../../pakeitimai/2015/XI-392--2015-03-01.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15427
-
-2. Leidimas dirbti užsieniečiui gali būti išduodamas, jeigu:
-
-1) Lietuvos Respublikoje nėra specialisto, atitinkančio darbdavio keliamus kvalifikacinius reikalavimus ar reikalavimus darbo patirčiai arba ketinančio dirbti už numatomą mokėti darbo užmokestį;
-
-2) pateikiamas darbdavio įsipareigojimas įdarbinti užsienietį pagal darbo sutartį ne trumpesniam negu 6 mėnesių laikotarpiui. Jeigu su užsieniečiu ketinama sudaryti darbo keliems darbdaviams sutartį, įsipareigojimą įdarbinti užsienietį pagal darbo keliems darbdaviams sutartį ne trumpesniam negu 6 mėnesių laikotarpiui pateikia pirmasis darbdavys, nurodydamas ir kitus darbdavius;
-
-3) pateikiama darbdavio informacija apie užsieniečio turimą kvalifikaciją, susijusią su atliktinu darbu; arba apie užsieniečio turimą ne mažesnę negu vienerių metų darbo patirtį per pastaruosius 3 metus, susijusią su atliktinu darbu; arba apie numatomą užsieniečiui mokėti mėnesinį darbo užmokestį, ne mažesnį negu paskutinis paskelbtas kalendorinių metų vidutinis mėnesinis BDU dydis.
-
-Straipsnio dalies pakeitimai:
-[Nr. XIV-1277](../../pakeitimai/2015/XI-392--2015-03-01.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15427
-
-3. Leidimo dirbti išdavimas šio Įstatymo 11 straipsnio 2–5 dalyse nurodytam užsieniečiui, ketinančiam pasinaudoti šio Įstatymo 62 straipsnio 2 dalyje nustatyta teise dirbti, nesuteikia teisės užsieniečiui Lietuvos Respublikoje būti ilgiau, negu nustatyta šio Įstatymo 11 straipsnio 2–5 dalyse.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-1277](../../pakeitimai/2015/XI-392--2015-03-01.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15427
-
-4. Leidimo dirbti užsieniečiams išdavimo tvarką nustato socialinės apsaugos ir darbo ministras, suderinęs su vidaus reikalų ministru.
-
-5. Leidimą dirbti (prireikus jo dublikatą) užsieniečiui išduoda ir panaikina, leidimo dirbti galiojimo laiką pratęsia Užimtumo tarnyba.
-
-Straipsnio pakeitimai:
-[Nr. XI-2189](../../pakeitimai/2012/XI-2189.md), 2012-06-30, Žin., 2012, Nr. 85-4450 (2012-07-19)
-[Nr. XII-965](../../pakeitimai/2014/XII-965.md), 2014-06-26, paskelbta TAR 2014-07-10, i. k. 2014-09973
 Straipsnio pakeitimai:
 [Nr. XIII-3412](../../pakeitimai/2015/XI-392--2015-03-01.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24582
+[Nr. XIV-2784](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11777
 
 571 straipsnis. Kvotos nustatymas ir naudojimas
 
@@ -2404,9 +2443,10 @@ Papildyta straipsnio punktu:
 Straipsnio punkto pakeitimai:
 [Nr. XIII-3412](../../pakeitimai/2015/XI-392--2015-03-01.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24582
 
-6) jis yra Europos Sąjungos ar Europos laisvosios prekybos asociacijos valstybėje narėje įsteigtos įmonės darbuotojas, šios įmonės komandiruojamas laikinai dirbti į Lietuvos Respubliką ir turintis dokumentą (A1 pažymėjimą arba E 101 formos pažymą), patvirtinantį, kad vadovaujantis 2004 m. balandžio 29 d. Europos Parlamento ir Tarybos reglamentu (EB) Nr. 883/2004 dėl socialinės apsaugos sistemų koordinavimo jam taikomi siunčiančiosios valstybės narės socialinės apsaugos teisės aktai;
+6) jis yra Europos Sąjungos ar Europos laisvosios prekybos asociacijos valstybėje narėje įsteigtos įmonės darbuotojas, šios įmonės komandiruojamas laikinai dirbti į Lietuvos Respubliką ir turintis dokumentą (A1 pažymėjimą), patvirtinantį, kad vadovaujantis 2004 m. balandžio 29 d. Europos Parlamento ir Tarybos reglamentu (EB) Nr. 883/2004 dėl socialinės apsaugos sistemų koordinavimo su visais pakeitimais jam taikomi siunčiančiosios valstybės narės socialinės apsaugos teisės aktai. Jeigu užsieniečiui Reglamentas (EB) Nr. 883/2004 nėra taikomas, jis turi pateikti atitinkamos Europos Sąjungos ar Europos laisvosios prekybos asociacijos valstybės narės kompetentingos įstaigos, atsakingos už taikytinos teisės nustatymą vadovaujantis Reglamentu (EB) Nr. 883/2004, išduotą pažymą, patvirtinančią, kad jis yra apdraustas socialiniu draudimu toje Europos Sąjungos ar Europos laisvosios prekybos asociacijos valstybėje narėje, kurioje yra įsteigta jį siunčianti dirbti įmonė;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-1277](../../pakeitimai/2015/XI-392--2015-03-01.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15427
+[Nr. XIV-2784](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11777
 
 7) yra su Lietuvos valstybės vėliava tarptautiniais maršrutais plaukiojančio laivo įgulos narys;
 
@@ -2420,7 +2460,9 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XII-2609](../../pakeitimai/2015/XI-392--2015-03-01.md), 2016-09-14, paskelbta TAR 2016-09-19, i. k. 2016-23714
 
-11) atvyksta į Lietuvos Respubliką dirbti ir yra užsienietis, kurio profesija yra įtraukta į Profesijų, kurių darbuotojų trūksta Lietuvos Respublikoje, sąrašą pagal ekonominės veiklos rūšis, ir nėra išnaudota kvota, nustatoma pagal šio Įstatymo 571 straipsnį;
+11) Neteko galios nuo 2024-07-01
+Straipsnio punkto naikinimas:
+[Nr. XIV-2784](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11777
 Papildyta straipsnio punktu:
 [Nr. XII-1396](../../pakeitimai/2015/XI-392--2015-03-01.md), 2014-12-09, paskelbta TAR 2014-12-18, i. k. 2014-19923
 Straipsnio punkto pakeitimai:
@@ -2477,7 +2519,12 @@ Straipsnio pakeitimai:
 
 59 straipsnis. Leidimo dirbti išdavimo pagrįstumas
 
-Leidimas dirbti užsieniečiui išduodamas atsižvelgiant į Lietuvos Respublikos darbo rinkos poreikius.
+1. Leidimas dirbti užsieniečiui išduodamas atsižvelgiant į Lietuvos Respublikos darbo rinkos poreikius.
+
+2. Leidimas dirbti užsieniečiui, kuris yra komandiruojamas laikinai dirbti į Lietuvos Respubliką, išduodamas darbams ir (ar) paslaugoms atlikti pagal darbų atlikimo ir (ar) paslaugų teikimo sutartį, sudarytą tarp įmonės Lietuvos Respublikoje (ar fizinio asmens), į kurią (pas kurį) užsienietis komandiruojamas laikinai dirbti, ir įmonės, įsteigtos užsienio valstybėje, kuri nėra Europos Sąjungos ar Europos laisvosios prekybos asociacijos valstybė narė, iš kurios užsienietis siunčiamas laikinai dirbti.
+
+Straipsnio pakeitimai:
+[Nr. XIV-2784](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11777
 
 60 straipsnis. Prašymo išduoti leidimą dirbti nagrinėjimo terminai
 
@@ -2489,7 +2536,9 @@ Straipsnio pakeitimai:
 
 61 straipsnis. Leidimo dirbti galiojimas
 
-1. Leidimas dirbti užsieniečiui išduodamas iki vienerių metų, nurodant darbą (pareigas) ir įmonę, įstaigą, organizaciją arba fizinį asmenį, pas kurį užsienietis dirbs, arba įmonę, įstaigą ar organizaciją, į kurią užsienietis yra komandiruojamas.
+1. Leidimas dirbti užsieniečiui išduodamas iki vienų metų, nurodant darbą (pareigas) ir užsieniečio darbdavį arba įmonę, įstaigą ar organizaciją (fizinį asmenį), į kurią (pas kurį) užsienietis yra komandiruojamas laikinai dirbti.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2784](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11777
 
 2. Užsieniečiui, kuris atvyksta į Lietuvos Respubliką dirbti sezoninio darbo, leidimas dirbti išduodamas iki 6 mėnesių per 12 mėnesių laikotarpį, skaičiuojant nuo leidimo dirbti sezoninį darbą Lietuvos Respublikoje įsigaliojimo dienos. Leidimo dirbti sezoninį darbą galiojimas iki 6 mėnesių gali sudaryti vieną nepertraukiamą laikotarpį arba kelis trumpesnius laikotarpius, kurių bendra trukmė negali viršyti nustatyto 6 mėnesių per 12 mėnesių laikotarpio.
 
@@ -2549,15 +2598,20 @@ Straipsnio pakeitimai:
 
 1. Užsienietis gali įsidarbinti Lietuvos Respublikoje pagal darbo sutartį arba, kai jo nuolatinė darbo vieta yra užsienyje, gali būti komandiruotas laikinai dirbti į Lietuvos Respubliką.
 
-2. Šio Įstatymo 11 straipsnio 2–5 dalyse nurodytas užsienietis teisėto buvimo Lietuvos Respublikoje laikotarpiu gali dirbti Lietuvos Respublikoje, jeigu jam yra išduotas leidimas dirbti arba jis atitinka šio Įstatymo 58 straipsnio 6–13 punktuose nustatytas atleidimo nuo pareigos įsigyti leidimą dirbti sąlygas.
+2. Šio Įstatymo 11 straipsnio 2–5 dalyse nurodytas užsienietis teisėto buvimo Lietuvos Respublikoje laikotarpiu gali dirbti Lietuvos Respublikoje, jeigu jis atitinka šio Įstatymo 58 straipsnio 6–10 ir 13 punktuose nustatytas atleidimo nuo pareigos įsigyti leidimą dirbti sąlygas.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2784](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11777
 
 3. Darbdavys gali sudaryti darbo sutartį tik su užsieniečiu, turinčiu leidimą dirbti, išskyrus šio Įstatymo 58 straipsnyje nurodytus atvejus.
 
-4. Užsienietis, kuriam išduota nacionalinė viza ar leidimas laikinai gyventi šio Įstatymo 44 straipsnyje nustatytu pagrindu, gali dirbti tik pas tą darbdavį, kuris įsipareigojo jį įdarbinti, ir atlikti tik tą darbo funkciją, kuriai pas tą darbdavį buvo įdarbintas, išskyrus šio Įstatymo 44 straipsnio 6 dalyje nurodytus atvejus. Užsienietis, kuriam leidimas laikinai gyventi išduotas šio Įstatymo 441 straipsnyje nustatytu pagrindu, gali pakeisti darbdavį šio Įstatymo 441 straipsnio 5 dalyje nustatyta tvarka. Jeigu darbdavys, įsipareigojęs užsienietį įdarbinti, nėra keičiamas, toks užsienietis gali dirbti pas kitą darbdavį. Reikalavimas dirbti tik pas tą darbdavį, kuris įsipareigojo užsienietį įdarbinti, ir atlikti tik tą darbo funkciją, kuriai pas tą darbdavį užsienietis buvo įdarbintas, netaikomas užsieniečiams, kuriems leidimas laikinai gyventi išduotas pagal šio Įstatymo 495 straipsnio 1 dalies 1 punktą.
+4. Užsienietis, kuriam išduota viza kaip atvykstančiam į Lietuvos Respubliką dirbti sezoninio darbo ar leidimas laikinai gyventi šio Įstatymo 44 straipsnyje nustatytu pagrindu, gali dirbti tik pas tą darbdavį, kuris įsipareigojo jį įdarbinti, ir atlikti tik tą darbo funkciją, kuriai pas tą darbdavį buvo įdarbintas, išskyrus šio Įstatymo 44 straipsnio 6 dalyje nurodytus atvejus. Užsienietis, kuriam leidimas laikinai gyventi išduotas šio Įstatymo 441 straipsnyje nustatytu pagrindu, gali pakeisti darbdavį šio Įstatymo 441 straipsnio 5 dalyje nustatyta tvarka. Jeigu darbdavys, įsipareigojęs užsienietį įdarbinti, nėra keičiamas, užsienietis, kuriam leidimas laikinai gyventi išduotas šio Įstatymo 441 straipsnyje nustatytu pagrindu, gali dirbti ir pas kitą darbdavį. Reikalavimas dirbti tik pas tą darbdavį, kuris įsipareigojo užsienietį įdarbinti, ir atlikti tik tą darbo funkciją, kuriai pas tą darbdavį užsienietis buvo įdarbintas, netaikomas užsieniečiams, kuriems leidimas laikinai gyventi išduotas pagal šio Įstatymo 495 straipsnio 1 dalies 1 punktą.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2784](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11777
 
-5. Užsieniečio darbo užmokestis negali būti mažesnis už tokį patį darbą pas tą patį darbdavį dirbančio Lietuvos Respublikos, kitos Europos Sąjungos valstybės narės ar Europos laisvosios prekybos asociacijos valstybės narės piliečio arba nuolat Lietuvos Respublikoje gyvenančio kito užsieniečio, o jeigu tokio darbuotojo nėra, užsieniečio darbo užmokestis negali būti mažesnis už Valstybės duomenų agentūros paskutinį paskelbtą kalendorinių metų vidutinį mėnesinį bruto darbo užmokestį šalies ūkyje (įtraukiant ir individualių įmonių darbo užmokesčio duomenis) pagal atitinkamą ekonominės veiklos rūšį. Jeigu Valstybės duomenų agentūros paskutinis paskelbtas kalendorinių metų vidutinis mėnesinis bruto darbo užmokestis šalies ūkyje (įtraukiant ir individualių įmonių darbo užmokesčio duomenis) pagal atitinkamą ekonominės veiklos rūšį yra didesnis negu paskutinis paskelbtas kalendorinių metų vidutinis mėnesinis BDU dydis, taikomas reikalavimas mokėti darbo užmokestį, ne mažesnį negu Valstybės duomenų agentūros paskutinis paskelbtas kalendorinių metų vidutinis mėnesinis bruto darbo užmokestis šalies ūkyje (įtraukiant ir individualių įmonių darbo užmokesčio duomenis) pagal atitinkamą ekonominės veiklos rūšį.
+5. Užsieniečio darbo užmokestis negali būti mažesnis už tokį patį darbą pas tą patį darbdavį dirbančio Lietuvos Respublikos, kitos Europos Sąjungos valstybės narės ar Europos laisvosios prekybos asociacijos valstybės narės piliečio ar kito nuolat Lietuvos Respublikoje gyvenančio užsieniečio, o jeigu tokio darbuotojo nėra, užsieniečio darbo užmokestis negali būti mažesnis už Valstybės duomenų agentūros paskutinį paskelbtą kalendorinių metų vidutinį mėnesinį bruto darbo užmokestį šalies ūkyje (įtraukiant ir individualių įmonių darbo užmokesčio duomenis) pagal atitinkamą ekonominės veiklos rūšį. Jeigu Valstybės duomenų agentūros paskutinis paskelbtas kalendorinių metų vidutinis mėnesinis bruto darbo užmokestis šalies ūkyje (įtraukiant ir individualių įmonių darbo užmokesčio duomenis) pagal atitinkamą ekonominės veiklos rūšį yra didesnis negu paskutinis paskelbtas kalendorinių metų vidutinis mėnesinis BDU dydis, taikomas reikalavimas mokėti darbo užmokestį, ne mažesnį negu Valstybės duomenų agentūros paskutinis paskelbtas kalendorinių metų vidutinis mėnesinis bruto darbo užmokestis šalies ūkyje (įtraukiant ir individualių įmonių darbo užmokesčio duomenis) pagal atitinkamą ekonominės veiklos rūšį.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2673](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-05-30, paskelbta TAR 2024-06-07, i. k. 2024-10549
+[Nr. XIV-2784](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11777
 
 6. Užsieniečio darbo santykius reglamentuoja Lietuvos Respublikos darbo kodeksas, šis Įstatymas ir Europos Sąjungos teisės aktai.
 
@@ -2592,7 +2646,9 @@ Straipsnio dalies pakeitimai:
 
 3. Užsieniečiui, kuris dirba Lietuvos Respublikoje sezoninį darbą, leidimo dirbti galiojimas gali būti pratęstas, jeigu jis pratęsia darbo sutartį su tuo pačiu darbdaviu, arba gali būti išduotas naujas leidimas dirbti, jeigu užsienietis pageidauja pakeisti darbdavį, kai nėra viršijamas šio Įstatymo 61 straipsnio 2 dalyje nurodytas ilgiausias leidimo dirbti galiojimo terminas. Užsienietis gali tik po vieną kartą pratęsti darbo sutartį su tuo pačiu darbdaviu arba pakeisti darbdavį.
 
-4. Lietuvos Respublikos valstybinė darbo inspekcija prie Socialinės apsaugos ir darbo ministerijos prižiūri, ar užsieniečiui leidimo dirbti sezoninį darbą galiojimo laikotarpiu suteikta gyvenamoji patalpa atitinka šio straipsnio 1 dalies 4 punkte nustatytus reikalavimus.
+4. Valstybinė darbo inspekcija prižiūri, ar užsieniečiui leidimo dirbti sezoninį darbą galiojimo laikotarpiu suteikta gyvenamoji patalpa atitinka šio straipsnio 1 dalies 4 punkte nustatytus reikalavimus.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2784](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11777
 
 5. Leidimų dirbti sezoninį darbą užsieniečiams išdavimo tvarką ir sezoninių darbų sąrašą nustato socialinės apsaugos ir darbo ministras.
 
@@ -2605,7 +2661,9 @@ Straipsnio pakeitimai:
 
 1) užsieniečio įdarbinimas neatitinka Lietuvos Respublikos darbo rinkos poreikių;
 
-2) užsienietis neatitinka leidimo dirbti išdavimo sąlygų, nustatytų šio Įstatymo 57 straipsnio 2 dalyje ar 621 straipsnio 1 dalyje;
+2) užsienietis neatitinka leidimo dirbti išdavimo sąlygų, nustatytų šio Įstatymo 57 straipsnio 1 dalies 2 punkte ar 621 straipsnio 1 dalyje;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2784](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11777
 
 3) užsieniečio darbo užmokestis neatitinka šio Įstatymo 62 straipsnio 5 dalyje nurodyto dydžio;
 
@@ -2613,7 +2671,9 @@ Straipsnio pakeitimai:
 
 5) darbdavys, kuris įsipareigoja įdarbinti užsienietį pagal darbo sutartį, arba bent vienas iš darbdavių, kuris įsipareigoja įdarbinti užsienietį pagal darbo keliems darbdaviams sutartį, yra likviduojamas, bankrutuojantis arba nevykdo ekonominės veiklos;
 
-6) darbdavys, kuris įsipareigoja įdarbinti užsienietį pagal darbo sutartį, arba bent vienas iš darbdavių, kuris įsipareigoja įdarbinti užsienietį pagal darbo keliems darbdaviams sutartį, turi didesnę negu vieno bazinės socialinės išmokos dydžio mokestinę nepriemoką Lietuvos Respublikos valstybės biudžetui, savivaldybių biudžetams ar fondams, į kuriuos mokamus mokesčius administruoja Valstybinė mokesčių inspekcija, ar Valstybinio socialinio draudimo fondo biudžetui (išskyrus atvejus, kai mokesčių, delspinigių, baudų mokėjimas išdėstytas dalimis ar atidėtas Lietuvos Respublikos teisės aktų nustatyta tvarka arba dėl šių mokesčių, delspinigių, baudų vyksta mokestinis ginčas);
+6) darbdavys, kuris įsipareigoja įdarbinti užsienietį pagal darbo sutartį, arba bent vienas iš darbdavių, kuris įsipareigoja įdarbinti užsienietį pagal darbo keliems darbdaviams sutartį, turi didesnę negu vieno bazinės socialinės išmokos dydžio mokestinę nepriemoką Lietuvos Respublikos valstybės biudžetui, savivaldybių biudžetams ar fondams, į kuriuos mokamus mokesčius administruoja Valstybinė mokesčių inspekcija, ar valstybės socialinių fondų biudžetams (išskyrus atvejus, kai mokesčių, delspinigių, baudų mokėjimas išdėstytas dalimis ar atidėtas Lietuvos Respublikos teisės aktų nustatyta tvarka arba dėl šių mokesčių, delspinigių, baudų vyksta mokestinis ginčas);
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2784](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11777
 
 7) pateikti suklastoti dokumentai arba juose yra tikrovės neatitinkančių duomenų;
 
@@ -2638,9 +2698,10 @@ Straipsnio punkto naikinimas:
 Straipsnio punkto pakeitimai:
 [Nr. XIII-1864](../../pakeitimai/2015/XI-392--2015-03-01.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00220
 
-5) nustatoma, kad užsienietis neatitinka leidimo dirbti išdavimo sąlygų, nustatytų šio Įstatymo 57 straipsnio 2 dalyje ar 621 straipsnio 1 dalyje;
+5) nustatoma, kad užsienietis neatitinka leidimo dirbti išdavimo sąlygų, nustatytų šio Įstatymo 57 straipsnio 1 dalies 2 punkte ar 621 straipsnio 1 dalyje;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-3412](../../pakeitimai/2015/XI-392--2015-03-01.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24582
+[Nr. XIV-2784](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11777
 
 6) darbdavys, kuris įsipareigojo įdarbinti užsienietį pagal darbo sutartį, arba bent vienas iš darbdavių, kuris įsipareigojo įdarbinti užsienietį pagal darbo keliems darbdaviams sutartį, yra bausti už leidimą dirbti nelegalų darbą ar nedeklaruotą darbą, ar užsieniečių įdarbinimo tvarkos pažeidimus pagal Užimtumo įstatymo nuostatas ir nuo dienos, kurią skirta nuobauda baigta vykdyti, praėjo mažiau kaip vieneri metai arba per pastaruosius 5 metus yra įsiteisėjęs apkaltinamasis teismo nuosprendis dėl Lietuvos Respublikoje nelegaliai esančių trečiųjų šalių piliečių darbo, arba darbdavio, kuris įsipareigoja įdarbinti užsienietį pagal darbo sutartį, arba bent vieno iš darbdavių, kurie įsipareigoja įdarbinti užsienietį pagal darbo keliems darbdaviams sutartį, vadovas ar vadovo įgaliotas asmuo buvo bausti už leidimą dirbti nelegalų darbą, nedeklaruotą darbą ar užsieniečių įdarbinimo tvarkos pažeidimus pagal Užimtumo įstatymo nuostatas ir (arba) buvo skirta administracinė nuobauda pagal Administracinių nusižengimų kodeksą už nelegalų darbą, ir nuo dienos, kurią skirta bauda sumokėta ar įpareigojimas įvykdytas, praėjo mažiau kaip vieneri metai;
 Straipsnio punkto pakeitimai:
@@ -2652,7 +2713,9 @@ Straipsnio punkto pakeitimai:
 
 8) panaikinama užsieniečio viza, kuri buvo išduota leidimo dirbti pagrindu;
 
-9) pasibaigus teisėto buvimo Lietuvos Respublikoje laikotarpiui, šio Įstatymo 11 straipsnio 2–5 dalyse nurodytas užsienietis negavo dokumento, patvirtinančio jo teisę būti arba gyventi Lietuvos Respublikoje;
+9) Neteko galios nuo 2024-07-01
+Straipsnio punkto naikinimas:
+[Nr. XIV-2784](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11777
 Papildyta straipsnio punktu:
 [Nr. XIII-3412](../../pakeitimai/2015/XI-392--2015-03-01.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24582
 
@@ -3435,7 +3498,9 @@ Papildyta straipsnio punktu:
 
 95 straipsnis. Asmens dokumentų išdavimas užsieniečiams, kuriems suteikta laikinoji apsauga
 
-1. Užsieniečiams, kuriems suteikta laikinoji apsauga, Migracijos departamentas išduoda leidimus laikinai gyventi arba šio Įstatymo 92 straipsnio 1 dalyje nurodytame Lietuvos Respublikos Vyriausybės nutarime nustatytomis sąlygomis – skaitmeninį dokumentą, suteikiantį užsieniečiui teisę laikinai gyventi Lietuvos Respublikoje ir patvirtinantį suteiktą laikinąją apsaugą, kurio išdavimo tvarką nustato vidaus reikalų ministras.
+1. Užsieniečiams, kuriems suteikta laikinoji apsauga, Migracijos departamentas išduoda arba keičia leidimus laikinai gyventi ar šio Įstatymo 92 straipsnio 1 dalyje nurodytame Lietuvos Respublikos Vyriausybės nutarime nustatytomis sąlygomis išduoda arba keičia skaitmeninį dokumentą, suteikiantį užsieniečiui teisę laikinai gyventi Lietuvos Respublikoje ir patvirtinantį suteiktą laikinąją apsaugą, kurio išdavimo tvarką nustato vidaus reikalų ministras. Šis skaitmeninis dokumentas prilyginamas leidimui laikinai gyventi.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2784](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11777
 
 2. Užsieniečiams, kuriems suteikta laikinoji apsauga, tačiau vis dar esantiems užsienio valstybės teritorijoje, Migracijos departamentas išduoda vidaus reikalų ministro nustatytos formos kelionės dokumentą atvykti į Lietuvos Respubliką.
 
@@ -3517,11 +3582,14 @@ Straipsnio pakeitimai:
 
 100 straipsnis. Leidimo gyventi šalyje kortelės išdavimas ir keitimas
 
-Prašymas išduoti ar pakeisti leidimo gyventi šalyje kortelę turi būti išnagrinėtas ir šis dokumentas turi būti išduotas, pakeistas arba atsisakyta jį išduoti ar pakeisti ne vėliau kaip per vieną mėnesį nuo prašymo pateikimo Migracijos departamentui dienos.
+1. Prašymas išduoti ar pakeisti leidimo gyventi šalyje kortelę turi būti išnagrinėtas ir šis dokumentas turi būti išduotas, pakeistas arba atsisakyta jį išduoti ar pakeisti ne vėliau kaip per vieną mėnesį nuo prašymo pateikimo Migracijos departamentui dienos.
+
+2. Jeigu kyla pagrįstų įtarimų dėl Europos Sąjungos valstybės narės piliečio šeimos nario, kuris nėra Europos Sąjungos valstybės narės pilietis, keliamos grėsmės valstybės saugumui, Migracijos departamentas, nagrinėdamas prašymą dėl leidimo gyventi šalyje kortelės išdavimo ar pakeitimo, gali kreiptis į Valstybės saugumo departamentą dėl grėsmės valstybės saugumui įvertinimo. Tokiu atveju Migracijos departamentas sustabdo sprendimo dėl leidimo gyventi šalyje kortelės išdavimo ar pakeitimo priėmimo terminą, kol bus gauta Valstybės saugumo departamento išvada dėl grėsmės valstybės saugumui, bet ne ilgiau kaip 2 mėnesiams. Apie sprendimo priėmimo termino sustabdymą užsienietis informuojamas raštu ne vėliau kaip per 2 darbo dienas nuo sprendimo priėmimo termino sustabdymo dienos.
 
 Straipsnio pakeitimai:
 [Nr. XIII-1864](../../pakeitimai/2015/XI-392--2015-03-01.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00220
 [Nr. XIV-2673](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-05-30, paskelbta TAR 2024-06-07, i. k. 2024-10549
+[Nr. XIV-2784](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11777
 
 101 straipsnis. Europos Sąjungos valstybės narės piliečio ir jo šeimos nario teisės laikinai gyventi Lietuvos Respublikoje pagrindai
 
@@ -3585,9 +3653,10 @@ Straipsnio pakeitimai:
 
 1. Europos Sąjungos valstybės narės piliečiams ir jų šeimos nariams, kurie ketina dirbti Lietuvos Respublikoje, nereikia įsigyti leidimo dirbti.
 
-2. Darbdavys arba įmonė, į kurią Europos Sąjungos valstybės narės pilietis ar Europos Sąjungos valstybės narės piliečio šeimos narys komandiruojamas laikinai dirbti, arba fizinis asmuo, pas kurį Europos Sąjungos valstybės narės pilietis ar Europos Sąjungos valstybės narės piliečio šeimos narys komandiruojamas laikinai dirbti, teikia informaciją apie įdarbintą arba komandiruotą laikinai dirbti Europos Sąjungos valstybės narės pilietį ar Europos Sąjungos valstybės narės piliečio šeimos narį Valstybinei darbo inspekcijai prie Socialinės apsaugos ir darbo ministerijos ir Užimtumo tarnybai šio Įstatymo 62 straipsnio 8 dalyje nustatyta tvarka.
+2. Darbdavys arba įmonė, į kurią Europos Sąjungos valstybės narės pilietis ar Europos Sąjungos valstybės narės piliečio šeimos narys komandiruojamas laikinai dirbti, arba fizinis asmuo, pas kurį Europos Sąjungos valstybės narės pilietis ar Europos Sąjungos valstybės narės piliečio šeimos narys komandiruojamas laikinai dirbti, teikia informaciją apie įdarbintą arba komandiruotą laikinai dirbti Europos Sąjungos valstybės narės pilietį ar Europos Sąjungos valstybės narės piliečio šeimos narį Valstybinei darbo inspekcijai ir Užimtumo tarnybai šio Įstatymo 62 straipsnio 8 dalyje nustatyta tvarka.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1277](../../pakeitimai/2015/XI-392--2015-03-01.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15427
+[Nr. XIV-2784](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11777
 
 Straipsnio pakeitimai:
 [Nr. XIII-3412](../../pakeitimai/2015/XI-392--2015-03-01.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24582
@@ -3703,11 +3772,14 @@ Straipsnio pakeitimai:
 
 1052 straipsnis. Leidimo nuolat gyventi šalyje kortelės išdavimas ir keitimas
 
-Prašymas išduoti ar pakeisti leidimo nuolat gyventi šalyje kortelę turi būti išnagrinėtas ir šis dokumentas turi būti išduotas, pakeistas arba atsisakyta jį išduoti ar pakeisti ne vėliau kaip per vieną mėnesį nuo prašymo pateikimo Migracijos departamentui dienos.
+1. Prašymas išduoti ar pakeisti leidimo nuolat gyventi šalyje kortelę turi būti išnagrinėtas ir šis dokumentas turi būti išduotas, pakeistas arba atsisakyta jį išduoti ar pakeisti ne vėliau kaip per vieną mėnesį nuo prašymo pateikimo Migracijos departamentui dienos.
+
+2. Jeigu kyla pagrįstų įtarimų dėl Europos Sąjungos valstybės narės piliečio šeimos nario, kuris nėra Europos Sąjungos valstybės narės pilietis, keliamos grėsmės valstybės saugumui, Migracijos departamentas, nagrinėdamas prašymą dėl leidimo nuolat gyventi šalyje kortelės išdavimo ar pakeitimo, gali kreiptis į Valstybės saugumo departamentą dėl grėsmės valstybės saugumui įvertinimo. Tokiu atveju Migracijos departamentas sustabdo sprendimo dėl leidimo nuolat gyventi šalyje kortelės išdavimo ar pakeitimo priėmimo terminą, kol bus gauta Valstybės saugumo departamento išvada dėl grėsmės valstybės saugumui, bet ne ilgiau kaip 2 mėnesiams. Apie sprendimo priėmimo termino sustabdymą užsienietis informuojamas raštu ne vėliau kaip per 2 darbo dienas nuo sprendimo priėmimo termino sustabdymo dienos.
 
 Straipsnio pakeitimai:
 [Nr. XIII-1864](../../pakeitimai/2015/XI-392--2015-03-01.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00220
 [Nr. XIV-2673](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-05-30, paskelbta TAR 2024-06-07, i. k. 2024-10549
+[Nr. XIV-2784](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11777
 
 1053 straipsnis. Teisės gyventi Lietuvos Respublikoje pažymėjimo, leidimo gyventi šalyje kortelės ar leidimo nuolat gyventi šalyje kortelės keitimo pagrindai
 
@@ -4329,9 +4401,10 @@ Straipsnio dalies pakeitimai:
 
 2. Sprendimo dėl užsieniečio išsiuntimo iš Lietuvos Respublikos vykdymas sustabdomas, jeigu:
 
-1) atitinkamam administraciniam teismui priėmus nutartį dėl reikalavimo užtikrinimo priemonių taikymo, kai sprendimas dėl užsieniečio išsiuntimo iš Lietuvos Respublikos apskundžiamas teismui, išskyrus atvejus, kai užsienietis turi būti išsiųstas dėl jo keliamos grėsmės valstybės saugumui ar viešajai tvarkai, o Europos Sąjungos valstybės narės pilietis, jo šeimos narys arba kitas asmuo, kuris pagal Europos Sąjungos teisės aktus naudojasi laisvo asmenų judėjimo teise, – dėl jo keliamos labai rimtos grėsmės valstybės saugumui;
+1) Regionų administraciniam teismui priėmus nutartį dėl reikalavimo užtikrinimo priemonių taikymo, kai sprendimas dėl užsieniečio išsiuntimo iš Lietuvos Respublikos apskundžiamas teismui, išskyrus atvejus, kai užsienietis turi būti išsiųstas dėl jo keliamos grėsmės valstybės saugumui ar viešajai tvarkai, o Europos Sąjungos valstybės narės pilietis, jo šeimos narys arba kitas asmuo, kuris pagal Europos Sąjungos teisės aktus naudojasi laisvo asmenų judėjimo teise, – dėl jo keliamos labai rimtos grėsmės valstybės saugumui;
 Straipsnio punkto pakeitimai:
 [Nr. XII-2080](../../pakeitimai/2015/XI-392--2015-03-01.md), 2015-11-26, paskelbta TAR 2015-11-27, i. k. 2015-18919
+[Nr. XIV-2784](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11777
 
 2) užsienietį atsisako priimti užsienio valstybė, į kurią jis gali būti išsiųstas;
 
@@ -4439,10 +4512,11 @@ Straipsnio pakeitimai:
 
 133 straipsnis. Draudimas atvykti į Lietuvos Respubliką
 
-1. Užsieniečiui, kuriam buvo atsisakyta išduoti kelionės leidimą ar jis buvo panaikintas ar atšauktas dėl vienos ar kelių priežasčių, nustatytų Reglamento (ES) 2018/1240 37 straipsnio 1 dalies a–e punktuose, arba kuriam buvo atsisakyta išduoti vizą ar ji buvo panaikinta, ar atšaukta Šengeno viza, arba kuriam buvo atsisakyta išduoti leidimą gyventi ar jis buvo panaikintas, užsieniečiui, kuris buvo neįleistas į Lietuvos Respubliką, įpareigotas išvykti iš Lietuvos Respublikos, grąžintas į užsienio valstybę, perduotas užsienio valstybei pagal Lietuvos Respublikos sudarytą tarptautinę sutartį dėl neteisėtai esančių asmenų grąžinimo (readmisijos) arba bandė neteisėtai išvykti iš Lietuvos Respublikos ar išvyko iš jos, arba užsieniečiui, kuris neturi teisės gyventi Lietuvos Respublikoje ir nevykdo įsipareigojimų muitinei ar nesumokėjo Lietuvos Respublikos įstatymų nustatyta tvarka skirtos (skirtų) baudos (baudų), gali būti uždrausta atvykti į Lietuvos Respubliką ne ilgesniam kaip 5 metų laikotarpiui.
+1. Užsieniečiui, kuriam buvo atsisakyta išduoti kelionės leidimą ar jis buvo panaikintas ar atšauktas dėl vienos ar kelių priežasčių, nustatytų Reglamento (ES) 2018/1240 37 straipsnio 1 dalies a–e punktuose, arba kuriam buvo atsisakyta išduoti vizą ar ji buvo panaikinta, ar atšaukta Šengeno viza, arba kuriam buvo atsisakyta išduoti leidimą gyventi ar jis buvo panaikintas, užsieniečiui, kuris buvo neįleistas į Lietuvos Respubliką, įpareigotas išvykti iš Lietuvos Respublikos, grąžintas į užsienio valstybę, perduotas užsienio valstybei pagal Lietuvos Respublikos sudarytą tarptautinę sutartį dėl neteisėtai esančių asmenų grąžinimo (readmisijos) arba bandė neteisėtai išvykti iš Lietuvos Respublikos ar išvyko iš jos, arba užsieniečiui, kuris neturi teisės gyventi Lietuvos Respublikoje ir nevykdo įsipareigojimų muitinei, nesumokėjo Lietuvos Respublikos įstatymų nustatyta tvarka skirtos (skirtų) baudos (baudų) arba nepateikė bent vienos iš privalomų teikti mokesčių deklaracijų, gali būti uždrausta atvykti į Lietuvos Respubliką ne ilgesniam kaip 5 metų laikotarpiui.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1864](../../pakeitimai/2015/XI-392--2015-03-01.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00220
 [Nr. XIV-893](../../pakeitimai/2015/XI-392--2015-03-01.md), 2022-01-11, paskelbta TAR 2022-01-19, i. k. 2022-00750
+[Nr. XIV-2784](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11777
 
 11. Užsieniečiui, kuriam buvo atsisakyta išduoti vizą ar ji buvo panaikinta arba kuriam buvo atsisakyta išduoti leidimą gyventi ar jis buvo panaikintas, nustačius, kad užsieniečio sudaryta santuoka, registruota partnerystė ar įvaikinimas fiktyvūs arba kad įmonė, kurios dalyvis ar vadovas yra užsienietis, priimančioji įmonė, įsteigta Lietuvos Respublikoje, į kurią užsienietis perkeltas įmonės viduje, ar priimantysis subjektas yra fiktyvūs, uždraudžiama atvykti į Lietuvos Respubliką ne ilgesniam kaip penkerių metų laikotarpiui.
 Papildyta straipsnio dalimi:
@@ -4538,7 +4612,9 @@ Straipsnio pakeitimai:
 
 137 straipsnis. Skundo padavimas
 
-1. Skundas dėl sprendimo, priimto pagal šį Įstatymą, gali būti paduotas atitinkamam administraciniam teismui Administracinių bylų teisenos įstatymo nustatyta tvarka ir sąlygomis, išskyrus šiame Įstatyme numatytus atvejus.
+1. Skundas dėl sprendimo, priimto pagal šį Įstatymą, gali būti paduotas Regionų administraciniam teismui Administracinių bylų teisenos įstatymo nustatyta tvarka ir sąlygomis, išskyrus šiame Įstatyme numatytus atvejus.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2784](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11777
 
 2. Skundą dėl sprendimo, priimto pagal šį Įstatymą, jeigu sprendimas buvo priimtas nagrinėjant pateiktą prašymą pagal šio Įstatymo 67 straipsnio 2 dalį, gali paduoti užsienietis, pateikęs prašymą savo ir kitų šeimos narių vardu, arba bet kuris pilnametis tos šeimos narys.
 Straipsnio dalies pakeitimai:
@@ -4546,23 +4622,23 @@ Straipsnio dalies pakeitimai:
 
 138 straipsnis. Skundo padavimo terminas
 
-1. Užsienietis skundą dėl sprendimo, priimto pagal šį Įstatymą, išskyrus šio straipsnio 2 dalyje nurodytus atvejus, gali paduoti atitinkamam apygardos administraciniam teismui per 14 dienų nuo sprendimo įteikimo dienos.
+1. Užsienietis skundą dėl sprendimo, priimto pagal šį Įstatymą, išskyrus šio straipsnio 2 dalyje nurodytus atvejus, gali paduoti Regionų administraciniam teismui per 14 dienų nuo sprendimo įteikimo dienos.
 
-2. Prieglobsčio prašytojas skundą dėl sprendimo nesuteikti prieglobsčio, priimto išnagrinėjus prašymą suteikti prieglobstį iš esmės skubos tvarka, ir dėl sprendimo, priimto pagal šio Įstatymo 77 straipsnio 2 dalį, gali paduoti atitinkamam apygardos administraciniam teismui per 7 dienas nuo atitinkamo sprendimo įteikimo dienos.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-506](../../pakeitimai/2015/XI-392--2015-03-01.md), 2021-07-13, paskelbta TAR 2021-07-22, i. k. 2021-16266
-[Nr. XIV-816](../../pakeitimai/2015/XI-392--2015-03-01.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27706
+2. Prieglobsčio prašytojas skundą dėl sprendimo nesuteikti prieglobsčio, priimto išnagrinėjus prašymą suteikti prieglobstį iš esmės skubos tvarka, ir dėl sprendimo, priimto pagal šio Įstatymo 77 straipsnio 2 dalį, gali paduoti Regionų administraciniam teismui per 7 dienas nuo atitinkamo sprendimo įteikimo dienos.
 
-Straipsnio pakeitimai:
-Nr. X-924, 2006-11-28, Žin., 2006, Nr. 137-5199 (2006-12-16)
+3. Kol nėra pasibaigęs sprendimo panaikinti leidimą laikinai gyventi apskundimo ir nutarties dėl reikalavimo užtikrinimo priemonių dėl apskųsto sprendimo vykdymo sustabdymo priėmimo terminas, o kai skundas paduotas, kol nėra išspręstas skundo priėmimo teisme klausimas, sprendimo vykdymas sustabdomas, išskyrus atvejus, kai sprendimas priimtas dėl užsieniečio keliamos grėsmės valstybės saugumui.
+
 Straipsnio pakeitimai:
 [Nr. XIII-3412](../../pakeitimai/2015/XI-392--2015-03-01.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24582
+[Nr. XIV-2784](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11777
 
 139 straipsnis. Apskųsto sprendimo vykdymo sustabdymas
 
 1. Apskųsto sprendimo vykdymas sustabdomas, kai:
 
-1) panaikinamas užsieniečio leidimas gyventi, išskyrus atvejus, kai sprendimas panaikinti leidimą laikinai gyventi priimtas šio Įstatymo 50 straipsnio 1 dalies 14 punkte nurodytu pagrindu, o leidimas nuolat gyventi – šio Įstatymo 54 straipsnio 1 dalies 2 ar 21 punkte nurodytais pagrindais;
+1) Neteko galios nuo 2024-07-01
+Straipsnio punkto naikinimas:
+[Nr. XIV-2784](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11777
 
 2) užsieniečio, atvykusio į Lietuvos Respubliką iš saugios trečiosios valstybės, prašymas suteikti prieglobstį nenagrinėjamas ir jis grąžinamas arba išsiunčiamas iš Lietuvos Respublikos į saugią trečiąją valstybę;
 
@@ -4576,9 +4652,10 @@ Straipsnio dalies pakeitimai:
 [Nr. XIV-506](../../pakeitimai/2015/XI-392--2015-03-01.md), 2021-07-13, paskelbta TAR 2021-07-22, i. k. 2021-16266
 [Nr. XIV-816](../../pakeitimai/2015/XI-392--2015-03-01.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27706
 
-2. Šio straipsnio 1 dalyje nenustatytais atvejais apskųsto sprendimo vykdymas gali būti sustabdomas atitinkamo administracinio teismo nutartimi dėl reikalavimo užtikrinimo priemonių. Teismas nutartį dėl reikalavimo užtikrinimo priemonių, kai skundas pateiktas šio Įstatymo 138 straipsnio 2 dalyje nustatytais atvejais, priima ne vėliau kaip per 2 dienas nuo prašymo taikyti tokias priemones gavimo dienos, o jeigu toks prašymas pateikiamas kartu su skundu, – nuo skundo gavimo dienos.
+2. Šio straipsnio 1 dalyje nenustatytais atvejais apskųsto sprendimo vykdymas gali būti sustabdomas Regionų administracinio teismo nutartimi dėl reikalavimo užtikrinimo priemonių. Teismas nutartį dėl reikalavimo užtikrinimo priemonių, kai skundas pateiktas šio Įstatymo 138 straipsnio 2 dalyje nustatytais atvejais, priima ne vėliau kaip per 2 dienas nuo prašymo taikyti tokias priemones gavimo dienos, o jeigu toks prašymas pateikiamas kartu su skundu, – nuo skundo gavimo dienos.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-3412](../../pakeitimai/2015/XI-392--2015-03-01.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24582
+[Nr. XIV-2784](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11777
 
 [Nr. XI-1786](../../pakeitimai/2011/XI-1786.md), 2011-12-08, Žin., 2011, Nr. 156-7384 (2011-12-22)
 [Nr. XI-2189](../../pakeitimai/2012/XI-2189.md), 2012-06-30, Žin., 2012, Nr. 85-4450 (2012-07-19)
@@ -4619,9 +4696,13 @@ Straipsnio pakeitimai:
 
 1401 straipsnis. Skundų dėl užsieniečiui išduoto leidimo gyventi ar teisės gyventi Lietuvos Respublikoje, pabėgėlio statuso, papildomos arba laikinosios apsaugos panaikinimo dėl užsieniečio keliamos grėsmės valstybės saugumui, viešajai tvarkai ar visuomenei nagrinėjimas
 
-1. Užsienietis, gavęs šio Įstatymo 4 straipsnio 6, 7 arba 8 dalyje nurodytą sprendimą panaikinti jam išduotą leidimą gyventi ar jo teisę gyventi Lietuvos Respublikoje arba panaikinti jam suteiktą pabėgėlio statusą, papildomą arba laikinąją apsaugą, turi teisę jį skųsti pirmosios instancijos administraciniam teismui per 14 kalendorinių dienų nuo sprendimo įteikimo dienos.
+1. Užsienietis, gavęs šio Įstatymo 4 straipsnio 6, 7 arba 8 dalyje nurodytą sprendimą panaikinti jam išduotą leidimą gyventi ar jo teisę gyventi Lietuvos Respublikoje arba panaikinti jam suteiktą pabėgėlio statusą, papildomą arba laikinąją apsaugą, turi teisę jį skųsti Regionų administraciniam teismui per 14 kalendorinių dienų nuo sprendimo įteikimo dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2784](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11777
 
-2. Bylos dėl leidimo gyventi ar teisės gyventi Lietuvos Respublikoje, pabėgėlio statuso, papildomos arba laikinosios apsaugos panaikinimo nagrinėjimas pirmosios instancijos administraciniame teisme turi būti užbaigtas ir sprendimas turi būti priimtas ne vėliau kaip per 2 mėnesius nuo skundo priėmimo dienos.
+2. Bylos dėl leidimo gyventi ar teisės gyventi Lietuvos Respublikoje, pabėgėlio statuso, papildomos arba laikinosios apsaugos panaikinimo nagrinėjimas Regionų administraciniame teisme turi būti užbaigtas ir sprendimas turi būti priimtas ne vėliau kaip per 2 mėnesius nuo skundo priėmimo dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2784](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11777
 
 3. Šio straipsnio 2 dalyje nurodytas teismo sprendimas gali būti skundžiamas apeliacine tvarka Lietuvos vyriausiajam administraciniam teismui per 14 kalendorinių dienų nuo sprendimo paskelbimo.
 
@@ -4688,7 +4769,9 @@ Straipsnio punkto pakeitimai:
 
 7) yra rimtas pagrindas manyti, kad užsienietis yra susijęs su neteisėtomis finansinėmis operacijomis, korupcinio pobūdžio nusikalstama veika ar pinigų plovimo požymius atitinkančia nusikalstama veika, kaip tai apibrėžta Lietuvos Respublikos įstatymuose, tarptautinėse sutartyse arba kituose tarptautinės teisės šaltiniuose;
 
-8) užsienietis turi didesnę negu vieno bazinės socialinės išmokos dydžio mokestinę nepriemoką Lietuvos Respublikos valstybės biudžetui, savivaldybių biudžetams ar fondams, į kuriuos mokamus mokesčius administruoja Valstybinė mokesčių inspekcija, ar Valstybinio socialinio draudimo fondo biudžetui (išskyrus atvejus, kai užsieniečiui mokesčių, delspinigių, baudų mokėjimas išdėstytas dalimis ar atidėtas Lietuvos Respublikos teisės aktų nustatyta tvarka arba dėl šių mokesčių, delspinigių, baudų vyksta mokestinis ginčas), nevykdo įsipareigojimų muitinei arba yra nesumokėjęs Lietuvos Respublikos įstatymų nustatyta tvarka skirtos baudos (baudų), kurios (kurių) dydis (suma) didesnis (didesnė) negu vienas bazinės socialinės išmokos dydis (išskyrus atvejus, kai baudų mokėjimas išdėstytas dalimis ar atidėtas Lietuvos Respublikos teisės aktų nustatyta tvarka arba dėl baudų vyksta ginčas).
+8) užsienietis turi didesnę negu vieno bazinės socialinės išmokos dydžio mokestinę nepriemoką Lietuvos Respublikos valstybės biudžetui, savivaldybių biudžetams ar fondams, į kuriuos mokamus mokesčius administruoja Valstybinė mokesčių inspekcija, ar valstybės socialinių fondų biudžetams (išskyrus atvejus, kai užsieniečiui mokesčių, delspinigių, baudų mokėjimas išdėstytas dalimis ar atidėtas Lietuvos Respublikos teisės aktų nustatyta tvarka arba dėl šių mokesčių, delspinigių, baudų vyksta mokestinis ginčas), nevykdo įsipareigojimų muitinei arba yra nesumokėjęs Lietuvos Respublikos įstatymų nustatyta tvarka skirtos baudos (baudų), kurios (kurių) dydis (suma) didesnis (didesnė) negu vienas bazinės socialinės išmokos dydis (išskyrus atvejus, kai baudų mokėjimas išdėstytas dalimis ar atidėtas Lietuvos Respublikos teisės aktų nustatyta tvarka arba dėl baudų vyksta ginčas).
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2784](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11777
 
 2. E. rezidento statusas panaikinamas užsienietį išregistravus iš Užsieniečių registro. Sprendimą dėl e. rezidento statuso panaikinimo priima Migracijos departamentas.
 
@@ -4934,7 +5017,9 @@ SPRENDIMŲ DĖL PRAŠYMO SUTEIKTI PRIEGLOBSTĮ, GRĄŽINIMO, IŠSIUNTIMO IR UŽD
 Straipsnio numeracijos pakeitimas:
 [Nr. XIV-1277](../../pakeitimai/2015/XI-392--2015-03-01.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15427
 
-1. Skundas dėl sprendimų, nurodytų šio Įstatymo 77 straipsnio 1 dalyje, 86 straipsnio 3 dalyje, 87 straipsnio 3 dalyje, 125, 126 ir 133 straipsniuose, gali būti paduotas atitinkamam apygardos administraciniam teismui per 7 dienas nuo sprendimo įteikimo dienos.
+1. Skundas dėl sprendimų, nurodytų šio Įstatymo 77 straipsnio 1 dalyje, 86 straipsnio 3 dalyje, 87 straipsnio 3 dalyje, 125, 126 ir 133 straipsniuose, gali būti paduotas Regionų administraciniam teismui per 7 dienas nuo sprendimo įteikimo dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2784](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11777
 
 2. Teismo sprendimas, priimtas dėl šio straipsnio 1 dalyje nurodyto sprendimo, gali būti skundžiamas Lietuvos vyriausiajam administraciniam teismui per 14 dienų nuo sprendimo paskelbimo Administracinių bylų teisenos įstatymo nustatyta tvarka.
 
@@ -4942,15 +5027,20 @@ Straipsnio numeracijos pakeitimas:
 Straipsnio numeracijos pakeitimas:
 [Nr. XIV-1277](../../pakeitimai/2015/XI-392--2015-03-01.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15427
 
-1. Apskųsto sprendimo vykdymas sustabdomas šio Įstatymo 139 straipsnio 1 dalies 1, 4 ir 5 punktuose nurodytais atvejais.
+1. Apskųsto sprendimo vykdymas sustabdomas šio Įstatymo 139 straipsnio 1 dalies 4 ir 5 punktuose nurodytais atvejais.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2784](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11777
 
-2. Šio straipsnio 1 dalyje nenustatytu atveju apskųsto sprendimo vykdymas gali būti sustabdomas atitinkamo administracinio teismo nutartimi dėl reikalavimo užtikrinimo priemonių. Teismas nutartį dėl reikalavimo užtikrinimo priemonių priima ne vėliau kaip per 2 dienas nuo prašymo taikyti tokias priemones gavimo dienos, o jeigu toks prašymas pateikiamas kartu su skundu, – nuo skundo gavimo dienos.
+2. Šio straipsnio 1 dalyje nenustatytu atveju apskųsto sprendimo vykdymas gali būti sustabdomas Regionų administracinio teismo nutartimi dėl reikalavimo užtikrinimo priemonių. Teismas nutartį dėl reikalavimo užtikrinimo priemonių priima ne vėliau kaip per 2 dienas nuo prašymo taikyti tokias priemones gavimo dienos, o jeigu toks prašymas pateikiamas kartu su skundu, – nuo skundo gavimo dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2784](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11777
 
 14027 straipsnis. Skundų nagrinėjimas
-Straipsnio numeracijos pakeitimas:
-[Nr. XIV-1277](../../pakeitimai/2015/XI-392--2015-03-01.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15427
 
-Atitinkamas apygardos administracinis teismas skundą privalo išnagrinėti ir sprendimą priimti per 2 mėnesius nuo skundo priėmimo dienos, o Lietuvos vyriausiasis administracinis teismas – per vieną mėnesį nuo apeliacinio skundo priėmimo dienos.
+Regionų administracinis teismas skundą privalo išnagrinėti ir sprendimą priimti per 2 mėnesius nuo skundo priėmimo dienos, o Lietuvos vyriausiasis administracinis teismas – per vieną mėnesį nuo apeliacinio skundo priėmimo dienos.
+
+Straipsnio pakeitimai:
+[Nr. XIV-2784](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11777
 
 KETVIRTASIS SKIRSNIS
 NELYDIMŲ NEPILNAMEČIŲ UŽSIENIEČIŲ ATSTOVŲ SKYRIMAS
