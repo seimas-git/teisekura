@@ -589,6 +589,14 @@ Straipsnio dalies pakeitimai:
 [Nr. XIV-1086](../../pakeitimai/2022/XIV-1086.md), 2022-05-12, paskelbta TAR 2022-05-27, i. k. 2022-11322
 
 7. Rezistentų ir kitų asmenų, nužudytų okupacinių režimų metu, palaikai perkeliami ir laidojimo vietos įamžinamos arba pažymimos Vyriausybės nustatyta tvarka, laidojimo vietos įamžinimo arba žymėjimo projektą suderinus su Vyriausybės įgaliotomis institucijomis.
+Straipsnio dalies pakeitimai:
+[Nr. XII-834](../../pakeitimai/2014/XII-834.md), 2014-04-17, paskelbta TAR 2014-04-24, i.k 2014-04698
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2754](../../pakeitimai/2024/XII-834--2024-06-21.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11258
+
+8. Antrojo pasaulinio karo Sovietų Sąjungos ir kitų šalių, propaguojančių totalitarinius, autoritarinius režimus ir jų ideologiją, karių palaikai perkeliami ir laidojimo vietos paženklinamos Vyriausybės nustatyta tvarka, laidojimo vietos parinkimo ir paženklinimo projektą suderinus su Vyriausybės įgaliotomis institucijomis.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2754](../../pakeitimai/2024/XII-834--2024-06-21.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11258
 
 Straipsnio pakeitimai:
 [Nr. XI-1762](../../pakeitimai/2011/XI-1762.md), 2011-12-01, Žin., 2011, Nr. 153-7199 (2011-12-15)
@@ -663,7 +671,9 @@ Straipsnio dalies pakeitimai:
 
 3. Kai būtina panaikinti kapines prieš pasibaigiant šio straipsnio 2 dalyje numatytam laikotarpiui, vietos savivaldybė privalo organizuoti ir apmokėti jose palaidotų žmogaus palaikų ekshumavimą ir pergabenimą, žemės ir žolinės pievų dangos, kurioje išbarstomi arba užkasami į žemę kremuoti žmogaus palaikai, perkėlimą į kitas kapines.
 
-4. Draudžiama panaikinti įstatymų nustatyta tvarka į Kultūros vertybių registrą įrašytus kapus ir kapines. Karių kapai ir kapinės gali būti panaikinti tik tada, kai Krašto apsaugos ministerija pritaria tokiam sprendimui.
+4. Draudžiama uždaryti ir perkelti įstatymų nustatyta tvarka į Kultūros vertybių registrą įrašytus kapus ir kapines, išskyrus Lietuvos Respublikos draudimo propaguoti totalitarinius, autoritarinius režimus ir jų ideologijas įstatymo nustatytus atvejus, kai kapai ir kapinės pripažįstami kapais ir kapinėmis, kuriais propaguojami totalitariniai, autoritariniai režimai ir jų ideologijos. Karių kapai ir kapinės gali būti uždaromi ar perkeliami tik gavus Krašto apsaugos ministerijos pritarimą tokiam sprendimui.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2754](../../pakeitimai/2024/XII-834--2024-06-21.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11258
 
 Straipsnio pakeitimai:
 [Nr. XI-1044](../../pakeitimai/2010/XI-1044.md), 2010-09-30, Žin., 2010, Nr. 123-6259 (2010-10-18)
@@ -882,3 +892,13 @@ Lietuvos Respublikos žmonių palaikų laidojimo įstatymo Nr. X-1404 2, 3, 5, 6
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2418](../../pakeitimai/2023/XIV-2418.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25639
 Lietuvos Respublikos žmonių palaikų laidojimo įstatymo Nr. X-1404 28 straipsnio pakeitimo įstatymas
+
+14.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2587](../../pakeitimai/2024/XII-834--2024-06-21.md), 2024-04-25, paskelbta TAR 2024-05-03, i. k. 2024-08307
+Lietuvos Respublikos žmonių palaikų laidojimo įstatymo Nr. X-1404 21 straipsnio pakeitimo įstatymas
+
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2754](../../pakeitimai/2024/XII-834--2024-06-21.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11258
+Lietuvos Respublikos žmonių palaikų laidojimo įstatymo Nr. X-1404 25 ir 29 straipsnių pakeitimo įstatymas
