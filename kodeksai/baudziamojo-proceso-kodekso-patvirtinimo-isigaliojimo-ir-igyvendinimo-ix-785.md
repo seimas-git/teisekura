@@ -2495,11 +2495,15 @@ Kodeksas papildytas straipsniu:
 
 151 straipsnis. Laikinas nuosavybės teisės apribojimas
 
-1. Civiliniam ieškiniui, galimam turto konfiskavimui arba išplėstiniam turto konfiskavimui užtikrinti prokuroro nutarimu įtariamajam ar pagal įstatymus materialiai atsakingam už įtariamojo veiksmus fiziniam asmeniui arba fiziniams asmenims, kurie turi nusikalstamu būdu gautą ar įgytą arba Lietuvos Respublikos baudžiamojo kodekso 723 straipsnyje nurodytus požymius atitinkantį konfiskuotiną turtą, gali būti skiriamas laikinas nuosavybės teisės apribojimas. Laikinas nuosavybės teisės apribojimas gali būti skiriamas kartu su poėmiu ar krata.
+1. Civiliniam ieškiniui, galimam turto konfiskavimui, išplėstiniam turto konfiskavimui arba nusikalstamu būdu užvaldyto turto grąžinimui savininkui ar teisėtam valdytojui užtikrinti prokuroro nutarimu įtariamajam ar pagal įstatymus materialiai atsakingam už įtariamojo veiksmus fiziniam asmeniui arba fiziniams asmenims, kurie turi nusikalstamu būdu gautą ar įgytą arba Lietuvos Respublikos baudžiamojo kodekso 723 straipsnyje nurodytus požymius atitinkantį konfiskuotiną turtą, gali būti skiriamas laikinas nuosavybės teisės apribojimas. Laikinas nuosavybės teisės apribojimas gali būti skiriamas kartu su poėmiu ar krata.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2801](../pakeitimai/2024/XIV-2801.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12132
 
 2. Juridinio asmens nuosavybės teisė gali būti laikinai apribota prokuroro nutarimu, kai:
 
-1) siekiama užtikrinti galimą turto konfiskavimą Lietuvos Respublikos baudžiamojo kodekso 72 straipsnyje numatytais atvejais ir galimą išplėstinį turto konfiskavimą Lietuvos Respublikos baudžiamojo kodekso 723 straipsnyje numatytais atvejais;
+1) siekiama užtikrinti galimą turto konfiskavimą Lietuvos Respublikos baudžiamojo kodekso 72 straipsnyje numatytais atvejais ir galimą išplėstinį turto konfiskavimą Lietuvos Respublikos baudžiamojo kodekso 723 straipsnyje numatytais atvejais arba siekiama užtikrinti nusikalstamu būdu užvaldyto turto grąžinimą savininkui ar teisėtam valdytojui;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2801](../pakeitimai/2024/XIV-2801.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12132
 
 2) siekiama užtikrinti civilinį ieškinį, jei yra pakankamas pagrindas juridinį asmenį įtraukti civiliniu atsakovu.
 
@@ -2542,7 +2546,9 @@ Straipsnio pakeitimai:
 
 4) asmuo, kurio nuosavybės teisė laikinai apribota (fizinio asmens vardas, pavardė, asmens kodas, gyvenamoji vieta; juridinio asmens pavadinimas, buveinės adresas, kodas);
 
-5) asmuo, kurio ieškinio reikalavimo įvykdymui užtikrinti laikinai apribojama nuosavybės teisė (fizinio asmens vardas, pavardė, asmens kodas, gyvenamoji vieta; juridinio asmens pavadinimas, buveinės adresas, kodas), – kai laikinai nuosavybės teisė apribojama siekiant užtikrinti civilinį ieškinį;
+5) asmuo, kurio ieškinio reikalavimo ar nusikalstamu būdu užvaldyto turto grąžinimo įvykdymui laikinai apribojama nuosavybės teisė (fizinio asmens vardas, pavardė, asmens kodas, gyvenamoji vieta; juridinio asmens pavadinimas, buveinės adresas, kodas), – kai laikinai nuosavybės teisė apribojama siekiant užtikrinti civilinį ieškinį ar grąžinti nusikalstamu būdu užvaldytą turtą;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2801](../pakeitimai/2024/XIV-2801.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12132
 
 6) turto, į kurį laikinai apribojama nuosavybės teisė, pavadinimas, kodas (jei turtas registruojamas turto registre), trumpas aprašymas, buvimo vieta ir kiti turtą identifikuojantys duomenys;
 
@@ -8007,3 +8013,8 @@ Lietuvos Respublikos baudžiamojo proceso kodekso 53, 217, 307, 338, 357, 389, 3
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2591](../pakeitimai/2024/XIV-2574.md), 2024-05-07, paskelbta TAR 2024-05-13, i. k. 2024-08763
 Lietuvos Respublikos baudžiamojo proceso kodekso 358 ir 360 straipsnių pakeitimo įstatymas
+
+76.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2801](../pakeitimai/2024/XIV-2801.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12132
+Lietuvos Respublikos baudžiamojo proceso kodekso 151 ir 152 straipsnių pakeitimo įstatymas
