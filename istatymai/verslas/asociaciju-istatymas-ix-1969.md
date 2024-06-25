@@ -310,6 +310,10 @@ Straipsnio pakeitimai:
 
 3. Prie viešojo sektoriaus subjektų priskiriamos asociacijos metinių finansinių ataskaitų rinkinys, veiklos ataskaita, o jeigu auditas privalomas pagal Finansinių ataskaitų audito ir kitų užtikrinimo paslaugų įstatymą, audituotas metinių finansinių ataskaitų rinkinys kartu su auditoriaus išvada Juridinių asmenų registro tvarkytojui teikiami finansų ministro nustatyta tvarka. Prie viešojo sektoriaus subjektų nepriskiriamos asociacijos metinių finansinių ataskaitų rinkinys, veiklos ataskaita, metinė ataskaita, audituotas metinių finansinių ataskaitų rinkinys kartu su auditoriaus išvada, jeigu auditas privalomas pagal Finansinių ataskaitų audito ir kitų užtikrinimo paslaugų įstatymą, teikiami Juridinių asmenų registro tvarkytojui Vyriausybės nustatyta tvarka.
 
+4. Juridinių asmenų registro tvarkytojas nepriima asociacijos pateikto metinių finansinių ataskaitų rinkinio be auditoriaus išvados, jeigu auditas privalomas pagal Finansinių ataskaitų audito ir kitų užtikrinimo paslaugų įstatymą, išskyrus atvejus, kai prie viešojo sektoriaus subjektų priskiriama asociacija metinių finansinių ataskaitų rinkinį teikia finansų ministro nustatyta tvarka.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2818](../../pakeitimai/2024/XIV-2631.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12141
+
 Straipsnio pakeitimai:
 [Nr. XIV-684](../../pakeitimai/2021/XIV-684.md), 2021-11-23, paskelbta TAR 2021-12-03, i. k. 2021-25110
 [Nr. XIV-2818](../../pakeitimai/2024/XIV-2631.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12141
