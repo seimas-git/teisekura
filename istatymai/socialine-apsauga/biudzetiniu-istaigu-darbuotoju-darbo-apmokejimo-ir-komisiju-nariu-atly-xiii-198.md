@@ -119,7 +119,9 @@ DARBO UŽMOKESTIS, DARBUOTOJŲ VERTINIMAS IR SKATINIMAS BEI MATERIALINĖS PAŠAL
 
 4) mokėjimas už darbą poilsio ir švenčių dienomis, nakties ir viršvalandinį darbą ar darbą, kai yra nukrypimų nuo normalių darbo sąlygų, budėjimą;
 
-5) kintamoji dalis, jeigu ji numatyta darbo apmokėjimo sistemoje ir skiriama darbuotojui, atsižvelgiant į jo praėjusių metų veiklos vertinimą šio įstatymo ir darbo apmokėjimo sistemos nustatyta tvarka.
+5) kintamoji dalis, jeigu ji numatyta darbo apmokėjimo sistemoje ir skiriama darbuotojui šio įstatymo ir darbo apmokėjimo sistemos nustatyta tvarka, atsižvelgiant į jo praėjusių metų veiklos vertinimą, taip pat kitais darbo apmokėjimo sistemoje numatytais atvejais.
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2836](../../pakeitimai/2024/XIV-2836.md), 2024-06-25, paskelbta TAR 2024-07-05, i. k. 2024-12631
 
 2. Už darbą poilsio ir švenčių dienomis, nakties ir viršvalandinį darbą ar darbą, kai yra nukrypimų nuo normalių darbo sąlygų, biudžetinių įstaigų darbuotojams mokama Lietuvos Respublikos darbo kodekso 144 straipsnio 1–5 ir 7 dalyse nustatyta tvarka. Už budėjimą darbuotojui mokama Darbo kodekso nustatyta tvarka.
 
@@ -131,7 +133,9 @@ DARBO UŽMOKESTIS, DARBUOTOJŲ VERTINIMAS IR SKATINIMAS BEI MATERIALINĖS PAŠAL
 
 6 straipsnis. Pareiginė alga
 
-1. Biudžetinių įstaigų darbuotojų, išskyrus biudžetinių įstaigų vadovus, mokyklų vadovų pavaduotojus ugdymui, švietimo pagalbos įstaigų vadovų pavaduotojus, kurių darbas laikomas pedagoginiu, mokyklų ugdymą organizuojančių skyrių vedėjus, švietimo pagalbos įstaigų skyrių vedėjus, kurių darbas laikomas pedagoginiu, mokytojus (išskyrus trenerius), taip pat specialiuosius pedagogus, logopedus, surdopedagogus, tiflopedagogus, judesio korekcijos specialistus, karjeros specialistus, psichologų asistentus, psichologus, socialinius pedagogus, auklėtojus, koncertmeisterius, akompaniatorius (toliau – pagalbos mokiniui specialistai), pareiginė alga nustatoma iš darbo apmokėjimo sistemoje pareigybei nustatyto pareiginės algos koeficientų intervalo, kurio minimalūs pareiginės algos koeficientų dydžiai negali būti mažesni negu šio įstatymo 1 priede nustatyti koeficientų dydžiai ir mažesni negu 1,1 Vyriausybės patvirtintos minimaliosios mėnesinės algos (toliau – MMA), išskyrus darbininkus. Biudžetinių įstaigų vadovų, išskyrus mokyklų vadovus ir švietimo pagalbos įstaigų vadovus, pareiginė alga nustatoma iš šio įstatymo 1 priede nustatyto pareigybės pareiginės algos koeficientų intervalo, atsižvelgiant į savininko teises ir pareigas įgyvendinančios institucijos nustatytoje savo valdymo sričiai priskirtų biudžetinių įstaigų vadovų darbo apmokėjimo sistemoje numatytus pareiginės algos nustatymo kriterijus. Biudžetinės įstaigos darbuotojo, pareiginės algos maksimalus koeficientas negali viršyti biudžetinės įstaigos vadovo pareiginės algos maksimalaus koeficiento dydžio, nustatyto šio įstatymo 1 priede, išskyrus šio straipsnio 6 dalyje nustatytus atvejus.
+1. Biudžetinių įstaigų darbuotojų, išskyrus biudžetinių įstaigų vadovus, mokyklų vadovų pavaduotojus ugdymui, švietimo pagalbos įstaigų vadovų pavaduotojus, kurių darbas laikomas pedagoginiu, mokyklų ugdymą organizuojančių skyrių vedėjus, švietimo pagalbos įstaigų skyrių vedėjus, kurių darbas laikomas pedagoginiu, mokytojus (išskyrus trenerius), taip pat specialiuosius pedagogus, logopedus, surdopedagogus, tiflopedagogus, judesio korekcijos specialistus, karjeros specialistus, psichologų asistentus, psichologus, socialinius pedagogus, auklėtojus, koncertmeisterius, akompaniatorius (toliau – pagalbos mokiniui specialistai), pareiginė alga nustatoma iš darbo apmokėjimo sistemoje pareigybei nustatyto pareiginės algos koeficientų intervalo, kurio minimalūs pareiginės algos koeficientų dydžiai negali būti mažesni negu šio įstatymo 1 priede nustatyti koeficientų dydžiai ir mažesni negu 1,1 Vyriausybės patvirtintos minimaliosios mėnesinės algos (toliau – MMA), išskyrus darbininkus. Biudžetinių įstaigų vadovų, išskyrus mokyklų vadovus ir švietimo pagalbos įstaigų vadovus, pareiginė alga nustatoma iš šio įstatymo 1 priede nustatyto pareigybės pareiginės algos koeficientų intervalo, atsižvelgiant į savininko teises ir pareigas įgyvendinančios institucijos nustatytoje savo valdymo sričiai priskirtų biudžetinių įstaigų vadovų darbo apmokėjimo sistemoje numatytus pareiginės algos nustatymo kriterijus. Biudžetinės įstaigos darbuotojo pareiginės algos maksimalaus koeficiento dydis negali viršyti biudžetinės įstaigos vadovo pareiginės algos maksimalaus koeficiento dydžio, nustatyto šio įstatymo 1 priede arba kituose įstatymuose, išskyrus šio straipsnio 6 dalyje nustatytus atvejus.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2836](../../pakeitimai/2024/XIV-2836.md), 2024-06-25, paskelbta TAR 2024-07-05, i. k. 2024-12631
 
 2. Pareiginės algos koeficiento vienetas yra Lietuvos Respublikos pareiginės algos (atlyginimo) bazinio dydžio nustatymo ir asignavimų darbo užmokesčiui perskaičiavimo įstatyme nustatytas pareiginės algos (atlyginimo) bazinis dydis. Pareiginė alga apskaičiuojama pareiginės algos koeficientą dauginant iš pareiginės algos (atlyginimo) bazinio dydžio.
 
@@ -1302,3 +1306,13 @@ Lietuvos Respublikos valstybės ir savivaldybių įstaigų darbuotojų darbo apm
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2341](../../pakeitimai/2023/XIV-2341.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25599
 Lietuvos Respublikos valstybės ir savivaldybių įstaigų darbuotojų darbo apmokėjimo ir komisijų narių atlygio už darbą įstatymo Nr. XIII-198 pakeitimo įstatymas
+
+20.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2837](../../pakeitimai/2024/XIV-2836.md), 2024-06-25, paskelbta TAR 2024-07-05, i. k. 2024-12632
+Lietuvos Respublikos valstybės ir savivaldybių įstaigų darbuotojų darbo apmokėjimo ir komisijų narių atlygio už darbą įstatymo Nr. XIII-198 pakeitimo įstatymo Nr. XIV-2341 2 straipsnio pakeitimo įstatymas
+
+21.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2836](../../pakeitimai/2024/XIV-2836.md), 2024-06-25, paskelbta TAR 2024-07-05, i. k. 2024-12631
+Lietuvos Respublikos biudžetinių įstaigų darbuotojų darbo apmokėjimo ir komisijų narių atlygio už darbą įstatymo Nr. XIII-198 5 ir 6 straipsnių pakeitimo įstatymas
