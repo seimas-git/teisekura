@@ -522,6 +522,10 @@ MAŽOSIOS BENDRIJOS FINANSINĖ ATSKAITOMYBĖ IR PELNO PASKIRSTYMAS
 
 3. Mažoji bendrija turi sudaryti metinių finansinių ataskaitų rinkinį. Mažosios bendrijos metinių finansinių ataskaitų rinkinys, o kai auditas privalomas pagal Finansinių ataskaitų audito ir kitų užtikrinimo paslaugų įstatymą, audituotas metinių finansinių ataskaitų rinkinys kartu su auditoriaus išvada ne vėliau kaip per 4 mėnesius nuo finansinių metų pabaigos turi būti patvirtinti mažosios bendrijos narių susirinkime, išskyrus atvejus, kai Civilinio kodekso 2.106 straipsnio 2, 3, 4 ir 7 punktuose nustatytais atvejais mažoji bendrija likviduojama, ir pateikti Juridinių asmenų registro tvarkytojui. Kai Civilinio kodekso 2.106 straipsnio 2, 3, 4 ir 7 punktuose nustatytais atvejais mažoji bendrija likviduojama, jos nepatvirtintas metinių finansinių ataskaitų rinkinys Juridinių asmenų registro tvarkytojui pateikiamas per 5 mėnesius nuo finansinių metų pabaigos.
 
+4. Juridinių asmenų registro tvarkytojas nepriima mažosios bendrijos pateikto metinių finansinių ataskaitų rinkinio be auditoriaus išvados, kai auditas privalomas pagal Finansinių ataskaitų audito ir kitų užtikrinimo paslaugų įstatymą.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2823](../../pakeitimai/2024/XIV-2639.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12145
+
 Straipsnio pakeitimai:
 [Nr. XIV-689](../../pakeitimai/2021/XIV-689.md), 2021-11-23, paskelbta TAR 2021-12-03, i. k. 2021-25116
 [Nr. XIV-2823](../../pakeitimai/2024/XIV-2639.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12145
