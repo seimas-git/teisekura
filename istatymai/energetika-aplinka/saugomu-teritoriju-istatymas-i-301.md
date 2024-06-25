@@ -1,284 +1,163 @@
 Įstatymas paskelbtas: Žin. 1993, Nr. 63-1188, i. k. 0931010ISTA000I-301
 
-Nauja įstatymo redakcija nuo 2001-12-28:
-[Nr. IX-628](../../pakeitimai/2001/IX-628.md), 2001-12-04, Žin., 2001, Nr. 108-3902 (2001-12-28)
+Nauja redakcija nuo 2024-07-01:
+[Nr. XIV-2350](../../pakeitimai/2024/XIV-2350.md), 2023-12-14, paskelbta TAR 2023-12-23, i. k. 2023-25321
 
 LIETUVOS RESPUBLIKOS
 SAUGOMŲ TERITORIJŲ
 ĮSTATYMAS
 
-1993 m. lapkričio 9 d. Nr. I-301
-Vilnius
+1993 m. lapkričio 9 d. Nr. I-301 Vilnius
 
 PIRMASIS SKIRSNIS
 BENDROSIOS NUOSTATOS
 
 1 straipsnis. Įstatymo paskirtis
 
-1. Šis Įstatymas reglamentuoja saugomų teritorijų sistemą ir su ja susijusius visuomeninius santykius, saugomų teritorijų nustatymo ir steigimo, ribų keitimo, statuso pakeitimo, apsaugos, tvarkymo ir kontrolės teisinius pagrindus, reglamentuoja veiklą jose, taip pat nustato tarptautinės svarbos teritorijų, tarp jų Europos ekologinio tinklo „Natura 2000“ teritorijų, bei gamtinio karkaso kūrimą ir veiklos juose reglamentavimą.
-Straipsnio dalies pakeitimai:
-[Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
+1. Šis įstatymas reglamentuoja saugomų teritorijų sistemą ir su ja susijusius visuomeninius santykius, saugomų teritorijų nustatymo ir steigimo, jų ribų, kategorijos ir (ar) tipo keitimo, apsaugos, tvarkymo ir kontrolės teisinius pagrindus, veiklą saugomose teritorijose, tarptautinės svarbos saugomų teritorijų, tarp jų Europos ekologinio tinklo „Natura 2000“ teritorijų, kūrimą ir veiklą jose.
 
-2. Įstatymo nuostatos suderintos su Europos Sąjungos teisės aktais, nurodytais šio Įstatymo priede.
+2. Šio įstatymo nuostatos suderintos su Europos Sąjungos teisės aktais, nurodytais šio įstatymo priede.
 
-Straipsnio pakeitimai:
-[Nr. XI-935](../../pakeitimai/2010/XI-935.md), 2010-06-22, Žin., 2010, Nr. 81-4229 (2010-07-10)
+2 straipsnis. Pagrindinės šio įstatymo sąvokos
 
-2 straipsnis. Pagrindinės Įstatymo sąvokos
+1. Atkuriamasis sklypas – saugoma teritorija, skirta veiklos nuskurdintiems gamtos ištekliams ar jų kompleksams apsaugoti, atkurti, pagausinti ir ribotai naudoti.
 
-1. Atkuriamieji sklypai – saugomos teritorijos, skirtos veiklos nuskurdintoms gamtos išteklių rūšims arba jų kompleksams apsaugoti, atkurti, pagausinti bei ribotai naudoti gamtos išteklius.
+2. Atkuriamosios apsaugos prioriteto teritorija – teritorija, kurioje saugomi, atkuriami, palaikomi, gausinami, taip pat ribotai naudojami veiklai ir visuomenei svarbūs gamtos ištekliai.
 
-2. Atkuriamosios apsaugos prioriteto (atkuriančios ir palaikančios) teritorijos – teritorijos, kuriose saugomi, atkuriami, palaikomi, gausinami bei ribotai naudojami veiklai ir visuomenei svarbūs gamtos ištekliai.
+3. Biologinė įvairovė – gyvųjų organizmų rūšių, jų bendrijų, buveinių, ekosistemų ir genetinė įvairovė.
 
-3. Bendrija – apibrėžtoje erdvėje ir apibrėžtu laiku egzistuojanti gyvųjų organizmų įvairių rūšių visuma.
+4. Biosferos stebėsenos teritorija – saugoma teritorija (biosferos rezervatas ar biosferos poligonas), įsteigta globalinei bei regioninei biosferos stebėsenai ir gamtosaugos eksperimentams vykdyti, taip pat joje esantiems gamtos kompleksams išsaugoti.
 
-4. Biologinė įvairovė – gyvųjų organizmų rūšių, jų bendrijų, buveinių, ekosistemų ir genetinė įvairovė.
+5. Buveinių apsaugai svarbi teritorija – Europos Bendrijos svarbos teritorijoje įstatymų, administracinių aktų ir (arba) apsaugos sutarčių pagrindu nustatyta teritorija, kurioje taikomos būtinos apsaugos priemonės palankiai natūralių buveinių ir (ar) rūšių populiacijų, kurioms teritorija yra nustatyta, apsaugos būklei palaikyti ar jai atkurti.
 
-5. Biosferos stebėsenos (monitoringo) teritorijos – saugomos teritorijos (biosferos rezervatai ir biosferos poligonai), įsteigtos globalinei bei regioninei biosferos stebėsenai (monitoringui) ir gamtosaugos eksperimentams vykdyti, taip pat jose esantiems gamtos kompleksams išsaugoti.
+6. Buvusi sodyba – vieta, kurioje faktiškai buvo teisėtai pastatytas vieno arba dviejų butų gyvenamosios paskirties pastatas (namas) su jo priklausiniais ar be jų, kuris neišliko dėl susidariusių aplinkybių (nugriautas, sugriuvo, sudegė ar kitaip sunyko), kai jo buvimo faktas ir vieta nustatyti pagal valstybės archyvuose arba Nacionalinės žemės tarnybos prie Aplinkos ministerijos saugomų kartografinių dokumentų, išleistų 1900 metais ar vėlesniais metais, patvirtintas kopijas, jeigu jie neišlikę ar išleisti ankstesniais nei 1900 metais, – jų buvimo juridinis faktas nustatytas įsiteisėjusiu teismo sprendimu.
 
-6. Natūralios buveinės apsaugos būklė – natūralią buveinę ir jos būdingas rūšis veikiančių poveikių visuma, galinti turėti ilgalaikę įtaką buveinės natūraliam paplitimui, struktūrai, funkcijoms ir jos būdingų rūšių išlikimui, atsižvelgiant į vertinimą, europinėje teritorijoje valstybių narių, kurioms taikoma Sutartis dėl Europos Sąjungos veikimo, arba Lietuvos Respublikos teritorijoje, arba šios buveinės natūraliame areale.
-Straipsnio dalies pakeitimai:
-[Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
+7. Draustinis – saugoma teritorija, skirta moksliniu ir pažintiniu požiūriu vertingoms gamtos ir (ar) kultūros paveldo vietovėms, jose esančioms gamtos vertybėms ir (ar) kultūros paveldo objektams ir vietovėms, kraštovaizdžio ir biologinei įvairovei išsaugoti nenutraukiant joje ūkinės veiklos.
 
-7. Buveinių apsaugai svarbi teritorija – Europos bendrijos svarbos teritorijoje įstatymų, administracinių aktų ir (arba) sutarčių pagrindu nustatyta teritorija, kurioje taikomos būtinos apsaugos priemonės palankiai natūralių buveinių ir (ar) rūšių populiacijų, kurioms teritorija yra nustatyta, apsaugos būklei palaikyti ar jai atkurti.
+8. Ekologinės apsaugos prioriteto teritorija – teritorija, kurioje palaikoma ekologinė kraštovaizdžio pusiausvyra, siekiama išvengti neigiamo poveikio gamtos ir nekilnojamosioms kultūros vertybėms arba neigiamo antropogeninių objektų ir veiklos poveikio aplinkai.
 
-8. Draustinis – saugoma teritorija, skirta moksliniu ir pažintiniu požiūriu vertingoms gamtos ir (ar) kultūros paveldo vietovėms, jose esančioms gamtos ir nekilnojamosioms kultūros vertybėms, kraštovaizdžio ir biologinei įvairovei išsaugoti. Šioje teritorijoje esančių vertybių išsaugojimas užtikrinamas nenutraukiant joje ūkinės veiklos.
-Straipsnio dalies pakeitimai:
-[Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
+9. Ekologinės apsaugos zona – teritorija, kurioje nustatomi veiklos apribojimai siekiant apsaugoti gretimas teritorijas, objektus ar jų aplinką nuo galimo neigiamo veiklos poveikio.
 
-9. Ekologinės apsaugos prioriteto teritorija – teritorija, kurioje palaikoma ekologinė kraštovaizdžio pusiausvyra, siekiama išvengti neigiamo poveikio gamtos ir nekilnojamosioms kultūros vertybėms arba neigiamo antropogeninių objektų ir veiklos poveikio aplinkai.
-Straipsnio dalies pakeitimai:
-[Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
+10. Ekosistema – funkcinė gyvųjų organizmų ir jų gyvenamosios aplinkos sistema, kurios komponentus sieja tarpusavio ryšiai, medžiagų apykaitos ir energijos pasikeitimo procesai.
 
-10. Ekologinės apsaugos zonos – teritorijos, kuriose nustatomi veiklos apribojimai norint apsaugoti gretimas teritorijas ar objektus, taip pat aplinką nuo galimo neigiamo veiklos poveikio.
+11. Europos Bendrijos svarbos teritorija – biogeografinio regiono teritorija, kuri yra reikšminga siekiant palaikyti ar atkurti Europos Bendrijos svarbos natūralių buveinių tipo ar Europos Bendrijos svarbos gyvūnų ar augalų rūšies palankią apsaugos būklę ir kuri gali būti svarbi Europos ekologinio tinklo „Natura 2000“ vientisumui ir (arba) yra svarbi tam tikro biogeografinio regiono biologinei įvairovei palaikyti. Kai gyvūnai paplitę didelėje teritorijoje, Europos Bendrijos svarbos teritorijos atitinka šių rūšių natūraliame areale esančias vietas, kuriose yra jų gyvenimui ir dauginimuisi būtinų fizinių ar biologinių veiksnių.
 
-11. Ekologinis tinklas – gamtinio karkaso dalis, jungianti didžiausią bioekologinę svarbą turinčias buveines, jų aplinką bei gyvūnų ir augalų migracijos koridorius.
+12. Europos Bendrijos svarbos natūralių buveinių tipai – buveinių tipai, kurie europinėje teritorijoje valstybių narių, kurioms taikoma Sutartis dėl Europos Sąjungos veikimo:
 
-12. Ekologiškai svarbios teritorijos – kraštovaizdžio, biologinės įvairovės ir vandenų apsaugai svarbios teritorijos.
-
-13. Ekosistema – funkcinė gyvųjų organizmų ir jų gyvenamosios aplinkos sistema, kurios komponentus sieja tarpusavio ryšiai, medžiagų apykaitos bei energijos pasikeitimo procesai.
-
-14. Europos bendrijos svarbos teritorija – biogeografinio regiono teritorija, kuri yra reikšminga siekiant palaikyti ar atkurti Europos bendrijos svarbos natūralių buveinių tipo ar Europos bendrijos svarbos gyvūnų ar augalų rūšies palankią apsaugos būklę ir kuri gali būti svarbi Europos ekologinio tinklo „Natura 2000“ vientisumui ir (arba) yra svarbi tam tikro biogeografinio regiono biologinei įvairovei palaikyti. Kai gyvūnai paplitę didelėje teritorijoje, Europos bendrijos svarbos teritorijos atitinka šių rūšių natūraliame areale esančias vietas, kuriose yra jų gyvenimui ir dauginimuisi būtinų fizinių ar biologinių veiksnių.
-
-15. Europos ekologinis tinklas „Natura 2000“ (toliau – „Natura 2000“ tinklas) – vientisas buveinių apsaugai svarbių teritorijų tinklas, sudarytas iš teritorijų, kuriose yra tam tikro tipo Europos bendrijos svarbos natūralių buveinių ir Europos bendrijos svarbos rūšių buveinių, skirtas palaikyti, o kur reikia – atkurti iki palankios apsaugos būklės tam tikrų tipų natūralioms buveinėms ir rūšių buveinėms jų natūraliame areale. Į „Natura 2000“ tinklą įeina ir paukščių apsaugai svarbios teritorijos.
-
-16. Gamtinis karkasas – vientisas gamtinio ekologinio kompensavimo teritorijų tinklas, užtikrinantis ekologinę kraštovaizdžio pusiausvyrą, gamtinius ryšius tarp saugomų teritorijų, kitų aplinkosaugai svarbių teritorijų ar buveinių, taip pat augalų ir gyvūnų migraciją tarp jų.
-
-17. Gamtinis kraštovaizdis – natūralų pobūdį išlaikęs kraštovaizdis.
-
-18. Genetinis sklypas – saugomos teritorijos, skirtos genetiniams medynams ir kitų rūšių natūraliems genetiniams ištekliams išlaikyti.
-Straipsnio dalies pakeitimai:
-[Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
-
-19. Kompleksinės saugomos teritorijos – gamtiniu ir (ar) kultūriniu vientisumu pasižyminčios teritorijos, kuriose pagal bendrą apsaugos, tvarkymo ir naudojimo programą sujungiamos įvairių apsaugos krypčių prioriteto, taip pat rekreacinės ir ūkinės zonos.
-
-20. Konservacinės apsaugos prioriteto (išsaugančios) teritorijos – teritorijos, kuriose saugomi unikalūs arba tipiški gamtinio ir (ar) kultūrinio kraštovaizdžio kompleksai bei objektai ir biologinė įvairovė.
-
-21. Kraštovaizdis – žemės paviršiaus gamtinių (paviršinių uolienų, pažemio oro, paviršinių ir gruntinių vandenų, dirvožemio, gyvųjų organizmų) ir (ar) antropogeninių komponentų (archeologinių liekanų, statinių, inžinerinių įrenginių, žemės naudmenų bei informacinio lauko), susijusių medžiaginiais, energetiniais ir informaciniais ryšiais, teritorinis junginys.
-
-22. Kultūrinis kraštovaizdis – žmogaus veiklos sukurtas ir jo sambūvį su aplinka atspindintis kraštovaizdis.
-
-23. Natūrali buveinė – sausumos arba vandens plotai su jiems būdingais geografiniais, abiotiniais ir biotiniais visiškai natūraliais ar pusiau natūraliais požymiais.
-
-24. Paukščių apsaugai svarbi teritorija – specialios apsaugos teritorija, kurioje Europos bendrijos svarbos paukščių rūšių buveinėms taikomos tam tikros apsaugos priemonės, kad šios rūšys savo areale išliktų ir veistųsi.
-
-25. Paveldo objektai – atskiri arba tankias grupes sudarantys gamtos ir kultūros paveldo objektai – kraštovaizdžio elementai, kuriems dėl jų vertės teisės aktais nustatytas specialus apsaugos ir naudojimo režimas.
-
-26. Neteko galios nuo 2017-05-01
-Straipsnio dalies naikinimas:
-[Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
-
-27. Pažintinis turizmas – turizmas, apimantis tikslingą krašto gamtos ir kultūros vertybių, kraštovaizdžio, istorijos pažinimą, mokymąsi.
-Straipsnio dalies pakeitimai:
-[Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
-
-28. Rekreacija – žmogaus fizinių ir dvasinių jėgų atgavimo procesas, žmogaus laisvalaikio veikla, kurios tikslas – poilsiauti, keliauti bei gydytis sanatorijose, kurortuose.
-
-29. Rezervatas – saugoma teritorija, kurioje siekiama išsaugoti, tirti moksliniu požiūriu ypač svarbias gamtos ir nekilnojamąsias kultūros vertybes, užtikrinti natūralią gamtinių procesų eigą arba nekilnojamųjų kultūros vertybių autentiškumo išsaugojimą, propaguoti gamtos ir nekilnojamųjų kultūros vertybių apsaugą. Šioje teritorijoje nustatoma konservacinė pagrindinė žemės naudojimo paskirtis ir nutraukiama ūkinė veikla.
-Straipsnio dalies pakeitimai:
-[Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
-
-30. Rezervatinė apyrubė – nedidelio ploto gamtinis arba kultūrinis rezervatas, kurio apsaugai ir priežiūrai nėra steigiama direkcija.
-
-31. Rūšies apsaugos būklė – apsaugos kokybę rodanti rūšį veikiančių poveikių visuma, galinti turėti ilgalaikę įtaką rūšies paplitimui, jos populiacijų gausumui europinėje teritorijoje valstybių narių, kurioms taikoma Sutartis dėl Europos Sąjungos veikimo.
-Straipsnio dalies pakeitimai:
-[Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
-
-32. Saugomos teritorijos – sausumos ir (ar) vandens plotai nustatytomis aiškiomis ribomis, turintys pripažintą mokslinę, ekologinę, kultūrinę ir kitokią vertę ir kuriems teisės aktais nustatytas specialus apsaugos ir naudojimo režimas (tvarka).
-
-33. Saugomų teritorijų apsauga – procesas, susidedantis iš saugomų teritorijų planavimo bei projektavimo, konkrečių apsaugos ir tvarkymo priemonių įgyvendinimo, kontrolės, taip pat aplinkosauginio švietimo.
-
-34. Neteko galios nuo 2017-05-01
-Straipsnio dalies naikinimas:
-[Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
-
-35. Saugomų teritorijų tipinis apsaugos reglamentas – Vyriausybės patvirtintas dokumentas, kuriuo numatomi kraštovaizdžio tvarkymo zonų, nustatomų rengiant valstybinių parkų, valstybinių rezervatų ir biosferos rezervatų planavimo schemas (ribų ir tvarkymo planus), draustinių ir pajūrio juostos žemyninės dalies tvarkymo planus, kraštovaizdžio apsaugos, naudojimo ir tvarkymo reikalavimai.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-2186](../../pakeitimai/2019/XIII-2186.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09969
-
-36. Valstybinė saugomų teritorijų kontrolė – saugomų teritorijų apsaugos proceso dalis – kraštovaizdžio ekologinės pusiausvyros, gamtos ir nekilnojamųjų kultūros vertybių apsaugos ir saugomų teritorijų lankymo reikalavimų, nustatytų teisės aktais ir saugomų teritorijų planavimo dokumentų sprendiniais, laikymosi priežiūra.
-Straipsnio dalies pakeitimai:
-[Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
-[Nr. XIII-3199](../../pakeitimai/2020/XIII-3199.md), 2020-06-26, paskelbta TAR 2020-07-09, i. k. 2020-15392
-
-37. Saugomų teritorijų nuostatai – teisės aktas, kuriuo nustatomi atskiros saugomos teritorijos valdymo, apsaugos ir tvarkymo organizavimo ypatumai, saugomos teritorijos steigimo tikslas, išskirtinė vertė, taip pat etnografinio regiono architektūros ir sodybų planavimo tradicijomis pagrįsti reikalavimai arba kuriuo nustatomi saugomų teritorijų tipų bendri valdymo, apsaugos ir tvarkymo organizavimo principai ir etnografinio regiono architektūros ir sodybų planavimo tradicijomis pagrįsti reikalavimai.
-Straipsnio dalies pakeitimai:
-[Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
-[Nr. XIII-1503](../../pakeitimai/2018/XIII-1503.md), 2018-09-27, paskelbta TAR 2018-10-09, i. k. 2018-15982
-
-38. Saugomų teritorijų planavimo dokumentai – saugomų teritorijų specialiojo teritorijų planavimo dokumentai, nustatantys saugomų teritorijų sistemą arba jos dalis, saugomų teritorijų ribas, funkcinio prioriteto ir (ar) kraštovaizdžio tvarkymo zonas, patikslinantys apribojimus bei nustatantys priemones gamtos ir (ar) kultūros paveldo teritoriniams kompleksams ir objektams (vertybėms) išsaugoti, atkurti ir racionaliai naudoti, rekreacijai, ypač pažintiniam turizmui, organizuoti, gamtos paveldo objektų schemos, taip pat strateginio planavimo dokumentai, nustatantys veiksmus bei tvarkymo priemones, jų įgyvendinimo eiliškumą, lėšų poreikį ir atsakingas institucijas.
-
-39. Saugomų teritorijų tvarkymas – veiksmai, kuriais siekiama išsaugoti, racionaliai naudoti ir atkurti pažeistus gamtos ir kultūros paveldo teritorinius kompleksus bei objektus (vertybes), pritaikyti saugomas teritorijas pažintiniam turizmui.
-
-40. Palanki natūralios buveinės apsaugos būklė – būklė, kai natūralus buveinės arealas ir jos užimami plotai tame areale nekinta arba didėja, kai yra ir, tikėtina, ateityje neišnyks jos ilgalaikiam palaikymui būtina specifinė struktūra ir funkcijos, ir kai šiai buveinei būdingų rūšių apsaugos būklė yra palanki.
-
-41. Palanki rūšies apsaugos būklė – būklė, kai rūšies populiacijos pokyčiai rodo, kad populiacija pajėgi ilgą laiką išlikti gyvybinga savo natūralioje buveinėje, o rūšies arealas nemažėja, taip pat nėra tikėtina, kad ateityje mažės, be to, buveinė, kurioje populiacija galės išlikti ilgą laiką, yra ir tikėtina, kad bus pakankamai didelė.
-
-42. Valstybinė saugomų teritorijų tarnyba prie Aplinkos ministerijos – biudžetinė įstaiga, įgyvendinanti šalies saugomų teritorijų politiką.
-
-43. Valstybiniai (nacionaliniai ir regioniniai) parkai – didelio ploto saugomos teritorijos, įsteigtos gamtiniu, kultūriniu ir rekreaciniu požiūriais sudėtingose, ypač vertingose teritorijose, kurių apsauga ir tvarkymas siejamas su teritorijos funkcinių bei kraštovaizdžio tvarkymo zonų nustatymu.
-
-44. Neteko galios nuo 2021-07-01
-Straipsnio dalies naikinimas:
-[Nr. XIII-3199](../../pakeitimai/2020/XIII-3199.md), 2020-06-26, paskelbta TAR 2020-07-09, i. k. 2020-15392
-Straipsnio dalies pakeitimai:
-[Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
-
-45. Veikla – ūkinė ir kita žmogaus veikla, turinti poveikį aplinkai.
-
-46. Europos bendrijos svarbos natūralių buveinių tipai – buveinių tipai, kurie europinėje teritorijoje valstybių narių, kurioms taikoma Sutartis dėl Europos Sąjungos veikimo:
-
-1) gali išnykti jų natūraliame areale arba
+1) gali išnykti savo natūraliame areale arba
 
 2) yra natūraliai paplitę nedideliame areale dėl regresijos arba dėl jiems būdingo riboto arealo, arba
 
 3) yra išskirtiniai pavyzdžiai, turintys vieno ar kelių biogeografinių regionų būdingų bruožų.
 
-Tokie buveinių tipai yra arba gali būti įrašyti į Europos bendrijos svarbos natūralių buveinių tipų, kurių apsaugai būtina nustatyti saugomas teritorijas, sąrašą, kurį tvirtina Lietuvos Respublikos Vyriausybės įgaliota institucija.
+13. Europos ekologinis tinklas „Natura 2000“ (toliau – „Natura 2000“ tinklas) – vientisas tinklas, sudarytas iš paukščių apsaugai svarbių teritorijų, buveinių apsaugai svarbių teritorijų, vietovių, atitinkančių buveinių apsaugai svarbių teritorijų atrankos kriterijus, tvirtinamus aplinkos ministro, kuriose yra tam tikro tipo Europos Bendrijos svarbos natūralių buveinių ir Europos Bendrijos svarbos rūšių buveinių, skirtas palaikyti, kur reikia – atkurti iki palankios apsaugos būklės tam tikrų tipų natūralioms buveinėms ir rūšių buveinėms jų natūraliame areale.
 
-Straipsnio dalies pakeitimai:
-[Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
+14. Gamtinis kraštovaizdis – natūralų pobūdį išlaikęs kraštovaizdis.
 
-47. Europos bendrijos svarbos rūšys – gyvūnų ir augalų, egzistuojančių europinėje teritorijoje valstybių narių, kurioms taikoma Sutartis dėl Europos Sąjungos veikimo, rūšys, kurios:
+15. Gamtos ir (ar) nekilnojamojo kultūros paveldo teritorinis kompleksas – savitų gamtos ir (ar) nekilnojamųjų kultūros vertybių, jų požymių, taip pat savitų reiškinių visuma vientisoje teritorijoje, susidariusi kaip nuoseklus gamtinių ir (ar) istorinių procesų rezultatas.
 
-1) yra nykstančios, išskyrus rūšis, kurių natūralaus arealo pakraščio dalis toje teritorijoje yra nedidelė ir kurioms negresia išnykimas ar kurios nėra pažeidžiamos Vakarų Palearktikos regione;
+16. Gamtos vertybės – mokslinę, ekologinę, kultūrinę, pažinimo ir kitokią vertę turintys atskiri gamtos objektai ar jų teritoriniai kompleksai, svarbūs kraštovaizdžio ir biologinei įvairovei išsaugoti ir pažinti, taip pat su konkrečia teritorija siejami joje nuolat ar periodiškai pasireiškiantys gyvūnų rūšių migracijos, karsto, kiti gyvosios ar negyvosios gamtos reiškiniai ir procesai, kuriantys teritorijos vertę.
 
-2) yra pažeidžiamos, tai yra manoma, kad netolimoje ateityje jos gali būti priskirtos nykstančiųjų kategorijai, jei ir toliau veiks tai lemiantys veiksniai;
+17. Genetinis sklypas – saugoma teritorija, skirta genetiniams medynams ir kitų rūšių natūraliems genetiniams ištekliams išlaikyti.
 
-3) yra retos, tai yra rūšys, kurių mažos populiacijos šiuo metu nėra nykstančios ar pažeidžiamos, bet yra pavojus, kad jos gali tokiomis tapti dėl to, kad rūšys gyvena geografiškai apribotose teritorijose arba yra retai išsidėsčiusios didesniame areale;
+18. Kompleksinė saugoma teritorija – gamtiniu ir (ar) kultūriniu vientisumu pasižyminti teritorija, kurioje pagal bendrą apsaugos, tvarkymo ir naudojimo programą sujungiamos įvairių apsaugos krypčių prioriteto, taip pat rekreacinio ir ūkinio funkcinio prioriteto zonos.
 
-4) yra endeminės ir joms reikalingas išskirtinis dėmesys dėl specifinio jų buveinės pobūdžio ir (arba) dėl jų naudojimo galimo poveikio jų buveinei ir (arba) jų apsaugos būklei.
+19. Kompleksinis kraštovaizdžio paveldo objektas – kompleksine, gamtine ir kultūrine verte pasižymintis objektas, turintis įvairiapusę mokslinę-pažintinę, meninę-estetinę vertę ir (arba) vertę vietos bendruomenei, svarbus kraštovaizdžio savitumo, istorinių ženklų ir vietos tapatybės, unikalių vietos tradicijų išsaugojimui.
 
-Tokios rūšys Lietuvos Respublikos saugomų gyvūnų, augalų ir grybų rūšių įstatymo nustatyta tvarka yra arba gali būti įrašytos į Europos bendrijos svarbos augalų ir gyvūnų rūšių sąrašus.
+20. Konservacinės apsaugos prioriteto teritorija – teritorija, kurioje saugomi unikalūs arba tipiški gamtinio ir (ar) kultūrinio kraštovaizdžio kompleksai, objektai ir biologinė įvairovė.
 
-Straipsnio dalies pakeitimai:
-[Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
+21. Kraštovaizdis – žemės paviršiaus gamtinių (paviršinių uolienų, pažemio oro, paviršinių ir gruntinių vandenų, dirvožemio, gyvųjų organizmų) ir (ar) antropogeninių komponentų (archeologinių liekanų, statinių, inžinerinių įrenginių, žemės naudmenų, informacinio lauko), susijusių medžiaginiais, energetiniais ir informaciniais ryšiais, teritorinis junginys.
 
-48. Prioritetinis natūralių buveinių tipas – Europos bendrijos svarbos natūralių buveinių tipas, kuris europinėje teritorijoje valstybių narių, kurioms taikoma Sutartis dėl Europos Sąjungos veikimo, gali išnykti jo natūraliame areale ir kurį Europos bendrija priskiria prie prioritetinių kategorijos dėl to, kad didelė jo natūralaus arealo dalis patenka į tą teritoriją.
-Straipsnio dalies pakeitimai:
-[Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
+22. Kultūrinis kraštovaizdis – žmogaus veiklos ir jo sambūvio su aplinka sukurtas kraštovaizdis.
 
-49. Prioritetinė augalų ar gyvūnų rūšis – Europos bendrijos svarbos augalų ar gyvūnų rūšis, kuri europinėje teritorijoje valstybių narių, kurioms taikoma Sutartis dėl Europos Sąjungos veikimo, yra nykstanti (išskyrus rūšis, kurių natūralaus arealo pakraščio dalis toje teritorijoje yra nedidelė ir kurioms negresia išnykimas ar kurios nėra pažeidžiamos Vakarų Palearktikos regione) ir kurią Europos bendrija priskiria prie prioritetinių kategorijos dėl to, kad didelė jos natūralaus arealo dalis patenka į tą teritoriją.
-Straipsnio dalies pakeitimai:
-[Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
+23. Natūrali buveinė – sausumos arba vandens plotai su jiems būdingais geografiniais, abiotiniais ir biotiniais natūraliais ar pusiau natūraliais požymiais.
 
-50. Rūšies buveinė – specifiniais abiotiniais ir biotiniais veiksniais pasižyminti aplinka, kurioje rūšis gyvena bet kuriuo savo biologinio ciklo etapu.
+24. Natūralios buveinės apsaugos būklė – apsaugos kokybę rodanti natūralią buveinę ir jos būdingas rūšis veikiančių poveikių visuma, galinti turėti ilgalaikę įtaką buveinės natūraliam paplitimui, struktūrai, funkcijoms ir jos būdingų rūšių išlikimui, europinėje teritorijoje valstybių narių, kurioms taikoma Sutartis dėl Europos Sąjungos veikimo, arba Lietuvos Respublikos teritorijoje, arba šios buveinės natūraliame areale.
 
-51. Požeminio vandens vandenvietė – įrenginių, kuriais požeminis vanduo surenkamas ir nukreipiamas į žemės paviršių, išdėstymo vieta.
-Papildyta straipsnio dalimi:
-[Nr. XII-1784](../../pakeitimai/2015/XII-1784.md), 2015-06-11, paskelbta TAR 2015-06-19, i. k. 2015-09799
+25. Paukščių apsaugai svarbi teritorija – specialios apsaugos teritorija, kurioje Europos Bendrijos svarbos paukščių rūšių buveinėms taikomos tam tikros apsaugos priemonės, kad šios rūšys savo areale išliktų ir veistųsi.
 
-52. Buvusi sodyba – vieta žemės sklypo dalyje, kurioje faktiškai buvo teisėtai pastatytas vieno arba dviejų butų gyvenamosios paskirties pastatas (namas) su jo priklausiniais ar be jų, tačiau neišliko dėl susidariusių aplinkybių (nugriautas, sugriuvo, sudegė ar kitaip sunyko), kai jo buvimo faktas ir vieta nustatyta pagal valstybės archyvuose saugomus kartografinius dokumentus, o jeigu jie neišlikę, – nustatant juridinį faktą teismo sprendimu.
-Papildyta straipsnio dalimi:
-[Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
+26. Palanki natūralios buveinės apsaugos būklė – būklė, kai natūralus buveinės arealas ir jos užimami plotai tame areale nekinta arba didėja, kai yra ir, tikėtina, ateityje neišnyks jos ilgalaikiam palaikymui būtina specifinė struktūra ir funkcijos ir kai šiai buveinei būdingų rūšių apsaugos būklė yra palanki.
 
-53. Gamtos vertybės – mokslinę, ekologinę, kultūrinę, pažinimo ir kitokią vertę turintys atskiri gamtos objektai ar jų teritoriniai kompleksai, svarbūs kraštovaizdžio ir biologinei įvairovei išsaugoti ir pažinti, taip pat su konkrečia teritorija siejami joje nuolat ar periodiškai pasireiškiantys gyvūnų rūšių migracijos, karsto, kiti gyvosios ar negyvosios gamtos reiškiniai ir procesai, kuriantys teritorijos išskirtinę vertę.
-Papildyta straipsnio dalimi:
-[Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
+27. Palanki rūšies apsaugos būklė – rūšies apsaugos būklė, kai rūšies populiacijos pokyčiai rodo, kad populiacija pajėgi ilgą laiką išlikti gyvybinga savo natūralioje buveinėje, o rūšies arealas nemažėja, taip pat nėra tikėtina, kad ateityje mažės, be to, buveinė, kurioje populiacija galės išlikti ilgą laiką, yra ir, tikėtina, kad bus pakankamai didelė.
 
-54. Saugomos teritorijos direkcija – biudžetinė įstaiga, įsteigta apsaugos ir tvarkymo priemonėms įgyvendinti, stebėsenai vykdyti valstybiniame rezervate, valstybiniame parke ar biosferos rezervate, taip pat šio Įstatymo nustatyta tvarka jai priskirtuose rezervatuose, valstybiniuose draustiniuose, paveldo objektuose, biosferos poligonuose, atkuriamuosiuose ar genetiniuose sklypuose, taip pat tinklo „Natura 2000“ teritorijose.
-Papildyta straipsnio dalimi:
-[Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
+28. Paveldo objektas – atskiras arba gamtos ir (ar) kultūros paveldo objekto (-ų) grupę sudarantis kraštovaizdžio elementas, kuriam dėl jo vertės teisės aktais nustatytas specialus apsaugos ir naudojimo režimas.
 
-55. Sodyba – vieno arba dviejų butų gyvenamosios paskirties pastatas (namas) su jo priklausiniais ir su šių statinių, sodybos želdinių, sodo, daržo, aikštelių užimama žeme.
-Papildyta straipsnio dalimi:
-[Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
+29. Pažintinis turizmas – turizmas, apimantis tikslingą krašto gamtos ir nekilnojamųjų kultūros vertybių, kraštovaizdžio, istorijos pažinimą, mokymąsi.
 
-56. Vizualinė tarša – objektų (kompleksų) ar veiklos sukeltas ilgalaikis regimasis poveikis, mažinantis kraštovaizdžio estetinę vertę.
-Papildyta straipsnio dalimi:
-[Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
+30. Prioritetinis natūralių buveinių tipas – Europos Bendrijos svarbos natūralių buveinių tipas, kuris europinėje teritorijoje valstybių narių, kurioms taikoma Sutartis dėl Europos Sąjungos veikimo, gali išnykti savo natūraliame areale ir kurį Europos Sąjunga priskiria prie prioritetinių kategorijos dėl to, kad didelė jo natūralaus arealo dalis patenka į tą teritoriją.
 
-57. Kitos šiame Įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos aplinkos apsaugos įstatyme, Lietuvos Respublikos aplinkos apsaugos valstybinės kontrolės įstatyme, Lietuvos Respublikos architektūros įstatyme, Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatyme, Lietuvos Respublikos laukinės gyvūnijos įstatyme, Lietuvos Respublikos laukinių augalų ir grybų įstatyme, Lietuvos Respublikos miškų įstatyme, Lietuvos Respublikos nekilnojamojo kultūros paveldo apsaugos įstatyme, Lietuvos Respublikos planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatyme, Lietuvos Respublikos saugomų gyvūnų, augalų ir grybų rūšių įstatyme, Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatyme, Lietuvos Respublikos statybos įstatyme, Lietuvos Respublikos teritorijų planavimo įstatyme, Lietuvos Respublikos ūkininko ūkio įstatyme, Lietuvos Respublikos vandens įstatyme, Lietuvos Respublikos želdynų įstatyme, Lietuvos Respublikos žemės įstatyme, Lietuvos Respublikos žemės gelmių įstatyme, Lietuvos Respublikos žemės paėmimo visuomenės poreikiams įgyvendinant ypatingos valstybinės svarbos projektus įstatyme.
-Papildyta straipsnio dalimi:
-[Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
-Straipsnio dalies pakeitimai:
-[Nr. XIII-292](../../pakeitimai/2017/XII-2642.md), 2017-04-20, paskelbta TAR 2017-04-26, i. k. 2017-06970
-[Nr. XIII-2186](../../pakeitimai/2019/XIII-2186.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09969
-[Nr. XIII-3300](../../pakeitimai/2020/XIII-3300.md), 2020-09-24, paskelbta TAR 2020-10-09, i. k. 2020-21150
+31. Prioritetinė augalų ar gyvūnų rūšis – Europos Bendrijos svarbos augalų ar gyvūnų rūšis, kuri europinėje teritorijoje valstybių narių, kurioms taikoma Sutartis dėl Europos Sąjungos veikimo, yra nykstanti (išskyrus rūšis, kurių natūralaus arealo pakraščio dalis toje teritorijoje yra nedidelė ir kurioms negresia išnykimas ar kurios nėra pažeidžiamos Vakarų Palearktikos regione) ir kurią Europos Sąjunga priskiria prie prioritetinių kategorijos dėl to, kad didelė jos natūralaus arealo dalis patenka į tą teritoriją.
 
-Straipsnio pakeitimai:
-[Nr. XI-935](../../pakeitimai/2010/XI-935.md), 2010-06-22, Žin., 2010, Nr. 81-4229 (2010-07-10)
-[Nr. XII-413](../../pakeitimai/2013/XII-413.md), 2013-06-27, Žin., 2013, Nr. 76-3830 (2013-07-16)
+32. Privati saugoma vietovė – privačios nuosavybės teise valdoma teritorija, kurioje pagal su žemės savininku sudarytą apsaugos sutartį dėl privačios saugomos vietovės siekiama išsaugoti ar atkurti Europos Bendrijos svarbos natūralias buveines, augalų ir gyvūnų rūšis ir jų buveines, saugomas gyvūnų, augalų ir grybų rūšis, įrašytas į Lietuvos Respublikos saugomų gyvūnų, augalų ir grybų rūšių sąrašą, tvirtinamą aplinkos ministro, ir jų buveines, biologinę įvairovę, kraštovaizdį, gamtos ir (ar) kultūros paveldo objektus, atkurti pažeistas ekosistemas, išsaugoti vietos bendruomenėms svarbias vietoves, nustatomas gamtos vertybių, kraštovaizdžio apsaugos, naudojimo ir (ar) tvarkymo priemonių įgyvendinimas.
+
+33. Rekreacija – žmogaus fizinių ir dvasinių jėgų atgavimo procesas, žmogaus laisvalaikio veikla, kurios tikslas – keliauti, poilsiauti ir (ar) sveikatintis.
+
+34. Rezervatas – saugoma teritorija, kurioje siekiama išsaugoti, tirti moksliniu požiūriu ypač svarbias gamtos ir (ar) nekilnojamąsias kultūros vertybes, užtikrinti natūralią gamtinių procesų eigą arba nekilnojamųjų kultūros vertybių (paveldo objektų ir vietovių) autentiškumo išsaugojimą, propaguoti gamtos vertybių, ir (ar) nekilnojamųjų kultūros vertybių (paveldo objektų ir vietovių) apsaugą. Šioje teritorijoje nustatoma konservacinė pagrindinė žemės naudojimo paskirtis ir nutraukiama ūkinė veikla.
+
+35. Rūšies apsaugos būklė – apsaugos kokybę rodanti rūšį veikiančių poveikių visuma, galinti turėti ilgalaikę įtaką rūšies paplitimui, jos populiacijų gausumui europinėje teritorijoje valstybių narių, kurioms taikoma Sutartis dėl Europos Sąjungos veikimo.
+
+36. Rūšies buveinė – specifiniais abiotiniais ir biotiniais veiksniais pasižyminti aplinka, kurioje rūšis gyvena bet kuriuo savo biologinio ciklo etapu.
+
+37. Saugoma teritorija – sausumos ir (ar) vandens plotai (-as) nustatytomis aiškiomis ribomis, kurie turi pripažintą mokslinę, ekologinę, kultūrinę ir kitokią vertę ir kuriems teisės aktais nustatytas specialus apsaugos ir naudojimo režimas arba apsaugos sutartimi nustatytos kraštovaizdžio, gamtos vertybių apsaugos, naudojimo priemonės ir (ar) jų tvarkymo priemonės.
+
+38. Saugomų teritorijų apsauga – procesas, susidedantis iš saugomų teritorijų (išskyrus privačias saugomas vietoves) planavimo ir projektavimo, konkrečių apsaugos, tvarkymo priemonių įgyvendinimo, prevencijos, kontrolės, taip pat gamtosauginio švietimo.
+
+39. Saugomų teritorijų nuostatai – teisės aktas, kuriame nustatomi atskiros saugomos teritorijos (išskyrus privačias saugomas vietoves), apsaugos ir tvarkymo reikalavimai, saugomos teritorijos steigimo tikslai, išskirtinė vertė, taip pat etnografinio regiono architektūros ir sodybų planavimo tradicijomis pagrįsti reikalavimai arba kuriame nustatomi saugomų teritorijų tipų bendrieji apsaugos ir tvarkymo organizavimo principai, etnografinio regiono architektūros ir sodybų planavimo tradicijomis pagrįsti reikalavimai.
+
+40. Saugomų teritorijų planavimo dokumentai – specialiojo teritorijų planavimo dokumentai, kuriuose nustatoma saugomų teritorijų sistema arba jos dalis (išskyrus privačias saugomas vietoves), saugomų teritorijų ribos, funkcinio prioriteto ir (ar) kraštovaizdžio tvarkymo zonos, nustatomos priemonės gamtos vertybėms ir (ar) nekilnojamojo kultūros paveldo objektams ir vietovėms, kraštovaizdžiui ir biologinei įvairovei išsaugoti, atkurti ir racionaliai naudoti, rekreacijai, ypač pažintiniam turizmui, organizuoti, taip pat gamtotvarkos planai, tikslinės programos ir veiksmų planai, kuriuose nustatomi veiksmai, apsaugos ir tvarkymo priemonės, jų įgyvendinimo eiliškumas, lėšų poreikis ir atsakingos institucijos.
+
+41. Saugomų teritorijų tvarkymas – veiksmai, kuriais siekiama išsaugoti, racionaliai naudoti ir atkurti pažeistą kraštovaizdį, išsaugoti pavienes ar teritorinius kompleksus sudarančias gamtos vertybes ir (ar) nekilnojamąsias kultūros vertybes, išsaugoti ir gausinti biologinę įvairovę, pritaikyti saugomas teritorijas ar jų dalis pažintiniam turizmui.
+
+42. Sodyba – vieno arba dviejų butų gyvenamosios paskirties pastatas (namas) su jo priklausiniais ir su šių statinių, sodybos želdinių, sodo, daržo, aikštelių užimama žeme.
+
+43. Valstybinė saugomų teritorijų kontrolė – saugomų teritorijų apsaugos dalis – kraštovaizdžio ekologinės pusiausvyros, gamtos ir nekilnojamųjų kultūros vertybių apsaugos ir saugomų teritorijų lankymo reikalavimų, nustatytų teisės aktais ir saugomų teritorijų planavimo dokumentų sprendiniais, laikymosi priežiūra.
+
+44. Valstybinis parkas – kompleksinė saugoma teritorija, įsteigta gamtiniu, kultūriniu ir rekreaciniu požiūriais sudėtingoje, ypač vertingoje teritorijoje, kurios apsauga ir tvarkymas siejami su teritorijos funkcinio prioriteto ir (ar) kraštovaizdžio tvarkymo zonų nustatymu. Valstybinis parkas gali būti nacionalinis ar regioninis.
+
+45. Veikla – ūkinis ir kitoks asmens veikimas, turintis poveikį aplinkai.
+
+46. Vizualinė tarša – objektų (kompleksų) ar veiklos sukeltas ilgalaikis regimasis poveikis, mažinantis kraštovaizdžio estetinę vertę.
+
+47. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos aplinkos apsaugos įstatyme, Lietuvos Respublikos aplinkos apsaugos valstybinės kontrolės įstatyme, Lietuvos Respublikos architektūros įstatyme, Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatyme, Lietuvos Respublikos laukinės gyvūnijos įstatyme, Lietuvos Respublikos laukinių augalų ir grybų įstatyme, Lietuvos Respublikos miškų įstatyme, Lietuvos Respublikos nekilnojamojo kultūros paveldo apsaugos įstatyme, Lietuvos Respublikos planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatyme, Lietuvos Respublikos saugomų gyvūnų, augalų ir grybų rūšių įstatyme, Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatyme, Lietuvos Respublikos statybos įstatyme, Lietuvos Respublikos teritorijos administracinių vienetų ir jų ribų įstatyme, Lietuvos Respublikos teritorijų planavimo įstatyme, Lietuvos Respublikos ūkininko ūkio įstatyme, Lietuvos Respublikos vandens įstatyme, Lietuvos Respublikos viešojo administravimo įstatyme, Lietuvos Respublikos želdynų įstatyme, Lietuvos Respublikos žemės įstatyme, Lietuvos Respublikos žemės gelmių įstatyme, Lietuvos Respublikos žemės paėmimo visuomenės poreikiams įgyvendinant ypatingos valstybinės svarbos projektus įstatyme.
 
 ANTRASIS SKIRSNIS
 SAUGOMŲ TERITORIJŲ SISTEMA ir veiklos reglamentavimo dokumentai
 
 3 straipsnis. Saugomų teritorijų steigimo tikslai
 
-Saugomos teritorijos steigiamos siekiant išsaugoti gamtos ir kultūros paveldo teritorinius kompleksus ir objektus (vertybes), kraštovaizdžio ir biologinę įvairovę, užtikrinti kraštovaizdžio ekologinę pusiausvyrą, gamtos išteklių subalansuotą naudojimą ir atkūrimą, sudaryti sąlygas pažintiniam turizmui, moksliniams tyrimams ir aplinkos būklės stebėjimams, propaguoti gamtos ir kultūros paveldo teritorinius kompleksus ir objektus (vertybes).
+Saugomos teritorijos steigiamos ar nustatomos siekiant išsaugoti ir propaguoti pavienes ar teritorinius kompleksus sudarančias gamtos ir (ar) nekilnojamąsias kultūros vertybes, kraštovaizdžio ir biologinę įvairovę, užtikrinti kraštovaizdžio ekologinę pusiausvyrą, tvarų gamtos išteklių naudojimą ir atkūrimą, sudaryti sąlygas pažintiniam turizmui, moksliniams tyrimams, kraštovaizdžio, biologinės įvairovės ir kitų gamtos vertybių būklės stebėjimams.
 
 4 straipsnis. Saugomų teritorijų sistema
 
-1. Saugomų teritorijų sistemą sudaro šios saugomų teritorijų kategorijos:
+1. Saugomų teritorijų sistemą sudaro šių kategorijų saugomos teritorijos:
 
-1) konservacinės apsaugos prioriteto teritorijos. Šiai kategorijai priskiriami šie saugomų teritorijų tipai: rezervatai, draustiniai ir paveldo objektai;
+1) konservacinės apsaugos prioriteto teritorijos. Šiai kategorijai priskiriamos šių tipų saugomos teritorijos: rezervatai, draustiniai, privačios saugomos vietovės, paveldo objektai, kultūros paveldo vietovės;
 
-2) atkuriamosios apsaugos prioriteto teritorijos. Šiai kategorijai priskiriami šie saugomų teritorijų tipai: atkuriamieji sklypai, genetiniai sklypai;
+2) atkuriamosios apsaugos prioriteto teritorijos. Šiai kategorijai priskiriamos šių tipų saugomos teritorijos: atkuriamieji sklypai, genetiniai sklypai;
 
 3) ekologinės apsaugos prioriteto teritorijos. Šiai kategorijai priskiriamos ekologinės apsaugos zonos;
 
-4) kompleksinės saugomos teritorijos. Šiai kategorijai priskiriami šie saugomų teritorijų tipai: valstybiniai parkai – nacionaliniai ir regioniniai parkai, biosferos stebėsenos (monitoringo) teritorijos – biosferos rezervatai ir biosferos poligonai.
+4) kompleksinės saugomos teritorijos. Šiai kategorijai priskiriamos šių tipų saugomos teritorijos: valstybiniai parkai – nacionaliniai ir regioniniai, biosferos stebėsenos teritorijos – biosferos rezervatai ir biosferos poligonai.
 
-2. Šio Įstatymo 241 straipsnyje nustatyta tvarka Lietuvos Respublikos saugomos teritorijos ar jų dalys gali būti įtraukiamos į „Natura 2000“ tinklą.
+2. Šio įstatymo 24 straipsnyje nustatyta tvarka Lietuvos Respublikos saugomos teritorijos ar jų dalys gali būti įtraukiamos į „Natura 2000“ tinklą.
 
-3. Pasaulio kultūros ir gamtos paveldo konvencijos nustatyta tvarka vertingiausioms Lietuvos teritorijoms gali būti suteikiamas išskirtinės pasaulio paveldo vietovės statusas.
-
-4. Gamtinio pobūdžio saugomas ir kitas ekologiškai svarbias teritorijas, užtikrinančias kraštovaizdžio ekologinę pusiausvyrą, į krašto tvarkymą subalansuojančią bendrą sistemą jungia gamtinis karkasas.
-
-Straipsnio pakeitimai:
-[Nr. XI-935](../../pakeitimai/2010/XI-935.md), 2010-06-22, Žin., 2010, Nr. 81-4229 (2010-07-10)
+3. Šio įstatymo 23 straipsnyje nustatyta tvarka Lietuvos Respublikos saugomos teritorijos ar jų dalys gali būti paskelbtos tarptautinės svarbos saugomomis teritorijomis.
 
 5 straipsnis. Veiklos saugomose teritorijose reglamentavimo dokumentai
 
-1. Veiklą saugomose teritorijose reglamentuoja:
+Veiklą valstybės ar savivaldybės įsteigtose ar nustatytose saugomose teritorijose reglamentuoja:
 
-1) šis Įstatymas, Specialiųjų žemės naudojimo sąlygų, Aplinkos apsaugos, Nekilnojamojo kultūros paveldo apsaugos, Saugomų gyvūnų, augalų ir grybų rūšių, Laukinės gyvūnijos, Laukinių augalų ir grybų, Planuojamos ūkinės veiklos poveikio aplinkai vertinimo, Miškų, Teritorijų planavimo, Statybos bei kiti įstatymai;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-2186](../../pakeitimai/2019/XIII-2186.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09969
-[Nr. XIII-3300](../../pakeitimai/2020/XIII-3300.md), 2020-09-24, paskelbta TAR 2020-10-09, i. k. 2020-21150
+1) šis įstatymas, Specialiųjų žemės naudojimo sąlygų įstatymas, Aplinkos apsaugos įstatymas, Nekilnojamojo kultūros paveldo apsaugos įstatymas, Saugomų gyvūnų, augalų ir grybų rūšių įstatymas, Laukinės gyvūnijos įstatymas, Laukinių augalų ir grybų įstatymas, Planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymas, Miškų įstatymas, Žemės įstatymas, Teritorijų planavimo įstatymas, Statybos įstatymas;
 
 2) saugomų teritorijų nuostatai;
 
-3) saugomų teritorijų planavimo dokumentai;
+3) saugomų teritorijų planavimo, savivaldybės ir vietovės lygmens kompleksinio teritorijų planavimo dokumentai;
 
-4) saugomų teritorijų tipinis apsaugos reglamentas;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-2186](../../pakeitimai/2019/XIII-2186.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09969
+4) apsaugos sutartys, kurios Lietuvos Respublikos Vyriausybės nustatyta tvarka sudaromos:
 
-5) apsaugos sutartys, kurias Vyriausybės įgaliotos institucijos jos nustatyta tvarka sudaro su žemės savininkais ir valdytojais ir įregistruoja Nekilnojamojo turto registre, kai su žemės savininkais ir valdytojais individualiai susitariama dėl kraštovaizdžio, gamtos vertybių papildomų apsaugos ir naudojimo priemonių nustatymo arba tvarkymo priemonių įgyvendinimo jų valdomoje žemėje.
+a) su valstybės ar savivaldybių įsteigtose ar nustatytose saugomose teritorijose, „Natura 2000“ tinklo teritorijose esančios žemės savininkais ir valdytojais ir apie kurių sudarymą Nekilnojamojo turto registre įregistruotas juridinis faktas, kai su žemės savininkais ir valdytojais individualiai susitariama dėl kraštovaizdžio, gamtos vertybių papildomų apsaugos ir naudojimo priemonių nustatymo arba tvarkymo priemonių įgyvendinimo jų valdomoje žemėje;
 
-11. Specialiosios žemės naudojimo saugomose teritorijose sąlygos nustatytos Specialiųjų žemės naudojimo sąlygų įstatyme.
-Papildyta straipsnio dalimi:
-[Nr. XIII-2186](../../pakeitimai/2019/XIII-2186.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09969
-
-2. Šio straipsnio 1 dalies 5 punkte nurodytos apsaugos sutartys Vyriausybės nustatyta tvarka gali būti sudaromos ir su žemės, nepatenkančios į saugomas teritorijas, savininkais ir valdytojais, jeigu šio Įstatymo 241 straipsnio 6 dalyje nurodytame gamtotvarkos plane nuspręsta, kad apsaugos sutartis sudaryti būtina siekiant:
-
-1) garantuoti reikiamą Europos bendrijos svarbos natūralių buveinių tipų, augalų ir gyvūnų rūšių ir jų buveinių apsaugą Europos bendrijos svarbos teritorijoje arba vietovėje, atitinkančioje paukščių apsaugai svarbios teritorijos atrankos kriterijus, ar jų dalyse, kurios nepatenka į saugomas teritorijas, arba atkurti Europos bendrijos svarbos natūralias buveines, augalų ir gyvūnų rūšių buveines;
-
-2) nustatyti Europos bendrijos svarbos natūralių buveinių tipų, augalų ir gyvūnų rūšių ekologinius reikalavimus atitinkančias apsaugos priemones buveinių apsaugai svarbiose teritorijose.
-
-Straipsnio pakeitimai:
-[Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
+b) dėl privačios saugomos vietovės. Veiklą privačioje saugomoje vietovėje reglamentuoja privačios žemės savininko ir Valstybinės saugomų teritorijų tarnybos prie Aplinkos ministerijos (toliau – Valstybinė saugomų teritorijų tarnyba) sudaryta apsaugos sutartis dėl privačios saugomos vietovės, kuria su žemės savininku individualiai susitariama dėl gamtos vertybių, įskaitant negyvosios gamtos vertybes, ar kraštovaizdžio apsaugos ir naudojimo priemonių nustatymo ir tvarkymo priemonių įgyvendinimo jų valdomoje žemėje.
 
 TREČIASIS SKIRSNIS
 KONSERVACINĖS APSAUGOS PRIORITETO TERITORIJOS. veiklos jose reglamentavimas
@@ -287,15 +166,15 @@ KONSERVACINĖS APSAUGOS PRIORITETO TERITORIJOS. veiklos jose reglamentavimas
 
 1. Rezervatų steigimo tikslai:
 
-1) užtikrinti natūralią gamtinių procesų eigą arba kultūros paveldo teritorinių kompleksų ir objektų (vertybių) autentiškumo palaikymą;
+1) užtikrinti natūralią gamtinių procesų eigą arba nekilnojamųjų kultūros vertybių (vietovių ir (ar) kompleksinių nekilnojamųjų kultūros paveldo objektų) autentiškumo palaikymą;
 
 2) išsaugoti tipišką arba unikalų gamtinį arba kultūrinį kraštovaizdį ir jame esančius paveldo objektus;
 
 3) išsaugoti vertingas natūralias ekosistemas, buveines, laukinių augalų, grybų ir gyvūnų rūšių genofondą;
 
-4) organizuoti nuolatinius mokslinius tyrimus ir stebėjimus bei muziejinį darbą;
+4) organizuoti nuolatinius mokslinius tyrimus ir stebėjimus, muziejinį darbą;
 
-5) propaguoti gamtos ar kultūros paveldo teritorinius kompleksus ir objektus (vertybes).
+5) propaguoti gamtos ir (ar) nekilnojamąsias kultūros vertybes.
 
 2. Pagal saugomų vertybių pobūdį rezervatai skirstomi į:
 
@@ -303,47 +182,31 @@ KONSERVACINĖS APSAUGOS PRIORITETO TERITORIJOS. veiklos jose reglamentavimas
 
 2) kultūrinius (rezervatus-muziejus) – ypač vertingiems kultūrinio kraštovaizdžio kompleksams išsaugoti.
 
-3. Pagal steigimo ir organizavimo ypatumus skiriama:
+3. Pagal steigimo ypatumus skiriami:
 
-1) valstybiniai rezervatai;
+1) valstybiniai gamtiniai ir kultūriniai rezervatai, rezervatinės apyrubės (nedidelio ploto gamtiniai arba kultūriniai rezervatai), steigiami kaip atskiros saugomos teritorijos;
 
-2) rezervatai, esantys valstybiniuose parkuose ir biosferos rezervatuose;
-
-3) rezervatinės apyrubės.
+2) rezervatai, esantys valstybiniuose parkuose ir biosferos rezervatuose.
 
 7 straipsnis. Veiklos rezervatuose reglamentavimas
 
-1. Gamtinių rezervatų apsaugos ir tvarkymo reikalavimus nustato šis Įstatymas, Vyriausybės patvirtinti atskirų gamtinių rezervatų nuostatai (valstybiniuose parkuose ir biosferos rezervatuose esančių rezervatų – valstybinių parkų ir biosferos rezervatų nuostatai), kiti šio Įstatymo 5 straipsnyje nurodyti veiklos saugomose teritorijose reglamentavimo dokumentai.
-Straipsnio dalies pakeitimai:
-[Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
-[Nr. XIII-2186](../../pakeitimai/2019/XIII-2186.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09969
+1. Gamtinių rezervatų apsaugos ir tvarkymo reikalavimai nustatyti šiame įstatyme, Vyriausybės patvirtintuose atskirų gamtinių rezervatų nuostatuose (valstybiniuose parkuose ir biosferos rezervatuose esančių rezervatų – valstybinių parkų ir biosferos rezervatų nuostatuose), kituose šio įstatymo 5 straipsnyje nurodytuose veiklos saugomose teritorijose reglamentavimo dokumentuose. Gamtinių rezervatų planavimo schemose (ribų ir tvarkymo planuose) nustatoma konservacinio funkcinio prioriteto zona.
 
-2. Vietos gyventojų uogavimo ir grybavimo gamtiniuose rezervatuose tvarką nustato gamtinių rezervatų nuostatai (valstybiniuose parkuose ir biosferos rezervatuose esančių rezervatų – valstybinių parkų ir biosferos rezervatų nuostatai).
-Straipsnio dalies pakeitimai:
-[Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
+2. Kultūrinių rezervatų (rezervatų-muziejų) apsaugos ir tvarkymo reikalavimai nustatyti šiame įstatyme, Vyriausybės patvirtintuose kultūrinių rezervatų nuostatuose, kituose šio įstatymo 5 straipsnyje nurodytuose veiklos saugomose teritorijose reglamentavimo dokumentuose.
 
-3. Kultūrinių rezervatų (rezervatų – muziejų) apsaugos ir tvarkymo reikalavimus nustato šis Įstatymas, Vyriausybės patvirtinti kultūrinių rezervatų nuostatai, kiti šio Įstatymo 5 straipsnyje nurodyti veiklos saugomose teritorijose reglamentavimo dokumentai.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-2186](../../pakeitimai/2019/XIII-2186.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09969
+3. Gamtiniuose rezervatuose gyventojams, Lietuvos Respublikos gyvenamosios vietos deklaravimo įstatyme nustatyta tvarka deklaravusiems gyvenamąją vietą kaime ar viensėdyje, besiribojančiame su gamtiniu rezervatu, uogauti ir grybauti leidžiama, jeigu uogavimas ir grybavimas nekenkia ekosistemoms, saugomoms vertybėms. Gyventojų uogavimo ir grybavimo gamtiniuose rezervatuose, kuriuose uogavimas ir grybavimas nekenkia ekosistemoms, saugomoms vertybėms, tvarka nustatoma gamtinių rezervatų nuostatuose (valstybiniuose parkuose ir biosferos rezervatuose esančių rezervatų – valstybinių parkų ir biosferos rezervatų nuostatuose). Gyventojai, uogaudami ir grybaudami rezervatuose, aplinkos apsaugos valstybinės kontrolės pareigūnams pareikalavus, privalo pateikti šiuos duomenis: vardą, pavardę, gimimo datą ir deklaruotą gyvenamąją vietą.
 
-4. Kultūriniuose rezervatuose (rezervatuose-muziejuose) remonto, tyrinėjimo, restauravimo ir konservavimo darbai atliekami įstatymų nustatyta tvarka.
+4. Atsižvelgiant į gamtinio rezervato planavimo schemoje (ribų ir tvarkymo plane) nustatytas kraštovaizdžio tvarkymo zonas, gamtiniame rezervate lankymosi mokslo tiriamaisiais, mokomaisiais ir pažintiniais tikslais tvarka ir terminai nustatomi gamtinių rezervatų nuostatuose (valstybiniuose parkuose ir biosferos rezervatuose esančių rezervatų – valstybinių parkų ir biosferos rezervatų nuostatuose).
 
-5. Kultūrinių rezervatų (rezervatų-muziejų) naudojimo ir lankymo tvarką nustato Vyriausybės įgaliota institucija.
+5. Kultūriniuose rezervatuose (rezervatuose-muziejuose) remonto, tyrinėjimo, restauravimo ir konservavimo darbai atliekami Nekilnojamojo kultūros paveldo apsaugos įstatymo nustatyta tvarka.
 
-6. Rezervatų planavimo dokumentuose gali būti išskiriamos griežtos ir reguliuojamos apsaugos (režimo) kraštovaizdžio tvarkymo zonos.
-
-7. Neteko galios 2020-01-01.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-2186](../../pakeitimai/2019/XIII-2186.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09969
-
-Straipsnio pakeitimai:
-[Nr. XI-1993](../../pakeitimai/2012/XI-1993.md), 2012-04-26, Žin., 2012, Nr. 53-2642 (2012-05-08)
+6. Kultūrinių rezervatų (rezervatų-muziejų) naudojimo ir lankymo tvarka nustatoma vadovaujantis Nekilnojamojo kultūros paveldo apsaugos įstatymo nuostatomis.
 
 8 straipsnis. Draustiniai
 
 1. Draustinių steigimo tikslai:
 
-1) išsaugoti gamtos ir kultūros paveldo teritorinius kompleksus (vertybes), vietoves;
+1) išsaugoti gamtos ir nekilnojamojo kultūros paveldo teritorinius kompleksus (vertybes), kultūros paveldo vietoves;
 
 2) užtikrinti kraštovaizdžio ir biologinę įvairovę bei ekologinę pusiausvyrą;
 
@@ -353,9 +216,9 @@ Straipsnio pakeitimai:
 
 5) sudaryti sąlygas pažintiniam turizmui;
 
-6) propaguoti gamtos ir kultūros paveldo teritorinius kompleksus (vertybes), vietoves.
+6) propaguoti gamtos ir nekilnojamojo kultūros paveldo teritorinius kompleksus (vertybes), kultūros paveldo vietoves.
 
-2. Pagal saugomų gamtos ir kultūros paveldo teritorinių kompleksų (vertybių) pobūdį draustiniai skirstomi į:
+2. Pagal saugomų gamtos ir nekilnojamojo kultūros paveldo teritorinių kompleksų pobūdį draustiniai skirstomi į:
 
 1) gamtinius;
 
@@ -367,23 +230,23 @@ Straipsnio pakeitimai:
 
 1) geologiniai – žemės gelmių struktūrų, tipiškų sluoksnių atodangų, uolienų ar fosilijų kompleksams saugoti;
 
-2) geomorfologiniai – tipiškiems bei unikaliems reljefo formų kompleksams saugoti;
+2) geomorfologiniai – tipiškiems ir unikaliems reljefo formų kompleksams saugoti;
 
-3) hidrografiniai – tipiškiems bei unikaliems hidrografinio tinklo elementų (upių, ežerų, tvenkinių) pavyzdžiams saugoti;
+3) hidrografiniai – tipiškiems ir unikaliems hidrografinio tinklo elementų (upių, ežerų, tvenkinių) pavyzdžiams saugoti;
 
 4) pedologiniai – natūraliems dirvožemiams saugoti;
 
-5) botaniniai – retoms bei nykstančioms laukinių augalų ir grybų rūšims bei jų bendrijoms ir buveinėms saugoti;
+5) botaniniai – saugomų augalų ir grybų rūšims ir jų buveinėms saugoti;
 
-6) zoologiniai – retoms bei nykstančioms laukinių gyvūnų rūšims, jų bendrijoms ir buveinėms saugoti; šioje draustinių grupėje gali būti išskirtos teriologinių, ornitologinių, herpetologinių, ichtiologinių, entomologinių ir kitos draustinių rūšys;
+6) zoologiniai – saugomų gyvūnų rūšims ir jų buveinėms saugoti; šioje draustinių grupėje gali būti išskirtos teriologinių, ornitologinių, herpetologinių, ichtiologinių, entomologinių draustinių rūšys;
 
-7) botaniniai-zoologiniai – retoms bei nykstančioms laukinių augalų, grybų ir gyvūnų rūšims, jų bendrijoms ar buveinėms saugoti;
+7) botaniniai-zoologiniai – saugomų augalų, grybų ir gyvūnų rūšims ir jų buveinėms saugoti;
 
 8) genetiniai – genetinę vertę turinčioms laukinių augalų ir gyvūnų rūšių populiacijoms saugoti;
 
-9) telmologiniai – tipiškiems bei unikaliems pelkių kompleksams saugoti;
+9) telmologiniai – tipiškiems ir unikaliems pelkių kompleksams saugoti;
 
-10)  talasologiniai – vertingoms jūrų ekosistemoms saugoti.
+10) talasologiniai – vertingoms jūrų ekosistemoms saugoti.
 
 4. Kultūriniai draustiniai yra:
 
@@ -393,13 +256,9 @@ Straipsnio pakeitimai:
 
 3) etnokultūriniai – vietovėms, kuriose yra tradicinės architektūros ar kitais etnokultūriniais ypatumais išsiskiriančių gyvenviečių ar jų dalių, sakralinėms ir ritualinėms vietovėms, mitais, legendomis ir padavimais sureikšmintų objektų ar vietų sankaupa išsiskiriančioms vietovėms saugoti;
 
-4) urbanistiniai / architektūriniai – urbanistiniu požiūriu išsiskiriančioms istorinėms miestų dalims, miesteliams, vietovėms, kuriose yra architektūriškai vertingų pastatų ir statinių ansamblių ar kompleksų, saugoti.
+4) urbanistiniai arba architektūriniai – urbanistiniu požiūriu išsiskiriančioms istorinėms miestų dalims, miesteliams, vietovėms, kuriose yra architektūriškai vertingų pastatų ir statinių ansamblių ar kompleksų, saugoti.
 
-5. Kompleksiniai draustiniai yra:
-
-1) kraštovaizdžio – vertingo gamtinio ir (ar) kultūrinio kraštovaizdžio vietovėms saugoti;
-
-2) kartografiniai – ypatingas geografines koordinates turinčioms vietovėms saugoti.
+5. Kompleksiniai draustiniai yra kraštovaizdžio draustiniai, skirti vertingo gamtinio ir (ar) kultūrinio kraštovaizdžio vietovėms saugoti.
 
 6. Pagal steigimo ir veiklos organizavimo ypatumus skiriami:
 
@@ -407,62 +266,105 @@ Straipsnio pakeitimai:
 
 2) savivaldybių draustiniai;
 
-3) draustiniai, esantys valstybiniuose parkuose ar biosferos stebėsenos (monitoringo) teritorijose.
+3) draustiniai, esantys valstybiniuose parkuose ar biosferos stebėsenos teritorijose.
+
+7. Draustinių ribų planuose nustatoma konservacinio funkcinio prioriteto zona.
 
 9 straipsnis. Veiklos draustiniuose reglamentavimas
 
-1. Draustinių apsaugą ir tvarkymą nustato šis Įstatymas, Vyriausybės patvirtinti bendri gamtinių ir kompleksinių draustinių nuostatai, atskirų draustinių nuostatai, tvirtinami juos steigiančių institucijų, kiti šio Įstatymo 5 straipsnyje nurodyti veiklos saugomose teritorijose reglamentavimo dokumentai. Draustiniuose neleidžiama veikla, galinti pakenkti kraštovaizdžiui, gamtos ir nekilnojamosioms kultūros vertybėms (juos sunaikinti, sužaloti).
+1. Draustinių apsaugą ir tvarkymą nustato šis įstatymas, Vyriausybės patvirtinti bendri gamtinių ir kompleksinių draustinių nuostatai, atskirų draustinių nuostatai, tvirtinami juos steigiančių institucijų, kiti šio įstatymo 5 straipsnyje nurodyti veiklos saugomose teritorijose reglamentavimo dokumentai. Draustiniuose neleidžiama veikla, galinti pakenkti kraštovaizdžiui, gamtos ir nekilnojamosioms kultūros vertybėms (juos sunaikinti, sužaloti).
 
 2. Siekiant išsaugoti kraštovaizdį, gamtos ir nekilnojamąsias kultūros vertybes, gamtiniuose ir kompleksiniuose draustiniuose negali būti statomi vizualinę taršą sukeliantys statiniai, sodinami želdiniai, užstojantys istorinę, kultūrinę ir estetinę vertę turinčias panoramas.
 
-3. Statybų gamtiniuose ir kompleksiniuose draustiniuose reglamentavimas:
+3. Statybos gamtiniuose ir kompleksiniuose draustiniuose reglamentavimas:
 
-1) leidžiama remontuoti, rekonstruoti esamus statinius laikantis draustinio tvarkymo plane ir (ar) savivaldybės ar vietovės lygmens kompleksinio teritorijų planavimo dokumentuose nustatytų sprendinių, jeigu nurodyti planai numato specifines sąlygas ir galimybes jų rekonstrukcijai;
+1) Leidžiama statyba, kuri neprieštarauja teritorijų planavimo dokumentų sprendiniams, įstatymams, saugomų teritorijų nuostatams.
 
-2) sodybos pastatai ir inžineriniai statiniai statomi, rekonstruojami laikantis etnografinio regiono architektūros ir sodybų planavimo tradicijomis pagrįstų reikalavimų. Sodyboje gali būti tik vienas gyvenamosios paskirties pastatas (namas), kuris gali būti vieno ar dviejų butų. Sodybos ar atstatomi buvusios sodybos pastatai ir jos inžineriniai statiniai išdėstomi viename iki 2 hektarų ploto žemės sklype arba didesnio sklypo dalyje, nesuformuotoje atskiru sklypu ir apimančioje iki 2 hektarų plotą, išskyrus atvejus, kai atstatomi istorinės dvaro sodybos statiniai, kurie (registruoti Kultūros vertybių registre kaip nekilnojamosios kultūros vertybės) buvo išdėstyti didesniame kaip 2 hektarų plote. Jeigu atliekant kadastrinius matavimus vienos sodybos pastatų ir inžinerinių statinių užimama žemė priskiriama keliems gretimiems žemės sklypams dėl to, kad sodybą padalija viešasis kelias ar upė, laikoma, kad sodyba yra išsidėsčiusi keliuose žemės sklypuose (žemės valdoje), ir šiame straipsnyje nustatyta pastatų ir inžinerinių statinių statybos sodybose teisė juose taikoma tol, kol šie žemės sklypai ir juose esantys statiniai priklauso tam pačiam žemės savininkui (bendraturčiams);
+2) Nauji sodybos pastatai ir inžineriniai statiniai statomi, esami rekonstruojami laikantis etnografinio regiono architektūros ir sodybų planavimo tradicijomis pagrįstų reikalavimų. Sodyboje gali būti tik vienas gyvenamosios paskirties vieno ar dviejų butų pastatas (namas). Sodybos pastatai ir jos inžineriniai statiniai išdėstomi viename iki 2 hektarų ploto žemės sklype arba didesnio žemės sklypo dalyje, nesuformuotoje kaip atskiras žemės sklypas ir apimančioje iki 2 hektarų plotą, išskyrus atvejus, kai atstatomi istorinės dvaro sodybos statiniai, kurie (registruoti Kultūros vertybių registre kaip nekilnojamosios kultūros vertybės) buvo išdėstyti didesniame kaip 2 hektarų plote. Jeigu atliekant žemės sklypų kadastrinius matavimus vienos sodybos pastatų ir inžinerinių statinių užimama žemė priskiriama keliems gretimiems žemės sklypams, nes sodybą dalija viešasis kelias ar upė, laikoma, kad sodyba yra išsidėsčiusi keliuose žemės sklypuose (žemės valdoje) ir šiame straipsnyje nustatyta pastatų ir inžinerinių statinių statybos sodybose teisė juose taikoma, kol šie žemės sklypai ir juose esantys statiniai priklauso tam pačiam žemės savininkui (bendraturčiams).
 
-3) leidžiama atkurti kultūros paveldo objektus pagal Nekilnojamojo kultūros paveldo apsaugos įstatymą;
+3) Leidžiama atkurti kultūros paveldo objektus pagal Nekilnojamojo kultūros paveldo apsaugos įstatymą.
 
-4) leidžiama atstatyti identiškus buvusių sodybų pastatus ir jų inžinerinius statinius pirminėse jų stovėjimo vietose pagal išlikusius archyvinius dokumentus: vietovės planus, pastatų ir inžinerinių statinių projektus (brėžinius), matavimų bylas, kitus dokumentus, pagal kuriuos atkuriamas buvęs pastatų vaizdas (jų fasadai, medžiagos, konstrukcijos). Atstatant identiškus buvusios sodybos pastatus ir jų inžinerinius statinius, jų statybos vietai netaikomi Specialiųjų žemės naudojimo sąlygų įstatyme nustatyti statybos atstumo nuo vandens telkinio kranto, statybos natūraliuose šlaituose apribojimai, šios dalies 2 punkte nustatytas reikalavimas sodybos pastatus ir jos inžinerinius statinius išdėstyti ne didesniame kaip 2 hektarų plote;
+4) Statesniuose kaip 15 laipsnių natūraliuose šlaituose, taip pat arčiau kaip 50 metrų nuo šių šlaitų viršutinės ir apatinės briaunos leidžiama didinti esamų pastatų tūrius, kai pastatai rekonstruojami laikantis etnografinio regiono architektūros ir sodybų planavimo tradicijomis pagrįstų reikalavimų, įtvirtintų draustinių nuostatuose (kai draustinis yra valstybiniame parke ar biosferos rezervate, – valstybinio parko ar biosferos rezervato nuostatuose, jeigu nėra patvirtintų individualių draustinio nuostatų, – bendruose gamtinių ir kompleksinių draustinių nuostatuose), ir statyti draustinio tvarkymo plane (kai draustinis yra valstybiniame parke ar biosferos rezervate, – valstybinio parko ar biosferos rezervato planavimo schemoje (ribų ir tvarkymo planuose) nustatytose teritorijose numatytus pastatus.
 
-5) leidžiama naujus sodybos pastatus ir inžinerinius statinius statyti buvusios sodybos vietoje, atsižvelgiant į etnografinių regionų architektūros reikalavimus. Jei neįmanoma sodybos atstatyti toje vietoje, kur ji buvo, dėl to, kad vieta yra užlieta vandeniu dėl natūralaus upės ar ežero kranto linijos pasikeitimo, dėl vandens telkinio patvenkimo arba dėl reljefo formų pasikeitimo, užaugusio miško, nutiestų kelių ar kitų objektyvių priežasčių, pastatų statybai tokiu atveju gali būti parinkta kita, negu buvusi, pastatų vieta, tačiau pastatai turi būti išdėstomi ne didesniame kaip 2 hektarų plote taikant Specialiųjų žemės naudojimo sąlygų įstatyme nustatytus apribojimus, kitus aplinkosauginius reikalavimus. Kai tokiais atvejais parenkant atstatomos sodybos pastatams naują jų statybos vietą žemės sklype dėl jo formos ar dėl kitų greta esančių objektų neįmanoma išlaikyti Specialiųjų žemės naudojimo sąlygų įstatyme nustatyto pastatų statybos atstumo nuo vandens telkinio kranto arba atstumo nuo šlaito briaunos, statybos vieta atstatomos sodybos pastatams privalo būti parenkama kitoje vietoje taip, kad atstumas nuo vandens ir nuo nurodytų šlaitų būtų kuo didesnis. Asmeninio naudojimo pirties statybai prie vandens telkinio taikomi Specialiųjų žemės naudojimo sąlygų įstatyme nustatyti apribojimai paviršinių vandens telkinių apsaugos zonose;
+5) Leidžiama atstatyti sodybos pastatus buvusioje sodyboje:
 
-6) statesniuose kaip 15 laipsnių natūraliuose šlaituose, taip pat arčiau kaip 50 metrų nuo šių šlaitų viršutinės ir apatinės briaunos esamų pastatų tūriai gali būti didinami, kai pastatai rekonstruojami taikant etnografiniam regionui būdingus tūrius, formas, įrengiant šlaitinius stogus arba kai draustinio tvarkymo plane numatyta galimybė padidinti pastatų tūrius;
+a) atstatant identiškus buvusios sodybos pastatus pagal išlikusius archyvinius dokumentus: vietovės planus, pastatų ir inžinerinių statinių projektus (brėžinius), matavimų bylas, kitus dokumentus, pagal kuriuos atkuriamas buvęs pastatų vaizdas (jų fasadai, medžiagos, konstrukcijos). Statant identiškus sodybos pastatus, jų statybos vietai netaikomi Specialiųjų žemės naudojimo sąlygų įstatyme nustatyti statybos atstumo nuo vandens telkinio kranto, statybos natūraliuose šlaituose apribojimai, šios dalies 2 punkte nustatytas reikalavimas sodybos pastatus ir jos inžinerinius statinius išdėstyti ne didesniame kaip 2 hektarų plote;
 
-7) buvusios sodybos atstatymo teisė šioje dalyje nustatyta tvarka įgyvendinama taip, kad vietoj vienos buvusios sodybos gali būti atstatoma tik viena sodyba. Sprendimų dėl buvusių sodybų atstatymo priėmimo tvarką nustato Vyriausybė;
+b) pastatams statyti parenkant kitą žemės sklypo vietą, jeigu neįmanoma sodybos atstatyti buvusioje jos vietoje, nes vieta užlieta vandeniu dėl natūralaus upės ar ežero kranto linijos ar reljefo formų pasikeitimo, dėl vandens telkinio patvenkimo arba užaugusio miško, nutiestų kelių, tačiau pastatai turi būti išdėstomi ne didesniame kaip 2 hektarų plote taikant Specialiųjų žemės naudojimo sąlygų įstatyme nustatytus apribojimus. Kai parenkant atstatomos sodybos pastatams statyti naują vietą žemės sklype dėl jo formos ar greta esančių objektų neįmanoma išlaikyti Specialiųjų žemės naudojimo sąlygų įstatyme nustatyto pastatų statybos atstumo nuo vandens telkinio kranto arba nuo šlaito briaunos, atstatomos sodybos pastatų statybos vietą būtina parinkti kitoje vietoje, kad atstumas nuo vandens ir minėtų šlaitų būtų kuo didesnis. Statant asmeninio naudojimo pirtį prie vandens telkinio, turi būti laikomasi Specialiųjų žemės naudojimo sąlygų įstatyme nustatytų apribojimų, taikomų paviršinių vandens telkinių apsaugos zonose;
 
-8) ne sodyboje žemės ūkio paskirties žemėje leidžiama statyti inžinerinius statinius – stogines, skirtas laisvai laikomų žolėdžių ūkinių gyvūnų, įregistruotų Ūkinių gyvūnų registre, prieglobsčiui nuo kritulių ir vėjo, kai pievų ir ganyklų plotai nuosavybės ar kitais teisėtais pagrindais valdomoje žemėje yra ne mažesni kaip 20 hektarų (ne daugiau kaip 1 stoginę nurodytame plote). Stoginės įrengiamos be patalpų su ne daugiau kaip 3 išorinėmis sienomis ar be jų, leistinas aukštis – iki 6 metrų, užstatytas plotas – iki 150 kvadratinių metrų. Šios stoginės negali būti statomos natūraliose pievose, saugomų augalų ir vabzdžių rūšių radavietėse, arčiau kaip 100 metrų nuo paviršinio vandens telkinio kranto, taip pat nurodytose vietose negali būti sandėliuojami pašarai ir organizuojamas žolėdžių ūkinių gyvūnų papildomas šėrimas. Jeigu žolėdžiai ūkiniai gyvūnai nebelaikomi pievų ir ganyklų plote, kuriame yra stoginė gyvūnams laikyti, ji turi būti pašalinta ne vėliau kaip per 6 mėnesius po to, kai žolėdžiai ūkiniai gyvūnai buvo išgabenti. Stoginės pastatymo vietos parinkimo, jos formos, medžiagų, iš kurių ji statoma, reikalavimai ir derinimo tvarka nustatoma draustinio nuostatuose (kai draustinis yra valstybiniame parke ar biosferos rezervate, – valstybinio parko ar biosferos rezervato nuostatuose, o draustinio, kuriam nėra patvirtintų individualių jo nuostatų, – bendruose gamtinių ir kompleksinių draustinių nuostatuose).
+c) atstatant ne identiškus buvusios sodybos pastatus buvusioje sodyboje, laikantis Specialiųjų žemės naudojimo sąlygų įstatymo ir etnografinio regiono architektūros ir sodybų planavimo tradicijomis pagrįstų reikalavimų;
 
-4. Draustiniuose skatinama veikla, išsauganti, palaikanti ir išryškinanti kraštovaizdį, gamtos ir nekilnojamąsias kultūros vertybes, atkurianti tradicinius gamtinės ar kultūrinės aplinkos elementus, išsauganti etnografinio regiono architektūros ir sodybų planavimo tradicijas, taip pat tradiciniai verslai, pažintinis turizmas, invazinių rūšių gausos reguliavimas, saugomų rūšių apsaugos priemonių įgyvendinimas.
+d) buvusios sodybos atstatymo teisę šiame punkte nustatyta tvarka įgyvendinant taip, kad vietoj vienos buvusios sodybos gali būti atstatoma tik viena sodyba. Administracinių sprendimų dėl buvusių sodybų atstatymo priėmimo tvarką nustato Vyriausybė.
 
-5. Valstybiniams ir savivaldybių draustiniams, taip pat valstybiniuose parkuose ir biosferos stebėsenos (monitoringo) teritorijose esantiems draustiniams taikomas Specialiųjų žemės naudojimo sąlygų įstatyme ir šiame straipsnyje nustatytas veiklos reglamentavimas. Atsižvelgiant į šio Įstatymo 8 straipsnyje nurodytų gamtinių ir kompleksinių draustinių rūšis ir jų steigimo tikslus, taip pat į kraštovaizdžio, gamtos ir nekilnojamųjų kultūros vertybių ypatumus ir draustinio išskirtinę vertę, apsaugos ir tvarkymo reikalavimai bei etnografinio regiono architektūros ir sodybų planavimo tradicijomis pagrįsti reikalavimai nustatomi draustinio nuostatuose (kai draustinis yra valstybiniame parke ar biosferos rezervate, – valstybinio parko ar biosferos rezervato nuostatuose). Draustiniams, kuriems nėra patvirtinti individualūs nuostatai, apsaugos ir tvarkymo reikalavimai bei etnografinio regiono architektūros ir sodybų planavimo tradicijomis pagrįsti reikalavimai nustatomi bendruose gamtinių ir kompleksinių draustinių nuostatuose.
-Straipsnio pakeitimai:
-[Nr. XI-1993](../../pakeitimai/2012/XI-1993.md), 2012-04-26, Žin., 2012, Nr. 53-2642 (2012-05-08)
-[Nr. XII-413](../../pakeitimai/2013/XII-413.md), 2013-06-27, Žin., 2013, Nr. 76-3830 (2013-07-16)
+6) Ne sodyboje – pievose ir ganyklose – leidžiama statyti inžinerinius statinius – stogines laisvai laikomų žolėdžių ūkinių gyvūnų, įregistruotų Ūkinių gyvūnų registre, prieglobsčiui nuo kritulių ir vėjo. Šios stoginės negali būti statomos natūraliose pievose, saugomų augalų ir vabzdžių rūšių radavietėse, taip pat nurodytose vietose negali būti sandėliuojami pašarai ir organizuojamas žolėdžių ūkinių gyvūnų papildomas šėrimas. Jeigu žolėdžiai ūkiniai gyvūnai nebelaikomi pievų ir ganyklų plote, kuriame yra stoginė gyvūnams laikyti, ji turi būti pašalinta ne vėliau kaip per 6 mėnesius po to, kai žolėdžiai ūkiniai gyvūnai buvo išgabenti. Stoginės įrengiamos be patalpų su ne daugiau kaip 3 išorinėmis sienomis ar be jų. Kiti stoginių statybos reikalavimai (stoginės matmenys, forma, medžiagos, iš kurių ji statoma, mažiausias pievų ar ganyklų plotas, kuriame statoma stoginė) nustatomi draustinio nuostatuose (kai draustinis yra valstybiniame parke ar biosferos rezervate, – valstybinio parko ar biosferos rezervato nuostatuose, jeigu nėra patvirtintų individualių draustinio nuostatų, – bendruose gamtinių ir kompleksinių draustinių nuostatuose).
 
-Straipsnio pakeitimai:
-[Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
-[Nr. XIII-2186](../../pakeitimai/2019/XIII-2186.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09969
+4. Draustiniuose skatinama veikla, kuria siekiama išsaugoti, palaikyti ir išryškinti kraštovaizdį, gamtos ir nekilnojamąsias kultūros vertybes, atkurti saugomus gamtinės ar kultūrinės aplinkos elementus, išsaugoti etnografinio regiono architektūros ir sodybų planavimo tradicijas, taip pat tradiciniai verslai, pažintinis turizmas, be to, skatinama reguliuoti invazinių rūšių gausą, įgyvendinti saugomų rūšių apsaugos priemones.
 
-10 straipsnis. Paveldo objektai
+5. Valstybiniams ir savivaldybių draustiniams, taip pat valstybiniuose parkuose ir biosferos stebėsenos teritorijose esantiems draustiniams taikomas Specialiųjų žemės naudojimo sąlygų įstatyme ir šiame straipsnyje nustatytas veiklos reglamentavimas. Atsižvelgiant į šio įstatymo 8 straipsnyje nurodytų gamtinių ir kompleksinių draustinių rūšis ir jų steigimo tikslus, taip pat į kraštovaizdžio, gamtos ir nekilnojamųjų kultūros vertybių ypatumus ir draustinio išskirtinę vertę, apsaugos ir tvarkymo reikalavimai, etnografinio regiono architektūros ir sodybų planavimo tradicijomis pagrįsti reikalavimai nustatomi draustinio nuostatuose (kai draustinis yra valstybiniame parke ar biosferos rezervate, – valstybinio parko ar biosferos rezervato nuostatuose). Jeigu nėra patvirtintų individualių draustinių nuostatų, apsaugos ir tvarkymo reikalavimai, etnografinio regiono architektūros ir sodybų planavimo tradicijomis pagrįsti reikalavimai nustatomi bendruose gamtinių ir kompleksinių draustinių nuostatuose.
 
-1. Paveldo objektų skelbimo tikslai:
+10 straipsnis. Privačios saugomos vietovės ir veiklos jose reglamentavimas
 
-1) išsaugoti gamtos ir kultūros paveldo objektus;
+1. Privačios saugomos vietovės gali būti nustatomos visoje Lietuvos Respublikos teritorijoje, išskyrus valstybės ar savivaldybės įsteigtas ar nustatytas konservacinės apsaugos, atkuriamosios apsaugos prioriteto ar kompleksines saugomas teritorijas, privačios žemės savininkui ir Valstybinei saugomų teritorijų tarnybai sudarius apsaugos sutartį dėl privačios saugomos vietovės. Privačios saugomos vietovės ribų planas, kuris nėra teritorijų planavimo dokumentas, yra neatskiriama apsaugos sutarties dalis.
+
+2. Privačios saugomos vietovės nustatymo tikslai:
+
+1) užtikrinti reikiamą Europos Bendrijos svarbos natūralių buveinių tipų, augalų ir gyvūnų rūšių ir jų buveinių apsaugą arba atkurti Europos Bendrijos svarbos natūralias buveines, augalų ir gyvūnų rūšių buveines Europos Bendrijos svarbos teritorijoje arba vietovėje, atitinkančioje paukščių apsaugai svarbios teritorijos atrankos kriterijus, ar jų dalyse, kurios nepatenka į valstybės ar savivaldybės įsteigtas ar nustatytas konservacinės apsaugos, atkuriamosios apsaugos prioriteto ar kompleksines saugomas teritorijas;
+
+2) nustatyti Europos Bendrijos svarbos natūralių buveinių tipų, augalų ir gyvūnų rūšių ekologinius reikalavimus atitinkančias apsaugos priemones buveinių apsaugai svarbiose teritorijose;
+
+3) apsaugoti ar atkurti saugomas gyvūnų, augalų ir grybų rūšis, įrašytas į Lietuvos Respublikos saugomų gyvūnų, augalų ir grybų rūšių sąrašą, tvirtinamą aplinkos ministro, ir jų buveines, atkurti pažeistas ekosistemas;
+
+4) išsaugoti ar atkurti kitas 1–3 punktuose nenurodytas gamtos vertybes, kraštovaizdį, gamtos ir kultūros paveldo objektus, vietos bendruomenėms svarbias vietoves.
+
+3. Apsaugos sutartis dėl privačios saugomos vietovės sudaroma ne trumpesniam kaip 30 metų laikotarpiui.
+
+4. Privačiose saugomose vietovėse gamtotvarkos planų parengimas ir gamtotvarkos plane numatytų priemonių įgyvendinimas finansuojami valstybės lėšomis, nebent apsaugos sutartyse susitariama kitaip.
+
+5. Siekiant paskatinti tikslingą privačių saugomų vietovių nustatymą prioritetiniuose plotuose, Valstybinės saugomų teritorijų tarnybos vadovas tvirtina prioritetinių plotų, kuriuose siūloma nustatyti privačias saugomas vietoves, sąrašą (toliau – prioritetinių plotų, kuriuose siūloma nustatyti privačias saugomas vietoves, sąrašas), į kurį įtrauktų žemės sklypų savininkams būtų siūlomos vienkartinės kompensacijos, apskaičiuojamos šio įstatymo 34 straipsnyje nustatyta tvarka, sudarius apsaugos sutartį dėl privačios saugomos vietovės. Į prioritetinių plotų, kuriuose siūloma nustatyti privačias saugomas vietoves, sąrašą nepatekusiose vietovėse gali būti nustatomos privačios saugomos vietovės, bet kompensacijos iš valstybės biudžeto lėšų nemokamos.
+
+6. Prioritetinių plotų, kuriuose siūloma nustatyti privačias saugomas vietoves, sąrašas ir jų ribų planas sudaromi, vadovaujantis šio straipsnio 2 dalies 1–3 punktuose išvardytais tikslais, aplinkos ministro nustatyta tvarka. Prioritetinių plotų, kuriuose siūloma nustatyti privačias saugomas vietoves, sąraše įvardijamos siekiamos išsaugoti vertybės ir jų apsaugos principai.
+
+7. Privačios žemės savininkas gali pasiūlyti Valstybinei saugomų teritorijų tarnybai jo valdomoje žemėje nustatyti privačią saugomą vietovę arba Valstybinė saugomų teritorijų tarnyba pasiūlo privačios žemės savininkui jo valdomoje žemėje nustatyti privačią saugomą vietovę, jeigu ši žemė patenka į prioritetinių plotų, kuriuose siūloma nustatyti privačias saugomas vietoves, sąrašą.
+
+8. Jeigu apsaugos sutartį dėl privačios žemės, patenkančios į prioritetinių plotų, kuriuose siūloma nustatyti privačias saugomas vietoves, sąrašą, sudaryti sutinka daugiau nei vienas privačios žemės savininkas, pirmenybė teikiama tiems privačios žemės savininkams, kurie sudaro sutartį ilgesniam laikotarpiui.
+
+9. Juridinis faktas apie apsaugos sutartį dėl privačios saugomos vietovės registruojamas Nekilnojamojo turto registre, nustatyta privati saugoma vietovė registruojama Lietuvos Respublikos saugomų teritorijų valstybės kadastre. Jeigu nustatoma privati saugoma vietovė:
+
+1) patenka į prioritetinių plotų, kuriuose siūloma nustatyti privačias saugomas vietoves, sąrašą, juridinį faktą apie apsaugos sutartį dėl privačios saugomos vietovės registruoti Nekilnojamojo turto registre teikia ir registravimo išlaidas apmoka Valstybinė saugomų teritorijų tarnyba;
+
+2) nepatenka į prioritetinių plotų, kuriuose siūloma nustatyti privačias saugomas vietoves, sąrašą, juridinį faktą apie apsaugos sutartį dėl privačios saugomos vietovės registruoti Nekilnojamojo turto registre teikia ir registravimo išlaidas apmoka žemės savininkas.
+
+10. Privačios žemės, kuri patenka į prioritetinių plotų, kuriuose siūloma nustatyti privačias saugomas vietoves, sąrašą, savininkams, su kuriais sudaryta apsaugos sutartis dėl privačios saugomos vietovės, išmokamos vienkartinės kompensacijos šio įstatymo 34 straipsnyje nustatyta tvarka.
+
+11. Veiklos reglamentavimas privačioje saugomoje vietovėje nustatomas apsaugos sutartimi dėl privačios saugomos vietovės.
+
+12. Privati saugoma vietovė panaikinama nutraukus apsaugos sutartį dėl privačios saugomos vietovės arba pasibaigus apsaugos sutarties dėl privačios saugomos vietovės terminui, jeigu toks buvo nustatytas. Jeigu apsaugos sutartis dėl privačios saugomos vietovės nutraukiama žemės savininko iniciatyva, jis turi grąžinti išmokėtą vienkartinę kompensaciją, išskyrus šio įstatymo 34 straipsnyje nustatytus atvejus.
+
+13. Pasikeitus privačios saugomos vietovės žemės savininkui, teisės ir pareigos pagal apsaugos sutartį dėl privačios saugomos vietovės nustatymo pereina naujam žemės savininkui.
+
+11 straipsnis. Paveldo objektai
+
+1. Paveldo objektų paskelbimo tikslai:
+
+1) išsaugoti ir atkurti vertingus gamtos ir kultūros objektus;
 
 2) išsaugoti kraštovaizdžio ir biologinę įvairovę;
 
-3) sudaryti sąlygas moksliniams tyrimams;
+3) sudaryti sąlygas moksliniams tyrimams, pažintiniam turizmui;
 
-4) sudaryti sąlygas pažintiniam turizmui;
+4) propaguoti vertingus gamtos ir kultūros objektus;
 
-5) propaguoti gamtos ir kultūros paveldo objektus.
+5) išsaugoti kraštovaizdžio savitumą, jo istorinius ženklus ir vietos tapatybę;
+
+6) sudaryti galimybę vietos bendruomenėms puoselėti vietos (tarp jų ir nematerialiąsias) tradicijas.
 
 2. Paveldo objektai skirstomi į:
 
 1) gamtos paveldo objektus (saugomus gamtinio kraštovaizdžio objektus);
 
-2) kultūros paveldo objektus (nekilnojamąsias kultūros vertybes).
+2) nekilnojamojo kultūros paveldo objektus;
+
+3) kompleksinius kraštovaizdžio paveldo objektus (saugomus kraštovaizdžio objektus).
 
 3. Gamtos paveldo objektai yra:
 
@@ -474,38 +376,24 @@ Straipsnio pakeitimai:
 
 4) hidrografiniai – išskirtinių dydžių rėvos, senvagės, salos, kriokliai ir kiti hidrografinio tinklo elementai;
 
-5) botaniniai – išskirtinio amžiaus, matmenų, formų ar dendrologiniu bei estetiniu požiūriu vertingi medžiai, krūmai, saugomų augalų ir grybų rūšių augavietės (buveinės), unikalios ir nykstančios augalų bendrijos, dendrologiniai rinkiniai, dendrologinę vertę turintys parkai ir skverai;
+5) botaniniai – išskirtinio amžiaus, matmenų, formų ar dendrologiniu ir estetiniu požiūriu vertingi medžiai ir krūmai, genetiniu ir estetiniu požiūriu vertingi vaismedžių sodai;
 
-6) zoologiniai – saugomų gyvūnų rūšių radavietės (veisimosi ir maitinimosi vietos), gyvūnų kolonijos, unikalūs paukščių lizdai, kitos gyvūnų veiklos retenybės.
+6) zoologiniai – gyvūnų kolonijos, unikalūs paukščių lizdai, kitos gyvūnų veiklos retenybės.
 
-4. Kultūros paveldo objektai (nekilnojamosios kultūros vertybės) yra:
+4. Nekilnojamojo kultūros paveldo objektai suprantami taip, kaip jie apibrėžiami Nekilnojamojo kultūros paveldo apsaugos įstatyme.
 
-1) archeologiniai – piliakalniai, kiti senovės gynybiniai įtvirtinimai ar jų liekanos, senovės gyvenimo, gavybos, gamybos ir laidojimo vietos, žemgrindos, kūlgrindos ir kitos senovės kelių liekanos, hidrotechniniai įrenginiai, kiti archeologiniai objektai ar vietos;
+5. Vertingiausi nekilnojamojo kultūros paveldo objektai skelbiami kultūros paminklais Nekilnojamojo kultūros paveldo apsaugos įstatyme nustatyta tvarka.
 
-2) mitologiniai (sakraliniai) / istoriniai / memorialiniai – alkais vadinamos ir kitos senovės kulto vietos, akmenys su senovės žmogaus veiklos žymėmis ar kiti žodinėje tautos kūryboje išgarsinti objektai bei vietos, taip pat dabartinių tikybų vertinamos vietos; vietos ir (ar) statiniai, susiję su svarbiais visuomenės, kultūros ir valstybės istorijos įvykiais ar asmenybėmis, taip pat išgarsinti literatūros ar kitais meno kūriniais, neveikiančios kapinės ar jų dalys, karių kapinės, sukilėlių, partizanų, kitų pasipriešinimo okupantams dalyvių (rezistentų), žymių visuomenės, kultūros, valstybės veikėjų kapai, laidojimo vietos;
+12 straipsnis. Veiklos paveldo objektų teritorijose reglamentavimas
 
-3) architektūriniai / inžineriniai – reikšmingais pripažinti gyvenamieji bei negyvenamieji pastatai, jų dalys ir priklausiniai, pastatų kompleksai bei ansambliai, dvarų parkai, kitos vientisos architektūrinės kompozicijos ryšiais susietos statinių ir kitų kūrinių grupės bei vietos, taip pat reikšmingais pripažinti inžineriniai techniniai statiniai: tiltai, tuneliai, užtvankos, malūnai, melioracijos įrenginiai, malūnų ar kitokia gamybinė ar technologinė įranga;
+1. Paveldo objektų apsaugos ir tvarkymo ypatumai nustatyti šiame įstatyme, Nekilnojamojo kultūros paveldo apsaugos įstatyme, Specialiųjų žemės naudojimo sąlygų įstatyme, nekilnojamųjų kultūros vertybių apsaugos reglamentuose, kituose šio įstatymo 5 straipsnyje nurodytuose veiklą saugomose teritorijose reglamentuojančiuose dokumentuose, gamtos paveldo objektų tvarkymo taisyklėse, tvirtinamose Valstybinės saugomų teritorijų tarnybos vadovo.
 
-4) dailės – reikšmingais pripažinti monumentaliosios dailės kūriniai, koplytėlės, koplytstulpiai, stogastulpiai, monumentalūs kryžiai, memorialiniai statiniai ir kiti dailės kūriniai, tiesiogiai susiję su jų užimama bei naudojimui reikalinga teritorija.
-
-5. Vertingiausi paveldo objektai skelbiami gamtos arba kultūros paminklais. Gamtos ir kultūros paminklais juos skelbia Vyriausybė savo įgaliotos institucijos teikimu.
-
-11 straipsnis. Veiklos paveldo objektų teritorijose reglamentavimas
-
-1. Paveldo objektų apsaugos ir tvarkymo ypatumus nustato šis Įstatymas, Nekilnojamųjų kultūros vertybių apsaugos įstatymas, paveldo objektų nuostatai, nekilnojamųjų kultūros vertybių apsaugos reglamentai, kiti šio Įstatymo 5 straipsnyje nurodyti veiklą saugomose teritorijose reglamentuojantys dokumentai.
-
-2. Gamtos paveldo objektų nuostatus, taip pat kultūros paveldo objektų (nekilnojamųjų kultūros vertybių) apsaugos reglamentus tvirtina Vyriausybė arba jos įgaliota institucija.
-Straipsnio pakeitimai:
-[Nr. XI-1993](../../pakeitimai/2012/XI-1993.md), 2012-04-26, Žin., 2012, Nr. 53-2642 (2012-05-08)
-
-Straipsnio pakeitimai:
-[Nr. XIII-2186](../../pakeitimai/2019/XIII-2186.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09969
+2. Nekilnojamojo kultūros paveldo objektai, jų teritorijos ir buferinės apsaugos zonos tvarkomi ir veikla juose plėtojama vadovaujantis Nekilnojamojo kultūros paveldo apsaugos įstatymo nuostatomis.
 
 KETVIRTASIS SKIRSNIS
-KOMPLEKSINĖS saugomos TERITORIJOS.
-veiklos jose reglamentavimas
+KOMPLEKSINĖS saugomos TERITORIJOS. veiklos jose reglamentavimas
 
-12 straipsnis. Valstybiniai parkai
+13 straipsnis. Valstybiniai parkai
 
 1. Valstybinių parkų steigimo tikslai:
 
@@ -529,119 +417,98 @@ veiklos jose reglamentavimas
 
 1) nacionaliniai parkai – saugomos teritorijos, įsteigtos nacionalinės svarbos gamtiniam ir kultūriniam kraštovaizdžiui, reprezentuojančiam šalies etnokultūrinių sričių gamtos bei kultūros savitumus, saugoti ir tvarkyti. Istorinių Lietuvos valstybingumo centrų kultūriniams kompleksams ir jų gamtinei aplinkai išsaugoti steigiami istoriniai nacionaliniai parkai;
 
-2) regioniniai parkai – saugomos teritorijos, įsteigtos gamtiniu, kultūriniu ir rekreaciniu požiūriais regioninės svarbos kraštovaizdžiui ir ekosistemoms saugoti, jų rekreaciniam bei ūkiniam naudojimui reglamentuoti. Istoriškai vertingiausiems regioniniams kultūriniams kompleksams bei jų gamtinei aplinkai išsaugoti steigiami istoriniai regioniniai parkai.
+2) regioniniai parkai – saugomos teritorijos, įsteigtos gamtiniu, kultūriniu ir rekreaciniu požiūriais regioninės svarbos kraštovaizdžiui ir ekosistemoms saugoti, jų rekreaciniam bei ūkiniam naudojimui reglamentuoti. Istoriškai vertingiausiems regioniniams kultūriniams kompleksams ir jų gamtinei aplinkai išsaugoti steigiami istoriniai regioniniai parkai.
 
-3. Valstybinių parkų planavimo schemose (ribų ir tvarkymo planuose) išskiriamos šios funkcinio prioriteto zonos: konservacinio (rezervatai ir draustiniai), ekologinės apsaugos, rekreacinio bei ūkinio (žemės, miškų ar vandenų ūkio) ir kito prioriteto zonos. Šiuose dokumentuose taip pat išskiriamos kraštovaizdžio tvarkymo zonos, kuriose kraštovaizdžio apsaugai, naudojimui ir tvarkymui taikomas saugomų teritorijų tipinis apsaugos reglamentas.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-2186](../../pakeitimai/2019/XIII-2186.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09969
+3. Valstybinių parkų planavimo schemose (ribų ir tvarkymo planuose) išskiriamos šių funkcinių prioritetų zonos: konservacinio (rezervatai ir draustiniai), ekologinės apsaugos, rekreacinio bei ūkinio (žemės, miškų ar vandenų ūkio) ir kitų prioritetų zonos.
 
-Straipsnio pakeitimai:
-[Nr. XII-413](../../pakeitimai/2013/XII-413.md), 2013-06-27, Žin., 2013, Nr. 76-3830 (2013-07-16)
+14 straipsnis. Veiklos valstybiniuose parkuose reglamentavimas
 
-13 straipsnis. Veiklos valstybiniuose parkuose reglamentavimas
+1. Valstybinių parkų apsaugos ir tvarkymo ypatumus nustato šis įstatymas, Vyriausybės patvirtinti nacionalinių ir regioninių parkų nuostatai, kiti šio įstatymo 5 straipsnyje nurodyti veiklos saugomose teritorijose reglamentavimo dokumentai.
 
-1. Valstybinių parkų apsaugos ir tvarkymo ypatumus nustato šis Įstatymas, Vyriausybės patvirtinti nacionalinių ir regioninių parkų nuostatai, kiti šio Įstatymo 5 straipsnyje nurodyti veiklos saugomose teritorijose reglamentavimo dokumentai.
+2. Valstybiniuose parkuose draudžiama arba ribojama veikla, galinti pakenkti jų kraštovaizdžiui, gamtos ir nekilnojamosioms kultūros vertybėms, taip pat gamtiniams rekreaciniams ištekliams, juose negali būti statomi vizualinę taršą sukeliantys statiniai, sodinami želdiniai, užstojantys istorinę, kultūrinę ir estetinę vertę turinčias panoramas. Veikla valstybinių parkų rezervatuose, draustiniuose, paveldo objektų teritorijose reglamentuojama šio įstatymo 7, 9 ir 12 straipsniuose nustatyta tvarka.
 
-2. Valstybiniuose parkuose draudžiama arba ribojama veikla, galinti pakenkti jų kraštovaizdžiui, gamtos ir nekilnojamosioms kultūros vertybėms, taip pat gamtiniams rekreaciniams ištekliams, juose negali būti statomi vizualinę taršą sukeliantys statiniai, sodinami želdiniai, užstojantys istorinę, kultūrinę ir estetinę vertę turinčias panoramas. Veikla valstybinių parkų rezervatuose, draustiniuose, paveldo objektų teritorijose reglamentuojama šio Įstatymo 7, 9 ir 11 straipsniuose nustatyta tvarka.
+3. Statybos valstybiniuose parkuose reglamentavimas:
 
-3. Statybų valstybiniuose parkuose reglamentavimas:
+1) Leidžiama statyba, kuri neprieštarauja teritorijų planavimo dokumentų sprendiniams, įstatymams, saugomų teritorijų nuostatams.
 
-1) draudžiama statyti ir (ar) įrengti naujus statinius ir (ar) įrenginius, nurodytus Specialiųjų žemės naudojimo sąlygų įstatyme;
+2) Leidžiama sodybos pastatų ir inžinerinių statinių statyba sodybose. Sodyboje gali būti tik vienas gyvenamosios paskirties vieno ar dviejų butų pastatas (namas). Sodybos pastatai ir jos inžineriniai statiniai išdėstomi viename iki 2 hektarų ploto žemės sklype arba didesnio žemės sklypo dalyje, nesuformuotoje kaip atskiras žemės sklypas ir apimančioje iki 2 hektarų plotą, išskyrus atstatomas istorines dvaro sodybas, kurių statiniai (registruoti Kultūros vertybių registre kaip nekilnojamosios kultūros vertybės) buvo išdėstyti didesniame kaip 2 hektarų plote. Jeigu atliekant žemės sklypų kadastrinius matavimus vienos sodybos pastatų ir inžinerinių statinių užimama žemė priskiriama keliems gretimiems žemės sklypams dėl to, kad sodybą dalija viešasis kelias ar upė, laikoma, kad sodyba yra išsidėsčiusi keliuose žemės sklypuose (žemės valdoje), ir šiame straipsnyje nustatyta pastatų ir inžinerinių statinių statybos sodybose teisė juose taikoma tol, kol šie žemės sklypai ir juose esantys statiniai priklauso tam pačiam žemės savininkui (bendraturčiams).
 
-2) leidžiama rekonstruoti esamus sodybos pastatus ir inžinerinius statinius sodybose. Sodyboje gali būti tik vienas gyvenamosios paskirties pastatas (namas), kuris gali būti vieno ar dviejų butų. Sodybos ar atstatomos buvusios sodybos pastatai ir jos inžineriniai statiniai išdėstomi viename iki 2 hektarų ploto žemės sklype arba didesnio sklypo dalyje, nesuformuotoje atskiru sklypu ir apimančioje iki 2 hektarų plotą, išskyrus atstatomas istorines dvaro sodybas, kurių statiniai (registruoti Kultūros vertybių registre kaip nekilnojamosios kultūros vertybės) buvo išdėstyti didesniame kaip 2 hektarų plote. Jeigu atliekant kadastrinius matavimus vienos sodybos pastatų ir inžinerinių statinių užimama žemė priskiriama keliems gretimiems žemės sklypams dėl to, kad sodybą padalija viešasis kelias ar upė, laikoma, kad sodyba yra išsidėsčiusi keliuose žemės sklypuose (žemės valdoje), ir šiame straipsnyje nustatyta pastatų ir inžinerinių statinių statybos sodybose teisė juose taikoma tol, kol šie žemės sklypai ir juose esantys statiniai priklauso tam pačiam žemės savininkui (bendraturčiams);
+3) Sodybų pastatai statomi laikantis valstybinio parko nuostatuose nustatytų etnografinio regiono architektūros ir sodybų planavimo tradicijomis pagrįstų reikalavimų, išskyrus atvejus, kai atkuriami kultūros paveldo objektai pagal Nekilnojamojo kultūros paveldo apsaugos įstatymą ar atstatomi identiški buvusių sodybų pastatai.
 
-3) leidžiama atkurti kultūros paveldo objektus pagal Nekilnojamojo kultūros paveldo apsaugos įstatymą;
+4) Statesniuose kaip 15 laipsnių natūraliuose šlaituose, taip pat arčiau kaip 50 metrų nuo šių šlaitų viršutinės ir apatinės briaunos leidžiama didinti esamų pastatų tūrius, kai pastatai rekonstruojami laikantis etnografinio regiono architektūros ir sodybų planavimo tradicijomis pagrįstų reikalavimų, įtvirtintų valstybinių parkų nuostatuose, ir statyti valstybinio parko planavimo schemoje (ribų ir tvarkymo planuose) nustatytose teritorijose numatytus pastatus.
 
-4) leidžiama atstatyti identiškus buvusių sodybų pastatus ir jų inžinerinius statinius pirminėse jų stovėjimo vietose pagal išlikusius archyvinius dokumentus: vietovės planus, pastatų ir inžinerinių statinių projektus (brėžinius), matavimų bylas, kitus dokumentus, pagal kuriuos atkuriamas buvęs pastatų vaizdas (jų fasadai, medžiagos, konstrukcijos). Atstatant identiškus buvusios sodybos pastatus ir jų inžinerinius statinius, jų statybos vietai netaikomi Specialiųjų žemės naudojimo sąlygų įstatyme nustatyti statybos atstumo nuo vandens telkinio kranto, statybos natūraliuose šlaituose apribojimai, šios dalies 2 punkte nustatytas reikalavimas sodybos pastatus ir jos inžinerinius statinius išdėstyti ne didesniame kaip 2 hektarų plote;
+5) Leidžiama atkurti kultūros paveldo objektus pagal Nekilnojamojo kultūros paveldo apsaugos įstatymą.
 
-5) leidžiama naujus sodybos pastatus ir inžinerinius statinius statyti buvusios sodybos vietoje, atsižvelgiant į etnografinių regionų architektūros reikalavimus. Jei neįmanoma sodybos atstatyti toje vietoje, kur ji buvo, dėl to, kad vieta yra užlieta vandeniu dėl natūralaus upės ar ežero kranto linijos pasikeitimo, dėl vandens telkinio patvenkimo arba dėl reljefo formų pasikeitimo, užaugusio miško, nutiestų kelių ar kitų objektyvių priežasčių, pastatų statybai tokiu atveju gali būti parinkta kita, negu buvusi, pastatų vieta, tačiau pastatai turi būti išdėstomi ne didesniame kaip 2 hektarų plote taikant Specialiųjų žemės naudojimo sąlygų įstatyme nustatytus pastatų statybos atstumo nuo vandens telkinio kranto ir statybos šlaituose apribojimus, kitus aplinkosauginius reikalavimus. Kai tokiais atvejais parenkant atstatomos sodybos pastatams naują jų statybos vietą žemės sklype dėl jo formos ar dėl kitų greta esančių objektų neįmanoma išlaikyti Specialiųjų žemės naudojimo sąlygų įstatyme nustatyto pastatų statybos atstumo nuo vandens telkinio kranto arba atstumo nuo šlaito briaunos, statybos vieta atstatomos sodybos pastatams privalo būti parenkama kitoje vietoje taip, kad atstumas nuo vandens ir nuo nurodytų šlaitų būtų kuo didesnis. Asmeninio naudojimo pirties statybai prie vandens telkinio taikomi Specialiųjų žemės naudojimo sąlygų įstatyme nustatyti apribojimai paviršinių vandens telkinių apsaugos zonose;
+6) Leidžiama atstatyti sodybos pastatus buvusioje sodyboje:
 
-6) leidžiama remontuoti, rekonstruoti esamus statinius laikantis valstybinio parko planavimo schemoje (ribų ir tvarkymo planuose) ir (ar) savivaldybės ar vietovės lygmens kompleksinio teritorijų planavimo dokumentuose nustatytų sprendinių, jeigu nurodyti planai numato specifines sąlygas ir galimybes jų rekonstrukcijai;
+a) atstatant identiškus buvusios sodybos pastatus pagal išlikusius archyvinius dokumentus: vietovės planus, pastatų ir inžinerinių statinių projektus (brėžinius), matavimų bylas, kitus dokumentus, pagal kuriuos atkuriamas buvęs pastatų vaizdas (jų fasadai, medžiagos, konstrukcijos). Atstatant identiškus sodybos pastatus, jų statybos vietai netaikomi Specialiųjų žemės naudojimo sąlygų įstatyme nustatyti statybos atstumo nuo vandens telkinio kranto, statybos natūraliuose šlaituose apribojimai, šios dalies 2 punkte nustatytas reikalavimas sodybos pastatus ir jos inžinerinius statinius išdėstyti ne didesniame kaip 2 hektarų plote;
 
-7) statesniuose kaip 15 laipsnių natūraliuose šlaituose, taip pat arčiau kaip 50 metrų nuo šių šlaitų viršutinės ir apatinės briaunos esamų pastatų tūriai gali būti didinami, kai pastatai rekonstruojami taikant etnografiniam regionui būdingus tūrius, formas arba kai valstybinio parko planavimo schemoje (ribų ir tvarkymo planuose) numatyta galimybė padidinti pastatų tūrius;
+b) pastatams statyti parenkant kitą žemės sklypo vietą, jeigu neįmanoma sodybos atstatyti buvusioje jos vietoje, nes vieta užlieta vandeniu dėl natūralaus upės ar ežero kranto linijos ar reljefo formų pasikeitimo, dėl vandens telkinio patvenkimo arba užaugusio miško, nutiestų kelių, tačiau pastatai turi būti išdėstomi ne didesniame kaip 2 hektarų plote taikant Specialiųjų žemės naudojimo sąlygų įstatyme nustatytus apribojimus. Kai parenkant atstatomos sodybos pastatams statyti naują vietą žemės sklype dėl jo formos ar greta esančių objektų neįmanoma išlaikyti Specialiųjų žemės naudojimo sąlygų įstatyme nustatyto pastatų statybos atstumo nuo vandens telkinio kranto arba nuo šlaito briaunos, atstatomos sodybos pastatų statybos vietą būtina parinkti kitoje vietoje, kad atstumas nuo vandens ir minėtų šlaitų būtų kuo didesnis. Statant asmeninio naudojimo pirtį prie vandens telkinio, būtina laikytis Specialiųjų žemės naudojimo sąlygų įstatyme nustatytų apribojimų, taikomų paviršinių vandens telkinių apsaugos zonose;
 
-8) sodybų pastatai statomi laikantis valstybinio parko nuostatuose nustatytų etnografinio regiono architektūros ir sodybų planavimo tradicijomis pagrįstų reikalavimų, išskyrus atvejus, kai atkuriami kultūros paveldo objektai pagal Nekilnojamojo kultūros paveldo apsaugos įstatymą ar atstatomi identiški buvusių sodybų pastatai;
+c) atstatant ne identiškus buvusios sodybos pastatus buvusioje sodyboje, laikantis Specialiųjų žemės naudojimo sąlygų įstatymo ir etnografinio regiono architektūros ir sodybų planavimo tradicijomis pagrįstų reikalavimų;
 
-9) buvusios sodybos atstatymo teisė šioje dalyje nustatyta tvarka įgyvendinama taip, kad vietoj vienos buvusios sodybos gali būti atstatoma tik viena sodyba. Sprendimų dėl buvusių sodybų atstatymo priėmimo tvarką nustato Vyriausybė;
+d) buvusios sodybos atstatymo teisę šiame punkte nustatyta tvarka įgyvendinant taip, kad vietoj vienos buvusios sodybos gali būti atstatoma tik viena sodyba. Administracinių sprendimų dėl buvusių sodybų atstatymo priėmimo tvarką nustato Vyriausybė.
 
-10) ne sodyboje žemės ūkio paskirties žemėje leidžiama statyti inžinerinius statinius – stogines, skirtas laisvai laikomų žolėdžių ūkinių gyvūnų, įregistruotų Ūkinių gyvūnų registre, prieglobsčiui nuo kritulių ir vėjo, kai pievų ir ganyklų plotai nuosavybės ar kitais teisėtais pagrindais valdomoje žemėje yra ne mažesni kaip 20 hektarų (ne daugiau kaip 1 stoginę nurodytame plote). Stoginės įrengiamos be patalpų su ne daugiau kaip 3 išorinėmis sienomis ar be jų, leistinas aukštis – iki 6 metrų, užstatytas plotas – iki 150 kvadratinių metrų. Šios stoginės negali būti statomos natūraliose pievose, saugomų augalų ir vabzdžių rūšių radavietėse, arčiau kaip 100 metrų nuo paviršinio vandens telkinio kranto, taip pat nurodytose vietose negali būti sandėliuojami pašarai ir organizuojamas žolėdžių ūkinių gyvūnų papildomas šėrimas. Jei žolėdžiai ūkiniai gyvūnai nebelaikomi pievų ir ganyklų plote, kuriame yra stoginė gyvūnams laikyti, ji turi būti pašalinta ne vėliau kaip per 6 mėnesius po to, kai žolėdžiai ūkiniai gyvūnai buvo išgabenti. Stoginės pastatymo vietos parinkimo, jos formos, medžiagų, iš kurių ji statoma, reikalavimai ir derinimo tvarka nustatoma valstybinio parko nuostatuose.
+7) Ne sodyboje – pievose ir ganyklose – leidžiama statyti inžinerinius statinius – stogines laisvai laikomų žolėdžių ūkinių gyvūnų, įregistruotų Ūkinių gyvūnų registre, prieglobsčiui nuo kritulių ir vėjo. Šios stoginės negali būti statomos natūraliose pievose, saugomų augalų ir vabzdžių rūšių radavietėse, taip pat nurodytose vietose negali būti sandėliuojami pašarai ir organizuojamas žolėdžių ūkinių gyvūnų papildomas šėrimas. Jeigu žolėdžiai ūkiniai gyvūnai nebelaikomi pievų ir ganyklų plote, kuriame yra stoginė gyvūnams laikyti, ji turi būti pašalinta ne vėliau kaip per 6 mėnesius po to, kai žolėdžiai ūkiniai gyvūnai buvo išgabenti. Stoginės įrengiamos be patalpų su ne daugiau kaip 3 išorinėmis sienomis ar be jų. Kiti stoginių statybos reikalavimai (stoginės matmenys, forma, medžiagos, iš kurių ji statoma, mažiausias pievų ar ganyklų plotas, kuriame statoma stoginė) nustatomi valstybinio parko nuostatuose.
 
-4. Atsižvelgiant į etnografinio regiono architektūros tradicijas, valstybinio parko miestelių ir kaimų architektūros, kraštovaizdžio ypatumus, paveldo objektų, kraštovaizdžio, gamtos ir nekilnojamųjų kultūros vertybių apsaugos poreikius, valstybinio parko nuostatuose apibrėžiami valstybinio parko steigimo tikslai, jo išskirtinė vertė, detalizuojami šio straipsnio 2 dalyje nurodyti apsaugos reikalavimai, nustatomi etnografinio regiono architektūros ir sodybų planavimo tradicijomis pagrįsti reikalavimai.
+4. Atsižvelgiant į valstybinio parko miestelių ir kaimų architektūros, kraštovaizdžio ypatumus, paveldo objektų, kraštovaizdžio, gamtos ir nekilnojamųjų kultūros vertybių apsaugos poreikius, valstybinio parko nuostatuose apibrėžiami valstybinio parko steigimo tikslai, jo išskirtinė vertė, nustatomi apsaugos ir tvarkymo reikalavimai ir etnografinio regiono architektūros ir sodybų planavimo tradicijomis pagrįsti reikalavimai.
 
-5. Valstybiniuose parkuose skatinama veikla, išsauganti ir išryškinanti kraštovaizdį, gamtos ir nekilnojamąsias kultūros vertybes bei atkurianti tradicinius gamtinės ar kultūrinės aplinkos elementus, taip pat tradiciniai amatai ir verslai, pažintinis turizmas, pagal valstybinių parkų planavimo schemų (ribų ir tvarkymo planų) sprendinius teritorijos pritaikomos rekreacijai ir lankymui atsižvelgiant į kraštovaizdžio, gamtos ir nekilnojamųjų kultūros vertybių išsaugojimo reikalavimus, taip pat skatinamas invazinių rūšių paplitimo mažinimas, saugomų rūšių apsaugos priemonių įgyvendinimas.
-Straipsnio pakeitimai:
-[Nr. XI-1993](../../pakeitimai/2012/XI-1993.md), 2012-04-26, Žin., 2012, Nr. 53-2642 (2012-05-08)
-[Nr. XII-135](../../pakeitimai/2012/XII-135.md), 2012-12-20, Žin., 2013, Nr. 3-84 (2013-01-08)
-[Nr. XII-413](../../pakeitimai/2013/XII-413.md), 2013-06-27, Žin., 2013, Nr. 76-3830 (2013-07-16)
+5. Valstybiniuose parkuose skatinama veikla, kuria siekiama išsaugoti ir išryškinti kraštovaizdį, gamtos ir nekilnojamąsias kultūros vertybes, atkurti tradicinius gamtinės ar kultūrinės aplinkos elementus, taip pat tradiciniai amatai ir verslai, pažintinis turizmas, pagal valstybinių parkų planavimo schemų (ribų ir tvarkymo planų) sprendinius teritorijos pritaikomos rekreacijai ir lankyti atsižvelgiant į kraštovaizdžio, gamtos ir nekilnojamųjų kultūros vertybių išsaugojimo reikalavimus, taip pat skatinama mažinti invazinių rūšių paplitimą, įgyvendinti saugomų rūšių apsaugos priemones.
 
-Straipsnio pakeitimai:
-[Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
-[Nr. XIII-2186](../../pakeitimai/2019/XIII-2186.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09969
+15 straipsnis. Biosferos stebėsenos teritorijos
 
-14 straipsnis. Biosferos stebėsenos (monitoringo) teritorijos
+1. Biosferos stebėsenos teritorijų steigimo tikslai:
 
-1. Biosferos stebėsenos (monitoringo) teritorijų steigimo tikslai:
+1) sukurti reprezentatyvią kompleksinės ekologinės stebėsenos (monitoringo) sistemą – stebėti, kontroliuoti, prognozuoti gamtinių sistemų ir jų elementų pokyčius;
 
-1) sukurti reprezentatyvią kompleksinės ekologinės stebėsenos (monitoringo) sistemą – stebėti, kontroliuoti, prognozuoti gamtinių sistemų pokyčius;
+2) atlikti biosferos naudojimo eksperimentus ir tyrimus;
 
-2) atlikti biosferos naudojimo eksperimentus bei tyrimus;
+3) plėtoti ekologinį švietimą;
 
-3) plėtoti ekologinį švietimą bei propagandą;
+4) užtikrinti gamtinių kompleksų apsaugą.
 
-4) garantuoti gamtinių kompleksų apsaugą.
+2. Biosferos stebėsenos teritorijos yra:
 
-2. Biosferos stebėsenos (monitoringo) teritorijos yra:
+1) biosferos rezervatai (steigiami tarptautinei biosferos pokyčių stebėsenos programai įgyvendinti ir gamtosaugos eksperimentams reprezentaciniuose natūraliuose gamtinių zonų kompleksuose ir juos supančiose teritorijose atlikti);
 
-1) biosferos rezervatai – steigiami įgyvendinti tarptautinę biosferos pokyčių stebėsenos (monitoringo) programą ir atlikti gamtosaugos eksperimentus reprezentaciniuose natūraliuose gamtinių zonų kompleksuose bei juos supančiose teritorijose;
+2) biosferos poligonai (steigiami nacionalinei ir regioninei aplinkos stebėsenai ypatingą geoekologinę svarbą turinčiose teritorijose vykdyti).
 
-2) biosferos poligonai – steigiami vykdyti nacionalinę ir regioninę aplinkos stebėseną (monitoringą) ypatingą geoekologinę svarbą turinčiose teritorijose.
+3. Biosferos rezervatų planavimo schemose (ribų ir tvarkymo planuose) ir biosferos poligonų ribų planuose išskiriamos šių funkcinių prioritetų zonos: konservacinio (gamtiniai rezervatai ir draustiniai), ekologinės apsaugos, eksperimentų, ekosistemų atkūrimo, ūkinio (žemės, miškų ar vandenų ūkio) ir kitų prioritetų zonos.
 
-3. Biosferos rezervatų planavimo schemose (ribų ir tvarkymo planuose) išskiriamos šios funkcinio prioriteto zonos: konservacinio (gamtiniai rezervatai ir draustiniai) ir ekologinės apsaugos prioritetų, taip pat eksperimentų, ekosistemų atkūrimo ir šiai teritorijai būdingos ūkinės veiklos zonos. Biosferos poligonuose taip pat gali būti išskirtos įvairaus funkcinio prioriteto zonos.
+16 straipsnis. Veiklos biosferos stebėsenos teritorijose reglamentavimas
 
-Straipsnio pakeitimai:
-[Nr. XII-413](../../pakeitimai/2013/XII-413.md), 2013-06-27, Žin., 2013, Nr. 76-3830 (2013-07-16)
+1. Biosferos rezervatų nuostatus tvirtina Vyriausybė, biosferos poligonų nuostatus – aplinkos ministras.
 
-15 straipsnis. Veiklos biosferos stebėsenos (monitoringo) teritorijose reglamentavimas
-
-1. Biosferos rezervatų nuostatus tvirtina Vyriausybė, biosferos poligonų – Vyriausybės įgaliota institucija.
-
-2. Aplinkos stebėsenos (monitoringo) darbai biosferos stebėsenos (monitoringo) teritorijose atliekami pagal specialias Vyriausybės įgaliotos institucijos patvirtintas aplinkos tyrimo programas.
+2. Aplinkos stebėsenos darbai biosferos stebėsenos teritorijose atliekami pagal specialias Valstybinės saugomų teritorijų tarnybos vadovo patvirtintas aplinkos stebėsenos programas.
 
 PENKTASIS SKIRSNIS
-atkUriAmoSIOS bei EKOLOGINĖS APSAUGOS PRIORITETO TERITORIJOS. veiklos jose reglamentavimas
+atkUriAmoSIOS ir EKOLOGINĖS APSAUGOS PRIORITETO TERITORIJOS. veiklos jose reglamentavimas
 
-16 straipsnis. Atkuriamieji ir genetiniai sklypai
+17 straipsnis. Atkuriamieji ir genetiniai sklypai
 
 1. Atkuriamųjų sklypų steigimo tikslai:
 
-1) atkurti veiklos nuskurdintas gamtos išteklių rūšis arba jų kompleksus;
+1) atkurti veiklos nuskurdintas gamtos išteklių rūšis ir (arba) jų kompleksus;
 
 2) pagausinti bendrą gamtos išteklių fondą;
 
-3) garantuoti atsinaujinančių gamtos išteklių išsaugojimą ir racionalų naudojimą.
+3) užtikrinti atsinaujinančių gamtos išteklių išsaugojimą ir racionalų naudojimą.
 
-2. Atkuriamieji sklypai steigiami valstybinėje žemėje uogynų, grybynų, vaistažolynų, gyvūnijos, durpynų, požeminio vandens ir kitiems atsinaujinantiems ištekliams atkurti ir pagausinti. Jie steigiami gamtos ištekliams atkurti reikalingam laikotarpiui.
+2. Atkuriamieji sklypai steigiami siekiant atkurti valstybinėje žemėje augalijos, gyvūnijos, durpynų, požeminio vandens ir kitus atsinaujinančius gamtos išteklius ir juos pagausinti.
 
-3. Genetinių sklypų steigimo tikslas yra išsaugoti veiklai reikalingos genetinės medžiagos išteklius. Šie sklypai steigiami valstybinėje žemėje genetiniams medynams ir kitų rūšių natūraliems genetiniams ištekliams išlaikyti.
-Straipsnio dalies pakeitimai:
-[Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
+3. Genetinių sklypų steigimo tikslas yra išsaugoti genetinės medžiagos išteklius. Šie sklypai steigiami valstybinėje žemėje genetiniams medynams ir kitų rūšių natūraliems genetiniams ištekliams išlaikyti.
 
-4. Siekiant išsaugoti genetinius medynus, esančius valstybiniuose ar savivaldybių draustiniuose, valstybinių parkų ar biosferos stebėsenos (monitoringo) teritorijų draustiniuose, atskiros saugomos teritorijos (genetiniai sklypai) nesteigiamos (nesteigiami). Vyriausybės įgaliota institucija patvirtina tokių genetinių medynų, esančių valstybiniuose ar savivaldybių draustiniuose, valstybinių parkų ar biosferos stebėsenos (monitoringo) teritorijų draustiniuose, sąrašą, kurio pagrindu informacija apie juos kaupiama Saugomų teritorijų valstybės kadastre, o apsaugos priemonės numatomos atitinkamų saugomų teritorijų planavimo dokumentuose ir (ar) nuostatuose.
-Papildyta straipsnio dalimi:
-[Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
+4. Siekiant išsaugoti genetinius medynus, esančius valstybiniuose rezervatuose, valstybiniuose ar savivaldybių draustiniuose, valstybinių parkų ar biosferos stebėsenos teritorijų draustiniuose, atskiros saugomos teritorijos (genetiniai sklypai) nesteigiamos (-i). Valstybinė miškų tarnyba patvirtina tokių genetinių medynų, esančių valstybiniuose rezervatuose, valstybiniuose ar savivaldybių draustiniuose, valstybinių parkų ar biosferos stebėsenos teritorijų draustiniuose, sąrašą, kurio pagrindu informacija apie juos kaupiama Saugomų teritorijų valstybės kadastre, apsaugos priemonės numatomos atitinkamų saugomų teritorijų planavimo dokumentuose ir (ar) nuostatuose.
 
-17 straipsnis. Veiklos atkuriamuosiuose ir genetiniuose sklypuose reglamentavimas
+18 straipsnis. Veiklos atkuriamuosiuose ir genetiniuose sklypuose reglamentavimas
 
-1. Atkuriamuosiuose ir genetiniuose sklypuose ribojama veikla, mažinanti gamtos išteklius, taip pat naudingųjų iškasenų eksploatavimas, žemės, miškų, vandenų, kito nekilnojamojo turto naudojimas bei nustatytų naudojimo būdų keitimas. Veiklos ribojimo pobūdį ir mastą nustato šių teritorijų nuostatai.
+1. Atkuriamuosiuose ir genetiniuose sklypuose ribojama veikla, kurią vykdant mažinami gamtos ištekliai, taip pat naudingųjų iškasenų eksploatavimas, žemės, miškų, vandenų, kito nekilnojamojo turto naudojimas ir nustatytų naudojimo būdų keitimas. Veiklos ribojimo pobūdis ir mastas nustatytas šių teritorijų nuostatuose.
 
-2. Atkuriamųjų ir genetinių sklypų nuostatus tvirtina Vyriausybės įgaliota institucija.
+2. Atkuriamųjų ir genetinių sklypų nuostatus tvirtina aplinkos ministras.
 
-3. Atkuriamuosiuose ir genetiniuose sklypuose, taip pat 5 km atstumu aplink šiuos sklypus draudžiama auginti ir dauginti genetiškai modifikuotus organizmus, augalus ir jų sėklas.
+3. Atkuriamuosiuose ir genetiniuose sklypuose, taip pat 5 kilometrų atstumu aplink šiuos sklypus draudžiama auginti ir dauginti genetiškai modifikuotus augalus ir jų sėklas.
 
-Straipsnio pakeitimai:
-[Nr. XI-1993](../../pakeitimai/2012/XI-1993.md), 2012-04-26, Žin., 2012, Nr. 53-2642 (2012-05-08)
-
-18 straipsnis. Ekologinės apsaugos zonos
+19 straipsnis. Ekologinės apsaugos zonos
 
 1. Ekologinės apsaugos zonų nustatymo tikslai:
 
@@ -650,708 +517,486 @@ Straipsnio pakeitimai:
 2) išsaugoti saugomų bei geoekologiškai svarbių gamtinio ir kultūrinio kraštovaizdžio kompleksų ar objektų (vertybių) aplinką, izoliuoti juos nuo neigiamo veiklos poveikio;
 
 3) sumažinti neigiamą ūkinės veiklos objektų poveikį žmogui ir aplinkai.
-Straipsnio punkto pakeitimai:
-[Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
 
 2. Pagal apsaugos pobūdį ekologinės apsaugos zonos yra:
 
-1) bendrosios ekologinės apsaugos – pajūrio, požeminio vandens vandenviečių, paviršinių vandens telkinių apsaugos zonos, intensyvaus karsto žemės;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-2186](../../pakeitimai/2019/XIII-2186.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09969
+1) bendrosios ekologinės apsaugos – pajūrio, paviršinių vandens telkinių apsaugos zonos, intensyvaus karsto žemės;
 
-2) buferinės apsaugos – valstybinių rezervatų, valstybinių parkų ir valstybinių draustinių, paveldo objektų buferinės apsaugos zonos;
+2) buferinės apsaugos – valstybinių rezervatų, valstybinių parkų ir valstybinių draustinių, biosferos rezervatų, paveldo objektų buferinės apsaugos zonos;
 
 3) fizinės apsaugos – paveldo objektų fizinės apsaugos zonos;
 
 4) vizualinės (regimosios) apsaugos – paveldo objektų vizualinės (regimosios) apsaugos zonos; tai plotai, kuriuose aplinkos keitimas gali pakenkti šių objektų aplinkai ar trukdyti juos apžvelgti.
 
-Straipsnio dalies pakeitimai:
-[Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
+3. Ekologinės apsaugos zonos pagal išsidėstymo pobūdį gali būti nustatomos kaip sklypai, juostos arba žiedai. Bendrosios ekologinės ir buferinės apsaugos zonos gali būti skirstomos į skirtingo apsaugos ir naudojimo režimo pozonius.
 
-3. Ekologinės apsaugos zonos pagal išsidėstymo pobūdį gali būti nustatomos kaip sklypai, juostos arba žiedai. Bendrosios ekologinės ir buferinės apsaugos zonos gali būti skirstomos į skirtingo apsaugos ir naudojimo režimo pozonius arba jose gali būti išskiriami tokie pazoniai.
+4. Ekologinės apsaugos zonos nustatomos atitinkamo lygmens ir rūšies teritorijų planavimo dokumentuose arba kituose dokumentuose šio įstatymo, Žemės įstatymo, Lietuvos Respublikos geriamojo vandens įstatymo, Nekilnojamojo kultūros paveldo apsaugos įstatymo, Statybos įstatymo, Lietuvos Respublikos pajūrio juostos įstatymo, Specialiųjų žemės naudojimo sąlygų įstatymo nustatyta tvarka.
 
-4. Neteko galios nuo 2017-05-01
-Straipsnio dalies naikinimas:
-[Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
+20 straipsnis. Buferinės apsaugos zonos ir veiklos jose reglamentavimas
 
-5. Ekologinės apsaugos zonos nustatomos atitinkamo lygmens ir rūšies teritorijų planavimo dokumentuose arba kituose dokumentuose šio Įstatymo, Žemės įstatymo, Geriamojo vandens įstatymo, Nekilnojamojo kultūros paveldo apsaugos įstatymo, Statybos įstatymo, Pajūrio juostos įstatymo nustatyta tvarka.
-Straipsnio dalies pakeitimai:
-[Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
+1. Siekiant sumažinti neigiamą veiklos poveikį ir išsaugoti saugomų teritorijų vizualinę aplinką, valstybiniams rezervatams ir gamtos paveldo objektams nustatomos, valstybiniams parkams, biosferos rezervatams, valstybiniams draustiniams gali būti nustatomos buferinės apsaugos zonos. Valstybiniuose rezervatuose, valstybiniuose parkuose esantiems rezervatams, draustiniams, gamtos paveldo objektams, taip pat draustiniuose esantiems gamtos paveldo objektams buferinės apsaugos zonos nenustatomos.
 
-Straipsnio pakeitimai:
-[Nr. XII-413](../../pakeitimai/2013/XII-413.md), 2013-06-27, Žin., 2013, Nr. 76-3830 (2013-07-16)
+2. Valstybinių rezervatų buferinės apsaugos zonos nustatomos tvirtinant valstybinių rezervatų planavimo schemas (ribų ir tvarkymo planus), gamtos paveldo objektų buferinės apsaugos zonos nustatomos tvirtinant gamtos paveldo objektų schemas. Valstybinių parkų, biosferos rezervatų ir valstybinių draustinių buferinės apsaugos zonos gali būti nustatomos tvirtinant biosferos rezervatų ir valstybinių parkų planavimo schemas (ribų ir tvarkymo planus), valstybinių draustinių ribų planus.
 
-19 straipsnis. Buferinės apsaugos zonos ir veiklos jose reglamentavimas
+3. Paveldo objektų buferinės apsaugos zonose gali būti nustatomos skirtingo apsaugos ir naudojimo režimo fizinės ir vizualinės (regimosios) apsaugos pozoniai.
 
-1. Kad būtų sumažintas neigiamas veiklos poveikis valstybiniams rezervatams, valstybiniams parkams, biosferos rezervatams, paveldo objektams, išsaugota šių teritorijų regimoji aplinka, jiems nustatomos, o valstybiniams draustiniams gali būti nustatomos buferinės apsaugos zonos. Valstybiniuose rezervatuose, valstybiniuose parkuose esančiuose rezervatuose, taip pat draustiniuose esantiems paveldo objektams buferinės apsaugos zonos nenustatomos.
+4. Valstybinių parkų, valstybinių rezervatų ir draustinių buferinės apsaugos zonose negali būti statomi nauji, rekonstruojami esami, vizualinę taršą keliantys, vertybių eksponavimo sąlygas bloginantys statiniai. Valstybinių parkų buferinės apsaugos zonų hidrologinio poveikio dalyse gali būti nustatyti bendrieji ekologinės apsaugos pozoniai.
 
-2. Buferinės apsaugos zonos nustatomos tvirtinant valstybinių rezervatų, biosferos rezervatų ir valstybinių parkų planavimo schemas (ribų ir tvarkymo planus), valstybinių draustinių ribų planus, gamtos paveldo objektų schemas.
+5. Nekilnojamųjų kultūros paveldo vertybių buferinės apsaugos zonos ir jų tvarkymo režimas nustatomi pagal Nekilnojamojo kultūros paveldo apsaugos įstatymo ir Specialiųjų žemės naudojimo sąlygų įstatymo reikalavimus.
 
-3. Neteko galios nuo 2020-01-01
-Straipsnio dalies naikinimas:
-[Nr. XIII-2186](../../pakeitimai/2019/XIII-2186.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09969
+21 straipsnis. Paviršinių vandens telkinių apsaugos zonos ir pakrantės apsaugos juostos, veiklos jose reglamentavimas
 
-4. Paveldo objektų buferinės apsaugos zonose nustatomos skirtingo apsaugos ir naudojimo režimo fizinės ir vizualinės (regimosios) apsaugos pozoniai.
+1. Siekiant užtikrinti, kad į vandens telkinius nepatektų pavojingų medžiagų, vandens telkinių krantai būtų apsaugoti nuo erozijos, taip pat kad būtų užtikrintas vandens telkinių pakrančių ekosistemų stabilumas, išsaugota migracinių koridorių funkcija, saugomas vandens telkinių pakrančių gamtinis kraštovaizdis ir jo estetinės vertybės, sudarytos palankios sąlygos rekreacijai, užtikrinta visuomenės teisė naudotis vandens telkiniais ir eiti jų pakrantėmis, išskiriamos paviršinių vandens telkinių apsaugos zonos. Paviršinių vandens telkinių apsaugos zonos dalyje prie vandens telkinio nustatoma pakrantės apsaugos juosta. Pakrantės apsaugos juosta gali sutapti su paviršinių vandens telkinių apsaugos zona. Paviršinių vandens telkinių apsaugos zonos ir pakrantės apsaugos juostos nustatomos Lietuvos Respublikos upių, ežerų ir tvenkinių kadastre registruotiems paviršiniams vandens telkiniams, taip pat Kuršių marių rytinei pakrantei nuo Klaipėdos valstybinio jūrų uosto šiaurinio molo iki Skirvytės upės žiočių. Paviršinių vandens telkinių apsaugos zonos ir pakrančių apsaugos juostos nenustatomos prie rezervatuose esančių paviršinių vandens telkinių, taip pat jūrų uosto teritorijoje ir rezervinėse teritorijose, kurių ribas nustato Vyriausybė.
 
-5. Neteko galios nuo 2020-01-01
-Straipsnio dalies naikinimas:
-[Nr. XIII-2186](../../pakeitimai/2019/XIII-2186.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09969
+2. Paviršinių vandens telkinių apsaugos zonų ir pakrančių apsaugos juostų nustatymo tvarką ir jų dydžius nustato aplinkos ministras, atsižvelgdamas į šiuos kriterijus: vandens telkinio kategoriją (ežeras, upė, kanalas, dirbtinis nepratekamas paviršinis vandens telkinys, tarpiniai vandenys), paviršinio vandens telkinio dydį (ilgis ir (ar) plotas), paviršinio vandens telkinio kilmę (natūralus ar dirbtinis), paviršinio vandens telkinio padėtį gyvenamųjų vietovių ir saugomų teritorijų atžvilgiu.
 
-6. Neteko galios nuo 2020-01-01
-Straipsnio dalies naikinimas:
-[Nr. XIII-2186](../../pakeitimai/2019/XIII-2186.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09969
+3. Jeigu dėl įvykusios kranto erozijos (vandens telkinio kranto linijos pasislinkimo) nebeužtikrinamas Specialiųjų žemės naudojimo sąlygų įstatyme nurodytas reikalavimas dėl tvorų, kitų statinių, įrenginių ar įveisiamų želdinių, medžių ir krūmų liekanų, kliudančių pakrante eiti asmenims (toliau šiame straipsnyje – užtvėrimai), nebuvimo, žemės savininkas ar valdytojas gali imtis priemonių atkurti erozijos pažeistą pakrantę. Jeigu pakrantės atkūrimo priemonės nevykdomos, užtvėrimai iš Specialiųjų žemės naudojimo sąlygų įstatyme nurodyto pločio paviršinio vandens telkinio apsaugos zonos dalies, kurioje šis įstatymas draudžia užtvėrimus (toliau šiame straipsnyje – pakrantė be užtvėrimų), turi būti pašalinti per vienus metus nuo kranto erozijos fakto paaiškėjimo. Kranto erozijos fakto paaiškėjimo momentu laikomas aplinkos apsaugos valstybinės kontrolės pareigūno surašytas aktas, kuriuo, įvertinus kranto būklę ir erozijos tendencijas, konstatuojama, kad reikalavimas dėl užtvėrimų pakrantėje nebuvimo neįvykdomas dėl įvykusios kranto erozijos.
 
-7. Valstybinių parkų, valstybinių rezervatų ir draustinių buferinės apsaugos zonose negali būti statomi vizualinę taršą sukeliantys statiniai, statomi ir (ar) rekonstruojami statiniai, jeigu jie blogina paveldo objektų eksponavimo sąlygas. Valstybinių parkų buferinės apsaugos zonų hidrologinės įtakos dalyse gali būti nustatyti bendrieji ekologinės apsaugos pazoniai.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-2186](../../pakeitimai/2019/XIII-2186.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09969
+4. Asmenų teisė naudoti pakrantę be užtvėrimų apsistoti yra neatskiriama nuo pareigos užtikrinti, kad apsistojimo vietoje aplinka nebūtų teršiama atliekomis ir kad čia esančios atliekos būtų surinktos ir išvežtos (išneštos). Apsistojimu pakrantėje be užtvėrimų laikomas asmenų buvimas vienoje vietoje ilgesnį laiką, negu reikia pereiti pakrantę be užtvėrimų. Jeigu pasirinktoje apsistoti pakrantės be užtvėrimų dalyje nurodyta informacija (pastatytas aplinkos ministro patvirtintos rekomenduojamos formos informacinis ženklas), kad žemės sklypas yra privati nuosavybė, savarankiškai pakrantėje be užtvėrimų asmenys be žemės savininko sutikimo gali apsistoti tik šviesiu paros metu (ne anksčiau kaip pusantros valandos iki saulės patekėjimo ir ne vėliau kaip pusantros valandos saulei nusileidus).
 
-8. Atskiroms kultūros paveldo objektų (nekilnojamųjų kultūros vertybių) rūšims pagal Vyriausybės patvirtintas taisykles yra nustatomi fizinės bei regimosios (vizualinės) apsaugos pozoniai, kurių tvarkymo režimas nustatomas pagal Nekilnojamųjų kultūros vertybių apsaugos įstatymo reikalavimus.
-
-Straipsnio pakeitimai:
-[Nr. XI-1993](../../pakeitimai/2012/XI-1993.md), 2012-04-26, Žin., 2012, Nr. 53-2642 (2012-05-08)
-[Nr. XII-413](../../pakeitimai/2013/XII-413.md), 2013-06-27, Žin., 2013, Nr. 76-3830 (2013-07-16)
-
-20 straipsnis. Paviršinių vandens telkinių apsaugos zonos ir pakrantės apsaugos juostos bei veiklos jose reglamentavimas
-
-1. Kad į vandens telkinius nepatektų pavojingų medžiagų, vandens telkinių krantai būtų apsaugoti nuo erozijos, būtų užtikrintas vandens telkinių pakrančių ekosistemų stabilumas, išsaugota migracinių koridorių funkcija, saugomas vandens telkinių pakrančių gamtinis kraštovaizdis ir jo estetinės vertybės, sudarytos palankios sąlygos rekreacijai, užtikrinta visuomenės teisė naudotis vandens telkiniais ir eiti jų pakrantėmis, išskiriamos paviršinių vandens telkinių apsaugos zonos. Paviršinių vandens telkinių apsaugos zonos dalyje prie vandens telkinio nustatoma pakrantės apsaugos juosta. Prie rezervatuose esančių paviršinių vandens telkinių jų apsaugos zonos ir pakrančių apsaugos juostos nenustatomos.
-
-2. Paviršinių vandens telkinių apsaugos zonų ir pakrančių apsaugos juostų nustatymo tvarką nustato Vyriausybės įgaliota institucija.
-
-3. Jeigu dėl įvykusios kranto erozijos (vandens telkinio kranto linijos pasislinkimo) nebeužtikrinamas Specialiųjų žemės naudojimo sąlygų įstatyme nurodytas reikalavimas dėl tvorų, kitų statinių, įrenginių ar įveisiamų želdinių, medžių ir krūmų liekanų, kliudančių pakrante eiti asmenims (toliau šiame straipsnyje – užtvėrimai), nebuvimo, žemės savininkas ar valdytojas gali imtis priemonių atkurti erozijos pažeistą pakrantę. Jeigu pakrantės atkūrimo priemonės nevykdomos, užtvėrimai iš Specialiųjų žemės naudojimo sąlygų įstatyme nurodyto pločio paviršinio vandens telkinio apsaugos zonos dalies, kurioje šis Įstatymas draudžia užtvėrimus (toliau šiame straipsnyje – pakrantė be užtvėrimų), turi būti pašalinti per vienus metus nuo kranto erozijos fakto paaiškėjimo. Kranto erozijos fakto paaiškėjimo momentu laikomas aplinkos apsaugos valstybinės kontrolės surašytas aktas, kuriuo, įvertinus kranto būklę ir erozijos tendencijas, konstatuojama, kad reikalavimas dėl užtvėrimų pakrantėje nebuvimo neįvykdomas dėl įvykusios kranto erozijos.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-3199](../../pakeitimai/2020/XIII-3199.md), 2020-06-26, paskelbta TAR 2020-07-09, i. k. 2020-15392
-
-4. Asmenų teisė naudoti pakrantę be užtvėrimų apsistoti yra neatskiriama nuo pareigos užtikrinti, kad apsistojimo vietoje aplinka nebūtų teršiama atliekomis ir kad čia esančios atliekos būtų surinktos ir išvežtos (išneštos). Apsistojimu pakrantėje be užtvėrimų laikomas asmenų buvimas vienoje vietoje ilgesnį laiką, negu reikia pereiti pakrantę be užtvėrimų. Jeigu pasirinktoje apsistoti pakrantės be užtvėrimų dalyje yra nurodyta informacija (pastatytas Vyriausybės įgaliotos institucijos rekomenduojamos formos informacinis ženklas) apie tai, kad žemės sklypas yra privati nuosavybė, savarankiškai pakrantėje be užtvėrimų apsistosiantys asmenys be žemės savininko sutikimo gali apsistoti tik šviesiu paros metu (ne anksčiau kaip pusantros valandos iki saulės patekėjimo ir ne vėliau kaip pusantros valandos saulei nusileidus).
-5. Šio straipsnio nuostatos draustiniuose, paveldo objektų teritorijose ir valstybiniuose parkuose taikomos tiek, kiek jos neprieštarauja šio Įstatymo 9, 11 ir 13 straipsnių nuostatoms.
-Straipsnio pakeitimai:
-[Nr. XI-1993](../../pakeitimai/2012/XI-1993.md), 2012-04-26, Žin., 2012, Nr. 53-2642 (2012-05-08)
-[Nr. XII-413](../../pakeitimai/2013/XII-413.md), 2013-06-27, Žin., 2013, Nr. 76-3830 (2013-07-16)
-
-Straipsnio pakeitimai:
-[Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
-[Nr. XIII-2186](../../pakeitimai/2019/XIII-2186.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09969
-
-201 straipsnis. Požeminio vandens vandenviečių apsaugos zonos
-
-Požeminio vandens vandenviečių apsaugos zonos nustatomos, kad požeminio vandens vandenvietės nebūtų užterštos pavojingomis medžiagomis. Požeminio vandens vandenviečių apsaugos zonų nustatymo tvarką nustato aplinkos ministras.
-
-Straipsnio pakeitimai:
-[Nr. XIII-2186](../../pakeitimai/2019/XIII-2186.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09969
+5. Šio straipsnio nuostatos draustiniuose, paveldo objektų teritorijose ir valstybiniuose parkuose taikomos tiek, kiek jos neprieštarauja šio įstatymo 9, 12 ir 14 straipsnių nuostatoms.
 
 ŠEŠTASIS SKIRSNIS
-GAMTINIS KARKASAS
+SAUGOMŲ TERITORIJŲ STEIGIMAS, NUSTATYMAS, APSkaita, apsauga IR TVARKYMAS
 
-21 straipsnis. Gamtinio karkaso nustatymo tikslai
+22 straipsnis. Saugomų teritorijų steigimas ar nustatymas
 
-Gamtinio karkaso nustatymo tikslai:
+1. Saugomos teritorijos gali būti valstybinės (rezervatai, draustiniai, paveldo objektai, kultūros paveldo vietovės, valstybiniai parkai, biosferos stebėsenos teritorijos, atkuriamieji ir genetiniai sklypai, ekologinės apsaugos zonos), savivaldybių (draustiniai, paveldo objektai ir kultūros paveldo vietovės) ir privačios saugomos vietovės.
 
-1) sukurti vientisą gamtinio ekologinio kompensavimo teritorijų tinklą, užtikrinantį kraštovaizdžio geoekologinę pusiausvyrą ir gamtinius ryšius tarp saugomų teritorijų, sudaryti prielaidas biologinei įvairovei išsaugoti;
+2. Gamtinius ir kultūrinius rezervatus, biosferos rezervatus ir valstybinius parkus steigia, jų ribas nustato ir keičia Vyriausybė tvirtindama šių saugomų teritorijų planavimo schemas (ribų ir tvarkymo planus).
 
-2) sujungti didžiausią ekologinę svarbą turinčias buveines, jų aplinką bei gyvūnų ir augalų migracijai reikalingas teritorijas;
+3. Rezervatines apyrubes ir valstybinius draustinius steigia, jų ribas nustato ir keičia Vyriausybė, tvirtindama šių saugomų teritorijų ribų planus.
 
-3) saugoti gamtinį kraštovaizdį ir gamtinius rekreacinius išteklius;
+4. Biosferos poligonus, atkuriamuosius ir genetinius sklypus steigia, jų ribas nustato ir keičia aplinkos ministras tvirtindamas šių saugomų teritorijų ribų planus.
 
-4) didinti šalies miškingumą;
+5. Gamtos paveldo objektus, kompleksinius kraštovaizdžio paveldo objektus skelbia aplinkos ministras, tvirtindamas šių objektų schemas. Aplinkos ministras administracinį sprendimą dėl gamtos ar kompleksinio kraštovaizdžio paveldo objekto paskelbimo gali pripažinti netekusiu galios, kai Valstybinė saugomų teritorijų tarnyba nustato, kad:
 
-5) optimizuoti kraštovaizdžio urbanizacijos bei technogenizacijos ir žemės ūkio plėtrą.
+1) objekto paskelbimas gamtos ar kompleksinio kraštovaizdžio paveldo objektu neatitinka kiekybinių ir (ar) kokybinių aplinkos ministro nustatytų gamtos ar kompleksinio kraštovaizdžio paveldo objekto kriterijų (nustatytų parametrų);
 
-22 straipsnis. Gamtinio karkaso sudėtis ir nustatymas
+2) gamtos ar kompleksinio kraštovaizdžio paveldo objektas sunyko neatkuriamai ir dėl to jo apsauga pagal šį įstatymą yra netikslinga.
 
-1. Gamtinis karkasas jungia įvairias teritorijas: rezervatus, draustinius, valstybinius parkus, atkuriamuosius ir genetinius sklypus, ekologinės apsaugos zonas, taip pat miškų ūkio, gamtines rekreacines ir ekologiškai svarbias agrarines teritorijas.
+6. Savivaldybių draustinius steigia, jų ribas nustato ir keičia savivaldybių tarybos, tvirtindamos savivaldybių draustinių ribų planus, o savivaldybės saugomais objektais savivaldybių gamtos paveldo objektus savivaldybių tarybos skelbia tvirtindamos šių objektų schemas. Savivaldybės taryba administracinį sprendimą dėl savivaldybės draustinio įsteigimo arba dėl gamtos paveldo objekto paskelbimo savivaldybės saugomu objektu gali pripažinti netekusiu galios, jeigu:
 
-2. Gamtinį karkasą sudaro:
+1) Valstybinė saugomų teritorijų tarnyba nustato, kad vertybės, dėl kurių įsteigtas draustinis, arba gamtos paveldo objektas sunyko neatkuriamai ir dėl to teritorijos apsauga pagal šį įstatymą yra netikslinga;
 
-1) geoekologinės takoskyros – teritorijų juostos, jungiančios ypatinga ekologine svarba bei jautrumu pasižyminčias vietoves: upių aukštupius, vandenskyras, aukštumų ežerynus, kalvynus, pelkynus, priekrantes, požeminių vandenų intensyvaus maitinimo ir karsto paplitimo plotus. Jos skiria stambias gamtines ekosistemas ir palaiko bendrąją gamtinio kraštovaizdžio ekologinę pusiausvyrą;
+2) parengtu saugomos teritorijos specialiojo teritorijų planavimo dokumentu numatoma savivaldybės draustiniui suteikti valstybinio draustinio statusą ar įtraukti jį į kompleksinę saugomą teritoriją arba savivaldybės saugomą gamtos paveldo objektą siūloma paskelbti valstybės saugomu gamtos paveldo objektu.
 
-2) geosistemų vidinio stabilizavimo arealai ir ašys – teritorijos, galinčios pakeisti šoninį nuotėkį ar kitus gamtinės migracijos srautus, taip pat reikšmingos biologinės įvairovės požiūriu: želdinių masyvai ir grupės, natūralios pievos, pelkės bei kiti vertingi stambiųjų geosistemų ekotopai. Šios teritorijos kompensuoja neigiamą ekologinę įtaką gamtinėms geosistemoms;
+7. Privati saugoma vietovė nustatoma šio įstatymo 10 straipsnyje nustatyta tvarka.
 
-3) migraciniai koridoriai – slėniai, raguvynai bei dubakloniai, kitos teritorijos, kuriomis vyksta intensyvi medžiagų, energijos ir gamtinės informacijos srautų apykaita ir augalų bei gyvūnų rūšių migracija.
+8. Šio straipsnio 2, 3, 4, 5 ir 6 dalyse nurodytų saugomų teritorijų steigimo kriterijus nustato aplinkos ministras, išskyrus kultūrinių rezervatų (rezervatų-muziejų), istorinių nacionalinių parkų, kultūrinių draustinių steigimo kriterijus, kuriuos nustato kultūros ministras.
 
-3. Pagal svarbą gali būti skiriamas europinės, nacionalinės, regioninės ir vietinės reikšmės gamtinis karkasas, nustatomas teritorijų planavimo dokumentuose Vyriausybės įgaliotos institucijos patvirtintų Gamtinio karkaso nuostatų nustatyta tvarka. Aukštesnio lygmens teritorijų planavimo dokumentuose nustatytas gamtinis karkasas detalizuojamas žemesnio lygmens teritorijų planavimo dokumentuose.
+9. Nekilnojamosios kultūros vertybės skelbiamos saugomomis, jų teritorijos ir buferinės apsaugos zonos nustatomos Nekilnojamojo kultūros paveldo apsaugos įstatymo nustatyta tvarka.
 
-4. Biologinės įvairovės apsaugai gamtinio karkaso teritorijose gali būti išskiriamas ekologinis tinklas, jungiantis didžiausią bioekologinę svarbą turinčias buveines, jų aplinką bei gyvūnų ir augalų migracijos koridorius. Išskiriant gamtinį karkasą, atsižvelgiama į būtinybę užtikrinti „Natura 2000“ tinklo ekologinį vientisumą, sukuriant ar išsaugant kraštovaizdžio elementus, kurie būtų svarbūs laukinei faunai ir florai. Prie tokių svarbių kraštovaizdžio elementų priskiriami tie, kurie dėl savo linijinės ar tęstinės struktūros ar dėl savo jungiamosios funkcijos yra būtini laukinių rūšių migracijai, plitimui ir genetiniams mainams.
+10. Savivaldybių institucijos, nevyriausybinės organizacijos, fiziniai ar juridiniai asmenys gali teikti Valstybinei saugomų teritorijų tarnybai pasiūlymus, pagrįstus saugomų teritorijų steigimo kriterijais ir mokslinių ar kitų tyrimų duomenimis, dėl rezervatų, valstybinių parkų, draustinių, biosferos stebėsenos teritorijų, atkuriamųjų ir genetinių sklypų įsteigimo arba jų ribų pakeitimo, gamtos paveldo objektų paskelbimo saugomais. Valstybinė saugomų teritorijų tarnyba aplinkos ministro nustatyta tvarka nagrinėja gautus pasiūlymus ir priima dėl jų sprendimus.
 
-5. Neteko galios nuo 2014-01-01.
+11. Saugomų teritorijų įsteigimas, išskyrus privačias saugomas vietoves, gali būti numatomas kompleksinio teritorijų planavimo dokumentuose.
 
-6. Gamtiniame karkase (įskaitant Europos ekologinio tinklo „Natura 2000“ teritorijas) esančiuose rezervatuose, draustiniuose, valstybiniuose parkuose, biosferos stebėsenos (monitoringo) teritorijose, ekologinės apsaugos zonose, atkuriamuosiuose ir genetiniuose sklypuose veiklos apribojimus nustato šis Įstatymas, gamtinio karkaso nuostatai, kiti šio Įstatymo 5 straipsnyje nurodyti veiklą saugomose teritorijose reglamentuojantys dokumentai. Gamtinio karkaso rekreacinės, miškų ūkio ir agrarinės paskirties teritorijose draudžiama statyti pramonės įmones, kurioms reikalingi taršos integruotos prevencijos ir kontrolės leidimai, ir gyvenamuosius kvartalus. Leidžiama tokia veikla, kuri užtikrina kraštovaizdžio ekologinę pusiausvyrą ir ekosistemų stabilumą, atkuria pažeistas ekosistemas, yra vykdoma pagal teritorijų planavimo dokumentus.
+23 straipsnis. Saugomų teritorijų įrašymas į tarptautinės svarbos saugomų teritorijų sąrašus ir veiklos jose reglamentavimas
 
-Straipsnio pakeitimai:
-[Nr. XI-935](../../pakeitimai/2010/XI-935.md), 2010-06-22, Žin., 2010, Nr. 81-4229 (2010-07-10)
-[Nr. XII-413](../../pakeitimai/2013/XII-413.md), 2013-06-27, Žin., 2013, Nr. 76-3830 (2013-07-16)
+1. Lietuvos Respublikos saugomoms teritorijoms arba jų dalims, kuriose yra tarptautinės svarbos kraštovaizdžio kompleksų, buveinių, saugomų rūšių ar jų buveinių ir populiacijų, taip pat gamtos ir (ar) kultūros paveldo objektų ir vietovių, gali būti suteiktas tarptautinės svarbos saugomos teritorijos statusas ir (ar) jos gali būti įrašytos į tarptautinės svarbos saugomų teritorijų sąrašus. Pasiūlymus saugomas teritorijas, išskyrus kultūrinius draustinius, kultūrinius rezervatus, įrašyti į šiuos sąrašus atitinkamoms tarptautinės organizacijoms teikia Valstybinė saugomų teritorijų tarnyba, jeigu Lietuvos Respublikos tarptautinėse sutartyse nenustatyta kitaip. Saugomos teritorijos į kultūros paveldo srities tarptautinės svarbos saugomų teritorijų sąrašus įrašomos Nekilnojamojo kultūros paveldo apsaugos įstatymo nustatyta tvarka.
 
-SEPTINTASIS SKIRSNIS
-SAUGOMŲ TERITORIJŲ STEIGIMAS, APSkaita, apsauga IR TVARKYMAS
+2. Saugomoms teritorijoms, turinčioms tarptautinės svarbos saugomos teritorijos statusą ir (ar) įrašytoms į tarptautinės svarbos saugomų teritorijų sąrašus, taikomi tarptautinėse konvencijose, kitose Lietuvos Respublikos tarptautinėse sutartyse nustatyti reikalavimai.
 
-23 straipsnis. Saugomų teritorijų steigimas ir jų ribų nustatymas
+24 straipsnis. „Natura 2000“ tinklo sudarymas ir „Natura 2000“ tinklo teritorijų apsauga
 
-1. Valstybinius rezervatus, biosferos rezervatus ir valstybinius parkus steigia, jų ribas nustato ir keičia Vyriausybė, tvirtindama šių saugomų teritorijų planavimo schemas (ribų ir tvarkymo planus), Vyriausybės įgaliotos institucijos teikimu.
+1. Buveinių apsaugai svarbios teritorijos nustatomos vietovėse, kuriose yra Europos Bendrijos svarbos natūralių buveinių tipai ir Europos Bendrijos svarbos rūšių buveinės. Teritorijos atrenkamos šio straipsnio 4 dalyje nustatyta tvarka atsižvelgiant, kokią Lietuvos Respublikos teritorijos dalį užima Europos Bendrijos svarbos natūralių buveinių tipai ir rūšių, kurioms išsaugoti reikia nustatyti buveinių apsaugai svarbias teritorijas, buveinės. Europos Bendrijos svarbos natūralių buveinių tipai gali būti įrašyti į Europos Bendrijos svarbos natūralių buveinių tipų, kurių apsaugai būtina nustatyti saugomas teritorijas, sąrašą, tvirtinamą aplinkos ministro.
 
-2. Rezervatines apyrubes ir valstybinius draustinius steigia, jų ribas bei rūšį nustato ir keičia Vyriausybė, tvirtindama šių saugomų teritorijų ribų planus, Vyriausybės įgaliotos institucijos teikimu.
-Straipsnio dalies pakeitimai:
-[Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
+2. Kiekiu ir dydžiu tinkamiausios paukščių apsaugai svarbios teritorijos nustatomos vadovaujantis moksliniais tyrimais ir atsižvelgiant į laukinių paukščių apsaugos poreikį geografiniame jūros ir sausumos plote, apimančiame europinę teritoriją valstybių narių, kurioms taikoma Sutartis dėl Europos Sąjungos veikimo. Nustatant jas, siekiama:
 
-3. Biosferos poligonus, atkuriamuosius ir genetinius sklypus steigia, jų ribas nustato ir keičia Vyriausybės įgaliota institucija, tvirtindama šių saugomų teritorijų ribų planus.
+1) kad savo areale išliktų ir veistųsi tokios į Europos Bendrijos svarbos paukščių rūšių sąrašą įrašytos paukščių rūšys: kurioms gresia pavojus išnykti; kurioms gali pakenkti tam tikri jų buveinių pokyčiai; kurios laikomos retomis dėl jų mažų populiacijų ar riboto arealo; kurioms dėl specifinio jų buveinių pobūdžio reikia išskirtinio dėmesio. Vertinant visada remiamasi laukinių paukščių rūšių populiacijų gausumo tendencijomis ir pokyčiais;
 
-4. Gamtos paveldo objektus (saugomus gamtinio kraštovaizdžio objektus) saugomais objektais skelbia Vyriausybės įgaliota institucija, tvirtindama šių objektų schemas.
+2) kad būtų išsaugotos nuolatos aptinkamų migruojančių laukinių paukščių rūšių, neįrašytų į Europos Bendrijos svarbos paukščių rūšių sąrašą, veisimosi, šėrimosi, žiemojimo ir poilsio teritorijos, esančios jų migracijos kelyje, kreipiant išskirtinį dėmesį šlapžemių, ypač tarptautinės svarbos, apsaugai.
 
-5. Savivaldybių draustinius steigia, jų ribas nustato ir keičia savivaldybių tarybos, tvirtindamos savivaldybių draustinių ribų planus, o savivaldybės saugomais objektais savivaldybių gamtos paveldo objektus savivaldybių tarybos skelbia, tvirtindamos šių objektų schemas. Savivaldybės taryba sprendimą dėl savivaldybės draustinio įsteigimo arba sprendimą dėl gamtos paveldo objekto paskelbimo savivaldybės saugomu objektu gali panaikinti šiais atvejais, jeigu:
+3. Vietovių, kuriose nustatomos paukščių apsaugai svarbios arba buveinių apsaugai svarbios teritorijos, atrankos kriterijus tvirtina aplinkos ministras. Tvirtinant buveinių apsaugai svarbių teritorijų atrankos kriterijus, nustatoma, kurie Europos Bendrijos svarbos natūralių buveinių tipai, augalų ir gyvūnų rūšys yra prioritetiniai natūralių buveinių tipai, prioritetinės augalų ir gyvūnų rūšys.
 
-1) Valstybinė saugomų teritorijų tarnyba prie Aplinkos ministerijos nustato, kad vertybės, dėl kurių įsteigtas draustinis, arba gamtos paveldo objektas sunyko neatstatomai ir dėl to netikslinga taikyti apsaugą teritorijai pagal šį Įstatymą;
+4. Vientisam buveinių apsaugai svarbių teritorijų ekologiniam tinklui sukurti Valstybinė saugomų teritorijų tarnyba:
 
-2) parengtu saugomos teritorijos specialiojo teritorijų planavimo dokumentu numatoma savivaldybės draustiniui suteikti valstybinio draustinio statusą ar įtraukti jį į kompleksinę saugomą teritoriją arba savivaldybės saugomą gamtos paveldo objektą siūloma paskelbti valstybės saugomu gamtos paveldo objektu ar gamtos paminklu.
+1) organizuoja mokslinius tyrimus, kad vadovaujantis buveinių apsaugai svarbių teritorijų atrankos kriterijais būtų atrinktos juos atitinkančios vietovės, ir teikia aplinkos ministrui tvirtinti jų sąrašą, nurodydama, kokie Europos Bendrijos svarbos natūralių buveinių tipai, augalų ir gyvūnų rūšys aptinkami tose vietovėse. Dideliuose arealuose paplitusių gyvūnų rūšių atveju tokios vietovės atitinka šių rūšių natūralaus arealo vietas, kuriose yra šių rūšių gyvūnams gyventi ir veistis svarbūs fiziniai ar biologiniai veiksniai. Dideliuose arealuose paplitusių vandens gyvūnų rūšių atveju tokios vietovės siūlomos tik ten, kur yra aiškiai išskiriamas plotas, kuriame yra šių rūšių gyvūnams gyventi ir veistis būtinų fizinių ir biologinių veiksnių;
 
-Straipsnio dalies pakeitimai:
-[Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
+2) vietovių, atitinkančių buveinių apsaugai svarbių teritorijų atrankos kriterijus, sąrašą pateikia svarstyti Europos Komisijai, kad būtų sudarytas ir patvirtintas atitinkamo biogeografinio regiono Europos Bendrijos svarbos teritorijų sąrašas. Apie kiekvieną teritoriją Europos Komisijai pateikiama informacija (teritorijos žemėlapis, jos pavadinimas, padėtis, plotas ir duomenys, gauti taikant buveinių apsaugai svarbių teritorijų atrankos kriterijus) pagal Europos Komisijos nustatytą formą. Kartu su sąrašu pateikiami skaičiavimai, koks turi būti Europos Sąjungos finansavimas, kad Lietuvos Respublika galėtų nustatyti ir įgyvendinti būtinas apsaugos priemones teritorijose, kuriose yra aptinkama prioritetinių natūralių buveinių tipų ir (arba) prioritetinių augalų ir gyvūnų rūšių;
 
-6. Šio straipsnio 1, 2, 3, 4 ir 5 dalyse nurodytų saugomų teritorijų steigimo kriterijus nustato Vyriausybė arba jos įgaliota institucija.
+3) prireikus siūlo Europos Komisijai keisti pateiktą vietovių, atitinkančių buveinių apsaugai svarbių teritorijų atrankos kriterijus, sąrašą, atsižvelgdama į Europos Bendrijos svarbos natūralių buveinių ar augalų ir gyvūnų rūšių mokslinių tyrimų ir jų apsaugos būklės stebėsenos rezultatus, taip pat siūlo panaikinti buveinių apsaugai svarbią teritoriją, jeigu atliekant stebėseną nustatyti natūralūs pokyčiai teikia tam pagrindo;
 
-7. Kultūros paveldo objektai ir vietovės (nekilnojamosios kultūros vertybės) skelbiami saugomais, jų teritorijos ir apsaugos zonos nustatomos Nekilnojamojo kultūros paveldo apsaugos įstatymo nustatyta tvarka. Valstybiniuose parkuose, valstybiniuose rezervatuose ir valstybiniuose draustiniuose esančių kultūros paveldo vietovių teritorijų ribos nustatomos vadovaujantis šio Įstatymo nustatyta tvarka rengiamuose saugomų teritorijų specialiojo teritorijų planavimo dokumentuose, vadovaujantis Nekilnojamojo kultūros paveldo apsaugos įstatymu.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-2095](../../pakeitimai/2018/XIII-1503--2019-05-01.md), 2019-04-26, paskelbta TAR 2019-04-30, i. k. 2019-07052
+4) konsultuojasi su Europos Komisija, kad būtų galima palyginti Europos Komisijos ir Lietuvos Respublikos naudojamus mokslinių tyrimų duomenis, kai Europos Komisija nustato, kad vietovių, atitinkančių buveinių apsaugai svarbių teritorijų atrankos kriterijus, sąraše nenurodyta vietovė, kurioje aptinkamas prioritetinis natūralių buveinių tipas ar prioritetinė augalų ar gyvūnų rūšis, pagal Europos Komisijos turimą mokslinę informaciją svarbi tam prioritetiniam natūralių buveinių tipui palaikyti arba prioritetinei augalų ar gyvūnų rūšiai išlikti;
 
-8. Pasiūlymai steigti valstybinius rezervatus, valstybinius parkus, valstybinius draustinius, biosferos stebėsenos (monitoringo) teritorijas turi būti pagrįsti moksliniais tyrimais, kurių pagrindu parengiama atitinkamos saugomos teritorijos planavimo schema (ribų ir tvarkymo planas) arba ribų planas.
+5) organizuoja, kad kuo greičiau, bet ne vėliau kaip per 6 metus po to, kai pasiūlytą vietovę Europos Komisija patvirtina Europos Bendrijos svarbos teritorija, joje būtų nustatyta buveinių apsaugai svarbi teritorija pagal šio straipsnio 5 dalies reikalavimus.
 
-9. Savivaldybių institucijos, nevyriausybinės organizacijos, fiziniai ar juridiniai asmenys Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka gali inicijuoti rezervatų, valstybinių parkų, draustinių, biosferos stebėsenos (monitoringo) teritorijų, atkuriamųjų ir genetinių sklypų įsteigimą arba jų ribų pakeitimą, gamtos paveldo objektų paskelbimą saugomais.
-
-10. Vietovės saugomoms teritorijoms steigti gali būti numatomos kompleksinio teritorijų planavimo dokumentuose.
-
-11. Kai gamtos ar kultūros paveldo teritoriniams kompleksams ir objektams (vertybėms) gresia išnykimas, sunaikinimas arba vertės praradimas, Vyriausybės įgaliotos institucijos teikimu Vyriausybė nustato laikinus jų apsaugos reikalavimus, taikomus tol, kol bus išspręstas saugomos teritorijos įsteigimo ar gamtos paveldo objekto paskelbimo saugomu objektu klausimas, tačiau ne ilgiau kaip 5 metus.
-
-Straipsnio pakeitimai:
-[Nr. XII-413](../../pakeitimai/2013/XII-413.md), 2013-06-27, Žin., 2013, Nr. 76-3830 (2013-07-16)
-
-24 straipsnis. Saugomų teritorijų įrašymas į tarptautinės svarbos saugomų teritorijų sąrašus ir veiklos jose reglamentavimas
-
-1. Lietuvos Respublikos saugomoms teritorijoms arba jų dalims, kuriose yra tarptautinės svarbos kraštovaizdžio kompleksų, buveinių, retų bei nykstančių augalų ir gyvūnų rūšių ar jų bendrijų bei populiacijų, taip pat gamtos ir kultūros paveldo teritorinių kompleksų ir objektų (vertybių), gali būti suteiktas tarptautinės svarbos saugomos teritorijos statusas ir (ar) jos gali būti įrašytos į tarptautinės svarbos saugomų teritorijų sąrašus. Pasiūlymus saugomas teritorijas, išskyrus kultūrinius draustinius, kultūrinius rezervatus ir istorinius nacionalinius ir istorinius regioninius parkus, įrašyti į šiuos sąrašus teikia Lietuvos Respublikos Vyriausybės įgaliota institucija, jeigu tarptautinėse sutartyse nenustatyta kitaip. Kultūriniai draustiniai, kultūriniai rezervatai, istoriniai nacionaliniai ir istoriniai regioniniai parkai į tarptautinės svarbos saugomų teritorijų sąrašus įrašomi Lietuvos Respublikos nekilnojamojo kultūros paveldo apsaugos įstatymo nustatyta tvarka.
-
-2. Saugomoms teritorijoms, turinčioms tarptautinės svarbos saugomos teritorijos statusą ir (ar) įrašytoms į tarptautinės svarbos saugomų teritorijų sąrašus, taikomi tarptautinėse konvencijose, sutartyse nustatyti reikalavimai. Į tarptautinės svarbos saugomų teritorijų sąrašus patenkančių teritorijų apsaugos ypatumus taip pat reglamentuoja Lietuvos Respublikos Vyriausybė.
-
-Straipsnio pakeitimai:
-[Nr. XI-935](../../pakeitimai/2010/XI-935.md), 2010-06-22, Žin., 2010, Nr. 81-4229 (2010-07-10)
-
-241 straipsnis. „Natura 2000“ tinklo sudarymas ir „Natura 2000“ tinklo teritorijų apsauga
-
-1. Buveinių apsaugai svarbios teritorijos nustatomos vietovėse, kuriose yra Europos bendrijos svarbos natūralių buveinių tipai ir Europos bendrijos svarbos rūšių buveinės. Teritorijos atrenkamos šio straipsnio 4 dalyje nustatyta tvarka atsižvelgiant į tai, kokią Lietuvos Respublikos teritorijos dalį užima Europos bendrijos svarbos natūralių buveinių tipai ir rūšių, kurioms išsaugoti reikia nustatyti buveinių apsaugai svarbias teritorijas, buveinės.
-
-2. Kiekiu ir dydžiu tinkamiausios paukščių apsaugai svarbios teritorijos nustatomos vadovaujantis moksliniais tyrimais ir atsižvelgiant į laukinių paukščių apsaugos poreikį geografiniame jūros ir sausumos plote, apimančiame europinę teritoriją valstybių narių, kurioms taikoma Sutartis dėl Europos Sąjungos veikimo. Nustatant jas, siekiama šių tikslų:
-
-1) kad savo areale išliktų ir veistųsi tokios į Europos bendrijos svarbos paukščių rūšių sąrašą įrašytos paukščių rūšys: kurioms gresia pavojus išnykti; kurioms gali pakenkti tam tikri jų buveinių pokyčiai; kurios laikomos retomis dėl jų mažų populiacijų ar riboto arealo; kurioms dėl specifinio jų buveinių pobūdžio reikia išskirtinio dėmesio. Vertinant visada remiamasi laukinių paukščių rūšių populiacijų gausumo tendencijomis ir pokyčiais;
-
-2) kad būtų išsaugotos nuolatos aptinkamų migruojančių laukinių paukščių rūšių, neįrašytų į Europos bendrijos svarbos paukščių rūšių sąrašą, veisimosi, šėrimosi, žiemojimo ir poilsio teritorijos, esančios jų migracijos kelyje, kreipiant išskirtinį dėmesį šlapžemių, ypač tarptautinės svarbos, apsaugai.
-
-Straipsnio dalies pakeitimai:
-[Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
-
-3. Vietovių, kuriose nustatomos paukščių apsaugai svarbios arba buveinių apsaugai svarbios teritorijos, atrankos kriterijus tvirtina Vyriausybės įgaliota institucija. Tvirtinant buveinių apsaugai svarbių teritorijų atrankos kriterijus, nustatoma, kurie Europos bendrijos svarbos natūralių buveinių tipai, augalų ir gyvūnų rūšys yra prioritetiniai natūralių buveinių tipai, prioritetinės augalų ir gyvūnų rūšys.
-
-4. Vientisam buveinių apsaugai svarbių teritorijų ekologiniam tinklui sukurti Vyriausybės įgaliota institucija:
-
-1) organizuoja mokslinius tyrimus, kad vadovaujantis buveinių apsaugai svarbių teritorijų atrankos kriterijais būtų atrinktos juos atitinkančios vietovės, ir patvirtina jų sąrašą, nurodydama, kokie Europos bendrijos svarbos natūralių buveinių tipai, augalų ir gyvūnų rūšys aptinkami tose vietovėse. Dideliuose arealuose paplitusių gyvūnų rūšių atveju tokios vietovės atitinka šių rūšių natūralaus arealo vietas, kuriose yra jų gyvenimui ir veisimuisi svarbūs fiziniai ar biologiniai veiksniai. Dideliuose arealuose paplitusių vandens gyvūnų rūšių atveju tokios vietovės siūlomos tik ten, kur yra aiškiai išskiriamas plotas, kuriame yra jų gyvenimui ir veisimuisi būtinų fizinių ir biologinių veiksnių;
-
-2) vietovių, atitinkančių buveinių apsaugai svarbių teritorijų atrankos kriterijus, sąrašą pateikia svarstyti Europos Komisijai, kad būtų sudarytas ir patvirtintas atitinkamo biogeografinio regiono Europos bendrijos svarbos teritorijų sąrašas. Apie kiekvieną teritoriją Europos Komisijai pateikiama informacija (teritorijos žemėlapis, jos pavadinimas, padėtis, plotas ir duomenys, gauti taikant buveinių apsaugai svarbių teritorijų atrankos kriterijus) pagal Europos Komisijos nustatytą formą. Kartu su sąrašu pateikiami skaičiavimai, koks turi būti Europos bendrijos finansavimas, kad Lietuvos Respublika galėtų nustatyti ir įgyvendinti būtinas apsaugos priemones teritorijose, kuriose yra aptinkami prioritetiniai natūralių buveinių tipai ir (arba) prioritetinės augalų ir gyvūnų rūšys;
-
-3) prireikus siūlo Europos Komisijai keisti pateiktą vietovių, atitinkančių buveinių apsaugai svarbių teritorijų atrankos kriterijus, sąrašą, atsižvelgiant į Europos bendrijos svarbos natūralių buveinių ar augalų ir gyvūnų rūšių mokslinių tyrimų ir jų apsaugos būklės stebėsenos rezultatus, taip pat siūlo panaikinti buveinių apsaugai svarbią teritoriją, jeigu atliekant stebėseną nustatyti natūralūs pokyčiai teikia tam pagrindo;
-
-4) konsultuojasi su Europos Komisija, kad būtų galima palyginti Europos Komisijos ir Lietuvos Respublikos naudojamus mokslinių tyrimų duomenis tais atvejais, kai Europos Komisija nustato, kad vietovių, atitinkančių buveinių apsaugai svarbių teritorijų atrankos kriterijus, sąraše nenurodyta vietovė, kurioje aptinkamas prioritetinis natūralių buveinių tipas ar prioritetinė augalų ar gyvūnų rūšis, pagal Europos Komisijos turimą mokslinę informaciją svarbi to prioritetinio natūralių buveinių tipo palaikymui arba prioritetinės augalų ar gyvūnų rūšies išlikimui;
-
-5) organizuoja, kad kuo greičiau, bet ne vėliau kaip per 6 metus po to, kai pasiūlytą vietovę Europos Komisija patvirtina Europos bendrijos svarbos teritorija, joje būtų nustatyta buveinių apsaugai svarbi teritorija pagal šio straipsnio 5 dalies reikalavimus.
-
-5. Buveinių ir paukščių apsaugai svarbias teritorijas nustato Vyriausybės įgaliota institucija pagal Vyriausybės nustatytą tvarką. Tokios teritorijos nustatomos patvirtinant jų sąrašą, ribas ir nurodant apsaugos prioritetus, atsižvelgiant į teritorijos svarbą palaikant ar atkuriant Europos bendrijos svarbos natūralių buveinių tipų arba Europos bendrijos svarbos rūšių palankią apsaugos būklę ir užtikrinant „Natura 2000“ tinklo vientisumą, taip pat atsižvelgiant į toms vietovėms gresiantį degradavimą ar sunaikinimą. Sprendimas dėl buveinių ir paukščių apsaugai svarbios teritorijos nustatymo Europos bendrijos svarbos teritorijoje arba vietovėje, atitinkančioje paukščių apsaugai svarbios teritorijos atrankos kriterijus, gali būti priimtas, jeigu yra bent viena iš šių sąlygų:
+5. Buveinių ir paukščių apsaugai svarbias teritorijas nustato aplinkos ministras pagal Vyriausybės nustatytą tvarką. Tokios teritorijos nustatomos patvirtinant jų sąrašą, ribas, Europos Bendrijos svarbos natūralių buveinių ir rūšių geros apsaugos būklės kriterijus ir nurodant apsaugos prioritetus, apsaugos tikslus atsižvelgiant į teritorijos svarbą palaikant ar atkuriant Europos Bendrijos svarbos natūralių buveinių tipų arba Europos Bendrijos svarbos rūšių palankią apsaugos būklę ir užtikrinant „Natura 2000“ tinklo vientisumą, taip pat atsižvelgiant į toms vietovėms gresiantį degradavimą ar sunaikinimą. Administracinis sprendimas dėl buveinių ir paukščių apsaugai svarbios teritorijos nustatymo Europos Bendrijos svarbos teritorijoje arba vietovėje, atitinkančioje paukščių apsaugai svarbios teritorijos atrankos kriterijus, gali būti priimamas, jeigu yra bent viena iš šių sąlygų:
 
 1) vietovė yra Lietuvos Respublikos saugomoje teritorijoje;
 
-2) vietovė arba jos dalis nepatenka į Lietuvos Respublikos saugomą teritoriją, tačiau Vyriausybės įgaliota institucija, išanalizavusi vietovėje veiklą reglamentuojančius dokumentus, nustatė, kad reikiamą apsaugą garantuoja vietovei taikomos įstatymų ir kitų teisės aktų nuostatos, teritorijų planavimo dokumentų sprendiniai, su žemės savininkais ar valdytojais sudarytos apsaugos sutartys.
-Straipsnio punkto pakeitimai:
-[Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
+2) vietovė arba jos dalis nepatenka į Lietuvos Respublikos saugomą teritoriją, tačiau išanalizavus veiklą šioje vietovėje reglamentuojančius dokumentus nustatoma, kad reikiamą apsaugą užtikrina vietovei taikomos įstatymų ir kitų teisės aktų nuostatos, teritorijų planavimo dokumentų sprendiniai, su žemės savininkais ar valdytojais sudarytos apsaugos sutartys;
 
-6. Jeigu šio straipsnio 5 dalyje nurodytų sąlygų nėra, buveinių ar paukščių apsaugai svarbi teritorija atitinkamoje vietovėje nustatoma tik šio Įstatymo 23 straipsnyje nustatyta tvarka įsteigus joje Lietuvos Respublikos saugomą teritoriją (parenkant geriausiai atitinkančią saugotinų objektų apsaugos ir tvarkymo poreikius saugomos teritorijos rūšį) arba pakeitus greta esančios Lietuvos Respublikos saugomos teritorijos ribas, arba papildžius reikiamus teritorijų planavimo dokumentus apsaugą numatančiais sprendiniais, arba sudarius apsaugos sutartis su žemės savininkais ar valdytojais. Reikiamos apsaugos vietovei suteikimo veiksmai numatomi ir įgyvendinami pagal Vyriausybės įgaliotos institucijos patvirtintą ir paskelbtą vietovės gamtotvarkos planą.
-Straipsnio dalies pakeitimai:
-[Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
+3) su žemės savininkais yra sudarytos apsaugos sutartys dėl privačios saugomos vietovės.
 
-7. Vyriausybės įgaliota institucija apie nustatytas paukščių apsaugai svarbias teritorijas reikiamą informaciją pateikia Europos Komisijai pagal šios nustatytą formą, kad Europos Komisija galėtų imtis atitinkamų iniciatyvų bendradarbiavimui užtikrinti, kuris būtinas, kad paukščių apsaugai svarbios teritorijos sudarytų nuoseklią visumą, atitinkančią laukinių paukščių rūšių apsaugos reikalavimus europinėje teritorijoje valstybių narių, kurioms taikoma Sutartis dėl Europos Sąjungos veikimo.
-Straipsnio dalies pakeitimai:
-[Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
+6. Jeigu šio straipsnio 5 dalyje nurodytų sąlygų nėra, buveinių ar paukščių apsaugai svarbi teritorija atitinkamoje vietovėje nustatoma tik šio įstatymo 22 straipsnyje nustatyta tvarka įsteigus joje Lietuvos Respublikos saugomą teritoriją (parenkant geriausiai saugotinų objektų apsaugos ir tvarkymo poreikius atitinkančią saugomos teritorijos rūšį) arba pakeitus greta esančios Lietuvos Respublikos saugomos teritorijos ribas, arba papildžius vietovei taikomas įstatymų ir kitų teisės aktų nuostatas, arba papildžius reikiamus teritorijų planavimo dokumentus apsaugą numatančiais sprendiniais, arba sudarius apsaugos sutartis su žemės savininkais ar valdytojais, arba sudarius apsaugos sutartį dėl privačios saugomos vietovės.
 
-8. Vyriausybės įgaliotos institucijos organizuoja, kad būtų nustatytos būtinos apsaugos priemonės buveinių apsaugai svarbioms teritorijoms, ir prireikus įgyvendina atitinkamus tvarkymo dokumentus, parengtus specialiai šioms teritorijoms ar įtrauktus į kitus plėtros planus, ir užtikrina, kad atitinkamais įstatymais, administracinėmis priemonėmis arba su žemės savininkais ir valdytojais sudaromomis apsaugos sutartimis būtų nustatytos apsaugos priemonės, atitinkančios teritorijose esančių Europos bendrijos svarbos natūralių buveinių tipų, augalų ir gyvūnų rūšių ekologinius reikalavimus.
-Straipsnio dalies pakeitimai:
-[Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
+7. Valstybinė saugomų teritorijų tarnyba reikiamą informaciją apie nustatytas paukščių apsaugai svarbias teritorijas pateikia Europos Komisijai pagal šios nustatytą formą, kad Europos Komisija galėtų imtis atitinkamų iniciatyvų siekiant užtikrinti bendradarbiavimą, kuris būtinas, kad paukščių apsaugai svarbios teritorijos sudarytų nuoseklią visumą, atitinkančią laukinių paukščių rūšių apsaugos reikalavimus europinėje teritorijoje valstybių narių, kurioms taikoma Sutartis dėl Europos Sąjungos veikimo.
 
-9. Vyriausybės įgaliotos institucijos imasi priemonių, kad buveinių apsaugai svarbiose teritorijose būtų išvengta natūralių buveinių ir rūšių buveinių blogėjimo ir rūšių, kurių apsaugai buvo nustatytos buveinių apsaugai svarbios teritorijos, trikdymo, jei toks trikdymas galėtų būti reikšmingas, norint palaikyti ar atkurti palankią Europos bendrijos svarbos natūralių buveinių, augalų ir gyvūnų rūšių apsaugos būklę.
+8. Vyriausybės tvirtinamuose Bendrųjų buveinių ar paukščių apsaugai svarbių teritorijų nuostatuose nustatyta tvarka nustatomos būtinos apsaugos priemonės buveinių apsaugai svarbioms teritorijoms, prireikus įgyvendinami atitinkami tvarkymo dokumentai, parengti šioms teritorijoms ar įtraukti į kitus plėtros planus, taip pat užtikrinama, kad atitinkamais įstatymais, administracinėmis priemonėmis ar su žemės savininkais ir valdytojais sudaromomis apsaugos sutartimis arba su žemės savininkais sudaromomis apsaugos sutartimis dėl privačios saugomos vietovės būtų nustatytos apsaugos priemonės, atitinkančios teritorijose esančių Europos Bendrijos svarbos natūralių buveinių tipų, augalų ir gyvūnų rūšių ekologinius reikalavimus.
 
-10. Planai ir projektai, neskirti arba nebūtini buveinių apsaugai svarbios teritorijos tvarkymui, bet galintys ją reikšmingai paveikti individualiai arba kartu su kitais planais ar projektais, turi būti tinkamai vertinami dėl galimo poveikio teritorijai Lietuvos Respublikos planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatyme ar Vyriausybės tvirtinamame Planų ir programų strateginio pasekmių aplinkai vertinimo tvarkos apraše nustatyta tvarka, atsižvelgiant į teritorijos gamtosauginius tikslus. Atsižvelgdamos į poveikio teritorijai vertinimą ir šio straipsnio 11 dalies nuostatas, valstybės ar savivaldybių institucijos ar įstaigos gali pritarti planui ar projektui tik įsitikinusios, kad planas ar projektas neigiamai nepaveiks nagrinėjamos teritorijos vientisumo, ir prireikus išsiaiškinusios visuomenės nuomonę.
+9. Vyriausybės tvirtinamuose Bendrųjų buveinių ar paukščių apsaugai svarbių teritorijų nuostatuose nustatyta tvarka imamasi priemonių, kad buveinių apsaugai svarbiose teritorijose būtų išvengta natūralių buveinių ir rūšių buveinių blogėjimo ir rūšių, kurių apsaugai buvo nustatytos buveinių apsaugai svarbios teritorijos, trikdymo, jeigu jų trikdymas galėtų būti reikšmingas norint palaikyti ar atkurti palankią Europos Bendrijos svarbos natūralių buveinių, augalų ir gyvūnų rūšių apsaugos būklę.
 
-11. Jeigu šio straipsnio 10 dalyje nurodytas planas ar projektas, nepaisant poveikio teritorijai neigiamo įvertinimo ir nesant kitų alternatyvių sprendimų, privalo būti įgyvendintas dėl įpareigojančių svarbesnio visuomenės intereso priežasčių, tarp jų socialinio ir ekonominio pobūdžio, įgyvendinamos visos kompensacinės priemonės, kad bendras „Natura 2000“ tinklo vientisumas būtų išsaugotas. Apie nustatytas kompensacines priemones informuojama Europos Komisija. Kai atitinkamoje teritorijoje yra prioritetinis natūralių buveinių tipas ir (arba) prioritetinė augalų ar gyvūnų rūšis, vieninteliai galimi pateikti motyvai yra susiję su žmonių sveikata ar viešuoju saugumu arba su svarbiomis aplinkai palankiomis pasekmėmis. Dėl galimybės pritaikyti motyvus, susijusius su kitomis, negu nurodyta, įpareigojančiomis svarbesnio visuomenės intereso priežastimis, būtina kreiptis į Europos Komisiją jos nuomonės tokiu klausimu. Kompensacinių priemonių bendram „Natura 2000“ tinklo vientisumui išsaugoti taikymo tvarką ir informacijos apie patvirtintas kompensacines priemones teikimo Europos Komisijai ir kreipimosi į Europos Komisiją dėl jos nuomonės tvarką nustato Vyriausybės įgaliota institucija.
+10. Planai ir projektai, neskirti arba nebūtini buveinių apsaugai svarbiai teritorijai tvarkyti, bet galintys ją reikšmingai paveikti individualiai arba kartu su kitais planais ar projektais, turi būti vertinami dėl galimo poveikio teritorijai Planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatyme ar Vyriausybės tvirtinamame planų ir programų strateginio pasekmių aplinkai vertinimo tvarkos apraše nustatyta tvarka, atsižvelgiant į teritorijos apsaugos tikslus. Atsižvelgdamos į poveikio teritorijai vertinimą ir šio straipsnio 11 dalies nuostatas, valstybės ar savivaldybių institucijos ar įstaigos gali pritarti planui ar projektui tik įsitikinusios, kad planas ar projektas neigiamai nepaveiks nagrinėjamos teritorijos vientisumo, ir prireikus išsiaiškinusios visuomenės nuomonę.
 
-12. Buveinių apsaugai svarbiose teritorijose, kuriose atidėtas nuo Europos bendrijos bendrojo finansavimo priklausomų apsaugos priemonių, nurodytų šio straipsnio 8 dalyje, vykdymas, draudžiama imtis priemonių, galinčių pabloginti šių teritorijų būklę.
+11. Jeigu šio straipsnio 10 dalyje nurodytas planas ar projektas, nors poveikis teritorijai įvertintas neigiamai ir nėra kitų alternatyvių sprendimų, privalo būti įgyvendintas dėl įpareigojančių svarbesnio visuomenės intereso priežasčių, tarp jų – socialinio ir ekonominio pobūdžio, įgyvendinamos visos kompensacinės priemonės, kad bendras „Natura 2000“ tinklo vientisumas būtų išsaugotas. Apie nustatytas kompensacines priemones informuojama Europos Komisija. Kai atitinkamoje teritorijoje yra prioritetinis natūralių buveinių tipas ir (arba) prioritetinė augalų ar gyvūnų rūšis, vieninteliai galimi pateikti motyvai yra susiję su žmonių sveikata, viešuoju saugumu arba su svarbiomis aplinkai palankiomis pasekmėmis. Dėl galimybės pritaikyti motyvus, susijusius su kitomis, negu nurodyta, įpareigojančiomis svarbesnio visuomenės intereso priežastimis, būtina kreiptis į Europos Komisiją jos nuomonės šiuo klausimu. Kompensacinių priemonių bendram „Natura 2000“ tinklo vientisumui išsaugoti taikymo tvarką ir informacijos apie patvirtintas kompensacines priemones teikimo Europos Komisijai ir kreipimosi į Europos Komisiją dėl jos nuomonės tvarką nustato aplinkos ministras.
 
-13. Šio straipsnio 9, 10 ir 11 dalyse nustatyti apsaugos reikalavimai vietovėms pradedami taikyti, kai jas Vyriausybės įgaliota institucija įrašo į vietovių, atitinkančių buveinių apsaugai svarbių teritorijų atrankos kriterijus, sąrašą. Šio straipsnio 4 dalies 4 punkte nurodytu atveju, kai Vyriausybės įgaliota institucija konsultuojasi su Europos Komisija, kol bus priimtas sprendimas dėl vietovės priskyrimo Europos bendrijos svarbos teritorijoms, teritorijai taikomi šio straipsnio 9 dalyje numatyti apsaugos reikalavimai.
+12. Buveinių apsaugai svarbiose teritorijose, kuriose atidėtas nuo Europos Sąjungos bendrojo finansavimo priklausomų apsaugos priemonių, nurodytų šio straipsnio 8 dalyje, vykdymas, draudžiama imtis priemonių, galinčių pabloginti šių teritorijų būklę.
+
+13. Šio straipsnio 9, 10 ir 11 dalyse nustatyti apsaugos reikalavimai vietovėms pradedami taikyti, kai jas aplinkos ministras įrašo į Vietovių, atitinkančių buveinių apsaugai svarbių teritorijų atrankos kriterijus, sąrašą. Šio straipsnio 4 dalies 4 punkte nurodytu atveju, kai Valstybinė saugomų teritorijų tarnyba konsultuojasi su Europos Komisija, kol bus priimtas administracinis sprendimas dėl vietovės priskyrimo Europos Bendrijos svarbos teritorijoms, teritorijai taikomi šio straipsnio 9 dalyje numatyti apsaugos reikalavimai.
 
 14. Šio straipsnio 9, 10 ir 11 dalyse nustatyti apsaugos reikalavimai taikomi ir paukščių apsaugai svarbioms teritorijoms. Laukinių paukščių rūšių buveines teršti ar pažeisti draudžiama ir už paukščių apsaugai svarbių teritorijų ribų.
 
-15. Šio straipsnio 5 dalyje nurodytų sprendimų priėmimo ir 8 ir 9 dalyse nustatytų apsaugos reikalavimų įgyvendinimo tvarką nustato Vyriausybės patvirtinti Bendrieji buveinių ar paukščių apsaugai svarbių teritorijų nuostatai.
+15. Šio straipsnio 5 dalyje nurodytų administracinių sprendimų priėmimo, 8 ir 9 dalyse nustatytų apsaugos reikalavimų įgyvendinimo tvarka, jų turinys ir įgyvendinančios institucijos nustatytos Vyriausybės tvirtinamuose Bendruosiuose buveinių ar paukščių apsaugai svarbių teritorijų nuostatuose.
 
-16. „Natura 2000“ tinklo teritorijose ir už jų ribų stebima laukinių paukščių, Europos bendrijos svarbos natūralių buveinių, augalų ir gyvūnų rūšių apsaugos būklė, intensyviau stebint prioritetinius natūralių buveinių tipus, prioritetines augalų ir gyvūnų rūšis. Stebėjimai organizuojami Lietuvos Respublikos aplinkos monitoringo įstatymo nustatyta tvarka.
+16. „Natura 2000“ tinklo teritorijose ir už jų ribų stebima laukinių paukščių, Europos Bendrijos svarbos natūralių buveinių, augalų ir gyvūnų rūšių apsaugos būklė, intensyviau stebint prioritetinius natūralių buveinių tipus, prioritetines augalų ir gyvūnų rūšis. Stebėjimai organizuojami Lietuvos Respublikos aplinkos monitoringo įstatymo nustatyta tvarka.
 
-Įstatymas papildytas straipsniu:
-[Nr. XI-935](../../pakeitimai/2010/XI-935.md), 2010-06-22, Žin., 2010, Nr. 81-4229 (2010-07-10)
+17. Siekiant apsaugoti draustiniuose, valstybiniuose parkuose, biosferos stebėsenos teritorijose ir jų buferinės apsaugos zonose, nepriskirtose „Natura 2000“ tinklui, esančias Europos Bendrijos svarbos natūralias buveines ir saugomų rūšių buveines, Valstybinės saugomų teritorijų tarnybos vadovas tvirtina šių buveinių plotus ir jie registruojami Lietuvos Respublikos saugomų teritorijų valstybės kadastre.
 
 25 straipsnis. Lietuvos Respublikos saugomų teritorijų valstybės kadastras
 
-1. Saugomų teritorijų apsaugai ir racionaliam tvarkymui organizuoti yra tvarkomas Lietuvos Respublikos saugomų teritorijų valstybės kadastras (duomenų sistema), kurio valdytojas yra Aplinkos ministerija ir kuriame registruojami rezervatai, draustiniai, gamtos paveldo objektai, valstybiniai parkai, pajūrio juosta, biosferos stebėsenos (monitoringo) teritorijos, atkuriamieji ir genetiniai sklypai, valstybinių parkų ir biosferos stebėsenos (monitoringo) teritorijų funkcinio prioriteto zonos, valstybinių rezervatų, valstybinių draustinių, gamtos paveldo objektų, valstybinių parkų, biosferos rezervatų buferinės apsaugos zonos, taip pat tinklo „Natura 2000“ teritorijos. Lietuvos Respublikos saugomų teritorijų valstybės kadastre (duomenų sistemoje) kaupiami ir saugomi, sisteminami, apdorojami duomenys apie nurodytas teritorijas ir jose saugomas gamtos ir nekilnojamąsias kultūros vertybes.
+1. Saugomų teritorijų apsaugai ir racionaliam tvarkymui organizuoti yra tvarkomas Lietuvos Respublikos saugomų teritorijų valstybės kadastras, kurio valdytoja yra Lietuvos Respublikos aplinkos ministerija. Jame registruojami rezervatai, draustiniai, gamtos paveldo objektai, valstybiniai parkai, pajūrio juosta, biosferos stebėsenos teritorijos, atkuriamieji ir genetiniai sklypai, valstybinių parkų ir biosferos stebėsenos teritorijų funkcinio prioriteto zonos, valstybinių rezervatų, valstybinių draustinių, gamtos paveldo objektų, valstybinių parkų, biosferos rezervatų buferinės apsaugos zonos, „Natura 2000“ tinklo teritorijos, Europos Bendrijos svarbos natūralių buveinių ir saugomų rūšių buveinių plotai, taip pat privačios saugomos vietovės. Lietuvos Respublikos saugomų teritorijų valstybės kadastre kaupiami ir saugomi, sisteminami, apdorojami duomenys apie nurodytas teritorijas ir jose saugomas gamtos vertybes, privačiose saugomose vietovėse nustatytas gamtos vertybių, kraštovaizdžio apsaugos, naudojimo ir (ar) tvarkymo priemones.
 
-2. Lietuvos Respublikos saugomų teritorijų valstybės kadastro tvarkytojo funkcijas atlieka Vyriausybės įgaliota institucija. Jo duomenų registravimo bei naudojimo tvarką ir apsaugą nustato Vyriausybė.
-
-3. Lietuvos Respublikos saugomų teritorijų valstybės kadastro (duomenų sistemos) duomenys yra vieši ir teikiami neatlygintinai. Pagal duomenų teikimo sutartis šie duomenys neatlygintinai perduodami susijusiems registrams ir valstybės informacinėms sistemoms.
-TAR pastaba. 3 dalis įsigalioja 2023-01-01.
-
-Straipsnio pakeitimai:
-[Nr. XIII-2186](../../pakeitimai/2019/XIII-2186.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09969
+2. Lietuvos Respublikos saugomų teritorijų valstybės kadastro duomenys yra vieši ir teikiami neatlygintinai. Pagal duomenų teikimo sutartis šie duomenys neatlygintinai perduodami susijusiems registrams ir valstybės informacinėms sistemoms.
 
 26 straipsnis. Saugomų teritorijų ribų žymėjimas
 
-1. Saugomų teritorijų ir jų apsaugos zonų ribos Vyriausybės įgaliotų institucijų teikimu žymimos Žemės kadastro žemėlapiuose, taip pat teritorijų planavimo dokumentuose.
+1. Valstybinių rezervatų, rezervatinių apyrubių, valstybinių draustinių ir valstybinių parkų, biosferos stebėsenos teritorijų, buferinės apsaugos zonų ribos Valstybinės saugomų teritorijų tarnybos teikimu žymimos teritorijų planavimo dokumentuose.
 
-2. Saugomų teritorijų žymėjimo vietovėje tvarką nustato Vyriausybės įgaliotos institucijos.
+2. Saugomų teritorijų ribos žymimos atitinkamais kelio ir (ar) informaciniais ženklais.
+
+3. Dėl privačios saugomos vietovės žymėjimo sutariama apsaugos sutartyje. Privačios saugomos vietovės ribos žymimos informaciniais ženklais, laikantis Valstybinės saugomų teritorijų tarnybos nustatytos rekomenduojamos formos.
 
 27 straipsnis. Saugomų teritorijų apsaugos ir tvarkymo organizavimas
 
-1. Valstybės saugomų teritorijų politikos kryptis nustato Seimas, tvirtindamas Nacionalinę aplinkos apsaugos strategiją ir pagal Teritorijų planavimo įstatymo nuostatas nustatydamas valstybės teritorijos erdvinio vystymo kryptis ir teritorijų naudojimo funkcinius prioritetus.
+1. Valstybinę saugomų teritorijų politiką formuoja Lietuvos Respublikos Seimas, tvirtindamas Nacionalinę aplinkos apsaugos strategiją ir Lietuvos Respublikos teritorijos bendrojo plano koncepciją, kurioje nustatomos ilgalaikės valstybės teritorijos (įskaitant kontinentinį šelfą ir išskirtinę ekonominę zoną Baltijos jūroje) erdvinio vystymo kryptys ir teritorijų naudojimo funkciniai prioritetai.
 
-2. Vyriausybė, vadovaudamasi Seimo nustatytomis valstybės teritorijos erdvinio vystymo kryptimis ir teritorijų naudojimo funkciniais prioritetais, tvirtina saugomų teritorijų sistemos ar jos dalių schemas, šio Įstatymo 23 straipsnyje nurodytais atvejais steigia saugomas teritorijas, tvirtina jų teritorijų planavimo dokumentus, nustato saugomų teritorijų apsaugos reikalavimus ir suteikia atitinkamus įgaliojimus valstybės institucijoms.
+2. Vyriausybė, vadovaudamasi Seimo nustatytomis valstybės ilgalaikėmis teritorijos erdvinio vystymo kryptimis ir teritorijų naudojimo funkciniais prioritetais, tvirtina saugomų teritorijų sistemos ar jos dalių schemas, šio įstatymo 22 straipsnyje nurodytais atvejais steigia saugomas teritorijas, tvirtina jų teritorijų planavimo dokumentus.
 
-3. Vyriausybės įgaliotos valstybės institucijos, atlikdamos saugomų teritorijų valstybinio valdymo funkcijas:
+3. Valstybinių kultūrinių rezervatų, istorinių nacionalinių parkų, valstybinių kultūrinių draustinių ir kultūros paveldo objektų, vietovių apsaugą ir tvarkymą vykdo Lietuvos Respublikos kultūros ministerija per įsteigtas biudžetines įstaigas – valstybinių kultūrinių rezervatų, istorinių nacionalinių parkų direkcijas ir Kultūros paveldo departamentą prie Kultūros ministerijos, kurių savininko teises ir pareigas įgyvendina Kultūros ministerija. Valstybinių kultūrinių rezervatų direkcijų funkcijas gali vykdyti biudžetinės įstaigos – nacionaliniai muziejai, jeigu jie veikia šių rezervatų teritorijose ir jų nuostatuose tokios funkcijos numatytos.
 
-1) šio Įstatymo 23 straipsnyje nustatytais atvejais pagal Vyriausybės suteiktus įgaliojimus steigia saugomas teritorijas, nustato ir keičia jų ribas arba teikia Vyriausybei teisės aktų dėl saugomų teritorijų įsteigimo, jų ribų nustatymo ar pakeitimo projektus;
+4. Valstybės įsteigtų saugomų teritorijų, išskyrus kultūrinius rezervatus, istorinius nacionalinius parkus, valstybinius kultūrinius draustinius, kultūros paveldo objektus ir vietoves, genetiškai vertingoms miško medžių populiacijoms ar jų dalims išsaugoti skirtus valstybinius genetinius draustinius, genetiniams medynams išsaugoti skirtus genetinius sklypus, genetinius medynus, esančius valstybiniuose rezervatuose, valstybiniuose, savivaldybių, valstybinių parkų draustiniuose arba biosferos stebėsenos teritorijose esančiuose draustiniuose, apsaugą ir tvarkymą organizuoja biudžetinė įstaiga Valstybinė saugomų teritorijų tarnyba. Ją steigia Aplinkos ministerija. Valstybinė saugomų teritorijų tarnyba pagal kompetenciją atlieka šias funkcijas:
 
-2) organizuoja su saugomomis teritorijomis susijusį tarptautinį bendradarbiavimą;
+1) įgyvendina saugomų teritorijų politiką, rengia biologinės įvairovės ir kraštovaizdžio apsaugos, ekosistemų atkūrimo priemones ir jas įgyvendina Lietuvos Respublikos teritorijoje;
 
-3) atlieka kitas įstatymuose ir Vyriausybės nutarimuose nustatytas funkcijas.
+2) steigia saugomų teritorijų direkcijas, koordinuoja ir prižiūri jų veiklą, nustato Lietuvos Respublikos teritorijos dalis, kuriose konkrečioms saugomų teritorijų direkcijoms paveda įgyvendinti biologinės įvairovės ir kraštovaizdžio apsaugos, ekosistemų atkūrimo priemones, vykdyti įsteigtų ar nustatytų saugomų teritorijų, taip pat „Natura 2000“ tinklo teritorijų apsaugą ir tvarkymą, metodiškai vadovauja kitų valstybės institucijų arba savivaldybių tarybų įsteigtoms saugomų teritorijų direkcijoms;
 
-4. Valstybės įsteigtų saugomų teritorijų, išskyrus kultūrinius rezervatus, kultūrinius draustinius, istorinius nacionalinius parkus bei kultūros paveldo objektus, apsaugą ir tvarkymą organizuoja biudžetinė įstaiga – Valstybinė saugomų teritorijų tarnyba prie Aplinkos ministerijos. Ją steigia Aplinkos ministerija. Valstybinė saugomų teritorijų tarnyba prie Aplinkos ministerijos steigia saugomų teritorijų direkcijas (biudžetines įstaigas), kontroliuoja, kaip saugomų teritorijų direkcijos užtikrina nustatyto apsaugos ir naudojimo režimo laikymąsi ir saugomų teritorijų planavimo dokumentų įgyvendinimą.
+3) rengia saugomų teritorijų planavimo dokumentus arba organizuoją jų rengimą;
 
-5. Įgyvendindama saugomų teritorijų politiką, Valstybinė saugomų teritorijų tarnyba prie Aplinkos ministerijos pagal kompetenciją atlieka šias funkcijas:
+4) nagrinėja ir derina atitinkamo lygmens teritorijų planavimo dokumentus;
 
-1) organizuoja saugomų teritorijų planavimo dokumentų, reikalingų gamtiniams rezervatams, gamtiniams ir kompleksiniams draustiniams, valstybiniams parkams (išskyrus istorinius nacionalinius parkus), pajūrio juostai, biosferos stebėsenos (monitoringo) teritorijoms, atkuriamiesiems ir genetiniams sklypams steigti ir tvarkyti, buferinės apsaugos zonoms, taip pat tinklo „Natura 2000“ teritorijoms nustatyti, gamtos paveldo objektams skelbti, saugoti ir tvarkyti, rengimą, saugomų teritorijų planavimo dokumentų ir projektų sprendinių įgyvendinimą, dalyvauja nagrinėjant ir derinant atitinkamo lygmens teritorijų planavimo dokumentus;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-2186](../../pakeitimai/2019/XIII-2186.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09969
+5) nagrinėja pasiūlymus steigti ir (ar) nustatyti saugomas teritorijas, keisti jų ribas ir apsaugos režimą;
 
-2) dalyvauja nagrinėjant pasiūlymus šios dalies 1 punkte nurodytoms teritorijoms steigti (nustatyti), gamtos paveldo objektams skelbti, jų riboms ir apsaugos režimui nustatyti ar pakeisti;
+6) prieš steigiant ar nustatant saugomas teritorijas, taip pat „Natura 2000“ tinklo teritorijas, nustato gamtos vertybių reikšmingumą, atlieka ekonominį vertinimą, numato reikalingos nutraukti veiklos (jeigu būtina) kompensavimo, žemės išpirkimo, pažeistų teritorijų atkūrimo išlaidas ir lėšų, reikalingų nurodytoms teritorijoms nustatyti ir joms saugoti, finansavimo šaltinius arba atlieka šiuos darbus rengdama gamtotvarkos planus, tikslines programas, veiksmų planus;
 
-3) prieš steigiant ar nustatant šios dalies 1 punkte nurodytas teritorijas, nustato gamtos vertybių reikšmingumą, atlieka ekonominį vertinimą, numato reikalingos nutraukti veiklos (jeigu tai būtina) kompensavimo, žemės išpirkimo, pažeistų teritorijų atkūrimo išlaidas ir lėšų, reikalingų nurodytoms teritorijoms nustatyti, joms saugoti ir tvarkyti, finansavimo šaltinius arba atlieka išvardytus darbus rengiant saugomų teritorijų specialiojo teritorijų planavimo dokumentus;
+7) informuoja žemės ir kito nekilnojamojo turto savininkus, valdytojus ir naudotojus, kurių žemė ir kitas nekilnojamasis turtas patenka į steigiamos ar nustatomos saugomos teritorijos, „Natura 2000“ tinklo teritorijas apie šio įstatymo 22 straipsnyje valstybės steigiamas ar nustatomas saugomas teritorijas, taip pat „Natura 2000“ tinklo teritorijas;
 
-4) informuoja žemės ir kito nekilnojamojo turto savininkus, valdytojus ir naudotojus apie steigiamas ar nustatomas šios dalies 1 punkte nurodytas teritorijas, skelbiamus gamtos paveldo objektus, apie priimtus sprendimus dėl nurodytų teritorijų įsteigimo ar nustatymo ir dėl gamtos paveldo objektų paskelbimo saugomais;
+8) Vyriausybės nustatyta tvarka sudaro apsaugos sutartis, taip pat apsaugos sutartis dėl privačios saugomos vietovės;
 
-5) organizuoja šiame Įstatyme numatytų apsaugos sutarčių su žemės savininkais ir valdytojais sudarymą;
+9) Neteko galios nuo 2024-07-01
+Straipsnio punkto naikinimas:
+[Nr. XIV-2842](../../pakeitimai/2024/XIV-2350.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12153
 
-6) tvarko teritorijų, nurodytų šios dalies 1 punkte, apskaitą, registruoja jas Lietuvos Respublikos saugomų teritorijų valstybės kadastre, kaupia ir sistemina kitus duomenis apie saugomas teritorijas;
+10) vykdo Aplinkos monitoringo įstatymo nustatyta tvarka Valstybinės aplinkos monitoringo programos stebėsenos priemones biologinės įvairovės ir kraštovaizdžio būklei stebėti, planuoja saugomų teritorijų direkcijų vykdomas stebėsenos priemones ir prižiūri jų įgyvendinimą;
 
-7) teikia Nekilnojamojo turto registro ir Nekilnojamojo turto kadastro tvarkytojui duomenis žemės sklypo kadastro duomenims pakeisti, įrašant specialiąją žemės ir miško naudojimo sąlygą, atitinkančią teisės aktuose ar teritorijų planavimo dokumentuose nustatytus veiklos apribojimus ar kitus reikalavimus, susijusius su teritorijomis, nurodytomis šios dalies 1 punkte, jeigu specialioji žemės naudojimo sąlyga nebuvo įrašyta atkuriant nuosavybės teises į žemę, suteikiant ją naudoti, perleidžiant nuosavybėn neatlygintinai ar parduodant;
-TAR pastaba. 5 dalies 7 punktas netenka galios 2023-01-01.
-Straipsnio punkto pakeitimai:
-[Nr. XIII-2186](../../pakeitimai/2019/XIII-2186.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09969
+11) kaupia, tvarko, sistemina ir analizuoja duomenis apie biologinę įvairovę ir kraštovaizdį, jų būklę, administruoja informacines sistemas, vykdo biologinės įvairovės ir kraštovaizdžio taikomuosius mokslinius tyrimus, teikia visuomenei, Lietuvos Respublikos, užsienio ir tarptautinėms organizacijoms informaciją ir ataskaitas apie biologinę įvairovę ir kraštovaizdį;
 
-8) nagrinėja Vyriausybės nustatyta tvarka planų, programų strateginio pasekmių aplinkai vertinimo dokumentus, Planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymo nustatyta tvarka ūkinės veiklos poveikio aplinkai vertinimo dokumentus (poveikio šios dalies 1 punkte nurodytoms teritorijoms požiūriu), taip pat koordinuoja saugomų teritorijų direkcijų Vyriausybės įgaliotos institucijos nustatyta tvarka atliekamus vertinimus veiklų, dėl kurių leistinumo draustiniuose ar valstybiniuose parkuose nusprendžiama atlikus jų poveikio kraštovaizdžiui, gamtos ir nekilnojamosioms kultūros vertybėms įvertinimą;
+12) nagrinėja Vyriausybės nustatyta tvarka planų, programų strateginio pasekmių aplinkai vertinimo dokumentus, Planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatyme nustatyta tvarka ūkinės veiklos poveikio aplinkai vertinimo dokumentus, vertina aplinkos ministro nustatyta tvarka planų, programų ir planuojamos ūkinės veiklos poveikio „Natura 2000“ tinklo teritorijoms reikšmingumą, konsultuoja saugomų teritorijų direkcijas dėl jų atliekamų vertinimų veiklų, dėl kurių leistinumo draustiniuose ar valstybiniuose parkuose nusprendžiama atlikus jų poveikio kraštovaizdžiui, gamtos ir nekilnojamosioms kultūros vertybėms įvertinimą;
 
-9) koordinuoja Aplinkos monitoringo įstatymo nustatyta tvarka vykdomos Valstybinės aplinkos monitoringo programos stebėsenos priemones, įgyvendinamas šios dalies 1 punkte nurodytose teritorijose kraštovaizdžio ir gamtos vertybių būklei stebėti, organizuoja taikomuosius mokslinius tyrimus, būklės vertinimą, koordinuoja šioje srityje saugomų teritorijų direkcijų veiklą, reguliariai skelbia visuomenei šių saugomų teritorijų būklės ataskaitas;
+13) teikia siūlymus dėl žemės ūkio ir kaimo plėtros rengiamų priemonių, kad būtų išsaugota biologinės įvairovės ir kraštovaizdžio būklė, atkurtos ekosistemos;
 
-10) organizuoja ir koordinuoja veiklą, susijusią su lankytojų centrų, lauko informacinės sistemos ir infrastruktūros lankytojams įrengimu, paveldo objektų tvarkymu ir pritaikymu lankymui;
+14) tvarko Lietuvos Respublikos saugomų teritorijų valstybės kadastrą;
 
-11) rengia paraiškas valstybės, Europos Sąjungos struktūrinės paramos, tarptautinių ir kitų fondų paramai gauti, įgyvendina ir administruoja projektus, finansuojamus šių fondų paramos lėšomis;
+15) įgyvendina saugomose teritorijose pažintinio turizmo, racionalaus gamtos išteklių naudojimo, saugomų teritorijų pritaikymo lankymui, rekreaciniam naudojimui skatinimo priemones, įrengia saugomų teritorijų lauko informacinę sistemą, gamtos mokyklas, lankytojų centrus ir kitus objektus lankytojams;
 
-12) organizuodama šios dalies 1 punkte nurodytų teritorijų apsaugą ir tvarkymą, kontroliuoja saugomų teritorijų direkcijų veiklą užtikrinant nustatyto apsaugos ir naudojimo režimo laikymąsi bei saugomų teritorijų planavimo dokumentų įgyvendinimą, saugomų teritorijų direkcijoms (išskyrus pagal šio straipsnio 6 dalies nuostatas Kultūros ministerijos įsteigtas arba pagal šio straipsnio 7 dalies nuostatas savivaldybių tarybų įsteigtas saugomų teritorijų direkcijas) priskiria saugoti ir tvarkyti rezervatines apyrubes, valstybinius draustinius, gamtos paveldo objektus, biosferos poligonus, atkuriamuosius ir genetinius sklypus, taip pat tinklo „Natura 2000“ teritorijas, metodiškai vadovauja kitų valstybės institucijų arba savivaldybių tarybų įsteigtoms saugomų teritorijų direkcijoms;
+16) rengia įvairių visuomenės grupių ekologinio švietimo priemones, jas įgyvendina, užtikrina informacijos sklaidą, rengia saugomų teritorijų direkcijų valstybės tarnautojų ir darbuotojų mokymus, kvalifikacijos kėlimą;
 
-13) steigia saugomų teritorijų direkcijas, kontroliuoja, kaip saugomų teritorijų direkcijos užtikrina nustatyto apsaugos ir naudojimo režimo laikymąsi ir saugomų teritorijų planavimo dokumentų įgyvendinimą;
+17) informuoja ir konsultuoja žemės savininkus, valdytojus, naudotojus, kitus fizinius, juridinius asmenis ir subjektus, neturinčius juridinio asmens statuso, tačiau turinčius civilinį teisnumą, saugomų teritorijų apsaugos, saugomų teritorijų planavimo, biologinės įvairovės ir kraštovaizdžio apsaugos, tvarkymo ir ekosistemų atkūrimo priemonių rengimo ir įgyvendinimo, žaliosios infrastruktūros planavimo ir veiklos paviršinių vandens telkinių apsaugos zonoje reglamentavimo, gamtinio karkaso planavimo ir veiklos jame leistinumo klausimais;
 
-14) koordinuoja valstybinių gamtinių rezervatų valstybinių miškų tvarkymą;
+18) rengia paraiškas gauti valstybės, Europos Sąjungos struktūrinę paramą, tarptautinių ir kitų fondų paramą, įgyvendina ir administruoja projektus, finansuojamus šių fondų lėšomis;
 
-15) tvirtina saugomų teritorijų direkcijų teikiamų mokamų paslaugų įkainius;
+19) nustato Valstybinės saugomų teritorijų tarnybos ir saugomų teritorijų direkcijų teikiamų mokamų paslaugų lankytojams kainas;
 
-16) dalyvauja nagrinėjant teisės aktų, susijusių su šios dalies 1 punkte nurodytomis teritorijomis, projektus, dalyvauja rengiant įgyvendinamųjų teisės aktų projektus, organizuoja teisės aktų reikalavimų įgyvendinimą;
+20) vykdo kituose įstatymuose ir teisės aktuose, Valstybinės saugomų teritorijų tarnybos nuostatuose nustatytas funkcijas.
 
-17) užtikrina informacijos sklaidą, teikia informaciją apie saugomų teritorijų būklę, apsaugą ir tvarkymą;
+5. Saugomų teritorijų direkcijos – biudžetinės įstaigos, vykdydamos saugomų teritorijų apsaugą ir tvarkymą, įgyvendindamos biologinės įvairovės ir kraštovaizdžio apsaugos, tvarkymo ir ekosistemų atkūrimo priemones joms priskirtoje Lietuvos Respublikos teritorijos dalyje arba konkrečioje saugomoje teritorijoje, pagal kompetenciją atlieka šias funkcijas:
 
-18) organizuoja įvairių visuomenės grupių švietimą, mokymus bei saugomų teritorijų direkcijų valstybės tarnautojų ir darbuotojų mokymus bei jų kvalifikacijos tobulinimą;
+1) saugo, tvarko saugomas teritorijas ar organizuoja tvarkymą saugomose teritorijose, jų buferinės apsaugos zonose, priskirtose saugomose teritorijose ir „Natura 2000“ tinklo teritorijose, įgyvendina saugomų teritorijų planavimo dokumentuose numatytas apsaugos priemones;
 
-19) nagrinėja juridinių ir fizinių asmenų prašymus, pasiūlymus, pareiškimus ir skundus, konsultuoja kitas institucijas saugomų teritorijų planavimo, apsaugos ir tvarkymo klausimais, bendradarbiauja su valstybės ir savivaldybių institucijomis bei įstaigomis, bendruomenėmis, nevyriausybinėmis organizacijomis;
+2) vykdo prevencinę veiklą saugomų teritorijų, priskirtų saugomų teritorijų ir „Natura 2000“ tinklo teritorijų, apsaugos ir naudojimo režimo pažeidimams išvengti;
 
-20) atlieka kitas įstatymuose, kituose teisės aktuose ir savo nuostatuose nustatytas funkcijas.
+3) įgyvendina biologinės įvairovės, kraštovaizdžio apsaugos ir ekosistemų atkūrimo priemones;
 
-6. Valstybinių kultūrinių rezervatų ir istorinių nacionalinių parkų, valstybinių kultūrinių draustinių ir kultūros paveldo objektų apsaugą ir tvarkymą organizuoja Kultūros ministerija per įsteigtas biudžetines įstaigas – valstybinių kultūrinių rezervatų ir istorinių nacionalinių parkų direkcijas, kurių savininko teises ir pareigas įgyvendina Kultūros ministerija. Valstybinių kultūrinių rezervatų direkcijų funkcijas gali vykdyti biudžetinės įstaigos – nacionaliniai muziejai, jeigu jie veikia šių rezervatų teritorijose ir jų nuostatuose yra numatytos tokios funkcijos.
+4) atlieka biologinės įvairovės ir kraštovaizdžio būklės, lankytojų stebėseną ir taikomuosius mokslinius tyrimus, susijusius su kraštovaizdžio ir biologinės įvairovės išsaugojimu, rekreacine ir kita veikla, kaupia informaciją ir analizuoja duomenis apie kraštovaizdžio kompleksų, gamtos ir kultūros paveldo objektų apsaugą, teritorijos rekreacinį naudojimą ir kitas sritis;
 
-7. Regioninių parkų direkcijas taip pat gali steigti savivaldybių tarybos. Apsaugos ir tvarkymo veiklą savivaldybių draustiniuose ir savivaldybių paveldo objektuose organizuoja savivaldybės.
+5) nustatyta tvarka rengia ir derina teritorijų planavimo dokumentų projektus, Statybos įstatymą įgyvendinančių teisės aktų numatytais atvejais derina statinių projektus (projektinius pasiūlymus), teikia išvadas dėl planuojamos ūkinės veiklos poveikio saugomoms teritorijoms, nustato planuojamos ūkinės veiklos poveikio „Natura 2000“ tinklo teritorijoms reikšmingumą, atlieka vertinimus veiklų, dėl kurių leistinumo draustiniuose ar valstybiniuose parkuose nusprendžiama atlikus jų poveikio kraštovaizdžiui, gamtos ir nekilnojamosioms kultūros vertybėms įvertinimą;
 
-8. Apsaugos ir tvarkymo veiklą valstybiniuose rezervatuose, valstybiniuose parkuose ir biosferos rezervatuose įgyvendina saugomų teritorijų direkcijos – biudžetinės įstaigos. Saugomų teritorijų direkcijos pagal kompetenciją atlieka šias funkcijas:
+6) rengia gamtotvarkos planus, tikslines programas, veiksmų planus;
 
-1) atlieka kraštovaizdžio ir gamtos vertybių stebėseną (monitoringą) ir taikomuosius mokslinius tyrimus, susijusius su kraštovaizdžio ir biologinės įvairovės bei kultūros paveldo objektų išsaugojimu, rekreacine ir kita veikla, kaupia informaciją kraštovaizdžio kompleksų, gamtos ir kultūros paveldo objektų apsaugos, teritorijos rekreacinio naudojimo ir kitose srityse;
+7) informuoja ir konsultuoja žemės savininkus, valdytojus, naudotojus, kitus fizinius, juridinius asmenis ir subjektus, neturinčius juridinio asmens statuso, tačiau turinčius civilinį teisnumą, saugomų teritorijų apsaugos, biologinės įvairovės ir kraštovaizdžio apsaugos, tvarkymo ir ekosistemų atkūrimo priemonių įgyvendinimo klausimais, teikia siūlymus dėl kraštovaizdžio ir biologinei įvairovei palankių žemės ūkio priemonių įgyvendinimo;
 
-2) saugo ir tvarko kraštovaizdžio, gamtos ir nekilnojamąsias kultūros vertybes;
+8) Vyriausybės nustatyta tvarka sudaro apsaugos sutartis;
 
-3) rengia saugomų teritorijų strateginio planavimo dokumentus;
+9) rengia ir (arba) įgyvendina projektus, finansuojamus valstybės, Europos Sąjungos struktūrinės paramos, tarptautinių ir kitų fondų lėšomis;
 
-4) skatina pažintinį turizmą, racionalų gamtos išteklių naudojimą, teritorijos ar jos atitinkamų dalių pritaikymą lankymui, rekreacinį naudojimą, tvarkymą ir nuolatinę priežiūrą, organizuoja saugomos teritorijos lankytojų aptarnavimą;
+10) įgyvendina saugomose teritorijose pažintinio turizmo, racionalaus gamtos išteklių naudojimo, saugomų teritorijų pritaikymo lankymui, rekreaciniam naudojimui skatinimo priemones, įrengia gamtos mokyklas, lankytojų centrus ir kitus lankytojams skirtus objektus, aptarnauja juose lankytojus;
 
-5) pagal kompetenciją įgyvendina saugomų teritorijų planavimo dokumentuose numatytas priemones;
+11) valstybiniuose parkuose rengia ir vykdo ekologinio švietimo programas, organizuoja šviečiamuosius renginius;
 
-6) organizuoja ir (ar) vykdo saugomų buveinių ir rūšių apsaugos priemones, įgyvendina specialias apsaugos ir tvarkymo priemones direkcijai priskirtose rezervatinėse apyrubėse, valstybiniuose draustiniuose, paveldo objektuose, biosferos poligonuose, atkuriamuosiuose ir genetiniuose sklypuose, taip pat tinklo „Natura 2000“ teritorijose, teikia duomenis Saugomų rūšių informacinei sistemai apie saugomas rūšis, jų augavietes ir radavietes;
+12) atlieka kitas saugomų teritorijų direkcijų nuostatuose nustatytas funkcijas.
 
-7) vykdo prevencinę veiklą saugomos teritorijos apsaugos ir naudojimo tvarkos pažeidimams išvengti;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-3199](../../pakeitimai/2020/XIII-3199.md), 2020-06-26, paskelbta TAR 2020-07-09, i. k. 2020-15392
+6. Valstybinė miškų tarnyba vykdo genetiškai vertingoms miško medžių populiacijoms ar jų dalims išsaugoti skirtų genetinių draustinių, genetiniams medynams išsaugoti skirtų genetinių sklypų, genetinių medynų, esančių valstybiniuose rezervatuose, valstybiniuose, savivaldybių, valstybinių parkų draustiniuose arba biosferos stebėsenos teritorijose esančiuose draustiniuose, apsaugą, stebėseną, kaupia, analizuoja ir teikia visuomenei informaciją apie šiose teritorijose saugomų vertybių būklę.
 
-8) rengia, įgyvendina, administruoja, dalyvauja įgyvendinant ir administruojant projektus, finansuojamus valstybės, Europos Sąjungos struktūrinės paramos, tarptautinių ir kitų fondų lėšomis;
+7. Regioninių parkų direkcijas gali steigti savivaldybių tarybos. Saugomų teritorijų planavimo dokumentų, reikalingų savivaldybių draustiniams ir savivaldybių paveldo objektams steigti ir saugoti, rengimą, saugomų teritorijų planavimo dokumentų ir projektų sprendinių įgyvendinimą organizuoja savivaldybės.
 
-9) dalyvauja rengiant ir derinant teritorijų planavimo dokumentų ir statinių projektus ir nustatant planuojamos ūkinės veiklos poveikio saugomoms teritorijoms ir tinklo „Natura 2000“ teritorijoms reikšmingumą, taip pat Vyriausybės įgaliotos institucijos nustatyta tvarka atlieka vertinimus veiklų, dėl kurių leistinumo draustiniuose ar valstybiniuose parkuose nusprendžiama atlikus jų poveikio kraštovaizdžiui, gamtos ir nekilnojamosioms kultūros vertybėms įvertinimą;
+8. Apsaugos ir tvarkymo veiklai konkrečiame valstybiniame parke ar biosferos rezervate koordinuoti sudaroma jungtinė taryba iš atitinkamos saugomos teritorijos direkcijos, savivaldybių, kurių teritorijose yra valstybinis parkas ar biosferos rezervatas, institucijų, regionuose veikiančių aplinkos apsaugos, kultūros paveldo institucijų teritorinių padalinių, miškų urėdijos, valstybiniame parke ar biosferos rezervate veikiančių vietos bendruomenių ir nevyriausybinių organizacijų atstovų. Jungtinėje taryboje gali būti kitų valstybės ir savivaldybių institucijų ir įstaigų atstovų. Jungtinės tarybos personalinę sudėtį tvirtina saugomos teritorijos ar saugomų teritorijų direkcijos steigėjas. Jungtinės tarybos sudarymo tvarką nustato ir jos veiklos aprašą tvirtina aplinkos ministras ir kultūros ministras. Jungtinė taryba svarsto ir teikia pasiūlymus dėl rengiamų planavimo schemų (ribų ir tvarkymo planų), jų sprendinių įgyvendinimo, saugomų teritorijų apsaugos ir tvarkymo.
 
-10) informuoja visuomenę apie saugomos teritorijos kraštovaizdžio būklę, rengiamas tikslines programas bei taikomas apsaugos ir tvarkymo priemones, numatomus apsaugos ir naudojimo režimo pakeitimus;
+9. Valstybinių rezervatų, valstybinių parkų ir biosferos rezervatų moksliniams tyrimams, stebėjimams ir muziejiniam darbui koordinuoti, svarbiausiems teritorijų planavimo ir (ar) architektūriniams sprendiniams nagrinėti gali būti sudaromos mokslinės ar patariamosios konsultacinės tarybos iš kompetentingų kraštovaizdžio, biologinės įvairovės ir kultūros paveldo apsaugos, architektūros, rekreacijos organizavimo, socialinės ir ekonominės srities specialistų.
 
-11) organizuoja paslaugų, susijusių su direkcijos veiklos tikslų ir funkcijų įgyvendinimu, teikimą;
-
-12) teikia informaciją ir konsultuoja savo kompetencijos klausimais saugomos teritorijos žemės savininkus, valdytojus, naudotojus, kitus fizinius ir juridinius asmenis;
-
-13) organizuoja švietėjiškus, kultūrinius renginius, propaguoja ir remia krašto materialios ir dvasinės kultūros paveldą, jo apsaugą;
-
-14) kartu su švietimo įstaigomis rengia ir vykdo jaunimo ir suaugusiųjų švietimo programas aplinkos ir paveldo apsaugos, kultūros srityse;
-
-15) bendradarbiauja su valstybės ir savivaldybių institucijomis, taip pat vietos bendruomenėmis, nevyriausybinėmis organizacijomis;
-
-16) pagal kompetenciją palaiko ryšius su atitinkamomis užsienio valstybių institucijomis ir tarptautinėmis organizacijomis;
-
-17) atlieka kitas įstatymų ir kitų teisės aktų jai pavestas funkcijas.
-
-9. Apsaugos ir tvarkymo veiklai valstybiniame parke ar biosferos rezervate koordinuoti sudaroma jungtinė taryba iš saugomos teritorijos direkcijos, savivaldybių, kurių teritorijose yra valstybinis parkas ar biosferos rezervatas, institucijų, regionuose veikiančių aplinkos apsaugos, kultūros paveldo institucijų teritorinių padalinių, miškų urėdijos, valstybiniame parke ar biosferos rezervate veikiančių vietos bendruomenių ir nevyriausybinių organizacijų atstovų. Jungtinėje taryboje gali būti kitų valstybės ir savivaldybių institucijų ir įstaigų atstovų. Jungtinės tarybos personalinę sudėtį tvirtina saugomos teritorijos direkcijos steigėjas. Jungtinės tarybos sudarymo tvarką nustato ir veiklos aprašą tvirtina Vyriausybės įgaliotos institucijos. Valstybinio parko ar biosferos rezervato jungtinė taryba svarsto ir teikia pasiūlymus saugomos teritorijos direkcijai ir jos steigėjui dėl parengto valstybinio parko ar biosferos rezervato planavimo schemos (ribų ir tvarkymo planų) projekto ir kitais svarbiausiais valstybinio parko apsaugos ir tvarkymo organizavimo klausimais.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-2638](../../pakeitimai/2019/XIII-2638.md), 2019-12-10, paskelbta TAR 2019-12-19, i. k. 2019-20660
-
-10. Valstybinių rezervatų, valstybinių parkų ir biosferos rezervatų moksliniams tyrimams, stebėjimams ir muziejiniam darbui koordinuoti, svarbiausiems teritorijų planavimo ir (ar) architektūriniams sprendiniams nagrinėti gali būti sudaromos mokslinės ar kitos patariamosios konsultacinės tarybos, pagal kompetenciją atstovaujamos kraštovaizdžio, biologinės įvairovės ir kultūros paveldo apsaugos, architektūros, rekreacijos organizavimo bei socialinės ir ekonominės srities specialistų.
-
-11. Pagal kompetenciją specialias apsaugos ir tvarkymo priemones tinklo „Natura 2000“ teritorijose įgyvendina miškų urėdija, savivaldybių ir kitos institucijos.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-2638](../../pakeitimai/2019/XIII-2638.md), 2019-12-10, paskelbta TAR 2019-12-19, i. k. 2019-20660
-
-12. Ekologinės apsaugos zonų priežiūrą vykdo institucijos, atsakingos už šių zonų nustatymą.
-
-Straipsnio pakeitimai:
-[Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
+10. Pagal kompetenciją specialias apsaugos ir tvarkymo priemones saugomose teritorijose, įskaitant „Natura 2000“ tinklo teritorijas, įgyvendina valstybinių miškų valdytojai, kitos valstybės ir (ar) savivaldybių institucijos.
 
 28 straipsnis. Saugomų teritorijų planavimas
 
-1. Saugomos teritorijos tvarkomos ir veikla jose plėtojama pagal bendruosius planus ir specialiojo teritorijų planavimo dokumentus ir jais nustatomus reglamentus, parengtus vadovaujantis Teritorijų planavimo įstatymo ir Statybos įstatymo nuostatomis, taip pat pagal saugomų teritorijų strateginio planavimo dokumentus.
+1. Saugomos teritorijos tvarkomos ir veikla jose plėtojama pagal bendruosius planus ir specialiojo teritorijų planavimo dokumentus ir jais nustatomus reglamentus, parengtus vadovaujantis Teritorijų planavimo įstatymo ir Statybos įstatymo nuostatomis, taip pat pagal gamtotvarkos planus, tikslines programas, veiksmų planus.
 
 2. Planuojant saugomų teritorijų sistemą, jos dalis ar atskiras saugomas teritorijas rengiami šie teritorijų planavimo dokumentai:
 
-1) saugomų teritorijų sistemos ar jos dalių schemos – rengiamos saugomų teritorijų sistemos arba jos dalių plėtros bendrajai strategijai nustatyti;
+1) saugomų teritorijų sistemos ar jos dalių schemos (rengiamos saugomų teritorijų sistemos ar jos dalių plėtros bendrajai strategijai nustatyti);
 
-2) valstybinių ir savivaldybių draustinių, rezervatinių apyrubių, atkuriamųjų ir genetinių sklypų ribų planai – rengiami šioms saugomoms teritorijoms steigti, jų riboms nustatyti ar keisti;
+2) valstybinių ir savivaldybių draustinių, rezervatinių apyrubių, atkuriamųjų ir genetinių sklypų ribų planai (rengiami šioms saugomoms teritorijoms steigti, jų riboms nustatyti ar keisti);
 
-3) biosferos poligonų ribų planai – rengiami biosferos poligonams steigti, jų riboms ir funkcinio prioriteto zonų riboms nustatyti ar joms keisti;
+3) biosferos poligonų ribų planai (rengiami biosferos poligonams steigti, jų riboms ir funkcinio prioriteto zonų riboms nustatyti ar joms keisti);
 
-4) valstybinių parkų, valstybinių rezervatų ir biosferos rezervatų planavimo schemos (ribų ir tvarkymo planai) – rengiamos (rengiami) šioms saugomoms teritorijoms steigti ir (ar) veiklai jose vykdyti. Šiose planavimo schemose (ribų ir tvarkymo planuose) nustatomos atitinkamos saugomos teritorijos ribos, funkcinio prioriteto zonų, įskaitant kultūrinius draustinius ar kultūros paveldo vietoves, ribos, kraštovaizdžio apsaugai ir naudojimui reguliuoti skirtos kraštovaizdžio tvarkymo zonos ir jų reglamentai, gamtos ir kultūros paveldo objektų apsaugos ir tvarkymo kryptys bei priemonės, kultūros paveldo kompleksinių objektų (jeigu kultūros paveldo kompleksiniams objektams kultūros ministro ir aplinkos ministro nustatyta tvarka rengiami nekilnojamojo kultūros paveldo apsaugos specialiojo teritorijų planavimo dokumentai) ir kultūros paveldo vietovių nekilnojamojo kultūros paveldo apsaugos ir veiklos plėtojimo paveldosaugos reikalavimai, taip pat kraštovaizdžio formavimo, rekreacinės infrastruktūros kūrimo ir kitos tvarkymo priemonės. Kai valstybiniuose ir savivaldybių draustiniuose reikia nustatyti kraštovaizdžio tvarkymo zonas ir jų reglamentus, valstybiniuose draustiniuose esančių kultūros paveldo vietovių ir kultūros paveldo kompleksinių objektų (jeigu kultūros paveldo kompleksiniams objektams kultūros ministro ir aplinkos ministro nustatyta tvarka rengiami nekilnojamojo kultūros paveldo apsaugos specialiojo teritorijų planavimo dokumentai) teritorijų ribas ir apsaugos bei veiklos plėtojimo paveldosaugos reikalavimus, rengiami šių draustinių tvarkymo planai, kuriuos pagal kompetenciją tvirtina Vyriausybės įgaliotos institucijos arba savivaldybių tarybos.;
+4) valstybinių parkų ir biosferos rezervatų planavimo schemos (ribų ir tvarkymo planai) (rengiamos (-i) šioms saugomoms teritorijoms steigti ir (ar) veiklai jose vykdyti). Šiose planavimo schemose (ribų ir tvarkymo planuose) nustatomos atitinkamos saugomos teritorijos ribos, funkcinio prioriteto zonų, įskaitant kultūrinius draustinius ar kultūros paveldo vietoves, ribos, kraštovaizdžio apsaugai ir naudojimui reguliuoti skirtos kraštovaizdžio tvarkymo zonos ir jų reglamentai, gamtos ir nekilnojamojo kultūros paveldo teritorinių kompleksų ir objektų apsaugos ir tvarkymo kryptys bei priemonės, nekilnojamojo kultūros paveldo kompleksinių objektų ir kultūros paveldo vietovių nekilnojamojo kultūros paveldo apsaugos ir veiklos plėtojimo paveldosaugos reikalavimai, taip pat kraštovaizdžio formavimo, rekreacinės infrastruktūros kūrimo ir kitos tvarkymo priemonės;
+
+5) valstybinių rezervatų planavimo schemos (ribų ir tvarkymo planai) (rengiamos (-i) jiems steigti ir veiklai juose vykdyti). Šiose planavimo schemose (ribų ir tvarkymo planuose) nustatomos valstybinio rezervato ribos, kraštovaizdžio apsaugai ir naudojimui reguliuoti skirtos kraštovaizdžio tvarkymo zonos ir jų reglamentai, gamtos ir nekilnojamojo kultūros paveldo teritorinių kompleksų ir objektų apsaugos ir tvarkymo kryptys bei priemonės, nekilnojamojo kultūros paveldo kompleksinių objektų ir kultūros paveldo vietovių nekilnojamojo kultūros paveldo apsaugos ir veiklos plėtojimo paveldosaugos reikalavimai, taip pat kraštovaizdžio formavimo ir kitos tvarkymo priemonės;
+
+6) draustinių tvarkymo planai (rengiami, kai valstybiniuose ar savivaldybių draustiniuose reikia nustatyti kraštovaizdžio tvarkymo zonas ir jų reglamentus, valstybiniuose draustiniuose esančių nekilnojamojo kultūros paveldo kompleksinių objektų teritorijų ribas ir apsaugos bei veiklos plėtojimo paveldosaugos reikalavimus). Draustinių tvarkymo planus pagal kompetenciją tvirtina aplinkos ministras, kultūros ministras ar savivaldybių tarybos;
+
+7) pajūrio juostos žemyninės dalies tvarkymo planas (rengiamas pajūrio juostos žemyninės dalies riboms ir kraštovaizdžio tvarkymo zonoms joje nustatyti ir keisti). Pajūrio juostos žemyninės dalies tvarkymo planą tvirtina aplinkos ministras.
 Straipsnio punkto pakeitimai:
-[Nr. XIII-2095](../../pakeitimai/2018/XIII-1503--2019-05-01.md), 2019-04-26, paskelbta TAR 2019-04-30, i. k. 2019-07052
+[Nr. XIV-2842](../../pakeitimai/2024/XIV-2350.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12153
 
-5) pajūrio juostos žemyninės dalies tvarkymo planas – rengiamas pajūrio juostos žemyninės dalies riboms ir kraštovaizdžio tvarkymo zonoms joje nustatyti ir keisti.
-Papildyta straipsnio punktu:
-[Nr. XIII-2186](../../pakeitimai/2019/XIII-2186.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09969
+3. Gamtos paveldo objektui paskelbti saugomu objektu Valstybinės saugomų teritorijų tarnybos vadovo nustatyta tvarka parengiama gamtos paveldo objekto schema, kurioje nustatomos gamtos paveldo objekto teritorijos ir jo buferinės apsaugos zonos bei pozonių (jeigu nustatoma) ribos.
 
-3. Gamtos paveldo objektui paskelbti saugomu objektu Vyriausybės įgaliotos institucijos nustatyta tvarka parengiama gamtos paveldo objekto schema, kurioje pažymima gamtos paveldo objekto buvimo vieta (kai gamtos paveldo objektas yra riedulys, medis ar kitas taškinis objektas) arba nustatomos gamtos paveldo objekto teritorijos ribos (kai gamtos paveldo objektui apibūdinti reikia nurodyti jo užimamą plotą).
+4. Šio straipsnio 2 dalyje nurodyti saugomų teritorijų planavimo dokumentai rengiami, koreguojami, keičiami, derinami, tikrinami ir tvirtinami vadovaujantis šiuo įstatymu, Teritorijų planavimo įstatymu, aplinkos ir kultūros ministrų patvirtintomis Saugomų teritorijų specialiųjų planų rengimo taisyklėmis, reglamentuojančiomis saugomų teritorijų specialiųjų planų struktūrą, jų organizavimo, rengimo, koregavimo, keitimo, derinimo, tikrinimo, tvirtinimo tvarką ir kraštovaizdžio tvarkymo zonų nustatymo principus, jų apsaugos reikalavimus. Šio straipsnio 2 dalyje nurodyti teritorijų planavimo dokumentai priskiriami:
 
-4. Šio straipsnio 2 dalyje nurodyti saugomų teritorijų planavimo dokumentai rengiami, koreguojami, keičiami, derinami, tikrinami ir tvirtinami vadovaujantis šiuo Įstatymu, Teritorijų planavimo įstatymu, Vyriausybės įgaliotų institucijų patvirtintomis Saugomų teritorijų specialiųjų planų rengimo taisyklėmis, reglamentuojančiomis saugomų teritorijų specialiųjų planų struktūrą, jų organizavimo, rengimo, koregavimo, keitimo, derinimo, tikrinimo, tvirtinimo tvarką.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-2095](../../pakeitimai/2018/XIII-1503--2019-05-01.md), 2019-04-26, paskelbta TAR 2019-04-30, i. k. 2019-07052
+1) valstybės lygmens teritorijų planavimo dokumentams – saugomų teritorijų sistemos ar jos dalių schemos, pajūrio juostos žemyninės dalies tvarkymo planas;
 
-5. Rengiant valstybinių rezervatų, biosferos rezervatų ir valstybinių parkų planavimo schemas (ribų ir tvarkymo planus) ir pajūrio juostos žemyninės dalies tvarkymo planą, vadovaujamasi saugomų teritorijų tipiniu apsaugos reglamentu.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-2186](../../pakeitimai/2019/XIII-2186.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09969
+2) savivaldybės lygmens teritorijų planavimo dokumentams – valstybinių draustinių ribų ir tvarkymo planai, biosferos poligonų ribų planai, valstybinių parkų, valstybinių rezervatų ir biosferos rezervatų planavimo schemos (ribų ir tvarkymo planai);
 
-6. Rengiant planavimo schemas (ribų ir tvarkymo planus) naujiems valstybiniams rezervatams, biosferos rezervatams ir valstybiniams parkams, ribų planus valstybiniams ir savivaldybių draustiniams ir biosferos poligonams steigti, atliekamas ekonominis vertinimas, numatomos kompensavimo už reikalingą nutraukti veiklą (jeigu tai būtina), žemės išpirkimo (pirkimo pagal Lietuvos Respublikos viešųjų pirkimų įstatyme arba Lietuvos Respublikos pirkimų, atliekamų vandentvarkos, energetikos, transporto ar pašto paslaugų srities perkančiųjų subjektų, įstatyme nustatytą tvarką arba žemės paėmimo visuomenės poreikiams pagal Žemės įstatyme nustatytą procedūrą), pažeistų teritorijų atkūrimo išlaidos ir saugomai teritorijai steigti ir išlaikyti reikalingų lėšų šaltiniai. Kai saugomos teritorijos reikiamos apsaugos negalima užtikrinti teisės aktais ar saugomų teritorijų tipiniu apsaugos reglamentu, steigiamo valstybinio parko ir biosferos rezervato planavimo schemoje (ribų ir tvarkymo plane) gali būti nurodyti papildomi kraštovaizdžio apsaugos, naudojimo ir tvarkymo reikalavimai.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-337](../../pakeitimai/2017/XIII-337.md), 2017-05-02, paskelbta TAR 2017-05-04, i. k. 2017-07560
-[Nr. XIII-2186](../../pakeitimai/2019/XIII-2186.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09969
+3) vietovės lygmens teritorijų planavimo dokumentams – rezervatinių apyrubių, atkuriamųjų ir genetinių sklypų ribų planai.
 
-7. Inžinerinė ir socialinė infrastruktūra saugomose teritorijose numatoma rengiant kompleksinio teritorijų planavimo dokumentus ar inžinerinės infrastruktūros vystymo planus.
+5. Rengiant planavimo schemas (ribų ir tvarkymo planus) naujiems valstybiniams rezervatams, biosferos rezervatams ir valstybiniams parkams, ribų planus valstybiniams ir savivaldybių draustiniams ir biosferos poligonams steigti, nustatytoms šių saugomų teritorijų riboms praplėsti ir (ar) naujiems sprendiniams nustatyti, atliekamas ekonominis vertinimas, numatomos kompensavimo už reikalingą nutraukti veiklą (jeigu tai būtina), žemės išpirkimo (pirkimo pagal Lietuvos Respublikos viešųjų pirkimų įstatyme arba Lietuvos Respublikos pirkimų, atliekamų vandentvarkos, energetikos, transporto ar pašto paslaugų srities perkančiųjų subjektų, įstatyme nustatytą tvarką arba žemės paėmimo visuomenės poreikiams pagal Žemės įstatyme nustatytą procedūrą), pažeistų teritorijų atkūrimo išlaidos ir saugomai teritorijai steigti ir išlaikyti reikalingų lėšų šaltiniai. Kai saugomos teritorijos reikiamos apsaugos negalima užtikrinti teisės aktais, steigiamo valstybinio parko ir biosferos rezervato planavimo schemoje (ribų ir tvarkymo plane) gali būti nurodyti kraštovaizdžio apsaugos, naudojimo ir tvarkymo reikalavimai.
 
-8. Apie šio straipsnio 2 dalyje nurodytų teritorijų planavimo dokumentų rengimą ir su tuo susijusius veiklos apribojimus žemės ir kito nekilnojamojo turto savininkams, valdytojams ir naudotojams pranešama Teritorijų planavimo įstatymo nustatyta tvarka.
+6. Inžinerinė ir socialinė infrastruktūra saugomose teritorijose numatoma rengiant kompleksinio teritorijų planavimo dokumentus ar inžinerinės infrastruktūros vystymo planus.
 
-9. Vyriausybės įgaliotos institucijos nustatyta tvarka gali būti rengiami šie saugomų teritorijų strateginio planavimo dokumentai: gamtotvarkos planai, įvairios tikslinės programos, veiksmų planai.
+7. Apie šio straipsnio 2 dalyje nurodytų teritorijų planavimo dokumentų rengimą ir su tuo susijusius veiklos apribojimus žemės ir kito nekilnojamojo turto savininkams, valdytojams ir naudotojams pranešama Teritorijų planavimo įstatymo nustatyta tvarka.
 
-10. Saugomų teritorijų gamtotvarkos planus ir kitus strateginio planavimo dokumentus gali rengti Valstybinė saugomų teritorijų tarnyba prie Aplinkos ministerijos, valstybinių rezervatų, valstybinių parkų, biosferos rezervatų direkcijos, kitos Vyriausybės įgaliotos institucijos, taip pat nevyriausybinės ir kitos organizacijos, turinčios saugomų teritorijų planavimo ir tvarkymo patirties.
+8. Tvarkymo priemonėms ir veiksmams, jų įgyvendinimo eiliškumui, lėšų poreikiui ir atsakingoms institucijoms numatyti aplinkos ministro nustatyta tvarka gali būti rengiami saugomų teritorijų, įskaitant „Natura 2000“ tinklo teritorijas, gamtotvarkos planai, tikslinės programos, veiksmų planai, kurie nėra teritorijų planavimo dokumentai.
 
-11. Nevyriausybinės organizacijos, taip pat fiziniai ir juridiniai asmenys, laikydamiesi Vyriausybės įgaliotos institucijos nustatytos saugomų teritorijų strateginio planavimo dokumentų rengimo tvarkos, gali teikti pasiūlymus dėl šių dokumentų ir dalyvauti juos įgyvendinant.
+9. Gamtotvarkos planus, tikslines programas, veiksmų planus gali rengti saugomų teritorijų direkcijos, savivaldybių institucijos, taip pat kiti juridiniai, fiziniai asmenys ir subjektai, neturintys juridinio asmens statuso, tačiau turintys civilinį teisnumą.
 
-Straipsnio pakeitimai:
-[Nr. XII-413](../../pakeitimai/2013/XII-413.md), 2013-06-27, Žin., 2013, Nr. 76-3830 (2013-07-16)
+10. Gamtotvarkos planus, tikslines programas, veiksmų planus, parengtus valstybės įsteigtoms saugomoms teritorijoms, tvirtina Valstybinės saugomų teritorijų tarnybos vadovas, o gamtotvarkos planus, tikslines programas, veiksmų planus, parengtus istoriniams nacionaliniams parkams, kultūriniams draustiniams ir kultūriniams rezervatams, tvirtina kultūros ministras.
 
-281 straipsnis. Teritorijų planavimo dokumentų, rengiamų saugomų teritorijų sistemai, jos dalims ar atskiroms saugomoms teritorijoms, rengėjai
+11. Savivaldybių įsteigtoms saugomoms teritorijoms gamtotvarkos planus, tikslines programas, veiksmų planus pagal kompetenciją tvirtina savivaldybių institucijos. Jeigu savivaldybių įsteigtos saugomos teritorijos priklauso „Natura 2000“ tinklo teritorijoms, gamtotvarkos planus ir tikslines programas tvirtina Valstybinės saugomų teritorijų tarnybos vadovas.
 
-1. Rengti šio Įstatymo 28 straipsnio 2 dalyje nurodytus saugomų teritorijų planavimo dokumentus turi teisę atestuoti specialistai, kurie yra saugomų teritorijų specialiojo teritorijų planavimo vadovai, juridiniai asmenys ir jų padaliniai, kitos užsienio organizacijos ir jų padaliniai, jeigu šių organizacijų įstatuose numatyta teritorijų planavimo veikla ir kai jų rengimo darbams vadovauja saugomų teritorijų specialiojo teritorijų planavimo vadovo atestatą (toliau – atestatas) turintys specialistai. Šis reikalavimas netaikomas Europos ekonominės erdvės valstybių piliečiams ir Šveicarijos Konfederacijos piliečiams, kitiems fiziniams asmenims, kurie naudojasi Europos Sąjungos teisės aktuose jiems suteiktomis judėjimo Europos ekonominės erdvės valstybėse ir Šveicarijos Konfederacijoje teisėmis, jeigu jie turi kitos valstybės narės kompetentingos institucijos išduotą atestatą arba kitą dokumentą, įrodantį jų teisę vadovauti nurodytų dokumentų rengimui. Jeigu planavimo darbų programoje numatoma nustatyti kultūros paveldo kompleksinių objektų ir kultūrinių draustinių ar kultūros paveldo vietovių nekilnojamojo kultūros paveldo apsaugos ir veiklos plėtojimo paveldosaugos reikalavimus, rengiant šio Įstatymo 28 straipsnio 2 dalies 4 punkte nurodytus saugomų teritorijų planavimo dokumentus specialiojo teritorijų planavimo dokumentų rengimo taisyklėse nustatyta tvarka turi dalyvauti asmenys, turintys teisę vadovauti nekilnojamojo kultūros paveldo apsaugos specialiojo teritorijų planavimo dokumentų rengimui.
+12. Savivaldybės, nevyriausybinės organizacijos, kiti juridiniai, fiziniai asmenys ir subjektai, neturintys juridinio asmens statuso, tačiau turintys civilinį teisnumą, gali dalyvauti įgyvendinant gamtotvarkos planuose, tikslinėse programose, veiksmų planuose numatytas priemones.
 
-2. Atestatų išdavimo, keitimo, galiojimo sustabdymo, galiojimo sustabdymo panaikinimo ir galiojimo panaikinimo tvarką nustato aplinkos ministras kartu su kultūros ministru. Atestavimą atlieka Teritorijų planavimo įstatymo 40 straipsnio 2 dalyje nurodytos atestavimą atliekančios organizacijos (toliau – atestavimą atliekanti organizacija). Atestatas pagal teritorijų planavimo lygmenis neterminuotam laikui ne vėliau kaip per 30 darbo dienų nuo visų reikiamų atestatui gauti dokumentų pateikimo dienos išduodamas asmeniui:
+29 straipsnis. Teritorijų planavimo dokumentų, rengiamų saugomų teritorijų sistemai, jos dalims ar atskiroms saugomoms teritorijoms, rengėjai
 
-1) įgijusiam aukštąjį (universitetinį ar koleginį) arba jam lygiavertį biomedicinos mokslų studijų srities biologijos, botanikos, zoologijos, žemės ūkio ar miškininkystės studijų krypties arba fizinių mokslų studijų srities geologijos, aplinkotyros ir gamtinės geografijos studijų krypčių, arba technologijų mokslų studijų srities bendrosios inžinerijos, statybos inžinerijos ir inžinerijos mokslų studijų krypčių, arba socialinių mokslų studijų srities visuomeninės geografijos ir teritorijų planavimo studijų krypties, arba meno studijų srities architektūros studijų krypties išsilavinimą;
+1. Rengti šio įstatymo 28 straipsnio 2 dalyje nurodytus teritorijų planavimo dokumentus turi teisę Valstybinė saugomų teritorijų tarnyba, fiziniai ir kiti juridiniai asmenys ir jų padaliniai, kitos užsienio organizacijos ir jų padaliniai, jeigu šių organizacijų įstatuose numatyta teritorijų planavimo veikla, ir jeigu juos rengia ar darbams vadovauja saugomų teritorijų specialiojo teritorijų planavimo vadovo atestatą (toliau – atestatas) turintis specialistas. Šis reikalavimas netaikomas Europos ekonominės erdvės valstybių piliečiams ir Šveicarijos Konfederacijos piliečiams, kitiems fiziniams asmenims, kurie naudojasi Europos Sąjungos teisės aktuose jiems suteiktomis judėjimo Europos ekonominės erdvės valstybėse ir Šveicarijos Konfederacijoje teisėmis, jeigu jie turi kitos valstybės narės kompetentingos institucijos išduotą atestatą arba kitą dokumentą, įrodantį jų teisę vadovauti rengiant minėtus dokumentus. Jeigu planavimo darbų programoje numatoma nustatyti kultūros paveldo kompleksinių objektų ir kultūrinių draustinių ar kultūros paveldo vietovių nekilnojamojo kultūros paveldo apsaugos ir veiklos plėtojimo paveldosaugos reikalavimus, rengiant šio įstatymo 28 straipsnio 2 dalies 4 punkte išvardytus saugomų teritorijų planavimo dokumentus specialiojo teritorijų planavimo dokumentų rengimo taisyklėse nustatyta tvarka turi dalyvauti asmenys, turintys teisę vadovauti rengiant nekilnojamojo kultūros paveldo apsaugos specialiojo teritorijų planavimo dokumentus.
 
-2) turinčiam ne mažesnę kaip 3 metų darbo rengiant saugomų teritorijų specialiojo teritorijų planavimo dokumentus arba rengiant ne žemesnio negu savivaldybės lygmens kompleksinio teritorijų planavimo dokumentus, jeigu juose buvo sprendžiami atitinkami saugomų teritorijų specialiojo teritorijų planavimo dokumentui priskirtini uždaviniai, patirtį;
-Straipsnio punkto pakeitimai:
-[Nr. XIV-599](../../pakeitimai/2021/XIV-599.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23520
+2. Atestatas pagal teritorijų planavimo lygmenis, vadovaujantis Teritorijų planavimo įstatymo reikalavimais, išduodamas fiziniam asmeniui, atitinkančiam šiuos kvalifikacinius reikalavimus:
 
-3) išlaikiusiam teisinių ir profesinių žinių egzaminą pagal aplinkos ministro patvirtintą programą. Profesinių žinių egzaminų rezultatai nustatyta tvarka kvalifikaciją kėlusiems atestuotiems specialistams, neturintiems administracinių nuobaudų profesinėje srityje ir dėl kurių nėra nustatyta profesinės etikos pažeidimų, galioja neterminuotai.
+1) turinčiam aukštojo mokslo kvalifikaciją, įgytą baigus biologijos, ekologijos, geologijos, aplinkotyros, gamtinės geografijos, žemės ūkio, miškininkystės, visuomeninės geografijos, aplinkos inžinerijos, statybų inžinerijos ar architektūros studijų krypties studijas, arba jai lygiavertę kvalifikaciją;
 
-Straipsnio dalies pakeitimai:
-[Nr. XIV-502](../../pakeitimai/2021/XIV-502.md), 2021-06-30, paskelbta TAR 2021-07-14, i. k. 2021-15878
+2) turinčiam ne mažesnę kaip 3 metų darbo patirtį rengiant saugomų teritorijų specialiojo teritorijų planavimo dokumentus arba rengiant ne žemesnio kaip savivaldybės lygmens kompleksinio teritorijų planavimo dokumentus, jeigu juose buvo sprendžiami atitinkami saugomų teritorijų specialiojo teritorijų planavimo dokumentui priskirtini uždaviniai;
 
-3. Kai teritorijų planavimo valstybinę priežiūrą atliekanti institucija nustato, kad asmuo, turintis atestatą, rengdamas saugomų teritorijų specialiojo teritorijų planavimo dokumentus ar vadovaudamas jų rengimui pažeidė įstatymų, kitų teisės aktų teritorijų planavimo dokumentų rengimo srityje reikalavimus, jo atestato galiojimas atestavimą atliekančios organizacijos sprendimu gali būti sustabdomas 6 mėnesiams, iki bus pašalinti nustatyti pažeidimai. Architektams, kai jų veikloje nustatomi Europos architektūros paslaugų teikėjų etikos kodekso pažeidimai, taip pat kai paaiškėja, kad jie padarė pažeidimus, nurodytus Architektūros įstatyme, Lietuvos architektų rūmai, atsižvelgdami į pažeidimo pobūdį, pasekmes, aplinkybes, kuriomis padarytas pažeidimas, gali sustabdyti atestato galiojimą 6 mėnesiams, nustatydami terminą pažeidimams, dėl kurių sustabdomas atestato galiojimas, pašalinti.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-502](../../pakeitimai/2021/XIV-502.md), 2021-06-30, paskelbta TAR 2021-07-14, i. k. 2021-15878
+3) išlaikiusiam teisinių ir profesinių žinių egzaminą pagal aplinkos ministro patvirtintą programą. Profesinių ir teisinių žinių egzaminų rezultatai nustatyta tvarka kvalifikaciją kėlusiems atestuotiems specialistams ir (ar) asmenims, iki 2014 m. sausio 1 d. įgijusiems specialiojo teritorijų planavimo vadovo atestatą (atitinkantiems šios dalies 2 punkte nurodytus reikalavimus), neturintiems administracinių nuobaudų profesinėje srityje ir profesinės etikos pažeidimų, galioja neterminuotai. Kitiems asmenims profesinių ir teisinių žinių egzamino rezultatai galioja iki planavimo vadovo atestato galiojimas panaikinamas Teritorijų planavimo įstatyme nustatyta tvarka.
 
-4. Kai šio straipsnio 3 dalyje nurodytas asmuo pateikia dokumentus, įrodančius, kad pažeidimai, dėl kurių buvo sustabdytas atestato galiojimas, pašalinti, per 10 darbo dienų nuo šių dokumentų pateikimo dienos atestato galiojimo sustabdymas atestavimą atliekančios organizacijos sprendimu panaikinamas.
+3. Specialiojo teritorijų planavimo dokumentų rengėjai ir vadovai atestuojami vadovaujantis Teritorijų planavimo įstatymo nustatyta tvarka.
 
-5. Atestato galiojimas atestavimą atliekančios organizacijos sprendimu panaikinamas, jeigu:
+30 straipsnis. Saugomų teritorijų apsaugos ir tvarkymo finansavimas
 
-1) asmuo, rengdamas teritorijų planavimo dokumentus, šiurkščiai pažeidė įstatymų, kitų teisės aktų, reglamentuojančių teritorijų planavimo dokumentų rengimą, reikalavimus. Šiurkščiu pažeidimu laikomas toks įstatymų, kitų teisės aktų, reglamentuojančių teritorijų planavimą, pažeidimas, dėl kurio atsirado žala tretiesiems asmenims, gamtos ir kultūros paveldo objektams ir vietovėms;
+1. Valstybės saugomų teritorijų steigimas, saugomų teritorijų direkcijų veikla finansuojami iš valstybės biudžeto lėšų. Savivaldybių tarybų įsteigtų regioninių parkų direkcijų veikla finansuojama iš savivaldybių biudžetų lėšų. Saugomų teritorijų direkcijų vykdomos programos finansuojamos iš valstybės arba savivaldybių biudžetų lėšų, kitų finansavimo šaltinių ir tarptautinių programų.
 
-2) sustabdžius atestato galiojimą, asmuo tęsia veiklą, kuriai reikalingas atestatas;
+2. Savivaldybių draustinių, paveldo objektų apsauga ir tvarkymas finansuojami iš savivaldybių biudžetų lėšų.
 
-3) asmuo, kurio atestato galiojimas sustabdytas, per nustatytą terminą nepašalino pažeidimų, dėl kurių atestato galiojimas buvo sustabdytas;
+3. Saugomoms teritorijoms tvarkyti ir prižiūrėti, pažintiniam turizmui plėtoti, šviečiamajai, kultūrinei ir kitai veiklai gali būti naudojamos specialiųjų programų lėšos, tikslinės juridinių, fizinių asmenų ir subjektų, neturinčių juridinio asmens statuso, tačiau turinčių civilinį teisnumą, įmokos ir lėšos, kitos teisėtai įgytos lėšos.
 
-4) asmuo per nustatytą terminą nepateikė prašomų dokumentų ir (ar) duomenų, reikalingų tiriant jo padarytus pažeidimus;
+4. Valstybinių parkų ir kitų pritaikytų lankyti saugomų teritorijų lankymas gali būti apmokestinamas platinant lankytojo bilietus, kurių kaina nustatoma atsižvelgiant į lankyti skirtos infrastruktūros išlaikymo sąnaudas ir lankytojams teikiamų paslaugų savikainą, o išimtiniais atvejais – atsižvelgiant į būtinybę reguliuoti lankytojų srautą. Saugomas teritorijas ar jų dalis, kurių lankymas apmokestinamas platinant lankytojo bilietus, ir lankytojo bilietų kainą ir platinimo tvarką nustato Valstybinė saugomų teritorijų tarnyba, atsižvelgdama į būtinybę suvaldyti saugomoms vertybėms keliamas grėsmes dėl intensyvaus lankymo ir sukaupti lėšų lankytojų poreikius atitinkančiai infrastruktūrai prižiūrėti ir atnaujinti. Už valstybinių parkų ir kitų saugomų teritorijų lankymą surinktos lėšos naudojamos šioms teritorijoms saugoti, tvarkyti ir administruoti, lankytojų poreikius atitinkančiai infrastruktūrai įrengti, prižiūrėti ir atnaujinti.
 
-5) paaiškėja, kad asmuo pateikė neteisingus duomenis, siekdamas gauti atestatą;
+SEPTINTASIS SKIRSNIS
+VALSTYBINĖ SAUGOMŲ TERITORIJŲ KONTROLĖ IR PREVENCINĖ VEIKLA SAUGOMOSE TERITORIJOSE
 
-6) yra asmens, turinčio atestatą, prašymas;
+31 straipsnis. Valstybinės saugomų teritorijų kontrolės ir prevencinės veiklos saugomose teritorijose organizavimas
 
-7) paaiškėja, kad asmuo padarė pažeidimus, nurodytus Architektūros įstatyme;
-Straipsnio punkto pakeitimai:
-[Nr. XIV-502](../../pakeitimai/2021/XIV-502.md), 2021-06-30, paskelbta TAR 2021-07-14, i. k. 2021-15878
+1. Žemės naudojimo ir žemės savininkų, valdytojų ir naudotojų, gamtos išteklių naudotojų ir lankytojų veiklos, reglamentuojamos pagal šio įstatymo 5 straipsnyje nurodytus veiklos saugomose teritorijose reglamentavimo dokumentus (išskyrus apsaugos sutartis, nurodytas šio įstatymo 5 straipsnio 4 punkte), kontrolę saugomose teritorijose pagal kompetenciją vykdo aplinkos apsaugos valstybinės kontrolės pareigūnai, teritorijų planavimo valstybinės priežiūros pareigūnai, statybos valstybinės priežiūros pareigūnai, nekilnojamojo kultūros paveldo apsaugos pareigūnai. Apsaugos sutarčių, nurodytų šio įstatymo 5 straipsnio 4 punkte, priežiūrą atlieka jas sudariusios saugomų teritorijų direkcijos arba Valstybinė saugomų teritorijų tarnyba.
 
-8) atestato turėtojas miršta.
-Papildyta straipsnio punktu:
-[Nr. XIV-502](../../pakeitimai/2021/XIV-502.md), 2021-06-30, paskelbta TAR 2021-07-14, i. k. 2021-15878
+2. Valstybinė saugomų teritorijų kontrolė aplinkos apsaugos ir gamtos išteklių naudojimo srityje organizuojama kaip sudedamoji aplinkos apsaugos valstybinės kontrolės dalis vadovaujantis Aplinkos apsaugos valstybinės kontrolės įstatymo nuostatomis.
 
-6. Jeigu šiame straipsnyje nurodyti pažeidimai nepadarė esminės žalos teisės aktuose tiesiogiai nurodytam visuomenės (viešajam) interesui ar žmonių sveikatai, gyvybei ir kitiems teisės aktuose tiesiogiai nurodytiems interesams arba padaryta žala yra labai nežymi, o asmuo nutraukė neteisėtus veiksmus, pašalino jų padarinius ir atlygino žalą, atestavimą atliekanti organizacija, vadovaudamasi teisingumo ir protingumo kriterijais, gali priimti sprendimą atestato galiojimo nestabdyti ir (ar) atestato galiojimo nepanaikinti.
+3. Valstybinę saugomų teritorijų kontrolę aplinkos apsaugos ir gamtos išteklių naudojimo srityje vykdo Aplinkos apsaugos valstybinės kontrolės įstatyme nurodytos institucijos, nekilnojamųjų kultūros vertybių apsaugos srityje – Nekilnojamojo kultūros paveldo apsaugos įstatyme nurodytos institucijos.
 
-7. Asmenys, kurių atestato galiojimas panaikintas, dėl naujo atestato išdavimo gali kreiptis ne anksčiau kaip po vienų metų nuo sprendimo dėl atestato galiojimo panaikinimo priėmimo dienos, išskyrus šio straipsnio 5 dalies 6 punkte nurodytą atvejį, kai prašymas išduoti atestatą gali būti teikiamas nepraėjus vienų metų laikotarpiui.
-Įstatymas papildytas straipsniu:
-[Nr. XII-413](../../pakeitimai/2013/XII-413.md), 2013-06-27, Žin., 2013, Nr. 76-3830 (2013-07-16
+4. Prevencinę veiklą saugomose teritorijose vykdo saugomų teritorijų direkcijos. Prevencinė veikla vykdoma norint išvengti apsaugos ir naudojimo režimo pažeidimų, padidinti informacijos apie veiklos galimybes ir apribojimus saugomoje teritorijoje sklaidą ir prieinamumą įtraukiant vietos gyventojus, bendruomenes, kitus suinteresuotus asmenis į vertybių išsaugojimą, ugdant vietos gyventojų, saugomų teritorijų lankytojų ir kitų asmenų sąmoningumą, vertybių išsaugojimo būtinybės supratimą.
 
-Straipsnio pakeitimai:
-[Nr. XIII-2095](../../pakeitimai/2018/XIII-1503--2019-05-01.md), 2019-04-26, paskelbta TAR 2019-04-30, i. k. 2019-07052
+5. Valstybiniuose parkuose, valstybiniuose draustiniuose, biosferos rezervatuose, biosferos poligonuose, valstybinių gamtinių rezervatų buferinės apsaugos zonose ir „Natura 2000“ tinklo teritorijose aplinkos ministras, atsižvelgdamas į būtinybę suvaldyti saugomoms vertybėms keliamas grėsmes, gali drausti arba riboti sausumos motorinių transporto priemonių, plaukiojimo ir plūduriuojančių priemonių naudojimą ir judėjimą (išskyrus draudimą plaukti vidaus vandenų keliu ir išplaukimą į vidaus vandenų kelią nuo nustatyta tvarka įrengtų plaukiojimo priemonių laikymo ar plaukiojimo priemonių nuleidimo į vandenį vietų), nustatyti leidimų plaukioti plaukiojimo priemonėmis, įskaitant už mokestį, išdavimo tvarką, žvejybą, grybų ir augalų, taip pat jų dalių rinkimą, saugomų objektų naudojimą ir lankymą. Valstybinė saugomų teritorijų tarnyba, vadovaudamasi Viešojo administravimo įstatymu, nustatydama mokamų leidimų plaukioti plaukiojimo priemonėmis kainą, atsižvelgia į lankyti skirtos infrastruktūros išlaikymo sąnaudas ir lankytojams teikiamų paslaugų savikainą, išimtiniais atvejais – į būtinybę reguliuoti lankytojų srautą.
 
-29 straipsnis. Saugomų teritorijų apsaugos ir tvarkymo finansavimas
+AŠTUNTASIS SKIRSNIS
+žemės nuosavybė ir ŽEMĖS SAVININKŲ, NAUDOTOJŲ, VALDYTOJŲ TEISĖS IR PAREIGOS SAUGOMOSE TERITORIJOSE
 
-1. Valstybės saugomų teritorijų steigimas, valstybinių rezervatų, valstybinių parkų ir biosferos rezervatų direkcijų veikla finansuojami iš valstybės biudžeto lėšų. Savivaldybių tarybų įsteigtų regioninių parkų direkcijų veikla finansuojama iš savivaldybių biudžeto lėšų. Valstybinių parkų direkcijų vykdomos programos finansuojamos iš valstybės arba savivaldybių biudžetų lėšų, kitų finansavimo šaltinių ir tarptautinių programų.
-
-2. Savivaldybių draustinių bei paveldo objektų apsauga ir tvarkymas finansuojami iš savivaldybių biudžetų lėšų.
-
-3. Saugomoms teritorijoms tvarkyti ir prižiūrėti, pažintiniam turizmui plėtoti, švietėjiškai, kultūrinei ir kitai veiklai taip pat gali būti naudojamos specialiųjų programų lėšos, tikslinės juridinių ir fizinių asmenų įmokos bei lėšos, kitos teisėtai įgytos lėšos.
-
-4. Valstybinių parkų ir kitų pritaikytų lankymui saugomų teritorijų lankymas gali būti apmokestinamas platinant lankytojo bilietus, kurių kaina nustatoma atsižvelgiant į lankymui skirtos infrastruktūros išlaikymo sąnaudas ir lankytojams teikiamų paslaugų savikainą, o išimtiniais atvejais – atsižvelgiant į būtinybę reguliuoti lankytojų srautą. Saugomas teritorijas ar jų dalis, kurių lankymas apmokestinamas platinant lankytojo bilietus, ir lankytojo bilietų kainą ir platinimo tvarką nustato Vyriausybės įgaliotos institucijos. Už valstybinių parkų ir kitų saugomų teritorijų lankymą surinktos lėšos naudojamos šioms teritorijoms saugoti, tvarkyti ir administruoti, infrastruktūrai lankytojams įrengti, prižiūrėti ir atnaujinti.
-Straipsnio dalies pakeitimai:
-[Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
-
-AŠTUNTASIs SKIRSNIS
-VALSTYBINĖ SAUGOMŲ TERITORIJŲ KONTROLĖ
-
-30 straipsnis. Valstybinės saugomų teritorijų kontrolės organizavimas
-
-1. Žemės naudojimo ir žemės savininkų, valdytojų bei naudotojų, gamtos išteklių naudotojų ir lankytojų veiklos, reglamentuojamos pagal šio Įstatymo 5 straipsnyje nurodytus veiklos saugomose teritorijose reglamentavimo dokumentus, valstybinę kontrolę saugomose teritorijose pagal kompetenciją vykdo aplinkos apsaugos valstybinės kontrolės pareigūnai, teritorijų planavimo valstybinės priežiūros institucijų pareigūnai, statybos valstybinės priežiūros pareigūnai, nekilnojamojo kultūros paveldo apsaugos pareigūnai.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-1317](../../pakeitimai/2022/XIV-1317.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15645
-
-2. Valstybinė saugomų teritorijų kontrolė aplinkos apsaugos ir gamtos išteklių naudojimo srityje organizuojama kaip sudedamoji aplinkos apsaugos valstybinės kontrolės dalis, vadovaujantis Aplinkos apsaugos valstybinės kontrolės įstatymo nuostatomis.
-
-3. Valstybinę saugomų teritorijų kontrolę aplinkos apsaugos ir gamtos išteklių naudojimo srityje vykdo Aplinkos apsaugos departamentas prie Aplinkos ministerijos, nekilnojamųjų kultūros vertybių apsaugos srityje – Vyriausybės įgaliota institucija.
-
-4. Valstybiniuose parkuose, valstybiniuose draustiniuose, biosferos rezervatuose, biosferos poligonuose, valstybinių gamtinių rezervatų buferinės apsaugos zonose ir tinklo „Natura 2000“ teritorijose Vyriausybės įgaliota institucija gali drausti arba riboti sausumos motorinių transporto priemonių ir plaukiojimo priemonių naudojimą ir judėjimą, nustatyti leidimų plaukioti plaukiojimo priemonėmis, įskaitant už mokestį, išdavimo tvarką, medžioklę, žvejybą, grybų ir augalų, taip pat jų dalių rinkimą, saugomų objektų naudojimą ir lankymą. Vyriausybės įgaliota institucija, nustatydama mokamų leidimų plaukioti plaukiojimo priemonėmis kainą, atsižvelgia į lankymui skirtos infrastruktūros išlaikymo sąnaudas ir lankytojams teikiamų paslaugų savikainą, o išimtiniais atvejais – į būtinybę reguliuoti lankytojų srautą.
-
-Straipsnio pakeitimai:
-[Nr. XIII-3199](../../pakeitimai/2020/XIII-3199.md), 2020-06-26, paskelbta TAR 2020-07-09, i. k. 2020-15392
-
-DEVINTASIS SKIRSNIS
-žemės nuosavybė ir ŽEMĖS SAVININKŲ, NAUDOTOJŲ BEI VALDYTOJŲ TEISĖS IR PAREIGOS SAUGOMOSE TERITORIJOSE
-
-31 straipsnis. Žemės nuosavybė saugomose teritorijose
+32 straipsnis. Žemės nuosavybė saugomose teritorijose
 
 1. Rezervatų ir Kuršių nerijos nacionalinio parko žemė yra išimtinė valstybės nuosavybė. Kitose saugomose teritorijose žemės nuosavybė yra valstybinė ir (ar) privati.
 
-2. Rezervatams steigti žemė Žemės įstatymo nustatyta tvarka gali būti paimama iš privačios žemės savininkų arba prieš terminą nutraukiama valstybinės žemės naudojimo teisė bei valstybinės žemės nuomos sutartis.
+2. Rezervatams steigti žemė Žemės įstatymo nustatyta tvarka gali būti paimama iš privačios žemės savininkų arba prieš terminą nutraukiama valstybinės žemės naudojimo teisė ir valstybinės žemės nuomos sutartis.
 
-3. Žemė, reikalinga specialioms gamtos ir kultūros paveldo teritorinių kompleksų ir objektų (vertybių) apsaugos programoms įgyvendinti ir visuomenės poreikiams tenkinti (poilsiavietėms, specialiems poilsio parkams, pažintiniams takams, rekreacinei infrastruktūrai ir kt. įrengti), iš privačios žemės savininkų gali būti paimama arba tam tikslui valstybinės žemės naudojimo teisė ir valstybinės žemės nuomos sutartis prieš terminą nutraukiama Žemės įstatymo nustatyta tvarka. Žemė, reikalinga ypatingos valstybinės svarbos projektams įgyvendinti, iš privačios žemės savininkų gali būti paimama arba tam tikslui valstybinės žemės naudojimo teisė ir valstybinės žemės nuomos sutartis prieš terminą nutraukiama Žemės paėmimo visuomenės poreikiams įgyvendinant ypatingos valstybinės svarbos projektus įstatymo nustatyta tvarka.
+3. Žemė, reikalinga specialioms pavienėms ar teritorinius kompleksus sudarančioms gamtos vertybėms ir (ar) kultūros paveldo objektams ir vietovėms apsaugoti ir visuomenės poreikiams tenkinti (poilsiavietėms, specialiems poilsio parkams, pažintiniams takams, rekreacinei infrastruktūrai ir kt. įrengti), iš privačios žemės savininkų gali būti paimama arba tam tikslui valstybinės žemės naudojimo teisė ir valstybinės žemės nuomos sutartis prieš terminą nutraukiama Žemės įstatymo nustatyta tvarka. Žemė, reikalinga ypatingos valstybinės svarbos projektams įgyvendinti, paimama arba žemės nuomos sutartis prieš terminą nutraukiama Žemės paėmimo visuomenės poreikiams įgyvendinant ypatingos valstybinės svarbos projektus įstatyme nustatyta tvarka.
 
-4. Valstybinių rezervatų, valstybinių parkų ir biosferos rezervatų direkcijos valdo ir naudoja joms suteiktą valstybinę žemę patikėjimo teise.
+4. Saugomų teritorijų direkcijos valdo ir naudoja joms suteiktą valstybinę žemę patikėjimo teise.
 
-5. Nuosavybės teisių į žemę, miškus ir vandens telkinius atkūrimo tvarką ir sąlygas saugomose teritorijose nustato Piliečių nuosavybės teisių į išlikusį nekilnojamąjį turtą atkūrimo įstatymas.
+5. Nuosavybės teisių į žemę, miškus ir vandens telkinius atkūrimo tvarką ir sąlygas saugomose teritorijose nustato Lietuvos Respublikos piliečių nuosavybės teisių į išlikusį nekilnojamąjį turtą atkūrimo įstatymas.
 
-6. Saugomose teritorijose nuosavybės teisės į žemę, miškus ir vandens telkinius gali būti atkuriamos, žemės sandoriai sudaromi tik laikantis įstatymų nustatytų žemės, miškų ir vandens telkinių naudojimo apribojimų, sąlygų ir reikalavimų, saugomų teritorijų nuostatų ir šių teritorijų planavimo schemų (ribų ir tvarkymo planų), kitų šio Įstatymo 5 straipsnyje nurodytų veiklą saugomose teritorijose reglamentuojančių dokumentų nustatytų reikalavimų.
+6. Saugomose teritorijose nuosavybės teisės į žemę, miškus ir vandens telkinius gali būti atkuriamos, žemės sandoriai sudaromi tik laikantis įstatymų nustatytų žemės, miškų ir vandens telkinių naudojimo apribojimų, sąlygų ir reikalavimų, saugomų teritorijų nuostatų ir šių teritorijų planavimo schemų (ribų ir tvarkymo planų), kitų šio įstatymo 5 straipsnyje nurodytų veiklą saugomose teritorijose reglamentuojančių dokumentų nustatytų reikalavimų.
 
-7. Valstybinių draustinių, valstybinių parkų ir biosferos stebėsenos teritorijose esančių draustinių, rekreacinių zonų teritorijose esanti valstybinė žemė neparduodama, išskyrus Lietuvos Respublikos žemės reformos įstatyme nustatytus atvejus.
-Straipsnio dalies pakeitimai:
-[Nr. XII-1305](../../pakeitimai/2014/XII-1305.md), 2014-11-06, paskelbta TAR 2014-11-13, i. k. 2014-16784
-[Nr. XIV-2129](../../pakeitimai/2023/XIV-2129.md), 2023-06-29, paskelbta TAR 2023-07-11, i. k. 2023-14320
+7. Valstybinių draustinių, valstybinių parkų, biosferos stebėsenos teritorijose esančių draustinių, rekreacinių zonų teritorijose esanti valstybinė žemė neparduodama, išskyrus Lietuvos Respublikos žemės reformos įstatyme nustatytus atvejus.
 
 8. Valstybiniuose rezervatuose draudžiama keisti pagrindinę konservacinę žemės naudojimo paskirtį. Draustiniuose, valstybiniuose parkuose, biosferos rezervatuose ir biosferos poligonuose draudžiama keisti pagrindinę konservacinę ir miškų ūkio žemės naudojimo paskirtį, taip pat paversti miško žemę kitomis naudmenomis, išskyrus atvejus, kai:
 
 1) tai daroma reikmėms, susijusioms su šių saugomų teritorijų apsauga, tvarkymu, pritaikymu visuomenės poreikiams ir naudojimu rekreacijai, jeigu tai numatyta šių saugomų teritorijų planavimo dokumentuose ir neprieštarauja šių saugomų teritorijų nuostatams;
 
 2) atidalijama miškų ūkio paskirties žemės sklypo dalis, kurioje leidžiama atstatyti buvusią sodybą arba kurioje yra teisėtai pastatytas pastatas arba pastatas kartu su jo priklausiniais, Nekilnojamojo turto registre įregistruotas kaip atskiras nekilnojamojo turto objektas (pagrindinis daiktas);
-Straipsnio punkto pakeitimai:
-[Nr. XIII-2528](../../pakeitimai/2019/XIII-2186.md), 2019-11-14, paskelbta TAR 2019-11-29, i. k. 2019-19114
 
 3) miško žemę kitomis naudmenomis paversti būtina įgyvendinant valstybei svarbius projektus;
 
 4) formuojamos šių saugomų teritorijų specialiojo teritorijų planavimo dokumentuose ar bendruosiuose planuose numatytos visuomeninės paskirties, bendrojo naudojimo ir atskirųjų želdynų teritorijos;
 
-5) padalijant miškų ūkio paskirties žemės sklypą atskiriama jo dalis, kurioje yra žemės ūkio naudmenos ir kurioje saugomos teritorijos specialiojo teritorijų planavimo dokumento sprendiniai numato naują statybą;
-Papildyta straipsnio punktu:
-[Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
+5) dalijant miškų ūkio paskirties žemės sklypą atskiriama jo dalis, kurioje yra žemės ūkio naudmenos ir kurioje saugomos teritorijos specialiojo teritorijų planavimo dokumento sprendiniuose numatyta naujų statinių statyba;
 
-6) miško žemę kitomis naudmenomis paversti būtina teritorijose, skirtose valstybės sienos apsaugos tikslams ir krašto apsaugos tikslams.
-Papildyta straipsnio punktu:
-[Nr. XIII-617](../../pakeitimai/2017/XIII-617.md), 2017-07-11, paskelbta TAR 2017-07-17, i. k. 2017-12310
+6) miško žemę kitomis naudmenomis paversti būtina teritorijose, skirtose valstybės sienos apsaugos tikslams ar krašto apsaugos tikslams.
 
-9. Valstybiniuose draustiniuose privačios nuosavybės teise priklausančio žemės sklypo neleidžiama dalyti dalimis, jeigu po padalijimo (atidalijimo) bent viena sklypo dalis tampa mažesnė kaip 7 hektarai, o besiribojančių su vandens telkiniu žemės sklypų pakrančių ilgis – mažesnis kaip 50 metrų, išskyrus atvejus, kai:
+9. Valstybiniuose draustiniuose privačios nuosavybės teise priklausančio žemės sklypo neleidžiama dalyti dalimis, jeigu po padalijimo (atidalijimo) bent viena žemės sklypo dalis tampa mažesnė kaip 7 hektarai, o besiribojančių su vandens telkiniu žemės sklypų pakrančių ilgis – mažesnis kaip 50 metrų, išskyrus atvejus, kai:
 
 1) žemės sklypo dalis atidalijama visuomenės poreikiams reikalingiems inžineriniams statiniams statyti;
 
 2) pagal Miškų įstatymo nustatytas sąlygas atidalijama miškų ūkio paskirties žemės sklypo dalis buvusiai sodybai atstatyti;
 
 3) atidalijama miškų ūkio paskirties žemės sklypo dalis, kurioje yra teisėtai pastatytas pastatas arba pastatas kartu su jo priklausiniais, Nekilnojamojo turto registre įregistruotas kaip atskiras nekilnojamojo turto objektas (pagrindinis daiktas), formuojant atskirus žemės sklypus – miškų ūkio paskirties žemės sklypą ir kitos paskirties žemės sklypą, kuris formuojamas pastatui arba pastatui kartu su jo priklausiniais, Nekilnojamojo turto registre įregistruotam kaip atskiras nekilnojamojo turto objektas (pagrindinis daiktas), eksploatuoti;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-2528](../../pakeitimai/2019/XIII-2186.md), 2019-11-14, paskelbta TAR 2019-11-29, i. k. 2019-19114
 
-5) padalijant žemės sklypą atskiriama jo dalis, reikalinga buvusiai sodybai atstatyti.
-Papildyta straipsnio punktu:
-[Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
+4) žemės sklypą į atskirus žemės sklypus skiria valstybinės reikšmės (magistraliniai, krašto, rajoniniai), vietinės reikšmės (viešieji) keliai, geležinkeliai ir neprivatizuojami hidrografiniai objektai, taip pat keliais užimti plotai, neįskaityti į privatizuojamo žemės sklypo bendrą plotą;
 
-10. Valstybiniuose parkuose privačios nuosavybės teise priklausančio žemės sklypo neleidžiama dalyti dalimis, jeigu po padalijimo (atidalijimo) bent viena sklypo dalis tampa mažesnė kaip 7 hektarai, o besiribojančių su vandens telkiniu žemės sklypų pakrančių ilgis – mažesnis kaip 50 metrų, išskyrus atvejus, kai:
+5) atidalijama žemės sklypo dalis, kurioje yra Nekilnojamojo turto registre įregistruotas teisėtai (iki 2001 m. gruodžio 4 d.) pastatytas antras sublokuotas ar nesublokuotas gyvenamasis namas;
+
+6) atidalijama žemės ūkio paskirties žemės sklypo dalis buvusios sodybos sklypui suformuoti, keičiant pagrindinę žemės naudojimo paskirtį į kitą ir numatant namų valdą, ne didesnę kaip 2 hektarai.
+
+10. Valstybiniuose parkuose privačios nuosavybės teise priklausančio žemės sklypo neleidžiama dalyti dalimis, jeigu po padalijimo (atidalijimo) bent viena žemės sklypo dalis tampa mažesnė kaip 7 hektarai, o besiribojančių su vandens telkiniu žemės sklypų pakrančių ilgis – mažesnis kaip 50 metrų, išskyrus atvejus, kai:
 
 1) žemės sklypo dalis atidalijama visuomenės poreikiams reikalingiems statiniams, įskaitant inžinerinius statinius, statyti;
 
-2) žemės sklypai yra gyvenamosios paskirties funkcinio prioriteto zonoje, kurioje valstybinių parkų planavimo schemose (ribų ir tvarkymo planuose) numatyta nauja statyba, arba kai nauja statyba numatyta savivaldybių teritorijų kompleksiniuose planuose;
+2) žemės sklypai yra gyvenamosios paskirties funkcinio prioriteto zonoje, kurioje valstybinių parkų planavimo schemose (ribų ir tvarkymo planuose) numatyta naujų statinių statyba, arba kai naujų statinių statyba numatyta savivaldybių teritorijų kompleksiniuose planuose;
 
-3) žemės sklypas yra skirtingo funkcinio prioriteto arba kraštovaizdžio tvarkymo zonose ir vienoje iš jų valstybinio parko planavimo schemoje (ribų ir tvarkymo plane) numatyta statybų galimybė;
-Straipsnio punkto pakeitimai:
-[Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
+3) žemės sklypas yra skirtingo funkcinio prioriteto arba kraštovaizdžio tvarkymo zonose ir vienoje iš jų valstybinio parko planavimo schemoje (ribų ir tvarkymo plane) numatyta naujų statinių statybos galimybė;
 
 4) pagal Miškų įstatymo nustatytas sąlygas atidalijama miškų ūkio paskirties žemės sklypo dalis buvusiai sodybai atstatyti;
 
 5) atidalijama miškų ūkio paskirties žemės sklypo dalis, kurioje yra teisėtai pastatytas pastatas arba pastatas kartu su jo priklausiniais, Nekilnojamojo turto registre įregistruotas kaip atskiras nekilnojamojo turto objektas (pagrindinis daiktas), formuojant atskirus žemės sklypus – miškų ūkio paskirties žemės sklypą ir kitos paskirties žemės sklypą, kuris formuojamas pastatui arba pastatui kartu su jo priklausiniais, Nekilnojamojo turto registre įregistruotam kaip atskiras nekilnojamojo turto objektas (pagrindinis daiktas), eksploatuoti;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-2528](../../pakeitimai/2019/XIII-2186.md), 2019-11-14, paskelbta TAR 2019-11-29, i. k. 2019-19114
 
-6) padalijant žemės sklypą atskiriama jo dalis, reikalinga buvusiai sodybai atstatyti.
-Papildyta straipsnio punktu:
-[Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
+6) žemės sklypą į atskirus žemės sklypus skiria valstybinės reikšmės (magistraliniai, krašto, rajoniniai), vietinės reikšmės (viešieji) keliai, geležinkeliai ir neprivatizuojami hidrografiniai objektai, taip pat keliais užimti plotai, neįskaityti į privatizuojamo žemės sklypo bendrą plotą;
 
-11. Šio straipsnio 9 ir 10 dalyse nustatyti apribojimai dalyti dalimis privačios nuosavybės teise priklausančius žemės sklypus valstybiniuose draustiniuose ir valstybiniuose parkuose netaikomi, kai keičiamos gretimų žemės sklypų ribos. Šios ribos keičiamos neatsižvelgiant į žemės sklypų pagrindinę žemės naudojimo paskirtį, prie šių žemės sklypų prijungiant jų paskirtį atitinkančias žemės naudmenas.
+7) atidalijama žemės sklypo dalis, kurioje yra Nekilnojamojo turto registre įregistruotas teisėtai (iki 2001 m. gruodžio 4 d.) pastatytas antras sublokuotas ar nesublokuotas gyvenamasis namas;
+
+8) atidalijama žemės ūkio paskirties žemės sklypo dalis buvusios sodybos sklypui suformuoti, keičiant pagrindinę žemės naudojimo paskirtį į kitą ir numatant namų valdą, ne didesnę kaip 2 hektarai.
+
+11. Šio straipsnio 9 ir 10 dalyse nustatyti apribojimai dalyti dalimis privačios nuosavybės teise priklausančius žemės sklypus valstybiniuose draustiniuose ir valstybiniuose parkuose netaikomi, kai keičiamos gretimų žemės sklypų ribos. Šios ribos keičiamos neatsižvelgiant į žemės sklypų pagrindinę žemės naudojimo paskirtį, prie šių žemės sklypų prijungiant jų pagrindinę žemės naudojimo paskirtį atitinkančias žemės naudmenas.
 
 12. Paveldo objektai ir jų teritorijų žemė yra valstybinė ir (ar) privati nuosavybė. Paveldo objektai gali būti perleidžiami privačion nuosavybėn tik nustačius apsaugos ir naudojimo režimą.
 
-Straipsnio pakeitimai:
-[Nr. XI-1310](../../pakeitimai/2011/XI-1310.md), 2011-04-12, Žin., 2011, Nr. 49-2365 (2011-04-28)
-[Nr. XII-214](../../pakeitimai/2013/XII-214.md), 2013-03-28, Žin., 2013, Nr. 36-1726 (2013-04-06)
-[Nr. XII-413](../../pakeitimai/2013/XII-413.md), 2013-06-27, Žin., 2013, Nr. 76-3830 (2013-07-16)
-[Nr. XII-746](../../pakeitimai/2013/XII-746.md), 2013-12-23, paskelbta TAR 2014-01-06, i. k. 2014-00032
+33 straipsnis. Žemės savininkų, valdytojų ir naudotojų teisės ir pareigos saugomose teritorijose
 
-32 straipsnis. Žemės savininkų, valdytojų bei naudotojų teisės ir pareigos saugomose teritorijose
+1. Žemės ir kito nekilnojamojo turto, esančio saugomose teritorijose, savininkai, valdytojai ir naudotojai turi Žemės įstatymo ir kitų įstatymų nustatytas teises ir pareigas. Šiomis teisėmis jie gali naudotis, kiek jos neprieštarauja šiam įstatymui.
 
-1. Žemės ir kito nekilnojamojo turto savininkai, valdytojai bei naudotojai turi Žemės įstatymo ir kitų įstatymų nustatytas teises. Šiomis teisėmis jie gali naudotis tiek, kiek jos neprieštarauja šiam Įstatymui.
+2. Rengiant saugomos teritorijos specialiojo teritorijų planavimo dokumentą, kuriuo siekiama įsteigti naują saugomą teritoriją ar pakeisti ribas praplečiant esamą saugomą teritoriją, informacija apie tai žemės ir kito nekilnojamojo turto savininkams pateikiama Teritorijų planavimo įstatymo nustatyta tvarka nurodant galimybes susipažinti su rengiamais dokumentais.
 
-2. Žemės savininkai, valdytojai ir naudotojai, kurių žemės valdose numatoma steigti saugomą teritoriją, keisti esamų saugomų teritorijų statusą ar jų ribas, nustatyti apribojimus arba pakeisti esamus, apie tai informuojami raštu jų deklaruotos gyvenamosios vietos ar buveinės adresu, nurodant galimybes susipažinti su rengiamais saugomų teritorijų specialiojo teritorijų planavimo dokumentais. Jeigu tokie asmenys nėra deklaravę gyvenamosios vietos Lietuvos Respublikoje, jie informuojami paskutinės jų žinomos gyvenamosios vietos adresu ir papildomai per savivaldybės, kurioje yra planuojama teritorija, interneto svetainę. Informacija žemės savininkams, valdytojams ir naudotojams pateikiama Teritorijų planavimo įstatymo nustatyta tvarka rengiant saugomų teritorijų specialiojo teritorijų planavimo dokumentus.
-Straipsnio dalies pakeitimai:
-[Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
+3. Kai keičiamas esamų saugomų teritorijų pavadinimas, kategorija, tipas, bet nekeičiamos specialiosios žemės naudojimo sąlygos nurodytose teritorijose, informacija apie pakeitimus skelbiama Lietuvos Respublikos teritorijų planavimo dokumentų rengimo ir teritorijų planavimo proceso valstybinės priežiūros informacinėje sistemoje, saugomų teritorijų specialiojo teritorijų planavimo organizatoriaus interneto svetainėje.
 
-3. Žemės ir kito nekilnojamojo turto savininkai ir valdytojai turi teisę pasiūlymus dėl rengiamų teritorijų planavimo dokumentų, kuriais numatoma steigti saugomas teritorijas, keisti esamų saugomų teritorijų ribas ar statusą, nustatyti ar keisti veiklos apribojimus, Teritorijų planavimo įstatymo nustatyta tvarka pateikti planavimo organizatoriui.
-Straipsnio dalies pakeitimai:
-[Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
+4. Kai rengiami teisės aktai, kuriais „Natura 2000“ tinklo teritorijose ketinama nustatyti Europos Bendrijos svarbos natūralias buveines, rūšių buveines, žemės savininkai, į kurių valdas patenka nustatomos natūralios buveinės, rūšių buveinės, informuojami raštu jų deklaruotos gyvenamosios vietos ar buveinės adresu arba Viešojo administravimo įstatyme nurodytu būdu per Nacionalinę elektroninių siuntų pristatymo naudojant pašto tinklą informacinę sistemą, nurodant galimybes susipažinti su rengiamais dokumentais ir pasiūloma sudaryti apsaugos sutartį ar apsaugos sutartį dėl privačios saugomos vietovės.
 
-4. Neteko galios nuo 2017-05-01
-Straipsnio dalies naikinimas:
-[Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
+5. Žemės ir kito nekilnojamojo turto savininkai ir valdytojai turi teisę pasiūlymus dėl rengiamų teritorijų planavimo dokumentų, kuriais numatoma steigti saugomas teritorijas, keisti esamų saugomų teritorijų ribas ar statusą, nustatyti ar keisti veiklos apribojimus, Teritorijų planavimo įstatymo nustatyta tvarka pateikti teritorijų planavimo organizatoriui.
 
-5. Jeigu saugomos teritorijos įsteigtos, paveldo objektai paskelbti saugomais, esamų saugomų teritorijų statusas pakeistas, veiklos apribojimai nustatyti ar pakeisti neatsižvelgus į žemės savininkų bei valdytojų pretenzijas, jie turi teisę kreiptis į teismą.
+6. Jeigu saugomos teritorijos įsteigtos, paveldo objektai paskelbti saugomais, esamų saugomų teritorijų statusas pakeistas, veiklos apribojimai nustatyti ar pakeisti neatsižvelgus į žemės savininkų ir valdytojų pretenzijas, jie turi teisę kreiptis į teismą.
 
-6. Jeigu žemės savininkas, valdytojas ir naudotojas sutinka dėl saugomos teritorijos steigimo, esamos saugomos teritorijos statuso keitimo, nustatytų veiklos apribojimų ar jų pakeitimo, bet nesutinka dėl kompensacijos dydžio, jis gali kreiptis į teismą.
+7. Jeigu žemės savininkas, valdytojas ir naudotojas sutinka dėl saugomos teritorijos steigimo, esamos saugomos teritorijos statuso keitimo, nustatytų veiklos apribojimų ar jų pakeitimo, bet nesutinka dėl kompensacijos dydžio, jis gali kreiptis į teismą.
 
-7. Asmenys, gyvenantys saugomose teritorijose, gali verstis veikla, neprieštaraujančia saugomos teritorijos steigimo tikslams, turi teisę gauti finansinę ir kitokią paramą už gamtos ir kultūros paveldo teritorinių kompleksų ir objektų (vertybių) priežiūrą. Pirmumo teisę išsinuomoti bei įsigyti šio Įstatymo 31 straipsnio 7 dalyje nurodytą valstybinę žemę turi besiribojančių sklypų savininkai ir valdytojai.
+8. Asmenys, gyvenantys saugomose teritorijose, gali verstis veikla, neprieštaraujančia saugomos teritorijos steigimo tikslams, turi teisę gauti finansinę paramą už gamtos vertybių ir (ar) kultūros paveldo objektų ir vietovių priežiūrą. Pirmumo teise valstybinių draustinių, valstybinių parkų, biosferos stebėsenos teritorijose esančių draustinių, rekreacinių zonų teritorijose esanti valstybinė žemė išnuomojama Žemės įstatymo nustatyta tvarka, įsigyjama Žemės reformos įstatymo nustatyta tvarka.
 
-8. Saugomose teritorijose žemės savininkams ir valdytojams gali būti teikiamos žemės mokesčio bei kitos lengvatos įstatymų nustatytais atvejais ir Vyriausybės nustatyta tvarka.
+9. Už gamtos ir (ar) kultūros paveldo objektų ir vietovių išsaugojimą atsako jų savininkai, valdytojai ir naudotojai.
 
-9. Saugomose teritorijose žemės ir kito nekilnojamojo turto savininkai, naudotojai bei valdytojai, kiti asmenys privalo laikytis įstatymų ir kitų teisės aktų, teritorijų planavimo dokumentuose toms teritorijoms nustatytų, taip pat nekilnojamojo turto registre įregistruotų veiklos apribojimų ir reikalavimų.
-Straipsnio dalies pakeitimai:
-[Nr. XII-2307](../../pakeitimai/2016/XII-2307.md), 2016-04-14, paskelbta TAR 2016-04-26, i. k. 2016-10415
+10. Žemės savininkai, naudotojai ir valdytojai negali trukdyti įstatymų ar kitų teisės aktų nustatytais tikslais lankyti arba tvarkyti saugomų kompleksų ir objektų (vertybių), poilsiaviečių, takų, regyklų, kitų rekreacinių objektų, o asmenys be žemės savininko sutikimo negali naudotis jo įrengta infrastruktūra (objektais).
 
-10. Jeigu, suteikiant naudotis, perleidžiant ar parduodant žemę arba atkuriant nuosavybės teises į žemę saugomose teritorijose, į nekilnojamojo turto registro duomenis nebuvo įrašyti teisės aktų ar teritorijų planavimo dokumentų nustatyti veiklos apribojimai ar kiti reikalavimai, susiję su saugoma teritorija, juos į šio registro duomenis Vyriausybės įgaliotos institucijos teikimu Nekilnojamojo turto registro įstatymo bei kitų teisės aktų nustatyta tvarka įrašo nekilnojamojo turto registro tvarkytojas.
+11. Privačių saugomų vietovių žemės savininkai turi pareigą išsaugoti apsaugos sutartyje dėl privačios saugomos vietovės nurodytas gamtos vertybes.
 
-11. Už gamtos ir kultūros paveldo teritorinių kompleksų ir objektų (vertybių) išsaugojimą atsako jų savininkai, valdytojai ir naudotojai.
-
-12. Žemės savininkai, naudotojai bei valdytojai negali trukdyti įstatymų ar kitų teisės aktų numatytais tikslais lankyti arba tvarkyti saugomų kompleksų bei objektų (vertybių), poilsiaviečių, takų, regyklų, kitų rekreacinių objektų.
-
-13. Savivaldybių institucijos atsako už savo valdomų gamtos ir kultūros paveldo teritorinių kompleksų bei objektų (vertybių) išsaugojimą, rūpinasi, kad saugomų vertybių savininkai, naudotojai ir valdytojai galėtų tinkamai jas saugoti.
-
-14. Neteko galios nuo 2017-05-01
-Straipsnio dalies naikinimas:
-[Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
-
-321 straipsnis. Kompensacijos už saugomose teritorijose nustatytus veiklos apribojimus
+34 straipsnis. Kompensacijos už saugomose teritorijose nustatytus veiklos apribojimus ir įsipareigojimus pagal apsaugos sutartis
 
 1. Už saugomose teritorijose nustatytus veiklos apribojimus išmokamos vienkartinės arba kasmetinės kompensacijos.
 
 2. Vienkartinės kompensacijos išmokamos:
 
-1) privataus miško savininkams, kurių miško valdose po nuosavybės teisių įgijimo įsteigiama nauja saugoma teritorija, pakeičiamos esamų saugomų teritorijų ribos arba nustatomi nauji veiklos apribojimai, dėl kurių uždraudžiamas brandžių medynų kirtimas arba reikalaujama dalį kirstinų medžių palikti neiškirstų, kompensuojamos pajamos, kurios galėjo būti gautos pardavus medieną rinkoje, atimant iš jų vidutines medienos ruošos sąnaudas. Kompensacija apskaičiuojama taikant vidutines medienos rinkos kainas ir vidutines medienos ruošos sąnaudas tais metais, kai privataus miško savininkas pateikia prašymą apskaičiuoti ir išmokėti kompensaciją. Prašymą privataus miško savininkas gali pateikti ne anksčiau kaip tais metais, kai miškas pasiekia pagrindinių kirtimų amžių, taikytą iki veiklos apribojimų nustatymo. Jeigu nuosavybės teisės į miško žemę buvo įgytos vėliau, negu saugoma teritorija buvo įsteigta ar veiklos apribojimai buvo nustatyti, kompensacija išmokama tik tuo atveju, jeigu privataus miško savininkui miško plotas pagal Piliečių nuosavybės teisių į išlikusį nekilnojamąjį turtą atkūrimo įstatymą buvo grąžintas natūra;
+1) privataus miško savininkams, kurie yra sudarę apsaugos sutartį ir kurių miško valdose draudžiama kirsti brandžius medynus arba reikalaujama dalį kirstinų medžių palikti ar atsiranda kitų ūkinės veiklos apribojimų. Kompensuojamos pajamos, kurios galėjo būti gautos pardavus medieną rinkoje, atimant iš jų vidutines medienos ruošos sąnaudas. Kompensacija apskaičiuojama taikant vidutines medienos rinkos kainas ir vidutines medienos ruošos sąnaudas tais metais, kai privataus miško savininkas pateikia prašymą apskaičiuoti ir išmokėti kompensaciją. Kartu kompensuojamos ir miškotvarkos projekto, reikalingo kompensacijai apskaičiuoti, parengimo išlaidos;
 
-2) privačios žemės savininkams ir valstybinės žemės nuomininkams, kurie iki saugomos teritorijos įsteigimo, esamos saugomos teritorijos ribų pakeitimo ar veiklos esamoje saugomoje teritorijoje reglamentavimo pakeitimo buvo pradėję rengti ar turėjo parengę teritorijų planavimo dokumentus ar ūkinės veiklos projektus, kurie nebegalės būti patvirtinti, arba anksčiau patvirtinti dokumentai ar ūkinės veiklos projektai negalės būti toliau įgyvendinami, arba turės būti keičiami dėl nustatytų naujų veiklos saugomoje teritorijoje apribojimų. Šiuo atveju kompensuojamos teritorijų planavimo dokumentų rengimo, jų keitimo išlaidos, taip pat likviduojamų objektų atkuriamoji turto vertė, atimant tolesniam naudojimui tinkamo turto vertę (vertes apskaičiuojant Turto ir verslo vertinimo pagrindų įstatymo nustatyta tvarka).
+2) privačios žemės savininkams ir valstybinės žemės nuomininkams, valdantiems žemės sklypus, kuriems iki saugomos teritorijos įsteigimo, esamos saugomos teritorijos ribų pakeitimo ar veiklos esamoje saugomoje teritorijoje reglamentavimo pakeitimo buvo pradėti rengti ar parengti teritorijų planavimo dokumentai ar ūkinės veiklos projektai, kurie nebegalės būti patvirtinti, arba anksčiau patvirtinti dokumentai ar ūkinės veiklos projektai negalės būti toliau įgyvendinami, arba turės būti keičiami dėl nustatytų naujų veiklos saugomoje teritorijoje apribojimų. Šiuo atveju kompensuojamos teritorijų planavimo dokumentų ir ūkinės veiklos projektų rengimo, jų keitimo išlaidos, taip pat likviduojamų objektų atkuriamoji turto vertė, atimant toliau naudoti tinkamo turto vertę (vertes apskaičiuojant Lietuvos Respublikos turto ir verslo vertinimo pagrindų įstatymo nustatyta tvarka).
 
-3. Kasmetinės kompensacijos išmokamos:
+3. Kasmetinės kompensacijos mokamos:
 
-1) privataus miško savininkams, kurių miško valdose po nuosavybės teisių įgijimo įsteigiama nauja saugoma teritorija, pakeičiamos esamų saugomų teritorijų ribos arba nustatomi nauji veiklos apribojimai, dėl kurių atidedamas vėlesniam laikui brandžių medynų kirtimas arba reikalaujama dalį kirstinų medžių palikti neiškirstų kirtimų atidėjimo laikotarpiui, kompensuojami pajamų netekimo nuostoliai, kurie apskaičiuojami kaip vidutinės metinės palūkanos, mokamos einamaisiais metais Lietuvos komerciniuose bankuose už ilgalaikius (nuo 2 metų) terminuotus indėlius, naujai priimtus iš ne finansų bendrovių ir namų ūkių (jeigu nurodytos rūšies indėlių palūkanų norma einamaisiais metais Lietuvos komerciniuose bankuose yra neigiama, kompensacija nemokama). Palūkanos apskaičiuojamos nuo negautų pajamų, kurios galėjo būti gautos iškirtus kirstinus medžius ir pardavus medieną rinkoje, atimant iš jų vidutines medienos ruošos sąnaudas. Negautos pajamos apskaičiuojamos taikant vidutines medienos rinkos kainas ir vidutines medienos ruošos sąnaudas tais metais, kai privataus miško savininkas pateikia prašymą apskaičiuoti ir išmokėti kompensaciją, kurį jis gali pateikti ne anksčiau kaip tais metais, kai miškas pasiekia pagrindinių kirtimų amžių, taikytą iki veiklos apribojimų nustatymo. Jeigu nuosavybės teisės į miško žemę buvo įgytos vėliau, negu saugoma teritorija buvo įsteigta, pakeistos esamos saugomos teritorijos ribos ar veiklos apribojimai buvo nustatyti, kasmetinės kompensacijos išmokamos tik tuo atveju, jeigu privataus miško savininkui miško plotas pagal Piliečių nuosavybės teisių į išlikusį nekilnojamąjį turtą atkūrimo įstatymą buvo grąžintas natūra;
+1) privataus miško savininkams, kurių miško valdose vėlesniam laikui atidedamas brandžių medynų kirtimas arba reikalaujama dalį kirstinų medžių laikinai palikti neiškirstų steigiant naują saugomą teritoriją, pakeičiant esamų saugomų teritorijų ribas arba nustatant naujus veiklos apribojimus; kompensuojami pajamų netekimo nuostoliai kirtimų atidėjimo laikotarpiu. Jie apskaičiuojami kaip vidutinės metinės palūkanos, mokamos einamaisiais metais Lietuvos komerciniuose bankuose už ilgalaikius (nuo 2 metų) terminuotus indėlius, naujai priimtus iš ne finansų bendrovių ir namų ūkių, bet ne mažesnės kaip 3,5 procento. Palūkanos apskaičiuojamos nuo negautų pajamų, kurios galėjo būti gautos iškirtus kirstinus medžius ir pardavus medieną rinkoje, atimant iš jų vidutines medienos ruošos sąnaudas. Negautos pajamos apskaičiuojamos taikant vidutines medienos rinkos kainas ir vidutines medienos ruošos sąnaudas tais metais, kai privataus miško savininkas pateikia prašymą apskaičiuoti ir išmokėti kompensaciją. Kartu kompensuojamos ir miškotvarkos projekto, reikalingo kompensacijai apskaičiuoti, parengimo išlaidos;
 
-2) žemės ūkio veiklos subjektams, kurių valdose po nuosavybės ar žemės naudojimo teisių įgijimo įsteigiama nauja saugoma teritorija, pakeičiamos esamos saugomos teritorijos ribos arba nustatomi nauji žemės ūkio veiklos apribojimai, dėl kurių jie iš sklypų, patenkančių į tokias saugomas teritorijas, gauna mažesnes pajamas. Šiuo atveju kompensuojama kasmet prarandamų pajamų dalis. Kasmetinė kompensacija už žemės plotą, kuriame buvo nustatyti žemės ūkio veiklos apribojimai, mokama 10 metų. Jeigu nuosavybės teisės į žemę buvo įgytos vėliau, negu saugoma teritorija buvo įsteigta, pakeistos esamos saugomos teritorijos ribos ar veiklos apribojimai buvo nustatyti, kasmetinės kompensacijos išmokamos tik tuo atveju, jeigu žemės savininkui žemės plotas pagal Piliečių nuosavybės teisių į išlikusį nekilnojamąjį turtą atkūrimo įstatymą buvo grąžintas natūra.
+2) žemės ūkio veiklos subjektams, kai jie iš žemės sklypų, patenkančių į tokias saugomas teritorijas, gauna mažesnes pajamas. Šiuo atveju kompensuojama kasmet prarandamų pajamų dalis. Kasmetinė kompensacija už žemės plotą, kuriame buvo nustatyti žemės ūkio veiklos apribojimai, mokama 10 metų.
 
-4. Kompensacijos nemokamos:
-
-1) žemės įsigijimo saugomoje teritorijoje po jos įsteigimo atveju ar nuosavybės teisių į kitoje vietovėje turėtą nekilnojamąjį turtą atkūrimo ir perdavimo neatlygintinai nuosavybėn lygiaverčio turėtajam žemės sklypo saugomoje teritorijoje atveju, išskyrus kompensacijas už tuos naujus apribojimus, kurie buvo nustatyti po žemės įsigijimo arba nuosavybės teisių atkūrimo;
-
-2) už veiklos apribojimus, nustatytus bendrosios ekologinės apsaugos zonose, išskyrus atvejus, kai, įsteigus konservacinės apsaugos prioriteto, atkuriamosios apsaugos prioriteto arba kompleksinę saugomą teritoriją, žemės sklypuose, patenkančiuose į bendrosios ekologinės apsaugos zoną, nustatomi papildomi veiklos apribojimai (viršijantys reikalavimus, keliamus tokiomis pačiomis sąlygomis bendrosios ekologinės apsaugos zonose kitose vietovėse), kasmetinė kompensacija mokama už šiuos papildomus veiklos apribojimus.
+4. Kompensacijos nemokamos už veiklos apribojimus, nustatytus bendrosios ekologinės apsaugos zonose, išskyrus atvejus, kai, įsteigus konservacinės apsaugos prioriteto, atkuriamosios apsaugos prioriteto arba kompleksinę saugomą teritoriją ar nustačius privačią saugomą vietovę, žemės sklypuose, patenkančiuose į bendrosios ekologinės apsaugos zoną, nustatomi papildomi veiklos apribojimai (viršijantys reikalavimus, keliamus tokiomis pačiomis sąlygomis bendrosios ekologinės apsaugos zonose kitose vietovėse), kompensacija mokama už šiuos papildomus veiklos apribojimus.
 
 5. Kompensacijų lėšų šaltiniai:
 
-1) kompensacija mokama iš valstybės biudžeto lėšų, kai saugomą teritoriją įsteigia, esamos saugomos teritorijos statusą pakeičia, veiklos apribojimus nustato arba pakeičia valstybės institucija;
+1) Kompensacija mokama iš valstybės biudžeto, kai saugomą teritoriją įsteigia, esamos saugomos teritorijos statusą pakeičia, veiklos apribojimus nustato arba pakeičia valstybės institucija, taip pat už apsaugos sutartimi nustatytas privačias saugomas vietoves pagal šio įstatymo 10 straipsnio 10 dalį.
 
-2) kompensacija mokama iš savivaldybės biudžeto lėšų, kai saugomą teritoriją įsteigia, esamos saugomos teritorijos statusą pakeičia, veiklos apribojimus nustato arba pakeičia savivaldybės taryba;
+2) Kompensacija mokama iš savivaldybės biudžeto lėšų, kai saugomą teritoriją įsteigia, esamos saugomos teritorijos statusą pakeičia, veiklos apribojimus nustato arba pakeičia savivaldybės taryba.
 
-3) kompensacijos teisės aktų nustatyta tvarka gali būti mokamos iš Europos Sąjungos fondų arba kitų finansavimo šaltinių lėšų, kai kompensuojama už tinklo „Natura 2000“ teritorijose nustatytus veiklos apribojimus.
+3) Kompensacijos teisės aktų nustatyta tvarka gali būti mokamos iš Europos Sąjungos fondų arba kitų finansavimo šaltinių lėšų, kai kompensuojama už „Natura 2000“ tinklo teritorijose nustatytus veiklos apribojimus.
 
-6. Kompensacijos gali būti išmokamos iš skirtingų finansavimo šaltinių lėšų, tačiau tuo pačiu metu kompensacijos konkrečiame žemės sklype už tuos pačius veiklos apribojimus ir jų sukeltus praradimus negali būti paskirtos iš kelių finansavimo šaltinių lėšų.
+4) Kompensacijos gali būti mokamos iš suinteresuotų pagerinti aplinkos kokybę ir išsaugoti saugomas vertybes tikslinių juridinių, fizinių asmenų ir subjektų, neturinčių juridinio asmens statuso, tačiau turinčių civilinį teisnumą, lėšų.
 
-7. Kompensacijų už saugomose teritorijose nustatytus veiklos apribojimus apskaičiavimo ir išmokėjimo tvarką nustato Vyriausybė. Kompensacijos išmokamos per vienerius metus nuo sprendimo skirti kompensaciją patvirtinimo, kuris priimamas išnagrinėjus prašymą gauti kompensaciją Vyriausybės nustatyta tvarka. Tais atvejais, kai kasmetinei kompensacijai gauti nereikia kasmet pateikti prašymo gauti kompensaciją, kasmetinės kompensacijos už einamuosius metus išmokėjimo terminas – iki kitų metų vasario 1 dienos.
+6. Kompensacijos gali būti išmokamos iš skirtingų finansavimo šaltinių lėšų, tačiau tuo pačiu metu kompensacijos už tuos pačius veiklos konkrečiame žemės sklype apribojimus ir jų sukeltus praradimus negali būti paskirtos iš kelių finansavimo šaltinių lėšų.
 
-8. Šiame straipsnyje nustatytas teisinis reglamentavimas taip pat taikomas kompensuojant už apribojimus, kurie šio Įstatymo nustatytais atvejais nustatomi su žemės savininku ar valdytoju sudarant apsaugos sutartis dėl veiklos apribojimų, konkrečių žemės, miško ir vandens telkinio naudojimo sąlygų.
-
-Papildyta straipsniu:
-[Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
-
-dešimtasis SKIRSNIS
-ATSAKOMYBĖ UŽ SAUGOMŲ TERITORIJŲ ĮSTATYMO PAŽEIDIMUS
-
-33 straipsnis. Atsakomybė už Įstatymo pažeidimus
-
-1. Asmenys, pažeidę šio Įstatymo reikalavimus, traukiami atsakomybėn įstatymų nustatyta tvarka.
+7. Kompensacijų už saugomose teritorijose nustatytus veiklos apribojimus apskaičiavimo ir išmokėjimo tvarką, kompensacijas išmokančias institucijas nustato Vyriausybė. Kompensacijos išmokamos per vienus metus nuo administracinio sprendimo skirti kompensaciją patvirtinimo, kuris priimamas išnagrinėjus prašymą gauti kompensaciją Vyriausybės nustatyta tvarka. Kai kasmetinei kompensacijai gauti nereikia kasmet pateikti prašymo gauti kompensaciją, kasmetinės kompensacijos už einamuosius metus išmokėjimo terminas – iki kitų metų vasario 1 dienos.
 Straipsnio dalies pakeitimai:
-[Nr. XII-2307](../../pakeitimai/2016/XII-2307.md), 2016-04-14, paskelbta TAR 2016-04-26, i. k. 2016-10415
+[Nr. XIV-2842](../../pakeitimai/2024/XIV-2350.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12153
 
-2. Vyriausybės įgaliotos institucijos atsako už saugomų teritorijų apsaugos ir tvarkymo organizavimą ir negatyvių reiškinių šiame procese prevenciją. Šių institucijų įgalioti pareigūnai asmeniškai atsako už jiems patikėtų uždavinių užtikrinant gamtos ir kultūros paveldo teritorinių kompleksų ir objektų (vertybių) išsaugojimą saugomose teritorijose vykdymą.
+8. Šiame straipsnyje nustatytas teisinis reglamentavimas taip pat taikomas kompensuojant už apribojimus, kurie šio įstatymo nustatytais atvejais nustatomi su žemės, esančios valstybės ar savivaldybių įsteigtose ar nustatytose saugomose teritorijose, savininku ar valdytoju sudarant apsaugos sutartis dėl veiklos apribojimų, konkrečių žemės, miško ir vandens telkinio naudojimo sąlygų.
 
-3. Neteko galios nuo 2021-07-01
-Straipsnio dalies naikinimas:
-[Nr. XIII-3199](../../pakeitimai/2020/XIII-3199.md), 2020-06-26, paskelbta TAR 2020-07-09, i. k. 2020-15392
+9. Privačios žemės savininkui sudarius terminuotą 30 metų apsaugos sutartį dėl privačios saugomos vietovės nustatymo prioritetiniuose plotuose, nustatytuose šio įstatymo 10 straipsnyje nustatyta tvarka, išmokama 50 procentų vienkartinės kompensacijos, apskaičiuotos vadovaujantis šio straipsnio 2 dalies nuostatomis.
 
-34 straipsnis. Žalos atlyginimas
+10. Privačios žemės savininkui sudarant apsaugos sutartį dėl privačios saugomos vietovės nustatymo prioritetiniuose plotuose, nustatytuose 10 straipsnyje nustatyta tvarka, ilgesniam negu 30 metų laikotarpiui, už kiekvienus papildomus 10 metų išmokama papildomai 5 procentai vienkartinės kompensacijos, apskaičiuotos vadovaujantis šio straipsnio 2 dalies nuostatomis, bet ne daugiau negu 100 procentų.
 
-1. Juridiniai ir fiziniai asmenys, padarę žalą saugomoms teritorijoms, privalo atlyginti žalą kiek įmanoma natūra (atkurti pirminę objekto ar teritorijos būklę), be to, atlyginti padarytus tiesioginius ir netiesioginius nuostolius. Kai ta pačia veika pažeidžiami visuomenės interesai ir padaroma žala fizinių ar juridinių asmenų turtui, pažeidimą padarę asmenys privalo atlyginti tiek saugomoms teritorijoms, tiek fizinių ar juridinių asmenų turtui padarytą žalą. Nuostoliai nustatomi pagal Vyriausybės įgaliotos institucijos patvirtintą metodiką.
+11. Privačios žemės savininkas gali nuspręsti nutraukti apsaugos sutartį dėl privačios saugomos vietovės. Tokiu atveju žemės savininkas privalo grąžinti jam išmokėtą vienkartinės kompensacijos sumą su netesybomis, kurios apskaičiuojamos kaip 3,5 procento metinių palūkanų nuo išmokėtos kompensacijos sumos, jas skaičiuojant už kiekvienus turėtos kompensacijos metus.
 
-2. Pareikšti teismui ieškinį dėl saugomoms teritorijoms ar paveldo objektams padarytos žalos atlyginimo turi teisę Aplinkos apsaugos departamentas prie Aplinkos ministerijos ir Vyriausybės įgaliotos institucijos.
+12. Jeigu dėl žemės savininko kaltės sunaikinamos gamtos vertybės privačioje saugomoje vietovėje, kompensaciją išmokėjusi institucija imasi veiksmų dėl išmokėtos kompensacijos susigrąžinimo. Apsaugos sutartis dėl privačios saugomos vietovės nutraukiama ir žemės savininkas privalo grąžinti jam išmokėtą kompensacijos sumą su netesybomis, kurios apskaičiuojamos kaip 3,5 procento metinių palūkanų nuo išmokėtos kompensacijos sumos, jas skaičiuojant už kiekvienus turėtos kompensacijos metus.
 Straipsnio dalies pakeitimai:
-[Nr. XIII-3199](../../pakeitimai/2020/XIII-3199.md), 2020-06-26, paskelbta TAR 2020-07-09, i. k. 2020-15392
+[Nr. XIV-2842](../../pakeitimai/2024/XIV-2350.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12153
+
+13. Apsaugos sutartis dėl privačios saugomos vietovės gali būti nutraukiama šalių sutarimu dėl to, kad gamtos vertybės sunyko neatkuriamai dėl natūralių gamtinių procesų ir ne dėl privačios žemės savininko kaltės. Tokiu atveju privačios žemės savininkas neprivalo grąžinti jam išmokėtos kompensacijos.
+
+14. Apsaugos sutartis dėl privačios saugomos vietovės gali būti nutraukiama vienašališkai Valstybinės saugomų teritorijų tarnybos vadovo administraciniu sprendimu, kai privačios žemės sklypas paimamas visuomenės poreikiams. Tokiu atveju privačios žemės savininkas neprivalo grąžinti jam išmokėtos kompensacijos.
+
+15. Apsaugos sutartis dėl privačios saugomos vietovės gali būti nutraukiama vienašališkai privačios žemės savininko sprendimu, jeigu Valstybinė saugomų teritorijų tarnyba neįvykdo ar netinkamai vykdo apsaugos sutartyje nustatytų sąlygų ir tai yra esminis sutarties pažeidimas.
+
+DEVINTASIS SKIRSNIS
+ŽALOS ATLYGINIMAS
+
+35 straipsnis. Žalos atlyginimas
+
+1. Juridiniai ir fiziniai asmenys, savo veikla ar neveikimu padarę žalą saugomoms teritorijoms ir (ar) saugomoms vertybėms, privalo atlyginti žalą kiek įmanoma natūra (atkurti pirminę objekto ar teritorijos būklę), be to, atlyginti padarytus tiesioginius ir netiesioginius nuostolius. Nuostolių dydis apskaičiuojamas pagal aplinkos ministro patvirtintą metodiką. Kai ta pačia veika pažeidžiami visuomenės interesai ir padaroma žala fizinių ar juridinių asmenų turtui, pažeidimą padarę asmenys privalo atlyginti tiek saugomoms teritorijoms, tiek fizinių ar juridinių asmenų turtui padarytą žalą.
+
+2. Jeigu dėl veiklos privačioje saugomoje vietovėje reglamentavimo ir (ar) tvarkymo padaroma žala greta esančių žemės sklypų savininkų turtui, nuostolius atlygina privačios saugomos vietovės žemės savininkas arba Valstybinė saugomų teritorijų tarnyba, jeigu taip numatyta apsaugos sutartyje dėl privačios saugomos vietovės.
+
+3. Pareikšti teismui ieškinį dėl saugomoms teritorijoms ar paveldo objektams padarytos žalos atlyginimo turi teisę aplinkos apsaugos valstybinę kontrolę vykdanti institucija ir Kultūros ministerija
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
@@ -1363,14 +1008,16 @@ priedas
 
 ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
-1. 1992 m. gegužės 21 d. Tarybos direktyva 92/43/EEB dėl natūralių buveinių ir laukinės faunos bei floros apsaugos (OL 2004 m. specialusis leidimas, 15 skyrius, 2 tomas, p. 102) su paskutiniais pakeitimais, padarytais 2013 m. gegužės 13 d. Tarybos direktyva 2013/17/ES (OL 2013 L 158, p. 193).
+1. 1992 m. gegužės 21 d. Tarybos direktyva 92/43/EEB dėl natūralių buveinių ir laukinės faunos bei floros apsaugos su paskutiniais pakeitimais, padarytais 2013 m. gegužės 13 d. Tarybos direktyva 2013/17/ES.
 
-2. 2004 m. balandžio 21 d. Europos Parlamento ir Tarybos direktyva 2004/35/EB dėl atsakomybės už aplinkos apsaugą siekiant išvengti žalos aplinkai ir ją ištaisyti (atlyginti) (OL 2004 m. specialusis leidimas, 15 skyrius, 8 tomas, p. 357) su paskutiniais pakeitimais, padarytais 2013 m. birželio 12 d. Europos Parlamento ir Tarybos direktyva 2013/30/ES (OL 2013 L 178, p. 66).
+2. 2004 m. balandžio 21 d. Europos Parlamento ir Tarybos direktyva 2004/35/EB dėl atsakomybės už aplinkos apsaugą siekiant išvengti žalos aplinkai ir ją ištaisyti (atlyginti) su paskutiniais pakeitimais, padarytais 2019 m. birželio 5 d. Europos Parlamento ir Tarybos reglamentu (ES) 2019/1010.
 
-3. 2009 m. lapkričio 30 d. Europos Parlamento ir Tarybos direktyva 2009/147/EB dėl laukinių paukščių apsaugos (kodifikuota redakcija) (OL 2010 L 20, p. 7) su paskutiniais pakeitimais, padarytais 2013 m. gegužės 13 d. Tarybos direktyva 2013/17/ES (OL 2013 L 158, p. 193).
+3. 2009 m. lapkričio 30 d. Europos Parlamento ir Tarybos direktyva 2009/147/EB dėl laukinių paukščių apsaugos su paskutiniais pakeitimais, padarytais 2019 m. birželio 5 d. Europos Parlamento ir Tarybos reglamentu (ES) 2019/1010.
+––––––––––––––––––––––“.
 
 Priedo pakeitimai:
 [Nr. XII-2683](../../pakeitimai/2016/XII-2683.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25850
+[Nr. XIV-2350](../../pakeitimai/2024/XIV-2350.md), 2023-12-14, paskelbta TAR 2023-12-23, i. k. 2023-25321
 
 Pakeitimai:
 1.
@@ -1537,3 +1184,13 @@ Lietuvos Respublikos saugomų teritorijų įstatymo Nr. I-301 30 straipsnio pake
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2129](../../pakeitimai/2023/XIV-2129.md), 2023-06-29, paskelbta TAR 2023-07-11, i. k. 2023-14320
 Lietuvos Respublikos saugomų teritorijų įstatymo Nr. I-301 31 straipsnio pakeitimo įstatymas
+
+22.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2350](../../pakeitimai/2024/XIV-2350.md), 2023-12-14, paskelbta TAR 2023-12-23, i. k. 2023-25321
+Lietuvos Respublikos saugomų teritorijų įstatymo Nr. I-301 pakeitimo įstatymas
+
+23.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2842](../../pakeitimai/2024/XIV-2350.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12153
+Lietuvos Respublikos saugomų teritorijų įstatymo Nr. I-301 pakeitimo įstatymo Nr. XIV-2350 1 ir 2 straipsnių pakeitimo įstatymas
