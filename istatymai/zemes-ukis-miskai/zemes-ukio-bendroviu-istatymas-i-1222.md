@@ -410,7 +410,18 @@ BENDROVĖS ORGANAI
 
 10) tvirtinti bendrovės vidaus tvarkos taisykles;
 
-11) spręsti kitus su bendrovės gamybine ir komercine veikla susijusius klausimus.
+11) priimti sprendimą dėl:
+
+a) bendrovės metinių finansinių ataskaitų audito kitais, nei nustatyta Lietuvos Respublikos finansinių ataskaitų audito ir kitų užtikrinimo paslaugų įstatyme, atvejais;
+
+b) auditoriaus ar audito įmonės parinkimo;
+
+Papildyta straipsnio punktu:
+[Nr. XIV-2821](../../pakeitimai/2024/XIV-2646.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12143
+
+12) spręsti kitus su bendrovės gamybine ir komercine veikla susijusius klausimus.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XIV-2821](../../pakeitimai/2024/XIV-2646.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12143
 
 3. Susirinkimus šaukia bendrovės valdyba (administracija) ne rečiau kaip du kartus per metus. Pasibaigus ūkiniams metams, susirinkimas sušaukiamas per 4 mėnesius. Apie šaukiamą susirinkimą ir numatytą darbotvarkę bendrovės valdyba (administracija) bendrovės nariams praneša raštu arba kitokiu sutartu būdu ne vėliau kaip prieš 7 dienas iki numatytos susirinkimo dienos.
 
@@ -449,11 +460,17 @@ Bendrovės valdymo organai yra valdyba arba administracija. Narių susirinkimui 
 3. Bendrovės narių susirinkimo nutarimu bendrovės valdyba (administracija) pareiškia ieškinius savo darbuotojams.
 
 SEPTINTASIS SKIRSNIS
-BENDROVĖS VEIKLOS APSKAITA, ATSKAITOMYBĖ IR KONTROLĖ
+BENDROVĖS FINANSINĖ APSKAITA, ATSKAITOMYBĖ IR KONTROLĖ
 
-26 straipsnis. Bendrovės veiklos apskaita ir atskaitomybė
+Pakeistas skirsnio pavadinimas:
+[Nr. XIV-2821](../../pakeitimai/2024/XIV-2646.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12143
 
-Bendrovė tvarko apskaitą Lietuvos Respublikos įstatymų nustatyta tvarka. Bendrovė gali turėti komercine (gamybine) paslaptimi laikomos informacijos. Komercine paslaptimi negali būti informacija, kuri pagal Lietuvos Respublikos įstatymus yra vieša.
+26 straipsnis. Bendrovės finansinė apskaita ir atskaitomybė
+
+Bendrovė organizuoja ir tvarko finansinę apskaitą pagal Lietuvos Respublikos finansinės apskaitos įstatymą, savo metinę apyskaitą rengia laikydamasi finansinių ataskaitų rinkinių sudėties, rengimo, teikimo, skelbimo ir saugojimo reikalavimų, nustatytų Lietuvos Respublikos įmonių ir įmonių grupių atskaitomybės įstatyme, bei metinių finansinių ataskaitų audito atlikimo reikalavimų, nustatytų Finansinių ataskaitų audito ir kitų užtikrinimo paslaugų įstatyme. Bendrovė gali turėti komercine (gamybine) paslaptimi laikomos informacijos. Komercine paslaptimi negali būti informacija, kuri pagal Lietuvos Respublikos įstatymus yra vieša.
+
+Straipsnio pakeitimai:
+[Nr. XIV-2821](../../pakeitimai/2024/XIV-2646.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12143
 
 27 straipsnis. Bendrovės veiklos kontrolės organai
 
@@ -749,3 +766,13 @@ Lietuvos Respublikos žemės ūkio bendrovių įstatymo Nr. I-1222 papildymo 11-
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-247](../../pakeitimai/2021/XIV-247.md), 2021-04-15, paskelbta TAR 2021-04-28, i. k. 2021-08857
 Lietuvos Respublikos žemės ūkio bendrovių įstatymo Nr. I-1222 11-1 straipsnio pakeitimo įstatymas
+
+23.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2646](../../pakeitimai/2024/XIV-2646.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09684
+Lietuvos Respublikos žemės ūkio bendrovių įstatymo Nr. I-1222 11-1 straipsnio pakeitimo įstatymas
+
+24.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2821](../../pakeitimai/2024/XIV-2646.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12143
+Lietuvos Respublikos žemės ūkio bendrovių įstatymo Nr. I-1222 21, 26 straipsnių ir septintojo skirsnio pavadinimo pakeitimo įstatymas
