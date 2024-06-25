@@ -8847,7 +8847,10 @@ Straipsnio punkto pakeitimai:
 
 2. Antstolis privalo sustabdyti turto realizavimo veiksmus ir lėšų išmokėjimą šiais atvejais:
 
-1) kai fiziniam ar juridiniam asmeniui laikinai apribojamos nuosavybės teisės į realizuotiną turtą ar šis turtas areštuojamas, jei šios teisės apribojamos ar turtas areštuojamas Baudžiamojo proceso kodekso nustatyta tvarka;
+1) kai, siekiant užtikrinti galimą turto konfiskavimą, išplėstinį turto konfiskavimą, civilinį turto konfiskavimą ar nusikalstamu būdu užvaldyto turto grąžinimą savininkui ar teisėtam valdytojui, Lietuvos Respublikos baudžiamojo proceso kodekso, Lietuvos Respublikos administracinių nusižengimų kodekso ar Lietuvos Respublikos civilinio turto konfiskavimo įstatymo nustatyta tvarka fiziniam ar juridiniam asmeniui laikinai apribojamos nuosavybės teisės į realizuotiną turtą arba šis turtas areštuojamas ar paimamas;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2317](../pakeitimai/2023/XIV-2317.md), 2023-12-12, paskelbta TAR 2023-12-22, i. k. 2023-25069
+[Nr. XIV-2802](../pakeitimai/2024/XIV-2317--2024-07-03.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12133
 
 2) kai turtas areštuotas siekiant užtikrinti pirmesnės negu išieškotojo eilės kreditoriaus reikalavimus;
 
@@ -8855,11 +8858,15 @@ Straipsnio punkto pakeitimai:
 
 4) kai įkaito turėtojas ar hipotekos kreditorius neprisijungia prie išieškojimo, jeigu išieškoma atitinkamai iš įkeisto turto ar hipoteka įkeisto turto;
 
-5) kai fiziniam ar juridiniam asmeniui priklausantis realizuotinas turtas Administracinių nusižengimų kodekse nustatyta tvarka paimamas siekiant užtikrinti galimą šio turto konfiskavimą.
+5) Neteko galios nuo 2024-07-03
+Straipsnio punkto naikinimas:
+[Nr. XIV-2317](../pakeitimai/2023/XIV-2317.md), 2023-12-12, paskelbta TAR 2023-12-22, i. k. 2023-25069
 Papildyta straipsnio punktu:
 [Nr. XIII-2270](../pakeitimai/2019/XIII-2223.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11192
 
-3. Kai turtas areštuotas ar nuosavybės teisės į turtą laikinai apribotos tos pačios ar paskesnės eilės kreditorių reikalavimams užtikrinti, išieškojimas iš šio turto nestabdomas. Šiuo atveju išieškojimas iš areštuoto turto ar lėšų vykdomas Sprendimų vykdymo instrukcijoje nustatyta tvarka.
+3. Kai Baudžiamojo proceso kodekso ar šio Kodekso nustatyta tvarka turtas areštuotas ar nuosavybės teisės į turtą laikinai apribotos siekiant užtikrinti civilinį ieškinį pagal tos pačios ar paskesnės eilės kreditorių reikalavimus, išieškojimas iš šio turto nestabdomas. Šiuo atveju išieškojimas iš areštuoto turto ar lėšų vykdomas Sprendimų vykdymo instrukcijoje nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2317](../pakeitimai/2023/XIV-2317.md), 2023-12-12, paskelbta TAR 2023-12-22, i. k. 2023-25069
 
 4. Jeigu mirusio skolininko turtą paveldi valstybė, išskyrus atvejus, kai vykdomas išieškojimas iš įkeisto turto, sustabdydamas vykdomąją bylą, antstolis privalo panaikinti skolininko turto areštą.
 Papildyta straipsnio dalimi:
@@ -9772,7 +9779,10 @@ Straipsnio pakeitimai:
 
 4. Kredito, mokėjimo ir (ar) elektroninių pinigų įstaigos, elektroninių ryšių priemonėmis per Piniginių lėšų apribojimų informacinę sistemą gavusios šio straipsnio 2 ir 3 dalyse numatytus antstolio, kitų institucijų ar pareigūno nurodymus, Piniginių lėšų apribojimų informacinės sistemos valdytojo nustatyta tvarka per Piniginių lėšų apribojimų informacinę sistemą pateikia šiems nurodymams įvykdyti reikalingus duomenis, nurodytus Piniginių lėšų apribojimų informacinės sistemos nuostatuose.
 
-5. Piniginių lėšų apribojimų informacinėje sistemoje gavus duomenis iš Turto arešto aktų registro apie skolininko piniginių lėšų areštą (areštus) Lietuvos Respublikos baudžiamojo proceso kodekso nustatyta tvarka, pateikti nurodymai priverstinai nurašyti skolininko pinigines lėšas sustabdomi ir nevykdomi tiek, kokio dydžio piniginių lėšų suma yra areštuota. Piniginių lėšų apribojimų informacinėje sistemoje iš Turto arešto aktų registro gavus antstolio nurodymą areštuoti skolininko pinigines lėšas, pateikti nurodymai priverstinai nurašyti skolininko pinigines lėšas vykdomi Sprendimų vykdymo instrukcijoje nustatyta tvarka laikantis šio Kodekso 626 straipsnio 3 dalyje ir 754 straipsnyje nustatytų reikalavimų. Piniginių lėšų apribojimų informacinėje sistemoje gavus duomenis iš Turto arešto aktų registro apie areštą (areštus) pagal teismo nutartį (nutartis) dėl laikinųjų apsaugos priemonių taikymo skolininko lėšoms su nurodytu reikalavimų patenkinimo eiliškumu arba duomenis apie tai, kad nurodymą pateikia antstolis, institucija ar pareigūnas, turintys teisę areštuoti skolininko pinigines lėšas arba nutraukti lėšų išmokėjimą iš skolininko sąskaitos (sąskaitų), vykdomi pateikti tos pačios ir (ar) pirmesnės eilės nurodymai šio Kodekso 626 straipsnio 3 dalyje ir 754 straipsnyje nustatyta tvarka.
+5. Piniginių lėšų apribojimų informacinėje sistemoje gavus duomenis iš Turto arešto aktų registro apie skolininko piniginių lėšų areštą (areštus) Baudžiamojo proceso kodekso ar Civilinio turto konfiskavimo įstatymo nustatyta tvarka, siekiant užtikrinti galimą šių lėšų konfiskavimą, išplėstinį turto konfiskavimą, civilinį turto konfiskavimą ar nusikalstamu būdu užvaldyto turto grąžinimą savininkui ar teisėtam valdytojui, pateikti nurodymai priverstinai nurašyti skolininko pinigines lėšas sustabdomi ir nevykdomi tiek, kokio dydžio piniginių lėšų suma yra areštuota. Piniginių lėšų apribojimų informacinėje sistemoje iš Turto arešto aktų registro gavus antstolio nurodymą areštuoti skolininko pinigines lėšas, pateikti nurodymai priverstinai nurašyti skolininko pinigines lėšas vykdomi Sprendimų vykdymo instrukcijoje nustatyta tvarka laikantis šio Kodekso 626 straipsnio 3 dalyje ir 754 straipsnyje nustatytų reikalavimų. Piniginių lėšų apribojimų informacinėje sistemoje gavus duomenis iš Turto arešto aktų registro apie piniginių lėšų areštą, siekiant užtikrinti civilinį ieškinį baudžiamojoje byloje, ar areštą (areštus) pagal teismo nutartį (nutartis) dėl laikinųjų apsaugos priemonių taikymo skolininko lėšoms su nurodytu reikalavimų patenkinimo eiliškumu arba duomenis apie tai, kad nurodymą pateikia antstolis, institucija ar pareigūnas, turintys teisę areštuoti skolininko pinigines lėšas arba nutraukti lėšų išmokėjimą iš skolininko sąskaitos (sąskaitų), vykdomi pateikti tos pačios ir (ar) pirmesnės eilės nurodymai šio Kodekso 626 straipsnio 3 dalyje ir 754 straipsnyje nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2317](../pakeitimai/2023/XIV-2317.md), 2023-12-12, paskelbta TAR 2023-12-22, i. k. 2023-25069
+[Nr. XIV-2802](../pakeitimai/2024/XIV-2317--2024-07-03.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12133
 
 6. Piniginių lėšų apribojimų informacinėje sistemoje gavus visus šio straipsnio 2, 3 ir 4 dalyse nustatytiems nurodymams vykdyti reikalingus duomenis, piniginės lėšos, viršijančios pagal Lietuvos Respublikos socialinės paramos išmokų atskaitos rodiklių ir bazinio bausmių ir nuobaudų dydžio nustatymo įstatymą apskaičiuotą minimalių vartojimo poreikių dydį, Vyriausybės, Sprendimų vykdymo instrukcijoje ir šio Kodekso 754 straipsnyje nustatyta tvarka paskirstomos pagal reikalavimų patenkinimo eilę ir reikalaujamos sumos elektroninių ryšių priemonėmis išsiunčiamos į kredito, mokėjimo ir (ar) elektroninių pinigų įstaigas nurodymams vykdyti. Kredito, mokėjimo ir (ar) elektroninių pinigų įstaigos, gavusios nurodymus dėl piniginių lėšų nurašymo, privalo nurodytas sumas ne vėliau kaip kitą darbo dieną pervesti į šio straipsnio 2 ir 3 dalyse nustatyta tvarka pateiktuose nurodymuose nurodytą antstolio depozitinę ir (ar) institucijos, turinčios teisę duoti nurodymus nurašyti skolininko pinigines lėšas iš skolininko sąskaitos (sąskaitų), sąskaitą.
 Straipsnio dalies pakeitimai:
@@ -9785,6 +9795,10 @@ Straipsnio dalies pakeitimai:
 9. Piniginių lėšų apribojimų informacinės sistemos tvarkytojas gauna iš Valstybinės mokesčių inspekcijos informaciją apie Lietuvos ir užsienio juridinių asmenų (jų filialų ir atstovybių) bei fizinių asmenų atidarytas ir uždarytas sąskaitas kredito, mokėjimo ir (ar) elektroninių pinigų įstaigose.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2719](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26505
+
+10. Jeigu kredito, mokėjimo ir (ar) elektroninių pinigų įstaiga, kurioje atidaryta skolininko sąskaita (sąskaitos), nėra prisijungusi prie Piniginių lėšų apribojimų informacinės sistemos arba skolininko sąskaitos (sąskaitų) numeris (numeriai) yra ne IBAN formatu, antstolis, institucija ar pareigūnas šio straipsnio 2 ir 3 dalyse nurodytus nurodymus pateikia kredito, mokėjimo ir (ar) elektroninių pinigų įstaigai, kuri mutatis mutandis atlieka šio straipsnio 6 dalyje Piniginių lėšų apribojimų informacinei sistemai priskirtus veiksmus.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2317](../pakeitimai/2023/XIV-2317.md), 2023-12-12, paskelbta TAR 2023-12-22, i. k. 2023-25069
 
 Straipsnio pakeitimai:
 [Nr. XII-1452](../pakeitimai/2014/XII-1452.md), 2014-12-16, paskelbta TAR 2014-12-31, i. k. 2014-21188
@@ -11887,3 +11901,8 @@ Lietuvos Respublikos civilinio proceso kodekso 82, 108, 145, 192, 590, 593, 596,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2652](../pakeitimai/2024/XIV-2138--2024-07-01.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09690
 Lietuvos Respublikos civilinio proceso kodekso 626, 663 ir 736 straipsnių pakeitimo įstatymas
+
+64.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2802](../pakeitimai/2024/XIV-2317--2024-07-03.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12133
+Lietuvos Respublikos civilinio proceso kodekso 82, 108, 145, 192, 590, 593, 596, 601, 602, 609, 610, 611, 614, 624-1, 626, 627, 631, 632, 634, 636, 648, 650, 651, 654, 656, 661, 663, 668, 685, 689, 702, 706, 710, 713, 723, 727, 731, 732, 753, 754, 755 ir 771-1 straipsnių pakeitimo įstatymo Nr. XIV-2317 15 ir 30 straipsnių pakeitimo įstatymas
