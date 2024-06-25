@@ -928,7 +928,9 @@ Straipsnio pakeitimai:
 
 1) pranešti juridinių asmenų registrui apie sprendimą likviduoti įmonę, pateikti sprendimą patvirtinantį dokumentą ir pranešti duomenis apie likvidatorių;
 
-2) sudaryti likvidavimo laikotarpio pradžios įmonės balansą;
+2) parengti įmonės likvidavimo pabaigos finansinę ataskaitą pagal paskutinės įmonės veiklos dienos iki likvidavimo pabaigos dienos duomenis;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2826](../../pakeitimai/2024/XIV-2635.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12148
 
 3) baigti vykdyti įmonės prievoles, atsiskaityti su likviduojamos įmonės kreditoriais;
 
@@ -940,7 +942,9 @@ Straipsnio pakeitimai:
 
 7) perduoti dokumentus saugoti Archyvų įstatymo nustatyta tvarka;
 
-8) pateikti juridinių asmenų registrui įmonės likvidavimo aktą bei kitus teisės aktų nustatytus dokumentus, reikalingus likviduotai įmonei išregistruoti.
+8) pateikti juridinių asmenų registro tvarkytojui įmonės likvidavimo aktą, likvidavimo pabaigos finansinę ataskaitą bei kitus teisės aktų nustatytus dokumentus, reikalingus likviduotai įmonei išregistruoti.
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2826](../../pakeitimai/2024/XIV-2635.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12148
 
 Septintasis skirsnis
 BAIGIAMOSIOS NUOSTATOS
