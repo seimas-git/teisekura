@@ -37,7 +37,9 @@ Straipsnio dalies pakeitimai:
 
 2. LNSS – Lietuvos nacionalinė sveikatos sistema, reglamentuota Sveikatos sistemos įstatymo.
 
-3. LNSS veiklos užsakovai – valstybės valdymo ir savivaldos vykdomosios institucijos, taip pat Valstybinė ir teritorinės ligonių kasos.
+3. LNSS veiklos užsakovai – Valstybinė ligonių kasa prie Sveikatos apsaugos ministerijos ir kitos LNSS ištekliais disponuojančios valstybės bei savivaldybių institucijos ir įstaigos.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2791](../../pakeitimai/2024/XIV-2453--2025-01-01.md), 2024-06-25, paskelbta TAR 2024-07-08, i. k. 2024-12734
 
 4. Neteko galios nuo 2016-01-01
 Straipsnio dalies naikinimas:
@@ -111,7 +113,9 @@ Papildyta straipsnio punktu:
 
 3) valstybės ir savivaldybių įmonės bei įmonės, kurių daugiau kaip 50 procentų akcijų priklauso valstybei ar savivaldybei;
 
-4) kitos įmonės ir įstaigos, įstatymų nustatyta tvarka sudariusios sutartis su Valstybine ar teritorinėmis ligonių kasomis arba kitais LNSS veiklos užsakovais – šių sutarčių galiojimo laikotarpiu.
+4) kitos įmonės ir įstaigos, įstatymų nustatyta tvarka sudariusios sutartis su Valstybine ligonių kasa prie Sveikatos apsaugos ministerijos (toliau – Valstybinė ligonių kasa) arba kitais LNSS veiklos užsakovais – šių sutarčių galiojimo laikotarpiu ir tik dėl tų paslaugų, dėl kurių sudarytos šios sutartys.
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2791](../../pakeitimai/2024/XIV-2453--2025-01-01.md), 2024-06-25, paskelbta TAR 2024-07-08, i. k. 2024-12734
 
 Straipsnio dalies pakeitimai:
 [Nr. XII-2229](../../pakeitimai/2015/XII-2229.md), 2015-12-22, paskelbta TAR 2016-01-05, i. k. 2016-00087
@@ -434,9 +438,13 @@ Straipsnio dalies pakeitimai:
 
 13 straipsnis. Paslaugų kainų valstybinis reguliavimas
 
-1. LNSS įstaigų teikiamų paslaugų kainas nustato Sveikatos apsaugos ministerija.
+1. LNSS įstaigų teikiamų paslaugų kainos nustatomos Sveikatos sistemos įstatyme ir Sveikatos draudimo įstatyme nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2791](../../pakeitimai/2024/XIV-2453--2025-01-01.md), 2024-06-25, paskelbta TAR 2024-07-08, i. k. 2024-12734
 
-2. LNSS nepriklausančių įstaigų teikiamų paslaugų kainas nustato jų valdymo organai ar savininkai šių įstaigų įstatuose nustatyta tvarka.
+2. LNSS nepriklausančių įstaigų ir įmonių teikiamų paslaugų kainos nustatomos šių įstaigų ir įmonių įstatuose nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2791](../../pakeitimai/2024/XIV-2453--2025-01-01.md), 2024-06-25, paskelbta TAR 2024-07-08, i. k. 2024-12734
 
 3. LNSS įstaigos privalo teikti fiziniams ir juridiniams asmenims rašytinę informaciją, įskaitant ir konfidencialią, apie pacientą ir jam suteiktas paslaugas Pacientų teisių ir žalos sveikatai atlyginimo įstatymo ir kitų teisės aktų nustatyta tvarka ir pagrindais.
 
@@ -614,7 +622,9 @@ Straipsnio pakeitimai:
 
 4. LNSS viešųjų įstaigų ir LNSS biudžetinių įstaigų, teikiančių asmens sveikatos priežiūros paslaugas, pasiektų metinių rodiklių reikšmių palyginimą atlieka Sveikatos apsaugos ministerija.
 
-5. Tais atvejais, kai LNSS viešosios įstaigos ar LNSS biudžetinės įstaigos ne mažiau kaip 20 procentų rodiklių praėjusių kalendorinių metų reikšmės yra geresnės, negu sveikatos apsaugos ministro patvirtintos siektinos įstaigų grupei, kuriai priskiriama įstaiga, reikšmės, ir ši įstaiga asmens sveikatos priežiūros paslaugų, kurių išlaidos yra apmokamos iš Privalomojo sveikatos draudimo fondo biudžeto lėšų, per praėjusius kalendorinius metus suteikė už didesnę sumą, negu numatyta teritorinių ligonių kasų ir asmens sveikatos priežiūros įstaigos asmens sveikatos priežiūros paslaugų teikimo ir šių paslaugų išlaidų apmokėjimo Privalomojo sveikatos draudimo fondo biudžeto lėšomis sutartyje, šios įstaigos viršytos asmens sveikatos priežiūros paslaugų išlaidos apmokamos iš Privalomojo sveikatos draudimo fondo biudžeto lėšų pirmumo tvarka. Kitų LNSS viešųjų ir biudžetinių įstaigų viršytos asmens sveikatos priežiūros paslaugų išlaidos iš Privalomojo sveikatos draudimo fondo biudžeto lėšų apmokamos, jeigu, apmokėjus šioje dalyje pirmiau nurodytų įstaigų viršytas asmens sveikatos priežiūros paslaugų išlaidas, lieka Privalomojo sveikatos draudimo fondo biudžeto lėšų šių įstaigų viršytoms asmens sveikatos priežiūros paslaugų išlaidoms apmokėti. Šioje dalyje nurodytų LNSS viešųjų ir biudžetinių įstaigų viršytų asmens sveikatos priežiūros paslaugų išlaidų apmokėjimo Privalomojo sveikatos draudimo fondo biudžeto lėšomis tvarką nustato sveikatos apsaugos ministras.
+5. Tais atvejais, kai LNSS viešosios įstaigos ar LNSS biudžetinės įstaigos ne mažiau kaip 20 procentų rodiklių praėjusių kalendorinių metų reikšmės yra geresnės, negu sveikatos apsaugos ministro patvirtintos siektinos įstaigų grupei, kuriai priskiriama įstaiga, reikšmės, ir ši įstaiga asmens sveikatos priežiūros paslaugų, kurių išlaidos yra apmokamos iš Privalomojo sveikatos draudimo fondo biudžeto lėšų, per praėjusius kalendorinius metus suteikė už didesnę sumą, negu numatyta Valstybinės ligonių kasos ir asmens sveikatos priežiūros įstaigos asmens sveikatos priežiūros paslaugų teikimo ir šių paslaugų išlaidų apmokėjimo Privalomojo sveikatos draudimo fondo biudžeto lėšomis sutartyje, šios įstaigos viršytos asmens sveikatos priežiūros paslaugų išlaidos apmokamos iš Privalomojo sveikatos draudimo fondo biudžeto lėšų pirmumo tvarka. Kitų LNSS viešųjų ir biudžetinių įstaigų viršytos asmens sveikatos priežiūros paslaugų išlaidos iš Privalomojo sveikatos draudimo fondo biudžeto lėšų apmokamos, jeigu, apmokėjus šioje dalyje pirmiau nurodytų įstaigų viršytas asmens sveikatos priežiūros paslaugų išlaidas, lieka Privalomojo sveikatos draudimo fondo biudžeto lėšų šių įstaigų viršytoms asmens sveikatos priežiūros paslaugų išlaidoms apmokėti. Šioje dalyje nurodytų LNSS viešųjų ir biudžetinių įstaigų viršytų asmens sveikatos priežiūros paslaugų išlaidų apmokėjimo Privalomojo sveikatos draudimo fondo biudžeto lėšomis tvarką nustato sveikatos apsaugos ministras.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2791](../../pakeitimai/2024/XIV-2453--2025-01-01.md), 2024-06-25, paskelbta TAR 2024-07-08, i. k. 2024-12734
 
 6. LNSS viešųjų įstaigų ir LNSS biudžetinių įstaigų, teikiančių asmens sveikatos priežiūros paslaugas, ataskaitiniu laikotarpiu pasiektos rodiklių reikšmės įstaigos visuotiniam dalininkų susirinkimui ar savininko teises ir pareigas įgyvendinančiai institucijai pateikiamos kiekvienais metais iki kovo 1 dienos. Tuo atveju, kai ne mažiau kaip 30 procentų rodiklių reikšmių nesiekia įstaigų grupei, kuriai priskiriama įstaiga, sveikatos apsaugos ministro patvirtintų rodiklių siektinų reikšmių, visuotinis dalininkų susirinkimas ar savininko teises ir pareigas įgyvendinanti institucija kartu su įstaigos vadovu privalo iki einamųjų metų birželio 15 dienos sudaryti įstaigos veiklos gerinimo priemonių planą, kuris turi būti įgyvendintas iki einamųjų metų gruodžio 31 dienos. LNSS viešosios įstaigos ir LNSS biudžetinės įstaigos, teikiančios asmens sveikatos priežiūros paslaugas, veiklos gerinimo priemonių planą tvirtina visuotinis dalininkų susirinkimas ar savininko teises ir pareigas įgyvendinanti institucija.
 
@@ -642,7 +652,9 @@ Straipsnio punkto pakeitimai:
 
 5) stacionarinę, dienos stacionaro ir (ar) dienos chirurgijos sveikatos priežiūros paslaugą planinės pagalbos atveju – ne vėliau kaip per 60 kalendorinių dienų.
 
-3. Asmens sveikatos priežiūros įstaiga apdraustajam pacientui, kuris dėl asmens sveikatos priežiūros paslaugos suteikimo kreipiasi Sveikatos sistemos įstatymo 49 straipsnyje nustatyta tvarka, privalo suteikti asmens sveikatos priežiūros paslaugą, dėl kurios apmokėjimo iš Privalomojo sveikatos draudimo fondo biudžeto ji yra sudariusi sutartį su teritorine ligonių kasa, išskyrus šio straipsnio 6 dalyje nurodytus atvejus.
+3. Asmens sveikatos priežiūros įstaiga apdraustajam pacientui, kuris dėl asmens sveikatos priežiūros paslaugos suteikimo kreipiasi Sveikatos sistemos įstatymo 49 straipsnyje nustatyta tvarka, privalo suteikti asmens sveikatos priežiūros paslaugą, dėl kurios apmokėjimo iš Privalomojo sveikatos draudimo fondo biudžeto ji yra sudariusi sutartį su Valstybine ligonių kasa, išskyrus šio straipsnio 6 dalyje nurodytus atvejus.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2791](../../pakeitimai/2024/XIV-2453--2025-01-01.md), 2024-06-25, paskelbta TAR 2024-07-08, i. k. 2024-12734
 
 4. Asmens sveikatos priežiūros paslaugas teikianti LNSS įstaiga, registruodama pacientą, paciento kreipimosi į šią įstaigą momentu sveikatos apsaugos ministro nustatyta tvarka privalo jį informuoti apie teisę gauti asmens sveikatos priežiūros paslaugą per šio straipsnio 1 ir 2 dalyse nurodytus terminus.
 
@@ -1289,6 +1301,10 @@ Straipsnio punkto pakeitimai:
 
 10) paciento turimų dirbinių iš brangiųjų metalų, brangių protezų ir pinigų registravimo bei saugojimo tvarka;
 
+11) asmens sveikatos priežiūros įstaigoje teikiamos mokamos asmens sveikatos priežiūros paslaugos, jų kainos, informacija apie tai, kur galima susipažinti su šių kainų apskaičiavimo tvarka, taip pat mokamų asmens sveikatos priežiūros paslaugų teikimo tvarka.
+Papildyta straipsnio punktu:
+[Nr. XIV-2791](../../pakeitimai/2024/XIV-2453--2025-01-01.md), 2024-06-25, paskelbta TAR 2024-07-08, i. k. 2024-12734
+
 3. Įstaigos darbuotojai privalo turėti pareigines instrukcijas.
 
 461 straipsnis. Sveikatos priežiūros įstaigų bendradarbiavimo sutartys
@@ -1457,27 +1473,23 @@ Papildyta straipsniu:
 III dalis
 Įstaigų veiklos kontrolė
 
-52 straipsnis. Įstaigų teikiamų paslaugų valstybinė kontrolė
+52 straipsnis. Įstaigų teikiamų paslaugų valstybinė priežiūra
 
-Įstaigų, neatsižvelgiant į jų nuosavybės formą, teikiamų paslaugų valstybinę kontrolę atlieka:
+Įstaigų, neatsižvelgiant į jų nuosavybės formą, teikiamų paslaugų valstybinę priežiūrą atlieka:
 
 1) sveikatos apsaugos ministro paskirti pareigūnai;
 
 2) Valstybinė akreditavimo sveikatos priežiūros veiklai tarnyba – asmens sveikatos priežiūros paslaugų prieinamumo, kokybės ir medicinos priemonių valstybinę priežiūrą;
 
-3) Valstybinė ir teritorinė ligonių kasos – asmens sveikatos priežiūros paslaugų, apmokamų iš Privalomojo sveikatos draudimo fondo biudžeto, kiekio ir kokybės kontrolę ir Privalomojo sveikatos draudimo fondo biudžeto lėšų naudojimo finansinę bei ekonominę analizę įstaigose, kurios sudariusios sutartis su teritorinėmis ligonių kasomis dėl paslaugų teikimo ir kompensavimo;
+3) Valstybinė ligonių kasa – asmens sveikatos priežiūros įstaigų, su kuriomis sudarė asmens sveikatos priežiūros paslaugų teikimo ir šių paslaugų išlaidų apmokėjimo Privalomojo sveikatos draudimo fondo biudžeto lėšomis sutartis, pagal šias sutartis teikiamų asmens sveikatos priežiūros paslaugų atitikties teisės aktų, reglamentuojančių Privalomojo sveikatos draudimo fondo biudžeto lėšomis apmokamų asmens sveikatos priežiūros paslaugų teikimą, reikalavimams ir jų apmokėjimo teisėtumo bei su tuo susijusios šiame punkte nurodytų asmens sveikatos priežiūros įstaigų veiklos valstybinę priežiūrą;
 
 4) Lietuvos bioetikos komitetas – asmens sveikatos priežiūros įstaigos teikiamų paslaugų atitikties bioetikos reikalavimams valstybinę priežiūrą;
 
-5) Nacionalinis visuomenės sveikatos centras – paslaugų, teikiamų asmens ir visuomenės sveikatos priežiūros, švietimo, socialinės globos ir slaugos įstaigose, prieinamumo, tinkamumo ir efektyvumo valstybinę kontrolę, Visuomenės sveikatos priežiūros įstatyme nurodytą valstybinę visuomenės sveikatos saugos kontrolę.
-
-Straipsnio pakeitimai:
-Nr. VIII-1800, 2000.07.04, Žin., 2000, Nr.61-1811 (2000.07.26)
-[Nr. XI-1758](../../pakeitimai/2011/XI-1758.md), 2011-12-01, Žin., 2011, Nr. 153-7195 (2011-12-15)
-[Nr. XI-2370](../../pakeitimai/2012/XI-2370.md), 2012-11-06, Žin., 2012, Nr. 135-6861 (2012-11-22)
+5) Nacionalinis visuomenės sveikatos centras – valstybinę visuomenės sveikatos saugos kontrolę, licencijuojamos visuomenės sveikatos priežiūros veiklos priežiūrą.
 
 Straipsnio pakeitimai:
 [Nr. XII-2229](../../pakeitimai/2015/XII-2229.md), 2015-12-22, paskelbta TAR 2016-01-05, i. k. 2016-00087
+[Nr. XIV-2791](../../pakeitimai/2024/XIV-2453--2025-01-01.md), 2024-06-25, paskelbta TAR 2024-07-08, i. k. 2024-12734
 
 53 straipsnis. Valstybės institucijų, kontroliuojančių paslaugų teikimą, teisės ir pareigos
 
