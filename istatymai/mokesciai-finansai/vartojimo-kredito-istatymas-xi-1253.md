@@ -645,9 +645,16 @@ Straipsnio dalies pakeitimai:
 
 3) vartojimo kredito gavėjas ar jo sutuoktinis tampa bedarbiu arba netenka ne mažiau kaip trečdalio pajamų;
 
-4) vartojimo kredito gavėjas pripažįstamas nedarbingu arba iš dalies darbingu Lietuvos Respublikos neįgaliųjų socialinės integracijos įstatyme nustatyta tvarka;
+4) vartojimo kredito gavėjui nustatomas neįgalumo lygis arba 55 procentų ar mažesnis dalyvumo lygis Lietuvos Respublikos asmens su negalia teisių apsaugos pagrindų įstatyme nustatyta tvarka;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2737](../../pakeitimai/2024/XIV-2737.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11574
 
 5) vartojimo kredito gavėjas atlieka nuolatinę privalomąją pradinę karo tarnybą.
+
+TAR pastaba: straipsnio 1 dalies 5 p. redakcija nuo 2026-01-01:
+5) vartojimo kredito gavėjas atlieka privalomąją pradinę karo tarnybą, išskyrus organizuojamą dalimis, arba alternatyviąją krašto apsaugos tarnybą.
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2737](../../pakeitimai/2024/XIV-2737.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11574
 
 2. Atidėjus įmokų mokėjimą, bendru vartojimo kredito sutarties šalių sutarimu perskaičiuojamos atidėtos įmokos ir sudaromas atnaujintas įmokų mokėjimo grafikas.
 
@@ -1563,3 +1570,8 @@ Lietuvos Respublikos vartojimo kredito įstatymo Nr. XI-1253 22-1 straipsnio ir 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1477](../../pakeitimai/2022/XIV-1477.md), 2022-11-03, paskelbta TAR 2022-11-16, i. k. 2022-23022
 Lietuvos Respublikos vartojimo kredito įstatymo Nr. XI-1253 22, 22-1, 23-1 ir 25-1 straipsnių pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2737](../../pakeitimai/2024/XIV-2737.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11574
+Lietuvos Respublikos vartojimo kredito įstatymo Nr. XI-1253 18-1 straipsnio pakeitimo įstatymas
