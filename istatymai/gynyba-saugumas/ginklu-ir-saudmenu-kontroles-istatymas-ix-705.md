@@ -510,9 +510,14 @@ Straipsnio dalies pakeitimai:
 
 13. Visų kategorijų šaunamuosius ginklus, gavę leidimą laikyti ginklus, gali įsigyti ir turėti teatrai ir kiti juridiniai asmenys, kurie verčiasi televizijos laidų, teatrų spektaklių, kino filmų, fotografijų sesijų kūrimu, istorinių įvykių atkūrimu ar paradų, sporto renginių ir mokymų organizavimu. Šioje dalyje nurodyti asmenys privalo per 30 kalendorinių dienų nuo šaunamųjų ginklų įsigijimo perdirbti juos į imitacinius ginklus. Imitacinius ginklus galima naudoti tik vaidinimo, filmavimo, fotografijos sesijos, parado, sporto renginio ar istorinio įvykio atkūrimo ir mokymo vietose. Šaunamųjų ginklų perdirbimo į imitacinius ginklus ir jų naudojimo tvarką nustato Vyriausybė arba jos įgaliota institucija.
 
-14. Sportui A kategorijos ginklus, išvardytus šio įstatymo 3 straipsnio 6, 7 ir 8 punktuose, jų šaudmenis gali įsigyti ir turėti ne jaunesni kaip 18 metų nuolatiniai Lietuvos Respublikos gyventojai – šaudymo sporto atstovai, kurie per paskutinius 12 mėnesių iki prašymo dėl leidimo laikyti A kategorijos ginklus, išvardytus šio įstatymo 3 straipsnio 6, 7 ir 8 punktuose, pateikimo dienos reguliariai užsiėmė šaudymo sportu (dalyvavo bent dvejose tarptautinio ar nacionalinio lygmens šaudymo sporto varžybose) ir aktyviai treniravosi (dalyvavo bent dvejose tarptautinio ar nacionalinio lygmens šaudymo sporto pratybose) rengdamiesi šaudymo sporto varžyboms, ir dalyvavo šaudymo sporto varžybose, kurias yra pripažinusi tarptautiniu mastu pripažinta šaudymo sporto šakos federacija arba nacionalinė šaudymo sporto šakos federacija, kai ginklas atitinka specifikacijas, būtinas šaudymo rungčiai, kurią yra pripažinusi tarptautiniu mastu pripažinta šaudymo sporto šakos federacija arba nacionalinė šaudymo sporto šakos federacija, gavę leidimą laikyti ginklus.
+14. Sportui A kategorijos ginklus, išvardytus šio įstatymo 3 straipsnio 6, 7 ir 8 punktuose, jų šaudmenis gali įsigyti ir turėti ne jaunesni kaip 18 metų nuolatiniai Lietuvos Respublikos gyventojai – sportininkai, kurie pagal tarptautiniu mastu pripažintos šaudymo sporto šakos federacijos arba nacionalinės šaudymo sporto šakos federacijos nustatytus reikalavimus per paskutinius 12 mėnesių iki prašymo dėl leidimo laikyti A kategorijos ginklus, išvardytus šio įstatymo 3 straipsnio 6, 7 ir 8 punktuose, pateikimo dienos reguliariai užsiėmė šaudymo sportu (dalyvavo bent dvejose tarptautinio ar nacionalinio lygmens šaudymo aukšto meistriškumo sporto varžybose) ir aktyviai treniravosi (dalyvavo bent dvejose tarptautinio ar nacionalinio lygmens šaudymo aukšto meistriškumo sporto pratybose) rengdamiesi šaudymo aukšto meistriškumo sporto varžyboms, ir dalyvavo šaudymo aukšto meistriškumo sporto varžybose, kurias yra pripažinusi tarptautiniu mastu pripažinta šaudymo sporto šakos federacija arba nacionalinė šaudymo sporto šakos federacija, kai ginklas atitinka specifikacijas, būtinas šaudymo sporto rungčiai, kurią yra pripažinusi tarptautiniu mastu pripažinta šaudymo sporto šakos federacija arba nacionalinė šaudymo sporto šakos federacija, gavę leidimą laikyti ginklus.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-283](../../pakeitimai/2021/XIV-283.md), 2021-04-29, paskelbta TAR 2021-05-04, i. k. 2021-09685
+[Nr. XIV-2862](../../pakeitimai/2024/XIV-2862.md), 2024-06-27, paskelbta TAR 2024-07-05, i. k. 2024-12646
+
+141. A kategorijos ginklus, išvardytus šio įstatymo 3 straipsnio 6, 7 ir 8 punktuose, jų šaudmenis gali įsigyti ir turėti ne jaunesni kaip 18 metų nuolatiniai Lietuvos Respublikos gyventojai – Lietuvoje įsteigtos šaudymo organizacijos nariai, kurie per paskutinius 12 mėnesių iki prašymo dėl leidimo laikyti A kategorijos ginklus, išvardytus šio įstatymo 3 straipsnio 6, 7 ir 8 punktuose, pateikimo dienos reguliariai užsiėmė šaudymu (dalyvavo bent dviejuose šaudymo užsiėmimuose) ir aktyviai treniravosi (dalyvavo bent dvejose šaudymo treniruotėse) rengdamiesi šaudymo veikloms, ir dalyvavo šaudymo veiklose, kai ginklas atitinka specifikacijas, būtinas šaudymo veiklai, gavę leidimą laikyti ginklus.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2862](../../pakeitimai/2024/XIV-2862.md), 2024-06-27, paskelbta TAR 2024-07-05, i. k. 2024-12646
 
 15. Šio straipsnio 2, 3, 4 ir 5 dalyse nurodyti fiziniai asmenys, turintys Lietuvos Respublikos pilietybę, prieš kreipdamiesi į policijos įstaigą dėl nurodyto leidimo B kategorijos ginklui išdavimo ar galiojimo termino pratęsimo šio įstatymo nustatytais atvejais, taip pat šio straipsnio 6, 12 ir 14 dalyse nurodyti fiziniai asmenys, turintys Lietuvos Respublikos pilietybę, prieš kreipdamiesi į policijos įstaigą dėl nurodyto leidimo A ir B kategorijų ginklams išdavimo ar galiojimo termino pratęsimo šio įstatymo nustatytais atvejais, privalo išklausyti pilietinio pasipriešinimo kursą krašto apsaugos ministro arba jo įgaliotos institucijos nustatyta tvarka.
 Papildyta straipsnio dalimi:
@@ -562,9 +567,10 @@ Straipsnio dalies pakeitimai:
 
 3. Juridinis asmuo, kita organizacija ar jų padalinys jiems priklausančius B ar C kategorijos ginklus, jų šaudmenis gali perleisti naudoti jų darbuotojui, turinčiam teisę laikyti ar nešiotis tos kategorijos ginklą.
 
-4. Juridinis asmuo, kita organizacija ar jų padalinys arba fizinis asmuo jiems priklausančius A kategorijos ginklus, išvardytus šio įstatymo 3 straipsnio 6, 7, 8 ir 9 punktuose, B ar C kategorijos ginklus, jų šaudmenis turi teisę šaudymo sporto varžybų, pratybų, mokymų metu laikinai perleisti naudoti fiziniams asmenims (įskaitant trečiųjų šalių gyventojus), prižiūrint treneriui ar kitam atsakingam už saugų šaudymą asmeniui.
+4. Juridinis asmuo, kita organizacija ar jų padalinys arba fizinis asmuo jiems priklausančius A kategorijos ginklus, išvardytus šio įstatymo 3 straipsnio 6, 7, 8 ir 9 punktuose, B ar C kategorijos ginklus, jų šaudmenis turi teisę šaudymo aukšto meistriškumo sporto varžybų, aukšto meistriškumo sporto pratybų, mokymų metu laikinai perleisti naudoti fiziniams asmenims (įskaitant trečiųjų šalių gyventojus), prižiūrint aukšto meistriškumo sporto treneriui ar kitam atsakingam už saugų šaudymą asmeniui.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2618](../../pakeitimai/2020/XIII-2618.md), 2019-12-05, paskelbta TAR 2019-12-19, i. k. 2019-20648
+[Nr. XIV-2862](../../pakeitimai/2024/XIV-2862.md), 2024-06-27, paskelbta TAR 2024-07-05, i. k. 2024-12646
 
 17 straipsnis. Teisės įsigyti ir turėti ginklus ir šaudmenis apribojimai
 
@@ -1532,7 +1538,9 @@ Papildyta straipsnio punktu:
 
 3. Fizinio asmens, turinčio ginklą medžioklei, leidimo laikyti ginklus galiojimas taip pat panaikinamas netekus teisės medžioti.
 
-4. Fizinio asmens, turinčio ginklą sportui, leidimo laikyti ginklus galiojimas taip pat panaikinamas fiziniam asmeniui nutraukus šaudymo sporto veiklą.
+4. Fizinio asmens, turinčio ginklą sportui, leidimo laikyti ginklus galiojimas taip pat panaikinamas fiziniam asmeniui nutraukus šaudymo sporto arba šaudymo veiklą.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2862](../../pakeitimai/2024/XIV-2862.md), 2024-06-27, paskelbta TAR 2024-07-05, i. k. 2024-12646
 
 5. Fizinio asmens, turinčio ginklą šaulio tarnybai, leidimo laikyti ginklus ir leidimo nešiotis ginklus galiojimas panaikinamas netekus narystės Lietuvos šaulių sąjungoje. Profesinės karo tarnybos kario, kario savanorio ir kito savanoriškos nenuolatinės karo tarnybos kario individualiems praktiniams įgūdžiams tobulinti leidimo laikyti ginklus ir leidimo nešiotis ginklus galiojimas panaikinamas karį atleidus iš tarnybos.
 Straipsnio dalies pakeitimai:
@@ -1958,3 +1966,8 @@ Lietuvos Respublikos ginklų ir šaudmenų kontrolės įstatymo Nr. IX-705 21, 2
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-57](../../pakeitimai/2024/XV-57.md), 2024-12-12, paskelbta TAR 2024-12-23, i. k. 2024-23066
 Lietuvos Respublikos ginklų ir šaudmenų kontrolės įstatymo Nr. IX-705 2, 12 ir 25 straipsnių pakeitimo įstatymas
+
+26.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2862](../../pakeitimai/2024/XIV-2862.md), 2024-06-27, paskelbta TAR 2024-07-05, i. k. 2024-12646
+Lietuvos Respublikos ginklų ir šaudmenų kontrolės įstatymo Nr. IX-705 13, 16 ir 40 straipsnių pakeitimo įstatymas
