@@ -666,9 +666,13 @@ Papildyta straipsniu:
 
 2) turėti įrangą ir prietaisus, įtrauktus į susisiekimo ministro tvirtinamą įrangos ir prietaisų, kurių reikia atitinkamų vidaus vandenų transporto priemonių techninei apžiūrai atlikti, sąrašą;
 
-3) turėti ne mažiau kaip keturis technines apžiūras atliekančius specialistus;
+3) turėti ne mažiau kaip du technines apžiūras atliekančius specialistus;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2536](../pakeitimai/2024/XIV-2536.md), 2024-04-11, paskelbta TAR 2024-04-19, i. k. 2024-07269
 
-4) jeigu siekia būti atestuoti atlikti vidaus vandenų transporto priemonių, išskyrus burines jachtas, techninę apžiūrą, – turi būti akredituoti kaip A tipo kontrolės įstaigos pagal tarptautinį standartą LST EN ISO/IEC 17020 „Atitikties įvertinimas. Reikalavimai, keliami įvairių tipų kontrolės įstaigų veiklai (ISO/IEC 17020)“.
+4) jeigu siekia būti atestuoti atlikti vidaus vandenų transporto priemonių, išskyrus burines jachtas, techninę apžiūrą, – turi būti akredituoti kaip C tipo kontrolės įstaigos pagal tarptautinį standartą LST EN ISO/IEC 17020 „Atitikties įvertinimas. Reikalavimai, keliami įvairių tipų kontrolės įstaigų veiklai (ISO/IEC 17020)“.
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2536](../pakeitimai/2024/XIV-2536.md), 2024-04-11, paskelbta TAR 2024-04-19, i. k. 2024-07269
 
 2. Jeigu asmuo siekia būti atestuotas atlikti vidaus vandenų transporto priemonių, išskyrus burines jachtas, techninę apžiūrą, šio straipsnio 1 dalies 3 punkte nurodyti specialistai privalo atitikti šiuos reikalavimus:
 
@@ -682,7 +686,9 @@ Papildyta straipsniu:
 
 1) turėti išsilavinimą pagal technologijos mokslų studijų krypčių grupės studijų kryptį ir ne trumpesnę kaip trejų metų darbo patirtį laivų techninės būklės priežiūros ir (ar) vertinimo srityje;
 
-2) ne mažiau kaip du specialistai privalo būti burinės jachtos laivavedžiai, turintys ne žemesnį kaip atviros jūros burinės jachtos vado kvalifikacijos laipsnį ir ne trumpesnį kaip penkerių metų buriavimo stažą, ir ne mažiau kaip du specialistai privalo būti burinės jachtos laivavedžiai, turintys ne žemesnį kaip vandenynų burinės jachtos vado kvalifikacijos laipsnį ir ne trumpesnį kaip penkerių metų buriavimo stažą.
+2) ne mažiau kaip vienas specialistas privalo būti burinės jachtos laivavedys, turintis ne žemesnį kaip atviros jūros burinės jachtos vado kvalifikacijos laipsnį ir ne trumpesnį kaip penkerių metų buriavimo stažą, ir ne mažiau kaip vienas specialistas privalo būti burinės jachtos laivavedys, turintis ne žemesnį kaip vandenynų burinės jachtos vado kvalifikacijos laipsnį ir ne trumpesnį kaip penkerių metų buriavimo stažą.
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2536](../pakeitimai/2024/XIV-2536.md), 2024-04-11, paskelbta TAR 2024-04-19, i. k. 2024-07269
 
 4. Asmenys turi pateikti Transporto saugos administracijai jos nustatytos formos prašymą ir pagal atestacijos reikalavimus reikalingus dokumentus, kuriais patvirtinama atitiktis šio straipsnio 1–3 dalyse nurodytiems reikalavimams.
 
@@ -1726,3 +1732,8 @@ Lietuvos Respublikos vidaus vandenų transporto kodekso 1, 6, 13, 15, 16, 16-1, 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2224](../pakeitimai/2023/XIV-2224.md), 2023-11-09, paskelbta TAR 2023-11-21, i. k. 2023-22370
 Lietuvos Respublikos vidaus vandenų transporto kodekso 27-1, 40, 47 straipsnių ir priedo pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2536](../pakeitimai/2024/XIV-2536.md), 2024-04-11, paskelbta TAR 2024-04-19, i. k. 2024-07269
+Lietuvos Respublikos vidaus vandenų transporto kodekso 16-2 straipsnio pakeitimo įstatymas
