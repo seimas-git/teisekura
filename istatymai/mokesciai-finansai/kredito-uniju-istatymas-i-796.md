@@ -1,10 +1,5 @@
 Įstatymas paskelbtas: Žin. 1995, Nr. 26-578, i. k. 0951010ISTA000I-796
 
-TAR pastaba. 23 straipsnio 6 dalies, 25 straipsnio 2 dalies ir 30 straipsnio 1 dalies  nuostatos taikomos kredito unijų stebėtojų tarybos pirmininko, stebėtojų tarybos nario, kredito unijų valdybos pirmininko, valdybos nario, paskolų komiteto pirmininko ar paskolų komiteto nario prašymams atsistatydinti iš pareigų, pateiktiems nuo 2023 m. sausio 1 d. 45 straipsnio 2 dalies  reikalavimų panaikinimas taikomas kredito unijos sprendimams skolinti, priimtiems nuo 2023 m. sausio 1 d.  77 straipsnio 2 dalies nuostatos taikomos bankroto procesams, pradėtiems nuo 2024 m. sausio 1 d.
-Lietuvos Respublikos Seimas, Įstatymas
-[Nr. XIV-1693](../../pakeitimai/2019/XIII-2132--2023-01-01.md), 2022-12-20, paskelbta TAR 2022-12-30, i. k. 2022-27550
-Lietuvos Respublikos kredito unijų įstatymo Nr. I-796 2, 5, 8, 10, 22, 23, 25, 27, 30, 45, 68, 74, 75, 77 straipsnių pakeitimo, Įstatymo papildymo 75-1 straipsniu ir vienuoliktuoju skirsniu ir 69 straipsnio pripažinimo netekusiu galios įstatymas
-
 Nauja redakcija nuo 2017-01-01:
 [Nr. XII-2567](../../pakeitimai/2016/XII-2567.md), 2016-06-30, paskelbta TAR 2016-07-13, i. k. 2016-20320
 
@@ -420,15 +415,18 @@ KREDITO UNIJOS VALDYMAS
 
 2) keisti kredito unijos buveinę;
 
-3) rinkti ir atšaukti stebėtojų tarybos, valdybos, paskolų komiteto narius ir iš jų atitinkamai – stebėtojų tarybos, valdybos, paskolų komiteto pirmininkus, auditorių ar audito įmonę;
+3) rinkti ir atšaukti stebėtojų tarybos, valdybos, paskolų komiteto narius ir iš jų atitinkamai – stebėtojų tarybos, valdybos, paskolų komiteto pirmininkus;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-102](../../pakeitimai/2016/XIII-102.md), 2016-12-15, paskelbta TAR 2016-12-23, i. k. 2016-29414
+[Nr. XIV-2828](../../pakeitimai/2024/XIV-2828.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12150
 
 4) priimti nutarimą pašalinti narį iš kredito unijos;
 
 5) nustatyti metines išmokas (tantjemas) kredito unijos vadovams ir paskolų komiteto nariams;
 
-6) nustatyti lėšų, kurias galima skirti auditoriaus arba audito įmonės darbui apmokėti, limitą;
+6) Neteko galios nuo 2024-07-01
+Straipsnio punkto naikinimas:
+[Nr. XIV-2828](../../pakeitimai/2024/XIV-2828.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12150
 Straipsnio punkto pakeitimai:
 [Nr. XIII-102](../../pakeitimai/2016/XIII-102.md), 2016-12-15, paskelbta TAR 2016-12-23, i. k. 2016-29414
 
@@ -513,7 +511,9 @@ Straipsnio dalies pakeitimai:
 
 1) visų iki bendrojo balsavimo biuletenio išsiuntimo dienos pasiūlytų sprendimų projektai. Jie turi būti suformuluoti taip, kad narys galėtų balsuoti už ar prieš sprendimo projektą;
 
-2) kandidatai į visuotinio narių susirinkimo renkamų kredito unijos organų narius, kitas pareigybes, įmonės kandidatės į renkamą audito įmonę. Kandidatai turi būti nurodyti taip, kad narys galėtų pažymėti, už kurį kandidatą balsuoja.
+2) kandidatai į visuotinio narių susirinkimo renkamų kredito unijos organų narius, kitas pareigybes. Kandidatai turi būti nurodyti taip, kad narys galėtų pažymėti, už kurį kandidatą balsuoja.
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2828](../../pakeitimai/2024/XIV-2828.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12150
 
 3. Užpildytame bendrajame balsavimo biuletenyje turi būti nurodyta kredito unijos nario vardas, pavardė ir gimimo data.
 
@@ -559,9 +559,10 @@ Straipsnio dalies pakeitimai:
 
 5) periodiškai vertina kredito unijos vidaus audito tarnybos ataskaitas;
 
-6) pateikia visuotiniam narių susirinkimui savo išvadas ir pasiūlymus dėl metinių finansinių ataskaitų rinkinio, pelno paskirstymo ir (ar) nuostolių atlyginimo tvarkos projektų bei valdybos parengtos kredito unijos veiklos ataskaitos, taip pat dėl vidaus audito tarnybos ir auditoriaus ar audito įmonės nustatytų pažeidimų ir kitų trūkumų;
+6) pateikia visuotiniam narių susirinkimui savo išvadas ir pasiūlymus dėl metinių finansinių ataskaitų rinkinio, pelno paskirstymo ir (ar) nuostolių atlyginimo tvarkos projektų bei valdybos parengtos kredito unijos veiklos ataskaitos, taip pat dėl vidaus audito tarnybos nustatytų pažeidimų ir trūkumų įvertinimo;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-102](../../pakeitimai/2016/XIII-102.md), 2016-12-15, paskelbta TAR 2016-12-23, i. k. 2016-29414
+[Nr. XIV-2828](../../pakeitimai/2024/XIV-2828.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12150
 
 7) nustato ir tvirtina skolinimo kredito unijos vadovams ir su kredito unijos vadovais artimaisiais ryšiais susijusiems asmenims sąlygas ir tvarką;
 
@@ -587,9 +588,10 @@ Straipsnio punkto pakeitimai:
 
 6. Stebėtojų tarybos posėdis yra teisėtas, kai jame dalyvauja daugiau kaip pusė jos narių. Nutarimas laikomas priimtu, jeigu už balsavo daugiau dalyvaujančių posėdyje stebėtojų tarybos narių negu prieš. Stebėtojų tarybos nariai turi lygias teises. Balsavimo metu kiekvienas narys turi po vieną balsą. Jeigu stebėtojų tarybos narys negali atvykti į posėdį, savo valią – už ar prieš balsuojamą nutarimą, su kurio projektu jis susipažinęs, – ne vėliau kaip iki posėdžio pradžios gali pranešti raštu.
 
-7. Stebėtojų taryba turi teisę pasikviesti auditorių arba audito įmonę patikrinti ir įvertinti kredito unijos finansines ataskaitas ir buhalterinę apskaitą.
+7. Stebėtojų taryba turi teisę pasikviesti auditorių arba audito įmonę patikrinti ir įvertinti kredito unijos finansines ataskaitas ir finansinę apskaitą.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-102](../../pakeitimai/2016/XIII-102.md), 2016-12-15, paskelbta TAR 2016-12-23, i. k. 2016-29414
+[Nr. XIV-2828](../../pakeitimai/2024/XIV-2828.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12150
 
 8. Stebėtojų tarybos reikalavimu kredito unijos valdyba ir administracijos vadovas privalo pateikti stebėtojų tarybai dokumentus, susijusius su kredito unijos veikla, taip pat sudaryti sąlygas patikrinti kredito unijos veiklą.
 
@@ -671,7 +673,9 @@ Straipsnio punkto pakeitimai:
 
 26 straipsnis. Kredito unijos administracija
 
-1. Kredito unijos administraciją sudaro kredito unijos administracijos vadovas, vyriausiasis buhalteris (buhalteris) ir kiti kredito unijos dokumentuose nurodyti kredito unijos darbuotojai. Kredito unijos administracija vykdo visuotinio narių susirinkimo, stebėtojų tarybos, valdybos nutarimus ir atlieka kitas įstatymuose, kredito unijos dokumentuose nustatytas funkcijas.
+1. Kredito unijos administraciją sudaro kredito unijos administracijos vadovas, apskaitą tvarkantis asmuo ir kiti kredito unijos dokumentuose nurodyti kredito unijos darbuotojai. Kredito unijos administracija vykdo visuotinio narių susirinkimo, stebėtojų tarybos, valdybos nutarimus ir atlieka kitas įstatymuose, kredito unijos dokumentuose nustatytas funkcijas.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2828](../../pakeitimai/2024/XIV-2828.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12150
 
 2. Kredito unijos administracijos vadovą renka ir atšaukia kredito unijos valdyba. Darbo sutartį su administracijos vadovu sudaro valdybos pirmininkas, o jeigu valdybos pirmininkas ir administracijos vadovas yra tas pats asmuo, darbo sutartį su administracijos vadovu pasirašo kitas valdybos įgaliotas valdybos narys. Administracijos vadovas pradeda eiti pareigas nuo darbo sutarties sudarymo dienos, jeigu joje nenustatyta kitaip, bet ne anksčiau, negu priežiūros institucija išdavė leidimą eiti kredito unijos administracijos vadovo pareigas.
 
@@ -679,9 +683,13 @@ Straipsnio punkto pakeitimai:
 
 4. Kredito unijos administracijos vadovas, nevykdantis ar netinkamai vykdantis teisės aktuose ar kredito unijos įstatuose nustatytas pareigas, atsako pagal įstatymus, kredito unijos įstatus, su kredito unija sudarytas sutartis.
 
-5. Kredito unijos administracijos vadovu negali būti kredito unijos stebėtojų tarybos narys, paskolų komiteto narys, vidaus audito tarnybos narys, kredito unijos vyriausiasis buhalteris (buhalteris), asmenys, esantys kitos kredito įstaigos valdybos nariais ar administracijos vadovais. Kredito unijos administracijos vadovas gali būti centrinės kredito unijos, kurios narė yra kredito unija, valdybos nariu.
+5. Kredito unijos administracijos vadovu negali būti kredito unijos stebėtojų tarybos narys, paskolų komiteto narys, vidaus audito tarnybos narys, kredito unijos apskaitą tvarkantis asmuo, asmenys, esantys kitos kredito įstaigos valdybos nariais ar administracijos vadovais. Kredito unijos administracijos vadovas gali būti centrinės kredito unijos, kurios narė yra kredito unija, valdybos nariu.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2828](../../pakeitimai/2024/XIV-2828.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12150
 
-6. Kredito unijos vyriausiuoju buhalteriu (buhalteriu) negali būti kredito unijos stebėtojų tarybos narys, valdybos narys, paskolų komiteto narys, vidaus audito tarnybos narys, kredito unijos administracijos vadovas, asmenys, esantys kitos kredito įstaigos valdybos nariais ar administracijos vadovais.
+6. Kredito unijos apskaitą tvarkančiu asmeniu negali būti kredito unijos stebėtojų tarybos narys, valdybos narys, paskolų komiteto narys, vidaus audito tarnybos narys, kredito unijos administracijos vadovas, asmenys, esantys kitos kredito įstaigos valdybos nariais ar administracijos vadovais.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2828](../../pakeitimai/2024/XIV-2828.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12150
 
 7. Administracijos vadovas:
 
@@ -1056,7 +1064,9 @@ KREDITO UNIJOS APSKAITA. FINANSINIŲ ATASKAITŲ RINKINIAI IR AUDITAS
 
 50 straipsnis. Apskaita
 
-1. Kredito unija privalo tvarkyti buhalterinę apskaitą vadovaudamasi Lietuvos Respublikos įstatymais ir kitais teisės aktais, taip pat kredito unijos pasirinkta apskaitos politika.
+1. Kredito unija privalo tvarkyti finansinę apskaitą vadovaudamasi Lietuvos Respublikos įstatymais ir kitais teisės aktais, taip pat savo pasirinkta apskaitos politika.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2828](../../pakeitimai/2024/XIV-2828.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12150
 
 2. Apskaitos politika turi apimti bendruosius apskaitos principus, apskaitos metodus ir taisykles, skirtas kredito unijos apskaitai tvarkyti ir finansinių ataskaitų rinkiniams sudaryti bei pateikti.
 
@@ -1101,6 +1111,10 @@ Straipsnio dalies pakeitimai:
 [Nr. XIII-2132](../../pakeitimai/2019/XIII-2132.md), 2019-05-28, paskelbta TAR 2019-05-31, i. k. 2019-08711
 
 6. Premijos ir kitos kredito unijos įstatuose nustatytos išmokos kredito unijos vadovams išmokamos metams pasibaigus, jeigu tokį sprendimą priima kredito unijos visuotinis narių susirinkimas, tvirtindamas metinių finansinių ataskaitų rinkinį.
+
+7. Kredito unijų metinių finansinių ataskaitų duomenys įtraukiami į centrinės kredito unijos finansinės grupės, veikiančios pagal Centrinių kredito unijų įstatymą, jungtinių finansinių ataskaitų rinkinį. Jungtinių finansinių ataskaitų rinkinys sudaromas priežiūros institucijos nustatyta tvarka, jo auditas atliekamas ne rečiau kaip kartą per metus. Atskirų kredito unijų metinių finansinių ataskaitų rinkinių auditas nėra atliekamas, jeigu centrinė kredito unija, kurios narė yra atskira kredito unija, arba priežiūros institucija nenurodo kitaip.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2828](../../pakeitimai/2024/XIV-2828.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12150
 
 52 straipsnis. Neteko galios nuo 2023-01-01
 Straipsnio naikinimas:
@@ -1949,3 +1963,8 @@ Lietuvos Respublikos kredito unijų įstatymo Nr. I-796 77 straipsnio pakeitimo 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1693](../../pakeitimai/2019/XIII-2132--2023-01-01.md), 2022-12-20, paskelbta TAR 2022-12-30, i. k. 2022-27550
 Lietuvos Respublikos kredito unijų įstatymo Nr. I-796 2, 5, 8, 10, 22, 23, 25, 27, 30, 45, 68, 74, 75, 77 straipsnių pakeitimo, Įstatymo papildymo 75-1 straipsniu ir vienuoliktuoju skirsniu ir 69 straipsnio pripažinimo netekusiu galios įstatymas
+
+18.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2828](../../pakeitimai/2024/XIV-2828.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12150
+Lietuvos Respublikos kredito unijų įstatymo Nr. I-796 18, 22, 24, 26, 50 ir 51 straipsnių pakeitimo įstatymas
