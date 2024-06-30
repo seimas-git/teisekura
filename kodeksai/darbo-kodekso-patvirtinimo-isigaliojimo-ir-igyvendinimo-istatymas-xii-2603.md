@@ -2249,7 +2249,9 @@ Straipsnio punkto pakeitimai:
 
 1. Darbuotojoms suteikiamos nėštumo ir gimdymo atostogos – septyniasdešimt kalendorinių dienų iki gimdymo ir penkiasdešimt šešios kalendorinės dienos po gimdymo (komplikuoto gimdymo atveju arba gimus dviem ir daugiau vaikų – septyniasdešimt kalendorinių dienų). Šios atostogos apskaičiuojamos bendrai ir suteikiamos darbuotojai visos, nepaisant faktiškai iki gimdymo panaudotų dienų skaičiaus. Jeigu darbuotoja nesinaudoja nėštumo ir gimdymo atostogomis, darbdavys privalo suteikti keturiolikos dienų atostogų dalį iš karto po gimdymo, nepriklausomai nuo darbuotojos prašymo.
 
-2. Darbuotojams, paskirtiems naujagimių globėjais, suteikiamos atostogos už laiką nuo globos nustatymo dienos, iki kūdikiui sukanka septyniasdešimt dienų.
+2. Darbuotojams, paskirtiems naujagimių globėjais, suteikiamos atostogos už laiką nuo globos nustatymo dienos, iki kūdikiui sukanka septyniasdešimt dienų. Įmotėms suteikiamos trisdešimties kalendorinių dienų trukmės atostogos, kurioms mutatis mutandis taikomos šio kodekso 133 straipsnio 2 dalies nuostatos.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2228](../pakeitimai/2023/XIV-2228.md), 2023-11-09, paskelbta TAR 2023-11-21, i. k. 2023-22373
 
 3. Už šio straipsnio 1 ir 2 dalyse nustatytų atostogų laiką mokama Lietuvos Respublikos ligos ir motinystės socialinio draudimo įstatymo nustatyta išmoka.
 
