@@ -207,16 +207,16 @@ Nedarbo draudimo išmoka, neišmokėta iki turėjusio į ją teisę asmens mirti
 
 15 straipsnis. Nedarbo draudimo išmokos grąžinimas
 
-1. Jeigu nedarbo draudimo išmoka buvo išmokėta bedarbiui, kuris dirbo nelegalų darbą, jis privalo grąžinti nedarbo draudimo išmoką už nelegalaus darbo laikotarpį.
-TAR pastaba. 1 dalies nuostatos taikomos skiriant nedarbo socialinio draudimo išmokas asmenims, kurie įsiregistravo Užimtumo tarnyboje prie Socialinės apsaugos ir darbo ministerijos ir kuriems suteiktas bedarbio statusas po 2020 m. sausio 1 d., bei skiriant dalinio darbo išmokas asmenims, kuriems Lietuvos Respublikos darbo kodekso nustatyta tvarka darbdavio sprendimas nustatyti dalinį darbą įsigalioja po 2020 m. sausio 1 d.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-2652](../../pakeitimai/2019/XIII-2652.md), 2019-12-12, paskelbta TAR 2019-12-21, i. k. 2019-20993
+1. Jeigu nedarbo draudimo išmoka buvo išmokėta bedarbiui, kuris dirbo nelegalų darbą ar vykdė nedeklaruotą savarankišką veiklą, jis privalo grąžinti nedarbo draudimo išmoką už nelegalaus darbo ar nedeklaruotos savarankiškos veiklos laikotarpį.
+TAR pastaba: straipsnio 1 dalies nuostata dėl nedarbo socialinio draudimo išmokos grąžinimo, jeigu vykdyta nedeklaruota savarankiška veikla, taikoma bedarbiui, kuris vykdė nedeklaruotą savarankišką veiklą 2024 m. liepos 1 d. ar vėliau.
 
 2. Jeigu neteisėtai gauta nedarbo draudimo išmoka negrąžinama per 3 mėnesius nuo Valstybinio socialinio draudimo fondo valdybos teritorinio skyriaus kreipimosi į asmenį dėl susidariusios nedarbo draudimo išmokos permokos grąžinimo, permoka Valstybinio socialinio draudimo fondo valdybos teritorinio skyriaus direktoriaus sprendimu gali būti išieškota (išskaityta) iš bet kurios kitos Valstybinio socialinio draudimo fondo valdybos teritoriniame skyriuje jam paskirtos (mokamos) išmokos arba išieškoma Valstybinio socialinio draudimo įstatymo nustatyta tvarka.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-1340](../../pakeitimai/2018/XIII-1340.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11436
 
-3. Išmokėtos nedarbo draudimo išmokos grąžinti nereikia tuo atveju, jeigu bedarbis, kuris dirba nelegalų darbą, apie tai praneša bent vienai iš nelegalaus darbo kontrolę vykdančių institucijų.
+3. Išmokėtos nedarbo draudimo išmokos grąžinti nereikia, jeigu bedarbis, kuris dirba nelegalų darbą, apie tai praneša bent vienai iš Užimtumo įstatymo 55 straipsnyje nurodytų institucijų ir bendradarbiauja su šiomis institucijomis, kol jos priima nutarimą.
+TAR pastaba:  straipsnio 3 dalies nuostata dėl bedarbio bendradarbiavimo su Lietuvos Respublikos užimtumo įstatymo 55 straipsnyje nurodytomis institucijomis, kol jos priima nutarimą, taikoma bedarbiui, kuris atliko šiuos veiksmus 2024 m. liepos 1 d. ar vėliau.
+
+Straipsnio pakeitimai:
+[Nr. XIV-2659](../../pakeitimai/2024/XIV-2659.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09700
 
 III SKYRIUS
 DALINIO DARBO IŠMOKA
