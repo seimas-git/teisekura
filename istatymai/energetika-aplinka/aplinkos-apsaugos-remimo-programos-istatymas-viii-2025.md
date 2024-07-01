@@ -30,7 +30,9 @@ Programos lėšas sudaro:
 
 3) lėšos, gautos kaip mokestis už aplinkos teršimą, kai jis taikomas už nuslėptą taršą, taip pat lėšos, gautos kaip didesnio tarifo mokestis už valstybinius gamtos išteklius, nedeklaruotą ar deklaruotą mažesnį, negu išgautas, gamtos išteklių kiekį ir (ar) be leidimo išgautą gamtos išteklių kiekį;
 
-4) lėšos, gautos realizavus konfiskuotus aplinkos apsaugos nusikaltimų ir pažeidimų padarymo įrankius, priemones ir neteisėtai įgytus gamtos išteklius;
+4) lėšos, gautos realizavus konfiskuotą turtą, kuris buvo aplinkos apsaugos nusikaltimo ar pažeidimo padarymo įrankis, priemonė, dalykas ar aplinkos apsaugą reglamentuojančių įstatymų uždraustos veikos rezultatas;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2787](../../pakeitimai/2024/XIV-2787.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11786
 
 5) lėšos už mėgėjų žvejybos leidimus valstybiniuose vandens telkiniuose, į kuriuos neišduoti leidimai naudoti žvejybos plotą;
 
@@ -167,3 +169,8 @@ Dėl Lietuvos Respublikos įstatymų, kuriais reguliuojamas tam tikrų programų
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1706](../../pakeitimai/2022/XIV-1706.md), 2022-12-20, paskelbta TAR 2022-12-30, i. k. 2022-27554
 Lietuvos Respublikos aplinkos apsaugos rėmimo programos įstatymo Nr. VIII-2025 pakeitimo įstatymas
+
+17.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2787](../../pakeitimai/2024/XIV-2787.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11786
+Lietuvos Respublikos aplinkos apsaugos rėmimo programos įstatymo Nr. VIII-2025 3 straipsnio pakeitimo įstatymas
