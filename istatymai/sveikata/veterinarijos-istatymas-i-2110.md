@@ -54,7 +54,9 @@ Papildyta straipsnio dalimi:
 
 15. Veterinarinės medicinos rezidentūra – universitetinės veterinarijos mokslų veterinarijos studijų krypties studijos, skirtos asmenims, turintiems veterinarijos mokslų magistro kvalifikacinį laipsnį (arba jam lygiavertę aukštojo mokslo kvalifikaciją) ir siekiantiems įgyti veterinarinės medicinos praktikos specializaciją.
 
-16. Veterinarinės medicinos rezidentūros bazė – universitetas, vykdantis veterinarinės medicinos rezidentūrą, ir (ar) kitas žemės ūkio ministro nustatyta tvarka universiteto įvertintas ir parinktas juridinis asmuo, kita organizacija, juridinio asmens ar kitos organizacijos padalinys (filialas, atstovybė) veterinarinės medicinos rezidentūros studijų programos praktinei daliai vykdyti.
+16. Veterinarinės medicinos rezidentūros bazė – universitetas, vykdantis veterinarinės medicinos rezidentūrą, ir (ar) kitas žemės ūkio ministro ir aplinkos ministro nustatyta tvarka universiteto įvertintas ir parinktas juridinis asmuo, kita organizacija, juridinio asmens ar kitos organizacijos padalinys (filialas, atstovybė) veterinarinės medicinos rezidentūros studijų programos praktinei daliai vykdyti.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2858](../../pakeitimai/2024/XIV-2858.md), 2024-06-27, paskelbta TAR 2024-07-08, i. k. 2024-12741
 
 17. Veterinarinės priemonės – veterinariniai biocidiniai produktai, veterinarinėje medicinoje naudojami įrankiai, medžiagos.
 
@@ -139,7 +141,9 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-3206](../../pakeitimai/2020/XIII-3206.md), 2020-06-29, paskelbta TAR 2020-07-09, i. k. 2020-15399
 
-2. Šiame straipsnyje nustatytas funkcijas Valstybinė maisto ir veterinarijos tarnyba įgyvendina tiek tiesiogiai, tiek per pavaldžius teritorinius padalinius ir kitas pavaldžias įstaigas.
+2. Neteko galios nuo 2024-07-09
+Straipsnio dalies naikinimas:
+[Nr. XIV-2858](../../pakeitimai/2024/XIV-2858.md), 2024-06-27, paskelbta TAR 2024-07-08, i. k. 2024-12741
 
 3. Valstybinė maisto ir veterinarijos tarnyba pagal kompetenciją, nustatytą šiame įstatyme ir kituose teisės aktuose, priima teisės aktus.
 
@@ -201,7 +205,10 @@ Valstybinės maisto ir veterinarijos tarnybos pareigūnai privalo:
 
 10 straipsnis. Valstybinės maisto ir veterinarijos tarnybos išlaikymas
 
-Valstybinė maisto ir veterinarijos tarnyba ir jai pavaldžios įstaigos yra išlaikomos iš biudžeto lėšų ir kitų teisėtai įgytų lėšų.
+Valstybinė maisto ir veterinarijos tarnyba yra išlaikoma iš valstybės biudžeto lėšų ir kitų teisėtai įgytų lėšų.
+
+Straipsnio pakeitimai:
+[Nr. XIV-2858](../../pakeitimai/2024/XIV-2858.md), 2024-06-27, paskelbta TAR 2024-07-08, i. k. 2024-12741
 
 TREČIASIS SKIRSNIS
 VETERINARIJOS PRAKTIKA IR VETERINARINĖS MEDICINOS REZIDENTŪRA
@@ -306,7 +313,9 @@ Veterinarijos praktikos licencijos turėtojai privalo:
 
 1. Veterinarinės medicinos rezidentūrą sudaro teorinė ir praktinė dalys. Veterinarijos gydytojas rezidentas veterinarinės medicinos rezidentūros bazėje (bazėse) atlieka veterinarinės medicinos rezidentūros studijų programos praktinę dalį pagal atitinkamą veterinarinės medicinos rezidentūros studijų programą tik prižiūrimas veterinarijos gydytojo rezidento vadovo, turinčio veterinarinės medicinos magistro kvalifikacinį laipsnį (arba lygiavertę aukštojo mokslo kvalifikaciją), veterinarijos praktikos licenciją ir ne mažesnį kaip 5 metų darbo stažą veterinarinės medicinos praktikos srityje, kuri atitinka veterinarinės medicinos rezidento siekiamą įgyti veterinarinės medicinos praktikos specializaciją.
 
-2. Veterinarinės medicinos rezidentūros bazė su veterinarijos gydytoju rezidentu sudaro terminuotą darbo sutartį ir jis įdarbinamas veterinarijos gydytoju rezidentu veterinarinės medicinos rezidentūros bazėje. Veterinarijos gydytojui rezidentui mokama pareiginė alga, kuri apskaičiuojama pareiginės algos koeficientą dauginant iš pareiginės algos bazinio dydžio, nustatomo Lietuvos Respublikos valstybės ir savivaldybių įstaigų darbuotojų darbo apmokėjimo įstatyme nustatyta tvarka. Veterinarijos gydytojui rezidentui taikomas pareiginės algos koeficientas – 7,6. Veterinarijos gydytojo rezidento pareiginė alga mokama iš Lietuvos Respublikos žemės ūkio ministerijai skirtų valstybės biudžeto asignavimų. Veterinarinės medicinos rezidentūros vietų, į kurias priimtiems asmenims pareiginė alga mokama iš Žemės ūkio ministerijai skirtų valstybės biudžeto asignavimų, skaičius neturi viršyti tais metais vientisąsias veterinarijos medicinos studijas turinčių baigti asmenų skaičiaus. Lėšos veterinarinės medicinos rezidentūros bazėms paskirstomos žemės ūkio ministro nustatyta tvarka.
+2. Veterinarinės medicinos rezidentūros bazė su veterinarijos gydytoju rezidentu sudaro terminuotą darbo sutartį ir jis įdarbinamas veterinarijos gydytoju rezidentu veterinarinės medicinos rezidentūros bazėje. Veterinarijos gydytojui rezidentui mokama pareiginė alga, kuri apskaičiuojama pareiginės algos koeficientą dauginant iš Lietuvos Respublikos pareiginės algos (atlyginimo) bazinio dydžio nustatymo ir asignavimų darbo užmokesčiui perskaičiavimo įstatyme nustatyto pareiginės algos (atlyginimo) bazinio dydžio. Veterinarijos gydytojui rezidentui taikomas pareiginės algos koeficientas – 0,7918. Veterinarijos gydytojo rezidento pareiginė alga mokama iš Lietuvos Respublikos žemės ūkio ministerijai ir Lietuvos Respublikos aplinkos ministerijai patvirtintų valstybės biudžeto asignavimų. Lėšos veterinarinės medicinos rezidentūros bazėms paskirstomos žemės ūkio ministro ir aplinkos ministro nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2858](../../pakeitimai/2024/XIV-2858.md), 2024-06-27, paskelbta TAR 2024-07-08, i. k. 2024-12741
 
 Papildyta straipsniu:
 [Nr. XIII-1686](../../pakeitimai/2018/XIII-1686.md), 2018-12-04, paskelbta TAR 2018-12-10, i. k. 2018-20186
@@ -437,7 +446,9 @@ Medžioklės plotų naudotojai privalo užtikrinti tinkamą medžiojamųjų gyv�
 
 1. Valstybinė veterinarinė priežiūra atliekama vadovaujantis Reglamentu (ES) 2017/625 ir Lietuvos Respublikos viešojo administravimo įstatymo nuostatomis tiek, kiek jos neprieštarauja Reglamentui (ES) 2017/625.
 
-2. Veterinarinės kontrolės subjektų, tvarkančių gyvūninius produktus, pašarus ir jų priedus, šalutinius gyvūninius produktus ir jų gaminius, genetinės medžiagos produktus, laikančių, naudojančių, vežančių gyvūnus ar jais prekiaujančių, valstybinei veterinarinei priežiūrai šio įstatymo nuostatos taikomos tiek, kiek jos neprieštarauja Pašarų įstatymo, Maisto įstatymo, Lietuvos Respublikos ūkinių gyvūnų veislininkystės įstatymo, Gyvūnų gerovės ir apsaugos įstatymo nuostatoms.
+2. Veterinarinės kontrolės subjektų, tvarkančių gyvūninius produktus, pašarus ir jų priedus, šalutinius gyvūninius produktus ir jų gaminius, genetinės medžiagos produktus, laikančių, naudojančių, vežančių gyvūnus ar jais prekiaujančių, valstybinei veterinarinei priežiūrai šio įstatymo nuostatos taikomos tiek, kiek jos neprieštarauja Pašarų įstatymo, Veterinarinių vaistų įstatymo, Maisto įstatymo, Gyvūnų gerovės ir apsaugos įstatymo nuostatoms.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2858](../../pakeitimai/2024/XIV-2858.md), 2024-06-27, paskelbta TAR 2024-07-08, i. k. 2024-12741
 
 3. Valstybinė maisto ir veterinarijos tarnyba užtikrina asmenų, kurie pranešė apie šio įstatymo ir kitų veterinarijos reikalavimus reglamentuojančių teisės aktų pažeidimus, asmens duomenų konfidencialumą ar anonimiškumą įstatymų ir kitų teisės aktų nustatyta tvarka.
 
@@ -550,3 +561,8 @@ Lietuvos Respublikos veterinarijos įstatymo Nr. I-2110 2, 17 straipsnių ir pri
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1824](../../pakeitimai/2023/XIV-1824.md), 2023-03-23, paskelbta TAR 2023-03-29, i. k. 2023-05490
 Lietuvos Respublikos veterinarijos įstatymo Nr. I-2110 8 straipsnio pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2858](../../pakeitimai/2024/XIV-2858.md), 2024-06-27, paskelbta TAR 2024-07-08, i. k. 2024-12741
+Lietuvos Respublikos veterinarijos įstatymo Nr. I-2110 2, 6, 10, 13-1 ir 19 straipsnių pakeitimo įstatymas
