@@ -165,7 +165,11 @@ Straipsnio dalies pakeitimai:
 
 5) keisti valiutą (grynaisiais pinigais);
 
-6) leisti elektroninių pinigų žetonus, kaip jie apibrėžti Reglamento (ES) 2023/1114 3 straipsnio 1 dalies 7 punkte, Reglamento (ES) 2023/1114 IV antraštinėje dalyje nustatyta apimtimi ir tvarka.
+6) leisti elektroninių pinigų žetonus, kaip jie apibrėžti Reglamento (ES) 2023/1114 3 straipsnio 1 dalies 7 punkte, Reglamento (ES) 2023/1114 IV antraštinėje dalyje nustatyta apimtimi ir tvarka;
+Papildyta straipsnio punktu:
+[Nr. XIV-2885](../../pakeitimai/2024/XIV-2714.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13494
+
+7) teikti kriptoturto paslaugas, kaip jos apibrėžtos Reglamento (ES) 2023/1114 3 straipsnio 1 dalies 16 punkte, Reglamento (ES) 2023/1114 60 straipsnyje nustatyta apimtimi ir tvarka.
 Papildyta straipsnio punktu:
 [Nr. XIV-2885](../../pakeitimai/2024/XIV-2714.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13494
 
