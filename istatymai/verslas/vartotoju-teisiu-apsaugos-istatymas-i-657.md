@@ -561,7 +561,9 @@ TAR pastaba. Įstatymo nuostatos dėl vartojimo ginčų neteisminio sprendimo pr
 
 1) Lietuvos Respublikos ryšių reguliavimo tarnyba – vartotojų ir elektroninių ryšių paslaugų teikėjų arba pašto paslaugos teikėjų ginčus dėl Lietuvos Respublikos elektroninių ryšių įstatymo ir Lietuvos Respublikos pašto įstatymo reglamentuojamų santykių;
 
-2) Lietuvos bankas – vartojimo ginčus dėl finansinių paslaugų, nurodytus Lietuvos Respublikos Lietuvos banko įstatyme;
+2) Lietuvos bankas – vartojimo ginčus dėl finansinių paslaugų ir kitus Lietuvos Respublikos Lietuvos banko įstatyme nurodytus vartojimo ginčus;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2894](../../pakeitimai/2024/XIV-2749.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13503
 
 3) Valstybinė energetikos reguliavimo taryba – vartotojų ir energetikos įmonių, geriamojo vandens tiekimo ir (ar) nuotekų tvarkymo įmonių ginčus dėl apmokėjimo už suvartotą energiją ar paslaugas, dėl valstybės reguliuojamų kainų ir (ar) tarifų taikymo, dėl energetikos įmonių veiklos ar neveikimo tiekiant, skirstant, perduodant, laikant energiją, dėl prisijungimo, energijos ir energijos išteklių tiekimo srautų balansavimo, vartotojų ir energetikos įmonių ginčus dėl energetikos objektų, įrenginių ir apskaitos priemonių naudojimo, energijos tiekimo nutraukimo, sustabdymo ar ribojimo, taip pat vartotojų ir energijos taupymo paslaugų teikėjų ginčus dėl energijos taupymo paslaugų teikimo ir kitus vartotojų ir energetikos įmonių ginčus energetikos srityje;
 Straipsnio punkto pakeitimai:
@@ -1871,3 +1873,13 @@ Lietuvos Respublikos vartotojų teisių apsaugos įstatymo Nr. I-657 49-1 straip
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2145](../../pakeitimai/2023/XIV-2145.md), 2023-06-29, paskelbta TAR 2023-07-05, i. k. 2023-14041
 Lietuvos Respublikos vartotojų teisių apsaugos įstatymo Nr. I-657 12 ir 49-1 straipsnių pakeitimo įstatymas
+
+26.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2749](../../pakeitimai/2024/XIV-2749.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11255
+Lietuvos Respublikos vartotojų teisių apsaugos įstatymo Nr. I-657 40 straipsnio pakeitimo ir Įstatymo papildymo 6-1 straipsniu įstatymas
+
+27.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2894](../../pakeitimai/2024/XIV-2749.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13503
+Lietuvos Respublikos vartotojų teisių apsaugos įstatymo Nr. I-657 22 straipsnio pakeitimo įstatymas
