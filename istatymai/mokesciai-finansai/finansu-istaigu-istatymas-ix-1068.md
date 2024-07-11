@@ -350,7 +350,11 @@ Straipsnio punkto pakeitimai:
 Papildyta straipsnio punktu:
 [Nr. XII-2772](../../pakeitimai/2016/XII-2772.md), 2016-11-10, paskelbta TAR 2016-11-17, i. k. 2016-26973
 
-23) su turtu susietų žetonų, kaip jie apibrėžti Reglamento (ES) 2023/1114 3 straipsnio 1 dalies 6 punkte, leidimas.
+23) su turtu susietų žetonų, kaip jie apibrėžti Reglamento (ES) 2023/1114 3 straipsnio 1 dalies 6 punkte, leidimas;
+Papildyta straipsnio punktu:
+[Nr. XIV-2882](../../pakeitimai/2024/XIV-2882.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13488
+
+24) kriptoturto paslaugos, kaip jos apibrėžtos Reglamento (ES) 2023/1114 3 straipsnio 1 dalies 16 punkte.
 Papildyta straipsnio punktu:
 [Nr. XIV-2882](../../pakeitimai/2024/XIV-2882.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13488
 
