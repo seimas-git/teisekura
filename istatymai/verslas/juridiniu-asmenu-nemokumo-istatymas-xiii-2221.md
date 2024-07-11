@@ -25,10 +25,11 @@ Straipsnio dalies pakeitimai:
 
 5. Juridinių asmenų veiklą reguliuojančiuose įstatymuose gali būti nustatyti juridinių asmenų restruktūrizavimo proceso ir bankroto proceso ypatumai.
 
-6. Šis įstatymas taikomas tiek, kiek jis neprieštarauja Lietuvos Respublikos finansinio užtikrinimo susitarimų įstatymui, Lietuvos Respublikos atsiskaitymų baigtinumo mokėjimo ir vertybinių popierių atsiskaitymo sistemose įstatymui, Lietuvos Respublikos finansinių priemonių rinkų įstatymui, Lietuvos Respublikos mokėjimo įstaigų įstatymui, Lietuvos Respublikos elektroninių pinigų ir elektroninių pinigų įstaigų įstatymui ir Lietuvos Respublikos pakeitimo vertybiniais popieriais ir padengtųjų obligacijų įstatymui.
+6. Šis įstatymas taikomas tiek, kiek jis neprieštarauja Lietuvos Respublikos finansinio užtikrinimo susitarimų įstatymui, Lietuvos Respublikos atsiskaitymų baigtinumo mokėjimo ir vertybinių popierių atsiskaitymo sistemose įstatymui, Lietuvos Respublikos finansinių priemonių rinkų įstatymui, Lietuvos Respublikos mokėjimo įstaigų įstatymui, Lietuvos Respublikos elektroninių pinigų ir elektroninių pinigų įstaigų įstatymui, Lietuvos Respublikos kredito administratorių ir kredito pirkėjų įstatymui ir Lietuvos Respublikos pakeitimo vertybiniais popieriais ir padengtųjų obligacijų įstatymui.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-450](../../pakeitimai/2021/XIV-450.md), 2021-06-29, paskelbta TAR 2021-07-08, i. k. 2021-15468
 [Nr. XIV-1344](../../pakeitimai/2022/XIV-1344.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15418
+[Nr. XIV-2898](../../pakeitimai/2024/XIV-2898.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13507
 
 7. Šio įstatymo nuostatos skirtos Europos Sąjungos teisės aktams, nurodytiems šio įstatymo priede, įgyvendinti.
 Straipsnio dalies pakeitimai:
@@ -3103,4 +3104,9 @@ Lietuvos Respublikos juridinių asmenų nemokumo įstatymo Nr. XIII-2221 1 strai
 3.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1457](../../pakeitimai/2022/XIV-1457.md), 2022-10-27, paskelbta TAR 2022-11-07, i. k. 2022-22568
+Lietuvos Respublikos juridinių asmenų nemokumo įstatymo Nr. XIII-2221 1 straipsnio pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2898](../../pakeitimai/2024/XIV-2898.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13507
 Lietuvos Respublikos juridinių asmenų nemokumo įstatymo Nr. XIII-2221 1 straipsnio pakeitimo įstatymas
