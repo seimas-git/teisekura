@@ -657,7 +657,7 @@ Skirsnio pavadinimas keistas:
 
 42 straipsnis. Lietuvos banko tikslas, funkcijos, teisės ir pareigos atliekant finansų rinkos priežiūrą
 
-1. Prižiūrimi finansų rinkos dalyviai yra bankai, užsienio valstybių bankų filialai, įsteigti Lietuvos Respublikoje, centrinės kredito unijos, kredito unijos, draudimo įmonės, perdraudimo įmonės, užsienio valstybių draudimo ir perdraudimo įmonių filialai, įsteigti Lietuvos Respublikoje, draudimo brokerių įmonės ir užsienio valstybių draudimo ir perdraudimo tarpininkų filialai, įsteigti Lietuvos Respublikoje, elektroninių pinigų įstaigos, elektroninių pinigų įstaigų tarpininkai ir užsienio valstybių elektroninių pinigų įstaigų filialai, įsteigti Lietuvos Respublikoje, finansų maklerio įmonės, finansų maklerio įmonės priklausomi tarpininkai, finansų patarėjo įmonės, reguliuojamos rinkos operatoriai, informacijos apie sandorius paslaugų teikėjai, lyginamojo indekso administratoriai, prižiūrimi duomenų tiekėjai, valdymo įmonės, investicinės bendrovės, Europos asmeninės pensijos produkto teikėjai ir Europos asmeninės pensijos produkto platintojai, depozitoriumai, užsienio valstybių finansų maklerio įmonės ir valdymo įmonių filialai, įsteigti Lietuvos Respublikoje, profesinių pensijų asociacijos (toliau – pensijų asociacijos), pensijų anuitetų mokėtojai, kontroliuojančiosios investicinės bendrovės ir emitentai, mokėjimo įstaigos ir mokėjimo įstaigų tarpininkai, vartojimo kredito davėjai, vartojimo kredito tarpininkai, kredito davėjai, tarpusavio skolinimo platformos operatoriai ir kredito tarpininkai, sutelktinio finansavimo paslaugų teikėjai, mokėjimo ir vertybinių popierių atsiskaitymo sistemų operatoriai, nacionalinės plėtros įstaigos ir valiutos keityklų operatoriai, mišrios veiklos finansų kontroliuojančiosios įmonės, įsteigtos Lietuvos Respublikoje, finansų kontroliuojančiosios bendrovės, įsteigtos Lietuvos Respublikoje, pagrindinės sandorio šalys, padengtųjų obligacijų bendrovės, pakeitimo vertybiniais popieriais bendrovės ir pakeitimo vertybiniais popieriais iniciatoriai, pakeitimo vertybiniais popieriais rėmėjai, pirminiai skolintojai ir trečiosios šalys, tikrinančios pakeitimo vertybiniais popieriais atitiktį paprastiems, skaidriems ir standartizuotiems kriterijams (toliau – PSS kriterijai), su turtu susietų žetonų emitentai, elektroninių pinigų žetonų emitentai.
+1. Prižiūrimi finansų rinkos dalyviai yra bankai, užsienio valstybių bankų filialai, įsteigti Lietuvos Respublikoje, centrinės kredito unijos, kredito unijos, draudimo įmonės, perdraudimo įmonės, užsienio valstybių draudimo ir perdraudimo įmonių filialai, įsteigti Lietuvos Respublikoje, draudimo brokerių įmonės ir užsienio valstybių draudimo ir perdraudimo tarpininkų filialai, įsteigti Lietuvos Respublikoje, elektroninių pinigų įstaigos, elektroninių pinigų įstaigų tarpininkai ir užsienio valstybių elektroninių pinigų įstaigų filialai, įsteigti Lietuvos Respublikoje, finansų maklerio įmonės, finansų maklerio įmonės priklausomi tarpininkai, finansų patarėjo įmonės, reguliuojamos rinkos operatoriai, informacijos apie sandorius paslaugų teikėjai, lyginamojo indekso administratoriai, prižiūrimi duomenų tiekėjai, valdymo įmonės, investicinės bendrovės, Europos asmeninės pensijos produkto teikėjai ir Europos asmeninės pensijos produkto platintojai, depozitoriumai, užsienio valstybių finansų maklerio įmonės ir valdymo įmonių filialai, įsteigti Lietuvos Respublikoje, profesinių pensijų asociacijos (toliau – pensijų asociacijos), pensijų anuitetų mokėtojai, kontroliuojančiosios investicinės bendrovės ir emitentai, mokėjimo įstaigos ir mokėjimo įstaigų tarpininkai, vartojimo kredito davėjai, vartojimo kredito tarpininkai, kredito davėjai, tarpusavio skolinimo platformos operatoriai ir kredito tarpininkai, sutelktinio finansavimo paslaugų teikėjai, mokėjimo ir vertybinių popierių atsiskaitymo sistemų operatoriai, nacionalinės plėtros įstaigos ir valiutos keityklų operatoriai, mišrios veiklos finansų kontroliuojančiosios įmonės, įsteigtos Lietuvos Respublikoje, finansų kontroliuojančiosios bendrovės, įsteigtos Lietuvos Respublikoje, pagrindinės sandorio šalys, padengtųjų obligacijų bendrovės, pakeitimo vertybiniais popieriais bendrovės ir pakeitimo vertybiniais popieriais iniciatoriai, pakeitimo vertybiniais popieriais rėmėjai, pirminiai skolintojai ir trečiosios šalys, tikrinančios pakeitimo vertybiniais popieriais atitiktį paprastiems, skaidriems ir standartizuotiems kriterijams (toliau – PSS kriterijai), su turtu susietų žetonų emitentai, elektroninių pinigų žetonų emitentai, kredito administratoriai.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1854](../../pakeitimai/2018/XIII-1854.md), 2018-12-20, paskelbta TAR 2019-01-02, i. k. 2019-00019
 [Nr. XIII-2852](../../pakeitimai/2020/XIII-2852.md), 2020-04-21, paskelbta TAR 2020-04-29, i. k. 2020-08966
@@ -727,6 +727,10 @@ Papildyta straipsnio punktu:
 [Nr. XIV-1337](../../pakeitimai/2022/XIV-1337.md), 2022-06-30, paskelbta TAR 2022-07-13, i. k. 2022-15402
 
 17) atlieka su turtu susietų žetonų emitentų, elektroninių pinigų žetonų emitentų priežiūrą, kaip tai nustatyta Lietuvos Respublikos kriptoturto rinkų įstatyme ir Reglamente (ES) 2023/1114.
+Papildyta straipsnio punktu:
+[Nr. XIV-2880](../../pakeitimai/2024/XIV-2880.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13490
+
+18) atlieka kredito administratorių veiklos priežiūrą ir kitas Lietuvos Respublikos kredito administratorių ir kredito pirkėjų įstatyme Lietuvos bankui priskirtas funkcijas.
 Papildyta straipsnio punktu:
 [Nr. XIV-2880](../../pakeitimai/2024/XIV-2880.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13490
 
@@ -1698,6 +1702,11 @@ FINANSŲ RINKOS DALYVIAI, MOKANTYS ĮMOKAS FINANSŲ RINKOS PRIEŽIŪROS IŠLAIDO
  Metinės pajamos
  0,7 procento (minimali įmokos suma 3 000 Eur)
 
+ 40.
+ Kredito administratoriai
+ -
+ 3 000 Eur
+
 Priedo pakeitimai:
 [Nr. XII-1118](../../pakeitimai/2014/XII-1118.md), 2014-09-23, paskelbta TAR 2014-10-02, i. k. 2014-13410
 [Nr. XII-2692](../../pakeitimai/2016/XII-2692.md), 2016-11-03, paskelbta TAR 2016-11-15, i. k. 2016-26830
@@ -1863,8 +1872,14 @@ Punkto numeracijos pakeitimas:
 Papildyta punktu:
 [Nr. XIV-1452](../../pakeitimai/2022/XIV-1452.md), 2022-10-27, paskelbta TAR 2022-11-07, i. k. 2022-22563
 
-23. 2023 m. gegužės 31 d. Europos Parlamento ir Tarybos reglamentas (ES) 2023/1114 dėl kriptoturto rinkų, kuriuo iš dalies keičiami reglamentai (ES) Nr. 1093/2010 bei (ES) Nr. 1095/2010 ir direktyvos 2013/36/ES bei (ES) 2019/1937, su pakeitimais, padarytais 2023 m. gruodžio 13 d. Europos Parlamento ir Tarybos reglamentu (ES) 2023/2869.
+23. 2021 m. lapkričio 24 d. Europos Parlamento ir Tarybos direktyva (ES) 2021/2167 dėl kredito administratorių ir kredito pirkėjų, kuria iš dalies keičiamos direktyvos 2008/48/EB ir 2014/17/ES.
 Papildyta straipsnio dalimi:
+[Nr. XIV-2880](../../pakeitimai/2024/XIV-2880.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13490
+
+24. 2023 m. gegužės 31 d. Europos Parlamento ir Tarybos reglamentas (ES) 2023/1114 dėl kriptoturto rinkų, kuriuo iš dalies keičiami reglamentai (ES) Nr. 1093/2010 bei (ES) Nr. 1095/2010 ir direktyvos 2013/36/ES bei (ES) 2019/1937, su pakeitimais, padarytais 2023 m. gruodžio 13 d. Europos Parlamento ir Tarybos reglamentu (ES) 2023/2869.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2880](../../pakeitimai/2024/XIV-2880.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13490
+Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-2880](../../pakeitimai/2024/XIV-2880.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13490
 
 Priedo pakeitimai:
