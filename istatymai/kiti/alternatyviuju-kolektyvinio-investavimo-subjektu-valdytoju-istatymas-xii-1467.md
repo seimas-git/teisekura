@@ -205,6 +205,10 @@ VALDYMO ĮMONĖS IR JŲ FUNKCIJOS
 
 2. Valdymo įmonė turi teisę užsiimti suderintųjų kolektyvinio investavimo subjektų valdymo veikla, jeigu ji turi licenciją pagal Kolektyvinio investavimo subjektų įstatymą.
 
+21. Valdymo įmonė turi teisę teikti kriptoturto paslaugas, kaip jos apibrėžtos 2023 m. gegužės 31 d. Europos Parlamento ir Tarybos reglamento (ES) 2023/1114 dėl kriptoturto rinkų, kuriuo iš dalies keičiami reglamentai (ES) Nr. 1093/2010 bei (ES) Nr. 1095/2010 ir direktyvos 2013/36/ES bei (ES) 2019/1937, 3 straipsnio 1 dalies 16 punkte, Reglamento (ES) 2023/1114 60 straipsnyje nustatyta apimtimi ir tvarka.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2890](../../pakeitimai/2024/XIV-2890.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13499
+
 3. Valdymo įmonė gali teikti šias paslaugas, jeigu jos numatytos valdymo įmonei išduotoje licencijoje ir ji laikosi šioms paslaugoms teikti taikomų teisės aktų reikalavimų:
 
 1) pensijų fondų ir (arba) kitų asmenų finansinių priemonių portfelių valdymo;
