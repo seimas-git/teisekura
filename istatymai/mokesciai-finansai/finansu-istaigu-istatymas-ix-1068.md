@@ -325,9 +325,10 @@ Straipsnio punkto pakeitimai:
 
 17) su vertybinių popierių emisijomis susijusių paslaugų teikimas;
 
-18) elektroninių pinigų leidimas;
+18) elektroninių pinigų, įskaitant elektroninių pinigų žetonus, kaip jie apibrėžti 2023 m. gegužės 31 d. Europos Parlamento ir Tarybos reglamente (ES) 2023/1114 dėl kriptoturto rinkų, kuriuo iš dalies keičiami reglamentai (ES) Nr. 1093/2010 bei (ES) Nr. 1095/2010 ir direktyvos 2013/36/ES bei (ES) 2019/1937, 3 straipsnio 1 dalies 7 punkte, leidimas;
 Straipsnio punkto pakeitimai:
 [Nr. XI-1872](../../pakeitimai/2011/XI-1675.md), 2011-12-22, Žin., 2011, Nr. 163-7763 (2011-12-31), i. k. 1111010ISTA0XI-1872
+[Nr. XIV-2882](../../pakeitimai/2024/XIV-2882.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13488
 
 19) investicinių fondų, uždaro tipo investicinių bendrovių, pensijų fondų ar investicinių kintamojo kapitalo bendrovių valdymas;
 Papildyta straipsnio punktu:
@@ -345,9 +346,13 @@ Papildyta straipsnio punktu:
 Straipsnio punkto pakeitimai:
 [Nr. XIV-828](../../pakeitimai/2021/XIV-828.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27720
 
-22) tarpusavio skolinimo platformos operatoriaus veikla.
+22) tarpusavio skolinimo platformos operatoriaus veikla;
 Papildyta straipsnio punktu:
 [Nr. XII-2772](../../pakeitimai/2016/XII-2772.md), 2016-11-10, paskelbta TAR 2016-11-17, i. k. 2016-26973
+
+23) su turtu susietų žetonų, kaip jie apibrėžti Reglamento (ES) 2023/1114 3 straipsnio 1 dalies 6 punkte, leidimas.
+Papildyta straipsnio punktu:
+[Nr. XIV-2882](../../pakeitimai/2024/XIV-2882.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13488
 
 2. Licencines finansines paslaugas nustato Lietuvos Respublikos įstatymai arba Europos Sąjungos teisės aktai.
 Straipsnio dalies pakeitimai:
@@ -1308,9 +1313,10 @@ priedas
 
 1. 2009 m. rugsėjo 16 d. Europos Parlamento ir Tarybos direktyva 2009/110/EB dėl elektroninių pinigų įstaigų steigimosi, veiklos ir riziką ribojančios priežiūros, iš dalies keičianti Direktyvas 2005/60/EB ir 2006/48/EB ir panaikinanti Direktyvą 2000/46/EB, su paskutiniais pakeitimais, padarytais 2015 m. lapkričio 25 d. Europos Parlamento ir Tarybos direktyva (ES) 2015/2366.
 
-2. 2013 m. birželio 26 d. Europos Parlamento ir Tarybos direktyva 2013/36/ES dėl galimybės verstis kredito įstaigų veikla ir dėl riziką ribojančios kredito įstaigų ir investicinių įmonių priežiūros, kuria iš dalies keičiama Direktyva 2002/87/EB ir panaikinamos direktyvos 2006/48/EB bei 2006/49/EB, su paskutiniais pakeitimais, padarytais 2021 m. vasario 16 d. Europos Parlamento ir Tarybos direktyva (ES) 2021/338.
+2. 2013 m. birželio 26 d. Europos Parlamento ir Tarybos direktyva 2013/36/ES dėl galimybės verstis kredito įstaigų veikla ir dėl riziką ribojančios kredito įstaigų ir investicinių įmonių priežiūros, kuria iš dalies keičiama Direktyva 2002/87/EB ir panaikinamos direktyvos 2006/48/EB bei 2006/49/EB, su paskutiniais pakeitimais, padarytais 2023 m. gegužės 31 d. Europos Parlamento ir Tarybos reglamentu (ES) 2023/1114.
 Punkto pakeitimai:
 [Nr. XIV-828](../../pakeitimai/2021/XIV-828.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27720
+[Nr. XIV-2882](../../pakeitimai/2024/XIV-2882.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13488
 
 3. 2015 m. lapkričio 25 d. Europos Parlamento ir Tarybos direktyva (ES) 2015/2366 dėl mokėjimo paslaugų vidaus rinkoje, kuria iš dalies keičiamos direktyvos 2002/65/EB, 2009/110/EB ir 2013/36/ES bei Reglamentas (ES) Nr. 1093/2010 ir panaikinama Direktyva 2007/64/EB.
 
@@ -1481,3 +1487,8 @@ Lietuvos Respublikos finansų įstaigų įstatymo Nr. IX-1068 2, 3, 4, 7, 9, 10,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1894](../../pakeitimai/2023/XIV-1894.md), 2023-04-25, paskelbta TAR 2023-05-05, i. k. 2023-08613
 Lietuvos Respublikos finansų įstaigų įstatymo Nr. IX-1068 48 straipsnio pakeitimo įstatymas
+
+33.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2882](../../pakeitimai/2024/XIV-2882.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13488
+Lietuvos Respublikos finansų įstaigų įstatymo Nr. IX-1068 3 straipsnio ir priedo pakeitimo įstatymas
