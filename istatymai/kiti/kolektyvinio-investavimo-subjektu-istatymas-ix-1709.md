@@ -224,6 +224,10 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XIII-2654](../../pakeitimai/2019/XIII-2654.md), 2019-12-12, paskelbta TAR 2019-12-20, i. k. 2019-20824
 
+22. Valdymo įmonė turi teisę teikti kriptoturto paslaugas, kaip jos apibrėžtos 2023 m. gegužės 31 d. Europos Parlamento ir Tarybos reglamento (ES) 2023/1114 dėl kriptoturto rinkų, kuriuo iš dalies keičiami reglamentai (ES) Nr. 1093/2010 bei (ES) Nr. 1095/2010 ir direktyvos 2013/36/ES bei (ES) 2019/1937, 3 straipsnio 1 dalies 16 punkte, Reglamento (ES) 2023/1114 60 straipsnyje nustatyta apimtimi ir tvarka.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2889](../../pakeitimai/2024/XIV-2889.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13498
+
 3. Investicinė bendrovė neturi teisės valdyti kitų asmenų turto, kitų kolektyvinio investavimo subjektų, teikti šio straipsnio 1 dalies 1, 2 ir 3 punktuose nurodytų paslaugų ar verstis šiame įstatyme nenustatyta veikla.
 
 4. Bent vieną suderintąjį kolektyvinio investavimo subjektą ar pensijų fondą valdanti valdymo įmonė negali verstis kita šiame įstatyme nenustatyta veikla.
@@ -3594,3 +3598,8 @@ Lietuvos Respublikos kolektyvinio investavimo subjektų įstatymo Nr. IX-1709 80
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1595](../../pakeitimai/2022/XIV-1595.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25169
 Lietuvos Respublikos kolektyvinio investavimo subjektų įstatymo Nr. IX-1709 164 straipsnio pakeitimo įstatymas
+
+19.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2889](../../pakeitimai/2024/XIV-2889.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13498
+Lietuvos Respublikos kolektyvinio investavimo subjektų įstatymo Nr. IX-1709 4 straipsnio pakeitimo įstatymas
