@@ -851,10 +851,11 @@ Straipsnio dalies pakeitimai:
 
 9. Nacionalinę civilinės aviacijos saugumo kokybės kontrolės programą tvirtina LTSA.
 
-10. Reglamento (ES) 2015/1998 priedo 1.0.6 ir 1.7 punktuose numatyta civilinės aviacijos ypatingos svarbos informacinė infrastruktūra nustatoma ir apsauga nuo kibernetinių grėsmių vykdoma vadovaujantis Lietuvos Respublikos kibernetinio saugumo įstatymu ir jo įgyvendinamųjų teisės aktų nuostatomis. Reglamento (ES) 2015/1998 priedo 1.7 punkte numatytos ypatingos svarbos informacinių ir ryšių technologijų sistemos ir duomenys, nepatenkantys į Kibernetinio saugumo įstatymo reguliavimo sritį, nustatomi ir jų apsauga nuo kibernetinių grėsmių vykdoma vadovaujantis Reglamento (ES) 2015/1998 priedo 1.7 punkto ir Nacionalinės civilinės aviacijos saugumo programos nuostatomis.
+10. Reglamento (ES) 2015/1998 priedo 1.0.6 ir 1.7 punktuose numatytos civilinės aviacijos ypatingos svarbos informacinių ir ryšių technologijų sistemos ir duomenys nustatomi identifikuojant kibernetinio saugumo subjektų tinklų ir informacines sistemas ir jų apsauga nuo kibernetinių grėsmių vykdoma vadovaujantis Lietuvos Respublikos kibernetinio saugumo įstatymu ir jo įgyvendinamųjų teisės aktų nuostatomis. Reglamento (ES) 2015/1998 priedo 1.7 punkte numatytos ypatingos svarbos informacinių ir ryšių technologijų sistemos ir duomenys, nepatenkantys į Kibernetinio saugumo įstatymo reguliavimo sritį, nustatomi ir jų apsauga nuo kibernetinių grėsmių vykdoma vadovaujantis Reglamento (ES) 2015/1998 priedo 1.7 punkto ir Nacionalinės civilinės aviacijos saugumo programos nuostatomis.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-439](../../pakeitimai/2021/XIV-439.md), 2021-06-22, paskelbta TAR 2021-06-29, i. k. 2021-14596
 [Nr. XIV-1911](../../pakeitimai/2023/XIV-1911.md), 2023-04-27, paskelbta TAR 2023-05-05, i. k. 2023-08615
+[Nr. XIV-2903](../../pakeitimai/2024/XIV-2903.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13538
 
 411 straipsnis. Asmens reputacijos patikrinimas
 
@@ -1625,3 +1626,8 @@ Lietuvos Respublikos aviacijos įstatymo Nr. VIII-2066 2 straipsnio pakeitimo į
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2399](../../pakeitimai/2023/XIV-1954.md), 2023-12-19, paskelbta TAR 2023-12-23, i. k. 2023-25337
 Lietuvos Respublikos aviacijos įstatymo Nr. VIII-2066 3, 5, 6, 8 ir 36 straipsnių pakeitimo įstatymas
+
+30.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2903](../../pakeitimai/2024/XIV-2903.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13538
+Lietuvos Respublikos aviacijos įstatymo Nr. VIII-2066 41 straipsnio pakeitimo įstatymas
