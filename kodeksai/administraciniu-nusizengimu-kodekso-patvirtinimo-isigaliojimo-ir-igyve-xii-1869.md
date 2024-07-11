@@ -2876,13 +2876,9 @@ Straipsnio pakeitimai:
 Straipsnio naikinimas:
 [Nr. XIV-412](../pakeitimai/2021/XIV-201.md), 2021-06-17, paskelbta TAR 2021-07-02, i. k. 2021-15166
 
-180 straipsnis. Teisės aktuose nustatytos žemės ūkio produkcijos pirkėjų informacijos apie atsiskaitymą už žemės ūkio produkciją nepateikimas
-
-1. Teisės aktuose nustatytos žemės ūkio produkcijos pirkėjų informacijos apie atsiskaitymą už žemės ūkio produkciją nepateikimas Valstybinei mokesčių inspekcijai
-užtraukia baudą žemės ūkio produkciją superkančių ir perdirbančių įmonių vadovams nuo trijų šimtų iki penkių šimtų šešiasdešimt eurų.
-
-2. Šio straipsnio 1 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
-užtraukia baudą nuo penkių šimtų šešiasdešimt iki vieno tūkstančio dviejų šimtų eurų.
+180 straipsnis. Neteko galios nuo 2024-08-01
+Straipsnio naikinimas:
+[Nr. XIV-2922](../pakeitimai/2024/XIV-2551.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13555
 
 181 straipsnis. Gyvulių skerdenų klasifikavimą, klasifikavimo ir ženklinimo kontrolę, gyvulių skerdenų paruošimą klasifikuoti ir gyvulių įkainojimą pagal skerdenų svorį ir kokybę reglamentuojančių teisės aktų pažeidimas
 
@@ -3476,8 +3472,10 @@ Papildyta straipsniu:
 
 218 straipsnis. Su grynųjų pinigų deklaravimu kertant Europos Sąjungos vidaus sienas susijusių reikalavimų nesilaikymas
 
-1. Reikalavimo deklaruoti į kitas Europos Sąjungos valstybes nares iš Lietuvos Respublikos išvežamus, iš kitų Europos Sąjungos valstybių narių į Lietuvos Respubliką įvežamus ar per Lietuvos Respubliką į kitas Europos Sąjungos valstybes nares ar iš jų gabenamus grynuosius pinigus, kurių vienkartinė suma viršija dešimt tūkstančių eurų ar ją atitinkančią sumą užsienio valiuta, nesilaikymas, duomenų nepateikimas arba neteisingų duomenų pateikimas deklaracijoje, arba kitoks muitinės suklaidinimas
+1. Reikalavimo deklaruoti į kitas Europos Sąjungos valstybes nares iš Lietuvos Respublikos išvežamus, iš kitų Europos Sąjungos valstybių narių į Lietuvos Respubliką įvežamus ar per Lietuvos Respubliką į kitas Europos Sąjungos valstybes nares ar iš jų gabenamus grynuosius pinigus ar nelydimus grynuosius pinigus, kurių vienkartinė suma lygi dešimt tūkstančių eurų ar ją atitinkančiai sumai užsienio valiuta arba ją viršija, nesilaikymas, duomenų nepateikimas arba neteisingų duomenų pateikimas deklaracijoje, arba kitoks muitinės suklaidinimas
 užtraukia baudą nuo trijų šimtų devyniasdešimt iki vieno tūkstančio vieno šimto septyniasdešimt eurų.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2551](../pakeitimai/2024/XIV-2518.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07555
 
 2. Šio straipsnio 1 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
 užtraukia baudą nuo vieno tūkstančio keturiasdešimt iki trijų tūkstančių devynių šimtų eurų.
@@ -11340,7 +11338,7 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XIV-1490](../pakeitimai/2022/XIV-1448.md), 2022-11-03, paskelbta TAR 2022-11-15, i. k. 2022-22952
 
-66) Valstybinės mokesčių inspekcijos – dėl šio kodekso 93, 95, 99, 127, 132, 137, 143, 150, 151, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 170, 172, 173, 174, 176, 180, 187, 1871, 188, 1881, 1883, 1884, 1885, 189, 190, 191, 192, 194, 1981, 205, 207, 2071 straipsniuose, 209 straipsnio 1, 2, 3, 4, 5, 6, 7, 8 dalyse, 214 straipsnyje, 223 straipsnio 4, 5 dalyse, 224, 3621, 431, 449, 4491 straipsniuose, 450 straipsnio 1, 2, 17, 18 dalyse, 505, 507, 546 straipsniuose numatytų administracinių nusižengimų;
+66) Valstybinės mokesčių inspekcijos – dėl šio kodekso 93, 95, 99, 127, 132, 137, 143, 150, 151, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 170, 172, 173, 174, 176, 187, 1871, 188, 1881, 1883, 1884, 1885, 189, 190, 191, 192, 194, 1981, 205, 207, 2071 straipsniuose, 209 straipsnio 1, 2, 3, 4, 5, 6, 7, 8 dalyse, 214 straipsnyje, 223 straipsnio 4, 5 dalyse, 224, 3621, 431, 449, 4491 straipsniuose, 450 straipsnio 1, 2, 17, 18 dalyse, 505, 507, 546 straipsniuose numatytų administracinių nusižengimų;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-1835](../pakeitimai/2018/XIII-1184.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21857
 [Nr. XIII-2445](../pakeitimai/2019/XIII-2027.md), 2019-09-26, paskelbta TAR 2019-10-14, i. k. 2019-16284
@@ -11358,6 +11356,7 @@ Straipsnio punkto pakeitimai:
 [Nr. XIV-2239](../pakeitimai/2023/XIV-1953.md), 2023-11-16, paskelbta TAR 2023-11-27, i. k. 2023-22830
 [Nr. XIV-2653](../pakeitimai/2024/XIV-785.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09691
 [Nr. XIV-2681](../pakeitimai/2024/XIV-2681.md), 2024-06-06, paskelbta TAR 2024-06-19, i. k. 2024-11164
+[Nr. XIV-2922](../pakeitimai/2024/XIV-2551.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13555
 
 67) Valstybinės teritorijų planavimo ir statybos inspekcijos prie Aplinkos ministerijos – dėl šio kodekso 110, 112, 1131, 261 straipsniuose, 276 straipsnio 3, 4 dalyse, 333 straipsnio 1, 2, 3, 4, 5, 6 dalyse, 334, 350, 351, 352, 353, 354, 355, 356, 3561, 3562, 357, 3571, 358, 361, 362, 363, 364, 3641, 505, 507 straipsniuose numatytų administracinių nusižengimų;
 Straipsnio punkto pakeitimai:
@@ -14656,3 +14655,8 @@ Lietuvos Respublikos administracinių nusižengimų kodekso 12, 29, 235, 236, 23
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2793](../pakeitimai/2024/XIV-2793.md), 2024-06-25, paskelbta TAR 2024-07-08, i. k. 2024-12736
 Lietuvos Respublikos administracinių nusižengimų kodekso 56, 57, 58 ir 589 straipsnių pakeitimo įstatymas
+
+238.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2922](../pakeitimai/2024/XIV-2551.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13555
+Lietuvos Respublikos administracinių nusižengimų kodekso 589 straipsnio pakeitimo ir 180 straipsnio pripažinimo netekusiu galios įstatymas
