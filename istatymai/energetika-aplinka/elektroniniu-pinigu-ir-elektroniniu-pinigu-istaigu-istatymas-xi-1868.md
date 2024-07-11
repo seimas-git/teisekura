@@ -15,7 +15,9 @@ BENDROSIOS NUOSTATOS
 
 1 straipsnis. Įstatymo paskirtis
 
-1. Šis įstatymas nustato asmenis, turinčius teisę leisti elektroninius pinigus Lietuvos Respublikoje, elektroninių pinigų leidimo ir išpirkimo sąlygas, elektroninių pinigų įstaigų ir užsienio valstybių elektroninių pinigų įstaigų filialų licencijavimo, veiklos, jų pabaigos ir veiklos priežiūros tvarką, kad elektroninių pinigų įstaigų sistema būtų stabili, patikima, veiksminga ir saugi.
+1. Šis įstatymas nustato asmenis, turinčius teisę leisti elektroninius pinigus, įskaitant elektroninių pinigų žetonus, kaip jie apibrėžti 2023 m. gegužės 31 d. Europos Parlamento ir Tarybos reglamento (ES) 2023/1114 dėl kriptoturto rinkų, kuriuo iš dalies keičiami reglamentai (ES) Nr. 1093/2010 bei (ES) Nr. 1095/2010 ir direktyvos 2013/36/ES bei (ES) 2019/1937, 3 straipsnio 1 dalies 7 punkte, Lietuvos Respublikoje, elektroninių pinigų leidimo ir išpirkimo sąlygas, elektroninių pinigų įstaigų ir užsienio valstybių elektroninių pinigų įstaigų filialų licencijavimo, veiklos, jų pabaigos ir veiklos priežiūros tvarką, kad elektroninių pinigų įstaigų sistema būtų stabili, patikima, veiksminga ir saugi.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2885](../../pakeitimai/2024/XIV-2714.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13494
 
 2. Šio įstatymo nuostatos suderintos su Europos Sąjungos teisės aktais, nurodytais šio įstatymo priede.
 
@@ -29,7 +31,9 @@ BENDROSIOS NUOSTATOS
 
 3) priimama asmenų, kurie nėra tų elektroninių pinigų leidėjai.
 
-2. Elektroninių pinigų įstaiga – akcinė bendrovė arba uždaroji akcinė bendrovė, kuriai išduota elektroninių pinigų įstaigos licencija ar elektroninių pinigų įstaigos ribotos veiklos licencija, kuria suteikiama teisė leisti elektroninius pinigus Lietuvos Respublikoje ir (ar) kitose valstybėse narėse (toliau, kai šiame įstatyme kalbama apie elektroninių pinigų įstaigos licenciją ir elektroninių pinigų įstaigos ribotos veiklos licenciją kartu, vartojama sąvoka „licencija“).
+2. Elektroninių pinigų įstaiga – akcinė bendrovė arba uždaroji akcinė bendrovė, kuriai išduota elektroninių pinigų įstaigos licencija ar elektroninių pinigų įstaigos ribotos veiklos licencija, kuria suteikiama teisė leisti elektroninius pinigus, įskaitant elektroninių pinigų žetonus, kaip jie apibrėžti Reglamento (ES) 2023/1114 3 straipsnio 1 dalies 7 punkte, Lietuvos Respublikoje ir (ar) kitose valstybėse narėse (toliau, kai šiame įstatyme kalbama apie elektroninių pinigų įstaigos licenciją ir elektroninių pinigų įstaigos ribotos veiklos licenciją kartu, vartojama sąvoka „licencija“).
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2885](../../pakeitimai/2024/XIV-2714.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13494
 
 3. Elektroninių pinigų įstaigos filialas (toliau – filialas) – juridinio asmens statuso neturintis struktūrinis elektroninių pinigų įstaigos padalinys, turintis savo buveinę ir atliekantis visas elektroninių pinigų įstaigos funkcijas arba jų dalį. Visos veiklos vietos, kurias toje pačioje valstybėje narėje įsteigė elektroninių pinigų įstaiga, turinti pagrindinę buveinę kitoje valstybėje narėje, laikomos vienu filialu.
 
@@ -159,7 +163,11 @@ Straipsnio dalies pakeitimai:
 
 4) vykdyti kitą veiklą, kuri nėra elektroninių pinigų leidimo veikla, išskyrus šio įstatymo 13 straipsnio 8 dalyje ir 14 straipsnio 10 dalyje nustatytus atvejus;
 
-5) keisti valiutą (grynaisiais pinigais).
+5) keisti valiutą (grynaisiais pinigais);
+
+6) leisti elektroninių pinigų žetonus, kaip jie apibrėžti Reglamento (ES) 2023/1114 3 straipsnio 1 dalies 7 punkte, Reglamento (ES) 2023/1114 IV antraštinėje dalyje nustatyta apimtimi ir tvarka.
+Papildyta straipsnio punktu:
+[Nr. XIV-2885](../../pakeitimai/2024/XIV-2714.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13494
 
 2. Elektroninių pinigų įstaigos iš elektroninių pinigų turėtojų gautos lėšos nedelsiant, kai tik tai techniškai įmanoma, turi būti iškeičiamos į elektroninius pinigus. Šios lėšos ir lėšos, gautos iš mokėjimo paslaugų vartotojų mokėjimo paslaugoms teikti, nelaikomos indėliu ar kitomis grąžintinomis lėšomis.
 
@@ -199,7 +207,9 @@ Straipsnio dalies pakeitimai:
 
 6) taikomos (numatomos taikyti) valdymo tvarkos ir vidaus kontrolės sistemos, įskaitant administracines, rizikos valdymo ir apskaitos sistemas, aprašymą, kuriuo įrodoma, kad ta valdymo tvarka ir vidaus kontrolės sistema yra tinkamos, patikimos ir adekvačios prisiimamai rizikai;
 
-7) vidaus kontrolės procedūrų, kurios įdiegtos (bus įdiegtos) siekiant atlikti pareigas, susijusias su pinigų plovimo ir teroristų finansavimo prevencija pagal Lietuvos Respublikos pinigų plovimo ir teroristų finansavimo prevencijos įstatymą ir 2015 m. gegužės 20 d. Europos Parlamento ir Tarybos reglamentą (ES) Nr. 2015/847 dėl informacijos, teikiamos pervedant lėšas, ir kuriuo panaikinamas Reglamentas (EB) Nr. 1781/2006 (OL 2015 L 141, p. 1) (toliau – Reglamentas (ES) Nr. 2015/847), aprašymą;
+7) vidaus kontrolės procedūrų, kurios įdiegtos (bus įdiegtos) siekiant atlikti pareigas, susijusias su pinigų plovimo ir teroristų finansavimo prevencija pagal Lietuvos Respublikos pinigų plovimo ir teroristų finansavimo prevencijos įstatymą ir 2023 m. gegužės 31 d. Europos Parlamento ir Tarybos reglamentą (ES) 2023/1113 dėl informacijos, teikiamos pervedant lėšas ir tam tikrą kriptoturtą, kuriuo iš dalies keičiama Direktyva (ES) 2015/849, aprašymą;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2885](../../pakeitimai/2024/XIV-2714.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13494
 
 8) procedūros, pagal kurią stebimi operaciniai ir saugumo incidentai ir su saugumu susiję klientų skundai, į juos reaguojama ir imamasi tolesnių veiksmų, aprašymą, įskaitant pranešimo apie didelius operacinius ir saugumo incidentus mechanizmą, nustatytą pagal Mokėjimų įstatymo 57 straipsnyje nustatytus reikalavimus;
 
@@ -275,7 +285,9 @@ Straipsnio dalies pakeitimai:
 
 4) priemonių, kurių pagal šio įstatymo 25 straipsnio reikalavimus imtasi (bus imamasi) siekiant apsaugoti elektroninių pinigų turėtojų lėšas, aprašymą, o jeigu elektroninių pinigų įstaiga ketina teikti mokėjimo paslaugas, nesusijusias su elektroninių pinigų leidimu, – priemonių, kurių pagal Mokėjimo įstaigų įstatymo 17 straipsnio reikalavimus imtasi (bus imamasi) siekiant apsaugoti mokėjimo paslaugų vartotojų lėšas, aprašymą;
 
-5) vidaus kontrolės procedūrų, kurios įdiegtos (bus įdiegtos) siekiant atlikti pareigas, susijusias su pinigų plovimo ir teroristų finansavimo prevencija pagal Pinigų plovimo ir teroristų finansavimo prevencijos įstatymą ir Reglamentą (ES) Nr. 2015/847, aprašymą;
+5) vidaus kontrolės procedūrų, kurios įdiegtos (bus įdiegtos) siekiant atlikti pareigas, susijusias su pinigų plovimo ir teroristų finansavimo prevencija pagal Pinigų plovimo ir teroristų finansavimo prevencijos įstatymą ir Reglamentą (ES) 2023/1113, aprašymą;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2885](../../pakeitimai/2024/XIV-2714.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13494
 
 6) organizacinės struktūros, įskaitant numatomus filialus, tarpininkus, fizinius ar juridinius asmenis, per kuriuos elektroninių pinigų įstaiga platins ir išpirks elektroninius pinigus, ar kitus asmenis, kuriems bus perduodamas veiklos funkcijų vykdymas, aprašymą, taip pat įsipareigojimo vykdyti filialų, tarpininkų patikrinimus ne rečiau kaip kartą per metus aprašymą ir dalyvavimo mokėjimo sistemose aprašymą;
 
@@ -721,7 +733,9 @@ Straipsnio naikinimas:
 
 4. Kitos valstybės narės priežiūros institucijos pavedimu priežiūros institucija, prieš tai informavusi kitos valstybės narės priežiūros instituciją ir vadovaudamasi šio straipsnio nuostatomis, turi teisę patikrinti kitos valstybės narės elektroninių pinigų įstaigos filialą, tarpininką, fizinį ar juridinį asmenį, per kurį kitos valstybės narės elektroninių pinigų įstaiga platina ir išperka elektroninius pinigus, ir kitą asmenį, kuriam perduotas veiklos funkcijų vykdymas, Lietuvos Respublikoje. Kitos valstybės narės priežiūros institucija turi pranešti priežiūros institucijai apie ketinimą atlikti kitos valstybės narės elektroninių pinigų įstaigos filialo, tarpininko, fizinio ar juridinio asmens, per kurį kitos valstybės narės elektroninių pinigų įstaiga platina ir išperka elektroninius pinigus, ir kito asmens, kuriam perduotas veiklos funkcijų vykdymas, patikrinimą Lietuvos Respublikoje.
 
-5. Vykdydama savo funkcijas, susijusias su Pinigų plovimo ir teroristų finansavimo prevencijos įstatymo ir Reglamento (ES) Nr. 2015/847 nuostatų taikymu, ir vadovaudamasi šio straipsnio nuostatomis, priežiūros institucija turi teisę savo iniciatyva patikrinti kitos valstybės narės elektroninių pinigų įstaigos filialą, tarpininką, fizinį ar juridinį asmenį, per kurį kitos valstybės narės elektroninių pinigų įstaiga platina ir išperka elektroninius pinigus, ir kitą asmenį, kuriam perduotas veiklos funkcijų vykdymas, Lietuvos Respublikoje.
+5. Vykdydama savo funkcijas, susijusias su Pinigų plovimo ir teroristų finansavimo prevencijos įstatymo ir Reglamento (ES) 2023/1113 nuostatų taikymu, ir vadovaudamasi šio straipsnio nuostatomis, priežiūros institucija turi teisę savo iniciatyva patikrinti kitos valstybės narės elektroninių pinigų įstaigos filialą, tarpininką, fizinį ar juridinį asmenį, per kurį kitos valstybės narės elektroninių pinigų įstaiga platina ir išperka elektroninius pinigus, ir kitą asmenį, kuriam perduotas veiklos funkcijų vykdymas, Lietuvos Respublikoje.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2885](../../pakeitimai/2024/XIV-2714.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13494
 
 6. Priežiūros institucija turi pranešti kitos valstybės narės priežiūros institucijai apie ketinimą atlikti elektroninių pinigų įstaigos filialo, tarpininko, fizinio ar juridinio asmens, per kurį elektroninių pinigų įstaiga platina ir išperka elektroninius pinigus, ir kito asmens, kuriam perduotas veiklos funkcijų vykdymas, patikrinimą kitoje valstybėje narėje. Priežiūros institucija gali pavesti kitos valstybės narės priežiūros institucijai patikrinti elektroninių pinigų įstaigos filialą, tarpininką, fizinį ar juridinį asmenį, per kurį elektroninių pinigų įstaiga platina ir išperka elektroninius pinigus, ir kitą asmenį, kuriam perduotas veiklos funkcijų vykdymas, kitoje valstybėje narėje.
 
@@ -1007,3 +1021,13 @@ Lietuvos Respublikos elektroninių pinigų ir elektroninių pinigų įstaigų į
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1479](../../pakeitimai/2022/XIV-1479.md), 2022-11-03, paskelbta TAR 2022-11-17, i. k. 2022-23198
 Lietuvos Respublikos elektroninių pinigų ir elektroninių pinigų įstaigų įstatymo Nr. XI-1868 25 straipsnio pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2714](../../pakeitimai/2024/XIV-2714.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11237
+Lietuvos Respublikos elektroninių pinigų ir elektroninių pinigų įstaigų įstatymo Nr. XI-1868 15, 39 ir 43 straipsnių pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2885](../../pakeitimai/2024/XIV-2714.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13494
+Lietuvos Respublikos elektroninių pinigų ir elektroninių pinigų įstaigų įstatymo Nr. XI-1868 1, 2, 12, 13, 14 ir 35 straipsnių pakeitimo įstatymas
