@@ -324,7 +324,7 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XIII-377](../../pakeitimai/2017/XIII-377.md), 2017-05-23, paskelbta TAR 2017-05-30, i. k. 2017-09157
 
-11) naudojimąsi gyvenamųjų vietovių viešąja turizmo ir poilsio infrastruktūra, kaip ji apibrėžta Lietuvos Respublikos turizmo įstatyme, išskyrus vaikus iki 18 metų.
+11) naudojimąsi gyvenamųjų vietovių viešąja turizmo ir poilsio infrastruktūra, kaip ji apibrėžta Lietuvos Respublikos turizmo įstatyme, išskyrus vaikus iki 18 metų;
 Straipsnio punkto pakeitimai:
 [Nr. XII-1669](../../pakeitimai/2015/XII-1669.md), 2015-05-07, paskelbta TAR 2015-05-20, i. k. 2015-07660
 
@@ -369,7 +369,9 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XII-1128](../../pakeitimai/2014/XII-1128.md), 2014-09-23, paskelbta TAR 2014-10-03, i. k. 2014-13616
 
-3. Savivaldybės taryba atskiru sprendimu gali vietinės rinkliavos dydį kartą per metus indeksuoti, taikydama metinį vartojimo kainų indeksą, jeigu jis didesnis negu 1,1.
+3. Savivaldybės taryba atskiru sprendimu gali vietinės rinkliavos dydį kartą per metus indeksuoti taikydama metinį vartotojų kainų indeksą, jeigu jis didesnis kaip 110.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2962](../../pakeitimai/2024/XIV-2552.md), 2024-07-18, paskelbta TAR 2024-07-25, i. k. 2024-13623
 
 131 straipsnis. Vietinių rinkliavų mokėjimas
 
@@ -678,3 +680,18 @@ Lietuvos Respublikos rinkliavų įstatymo Nr. VIII-1725 2 ir 12 straipsnių pake
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1284](../../pakeitimai/2022/XIV-1284.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15433
 Lietuvos Respublikos rinkliavų įstatymo Nr. VIII-1725 6, 6-1, 7 ir 8 straipsnių pakeitimo įstatymas
+
+21.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2552](../../pakeitimai/2024/XIV-2552.md), 2024-04-18, paskelbta TAR 2024-04-24, i. k. 2024-07451
+Lietuvos Respublikos rinkliavų įstatymo Nr. VIII-1725 6 ir 11 straipsnių pakeitimo įstatymas
+
+22.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2871](../../pakeitimai/2024/XIV-2552.md), 2024-06-27, paskelbta TAR 2024-07-05, i. k. 2024-12656
+Lietuvos Respublikos rinkliavų įstatymo Nr. VIII-1725 11 straipsnio pakeitimo įstatymas
+
+23.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2962](../../pakeitimai/2024/XIV-2552.md), 2024-07-18, paskelbta TAR 2024-07-25, i. k. 2024-13623
+Lietuvos Respublikos rinkliavų įstatymo Nr. VIII-1725 11 ir 13 straipsnių pakeitimo įstatymas
