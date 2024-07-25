@@ -1068,3 +1068,8 @@ Lietuvos Respublikos kelių priežiūros ir plėtros programos finansavimo įsta
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2312](../../pakeitimai/2023/XIV-2312.md), 2023-12-05, paskelbta TAR 2023-12-14, i. k. 2023-24180
 Lietuvos Respublikos kelių priežiūros ir plėtros programos finansavimo įstatymo Nr. VIII-2032 2, 6, 9 straipsnių ir 2, 5 priedų pakeitimo ir Įstatymo papildymo 6-1 straipsniu įstatymo Nr. XIII-3420 7 straipsnio pakeitimo įstatymas
+
+22.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2935](../../pakeitimai/2024/XIV-2935.md), 2024-07-16, paskelbta TAR 2024-07-25, i. k. 2024-13608
+Lietuvos Respublikos kelių priežiūros ir plėtros programos finansavimo įstatymo Nr. VIII-2032 2, 6, 9 straipsnių ir 2, 5 priedų pakeitimo ir Įstatymo papildymo 6-1 straipsniu įstatymo Nr. XIII-3420 7 straipsnio pakeitimo įstatymas
