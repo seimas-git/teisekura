@@ -69,7 +69,9 @@ MAŽOSIOS BENDRIJOS STEIGIMAS IR REGISTRAVIMAS
 
 2. Kai mažąją bendriją steigia du ar daugiau steigėjų ir numatoma, kad mažosios bendrijos narių susirinkimas bus mažosios bendrijos valdymo organas, steigimo sutartyje taip pat turi būti nurodytas mažosios bendrijos atstovas, jo teisės ir pareigos.
 
-3. Kai mažosios bendrijos steigimo sutartyje nurodomas fizinis asmuo, nurodomi šio fizinio asmens vardas, pavardė, asmens kodas ir gyvenamoji vieta.
+3. Kai mažosios bendrijos steigimo sutartyje nurodomas fizinis asmuo, nurodomi šio fizinio asmens vardas, pavardė, asmens kodas ir korespondencijos adresas.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2639](../../pakeitimai/2024/XIV-2639.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09675
 
 4. Mažosios bendrijos steigimo sutartyje gali būti ir kitų nuostatų, neprieštaraujančių Civiliniam kodeksui, šiam ir kitiems įstatymams.
 
@@ -139,9 +141,12 @@ MAŽOSIOS BENDRIJOS STEIGIMAS IR REGISTRAVIMAS
 
 1) mažosios bendrijos veiklos laikotarpis, jeigu jis yra ribotas;
 
-2) likvidatorius (vardas, pavardė, asmens kodas, gyvenamoji vieta) ar likvidacinė komisija (likvidacinės komisijos sudarymo data, likvidacinės komisijos pirmininkas ir kiekvieno likvidatoriaus vardas, pavardė, asmens kodas, gyvenamoji vieta), kiekvieno likvidatoriaus paskyrimo data, likvidatoriaus (likvidacinės komisijos) įgaliojimai, išskyrus įstatymuose nustatytus įgaliojimus, ir jų pabaigos data.
+2) likvidatorius (vardas, pavardė, asmens kodas, korespondencijos adresas) ar likvidacinė komisija (likvidacinės komisijos sudarymo data, likvidacinės komisijos pirmininkas ir kiekvieno likvidatoriaus vardas, pavardė, asmens kodas, korespondencijos adresas), kiekvieno likvidatoriaus paskyrimo data, likvidatoriaus (likvidacinės komisijos) įgaliojimai, išskyrus įstatymuose nustatytus įgaliojimus, ir jų pabaigos data.
 
-2. Kai mažojoje bendrijoje yra du ar daugiau narių ir mažosios bendrijos narių susirinkimas yra mažosios bendrijos valdymo organas, Juridinių asmenų registre taip pat nurodomas mažosios bendrijos atstovas (vardas, pavardė, asmens kodas ir gyvenamoji vieta, jo paskyrimo data ir įgaliojimų pabaigos data).
+2. Kai mažojoje bendrijoje yra du ar daugiau narių ir mažosios bendrijos narių susirinkimas yra mažosios bendrijos valdymo organas, Juridinių asmenų registre taip pat nurodomas mažosios bendrijos atstovas (vardas, pavardė, asmens kodas, korespondencijos adresas, jo paskyrimo data ir įgaliojimų pabaigos data).
+
+Straipsnio pakeitimai:
+[Nr. XIV-2639](../../pakeitimai/2024/XIV-2639.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09675
 
 61 straipsnis. Juridinių asmenų dalyvių informacinės sistemos duomenys
 
@@ -151,7 +156,9 @@ MAŽOSIOS BENDRIJOS STEIGIMAS IR REGISTRAVIMAS
 
 2) mažosios bendrijos nario asmens kodas;
 
-3) mažosios bendrijos nario gyvenamoji vieta arba adresas korespondencijai. Jeigu mažosios bendrijos narys mažajai bendrijai yra nurodęs savo gyvenamąją vietą ir adresą korespondencijai, Juridinių asmenų dalyvių informacinės sistemos tvarkytojui teikiamas tik adresas korespondencijai;
+3) mažosios bendrijos nario korespondencijos adresas;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2639](../../pakeitimai/2024/XIV-2639.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09675
 
 4) asmens tapimo mažosios bendrijos nariu data ir narystės pabaigos data;
 
@@ -224,7 +231,9 @@ Nauji mažosios bendrijos nariai priimami mažosios bendrijos nuostatuose nustat
 
 3. Jeigu mažosios bendrijos narių susirinkimas nepriima sprendimo šio straipsnio 2 dalyje nustatyta tvarka, mažosios bendrijos nario teises ketinantis parduoti mažosios bendrijos narys gali jas parduoti ar kitaip perleisti kitam fiziniam asmeniui. Kai mažosios bendrijos nariu tampa nario teises nupirkęs ar kitaip jas įgijęs kitas fizinis asmuo, jo įnašų į mažąją bendriją vertė atitinka nario teises perleidusio mažosios bendrijos nario įnašų vertę.
 
-4. Fizinis asmuo, iš mažosios bendrijos nario įgijęs nario teises, pateikia mažajai bendrijai nario teisių įgijimą patvirtinantį dokumentą ar jo išrašą. Jeigu pateikiamas dokumento išrašas, jame turi būti nurodytos sandorio dėl nario teisių įgijimo šalys (jų vardai, pavardės, asmens kodai, gyvenamosios vietos), sandorio objektas, sandorio data ir momentas, nuo kurio įgyjamos teisės.
+4. Fizinis asmuo, iš mažosios bendrijos nario įgijęs nario teises, pateikia mažajai bendrijai nario teisių įgijimą patvirtinantį dokumentą ar jo išrašą. Jeigu pateikiamas dokumento išrašas, jame turi būti nurodytos sandorio dėl nario teisių įgijimo šalys (jų vardai, pavardės, asmens kodai, korespondencijos adresai), sandorio objektas, sandorio data ir momentas, nuo kurio įgyjamos teisės.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2639](../../pakeitimai/2024/XIV-2639.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09675
 
 5. Civilinio kodekso nustatytais pagrindais ir tvarka mažosios bendrijos nario teisės gali būti priverstinai parduotos, jeigu mažosios bendrijos nario veiksmai prieštarauja mažosios bendrijos veiklos tikslams ir negalima pagrįstai manyti, kad tie veiksmai ateityje pasikeis. Dokumentuose, kuriuos mažoji bendrija turi išduoti mažosios bendrijos nariams, įgyvendindama Civilinio kodekso 2.120 straipsnio 2 dalyje nustatytus reikalavimus, turi būti nurodyta:
 
@@ -720,7 +729,9 @@ Straipsnio dalies pakeitimai:
 
 10. Be kitų šiame įstatyme ir Civiliniame kodekse nustatytų pareigų, likvidatorius (likvidacinė komisija) privalo:
 
-1) Juridinių asmenų registro tvarkytojui pateikti duomenis apie save (kiekvieno likvidatoriaus vardą, pavardę, asmens kodą, gyvenamąją vietą; jeigu sudaroma likvidacinė komisija, nurodomas jos pirmininkas) ir ne vėliau kaip pirmą viešo paskelbimo apie priimtą sprendimą likviduoti mažąją bendriją dieną pateikti dokumentus, patvirtinančius sprendimo likviduoti mažąją bendriją priėmimą;
+1) Juridinių asmenų registro tvarkytojui pateikti duomenis apie save (kiekvieno likvidatoriaus vardą, pavardę, asmens kodą, korespondencijos adresą; jeigu sudaroma likvidacinė komisija, nurodomas jos pirmininkas) ir ne vėliau kaip pirmą viešo paskelbimo apie priimtą sprendimą likviduoti mažąją bendriją dieną pateikti dokumentus, patvirtinančius sprendimo likviduoti mažąją bendriją priėmimą;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2639](../../pakeitimai/2024/XIV-2639.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09675
 
 2) neteko galios nuo 2022-05-01;
 Straipsnio punkto pakeitimai:
