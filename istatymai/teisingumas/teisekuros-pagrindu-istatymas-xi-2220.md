@@ -19,7 +19,9 @@ Straipsnio dalies pakeitimai:
 
 3. Šis įstatymas netaikomas teisės taikymo aktams, išskyrus nuostatas dėl teisės aktų registravimo, skelbimo ir įsigaliojimo.
 
-4. Kai piliečiai įgyvendina Lietuvos Respublikos Konstitucijoje (toliau – Konstitucija) įtvirtintą įstatymų leidybos iniciatyvos teisę, peticijos teisę ir teisę teikti Lietuvos Respublikos Seimui (toliau – Seimas) sumanymą keisti ar papildyti Konstituciją, šis įstatymas netaikomas. Referendumui siūlomas įstatymo ar kito teisės akto projektas turi atitikti šiame įstatyme nustatytus formos, struktūros, turinio ir kalbos reikalavimus.
+4. Kai įgyvendinamos Lietuvos Respublikos Konstitucijoje garantuojamos piliečių įstatymų leidybos iniciatyvos ir piliečių Konstitucijos keitimo iniciatyvos teisės, taip pat referendumo paskelbimo iniciatyvos teisė, Lietuvos Respublikos Seimui teikiamas ar referendumui siūlomas teisės akto projektas turi atitikti šiame įstatyme nustatytus formos, struktūros, turinio ir kalbos reikalavimus. Įgyvendinant Konstitucijoje laiduojamą peticijos teisę, šis įstatymas netaikomas.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2830](../../pakeitimai/2024/XIV-2634.md), 2024-06-25, paskelbta TAR 2024-07-05, i. k. 2024-12628
 
 5. Teisės aktų, kuriuose yra valstybės ar tarnybos paslaptį sudarančios informacijos, projektai rengiami, derinami, šie teisės aktai priimami, registruojami, skelbiami ir įsigalioja juos priimančių subjektų nustatyta tvarka.
 
