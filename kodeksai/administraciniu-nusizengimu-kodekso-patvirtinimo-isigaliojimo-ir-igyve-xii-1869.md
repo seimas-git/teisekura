@@ -1519,10 +1519,14 @@ užtraukia baudą rinkėjui nuo trisdešimt iki dviejų šimtų devyniasdešimt 
 2. Neteisėtas rinkimų ar referendumo biuletenių išdavimas
 užtraukia baudą rinkimų komisijų ar referendumo komisijų nariams arba kitiems atsakingiems asmenims nuo trisdešimt iki penkių šimtų aštuoniasdešimt eurų.
 
-88 straipsnis. Lietuvos Respublikos referendumo konstituciniame įstatyme, Lietuvos Respublikos piliečių įstatymų leidybos iniciatyvos įstatyme, Lietuvos Respublikos rinkimų kodekse nustatytos piliečių parašų rinkimo tvarkos pažeidimas
+88 straipsnis. 88 straipsnis. Lietuvos Respublikos referendumo konstituciniame įstatyme, Lietuvos Respublikos piliečių įstatymų leidybos iniciatyvos konstituciniame įstatyme, Lietuvos Respublikos rinkimų kodekse nustatytos piliečių parašų rinkimo tvarkos pažeidimas
+Pakeistas straipsnio pavadinimas:
+[Nr. XIV-2832](../pakeitimai/2024/XIV-2832.md), 2024-06-25, paskelbta TAR 2024-07-05, i. k. 2024-12629
 
-1. Lietuvos Respublikos referendumo konstituciniame įstatyme, Lietuvos Respublikos piliečių įstatymų leidybos iniciatyvos įstatyme, Lietuvos Respublikos rinkimų kodekse  nustatytos piliečių parašų rinkimo tvarkos pažeidimas
+1. Lietuvos Respublikos referendumo konstituciniame įstatyme, Lietuvos Respublikos piliečių įstatymų leidybos iniciatyvos konstituciniame įstatyme, Lietuvos Respublikos rinkimų kodekse nustatytos piliečių parašų rinkimo tvarkos pažeidimas
 užtraukia baudą nuo vieno šimto keturiasdešimt iki trijų šimtų eurų.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2832](../pakeitimai/2024/XIV-2832.md), 2024-06-25, paskelbta TAR 2024-07-05, i. k. 2024-12629
 
 2. Šio straipsnio 1 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
 užtraukia baudą nuo trijų šimtų iki penkių šimtų šešiasdešimt eurų.
@@ -14660,3 +14664,8 @@ Lietuvos Respublikos administracinių nusižengimų kodekso 56, 57, 58 ir 589 st
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2922](../pakeitimai/2024/XIV-2551.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13555
 Lietuvos Respublikos administracinių nusižengimų kodekso 589 straipsnio pakeitimo ir 180 straipsnio pripažinimo netekusiu galios įstatymas
+
+239.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2832](../pakeitimai/2024/XIV-2832.md), 2024-06-25, paskelbta TAR 2024-07-05, i. k. 2024-12629
+Lietuvos Respublikos administracinių nusižengimų kodekso 88 straipsnio pakeitimo įstatymas
