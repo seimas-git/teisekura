@@ -71,7 +71,9 @@ Straipsnio dalies pakeitimai:
 
 3) bendrijos veiklos tikslai;
 
-4) bendrijos tikrieji nariai ir jų duomenys (fizinio asmens vardas, pavardė, asmens kodas, gyvenamoji vieta ar adresas korespondencijai; juridinio asmens pavadinimas, teisinė forma, kodas, buveinė) bei taisyklė, pagal kurią tikrieji nariai veikia bendrijos vardu;
+4) bendrijos tikrieji nariai ir jų duomenys (fizinio asmens vardas, pavardė, asmens kodas, korespondencijos adresas; juridinio asmens pavadinimas, teisinė forma, kodas, buveinė) bei taisyklė, pagal kurią tikrieji nariai veikia bendrijos vardu;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2640](../../pakeitimai/2024/XIV-2640.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09676
 
 5) bendrijos steigimo išlaidų kompensavimo tvarka;
 
@@ -93,7 +95,9 @@ Straipsnio dalies pakeitimai:
 
 4. Bendrijos veiklos sutartyje, be šio straipsnio 3 dalyje nurodytų nuostatų, arba bendrijos dalyvių sutartyje turi būti nurodyta:
 
-1) komanditinės ūkinės bendrijos komanditoriai (nurodyta, kad tai komanditorius) ir jų duomenys (fizinio asmens vardas, pavardė, asmens kodas, gyvenamoji vieta ar adresas korespondencijai; juridinio asmens pavadinimas, teisinė forma, kodas, buveinė);
+1) komanditinės ūkinės bendrijos komanditoriai (nurodyta, kad tai komanditorius) ir jų duomenys (fizinio asmens vardas, pavardė, asmens kodas, korespondencijos adresas; juridinio asmens pavadinimas, teisinė forma, kodas, buveinė);
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2640](../../pakeitimai/2024/XIV-2640.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09676
 
 2) bendrijos tikrųjų narių įsipareigojimai dėl įnašų į bendriją, jų dydžio (jeigu įnašas nepiniginis – dėl įnašo vertės), įnešimo tvarkos ir terminų;
 
@@ -134,7 +138,9 @@ Straipsnio dalies pakeitimai:
 1) šio įstatymo 4 straipsnio 3 dalies 4 punkte nurodyti duomenys apie bendrijos tikruosius narius, nurodant, kurie iš jų yra paskirti vykdyti valdymo organų pareigas, kaip nustatyta šio įstatymo 10 straipsnio 6 dalyje, ir jų paskyrimo datą;
 TAR pastaba. Tikrosios ūkinės bendrijos ir komanditinės ūkinės bendrijos, įsteigtos iki 2018 m. gruodžio 31 d., 5 straipsnio 1 dalies 1 punkte nurodytus duomenis apie tai, kurie tikrieji nariai yra paskirti vykdyti valdymo organų pareigas, ir jų paskyrimo datą Juridinių asmenų registro tvarkytojui turi pateikti iki 2019 m. sausio 5 d.
 
-2) likvidatorius (vardas, pavardė, asmens kodas, gyvenamoji vieta), jo paskyrimo ir įgaliojimų pabaigos datos, likvidatoriaus įgaliojimai, išskyrus įstatymuose nustatytus įgaliojimus;
+2) likvidatorius (vardas, pavardė, asmens kodas, korespondencijos adresas), jo paskyrimo ir įgaliojimų pabaigos datos, likvidatoriaus įgaliojimai, išskyrus įstatymuose nustatytus įgaliojimus;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2640](../../pakeitimai/2024/XIV-2640.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09676
 
 3) veiklos laikotarpis, jeigu jis yra ribotas.
 TAR pastaba. Tikrosios ūkinės bendrijos ir komanditinės ūkinės bendrijos, įsteigtos iki 2018 m. gruodžio 31 d., 5 straipsnio 3 dalyje nurodytus duomenis, jeigu jie nesikeitė nuo 2018 m. gruodžio 31 d. iki 2019 m. birželio 30 d., Juridinių asmenų dalyvių informacinės sistemos tvarkytojui turi pateikti iki 2019 m. rugpjūčio 31 d.
@@ -210,7 +216,9 @@ Straipsnio dalies pakeitimai:
 
 7. Dalyvis, kuris yra bankrutuojantis ar likviduojamas, ne vėliau kaip per dešimt dienų po to, kai jam teisme iškelta bankroto byla ar pradėtas bankroto procesas ne teismo tvarka arba kai jis įgijo likviduojamo juridinio asmens statusą, apie tai privalo raštu pranešti kitiems dalyviams.
 
-8. Bendrija, įgyvendindama Civilinio kodekso 2.120 straipsnio 2 dalyje nustatytus reikalavimus, išduoda bendrijos dalyviui bendrijos veiklos sutarties ar bendrijos dalyvių sutarties, jeigu ji yra sudaryta, išrašą, kuriame turi būti nurodytas bendrijos pavadinimas, bendrijos dalyvis (fizinio asmens vardas, pavardė, asmens kodas, gyvenamoji vieta ar adresas korespondencijai; juridinio asmens pavadinimas, teisinė forma, kodas, buveinė), kuriam išduodamas šis išrašas, ir jo įnašo dydis, bendrijos veiklos sutarties ar bendrijos dalyvių sutarties, jeigu ji yra sudaryta, sudarymo data.
+8. Bendrija, įgyvendindama Civilinio kodekso 2.120 straipsnio 2 dalyje nustatytus reikalavimus, išduoda bendrijos dalyviui bendrijos veiklos sutarties ar bendrijos dalyvių sutarties, jeigu ji yra sudaryta, išrašą, kuriame turi būti nurodytas bendrijos pavadinimas, bendrijos dalyvis (fizinio asmens vardas, pavardė, asmens kodas, korespondencijos adresas; juridinio asmens pavadinimas, teisinė forma, kodas, buveinė), kuriam išduodamas šis išrašas, ir jo įnašo dydis, bendrijos veiklos sutarties ar bendrijos dalyvių sutarties, jeigu ji yra sudaryta, sudarymo data.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2640](../../pakeitimai/2024/XIV-2640.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09676
 
 8 straipsnis. Dalyvių atsakomybė
 
@@ -388,7 +396,9 @@ Straipsnio dalies naikinimas:
 
 12. Be kitų šiame įstatyme ir Civiliniame kodekse nustatytų pareigų, bendrijos likvidatorius privalo:
 
-1) šio įstatymo 4 straipsnio 3 dalies 9 punkte nurodytame šaltinyje viešai paskelbti apie bendrijos likvidavimą ir pateikti Juridinių asmenų registro tvarkytojui dokumentus, patvirtinančius sprendimą likviduoti bendriją, ir duomenis apie save (vardas, pavardė, asmens kodas, gyvenamoji vieta);
+1) šio įstatymo 4 straipsnio 3 dalies 9 punkte nurodytame šaltinyje viešai paskelbti apie bendrijos likvidavimą ir pateikti Juridinių asmenų registro tvarkytojui dokumentus, patvirtinančius sprendimą likviduoti bendriją, ir duomenis apie save (vardas, pavardė, asmens kodas, korespondencijos adresas);
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2640](../../pakeitimai/2024/XIV-2640.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09676
 
 2) neteko galios nuo 2022-05-01;
 Straipsnio punkto pakeitimai:
