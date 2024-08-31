@@ -292,7 +292,9 @@ PRIVAČIOS DETEKTYVINĖS VEIKLOS ORGANIZAVIMO IR VYKDYMO PAGRINDAI
 
 3. Privačių detektyvų bendrijos steigimo sutartyje, be Civilinio kodekso 2.47 straipsnyje nustatytų reikalavimų, turi būti nurodyta:
 
-1) privačių detektyvų bendrijos dalyvių vardai, pavardės, asmens kodai, gyvenamosios vietos adresai;
+1) privačių detektyvų bendrijos dalyvių vardai, pavardės, asmens kodai, korespondencijos adresai;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2642](../../pakeitimai/2024/XIV-2642.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09679
 
 2) privačių detektyvų bendrijos dalyvių teisės ir pareigos;
 
@@ -479,3 +481,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1374](../../pakeitimai/2018/XIII-1374.md), 2018-06-29, paskelbta TAR 2018-07-16, i. k. 2018-12042
 Lietuvos Respublikos privačios detektyvinės veiklos įstatymo Nr. XII-1615 8 straipsnio pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2642](../../pakeitimai/2024/XIV-2642.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09679
+Lietuvos Respublikos privačios detektyvinės veiklos įstatymo Nr. XII-1615 19 straipsnio pakeitimo įstatymas
