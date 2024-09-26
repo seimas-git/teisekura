@@ -377,9 +377,10 @@ Straipsnio pakeitimai:
 
 Civilinių aerodromų naudojimo valstybės orlaivių reikmėms ir karinių aerodromų naudojimo civilinių orlaivių reikmėms tvarką ir sąlygas nustato Vyriausybė.
 
-16 straipsnis. Valstybės orlaivių registravimas ir eksploatavimas, valstybės bepiločių orlaivių naudojimas
+16 straipsnis. Valstybės orlaivių registravimas ir eksploatavimas, valstybės bepiločių orlaivių ir karinei įrangai priskiriamų Lietuvos šaulių sąjungos bepiločių orlaivių naudojimas
 Pakeistas straipsnio pavadinimas:
 [Nr. XIV-1911](../../pakeitimai/2023/XIV-1911.md), 2023-04-27, paskelbta TAR 2023-05-05, i. k. 2023-08615
+[Nr. XIV-2984](../../pakeitimai/2024/XIV-2984.md), 2024-09-26, paskelbta TAR 2024-10-03, i. k. 2024-17423
 
 1. Kariniai valstybės orlaiviai registruojami Lietuvos Respublikos karinių orlaivių registre.
 
@@ -403,9 +404,11 @@ Papildyta straipsnio dalimi:
 Papildyta straipsnio dalimi:
 [Nr. XIV-1911](../../pakeitimai/2023/XIV-1911.md), 2023-04-27, paskelbta TAR 2023-05-05, i. k. 2023-08615
 
-10. Valstybės bepiločių orlaivių, kuriuos naudoja krašto apsaugos sistemos institucijos, naudojimo tvarką nustato kariuomenės vadas.
+10. Valstybės bepiločių orlaivių, kuriuos naudoja krašto apsaugos sistemos institucijos, taip pat karinei įrangai priskiriamų Lietuvos šaulių sąjungos naudojamų bepiločių orlaivių naudojimo tvarką nustato kariuomenės vadas.
 Papildyta straipsnio dalimi:
 [Nr. XIV-1911](../../pakeitimai/2023/XIV-1911.md), 2023-04-27, paskelbta TAR 2023-05-05, i. k. 2023-08615
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2984](../../pakeitimai/2024/XIV-2984.md), 2024-09-26, paskelbta TAR 2024-10-03, i. k. 2024-17423
 
 II SKYRIUS
 ORO ERDVĖ, ORO EISMO IR KITOS PASLAUGOS
