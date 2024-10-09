@@ -1588,8 +1588,10 @@ Papildyta straipsnio punktu:
 [Nr. XIV-2109](../../pakeitimai/2023/XIV-2109.md), 2023-06-29, paskelbta TAR 2023-07-05, i. k. 2023-14000
 
 3. Kai viešosios paslaugos teikimas yra ūkinė veikla, kaip ji apibrėžiama Lietuvos Respublikos konkurencijos įstatyme, turi būti įgyvendinti šio įstatymo 56 straipsnyje nustatyti reikalavimai. Šio straipsnio 2 dalies 1, 2 ir 4 punktuose nurodytais atvejais šio įstatymo 56 straipsnyje nustatyti reikalavimai ir Konkurencijos įstatymo 4 straipsnyje nustatyti reikalavimai ir draudimai nėra taikomi.
+TAR pastaba. Pripažinti, kad Lietuvos Respublikos vietos savivaldos įstatymo 55 straipsnio 3 dalies (2023 m. birželio 29 d. redakcija, TAR, 2023-07-05, Nr. 14000) nuostata „[Š]io straipsnio 2 dalies 1, 2 ir 4 punktuose nurodytais atvejais šio įstatymo 56 straipsnyje nustatyti reikalavimai ir Konkurencijos įstatymo 4 straipsnyje nustatyti reikalavimai ir draudimai nėra taikomi“ prieštarauja Lietuvos Respublikos Konstitucijos 46 straipsnio 1, 3, 4 dalims, 120 straipsnio 2 daliai, konstituciniam teisinės valstybės principui.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2109](../../pakeitimai/2023/XIV-2109.md), 2023-06-29, paskelbta TAR 2023-07-05, i. k. 2023-14000
+[Nr. KT80-N11/2024](../../pakeitimai/2024/KT80-N11_2024.md), 2024-10-10, paskelbta TAR 2024-10-10, i. k. 2024-17806
 
 4. Jeigu seniūnija, vadovaudamasi šio įstatymo 54 straipsnio 2 dalyje numatytu savivaldybės tarybos sprendimu, pati teikia viešąsias paslaugas, šioms paslaugoms administruoti paskiriamas savivaldybės administracijos struktūrinis padalinys.
 Straipsnio dalies pakeitimai:
@@ -2852,3 +2854,8 @@ Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 27 straipsnio pakeiti
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2688](../../pakeitimai/2024/XIV-2688.md), 2024-06-06, paskelbta TAR 2024-06-19, i. k. 2024-11166
 Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 3, 9, 12, 15, 17, 18, 20, 21, 22, 23, 24, 25, 27, 29, 30, 32, 33, 34, 35, 38, 63, 67 ir 68 straipsnių pakeitimo įstatymas
+
+83.
+Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
+[Nr. KT80-N11/2024](../../pakeitimai/2024/KT80-N11_2024.md), 2024-10-10, paskelbta TAR 2024-10-10, i. k. 2024-17806
+Dėl Lietuvos Respublikos vietos savivaldos įstatymo 55 straipsnio 3 dalies (2023 m. birželio 29 d. redakcija) atitikties Lietuvos Respublikos Konstitucijai
