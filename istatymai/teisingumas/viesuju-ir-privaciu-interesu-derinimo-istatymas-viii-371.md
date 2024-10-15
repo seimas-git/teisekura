@@ -191,7 +191,11 @@ Deklaracijoje pateiktus duomenis ir privačius interesus gali tikrinti instituci
 
 2) asmenų, kurie vykdo žvalgybą, kontržvalgybą arba kriminalinę žvalgybą, deklaracijų duomenis;
 
-3) profesinės karo tarnybos karių deklaracijų duomenis.
+3) profesinės karo tarnybos karių deklaracijų duomenis;
+
+4) Lietuvos Respublikos vadovybės apsaugos tarnybos personalo deklaracijų duomenis.
+Papildyta straipsnio punktu:
+[Nr. XIV-3028](../../pakeitimai/2024/XIV-3028.md), 2024-10-15, paskelbta TAR 2024-10-23, i. k. 2024-18355
 
 Straipsnio dalies pakeitimai:
 [Nr. XIII-3187](../../pakeitimai/2020/XIII-3187.md), 2020-06-26, paskelbta TAR 2020-07-10, i. k. 2020-15510
@@ -535,3 +539,8 @@ Lietuvos Respublikos viešųjų ir privačių interesų derinimo įstatymo Nr. V
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2259](../../pakeitimai/2023/XIV-2259.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22991
 Lietuvos Respublikos viešųjų ir privačių interesų derinimo įstatymo Nr. VIII-371 4 straipsnio pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-3028](../../pakeitimai/2024/XIV-3028.md), 2024-10-15, paskelbta TAR 2024-10-23, i. k. 2024-18355
+Lietuvos Respublikos viešųjų ir privačių interesų derinimo įstatymo Nr. VIII-371 10 straipsnio pakeitimo įstatymas
