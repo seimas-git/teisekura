@@ -138,6 +138,10 @@ Straipsnio dalies pakeitimai:
 
 3) kredito davėjų ar jų grupių, kurie nesudaro daugumos kredito rinkoje, vardu ir visiška jų atsakomybe.
 
+271. Refinansavimas supaprastinta tvarka – procesas, kai kredito davėjas ir (arba) paskolos davėjas, laikydamiesi šio įstatymo IV1 skyriuje nustatytų reikalavimų ir procedūros, kredito gavėjui suteikia kreditą įvykdyti finansiniams įsipareigojimams pagal anksčiau su kredito davėju ir (arba) paskolos davėju sudarytą kredito sutartį ar kelias kredito sutartis.
+Papildyta straipsnio dalimi:
+[Nr. XIV-3046](../../pakeitimai/2024/XIV-2934.md), 2024-10-17, paskelbta TAR 2024-10-24, i. k. 2024-18438
+
 28. Tarpusavio skolinimas – veikla, kai per tarpusavio skolinimo platformą paskolos davėjas teikia arba įsipareigoja suteikti kreditą kredito gavėjui.
 
 29. Tarpusavio skolinimo platforma – tarpusavio skolinimo platformos operatoriaus administruojama informacinė sistema, per kurią vykdomas tarpusavio skolinimas.
@@ -391,11 +395,6 @@ Straipsnio dalies pakeitimai:
 
 3) kredito gavėjas siekia pakeisti esmines kredito sutarties sąlygas.
 
-5. Jeigu šio straipsnio 4 dalies 1 punkte nurodytu atveju bendra kredito suma išmokama dalimis, kredito davėjas turi teisę reikalauti nepriklausomo (išorės) nekilnojamojo turto, kurio hipoteka užtikrinamas ir (arba) užtikrintas įsipareigojimų pagal kredito sutartį įvykdymas, vertinimo prieš kiekvieną bendros kredito sumos dalies išmokėjimą.
-TAR pastaba. 5 dalies nuostatos netaikomos kredito sutartims, sudarytoms iki įstatymo Nr. XIII-1476 įsigaliojimo dienos (2019-01-01).
-Papildyta straipsnio dalimi:
-[Nr. XIII-1476](../../pakeitimai/2018/XIII-1476.md), 2018-09-13, paskelbta TAR 2018-09-24, i. k. 2018-14922
-
 6. Kredito davėjas privalo saugoti duomenis apie nekilnojamąjį turtą, kurio hipoteka užtikrintas įsipareigojimų pagal kredito sutartis įvykdymas, 10 metų nuo įsipareigojimų pagal kredito sutartį įvykdymo dienos, jeigu kiti teisės aktai, reglamentuojantys asmens duomenų teisinę apsaugą ir dokumentų saugojimą, nenustato ilgesnio duomenų saugojimo termino.
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIII-1476](../../pakeitimai/2018/XIII-1476.md), 2018-09-13, paskelbta TAR 2018-09-24, i. k. 2018-14922
@@ -631,6 +630,48 @@ TAR pastaba. 24 straipsnio nuostatos netaikomos kredito sutartims, sudarytoms ik
 
 Straipsnio pakeitimai:
 [Nr. XIII-1476](../../pakeitimai/2018/XIII-1476.md), 2018-09-13, paskelbta TAR 2018-09-24, i. k. 2018-14922
+
+IV1 SKYRIUS
+REFINANSAVIMAS SUPAPRASTINTA TVARKA
+
+241 straipsnis. Refinansavimo supaprastinta tvarka sąlygos
+
+1. Šiame skyriuje nustatyti reikalavimai taikomi šio įstatymo 2 straipsnio 1 dalies 1 punkte nurodytoms kredito sutartims, kai yra visos šios sąlygos:
+
+1) nauja kredito sutartimi nekeičiama pagal pradinę kredito sutartį likusi grąžinti kredito suma;
+
+2) įsipareigojimų pagal naują kredito sutartį įvykdymas užtikrinamas pagal pradinę kredito sutartį hipoteka įkeistu nekilnojamuoju turtu ir (ar) turtine teise;
+
+3) nauja kredito sutartimi nenustatoma ilgesnė kredito sutarties galiojimo trukmė kaip pradinės kredito sutarties likusi galiojimo trukmė;
+
+4) kreipimosi į naują kredito davėją dieną kredito gavėjas tinkamai vykdo finansinius įsipareigojimus pagal pradinę kredito sutartį, remiantis informacija iš registrų ir informacinių sistemų bei kitų šaltinių, įskaitant kredito gavėją, taip pat informacija, kurią kredito gavėjas pateikė kredito tarpininkui teikdamas prašymą suteikti kreditą.
+
+2. Kredito davėjas, refinansuodamas kreditą, vadovaujasi šiame skyriuje nustatyta tvarka, jeigu tenkinamos visos šio straipsnio 1 dalyje nurodytos refinansavimo supaprastinta tvarka sąlygos.
+
+3. Kredito gavėjas turi teisę refinansuoti kreditą arba pakeisti kredito sutartį šiame skyriuje nustatyta tvarka ne dažniau kaip vieną kartą per 2 metus.
+
+242 straipsnis. Refinansavimo supaprastinta tvarka reikalavimai ir procedūra
+
+1. Kai kreditas refinansuojamas supaprastinta tvarka, netaikomi šio įstatymo 12 straipsnio 2 dalies 3 punkte ir 171 straipsnyje nustatyti reikalavimai, o kai refinansuojamas kreditas, kurio palūkanų norma yra kintamoji, netaikomi šio įstatymo 20 straipsnio 3–5 dalyse nustatyti reikalavimai.
+
+2. Kai kreditas refinansuojamas šiame skyriuje nustatyta tvarka, iš kredito gavėjo negali būti reikalaujama sumokėti jokių mokesčių ar kitokių mokėjimų už šio straipsnio 3 dalyje nurodytų dokumentų parengimą, kompensacijos už galimus nuostolius, tiesiogiai susijusius su kredito grąžinimu nepasibaigus pradinės kredito sutarties galiojimo laikotarpiui (kai grąžinamas kreditas, kurio palūkanų norma yra kintamoji), atlyginimo notarui už nekilnojamojo turto hipotekos arba su nekilnojamuoju turtu susijusios teisės patvirtinimą ir duomenų viešajam registrui perdavimą, atlyginimo viešojo registro tvarkytojui už nekilnojamojo turto hipotekos arba su nekilnojamuoju turtu susijusios teisės įregistravimą viešajame registre ir išregistravimą iš jo, jokių kitų su nauja kredito sutartimi susijusių mokesčių ar kitokių mokėjimų, išskyrus nepriklausomo (išorės) nekilnojamojo turto, kurio hipoteka užtikrinamas įsipareigojimų pagal kredito sutartį įvykdymas, vertinimo išlaidas ir komisinį atlyginimą, taikomą kredito tarpininko, kai kredito gavėjas naudojasi kredito tarpininko paslaugomis. Šioje dalyje nurodytą atlyginimą notarui ir viešojo registro tvarkytojui sumoka kredito davėjas, su kuriuo kredito gavėjas sudaro kredito sutartį. Jeigu kredito davėjas reikalauja iš kredito gavėjo pateikti nepriklausomo (išorės) nekilnojamojo turto, kurio hipoteka užtikrinamas įsipareigojimų pagal kredito sutartį įvykdymas, vertinimą ir kredito gavėjas su juo sudaro kredito sutartį arba atlieka kredito sutarties pakeitimą pagal šio straipsnio 4 ir 5 dalis, kredito davėjas privalo atlyginti kredito gavėjo patirtas nepriklausomo (išorės) nekilnojamojo turto vertinimo išlaidas per 30 dienų nuo kredito sutarties sudarymo arba pakeitimo dienos.
+
+TAR pastaba. 242 straipsnio 2 dalies redakcija nuo 2026-05-01:
+2. Kai kreditas refinansuojamas šiame skyriuje nustatyta tvarka, iš kredito gavėjo negali būti reikalaujama sumokėti jokių mokesčių ar kitokių mokėjimų už šio straipsnio 3 dalyje nurodytų dokumentų parengimą, kompensacijos už galimus nuostolius, tiesiogiai susijusius su kredito grąžinimu nepasibaigus pradinės kredito sutarties galiojimo laikotarpiui (kai grąžinamas kreditas, kurio palūkanų norma yra kintamoji), atlyginimo notarui už nekilnojamojo turto hipotekos arba su nekilnojamuoju turtu susijusios teisės patvirtinimą ir duomenų viešajam registrui perdavimą, atlyginimo viešojo registro tvarkytojui už nekilnojamojo turto hipotekos arba su nekilnojamuoju turtu susijusios teisės įregistravimą viešajame registre ir išregistravimą iš jo, jokių kitų su nauja kredito sutartimi susijusių mokesčių ar kitokių mokėjimų, išskyrus privalomojo nekilnojamojo turto, kurio hipoteka užtikrinamas įsipareigojimų pagal kredito sutartį įvykdymas, vertinimo išlaidas ir komisinį atlyginimą, taikomą kredito tarpininko, kai kredito gavėjas naudojasi kredito tarpininko paslaugomis. Šioje dalyje nurodytą atlyginimą notarui ir viešojo registro tvarkytojui sumoka kredito davėjas, su kuriuo kredito gavėjas sudaro kredito sutartį. Jeigu kredito davėjas reikalauja iš kredito gavėjo pateikti privalomąjį nekilnojamojo turto, kurio hipoteka užtikrinamas įsipareigojimų pagal kredito sutartį įvykdymas, vertinimą ir kredito gavėjas su juo sudaro kredito sutartį arba atlieka kredito sutarties pakeitimą pagal šio straipsnio 4 ir 5 dalis, kredito davėjas privalo atlyginti kredito gavėjo patirtas privalomojo nekilnojamojo turto vertinimo išlaidas per 30 dienų nuo kredito sutarties sudarymo arba pakeitimo dienos
+
+3. Pradinis kredito davėjas privalo per 5 darbo dienas nuo naujo kredito davėjo kreipimosi į jį dienos pateikti tiesiogiai naujam kredito davėjui elektronine forma naujausią turimą nepriklausomo (išorės) nekilnojamojo turto, kurio hipoteka užtikrintas įsipareigojimų pagal kredito sutartį įvykdymas, vertinimo ataskaitą, dokumentus, kuriuose būtų informacija apie kredito gavėjui likusio finansinio įsipareigojimo pagal pradinę kredito sutartį sumą refinansavimo dieną, taip pat sutikimą dėl paskesnio nekilnojamojo turto įkeitimo.
+
+TAR pastaba. 242 straipsnio 3 dalies redakcija nuo 2026-05-01:
+3. Pradinis kredito davėjas privalo per 5 darbo dienas nuo naujo kredito davėjo kreipimosi į jį dienos pateikti tiesiogiai naujam kredito davėjui elektronine forma naujausią turimą privalomojo nekilnojamojo turto, kurio hipoteka užtikrintas įsipareigojimų pagal kredito sutartį įvykdymas, turto vertinimo ataskaitą, dokumentus, kuriuose būtų informacija apie kredito gavėjui likusio finansinio įsipareigojimo pagal pradinę kredito sutartį sumą refinansavimo dieną, taip pat sutikimą dėl paskesnio nekilnojamojo turto įkeitimo
+
+4. Pradinis kredito davėjas turi teisę pateikti kredito gavėjui pasiūlymą neatlygintinai pakeisti su juo sudarytą kredito sutartį (toliau – pasiūlymas dėl kredito sutarties keitimo). Jeigu pradinis kredito davėjas neketina teikti pasiūlymo dėl kredito sutarties keitimo, jis privalo nedelsdamas, ne vėliau kaip per 5 darbo dienas nuo naujo kredito davėjo kreipimosi į jį dienos, raštu popieriuje ar kitoje patvariojoje laikmenoje apie tai informuoti kredito gavėją.
+
+5. Pradinis kredito davėjas privalo kredito gavėjui suteikti ne trumpesnį kaip 30 dienų terminą pasiūlymui dėl kredito sutarties keitimo apsvarstyti ir sprendimui dėl kredito sutarties keitimo priimti. Šis terminas pradedamas skaičiuoti kitą dieną po tos dienos, kai pradinis kredito davėjas pateikia kredito gavėjui nurodytą pasiūlymą. Kredito gavėjas gali priimti sprendimą dėl kredito sutarties keitimo per trumpesnį negu pradinio kredito davėjo nustatytą terminą. Jeigu kredito gavėjas nusprendžia sutikti su pasiūlymu dėl kredito sutarties keitimo per šioje dalyje nustatytą terminą, pradinis kredito davėjas privalo pakeisti kredito sutartį pasiūlyme dėl kredito sutarties keitimo nustatytomis sąlygomis.
+
+6. Kredito davėjas privalo elgtis sąžiningai, bendradarbiauti, tinkamai ir nustatytais terminais vykdyti šiame straipsnyje nustatytas pareigas.
+
+Papildyta skyriumi:
+[Nr. XIV-3046](../../pakeitimai/2024/XIV-2934.md), 2024-10-17, paskelbta TAR 2024-10-24, i. k. 2024-18438
 
 V SKYRIUS
 KREDITO DAVĖJŲ IR KREDITO TARPININKŲ VEIKLOS REIKALAVIMAI
@@ -945,11 +986,11 @@ TARPUSAVIO SKOLINIMO PLATFORMOS OPERATORIAUS VEIKLOS REIKALAVIMAI IR TARPUSAVIO 
 
 37 straipsnis. Reikalavimai tarpusavio skolinimo platformos operatoriui, jo vadovui ir dalyviui
 
-1. Tarpusavio skolinimo platformos operatoriui mutatis mutandis taikomos šio įstatymo I, II, III, VI, VII skyrių, 16, 17, 18, 19, 21, 22, 23, 24, 27–361 straipsnių nuostatos, taikomos kredito davėjui.
-TAR pastaba. 1 dalies nuostatos netaikomos kredito sutartims, sudarytoms iki įstatymo Nr. XIII-1476 įsigaliojimo dienos (2019-01-01).
+1. Tarpusavio skolinimo platformos operatoriui mutatis mutandis taikomos šio įstatymo I, II, III, IV1, VI, VII skyrių, 16, 17, 18, 19, 21, 22, 23, 24, 27–361 straipsnių nuostatos, taikomos kredito davėjui.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1251](../../pakeitimai/2018/XIII-1251.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09919
 [Nr. XIII-1476](../../pakeitimai/2018/XIII-1476.md), 2018-09-13, paskelbta TAR 2018-09-24, i. k. 2018-14922
+[Nr. XIV-3046](../../pakeitimai/2024/XIV-2934.md), 2024-10-17, paskelbta TAR 2024-10-24, i. k. 2024-18438
 
 2. Tarpusavio skolinimo platformos operatoriaus vadovui ir dalyviui mutatis mutandis taikomos šio įstatymo 31 straipsnio nuostatos.
 
@@ -1405,3 +1446,13 @@ Lietuvos Respublikos su nekilnojamuoju turtu susijusio kredito įstatymo Nr. XII
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2897](../../pakeitimai/2024/XIV-2897.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13506
 Lietuvos Respublikos su nekilnojamuoju turtu susijusio kredito įstatymo Nr. XII-2769 3, 21, 33 straipsnių, priedo pakeitimo ir Įstatymo papildymo 17-1 straipsniu įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2934](../../pakeitimai/2024/XIV-2934.md), 2024-07-16, paskelbta TAR 2024-07-25, i. k. 2024-13607
+Lietuvos Respublikos su nekilnojamuoju turtu susijusio kredito įstatymo Nr. XII-2769 3, 6, 14, 16 ir 22 straipsnių pakeitimo įstatymo Nr. XIV-2580 1 straipsnio pakeitimo įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-3046](../../pakeitimai/2024/XIV-2934.md), 2024-10-17, paskelbta TAR 2024-10-24, i. k. 2024-18438
+Lietuvos Respublikos su nekilnojamuoju turtu susijusio kredito įstatymo Nr. XII-2769 3, 24-2, 37 straipsnių pakeitimo ir Įstatymo papildymo IV-1 skyriumi įstatymas
