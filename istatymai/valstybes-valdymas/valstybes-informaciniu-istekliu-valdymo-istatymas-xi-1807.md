@@ -19,7 +19,9 @@ BENDROSIOS NUOSTATOS
 
 2. Šis įstatymas taikomas valstybės informaciniams ištekliams, kurių kūrimas, naudojimas, priežiūra, tobulinimas ir plėtra yra finansuojami valstybės biudžeto ar savivaldybių biudžetų, Valstybinio socialinio draudimo fondo biudžeto, Privalomojo sveikatos draudimo fondo biudžeto ar kitų valstybės pinigų fondų lėšomis, taip pat lėšomis, gaunamomis administracines ar viešąsias paslaugas teikiant elektroniniu būdu.
 
-3. Šis įstatymas valstybės informaciniams ištekliams, kurių valdymą, tvarkymą ir kitus iš jų kylančius teisinius santykius, susijusius su nacionaliniam saugumui užtikrinti svarbių objektų apsaugos, kibernetinio saugumo ir saugos, asmens duomenų apsaugos reikalavimų taikymu, valstybės duomenų valdysenos nustatymu, elektroninių ryšių tinklų naudojimu, viešuoju administravimu, duomenų pakartotiniu naudojimu, erdvinių duomenų tvarkymu, reglamentuoja kiti Lietuvos Respublikos įstatymai, tiesiogiai taikomi Europos Sąjungos teisės aktai ar Lietuvos Respublikos tarptautinės sutartys, taikomas tiek, kiek tai nereglamentuota tuose Lietuvos Respublikos įstatymuose, tiesiogiai taikomuose Europos Sąjungos teisės aktuose ar Lietuvos Respublikos tarptautinėse sutartyse.
+3. Šis įstatymas valstybės informaciniams ištekliams, kurių valdymą, tvarkymą ir kitus iš jų kylančius teisinius santykius, susijusius su nacionaliniam saugumui užtikrinti svarbių objektų apsaugos, kibernetinio saugumo, asmens duomenų apsaugos reikalavimų taikymu, valstybės duomenų valdysenos nustatymu, elektroninių ryšių tinklų naudojimu, viešuoju administravimu, duomenų pakartotiniu naudojimu, erdvinių duomenų tvarkymu, reglamentuoja kiti Lietuvos Respublikos įstatymai, tiesiogiai taikomi Europos Sąjungos teisės aktai ar Lietuvos Respublikos tarptautinės sutartys, taikomas tiek, kiek tai nereglamentuota tuose Lietuvos Respublikos įstatymuose, tiesiogiai taikomuose Europos Sąjungos teisės aktuose ar Lietuvos Respublikos tarptautinėse sutartyse.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2908](../../pakeitimai/2024/XIV-2908.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13543
 
 4. Šio įstatymo 4–9, 15, 18–29, 36–42, 44 ir 45 straipsnių nuostatos mutatis mutandis taikomos valstybės informaciniams ištekliams, kurie kuriami, valdomi ir (ar) tvarkomi savivaldybių institucijų ir įstaigų teisės aktų nustatytoms funkcijoms atlikti, arba jeigu šiuos valstybės informacinius išteklius sudarantiems duomenims tvarkyti yra numatomas sąveikos su šio straipsnio 2 dalyje nurodytus valstybės informacinius išteklius sudarančiomis informacinėmis sistemomis poreikis.
 
@@ -121,11 +123,14 @@ BENDROSIOS NUOSTATOS
 
 46. Taikant šį įstatymą, valstybės ir savivaldybių institucijos ir įstaigos (toliau – institucijos), kiti viešojo administravimo subjektai, viešosios įstaigos ir valstybės valdomos įmonės, kurie yra šio straipsnio 2 dalyje nurodytų valstybės informacinius išteklius sudarančių duomenų (toliau – duomenys) ir valstybės informacinius išteklius sudarančių informacinių sistemų (toliau – informacinės sistemos) valdytojai ir (ar) tvarkytojai, toliau šiame įstatyme kartu vadinami subjektais.
 
-3 straipsnis. Asmens duomenų apsaugos, kibernetinio saugumo ir valstybės informacinių išteklių saugos reikalavimų taikymas valdant ir tvarkant valstybės informacinius išteklius
+3 straipsnis. Asmens duomenų apsaugos ir kibernetinio saugumo taikymas valdant ir tvarkant valstybės informacinius išteklius
 
-1. Valstybės informacinius išteklius sudarantys asmens duomenys yra valdomi ir tvarkomi vadovaujantis Reglamentu (ES) 2016/679, Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatymu, Asmens duomenų, tvarkomų teisėsaugos ar nacionalinio saugumo tikslais, įstatymu ir kitais teisės aktais, nustatančiais asmens duomenų tvarkymo reikalavimus (toliau kartu – asmens duomenų apsaugos reikalavimai).
+1. Valstybės informacinius išteklius sudarantys asmens duomenys yra valdomi ir tvarkomi vadovaujantis Reglamentu (ES) 2016/679, Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatymu, Asmens duomenų, tvarkomų teisėsaugos ar nacionalinio saugumo tikslais, įstatymu ir kitais teisės aktais, nustatančiais asmens duomenų tvarkymo reikalavimus, (toliau kartu – asmens duomenų apsaugos reikalavimai).
 
-2. Informacinėms sistemoms, duomenims, šių informacinių sistemų, duomenų valdytojams ir (ar) tvarkytojams, IT platformoms ir IT priemonėms yra bendrai taikomi Kibernetinio saugumo įstatymo nustatyti kibernetinio saugumo ir valstybės informacinių išteklių saugos reikalavimai (toliau kartu – saugumo reikalavimai) ir kitų teisės aktų, nustatančių kibernetinio saugumo subjektų veiklą, sąlygos.
+2. Informacinėms sistemoms, duomenims, šių informacinių sistemų, duomenų valdytojams ir (ar) tvarkytojams, IT platformoms ir IT priemonėms yra bendrai taikomi Kibernetinio saugumo įstatymo nustatyti kibernetinio saugumo reikalavimai (toliau – kibernetinio saugumo reikalavimai) ir kitų teisės aktų, nustatančių kibernetinio saugumo subjektų veiklą, sąlygos.
+
+Straipsnio pakeitimai:
+[Nr. XIV-2908](../../pakeitimai/2024/XIV-2908.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13543
 
 4 straipsnis. Duomenų valdysenos tikslai, duomenų valdymo ir tvarkymo principai
 
@@ -135,7 +140,9 @@ BENDROSIOS NUOSTATOS
 
 2) sudaryti sąlygas duomenų valdytojams ir tvarkytojams užtikrinti duomenų valdymo ir tvarkymo veiklos atitiktį nustatytiems duomenų valdymo ir tvarkymo principams;
 
-3) didinti duomenų valdymo ir tvarkymo brandą, siekiant užtikrinti duomenų valdymo ir tvarkymo atitiktį organizaciniams, teisiniams, techniniams ir saugumo reikalavimams;
+3) didinti duomenų valdymo ir tvarkymo brandą, siekiant užtikrinti duomenų valdymo ir tvarkymo atitiktį organizaciniams, teisiniams, techniniams ir kibernetinio saugumo reikalavimams;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2908](../../pakeitimai/2024/XIV-2908.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13543
 
 4) užtikrinti tinkamą duomenų valdymą ir tvarkymą, siekiant didinti duomenų vertę ir valdyti su tuo susijusias rizikas;
 
@@ -175,7 +182,9 @@ BENDROSIOS NUOSTATOS
 
 2) sudaryti sąlygas informacinių sistemų valdytojams ir tvarkytojams užtikrinti informacinių sistemų valdymo ir tvarkymo veiklos atitiktį nustatytiems informacinių sistemų valdymo ir tvarkymo principams;
 
-3) didinti informacinių sistemų gyvavimo ciklo valdymo brandą, siekiant užtikrinti, kad informacinių sistemų kūrimo būdai, gyvavimo ciklo stadijų metu vykdomi procesai ir etapų rezultatai leistų pasiekti informacinėms sistemoms keliamus organizacinius, teisinius, techninius ir saugumo reikalavimus;
+3) didinti informacinių sistemų gyvavimo ciklo valdymo brandą, siekiant užtikrinti, kad informacinių sistemų kūrimo būdai, gyvavimo ciklo stadijų metu vykdomi procesai ir etapų rezultatai leistų pasiekti informacinėms sistemoms keliamus organizacinius, teisinius, techninius ir kibernetinio saugumo reikalavimus;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2908](../../pakeitimai/2024/XIV-2908.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13543
 
 4) užtikrinti tinkamą informacinių sistemų valdymą ir tvarkymą, plėtojant jų funkcionalumą, didinant jų prieinamumą ir patogumą vartotojui, įgyvendinant kitus kokybinius informacinėms sistemoms keliamus reikalavimus ir valdant su tuo susijusias rizikas;
 
@@ -185,7 +194,9 @@ BENDROSIOS NUOSTATOS
 
 1) skaitmeninės transformacijos principu – subjektai, naudodamiesi informacinių sistemų, IT platformų ir IT priemonių teikiamomis galimybėmis ir siūlomomis naujovėmis, turi nuolat ieškoti naujų ir veiksmingų būdų, kaip skaitmenizuoti, tobulinti ar optimizuoti savo veiklą ir spręsti jos vykdymo problemas, kad veikla ir atliekamos funkcijos atitiktų nuolat besikeičiančius politinės, ekonominės, socialinės ir technologinės aplinkos reikalavimus ir leistų pasiekti suplanuotus rezultatus;
 
-2) saugumo principu – saugumo reikalavimų užtikrinimas yra neatsiejama informacinių sistemų, IT platformų ir IT priemonių projektavimo, kūrimo, veikimo, naudojimo ir tobulinimo dalis. Saugumas turi būti pagrindinis subjektų keliamas reikalavimas projektuojamoms, kuriamoms ar tobulinamoms informacinėms sistemoms, taip pat įsigyjamoms IT platformoms ir IT priemonėms. Šis principas įgyvendinamas nuo pat projektavimo etapo pradžios, siekiant sumažinti ar išvengti galimų saugumo spragų prieš pradedant eksploatuoti informacinę sistemą ar naudoti IT platformas ir IT priemones. Subjektai turi siekti, kad jų informacinės sistemos, IT platformos ir IT priemonės būtų saugios naudotis nuo pat pradžių, be jokių papildomų nustatymų ir saugumo užtikrinimo priemonių mokesčių;
+2) saugumo principu – saugumo reikalavimų, įskaitant kibernetinio saugumo reikalavimus, užtikrinimas yra neatsiejama informacinių sistemų, IT platformų ir IT priemonių projektavimo, kūrimo, veikimo, naudojimo ir tobulinimo dalis. Saugumas turi būti pagrindinis subjektų keliamas reikalavimas projektuojamoms, kuriamoms ar tobulinamoms informacinėms sistemoms, taip pat įsigyjamoms IT platformoms ir IT priemonėms. Šis principas įgyvendinamas nuo pat projektavimo etapo pradžios, siekiant sumažinti galimas saugumo spragas ar jų išvengti prieš pradedant eksploatuoti informacinę sistemą ar naudoti IT platformas ir IT priemones. Subjektai turi siekti, kad jų informacinės sistemos, IT platformos ir IT priemonės būtų saugios naudotis nuo pat pradžių be jokių papildomų nustatymų ir saugumo užtikrinimo priemonių mokesčių;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2908](../../pakeitimai/2024/XIV-2908.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13543
 
 3) planavimo principu – turi būti planuojami informacinių sistemų steigimo, kūrimo ir tvarkymo terminai, finansiniai ir žmogiškieji ištekliai, reikalingos teisinės, organizacinės, programinės ir techninės priemonės;
 
@@ -237,7 +248,9 @@ BENDROSIOS NUOSTATOS
 
 3. IT priemonės ir IT platformos pagal svarbą neskirstomos. Subjektams šias IT priemones ir (ar) IT platformas naudojant duomenims tvarkyti ir informacinių sistemų veikimui užtikrinti, jos turi atitikti tam tikrai valstybės informacinių išteklių rūšiai šio įstatymo 3 straipsnyje nurodytų teisės aktų reikalavimus ir (ar) sąlygas.
 
-4. Vyriausybės tvirtinamame valstybės informacinių išteklių svarbos vertinimo tvarkos apraše už valstybės informacinių išteklių svarbos vertinimą nurodytiems atsakingiems asmenims mutatis mutandis taikomi Kibernetinio saugumo įstatymo 22 straipsnio 3 dalyje saugos įgaliotiniui nustatyti reikalavimai.
+4. Vyriausybės tvirtinamame valstybės informacinių išteklių svarbos vertinimo tvarkos apraše nurodytiems už valstybės informacinių išteklių svarbos vertinimą atsakingiems asmenims mutatis mutandis taikomi Kibernetinio saugumo įstatymo 15 straipsnio 5 dalies 1 ir 2 punktuose nustatyti reikalavimai už kibernetinį saugumą atsakingiems asmenims.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2908](../../pakeitimai/2024/XIV-2908.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13543
 
 8 straipsnis. Registrų rūšys
 
@@ -449,7 +462,9 @@ Vyriausybė:
 
 1. Institucinis skaitmeninimo įgaliotinis yra ministerijos politinio (asmeninio) pasitikėjimo valstybės tarnautojas, o Lietuvos Respublikos Prezidento kanceliarijos, Lietuvos Respublikos Seimo kanceliarijos, Lietuvos Respublikos Vyriausybės kanceliarijos, korupcijos prevenciją atliekančios institucijos skaitmeninimo įgaliotinis yra jų vadovas ar jo paskirtas institucijos valstybės tarnautojas ar darbuotojas, dirbantis pagal darbo sutartį.
 
-2. Institucinis skaitmeninimo įgaliotinis atsako už skaitmeninimo veiklos ir skaitmenizavimo veiklos įgyvendinimo koordinavimą ir kontrolę institucijoje ir ministro valdymo sritims priskirtose institucijose, jeigu tokios yra.
+2. Institucinis skaitmeninimo įgaliotinis atsako už skaitmeninimo veiklos ir skaitmenizavimo veiklos įgyvendinimo koordinavimą ir kontrolę institucijoje ir ministrų valdymo sritims priskirtose institucijose, jeigu tokių yra.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2908](../../pakeitimai/2024/XIV-2908.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13543
 
 3. Institucinis skaitmeninimo įgaliotinis:
 
@@ -491,7 +506,9 @@ Vyriausybė:
 
 7) atlieka kitų teisės aktų, reglamentuojančių duomenų valdymą ir (ar) tvarkymą ar su tuo susijusią veiklą, nustatytas funkcijas.
 
-3. Duomenų valdymo įgaliotiniui mutatis mutandis taikomi Kibernetinio saugumo įstatymo 22 straipsnio 3 dalyje saugos įgaliotiniui nustatyti reikalavimai.
+3. Duomenų valdymo įgaliotiniui mutatis mutandis taikomi Kibernetinio saugumo įstatymo 15 straipsnio 5 dalies 1 ir 2 punktuose nustatyti reikalavimai už kibernetinį saugumą atsakingiems asmenims.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2908](../../pakeitimai/2024/XIV-2908.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13543
 
 16 straipsnis. Taryba
 
@@ -720,7 +737,9 @@ DUOMENŲ ir informacinių sistemų VALDYMAS IR TVARKYMAS
 
 1. Duomenų valdytojas metodiškai koordinuoja ir kontroliuoja duomenų tvarkytojo ir (ar) tvarkytojų veiklą, atsako už jų veiklos atitiktį duomenų valdysenos tikslams, valdymo ir tvarkymo principams ir turi teisę:
 
-1) rengti ir priimti teisės aktus, susijusius su duomenų tvarkymu ir saugumo reikalavimais;
+1) rengti ir priimti teisės aktus, susijusius su duomenų tvarkymu ir kibernetinio saugumo reikalavimais;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2908](../../pakeitimai/2024/XIV-2908.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13543
 
 2) teikti pasiūlymus informacinės sistemos valdytojui dėl duomenų tvarkytojo ar tvarkytojų skyrimo arba jį (juos) paskirti tais atvejais, kai pats yra ir informacinės sistemos valdytojas;
 
@@ -752,7 +771,9 @@ DUOMENŲ ir informacinių sistemų VALDYMAS IR TVARKYMAS
 
 3. Duomenų tvarkytojas turi teisę:
 
-1) duomenų valdytojo pavedimu rengti teisės aktų, susijusių su duomenų tvarkymu ir saugumo reikalavimais, projektus ir juos priimti;
+1) duomenų valdytojo pavedimu rengti teisės aktų, susijusių su duomenų tvarkymu ir kibernetinio saugumo reikalavimais, projektus ir juos priimti;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2908](../../pakeitimai/2024/XIV-2908.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13543
 
 2) reikalauti iš duomenų teikėjų, kad jų pateikti duomenys būtų teisingi, tikslūs, išsamūs ir pateikti laiku ir kad juos būtų galima susieti su kitose informacinėse sistemose tvarkomais duomenimis;
 
@@ -782,7 +803,9 @@ DUOMENŲ ir informacinių sistemų VALDYMAS IR TVARKYMAS
 
 9) atlikti kitas informacinės sistemos nuostatuose nustatytas funkcijas.
 
-5. Duomenų valdytojas ir tvarkytojas ar tvarkytojai pagal kompetenciją užtikrina tinkamą asmens duomenų apsaugos ir saugumo reikalavimų įgyvendinimą ir atsako už šių reikalavimų pažeidimus.
+5. Duomenų valdytojas ir tvarkytojas ar tvarkytojai pagal kompetenciją užtikrina tinkamą asmens duomenų apsaugos ir kibernetinio saugumo reikalavimų įgyvendinimą ir atsako už šių reikalavimų pažeidimus.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2908](../../pakeitimai/2024/XIV-2908.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13543
 
 6. Kai tvarkomi asmens duomenys, duomenų valdytojas ir tvarkytojas turi jiems nustatytas Reglamente (ES) 2016/679 ir (ar) Asmens duomenų, tvarkomų teisėsaugos ar nacionalinio saugumo tikslais, įstatyme nustatytas teises ir pareigas.
 
@@ -790,7 +813,9 @@ DUOMENŲ ir informacinių sistemų VALDYMAS IR TVARKYMAS
 
 1. Informacinės sistemos valdytojas kontroliuoja informacinės sistemos tvarkytojo veiklą, atsako už jo veiklos atitiktį informacinių sistemų valdysenos tikslams, valdymo ir tvarkymo principams ir turi teisę:
 
-1) rengti ir priimti informacinės sistemos nuostatus ir kitus teisės aktus, susijusius su informacinės sistemos veikimu ir taikomais saugumo reikalavimais;
+1) rengti ir priimti informacinės sistemos nuostatus ir kitus teisės aktus, susijusius su informacinės sistemos veikimu ir taikomais kibernetinio saugumo reikalavimais;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2908](../../pakeitimai/2024/XIV-2908.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13543
 
 2) informacinės sistemos kūrimo, atnaujinimo, pertvarkymo ar likvidavimo paslaugas įsigyti Lietuvos Respublikos viešųjų pirkimų įstatymo nustatyta tvarka iš paslaugų teikėjo;
 
@@ -828,7 +853,9 @@ DUOMENŲ ir informacinių sistemų VALDYMAS IR TVARKYMAS
 
 3. Informacinės sistemos tvarkytojas turi teisę:
 
-1) informacinės sistemos valdytojo pavedimu rengti ir priimti teisės aktus, susijusius su informacinės sistemos veikimu ir taikomais saugumo reikalavimais, išskyrus informacinės sistemos nuostatus;
+1) informacinės sistemos valdytojo pavedimu rengti ir priimti teisės aktus, susijusius su informacinės sistemos veikimu ir taikomais kibernetinio saugumo reikalavimais, išskyrus informacinės sistemos nuostatus;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2908](../../pakeitimai/2024/XIV-2908.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13543
 
 2) nustatyti informacinės sistemos veiklos ir techninės priežiūros organizavimo tvarką;
 
@@ -864,7 +891,9 @@ DUOMENŲ ir informacinių sistemų VALDYMAS IR TVARKYMAS
 
 11) atlikti kitas informacinės sistemos nuostatuose nustatytas funkcijas.
 
-5. Informacinės sistemos valdytojas ir tvarkytojas pagal kompetenciją užtikrina tinkamą informacinės sistemos administravimo asmens duomenų apsaugos reikalavimų ir saugumo reikalavimų įgyvendinimą ir atsako už šių reikalavimų pažeidimus.
+5. Informacinės sistemos valdytojas ir tvarkytojas pagal kompetenciją užtikrina tinkamą informacinės sistemos administravimo asmens duomenų apsaugos reikalavimų ir kibernetinio saugumo reikalavimų įgyvendinimą ir atsako už šių reikalavimų pažeidimus.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2908](../../pakeitimai/2024/XIV-2908.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13543
 
 28 straipsnis. Informacinės sistemos duomenų teikimas ir naudojimas
 
@@ -1049,7 +1078,9 @@ informacinių sistemų, IT platformų ir (AR) IT priemonių techninė priežiūr
 
 2. Su techninės priežiūros paslaugų teikėju informacinės sistemos valdytojas arba jo pavedimu informacinės sistemos tvarkytojas, suderinę su duomenų valdytoju, sudaro paslaugų sutartį, kurioje, be Viešųjų pirkimų įstatyme nustatytų reikalavimų, nustato ir šiuos reikalavimus, susijusius su:
 
-1) informacinės sistemos saugumo reikalavimų užtikrinimu;
+1) Neteko galios nuo 2024-10-18
+Straipsnio punkto naikinimas:
+[Nr. XIV-2908](../../pakeitimai/2024/XIV-2908.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13543
 
 2) sutartį sudariusio subjekto ir paslaugų teikėjo atsakomybe;
 
@@ -1082,17 +1113,22 @@ IT PASLAUGŲ TEIKIMAS
 
 41 straipsnis. IT paslaugų teikimo ir gavimo tvarka
 
-1. Tarp IT paslaugų teikėjo ir IT paslaugų gavėjo sudaroma rašytinė IT paslaugų teikimo sutartis, išskyrus atvejus, kai IT paslaugas teikia IT paslaugų gavėjo administracijos padalinys. Su IT paslaugų teikėju sudarant IT paslaugų teikimo sutartį vadovaujamasi šiuo įstatymu, Kibernetinio saugumo įstatymu, kitais teisės aktais, reglamentuojančiais valstybės informacinių išteklių valdymą ir tvarkymą, nustatančiais saugumo reikalavimus, taip pat rekomenduojama vadovautis tarptautiniais ir nacionaliniais informacinių technologijų ir su jų valdymu ir (ar) tvarkymu susijusiais standartais bei tarptautine gerąja praktika.
+1. Tarp IT paslaugų teikėjo ir IT paslaugų gavėjo sudaroma rašytinė IT paslaugų teikimo sutartis, išskyrus atvejus, kai IT paslaugas teikia IT paslaugų gavėjo administracijos padalinys. Su IT paslaugų teikėju sudarant IT paslaugų teikimo sutartį vadovaujamasi šiuo įstatymu, Kibernetinio saugumo įstatymu, kitais teisės aktais, reglamentuojančiais valstybės informacinių išteklių valdymą ir tvarkymą, nustatančiais kibernetinio saugumo reikalavimus, taip pat rekomenduojama vadovautis tarptautiniais ir nacionaliniais informacinių technologijų ir su jų valdymu ir (ar) tvarkymu susijusiais standartais bei tarptautine gerąja praktika.
 
-2. IT paslaugų teikėjas užtikrina jo prižiūrimų informacinių sistemų, IT platformų ir (ar) IT priemonių priežiūrą, įgyvendina IT paslaugų teikimo sutartyje nustatytus įsipareigojimus, užtikrina, kad jo valdoma IT infrastruktūra ir (ar) IT paslaugoms teikti reikalinga infrastruktūra būtų naudojamos laikantis saugumo reikalavimų.
+2. IT paslaugų teikėjas užtikrina savo prižiūrimų informacinių sistemų, IT platformų ir (ar) IT priemonių priežiūrą, įgyvendina IT paslaugų teikimo sutartyje nustatytus įsipareigojimus, užtikrina, kad jo valdoma IT infrastruktūra ir (ar) IT paslaugoms teikti reikalinga infrastruktūra būtų naudojamos laikantis kibernetinio saugumo reikalavimų.
 
-3. Su IT paslaugų teikėju sudaromoje IT paslaugų teikimo sutartyje turi būti nustatomi šio įstatymo 39 straipsnio 2 dalyje nurodyti reikalavimai. IT paslaugų teikėjas turi IT paslaugų teikimo sutartyje nustatytas teises, taip pat privalo vykdyti šioje sutartyje nustatytus įsipareigojimus ir teisės aktų, reglamentuojančių valstybės informacinių išteklių valdymą ir tvarkymą, nustatytus saugumo reikalavimus.
+3. Su IT paslaugų teikėju sudaromoje IT paslaugų teikimo sutartyje turi būti nustatomi šio įstatymo 39 straipsnio 2 dalyje nurodyti reikalavimai. IT paslaugų teikėjas turi IT paslaugų teikimo sutartyje nustatytas teises, taip pat privalo vykdyti šioje sutartyje nustatytus įsipareigojimus ir teisės aktų, reglamentuojančių valstybės informacinių išteklių valdymą ir tvarkymą, nustatytus kibernetinio saugumo reikalavimus.
 
 4. Už IT paslaugų teikėjų suteiktas IT paslaugas IT paslaugų gavėjai apmoka iš šio įstatymo 46 straipsnyje nurodytų jiems skirtų finansavimo šaltinių.
 
+Straipsnio pakeitimai:
+[Nr. XIV-2908](../../pakeitimai/2024/XIV-2908.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13543
+
 42 straipsnis. IT paslaugų gavėjo administracijos padalinio, atliekančio IT paslaugų teikėjo funkcijas, funkcijos, teisės ir pareigos
 
-1. IT paslaugų gavėjo administracijos padalinys, atliekantis IT paslaugų teikėjo funkcijas, teikia IT paslaugų gavėjo veiklai užtikrinti reikalingas IT paslaugas, užtikrina teikiamų IT paslaugų atitiktį IT paslaugų gavėjo sprendimu nustatytiems IT paslaugų parametrams, taip pat kitų asmenų, įskaitant ir valstybės IT paslaugų teikėją, teikiamų IT paslaugų valdymą ir šių paslaugų atitiktį IT paslaugų teikimo sutartyse nustatytiems reikalavimams, saugumo reikalavimų įgyvendinimą, planuoja IT priemonių atnaujinimą, vertina, prognozuoja ir planuoja plėtros poreikius.
+1. IT paslaugų gavėjo administracijos padalinys, atliekantis IT paslaugų teikėjo funkcijas, teikia IT paslaugų gavėjo veiklai užtikrinti reikalingas IT paslaugas, užtikrina teikiamų IT paslaugų atitiktį IT paslaugų gavėjo sprendimu nustatytiems IT paslaugų parametrams, taip pat kitų asmenų, įskaitant ir valstybės IT paslaugų teikėją, teikiamų IT paslaugų valdymą ir šių paslaugų atitiktį IT paslaugų teikimo sutartyse nustatytiems reikalavimams, kibernetinio saugumo reikalavimų įgyvendinimą, planuoja IT priemonių atnaujinimą, vertina, prognozuoja ir planuoja plėtros poreikius.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2908](../../pakeitimai/2024/XIV-2908.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13543
 
 2. Kai IT paslaugų gavėjui IT paslaugas teikia jo paties administracijos padalinys, turi būti sudarytas šio padalinio teikiamų IT paslaugų sąrašas. Į jį įtraukiamos ir kitų asmenų, įskaitant ir valstybės IT paslaugų teikėją, teikiamos paslaugos. Kiekvienai IT paslaugai turi būti nustatyti pagrindiniai IT paslaugų parametrai, parengti paslaugų teikimo procesų ir teikiamų IT paslaugų aprašymai, atsižvelgiant į tarptautinius ir nacionalinius informacinių technologijų ir su jų valdymu ir (ar) tvarkymu susijusius standartus bei tarptautinę gerąją praktiką.
 
@@ -1108,7 +1144,9 @@ IT PASLAUGŲ TEIKIMAS
 
 5. IT paslaugų gavėjas su valstybės IT paslaugos teikėju ar teikėjais sudaro rašytinę IT paslaugų teikimo sutartį, atitinkančią ministro tvirtinamo IT paslaugų teikimo sutarčių standartinių sąlygų aprašo reikalavimus.
 
-6. Valstybės IT paslaugų teikėjas ar teikėjai užtikrina centralizuotai teikiamų IT paslaugų atitiktį IT paslaugų teikimo sutartyse su IT paslaugų gavėjais nustatytiems reikalavimams, atlieka centralizuotai valdomų IT priemonių tinkamo naudojimo kontrolę, įgyvendina saugumo reikalavimus, taikomus teikiamoms IT paslaugoms, planuoja valdomų IT priemonių atnaujinimą, prognozuoja plėtros poreikius, valdo centralizuotą IT infrastruktūrą.
+6. Valstybės IT paslaugų teikėjas ar teikėjai užtikrina centralizuotai teikiamų IT paslaugų atitiktį IT paslaugų teikimo sutartyse su IT paslaugų gavėjais nustatytiems reikalavimams, atlieka centralizuotai valdomų IT priemonių tinkamo naudojimo kontrolę, įgyvendina kibernetinio saugumo reikalavimus, taikomus teikiamoms IT paslaugoms, planuoja valdomų IT priemonių atnaujinimą, prognozuoja plėtros poreikius, valdo centralizuotą IT infrastruktūrą.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2908](../../pakeitimai/2024/XIV-2908.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13543
 
 7. Valstybės IT paslaugų teikėjas ar teikėjai turi teisę:
 
@@ -1116,7 +1154,9 @@ IT PASLAUGŲ TEIKIMAS
 
 2) gauti informaciją apie planuojamas kurti naujas informacines sistemas;
 
-3) pastebėjus saugumo reikalavimų pažeidimų, atsirandančių netinkamai naudojantis teikiamomis IT paslaugomis, informuoti IT paslaugų gavėjo atsakingus asmenis ir laikinai stabdyti IT paslaugų teikimą, iki pastebėti pažeidimai bus pašalinti;
+3) pastebėjus kibernetinio saugumo reikalavimų pažeidimų, atsirandančių netinkamai naudojantis teikiamomis IT paslaugomis, informuoti IT paslaugų gavėjo atsakingus asmenis ir laikinai stabdyti IT paslaugų teikimą, iki pastebėti pažeidimai bus pašalinti;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2908](../../pakeitimai/2024/XIV-2908.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13543
 
 4) naudotis Viešųjų pirkimų įstatymo nustatyta tvarka pasirinktų IT paslaugų teikėjų paslaugomis, kurios nebus teikiamos pagal ministro tvirtinamą centralizuotai teikiamų IT paslaugų katalogą;
 
@@ -1163,7 +1203,9 @@ VALSTYBĖS INFORMACINIŲ IŠTEKLIŲ FINANSAVIMAS
 
 46 straipsnis. Finansavimo šaltiniai
 
-1. Valstybės informacinių išteklių valdysena, valdymas ir tvarkymas (įskaitant pasirengimą steigti ir kurti informacines sistemas) bei saugumo reikalavimų įgyvendinimas yra finansuojami iš subjekto veiklai užtikrinti skirtų valstybės biudžeto (įskaitant Europos Sąjungos lėšas), Valstybinio socialinio draudimo fondo biudžeto, Privalomojo sveikatos draudimo fondo biudžeto ir kitų valstybės pinigų fondų lėšų, taip pat lėšų, gautų už objektų registravimą, duomenų teikimą ir kitus su duomenų tvarkymu susijusius veiksmus, bei kitų Lietuvos Respublikos teisės aktuose nustatytų finansavimo šaltinių.
+1. Valstybės informacinių išteklių valdysena, valdymas ir tvarkymas (įskaitant pasirengimą steigti ir kurti informacines sistemas) bei kibernetinio saugumo reikalavimų įgyvendinimas yra finansuojami iš subjekto veiklai užtikrinti skirtų valstybės biudžeto (įskaitant Europos Sąjungos lėšas), Valstybinio socialinio draudimo fondo biudžeto, Privalomojo sveikatos draudimo fondo biudžeto ir kitų valstybės pinigų fondų lėšų, taip pat lėšų, gautų už objektų registravimą, duomenų teikimą ir kitus su duomenų tvarkymu susijusius veiksmus, bei kitų Lietuvos Respublikos teisės aktuose nustatytų finansavimo šaltinių.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2908](../../pakeitimai/2024/XIV-2908.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13543
 
 2. Kai valstybės informacinių išteklių valdysena, valdymas ir tvarkymas (įskaitant pasirengimą steigti ir kurti informacines sistemas) yra finansuojami iš kitų atitinkamas veiklas reglamentuojančiuose teisės aktuose nustatytų finansavimo šaltinių, subjektas apie tokių lėšų panaudojimą nedelsdamas informuoja ministro įgaliotą instituciją.
 
@@ -1259,3 +1301,8 @@ Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatymo Nr. X
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2436](../../pakeitimai/2023/XIV-2436.md), 2023-12-21, paskelbta TAR 2023-12-29, i. k. 2023-26025
 Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatymo Nr. XI-1807 pakeitimo įstatymas
+
+17.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2908](../../pakeitimai/2024/XIV-2908.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13543
+Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatymo Nr. XI-1807 1, 3, 4, 5, 7, 14, 15, 26, 27, 39, 41, 42, 43 ir 46 straipsnių pakeitimo įstatymas
