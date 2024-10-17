@@ -88,7 +88,9 @@ Straipsnio pakeitimai:
 
 6) nustato kvalifikuotų patikimumo užtikrinimo paslaugų teikėjų veiklos ataskaitų pateikimo priežiūros įstaigai tvarką;
 
-7) nustato pranešimų pagal Reglamento (ES) Nr. 910/2014 19 straipsnio 2 dalį pateikimo tvarką, kiek tai nereglamentuota Europos Komisijos priimtuose Reglamento (ES) Nr. 910/2014 įgyvendinamuosiuose teisės aktuose;
+7) Neteko galios nuo 2024-10-18
+Straipsnio punkto naikinimas:
+[Nr. XIV-2907](../../pakeitimai/2024/XIV-2907.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13542
 
 8) pagal kompetenciją nagrinėja Reglamento (ES) Nr. 910/2014, šio įstatymo ir jų įgyvendinamųjų teisės aktų pažeidimus ir pradeda administracinių nusižengimų teiseną Lietuvos Respublikos administracinių nusižengimų kodekso nustatyta tvarka;
 
@@ -500,3 +502,8 @@ Lietuvos Respublikos elektroninės atpažinties ir elektroninių operacijų pati
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1952](../../pakeitimai/2022/XIV-1585.md), 2023-05-11, paskelbta TAR 2023-05-23, i. k. 2023-09710
 Lietuvos Respublikos elektroninės atpažinties ir elektroninių operacijų patikimumo užtikrinimo paslaugų įstatymo Nr. XIII-1120 1, 2, 3, 12, 13, 16, 17, 18 straipsnių ir priedo pakeitimo ir Įstatymo papildymo 4-1, 4-2 straipsniais, V-1, V-2 skyriais įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2907](../../pakeitimai/2024/XIV-2907.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13542
+Lietuvos Respublikos elektroninės atpažinties ir elektroninių operacijų patikimumo užtikrinimo paslaugų įstatymo Nr. XIII-1120 4 straipsnio pakeitimo įstatymas
