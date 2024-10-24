@@ -1,10 +1,5 @@
 Įstatymas paskelbtas: TAR 2015-07-10, i. k. 2015-11216
 
-TAR pastaba. Suvestinėse redakcijose nuo 2024-10-18 iki 2025-01-01 ir nuo 2025-01-01 nėra įtraukti visi Kodekso pakeitimai
-Lietuvos Respublikos Seimas, Įstatymas
-[Nr. XIV-2904](../pakeitimai/2024/XIV-2904.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13539
-Lietuvos Respublikos administracinių nusižengimų kodekso 479, 480, 589 straipsnių ir priedo pakeitimo įstatymas
-
 LIETUVOS RESPUBLIKOS
 ADMINISTRACINIŲ NUSIŽENGIMŲ KODEKSO PATVIRTINIMO, ĮSIGALIOJIMO IR ĮGYVENDINIMO TVARKOS
 ĮSTATYMAS
@@ -13467,6 +13462,10 @@ Papildyta straipsnio dalimi:
 
 117. 2020 m. gruodžio 17 d. Komisijos įgyvendinimo reglamentas (ES) 2020/2151, kuriuo nustatomos Europos Parlamento ir Tarybos direktyvos (ES) 2019/904 dėl tam tikrų plastikinių gaminių poveikio aplinkai mažinimo priedo D dalyje išvardytų vienkartinių plastikinių gaminių suderintų ženklinimo specifikacijų taisyklės.
 
+1171. 2022 m. spalio 19 d. Europos Parlamento ir Tarybos direktyva (ES) 2022/2041 dėl deramo minimaliojo darbo užmokesčio Europos Sąjungoje.
+Papildyta straipsnio dalimi:
+[Nr. XIV-3035](../pakeitimai/2024/XIV-3035.md), 2024-10-17, paskelbta TAR 2024-10-24, i. k. 2024-18432
+
 118. 2022 m. gruodžio 15 d. Tarybos direktyva (ES) 2022/2523 dėl visuotinio minimalaus tarptautinių įmonių grupių ir didelių vietos subjektų grupių apmokestinimo lygio užtikrinimo Sąjungoje.
 Papildyta straipsnio dalimi:
 [Nr. XIV-2681](../pakeitimai/2024/XIV-2681.md), 2024-06-06, paskelbta TAR 2024-06-19, i. k. 2024-11164
@@ -14689,3 +14688,8 @@ Lietuvos Respublikos administracinių nusižengimų kodekso 242, 268, 286 ir 589
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2904](../pakeitimai/2024/XIV-2904.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13539
 Lietuvos Respublikos administracinių nusižengimų kodekso 479, 480, 589 straipsnių ir priedo pakeitimo įstatymas
+
+242.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-3035](../pakeitimai/2024/XIV-3035.md), 2024-10-17, paskelbta TAR 2024-10-24, i. k. 2024-18432
+Lietuvos Respublikos administracinių nusižengimų kodekso 96 straipsnio ir priedo pakeitimo įstatymas
