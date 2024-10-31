@@ -1531,7 +1531,10 @@ Straipsnio pakeitimai:
 
 86 straipsnis. Mokestinės nepriemokos perėmimas
 
-Vyriausybės arba jos įgaliotos institucijos nustatyta tvarka mokesčių mokėtojo mokestinę nepriemoką, mokesčių administratoriui leidus, gali perimti kiti asmenys. Tokiems asmenims taikomos visos mokestinės nepriemokos sumokėjimą ir išieškojimą reglamentuojančios mokesčių įstatymų nuostatos, kurios būtų taikomos mokesčių mokėtojui.
+Centrinio mokesčių administratoriaus nustatyta tvarka mokesčių mokėtojo mokestinę nepriemoką, mokesčių administratoriui leidus, gali perimti kiti asmenys. Tokiems asmenims taikomos visos mokestinės nepriemokos sumokėjimą ir išieškojimą reglamentuojančios mokesčių įstatymų nuostatos, kurios būtų taikomos mokesčių mokėtojui.
+
+Straipsnio pakeitimai:
+[Nr. XIV-2805](../../pakeitimai/2024/XIV-2805.md), 2024-06-25, paskelbta TAR 2024-07-05, i. k. 2024-12622
 
 87 straipsnis. Mokesčių permokos įskaitymas ir grąžinimas
 
@@ -1600,9 +1603,17 @@ Straipsnio pakeitimai:
 [Nr. X-1249](../../pakeitimai/2007/X-1249.md), 2007-07-03, Žin., 2007, Nr. 80-3220 (2007-07-19)
 [Nr. XI-1159](../../pakeitimai/2010/XI-1159.md), 2010-11-23, Žin., 2010, Nr. 145-7416 (2010-12-11)
 
-88 straipsnis. Mokestinės nepriemokos sumokėjimo atidėjimas arba išdėstymas
+88 straipsnis. Mokestinės ir nemokestinės nepriemokų sumokėjimo atidėjimas arba išdėstymas
+Pakeistas straipsnio pavadinimas:
+[Nr. XIV-2805](../../pakeitimai/2024/XIV-2805.md), 2024-06-25, paskelbta TAR 2024-07-05, i. k. 2024-12622
 
-1. Mokestinės nepriemokos sumokėjimo terminą finansų ministro nustatyta tvarka mokesčių administratorius gali atidėti arba išdėstyti. Mokestinės nepriemokos mokėjimas atidedamas arba išdėstomas mokesčių administratoriaus sprendimu. Šio sprendimo pagrindu sudaroma mokesčių mokėtojo ir mokesčių administratoriaus mokestinės paskolos sutartis.
+1. Mokesčių administratorius centrinio mokesčių administratoriaus nustatyta tvarka mokestinės nepriemokos sumokėjimo terminą gali atidėti iki vienų metų ir (arba) išdėstyti ne daugiau kaip 5 metams nuo prašymo pateikimo mokesčių administratoriui dienos, bet ne anksčiau kaip nuo mokestinės nepriemokos susidarymo dienos. Mokestinės nepriemokos mokėjimas atidedamas arba išdėstomas mokesčių administratoriaus sprendimu, kuris priimamas laikantis Europos Sąjungos valstybės pagalbos taisyklių. Šio sprendimo pagrindu sudaroma mokesčių mokėtojo ir mokesčių administratoriaus mokestinės paskolos sutartis.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2805](../../pakeitimai/2024/XIV-2805.md), 2024-06-25, paskelbta TAR 2024-07-05, i. k. 2024-12622
+
+11. Mokesčių administratorius centrinio mokesčių administratoriaus nustatyta tvarka baudų už administracinį nusižengimą sumokėjimą gali išdėstyti ne daugiau kaip 2 metams nuo Administracinių nusižengimų kodekso 675 straipsnio 2 dalyje numatyto baudos sumokėjimo termino dienos. Tokiu atveju jų mokėjimas išdėstomas mokesčių administratoriaus sprendimu, kuris priimamas laikantis Europos Sąjungos valstybės pagalbos taisyklių ir kurio pagrindu sudaroma mokesčių mokėtojo ir mokesčių administratoriaus mokestinės paskolos sutartis.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2805](../../pakeitimai/2024/XIV-2805.md), 2024-06-25, paskelbta TAR 2024-07-05, i. k. 2024-12622
 
 2. Sprendimas atidėti mokestinės nepriemokos mokėjimą ar jį išdėstyti gali būti priimtas tik nustačius, kad nedelsiant ją sumokėjus mokesčių mokėtojo finansinė būklė taptų kritine arba mokesčių mokėtojas turėtų didelių sunkumų vykdydamas kitus savo finansinius įsipareigojimus, tačiau šios mokestinės nepriemokos mokėjimo atidėjimas ar išdėstymas suteiktų jam galimybę stabilizuoti savo finansinę būklę ir sumokėti mokestinę nepriemoką vėliau.
 
@@ -3400,3 +3411,8 @@ Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 40-1 straip
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2682](../../pakeitimai/2024/XIV-2682.md), 2024-06-06, paskelbta TAR 2024-06-19, i. k. 2024-11165
 Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 40-1 straipsnio pakeitimo įstatymas
+
+44.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2805](../../pakeitimai/2024/XIV-2805.md), 2024-06-25, paskelbta TAR 2024-07-05, i. k. 2024-12622
+Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 1, 2, 14, 26, 86, 88, 93, 105, 106, 110 straipsnių pakeitimo įstatymas
