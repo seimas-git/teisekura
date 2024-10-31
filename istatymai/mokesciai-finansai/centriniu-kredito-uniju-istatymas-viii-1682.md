@@ -1029,7 +1029,9 @@ Straipsnio naikinimas:
 Straipsnio punkto pakeitimai:
 [Nr. XIV-765](../../pakeitimai/2021/XIV-765.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26894
 
-7) sumažinti kintamąją atlygio dalį, mokamą centrinės kredito unijos vadovams ir darbuotojams, jeigu tai nesuderinama su patikimos kapitalo bazės išlaikymu;
+7) sumažinti kintamąją atlygio dalį kaip procentinę grynųjų pajamų dalį, mokamą centrinės kredito unijos vadovams ir darbuotojams, jeigu tai nesuderinama su patikimos kapitalo bazės išlaikymu;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2713](../../pakeitimai/2024/XIV-2713.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11236
 
 8) naudoti centrinės kredito unijos grynąjį pelną nuosavam kapitalui stiprinti;
 
