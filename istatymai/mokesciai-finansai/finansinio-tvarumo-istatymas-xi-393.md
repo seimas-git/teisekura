@@ -1172,11 +1172,14 @@ Straipsnio pakeitimai:
 
 2) nustatomas papildomas nuosavų lėšų ir tinkamų įsipareigojimų reikalavimas tokiu mastu, kad būtų tenkinamos šio įstatymo 25, 252 ir 253 straipsniuose nustatytos sąlygos.
 
-4. Taikant šio įstatymo 263 straipsnio 2 dalį, jeigu pertvarkytinų subjektų yra daugiau negu vienas pasaulinės sisteminės svarbos įstaigos subjektas, priklausantis tai pačiai pasaulinės sisteminės svarbos įstaigai, atitinkamos pertvarkymo institucijos apskaičiuoja šio straipsnio 3 dalyje nurodytą sumą:
+4. Taikant šio įstatymo 263 straipsnio 2 dalį, kai pertvarkytini subjektai ar trečiųjų valstybių subjektai, kurie būtų pertvarkytini subjektai, jeigu jie būtų įsteigti ES, yra keli tai pačiai pasaulinės sisteminės svarbos įstaigai priklausantys pasaulinės sisteminės svarbos įstaigos subjektai, atitinkamos pertvarkymo institucijos apskaičiuoja šio straipsnio 3 dalyje nurodytą sumą:
 
-1) kiekvienam pertvarkytinam subjektui;
+1) kiekvienam pertvarkytinam subjektui arba trečiosios valstybės subjektui, kuris būtų pertvarkytinas subjektas, jeigu jis būtų įsteigtas ES;
 
-2) ES patronuojančiajam subjektui, kuris laikomas vieninteliu pasaulinės sisteminės svarbos įstaigos pertvarkytinu subjektu.
+2) ES patronuojančiajai įmonei, kuri laikoma vieninteliu pasaulinės sisteminės svarbos įstaigos pertvarkytinu subjektu.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2711](../../pakeitimai/2024/XIV-2711.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11234
 
 5. Pertvarkymo institucijos sprendime nurodomos papildomo nuosavų lėšų ir tinkamų įsipareigojimų reikalavimo pagal šio straipsnio 1 dalies 2 punktą arba šio straipsnio 2 dalies 2 punktą nustatymo priežastys, įskaitant šio straipsnio 3 dalyje nurodytų elementų įvertinimą. Savo sprendimą pertvarkymo institucija, be priežasties nedelsdama, turi peržiūrėti, siekdama atsižvelgti į priežiūros institucijos pertvarkytinai grupei ar ES reikšmingoms trečiosiose valstybėse įsteigtų pasaulinės sisteminės svarbos įstaigų patronuojamosioms įmonėms taikomo papildomo kapitalo reikalavimo lygio pokyčius.
 
@@ -1240,13 +1243,18 @@ Papildyta straipsniu:
 
 3. Pagal šį straipsnį priimtame bendrame sprendime gali būti nustatyta, kad, jeigu tai neprieštarauja pertvarkymo strategijai ir pertvarkytinas subjektas nėra tiesiogiai ar netiesiogiai nusipirkęs pakankamai įsipareigojimus atitinkančių priemonių pagal šio įstatymo 262 straipsnį, patronuojamoji įmonė turi teisę iš dalies tenkinti šio įstatymo 253 straipsnyje nustatytus reikalavimus subjektams, kurie nepriklauso pertvarkytinai grupei, išleistomis ir jų nupirktomis priemonėmis.
 
-4. Jeigu keli pasaulinės sisteminės svarbos įstaigos subjektai, priklausantys tai pačiai pasaulinės sisteminės svarbos įstaigai, yra pertvarkytini subjektai, šio straipsnio 1 dalyje nurodytos pertvarkymo institucijos aptaria Reglamento (ES) Nr. 575/2013 72e straipsnio taikymą ir bet kokį patikslinimą Reglamento (ES) Nr. 575/2013 45d straipsnio 4 dalies a punkte ir 12a straipsnyje nurodytų atskiriems pertvarkytiniems subjektams taikomų sumų sumos ir Reglamento (ES) Nr. 575/2013 12a straipsnyje ir 45d straipsnio 4 dalies b punkte nurodytų sumų sumos skirtumui sumažinti arba panaikinti ir, kai tai tinkama ir atitinka pasaulinės sisteminės svarbos įstaigos pertvarkymo strategiją, susitaria dėl to. Patikslinimas gali būti taikomas laikantis šių sąlygų:
+4. Jeigu pertvarkytini subjektai ar trečiųjų valstybių subjektai, kurie būtų pertvarkytini subjektai, jeigu jie būtų įsteigti ES, yra keli tai pačiai pasaulinės sisteminės svarbos įstaigai priklausantys pasaulinės sisteminės svarbos įstaigos subjektai, šio straipsnio 1 dalyje nurodytos pertvarkymo institucijos aptaria Reglamento (ES) Nr. 575/2013 72e straipsnio taikymą ir bet kokį patikslinimą šio įstatymo 261 straipsnio 4 dalies 1 punkte ir Reglamento (ES) Nr. 575/2013 12a straipsnio a punkte nurodytų atskiriems pertvarkytiniems subjektams ar trečiųjų valstybių subjektams taikomų sumų sumos ir šio įstatymo 261 straipsnio 4 dalies 2 punkte ir Reglamento (ES) Nr. 575/2013 12a straipsnio b punkte nurodytiems pertvarkytiniems subjektams taikomų sumų sumos skirtumui sumažinti arba panaikinti ir, kai tai tinkama ir atitinka pasaulinės sisteminės svarbos įstaigos pertvarkymo strategiją, susitaria dėl to. Patikslinimas gali būti taikomas laikantis šių sąlygų:
 
-1) patikslinimas gali būti taikomas atitinkamų valstybių narių apskaičiuotų sumų skirtumams, siekiant patikslinti reikalavimo lygį, sumažinti ar pašalinti;
+1) patikslinimas gali būti taikomas atitinkamų valstybių narių arba trečiųjų valstybių apskaičiuotų sumų skirtumams, siekiant patikslinti reikalavimo lygį, sumažinti arba pašalinti;
 
 2) patikslinimas netaikomas skirtumui, atsirandančiam dėl pertvarkytinų grupių tarpusavio pozicijų, pašalinti.
 
-5. Šio įstatymo 261 straipsnio 4 dalies 1 punkte ir Reglamento (ES) Nr. 575/2013 12a straipsnyje nurodytoms pertvarkytinoms įstaigoms taikomų sumų suma turi būti ne mažesnė negu šio įstatymo 261 straipsnio 4 dalies 2 punkte ir Reglamento (ES) Nr. 575/2013 12a straipsnyje nurodytų sumų suma.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2711](../../pakeitimai/2024/XIV-2711.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11234
+
+5. Šio įstatymo 261 straipsnio 4 dalies 1 punkte ir Reglamento (ES) Nr. 575/2013 12a straipsnio a punkte nurodytoms pertvarkytinoms įstaigoms arba trečiųjų valstybių subjektams, kurie būtų pertvarkytini subjektai, jeigu jie būtų įsteigti ES, taikomų sumų suma turi būti ne mažesnė negu šio įstatymo 261 straipsnio 4 dalies 2 punkte ir Reglamento (ES) Nr. 575/2013 12a straipsnio b punkte nurodytiems pertvarkytiniems subjektams taikomų sumų suma.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2711](../../pakeitimai/2024/XIV-2711.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11234
 
 6. Jeigu pertvarkymo institucijos nepriima bendro sprendimo per keturis mėnesius nuo pasiūlymo priimti bendrą sprendimą gavimo dienos, sprendimas priimamas šio straipsnio 7, 8 ir 9 dalyse nustatyta tvarka.
 
@@ -3565,13 +3573,19 @@ Papildyta skyriumi:
 VI SKYRIUS
 ATSAKOMYBĖ UŽ ŠIO ĮSTATYMO PAŽEIDIMUS
 
-116 straipsnis. Šio įstatymo ir Reglamento (ES) 2021/23 pažeidimus nagrinėjančios institucijos
+116 straipsnis. Šio įstatymo, Reglamento (ES) Nr. 806/2014 ir Reglamento (ES) 2021/23 pažeidimus nagrinėjančios institucijos
+Pakeistas straipsnio pavadinimas:
+[Nr. XIV-2711](../../pakeitimai/2024/XIV-2711.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11234
 
-1. Šio įstatymo ir Reglamento (ES) 2021/23 pažeidimus tiria ir šiame įstatyme nustatytas poveikio priemones už juos taiko priežiūros, pertvarkymo ir pagrindinių sandorio šalių pertvarkymo institucijos (toliau šiame skyriuje kartu – priežiūros ir pertvarkymo institucijos).
+1. Šio įstatymo, Reglamento (ES) Nr. 806/2014 ir Reglamento (ES) 2021/23 pažeidimus tiria ir šiame įstatyme nustatytas poveikio priemones už juos taiko priežiūros, pertvarkymo ir pagrindinių sandorio šalių pertvarkymo institucijos (toliau šiame skyriuje kartu – priežiūros ir pertvarkymo institucijos).
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2711](../../pakeitimai/2024/XIV-2711.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11234
 
 2. Priežiūros institucija tiria šio įstatymo 118 straipsnio 2 dalies 1, 2, 3, 5, 6 ir 8 punktuose nurodytus pažeidimus ir taiko poveikio priemones.
 
-3. Pertvarkymo institucija tiria šio įstatymo 118 straipsnio 2 dalies 4 ir 9 punktuose nurodytus pažeidimus ir taiko poveikio priemones.
+3. Pertvarkymo institucija tiria šio įstatymo 118 straipsnio 2 dalies 4, 9 ir 10 punktuose nurodytus pažeidimus ir taiko poveikio priemones.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2711](../../pakeitimai/2024/XIV-2711.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11234
 
 4. Pagrindinių sandorio šalių pertvarkymo institucija tiria šio įstatymo 118 straipsnio 2 dalies 7 punkte nurodytus pažeidimus ir taiko poveikio priemones.
 
@@ -3589,19 +3603,27 @@ ATSAKOMYBĖ UŽ ŠIO ĮSTATYMO PAŽEIDIMUS
 
 117 straipsnis. Teisė reikalauti pateikti informaciją ir teisė atlikti patikrinimus
 
-1. Priežiūros ir pertvarkymo institucijos turi teisę reikalauti, kad įstaigos, šio įstatymo 1 straipsnio 2 dalies 4 ir 5 punktuose nurodyti subjektai, taip pat pagrindinės sandorio šalys ir kiti Reglamente (ES) 2021/23 nurodyti subjektai joms teiktų visą informaciją, reikalingą šio įstatymo arba Reglamento (ES) 2021/23 pažeidimams tirti.
+1. Priežiūros ir pertvarkymo institucijos turi teisę reikalauti, kad įstaigos, šio įstatymo 1 straipsnio 2 dalies 4 ir 5 punktuose nurodyti subjektai, taip pat pagrindinės sandorio šalys ir kiti Reglamente (ES) 2021/23 nurodyti subjektai joms teiktų visą informaciją, reikalingą šio įstatymo, Reglamento (ES) Nr. 806/2014 arba Reglamento (ES) 2021/23 pažeidimams tirti.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2711](../../pakeitimai/2024/XIV-2711.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11234
 
 2. Šio straipsnio 1 dalyje nurodyti asmenys privalo teikti priežiūros ir pertvarkymo institucijų reikalaujamą informaciją net ir tuo atveju, kai tokia informacija sudaro banko paslaptį ar kitą paslaptį, kuriai taikomi banko paslapties reikalavimai, komercinę paslaptį arba yra konfidenciali dėl kitų priežasčių.
 
-3. Priežiūros ir pertvarkymo institucijos turi teisę atlikti šio įstatymo arba Reglamento (ES) 2021/23 pažeidimams tirti reikalingus su šio straipsnio 1 dalyje nurodytais asmenimis susijusius patikrinimus. Patikrinimų atlikimą reglamentuoja Lietuvos banko įstatymas.
+3. Priežiūros ir pertvarkymo institucijos turi teisę atlikti šio įstatymo, Reglamento (ES) Nr. 806/2014 arba Reglamento (ES) 2021/23 pažeidimams tirti reikalingus su šio straipsnio 1 dalyje nurodytais asmenimis susijusius patikrinimus. Patikrinimų atlikimą reglamentuoja Lietuvos banko įstatymas.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2711](../../pakeitimai/2024/XIV-2711.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11234
 
 118 straipsnis. Poveikio priemonės, jų taikymo pagrindai ir tvarka
 
 1. Priežiūros ir pertvarkymo institucijos turi teisę asmenims taikyti šias poveikio priemones:
 
-1) viešai paskelbti apie šio įstatymo, jo įgyvendinamojo teisės akto arba Reglamento (ES) 2021/23 pažeidimą ir jį padariusį asmenį;
+1) viešai paskelbti apie šio įstatymo, jo įgyvendinamojo teisės akto, Reglamento (ES) Nr. 806/2014 arba Reglamento (ES) 2021/23 pažeidimą ir jį padariusį asmenį;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2711](../../pakeitimai/2024/XIV-2711.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11234
 
-2) įspėti dėl šio įstatymo, jo įgyvendinamojo teisės akto arba Reglamento (ES) 2021/23 pažeidimo ir nurodyti per nustatytą terminą nutraukti teisės akto pažeidimą ir užtikrinti, kad jis nesikartotų;
+2) įspėti dėl šio įstatymo, jo įgyvendinamojo teisės akto, Reglamento (ES) Nr. 806/2014 arba Reglamento (ES) 2021/23 pažeidimo, nurodyti per nustatytą terminą nutraukti teisės akto pažeidimą ir užtikrinti, kad jis nesikartotų;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2711](../../pakeitimai/2024/XIV-2711.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11234
 
 3) laikinai nušalinti ar nušalinti įstaigos, šio įstatymo 1 straipsnio 2 dalies 4 ar 5 punkte nurodyto subjekto, o kai pažeidžiamas Reglamentas (ES) 2021/23, – pagrindinės sandorio šalies ar kito Reglamente (ES) 2021/23 nurodyto subjekto valdymo organo narį, vyresniosios vadovybės narį arba bet kurį kitą fizinį asmenį, kuris laikomas atsakingu už padarytą pažeidimą, nuo įstaigoje, šio įstatymo 1 straipsnio 2 dalies 4 ar 5 punkte ar Reglamente (ES) 2021/23 nurodytame subjekte einamų pareigų. Šiame punkte nurodytų asmenų nušalinimui nuo pareigų mutatis mutandis taikomos Bankų įstatymo 75 straipsnio nuostatos;
 
@@ -3625,7 +3647,13 @@ ATSAKOMYBĖ UŽ ŠIO ĮSTATYMO PAŽEIDIMUS
 
 8) pažeidžiami Reglamento (ES) 2021/23 70 straipsnio 1 dalyje nustatyti reikalavimai;
 
-9) pažeidžiamos kitos šio įstatymo ar jo įgyvendinamojo teisės akto nuostatos.
+9) pažeidžiami Reglamente (ES) Nr. 806/2014 nustatyti reikalavimai;
+Papildyta straipsnio punktu:
+[Nr. XIV-2711](../../pakeitimai/2024/XIV-2711.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11234
+
+10) pažeidžiamos kitos šio įstatymo ar jo įgyvendinamojo teisės akto nuostatos.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XIV-2711](../../pakeitimai/2024/XIV-2711.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11234
 
 3. Poveikio priemonių taikymo tvarką nustato Lietuvos banko įstatymas.
 
@@ -3993,9 +4021,13 @@ priedas
 
 1. 2001 m. balandžio 4 d. Europos Parlamento ir Tarybos direktyva 2001/24/EB dėl kredito įstaigų reorganizavimo ir likvidavimo su paskutiniais pakeitimais, padarytais 2014 m. gegužės 15 d. Europos Parlamento ir Tarybos direktyva 2014/59/ES.
 
-2. 2014 m. gegužės 15 d. Europos Parlamento ir Tarybos direktyva 2014/59/ES, kuria nustatoma kredito įstaigų ir investicinių įmonių gaivinimo ir pertvarkymo sistema ir iš dalies keičiamos Tarybos direktyva 82/891/EEB, direktyvos 2001/24/EB, 2002/47/EB, 2004/25/EB, 2005/56/EB, 2007/36/EB, 2011/35/ES, 2012/30/ES bei 2013/36/ES ir Europos Parlamento ir Tarybos reglamentai (ES) Nr. 1093/2010 bei (ES) Nr. 648/2012, su paskutiniais pakeitimais, padarytais 2019 m. gegužės 20 d. Europos Parlamento ir Tarybos direktyva (ES) 2019/879.
+2. 2014 m. gegužės 15 d. Europos Parlamento ir Tarybos direktyva 2014/59/ES, kuria nustatoma kredito įstaigų ir investicinių įmonių gaivinimo ir pertvarkymo sistema ir iš dalies keičiamos Tarybos direktyva 82/891/EEB, direktyvos 2001/24/EB, 2002/47/EB, 2004/25/EB, 2005/56/EB, 2007/36/EB, 2011/35/ES, 2012/30/ES bei 2013/36/ES ir Europos Parlamento ir Tarybos reglamentai (ES) Nr. 1093/2010 bei (ES) Nr. 648/2012, su paskutiniais pakeitimais, padarytais 2022 m. spalio 19 d. Europos Parlamento ir Tarybos reglamentu (ES) 2022/2036.
+Punkto pakeitimai:
+[Nr. XIV-2711](../../pakeitimai/2024/XIV-2711.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11234
 
-3. 2014 m. liepos 15 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 806/2014, kuriuo nustatomos kredito įstaigų ir tam tikrų investicinių įmonių pertvarkymo vienodos taisyklės ir vienoda procedūra, kiek tai susiję su bendru pertvarkymo mechanizmu ir Bendru pertvarkymo fondu, ir iš dalies keičiamas Reglamentas (ES) Nr. 1093/2010.
+3. 2014 m. liepos 15 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 806/2014, kuriuo nustatomos kredito įstaigų ir tam tikrų investicinių įmonių pertvarkymo vienodos taisyklės ir vienoda procedūra, kiek tai susiję su bendru pertvarkymo mechanizmu ir Bendru pertvarkymo fondu, ir iš dalies keičiamas Reglamentas (ES) Nr. 1093/2010, su paskutiniais pakeitimais, padarytais 2020 m. gruodžio 16 d. Europos Parlamento ir Tarybos reglamentu (ES) 2021/23.
+Punkto pakeitimai:
+[Nr. XIV-2711](../../pakeitimai/2024/XIV-2711.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11234
 
 4. 2020 m. gruodžio 16 d. Europos Parlamento ir Tarybos reglamentas (ES) 2021/23 dėl pagrindinių sandorio šalių gaivinimo ir pertvarkymo sistemos, kuriuo iš dalies keičiami reglamentai (ES) Nr. 1095/2010, (ES) Nr. 648/2012, (ES) Nr. 600/2014, (ES) Nr. 806/2014 ir (ES) 2015/2365 ir direktyvos 2002/47/EB, 2004/25/EB, 2007/36/EB, 2014/59/ES ir (ES) 2017/1132.
 Papildyta punktu:
