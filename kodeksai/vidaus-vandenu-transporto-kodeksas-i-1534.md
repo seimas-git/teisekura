@@ -1136,6 +1136,13 @@ Straipsnio pakeitimai:
 Straipsnio pakeitimai:
 [Nr. X-224](../pakeitimai/2005/X-224.md), 2005-05-26, Žin., 2005, Nr. 72-2589 (2005-06-09)
 
+291 straipsnis. Vietinės rinkliavos
+
+Už naudojimąsi savivaldybės tarybos nustatytomis vietomis vidaus vandenų transporto priemonėms švartuoti ar stovėti (kai vidaus vandenų transporto priemonė iškeliama ant kranto) mokamos nustatyto dydžio vietinės rinkliavos.
+
+Papildyta straipsniu:
+[Nr. XIV-2870](../pakeitimai/2024/XIV-2870.md), 2024-06-27, paskelbta TAR 2024-07-05, i. k. 2024-12655
+
 SEPTINTASIS SKIRSNIS
 KELEIVIŲ IR BAGAŽO VEŽIMAS
 
@@ -1737,3 +1744,8 @@ Lietuvos Respublikos vidaus vandenų transporto kodekso 27-1, 40, 47 straipsnių
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2536](../pakeitimai/2024/XIV-2536.md), 2024-04-11, paskelbta TAR 2024-04-19, i. k. 2024-07269
 Lietuvos Respublikos vidaus vandenų transporto kodekso 16-2 straipsnio pakeitimo įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2870](../pakeitimai/2024/XIV-2870.md), 2024-06-27, paskelbta TAR 2024-07-05, i. k. 2024-12655
+Lietuvos Respublikos vidaus vandenų transporto kodekso papildymo 29-1 straipsniu įstatymas
