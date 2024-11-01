@@ -1430,11 +1430,12 @@ Papildyta straipsnio dalimi:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2522](../../pakeitimai/2024/XIV-2413.md), 2024-03-28, paskelbta TAR 2024-04-03, i. k. 2024-06309
 
-24. Kai rengiamas šio straipsnio 1 dalies 1–5 punktuose nurodytas statinio projektas ir šio įstatymo nustatyta tvarka privaloma gauti statybą leidžiantį dokumentą, statinio projektas rengiamas dviem etapais: pirma rengiami projektiniai pasiūlymai, pagal kuriuos išduodamas statybą leidžiantis dokumentas, vėliau – techninis darbo projektas. Kai rengiamas šio straipsnio 1 dalies 6–13 punktuose nurodytas statinio projektas ar kai statybą leidžiantis dokumentas neprivalomas, statinio projektą galima rengti vienu etapu, kuris atitinka abu statinio projekto rengimo etapus ir šiems etapams taikomus reikalavimus. Jeigu statinio projektas rengiamas vienu etapu, kartu su prašymu išduoti statybą leidžiantį dokumentą, pranešant apie statybos pradžią arba atliekant statybos užbaigimo procedūras pateikiamas šio straipsnio 1 dalies 6–13 punktuose nurodytas statinio projektas ar aprašas. Statinio projekto ir jo rengimo etapų sudėtį nustato aplinkos ministras.
+24. Kai rengiamas šio straipsnio 1 dalies 1–4 punktuose nurodytas statinio projektas ir šio įstatymo nustatyta tvarka privaloma gauti statybą leidžiantį dokumentą, statinio projektas rengiamas dviem etapais: pirma rengiami projektiniai pasiūlymai, pagal kuriuos išduodamas statybą leidžiantis dokumentas, vėliau – techninis darbo projektas. Kai rengiamas šio straipsnio 1  dalies 5–13 punktuose nurodytas statinio projektas ar kai statybą leidžiantis dokumentas neprivalomas, statinio projektą galima rengti vienu etapu, kuris atitinka abu statinio projekto rengimo etapus ir šiems etapams taikomus reikalavimus. Jeigu statinio projektas rengiamas vienu etapu, kartu su prašymu išduoti statybą leidžiantį dokumentą, pranešant apie statybos pradžią arba atliekant statybos užbaigimo procedūras, pateikiamas šio straipsnio 1 dalies 5–13 punktuose nurodytas statinio projektas ar aprašas. Statinio projekto ir jo rengimo etapų sudėtį nustato aplinkos ministras.
 Papildyta straipsnio dalimi:
 [Nr. XIV-2413](../../pakeitimai/2023/XIV-1754--2024-01-01.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25634
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2522](../../pakeitimai/2024/XIV-2413.md), 2024-03-28, paskelbta TAR 2024-04-03, i. k. 2024-06309
+[Nr. XIV-2994](../../pakeitimai/2024/XIV-2413--2024-11-01.md), 2024-10-01, paskelbta TAR 2024-10-10, i. k. 2024-17764
 
 3. Statinio projektas turi būti parengtas, kai privaloma gauti šio įstatymo 27 straipsnio 1 dalies 1–7 punktuose nurodytus statybą leidžiančius dokumentus, šio įstatymo 27 straipsnio 11 dalyje nurodytais atvejais, taip pat kai šio įstatymo 27 straipsnio 1 dalyje nurodytiems krašto apsaugos tikslams skirtose teritorijose statomiems statiniams statybą leidžiantis dokumentas nereikalingas, išskyrus daugiabučių namų ar viešųjų pastatų kapitalinio remonto projektus, kurie turi būti parengti visais atvejais. Statinių griovimo projektai vykdant teismų sprendimus ar Valstybinės teritorijų planavimo ir statybos inspekcijos prie Aplinkos ministerijos privalomuosius nurodymus rengiami tik aplinkos ministro nustatytais atvejais. Statinio projektas rengiamas vadovaujantis privalomaisiais statinio projekto rengimo dokumentais (atrankos išvada dėl poveikio aplinkai vertinimo, poveikio aplinkai vertinimo ataskaita, sprendimu dėl planuojamos ūkinės veiklos (kai pagal Lietuvos Respublikos planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymo nuostatas turi būti atliktos planuojamos ūkinės veiklos poveikio aplinkai vertinimo procedūros); poveikio visuomenės sveikatai vertinimo dokumentais (jeigu atliekamos poveikio visuomenės sveikatai vertinimo procedūros); teritorijų planavimo dokumentais, žemėtvarkos planavimo dokumentais, nuosavybės teisę ar kitokias teises į žemę (statybos sklypą) patvirtinančiais dokumentais arba, įgyvendinant ypatingos valstybinės svarbos projektus, Vyriausybės nutarimais, kuriais patvirtinti ypatingos valstybinės svarbos projekto specialieji planai ir pradėtos žemės paėmimo visuomenės poreikiams procedūros; technine užduotimi; žemės sklypo (teritorijos) ir statinio statybinių tyrimų (jeigu juos atlikti privaloma arba jie atlikti) dokumentais; kultūros paveldo tyrimų (jeigu juos atlikti privaloma) medžiaga; specialiaisiais reikalavimais (jeigu jie gauti); prisijungimo sąlygomis); galiojančiais teisės aktais.
 Straipsnio dalies pakeitimai:
@@ -1452,7 +1453,6 @@ Straipsnio dalies pakeitimai:
 [Nr. XIV-1066](../../pakeitimai/2022/XIV-1066.md), 2022-04-28, paskelbta TAR 2022-05-06, i. k. 2022-09675
 
 6. Savivaldybės administracija, gavusi šio straipsnio 4 dalyje nurodytus duomenis, per 3 darbo dienas pateikia aplinkos ministro patvirtintos formos paraiškas:
-
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 [Nr. XIV-2413](../../pakeitimai/2023/XIV-1754--2024-01-01.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25634
@@ -2122,11 +2122,12 @@ Straipsnio punkto pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2413](../../pakeitimai/2023/XIV-1754--2024-01-01.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25634
 
-3. Deklaracija apie statybos užbaigimą surašoma, statinio projekto (jo dalies) ekspertizės rangovas arba statinio (jo dalies) ekspertizės rangovas tvirtina deklaraciją apie statybos užbaigimą ir ši deklaracija Lietuvos Respublikos statybos leidimų ir statybos valstybinės priežiūros informacinėje sistemoje „Infostatyba“ registruojama užbaigus kitus, negu nurodyti šio straipsnio 2 dalyje, statybos darbus, kuriems buvo išduoti šio įstatymo 27 straipsnio 1 dalies 1–7 punktuose nurodyti statybą leidžiantys dokumentai, išskyrus šio įstatymo 27 straipsnio 1 dalies 5 punkte nurodytus branduolinės energetikos objekto statinių paprastojo remonto ir aplinkos ministro nustatytus atvejus, arba kai pagal šio įstatymo 27 straipsnio 11 dalies 1–7 punktus privaloma pranešti apie statybos pradžią.
+3. Deklaracija apie statybos užbaigimą surašoma, statinio projekto (jo dalies) ekspertizės rangovas arba statinio (jo dalies) ekspertizės rangovas tvirtina deklaraciją apie statybos užbaigimą ir ši deklaracija Lietuvos Respublikos statybos leidimų ir statybos valstybinės priežiūros informacinėje sistemoje „Infostatyba“ registruojama užbaigus kitus, negu nurodyti šio straipsnio 2 dalyje, statybos darbus, kuriems buvo išduoti šio įstatymo 27 straipsnio 1 dalies 1–7 punktuose nurodyti statybą leidžiantys dokumentai, išskyrus šio įstatymo 27 straipsnio 1 dalies 5 punkte nurodytus branduolinės energetikos objekto statinių paprastojo remonto ir aplinkos ministro nustatytus atvejus.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 [Nr. XIV-2413](../../pakeitimai/2023/XIV-1754--2024-01-01.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25634
 [Nr. XIV-2522](../../pakeitimai/2024/XIV-2413.md), 2024-03-28, paskelbta TAR 2024-04-03, i. k. 2024-06309
+[Nr. XIV-2994](../../pakeitimai/2024/XIV-2413--2024-11-01.md), 2024-10-01, paskelbta TAR 2024-10-10, i. k. 2024-17764
 
 4. Šio straipsnio 2 ir 3 dalyse nenurodytais atvejais deklaracija apie statybos užbaigimą surašoma ir registruojama Lietuvos Respublikos statybos leidimų ir statybos valstybinės priežiūros informacinėje sistemoje „Infostatyba“ tik statytojo (užsakovo) ar jo teises ir pareigas perėmusio asmens pageidavimu.
 
@@ -3020,9 +3021,9 @@ Punkto pakeitimai:
 [Nr. XIV-2413](../../pakeitimai/2023/XIV-1754--2024-01-01.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25634
 
 2. Įmokos už savavališkos statybos įteisinimą (toliau – įmoka) dydis kinta atsižvelgiant į savavališkai atliktų statybos darbų, įskaitant panaudotus statybos produktus, sąnaudų vertę. Įmoka negali viršyti 300 000 eurų ir 70 procentų savavališkai atliktų statybos darbų sąnaudų vertės (V). Įmokos dydis apskaičiuojamas pagal formulę Į = x+y+V2/200 000 Eur, čia:
-
 Punkto pakeitimai:
 [Nr. XIV-2413](../../pakeitimai/2023/XIV-1754--2024-01-01.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25634
+[Nr. XIV-2994](../../pakeitimai/2024/XIV-2413--2024-11-01.md), 2024-10-01, paskelbta TAR 2024-10-10, i. k. 2024-17764
 
 1) Į – įmokos dydis;
 
@@ -3036,9 +3037,9 @@ Punkto pakeitimai:
 [Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 
 3. Kai savavališkos statybos darbai, dėl kurių nesurašytas savavališkos statybos aktas, įteisinti išduodant statybą leidžiantį dokumentą ir (ar) pranešus apie statybos pradžią ir šią aplinkybę Valstybinė teritorijų planavimo ir statybos inspekcija prie Aplinkos ministerijos nustato, mokėtinos įmokos dydis apskaičiuojamas pagal formulę Į = x+y+V2/200 000 Eur * a / b, čia:
-
 Punkto pakeitimai:
 [Nr. XIV-2413](../../pakeitimai/2023/XIV-1754--2024-01-01.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25634
+[Nr. XIV-2994](../../pakeitimai/2024/XIV-2413--2024-11-01.md), 2024-10-01, paskelbta TAR 2024-10-10, i. k. 2024-17764
 
 1) Į – įmokos dydis;
 
