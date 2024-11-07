@@ -210,6 +210,10 @@ Vilnius
 
 3. Jeigu informacijai apie pažeidimus teikti naudojama telefono linija arba kita balso pranešimų sistema, kuriomis vykstantys pokalbiai neįrašomi, įstaiga, kompetentinga institucija suteikia informaciją apie pažeidimą pateikiančiam asmeniui galimybę patikrinti ir ištaisyti surašytą pokalbio protokolą ir išreikšti savo sutikimą jį pasirašant.
 
+4. Su konkrečios informacijos apie pažeidimą ar pranešimo tvarkymu akivaizdžiai nesusiję asmens duomenys nėra renkami, o jeigu jie buvo atsitiktinai surinkti, sunaikinami nedelsiant.
+Papildyta straipsnio dalimi:
+[Nr. XIV-3059](../../pakeitimai/2024/XIV-3059.md), 2024-11-07, paskelbta TAR 2024-11-11, i. k. 2024-19624
+
 8 straipsnis. Apsaugos, skatinimo ir pagalbos priemonės
 
 1. Pagrindinės asmenų apsaugos, skatinimo ir pagalbos jiems priemonės:
@@ -310,7 +314,9 @@ Vilnius
 
 2. Draudimas daryti neigiamą poveikį informaciją apie pažeidimą pateikusiam asmeniui ar pranešėjui taikomas darbdaviui ir kitiems įstaigos darbuotojams.
 
-3. Draudžiama daryti neigiamą poveikį ir informaciją apie pažeidimą pateikusio asmens ar pranešėjo šeimos nariams, giminaičiams, kolegoms, dirbantiems įstaigoje arba kitame su įstaiga subordinaciniais ryšiais susijusiame juridiniame asmenyje, kuriame informaciją apie pažeidimą pateikusio asmens šeimos narys, giminaitis, kolega dėl informacijos apie pažeidimą pateikimo gali patirti neigiamų padarinių. Šiems asmenims, kurie dėl informacijos apie pažeidimą pateikimo patyrė neigiamą poveikį, mutatis mutandis taikomos šio įstatymo 11 straipsnio nuostatos.
+3. Draudžiama daryti neigiamą poveikį ir informaciją apie pažeidimą pateikusio asmens ar pranešėjo šeimos nariams, giminaičiams, kolegoms, dirbantiems įstaigoje arba kitame su įstaiga subordinaciniais ryšiais susijusiame juridiniame asmenyje, kuriame jie dėl informacijos apie pažeidimą pateikimo gali patirti neigiamų padarinių, taip pat pagalbininkams, kurie padeda su darbu susijusiomis aplinkybėmis gautos informacijos apie pažeidimą teikimo procese, ir juridiniams asmenims, kurie yra informaciją apie pažeidimą pateikusio asmens ar pranešėjo nuosavybė arba kuriems šis asmuo dirba ar su kuriais yra kitaip susijęs su darbu susijusiomis aplinkybėmis. Šioje dalyje nurodytiems asmenims, kurie dėl informacijos apie pažeidimą pateikimo patyrė neigiamą poveikį, mutatis mutandis taikomos šio įstatymo 11 straipsnio nuostatos.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-3059](../../pakeitimai/2024/XIV-3059.md), 2024-11-07, paskelbta TAR 2024-11-11, i. k. 2024-19624
 
 4. Jeigu informaciją apie pažeidimą pateikusiam asmeniui ir šio straipsnio 3 dalyje nurodytiems asmenims buvo daromas neigiamas poveikis, ginčo su darbdaviu ar kita sutartinių santykių šalimi atveju darbdavys ar kita sutartinių santykių šalis turi įrodyti, kad neigiamų padarinių jie patyrė ne dėl pateiktos informacijos apie pažeidimą ar pranešimo.
 
@@ -399,3 +405,8 @@ Lietuvos Respublikos pranešėjų apsaugos įstatymo Nr. XIII-804 12, 13 ir 16 s
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-783](../../pakeitimai/2021/XIV-783.md), 2021-12-16, paskelbta TAR 2021-12-28, i. k. 2021-27360
 Lietuvos Respublikos pranešėjų apsaugos įstatymo Nr. XIII-804 pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-3059](../../pakeitimai/2024/XIV-3059.md), 2024-11-07, paskelbta TAR 2024-11-11, i. k. 2024-19624
+Lietuvos Respublikos pranešėjų apsaugos įstatymo Nr. XIII-804 7 ir 10 straipsnių pakeitimo įstatymas
