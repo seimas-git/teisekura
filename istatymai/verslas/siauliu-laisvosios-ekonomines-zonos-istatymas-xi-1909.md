@@ -30,9 +30,10 @@ Zonoje plėtojama prekybos, gamybos ir paslaugų teikimo veikla, išskyrus Lietu
 
 4 straipsnis. Zonos teritorija
 
-1. Zonos teritorija užima 132,517 ha.
+1. Zonos teritorija užima 218 ha.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-522](../../pakeitimai/2017/XIII-522.md), 2017-06-27, paskelbta TAR 2017-06-30, i. k. 2017-11231
+[Nr. XIV-3085](../../pakeitimai/2024/XIV-3085.md), 2024-11-07, paskelbta TAR 2024-11-14, i. k. 2024-19838
 
 2. Zonos teritorijoje esantys žemės sklypai išnuomojami Lietuvos Respublikos civilinio kodekso (toliau – Civilinis kodeksas), Lietuvos Respublikos žemės įstatymo, Laisvųjų ekonominių zonų pagrindų įstatymo ir šio įstatymo nustatytomis sąlygomis ir tvarka. Zonos teritorijoje esantys žemės sklypai be aukciono išnuomojami zonos valdymo bendrovei 99 metams.
 Straipsnio dalies pakeitimai:
