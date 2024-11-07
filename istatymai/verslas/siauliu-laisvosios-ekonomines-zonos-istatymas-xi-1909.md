@@ -11,7 +11,9 @@ Vilnius
 
 1. Šiuo įstatymu įsteigiama Šiaulių laisvoji ekonominė zona (toliau – zona).
 
-2. Zonos įsteigimo tikslas – padidinti Šiaulių rajono pramoninį patrauklumą ir sudaryti palankesnes sąlygas investicijoms pritraukti, aukštųjų technologijų vystymuisi ir naujų darbo vietų kūrimui.
+2. Zonos įsteigimo tikslas – padidinti Šiaulių regiono pramoninį patrauklumą ir sudaryti palankesnes sąlygas investicijoms pritraukti, aukštųjų technologijų vystymuisi ir naujų darbo vietų kūrimui.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-3085](../../pakeitimai/2024/XIV-3085.md), 2024-11-07, paskelbta TAR 2024-11-14, i. k. 2024-19838
 
 3. Zona laikoma valstybei svarbiu ekonominiu projektu.
 
@@ -51,7 +53,9 @@ Zonos teritorijos ribas nustato Lietuvos Respublikos Vyriausybė (toliau – Vyr
 
 1) zonos ūkinės komercinės ir finansinės veiklos ekonominio pagrindimo realumą;
 
-2) zonos ūkinės komercinės ir finansinės veiklos naudos Šiaulių rajonui ir Lietuvos Respublikai pagrindimą ir priemonių, skatinančių vietinį verslą zonoje, planą;
+2) zonos ūkinės komercinės ir finansinės veiklos naudos Šiaulių regionui ir Lietuvos Respublikai pagrindimą ir priemonių, skatinančių vietinį verslą zonoje, planą;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-3085](../../pakeitimai/2024/XIV-3085.md), 2024-11-07, paskelbta TAR 2024-11-14, i. k. 2024-19838
 
 3) investuotojų pritraukimo etapus ir zonoje sukuriamų darbo vietų skaičių ir pagrįstumą;
 
@@ -197,3 +201,8 @@ Lietuvos Respublikos Šiaulių laisvosios ekonominės zonos įstatymo Nr. XI-190
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-916](../../pakeitimai/2017/XIII-916.md), 2017-12-19, paskelbta TAR 2017-12-28, i. k. 2017-21508
 Lietuvos Respublikos Šiaulių laisvosios ekonominės zonos įstatymo Nr. XI-1909 2 ir 4 straipsnių pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-3085](../../pakeitimai/2024/XIV-3085.md), 2024-11-07, paskelbta TAR 2024-11-14, i. k. 2024-19838
+Lietuvos Respublikos Šiaulių laisvosios ekonominės zonos įstatymo Nr. XI-1909 1, 4 ir 6 straipsnių pakeitimo įstatymas
