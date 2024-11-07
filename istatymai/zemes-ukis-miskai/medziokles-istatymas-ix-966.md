@@ -254,9 +254,13 @@ Straipsnio pakeitimai:
 
 4) kai gaunamas atitinkamas medžioklėtvarkos projekto rengėjų siūlymas;
 
-5) kai šio įstatymo 13 straipsnio 3 dalyje nurodytu atveju pateikiamas šio straipsnio 3 dalyje nurodytai komisijai prašymas sudaryti naują medžioklės plotų vienetą.
+5) kai šio įstatymo 13 straipsnio 3 dalyje nurodytu atveju pateikiamas šio straipsnio 3 dalyje nurodytai komisijai prašymas sudaryti naują medžioklės plotų vienetą;
 Papildyta straipsnio punktu:
 [Nr. XIII-1471](../../pakeitimai/2018/XIII-1471.md), 2018-09-11, paskelbta TAR 2018-09-19, i. k. 2018-14699
+
+6) atlikus žemės paėmimo visuomenės poreikiams procedūras, įgyvendinant ypatingos valstybinės svarbos krašto apsaugos srities projektus.
+Papildyta straipsnio punktu:
+[Nr. XIV-3052](../../pakeitimai/2024/XIV-3052.md), 2024-11-07, paskelbta TAR 2024-11-18, i. k. 2024-20013
 
 3. Medžioklės plotų vienetų sudarymo ir jų ribų pakeitimo projektus kiekvienoje savivaldybėje rengia šios savivaldybės administracijos direktoriaus sudaryta komisija medžioklės plotų vienetams sudaryti bei jų riboms pakeisti. Ši komisija sudaroma iš savivaldybės administracijos, aplinkos apsaugos, žemėtvarkos, valstybinius miškus prižiūrinčių institucijų, medžiotojų asociacijų, vienijančių medžiotojų klubus ir būrelius, žemės, miško sklypų savininkų savivaldos organizacijų atstovų. Komisijos medžioklės plotų vienetams sudaryti bei jų riboms pakeisti nuostatus tvirtina aplinkos ir žemės ūkio ministrai.
 Straipsnio dalies pakeitimai:
@@ -347,9 +351,13 @@ Straipsnio punkto pakeitimai:
 
 3) leidimas naudoti medžiojamųjų gyvūnų išteklius medžioklės plotų vienete išduodamas medžioklės plotų naudotojams šio Įstatymo 22 straipsnyje nustatyta tvarka;
 
-4) leidimas naudoti medžiojamųjų gyvūnų išteklius medžioklės plotų vienete išduodamas medžiotojui ar grupės medžiotojų įsteigtam juridiniam asmeniui šio Įstatymo 13 straipsnio 3 dalyje numatytu naujo medžioklės plotų vieneto sudarymo atveju.
+4) leidimas naudoti medžiojamųjų gyvūnų išteklius medžioklės plotų vienete išduodamas medžiotojui ar grupės medžiotojų įsteigtam juridiniam asmeniui šio Įstatymo 13 straipsnio 3 dalyje numatytu naujo medžioklės plotų vieneto sudarymo atveju;
 Papildyta straipsnio punktu:
 [Nr. XIII-1471](../../pakeitimai/2018/XIII-1471.md), 2018-09-11, paskelbta TAR 2018-09-19, i. k. 2018-14699
+
+5) medžioklės plotų naudotojas netenka dalies ar viso medžioklės plotų vieneto įgyvendinant ypatingos valstybinės svarbos krašto apsaugos srities projektus ir kaip kompensacija jam skiriami naudotojo neturintys medžioklės plotai. Ypatingos valstybinės svarbos krašto apsaugos srities projektą įgyvendinanti institucija apie įgyvendinamą ypatingos valstybinės svarbos krašto apsaugos srities projektą, dėl kurio medžioklės plotų naudotojas netenka dalies ar viso medžioklės plotų vieneto, informuoja institucijas, šio Įstatymo nustatyta tvarka sudarančias medžioklės plotų vienetus ir išduodančias leidimus naudoti medžiojamųjų gyvūnų išteklius medžioklės plotų vienete. Kaip kompensacija skiriami medžioklės plotai negali skirtis daugiau kaip 20 procentų nuo medžioklės plotų naudotojo netektos dalies ar viso medžioklės plotų vieneto, atsižvelgiant į jų dydį ir kokybę, išreiškiamą apskaičiuotu mokėtinu mokesčiu už medžiojamųjų gyvūnų išteklių naudojimą.
+Papildyta straipsnio punktu:
+[Nr. XIV-3052](../../pakeitimai/2024/XIV-3052.md), 2024-11-07, paskelbta TAR 2024-11-18, i. k. 2024-20013
 
 Straipsnio dalies pakeitimai:
 [Nr. XIII-779](../../pakeitimai/2017/XIII-779.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18833
@@ -826,3 +834,8 @@ Lietuvos Respublikos medžioklės įstatymo Nr. IX-966 4 ir 5 straipsnių pakeit
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2483](../../pakeitimai/2024/XIV-2483.md), 2024-03-14, paskelbta TAR 2024-03-15, i. k. 2024-04797
 Lietuvos Respublikos medžioklės įstatymo Nr. IX-966 5 straipsnio pakeitimo ir Įstatymo papildymo 15-1, 15-2 straipsniais ir priedu įstatymas
+
+14.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-3052](../../pakeitimai/2024/XIV-3052.md), 2024-11-07, paskelbta TAR 2024-11-18, i. k. 2024-20013
+Lietuvos Respublikos medžioklės įstatymo Nr. IX-966 8 ir 10 straipsnių pakeitimo įstatymas
