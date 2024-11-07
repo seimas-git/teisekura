@@ -1027,7 +1027,16 @@ Papildyta straipsniu:
 Straipsnio pakeitimai:
 [Nr. XIV-3080](../../pakeitimai/2024/XIV-3080.md), 2024-11-07, paskelbta TAR 2024-11-19, i. k. 2024-20109
 
-161 straipsnis. Reikalavimai elektroninei automatų duomenų valdymo sistemai
+161 straipsnis. Platformos prijungimas prie LAKIS
+
+Platforma prie LAKIS turi būti prijungta Priežiūros tarnybos nustatyta tvarka. Platforma turi fiksuoti ir ne rečiau kaip kas 30 dienų perduoti į LAKIS duomenis, nurodytus šio įstatymo 16 straipsnio 9 dalies 1, 4, 7, 8, 9 ir 10 punktuose.
+
+Papildyta straipsniu:
+[Nr. XIV-3080](../../pakeitimai/2024/XIV-3080.md), 2024-11-07, paskelbta TAR 2024-11-19, i. k. 2024-20109
+
+162 straipsnis. Reikalavimai elektroninei automatų duomenų valdymo sistemai
+Straipsnio numeracijos pakeitimas:
+[Nr. XIV-3080](../../pakeitimai/2024/XIV-3080.md), 2024-11-07, paskelbta TAR 2024-11-19, i. k. 2024-20109
 
 1. Elektronine automatų duomenų valdymo sistema turi būti užtikrinamas automato identifikacinių (automato serija ir numeris), veikimo ir elektroninių skaitiklių duomenų:
 
