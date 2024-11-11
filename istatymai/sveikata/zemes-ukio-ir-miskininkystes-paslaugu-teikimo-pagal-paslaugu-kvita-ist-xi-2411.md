@@ -46,7 +46,9 @@ Straipsnio pakeitimai:
 
 7. Paslaugų kvitas galioja iki galutinio atsiskaitymo su paslaugų teikėju momento.
 
-8. Paslaugų gavėjas jam priklausantį užpildytą paslaugų kvito pirmąjį egzempliorių saugo Lietuvos Respublikos buhalterinės apskaitos įstatymo nustatyta tvarka.
+8. Paslaugų gavėjas sau priklausantį užpildytą paslaugų kvito pirmąjį egzempliorių saugo Lietuvos Respublikos finansinės apskaitos įstatymo nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-3123](../../pakeitimai/2024/XIV-3123.md), 2024-11-12, paskelbta TAR 2024-11-20, i. k. 2024-20205
 
 5 straipsnis. Paslaugų gavėjo ir paslaugų teikėjo teisės ir pareigos
 
@@ -98,3 +100,8 @@ Lietuvos Respublikos žemės ūkio ir miškininkystės paslaugų teikimo pagal p
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1305](../../pakeitimai/2022/XIV-1305.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15632
 Lietuvos Respublikos žemės ūkio ir miškininkystės paslaugų teikimo pagal paslaugų kvitą įstatymo Nr. XI-2411 2 straipsnio pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-3123](../../pakeitimai/2024/XIV-3123.md), 2024-11-12, paskelbta TAR 2024-11-20, i. k. 2024-20205
+Lietuvos Respublikos žemės ūkio ir miškininkystės paslaugų teikimo pagal paslaugų kvitą įstatymo Nr. XI-2411 2 ir 4 straipsnių pakeitimo įstatymas
