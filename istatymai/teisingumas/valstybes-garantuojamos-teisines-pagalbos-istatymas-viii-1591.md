@@ -419,9 +419,10 @@ Straipsnio punkto pakeitimai:
 
 5) asmenys, išlaikomi stacionariose socialinės globos įstaigose;
 
-6) asmenys, kuriems nustatytas sunkaus neįgalumo lygis arba 0–25 procentų dalyvumo lygis, arba sukakę Lietuvos Respublikos socialinio draudimo pensijų įstatymo nustatytą senatvės pensijos amžių asmenys, kuriems teisės aktų nustatyta tvarka yra nustatytas 15 procentų dalyvumo lygis, taip pat šiame punkte nurodytų asmenų globėjai (rūpintojai), kai valstybės garantuojama teisinė pagalba reikalinga globotinio (rūpintinio) teisėms ir interesams atstovauti bei ginti;
+6) asmenys, kuriems nustatytas sunkaus neįgalumo lygis arba 0–25 procentų dalyvumo lygis (iki 2023 m. gruodžio 31 d. 0–25 proc. darbingumo lygis arba didelių specialiųjų poreikių lygis), taip pat šiame punkte nurodytų asmenų globėjai (rūpintojai), kai valstybės garantuojama teisinė pagalba reikalinga globotinio (rūpintinio) teisėms ir interesams atstovauti bei ginti;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-2103](../../pakeitimai/2023/XIV-2103.md), 2023-06-29, paskelbta TAR 2023-07-05, i. k. 2023-14031
+[Nr. XIV-3110](../../pakeitimai/2024/XIV-2674.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20358
 
 7) asmenys, pateikę įrodymus, kad dėl objektyvių priežasčių negali disponuoti savo (šeimos) turtu ir lėšomis ir dėl to jų asmens (šeimos) turtas ir asmens metinės pajamos, kuriais jie gali laisvai disponuoti, neviršija nustatyto turto ir pajamų lygio;
 Straipsnio punkto pakeitimai:
@@ -484,9 +485,10 @@ Straipsnio dalies pakeitimai:
 
 5. Šio įstatymo 12 straipsnio 5 punkte nurodytų asmenų teisę gauti antrinę teisinę pagalbą įrodo stacionarios socialinės globos įstaigos vadovo arba jo įgalioto asmens išduota pažyma, patvirtinanti, kad šis asmuo yra išlaikomas stacionarioje socialinės globos įstaigoje.
 
-6. Šio įstatymo 12 straipsnio 6 punkte nurodytų asmenų teisę gauti antrinę teisinę pagalbą įrodo asmens su negalia pažymėjimas (iki 2023 m. gruodžio 31 d. išduotas neįgaliojo pažymėjimas), patvirtinantis nustatytą asmens neįgalumo lygį arba dalyvumo lygį.
+6. Šio įstatymo 12 straipsnio 6 punkte nurodytų asmenų teisę gauti antrinę teisinę pagalbą įrodo asmens su negalia pažymėjimas (iki 2023 m. gruodžio 31 d. išduotas neįgaliojo pažymėjimas), patvirtinantis nustatytą asmens neįgalumo lygį arba dalyvumo lygį (iki 2023 m. gruodžio 31 d. – darbingumo lygį arba specialiųjų poreikių lygį).
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2103](../../pakeitimai/2023/XIV-2103.md), 2023-06-29, paskelbta TAR 2023-07-05, i. k. 2023-14031
+[Nr. XIV-3110](../../pakeitimai/2024/XIV-2674.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20358
 
 7. Šio įstatymo 12 straipsnio 7 punkte nurodytų asmenų teisę gauti antrinę teisinę pagalbą įrodo turto arešto aktas ir (ar) kiti dokumentai, patvirtinantys objektyvias priežastis, dėl kurių asmuo negali disponuoti savo (šeimos) turtu ir lėšomis, ir deklaracija antrinei teisinei pagalbai gauti.
 Straipsnio dalies pakeitimai:
@@ -1292,3 +1294,13 @@ Lietuvos Respublikos valstybės garantuojamos teisinės pagalbos įstatymo Nr. V
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2103](../../pakeitimai/2023/XIV-2103.md), 2023-06-29, paskelbta TAR 2023-07-05, i. k. 2023-14031
 Lietuvos Respublikos valstybės garantuojamos teisinės pagalbos įstatymo Nr. VIII-1591 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, 25, 29, 31, 32 straipsnių ir priedo pakeitimo įstatymas
+
+18.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2674](../../pakeitimai/2024/XIV-2674.md), 2024-05-30, paskelbta TAR 2024-06-07, i. k. 2024-10551
+Lietuvos Respublikos valstybės garantuojamos teisinės pagalbos įstatymo Nr. VIII-1591 1 straipsnio pakeitimo įstatymas
+
+19.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-3110](../../pakeitimai/2024/XIV-2674.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20358
+Lietuvos Respublikos valstybės garantuojamos teisinės pagalbos įstatymo Nr. VIII-1591 12 ir 13 straipsnių pakeitimo įstatymas
