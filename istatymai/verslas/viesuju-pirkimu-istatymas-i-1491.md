@@ -1511,6 +1511,10 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2254](../../pakeitimai/2023/XIV-2002.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22985
 
+21. Perkančioji organizacija pašalina tiekėją iš pirkimo procedūros, jeigu tiekėjas yra neatlikęs jam paskirtos baudžiamojo poveikio priemonės – uždraudimo juridiniam asmeniui dalyvauti viešuosiuose pirkimuose.
+Papildyta straipsnio dalimi:
+[Nr. XIV-3149](../../pakeitimai/2024/XIV-3149.md), 2024-11-12, paskelbta TAR 2024-11-20, i. k. 2024-20208
+
 3. Už įsipareigojimų, susijusių su mokesčių, įskaitant socialinio draudimo įmokas, mokėjimu, nevykdymą pagal šalies, kurioje registruotas tiekėjas, ar šalies, kurioje yra perkančioji organizacija, reikalavimus tiekėjas iš pirkimo procedūros pašalinamas, jeigu perkančioji organizacija sužino, kad tiekėjas už tai nuteistas, kaip apibrėžta šio straipsnio 2 dalies 1 ir 3 punktuose, arba turi kitų įrodymų apie šių įsipareigojimų nevykdymą. Ši nuostata netaikoma, jeigu:
 
 1) tiekėjas yra įsipareigojęs sumokėti mokesčius, įskaitant socialinio draudimo įmokas, ir dėl to laikomas jau įvykdžiusiu šioje dalyje nurodytus įsipareigojimus;
@@ -1571,7 +1575,9 @@ c) ėmėsi techninių, organizacinių, personalo valdymo priemonių, skirtų tol
 
 11. Tiekėjas negali pasinaudoti šio straipsnio 10 dalyje nustatyta galimybe, kai jis priimtu ir įsiteisėjusiu teismo sprendimu pašalintas iš pirkimo ar koncesijos suteikimo procedūrų, teismo sprendime nurodytą laikotarpį.
 
-12. Kai priimtu ir įsiteisėjusiu teismo sprendimu tiekėjui yra nustatytas šio straipsnio 1, 2, 4 ir 6 dalyse nurodytų pašalinimo pagrindų laikotarpis, perkančioji organizacija tiekėją iš pirkimo procedūros šalina teismo sprendime nurodytą laikotarpį.
+12. Kai priimtu ir įsiteisėjusiu teismo sprendimu tiekėjui yra nustatytas šio straipsnio 1, 2, 21, 4 ir 6 dalyse nurodytų pašalinimo pagrindų laikotarpis, perkančioji organizacija tiekėją iš pirkimo procedūros šalina teismo sprendime nurodytą laikotarpį.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-3149](../../pakeitimai/2024/XIV-3149.md), 2024-11-12, paskelbta TAR 2024-11-20, i. k. 2024-20208
 
 Straipsnio pakeitimai:
 [Nr. XIV-545](../../pakeitimai/2021/XIV-545.md), 2021-09-30, paskelbta TAR 2021-10-15, i. k. 2021-21632
@@ -4476,3 +4482,8 @@ Lietuvos Respublikos viešųjų pirkimų įstatymo Nr. I-1491 45 straipsnio pake
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2909](../../pakeitimai/2024/XIV-2909.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13544
 Lietuvos Respublikos viešųjų pirkimų įstatymo Nr. I-1491 2, 17, 37, 47 ir 87 straipsnių pakeitimo įstatymas
+
+32.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-3149](../../pakeitimai/2024/XIV-3149.md), 2024-11-12, paskelbta TAR 2024-11-20, i. k. 2024-20208
+Lietuvos Respublikos viešųjų pirkimų įstatymo Nr. I-1491 46 straipsnio pakeitimo įstatymas
