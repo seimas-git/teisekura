@@ -25,7 +25,9 @@ BENDROSIOS NUOSTATOS
 
 3. Prievarta – bausmių vykdymo sistemos pareigūnų veiklos metodas, taikomas, kai nevykdomi šių pareigūnų reikalavimai ar nurodymai arba siekiama išvengti pavojaus.
 
-4. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos aviacijos įstatyme, Lietuvos Respublikos ginklų ir šaudmenų kontrolės įstatyme, Lietuvos Respublikos probacijos įstatyme, Lietuvos Respublikos profesinio mokymo įstatyme, Lietuvos Respublikos policijos įstatyme, Lietuvos Respublikos saugios laivybos įstatyme ir Lietuvos Respublikos vidaus tarnybos statute.
+4. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos aviacijos įstatyme, Lietuvos Respublikos ginklų ir šaudmenų kontrolės įstatyme, Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatyme, Lietuvos Respublikos probacijos įstatyme, Lietuvos Respublikos profesinio mokymo įstatyme, Lietuvos Respublikos policijos įstatyme, Lietuvos Respublikos saugios laivybos įstatyme ir Lietuvos Respublikos vidaus tarnybos statute.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-3138](../../pakeitimai/2024/XIV-3138.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20376
 
 3 straipsnis. Bausmių vykdymo sistemos pareigūnų teisinė padėtis
 
@@ -162,13 +164,17 @@ PRIEVARTOS IR ŠAUNAMŲJŲ GINKLŲ NAUDOJIMAS
 
 13 straipsnis. Prievartos naudojimo sąlygos
 
-1. Prievarta gali būti naudojama tik tarnybinio būtinumo atvejais ir tik tiek, kiek to reikia tarnybinėms pareigoms atlikti. Bausmių vykdymo sistemos pareigūnai naudoti prievartą privalo adekvačiai esamoms aplinkybėms ir proporcingai esamam pavojui, atsižvelgdami į konkrečią situaciją, teisės pažeidimo pobūdį, intensyvumą ir individualias pažeidėjo savybes.
+1. Prievarta gali būti naudojama tik tarnybinio būtinumo atvejais ir tik tiek, kiek to reikia tarnybinėms pareigoms atlikti. Bausmių vykdymo sistemos pareigūnai naudoti prievartą privalo adekvačiai esamoms aplinkybėms ir proporcingai esamam pavojui, atsižvelgdami į konkrečią situaciją, teisės pažeidimo pobūdį, intensyvumą, individualias pažeidėjo savybes ir (ar) pavojų keliančio objekto savybes.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-3138](../../pakeitimai/2024/XIV-3138.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20376
 
 2. Bausmių vykdymo sistemos pareigūnai turi teisę naudoti psichinę ir (ar) fizinę prievartą.
 
 3. Prievartą bausmių vykdymo sistemos pareigūnai turi teisę naudoti šiais atvejais:
 
-1) saugodamiesi ar siekdami apsaugoti asmenis nuo gresiančio pavojaus gyvybei ar sveikatai;
+1) saugodamiesi ar siekdami apsaugoti asmenis nuo gresiančio pavojaus gyvybei, sveikatai ar turtui;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-3138](../../pakeitimai/2024/XIV-3138.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20376
 
 2) kai asmuo nevykdo bausmių vykdymo sistemos pareigūnų reikalavimų ar nurodymų (siekdami priversti jį paklusti), taip pat sulaikydami asmenis (jeigu jie priešinasi);
 
@@ -180,7 +186,11 @@ PRIEVARTOS IR ŠAUNAMŲJŲ GINKLŲ NAUDOJIMAS
 
 6) siekdami užkirsti kelią nusikalstamai veikai;
 
-7) ypatingomis situacijomis (nuteistųjų ar suimtųjų riaušių, grupinio pasipriešinimo laisvės atėmimo vietų įstaigos administracijai ar neteisėtų grupinių veiksmų, pažeidžiančių laisvės atėmimo vietų įstaigos vidaus tvarką, įkaitų grobimo atvejais).
+7) ypatingomis situacijomis (nuteistųjų ar suimtųjų riaušių, grupinio pasipriešinimo laisvės atėmimo vietų įstaigos administracijai ar neteisėtų grupinių veiksmų, pažeidžiančių laisvės atėmimo vietų įstaigos vidaus tvarką, įkaitų grobimo atvejais);
+
+8) jeigu būtina pašalinti orlaivio, autonomiškai arba nuotoliniu būdu valdomo objekto, judančio oru, žemės, vandens paviršiumi arba po vandeniu, keliamą pavojų aviacijos saugumui, Lietuvos Respublikos valstybės sienos apsaugai, nacionaliniam saugumui užtikrinti svarbioms įmonėms, nacionaliniam saugumui užtikrinti svarbiems įrenginiams ir turtui ar kitiems jo saugomiems objektams.
+Papildyta straipsnio punktu:
+[Nr. XIV-3138](../../pakeitimai/2024/XIV-3138.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20376
 
 4. Bausmių vykdymo sistemos pareigūnai turi teisę naudoti antrankius ir surišimo priemones:
 
@@ -188,7 +198,9 @@ PRIEVARTOS IR ŠAUNAMŲJŲ GINKLŲ NAUDOJIMAS
 
 2) konvojuodami arba pristatydami į policijos įstaigą ar kitą instituciją arba įstaigą asmenis, atlikdami šių asmenų apžiūrą.
 
-5. Fizinė prievarta naudojama tik tais atvejais, kai psichinė prievarta buvo neveiksminga arba kai bet koks delsimas kelia pavojų bausmių vykdymo sistemos pareigūno ar kito asmens gyvybei ar sveikatai.
+5. Fizinė prievarta naudojama tik tais atvejais, kai psichinė prievarta buvo neveiksminga arba neįmanoma arba kai bet koks delsimas kelia pavojų bausmių vykdymo sistemos pareigūno ar kito asmens gyvybei, sveikatai ar turtui arba aviacijos saugumui, Lietuvos Respublikos valstybės sienos apsaugai, nacionaliniam saugumui užtikrinti svarbioms įmonėms, nacionaliniam saugumui užtikrinti svarbiems įrenginiams ir turtui ar kitiems bausmių vykdymo sistemos pareigūno saugomiems objektams.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-3138](../../pakeitimai/2024/XIV-3138.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20376
 
 6. Bausmių vykdymo sistemos pareigūnai gali kartu su fizine prievarta prieš asmenis naudoti ir specialiąsias priemones, kurių specifikaciją ir naudojimo tvarką nustato Vyriausybė.
 
@@ -220,9 +232,18 @@ PRIEVARTOS IR ŠAUNAMŲJŲ GINKLŲ NAUDOJIMAS
 
 4) ypatingomis situacijomis (nuteistųjų ar suimtųjų riaušių, grupinio pasipriešinimo laisvės atėmimo vietų įstaigos administracijai ar neteisėtų grupinių veiksmų, pažeidžiančių laisvės atėmimo vietų įstaigos vidaus tvarką, įkaitų grobimo atvejais).
 
-2. Bausmių vykdymo sistemos pareigūnai, nekeldami tiesioginio pavojaus asmens gyvybei, turi teisę panaudoti šaunamąjį ginklą prieš gyvūną, laivą, orlaivį arba transporto priemonę, kai kyla neišvengiamas pavojus bausmių vykdymo sistemos pareigūno arba kitų asmenų gyvybei ar sveikatai.
+2. Bausmių vykdymo sistemos pareigūnai, nekeldami tiesioginio pavojaus asmens gyvybei, turi teisę panaudoti šaunamąjį ginklą prieš gyvūną, laivą arba transporto priemonę, kai kyla neišvengiamas pavojus bausmių vykdymo sistemos pareigūno arba kitų asmenų gyvybei ar sveikatai. Bausmių vykdymo sistemos pareigūnai, nekeldami tiesioginio pavojaus asmens gyvybei, taip pat turi teisę panaudoti šaunamąjį ginklą prieš orlaivį, autonomiškai arba nuotoliniu būdu valdomą objektą, judantį oru, žemės, vandens paviršiumi arba po vandeniu, šiais atvejais:
 
-3. Šaunamasis ginklas gali būti panaudotas tik išimtiniais atvejais, kai tai neišvengiama, ir tik kai psichinė ir fizinė prievarta buvo neveiksminga arba kyla neišvengiamas pavojus asmens gyvybei ar sveikatai.
+1) kai kyla neišvengiamas pavojus bausmių vykdymo sistemos pareigūno ar kitų asmenų gyvybei ar sveikatai;
+
+2) užkirsdami kelią nusikalstamoms veikoms, taip pat kai būtina pašalinti orlaivio, autonomiškai arba nuotoliniu būdu valdomo objekto, judančio oru, žemės, vandens paviršiumi arba po vandeniu, keliamą pavojų aviacijos saugumui, Lietuvos Respublikos valstybės sienos apsaugai, nacionaliniam saugumui užtikrinti svarbioms įmonėms, nacionaliniam saugumui užtikrinti svarbiems įrenginiams ir turtui ar kitiems jo saugomiems objektams.
+
+Straipsnio dalies pakeitimai:
+[Nr. XIV-3138](../../pakeitimai/2024/XIV-3138.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20376
+
+3. Šaunamasis ginklas gali būti panaudotas tik išimtiniais atvejais, kai tai neišvengiama ir tik kai psichinė ir fizinė prievarta buvo neveiksminga arba kyla neišvengiamas pavojus asmens gyvybei, sveikatai arba aviacijos saugumui, Lietuvos Respublikos valstybės sienos apsaugai, nacionaliniam saugumui užtikrinti svarbioms įmonėms, nacionaliniam saugumui užtikrinti svarbiems įrenginiams ir turtui, kitiems bausmių vykdymo sistemos pareigūno saugomiems objektams arba nusikalstamų veikų užkardymui.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-3138](../../pakeitimai/2024/XIV-3138.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20376
 
 4. Apie ketinimą naudoti šaunamąjį ginklą bausmių vykdymo sistemos pareigūnai privalo asmenis įspėti ir suteikti jiems galimybę įvykdyti teisėtus reikalavimus, išskyrus atvejus, kai delsimas kelia neišvengiamą pavojų bausmių vykdymo sistemos pareigūno arba kito asmens gyvybei ar sveikatai arba kai toks įspėjimas yra neįmanomas.
 
@@ -271,3 +292,8 @@ Lietuvos Respublikos pataisos pareigūnų veiklos įstatymo Nr. XIII-1387 pakeit
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1197](../../pakeitimai/2022/XIV-1197.md), 2022-06-28, paskelbta TAR 2022-07-15, i. k. 2022-15553
 Lietuvos Respublikos pataisos pareigūnų veiklos įstatymo Nr. XIII-1387 pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-3138](../../pakeitimai/2024/XIV-3138.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20376
+Lietuvos Respublikos bausmių vykdymo sistemos įstatymo Nr. XIII-1387 2, 13 ir 14 straipsnių pakeitimo įstatymas
