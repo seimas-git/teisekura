@@ -1173,6 +1173,10 @@ f) kitose valstybėse padarytą nusikaltimą, apibrėžtą kitų valstybių baud
 
 2) dėl tiekėjo (juridinio asmens) per pastaruosius 5 metus yra įsiteisėjęs apkaltinamasis teismo nuosprendis už šios dalies 1 punkto a–f papunkčiuose nurodytas nusikalstamas veikas;
 
+21) dėl tiekėjo (juridinio asmens), kuris yra neatlikęs jam paskirtos baudžiamojo poveikio priemonės – uždraudimo juridiniam asmeniui dalyvauti viešuosiuose pirkimuose;
+Papildyta straipsnio punktu:
+[Nr. XIV-3148](../../pakeitimai/2024/XIV-3148.md), 2024-11-12, paskelbta TAR 2024-11-20, i. k. 2024-20206
+
 3) perkančioji organizacija bet kokiomis tinkamomis priemonėmis gali įrodyti, kad tiekėjas yra padaręs rimtą profesinį pažeidimą, dėl kurio perkančioji organizacija abejoja tiekėjo sąžiningumu, kai jis:
 
 a) yra padaręs finansinės atskaitomybės ir audito teisės aktų pažeidimą ir nuo jo padarymo dienos praėjo mažiau kaip vieni metai;
@@ -2224,3 +2228,8 @@ Lietuvos Respublikos viešųjų pirkimų, atliekamų gynybos ir saugumo srityje,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-3083](../../pakeitimai/2024/XIV-3083.md), 2024-11-07, paskelbta TAR 2024-11-14, i. k. 2024-19836
 Lietuvos Respublikos viešųjų pirkimų, atliekamų gynybos ir saugumo srityje, įstatymo Nr. XI-1491 33 straipsnio pakeitimo įstatymas
+
+14.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-3148](../../pakeitimai/2024/XIV-3148.md), 2024-11-12, paskelbta TAR 2024-11-20, i. k. 2024-20206
+Lietuvos Respublikos viešųjų pirkimų, atliekamų gynybos ir saugumo srityje, įstatymo Nr. XI-1491 34 straipsnio pakeitimo įstatymas
