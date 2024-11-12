@@ -541,12 +541,13 @@ Straipsnio dalies numeracijos pakeitimas:
 Papildyta straipsnio dalimi:
 [Nr. XIV-784](../../pakeitimai/2021/XIV-265.md), 2021-12-16, paskelbta TAR 2021-12-28, i. k. 2021-27361
 
-99. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos aplinkos apsaugos įstatyme, Lietuvos Respublikos aplinkos apsaugos valstybinės kontrolės įstatyme, Lietuvos Respublikos aplinkos oro apsaugos įstatyme, Lietuvos Respublikos kelių įstatyme, Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatyme, Lietuvos Respublikos strateginių prekių kontrolės įstatyme, Lietuvos Respublikos vadovybės apsaugos įstatyme.
+99. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos aplinkos apsaugos įstatyme, Lietuvos Respublikos aplinkos apsaugos valstybinės kontrolės įstatyme, Lietuvos Respublikos aplinkos oro apsaugos įstatyme, Lietuvos Respublikos kelių įstatyme, Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatyme, Lietuvos Respublikos reklamos įstatyme, Lietuvos Respublikos strateginių prekių kontrolės įstatyme, Lietuvos Respublikos vadovybės apsaugos įstatyme.
 Papildyta straipsnio dalimi:
 [Nr. XIV-1445](../../pakeitimai/2022/XIV-1445.md), 2022-10-10, paskelbta TAR 2022-10-19, i. k. 2022-21161
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2211](../../pakeitimai/2023/XIV-2049.md), 2023-10-31, paskelbta TAR 2023-11-10, i. k. 2023-21807
 [Nr. XIV-2289](../../pakeitimai/2023/XIV-2049.md), 2023-11-23, paskelbta TAR 2023-11-30, i. k. 2023-23067
+[Nr. XIV-3154](../../pakeitimai/2024/XIV-3154.md), 2024-11-12, paskelbta TAR 2024-11-20, i. k. 2024-20212
 
 Straipsnio pakeitimai:
 [Nr. XIII-1139](../../pakeitimai/2018/XIII-692.md), 2018-05-10, paskelbta TAR 2018-05-15, i. k. 2018-07790
@@ -1093,7 +1094,9 @@ Straipsnio dalies naikinimas:
 
 5. Asmenys, organizuojantys darbus kelyje, turi užtikrinti, kad darbo vietos kelyje (gatvėje) ar šalia kelio (gatvės) būtų aptvertos ir pažymėtos reikiamais kelio ženklais, atitvarais ir nukreipiamaisiais įtaisais, o tamsiuoju paros metu ar esant blogam matomumui, – ir šviesomis. Kelyje (gatvėje) dirbantys asmenys privalo vilkėti ryškiaspalvius darbo drabužius, įspėjamąsias liemenes arba uniformas. Taisomuose kelių (gatvių) ruožuose dirbantys asmenys nustatytais atvejais ir tvarka gali reguliuoti eismą.
 
-6. Reklamos įrengimo keliuose, virš kelių, kelių juostose ir jų apsaugos zonose, taip pat gatvėse ar prie jų, reikalavimus ir ribojimus nustato Reklamos įstatymas. Reklama, įrengta pažeidžiant nustatytus reikalavimus, turi būti nuimta, nugriauta ar išardyta jos savininko arba įrengusių asmenų lėšomis, neatlyginant nuostolių.
+6. Išorinės reklamos įrengimo keliuose, virš kelių, kelių juostose ir kelių apsaugos zonose reikalavimus ir ribojimus nustato Reklamos įstatymas ir Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatymas. Išorinė reklama, įrengta pažeidžiant nustatytus reikalavimus, turi būti nuimta, nugriauta ar išardyta jos savininko arba įrengusių asmenų lėšomis, neatlyginant nuostolių.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-3154](../../pakeitimai/2024/XIV-3154.md), 2024-11-12, paskelbta TAR 2024-11-20, i. k. 2024-20212
 
 7. Kelio savininkas (valdytojas) privalo:
 
@@ -2665,6 +2668,11 @@ Lietuvos Respublikos saugaus eismo automobilių keliais įstatymo Nr. VIII-2043 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-3156](../../pakeitimai/2024/XIV-1445--2025-01-01.md), 2024-11-12, paskelbta TAR 2024-11-20, i. k. 2024-20216
 Lietuvos Respublikos saugaus eismo automobilių keliais įstatymo Nr. VIII-2043 10 straipsnio pakeitimo įstatymas
+
+46.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-3154](../../pakeitimai/2024/XIV-3154.md), 2024-11-12, paskelbta TAR 2024-11-20, i. k. 2024-20212
+Lietuvos Respublikos saugaus eismo automobilių keliais įstatymo Nr. VIII-2043 2 ir 11 straipsnio pakeitimo įstatymas
 
 Priedo pakeitimai:
 [Nr. XI-261](../../pakeitimai/2009/XI-261.md), 2009-05-14, Žin., 2009, Nr. 61-2405 (2009-05-26)
