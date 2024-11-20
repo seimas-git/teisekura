@@ -1983,10 +1983,11 @@ Straipsnio dalies pakeitimai:
 
 3. Komisija yra viešasis juridinis asmuo, valstybės biudžetinė įstaiga, kurios vadovas yra Komisijos pirmininkas, turinti savo antspaudą su valstybės herbu ir sąskaitą banke. Komisijos būstinė yra Vilniuje. Komisijai skirtų valstybės biudžeto asignavimų valdytojas yra Komisijos pirmininkas. Jo teises ir pareigas bei atsakomybę tvarkant, naudojant, įtraukiant į apskaitą Komisijai skirtas valstybės biudžeto lėšas nustato įstatymai.
 
-4. Komisiją sudaro 11 narių: du narius skiria Respublikos Prezidentas, tris narius (vieną – iš opozicinių frakcijų) – Seimas Kultūros komiteto teikimu, tris narius – Lietuvos meno kūrėjų asociacija, vieną narį – Lietuvos katalikų bažnyčios Vyskupų konferencija, vieną narį – Lietuvos žurnalistų sąjunga, vieną narį – Lietuvos žurnalistų draugija. Komisijos nariu gali būti skiriamas tik nepriekaištingos reputacijos Lietuvos Respublikos pilietis, turintis aukštąjį universitetinį išsilavinimą ir ne mažesnę kaip penkerių metų patirtį audiovizualinės politikos, viešosios informacijos rengėjo ar skleidėjo veiklos srityse, profesinės ar akademinės patirties visuomenės informavimo, švietimo, kultūros, mokslo ar žmogaus teisių srityse. Komisijos nariui taikomi tokie patys kaip ir valstybės tarnautojams Valstybės tarnybos įstatyme nustatyti kriterijai, kuriais remiantis asmuo negali būti laikomas nepriekaištingos reputacijos. Komisijos nariu negali būti skiriamas asmuo, kuris mažiau kaip prieš vienus metus ėjo pareigas reguliuojamų sektorių įmonių ar organizacijų valdymo organuose ir (ar) gali tose įmonėse ar organizacijose turėti interesų. Komisijos nariai skiriami ketverių metų kadencijai ir jais gali būti ne ilgiau kaip dvi kadencijas iš eilės. Likus ne mažiau kaip 60 dienų iki Komisijos kadencijos pabaigos, Komisija kreipiasi į Komisijos narius skiriančias institucijas ar organizacijas dėl naujų narių skyrimo. Komisijos nario darbo Komisijoje teisinis pagrindas yra jį paskyrusios institucijos (institucijų) ar organizacijos (organizacijų) priimtas sprendimas. Komisijos pirmininkui, pirmininko pavaduotojui ir nariams taikomos Viešųjų ir privačių interesų derinimo įstatymo nuostatos. Kai Komisijos narys dirba ne visą darbo dieną, už darbą atliekant Komisijos nario pareigas jam apmokama atsižvelgiant į faktiškai dirbtą darbo laiką.
+4. Komisiją sudaro 11 narių: du narius skiria Respublikos Prezidentas, tris narius (vieną – iš opozicinių frakcijų) – Seimas Seimo Kultūros komiteto teikimu, tris narius – Lietuvos meno kūrėjų asociacija, vieną narį – Lietuvos katalikų bažnyčios Vyskupų konferencija, vieną narį – Lietuvos žurnalistų sąjunga, vieną narį – Lietuvos žurnalistų draugija. Komisijos nariu gali būti skiriamas tik nepriekaištingos reputacijos Lietuvos Respublikos pilietis, turintis aukštąjį universitetinį išsilavinimą ir ne mažesnę kaip penkerių metų patirtį audiovizualinės politikos, viešosios informacijos rengėjo ar skleidėjo veiklos srityse, profesinės ar akademinės patirties visuomenės informavimo, švietimo, kultūros, mokslo ar žmogaus teisių srityse. Komisijos nariu negali būti skiriamas asmuo, kuris mažiau kaip prieš vienus metus ėjo pareigas reguliuojamų sektorių įmonių ar organizacijų valdymo organuose ir (ar) gali tose įmonėse ar organizacijose turėti interesų. Komisijos nariai skiriami ketverių metų kadencijai ir jais gali būti ne ilgiau kaip dvi kadencijas iš eilės. Likus ne mažiau kaip 60 dienų iki Komisijos kadencijos pabaigos, Komisija kreipiasi į Komisijos narius skiriančias institucijas ar organizacijas dėl naujų narių skyrimo. Komisijos nario darbo Komisijoje teisinis pagrindas yra jį paskyrusios institucijos (institucijų) ar organizacijos (organizacijų) priimtas sprendimas. Komisijos pirmininkui, pirmininko pavaduotojui ir Komisijos nariams taikomos Viešųjų ir privačių interesų derinimo įstatymo nuostatos. Kai Komisijos narys dirba ne visą darbo dieną, už darbą atliekant Komisijos nario pareigas jam apmokama atsižvelgiant į faktiškai dirbtą darbo laiką.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-109](../../pakeitimai/2016/XIII-109.md), 2016-12-15, paskelbta TAR 2016-12-28, i. k. 2016-29761
 [Nr. XIV-1989](../../pakeitimai/2022/XIV-1609.md), 2023-05-25, paskelbta TAR 2023-06-09, i. k. 2023-11560
+[Nr. XIV-3120](../../pakeitimai/2024/XIV-3120.md), 2024-11-12, paskelbta TAR 2024-11-20, i. k. 2024-20204
 
 5. Komisijos nario įgaliojimai nutrūksta anksčiau laiko, kai:
 
@@ -2012,13 +2013,16 @@ Straipsnio dalies pakeitimai:
 
 7. Šio straipsnio 5 dalyje įtvirtinti Komisijos nario įgaliojimų nutrūkimo ankščiau laiko pagrindai taikomi ir Komisijos pirmininkui, ir jo pavaduotojui.
 
-8. Komisijos nario įgaliojimai nutrūksta pasibaigus jo kadencijai.
+8. Komisijos nario įgaliojimai nutrūksta pasibaigus jo kadencijai. Jeigu pasibaigus Komisijos pirmininko, jo pavaduotojo kadencijai jie nėra paskiriami antrai kadencijai ir per 2 mėnesių terminą nepradeda eiti valstybės pareigūno ar valstybės tarnautojo pareigų, jiems išmokama 2 mėnesių darbo užmokesčio dydžio išeitinė išmoka. Komisijos pirmininkui ar jo pavaduotojui, atleidžiamiems iš pareigų, kai jie nebegali eiti šių pareigų dėl sveikatos būklės, išmokama 3 mėnesių darbo užmokesčio dydžio išeitinė išmoka. Komisijos pirmininkui ar jo pavaduotojui mirus, jo šeimos nariams išmokama 3 mėnesių darbo užmokesčio dydžio išmoka. Šios išmokos mokamos iš Komisijai skirtų valstybės biudžeto asignavimų.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-3120](../../pakeitimai/2024/XIV-3120.md), 2024-11-12, paskelbta TAR 2024-11-20, i. k. 2024-20204
 
-9. Komisijos nariais negali būti Seimo, Vyriausybės nariai, LRT tarybos nariai, politinio (asmeninio) pasitikėjimo valstybės tarnautojai, Komisijos administracijos darbuotojai, asmenys, einantys pareigas Komisijos prižiūrimų ūkio subjektų, nurodytų šio straipsnio 1 dalyje, valdymo organuose ar esantys šių ūkio subjektų dalyviai. Komisijos nariai negali būti susiję darbo santykiais, autorinėmis sutartimis su Komisijos prižiūrimais ūkio subjektais ar teikti jiems paslaugas pagal kitą sutartį, išskyrus atvejus, kai jie šiuose subjektuose dirba mokslinį ar pedagoginį darbą. Komisijos nariu negali būti asmuo, kurio artimi asmenys, kaip jie apibrėžti Viešųjų ir privačių interesų derinimo įstatyme, yra susiję darbo santykiais, autorinėmis sutartimis su Komisijos prižiūrimais ūkio subjektais ar teikia jiems paslaugas pagal kitą sutartį arba eina pareigas Komisijos prižiūrimų ūkio subjektų valdymo organuose, arba yra šių subjektų dalyviai, išskyrus atvejus, kai jie šiuose subjektuose dirba mokslinį ar pedagoginį darbą. Komisijos pirmininkas, jo pavaduotojas gali dirbti tik Komisijoje, joje eiti tik šias pareigas ir negali verstis jokia kita veikla, išskyrus atvejus, kai Komisijos pirmininkas, jo pavaduotojas dirba mokslinį ar pedagoginį darbą ir (arba) gauna autorinį atlyginimą už kūrybinę veiklą, jei tokia veikla nesukelia viešųjų ir privačių interesų konflikto. Politinių partijų nariai, paskirti į Komisiją, sustabdo savo narystę politinėje partijoje ir dalyvavimą jos veikloje iki savo kadencijos Komisijoje pabaigos.
+9. Komisijos nariais negali būti Seimo, Vyriausybės nariai, LRT tarybos nariai, politinio (asmeninio) pasitikėjimo valstybės tarnautojai, Komisijos administracijos darbuotojai, asmenys, einantys pareigas Komisijos prižiūrimų ūkio subjektų, nurodytų šio straipsnio 1 dalyje, valdymo organuose ar esantys šių ūkio subjektų dalyviai. Komisijos nariai negali būti susiję darbo santykiais, autorių teisių sutartimis su Komisijos prižiūrimais ūkio subjektais ar teikti jiems paslaugas pagal kitą sutartį, išskyrus atvejus, kai jie šiuose subjektuose dirba mokslinį ar pedagoginį darbą. Komisijos nariu negali būti asmuo, kurio artimi asmenys, kaip jie apibrėžti Viešųjų ir privačių interesų derinimo įstatyme, yra susiję darbo santykiais, autorių teisių sutartimis su Komisijos prižiūrimais ūkio subjektais ar teikia jiems paslaugas pagal kitą sutartį arba eina pareigas Komisijos prižiūrimų ūkio subjektų valdymo organuose, arba yra šių subjektų dalyviai, išskyrus atvejus, kai jie šiuose subjektuose dirba mokslinį ar pedagoginį darbą. Komisijos pirmininkas, jo pavaduotojas gali dirbti tik Komisijoje, joje eiti tik šias pareigas ir negali verstis jokia kita veikla, išskyrus atvejus, kai Komisijos pirmininkas, jo pavaduotojas dirba mokslinį ar pedagoginį darbą ir (arba) gauna autorinį atlyginimą už kūrybinę veiklą, jeigu tokia veikla nesukelia viešųjų ir privačių interesų konflikto, taip pat jeigu gauna užmokestį už dalyvavimą Europos Sąjungos, tarptautinių organizacijų, užsienio valstybių finansuojamuose arba Lietuvos vystomojo bendradarbiavimo projektuose, kuriuose vykdoma su žmogaus teisių apsauga, sklaida ar Komisijos veiklos tobulinimu susijusi pedagoginė ar kūrybinė veikla. Politinių partijų nariai, paskirti į Komisiją, sustabdo savo narystę politinėje partijoje ir dalyvavimą jos veikloje iki savo kadencijos Komisijoje pabaigos.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1731](../../pakeitimai/2015/XII-1731.md), 2015-05-21, paskelbta TAR 2015-06-01, i. k. 2015-08537
 [Nr. XIV-180](../../pakeitimai/2021/XIV-180.md), 2021-01-14, paskelbta TAR 2021-01-26, i. k. 2021-01352
 [Nr. XIV-1079](../../pakeitimai/2022/XIV-1079.md), 2022-05-12, paskelbta TAR 2022-05-27, i. k. 2022-11314
+[Nr. XIV-3120](../../pakeitimai/2024/XIV-3120.md), 2024-11-12, paskelbta TAR 2024-11-20, i. k. 2024-20204
 
 10. Komisijos pirmininką ir jo pavaduotoją Seimo Kultūros komiteto teikimu iš Komisijos narių ketverių metų laikotarpiui skiria ir atleidžia Seimas. Kol Komisijos pirmininkas nėra paskirtas, jo pareigas eina vyriausias pagal amžių Komisijos narys. Asmuo negali būti Komisijos pirmininku ilgiau kaip dvi kadencijas iš eilės.
 Straipsnio dalies pakeitimai:
@@ -2264,10 +2268,11 @@ Straipsnio pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XII-1357](../../pakeitimai/2014/XII-1273.md), 2014-11-25, paskelbta TAR 2014-12-04, i. k. 2014-18935
 
-3. Inspektoriumi skiriamas nepriekaištingos reputacijos Lietuvos Respublikos pilietis, turintis aukštąjį universitetinį išsilavinimą ir pareigoms atlikti būtiną kompetenciją bei atitinkantis Reglamento (ES) 2016/679 53 straipsnio 2 dalies reikalavimus. Nepriekaištingos reputacijos reikalavimai taikomi tokie, kokie valstybės tarnautojams nustatyti Valstybės tarnybos įstatyme.
+3. Inspektoriumi skiriamas nepriekaištingos reputacijos Lietuvos Respublikos pilietis, turintis aukštąjį universitetinį išsilavinimą ir pareigoms atlikti būtiną kompetenciją bei atitinkantis Reglamento (ES) 2016/679 53 straipsnio 2 dalies reikalavimus.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1357](../../pakeitimai/2014/XII-1273.md), 2014-11-25, paskelbta TAR 2014-12-04, i. k. 2014-18935
 [Nr. XIII-1428](../../pakeitimai/2018/XIII-1428.md), 2018-06-30, paskelbta TAR 2018-07-04, i. k. 2018-11329
+[Nr. XIV-3120](../../pakeitimai/2024/XIV-3120.md), 2024-11-12, paskelbta TAR 2024-11-20, i. k. 2024-20204
 
 4. Inspektoriumi negali būti Seimo, Vyriausybės nariai, politinio (asmeninio) pasitikėjimo valstybės tarnautojai. Inspektorius ir jo šeimos nariai negali būti susiję darbo santykiais su viešosios informacijos rengėjais ir (ar) skleidėjais, negali turėti viešosios informacijos rengėjų ir (ar) skleidėjų akcijų. Savo kadencijos laikotarpiu inspektorius negali dalyvauti politinėje veikloje.
 
@@ -2275,9 +2280,10 @@ Straipsnio dalies pakeitimai:
 
 6. Inspektoriaus veikla grindžiama teisėtumo, nešališkumo, nepriklausomumo, teisingumo ir viešumo principais.
 
-7. Inspektorius negali eiti jokių kitų renkamų ar skiriamų pareigų, taip pat gauti jokio kito atlyginimo, išskyrus inspektoriaus darbo užmokestį ir užmokestį už pedagoginę ar kūrybinę veiklą.
+7. Inspektorius negali eiti jokių kitų renkamų ar skiriamų pareigų, taip pat gauti jokio kito atlyginimo, išskyrus inspektoriaus darbo užmokestį ir užmokestį už pedagoginę ar kūrybinę veiklą, taip pat užmokestį už dalyvavimą Europos Sąjungos, tarptautinių organizacijų, užsienio valstybių finansuojamuose arba Lietuvos vystomojo bendradarbiavimo projektuose, kuriuose vykdoma su žmogaus teisių apsauga, sklaida ar ombudsmenų institucijų veiklos tobulinimu susijusi pedagoginė ar kūrybinė veikla.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1989](../../pakeitimai/2022/XIV-1609.md), 2023-05-25, paskelbta TAR 2023-06-09, i. k. 2023-11560
+[Nr. XIV-3120](../../pakeitimai/2024/XIV-3120.md), 2024-11-12, paskelbta TAR 2024-11-20, i. k. 2024-20204
 
 8. Inspektorius atleidžiamas iš pareigų, kai:
 
@@ -2287,10 +2293,18 @@ Straipsnio dalies pakeitimai:
 
 3) kai nustatoma, kad jis padarė sunkų nusižengimą;
 
-4) nebeatitinka šio straipsnio 3 ir 4 dalyse jam keliamų reikalavimų.
+4) nebeatitinka šio straipsnio 3 ir 4 dalyse jam keliamų reikalavimų;
+
+5) pagal sveikatos priežiūros įstaigos išvadą jis nebegali eiti šių pareigų.
+Papildyta straipsnio punktu:
+[Nr. XIV-3120](../../pakeitimai/2024/XIV-3120.md), 2024-11-12, paskelbta TAR 2024-11-20, i. k. 2024-20204
 
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1428](../../pakeitimai/2018/XIII-1428.md), 2018-06-30, paskelbta TAR 2018-07-04, i. k. 2018-11329
+
+81. Jeigu pasibaigus inspektoriaus kadencijai jis nėra paskiriamas antrai kadencijai ir per 2 mėnesių terminą nepradeda eiti valstybės pareigūno ar valstybės tarnautojo pareigų, jam išmokama 2 mėnesių jo vidutinio darbo užmokesčio dydžio išeitinė išmoka. Inspektoriui, atleidžiamam iš šių pareigų, kai jis pagal sveikatos priežiūros įstaigos išvadą nebegali eiti savo pareigų, išmokama 3 mėnesių jo vidutinio darbo užmokesčio dydžio išeitinė išmoka. Inspektoriui mirus, jo šeimos nariams išmokama 3 mėnesių jo vidutinio darbo užmokesčio dydžio išmoka. Šioje dalyje nurodytos išmokos mokamos iš Žurnalistų etikos inspektoriaus tarnybai skirtų valstybės biudžeto lėšų.
+Papildyta straipsnio dalimi:
+[Nr. XIV-3120](../../pakeitimai/2024/XIV-3120.md), 2024-11-12, paskelbta TAR 2024-11-20, i. k. 2024-20204
 
 9. Inspektorius, priimdamas sprendimą, gali pasitelkti ekspertų grupes (ekspertus), kurios (kurie) teikia išvadas dėl visuomenės informavimo priemonių ir (ar) jų turinio priskyrimo erotinio, pornografinio ir (ar) smurtinio pobūdžio informacijos kategorijoms, taip pat išvadas apie tai, ar viešoji informacija skatina nesantaiką dėl amžiaus, lyties, lytinės orientacijos, etninės priklausomybės, rasės, tautybės, pilietybės, kalbos, kilmės, socialinės padėties, negalios, tikėjimo, įsitikinimų, pažiūrų ar religijos. Ekspertų grupių sudėtį ir ekspertų skaičių tvirtina inspektorius. Ekspertų grupės (ekspertai) atsako už savo išvados (išvadų) teisingumą įstatymų nustatyta tvarka. Ekspertų grupės (ekspertai) veikia pagal inspektoriaus patvirtintą darbo reglamentą. Visuomenės informavimo priemonių priskyrimo erotinio ir (ar) smurtinio pobūdžio informacijos kategorijoms tvarkos aprašą tvirtina Vyriausybės įgaliota institucija inspektoriaus teikimu.
 Straipsnio dalies pakeitimai:
@@ -2967,3 +2981,8 @@ Lietuvos Respublikos visuomenės informavimo įstatymo Nr. I-1418 34-1 straipsni
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-3029](../../pakeitimai/2024/XIV-3029.md), 2024-10-15, paskelbta TAR 2024-10-24, i. k. 2024-18428
 Lietuvos Respublikos visuomenės informavimo įstatymo Nr. I-1418 2 ir 39 straipsnių pakeitimo įstatymas
+
+39.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-3120](../../pakeitimai/2024/XIV-3120.md), 2024-11-12, paskelbta TAR 2024-11-20, i. k. 2024-20204
+Lietuvos Respublikos visuomenės informavimo įstatymo Nr. I-1418 47 ir 49 straipsnių pakeitimo įstatymas
