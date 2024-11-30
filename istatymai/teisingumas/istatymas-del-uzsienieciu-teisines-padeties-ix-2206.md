@@ -34,11 +34,12 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XIII-2078](../../pakeitimai/2015/XI-392--2015-03-01.md), 2019-04-26, paskelbta TAR 2019-05-06, i. k. 2019-07317
 
-7. Šio Įstatymo normos, reglamentuojančios leidimus dirbti ir leidimus gyventi Lietuvos Respublikoje, teisiniams santykiams, susijusiems su investicijų sutarčių, sudarytų Lietuvos Respublikos investicijų įstatymo 131 straipsnyje nustatyta tvarka, ar stambaus projekto investicijų sutarčių, sudarytų Investicijų įstatymo 155 straipsnyje nustatyta tvarka, įgyvendinimu, taikomos tiek, kiek jų nereglamentuoja Investicijų įstatymas.
+7. Šio Įstatymo normos, reglamentuojančios leidimus dirbti ir leidimus gyventi Lietuvos Respublikoje, teisiniams santykiams, susijusiems su investicijų sutarčių, sudarytų Lietuvos Respublikos investicijų įstatymo 131 straipsnyje nustatyta tvarka, ar stambaus projekto investicijų sutarčių, sudarytų Investicijų įstatymo 157 straipsnyje nustatyta tvarka, įgyvendinimu, taikomos tiek, kiek jų nereglamentuoja Investicijų įstatymas.
 Papildyta straipsnio dalimi:
 [Nr. XIII-3162](../../pakeitimai/2015/XI-392--2015-03-01.md), 2020-06-26, paskelbta TAR 2020-07-10, i. k. 2020-15493
 Straipsnio dalies pakeitimai:
 [Nr. XIV-378](../../pakeitimai/2015/XI-392--2015-03-01.md), 2021-06-08, paskelbta TAR 2021-06-14, i. k. 2021-13520
+[Nr. XIV-3159](../../pakeitimai/2024/XIV-3159.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20394
 
 Straipsnio pakeitimai:
 [Nr. XI-2190](../../pakeitimai/2012/XI-2190.md), 2012-06-30, Žin., 2012, Nr. 80-4146 (2012-07-10)
@@ -1625,7 +1626,9 @@ Papildyta straipsnio dalimi:
 
 9. Jeigu darbdavys arba nors vienas iš visų darbdavių, ketinančių įdarbinti užsienietį pagal darbo keliems darbdaviams sutartį, neatitinka bent vienos iš šio straipsnio 8 dalyje nustatytų sąlygų, įsipareigojimas įdarbinti užsienietį nepriimamas 6 mėnesius nuo šių aplinkybių nustatymo dienos.
 
-10. Šio straipsnio 8 dalies nuostatos netaikomos darbdaviui, su kuriuo sudaryta investicijų sutartis Investicijų įstatymo 131 straipsnyje nustatyta tvarka ar stambaus projekto investicijų sutartis Investicijų įstatymo 155 straipsnyje nustatyta tvarka.
+10. Šio straipsnio 8 dalies nuostatos netaikomos darbdaviui, su kuriuo sudaryta investicijų sutartis Investicijų įstatymo 131 straipsnyje nustatyta tvarka ar stambaus projekto investicijų sutartis Investicijų įstatymo 157  straipsnyje nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-3159](../../pakeitimai/2024/XIV-3159.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20394
 
 Straipsnio pakeitimai:
 [Nr. XII-1396](../../pakeitimai/2015/XI-392--2015-03-01.md), 2014-12-09, paskelbta TAR 2014-12-18, i. k. 2014-19923
@@ -5508,3 +5511,8 @@ Lietuvos Respublikos įstatymo „Dėl užsieniečių teisinės padėties“ Nr.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-3065](../../pakeitimai/2024/XIV-2866.md), 2024-11-07, paskelbta TAR 2024-11-14, i. k. 2024-19823
 Lietuvos Respublikos įstatymo „Dėl užsieniečių teisinės padėties“ Nr. IX-2206 62, 63 ir 94 straipsnių pakeitimo įstatymas
+
+40.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-3159](../../pakeitimai/2024/XIV-3159.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20394
+Lietuvos Respublikos įstatymo „Dėl užsieniečių teisinės padėties“ Nr. IX-2206 1 ir 44 straipsnių pakeitimo įstatymas
