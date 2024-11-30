@@ -397,6 +397,15 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsniu:
 [Nr. XIII-890](../../pakeitimai/2017/XIII-890.md), 2017-12-14, paskelbta TAR 2017-12-28, i. k. 2017-21492
 
+122 straipsnis. Duomenų teikimas į Antstolių informacinę sistemą ir jų gavimas iš šios sistemos
+
+1. Užimtumo tarnyboje registruotam asmeniui, kuris paskutinius 6 mėnesius nedirbo pagal darbo sutartį arba darbo santykiams prilygintų teisinių santykių pagrindu, pradėjus dirbti pagal darbo sutartį arba darbo santykiams prilygintų teisinių santykių pagrindu, Užimtumo tarnyba Antstolių informacinėje sistemoje patikrina, ar asmens įsidarbinimo dieną antstoliai vykdė vykdomąsias bylas, kuriose šis asmuo yra skolininkas. Užimtumo tarnyba, nustačiusi, kad vykdomosios bylos buvo vykdomos, į Antstolių informacinę sistemą pateikia duomenis apie šio asmens įsidarbinimą.
+
+2. Šio straipsnio 1 dalyje nurodytu atveju asmens rašytiniu prašymu Užimtumo tarnyba pateikia jam Antstolių informacinės sistemos duomenis apie jo atžvilgiu vykdomas vykdomąsias bylas.
+
+Papildyta straipsniu:
+[Nr. XIV-2651](../../pakeitimai/2024/XIV-2651.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09689
+
 ANTRASIS SKIRSNIS
 UŽIMTUMO RĖMIMO POLITIKĄ FORMUOJANTYS, JOS ĮGYVENDINIMĄ ORGANIZUOJANTYS, KOORDINUOJANTYS IR KONTROLIUOJANTYS BEI JĄ ĮGYVENDINANTYS SUBJEKTAI IR JŲ KOMPETENCIJA
 
@@ -950,7 +959,9 @@ Straipsnio dalies pakeitimai:
 
 4) darbdavio įsipareigojimą įdarbinti trečiosios šalies pilietį pagal darbo sutartį ne trumpesniam negu 6 mėnesių laikotarpiui ir nustatyti visą darbo laiko normą, kai vertinama trečiosios šalies piliečio kvalifikacija ir darbo patirtis.
 
-6. Darbdavys, teikiantis įsipareigojimą įdarbinti trečiosios šalies pilietį, arba visi trečiosios šalies piliečio darbdaviai tuo atveju, kai su trečiosios šalies piliečiu ketinama sudaryti darbo keliems darbdaviams sutartį, turi atitikti įstatymo „Dėl užsieniečių teisinės padėties“ 44 straipsnio 8 dalyje nustatytas sąlygas, išskyrus atvejus, kai su darbdaviu sudaryta investicijų sutartis Investicijų įstatymo 131 straipsnyje nustatyta tvarka ar stambaus projekto investicijų sutartis Investicijų įstatymo 155 straipsnyje nustatyta tvarka.
+6. Darbdavys, teikiantis įsipareigojimą įdarbinti trečiosios šalies pilietį, arba visi trečiosios šalies piliečio darbdaviai tuo atveju, kai su trečiosios šalies piliečiu ketinama sudaryti darbo keliems darbdaviams sutartį, turi atitikti įstatymo „Dėl užsieniečių teisinės padėties“ 44 straipsnio 8 dalyje nustatytas sąlygas, išskyrus atvejus, kai su darbdaviu sudaryta investicijų sutartis Investicijų įstatymo 131 straipsnyje nustatyta tvarka ar stambaus projekto investicijų sutartis Investicijų įstatymo 157 straipsnyje nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-3158](../../pakeitimai/2024/XIV-2651--2024-12-01.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20393
 
 Straipsnio pakeitimai:
 [Nr. XIV-2785](../../pakeitimai/2024/XIV-2785.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11779
@@ -2338,3 +2349,13 @@ Lietuvos Respublikos užimtumo įstatymo Nr. XII-2470 6 straipsnio pakeitimo įs
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2901](../../pakeitimai/2024/XIV-2867.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13509
 Lietuvos Respublikos užimtumo įstatymo Nr. XII-2470 4 straipsnio pakeitimo įstatymas
+
+41.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-3036](../../pakeitimai/2024/XIV-2651--2024-12-01.md), 2024-10-17, paskelbta TAR 2024-10-24, i. k. 2024-18433
+Lietuvos Respublikos užimtumo įstatymo Nr. XII-2470 56 straipsnio pakeitimo įstatymas
+
+42.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-3158](../../pakeitimai/2024/XIV-2651--2024-12-01.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20393
+Lietuvos Respublikos užimtumo įstatymo Nr. XII-2470 30-1 straipsnio pakeitimo įstatymas
