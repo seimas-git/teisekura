@@ -142,6 +142,11 @@ Vidutinio laikotarpio tikslas turi būti nustatomas taip pat kaip ir Tarybos reg
 
 4. Vyriausybė, kitos institucijos ir įstaigos iki šio įstatymo įsigaliojimo priima šio įstatymo įgyvendinamuosius teisės aktus.
 
+5. Šio įstatymo 3 ir 6 straipsniai netaikomi rengiant Lietuvos Respublikos 2025–2027 metų biudžeto patvirtinimo įstatymo projektą, jį priimant, įgyvendinant priimtą įstatymą, vertinant ir kontroliuojant jo įgyvendinimą.
+
+Papildyta straipsnio dalimi:
+[Nr. XV-31](../pakeitimai/2024/XV-31.md), 2024-12-05, paskelbta TAR 2024-12-12, i. k. 2024-22083
+
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 Respublikos Prezidentė                                                                             Dalia Grybauskaitė
@@ -164,3 +169,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Konstitucinis įstatymas
 [Nr. XIV-1760](../pakeitimai/2022/XIV-1760.md), 2022-12-23, paskelbta TAR 2022-12-30, i. k. 2022-27575
 Lietuvos Respublikos Fiskalinės sutarties įgyvendinimo konstitucinio įstatymo Nr. XII-1289 1, 4 straipsnių pakeitimo ir Įstatymo papildymo priedu konstitucinis įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Konstitucinis įstatymas
+[Nr. XV-31](../pakeitimai/2024/XV-31.md), 2024-12-05, paskelbta TAR 2024-12-12, i. k. 2024-22083
+Lietuvos Respublikos fiskalinės sutarties įgyvendinimo konstitucinio įstatymo Nr. XII-1289 10 straipsnio pakeitimo konstitucinis įstatymas
