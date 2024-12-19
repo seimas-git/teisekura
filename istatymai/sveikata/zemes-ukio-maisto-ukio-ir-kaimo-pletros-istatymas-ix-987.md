@@ -144,7 +144,7 @@ ANTRASIS SKIRSNIS
 
 12) skatinti kooperatinių bendrovių (kooperatyvų) žemės ir maisto ūkyje, gamintojų grupių ir gamintojų organizacijų kūrimąsi ir veiklą;
 
-13) skatinti žemės ūkio inžinerinę plėtrą ir užtikrinti žemės ar miškų ūkio transporto priemonių atitikties įvertinimą.
+13) skatinti žemės ūkio inžinerinę plėtrą ir užtikrinti žemės ar miškų ūkio transporto priemonių atitikties įvertinimą;
 Papildyta straipsnio punktu:
 [Nr. XII-1922](../../pakeitimai/2015/XII-1729.md), 2015-06-30, paskelbta TAR 2015-07-07, i. k. 2015-11097
 
@@ -307,6 +307,10 @@ Straipsnio dalies pakeitimai:
 
 4. Valstybės ir Europos Sąjungos paramos lėšų naudojimo tvarką ir sąlygas nustato Žemės ūkio ministerija.
 
+41. Teikiant finansinę paramą, tik sutuoktiniai yra laikomi susijusiais asmenimis.
+Papildyta straipsnio dalimi:
+[Nr. XV-96](../../pakeitimai/2024/XIV-3115.md), 2024-12-19, paskelbta TAR 2024-12-23, i. k. 2024-23089
+
 5. Apie valstybės ir Europos Sąjungos paramos priemonių administravimo metu priimtą individualų administracinį aktą (sprendimą) asmeniui, kuriam šis individualus aktas (sprendimas) skirtas arba kurio teisėms ir pareigoms turi tiesioginį poveikį, ne vėliau kaip per 20 darbo dienų nuo šio individualus administracinio akto (sprendimo) priėmimo dienos yra pranešama raštu ir (arba) elektroniniu paštu ar per informacines sistemas, jeigu asmuo sutiko, kad informacija jam bus teikiama tokiu būdu.
 Papildyta straipsnio dalimi:
 [Nr. XI-1577](../../pakeitimai/2011/XI-1577.md), 2011-09-15, Žin., 2011, Nr. 119-5610 (2011-10-01), i. k. 1111010ISTA0XI-1577
@@ -407,12 +411,6 @@ Straipsnio dalies pakeitimai:
 4. Siekdamos viešai ir skaidriai naudoti valstybės ir Europos Sąjungos paramą, Vyriausybės ar žemės ūkio ministro įgaliotos institucijos ir įstaigos turi teisę skelbti paramos prašančių pareiškėjų ir paramos gavėjų sąrašus ir pinigų sumas, skirtas iš Lietuvos Respublikos valstybės biudžeto, Europos Sąjungos fondų ir (ar) kitų lėšų.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2061](../../pakeitimai/2023/XIV-2061.md), 2023-06-15, paskelbta TAR 2023-06-26, i. k. 2023-12741
-
-5. Siekdama sustiprinti žemės ūkio veiklos subjektų, parduodančių žalią pieną, derybines galias ir didinti pieno rinkos skaidrumą, valstybės įmonė Žemės ūkio duomenų centras turi teisę iš ūkio subjektų, teisės aktų nustatyta tvarka registruotų žalio pieno supirkimo ir (ar) perdirbimo veiklai plėtoti (toliau – žalio pieno pirkėjas), rinkti ir skelbti informaciją apie vidutines kalendorinio mėnesio žalio pieno pirkimo kainas pagal kiekvieną žalio pieno pirkėją, jas išskiriant pagal žalio pieno pristatymo būdą (žalias pienas pristatomas į žalio pieno supirkimo punktą, žalias pienas paimamas tiesiogiai iš žemės ūkio veiklos subjekto ūkio, žalias pienas pristatomas tiesiogiai į žalio pieno perdirbimo įmonę) ir (ar) pagal iš žemės ūkio veiklos subjekto perkamo žalio pieno kiekį. Šios informacijos rinkimo, naudojimo ir viešinimo tvarką nustato žemės ūkio ministras.
-Papildyta straipsnio dalimi:
-[Nr. XIV-461](../../pakeitimai/2021/XIV-461.md), 2021-06-29, paskelbta TAR 2021-07-07, i. k. 2021-15458
-Straipsnio dalies pakeitimai:
-[Nr. XIV-1296](../../pakeitimai/2022/XIV-1296.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15625
 
 Straipsnio pakeitimai:
 [Nr. XI-1577](../../pakeitimai/2011/XI-1577.md), 2011-09-15, Žin., 2011, Nr. 119-5610 (2011-10-01), i. k. 1111010ISTA0XI-1577
@@ -520,3 +518,13 @@ Lietuvos Respublikos žemės ūkio, maisto ūkio ir kaimo plėtros įstatymo Nr.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2222](../../pakeitimai/2023/XIV-2222.md), 2023-11-09, paskelbta TAR 2023-11-21, i. k. 2023-22368
 Lietuvos Respublikos žemės ūkio, maisto ūkio ir kaimo plėtros įstatymo Nr. IX-987 2, 4 straipsnių ir priedo pakeitimo įstatymas
+
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-3115](../../pakeitimai/2024/XIV-3115.md), 2024-11-12, paskelbta TAR 2024-11-20, i. k. 2024-20197
+Lietuvos Respublikos žemės ūkio, maisto ūkio ir kaimo plėtros įstatymo Nr. IX-987 2, 3, 4, 8, 10 ir 13 straipsnių pakeitimo įstatymas
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-96](../../pakeitimai/2024/XIV-3115.md), 2024-12-19, paskelbta TAR 2024-12-23, i. k. 2024-23089
+Lietuvos Respublikos žemės ūkio, maisto ūkio ir kaimo plėtros įstatymo Nr. IX-987 8 straipsnio pakeitimo įstatymas
