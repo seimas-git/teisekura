@@ -179,11 +179,12 @@ Papildyta straipsnio dalimi:
 Papildyta straipsnio dalimi:
 [Nr. XV-81](../../pakeitimai/2024/XIV-2803.md), 2024-12-19, paskelbta TAR 2024-12-23, i. k. 2024-23074
 
-39. Kitos šiame Įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžiamos Lietuvos Respublikos mokesčių administravimo įstatyme, Lietuvos Respublikos civiliniame kodekse, Lietuvos Respublikos baudžiamajame kodekse, Lietuvos Respublikos valstybinio socialinio draudimo įstatyme ir Lietuvos Respublikos sporto įstatyme, kiek tai neprieštarauja šiam Įstatymui (išskyrus Civilinio kodekso įsakmiai nurodytus atvejus).
+39. Kitos šiame Įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos mokesčių administravimo įstatyme, Pelno mokesčio įstatyme, Lietuvos Respublikos civiliniame kodekse, Lietuvos Respublikos baudžiamajame kodekse, finansų rinkas ir finansines paslaugas reglamentuojančiuose Lietuvos Respublikos įstatymuose bei Lietuvos Respublikos valstybinio socialinio draudimo įstatyme ir Lietuvos Respublikos sporto įstatyme, kiek tai neprieštarauja šiam Įstatymui (išskyrus Civilinio kodekso įsakmiai nurodytus atvejus).
 Papildyta straipsnio dalimi:
 [Nr. XIV-2803](../../pakeitimai/2024/XIV-2803.md), 2024-06-25, paskelbta TAR 2024-07-05, i. k. 2024-12619
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2863](../../pakeitimai/2024/XIV-2803.md), 2024-06-27, paskelbta TAR 2024-07-05, i. k. 2024-12648
+[Nr. XV-81](../../pakeitimai/2024/XIV-2803.md), 2024-12-19, paskelbta TAR 2024-12-23, i. k. 2024-23074
 
 Straipsnio pakeitimai:
 [Nr. IX-1973](../../pakeitimai/2004/IX-1973.md), 2004-01-22, Žin., 2004, Nr. 25-749 (2004-02-14)
