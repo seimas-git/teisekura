@@ -15,7 +15,9 @@ BENDROSIOS NUOSTATOS
 
 1 straipsnis. Įstatymo paskirtis ir taikymas
 
-1. Šis įstatymas nustato biudžetinių įstaigų darbuotojų, dirbančių pagal darbo sutartis (toliau – darbuotojai), darbo apmokėjimo sąlygas ir dydžius, darbuotojų pareigybių lygius ir grupes, kasmetinį veiklos vertinimą, skatinimą, materialines pašalpas, taip pat įstatymų pagrindais sudarytų komisijų (grupių, tarybų, Teisėjų garbės teismo, darbo arbitražo, Lietuvos mokslo tarybos valdybos ir ekspertų komitetų), finansuojamų iš valstybės ir savivaldybių biudžetų (toliau kartu – komisijos), pirmininkų, pirmininkų pavaduotojų ir narių (toliau – komisijų nariai) atlygį už darbą.
+1. Šis įstatymas nustato biudžetinių įstaigų darbuotojų, dirbančių pagal darbo sutartis, (toliau – darbuotojai) darbo apmokėjimo sąlygas ir dydžius, darbuotojų pareigybių lygius ir grupes, veiklos vertinimą, skatinimą, materialines pašalpas, taip pat įstatymų pagrindais sudarytų komisijų (grupių, tarybų, Teisėjų garbės teismo, darbo arbitražo, Lietuvos mokslo tarybos valdybos ir ekspertų komitetų), finansuojamų iš valstybės ir savivaldybių biudžetų, (toliau kartu – komisijos) pirmininkų, pirmininkų pavaduotojų ir narių (toliau – komisijų nariai) atlygį už darbą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-82](../../pakeitimai/2024/XIV-2865.md), 2024-12-19, paskelbta TAR 2024-12-23, i. k. 2024-23077
 
 2. Šis įstatymas netaikomas:
 
@@ -119,13 +121,16 @@ DARBO UŽMOKESTIS, DARBUOTOJŲ VERTINIMAS IR SKATINIMAS BEI MATERIALINĖS PAŠAL
 
 4) mokėjimas už darbą poilsio ir švenčių dienomis, nakties ir viršvalandinį darbą ar darbą, kai yra nukrypimų nuo normalių darbo sąlygų, budėjimą;
 
-5) kintamoji dalis, jeigu ji numatyta darbo apmokėjimo sistemoje ir skiriama darbuotojui šio įstatymo ir darbo apmokėjimo sistemos nustatyta tvarka, atsižvelgiant į jo praėjusių metų veiklos vertinimą, taip pat kitais darbo apmokėjimo sistemoje numatytais atvejais.
+5) kintamoji dalis, jeigu ji numatyta darbo apmokėjimo sistemoje ir skiriama darbuotojui šio įstatymo ir darbo apmokėjimo sistemos nustatyta tvarka, atsižvelgiant į jo veiklos vertinimą, taip pat kitais darbo apmokėjimo sistemoje numatytais atvejais.
 Straipsnio punkto pakeitimai:
 [Nr. XIV-2836](../../pakeitimai/2024/XIV-2836.md), 2024-06-25, paskelbta TAR 2024-07-05, i. k. 2024-12631
+[Nr. XV-82](../../pakeitimai/2024/XIV-2865.md), 2024-12-19, paskelbta TAR 2024-12-23, i. k. 2024-23077
 
 2. Už darbą poilsio ir švenčių dienomis, nakties ir viršvalandinį darbą ar darbą, kai yra nukrypimų nuo normalių darbo sąlygų, biudžetinių įstaigų darbuotojams mokama Lietuvos Respublikos darbo kodekso 144 straipsnio 1–5 ir 7 dalyse nustatyta tvarka. Už budėjimą darbuotojui mokama Darbo kodekso nustatyta tvarka.
 
-3. Kintamoji dalis, atsižvelgiant į praėjusių metų veiklos vertinimą, gali siekti iki 40 procentų pareiginės algos, o nacionalinių ir valstybinių kultūros ir meno įstaigų darbuotojams, kurie viešo spektaklio, koncerto ar kito renginio metu atlieka profesionaliojo scenos meno kūrinius ir kurių pareigybių sąrašą tvirtina kultūros ministras (toliau – nacionalinių ir valstybinių kultūros ir meno įstaigų atlikėjai), – iki 160 procentų pareiginės algos.
+3. Kintamoji dalis gali siekti iki 40 procentų pareiginės algos, o nacionalinių ir valstybinių kultūros ir meno įstaigų darbuotojams, kurie viešo spektaklio, koncerto ar kito renginio metu atlieka profesionaliojo scenos meno kūrinius ir kurių pareigybių sąrašą tvirtina kultūros ministras, (toliau – nacionalinių ir valstybinių kultūros ir meno įstaigų atlikėjai) – iki 160 procentų pareiginės algos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-82](../../pakeitimai/2024/XIV-2865.md), 2024-12-19, paskelbta TAR 2024-12-23, i. k. 2024-23077
 
 4. Kolektyvinėje sutartyje gali būti numatytos palankesnės apmokėjimo už darbą poilsio ir švenčių dienomis, nakties ir viršvalandinį darbą bei budėjimą sąlygos.
 
@@ -133,15 +138,18 @@ Straipsnio punkto pakeitimai:
 
 6 straipsnis. Pareiginė alga
 
-1. Biudžetinių įstaigų darbuotojų, išskyrus biudžetinių įstaigų vadovus, mokyklų vadovų pavaduotojus ugdymui, švietimo pagalbos įstaigų vadovų pavaduotojus, kurių darbas laikomas pedagoginiu, mokyklų ugdymą organizuojančių skyrių vedėjus, švietimo pagalbos įstaigų skyrių vedėjus, kurių darbas laikomas pedagoginiu, mokytojus (išskyrus trenerius), taip pat specialiuosius pedagogus, logopedus, surdopedagogus, tiflopedagogus, judesio korekcijos specialistus, karjeros specialistus, psichologų asistentus, psichologus, socialinius pedagogus, auklėtojus, koncertmeisterius, akompaniatorius (toliau – pagalbos mokiniui specialistai), pareiginė alga nustatoma iš darbo apmokėjimo sistemoje pareigybei nustatyto pareiginės algos koeficientų intervalo, kurio minimalūs pareiginės algos koeficientų dydžiai negali būti mažesni negu šio įstatymo 1 priede nustatyti koeficientų dydžiai ir mažesni negu 1,1 Vyriausybės patvirtintos minimaliosios mėnesinės algos (toliau – MMA), išskyrus darbininkus. Biudžetinių įstaigų vadovų, išskyrus mokyklų vadovus ir švietimo pagalbos įstaigų vadovus, pareiginė alga nustatoma iš šio įstatymo 1 priede nustatyto pareigybės pareiginės algos koeficientų intervalo, atsižvelgiant į savininko teises ir pareigas įgyvendinančios institucijos nustatytoje savo valdymo sričiai priskirtų biudžetinių įstaigų vadovų darbo apmokėjimo sistemoje numatytus pareiginės algos nustatymo kriterijus. Biudžetinės įstaigos darbuotojo pareiginės algos maksimalaus koeficiento dydis negali viršyti biudžetinės įstaigos vadovo pareiginės algos maksimalaus koeficiento dydžio, nustatyto šio įstatymo 1 priede arba kituose įstatymuose, išskyrus šio straipsnio 6 dalyje nustatytus atvejus.
+1. Biudžetinių įstaigų darbuotojų, išskyrus biudžetinių įstaigų vadovus, mokyklų vadovų pavaduotojus ugdymui, švietimo pagalbos įstaigų vadovų pavaduotojus, kurių darbas laikomas pedagoginiu, mokyklų ugdymą organizuojančių skyrių vedėjus, švietimo pagalbos įstaigų skyrių vedėjus, kurių darbas laikomas pedagoginiu, mokytojus (išskyrus aukšto meistriškumo sporto trenerius (toliau – treneriai)), taip pat specialiuosius pedagogus, logopedus, surdopedagogus, tiflopedagogus, judesio korekcijos specialistus, karjeros specialistus, psichologų asistentus, psichologus, socialinius pedagogus, auklėtojus, koncertmeisterius, akompaniatorius (toliau – pagalbos mokiniui specialistai), pareiginė alga nustatoma iš darbo apmokėjimo sistemoje pareigybei nustatyto pareiginės algos koeficientų intervalo, kurio minimalūs pareiginės algos koeficientų dydžiai negali būti mažesni negu šio įstatymo 1 priede nustatyti koeficientų dydžiai ir mažesni negu 1,1 Vyriausybės patvirtintos minimaliosios mėnesinės algos (toliau – MMA), išskyrus darbininkus. Biudžetinių įstaigų vadovų, išskyrus mokyklų vadovus ir švietimo pagalbos įstaigų vadovus, pareiginė alga nustatoma iš šio įstatymo 1 priede nustatyto pareigybės pareiginės algos koeficientų intervalo, atsižvelgiant į savininko teises ir pareigas įgyvendinančios institucijos nustatytoje savo valdymo sričiai priskirtų biudžetinių įstaigų vadovų darbo apmokėjimo sistemoje numatytus pareiginės algos nustatymo kriterijus. Biudžetinės įstaigos darbuotojo pareiginės algos maksimalaus koeficiento dydis negali viršyti biudžetinės įstaigos vadovo pareiginės algos maksimalaus koeficiento dydžio, nustatyto šio įstatymo 1 priede arba kituose įstatymuose, išskyrus šio straipsnio 6 dalyje nustatytus atvejus.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2836](../../pakeitimai/2024/XIV-2836.md), 2024-06-25, paskelbta TAR 2024-07-05, i. k. 2024-12631
+[Nr. XIV-2865](../../pakeitimai/2024/XIV-2865.md), 2024-06-27, paskelbta TAR 2024-07-05, i. k. 2024-12650
 
 2. Pareiginės algos koeficiento vienetas yra Lietuvos Respublikos pareiginės algos (atlyginimo) bazinio dydžio nustatymo ir asignavimų darbo užmokesčiui perskaičiavimo įstatyme nustatytas pareiginės algos (atlyginimo) bazinis dydis. Pareiginė alga apskaičiuojama pareiginės algos koeficientą dauginant iš pareiginės algos (atlyginimo) bazinio dydžio.
 
 3. Darbininkų pareiginė alga negali būti mažesnė negu MMA.
 
-4. A1 lygio pareigybių pareiginės algos koeficientai darbo apmokėjimo sistemoje didinami 20 procentų, palyginti su to paties lygmens (pakopos) pareigybėmis, kurioms nebūtinas magistro kvalifikacinis laipsnis (išskyrus biudžetinių įstaigų vadovus).
+4. A1 lygio pareigybių pareiginės algos koeficientai darbo apmokėjimo sistemoje didinami 20 procentų, palyginti su to paties lygmens (pakopos) pareigybėmis, kurių pagal pareigybės aprašymą priskirtoms funkcijoms atlikti magistro kvalifikacinio laipsnio nereikalaujama (išskyrus biudžetinių įstaigų vadovus).
+Straipsnio dalies pakeitimai:
+[Nr. XV-82](../../pakeitimai/2024/XIV-2865.md), 2024-12-19, paskelbta TAR 2024-12-23, i. k. 2024-23077
 
 5. Socialinių paslaugų srities darbuotojų šio įstatymo 1 priede nustatyti minimalūs pareiginės algos koeficientai didinami 21 procentu.
 
@@ -179,7 +187,9 @@ Straipsnio dalies pakeitimai:
 
 3) už įprastą darbo krūvį viršijančią veiklą, kai yra padidėjęs darbų mastas, atliekant pareigybės aprašyme nustatytas funkcijas, bet neviršijama nustatyta darbo laiko trukmė.
 
-2. Kiekviena priemoka, nurodyta šio straipsnio 1 dalyje, negali būti mažesnė kaip 10 procentų pareiginės algos, o jų suma negali viršyti 80 procentų pareiginės algos.
+2. Kiekviena priemoka, nurodyta šio straipsnio 1 dalyje, negali būti mažesnė kaip 10 procentų pareiginės algos, o jų suma negali viršyti 80 procentų pareiginės algos. Šios dalies nuostatos netaikomos mokytojams ir pagalbos mokiniui specialistams.
+Straipsnio dalies pakeitimai:
+[Nr. XV-82](../../pakeitimai/2024/XIV-2865.md), 2024-12-19, paskelbta TAR 2024-12-23, i. k. 2024-23077
 
 3. Priemokos dydį nustato darbuotoją į pareigas priimantis asmuo.
 
@@ -215,7 +225,9 @@ Straipsnio dalies pakeitimai:
 
 2) biudžetinės įstaigos vadovui ar darbuotojui gali būti taikomos šio įstatymo 10 straipsnio 2 dalyje nustatytos skatinimo priemonės, arba
 
-3) biudžetinės įstaigos darbuotojas (išskyrus biudžetinės įstaigos vadovą) gali būti perkeliamas į aukštesnes biudžetinės įstaigos darbuotojo pareigas toje pačioje biudžetinėje įstaigoje, jeigu jis atitinka šiai pareigybei keliamus reikalavimus ir jeigu toks perkėlimas neprieštarauja Lietuvos Respublikos viešųjų ir privačių interesų derinimo įstatymo 23 straipsniui (biudžetinės įstaigos darbuotojas gali būti perkeliamas į pareigas, dėl kurių turi būti rengiamas konkursas, tik jeigu tai atitinka Vyriausybės tvirtinamame pareigybių, dėl kurių rengiamas konkursas, sąraše nurodytas sąlygas) arba
+3) biudžetinės įstaigos darbuotojas (išskyrus biudžetinės įstaigos vadovą) gali būti perkeliamas į toje pačioje biudžetinėje įstaigoje esančias aukštesnes biudžetinės įstaigos darbuotojo pareigas, kurios įstaigos darbo apmokėjimo sistemoje priskirtos aukštesniam pareigybių lygmeniui (pakopai), jeigu jis atitinka šiai pareigybei keliamus reikalavimus ir jeigu toks perkėlimas neprieštarauja Lietuvos Respublikos viešųjų ir privačių interesų derinimo įstatymo 23 straipsniui (biudžetinės įstaigos darbuotojas gali būti perkeliamas į pareigas, dėl kurių turi būti rengiamas konkursas, tik jeigu tai atitinka Vyriausybės tvirtinamame pareigybių, dėl kurių rengiamas konkursas, sąraše nurodytas sąlygas), arba
+Straipsnio punkto pakeitimai:
+[Nr. XV-82](../../pakeitimai/2024/XIV-2865.md), 2024-12-19, paskelbta TAR 2024-12-23, i. k. 2024-23077
 
 4) biudžetinės įstaigos vadovui ar darbuotojui gali būti taikomos kitos biudžetinėje įstaigoje nustatytos skatinimo priemonės.
 
@@ -225,7 +237,9 @@ Straipsnio dalies pakeitimai:
 
 1) biudžetinės įstaigos vadovui ar darbuotojui, atsižvelgiant į darbo apmokėjimo sistemos nuostatas, gali būti nustatomas mažesnis pareiginės algos koeficientas, taikant ne mažiau kaip 0,06 ir ne daugiau kaip 0,18 mažesnį pareiginės algos koeficientą, tačiau ne mažesnį, negu nustatytas tos pareigybės minimalus pareiginės algos koeficientas, o mokyklos vadovui, jo pavaduotojui ugdymui, mokyklos ugdymą organizuojančio skyriaus vedėjui, švietimo pagalbos įstaigos vadovui, jo pavaduotojui ir švietimo pagalbos įstaigos skyriaus vedėjui, kurių darbas laikomas pedagoginiu, taikant 0,1 mažesnį pareiginės algos koeficientą, arba
 
-2) biudžetinės įstaigos vadovas ar darbuotojas gali būti perkeliamas į žemesnes pareigas toje pačioje biudžetinėje įstaigoje, jeigu tai neprieštarauja Viešųjų ir privačių interesų derinimo įstatymo 23 straipsniui (biudžetinės įstaigos darbuotojas gali būti perkeliamas į pareigas, dėl kurių turi būti rengiamas konkursas, tik jeigu tai atitinka Vyriausybės tvirtinamame pareigybių, dėl kurių rengiamas konkursas, sąraše nurodytas sąlygas) arba
+2) biudžetinės įstaigos vadovas ar darbuotojas gali būti perkeliamas į toje pačioje biudžetinėje įstaigoje esančias žemesnes pareigas, kurios įstaigos darbo apmokėjimo sistemoje priskirtos žemesniam pareigybių lygmeniui (pakopai), jeigu tai neprieštarauja Viešųjų ir privačių interesų derinimo įstatymo 23 straipsniui (biudžetinės įstaigos darbuotojas gali būti perkeliamas į pareigas, dėl kurių turi būti rengiamas konkursas, tik jeigu tai atitinka Vyriausybės tvirtinamame pareigybių, dėl kurių rengiamas konkursas, sąraše nurodytas sąlygas), arba
+Straipsnio punkto pakeitimai:
+[Nr. XV-82](../../pakeitimai/2024/XIV-2865.md), 2024-12-19, paskelbta TAR 2024-12-23, i. k. 2024-23077
 
 3) gali būti sudaromas ne trumpesnės negu 2 mėnesių ir ne ilgesnės negu 6 mėnesių trukmės biudžetinės įstaigos vadovo ar darbuotojo veiklos gerinimo planas. Jeigu, pasibaigus biudžetinės įstaigos darbuotojo veiklos gerinimo plano terminui, biudžetinės įstaigos darbuotojo veikla neeilinio vertinimo metu įvertinama kaip neatitinkanti lūkesčių, biudžetinės įstaigos darbuotojas gali būti atleidžiamas iš pareigų.
 
@@ -235,7 +249,9 @@ Straipsnio dalies pakeitimai:
 
 2) biudžetinės įstaigos darbuotojo prašymu nustatyti jam didesnį pareiginės algos koeficientą;
 
-3) biudžetinės įstaigos darbuotojo prašymu perkelti jį į aukštesnes (išskyrus biudžetinės įstaigos vadovo ar jo pavaduotojo) pareigas;
+3) biudžetinės įstaigos darbuotojo prašymu perkelti jį į toje pačioje biudžetinėje įstaigoje esančias aukštesnes (išskyrus biudžetinės įstaigos vadovo ar jo pavaduotojo) pareigas, kurios įstaigos darbo apmokėjimo sistemoje priskirtos aukštesniam pareigybių lygmeniui (pakopai);
+Straipsnio punkto pakeitimai:
+[Nr. XV-82](../../pakeitimai/2024/XIV-2865.md), 2024-12-19, paskelbta TAR 2024-12-23, i. k. 2024-23077
 
 4) jeigu biudžetinės įstaigos darbuotojo veikla buvo įvertinta kaip neatitinkanti lūkesčių ir buvo sudarytas jo veiklos gerinimo planas.
 
@@ -342,17 +358,20 @@ IR DARBUOTOJŲ minimalūs PAREIGINĖS ALGOS KOEFICIENTAI
  5.
  Specialistas
  A
- 0,67
+ 0,7
 
  B
- 0,62
+ 0,67
 
  6.
  Kvalifikuotas darbuotojas
  C
- 0,57
+ 0,64
 
 ____________________
+
+Priedo pakeitimai:
+[Nr. XV-82](../../pakeitimai/2024/XIV-2865.md), 2024-12-19, paskelbta TAR 2024-12-23, i. k. 2024-23077
 
 Lietuvos Respublikos
 biudžetinių įstaigų darbuotojų darbo apmokėjimo ir komisijų narių atlygio už darbą įstatymo
@@ -1368,3 +1387,13 @@ Lietuvos Respublikos valstybės ir savivaldybių įstaigų darbuotojų darbo apm
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2836](../../pakeitimai/2024/XIV-2836.md), 2024-06-25, paskelbta TAR 2024-07-05, i. k. 2024-12631
 Lietuvos Respublikos biudžetinių įstaigų darbuotojų darbo apmokėjimo ir komisijų narių atlygio už darbą įstatymo Nr. XIII-198 5 ir 6 straipsnių pakeitimo įstatymas
+
+22.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2865](../../pakeitimai/2024/XIV-2865.md), 2024-06-27, paskelbta TAR 2024-07-05, i. k. 2024-12650
+Lietuvos Respublikos biudžetinių įstaigų darbuotojų darbo apmokėjimo ir komisijų narių atlygio už darbą įstatymo Nr. XIII-198 6 straipsnio pakeitimo įstatymas
+
+23.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-82](../../pakeitimai/2024/XIV-2865.md), 2024-12-19, paskelbta TAR 2024-12-23, i. k. 2024-23077
+Lietuvos Respublikos biudžetinių įstaigų darbuotojų darbo apmokėjimo ir komisijų narių atlygio už darbą įstatymo Nr. XIII-198 1, 5, 6, 8, 9 straipsnių ir 1 ir 2 priedų pakeitimo įstatymas
