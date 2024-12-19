@@ -1702,17 +1702,17 @@ Straipsnio dalies pakeitimai:
 
 5. Pareiginės algos koeficientai yra šie:
 
-1) instituto direktoriaus – 1,78–3,17;
+1) instituto direktoriaus – 1,92–3,42;
 
-2) instituto mokslinio sekretoriaus – 1,34–2,55;
+2) instituto mokslinio sekretoriaus – 1,45–2,75;
 
-3) vyriausiojo mokslo darbuotojo – 1,53–2,75;
+3) vyriausiojo mokslo darbuotojo – 1,65–2,97;
 
-4) vyresniojo mokslo darbuotojo – 1,34–2,14;
+4) vyresniojo mokslo darbuotojo – 1,45–2,31;
 
-5) mokslo darbuotojo, mokslininko stažuotojo – 1,34–1,63;
+5) mokslo darbuotojo, mokslininko stažuotojo – 1,45–1,76;
 
-6) jaunesniojo mokslo darbuotojo – 1,27–1,51.
+6) jaunesniojo mokslo darbuotojo – 1,37–1,63.
 
 Straipsnio dalies pakeitimai:
 [Nr. XIII-969](../../pakeitimai/2017/XIII-969.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21727
@@ -1721,6 +1721,7 @@ Straipsnio dalies pakeitimai:
 [Nr. XIV-723](../../pakeitimai/2021/XIV-654.md), 2021-12-07, paskelbta TAR 2021-12-15, i. k. 2021-25841
 [Nr. XIV-1542](../../pakeitimai/2022/XIV-654--2023-01-01.md), 2022-11-17, paskelbta TAR 2022-11-29, i. k. 2022-24192
 [Nr. XIV-2275](../../pakeitimai/2023/XIV-654--2024-01-01.md), 2023-11-21, paskelbta TAR 2023-11-30, i. k. 2023-23060
+[Nr. XV-84](../../pakeitimai/2024/XV-84.md), 2024-12-19, paskelbta TAR 2024-12-23, i. k. 2024-23079
 
 6. Instituto direktoriaus pavaduotojų pareiginės algos koeficientai nustatomi 10–20 procentų mažesni už jų instituto direktoriui nustatytą pareiginės algos koeficientą.
 
@@ -2884,3 +2885,13 @@ Lietuvos Respublikos mokslo ir studijų įstatymo Nr. XI-242 10 straipsnio pakei
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-86](../../pakeitimai/2024/XIV-2585--2025-01-01.md), 2024-12-19, paskelbta TAR 2024-12-23, i. k. 2024-23081
 Lietuvos Respublikos mokslo ir studijų įstatymo Nr. XI-242 72-1 straipsnio pakeitimo įstatymas
+
+72.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-84](../../pakeitimai/2024/XV-84.md), 2024-12-19, paskelbta TAR 2024-12-23, i. k. 2024-23079
+Lietuvos Respublikos mokslo ir studijų įstatymo Nr. XI-242 72-1 straipsnio pakeitimo įstatymas
+
+73.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-85](../../pakeitimai/2024/XV-84.md), 2024-12-19, paskelbta TAR 2024-12-23, i. k. 2024-23080
+Lietuvos Respublikos mokslo ir studijų įstatymo Nr. XI-242 4, 10, 11, 15, 27, 28, 35, 38, 39, 48, 52, 53, 56, 58, 60, 65, 66, 67, 69, 71, 72, 72-1, 73, 75-3, 77, 85 straipsnių pakeitimo ir Įstatymo papildymo 64-1 straipsniu įstatymo Nr. XIV-1257 29 straipsnio pakeitimo įstatymas
