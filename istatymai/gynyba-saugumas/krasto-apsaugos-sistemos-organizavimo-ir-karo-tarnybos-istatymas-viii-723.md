@@ -4202,3 +4202,8 @@ Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įs
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2740](../../pakeitimai/2024/XIV-2740.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11578
 Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo Nr. VIII-723 2, 10, 10-1, 11, 13, 21, 36, 47, 60, 63, 64, 65 ir 68 straipsnių pakeitimo įstatymas
+
+52.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-78](../../pakeitimai/2024/XV-78.md), 2024-12-19, paskelbta TAR 2024-12-23, i. k. 2024-23071
+Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo Nr. VIII-723 pakeitimo įstatymo Nr. XIV-2368 36 straipsnio pakeitimo įstatymas
