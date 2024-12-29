@@ -57,9 +57,10 @@ Papildyta straipsnio dalimi:
 Papildyta straipsnio dalimi:
 [Nr. XIV-291](../../pakeitimai/2021/XIV-291.md), 2021-05-13, paskelbta TAR 2021-05-27, i. k. 2021-11759
 
-7. Finansų įstaigos – Lietuvos Respublikos finansų įstaigų įstatyme apibrėžtos kredito įstaigos ir finansų įmonės, Lietuvos Respublikos mokėjimo įstaigų įstatyme apibrėžtos mokėjimo įstaigos, Lietuvos Respublikos elektroninių pinigų ir elektroninių pinigų įstaigų įstatyme apibrėžtos elektroninių pinigų įstaigos, Lietuvos Respublikos valiutos keityklos operatorių įstatyme apibrėžti valiutos keityklos operatoriai, 2020 m. spalio 7 d. Europos Parlamento ir Tarybos reglamente (ES) 2020/1503 dėl Europos sutelktinio finansavimo paslaugų verslui teikėjų, kuriuo iš dalies keičiamas Reglamentas (ES) 2017/1129 ir Direktyva (ES) 2019/1937, apibrėžti sutelktinio finansavimo paslaugų teikėjai, įsteigti Lietuvos Respublikoje, Lietuvos Respublikos vartojimo kredito įstatyme ir Lietuvos Respublikos su nekilnojamuoju turtu susijusio kredito įstatyme apibrėžti tarpusavio skolinimo platformų operatoriai, Lietuvos Respublikos draudimo įstatyme apibrėžtos draudimo įmonės, vykdančios gyvybės draudimo veiklą, ir draudimo brokerių įmonės, vykdančios su gyvybės draudimu susijusią draudimo tarpininkavimo veiklą, taip pat investicinės kintamojo kapitalo bendrovės ir informuotiesiems investuotojams skirti kolektyvinio investavimo subjektai ir tik šiuos subjektus valdančios valdymo įmonės; šių užsienio finansų įstaigų filialai, įsteigti Lietuvos Respublikoje, taip pat elektroninių pinigų įstaigos ir mokėjimo įstaigos, kurių buveinė yra kitoje Europos Sąjungos valstybėje narėje, teikiančios paslaugas Lietuvos Respublikoje per tarpininkus, fizinius ar juridinius asmenis.
+7. Finansų įstaigos – Lietuvos Respublikos finansų įstaigų įstatyme apibrėžtos kredito įstaigos ir finansų įmonės, Lietuvos Respublikos mokėjimo įstaigų įstatyme apibrėžtos mokėjimo įstaigos, Lietuvos Respublikos elektroninių pinigų ir elektroninių pinigų įstaigų įstatyme apibrėžtos elektroninių pinigų įstaigos, Lietuvos Respublikos valiutos keityklos operatorių įstatyme apibrėžti valiutos keityklos operatoriai, 2020 m. spalio 7 d. Europos Parlamento ir Tarybos reglamente (ES) 2020/1503 dėl Europos sutelktinio finansavimo paslaugų verslui teikėjų, kuriuo iš dalies keičiamas Reglamentas (ES) 2017/1129 ir Direktyva (ES) 2019/1937, apibrėžti sutelktinio finansavimo paslaugų teikėjai, įsteigti Lietuvos Respublikoje, Lietuvos Respublikos vartojimo kredito įstatyme ir Lietuvos Respublikos su nekilnojamuoju turtu susijusio kredito įstatyme apibrėžti tarpusavio skolinimo platformų operatoriai, Lietuvos Respublikos draudimo įstatyme apibrėžtos draudimo įmonės, vykdančios gyvybės draudimo veiklą, ir draudimo brokerių įmonės, vykdančios su gyvybės draudimu susijusią draudimo tarpininkavimo veiklą, taip pat investicinės kintamojo kapitalo bendrovės ir informuotiesiems investuotojams skirti kolektyvinio investavimo subjektai ir tik šiuos subjektus valdančios valdymo įmonės; šių užsienio finansų įstaigų filialai, įsteigti Lietuvos Respublikoje, taip pat elektroninių pinigų įstaigos ir mokėjimo įstaigos, kurių buveinė yra kitoje Europos Sąjungos valstybėje narėje ir kurios teikia paslaugas Lietuvos Respublikoje per tarpininkus, fizinius ar juridinius asmenis, taip pat kriptoturto paslaugų teikėjai.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-831](../../pakeitimai/2021/XIV-831.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27723
+[Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
 
 8. Netenka galios 2021-06-03.
 Straipsnio dalies pakeitimai:
@@ -112,7 +113,21 @@ Straipsnio dalies pakeitimai:
 
 1) vieno banko (korespondento) kitam bankui (respondentui) teikiamos banko paslaugos, įskaitant einamosios arba kitų įsipareigojimų sąskaitos ir susijusių paslaugų, pavyzdžiui, pinigų valdymo, tarptautinių lėšų pervedimų, čekių tarpuskaitos, perleidžiamųjų sąskaitų ir užsienio valiutos keitimo, teikimą;
 
-2) finansų įstaigų tarpusavio santykiai, įskaitant atvejus, kai korespondento įstaiga teikia panašias paslaugas respondento įstaigai, ir santykius, užmegztus vertybinių popierių sandorių arba lėšų pervedimo tikslais.
+2) finansų įstaigų tarpusavio santykiai, įskaitant atvejus, kai korespondento įstaiga teikia panašias paslaugas respondento įstaigai, ir santykius, užmegztus vertybinių popierių sandorių arba lėšų pervedimo tikslais, arba santykius, užmegztus kriptoturto operacijų ar kriptoturto pervedimų tikslu.
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
+
+121. Kriptoturtas – kaip apibrėžta 2023 m. gegužės 31 d. Europos Parlamento ir Tarybos reglamento (ES) 2023/1114 dėl kriptoturto rinkų, kuriuo iš dalies keičiami reglamentai (ES) Nr. 1093/2010 bei (ES) Nr. 1095/2010 ir direktyvos 2013/36/ES bei (ES) 2019/1937, 3 straipsnio 1 dalies 5 punkte, išskyrus kriptoturtą, priskiriamą prie Reglamento (ES) 2023/1114 2 straipsnio 2–4 dalyse nurodytų kategorijų arba pagal kitus kriterijus laikomą lėšomis.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
+
+122. Kriptoturto adresas – viešuoju raktu iš raidžių, skaitmenų ir (ar) simbolių blokų grandinėje sugeneruojamas adresas (sąskaita), pagal kurį blokų grandinė priskiria kriptoturtą savininkui ar gavėjui.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
+
+123. Kriptoturto paslaugų teikėjas – Reglamento (ES) 2023/1114 3 straipsnio 1 dalies 15 punkte apibrėžtas subjektas, teikiantis vieną ar daugiau kriptoturto paslaugų, kaip jos apibrėžtos Reglamento (ES) 2023/1114 3 straipsnio 1 dalies 16 punkte, išskyrus konsultacijų dėl kriptoturto teikimą, kaip nurodyta Reglamento (ES) 2023/1114 3 straipsnio 1 dalies 16 punkto h papunktyje.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
 
 13. Nacionalinis pinigų plovimo ir teroristų finansavimo rizikos vertinimas – šiame įstatyme nustatytų institucijų, atsakingų už pinigų plovimo ir (ar) teroristų finansavimo prevencijos priemonių įgyvendinimą, koordinuotai ir periodiškai atliekamas valstybėje esančios pinigų plovimo ir teroristų finansavimo rizikos ir jos lygio nustatymas ir vertinimas.
 
@@ -180,6 +195,10 @@ Papildyta straipsnio dalimi:
 18. Politiškai pažeidžiami (paveikiami) asmenys – fiziniai asmenys, kuriems yra arba buvo patikėtos svarbios viešosios pareigos, ir jų artimieji šeimos nariai arba artimi pagalbininkai.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1442](../../pakeitimai/2018/XIII-1442.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11755
+
+181. Saviprieglobis adresas – kaip apibrėžta Reglamento (ES) 2023/1113 3 straipsnio 20 punkte.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
 
 19. Svarbios viešosios pareigos – pareigos Lietuvos Respublikoje, Europos Sąjungoje, tarptautinėse ar užsienio valstybių institucijose:
 
@@ -249,23 +268,36 @@ Straipsnio pakeitimai:
 
 4 straipsnis. Už pinigų plovimo ir (ar) teroristų finansavimo prevenciją atsakingų institucijų pareigos
 
-1. Lietuvos bankas patvirtina kredito įstaigoms, elektroninių pinigų įstaigoms, mokėjimo įstaigoms, valiutos keityklos operatoriams, sutelktinio finansavimo paslaugų teikėjams, tarpusavio skolinimo platformų operatoriams, draudimo įmonėms, vykdančioms gyvybės draudimo veiklą, draudimo brokerių įmonėms, vykdančioms su gyvybės draudimu susijusią draudimo tarpininkavimo veiklą, finansų maklerio įmonėms, valdymo įmonėms, investicinėms bendrovėms, depozitoriumui ir užsienio valstybių šioje dalyje nurodytų subjektų filialams, įsteigtiems Lietuvos Respublikoje, taip pat elektroninių pinigų įstaigoms ir mokėjimo įstaigoms, kurių buveinė yra kitoje valstybėje narėje, teikiančioms paslaugas Lietuvos Respublikoje per tarpininkus, fizinius ar juridinius asmenis, skirtus nurodymus, kuriais siekiama užkirsti kelią pinigų plovimui ir (ar) teroristų finansavimui, prižiūri šių subjektų veiklą, susijusią su pinigų plovimo ir (ar) teroristų finansavimo prevencijos priemonių įgyvendinimu, konsultuoja šiuos subjektus šioje dalyje nurodytų nurodymų įgyvendinimo klausimais.
+1. Lietuvos bankas nustato kredito įstaigoms, elektroninių pinigų įstaigoms, mokėjimo įstaigoms, valiutos keityklos operatoriams, sutelktinio finansavimo platformų operatoriams arba sutelktinio finansavimo paslaugų teikėjams, tarpusavio skolinimo platformų operatoriams, draudimo įmonėms, vykdančioms gyvybės draudimo veiklą, draudimo brokerių įmonėms, vykdančioms su gyvybės draudimu susijusią draudimo tarpininkavimo veiklą, finansų maklerio įmonėms, valdymo įmonėms, investicinėms bendrovėms, depozitoriumui ir užsienio valstybių šioje dalyje nurodytų subjektų filialams, įsteigtiems Lietuvos Respublikoje, taip pat elektroninių pinigų įstaigoms ir mokėjimo įstaigoms, kurių buveinė yra kitoje valstybėje narėje ir kurios teikia paslaugas Lietuvos Respublikoje per tarpininkus, fizinius ar juridinius asmenis, kriptoturto paslaugų teikėjams skirtus nurodymus, kuriais siekiama užkirsti kelią pinigų plovimui ir (ar) teroristų finansavimui, prižiūri šių subjektų veiklą, susijusią su pinigų plovimo ir (ar) teroristų finansavimo prevencijos priemonių įgyvendinimu, konsultuoja šiuos subjektus šioje dalyje nurodytų nurodymų įgyvendinimo klausimais. Kriptoturto paslaugų teikėjams skirti nurodymai nustatomi suderinus su Finansinių nusikaltimų tyrimo tarnyba.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-831](../../pakeitimai/2021/XIV-831.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27723
+[Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
 
-2. Kultūros paveldo departamentas patvirtina asmenims, kurie verčiasi ūkine komercine veikla, susijusia su prekyba kilnojamosiomis kultūros vertybėmis ir (ar) antikvariniais daiktais, skirtus nurodymus, kuriais siekiama užkirsti kelią pinigų plovimui ir (ar) teroristų finansavimui, prižiūri šių subjektų veiklą, susijusią su pinigų plovimo ir (ar) teroristų finansavimo prevencijos priemonių įgyvendinimu, konsultuoja šiuos subjektus šioje dalyje nurodytų nurodymų įgyvendinimo klausimais.
+2. Kultūros paveldo departamentas nustato asmenims, kurie verčiasi ūkine komercine veikla, susijusia su prekyba kilnojamosiomis kultūros vertybėmis ir (ar) antikvariniais daiktais, skirtus nurodymus, kuriais siekiama užkirsti kelią pinigų plovimui ir (ar) teroristų finansavimui, prižiūri šių subjektų veiklą, susijusią su pinigų plovimo ir (ar) teroristų finansavimo prevencijos priemonių įgyvendinimu, konsultuoja šiuos subjektus šioje dalyje nurodytų nurodymų įgyvendinimo klausimais.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
 
 3. Lošimų priežiūros tarnyba priima azartinius lošimus ir loterijas organizuojančioms bendrovėms skirtus nurodymus, kuriais siekiama užkirsti kelią pinigų plovimui ir (ar) teroristų finansavimui, prižiūri šių bendrovių veiklą, susijusią su pinigų plovimo ir (ar) teroristų finansavimo prevencijos priemonių įgyvendinimu, konsultuoja šias bendroves šioje dalyje nurodytų nurodymų įgyvendinimo klausimais.
 
-4. Lietuvos advokatūra patvirtina advokatams ir advokatų padėjėjams skirtus nurodymus, kuriais siekiama užkirsti kelią pinigų plovimui ir (ar) teroristų finansavimui, prižiūri advokatų ir advokatų padėjėjų veiklą, susijusią su pinigų plovimo ir (ar) teroristų finansavimo prevencijos priemonių įgyvendinimu, konsultuoja advokatus ir advokatų padėjėjus šioje dalyje nurodytų nurodymų įgyvendinimo klausimais.
+4. Lietuvos advokatūra nustato advokatams ir advokatų padėjėjams skirtus nurodymus, kuriais siekiama užkirsti kelią pinigų plovimui ir (ar) teroristų finansavimui, prižiūri advokatų ir advokatų padėjėjų veiklą, susijusią su pinigų plovimo ir (ar) teroristų finansavimo prevencijos priemonių įgyvendinimu, konsultuoja advokatus ir advokatų padėjėjus šioje dalyje nurodytų nurodymų įgyvendinimo klausimais.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
 
-5. Lietuvos notarų rūmai patvirtina notarams, notarų atstovams ir teisę atlikti notarinius veiksmus turintiems asmenims skirtus nurodymus, kuriais siekiama užkirsti kelią pinigų plovimui ir (ar) teroristų finansavimui, prižiūri notarų veiklą, susijusią su pinigų plovimo ir (ar) teroristų finansavimo prevencijos priemonių įgyvendinimu, konsultuoja notarus, notarų atstovus ir teisę atlikti notarinius veiksmus turinčius asmenis šioje dalyje nurodytų nurodymų įgyvendinimo klausimais.
+5. Lietuvos notarų rūmai nustato notarams, notarų atstovams ir teisę atlikti notarinius veiksmus turintiems asmenims skirtus nurodymus, kuriais siekiama užkirsti kelią pinigų plovimui ir (ar) teroristų finansavimui, prižiūri notarų veiklą, susijusią su pinigų plovimo ir (ar) teroristų finansavimo prevencijos priemonių įgyvendinimu, konsultuoja notarus, notarų atstovus ir teisę atlikti notarinius veiksmus turinčius asmenis šioje dalyje nurodytų nurodymų įgyvendinimo klausimais.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
 
-6. Lietuvos auditorių rūmai patvirtina auditoriams skirtus nurodymus, kuriais siekiama užkirsti kelią pinigų plovimui ir (ar) teroristų finansavimui, prižiūri auditorių veiklą, susijusią su pinigų plovimo ir (ar) teroristų finansavimo prevencijos priemonių įgyvendinimu, konsultuoja auditorius šioje dalyje nurodytų nurodymų įgyvendinimo klausimais.
+6. Lietuvos auditorių rūmai nustato auditoriams skirtus nurodymus, kuriais siekiama užkirsti kelią pinigų plovimui ir (ar) teroristų finansavimui, prižiūri auditorių veiklą, susijusią su pinigų plovimo ir (ar) teroristų finansavimo prevencijos priemonių įgyvendinimu, konsultuoja auditorius šioje dalyje nurodytų nurodymų įgyvendinimo klausimais.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
 
-7. Lietuvos antstolių rūmai patvirtina antstoliams ir antstolio atstovams skirtus nurodymus, kuriais siekiama užkirsti kelią pinigų plovimui ir (ar) teroristų finansavimui, prižiūri antstolių ir antstolio atstovų veiklą, susijusią su pinigų plovimo ir (ar) teroristų finansavimo prevencijos priemonių įgyvendinimu, konsultuoja antstolius ir antstolio atstovus šioje dalyje nurodytų nurodymų įgyvendinimo klausimais.
+7. Lietuvos antstolių rūmai nustato antstoliams ir antstolio atstovams skirtus nurodymus, kuriais siekiama užkirsti kelią pinigų plovimui ir (ar) teroristų finansavimui, prižiūri antstolių ir antstolio atstovų veiklą, susijusią su pinigų plovimo ir (ar) teroristų finansavimo prevencijos priemonių įgyvendinimu, konsultuoja antstolius ir antstolio atstovus šioje dalyje nurodytų nurodymų įgyvendinimo klausimais.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
 
-8. Lietuvos prabavimo rūmai patvirtina asmenims, kurie verčiasi ūkine komercine veikla, susijusia su prekyba brangakmeniais ir (ar) tauriaisiais metalais, skirtus nurodymus, kuriais siekiama užkirsti kelią pinigų plovimui ir (ar) teroristų finansavimui, prižiūri šių subjektų veiklą, susijusią su pinigų plovimo ir (ar) teroristų finansavimo prevencijos priemonių įgyvendinimu, konsultuoja šiuos subjektus šioje dalyje nurodytų nurodymų įgyvendinimo klausimais.
+8. Lietuvos prabavimo rūmai nustato asmenims, kurie verčiasi ūkine komercine veikla, susijusia su prekyba brangakmeniais ir (ar) tauriaisiais metalais, skirtus nurodymus, kuriais siekiama užkirsti kelią pinigų plovimui ir (ar) teroristų finansavimui, prižiūri šių subjektų veiklą, susijusią su pinigų plovimo ir (ar) teroristų finansavimo prevencijos priemonių įgyvendinimu, konsultuoja šiuos subjektus šioje dalyje nurodytų nurodymų įgyvendinimo klausimais.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
 
 9. Finansinių nusikaltimų tyrimo tarnyba patvirtina kitiems subjektams, nenurodytiems šio straipsnio 1–8 dalyse, skirtus nurodymus, kuriais siekiama užkirsti kelią pinigų plovimui ir (ar) teroristų finansavimui, prižiūri finansų įstaigų ir kitų įpareigotųjų subjektų veiklą, susijusią su pinigų plovimo ir (ar) teroristų finansavimo prevencija, teikia jiems metodinę pagalbą. Virtualiųjų valiutų keityklų operatoriams ir depozitinių virtualiųjų piniginių operatoriams skirti nurodymai, kuriais siekiama užkirsti kelią pinigų plovimui ir (ar) teroristų finansavimui, tvirtinami suderinus su Lietuvos banku ir Lietuvos Respublikos finansų ministerija.
 Straipsnio dalies pakeitimai:
@@ -391,7 +423,7 @@ Papildyta straipsniu:
 
 Finansinių nusikaltimų tyrimo tarnyba turi teisę:
 
-1) gauti iš šio įstatymo 4 straipsnio 1–8 dalyse nurodytų institucijų, kitų valstybės institucijų (toliau šiame straipsnyje – institucijos), finansų įstaigų, kitų įpareigotųjų subjektų, išskyrus advokatus ar advokatų padėjėjus, kai jie vertina savo kliento teisinę padėtį arba gina savo klientą, arba atstovauja jam teismo procese ar dėl jo, įskaitant teikiamas konsultacijas dėl teismo proceso pradėjimo arba jo vengimo, reikalingus duomenis ir dokumentus apie pinigines operacijas ar operacijas virtualiąja valiuta ir sandorius, kitą informaciją, reikalingą šio įstatymo nustatytoms funkcijoms ir uždaviniams vykdyti;
+1) gauti iš šio įstatymo 4 straipsnio 1–8 dalyse nurodytų institucijų, kitų valstybės institucijų (toliau šiame straipsnyje – institucijos), finansų įstaigų, kitų įpareigotųjų subjektų, išskyrus advokatus ar advokatų padėjėjus, kai jie vertina savo kliento teisinę padėtį arba gina savo klientą, arba atstovauja jam teismo procese ar dėl jo, įskaitant teikiamas konsultacijas dėl teismo proceso pradėjimo arba jo vengimo, reikalingus duomenis ir dokumentus apie pinigines operacijas ar sandorius arba kriptoturto operacijas ar sandorius arba operacijas virtualiąja valiuta ar sandorius, kitą informaciją, reikalingą šio įstatymo nustatytoms funkcijoms ir uždaviniams vykdyti;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
 [Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
@@ -477,7 +509,9 @@ PINIGŲ PLOVIMO IR (AR) TERORISTŲ FINANSAVIMO PREVENCIJOS PRIEMONĖS
 
 4) vykdydami pinigų perlaidų grynaisiais pinigais paslaugas, kai siunčiamų ar gaunamų pinigų suma viršija 600 eurų ar ją atitinkančią sumą užsienio valiuta;
 
-5) vykdydami ir priimdami pinigų pervedimus – vadovaudamiesi 2015 m. gegužės 20 d. Europos Parlamento ir Tarybos reglamentu (ES) 2015/847 dėl informacijos, teikiamos pervedant lėšas, kuriuo panaikinamas Reglamentas (EB) Nr. 1781/2006, nuostatomis;
+5) vykdydami ir priimdami pinigų pervedimus – vadovaudamiesi Reglamento (ES) 2023/1113 nuostatomis;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
 
 6) prieš atlikdami virtualiosios valiutos keitimo operacijas ar sandorius virtualiąja valiuta lėšomis, kurių suma lygi arba viršija 700 eurų ar ją atitinkančią sumą užsienio ar virtualiąja valiuta, arba prieš įnešdami į depozitinę virtualiųjų valiutų piniginę arba iš jos išimdami virtualiąją valiutą, kurios suma lygi arba viršija 700 eurų arba ją atitinkančią sumą užsienio ar virtualiąja valiuta, nesvarbu, ar sandoris sudaromas atliekant vieną ar kelias tarpusavyje susijusias operacijas (virtualiosios valiutos vertė nustatoma piniginės operacijos atlikimo ar sandorio sudarymo momentu), išskyrus atvejus, kai kliento ir naudos gavėjo tapatybė jau yra nustatyta;
 Papildyta straipsnio punktu:
@@ -566,7 +600,9 @@ Papildyta straipsnio punktu:
 Straipsnio punkto pakeitimai:
 [Nr. XIV-1374](../../pakeitimai/2022/XIV-1374.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15464
 
-10) per parą atlieka kelias virtualiosios valiutos įgijimo iš pirminį virtualiosios valiutos siūlymą (ICO) vykdančio asmens operacijas, kurių suma lygi arba viršija 3 000 eurų arba ją atitinkančią sumą virtualiąja valiuta.
+10) Neteko galios nuo 2024-12-30
+Straipsnio punkto naikinimas:
+[Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
 Papildyta straipsnio punktu:
 [Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
 
@@ -616,9 +652,11 @@ Straipsnio dalies naikinimas:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
 
-211. Virtualiųjų valiutų keityklos operatoriui ir depozitinių virtualiųjų valiutų piniginių operatoriui draudžiama atidaryti anonimines sąskaitas ar sąskaitas akivaizdžiai fiktyviais vardais, taip pat atidaryti sąskaitas ar kitaip pradėti dalykinius santykius nepareikalavus kliento tapatybę patvirtinančių duomenų arba kilus pagrįstam įtarimui, kad šiuose dokumentuose įrašyti duomenys yra netikri ar suklastoti.
+211. Virtualiųjų valiutų keityklos operatoriui, depozitinių virtualiųjų valiutų piniginių operatoriui ir kriptoturto paslaugų teikėjui draudžiama atidaryti anonimines sąskaitas ar sąskaitas akivaizdžiai fiktyviais vardais, taip pat atidaryti sąskaitas ar kitaip pradėti dalykinius santykius nepareikalavus kliento tapatybę patvirtinančių duomenų arba kilus pagrįstam įtarimui, kad kliento tapatybę patvirtinančiuose dokumentuose įrašyti duomenys yra netikri ar suklastoti.
 Papildyta straipsnio dalimi:
 [Nr. XIV-1374](../../pakeitimai/2022/XIV-1374.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15464
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
 
 22. Jeigu kliento tapatybės nustatymo metu finansų įstaigai ar kitam įpareigotajam subjektui kyla įtarimų, kad atliekama pinigų plovimo ir (ar) teroristų finansavimo veika, o tolesnis kliento ir naudos gavėjo tapatybės nustatymo procesas klientui gali sukelti įtarimų, kad informacija apie jį gali būti perduota kompetentingoms teisėsaugos institucijoms, finansų įstaigos ir kiti įpareigotieji subjektai gali netęsti kliento ir naudos gavėjo tapatybės nustatymo proceso ir nepradėti dalykinių santykių su klientu. Šiais atvejais informacija perduodama Finansinių nusikaltimų tyrimo tarnybai šio įstatymo 16 straipsnyje nustatyta tvarka.
 
@@ -847,7 +885,11 @@ Straipsnio dalies pakeitimai:
 
 4) kai sandoriai ar dalykiniai santykiai atliekami su pagal Finansinių veiksmų darbo grupės kovai su pinigų plovimu ir teroristų finansavimu skelbiamus valstybių, turinčių rimtų trūkumų dėl pinigų plovimo ir (ar) teroristų finansavimo prevencijos ir šių nusikaltimų užkardymo, sąrašus nustatytose didelės rizikos trečiosiose valstybėse gyvenančiais fiziniais asmenimis ar ten įsteigtais juridiniais asmenimis;
 
-5) jeigu pagal finansų įstaigų ar kitų įpareigotųjų subjektų nustatytas rizikos vertinimo ir valdymo procedūras nustatoma didesnė pinigų plovimo ir (ar) teroristų finansavimo rizika. Vertinant pinigų plovimo ir (ar) teroristų finansavimo rizikas, privalu vertinti šio straipsnio 10 dalyje nurodytus galimos didesnės pinigų plovimo ir (ar) teroristų finansavimo rizikos veiksnius.
+5) jeigu pagal finansų įstaigų ar kitų įpareigotųjų subjektų nustatytas rizikos vertinimo ir valdymo procedūras nustatoma didesnė pinigų plovimo ir (ar) teroristų finansavimo rizika. Vertinant pinigų plovimo ir (ar) teroristų finansavimo rizikas, privalu vertinti šio straipsnio 10 dalyje nurodytus galimos didesnės pinigų plovimo ir (ar) teroristų finansavimo rizikos veiksnius;
+
+6) kai pradedami tarptautiniai korespondentiniai santykiai, apimantys kriptoturto paslaugas, kaip apibrėžta Reglamento (ES) 2023/1114 3 straipsnio 1 dalies 16 punkte, išskyrus šio punkto h papunktyje nurodytą paslaugą, su Europos Sąjungoje neįsisteigusiu ir panašias paslaugas, įskaitant Reglamento (ES) 2023/1114 3 straipsnio 1 dalies 16 punkto j papunktyje nurodytą paslaugą, teikiančiu subjektu respondentu.
+Papildyta straipsnio punktu:
+[Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
 
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
@@ -866,6 +908,29 @@ Straipsnio dalies pakeitimai:
 
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
+
+21. Jeigu tarptautiniai korespondentiniai santykiai apima kriptoturto paslaugas, kaip apibrėžta Reglamento (ES) 2023/1114 3 straipsnio 1 dalies 16 punkte, išskyrus šio punkto h papunktyje nurodytą paslaugą, su Europos Sąjungoje neįsisteigusiu ir panašias paslaugas, įskaitant Reglamento (ES) 2023/1114 3 straipsnio 1 dalies 16 punkto j papunktyje nurodytą paslaugą, teikiančiu subjektu respondentu, užmegzdami verslo santykius su tokiu subjektu, kriptoturto paslaugų teikėjai turi:
+
+1) nustatyti, ar subjektas respondentas yra licencijuotas ar registruotas;
+
+2) surinkti pakankamai informacijos apie subjektą respondentą, kad visiškai suprastų subjekto respondento veiklos pobūdį ir remdamiesi viešai prieinama informacija nustatytų subjekto respondento reputaciją bei priežiūros kokybę;
+
+3) įvertinti subjekto respondento taikomus pinigų plovimo ir (ar) teroristų finansavimo prevencijos kontrolės mechanizmus;
+
+4) prieš užmegzdami naujus tarptautinius korespondentinius santykius gauti vyresniojo vadovo pritarimą;
+
+5) dokumentuoti kiekvienos tarptautinių korespondentinių santykių šalies pareigas;
+
+6) kiek tai susiję su perleidžiamosiomis kriptoturto sąskaitomis, įsitikinti, kad subjektas respondentas tinkamai atliko kliento tapatybės nustatymo veiksmus (įskaitant tai, ar patikrino klientų, turinčių tiesioginę prieigą prie subjekto korespondento sąskaitų, tapatybę, atliko kitus kliento tapatybės nustatymo veiksmus) ir kad kriptoturto paslaugų teikėjas, gavęs subjekto korespondento prašymą, gali jam pateikti atitinkamus duomenis kliento tapatybei nustatyti;
+
+7) atsižvelgdami į pagal šį straipsnį surinktą informaciją, taikyti papildomas priemones, nustatytas pagal kriptoturto paslaugų teikėjo vidaus politiką rizikai, susijusiai su subjektu respondentu, sumažinti.
+
+Papildyta straipsnio dalimi:
+[Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
+
+22. Jeigu kriptoturto paslaugų teikėjai nusprendžia nutraukti tarptautinius korespondentinius santykius dėl priežasčių, susijusių su pinigų plovimo ir teroristų finansavimo prevencijos politika, savo sprendimą jie dokumentuoja ir registruoja.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
 
 3. Atlikdami sustiprintą kliento tapatybės nustatymą, kai sandoriai ar dalykiniai santykiai atliekami su politiškai pažeidžiamais (paveikiamais) asmenimis, finansų įstaigos ir kiti įpareigotieji subjektai privalo:
 
@@ -1182,49 +1247,46 @@ Jeigu klientas vengia arba atsisako finansų įstaigai ar kitam įpareigotajam s
 
 19 straipsnis. Informacijos saugojimas
 
-1. Finansų įstaigos ir kiti įpareigotieji subjektai privalo tvarkyti šio įstatymo 16 straipsnio 1 dalyje nurodytų pranešimų bei įtartinų piniginių operacijų ir sandorių registracijos žurnalą.
+1. Finansų įstaigos ir kiti įpareigotieji subjektai privalo pildyti šio įstatymo 16 straipsnio 1 dalyje nurodytų pranešimų bei įtartinų piniginių operacijų ir sandorių registracijos žurnalą.
 
-2. Finansų įstaigos privalo tvarkyti šio įstatymo 9 straipsnio 1 dalies 2–5 punktuose nurodytų kliento atliktų piniginių operacijų žurnalą, išskyrus atvejus, kai finansų įstaigos klientas yra kita finansų įstaiga arba kitos Europos Sąjungos valstybės narės finansų įstaiga.
+2. Finansų įstaigos privalo pildyti šio įstatymo 9 straipsnio 1 dalies 2–5 punktuose nurodytų kliento atliktų piniginių operacijų žurnalą, išskyrus atvejus, kai finansų įstaigos klientas yra kita finansų įstaiga arba kitos Europos Sąjungos valstybės narės finansų įstaiga.
 
-3. Asmenys, kurie verčiasi ūkine komercine veikla, apimančia prekybą brangakmeniais, tauriaisiais metalais, kilnojamosiomis kultūros vertybėmis, antikvariniais daiktais ar kitu turtu, kurio vertė lygi arba viršija 10 000 eurų ar ją atitinkančią sumą užsienio valiuta, jeigu atsiskaitoma grynaisiais pinigais, privalo tvarkyti šio įstatymo 9 straipsnio 3 dalyje nurodytų piniginių operacijų žurnalą.
+3. Asmenys, kurie verčiasi ūkine komercine veikla, apimančia prekybą brangakmeniais, tauriaisiais metalais, kilnojamosiomis kultūros vertybėmis, antikvariniais daiktais ar kitu turtu, kurio vertė lygi 10 000 eurų ar ją atitinkančiai sumai užsienio valiuta arba ją viršija, jeigu atsiskaitoma grynaisiais pinigais, privalo pildyti šio įstatymo 9 straipsnio 3 dalyje nurodytų piniginių operacijų žurnalą.
 
-4. Azartinius lošimus organizuojančios bendrovės privalo tvarkyti šio įstatymo 9 straipsnio 9 dalyje nurodytų asmenų, operacijų ir sandorių registracijos žurnalą.
+4. Azartinius lošimus organizuojančios bendrovės privalo pildyti šio įstatymo 9 straipsnio 9 dalyje nurodytų asmenų, operacijų ir sandorių registracijos žurnalą.
 
-5. Loterijas organizuojančios bendrovės privalo tvarkyti šio įstatymo 9 straipsnio 10 dalyje nurodytų asmenų, operacijų ir sandorių registracijos žurnalą.
+5. Loterijas organizuojančios bendrovės privalo pildyti šio įstatymo 9 straipsnio 10 dalyje nurodytų asmenų, operacijų ir sandorių registracijos žurnalą.
 
-6. Lietuvos advokatūra privalo tvarkyti advokatų ar advokatų padėjėjų praneštų jų klientų įtartinų sandorių registracijos žurnalą.
+6. Lietuvos advokatūra privalo pildyti advokatų ar advokatų padėjėjų praneštų jų klientų įtartinų sandorių registracijos žurnalą.
 
-61. Virtualiųjų valiutų keityklų operatoriai ir depozitinių virtualiųjų valiutų piniginių operatoriai privalo tvarkyti šio įstatymo 9 straipsnio 1 dalies 2–6 punktuose nurodytų kliento atliktų piniginių operacijų registracijos žurnalą.
-Papildyta straipsnio dalimi:
-[Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
+7. Virtualiųjų valiutų keityklų operatoriai, depozitinių virtualiųjų valiutų piniginių operatoriai ir kriptoturto paslaugų teikėjai privalo pildyti šio įstatymo 9 straipsnio 1 dalies 2–5 punktuose nurodytų kliento atliktų piniginių operacijų registracijos žurnalą.
 
-7. Finansų įstaigos ir kiti įpareigotieji subjektai, išskyrus šio straipsnio 3, 4, 5 ir 6 dalyse nurodytus subjektus, taip pat privalo tvarkyti šio įstatymo 20 straipsnio 1, 2, 3 ir 31 dalyse nurodytų piniginių operacijų registracijos žurnalą.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
+8. Finansų įstaigos ir kiti įpareigotieji subjektai, išskyrus šio straipsnio 3, 4, 5 ir 6 dalyse nurodytus subjektus, taip pat privalo pildyti šio įstatymo 20 straipsnio 1, 2 ir 3 dalyse nurodytų piniginių ir kriptoturto operacijų registracijos žurnalą.
 
-8. Finansų įstaigos ir kiti įpareigotieji subjektai privalo tvarkyti klientų, su kuriais sandoriai ar dalykiniai santykiai buvo nutraukti šio įstatymo 18 straipsnyje nurodytomis aplinkybėmis ar kitomis su pinigų plovimo ir (ar) teroristų finansavimo prevencijos tvarkos pažeidimais susijusiomis aplinkybėmis, registracijos žurnalą.
+9. Finansų įstaigos ir kiti įpareigotieji subjektai privalo pildyti klientų, su kuriais sandoriai ar dalykiniai santykiai buvo nutraukti šio įstatymo 18 straipsnyje nurodytomis aplinkybėmis ar kitomis su pinigų plovimo ir (ar) teroristų finansavimo prevencijos tvarkos pažeidimais susijusiomis aplinkybėmis, registracijos žurnalą.
 
-9. Registracijos žurnalų duomenys popierine forma arba elektroninėje laikmenoje saugomi 8 metus nuo sandorių ar dalykinių santykių su klientu pabaigos dienos. Registracijos žurnalų tvarkymo taisykles nustato Finansinių nusikaltimų tyrimo tarnybos direktorius.
+10. Registracijos žurnalų duomenys popierine forma arba elektroninėje laikmenoje saugomi 8 metus nuo sandorių ar dalykinių santykių su klientu pabaigos dienos. Registracijos žurnalų pildymo taisykles nustato Finansinių nusikaltimų tyrimo tarnybos direktorius.
 
-10. Kliento tapatybę patvirtinančių dokumentų kopijos, naudos gavėjo tapatybės duomenys, išmokos gavėjo tapatybės duomenys, tiesioginio vaizdo perdavimo (tiesioginės vaizdo transliacijos) įrašas, kiti duomenys, gauti kliento tapatybės nustatymo metu, sąskaitų ir (ar) sutarčių dokumentai (dokumentų originalai arba elektroninės formos dokumentai, išsaugoti elektronine forma vadovaujantis Popierinių dokumentų atrankos ir jų išsaugojimo elektronine forma tvarkos aprašu) turi būti saugomi 8 metus nuo sandorių ar dalykinių santykių su klientu pabaigos dienos.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
+11. Kliento tapatybę patvirtinančių dokumentų kopijos, naudos gavėjo tapatybės duomenys, išmokos gavėjo tapatybės duomenys, tiesioginio vaizdo perdavimo (tiesioginės vaizdo transliacijos) įrašas, kiti duomenys, gauti nustatant kliento tapatybę, sąskaitų ir (ar) sutarčių dokumentai (dokumentų originalai arba elektroninės formos dokumentai, išsaugoti elektronine forma vadovaujantis Popierinių dokumentų atrankos ir jų išsaugojimo elektronine forma tvarkos aprašu) turi būti saugomi 8 metus nuo sandorių ar dalykinių santykių su klientu pabaigos dienos.
 
-11. Dalykinių santykių su klientu korespondencija turi būti saugoma 5 metus nuo sandorių ar dalykinių santykių su klientu pabaigos dienos popierine forma arba elektroninėje laikmenoje.
+12. Dalykinių santykių su klientu korespondencija turi būti saugoma 5 metus nuo sandorių ar dalykinių santykių su klientu pabaigos dienos popierine forma arba elektroninėje laikmenoje.
 
-12. Piniginę operaciją ar sandorį patvirtinantys dokumentai ir duomenys ar kiti juridinę galią turintys dokumentai ir duomenys, susiję su piniginių operacijų atlikimu ar sandorių sudarymu, turi būti saugomi 8 metus nuo piniginės operacijos atlikimo ar sandorio sudarymo dienos.
+13. Piniginę operaciją ar sandorį patvirtinantys dokumentai ir duomenys ar kiti juridinę galią turintys dokumentai ir duomenys, susiję su piniginių operacijų atlikimu ar sandorių sudarymu, turi būti saugomi 8 metus nuo piniginės operacijos atlikimo ar sandorio sudarymo dienos.
 
-13. Raštai, kuriais įforminami šio įstatymo 17 straipsnyje nurodyti tyrimo rezultatai, saugomi 5 metus popierine forma arba elektroninėje laikmenoje.
+14. Raštai, kuriais įforminami šio įstatymo 17 straipsnyje nurodyti tyrimo rezultatai, saugomi 5 metus popierine forma arba elektroninėje laikmenoje.
 
-131. Virtualiųjų valiutų keityklų operatoriai ir depozitinių virtualiųjų valiutų piniginių operatoriai informaciją, pagal kurią virtualiosios valiutos adresą galima susieti su virtualiosios valiutos savininko tapatybe, privalo saugoti šio straipsnio 10 dalyje nustatytą terminą.
-Papildyta straipsnio dalimi:
-[Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
+15. Virtualiųjų valiutų keityklų operatoriai, depozitinių virtualiųjų valiutų piniginių operatoriai ir kriptoturto paslaugų teikėjai informaciją, pagal kurią virtualiosios valiutos ar kriptoturto adresą galima susieti su virtualiosios valiutos ar kriptoturto savininko tapatybe, privalo saugoti šio straipsnio 11 dalyje nustatytą terminą.
 
-14. Saugojimo terminai gali būti papildomai pratęsti ne ilgiau kaip 2 metams, kai yra motyvuotas kompetentingos institucijos nurodymas.
+16. Saugojimo terminai gali būti papildomai pratęsti ne ilgiau kaip 2 metams, kai yra motyvuotas kompetentingos institucijos nurodymas.
+
+Straipsnio pakeitimai:
+[Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
 
 20 straipsnis. Informacijos pateikimas Finansinių nusikaltimų tyrimo tarnybai
 
-1. Finansų įstaigos, atliekančios piniginę operaciją, privalo kliento tapatybę patvirtinančius duomenis ir informaciją apie atliktą piniginę operaciją pateikti Finansinių nusikaltimų tyrimo tarnybai, jeigu kliento vienkartinės operacijos su grynaisiais pinigais arba kelių tarpusavyje susijusių operacijų su grynaisiais pinigais suma lygi arba viršija 15 000 eurų ar ją atitinkančią sumą užsienio valiuta.
+1. Finansų įstaigos, atliekančios piniginę ar kriptoturto operaciją, privalo kliento tapatybę patvirtinančius duomenis ir informaciją apie atliktą piniginę ar kriptoturto operaciją pateikti Finansinių nusikaltimų tyrimo tarnybai, jeigu kliento vienkartinės operacijos su grynaisiais pinigais ar kriptoturtu arba kelių tarpusavyje susijusių operacijų su grynaisiais pinigais ar kriptoturtu suma lygi 15 000 eurų ar ją atitinkančiai sumai užsienio valiuta arba ją viršija.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
 
 2. Notarai, notaro atstovai ar teisę atlikti notarinius veiksmus turintys asmenys ir antstoliai ar antstolio atstovai privalo kliento tapatybę patvirtinančius duomenis ir informaciją apie kliento sudarytą sandorį pranešti Finansinių nusikaltimų tyrimo tarnybai, jeigu pagal sandorį gaunama ar mokama grynųjų pinigų suma lygi arba viršija 15 000 eurų ar ją atitinkančią sumą užsienio valiuta.
 
@@ -1326,6 +1388,10 @@ Straipsnio dalies pakeitimai:
 51. Elektroninių pinigų įstaigos ir mokėjimo įstaigos įsteigtas ar paskirtas pagrindinis kontaktinis asmuo atlieka Reglamento (ES) 2018/1108 4 ir 5 straipsniuose nustatytas funkcijas.
 Papildyta straipsnio dalimi:
 [Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
+
+52. Kriptoturto paslaugų teikėjai, kurių buveinė yra kitoje valstybėje narėje ir kurie teikia paslaugas Lietuvos Respublikoje per tarpininkus, fizinius ar juridinius asmenis, privalo Lietuvos Respublikoje įsteigti arba paskirti kontaktinį asmenį, kurio pareiga – Lietuvos banko ir Finansinių nusikaltimų tyrimo tarnybos prašymu teikti dokumentus ir informaciją, susijusius su pinigų plovimo ir (ar) teroristų finansavimo prevencija. Apie kontaktinį asmenį ne vėliau kaip per 14 darbo dienų nuo šio asmens įsteigimo ar paskyrimo dienos turi būti raštu pranešta Lietuvos bankui ir Finansinių nusikaltimų tyrimo tarnybai.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
 
 6. Finansų įstaigos ir kiti įpareigotieji subjektai privalo įdiegti vidines sistemas, leidžiančias saugiais kanalais ir užtikrinant visapusišką užklausų konfidencialumą skubiai reaguoti į Finansinių nusikaltimų tyrimo tarnybos paklausimus dėl šiame įstatyme nurodytos informacijos pateikimo, ir užtikrinti šios informacijos pateikimą per 14 darbo dienų nuo paklausimo gavimo (jeigu šiame įstatyme tam tikrais atvejais nustatyti trumpesni informacijos pateikimo Finansinių nusikaltimų tyrimo tarnybai terminai, tokia informacija turi būti pateikiama per trumpesnius terminus).
 
@@ -1650,6 +1716,19 @@ Straipsnio dalies pakeitimai:
 
 7. Finansų įstaigų ir kitų įpareigotųjų subjektų rizikos, susijusios su pinigų plovimu ir (arba) teroristų finansavimu, valdymas turi būti neatskiriama bendros rizikos valdymo sistemos dalis. Finansų įstaigos ir kiti įpareigotieji subjektai, atsižvelgdami į savo veiklos mastą ir pobūdį, turi įdiegti procedūras ir sistemas, skirtas pinigų plovimo ir (ar) teroristų finansavimo rizikai nustatyti, vertinti bei valdyti, ir veiksmingas šios rizikos mažinimo priemones.
 
+8. Kriptoturto paslaugų teikėjai turi nustatyti ir įvertinti pinigų plovimo ir teroristų finansavimo riziką, susijusią su kriptoturto pervedimu į saviprieglobį adresą ar iš jo, ir turi būti nusistatę šios rizikos valdymo vidaus politikos priemones, procedūras ir kontrolės priemones, kurių bent viena būtų:
+
+1) kriptoturto pervedimo į saviprieglobį adresą ar iš jo iniciatoriaus ar naudos gavėjo tapatybės arba tokio iniciatoriaus ar naudos gavėjo tikrojo savininko tapatybės nustatymas ir patikrinimas (galima pasikliauti trečiųjų asmenų turima informacija);
+
+2) reikalavimas pateikti papildomą informaciją apie pervesto į saviprieglobį adresą ar iš jo kriptoturto kilmę ir paskirties vietą;
+
+3) nuolatinė kriptoturto pervedimų į saviprieglobį adresą ar iš jo stebėsena;
+
+4) kitos pinigų plovimo ir teroristų finansavimo rizikos, taip pat tikslinių finansinių sankcijų bei su ginklų platinimo finansavimu susijusių tikslinių finansinių sankcijų neįgyvendinimo ir vengimo rizikos valdymo priemonės.
+
+Papildyta straipsnio dalimi:
+[Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
+
 PENKTASIS SKIRSNIS
 FINANSŲ ĮSTAIGŲ IR KITŲ ĮPAREIGOTŲJŲ SUBJEKTŲ PRIEŽIŪRA
 
@@ -1819,9 +1898,10 @@ Papildyta straipsnio punktu:
 Papildyta straipsnio punktu:
 [Nr. XIV-2543](../../pakeitimai/2024/XIV-2543.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07537
 
-2. Finansinių nusikaltimų tyrimo tarnyba taiko šio straipsnio 1 dalies 1–6, 8, 9 ir 10 punktuose nurodytas poveikio priemones.
+2. Finansinių nusikaltimų tyrimo tarnyba taiko šio straipsnio 1 dalies 1–6, 8 ir 9 punktuose nurodytas poveikio priemones.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2543](../../pakeitimai/2024/XIV-2543.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07537
+[Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
 
 3. Lietuvos bankas taiko šio straipsnio 1 dalies 1–7 punktuose nurodytas poveikio priemones.
 
@@ -1850,6 +1930,13 @@ Straipsnio dalies naikinimas:
 11. Priežiūros institucija turi teisę taikyti vieną ar kelias poveikio priemones.
 
 12. Finansų įstaigų ir kitų įpareigotųjų subjektų darbuotojams ir juridinių asmenų vadovams, išskyrus šio įstatymo 39 straipsnio 2 dalyje ir 40 straipsnio 2 dalyje nurodytus asmenis, už šiame įstatyme nustatytų reikalavimų pažeidimus taikoma Lietuvos Respublikos administracinių nusižengimų kodekse nustatyta atsakomybė.
+
+361 straipsnis. Poveikio priemonių taikymas asmenims, pažeidusiems Reglamento (ES) 2023/1113 nuostatas
+
+Mokėjimo paslaugų teikėjams ir kriptoturto paslaugų teikėjams, pažeidusiems Reglamento (ES) 2023/1113 nuostatas, mutatis mutandis taikomi šio įstatymo 36–42 straipsniai.
+
+Papildyta straipsniu:
+[Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
 
 37 straipsnis. Poveikio priemonių taikymo tvarka
 
@@ -2103,7 +2190,9 @@ BAIGIAMOSIOS NUOSTATOS
 
 5) taikomas sustiprintas kliento tapatybės nustatymo priemones pagal šio įstatymo 14 straipsnio 42 dalį ir procedūras, taikomas pagal šio įstatymo 141 straipsnį;
 
-6) pagal šio įstatymo 25 straipsnio 2 dalį pateiktą informaciją apie patikos paslaugų teikėjų skaičių ir jų ypatumus;
+6) pagal šio įstatymo 25 straipsnio 3 dalį pateiktą informaciją apie patikos paslaugų teikėjų skaičių ir jų ypatumus;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
 
 7) priežiūros institucijų pavadinimus, adresus, kontaktinius duomenis (telefonų numerius, elektroninio pašto adresus).
 
@@ -2133,17 +2222,24 @@ priedas
 
 1. 2009 m. rugsėjo 16 d. Europos Parlamento ir Tarybos direktyva 2009/110/EB dėl elektroninių pinigų įstaigų steigimosi, veiklos ir riziką ribojančios priežiūros, iš dalies keičianti direktyvas 2005/60/EB ir 2006/48/EB ir panaikinanti Direktyvą 2006/46/EB, su paskutiniais pakeitimais, padarytais 2015 m. lapkričio 25 d. Europos Parlamento ir Tarybos direktyva (ES) 2015/2366.
 
-2. 2015 m. gegužės 20 d. Europos Parlamento ir Tarybos reglamentas (ES) 2015/847 dėl informacijos, teikiamos pervedant lėšas, ir kuriuo panaikinamas Reglamentas (EB) Nr. 1781/2006, su paskutiniais pakeitimais, padarytais 2019 m. gruodžio 27 d. Europos Parlamento ir Tarybos reglamentu (ES) 2019/2175.
+2. Neteko galios nuo 2024-12-30
+Punkto naikinimas:
+[Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
 
-3. 2015 m. gegužės 20 d. Europos Parlamento ir Tarybos direktyva (ES) 2015/849 dėl finansų sistemos naudojimo pinigų plovimui ir teroristų finansavimui prevencijos, kuria iš dalies keičiamas Europos Parlameno ir Tarybos reglamentas (ES) Nr. 648/2012 ir panaikinama Europos Parlamento ir Tarybos direktyva 2005/60/EB bei Komisijos direktyva 2006/70/EB, su paskutiniais pakeitimais, padarytais 2019 m. gruodžio 18 d. Europos Parlamento ir Tarybos direktyva (ES) 2019/2177.
+3. 2015 m. gegužės 20 d. Europos Parlamento ir Tarybos direktyva (ES) 2015/849 dėl finansų sistemos naudojimo pinigų plovimui ir teroristų finansavimui prevencijos, kuria iš dalies keičiamas Europos Parlameno ir Tarybos reglamentas (ES) Nr. 648/2012 ir panaikinama Europos Parlamento ir Tarybos direktyva 2005/60/EB bei Komisijos direktyva 2006/70/EB, su paskutiniais pakeitimais, padarytais 2023 m. gegužės 31 d. Europos Parlamento ir Tarybos reglamentu (ES) 2023/1113.
 Punkto pakeitimai:
 [Nr. XIV-555](../../pakeitimai/2021/XIV-555.md), 2021-09-30, paskelbta TAR 2021-10-08, i. k. 2021-21223
+[Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
 
 4. 2018 m. gegužės 7 d. Europos Komisijos deleguotasis reglamentas (ES) 2018/1108, kuriuo Europos Parlamento ir Tarybos direktyva (ES) 2015/849 papildoma elektroninių pinigų išleidėjų ir mokėjimo paslaugų teikėjų pagrindinių kontaktinių punktų skyrimo kriterijų techniniais reguliavimo standartais ir jų funkcijas reglamentuojančiomis taisyklėmis.
 
 5. 2018 m. spalio 23 d. Europos Parlamento ir Tarybos reglamentas (ES) 2018/1672 dėl į Sąjungą įvežamų arba iš jos išvežamų grynųjų pinigų kontrolės, kuriuo panaikinamas Reglamentas (EB) Nr. 1889/2005.
 
 6. 2019 m. birželio 20 d. Europos Parlamento ir Tarybos direktyva (ES) 2019/1153, kuria nustatomos taisyklės dėl paprastesnio finansinės ir kitos informacijos naudojimo tam tikrų nusikalstamų veikų prevencijos, nustatymo, tyrimo ir baudžiamojo persekiojimo už jas tikslais ir kuria panaikinamas Tarybos sprendimas 2000/642/TVR.
+
+7. 2023 m. gegužės 31 d. Europos Parlamento ir Tarybos reglamentas (ES) 2023/1113 dėl informacijos, teikiamos pervedant lėšas ir tam tikrą kriptoturtą, kuriuo iš dalies keičiama Direktyva (ES) 2015/849.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
 
 Priedo pakeitimai:
 [Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
