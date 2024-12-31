@@ -14,7 +14,9 @@ BENDROSIOS NUOSTATOS
 
 1. Šis įstatymas nustato alternatyviųjų degalų naudojimo transporto sektoriuje plėtrą Lietuvos Respublikoje, siekiant įgyvendinti valstybės transporto, energetikos ir klimato kaitos politikos strateginius tikslus.
 
-2. Šio įstatymo tikslas – mažinti transporto sektoriaus poveikį klimato kaitai ir aplinkos oro taršai, siekiant, kad 2030 metais atsinaujinančių energijos išteklių dalis transporto sektoriuje, palyginti su bendruoju galutiniu energijos suvartojimu transporto sektoriuje, sudarytų ne mažiau kaip 15 procentų.
+2. Šio įstatymo tikslas – mažinti transporto sektoriaus poveikį klimato kaitai ir aplinkos oro taršai, siekiant, kad 2030 metais atsinaujinančių energijos išteklių dalis transporto sektoriuje, palyginti su bendruoju galutiniu energijos suvartojimu transporto sektoriuje, sudarytų ne mažiau kaip 15 procentų. Šiuo įstatymu taip pat siekiama, kad, nesukeliant ekosistemų degradacijos pavojaus, iki 2030 metų naftos degalų suvartojimas kelių transporte, palyginti su naftos degalų suvartojimu 2021 metais, sumažėtų ne mažiau kaip 39 procentais.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2966](../../pakeitimai/2024/XIV-2966.md), 2024-08-13, paskelbta TAR 2024-08-23, i. k. 2024-14756
 
 3. Šio straipsnio 2 dalyje numatyto tikslo siekiama nuosekliai didinant transporto sektoriaus energijos šaltinių įvairovę, nustatant įpareigojimus degalų tiekėjams dėl degalų iš atsinaujinančių energijos išteklių tiekimo, didinant pažangiųjų biodegalų naudojimo mastą, skatinant elektros energijos naudojimą transporte, vykdant alternatyviųjų degalų infrastruktūros plėtrą, didinant netaršių transporto priemonių, registruojamų Lietuvos Respublikoje, skaičių ir nustatant reikalavimus, keliamus viešiesiems pirkimams, atliekamiems transporto sektoriuje.
 
@@ -98,7 +100,9 @@ Straipsnio dalies pakeitimai:
 
 37. Transporto priemonių kategorijos suprantamos taip, kaip jos apibrėžtos 2018 m. gegužės 30 d. Europos Parlamento ir Tarybos reglamente (ES) 2018/858 dėl motorinių transporto priemonių ir jų priekabų bei tokioms transporto priemonėms skirtų sistemų, komponentų ir atskirų techninių mazgų patvirtinimo ir rinkos priežiūros, kuriuo iš dalies keičiami reglamentai (EB) Nr. 715/2007 ir (EB) Nr. 595/2009 bei panaikinama Direktyva 2007/46/EB.
 
-38. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Akcizų įstatyme, Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatyme, Lietuvos Respublikos energetikos įstatyme, Lietuvos Respublikos gamtinių dujų įstatyme, Lietuvos Respublikos kelių įstatyme, Lietuvos Respublikos muitinės įstatyme, Lietuvos Respublikos transporto veiklos pagrindų įstatyme, Lietuvos Respublikos vidaus vandenų transporto kodekse ir kituose teisės aktuose, reglamentuojančiuose transporto ir energetikos sektorių veiklą.
+38. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Akcizų įstatyme, Lietuvos Respublikos aplinkos apsaugos įstatyme, Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatyme, Lietuvos Respublikos energetikos įstatyme, Lietuvos Respublikos gamtinių dujų įstatyme, Lietuvos Respublikos kelių įstatyme, Lietuvos Respublikos muitinės įstatyme, Lietuvos Respublikos transporto veiklos pagrindų įstatyme, Lietuvos Respublikos vidaus vandenų transporto kodekse ir kituose teisės aktuose, reglamentuojančiuose transporto ir energetikos sektorių veiklą.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2966](../../pakeitimai/2024/XIV-2966.md), 2024-08-13, paskelbta TAR 2024-08-23, i. k. 2024-14756
 
 ANTRASIS SKIRSNIS
 ALTERNATYVIŲJŲ DEGALŲ NAUDOJIMO TRANSPORTO SEKTORIUJE VALSTYBINIS VALDYMAS
@@ -941,3 +945,8 @@ Lietuvos Respublikos alternatyviųjų degalų įstatymo Nr. XIV-196 6, 23 ir 35 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2668](../../pakeitimai/2024/XIV-2668.md), 2024-05-21, paskelbta TAR 2024-05-30, i. k. 2024-09708
 Lietuvos Respublikos alternatyviųjų degalų įstatymo Nr. XIV-196 4, 5 ir 35 straipsnių pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2966](../../pakeitimai/2024/XIV-2966.md), 2024-08-13, paskelbta TAR 2024-08-23, i. k. 2024-14756
+Lietuvos Respublikos alternatyviųjų degalų įstatymo Nr. XIV-196 1 ir 2 straipsnių pakeitimo įstatymas
