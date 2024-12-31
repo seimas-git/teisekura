@@ -281,7 +281,12 @@ Papildyta straipsnio dalimi:
 
 10 straipsnis. Specialiųjų žemės naudojimo sąlygų taikymas
 
-Specialiosios žemės naudojimo sąlygos taikomos nuo nustatytų šiame įstatyme nurodytų teritorijų įregistravimo Nekilnojamojo turto registre dienos.
+1. Specialiosios žemės naudojimo sąlygos taikomos nuo nustatytų šiame įstatyme nurodytų teritorijų įregistravimo Nekilnojamojo turto registre dienos.
+
+2. Ūkinė ir (ar) kitokia veikla, dėl kurios turi būti nustatytos šiame įstatyme nurodytos teritorijos, gali būti vykdoma, jeigu šios teritorijos nustatytos ir įregistruotos Nekilnojamojo turto registre.
+
+Straipsnio pakeitimai:
+[Nr. XIII-2166](../../pakeitimai/2019/XIII-2166.md), 2019-06-06, paskelbta TAR 2019-06-19, i. k. 2019-09862
 
 11 straipsnis. Informavimas apie šiame įstatyme nurodytas teritorijas, nustatomas ir (ar) nustatytas tenkinant viešąjį interesą
 
