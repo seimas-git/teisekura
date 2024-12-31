@@ -44,7 +44,13 @@ Vilnius
 
 5. Paveldo komisijos pirmininkas turi pavaduotoją. Jį Paveldo komisijos pirmininko teikimu skiria ir atleidžia Paveldo komisija iš savo narių. Paveldo komisijos pirmininkas ne vėliau kaip per 30 dienų nuo paskyrimo teikia Paveldo komisijos pirmininko pavaduotojo kandidatūrą Paveldo komisijai. Paveldo komisijos pirmininko pavaduotojo kandidatūrai turi pritarti dauguma Paveldo komisijos narių.
 
-6. Paveldo komisijos pirmininkas ir (ar) jo pavaduotojas gali būti atšaukti iš pareigų, jeigu jie atsisako jas eiti, arba Paveldo komisijos narių motyvuotu sprendimu, jeigu už jį balsavo dauguma Paveldo komisijos narių.
+6. Paveldo komisijos pirmininkas ir (ar) jo pavaduotojas gali būti atšaukti iš pareigų, jeigu jie atsisako jas eiti ar pagal sveikatos priežiūros įstaigos išvadą nebegali eiti šių pareigų arba Paveldo komisijos narių motyvuotu sprendimu, jeigu už jį balsavo dauguma Paveldo komisijos narių.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-3119](../../pakeitimai/2024/XIV-3119.md), 2024-11-12, paskelbta TAR 2024-11-20, i. k. 2024-20203
+
+7. Jeigu pasibaigus Paveldo komisijos pirmininko kadencijai jis nėra paskiriamas kitai kadencijai ir per 2 mėnesių terminą nepradeda eiti valstybės pareigūno ar valstybės tarnautojo pareigų, jam išmokama 2 mėnesių jo vidutinio darbo užmokesčio dydžio išeitinė išmoka. Paveldo komisijos pirmininko įgaliojimams nutrūkus, kai jis pagal sveikatos priežiūros įstaigos išvadą nebegali eiti savo pareigų, jam išmokama 3 mėnesių jo vidutinio darbo užmokesčio dydžio išeitinė išmoka. Paveldo komisijos pirmininkui mirus, jo šeimos nariams (sutuoktiniui, partneriui, sugyventiniui, nepilnamečiams vaikams (įvaikiams)) išmokama 3 mėnesių jo vidutinio darbo užmokesčio dydžio išmoka. Šioje dalyje nurodytos išmokos mokamos iš Paveldo komisijai skirtų valstybės biudžeto lėšų.
+Papildyta straipsnio dalimi:
+[Nr. XIV-3119](../../pakeitimai/2024/XIV-3119.md), 2024-11-12, paskelbta TAR 2024-11-20, i. k. 2024-20203
 
 5 straipsnis. Paveldo komisijos uždaviniai ir funkcijos
 
@@ -150,7 +156,9 @@ Vilnius
 
 6) kas dveji metai teikia pranešimą Seimui apie kultūros paveldo apsaugos raidą, būklę ir pažangą.
 
-2. Paveldo komisijos pirmininkas negali dirbti verslo, komercijos ar kitose įstaigose, įmonėse ar organizacijose, negali gauti jokio kito atlyginimo, išskyrus darbo užmokestį, nustatytą pagal einamas pareigas, užmokestį už mokslinį bei pedagoginį darbą ir autorinį atlyginimą už kūrybinę veiklą.
+2. Paveldo komisijos pirmininkas negali dirbti verslo, komercijos ar kitose įstaigose, įmonėse ar organizacijose, negali gauti jokio kito atlyginimo, išskyrus darbo užmokestį, nustatytą pagal einamas pareigas, užmokestį už mokslinį bei pedagoginį darbą ir autorinį atlyginimą už kūrybinę veiklą, taip pat užmokestį už dalyvavimą Europos Sąjungos, tarptautinių organizacijų, užsienio valstybių finansuojamuose arba Lietuvos vystomojo bendradarbiavimo projektuose, kuriuose vykdoma pedagoginė ar kūrybinė veikla.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-3119](../../pakeitimai/2024/XIV-3119.md), 2024-11-12, paskelbta TAR 2024-11-20, i. k. 2024-20203
 
 9 straipsnis. Paveldo komisijos nario pareigos ir teisės
 
@@ -202,3 +210,8 @@ Lietuvos Respublikos Valstybinės kultūros paveldo komisijos įstatymo Nr. IX-2
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-581](../../pakeitimai/2017/XIII-581.md), 2017-06-30, paskelbta TAR 2017-07-13, i. k. 2017-12166
 Lietuvos Respublikos Valstybinės kultūros paveldo komisijos įstatymo Nr. IX-2453 pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-3119](../../pakeitimai/2024/XIV-3119.md), 2024-11-12, paskelbta TAR 2024-11-20, i. k. 2024-20203
+Lietuvos Respublikos Valstybinės kultūros paveldo komisijos įstatymo Nr. IX-2453 4 ir 8 straipsnių pakeitimo įstatymas
