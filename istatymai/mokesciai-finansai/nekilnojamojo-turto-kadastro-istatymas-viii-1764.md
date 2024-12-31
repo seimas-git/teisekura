@@ -799,10 +799,15 @@ Straipsnio punkto pakeitimai:
 Papildyta straipsnio punktu:
 [Nr. XIII-3294](../../pakeitimai/2020/XIII-3294.md), 2020-09-24, paskelbta TAR 2020-10-07, i. k. 2020-20889
 
-12) nustatytų teritorijų, kuriose taikomos specialiosios žemės naudojimo sąlygos, ribos valstybinėje koordinačių sistemoje.
-TAR pastaba: 17 straipsnio 2 dalies 12 punktas galioja iki 2024-12-31.
+12) nustatytų servitutų ribos valstybinėje koordinačių sistemoje;
 Papildyta straipsnio punktu:
 [Nr. XIV-2425](../../pakeitimai/2023/XIV-2128.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25648
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2128](../../pakeitimai/2023/XIV-2128.md), 2023-06-29, paskelbta TAR 2023-07-11, i. k. 2023-14317
+
+13) nustatytų teritorijų, kuriose taikomos specialiosios žemės naudojimo sąlygos, ribos valstybinėje koordinačių sistemoje.
+Papildyta straipsnio punktu:
+[Nr. XIV-2128](../../pakeitimai/2023/XIV-2128.md), 2023-06-29, paskelbta TAR 2023-07-11, i. k. 2023-14317
 
 Straipsnio dalies pakeitimai:
 [Nr. XII-2172](../../pakeitimai/2015/XII-2172.md), 2015-12-15, paskelbta TAR 2015-12-29, i. k. 2015-20861
