@@ -982,14 +982,15 @@ Straipsnio pakeitimai:
 Papildyta straipsniu:
 [Nr. XIV-1911](../../pakeitimai/2023/XIV-1911.md), 2023-04-27, paskelbta TAR 2023-05-05, i. k. 2023-08615
 
-SEPTINTASIS skirsnis
-ORLAIVIŲ AVARIJOS IR INCIDENTAI
+SEPTINTASIS SKIRSNIS
+PRANEŠIMAI APIE ORLAIVIŲ AVARIJAS IR INCIDENTUS
 
-42 straipsnis. Orlaivių avarijų ir incidentų tyrimas
+42 straipsnis. Pranešimai apie orlaivių avarijas ir incidentus
 
-1. Pranešimų apie orlaivių avarijas ir incidentus teikimo tvarką nustato susisiekimo ministras. Orlaivių avarijų ir incidentų tyrimo tvarką nustato teisingumo ministras.
+Pranešimų apie orlaivių avarijas ir incidentus teikimo tvarką nustato susisiekimo ministras.
 
-2. Orlaivių avarijas ir incidentus tiria teisingumo ministro paskirtas orlaivių avarijų ir incidentų tyrimų vadovas (vadovai).
+Skirsnio pakeitimai:
+[Nr. XIV-3073](../../pakeitimai/2024/XIV-2984.md), 2024-11-07, paskelbta TAR 2024-11-18, i. k. 2024-20017
 
 AŠTUNTASIS skirsnis
 ORO SUSISIEKIMAS
@@ -1443,7 +1444,9 @@ aviacijos įstatymo
 
 12. 2009 m. balandžio 2 d. Komisijos reglamentas (EB) Nr. 272/2009, kuriuo papildomi Europos Parlamento ir Tarybos reglamento (EB) Nr. 300/2008 priede nustatyti bendrieji pagrindiniai civilinės aviacijos saugumo standartai, su paskutiniais pakeitimais, padarytais 2013 m. kovo 19 d. Komisijos reglamentu (ES) Nr. 245/2013.
 
-13. 2010 m. spalio 20 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 996/2010 dėl civilinės aviacijos avarijų ir incidentų tyrimo ir prevencijos, kuriuo panaikinama Direktyva 94/56/EB, su paskutiniais pakeitimais, padarytais 2018 m. liepos 4 d. Europos Parlamento ir Tarybos reglamentu (ES) 2018/1139.
+13. Neteko galios nuo 2025-01-01
+Punkto naikinimas:
+[Nr. XIV-3073](../../pakeitimai/2024/XIV-2984.md), 2024-11-07, paskelbta TAR 2024-11-18, i. k. 2024-20017
 
 14. 2011 m. lapkričio 3 d. Komisijos reglamentas (ES) Nr. 1178/2011, kuriuo pagal Europos Parlamento ir Tarybos reglamentą (EB) Nr. 216/2008 nustatomi su civilinės aviacijos orlaivių įgula susiję techniniai reikalavimai ir administracinės procedūros, su paskutiniais pakeitimais, padarytais 2021 m. gruodžio 14 d. Komisijos įgyvendinimo reglamentu (ES) 2021/2227.
 
