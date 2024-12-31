@@ -54,6 +54,10 @@ Straipsnio punkto pakeitimai:
 
 17) Lietuvos kultūros tarybos pirmininkui;
 
+171) Lietuvos gyventojų genocido ir rezistencijos tyrimo centro generaliniam direktoriui;
+Papildyta straipsnio punktu:
+[Nr. XIV-3040](../../pakeitimai/2024/XIV-3040.md), 2024-10-17, paskelbta TAR 2024-10-24, i. k. 2024-18437
+
 18) kitiems Lietuvos Respublikos Seimo, Lietuvos Respublikos Prezidento, Lietuvos Respublikos Vyriausybės paskirtiems institucijų ir įstaigų, finansuojamų iš valstybės biudžeto, vadovams, jų pavaduotojams (išskyrus centrinių statutinių įstaigų vadovus, Lietuvos Respublikos vadovybės apsaugos tarnybos direktorių ir jo pavaduotojus, Lietuvos Respublikos valstybės saugumo departamento direktorių ir jo pavaduotojus ir Lietuvos Respublikos specialiųjų tyrimų tarnybos direktorių ir jo pavaduotojus) ir Seimo, Respublikos Prezidento, kitiems pagal specialius įstatymus paskirtiems valstybinių (nuolatinių) komisijų ir tarybų pirmininkams, jų pavaduotojams, nariams (išskyrus Valstybinės energetikos reguliavimo tarybos pirmininką, jo pavaduotoją ir narius, Lietuvos Respublikos ryšių reguliavimo tarnybos tarybos pirmininką, jo pavaduotoją ir narius).
 Straipsnio punkto pakeitimai:
 [Nr. XIV-2411](../../pakeitimai/2023/XIV-2012.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25929
@@ -218,6 +222,10 @@ VALSTYBĖS PAREIGŪNŲ PAREIGINĖS ALGOS KOEFICIENTAI
  Lietuvos kultūros tarybos pirmininkas
  2,4
 
+ 201.
+ Lietuvos gyventojų genocido ir rezistencijos tyrimo centro generalinis direktorius
+ 3,5
+
  21.
  Kiti Lietuvos Respublikos Seimo, Lietuvos Respublikos Prezidento, Lietuvos Respublikos Vyriausybės paskirti institucijų ir įstaigų, finansuojamų iš valstybės biudžeto, vadovai (išskyrus centrinių statutinių įstaigų vadovus, Lietuvos Respublikos vadovybės apsaugos tarnybos direktorių, Lietuvos Respublikos valstybės saugumo departamento direktorių ir Lietuvos Respublikos specialiųjų tyrimų tarnybos direktorių) ir Seimo, Respublikos Prezidento, kiti pagal specialius įstatymus paskirti valstybinių (nuolatinių) komisijų ir tarybų pirmininkai (išskyrus Valstybinės energetikos reguliavimo tarybos pirmininką, Lietuvos Respublikos ryšių reguliavimo tarnybos tarybos pirmininką)
  2,0
@@ -235,6 +243,7 @@ ______________________
 Priedo pakeitimai:
 [Nr. XIV-2345](../../pakeitimai/2023/XIV-2012.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25600
 [Nr. XIV-2411](../../pakeitimai/2023/XIV-2012.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25929
+[Nr. XIV-3040](../../pakeitimai/2024/XIV-3040.md), 2024-10-17, paskelbta TAR 2024-10-24, i. k. 2024-18437
 
 Pakeitimai:
 
@@ -637,3 +646,8 @@ Lietuvos Respublikos valstybės politikų ir valstybės pareigūnų darbo apmok�
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2411](../../pakeitimai/2023/XIV-2012.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25929
 Lietuvos Respublikos valstybės politikų ir valstybės pareigūnų darbo apmokėjimo įstatymo Nr. VIII-1904 pakeitimo įstatymo Nr. XIV-2012 1 straipsnio pakeitimo įstatymas
+
+23.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-3040](../../pakeitimai/2024/XIV-3040.md), 2024-10-17, paskelbta TAR 2024-10-24, i. k. 2024-18437
+Lietuvos Respublikos valstybės pareigūnų darbo užmokesčio įstatymo Nr. VIII-1904 2 straipsnio ir priedo pakeitimo įstatymas
