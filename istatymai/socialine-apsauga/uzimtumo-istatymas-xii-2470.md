@@ -228,11 +228,15 @@ Papildyta straipsniu:
 
 2) veikla pagal laisvąją profesiją, kuria reikiamą kvalifikaciją turintys fiziniai asmenys verčiasi asmeniškai, atsakingai ir profesiniu atžvilgiu nepriklausomai, teikdami intelektines paslaugas klientams ir visuomenei, įskaitant teisinę, apskaitininko, auditoriaus, buhalterio, lobisto, finansų konsultanto, mokesčių konsultanto, architekto, inžinieriaus, dizainerio, psichologo, žurnalisto, maklerio, brokerio, įmonių bankroto administratoriaus, įmonių restruktūrizavimo administratoriaus ir panašią veiklą;
 
-3) savarankiška sporto veikla, kuri yra susijusi su tam tikros fizinės ar protinės veiklos, grindžiamos tam tikromis taisyklėmis ir organizuojamos tam tikra specialiai šiai veiklai nustatyta forma, atlikimu, rengimosi varžyboms ir dalyvavimo varžybose veikla, išskyrus sporto veiklą pagal darbo sutartį dėl sportinės veiklos;
+3) savarankiška sporto veikla, kuri yra susijusi su tam tikros fizinės ar protinės veiklos, grindžiamos tam tikromis taisyklėmis ir organizuojamos tam tikra specialiai šiai veiklai nustatyta forma, atlikimu, rengimosi aukšto meistriškumo sporto varžyboms ir dalyvavimo aukšto meistriškumo sporto varžybose veikla, išskyrus sporto veiklą pagal darbo sutartį dėl aukšto meistriškumo sporto veiklos;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2867](../../pakeitimai/2024/XIV-2867.md), 2024-06-27, paskelbta TAR 2024-07-05, i. k. 2024-12653
 
 4) savarankiška atlikėjo veikla, kuri yra susijusi su atlikėjo rengimosi viešam pasirodymui ir dalyvavimo viešame pasirodyme veikla. Atlikėjais nelaikomi fiziniai asmenys, dalyvaujantys kuriant kūrinį arba rengiantis viešam pasirodymui, tačiau nedalyvaujantys kūrinį atliekant viešai ar viešai pasirodant;
 
-5) savarankiška trenerio veikla, kai treneris nėra sudaręs darbo sutarties dėl trenerio darbo su organizacija, kuri vykdo kūno kultūros ir sporto pratybas;
+5) savarankiška aukšto meistriškumo sporto trenerio veikla, kai aukšto meistriškumo sporto treneris nėra sudaręs darbo sutarties dėl aukšto meistriškumo sporto trenerio darbo su organizacija, kuri vykdo aukšto meistriškumo sporto pratybas;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2867](../../pakeitimai/2024/XIV-2867.md), 2024-06-27, paskelbta TAR 2024-07-05, i. k. 2024-12653
 
 6) mokslinė ir kita panašaus pobūdžio savarankiška veikla, kuri nepriskiriama veiklai pagal laisvąją profesiją;
 
@@ -490,9 +494,10 @@ Straipsnio punkto naikinimas:
 Straipsnio punkto pakeitimai:
 [Nr. XIV-2651](../../pakeitimai/2024/XIV-2651.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09689
 
-8) išduoda leidimus dirbti Lietuvos Respublikoje ir priima sprendimus įstatymo „Dėl užsieniečių teisinės padėties“ ir jo įgyvendinamųjų teisės aktų nustatyta tvarka;
+8) išduoda leidimus dirbti Lietuvos Respublikoje įstatymo „Dėl užsieniečių teisinės padėties“ ir jo įgyvendinamųjų teisės aktų nustatyta tvarka;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-1106](../../pakeitimai/2022/XIV-1106.md), 2022-05-19, paskelbta TAR 2022-06-01, i. k. 2022-11864
+[Nr. XIV-2785](../../pakeitimai/2024/XIV-2785.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11779
 
 9) registruoja grupės darbuotojų atleidimo atvejus;
 
@@ -957,7 +962,17 @@ Straipsnio dalies pakeitimai:
 
 3) darbdavio įsipareigojimą įdarbinti trečiosios šalies pilietį pagal darbo sutartį ne trumpesniam negu 6 mėnesių laikotarpiui, nustatyti visą darbo laiko normą ir mokėti mėnesinį darbo užmokestį, ne mažesnį negu paskutinio paskelbto kalendorinių metų vidutinio mėnesinio BDU dydžio, kai nevertinama trečiosios šalies piliečio kvalifikacija ir darbo patirtis, arba
 
-4) darbdavio įsipareigojimą įdarbinti trečiosios šalies pilietį pagal darbo sutartį ne trumpesniam negu 6 mėnesių laikotarpiui ir nustatyti visą darbo laiko normą, kai vertinama trečiosios šalies piliečio kvalifikacija ir darbo patirtis.
+4) darbdavio įsipareigojimą įdarbinti trečiosios šalies pilietį pagal darbo sutartį ne trumpesniam negu 6 mėnesių laikotarpiui ir nustatyti visą darbo laiko normą, kai vertinama trečiosios šalies piliečio kvalifikacija ir darbo patirtis, arba
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2785](../../pakeitimai/2024/XIV-2785.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11779
+
+5) darbdavio įsipareigojimą įdarbinti trečiosios šalies pilietį pagal darbo sutartį ne trumpesniam negu 6 mėnesių laikotarpiui, nustatyti visą darbo laiko normą ir mokėti mėnesinį darbo užmokestį, ne mažesnį negu 1,2 paskutinio paskelbto kalendorinių metų vidutinio mėnesinio BDU dydžio, kai yra išnaudota kvota, nustatyta pagal įstatymo „Dėl užsieniečių teisinės padėties“ 571 straipsnį, arba
+Papildyta straipsnio punktu:
+[Nr. XIV-2785](../../pakeitimai/2024/XIV-2785.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11779
+
+6) darbdavio įsipareigojimą įdarbinti trečiosios šalies pilietį pagal profesiją, kuri yra įtraukta į Aukštą pridėtinę vertę kuriančių profesijų, kurių darbuotojų trūksta Lietuvos Respublikoje, sąrašą, patvirtintą ekonomikos ir inovacijų ministro pagal šio įstatymo 481 straipsnio 7 dalį, pagal darbo sutartį ne trumpesniam negu 6 mėnesių laikotarpiui, nustatyti visą darbo laiko normą ir mokėti mėnesinį darbo užmokestį, ne mažesnį negu vieno paskutinio paskelbto kalendorinių metų vidutinio mėnesinio BDU dydžio, kai yra išnaudota kvota, nustatyta pagal įstatymo „Dėl užsieniečių teisinės padėties“ 571 straipsnį.
+Papildyta straipsnio punktu:
+[Nr. XIV-2785](../../pakeitimai/2024/XIV-2785.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11779
 
 6. Darbdavys, teikiantis įsipareigojimą įdarbinti trečiosios šalies pilietį, arba visi trečiosios šalies piliečio darbdaviai tuo atveju, kai su trečiosios šalies piliečiu ketinama sudaryti darbo keliems darbdaviams sutartį, turi atitikti įstatymo „Dėl užsieniečių teisinės padėties“ 44 straipsnio 8 dalyje nustatytas sąlygas, išskyrus atvejus, kai su darbdaviu sudaryta investicijų sutartis Investicijų įstatymo 131 straipsnyje nustatyta tvarka ar stambaus projekto investicijų sutartis Investicijų įstatymo 157 straipsnyje nustatyta tvarka.
 Straipsnio dalies pakeitimai:
@@ -1941,7 +1956,9 @@ Valstybinė darbo inspekcija, Valstybinė mokesčių inspekcija, Finansinių nus
 
 1. Nelegaliu darbu laikomos fizinio asmens (darbuotojo) pavaldžiai kitam asmeniui (darbdaviui) ir jo naudai atlygintinai atliekamos darbo funkcijos, kai:
 
-1) darbdavys nesudaro darbo sutarties raštu ir (arba) nepraneša Valstybinio socialinio draudimo fondo valdybos teritorinei įstaigai mažiausiai prieš vieną darbo dieną iki darbo pradžios apie darbuotojo priėmimą į darbą;
+1) darbdavys nesudaro darbo sutarties raštu ir (arba) nepraneša Valstybinio socialinio draudimo fondo valdybos teritorinei įstaigai mažiausiai prieš vieną darbo dieną iki darbo pradžios apie darbuotojo priėmimą į darbą ar mažiausiai prieš vieną darbo valandą iki darbo pradžios apie juridinio asmens vienasmenio valdymo organo priėmimą į darbą;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-3036](../../pakeitimai/2024/XIV-2651--2024-12-01.md), 2024-10-17, paskelbta TAR 2024-10-24, i. k. 2024-18433
 
 2) dirba trečiosios šalies pilietis, kuris neturi teisės būti ar gyventi ir (arba) dirbti Lietuvos Respublikoje ir (arba) kuris neturi suformuoto galiojančio skaidriai dirbančio asmens identifikavimo kodo, jeigu privalu jį turėti, arba skaidriai dirbančio asmens identifikavimo kode užšifruojamus duomenis, nurodytus Valstybinio socialinio draudimo įstatymo 151 straipsnio 8 dalyje, pagrindžiančių dokumentų (toliau – skaidriai dirbančio asmens identifikavimo kode užšifruojamus duomenis pagrindžiantys dokumentai) tais atvejais, kai skaidriai dirbančio asmens identifikavimo kodas negali būti suformuojamas, arba nustatomos šios dalies 1 punkte nurodytos aplinkybės.
 
@@ -2003,7 +2020,9 @@ Valstybinė darbo inspekcija, Valstybinė mokesčių inspekcija, Finansinių nus
 
 1. Užsieniečių įdarbinimo tvarkos pažeidimais laikomi darbdavio, įdarbinusio trečiosios šalies pilietį, veiksmai, kai jis:
 
-1) nepateikia dokumentų, patvirtinančių trečiosios šalies piliečio turimą kvalifikaciją, susijusią su atliktinu darbu, ir jo turimą ne mažesnę negu vienų metų darbo patirtį per pastaruosius 3 metus, susijusią su atliktinu darbu, kai vertinama trečiosios šalies piliečio kvalifikacija ir darbo patirtis ir darbdavys įstatymo „Dėl užsieniečių teisinės padėties“ nustatyta tvarka Migracijos departamentui, nagrinėjančiam trečiosios šalies piliečio prašymą išduoti leidimą laikinai gyventi Lietuvos Respublikoje, ar Užimtumo tarnybai, nagrinėjančiai darbdavio prašymą išduoti leidimą dirbti ar priimti sprendimą dėl trečiosios šalies piliečio darbo atitikties Lietuvos Respublikos darbo rinkos poreikiams, nepateikė informacijos apie trečiosios šalies piliečio turimą kvalifikaciją, susijusią su atliktinu darbu, ir jo turimą ne mažesnę negu vienų metų darbo patirtį per pastaruosius 3 metus, susijusią su atliktinu darbu;
+1) nepateikia dokumentų, patvirtinančių trečiosios šalies piliečio turimą kvalifikaciją, susijusią su atliktinu darbu, ir jo turimą ne mažesnę negu vienų metų darbo patirtį per pastaruosius 3 metus, susijusią su atliktinu darbu, kai vertinama trečiosios šalies piliečio kvalifikacija ir darbo patirtis ir darbdavys įstatymo „Dėl užsieniečių teisinės padėties“ nustatyta tvarka Migracijos departamentui, nagrinėjančiam trečiosios šalies piliečio prašymą išduoti leidimą laikinai gyventi Lietuvos Respublikoje, ar Užimtumo tarnybai, nagrinėjančiai darbdavio prašymą išduoti leidimą dirbti, nepateikė informacijos apie trečiosios šalies piliečio turimą kvalifikaciją, susijusią su atliktinu darbu, ir jo turimą ne mažesnę negu vienų metų darbo patirtį per pastaruosius 3 metus, susijusią su atliktinu darbu;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2785](../../pakeitimai/2024/XIV-2785.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11779
 
 2) trečiosios šalies piliečio darbo Lietuvos Respublikoje laikotarpiu nesaugo jo teisę būti ar gyventi ir (arba) dirbti Lietuvos Respublikoje suteikiančių dokumentų kopijų ir (ar) nepateikia jų Migracijos departamentui ar šio įstatymo 55 straipsnyje nurodytoms institucijoms jų reikalavimu;
 
@@ -2011,7 +2030,9 @@ Valstybinė darbo inspekcija, Valstybinė mokesčių inspekcija, Finansinių nus
 
 4) įdarbina trečiosios šalies pilietį ar pakeičia jo darbo funkciją, kai jis neturi leidimo pakeisti darbdavį ar darbo funkciją, nors privalu jį gauti;
 
-5) nemoka įstatymo „Dėl užsieniečių teisinės padėties“ 44 straipsnio 1 dalies 2 punkte, 441 straipsnio 1 dalies 1 punkte ar 62 straipsnio 5 dalyje nurodyto dydžio darbo užmokesčio.
+5) nemoka įstatymo „Dėl užsieniečių teisinės padėties“ 44 straipsnio 1 dalies 2 punkte, 22 dalyje, 441 straipsnio 1 dalies 1 punkte ar 62 straipsnio 5 dalyje nurodyto dydžio darbo užmokesčio.
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2785](../../pakeitimai/2024/XIV-2785.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11779
 
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2785](../../pakeitimai/2024/XIV-2785.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11779
