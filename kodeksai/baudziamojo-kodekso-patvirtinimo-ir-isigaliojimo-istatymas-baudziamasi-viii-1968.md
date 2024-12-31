@@ -3257,8 +3257,10 @@ Straipsnio pakeitimai:
 
 1821 straipsnis. Manipuliavimas sporto varžybomis
 
-1. Tas, kas neteisėtai paveikė sąžiningą profesionalių sporto varžybų eigą arba rezultatą,
+1. Tas, kas neteisėtai paveikė sąžiningą aukšto meistriškumo sporto varžybų eigą arba rezultatą,
 baudžiamas viešaisiais darbais arba bauda, arba laisvės apribojimu, arba areštu, arba laisvės atėmimu iki ketverių metų.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2853](../pakeitimai/2024/XIV-2736.md), 2024-06-27, paskelbta TAR 2024-07-05, i. k. 2024-12639
 
 2. Asmuo, kuris padarė šio straipsnio 1 dalyje numatytą veiką, atleidžiamas nuo baudžiamosios atsakomybės, jeigu jis iki jo pripažinimo įtariamuoju savanoriškai apie tai pranešė teisėsaugos institucijai ir aktyviai bendradarbiavo išaiškinant šią nusikalstamą veiką.
 
