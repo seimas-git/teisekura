@@ -221,7 +221,9 @@ Socialinės apsaugos ir darbo ministerija:
 
 2. Savivaldybės taryba:
 
-1) socialinių paslaugų teikimo mastui ir rūšims pagal gyventojų poreikius nustatyti kiekvienais metais sudaro ir tvirtina socialinių paslaugų planą. Socialinių paslaugų planas sudaromas vadovaujantis Vyriausybės ar jos įgaliotos institucijos tvirtinama socialinių paslaugų planavimo metodika;
+1) tvirtina savivaldybės strateginio planavimo dokumentus, nustatančius socialinių paslaugų rūšis pagal gyventojų poreikius, jų teikimo mastą ir finansavimą;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2357](../../pakeitimai/2023/XIV-2357.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25606
 
 2) skiria lėšas, reikalingas socialinėms paslaugoms teikti, socialinių paslaugų programoms ir projektams įgyvendinti, investicijoms į socialinių paslaugų plėtrą finansuoti;
 
@@ -231,7 +233,9 @@ Socialinės apsaugos ir darbo ministerija:
 
 3. Savivaldybės meras:
 
-1) organizuoja socialinių paslaugų rūšių pagal gyventojų poreikius ir jų teikimo masto prognozavimą vadovaudamasis Vyriausybės ar jos įgaliotos institucijos tvirtinama socialinių paslaugų planavimo metodika ir socialinės apsaugos ir darbo ministro nustatytais socialinių paslaugų išvystymo normatyvais;
+1) organizuoja socialinių paslaugų rūšių pagal gyventojų poreikius ir jų teikimo masto prognozavimą, vadovaudamasis socialinės apsaugos ir darbo ministro tvirtinamomis socialinių paslaugų planavimo metodinėmis rekomendacijomis ir socialinės apsaugos ir darbo ministro nustatytais socialinių paslaugų išvystymo normatyvais;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2357](../../pakeitimai/2023/XIV-2357.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25606
 
 2) organizuoja socialinių paslaugų finansavimo poreikio vertinimą;
 
@@ -667,7 +671,9 @@ Globos centras atlieka šias funkcijas, susijusias su vaikų globa (rūpyba):
 
 3. Lietuvos socialinio darbo tarybos nuostatus ir sudėtį tvirtina socialinės apsaugos ir darbo ministras.
 
-4. Socialinių paslaugų priežiūros departamentas, vykdydamas socialinių paslaugų srities darbuotojų reguliaciją, socialinės apsaugos ir darbo ministro nustatyta tvarka atlieka socialinių paslaugų srities darbuotojų atestaciją, renka, kaupia ir analizuoja duomenis apie socialinių paslaugų srities darbuotojus – jų skaičių, išsilavinimą (aukštąjį universitetinį, aukštąjį koleginį ir (ar) kitą turimą išsilavinimą), vidutinį darbo užmokestį.
+4. Socialinių paslaugų priežiūros departamentas, vykdydamas socialinių paslaugų srities darbuotojų reguliaciją, socialinės apsaugos ir darbo ministro nustatyta tvarka atlieka socialinių paslaugų srities darbuotojų atestaciją, renka, kaupia ir analizuoja duomenis apie socialinių paslaugų srities darbuotojus – jų skaičių, išsilavinimą (aukštąjį universitetinį, aukštąjį koleginį ir (ar) kitą turimą išsilavinimą), suteiktas kvalifikacines kategorijas, profesinės kompetencijos tobulinimą, vidutinį darbo užmokestį.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2357](../../pakeitimai/2023/XIV-2357.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25606
 
 5. Etikos komisija, visuomeniniais pagrindais veikianti institucija, vykdydama socialinių paslaugų srities darbuotojų reguliaciją, atlieka šias funkcijas:
 
