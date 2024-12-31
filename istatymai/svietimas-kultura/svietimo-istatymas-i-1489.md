@@ -2292,13 +2292,17 @@ Straipsnio pakeitimai:
 [Nr. XII-131](../../pakeitimai/2012/XII-131.md), 2012-12-20, Žin., 2012, Nr. 154-7937 (2012-12-29)
 [Nr. XII-398](../../pakeitimai/2013/XII-398.md), 2013-06-20, Žin., 2013, Nr. 73-3655 (2013-07-09)
 
-68 straipsnis. Mokyklų vadovų, jų pavaduotojų ugdymui, ugdymą organizuojančių skyrių vedėjų, mokytojų (išskyrus trenerius), pagalbos mokiniui specialistų darbo apmokėjimas
+68 straipsnis. Mokyklų vadovų, jų pavaduotojų ugdymui, ugdymą organizuojančių skyrių vedėjų, mokytojų (išskyrus aukšto meistriškumo sporto trenerius), pagalbos mokiniui specialistų darbo apmokėjimas
+Pakeistas straipsnio pavadinimas:
+[Nr. XIV-2864](../../pakeitimai/2024/XIV-2847.md), 2024-06-27, paskelbta TAR 2024-07-05, i. k. 2024-12649
 
 1. Valstybinės ar savivaldybės mokyklos (išskyrus aukštąsias mokyklas) vadovo, jo pavaduotojo ugdymui darbo užmokestis priklauso nuo mokykloje ugdomų mokinių skaičiaus, pedagoginio darbo stažo ir veiklos sudėtingumo.
 
 2. Valstybinės ar savivaldybės mokyklos (išskyrus aukštąsias mokyklas) ugdymą organizuojančio skyriaus vedėjo darbo užmokestis priklauso nuo pedagoginio darbo stažo ir veiklos sudėtingumo.
 
-3. Valstybinės (išskyrus aukštąsias mokyklas) ir savivaldybės mokyklos mokytojo (išskyrus trenerius), pagalbos mokiniui specialisto darbo užmokestis priklauso nuo pedagoginio darbo stažo, kvalifikacinės kategorijos ir veiklos sudėtingumo.
+3. Valstybinės (išskyrus aukštąsias mokyklas) ir savivaldybės mokyklos mokytojo (išskyrus aukšto meistriškumo sporto trenerius (toliau – treneriai)), pagalbos mokiniui specialisto darbo užmokestis priklauso nuo pedagoginio darbo stažo, kvalifikacinės kategorijos ir veiklos sudėtingumo.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2864](../../pakeitimai/2024/XIV-2847.md), 2024-06-27, paskelbta TAR 2024-07-05, i. k. 2024-12649
 
 4. Mokytojų (išskyrus trenerius) ir pagalbos mokiniui specialistų kvalifikacinės kategorijos, atsižvelgiant į mokytojų (išskyrus trenerius) ir pagalbos mokiniui specialistų išsilavinimą ir jų turimų kompetencijų, reikalingų profesinei veiklai, visumą, nustatomos švietimo ir mokslo ministro nustatyta tvarka.
 
