@@ -139,6 +139,10 @@ Straipsnio dalies pakeitimai:
 
 40. Pastato energinis naudingumas – apskaičiuotas arba išmatuotas energijos kiekis, reikalingas patenkinti su įprastu pastato naudojimu siejamą energijos poreikį, įskaitant energiją pastato šildymo, vėsinimo, vėdinimo, karšto vandens ir pastato apšvietimo reikmėms;
 
+401. Pastatų duomenų banko informacinė sistema – valstybės informacinė sistema, skirta duomenims apie pastatus, jų naudojimą, techninę priežiūrą, naudojimo priežiūrą, pastatų bendrojo naudojimo objektus, šių objektų valdymą ir valdymo priežiūrą tvarkyti.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2994](../../pakeitimai/2024/XIV-2413--2024-11-01.md), 2024-10-01, paskelbta TAR 2024-10-10, i. k. 2024-17764
+
 41. Patalpa – sienomis ir kitomis atitvaromis apribota statinio erdvė.
 
 42. Pateikimas į rinką – kaip apibrėžta Reglamente (ES) Nr. 305/2011.
