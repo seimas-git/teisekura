@@ -1205,11 +1205,26 @@ Straipsnio pakeitimai:
 
 1. Fiziniams asmenims, pateikusiems įrodymus, kuriais remdamasi Konkurencijos taryba nustato konkurentų susitarimą, nurodytą šio įstatymo 5 straipsnio 2 dalyje, arba ne konkurentų susitarimą dėl tiesioginio ar netiesioginio kainų nustatymo (fiksavimo), nurodytą šio įstatymo 5 straipsnio 1 dalies 1 punkte, Konkurencijos taryba turi teisę skirti vienkartinę piniginę išmoką.
 
-2. Vienkartinės piniginės išmokos dydis sudaro 1 procentą Konkurencijos tarybos visų už šio straipsnio 1 dalyje nurodytą pažeidimą, apie kurį įrodymus pateikė fizinis asmuo, paskirtų baudų sumos, tačiau ne mažiau kaip tūkstantį eurų ir ne daugiau kaip šimtą tūkstančių eurų.
+2. Vienkartinės piniginės išmokos dydis sudaro ne daugiau kaip 10 procentų Konkurencijos tarybos visų už šio straipsnio 1 dalyje nurodytą pažeidimą, apie kurį įrodymus pateikė fizinis asmuo, paskirtų baudų sumos, tačiau ne mažiau kaip tūkstantį eurų ir ne daugiau kaip šimtą tūkstančių eurų. Vienkartinės piniginės išmokos dydį nustato Konkurencijos taryba vadovaudamasi protingumo ir proporcingumo principais ir įvertinusi šias aplinkybes:
+
+1) įrodymų pridėtinę įrodomąją vertę atliekant konkurencijos priežiūros procedūrą;
+
+2) įtariamo pažeidimo pavojingumą, trukmę, įtaką vartotojams;
+
+3) asmens bendradarbiavimą su Konkurencijos taryba, jo patiriamos rizikos lygį;
+
+4) kitas reikšmingas aplinkybes.
+TAR pastaba. Vienkartinės piniginės išmokos fiziniams asmenims, pateikusiems įrodymus Konkurencijos tarybai iki 2024 m. gruodžio 31 d., mokamos pagal iki šio įstatymo įsigaliojimo dienos galiojusias Lietuvos Respublikos konkurencijos įstatymo nuostatas.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-41](../../pakeitimai/2024/XV-41.md), 2024-12-05, paskelbta TAR 2024-12-18, i. k. 2024-22454
 
 3. Vienkartinė piniginė išmoka gali būti skiriama, jeigu yra visos šios sąlygos:
 
-1) fizinis asmuo įrodymus pateikė iki Konkurencijos tarybos tyrimo pradžios ir yra pirmasis juos pateikęs asmuo;
+1) fizinis asmuo nėra gavęs atlyginimo jokia forma už šio straipsnio 1 dalyje nurodytų draudžiamų susitarimų įrodymus;
+TAR pastaba. Vienkartinės piniginės išmokos fiziniams asmenims, pateikusiems įrodymus Konkurencijos tarybai iki 2024 m. gruodžio 31 d., mokamos pagal iki šio įstatymo įsigaliojimo dienos galiojusias Lietuvos Respublikos konkurencijos įstatymo nuostatas.
+Straipsnio punkto pakeitimai:
+[Nr. XV-41](../../pakeitimai/2024/XV-41.md), 2024-12-05, paskelbta TAR 2024-12-18, i. k. 2024-22454
 
 2) įrodymai nebuvo gauti dėl įvykdytos nusikalstamos veiklos;
 
@@ -1836,3 +1851,8 @@ Lietuvos Respublikos konkurencijos įstatymo Nr. VIII-1099 2 straipsnio pakeitim
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2036](../../pakeitimai/2023/XIV-1596--2024-01-01.md), 2023-06-08, paskelbta TAR 2023-06-22, i. k. 2023-12398
 Lietuvos Respublikos konkurencijos įstatymo Nr. VIII-1099 26, 27, 32, 33, 35, 39, 41, 56, 57 ir 59 straipsnių pakeitimo įstatymo Nr. XIV-1596 8 straipsnio pakeitimo įstatymas
+
+24.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-41](../../pakeitimai/2024/XV-41.md), 2024-12-05, paskelbta TAR 2024-12-18, i. k. 2024-22454
+Lietuvos Respublikos konkurencijos įstatymo Nr. VIII-1099 38-1 straipsnio pakeitimo įstatymas
