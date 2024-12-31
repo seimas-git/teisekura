@@ -336,7 +336,9 @@ Pakeistas skirsnio pavadinimas:
 
 1) verstis slaugos praktika;
 
-2) atsisakyti teikti slaugos paslaugas, jeigu darbo sąlygos kelia realų pavojų paciento, bendrosios praktikos slaugytojo sveikatai ar gyvybei, išskyrus atvejus, kai teikiama būtinoji medicinos pagalba;
+2) atsisakyti teikti slaugos paslaugas arba nutraukti šių paslaugų teikimą, jeigu šių paslaugų teikimas prieštarauja bendrosios praktikos slaugytojo profesinės etikos principams arba gali sukelti realų pavojų paciento, bendrosios praktikos slaugytojo sveikatai ar gyvybei, išskyrus atvejus, kai teikiama būtinoji medicinos pagalba, taip pat kitais Lietuvos Respublikos pacientų teisių ir žalos sveikatai atlyginimo įstatyme nustatytais atvejais;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2617](../../pakeitimai/2024/XIV-2617.md), 2024-05-09, paskelbta TAR 2024-05-15, i. k. 2024-08909
 
 3) dalyvauti bendrosios praktikos slaugytojų profesinio rengimo, tobulinimo, slaugos paslaugų kokybės gerinimo ir vertinimo procese;
 
@@ -388,7 +390,9 @@ Papildyta straipsniu:
 
 1) verstis akušerijos praktika;
 
-2) atsisakyti teikti akušerijos paslaugas, jeigu darbo sąlygos kelia realų pavojų paciento arba akušerio sveikatai ar gyvybei, išskyrus atvejus, kai teikiama būtinoji medicinos pagalba;
+2) atsisakyti teikti akušerijos paslaugas arba nutraukti šių paslaugų teikimą, jeigu šių paslaugų teikimas prieštarauja akušerio profesinės etikos principams arba gali sukelti realų pavojų paciento arba akušerio sveikatai ar gyvybei, išskyrus atvejus, kai teikiama būtinoji medicinos pagalba, taip pat kitais Pacientų teisių ir žalos sveikatai atlyginimo įstatyme nustatytais atvejais;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2617](../../pakeitimai/2024/XIV-2617.md), 2024-05-09, paskelbta TAR 2024-05-15, i. k. 2024-08909
 
 3) dalyvauti akušerių profesinio rengimo, tobulinimo, akušerijos paslaugų kokybės gerinimo ir vertinimo procese;
 
@@ -594,3 +598,8 @@ Lietuvos Respublikos slaugos praktikos ir akušerijos praktikos įstatymo Nr. IX
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2452](../../pakeitimai/2023/XIV-2192.md), 2023-12-21, paskelbta TAR 2023-12-29, i. k. 2023-25943
 Lietuvos Respublikos slaugos praktikos ir akušerijos praktikos įstatymo Nr. IX-413 3 straipsnio pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2617](../../pakeitimai/2024/XIV-2617.md), 2024-05-09, paskelbta TAR 2024-05-15, i. k. 2024-08909
+Lietuvos Respublikos slaugos praktikos ir akušerijos praktikos įstatymo Nr. IX-413 11 ir 12 straipsnių pakeitimo įstatymas
