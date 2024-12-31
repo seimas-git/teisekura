@@ -402,7 +402,10 @@ ANTRASIS SKIRSNIS
 
 2) naudoti pakrantės apsaugos juostas veiklai, susijusiai su žvejyba, pagal žemės servitutus;
 
-3) gauti nuostolių atlyginimą, jeigu galimybės žvejoti netenkama (taip pat ir terminuotai) dėl valdžios institucijų, valstybės ar savivaldybės įmonių ar įstaigų ūkinės veiklos, taip pat ir dėl atliekamos jų užsakymu, išskyrus atvejus, kai galimybės žvejoti netenkama dėl nustatytų žvejybos reglamentavimo priemonių.
+3) gauti nuostolių atlyginimą, jeigu galimybės žvejoti netenkama (taip pat ir terminuotai) dėl valstybės ar savivaldybių institucijų ar įstaigų, valstybės ar savivaldybės valdomų įmonių ūkinės veiklos, taip pat ir dėl veiklos, atliekamos jų užsakymu, išskyrus atvejus, kai galimybės žvejoti netenkama dėl nustatytų žvejybos reglamentavimo priemonių.
+TAR pastaba. Valstybės ar savivaldybės valdomos įmonės, kurios iki 2024 m. gruodžio 31 d. buvo pertvarkytos iš valstybės įmonės ar savivaldybės įmonės į akcinę bendrovę ar uždarąją akcinę bendrovę, žemės ūkio ministro nustatyta tvarka kompensuoja nuo jų teisinės formos pakeitimo iki 2024 m. gruodžio 31 d. žuvų išteklių naudotojų nuostolius, patirtus dėl galimybės žvejoti netekimo (taip pat ir terminuotai) dėl šių įmonių ūkinės veiklos, taip pat ir dėl veiklos, atliekamos ar atliktos jų užsakymu.
+Straipsnio punkto pakeitimai:
+[Nr. XV-39](../../pakeitimai/2024/XV-39.md), 2024-12-05, paskelbta TAR 2024-12-18, i. k. 2024-22441
 
 2. Patirtų nuostolių apskaičiavimo tvarką ir įkainius jūrų vandenyse nustato Žemės ūkio ministerija, vidaus vandenyse – Aplinkos ministerija.
 
@@ -2319,3 +2322,8 @@ Lietuvos Respublikos žuvininkystės įstatymo Nr. VIII-1756 8, 12, 13, 14-1, 14
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1963](../../pakeitimai/2023/XIV-1963.md), 2023-05-18, paskelbta TAR 2023-05-31, i. k. 2023-10700
 Lietuvos Respublikos žuvininkystės įstatymo Nr. VIII-1756 2, 6, 14, 14-1, 14-3, 14-4, 15 ir 20 straipsnių pakeitimo įstatymas
+
+23.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-39](../../pakeitimai/2024/XV-39.md), 2024-12-05, paskelbta TAR 2024-12-18, i. k. 2024-22441
+Lietuvos Respublikos žuvininkystės įstatymo Nr. VIII-1756 7 straipsnio pakeitimo įstatymas
