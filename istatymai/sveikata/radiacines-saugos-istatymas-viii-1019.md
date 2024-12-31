@@ -809,7 +809,9 @@ ASMENŲ ATESTAVIMAS IR PRIPAŽINIMAS
 
 3) kurių atliktų matavimų ir (ar) apšvitos dozių įvertinimo rezultatai naudojami moksliniams tyrimams;
 
-4) turintiems kitos valstybės narės reguliuojančiosios institucijos išduotą dokumentą, įrodantį, kad jie turi teisę atlikti matavimus ir (ar) apšvitos dozių įvertinimą.
+4) turintiems kitos valstybės narės reguliuojančiosios institucijos išduotą dokumentą, įrodantį, kad jie turi teisę atlikti matavimus ir (ar) apšvitos dozių įvertinimą;
+
+5) atliekantiems aplinkos tyrimus tik branduolinės energetikos objektuose.
 
 Straipsnio dalies pakeitimai:
 [Nr. XIII-3364](../../pakeitimai/2020/XIII-3364.md), 2020-11-05, paskelbta TAR 2020-11-20, i. k. 2020-24520
@@ -1079,7 +1081,7 @@ TARPTAUTINIS BENDRADARBIAVIMAS IR INFORMACIJOS TEIKIMAS
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
-RESPUBLIKOS PREZIDENTAS                                                             VALDAS ADAMKUS
+RESPUBLIKOS PREZIDENTAS                                                               VALDAS ADAMKUS
 
 Lietuvos Respublikos
 radiacinės saugos įstatymo
