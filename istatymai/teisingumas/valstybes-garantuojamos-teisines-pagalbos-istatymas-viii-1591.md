@@ -16,7 +16,9 @@ BENDROSIOS NUOSTATOS
 
 2. Šiuo įstatymu siekiama užtikrinti Europos Sąjungos teisės aktų, nurodytų šio įstatymo priede, taikymą.
 
-3. Šis įstatymas netaikomas užsieniečiams, kurių teisę į valstybės garantuojamą teisinę pagalbą nustato Lietuvos Respublikos įstatymas „Dėl užsieniečių teisinės padėties“. Valstybės garantuojamos teisinės pagalbos teikimą Lietuvos Respublikos įstatymo „Dėl užsieniečių teisinės padėties“ nustatytais atvejais organizuoja Lietuvos Respublikos vidaus reikalų ministerija ar jos įgaliota institucija.
+3. Šis įstatymas netaikomas užsieniečiams, kurių teisę į valstybės garantuojamą teisinę pagalbą nustato Lietuvos Respublikos įstatymas „Dėl užsieniečių teisinės padėties“. Valstybės garantuojamos teisinės pagalbos teikimą įstatymo „Dėl užsieniečių teisinės padėties“ nustatytais atvejais organizuoja Lietuvos Respublikos socialinės apsaugos ir darbo ministerija ar jos įgaliota institucija.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2674](../../pakeitimai/2024/XIV-2674.md), 2024-05-30, paskelbta TAR 2024-06-07, i. k. 2024-10551
 
 2 straipsnis. Pagrindinės šio įstatymo sąvokos
 
