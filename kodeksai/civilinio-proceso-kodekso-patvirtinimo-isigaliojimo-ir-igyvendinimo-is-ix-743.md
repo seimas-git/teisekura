@@ -8370,22 +8370,31 @@ Straipsnio pakeitimai:
 
 590 straipsnis. Vykdymo vieta
 
-1. Jeigu skolininkas yra fizinis asmuo, vykdomąjį dokumentą antstolis vykdo pagal šio asmens gyvenamąją vietą, jo turto buvimo vietą arba jo darbo vietą. Nepiniginio pobūdžio vykdomuosius dokumentus dėl laikinųjų apsaugos priemonių taikymo antstolis išieškotojo prašymu gali vykdyti pagal skolininko arba išieškotojo gyvenamąją vietą ar kitą jo buvimo vietą.
-Straipsnio dalies pakeitimai:
-[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
+1. Jeigu skolininkas yra fizinis asmuo, vykdomasis dokumentas dėl pinigų sumų išieškojimo pateikiamas vykdyti:
 
-2. Jeigu skolininkas yra juridinis asmuo, vykdomąjį dokumentą antstolis vykdo šio skolininko buveinės arba jo turto buvimo vietoje.
+1) antstoliui, kurio veiklos teritorijoje yra skolininko gyvenamoji vieta;
 
-3. Antstolis vykdymo veiksmus atlieka antstolio veiklos teritorijoje.
+2) kai skolininko gyvenamoji vieta nežinoma, – antstoliui, kurio veiklos teritorijoje yra skolininko turto buvimo vieta;
 
-4. Jeigu vykdymo veiksmai turi būti atliekami kito antstolio veiklos teritorijoje, antstolis persiunčia vykdomąjį dokumentą išieškotojo rašte nurodytam antstoliui, o kai išieškotojas nenurodo kito antstolio, vykdomąjį dokumentą grąžina išieškotojui.
+3) kai skolininko turto buvimo vieta nežinoma, – antstoliui, kurio veiklos teritorijoje yra skolininko darbo vieta.
 
-5. Apygardos teismo, kurio veiklos teritorijoje yra antstolio kontoros buveinė, pirmininkas išieškotojo prašymu gali bet kurį sprendimą pavesti vykdyti kuriam nors kitam apygardos teismo veiklos teritorijoje veiklą vykdančiam antstoliui. Lietuvos apeliacinio teismo pirmininkas išieškotojo prašymu gali bet kurį sprendimą pavesti vykdyti kuriam nors kitam kitos apygardos teismo veiklos teritorijoje veiklą vykdančiam antstoliui.
+2. Jeigu skolininkas yra juridinis asmuo, vykdomasis dokumentas dėl pinigų sumų išieškojimo pateikiamas vykdyti:
 
-Straipsnio pakeitimai:
-[Nr. XI-1480](../pakeitimai/2011/XI-1480.md), 2011-06-21, Žin., 2011, Nr. 85-4126 (2011-07-13)
+1) antstoliui, kurio veiklos teritorijoje yra skolininko buveinė;
+
+2) kai skolininko buveinė nežinoma, – antstoliui, kurio veiklos teritorijoje yra skolininko turto buvimo vieta.
+
+3. Vykdomasis dokumentas dėl nepiniginio pobūdžio išieškojimo pateikiamas vykdyti antstoliui, kurio veiklos teritorijoje turi būti atliekami vykdymo veiksmai.
+
+4. Jeigu vykdomojo dokumento pateikimo vykdyti momentu antstolis jau vykdo išieškojimą iš skolininko, šio straipsnio 1 ir 2 dalys netaikomos ir vykdomasis dokumentas pateikiamas vykdyti antstoliui, jau vykdančiam išieškojimą iš šio skolininko.
+
+5. Antstolis vykdymo veiksmus atlieka savo veiklos teritorijoje. Jeigu vykdymo veiksmai turi būti atliekami kito antstolio veiklos teritorijoje, išskyrus šio Kodekso 591 straipsnio 1 dalyje nurodytą atvejį, antstolis vykdomąjį dokumentą grąžina išieškotojui.
+
+6. Apygardos teismo, kurio veiklos teritorijoje yra antstolio kontoros buveinė, pirmininkas išieškotojo prašymu gali bet kurį sprendimą pavesti vykdyti kuriam nors kitam apygardos teismo veiklos teritorijoje veiklą vykdančiam antstoliui. Lietuvos apeliacinio teismo pirmininkas išieškotojo prašymu gali bet kurį sprendimą pavesti vykdyti kuriam nors kitam kitos apygardos teismo veiklos teritorijoje veiklą vykdančiam antstoliui.
+
 Straipsnio pakeitimai:
 [Nr. XII-2479](../pakeitimai/2016/XII-2479.md), 2016-06-23, paskelbta TAR 2016-06-30, i. k. 2016-17983
+[Nr. XIV-2317](../pakeitimai/2023/XIV-2317.md), 2023-12-12, paskelbta TAR 2023-12-22, i. k. 2023-25069
 
 591 straipsnis. Vykdymo veiksmų atlikimas kito antstolio aptarnaujamoje teritorijoje
 
@@ -9322,10 +9331,11 @@ TAR pastaba. 650 straipsnio 2 dalies nuostatos taikomos ir administracinių teis
 Straipsnio dalies pakeitimai:
 [Nr. XII-2719](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26505
 
-3. Vykdomuosius dokumentus dėl pinigų sumų išieškojimo antstoliams paskirsto Antstolių informacinė sistema Sprendimų vykdymo instrukcijoje nustatyta tvarka: proporcingai visiems toje veiklos teritorijoje veikiantiems antstoliams atsižvelgiant į Sprendimų vykdymo instrukcijoje nustatytas vykdomųjų dokumentų kategorijas ir išieškotinų sumų dydžius, taip pat užtikrinant, kad naujas vykdomasis dokumentas dėl išieškojimo iš to paties skolininko būtų paskirtas vykdyti antstoliui, jau vykdančiam išieškojimą iš šio skolininko, išskyrus atvejus, kai naujas vykdomasis dokumentas nėra vykdytinas šio antstolio veiklos teritorijoje.
-TAR pastaba. Ppaildymas 3 dalimi taikomas vykdomuosius dokumentus pateikiant vykdyti nuo 2021 m. sausio 1 d. ir 3 dalyje nustatyta tvarka vykdomieji dokumentai antstoliams paskirstomi neatsižvelgiant į vykdomuosius dokumentus, pateiktus vykdyti iki įstatymo Nr. XIII-2721 įsigaliojimo.
+3. Vykdomuosius dokumentus antstoliams paskirsto Antstolių informacinė sistema Sprendimų vykdymo instrukcijoje nustatyta tvarka: proporcingai visiems toje veiklos teritorijoje veikiantiems antstoliams atsižvelgiant į Sprendimų vykdymo instrukcijoje nustatytas vykdomųjų dokumentų kategorijas ir išieškotinų sumų dydžius, taip pat užtikrinant, kad naujas vykdomasis dokumentas dėl išieškojimo iš to paties skolininko būtų paskirtas vykdyti antstoliui, jau vykdančiam išieškojimą iš šio skolininko.
 Papildyta straipsnio dalimi:
 [Nr. XIII-2721](../pakeitimai/2020/XIII-2721.md), 2019-12-19, paskelbta TAR 2019-12-30, i. k. 2019-21560
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2317](../pakeitimai/2023/XIV-2317.md), 2023-12-12, paskelbta TAR 2023-12-22, i. k. 2023-25069
 
 Straipsnio pakeitimai:
 [Nr. XI-1480](../pakeitimai/2011/XI-1480.md), 2011-06-21, Žin., 2011, Nr. 85-4126 (2011-07-13)
