@@ -221,6 +221,9 @@ PAREIGYBIŲ GRUPIŲ IR PAREIGYBIŲ SĄRAŠAS
  2.34.
  Lietuvos kultūros tarybos pirmininkas
 
+ 2.341.
+ Lietuvos gyventojų genocido ir rezistencijos tyrimo centro generalinis direktorius
+
  2.35.
  Lietuvos Respublikos specialiųjų tyrimų tarnybos direktorius, direktoriaus pavaduotojas
 
@@ -255,6 +258,7 @@ _______________________
 
 Priedo pakeitimai:
 [Nr. XIV-2410](../../pakeitimai/2023/XIV-2410.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25928
+[Nr. XIV-3039](../../pakeitimai/2024/XIV-3039.md), 2024-10-17, paskelbta TAR 2024-10-24, i. k. 2024-18436
 
 Pakeitimai:
 
@@ -262,3 +266,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2410](../../pakeitimai/2023/XIV-2410.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25928
 Lietuvos Respublikos pareiginės algos (atlyginimo) bazinio dydžio nustatymo ir asignavimų darbo užmokesčiui perskaičiavimo įstatymo Nr. XIV-2011 2, 4, 5 straipsnio ir priedo pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-3039](../../pakeitimai/2024/XIV-3039.md), 2024-10-17, paskelbta TAR 2024-10-24, i. k. 2024-18436
+Lietuvos Respublikos pareiginės algos (atlyginimo) bazinio dydžio nustatymo ir asignavimų darbo užmokesčiui perskaičiavimo įstatymo Nr. XIV-2011 priedo pakeitimo įstatymas
