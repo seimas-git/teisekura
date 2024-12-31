@@ -155,12 +155,12 @@ Straipsnio dalies pakeitimai:
 
 3. Nepilnamečių šeimos narių turtą deklaruoja vienas iš tėvų (įtėvių).
 
-4. Vyriausybės įgaliota įstaiga iki kalendorinių metų vasario 1 dienos turi pateikti centriniam mokesčio administratoriui gyventojų, kalendoriniais metais, einančiais prieš kalendorinius metus, kuriais pateikiamas šis sąrašas, ėjusių valstybės tarnautojo pareigas, taip pat kandidatavusių į šias pareigas gyventojų vardinį sąrašą.
+4. Vyriausybės įgaliota įstaiga iki kalendorinių metų vasario 1 dienos turi pateikti centriniam mokesčio administratoriui gyventojų, paskutiniais praėjusiais kalendoriniais metais ėjusių šio straipsnio 1 dalyje nurodytas pareigas, taip pat kandidatavusių, priimtų, išrinktų ar paskirtų į šias pareigas gyventojų, kurių duomenys yra tvarkomi Viešojo sektoriaus darbuotojų registre, vardinį sąrašą.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2041](../../pakeitimai/2015/XII-2041.md), 2015-11-19, paskelbta TAR 2015-11-27, i. k. 2015-18855
 [Nr. XIV-1991](../../pakeitimai/2023/XIV-1991.md), 2023-05-25, paskelbta TAR 2023-06-09, i. k. 2023-11561
 
-5. Įmonės, įstaigos ir organizacijos, įgaliotos tvarkyti šio straipsnio 1 dalies 5–16, 23, 29, 30, 33 punktuose nurodytų gyventojų duomenis, jeigu šie duomenys nėra pateikti Vyriausybės įgaliotai įstaigai, turi pateikti centriniam mokesčio administratoriui gyventojų, paskutiniais praėjusiais kalendoriniais metais ėjusių šio straipsnio 1 dalies 5–16, 23, 29, 30, 33 punktuose nurodytas pareigas, taip pat kandidatavusių, priimtų, išrinktų ar paskirtų į šias pareigas gyventojų vardinius sąrašus.
+5. Įmonės, įstaigos ir organizacijos, įgaliotos tvarkyti šio straipsnio 1 dalies 5–16, 23, 29, 30, 33 punktuose nurodytų gyventojų duomenis, jeigu šie duomenys nėra tvarkomi Viešojo sektoriaus darbuotojų registre, turi pateikti centriniam mokesčio administratoriui gyventojų, paskutiniais praėjusiais kalendoriniais metais ėjusių šio straipsnio 1 dalies 5–16, 23, 29, 30, 33 punktuose nurodytas pareigas, taip pat kandidatavusių, priimtų, išrinktų ar paskirtų į šias pareigas gyventojų vardinius sąrašus.
 Papildyta straipsnio dalimi:
 [Nr. XII-2041](../../pakeitimai/2015/XII-2041.md), 2015-11-19, paskelbta TAR 2015-11-27, i. k. 2015-18855
 Straipsnio dalies pakeitimai:
