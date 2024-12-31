@@ -862,7 +862,7 @@ YPATYBĖS
 
 2. Valstybinis visuomenės sveikatos stiprinimo fondas nėra juridinis asmuo.
 
-3. Valstybinį visuomenės sveikatos stiprinimo fondą administruoja Sveikatos apsaugos ministerija, vadovaudamasi Valstybinio visuomenės sveikatos stiprinimo fondo nuostatais. Valstybinio visuomenės sveikatos stiprinimo fondo administravimo išlaidos negali viršyti 4 procentų metinio Valstybinio visuomenės sveikatos stiprinimo fondo biudžeto.
+3. Valstybinį visuomenės sveikatos stiprinimo fondą administruoja sveikatos apsaugos ministro įgaliota įstaiga, vadovaudamasi Valstybinio visuomenės sveikatos stiprinimo fondo nuostatais. Valstybinio visuomenės sveikatos stiprinimo fondo administravimo išlaidos negali viršyti 4 procentų metinio Valstybinio visuomenės sveikatos stiprinimo fondo biudžeto.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2191](../../pakeitimai/2023/XIV-2191.md), 2023-10-10, paskelbta TAR 2023-10-25, i. k. 2023-20771
 
