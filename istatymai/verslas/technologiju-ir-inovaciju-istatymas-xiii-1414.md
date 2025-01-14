@@ -286,6 +286,10 @@ Straipsnio punkto pakeitimai:
 Papildyta straipsnio punktu:
 [Nr. XV-105](../../pakeitimai/2025/XV-105.md), 2025-01-14, paskelbta TAR 2025-01-22, i. k. 2025-00715
 
+122) pagal Reglamento (ES) 2024/1689 28 straipsnio 1 dalį ir 70 straipsnio 1 dalį atlieka nacionalinės kompetentingos institucijos – notifikuojančiosios institucijos – funkcijas, vadovaudamasi Reglamentu (ES) 2024/1689, ekonomikos ir inovacijų ministro nustatytomis atitikties vertinimo įstaigų vertinimo, paskyrimo, notifikavimo ir stebėjimo procedūromis, taip pat kitais atitikties vertinimą reglamentuojančiais teisės aktais;
+Papildyta straipsnio punktu:
+[Nr. XV-105](../../pakeitimai/2025/XV-105.md), 2025-01-14, paskelbta TAR 2025-01-22, i. k. 2025-00715
+
 13) atlieka kitas šiame įstatyme nustatytas funkcijas.
 
 3. Valstybės technologijų ir inovacijų politiką įgyvendinanti institucija turi teisę gauti iš valstybės ir savivaldybės institucijų bei įstaigų ir organizacijų, valstybės registrų, kitų asmenų, kurių veikla susijusi su valstybės reguliuojamomis technologijų ir inovacijų sritimis, informaciją, būtiną nustatytoms funkcijoms atlikti.
