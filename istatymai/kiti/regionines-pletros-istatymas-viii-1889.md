@@ -407,9 +407,13 @@ REGIONO PLĖTROS TARYBOS STATUSAS, STEIGIMAS, VALDYMAS, VEIKLA, FINANSAVIMAS, PA
 
 3. Regiono plėtros tarybos visuotinio dalyvių susirinkimo, kolegijos ir regiono plėtros tarybos administracijos direktoriaus kompetencijos, kolegijos sudarymo ir regiono plėtros tarybos administracijos direktoriaus skyrimo tvarkos nurodyti nereikia, jeigu tai nesiskiria nuo šiame įstatyme nustatytųjų ir apie tai nurodoma regiono plėtros tarybos nuostatuose.
 
-4. Regiono plėtros tarybos nuostatus turi pasirašyti visų steigėjų įgalioti asmenys. Pakeistus regiono plėtros tarybos nuostatus pasirašo regiono plėtros tarybos visuotinio dalyvių susirinkimo, priėmusio sprendimą pakeisti nuostatus, įgaliotas asmuo.
+4. Neteko galios nuo 2025-01-15
+Straipsnio dalies naikinimas:
+[Nr. XIV-2633](../../pakeitimai/2024/XIV-2633.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09668
 
-5. Regiono plėtros tarybos nuostatus pasirašiusių asmenų parašų tikrumo notaras neliudija.
+5. Neteko galios nuo 2025-01-15
+Straipsnio dalies naikinimas:
+[Nr. XIV-2633](../../pakeitimai/2024/XIV-2633.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09668
 
 19 straipsnis. Regiono plėtros tarybos dalyviai
 
@@ -938,3 +942,8 @@ Lietuvos Respublikos regioninės plėtros įstatymo Nr. VIII-1889 12 straipsnio 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2000](../../pakeitimai/2023/XIV-2000.md), 2023-05-25, paskelbta TAR 2023-06-09, i. k. 2023-11574
 Lietuvos Respublikos regioninės plėtros įstatymo Nr. VIII-1889 26, 27 straipsnių ir priedo pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2633](../../pakeitimai/2024/XIV-2633.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09668
+Lietuvos Respublikos regioninės plėtros įstatymo Nr. VIII-1889 18 straipsnio pakeitimo įstatymas
