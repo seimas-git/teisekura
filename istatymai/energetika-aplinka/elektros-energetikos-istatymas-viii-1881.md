@@ -2909,7 +2909,9 @@ ENERGIJOS KAUPIMAS
 
 4. Energijos kaupimo įrenginio savininkas turi teisę vykdyti ir kitą energetikos veiklą, išskyrus atvejus, kai tokia veikla yra nesuderinama su šiame įstatyme ir (ar) Lietuvos Respublikos gamtinių dujų įstatyme nustatytais nepriklausomumo ir (ar) veiklos atskyrimo reikalavimais vykdant elektros energijos ar gamtinių dujų perdavimo ar skirstymo veiklą.
 
-5. Energijos kaupimo įrenginio savininkui, perdavimo sistemos operatoriui teikiančiam izoliuoto darbo rezervo paslaugą, šio straipsnio nuostatos taikomos tiek, kiek jos neprieštarauja Elektros energetikos sistemos sujungimo su kontinentinės Europos elektros tinklais darbui sinchroniniu režimu įstatymo nuostatoms.
+5. Vyriausybės paskirtam elektros energijos kaupimo įrenginių sistemos operatoriui šio straipsnio nuostatos taikomos tiek, kiek jos neprieštarauja Elektros energetikos sistemos sujungimo su kontinentinės Europos elektros tinklais darbui sinchroniniu režimu įstatymo nuostatoms.
+Straipsnio dalies pakeitimai:
+[Nr. XV-93](../../pakeitimai/2020/XIII-2900.md), 2024-12-19, paskelbta TAR 2024-12-23, i. k. 2024-23085
 
 482 straipsnis. Energijos kaupimo įrenginių prijungimas prie elektros tinklų
 
@@ -2935,7 +2937,9 @@ Straipsnio dalies naikinimas:
 
 1. Perdavimo sistemos operatorius negali turėti nuosavybės teise, plėtoti, valdyti arba eksploatuoti energijos kaupimo įrenginių, išskyrus šiame straipsnyje nustatytus atvejus.
 
-2. Pagal perdavimo sistemos operatoriaus pagrįstą Tarybos nustatyta tvarka teikiamą prašymą Taryba leidžia perdavimo sistemos operatoriui turėti nuosavybės teise, plėtoti, valdyti arba eksploatuoti energijos kaupimo įrenginius, jeigu Taryba patvirtina, kad tie energijos kaupimo įrenginiai yra integruotieji elektros tinklo komponentai. Be to, Taryba leidžia perdavimo sistemos operatoriui turėti nuosavybės teise energijos kaupimo įrenginių, juos plėtoti, valdyti arba eksploatuoti, jeigu Taryba nustato, kad yra įvykdytos visos šios sąlygos:
+2. Pagal perdavimo sistemos operatoriaus ir (ar) su perdavimo sistemos operatoriumi susijusios įmonės pagrįstą Tarybos nustatyta tvarka teikiamą prašymą Taryba leidžia perdavimo sistemos operatoriui ir (ar) su perdavimo sistemos operatoriumi susijusiai įmonei turėti nuosavybės teise, plėtoti, valdyti arba eksploatuoti energijos kaupimo įrenginius, jeigu Taryba patvirtina, kad tie energijos kaupimo įrenginiai yra integruotieji elektros tinklo komponentai. Be to, Taryba leidžia perdavimo sistemos operatoriui ir (ar) su perdavimo sistemos operatoriumi susijusiai įmonei turėti nuosavybės teise energijos kaupimo įrenginių, juos plėtoti, valdyti arba eksploatuoti, jeigu Taryba nustato, kad yra įvykdytos visos šios sąlygos:
+Straipsnio dalies pakeitimai:
+[Nr. XV-93](../../pakeitimai/2020/XIII-2900.md), 2024-12-19, paskelbta TAR 2024-12-23, i. k. 2024-23085
 
 1) po perdavimo sistemos operatoriaus įvykdyto atviro, skaidraus ir nediskriminacinio konkurso, kurio sąlygas derina ir rezultatus tvirtina Taryba, kitiems asmenims nebuvo suteikta teisė turėti nuosavybės teise, plėtoti, valdyti arba eksploatuoti tokių energijos kaupimo įrenginių arba jie negalėjo tų paslaugų suteikti pagrįstomis kainomis ir laiku;
 
@@ -3541,7 +3545,9 @@ Papildyta straipsnio dalimi:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1170](../../pakeitimai/2020/XIII-2900.md), 2022-06-23, paskelbta TAR 2022-07-07, i. k. 2022-14907
 
-5. Balansavimo energija prekiaujama ir atsiskaitymai už disbalansą vykdomi balansavimo paslaugų rinkoje sutarčių tarp rinkos dalyvių pagrindu šiame įstatyme, Reglamente (ES) 2017/2195 ir Elektros energijos rinkos taisyklėse nustatyta tvarka ir sąlygomis. Perdavimo sistemos operatorius rengia balansavimo paslaugų teikimo sutarties (balansavimo paslaugų teikėjams taikomų nuostatų ir sąlygų) ir atsiskaitymo už disbalansą sutarties (už balansą atsakingoms šalims taikomų nuostatų ir sąlygų) standartines sąlygas, teikia jas tvirtinti Tarybai ir, Tarybai patvirtinus, paskelbia savo interneto svetainėje.
+5. Balansavimo energija prekiaujama ir atsiskaitymai už disbalansą vykdomi balansavimo paslaugų rinkoje sutarčių tarp rinkos dalyvių pagrindu šiame įstatyme, Reglamente (ES) 2017/2195 ir Elektros energijos rinkos taisyklėse nustatyta tvarka ir sąlygomis, išskyrus šio įstatymo 481 straipsnio 5 dalyje ir 483 straipsnio 22 dalyje nustatytus atvejus. Perdavimo sistemos operatorius rengia balansavimo paslaugų teikimo sutarties (balansavimo paslaugų teikėjams taikomų nuostatų ir sąlygų) ir atsiskaitymo už disbalansą sutarties (už balansą atsakingoms šalims taikomų nuostatų ir sąlygų) standartines sąlygas, teikia jas tvirtinti Tarybai ir, Tarybai patvirtinus, paskelbia savo interneto svetainėje.
+Straipsnio dalies pakeitimai:
+[Nr. XV-93](../../pakeitimai/2020/XIII-2900.md), 2024-12-19, paskelbta TAR 2024-12-23, i. k. 2024-23085
 
 6. Paklausos telkėjas prekiauja elektros energija vadovaudamasis Elektros energijos rinkos taisyklėmis ir (ar) perdavimo sistemos operatoriaus nustatytomis sąlygomis. Paklausos telkėjas arba jo už balansą atsakinga šalis atsako už paklausos telkėjo veikloje sukeltą disbalansą.
 
@@ -4985,7 +4991,9 @@ priedas
 
 20. 2019 m. birželio 5 d. Europos Parlamento ir Tarybos reglamentas (ES) 2019/943 dėl elektros energijos vidaus rinkos.
 
-21. 2019 m. birželio 5 d. Europos Parlamento ir Tarybos direktyva (ES) 2019/944 dėl elektros energijos vidaus rinkos bendrųjų taisyklių, kuria iš dalies keičiama Direktyva 2012/27/ES.
+21. 2019 m. birželio 5 d. Europos Parlamento ir Tarybos direktyva (ES) 2019/944 dėl elektros energijos vidaus rinkos bendrųjų taisyklių, kuria iš dalies keičiama Direktyva 2012/27/ES su paskutiniais pakeitimais, padarytais 2024 m. birželio 13 d. Europos Parlamento ir Tarybos direktyva (ES) 2024/1711.
+Punkto pakeitimai:
+[Nr. XV-93](../../pakeitimai/2020/XIII-2900.md), 2024-12-19, paskelbta TAR 2024-12-23, i. k. 2024-23085
 
 Priedo pakeitimai:
 [Nr. XIII-3017](../../pakeitimai/2020/XIII-2900.md), 2020-06-04, paskelbta TAR 2020-06-17, i. k. 2020-13234
