@@ -2790,6 +2790,9 @@ ATSAKOMYBĖ IR SKUNDŲ NAGRINĖJIMAS
 2) nustatyti įpareigojimą atlikti tam tikrus veiksmus.
 
 8. Taikydamas laikinąsias apsaugos priemones ginčo šalies prašymu bendrosios kompetencijos teismas per nustatytą terminą įpareigoja pateikti nuostolių, galinčių atsirasti dėl laikinųjų apsaugos priemonių taikymo, atlyginimo užtikrinimą. Nuostolių dydis apskaičiuojamas vadovaujantis Elektros energetikos įstatymo 211 straipsnio 1 dalyje nurodyta tvarka. Nuostolių dydis apskaičiuojamas dauginant prašomų rezervuoti elektros tinklų pralaidumų dydį (kW) iš 50 eurų už 1 kW. Šių nuostolių atlyginimas gali būti užtikrinamas ir banko garantija. Nesumokėjus nuostolių atlyginimui užtikrinti skirtų pinigų arba nepateikus banko garantijos per nustatytą terminą, per 3 darbo dienas nuo termino pabaigos dienos bendrosios kompetencijos teismas privalo panaikinti taikytas laikinąsias apsaugos priemones.
+TAR pastaba: Pripažinti, kad Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymo 64 straipsnio (2023 m. gruodžio 19 d. redakcija, TAR, 2023-12-29, Nr. 25900) 8 dalis prieštarauja Lietuvos Respublikos Konstitucijos 30 straipsnio 1 daliai, 109 straipsnio 1 daliai, konstituciniams teisinės valstybės, teisingumo principams.
+Straipsnio dalies pakeitimai:
+[Nr. KT7-N1/2025](../../pakeitimai/2025/KT7-N1_2025.md), 2025-01-23, paskelbta TAR 2025-01-23, i. k. 2025-00899
 
 Straipsnio pakeitimai:
 [Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
@@ -3047,3 +3050,8 @@ Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymo Nr. XI-1
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2937](../../pakeitimai/2024/XIV-2937.md), 2024-07-16, paskelbta TAR 2024-07-25, i. k. 2024-13610
 Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymo Nr. XI-1375 22 straipsnio pakeitimo įstatymas
+
+31.
+Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
+[Nr. KT7-N1/2025](../../pakeitimai/2025/KT7-N1_2025.md), 2025-01-23, paskelbta TAR 2025-01-23, i. k. 2025-00899
+Dėl Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymo 64 straipsnio (2023 m. gruodžio 19 d. redakcija) 8 dalies atitikties Lietuvos Respublikos Konstitucijai
