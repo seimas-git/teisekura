@@ -122,9 +122,10 @@ BENDROSIOS NUOSTATOS
 
 53. Vidutinės tikimybės potvynis – 1 procento pasikartojimo tikimybės potvynis, kai, remiantis hidrologiniais skaičiavimais, tokių pat charakteristikų potvynis gali pasikartoti vieną kartą per šimtą metų.
 
-54. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos aplinkos apsaugos įstatyme, Lietuvos Respublikos aplinkos oro apsaugos įstatyme, Lietuvos Respublikos atliekų tvarkymo įstatyme, Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatyme, Lietuvos Respublikos aviacijos įstatyme, Lietuvos Respublikos branduolinės energijos įstatyme, Lietuvos Respublikos cheminių medžiagų ir cheminių mišinių įstatyme, Lietuvos Respublikos civilinės saugos įstatyme, Lietuvos Respublikos elektroninių ryšių įstatyme, Lietuvos Respublikos elektros energetikos įstatyme, Lietuvos Respublikos energetikos įstatyme, Lietuvos Respublikos gamtinių dujų įstatyme, Lietuvos Respublikos geležinkelių transporto eismo saugos įstatyme, Lietuvos Respublikos geležinkelių transporto kodekse, Lietuvos Respublikos geodezijos ir kartografijos įstatyme, Lietuvos Respublikos geriamojo vandens įstatyme, Lietuvos Respublikos geriamojo vandens tiekimo ir nuotekų tvarkymo įstatyme, Lietuvos Respublikos gyvūnų gerovės ir apsaugos įstatyme, Lietuvos Respublikos kelių įstatyme, Lietuvos Respublikos Klaipėdos valstybinio jūrų uosto įstatyme, Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatyme, Lietuvos Respublikos melioracijos įstatyme, Lietuvos Respublikos miškų įstatyme, Lietuvos Respublikos nekilnojamojo kultūros paveldo apsaugos įstatyme, Lietuvos Respublikos nekilnojamojo turto kadastro įstatyme, Lietuvos Respublikos nekilnojamojo turto registro įstatyme, Lietuvos Respublikos pajūrio juostos įstatyme, Lietuvos Respublikos planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatyme, Lietuvos Respublikos priešgaisrinės saugos įstatyme, Lietuvos Respublikos radiacinės saugos įstatyme, Lietuvos Respublikos saugios laivybos įstatyme, Lietuvos Respublikos saugomų gyvūnų, augalų ir grybų rūšių įstatyme, Lietuvos Respublikos saugomų teritorijų įstatyme, Lietuvos Respublikos statybos įstatyme, Lietuvos Respublikos šilumos ūkio įstatyme, Lietuvos Respublikos švietimo įstatyme, Lietuvos Respublikos teritorijų planavimo įstatyme, Lietuvos Respublikos triukšmo valdymo įstatyme, Lietuvos Respublikos vadovybės apsaugos įstatyme, Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatyme, Lietuvos Respublikos valstybės sienos ir jos apsaugos įstatyme, Lietuvos Respublikos vandens įstatyme, Lietuvos Respublikos visuomenės sveikatos priežiūros įstatyme, Lietuvos Respublikos žemės gelmių įstatyme, Lietuvos Respublikos žemės įstatyme, Lietuvos Respublikos žmonių palaikų laidojimo įstatyme, Lietuvos Respublikos žuvininkystės įstatyme.
+54. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos aplinkos apsaugos įstatyme, Lietuvos Respublikos aplinkos oro apsaugos įstatyme, Lietuvos Respublikos atliekų tvarkymo įstatyme, Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatyme, Lietuvos Respublikos aviacijos įstatyme, Lietuvos Respublikos branduolinės energijos įstatyme, Lietuvos Respublikos cheminių medžiagų ir cheminių mišinių įstatyme, Lietuvos Respublikos civilinės saugos įstatyme, Lietuvos Respublikos elektroninių ryšių įstatyme, Lietuvos Respublikos elektros energetikos įstatyme, Lietuvos Respublikos energetikos įstatyme, Lietuvos Respublikos gamtinių dujų įstatyme, Lietuvos Respublikos geležinkelių transporto eismo saugos įstatyme, Lietuvos Respublikos geležinkelių transporto kodekse, Lietuvos Respublikos geodezijos ir kartografijos įstatyme, Lietuvos Respublikos geriamojo vandens įstatyme, Lietuvos Respublikos geriamojo vandens tiekimo ir nuotekų tvarkymo įstatyme, Lietuvos Respublikos gyvūnų gerovės ir apsaugos įstatyme, Lietuvos Respublikos kelių įstatyme, Lietuvos Respublikos Klaipėdos valstybinio jūrų uosto įstatyme, Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatyme, Lietuvos Respublikos melioracijos įstatyme, Lietuvos Respublikos miškų įstatyme, Lietuvos Respublikos nekilnojamojo kultūros paveldo apsaugos įstatyme, Lietuvos Respublikos nekilnojamojo turto kadastro įstatyme, Lietuvos Respublikos nekilnojamojo turto registro įstatyme, Lietuvos Respublikos pajūrio juostos įstatyme, Lietuvos Respublikos planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatyme, Lietuvos Respublikos priešgaisrinės saugos įstatyme, Lietuvos Respublikos radiacinės saugos įstatyme, Lietuvos Respublikos reklamos įstatyme, Lietuvos Respublikos saugios laivybos įstatyme, Lietuvos Respublikos saugomų gyvūnų, augalų ir grybų rūšių įstatyme, Lietuvos Respublikos saugomų teritorijų įstatyme, Lietuvos Respublikos saugaus eismo automobilių keliais įstatyme, Lietuvos Respublikos statybos įstatyme, Lietuvos Respublikos šilumos ūkio įstatyme, Lietuvos Respublikos švietimo įstatyme, Lietuvos Respublikos teritorijų planavimo įstatyme, Lietuvos Respublikos triukšmo valdymo įstatyme, Lietuvos Respublikos vadovybės apsaugos įstatyme, Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatyme, Lietuvos Respublikos valstybės sienos ir jos apsaugos įstatyme, Lietuvos Respublikos vandens įstatyme, Lietuvos Respublikos visuomenės sveikatos priežiūros įstatyme, Lietuvos Respublikos žemės gelmių įstatyme, Lietuvos Respublikos žemės įstatyme, Lietuvos Respublikos žmonių palaikų laidojimo įstatyme, Lietuvos Respublikos žuvininkystės įstatyme.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-634](../../pakeitimai/2021/XIV-634.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24229
+[Nr. XIV-3151](../../pakeitimai/2024/XIV-3151.md), 2024-11-12, paskelbta TAR 2024-11-20, i. k. 2024-20209
 
 3 straipsnis. Apsaugos, sanitarinės apsaugos, aerodromo triukšmo apsauginių zonų nustatymo principai
 
@@ -419,13 +420,17 @@ Nustatomos šios kelių apsaugos zonos:
 
 1) statyti ir (ar) rekonstruoti pastatus (jeigu rekonstravimo metu didėja pastato išorės matmenys), kurie nesusiję su kelių transporto priemonių ir eismo dalyvių aptarnavimu, išskyrus pastatus miestuose, miesteliuose, kompaktiškai užstatytose kaimų teritorijose, kurie statomi ir (ar) rekonstruojami pagal šio straipsnio 2 dalies reikalavimus;
 
-2) įrengti išorinę reklamą;
+2) įrengti išorinę reklamą, išskyrus šio straipsnio 2 dalies 6 punkte nurodytą atvejį;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-3151](../../pakeitimai/2024/XIV-3151.md), 2024-11-12, paskelbta TAR 2024-11-20, i. k. 2024-20209
 
 3) naudoti reklamą, imituojančią kelio ženklus ir (arba) naudojančią kelio ženklų simboliką.
 
 2. Kelių apsaugos zonose, Teritorijų planavimo įstatyme, Statybos įstatyme ar Lietuvos Respublikos susisiekimo ministro nustatyta tvarka gavus kelio savininko ar valdytojo pritarimą (derinimą) projektui ar numatomai veiklai, leidžiama:
 
-1) statyti, rekonstruoti statinius ar įrengti įrenginius, išskyrus pastatus, kurių statyba nėra draudžiama pagal šio straipsnio 1 dalies 1 punktą, taip pat laikinus sniegą sulaikančius įrenginius rudens, žiemos ir pavasario laikotarpiais;
+1) statyti, rekonstruoti statinius ar įrengti įrenginius, įskaitant pastatus, kurių statyba nėra draudžiama pagal šio straipsnio 1 dalies 1 punktą, taip pat laikinus sniegą sulaikančius įrenginius rudens, žiemos ir pavasario laikotarpiais;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-3151](../../pakeitimai/2024/XIV-3151.md), 2024-11-12, paskelbta TAR 2024-11-20, i. k. 2024-20209
 
 2) statyti paminklinius akcentus-simbolius;
 
@@ -435,7 +440,13 @@ Nustatomos šios kelių apsaugos zonos:
 
 5) miestuose, miesteliuose ir kaimų kompaktiškai užstatytose teritorijose statyti ir (ar) rekonstruoti pastatus (jeigu rekonstravimo metu didėja pastato išorės matmenys), kurie nesusiję su kelių transporto priemonių ir eismo dalyvių aptarnavimu;
 
-6) kelių apsaugos zonos dalyje, sutampančioje su kelio juostos dalimi, organizuoti renginius, susijusius su žmonių susibūrimu, vykdyti prekybinę veiklą ir (ar) kitus darbus, nenurodytus šios dalies 1–5 punktuose.
+6) gyvenvietėse įrengti išorinę reklamą;
+Papildyta straipsnio punktu:
+[Nr. XIV-3151](../../pakeitimai/2024/XIV-3151.md), 2024-11-12, paskelbta TAR 2024-11-20, i. k. 2024-20209
+
+7) kelių apsaugos zonos dalyje, sutampančioje su kelio juostos dalimi, organizuoti renginius, susijusius su žmonių susibūrimu, vykdyti prekybinę veiklą ir (ar) kitus darbus, nenurodytus šios dalies 1–6 punktuose.
+Straipsnio punkto pakeitimai:
+[Nr. XIV-3151](../../pakeitimai/2024/XIV-3151.md), 2024-11-12, paskelbta TAR 2024-11-20, i. k. 2024-20209
 
 3. Kelio savininkas ar valdytojas nepritaria projektui ar numatomai veiklai, jeigu šio straipsnio 2 dalyje nurodyti darbai trukdys numatytam kelių plėtros vystymui ir priežiūrai, pablogins kelio techninę būklę, neužtikrins kelių transporto eismo saugumo reikalavimų laikymosi ir (ar) kels pavojų aplinkai, žmonių turtui, gyvybei ar sveikatai.
 
@@ -3979,3 +3990,8 @@ Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatymo Nr. XIII
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2380](../../pakeitimai/2023/XIV-2323.md), 2023-12-14, paskelbta TAR 2023-12-23, i. k. 2023-25331
 Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatymo Nr. XIII-2166 95 ir 108 straipsnių pakeitimo įstatymas
+
+14.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-3151](../../pakeitimai/2024/XIV-3151.md), 2024-11-12, paskelbta TAR 2024-11-20, i. k. 2024-20209
+Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatymo Nr. XIII-2166 2 ir 19 straipsnių pakeitimo įstatymas
