@@ -1,10 +1,5 @@
 Įstatymas paskelbtas: Žin. 2004, Nr. 72-2489, i. k. 1041010ISTA0IX-2152
 
-TAR pastaba. Procedūros, susijusios su valstybinės žemės, perduotos patikėjimo teise viešosios geležinkelių infrastruktūros valdytojui, valdymu ir naudojimu, ir kitos  įstatyme Nr. XIV-2134 numatytos procedūros, pradėtos, bet nebaigtos iki  įstatymo Nr. XIV-2134  įsigaliojimo dienos (2024-01-01), tęsiamos ir baigiamos iki  įstatymo Nr. XIV-2134 įsigaliojimo dienos (2024-01-01) galiojusia tvarka ir sąlygomis. Procedūros yra pradėtos, jeigu Nacionalinės žemės tarnybai prie Aplinkos ministerijos (toliau – Nacionalinė žemės tarnyba) pagal jos kompetenciją ar viešosios geležinkelių infrastruktūros valdytojui iki  įstatymo Nr. XIV-2134  įsigaliojimo dienos (2024-01-01) buvo pateiktas prašymas dėl administracinės paslaugos suteikimo ir ši paslauga nebuvo suteikta arba jeigu Nacionalinė žemės tarnyba ar viešosios geležinkelių infrastruktūros valdytojas iki įstatymo   Nr. XIV-2134  įsigaliojimo dienos (2024-01-01) savo iniciatyva pradėjo vykdyti procedūras, susijusias su viešosios geležinkelių infrastruktūros valdytojo patikėjimo teise valdoma valstybine žeme, ir jų nebaigė.
-Lietuvos Respublikos Seimas, Įstatymas
-[Nr. XIV-2134](../pakeitimai/2023/XIV-2134.md), 2023-06-29, paskelbta TAR 2023-07-11, i. k. 2023-14327
-Lietuvos Respublikos geležinkelių transporto kodekso 9, 23-1 ir 30-2 straipsnių pakeitimo įstatymas
-
 LIETUVOS RESPUBLIKOS
 GELEŽINKELIŲ TRANSPORTO KODEKSO PATVIRTINIMO, ĮSIGALIOJIMO IR TAIKYMO
 ĮSTATYMAS
@@ -300,11 +295,12 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1858](../pakeitimai/2016/XII-2488.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00218
 
-52. Kitos šiame Kodekse vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos civiliniame kodekse, Lietuvos Respublikos transporto veiklos pagrindų įstatyme, Lietuvos Respublikos transporto lengvatų įstatyme, Lietuvos Respublikos draudimo įstatyme, Lietuvos Respublikos geležinkelių transporto eismo saugos įstatyme, Lietuvos Respublikos konkurencijos įstatyme, Lietuvos Respublikos mobilizacijos ir priimančiosios šalies paramos įstatyme, Lietuvos Respublikos statybos įstatyme, Lietuvos Respublikos pavojingų krovinių vežimo automobilių, geležinkelių ir vidaus vandenų transportu įstatyme, Reglamente (ES) Nr. 913/2010, Reglamente (ES) 2015/1100, Reglamente (ES) 2017/2177.
+52. Kitos šiame Kodekse vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos civiliniame kodekse, Lietuvos Respublikos draudimo įstatyme, Lietuvos Respublikos geležinkelių transporto eismo saugos įstatyme, Lietuvos Respublikos konkurencijos įstatyme, Lietuvos Respublikos mobilizacijos ir priimančiosios šalies paramos įstatyme, Lietuvos Respublikos pavojingų krovinių vežimo automobilių, geležinkelių ir vidaus vandenų keliais įstatyme, Lietuvos Respublikos statybos įstatyme, Lietuvos Respublikos transporto veiklos pagrindų įstatyme, Lietuvos Respublikos viešojo keleivinio transporto lengvatų įstatyme, Reglamente (ES) Nr. 913/2010, Reglamente (ES) 2015/1100, Reglamente (ES) 2017/2177.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1858](../pakeitimai/2016/XII-2488.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00218
 [Nr. XIII-3419](../pakeitimai/2020/XIII-3417.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24575
 [Nr. XIV-772](../pakeitimai/2021/XIV-632.md), 2021-12-14, paskelbta TAR 2021-12-28, i. k. 2021-27357
+[Nr. XV-121](../pakeitimai/2025/XV-121.md), 2025-03-13, paskelbta TAR 2025-03-18, i. k. 2025-04415
 
 Straipsnio pakeitimai:
 Nr. X-653, 2006-06-08, Žin., 2006, Nr. 72-2672 (2006-06-28)
@@ -1710,7 +1706,7 @@ Papildyta straipsniu:
 Papildyta straipsniu:
 [Nr. XIV-772](../pakeitimai/2021/XIV-632.md), 2021-12-14, paskelbta TAR 2021-12-28, i. k. 2021-27357
 
-30 straipsnis. Neteko galios nuo 2013-07-01.
+30 straipsnis. Neteko galios 2013-07-01.
 Straipsnio pakeitimai:
 Nr. X-653, 2006-06-08, Žin., 2006, Nr. 72-2672 (2006-06-28)
 [Nr. XII-235](../pakeitimai/2013/XII-235.md), 2013-04-18, Žin., 2013, Nr. 46-2242 (2013-05-07)
@@ -1920,16 +1916,7 @@ Kodeksas papildytas straipsniu:
 Straipsnio pakeitimai:
 [Nr. XII-1623](../pakeitimai/2015/XII-1604.md), 2015-04-16, paskelbta TAR 2015-04-30, i. k. 2015-06524
 
-332 straipsnis. Neįgaliųjų arba ribotos judėsenos asmenų vežimas vietiniais maršrutais
-
-1. Vežant neįgaliuosius arba ribotos judėsenos asmenis vietiniais maršrutais, geležinkelių infrastruktūros valdytojas ir geležinkelio įmonė (vežėjas) privalo užtikrinti, kad neįgaliesiems arba ribotos judėsenos asmenims būtų suteikta pagalba patekti į peronus, įlipti ir išlipti iš riedmenų techniškai tam pritaikytose geležinkelio stotyse, peronuose, kai riedmenys yra techniškai pritaikyti  neįgaliesiems arba ribotos judėsenos asmenims aptarnauti ir yra pagalbą teikiantis personalas. Jeigu geležinkelio stotys, peronai ir riedmenys nėra techniškai pritaikyti neįgaliesiems arba ribotos judėsenos asmenims aptarnauti, geležinkelių infrastruktūros valdytojai ir geležinkelio įmonės (vežėjai) imasi visų įmanomų ir pagrįstų priemonių, kad šiems asmenims būtų suteikta galimybė naudotis geležinkelių transportu.
-
-2. Neįgalusis arba ribotos judėsenos asmuo ne vėliau kaip prieš 24 valandas iki keleivinio traukinio išvykimo pagal tvarkaraštį turi pranešti geležinkelių infrastruktūros valdytojui ar geležinkelio įmonei (vežėjui), kad jam reikės šio straipsnio 1 dalyje nurodytos pagalbos. Jeigu neįgalusis arba ribotos judėsenos asmuo yra įsigijęs terminuotą bilietą, informaciją apie savo keliones jis gali pateikti iš anksto vieną kartą. Šios informacijos pateikimo tvarką geležinkelio įmonė (vežėjas) turi nustatyti pagal Reglamento (EB) Nr. 1371/2007  19 straipsnio 1 dalyje nurodytas taisykles.
-
-3. Jeigu neįgalusis arba ribotos judėsenos asmuo nepateikia informacijos šio straipsnio 2 dalyje nustatyta tvarka, geležinkelių infrastruktūros valdytojas ir geležinkelio įmonė (vežėjas) imasi visų įmanomų ir pagrįstų priemonių, kad būtų suteikta būtina nemokama pagalba, siekiant užtikrinti neįgaliajam arba ribotos judėsenos asmeniui galimybę naudotis geležinkelių transportu.
-
-4. Geležinkelių infrastruktūros valdytojas ir geležinkelio įmonė (vežėjas), gavę pranešimą apie būtiną pagalbą neįgaliajam arba ribotos judėsenos asmeniui, praneša jam, į kurią vietą ir kokiu laiku jis turi atvykti. Nurodytas atvykimo laikas negali būti ankstesnis negu viena valanda iki tvarkaraštyje paskelbto keleivinio traukinio išvykimo. Jeigu atvykimo laikas yra nenurodytas, neįgalusis arba ribotos judėsenos asmuo į nustatytą vietą privalo atvykti ne vėliau kaip likus 30 minučių iki tvarkaraštyje paskelbto keleivinio traukinio išvykimo laiko.
-TAR pastaba. 332 straipsnis galioja iki 2024 m. gruodžio 2 d.
+332 straipsnis. Neteko galios 2024-12-02
 
 Papildyta straipsniu:
 [Nr. XIII-2685](../pakeitimai/2019/XIII-2685.md), 2019-12-13, paskelbta TAR 2019-12-21, i. k. 2019-20999
@@ -1940,7 +1927,13 @@ Papildyta straipsniu:
 
 2. Keleivių ir bagažo vežimo tarptautinio susisiekimo maršrutais užmokestį nustato geležinkelio įmonė (vežėjas) Lietuvos Respublikos tarptautinių sutarčių dėl tarptautinio susisiekimo nustatyta tvarka.
 
-3. Keleivių važiavimo keleiviniais traukiniais lengvatos ir geležinkelio įmonių (vežėjų) patirtų išlaidų (negautų pajamų) dėl keleiviams taikytų važiavimo keleiviniais traukiniais lengvatų kompensavimo (atlyginimo) tvarka nustatytos Transporto lengvatų įstatyme.
+3. Keleiviams, vykstantiems keleiviniais traukiniais, taikomas viešojo keleivinio transporto lengvatas ir geležinkelio įmonių (vežėjų) išlaidų (negautų pajamų), patirtų dėl šių lengvatų taikymo, kompensavimo (atlyginimo) tvarką nustato Viešojo keleivinio transporto lengvatų įstatymas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-121](../pakeitimai/2025/XV-121.md), 2025-03-13, paskelbta TAR 2025-03-18, i. k. 2025-04415
+
+4. Keleiviai turi teisę vietinio susisiekimo maršrutais nemokamai vežtis vieną arba du vaikus iki 7 metų (imtinai), jeigu jie neužima atskiros sėdimosios ar miegamosios vietos.
+Papildyta straipsnio dalimi:
+[Nr. XV-121](../pakeitimai/2025/XV-121.md), 2025-03-13, paskelbta TAR 2025-03-18, i. k. 2025-04415
 
 Straipsnio pakeitimai:
 [Nr. XIII-3419](../pakeitimai/2020/XIII-3417.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24575
@@ -2470,3 +2463,8 @@ Lietuvos Respublikos geležinkelių transporto kodekso 9 ir 23-1 straipsnių pak
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2134](../pakeitimai/2023/XIV-2134.md), 2023-06-29, paskelbta TAR 2023-07-11, i. k. 2023-14327
 Lietuvos Respublikos geležinkelių transporto kodekso 9, 23-1 ir 30-2 straipsnių pakeitimo įstatymas
+
+27.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-121](../pakeitimai/2025/XV-121.md), 2025-03-13, paskelbta TAR 2025-03-18, i. k. 2025-04415
+Lietuvos Respublikos geležinkelių transporto kodekso 3 ir 34 straipsnių pakeitimo įstatymas
