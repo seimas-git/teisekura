@@ -1080,7 +1080,9 @@ KELEIVIŲ IR BAGAŽO VEŽIMAS
 
 1) laivavedžius, įgulos narius arba kitus asmenis, pasamdytus eiti ar einančius kokias nors tam laivui eksploatuoti reikiamas pareigas;
 
-2) jaunesnius kaip vienų metų vaikus.
+2) vieną ar du vaikus iki 7 metų (imtinai).
+Straipsnio punkto pakeitimai:
+[Nr. XV-122](../pakeitimai/2025/XV-122.md), 2025-03-13, paskelbta TAR 2025-03-18, i. k. 2025-04416
 
 3. Keleiviai ir bagažas gali būti vežami:
 
@@ -1102,7 +1104,9 @@ KELEIVIŲ IR BAGAŽO VEŽIMAS
 
 9. Keleivių ir transporto priemonių perkėlimo keltais per Klaipėdos valstybinio jūrų uosto akvatoriją į Kuršių neriją ir iš jos didžiausi tarifai turi būti suderinti su Valstybine energetikos reguliavimo taryba.
 
-10. Keleivių važiavimo reguliariaisiais reisais lengvatas ir vežėjų patirtų išlaidų (negautų pajamų) dėl keleiviams taikytų važiavimo reguliariaisiais reisais lengvatų kompensavimo (atlyginimo) tvarką nustato Lietuvos Respublikos transporto lengvatų įstatymas.
+10. Keleiviams, vykstantiems reguliariaisiais reisais, taikomas viešojo keleivinio transporto lengvatas ir vežėjų išlaidų (negautų pajamų), patirtų dėl šių lengvatų taikymo, kompensavimo (atlyginimo) tvarką nustato Lietuvos Respublikos viešojo keleivinio transporto lengvatų įstatymas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-122](../pakeitimai/2025/XV-122.md), 2025-03-13, paskelbta TAR 2025-03-18, i. k. 2025-04416
 
 31 straipsnis. Keleivių ir transporto priemonių patekimo į keltą, keliantį per Klaipėdos valstybinio jūrų uosto akvatoriją į Kuršių neriją ir iš jos, pirmumo tvarka ir sąlygos
 
@@ -1152,9 +1156,17 @@ KELEIVIŲ IR BAGAŽO VEŽIMAS
 
 2) nemokamai vežtis rankinį bagažą, o kitą bagažą – už vežėjo nustatytą užmokestį;
 
-3) jeigu vidaus vandenų transporto priemonė dėl kokių nors priežasčių negali plaukti, su tuo pačiu keleivio bilietu plaukti kitomis to paties savininko (valdytojo) ar, jeigu yra sudarytas savininkų (valdytojų) susitarimas, kitų savininkų (valdytojų) vidaus vandenų transporto priemonėmis;
+3) reguliariaisiais reisais nemokamai vežtis vieną ar du vaikus iki 7 metų (imtinai), jeigu jie neužima atskiros sėdimosios vietos;
+Papildyta straipsnio punktu:
+[Nr. XV-122](../pakeitimai/2025/XV-122.md), 2025-03-13, paskelbta TAR 2025-03-18, i. k. 2025-04416
 
-4) nutraukti keleivių vežimo sutartį ir atgauti sumokėtus pinigus arba jų dalį šio kodekso ir susisiekimo ministro tvirtinamose keleivių ir bagažo vežimo vidaus vandenų transporto priemonėmis taisyklėse nustatyta tvarka.
+4) jeigu vidaus vandenų transporto priemonė dėl kokių nors priežasčių negali plaukti, su tuo pačiu keleivio bilietu plaukti kitomis to paties savininko (valdytojo) ar, jeigu yra sudarytas savininkų (valdytojų) susitarimas, kitų savininkų (valdytojų) vidaus vandenų transporto priemonėmis;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XV-122](../pakeitimai/2025/XV-122.md), 2025-03-13, paskelbta TAR 2025-03-18, i. k. 2025-04416
+
+5) nutraukti keleivių vežimo sutartį ir atgauti sumokėtus pinigus arba jų dalį šio kodekso ir susisiekimo ministro tvirtinamose keleivių ir bagažo vežimo vidaus vandenų transporto priemonėmis taisyklėse nustatyta tvarka.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XV-122](../pakeitimai/2025/XV-122.md), 2025-03-13, paskelbta TAR 2025-03-18, i. k. 2025-04416
 
 2. Keleivis privalo:
 
@@ -1680,3 +1692,8 @@ Lietuvos Respublikos vidaus vandenų transporto kodekso papildymo 29-1 straipsni
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-3072](../pakeitimai/2024/XIV-3072.md), 2024-11-07, paskelbta TAR 2024-11-18, i. k. 2024-20016
 Lietuvos Respublikos vidaus vandenų transporto kodekso 16-1 straipsnio pakeitimo ir 27 straipsnio pripažinimo netekusiu galios įstatymas
+
+14.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-122](../pakeitimai/2025/XV-122.md), 2025-03-13, paskelbta TAR 2025-03-18, i. k. 2025-04416
+Lietuvos Respublikos vidaus vandenų transporto kodekso 30 ir 34 straipsnių pakeitimo įstatymas
