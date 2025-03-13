@@ -30,11 +30,15 @@ Straipsnio dalies pakeitimai:
 
 4. Degalų ir biodegalų mišinys – benzino ar dyzelino ir vienos ar kelių rūšių biodegalų mišinys.
 
-5. Degalų iš atsinaujinančių energijos išteklių apskaitos vienetas (toliau – DAEI apskaitos vienetas) – apskaitos vienetas, kuris Degalų iš atsinaujinančių energijos išteklių apskaitos vienetų sistemoje skiriamas už vidaus rinkoje parduotus degalus iš atsinaujinančių energijos išteklių ir naudojamas degalų ir transporto sektoriaus gamtinių dujų tiekėjų įpareigojimų įvykdymui vertinti.
+5. Degalų iš atsinaujinančių energijos išteklių apskaitos vienetas (toliau – DAEI apskaitos vienetas) – apskaitos vienetas, kuris Degalų iš atsinaujinančių energijos išteklių apskaitos vienetų sistemoje skiriamas už vidaus rinkoje parduotus degalus iš atsinaujinančių energijos išteklių ir (ar) už elektros energiją iš atsinaujinančių energijos išteklių, patiektą į transporto priemones, ir naudojamas degalų ir transporto sektoriaus gamtinių dujų tiekėjų įpareigojimų įvykdymui vertinti.
+Straipsnio dalies pakeitimai:
+[Nr. XV-123](../../pakeitimai/2025/XIV-2755.md), 2025-03-13, paskelbta TAR 2025-03-18, i. k. 2025-04417
 
 6. Degalų iš atsinaujinančių energijos išteklių apskaitos vienetų sistema (toliau – DAEI apskaitos vienetų sistema) – Lietuvos Respublikos energetikos ministerijos paskirtos įstaigos ar įmonės valdoma duomenų bazė, kurioje kaupiama ir tvarkoma informacija apie skirtus ir perleistus degalų iš atsinaujinančių energijos išteklių apskaitos vienetus ir kurioje degalų ir transporto sektoriaus gamtinių dujų tiekėjai teikia įpareigojimų vykdymo ataskaitas.
 
-7. Degalų iš atsinaujinančių energijos išteklių apskaitos vienetų sistemos dalyvis (toliau – DAEI apskaitos vienetų sistemos dalyvis) – degalų tiekėjas ar transporto sektoriaus gamtinių dujų tiekėjas, kuriam šio įstatymo 16 straipsnyje nustatyta tvarka taikomas įpareigojimas, viešai prieinamos įkrovimo prieigos operatorius arba kitus degalus iš atsinaujinančių energijos išteklių tiekiantis subjektas.
+7. Degalų iš atsinaujinančių energijos išteklių apskaitos vienetų sistemos dalyvis (toliau – DAEI apskaitos vienetų sistemos dalyvis) – degalų ar transporto sektoriaus gamtinių dujų tiekėjas, kuriam taikomi šio įstatymo 16 straipsnyje nustatyti įpareigojimai, kitus degalus iš atsinaujinančių energijos išteklių tiekiantis subjektas, viešai prieinamos įkrovimo prieigos operatorius, keleivių ar krovinių vežėjas elektrinėmis transporto priemonėmis, geležinkelio įmonė (vežėjas).
+Straipsnio dalies pakeitimai:
+[Nr. XV-123](../../pakeitimai/2025/XIV-2755.md), 2025-03-13, paskelbta TAR 2025-03-18, i. k. 2025-04417
 
 8. Degalų tiekėjas – subjektas, kuris tiekia benziną ir (ar) dyzeliną ir kuriam pagal Lietuvos Respublikos akcizų įstatymą atsiranda prievolė mokėti akcizus už patiektą benziną ir (ar) dyzeliną.
 
@@ -47,6 +51,14 @@ Straipsnio dalies pakeitimai:
 12. Grynasis elektromobilis – M1 arba N1 kategorijos elektrinė kelių transporto priemonė, varoma tik elektros varikliu.
 
 13. Hibridinė transporto priemonė – transporto priemonė, kurioje energija mechaniniam judesiui atlikti tiekiama iš dviejų ar daugiau transporto priemonėje esančių sukauptos energijos šaltinių: sunaudojamų degalų ir elektros energijos kaupimo sistemos (baterijos, kondensatoriaus).
+
+131. Keleivių vežėjas elektrinėmis transporto priemonėmis – vežėjas, vykdantis profesinę keleivių vežimo veiklą elektrinėmis transporto priemonėmis ir turintis galiojančią licenciją, išduotą vadovaujantis Lietuvos Respublikos kelių transporto kodekso 8 straipsnio 2 dalies 1 arba 4 punktu.
+Papildyta straipsnio dalimi:
+[Nr. XV-123](../../pakeitimai/2025/XIV-2755.md), 2025-03-13, paskelbta TAR 2025-03-18, i. k. 2025-04417
+
+132. Krovinių vežėjas elektrinėmis transporto priemonėmis – vežėjas, vykdantis profesinę krovinių vežimo veiklą elektrinėmis transporto priemonėmis ir turintis galiojančią licenciją, išduotą vadovaujantis Kelių transporto kodekso 8 straipsnio 2 dalies 2, 3 arba 5 punktu.
+Papildyta straipsnio dalimi:
+[Nr. XV-123](../../pakeitimai/2025/XIV-2755.md), 2025-03-13, paskelbta TAR 2025-03-18, i. k. 2025-04417
 
 14. Mažos taršos zona – savivaldybės tarybos nustatyta miesto teritorija, kurioje ribojamas arba visiškai draudžiamas transporto priemonių eismas, išskyrus netaršių transporto priemonių eismą.
 
@@ -402,6 +414,10 @@ KETVIRTASIS SKIRSNIS
 
 9. Už audito metu nustatytus trūkumus ir dėl šių trūkumų DAEI apskaitos vienetų panaikinimo pasekmes pagal šio įstatymo 32 straipsnio 1 dalies 1 punktą atsako DAEI apskaitos vienetų sistemos dalyviai, perleidę DAEI apskaitos vienetus arba patiekę degalus iš atsinaujinančių energijos išteklių, už kuriuos pirmą kartą buvo sugeneruoti DAEI apskaitos vienetai.
 
+10. DAEI apskaitos vienetai viešai prieinamų įkrovimo prieigų operatoriams, keleivių ir krovinių vežėjams elektrinėmis transporto priemonėmis ir geležinkelio įmonėms (vežėjams) suteikiami už elektros energiją iš atsinaujinančių energijos išteklių, patiektą į elektrines transporto priemones, jeigu jie atitinka dalyvavimo DAEI apskaitos vienetų sistemoje ir elektros energijos, patiektos į elektrines transporto priemones, kiekio apskaičiavimo reikalavimus, nustatytus DAEI apskaitos vienetų sistemos administravimo tvarkos apraše. Viešai prieinamų įkrovimo prieigų operatoriams, keleivių ir krovinių vežėjams elektrinėmis transporto priemonėmis DAEI apskaitos vienetai suteikiami tik už elektros energiją iš atsinaujinančių energijos išteklių, patiektą į elektrines transporto priemones per jiems priklausančias įkrovimo prieigas.
+Papildyta straipsnio dalimi:
+[Nr. XV-123](../../pakeitimai/2025/XIV-2755.md), 2025-03-13, paskelbta TAR 2025-03-18, i. k. 2025-04417
+
 18 straipsnis. DAEI apskaitos vienetų sistema
 
 1. Siekiant užtikrinti skaidrų ir patikimą šio įstatymo 16 straipsnio 1, 2 ir 3 dalyse nustatytų įpareigojimų ir reikalavimų vykdymą, informacija apie DAEI apskaitos vienetų sistemos dalyvius, DAEI apskaitos vienetų skyrimą, perleidimą ir panaikinimą, taip pat metinės atestuoto auditoriaus arba audito įmonės audito ataskaitos apie kalendoriniais metais vidaus rinkai patiektų degalų iš atsinaujinančių energijos išteklių kiekius, kurie gali būti įtraukti į šio įstatymo 16 straipsnio 1 ir 3 dalyse nustatytų įpareigojimų įvykdymą, teikiama, kaupiama ir tvarkoma DAEI apskaitos vienetų sistemoje, vadovaujantis DAEI apskaitos vienetų sistemos administravimo tvarkos aprašu.
@@ -442,10 +458,11 @@ Straipsnio dalies pakeitimai:
 
 5) per 30 kalendorinių dienų nuo degalų patiekimo vidaus rinkai dienos turi būti pateikiamas biodegalų siuntos tvarumo charakteristikas patvirtinančio dokumento numeris kartu su informacija apie bendrą degalų ir energijos būvio ciklo metu išmetamų šiltnamio efektą sukeliančių dujų intensyvumą, išreikštą gramais anglies dioksido ekvivalentu megadžauliui (gCO2ekv./MJ);
 
-6) gamtinių dujų transporto sektoriui tiekėjai ir viešai prieinamų įkrovimo prieigų operatoriai turi pateikti atsinaujinančių išteklių energijos kilmės garantijos, įrodančios degalų iš atsinaujinančių energijos išteklių patiekimą galutiniam vartotojui, kopiją;
+6) transporto sektoriaus gamtinių dujų tiekėjai, viešai prieinamų įkrovimo prieigų operatoriai, keleivių ir krovinių vežėjai elektrinėmis transporto priemonėmis ir geležinkelių įmonės (vežėjai), siekdami, kad jų tiekiama energija būtų laikoma atsinaujinančių išteklių energija, turi panaudoti atsinaujinančių išteklių energijos kilmės garantijas, įrodančias degalų iš atsinaujinančių energijos išteklių patiekimą galutiniam vartotojui;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-1372](../../pakeitimai/2022/XIV-1372.md), 2022-06-30, paskelbta TAR 2022-07-07, i. k. 2022-14928
 [Nr. XV-113](../../pakeitimai/2025/XV-113.md), 2025-01-14, paskelbta TAR 2025-01-21, i. k. 2025-00690
+[Nr. XV-123](../../pakeitimai/2025/XIV-2755.md), 2025-03-13, paskelbta TAR 2025-03-18, i. k. 2025-04417
 
 7) kita DAEI apskaitos vienetų sistemos administravimo tvarkos apraše nurodyta informacija.
 
@@ -1043,3 +1060,13 @@ Lietuvos Respublikos alternatyviųjų degalų įstatymo Nr. XIV-196 1 ir 2 strai
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-113](../../pakeitimai/2025/XV-113.md), 2025-01-14, paskelbta TAR 2025-01-21, i. k. 2025-00690
 Lietuvos Respublikos alternatyviųjų degalų įstatymo Nr. XIV-196 2, 5, 9, 12, 15, 18, 22, 23, 24, 25, 26, 27, 28, 29, 31, 34, 35 straipsnių ir priedo pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2755](../../pakeitimai/2025/XIV-2755.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11260
+Lietuvos Respublikos alternatyviųjų degalų įstatymo Nr. XIV-196 2, 17 ir 18 straipsnių pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-123](../../pakeitimai/2025/XIV-2755.md), 2025-03-13, paskelbta TAR 2025-03-18, i. k. 2025-04417
+Lietuvos Respublikos alternatyviųjų degalų įstatymo Nr. XIV-196 2, 17 ir 18 straipsnių pakeitimo įstatymo Nr. XIV-2755 pakeitimo įstatymas
