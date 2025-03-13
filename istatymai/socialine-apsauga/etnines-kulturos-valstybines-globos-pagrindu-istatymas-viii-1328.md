@@ -231,7 +231,9 @@ Straipsnio dalies pakeitimai:
 
 3) jam atsistatydinus savo noru;
 
-4) kai pagal medicinos ar Neįgalumo ir darbingumo nustatymo tarnybos prie Socialinės apsaugos ir darbo ministerijos išvadą jis negali eiti pareigų;
+4) kai pagal sveikatos priežiūros įstaigos išvadą jis negali eiti šių pareigų;
+Straipsnio punkto pakeitimai:
+[Nr. XV-124](../../pakeitimai/2025/XV-124.md), 2025-03-13, paskelbta TAR 2025-03-18, i. k. 2025-04418
 
 5) kai dėl jo yra įsiteisėjęs apkaltinamasis teismo nuosprendis, išskyrus nuosprendžius dėl neatsargaus nusikaltimo ar kito mažesnio sunkumo negu baudžiamasis nusižengimas nusikaltimo padarymo;
 
@@ -243,9 +245,10 @@ Straipsnio dalies pakeitimai:
 
 13. Tarybos posėdis yra teisėtas, kai jame dalyvauja ne mažiau kaip pusė visų Tarybos narių. Tarybos sprendimai priimami posėdyje dalyvaujančių Tarybos narių balsų dauguma, o jei balsai pasiskirsto po lygiai, sprendimą lemia posėdžio pirmininko balsas, išskyrus šio straipsnio 14 ir 16 dalyse nustatytas sąlygas, kai Tarybos posėdyje renkamas Tarybos pirmininkas ir jo pavaduotojas.
 
-14. Seimui patvirtinus Tarybą, ne vėliau kaip per 10 darbo dienų pradedami Tarybos pirmininko rinkimai. Taryba, dalyvaujant ne mažiau kaip 2/3 narių, renka iš Tarybos narių kandidatą pirmininko pareigoms, už kurį turi balsuoti ne mažiau kaip pusė visų Tarybos narių. Jeigu nė vienas kandidatas nesurenka reikiamo balsų skaičiaus, rinkimai kartojami dalyvaujant dviem daugiausia balsų surinkusiems kandidatams ir išrenkamas tas, kuris surenka balsų daugumą. Seimo Pirmininkas teikia Seimui tvirtinti Tarybos siūlomą kandidatą Tarybos pirmininko pareigoms 4 metų kadencijai. Jeigu Seimas nepaskiria į Tarybos pirmininko pareigas Tarybos išrinkto kandidato, Taryba renka kitą kandidatą. Detalesnė kandidato į Tarybos pirmininkus rinkimų tvarka nustatoma Tarybos nuostatuose. Tarybos pirmininko įgaliojimai tęsiasi iki naujos kadencijos Tarybos pirmininko paskyrimo. Tas pats asmuo Tarybos pirmininku gali būti skiriamas ne daugiau kaip dvi kadencijas iš eilės. Pirmininkas vadovauja Tarybai, jis teisės aktų nustatyta tvarka kartu yra ir šios įstaigos vadovas. Tarybos pirmininkui mokamas darbo užmokestis, nustatytas Lietuvos Respublikos valstybės pareigūnų darbo užmokesčio įstatyme. Jis gali dirbti mokslo ir studijų institucijose ir gauti atlyginimą už mokslinę, pedagoginę bei kūrybinę veiklą. Tarybos pirmininko, naudojančio tarnybos laiką darbui mokslo ir studijų institucijoje, darbo užmokestis apskaičiuojamas proporcingai Taryboje dirbtam laikui.
+14. Seimui patvirtinus Tarybą, ne vėliau kaip per 10 darbo dienų pradedami Tarybos pirmininko rinkimai. Taryba, dalyvaujant ne mažiau kaip 2/3 narių, renka iš Tarybos narių kandidatą pirmininko pareigoms, už kurį turi balsuoti ne mažiau kaip pusė visų Tarybos narių. Jeigu nė vienas kandidatas nesurenka reikiamo balsų skaičiaus, rinkimai kartojami dalyvaujant dviem daugiausia balsų surinkusiems kandidatams ir išrenkamas tas, kuris surenka balsų daugumą. Seimo Pirmininkas teikia Seimui tvirtinti Tarybos siūlomą kandidatą Tarybos pirmininko pareigoms 4 metų kadencijai. Jeigu Seimas nepaskiria į Tarybos pirmininko pareigas Tarybos išrinkto kandidato, Taryba renka kitą kandidatą. Detalesnė kandidato į Tarybos pirmininkus rinkimų tvarka nustatoma Tarybos nuostatuose. Tarybos pirmininko įgaliojimai tęsiasi iki naujos kadencijos Tarybos pirmininko paskyrimo. Tas pats asmuo Tarybos pirmininku gali būti skiriamas ne daugiau kaip dvi kadencijas iš eilės. Pirmininkas vadovauja Tarybai, jis teisės aktų nustatyta tvarka kartu yra ir šios įstaigos vadovas. Tarybos pirmininkui mokamas darbo užmokestis, nustatytas Lietuvos Respublikos valstybės pareigūnų darbo užmokesčio įstatyme. Jis gali dirbti mokslo ir studijų institucijose ir gauti atlyginimą už mokslinę, pedagoginę bei kūrybinę veiklą. Tarybos pirmininko, naudojančio tarnybos laiką darbui mokslo ir studijų institucijoje, darbo užmokestis apskaičiuojamas proporcingai Taryboje dirbtam laikui. Pasibaigus Tarybos pirmininko kadencijai, jeigu jis nėra paskiriamas kitai kadencijai ir per 2 mėnesių terminą nepradeda eiti valstybės pareigūno ar valstybės tarnautojo pareigų, jam išmokama 2 mėnesių jo vidutinio darbo užmokesčio dydžio išeitinė išmoka. Tarybos pirmininko įgaliojimams nutrūkus, kai jis pagal sveikatos priežiūros įstaigos išvadą nebegali eiti pareigų, atleidimo dieną išmokama 3 mėnesių jo vidutinio darbo užmokesčio dydžio išeitinė išmoka. Jam mirus, jo šeimos nariams išmokama 2 mėnesių jo vidutinio darbo užmokesčio dydžio išmoka. Šioje dalyje nurodytos išmokos mokamos iš Tarybai skirtų valstybės biudžeto lėšų.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1988](../../pakeitimai/2023/XIV-1988.md), 2023-05-25, paskelbta TAR 2023-06-09, i. k. 2023-11559
+[Nr. XV-124](../../pakeitimai/2025/XV-124.md), 2025-03-13, paskelbta TAR 2025-03-18, i. k. 2025-04418
 
 15. Tarybos pirmininkas:
 
@@ -491,3 +494,8 @@ Lietuvos Respublikos etninės kultūros valstybinės globos pagrindų įstatymo 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1988](../../pakeitimai/2023/XIV-1988.md), 2023-05-25, paskelbta TAR 2023-06-09, i. k. 2023-11559
 Lietuvos Respublikos etninės kultūros valstybinės globos pagrindų įstatymo Nr. VIII-1328 6-1 straipsnio pakeitimo įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-124](../../pakeitimai/2025/XV-124.md), 2025-03-13, paskelbta TAR 2025-03-18, i. k. 2025-04418
+Lietuvos Respublikos etninės kultūros valstybinės globos pagrindų įstatymo Nr. VIII-1328 6-1 straipsniо pakeitimo įstatymas
