@@ -480,9 +480,10 @@ MOKĖJIMO ĮSTAIGOS KAPITALO IR APSAUGOS REIKALAVIMAI
 
 1. Mokėjimo įstaiga, kuri teikia Mokėjimų įstatymo 5 straipsnio 1–6 punktuose nurodytas mokėjimo paslaugas, privalo apsaugoti tiesiogiai iš mokėjimo paslaugų vartotojų arba iš kito mokėjimo paslaugų teikėjo gautas mokėjimo paslaugų vartotojų lėšas mokėjimo operacijoms vykdyti vienu iš šių būdų:
 
-1) atskirdama šias lėšas nuo kitų fizinių arba juridinių asmenų, kurie nėra mokėjimo paslaugų vartotojai, lėšų. Jeigu gautas lėšas kitos darbo dienos pabaigoje vis dar turi mokėjimo įstaiga ir jos nėra perduotos gavėjui ar pervestos kitam mokėjimo paslaugų teikėjui, šios lėšos turi būti laikomos atskiroje sąskaitoje, atidarytoje Lietuvos Respublikos arba kitos valstybės narės kredito įstaigoje (įskaitant užsienio valstybės kredito įstaigos filialą, įsteigtą Lietuvos Respublikoje arba kitoje valstybėje narėje), Lietuvos banke arba kitos valstybės narės centriniame banke ar investuojamos į saugų, likvidų ir mažos rizikos turtą priežiūros institucijos teisės aktų nustatyta tvarka. Mokėjimo įstaiga, šiame punkte nustatytu būdu saugodama mokėjimo paslaugų vartotojų tiesiogiai arba iš kito mokėjimo paslaugų teikėjo gautas mokėjimo paslaugų vartotojų lėšas mokėjimo operacijoms vykdyti, privalo imtis priemonių, užtikrinančių mokėjimo paslaugų vartotojų nuosavybės teisių apsaugą, ypač jeigu ji yra nemoki. Mokėjimo paslaugų vartotojų lėšos, perduotos mokėjimo įstaigai mokėjimo paslaugoms vykdyti, yra jų nuosavybė ir į jas negali būti nukreiptas išieškojimas pagal mokėjimo įstaigos skolas;
+1) atskirdama šias lėšas nuo kitų fizinių arba juridinių asmenų, kurie nėra mokėjimo paslaugų vartotojai, lėšų. Jeigu gautas lėšas kitos darbo dienos pabaigoje vis dar turi mokėjimo įstaiga ir jos nėra perduotos gavėjui ar pervestos kitam mokėjimo paslaugų teikėjui, šios lėšos turi būti laikomos atskiroje sąskaitoje, atidarytoje Lietuvos Respublikos arba kitos valstybės narės kredito įstaigoje (įskaitant užsienio valstybės kredito įstaigos filialą, įsteigtą Lietuvos Respublikoje arba kitoje valstybėje narėje), Lietuvos banke arba kitos valstybės narės centriniame banke (jeigu centrinis bankas sudaro tokią galimybę), arba investuojamos į saugų, likvidų ir mažos rizikos turtą priežiūros institucijos teisės aktų nustatyta tvarka. Mokėjimo įstaiga, šiame punkte nustatytu būdu saugodama mokėjimo paslaugų vartotojų tiesiogiai arba iš kito mokėjimo paslaugų teikėjo gautas mokėjimo paslaugų vartotojų lėšas mokėjimo operacijoms vykdyti, privalo imtis priemonių, užtikrinančių mokėjimo paslaugų vartotojų nuosavybės teisių apsaugą, ypač jeigu ji yra nemoki. Mokėjimo paslaugų vartotojų lėšos, perduotos mokėjimo įstaigai mokėjimo paslaugoms vykdyti, yra jų nuosavybė ir į jas negali būti nukreiptas išieškojimas pagal mokėjimo įstaigos skolas;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-1480](../../pakeitimai/2022/XIV-1480.md), 2022-11-03, paskelbta TAR 2022-11-17, i. k. 2022-23199
+[Nr. XIV-3095](../../pakeitimai/2024/XIV-3095.md), 2024-11-12, paskelbta TAR 2024-11-19, i. k. 2024-20116
 
 2) apdrausdama šias lėšas draudimo sutartimi arba gaudama dėl jų garantiją ar laidavimo raštą, išduotą Lietuvos Respublikos draudimo įmonės ar kredito įstaigos (įskaitant užsienio valstybės draudimo įmonės ar kredito įstaigos filialą, įsteigtą Lietuvos Respublikoje) arba kitos valstybės narės draudimo įmonės ar kredito įstaigos, nepriklausančios tai pačiai kaip mokėjimo įstaiga įmonių grupei, tokiai mokėjimo įstaigai negalint įvykdyti savo įsipareigojimų dėl išmokamos sumos, kuri turėtų būti atskirta, jeigu būtų taikomas šio straipsnio 1 dalies 1 punkte nurodytas būdas.
 
@@ -576,6 +577,19 @@ Straipsnio dalies pakeitimai:
 3. Mokėjimo įstaiga privalo užtikrinti, kad jos vardu veikiantys filialai ir tarpininkai informuotų mokėjimo paslaugų vartotojus apie tai, kad mokėjimo paslaugos yra teikiamos per mokėjimo įstaigos filialą ar tarpininką.
 
 4. Mokėjimo įstaigos paslapties apsaugai mutatis mutandis taikomas Bankų įstatymo 55 straipsnis.
+
+211 straipsnis. Mokėjimo paslaugų teikimo veiklos nutraukimo planas
+
+1. Mokėjimo įstaiga turi turėti mokėjimo paslaugų teikimo veiklos nutraukimo planą, atitinkantį šio straipsnio 2 dalyje nustatytus reikalavimus.
+
+2. Mokėjimo paslaugų teikimo veiklos nutraukimo plane nustatomos priemonės sklandžiam atskirų mokėjimo paslaugų ir visos mokėjimo paslaugų teikimo veiklos nutraukimui užtikrinti. Priežiūros institucija nustato išsamius mokėjimo paslaugų teikimo veiklos nutraukimo plano reikalavimus.
+
+3. Mokėjimo įstaiga mokėjimo paslaugų teikimo veiklos nutraukimo planą turi parengti per 6 mėnesius nuo mokėjimo paslaugų teikimo veiklos vykdymo pradžios.
+
+4. Mokėjimo įstaiga mokėjimo paslaugų teikimo veiklos nutraukimo planą turi peržiūrėti bent kartą per metus ir prireikus jį atnaujinti. Mokėjimo įstaiga taip pat turi nedelsdama šį planą peržiūrėti ir prireikus atnaujinti, keisdama mokėjimo įstaigos organizacinę struktūrą, veiklą, pasikeitus mokėjimo įstaigos finansinei būklei ar kitoms aplinkybėms, galinčioms turėti reikšmingą poveikį mokėjimo paslaugų teikimo veiklos nutraukimui.
+
+Papildyta straipsniu:
+[Nr. XIV-3095](../../pakeitimai/2024/XIV-3095.md), 2024-11-12, paskelbta TAR 2024-11-19, i. k. 2024-20116
 
 22 straipsnis. Mokėjimo įstaigos apskaita, finansinės ir kitos ataskaitos ir auditas
 
@@ -941,7 +955,12 @@ priedas
 
 ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
-1. 2015 m. lapkričio 25 d. Europos Parlamento ir Tarybos direktyva (ES) 2015/2366 dėl mokėjimo paslaugų vidaus rinkoje, kuria iš dalies keičiamos direktyvos 2002/65/EB, 2009/110/EB ir 2013/36/ES bei Reglamentas (ES) Nr. 1093/2010 ir panaikinama Direktyva 2007/64/EB (OL 2015 L 337, p. 35).
+1. 2015 m. lapkričio 25 d. Europos Parlamento ir Tarybos direktyva (ES) 2015/2366 dėl mokėjimo paslaugų vidaus rinkoje, kuria iš dalies keičiamos direktyvos 2002/65/EB, 2009/110/EB ir 2013/36/ES bei Reglamentas (ES) Nr. 1093/2010 ir panaikinama Direktyva 2007/64/EB, su paskutiniais pakeitimais, padarytais 2024 m. kovo 13 d. Europos Parlamento ir Tarybos reglamentu (ES) 2024/886.
+
+_________________
+
+Priedo pakeitimai:
+[Nr. XIV-3095](../../pakeitimai/2024/XIV-3095.md), 2024-11-12, paskelbta TAR 2024-11-19, i. k. 2024-20116
 
 Pakeitimai:
 
@@ -1004,3 +1023,8 @@ Lietuvos Respublikos mokėjimo įstaigų įstatymo Nr. XI-549 8, 33 ir 37 straip
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2886](../../pakeitimai/2024/XIV-2886.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13495
 Lietuvos Respublikos mokėjimo įstaigų įstatymo Nr. XI-549 5, 7, 18 ir 29 straipsnių pakeitimo įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-3095](../../pakeitimai/2024/XIV-3095.md), 2024-11-12, paskelbta TAR 2024-11-19, i. k. 2024-20116
+Lietuvos Respublikos mokėjimo įstaigų įstatymo Nr. XI-549 17 straipsnio ir priedo pakeitimo ir Įstatymo papildymo 21-1 straipsniu įstatymas
