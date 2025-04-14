@@ -892,9 +892,10 @@ Straipsnio punkto pakeitimai:
 
 4) būtų deramai atstovaujama savivaldybės interesams bendradarbiaujant ir sprendžiant klausimus su valstybės valdžios ir valstybinio administravimo subjektais, teisėsaugos institucijomis, nevyriausybinėmis organizacijomis, užsienio valstybių savivaldybėmis.
 
-5. Mero sprendimai įforminami potvarkiais. Mero potvarkiai skelbiami savivaldybės interneto svetainėje.
+5. Mero sprendimai įforminami potvarkiais. Mero potvarkiai skelbiami savivaldybės interneto svetainėje teisės aktų nustatyta tvarka, išskyrus potvarkius, kuriuose yra valstybės, tarnybos, komercinę paslaptį sudarančios arba su asmens duomenimis, kurių skelbimas neatitiktų Reglamento (ES) 2016/679 reikalavimų, susijusios informacijos.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2688](../../pakeitimai/2024/XIV-2688.md), 2024-06-06, paskelbta TAR 2024-06-19, i. k. 2024-11166
+[Nr. XV-145](../../pakeitimai/2025/XV-145.md), 2025-04-08, paskelbta TAR 2025-04-14, i. k. 2025-06513
 
 6. Meras negali dirbti kitose institucijose, įstaigose, įmonėse ir organizacijose ir gauti kito atlyginimo, išskyrus atlyginimą už mokslinę, pedagoginę ar kūrybinę veiklą.
 
@@ -2881,3 +2882,8 @@ Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 67 straipsnio pakeiti
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2763](../../pakeitimai/2024/XIV-2360--2025-01-01.md), 2024-06-18, paskelbta TAR 2024-06-21, i. k. 2024-11410
 Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 6 straipsnio pakeitimo įstatymas
+
+86.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-145](../../pakeitimai/2025/XV-145.md), 2025-04-08, paskelbta TAR 2025-04-14, i. k. 2025-06513
+Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 25 straipsnio pakeitimo įstatymas
