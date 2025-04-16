@@ -171,6 +171,10 @@ Civilinio kodekso trečiosios knygos XII skyriaus antrojo skirsnio normos dėl v
 28 straipsnis. Civilinio kodekso trečiosios knygos XV skyriaus normų įsigaliojimas
 
 Civilinio kodekso trečiosios knygos XV skyriaus normos dėl bendro gyvenimo neįregistravus santuokos įsigalioja nuo įstatymo, reglamentuojančio partnerystės įregistravimo tvarką, įsigaliojimo momento.
+TAR pastaba. 28 straipsnis prieštarauja konstituciniams teisinės valstybės, atsakingo valdymo principams.
+
+Straipsnio pakeitimai:
+[Nr. KT21-N5/2025](../pakeitimai/2024/XIV-3146.md), 2025-04-17, paskelbta TAR 2025-04-17, i. k. 2025-06803
 
 29 straipsnis. Civilinio kodekso normų, susijusių su globa ir rūpyba, taikymas
 
@@ -6491,6 +6495,10 @@ BENDRAS GYVENIMAS NEĮREGISTRAVUS SANTUOKOS
 3.229 straipsnis. Taikymo ribos
 
 Šio skyriaus normos nustato turtinius santykius tarp vyro ir moters, kurie, įregistravę savo partnerystę įstatymų nustatyta tvarka, bendrai gyvena ne mažiau kaip vienerius metus neįregistravę santuokos (sugyventiniai), turėdami tikslą sukurti šeiminius santykius.
+TAR pastaba. 3.229 straipsnis tiek, kiek pagal jį partnerystę galima sudaryti tik tarp vyro ir moters, prieštarauja Lietuvos Respublikos Konstitucijos 21 straipsnio 2, 3 dalims, 22 straipsnio 1, 4 dalims, 29 straipsniui, 38 straipsnio 1, 2 dalims, konstituciniam teisinės valstybės principui.
+
+Straipsnio pakeitimai:
+[Nr. KT21-N5/2025](../pakeitimai/2024/XIV-3146.md), 2025-04-17, paskelbta TAR 2025-04-17, i. k. 2025-06803
 
 3.230 straipsnis. Turtas, kurio teisinį režimą nustato šio skyriaus normos
 
@@ -21332,3 +21340,13 @@ Lietuvos Respublikos civilinio kodekso 6.476 straipsnio pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2624](../pakeitimai/2024/XIV-2624.md), 2024-05-09, paskelbta TAR 2024-05-15, i. k. 2024-08914
 Lietuvos Respublikos civilinio kodekso 4.84 straipsnio pakeitimo įstatymas
+
+80.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-3146](../pakeitimai/2024/XIV-3146.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20389
+Lietuvos Respublikos civilinio kodekso 2.70 straipsnio pakeitimo įstatymas
+
+81.
+Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
+[Nr. KT21-N5/2025](../pakeitimai/2024/XIV-3146.md), 2025-04-17, paskelbta TAR 2025-04-17, i. k. 2025-06803
+Dėl Lietuvos Respublikos civilinio kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymo 28 straipsnio, Lietuvos Respublikos civilinio kodekso 3.229 straipsnio atitikties Lietuvos Respublikos Konstitucijai
