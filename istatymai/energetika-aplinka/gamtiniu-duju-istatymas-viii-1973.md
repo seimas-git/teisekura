@@ -41,9 +41,11 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
 
-51. Gamtinių dujų biržos operatorius (toliau – biržos operatorius) – asmuo, šio įstatymo nustatyta tvarka organizuojantis prekybą gamtinėmis dujomis, administruojantis gamtinių dujų biržą ir turintis gamtinių dujų biržos operatoriaus licenciją.
+51. Gamtinių dujų biržos operatorius (toliau – biržos operatorius) – asmuo, šio įstatymo nustatyta tvarka organizuojantis prekybą gamtinėmis dujomis gamtinių dujų biržoje.
 Papildyta straipsnio dalimi:
 [Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
+Straipsnio dalies pakeitimai:
+[Nr. XV-166](../../pakeitimai/2025/XV-166.md), 2025-04-17, paskelbta TAR 2025-04-25, i. k. 2025-07424
 
 6. Gamtinių dujų gavybos tinklas (toliau – gavybos tinklas) – vamzdynas ar vamzdynų tinklas, eksploatuojamas ir (arba) įrengtas kaip naftos ar gamtinių dujų gavybos objekto dalis arba naudojamas gamtinėms dujoms perduoti iš vieno ar kelių tokių objektų į perdirbimo gamyklą, galutinį pakrantės terminalą arba kitą terminalą.
 
@@ -173,7 +175,9 @@ Papildyta straipsnio dalimi:
 
 53. Mažos apimties suskystintų gamtinių dujų pakartotinio dujinimo įrenginys (toliau – mažos apimties SGD pakartotinio dujinimo įrenginys) – skirstymo sistemos įrenginys, skirtas SGD priimti, laikyti ir mažos apimties SGD pakartotiniam dujinimui atlikti.
 
-54. Mažos apimties suskystintų gamtinių dujų pakartotinis dujinimas (toliau – mažos apimties SGD pakartotinis dujinimas) – procesas, kai SGD verčiamos į dujinę formą mažos apimties SGD pakartotinio dujinimo įrenginyje vėlesniam pateikimui į skirstymo sistemą.
+54. Mažos apimties suskystintų gamtinių dujų pakartotinis dujinimas (toliau – mažos apimties SGD pakartotinis dujinimas) – procesas, kai suskystintos gamtinės dujos verčiamos į dujinę formą mažos apimties suskystintų gamtinių dujų pakartotinio dujinimo įrenginyje.
+Straipsnio dalies pakeitimai:
+[Nr. XV-166](../../pakeitimai/2025/XV-166.md), 2025-04-17, paskelbta TAR 2025-04-25, i. k. 2025-07424
 
 541. Nacionalinis gamtinių dujų tiekimo ekstremaliųjų situacijų valdymo planas (toliau – ekstremaliųjų situacijų valdymo planas) – valstybės institucijų, gamtinių dujų įmonių, nebuitinių gamtinių dujų vartotojų pagrindinių funkcijų, priemonių ir veiksmų, kurių reikia imtis siekiant sumažinti galimą gamtinių dujų trūkumo poveikį sutrikus gamtinių dujų tiekimui, planas.
 Papildyta straipsnio dalimi:
@@ -187,17 +191,26 @@ Papildyta straipsnio dalimi:
 
 56. Nedujofikuota teritorija – šalies teritorija, kurioje nėra įrengtų sistemų ir nė vienai gamtinių dujų įmonei nustatyta tvarka nėra išduota licencija verstis gamtinių dujų perdavimo ar skirstymo veikla.
 
-57. Prekyba gamtinėmis dujomis gamtinių dujų biržoje (toliau – prekyba gamtinių dujų biržoje) – gamtinių dujų įsigijimas ir (ar) pardavimas gamtinių dujų biržoje pagal biržos operatoriaus prekybos gamtinių dujų biržoje reglamento nustatytas taisykles ir sąlygas.
+57. Prekyba gamtinėmis dujomis gamtinių dujų biržoje (toliau – prekyba gamtinių dujų biržoje) – gamtinių dujų įsigijimas ir (ar) pardavimas gamtinių dujų biržoje.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
+[Nr. XV-166](../../pakeitimai/2025/XV-166.md), 2025-04-17, paskelbta TAR 2025-04-25, i. k. 2025-07424
 
-571. Regioninės gamtinių dujų rinkos zona (toliau – regioninės rinkos zona) –prekybos gamtinėmis dujomis zona, apimanti kelių valstybių narių perdavimo sistemų operatorių veiklos teritorijas ir turinti bendrą gamtinių dujų perdavimo sistemų balansavimo zoną, biržos operatorių, bendrus kainodaros elementus ir priežiūros sistemą.
+571. Prijungimo prie gamtinių dujų sistemos taškas – vieta, kurioje vartotojo, biodujų gamintojo ar kito gamtinių dujų sistemos operatoriaus sistema prijungiama prie gamtinių dujų sistemos.
+Papildyta straipsnio dalimi:
+[Nr. XV-166](../../pakeitimai/2025/XV-166.md), 2025-04-17, paskelbta TAR 2025-04-25, i. k. 2025-07424
+
+572. Regioninės gamtinių dujų rinkos zona (toliau – regioninės rinkos zona) –prekybos gamtinėmis dujomis zona, apimanti kelių valstybių narių perdavimo sistemų operatorių veiklos teritorijas ir turinti bendrą gamtinių dujų perdavimo sistemų balansavimo zoną, biržos operatorių, bendrus kainodaros elementus ir priežiūros sistemą.
 Papildyta straipsnio dalimi:
 [Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-166](../../pakeitimai/2025/XV-166.md), 2025-04-17, paskelbta TAR 2025-04-25, i. k. 2025-07424
 
-572. Regioninės gamtinių dujų rinkos zonos operatorius (toliau – regioninės rinkos zonos operatorius) – šiame įstatyme nustatytus reikalavimus atitinkantis juridinis asmuo, įsteigtas regioninės rinkos zonos perdavimo sistemų balansavimo funkcijoms atlikti ir valdomas regioninės rinkos zonoje veikiančių perdavimo sistemos operatorių.
+573. Regioninės gamtinių dujų rinkos zonos operatorius (toliau – regioninės rinkos zonos operatorius) – šiame įstatyme nustatytus reikalavimus atitinkantis juridinis asmuo, įsteigtas regioninės rinkos zonos perdavimo sistemų balansavimo funkcijoms atlikti ir valdomas regioninės rinkos zonoje veikiančių perdavimo sistemos operatorių.
 Papildyta straipsnio dalimi:
 [Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-166](../../pakeitimai/2025/XV-166.md), 2025-04-17, paskelbta TAR 2025-04-25, i. k. 2025-07424
 
 58. Susijusi įmonė – bet kokios teisinės formos įmonė, kurią su gamtinių dujų įmone sieja bendri dalyviai (dalyvavimas), kontrolė (kai turima 20 procentų ar daugiau akcijų arba balsavimo teisė, arba teisė skirti valdymo organų narius) ar vadovai, taip pat įmonė, priklausanti tiems patiems akcininkams.
 
@@ -221,10 +234,11 @@ Papildyta straipsnio dalimi:
 
 68. Vietinė gamtinių dujų bendrojo naudojimo sistema (toliau – vietinė bendrojo naudojimo sistema) – asmeniui (asmenims) nuosavybės teise priklausanti arba jo (jų) valdoma ribotoje teritorijoje įrengta gamtinių dujų skirstymo sistemos dalis, kuria gamtinės dujos tiekiamos ne mažiau kaip dviem vartotojams.
 
-69. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos energetikos įstatyme, Lietuvos Respublikos suskystintų gamtinių dujų terminalo įstatyme, Lietuvos Respublikos statybos įstatyme.
+69. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos energetikos įstatyme, Lietuvos Respublikos energijos išteklių rinkos įstatyme, Lietuvos Respublikos konkurencijos įstatyme, Lietuvos Respublikos statybos įstatyme ir Lietuvos Respublikos suskystintų gamtinių dujų terminalo įstatyme.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1457](../../pakeitimai/2018/XIII-1457.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11770
 [Nr. XIV-1185](../../pakeitimai/2022/XIV-1185.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15168
+[Nr. XV-166](../../pakeitimai/2025/XV-166.md), 2025-04-17, paskelbta TAR 2025-04-25, i. k. 2025-07424
 
 Straipsnio pakeitimai:
 [Nr. XI-2054](../../pakeitimai/2012/XI-2054.md), 2012-06-12, Žin., 2012, Nr. 68-3467 (2012-06-19)
@@ -432,9 +446,10 @@ GAMTINIŲ DUJŲ SEKTORIAUS TAISYKLĖS
 
 1. Gamtinių dujų sektoriuje nustatydama viršutines paslaugų kainų ir (ar) pajamų ribas, Taryba reguliuoja perdavimo, skirstymo, laikymo ir SGD pakartotinio dujinimo paslaugų kainas.
 
-2. Gamtinių dujų sektoriuje nustatydama konkrečias paslaugų kainas, Taryba reguliuoja buitinių vartotojų prijungimo prie gamtinių dujų sistemos, SGD perkrovos paslaugų kainas ir tiekimo saugumo papildomos dedamosios prie gamtinių dujų perdavimo kainos dydį (toliau – papildoma dedamoji).
+2. Gamtinių dujų sektoriuje nustatydama konkrečias paslaugų kainas, Taryba reguliuoja buitinių vartotojų sistemų prijungimo prie gamtinių dujų sistemos, SGD perkrovos paslaugų kainas ir tiekimo saugumo papildomos dedamosios prie gamtinių dujų perdavimo kainos dydį (toliau – papildoma dedamoji).
 Straipsnio dalies pakeitimai:
 [Nr. XIII-3140](../../pakeitimai/2020/XIII-3140.md), 2020-06-25, paskelbta TAR 2020-07-03, i. k. 2020-15002
+[Nr. XV-166](../../pakeitimai/2025/XV-166.md), 2025-04-17, paskelbta TAR 2025-04-25, i. k. 2025-07424
 
 3. Taryba rengia ir tvirtina šio straipsnio 1 ir 2 dalyse nurodytų paslaugų kainų nustatymo metodikas.
 
@@ -578,7 +593,9 @@ Straipsnio pakeitimai:
 
 131 straipsnis. Mažo ir (ar) vidutinio slėgio dujotiekių projektavimas ir įrengimas
 
-1. Gamtinių dujų sistema, išskyrus šio straipsnio 2 dalyje nurodytus objektus, statoma Statybos įstatyme ir jo įgyvendinamuosiuose teisės aktuose nustatyta tvarka. Šio straipsnio 2 dalyje nurodyti objektai projektuojami, įrengiami ir informacija apie įrengtus objektus (techniniai ir buvimo vietos duomenys) skelbiama viešai Lietuvos Respublikos energetikos ministerijos nustatyta tvarka.
+1. Gamtinių dujų sistema, išskyrus šio straipsnio 2 dalyje nurodytus objektus, statoma Statybos įstatyme ir jo įgyvendinamuosiuose teisės aktuose nustatyta tvarka. Šio straipsnio 2 dalyje nurodyti objektai projektuojami, įrengiami ir informacija apie įrengtus objektus (techniniai ir buvimo vietos duomenys) skelbiama viešai energetikos ministro nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-166](../../pakeitimai/2025/XV-166.md), 2025-04-17, paskelbta TAR 2025-04-25, i. k. 2025-07424
 
 2. Mažo ir vidutinio slėgio dujotiekiai laikomi kilnojamaisiais daiktais.
 
@@ -738,13 +755,17 @@ Straipsnio dalies pakeitimai:
 
 4) sistemos naudotojų ir vartotojų diferencijavimo;
 
-5) galimybės panaudoti gamtinių dujų įmonių sistemas kitiems naujiems vartotojams prijungti įvertinimo;
+5) galimybės panaudoti gamtinių dujų įmonių sistemas naujų vartotojų sistemoms prijungti įvertinimo;
+Straipsnio punkto pakeitimai:
+[Nr. XV-166](../../pakeitimai/2025/XV-166.md), 2025-04-17, paskelbta TAR 2025-04-25, i. k. 2025-07424
 
 6) sistemos naudotojų įrenginiams veikti reikalingų investicijų poreikio įvertinimo;
 
 7) pažangiųjų gamtinių dujų tinklų technologijos plėtros;
 
-8) teisės aktų nustatytų lengvatų ir (ar) skatinimo priemonių, taikomų sistemos naudotojų prijungimui, įvertinimo.
+8) teisės aktų nustatytų lengvatų ir (ar) skatinimo priemonių, taikomų sistemos naudotojų sistemų prijungimui, įvertinimo.
+Straipsnio punkto pakeitimai:
+[Nr. XV-166](../../pakeitimai/2025/XV-166.md), 2025-04-17, paskelbta TAR 2025-04-25, i. k. 2025-07424
 
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1971](../../pakeitimai/2019/XIII-1971.md), 2019-02-14, paskelbta TAR 2019-02-26, i. k. 2019-03169
@@ -838,6 +859,10 @@ Straipsnio pakeitimai:
 [Nr. XI-2054](../../pakeitimai/2012/XI-2054.md), 2012-06-12, Žin., 2012, Nr. 68-3467 (2012-06-19)
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1971](../../pakeitimai/2019/XIII-1971.md), 2019-02-14, paskelbta TAR 2019-02-26, i. k. 2019-03169
+
+13. Šiame straipsnyje nustatyti reikalavimai ir reglamentavimas netaikomi biržos operatoriaus veiklą vykdančiam ūkio subjektui, turinčiam kitoje valstybėje narėje išduotą licenciją, suteikiančią teisę verstis biržos operatoriaus veikla. Biržos operatoriaus veiklą kitoje valstybėje narėje vykdantis ūkio subjektas, ketinantis vykdyti biržos operatoriaus veiklą Lietuvos Respublikoje, apie tai privalo raštu informuoti Tarybą ne vėliau kaip prieš 2 mėnesius iki biržos operatoriaus veiklos vykdymo Lietuvos Respublikoje pradžios ir pateikti Tarybai dokumentą, pagrindžiantį teisę verstis biržos operatoriaus veikla kitoje valstybėje narėje. Apie ketinimą nutraukti biržos operatoriaus veiklą biržos operatorius privalo raštu informuoti Tarybą ne vėliau kaip prieš 6 mėnesius iki numatomo biržos operatoriaus veiklos nutraukimo. Taryba savo interneto svetainėje skelbia informaciją apie biržos operatoriaus veiklą Lietuvos Respublikoje vykdančius ūkio subjektus.
+Papildyta straipsnio dalimi:
+[Nr. XV-166](../../pakeitimai/2025/XV-166.md), 2025-04-17, paskelbta TAR 2025-04-25, i. k. 2025-07424
 
 Straipsnio pakeitimai:
 [Nr. XIII-707](../../pakeitimai/2017/XIII-707.md), 2017-11-07, paskelbta TAR 2017-11-16, i. k. 2017-18141
@@ -1227,11 +1252,17 @@ dujų biržoje reglamentą, suderintą su Taryba ir atitinkantį Prekybos gamtin
 
 2. Biržos operatoriaus veikloje patiriamoms gamtinių dujų biržos administravimo ir susijusioms sąnaudoms padengti biržos operatorius, suderinęs su Taryba, nustato prekybos gamtinių dujų biržoje įmokas.
 
-3. Biržos operatorius pagal šio įstatymo 7 straipsnio 2 dalies 2 punkte nurodytose taisyklėse nustatytą tvarką bendradarbiauja su Taryba ir nedelsdamas Tarybai pateikia su įtartinais prekybos gamtinėmis dujomis sandoriais susijusią informaciją ir bet kurią kitą aktualią informaciją, kuri būtų reikalinga gamtinių dujų biržos priežiūrai vykdyti, ypač apie licencijų ir (ar) leidimų turėtojams nustatytų veiklos sąlygų galimus pažeidimus.
+3. Biržos operatorius bendradarbiauja su Taryba, vadovaudamasis Tarybos tvirtinamose Prekybos elektros energija ir gamtinėmis dujomis priežiūros taisyklėse nustatyta tvarka, ir nedelsdamas Tarybai pateikia su įtartinais prekybos gamtinėmis dujomis sandoriais susijusią informaciją ir bet kurią kitą aktualią informaciją, kuri būtų reikalinga gamtinių dujų biržos priežiūrai vykdyti, ypač apie licencijų ir (ar) leidimų turėtojams nustatytų veiklos sąlygų galimus pažeidimus.
+Straipsnio dalies pakeitimai:
+[Nr. XV-166](../../pakeitimai/2025/XV-166.md), 2025-04-17, paskelbta TAR 2025-04-25, i. k. 2025-07424
 
 4. Biržos operatorius yra atsakingas, kad gamtinių dujų biržoje sudarytų sandorių pagrindu parduotas ir įsigytas gamtinių dujų kiekis sutaptų, o už gamtinių dujų biržoje parduotų gamtinių dujų kiekių patiekimą į perdavimo sistemą ir nupirktų gamtinių dujų kiekių paėmimą iš perdavimo sistemos yra atsakingas gamtinių dujų biržos dalyvis.
 Straipsnio pakeitimai:
 [Nr. XI-2054](../../pakeitimai/2012/XI-2054.md), 2012-06-12, Žin., 2012, Nr. 68-3467 (2012-06-19)
+
+5. Šio straipsnio 1–4 dalyse nustatyti reikalavimai, šiame įstatyme ir jo įgyvendinamuosiuose teisės aktuose nustatytos prekybos gamtinėmis dujomis, biržos operatoriaus priežiūros taisyklės ir reikalavimai netaikomi, kai biržos operatoriaus veiklą vykdo kitoje valstybėje narėje išduotą biržos operatoriaus veiklos licenciją turintis ūkio subjektas. Taryba ūkio subjekto, turinčio kitoje valstybėje narėje išduotą licenciją, suteikiančią teisę verstis biržos operatoriaus veikla, veiklos priežiūrą vykdo pagal 2011 m. spalio 25 d. Europos Parlamento ir Tarybos reglamento (ES) Nr. 1227/2011 dėl didmeninės energijos rinkos vientisumo ir skaidrumo nuostatas.
+Papildyta straipsnio dalimi:
+[Nr. XV-166](../../pakeitimai/2025/XV-166.md), 2025-04-17, paskelbta TAR 2025-04-25, i. k. 2025-07424
 
 Straipsnio pakeitimai:
 [Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
@@ -1564,7 +1595,9 @@ PRIEIGOS PRIE SISTEMOS ORGANIZAVIMAS
 
 2. Sistemų operatoriai vartotojams, gamtinių dujų įmonėms ir asmenims, transportuojantiems gamtines dujas tranzitu, suteikia teisę pagal sutartis naudotis sistema.
 
-3. Sistemų operatoriai, vadovaudamiesi Tarybos paskelbtais reikalavimais, patvirtina naudojimosi sistema taisykles. Ne vėliau kaip prieš vieną mėnesį iki naudojimosi sistema taisyklių įsigaliojimo momento šias taisykles ir jų pakeitimus savo interneto svetainėje paskelbia Taryba ir sistemų operatoriai. Teisė naudotis sistemomis turi būti suteikiama objektyviai, nediskriminuojant sistemos naudotojų.
+3. Sistemų operatoriai, vadovaudamiesi Tarybos paskelbtais reikalavimais, patvirtina naudojimosi sistema taisykles. Taryba ir sistemų operatoriai naudojimosi sistema taisykles skelbia savo interneto svetainėse. Teisė naudotis sistemomis turi būti suteikiama objektyviai, nediskriminuojant sistemos naudotojų.
+Straipsnio dalies pakeitimai:
+[Nr. XV-166](../../pakeitimai/2025/XV-166.md), 2025-04-17, paskelbta TAR 2025-04-25, i. k. 2025-07424
 
 4. Taryba turi teisę reikalauti, kad sistemos operatorius pakeistų patvirtintas naudojimosi sistema taisykles taip, kad jos atitiktų Tarybos paskelbtus reikalavimus.
 
@@ -2133,3 +2166,8 @@ Lietuvos Respublikos gamtinių dujų įstatymo Nr. VIII-1973 2 ir 13-1 straipsni
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2841](../../pakeitimai/2024/XIV-2421.md), 2024-06-25, paskelbta TAR 2024-07-05, i. k. 2024-12636
 Lietuvos Respublikos gamtinių dujų įstatymo Nr. VIII-1973 9 straipsnio pakeitimo įstatymas
+
+25.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-166](../../pakeitimai/2025/XV-166.md), 2025-04-17, paskelbta TAR 2025-04-25, i. k. 2025-07424
+Lietuvos Respublikos gamtinių dujų įstatymo Nr. VIII-1973 2, 9, 13-1, 19, 20, 37, 38, 49 ir 57 straipsnių pakeitimo įstatymas
