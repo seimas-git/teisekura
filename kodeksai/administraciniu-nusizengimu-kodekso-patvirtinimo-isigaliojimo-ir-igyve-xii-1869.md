@@ -13629,6 +13629,10 @@ Papildyta straipsnio dalimi:
 Papildyta straipsnio dalimi:
 [Nr. XIV-3049](../pakeitimai/2024/XIV-3049.md), 2024-11-07, paskelbta TAR 2024-11-14, i. k. 2024-19818
 
+122. 2024 m. balandžio 24 d. Europos Parlamento ir Tarybos direktyva (ES) 2024/1226 dėl nusikalstamų veikų apibrėžties ir sankcijų už Sąjungos ribojamųjų priemonių pažeidimą, kuria iš dalies keičiama Direktyva (ES) 2018/1673.
+Papildyta straipsnio dalimi:
+[Nr. XV-205](../pakeitimai/2025/XV-189.md), 2025-05-15, paskelbta TAR 2025-05-20, i. k. 2025-08907
+
 Priedo pakeitimai:
 [Nr. XII-2747](../pakeitimai/2016/XII-2746.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26867
 [Nr. XIV-785](../pakeitimai/2021/XIII-3318.md), 2021-12-16, paskelbta TAR 2021-12-28, i. k. 2021-27362
@@ -14944,3 +14948,13 @@ Lietuvos Respublikos administracinių nusižengimų kodekso 672 ir 676 straipsni
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-188](../pakeitimai/2025/XIV-2734.md), 2025-05-08, paskelbta TAR 2025-05-14, i. k. 2025-08556
 Lietuvos Respublikos administracinių nusižengimų kodekso 394 straipsnio pakeitimo įstatymas
+
+263.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-189](../pakeitimai/2025/XV-189.md), 2025-05-08, paskelbta TAR 2025-05-14, i. k. 2025-08557
+Lietuvos Respublikos administracinių nusižengimų kodekso 486 straipsnio pakeitimo įstatymas
+
+264.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-205](../pakeitimai/2025/XV-189.md), 2025-05-15, paskelbta TAR 2025-05-20, i. k. 2025-08907
+Lietuvos Respublikos administracinių nusižengimų kodekso priedo pakeitimo įstatymas
