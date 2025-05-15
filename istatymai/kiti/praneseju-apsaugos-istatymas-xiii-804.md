@@ -72,7 +72,13 @@ Vilnius
 
 10) pažeidimų, susijusių su vidaus rinka, kaip nurodyta Sutarties dėl Europos Sąjungos veikimo 26 straipsnio 2 dalyje, įskaitant Europos Sąjungos konkurencijos ir valstybės pagalbos taisyklių pažeidimus, taip pat su vidaus rinka susijusius pažeidimus dėl veiksmų, kuriais pažeidžiamos pelno mokesčio taisyklės, arba susitarimus, kuriais siekiama įgyti mokestinį pranašumą, kenkiantį taikytinos pelno mokesčio teisės dalykui arba tikslui;
 
-11) kitų pažeidimų.
+11) Lietuvos Respublikoje įgyvendinamų tarptautinių sankcijų arba Lietuvos Respublikos įstatymuose nustatytų ribojamųjų priemonių pažeidimo;
+Papildyta straipsnio punktu:
+[Nr. XV-207](../../pakeitimai/2025/XV-207.md), 2025-05-15, paskelbta TAR 2025-05-20, i. k. 2025-08909
+
+12) kitų pažeidimų.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XV-207](../../pakeitimai/2025/XV-207.md), 2025-05-15, paskelbta TAR 2025-05-20, i. k. 2025-08909
 
 3. Kai informaciją apie pažeidimą pateikiantis asmuo šiame įstatyme nustatyta tvarka pateikia informaciją, susijusią su komercine (gamybine) paslaptimi, profesine paslaptimi, banko paslaptimi, įstaigos konfidencialia informacija ar informacija apie privatų asmens gyvenimą, šis informacijos pateikimas nelaikomas komercinės (gamybinės) paslapties, banko paslapties, konfidencialios informacijos ar informacijos apie privatų asmens gyvenimą atskleidimu, išskyrus šio įstatymo 4 straipsnio 10 dalyje nurodytą išimtį, taip pat atvejus, kai profesinę paslaptį sudarančios informacijos pateikimas kompetentingai institucijai prieštarautų atskiras profesines veiklas reglamentuojantiems įstatymams ir Europos Sąjungos teisei.
 
@@ -390,9 +396,16 @@ Lietuvos Respublikos
 pranešėjų apsaugos įstatymo
 priedas
 
-ĮGYVENDINAMAS EUROPOS SĄJUNGOS TEISĖS AKTAS
+ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
-2019 m. spalio 23 d. Europos Parlamento ir Tarybos direktyva (ES) 2019/1937 dėl asmenų, pranešančių apie Sąjungos teisės pažeidimus, apsaugos.
+1. 2019 m. spalio 23 d. Europos Parlamento ir Tarybos direktyva (ES) 2019/1937 dėl asmenų, pranešančių apie Sąjungos teisės pažeidimus, apsaugos.
+
+2. 2024 m. balandžio 24 d. Europos Parlamento ir Tarybos direktyva (ES) 2024/1226 dėl nusikalstamų veikų apibrėžties ir sankcijų už Sąjungos ribojamųjų priemonių pažeidimą, kuria iš dalies keičiama Direktyva (ES) 2018/1673.
+
+____________________
+
+Priedo pakeitimai:
+[Nr. XV-207](../../pakeitimai/2025/XV-207.md), 2025-05-15, paskelbta TAR 2025-05-20, i. k. 2025-08909
 
 Pakeitimai:
 
@@ -410,3 +423,8 @@ Lietuvos Respublikos pranešėjų apsaugos įstatymo Nr. XIII-804 pakeitimo įst
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-3059](../../pakeitimai/2024/XIV-3059.md), 2024-11-07, paskelbta TAR 2024-11-11, i. k. 2024-19624
 Lietuvos Respublikos pranešėjų apsaugos įstatymo Nr. XIII-804 7 ir 10 straipsnių pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-207](../../pakeitimai/2025/XV-207.md), 2025-05-15, paskelbta TAR 2025-05-20, i. k. 2025-08909
+Lietuvos Respublikos pranešėjų apsaugos įstatymo Nr. XIII-804 3 straipsnio ir priedo pakeitimo įstatymas
