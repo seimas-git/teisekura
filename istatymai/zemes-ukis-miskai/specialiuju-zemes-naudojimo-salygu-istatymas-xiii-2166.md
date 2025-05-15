@@ -24,6 +24,10 @@ BENDROSIOS NUOSTATOS
 
 4. Didelės tikimybės potvynis – 10 procentų pasikartojimo tikimybės potvynis, kai, remiantis hidrologiniais skaičiavimais, tokių pat charakteristikų potvynis gali pasikartoti vieną kartą per dešimt metų.
 
+41. Dvaro sodyba – dvaro (palivarko) teritorijos dalis, kurią sudaro istoriškai susiformavęs vientisas žemės plotas su visais jame esančiais įvairios paskirties statiniais ir želdiniais, vandens telkiniais, susisiekimo, inžineriniais ir technologiniais įrenginiais, mažaisiais kraštovaizdžio architektūros elementais, dailės kūriniais, taip pat visų nurodytų statinių ir (ar) įrenginių liekanomis ir jų vietomis, sudarančiomis teritorinį, funkcinį ir architektūrinį vienetą.
+Papildyta straipsnio dalimi:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
+
 5. Elektros kabelių oro linija – elektros tinklų dalis, skirta elektrai persiųsti nutiestais oro kabeliais, pritvirtintais prie atramų ar statinių konstrukcijų.
 
 6. Elektros kabelių povandeninė linija – elektros tinklų dalis, skirta elektrai persiųsti vandens telkinyje įrengtais kabeliais, įskaitant kabelius, įrengtus po vandeniu esančiuose inžineriniuose statiniuose.
@@ -60,13 +64,19 @@ BENDROSIOS NUOSTATOS
 
 22. Naftos talpykla – stacionarusis požeminis arba antžeminis bet kokio tipo ir tūrio rezervuaras arba konteinerinė cisterna, sumontuota atskirai, grupėje, naftos terminale, skirta naftai laikyti.
 
-23. Natūralios pievos ir ganyklos – neariami, nesausinami, nepersėjami žolynai, kuriuose vyrauja natūralūs laukiniai augalai, saugotini dėl jų svarbos žemės ūkio naudmenų plotų biologinei įvairovei.
+23. Natūralios pievos ir ganyklos – žolynai, kuriuose vyrauja natūralūs laukiniai augalai, saugotini dėl jų svarbos žemės ūkio naudmenų plotų biologinei įvairovei.
+Straipsnio dalies pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 24. Nuolatinis juodligės židinys – dėl juodligės nugaišintų arba nugaišusių gyvūnų užkasimo vieta.
 
 25. Potvynis – laikinas žemės, kuri paprastai nėra po vandeniu, užtvinimas, pavyzdžiui, upių, ežerų, dirbtinių vandens telkinių, tarpinių vandenų, jūros pakrančių užtvinimas, taip pat teritorijų užtvinimas dėl hidrotechnikos statinių avarijų, išskyrus užtvinimą iš nuotakyno.
 
 26. Potvynių grėsmės teritorija – teritorija, kurioje tikėtina didelė potvynio rizika.
+
+261. Požeminio vandens vandenvietė – įrenginių, kuriais požeminis vanduo surenkamas ir nukreipiamas į žemės paviršių, išdėstymo vieta.
+Papildyta straipsnio dalimi:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 27. Požeminio vandens vandenvietės apsaugos zona – požeminio vandens vandenvietės apsaugai skirta teritorija, kurioje taikomos šiuo įstatymu nustatytos specialiosios žemės naudojimo sąlygos.
 
@@ -76,7 +86,9 @@ BENDROSIOS NUOSTATOS
 
 30. Požeminio vandens vandenvietės apsaugos zonos 3-ioji juosta – už požeminio vandens vandenvietės apsaugos zonos 2-osios juostos esanti matematiškai ar analitiškai apskaičiuoto pločio juosta, kurioje ribojama cheminę taršą galinti sukelti ūkinė veikla.
 
-31. Požeminio vandens vandenvietės taršos apribojimo juosta – aplink I ir II grupės požeminio vandens vandenvietės, iš kurios išgaunamas gėlas vanduo, naudojamas ar planuojamas naudoti maistui, kaptažo įrenginius nustatyta 50 metrų pločio juosta (įskaitant požeminio vandens vandenvietės apsaugos zonos 1-ąją juostą), kurioje draudžiama mikrobiologinę ir (arba) cheminę taršą galinti sukelti ūkinė veikla.
+31. Požeminio vandens vandenvietės taršos apribojimo juosta – aplink požeminio vandens vandenvietės, iš kurios išgaunamas gėlas požeminis vanduo, kaptažo įrenginius nustatyta juosta (įskaitant požeminio vandens vandenvietės apsaugos zonos 1-ąją juostą), kurioje draudžiama mikrobiologinę ir (arba) cheminę taršą galinti sukelti ūkinė veikla.
+Straipsnio dalies pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 32. Riedulynas – natūrali riedulių santalka žemės plote, kuriame rieduliai užima ne mažiau kaip 40 procentų paviršiaus.
 
@@ -122,10 +134,11 @@ BENDROSIOS NUOSTATOS
 
 53. Vidutinės tikimybės potvynis – 1 procento pasikartojimo tikimybės potvynis, kai, remiantis hidrologiniais skaičiavimais, tokių pat charakteristikų potvynis gali pasikartoti vieną kartą per šimtą metų.
 
-54. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos aplinkos apsaugos įstatyme, Lietuvos Respublikos aplinkos oro apsaugos įstatyme, Lietuvos Respublikos atliekų tvarkymo įstatyme, Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatyme, Lietuvos Respublikos aviacijos įstatyme, Lietuvos Respublikos branduolinės energijos įstatyme, Lietuvos Respublikos cheminių medžiagų ir cheminių mišinių įstatyme, Lietuvos Respublikos civilinės saugos įstatyme, Lietuvos Respublikos elektroninių ryšių įstatyme, Lietuvos Respublikos elektros energetikos įstatyme, Lietuvos Respublikos energetikos įstatyme, Lietuvos Respublikos gamtinių dujų įstatyme, Lietuvos Respublikos geležinkelių transporto eismo saugos įstatyme, Lietuvos Respublikos geležinkelių transporto kodekse, Lietuvos Respublikos geodezijos ir kartografijos įstatyme, Lietuvos Respublikos geriamojo vandens įstatyme, Lietuvos Respublikos geriamojo vandens tiekimo ir nuotekų tvarkymo įstatyme, Lietuvos Respublikos gyvūnų gerovės ir apsaugos įstatyme, Lietuvos Respublikos kelių įstatyme, Lietuvos Respublikos Klaipėdos valstybinio jūrų uosto įstatyme, Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatyme, Lietuvos Respublikos melioracijos įstatyme, Lietuvos Respublikos miškų įstatyme, Lietuvos Respublikos nekilnojamojo kultūros paveldo apsaugos įstatyme, Lietuvos Respublikos nekilnojamojo turto kadastro įstatyme, Lietuvos Respublikos nekilnojamojo turto registro įstatyme, Lietuvos Respublikos pajūrio juostos įstatyme, Lietuvos Respublikos planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatyme, Lietuvos Respublikos priešgaisrinės saugos įstatyme, Lietuvos Respublikos radiacinės saugos įstatyme, Lietuvos Respublikos reklamos įstatyme, Lietuvos Respublikos saugios laivybos įstatyme, Lietuvos Respublikos saugomų gyvūnų, augalų ir grybų rūšių įstatyme, Lietuvos Respublikos saugomų teritorijų įstatyme, Lietuvos Respublikos saugaus eismo automobilių keliais įstatyme, Lietuvos Respublikos statybos įstatyme, Lietuvos Respublikos šilumos ūkio įstatyme, Lietuvos Respublikos švietimo įstatyme, Lietuvos Respublikos teritorijų planavimo įstatyme, Lietuvos Respublikos triukšmo valdymo įstatyme, Lietuvos Respublikos vadovybės apsaugos įstatyme, Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatyme, Lietuvos Respublikos valstybės sienos ir jos apsaugos įstatyme, Lietuvos Respublikos vandens įstatyme, Lietuvos Respublikos visuomenės sveikatos priežiūros įstatyme, Lietuvos Respublikos žemės gelmių įstatyme, Lietuvos Respublikos žemės įstatyme, Lietuvos Respublikos žmonių palaikų laidojimo įstatyme, Lietuvos Respublikos žuvininkystės įstatyme.
+54. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos aplinkos apsaugos įstatyme, Lietuvos Respublikos aplinkos oro apsaugos įstatyme, Lietuvos Respublikos atliekų tvarkymo įstatyme, Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatyme, Lietuvos Respublikos aviacijos įstatyme, Lietuvos Respublikos branduolinės energijos įstatyme, Lietuvos Respublikos cheminių medžiagų ir cheminių mišinių įstatyme, Lietuvos Respublikos krizių valdymo ir civilinės saugos įstatyme, Lietuvos Respublikos elektroninių ryšių įstatyme, Lietuvos Respublikos elektros energetikos įstatyme, Lietuvos Respublikos energetikos įstatyme, Lietuvos Respublikos gamtinių dujų įstatyme, Lietuvos Respublikos geležinkelių transporto eismo saugos įstatyme, Lietuvos Respublikos geležinkelių transporto kodekse, Lietuvos Respublikos geodezijos ir kartografijos įstatyme, Lietuvos Respublikos geriamojo vandens įstatyme, Lietuvos Respublikos geriamojo vandens tiekimo ir nuotekų tvarkymo įstatyme, Lietuvos Respublikos gyvūnų gerovės ir apsaugos įstatyme, Lietuvos Respublikos kelių įstatyme, Lietuvos Respublikos Klaipėdos valstybinio jūrų uosto įstatyme, Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatyme, Lietuvos Respublikos melioracijos įstatyme, Lietuvos Respublikos miškų įstatyme, Lietuvos Respublikos nekilnojamojo kultūros paveldo apsaugos įstatyme, Lietuvos Respublikos nekilnojamojo turto kadastro įstatyme, Lietuvos Respublikos nekilnojamojo turto registro įstatyme, Lietuvos Respublikos pajūrio juostos įstatyme, Lietuvos Respublikos planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatyme, Lietuvos Respublikos priešgaisrinės saugos įstatyme, Lietuvos Respublikos radiacinės saugos įstatyme, Lietuvos Respublikos reklamos įstatyme, Lietuvos Respublikos saugios laivybos įstatyme, Lietuvos Respublikos saugomų gyvūnų, augalų ir grybų rūšių įstatyme, Lietuvos Respublikos saugomų teritorijų įstatyme, Lietuvos Respublikos saugaus eismo automobilių keliais įstatyme, Lietuvos Respublikos statybos įstatyme, Lietuvos Respublikos šilumos ūkio įstatyme, Lietuvos Respublikos švietimo įstatyme, Lietuvos Respublikos teritorijų planavimo įstatyme, Lietuvos Respublikos tręšiamųjų produktų įstatyme, Lietuvos Respublikos triukšmo valdymo įstatyme, Lietuvos Respublikos vadovybės apsaugos įstatyme, Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatyme, Lietuvos Respublikos valstybės sienos ir jos apsaugos įstatyme, Lietuvos Respublikos vandens įstatyme, Lietuvos Respublikos visuomenės sveikatos priežiūros įstatyme, Lietuvos Respublikos želdynų įstatyme, Lietuvos Respublikos žemės gelmių įstatyme, Lietuvos Respublikos žemės įstatyme, Lietuvos Respublikos žmonių palaikų laidojimo įstatyme, Lietuvos Respublikos žuvininkystės įstatyme.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-634](../../pakeitimai/2021/XIV-634.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24229
 [Nr. XIV-3151](../../pakeitimai/2024/XIV-3151.md), 2024-11-12, paskelbta TAR 2024-11-20, i. k. 2024-20209
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 3 straipsnis. Apsaugos, sanitarinės apsaugos, aerodromo triukšmo apsauginių zonų nustatymo principai
 
@@ -158,7 +171,9 @@ ANTRASIS SKIRSNIS
 
 1) patvirtintuose teritorijų planavimo dokumentuose ir (ar) žemės valdos projektuose;
 
-2) statinių projektuose, kai išduotas statybą leidžiantis dokumentas;
+2) statinių projektuose, kai išduotas statybą leidžiantis dokumentas arba pateiktas pranešimas apie statybos pradžią, jeigu įstatymų nustatytais atvejais statybą leidžiantys dokumentai neišduodami;
+Straipsnio punkto pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 3) poveikio visuomenės sveikatai vertinimo dokumentuose (atlikus poveikio visuomenės sveikatai vertinimo procedūras, kai poveikio aplinkai vertinimas neatliekamas);
 
@@ -188,7 +203,9 @@ ANTRASIS SKIRSNIS
 
 5) Klaipėdos valstybinio jūrų uosto rezervinėms teritorijoms;
 
-6) branduolinės energetikos objektams, magistraliniams dujotiekiams ir naftotiekiams (produktotiekiams), elektros energijos perdavimo tinklams, viešajai geležinkelių infrastruktūrai, valstybei ar savivaldybei priklausantiems keliams; savivaldybėms ir (ar) viešojo geriamojo vandens tiekėjui ir nuotekų tvarkytojui nuosavybės teise priklausančiai ar kitaip valdomai arba naudojamai geriamojo vandens tiekimo ir nuotekų tvarkymo infrastruktūrai ir požeminio vandens vandenvietėms;
+6) branduolinės energetikos objektams, magistraliniams dujotiekiams ir naftotiekiams (produktotiekiams), elektros energijos perdavimo tinklams, šilumos perdavimo tinklams, viešajai geležinkelių infrastruktūrai, valstybei ar savivaldybei priklausantiems keliams; savivaldybėms ir (ar) viešojo geriamojo vandens tiekėjui ir nuotekų tvarkytojui nuosavybės teise priklausančiai ar kitaip valdomai arba naudojamai geriamojo vandens tiekimo ir nuotekų tvarkymo infrastruktūrai ir požeminio vandens vandenvietėms;
+Straipsnio punkto pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 7) natūralių pievų ir ganyklų, pajūrio juostos, paviršinių vandens telkinių ir jų apsaugos zonų bei juostų, pelkių ir šaltinynų apsaugai;
 
@@ -224,7 +241,9 @@ Straipsnio dalies pakeitimai:
 
 1) iki teritorijų planavimo dokumento ar žemės valdos projekto patvirtinimo;
 
-2) iki statybą leidžiančio dokumento išdavimo;
+2) iki statybą leidžiančio dokumento išdavimo (ar išduodant statybą leidžiantį dokumentą, kai žemės savininkas ar valstybinės žemės patikėtinis yra savivaldybė) arba pranešimo apie statybos pradžią, jeigu įstatymų nustatytais atvejais statybą leidžiantys dokumentai neišduodami;
+Straipsnio punkto pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 3) iki sveikatos apsaugos ministro įgaliotos institucijos sprendimo pritarti planuojamai ūkinei veiklai priėmimo (kai atliekamos poveikio visuomenės sveikatai vertinimo procedūros neatliekant poveikio aplinkai vertinimo);
 
@@ -240,7 +259,9 @@ Straipsnio dalies pakeitimai:
 
 1) teritorijų planavimo dokumento ar žemės valdos projekto patvirtinimo dokumentas;
 
-2) statybą leidžiantis dokumentas;
+2) statybą leidžiantis dokumentas arba pranešimas apie statybos pradžią, jeigu įstatymų nustatytais atvejais statybą leidžiantys dokumentai neišduodami;
+Straipsnio punkto pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 3) sveikatos apsaugos ministro įgaliotų institucijų sprendimas pritarti planuojamai ūkinei veiklai (atlikus poveikio visuomenės sveikatai vertinimo procedūras, kai poveikio aplinkai vertinimas neatliekamas);
 
@@ -270,7 +291,9 @@ Papildyta straipsnio dalimi:
 
 1) teritorijų planavimo dokumente ar žemės valdos projekte, – per 5 darbo dienas nuo teritorijų planavimo dokumento įsigaliojimo dienos ar žemės valdos projekto patvirtinimo dienos;
 
-2) statinių projektuose, – per 5 darbo dienas nuo statybą leidžiančio dokumento išdavimo dienos;
+2) statinių projektuose, – per 5 darbo dienas nuo statybą leidžiančio dokumento išdavimo dienos arba nuo pranešimo apie statybos pradžią pateikimo dienos, jeigu įstatymų nustatytais atvejais statybą leidžiantys dokumentai neišduodami;
+Straipsnio punkto pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 3) šio įstatymo 6 straipsnio 1 dalies 3 punkte nurodytuose dokumentuose, – per 5 darbo dienas nuo sprendimo pritarti planuojamai ūkinei veiklai priėmimo dienos;
 
@@ -291,15 +314,16 @@ Straipsnio pakeitimai:
 
 11 straipsnis. Informavimas apie šiame įstatyme nurodytas teritorijas, nustatomas ir (ar) nustatytas tenkinant viešąjį interesą
 
-1. Kai šiame įstatyme nurodytų teritorijų planus, žemėlapius ir (ar) schemas tenkinant viešąjį interesą tvirtina Vyriausybė, įstatymų ar Vyriausybės įgaliota institucija nerengiant teritorijų planavimo dokumento ar žemės valdos projekto, informacija apie priimtą sprendimą nustatyti šiame įstatyme nurodytas teritorijas, likus ne mažiau kaip 20 darbo dienų iki planuojamo sprendimo ar kito dokumento dėl šių teritorijų planų, žemėlapių ir (ar) schemų patvirtinimo priėmimo dienos, turi būti paskelbta savivaldybės ir Vyriausybės, įstatymų ar Vyriausybės įgaliotos institucijos interneto svetainėje. Sprendimo ar kito dokumento dėl šių teritorijų planų, žemėlapių ir (ar) schemų patvirtinimo projektas ar nuoroda, kur galima susipažinti su šiuo projektu, likus ne mažiau kaip 10 darbo dienų iki sprendimo ar kito dokumento priėmimo dienos, turi būti paskelbtas viename iš nacionalinių ir viename iš vietinių laikraščių, jeigu toks leidžiamas numatomos nustatyti teritorijos vietoje, savivaldybės ir Vyriausybės, įstatymų ar Vyriausybės įgaliotos institucijos interneto svetainėje nurodant nustatomas teritorijas ir jose taikytinas specialiąsias žemės naudojimo sąlygas (išskyrus atvejus, kai šio sprendimo ar kito dokumento negalima skelbti dėl valstybės ar tarnybos paslaptį sudarančios informacijos).
+1. Kai šiame įstatyme nurodytų teritorijų planus, žemėlapius ir (ar) schemas tenkinant viešąjį interesą tvirtina Vyriausybė, įstatymų ar Vyriausybės įgaliota institucija nerengiant teritorijų planavimo dokumento ar žemės valdos projekto, informacija apie priimtą sprendimą nustatyti šiame įstatyme nurodytas teritorijas, likus ne mažiau kaip 20 darbo dienų iki planuojamo sprendimo ar kito dokumento dėl šių teritorijų planų, žemėlapių ir (ar) schemų patvirtinimo priėmimo dienos turi būti paskelbta savivaldybės, kurios teritorijoje planuojama nustatyti šiame įstatyme nurodytą teritoriją, ir Vyriausybės, įstatymų ar Vyriausybės įgaliotos institucijos, planuojančios priimti sprendimą nustatyti šiame įstatyme nurodytą teritoriją, interneto svetainėje. Sprendimo ar kito dokumento dėl šių teritorijų planų, žemėlapių ir (ar) schemų patvirtinimo projektas ar nuoroda, kur galima susipažinti su šiuo projektu, likus ne mažiau kaip 10 darbo dienų iki sprendimo ar kito dokumento priėmimo dienos turi būti paskelbti savivaldybės, kurios teritorijoje planuojama nustatyti šiame įstatyme nurodytą teritoriją, ir Vyriausybės, įstatymų ar Vyriausybės įgaliotos institucijos, planuojančios priimti sprendimą nustatyti šiame įstatyme nurodytą teritoriją, interneto svetainėje nurodant nustatomas teritorijas ir jose taikytinas specialiąsias žemės naudojimo sąlygas (išskyrus atvejus, kai šio sprendimo ar kito dokumento negalima skelbti dėl valstybės ar tarnybos paslaptį sudarančios informacijos).
 
-2. Kai šiame įstatyme nurodytos teritorijos nustatytos tenkinant viešąjį interesą, asmuo, suinteresuotas ūkinės ir (ar) kitokios veiklos, dėl kurios nustatytos šios teritorijos, vykdymu, o kai tokio nėra, – teritorijų planavimo dokumento ar žemės valdos projekto organizatorius arba įstatymų ar ministro (pagal pavestas valdymo sritis) įgaliota institucija per 15 darbo dienų nuo teritorijų planavimo dokumento ar žemės valdos projekto įsigaliojimo dienos raštu (siunčiant paštu, kai šiame įstatyme nurodytos teritorijos nustatomos teritorijų planavimo dokumentu ar žemės valdos projektu) arba per 15 darbo dienų nuo planų, žemėlapių ir (ar) schemų patvirtinimo dienos registruotu laišku, įteikiamu pasirašytinai (kai šių teritorijų planus, žemėlapius ir (ar) schemas tvirtina Vyriausybė, įstatymų ar Vyriausybės įgaliota institucija), praneša žemės sklypo, kuriame numatoma taikyti specialiąsias žemės naudojimo sąlygas, savininkui, valstybinės ar savivaldybės žemės patikėtiniui, taip pat fiziniam ar juridiniam asmeniui arba kitai organizacijai ar jų padaliniams, naudojantiems žemę pagal Nekilnojamojo turto registre įregistruotą sutartį, ir (ar) šioje nustatytoje teritorijoje esančių Nekilnojamojo turto registre įregistruotų nekilnojamųjų daiktų savininkams ar patikėtiniams jų deklaruotos gyvenamosios vietos ar buveinės adresu, nurodydamas konkrečias nustatytas šiame įstatyme nurodytas teritorijas ir jose taikytinas specialiąsias žemės naudojimo sąlygas (arba pateikia nuorodą, kur su jomis galima susipažinti) ir sprendimą, kuriuo buvo patvirtintas teritorijų planavimo dokumentas ar žemės valdos projektas, arba sprendimą ar kitą dokumentą, kuriuo buvo patvirtintas atitinkamos teritorijos planas, žemėlapis ir (ar) schema. Tuo pačiu raštu informuojama apie teisę kreiptis į konkretų subjektą (nurodant jo pavadinimą, juridinio asmens arba kitos organizacijos ar jų padalinių kodą, buveinę, kontaktinius duomenis arba fizinio asmens vardą, pavardę, deklaruotą gyvenamąją vietą, kontaktinius duomenis) dėl šio įstatymo 13 straipsnio 1 dalyje nurodytos kompensacijos sumokėjimo. Jeigu į šioje dalyje nurodytas teritorijas patenka gyvenamosios paskirties daugiabutis pastatas, apie šias nustatytas teritorijas ir jose taikytinas specialiąsias žemės naudojimo sąlygas atitinkamai raštu ar registruotu laišku, įteikiamu pasirašytinai, informuojama šio pastato savininkų bendrija ar kitas bendrojo naudojimo objektų valdytojas, kuris apie tai per 15 darbo dienų nuo šio raštu ar registruotu laišku gauto pranešimo gavimo dienos raštu praneša butų ir kitų patalpų savininkams. Šioje dalyje nenurodytus valstybinės arba savivaldybės žemės naudotojus apie konkrečias šiame įstatyme nurodytas teritorijas, nustatytas tenkinant viešąjį interesą, jose taikytinas specialiąsias žemės naudojimo sąlygas ir teisę kreiptis į konkretų subjektą dėl kompensacijos sumokėjimo atitinkamai šiame straipsnyje nurodyta tvarka informuoja valstybinės ar savivaldybės žemės patikėtinis per 20 darbo dienų nuo pranešimo gavimo dienos.
+2. Kai šiame įstatyme nurodytos teritorijos nustatytos tenkinant viešąjį interesą, asmuo, suinteresuotas ūkinės ir (ar) kitokios veiklos, dėl kurios nustatytos šios teritorijos, vykdymu, o kai tokio nėra, – teritorijų planavimo dokumento ar žemės valdos projekto organizatorius arba įstatymų ar ministro (pagal pavestas valdymo sritis) įgaliota institucija per 3 darbo dienas nuo teritorijų planavimo dokumento, žemės valdos projekto ar planų, žemėlapių ir (ar) schemų (kai šių teritorijų planus, žemėlapius ir (ar) schemas tvirtina Vyriausybė, įstatymų ar Vyriausybės įgaliota institucija) patvirtinimo dienos per Nacionalinę elektroninių siuntų pristatymo, naudojant pašto tinklą, informacinę sistemą (toliau – E. pristatymo sistema) arba elektroniniu paštu (kai gautas asmens sutikimas gauti informaciją elektroniniu paštu) praneša žemės sklypo, kuriame numatoma taikyti specialiąsias žemės naudojimo sąlygas, savininkui, valstybinės ar savivaldybės žemės patikėtiniui, taip pat fiziniam ar juridiniam asmeniui arba kitai organizacijai ar jų padaliniams, naudojantiems žemę pagal Nekilnojamojo turto registre įregistruotą sutartį, ir (ar) šioje nustatytoje teritorijoje esančių Nekilnojamojo turto registre įregistruotų nekilnojamųjų daiktų savininkams ar patikėtiniams jų deklaruotos gyvenamosios vietos ar buveinės adresu, nurodydamas konkrečias nustatytas šiame įstatyme nurodytas teritorijas ir jose taikytinas specialiąsias žemės naudojimo sąlygas (arba pateikia nuorodą, kur su jomis galima susipažinti) ir sprendimą, kuriuo buvo patvirtintas teritorijų planavimo dokumentas ar žemės valdos projektas, arba sprendimą ar kitą dokumentą, kuriuo buvo patvirtintas atitinkamos teritorijos planas, žemėlapis ir (ar) schema. Tuo pačiu raštu nurodoma, kad visa informacija skelbiama Lietuvos erdvinės informacijos portale (geoportal.lt), ir informuojama apie teisę kreiptis į konkretų subjektą (nurodant jo pavadinimą, juridinio asmens arba kitos organizacijos ar jų padalinių kodą, buveinę, kontaktinius duomenis arba fizinio asmens vardą, pavardę, deklaruotą gyvenamąją vietą, kontaktinius duomenis) dėl šio įstatymo 13 straipsnio 1 dalyje nurodytos kompensacijos sumokėjimo. Jeigu į šioje dalyje nurodytas teritorijas patenka gyvenamosios paskirties daugiabutis pastatas, apie šias nustatytas teritorijas ir jose taikytinas specialiąsias žemės naudojimo sąlygas per E. pristatymo sistemą arba elektroniniu paštu informuojama šio pastato savininkų bendrija ar kitas bendrojo naudojimo objektų valdytojas, kuris apie tai per 15 darbo dienų nuo šio per E. pristatymo sistemą arba elektroniniu paštu gauto pranešimo gavimo dienos raštu praneša butų ir kitų patalpų savininkams. Šioje dalyje nenurodytus valstybinės arba savivaldybės žemės naudotojus apie konkrečias šiame įstatyme nurodytas teritorijas, nustatytas tenkinant viešąjį interesą, jose taikytinas specialiąsias žemės naudojimo sąlygas ir teisę kreiptis į konkretų subjektą dėl kompensacijos sumokėjimo atitinkamai šiame straipsnyje nurodyta tvarka informuoja valstybinės ar savivaldybės žemės patikėtinis per 20 darbo dienų nuo pranešimo gavimo dienos.
 
-3. Jeigu registruoto laiško (kai šiame įstatyme nurodytų teritorijų planus, žemėlapius ir (ar) schemas tvirtina Vyriausybė, įstatymų ar Vyriausybės įgaliota institucija) nepavyksta įteikti, per 15 darbo dienų nuo šio laiško grąžinimo dienos informacija apie nustatytas šiame įstatyme nurodytas teritorijas, jose taikytinas specialiąsias žemės naudojimo sąlygas ir konkretų subjektą, į kurį galėtų būti kreipiamasi dėl šio įstatymo 13 straipsnio 1 dalyje nurodytų kompensacijų sumokėjimo, viešai paskelbiama Vyriausybės, įstatymų ar Vyriausybės įgaliotos institucijos interneto svetainėje, viename iš nacionalinių ir viename iš vietinių laikraščių, jeigu toks leidžiamas šios nustatytos teritorijos vietoje. Skelbiamoje informacijoje nurodoma: sprendimas ar kitas dokumentas, kuriuo buvo patvirtintas atitinkamos teritorijos planas, žemėlapis ir (ar) schema; žemės sklypo, kuriame numatoma taikyti šias specialiąsias žemės naudojimo sąlygas, unikalus numeris; adresas (savivaldybė, gyvenamoji vietovė, gatvė, numeris); specialiosios žemės naudojimo sąlygos, taikytinos nustatytoje šiame įstatyme nurodytoje teritorijoje, arba nuoroda, kur su jomis galima susipažinti; konkretaus subjekto, į kurį galėtų būti kreipiamasi dėl šio įstatymo 13 straipsnio 1 dalyje nurodytų kompensacijų sumokėjimo, pavadinimas, juridinio asmens arba kitos organizacijos ar jų padalinių kodas, buveinė, kontaktiniai duomenys arba fizinio asmens vardas, pavardė, deklaruota gyvenamoji vieta, kontaktiniai duomenys. Kai ši informacija viešai paskelbiama viename iš nacionalinių ir viename iš vietinių laikraščių, kai toks leidžiamas nustatytos šiame įstatyme nurodytos teritorijos vietoje, yra laikoma, kad žemės savininkui, valstybinės ar savivaldybės žemės patikėtiniui, taip pat fiziniam ar juridiniam asmeniui arba kitai organizacijai ar jų padaliniams, naudojantiems žemę pagal Nekilnojamojo turto registre įregistruotą sutartį, ir (ar) Nekilnojamojo turto registre įregistruoto nekilnojamojo daikto savininkui ar patikėtiniui apie šiame įstatyme nurodytas teritorijas, nustatytas tenkinant viešąjį interesą, ir jose taikytinas specialiąsias žemės naudojimo sąlygas, o šio įstatymo 13 straipsnio 2 dalyje nurodytiems fiziniams ar juridiniams asmenims arba kitoms organizacijoms ar jų padaliniams – apie teisę gauti šio įstatymo 13 straipsnio 1 dalyje nurodytas kompensacijas pranešta skelbimo išspausdinimo viename iš nacionalinių laikraščių dieną.
+3. Jeigu asmens elektroninio pristatymo dėžutė yra neaktyvi (kai šio straipsnio 2 dalyje nurodyta informacija teikiama per E. pristatymo sistemą), per 15 darbo dienų nuo šios siuntos grąžinimo dienos informacija apie nustatytas šiame įstatyme nurodytas teritorijas, jose taikytinas specialiąsias žemės naudojimo sąlygas ir konkretų subjektą, į kurį galėtų būti kreipiamasi dėl šio įstatymo 13 straipsnio 1 dalyje nurodytų kompensacijų sumokėjimo, viešai paskelbiama savivaldybės, kurios teritorijoje nustatyta šiame įstatyme nurodyta teritorija, ir Vyriausybės, įstatymų ar Vyriausybės įgaliotos institucijos, priėmusios sprendimą nustatyti šiame įstatyme nurodytą teritoriją (kai šiame įstatyme nurodytų teritorijų planus, žemėlapius ir (ar) schemas tvirtina Vyriausybė, įstatymų ar Vyriausybės įgaliota institucija), interneto svetainėje. Skelbiamoje informacijoje nurodoma arba pateikiama nuoroda, kur su šia informacija susipažinti: sprendimas ar kitas dokumentas, kuriuo buvo patvirtintas teritorijų planavimo dokumentas ar žemės valdos projektas ar atitinkamos teritorijos planas, žemėlapis ir (ar) schema; nuoroda į Lietuvos erdvinės informacijos portalą (geoportal.lt); žemės sklypo, kuriame numatoma taikyti šias specialiąsias žemės naudojimo sąlygas, unikalus numeris; adresas (savivaldybė, seniūnija, išskyrus seniūnijas miestuose, gyvenamoji vietovė, gatvė, numeris); specialiosios žemės naudojimo sąlygos, taikytinos nustatytoje šiame įstatyme nurodytoje teritorijoje, arba nuoroda, kur su jomis galima susipažinti; konkretaus subjekto, į kurį galėtų būti kreipiamasi dėl šio įstatymo 13 straipsnio 1 dalyje nurodytų kompensacijų sumokėjimo, pavadinimas, juridinio asmens arba kitos organizacijos ar jų padalinių kodas, buveinė, kontaktiniai duomenys arba fizinio asmens vardas, pavardė, deklaruota gyvenamoji vieta, kontaktiniai duomenys. Kai ši informacija viešai paskelbiama savivaldybės, kurios teritorijoje nustatyta šiame įstatyme nurodyta teritorija, ir Vyriausybės, įstatymų ar Vyriausybės įgaliotos institucijos, priėmusios sprendimą nustatyti šiame įstatyme nurodytą teritoriją (kai šiame įstatyme nurodytų teritorijų planus, žemėlapius ir (ar) schemas tvirtina Vyriausybė, įstatymų ar Vyriausybės įgaliota institucija), interneto svetainėje, yra laikoma, kad žemės savininkui, valstybinės ar savivaldybės žemės patikėtiniui, taip pat fiziniam ar juridiniam asmeniui arba kitai organizacijai ar jų padaliniams, naudojantiems žemę pagal Nekilnojamojo turto registre įregistruotą sutartį, ir (ar) Nekilnojamojo turto registre įregistruoto nekilnojamojo daikto savininkui ar patikėtiniui apie šiame įstatyme nurodytas teritorijas, nustatytas tenkinant viešąjį interesą, ir jose taikytinas specialiąsias žemės naudojimo sąlygas, o šio įstatymo 13 straipsnio 2 dalyje nurodytiems fiziniams ar juridiniams asmenims arba kitoms organizacijoms ar jų padaliniams – apie teisę gauti šio įstatymo 13 straipsnio 1 dalyje nurodytas kompensacijas pranešta viešo paskelbimo savivaldybės, kurios teritorijoje nustatyta šiame įstatyme nurodyta teritorija (kai ši teritorija nustatyta teritorijų planavimo dokumente ar žemės valdos projekte), ar Vyriausybės, įstatymų ar Vyriausybės įgaliotos institucijos, priėmusios sprendimą nustatyti šiame įstatyme nurodytą teritoriją (kai šiame įstatyme nurodytų teritorijų planus, žemėlapius ir (ar) schemas tvirtina Vyriausybė, įstatymų ar Vyriausybės įgaliota institucija),  interneto svetainėje dieną.
 
-4. Jeigu nežinoma žemės sklypo savininko, fizinio asmens, naudojančio žemę pagal Nekilnojamojo turto registre įregistruotą sutartį, ir (ar) nustatytoje šiame įstatyme nurodytoje teritorijoje esančio Nekilnojamojo turto registre įregistruoto nekilnojamojo daikto savininko ar patikėtinio gyvenamoji vieta, informacija apie šiame įstatyme nurodytas teritorijas, nustatytas tenkinant viešąjį interesą, ir jose taikytinas specialiąsias žemės naudojimo sąlygas žemės sklypui (jo daliai) paskelbiama šio straipsnio 3 dalyje nustatyta tvarka. Kai atitinkamų fizinių asmenų gyvenamoji vieta nežinoma, informacija apie teritorijas, nustatytas tenkinant viešąjį interesą, ir jose taikytinas specialiąsias sąlygas siunčiama į paskutinę žinomą tokio asmens gyvenamąją vietą.
+4. Kai šiame įstatyme nurodyta teritorija buvo nustatyta tenkinant viešąjį interesą, informacija apie šio įstatymo 6 straipsnio 1 dalyje nurodytuose dokumentuose nustatomą mažesnio, negu anksčiau nustatyta, dydžio tą pačią šiame įstatyme nurodytą teritoriją viešai paskelbiama šio straipsnio 3 dalyje nustatyta tvarka. Jeigu žemės sklypai nebepatenka į nustatytą sumažėjusią tą pačią šiame įstatyme nurodytą teritoriją (arba jų dalis, patenkanti į šią teritoriją, pasikeičia), šių žemės sklypų savininkai, valstybinės ar savivaldybės žemės patikėtiniai, taip pat fiziniai ar juridiniai asmenys arba kitos organizacijos ar jų padaliniai, naudojantys žemę pagal Nekilnojamojo turto registre įregistruotą sutartį, ir (ar) šioje nustatytoje teritorijoje esančių Nekilnojamojo turto registre įregistruotų nekilnojamųjų daiktų savininkai ar patikėtiniai apie tai informuojami šio straipsnio 2 ir 3 dalyse nustatyta tvarka. Kai atitinkamų fizinių asmenų gyvenamoji vieta nežinoma, informacija apie teritorijas, nustatytas tenkinant viešąjį interesą, ir jose taikytinas specialiąsias sąlygas siunčiama į paskutinę žinomą tokio asmens gyvenamąją vietą.
 
-5. Kai šiame įstatyme nurodyta teritorija buvo nustatyta tenkinant viešąjį interesą, informacija apie šio įstatymo 6 straipsnio 1 dalyje nurodytuose dokumentuose nustatomą mažesnio, negu anksčiau nustatyta, dydžio tą pačią šiame įstatyme nurodytą teritoriją viešai paskelbiama šio straipsnio 3 dalyje nustatyta tvarka. Jeigu žemės sklypai nebepatenka į nustatytą sumažėjusią tą pačią šiame įstatyme nurodytą teritoriją (arba jų dalis, patenkanti į šią teritoriją, pasikeičia), šių žemės sklypų savininkai, valstybinės ar savivaldybės žemės patikėtiniai, taip pat fiziniai ar juridiniai asmenys arba kitos organizacijos ar jų padaliniai, naudojantys žemę pagal Nekilnojamojo turto registre įregistruotą sutartį, ir (ar) šioje nustatytoje teritorijoje esančių Nekilnojamojo turto registre įregistruotų nekilnojamųjų daiktų savininkai ar patikėtiniai apie tai informuojami šio straipsnio 2, 3 ir 4 dalyse nustatyta tvarka. Kai atitinkamų fizinių asmenų gyvenamoji vieta nežinoma, informacija apie teritorijas, nustatytas tenkinant viešąjį interesą, ir jose taikytinas specialiąsias sąlygas siunčiama į paskutinę žinomą tokio asmens gyvenamąją vietą.
+Straipsnio pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 12 straipsnis. Šiame įstatyme nurodytų teritorijų išregistravimas iš Nekilnojamojo turto registro. Specialiųjų žemės naudojimo sąlygų, taikomų nustatytoje šiame įstatyme nurodytoje teritorijoje, pakeitimas, šių sąlygų taikymo pabaiga
 
@@ -379,7 +403,9 @@ Aerodromo apsaugos zonos nustatomos kariniams aerodromams ir civiliniams aerodro
 
 4) apsaugos zonoje E – statyti ir (ar) rekonstruoti statinius ir įrengti įrenginius, kurių aukštis aerodromo žemiausio KTT slenksčio altitudės atžvilgiu yra 100 metrų ir didesnis;
 
-5) apsaugos zonose A, B ir C – sodinti želdinius (išskyrus žolinius augalus), įveisti miškus, parkus, medelynus, pramoninius sodus;
+5) apsaugos zonose A, B ir C – sodinti želdinius, įveisti miškus, parkus, medelynus, pramoninius sodus;
+Straipsnio punkto pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 6) apsaugos zonose A, B, C, D ir E – tiesti elektros tinklus ir (ar) elektroninių ryšių infrastruktūros linijas (išskyrus požemines), statyti statinius ir įrengti įrenginius, kurie skleidžia radijo ir elektromagnetines bangas, spinduliuoja ar atspindi šviesą, keldami pavojų orlaivių skrydžių saugai, ir gali turėti neigiamą įtaką aviacijos ryšių, navigacijos ir stebėjimo sistemų veiklai, taip pat dėl kurių veiklos blogėja matomumas, statyti ar rekonstruoti fermas, sąvartynus ir kitus statinius, apie kuriuos telksis paukščiai ir laukiniai gyvūnai.
 
@@ -468,11 +494,18 @@ b) privažiuojamųjų geležinkelio kelių ir jų įrenginių;
 
 c) siaurųjų geležinkelių (600 mm ir 750 mm pločio vėžės) ir jų įrenginių;
 
+d) geležinkelių paslaugų įrenginiams priskiriamų geležinkelio kelių ir jų įrenginių;
+Papildyta papunkčiu:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
+
 2) geležinkelio želdinių.
 
 21 straipsnis. Geležinkelio kelių ir jų įrenginių, geležinkelio želdinių apsaugos zonų dydis
 
-1. Viešosios geležinkelių infrastruktūros kelių ir jų įrenginių, siaurųjų geležinkelių (600 mm ir 750 mm pločio vėžės) ir jų įrenginių apsaugos zona:
+1. Viešosios geležinkelių infrastruktūros kelių ir jų įrenginių, siaurųjų geležinkelių (600 mm ir 750 mm pločio vėžės) ir jų įrenginių, geležinkelių paslaugų įrenginiams priskiriamų geležinkelio kelių ir jų įrenginių apsaugos zona:
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 1) miesto gyvenamosiose vietovėse – žemės juosta po 20 metrų į abi puses nuo kraštinių geležinkelio kelių ašių, tačiau šios apsaugos zonos riba negali būti arčiau kaip 5 metrai iki geležinkelio statinio (geležinkelio kelio ir jo priklausinių);
 
@@ -502,7 +535,9 @@ c) siaurųjų geležinkelių (600 mm ir 750 mm pločio vėžės) ir jų įrengin
 
 6) kirsti medžius ir krūmus, išskyrus atvejus, kai šie medžiai ir krūmai susisiekimo ministro nustatyta tvarka pripažinti keliančiais pavojų geležinkelių transporto eismo saugai.
 
-3. Viešosios geležinkelių infrastruktūros kelių ir jų įrenginių apsaugos zonose, patenkančiose į miestuose esančių geležinkelio stočių užimamus žemės sklypus ar jų dalis (jeigu geležinkelio stotis užima ne visą žemės sklypą), ne arčiau kaip 10 metrų abipus kraštinių geležinkelio kelių ašių ir ne arčiau kaip 5 metrai iki geležinkelio statinio (geležinkelio kelio ir jo priklausinių), Statybos įstatyme, Teritorijų planavimo įstatyme ar susisiekimo ministro nustatyta tvarka negavus viešosios geležinkelių infrastruktūros valdytojo pritarimo (derinimo) projektui ar numatomai veiklai, draudžiama statyti ir (ar) rekonstruoti pastatus (jeigu rekonstravimo metu didėja pastato išorės matmenys), nesusijusius su geležinkelių transporto veikla.
+3. Miestuose esančių geležinkelio stočių geležinkelio kelių ir jų įrenginių apsaugos zonose, nurodytose šio įstatymo 21 straipsnio 1 dalies 1 punkte, ne arčiau kaip 10 metrų į abi puses nuo kraštinių geležinkelio kelių ašių ir ne arčiau kaip 5 metrai iki geležinkelio statinio (geležinkelio kelio ir jo priklausinių), Statybos įstatyme, Teritorijų planavimo įstatyme ar susisiekimo ministro nustatyta tvarka negavus geležinkelių infrastruktūros savininko arba valdytojo pritarimo (derinimo) projektui ar numatomai veiklai, draudžiama statyti ir (ar) rekonstruoti pastatus (jeigu rekonstravimo metu didėja pastato išorės matmenys), nesusijusius su geležinkelių transporto veikla.
+Straipsnio dalies pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 4. Geležinkelių infrastruktūros savininkas ar valdytojas nepritaria projektui ar numatomai veiklai, jeigu šio straipsnio 2 ir 3 dalyse nurodyti darbai trukdys numatytam geležinkelio kelių ir jų įrenginių plėtros vystymui ir priežiūrai, neužtikrins geležinkelių transporto eismo saugos reikalavimų laikymosi ir kels pavojų aplinkai, žmonių turtui, gyvybei ar sveikatai, apribos galimybę keleiviams prieiti, kelių transporto priemonėms privažiuoti prie pastatų ar įrenginių geležinkelio stotyje.
 
@@ -536,17 +571,29 @@ Nustatomos šios elektros tinklų apsaugos zonos:
 
 2) 6 ir 10 kV įtampos oro linijoms – po 10 metrų;
 
-3) 35 kV įtampos oro linijoms – po 15 metrų;
+3) nuo aukštesnės kaip 10 kV iki 35 kV įskaitytinai įtampos oro linijoms – po 15 metrų;
 
-4) 110 kV įtampos oro linijoms – po 20 metrų;
+4) nuo aukštesnės kaip 35 kV iki 110 kV įskaitytinai įtampos oro linijoms – po 20 metrų;
 
-5) 330 ir 400 kV įtampos oro linijoms – po 30 metrų;
+5) nuo aukštesnės kaip 110 kV iki 220 kV įskaitytinai įtampos oro linijoms – po 25 metrus;
 
-6) 750 kV įtampos oro linijoms – po 40 metrų.
+6) nuo aukštesnės kaip 220 kV iki 400 kV įskaitytinai įtampos oro linijoms – po 30 metrų;
+
+7) nuo aukštesnės kaip 400 kV iki 750 kV įskaitytinai įtampos oro linijoms – po 40 metrų.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 2. Oro kabelių linijos apsaugos zona – išilgai oro kabelių linijos esanti žemės juosta, kurios ribos yra po 2 metrus į abi puses nuo kraštinių kabelių, ir oro erdvė virš šios juostos.
 
-3. Požeminių kabelių linijos apsaugos zona – išilgai požeminių kabelių linijos esanti žemės juosta, kurios ribos yra po vieną metrą į abi puses nuo šios linijos, vanduo virš jos ir žemė po šia juosta.
+3. Požeminių kabelių linijos apsaugos zona – išilgai požeminių kabelių linijos esanti žemės juosta, kurios ribos nustatomos matuojant horizontalų atstumą į abi puses nuo šios linijos, vanduo virš jos ir žemė po šia juosta. Požeminių kabelių linijos apsaugos zonos ribos nustatomos atsižvelgus į šių linijų įtampą:
+
+1) iki 110 kV įtampos požeminių kabelių linijoms – po 1 metrą;
+
+2) 110 kV ir aukštesnės kaip 110 kV įtampos požeminių kabelių linijoms – po 2 metrus.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 4. Oro linijos apsaugos zona ir oro kabelių linijos apsaugos zona išilgai šių linijų ir kabelių sankirtos su vandens telkiniais (upėmis, kanalais, ežerais ir kitais vandens telkiniais) – oro erdvė virš vandens telkinių paviršiaus, matuojant horizontalų atstumą nuo kraštinių laidų ar kabelių: laivybiniams vandens telkiniams – 100 metrų atstumu, nelaivybiniams vandens telkiniams – atstumais, nustatytais šio straipsnio 1 ir 2 dalyse.
 
@@ -555,6 +602,8 @@ Nustatomos šios elektros tinklų apsaugos zonos:
 6. Transformatorių pastotės, skirstyklos, srovės keitimo stoties apsaugos zona atitinkamai sutampa su transformatorių pastotės, skirstyklos ir srovės keitimo stoties statiniais ir įrenginiais užstatyta teritorija ir oro erdve virš jos. Uždarų transformatorių pastočių apsaugos zonos nenustatomos.
 
 7. Transformatorinės ar skirstomojo punkto apsaugos zona yra 5 metrų pločio žemės juosta aplink transformatorinę ar skirstomąjį punktą ir oro erdvė virš šios juostos. Integruotų į pastatą transformatorinių apsaugos zonos nenustatomos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 25 straipsnis. Specialiosios žemės naudojimo sąlygos elektros tinklų apsaugos zonose
 
@@ -592,7 +641,9 @@ Nustatomos šios elektros tinklų apsaugos zonos:
 
 5) atlikti įvairius kasybos, dugno gilinimo, žemės kasimo (lyginimo), sprogdinimo, melioravimo, užtvindymo darbus;
 
-6) sodinti, auginti arba kirsti želdinius (išskyrus krūmus ir žolinius augalus);
+6) sodinti arba kirsti želdinius;
+Straipsnio punkto pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 7) mechanizuotai laistyti žemės ūkio kultūras;
 
@@ -606,7 +657,11 @@ Nustatomos šios elektros tinklų apsaugos zonos:
 
 12) nuleisti inkarus, plaukti su nuleistais inkarais ir kitais dugną siekiančiais įrankiais povandeninių kabelių linijų apsaugos zonose;
 
-13) įvažiuoti transporto priemonėms ir kitiems mechanizmams, kurių aukštis su kroviniu arba be jo yra daugiau kaip 4,5 metro nuo kelio (žemės) paviršiaus oro linijų ir oro kabelių linijų apsaugos zonoje.
+13) įvažiuoti transporto priemonėms ir kitiems mechanizmams, kurių aukštis su kroviniu arba be jo yra daugiau kaip 4,5 metro nuo kelio (žemės) paviršiaus oro linijų ir oro kabelių linijų apsaugos zonoje;
+
+14) plaukti oro linijų apsaugos zonoje vandens transporto priemonėms, kai jų aukštis nuo vandens transporto priemonės grimzlės lygio vandens paviršiuje iki aukščiausio jos taško yra didesnis už tinklų operatoriaus vandens lygio ženkle nurodytą laisvą aukštį, išskyrus atvejus, kai vandens transporto priemonės valdytojas (laivavedys) plaukia po oro linija įvertinęs faktinį laisvą aukštį ir saugų atstumą iki oro linijos ir prisiimdamas atsakomybę už tokį sprendimą.
+Papildyta straipsnio punktu:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 3. Elektros tinklų savininkas ar valdytojas nepritaria projektui ar numatomai veiklai, jeigu šio straipsnio 2 dalyje nurodyti darbai pažeis elektros tinklų techninės saugos reikalavimus ir (ar) kels pavojų aplinkai, žmonių turtui, jų gyvybei ar sveikatai.
 
@@ -647,7 +702,9 @@ Nustatomos šios magistralinių dujotiekių ir naftotiekių (produktotiekių) ap
 
 6) 3 metrų atstumu į abi puses nuo vamzdyno išorinės sienelės lygiagrečiai su magistralinių dujotiekių ar naftotiekių (produktotiekių) vamzdynu tiesti kitus inžinerinius tinklus, išskyrus šio straipsnio 2 dalies 5 punkte nurodytus atvejus;
 
-7) 6 metrų atstumu į abi puses nuo vamzdyno ašies, taip pat 6 metrų atstumu aplink talpyklą kondensatui laikyti ir dujoms iš jo pašalinti ir (arba) šio įstatymo 27 straipsnio 3 dalyje nurodytų kitų magistralinių dujotiekių ar naftotiekių (produktotiekių) įrenginių aptvėrimą sodinti ir auginti želdinius (išskyrus žolinius augalus), įveisti miškus, parkus, medelynus, pramoninius sodus;
+7) 6 metrų atstumu į abi puses nuo vamzdyno ašies, taip pat 6 metrų atstumu aplink talpyklą kondensatui laikyti ir dujoms iš jo pašalinti ir (arba) aplink šio įstatymo 27 straipsnio 3 dalyje nurodytų kitų magistralinių dujotiekių ar naftotiekių (produktotiekių) įrenginių aptvėrimą sodinti želdinius, įveisti miškus, parkus, medelynus, pramoninius sodus;
+Straipsnio punkto pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 8) sandėliuoti bet kokias medžiagas (išskyrus pašarus, energetikos ministro nustatyta tvarka gavus magistralinio dujotiekio ar naftotiekio (produktotiekio) savininko ar valdytojo pritarimą ir medžiagas, skirtas magistralinių dujotiekių ar naftotiekių (produktotiekių) statybos darbams). Šis reikalavimas negalioja magistralinių dujotiekių, įgilintų ne mažiau kaip 20 metrų nuo vandens telkinio dugno, apsaugos zonose;
 
@@ -705,7 +762,9 @@ Nustatomos šios magistralinių dujotiekių ir naftotiekių (produktotiekių) ap
 
 18) statyti ir eksploatuoti uosto infrastruktūrą ir suprastruktūrą;
 
-19) kirsti ir (ar) kapoti želdinius (išskyrus žolinius augalus);
+19) kirsti ir (ar) kapoti želdinius;
+Straipsnio punkto pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 20) būti aptvertų magistralinių dujotiekių ar naftotiekių (produktotiekių) įrenginių teritorijose;
 
@@ -758,7 +817,9 @@ Nustatomos šios ne didesnio kaip 16 barų slėgio skirstomųjų dujotiekių dal
 
 3) pilti druskas (išskyrus atvejus, kai druska barstomi keliai), chemines medžiagas, kurios gali pakenkti skirstomiesiems dujotiekiams, atliekas;
 
-4) sodinti ir auginti želdinius (išskyrus žolinius augalus);
+4) sodinti želdinius;
+Straipsnio punkto pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 5) nuleisti inkarus, plaukti su nuleistais inkarais ir kitais vandens telkinių dugną siekiančiais įrankiais;
 
@@ -822,31 +883,50 @@ Magistralinių dujotiekių vietovės klasės teritorija – išilgai magistralin
 2. Magistralinių dujotiekių savininkas ar valdytojas nepritaria atitinkamam žemės valdos arba kitam projektui ar numatomai veiklai, jeigu šio straipsnio 1 dalyje nurodyti darbai pažeis magistralinių dujotiekių vietovės klasių teritorijose taikomus užstatymo normatyvus, magistralinių dujotiekių techninės saugos reikalavimus ir (ar) kels pavojų aplinkai, žmonių turtui, jų gyvybei ar sveikatai.
 
 AŠTUNTASIS SKIRSNIS
-NAFTOS IR NAFTOS PRODUKTŲ ĮRENGINIŲ APSAUGOS ZONOS IR JOSE TAIKOMOS SPECIALIOSIOS ŽEMĖS NAUDOJIMO SĄLYGOS
+NAFTOS IR NAFTOS PRODUKTŲ OBJEKTŲ INŽINERINĖS INFRASTRUKTŪROS IR NAFTOS IR NAFTOS PRODUKTŲ ĮRENGINIŲ APSAUGOS ZONOS IR JOSE TAIKOMOS SPECIALIOSIOS ŽEMĖS NAUDOJIMO SĄLYGOS
 
-35 straipsnis. Naftos ir naftos produktų įrenginių apsaugos zonos
+Pakeistas skirsnio pavadinimas:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
-Nustatomos šios naftos ir naftos produktų įrenginių apsaugos zonos:
+35 straipsnis. Naftos ir naftos produktų objektų inžinerinės infrastruktūros ir naftos ir naftos produktų įrenginių apsaugos zonos
+
+Nustatomos šios naftos ir naftos produktų objektų inžinerinės infrastruktūros ir naftos ir naftos produktų įrenginių apsaugos zonos:
 
 1) naftos ir naftos produktų, išskyrus suskystintas naftos dujas, talpyklų (toliau – naftos ir naftos produktų talpyklos);
 
-2) skystųjų degalų kolonėlių.
+2) skystųjų degalų kolonėlių;
 
-36 straipsnis. Naftos ir naftos produktų įrenginių apsaugos zonų dydis
+3) naftos ir naftos produktų objektų (naftos perdirbimo produktų gamyklų, naftos ir naftos produktų terminalų ir saugyklų, naftos ir naftos produktų perpumpavimo stočių) valdytojų valdomos ir šių naftos ir naftos produktų objektų veiklai užtikrinti skirtos inžinerinės infrastruktūros.
+
+Straipsnio pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
+
+36 straipsnis. Naftos ir naftos produktų objektų inžinerinės infrastruktūros ir naftos ir naftos produktų įrenginių apsaugos zonų dydis
+Pakeistas straipsnio pavadinimas:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 1. Naftos ir naftos produktų talpyklų apsaugos zona yra žemės juosta aplink šias talpyklas. Apsaugos zona nustatoma nuo pylimo ar atitvarinės sienos (toliau – užtvara) išorinės ribos, juosiančios naftos ir naftos produktų talpyklas, jeigu tokia užtvara yra. Jeigu užtvaros nėra, apsaugos zona nustatoma nuo naftos ir naftos produktų talpyklos išorinės sienelės. Naftos ir naftos produktų talpyklų apsaugos zonos ribos nustatomos atsižvelgiant į talpyklų tūrį: nuo 0,45 kubinio metro iki 60 kubinių metrų tūrio talpyklų – 10 metrų, o didesnio kaip 60 kubinių metrų tūrio talpyklų – 15 metrų.
 
 2. Skystųjų degalų kolonėlės apsaugos zona – 7 metrų pločio žemės juosta aplink šį įrenginį ir oro erdvė virš jos.
 
-37 straipsnis. Specialiosios žemės naudojimo sąlygos naftos ir naftos produktų įrenginių apsaugos zonose
+3. Naftos ir naftos produktų objektų inžinerinės infrastruktūros apsaugos zonos – žemės sklypai, kuriuose yra šio įstatymo 35 straipsnio 3 punkte nurodyti naftos ir naftos produktų objektai, ir virš jų esanti oro erdvė.
+Papildyta straipsnio dalimi:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
-Naftos ir naftos produktų talpyklų ir skystųjų degalų kolonėlių apsaugos zonose draudžiama:
+37 straipsnis. Specialiosios žemės naudojimo sąlygos naftos ir naftos produktų objektų inžinerinės infrastruktūros ir naftos ir naftos produktų įrenginių apsaugos zonose
+
+1. Naftos ir naftos produktų talpyklų ir skystųjų degalų kolonėlių apsaugos zonose draudžiama:
 
 1) statyti statinius ir įrengti įrenginius, nesusijusius su naftos ir naftos produktų talpyklų, skystųjų degalų degalinių įrenginių reikmėmis; sandėliuoti bet kokias medžiagas ir konstrukcijas, išskyrus medžiagas ir konstrukcijas, skirtas naftos ir naftos produktų talpyklų ir skystųjų degalų degalinių įrenginių statybos darbams vykdyti;
 
-2) sodinti, auginti arba kirsti želdinius (išskyrus žolinius augalus);
+2) sodinti arba kirsti želdinius;
 
 3) naudoti ugnį ir atlikti ugnies darbus.
+
+2. Naftos ir naftos produktų objektų inžinerinės infrastruktūros apsaugos zonose, Statybos įstatyme, Teritorijų planavimo įstatyme, aplinkos ministro, energetikos ministro, susisiekimo ministro ar Ryšių reguliavimo tarnybos nustatyta tvarka negavus šios inžinerinės infrastruktūros savininko ar valdytojo pritarimo (derinimo) projektui ar numatomai veiklai, draudžiama vykdyti veiklą, nurodytą šio įstatymo 19, 22, 25, 28, 31, 40, 43, 46, 49 straipsniuose ir šio straipsnio 1 dalyje.
+
+Straipsnio pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 DEVINTASIS SKIRSNIS
 SUSKYSTINTŲ NAFTOS DUJŲ ĮRENGINIŲ APSAUGOS ZONOS IR JOSE TAIKOMOS SPECIALIOSIOS ŽEMĖS NAUDOJIMO SĄLYGOS
@@ -883,7 +963,9 @@ Suskystintų naftos dujų įrenginių apsaugos zonose draudžiama:
 
 1) statyti statinius ir įrengti įrenginius, nesusijusius su suskystintų naftos dujų įrenginių reikmėmis; sandėliuoti bet kokias medžiagas, išskyrus medžiagas ir konstrukcijas, skirtas suskystintų naftos dujų įrenginių statybos ir remonto darbams vykdyti;
 
-2) sodinti, auginti arba kirsti želdinius (išskyrus žolinius augalus);
+2) sodinti arba kirsti želdinius;
+Straipsnio punkto pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 3) naudoti ugnį ir atlikti ugnies darbus.
 
@@ -898,7 +980,9 @@ Nustatomos šios vandens tiekimo ir nuotekų, paviršinių nuotekų tvarkymo inf
 
 2) vandens tiekimo ir nuotekų, paviršinių nuotekų tvarkymo vamzdynų, įrengiamų didesniame kaip 2,5 metro gylyje;
 
-3) magistralinių vamzdynų, kurių skersmuo yra 400 milimetrų ir didesnis;
+3) vandens tiekimo ir nuotekų, paviršinių nuotekų tvarkymo vamzdynų, kurių skersmuo yra 400 mm ir didesnis;
+Straipsnio punkto pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 4) vandens rezervuarų, skaidrintuvų;
 
@@ -906,15 +990,20 @@ Nustatomos šios vandens tiekimo ir nuotekų, paviršinių nuotekų tvarkymo inf
 
 42 straipsnis. Vandens tiekimo ir nuotekų, paviršinių nuotekų tvarkymo infrastruktūros apsaugos zonų dydis
 
-1. Vandens tiekimo ir nuotekų, paviršinių nuotekų tvarkymo vamzdynų, įrengiamų iki 2,5 metro gylyje, apsaugos zona – išilgai vamzdyno trasos esanti žemės juosta, kurios ribos yra po 2,5 metro į abi puses nuo vamzdyno ašies, po šia juosta esanti žemė bei vanduo virš šios juostos.
+1. Vandens tiekimo ir nuotekų, paviršinių nuotekų tvarkymo vamzdynų, įrengiamų iki 2,5 metro gylyje, apsaugos zona – išilgai vamzdyno trasos esanti žemės juosta, kurios ribos yra po 2 metrus į abi puses nuo vamzdyno ašies, po šia juosta esanti žemė ir vanduo virš šios juostos.
 
-2. Vandens tiekimo ir nuotekų, paviršinių nuotekų tvarkymo vamzdynų, įrengiamų didesniame kaip 2,5 metro gylyje, apsaugos zona – išilgai vamzdyno trasos esanti žemės juosta, kurios ribos yra po 5 metrus į abi puses nuo vamzdyno ašies, po šia juosta esanti žemė bei vanduo virš šios juostos.
+2. Vandens tiekimo ir nuotekų, paviršinių nuotekų tvarkymo vamzdynų, įrengiamų didesniame kaip 2,5 metro gylyje, apsaugos zona – išilgai vamzdyno trasos esanti žemės juosta, kurios ribos yra po 3 metrus į abi puses nuo vamzdyno ašies, po šia juosta esanti žemė ir vanduo virš šios juostos.
 
-3. Magistralinių vamzdynų, kurių skersmuo yra 400 milimetrų ir didesnis, apsaugos zona –išilgai vamzdyno trasos esanti žemės juosta, kurios ribos yra po 10 metrų į abi puses nuo vamzdyno ašies, po šia juosta esanti žemė bei vanduo virš šios juostos.
+3. Vandens tiekimo ir nuotekų, paviršinių nuotekų tvarkymo vamzdynų, kurių skersmuo yra nuo 400 milimetrų iki 1 000 mm, apsaugos zona – išilgai vamzdyno trasos esanti žemės juosta, kurios ribos yra po 5 metrus į abi puses nuo vamzdyno ašies, po šia juosta esanti žemė ir vanduo virš šios juostos.
 
-4. Vandens rezervuarų, skaidrintuvų apsaugos zona – 30 metrų pločio žemės juosta aplink šių įrenginių išorines ribas.
+4. Vandens tiekimo ir nuotekų, paviršinių nuotekų tvarkymo vamzdynų, kurių skersmuo yra 1 000 mm ir didesnis, apsaugos zona – išilgai vamzdyno trasos esanti žemės juosta, kurios ribos yra po 7 metrus į abi puses nuo vamzdyno ašies, po šia juosta esanti žemė ir vanduo virš šios juostos.
 
-5. Vandens tiekimo bokštų, vandens ir nuotekų siurblinių, nuotekų rezervuarų apsaugos zona – 10 metrų pločio žemės juosta aplink šių statinių ar įrenginių išorines ribas.
+5. Vandens rezervuarų, skaidrintuvų apsaugos zona – 30 metrų pločio žemės juosta aplink šių įrenginių išorines ribas.
+
+6. Vandens tiekimo bokštų, vandens ir nuotekų siurblinių, nuotekų rezervuarų apsaugos zona – 5 metrų pločio žemės juosta aplink šių statinių ar įrenginių išorines ribas.
+
+Straipsnio pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 43 straipsnis. Specialiosios žemės naudojimo sąlygos vandens tiekimo ir nuotekų, paviršinių nuotekų tvarkymo infrastruktūros apsaugos zonose
 
@@ -922,7 +1011,9 @@ Nustatomos šios vandens tiekimo ir nuotekų, paviršinių nuotekų tvarkymo inf
 
 1) pilti druskas (išskyrus atvejus, kai druska barstomi keliai);
 
-2) sandėliuoti pašarus, trąšas bei chemines medžiagas, išskyrus šio straipsnio 2 dalies 8 punkte nurodytus atvejus;
+2) sandėliuoti tręšiamuosius produktus ir kitas tręšimui naudojamas medžiagas, chemines medžiagas, išskyrus šio straipsnio 2 dalies 8 punkte nurodytus atvejus;
+Straipsnio punkto pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 3) statyti ir (ar) įrengti sąvartynus, didelių gabaritų atliekų surinkimo aikšteles;
 
@@ -930,7 +1021,9 @@ Nustatomos šios vandens tiekimo ir nuotekų, paviršinių nuotekų tvarkymo inf
 
 5) vykdyti grunto sprogdinimo darbus;
 
-6) vandens telkiniuose nuleisti inkarus, plaukti su nuleistais inkarais ir kitais vandens telkinių dugną siekiančiais įrankiais. Šis reikalavimas negalioja magistralinių vamzdynų, kurių skersmuo yra 400 milimetrų ir didesnis, įgilintų ne mažiau kaip 10 metrų nuo vandens telkinio dugno, apsaugos zonose, įvertinant galimą vandens telkinio dugno išplovimą ir pasikeitimą;
+6) vandens telkiniuose nuleisti inkarus, plaukti su nuleistais inkarais ir kitais vandens telkinių dugną siekiančiais įrankiais. Šis reikalavimas negalioja vandens tiekimo ir nuotekų, paviršinių nuotekų tvarkymo vamzdynų, kurių skersmuo yra 400 mm ir didesnis, įgilintų ne mažiau kaip 10 metrų nuo vandens telkinio dugno, apsaugos zonose, įvertinant galimą vandens telkinio dugno išplovimą ir pasikeitimą;
+Straipsnio punkto pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 7) vandens telkiniuose cheminėmis medžiagomis naikinti augaliją;
 
@@ -940,7 +1033,9 @@ Nustatomos šios vandens tiekimo ir nuotekų, paviršinių nuotekų tvarkymo inf
 
 1) statyti, rekonstruoti, griauti statinius ir įrengti, išardyti įrenginius, išskyrus statinius ir įrenginius, kurių statyba (įrengimas) draudžiama pagal šio straipsnio 1 dalį;
 
-2) sodinti ir auginti želdinius (išskyrus žolinius augalus);
+2) sodinti želdinius;
+Straipsnio punkto pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 3) melioruoti, drėkinti ir sausinti žemę;
 
@@ -952,7 +1047,9 @@ Nustatomos šios vandens tiekimo ir nuotekų, paviršinių nuotekų tvarkymo inf
 
 7) sandėliuoti bet kokias medžiagas, išskyrus medžiagas, skirtas vandens tiekimo ir nuotekų, paviršinių nuotekų tvarkymo infrastruktūros statybos ir remonto darbams, ir medžiagas, nurodytas šio straipsnio 1 dalies 1 punkte;
 
-8) uosto teritorijoje – sandėliuoti pašarus, trąšas ir chemines medžiagas.
+8) uosto teritorijoje – sandėliuoti tręšiamuosius produktus ir kitas tręšimui naudojamas medžiagas, chemines medžiagas.
+Straipsnio punkto pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 3. Vandens tiekimo ir nuotekų, paviršinių nuotekų tvarkymo infrastruktūros savininkas ar valdytojas nepritaria projektui ar numatomai veiklai, jeigu šio straipsnio 2 dalyje nurodyti darbai pažeis vandens tiekimo ir nuotekų, paviršinių nuotekų tvarkymo infrastruktūros techninės saugos reikalavimus ir (ar) kels pavojų aplinkai, žmonių turtui, jų gyvybei ar sveikatai.
 
@@ -991,7 +1088,9 @@ Straipsnio pakeitimai:
 
 1) statyti, rekonstruoti, griauti statinius ir įrengti, išardyti įrenginius;
 
-2) pilti druskas (išskyrus atvejus, kai druska barstomi keliai), sandėliuoti pašarus, trąšas, chemines ir kitas medžiagas, išskyrus medžiagas, skirtas elektroninių ryšių tinklų elektroninių ryšių infrastruktūros statybos darbams vykdyti;
+2) pilti druskas (išskyrus atvejus, kai druska barstomi keliai), sandėliuoti tręšiamuosius produktus ir kitas tręšimui naudojamas medžiagas, chemines ir kitas medžiagas, išskyrus medžiagas, skirtas elektroninių ryšių tinklų elektroninių ryšių infrastruktūros statybos darbams vykdyti;
+Straipsnio punkto pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 3) vykdyti tiesioginius žemės gelmių geologinius tyrimus, kasybos, sprogdinimo darbus;
 
@@ -1001,7 +1100,9 @@ Straipsnio pakeitimai:
 
 6) naudoti ugnį ir atlikti ugnies darbus;
 
-7) sodinti ir auginti želdinius (išskyrus žolinius augalus);
+7) sodinti želdinius;
+Straipsnio punkto pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 8) statyti ir (ar) įrengti visų rūšių transporto priemonių ir (ar) mechanizmų stovėjimo ir saugojimo aikšteles.
 
@@ -1027,15 +1128,28 @@ b) požeminių šilumos bei karšto vandens perdavimo tinklų vamzdynų;
 
 a) šiluminių kamerų, sklendžių priežiūros statinių, drenažo šulinių, termofikacinio vandens bei drenažo siurblinių, grupinių šilumos punktų;
 
-b) išilgai požeminių šilumos bei karšto vandens perdavimo tinklų vamzdynų paklotų drenažo vamzdžių, telesignalizacijos kabelių bei jiems priklausančių įrenginių.
+b) išilgai požeminių šilumos bei karšto vandens perdavimo tinklų vamzdynų paklotų drenažo vamzdžių, telesignalizacijos kabelių bei jiems priklausančių įrenginių;
+
+c) pereinamųjų kolektorių.
+Papildyta papunkčiu:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 48 straipsnis. Šilumos perdavimo tinklų apsaugos zonų dydis
 
-1. Antžeminių šilumos perdavimo tinklų vamzdynų ir požeminių šilumos bei karšto vandens perdavimo tinklų vamzdynų apsaugos zona – išilgai antžeminio šilumos perdavimo tinklų vamzdyno ar požeminių šilumos bei karšto vandens perdavimo tinklų vamzdyno esanti žemės juosta, kurios ribos yra po 5 metrus į abi puses nuo kanalo (arba vamzdyno, jeigu vamzdynas paklotas bekanaliu būdu) išorinių ribų ir žemė po šia juosta.
+1. Antžeminių šilumos perdavimo tinklų vamzdynų ir požeminių šilumos bei karšto vandens perdavimo tinklų vamzdynų apsaugos zona – išilgai antžeminio šilumos perdavimo tinklų vamzdyno ar požeminių šilumos bei karšto vandens perdavimo tinklų vamzdyno esanti žemės juosta, kurios ribos:
 
-2. Šiluminių kamerų, sklendžių priežiūros statinių, drenažo šulinių, termofikacinio vandens bei drenažo siurblinių, grupinių šilumos punktų apsaugos zona – 5 metrų pločio žemės juosta aplink šių įrenginių ir (ar) statinių išorines ribas ir žemė po šia juosta.
+1) šilumos perdavimo tinklų vamzdynų, kurių skersmuo nuo 20 iki 250 mm įskaitytinai, – po 2 metrus į abi puses nuo tinklo kanalo (arba vamzdyno, jeigu jis paklotas bekanaliu būdu arba sumontuotas antžeminiu būdu) išorinių ribų ir žemė po šia juosta;
 
-3. Išilgai požeminių šilumos bei karšto vandens perdavimo tinklų vamzdynų paklotų drenažo vamzdžių, telesignalizacijos kabelių bei jiems priklausančių įrenginių apsaugos zona –išilgai šių priklausinių esanti žemės juosta, kurios ribos yra po 5 metrus į abi puses nuo šių inžinerinių tinklų ir įrenginių išorinių ribų bei žemė po šia juosta.
+2) šilumos perdavimo tinklų vamzdynų, kurių skersmuo didesnis kaip 250 mm, – po 3 metrus į abi puses nuo tinklo kanalo (arba vamzdyno, jeigu jis paklotas bekanaliu būdu arba sumontuotas antžeminiu būdu) išorinių ribų ir žemė po šia juosta.
+
+2. Šiluminių kamerų, sklendžių priežiūros statinių, drenažo šulinių, termofikacinio vandens bei drenažo siurblinių, grupinių šilumos punktų apsaugos zona – 2 metrų pločio žemės juosta aplink šių įrenginių ir (ar) statinių išorines ribas ir žemė po šia juosta.
+
+3. Išilgai požeminių šilumos bei karšto vandens perdavimo tinklų vamzdynų paklotų drenažo vamzdžių, telesignalizacijos kabelių bei jiems priklausančių įrenginių apsaugos zona – išilgai šių priklausinių esanti žemės juosta, kurios ribos yra po 2 metrus į abi puses nuo šių inžinerinių tinklų ir įrenginių išorinių ribų ir žemė po šia juosta.
+
+4. Pereinamųjų kolektorių apsaugos zona – 5 metrų (kai juose pakloti šilumos perdavimo tinklų vamzdynai, kurių skersmuo didesnis kaip 250 mm) ir 3 metrų (kai juose pakloti šilumos perdavimo tinklų vamzdynai, kurių skersmuo nuo 20 iki 250 mm įskaitytinai) pločio žemės juosta nuo šių įrenginių ir (ar) statinių išorinių ribų ir žemė po šia juosta.
+
+Straipsnio pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 49 straipsnis. Specialiosios žemės naudojimo sąlygos šilumos perdavimo tinklų apsaugos zonose
 
@@ -1045,7 +1159,9 @@ b) išilgai požeminių šilumos bei karšto vandens perdavimo tinklų vamzdynų
 
 2) gadinti, užtverti ar užversti kelius, skirtus privažiuoti prie šilumos perdavimo tinklų;
 
-3) 2 metrų atstumu į abi puses nuo tinklo kanalo (vamzdyno, drenažo) išorinių ribų sodinti ir auginti želdinius (išskyrus žolinius augalus). Likusioje šilumos perdavimo tinklų apsaugos zonoje sodinant ir (ar) auginant želdinius, šiems darbams vykdyti turi būti gautas šilumos perdavimo tinklų savininko ar valdytojo pritarimas šio straipsnio 2 dalyje nurodyta tvarka.
+3) 2 metrų atstumu į abi puses nuo tinklo kanalo (vamzdyno, drenažo) išorinių ribų sodinti želdinius. Likusioje šilumos perdavimo tinklų apsaugos zonoje sodinant želdinius, šiems darbams vykdyti turi būti gautas šilumos perdavimo tinklų savininko ar valdytojo pritarimas šio straipsnio 2 dalyje nurodyta tvarka.
+Straipsnio punkto pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 2. Šilumos perdavimo tinklų apsaugos zonose, Statybos įstatyme, Teritorijų planavimo įstatyme ar energetikos ministro nustatyta tvarka negavus šių šilumos perdavimo tinklų savininko ar valdytojo pritarimo (derinimo) projektui ar numatomai veiklai, draudžiama:
 
@@ -1152,7 +1268,9 @@ Straipsnio dalies pakeitimai:
 
 6) gaminti ir bandyti skraidančius aparatus;
 
-7) branduolinės energetikos objekto riboto patekimo zonos (kaip apibrėžta Branduolinės energijos įstatyme) dalyje, esančioje 50 metrų atstumu nuo branduolinės energetikos objekto, kuriame branduolinė energija naudojama elektros ir (ar) šilumos energijos gamybai, kuriame yra saugomas panaudotas branduolinis kuras ir (ar) kuriame yra labai radioaktyvios atliekos – statyti, rekonstruoti statinius, įrengti įrenginius, keisti statinių paskirtį, sodinti želdinius (išskyrus žolinius augalus), įveisti miškus, parkus, medelynus, pramoninius sodus.
+7) branduolinės energetikos objekto riboto patekimo zonos (kaip apibrėžta Branduolinės energijos įstatyme) dalyje, esančioje 50 metrų atstumu nuo branduolinės energetikos objekto, kuriame branduolinė energija naudojama elektros ir (ar) šilumos energijos gamybai, kuriame yra saugomas panaudotas branduolinis kuras ir (ar) kuriame yra labai radioaktyvios atliekos, – statyti, rekonstruoti statinius, įrengti įrenginius, keisti statinių paskirtį, sodinti želdinius, įveisti miškus, parkus, medelynus, pramoninius sodus.
+Straipsnio punkto pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 3. Branduolinės energetikos objektų sanitarinės apsaugos zonoje galima kita įstatymų leidžiama veikla, nesusijusi su branduolinės energetikos objektų statyba, eksploatavimu, eksploatavimo nutraukimu ar uždarytų radioaktyviųjų atliekų atliekynų priežiūra, tik gavus energetikos ministro, Lietuvos Respublikos sveikatos apsaugos ministro, Valstybinės atominės energetikos saugos inspekcijos nustatyta tvarka visų branduolinės energetikos objekto sanitarinės apsaugos zonoje veiklą vykdančių licencijų turėtojų (kaip apibrėžta Branduolinės energijos įstatyme) ir Radiacinės saugos centro pritarimus numatomai veiklai.
 
@@ -1244,7 +1362,11 @@ b) naikinti ar kitaip žaloti paminklines lentas, nekilnojamosios kultūros vert
 
 3) neištirtose saugomo objekto teritorijos, vietovės dalyse – vykdyti darbus, nesusijusius su jų priežiūra ir konservavimu;
 
-4) neištirtose saugomo objekto teritorijos, vietovės dalyse – atidengti autentiškas netirtas saugomas dalis ar elementus, atkasti netirtus pastatų rūsius, atidaryti laidojimo kriptas ar rūsius, atidengti ir judinti archeologinius sluoksnius, judinti, tirti, iškelti povandeninius objektus, atskiras jų dalis ar archeologinius radinius. Šiems darbams vykdyti turi būti gautas institucijos, atsakingos už kultūros paveldo apsaugą, leidimas, išduotas Nekilnojamojo kultūros paveldo apsaugos įstatyme nustatyta tvarka.
+4) neištirtose saugomo objekto teritorijos, vietovės dalyse – atidengti autentiškas netirtas saugomas dalis ar elementus, atkasti netirtus pastatų rūsius, atidaryti laidojimo kriptas ar rūsius, atidengti ir judinti archeologinius sluoksnius, judinti, tirti, iškelti povandeninius objektus, atskiras jų dalis ar archeologinius radinius. Šiems darbams vykdyti turi būti gautas institucijos, atsakingos už kultūros paveldo apsaugą, leidimas, išduotas Nekilnojamojo kultūros paveldo apsaugos įstatyme nustatyta tvarka;
+
+5) dvarų sodybų teritorijas ir jose esančius žemės sklypus padalyti ir (ar) atidalyti į du ar daugiau žemės sklypų, išskyrus įstatymuose nustatytus atvejus.
+Papildyta straipsnio punktu:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 4. Viešajam pažinimui ir naudojimui saugomo objekto teritorijoje, vietovėje ir (ar) jų apsaugos zonose, Nekilnojamojo kultūros paveldo apsaugos įstatyme, Statybos įstatyme, Teritorijų planavimo įstatyme, Žemės įstatyme ar kultūros ministro nustatyta tvarka negavus už kultūros paveldo apsaugą atsakingos institucijos pritarimo (derinimo) projektui ar numatomai veiklai, draudžiama:
 
@@ -1388,42 +1510,56 @@ GAMTINIUOSE REZERVATUOSE TAIKOMOS SPECIALIOSIOS ŽEMĖS NAUDOJIMO SĄLYGOS
 
 5) pažeisto gamtinio kraštovaizdžio, ekosistemų bei objektų, natūralių buveinių ir saugomų rūšių atkūrimą ir palaikymą, invazinių rūšių naikinimą;
 
-6) kitų priemonių, atitinkančių rezervato steigimo tikslus, įgyvendinimą.
+6) lankymąsi mokslo tiriamaisiais, mokomaisiais ar pažintiniais tikslais Saugomų teritorijų įstatyme nustatyta tvarka;
+Papildyta straipsnio punktu:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
-3. Šio straipsnio 2 dalies 1, 3, 4, 5 ir 6 punktuose nurodytą veiklą vykdyti draudžiama, Statybos įstatyme ar aplinkos ministro nustatyta tvarka negavus už gamtinio rezervato apsaugą atsakingos institucijos pritarimo šiai veiklai. Už gamtinio rezervato apsaugą atsakinga institucija nepritaria projektui ar numatomai veiklai, jeigu nurodyti darbai sunaikins ir (ar) sužalos gamtiniame rezervate saugomas gamtos vertybes arba neleis jų atkurti, eksponuoti ar tvarkyti.
+7) kitų priemonių, atitinkančių rezervato steigimo tikslus, įgyvendinimą.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
+
+3. Šio straipsnio 2 dalies 1, 3, 4, 5, 6 ir 7 punktuose nurodytą veiklą vykdyti draudžiama Statybos įstatyme ar aplinkos ministro nustatyta tvarka negavus už gamtinio rezervato apsaugą atsakingos institucijos pritarimo šiai veiklai. Už gamtinio rezervato apsaugą atsakinga institucija nepritaria projektui ar numatomai veiklai, jeigu nurodyti darbai sunaikins, sužalos gamtiniame rezervate saugomas gamtos vertybes arba neleis jų atkurti, eksponuoti ar tvarkyti.
+Straipsnio dalies pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 ŠEŠTASIS SKIRSNIS
-VALSTYBINIŲ GAMTINIŲ REZERVATŲ BUFERINĖSE APSAUGOS ZONOSE TAIKOMOS SPECIALIOSIOS ŽEMĖS NAUDOJIMO SĄLYGOS
+VALSTYBINIŲ REZERVATŲ BUFERINĖS APSAUGOS ZONOSE TAIKOMOS SPECIALIOSIOS ŽEMĖS NAUDOJIMO SĄLYGOS
 
-66 straipsnis. Specialiosios žemės naudojimo sąlygos valstybinių gamtinių rezervatų buferinėse apsaugos zonose
+Pakeistas skirsnio pavadinimas:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
-1. Valstybinio gamtinio rezervato buferinės apsaugos zonoje draudžiama:
+66 straipsnis. Specialiosios žemės naudojimo sąlygos valstybinių rezervatų buferinės apsaugos zonose
+
+1. Valstybinio rezervato buferinės apsaugos zonoje draudžiama:
 
 1) įrengti naujus karjerus;
 
-2) naudoti trąšas ir augalų apsaugos produktus ne žemės ūkio naudmenose, išskyrus augalų apsaugos produktų naudojimą, kai nustatomas užkrėtimas kenksmingaisiais organizmais arba aplinkos ministro nustatyta tvarka masinis miško kenkėjų išplitimas;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-2990](../../pakeitimai/2020/XIII-2990.md), 2020-05-28, paskelbta TAR 2020-06-09, i. k. 2020-12612
+2) tręšti, naudoti augalų apsaugos produktus ne žemės ūkio naudmenose, išskyrus augalų apsaugos produktų naudojimą, kai nustatomas užkrėtimas kenksmingaisiais organizmais arba aplinkos ministro nustatyta tvarka masinis miško kenkėjų išplitimas;
 
-3) kirsti mišką pagrindinio naudojimo plynuoju kirtimu 300 metrų atstumu aplink rezervatą;
+3) kirsti mišką plynuoju pagrindiniu kirtimu 300 metrų atstumu aplink rezervatą;
 
 4) auginti ir dauginti genetiškai modifikuotus organizmus, augalus ir jų sėklas;
 
 5) statyti statinius su įrenginiais ir (ar) įrengti įrenginius, kuriems reikalingi taršos integruotos prevencijos ir kontrolės leidimai arba taršos leidimai, išskyrus kaimo turizmo sodybas, kurios privalo turėti taršos leidimus tik dėl to, kad planuoja per parą į aplinką išleisti daugiau kaip 5 kubinius metrus buitinių nuotekų;
 
-6) keisti hidrologinį režimą, išskyrus natūralaus hidrologinio režimo atkūrimą, kuriam šio straipsnio 2 dalyje nurodyta tvarka turi pritarti už gamtinio rezervato buferinės apsaugos zonos apsaugą atsakinga institucija.
+6) keisti hidrologinį režimą, išskyrus atvejus, kai atkuriamas natūralus hidrologinis režimas, kuriam šio straipsnio 4 dalyje nurodyta tvarka turi pritarti už rezervato buferinės apsaugos zonos apsaugą atsakinga institucija.
 
-2. Valstybinių gamtinių rezervatų buferinėse apsaugos zonose, Teritorijų planavimo įstatyme, Žemės įstatyme, Statybos įstatyme ar aplinkos ministro nustatyta tvarka negavus už gamtinio rezervato buferinės zonos apsaugą atsakingos institucijos pritarimo (derinimo) projektui ar numatomai veiklai, draudžiama:
+2. Valstybinio kultūrinio rezervato buferinės apsaugos zonoje draudžiama naikinti ir žaloti reljefo formas, istoriškai susiformavusio kultūrinio kraštovaizdžio, urbanistinių ir architektūrinių jo elementų požymius.
+
+3. Valstybinių rezervatų buferinės apsaugos zonose, Teritorijų planavimo įstatyme, Žemės įstatyme, Statybos įstatyme, atitinkamai kultūros ministro ar aplinkos ministro nustatyta tvarka negavus už valstybinio rezervato buferinės apsaugos zonos apsaugą atsakingos institucijos pritarimo (derinimo) projektui ar numatomai veiklai, draudžiama:
 
 1) formuoti ir pertvarkyti žemės sklypus;
 
 2) keisti žemės sklypų naudojimo būdą (būdus), užstatymo tankį, intensyvumą, užstatymo tipą;
 
-3) statyti, rekonstruoti, kapitališkai remontuoti, griauti statinius, tiesti inžinerinius tinklus;
+3) statyti, rekonstruoti, kapitališkai remontuoti, griauti statinius, įrengti inžinerinius įrenginius, tiesti inžinerinius tinklus;
 
 4) vykdyti šio straipsnio 1 dalies 6 punkte nurodytą natūralaus hidrologinio režimo atkūrimą.
 
-3. Už gamtinio rezervato buferinės zonos apsaugą atsakinga institucija nepritaria atitinkamam žemės valdos arba kitam projektui ar numatomai veiklai, jeigu nurodyti darbai sunaikins ir (ar) sužalos gamtiniame rezervate saugomas gamtos vertybes arba neleis jų atkurti, eksponuoti ar tvarkyti.
+4. Už valstybinio rezervato buferinės apsaugos zonos apsaugą atsakinga institucija nepritaria atitinkamam žemės valdos arba kitam projektui ar numatomai veiklai, jeigu nurodyti darbai sunaikins ir (ar) sužalos valstybiniame rezervate saugomas gamtos ar kultūros vertybes, trukdys jas apžvelgti arba neleis jų atkurti, eksponuoti ar tvarkyti.
+
+Straipsnio pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 SEPTINTASIS SKIRSNIS
 KULTŪRINIUOSE DRAUSTINIUOSE TAIKOMOS SPECIALIOSIOS ŽEMĖS NAUDOJIMO SĄLYGOS
@@ -1444,7 +1580,20 @@ KULTŪRINIUOSE DRAUSTINIUOSE TAIKOMOS SPECIALIOSIOS ŽEMĖS NAUDOJIMO SĄLYGOS
 
 6) tiesti naujus antžeminius tranzitinius inžinerinius tinklus ir tranzitines susisiekimo komunikacijas;
 
-7) įrengti atliekų saugojimo aikšteles, sąvartynus, miestų, miestelių ir pramonės įmonių nuotekų valymo įrenginius.
+7) įrengti atliekų saugojimo aikšteles, sąvartynus, miestų, miestelių ir pramonės įmonių nuotekų valymo įrenginius;
+
+8) laikyti ir naudoti apgyvendinimo, nakvynės, maitinimo tikslams vagonėlius ar kitus šiame punkte nurodytai paskirčiai naudojamus kilnojamuosius objektus, išskyrus atvejus, kai tokie objektai laikomi ir naudojami:
+
+a) prie statomų ir (ar) rekonstruojamų statinių jų statybos metu, turint Statybos įstatyme nustatyta tvarka išduotą statybą leidžiantį dokumentą ir kai šių objektų skaičius ir parametrai numatyti statinio projekte;
+
+b) mokslo ir studijų institucijoms atliekant mokslinius tyrimus;
+
+c) turint savivaldybės mero ar jo įgalioto savivaldybės administracijos direktoriaus išduotą leidimą viešiesiems renginiams rengti;
+
+d) teisės aktų nustatytose vietose ir laiku vykdant verslinę žvejybą.
+
+Papildyta straipsnio punktu:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 2. Kultūriniuose draustiniuose, Statybos įstatyme, Teritorijų planavimo įstatyme, Žemės įstatyme, kultūros ministro nustatyta tvarka negavus už kultūrinio draustinio apsaugą atsakingos institucijos pritarimo (derinimo) projektui ar numatomai veiklai, draudžiama:
 
@@ -1509,15 +1658,18 @@ f) vykdomi šios dalies 13 punkto b papunktyje nurodyti darbai;
 
 12) statyti statinius su įrenginiais ir (ar) įrengti įrenginius, kuriems reikalingi taršos integruotos prevencijos ir kontrolės leidimai arba taršos leidimai, išskyrus kaimo turizmo sodybas, kurios privalo turėti taršos leidimus tik dėl to, kad planuoja per parą į aplinką išleisti daugiau kaip 5 kubinius metrus buitinių nuotekų. Šiems darbams vykdyti turi būti gautas už gamtinio ar kompleksinio draustinio apsaugą atsakingos institucijos pritarimas šio straipsnio 2 dalyje nurodyta tvarka;
 
-13) vykdyti šiame punkte nurodytą ūkinę ir (ar) kitokią veiklą, jeigu, atlikus ūkinės ir (ar) kitokios veiklos poveikio aplinkai vertinimą Planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymo arba Vyriausybės įgaliotos institucijos nustatyta tvarka (kai numatomai ūkinei veiklai neprivaloma atlikti poveikio aplinkai vertinimą pagal Planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymą), nėra priimto sprendimo, kad planuojama veikla nepakenks draustinio kraštovaizdžiui, gamtos ir nekilnojamosioms kultūros vertybėms (visais atvejais sprendimas turi būti priimtas gamtos ir nekilnojamųjų kultūros vertybių tyrimo ir planuojamos įgyvendinti veiklos techninių, technologinių, vietos ir kitų sprendinių analizės pagrindu):
+13) vykdyti šiame punkte nurodytą ūkinę ir (ar) kitokią veiklą, jeigu Vyriausybės įgaliotos institucijos nustatyta tvarka priimta išvada, kad planuojama veikla darys reikšmingą neigiamą poveikį draustinio kraštovaizdžiui, gamtos ir nekilnojamosioms kultūros vertybėms (visais atvejais išvada turi būti priimta gamtos ir nekilnojamųjų kultūros vertybių tyrimo ir planuojamos įgyvendinti veiklos techninių, technologinių, vietos ir kitų sprendinių analizės pagrindu):
 
 a) sodyboje ar prie esamų ūkinių pastatų statyti iki 25 metrų aukščio (matuojant iki aukščiausio konstrukcijų taško) vėjo elektrinę;
 
-b) keisti upių ir ežerų krantus, gylį, natūralų upių nuotėkį ar natūralų ežerų vandens lygį (neįrengiant užtvankų) įgyvendinant ekstremaliųjų įvykių ir (ar) avarijų prevencines priemones, vykdant tvarkomosios paveldosaugos bei tvarkomosios statybos darbus Nekilnojamojo kultūros paveldo apsaugos įstatymo nustatyta tvarka, gerinant laivybos vidaus vandens keliuose sąlygas. Šios veiklos negali sutrukdyti pasiekti gerą šių vandens telkinių būklę;
+b) keisti upių ir ežerų krantus, gylį, natūralų upių nuotėkį ar natūralų upių ir ežerų vandens lygį (neįrengiant užtvankų) įgyvendinant ekstremaliųjų įvykių ir (ar) avarijų prevencines priemones, vykdant tvarkomosios paveldosaugos bei tvarkomosios statybos darbus Nekilnojamojo kultūros paveldo apsaugos įstatymo nustatyta tvarka, gerinant laivybos vidaus vandens keliuose sąlygas. Šios veiklos negali sutrukdyti pasiekti gerą šių vandens telkinių būklę;
 
-c) įveisti miško plotus, nenumatytus savivaldybių teritorijų miškų išdėstymo žemėtvarkos schemose, didesnius kaip vieno hektaro ploto sodus ar plantacinius želdinius;
+c) įveisti didesnius kaip vieno hektaro sodus ar želdinius;
 
 d) atlikti tiesioginius žemės gelmių geologinius tyrimus;
+
+Straipsnio punkto pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 14) neteko galios nuo 2022-07-08;
 Straipsnio punkto pakeitimai:
@@ -1539,7 +1691,9 @@ a) prie statomų ir (ar) rekonstruojamų statinių jų statybos metu, turint Sta
 
 b) mokslo ir studijų institucijoms atliekant mokslinius tyrimus;
 
-c) turint savivaldybės vykdomosios institucijos išduotą leidimą – viešiesiems renginiams rengti;
+c) turint savivaldybės mero ar jo įgalioto savivaldybės administracijos direktoriaus išduotą leidimą – viešiesiems renginiams rengti;
+Papunkčio pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 d) kaip įregistruotų bitynų kilnojamosios bitidės;
 
@@ -1554,6 +1708,9 @@ a) statomi statiniai, susiję su draustinio steigimo tikslais;
 b) statomi statiniai, būtini vykdant veiklą, kuriai taikomos išimtys pagal šio straipsnio nuostatas;
 
 c) statomi sodybos statiniai buvusios sodybos vietoje;
+TAR pastaba. 69 straipsnio 1 dalies 19 punkto c papunktis netenka galios 2028-01-01.
+Papunkčio pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 d) atkuriami kultūros paveldo objektai pagal Nekilnojamojo kultūros paveldo apsaugos įstatymą;
 
@@ -1562,10 +1719,18 @@ e) statomi statiniai, siekiant užtikrinti valstybės sienos apsaugą, valstybin
 f) statomi sodybos pastatai ir inžineriniai statiniai sodybose;
 
 g) atstatomi identiški buvusių sodybų pastatai ir jų inžineriniai statiniai pirminėse jų stovėjimo vietose;
+TAR pastaba. 69 straipsnio 1 dalies 19 punkto g papunktis netenka galios 2028-01-01.
+Papunkčio pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 20) statesniuose kaip 15 laipsnių natūraliuose šlaituose, taip pat arčiau kaip 50 metrų nuo šių šlaitų viršutinės ir apatinės briaunos:
 
 a) statyti pastatus, išskyrus šios dalies 19 punkto d, e ir g papunkčiuose nurodytus atvejus, kai atkuriama sunykusi urbanistinė struktūra ir naujų pastatų statybos vieta yra įsiterpusi tarp sodybų, kurių pastatai mažesniais atstumais yra pastatyti iki 1993 m. lapkričio 24 d. arba kai statomi gyvenamosios paskirties pastato priklausiniai, sukuriant būdingą sodybos planinę struktūrą;
+
+TAR pastaba. 69 straipsnio 1 dalies 20 punkto a papunkčio redakcija nuo 2028-01-01:
+a) statyti pastatus, išskyrus šios dalies 19 punkto d ir e papunkčiuose nurodytus atvejus, kai atkuriama sunykusi urbanistinė struktūra ir naujų pastatų statybos vieta yra įsiterpusi tarp sodybų, kurių pastatai mažesniais atstumais yra pastatyti iki 1993 m. lapkričio 24 d. arba kai statomi gyvenamosios paskirties pastato priklausiniai, sukuriant būdingą sodybos planinę struktūrą;
+Papunkčio pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 b) didinti esamų pastatų tūrius, išskyrus atvejus, kai sodybose pastatai rekonstruojami Saugomų teritorijų įstatyme nustatytomis sąlygomis arba kai draustinio tvarkymo plane numatyta galimybė padidinti pastatų tūrius;
 
@@ -1611,7 +1776,11 @@ c) jos naudojamos važiuoti vandens telkinių ledu laikantis specialiųjų žem�
 
 4) rekonstruoti, kapitališkai remontuoti, griauti statinius, keisti pastato (patalpos, patalpų) ar inžinerinio statinio paskirtį, tiesti inžinerinius tinklus;
 
-5) atlikti šio straipsnio 1 dalies 3, 4, 5, 12 punktuose, 15 punkto b papunktyje ir 25 punkte nurodytus darbus.
+5) atlikti šio straipsnio 1 dalies 3, 4, 5, 12 punktuose, 15 punkto b papunktyje ir 25 punkte nurodytus darbus;
+
+6) įveisti mišką ne miško žemėje.
+Papildyta straipsnio punktu:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 3. Už gamtinio ar kompleksinio draustinio apsaugą atsakinga institucija nepritaria atitinkamam žemės valdos arba kitam projektui ar numatomai veiklai, jeigu šio straipsnio 2 dalyje nurodyti darbai sunaikins ir (ar) sužalos gamtiniame ar kompleksiniame draustinyje saugomas gamtos ir (ar) nekilnojamąsias kultūros vertybes arba neleis jų atkurti, eksponuoti ar tvarkyti.
 
@@ -1665,9 +1834,10 @@ Pedologiniuose draustiniuose draudžiama:
 
 1) ardyti natūralią dirvožemio dangą ir miško paklotę, išskyrus atvejus, kai atkuriamas ar įveisiamas miškas, atliekami archeologiniai tyrimai;
 
-2) naudoti trąšas ir augalų apsaugos produktus, išskyrus augalų apsaugos produktų naudojimo invaziniams augalams naikinti atvejus, numatytus aplinkos ministro nustatyta tvarka patvirtintuose invazinių rūšių populiacijų gausos reguliavimo veiksmų planuose ar saugomų teritorijų planavimo dokumentuose, taip pat išskyrus augalų apsaugos produktų naudojimą, kai nustatomas užkrėtimas kenksmingaisiais organizmais arba aplinkos ministro nustatyta tvarka masinis miško kenkėjų išplitimas;
+2) tręšti, naudoti augalų apsaugos produktus, išskyrus augalų apsaugos produktų naudojimo invaziniams augalams naikinti atvejus, numatytus aplinkos ministro nustatyta tvarka patvirtintuose invazinių rūšių populiacijų gausos reguliavimo veiksmų planuose ar saugomų teritorijų planavimo dokumentuose, taip pat išskyrus augalų apsaugos produktų naudojimą, kai nustatomas užkrėtimas kenksmingaisiais organizmais arba aplinkos ministro nustatyta tvarka masinis miško kenkėjų išplitimas;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2990](../../pakeitimai/2020/XIII-2990.md), 2020-05-28, paskelbta TAR 2020-06-09, i. k. 2020-12612
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 3) neįšalus gruntui vykdyti miškų ūkio darbus, kurių metu pažeidžiama paklotė ir (ar) paviršinis dirvožemio sluoksnis, išskyrus miško atkūrimo ir (ar) įveisimo darbus, atlikti kitus ūkinius darbus, kurie gali suardyti dirvožemio dangą, išskyrus atvejus, kai atliekami ekstremaliųjų įvykių ir (ar) avarijų padarinių likvidavimo darbai.
 
@@ -1680,9 +1850,10 @@ Botaniniuose draustiniuose draudžiama:
 
 1) miško laukymėse ir aikštėse sodinti medžius, išskyrus saugomų teritorijų planavimo dokumentuose numatytus atvejus;
 
-2) naudoti trąšas ir augalų apsaugos produktus, išskyrus jų naudojimą dirbamojoje žemėje, urbanizuotose teritorijose, taip pat augalų apsaugos produktų naudojimo invaziniams augalams naikinti atvejus, numatytus aplinkos ministro nustatyta tvarka patvirtintuose invazinių rūšių populiacijų gausos reguliavimo veiksmų planuose ar saugomų teritorijų planavimo dokumentuose, taip pat išskyrus augalų apsaugos produktų naudojimą, kai nustatomas užkrėtimas kenksmingaisiais organizmais arba aplinkos ministro nustatyta tvarka masinis miško kenkėjų išplitimas;
+2) tręšti, naudoti augalų apsaugos produktus, išskyrus jų naudojimą dirbamojoje žemėje, urbanizuotose teritorijose, taip pat augalų apsaugos produktų naudojimo invaziniams augalams naikinti atvejus, numatytus aplinkos ministro nustatyta tvarka patvirtintuose invazinių rūšių populiacijų gausos reguliavimo veiksmų planuose ar saugomų teritorijų planavimo dokumentuose, taip pat išskyrus augalų apsaugos produktų naudojimą, kai nustatomas užkrėtimas kenksmingaisiais organizmais arba aplinkos ministro nustatyta tvarka masinis miško kenkėjų išplitimas;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2990](../../pakeitimai/2020/XIII-2990.md), 2020-05-28, paskelbta TAR 2020-06-09, i. k. 2020-12612
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 3) sakinti mišką;
 
@@ -1703,9 +1874,10 @@ ZOOLOGINIUOSE DRAUSTINIUOSE TAIKOMOS SPECIALIOSIOS ŽEMĖS NAUDOJIMO SĄLYGOS
 
 1) keisti vandens telkinių terminį ir cheminį režimą, kalkinti žemę;
 
-2) naudoti trąšas ir augalų apsaugos produktus, išskyrus atvejus, kai aplinkos ministro nustatyta tvarka patvirtintuose invazinių rūšių populiacijų gausos reguliavimo veiksmų planuose ar saugomų teritorijų planavimo dokumentuose numatytas augalų apsaugos produktų panaudojimas invaziniams augalams naikinti, taip pat išskyrus augalų apsaugos produktų naudojimą, kai nustatomas užkrėtimas kenksmingaisiais organizmais arba aplinkos ministro nustatyta tvarka masinis miško kenkėjų išplitimas.
+2) tręšti, naudoti augalų apsaugos produktus, išskyrus atvejus, kai aplinkos ministro nustatyta tvarka patvirtintuose invazinių rūšių populiacijų gausos reguliavimo veiksmų planuose ar saugomų teritorijų planavimo dokumentuose numatytas augalų apsaugos produktų panaudojimas invaziniams augalams naikinti, taip pat išskyrus augalų apsaugos produktų naudojimą, kai nustatomas užkrėtimas kenksmingaisiais organizmais arba aplinkos ministro nustatyta tvarka masinis miško kenkėjų išplitimas.
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2990](../../pakeitimai/2020/XIII-2990.md), 2020-05-28, paskelbta TAR 2020-06-09, i. k. 2020-12612
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 2. Atskirų rūšių zoologiniuose draustiniuose taikomos specialiosios žemės naudojimo sąlygos papildomai nustatytos šio skyriaus penkioliktajame, šešioliktajame ir septynioliktajame skirsniuose.
 
@@ -1821,9 +1993,10 @@ BOTANINIUOSE-ZOOLOGINIUOSE DRAUSTINIUOSE TAIKOMOS SPECIALIOSIOS ŽEMĖS NAUDOJIM
 
 1) apsodinti mišku miško laukymes ir aikštes;
 
-2) naudoti trąšas ir augalų apsaugos produktus, išskyrus jų naudojimą dirbamojoje žemėje, urbanizuotose teritorijose, taip pat augalų apsaugos produktų naudojimo invaziniams augalams naikinti atvejus, numatytus aplinkos ministro nustatyta tvarka patvirtintuose invazinių rūšių populiacijų gausos reguliavimo veiksmų planuose ar saugomų teritorijų planavimo dokumentuose, taip pat išskyrus augalų apsaugos produktų naudojimą, kai nustatomas užkrėtimas kenksmingaisiais organizmais arba aplinkos ministro nustatyta tvarka masinis miško kenkėjų išplitimas;
+2) tręšti, naudoti augalų apsaugos produktus, išskyrus jų naudojimą dirbamojoje žemėje, urbanizuotose teritorijose, taip pat augalų apsaugos produktų naudojimo invaziniams augalams naikinti atvejus, numatytus aplinkos ministro nustatyta tvarka patvirtintuose invazinių rūšių populiacijų gausos reguliavimo veiksmų planuose ar saugomų teritorijų planavimo dokumentuose, taip pat išskyrus augalų apsaugos produktų naudojimą, kai nustatomas užkrėtimas kenksmingaisiais organizmais arba aplinkos ministro nustatyta tvarka masinis miško kenkėjų išplitimas;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2990](../../pakeitimai/2020/XIII-2990.md), 2020-05-28, paskelbta TAR 2020-06-09, i. k. 2020-12612
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 3) vykdyti verslinę žvejybą;
 
@@ -1850,7 +2023,9 @@ Genetiniuose draustiniuose draudžiama:
 
 6) ardyti miško paklotę, natūralią dirvožemio dangą, žolinę dangą, išskyrus atvejus, kai skatinamas augalų rūšių, kurių genetinei įvairovei palaikyti ir išsaugoti įsteigtas draustinis, žėlimas ir atkuriamas miškas ar atliekami archeologiniai tyrimai;
 
-7) tiesti naujus kelius, užtvindyti, tręšti ir naudoti cheminius preparatus, išskyrus tuos, kurie naudojami kovai su ligomis ir kenkėjais;
+7) tiesti naujus kelius, užtvindyti, tręšti ir naudoti chemines medžiagas, atskiras ir esančias cheminių mišinių sudėtyje, išskyrus naudojamas kovai su ligomis ir kenkėjais;
+Straipsnio punkto pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 8) miške įrengti proskynas ir valksmus, jeigu tai nenumatyta miško kirtimus reglamentuojančiuose teisės aktuose;
 
@@ -1966,15 +2141,18 @@ f) vykdomi šios dalies 11 punkto b papunktyje nurodyti darbai;
 
 10) statyti statinius su įrenginiais ir (ar) įrengti įrenginius, kuriems reikalingi taršos integruotos prevencijos ir kontrolės leidimai ar taršos leidimai, išskyrus miestų ir miestelių nuotekų valyklas, poilsio paskirties pastatus, kitus visuomeninės paskirties statinius (kurių statyba (įrengimas) atitinka savivaldybės ir (ar) vietovės lygmens kompleksinio teritorijų planavimo dokumentų ir valstybinio parko planavimo schemos (ribų ir tvarkymo plano) sprendinius), kurie privalo turėti šiame punkte nurodytus leidimus tik dėl to, kad per parą į aplinką išleis daugiau kaip 5 kubinius metrus buities nuotekų. Šiems darbams vykdyti turi būti gautas už valstybinio parko apsaugą atsakingos institucijos pritarimas šio straipsnio 4 dalyje nurodyta tvarka;
 
-11) vykdyti šiame punkte nurodytą ūkinę ir (ar) kitokią veiklą, jeigu, atlikus ūkinės ir (ar) kitokios veiklos poveikio aplinkai vertinimą Planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymo arba Vyriausybės įgaliotos institucijos nustatyta tvarka (kai numatomai ūkinei veiklai neprivaloma atlikti poveikio aplinkai vertinimą pagal Planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymą), nėra priimto sprendimo, kad planuojama veikla nepakenks valstybinio parko kraštovaizdžiui, gamtos ir nekilnojamosioms kultūros vertybėms (visais atvejais sprendimas turi būti priimtas gamtos ir nekilnojamųjų kultūros vertybių tyrimo ir planuojamos įgyvendinti veiklos techninių, technologinių, vietos ir kitų sprendinių analizės pagrindu):
+11) vykdyti šiame punkte nurodytą ūkinę ir (ar) kitokią veiklą, jeigu Vyriausybės įgaliotos institucijos nustatyta tvarka priimta išvada, kad planuojama veikla darys reikšmingą neigiamą poveikį valstybinio parko kraštovaizdžiui, gamtos ir nekilnojamosioms kultūros vertybėms (visais atvejais išvada turi būti priimta gamtos ir nekilnojamųjų kultūros vertybių tyrimo ir planuojamos įgyvendinti veiklos techninių, technologinių, vietos ir kitų sprendinių analizės pagrindu):
 
 a) sodyboje ar prie esamų ūkinių pastatų statyti iki 25 metrų aukščio (matuojant iki aukščiausio konstrukcijų taško) vėjo elektrinę;
 
-b) keisti upių ir ežerų krantus, natūralų upių nuotėkį ar natūralų ežerų vandens lygį (neįrengiant užtvankų) įgyvendinant ekstremaliųjų įvykių ir (ar) avarijų prevencines priemones, vykdant tvarkomosios paveldosaugos bei tvarkomosios statybos darbus Nekilnojamojo kultūros paveldo apsaugos įstatymo nustatyta tvarka, gerinant laivybos vidaus vandens keliuose sąlygas. Šios veiklos negali sutrukdyti pasiekti gerą šių vandens telkinių būklę;
+b) keisti upių ir ežerų krantus, natūralų upių nuotėkį ar natūralų upių ir ežerų vandens lygį (neįrengiant užtvankų) įgyvendinant ekstremaliųjų įvykių ir (ar) avarijų prevencines priemones, vykdant tvarkomosios paveldosaugos ir tvarkomosios statybos darbus Nekilnojamojo kultūros paveldo apsaugos įstatymo nustatyta tvarka, gerinant laivybos vidaus vandenų keliuose sąlygas. Šios veiklos negali trukdyti pasiekti gerą šių vandens telkinių būklę;
 
-c) įveisti miško plotus, nenumatytus savivaldybių teritorijų miškų išdėstymo žemėtvarkos schemose, didesnius kaip vieno hektaro ploto sodus ar plantacinius želdinius;
+c) įveisti didesnius kaip vieno hektaro sodus ar želdinius;
 
 d) atlikti tiesioginius žemės gelmių geologinius tyrimus;
+
+Straipsnio punkto pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 12) neteko galios nuo 2022-07-08;
 Straipsnio punkto pakeitimai:
@@ -1992,7 +2170,9 @@ b) prie statomų ir (ar) rekonstruojamų statinių jų statybos metu, turint Sta
 
 c) mokslo ir studijų institucijoms atliekant mokslinius tyrimus;
 
-d) turint savivaldybės vykdomosios institucijos išduotą leidimą – viešiesiems renginiams rengti;
+d) turint savivaldybės mero ar jo įgalioto savivaldybės administracijos direktoriaus išduotą leidimą – viešiesiems renginiams rengti;
+Papunkčio pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 e) kaip įregistruotų bitynų kilnojamosios bitidės;
 
@@ -2007,6 +2187,9 @@ a) statomi statiniai, susiję su valstybinio parko steigimo tikslais;
 b) statomi statiniai, būtini vykdant veiklą, kuriai taikomos išimtys pagal šio straipsnio nuostatas;
 
 c) statomi sodybos statiniai buvusios sodybos vietoje;
+TAR pastaba. 84 straipsnio 2 dalies 16 punkto c papunktis netenka galios 2028-01-01.
+Papunkčio pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 d) atkuriami kultūros paveldo objektai pagal Nekilnojamojo kultūros paveldo apsaugos įstatymą;
 
@@ -2015,10 +2198,18 @@ e) statomi statiniai, siekiant užtikrinti valstybės sienos apsaugą, valstybin
 f) statomi sodybos pastatai ir inžineriniai statiniai sodybose;
 
 g) atstatomi identiški buvusių sodybų pastatai ir jų inžineriniai statiniai pirminėse jų stovėjimo vietose;
+TAR pastaba. 84 straipsnio 2 dalies 16 punkto g papunktis netenka galios 2028-01-01
+Papunkčio pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 17) statesniuose kaip 15 laipsnių natūraliuose šlaituose, taip pat arčiau kaip 50 metrų nuo šių šlaitų viršutinės ir apatinės briaunos:
 
 a) statyti pastatus, išskyrus šios dalies 16 punkto d, e ir g papunkčiuose nurodytus atvejus, kai atkuriama sunykusi urbanistinė struktūra ir naujų pastatų statybos vieta yra įsiterpusi tarp sodybų, kurių pastatai mažesniais atstumais yra pastatyti iki 1993 m. lapkričio 24 d., arba kai statomi gyvenamosios paskirties pastato priklausiniai, sukuriant būdingą sodybos planinę struktūrą;
+
+TAR pastaba. 84 straipsnio 2 dalies 17 punkto a papunkčio redakcija nuo 2028-01-01:
+a) statyti pastatus, išskyrus šios dalies 16 punkto d ir e papunkčiuose nurodytus atvejus, kai atkuriama sunykusi urbanistinė struktūra ir naujų pastatų statybos vieta yra įsiterpusi tarp sodybų, kurių pastatai mažesniais atstumais yra pastatyti iki 1993 m. lapkričio 24 d., arba kai statomi gyvenamosios paskirties pastato priklausiniai, sukuriant būdingą sodybos planinę struktūrą;
+Papunkčio pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 b) didinti esamų pastatų tūrius, išskyrus atvejus, kai sodybose pastatai rekonstruojami Saugomų teritorijų įstatyme nustatytomis sąlygomis arba kai valstybinio parko planavimo schemoje (ribų ir tvarkymo planuose) numatyta galimybė padidinti pastatų tūrius;
 
@@ -2050,7 +2241,11 @@ c) jos naudojamos važiuoti vandens telkinių ledu laikantis specialiųjų žem�
 
 4) rekonstruoti, kapitališkai remontuoti, griauti statinius, keisti pastato (patalpos, patalpų) ar inžinerinio statinio paskirtį, tiesti inžinerinius tinklus;
 
-5) atlikti šio straipsnio 2 dalies 4, 10 ir 13 punktuose nurodytus darbus.
+5) atlikti šio straipsnio 2 dalies 4, 10 ir 13 punktuose nurodytus darbus;
+
+6) įveisti mišką ne miško žemėje.
+Papildyta straipsnio punktu:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 5. Už valstybinio parko apsaugą atsakinga institucija nepritaria atitinkamam žemės valdos arba kitam projektui ar numatomai veiklai, jeigu šio straipsnio 4 dalyje nurodyti darbai sunaikins ir (ar) sužalos valstybiniame parke saugomas gamtos ir nekilnojamąsias kultūros vertybes arba neleis jų atkurti, eksponuoti ar tvarkyti.
 
@@ -2116,15 +2311,18 @@ f) vykdomi darbai, nurodyti šios dalies 11 punkto b papunktyje;
 
 10) statyti statinius su įrenginiais ir (ar) įrengti įrenginius, kuriems reikalingi taršos integruotos prevencijos ir kontrolės leidimai ar taršos leidimai, išskyrus miestų ir miestelių nuotekų valyklas, poilsio paskirties pastatus, kitus visuomeninės paskirties statinius (kurių statyba (įrengimas) atitinka savivaldybės ir (ar) vietovės lygmens kompleksinio teritorijų planavimo dokumentų ir biosferos rezervato planavimo schemos (ribų ir tvarkymo plano) sprendinius), kurie nurodytus leidimus turėti privalo tik dėl to, kad per parą į aplinką išleis daugiau kaip 5 kubinius metrus buities nuotekų. Šiems darbams vykdyti turi būti gautas už biosferos rezervato apsaugą atsakingos institucijos pritarimas šio straipsnio 4 dalyje nurodyta tvarka;
 
-11) vykdyti šiame punkte nurodytą ūkinę ir (ar) kitokią veiklą, jeigu, atlikus ūkinės ir (ar) kitokios veiklos poveikio aplinkai vertinimą Planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymo arba Vyriausybės įgaliotos institucijos nustatyta tvarka (kai numatomai ūkinei veiklai neprivaloma atlikti poveikio aplinkai vertinimą pagal Planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymą), nėra priimto sprendimo, kad planuojama veikla nepakenks biosferos rezervato kraštovaizdžiui, gamtos ir nekilnojamosioms kultūros vertybėms (visais atvejais sprendimas turi būti priimtas gamtos ir nekilnojamųjų kultūros vertybių tyrimo ir planuojamos įgyvendinti veiklos techninių, technologinių, vietos ir kitų sprendinių analizės pagrindu):
+11) vykdyti šiame punkte nurodytą ūkinę ir (ar) kitokią veiklą, jeigu Vyriausybės įgaliotos institucijos nustatyta tvarka priimta išvada, kad planuojama veikla darys reikšmingą neigiamą poveikį biosferos rezervato kraštovaizdžiui, gamtos ir nekilnojamosioms kultūros vertybėms (visais atvejais išvada turi būti priimta gamtos ir nekilnojamųjų kultūros vertybių tyrimo ir planuojamos įgyvendinti veiklos techninių, technologinių, vietos ir kitų sprendinių analizės pagrindu):
 
 a) sodyboje ar prie esamų ūkinių pastatų statyti iki 25 metrų aukščio (matuojant iki aukščiausio konstrukcijų taško) vėjo elektrinę;
 
-b) keisti upių ir ežerų krantus, natūralų upių nuotėkį ar natūralų ežerų vandens lygį (neįrengiant užtvankų) įgyvendinant ekstremaliųjų įvykių ir (ar) avarijų prevencines priemones, vykdant tvarkomosios paveldosaugos bei tvarkomosios statybos darbus Nekilnojamojo kultūros paveldo apsaugos įstatymo nustatyta tvarka, gerinant laivybos vidaus vandens keliuose sąlygas. Šios veiklos negali sutrukdyti pasiekti gerą šių vandens telkinių būklę;
+b) keisti upių ir ežerų krantus, natūralų upių nuotėkį ar natūralų upių ir ežerų vandens lygį (neįrengiant užtvankų) įgyvendinant ekstremaliųjų įvykių ir (ar) avarijų prevencines priemones, vykdant tvarkomosios paveldosaugos bei tvarkomosios statybos darbus Nekilnojamojo kultūros paveldo apsaugos įstatyme nustatyta tvarka, gerinant laivybos vidaus vandenų keliuose sąlygas. Šios veiklos negali sutrukdyti pasiekti gerą šių vandens telkinių būklę;
 
-c) įveisti miško plotus, nenumatytus savivaldybių teritorijų miškų išdėstymo žemėtvarkos schemose, didesnius kaip vieno hektaro ploto sodus ar plantacinius želdinius;
+c) įveisti didesnius kaip vieno hektaro sodus ar želdinius;
 
 d) atlikti tiesioginius žemės gelmių geologinius tyrimus;
+
+Straipsnio punkto pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 12) neteko galios nuo 2022-07-08;
 Straipsnio punkto pakeitimai:
@@ -2142,7 +2340,9 @@ b) prie statomų ir (ar) rekonstruojamų statinių jų statybos metu, turint Sta
 
 c) mokslo ir studijų institucijoms atliekant mokslinius tyrimus;
 
-d) turint savivaldybės vykdomosios institucijos išduotą leidimą – viešiesiems renginiams rengti;
+d) turint savivaldybės mero ar jo įgalioto savivaldybės administracijos direktoriaus išduotą leidimą – viešiesiems renginiams rengti;
+Papunkčio pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 e) kaip įregistruotų bitynų kilnojamosios bitidės;
 
@@ -2157,6 +2357,9 @@ a) statomi statiniai, susiję su biosferos rezervato steigimo tikslais;
 b) statomi statiniai, būtini vykdant veiklą, kuriai taikomos išimtys pagal šio straipsnio nuostatas;
 
 c) statomi sodybos statiniai buvusios sodybos vietoje;
+TAR pastaba. 86 straipsnio 2 dalies 16 punkto c papunktis netenka galios 2028-01-01.
+Papunkčio pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 d) atkuriami kultūros paveldo objektai pagal Nekilnojamojo kultūros paveldo apsaugos įstatymą;
 
@@ -2165,10 +2368,18 @@ e) statomi statiniai, siekiant užtikrinti valstybės sienos apsaugą, valstybin
 f) statomi sodybos pastatai ir inžineriniai statiniai sodybose;
 
 g) atstatomi identiški buvusių sodybų pastatai ir jų inžineriniai statiniai pirminėse jų stovėjimo vietose;
+TAR pastaba. 86 straipsnio 2 dalies 16 punkto g papunktis netenka galios 2028-01-01
+Papunkčio pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 17) statesniuose kaip 15 laipsnių natūraliuose šlaituose, taip pat arčiau kaip 50 metrų nuo šių šlaitų viršutinės ir apatinės briaunos:
 
 a) statyti pastatus, išskyrus šios dalies 16 punkto d, e ir g papunkčiuose nurodytus atvejus, kai atkuriama sunykusi urbanistinė struktūra ir naujų pastatų statybos vieta yra įsiterpusi tarp sodybų, kurių pastatai mažesniais atstumais yra pastatyti iki 1993 m. lapkričio 24 d., arba kai statomi gyvenamosios paskirties pastato priklausiniai, sukuriant būdingą sodybos planinę struktūrą;
+
+TAR pastaba. 86 straipsnio 2 dalies 17 punkto a papunkčio redakcija nuo 2028-01-01:
+a) statyti pastatus, išskyrus šios dalies 16 punkto d ir e papunkčiuose nurodytus atvejus, kai atkuriama sunykusi urbanistinė struktūra ir naujų pastatų statybos vieta yra įsiterpusi tarp sodybų, kurių pastatai mažesniais atstumais yra pastatyti iki 1993 m. lapkričio 24 d., arba kai statomi gyvenamosios paskirties pastato priklausiniai, sukuriant būdingą sodybos planinę struktūrą;
+Papunkčio pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 b) didinti esamų pastatų tūrius, išskyrus atvejus, kai sodybose pastatai rekonstruojami Saugomų teritorijų įstatyme nustatytomis sąlygomis arba kai biosferos rezervato planavimo schemoje (ribų ir tvarkymo planuose) numatyta galimybė padidinti pastatų tūrius;
 
@@ -2196,7 +2407,11 @@ c) jos naudojamos važiuoti vandens telkinių ledu laikantis specialiųjų žem�
 
 4) rekonstruoti, kapitališkai remontuoti, griauti statinius ir įrenginius, keisti pastato (patalpos, patalpų) ar inžinerinio statinio paskirtį, tiesti inžinerinius tinklus;
 
-5) atlikti šio straipsnio 2 dalies 4, 10 ir 13 punktuose nurodytus darbus.
+5) atlikti šio straipsnio 2 dalies 4, 10 ir 13 punktuose nurodytus darbus;
+
+6) įveisti mišką ne miško žemėje.
+Papildyta straipsnio punktu:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 5. Už biosferos rezervato apsaugą atsakinga institucija nepritaria atitinkamam žemės valdos arba kitam projektui ar numatomai veiklai, jeigu šio straipsnio 4 dalyje nurodyti darbai sunaikins ir (ar) sužalos biosferos rezervate saugomas gamtos ir nekilnojamąsias kultūros vertybes arba neleis jų atkurti, eksponuoti ar tvarkyti.
 
@@ -2232,7 +2447,9 @@ BIOSFEROS POLIGONUOSE TAIKOMOS SPECIALIOSIOS ŽEMĖS NAUDOJIMO SĄLYGOS
 
 1) statyti ir (ar) įrengti sąvartynus;
 
-2) naikinti ir žaloti reljefo formas, hidrografinio tinklo natūralius elementus;
+2) naikinti ir žaloti reljefo formas, hidrografinio tinklo natūralius elementus, išskyrus atvejus, kai įgyvendinami ypatingos valstybinės svarbos projektai arba tiesiami tranzitiniai inžineriniai tinklai esamų kelių trasose ar kitose tos pačios rūšies tinklų inžinerinių tinklų trasose;
+Straipsnio punkto pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 3) sausinti naujus nemelioruotus žemės plotus, keisti pelkes ir kitas šlapynes ir smėlynus į kitas žemės naudmenas, rekultivuoti baigtus eksploatuoti durpynus į kitas negu pelkė žemės naudmenas, natūralias pievas suarti, persėti, kalkinti, apsodinti mišku, plantaciniais ar kitais želdiniais arba kitaip jas keisti;
 
@@ -2429,7 +2646,9 @@ PAVIRŠINIUOSE VANDENS TELKINIUOSE TAIKOMOS SPECIALIOSIOS ŽEMĖS NAUDOJIMO SĄL
 
 Paviršiniuose vandens telkiniuose draudžiama:
 
-1) įrengti salas, išskyrus salas dirbtiniuose nepratekamuose paviršiniuose vandens telkiniuose;
+1) įrengti salas ir atviras sąvartas, išskyrus salas dirbtiniuose nepratekamuose paviršiniuose vandens telkiniuose, saugomų teritorijų planavimo dokumentuose ar saugomų rūšių apsaugos planuose numatytais atvejais ir atviras sąvartas paviršiniuose vandens telkiniuose, kuriuose yra vidaus vandenų kelių, kai jos supilamos aplinkos ministro nustatyta tvarka vykdant vandens kelių valymo ar gilinimo darbus;
+Straipsnio punkto pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 2) įrengti brastas;
 
@@ -2492,15 +2711,15 @@ PAVIRŠINIŲ VANDENS TELKINIŲ APSAUGOS ZONOSE TAIKOMOS SPECIALIOSIOS ŽEMĖS NA
 
 Paviršinių vandens telkinių apsaugos zonose draudžiama:
 
-1) lieti srutas arba skystą mėšlą, neįterpiant jų į gruntą, statyti tvartus, fermas, įrengti srutų ir mėšlo sandėliavimo vietas ir įrenginius ir (ar) tirštojo mėšlo rietuves ne prie esamų tvartų ir (ar) fermų;
+1) lieti srutas arba skystą mėšlą, neįterpiant jų į gruntą, statyti tvartus (išskyrus tvartus, kurie statomi ne mažesniu kaip 50 metrų atstumu iki paviršinių vandens telkinių pakrantės apsaugos juostos išorinės ribos ir kuriuose laikoma ne daugiau kaip 10 sutartinių gyvulių), fermas, įrengti srutų ir mėšlo sandėliavimo vietas ir įrenginius ir (ar) tirštojo mėšlo rietuves ne prie esamų tvartų ir (ar) fermų;
 
-2) statyti ir (ar) įrengti sąvartynus, kapines, išskyrus veikiančių kapinių išplėtimą nemažinant atstumo iki vandens telkinio;
+2) statyti ir (ar) įrengti sąvartynus, kapines, išskyrus veikiančių kapinių išplėtimą nemažinant atstumo iki vandens telkinio kranto linijos;
 
-3) barstyti ar purkšti iš lėktuvų ar kitų skraidančių aparatų augalų apsaugos produktus ir mineralines trąšas;
+3) barstyti ar purkšti iš lėktuvų augalų apsaugos produktus ir tręšiamuosius produktus;
 
-4) tręšiant per metus į vieną hektarą dirvos įterpti daugiau kaip 80 kilogramų azoto ir 15 kilogramų fosforo veikliosios medžiagos;
+4) tręšiant dirvožemį per metus naudoti daugiau kaip 80 kg/ha azoto ir 15 kg/ha fosforo veikliosios medžiagos neparengus tręšimo plano pagal aplinkos ministro ir žemės ūkio ministro nustatytus tvarkos aprašus ir nepateikus duomenų apie azoto ir fosforo veikliųjų medžiagų panaudojimą Paraiškų priėmimo informacinėje sistemoje;
 
-5) plynai kirsti medžius ir krūmus šlaituose, kurių nuolydis didesnis kaip 15 laipsnių, išskyrus atvejus, kai piliakalnių, pilkapių, gamtos paveldo objektų ir kiti šlaitai tvarkomi pagal kultūros paveldo objekto tvarkymo projektus, saugomų teritorijų planavimo dokumentus, saugomų rūšių apsaugos planus, aplinkos ministro nustatyta tvarka patvirtintus invazinių rūšių populiacijų gausos reguliavimo veiksmų planus;
+5) vykdyti plynuosius pagrindinius miško kirtimus šlaituose, kurių nuolydis didesnis kaip 15 laipsnių, išskyrus atvejus, kai piliakalnių, pilkapių, gamtos paveldo objektų ir kiti šlaitai tvarkomi pagal kultūros paveldo objekto tvarkymo projektus, saugomų teritorijų planavimo dokumentus, saugomų rūšių apsaugos planus, aplinkos ministro nustatyta tvarka patvirtintus invazinių rūšių populiacijų gausos reguliavimo veiksmų planus;
 
 6) auginti ir dauginti genetiškai modifikuotus organizmus, augalus ir jų sėklas;
 
@@ -2508,43 +2727,47 @@ Paviršinių vandens telkinių apsaugos zonose draudžiama:
 
 a) sodybose ar buvusiose sodybose statomi sodybų pastatai;
 
+TAR pastaba. 99 straipsnio 7 punkto a papunkčio redakcija nuo 2028-01-01:
+a) sodybose statomi sodybų pastatai;
+
 b) inžinerinei infrastruktūrai būtini statiniai;
 
 8) statyti pastatus mažesniu kaip 50 metrų atstumu iki paviršinių vandens telkinių pakrantės apsaugos juostos išorinės ribos, išskyrus atvejus, kai:
 
 a) atstatomi identiški buvusios sodybos pastatai;
+TAR pastaba. 99 straipsnio 8 punkto a papunktis netenka galios 2028-01-01.
 
-b) statomi pastatai miestuose, miesteliuose ir kaimų kompaktiškai užstatytose teritorijose, sodybose, savivaldybių ar jų dalių bendruosiuose planuose numatytose urbanizuoti teritorijose kaime;
+b) statomi pastatai miestuose, miesteliuose ir kompaktiškai užstatytose kaimų teritorijose, sodybose, valstybinių parkų planavimo schemose (ribų ir tvarkymo planuose), savivaldybių ar jų dalių bendruosiuose planuose išskirtose urbanizuojamose teritorijose kaime, kai šios teritorijos nutolusios ne daugiau kaip 200 m nuo kompaktiškai užstatytų kaimų teritorijų;
 
 c) už paviršinių vandens telkinių pakrantės apsaugos juostos išorinės ribos statoma ne daugiau kaip viena ne didesnio kaip 25 kvadratinių metrų bendrojo ploto ir ne aukštesnė kaip 4,5 metro asmeninio naudojimo pirtis be rūsio sodyboje ar kitos paskirties žemės rekreacinių teritorijų naudojimo būdo žemės sklype;
 
-d) statomi elingai, numatyti savivaldybės ar jos dalies bendrajame plane ir (ar) saugomos teritorijos specialiojo teritorijų planavimo dokumentuose nustatytoje rekreacijai skirtoje teritorijoje;
+d) statomi elingai, kempingai, viešai lankyti pritaikyti su vandens telkiniu susiję sporto paslaugų inžineriniai statiniai, numatyti savivaldybės ar jos dalies bendrajame plane ir (ar) saugomos teritorijos specialiojo teritorijų planavimo dokumentuose nustatytoje rekreacijai skirtoje teritorijoje;
 
 9) statant naujus pastatus arba rekonstruojant esamus pastatus sodyboje, kurios pastatai yra mažesniu negu 50 metrų atstumu nuo paviršinių vandens telkinių pakrantės apsaugos juostos išorinės ribos, mažinti šį atstumą, išskyrus šio straipsnio 8 punkto b ir c papunkčiuose nurodytus atvejus;
 
-10) laikyti ir naudoti apgyvendinimui, nakvynei, maitinimui ar kitiems tikslams vagonėlius ar kitus šioje dalyje nurodytai paskirčiai naudojamus kilnojamuosius objektus arba įrenginius, išskyrus atvejus, kai tokie objektai laikomi ir naudojami:
+10) laikyti ir naudoti apgyvendinimo, nakvynės, maitinimo tikslams vagonėlius ar kitus šioje dalyje nurodytai paskirčiai naudojamus kilnojamuosius objektus, išskyrus atvejus, kai tokie objektai laikomi ir naudojami:
 
 a) sodyboje (ne daugiau kaip vienas vagonėlis);
 
 b) kempinguose;
 
-c) prie statomų ir (ar) rekonstruojamų statinių jų statybos metu, turint Statybos įstatymo nustatyta tvarka išduotą statybą leidžiantį dokumentą ir kai šie objektai numatyti statinio projekte;
+c) prie statomų ir (ar) rekonstruojamų statinių jų statybos metu, turint Statybos įstatyme nustatyta tvarka išduotą statybą leidžiantį dokumentą ir kai šių objektų skaičius ir parametrai numatyti statinio projekte;
 
 d) mokslo institucijų vykdomiems moksliniams tyrimams atlikti;
 
-e) turint savivaldybės vykdomosios institucijos išduotą leidimą – viešiesiems renginiams rengti;
+e) turint savivaldybės mero ar jo įgalioto savivaldybės administracijos direktoriaus išduotą leidimą viešiesiems renginiams rengti;
 
-f) kaip įregistruotų bitynų kilnojamosios bitidės;
+f) nustatytose vietose ir laiku vykdant verslinę žvejybą;
 
-g) nustatytose vietose ir laiku vykdant verslinę žvejybą;
+g) krašto apsaugos tikslams;
 
-11) važiuoti motorinėmis transporto priemonėmis ir jas statyti arčiau kaip 25 metrai nuo vandens telkinio kranto, išskyrus atvejus, kai:
+11) važiuoti motorinėmis transporto priemonėmis ir jas statyti arčiau kaip 25 metrai nuo vandens telkinio kranto linijos, išskyrus atvejus, kai:
 
 a) mažesniu, negu nurodyta, atstumu šiomis priemonėmis važiuojama ar jos statomos čia esančiuose keliuose, gatvėse, aikštėse, stovėjimo aikštelėse, gyvenamųjų namų kiemuose;
 
-b) vykdomi žmonių paieškos ir gelbėjimo darbai, ekstremaliųjų įvykių ir (ar) avarijų padarinių likvidavimo darbai, valstybės sienos ir (ar) krašto apsauga, viešosios tvarkos užtikrinimas, kariniai mokymai ir (ar) pratybos, aplinkos apsaugos valstybinė kontrolė ir valstybinė saugomų teritorijų kontrolė, saugomų teritorijų gamtotvarkos, aplinkos monitoringo ir tyrimo, hidrometeorologijos darbai;
+b) vykdomi žmonių paieškos ir gelbėjimo darbai, ekstremaliųjų įvykių ir (ar) avarijų padarinių likvidavimo darbai, valstybės sienos ir (ar) krašto apsauga, viešosios tvarkos užtikrinimas, kariniai mokymai ir (ar) pratybos, aplinkos apsaugos valstybinė kontrolė, prevencinė veikla saugomos teritorijos apsaugos ir naudojimo režimo pažeidimams išvengti, saugomų teritorijų gamtotvarkos, aplinkos monitoringo ir tyrimo, hidrometeorologijos darbai;
 
-c) vykdomi leistini žemės ar miškų ūkio, melioracijos, vidaus vandens kelių priežiūros ir statinių statybos darbai, nustatytose vietose – verslinė žvejyba;
+c) vykdomi leistini žemės ar miškų ūkio, melioracijos statinių priežiūros, rekonstravimo ir (ar) remonto darbai, vidaus vandenų kelių priežiūros ir statinių statybos darbai, nustatytose vietose – verslinė žvejyba;
 
 d) reikia į vandenį nuleisti plaukiojimo priemones arba užvažiuoti motorinėmis transporto priemonėmis ant paviršinio vandens telkinio ledo, jeigu teisės aktuose tokia veikla šiame telkinyje leidžiama;
 
@@ -2552,13 +2775,20 @@ e) jos naudojamos važiuoti vandens telkinių ledu laikantis specialiųjų žem�
 
 f) vykdomi inžinerinės infrastruktūros eksploatavimo darbai;
 
+g) vykdomi Žemės gelmių registre užregistruoti žemės gelmių tiesioginio tyrimo darbai, požeminio vandens arba naudingųjų iškasenų gavyba;
+
 12) tverti tvoras, kitais statiniais, įrenginiais ir (ar) įveisiamais želdiniais, medžių ir krūmų liekanomis kliudyti pakrante praeiti asmenims (toliau šiame punkte – užtvėrimai) paviršinio vandens telkinio apsaugos zonos dalyje, apimančioje 5 metrus nuo vandens (kranto) linijos (esant vidutiniam vandens lygiui). Jeigu žemė pirmuosius 5 metrus nuo vandens telkinio kranto linijos yra užpelkėjusi arba yra stačiame šlaite (skardyje), nurodytas užtvėrimų draudimas taikomas didesniu atstumu nuo vandens taip, kad bent vieno metro pločio žemės juosta būtų tinkama asmenims praeiti vandens telkinio pakrante. Šiame punkte nustatyti reikalavimai netaikomi tvoroms, kurios būtinos aptverti:
 
 a) šio įstatymo 100 straipsnio 4 punkte nurodytus statinius ir (ar) įrenginius paviršinių vandens telkinių pakrantės apsaugos juostose;
 
-b) kultūros, gamtos paveldo objektus, parkus ir kitus atskiruosius želdynus, botanikos, zoologijos sodus, dendrologines kolekcijas, vaikų poilsiui skirtas teritorijas, gamtotvarkos priemonių įgyvendinimo teritorijas (kai jos numatytos saugomos teritorijos gamtotvarkos plane);
+b) kultūros, gamtos paveldo objektus, parkus ir kitus atskiruosius želdynus, botanikos, zoologijos sodus, dendrologines kolekcijas, vaikų poilsiui skirtas teritorijas, gamtotvarkos priemonių įgyvendinimo teritorijas (kai gamtotvarkos priemonės numatytos saugomos teritorijos planavimo dokumentuose);
 
-c) žemės ūkio ministro nustatyta tvarka deklaruotas ganyklas Ūkinių gyvūnų registre įregistruotiems žolėdžiams ūkiniams gyvūnams ganyti, įrengiant vielinį ganyklos aptvarą, įskaitant elektrinį, kuris gali būti laikomas pastatytas ir (ar) įrengtas tik šių gyvūnų ganymo metu. Pakrantėje esančioje ganyklos aptvaro dalyje, laikantis aplinkos ministro nustatytų reikalavimų, privaloma įrengti vartus ar kitas priemones asmenims pereiti per ganyklą.
+c) žemės ūkio ministro nustatyta tvarka deklaruotas ganyklas Ūkinių gyvūnų registre įregistruotiems žolėdžiams ūkiniams gyvūnams ganyti, įrengiant vielinį ganyklos aptvarą, įskaitant elektrinį, kuris gali būti laikomas pastatytas ir (ar) įrengtas tik šių gyvūnų ganymo metu. Pakrantėje esančioje ganyklos aptvaro dalyje, laikantis aplinkos ministro nustatytų reikalavimų, privaloma įrengti vartus ar kitas priemones asmenims pereiti per ganyklą;
+
+13) arti statesniuose kaip 15 laipsnių šlaituose ir arčiau kaip 1 metras nuo tokio šlaito viršutinės briaunos.
+
+Straipsnio pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 AŠTUNTASIS SKIRSNIS
 PAVIRŠINIŲ VANDENS TELKINIŲ PAKRANTĖS APSAUGOS JUOSTOSE TAIKOMOS SPECIALIOSIOS ŽEMĖS NAUDOJIMO SĄLYGOS
@@ -2569,31 +2799,45 @@ Paviršinių vandens telkinių pakrantės apsaugos juostose draudžiama:
 
 1) atlikti darbus ir veiksmus, draudžiamus paviršinių vandens telkinių apsaugos zonose pagal šio įstatymo 99 straipsnio nuostatas;
 
-2) dirbti žemę, naudoti trąšas, cheminius augalų apsaugos produktus, kitas chemines medžiagas ir jų mišinius, jeigu jie gali patekti į vandenį ir sukelti vandens ekosistemų pakenkimus;
+2) dirbti žemę, tręšti, naudoti cheminius augalų apsaugos produktus, išskyrus augalų apsaugos produktų naudojimą invaziniams augalams naikinti;
 
-3) vykdyti žemės darbus, keisti kranto liniją, reljefą ir žemės paviršių, išskyrus atvejus, kai žemės darbai vykdomi ir (ar) kranto linija, reljefas ar žemės paviršius keičiamas:
+3) naudoti chemines medžiagas ir jų mišinius, jeigu jie gali patekti į vandenį ir pakenkti vandens ekosistemoms;
 
-a) statant ir (ar) įrengiant šio straipsnio 4 punkto a–e papunkčiuose nurodytus statinius ir (ar) įrenginius;
+4) vykdyti plynuosius pagrindinius ir atvejinius pagrindinius miško kirtimus;
+
+5) vykdyti žemės darbus, keisti kranto liniją, reljefą ir žemės paviršių, išskyrus atvejus, kai žemės darbai vykdomi ir (ar) kranto linija, reljefas ar žemės paviršius keičiamas:
+
+a) statant ir (ar) įrengiant šio straipsnio 6 punkte nurodytus statinius ir (ar) įrenginius;
 
 b) taikant esamų statinių apsaugos nuo potvynių, erozijos prevencijos ar jos padarinių šalinimo priemones;
 
 c) atliekant paviršinių vandens telkinių tvarkymo darbus pagal aplinkos ministro patvirtintus Paviršinių vandens telkinių tvarkymo reikalavimus;
 
-4) statyti statinius ir įrengti įrenginius, išskyrus atvejus, kai:
+d) atliekant užterštų teritorijų tyrimus ir tvarkymo darbus arba likviduojant ar švelninant ekologinių nelaimių ir avarijų pasekmes;
 
-a) atstatomi identiški buvusios sodybos pastatai ir jų inžineriniai statiniai;
+e) vykdant paviršinių vandens telkinių dugno valymo ir gilinimo darbus vidaus vandenų keliuose, uostuose ir prieplaukose aplinkos ministro nustatyta tvarka;
 
-b) statomi ir (ar) įrengiami hidrotechnikos statiniai, vandens matavimo stotys, vandens paėmimo ir išleidimo į vandens telkinius įrenginiai ir statiniai, požeminio vandens vandenvietės, informaciniai ženklai, stendai, pėsčiųjų takai, paviršinių vandens telkinių pakrantės apsaugos juostą kertantys keliai ir inžineriniai tinklai, tiltai, sodybose ar prie jų – lieptai, uostuose ir prieplaukose – jų statiniai, prie vidaus vandenų kelių – vidaus vandenų transporto priemonių degalų pripildymo statiniai ir (ar) įrenginiai;
+6) statyti statinius ir įrengti įrenginius, išskyrus atvejus, kai:
 
-c) statomi elingai, numatyti savivaldybės ar jos dalies bendrajame plane ir (ar) saugomos teritorijos specialiojo teritorijų planavimo dokumentuose nustatytoje rekreacijai skirtoje teritorijoje;
+a) atstatomi identiški buvusios sodybos pastatai;
+TAR pastaba. 100 straipsnio 6 punkto a papunktis netenka galios 2028-01-01.
 
-d) statomi ir (ar) įrengiami nesudėtingi paplūdimių statiniai ir (ar) įrenginiai, kurių sąrašą nustato aplinkos ministras;
+b) statomi ir (ar) įrengiami melioracijos ir (ar) hidrotechnikos statiniai, vandens matavimo stotys, vandens paėmimo ir išleidimo į vandens telkinius įrenginiai ir statiniai, požeminio vandens vandenvietės, paviršinių nuotekų valymo įrenginiai, kai esama nuotekų tvarkymo sistema neturi valymo įrenginių, kuriems įrengti nepakanka vietos už paviršinių vandens telkinių pakrantės apsaugos juostos, informaciniai ženklai, stendai, pėsčiųjų takai, laiptai, paviršinių vandens telkinių pakrantės apsaugos juostą kertantys ar privažiavimo keliai ir inžineriniai tinklai, tiltai, sodybose ar prie jų – lieptai, paviršinių vandens telkinių pakrantės apsaugos juostoje esantiems sodybos pastatams naudoti reikalingi inžineriniai įrenginiai, uostuose ir prieplaukose – jų statiniai, prie vidaus vandenų kelių – vidaus vandenų transporto priemonių degalų pripildymo statiniai ir (ar) įrenginiai;
+
+c) statomi elingai, numatyti savivaldybės ar jos dalies bendrajame plane ir (ar) saugomos teritorijos specialiojo teritorijų planavimo dokumentuose nustatytoje teritorijoje;
+
+d) statomi ir (ar) įrengiami nesudėtingi statiniai ir (ar) įrenginiai, kurių sąrašą nustato aplinkos ministras;
 
 e) draustiniuose, valstybiniuose parkuose ir biosferos rezervatuose – statomi savivaldybės ir vietovės lygmens kompleksinio teritorijų planavimo dokumentuose ir (ar) šių saugomų teritorijų specialiojo teritorijų planavimo dokumentuose numatyti su jų steigimo tikslais susiję statiniai;
 
-f) statomi ir (ar) įrengiami statiniai ir (ar) įrenginiai, skirti naudingųjų iškasenų išgavimui iš paviršinio vandens telkinio dugno pagal patvirtintus žemės gelmių naudojimo planus;
+f) statomi ir (ar) įrengiami statiniai ir (ar) įrenginiai, skirti naudingosioms iškasenoms išgauti iš paviršinio vandens telkinio dugno pagal patvirtintus žemės gelmių naudojimo planus;
 
-5) rekonstruojant pastatus, didinti pastato tūrį ir (ar) pastatu užstatytą plotą.
+g) statomi statiniai ir (ar) įrengiami įrenginiai krašto apsaugos tikslams;
+
+7) rekonstruojant pastatus, didinti pastato tūrį ir (ar) pastatu užstatytą plotą.
+
+Straipsnio pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 DEVINTASIS SKIRSNIS
 PELKĖS IR ŠALTINYNAI IR JOSE TAIKOMOS SPECIALIOSIOS ŽEMĖS NAUDOJIMO SĄLYGOS
@@ -2647,7 +2891,18 @@ Potvynių grėsmės teritorijas sudaro:
 
 1) įrengti gyvulių laikymo, srutų ir mėšlo sandėliavimo vietas, tirštojo mėšlo rietuves;
 
-2) statyti statinius ir įrengti įrenginius, išskyrus sodybos statinius esamose sodybose, hidrotechninius statinius, inžinerinius tinklus ir susisiekimo komunikacijas, aplinkos tyrimų ir stebėjimų įrenginius, kai jie apsaugoti nuo potvynių.
+2) statyti statinius ir įrengti įrenginius, išskyrus:
+
+a) gyvenamuosius ir visuomeninės paskirties pastatus su jų priklausiniais miestuose, miesteliuose ir kompaktiškai užstatytose kaimų teritorijose, kurios, įgyvendinus teritorijų planavimo dokumentų potvynių valdymo sprendinius, apsaugotos nuo potvynių, ir tokių statinių statyba nedidina potvynių grėsmės šalia esančioms urbanizuotoms ir (ar) urbanizuojamoms teritorijoms;
+
+b) inžinerinius statinius, įrenginius ir mažuosius kraštovaizdžio architektūros elementus rekreacijai skirtose teritorijose prie teritorijų planavimo dokumentuose numatytų vandens turizmo trasų;
+
+c) sodybos statinius (išskyrus vieno arba dviejų butų gyvenamosios paskirties pastatus) sodybose, melioracijos ir (ar) hidrotechninius statinius, inžinerinius tinklus ir susisiekimo komunikacijas, aplinkos tyrimų ir stebėjimų įrenginius, kai jie apsaugoti nuo potvynių ir nedidina potvynių grėsmės šalia esančioms urbanizuotoms ir (ar) urbanizuojamoms teritorijoms;
+
+3) keisti žemės paviršiaus lygį, išskyrus šios dalies 2 punkto a papunktyje nurodytus teritorijų planavimo dokumentų įgyvendinamus sprendinius ir (ar) statomus šios dalies 2 punkto b ir c papunkčiuose nurodytus statinius ir (ar) įrengiamus įrenginius.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 2. Vidutinės tikimybės potvynių grėsmės teritorijose draudžiama:
 
@@ -2697,7 +2952,22 @@ Straipsnio dalies pakeitimai:
 
 5. I grupės požeminio vandens vandenviečių apsaugos zonos 2-ojoje juostoje draudžiama:
 
-1) gaminti, naudoti ir sandėliuoti pavojingas chemines medžiagas ir preparatus, išskyrus naudojamus geriamajam vandeniui ruošti;
+1) gaminti, naudoti ir sandėliuoti pavojingąsias chemines medžiagas ir cheminius mišinius, išskyrus:
+
+a) jų naudojimą vandens tiekimui ir vandenvietės eksploatavimui;
+
+b) jų naudojimą ir sandėliavimą krašto apsaugos tikslais kariuomenės valdomuose objektuose;
+
+c) cheminių medžiagų ir cheminių mišinių, kurie taip klasifikuojami tik dėl jų keliamo fizinio pavojaus, naudojimą ir sandėliavimą;
+
+d) jų naudojimą statinių remontui ir eksploatacijai;
+
+e) jų naudojimą transporto priemonių eksploatacijai, įskaitant degalų pylimą;
+
+f) Vyriausybės nustatytas ūkines veiklas ir (arba) veiklos sąlygas, kurios dėl savo pobūdžio, trukmės, naudojamų pavojingųjų cheminių medžiagų ir cheminių mišinių savybių, kiekio, naudojimo būdo ar taikomų taršos prevencijos priemonių nekelia grėsmės požeminio vandens ištekliams.
+
+Straipsnio punkto pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 2) įrengti pavojingųjų atliekų apdorojimo įrenginius ir sąvartynus.
 
@@ -2719,15 +2989,21 @@ Straipsnio dalies pakeitimai:
 
 7. III grupės požeminio vandens vandenviečių apsaugos zonos 2-ojoje juostoje draudžiama:
 
-1) vykdyti šio straipsnio 5 ir 6 dalyse nurodytas veiklas ir įrengti atliekų tvarkymo įrenginius;
+1) vykdyti šio straipsnio 6 dalyje nurodytas veiklas ir įrengti atliekų tvarkymo įrenginius;
+Straipsnio punkto pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 2) įrengti nuotekų valymo įrenginius su išleistuvais į paviršinius vandenis;
 
 3) įrengti karjerus.
 
-8. II grupės požeminio vandens vandenviečių apsaugos zonos 3-iojoje juostoje 3a sektoriuje draudžiama vykdyti šio straipsnio 5 dalyje nurodytas veiklas.
+8. II grupės požeminio vandens vandenviečių apsaugos zonos 3-iojoje juostoje 3a sektoriuje draudžiama vykdyti šio straipsnio 5 dalyje nurodytas veiklas, išskyrus didelių gabaritų atliekų surinkimo aikštelių, kuriose vienu metu numatoma laikyti ne daugiau kaip 10 tonų pavojingųjų atliekų kiekvienoje didelių gabaritų atliekų surinkimo aikštelėje, įrengimą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
-9. III grupės požeminio vandens vandenviečių apsaugos zonos 3-iojoje juostoje draudžiama vykdyti šio straipsnio 6 dalyje nurodytas veiklas.
+9. III grupės požeminio vandens vandenviečių apsaugos zonos 3-iojoje juostoje draudžiama vykdyti šio straipsnio 6 dalies 2–7 punktuose ir 8 dalyje nurodytas veiklas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 10. Požeminio vandens vandenvietės taršos apribojimo juostoje draudžiama vykdyti šio straipsnio 4 dalyje ir 7 dalies 1 ir 3 punktuose nurodytas veiklas.
 
@@ -2780,7 +3056,9 @@ Straipsnio punkto pakeitimai:
 
 9) kasti karstinėse smegduobėse durpes, suarti ir paversti dirbamąja žeme karstines smegduobes;
 
-10) užpilti karstines smegduobes, atsivėrusias Biržų regioninio parko teritorijoje, negavus parko direkcijos pritarimo;
+10) užpilti karstines smegduobes, atsivėrusias Biržų regioninio parko teritorijoje, negavus už regioninio parko apsaugą atsakingos institucijos pritarimo;
+Straipsnio punkto pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 11) užpilti karstines smegduobes negavus savivaldybės, kurios teritorijoje atsivėrusi smegduobė, administracijos direktoriaus įgalioto savivaldybės administracijos atstovo pritarimo (kai karstinė smegduobė nepatenka į Biržų regioninio parko teritoriją);
 
@@ -2852,7 +3130,9 @@ KETURIOLIKTASIS SKIRSNIS
 
 Žemės ūkio paskirties žemės sklypuose dirvožemio apsaugos tikslais taikomos šios specialiosios žemės naudojimo sąlygos:
 
-1) ariamoji žemė, kurios dirvožemio našumas didesnis už vidutinį šalyje, taip pat žemė, kurioje yra eksploatuojamos melioracijos sistemos, turi būti naudojama taip, kad nesumažėtų jos plotas, išskyrus ekologiškai nuskurdintas gamtinio karkaso teritorijas, ir nepablogėtų dirvožemio savybės;
+1) žemė, kurioje yra eksploatuojamos melioracijos sistemos, turi būti naudojama taip, kad nesumažėtų jos plotas, išskyrus ekologiškai nuskurdintas gamtinio karkaso teritorijas, ir nepablogėtų dirvožemio savybės;
+Straipsnio punkto pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 2) žemės ūkio naudmenos, kurių dirvožemis yra veikiamas vėjo ir vandens erozijos, turi būti naudojamos taikant antierozinių priemonių kompleksą;
 
@@ -3013,7 +3293,10 @@ GRUNTINIŲ GEODEZINIŲ ŽENKLŲ APSAUGOS ZONOS IR JOSE TAIKOMOS SPECIALIOSIOS Ž
 
 124 straipsnis. Gruntinio geodezinio ženklo apsaugos zonos dydis
 
-Gruntinio geodezinio ženklo apsaugos zoną sudaro vieno metro pločio žemės juosta aplink šį ženklą nuo išorinės jo ribos.
+Gruntinio geodezinio ženklo apsaugos zoną, nustatomą Lietuvos Respublikos valstybinio globalinės padėties nustatymo sistemos tinklo nulinės, pirmos ir antros tikslumo klasių ir Lietuvos Respublikos valstybinio vertikaliojo tinklo pirmos ir antros tikslumo klasių gruntiniams ženklams,  sudaro vieno metro pločio žemės juosta aplink šį ženklą nuo išorinės jo ribos.
+
+Straipsnio pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 125 straipsnis. Specialiosios žemės naudojimo sąlygos gruntinio geodezinio ženklo apsaugos zonoje
 
@@ -3152,7 +3435,9 @@ Aplink krašto apsaugos objektus nustatomos šios apsaugos zonos:
 
 1) statyti, rekonstruoti statinius, įrengti įrenginius, keisti statinių paskirtį;
 
-2) sodinti želdinius (išskyrus žolinius augalus), įveisti miškus, parkus, medelynus, pramoninius sodus;
+2) sodinti želdinius, įveisti miškus, parkus, medelynus, pramoninius sodus;
+Straipsnio punkto pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 3) vykdyti sprogdinimo darbus;
 
@@ -3222,7 +3507,9 @@ Nustatomos šios valstybės sienos apsaugos objektų ir įrenginių (toliau – 
 
 2) įrengti telekomunikacijų, radijo ryšio tinklo trikdžius skleidžiančius įrenginius;
 
-3) sodinti želdinius (išskyrus žolinius augalus), įveisti miškus, parkus, medelynus, pramoninius sodus;
+3) sodinti želdinius, įveisti miškus, parkus, medelynus, pramoninius sodus;
+Straipsnio punkto pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 4) vykdyti sprogdinimo darbus;
 
@@ -3273,15 +3560,21 @@ Papildyta straipsnio dalimi:
 
 141 straipsnis. Įstatymo taikymas
 
-1. Jeigu iki šio įstatymo įsigaliojimo dienos Nekilnojamojo turto registre įregistruotam žemės sklypui (jo daliai), patenkančiam (-iai) į šio įstatymo V skyriuje nurodytas saugomas teritorijas, pajūrio juostą, paviršinio vandens telkinių apsaugos zonas ir juostas, Šiaurės Lietuvos karstinį regioną (ar į pagal iki šio įstatymo įsigaliojimo dienos galiojusį teisinį reguliavimą tas pačias teritorijas), šios teritorijos buvo neįrašytos į Nekilnojamojo turto kadastrą ir Nekilnojamojo turto registrą, specialiosios žemės naudojimo sąlygos, nustatytos šiose teritorijose, šiame žemės sklype (jo dalyje) taikomos nuo šio įstatymo įsigaliojimo dienos.
+1. Jeigu iki šio įstatymo įsigaliojimo dienos Nekilnojamojo turto registre įregistruotam žemės sklypui (jo daliai), patenkančiam (-iai) į šio įstatymo V skyriuje nurodytas saugomas teritorijas, pajūrio juostą, paviršinio vandens telkinių apsaugos zonas ir juostas, Šiaurės Lietuvos karstinį regioną (ar į pagal iki šio įstatymo įsigaliojimo dienos galiojusį teisinį reguliavimą tas pačias teritorijas), šios teritorijos buvo neįrašytos į Nekilnojamojo turto kadastrą ir Nekilnojamojo turto registrą, specialiosios žemės naudojimo sąlygos, nustatytos šiose teritorijose, šiame žemės sklype (jo dalyje) taikomos nuo šio įstatymo įsigaliojimo dienos. Kai šioje dalyje nurodytų teritorijų planus, žemėlapius ir (ar) schemas tenkinant viešąjį interesą tvirtina Vyriausybė, įstatymų ar Vyriausybės įgaliota institucija nerengiant teritorijų planavimo dokumento ar žemės valdos projekto, informacija apie planuojamą priimti sprendimą nustatyti šioje dalyje nurodytas teritorijas skelbiama šio įstatymo 11 straipsnio 1 dalyje nustatyta tvarka. Informacijai apie nustatytas šioje dalyje nurodytas teritorijas paskelbti taikomos šio įstatymo 11 straipsnio 2–4 dalių nuostatos, išskyrus informaciją apie nustatytas paviršinio vandens telkinių apsaugos zonas ir juostas, Šiaurės Lietuvos karstinį regioną ir pajūrio juostą, pagal Saugomų teritorijų įstatymą priskiriamas bendrosios ekologinės apsaugos zonoms, kai įstatymo nustatytais atvejais šio įstatymo 13 straipsnio 1 dalyje nurodytos kompensacijos nemokamos, – šią informaciją šio įstatymo 11 straipsnio 2 dalyje nurodyti asmenys per 10 darbo dienų nuo dokumento, kuriame nustatyta šioje dalyje nurodyta teritorija, patvirtinimo dienos viešai paskelbia savivaldybės, kurios teritorijoje nustatyta šioje dalyje nurodyta teritorija, ir Vyriausybės, įstatymų ar Vyriausybės įgaliotos institucijos, priėmusios sprendimą nustatyti šioje dalyje nurodytą teritoriją (kai šioje dalyje nurodytų teritorijų planus, žemėlapius ir (ar) schemas tvirtina Vyriausybė, įstatymų ar Vyriausybės įgaliota institucija), interneto svetainėje. Skelbiamoje informacijoje nurodoma arba pateikiama nuoroda, kur su šia informacija susipažinti: sprendimas ar kitas dokumentas, kuriuo buvo patvirtintas teritorijų planavimo dokumentas ar atitinkamos teritorijos planas, žemėlapis ir (ar) schema; specialiosios žemės naudojimo sąlygos, taikytinos nustatytoje šioje dalyje nurodytoje teritorijoje, arba nuoroda, kur su jomis galima susipažinti; nurodoma, kad visa informacija skelbiama Lietuvos erdvinės informacijos portale (geoportal.lt).
+Straipsnio dalies pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 2. Iki šio įstatymo įsigaliojimo dienos pradėti rengti teritorijų planavimo dokumentai, žemės valdos projektai, statinių ir kitos veiklos projektai turi atitikti šio įstatymo reikalavimus.
 
 3. Jeigu iki šio įstatymo įsigaliojimo dienos ūkinei ir (ar) kitokiai veiklai, dėl kurios turėjo būti nustatytos šiame įstatyme nurodytos teritorijos, statybą leidžiantys dokumentai išduoti, projektai, kuriems įstatymų nustatytais atvejais tokie dokumentai neišduodami, suderinti ir ši veikla vykdoma, bet šiame įstatyme nurodytos teritorijos nenustatytos ir neįrašytos į Nekilnojamojo turto kadastrą ir Nekilnojamojo turto registrą, jas nustato Vyriausybė ar Vyriausybės įgaliota institucija Vyriausybės ar Vyriausybės įgaliotos institucijos nustatyta tvarka tvirtinamuose planuose, žemėlapiuose ir (ar) schemose. Šioms teritorijoms nustatyti žemės savininko, valstybinės ar savivaldybės žemės patikėtinio sutikimas neprivalomas. Šioje dalyje nurodytos teritorijos nustatomos ir šio įstatymo (įstatymo redakcija iki 2022 m. gruodžio 31 d.) 8 straipsnio 1 dalyje ir 9 straipsnio 2 dalyje nurodyti pranešimai ir prašymai pateikiami iki 2022 m. gruodžio 31 d. šio įstatymo (įstatymo redakcija iki 2022 m. gruodžio 31 d.) 8 straipsnio 3 dalies 6 punkte nustatyta tvarka arba, pateikus šio įstatymo (įstatymo redakcija iki 2022 m. gruodžio 31 d.) 8 straipsnio 1 dalyje nurodytą pranešimą iki 2022 m. gruodžio 31 d., gali būti pateikiami šio įstatymo 9 straipsnio 1 dalyje nurodyti prašymai. Jeigu šioje dalyje nurodytos teritorijos buvo nustatytos, bet nebuvo įrašytos į Nekilnojamojo turto kadastrą ir Nekilnojamojo turto registrą iki 2022 m. gruodžio 31 d. ir (ar) nustatomos po 2022 m. gruodžio 31 d., šio įstatymo 9 straipsnio 1 dalyje nurodyti prašymai pateikiami arba šioms teritorijoms įregistruoti reikalingi duomenys perduodami iki 2026 m. gruodžio 31 d. Pranešimus ir prašymus Nekilnojamojo turto kadastro ir Nekilnojamojo turto registro tvarkytojui pateikia asmuo, suinteresuotas ūkinės ir (ar) kitokios veiklos, dėl kurios turi būti nustatytos šiame įstatyme nurodytos teritorijos, vykdymu, o kai tokio nėra, – įstatymų ar atitinkamos srities ministro (pagal jam pavestas valdymo sritis) įgaliota institucija. Žemės savininkas, valstybinės ar savivaldybės žemės patikėtinis, taip pat fizinis ar juridinis asmuo arba kita organizacija ar jų padaliniai, naudojantys žemę pagal Nekilnojamojo turto registre įregistruotą sutartį, ir (ar) nustatytoje šiame įstatyme nurodytoje teritorijoje esančių Nekilnojamojo turto registre įregistruotų nekilnojamųjų daiktų savininkai ar patikėtiniai apie nustatytas šioje dalyje nurodytas teritorijas ir jose taikomas specialiąsias žemės naudojimo sąlygas, o asmenys, turintys teisę į kompensacijas, apie teisę kreiptis į konkretų subjektą dėl šios kompensacijos sumokėjimo informuojami šio įstatymo 11 straipsnyje nustatyta tvarka. Šioje dalyje nurodytais atvejais žemės sklypo savininkui, valstybinės ar savivaldybės žemės sklypo patikėtiniui išmokamos kompensacijos, kurių dydis apskaičiuojamas pagal žemės sklypo vidutinę rinkos vertę, nustatytą Vyriausybės nustatyta tvarka taikant masinį turto vertinimą. Šios kompensacijos nemokamos, kai dėl tų pačių ar skirtingų apribojimų taikymo buvo atlyginta, jeigu teritorija (jos dalis), dėl kurios nustatymo atsiradusių apribojimų taikymo buvo atlyginta, sutampa su naujai nustatyta šiame įstatyme nurodyta teritorija (jos dalimi), kai šiame įstatyme nurodyta teritorija nustatoma tik dėl šio žemės savininko naudai vykdomos veiklos, kitais įstatymų numatytais atvejais. Šios dalies nuostatos netaikomos nustatant sanitarinės apsaugos zonas.
 
-4. Kai sanitarinės apsaugos zona į Nekilnojamojo turto kadastrą ir Nekilnojamojo turto registrą buvo įrašyta šio įstatymo (įstatymo redakcija iki 2022 m. gruodžio 31 d.) 9 straipsnio 3 dalyje nustatytais pagrindais (ar tais pačiais pagrindais pagal teisinį reguliavimą, galiojusį iki Specialiųjų žemės naudojimo sąlygų įstatymo įsigaliojimo dienos), bet šio įstatymo 9 straipsnio 1 dalyje nurodytas prašymas arba šiai teritorijai įregistruoti reikalingi duomenys nepateikti Nekilnojamojo turto registro tvarkytojui, asmuo, suinteresuotas ūkinės ir (ar) kitokios veiklos, dėl kurios turi būti nustatyta sanitarinės apsaugos zona, vykdymu, šioje dalyje nurodytu atveju nustato šią sanitarinės apsaugos zoną poveikio visuomenės sveikatai vertinimo dokumente ir Nekilnojamojo turto registro tvarkytojui pateikia šioje dalyje nurodytus prašymus arba sanitarinės apsaugos zonai įregistruoti reikalingus duomenis. Jeigu poveikio visuomenės sveikatai vertinimo dokumente nustatyta sanitarinės apsaugos zona, palyginti su įrašytąja į Nekilnojamojo turto kadastrą ir Nekilnojamojo turto registrą, sumažėja, asmuo, suinteresuotas ūkinės ir (ar) kitokios veiklos, dėl kurios turi būti nustatyta sanitarinės apsaugos zona, vykdymu, per 3 darbo dienas nuo įgaliotos institucijos sprendimo pritarti šioje dalyje nurodytam poveikio visuomenės sveikatai vertinimo dokumentui priėmimo dienos apie nustatytą sumažėjusią sanitarinės apsaugos zoną šio įstatymo 11 straipsnio 2–4 dalyse nustatyta tvarka informuoja į šią teritoriją nebepatenkančios žemės savininkus, valstybinės ar savivaldybės žemės patikėtinius, taip pat fizinius ar juridinius asmenis arba kitas organizacijas ar jų padalinius, naudojančius žemę pagal Nekilnojamojo turto registre įregistruotą sutartį, ir (ar) nustatytoje sanitarinės apsaugos zonoje esančių Nekilnojamojo turto registre įregistruotų nekilnojamųjų daiktų savininkus ar patikėtinius. Prašymas įgaliotai institucijai priimti sprendimą dėl šioje dalyje nurodyto poveikio visuomenės sveikatai vertinimo dokumento pateikiamas iki 2024 m. gruodžio 31 d., o šio įstatymo 9 straipsnio 1 dalyje nurodyti prašymai arba šioms teritorijoms įregistruoti reikalingi duomenys Nekilnojamojo turto registro tvarkytojui pateikiami iki 2025 m. gruodžio 1 d. Šioje dalyje nurodytoms sanitarinės apsaugos zonoms nustatyti žemės savininko, valstybinės ar savivaldybės žemės patikėtinio sutikimas neprivalomas ir kompensacijos dėl specialiųjų žemės naudojimo sąlygų taikymo šiose teritorijose nemokamos, išskyrus atvejus, kai žemės sklypo ar valstybinės žemės dalis, patenkanti į poveikio visuomenės sveikatai vertinimo dokumentuose nustatytą sanitarinės apsaugos zoną, padidėja (šiais atvejais padidėjusioje, palyginti su įrašytąja į Nekilnojamojo turto kadastrą ir Nekilnojamojo turto registrą, sanitarinės apsaugos zonos dalyje taikomos šio įstatymo 53 straipsnio 1 dalyje nustatytos specialiosios žemės naudojimo sąlygos).
+4. Kai sanitarinės apsaugos zona į Nekilnojamojo turto kadastrą ir Nekilnojamojo turto registrą buvo įrašyta šio įstatymo (įstatymo redakcija iki 2022 m. gruodžio 31 d.) 9 straipsnio 3 dalyje nustatytais pagrindais (ar tais pačiais pagrindais pagal teisinį reguliavimą, galiojusį iki Specialiųjų žemės naudojimo sąlygų įstatymo įsigaliojimo dienos), bet šio įstatymo 9 straipsnio 1 dalyje nurodytas prašymas arba šiai teritorijai įregistruoti reikalingi duomenys nepateikti Nekilnojamojo turto registro tvarkytojui, asmuo, suinteresuotas ūkinės ir (ar) kitokios veiklos, dėl kurios turi būti nustatyta sanitarinės apsaugos zona, vykdymu, šioje dalyje nurodytu atveju nustato šią sanitarinės apsaugos zoną poveikio visuomenės sveikatai vertinimo dokumente ir Nekilnojamojo turto registro tvarkytojui pateikia šioje dalyje nurodytus prašymus arba sanitarinės apsaugos zonai įregistruoti reikalingus duomenis. Jeigu poveikio visuomenės sveikatai vertinimo dokumente nustatyta sanitarinės apsaugos zona, palyginti su įrašytąja į Nekilnojamojo turto kadastrą ir Nekilnojamojo turto registrą, sumažėja, asmuo, suinteresuotas ūkinės ir (ar) kitokios veiklos, dėl kurios turi būti nustatyta sanitarinės apsaugos zona, vykdymu, per 3 darbo dienas nuo įgaliotos institucijos sprendimo pritarti šioje dalyje nurodytam poveikio visuomenės sveikatai vertinimo dokumentui priėmimo dienos apie nustatytą sumažėjusią sanitarinės apsaugos zoną šio įstatymo 11 straipsnio 2 ir 3 dalyse nustatyta tvarka informuoja į šią teritoriją nebepatenkančios žemės savininkus, valstybinės ar savivaldybės žemės patikėtinius, taip pat fizinius ar juridinius asmenis arba kitas organizacijas ar jų padalinius, naudojančius žemę pagal Nekilnojamojo turto registre įregistruotą sutartį, ir (ar) nustatytoje sanitarinės apsaugos zonoje esančių Nekilnojamojo turto registre įregistruotų nekilnojamųjų daiktų savininkus ar patikėtinius. Prašymas įgaliotai institucijai priimti sprendimą dėl šioje dalyje nurodyto poveikio visuomenės sveikatai vertinimo dokumento pateikiamas iki 2024 m. gruodžio 31 d., o šio įstatymo 9 straipsnio 1 dalyje nurodyti prašymai arba šioms teritorijoms įregistruoti reikalingi duomenys Nekilnojamojo turto registro tvarkytojui pateikiami iki 2025 m. gruodžio 1 d. Šioje dalyje nurodytoms sanitarinės apsaugos zonoms nustatyti žemės savininko, valstybinės ar savivaldybės žemės patikėtinio sutikimas neprivalomas ir kompensacijos dėl specialiųjų žemės naudojimo sąlygų taikymo šiose teritorijose nemokamos, išskyrus atvejus, kai žemės sklypo ar valstybinės žemės dalis, patenkanti į poveikio visuomenės sveikatai vertinimo dokumentuose nustatytą sanitarinės apsaugos zoną, padidėja (šiais atvejais padidėjusioje, palyginti su įrašytąja į Nekilnojamojo turto kadastrą ir Nekilnojamojo turto registrą, sanitarinės apsaugos zonos dalyje taikomos šio įstatymo 53 straipsnio 1 dalyje nustatytos specialiosios žemės naudojimo sąlygos).
+Straipsnio dalies pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
-5. Kai sanitarinės apsaugos zona turėjo būti įrašyta į Nekilnojamojo turto kadastrą ir Nekilnojamojo turto registrą šio įstatymo (įstatymo redakcija iki 2022 m. gruodžio 31 d.) 9 straipsnio 3 dalyje nustatytais pagrindais (ar tais pačiais pagrindais pagal teisinį reguliavimą, galiojusį iki Specialiųjų žemės naudojimo sąlygų įstatymo įsigaliojimo dienos), bet nebuvo įrašyta iki 2022 m. gruodžio 31 d., asmuo, suinteresuotas ūkinės ir (ar) kitokios veiklos, dėl kurios turi būti nustatyta sanitarinės apsaugos zona, vykdymu, nustato šią sanitarinės apsaugos zoną poveikio visuomenės sveikatai vertinimo dokumente, Nekilnojamojo turto registro tvarkytojui pateikia šio įstatymo 9 straipsnio 1 dalyje nurodytus prašymus arba sanitarinės apsaugos zonai įregistruoti reikalingus duomenis ir per 3 darbo dienas nuo įgaliotos institucijos sprendimo pritarti šioje dalyje nurodytam poveikio visuomenės sveikatai vertinimo dokumentui priėmimo dienos apie nustatytą sanitarinės apsaugos zoną ir joje taikomas specialiąsias žemės naudojimo sąlygas šio įstatymo 11 straipsnio 2–4 dalyse nustatyta tvarka informuoja į šią teritoriją patenkančios žemės savininkus, valstybinės ar savivaldybės žemės patikėtinius, taip pat fizinius ar juridinius asmenis arba kitas organizacijas ar jų padalinius, naudojančius žemę pagal Nekilnojamojo turto registre įregistruotą sutartį, ir (ar) nustatytoje sanitarinės apsaugos zonoje esančių Nekilnojamojo turto registre įregistruotų nekilnojamųjų daiktų savininkus ar patikėtinius. Prašymas įgaliotai institucijai priimti sprendimą dėl šioje dalyje nurodyto poveikio visuomenės sveikatai vertinimo dokumento pateikiamas iki 2024 m. gruodžio 31 d. Šio straipsnio 4 dalyje nustatytais terminais šioje dalyje nurodyti prašymai įgaliotai institucijai teikiami kartu su Nacionalinės žemės tarnybos prie Aplinkos ministerijos direktoriaus nustatyta tvarka parengta Nacionalinės žemės tarnybos prie Aplinkos ministerijos išvada dėl galimybės nustatyti sanitarinės apsaugos zoną šio įstatymo (įstatymo redakcija iki 2022 m. gruodžio 31 d.) 9 straipsnio 3 dalyje nustatytais pagrindais (ar tais pačiais pagrindais pagal teisinį reguliavimą, galiojusį iki Specialiųjų žemės naudojimo sąlygų įstatymo įsigaliojimo dienos). Šioje dalyje nurodytoms sanitarinės apsaugos zonoms nustatyti žemės savininko, valstybinės ar savivaldybės žemės patikėtinio sutikimas neprivalomas ir kompensacijos dėl specialiųjų žemės naudojimo sąlygų taikymo šiose teritorijose nemokamos, išskyrus atvejus, kai žemės sklypo ar valstybinės žemės dalis, patenkanti į poveikio visuomenės sveikatai vertinimo dokumentuose nustatytą sanitarinės apsaugos zoną, padidėja (šiais atvejais padidėjusioje, palyginti su galėjusia būti įrašyta į Nekilnojamojo turto kadastrą ir Nekilnojamojo turto registrą šio įstatymo (įstatymo redakcija iki 2022 m. gruodžio 31 d.) 9 straipsnio 3 dalyje nustatytais pagrindais (ar tais pačiais pagrindais pagal teisinį reguliavimą, galiojusį iki Specialiųjų žemės naudojimo sąlygų įstatymo įsigaliojimo dienos) sanitarinės apsaugos zonos dalyje taikomos šio įstatymo 53 straipsnio 1 dalyje nustatytos specialiosios žemės naudojimo sąlygos).
+5. Kai sanitarinės apsaugos zona turėjo būti įrašyta į Nekilnojamojo turto kadastrą ir Nekilnojamojo turto registrą šio įstatymo (įstatymo redakcija iki 2022 m. gruodžio 31 d.) 9 straipsnio 3 dalyje nustatytais pagrindais (ar tais pačiais pagrindais pagal teisinį reguliavimą, galiojusį iki Specialiųjų žemės naudojimo sąlygų įstatymo įsigaliojimo dienos), bet nebuvo įrašyta iki 2022 m. gruodžio 31 d., asmuo, suinteresuotas ūkinės ir (ar) kitokios veiklos, dėl kurios turi būti nustatyta sanitarinės apsaugos zona, vykdymu, nustato šią sanitarinės apsaugos zoną poveikio visuomenės sveikatai vertinimo dokumente, Nekilnojamojo turto registro tvarkytojui pateikia šio įstatymo 9 straipsnio 1 dalyje nurodytus prašymus arba sanitarinės apsaugos zonai įregistruoti reikalingus duomenis ir per 3 darbo dienas nuo įgaliotos institucijos sprendimo pritarti šioje dalyje nurodytam poveikio visuomenės sveikatai vertinimo dokumentui priėmimo dienos apie nustatytą sanitarinės apsaugos zoną ir joje taikomas specialiąsias žemės naudojimo sąlygas šio įstatymo 11 straipsnio 2 ir 3 dalyse nustatyta tvarka informuoja į šią teritoriją patenkančios žemės savininkus, valstybinės ar savivaldybės žemės patikėtinius, taip pat fizinius ar juridinius asmenis arba kitas organizacijas ar jų padalinius, naudojančius žemę pagal Nekilnojamojo turto registre įregistruotą sutartį, ir (ar) nustatytoje sanitarinės apsaugos zonoje esančių Nekilnojamojo turto registre įregistruotų nekilnojamųjų daiktų savininkus ar patikėtinius. Prašymas įgaliotai institucijai priimti sprendimą dėl šioje dalyje nurodyto poveikio visuomenės sveikatai vertinimo dokumento pateikiamas iki 2024 m. gruodžio 31 d. Šio straipsnio 4 dalyje nustatytais terminais šioje dalyje nurodyti prašymai įgaliotai institucijai teikiami kartu su Nacionalinės žemės tarnybos prie Aplinkos ministerijos direktoriaus nustatyta tvarka parengta Nacionalinės žemės tarnybos prie Aplinkos ministerijos išvada dėl galimybės nustatyti sanitarinės apsaugos zoną šio įstatymo (įstatymo redakcija iki 2022 m. gruodžio 31 d.) 9 straipsnio 3 dalyje nustatytais pagrindais (ar tais pačiais pagrindais pagal teisinį reguliavimą, galiojusį iki Specialiųjų žemės naudojimo sąlygų įstatymo įsigaliojimo dienos). Šioje dalyje nurodytoms sanitarinės apsaugos zonoms nustatyti žemės savininko, valstybinės ar savivaldybės žemės patikėtinio sutikimas neprivalomas ir kompensacijos dėl specialiųjų žemės naudojimo sąlygų taikymo šiose teritorijose nemokamos, išskyrus atvejus, kai žemės sklypo ar valstybinės žemės dalis, patenkanti į poveikio visuomenės sveikatai vertinimo dokumentuose nustatytą sanitarinės apsaugos zoną, padidėja (šiais atvejais padidėjusioje, palyginti su galėjusia būti įrašyta į Nekilnojamojo turto kadastrą ir Nekilnojamojo turto registrą šio įstatymo (įstatymo redakcija iki 2022 m. gruodžio 31 d.) 9 straipsnio 3 dalyje nustatytais pagrindais (ar tais pačiais pagrindais pagal teisinį reguliavimą, galiojusį iki Specialiųjų žemės naudojimo sąlygų įstatymo įsigaliojimo dienos) sanitarinės apsaugos zonos dalyje taikomos šio įstatymo 53 straipsnio 1 dalyje nustatytos specialiosios žemės naudojimo sąlygos).
+Straipsnio dalies pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 6. Jeigu šiame įstatyme nurodytos teritorijos turi būti nustatytos dėl ūkinės ir (ar) kitokios veiklos, kuriai vykdyti iki šio įstatymo įsigaliojimo dienos šių teritorijų nustatyti nereikėjo, kai ši veikla vykdoma ar jai vykdyti statybą leidžiantys dokumentai išduoti, jas nustato Vyriausybė ar Vyriausybės įgaliota institucija Vyriausybės ar Vyriausybės įgaliotos institucijos nustatyta tvarka tvirtinamais planais, žemėlapiais ir (ar) schemomis. Šioms teritorijoms nustatyti žemės savininko, valstybinės ar savivaldybės žemės patikėtinio sutikimas neprivalomas. Asmuo, suinteresuotas ūkinės ir (ar) kitokios veiklos, dėl kurios turi būti nustatytos šiame įstatyme nurodytos teritorijos, vykdymu, o kai tokio nėra, įstatymų ar atitinkamos srities ministro (pagal jam pavestas valdymo sritis) įgaliota institucija pranešimą žymai apie šioje dalyje nurodytas nustatytas teritorijas padaryti, prašymą šias teritorijas įrašyti į Nekilnojamojo turto kadastrą ir Nekilnojamojo turto registrą arba įregistruoti į Nekilnojamojo turto registrą pateikia šio įstatymo (įstatymo redakcija iki 2022 m. gruodžio 31 d.) 8 straipsnio 3 dalies 6 punkte, šio įstatymo 9 straipsnio 4 dalies 6 punkte nustatyta tvarka. Žemės savininkas, valstybinės ar savivaldybės žemės patikėtinis, taip pat fizinis ar juridinis asmuo arba kita organizacija ar jų padaliniai, naudojantys žemę pagal Nekilnojamojo turto registre įregistruotą sutartį, ir (ar) nustatytoje šiame įstatyme nurodytoje teritorijoje esančių Nekilnojamojo turto registre įregistruotų nekilnojamųjų daiktų savininkai ar patikėtiniai apie nustatytas šioje dalyje nurodytas teritorijas ir jose taikomas specialiąsias žemės naudojimo sąlygas, o asmenys, turintys teisę į kompensacijas, apie teisę kreiptis į konkretų subjektą dėl šios kompensacijos sumokėjimo informuojami šio įstatymo 11 straipsnyje nustatyta tvarka. Šioje dalyje nurodytais atvejais išmokamos kompensacijos vadovaujantis šio įstatymo 13 straipsnio nuostatomis, išskyrus atvejus, kai, tenkinant viešąjį interesą, šioje dalyje nurodytos teritorijos nustatomos šioje dalyje nurodytai veiklai, dėl kurios iki šio įstatymo įsigaliojimo dienos ūkinės ir (ar) kitokios veiklos apribojimai teisės aktuose ir (ar) teritorijų planavimo dokumentuose buvo nustatyti, bet nebuvo numatyta galimybė mokėti kompensacijas dėl šių apribojimų taikymo (magistralinių dujotiekių vietovės klasių teritorijos, potvynių grėsmės teritorijos, branduolinės energetikos objektų sanitarinės apsaugos zonos, pajūrio juosta).
 
@@ -3289,9 +3582,13 @@ Papildyta straipsnio dalimi:
 
 8. Iki šio įstatymo įsigaliojimo dienos gauti žemės savininko, valstybinės ar savivaldybės žemės patikėtinio sutikimai dėl specialiųjų žemės naudojimo sąlygų įrašymo į Nekilnojamojo turto kadastrą ir Nekilnojamojo turto registrą ir (ar) valstybinės žemės patikėtinio rašytiniai sutikimai tiesti susisiekimo komunikacijas, inžinerinius tinklus bei statyti jiems funkcionuoti būtinus statinius valstybinėje žemėje, kurioje nesuformuoti žemės sklypai, prilyginami šiame įstatyme nurodytiems žemės savininko, valstybinės ar savivaldybės žemės patikėtinio sutikimams.
 
-9. Kai iki šio įstatymo įsigaliojimo dienos buvo gautas žemės savininko, valstybinės ar savivaldybės žemės patikėtinio sutikimas, kuriame nebuvo aptarta informavimo apie pradedamas taikyti specialiąsias žemės naudojimo sąlygas, jų taikymo pabaigą tvarka, asmuo, suinteresuotas ūkinės ir (ar) kitokios veiklos, dėl kurios nustatytos šiame įstatyme nurodytos teritorijos, vykdymu, ar šio asmens teisių ir pareigų perėmėjas, o kai tokio nėra, teritorijų planavimo dokumento ar žemės valdos projekto organizatorius, teikdamas Nekilnojamojo turto registro tvarkytojui šio įstatymo 9 straipsnio 1 dalyje nurodytą prašymą arba šiai teritorijai įregistruoti reikalingus duomenis, tą pačią dieną kitu, paštu siunčiamu, dokumentu pateikia rašytinę informaciją žemės sklypo, kuriame numatoma taikyti šias specialiąsias žemės naudojimo sąlygas ir (ar) jų nebetaikyti, savininkui, valstybinės ar savivaldybės žemės patikėtiniui jo deklaruotos gyvenamosios vietos ar buveinės adresu apie pradedamas taikyti specialiąsias žemės naudojimo sąlygas ar jų taikymo pabaigą (jeigu žemės sklypo savininko gyvenamoji vieta nežinoma, informacija apie pradedamas taikyti ir (ar) nebetaikyti specialiąsias žemės naudojimo sąlygas žemės sklypui (jo daliai) viešai paskelbiama Vyriausybės, įstatymų ar Vyriausybės įgaliotos institucijos interneto svetainėje, viename iš nacionalinių ir viename iš vietinių laikraščių, jeigu toks leidžiamas numatomos nustatyti teritorijos vietoje). Kai atitinkamo fizinio asmens gyvenamoji vieta nežinoma, informacija apie teritorijas, nustatytas tenkinant viešąjį interesą, ir jose taikytinas specialiąsias sąlygas siunčiama į paskutinę žinomą tokio fizinio asmens gyvenamąją vietą.
+9. Kai iki šio įstatymo įsigaliojimo dienos buvo gautas žemės savininko, valstybinės ar savivaldybės žemės patikėtinio sutikimas, kuriame nebuvo aptarta informavimo apie pradedamas taikyti specialiąsias žemės naudojimo sąlygas, jų taikymo pabaigą tvarka, asmuo, suinteresuotas ūkinės ir (ar) kitokios veiklos, dėl kurios nustatytos šiame įstatyme nurodytos teritorijos, vykdymu, ar šio asmens teisių ir pareigų perėmėjas, o kai tokio nėra, teritorijų planavimo dokumento ar žemės valdos projekto organizatorius, teikdamas Nekilnojamojo turto registro tvarkytojui šio įstatymo 9 straipsnio 1 dalyje nurodytą prašymą arba šiai teritorijai įregistruoti reikalingus duomenis, tą pačią dieną kitu, per E. pristatymo sistemą, elektroniniu paštu arba paštu siunčiamu, dokumentu pateikia rašytinę informaciją žemės sklypo, kuriame numatoma taikyti šias specialiąsias žemės naudojimo sąlygas ir (ar) jų nebetaikyti, savininkui, valstybinės ar savivaldybės žemės patikėtiniui jo deklaruotos gyvenamosios vietos ar buveinės adresu apie pradedamas taikyti specialiąsias žemės naudojimo sąlygas ar jų taikymo pabaigą (jeigu žemės sklypo savininko gyvenamoji vieta nežinoma, informacija apie pradedamas taikyti ir (ar) nebetaikyti specialiąsias žemės naudojimo sąlygas žemės sklypui (jo daliai) viešai paskelbiama savivaldybės, kurios teritorijoje nustatyta šiame įstatyme nurodyta teritorija, interneto svetainėje. Kai atitinkamo fizinio asmens gyvenamoji vieta nežinoma, informacija apie teritorijas, nustatytas tenkinant viešąjį interesą, ir jose taikytinas specialiąsias sąlygas siunčiama į paskutinę žinomą tokio fizinio asmens gyvenamąją vietą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
-10. Kai iki šio įstatymo įsigaliojimo dienos buvo gautas žemės savininko sutikimas, kuriame nebuvo aptartas nuostolių atlyginimas, žemės savininkas dėl nuostolių, patiriamų dėl specialiųjų žemės naudojimo sąlygų taikymo nustatytose šiame įstatyme nurodytose teritorijose, atlyginimo turi teisę kreiptis į asmenį, suinteresuotą ūkinės ir (ar) kitokios veiklos, dėl kurios nustatytos šiame įstatyme nurodytos teritorijos, vykdymu, ar į šio asmens teisių ir pareigų perėmėją, o kai tokio nėra, – į teritorijų planavimo dokumento ar žemės valdos projekto organizatorių arba, jeigu nepavyksta susitarti, į teismą dėl nuostolių atlyginimo teismo tvarka ne vėliau kaip per vienus kalendorinius metus nuo pranešimo apie taikomas specialiąsias žemės naudojimo sąlygas išsiuntimo (jeigu nežinoma žemės sklypo savininko deklaruota gyvenamoji vieta, – nuo šio įstatymo 11 straipsnio 3 dalyje nurodyto skelbimo išspausdinimo viename iš nacionalinių laikraščių) dienos, jeigu kituose įstatymuose nenustatyta kitaip. Asmenims, praleidusiems šioje dalyje nustatytą terminą dėl priežasčių, kurias teismas pripažįsta svarbiomis, praleistas terminas gali būti atnaujinamas. Šioje dalyje nurodytų žemės savininko patiriamų nuostolių dydis ir atlyginimo terminai nustatomi asmens, suinteresuoto ūkinės ir (ar) kitokios veiklos, dėl kurios nustatytos šiame įstatyme nurodytos teritorijos, vykdymu, ar šio asmens teisių ir pareigų perėmėjo, o kai tokio nėra, – teritorijų planavimo dokumento ar žemės valdos projekto organizatoriaus ir žemės savininko rašytiniu susitarimu. Nuostoliai nekompensuojami, kai dėl tų pačių ar skirtingų apribojimų taikymo atsiradę tokie patys nuostoliai buvo atlyginti, jeigu šiame įstatyme nurodyta teritorija (jos dalis), dėl kurios nustatymo buvo gautas žemės savininko sutikimas, kuriame nebuvo aptartas nuostolių atlyginimas, ir teritorija (jos dalis), dėl kurios nustatymo atsiradę šie nuostoliai buvo atlyginti, sutampa. Šalims nesusitarus, ginčus dėl nuostolių atlyginimo nagrinėja teismas.
+10. Kai iki šio įstatymo įsigaliojimo dienos buvo gautas žemės savininko sutikimas, kuriame nebuvo aptartas nuostolių atlyginimas, žemės savininkas dėl nuostolių, patiriamų dėl specialiųjų žemės naudojimo sąlygų taikymo nustatytose šiame įstatyme nurodytose teritorijose, atlyginimo turi teisę kreiptis į asmenį, suinteresuotą ūkinės ir (ar) kitokios veiklos, dėl kurios nustatytos šiame įstatyme nurodytos teritorijos, vykdymu, ar į šio asmens teisių ir pareigų perėmėją, o kai tokio nėra, – į teritorijų planavimo dokumento ar žemės valdos projekto organizatorių arba, jeigu nepavyksta susitarti, į teismą dėl nuostolių atlyginimo teismo tvarka ne vėliau kaip per vienus kalendorinius metus nuo pranešimo apie taikomas specialiąsias žemės naudojimo sąlygas išsiuntimo (jeigu nežinoma žemės sklypo savininko deklaruota gyvenamoji vieta, – nuo viešo paskelbimo savivaldybės, kurios teritorijoje nustatyta šiame įstatyme nurodyta teritorija, interneto svetainėje) dienos, jeigu kituose įstatymuose nenustatyta kitaip. Asmenims, praleidusiems šioje dalyje nustatytą terminą dėl priežasčių, kurias teismas pripažįsta svarbiomis, praleistas terminas gali būti atnaujinamas. Šioje dalyje nurodytų žemės savininko patiriamų nuostolių dydis ir atlyginimo terminai nustatomi asmens, suinteresuoto ūkinės ir (ar) kitokios veiklos, dėl kurios nustatytos šiame įstatyme nurodytos teritorijos, vykdymu, ar šio asmens teisių ir pareigų perėmėjo, o kai tokio nėra, – teritorijų planavimo dokumento ar žemės valdos projekto organizatoriaus ir žemės savininko rašytiniu susitarimu. Nuostoliai nekompensuojami, kai dėl tų pačių ar skirtingų apribojimų taikymo atsiradę tokie patys nuostoliai buvo atlyginti, jeigu šiame įstatyme nurodyta teritorija (jos dalis), dėl kurios nustatymo buvo gautas žemės savininko sutikimas, kuriame nebuvo aptartas nuostolių atlyginimas, ir teritorija (jos dalis), dėl kurios nustatymo atsiradę šie nuostoliai buvo atlyginti, sutampa. Šalims nesusitarus, ginčus dėl nuostolių atlyginimo nagrinėja teismas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 11. Jeigu iki šio įstatymo įsigaliojimo dienos kituose įstatymuose ar Vyriausybės nutarimuose nurodyta teritorija, kurioje turi būti taikomos specialiosios žemės naudojimo sąlygos, buvo nustatyta ir įrašyta į Nekilnojamojo turto kadastrą ir Nekilnojamojo turto registrą, o šiame įstatyme tokia teritorija nenurodyta, Nekilnojamojo turto kadastro ir Nekilnojamojo turto registro tvarkytojas kitą dieną po šio įstatymo įsigaliojimo dienos žemės sklypo, patenkančio į šioje dalyje nurodytą teritoriją, registro įraše panaikina įrašus ir (ar) žymą apie šią teritoriją.
 
@@ -3302,6 +3599,10 @@ Papildyta straipsnio dalimi:
 14. Valstybės registruose, kadastruose ir (ar) valstybės informacinėse sistemose kaupiami duomenys apie teritorijas, kuriose taikomos specialiosios žemės naudojimo sąlygos, Vyriausybės įgaliotos institucijos nustatyta tvarka ir sąlygomis pateikiami Nekilnojamojo turto registro tvarkytojui iki 2022 m. birželio 30 d. Šios teritorijos nuo 2023 m. sausio 1 d. laikytinos Nekilnojamojo turto registro objektais.
 
 15. Nekilnojamojo turto kadastro ir Nekilnojamojo turto registro tvarkytojas, vadovaudamasis šiuo įstatymu, kitą dieną po jo įsigaliojimo dienos Vyriausybės įgaliotos institucijos nustatyta tvarka Nekilnojamojo turto kadastre ir Nekilnojamojo turto registre pakeičia įrašus apie žemės sklypams taikomas specialiąsias žemės naudojimo sąlygas.
+
+16. Informavimo per E. pristatymo sistemą arba elektroniniu paštu apie viešojo intereso tikslais nustatytas šio įstatymo 7 straipsnio 3 dalies 2, 3, 7, 8, 10 ir 11 punktuose įvardytas šiame įstatyme nurodytas teritorijas paslaugos kaina negali viršyti savikainos.
+Papildyta straipsnio dalimi:
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 Straipsnio pakeitimai:
 [Nr. XIV-2323](../../pakeitimai/2023/XIV-2323.md), 2023-12-12, paskelbta TAR 2023-12-22, i. k. 2023-25082
@@ -3662,6 +3963,7 @@ Gamybinių objektų sanitarinės apsaugos zonų dydIS
  19.
  Dažų, lakų ir panašių dangų medžiagų, spaustuvinių dažų ir mastikų gamyba
  20.3
+ 300
 
  20.
  Muilo ir ploviklių, valiklių ir blizgiklių gamyba, kai gamybos pajėgumas – 10 ir daugiau tonų per parą
@@ -3772,6 +4074,7 @@ Priedo pakeitimai:
 [Nr. XIII-3264](../../pakeitimai/2020/XIII-3264.md), 2020-06-30, paskelbta TAR 2020-07-15, i. k. 2020-15776
 [Nr. XIV-1245](../../pakeitimai/2022/XIV-1245.md), 2022-06-28, paskelbta TAR 2022-07-07, i. k. 2022-14929
 [Nr. XIV-2323](../../pakeitimai/2023/XIV-2323.md), 2023-12-12, paskelbta TAR 2023-12-22, i. k. 2023-25082
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 
 Lietuvos Respublikos specialiųjų
 žemės naudojimo sąlygų įstatymo
@@ -3995,3 +4298,8 @@ Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatymo Nr. XIII
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-3151](../../pakeitimai/2024/XIV-3151.md), 2024-11-12, paskelbta TAR 2024-11-20, i. k. 2024-20209
 Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatymo Nr. XIII-2166 2 ir 19 straipsnių pakeitimo įstatymas
+
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
+Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatymo Nr. XIII-2166 2, 6, 7, 8, 9, 11, 16, 20, 21, 22, 24, 25, 28, 31, 35, 36, 37, 40, 41, 42, 43, 46, 47, 48, 49, 53, 60, 65, 66, 67, 69, 73, 74, 75, 79, 80, 84, 86, 88, 98, 99, 100, 104, 106, 108, 110, 124, 134, 139, 141 straipsnių, III skyriaus aštuntojo skirsnio, V skyriaus šeštojo skirsnio pavadinimų ir Įstatymo 2 priedo pakeitimo įstatymas
