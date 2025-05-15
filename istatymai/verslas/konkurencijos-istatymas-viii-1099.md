@@ -534,10 +534,15 @@ Papildyta straipsnio punktu:
 Papildyta straipsnio punktu:
 [Nr. XIII-3142](../../pakeitimai/2020/XIII-3142.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15130
 
-13) atlieka kitas šiame ir kituose Konkurencijos tarybos veiklai taikomuose įstatymuose nustatytas funkcijas.
+13) teikia metodinę pagalbą ūkio subjektams ir viešojo administravimo subjektams bei juos konsultuoja Konkurencijos tarybos atliekamos priežiūros klausimais, taip pat imasi kitų Lietuvos Respublikos viešojo administravimo įstatyme ir kituose teisės aktuose nustatytų prevencinių veiksmų, padedančių užtikrinti konkurenciją reglamentuojančių teisės aktų, kurių laikymosi priežiūrą atlieka Konkurencijos taryba, laikymąsi ir pažeidimų prevenciją;
+Papildyta straipsnio punktu:
+[Nr. XV-216](../../pakeitimai/2025/XV-216.md), 2025-05-15, paskelbta TAR 2025-05-22, i. k. 2025-09087
+
+14) atlieka kitas šiame ir kituose Konkurencijos tarybos veiklai taikomuose įstatymuose nustatytas funkcijas.
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIII-1989](../../pakeitimai/2019/XIII-1989.md), 2019-03-14, paskelbta TAR 2019-03-21, i. k. 2019-04394
 [Nr. XIII-3142](../../pakeitimai/2020/XIII-3142.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15130
+[Nr. XV-216](../../pakeitimai/2025/XV-216.md), 2025-05-15, paskelbta TAR 2025-05-22, i. k. 2025-09087
 
 2. Konkurencijos taryba, atlikdama jai pavestas funkcijas, turi teisę:
 
@@ -1013,9 +1018,10 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-3142](../../pakeitimai/2020/XIII-3142.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15130
 
-3. Skundo padavimas dėl Konkurencijos tarybos nutarimo, kuriuo ūkio subjektui ar viešojo administravimo subjektui paskirta bauda, nesustabdo Konkurencijos tarybos nutarimo vykdymo, išskyrus atvejus, kai Konkurencijos taryba, vadovaudamasi šio įstatymo 39 straipsnio 7 dalimi, priima sprendimą nesikreipti į antstolį dėl baudos priverstinio išieškojimo arba jeigu teismas nusprendžia kitaip.
+3. Skundo dėl Konkurencijos tarybos nutarimo, kuriuo ūkio subjektui ar viešojo administravimo subjektui paskirta bauda, padavimas sustabdo pusės paskirtosios baudos ir atitinkamos palūkanų dalies priverstinį išieškojimą iki teismo sprendimo įsiteisėjimo dienos.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2219](../../pakeitimai/2019/XIII-2219.md), 2019-06-13, paskelbta TAR 2019-06-25, i. k. 2019-10161
+[Nr. XV-216](../../pakeitimai/2025/XV-216.md), 2025-05-15, paskelbta TAR 2025-05-22, i. k. 2025-09087
 
 34 straipsnis. Teismo sprendimas
 
@@ -1856,3 +1862,8 @@ Lietuvos Respublikos konkurencijos įstatymo Nr. VIII-1099 26, 27, 32, 33, 35, 3
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-41](../../pakeitimai/2024/XV-41.md), 2024-12-05, paskelbta TAR 2024-12-18, i. k. 2024-22454
 Lietuvos Respublikos konkurencijos įstatymo Nr. VIII-1099 38-1 straipsnio pakeitimo įstatymas
+
+25.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-216](../../pakeitimai/2025/XV-216.md), 2025-05-15, paskelbta TAR 2025-05-22, i. k. 2025-09087
+Lietuvos Respublikos konkurencijos įstatymo Nr. VIII-1099 18 ir 33 straipsnių pakeitimo įstatymas
