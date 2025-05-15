@@ -1256,3 +1256,8 @@ Lietuvos Respublikos socialinių paslaugų įstatymo Nr. X-493 14-1, 16, 17, 19-
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2357](../../pakeitimai/2023/XIV-2357.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25606
 Lietuvos Respublikos socialinių paslaugų įstatymo Nr. X-493 pakeitimo įstatymas
+
+26.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-215](../../pakeitimai/2025/XV-215.md), 2025-05-15, paskelbta TAR 2025-05-22, i. k. 2025-09086
+Lietuvos Respublikos socialinių paslaugų įstatymo Nr. X-493 pakeitimo įstatymo Nr. XIV-2357 6 straipsnio pakeitimo įstatymas
