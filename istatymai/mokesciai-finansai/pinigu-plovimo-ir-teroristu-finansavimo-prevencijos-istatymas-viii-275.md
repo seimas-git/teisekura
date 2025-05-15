@@ -2463,3 +2463,8 @@ Lietuvos Respublikos pinigų plovimo ir teroristų finansavimo prevencijos įsta
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
 Lietuvos Respublikos pinigų plovimo ir teroristų finansavimo prevencijos įstatymo Nr. VIII-275 2, 4, 7, 9, 14, 19, 20, 22, 25, 29, 36, 49, 51 straipsnių, priedo pakeitimo, Įstatymo papildymo 36-1 straipsniu ir 25-1, 25-3 straipsnių pripažinimo netekusiais galios įstatymas
+
+20.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-186](../../pakeitimai/2025/XV-186.md), 2025-05-08, paskelbta TAR 2025-05-15, i. k. 2025-08682
+Lietuvos Respublikos pinigų plovimo ir teroristų finansavimo prevencijos įstatymo Nr. VIII-275 2, 4, 7, 9, 14, 19, 20, 22, 25, 29, 36, 49, 51 straipsnių, priedo pakeitimo, Įstatymo papildymo 36-1 straipsniu ir 25-1, 25-3 straipsnių pripažinimo netekusiais galios įstatymo Nr. XIV-2883 18 straipsnio pakeitimo įstatymas
