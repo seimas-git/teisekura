@@ -644,9 +644,12 @@ TAR pastaba.  22 str. 1 dalies 10 punto redakcija nuo 2027-01-01:
 
 7) juridinis asmuo prašo skirti valstybės biudžeto lėšų sporto programai įgyvendinti, tačiau jis nesilaiko kovos su manipuliavimu aukšto meistriškumo sporto varžybomis taisyklių, kurias tvirtina švietimo, mokslo ir sporto ministras;
 
-8) juridinio asmens vadovas, kolegialaus valdymo organo nariai, asmuo, turintis teisę juridinio asmens vardu sudaryti sandorį, finansininkas (-ai) ar kitas (-i) asmuo (-ys), tvarkantis  (-ys) juridinio asmens apskaitą:
+8) juridinio asmens vadovas, kolegialaus valdymo organo nariai, asmuo, turintis teisę juridinio asmens vardu sudaryti sandorį, finansininkas (-ai) ar kitas (-i) asmuo (-ys), tvarkantis (-ys) juridinio asmens apskaitą:
 
 a) yra teistas už sunkų ir (ar) labai sunkų nusikaltimą, neatsižvelgiant į tai, ar teistumas yra išnykęs, ar panaikintas, arba teistas už nusikaltimą nuosavybei, turtinėms teisėms ir turtiniams interesams, ekonomikai ir verslo tvarkai, finansų sistemai, už korupcinio pobūdžio nusikaltimą arba nusikaltimą, susijusį su neteisėtu disponavimu dopingo medžiagomis, jų platinimu ar lenkimu (įtraukimu) jas vartoti, – jeigu teistumas neišnykęs ar nepanaikintas;
+TAR pastaba. 23 straipsnio 1 dalies 8 punkto a papunkčio nuostata „neatsižvelgiant į tai, ar teistumas yra išnykęs, ar panaikintas“ prieštarauja Lietuvos Respublikos Konstitucijos 35 straipsnio 1, 3 dalims, konstituciniam teisinės valstybės principui.
+Papunkčio pakeitimai:
+[Nr. KT25-N6/2025](../../pakeitimai/2025/KT25-N6_2025.md), 2025-05-21, paskelbta TAR 2025-05-21, i. k. 2025-09007
 
 b) yra baustas administracine nuobauda arba jam yra pritaikyta administracinio poveikio priemonė už neteisėtą vertimąsi komercine, ūkine, finansine ar profesine veikla ar už su asmens darbo, socialinėmis teisėmis bei su asmens lygiateisiškumu susijusius pažeidimus, komercinės ar ūkinės veiklos tvarkos, viešųjų pirkimų tvarkos, ataskaitų, deklaracijų ar kitų mokesčių administratoriaus funkcijoms įgyvendinti reikalingų dokumentų ir duomenų pateikimo tvarkos, apmokestinamųjų pajamų apskaičiavimo arba mokesčių ar kitų įmokų apskaičiavimo, mokėjimo tvarkos, buhalterinę apskaitą reglamentuojančių teisės aktų pažeidimą ir nuo administracinės nuobaudos ar administracinio poveikio priemonės įvykdymo dienos nepraėjo vieni metai;
 
@@ -936,3 +939,8 @@ Lietuvos Respublikos sporto įstatymo Nr. I-1151 2 straipsnio pakeitimo įstatym
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2859](../../pakeitimai/2024/XIV-2859.md), 2024-06-27, paskelbta TAR 2024-07-05, i. k. 2024-12643
 Lietuvos Respublikos sporto įstatymo Nr. I-1151 pakeitimo įstatymas
+
+23.
+Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
+[Nr. KT25-N6/2025](../../pakeitimai/2025/KT25-N6_2025.md), 2025-05-21, paskelbta TAR 2025-05-21, i. k. 2025-09007
+Dėl Lietuvos Respublikos sporto įstatymo kai kurių nuostatų atitikties Lietuvos Respublikos Konstitucijai
