@@ -25,11 +25,25 @@ Straipsnio dalies pakeitimai:
 
 2 straipsnis. Pagrindinės šio įstatymo sąvokos
 
-1. Ribojamosios priemonės – Lietuvos Respublikos įstatymais nustatytų apribojimų ir įpareigojimų visuma.
+1. Ekonominių išteklių įšaldymas – draudimas naudoti ekonominius išteklius lėšoms gauti arba prekėms ar paslaugoms įsigyti bet kokiu būdu, įskaitant išteklių pardavimą, nuomą arba įkeitimą, bet tuo neapsiribojant
+Papildyta straipsnio dalimi:
+[Nr. XV-203](../../pakeitimai/2025/XV-203.md), 2025-05-15, paskelbta TAR 2025-05-20, i. k. 2025-08905
 
-2. Subjektas, kuriam taikomos sankcijos – valstybė ar jos dalis, teritorija (specialaus statuso zona), fizinis arba juridinis asmuo, bet kokia kita organizacija arba fizinių ar juridinių asmenų grupė ir (ar) organizacijų grupė, kuriems taikomos tarptautinės sankcijos arba Lietuvos Respublikos įstatymais nustatytos ribojamosios priemonės.
+2. Lėšų įšaldymas – draudimas bet kokio lėšų judėjimo, pervedimo, keitimo ar naudojimo, galimybės jomis naudotis arba jų tvarkymo pakeičiant jų dydį, sumą, buvimo vietą, nuosavybę, valdymą, savybes, paskirtį arba atliekant kitus pakeitimus, kurie leistų lėšas naudoti, įskaitant investicijų portfelio valdymą.
+Papildyta straipsnio dalimi:
+[Nr. XV-203](../../pakeitimai/2025/XV-203.md), 2025-05-15, paskelbta TAR 2025-05-20, i. k. 2025-08905
 
-3. Tarptautinės sankcijos – Europos Sąjungos teisės aktais, Jungtinių Tautų ir kitų tarptautinių organizacijų, kurių narė yra arba kuriose dalyvauja Lietuvos Respublika, sprendimais, kurie Lietuvos Respublikoje taikomi tiesiogiai arba įgyvendinami šio įstatymo nustatyta tvarka, nustatytų apribojimų ir įpareigojimų visuma.
+3. Ribojamosios priemonės – Lietuvos Respublikos įstatymais nustatytų apribojimų ir įpareigojimų visuma.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-203](../../pakeitimai/2025/XV-203.md), 2025-05-15, paskelbta TAR 2025-05-20, i. k. 2025-08905
+
+4. Subjektas, kuriam taikomos sankcijos – valstybė ar jos dalis, teritorija (specialaus statuso zona), fizinis arba juridinis asmuo, bet kokia kita organizacija arba fizinių ar juridinių asmenų grupė ir (ar) organizacijų grupė, kuriems taikomos tarptautinės sankcijos arba Lietuvos Respublikos įstatymais nustatytos ribojamosios priemonės.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-203](../../pakeitimai/2025/XV-203.md), 2025-05-15, paskelbta TAR 2025-05-20, i. k. 2025-08905
+
+5. Tarptautinės sankcijos – Europos Sąjungos teisės aktais, Jungtinių Tautų ir kitų tarptautinių organizacijų, kurių narė yra arba kuriose dalyvauja Lietuvos Respublika, sprendimais, kurie Lietuvos Respublikoje taikomi tiesiogiai arba įgyvendinami šio įstatymo nustatyta tvarka, nustatytų apribojimų ir įpareigojimų visuma.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-203](../../pakeitimai/2025/XV-203.md), 2025-05-15, paskelbta TAR 2025-05-20, i. k. 2025-08905
 
 Straipsnio pakeitimai:
 [Nr. XIV-1865](../../pakeitimai/2023/XIV-1020--2023-04-15.md), 2023-03-30, paskelbta TAR 2023-04-05, i. k. 2023-06472
@@ -227,11 +241,41 @@ ATSAKOMYBĖ UŽ TARPTAUTINIŲ SANKCIJŲ PAŽEIDIMUS
 
 13 straipsnis. Atsakomybė už tarptautinių sankcijų pažeidimus
 
-1. Už tarptautinių sankcijų pažeidimus fiziniai ir juridiniai asmenys atsako šio įstatymo ir kitų Lietuvos Respublikos įstatymų nustatyta tvarka.
+1. Tarptautinių sankcijų pažeidimu yra laikomas neteisėtas asmenų elgesys, kuriuo tyčia arba dėl neatsargumo pažeidžiamos Lietuvos Respublikoje galiojančios tarptautinės sankcijos. Tarptautinių sankcijų pažeidimu yra laikomos veikos, nurodytos šio įstatymo 131 straipsnyje.
 
-2. Tarptautinių sankcijų pažeidimu yra laikomas neteisėtas asmenų elgesys, kuriuo tyčia arba dėl neatsargumo pažeidžiamos Lietuvos Respublikoje galiojančios tarptautinės sankcijos.
+2. Už tarptautinių sankcijų pažeidimus fiziniai ir juridiniai asmenys atsako šio įstatymo ir kitų Lietuvos Respublikos įstatymų nustatyta tvarka.
 
 3. Juridiniai asmenys už tarptautinių sankcijų pažeidimus atsako pagal šį įstatymą, jeigu juridinių asmenų padaryti pažeidimai pagal galiojančius įstatymus neužtraukia juridiniams asmenims baudžiamosios atsakomybės.
+
+Straipsnio pakeitimai:
+[Nr. XV-203](../../pakeitimai/2025/XV-203.md), 2025-05-15, paskelbta TAR 2025-05-20, i. k. 2025-08905
+
+131 straipsnis. Tarptautinių sankcijų pažeidimas
+
+Tarptautinių sankcijų pažeidimas yra:
+
+1) tiesioginis ar netiesioginis sąlygų naudotis lėšomis ar ekonominiais ištekliais subjektui, kuriam taikomos sankcijos, ar jo naudai sudarymas, pažeidžiant Lietuvos Respublikoje įgyvendinant tarptautines sankcijas nustatytą draudimą;
+
+2) subjektui, kuriam taikomos sankcijos, nuosavybės teise priklausančių, jo valdomų ar kontroliuojamų lėšų ar ekonominių išteklių neįšaldymas, pažeidžiant Lietuvos Respublikoje įgyvendinant tarptautines sankcijas nustatytą pareigą;
+
+3) sandorių su trečiąja valstybe, trečiosios valstybės įstaigomis arba trečiajai valstybei ar jos įstaigoms tiesiogiai arba netiesiogiai nuosavybės teise priklausančiais ar jų kontroliuojamais subjektais ir įstaigomis sudarymas arba tęsimas, įskaitant viešosios ar koncesijos sutarties sudarymą arba tolesnį vykdymą, kai toks elgesys draudžiamas ar apribojamas Lietuvos Respublikoje įgyvendinant tarptautines sankcijas;
+
+4) prekių importas, eksportas, pardavimas, pirkimas, perdavimas, gabenimas tranzitu ar vežimas, taip pat tarpininkavimo paslaugų, techninės pagalbos ar kitų paslaugų, susijusių su tomis prekėmis, teikimas, kai Lietuvos Respublikoje įgyvendinant tarptautines sankcijas nustatytas tokio elgesio draudimas ar apribojimas;
+
+5) finansinių ar kitų paslaugų teikimas arba finansinės veiklos vykdymas, kai Lietuvos Respublikoje įgyvendinant tarptautines sankcijas nustatytas tokio elgesio draudimas ar apribojimas;
+
+6) kompetentingų institucijų išduotų leidimų vykdyti veiklą, kuri, nesant tokio leidimo, laikoma Lietuvos Respublikoje įgyvendinant tarptautines sankcijas nustatyto draudimo ar apribojimo pažeidimu, sąlygų pažeidimas arba jų nesilaikymas;
+
+7) subjektui, kuriam taikomos sankcijos, tiesiogiai ar netiesiogiai nuosavybės teise priklausančių, jo valdomų ar kontroliuojamų lėšų ar ekonominių išteklių, kurie turi būti įšaldyti Lietuvos Respublikoje įgyvendinant tarptautines sankcijas, naudojimas ar perdavimas trečiajai šaliai arba kitoks disponavimas šiomis lėšomis ar ekonominiais ištekliais, siekiant šias lėšas ar ekonominius išteklius nuslėpti;
+
+8) melagingos ar klaidinančios informacijos pateikimas, siekiant nuslėpti faktą, kad subjektas, kuriam taikomos sankcijos, yra galutinis lėšų ar ekonominių išteklių, kurie turi būti įšaldyti Lietuvos Respublikoje įgyvendinant tarptautines sankcijas, savininkas arba gavėjas;
+
+9) subjekto, kuriam taikomos sankcijos, ar jo atstovo Lietuvos Respublikoje įgyvendinant tarptautines sankcijas nustatytos pareigos pranešti kompetentingoms institucijoms apie Lietuvos Respublikoje jam nuosavybės teise priklausančias, jo valdomas ar kontroliuojamas lėšas ar ekonominius išteklius nevykdymas;
+
+10) Lietuvos Respublikoje įgyvendinant tarptautines sankcijas nustatytos pareigos pateikti kompetentingoms institucijoms informaciją apie subjektui, kuriam taikomos sankcijos, nuosavybės teise priklausančias, jo valdomas ar kontroliuojamas įšaldytas lėšas ar ekonominius išteklius arba turimą informaciją apie Lietuvos Respublikoje esančias lėšas ar ekonominius išteklius, kurie nebuvo įšaldyti, jei ši informacija buvo gauta vykdant profesinę pareigą, nevykdymas.
+
+Papildyta straipsniu:
+[Nr. XV-203](../../pakeitimai/2025/XV-203.md), 2025-05-15, paskelbta TAR 2025-05-20, i. k. 2025-08905
 
 14 straipsnis. Poveikio priemones taikančios institucijos
 
@@ -404,7 +448,11 @@ priedas
 30. 2021 m. liepos 30 d. Tarybos reglamentas (ES) 2021/1275 dėl ribojamųjų priemonių atsižvelgiant į padėtį Libane.
 
 31. 2022 m. vasario 23 d. Tarybos reglamentas (ES) 2022/263 dėl ribojamųjų priemonių, taikytinų reaguojant į Rusijos Federacijos sprendimą neteisėtai pripažinti, okupuoti ar aneksuoti tam tikras vyriausybės nekontroliuojamas Ukrainos teritorijas, su paskutiniais pakeitimais, padarytais 2022 m. spalio 6 d. Tarybos reglamentu (ES) 2022/1903.
-_____________________
+
+32. 2024 m. balandžio 24 d. Europos Parlamento ir Tarybos direktyva (ES) 2024/1226 dėl nusikalstamų veikų apibrėžties ir sankcijų už Sąjungos ribojamųjų priemonių pažeidimą, kuria iš dalies keičiama Direktyva (ES) 2018/1673.
+_________________________
+Papildyta straipsnio dalimi:
+[Nr. XV-203](../../pakeitimai/2025/XV-203.md), 2025-05-15, paskelbta TAR 2025-05-20, i. k. 2025-08905
 
 Papildyta priedu:
 [Nr. XIV-1865](../../pakeitimai/2023/XIV-1020--2023-04-15.md), 2023-03-30, paskelbta TAR 2023-04-05, i. k. 2023-06472
@@ -445,3 +493,8 @@ Lietuvos Respublikos tarptautinių sankcijų įstatymo Nr. IX-2160 1, 2, 5, 11, 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2645](../../pakeitimai/2024/XIV-2645.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09683
 Lietuvos Respublikos tarptautinių sankcijų įstatymo Nr. IX-2160 8 straipsnio pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-203](../../pakeitimai/2025/XV-203.md), 2025-05-15, paskelbta TAR 2025-05-20, i. k. 2025-08905
+Lietuvos Respublikos tarptautinių sankcijų įstatymo Nr. IX-2160 2 ir 13 straipsnių bei priedo pakeitimo ir Įstatymo papildymo 13-1 straipsniu įstatymas
