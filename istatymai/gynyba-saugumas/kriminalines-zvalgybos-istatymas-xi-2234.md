@@ -232,7 +232,7 @@ KRIMINALINĖS ŽVALGYBOS TYRIMAS
 
 1. Kriminalinės žvalgybos tyrimas atliekamas, kai:
 
-1) turima informacijos apie rengiamą, daromą ar padarytą labai sunkų ar sunkų nusikaltimą arba apie apysunkius nusikaltimus, numatytus Lietuvos Respublikos baudžiamojo kodekso 123 ir 131 straipsniuose, 145 straipsnio 2 dalyje, 146 straipsnio 2 dalyje, 151 straipsnio 1 dalyje, 1511, 153, 172, 173, 174, 175 ir 1751 straipsniuose, 178 straipsnio 2 ir 3 dalyse, 180 straipsnio 1 dalyje, 181 straipsnio 1 dalyje, 182 straipsnio 2 dalyje, 1821 straipsnyje, 183 straipsnio 2 dalyje, 184 straipsnio 2 dalyje, 187 straipsnio 2 dalyje, 189 straipsnio 1 ir 2 dalyse, 1891 straipsnyje, 196 straipsnio 2 dalyje, 197 straipsnio 2 dalyje, 198 straipsnio 2 dalyje, 199 straipsnio 1 ir 2 dalyse, 1991 straipsnio 1 ir 2 dalyse, 1992 straipsnio 1 ir 2 dalyse, 200 straipsnio 1 ir 2 dalyse, 207 straipsnio 2 dalyje, 213 straipsnio 1 dalyje, 214 ir 215 straipsniuose, 225 straipsnio 1 dalyje, 226 straipsnio 1 ir 2 dalyse, 227 straipsnio 1 ir 2 dalyse, 228 straipsnio 1 dalyje, 2281 ir 240 straipsniuose, 246 straipsnio 2 dalyje, 2501, 2503 ir 2506 straipsniuose, 251 straipsnio 1 dalyje, 253 straipsnio 1 dalyje, 2532 straipsnio 1 dalyje, 256 straipsnio 1 dalyje, 266 straipsnio 2 dalyje, 2661 straipsnio 1 dalyje, 2672 straipsnio 1 dalyje, 2764 straipsnio 1 dalyje, 300 straipsnio 2, 3 ir 4 dalyse, 301 straipsnio 2 dalyje, 302 straipsnio 2 dalyje, 307 straipsnio 1 ir 2 dalyse, 308 straipsnio 1 dalyje, 309 straipsnio 3 dalyje, arba apie šias veikas rengiančius, darančius ar padariusius asmenis;
+1) turima informacijos apie rengiamą, daromą ar padarytą labai sunkų ar sunkų nusikaltimą arba apie apysunkius nusikaltimus, numatytus Lietuvos Respublikos baudžiamojo kodekso 123 straipsnyje, 1231 straipsnio 1 dalyje, 131 straipsnyje, 145 straipsnio 2 dalyje, 146 straipsnio 2 dalyje, 151 straipsnio 1 dalyje, 1511, 153, 172, 173, 174, 175 ir 1751 straipsniuose, 178 straipsnio 2 ir 3 dalyse, 180 straipsnio 1 dalyje, 181 straipsnio 1 dalyje, 182 straipsnio 2 dalyje, 1821 straipsnyje, 183 straipsnio 2 dalyje, 184 straipsnio 2 dalyje, 187 straipsnio 2 dalyje, 189 straipsnio 1 ir 2 dalyse, 1891 straipsnyje, 196 straipsnio 2 dalyje, 197 straipsnio 2 dalyje, 198 straipsnio 2 dalyje, 199 straipsnio 1 ir 2 dalyse, 1991 straipsnio 1 ir 2 dalyse, 1992 straipsnio 1 ir 2 dalyse, 200 straipsnio 1 ir 2 dalyse, 207 straipsnio 2 dalyje, 213 straipsnio 1 dalyje, 214 ir 215 straipsniuose, 225 straipsnio 1 dalyje, 226 straipsnio 1 ir 2 dalyse, 227 straipsnio 1 ir 2 dalyse, 228 straipsnio 1 dalyje, 2281 ir 240 straipsniuose, 246 straipsnio 2 dalyje, 2501, 2503 ir 2506 straipsniuose, 251 straipsnio 1 dalyje, 253 straipsnio 1 dalyje, 2532 straipsnio 1 dalyje, 256 straipsnio 1 dalyje, 266 straipsnio 2 dalyje, 2661 straipsnio 1 dalyje, 2672 straipsnio 1 dalyje, 2764 straipsnio 1 dalyje, 300 straipsnio 2, 3 ir 4 dalyse, 301 straipsnio 2 dalyje, 302 straipsnio 2 dalyje, 307 straipsnio 1 ir 2 dalyse, 308 straipsnio 1 dalyje, 309 straipsnio 3 dalyje, arba apie šias veikas rengiančius, darančius ar padariusius asmenis;
 Straipsnio punkto pakeitimai:
 Nr. XI-2394, 2012-11-08, Žin., 2012, Nr. 133-6760 (2012-11-17), i. k. 1121010ISTA0XI-2394
 [Nr. XII-730](../../pakeitimai/2013/XII-730.md), 2013-12-23, paskelbta TAR 2014-01-07, i. k. 2014-00066
@@ -243,6 +243,7 @@ Nr. XI-2394, 2012-11-08, Žin., 2012, Nr. 133-6760 (2012-11-17), i. k. 1121010IS
 [Nr. XIII-3352](../../pakeitimai/2020/XIII-3352.md), 2020-11-05, paskelbta TAR 2020-11-18, i. k. 2020-24237
 [Nr. XIV-1928](../../pakeitimai/2023/XIV-1928.md), 2023-04-27, paskelbta TAR 2023-05-04, i. k. 2023-08478
 [Nr. XIV-3062](../../pakeitimai/2024/XIV-3062.md), 2024-11-07, paskelbta TAR 2024-11-12, i. k. 2024-19688
+[Nr. XV-206](../../pakeitimai/2025/XV-206.md), 2025-05-15, paskelbta TAR 2025-05-20, i. k. 2025-08908
 
 2) pasislepia įtariamasis, kaltinamasis arba nuteistasis;
 
@@ -653,6 +654,19 @@ Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTĖ                                                      DALIA GRYBAUSKAITĖ
 
+Lietuvos Respublikos
+kriminalinės žvalgybos įstatymo
+priedas
+
+ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
+
+2024 m. balandžio 24 d. Europos Parlamento ir Tarybos direktyva (ES) 2024/1226 dėl nusikalstamų veikų apibrėžties ir sankcijų už Sąjungos ribojamųjų priemonių pažeidimą, kuria iš dalies keičiama Direktyva (ES) 2018/1673.
+
+__________________
+
+Papildyta priedu:
+[Nr. XV-206](../../pakeitimai/2025/XV-206.md), 2025-05-15, paskelbta TAR 2025-05-20, i. k. 2025-08908
+
 Pakeitimai:
 
 1.
@@ -744,3 +758,8 @@ Lietuvos Respublikos kriminalinės žvalgybos įstatymo Nr. XI-2234 6 ir 7 strai
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-3062](../../pakeitimai/2024/XIV-3062.md), 2024-11-07, paskelbta TAR 2024-11-12, i. k. 2024-19688
 Lietuvos Respublikos kriminalinės žvalgybos įstatymo Nr. XI-2234 8 straipsnio pakeitimo įstatymas
+
+19.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-206](../../pakeitimai/2025/XV-206.md), 2025-05-15, paskelbta TAR 2025-05-20, i. k. 2025-08908
+Lietuvos Respublikos kriminalinės žvalgybos įstatymo Nr. XI-2234 8 straipsnio pakeitimo ir Įstatymo papildymo priedu įstatymas
