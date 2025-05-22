@@ -935,9 +935,13 @@ AŠTUNTASIS SKIRSNIS
 
 11. Privačių saugomų vietovių žemės savininkai turi pareigą išsaugoti apsaugos sutartyje dėl privačios saugomos vietovės nurodytas gamtos vertybes.
 
-34 straipsnis. Kompensacijos už saugomose teritorijose nustatytus veiklos apribojimus ir įsipareigojimus pagal apsaugos sutartis
+34 straipsnis. Kompensacijos už įgyvendinant šį įstatymą nustatytus veiklos apribojimus ir įsipareigojimus pagal apsaugos sutartis
+Pakeistas straipsnio pavadinimas:
+[Nr. XV-220](../../pakeitimai/2025/XV-220.md), 2025-05-22, paskelbta TAR 2025-05-28, i. k. 2025-09421
 
-1. Už saugomose teritorijose nustatytus veiklos apribojimus išmokamos vienkartinės arba kasmetinės kompensacijos.
+1. Už įgyvendinant šį įstatymą nustatytus veiklos apribojimus išmokamos vienkartinės arba kasmetinės kompensacijos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-220](../../pakeitimai/2025/XV-220.md), 2025-05-22, paskelbta TAR 2025-05-28, i. k. 2025-09421
 
 2. Vienkartinės kompensacijos išmokamos:
 
@@ -959,17 +963,22 @@ AŠTUNTASIS SKIRSNIS
 
 2) Kompensacija mokama iš savivaldybės biudžeto lėšų, kai saugomą teritoriją įsteigia, esamos saugomos teritorijos statusą pakeičia, veiklos apribojimus nustato arba pakeičia savivaldybės taryba.
 
-3) Kompensacijos teisės aktų nustatyta tvarka gali būti mokamos iš Europos Sąjungos fondų arba kitų finansavimo šaltinių lėšų, kai kompensuojama už „Natura 2000“ tinklo teritorijose nustatytus veiklos apribojimus.
+3) Kompensacijos teisės aktų nustatyta tvarka gali būti mokamos iš Europos Sąjungos fondų arba kitų finansavimo šaltinių lėšų.
+Straipsnio punkto pakeitimai:
+[Nr. XV-220](../../pakeitimai/2025/XV-220.md), 2025-05-22, paskelbta TAR 2025-05-28, i. k. 2025-09421
 
 4) Kompensacijos gali būti mokamos iš suinteresuotų pagerinti aplinkos kokybę ir išsaugoti saugomas vertybes tikslinių juridinių, fizinių asmenų ir subjektų, neturinčių juridinio asmens statuso, tačiau turinčių civilinį teisnumą, lėšų.
 
 6. Kompensacijos gali būti išmokamos iš skirtingų finansavimo šaltinių lėšų, tačiau tuo pačiu metu kompensacijos už tuos pačius veiklos konkrečiame žemės sklype apribojimus ir jų sukeltus praradimus negali būti paskirtos iš kelių finansavimo šaltinių lėšų.
 
-7. Kompensacijų už saugomose teritorijose nustatytus veiklos apribojimus apskaičiavimo ir išmokėjimo tvarką, kompensacijas išmokančias institucijas nustato Vyriausybė. Kompensacijos išmokamos per vienus metus nuo administracinio sprendimo skirti kompensaciją patvirtinimo, kuris priimamas išnagrinėjus prašymą gauti kompensaciją Vyriausybės nustatyta tvarka. Kai kasmetinei kompensacijai gauti nereikia kasmet pateikti prašymo gauti kompensaciją, kasmetinės kompensacijos už einamuosius metus išmokėjimo terminas – iki kitų metų vasario 1 dienos.
+7. Kompensacijų už įgyvendinant šį įstatymą nustatytus veiklos apribojimus apskaičiavimo ir išmokėjimo tvarką, kompensacijas išmokančias institucijas nustato Vyriausybė. Kompensacijos išmokamos per vienus metus nuo administracinio sprendimo skirti kompensaciją, kuris priimamas išnagrinėjus prašymą gauti kompensaciją Vyriausybės nustatyta tvarka, patvirtinimo dienos. Kai kasmetinei kompensacijai gauti nereikia kasmet pateikti prašymo gauti kompensaciją, kasmetinės kompensacijos už einamuosius metus išmokėjimo terminas – iki kitų metų vasario 1 dienos.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2842](../../pakeitimai/2024/XIV-2350.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12153
+[Nr. XV-220](../../pakeitimai/2025/XV-220.md), 2025-05-22, paskelbta TAR 2025-05-28, i. k. 2025-09421
 
-8. Šiame straipsnyje nustatytas teisinis reglamentavimas taip pat taikomas kompensuojant už apribojimus, kurie šio įstatymo nustatytais atvejais nustatomi su žemės, esančios valstybės ar savivaldybių įsteigtose ar nustatytose saugomose teritorijose, savininku ar valdytoju sudarant apsaugos sutartis dėl veiklos apribojimų, konkrečių žemės, miško ir vandens telkinio naudojimo sąlygų.
+8. Šiame straipsnyje nustatytas teisinis reglamentavimas taip pat taikomas kompensuojant už apribojimus, kurie šio įstatymo nustatytais atvejais nustatomi su žemės, esančios valstybės ar savivaldybių įsteigtose ar nustatytose saugomose teritorijose, „Natura 2000“ tinklo teritorijose, „Natura 2000“ tinklo teritorijos artimoje aplinkoje, savininku ar valdytoju sudarant apsaugos sutartis dėl veiklos apribojimų, konkrečių žemės, miško ir vandens telkinio naudojimo sąlygų.
+Straipsnio dalies pakeitimai:
+[Nr. XV-220](../../pakeitimai/2025/XV-220.md), 2025-05-22, paskelbta TAR 2025-05-28, i. k. 2025-09421
 
 9. Privačios žemės savininkui sudarius terminuotą 30 metų apsaugos sutartį dėl privačios saugomos vietovės nustatymo prioritetiniuose plotuose, nustatytuose šio įstatymo 10 straipsnyje nustatyta tvarka, išmokama 50 procentų vienkartinės kompensacijos, apskaičiuotos vadovaujantis šio straipsnio 2 dalies nuostatomis.
 
@@ -1194,3 +1203,8 @@ Lietuvos Respublikos saugomų teritorijų įstatymo Nr. I-301 pakeitimo įstatym
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2842](../../pakeitimai/2024/XIV-2350.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12153
 Lietuvos Respublikos saugomų teritorijų įstatymo Nr. I-301 pakeitimo įstatymo Nr. XIV-2350 1 ir 2 straipsnių pakeitimo įstatymas
+
+24.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-220](../../pakeitimai/2025/XV-220.md), 2025-05-22, paskelbta TAR 2025-05-28, i. k. 2025-09421
+Lietuvos Respublikos saugomų teritorijų įstatymo Nr. I-301 34 straipsnio pakeitimo įstatymas
