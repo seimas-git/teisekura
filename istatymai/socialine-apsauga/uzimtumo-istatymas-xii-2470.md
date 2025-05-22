@@ -2380,3 +2380,8 @@ Lietuvos Respublikos užimtumo įstatymo Nr. XII-2470 56 straipsnio pakeitimo į
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-3158](../../pakeitimai/2024/XIV-2651--2024-12-01.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20393
 Lietuvos Respublikos užimtumo įstatymo Nr. XII-2470 30-1 straipsnio pakeitimo įstatymas
+
+43.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-219](../../pakeitimai/2025/XV-219.md), 2025-05-22, paskelbta TAR 2025-05-28, i. k. 2025-09419
+Lietuvos Respublikos užimtumo įstatymo Nr. XII-2470 1, 12, 16, 20, 22, 24, 28, 29, 30, 31, 36, 37, 38, 39-1, 40, 44, 46, 47, 48, 48-1 straipsnių ir priedo pakeitimo ir Įstatymo papildymo 39-2, 39-3 ir 48-2 straipsniais įstatymo Nr. XIV-1106 25 straipsnio pakeitimo įstatymas
