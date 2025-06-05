@@ -39,10 +39,11 @@ BENDROSIOS NUOSTATOS
 
 6. Specialiosios muitinės priemonės – muitinės ginkluotėje esamos lazdos, antrankiai, surišimo priemonės, transporto priverstinio sustabdymo ir kitos įstatymais leidžiamos priemonės.
 
-7. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Reglamente (ES) Nr. 952/2013, Reglamente (ES) 2015/2446 su paskutiniais pakeitimais, padarytais Reglamentu (ES) 2016/341, (toliau – Reglamentas (ES) 2015/2446), Reglamente (ES) 2015/2447, Lietuvos Respublikos mokesčių administravimo įstatyme, Lietuvos Respublikos vidaus tarnybos statute, Lietuvos Respublikos valstybės ir tarnybos paslapčių įstatyme, Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatyme ir Lietuvos Respublikos ginklų ir šaudmenų kontrolės įstatyme.
+7. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Reglamente (ES) Nr. 952/2013, Reglamente (ES) 2015/2446, Reglamente (ES) 2015/2447, Lietuvos Respublikos mokesčių administravimo įstatyme, Lietuvos Respublikos vidaus tarnybos statute, Lietuvos Respublikos valstybės ir tarnybos paslapčių įstatyme, Lietuvos Respublikos diplomatinės tarnybos įstatyme, Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatyme ir Lietuvos Respublikos ginklų ir šaudmenų kontrolės įstatyme.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1384](../../pakeitimai/2018/XIII-1384.md), 2018-06-29, paskelbta TAR 2018-07-16, i. k. 2018-12052
 [Nr. XIV-3140](../../pakeitimai/2024/XIV-3140.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20378
+[Nr. XV-249](../../pakeitimai/2025/XV-249.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11018
 
 4 straipsnis. Muitinės įgyvendinami teisės aktai
 
@@ -712,9 +713,15 @@ PREKIŲ ĮVEŽIMAS Į SĄJUNGOS MUITŲ TERITORIJĄ IR IŠVEŽIMAS IŠ JOS PER LI
 
 3) Valstybės sienos apsaugos tarnybos prie Lietuvos Respublikos vidaus reikalų ministerijos ir Lietuvos policijos transporto priemonėms, kai jos naudojamos šių institucijų pareigūnų tarnybinėms pareigoms vykdyti;
 
-4) Lietuvos Respublikoje esančių diplomatinių ar konsulinių atstovybių naudojamoms transporto priemonėms.
+4) Lietuvos Respublikoje esančių diplomatinių ar konsulinių atstovybių naudojamoms transporto priemonėms;
 
-3. Iš šio straipsnio 2 dalyje nurodytų transporto priemonių Lietuvos Respublikos teritorijoje iškraunamoms prekėms muitinės priežiūra taikoma įprasta tvarka.
+5) Lietuvos Respublikos diplomatiniam paštui.
+Papildyta straipsnio punktu:
+[Nr. XV-249](../../pakeitimai/2025/XV-249.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11018
+
+3. Iš šio straipsnio 2 dalies 1–4 punktuose nurodytų transporto priemonių Lietuvos Respublikos teritorijoje iškraunamoms prekėms muitinės priežiūra taikoma įprasta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-249](../../pakeitimai/2025/XV-249.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11018
 
 47 straipsnis. Prekių pristatymas į tinkamą vietą
 
@@ -991,3 +998,8 @@ Lietuvos Respublikos muitinės įstatymo Nr. IX-2183 16 straipsnio pakeitimo įs
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-3140](../../pakeitimai/2024/XIV-3140.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20378
 Lietuvos Respublikos muitinės įstatymo Nr. IX-2183 3, 22 ir 23 straipsnių pakeitimo įstatymas
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-249](../../pakeitimai/2025/XV-249.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11018
+Lietuvos Respublikos muitinės įstatymo Nr. IX-2183 3 ir 46 straipsnių pakeitimo įstatymas
