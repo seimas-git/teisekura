@@ -111,17 +111,30 @@ Papildyta straipsnio dalimi:
 
 15. Energijos ištekliai – gamtiniai ištekliai ir (ar) jų perdirbimo produktai, naudojami energijai gaminti ar transporto sektoriuje.
 
+151. Energijos nepriteklius – namų ūkio padėtis, kai stokojama galimybių pasinaudoti pagrindinėmis energetikos paslaugomis, kuriomis užtikrinamas įprastas patogumo, gyvenimo ir sveikatos lygis, įskaitant tinkamą šilumos, karšto vandens ir vėsumos tiekimą, apšvietimą ir buitiniams prietaisams būtiną elektros energiją, ir kai tokia padėtis susidaro dėl to, kad pastatas, kuriame yra namų ūkis, neatitinka nustatytų minimalių pastato statybos metų, energinio naudingumo, higienos reikalavimų ir (ar) namų ūkio pajamos neatitinka nustatytų namų ūkio pajamų reikalavimų.
+Papildyta straipsnio dalimi:
+[Nr. XV-238](../../pakeitimai/2025/XV-238.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11006
+
+152. Energijos nepriteklių patiriantis asmuo – asmuo, kurio namų ūkyje susiduriama su energijos nepritekliumi.
+Papildyta straipsnio dalimi:
+[Nr. XV-238](../../pakeitimai/2025/XV-238.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11006
+
 16. Energijos perdavimas – energijos persiuntimas perdavimo tinklais arba perdavimo sistemomis (magistraliniais dujotiekiais).
 
 17. Energijos skirstymas – energijos persiuntimas skirstomaisiais tinklais arba skirstymo sistemomis (skirstomaisiais dujotiekiais).
+
+171. Energijos tiekėjas – asmuo, turintis teisę parduoti ir (ar) perparduoti energiją energijos vartotojams.
+Papildyta straipsnio dalimi:
+[Nr. XV-238](../../pakeitimai/2025/XV-238.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11006
 
 18. Energijos tiekimas – energijos pardavimas ir (ar) perpardavimas vartotojams.
 
 19. Energijos tranzitas – energijos ir (ar) energijos išteklių persiuntimas, kai vienoje valstybėje esanti energija ar energijos ištekliai perduodami energijos ar energijos išteklių gavėjui, esančiam kitoje valstybėje, pasinaudojant tarpinės trečiosios šalies (ar trečiųjų šalių) perdavimo tinklais arba perdavimo sistemomis (magistraliniais dujotiekiais).
 
-20. Energijos vartojimo auditas – procedūra, kurios metu nustatomos ir įvertinamos energijos išteklių ir (ar) energijos sąnaudos pastatuose, transporto priemonėse, įrenginiuose ir technologiniams procesams arba bendros energijos išteklių ir (ar) energijos sąnaudos, reikalingos teikiant viešąsias ar privačias paslaugas, parenkamos ir ekonomiškai pagrindžiamos energijos išteklių ir (ar) energijos taupymo priemonės ir pateikiama ataskaita energijos vartojimo audito užsakovui.
+20. Energijos vartojimo auditas – procedūra, kurios metu nustatomos ir įvertinamos energijos išteklių ir (ar) energijos sąnaudos pastatuose, transporto priemonėse, įrenginiuose ir technologiniams procesams arba bendros energijos išteklių ir (ar) energijos sąnaudos, reikalingos teikiant viešąsias ar privačias paslaugas, parenkamos ir ekonomiškai pagrindžiamos energijos išteklių ir (ar) energijos taupymo priemonės, įvertinamas ekonomiškai efektyvaus atsinaujinančiųjų išteklių energijos naudojimo arba gamybos potencialas ir pateikiama ataskaita energijos vartojimo audito užsakovui.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2703](../../pakeitimai/2016/XII-2703.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26482
+[Nr. XV-238](../../pakeitimai/2025/XV-238.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11006
 
 21. Energijos vartotojas (toliau – vartotojas) – asmuo, kurio įrenginiai yra prijungti prie energetikos įmonių valdomų energetikos objektų ir kuris perka energiją vartojimo tikslams.
 
@@ -264,11 +277,12 @@ Straipsnio dalies numeracijos pakeitimas:
 Papildyta straipsnio dalimi:
 [Nr. XV-310](../../pakeitimai/2025/XV-310.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11979
 
-45. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos buhalterinės apskaitos įstatyme, Lietuvos Respublikos civiliniame kodekse, Lietuvos Respublikos elektroninių ryšių įstatyme, Lietuvos Respublikos elektros energetikos įstatyme, Lietuvos Respublikos gamtinių dujų įstatyme, Lietuvos Respublikos įmonių finansinės atskaitomybės įstatyme, Lietuvos Respublikos krizių valdymo ir civilinės saugos įstatyme, Lietuvos Respublikos metrologijos įstatyme, Lietuvos Respublikos pelno mokesčio įstatyme, Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatyme, Lietuvos Respublikos statybos įstatyme, Lietuvos Respublikos valstybės kontrolės įstatyme ir Europos Sąjungos reglamentuose, reglamentuojančiuose energetikos sektorių veiklą.
+45. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos civiliniame kodekse, Lietuvos Respublikos elektroninių ryšių įstatyme, Lietuvos Respublikos elektros energetikos įstatyme, Lietuvos Respublikos finansinės apskaitos įstatyme, Lietuvos Respublikos gamtinių dujų įstatyme, Lietuvos Respublikos įmonių ir įmonių grupių atskaitomybės įstatyme, Lietuvos Respublikos krizių valdymo ir civilinės saugos įstatyme, Lietuvos Respublikos metrologijos įstatyme, Lietuvos Respublikos pelno mokesčio įstatyme, Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatyme, Lietuvos Respublikos statybos įstatyme, Lietuvos Respublikos valstybės kontrolės įstatyme ir Europos Sąjungos reglamentuose, reglamentuojančiuose energetikos sektorių veiklą.
 Papildyta straipsnio dalimi:
 [Nr. XIV-630](../../pakeitimai/2021/XIV-630.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24222
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1645](../../pakeitimai/2022/XIV-1645.md), 2022-12-08, paskelbta TAR 2022-12-23, i. k. 2022-26592
+[Nr. XV-238](../../pakeitimai/2025/XV-238.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11006
 
 Straipsnio pakeitimai:
 [Nr. XII-382](../../pakeitimai/2013/XII-382.md), 2013-06-18, Žin., 2013, Nr. 68-3414 (2013-06-28)
@@ -701,6 +715,10 @@ Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-630](../../pakeitimai/2021/XIV-630.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24222
 [Nr. XIV-2840](../../pakeitimai/2024/XIV-2840.md), 2024-06-25, paskelbta TAR 2024-07-05, i. k. 2024-12635
 
+111. Taryba, vykdydama šio straipsnio 11 dalyje, Elektros energetikos įstatymo 9 straipsnio 3 ir 4 dalyse ir Gamtinių dujų įstatymo 7 straipsnio 1 ir 2 dalyse įtvirtintas funkcijas ir pareigas, susijusias su jos sprendimais dėl gamtinių dujų ir elektros energijos infrastruktūros, įskaitant sprendimus dėl kainų ir tarifų, taiko energijos efektyvumo didinimo pirmumo principą. Be to, Taryba įvertina, ar reguliuojamojoje veikloje efektyviai patiriamos sąnaudos, taip pat atsižvelgia į sistemos efektyvumą tinkluose, tiekimo saugumą, rinkos integraciją, kartu užtikrindama Europos Sąjungos klimato srities tikslus ir tvarumą, kaip nustatyta 2019 m. birželio 5 d. Europos Parlamento ir Tarybos reglamento (ES) 2019/943 18 straipsnyje ir 2024 m. birželio 13 d. Europos Parlamento ir Tarybos reglamento (ES) 2024/1789 17 straipsnyje.
+Papildyta straipsnio dalimi:
+[Nr. XV-238](../../pakeitimai/2025/XV-238.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11006
+
 12. Taryba turi teisę visas arba dalį savo funkcijų, nustatytų šio straipsnio 11 dalies 21 ir 30 punktuose, pavesti vykdyti Tarybos pirmininkui arba Tarybos nariui. Taryba turi teisę dalį šio straipsnio 11 dalies 71 punkte nustatytų Tarybos funkcijų, susijusių su energetikos veiklos leidimų keitimu, leidimų galiojimo sustabdymu ir galiojimo sustabdymo panaikinimu, pavesti vykdyti Tarybos pirmininkui arba Tarybos nariui. Taryba turi teisę visas arba dalį Tarybos funkcijų, nustatytų šio straipsnio 11 dalies 20 punkte, susijusių su energetikos objektų, energetikos įrenginių ir vartotojų energetikos įrenginių įrengimo, eksploatavimo, techninės saugos, energijos ir energijos išteklių gamybos, perdavimo, skirstymo, tiekimo patikimumo patikrinimais, 22 punkte, 23 punkte, išskyrus funkcijas, susijusias su energetikos objektų, įrenginių avarijų ir darbo sutrikimais, 24 punkte, pavesti vykdyti Tarybos administracijos valstybės tarnautojui. Taryba turi teisę panaikinti ar pakeisti Tarybos administracijos valstybės tarnautojo priimtus teisėtus sprendimus, susijusius su šioje dalyje nurodytų funkcijų, pavestų Tarybos administracijos valstybės tarnautojui, atlikimu.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-3138](../../pakeitimai/2020/XIII-3138.md), 2020-06-25, paskelbta TAR 2020-06-30, i. k. 2020-14375
@@ -722,9 +740,11 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1587](../../pakeitimai/2022/XIII-3138--2024-01-01.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25148
 
-15. Tarybos strateginio veiklos plano projektas skelbiamas viešai teisės aktų nustatyta tvarka. Pasibaigus kalendoriniams metams, Taryba per keturis mėnesius parengia praėjusių metų veiklos ataskaitą, kurioje pateikiami strateginio veiklos plano įgyvendinimo rezultatai, nurodomi veiksmai, kurių imtasi šiame įstatyme ir kituose įstatymuose Tarybai priskirtoms funkcijoms atlikti, pasiekti rezultatai, ir ją pateikia Respublikos Prezidentui, Seimui, Vyriausybei, o per šešis mėnesius šios ataskaitos dalis, skirtas gamtinių dujų ir elektros energetikos sektoriams, kaip nustatyta Direktyvos (ES) 2009/73/EB 41 straipsnyje ir Direktyvos (ES) 2019/944 59 straipsnyje, – Europos Komisijai ir Europos Sąjungos Energetikos reguliavimo institucijų bendradarbiavimo agentūrai (ACER), veikiančiai pagal Reglamentą (ES) 2019/942 (toliau – Energetikos reguliavimo institucijų bendradarbiavimo agentūra). Veiklos ataskaitoje Taryba taip pat nurodo veiksmus, kurių imtasi šiame įstatyme ir kituose įstatymuose Tarybai priskirtoms funkcijoms atlikti, ir pasiektus rezultatus. Taryba ataskaitą paskelbia savo interneto svetainėje. Tarybos finansinį ir veiklos auditą atlieka Lietuvos Respublikos valstybės kontrolė.
+15. Tarybos strateginio veiklos plano projektas ir strateginis veiklos planas skelbiami viešai teisės aktų nustatyta tvarka. Pasibaigus kalendoriniams metams, Taryba per keturis mėnesius parengia praėjusių metų veiklos ataskaitą, kurioje pateikiami strateginio veiklos plano įgyvendinimo rezultatai, nurodomi veiksmai, kurių imtasi šiame įstatyme ir kituose įstatymuose Tarybai priskirtoms funkcijoms atlikti, pasiekti rezultatai, ir ją pateikia Respublikos Prezidentui, Seimui, Vyriausybei, o per šešis mėnesius šios ataskaitos dalis, skirtas gamtinių dujų ir elektros energetikos sektoriams, kaip nustatyta Gamtinių dujų įstatymo 7 straipsnio 2 dalies 5 punkte ir Direktyvos (ES) 2019/944 59 straipsnyje, – Europos Komisijai ir Europos Sąjungos Energetikos reguliavimo institucijų bendradarbiavimo agentūrai (ACER), veikiančiai pagal Reglamentą (ES) 2019/942, (toliau – Energetikos reguliavimo institucijų bendradarbiavimo agentūra). Veiklos ataskaitoje Taryba taip pat nurodo veiksmus, kurių imtasi šiame įstatyme ir kituose įstatymuose Tarybai priskirtoms funkcijoms atlikti, ir pasiektus rezultatus, atskiroje veiklos ataskaitos struktūrinėje dalyje nurodo pažangą, padarytą didinant energijos vartojimo efektyvumą, kiek tai susiję su elektros tinklų ir gamtinių dujų sistemų eksploatavimu, įvertina bendrą energijos vartojimo efektyvumą eksploatuojant elektros tinklus ir gamtinių dujų sistemas, nurodo perdavimo sistemos ir skirstomųjų tinklų operatorių įgyvendintas priemones ir, jeigu turi rekomendacijų, perdavimo sistemos ir skirstomųjų tinklų operatoriams pateikia energijos vartojimo efektyvumo didinimo rekomendacijas, įskaitant ekonomiškai efektyvias alternatyvas, kaip sumažinti maksimalias elektros tinklų ir gamtinių dujų sistemų apkrovas ir bendrą elektros energijos ir gamtinių dujų suvartojimą. Taryba ataskaitą paskelbia savo interneto svetainėje. Tarybos finansinį ir veiklos auditą atlieka Lietuvos Respublikos valstybės kontrolė.
+
 Straipsnio dalies pakeitimai:
 [Nr. XIV-630](../../pakeitimai/2021/XIV-630.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24222
+[Nr. XV-238](../../pakeitimai/2025/XV-238.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11006
 
 16. Tarybos veiklą užtikrina Tarybos administracija. Tarybos administracijos struktūrą, administracijos padalinių nuostatus, pareigybių sąrašus ir pareigybių aprašymus tvirtina Tarybos pirmininkas.
 
@@ -2140,36 +2160,35 @@ priedas
 
 ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
-1. 1992 m. gegužės 21 d. Tarybos direktyva 92/42/EEB dėl naudingumo koeficiento reikalavimų naujiems karšto vandens katilams, deginantiems skystąjį arba dujinį kurą, su paskutiniais pakeitimais, padarytais 2008 m. kovo 11 d. Europos Parlamento ir Tarybos direktyva 2007/28/EB, iš dalies keičiančia Direktyvą 2005/32/EB, nustatančią ekologinio projektavimo reikalavimų energiją vartojantiems gaminiams nustatymo sistemą, taip pat Tarybos direktyvą 92/42/EEB bei direktyvų 96/57/EB ir 2000/55/EB nuostatas, susijusias su Komisijai suteiktais įgyvendinimo įgaliojimais.
+1. 1992 m. gegužės 21 d. Tarybos direktyva 92/42/EEB dėl naudingumo koeficiento reikalavimų naujiems karšto vandens katilams, deginantiems skystąjį arba dujinį kurą, su paskutiniais pakeitimais, padarytais 2013 m. rugpjūčio 2 d. Komisijos reglamentu (ES) Nr. 813/2013.
 
-2. 2009 m. kovo 18 d. Komisijos reglamentas (EB) Nr. 245/2009, kuriuo įgyvendinama Europos Parlamento ir Tarybos direktyva 2005/32/EB, nustatant liuminescencinių lempų su įmontuotu balastiniu įtaisu, didelio intensyvumo išlydžio lempų, balastinių įtaisų ir tas lempas naudoti pritaikytų šviestuvų ekologinio projektavimo reikalavimus, ir kuriuo panaikinama Europos Parlamento ir Tarybos direktyva 2000/55/EB, su paskutiniais pakeitimais, padarytais 2010 m. balandžio 21 d. Komisijos reglamentu (ES) Nr. 347/2010, kuriuo iš dalies keičiamas Komisijos reglamentas (EB) Nr. 245/2009 dėl liuminescencinių lempų be įmontuoto balastinio įtaiso, didelio intensyvumo išlydžio lempų, balastinių įtaisų ir tas lempas naudoti pritaikytų šviestuvų ekologinio projektavimo reikalavimų.
+2. 2009 m. liepos 13 d. Europos Parlamento ir Tarybos direktyva 2009/73/EB dėl gamtinių dujų vidaus rinkos bendrųjų taisyklių, panaikinanti Direktyvą 2003/55/EB, su paskutiniais pakeitimais, padarytais 2022 m. gegužės 30 d. Europos Parlamento ir Tarybos reglamentu (ES) 2022/869.
 
-3. 2009 m. balandžio 23 d. Europos Parlamento ir Tarybos direktyva 2009/28/EB dėl skatinimo naudoti atsinaujinančių išteklių energiją, iš dalies keičianti bei vėliau panaikinanti direktyvas 2001/77/EB ir 2003/30/EB.
+3. 2010 m. gegužės 19 d. Europos Parlamento ir Tarybos direktyva 2010/31/ES dėl pastatų energinio naudingumo su paskutiniais pakeitimais, padarytais 2018 m. gruodžio 11 d. Europos Parlamento ir Tarybos reglamentu (ES) 2018/1999.
 
-4. 2009 m. liepos 13 d. Europos Parlamento ir Tarybos direktyva 2009/73/EB dėl gamtinių dujų vidaus rinkos bendrųjų taisyklių, panaikinanti Direktyvą 2003/55/EB.
+4. 2011 m. spalio 25 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 1227/2011 dėl didmeninės energijos rinkos vientisumo ir skaidrumo su paskutiniais pakeitimais, padarytais 2024 m. balandžio 11 d. Europos Parlamento ir Tarybos reglamentu (ES) 2024/1106.
 
-5. 2009 m. liepos 13 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 715/2009 dėl teisės naudotis gamtinių dujų perdavimo tinklais sąlygų, panaikinantis Reglamentą (EB) Nr. 1775/2005, su paskutiniais pakeitimais, padarytais 2009 m. liepos 13 d. Europos Parlamento ir Tarybos reglamentu (EB) Nr. 715/2009 dėl teisės naudotis gamtinių dujų perdavimo tinklais sąlygų, panaikinančiu Reglamentą (EB) Nr. 1775/2005.
+5. 2018 m. gruodžio 11 d. Europos Parlamento ir Tarybos direktyva (ES) 2018/2001 dėl skatinimo naudoti atsinaujinančiųjų išteklių energiją su paskutiniais pakeitimais, padarytais 2024 m. birželio 13 d. Europos Parlamento ir Tarybos direktyva (ES) 2024/1711.
 
-6. 2009 m. liepos 22 d. Komisijos reglamentas (EB) Nr. 643/2009, kuriuo įgyvendinant Europos Parlamento ir Tarybos direktyvą 2005/32/EB nustatomi buitinių šaldymo aparatų ekologinio projektavimo reikalavimai, su paskutiniais pakeitimais, padarytais 2009 m. liepos 22 d. Komisijos reglamentu (EB) Nr. 643/2009, kuriuo įgyvendinant Europos Parlamento ir Tarybos direktyvą 2005/32/EB nustatomi buitinių šaldymo aparatų ekologinio projektavimo reikalavimai.
+6. 2019 m. birželio 5 d. Europos Parlamento ir Tarybos reglamentas (ES) 2019/942, kuriuo įsteigiama Europos Sąjungos energetikos reguliavimo institucijų bendradarbiavimo agentūra, su paskutiniais pakeitimais, padarytais 2024 m. birželio 13 d. Europos Parlamento ir Tarybos reglamentu (ES) Nr. 2024/1787.
 
-7. 2010 m. gegužės 19 d. Europos Parlamento ir Tarybos direktyva 2010/31/ES dėl pastatų energinio naudingumo.
+7. 2019 m. birželio 5 d. Europos Parlamento ir Tarybos reglamentas (ES) 2019/943 dėl elektros energijos vidaus rinkos su paskutiniais pakeitimais, padarytais 2024 m. birželio 13 d. Europos Parlamento ir Tarybos reglamentu (ES) 2024/1747.
 
-8. 2011 m. spalio 25 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 1227/2011 dėl didmeninės energijos rinkos vientisumo ir skaidrumo.
+8. 2019 m. birželio 5 d. Europos Parlamento ir Tarybos direktyva (ES) 2019/944 dėl elektros energijos vidaus rinkos bendrųjų taisyklių, kuria iš dalies keičiama Direktyva 2012/27/ES, su paskutiniais pakeitimais, padarytais 2024 m. birželio 13 d. Europos Parlamento ir Tarybos direktyva (ES) 2024/1711.
 
-9. 2012 m. spalio 25 d. Europos Parlamento ir Tarybos direktyva 2012/27/ES dėl energijos vartojimo efektyvumo, kuria iš dalies keičiamos direktyvos 2009/125/EB ir 2010/30/ES bei kuria panaikinamos direktyvos 2004/8/EB ir 2006/32/EB.
+9. 2019 m. spalio 1 d. Komisijos reglamentas (ES) 2019/2019, kuriuo pagal Europos Parlamento ir Tarybos direktyvą 2009/125/EB nustatomi šaldymo aparatų ekologinio projektavimo reikalavimai ir panaikinamas Komisijos reglamentas (EB) 643/2009, su paskutiniais pakeitimais, padarytais 2021 m. vasario 23 d. Komisijos reglamentu (ES) 2021/341.
 
-10. 2019 m. birželio 5 d. Europos Parlamento ir Tarybos reglamentas (ES) 2019/942, kuriuo įsteigiama Europos Sąjungos energetikos reguliavimo institucijų bendradarbiavimo agentūra.
+10. 2019 m. spalio 1 d. Komisijos reglamentas (ES) 2019/2020, kuriuo pagal Europos Parlamento ir Tarybos direktyvą 2009/125/EB nustatomi šviesos šaltinių ir atskirų valdymo įtaisų ekologinio projektavimo reikalavimai ir panaikinami Komisijos reglamentai (EB) Nr. 244/2009, (EB) Nr. 245/2009 ir (ES) Nr. 1194/2012, su paskutiniais pakeitimais, padarytais 2021 m. vasario 23 d. Komisijos reglamentu (ES) 2021/341.
 
-11. 2019 m. birželio 5 d. Europos Parlamento ir Tarybos reglamentas (ES) 2019/943 dėl elektros energijos vidaus rinkos.
+11. 2023 m. rugsėjo 13 d. Europos Parlamento ir Tarybos direktyva (ES) 2023/1791 dėl energijos vartojimo efektyvumo, kuria iš dalies keičiamas Reglamentas (ES) 2023/955.
 
-12. 2019 m. birželio 5 d. Europos Parlamento ir Tarybos direktyva (ES) 2019/944 dėl elektros energijos vidaus rinkos bendrųjų taisyklių, kuria iš dalies keičiama Direktyva 2012/27/ES.
+12. 2024 m. birželio 13 d. Europos Parlamento ir Tarybos reglamentas (ES) 2024/1789 dėl dujų iš atsinaujinančiųjų išteklių, gamtinių dujų ir vandenilio vidaus rinkų, kuriuo iš dalies keičiami reglamentai (ES) Nr. 1227/2011, (ES) 2017/1938, (ES) 2019/942 bei (ES) 2022/869 ir Sprendimas (ES) 2017/684 bei panaikinamas Reglamentas (EB) Nr. 715/2009.
 
-13. 2023 m. spalio 18 d. Europos Parlamento ir Tarybos direktyva (ES) 2023/2413, kuria iš dalies keičiami Direktyva (ES) 2018/2001, Reglamentas (ES) 2018/1999 ir Direktyva 98/70/EB, kiek tai susiję su skatinimu naudoti atsinaujinančiųjų išteklių energiją, ir panaikinama Tarybos direktyva (ES) 2015/652.
-Papildyta punktu:
-[Nr. XV-332](../../pakeitimai/2025/XV-332.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11992
+____________________
 
 Priedo pakeitimai:
 [Nr. XIV-630](../../pakeitimai/2021/XIV-630.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24222
+[Nr. XV-238](../../pakeitimai/2025/XV-238.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11006
 
 Pakeitimai:
 
@@ -2437,3 +2456,8 @@ Lietuvos Respublikos energetikos įstatymo Nr. IX-884 2, 8, 24-1, 24-2, 25, 26, 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-332](../../pakeitimai/2025/XV-332.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11992
 Lietuvos Respublikos energetikos įstatymo Nr. IX-884 2, 5, 13, 13-1, 15, 33 ir 37 straipsnių ir priedo pakeitimo įstatymas
+
+39.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-238](../../pakeitimai/2025/XV-238.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11006
+Lietuvos Respublikos energetikos įstatymo Nr. IX-884 2, 8 straipsnių ir priedo pakeitimo įstatymas
