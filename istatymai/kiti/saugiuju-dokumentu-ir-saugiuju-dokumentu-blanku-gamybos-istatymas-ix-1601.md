@@ -180,7 +180,9 @@ TECHNOLOGINĖS APSAUGOS PRIEMONĖS, LYGIAI IR POLYGIAI
 
 5. Komisijos sprendimai skelbiami leidinio „Valstybės žinios“ priede „Informaciniai pranešimai“.
 
-6. Komisiją sudaro 7 nariai – po vieną atstovą iš Tarnybos, Asmens dokumentų išrašymo centro prie Vidaus reikalų ministerijos, Finansų ministerijos, Lietuvos Respublikos užsienio reikalų ministerijos, Lietuvos Respublikos valstybės saugumo departamento, Lietuvos teismo ekspertizės centro ir Lietuvos policijos kriminalistinių tyrimų centro. Komisijos personalinę sudėtį, pirmininką ir darbo reglamentą tvirtina Lietuvos Respublikos Vyriausybė ar jos įgaliota institucija.
+6. Komisiją sudaro 6 nariai – po vieną atstovą iš Tarnybos, Migracijos departamento prie Lietuvos Respublikos vidaus reikalų ministerijos, Finansų ministerijos, Lietuvos Respublikos užsienio reikalų ministerijos, Lietuvos teismo ekspertizės centro ir Policijos departamento prie Lietuvos Respublikos vidaus reikalų ministerijos. Komisijos personalinę sudėtį, pirmininką ir darbo reglamentą tvirtina Lietuvos Respublikos Vyriausybė ar jos įgaliota institucija.
+Straipsnio dalies pakeitimai:
+[Nr. XV-246](../../pakeitimai/2025/XV-246.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11014
 
 7. Komisijos posėdžiuose privalo dalyvauti tvirtinančios įstaigos atstovas. Prireikus į Komisijos posėdžius gali būti kviečiami ir kitų institucijų atstovai, nepriklausomi ekspertai.
 
@@ -386,3 +388,8 @@ Lietuvos Respublikos saugiųjų dokumentų ir saugiųjų dokumentų blankų gamy
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2378](../../pakeitimai/2016/XII-2378.md), 2016-05-19, paskelbta TAR 2016-06-02, i. k. 2016-14739
 Lietuvos Respublikos saugiųjų dokumentų ir saugiųjų dokumentų blankų gamybos įstatymo Nr. IX-1601 3 ir 20 straipsnių pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-246](../../pakeitimai/2025/XV-246.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11014
+Lietuvos Respublikos saugiųjų dokumentų ir saugiųjų dokumentų blankų gamybos įstatymo Nr. IX-1601 6 straipsnio pakeitimo įstatymas
