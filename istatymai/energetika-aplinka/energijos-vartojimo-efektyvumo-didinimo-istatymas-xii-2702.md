@@ -249,6 +249,31 @@ Straipsnio dalies pakeitimai:
 
 3. Asmuo atliktą įrenginio kaštų ir naudos analizę privalo pateikti Energetikos ministerijai ir gauti pritarimą dėl jos atitikties Vyriausybės nustatytai tvarkai prieš pateikdamas prašymą jam išduoti statybą leidžiantį dokumentą.
 
+121 straipsnis. Energijos geografinė informacinė sistema
+
+1. Energijos geografinė informacinė sistema (toliau – ENERGIS) yra valstybės informacinė sistema, skirta nacionaliniam šildymo ir vėsinimo potencialui identifikuoti ir išnaudoti.
+
+2. Pagrindinis ENERGIS tikslas – informacinių technologijų priemonėmis centralizuotai valdyti Lietuvos energetikos rodiklių duomenis, susijusius su energijos gamybos infrastruktūra, jos ekonomiškai pagrįstu efektyviu plėtros potencialu, atsižvelgiant į energijos suvartojimo kitimą savivaldybių teritorijose ar jų dalyse.
+
+3. ENERGIS duomenų teikėjai energetikos ministro nustatyta tvarka ENERGIS tvarkytojui privalo neatlygintinai pateikti informaciją, reikalingą tinkamam ENERGIS funkcionavimui:
+
+1) Adresų registro, Nekilnojamojo turto kadastro ir Nekilnojamojo turto registro tvarkytojas – informaciją apie pastatus iš Adresų registro, Nekilnojamojo turto kadastro ir Nekilnojamojo turto registro;
+
+2) Lietuvos Respublikos aplinkos ministerija arba aplinkos ministro įgaliota institucija ar įstaiga – informaciją iš kuro ir iš kurą deginančio įrenginio į aplinkos orą išmetamų teršalų kiekio apskaitos ataskaitų ir aplinkos oro apsaugos metinių ataskaitų, informaciją apie pastatų energinio naudingumo sertifikatus iš Pastatų energinio naudingumo sertifikatų ir pastatų energinio naudingumo sertifikavimo ekspertų informacinės sistemos;
+
+3) elektros energijos skirstomųjų tinklų operatorius, aptarnaujantis daugiau kaip 100 000 vartotojų, ir gamtinių dujų skirstymo sistemos operatorius, aptarnaujantis daugiau kaip 100 000 vartotojų, – informaciją apie elektros ir gamtinių dujų suvartojimą, gaminančius ir nutolusius gaminančius vartotojus;
+
+4) gamtinių dujų perdavimo sistemos operatorius ir gamtinių dujų skirstymo sistemos operatorius, aptarnaujantis daugiau kaip 100 000 vartotojų, – informaciją apie biometano gamybos įrenginius ar objektus;
+
+5) savivaldybių administracijos – informaciją apie savivaldybės teritorijoje esančias centralizuoto aprūpinimo šiluma zonas;
+
+6) šilumos tiekėjai – informaciją apie šilumos suvartojimą pagal šilumos vartotojų objektus;
+
+7) Valstybinė energetikos reguliavimo taryba (toliau – Taryba) – informaciją apie kintamas sąnaudas, faktiškai priskirtas šilumos reguliuojamų kainų paslaugai (produktui), šilumos generavimo techninius rodiklius, išduotus leidimus gaminti ir plėtoti elektros energijos gamybą, piliečių energetikos bendrijų statuso turėtojus, atsinaujinančių išteklių energijos bendrijų statuso turėtojus, pastatuose įrengtų šildymo sistemų ir kombinuotųjų šildymo ir vėdinimo sistemų bei oro kondicionavimo arba kombinuotųjų oro kondicionavimo ir vėdinimo sistemų atitikties energinio efektyvumo reikalavimams periodinius tikrinimus.
+
+Papildyta straipsniu:
+[Nr. XV-237](../../pakeitimai/2025/XV-237.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11005
+
 IV SKYRIUS
 ATSAKOMYBĖ UŽ ŠIO ĮSTATYMO PAŽEIDIMUS
 
@@ -256,9 +281,10 @@ ATSAKOMYBĖ UŽ ŠIO ĮSTATYMO PAŽEIDIMUS
 
 1. Asmenys, pažeidę šio įstatymo reikalavimus, atsako šio ir kitų Lietuvos Respublikos įstatymų nustatyta tvarka.
 
-2. Šio įstatymo pažeidimų nagrinėjimo tvarką nustato šis įstatymas ir Valstybinės energetikos reguliavimo tarybos (toliau – Taryba) patvirtintos taisyklės.
+2. Šio įstatymo pažeidimų nagrinėjimo tvarką nustato šis įstatymas ir Tarybos patvirtintos taisyklės.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1976](../../pakeitimai/2019/XIII-1976.md), 2019-02-14, paskelbta TAR 2019-02-26, i. k. 2019-03183
+[Nr. XV-237](../../pakeitimai/2025/XV-237.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11005
 
 14 straipsnis. Šio įstatymo pažeidimus nagrinėjanti institucija
 
@@ -478,3 +504,8 @@ Lietuvos Respublikos energijos vartojimo efektyvumo didinimo įstatymo Nr. XII-2
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3015](../../pakeitimai/2020/XIII-3015.md), 2020-06-04, paskelbta TAR 2020-06-17, i. k. 2020-13232
 Lietuvos Respublikos energijos vartojimo efektyvumo didinimo įstatymo Nr. XII-2702 1, 3, 4, 5, 8, 11 straipsnių ir priedo pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-237](../../pakeitimai/2025/XV-237.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11005
+Lietuvos Respublikos energijos vartojimo efektyvumo didinimo įstatymo Nr. XII-2702 pakeitimo įstatymas
