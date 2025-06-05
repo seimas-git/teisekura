@@ -1339,7 +1339,9 @@ TEISĖS VALDYTI GELEŽINKELIŲ RIEDMENIS SUTEIKIMAS
 
 3. Fizinis asmuo, pageidaujantis gauti traukinio mašinisto pažymėjimą, privalo išklausyti pagal susisiekimo ministro nustatytus reikalavimus parengtą mokymų programą šio įstatymo 25 straipsnyje nustatyta tvarka pripažintuose traukinio mašinistų mokymo centruose vykdomus mokymus apie traukinio mašinisto darbo specifiką, jo darbą reglamentuojančius teisės aktus, traukinio mašinistui keliamus reikalavimus ir darbo tvarkos taisykles, geležinkelių transporto veiklą, geležinkelių transporto eismo saugos reikalavimus ir juos nustatančius teisės aktus, taikomus norminius techninius dokumentus, geležinkelių infrastruktūrą, ryšio priemonių traukiniuose naudojimą, traukinius, jų sandarą ir techninius reikalavimus, taikomus geležinkelių riedmenims, riziką, susijusią su geležinkelių transporto veikla, ir pagrindinius fizikos dėsnius, veikiančius geležinkelių riedmenis ir jų sudedamąsias dalis. Fizinius asmenis, pageidaujančius gauti traukinio mašinisto pažymėjimą ir išklausiusius šioje dalyje nurodytus mokymus, egzaminuoja šio įstatymo 26 straipsnyje nustatyta tvarka pripažinti traukinio mašinistų egzaminavimo centrai.
 
-4. Per 20 darbo dienų nuo prašymo ir kitų atitiktį šio straipsnio 1 dalyje nustatytiems reikalavimams patvirtinančių dokumentų gavimo dienos eismo saugos institucija išduoda traukinio mašinisto pažymėjimą ir pateikia Asmens dokumentų išrašymo centrui prie Vidaus reikalų ministerijos užsakymą išrašyti traukinio mašinisto pažymėjimą. Asmens dokumentų išrašymo centras prie Vidaus reikalų ministerijos išrašo traukinio mašinisto pažymėjimą per 10 darbo dienų nuo eismo saugos institucijos užsakymo gavimo. Šio dokumento originalą saugo traukinio mašinistas, kuriam jis išduotas.
+4. Eismo saugos institucija, gavusi prašymą ir kitus šio straipsnio 1 dalyje nustatytus reikalavimus patvirtinančius dokumentus ir juos įvertinusi, ne vėliau kaip per 8 darbo dienas pateikia Vyriausybės įgaliotai institucijai užsakymą išrašyti traukinio mašinisto pažymėjimą. Vyriausybės įgaliota institucija išrašo traukinio mašinisto pažymėjimą per 10 darbo dienų nuo eismo saugos institucijos užsakymo gavimo dienos ir jį pateikia eismo saugos institucijai. Eismo saugos institucija per ne ilgesnį kaip 20 darbo dienų terminą nuo prašymo ir kitų šio straipsnio 1 dalyje nustatytus reikalavimus patvirtinančių dokumentų gavimo dienos išrašytą traukinio mašinisto pažymėjimą išduoda traukinio mašinistui. Traukinio mašinisto pažymėjimo originalą saugo traukinio mašinistas, kuriam jis išduotas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-247](../../pakeitimai/2025/XV-247.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11015
 
 5. Traukinio mašinisto pažymėjimas galioja 10 metų, jeigu traukinio mašinistas atitinka šio straipsnio 1 dalyje nustatytus reikalavimus. Likus 20 darbo dienų iki traukinio mašinisto pažymėjimo galiojimo pabaigos, traukinio mašinistas gali pateikti eismo saugos institucijai prašymą pratęsti traukinio mašinisto pažymėjimo galiojimą. Traukinio mašinisto pažymėjimas pratęsiamas šio straipsnio 4 dalyje nustatyta tvarka. Pratęsiant traukinio mašinisto pažymėjimo galiojimą, traukinio mašinistas neturi dar kartą išklausyti mokymų ar išlaikyti egzamino traukinio mašinistų mokymo ir traukinio mašinistų egzaminavimo centruose.
 
@@ -1652,3 +1654,8 @@ Lietuvos Respublikos geležinkelių transporto eismo saugos įstatymo Nr. IX-190
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-3075](../../pakeitimai/2024/XIV-3075.md), 2024-11-07, paskelbta TAR 2024-11-18, i. k. 2024-20019
 Lietuvos Respublikos geležinkelių transporto eismo saugos įstatymo Nr. IX-1905 2, 3, 5, 6 straipsnių ir VI skyriaus pakeitimo įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-247](../../pakeitimai/2025/XV-247.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11015
+Lietuvos Respublikos geležinkelių transporto eismo saugos įstatymo Nr. IX-1905 32 straipsnio pakeitimo įstatymas
