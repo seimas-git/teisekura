@@ -89,11 +89,12 @@ Papildyta straipsnio dalimi:
 
 25. Sąvokos „išorės siena“, „vidaus siena“ ir „patikrinimai kertant sieną“ suprantamos taip, kaip jos apibrėžtos Reglamente (ES) Nr. 2016/399.
 
-26. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos asmens duomenų, tvarkomų nusikalstamų veikų prevencijos, tyrimo, atskleidimo ar baudžiamojo persekiojimo už jas, bausmių vykdymo arba nacionalinio saugumo ar gynybos tikslais, teisinės apsaugos įstatyme (toliau – Asmens duomenų, tvarkomų teisėsaugos ar nacionalinio saugumo tikslais, įstatymas), Lietuvos Respublikos civiliniame kodekse, Lietuvos Respublikos atliekų tvarkymo įstatyme, Lietuvos Respublikos aviacijos įstatyme, Lietuvos Respublikos cheminių medžiagų ir preparatų įstatyme, Lietuvos Respublikos krizių valdymo ir civilinės saugos įstatyme, Lietuvos Respublikos ginklų ir šaudmenų kontrolės įstatyme, Lietuvos Respublikos įstatyme „Dėl užsieniečių teisinės padėties“, Lietuvos Respublikos jūros aplinkos apsaugos įstatyme, Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatyme, Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatyme, Lietuvos Respublikos narkotinių ir psichotropinių medžiagų kontrolės įstatyme, Lietuvos Respublikos nuodingųjų medžiagų priežiūros įstatyme, Lietuvos Respublikos policijos įstatyme, Lietuvos Respublikos sprogmenų apyvartos kontrolės įstatyme, Lietuvos Respublikos saugios laivybos įstatyme, Lietuvos Respublikos vidaus tarnybos statute, Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatyme ir Reglamente (ES) Nr. 2016/399, 2016 m. balandžio 27 d. Europos Parlamento ir Tarybos reglamente (ES) 2016/679 dėl fizinių asmenų apsaugos tvarkant asmens duomenis ir dėl laisvo tokių duomenų judėjimo ir kuriuo panaikinama Direktyva 95/46/EB (Bendrajame duomenų apsaugos reglamente), 1951 m. Konvencijoje dėl pabėgėlių statuso, 1982 m. Jungtinių Tautų jūrų teisės konvencijoje.
+26. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos asmens duomenų, tvarkomų nusikalstamų veikų prevencijos, tyrimo, atskleidimo ar baudžiamojo persekiojimo už jas, bausmių vykdymo arba nacionalinio saugumo ar gynybos tikslais, teisinės apsaugos įstatyme (toliau – Asmens duomenų, tvarkomų teisėsaugos ar nacionalinio saugumo tikslais, įstatymas), Lietuvos Respublikos civiliniame kodekse, Lietuvos Respublikos atliekų tvarkymo įstatyme, Lietuvos Respublikos aviacijos įstatyme, Lietuvos Respublikos cheminių medžiagų ir preparatų įstatyme, Lietuvos Respublikos diplomatinės tarnybos įstatyme, Lietuvos Respublikos krizių valdymo ir civilinės saugos įstatyme, Lietuvos Respublikos ginklų ir šaudmenų kontrolės įstatyme, Lietuvos Respublikos įstatyme „Dėl užsieniečių teisinės padėties“, Lietuvos Respublikos jūros aplinkos apsaugos įstatyme, Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatyme, Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatyme, Lietuvos Respublikos narkotinių ir psichotropinių medžiagų kontrolės įstatyme, Lietuvos Respublikos nuodingųjų medžiagų priežiūros įstatyme, Lietuvos Respublikos policijos įstatyme, Lietuvos Respublikos sprogmenų apyvartos kontrolės įstatyme, Lietuvos Respublikos saugios laivybos įstatyme, Lietuvos Respublikos vidaus tarnybos statute, Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatyme ir Reglamente (ES) Nr. 2016/399, 2016 m. balandžio 27 d. Europos Parlamento ir Tarybos reglamente (ES) 2016/679 dėl fizinių asmenų apsaugos tvarkant asmens duomenis ir dėl laisvo tokių duomenų judėjimo ir kuriuo panaikinama Direktyva 95/46/EB (Bendrajame duomenų apsaugos reglamente), 1951 m. Konvencijoje dėl pabėgėlių statuso, 1982 m. Jungtinių Tautų jūrų teisės konvencijoje.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-891](../../pakeitimai/2022/XIV-891.md), 2022-01-11, paskelbta TAR 2022-01-19, i. k. 2022-00748
 [Nr. XIV-1891](../../pakeitimai/2023/XIV-1891.md), 2023-04-25, paskelbta TAR 2023-04-26, i. k. 2023-08044
 [Nr. XIV-3134](../../pakeitimai/2024/XIV-3134.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20373
+[Nr. XV-250](../../pakeitimai/2025/XV-250.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11020
 
 II SKYRIUS
 VALSTYBĖS SIENOS TEISINIS REŽIMAS
@@ -164,7 +165,9 @@ Straipsnio punkto pakeitimai:
 
 1) Lietuvos Respublikos ir užsienio valstybių oficialių delegacijų nariai;
 
-2) transporto priemonės, kuriomis vyksta asmenys, turintys diplomatinius pasus;
+2) transporto priemonės, kuriomis vyksta asmenys, turintys diplomatinius pasus, arba kuriomis gabenamas Lietuvos Respublikos diplomatinis paštas;
+Straipsnio punkto pakeitimai:
+[Nr. XV-250](../../pakeitimai/2025/XV-250.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11020
 
 3) transporto priemonės, vežančios keleivius reguliariais reisais, kelionės leidimuose nurodytu laiku;
 
@@ -1171,7 +1174,10 @@ priedas
 
 ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
-1. 2016 m. kovo 9 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 2016/399 dėl taisyklių, reglamentuojančių asmenų judėjimą per sienas, Sąjungos kodekso (Šengeno sienų kodeksas) (OL 2016 L 77, p. 1).
+1. 2016 m. kovo 9 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 2016/399 dėl taisyklių, reglamentuojančių asmenų judėjimą per sienas, Sąjungos kodekso (Šengeno sienų kodeksas) su paskutiniais pakeitimais, padarytais 2024 m. birželio 13 d. Europos Parlamento ir Tarybos reglamentu (ES) 2024/1717.
+
+Punkto pakeitimai:
+[Nr. XV-250](../../pakeitimai/2025/XV-250.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11020
 
 Pakeitimai:
 
@@ -1234,3 +1240,8 @@ Lietuvos Respublikos valstybės sienos ir jos apsaugos įstatymo Nr.VIII-1666 1,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-3134](../../pakeitimai/2024/XIV-3134.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20373
 Lietuvos Respublikos valstybės sienos ir jos apsaugos įstatymo Nr. VIII-1666 2, 28 ir 29 straipsnių pakeitimo įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-250](../../pakeitimai/2025/XV-250.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11020
+Lietuvos Respublikos valstybės sienos ir jos apsaugos įstatymo Nr. VIII-1666 2, 4 straipsnių ir priedo pakeitimo įstatymas
