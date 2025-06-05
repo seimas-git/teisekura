@@ -234,11 +234,12 @@ Straipsnio dalies numeracijos pakeitimas:
 
 68. Vietinė gamtinių dujų bendrojo naudojimo sistema (toliau – vietinė bendrojo naudojimo sistema) – asmeniui (asmenims) nuosavybės teise priklausanti arba jo (jų) valdoma ribotoje teritorijoje įrengta gamtinių dujų skirstymo sistemos dalis, kuria gamtinės dujos tiekiamos ne mažiau kaip dviem vartotojams.
 
-69. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos energetikos įstatyme, Lietuvos Respublikos energijos išteklių rinkos įstatyme, Lietuvos Respublikos konkurencijos įstatyme, Lietuvos Respublikos statybos įstatyme ir Lietuvos Respublikos suskystintų gamtinių dujų terminalo įstatyme.
+69. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos energetikos įstatyme, Lietuvos Respublikos energijos vartojimo efektyvumo didinimo įstatyme, Lietuvos Respublikos energijos išteklių rinkos įstatyme, Lietuvos Respublikos konkurencijos įstatyme, Lietuvos Respublikos statybos įstatyme ir Lietuvos Respublikos suskystintų gamtinių dujų terminalo įstatyme.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1457](../../pakeitimai/2018/XIII-1457.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11770
 [Nr. XIV-1185](../../pakeitimai/2022/XIV-1185.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15168
 [Nr. XV-166](../../pakeitimai/2025/XV-166.md), 2025-04-17, paskelbta TAR 2025-04-25, i. k. 2025-07424
+[Nr. XV-240](../../pakeitimai/2025/XV-240.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11009
 
 Straipsnio pakeitimai:
 [Nr. XI-2054](../../pakeitimai/2012/XI-2054.md), 2012-06-12, Žin., 2012, Nr. 68-3467 (2012-06-19)
@@ -377,9 +378,10 @@ Straipsnio pakeitimai:
 
 2. Taryba, įgyvendindama jai pavestas funkcijas, turi pareigą:
 
-1) vadovaudamasi skaidrumo kriterijais, poreikiu didinti energijos vartojimo efektyvumą, tiekimo saugumą, integruoti rinką, nustatyti ar patvirtinti perdavimo, skirstymo, laikymo ir SGD pakartotinio dujinimo paslaugų kainų ir (ar) pajamų viršutines ribas, jų skaičiavimo metodikas ir nustatyti ar patvirtinti konkrečias buitinių vartotojų prijungimo prie tinklo ir SGD perkrovos paslaugų kainas;
+1) vadovaudamasi skaidrumo kriterijais, energijos vartojimo efektyvumo didinimo pirmumo principu, poreikiu didinti tiekimo saugumą, integruoti rinką, nustatyti ar patvirtinti perdavimo, skirstymo, laikymo ir SGD pakartotinio dujinimo paslaugų kainų ir (ar) pajamų viršutines ribas, jų skaičiavimo metodikas ir nustatyti ar patvirtinti konkrečias buitinių vartotojų prijungimo prie tinklo ir SGD perkrovos paslaugų kainas;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-3140](../../pakeitimai/2020/XIII-3140.md), 2020-06-25, paskelbta TAR 2020-07-03, i. k. 2020-15002
+[Nr. XV-240](../../pakeitimai/2025/XV-240.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11009
 
 2) nustatyti prekybos gamtinėmis dujomis priežiūros tvarką;
 
@@ -461,9 +463,11 @@ Straipsnio dalies pakeitimai:
 
 3) nustato sąnaudų padengimo mechanizmą, kuris turi skatinti efektyvumą ir, kiek įmanoma, padidinti ilgalaikę naudą vartotojams. Tuo tikslu Taryba turi atsižvelgti į kainų rodiklius, taikomus palyginamose rinkose;
 
-4) užtikrina, kad perdavimo ir skirstymo sistemos operatoriams būtų suteiktos tinkamos paskatos trumpalaikiu ir ilgalaikiu laikotarpiu didinti energijos vartojimo efektyvumą, skatinti rinkos integraciją ir tiekimo saugumą bei remti susijusius mokslinius tyrimus. Siekdama didinti gamtinių dujų vartojimo efektyvumą, nustatydama viršutines perdavimo ir skirstymo paslaugų kainas ir vertindama paslaugų teikėjų pateiktas kainas ir tarifus, Taryba įvertina perdavimo sistemos ir skirstomųjų tinklų operatorių veiklos sąnaudų sumažėjimą dėl efektyvumo priemonių diegimo, įskaitant sutaupymą dėl gamtinių dujų perdavimo ar skirstymo paslaugų teikimo ar investicijų į tinklus sąnaudų sumažėjimo bei optimalaus tinklo eksploatavimo;
+4) užtikrina, kad perdavimo ir skirstymo sistemos operatoriams būtų suteiktos tinkamos paskatos diegti energetikos inovacijas, trumpalaikiu ir ilgalaikiu laikotarpiu didinti energijos vartojimo efektyvumą, skatinti rinkos integraciją ir tiekimo saugumą bei remti susijusius mokslinius tyrimus. Siekdama didinti gamtinių dujų vartojimo efektyvumą, nustatydama viršutines perdavimo ir skirstymo paslaugų kainas ir vertindama paslaugų teikėjų pateiktas kainas ir tarifus, Taryba įvertina perdavimo sistemos ir skirstomųjų tinklų operatorių veiklos sąnaudų sumažėjimą dėl energijos vartojimo efektyvumo didinimo priemonių diegimo, įskaitant sutaupymą dėl gamtinių dujų perdavimo ar skirstymo paslaugų teikimo ar investicijų į tinklus sąnaudų sumažėjimo bei optimalaus tinklo eksploatavimo;
 Papildyta straipsnio punktu:
 [Nr. XIII-3140](../../pakeitimai/2020/XIII-3140.md), 2020-06-25, paskelbta TAR 2020-07-03, i. k. 2020-15002
+Straipsnio punkto pakeitimai:
+[Nr. XV-240](../../pakeitimai/2025/XV-240.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11009
 
 5) nustato gamtinių dujų rinkos finansinių priemonių ir su valiutomis susietų pasirinkimo, ateities ir apsikeitimo sandorių bei kitų su valiutomis susietų išvestinių finansinių priemonių, taip pat apyvartinių taršos leidimų ar kitų su apyvartiniais taršos leidimais susietų išvestinių finansinių priemonių naudojimo gamtinių dujų įmonėms vykdant reguliuojamas veiklas tvarką ir sąlygas. Gamtinių dujų įmonės Tarybos nustatyta tvarka turi teisę naudoti šiame punkte nurodytas finansines priemones, kurios yra įtraukiamos į reguliuojamas kainas. Taryba įvertina šių finansinių priemonių taikymo sąnaudas ir gautą naudą nustatydama reguliuojamas kainas.
 Papildyta straipsnio punktu:
@@ -1093,28 +1097,23 @@ Straipsnio pakeitimai:
 
 3) nustatomas visų investicinių projektų terminas;
 
-4) nurodomos investiciniuose projektuose pateikiamos galimos paklausos mažinimo, diegiant ar skatinant diegti energijos vartojimo efektyvumo didinimo priemones gamtinių dujų perdavimo sistemoje, alternatyvos siekiant įgyvendinti Lietuvos Respublikos energijos vartojimo efektyvumo didinimo įstatyme nurodytą energijos vartojimo efektyvumo didinimo pirmumo principą.
-Papildyta straipsnio punktu:
-[Nr. XIII-3019](../../pakeitimai/2020/XIII-3019.md), 2020-06-04, paskelbta TAR 2020-06-17, i. k. 2020-13236
+4) nurodomos investiciniuose projektuose pateikiamos galimos paklausos mažinimo, diegiant ar skatinant diegti energijos vartojimo efektyvumo didinimo priemones gamtinių dujų perdavimo sistemoje, alternatyvos siekiant įgyvendinti energijos vartojimo efektyvumo didinimo pirmumo principą Lietuvos Respublikos energijos vartojimo efektyvumo didinimo įstatymo 4 straipsnyje nustatyta tvarka;
+
+5) nurodomas stebėjimo duomenų pagrindu kiekybiškai įvertintas bendras perdavimo sistemos operatoriaus perdavimo sistemos gamtinių dujų nuostolių dydis, perdavimo sistemos optimizavimo ir efektyvumo didinimo priemonės, kurias įmanoma techniškai ir finansiškai įgyvendinti, ir mažinant perdavimo sistemos gamtinių dujų nuostolius numatomas sutaupyti energijos kiekis.
 
 3. Rengdamas dešimties metų tinklo plėtros planą, perdavimo sistemos operatorius daro pagrįstas prielaidas apie gamtinių dujų gavybos, tiekimo, vartojimo ir mainų su kitomis šalimis raidą, atsižvelgdamas į regioniniams kelių valstybių narių ir visos Europos Sąjungos tinklams skirtus investicijų planus, taip pat laikymo ir SGD sistemai skirtus investicijų planus.
 
 4. Taryba dėl dešimties metų tinklo plėtros plano viešai konsultuojasi su visais esamais ar potencialiais sistemos naudotojais ir paskelbia konsultavimosi rezultatus.
 
-5. Taryba išnagrinėja, ar dešimties metų tinklo plėtros plane atsižvelgta į visus investavimo poreikius, kurie buvo nustatyti konsultavimosi metu, ir ar šis planas suderinamas su Europos Sąjungos dešimties metų tinklo plėtros planu. Jeigu iškyla abejonių dėl suderinamumo su Europos Sąjungos dešimties metų tinklo plėtros planu, Taryba konsultuojasi su Agentūra. Tarybos prašymu perdavimo sistemos operatorius privalo iš dalies pakeisti savo dešimties metų tinklo plėtros planą, jeigu jame neatsižvelgta į visus investavimo poreikius, kurie buvo nustatyti konsultavimosi metu, arba jeigu dešimties metų tinklo plėtros planas nesuderintas su Europos Sąjungos dešimties metų tinklo plėtros planu, arba jeigu plėtros planas neatitinka šio straipsnio 2 dalyje nustatytų dešimties metų tinklo plėtros plano turinio reikalavimų.
+5. Taryba išnagrinėja, ar dešimties metų tinklo plėtros plane atsižvelgta į visus investavimo poreikius, kurie buvo nustatyti konsultavimosi metu, ir ar šis planas suderinamas su Europos Sąjungos dešimties metų tinklo plėtros planu, ar pagal perdavimo sistemos operatoriaus ir (ar) asociacijų, kurių narys jis yra, nustatytą kaštų ir naudos analizės atlikimo tvarką atliekant šią analizę įvertinamos alternatyvos ir atsižvelgiama į platesnę energijos vartojimo efektyvumo sprendimų naudą, paklausos lankstumą ir prie klimato kaitos švelninimo prisidedančias investicijas į turtą. Jeigu iškyla abejonių dėl suderinamumo su Europos Sąjungos dešimties metų tinklo plėtros planu, Taryba konsultuojasi su Agentūra. Tarybos prašymu perdavimo sistemos operatorius privalo iš dalies pakeisti savo dešimties metų tinklo plėtros planą, jeigu jame neatsižvelgta į visus investavimo poreikius, kurie buvo nustatyti konsultavimosi metu, arba jeigu dešimties metų tinklo plėtros planas nesuderintas su Europos Sąjungos dešimties metų tinklo plėtros planu, arba jeigu plėtros planas neatitinka šio straipsnio 2 dalyje nustatytų dešimties metų tinklo plėtros plano turinio reikalavimų.
 
-6. Taryba atlieka dešimties metų tinklo plėtros plano įgyvendinimo stebėseną, jos vertinimą ir paskelbia gautus rezultatus. Dešimties metų tinklo plėtros plano nevykdantį perdavimo sistemos operatorių Taryba įpareigoja vykdyti dešimties metų tinklo plėtros planą ir gali skirti sankcijas Energetikos įstatymo nustatyta tvarka ir sąlygomis.
+6. Perdavimo sistemos operatorius privalo vykdyti dešimties metų tinklo plėtros plane numatytas priemones, įskaitant perdavimo sistemos optimizavimo ir perdavimo sistemos efektyvumo didinimo priemones.
 
-7. Tuo atveju, kai perdavimo sistemos operatorius dėl kitų ne nuo jo priklausančių svarbių priežasčių neatlieka investicijos, kuri pagal dešimties metų tinklo plėtros planą turėjo būti atlikta per artimiausius trejus metus, Taryba privalo imtis bent vienos iš toliau nurodytų priemonių tam, kad tokia investicija būtų atlikta, jeigu tokia investicija vis dar yra svarbi, atsižvelgdama į naujausią dešimties metų tinklo plėtros planą:
-
-1) reikalauti, kad perdavimo sistemos operatorius atliktų investiciją;
-
-2) dėl investicijos organizuoti konkursą, kuriame galėtų dalyvauti bet kurie investuotojai;
-
-3) įpareigoti perdavimo sistemos operatorių priimti sprendimą padidinti turimą kapitalą siekiant finansuoti reikiamas investicijas ir sudaryti sąlygas nepriklausomiems investuotojams dalyvauti kapitale.
+7. Taryba atlieka dešimties metų tinklo plėtros plano įgyvendinimo stebėseną, įskaitant vertinimą, kaip perdavimo sistemos operatorius taiko energijos vartojimo efektyvumo didinimo pirmumo principą Energijos vartojimo efektyvumo didinimo įstatymo 4 straipsnyje nustatyta tvarka, stebėsenos vertinimą ir paskelbia gautus rezultatus. Dešimties metų tinklo plėtros plano nevykdantį perdavimo sistemos operatorių Taryba įpareigoja vykdyti dešimties metų tinklo plėtros planą ir gali skirti sankcijas Energetikos įstatymo nustatyta tvarka ir sąlygomis.
 
 Straipsnio pakeitimai:
 [Nr. XIII-1971](../../pakeitimai/2019/XIII-1971.md), 2019-02-14, paskelbta TAR 2019-02-26, i. k. 2019-03169
+[Nr. XV-240](../../pakeitimai/2025/XV-240.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11009
 
 32 straipsnis. Sistemos operatoriams taikomi konfidencialumo reikalavimai
 
@@ -1221,18 +1220,25 @@ Straipsnio pakeitimai:
 
 3) numatomi lėšų investicijoms per planuojamą dešimties metų laikotarpį finansuoti šaltiniai;
 
-4) investiciniuose projektuose pateikiamos galimos paklausos mažinimo, diegiant ar skatinant diegti energijos vartojimo efektyvumo didinimo priemones gamtinių dujų skirstymo sistemoje, alternatyvos siekiant įgyvendinti Energijos vartojimo efektyvumo didinimo įstatyme nurodytą energijos vartojimo efektyvumo didinimo pirmumo principą.
-Papildyta straipsnio punktu:
-[Nr. XIII-3019](../../pakeitimai/2020/XIII-3019.md), 2020-06-04, paskelbta TAR 2020-06-17, i. k. 2020-13236
+4) investiciniuose projektuose pateikiamos galimos paklausos mažinimo, diegiant ar skatinant diegti energijos vartojimo efektyvumo didinimo priemones gamtinių dujų skirstymo sistemoje, alternatyvos siekiant įgyvendinti energijos vartojimo efektyvumo didinimo pirmumo principą Energijos vartojimo efektyvumo didinimo įstatymo 4 straipsnyje nustatyta tvarka;
+
+5) stebėjimo duomenų pagrindu kiekybiškai įvertintas bendras skirstymo sistemos operatoriaus skirstymo sistemos gamtinių dujų nuostolių dydis, skirstymo sistemos optimizavimo ir efektyvumo didinimo priemonės, kurias įmanoma techniškai ir finansiškai įgyvendinti, ir mažinant skirstymo sistemos gamtinių dujų nuostolius numatomas sutaupyti energijos kiekis.
 
 3. Rengdamas investicijų planą, skirstymo sistemos operatorius įvertina gamtinių dujų gavybos, tiekimo ir vartojimo tendencijas, atsižvelgdamas į valstybės politikos kryptis, pagrįstas gamtinių dujų sektoriaus veiklos valstybinio valdymo bendraisiais principais.
 
-4. Taryba turi teisę kreiptis į skirstymo sistemos operatorių su prašymu pateikti papildomą informaciją apie investicijų planą, informaciją apie praėjusiais metais padarytas investicijas ir (arba) paaiškinimus dėl neatliktų investicijų pagal investicijų planą.
+4. Taryba vertina, ar rengiant planą pagal skirstymo sistemos operatoriaus ir (ar) asociacijų, kurių narys jis yra, nustatytą kaštų ir naudos analizės atlikimo tvarką atliekant šią analizę įvertinamos alternatyvos ir atsižvelgiama į platesnę energijos vartojimo efektyvumo sprendimų naudą, paklausos lankstumą ir prie klimato kaitos švelninimo prisidedančias investicijas į turtą.
 
-5. Kai skirstymo sistemos operatorius neatlieka investicijų plane numatytų investicijų, kurios taip pat yra numatytos Vyriausybės nutarimuose, Taryba įpareigoja skirstymo sistemos operatorių atlikti atitinkamas investicijas. Kai Taryba pasinaudoja šioje dalyje nurodytais įgaliojimais, teisės aktų nustatyta tvarka skirstymo sistemos operatoriaus paslaugos ir susijusių paslaugų kainodaros tikslais įvertinamos atitinkamų investicijų sąnaudos.
+5. Skirstymo sistemos operatorius privalo vykdyti dešimties metų tinklo plėtros, atnaujinimo, modernizavimo ir investicijų plane numatytas priemones, įskaitant skirstymo sistemos optimizavimo ir skirstymo sistemos efektyvumo didinimo priemones.
+
+6. Taryba turi teisę kreiptis į skirstymo sistemos operatorių su prašymu pateikti papildomą informaciją apie investicijų planą, informaciją apie praėjusiais metais padarytas investicijas ir (arba) paaiškinimus dėl neatliktų investicijų pagal investicijų planą.
+
+7. Kai skirstymo sistemos operatorius neatlieka investicijų plane numatytų investicijų, kurios taip pat yra numatytos Vyriausybės nutarimuose, Taryba įpareigoja skirstymo sistemos operatorių atlikti atitinkamas investicijas. Kai Taryba pasinaudoja šioje dalyje nurodytais įgaliojimais, teisės aktų nustatyta tvarka skirstymo sistemos operatoriaus paslaugos ir susijusių paslaugų kainodaros tikslais įvertinamos atitinkamų investicijų sąnaudos.
+
+8. Taryba vertina, kaip skirstymo sistemos operatorius taiko energijos vartojimo efektyvumo didinimo pirmumo principą Energijos vartojimo efektyvumo didinimo įstatymo 4 straipsnyje nustatyta tvarka.
 
 Straipsnio pakeitimai:
 [Nr. XIII-1971](../../pakeitimai/2019/XIII-1971.md), 2019-02-14, paskelbta TAR 2019-02-26, i. k. 2019-03169
+[Nr. XV-240](../../pakeitimai/2025/XV-240.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11009
 
 38 straipsnis. Biržos operatoriaus užduotys ir veikla
 
@@ -1965,19 +1971,22 @@ priedas
 
 ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
-1. 2009 m. liepos 13 d. Europos Parlamento ir Tarybos direktyva 2009/73/EB dėl gamtinių dujų vidaus rinkos bendrųjų taisyklių, panaikinanti Direktyvą 2003/55/EB.
+1. 2009 m. liepos 13 d. Europos Parlamento ir Tarybos direktyva 2009/73/EB dėl gamtinių dujų vidaus rinkos bendrųjų taisyklių, panaikinanti Direktyvą 2003/55/EB, su paskutiniais pakeitimais, padarytais 2022 m. gegužės 30 d. Europos Parlamento ir Tarybos reglamentu (ES) 2022/869.
 
-2. 2014 m. spalio 22 d. Europos Parlamento ir Tarybos direktyva 2014/94/ES dėl alternatyviųjų degalų infrastruktūros diegimo.
+2. 2017 m. kovo 16 d. Komisijos reglamentas (ES) 2017/460, kuriuo nustatomas suderintos gamtinių dujų perdavimo tarifų struktūros tinklo kodeksas.
 
-3. 2017 m. kovo 16 d. Komisijos reglamentas (ES) 2017/460, kuriuo nustatomas suderintos gamtinių dujų perdavimo tarifų struktūros tinklo kodeksas.
+3. 2017 m. spalio 25 d. Europos Parlamento ir Tarybos reglamentas (ES) 2017/1938 dėl dujų tiekimo saugumo užtikrinimo priemonių, kuriuo panaikinamas Reglamentas (ES) Nr. 994/2010, su paskutiniais pakeitimais, padarytais 2024 m. birželio 13 d. Europos Parlamento ir Tarybos reglamentu (ES) 2024/1789.
 
-4. 2017 m. spalio 25 d. Europos Parlamento ir Tarybos reglamentas (ES) 2017/1938 dėl dujų tiekimo saugumo užtikrinimo priemonių, kuriuo panaikinamas Reglamentas (ES) Nr. 994/2010.
+4. 2023 m. rugsėjo 13 d. Europos Parlamento ir Tarybos direktyva (ES) 2023/1791 dėl energijos vartojimo efektyvumo, kuria iš dalies keičiamas Reglamentas (ES) 2023/955.
 
-5. 2019 m. balandžio 17 d. Europos Parlamento ir Tarybos direktyva (ES) 2019/692, kuria iš dalies keičiama Direktyva 2009/73/EB dėl gamtinių dujų vidaus rinkos bendrųjų taisyklių.
+5. 2023 m. rugsėjo 13 d. Europos Parlamento ir Tarybos reglamentas (ES) 2023/1804 dėl alternatyviųjų degalų infrastruktūros diegimo, kuriuo panaikinama Direktyva 2014/94/ES.
+
+––––––––––––––––
 
 Priedo pakeitimai:
 [Nr. XIII-1782](../../pakeitimai/2018/XIII-1457.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21216
 [Nr. XIII-3140](../../pakeitimai/2020/XIII-3140.md), 2020-06-25, paskelbta TAR 2020-07-03, i. k. 2020-15002
+[Nr. XV-240](../../pakeitimai/2025/XV-240.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11009
 
 Pakeitimai:
 
@@ -2170,3 +2179,8 @@ Lietuvos Respublikos gamtinių dujų įstatymo Nr. VIII-1973 9 straipsnio pakeit
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-166](../../pakeitimai/2025/XV-166.md), 2025-04-17, paskelbta TAR 2025-04-25, i. k. 2025-07424
 Lietuvos Respublikos gamtinių dujų įstatymo Nr. VIII-1973 2, 9, 13-1, 19, 20, 37, 38, 49 ir 57 straipsnių pakeitimo įstatymas
+
+26.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-240](../../pakeitimai/2025/XV-240.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11009
+Lietuvos Respublikos gamtinių dujų įstatymo Nr. VIII-1973 2, 7, 9, 31, 37-1 straipsnių ir priedo pakeitimo įstatymas
