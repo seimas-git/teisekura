@@ -2089,9 +2089,13 @@ Straipsnio dalies pakeitimai:
 
 2) projektiniai pasiūlymai, pagal kuriuos išduotas statybą leidžiantis dokumentas, parengti aplinkos ministro nustatyta tvarka ir sąlygomis. Jeigu statybą leidžiantis dokumentas neprivalomas, projektiniai pasiūlymai neteikiami;
 
-3) techninis darbo projektas, pagal kurį bus vykdomi statybos darbai, parengtas aplinkos ministro nustatyta tvarka ir sąlygomis;
+3) techninis darbo projektas, pagal kurį bus vykdomi statybos darbai, parengtas aplinkos ministro nustatyta tvarka ir sąlygomis. Techninis darbo projektas gali būti pateikiamas dalimis aplinkos ministro nustatyta tvarka. Tokiu atveju statybvietėje galimi tik tie statybos darbai, kuriems vykdyti parengta (-os) techninio darbo projekto dalis (-ys), atlikta šios (šių) techninio darbo projekto dalies (-ių) ekspertizė (kai ši ekspertizė privaloma pagal šio įstatymo 34 straipsnio 1 dalį) ir šie dokumentai pateikti Lietuvos Respublikos statybos leidimų ir statybos valstybinės priežiūros informacinėje sistemoje „Infostatyba“ su pranešimu apie statybos pradžią;
+Straipsnio punkto pakeitimai:
+[Nr. XV-264](../../pakeitimai/2025/XV-264.md), 2025-06-10, paskelbta TAR 2025-06-19, i. k. 2025-11113
 
-4) techninio darbo projekto ekspertizės aktas ir dokumentas, patvirtinantis, kad statinio projekto (jo dalies) ekspertizės rangovas yra apsidraudęs šio įstatymo 45 straipsnyje nurodytu civilinės atsakomybės privalomuoju draudimu (kai statinio projekto ekspertizė privaloma pagal šio įstatymo 34 straipsnio 1 dalį);
+4) techninio darbo projekto ekspertizės aktas ir dokumentas, patvirtinantis, kad statinio projekto (jo dalies) ekspertizės rangovas yra apsidraudęs šio įstatymo 45 straipsnyje nurodytu civilinės atsakomybės privalomuoju draudimu (kai statinio projekto ekspertizė privaloma pagal šio įstatymo 34 straipsnio 1 dalį). Jeigu vietoj techninio darbo projekto pateikiama jo dalis (-ys), atitinkamai vietoj techninio darbo projekto ekspertizės pateikiamas techninio darbo projekto dalies (-ių) ekspertizės aktas aplinkos ministro nustatyta tvarka;
+Straipsnio punkto pakeitimai:
+[Nr. XV-264](../../pakeitimai/2025/XV-264.md), 2025-06-10, paskelbta TAR 2025-06-19, i. k. 2025-11113
 
 5) susisiekimo komunikacijų ir inžinerinių tinklų, kuriems statyti privalomas statybą leidžiantis dokumentas, savininkų, valdytojų ar naudotojų išvada, kad techninio darbo projekto sprendiniai atitinka prisijungimo sąlygose nustatytus reikalavimus (kai rengiant statinio projektą buvo išduotos prisijungimo sąlygos). Inžinerinių tinklų ir susisiekimo komunikacijų savininkas (valdytojas) ar naudotojas išduoda arba motyvuotai atsisako išduoti išvadą, kad techninio darbo projekto sprendiniai atitinka prisijungimo sąlygose nustatytus reikalavimus, per 10 darbo dienų nuo statytojo (užsakovo) prašymo išduoti šią išvadą gavimo ir atitinkamos techninio darbo projekto dalies pateikimo dienos;
 Straipsnio punkto pakeitimai:
