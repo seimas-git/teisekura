@@ -1,5 +1,10 @@
 Įstatymas paskelbtas: Žin. 1994, Nr. 94-1833, i. k. 0941010ISTA000I-657
 
+TAR pastaba. 2025-06-12 įstatymo Nr. XV-268 nuostatos netaikomos iki 2026 m. birželio 18 d. sudarytoms nuotolinėms finansinių paslaugų sutartims. Iki 2026 m. birželio 18 d. pradėtos, bet nebaigtos vykdyti nuotolinių finansinių paslaugų sutarčių sudarymo procedūros bei pradėtos, bet nebaigtos vykdyti poveikio priemonių taikymo ir privalomų nurodymų davimo procedūros baigiamos vadovaujantis iki 2026 m. birželio 18 d. galiojusio teisinio reguliavimo nuostatomis.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-268](../../pakeitimai/2025/XV-268.md), 2025-06-12, paskelbta TAR 2025-06-19, i. k. 2025-11116
+Lietuvos Respublikos vartotojų teisių apsaugos įstatymo Nr. I-657 1, 2, 40 straipsnių, aštuntojo skirsnio ir priedo pakeitimo įstatymas
+
 Nauja įstatymo redakcija nuo 2007-03-01:
 [Nr. X-1014](../../pakeitimai/2007/X-1014.md), 2007-01-12, Žin., 2007, Nr. 12-488 (2007-01-30)
 
@@ -23,10 +28,11 @@ BENDROSIOS NUOSTATOS
 
 3. Šis įstatymas netaikomas švietimo ir socialinėms paslaugoms, finansuojamoms iš valstybės ir savivaldybių biudžetų lėšų, asmens ir visuomenės sveikatos priežiūros paslaugoms, kurių išlaidos pagal įstatymus yra apmokamos (kompensuojamos) iš Privalomojo sveikatos draudimo fondo biudžeto, valstybės ar savivaldybių biudžetų lėšų, aprūpinimui vaistais, taip pat vykdant teismų sprendimus.
 
-4. Tais atvejais, kai taikomas Mokėjimų įstatymas, vietoj šio įstatymo 36 straipsnio 5–9 dalyse nustatytų informacijos reikalavimų, išskyrus šio įstatymo 36 straipsnio 7 dalies 3–8 punktus, 8 dalies 1, 4 ir 5 punktus ir 9 dalies 2 punktą, taikomos Mokėjimų įstatymo 13 ir 20 straipsnių nuostatos.
+4. Tais atvejais, kai taikomas Lietuvos Respublikos mokėjimų įstatymas, vietoj šio įstatymo 37 straipsnio 1 dalyje nustatytų informacijos reikalavimų, išskyrus šio įstatymo 37 straipsnio 1 dalies 10–14, 16, 19 ir 23 punktus, taikomos Mokėjimų įstatymo 13 ir 20 straipsnių nuostatos.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2564](../../pakeitimai/2016/XII-2564.md), 2016-06-30, paskelbta TAR 2016-07-13, i. k. 2016-20318
 [Nr. XIII-1096](../../pakeitimai/2018/XIII-1096.md), 2018-04-17, paskelbta TAR 2018-04-27, i. k. 2018-06735
+[Nr. XV-268](../../pakeitimai/2025/XV-268.md), 2025-06-12, paskelbta TAR 2025-06-19, i. k. 2025-11116
 
 Straipsnio pakeitimas:
 [Nr. XI-562](../../pakeitimai/2009/XI-562.md), 2009-12-10, Žin., 2009, Nr. 153-6900 (2009-12-28)
@@ -55,7 +61,9 @@ Straipsnio dalies numeracijos pakeitimas:
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-886](../../pakeitimai/2021/XIV-886.md), 2021-12-23, paskelbta TAR 2022-01-04, i. k. 2022-00067
 
-4. Finansinių paslaugų teikimo sutartis, sudaroma ryšio priemonėmis, – vartotojo ir paslaugų teikėjo finansinių paslaugų teikimo sutartis, sudaroma naudojant tik ryšio priemones (vieną ar kelias).
+4. Nuotolinė finansinių paslaugų sutartis (toliau – nuotolinė sutartis) – vartotojo ir finansinių paslaugų teikėjo finansinių paslaugų sutartis, sudaroma naudojant tik ryšio priemones (vieną ar kelias).
+Straipsnio dalies pakeitimai:
+[Nr. XV-268](../../pakeitimai/2025/XV-268.md), 2025-06-12, paskelbta TAR 2025-06-19, i. k. 2025-11116
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-886](../../pakeitimai/2021/XIV-886.md), 2021-12-23, paskelbta TAR 2022-01-04, i. k. 2022-00067
 
@@ -79,11 +87,15 @@ Straipsnio dalies numeracijos pakeitimas:
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-886](../../pakeitimai/2021/XIV-886.md), 2021-12-23, paskelbta TAR 2022-01-04, i. k. 2022-00067
 
-10. Patvarioji laikmena – priemonė, kuri leidžia vartotojui ar pardavėjui, paslaugų teikėjui saugoti asmeniškai jam skirtą informaciją taip, kad informacija tam tikrą laiką būtų prieinama ir kad saugomą informaciją būtų galima atkurti nepakitusią (t. y. popieriuje surašyti (spausdinti) dokumentai, USB atmintinės, kompaktinių diskų įrenginiai (CD-ROM), skaitmeniniai vaizdo diskai (DVD), atminties kortelės arba standieji kompiuterių diskai, elektroniniai laiškai ir kitos priemonės).
+10. Patvarioji laikmena – priemonė, kuri leidžia vartotojui ar pardavėjui, paslaugų teikėjui saugoti asmeniškai jam skirtą informaciją taip, kad informacija tam tikrą laiką būtų prieinama ir kad saugomą informaciją būtų galima atkurti nepakitusią.
+Straipsnio dalies pakeitimai:
+[Nr. XV-268](../../pakeitimai/2025/XV-268.md), 2025-06-12, paskelbta TAR 2025-06-19, i. k. 2025-11116
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-886](../../pakeitimai/2021/XIV-886.md), 2021-12-23, paskelbta TAR 2022-01-04, i. k. 2022-00067
 
-11. Pradinė finansinių paslaugų teikimo sutartis – vartotojo ir finansinių paslaugų teikėjo sudaryta finansinių paslaugų teikimo sutartis, neapimanti ateityje atliekamų to paties pobūdžio viena po kitos einančių arba atskirų operacijų.
+11. Pradinė nuotolinė finansinių paslaugų sutartis (toliau – pradinė nuotolinė sutartis) – nuotolinė finansinių paslaugų sutartis, neapimanti ateityje atliksimų to paties pobūdžio viena po kitos einančių arba atskirų operacijų.
+Straipsnio dalies pakeitimai:
+[Nr. XV-268](../../pakeitimai/2025/XV-268.md), 2025-06-12, paskelbta TAR 2025-06-19, i. k. 2025-11116
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-886](../../pakeitimai/2021/XIV-886.md), 2021-12-23, paskelbta TAR 2022-01-04, i. k. 2022-00067
 
@@ -167,7 +179,9 @@ Straipsnio dalies numeracijos pakeitimas:
 [Nr. XII-2083](../../pakeitimai/2015/XII-1866.md), 2015-11-26, paskelbta TAR 2015-12-07, i. k. 2015-19362
 [Nr. XIV-886](../../pakeitimai/2021/XIV-886.md), 2021-12-23, paskelbta TAR 2022-01-04, i. k. 2022-00067
 
-26. Šiame įstatyme vartojama sąvoka „elektroninė sąsaja“ suprantama taip, kaip ji apibrėžta Reglamente (ES) 2017/2394.
+26. Neteko galios nuo 2026-06-19
+Straipsnio dalies naikinimas:
+[Nr. XV-268](../../pakeitimai/2025/XV-268.md), 2025-06-12, paskelbta TAR 2025-06-19, i. k. 2025-11116
 Papildyta straipsnio dalimi:
 [Nr. XIII-2514](../../pakeitimai/2019/XIII-2514.md), 2019-11-14, paskelbta TAR 2019-11-26, i. k. 2019-18819
 Straipsnio dalies numeracijos pakeitimas:
@@ -1280,138 +1294,158 @@ Papildyta straipsniu:
 [Nr. XIV-550](../../pakeitimai/2021/XIV-550.md), 2021-09-30, paskelbta TAR 2021-10-08, i. k. 2021-21217
 
 AŠTUNTASIS SKIRSNIS
-finansinių paslaugų teikimAS PAGAL SUTARTIS, SUDAROMAS NAUDOJANT RYŠIO PRIEMONES
+NUOTOLINIŲ SUTARČIŲ YPATUMAI
 
-36 straipsnis. Finansinių paslaugų teikimas pagal sutartį, sudaromą ryšio priemonėmis
+36 straipsnis. Taikymo sritis ir draudimas atsisakyti vartotojų teisių
 
-1. Šio skirsnio nuostatos taikomos, kai finansinės paslaugos teikiamos pagal sutartis, sudarytas ryšio priemonėmis dalyvaujant pačiam paslaugų teikėjui ar jo tarpininkui. Finansinių paslaugų teikimo santykiams, kurių šio skirsnio nuostatos nenustato, taikomas Civilinis kodeksas ir kiti teisės aktai, reglamentuojantys finansinių paslaugų teikimą.
+1. Šio skirsnio nuostatos taikomos santykiams, kylantiems dėl finansinių paslaugų teikėjo ir vartotojo nuotolinių sutarčių.
 
-2. Vartotojai negali atsisakyti šiame skirsnyje jiems suteiktų teisių.
+2. Kartu su šio skirsnio reikalavimais nuotolinėms sutartims taikomos Civilinio kodekso 6.2281, 6.2282, 6.2284 straipsnių, 6.2285 straipsnio 3 ir 5 dalių, 6.2287 straipsnio 6 dalies, 6.2288 straipsnio 5 dalies, 6.22810 straipsnio 11–16 dalių, 6.22816 straipsnio ir Mokėjimų įstatymo 11 straipsnio 4 dalies nuostatos.
 
-3. Tuo atveju, kai finansinių paslaugų teikimo sutartį sudaro pradinė finansinių paslaugų teikimo sutartis, šio skirsnio nuostatos taikomos tik pradinei finansinių paslaugų teikimo sutarčiai, o po šios sutarties sudarymo ateityje atliekamoms to paties pobūdžio viena po kitos einančioms operacijoms ar atskirų operacijų grupei šio skirsnio nuostatos netaikomos.
+3. Kai nuotolinę sutartį sudaro pradinė nuotolinė sutartis, kurią sudarius per tam tikrą laikotarpį atliekamos to paties pobūdžio viena po kitos einančių ar atskirų finansinių operacijų grupės, šio skirsnio ir kitos šio straipsnio 2 dalyje nurodytų įstatymų straipsnių nuostatos, išskyrus Civilinio kodekso 6.2285 straipsnio 5 dalį, ir šio įstatymo 40 straipsnio 1, 9, 11 ir 12 dalių nuostatos taikomos tik pradinei nuotolinei sutarčiai, o sudarius šią nuotolinę sutartį ateityje atliksimoms to paties pobūdžio viena po kitos einančių ar atskirų finansinių operacijų grupėms nurodytos nuostatos netaikomos.
 
-4. Kai pradinė finansinių paslaugų teikimo sutartis nesudaroma, tačiau tos pačios sutarties šalys vėliau atlieka to paties pobūdžio vieną po kitos einančias ar atskiras finansines operacijas, šis straipsnis taikomas tik pirmajai operacijai. Tačiau jeigu ilgiau negu vienerius metus to paties pobūdžio operacija neatliekama, kita operacija laikoma pirmąja operacija ir jai taikomi šiame straipsnyje nustatyti reikalavimai.
+4. Kai pradinė nuotolinė sutartis nesudaroma, tačiau tos pačios nuotolinės sutarties šalys vėliau atlieka to paties pobūdžio vieną po kitos einančias ar atskiras finansines operacijas, šio įstatymo 37 ir 39 straipsniai taikomi tik pirmajai operacijai. Tačiau jeigu ilgiau negu vienus metus to paties pobūdžio operacija neatliekama, kita operacija laikoma pirmąja finansinių operacijų grupės operacija ir jai taikomi šio įstatymo 37 ir 39 straipsniuose nustatyti reikalavimai.
 
-5. Finansinių paslaugų teikėjas iki finansinių paslaugų teikimo sutarties sudarymo privalo pateikti vartotojui informaciją, kurioje turi būti duomenys, susiję su paslaugų teikėju, finansine paslauga, finansinių paslaugų teikimo sutartimi, sudaroma ryšio priemonėmis, ir žalos atlyginimu.
+5. Vartotojai negali atsisakyti šiame skirsnyje jiems nustatytų teisių.
 
-6. Apie finansinių paslaugų teikėją turi būti nurodyta:
+6. Jeigu Europos Sąjungos teisės aktuose ar kituose Europos Sąjungos teisės aktų įgyvendinamuosiuose įstatymuose nustatytos kitokios, negu nustatyta šiame įstatyme, nuotolines sutartis reglamentuojančios normos, šis įstatymas taikomas tiek, kiek nurodyti kiti įstatymai ar Europos Sąjungos teisės aktai nenustato kitaip.
 
-1) paslaugų teikėjo pavadinimas, buveinė (adresas), telefono, fakso numeriai, elektroninio pašto, interneto tinklalapio adresai, registras, kuriame kaupiami ir saugomi duomenys apie šį juridinį asmenį, juridinio asmens kodas, taip pat duomenys apie paslaugų teikėjo pagrindinę komercinę veiklą;
+7. Jeigu kituose įstatymuose, kuriais nėra įgyvendinami Europos Sąjungos teisės aktai, nustatytos kitokios, negu nustatyta šiame įstatyme, nuotolines sutartis reglamentuojančios normos, taikomas šis įstatymas.
 
-2) duomenys, pagal kuriuos galima identifikuoti vartotojo gyvenamosios vietos valstybėje veikiantį finansinių paslaugų teikėjo atstovą, ir vartotojo santykiams su atstovu, jei jis yra, svarbus adresas;
+37 straipsnis. Informacijos teikimas vartotojui sudarant nuotolinę sutartį ir įrodinėjimo pareiga
 
-3) jeigu iki sutarties sudarymo vartotojas konsultuojasi su specialistu, kuris nėra finansinių paslaugų teikėjas, ir jei konsultavimosi su specialistu faktas ir visi būtini pateikti duomenys yra žinomi finansinių paslaugų teikėjui, – specialisto vardas, pavardė, pareigos, pagrindas, kuriuo jis veikia, ir adresas;
+1. Finansinių paslaugų teikėjas pakankamai iš anksto iki nuotolinės sutarties sudarymo privalo aiškiai ir suprantamai pateikti vartotojui šią informaciją:
 
-4) jeigu paslaugų teikėjo veiklai būtina licencija ir (ar) leidimas – licenciją ir (ar) leidimą išdavusi institucija, jos adresas, telefono, fakso numeriai, elektroninio pašto, interneto tinklalapio adresai ir licencijos išdavimo data.
+1) finansinių paslaugų teikėjo pavadinimą, duomenis apie finansinių paslaugų teikėjo pagrindinę komercinę veiklą ir, jeigu taikoma, finansinių paslaugų teikėjo, kurio vardu jis veikia, pavadinimą ir duomenis apie to finansinių paslaugų teikėjo pagrindinę komercinę veiklą;
 
-7. Apie finansinę paslaugą turi būti nurodyta:
+2) finansinių paslaugų teikėjo ar finansinių paslaugų teikėjo, kurio vardu jis veikia, buveinės adresą, ryšio numerį, elektroninio pašto adresą ar kitus elektroninių ryšių duomenis, kurie leidžia vartotojui greitai susisiekti su finansinių paslaugų teikėju, veiksmingai su juo bendrauti ir išsaugoti susirašinėjimą su finansinių paslaugų teikėju patvariojoje laikmenoje;
 
-1) apibūdintos pagrindinės jos ypatybės;
+3) kontaktinius duomenis, kuriais vartotojas gali teikti skundus finansinių paslaugų teikėjui ir, jeigu taikoma, finansinių paslaugų teikėjui, kurio vardu jis veikia;
 
-2) kaina, įskaitant visas per paslaugų teikėją mokamas įmokas, rinkliavas ir išlaidas bei mokesčius, o jeigu negalima nurodyti tikslios kainos, jos apskaičiavimo pavyzdys, pagal kurį vartotojas kainą gali patikrinti;
+4) kai finansinių paslaugų teikėjas yra juridinis asmuo, – Juridinių asmenų registro suteiktą juridinio asmens kodą;
 
-3) informacija apie tai, kad finansinė paslauga yra susijusi su sandoriais, ypač rizikingais dėl specifinių ypatybių ar atliktinų operacijų;
+5) jeigu finansinių paslaugų teikėjo veiklai būtina licencija ir (ar) leidimas, – finansinių paslaugų teikėjo priežiūros institucijos pavadinimą, buveinės adresą, ryšio numerį, elektroninio pašto, interneto svetainės adresus;
 
-4) informacija apie tai, kad finansinės paslaugos kaina susijusi su finansų rinkos svyravimais, kurių paslaugos teikėjas nekontroliuoja, o ankstesni rezultatai nėra būsimų rezultatų rodikliai;
+6) pagrindinių finansinės paslaugos savybių apibūdinimą;
 
-5) informacija apie tai, kad gali būti papildomų mokesčių ir (ar) išlaidų, nesusijusių su paslaugos teikėju;
+7) finansinės paslaugos kainą, įskaitant visas per finansinių paslaugų teikėją mokamas įmokas, rinkliavas ir išlaidas bei mokėjimus, o jeigu negalima nurodyti tikslios kainos, – jos apskaičiavimo pavyzdį, pagal kurį vartotojas kainą gali patikrinti;
 
-6) laikotarpis, kurį pasiūlyme pateikta informacija galioja;
+8) jeigu taikoma, informaciją apie pavėluotų ar neįvykdytų mokėjimų pasekmes;
 
-7) finansinės paslaugos apmokėjimo ir vykdymo tvarka;
+9) jeigu taikoma, informaciją, kad finansinės paslaugos kaina buvo individualizuota automatizuoto sprendimų priėmimo būdu;
 
-8) vartotojui tenkančios papildomos naudojimosi ryšio priemonėmis išlaidos, jeigu tokios papildomos išlaidos skaičiuojamos.
+10) jeigu taikoma, informaciją apie tai, kad finansinė paslauga susijusi su sandoriais, ypač rizikingais dėl specifinių ypatybių ar atliktinų operacijų, arba kad finansinės paslaugos kaina susijusi su finansų rinkos svyravimu, kurio finansinės paslaugos teikėjas nekontroliuoja, ir informaciją, kad ankstesni rezultatai nėra būsimų rezultatų rodikliai;
 
-8. Apie finansinių paslaugų teikimo sutartį, sudarytą ryšio priemonėmis, turi būti nurodyta:
+11) informaciją apie tai, kad gali būti papildomų mokėjimų ir (ar) išlaidų, nesusijusių su finansinių paslaugų teikėju;
 
-1) vartotojo teisė atsisakyti sutarties ir šios teisės įgyvendinimo tvarka, įskaitant informaciją apie įmokas, kurias vartotojui gali reikėti sumokėti, apie nepasinaudojimo šia teise pasekmes arba kad nėra teisės atsisakyti sutarties;
+12) laikotarpį, kurį pasiūlyme pateikta informacija galioja;
 
-2) trumpiausias sutarties galiojimo terminas, jei finansinių paslaugų teikimas yra nevienkartinio pobūdžio;
+13) finansinės paslaugos apmokėjimo ir teikimo tvarką;
 
-3) informacija apie šalių teises nutraukti sutartį prieš terminą arba vienašališkai, įskaitant sutartyje nustatomas netesybas;
+14) vartotojui tenkančias papildomas naudojimosi ryšio priemonėmis išlaidas, jeigu tokios papildomos išlaidos skaičiuojamos;
 
-4) praktiniai nurodymai, susiję su teise atsisakyti sutarties, įskaitant adresą, kuriuo turėtų būti siunčiamas pranešimas apie sutarties atsisakymą;
+15) informaciją apie aplinkosaugos ar socialinius tikslus, kurių siekiama finansine paslauga, jeigu į finansinės paslaugos investavimo strategiją įtraukti aplinkosaugos ir socialiniai veiksniai;
 
-5) valstybė arba valstybės, kurių teise iki sutarties su vartotoju sudarymo vadovaujasi paslaugos teikėjas;
+16) vartotojo teisę atsisakyti nuotolinės sutarties ir šios teisės įgyvendinimo tvarką, įskaitant informaciją apie nuotolinės sutarties atsisakymo terminą, įmokas, kurias vartotojui gali reikėti sumokėti, nepasinaudojimo šia teise pasekmes, arba kad nėra teisės atsisakyti nuotolinės sutarties;
 
-6) sutarties nuostatos dėl sutarčiai taikomos teisės ir (ar) bylos teismingumo;
+17) trumpiausią nuotolinės sutarties galiojimo terminą, jeigu finansinių paslaugų teikimas yra nevienkartinis;
 
-7) kokia kalba ar kalbomis pateikiama informacija apie sutarties terminus ir sąlygas, šiame skirsnyje nurodyta išankstinė informacija, taip pat kokia kalba ar kalbomis paslaugos teikėjas, suderinęs su vartotoju, įsipareigoja palaikyti ryšius šios sutarties galiojimo metu.
+18) informaciją apie šalių teises nutraukti nuotolinę sutartį prieš terminą arba vienašališkai, įskaitant nuotolinėje sutartyje nustatomas netesybas;
 
-9. Apie žalos atlyginimą turi būti nurodyta:
+19) praktinius nurodymus, susijusius su teise atsisakyti nuotolinės sutarties pagal šio įstatymo 38 straipsnio 1–3 dalis, įskaitant finansinių paslaugų teikėjo ryšio numerį, elektroninio pašto adresą arba kitas ryšio priemones, kuriomis turėtų būti siunčiamas pranešimas apie nuotolinės sutarties atsisakymą. Kai nuotolinė sutartis sudaroma naudojantis elektronine sąsaja, kaip ji apibrėžiama 2022 m. spalio 19 d. Europos Parlamento ir Tarybos reglamente (ES) 2022/2065 dėl bendrosios skaitmeninių paslaugų rinkos, kuriuo iš dalies keičiama Direktyva 2000/31/EB, (Skaitmeninių paslaugų akte), turi būti nurodoma informacija apie nuotolinės sutarties atsisakymo funkciją, nustatytą Civilinio kodekso 6.22810 straipsnio 11–15 dalyse, ir jos pateikimo vietą;
 
-1) ginčų dėl pažeistų vartotojo teisių sprendimo ne teisme tvarka arba kad tokia tvarka nenustatyta;
+20) nuotolinei sutarčiai taikomą teisę ir (ar) bylos, kai ginčas kyla iš nuotolinės sutarties, teismingumą;
 
-2) draudimo (garantiniai) fondai ar kita žalos atlyginimo tvarka.
+21) kokia (-iomis) kalba (-omis) pateikiama informacija apie nuotolinės sutarties sąlygas, šiame straipsnyje nurodyta informacija, taip pat kokia (-iomis) kalba (-omis) finansinių paslaugų teikėjas, sutinkant vartotojui, įsipareigoja palaikyti ryšius šios nuotolinės sutarties galiojimo metu;
 
-10. Šio straipsnio 6–9 dalyse nurodytos informacijos komercinis pobūdis turi būti aiškiai ir suprantamai išdėstytas ir tikti naudojamoms ryšio priemonėms atsižvelgiant į sutartiniams santykiams taikomus sąžiningumo ir neveiksnių ir ribotai veiksnių asmenų apsaugą užtikrinančius principus.
+22) jeigu taikoma, galimybę pasinaudoti vartojimo ginčų neteisminio sprendimo procedūra ir pasinaudojimo tokia procedūra tvarką;
 
-11. Iki sutarties sudarymo vartotojui pateikiama informacija apie sutartines prievoles, kurios bus privalomos vartotojui ir paslaugos teikėjui pagal sutarčiai, jei ji būtų sudaryta, taikomą teisę.
+23) draudimo (garantinius) fondus ar kitą kompensavimo tvarką, nenumatytą Lietuvos Respublikos indėlių ir įsipareigojimų investuotojams draudimo įstatyme.
 
-12. Jeigu kalbama telefonu, pokalbio su vartotoju pradžioje turi būti pateikiama informacija apie finansinės paslaugos teikėją ir nurodomas skambučio komercinis tikslas. Kai vartotojas aiškiai pareiškia savo sutikimą, taip pat pateikiami duomenys apie skambinantį asmenį, jo ryšį su finansinių paslaugų teikėju ir šio straipsnio 7 dalies 1, 2, 5 punktuose ir 8 dalies 1 punkte nurodyta informacija (išskyrus informaciją apie nepasinaudojimo teise atsisakyti sutarties pasekmes).
+2. Iki nuotolinės sutarties sudarymo vartotojas turi gauti šio straipsnio 1 dalyje nurodytą lengvai skaitomą informaciją patvariojoje laikmenoje. Ši informacija, gavus prašymą, pateikiama asmenims su negalia, įskaitant asmenis su regos negalia, jiems tinkamu ir prieinamu formatu vadovaujantis Lietuvos Respublikos asmens su negalia teisių apsaugos pagrindų įstatyme įtvirtintais prieinamais bendravimo būdais.
 
-13. Jeigu kalbama telefonu, finansinės paslaugos teikėjas praneša vartotojui apie šio teisę gauti kitą, negu nurodyta šio straipsnio 12 dalyje, informaciją ir nurodo, kokio pobūdžio ta informacija yra.
+3. Kai šio straipsnio 1 dalyje nurodyta informacija pateikiama likus mažiau negu vienai dienai iki nuotolinės sutarties sudarymo dienos, finansinių paslaugų teikėjas ne vėliau negu per 7 dienas nuo nuotolinės sutarties sudarymo dienos turi patvariojoje laikmenoje pateikti vartotojui priminimą apie jo teisę atsisakyti nuotolinės sutarties, vadovaujantis šio įstatymo 38 straipsniu, ir šios teisės įgyvendinimo tvarką.
 
-14. Sudaręs sutartį, vartotojas bet kuriuo sutarties galiojimo metu turi teisę reikalauti, kad bet kokia su sutartimi susijusi informacija jam būtų pateikta popieriuje. Vartotojas turi teisę keisti naudojamas ryšio priemones, jei tai neprieštarauja sudarytai sutarčiai arba teikiamų finansinių paslaugų pobūdžiui.
+4. Jeigu kalbama balso telefonijos ryšiu, pokalbio su vartotoju pradžioje turi būti nurodomas finansinių paslaugų teikėjo pavadinimas ir nurodomas skambučio komercinis tikslas. Taip pat vartotojas informuojamas, kai pokalbis balso telefonijos ryšiu įrašomas ar gali būti įrašomas.
 
-15. Iki sutarties sudarymo vartotojas turi gauti šio straipsnio 6–9 dalyse nurodytą informaciją vartotojui prieinamoje patvariojoje laikmenoje.
+5. Jeigu kalbama balso telefonijos ryšiu, kai vartotojas aiškiai pareiškia savo sutikimą, iki nuotolinės sutarties sudarymo finansinių paslaugų teikėjas gali pateikti vartotojui tik šio straipsnio 1 dalies 1, 6, 7, 11 ir 16 punktuose nurodytą informaciją. Tokiu atveju finansinių paslaugų teikėjas vartotoją informuoja apie likusios šio straipsnio 1 dalyje nurodytos informacijos prieinamumą ir nurodo, kokio pobūdžio ta informacija yra. Ši informacija pateikiama vartotojui patvariojoje laikmenoje iš karto sudarius nuotolinę sutartį.
 
-16. Jeigu vartotojo prašymu sutartis sudaroma tokiomis ryšio priemonėmis, kuriomis neįmanoma pateikti informacijos pagal šio straipsnio 15 dalies reikalavimus, paslaugos teikėjas nedelsdamas informaciją pateikia po sutarties sudarymo.
+6. Šio straipsnio 1 dalyje nurodytą informaciją teikiant elektroninėmis priemonėmis, ši informacija, išskyrus šio straipsnio 1 dalies 1, 6, 7, 11 ir 16 punktuose nurodytą informaciją, gali būti pateikta sluoksninio išdėstymo metodu, kai tam tikra informacija laikoma pagrindine ir aiškiai matoma pirmame sluoksnyje, o kita informacija pateikiama papildomuose sluoksniuose. Kai informacija pateikta sluoksninio išdėstymo metodu, turi būti sudaryta galimybė ją peržiūrėti, išsaugoti ir atspausdinti kaip vieną dokumentą. Tokiu atveju finansinių paslaugų teikėjas turi užtikrinti, kad visa šio straipsnio 1 dalyje nurodyta informacija būtų pateikta vartotojui iki nuotolinės sutarties sudarymo dienos.
 
-17. Pareiga įrodyti, kad informacija buvo pateikta vartotojui pagal šio straipsnio reikalavimus, kad vartotojas išreiškė savo valią sudaryti sutartį ir kad sutartis vykdoma tinkamai, tenka paslaugos teikėjui.
+7. Pareiga įrodyti, kad informacija buvo pateikta vartotojui pagal šio straipsnio reikalavimus, vartotojas išreiškė savo valią sudaryti nuotolinę sutartį ir nuotolinė sutartis vykdoma tinkamai, tenka finansinių paslaugų teikėjui.
 
-Straipsnio pakeitimai:
-[Nr. XI-1620](../../pakeitimai/2011/X-1014--2011-10-27.md), 2011-10-13, Žin., 2011, Nr. 129-6109 (2011-10-27)
+8. Jeigu Europos Sąjungos teisės aktuose ar kituose Europos Sąjungos teisės aktų įgyvendinamuosiuose įstatymuose, reglamentuojančiuose konkrečias finansines paslaugas, nustatytos vartotojui iki finansinių paslaugų sutarties sudarymo dienos teikiamos informacijos taisyklės, taikomos nurodytų kitų įstatymų ar Europos Sąjungos teisės aktų nuostatos, išskyrus atvejus, kai nurodytuose kituose įstatymuose ar Europos Sąjungos teisės aktuose nustatyta kitaip. Jeigu nurodytuose kituose įstatymuose ar Europos Sąjungos teisės aktuose nėra nuostatų, susijusių su informacija apie vartotojo teisę atsisakyti finansinių paslaugų sutarties, finansinių paslaugų teikėjas turi vartotoją informuoti apie tokios teisės buvimą ar nebuvimą, kaip nustatyta šio straipsnio 1 dalies 16 punkte.
 
-37 straipsnis. Vartotojo teisė atsisakyti finansinių paslaugų sutarties, sudarytos ryšio priemonėmis, ar ją nutraukti
+9. Jeigu kituose konkrečias finansines paslaugas reglamentuojančiuose įstatymuose, kuriais nėra įgyvendinami Europos Sąjungos teisės aktai, nustatytos vartotojui iki finansinių paslaugų sutarties sudarymo dienos teikiamos informacijos taisyklės, taikomas šis įstatymas.
 
-1. Vartotojas turi teisę atsisakyti finansinių paslaugų teikimo sutarties, sudarytos ryšio priemonėmis, apie tai patvariojoje laikmenoje pranešdamas paslaugos teikėjui per 14 dienų nuo sutarties sudarymo dienos, jeigu šio straipsnio 2 dalyje nenumatyta kitaip.
+38 straipsnis. Vartotojo teisė atsisakyti nuotolinės sutarties
 
-2. Vartotojas turi teisę atsisakyti gyvybės draudimo arba pensijų kaupimo sutarties, sudarytos ryšio priemonėmis, apie tai patvariojoje laikmenoje pranešdamas paslaugos teikėjui per 30 dienų. Pensijų kaupimo sutarčių atsisakymo terminas pradedamas skaičiuoti nuo sutarties sudarymo dienos. Gyvybės draudimo sutarčių atsisakymo terminas pradedamas skaičiuoti nuo tos dienos, kurią vartotojas informuojamas, kad sutartis yra sudaryta.
+1. Vartotojas turi teisę be jokių sankcijų ir nenurodydamas priežasties atsisakyti nuotolinės sutarties per 14 dienų, o nuotolinės pensijų kaupimo sutarties – per 30 dienų nuo šio straipsnio 2 dalyje nurodytos dienos.
 
-3. Jeigu vartotojas gauna informaciją pagal šio įstatymo 36 straipsnio 15 ar 16 dalį po sutarties sudarymo arba vėliau negu pranešimą, kad sutartis sudaryta, atsisakymo terminas pradedamas skaičiuoti nuo informacijos gavimo dienos.
+2. Šio straipsnio 1 dalyje nurodytas terminas pradedamas skaičiuoti:
 
-4. Šiame straipsnyje numatytą vartotojo teisę atsisakyti sutarties draudžiama suvaržyti papildomais įpareigojimais, įmokomis arba bet kokiu kitu būdu ją apriboti ar panaikinti, išskyrus šiame straipsnyje numatytus atvejus.
+1) nuotolinės sutarties sudarymo dieną;
 
-5. Vartotojas negali pasinaudoti šiame straipsnyje nustatyta teise atsisakyti:
+2) dieną, kai vartotojas gauna nuotolinės sutarties sąlygas ir informaciją pagal šio įstatymo 37 straipsnį, jeigu ta diena yra vėlesnė negu šios dalies 1 punkte nurodyta diena.
 
-1) sutarties dėl finansinių paslaugų, kurių kaina susijusi su finansų rinkos svyravimais, kurie gali būti per nustatytą sutarties atsisakymo terminą ir kurių nekontroliuoja paslaugos teikėjas. Finansinė paslauga, kurios kaina susijusi su finansų rinkos svyravimais, kurie gali būti per nustatytą sutarties atsisakymo terminą ir kurių nekontroliuoja paslaugos teikėjas, – tai paslauga, susijusi su valiutos keitimu, pinigų rinkos priemonėmis, perleidžiamais vertybiniais popieriais, kolektyvinio investavimo subjektų investiciniais vienetais, būsimais finansiniais sandoriais, įskaitant ekvivalenčias atsiskaitymo grynaisiais pinigais priemones, išankstiniais palūkanų normos sandoriais, apsikeitimo palūkanų normomis, valiuta ir nuosavybės vertybiniais popieriais sandoriais, pasirinkimo sandoriais įsigyti ir perleisti bet kokias šiame punkte nurodytas finansines priemones, įskaitant ekvivalenčias atsiskaitymo grynaisiais pinigais priemones (ši kategorija apima valiutos ir palūkanų normų pasirinkimo sandorius);
+3. Jeigu vartotojas negauna nuotolinės sutarties sąlygų ir informacijos pagal šio įstatymo 37 straipsnį, nuotolinės sutarties atsisakymo terminas baigiasi praėjus 12 mėnesių ir 14 dienų nuo nuotolinės sutarties sudarymo dienos. Kai vartotojui nepateikiama informacija apie jo teisę atsisakyti nuotolinės sutarties pagal šio įstatymo 37 straipsnio 1 dalies 16 punktą, vartotojo teisės atsisakyti nuotolinės sutarties įgyvendinimas yra neterminuotas.
 
-2) kelionių ir bagažo draudimo sutarčių ar panašių draudimo sutarčių, kurių galiojimo terminas trumpesnis negu vienas mėnuo;
+4. Šiame straipsnyje nustatytą vartotojo teisę atsisakyti nuotolinės sutarties draudžiama suvaržyti papildomais įpareigojimais, įmokomis arba bet kokiu kitu būdu ją apriboti ar panaikinti, išskyrus šiame straipsnyje numatytus atvejus.
 
-3) sutarčių, kurias vartotojo prašymu abi šalys yra visiškai įvykdžiusios nepasibaigus sutarties atsisakymo terminui.
+5. Šio straipsnio 1 dalyje nustatyta vartotojo teisė atsisakyti nuotolinės sutarties netaikoma šioms nuotolinėms sutartims:
 
-6. Vartotojas, norintis pasinaudoti teise atsisakyti sutarties, iki sutarties atsisakymo termino pabaigos apie tai praneša paslaugų teikėjui, vadovaudamasis praktiniais nurodymais, jam pateiktais pagal šio įstatymo 36 straipsnio 8 dalies 4 punktą. Laikoma, kad terminas nepraleistas, jeigu pranešimas (pateiktas patvariojoje laikmenoje, su kuria gali susipažinti paslaugos teikėjas) išsiunčiamas iki sutarties atsisakymo termino pabaigos.
+1) nuotolinėms sutartims dėl finansinių paslaugų, kurių kaina susijusi su finansų rinkos svyravimu, kuris gali būti per nustatytą nuotolinės sutarties atsisakymo terminą ir kurio nekontroliuoja finansinių paslaugų teikėjas. Minėtos finansinės paslaugos – paslaugos, susijusios su valiutos keitimu, pinigų rinkos priemonėmis, perleidžiamaisiais vertybiniais popieriais, kolektyvinio investavimo subjektų investiciniais vienetais, ateities finansiniais sandoriais, įskaitant ekvivalenčias atsiskaitymo grynaisiais pinigais priemones, išankstiniais palūkanų normos sandoriais, apsikeitimo palūkanų normomis, valiuta ir nuosavybės vertybiniais popieriais sandoriais, pasirinkimo sandoriais įsigyti ir perleisti bet kokias šiame punkte nurodytas finansines priemones, įskaitant ekvivalenčias atsiskaitymo grynaisiais pinigais priemones, (ši kategorija apima valiutos ir palūkanų normų pasirinkimo sandorius);
 
-7. Šis straipsnis netaikomas vartojimo kredito sutartims, kurios nutraukiamos Civilinio kodekso nustatytais atvejais kaip papildomos ar preliminariosios sutartys.
+2) nuotolinėms kelionių ir bagažo draudimo sutartims ar panašioms nuotolinėms draudimo sutartims, kurių galiojimo terminas trumpesnis negu vienas mėnuo;
 
-8. Kai kartu su finansinės paslaugos sutartimi, sudaryta ryšio priemonėmis, sudaroma kita sutartis naudojant ryšio priemones dėl paslaugų, kurias pagal trečiosios šalies ir paslaugų teikėjo sutartį teikia paslaugų teikėjas arba trečioji šalis, pastaroji sutartis nutraukiama be papildomų įpareigojimų vartotojui, jeigu vartotojas pasinaudoja teise atsisakyti sutarties.
+3) nuotolinėms sutartims, kurias vartotojo aiškiu prašymu abi šalys yra visiškai įvykdžiusios nepasibaigus sutarties atsisakymo terminui.
 
-9. Jeigu paslaugos teikėjas nesilaiko šio skirsnio nuostatų, ryšio priemonėmis sudaryta finansinių paslaugų teikimo sutartis turi būti nutraukiama be jokių papildomų įpareigojimų vartotojui.
+6. Vartotojas, norintis pasinaudoti teise atsisakyti nuotolinės sutarties, iki nuotolinės sutarties atsisakymo termino pabaigos turi finansinių paslaugų teikėjui išsiųsti pranešimą apie sutarties atsisakymą.
 
-10. Finansinės paslaugos teikėjas sutartį, kol nepasibaigęs numatytas jos atsisakymo terminas, gali pradėti vykdyti tik vartotojo sutikimu. Kai vartotojas pasinaudoja teise atsisakyti sutarties, jis per sutartyje numatytą terminą sumoka už faktiškai jam pagal sutartį teikėjo suteiktą finansinę paslaugą.
+7. Vartotojui įgyvendinus teisę atsisakyti nuotolinės sutarties, su nuotoline sutartimi susijusios papildomos sutartys, pagal kurias finansinių paslaugų teikėjas ar kitas asmuo vartotojui teikia susijusias papildomas paslaugas, vartotojui tampa nebeprivalomos vykdyti. Vartotojas gali atsisakyti papildomos sutarties be jokių išlaidų.
 
-11. Vartotojas už faktiškai suteiktą finansinę paslaugą moka, jei jis buvo tinkamai informuotas pagal šio įstatymo 36 straipsnio 8 dalies 1 punktą. Faktą, kad vartotojas buvo tinkamai informuotas, turi įrodyti finansinės paslaugos teikėjas. Finansinės paslaugos teikėjas negali reikalauti už suteiktą finansinę paslaugą mokėti, jeigu jis be išankstinio vartotojo prašymo pradėjo vykdyti sutartį nepasibaigus šio straipsnio 1 ar 2 dalyje numatytam sutarties atsisakymo terminui.
+8. Finansinių paslaugų teikėjas nuotolinę sutartį, kol nesibaigęs numatytas jos atsisakymo terminas, gali pradėti vykdyti tik aiškiu vartotojo prašymu.
 
-12. Finansinių paslaugų teikėjas ne vėliau kaip per 30 dienų nuo pranešimo apie sutarties atsisakymą gavimo dienos grąžina vartotojui pagal sutartį gautus pinigus (ir (ar) turtą), išskyrus nurodytus šio straipsnio 10 dalyje. Vartotojas, atsisakęs sutarties pagal šio straipsnio 1 ir 2 dalis, ne vėliau kaip per 30 dienų nuo pranešimo apie sutarties atsisakymą išsiuntimo dienos grąžina finansinių paslaugų teikėjui pagal sutartį gautus pinigus (ir (ar) turtą).
+9. Pasinaudojęs teise atsisakyti nuotolinės sutarties, vartotojas nedelsdamas sumoka už faktiškai jam pagal šią sutartį finansinių paslaugų teikėjo suteiktą finansinę paslaugą. Mokėtina suma negali viršyti sumos, kuri yra proporcinga suteiktos finansinės paslaugos apimčiai, palyginti su visa nuotolinės sutarties apimtimi, ir neturi būti tokio dydžio, kad būtų laikoma sankcija.
 
-Straipsnio pakeitimai:
-[Nr. XI-1620](../../pakeitimai/2011/X-1014--2011-10-27.md), 2011-10-13, Žin., 2011, Nr. 129-6109 (2011-10-27)
-[Nr. XII-701](../../pakeitimai/2013/XII-701.md), 2013-12-19, paskelbta TAR 2014-01-07, i. k. 2014-00066
+10. Vartotojas už faktiškai suteiktą finansinę paslaugą pagal šio straipsnio 9 dalį moka, jeigu buvo tinkamai informuotas apie teisę atsisakyti nuotolinės sutarties pagal šio įstatymo 37 straipsnio 1 dalies 16 punktą. Faktą, kad vartotojas buvo tinkamai informuotas, turi įrodyti finansinių paslaugų teikėjas. Finansinių paslaugų teikėjas negali reikalauti mokėti už suteiktą finansinę paslaugą, jeigu be išankstinio vartotojo prašymo pradėjo vykdyti nuotolinę sutartį nepasibaigus šio straipsnio 1 ar 3 dalyje nustatytam nuotolinės sutarties atsisakymo terminui.
 
-38 straipsnis. Finansinių paslaugų teikimas be vartotojo sutikimo
+11. Finansinių paslaugų teikėjas nepagrįstai nedelsdamas ir ne vėliau kaip per 30 dienų nuo pranešimo apie nuotolinės sutarties atsisakymą gavimo dienos grąžina vartotojui pagal šią sutartį gautas sumas, išskyrus nurodytąsias šio straipsnio 9 dalyje. Vartotojas, atsisakęs nuotolinės sutarties pagal šio straipsnio 1 ar 3 dalį, nepagrįstai nedelsdamas ir ne vėliau kaip per 30 dienų nuo pranešimo apie nuotolinės sutarties atsisakymą išsiuntimo dienos grąžina finansinių paslaugų teikėjui pagal šią sutartį gautas sumas.
 
-1. Draudžiama teikti finansines paslaugas vartotojui be jo sutikimo, jeigu už jas reikalaujama mokėti.
+12. Jeigu Europos Sąjungos teisės aktuose ar kituose Europos Sąjungos teisės aktų įgyvendinamuosiuose įstatymuose, reglamentuojančiuose konkrečias finansines paslaugas, nustatomos teisės atsisakyti sutarties taisyklės arba numatyta šios teisės alternatyva – apsisprendimo laikotarpis arba kitokia alternatyva, taikomos nurodytų kitų įstatymų ar Europos Sąjungos teisės aktų nuostatos, išskyrus atvejus, kai nurodytuose kituose įstatymuose ar Europos Sąjungos teisės aktuose nustatyta kitaip.
 
-2. Vartotojas, kuriam buvo suteiktos finansinės paslaugos be jo sutikimo, gali naudotis tomis paslaugomis savo nuožiūra neatlygintinai. Šiuo atveju vartotojas atleidžiamas nuo bet kokios su paslaugų naudojimu susijusios atsakomybės.
+13. Jeigu kituose konkrečias finansines paslaugas reglamentuojančiuose įstatymuose, kuriais nėra įgyvendinami Europos Sąjungos teisės aktai, nustatytos teisės atsisakyti sutarties taisyklės arba numatyta šios teisės alternatyva – apsisprendimo laikotarpis arba kitokia alternatyva, taikomas šis įstatymas.
 
-39 straipsnis. Pranešimai, neteiktini be vartotojo sutikimo
+39 straipsnis. Vartotojo teisė gauti tinkamus paaiškinimus
 
-1. Finansinės paslaugos teikėjas gali siųsti pranešimus automatinėmis telefoninio ryšio priemonėmis, nereikalaujančiomis žmogaus dalyvavimo (automatiniais skambinimo aparatais), ir faksais tik gavęs išankstinį vartotojo sutikimą.
+1. Prieš sudarant nuotolinę sutartį, finansinių paslaugų teikėjas privalo neatlygintinai, vartotojo pasirinkimu žodžiu arba raštu popieriuje ar kitoje patvariojoje laikmenoje pateikti vartotojui tinkamus paaiškinimus apie siūlomos nuotolinės sutarties sąlygas ir papildomas paslaugas, kad šis galėtų įvertinti, ar siūloma nuotolinė sutartis ir papildomos paslaugos atitinka jo poreikius ir finansinę padėtį. Paaiškinimai apima:
 
-2. Finansinės paslaugos teikėjas gali naudoti šio straipsnio 1 dalyje nenurodytas ryšio priemones, kurias vartotojas naudoja savo asmeniniams poreikiams tenkinti, tik gavęs išankstinį vartotojo sutikimą.
+1) ikisutartinę informaciją pagal šio įstatymo 37 straipsnį;
 
-3. Vartotojui turi būti sudarytos sąlygos šio straipsnio 1 ir 2 dalyse nurodytais atvejais savo valią išreikšti neatlygintinai.
+2) esminių siūlomos nuotolinės sutarties savybių, įskaitant galimas papildomas paslaugas, paaiškinimus;
+
+3) konkretaus poveikio, kurį siūloma nuotolinė sutartis gali daryti vartotojui, paaiškinimus, įskaitant, jeigu taikoma, mokėjimų pagal sutartį nevykdymo ar vėlavimo vykdyti pasekmes.
+
+2. Jeigu finansinių paslaugų teikėjas naudoja internetines priemones, jis, gavęs vartotojo prašymą dėl žmogaus pagalbos suteikimo, turi užtikrinti šios pagalbos suteikimą vartotojui iki nuotolinės sutarties sudarymo, o pagrįstais atvejais, tokiais kaip atnaujinant nuotolinę sutartį, kai vartotojui kyla didelių sunkumų ar reikalingas detalesnis nuotolinės sutarties sąlygų paaiškinimas, – ir sudarius šią nuotolinę sutartį. Žmogaus pagalba turi būti užtikrinama ta pačia kalba, kuria buvo pateikta ikisutartinė informacija, nurodyta šio įstatymo 37 straipsnio 1 dalyje.
+
+3. Pareiga įrodyti, kad tinkami paaiškinimai buvo pateikti vartotojui pagal šio straipsnio reikalavimus, tenka finansinių paslaugų teikėjui.
+
+4. Jeigu Europos Sąjungos teisės aktuose ar kituose Europos Sąjungos teisės aktų įgyvendinamuosiuose įstatymuose, reglamentuojančiuose konkrečias finansines paslaugas, nustatomos tinkamų paaiškinimų teikimo taisyklės, taikomos nurodytų kitų įstatymų ar Europos Sąjungos teisės aktų nuostatos, išskyrus atvejus, kai nurodytuose kituose įstatymuose ar Europos Sąjungos teisės aktuose nustatyta kitaip.
+
+5. Jeigu kituose konkrečias finansines paslaugas reglamentuojančiuose įstatymuose, kuriais nėra įgyvendinami Europos Sąjungos teisės aktai, nustatomos kitokios tinkamų paaiškinimų teikimo taisyklės, taikomas šis įstatymas.
+
+391 straipsnis. Papildoma vartotojų apsauga dėl elektroninių sąsajų
+
+Draudžiama finansinių paslaugų teikėjams kurti ir naudoti elektronines sąsajas, kaip jos apibrėžiamos Reglamente (ES) 2022/2065, nuotolinėms sutartims sudaryti taip, kad vartotojai būtų apgaunami, jais būtų manipuliuojama arba būtų kitaip iškraipomas ar silpninamas jų gebėjimas priimti laisvus ir informuotus sprendimus. Naudojant elektronines sąsajas, draudžiama:
+
+1) labiau pabrėžti tam tikrus pasirinkimus, kai prašoma, kad vartotojas priimtų sprendimą;
+
+2) pakartotinai prašyti vartotojo atlikti pasirinkimo veiksmus, kai vartotojas jau yra juos atlikęs, ypač pateikiant iškylančiuosius langus;
+
+3) naudoti sudėtingesnę negu paslaugos užsakymas finansinės paslaugos atsisakymo procedūrą.
+
+Skirsnio pakeitimai:
+[Nr. XV-268](../../pakeitimai/2025/XV-268.md), 2025-06-12, paskelbta TAR 2025-06-19, i. k. 2025-11116
 
 DEVINTASIS SKIRSNIS
 PARDAVĖJŲ IR PASLAUGŲ TEIKĖJŲ ATSAKOMYBĖ
@@ -1420,10 +1454,11 @@ Skirsnio pavadinimas keistas:
 
 40 straipsnis. Atsakomybė už teisės aktų, reglamentuojančių vartotojų teisių apsaugą, pažeidimus
 
-1. Valstybinė vartotojų teisių apsaugos tarnyba už Reglamento (ES) 2018/302 3, 4 straipsniuose ir 5 straipsnio 1 ir 2 dalyse, Reglamento (ES) 2017/1128 3 straipsnyje, Civilinio kodekso 6.2285 straipsnio 5 dalyje, 6.2286 straipsnio 1 dalyje, 6.2287 straipsnio 1 dalyje, 6.2288 straipsnio 2–6 dalyse, 6.2289 straipsnio 4 ir 5 dalyse, 6.22810 straipsnio 1, 9 ir 10 dalyse, 6.22811 straipsnio 2, 6–12 dalyse, 6.22812 straipsnio 4 ir 7 dalyse, 6.22816 straipsnio 1 dalyje, 6.22820 straipsnio 2 ir 3 dalyse, 6.22823 straipsnio 11, 12 ir 13 dalyse, 6.353 straipsnio 8 dalyje, 6.359, 6.3591 straipsniuose, 6.364 straipsnio 1 ir 2 dalyse, 6.369 straipsnio 3, 7–13 dalyse, 6.370 straipsnio 4–9 dalyse, taip pat šio įstatymo 61 ir 441 straipsniuose nurodytų reikalavimų (draudimų) nesilaikymą verslininkui gali skirti nuo penkių šimtų iki penkių tūkstančių eurų baudą. Valstybinė vartotojų teisių apsaugos tarnyba už Reglamento (ES) Nr. 524/2013 14 straipsnyje, šio įstatymo 5 straipsnio 3, 4 ir 5 dalyse, 21 straipsnio 2 ir 3 dalyse nurodytų reikalavimų nesilaikymą verslininkui gali skirti nuo dviejų šimtų penkiasdešimt iki dviejų tūkstančių penkių šimtų eurų baudą. Tais atvejais, kai pažeidimu nepadaroma esminės žalos šio įstatymo saugomiems vartotojų interesams, Valstybinė vartotojų teisių apsaugos tarnyba, vadovaudamasi teisingumo ir protingumo kriterijais, už šioje dalyje nurodytus pažeidimus verslininkui gali taikyti nuobaudą – įspėjimą, neskirdama baudos.
+1. Valstybinė vartotojų teisių apsaugos tarnyba už Reglamento (ES) 2018/302 3, 4 straipsniuose ir 5 straipsnio 1 ir 2 dalyse, 2017 m. birželio 14 d. Europos Parlamento ir Tarybos reglamento (ES) 2017/1128 dėl internetinių turinio paslaugų tarpvalstybinio perkeliamumo vidaus rinkoje 3 straipsnyje, Civilinio kodekso 6.2285 straipsnio 3 ir 5 dalyse, 6.2286 straipsnio 1 dalyje, 6.2287 straipsnio 1 ir 6 dalyse, 6.2288 straipsnio 2–6 dalyse, 6.2289 straipsnio 4 ir 5 dalyse, 6.22810 straipsnio 1, 9–14 dalyse, 6.22811 straipsnio 2, 6–12 dalyse, 6.22812 straipsnio 4 ir 7 dalyse, 6.22816 straipsnio 1 dalyje, 6.22820 straipsnio 2 ir 3 dalyse, 6.22823 straipsnio 11, 12 ir 13 dalyse, 6.353 straipsnio 8 dalyje, 6.359, 6.3591 straipsniuose, 6.364 straipsnio 1 ir 2 dalyse, 6.369 straipsnio 3, 7–13 dalyse, 6.370 straipsnio 4–9 dalyse, taip pat šio įstatymo 61 ir 441 straipsniuose nurodytų reikalavimų (draudimų) nesilaikymą verslininkui gali skirti nuo penkių šimtų iki penkių tūkstančių eurų baudą. Valstybinė vartotojų teisių apsaugos tarnyba už Reglamento (ES) Nr. 524/2013 14 straipsnyje, šio įstatymo 5 straipsnio 3, 4 ir 5 dalyse, 21 straipsnio 2 ir 3 dalyse nurodytų reikalavimų nesilaikymą verslininkui gali skirti nuo dviejų šimtų penkiasdešimt iki dviejų tūkstančių penkių šimtų eurų baudą.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-550](../../pakeitimai/2021/XIV-550.md), 2021-09-30, paskelbta TAR 2021-10-08, i. k. 2021-21217
 [Nr. XIV-2749](../../pakeitimai/2024/XIV-2749.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11255
+[Nr. XV-268](../../pakeitimai/2025/XV-268.md), 2025-06-12, paskelbta TAR 2025-06-19, i. k. 2025-11116
 
 2. Valstybinė vartotojų teisių apsaugos tarnyba už vartojimo sutarčių sąlygų, kurios įsiteisėjusiu teismo sprendimu arba Valstybinės vartotojų teisių apsaugos tarnybos nutarimu buvo pripažintos nesąžiningomis, tolesnį taikymą po atitinkamo teismo sprendimo įsiteisėjimo arba Valstybinės vartotojų teisių apsaugos tarnybos nutarimo paskelbimo, taip pat už Valstybinės vartotojų teisių apsaugos tarnybos patvirtintų verslininko rašytinių įsipareigojimų, nurodytų šio įstatymo 351 straipsnio 8 dalyje, nesilaikymą verslininkui gali skirti baudą iki 3 procentų jo metinių pajamų praėjusiais finansiniais metais, bet ne didesnę negu vienas šimtas tūkstančių eurų. Verslininkui, kuris veikia trumpiau negu vienus metus, skiriama bauda iki 3 procentų jo pajamų einamaisiais finansiniais metais, bet ne didesnė negu vienas šimtas tūkstančių eurų. Verslininkui, pakartotinai per vienus metus padariusiam šioje dalyje nurodytą pažeidimą, už kurį buvo paskirta bauda ar įspėjimas, gali būti skiriama bauda iki 6 procentų jo metinių pajamų praėjusiais finansiniais metais, bet ne didesnė negu du šimtai tūkstančių eurų, o verslininkui, veikiančiam trumpiau negu vienus metus, – iki 6 procentų jo pajamų einamaisiais finansiniais metais, bet ne didesnė negu du šimtai tūkstančių eurų. Verslininkui, kuris nepateikia informacijos apie savo metines pajamas, už šioje dalyje nurodytą pažeidimą skiriama bauda iki vieno šimto tūkstančių eurų, o kai pažeidimas padarytas pakartotinai per vienus metus nuo baudos ar įspėjimo už šiame įstatyme nurodytą pažeidimą paskyrimo, – iki dviejų šimtų tūkstančių eurų.
 Papildyta straipsnio dalimi:
@@ -1475,7 +1510,9 @@ Straipsnio dalies numeracijos pakeitimas:
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-550](../../pakeitimai/2021/XIV-550.md), 2021-09-30, paskelbta TAR 2021-10-08, i. k. 2021-21217
 
-9. Lietuvos bankas prižiūri, kaip Lietuvos banko įstatymo 42 straipsnio 1 dalyje nurodyti prižiūrimi finansų rinkos dalyviai laikosi šio įstatymo aštuntojo skirsnio nuostatų, ir už šio įstatymo 36 straipsnio 5–17 dalyse, 37 straipsnio 1–4, 8–12 dalyse, 38 straipsnio 1 dalyje ir 39 straipsnyje nurodytų reikalavimų (draudimų) nesilaikymą taiko prižiūrimiems finansų rinkos dalyviams poveikio priemones ir duoda privalomus nurodymus, vadovaudamasis Lietuvos banko įstatymu ir kitais finansų rinką reglamentuojančiais teisės aktais, kurių vykdymo priežiūra priskirta Lietuvos bankui. Valstybinė vartotojų teisių apsaugos tarnyba už šio įstatymo 36 straipsnio 5–17 dalyse, 37 straipsnio 1–4, 8–12 dalyse, 38 straipsnio 1 dalyje ir 39 straipsnyje nurodytų reikalavimų (draudimų) nesilaikymą kitiems verslininkams gali skirti nuo penkių šimtų iki penkių tūkstančių eurų baudą.
+9. Lietuvos bankas prižiūri, kaip Lietuvos banko įstatymo 42 straipsnio 1 dalyje nurodyti prižiūrimi finansų rinkos dalyviai laikosi šio įstatymo aštuntojo skirsnio nuostatų, ir už šio įstatymo 37 straipsnio 1–7 dalyse, 38 straipsnio 1–4 ir 6–11 dalyse, 39 straipsnio 1–3 dalyse ir 391 straipsnyje nurodytų reikalavimų (draudimų) nesilaikymą taiko prižiūrimiems finansų rinkos dalyviams poveikio priemones ir duoda privalomus nurodymus, vadovaudamasis Lietuvos banko įstatymu ir kitais finansų rinką reglamentuojančiais teisės aktais, kurių vykdymo priežiūra priskirta Lietuvos bankui. Valstybinė vartotojų teisių apsaugos tarnyba už šio įstatymo 37 straipsnio 1–7 dalyse, 38 straipsnio 1–4 ir 6–11 dalyse, 39 straipsnio 1–3 dalyse ir 391 straipsnyje nurodytų reikalavimų (draudimų) nesilaikymą kitiems verslininkams gali skirti nuo penkių šimtų iki penkių tūkstančių eurų baudą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-268](../../pakeitimai/2025/XV-268.md), 2025-06-12, paskelbta TAR 2025-06-19, i. k. 2025-11116
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-550](../../pakeitimai/2021/XIV-550.md), 2021-09-30, paskelbta TAR 2021-10-08, i. k. 2021-21217
 
@@ -1483,9 +1520,15 @@ Straipsnio dalies numeracijos pakeitimas:
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-550](../../pakeitimai/2021/XIV-550.md), 2021-09-30, paskelbta TAR 2021-10-08, i. k. 2021-21217
 
-11. Valstybinė vartotojų teisių apsaugos tarnyba Reglamento (ES) 2017/2394 21 straipsnyje nustatytais atvejais už šio straipsnio 1 dalyje nurodytą pažeidimą, kuris yra plačiai paplitęs pažeidimas ar Sąjungos mastu plačiai paplitęs pažeidimas, kaip jie apibrėžti šiame reglamente, verslininkui, atsakingam už šį plačiai paplitusį pažeidimą ar Sąjungos mastu plačiai paplitusį pažeidimą, gali skirti iki 4 procentų jo metinių pajamų praėjusiais finansiniais metais atitinkamoje valstybėje narėje ar valstybėse narėse dydžio baudą. Jeigu verslininkas nepateikia informacijos apie savo metines pajamas, jam gali būti skiriama iki dviejų milijonų eurų bauda. Skiriamos baudos dydis nustatomas Vyriausybės nustatyta tvarka, atsižvelgiant į pažeidimo pobūdį, sunkumą, mastą, trukmę, verslininko gautą finansinę naudą ar išvengtus nuostolius, ankstesnius verslininko padarytus teisės aktų, reglamentuojančių vartotojų teisių apsaugą, pažeidimus, atsakomybę lengvinančias ar sunkinančias aplinkybes.
+11. Valstybinė vartotojų teisių apsaugos tarnyba Reglamento (ES) 2017/2394 21 straipsnyje nustatytais atvejais už šio straipsnio 1, 2 ir (ar) 9 dalyse nurodytą pažeidimą, kuris yra plačiai paplitęs pažeidimas ar Europos Sąjungos mastu plačiai paplitęs pažeidimas, kaip jie apibrėžiami šiame reglamente, verslininkui, atsakingam už šį plačiai paplitusį pažeidimą ar Europos Sąjungos mastu plačiai paplitusį pažeidimą, (už šio straipsnio 9 dalyje nurodytą pažeidimą – tik kitam verslininkui, kuris nėra Lietuvos banko prižiūrimas finansų rinkos dalyvis) gali skirti iki 4 procentų jo metinių pajamų praėjusiais finansiniais metais atitinkamoje valstybėje narėje ar valstybėse narėse dydžio baudą. Jeigu verslininkas nepateikia informacijos apie savo metines pajamas, jam gali būti skiriama iki dviejų milijonų eurų bauda. Skiriamos baudos dydis nustatomas Vyriausybės nustatyta tvarka, atsižvelgiant į pažeidimo pobūdį, sunkumą, mastą, trukmę, verslininko gautą finansinę naudą ar išvengtus nuostolius, ankstesnius verslininko padarytus teisės aktų, reglamentuojančių vartotojų teisių apsaugą, pažeidimus, atsakomybę lengvinančias ar sunkinančias aplinkybes.
 Papildyta straipsnio dalimi:
 [Nr. XIV-886](../../pakeitimai/2021/XIV-886.md), 2021-12-23, paskelbta TAR 2022-01-04, i. k. 2022-00067
+Straipsnio dalies pakeitimai:
+[Nr. XV-268](../../pakeitimai/2025/XV-268.md), 2025-06-12, paskelbta TAR 2025-06-19, i. k. 2025-11116
+
+12. Lietuvos bankas Reglamento (ES) 2017/2394 21 straipsnyje nustatytais atvejais už šio straipsnio 9 dalyje nurodytą pažeidimą, kuris yra plačiai paplitęs pažeidimas ar Europos Sąjungos mastu plačiai paplitęs pažeidimas, kaip jie apibrėžiami šiame reglamente, taiko prižiūrimiems finansų rinkos dalyviams poveikio priemones ir duoda privalomus nurodymus vadovaudamasis Lietuvos banko įstatymu ir kitais finansų rinką reglamentuojančiais teisės aktais, kurių vykdymo priežiūra priskirta Lietuvos bankui.
+Papildyta straipsnio dalimi:
+[Nr. XV-268](../../pakeitimai/2025/XV-268.md), 2025-06-12, paskelbta TAR 2025-06-19, i. k. 2025-11116
 
 Straipsnio pakeitimas:
 [Nr. XI-1620](../../pakeitimai/2011/X-1014--2011-10-27.md), 2011-10-13, Žin., 2011, Nr. 129-6109 (2011-10-27)
@@ -1713,7 +1756,9 @@ priedas
 
 ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
-1. 2002 m. rugsėjo 23 d. Europos Parlamento ir Tarybos direktyva 2002/65/EB dėl nuotolinės prekybos vartotojams skirtomis finansinėmis paslaugomis ir iš dalies keičianti Tarybos direktyvą 90/619/EEB ir direktyvas 97/7/EB ir 98/27/EB su paskutiniais pakeitimais, padarytais 2015 m. lapkričio 25 d. Europos Parlamento ir Tarybos direktyva (ES) 2015/2366.
+1. Neteko galios nuo 2026-06-19
+Punkto naikinimas:
+[Nr. XV-268](../../pakeitimai/2025/XV-268.md), 2025-06-12, paskelbta TAR 2025-06-19, i. k. 2025-11116
 
 2. 2009 m. sausio 14 d. Europos Parlamento ir Tarybos direktyva 2008/122/EB dėl vartotojų apsaugos, susijusios su kai kuriais pakaitinio naudojimosi, ilgalaikio atostogų produkto, perpardavimo ir keitimosi sutarčių aspektais.
 
@@ -1721,9 +1766,10 @@ priedas
 Punkto pakeitimai:
 [Nr. XIV-1472](../../pakeitimai/2022/XIV-1472.md), 2022-11-03, paskelbta TAR 2022-11-16, i. k. 2022-23019
 
-4. 2011 m. spalio 25 d. Europos Parlamento ir Tarybos direktyva 2011/83/ES dėl vartotojų teisių, kuria iš dalies keičiamos Tarybos direktyva 93/13/EEB ir Europos Parlamento ir Tarybos direktyva 1999/44/EB bei panaikinamos Tarybos direktyva 85/577/EEB ir Europos Parlamento ir Tarybos direktyva 97/7/EB, su paskutiniais pakeitimais, padarytais 2019 m. lapkričio 27 d. Europos Parlamento ir Tarybos direktyva (ES) 2019/2161.
+4. 2011 m. spalio 25 d. Europos Parlamento ir Tarybos direktyva 2011/83/ES dėl vartotojų teisių, kuria iš dalies keičiamos Tarybos direktyva 93/13/EEB ir Europos Parlamento ir Tarybos direktyva 1999/44/EB bei panaikinamos Tarybos direktyva 85/577/EEB ir Europos Parlamento ir Tarybos direktyva 97/7/EB, su paskutiniais pakeitimais, padarytais 2023 m. lapkričio 22 d. Europos Parlamento ir Tarybos direktyva (ES) 2023/2673.
 Punkto pakeitimai:
 [Nr. XIV-886](../../pakeitimai/2021/XIV-886.md), 2021-12-23, paskelbta TAR 2022-01-04, i. k. 2022-00067
+[Nr. XV-268](../../pakeitimai/2025/XV-268.md), 2025-06-12, paskelbta TAR 2025-06-19, i. k. 2025-11116
 
 5. 2013 m. gegužės 21 d. Europos Parlamento ir Tarybos direktyva 2013/11/ES dėl alternatyvaus vartotojų ginčų sprendimo, kuria iš dalies keičiami Reglamentas (EB) Nr. 2006/2004 ir Direktyva 2009/22/EB.
 
@@ -1973,3 +2019,8 @@ Lietuvos Respublikos vartotojų teisių apsaugos įstatymo Nr. I-657 2 straipsni
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-780](../../pakeitimai/2026/XV-780.md), 2026-03-26, paskelbta TAR 2026-03-30, i. k. 2026-05182
 Lietuvos Respublikos vartotojų teisių apsaugos įstatymo Nr. I-657 2, 12, 22 ir 40 straipsnių, priedo pakeitimo ir Įstatymo papildymo aštuntuoju-1 skirsniu įstatymas
+
+31.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-268](../../pakeitimai/2025/XV-268.md), 2025-06-12, paskelbta TAR 2025-06-19, i. k. 2025-11116
+Lietuvos Respublikos vartotojų teisių apsaugos įstatymo Nr. I-657 1, 2, 40 straipsnių, aštuntojo skirsnio ir priedo pakeitimo įstatymas
