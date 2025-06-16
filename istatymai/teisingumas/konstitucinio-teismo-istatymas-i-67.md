@@ -29,7 +29,9 @@ Straipsnio pakeitimai:
 
 Konstitucinį Teismą sudaro 9 teisėjai, skiriami devyneriems metams ir tik vienai kadencijai.
 
-Konstitucinis Teismas kas treji metai atnaujinamas vienu trečdaliu. Konstitucinio Teismo teisėjus, taip pat ir atnaujinant Teismo sudėtį, skiria Seimas po lygiai iš kandidatų, kuriuos pateikia Respublikos Prezidentas, Seimo Pirmininkas ir Aukščiausiojo Teismo pirmininkas. Teisėjų kadencijos pabaiga yra atitinkamų metų kovo mėnesio trečiasis ketvirtadienis. Valstybės pareigūnai, pagal Lietuvos Respublikos Konstituciją teikiantys Konstitucinio Teismo teisėjų kandidatūras, privalo ne vėliau kaip prieš tris mėnesius iki eilinės teisėjų kadencijos pabaigos pateikti Seimui naujų teisėjų kandidatūras. Naujai paskirti Konstitucinio Teismo teisėjai Seime prisiekia paskutinę iki jų kadencijos pradžios darbo dieną. Nustatytu laiku nepaskyrus naujo teisėjo, jo pareigas eina kadenciją baigęs teisėjas tol, kol bus paskirtas ir prisieks naujas teisėjas.
+Konstitucinis Teismas kas treji metai atnaujinamas vienu trečdaliu. Konstitucinio Teismo teisėjus, taip pat ir atnaujinant Teismo sudėtį, skiria Seimas po vieną iš kandidatų, kuriuos pateikia Respublikos Prezidentas, Seimo Pirmininkas ir Aukščiausiojo Teismo pirmininkas. Teisėjų kadencijos pabaiga yra atitinkamų metų kovo mėnesio trečiasis ketvirtadienis. Valstybės pareigūnai, pagal Lietuvos Respublikos Konstituciją teikiantys Konstitucinio Teismo teisėjų kandidatūras, privalo ne vėliau kaip prieš šešis mėnesius iki teisėjų kadencijos pabaigos pateikti Seimui naujų teisėjų kandidatūras. Naujai paskirti Konstitucinio Teismo teisėjai Seime prisiekia paskutinę iki jų kadencijos pradžios darbo dieną. Nustatytu laiku nepaskyrus naujo teisėjo, jo pareigas eina kadenciją baigęs teisėjas tol, kol bus paskirtas ir prisieks naujas teisėjas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-256](../../pakeitimai/2025/XV-256.md), 2025-06-05, paskelbta TAR 2025-06-16, i. k. 2025-10902
 
 Kai Konstitucinio Teismo teisėjo įgaliojimai nutrūksta pirma laiko, į laisvą vietą likusiam kadencijos laikui nustatyta bendra tvarka skiriamas naujas teisėjas. Jeigu toks teisėjas šias pareigas ėjo ne ilgiau kaip šešerius metus, tai jis po ne mažesnės kaip trejų metų pertraukos gali eiti Konstitucinio Teismo teisėjo pareigas dar vieną kadenciją.
 
@@ -1624,3 +1626,8 @@ Lietuvos Respublikos Konstitucinio Teismo įstatymo Nr. I-67 papildymo 41-1 stra
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1386](../../pakeitimai/2022/XIV-1386.md), 2022-07-19, paskelbta TAR 2022-07-20, i. k. 2022-15857
 Lietuvos Respublikos Konstitucinio Teismo įstatymo Nr. I-67 29, 73 ir 77 straipsnių pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-256](../../pakeitimai/2025/XV-256.md), 2025-06-05, paskelbta TAR 2025-06-16, i. k. 2025-10902
+Lietuvos Respublikos Konstitucinio Teismo įstatymo Nr. I-67 4 straipsnio pakeitimo įstatymas
