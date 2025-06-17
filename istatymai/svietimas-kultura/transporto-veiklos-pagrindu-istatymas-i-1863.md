@@ -264,9 +264,15 @@ Straipsnio pakeitimai:
 
 12 straipsnis. Kombinuotieji krovinių ir keleivių vežimai
 
-1. Kombinuotasis vežimas – krovinių vežimas iš vienos Europos Sąjungos valstybės narės teritorijos į kitos Europos Sąjungos valstybės narės teritoriją ne mažiau kaip dviejų rūšių – geležinkelių, vidaus vandenų arba jūrų transporto priemonėmis, o pradinę ir (arba) galutinę maršruto dalį – kelių transporto priemonėmis, kai tas pats krovinys, esantis sunkvežimyje, priekaboje ar puspriekabėje su vilkiku ar be jo, keičiamoje talpykloje arba 20 ar daugiau pėdų konteineryje, yra vežamas didesniu kaip 100 km atstumu, matuojant tiesia linija, arba kai krovinys yra vežamas iš krovinio pakrovimo vietos iki artimiausios geležinkelio pakrovimo stoties ar iš artimiausios geležinkelio iškrovimo stoties iki krovinio iškrovimo vietos, arba iš vidaus vandenų ar jūrų uosto ne didesniu kaip 150 km spindulio, matuojant tiesia linija, atstumu.
+1. Kombinuotasis vežimas – krovinių vežimas tarp Europos Sąjungos valstybių narių tuo pačiu sunkvežimiu, priekaba ar puspriekabe (su vilkiku ar be jo), taip pat ta pačia keičiama talpykla arba konteineriu, kurių ilgis 6,096 m (20 pėdų) ar didesnis, kai pradinė ir (arba) paskutinė maršruto dalis vyksta keliu (-iais), o kita maršruto dalis turi vykti geležinkelio linija (‑omis), vidaus vandenų keliu (‑iais) arba jūrų keliu (-iais) ir kai geležinkelio linija (-omis), vidaus vandenų keliu (-iais) arba jūrų keliu (-iais) nuvažiuojamas didesnis nei 100 km atstumas matuojant tiesia linija. Kroviniai keliu (‑iais) turi būti vežami:
+
+1) pradinėje maršruto dalyje iš pakrovimo vietos iki artimiausios tinkamos geležinkelio pakrovimo stoties ir (arba) iš artimiausios tinkamos geležinkelio iškrovimo stoties iki iškrovimo vietos paskutinėje maršruto dalyje;
+
+2) ne didesniu kaip 150 km atstumu matuojant tiesia linija iš pakrovimo ar iškrovimo vidaus vandenų uosto arba jūrų uosto.
+
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1168](../../pakeitimai/2022/XIV-1168.md), 2022-06-23, paskelbta TAR 2022-07-11, i. k. 2022-15162
+[Nr. XV-288](../../pakeitimai/2025/XV-288.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11224
 
 2. Kombinuotasis keleivių vežimas – keleivių vežimas ne mažiau kaip dviejų transporto rūšių transporto priemonėmis, kai toks vežimas vykdomas vienos keleivių vežimo sutarties pagrindu.
 
@@ -645,6 +651,10 @@ transporto veiklos pagrindų įstatymo
 
 4. 2016 m. balandžio 27 d. Europos Parlamento ir Tarybos direktyva 2016/681 dėl keleivio duomenų įrašo (PNR) duomenų naudojimo teroristinių nusikaltimų ir sunkių nusikaltimų prevencijos, nustatymo, tyrimo ir patraukimo už juos baudžiamojon atsakomybėn tikslais.
 
+5. 1992 m. gruodžio 7 d. Tarybos direktyva 92/106/EEB dėl tam tikrų kombinuoto krovinių vežimo tarp valstybių narių tipų bendrųjų taisyklių nustatymo su paskutiniais pakeitimais, padarytais 2013 m. gegužės 13 d. Tarybos direktyva 2013/22/ES.
+Papildyta straipsnio dalimi:
+[Nr. XV-288](../../pakeitimai/2025/XV-288.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11224
+
 _________________
 
 Priedo pakeitimai:
@@ -764,3 +774,8 @@ Lietuvos Respublikos transporto veiklos pagrindų įstatymo Nr. I-1863 2 ir 11 s
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-104](../../pakeitimai/2025/XV-104.md), 2025-01-14, paskelbta TAR 2025-01-22, i. k. 2025-00714
 Lietuvos Respublikos transporto veiklos pagrindų įstatymo Nr. I-1863 2, 11, 19-1, 20 straipsnių ir 1, 3 priedų pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-288](../../pakeitimai/2025/XV-288.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11224
+Lietuvos Respublikos transporto veiklos pagrindų įstatymo Nr. I-1863 12 straipsnio ir 3 priedo pakeitimo įstatymas
