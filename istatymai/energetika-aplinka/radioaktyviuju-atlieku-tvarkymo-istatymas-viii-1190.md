@@ -262,29 +262,37 @@ Lietuvos Respublikos sveikatos apsaugos ministerija (toliau – Sveikatos apsaug
 
 4) atlieka kitas šio įstatymo, kitų įstatymų ir teisės aktų nustatytas funkcijas.
 
+61 straipsnis. Aplinkos ministro ir jo įgaliotos institucijos kompetencija
+
+1. Aplinkos ministras kartu su Valstybinės atominės energetikos saugos inspekcijos viršininku nustato radioaktyviųjų atliekų, pasižyminčių viena ar keliomis pavojingomis savybėmis, nurodytomis 2014 m. gruodžio 18 d. Komisijos reglamento (ES) Nr. 1357/2014, kuriuo pakeičiamas Europos Parlamento ir Tarybos direktyvos 2008/98/EB dėl atliekų ir panaikinančios kai kurias direktyvas III priedas, priede ir 2017 m. birželio 8 d. Tarybos reglamento (ES) 2017/997, kuriuo iš dalies keičiamos Europos Parlamento ir Tarybos direktyvos 2008/98/EB III priedo nuostatos dėl pavojingos savybės HP 14 „ekotoksiškumas“, priede, (toliau – radioaktyviosios atliekos, pasižyminčios pavojingosiomis savybėmis), tvarkymo reikalavimus dėl pavojingųjų savybių galimo poveikio visuomenės sveikatai ir aplinkai ir šių reikalavimų laikymosi priežiūros tvarką.
+
+2. Aplinkos ministro įgaliota institucija šio straipsnio 1 dalyje nurodyta tvarka prižiūri, kad būtų laikomasi radioaktyviųjų atliekų, pasižyminčių pavojingosiomis savybėmis, tvarkymo reikalavimų dėl pavojingųjų savybių galimo poveikio visuomenės sveikatai ir aplinkai.
+
+Papildyta straipsniu:
+[Nr. XV-290](../../pakeitimai/2025/XV-290.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11284
+
 7 straipsnis. Valstybinės atominės energetikos saugos inspekcijos kompetencija
 
-1. Valstybinė atominės energetikos saugos inspekcija atlieka radioaktyviųjų atliekų tvarkymo saugos valstybinį reglamentavimą ir priežiūrą.
+1. Valstybinė atominės energetikos saugos inspekcija:
 
-2. Valstybinė atominės energetikos saugos inspekcija:
+1) prižiūri, kad būtų laikomasi teisės aktų reikalavimų tvarkant radioaktyviąsias atliekas branduolinės energetikos objektuose;
 
-1) nustato branduolinės saugos reikalavimus, reglamentuojančius radioaktyviųjų atliekų klasifikavimą ir radioaktyviųjų atliekų priėmimo į saugyklą ar atliekyną kriterijus;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-1285](../../pakeitimai/2018/XIII-1285.md), 2018-06-21, paskelbta TAR 2018-07-03, i. k. 2018-11178
+2) kartu su aplinkos ministro įgaliota institucija prižiūri, kad būtų laikomasi teisės aktų reikalavimų tvarkant radioaktyviąsias atliekas, pasižyminčias pavojingosiomis savybėmis;
 
-2) suderinusi su Sveikatos apsaugos ministerija, nustato radionuklidų nebekontroliuojamuosius radioaktyvumo lygius medžiagoms ir atliekoms, susidarančioms branduolinės energetikos srities veiklos su jonizuojančiosios spinduliuotės šaltiniais metu;
+3) kas trejus metus teikia Europos Komisijai Vyriausybės nustatyta tvarka parengtą Direktyvos 2011/70/Euratomas įgyvendinimo ataskaitą.
 
-3) tvirtina reikalavimus ir taisykles, reglamentuojančius radioaktyviųjų atliekų tvarkymo saugą branduolinės energetikos objektuose;
+2. Valstybinės atominės energetikos saugos inspekcijos viršininkas:
 
-4) prižiūri ir užtikrina, kad būtų laikomasi teisės aktų reikalavimų tvarkant radioaktyviąsias atliekas branduolinės energetikos objektuose;
+1) nustato radioaktyviųjų atliekų klasifikavimo reikalavimus ir radioaktyviųjų atliekų priėmimo į radioaktyviųjų atliekų saugyklą ar atliekyną kriterijų reikalavimus;
 
-5) teikia Europos Komisijai Vyriausybės nustatyta tvarka parengtą 2011 m. liepos 19 d. Tarybos direktyvos 2011/70/Euratomas, kuria nustatoma panaudoto branduolinio kuro ir radioaktyviųjų atliekų atsakingo ir saugaus tvarkymo Bendrijos sistema, įgyvendinimo ataskaitą. Ši ataskaita pirmą kartą turi būti pateikta ne vėliau kaip 2015 m. rugpjūčio 23 d., po to – kas treji metai;
-Papildyta straipsnio punktu:
-[Nr. XII-841](../../pakeitimai/2014/XII-841.md), 2014-04-17, paskelbta TAR 2014-04-29, i. k. 2014-04866
+2) suderinęs su Sveikatos apsaugos ministerija, nustato radionuklidų nebekontroliuojamuosius radioaktyvumo lygius medžiagoms ir atliekoms, susidarančioms branduolinės energetikos srities veiklos su jonizuojančiosios spinduliuotės šaltiniais metu;
 
-6) atlieka kitas šio įstatymo, kitų įstatymų ir teisės aktų nustatytas funkcijas.
-Straipsnio punkto numeracijos pakeitimas:
-[Nr. XII-841](../../pakeitimai/2014/XII-841.md), 2014-04-17, paskelbta TAR 2014-04-29, i. k. 2014-04866
+3) nustato radioaktyviųjų atliekų tvarkymo saugos branduolinės energetikos objektuose reikalavimus;
+
+4) kartu su aplinkos ministru nustato radioaktyviųjų atliekų, pasižyminčių pavojingosiomis savybėmis, tvarkymo reikalavimus dėl pavojingųjų savybių galimo poveikio visuomenės sveikatai ir aplinkai ir šių reikalavimų laikymosi priežiūros tvarką.
+
+Straipsnio pakeitimai:
+[Nr. XV-290](../../pakeitimai/2025/XV-290.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11284
 
 8 straipsnis. Licencijuojama veikla, licencijų, leidimų ir laikinųjų leidimų išdavimas
 
@@ -408,6 +416,10 @@ RADIOAKTYVIŲJŲ ATLIEKŲ TVARKYMO ĮRENGINIŲ AIKŠTELIŲ PARINKIMAS, PROJEKTAV
 
 1) numatomas pakankamas kiekis radionuklidų barjerų ir taikomos apsaugos priemonės, ribojančios galimą jonizuojančiosios spinduliuotės, įskaitant kontroliuojamą ir nekontroliuojamą radionuklidų išmetimą į aplinką, poveikį atskiriems asmenims, visuomenei ir aplinkai;
 
+11) numatomos ir taikomos priemonės, ribojančios galimą radioaktyviųjų atliekų, pasižyminčių pavojingosiomis savybėmis, pavojingųjų savybių neigiamą poveikį visuomenės sveikatai ir aplinkai;
+Papildyta straipsnio punktu:
+[Nr. XV-290](../../pakeitimai/2025/XV-290.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11284
+
 2) nagrinėjami radioaktyviųjų atliekų tvarkymo įrenginio, išskyrus atliekyną, eksploatavimo nutraukimo konceptualūs planai ir prireikus techninės sąlygos;
 
 3) naudojamos technologijos, pasitvirtinusios praktiškai arba patvirtintos bandymais ar analize Lietuvos Respublikoje ar kitose valstybėse.
@@ -481,19 +493,24 @@ Pakeistas straipsnio pavadinimas:
 
 1. Nutarimą dėl radioaktyviųjų atliekų atliekyno uždarymo priima Vyriausybė Energetikos ministerijos teikimu.
 
-11. Radioaktyviųjų atliekų atliekyno uždarymas turi būti vykdomas pagal galutinį atliekyno uždarymo planą, kurį parengia radioaktyviųjų atliekų atliekyną eksploatuojanti organizacija ir suderina su Valstybine atominės energetikos saugos inspekcija. Ne vėliau kaip prieš dvejus metus iki radioaktyviųjų atliekų atliekyno uždarymo privalo būti parengtas ir Valstybinei atominės energetikos saugos inspekcijai pateiktas derinti galutinis radioaktyviųjų atliekų atliekyno uždarymo planas. Valstybinė atominės energetikos saugos inspekcija priima sprendimą dėl galutinio atliekyno uždarymo plano suderinimo Branduolinės saugos įstatymo 34 straipsnyje nurodytais terminais. Valstybinė atominės energetikos saugos inspekcija suderina galutinį atliekyno uždarymo planą, jeigu galutiniame radioaktyviųjų atliekų atliekyno uždarymo plane radioaktyviųjų atliekų atliekyną eksploatuojanti organizacija pagrindžia teigiamas išvadas dėl galimybės saugiai atlikti atliekyno uždarymą ir jeigu šios išvados yra pagrįstos objektyviomis aplinkybėmis ir atitinka radioaktyviųjų atliekų atliekyno saugą reglamentuojančius teisės aktus. Radioaktyviųjų atliekų atliekyną eksploatuojanti organizacija galutinį atliekyno uždarymo planą, suderintą su Valstybine atominės energetikos saugos inspekcija, vadovaudamasi Branduolinės energijos įstatymo 32 straipsnio nuostatomis teikia tvirtinti Energetikos ministerijai.
+11. Atliekyno uždarymas turi būti vykdomas pagal galutinį atliekyno uždarymo planą. Ne vėliau kaip prieš dvejus metus iki atliekyno uždarymo radioaktyviųjų atliekų atliekyną eksploatuojanti organizacija privalo parengti galutinį atliekyno uždarymo planą ir pateikti jį derinti Valstybinei atominės energetikos saugos inspekcijai. Jeigu į atliekyną yra padėtos radioaktyviosios atliekos, pasižyminčios pavojingosiomis savybėmis, galutinį atliekyno uždarymo planą Valstybinė atominės energetikos saugos inspekcija teikia derinti aplinkos ministro įgaliotai institucijai. Aplinkos ministro įgaliota institucija išvadą dėl galutinio atliekyno uždarymo plano atitikties radioaktyviųjų atliekų, pasižyminčių pavojingosiomis savybėmis, tvarkymo reikalavimams dėl pavojingųjų savybių galimo poveikio visuomenės sveikatai ir aplinkai pateikia Valstybinei atominės energetikos saugos inspekcijai per 2 mėnesius nuo atliekyno uždarymo plano gavimo institucijoje dienos. Valstybinė atominės energetikos saugos inspekcija priima sprendimą dėl galutinio atliekyno uždarymo plano suderinimo Branduolinės saugos įstatymo 34 straipsnyje nurodytais terminais. Valstybinė atominės energetikos saugos inspekcija suderina galutinį atliekyno uždarymo planą, jeigu galutiniame atliekyno uždarymo plane radioaktyviųjų atliekų atliekyną eksploatuojanti organizacija pagrindžia teigiamas išvadas dėl galimybės saugiai atlikti atliekyno uždarymą ir jeigu šios išvados yra pagrįstos objektyviomis aplinkybėmis ir atitinka atliekyno saugą reglamentuojančius teisės aktus. Radioaktyviųjų atliekų atliekyną eksploatuojanti organizacija galutinį atliekyno uždarymo planą, suderintą su Valstybine atominės energetikos saugos inspekcija, teikia tvirtinti energetikos ministrui.
 Papildyta straipsnio dalimi:
 [Nr. XIII-1285](../../pakeitimai/2018/XIII-1285.md), 2018-06-21, paskelbta TAR 2018-07-03, i. k. 2018-11178
+Straipsnio dalies pakeitimai:
+[Nr. XV-290](../../pakeitimai/2025/XV-290.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11284
 
 2. Eksploatuojanti organizacija prieš uždarant atliekyną įstatymų nustatyta tvarka privalo užtikrinti, kad būtų neterminuotai saugomi Valstybinės atominės energetikos saugos inspekcijos viršininko nustatyti į atliekyną padėtų radioaktyviųjų atliekų apskaitos dokumentai, taip pat atliekyno aikštelės ir konstrukcijų techniniai dokumentai.
 
-3. Atliekyno priežiūrą po uždarymo atlieka radioaktyviųjų atliekų tvarkytojas. Radioaktyviųjų atliekų tvarkytojas parengia ir tvirtina Priežiūros po radioaktyviųjų atliekų atliekyno uždarymo programą. Priežiūros po radioaktyviųjų atliekų atliekyno uždarymo programa turi būti suderinta su Lietuvos Respublikos aplinkos ministerija, Sveikatos apsaugos ministerija ir Valstybine atominės energetikos saugos inspekcija, kurios šią programą peržiūri, įvertina ir suderina ne vėliau kaip per 3 mėnesius nuo visų reikiamų ir tinkamai įformintų dokumentų ar informacijos, šių institucijų prašomos pateikti ar patikslinti, gavimo ir nurodytų trūkumų pašalinimo dienos. Reikalavimus Priežiūros po radioaktyviųjų atliekų atliekyno uždarymo programai nustato Valstybinė atominės energetikos saugos inspekcija.
+3. Atliekyno priežiūrą po jo uždarymo atlieka radioaktyviųjų atliekų tvarkytojas. Radioaktyviųjų atliekų tvarkytojas parengia ir tvirtina Priežiūros po radioaktyviųjų atliekų atliekyno uždarymo programą. Priežiūros po radioaktyviųjų atliekų atliekyno uždarymo programa turi būti suderinta su Lietuvos Respublikos aplinkos ministerija, Sveikatos apsaugos ministerija ir Valstybine atominės energetikos saugos inspekcija, kurios šią programą suderina ne vėliau kaip per 3 mėnesius nuo visų reikiamų ir tinkamai įformintų dokumentų ar informacijos, šių institucijų prašomos pateikti ar patikslinti, gavimo ir nurodytų trūkumų pašalinimo dienos. Priežiūros po radioaktyviųjų atliekų atliekyno uždarymo programos reikalavimus nustato Valstybinės atominės energetikos saugos inspekcijos viršininkas.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1285](../../pakeitimai/2018/XIII-1285.md), 2018-06-21, paskelbta TAR 2018-07-03, i. k. 2018-11178
+[Nr. XV-290](../../pakeitimai/2025/XV-290.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11284
 
 4. Bet kuriuo priežiūros laikotarpiu aptikus nekontroliuojamą radioaktyviųjų medžiagų nuotėkį į aplinką arba tokio nuotėkio galimumą, radioaktyviųjų atliekų tvarkytojas imasi visų reikalingų priemonių nekontroliuojamam radioaktyviųjų medžiagų nuotėkiui sustabdyti, tokio nuotėkio neigiamiems padariniams pašalinti ir užtikrinti galimo nuotėkio prevenciją.
 
-5. Uždaryto radioaktyviųjų atliekų atliekyno priežiūra Energetikos ministerijos teikimu gali būti nutraukta Vyriausybės nutarimu, Energetikos ministerijai suderinus su Valstybine atominės energetikos saugos inspekcija.
+5. Uždaryto atliekyno priežiūra Energetikos ministerijos teikimu gali būti nutraukta Vyriausybės nutarimu, Energetikos ministerijai suderinus su Valstybine atominės energetikos saugos inspekcija. Jeigu į atliekyną yra padėtos radioaktyviosios atliekos, pasižyminčios pavojingosiomis savybėmis, Energetikos ministerija uždaryto atliekyno priežiūros nutraukimą suderina ir su aplinkos ministro įgaliota institucija.
+Straipsnio dalies pakeitimai:
+[Nr. XV-290](../../pakeitimai/2025/XV-290.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11284
 
 AŠTUNTASIS SKIRSNIS
 ATSAKOMYBĖ UŽ ŠIO ĮSTATYMO PAŽEIDIMUS IR CIVILINĖ ATSAKOMYBĖ UŽ BRANDUOLINĘ ŽALĄ
@@ -631,3 +648,8 @@ Lietuvos Respublikos radioaktyviųjų atliekų tvarkymo įstatymo Nr. VIII-1190 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1883](../../pakeitimai/2023/XIV-1883.md), 2023-04-18, paskelbta TAR 2023-04-21, i. k. 2023-07768
 Lietuvos Respublikos radioaktyviųjų atliekų tvarkymo įstatymo Nr. VIII-1190 11 ir 17 straipsnių pakeitimo įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-290](../../pakeitimai/2025/XV-290.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11284
+Lietuvos Respublikos radioaktyviųjų atliekų tvarkymo įstatymo Nr. VIII-1190 7, 14, 21 straipsnių pakeitimo ir Įstatymo papildymo 6-1 straipsniu įstatymas
