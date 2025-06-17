@@ -544,7 +544,14 @@ Straipsnio dalies pakeitimai:
 
 3. Tarptautinis vežimas yra kelių transporto priemonėmis arba keliais transportavimo būdais vykdomas keleivių ar krovinių vežimas, kurio metu kelių transporto priemonė kerta valstybės sieną. Tarptautiniais vežimais laikomi:
 
-1) įvairiarūšio vežimo operacijos – tai kombinuotieji vežimai arba vežimo operacijos Europos Sąjungos teritorijoje, kuriuos vykdant ne didesniu kaip 150 km atstumu arba iki artimiausio transporto terminalo vežamas vienas arba keli konteineriai ar nuimamieji kėbulai, kurių bendras maksimalus ilgis ne didesnis kaip 45 pėdos ir kuriuose naudojamas vandens transportas, laikantis sąlygos, kad pradinėje arba galinėje maršruto dalyje naudojamos dviašės motorinės transporto priemonės su triaše puspriekabe ar triašės motorinės transporto priemonės su dviaše arba triaše puspriekabe; paslaugą teikiantis artimiausias transporto terminalas gali būti kitoje Europos Sąjungos valstybėje narėje negu Europos Sąjungos valstybė narė, kurioje krovinys buvo pakrautas į konteinerį ar nuimamąjį kėbulą arba iš jo iškrautas;
+1) įvairiarūšio vežimo operacijos:
+
+a) Lietuvos Respublikos transporto veiklos pagrindų įstatymo 12 straipsnio 1 dalyje apibrėžtos kombinuotojo vežimo operacijos, kurias vykdant vežamas vienas arba keli konteineriai arba keičiamos talpyklos, kurių bendras didžiausias ilgis neviršija 13,716 m (45 pėdų), arba
+
+b) vežimo operacijos, kurias vykdant vežamas vienas ar keli konteineriai arba keičiamos talpyklos, kurių bendras didžiausias ilgis neviršija 13,716 m (45 pėdų), ir kurioms vykdyti naudojamas vandens transportas, su sąlyga, kad keliu (-iais) vykdomos pradinės arba paskutinės maršruto dalies atstumas Europos Sąjungos teritorijoje neviršija 150 km; šiame papunktyje nurodytas 150 km atstumas gali būti viršytas, kad būtų pasiektas artimiausias numatytą paslaugą teikiantis tinkamas transporto terminalas, tais atvejais, kai naudojamos šios transporto priemonės: dviašės motorinės transporto priemonės su triašėmis puspriekabėmis arba triašės motorinės transporto priemonės su dviašėmis ar triašėmis puspriekabėmis; arba susisiekimo ministro nustatytais atvejais triašės motorinės transporto priemonės su dviašėmis arba triašėmis puspriekabėmis, vežančios vieną ar daugiau konteinerių arba keičiamų talpyklų, kurių bendras didžiausias ilgis ne didesnis kaip 13,716 m (45 pėdos), arba dviašės motorinės transporto priemonės su triašėmis puspriekabėmis, vežančios vieną ar daugiau konteinerių arba keičiamų talpyklų, kurių bendras didžiausias ilgis ne didesnis kaip 13,716 m (45 pėdos); artimiausias įvairiarūšio vežimo operacijoms vykdyti tinkamą paslaugą teikiantis transporto terminalas gali būti kitoje Europos Sąjungos valstybėje narėje nei Europos Sąjungos valstybė narė, kurioje krovinys buvo pakrautas arba iškrautas;
+
+Straipsnio punkto pakeitimai:
+[Nr. XV-289](../pakeitimai/2025/XV-289.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11226
 
 2) dvišalės krovinių vežimo operacijos – tai krovinių vežimas už atlygį iš vežėjo įsisteigimo Europos Sąjungos valstybės narės teritorijos į kitos Europos Sąjungos valstybės narės teritoriją ar į trečiosios šalies teritoriją arba iš kitos Europos Sąjungos valstybės narės teritorijos ar trečiosios šalies teritorijos į vežėjo įsisteigimo Europos Sąjungos valstybės narės teritoriją tranzitu, kertant vienos ar kelių valstybių teritorijas;
 
@@ -1666,7 +1673,7 @@ Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                     ALGIRDAS BRAZAUSKAS
 
-„Lietuvos Respublikos
+Lietuvos Respublikos
 kelių transporto kodekso
 priedas
 
@@ -1688,7 +1695,9 @@ priedas
 
 8. 2014 m. vasario 4 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 165/2014 dėl kelių transporto priemonėse naudojamų tachografų, kuriuo panaikinamas Tarybos reglamentas (EEB) Nr. 3821/85 dėl kelių transporto priemonėse naudojamų tachografų ir iš dalies keičiamas Europos Parlamento ir Tarybos reglamentas (EB) Nr. 561/2006 dėl tam tikrų su kelių transportu susijusių socialinių teisės aktų suderinimo, su paskutiniais pakeitimais, padarytais 2020 m. liepos 15 d. Europos Parlamento ir Tarybos reglamentu (ES) 2020/1054.
 
-9. 2015 m. balandžio 29 d. Europos Parlamento ir Tarybos direktyva (ES) 2015/719, kuria iš dalies keičiama Tarybos direktyva 96/53/EB, nustatanti tam tikrų Bendrijoje nacionaliniam ir tarptautiniam vežimui naudojamų kelių transporto priemonių didžiausius leistinus matmenis ir tarptautiniam vežimui naudojamų kelių transporto priemonių didžiausią leistiną masę.
+9. 1996 m. liepos 25 d. Tarybos direktyva 96/53/EB, nustatanti tam tikrų Bendrijoje nacionaliniam ir tarptautiniam vežimui naudojamų kelių transporto priemonių didžiausius leistinus matmenis ir tarptautiniam vežimui naudojamų kelių transporto priemonių didžiausią leistiną masę, su paskutiniais pakeitimais, padarytais 2019 m. birželio 20 d. Reglamentu (ES) 2019/1242.
+Punkto pakeitimai:
+[Nr. XV-289](../pakeitimai/2025/XV-289.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11226
 
 10. 2020 m. liepos 15 d. Europos Parlamento ir Tarybos reglamentas (ES) 2020/1056 dėl elektroninės krovinių vežimo informacijos.
 
@@ -1827,3 +1836,8 @@ Lietuvos Respublikos kelių transporto kodekso 8-2 ir 18-1 straipsnių pakeitimo
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-120](../pakeitimai/2025/XV-120.md), 2025-03-13, paskelbta TAR 2025-03-18, i. k. 2025-04414
 Lietuvos Respublikos kelių transporto kodekso 21 straipsnio pakeitimo įstatymas
+
+26.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-289](../pakeitimai/2025/XV-289.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11226
+Lietuvos Respublikos kelių transporto kodekso 9 straipsnio ir priedo pakeitimo įstatymas
