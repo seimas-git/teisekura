@@ -266,14 +266,23 @@ Straipsnio dalies pakeitimai:
 
 7. Atsakingoji institucija aplinkos ministro nustatyta tvarka gali priimti sprendimą pratęsti atrankos išvados galiojimą ne ilgesniam kaip 3 metų terminui per 10 darbo dienų nuo planuojamos ūkinės veiklos organizatoriaus pateikto motyvuoto prašymo dėl atrankos išvados galiojimo termino pratęsimo, jeigu planuojamos ūkinės veiklos organizatorius pateikė pagrįstą informaciją, kad planuojama ūkinė veikla, jos vykdymo ir vietos sąlygos, kuriomis remiantis priimta atrankos išvada, nepasikeitė. Atsakingoji institucija paskelbia visuomenei sprendimą apie atrankos išvados galiojimo termino pratęsimą aplinkos ministro nustatyta tvarka.
 
-8. Kai planuojamos ūkinės veiklos organizatoriaus ar poveikio aplinkai vertinimo dokumentų rengėjo pateikta atrankos informacija neatitinka aplinkos ministro nustatytų reikalavimų ar kai planuojamą ūkinę veiklą numatoma įgyvendinti Europos ekologinio tinklo „Natura 2000“ teritorijoje ar šios teritorijos artimoje aplinkoje, bet planuojamos ūkinės veiklos organizatorius ar poveikio aplinkai vertinimo dokumentų rengėjas nepateikia aplinkos ministro įgaliotos saugomų teritorijų institucijos išvados, kad planuojamos ūkinės veiklos įgyvendinimas nedarys reikšmingo poveikio Europos ekologinio tinklo „Natura 2000“ teritorijoms ar šių teritorijų artimai aplinkai, atsakingoji institucija neatlieka atrankos dėl poveikio aplinkai vertinimo ir ne vėliau kaip per 5 darbo dienas nuo atrankos informacijos gavimo dienos aplinkos ministro nustatyta tvarka apie tai informuoja planuojamos ūkinės veiklos organizatorių ir (ar) poveikio aplinkai vertinimo dokumentų rengėją.
+8. Kai planuojamos ūkinės veiklos organizatoriaus ar poveikio aplinkai vertinimo dokumentų rengėjo pateikta atrankos informacija neatitinka aplinkos ministro nustatytų reikalavimų ar kai planuojamą ūkinę veiklą numatoma įgyvendinti Europos ekologinio tinklo „Natura 2000“ teritorijoje ar šios teritorijos artimoje aplinkoje, bet planuojamos ūkinės veiklos organizatorius ar poveikio aplinkai vertinimo dokumentų rengėjas nepateikia aplinkos ministro įgaliotos saugomų teritorijų institucijos išvados, kad planuojamos ūkinės veiklos įgyvendinimas nedarys reikšmingo poveikio Europos ekologinio tinklo „Natura 2000“ teritorijoms, atsakingoji institucija neatlieka atrankos dėl poveikio aplinkai vertinimo ir ne vėliau kaip per 5 darbo dienas nuo atrankos informacijos gavimo dienos aplinkos ministro nustatyta tvarka apie tai informuoja planuojamos ūkinės veiklos organizatorių ir (ar) poveikio aplinkai vertinimo dokumentų rengėją.
+Straipsnio dalies pakeitimai:
+[Nr. XV-258](../../pakeitimai/2025/XV-258.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11025
 
 III SKYRIUS
 POVEIKIO APLINKAI VERTINIMAS
 
 8 straipsnis. Poveikio aplinkai vertinimo programa
 
-1. Šio įstatymo 3 straipsnio 1 dalyje nurodytais atvejais planuojamos ūkinės veiklos organizatorius turi teisę nuspręsti rengti poveikio aplinkai vertinimo programą (toliau – programa) ar pranešimą apie poveikio aplinkai vertinimo pradžią. Programa privaloma, jeigu turi būti atliktas planuojamos ūkinės veiklos tarpvalstybinis poveikio aplinkai vertinimas šio įstatymo 10 straipsnio 3 dalyje nurodytais pagrindais ir programos pateikimas kitai valstybei nustatytas tarptautinėmis sutartimis, kurias Lietuvos Respublika ir kita valstybė yra sudariusios.
+1. Šio įstatymo 3 straipsnio 1 dalyje nurodytais atvejais planuojamos ūkinės veiklos organizatorius turi teisę nuspręsti rengti poveikio aplinkai vertinimo programą (toliau – programa) ar pranešimą apie poveikio aplinkai vertinimo pradžią. Programa privaloma, jeigu:
+
+1) turi būti atliktas planuojamos ūkinės veiklos tarpvalstybinis poveikio aplinkai vertinimas šio įstatymo 10 straipsnio 3 dalyje nurodytais pagrindais ir programa privalo būti pateikta kitai valstybei vadovaujantis tarptautinėmis sutartimis, kurias Lietuvos Respublika ir kita valstybė yra sudariusios;
+
+2) planuojama ūkinė veikla, pripažinta strateginiu projektu pagal 2024 m. balandžio 11 d. Europos Parlamento ir Tarybos reglamentą (ES) 2024/1252, kuriuo nustatoma saugaus ir tvaraus ypatingos svarbos žaliavų tiekimo užtikrinimo sistema ir kuriuo iš dalies keičiami reglamentai (ES) Nr. 168/2013, (ES) 2018/858, (ES) 2018/1724 ir (ES) 2019/1020.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-258](../../pakeitimai/2025/XV-258.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11025
 
 2. Programoje nustatoma ataskaitos turinys ir privalomi išnagrinėti klausimai.
 
@@ -466,7 +475,11 @@ PLANUOJAMOS ŪKINĖS VEIKLOS, KURIOS POVEIKIS APLINKAI PRIVALO BŪTI VERTINAMAS,
 
 1.3.2. jeigu vištoms laikyti yra 60 000 ir daugiau vietų;
 
-1.4. užtvankų ir kitų įrenginių, skirtų vandens sulaikymui ar ilgalaikiam saugojimui, įrengimas (5 milijonai ar daugiau m3 vandens tūrio arba kai vandens paviršiaus plotas – 250 ha ar didesnis).
+1.4. užtvankų ir kitų įrenginių, skirtų vandens sulaikymui ar ilgalaikiam saugojimui, įrengimas (5 milijonai ar daugiau m3 vandens tūrio arba kai vandens paviršiaus plotas – 250 ha ar didesnis);
+
+1.5. akvakultūros ekologinės gamybos veikla (akvakultūra suprantama taip, kaip apibrėžiama 2013 m. gruodžio 11 d. Europos Parlamento ir Tarybos reglamente (ES) Nr. 1380/2013 dėl bendros žuvininkystės politikos, kuriuo iš dalies keičiami Tarybos reglamentai (EB) Nr. 1954/2003 ir (EB) Nr. 1224/2009 bei panaikinami Tarybos reglamentai (EB) Nr. 2371/2002 ir (EB) Nr. 639/2004 bei Tarybos sprendimas 2004/585/EB, su visais pakeitimais, o ekologinė gamyba suprantama taip, kaip apibrėžiama 2018 m. gegužės 30 d. Europos Parlamento ir Tarybos reglamente (ES) Nr. 2018/848 dėl ekologinės gamybos ir ekologiškų produktų ženklinimo, kuriuo panaikinamas Tarybos reglamentas (EB) Nr. 834/2007, su visais pakeitimais), kai per metus pagaminama daugiau kaip 20 tonų akvakultūros produktų.
+Papildyta straipsnio dalimi:
+[Nr. XV-258](../../pakeitimai/2025/XV-258.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11025
 
 2. Gavyba ir perdirbamoji pramonė:
 
@@ -536,9 +549,13 @@ PLANUOJAMOS ŪKINĖS VEIKLOS, KURIOS POVEIKIS APLINKAI PRIVALO BŪTI VERTINAMAS,
 
 6.4. cheminių augalų apsaugos produktų ir biocidų gamyba pramoniniu mastu naudojant cheminės konversijos procesus;
 
-6.5. farmacinių produktų gamyba pramoniniu mastu taikant cheminius ar biologinius procesus;
+6.5. pagrindinių vaistų pramonės gaminių gamyba (įskaitant vaistinių aktyviųjų medžiagų, dėl jų farmakologinių savybių naudojamų antibiotikų, pagrindinių vitaminų, salicilo ir O-acetilsalicilo rūgšties ir kitų vaistų gamyboje, gamybą; kraujo perdirbimą; chemiškai gryno cukraus gamybą; liaukų perdirbimą, liaukų ekstraktų gamybą) pramoniniu mastu taikant cheminius ar biologinius procesus;
+Papunkčio pakeitimai:
+[Nr. XV-258](../../pakeitimai/2025/XV-258.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11025
 
-6.6. naftos, naftos chemijos produktų, cheminių medžiagų ir cheminių mišinių saugojimas saugyklose (kai vienu metu saugoma 200 000 ir daugiau tonų);
+6.6. naftos, naftos chemijos produktų, cheminių medžiagų ir (ar) cheminių mišinių, išskyrus gamtoje randamas chemines medžiagas ir (ar) cheminius mišinius, kurie chemiškai nemodifikuoti ir neklasifikuojami kaip pavojingi, saugojimas sandėliavimo paskirties pastatuose ir (ar) aikštelėse (kai vienu metu saugoma 200 000 ar daugiau tonų);
+Papunkčio pakeitimai:
+[Nr. XV-258](../../pakeitimai/2025/XV-258.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11025
 
 6.7. sprogmenų gamyba.
 
@@ -558,7 +575,9 @@ PLANUOJAMOS ŪKINĖS VEIKLOS, KURIOS POVEIKIS APLINKAI PRIVALO BŪTI VERTINAMAS,
 
 8.4. automobilių kelių, turinčių keturias ir daugiau eismo juostų, tiesimas ar automobilių kelių, turinčių mažiau negu keturias eismo juostas, rekonstravimas įrengiant keturias ar daugiau eismo juostų turintį automobilių kelią (kai tiesiamas ar rekonstruojamas 10 km ar ilgesnis nenutrūkstamas automobilių kelio ruožas);
 
-8.5. pagrindinių viešojo naudojimo geležinkelių tiesimas;
+8.5. geležinkelių linijų, įskaitant antruosius ir (ar) trečiuosius geležinkelio kelius jose, tiesimas;
+Papunkčio pakeitimai:
+[Nr. XV-258](../../pakeitimai/2025/XV-258.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11025
 
 8.6. oro uostų ar aerodromų įrengimas (kai kilimo ir tūpimo takas – 2 100 m arba ilgesnis);
 
@@ -659,9 +678,13 @@ PLANUOJAMOS ŪKINĖS VEIKLOS, KURIAI TURI BŪTI ATLIEKAMA ATRANKA DĖL POVEIKIO 
 
 1.1.22. putpelėms – 20 000 ar daugiau;
 
-1.2. žuvų auginimas ar veisimas (jūroje ar akvakultūros tvenkiniuose, kurių bendras plotas – 5 ha ar didesnis);
+1.2. žuvų auginimas ar veisimas (jūroje ar akvakultūros tvenkiniuose, kurių bendras plotas – 5 ha ar didesnis), išskyrus Lietuvos Respublikos planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymo 1 priedo 1.5 papunktyje nurodytą ūkinę veiklą;
+Papunkčio pakeitimai:
+[Nr. XV-258](../../pakeitimai/2025/XV-258.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11025
 
-1.3. vandens išteklių naudojimas žemės ūkio reikmėms, įskaitant sausinimo ir drėkinimo sistemų įrengimą (kai nusausinamas 5 ha ar didesnis plotas arba kai drėkinimui sunaudojama 50 m3 ar daugiau vandens per parą);
+1.3. vandens išteklių naudojimas žemės ūkio reikmėms, įskaitant sausinimo ir drėkinimo sistemų įrengimą (kai nusausinamas 5 ha ar didesnis plotas arba kai drėkinimui sunaudojama 100 m3 ar daugiau vandens per parą);
+Papunkčio pakeitimai:
+[Nr. XV-258](../../pakeitimai/2025/XV-258.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11025
 
 1.4. užtvankų ir kitų įrenginių, skirtų vandens sulaikymui ar nuolatiniam saugojimui, įrengimas (daugiau kaip 200 000 m3 vandens tūrio, bet mažiau kaip 5 milijonai m3 arba kai jų vandens paviršiaus plotas mažesnis kaip 250 ha, bet didesnis kaip 10 ha);
 
@@ -671,7 +694,9 @@ PLANUOJAMOS ŪKINĖS VEIKLOS, KURIAI TURI BŪTI ATLIEKAMA ATRANKA DĖL POVEIKIO 
 
 1.6.1. ūkininko sodybos statinių – vieno buto gyvenamosios paskirties pastato su pagalbinio ūkio paskirties statiniais statybos zonos nustatymą;
 
-1.6.2. kai planuojamoje teritorijoje numatoma vykdyti Lietuvos Respublikos planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymo 1 priede ar šiame priede nurodytą ūkinę veiklą;
+1.6.2. kai planuojamoje teritorijoje numatoma vykdyti Planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymo 1 priede ar šiame priede nurodytą ūkinę veiklą;
+Papunkčio pakeitimai:
+[Nr. XV-258](../../pakeitimai/2025/XV-258.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11025
 
 1.7. miško įveisimas ar miško iškirtimas keičiant žemės naudmenas, kai:
 
@@ -779,7 +804,9 @@ PLANUOJAMOS ŪKINĖS VEIKLOS, KURIAI TURI BŪTI ATLIEKAMA ATRANKA DĖL POVEIKIO 
 
 6.5. elastomerų gamyba (kai gamybos pajėgumas – 5 ar daugiau tonų per parą);
 
-6.6. naftos, naftos chemijos produktų, cheminių medžiagų ir cheminių mišinių saugojimas statiniuose (sandėliuose ar aikštelėse) (kai talpa – mažiau kaip 200 000 tonų, bet daugiau kaip 5 000 tonų);
+6.6. naftos, naftos chemijos produktų, cheminių medžiagų ir (ar) cheminių mišinių, išskyrus gamtoje randamas chemines medžiagas ir (ar) cheminius mišinius, kurie chemiškai nemodifikuoti ir neklasifikuojami kaip pavojingi, saugojimas sandėliavimo paskirties pastatuose ir (ar) aikštelėse (kai vienu metu saugoma mažiau kaip 200 000 tonų, bet daugiau kaip 2 500 tonų);
+Papunkčio pakeitimai:
+[Nr. XV-258](../../pakeitimai/2025/XV-258.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11025
 
 6.7. farmacinių produktų gamyba, išskyrus Planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymo 1 priedo 6.5 papunktyje nurodytą veiklą (kai gamybos pajėgumas – 5 ar daugiau tonų per parą).
 
@@ -822,7 +849,9 @@ Produktų iš elastomerų gamyba ar perdirbimas (kai gamybos ar perdirbimo pajė
 
 10.2. urbanistinių objektų (išskyrus gyvenamuosius pastatus, kai jų statyba numatyta savivaldybės lygmens bendruosiuose planuose), įskaitant prekybos ar pramogų centrus, autobusų ar troleibusų parkus, automobilių stovėjimo aikšteles ar garažų kompleksus, sporto ir sveikatingumo kompleksus, statyba (kai objekto ir jo priklausinių užimamas plotas didesnis kaip 1 ha);
 
-10.3. Planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymo 1 priedo 8.5 papunktyje nenurodytų geležinkelių (2 km ar ilgesnių) tiesimas, išskyrus geležinkelio eismo transporto saugos ir aplinkos apsaugos priemonių įrengimą;
+10.3. Planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymo 1 priedo 8.5 papunktyje nenurodytų geležinkelio kelių (2 km ar ilgesnių) tiesimas, išskyrus geležinkelių transporto eismo saugos ir aplinkos apsaugos priemonių įrengimą;
+Papunkčio pakeitimai:
+[Nr. XV-258](../../pakeitimai/2025/XV-258.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11025
 
 10.4. intermodalinių perkrovimo įrenginių ir terminalų statyba (kai užstatomas 0,5 ha ar didesnis plotas);
 
@@ -1052,3 +1081,8 @@ Lietuvos Respublikos planuojamos ūkinės veiklos poveikio aplinkai vertinimo į
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2039](../../pakeitimai/2023/XIV-2039.md), 2023-06-08, paskelbta TAR 2023-06-22, i. k. 2023-12401
 Lietuvos Respublikos planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymo Nr. I-1495 2, 5, 6, 7, 8 ir 11 straipsnių pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-258](../../pakeitimai/2025/XV-258.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11025
+Lietuvos Respublikos planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymo Nr. I-1495 2, 3, 7, 8, 11 straipsnių ir 1, 2 priedų pakeitimo įstatymas
