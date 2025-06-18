@@ -627,15 +627,20 @@ Jeigu fizinis asmuo, juridinis asmuo ar jo padalinys (įskaitant užsienio valst
 
 Planuojantis, vykdantis ar užbaigiantis ūkinę veiklą fizinis ar juridinis asmuo privalo užtikrinti, kad pasirengimo vykdyti planuojamą ūkinę veiklą ir (ar) ūkinės veiklos vykdymo, ir (ar) ūkinės veiklos užbaigimo etapuose būtų įgyvendintos sprendime dėl poveikio aplinkai nustatytos planuojamos ūkinės veiklos įgyvendinimo sąlygos ir priemonės reikšmingam neigiamam poveikiui aplinkai išvengti, sumažinti, kompensuoti ir (ar) atkurti, kas pažeista, arba atrankos išvadoje nustatytos priemonės reikšmingam neigiamam poveikiui aplinkai išvengti ir (ar) užkirsti jam kelią.
 
-Fizinis ar juridinis asmuo, rengiantis Lietuvos Respublikos statybos įstatyme nurodytus statinių, kuriuose planuojama vykdyti ūkinę veiklą, galinčią daryti poveikį aplinkai, projektus, statinio projekte privalo numatyti priemones gamtos ištekliams racionaliai naudoti, suprojektuoti priemones reikšmingam neigiamam poveikiui aplinkai išvengti, užkirsti jam kelią, sumažinti, kompensuoti ir (ar) atkurti, kas pažeista, vadovaudamasis šio straipsnio trečiojoje dalyje nurodytu sprendimu dėl poveikio aplinkai ar atrankos išvada.
+Fizinis ar juridinis asmuo, rengiantis Lietuvos Respublikos statybos įstatyme nurodytus statinių, kuriuose planuojama vykdyti ūkinę veiklą, galinčią daryti poveikį aplinkai, projektus, projektiniuose pasiūlymuose ir statinio projekte privalo numatyti priemones gamtos ištekliams racionaliai naudoti, suprojektuoti priemones reikšmingam neigiamam poveikiui aplinkai išvengti, užkirsti jam kelią, sumažinti, kompensuoti ir (ar) atkurti tai, kas pažeista, vadovaudamasis šio straipsnio trečiojoje dalyje nurodytu sprendimu dėl poveikio aplinkai ar atrankos išvada.
+Straipsnio dalies pakeitimai:
+[Nr. XV-257](../../pakeitimai/2025/XV-257.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11024
 
-Statybos įstatyme nurodytos valstybės institucijos, nagrinėjusios poveikio aplinkai vertinimo dokumentus ar atrankos informaciją, ir savivaldybės administracija, tikrindamos statinių, kuriuose bus vykdoma ūkinė veikla, kuriai atliktas poveikio aplinkai vertinimas arba atranka, projektų atitiktį, pagal kompetenciją tikrina, ar bus įgyvendintos sprendime dėl poveikio aplinkai nustatytos konkrečiu statybos etapu būtinos įgyvendinti sąlygos ir suprojektuotos sprendime dėl poveikio aplinkai nustatytos konkrečiu statybos etapu būtinos įgyvendinti priemonės reikšmingam neigiamam poveikiui aplinkai išvengti, sumažinti, kompensuoti ir (ar) atkurti tai, kas pažeista, arba atrankos išvadoje nustatytos konkrečiu statybos etapu būtinos įgyvendinti priemonės reikšmingam neigiamam poveikiui aplinkai išvengti ir (ar) užkirsti jam kelią. Papildomai aplinkos ministro įgaliota institucija, tikrindama tokių statinių projektus, tikrina, ar:
+Statybos įstatyme nurodytos valstybės institucijos, nagrinėjusios poveikio aplinkai vertinimo dokumentus ar atrankos informaciją, ir savivaldybės administracija, tikrindamos statinių, kuriuose bus vykdoma ūkinė veikla, kuriai atliktas poveikio aplinkai vertinimas arba atranka, projektinių pasiūlymų atitiktį, pagal kompetenciją tikrina, ar bus įgyvendintos sprendime dėl poveikio aplinkai nustatytos konkrečiu statybos etapu būtinos įgyvendinti sąlygos ir suprojektuotos sprendime dėl poveikio aplinkai nustatytos konkrečiu statybos etapu būtinos įgyvendinti priemonės reikšmingam neigiamam poveikiui aplinkai išvengti, sumažinti, kompensuoti ir (ar) atkurti tai, kas pažeista, arba atrankos išvadoje nustatytos konkrečiu statybos etapu būtinos įgyvendinti priemonės reikšmingam neigiamam poveikiui aplinkai išvengti ir (ar) užkirsti jam kelią. Papildomai aplinkos ministro įgaliota institucija, tikrindama projektinius pasiūlymus, tikrina, ar:
 
 1) nepasibaigęs sprendimo dėl poveikio aplinkai arba atrankos išvados galiojimo terminas;
 
-2) statinio projektas atitinka sprendime dėl poveikio aplinkai arba atrankos išvadoje įrašytos ūkinės veiklos mastą, fizines ir technines charakteristikas;
+2) projektiniai pasiūlymai atitinka sprendime dėl poveikio aplinkai arba atrankos išvadoje įrašytos ūkinės veiklos mastą, fizines ir technines charakteristikas;
 
-3) statinio projektas atitinka aplinkos apsaugą reglamentuojančių teisės aktų reikalavimus.
+3) projektiniai pasiūlymai atitinka aplinkos apsaugą reglamentuojančių teisės aktų reikalavimus.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-257](../../pakeitimai/2025/XV-257.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11024
 
 Valstybės ir savivaldybės institucija ir įstaiga, planuojamai ūkinei veiklai, kuriai atliktas poveikio aplinkai vertinimas, išdavusi ar pakeitusi šio straipsnio trečiojoje dalyje nurodytą leidimą ar priėmusi sprendimą atsisakyti jį išduoti (įskaitant įrenginių registraciją) arba įregistravusi įrenginį ar patikslinusi jo registracijos duomenis, teisės aktų, reglamentuojančių šių leidimų išdavimą ir (ar) pakeitimą, nustatyta tvarka, bet ne vėliau kaip per 5 darbo dienas, apie tai informuoja visuomenę, atsakingąją instituciją, sprendime dėl poveikio aplinkai nurodytus poveikio aplinkai vertinimo subjektus, jeigu atliktas planuojamos ūkinės veiklos tarpvalstybinio poveikio aplinkai vertinimas, – ir Vyriausybės įgaliotą aplinkos apsaugos instituciją, koordinuojančią tarpvalstybinio poveikio aplinkai vertinimo procesą, pateikdama nuorodą į paskelbtą leidimą ar jo pakeitimą, ar sprendimą atsisakyti išduoti leidimą (įskaitant įrenginių registraciją) arba įrenginio registracijos duomenis.
 
@@ -1812,12 +1817,13 @@ Papildyta straipsniu:
 
 56 straipsnis. Juridinių asmenų atsakomybė už neteisingos informacijos pateikimą poveikio aplinkai vertinimo proceso metu
 
-Neteisingos informacijos, reikalingos atrankai dėl planuojamos ūkinės veiklos poveikio aplinkai vertinimo atlikti, pateikimas, jeigu remiantis tokia informacija priimta atrankos išvada, kad neprivaloma atlikti poveikio aplinkai vertinimą, užtraukia baudą nuo vieno tūkstančio keturių šimtų iki dviejų tūkstančių aštuonių šimtų eurų.
+Neteisingos informacijos, reikalingos atrankai dėl planuojamos ūkinės veiklos poveikio aplinkai vertinimo atlikti, pateikimas, jeigu remiantis tokia informacija priimta atrankos dėl planuojamos ūkinės veiklos poveikio aplinkai vertinimo išvada, kad neprivaloma atlikti planuojamos ūkinės veiklos poveikio aplinkai vertinimo, užtraukia baudą nuo vieno tūkstančio keturių šimtų iki dviejų tūkstančių aštuonių šimtų eurų.
 
-Neteisingos informacijos, reikalingos poveikio aplinkai vertinimo programai patvirtinti arba sprendimui dėl planuojamos ūkinės veiklos poveikio aplinkai priimti, pateikimas, jeigu remiantis tokia informacija priimtas teigiamas sprendimas dėl planuojamos ūkinės veiklos poveikio aplinkai, pagal kurį planuojama ūkinė veikla atitinka teisės aktų reikalavimus, užtraukia baudą poveikio aplinkai vertinimo dokumentų rengėjams nuo trijų tūkstančių iki šešių tūkstančių eurų.
+Neteisingos informacijos, reikalingos poveikio aplinkai vertinimo programai patvirtinti arba sprendimui dėl planuojamos ūkinės veiklos poveikio aplinkai priimti, pateikimas, jeigu remiantis tokia informacija priimtas sprendimas dėl planuojamos ūkinės veiklos poveikio aplinkai, pagal kurį planuojama ūkinė veikla atitinka teisės aktų reikalavimus ir nedarys reikšmingo neigiamo poveikio aplinkai, užtraukia baudą poveikio aplinkai vertinimo dokumentų rengėjams nuo trijų tūkstančių iki šešių tūkstančių eurų.
 
 Straipsnio pakeitimai:
 [Nr. XIV-1369](../../pakeitimai/2022/XIV-1369.md), 2022-06-30, paskelbta TAR 2022-07-11, i. k. 2022-15199
+[Nr. XV-257](../../pakeitimai/2025/XV-257.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11024
 
 57 straipsnis. Juridinių asmenų atsakomybė už ūkio subjekto aplinkos monitoringą, išskyrus radiologinį aplinkos monitoringą, reglamentuojančių teisės aktų reikalavimų pažeidimą
 
@@ -4115,3 +4121,8 @@ Lietuvos Respublikos aplinkos apsaugos įstatymo Nr. I-2223 47 straipsnio pakeit
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2953](../../pakeitimai/2024/XIV-2788--2025-05-01.md), 2024-07-18, paskelbta TAR 2024-07-25, i. k. 2024-13620
 Lietuvos Respublikos aplinkos apsaugos įstatymo Nr. I-2223 papildymo 108-3 ir 108-4 straipsniais įstatymas
+
+36.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-257](../../pakeitimai/2025/XV-257.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11024
+Lietuvos Respublikos aplinkos apsaugos įstatymo Nr. I-2223 15, 19, 19-1, 19-2, 55, 56 straipsnių pakeitimo ir Įstatymo papildymo 15-1 straipsniu įstatymas
