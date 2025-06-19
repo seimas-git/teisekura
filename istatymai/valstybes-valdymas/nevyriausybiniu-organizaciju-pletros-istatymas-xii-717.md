@@ -193,7 +193,9 @@ Papildyta straipsnio dalimi:
 
 2) yra įregistravusi nevyriausybinės organizacijos žymą Juridinių asmenų registre;
 
-3) Juridinių asmenų registrui teisės aktų nustatyta tvarka yra pateikusi dvejų praėjusių finansinių metų veiklos ataskaitas ir metinių finansinių ataskaitų rinkinį;
+3) Juridinių asmenų registro duomenų tvarkytojui yra pateikusi 2 paskutinių finansinių metų, kurių ataskaitų pateikimo terminas jau suėjęs, veiklos ataskaitas ir metinių finansinių ataskaitų rinkinius arba metines ataskaitas ir yra viešai paskelbusi šias ataskaitas savo interneto svetainėje (jeigu ją turi);
+Straipsnio punkto pakeitimai:
+[Nr. XV-318](../../pakeitimai/2025/XV-318.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11982
 
 4) atitinka minimalius patikimo mokesčių mokėtojo kriterijus;
 
@@ -201,7 +203,9 @@ Papildyta straipsnio dalimi:
 Straipsnio punkto pakeitimai:
 [Nr. XIV-2461](../../pakeitimai/2023/XIV-2461.md), 2023-12-23, paskelbta TAR 2023-12-29, i. k. 2023-25956
 
-3. Vyriausybės įgaliota institucija, vertindama nevyriausybinės organizacijos, siekiančios būti pripažinta viešosios naudos nevyriausybine organizacija, veiklą, įvertina jos įstatus, Juridinių asmenų registrui pateiktas dvejų praėjusių ataskaitinių metų veiklos ataskaitas ir pateiktus vienų praėjusių kalendorinių metų veiklos socialinio poveikio rezultatus, jeigu nevyriausybinės organizacijos pagrindinis tikslas – teikti viešąsias paslaugas.
+3. Vyriausybės įgaliota institucija, vertindama nevyriausybinės organizacijos, siekiančios būti pripažinta viešosios naudos nevyriausybine organizacija, veiklą, įvertina jos įstatus, Juridinių asmenų registro duomenų tvarkytojui pateiktas 2 paskutinių finansinių metų, kurių ataskaitų pateikimo terminas jau suėjęs, veiklos ataskaitas ir metinių finansinių ataskaitų rinkinius arba metines ataskaitas ir pateiktus 1 praėjusių kalendorinių metų veiklos socialinio poveikio rezultatus, jeigu nevyriausybinės organizacijos pagrindinis tikslas – teikti viešąsias paslaugas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-318](../../pakeitimai/2025/XV-318.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11982
 
 Straipsnio pakeitimai:
 [Nr. XIV-916](../../pakeitimai/2022/XIV-916.md), 2022-01-20, paskelbta TAR 2022-01-27, i. k. 2022-01289
@@ -237,7 +241,13 @@ Straipsnio pakeitimai:
 
 5) juridinis asmuo neatitinka asignavimų valdytojo patvirtintuose projektų finansavimo konkursų nuostatuose nustatytų reikalavimų;
 
-6) juridinis asmuo teisės aktų nustatyta tvarka nėra pateikęs finansinių ataskaitų rinkinio, veiklos ataskaitos ir savo interneto svetainėje (jeigu ją turi) viešai neskelbia informacijos apie įgyvendinamus ar įgyvendintus projektus.
+6) juridinis asmuo Juridinių asmenų registro duomenų tvarkytojui nėra pateikęs 1 paskutinių finansinių metų, kurių ataskaitų pateikimo terminas jau suėjęs, veiklos ataskaitos ir metinių finansinių ataskaitų rinkinio arba metinės ataskaitos;
+Straipsnio punkto pakeitimai:
+[Nr. XV-318](../../pakeitimai/2025/XV-318.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11982
+
+7) juridinis asmuo savo interneto svetainėje (jeigu ją turi) viešai neskelbia informacijos apie įgyvendinamus ir įgyvendintus projektus.
+Papildyta straipsnio punktu:
+[Nr. XV-318](../../pakeitimai/2025/XV-318.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11982
 
 2. Jeigu šio straipsnio 1 dalyje nurodytos aplinkybės atsiranda arba paaiškėja po sprendimo skirti valstybės ar savivaldybių biudžetų lėšų projektui įgyvendinti priėmimo, valstybės ar savivaldybių biudžetų lėšų mokėjimas sustabdomas, o šiomis aplinkybėmis išmokėtos valstybės ar savivaldybių biudžetų lėšos asignavimų valdytojo nustatyta tvarka per nustatytus terminus turi būti grąžintos atitinkamai į valstybės biudžeto lėšų naudojimo sutartyje nurodytą valstybės iždo sąskaitą arba į savivaldybės biudžeto lėšų naudojimo sutartyje nurodytą savivaldybės sąskaitą. Jeigu šio straipsnio 1 dalyje nurodytos aplinkybės išnyksta nepasibaigus projektų įgyvendinimo terminui, valstybės ar savivaldybių biudžetų lėšų mokėjimas atnaujinamas projektams, kurių vykdymo terminai nėra pasibaigę, įgyvendinti.
 
@@ -301,3 +311,8 @@ Lietuvos Respublikos nevyriausybinių organizacijų plėtros įstatymo Nr. XII-7
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2461](../../pakeitimai/2023/XIV-2461.md), 2023-12-23, paskelbta TAR 2023-12-29, i. k. 2023-25956
 Lietuvos Respublikos nevyriausybinių organizacijų plėtros įstatymo Nr. XII-717 8 straipsnio pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-318](../../pakeitimai/2025/XV-318.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11982
+Lietuvos Respublikos nevyriausybinių organizacijų plėtros įstatymo Nr. XII-717 8 ir 10 straipsnių pakeitimo įstatymas
