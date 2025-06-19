@@ -39,7 +39,9 @@ BENDROSIOS NUOSTATOS
 
 8. Mokėjimo įstaigos tarpininkas (toliau – tarpininkas) – fizinis arba juridinis asmuo, kita organizacija arba jos padalinys, teikiantys mokėjimo paslaugas mokėjimo įstaigos vardu.
 
-9. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos finansų įstaigų įstatyme, Lietuvos Respublikos mokėjimų įstatyme ir Lietuvos Respublikos bankų įstatyme.
+9. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos finansų įstaigų įstatyme, Lietuvos Respublikos mokėjimų įstatyme, Lietuvos Respublikos bankų įstatyme, Lietuvos Respublikos finansinės apskaitos įstatyme ir Reglamente (ES) 2022/2554.
+Straipsnio dalies pakeitimai:
+[Nr. XV-303](../../pakeitimai/2025/XV-303.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11972
 
 3 straipsnis. Mokėjimo įstaigos pavadinimas, teisinė forma ir buveinė. Mokėjimo įstaigos veiklą reglamentuojantys teisės aktai
 
@@ -102,17 +104,23 @@ MOKĖJIMO ĮSTAIGŲ LICENCIJAVIMAS
 
 5) priemonių, kurių pagal šio įstatymo 17 straipsnyje nustatytus reikalavimus imtasi (bus imamasi) siekiant apsaugoti mokėjimo paslaugų vartotojų lėšas, aprašymą;
 
-6) taikomos (numatomos taikyti) valdymo tvarkos ir vidaus kontrolės sistemos, įskaitant administracines, rizikos valdymo ir apskaitos sistemas, aprašymą, kuriuo įrodoma, kad ta valdymo tvarka ir vidaus kontrolės sistema yra tinkamos, patikimos ir adekvačios prisiimamai rizikai;
+6) taikomos (numatomos taikyti) valdymo tvarkos ir vidaus kontrolės sistemos, įskaitant administracines, rizikos valdymo ir apskaitos sistemas bei susitarimus dėl informacinių ir ryšių technologijų paslaugų naudojimo pagal Reglamentą (ES) 2022/2554, aprašymą, kuriuo įrodoma, kad ta valdymo tvarka ir vidaus kontrolės sistema yra tinkamos, patikimos ir adekvačios prisiimamai rizikai;
+Straipsnio punkto pakeitimai:
+[Nr. XV-303](../../pakeitimai/2025/XV-303.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11972
 
 7) vidaus kontrolės procedūrų, kurios įdiegtos (bus įdiegtos) siekiant įvykdyti pareigas, susijusias su pinigų plovimo ir teroristų finansavimo prevencija pagal Lietuvos Respublikos pinigų plovimo ir teroristų finansavimo prevencijos įstatymą ir 2023 m. gegužės 31 d. Europos Parlamento ir Tarybos reglamentą (ES) 2023/1113 dėl informacijos, teikiamos pervedant lėšas ir tam tikrą kriptoturtą, kuriuo iš dalies keičiama Direktyva (ES) 2015/849, aprašymą;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-2886](../../pakeitimai/2024/XIV-2886.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13495
 
-8) procedūros, pagal kurią stebimi operaciniai ir saugumo incidentai ir su saugumu susiję klientų skundai, į juos reaguojama ir imamasi tolesnių veiksmų, aprašymą, įskaitant pranešimo apie didelius operacinius ir saugumo incidentus mechanizmą, nustatytą pagal Mokėjimų įstatymo 57 straipsnyje nustatytus reikalavimus;
+8) procedūros, pagal kurią stebimi operaciniai ir saugumo incidentai ir su saugumu susiję klientų skundai, į juos reaguojama ir imamasi tolesnių veiksmų, įskaitant pranešimo apie didelius su mokėjimais susijusius operacinius ir saugumo incidentus mechanizmą, kurį taikant atsižvelgiama į Reglamento (ES) 2022/2554 III skyriuje nustatytas pareigas pranešti, aprašymą;
+Straipsnio punkto pakeitimai:
+[Nr. XV-303](../../pakeitimai/2025/XV-303.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11972
 
 9) neskelbtinų mokėjimo duomenų registravimo, stebėjimo, fiksavimo ir prieigos prie jų ribojimo procedūros aprašymą;
 
-10) veiklos tęstinumo procesų aprašymą, jame aiškiai nurodydamas ypatingos svarbos operacijas, veiksmingus veiklos tęstinumo planus ir reguliaraus tokių planų adekvatumo ir efektyvumo testavimo ir peržiūros procedūrą;
+10) veiklos tęstinumo procesų aprašymą, jame aiškiai nurodydamas ypatingos svarbos operacijas, veiksmingą informacinių ir ryšių technologijų veiklos tęstinumo politiką, planus bei informacinių ir ryšių technologijų reagavimo ir veiklos atkūrimo planus ir reguliaraus tokių planų adekvatumo ir efektyvumo testavimo ir peržiūros procedūrą pagal Reglamentą (ES) 2022/2554;
+Straipsnio punkto pakeitimai:
+[Nr. XV-303](../../pakeitimai/2025/XV-303.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11972
 
 11) principų ir sąvokų, taikomų renkant veiklos rezultatų, operacijų ir sukčiavimų statistinius duomenis, aprašymą;
 
@@ -128,7 +136,9 @@ Straipsnio punkto pakeitimai:
 
 16) filialo vadovo (vadovų) tapatybės duomenis (asmens vardą, pavardę, asmens kodą (jeigu asmens kodo neturi, – gimimo datą ir vietą), jeigu numatoma teikti mokėjimo paslaugas kitoje valstybėje narėje įsteigus filialą šio įstatymo 11 straipsnyje nustatyta tvarka;
 
-17) auditą atliekančios (atliksiančios) audito įmonės ar atestuoto auditoriaus (toliau – auditorius), kuris audito veikla verčiasi savarankiškai (toliau, kai šiame įstatyme kalbama apie audito įmonę ir auditorių, kuris audito veikla verčiasi savarankiškai, kartu – audito įmonė), atitinkančių Finansų įstaigų įstatyme ir Lietuvos Respublikos finansinių ataskaitų audito įstatyme nustatytus reikalavimus, duomenis;
+17) auditą atliekančios (atliksiančios) audito įmonės ar atestuoto auditoriaus (toliau – auditorius), kuris audito veikla verčiasi savarankiškai, (toliau, kai šiame įstatyme kalbama apie audito įmonę ir auditorių, kuris audito veikla verčiasi savarankiškai, kartu – audito įmonė), atitinkančių Finansų įstaigų įstatyme ir Lietuvos Respublikos finansinių ataskaitų audito ir kitų užtikrinimo paslaugų įstatyme nustatytus reikalavimus, duomenis;
+Straipsnio punkto pakeitimai:
+[Nr. XV-303](../../pakeitimai/2025/XV-303.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11972
 
 18) dokumentus ir duomenis, kuriais patvirtinama atitiktis šio įstatymo 20 straipsnio 1 ir 3 dalyse nustatytiems reikalavimams ir pagrindžiamas profesinės civilinės atsakomybės draudimo arba kitos lygiavertės atsakomybės užtikrinimo priemonės sumos dydis, jeigu ketinama teikti mokėjimo inicijavimo paslaugą;
 
@@ -182,13 +192,19 @@ Straipsnio dalies pakeitimai:
 
 3) verslo planą, įskaitant pirmųjų trejų finansinių metų biudžeto projektą, kuriuo įrodoma, kad mokėjimo įstaiga gali patikimai veikti ir taiko tam tinkamas vidaus kontrolės sistemas, procedūras ir išteklius;
 
-4) taikomos (numatomos taikyti) valdymo tvarkos ir vidaus kontrolės sistemos, įskaitant administracines, rizikos valdymo ir apskaitos sistemas, aprašymą, kuriuo įrodoma, kad ta valdymo tvarka ir vidaus kontrolės sistema yra tinkamos, patikimos ir adekvačios prisiimamai rizikai;
+4) taikomos (numatomos taikyti) valdymo tvarkos ir vidaus kontrolės sistemos, įskaitant administracines, rizikos valdymo ir apskaitos sistemas bei susitarimus dėl informacinių ir ryšių technologijų paslaugų naudojimo pagal Reglamentą (ES) 2022/2554, aprašymą, kuriuo įrodoma, kad ta valdymo tvarka ir vidaus kontrolės sistema yra tinkamos, patikimos ir adekvačios prisiimamai rizikai;
+Straipsnio punkto pakeitimai:
+[Nr. XV-303](../../pakeitimai/2025/XV-303.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11972
 
-5) procedūros, pagal kurią stebimi operaciniai ir saugumo incidentai ir su saugumu susiję klientų skundai, į juos reaguojama ir imamasi tolesnių veiksmų, aprašymą, įskaitant pranešimo apie didelius operacinius ir saugumo incidentus mechanizmą, nustatytą pagal Mokėjimų įstatymo 57 straipsnyje nustatytus reikalavimus;
+5) procedūros, pagal kurią stebimi operaciniai ir saugumo incidentai ir su saugumu susiję klientų skundai, į juos reaguojama ir imamasi tolesnių veiksmų, įskaitant pranešimo apie didelius su mokėjimais susijusius operacinius ir saugumo incidentus mechanizmą, kurį taikant atsižvelgiama į Reglamento (ES) 2022/2554 III skyriuje nustatytas pareigas pranešti, aprašymą;
+Straipsnio punkto pakeitimai:
+[Nr. XV-303](../../pakeitimai/2025/XV-303.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11972
 
 6) neskelbtinų mokėjimo duomenų registravimo, stebėjimo, fiksavimo ir prieigos prie jų ribojimo procedūros aprašymą;
 
-7) veiklos tęstinumo procesų aprašymą, jame aiškiai nurodydamas ypatingos svarbos operacijas, veiksmingus veiklos tęstinumo planus ir reguliaraus tokių planų adekvatumo ir efektyvumo testavimo ir peržiūros procedūrą;
+7) veiklos tęstinumo procesų aprašymą, jame aiškiai nurodydamas ypatingos svarbos operacijas, veiksmingą informacinių ir ryšių technologijų veiklos tęstinumo politiką, planus bei informacinių ir ryšių technologijų reagavimo ir veiklos atkūrimo planus ir reguliaraus tokių planų adekvatumo ir efektyvumo testavimo ir peržiūros procedūrą pagal Reglamentą (ES) 2022/2554;
+Straipsnio punkto pakeitimai:
+[Nr. XV-303](../../pakeitimai/2025/XV-303.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11972
 
 8) saugumo politikos, įskaitant išsamų su teikiamomis mokėjimo paslaugomis susijusios rizikos vertinimą, ir saugumo kontrolės bei rizikos mažinimo priemonių, kurių imtasi siekiant tinkamai apsaugoti mokėjimo paslaugų vartotojus nuo nustatytos rizikos, įskaitant sukčiavimą ir neteisėtą neskelbtinų ir asmens duomenų naudojimą, aprašymą;
 
@@ -544,7 +560,9 @@ Straipsnio dalies pakeitimai:
 
 1. Mokėjimo įstaiga, ketinanti perduoti mokėjimo paslaugų veiklos funkcijų vykdymą kitam asmeniui, apie tai ne vėliau kaip prieš vieną mėnesį privalo pranešti priežiūros institucijai.
 
-2. Svarbios mokėjimo paslaugų veiklos funkcijos, įskaitant funkcijas, susijusias su informacinių technologijų sistemomis, negali būti perduotos kitam asmeniui, jeigu jas perdavus iš esmės pablogėtų mokėjimo įstaigos vidaus kontrolės kokybė ir priežiūros institucijos galimybė stebėti, ar mokėjimo įstaiga laikosi visų šio įstatymo nustatytų ir (ar) kitų jos veiklai taikomų priežiūros institucijos teisės aktų reikalavimų. Šiame įstatyme nurodytos svarbios veiklos funkcijos – tai funkcijos, dėl kurių nevykdymo ar netinkamo vykdymo mokėjimo įstaiga nebeatitiktų nustatytų licencijos išdavimo reikalavimų ar kitų šio įstatymo ir (ar) mokėjimo įstaigos veiklai taikomų priežiūros institucijos teisės aktų reikalavimų arba būtų pakenkta mokėjimo įstaigos veiklos stabilumui ir patikimumui, jos teikiamų mokėjimo paslaugų tęstinumui.
+2. Svarbios mokėjimo paslaugų veiklos funkcijos, įskaitant funkcijas, susijusias su informacinių ir ryšių technologijų sistemomis, negali būti perduotos kitam asmeniui, jeigu jas perdavus iš esmės pablogėtų mokėjimo įstaigos vidaus kontrolės kokybė ir priežiūros institucijos galimybė stebėti, ar mokėjimo įstaiga laikosi visų šio įstatymo nustatytų ir (ar) kitų jos veiklai taikomų priežiūros institucijos teisės aktų reikalavimų. Šiame įstatyme nurodytos svarbios veiklos funkcijos – tai funkcijos, dėl kurių nevykdymo ar netinkamo vykdymo mokėjimo įstaiga nebeatitiktų nustatytų licencijos išdavimo reikalavimų ar kitų šio įstatymo ir (ar) mokėjimo įstaigos veiklai taikomų priežiūros institucijos teisės aktų reikalavimų arba būtų pakenkta mokėjimo įstaigos veiklos stabilumui ir patikimumui, jos teikiamų mokėjimo paslaugų tęstinumui.
+Straipsnio dalies pakeitimai:
+[Nr. XV-303](../../pakeitimai/2025/XV-303.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11972
 
 3. Mokėjimo įstaiga, perduodama svarbias mokėjimo paslaugų veiklos funkcijas kitam asmeniui, turi laikytis šių reikalavimų:
 
@@ -593,7 +611,9 @@ Papildyta straipsniu:
 
 22 straipsnis. Mokėjimo įstaigos apskaita, finansinės ir kitos ataskaitos ir auditas
 
-1. Mokėjimo įstaiga privalo tvarkyti buhalterinę apskaitą vadovaudamasi Lietuvos Respublikos buhalterinės apskaitos įstatymu.
+1. Mokėjimo įstaiga privalo tvarkyti finansinę apskaitą vadovaudamasi Finansinės apskaitos įstatymu.
+Straipsnio dalies pakeitimai:
+[Nr. XV-303](../../pakeitimai/2025/XV-303.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11972
 
 2. Mokėjimo įstaiga turi rengti tarpinių finansinių ataskaitų ir metinių finansinių ataskaitų rinkinius. Mokėjimo įstaigos finansiniai metai sutampa su kalendoriniais metais.
 
@@ -601,7 +621,9 @@ Papildyta straipsniu:
 
 4. Mokėjimo įstaiga, kuri teikia Mokėjimų įstatymo 5 straipsnio 1–6 punktuose nurodytas mokėjimo paslaugas ir kuriai yra privalomas finansinių ataskaitų auditas, kartu su audituotomis finansinėmis ataskaitomis priežiūros institucijai turi pateikti ir finansinių ataskaitų audito ataskaitą, kurioje turi būti atskleista atskira apskaitos informacija apie mokėjimo paslaugų ir kitos vykdomos veiklos atskyrimo teisingumą ir pastebėjimai dėl mokėjimo įstaigos taikomų vidaus kontrolės procedūrų, užtikrinančių šio įstatymo 17 straipsnyje nustatytų mokėjimo paslaugų vartotojų lėšų apsaugos reikalavimų vykdymą.
 
-5. Reikalavimai, taikomi mokėjimo įstaigos finansinių ataskaitų rinkinio audito atlikimui, auditoriui ir audito įmonei, jų pareigos ir atsakomybė nustatyti Finansų įstaigų įstatyme, Akcinių bendrovių įstatyme ir Finansinių ataskaitų audito įstatyme.
+5. Reikalavimai, taikomi mokėjimo įstaigos finansinių ataskaitų rinkinio audito atlikimui, auditoriui ir audito įmonei, jų pareigos ir atsakomybė nustatyti Finansų įstaigų įstatyme, Akcinių bendrovių įstatyme ir Finansinių ataskaitų audito ir kitų užtikrinimo paslaugų įstatyme.
+Straipsnio dalies pakeitimai:
+[Nr. XV-303](../../pakeitimai/2025/XV-303.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11972
 
 6. Mokėjimo įstaiga, kuri yra finansų įmonė, privalo užtikrinti, kad būtų vykdomos vidaus audito funkcijos. Mokėjimo įstaiga gali pavesti šias funkcijas atlikti kitam asmeniui. Vidaus audito funkcijų perdavimui netaikomos šio įstatymo 19 straipsnio nuostatos. Detalius vidaus audito funkcijų vykdymo reikalavimus nustato priežiūros institucija.
 
@@ -815,6 +837,10 @@ Straipsnio dalies naikinimas:
 
 7) trukdoma priežiūros institucijai arba jos įgaliotiems asmenims atlikti patikrinimus;
 
+71) pažeidžiami Reglamente (ES) 2022/2554 nustatyti reikalavimai;
+Papildyta straipsnio punktu:
+[Nr. XV-303](../../pakeitimai/2025/XV-303.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11972
+
 8) padaromi kiti šio įstatymo arba kitų teisės aktų, kurių laikymosi priežiūra priskirta priežiūros institucijos kompetencijai, pažeidimai arba yra grėsmė, kad dėl mokėjimo įstaigos veiklos arba dėl finansinės būklės būtų pažeisti visuomenės ir (arba) mokėjimo paslaugų vartotojų interesai arba sutriktų Lietuvos Respublikos mokėjimo įstaigų sistemos funkcionavimas.
 
 2. Poveikio priemonių taikymo tvarką nustato Lietuvos banko įstatymas.
@@ -957,6 +983,14 @@ priedas
 
 1. 2015 m. lapkričio 25 d. Europos Parlamento ir Tarybos direktyva (ES) 2015/2366 dėl mokėjimo paslaugų vidaus rinkoje, kuria iš dalies keičiamos direktyvos 2002/65/EB, 2009/110/EB ir 2013/36/ES bei Reglamentas (ES) Nr. 1093/2010 ir panaikinama Direktyva 2007/64/EB, su paskutiniais pakeitimais, padarytais 2024 m. kovo 13 d. Europos Parlamento ir Tarybos reglamentu (ES) 2024/886.
 
+2. 2022 m. gruodžio 14 d. Europos Parlamento ir Tarybos direktyva (ES) 2022/2556, kuria iš dalies keičiamos direktyvos 2009/65/EB, 2009/138/EB, 2011/61/ES, 2013/36/ES, 2014/59/ES, 2014/65/ES, (ES) 2015/2366 ir (ES) 2016/2341 dėl finansų sektoriaus skaitmeninės veiklos atsparumo.
+Papildyta punktu:
+[Nr. XV-303](../../pakeitimai/2025/XV-303.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11972
+
+3. 2022 m. gruodžio 14 d. Europos Parlamento ir Tarybos reglamentas (ES) 2022/2554 dėl skaitmeninės veiklos atsparumo finansų sektoriuje, kuriuo iš dalies keičiami reglamentai (EB) Nr. 1060/2009, (ES) Nr. 648/2012, (ES) Nr. 600/2014, (ES) Nr. 909/2014 ir (ES) 2016/1011.
+Papildyta punktu:
+[Nr. XV-303](../../pakeitimai/2025/XV-303.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11972
+
 _________________
 
 Priedo pakeitimai:
@@ -1028,3 +1062,8 @@ Lietuvos Respublikos mokėjimo įstaigų įstatymo Nr. XI-549 5, 7, 18 ir 29 str
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-3095](../../pakeitimai/2024/XIV-3095.md), 2024-11-12, paskelbta TAR 2024-11-19, i. k. 2024-20116
 Lietuvos Respublikos mokėjimo įstaigų įstatymo Nr. XI-549 17 straipsnio ir priedo pakeitimo ir Įstatymo papildymo 21-1 straipsniu įstatymas
+
+14.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-303](../../pakeitimai/2025/XV-303.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11972
+Lietuvos Respublikos mokėjimo įstaigų įstatymo Nr. XI-549 2, 5, 6, 19, 22, 34 straipsnių ir priedo pakeitimo įstatymas
