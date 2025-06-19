@@ -135,7 +135,9 @@ Papildyta straipsnio dalimi:
 
 2. Biržoje prekiaujamas fondas – kolektyvinio investavimo subjektas, kurio bent vienos klasės investiciniais vienetais ar akcijomis prekiaujama visą dieną bent vienoje prekybos vietoje dalyvaujant bent vienam rinkos formuotojui, kuris imasi veiksmų siekdamas užtikrinti, kad šio kolektyvinio investavimo subjekto investicinių vienetų ar akcijų kaina toje prekybos vietoje labai nesiskirtų nuo grynųjų aktyvų vertės ir, jei taikoma, nuo orientacinės grynųjų aktyvų vertės, tenkančios to kolektyvinio investavimo subjekto vienam investiciniam vienetui ar akcijai.
 
-3. Biržos prekių išvestinės finansinės priemonės – kaip tai apibrėžta Reglamento (ES) Nr. 600/2014 2 straipsnio 1 dalies 30 punkte.
+3. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-298](../../pakeitimai/2025/XV-298.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11967
 
 4. Buveinės valstybė narė:
 
@@ -149,7 +151,9 @@ Papildyta straipsnio dalimi:
 Straipsnio punkto pakeitimai:
 [Nr. XIV-821](../../pakeitimai/2021/XIV-821.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27710
 
-5. Centrinis vertybinių popierių depozitoriumas (toliau – centrinis depozitoriumas) – kaip tai apibrėžta Reglamento (ES) Nr. 909/2014 2 straipsnio 1 dalies 1 punkte.
+5. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-298](../../pakeitimai/2025/XV-298.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11967
 
 6. Daugiašalė prekybos sistema – finansų maklerio įmonės arba reguliuojamos rinkos operatoriaus administruojama daugiašalė sistema, kurioje pagal neleidžiančias veikti savo nuožiūra taisykles suderinami trečiųjų asmenų ketinimai pirkti ir parduoti finansines priemones, lemiantys sandorių dėl finansinių priemonių sudarymą.
 
@@ -165,7 +169,9 @@ Straipsnio punkto pakeitimai:
 
 3) didelis per dieną gaunamų pranešimų srautas, kurį sudaro pavedimai, kotiruotės ar panaikinimai.
 
-10. Didmeninis energetikos produktas – kaip tai apibrėžta 2011 m. spalio 25 d. Europos Parlamento ir Tarybos reglamento (ES) Nr. 1227/2011 dėl didmeninės energijos rinkos vientisumo ir skaidrumo (toliau – Reglamentas (ES) Nr. 1227/2011) 2 straipsnio 4 punkte.
+10. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-298](../../pakeitimai/2025/XV-298.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11967
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2974](../../pakeitimai/2020/XIII-2974.md), 2020-05-21, paskelbta TAR 2020-05-29, i. k. 2020-11674
 
@@ -181,15 +187,21 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2974](../../pakeitimai/2020/XIII-2974.md), 2020-05-21, paskelbta TAR 2020-05-29, i. k. 2020-11674
 
-121. Europos Sąjungos patronuojančioji investicinė įmonė – kaip tai apibrėžta Reglamento (ES) 2019/2033 4 straipsnio 1 dalies 56 punkte.
+121. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-298](../../pakeitimai/2025/XV-298.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11967
 Papildyta straipsnio dalimi:
 [Nr. XIV-821](../../pakeitimai/2021/XIV-821.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27710
 
-122. Europos Sąjungos patronuojančioji investicinė kontroliuojančioji bendrovė – kaip tai apibrėžta Reglamento (ES) 2019/2033 4 straipsnio 1 dalies 57 punkte.
+122. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-298](../../pakeitimai/2025/XV-298.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11967
 Papildyta straipsnio dalimi:
 [Nr. XIV-821](../../pakeitimai/2021/XIV-821.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27710
 
-123. Europos Sąjungos patronuojančioji mišrios veiklos finansų kontroliuojančioji įmonė – kaip tai apibrėžta Reglamento (ES) 2019/2033 4 straipsnio 1 dalies 58 punkte.
+123. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-298](../../pakeitimai/2025/XV-298.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11967
 Papildyta straipsnio dalimi:
 [Nr. XIV-821](../../pakeitimai/2021/XIV-821.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27710
 
@@ -231,7 +243,9 @@ Straipsnio dalies pakeitimai:
 
 17. Finansinių priemonių portfelis – investuotojo turimų finansinių priemonių rinkinys.
 
-171. Finansų institucija – finansų įstaiga, kaip tai apibrėžta Reglamento (ES) 2019/2033 4 straipsnio 1 dalies 14 punkte.
+171. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-298](../../pakeitimai/2025/XV-298.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11967
 Papildyta straipsnio dalimi:
 [Nr. XIV-821](../../pakeitimai/2021/XIV-821.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27710
 
@@ -250,7 +264,9 @@ Papildyta straipsnio dalimi:
 
 21. Finansų maklerio įmonės priklausomas tarpininkas (toliau – priklausomas tarpininkas) – fizinis ar juridinis asmuo, kuris, veikdamas išimtinai vienos finansų maklerio įmonės vardu ir šiai finansų maklerio įmonei esant visapusiškai ir besąlygiškai atsakingai už jos priklausomo tarpininko veiksmus, siūlo klientams ar potencialiems klientams investicines ir (arba) papildomas paslaugas, priima ir perduoda klientų nurodymus ar pavedimus dėl investicinių paslaugų ar finansinių priemonių, platina finansines priemones arba teikia investavimo rekomendacijas klientams arba potencialiems klientams dėl finansinių priemonių ar investicinių ir (arba) papildomų paslaugų. Kitose valstybėse narėse įsteigtos finansų maklerio įmonės tarpininkas gali neturėti juridinio asmens statuso.
 
-211. Finansų maklerio įmonių grupė – investicinių įmonių grupė, kaip tai apibrėžta Reglamento (ES) 2019/2033 4 straipsnio 1 dalies 25 punkte.
+211. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-298](../../pakeitimai/2025/XV-298.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11967
 Papildyta straipsnio dalimi:
 [Nr. XIV-821](../../pakeitimai/2021/XIV-821.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27710
 
@@ -270,7 +286,9 @@ Papildyta straipsnio dalimi:
 Papildyta straipsnio dalimi:
 [Nr. XIII-2252](../../pakeitimai/2019/XIII-2252.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11172
 
-23. Įmonių grupė – kaip tai apibrėžta Lietuvos Respublikos įmonių grupių konsoliduotosios finansinės atskaitomybės įstatyme.
+23. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-298](../../pakeitimai/2025/XV-298.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11967
 
 231. Įmonių grupės priežiūros institucija – institucija, atsakinga už Europos Sąjungos patronuojančiosios investicinės įmonės ir finansų maklerio įmonės, kurias kontroliuoja Europos Sąjungos patronuojančiosios investicinės kontroliuojančiosios bendrovės arba Europos Sąjungos patronuojančiosios mišrios veiklos finansų kontroliuojančiosios įmonės, alternatyviojo įmonių grupės konsolidavimo reikalavimo laikymosi priežiūrą.
 Papildyta straipsnio dalimi:
@@ -288,7 +306,9 @@ Papildyta straipsnio dalimi:
 
 25. Investavimo rekomendacija – finansų maklerio įmonės arba kliento iniciatyva klientui teikiama asmeninio pobūdžio rekomendacija dėl vieno ar kelių sandorių, susijusių su finansinėmis priemonėmis.
 
-251. Investicinė kontroliuojančioji bendrovė – kaip tai apibrėžta Reglamento (ES) 2019/2033 4 straipsnio 1 dalies 23 punkte.
+251. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-298](../../pakeitimai/2025/XV-298.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11967
 Papildyta straipsnio dalimi:
 [Nr. XIV-821](../../pakeitimai/2021/XIV-821.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27710
 
@@ -316,9 +336,13 @@ Papildyta straipsnio dalimi:
 
 28. Įsigyjantysis asmuo – tiesiogiai ar netiesiogiai įsigyti arba tiesiogiai ar netiesiogiai padidinti turimą finansų maklerio įmonės kvalifikuotąją įstatinio kapitalo ir (arba) balsavimo teisių dalį nusprendęs fizinis ar juridinis asmuo arba kartu veikiantys asmenys.
 
-29. Išvestinės finansinės priemonės – kaip tai apibrėžta Reglamento (ES) Nr. 600/2014 2 straipsnio 1 dalies 29 punkte.
+29. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-298](../../pakeitimai/2025/XV-298.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11967
 
-30. Jungtinė (konsoliduota) priežiūra – kaip tai apibrėžta Lietuvos Respublikos finansų įstaigų įstatyme.
+30. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-298](../../pakeitimai/2025/XV-298.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11967
 
 31. Kartu veikiantys asmenys – du ar daugiau asmenų, kurie, remdamiesi savo aiškiai sudarytu ar numanomu žodiniu ar rašytiniu susitarimu, įgyvendina ar siekia įgyvendinti savo teises, suteikiamas turimos finansų maklerio įmonės kvalifikuotosios įstatinio kapitalo ir (arba) balsavimo teisių dalies.
 
@@ -326,7 +350,9 @@ Papildyta straipsnio dalimi:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2252](../../pakeitimai/2019/XIII-2252.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11172
 
-33. Kolektyvinio investavimo subjekto valdymo įmonė (toliau – valdymo įmonė) – kaip tai apibrėžta Lietuvos Respublikos kolektyvinio investavimo subjektų įstatyme.
+33. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-298](../../pakeitimai/2025/XV-298.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11967
 
 331. Komercinės veiklos grupė – grupė, kurios pagrindinė veikla nėra investicinių paslaugų ar banko paslaugų teikimas arba biržos prekių išvestinių finansinių priemonių rinkų formuotojų veikla.
 Papildyta straipsnio dalimi:
@@ -345,7 +371,9 @@ Straipsnio punkto pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XIII-2252](../../pakeitimai/2019/XIII-2252.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11172
 
-333. Konsoliduota būklė – kaip tai apibrėžta Reglamento (ES) 2019/2033 4 straipsnio 1 dalies 11 punkte.
+333. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-298](../../pakeitimai/2025/XV-298.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11967
 Papildyta straipsnio dalimi:
 [Nr. XIV-821](../../pakeitimai/2021/XIV-821.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27710
 
@@ -353,15 +381,21 @@ Papildyta straipsnio dalimi:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-821](../../pakeitimai/2021/XIV-821.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27710
 
-35. Kontrolė – tiesioginis ir (arba) netiesioginis lemiamas poveikis įmonei, kaip tai apibrėžta Įmonių grupių konsoliduotosios finansinės atskaitomybės įstatyme.
+35. Kontrolė – tiesioginis ir (arba) netiesioginis lemiamas poveikis įmonei, kaip tai apibrėžiama Lietuvos Respublikos įmonių ir įmonių grupių atskaitomybės įstatyme.
+Straipsnio dalies pakeitimai:
+[Nr. XV-298](../../pakeitimai/2025/XV-298.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11967
 
-36. Kredito įstaiga – kaip tai apibrėžta Reglamento (ES) Nr. 575/2013 4 straipsnio 1 dalies 1 punkte.
+36. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-298](../../pakeitimai/2025/XV-298.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11967
 
 361. Lyčių atžvilgiu neutrali atlygio politika – darbo užmokesčio politika, grindžiama vienodu darbo užmokesčiu vyriškosios ir moteriškosios lyties darbuotojams už vienodą arba vienodos vertės darbą.
 Papildyta straipsnio dalimi:
 [Nr. XIV-821](../../pakeitimai/2021/XIV-821.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27710
 
-37. Lyginamojo indekso administratorius – kaip tai apibrėžta Reglamento (ES) Nr. 2016/1011 3 straipsnio 1 dalies 6 punkte.
+37. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-298](../../pakeitimai/2025/XV-298.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11967
 Straipsnio dalies pakeitimai:
 [Nr. XIV-821](../../pakeitimai/2021/XIV-821.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27710
 
@@ -389,7 +423,9 @@ Papildyta straipsnio dalimi:
 Papildyta straipsnio dalimi:
 [Nr. XIV-821](../../pakeitimai/2021/XIV-821.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27710
 
-402. Mišrios veiklos finansų kontroliuojančioji įmonė – kaip tai apibrėžta Lietuvos Respublikos įmonių, priklausančių finansų konglomeratui, papildomos priežiūros įstatyme.
+402. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-298](../../pakeitimai/2025/XV-298.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11967
 Papildyta straipsnio dalimi:
 [Nr. XIV-821](../../pakeitimai/2021/XIV-821.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27710
 
@@ -399,7 +435,9 @@ Papildyta straipsnio dalimi:
 
 43. Organizuotos prekybos sistema – daugiašalė sistema, kuri nėra reguliuojama rinka ar daugiašalė prekybos sistema ir kurioje daugiašaliai trečiųjų asmenų ketinimai dėl obligacijų, struktūrizuotų finansinių produktų, apyvartinių taršos leidimų arba išvestinių finansinių priemonių pirkimo ir pardavimo derinami siekiant sudaryti sandorius.
 
-44. Pagrindinė sandorio šalis – kaip tai apibrėžta Reglamento (ES) Nr. 648/2012 2 straipsnio 1 punkte.
+44. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-298](../../pakeitimai/2025/XV-298.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11967
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1455](../../pakeitimai/2022/XIV-1455.md), 2022-10-27, paskelbta TAR 2022-11-07, i. k. 2022-22566
 
@@ -419,9 +457,13 @@ Straipsnio dalies pakeitimai:
 
 7) investicinės paslaugos, investicinė veikla ir papildomos paslaugos, susijusios su finansinėmis priemonėmis, turtu ar kitais objektais, su kuriais yra susietos išvestinės finansinės priemonės, nurodytos šio straipsnio 15 dalies 5, 6, 7 ir 10 punktuose, su sąlyga, kad teikiamos investicinės paslaugos ar papildomos paslaugos arba vykdoma investicinė veikla yra susijusi su šiomis išvestinėmis finansinėmis priemonėmis.
 
-46. Patronuojamoji įmonė – kaip tai apibrėžta Įmonių grupių konsoliduotosios finansinės atskaitomybės įstatyme.
+46. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-298](../../pakeitimai/2025/XV-298.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11967
 
-47. Patronuojančioji įmonė – kaip tai apibrėžta Įmonių grupių konsoliduotosios finansinės atskaitomybės įstatyme.
+47. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-298](../../pakeitimai/2025/XV-298.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11967
 
 48. Patvarioji laikmena – priemonė, kuri suteikia galimybę klientui saugoti ir be pakeitimų atkurti asmeniškai jam skirtą informaciją taip, kad ji būtų prieinama per visą informacijos paskirtį atitinkantį laikotarpį.
 
@@ -449,7 +491,9 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XIV-821](../../pakeitimai/2021/XIV-821.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27710
 
-532. Prekiautojas biržos prekėmis ir apyvartiniais taršos leidimais – kaip tai apibrėžta Reglamento (ES) Nr. 575/2013 4 straipsnio 1 dalies 150 punkte.
+532. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-298](../../pakeitimai/2025/XV-298.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11967
 Papildyta straipsnio dalimi:
 [Nr. XIV-821](../../pakeitimai/2021/XIV-821.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27710
 
@@ -461,7 +505,9 @@ Straipsnio dalies pakeitimai:
 
 56. Priimančioji valstybė narė – valstybė narė, kuri nėra buveinės valstybė narė ir kurioje finansų maklerio įmonė yra įsteigusi filialą arba teikia investicines paslaugas ir (arba) vykdo investicinę veiklą nesteigdama filialo, arba ta valstybė narė, kurioje reguliuojama rinka aprūpina savo nutolusius narius ar dalyvius, įsteigtus toje valstybėje narėje, priemonėmis, kurios palengvina prieigą prie reguliuojamos rinkos prekybos sistemos.
 
-57. Prižiūrimas duomenų teikėjas – kaip tai apibrėžta Reglamento (ES) Nr. 2016/1011 3 straipsnio 1 dalies 10 punkte.
+57. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-298](../../pakeitimai/2025/XV-298.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11967
 
 58. Profesionalusis klientas – klientas, kuris atitinka profesionaliesiems klientams nustatytus kriterijus, nurodytus šio įstatymo II skyriaus ketvirtajame skirsnyje.
 
@@ -475,7 +521,9 @@ Straipsnio dalies pakeitimai:
 
 63. Sandorio sudarymas savo sąskaita – sandorio dėl vienos ar kelių finansinių priemonių sudarymas savo lėšomis.
 
-64. Sertifikatai – kaip tai apibrėžta Reglamento (ES) Nr. 600/2014 2 straipsnio 1 dalies 27 punkte.
+64. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-298](../../pakeitimai/2025/XV-298.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11967
 
 65. Sisteminę prekybą vykdanti finansų maklerio įmonė – finansų maklerio įmonė, kuri, vykdydama klientų pavedimus už reguliuojamos rinkos, daugiašalės prekybos sistemos ar organizuotos prekybos sistemos ribų, organizuotai, dažnai, sistemingai ir dideliu mastu sudaro sandorius savo sąskaita, tačiau neveikia kaip daugiašalės sistemos operatorius. Dažnumas ir sistemingumas vertinami pagal nebiržinės prekybos sandorių, kuriuos savo sąskaita sudaro finansų maklerio įmonė vykdydama klientų pavedimus dėl finansinės priemonės, skaičių. Didelis mastas vertinamas arba pagal finansų maklerio įmonės vykdomos nebiržinės prekybos mastą, lyginant su visa finansų maklerio įmonės prekyba tam tikra finansine priemone, arba pagal finansų maklerio įmonės vykdomos nebiržinės prekybos mastą, lyginant su prekyba tam tikra finansine priemone visoje Europos Sąjungoje. Sisteminę prekybą vykdančios finansų maklerio įmonės apibrėžtis taikoma tik tada, kai tenkinami dažnumo, sistemingumo ir didelio masto kriterijai arba kai pati finansų maklerio įmonė pasirenka veikti pagal sisteminę prekybą vykdančioms finansų maklerio įmonėms taikomą tvarką.
 
@@ -495,11 +543,15 @@ Straipsnio dalies pakeitimai:
 
 4) užsienio valiutos keitimo kursas arba užsienio valiutos keitimo kursų derinys.
 
-69. Struktūrizuoti finansiniai produktai – kaip tai apibrėžta Reglamento (ES) Nr. 600/2014 2 straipsnio 1 dalies 28 punkte.
+69. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-298](../../pakeitimai/2025/XV-298.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11967
 
 70. Su anglimis ar nafta susietos išvestinės finansinės priemonės – šio straipsnio 15 dalies 6 punkte nurodyti su anglimis ar nafta susieti pasirinkimo, ateities, apsikeitimo sandoriai ir kitos išvestinės finansinės priemonės, kuriomis prekiaujama organizuotos prekybos sistemoje ir už kurias privaloma atsiskaityti prekėmis.
 
-71. Suderintasis kolektyvinio investavimo subjektas – kaip tai apibrėžta Kolektyvinio investavimo subjektų įstatyme.
+71. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-298](../../pakeitimai/2025/XV-298.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11967
 
 72. Sudėtinio investicinių produktų ir (arba) paslaugų paketo pardavimas – investicinės paslaugos siūlymas kartu su kita paslauga ar produktu pristatant ją kaip to paties paketo dalį arba kaip to paties susitarimo sudarymo ar paketo įsigijimo sąlygą.
 
@@ -517,9 +569,11 @@ Straipsnio dalies pakeitimai:
 
 77. Trečiosios valstybės priežiūros institucija – institucija, atliekanti šiame įstatyme nurodytoms priežiūros institucijos funkcijoms analogiškas finansinių priemonių rinkų priežiūros funkcijas ne valstybėje narėje.
 
-771. Turto valdytojas – finansų maklerio įmonė ir kredito įstaiga, teikianti investuotojams finansinių priemonių portfelio valdymo paslaugas, valdymo įmonė ar investicinė bendrovė, turinti licenciją pagal Kolektyvinio investavimo subjektų įstatymą ir (arba) Lietuvos Respublikos alternatyviųjų kolektyvinio investavimo subjektų valdytojų įstatymą.
+771. Turto valdytojas – finansų maklerio įmonė ir kredito įstaiga, teikianti investuotojams finansinių priemonių portfelio valdymo paslaugas, kolektyvinio investavimo subjekto valdymo įmonė ar investicinė bendrovė, turinti licenciją pagal Lietuvos Respublikos kolektyvinio investavimo subjektų įstatymą ir (arba) Lietuvos Respublikos alternatyviųjų kolektyvinio investavimo subjektų valdytojų įstatymą.
 Papildyta straipsnio dalimi:
 [Nr. XIII-2252](../../pakeitimai/2019/XIII-2252.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11172
+Straipsnio dalies pakeitimai:
+[Nr. XV-298](../../pakeitimai/2025/XV-298.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11967
 
 78. Vadovai:
 
@@ -570,10 +624,11 @@ Straipsnio dalies pakeitimai:
 [Nr. XIII-2974](../../pakeitimai/2020/XIII-2974.md), 2020-05-21, paskelbta TAR 2020-05-29, i. k. 2020-11674
 [Nr. XIV-821](../../pakeitimai/2021/XIV-821.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27710
 
-86. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Finansų įstaigų įstatyme, Lietuvos Respublikos finansinio tvarumo įstatyme, Kolektyvinio investavimo subjektų įstatyme, Alternatyviųjų kolektyvinio investavimo subjektų valdytojų įstatyme, Lietuvos Respublikos atsiskaitymų baigtinumo mokėjimo ir vertybinių popierių atsiskaitymo sistemose įstatyme, Reglamente (ES) Nr. 575/2013, Reglamente (ES) Nr. 596/2014, Reglamente (ES) Nr. 909/2014, Reglamente (ES) Nr. 600/2014, Reglamente (ES) Nr. 2015/2365, Reglamente (ES) Nr. 2016/1011, Reglamente (ES) 2019/2033 ir Reglamente (ES) 2020/1503.
+86. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos finansų įstaigų įstatyme, Lietuvos Respublikos finansinio tvarumo įstatyme, Kolektyvinio investavimo subjektų įstatyme, Alternatyviųjų kolektyvinio investavimo subjektų valdytojų įstatyme, Lietuvos Respublikos atsiskaitymų baigtinumo mokėjimo ir vertybinių popierių atsiskaitymo sistemose įstatyme, Įmonių ir įmonių grupių atskaitomybės įstatyme, Lietuvos Respublikos įmonių, priklausančių finansų konglomeratui, papildomos priežiūros įstatyme, Lietuvos Respublikos finansinės apskaitos įstatyme, 2011 m. spalio 25 d. Europos Parlamento ir Tarybos reglamente (ES) Nr. 1227/2011 dėl didmeninės energijos rinkos vientisumo ir skaidrumo, Reglamente (ES) Nr. 648/2012, Reglamente (ES) Nr. 575/2013, Reglamente (ES) Nr. 596/2014, Reglamente (ES) Nr. 909/2014, Reglamente (ES) Nr. 600/2014, Reglamente (ES) Nr. 2015/2365, Reglamente (ES) Nr. 2016/1011, Reglamente (ES) 2019/2033, Reglamente (ES) 2020/1503 ir Reglamente (ES) 2022/2554.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2252](../../pakeitimai/2019/XIII-2252.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11172
 [Nr. XIV-821](../../pakeitimai/2021/XIV-821.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27710
+[Nr. XV-298](../../pakeitimai/2025/XV-298.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11967
 
 II SKYRIUS
 INVESTICINIŲ PASLAUGŲ LICENCIJAVIMAS IR ASMENŲ, TEIKIANČIŲ INVESTICINES PASLAUGAS, VEIKLAI KELIAMI REIKALAVIMAI
@@ -1006,7 +1061,9 @@ Papildyta straipsniu:
 
 2) reikšmingų rinkai kylančios rizikos šaltinių ir padarinių, taip pat bet kokio reikšmingo poveikio nuosavoms lėšoms;
 
-3) reikšmingų finansų maklerio įmonei kylančios rizikos šaltinių ir padarinių, visų pirma rizikos, dėl kurios gali sumažėti turimų nuosavų išteklių lygis, įskaitant reikšmingą turto buhalterinės vertės pokytį, priklausomų tarpininkų reikalavimus, klientų ar sandorio šalių įsipareigojimų nevykdymą, finansinių priemonių, užsienio valiutos, biržos prekių pozicijas, iš pensijų kaupimo kylančius įsipareigojimus;
+3) reikšmingų finansų maklerio įmonei kylančios rizikos šaltinių ir padarinių, visų pirma rizikos, dėl kurios gali sumažėti turimų nuosavų išteklių lygis, įskaitant reikšmingą turto finansinės vertės pokytį, priklausomų tarpininkų reikalavimus, klientų ar sandorio šalių įsipareigojimų nevykdymą, finansinių priemonių, užsienio valiutos, biržos prekių pozicijas, iš pensijų kaupimo kylančius įsipareigojimus;
+Straipsnio punkto pakeitimai:
+[Nr. XV-298](../../pakeitimai/2025/XV-298.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11967
 
 4) likvidumo rizikos pagal laikotarpius, įskaitant vienos dienos laikotarpį, siekiant užtikrinti, kad finansų maklerio įmonė išlaikytų pakankamo dydžio likvidumo reikalavimą, be kita ko, galėtų šalinti šios dalies 1, 2 ir 3 punktuose nurodytus reikšmingus rizikos šaltinius.
 
@@ -1137,13 +1194,16 @@ Papildyta straipsnio dalimi:
 
 8. Šio straipsnio 3–7 dalyse nustatyti reikalavimai nepanaikina kitų šiame įstatyme ir Reglamente (ES) Nr. 600/2014 finansų maklerio įmonei nustatytų pareigų, kurių ji privalo laikytis teikdama klientams investicines paslaugas.
 
-9. Finansų maklerio įmonė privalo turėti ir naudoti reikiamas sistemas, išteklius, administravimo procedūras ir kitas priemones, kad būtų užtikrintas nuolatinis ir nenutrūkstamas investicinių paslaugų teikimas.
+9. Finansų maklerio įmonė privalo turėti ir naudoti reikiamas sistemas, įskaitant informacines ir ryšių technologijas, įdiegtas ir valdomas pagal Reglamentą (ES) 2022/2554, taip pat išteklius, administravimo procedūras, ir kitas priemones, kad būtų užtikrintas nuolatinis ir nenutrūkstamas investicinių paslaugų teikimas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-298](../../pakeitimai/2025/XV-298.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11967
 
 10. Finansų maklerio įmonė, patikėdama trečiajam asmeniui atlikti tokias įmonės funkcijas, kurios turi ypatingą reikšmę užtikrinant nuolatinį ir kokybišką investicinių paslaugų teikimą, privalo imtis visų būtinų priemonių, kad būtų išvengta papildomos nepateisinamos veiklos rizikos. Svarbių įmonės funkcijų atlikimas negali būti perduodamas kitiems asmenims, jeigu tai galėtų iš esmės pabloginti finansų maklerio įmonės vidaus kontrolės kokybę ar priežiūros institucijos galimybes atlikti veiksmingą priežiūrą.
 
-11. Finansų maklerio įmonė privalo taikyti tinkamas ir savo veiklos verslo modeliui, mastui ir sudėtingumui proporcingas savo prisiimtos verslo rizikos, administravimo ir apskaitos procedūras, vidaus kontrolės mechanizmą, veiksmingas rizikos vertinimo ir valdymo procedūras, veiksmingas informacijos apdorojimo sistemų kontrolės ir apsaugos priemones. Finansų maklerio įmonė privalo taikyti patikimas informacijos perdavimo saugumo priemones, kurios užtikrintų perduodamos informacijos saugumą, konfidencialumą, patikimumą, sumažintų duomenų iškraipymo ir neteisėtos prieigos rizikas, taip pat užtikrintų, kad informacija būtų atpažįstama ir duomenys būtų apsaugoti nuo nutekėjimo.
+11. Finansų maklerio įmonė privalo taikyti tinkamas ir savo veiklos verslo modeliui, mastui ir sudėtingumui proporcingas savo prisiimtos verslo rizikos, administravimo ir apskaitos procedūras, vidaus kontrolės mechanizmą, veiksmingas rizikos vertinimo ir valdymo procedūras. Finansų maklerio įmonė privalo taikyti patikimas informacijos perdavimo saugumo priemones, kurios pagal Reglamento (ES) 2022/2554 reikalavimus užtikrintų perduodamos informacijos saugumą, konfidencialumą, patikimumą, sumažintų duomenų iškraipymo ir neteisėtos prieigos rizikas, taip pat užtikrintų, kad informacija būtų atpažįstama ir duomenys būtų apsaugoti nuo nutekėjimo.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-821](../../pakeitimai/2021/XIV-821.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27710
+[Nr. XV-298](../../pakeitimai/2025/XV-298.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11967
 
 12. Finansų maklerio įmonė privalo užtikrinti duomenų apie suteiktas paslaugas, vykdytą veiklą ir sudarytus sandorius saugojimą, kad priežiūros institucija galėtų atlikti veiksmingą priežiūrą, vadovaudamasi šiuo įstatymu, Reglamentu (ES) Nr. 600/2014, Reglamentu (ES) Nr. 596/2014 ir Reglamentu (ES) 2019/2033, ypač tais atvejais, kai reikia įsitikinti, kad finansų maklerio įmonė laikosi šiame įstatyme nustatytų pareigų įmonės klientams ir potencialiems klientams, taip pat pareigos užtikrinti rinkų vientisumą.
 Straipsnio dalies pakeitimai:
@@ -1201,7 +1261,9 @@ Straipsnio dalies pakeitimai:
 
 1. Finansų maklerio įmonė privalo tvarkyti apskaitą ir sudaryti finansines ataskaitas vadovaudamasi Lietuvos Respublikos teisės aktais, reglamentuojančiais finansinę atskaitomybę, ir tarptautiniais apskaitos standartais.
 
-2. Finansų maklerio įmonių audito atlikimo tvarka, reikalavimai auditoriui ir audito įmonei, auditoriaus ir audito įmonės pareigos ir atsakomybė reglamentuojami Lietuvos Respublikos finansinių ataskaitų audito įstatyme, Finansų įstaigų įstatyme ir šio įstatymo 100 straipsnyje.
+2. Finansų maklerio įmonių audito atlikimo tvarka, reikalavimai auditoriui ir audito įmonei, auditoriaus ir audito įmonės pareigos ir atsakomybė reglamentuojami Lietuvos Respublikos finansinių ataskaitų audito ir kitų užtikrinimo paslaugų įstatyme, Finansų įstaigų įstatyme ir šio įstatymo 100 straipsnyje.
+Straipsnio dalies pakeitimai:
+[Nr. XV-298](../../pakeitimai/2025/XV-298.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11967
 
 3. Šio straipsnio 1 dalis mutatis mutandis taikoma rinkos operatoriui ir centriniam depozitoriumui.
 
@@ -1245,11 +1307,15 @@ Priežiūros institucija, detalizuodama šio skirsnio nuostatas:
 
 21 straipsnis. Algoritminė prekyba
 
-1. Algoritmine prekyba užsiimanti finansų maklerio įmonė turi taikyti savo vykdomai veiklai tinkamas ir veiksmingas sistemas ir rizikos kontrolės priemones, siekdama užtikrinti, kad jos prekybos sistemos būtų atsparios, pakankamai pajėgios, joms būtų taikomi atitinkami prekybos apribojimai ir būtų išvengta klaidingų pavedimų siuntimo ar kitokių sistemos klaidų, galinčių sukelti arba padidinti sumaištį rinkoje.
+1. Algoritmine prekyba užsiimanti finansų maklerio įmonė turi taikyti savo vykdomai veiklai tinkamas ir veiksmingas sistemas ir rizikos kontrolės priemones, siekdama užtikrinti, kad jos prekybos sistemos būtų atsparios, pakankamai pajėgios pagal Reglamento (ES) 2022/2554 II skyriuje nustatytus reikalavimus, joms būtų taikomi atitinkami prekybos apribojimai ir būtų išvengta klaidingų pavedimų siuntimo ar kitokių sistemos klaidų, galinčių sukelti arba padidinti sumaištį rinkoje.
+Straipsnio dalies pakeitimai:
+[Nr. XV-298](../../pakeitimai/2025/XV-298.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11967
 
 2. Finansų maklerio įmonė turi taikyti veiksmingas sistemas ir rizikos kontrolės priemones, siekdama užtikrinti, kad jos prekybos sistemos nebūtų naudojamos tikslams, kurie prieštarauja Reglamento (ES) Nr. 596/2014 nuostatoms arba prekybos vietos, su kuria ji yra susijusi, taisyklėms.
 
-3. Finansų maklerio įmonė turi taikyti veiksmingas verslo tęstinumo priemones, kad būtų šalinami visi jos prekybos sistemų trikdžiai, ir užtikrinti, kad jos sistemos būtų visapusiškai išbandytos ir tinkamai prižiūrimos.
+3. Finansų maklerio įmonė turi taikyti veiksmingas verslo tęstinumo priemones, kad būtų šalinami visi jos prekybos sistemų trikdžiai, įskaitant informacinių ir ryšių technologijų veiklos tęstinumo politiką ir planus bei informacinių ir ryšių technologijų reagavimo ir veiklos atkūrimo planus, parengtus pagal Reglamento (ES) 2022/2554 11 straipsnį, ir užtikrinti, kad jos sistemos būtų visapusiškai išbandytos ir tinkamai prižiūrimos, taip užtikrinant atitiktį šio straipsnio 1 ir 2 dalyse ir šioje dalyje nustatytiems bendriesiems reikalavimams ir visiems Reglamento (ES) 2022/2554 II ir IV skyriuose nustatytiems reikalavimams.
+Straipsnio dalies pakeitimai:
+[Nr. XV-298](../../pakeitimai/2025/XV-298.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11967
 
 4. Finansų maklerio įmonė, užsiimanti algoritmine prekyba Lietuvos Respublikoje, apie tai praneša priežiūros institucijai, taip pat informuoja priežiūros instituciją apie prekybos vietą, kurioje finansų maklerio įmonė užsiima algoritmine prekyba kaip prekybos vietos narė ar dalyvė.
 
@@ -2076,7 +2142,9 @@ TREČIŲJŲ VALSTYBIŲ ĮMONIŲ VEIKLA LIETUVOS RESPUBLIKOJE
 
 5) trečiosios valstybės priežiūros institucijos patvirtinimą, kad trečiosios valstybės įmonė pastaruosius 3 metus vykdė trečiosios valstybės teisės aktuose nustatytus veiklos reikalavimus, ir informaciją apie investicines paslaugas, kurias turi teisę teikti trečiosios valstybės įmonė. Jeigu trečiosios valstybės įmonė veikia trumpiau kaip 3 metus, trečiosios valstybės priežiūros institucija turi pateikti patvirtinimą dėl viso trečiosios valstybės įmonės veiklos laikotarpio;
 
-6) trečiosios valstybės įmonės valdymo organo sprendimą steigti filialą Lietuvos Respublikoje, patvirtinti filialo nuostatus ir paskirti filialo vadovą, taip pat šio valdymo organo rašytinį įsipareigojimą, kad įsteigtas filialas buhalterinės apskaitos ir kitus su filialo vykdoma veikla susijusius dokumentus tvarkys ir laikys filialo buveinėje;
+6) trečiosios valstybės įmonės valdymo organo sprendimą steigti filialą Lietuvos Respublikoje, patvirtinti filialo nuostatus ir paskirti filialo vadovą, taip pat šio valdymo organo rašytinį įsipareigojimą, kad įsteigtas filialas finansinės apskaitos ir kitus su filialo vykdoma veikla susijusius dokumentus tvarkys ir laikys filialo buveinėje;
+Straipsnio punkto pakeitimai:
+[Nr. XV-298](../../pakeitimai/2025/XV-298.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11967
 
 7) priežiūros institucijos nustatytos formos informaciją apie asmenį, paskirtą filialo vadovu, ir dokumentus, kuriais įrodoma, kad šis asmuo atitinka šio įstatymo 9 straipsnio 1 dalyje nustatytus reikalavimus ir jam suteikta pakankamai įgaliojimų, kad galėtų sukurti teises ir pareigas trečiosios valstybės įmonei, atstovauti šiai įmonei Lietuvos Respublikos teisme bei kitose valstybės valdžios ir valdymo institucijose;
 
@@ -2365,9 +2433,13 @@ Straipsnio dalies pakeitimai:
 
 1) taikyti tinkamas priemones ir procedūras, skirtas nustatyti ir valdyti situacijoms, galinčioms sukelti neigiamų padarinių reguliuojamos rinkos veikimui ar jos dalyviams, taip pat interesų konfliktus tarp reguliuojamos rinkos, jos akcininkų ar rinkos operatoriaus ir patikimo reguliuojamos rinkos veikimo, ypač tais atvejais, kai tokie interesų konfliktai galėtų sukelti neigiamų padarinių reguliuojamai rinkai atliekant priežiūros institucijos pavestas funkcijas;
 
-2) taikyti tinkamas priemones valdyti rizikai, kuri būdinga reguliuojamos rinkos veiklai, naudoti priemones ir sistemas veiklos rizikai nustatyti ir taikyti veiksmingas priemones potencialiai rizikai sumažinti;
+2) taikyti tinkamas priemones rizikai valdyti, įskaitant informacinių ir ryšių technologijų rizikos valdymo priemones, nustatytas Reglamento (ES) 2022/2554 II skyriuje, naudoti priemones ir sistemas reikšmingai veiklos rizikai nustatyti ir taikyti veiksmingas priemones potencialiai rizikai sumažinti;
+Straipsnio punkto pakeitimai:
+[Nr. XV-298](../../pakeitimai/2025/XV-298.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11967
 
-3) taikyti priemones, užtikrinančias sklandų sistemos techninių operacijų valdymą, įskaitant efektyvias priemones, skirtas iš anksto nenumatytiems sistemos funkcionavimo sutrikimams šalinti;
+3) Neteko galios nuo 2025-07-01
+Straipsnio punkto naikinimas:
+[Nr. XV-298](../../pakeitimai/2025/XV-298.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11967
 
 4) taikyti skaidrias ir neleidžiančias veikti savo nuožiūra taisykles ir procedūras, skirtas sąžiningai nuolatinei prekybai užtikrinti ir objektyviems veiksmingo pavedimų vykdymo kriterijams nustatyti;
 
@@ -2531,7 +2603,9 @@ Priežiūros institucija sudaro Lietuvos Respublikoje veikiančių reguliuojamų
 
 70 straipsnis. Sistemų atsparumas, sistemų sustabdymas ir elektroninė prekyba
 
-1. Reguliuojamoje rinkoje turi būti taikomos veiksmingos sistemos, procedūros ir priemonės, kuriomis užtikrinama, kad reguliuojamos rinkos prekybos sistemos būtų atsparios, pakankamai pajėgios susidoroti su didžiausiais pavedimų ir pranešimų kiekiais, galėtų užtikrinti tvarkingą prekybą esant itin dideliam rinkos spaudimui, būtų visapusiškai patikrintos siekiant užtikrinti šių reikalavimų laikymąsi ir jose būtų taikomos veiksmingos veiklos tęstinumo priemonės siekiant užtikrinti paslaugų tęstinumą, jeigu įvyktų bet koks prekybos sistemų gedimas.
+1. Reguliuojamoje rinkoje turi būti nustatytas ir palaikomas skaitmeninės veiklos atsparumas pagal Reglamento (ES) 2022/2554 II skyriuje nustatytus reikalavimus siekiant užtikrinti, kad reguliuojamos rinkos prekybos sistemos būtų atsparios, pakankamai pajėgios susidoroti su didžiausiais pavedimų ir pranešimų kiekiais, galėtų užtikrinti tvarkingą prekybą esant itin dideliam rinkos spaudimui, būtų visapusiškai patikrintos siekiant užtikrinti šių reikalavimų laikymąsi ir jose būtų taikomos veiksmingos veiklos tęstinumo priemonės, įskaitant informacinių ir ryšių technologijų veiklos tęstinumo politiką ir planus bei informacinių ir ryšių technologijų reagavimo ir veiklos atkūrimo planus, parengtus pagal Reglamento (ES) 2022/2554 11 straipsnį, siekiant užtikrinti paslaugų tęstinumą, jeigu įvyktų bet koks prekybos sistemų gedimas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-298](../../pakeitimai/2025/XV-298.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11967
 
 2. Reguliuojamoje rinkoje privaloma sudaryti:
 
@@ -2553,7 +2627,9 @@ Priežiūros institucija sudaro Lietuvos Respublikoje veikiančių reguliuojamų
 
 7. Reguliuojama rinka privalo pateikti nuoseklią ir palyginamą informaciją apie prekybos sustabdymo parametrus ir visus reikšmingus šių parametrų pokyčius priežiūros institucijai. Šią informaciją priežiūros institucija praneša Europos vertybinių popierių ir rinkų institucijai. Kai reguliuojama rinka ypač svarbi tos finansinės priemonės likvidumui, laikinai sustabdžius prekybą bet kurioje valstybėje narėje, toje prekybos vietoje turi būti įdiegtos būtinos sistemos ir procedūros, reikalingos priežiūros institucijoms informuoti, kad jos galėtų derinti atsakomuosius veiksmus visoje rinkoje ir nustatyti, ar derėtų laikinai sustabdyti prekybą kitose prekybos vietose, kuriose prekiaujama finansine priemone, kol prekyba bus atnaujinta pradinėje rinkoje.
 
-8. Reguliuojamoje rinkoje privaloma taikyti veiksmingas sistemas, procedūras ir priemones, taip pat reikalauti, kad jos nariai arba dalyviai atliktų tinkamus algoritmų bandymus, ir sudaryti palankias sąlygas šiems bandymams atlikti, siekiant:
+8. Reguliuojamoje rinkoje privaloma taikyti veiksmingas sistemas, procedūras ir priemones, taip pat reikalauti, kad jos nariai arba dalyviai atliktų tinkamus algoritmų testavimus, ir sudaryti palankias sąlygas šiems testavimams atlikti, kaip numatyta Reglamento (ES) 2022/2554 II ir IV skyriuose, siekiant:
+Straipsnio dalies pakeitimai:
+[Nr. XV-298](../../pakeitimai/2025/XV-298.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11967
 
 1) užtikrinti, kad algoritminės prekybos sistemos negalėtų sukurti neįprastų prekybos sąlygų rinkoje;
 
@@ -3012,7 +3088,9 @@ Straipsnio dalies pakeitimai:
 
 5. Priežiūros institucija, atlikdama jai pavestas funkcijas, turi teisę:
 
-1) samdyti tam tikrų sričių specialistus ir ekspertus (auditorius, buhalterius, teisininkus, informacinių technologijų specialistus ir kt.) nuomonei, išvadai, įvertinimui pateikti ar tam tikros kvalifikacijos, žinių ar patirties reikalaujantiems veiksmams atlikti;
+1) samdyti tam tikrų sričių specialistus ir ekspertus (auditorius, finansinę apskaitą tvarkančius asmenis, teisininkus, informacinių technologijų specialistus ir kt.) nuomonei, išvadai, įvertinimui pateikti ar tam tikros kvalifikacijos, žinių ar patirties reikalaujantiems veiksmams atlikti;
+Straipsnio punkto pakeitimai:
+[Nr. XV-298](../../pakeitimai/2025/XV-298.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11967
 
 2) reikalauti, kad asmenys pateiktų informaciją apie turimos biržos prekės išvestinės finansinės priemonės pozicijos dydį ir tikslą, taip pat apie turtą ir įsipareigojimus pagrindinėje rinkoje, su kuria yra susijusi biržos prekės išvestinė finansinė priemonė, ir to pagrindimo dokumentus;
 
@@ -3669,6 +3747,10 @@ Papildyta straipsnio punktu:
 Papildyta straipsnio punktu:
 [Nr. XIV-821](../../pakeitimai/2021/XIV-821.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27710
 
+204) pažeisti Reglamente (ES) 2022/2554 nustatyti reikalavimai;
+Papildyta straipsnio punktu:
+[Nr. XV-298](../../pakeitimai/2025/XV-298.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11967
+
 21) finansų maklerio įmonės ar reguliuojamos rinkos kvalifikuotoji įstatinio kapitalo ir (arba) balsavimo teisių dalis įsigyjama, padidinama, perleidžiama arba sumažinama nepranešus priežiūros institucijai pagal šio įstatymo 11 straipsnį arba esant priežiūros institucijos prieštaravimui siūlomajam įsigijimui ar padidinimui, taip pat tada, jeigu įsigyjantysis asmuo neatitinka šio įstatymo nustatytų reikalavimų arba yra pagrindas manyti, kad jis gali daryti neigiamą įtaką patikimam ir skaidriam finansų maklerio įmonės ar reguliuojamos rinkos valdymui;
 
 22) trukdoma priežiūros institucijai arba jos įgaliotiems asmenims atlikti patikrinimus;
@@ -3835,6 +3917,14 @@ Papildyta punktu:
 Papildyta punktu:
 [Nr. XIV-1893](../../pakeitimai/2023/XIV-1589.md), 2023-04-25, paskelbta TAR 2023-05-05, i. k. 2023-08612
 
+24. 2022 m. gruodžio 14 d. Europos Parlamento ir Tarybos direktyva (ES) 2022/2556, kuria iš dalies keičiamos direktyvos 2009/65/EB, 2009/138/EB, 2011/61/ES, 2013/36/ES, 2014/59/ES, 2014/65/ES, (ES) 2015/2366 ir (ES) 2016/2341 dėl finansų sektoriaus skaitmeninės veiklos atsparumo.
+Papildyta straipsnio dalimi:
+[Nr. XV-298](../../pakeitimai/2025/XV-298.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11967
+
+25. 2022 m. gruodžio 14 d. Europos Parlamento ir Tarybos reglamentas (ES) 2022/2554 dėl skaitmeninės veiklos atsparumo finansų sektoriuje, kuriuo iš dalies keičiami reglamentai (EB) Nr. 1060/2009, (ES) Nr. 648/2012, (ES) Nr. 600/2014, (ES) Nr. 909/2014 ir (ES) 2016/1011.
+Papildyta straipsnio dalimi:
+[Nr. XV-298](../../pakeitimai/2025/XV-298.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11967
+
 Priedo pakeitimai:
 [Nr. XII-2057](../../pakeitimai/2015/XII-2057.md), 2015-11-24, paskelbta TAR 2015-12-02, i. k. 2015-19168
 [Nr. XIII-2974](../../pakeitimai/2020/XIII-2974.md), 2020-05-21, paskelbta TAR 2020-05-29, i. k. 2020-11674
@@ -3991,3 +4081,8 @@ Lietuvos Respublikos finansinių priemonių rinkų įstatymo Nr. X-1024 102 stra
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2888](../../pakeitimai/2024/XIV-2715.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13497
 Lietuvos Respublikos finansinių priemonių rinkų įstatymo Nr. X-1024 2, 3, 4, 15-4, 15-5, 29, 30, 41-1, 41-2, 41-3, 53, 72, 91, 93, 102, 112, 114 straipsnių, II skyriaus penktojo skirsnio pavadinimo ir priedo pakeitimo įstatymas
+
+23.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-298](../../pakeitimai/2025/XV-298.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11967
+Lietuvos Respublikos finansinių priemonių rinkų įstatymo Nr. X-1024 3, 15-4, 16, 18, 21, 49, 62, 70, 93, 112 straipsnių ir priedo pakeitimo įstatymas
