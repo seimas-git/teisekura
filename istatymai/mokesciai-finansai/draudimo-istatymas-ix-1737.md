@@ -587,7 +587,9 @@ Straipsnio pakeitimai:
 
 3) draudėjo vidutinis metinis darbuotojų skaičius pagal sąrašą per ataskaitinius finansinius metus yra ne mažesnis kaip 250.
 
-3. Jeigu draudėjas priklauso grupei ūkio subjektų, kurių konsoliduotųjų finansinių ataskaitų rinkiniai sudaromi pagal Lietuvos Respublikos įmonių grupių konsoliduotosios finansinės atskaitomybės įstatymo ar analogiško kitos Europos ekonominės erdvės valstybės teisės akto reikalavimus, šio straipsnio 2 dalyje numatyti dydžiai nustatomi atsižvelgiant į įmonių grupės dydžius.
+3. Jeigu draudėjas priklauso grupei ūkio subjektų, kurių konsoliduotųjų finansinių ataskaitų rinkiniai sudaromi pagal Lietuvos Respublikos įmonių ir įmonių grupių atskaitomybės įstatymo ar analogiško kitos Europos ekonominės erdvės valstybės teisės akto reikalavimus, šio straipsnio 2 dalyje numatyti dydžiai nustatomi atsižvelgiant į įmonių grupės dydžius.
+Straipsnio dalies pakeitimai:
+[Nr. XV-297](../../pakeitimai/2025/XV-297.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11966
 
 11 straipsnis. Nepriekaištingos reputacijos, kvalifikacijos ir patirties vertinimas
 
@@ -876,7 +878,9 @@ DRAUDIMO IR PERDRAUDIMO ĮMONĖS VALDYMAS
 
 3.  Draudimo ar perdraudimo įmonė privalo turėti rašytinę politiką bent rizikos valdymo, vidaus kontrolės, vidaus audito ir, kai taikoma, veiklos rangos srityse. Šių sričių politikos aprašai turi būti patvirtinti draudimo ar perdraudimo įmonės stebėtojų tarybos arba valdybos ir keičiami atsižvelgiant į bet kokius svarbius sistemos ar atitinkamos srities pokyčius. Šioje dalyje nurodytų sričių politikos aprašai turi būti peržiūrimi bent kartą per metus. Draudimo ar perdraudimo įmonė turi užtikrinti šių sričių politikos įgyvendinimą.
 
-4.  Draudimo ir perdraudimo įmonės privalo užtikrinti nepertraukiamą įmonės veiklą, tam tikslui įmonėje turi būti parengtas ir patvirtintas veiklos tęstinumo planas bei užtikrintas jo įgyvendinimas.
+4. Draudimo ir perdraudimo įmonės privalo užtikrinti nepertraukiamą įmonės veiklą, tam tikslui įmonėje turi būti parengtas ir patvirtintas veiklos tęstinumo planas bei užtikrintas jo įgyvendinimas, įskaitant tinklų ir informacinių sistemų diegimą ir valdymą pagal Reglamentą (ES) 2022/2554.
+Straipsnio dalies pakeitimai:
+[Nr. XV-297](../../pakeitimai/2025/XV-297.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11966
 
 5. Draudimo ar perdraudimo įmonė privalo užtikrinti, kad draudimo įmonės priežiūros ir valdymo organų nariai bei kiti vadovaujamąsias pareigas einantys ar kitas pagrindines funkcijas atliekantys asmenys nuolat būtų nepriekaištingos reputacijos ir sąžiningi, o jų profesinė kvalifikacija, žinios ir patirtis būtų tinkami patikimam ir riziką ribojančiam valdymui užtikrinti. Draudimo ir perdraudimo įmonė informuoja priežiūros instituciją šios nustatyta tvarka apie visus pokyčius, susijusius su draudimo įmonės priežiūros ir valdymo organų narių, kitų vadovaujamąsias pareigas einančių ar už kitas pagrindines funkcijas atsakingų asmenų tapatybe, taip pat teikia visą informaciją, reikalingą įvertinti, ar nauji įmonei vadovauti paskirti asmenys yra kompetentingi ir tinkami. Draudimo ir perdraudimo įmonė informuoja priežiūros instituciją, jei šie asmenys buvo pakeisti kitais, nes nebeatitiko šioje dalyje nurodytų reikalavimų.
 
@@ -4227,6 +4231,10 @@ Papildyta straipsnio punktu:
 Papildyta straipsnio punktu:
 [Nr. XIV-804](../../pakeitimai/2021/XIV-804.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27382
 
+163) pažeisti Reglamente (ES) 2022/2554 nustatyti reikalavimai;
+Papildyta straipsnio punktu:
+[Nr. XV-297](../../pakeitimai/2025/XV-297.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11966
+
 17) trukdoma priežiūros institucijai arba jos įgaliotiems asmenims atlikti patikrinimus;
 
 18) draudimo įmonės, trečiosios valstybės draudimo įmonės filialo, Europos ekonominės erdvės valstybės draudimo įmonės draudimo sutarčių standartinės sąlygos neatitinka teisės aktų nustatytų reikalavimų;
@@ -4423,7 +4431,9 @@ Straipsnio pakeitimai:
 
 212 straipsnis. Priežiūros institucijos rengiami patikrinimai
 
-1. Priežiūros institucija turi teisę organizuoti ir atlikti patikrinimus, kad nustatytų, kaip laikomasi šio įstatymo ir jo pagrindu priimtų teisės aktų, ir kitais šiame įstatyme nustatytais tikslais.
+1. Priežiūros institucija turi teisę organizuoti ir atlikti patikrinimus, kad nustatytų, kaip laikomasi šio įstatymo ir kitų teisės aktų, kurių laikymosi priežiūra priskirta priežiūros institucijos kompetencijai.
+Straipsnio dalies pakeitimai:
+[Nr. XV-297](../../pakeitimai/2025/XV-297.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11966
 
 2. Neteko galios 2018-06-15.
 Straipsnio dalies pakeitimai:
@@ -4694,6 +4704,14 @@ Punkto pakeitimai:
 Papildyta punktu:
 [Nr. XIV-804](../../pakeitimai/2021/XIV-804.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27382
 
+16. 2022 m. gruodžio 14 d. Europos Parlamento ir Tarybos direktyva (ES) 2022/2556, kuria iš dalies keičiamos direktyvos 2009/65/EB, 2009/138/EB, 2011/61/ES, 2013/36/ES, 2014/59/ES, 2014/65/ES, (ES) 2015/2366 ir (ES) 2016/2341 dėl finansų sektoriaus skaitmeninės veiklos atsparumo.
+Papildyta punktu:
+[Nr. XV-297](../../pakeitimai/2025/XV-297.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11966
+
+17. 2022 m. gruodžio 14 d. Europos Parlamento ir Tarybos reglamentas (ES) 2022/2554 dėl skaitmeninės veiklos atsparumo finansų sektoriuje, kuriuo iš dalies keičiami reglamentai (EB) Nr. 1060/2009, (ES) Nr. 648/2012, (ES) Nr. 600/2014, (ES) Nr. 909/2014 ir (ES) 2016/1011.
+Papildyta punktu:
+[Nr. XV-297](../../pakeitimai/2025/XV-297.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11966
+
 Priedo pakeitimai:
 [Nr. XIII-1853](../../pakeitimai/2018/XIII-1853.md), 2018-12-20, paskelbta TAR 2019-01-02, i. k. 2019-00018
 [Nr. XIV-554](../../pakeitimai/2021/XIV-554.md), 2021-09-30, paskelbta TAR 2021-10-08, i. k. 2021-21222
@@ -4901,3 +4919,8 @@ Lietuvos Respublikos draudimo įstatymo Nr. IX-1737 2, 22, 52, 79, 90, 90-1, 93,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1583](../../pakeitimai/2022/XIV-1583.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25133
 Lietuvos Respublikos draudimo įstatymo Nr. IX-1737 207 straipsnio pakeitimo įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-297](../../pakeitimai/2025/XV-297.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11966
+Lietuvos Respublikos draudimo įstatymo Nr. IX-1737 10, 22, 205, 212 straipsnių ir priedo pakeitimo įstatymas
