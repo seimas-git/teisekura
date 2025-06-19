@@ -178,11 +178,12 @@ Papildyta straipsnio dalimi:
 
 20. Vyresnioji finansų įstaigos vadovybė (toliau – vyresnioji vadovybė) – fiziniai asmenys, atliekantys vykdomąsias funkcijas finansų įstaigoje ir atsakingi bei atskaitingi valdymo organui už kasdienį finansų įstaigos valdymą.
 
-21. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Bankų įstatyme, Finansų įstaigų įstatyme, Lietuvos Respublikos įmonių, priklausančių finansų konglomeratui, papildomos priežiūros įstatyme, Lietuvos Respublikos indėlių ir įsipareigojimų investuotojams draudimo įstatyme, Reglamente (ES) Nr. 575/2013, Reglamente (ES) Nr. 806/2014 ir Reglamente (ES) Nr. 648/2012.
+21. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Bankų įstatyme, Finansų įstaigų įstatyme, Lietuvos Respublikos įmonių, priklausančių finansų konglomeratui, papildomos priežiūros įstatyme, Lietuvos Respublikos indėlių ir įsipareigojimų investuotojams draudimo įstatyme, Lietuvos Respublikos finansinės apskaitos įstatyme, Reglamente (ES) Nr. 575/2013, Reglamente (ES) Nr. 806/2014, Reglamente (ES) Nr. 648/2012 ir 2022 m. gruodžio 14 d. Europos Parlamento ir Tarybos reglamente (ES) 2022/2554 dėl skaitmeninės veiklos atsparumo finansų sektoriuje, kuriuo iš dalies keičiami reglamentai (EB) Nr. 1060/2009, (ES) Nr. 648/2012, (ES) Nr. 600/2014, (ES) Nr. 909/2014 ir (ES) 2016/1011.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-762](../../pakeitimai/2021/XIV-762.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26903
 [Nr. XIV-1453](../../pakeitimai/2022/XIV-1453.md), 2022-10-27, paskelbta TAR 2022-11-07, i. k. 2022-22564
 [Nr. XIV-1692](../../pakeitimai/2022/XIV-1692.md), 2022-12-20, paskelbta TAR 2022-12-30, i. k. 2022-27549
+[Nr. XV-299](../../pakeitimai/2025/XV-299.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11968
 
 II SKYRIUS
 PASIRENGIMAS PERTVARKYMUI IR PREVENCIJA
@@ -448,7 +449,9 @@ Straipsnio pakeitimai:
 
 2) reikšmingų pokyčių įstaigoje po paskutinio pertvarkymo informacijos pateikimo santrauka;
 
-3) įvertinimas, kaip teisiškai ir ekonomiškai būtų galima, kiek tai būtina, atskirti ypač svarbias funkcijas ir pagrindines verslo dalis nuo kitų įstaigos funkcijų, kad įstaigai žlungant būtų užtikrintas jų tęstinumas;
+3) įvertinimas, kaip teisiškai ir ekonomiškai būtų galima, kiek tai būtina, atskirti ypač svarbias funkcijas ir pagrindines verslo dalis nuo kitų įstaigos funkcijų, kad įstaigai žlungant būtų užtikrintas jų tęstinumas ir skaitmeninės veiklos atsparumas;
+Straipsnio punkto pakeitimai:
+[Nr. XV-299](../../pakeitimai/2025/XV-299.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11968
 
 4) laiko, reikalingo kiekvienos esminės pertvarkymo plano nuostatos įgyvendinimui, įvertinimas;
 
@@ -480,7 +483,9 @@ Straipsnio punkto pakeitimai:
 
 16) informacija, kokiomis aplinkybėmis įstaiga galėtų kreiptis į centrinį banką dėl centrinio banko priemonių panaudojimo, ir turto, kuris, tikėtina, atitiktų įkaitui keliamas sąlygas, aprašas;
 
-17) svarbiausių operacijų ir sistemų, skirtų įstaigos veiklos procesų tęstinumui užtikrinti, aprašas;
+17) svarbiausių operacijų ir sistemų, skirtų įstaigos veiklos procesų tęstinumui užtikrinti, įskaitant tinklų ir informacines sistemas, kaip nurodyta Reglamente (ES) 2022/2554, aprašas;
+Straipsnio punkto pakeitimai:
+[Nr. XV-299](../../pakeitimai/2025/XV-299.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11968
 
 18) prireikus įstaigos nuomonė apie pertvarkymo planą.
 
@@ -3204,7 +3209,9 @@ Papildyta straipsnio punktu:
 
 5) potencialūs įsigyjantieji asmenys, su kuriais priežiūros institucija susisiekė arba kuriems pertvarkymo institucija pateikė pasiūlymą pirkti;
 
-6) auditoriai, buhalteriai, teisės konsultantai, vertintojai ir kiti ekspertai ar konsultantai, kuriuos tiesiogiai ar netiesiogiai pasitelkė pertvarkymo institucija, priežiūros institucija arba potencialūs įsigyjantieji asmenys, nurodyti šios dalies 5 punkte;
+6) auditoriai, finansinę apskaitą tvarkantys asmenys, teisės konsultantai, vertintojai ir kiti ekspertai ar konsultantai, kuriuos tiesiogiai ar netiesiogiai pasitelkė pertvarkymo institucija, priežiūros institucija arba potencialūs įsigyjantieji asmenys, nurodyti šios dalies 5 punkte;
+Straipsnio punkto pakeitimai:
+[Nr. XV-299](../../pakeitimai/2025/XV-299.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11968
 
 7) Vyriausybės paskirtas juridinis asmuo, įgyvendinantis valstybės politiką indėlių ir įsipareigojimų investuotojams draudimo srityje;
 Straipsnio punkto pakeitimai:
@@ -4119,6 +4126,11 @@ Punkto pakeitimai:
 Papildyta punktu:
 [Nr. XIV-1453](../../pakeitimai/2022/XIV-1453.md), 2022-10-27, paskelbta TAR 2022-11-07, i. k. 2022-22564
 
+5. 2022 m. gruodžio 14 d. Europos Parlamento ir Tarybos direktyva (ES) 2022/2556, kuria iš dalies keičiamos direktyvos 2009/65/EB, 2009/138/EB, 2011/61/ES, 2013/36/ES, 2014/59/ES, 2014/65/ES, (ES) 2015/2366 ir (ES) 2016/2341 dėl finansų sektoriaus skaitmeninės veiklos atsparumo.
+
+Papildyta straipsnio dalimi:
+[Nr. XV-299](../../pakeitimai/2025/XV-299.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11968
+
 Priedo pakeitimai:
 [Nr. XIV-762](../../pakeitimai/2021/XIV-762.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26903
 
@@ -4188,3 +4200,8 @@ Lietuvos Respublikos finansinio tvarumo įstatymo Nr. XI-393 2, 21-1, 22, 23, 25
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-172](../../pakeitimai/2025/XV-172.md), 2025-04-17, paskelbta TAR 2025-04-25, i. k. 2025-07434
 Lietuvos Respublikos finansinio tvarumo įstatymo Nr. XI-393 2, 25, 25-4, 26-2 straipsnių ir priedo pakeitimo įstatymas
+
+14.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-299](../../pakeitimai/2025/XV-299.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11968
+Lietuvos Respublikos finansinio tvarumo įstatymo Nr. XI-393 2, 13, 99 straipsnių ir priedo pakeitimo įstatymas
