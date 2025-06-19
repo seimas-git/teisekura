@@ -35,7 +35,9 @@ Straipsnio pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XV-486](../../pakeitimai/2025/XV-486.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17644
 
-2. Dukterinė įmonė – kaip ši sąvoka apibrėžta Lietuvos Respublikos įmonių grupių konsoliduotosios finansinės atskaitomybės įstatyme (toliau – Įmonių grupių konsoliduotosios finansinės atskaitomybės įstatymas).
+2. Neteko galios nuo 2026-05-01
+Straipsnio dalies naikinimas:
+[Nr. XV-306](../../pakeitimai/2025/XV-306.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11975
 
 21. Europos asmeninės pensijos produktas – kaip ši sąvoka apibrėžta Reglamento (ES) 2019/1238 2 straipsnio 2 dalyje.
 Papildyta straipsnio dalimi:
@@ -53,9 +55,13 @@ Papildyta straipsnio dalimi:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1237](../../pakeitimai/2018/XIII-1237.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09844
 
-4. Finansinių priemonių portfelis – kaip ši sąvoka apibrėžta Finansinių priemonių rinkų įstatyme.
+4. Neteko galios nuo 2026-05-01
+Straipsnio dalies naikinimas:
+[Nr. XV-306](../../pakeitimai/2025/XV-306.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11975
 
-5. Glaudūs ryšiai – kaip ši sąvoka apibrėžta Finansinių priemonių rinkų įstatyme.
+5. Neteko galios nuo 2026-05-01
+Straipsnio dalies naikinimas:
+[Nr. XV-306](../../pakeitimai/2025/XV-306.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11975
 
 6. Grynieji aktyvai – atitinkamo pensijų fondo pensijų turto vertės ir ilgalaikių bei trumpalaikių finansinių įsipareigojimų (išskyrus įsipareigojimus pensijų fondo dalyviams) skirtumas.
 
@@ -72,13 +78,17 @@ Straipsnio dalies pakeitimai:
 [Nr. XIII-1237](../../pakeitimai/2018/XIII-1237.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09844
 [Nr. XV-486](../../pakeitimai/2025/XV-486.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17644
 
-8. Kontrolė – tiesioginis ir (arba) netiesioginis lemiamas poveikis įmonei, kaip tai apibrėžta Įmonių grupių konsoliduotosios finansinės atskaitomybės įstatyme.
+8. Kontrolė – tiesioginis ir (arba) netiesioginis lemiamas poveikis įmonei, kaip tai apibrėžiama Lietuvos Respublikos įmonių ir įmonių grupių atskaitomybės įstatyme.
+Straipsnio dalies pakeitimai:
+[Nr. XV-306](../../pakeitimai/2025/XV-306.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11975
 
 81. Kriptoturtas – kaip apibrėžiama 2023 m. gegužės 31 d. Europos Parlamento ir Tarybos reglamento (ES) 2023/1114 dėl kriptoturto rinkų, kuriuo iš dalies keičiami reglamentai (ES) Nr. 1093/2010 bei (ES) Nr. 1095/2010 ir direktyvos 2013/36/ES bei (ES) 2019/1937, 3 straipsnio 1 dalies 5 punkte.
 Papildyta straipsnio dalimi:
 [Nr. XV-486](../../pakeitimai/2025/XV-486.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17644
 
-9. Nepriekaištingos reputacijos asmenys – kaip ši sąvoka apibrėžta Finansinių priemonių rinkų įstatyme.
+9. Neteko galios nuo 2026-05-01
+Straipsnio dalies naikinimas:
+[Nr. XV-306](../../pakeitimai/2025/XV-306.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11975
 
 10. Papildomo savanoriško pensijų kaupimo veikla (toliau – pensijų kaupimo veikla) – finansinė veikla, kurią sudaro lėšų pagal pensijų kaupimo sutartis rinkimas, jų investavimas ar reinvestavimas į diversifikuotą investicinių priemonių portfelį ir pensijų išmokų mokėjimas šiame įstatyme ir pensijų fondo taisyklėse nustatytomis sąlygomis pensijų fondo dalyviams ir kita su tuo susijusi veikla.
 Straipsnio dalies pakeitimai:
@@ -136,12 +146,13 @@ Papildyta straipsnio dalimi:
 
 26. Valstybė narė – Europos Sąjungos valstybė narė ar Europos ekonominės erdvės valstybė.
 
-27. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos draudimo įstatyme, Lietuvos Respublikos kolektyvinio investavimo subjektų įstatyme ir Lietuvos Respublikos pensijų kaupimo įstatyme.
+27. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos kolektyvinio investavimo subjektų įstatyme, Lietuvos Respublikos pensijų kaupimo įstatyme, Lietuvos Respublikos finansinių priemonių rinkų įstatyme, Lietuvos Respublikos finansinės apskaitos įstatyme ir Reglamente (ES) 2022/2554.
 Papildyta straipsnio dalimi:
 [Nr. XIII-1237](../../pakeitimai/2018/XIII-1237.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09844
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2855](../../pakeitimai/2020/XIII-2855.md), 2020-04-21, paskelbta TAR 2020-04-29, i. k. 2020-08969
 [Nr. XV-486](../../pakeitimai/2025/XV-486.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17644
+[Nr. XV-306](../../pakeitimai/2025/XV-306.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11975
 
 ANTRASIS SKIRSNIS
 VALDYMO ĮMONĖS LICENCIJAVIMAS IR VEIKLA
@@ -207,7 +218,9 @@ Papildyta straipsniu:
 
 5) vengti interesų konfliktų, o kai jų išvengti neįmanoma, užtikrinti, kad su dalyviais būtų elgiamasi sąžiningai;
 
-6) užtikrinti, kad jos valdymo procedūros ir buhalterinių įrašų bei apskaitos sistemos būtų patikimos ir kad iš jų būtų galima sužinoti visų sandorių šalis, turinį, laiką ir vietą, nustatyti, ar turtas investuojamas laikantis numatytų sąlygų ir teisės aktų;
+6) užtikrinti, kad jos valdymo procedūros ir finansinės apskaitos įrašų bei apskaitos sistemos būtų patikimos ir kad iš jų būtų galima sužinoti visų sandorių kilmę, šalis, turinį, laiką ir vietą, nustatyti, ar turtas investuojamas laikantis numatytų sąlygų ir teisės aktų;
+Straipsnio punkto pakeitimai:
+[Nr. XV-306](../../pakeitimai/2025/XV-306.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11975
 
 7) atlikti vidaus kontrolę, kontroliuoti savo vadovų ir darbuotojų sudaromus investicinių priemonių sandorius laikantis priežiūros institucijos nustatytos vidaus kontrolės vykdymo tvarkos;
 Straipsnio punkto pakeitimai:
@@ -257,6 +270,19 @@ Straipsnio dalies pakeitimai:
 3) paskirti (sudaryti) nuo kitų valdymo įmonės padalinių hierarchiškai ir funkciškai nepriklausomą rizikos valdymo funkciją vykdantį asmenį ar padalinį ir užtikrinti tinkamą jo funkcijų vykdymą bei tai, kad jis būtų reikiamos kompetencijos, ir teisę gauti visą jam tinkamai veikti reikalingą informaciją;
 
 4) esant esminių rizikos valdymo proceso pasikeitimų, nedelsdama raštu pranešti priežiūros institucijai.
+
+4. Valdymo įmonė, turinti pagal šį įstatymą priežiūros institucijos išduotą licenciją verstis pensijų kaupimo veikla, privalo užtikrinti skaitmeninės veiklos atsparumą:
+
+1) laikydamasi Reglamente (ES) 2022/2554 ir jo pagrindu priimtuose Europos Sąjungos deleguotuosiuose ir įgyvendinamuosiuose teisės aktuose nustatytų reikalavimų, taikomų Reglamento (ES) 2022/2554 16 straipsnyje nurodytiems finansų sektoriaus subjektams, – kai valdymo įmonė, kuri tiesiogiai arba netiesiogiai per kitą įmonę, su kuria valdymo įmonė yra susijusi bendru valdymu ar kontrole arba tiesiogiai ar netiesiogiai valdomu akcijų paketu, sudarančiu bent 1/10 valdymo įmonės įstatinio kapitalo, arba tiesiogiai ar netiesiogiai turimomis teisėmis, valdo finansinių priemonių portfelius pensijų fondų, kurių bendras valdomas turtas sudaro mažiau negu 500 milijonų eurų;
+
+2) laikydamasi Reglamente (ES) 2022/2554 ir jo pagrindu priimtuose Europos Sąjungos deleguotuosiuose ir įgyvendinamuosiuose teisės aktuose nustatytų reikalavimų, – kai valdymo įmonė, kuri tiesiogiai arba netiesiogiai per kitą įmonę, su kuria valdymo įmonė yra susijusi bendru valdymu ar kontrole arba tiesiogiai ar netiesiogiai valdomu akcijų paketu, sudarančiu bent 1/10 valdymo įmonės įstatinio kapitalo, arba tiesiogiai ar netiesiogiai turimomis teisėmis, valdo finansinių priemonių portfelius pensijų fondų, kurių bendras valdomas turtas prilygsta 500 milijonų eurų ar viršija 500 milijonų eurų.
+
+Papildyta straipsnio dalimi:
+[Nr. XV-306](../../pakeitimai/2025/XV-306.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11975
+
+5. Šio straipsnio 4 dalyje pensijų fondai suprantami kaip pensijų fondai, Pensijų kaupimo įstatyme nustatyti tiksliniai pensijų fondų dalyvių grupių pensijų fondai ir pensijų turto išsaugojimo pensijų fondai.
+Papildyta straipsnio dalimi:
+[Nr. XV-306](../../pakeitimai/2025/XV-306.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11975
 
 61 straipsnis. Pranešimas apie pažeidimus valdymo įmonėje
 
@@ -1292,7 +1318,9 @@ Priežiūros institucija atlieka šias funkcijas:
 
 3) stebi, analizuoja, tikrina ir kitaip prižiūri valdymo įmonių, depozitoriumų, Europos asmeninės pensijos produkto teikėjų ir Europos asmeninės pensijos produkto platintojų veiklą;
 
-4) atlieka Reglamente (ES) 2019/1238, Reglamente (ES) 2019/2088 ir Reglamente (ES) 2020/852 kompetentingai institucijai nustatytas funkcijas;
+4) atlieka Reglamente (ES) 2019/1238, Reglamente (ES) 2019/2088 ir Reglamente (ES) 2020/852 kompetentingai institucijai nustatytas funkcijas, o kai taikomi šio įstatymo 6 straipsnio 4 dalyje nustatyti reikalavimai, mutatis mutandis atlieka Reglamente (ES) 2022/2554 priežiūros institucijai nustatytas funkcijas;
+Straipsnio punkto pakeitimai:
+[Nr. XV-306](../../pakeitimai/2025/XV-306.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11975
 
 5) atlieka kitas šiame ir kituose įstatymuose nustatytas funkcijas.
 
@@ -1393,10 +1421,11 @@ Papildyta straipsniu:
 
 6) nustatyta tvarka nevykdomi arba netinkamai vykdomi priežiūros institucijos pagal šio įstatymo 58 straipsnį duoti privalomi nurodymai;
 
-7) pažeidžiami Reglamente (ES) Nr. 1286/2014, Reglamente (ES) 2019/1238, Reglamente (ES) 2019/2088 ir Reglamento (ES) 2020/852 5, 6 ir 7 straipsniuose nustatyti reikalavimai;
+7) pažeidžiami Reglamente (ES) Nr. 1286/2014, Reglamente (ES) 2019/1238, Reglamente (ES) 2019/2088, Reglamento (ES) 2020/852 5, 6 ir 7 straipsniuose ir Reglamente (ES) 2022/2554 nustatyti reikalavimai;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-806](../../pakeitimai/2021/XIV-806.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27384
 [Nr. XIV-1454](../../pakeitimai/2022/XIV-1454.md), 2022-10-27, paskelbta TAR 2022-11-07, i. k. 2022-22565
+[Nr. XV-306](../../pakeitimai/2025/XV-306.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11975
 
 8) valdymo įmonės vadovais paskiriami arba vadovų pareigas eina vienas ar keli asmenys, neatitinkantys Kolektyvinio investavimo subjektų įstatyme nustatytų reputacijos, kvalifikacijos ir darbo patirties reikalavimų;
 
@@ -1499,6 +1528,10 @@ Papildyta punktu:
 [Nr. XIV-806](../../pakeitimai/2021/XIV-806.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27384
 Punkto numeracijos pakeitimas:
 [Nr. XIV-1454](../../pakeitimai/2022/XIV-1454.md), 2022-10-27, paskelbta TAR 2022-11-07, i. k. 2022-22565
+
+5. 2022 m. gruodžio 14 d. Europos Parlamento ir Tarybos reglamentas (ES) 2022/2554 dėl skaitmeninės veiklos atsparumo finansų sektoriuje, kuriuo iš dalies keičiami reglamentai (EB) Nr. 1060/2009, (ES) Nr. 648/2012, (ES) Nr. 600/2014, (ES) Nr. 909/2014 ir (ES) 2016/1011.
+Papildyta straipsnio dalimi:
+[Nr. XV-306](../../pakeitimai/2025/XV-306.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11975
 
 Priedo pakeitimai:
 [Nr. XIII-2657](../../pakeitimai/2019/XIII-2657.md), 2019-12-12, paskelbta TAR 2019-12-20, i. k. 2019-20831
@@ -1636,3 +1669,8 @@ Lietuvos Respublikos papildomo savanoriško pensijų kaupimo įstatymo Nr. VIII-
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-486](../../pakeitimai/2025/XV-486.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17644
 Lietuvos Respublikos papildomo savanoriško pensijų kaupimo įstatymo Nr. VIII-1212 2, 6, 7, 13, 20, 21, 31, 32, 35, 40, 45, 46, 47, 50, 52, 58, 58-2 ir 58-3 straipsnių pakeitimo ir Įstatymo papildymo 5-1, 7-1 ir 49-1 straipsniais įstatymas
+
+14.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-306](../../pakeitimai/2025/XV-306.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11975
+Lietuvos Respublikos papildomo savanoriško pensijų kaupimo įstatymo Nr. VIII-1212 2, 6, 57, 58-2 straipsnių ir priedo pakeitimo įstatymas
