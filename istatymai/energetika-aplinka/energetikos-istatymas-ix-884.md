@@ -41,7 +41,9 @@ Papildyta straipsnio dalimi:
 
 3. Centralizuotas suskystintų naftos dujų tiekimas – energetikos įmonių, turinčių leidimus verstis mažmenine prekyba suskystintomis naftos dujomis, veikla, tiekiant suskystintas naftos dujas buitinių vartotojų reikmėms vamzdynais iš rezervuarų ar grupinių balionų įrenginių.
 
-4. Didmeninės energijos rinkos dalyvis – kaip apibrėžta Reglamente (ES) Nr. 1227/2011.
+4. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-310](../../pakeitimai/2025/XV-310.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11979
 
 5. Ekstremalioji energetikos padėtis – dėl ekstremaliojo įvykio energetikos sektoriuje susidariusi ekstremalioji situacija, kai yra sutrikęs normalus energijos išteklių ar energijos tiekimas energetikos įmonėms ir (ar) vartotojams ir šis tiekimas trukdomas tiek, kad energetikos įmonės šių sutrikimų nespėja laiku prognozuoti ir valdyti ūkinės veiklos metodais, ir Vyriausybė, jos įgaliota valstybės institucija ir (ar) savivaldybės administracijos direktorius pagal kompetenciją turi reguliuoti energijos išteklių ar energijos tiekimą energetikos įmonėms ir (ar) vartotojams.
 Straipsnio dalies pakeitimai:
@@ -256,6 +258,10 @@ Straipsnio dalies numeracijos pakeitimas:
 [Nr. XII-1533](../../pakeitimai/2014/XII-1176.md), 2014-12-23, paskelbta TAR 2014-12-31, i. k. 2014-21290
 [Nr. XIII-603](../../pakeitimai/2017/XIII-603.md), 2017-07-04, paskelbta TAR 2017-07-17, i. k. 2017-12304
 [Nr. XIII-1625](../../pakeitimai/2018/XIII-1625.md), 2018-11-15, paskelbta TAR 2018-11-22, i. k. 2018-18858
+
+441. Šiame įstatyme vartojama sąvoka „didmeninės rinkos dalyvis“ atitinka Reglamento (ES) Nr. 1227/2011 2 straipsnio 7 punkte apibrėžiamą sąvoką „rinkos dalyvis“. Sąvoka „profesionaliai sandorius organizuojantis ar vykdantis asmuo“ suprantama taip, kaip apibrėžiama Reglamento (ES) Nr. 1227/2011 2 straipsnio 8a punkte.
+Papildyta straipsnio dalimi:
+[Nr. XV-310](../../pakeitimai/2025/XV-310.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11979
 
 45. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos buhalterinės apskaitos įstatyme, Lietuvos Respublikos civiliniame kodekse, Lietuvos Respublikos elektroninių ryšių įstatyme, Lietuvos Respublikos elektros energetikos įstatyme, Lietuvos Respublikos gamtinių dujų įstatyme, Lietuvos Respublikos įmonių finansinės atskaitomybės įstatyme, Lietuvos Respublikos krizių valdymo ir civilinės saugos įstatyme, Lietuvos Respublikos metrologijos įstatyme, Lietuvos Respublikos pelno mokesčio įstatyme, Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatyme, Lietuvos Respublikos statybos įstatyme, Lietuvos Respublikos valstybės kontrolės įstatyme ir Europos Sąjungos reglamentuose, reglamentuojančiuose energetikos sektorių veiklą.
 Papildyta straipsnio dalimi:
@@ -616,9 +622,10 @@ Straipsnio punkto pakeitimai:
 
 19) skiria šio įstatymo 36 straipsnyje nustatytas sankcijas;
 
-20) atlieka energetikos įmonių veiklos, energetikos objektų, energetikos įrenginių ir vartotojų energetikos įrenginių patikrinimus;
+20) tiria Reglamento (ES) Nr. 1227/2011 pažeidimus ir atlieka energetikos įmonių veiklos, didmeninės energijos rinkos dalyvių, profesionaliai sandorius organizuojančių ar vykdančių asmenų, energetikos objektų, energetikos įrenginių ir vartotojų energetikos įrenginių patikrinimus;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-2840](../../pakeitimai/2024/XIV-2840.md), 2024-06-25, paskelbta TAR 2024-07-05, i. k. 2024-12635
+[Nr. XV-310](../../pakeitimai/2025/XV-310.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11979
 
 21) išduoda energetikos įrenginių įrengimo ir eksploatavimo veiklos atestatus, juos keičia, sustabdo atestatų galiojimą, panaikina galiojimo sustabdymą, panaikina atestatų galiojimą ir kontroliuoja energetikos įrenginių įrengimo ir eksploatavimo reguliuojamąją veiklą;
 
@@ -1527,15 +1534,15 @@ Papildyta straipsnio dalimi:
 Papildyta straipsnio dalimi:
 [Nr. XIII-3138](../../pakeitimai/2020/XIII-3138.md), 2020-06-25, paskelbta TAR 2020-06-30, i. k. 2020-14375
 
-241 straipsnis. Energetikos įmonių reguliuojamosios veiklos, energetikos objektų, energetikos įrenginių ir vartotojų energetikos įrenginių patikrinimai
+241 straipsnis. Reglamento (ES) Nr. 1227/2011 pažeidimo tyrimai, energetikos įmonių reguliuojamosios veiklos, energetikos objektų, energetikos įrenginių ir vartotojų energetikos įrenginių patikrinimai
 
-1. Taryba, vadovaudamasi šio įstatymo ir Lietuvos Respublikos viešojo administravimo įstatymo nuostatomis, prižiūrėdama, kaip energetikos įmonės vykdo reguliuojamąją veiklą, atlikdama energetikos valstybinę kontrolę ir priežiūrą, atlieka energetikos įmonių veiklos, energetikos objektų, energetikos įrenginių ir vartotojų energetikos įrenginių patikrinimus. Atlikdama patikrinimus Taryba turi teisę:
+1. Taryba, vadovaudamasi šio įstatymo ir Lietuvos Respublikos viešojo administravimo įstatymo nuostatomis, prižiūrėdama, kaip asmenys laikosi Reglamente (ES) Nr. 1227/2011 nustatytų draudimų ir įpareigojimų, energetikos įmonės ir didmeninės energijos rinkos dalyviai vykdo veiklą, atlikdama Reglamento (ES) Nr. 1227/2011 pažeidimo tyrimus, energetikos valstybinę kontrolę ir priežiūrą, atlieka energetikos įmonių veiklos, didmeninės energijos rinkos dalyvių, energetikos objektų, energetikos įrenginių ir vartotojų energetikos įrenginių patikrinimus. Atlikdama patikrinimus, įskaitant Reglamento (ES) Nr. 1227/2011 pažeidimo tyrimus, Taryba turi teisę:
 
 1) šio ir kitų įstatymų nustatyta tvarka neatlygintinai gauti visą patikrinimui atlikti būtiną ir reikalingą informaciją, duomenis, dokumentus (neatsižvelgiant į tai, kokioje laikmenoje jie saugomi), jų kopijas ir išrašus;
 
-2) gauti žodinius ir rašytinius paaiškinimus iš asmenų, susijusių su tikrinamos energetikos įmonės veikla, energetikos objektu, energetikos įrenginiu ir (ar) vartotojų energetikos įrenginiu, reikalauti, kad jie atvyktų į Tarybos patalpas duoti paaiškinimų;
+2) gauti žodinius ir rašytinius paaiškinimus iš asmenų, susijusių su tiriamu Reglamento (ES) Nr. 1227/2011 pažeidimu, tikrinamos energetikos įmonės veikla, energetikos objektu, energetikos įrenginiu ir (ar) vartotojų energetikos įrenginiu, reikalauti, kad jie atvyktų į Tarybos patalpas duoti paaiškinimų;
 
-3) gauti patikrinimui atlikti būtiną informaciją ir dokumentus, jų kopijas apie juridinių asmenų turtą ir pajamas, ūkines, finansines ir kitas operacijas iš valstybės ir savivaldybės institucijų, taip pat iš Lietuvos banko, komercinių bankų ir kitų kredito bei finansų įstaigų, auditorių, kitų juridinių ir fizinių asmenų, nepaisant to, ar informacija laikoma konfidencialia ar nelaikoma, gauti informaciją iš valstybės ar kitų juridinių asmenų valdomų ar tvarkomų registrų ar duomenų bazių;
+3) gauti patikrinimui atlikti būtiną informaciją ir dokumentus, jų kopijas apie asmenų turtą ir pajamas, ūkines, finansines ir kitas operacijas iš valstybės ir savivaldybės institucijų, taip pat iš Lietuvos banko, komercinių bankų ir kitų kredito bei finansų įstaigų, auditorių, kitų juridinių ir fizinių asmenų, nepaisant to, ar informacija laikoma konfidencialia ar nelaikoma, gauti informaciją iš valstybės ar kitų juridinių asmenų valdomų ar tvarkomų registrų ar duomenų bazių;
 
 4) pagal patikrinimo medžiagą iš ekspertizės įstaigų gauti išvadas;
 
@@ -1545,11 +1552,11 @@ Papildyta straipsnio dalimi:
 
 7) atlikdama patikrinimą, naudoti visą Tarybos turimą informaciją, įskaitant ir informaciją, gautą kitų patikrinimų metu;
 
-8) naudotis kitomis įstatymų suteiktomis teisėmis.
+8) naudotis kitomis  Reglamento (ES) Nr. 1227/2011, įstatymų suteiktomis teisėmis.
 
-2. Tarybos įgalioti Tarybos administracijos valstybės tarnautojai, užtikrindami jiems pavestų uždavinių ir funkcijų vykdymą atliekant patikrinimus, turi šias teises, kurias įgyvendina Tarybos vardu:
+2. Tarybos įgalioti Tarybos administracijos valstybės tarnautojai, užtikrindami jiems pavestų uždavinių ir funkcijų vykdymą atliekant patikrinimus, įskaitant Reglamento (ES) Nr. 1227/2011 pažeidimo tyrimus, turi šias teises, kurias įgyvendina Tarybos vardu:
 
-1) patekti į tikrinamų energetikos įmonių, asmenų, dėl kurių energetikos objektų ir (ar) įrenginių ar vartotojų energetikos įrenginių atliekamas patikrinimas, ir kitų juridinių asmenų naudojamas patalpas, gyvenamąsias patalpas ar teritoriją ir atlikti patikrinimo veiksmus. Juridinių asmenų naudojamose patalpose ar teritorijoje patikrinimo veiksmai atliekami dalyvaujant juridinio asmens atstovui, patalpų ar teritorijos savininkui ar jo įgaliotam atstovui juridinių asmenų darbo metu, o ne darbo laiku – jeigu yra pagrįstų įtarimų, kad pažeidžiami teisės aktai, į fizinių asmenų gyvenamąsias patalpas ar teritoriją Tarybos įgalioti Tarybos administracijos valstybės tarnautojai gali patekti tik gavę gyventojo rašytinį sutikimą arba pateikę teismo išduotą leidimą. Gyventojams ne vėliau kaip prieš 3 darbo dienas turi būti raštu pranešta apie numatytą patikrinimo datą ir laiką;
+1) patekti į tikrinamų asmenų, energetikos įmonių, asmenų, dėl kurių atliekamas Reglamento (ES) Nr. 1227/2011 pažeidimo tyrimas ar dėl kurių energetikos objektų ir (ar) įrenginių ar vartotojų energetikos įrenginių atliekamas patikrinimas, ir kitų asmenų naudojamas patalpas, gyvenamąsias patalpas ar teritoriją ir atlikti patikrinimo veiksmus. Juridinių asmenų naudojamose patalpose ar teritorijoje patikrinimo veiksmai atliekami dalyvaujant juridinio asmens atstovui, patalpų ar teritorijos savininkui ar jo įgaliotam atstovui juridinių asmenų darbo metu, o ne darbo laiku – jeigu yra pagrįstų įtarimų, kad pažeidžiami teisės aktai, į fizinių asmenų gyvenamąsias patalpas ar teritoriją Tarybos įgalioti Tarybos administracijos valstybės tarnautojai gali patekti tik gavę gyventojo rašytinį sutikimą arba pateikę teismo išduotą leidimą. Gyventojams, ne vėliau kaip prieš 3 darbo dienas turi būti raštu pranešta apie numatytą patikrinimo datą ir laiką;
 
 2) gerbdami asmens privataus gyvenimo neliečiamumą ir teisę į asmens duomenų apsaugą, faktinių aplinkybių užfiksavimo tikslu fotografuoti, daryti garso ir (ar) vaizdo įrašus. Fotografijų, garso ir (ar) vaizdo įrašų darymo ir naudojimo bei gautų asmens duomenų tvarkymo reikalavimus nustato Taryba;
 
@@ -1561,33 +1568,35 @@ Papildyta straipsnio dalimi:
 
 6) savo funkcijoms atlikti teisės aktų nustatyta tvarka pasitelkti teisėsaugos institucijas;
 
-7) atlikdami energetikos įmonių reguliuojamosios veiklos, energetikos objektų, įrenginių ir vartotojų energetikos įrenginių patikrinimus gali duoti privalomuosius nurodymus;
+7) atlikdami Reglamento (ES) Nr. 1227/2011 pažeidimo tyrimus, energetikos įmonių reguliuojamosios veiklos, energetikos objektų, įrenginių ir vartotojų energetikos įrenginių patikrinimus, gali duoti privalomuosius nurodymus;
 
-8) gauti žodinius ir rašytinius paaiškinimus iš asmenų, susijusių su tikrinamos energetikos įmonės veikla, iš asmenų, dėl kurių energetikos objektų ir (ar) įrenginių atliekamas patikrinimas, vartotojų, dėl kurių poreikiams tenkinti skirtų energetikos įrenginių atliekamas patikrinimas, reikalauti, kad jie atvyktų duoti paaiškinimų į tyrimą atliekančio Tarybos administracijos valstybės tarnautojo tarnybines patalpas;
+8) gauti žodinius ir rašytinius paaiškinimus iš asmenų, susijusių su tiriamu Reglamento (ES) Nr. 1227/2011 pažeidimu, iš asmenų, susijusių su tikrinamos energetikos įmonės veikla, iš asmenų, dėl kurių energetikos objektų ir (ar) įrenginių atliekamas patikrinimas, iš vartotojų, dėl kurių poreikiams tenkinti skirtų energetikos įrenginių atliekamas patikrinimas, reikalauti, kad jie atvyktų duoti paaiškinimų į tyrimą atliekančio Tarybos administracijos valstybės tarnautojo tarnybines patalpas;
 
-9) laikinai, iki Tarybos atliekamo patikrinimo pabaigos, paimti dokumentus ir (ar) daiktus, kurie būtini ar turi įrodomosios reikšmės tiriant pažeidimą, ir pateikti asmeniui, susijusiam su tikrinamos energetikos įmonės veikla, asmeniui, dėl kurio energetikos objekto ir (ar) įrenginio atliekamas patikrinimas, vartotojui, dėl kurio poreikiams tenkinti skirto energetikos įrenginio atliekamas patikrinimas, motyvuotą sprendimą dėl dokumentų ir (arba) daiktų poėmio bei paimtų dokumentų ir (arba) daiktų apyrašą;
+9) laikinai, iki Tarybos atliekamo tyrimo ir (ar) patikrinimo pabaigos, paimti dokumentus ir (ar) daiktus, kurie būtini ar turi įrodomosios reikšmės tiriant pažeidimą, ir pateikti asmeniui, susijusiam su tiriamu Reglamento (ES) Nr. 1227/2011 pažeidimu, asmeniui, susijusiam su tikrinamos energetikos įmonės veikla, asmeniui, dėl kurio energetikos objekto ir (ar) įrenginio atliekamas patikrinimas, vartotojui, dėl kurio poreikiams tenkinti skirto energetikos įrenginio atliekamas patikrinimas, motyvuotą sprendimą dėl dokumentų ir (arba) daiktų poėmio bei paimtų dokumentų ir (arba) daiktų apyrašą;
 
 10) paimti energijos išteklių pavyzdžius ir atlikti jų laboratorinius tyrimus;
 
 11) kitas šio ir kitų įstatymų nustatytas teises.
 
-3. Asmenys, nurodyti šio straipsnio 1 dalies 5 ir 6 punktuose, turi teises, nustatytas šio straipsnio 1 dalies 1 ir 7 punktuose, 2 dalies 1 punkte.
+3. Taryba prašymą dėl šio straipsnio 2 dalies 1 punkte nurodyto teismo leidimo patekti į tikrintinas fizinio asmens gyvenamąsias patalpas ar teritoriją (tarp jų ir nuomojamas ar naudojamas kitais pagrindais) teikia pirmosios instancijos administraciniam teismui. Šiame prašyme turi būti nurodytas tikrintinų gyvenamųjų patalpų ar teritorijos (tarp jų ir nuomojamos ar naudojamos kitais pagrindais) savininko ir (ar) naudotojo vardas, pavardė, teritorijos, statinio ir (ar) patalpų adresas, įtariamų pažeidimų pobūdis ir numatomi atlikti veiksmai. Prašymą išnagrinėja pirmosios instancijos administracinis teismas ir priima motyvuotą nutartį prašymą patenkinti, patenkinti iš dalies arba atmesti. Prašymas dėl teismo leidimo įeiti į tikrintinas fizinių asmenų gyvenamąsias patalpas ar teritoriją (tarp jų ir nuomojamas ar naudojamas kitais pagrindais) turi būti išnagrinėtas ir nutartis priimta ne vėliau kaip per 72 valandas nuo prašymo pateikimo momento. Jeigu Taryba nesutinka su pirmosios instancijos administracinio teismo nutartimi atmesti prašymą arba patenkinti prašymą iš dalies, ji turi teisę per 7 kalendorines dienas nuo šios nutarties priėmimo ją apskųsti Lietuvos vyriausiajam administraciniam teismui. Lietuvos vyriausiasis administracinis teismas turi išnagrinėti Tarybos atskirąjį skundą dėl pirmosios instancijos administracinio teismo nutarties ne vėliau kaip per 7 kalendorines dienas nuo atskirojo skundo priėmimo.
 
-4. Tarybos įgalioti Tarybos administracijos valstybės tarnautojai, prieš atlikdami šiame straipsnyje nurodytus veiksmus, turi pateikti Tarybos išduotą dokumentą, patvirtinantį jų įgaliojimus, patikrinimo tikslus ir terminus.
+4. Asmenys, nurodyti šio straipsnio 1 dalies 5 ir 6 punktuose, turi teises, nustatytas šio straipsnio 1 dalies 1 ir 7 punktuose, 2 dalies 1 punkte.
 
-5. Tikrinama energetikos įmonė, asmuo, dėl kurio energetikos objekto, energetikos įrenginio atliekamas patikrinimas, ir vartotojas, dėl kurio poreikiams tenkinti skirto energetikos įrenginio atliekamas patikrinimas, privalo:
+5. Tarybos įgalioti Tarybos administracijos valstybės tarnautojai, prieš atlikdami šiame straipsnyje nurodytus veiksmus, turi pateikti Tarybos išduotą dokumentą, patvirtinantį jų įgaliojimus, patikrinimo tikslus ir terminus.
 
-1) paskirti įgaliotus atsakingus asmenis, kurie dalyvautų atliekant patikrinimą ir bendradarbiautų su Taryba;
+6. Asmuo, dėl kurio veikos atliekamas Reglamento (ES) Nr. 1227/2011 pažeidimo tyrimas, tikrinama energetikos įmonė, asmuo, dėl kurio energetikos objekto, energetikos įrenginio atliekamas patikrinimas, ir vartotojas, dėl kurio poreikiams tenkinti skirto energetikos įrenginio atliekamas patikrinimas, privalo:
+
+1) dalyvauti pats ar paskirti įgaliotus atsakingus asmenis, kurie dalyvautų atliekant patikrinimą ir bendradarbiautų su Taryba;
 
 2) pateikti Tarybai visą patikrinimui atlikti būtiną ir reikalingą informaciją, duomenis ir dokumentus (neatsižvelgiant į tai, kokioje laikmenoje jie saugomi), jų kopijas ir išrašus;
 
 3) teikti žodinius ir rašytinius paaiškinimus, Tarybai pareikalavus, paaiškinimus duoti Tarybos patalpose;
 
-4) sudaryti reikiamas sąlygas patikrinimui atlikti, kai patikrinimas atliekamas tikrinamos energetikos įmonės, asmens, dėl kurio energetikos objekto, energetikos įrenginio atliekamas patikrinimas, ir vartotojo, dėl kurio poreikiams tenkinti skirto energetikos įrenginio atliekamas patikrinimas, patalpose ar teritorijoje;
+4) sudaryti reikiamas sąlygas patikrinimui atlikti, kai patikrinimas atliekamas tikrinamos energetikos įmonės, asmens, dėl kurio veikos atliekamas Reglamento (ES) Nr. 1227/2011 pažeidimo tyrimas ar dėl kurio energetikos objekto bei energetikos įrenginio atliekamas patikrinimas, ir vartotojo, dėl kurio poreikiams tenkinti skirto energetikos įrenginio atliekamas patikrinimas, patalpose ar teritorijoje;
 
 5) vykdyti kitus Tarybos ir jos įgaliotų Tarybos administracijos valstybės tarnautojų teisėtus reikalavimus.
 
-6. Tikrinama energetikos įmonė, asmuo, dėl kurio energetikos objekto, energetikos įrenginio atliekamas patikrinimas, ir vartotojas, dėl kurio poreikiams tenkinti skirto energetikos įrenginio atliekamas patikrinimas, turi teisę:
+7. Asmuo, dėl kurio veikos atliekamas Reglamento (ES) Nr. 1227/2011 pažeidimo tyrimas, tikrinama energetikos įmonė, asmuo, dėl kurio energetikos objekto, energetikos įrenginio atliekamas patikrinimas, ir vartotojas, dėl kurio poreikiams tenkinti skirto energetikos įrenginio atliekamas patikrinimas, turi teisę:
 
 1) informuoti Tarybą apie galimai neteisėtus Tarybos įgaliotų Tarybos administracijos valstybės tarnautojų veiksmus;
 
@@ -1597,35 +1606,42 @@ Papildyta straipsnio dalimi:
 
 4) dalyvauti Tarybos posėdyje svarstant patikrinimo aktą;
 
-5) pateikti pastabas ir pasiūlymus dėl Tarybos administracijos valstybės tarnautojo surašyto patikrinimo akto ar duoto privalomojo nurodymo, jeigu atliekamas energetikos įmonių reguliuojamosios veiklos patikrinimas, energetikos objekto, energetikos įrenginio ir (ar) vartotojo energetikos įrenginio patikrinimas.
+5) pateikti pastabas ir pasiūlymus dėl Tarybos administracijos valstybės tarnautojo surašyto patikrinimo akto ar duoto privalomojo nurodymo, jeigu atliekamas energetikos įmonių reguliuojamosios veiklos patikrinimas, Reglamento (ES) Nr. 1227/2011 pažeidimo tyrimas, energetikos objekto, energetikos įrenginio ir (ar) vartotojo energetikos įrenginio patikrinimas.
 
-7. Kiti juridiniai asmenys patikrinimų metu turi teises ir pareigas, nustatytas šio straipsnio 5 dalies 2–5 punktuose ir 6 dalies 1 ir 2 punktuose.
+8. Kiti juridiniai asmenys patikrinimų, įskaitant Reglamento (ES) Nr. 1227/2011 pažeidimo tyrimus, metu turi teises ir pareigas, nustatytas šio straipsnio 6 dalies 2–5 punktuose ir 7 dalies 1 ir 2 punktuose.
 
-8. Tarybos įgalioti Tarybos administracijos valstybės tarnautojai, įgyvendindami jiems suteiktas teises, surašo dokumentus (aktus, protokolus, reikalavimus, privalomuosius nurodymus ir pan.). Jų formas tvirtina ir pildymo tvarką nustato Taryba.
+9. Tarybos įgalioti Tarybos administracijos valstybės tarnautojai, įgyvendindami jiems suteiktas teises, surašo dokumentus (aktus, protokolus, reikalavimus, privalomuosius nurodymus ir pan.). Jų formas tvirtina ir pildymo tvarką nustato Taryba.
 
-9. Tarybos ir jos įgaliotų Tarybos administracijos valstybės tarnautojų reikalavimai, duoti atliekant šiame straipsnyje nurodytus veiksmus, yra privalomi juridiniams ir fiziniams asmenims, kurie privalo tinkamai bendradarbiauti su Taryba, jos įgaliotais Tarybos administracijos valstybės tarnautojais ir šio straipsnio 1 dalies 5 ir 6 punktuose nurodytais asmenimis. Už reikalavimų nevykdymą, netinkamą bendradarbiavimą ar trukdymą atlikti patikrinimo veiksmus taikomos šio ir kitų įstatymų nustatytos sankcijos.
+10. Tarybos ir jos įgaliotų Tarybos administracijos valstybės tarnautojų reikalavimai, duoti atliekant šiame straipsnyje nurodytus veiksmus, yra privalomi juridiniams ir fiziniams asmenims, kurie privalo tinkamai bendradarbiauti su Taryba, jos įgaliotais Tarybos administracijos valstybės tarnautojais ir šio straipsnio 1 dalies 5 ir 6 punktuose nurodytais asmenimis. Už reikalavimų nevykdymą, netinkamą bendradarbiavimą ar trukdymą atlikti patikrinimo, įskaitant Reglamento (ES) Nr. 1227/2011 pažeidimo tyrimą, veiksmus taikomos šio ir kitų įstatymų nustatytos sankcijos.
 
-10. Tikrinama energetikos įmonė, asmuo, dėl kurio energetikos objekto, energetikos įrenginio atliekamas patikrinimas, ir vartotojas, dėl kurio poreikiams tenkinti skirto energetikos įrenginio atliekamas patikrinimas, kiti juridiniai ir fiziniai asmenys Tarybai, jos įgaliotiems Tarybos administracijos valstybės tarnautojams ir šio straipsnio 1 dalies 5 ir 6 punktuose nurodytiems asmenims privalo pateikti reikalaujamą informaciją net ir tuo atveju, jeigu tokia informacija sudaro tikrinamos energetikos įmonės, asmens, dėl kurio energetikos objekto, energetikos įrenginio atliekamas patikrinimas, ir vartotojo, dėl kurio poreikiams tenkinti skirto energetikos įrenginio atliekamas patikrinimas, komercinę paslaptį arba yra konfidenciali dėl kitų priežasčių. Taryba, jos įgalioti Tarybos administracijos valstybės tarnautojai ir šio straipsnio 1 dalies 5 ir 6 punktuose nurodyti asmenys privalo užtikrinti patikrinimo metu gautos konfidencialios ir (ar) komercinę paslaptį sudarančios informacijos apsaugą.
+11. Asmuo, dėl kurio veikos atliekamas Reglamento (ES) Nr. 1227/2011 pažeidimo tyrimas, tikrinama energetikos įmonė, asmuo, dėl kurio energetikos objekto, energetikos įrenginio atliekamas patikrinimas, vartotojas, dėl kurio poreikiams tenkinti skirto energetikos įrenginio atliekamas patikrinimas, ir kiti juridiniai bei fiziniai asmenys Tarybai, jos įgaliotiems Tarybos administracijos valstybės tarnautojams ir šio straipsnio 1 dalies 5 ir 6 punktuose nurodytiems asmenims privalo pateikti reikalaujamą informaciją net ir tuo atveju, jeigu tokia informacija sudaro asmens, dėl kurio veikos atliekamas Reglamento (ES) Nr. 1227/2011 pažeidimo tyrimas, tikrinamos energetikos įmonės, asmens, dėl kurio energetikos objekto, energetikos įrenginio atliekamas patikrinimas, ir vartotojo, dėl kurio poreikiams tenkinti skirto energetikos įrenginio atliekamas patikrinimas, komercinę paslaptį, arba informacija yra konfidenciali dėl kitų priežasčių. Taryba, jos įgalioti Tarybos administracijos valstybės tarnautojai ir šio straipsnio 1 dalies 5 ir 6 punktuose nurodyti asmenys privalo užtikrinti patikrinimo metu gautos konfidencialios ir (ar) komercinę paslaptį sudarančios informacijos apsaugą.
 
-11. Šio straipsnio 6 dalies 2 punkte nurodytą skundą tikrinama energetikos įmonė, asmuo, dėl kurio energetikos objekto, energetikos įrenginio atliekamas patikrinimas, ir vartotojas, dėl kurio poreikiams tenkinti skirto energetikos įrenginio atliekamas patikrinimas, turi teisę paduoti Regionų administraciniam teismui teisės aktų nustatyta tvarka. Skundo padavimas Tarybos įgaliotų Tarybos administracijos valstybės tarnautojų, patikrinimui pasitelktų specialistų ar ekspertų atitinkamų veiksmų nesustabdo, jeigu teismas nenusprendžia kitaip.
+12. Šio straipsnio 7 dalies 2 punkte nurodytą skundą tikrinamas asmuo, dėl kurio veikos atliekamas Reglamento (ES) Nr. 1227/2011 pažeidimo tyrimas, energetikos įmonė, asmuo, dėl kurio energetikos objekto, energetikos įrenginio atliekamas patikrinimas, ir vartotojas, dėl kurio poreikiams tenkinti skirto energetikos įrenginio atliekamas patikrinimas, turi teisę paduoti pirmosios instancijos administraciniam teismui teisės aktų nustatyta tvarka. Skundo padavimas Tarybos įgaliotų Tarybos administracijos valstybės tarnautojų, patikrinimui pasitelktų specialistų ar ekspertų atitinkamų veiksmų nesustabdo, jeigu teismas nenusprendžia kitaip.
 
-12. Už šio straipsnio 1 dalies 3, 4 ir 5 punktuose nurodytas paslaugas, jeigu jos pagal galiojančius teisės aktus yra teikiamos atlygintinai, Taryba atsiskaito teisės aktų nustatyta tvarka.
+13. Už šio straipsnio 1 dalies 3, 4 ir 5 punktuose nurodytas paslaugas, jeigu jos pagal galiojančius teisės aktus yra teikiamos atlygintinai, Taryba atsiskaito teisės aktų nustatyta tvarka.
 
-13. Lietuvos bankas, komerciniai bankai ar kitos kredito bei finansų įstaigos šio straipsnio 1 dalies 3 punkte nurodytą informaciją Tarybai teikia teisės aktų nustatyta tvarka.
+14. Lietuvos bankas, komerciniai bankai ar kitos kredito bei finansų įstaigos šio straipsnio 1 dalies 3 punkte nurodytą informaciją Tarybai teikia teisės aktų nustatyta tvarka.
 
 Straipsnio pakeitimai:
 [Nr. XIII-1968](../../pakeitimai/2019/XIII-1968.md), 2019-02-14, paskelbta TAR 2019-02-26, i. k. 2019-03166
 [Nr. XIV-2840](../../pakeitimai/2024/XIV-2840.md), 2024-06-25, paskelbta TAR 2024-07-05, i. k. 2024-12635
+[Nr. XV-310](../../pakeitimai/2025/XV-310.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11979
 
 242 straipsnis. Privalomieji nurodymai
 
-1. Tarybos įgalioti Tarybos administracijos valstybės tarnautojai, nustatę energetikos veiklą, energetikos objektų, energetikos įrenginių ar vartotojų energetikos įrenginių eksploatavimą reglamentuojančių teisės aktų reikalavimų nesilaikymo ar netinkamo vykdymo faktą, Tarybos nustatyta tvarka turi teisę asmeniui duoti privalomąjį nurodymą.
+1. Tarybos įgalioti Tarybos administracijos valstybės tarnautojai, atlikdami Reglamento (ES) Nr. 1227/2011 pažeidimo tyrimus, nustatę energetikos veiklą, energetikos objektų, energetikos įrenginių ar vartotojų energetikos įrenginių eksploatavimą reglamentuojančių teisės aktų reikalavimų nesilaikymo ar netinkamo vykdymo faktą, Tarybos nustatyta tvarka turi teisę asmeniui duoti privalomąjį nurodymą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-310](../../pakeitimai/2025/XV-310.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11979
 
 2. Privalomasis nurodymas gali būti duodamas šiais atvejais:
 
 1) kai dėl energetikos veiklą, energetikos objektų, energetikos įrenginių ar vartotojų energetikos įrenginių eksploatavimą reglamentuojančių teisės aktų nesilaikymo kyla reali grėsmė, kad bus padarytas tiesioginis neigiamas poveikis žmonių sveikatai ar gyvybei, turtui, aplinkai ar kitoms teisės aktais saugomoms vertybėms, duodamas privalomasis nurodymas sustabdyti energetikos veiklą, energetikos objekto, energetikos įrenginio ar vartotojo energetikos įrenginio ar jo dalies eksploatavimą. Šiuo atveju privalomajame nurodyme turi būti nustatytos sąlygos ar priemonės, kurias įgyvendinus galima atnaujinti sustabdytą energetikos veiklą, energetikos objekto, energetikos įrenginio ar vartotojo energetikos įrenginio ar jo dalies eksploatavimą;
 
-2) kai Tarybos įgalioti Tarybos administracijos valstybės tarnautojai, atlikdami jiems pavestas funkcijas, nustato teisės aktų nuostatų pažeidimus, kurie nepatenka į šio straipsnio 2 dalies 1 punktu reguliuojamą sritį, duodamas privalomasis nurodymas pašalinti teisės aktų pažeidimus.
+2) kai Tarybos įgalioti Tarybos administracijos valstybės tarnautojai, atlikdami jiems pavestas funkcijas, nustato teisės aktų nuostatų pažeidimus, kurie nepatenka į šio straipsnio 2 dalies 1 punktu reguliuojamą sritį, duodamas privalomasis nurodymas pašalinti teisės aktų pažeidimus;
+
+3) kai atliekant Reglamento (ES) Nr. 1227/2011 pažeidimo tyrimus nustatoma, kad asmuo, dėl kurio toks tyrimas atliekamas, atliko veiksmus, kurie prieštarauja Reglamentui (ES) Nr. 1227/2011 ar deleguotiesiems aktams, priimtiems remiantis Reglamentu (ES) Nr. 1227/2011 suteiktais įgaliojimais, arba Reglamento (ES) Nr. 1227/2011 pagrindu priimtiems įgyvendinimo aktams, duodamas privalomasis nurodymas nutraukti tokius veiksmus.
+Papildyta straipsnio punktu:
+[Nr. XV-310](../../pakeitimai/2025/XV-310.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11979
 
 3. Taryba nustato privalomojo nurodymo formą, privalomojo nurodymo vykdymo tvarką, privalomojo nurodymo įvykdymo terminą ir kitas su privalomuoju nurodymu susijusias sąlygas.
 
@@ -1660,19 +1676,21 @@ Papildyta straipsniu:
 
 5. Energetikos įmonių informacija apie sąnaudas, susijusias su teisės aktų nustatyta tvarka licencijuojama veikla arba su veikla, kuriai taikomos valstybės reguliuojamos kainos, yra vieša. Energetikos įmonės, kurios vykdo licencijuojamą veiklą arba kurių teikiamų paslaugų kainos yra valstybės reguliuojamos, viešai skelbia įmonių valdymo organų nariams nustatytą darbo užmokestį ir kitas su valdymo organų narių funkcijomis susijusias išmokas.
 
-6. Fiziniai ir (ar) juridiniai asmenys Tarybos prašymu teikia jai informaciją apie energetikos įmonėms suteiktų paslaugų teikimo ar parduotų prekių tiekimo sąnaudas, pajamas, sutartinius įsipareigojimus ir kainodaras, kurie turi įtakos valstybės reguliuojamoms kainoms, kai energetikos įmonės, kurių veiklai yra taikomos valstybės reguliuojamos kainos, su fiziniais ir (ar) juridiniais asmenimis sudaro paslaugų teikimo ar prekių pirkimo sandorius. Taryba, naudodamasi teise gauti iš fizinių ir (ar) juridinių asmenų informaciją, privalo užtikrinti gautos informacijos ar duomenų konfidencialumą, jeigu juos pateikęs asmuo to prašo, tačiau ši pareiga neapriboja galimybės Tarybai skelbti ar kitaip naudoti apibendrintą ar nuasmenintą informaciją ar duomenis, kai iš pateikiamos informacijos ar duomenų negalima nustatyti konkrečių asmenų.
+6. Fiziniai ir (ar) juridiniai asmenys Tarybos prašymu teikia jai informaciją apie energetikos įmonėms suteiktų paslaugų teikimo ar parduotų prekių tiekimo sąnaudas, pajamas, sutartinius įsipareigojimus ir kainodaras, kurie turi įtakos valstybės reguliuojamoms kainoms, kai energetikos įmonės, kurių veiklai yra taikomos valstybės reguliuojamos kainos, su fiziniais ir (ar) juridiniais asmenimis sudaro paslaugų teikimo ar prekių pirkimo sandorius, informaciją apie asmenų gautas pajamas, kuri būtina Tarybos taikomos sankcijos dydžiui apskaičiuoti, taip pat informaciją, reikalingą stebėsenai pagal Reglamento (ES) Nr. 1227/2011 nuostatas vykdyti, bei kitą Tarybai teisės aktuose pavestoms funkcijoms atlikti reikalingą informaciją. Taryba, naudodamasi teise gauti iš fizinių ir (ar) juridinių asmenų informaciją, privalo užtikrinti gautos informacijos ar duomenų konfidencialumą, jeigu juos pateikęs asmuo to prašo, tačiau ši pareiga neapriboja galimybės Tarybai skelbti ar kitaip naudoti apibendrintą ar nuasmenintą informaciją ar duomenis, kai iš pateikiamos informacijos ar duomenų negalima nustatyti konkrečių asmenų.
 Papildyta straipsnio dalimi:
 [Nr. XIII-603](../../pakeitimai/2017/XIII-603.md), 2017-07-04, paskelbta TAR 2017-07-17, i. k. 2017-12304
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1968](../../pakeitimai/2019/XIII-1968.md), 2019-02-14, paskelbta TAR 2019-02-26, i. k. 2019-03166
+[Nr. XV-310](../../pakeitimai/2025/XV-310.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11979
 
 26 straipsnis. Konsultacijos ir bendradarbiavimas
 
 1. Taryba, atlikdama jai pavestas energetikos veiklos reguliavimo, priežiūros ir kontrolės funkcijas, konsultuojasi ir glaudžiai bendradarbiauja su Energetikos ministerija, Konkurencijos taryba, kitomis valstybės ir (ar) savivaldybių institucijomis, įmonėmis, įstaigomis ir organizacijomis. Taryba, rengdama informaciją buitinių vartotojų teisių klausimais, bendradarbiauja su Tarnyba.
 
-2. Taryba glaudžiai bendradarbiauja su Energetikos reguliavimo institucijų bendradarbiavimo agentūra, įskaitant dalyvavimą jos Reguliuotojų valdybos darbe pagal Reglamento (ES) 2019/942 21 straipsnį, taip pat su kitų valstybių narių reguliavimo institucijomis ir Europos Komisija.
+2. Taryba glaudžiai bendradarbiauja su Europos Komisija, Energetikos reguliavimo institucijų bendradarbiavimo agentūra, įskaitant dalyvavimą jos Reguliuotojų valdybos darbe pagal Reglamento (ES) 2019/942 21 straipsnį ir bendradarbiavimą įgyvendinant Reglamento (ES) Nr. 1227/2011 nuostatas, ir turi teisę sudaryti bendradarbiavimo susitarimą su Energetikos reguliavimo institucijų bendradarbiavimo agentūra. Taryba taip pat bendradarbiauja su kitų valstybių narių reguliavimo institucijomis ir Europos Komisija, įskaitant bendradarbiavimą įgyvendinant Reglamento (ES) Nr. 1227/2011 nuostatas, ir turi teisę tuo tikslu sudaryti bendradarbiavimo susitarimus.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-630](../../pakeitimai/2021/XIV-630.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24222
+[Nr. XV-310](../../pakeitimai/2025/XV-310.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11979
 
 3. Taryba, veikdama pagal šiame įstatyme ir kituose teisės aktuose jai suteiktus įgaliojimus, viena ar kartu su kompetentingomis Lietuvos Respublikos, kitų valstybių narių ar Europos Sąjungos institucijomis, įstaigomis ir organizacijomis siekia šių bendrųjų tikslų:
 
@@ -1711,6 +1729,21 @@ Straipsnio dalies pakeitimai:
 
 Straipsnio pakeitimai:
 [Nr. XIII-1968](../../pakeitimai/2019/XIII-1968.md), 2019-02-14, paskelbta TAR 2019-02-26, i. k. 2019-03166
+
+261 straipsnis. Energetikos reguliavimo institucijų bendradarbiavimo agentūros sprendimų vykdymas
+
+1. Energetikos reguliavimo institucijų bendradarbiavimo agentūros pagal Reglamentą (ES) Nr. 1227/2011 pateikiami prašymai dėl leidimo atlikti patikrinimą vietoje teikiami pirmosios instancijos administraciniam teismui.
+
+2. Energetikos reguliavimo institucijų bendradarbiavimo agentūros priimti sprendimai dėl periodinių baudų, nustatytų pagal Reglamento (ES) Nr. 1227/2011 13g straipsnį, Lietuvos Respublikoje laikomi vykdytinais dokumentais, kurių vykdymas užtikrinamas pagal Lietuvos Respublikos administracinių bylų teisenos įstatymą ar Civilinio proceso kodeksą, atsižvelgiant į sprendimo pobūdį.
+
+3. Taryba yra atsakinga už Energetikos reguliavimo institucijų bendradarbiavimo agentūros sprendimų autentiškumo patikrinimą.
+
+4. Taryba, atlikusi Energetikos reguliavimo institucijų bendradarbiavimo agentūros sprendimų autentiškumo patikrinimą, perduoda juos vykdyti pagal Administracinių bylų teisenos įstatymą arba Civilinio proceso kodeksą, atsižvelgdama į taikytino vykdymo proceso pobūdį.
+
+5. Energetikos reguliavimo institucijų bendradarbiavimo agentūros sprendimų vykdymą sustabdyti gali tik Europos Sąjungos Teisingumo Teismas. Lietuvos Respublikos teismai turi jurisdikciją nagrinėti skundus dėl Energetikos reguliavimo institucijų bendradarbiavimo agentūros sprendimų vykdymo tvarkos ar procedūrinių pažeidimų.
+
+Papildyta straipsniu:
+[Nr. XV-310](../../pakeitimai/2025/XV-310.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11979
 
 27 straipsnis. Efektyvus energijos išteklių ir energijos vartojimas
 
@@ -1972,23 +2005,51 @@ Asmenys, nesilaikantys ar nevykdantys šio įstatymo reikalavimų, atsako šio i
 Papildyta straipsnio dalimi:
 [Nr. XIV-2840](../../pakeitimai/2024/XIV-2840.md), 2024-06-25, paskelbta TAR 2024-07-05, i. k. 2024-12635
 
-2. Didmeninės energijos rinkos dalyviams už Reglamento (ES) Nr. 1227/2011 nuostatų pažeidimus Taryba skiria sankcijas:
+2. Asmenims už Reglamento (ES) Nr. 1227/2011 nuostatų pažeidimus Taryba skiria šias sankcijas:
 
-1) už didmeninės energijos rinkos sandorių, įskaitant prekybos nurodymus, duomenų nepateikimą, prekybos vykdymą didmeninėje rinkoje neužsiregistravus Taryboje ar kitos valstybės narės nacionalinėje reguliavimo institucijoje, laiku nepranešus Tarybai, kad sandoris gali pažeisti Reglamento (ES) Nr. 1227/2011 3 ar 5 straipsnį, taip pat už didmeninės energijos rinkos skaidrumo ir vientisumo sąlygų, išskyrus šio straipsnio 2 dalies 2 punkte nurodytas sąlygas, pažeidimą skiria piniginę baudą nuo dviejų šimtų aštuoniasdešimt devynių eurų iki 2 procentų asmens metinių pajamų praėjusiais finansiniais metais iš veiklos, kurią vykdant padarytas pažeidimas, o jeigu asmenys neturėjo pajamų praėjusiais finansiniais metais iš veiklos, kurią vykdant padarytas pažeidimas, – iki keturiolikos tūkstančių keturių šimtų aštuoniasdešimt vieno euro, arba kreipiasi į teismą skirti laikiną apribojimą vykdyti veiklą didmeninėje energijos rinkoje;
+1) juridiniams asmenims:
 
-2) už prekybą naudojantis viešai neatskleista informacija, tokios informacijos tinkamą neatskleidimą ir (ar) manipuliavimą (piktnaudžiavimą) didmeninėje energijos rinkoje skiria piniginę baudą nuo penkių šimtų septyniasdešimt devynių eurų iki 10 procentų asmens metinių pajamų praėjusiais finansiniais metais iš veiklos, kurią vykdant padarytas pažeidimas, o jeigu asmenys neturėjo pajamų praėjusiais finansiniais metais iš veiklos, kurią vykdant padarytas pažeidimas, – iki dviejų šimtų aštuoniasdešimt devynių tūkstančių šešių šimtų dvidešimties eurų, arba kreipiasi į teismą skirti laikiną apribojimą vykdyti veiklą didmeninėje energijos rinkoje.
+a) už Reglamento (ES) Nr. 1227/2011 8 ir 9 straipsnių pažeidimus skiria piniginę baudą iki 1 procento juridinio asmens bendrų metinių pajamų praėjusiais finansiniais metais, o jeigu juridiniai asmenys neturėjo pajamų praėjusiais finansiniais metais, – iki dvidešimt tūkstančių eurų arba kreipiasi į teismą skirti laikiną apribojimą vykdyti veiklą didmeninėje energijos rinkoje;
+
+b) už Reglamento (ES) Nr. 1227/2011 4 ir 15 straipsnių pažeidimus skiria piniginę baudą iki 2 procentų juridinio asmens bendrų metinių pajamų praėjusiais finansiniais metais, o jeigu juridiniai asmenys neturėjo pajamų praėjusiais finansiniais metais, – iki keturiasdešimt tūkstančių eurų arba kreipiasi į teismą skirti laikiną apribojimą vykdyti veiklą didmeninėje energijos rinkoje;
+
+c) už Reglamento (ES) Nr. 1227/2011 3 ir 5 straipsnių pažeidimus skiria piniginę baudą iki 15 procentų juridinio asmens bendrų metinių pajamų praėjusiais finansiniais metais, o jeigu juridiniai asmenys neturėjo pajamų praėjusiais finansiniais metais, – iki trijų šimtų tūkstančių eurų arba kreipiasi į teismą skirti laikiną apribojimą vykdyti veiklą didmeninėje energijos rinkoje;
+
+2) fiziniams asmenims:
+
+a) už Reglamento (ES) Nr. 1227/2011 8 ir 9 straipsnių pažeidimus skiria piniginę baudą iki penkių šimtų tūkstančių eurų;
+
+b) už Reglamento (ES) Nr. 1227/2011 4 ir 15 straipsnių pažeidimus skiria piniginę baudą iki vieno milijono eurų;
+
+c) už Reglamento (ES) Nr. 1227/2011 3 ir 5 straipsnių pažeidimus skiria piniginę baudą iki penkių milijonų eurų.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-310](../../pakeitimai/2025/XV-310.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11979
+
+21. Taryba už asmens, dėl kurio atliekamas Reglamento (ES) Nr. 1227/2011 pažeidimo tyrimas, atsisakymą teikti informaciją turi teisę skirti periodinę baudą, kurios dydis juridiniam asmeniui yra 3 procentai praėjusių finansinių metų vidutinių dienos pajamų už kiekvieną pažeidimo vykdymo (tęsimo) dieną, kol šis juridinis asmuo įvykdys Tarybos įpareigojimą pateikti informaciją, fiziniam asmeniui – 2 procentai praėjusių kalendorinių metų vidutinių dienos pajamų už kiekvieną pažeidimo vykdymo (tęsimo) dieną, kol šis fizinis asmuo įvykdys Tarybos įpareigojimą pateikti informaciją. Šioje dalyje nurodyta periodinė bauda skiriama už laikotarpį, kuris prasideda nuo Tarybos nutarimo skirti baudą priėmimo dienos ir baigiasi tą dieną, kai baigiasi pažeidimo vykdymas (tęsimas). Periodinė bauda gali būti skiriama ne ilgesniam kaip šešių mėnesių laikotarpiui nuo Tarybos sprendimo paskirti tokią baudą priėmimo dienos.
+Papildyta straipsnio dalimi:
+[Nr. XV-310](../../pakeitimai/2025/XV-310.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11979
 
 3. Energetikos įmonėms už Tarybos, jos įgaliotų Tarybos administracijos valstybės tarnautojų ir darbuotojų, dirbančių pagal darbo sutartis, ar asmenų, nurodytų šio įstatymo 241 straipsnio 1 dalies 5 ir 6 punktuose, reikalavimų, duotų atliekant šio įstatymo 241 straipsnyje nurodytus veiksmus, nevykdymą Taryba skiria baudą iki 0,5 procento energetikos įmonės metinių pajamų, gautų praėjusiais finansiniais metais. Kitiems juridiniams ir fiziniams asmenims už šioje dalyje nurodytus pažeidimus Taryba skiria baudą iki šešių tūkstančių eurų.
 
-4. Jeigu dėl šio straipsnio 2 dalies 1 ir 2 punktuose išvardytų pažeidimų asmuo gavo pajamų, kitokios turtinės naudos, išvengė nuostolių ar padarė žalos ir tokių pajamų, kitokios turtinės naudos, išvengtų nuostolių ar žalos dydis viršijo šiuose punktuose nurodytų baudų dydžius, Taryba turi teisę skirti baudą iki dvigubo asmens dėl šio straipsnio 2 dalies 1 ir 2 punktuose išvardytų pažeidimų gautų pajamų, kitokios turtinės naudos, išvengtų nuostolių ar padarytos žalos dydžio.
+4. Jeigu dėl šio straipsnio 2 dalyje išvardytų pažeidimų asmuo gavo pajamų, kitokios turtinės naudos, išvengė nuostolių ir (ar) padarė žalos ir tokių pajamų, kitokios turtinės naudos, išvengtų nuostolių ir (ar) žalos dydis viršijo šio straipsnio 2 dalyje nurodytų baudų dydžius, Taryba turi teisę skirti baudą iki dvigubo asmens dėl šio straipsnio 2 dalyje išvardytų pažeidimų gautų pajamų, kitokios turtinės naudos, išvengtų nuostolių ir (ar) padarytos žalos dydžio. Jeigu asmuo dėl pažeidimo gavo pajamų, kitokios turtinės naudos, išvengė nuostolių ir (arba) padarė žalos, sankcijos dydis turi būti ne mažesnis, nei  gautos pajamos, kitokia turtinė nauda, išvengti nuostoliai ir (ar) padaryta žala, išskyrus atvejus, kai šiame straipsnyje nustatyta tvarka šiam asmeniui skirtos sankcijos dydis viršija pažeidimą padariusio:
 
-5. Taryba kreipiasi į teismą skirti laikiną apribojimą vykdyti veiklą didmeninėje energijos rinkoje, kai, Tarybai paskyrus baudą, per Tarybos nustatytą protingą terminą, ne ilgesnį kaip du mėnesiai, asmuo nenutraukia daryti šio straipsnio 2 dalies 1 ir 2 punktuose išvardytų pažeidimų, arba, esant faktinėms aplinkybėms, laikinas apribojimas vykdyti veiklą yra efektyvesnė priemonė negu baudos skyrimas. Taryba skiria šio straipsnio 4 dalyje nurodytą piniginę baudą visais atvejais, kai asmuo dėl šio straipsnio 2 dalies 1 ir 2 punktuose išvardytų pažeidimų gavo pajamų, kitokios turtinės naudos, išvengė nuostolių ar padarė žalos.
+1) juridinio asmens 20 procentų praėjusių finansinių metų metinės apyvartos;
+
+2) fizinio asmens 20 procentų metinių pajamų praėjusiais kalendoriniais metais.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-310](../../pakeitimai/2025/XV-310.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11979
+
+5. Taryba kreipiasi į teismą skirti laikiną apribojimą vykdyti veiklą didmeninėje energijos rinkoje, kai, Tarybai paskyrus baudą, per Tarybos nustatytą protingą terminą, ne ilgesnį kaip du mėnesiai, asmuo nenutraukia daryti šio straipsnio 2 dalyje išvardytų pažeidimų, arba, esant faktinėms aplinkybėms, laikinas apribojimas vykdyti veiklą yra efektyvesnė priemonė negu baudos skyrimas. Taryba skiria šio straipsnio 4 dalyje nurodytą piniginę baudą visais atvejais, kai asmuo dėl šio straipsnio 2 dalyje išvardytų pažeidimų gavo pajamų, kitokios turtinės naudos, išvengė nuostolių ir (ar) padarė žalos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-310](../../pakeitimai/2025/XV-310.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11979
 
 6. Tais atvejais, kai nesąžiningos konkurencijos veiksmus ar vartotojų nediskriminavimo principų pažeidimą energetikos sektoriuje pagal kompetenciją tiria Konkurencijos taryba, šių veiksmų tyrimas atliekamas, privalomi nurodymai energetikos įmonėms, didmeninės energijos rinkos dalyviams duodami ir atsakomybė už pažeidimus nustatoma, įskaitant energetikos įmonėms, didmeninės energijos rinkos dalyviams taikomas sankcijas, Konkurencijos įstatymo nustatyta tvarka ir sąlygomis. Šiuo tikslu Taryba ir Konkurencijos taryba bendradarbiauja tarpusavyje, siekdamos efektyviai nustatyti nesąžiningos konkurencijos veiksmų ar vartotojų nediskriminavimo principų pažeidimų energetikos sektoriuje mastą ir poveikį energijos vartotojams ir (ar) kitoms energetikos įmonėms, didmeninės energijos rinkos dalyviams. Energetikos įmonės, didmeninės energijos rinkos dalyviai už tuos pačius pažeidimus atsako tik pagal šį įstatymą arba pagal Konkurencijos įstatymą, atsižvelgiant į nustatytą Tarybos ar Konkurencijos tarybos kompetenciją.
 
 7. Taryba, skirdama baudą ir (ar) kreipdamasi į teismą skirti laikiną apribojimą vykdyti veiklą didmeninėje energijos rinkoje, kartu nustato protingą terminą, ne ilgesnį kaip du mėnesiai, pažeidimui pašalinti, jeigu pažeidimą pašalinti yra objektyviai įmanoma. Jeigu pažeidimas yra mažareikšmis, tai yra energetikos įmonė, didmeninės energijos rinkos dalyvis nepadarė esminės žalos kitų asmenų interesams, nutraukė pažeidimą, pašalino pažeidimo padarinius, o teisės aktų reikalavimų laikymasis atsižvelgiant į faktines aplinkybes gali būti užtikrintas kitais būdais ir (ar) kitomis priemonėmis, Taryba, vadovaudamasi teisingumo ir protingumo kriterijais, gali taikyti nuobaudą – įspėjimą, neskirdama baudos ir (ar) nesikreipdama į teismą skirti laikiną apribojimą vykdyti veiklą didmeninėje energijos rinkoje.
 
-8. Energetikos įmonėms, didmeninės energijos rinkos dalyviams skiriamos sankcijos atsižvelgiant į:
+8. Taryba, skirdama šiame straipsnyje nurodytas sankcijas, atsižvelgia į:
 
 1) pažeidimo pavojingumą;
 
@@ -1996,7 +2057,12 @@ Papildyta straipsnio dalimi:
 
 3) pažeidimo pasekmes;
 
-4) energetikos įmonės, didmeninės energijos rinkos dalyvių atsakomybę lengvinančias ar sunkinančias aplinkybes.
+4) energetikos įmonės atsakomybę lengvinančias ar sunkinančias aplinkybes;
+
+5) Reglamento (ES) Nr. 1227/2011 18 straipsnio 7 dalyje nurodytas aplinkybes, kai skiriama sankcija už šio reglamento pažeidimus.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-310](../../pakeitimai/2025/XV-310.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11979
 
 9. Atsakomybę lengvinančiomis aplinkybėmis laikoma tai, kad pažeidimą padariusi energetikos įmonė, didmeninės energijos rinkos dalyviai savo noru užkirto kelią žalingoms pažeidimo pasekmėms, padėjo išaiškinti pažeidimo aplinkybes, nedelsdami ėmėsi priemonių pažeidimui pašalinti.
 
@@ -2340,3 +2406,8 @@ Lietuvos Respublikos energetikos įstatymo Nr. IX-884 28 straipsnio pakeitimo į
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2840](../../pakeitimai/2024/XIV-2840.md), 2024-06-25, paskelbta TAR 2024-07-05, i. k. 2024-12635
 Lietuvos Respublikos energetikos įstatymo Nr. IX-884 2, 4, 6, 8, 15, 19, 19-1, 22, 24-1, 36 straipsnių pakeitimo ir Įstatymo papildymo 24-2 straipsniu įstatymas
+
+37.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-310](../../pakeitimai/2025/XV-310.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11979
+Lietuvos Respublikos energetikos įstatymo Nr. IX-884 2, 8, 24-1, 24-2, 25, 26, 36 straipsnių pakeitimo ir Įstatymo papildymo 26-1 straipsniu įstatymas
