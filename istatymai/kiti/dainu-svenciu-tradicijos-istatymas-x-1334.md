@@ -63,19 +63,27 @@ BENDROSIOS NUOSTATOS
 
 4) regioninės dainų šventės.
 
-2. Lietuvos dainų šventes sudaro šie pagrindiniai renginiai:
+2. Lietuvos dainų šventes sudaro šie renginiai:
 
-1) Ansamblių vakaras, kurio meninę programą sudaro įvairių amžiaus grupių dainų ir šokių ansamblių, liaudies instrumentų orkestrų, liaudiškų kapelų jungtiniai pasirodymai: atliekami autorių sukurti vokaliniai, instrumentiniai, choreografiniai kūriniai, harmonizuotos, aranžuotos liaudies dainos, instrumentiniai kūriniai, stilizuoti liaudies šokiai, rateliai, žaidimai;
+1) Ansamblių vakaras, kurio meninę programą sudaro įvairaus amžiaus grupių dainų ir šokių ansamblių, liaudies instrumentų orkestrų, liaudiškų kapelų jungtiniai pasirodymai: atliekami autorių sukurti vokaliniai, instrumentiniai, choreografiniai kūriniai, harmonizuotos, aranžuotos liaudies dainos, instrumentiniai kūriniai, stilizuoti liaudies šokiai, rateliai, žaidimai;
 
-2) Dainų diena, kurios meninę programą sudaro įvairių amžiaus grupių chorų, pučiamųjų ir kitų orkestrų jungtiniai pasirodymai: atliekami autorių sukurti vokaliniai, instrumentiniai kūriniai, harmonizuotos, aranžuotos ar kitaip pritaikytos, išplėtotos liaudies dainos;
+2) Dainų diena, kurios meninę programą sudaro įvairaus amžiaus grupių chorų, pučiamųjų ir kitų orkestrų jungtiniai pasirodymai: atliekami autorių sukurti vokaliniai, instrumentiniai kūriniai, harmonizuotos, aranžuotos ar kitaip pritaikytos, išplėtotos liaudies dainos;
 
 3) Folkloro diena, kurioje dalyvauja Lietuvos etnografinių regionų, pasaulio lietuvių bendruomenių miestų ir kaimų įvairaus amžiaus narių folkloro ansambliai, dainininkai, muzikantai, pasakotojai, tautodailės menininkai ir amatininkai, kulinarinio paveldo bei kitų etninės kultūros sričių puoselėtojai;
 
-4) Tautodailės paroda – tautodailininkų ir amatininkų darbų paroda, sudaryta iš savivaldybių ir regioninių parodų atrenkant darbus etapais pagal tradicijų ir meniškumo kriterijus;
+4) Kanklių koncertas, kuriame dalyvauja įvairaus amžiaus grupių koncertinių ir tradicinių kanklių ansambliai;
 
-5) Šokių diena, kurios meninę programą sudaro įvairių amžiaus grupių liaudies šokių kolektyvų, ansamblių jungtiniai pasirodymai: atliekami autorių sukurti choreografiniai kūriniai, stilizuoti liaudies šokiai, rateliai ar žaidimai, autoriniai ar aranžuoti instrumentiniai kūriniai;
+5) Pasaulio lietuvių diena, kurioje dalyvauja pasaulio lietuvių bendruomenių įvairaus amžiaus grupių meno kolektyvai, pristatantys lietuvių tautinę tapatybę stiprinančias veiklas ir dainų švenčių tradiciją puoselėjantį repertuarą;
 
-6) Pučiamųjų instrumentų orkestrų diena, kurios meninę programą sudaro įvairių amžiaus grupių pučiamųjų orkestrų jungtiniai pasirodymai viešosiose vietose.
+6) Pučiamųjų instrumentų orkestrų diena, kurios meninę programą sudaro įvairaus amžiaus grupių pučiamųjų orkestrų jungtiniai pasirodymai viešosiose vietose;
+
+7) Šokių diena, kurios meninę programą sudaro įvairaus amžiaus grupių liaudies šokių kolektyvų, ansamblių jungtiniai pasirodymai: atliekami autorių sukurti choreografiniai kūriniai, stilizuoti liaudies šokiai, rateliai ar žaidimai, autoriniai ar aranžuoti instrumentiniai kūriniai;
+
+8) Tautodailės paroda – tautodailininkų ir amatininkų darbų paroda, sudaroma iš savivaldybių ir regioninių parodų atrenkant darbus etapais pagal tradicijų ir meniškumo kriterijus;
+
+9) Teatro diena, kurioje dalyvauja suaugusiųjų, jaunimo, vaikų, lėlių mėgėjų teatrų trupės;
+
+10) Vokalinių ansamblių koncertas, kuriame dalyvauja suaugusiųjų vokaliniai ansambliai.
 
 3. Lietuvos moksleivių dainų šventes sudaro šie pagrindiniai renginiai:
 
@@ -87,9 +95,12 @@ BENDROSIOS NUOSTATOS
 
 4) Vaikų meninės raiškos paroda – vizualiųjų menų darbų ekspozicija, sudaryta atrenkant Lietuvos mokinių kūrybinių darbų konkurso darbus.
 
-4. „Gaudeamus“ šventę, vykstančią Lietuvos Respublikoje, Tarybos sprendimu gali sudaryti vienas ar keli šio straipsnio 2 ir 3 dalyse numatyti pagrindiniai dainų švenčių renginiai.
+4. „Gaudeamus“ šventę, vykstančią Lietuvos Respublikoje, Tarybos sprendimu gali sudaryti vienas ar keli šio straipsnio 2 dalyje numatyti Lietuvos dainų švenčių renginiai.
 
-5. Lietuvos dainų šventes, Lietuvos moksleivių dainų šventes ir „Gaudeamus“ šventes, vykstančias Lietuvos Respublikoje, Taryba savo sprendimu gali papildyti ir kitais meno renginiais (teatro diena, kanklių koncertu, vokalinių ansamblių koncertu ir kt.) ir kitomis meninėmis programomis. Dėl regioninių dainų švenčių sandaros sprendžia jas organizuojančių savivaldybių institucijos.
+5. Lietuvos dainų šventes, Lietuvos moksleivių dainų šventes ir „Gaudeamus“ šventes, vykstančias Lietuvos Respublikoje, Taryba savo sprendimu gali papildyti ir kitais meno renginiais ir meninėmis programomis. Dėl regioninių dainų švenčių sandaros sprendžia jas organizuojančių savivaldybių institucijos.
+
+Straipsnio pakeitimai:
+[Nr. XV-320](../../pakeitimai/2025/XV-320.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11984
 
 II SKYRIUS
 DAINŲ ŠVENČIŲ TRADICIJOS IŠSAUGOJIMĄ UŽTIKRINANTYS SUBJEKTAI IR JŲ FUNKCIJOS
@@ -308,7 +319,9 @@ DAINŲ ŠVENČIŲ ORGANIZAVIMAS
 
 16 straipsnis. Dainų švenčių dalyviai
 
-1. Dainų švenčių programose dalyvauja Lietuvos kultūros tradicijas palaikantys Lietuvos Respublikos ir pasaulio lietuvių vaikų, jaunimo ir suaugusiųjų meno kolektyvai.
+1. Dainų švenčių programose dalyvauja Lietuvos kultūros tradicijas palaikantys Lietuvos Respublikos ir pasaulio lietuvių vaikų, jaunimo ir suaugusiųjų meno kolektyvai, pasaulio lietuvių bendruomenės.
+Straipsnio dalies pakeitimai:
+[Nr. XV-320](../../pakeitimai/2025/XV-320.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11984
 
 2. Dainų švenčių dalyviai atrenkami atsižvelgiant į meninių programų uždavinius ir apžiūrų, konkursų nuostatų, patvirtintų Lietuvos nacionalinio kultūros centro arba Nacionalinės Mikalojaus Konstantino Čiurlionio menų mokyklos, reikalavimus ir šių apžiūrų, konkursų rezultatus.
 
@@ -376,3 +389,8 @@ Lietuvos Respublikos dainų švenčių įstatymo 2, 8, 14 straipsnių pakeitimo 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1513](../../pakeitimai/2022/XIV-1513.md), 2022-11-10, paskelbta TAR 2022-11-21, i. k. 2022-23365
 Lietuvos Respublikos dainų švenčių įstatymo Nr. X-1334 pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-320](../../pakeitimai/2025/XV-320.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11984
+Lietuvos Respublikos dainų švenčių tradicijos įstatymo Nr. X-1334 4 ir 16 straipsnių pakeitimo įstatymas
