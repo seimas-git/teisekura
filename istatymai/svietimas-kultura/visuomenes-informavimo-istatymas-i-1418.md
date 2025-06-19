@@ -2338,9 +2338,10 @@ Straipsnio pakeitimai:
 
 2) nagrinėja suinteresuotų asmenų skundus (pareiškimus) dėl jų teisės į privataus gyvenimo apsaugą pažeidimo visuomenės informavimo priemonėse;
 
-3) nagrinėja duomenų subjektų pagal Reglamento (ES) 2016/679 77 straipsnio 1 dalį pateiktus skundus Asmens duomenų teisinės apsaugos įstatymo nustatyta tvarka. Nagrinėjant šiuos skundus, šio straipsnio 3, 4, 5 ir 9–18 dalys netaikomos;
+3) nagrinėja duomenų subjektų pagal Reglamento (ES) 2016/679 77 straipsnio 1 dalį pateiktus skundus Asmens duomenų teisinės apsaugos įstatymo nustatyta tvarka. Nagrinėjant šiuos skundus, šio straipsnio 3, 4, 5 ir 9–19 dalys netaikomos;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-1428](../../pakeitimai/2018/XIII-1428.md), 2018-06-30, paskelbta TAR 2018-07-04, i. k. 2018-11329
+[Nr. XV-319](../../pakeitimai/2025/XV-319.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11983
 
 4) pagal savo kompetenciją prižiūri, kaip įgyvendinamos Nepilnamečių apsaugos nuo neigiamo viešosios informacijos poveikio įstatymo nuostatos;
 
@@ -2452,7 +2453,11 @@ Straipsnio dalies pakeitimai:
 
 5) dėl skunde (pareiškime) keliamo klausimo (skundo (pareiškimo) dalyko) yra priimtas procesinis sprendimas iškelti baudžiamąją bylą;
 
-6) asmuo (pareiškėjas) atsisako skundo (pareiškimo) ir apie tai praneša inspektoriui raštu.
+6) asmuo (pareiškėjas) atsisako skundo (pareiškimo) ir apie tai praneša inspektoriui raštu;
+
+7) nuo skunde (pareiškime) nurodytos informacijos paskelbimo ar kitų aplinkybių atsiradimo iki skundo (pareiškimo) pateikimo dienos praėjo daugiau kaip 2 metai, kiek tai susiję su visais arba dalimi skunde (pareiškime) pateiktų reikalavimų.
+Papildyta straipsnio punktu:
+[Nr. XV-319](../../pakeitimai/2025/XV-319.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11983
 
 10. Šio straipsnio 9 dalies 6 punkte nustatytu atveju asmeniui (pareiškėjui) atsisakius dalies skundo (pareiškimo) reikalavimų, nagrinėjama tik ta skundo (pareiškimo) dalis, kurios reikalavimų nebuvo atsisakyta.
 
@@ -2462,17 +2467,33 @@ Straipsnio dalies pakeitimai:
 
 13. Inspektorius gautą skundą (pareiškimą) išnagrinėja per tris mėnesius nuo skundo (pareiškimo) gavimo dienos.
 
-14. Jei skundas (pareiškimas) yra pagrįstas, inspektorius gali priimti vieną iš šio straipsnio 2 dalyje numatytų sprendimų. Su juo inspektorius supažindina skundą (pareiškimą) pateikusį asmenį (pareiškėją), viešosios informacijos rengėjus ir (ar) skleidėjus, už visuomenės informavimo priemonių turinį atsakingus asmenis.
+14. Sprendimas dėl poveikio priemonių, nustatytų šio straipsnio 3 dalies 1–5 punktuose, taikymo gali būti priimtas, jeigu praėjo ne daugiau kaip 2 metai, nuo informacijos, kurią skelbiant buvo padarytas pažeidimas, paskelbimo dienos, o esant tęstiniam ar trunkamajam pažeidimui, – nuo paskutinių tęstinio pažeidimo veiksmų atlikimo dienos ar trunkamojo pažeidimo paaiškėjimo dienos. Šioje dalyje nurodytas senaties terminas netaikomas, kai teismo sprendimu skundas (pareiškimas) grąžinamas inspektoriui nagrinėti iš naujo.
+Papildyta straipsnio dalimi:
+[Nr. XV-319](../../pakeitimai/2025/XV-319.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11983
 
-15. Tais atvejais, kai skundas (pareiškimas) pripažįstamas nepagrįstu, inspektorius privalo raštu motyvuotai atsakyti skundą (pareiškimą) pateikusiam asmeniui (pareiškėjui).
+15. Jei skundas (pareiškimas) yra pagrįstas, inspektorius gali priimti vieną iš šio straipsnio 3 dalyje numatytų sprendimų. Su juo inspektorius supažindina skundą (pareiškimą) pateikusį asmenį (pareiškėją), viešosios informacijos rengėjus ir (ar) skleidėjus, už visuomenės informavimo priemonių turinį atsakingus asmenis.
+Straipsnio dalies pakeitimai:
+[Nr. XV-319](../../pakeitimai/2025/XV-319.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11983
 
-16. Inspektoriaus sprendimai, išskyrus šio straipsnio 17 dalyje nustatytus atvejus, skelbiami Žurnalistų etikos inspektoriaus tarnybos interneto svetainėje. Šiais atvejais rezoliucinė inspektoriaus sprendimo dalis turi būti nedelsiant paskelbta toje visuomenės informavimo priemonėje, kurioje inspektorius nustatė pažeidimą.
+16. Tais atvejais, kai skundas (pareiškimas) pripažįstamas nepagrįstu, inspektorius privalo raštu motyvuotai atsakyti skundą (pareiškimą) pateikusiam asmeniui (pareiškėjui).
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-319](../../pakeitimai/2025/XV-319.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11983
 
-17. Tais atvejais, kai viešai paskelbus inspektoriaus sprendimą gali būti pažeistos asmens teisės ir (ar) teisėti interesai arba kai sprendimo paskelbti neprašo skundą (pareiškimą) pateikęs asmuo (pareiškėjas), inspektoriaus sprendimas viešai neskelbiamas. Tokiais atvejais su inspektoriaus sprendimu supažindinamas tik skundą (pareiškimą) pateikęs asmuo (pareiškėjas) ir tas viešosios informacijos rengėjas ir (ar) skleidėjas, kurio valdomoje visuomenės informavimo priemonėje nustatytas pažeidimas.
+17. Inspektoriaus sprendimai, išskyrus šio straipsnio 18 dalyje nustatytus atvejus, skelbiami Žurnalistų etikos inspektoriaus tarnybos interneto svetainėje. Šiais atvejais rezoliucinė inspektoriaus sprendimo dalis turi būti nedelsiant paskelbta toje visuomenės informavimo priemonėje, kurioje inspektorius nustatė pažeidimą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-319](../../pakeitimai/2025/XV-319.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11983
 
-18. Inspektoriaus sprendimai gali būti skundžiami teismui per 30 dienų nuo jų paskelbimo arba, jeigu sprendimas neskelbiamas viešai, nuo pranešimo apie jo priėmimą gavimo dienos.
+18. Tais atvejais, kai viešai paskelbus inspektoriaus sprendimą gali būti pažeistos asmens teisės ir (ar) teisėti interesai arba kai sprendimo paskelbti neprašo skundą (pareiškimą) pateikęs asmuo (pareiškėjas), inspektoriaus sprendimas viešai neskelbiamas. Tokiais atvejais su inspektoriaus sprendimu supažindinamas tik skundą (pareiškimą) pateikęs asmuo (pareiškėjas) ir tas viešosios informacijos rengėjas ir (ar) skleidėjas, kurio valdomoje visuomenės informavimo priemonėje nustatytas pažeidimas.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-319](../../pakeitimai/2025/XV-319.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11983
 
-19. Inspektoriaus teisėtų reikalavimų, priimtų sprendimų nevykdymas ar kitoks trukdymas inspektoriui įgyvendinti šio Įstatymo jam suteiktas teises ar įgaliojimus užtraukia administracinę atsakomybę.
+19. Inspektoriaus sprendimai gali būti skundžiami teismui per 30 dienų nuo jų paskelbimo arba, jeigu sprendimas neskelbiamas viešai, nuo pranešimo apie jo priėmimą gavimo dienos.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-319](../../pakeitimai/2025/XV-319.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11983
+
+20. Inspektoriaus teisėtų reikalavimų, priimtų sprendimų nevykdymas ar kitoks trukdymas inspektoriui įgyvendinti šio Įstatymo jam suteiktas teises ar įgaliojimus užtraukia administracinę atsakomybę.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-319](../../pakeitimai/2025/XV-319.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11983
 
 Straipsnio pakeitimai:
 [Nr. XI-348](../../pakeitimai/2009/XI-348.md), 2009-07-15, Žin., 2009, Nr. 89-3804 (2009-07-28)
@@ -2986,3 +3007,8 @@ Lietuvos Respublikos visuomenės informavimo įstatymo Nr. I-1418 2 ir 39 straip
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-3120](../../pakeitimai/2024/XIV-3120.md), 2024-11-12, paskelbta TAR 2024-11-20, i. k. 2024-20204
 Lietuvos Respublikos visuomenės informavimo įstatymo Nr. I-1418 47 ir 49 straipsnių pakeitimo įstatymas
+
+40.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-319](../../pakeitimai/2025/XV-319.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11983
+Lietuvos Respublikos visuomenės informavimo įstatymo Nr. I-1418 50 straipsnio pakeitimo įstatymas
