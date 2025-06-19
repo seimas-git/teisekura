@@ -71,12 +71,13 @@ Papildyta straipsnio dalimi:
 
 11. Užsienio bankas – užsienio valstybėje įsteigta kredito įstaiga, kuri turi užsienio valstybės priežiūros institucijos išduotą leidimą ar licenciją verstis ir verčiasi indėlių ar kitų grąžintinų lėšų priėmimu iš neprofesionaliųjų rinkos dalyvių ir jų skolinimu.
 
-12. Kitos šio Įstatymo sąvokos suprantamos taip, kaip jos apibrėžtos Finansų įstaigų įstatyme, Lietuvos Respublikos finansinio tvarumo įstatyme, Lietuvos Respublikos vertybinių popierių įstatyme, 2013 m. birželio 26 d. Europos Parlamento ir Tarybos reglamente (ES) Nr. 575/2013 dėl prudencinių reikalavimų kredito įstaigoms ir investicinėms įmonėms ir kuriuo iš dalies keičiamas Reglamentas (ES) Nr. 648/2012 (su visais pakeitimais) ir 2012 m. liepos 4 d. Europos Parlamento ir Tarybos reglamente (ES) Nr. 648/2012 dėl ne biržos išvestinių finansinių priemonių, pagrindinių sandorio šalių ir sandorių duomenų saugyklų (su visais pakeitimais).
+12. Kitos šiame Įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Finansų įstaigų įstatyme, Lietuvos Respublikos finansinės apskaitos įstatyme, Lietuvos Respublikos finansinio tvarumo įstatyme, Lietuvos Respublikos vertybinių popierių įstatyme, 2013 m. birželio 26 d. Europos Parlamento ir Tarybos reglamente (ES) Nr. 575/2013 dėl prudencinių reikalavimų kredito įstaigoms ir investicinėms įmonėms ir kuriuo iš dalies keičiamas Reglamentas (ES) Nr. 648/2012 (su visais pakeitimais), 2012 m. liepos 4 d. Europos Parlamento ir Tarybos reglamente (ES) Nr. 648/2012 dėl ne biržos išvestinių finansinių priemonių, pagrindinių sandorio šalių ir sandorių duomenų saugyklų (su visais pakeitimais) ir Reglamente (ES) 2022/2554.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1545](../../pakeitimai/2007/X-1038--2015-05-01.md), 2015-03-19, paskelbta TAR 2015-03-31, i. k. 2015-04828
 [Nr. XII-2055](../../pakeitimai/2015/XII-2055.md), 2015-11-19, paskelbta TAR 2015-12-02, i. k. 2015-19165
 [Nr. XIII-2022](../../pakeitimai/2019/XIII-2022.md), 2019-03-26, paskelbta TAR 2019-04-03, i. k. 2019-05392
 [Nr. XIV-763](../../pakeitimai/2021/XIV-763.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26892
+[Nr. XV-295](../../pakeitimai/2025/XV-295.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11964
 
 Straipsnio pakeitimai:
 [Nr. X-273](../../pakeitimai/2005/X-273.md), 2005-06-23, Žin., 2005, Nr. 84-3110 (2005-07-12)
@@ -1364,7 +1365,9 @@ Skirsnio pavadinimas keistas:
 
 60 straipsnis. Apskaita
 
-1. Bankas privalo tvarkyti buhalterinę apskaitą vadovaudamasis Lietuvos Respublikos įstatymais ir kitais teisės aktais, taip pat banko pasirinkta apskaitos politika, kuri įgyvendinama atsižvelgiant į konkrečias sąlygas, verslo pobūdį bei vadovaujantis tarptautiniais apskaitos standartais.
+1. Bankas privalo tvarkyti finansinę apskaitą vadovaudamasis Lietuvos Respublikos įstatymais ir kitais teisės aktais, taip pat banko pasirinkta apskaitos politika, kuri įgyvendinama atsižvelgiant į konkrečias sąlygas, verslo pobūdį bei vadovaujantis tarptautiniais finansinės atskaitomybės standartais.
+Straipsnio dalies pakeitimai:
+[Nr. XV-295](../../pakeitimai/2025/XV-295.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11964
 
 2. Apskaitos politika turi apimti bendruosius apskaitos principus, apskaitos metodus ir taisykles, skirtas banko apskaitai tvarkyti ir finansinių ataskaitų rinkiniams sudaryti bei pateikti. Jei atliekama jungtinė (konsoliduota) finansinės grupės priežiūra, bankas privalo užtikrinti, kad būtų suformuota bendra finansinės grupės apskaitos politika.
 
@@ -1466,10 +1469,11 @@ Straipsnio pakeitimai:
 
 63 straipsnis. Reikalavimai auditoriui ir audito įmonei, jų pareigos ir atsakomybė
 
-Reikalavimus auditoriui ir audito įmonei, jų pareigas ir atsakomybę nustato Finansų įstaigų įstatymas, Lietuvos Respublikos finansinių ataskaitų audito įstatymas.
+Reikalavimus auditoriui ir audito įmonei, jų pareigas ir atsakomybę nustato Finansų įstaigų įstatymas, Lietuvos Respublikos finansinių ataskaitų audito ir kitų užtikrinimo paslaugų įstatymas.
 
 Straipsnio pakeitimai:
 [Nr. XIII-97](../../pakeitimai/2016/XIII-97.md), 2016-12-15, paskelbta TAR 2016-12-23, i. k. 2016-29409
+[Nr. XV-295](../../pakeitimai/2025/XV-295.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11964
 
 DEŠIMTASIS SKIRSNIS
 BANKŲ PRIEŽIŪRA
@@ -1702,7 +1706,9 @@ Straipsnio naikinimas:
 
 5) šios dalies 1–4 punktuose nurodytų subjektų kontroliuojami asmenys;
 
-6) asmenys, su kuriais bankas yra sudaręs sandorius dėl banko veiklą papildančių paslaugų pirkimo, taip pat kiti asmenys, kuriems šios dalies 2, 3 ir 4 punktuose nurodyti subjektai yra perdavę veiklos funkcijas arba veiklą.
+6) asmenys, su kuriais bankas yra sudaręs sandorius dėl banko veiklą papildančių paslaugų pirkimo, taip pat kiti asmenys, kuriems šios dalies 1, 2, 3 ir 4 punktuose nurodyti subjektai yra perdavę funkcijų ar veiklos vykdymą, įskaitant informacinių ir ryšių technologijų paslaugas teikiančias trečiąsias šalis, nustatytas Reglamento (ES) 2022/2554 V skyriuje.
+Straipsnio punkto pakeitimai:
+[Nr. XV-295](../../pakeitimai/2025/XV-295.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11964
 
 2. Šio straipsnio 1 dalyje nurodyti asmenys privalo teikti priežiūros institucijos reikalaujamą informaciją net ir tuo atveju, kai tokia informacija sudaro banko paslaptį, komercinę paslaptį arba yra konfidenciali dėl kitų priežasčių.
 
@@ -1904,6 +1910,10 @@ Straipsnio pakeitimai:
 12) pažeidžiami Reglamente (ES) Nr. 1286/2014 nustatyti reikalavimai;
 
 13) pažeidžiami Reglamente (ES) Nr. 575/2013 nustatyti reikalavimai;
+
+131) pažeidžiami Reglamente (ES) 2022/2554 nustatyti reikalavimai;
+Papildyta straipsnio punktu:
+[Nr. XV-295](../../pakeitimai/2025/XV-295.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11964
 
 14) trukdoma priežiūros institucijai ar jos įgaliotiems asmenims atlikti patikrinimus;
 
@@ -2532,6 +2542,14 @@ Punkto pakeitimai:
 
 8. 2014 m. lapkričio 26 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 1286/2014 dėl mažmeninių investicinių produktų paketų ir draudimo principu pagrįstų investicinių produktų (MIPP ir DIP) pagrindinės informacijos dokumentų su paskutiniais pakeitimais, padarytais 2019 m. birželio 20 d. Europos Parlamento ir Tarybos reglamentu (ES) 2019/1156.
 
+9. 2022 m. gruodžio 14 d. Europos Parlamento ir Tarybos direktyva (ES) 2022/2556, kuria iš dalies keičiamos direktyvos 2009/65/EB, 2009/138/EB, 2011/61/ES, 2013/36/ES, 2014/59/ES, 2014/65/ES, (ES) 2015/2366 ir (ES) 2016/2341 dėl finansų sektoriaus skaitmeninės veiklos atsparumo.
+Papildyta punktu:
+[Nr. XV-295](../../pakeitimai/2025/XV-295.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11964
+
+10. 2022 m. gruodžio 14 d. Europos Parlamento ir Tarybos reglamentas (ES) 2022/2554 dėl skaitmeninės veiklos atsparumo finansų sektoriuje, kuriuo iš dalies keičiami reglamentai (EB) Nr. 1060/2009, (ES) Nr. 648/2012, (ES) Nr. 600/2014, (ES) Nr. 909/2014 ir (ES) 2016/1011.
+Papildyta punktu:
+[Nr. XV-295](../../pakeitimai/2025/XV-295.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11964
+
 Priedo pakeitimai:
 [Nr. X-273](../../pakeitimai/2005/X-273.md), 2005-06-23, Žin., 2005, Nr. 84-3110 (2005-07-12)
 [Nr. X-1038](../../pakeitimai/2007/X-1038.md), 2007-01-18, Žin., 2007, Nr. 12-499 (2007-01-30)
@@ -2781,3 +2799,8 @@ Lietuvos Respublikos bankų įstatymo Nr. IX-2085 16, 52, 58 ir 67 straipsnių p
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2881](../../pakeitimai/2024/XIV-2712.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13489
 Lietuvos Respublikos bankų įstatymo Nr. IX-2085 4 straipsnio ir priedo pakeitimo įstatymas
+
+29.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-295](../../pakeitimai/2025/XV-295.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11964
+Lietuvos Respublikos bankų įstatymo Nr. IX-2085 2, 60, 63, 69, 73 straipsnių ir priedo pakeitimo įstatymas
