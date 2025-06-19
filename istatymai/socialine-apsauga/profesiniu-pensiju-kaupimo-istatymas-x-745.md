@@ -45,7 +45,9 @@ BENDROSIOS NUOSTATOS
 
 4. Buveinės valstybė narė – Europos Sąjungos valstybė, kurioje yra profesinių pensijų asociacijos ar jai analogiško subjekto buveinė ir jo pagrindinė administracija arba, jeigu šis subjektas neturi buveinės, jo pagrindinė administracija.
 
-5. Daugiašalė prekybos sistema – kaip ši sąvoka apibrėžta Lietuvos Respublikos finansinių priemonių rinkų įstatyme.
+5. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-304](../../pakeitimai/2025/XV-304.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11973
 
 6. Europos draudimo ir profesinių pensijų institucija – 2010 m. lapkričio 24 d. Europos Parlamento ir Tarybos reglamentu (ES) Nr. 1094/2010, kuriuo įsteigiama Europos priežiūros institucija (Europos draudimo ir profesinių pensijų institucija), iš dalies keičiamas Sprendimas Nr. 716/2009/EB ir panaikinamas Komisijos sprendimas 2009/79/EB (OL 2010 L 331, p. 48), įsteigta institucija.
 
@@ -55,9 +57,13 @@ BENDROSIOS NUOSTATOS
 
 9. Gyvybės draudimo sutartis, pagal kurią kaupiamos profesinės pensijos – gyvybės draudimo įmonės, turinčios teisę vykdyti profesinių pensijų kaupimo veiklą, ir finansuojančio subjekto (draudėjo) sudaryta gyvybės draudimo sutartis, pagal kurią finansuojantis subjektas (draudėjas) įsipareigoja mokėti joje nustatytą profesinių pensijų įmoką, o finansuojančio subjekto darbuotojai (ar savarankiškai dirbantis asmuo, kai jis pats moka profesinės pensijos įmokas) draudimo sutarties ir šio įstatymo nustatyta tvarka ir sąlygomis įgyja teisę į profesinių pensijų išmokas.
 
-10. Grynieji aktyvai – kaip ši sąvoka apibrėžta Papildomo savanoriško pensijų kaupimo įstatyme.
+10. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-304](../../pakeitimai/2025/XV-304.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11973
 
-11. Išvestinės finansinės priemonės – kaip ši sąvoka apibrėžta Finansinių priemonių rinkų įstatyme.
+11. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-304](../../pakeitimai/2025/XV-304.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11973
 
 12. Kita valstybė narė – valstybė narė, išskyrus Lietuvos Respubliką.
 
@@ -65,23 +71,35 @@ BENDROSIOS NUOSTATOS
 
 14. Minimalus dalyvavimo profesinių pensijų fonde laikotarpis (toliau – minimalus dalyvavimo laikotarpis) – profesinių pensijų asociacijos įstatuose ar profesinių pensijų fondo (fondų) taisyklėse nustatytas ne ilgesnis kaip 2 metų dalyvavimo profesinių pensijų fonde (fonduose) laikotarpis, kurio neišbuvus, išskyrus šio įstatymo 29 straipsnio 7 dalyje, 32 straipsnio 2 dalyje ir 35 straipsnio 6 dalyje numatytas išimtis, laikoma, kad profesinių pensijų fondo dalyvis neįgijo nuosavybės teisių į jo vardu profesinių pensijų fonde sukauptą profesinės pensijos turto dalį. Sudarius gyvybės draudimo sutartį, pagal kurią kaupiamos profesinės pensijos, minimaliu dalyvavimo laikotarpiu laikomas ne ilgesnis kaip 2 metų draudimo taisyklėse nustatytas nuo profesinių pensijų fondo dalyvio apdraudimo dienos skaičiuojamas laikotarpis, kuriam pasibaigus finansuojantis subjektas praranda teisę būti naudos gavėju to dalyvio atžvilgiu ar atgauti išperkamąją sumą, sukauptą iš dalyvio vardu mokėtų profesinės pensijos įmokų.
 
-15. Nepriekaištingos reputacijos asmenys – kaip ši sąvoka apibrėžta Finansinių priemonių rinkų įstatyme.
+15. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-304](../../pakeitimai/2025/XV-304.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11973
 
-16. Organizuotos prekybos sistema – kaip ši sąvoka apibrėžta Finansinių priemonių rinkų įstatyme.
+16. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-304](../../pakeitimai/2025/XV-304.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11973
 
 17. Patvarioji laikmena – priemonė, kuria sudaroma galimybė profesinių pensijų fondo dalyviui ar profesinės pensijos išmokų gavėjui saugoti asmeniškai jam skirtą informaciją taip, kad ji būtų vėliau prieinama, prireikus atgaminama nepakitusi ir tokią galimybę jis turėtų tokį laikotarpį, kuris atitinka tos informacijos paskirtį.
 
-18. Pensijų fondo vienetas – kaip ši sąvoka apibrėžta Papildomo savanoriško pensijų kaupimo įstatyme.
+18. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-304](../../pakeitimai/2025/XV-304.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11973
 
 19. Perimančioji profesinių pensijų asociacija (toliau – perimančioji pensijų asociacija) – profesinių pensijų asociacija ar jai analogiškas subjektas, visus profesinių pensijų fondo įsipareigojimus, techninius atidėjinius ir kitas pareigas bei teises, taip pat juos atitinkantį turtą ar jo grynųjų pinigų ekvivalentą arba jų dalį perimantys iš kitoje valstybėje narėje registruotos ar leidimą gavusios profesinių pensijų asociacijos ar jai analogiško subjekto.
 
-20. Periodinė ataskaita – kaip ši sąvoka apibrėžta Papildomo savanoriško pensijų kaupimo įstatyme.
+20. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-304](../../pakeitimai/2025/XV-304.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11973
 
-21. Perleidžiamieji vertybiniai popieriai – kaip ši sąvoka apibrėžta Papildomo savanoriško pensijų kaupimo įstatyme.
+21. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-304](../../pakeitimai/2025/XV-304.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11973
 
 22. Perleidžiančioji profesinių pensijų asociacija (toliau – perleidžiančioji pensijų asociacija) – profesinių pensijų asociacija ar jai analogiškas subjektas, visus profesinių pensijų fondo įsipareigojimus, techninius atidėjinius ir kitas pareigas bei teises, taip pat juos atitinkantį turtą ar jo grynųjų pinigų ekvivalentą arba jų dalį perleidžiantys kitoje valstybėje narėje registruotai ar leidimą gavusiai profesinių pensijų asociacijai ar jai analogiškam subjektui.
 
-23. Pinigų rinkos priemonės – kaip ši sąvoka apibrėžta Kolektyvinio investavimo subjektų įstatyme.
+23. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-304](../../pakeitimai/2025/XV-304.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11973
 
 24. Priežiūros institucija – Lietuvos bankas, šio ir kitų įstatymų nustatyta tvarka atliekantis profesinių pensijų asociacijų registravimo ir veiklos priežiūros funkcijas, taip pat draudimo įmonių licencijavimo ir veiklos priežiūros funkcijas.
 
@@ -109,7 +127,9 @@ BENDROSIOS NUOSTATOS
 
 1) investicijų valdymas;
 
-2) administravimas, t. y. buhalterinės apskaitos tvarkymas, teisės aktų laikymosi vidaus kontrolė, grynųjų aktyvų skaičiavimas, pensijų fondo dalyvių sąrašo tvarkymas, profesinių pensijų sąskaitų atidarymas, tvarkymas ir uždarymas, profesinių pensijų įmokų priėmimas ir pensijų išmokų mokėjimas bei su tuo susijusių operacijų (išskyrus atliekamas pensijų fondo saugotojo) vykdymas, pinigų konvertavimas į pensijų fondo vienetus ir pensijų fondo vienetų konvertavimas į pinigus, pajamų paskirstymas, pensijų fondo vieneto vertės nustatymas, atsiskaitymas sandorių pagrindu, duomenų apie atliktas operacijas saugojimas;
+2) administravimas, t. y. finansinės apskaitos tvarkymas, teisės aktų laikymosi vidaus kontrolė, grynųjų aktyvų skaičiavimas, pensijų fondo dalyvių sąrašo tvarkymas, profesinių pensijų sąskaitų atidarymas, tvarkymas ir uždarymas, profesinių pensijų įmokų priėmimas ir pensijų išmokų mokėjimas bei su tuo susijusių operacijų (išskyrus atliekamas pensijų fondo saugotojo) vykdymas, pinigų konvertavimas į pensijų fondo vienetus ir pensijų fondo vienetų konvertavimas į pinigus, pajamų paskirstymas, pensijų fondo vieneto vertės nustatymas, atsiskaitymas sandorių pagrindu, duomenų apie atliktas operacijas saugojimas;
+Straipsnio punkto pakeitimai:
+[Nr. XV-304](../../pakeitimai/2025/XV-304.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11973
 
 3) rinkodara, informacijos teikimas pensijų fondo valdymo sutartyse nustatyta tvarka;
 
@@ -117,9 +137,13 @@ BENDROSIOS NUOSTATOS
 
 36. Profesinių pensijų turtas – už profesinių pensijų įmokas įsigyto turto (įskaitant laikinai neinvestuotą šių lėšų dalį) ir investicijų pajamų (sąnaudų), gautų iš šio turto (lėšų), suma.
 
-37. Reguliuojama rinka – kaip ši sąvoka apibrėžta Finansinių priemonių rinkų įstatyme.
+37. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-304](../../pakeitimai/2025/XV-304.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11973
 
-38. Savarankiškai dirbantys asmenys – kaip ši sąvoka apibrėžta Lietuvos Respublikos valstybinio socialinio draudimo įstatyme.
+38. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-304](../../pakeitimai/2025/XV-304.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11973
 
 39. Tarpvalstybinė profesinių pensijų asociacijos veikla (toliau – tarpvalstybinė veikla) – pensijų asociacijos pensijų fondo, kurio finansuojančio subjekto ir konkrečių pensijų fondo dalyvių ir išmokų gavėjų santykiai reglamentuojami kitos valstybės narės negu buveinės valstybė narė pensijų fondų srityje taikomos socialinės apsaugos ir darbo teisės, valdymas.
 
@@ -127,7 +151,9 @@ BENDROSIOS NUOSTATOS
 
 41. Valstybė narė – Europos Sąjungos valstybė narė arba Europos ekonominės erdvės valstybė.
 
-42. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Papildomo savanoriško pensijų kaupimo įstatyme, Kolektyvinio investavimo subjektų įstatyme, Pensijų kaupimo įstatyme, Lietuvos Respublikos finansinių ataskaitų audito įstatyme.
+42. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Papildomo savanoriško pensijų kaupimo įstatyme, Lietuvos Respublikos kolektyvinio investavimo subjektų įstatyme, Pensijų kaupimo įstatyme, Lietuvos Respublikos finansinių ataskaitų audito ir kitų užtikrinimo paslaugų įstatyme, Lietuvos Respublikos finansinės apskaitos įstatyme, Lietuvos Respublikos finansinių priemonių rinkų įstatyme, Lietuvos Respublikos valstybinio socialinio draudimo įstatyme ir Reglamente (ES) 2022/2554.
+Straipsnio dalies pakeitimai:
+[Nr. XV-304](../../pakeitimai/2025/XV-304.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11973
 
 ANTRASIS SKIRSNIS
 PENSIJŲ ASOCIACIJOS VEIKLOS NUOSTATOS
@@ -284,7 +310,9 @@ PENSIJŲ ASOCIACIJOS VEIKLOS NUOSTATOS
 
 5) stengtis išvengti interesų konfliktų, o kai jų išvengti neįmanoma, užtikrinti, kad su pensijų fondo dalyviais būtų elgiamasi sąžiningai;
 
-6) užtikrinti, kad pensijų asociacijos valdymo procedūros ir buhalterinių įrašų bei apskaitos sistemos būtų patikimos ir kad iš jų būtų galima sužinoti visų sandorių šalis, finansuojančius subjektus, įmokų dydžius, įmokų dalies pasiskirstymą tarp finansuojančio subjekto ir pensijų fondo dalyvio, sandorių turinį, laiką ir vietą, nustatyti, ar turtas investuojamas laikantis pensijų fondo taisyklėse, šiame įstatyme ir kituose profesinių pensijų turto investavimą reglamentuojančiuose teisės aktuose nustatytų reikalavimų;
+6) užtikrinti, kad pensijų asociacijos valdymo procedūros ir finansinės apskaitos įrašų bei apskaitos sistemos būtų patikimos ir kad iš jų būtų galima sužinoti visų sandorių šalis, finansuojančius subjektus, įmokų dydžius, įmokų dalies pasiskirstymą tarp finansuojančio subjekto ir pensijų fondo dalyvio, sandorių turinį, laiką ir vietą, nustatyti, ar turtas investuojamas laikantis pensijų fondo taisyklėse, šiame įstatyme ir kituose profesinių pensijų turto investavimą reglamentuojančiuose teisės aktuose nustatytų reikalavimų;
+Straipsnio punkto pakeitimai:
+[Nr. XV-304](../../pakeitimai/2025/XV-304.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11973
 
 7) turėti veiklą atitinkančius vidaus kontrolės mechanizmus;
 
@@ -443,7 +471,9 @@ PENSIJŲ ASOCIACIJOS VALDYMO SISTEMA
 
 4. Pensijų asociacija turi taikyti veiksmingą vidaus kontrolės sistemą, kurią sudaro administracinės ir apskaitos procedūros, vidaus kontrolės tvarka ir tinkama ataskaitų teikimo tvarka, taikoma visais pensijų asociacijos lygmenimis.
 
-5. Pensijų asociacija, naudodama tinkamas ir proporcingas sistemas, išteklius ir taikydama procedūras, privalo užtikrinti nepertraukiamą veiklą, tam tikslui ji turi būti parengusi ir patvirtinusi veiklos tęstinumo planą bei užtikrinusi jo įgyvendinimą.
+5. Pensijų asociacija, naudodama tinkamas ir proporcingas sistemas, išteklius ir taikydama procedūras, privalo užtikrinti nepertraukiamą veiklą, tam tikslui ji turi būti parengusi ir patvirtinusi veiklos tęstinumo planą bei užtikrinusi jo įgyvendinimą, taip pat įdiegti bei valdyti tinklų ir informacines sistemas pagal Reglamentą (ES) 2022/2554.
+Straipsnio dalies pakeitimai:
+[Nr. XV-304](../../pakeitimai/2025/XV-304.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11973
 
 6. Pensijų asociacijos valdymo sistema privalo apimti šias pagrindines funkcijas: rizikos valdymo, vidaus audito ir, kai pensijų asociacija valdo apibrėžtų išmokų pensijų fondą, aktuarinę. Pensijų asociacija turi sudaryti sąlygas, kad už pagrindines funkcijas atsakingi asmenys galėtų savo pareigas vykdyti veiksmingai, objektyviai, sąžiningai ir nepriklausomai.
 
@@ -1414,9 +1444,10 @@ Priežiūros institucija taiko šias poveikio priemones:
 
 10) nustatyta tvarka nevykdomi arba netinkamai vykdomi priežiūros institucijos pagal šio įstatymo 61 straipsnį duoti privalomi nurodymai;
 
-11) pažeisti Reglamente (EB) Nr. 1060/2009, Reglamente (ES) 2019/2088 ar Reglamento (ES) 2020/852 5, 6 ir 7 straipsniuose nustatyti reikalavimai;
+11) pažeisti Reglamente (EB) Nr. 1060/2009, Reglamente (ES) 2019/2088, Reglamento (ES) 2020/852 5, 6 ir 7 straipsniuose ar Reglamente (ES) 2022/2554 nustatyti reikalavimai;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-805](../../pakeitimai/2021/XIV-805.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27383
+[Nr. XV-304](../../pakeitimai/2025/XV-304.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11973
 
 12) trukdoma priežiūros institucijai arba jos įgaliotiems asmenims atlikti patikrinimus;
 
@@ -1579,6 +1610,14 @@ priedas
 Papildyta punktu:
 [Nr. XIV-805](../../pakeitimai/2021/XIV-805.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27383
 
+9. 2022 m. gruodžio 14 d. Europos Parlamento ir Tarybos direktyva (ES) 2022/2556, kuria iš dalies keičiamos direktyvos 2009/65/EB, 2009/138/EB, 2011/61/ES, 2013/36/ES, 2014/59/ES, 2014/65/ES, (ES) 2015/2366 ir (ES) 2016/2341 dėl finansų sektoriaus skaitmeninės veiklos atsparumo.
+Papildyta straipsnio dalimi:
+[Nr. XV-304](../../pakeitimai/2025/XV-304.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11973
+
+10. 2022 m. gruodžio 14 d. Europos Parlamento ir Tarybos reglamentas (ES) 2022/2554 dėl skaitmeninės veiklos atsparumo finansų sektoriuje, kuriuo iš dalies keičiami reglamentai (EB) Nr. 1060/2009, (ES) Nr. 648/2012, (ES) Nr. 600/2014, (ES) Nr. 909/2014 ir (ES) 2016/1011.
+Papildyta punktu:
+[Nr. XV-304](../../pakeitimai/2025/XV-304.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11973
+
 Priedo pakeitimai:
 [Nr. XIV-805](../../pakeitimai/2021/XIV-805.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27383
 
@@ -1664,3 +1703,8 @@ Lietuvos Respublikos profesinių pensijų kaupimo įstatymo Nr. X-745 56, 59, 63
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1604](../../pakeitimai/2022/XIV-1604.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25183
 Lietuvos Respublikos profesinių pensijų kaupimo įstatymo Nr. X-745 61 straipsnio pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-304](../../pakeitimai/2025/XV-304.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11973
+Lietuvos Respublikos profesinių pensijų kaupimo įstatymo Nr. X-745 2, 7, 15, 63 straipsnių ir priedo pakeitimo įstatymas
