@@ -113,6 +113,10 @@ Papildyta straipsnio dalimi:
 Papildyta straipsnio dalimi:
 [Nr. XII-1826](../../pakeitimai/2015/XII-1740.md), 2015-06-23, paskelbta TAR 2015-07-01, i. k. 2015-10576
 
+232. Raugalas – fermentuotas krakmolinių ar cukrinių etilo alkoholio gamybos žaliavų ar melasos pusgaminis, iš kurio distiliuojant išskiriamas alkoholis.
+Papildyta straipsnio dalimi:
+[Nr. XV-276](../../pakeitimai/2025/XV-276.md), 2025-06-12, paskelbta TAR 2025-06-20, i. k. 2025-11222
+
 24. Neteko galios.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-394](../../pakeitimai/2017/XIII-394.md), 2017-06-01, paskelbta TAR 2017-06-09, i. k. 2017-09774
@@ -126,6 +130,10 @@ Straipsnio dalies pakeitimai:
 271. Sudėtinė pakuotė – alkoholinio gėrimo vieneto pakuotė, sudaryta iš dviejų ar daugiau skirtingų medžiagų pakuočių, kurios viena nuo kitos gali būti atskirtos rankomis ar paprastomis fizinėmis priemonėmis.
 Papildyta straipsnio dalimi:
 [Nr. XIV-1619](../../pakeitimai/2022/XIV-1618.md), 2022-11-24, paskelbta TAR 2022-12-08, i. k. 2022-25043
+
+272. Teikiamo sertifikuoti tradicinio alkoholinio gėrimo pavyzdys – nustatytas kiekis iki 65 procentų tūrinės etilo alkoholio koncentracijos alkoholinio gėrimo, teikiamo sertifikuoti kaip tautinio paveldo produktas, kaip ši sąvoka apibrėžiama Lietuvos Respublikos tautinio paveldo produktų įstatyme.
+Papildyta straipsnio dalimi:
+[Nr. XV-276](../../pakeitimai/2025/XV-276.md), 2025-06-12, paskelbta TAR 2025-06-20, i. k. 2025-11222
 
 28. Ugdymo įstaiga – formaliojo ir (ar) neformaliojo švietimo įstaiga.
 
@@ -246,26 +254,28 @@ Straipsnio pakeitimai:
 
 101 straipsnis. Ūkininkų gaminamų tradicinių alkoholinių gėrimų gamybos valstybinis reglamentavimas
 
-1. Ūkininkams, apibrėžtiems Ūkininko ūkio įstatyme, nuosavybės teise priklausančioje kaimo turizmo sodyboje teikiantiems kaimo turizmo reikalavimus atitinkančias paslaugas, užtikrinantiems kaimo turizmo paslaugų prieinamumą asmenims su negalia ir žemės ūkio ministro nustatyta tvarka sertifikavusiems gaminamus alkoholinius gėrimus kaip tautinio paveldo produktus (toliau – ūkininkas), leidžiama gaminti tradicinius alkoholinius gėrimus kaimo turizmo sodybose ne parduoti, o tik savo ar šeimos poreikiams tenkinti ir (arba) degustuoti vietoje.
+1. Ūkininkams, apibrėžtiems Ūkininko ūkio įstatyme, nuosavybės teise priklausančioje kaimo turizmo sodyboje teikiantiems kaimo turizmo reikalavimus atitinkančias paslaugas, užtikrinantiems kaimo turizmo paslaugų prieinamumą asmenims su negalia, besiruošiantiems sertifikuoti tradicinius alkoholinius gėrimus, leidžiama pagaminti tik teikiamų sertifikuoti tradicinių alkoholinių gėrimų pavyzdžius, taip pat ūkininkams, Lietuvos Respublikos tautinio paveldo produktų įstatyme nustatyta tvarka sertifikavusiems savo gaminamus tradicinius alkoholinius gėrimus kaip tautinio paveldo produktus, (toliau – ūkininkas) leidžiama gaminti tradicinius alkoholinius gėrimus kaimo turizmo sodybose ne parduoti, o tik savo ar šeimos poreikiams tenkinti ir (arba) degustuoti vietoje.
 
-2. Šio straipsnio 1 dalyje nurodytiems ūkininkams leidžiama per kalendorinius metus pagaminti ne daugiau kaip 100 litrų tradicinių alkoholinių gėrimų.
+2. Šio straipsnio 1 dalyje nurodytiems ūkininkams leidžiama per kalendorinius metus pagaminti ne daugiau kaip 100 litrų tradicinių alkoholinių gėrimų, įskaitant teikiamus sertifikuoti tradicinių alkoholinių gėrimų pavydžius, kurių kiekis negali viršyti 2 litrų.
 
-3. Įranga, naudojama gaminant tradicinius alkoholinius gėrimus, turi būti ūkininko pažymėta identifikaciniu numeriu. Numeris turi būti aiškiai matomas. Jį sudaro 13 skaitmenų: vietovės, kurioje vykdoma gamyba, pašto kodas (5 skaitmenys), įrangos žymėjimo einamieji metai (4 skaitmenys), mėnuo (2 skaitmenys), diena (2 skaitmenys).
+3. Įranga, naudojama gaminant teikiamus sertifikuoti tradicinių alkoholinių gėrimų pavyzdžius arba tradicinius alkoholinius gėrimus, turi būti ūkininko pažymėta identifikaciniu numeriu. Numeris turi būti aiškiai matomas. Jį sudaro 13 skaitmenų: vietovės, kurioje vykdoma gamyba, pašto kodas (5 skaitmenys), įrangos žymėjimo einamieji metai (4 skaitmenys), mėnuo (2 skaitmenys), diena (2 skaitmenys).
 
-4. Prieš 48 valandas iki tradicinio alkoholinio gėrimo gamybos pradžios ūkininkas raštu ar elektroninių ryšių priemonėmis apie tai informuoja Valstybinę maisto ir veterinarijos tarnybą, nurodydamas šio produkto gamybos vietos adresą, tikslią gamybos pabaigos datą, planuojamą gamybos pradžios ir pabaigos laiką, planuojamą pagaminti šio produkto kiekį, naudojamos įrangos identifikacinį numerį, kaip jis apibrėžiamas šio straipsnio 3 dalyje. Per 24 valandas po gamybos pabaigos ūkininkas raštu ar elektroninių ryšių priemonėmis informuoja Valstybinę maisto ir veterinarijos tarnybą apie tikslų pagamintą šio produkto kiekį.
+4. Prieš 48 valandas iki teikiamo sertifikuoti tradicinio  alkoholinio gėrimo pavyzdžio arba tradicinio alkoholinio gėrimo gamybos pradžios ūkininkas raštu ar elektroninių ryšių priemonėmis apie tai informuoja Valstybinę maisto ir veterinarijos tarnybą, nurodydamas šio produkto gamybos vietos adresą, tikslią gamybos pabaigos datą, planuojamą gamybos pradžios ir pabaigos laiką, planuojamą pagaminti šio produkto kiekį, naudojamos įrangos identifikacinį numerį, kaip jis apibrėžiamas šio straipsnio 3 dalyje. Per 24 valandas po gamybos pabaigos ūkininkas raštu ar elektroninių ryšių priemonėmis informuoja Valstybinę maisto ir veterinarijos tarnybą apie tikslų pagamintą šio produkto kiekį.
+
+41. Ūkininkai, informavę Valstybinę maisto ir veterinarijos tarnybą apie teikiamo sertifikuoti tradicinio alkoholinio gėrimo pavyzdžio gamybą, turi teisę gaminti, laikyti ir gabenti raugalą bei gamybai reikalingą įrangą.
 
 5. Ūkininkų pagaminti tradiciniai alkoholiniai gėrimai turi būti nedelsiant išpilstyti į ne mažesnę kaip 0,2 litro, bet ne didesnę kaip vieno litro stiklinę tarą.
 
-6. Ūkininkų gaminami tradiciniai alkoholiniai gėrimai žymimi aiškiai matomomis etiketėmis. Jose turi būti nurodytas etiketės numeris, tradicinį alkoholinį gėrimą pagaminusio ūkininko vardas ir pavardė, šio produkto pagaminimo data ir laikas, sudėtis ir tūrinė etilo alkoholio koncentracija procentais.
+6. Ūkininkų teikiami sertifikuoti tradicinių alkoholinių gėrimų pavyzdžiai ir gaminami tradiciniai alkoholiniai gėrimai žymimi aiškiai matomomis etiketėmis. Jose turi būti nurodytas etiketės numeris, tradicinį alkoholinį gėrimą pagaminusio ūkininko vardas ir pavardė, šio produkto pagaminimo data ir laikas, sudėtis ir tūrinė etilo alkoholio koncentracija procentais.
 
 7. Šio straipsnio 4 ir 6 dalyse nurodytą informaciją ūkininkas žymi registracijos žurnale.
 
-8. Tradicinių alkoholinių gėrimų gamyboje draudžiama naudoti nesaugias priemaišas, kurios neatitinka teisės aktų nustatytų reikalavimų, ir kitų subjektų pagamintą spiritą.
+8. Tradicinių alkoholinių gėrimų gamyboje draudžiama naudoti nesaugias priemaišas, kurios neatitinka nustatytų teisės aktų reikalavimų, ir kitų subjektų pagamintą spiritą.
 
-9. Valstybinė maisto ir veterinarijos tarnyba turi teisę dalyvauti tradicinio alkoholinio gėrimo gamybos procese, tikrinti šio straipsnio 7 dalyje nurodytą ūkininko pildomą registracijos žurnalą. Ūkininkas privalo tam sudaryti tinkamas sąlygas.
+9. Valstybinė maisto ir veterinarijos tarnyba turi teisę dalyvauti teikiamo sertifikuoti tradicinio alkoholinio gėrimo pavyzdžio arba tradicinio alkoholinio gėrimo gamybos procese, tikrinti šio straipsnio 7 dalyje nurodytą ūkininko pildomą registracijos žurnalą. Ūkininkas privalo tam sudaryti tinkamas sąlygas.
 
-Papildyta straipsniu:
-[Nr. XIV-2974](../../pakeitimai/2024/XIV-2974.md), 2024-09-03, paskelbta TAR 2024-09-10, i. k. 2024-15914
+Straipsnio pakeitimai:
+[Nr. XV-276](../../pakeitimai/2025/XV-276.md), 2025-06-12, paskelbta TAR 2025-06-20, i. k. 2025-11222
 
 11 straipsnis. Alkoholio produktų gamybos Lietuvos Respublikoje valstybinio reglamentavimo ypatumai
 
@@ -289,9 +299,10 @@ Straipsnio pakeitimai:
 
 3) alkoholio produktų, įskaitant alkoholinius gėrimus.
 
-2. Gaminti alkoholio produktus, išskyrus šio Įstatymo 10 straipsnyje nurodytus alkoholinius gėrimus ir šio Įstatymo 101 straipsnyje nurodytus ūkininkų gaminamus tradicinius alkoholinius gėrimus, leidžiama tik įmonėms, turinčioms licenciją gaminti šiuos produktus. Licencijas išduoda, papildo, rekvizitus patikslina Narkotikų, tabako ir alkoholio kontrolės departamentas. Licencijos išduodamos neterminuotam laikui.
+2. Gaminti alkoholio produktus, išskyrus šio Įstatymo 10 straipsnyje nurodytus alkoholinius gėrimus ir šio Įstatymo 101 straipsnyje nurodytus ūkininkų teikiamus sertifikuoti tradicinių alkoholinių gėrimų pavyzdžius bei gaminamus tradicinius alkoholinius gėrimus, leidžiama tik įmonėms, turinčioms licenciją gaminti šiuos produktus. Licencijas išduoda, papildo, rekvizitus patikslina Narkotikų, tabako ir alkoholio kontrolės departamentas. Licencijos išduodamos neterminuotam laikui.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2974](../../pakeitimai/2024/XIV-2974.md), 2024-09-03, paskelbta TAR 2024-09-10, i. k. 2024-15914
+[Nr. XV-276](../../pakeitimai/2025/XV-276.md), 2025-06-12, paskelbta TAR 2025-06-20, i. k. 2025-11222
 
 3. Licencija verstis alkoholio produktų gamyba išduodama ne vėliau kaip per 30 kalendorinių dienų nuo visų tinkamai įformintų dokumentų, kurių reikia licencijai išduoti, gavimo licencijas išduodančioje institucijoje dienos. Jeigu buvo pateikti ne visi, neteisingai užpildyti dokumentai arba pateikti neteisingi duomenys, 30 kalendorinių dienų terminas skaičiuojamas nuo visų arba papildytų (patikslintų) dokumentų gavimo dienos. Licencijos neišdavimas arba atsakymo dėl licencijos išdavimo nepateikimas per 30 kalendorinių dienų nelaikomas licencijos išdavimu.
 
@@ -451,9 +462,10 @@ Straipsnio punkto pakeitimai:
 
 7) falsifikuotus alkoholio produktus;
 
-8) naminius alkoholinius gėrimus ir ūkininkų pagamintus tradicinius alkoholinius gėrimus;
+8) naminius alkoholinius gėrimus, ūkininkų teikiamus sertifikuoti tradicinių alkoholinių gėrimų pavyzdžius bei pagamintus tradicinius alkoholinius gėrimus;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-2974](../../pakeitimai/2024/XIV-2974.md), 2024-09-03, paskelbta TAR 2024-09-10, i. k. 2024-15914
+[Nr. XV-276](../../pakeitimai/2025/XV-276.md), 2025-06-12, paskelbta TAR 2025-06-20, i. k. 2025-11222
 
 9) etilo alkoholį fiziniams asmenims, išskyrus nedenatūruotą žemės ūkio kilmės etilo alkoholį, parduodamą fiziniams asmenims vaistinėse Lietuvos Respublikos sveikatos apsaugos ministerijos nustatyta tvarka;
 Straipsnio punkto pakeitimai:
@@ -473,10 +485,11 @@ Straipsnio dalies pakeitimai:
 
 2) alkoholio produktus, kurie neįrašyti į licencijas juos gaminti, importuoti, parduoti, ir alkoholio produktus neturint juridinę galią turinčių privalomų tų produktų įsigijimo arba gabenimo dokumentų;
 
-3) alkoholinius gėrimus, išskyrus alų, alaus mišinius su nealkoholiniais gėrimais ir natūralios fermentacijos sidrą, kurio tūrinė etilo alkoholio koncentracija neviršija 8,5 procento, ir ūkininkų pagamintus tradicinius alkoholinius gėrimus, nepaženklintus Lietuvos Respublikos Vyriausybės nustatyta tvarka specialiais ženklais – banderolėmis;
+3) alkoholinius gėrimus, išskyrus alų, alaus mišinius su nealkoholiniais gėrimais ir natūralios fermentacijos sidrą, kurio tūrinė etilo alkoholio koncentracija neviršija 8,5 procento, ūkininkų teikiamus sertifikuoti tradicinių alkoholinių gėrimų pavyzdžius bei pagamintus tradicinius alkoholinius gėrimus, nepaženklintus Lietuvos Respublikos Vyriausybės nustatyta tvarka specialiais ženklais – banderolėmis;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-2621](../../pakeitimai/2024/XIV-2621.md), 2024-05-09, paskelbta TAR 2024-05-15, i. k. 2024-08915
 [Nr. XIV-2974](../../pakeitimai/2024/XIV-2974.md), 2024-09-03, paskelbta TAR 2024-09-10, i. k. 2024-15914
+[Nr. XV-276](../../pakeitimai/2025/XV-276.md), 2025-06-12, paskelbta TAR 2025-06-20, i. k. 2025-11222
 
 4) alkoholinius gėrimus, kurie pagaminti naudojant ne žemės ūkio kilmės etilo alkoholį;
 
@@ -484,9 +497,10 @@ Straipsnio punkto pakeitimai:
 
 6) falsifikuotus alkoholio produktus;
 
-7) naminius alkoholinius gėrimus, išskyrus ūkininkų pagamintus tradicinius alkoholinius gėrimus, laikomus tik ūkininkų kaimo turizmo sodybose;
+7) naminius alkoholinius gėrimus, išskyrus ūkininkų teikiamus sertifikuoti tradicinių alkoholinių gėrimų pavyzdžius, laikomus tik ūkininkų kaimo turizmo sodybose ir gabenamus tik sertifikavimo tikslu, ir pagamintus tradicinius alkoholinius gėrimus, laikomus tik ūkininkų kaimo turizmo sodybose;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-2974](../../pakeitimai/2024/XIV-2974.md), 2024-09-03, paskelbta TAR 2024-09-10, i. k. 2024-15914
+[Nr. XV-276](../../pakeitimai/2025/XV-276.md), 2025-06-12, paskelbta TAR 2025-06-20, i. k. 2025-11222
 
 8) kontrabandinius alkoholio produktus;
 
@@ -1881,3 +1895,8 @@ Lietuvos Respublikos alkoholio kontrolės įstatymo Nr. I-857 1, 2, 12, 13, 14, 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2974](../../pakeitimai/2024/XIV-2974.md), 2024-09-03, paskelbta TAR 2024-09-10, i. k. 2024-15914
 Lietuvos Respublikos alkoholio kontrolės įstatymo Nr. I-857 2, 10, 12, 17, 22, 28, 29 straipsnių pakeitimo ir Įstatymo papildymo 10-1 straipsniu įstatymas
+
+30.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-276](../../pakeitimai/2025/XV-276.md), 2025-06-12, paskelbta TAR 2025-06-20, i. k. 2025-11222
+Lietuvos Respublikos alkoholio kontrolės įstatymo Nr. I-857 2, 10-1, 12, 17 straipsnių pakeitimo įstatymas
