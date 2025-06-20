@@ -430,7 +430,14 @@ Straipsnio dalies pakeitimai:
 
 14 straipsnis. Asociacijos veiklos garantijos
 
-Valstybės ir savivaldybių institucijoms ir pareigūnams įstatymų nenustatytais atvejais ir tvarka, politinėms partijoms ir politinėms organizacijoms, kitoms organizacijoms ir asmenims draudžiama kištis į asociacijos veiklą ir į jos vidaus reikalus.
+1. Valstybės ir savivaldybių institucijoms ir pareigūnams įstatymų nenustatytais atvejais ir tvarka, politinėms partijoms ir politinėms organizacijoms, kitoms organizacijoms ir asmenims draudžiama kištis į asociacijos veiklą ir į jos vidaus reikalus.
+
+2. Asociacijos ir (ar) jos narių, veikiančių asociacijos interesais, dalyvavimo konsultuojantis su visuomene Lietuvos Respublikos teisėkūros pagrindų įstatymo 7 straipsnio nustatyta tvarka faktas negali būti laikomas pakankamu asociacijos ir (ar) jos narių persekiojimo ir (ar) traukimo atsakomybėn už konkurencijos teisės normų pažeidimus pagrindu.
+
+3. Viešojo administravimo įgaliojimus vykdyti administracinį reglamentavimą turintys viešojo administravimo subjektai, konsultuodamiesi su visuomene Teisėkūros pagrindų įstatymo 7 straipsnio nustatyta tvarka, iš asociacijų ir (ar) jų narių, veikiančių asociacijos interesais, negali reikalauti informacijos ar duomenų, kurių centralizuotas surinkimas ir atskleidimas galėtų būti vertinamas kaip nesuderinamas su konkurencijos teisės normomis. Šioje dalyje vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos viešojo administravimo įstatyme.
+
+Straipsnio pakeitimai:
+[Nr. XV-279](../../pakeitimai/2025/XV-279.md), 2025-06-12, paskelbta TAR 2025-06-20, i. k. 2025-11252
 
 15 straipsnis. Asociacijos tarptautiniai ryšiai
 
@@ -643,3 +650,8 @@ Lietuvos Respublikos asociacijų įstatymo Nr. IX-1969 6 ir 12 straipsnių pakei
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2818](../../pakeitimai/2024/XIV-2631.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12141
 Lietuvos Respublikos asociacijų įstatymo Nr. IX-1969 1, 8, 9, 10, 10-1 ir 17 straipsnių pakeitimo ir Įstatymo papildymo 10-2 straipsniu įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-279](../../pakeitimai/2025/XV-279.md), 2025-06-12, paskelbta TAR 2025-06-20, i. k. 2025-11252
+Lietuvos Respublikos asociacijų įstatymo Nr. IX-1969 14 straipsnio pakeitimo įstatymas
