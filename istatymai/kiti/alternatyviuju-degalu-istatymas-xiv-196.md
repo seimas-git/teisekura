@@ -69,9 +69,9 @@ Papildyta straipsnio dalimi:
 Straipsnio dalies naikinimas:
 [Nr. XV-333](../../pakeitimai/2025/XV-333.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11993
 
-16. Netarši transporto priemonė – M1, M2 arba N1 kategorijos transporto priemonė, kurios išmetamo anglies dioksido (CO2) kiekis neviršija 50 g/km, o realiomis važiavimo sąlygomis išmetamų teršalų kiekis neviršija 80 procentų ribinės vertės, nustatytos 2007 m. birželio 20 d. Europos Parlamento ir Tarybos reglamente (EB) Nr. 715/2007 dėl variklinių transporto priemonių tipo patvirtinimo atsižvelgiant į išmetamųjų teršalų kiekį iš lengvųjų keleivinių ir komercinių transporto priemonių (Euro 5 ir Euro 6) ir dėl transporto priemonių remonto ir priežiūros informacijos prieigos, arba M3, N2, N3 kategorijos transporto priemonė, naudojanti alternatyviuosius degalus, išskyrus skystųjų biodegalų ir degalų mišinius.
-TAR pastaba: 16 dalies redakcija nuo 2026-01-01:
 16. Netarši transporto priemonė – M1, M2 arba N1 kategorijos transporto priemonė, kurios išmetamo anglies dioksido (CO2) kiekis yra lygus 0 g/km, arba M3, N2 arba N3 kategorijos transporto priemonė, naudojanti alternatyviuosius degalus, išskyrus skystųjų biodegalų ir degalų mišinius.
+Straipsnio dalies pakeitimai:
+[Nr. XV-113](../../pakeitimai/2025/XV-113.md), 2025-01-14, paskelbta TAR 2025-01-21, i. k. 2025-00690
 
 17. Pažangieji biodegalai – iš biomasės atliekoms ir liekanoms priskiriamų pradinių žaliavų, numatytų energetikos ministro patvirtintame žaliavų sąraše, gaminami biodegalai.
 
@@ -248,13 +248,16 @@ Straipsnio punkto pakeitimai:
 
 Valstybinė vartotojų teisių apsaugos tarnyba (toliau – Tarnyba):
 
-1) atlieka mažmeninės prekybos degalais vietų kontrolę, tikrindama, ar tinkamai vykdomi šio įstatymo 16 straipsnio 6 dalyje, 20 straipsnio 5 dalyje ir 31 straipsnio 2 dalyje nustatyti reikalavimai;
+1) atlieka mažmeninės prekybos degalais vietų kontrolę, tikrindama, ar tinkamai laikomasi šio įstatymo 16 straipsnio 6 dalyje, 20 straipsnio 5 dalyje ir 31 straipsnio 2 ir 7 dalyse nustatytų reikalavimų;
 
-2) atlieka mėginių paėmimą ir ištyrimą dėl degalų ir biodegalų sudėties ir rūšies nustatymo, dalyvaudama šio įstatymo 19 straipsnio 1 dalyje nurodytuose patikrinimuose;
+2) atlieka mėginių paėmimą ir organizuoja jų ištyrimą dėl degalų ir biodegalų sudėties ir rūšies nustatymo, dalyvaudama šio įstatymo 19 straipsnio 1 dalyje nurodytuose patikrinimuose;
 
 3) tikrina Lietuvos Respublikoje vartojamų naftos produktų ir biodegalų atitiktį naftos produktų privalomiesiems kokybės rodikliams;
 
-4) skiria šio įstatymo 32 straipsnio 2 dalyje nustatytas baudas.
+4) skiria šio įstatymo 32 straipsnio 2 dalyje nustatytas sankcijas.
+
+Straipsnio pakeitimai:
+[Nr. XV-333](../../pakeitimai/2025/XV-333.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11993
 
 14 straipsnis. Viešųjų pirkimų tarnybos kompetencija
 
@@ -358,7 +361,10 @@ KETVIRTASIS SKIRSNIS
 
 16 straipsnis. Įpareigojimai degalų ir transporto sektoriaus gamtinių dujų tiekėjams
 
-1. Kiekvienais kalendoriniais metais degalai iš atsinaujinančių energijos išteklių turi sudaryti atitinkamą bendros degalų tiekėjo vidaus rinkai patiekto benzino ir dyzelino energinės vertės dalį:
+1. Kiekvienais kalendoriniais metais degalai iš atsinaujinančių energijos išteklių turi sudaryti atitinkamą bendros degalų tiekėjo transporto sektoriui patiektų degalų ir degalų iš atsinaujinančių energijos išteklių energinės vertės dalį:
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-333](../../pakeitimai/2025/XV-333.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11993
 
 1) nuo 2025 metų – ne mažiau kaip 8,6 procentinio punkto, ne mažiau kaip 1 procentinį punktą turi sudaryti pažangieji biodegalai ir (ar) iš atsinaujinančių energijos išteklių pagamintas nebiologinės kilmės kuras;
 
@@ -922,9 +928,13 @@ Straipsnio dalies pakeitimai:
 
 2. Mažmeninės prekybos degalais vietose degalinių operatoriai energetikos ministro nustatyta tvarka turi skelbti ir ne rečiau kaip kartą per metus atnaujinti alternatyviųjų degalų kainų palyginamąją informaciją. Ši informacija turi būti neklaidinanti.
 
-3. Agentūra yra atsakinga už palyginamųjų alternatyviųjų degalų kainų apskaičiavimą ir paskelbimą savo interneto svetainėje.
+3. Subjektas, nurodytas Energetikos įstatymo 131 straipsnyje, yra atsakingas už palyginamųjų alternatyviųjų degalų kainų apskaičiavimą ir paskelbimą savo interneto svetainėje.
+Straipsnio dalies pakeitimai:
+[Nr. XV-333](../../pakeitimai/2025/XV-333.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11993
 
-4. Agentūra palyginamąsias alternatyviųjų degalų kainas apskaičiuoja remdamasi energetikos ministro nustatyta metodika, kuri grindžiama kainomis, išreikštomis eurais šimtui kilometrų, taip pat atsižvelgdama į atskirų lengvųjų automobilių modelių, varomų skirtingų rūšių degalais, masę, galią ir degalų sąnaudas.
+4. Subjektas, nurodytas Energetikos įstatymo 131 straipsnyje, palyginamąsias alternatyviųjų degalų kainas apskaičiuoja vadovaudamasis energetikos ministro nustatyta metodika, kuri grindžiama kainomis, išreikštomis eurais šimtui kilometrų, atsižvelgdamas į atskirų lengvųjų automobilių modelių, varomų skirtingų rūšių degalais, masę, galią ir degalų sąnaudas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-333](../../pakeitimai/2025/XV-333.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11993
 
 5. Siekiant formuoti visuomenės elgseną, keisti jos įpročius ir skatinti pereiti prie alternatyviaisiais degalais varomų netaršių transporto priemonių, vykdomas visuomenės švietimas ir susijusios informacijos viešinimo kampanijos:
 
@@ -939,6 +949,10 @@ Straipsnio punkto pakeitimai:
 4) socialinės kampanijos vidutinėse ir didelėse įmonėse, už kurių įgyvendinimą atsakingi vidutinių ir didelių įmonių vadovai.
 
 6. Visuomenės švietimas ir susijusios informacijos viešinimas turi apimti informaciją apie iškastinio naftos kuro naudojimo daromą žalą žmonių sveikatai ir aplinkai.
+
+7. Vartotojų informavimo tikslu subjektai, vykdantys mažmeninę prekybą degalais, energetikos ministro nustatyta tvarka turi skelbti informaciją apie žaliavas, iš kurių buvo pagaminti biodegalai, kurie praeitais kalendoriniais metais buvo įmaišyti į degalinėje parduotų degalų ir biodegalų mišinius. Informacija turi apimti žaliavų pavadinimą ir kilmės šalį. Informacija gali būti pateikiama degalinės, kurioje buvo vykdoma prekyba degalų ir biodegalų mišiniais, teritorijoje, vartotojams prieinamoje vietoje, arba subjekto, vykdančio mažmeninę prekybą degalais, interneto svetainėje.
+Papildyta straipsnio dalimi:
+[Nr. XV-333](../../pakeitimai/2025/XV-333.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11993
 
 AŠTUNTASIS SKIRSNIS
 ATSAKOMYBĖ UŽ PAŽEIDIMUS VYKDANT REGULIUOJAMĄJĄ VEIKLĄ, REGLAMENTO (ES) 2023/2405 PAŽEIDIMUS IR ATSAKOMYBĖS TAIKYMO TVARKA
