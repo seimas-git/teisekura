@@ -154,9 +154,10 @@ Papildyta straipsnio dalimi:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1170](../../pakeitimai/2020/XIII-2900.md), 2022-06-23, paskelbta TAR 2022-07-07, i. k. 2022-14907
 
-55. Elektros įrenginių prijungimo prie elektros tinklų ketinimų protokolas (toliau – ketinimų protokolas) – elektros tinklų operatoriaus ir tinklų naudotojo, kuris ketina statyti ar įrengti elektros energijos gamybos įrenginį ir (arba) energijos kaupimo įrenginį, susitarimas, kuriuo tinklų naudotojas įsipareigoja per nustatytą laikotarpį parengti savo elektros įrenginius prijungti prie elektros tinklų, o elektros tinklų operatorius – per nustatytą laikotarpį prijungti šio asmens elektros įrenginius prie savo valdomų elektros tinklų.
+55. Elektros įrenginių prijungimo prie elektros tinklų ketinimų protokolas (toliau – ketinimų protokolas) – elektros tinklų operatoriaus ir tinklų naudotojo, kuris ketina statyti ar įrengti elektros energijos gamybos įrenginį ir (arba) energijos kaupimo įrenginį arba prie elektros perdavimo tinklo jungiamą vartotojo energetikos įrenginį susitarimas, kuriuo tinklų naudotojas įsipareigoja per nustatytą laikotarpį parengti savo elektros įrenginius prijungti prie elektros tinklų, o elektros tinklų operatorius – per nustatytą laikotarpį prijungti šio asmens elektros įrenginius prie savo valdomų elektros tinklų.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1170](../../pakeitimai/2020/XIII-2900.md), 2022-06-23, paskelbta TAR 2022-07-07, i. k. 2022-14907
+[Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
 
 56. Elektros įrenginių prijungimo prie elektros tinklų taškas (toliau – prijungimo taškas) – elektros tinklų sąsajos vieta, kurioje elektros energijos gamybos įrenginys, jungiamoji elektros linija, elektros energijos skirstomieji tinklai, vartotojo objektas ar kitas elektros tinklų naudotojo įrenginys prijungiamas prie elektros energijos perdavimo tinklų, skirstomųjų tinklų ar kitų elektros tinklų sistemos, kaip nustatyta prijungimo prie elektros tinklų sutartyje. Elektros įrenginių prijungimo prie elektros tinklų taškas nustatomas nuosavybės ribų akte ir, jeigu nenurodyta kitaip, sutampa su šiame akte nustatyta elektros tinklų operatoriaus ir jų naudotojo elektros tinklų nuosavybės riba.
 
@@ -174,7 +175,9 @@ Straipsnio dalies pakeitimai:
 
 62. Energijos kaupimas – elektros energijos galutinio naudojimo elektros energetikos sistemoje atidėjimas vėlesniam laikui, negu ji buvo pagaminta, arba elektros energijos pavertimas kitos formos energija ir tokios energijos laikymas, taip pat vėlesnis tokios energijos pavertimas elektros energija arba naudojimas kaip kito energijos nešiklio.
 
-63. Energijos kaupimo įrenginys – elektros energetikos sistemos įrenginys, kuriame kaupiama energija (įskaitant elektros akumuliatorius, hidroakumuliacines elektrines, kondensatorius, suspausto oro ar vandenilio saugyklas).
+63. Energijos kaupimo įrenginys – elektros energetikos sistemos įrenginys, kuriame kaupiama energija (įskaitant baterijas, hidroakumuliacines elektrines, kondensatorius, suspausto oro ar vandenilio saugyklas).
+Straipsnio dalies pakeitimai:
+[Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
 
 64. Esami elektros energetikos sistemos pajėgumus užtikrinantys įrenginiai (toliau – esami pajėgumus užtikrinantys įrenginiai) – nuosavybės teise ar kitais teisėtais pagrindais valdomi elektros energijos gamybos, energijos kaupimo įrenginiai ir (ar) paklausos telkėjo sutelkti įrenginiai, kurie yra pastatyti ar įrengti, rekonstruojami ar įrengiami iki kvalifikacinės atrankos pradžios ir kurie atitinka šiame įstatyme ir kituose teisės aktuose, reglamentuojančiuose elektros įrenginių įrengimą ir eksploatavimą, nustatytus reikalavimus ir naudojami veiklai, turint reikiamą leidimą ir (ar) atestatą.
 
@@ -455,7 +458,9 @@ Straipsnio punkto numeracijos pakeitimas:
 
 2. Vyriausybė ar jos įgaliota institucija:
 
-1) tvirtina Veiklos elektros energetikos sektoriuje leidimų išdavimo taisykles;
+1) Neteko galios nuo 2025-08-01
+Straipsnio punkto naikinimas:
+[Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
 
 2) vadovaudamasi viešuosius interesus atitinkančių paslaugų lėšų administratoriaus skyrimo tvarka skiria viešuosius interesus atitinkančių paslaugų lėšų administratorių;
 Straipsnio punkto pakeitimai:
@@ -471,7 +476,7 @@ Papildyta straipsnio punktu:
 Papildyta straipsnio punktu:
 [Nr. XIV-627](../../pakeitimai/2020/XIII-2900.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24219
 
-3) atlieka kitas Lietuvos Respublikos įstatymų ir kitų teisės aktų nustatytas funkcijas.
+5) atlieka kitas Lietuvos Respublikos įstatymų ir kitų teisės aktų nustatytas funkcijas.
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-627](../../pakeitimai/2020/XIII-2900.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24219
 
@@ -569,6 +574,10 @@ Straipsnio naikinimas:
 3. Taryba:
 
 1) šio įstatymo nustatytais atvejais išduoda licencijas ir leidimus verstis veikla elektros energetikos sektoriuje;
+
+11) rengia ir tvirtina Veiklos elektros energetikos sektoriuje leidimų išdavimo taisykles;
+Papildyta straipsnio punktu:
+[Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
 
 2) nustato elektros energetikos įmonių technologinius, finansinius ir vadybinius pajėgumus ir jų įvertinimo tvarką;
 
@@ -1005,9 +1014,10 @@ Papildyta straipsnio punktu:
 Papildyta straipsnio punktu:
 [Nr. XIV-1170](../../pakeitimai/2020/XIII-2900.md), 2022-06-23, paskelbta TAR 2022-07-07, i. k. 2022-14907
 
-2. Veiklos elektros energetikos sektoriuje leidimų išdavimo taisykles tvirtina Vyriausybė, vadovaudamasi šiame įstatyme, Energetikos įstatyme ir Atsinaujinančių išteklių energetikos įstatyme nustatytais reikalavimais.
+2. Veiklos elektros energetikos sektoriuje leidimų išdavimo taisykles tvirtina Taryba, vadovaudamasi šiame įstatyme, Energetikos įstatyme ir Atsinaujinančių išteklių energetikos įstatyme nustatytais reikalavimais.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1970](../../pakeitimai/2019/XIII-1970.md), 2019-02-14, paskelbta TAR 2019-02-26, i. k. 2019-03168
+[Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
 
 3. Leidimus, nurodytus šio straipsnio 1 dalies 1–10 punktuose, išduoda, sustabdo jų galiojimą, panaikina galiojimo sustabdymą, panaikina leidimų galiojimą, keičia, tikslina ir leidimais reguliuojamą veiklą prižiūri Taryba.
 Straipsnio dalies pakeitimai:
@@ -1078,7 +1088,9 @@ Straipsnio dalies pakeitimai:
 
 1) kurių pastatytas naujas ar rekonstruotas elektros energetikos objektas yra užbaigtas Statybos įstatyme nustatyta tvarka ir sąlygomis;
 
-2) kurių elektros energijos gamybos ar energijos kaupimo įrenginiai yra išbandyti ir tinkami eksploatuoti;
+2) kurių elektros energijos gamybos ar energijos kaupimo įrenginiai yra išbandyti ir tinkami eksploatuoti, įskaitant ir tuos atvejus, kai nustatoma, kad elektros energijos gamybos ar energijos kaupimo įrenginiai neatitinka techninių reikalavimų, nustatytų bendruosiuose techniniuose reikalavimuose, patvirtintuose Tarybos nutarimu, ir tinklų operatoriaus Pasinaudojimo elektros tinklais tvarkos apraše, tačiau neturi įtakos elektros energetikos sistemos darbo saugumui, stabilumui ir patikimumui, ir asmuo tinklų operatoriams patvirtina, kad elektros energijos gamybos ar energijos kaupimo įrenginiai šiuos reikalavimus atitiks per 12 mėnesių nuo leidimo gaminti elektros energiją ar leidimo generuoti elektros energiją iš energijos kaupimo įrenginių išdavimo dienos, arba, kai statoma hibridinė elektrinė, kol bus pastatyti ar (įrengti) visi hibridinę elektrinę sudarantys įrenginiai. Tokiu atveju tinklų operatorius informuoja asmenį ir Tarybą, kad šie neatitikimai neturi įtakos elektros energetikos sistemos darbo saugumui, stabilumui ir patikimumui. Gamintojo ar energijos kaupimo įrenginių savininko ir tinklų operatoriaus sutarimu 12 mėnesių terminas gali būti pratęstas vieną kartą papildomam 6 mėnesių laikotarpiui. Jeigu per šiame punkte nustatytą laikotarpį, įskaitant galimą jo pratęsimą, elektros energijos gamybos ar energijos kaupimo įrenginiai neatitinka visų nustatytų reikalavimų ir nepateikiama visa apimtimi atlikta ir tinklų operatoriaus patvirtinta elektrinės ir (ar) kaupimo įrenginių bandymų programa, techninės būklės patikrinimo pažyma Tarybos sprendimu panaikinama;
+Straipsnio punkto pakeitimai:
+[Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
 
 3) kurie yra pajėgūs kaupti ar palaikyti rezervinio kuro atsargas, jeigu technologiniai elektros energijos gamybos pajėgumai viršija elektrinę ir (ar) šiluminę 5 MW galią, išskyrus atvejus, kai elektros energija yra gaminama naudojant atsinaujinančius energijos išteklius ir dėl gamybos šaltinių techninių ypatybių nėra galimybės kaupti ar palaikyti tokių energijos išteklių;
 
@@ -1116,6 +1128,10 @@ Straipsnio dalies pakeitimai:
 [Nr. XIII-2201](../../pakeitimai/2019/XIII-2201.md), 2019-06-06, paskelbta TAR 2019-06-17, i. k. 2019-09724
 [Nr. XIV-627](../../pakeitimai/2020/XIII-2900.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24219
 [Nr. XIV-1170](../../pakeitimai/2020/XIII-2900.md), 2022-06-23, paskelbta TAR 2022-07-07, i. k. 2022-14907
+
+101. Šio įstatymo 9 straipsnio 3 dalies 47 punkte nurodytuose Tarybos tvirtinamuose dokumentuose taip pat nustatomi šio straipsnio 9 dalies 2 punkte nurodyti techniniai reikalavimai, neturintys įtakos elektros energetikos sistemos darbo saugumui, stabilumui ir patikimumui.
+Papildyta straipsnio dalimi:
+[Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
 
 11. Taryba, atsižvelgdama į paskirstytosios gamybos ribotą apimtį ir galimą poveikį elektros energetikos sistemos patikimumui, kai elektros energijos gamybos įrenginių, išskyrus elektros energijos iš atsinaujinančių išteklių gamybos įrenginius, įrengtoji galia yra ne didesnė kaip 10 kW, išduoda leidimą plėtoti ir (ar) gaminti elektros energiją Veiklos elektros energetikos sektoriuje leidimų išdavimo taisyklėse numatyta supaprastinta tvarka, jeigu asmuo pateikia prašymą, kuriame pateikiama informacija, patvirtinanti šio straipsnio 9 dalies 2 punkte nurodytus faktus.
 Straipsnio dalies pakeitimai:
@@ -1356,12 +1372,13 @@ Straipsnio dalies pakeitimai:
 [Nr. XIII-3017](../../pakeitimai/2020/XIII-2900.md), 2020-06-04, paskelbta TAR 2020-06-17, i. k. 2020-13234
 [Nr. XIV-1667](../../pakeitimai/2020/XIII-2900.md), 2022-12-13, paskelbta TAR 2022-12-21, i. k. 2022-26105
 
-2. Licencija ar leidimas, išskyrus šio įstatymo 16 straipsnio 1 dalies 7 punkte nurodytą leidimą, išduodami, tikslinami ir keičiami arba rašytinis motyvuotas atsisakymas išduoti, patikslinti ar pakeisti licenciją ar leidimą pateikiamas pareiškėjui ne vėliau kaip per 30 kalendorinių dienų nuo Licencijavimo taisyklėse ir Veiklos elektros energetikos sektoriuje leidimų išdavimo taisyklėse nustatyta tvarka pateikto prašymo bei visų reikalingų ir tinkamai įformintų dokumentų registravimo licencijas ar leidimus išduodančioje institucijoje dienos. Jeigu į tinkamai pateiktą prašymą išduoti, patikslinti ar pakeisti licenciją ar leidimą neatsakoma per šioje dalyje nurodytą terminą, laikoma, kad yra priimtas teigiamas sprendimas dėl licencijos ar leidimo išdavimo, patikslinimo ar pakeitimo.
+2. Licencija ar leidimas, išskyrus šio įstatymo 16 straipsnio 1 dalies 7 ir 8 punktuose nurodytus leidimus ir išduodant šio įstatymo 16 straipsnio 1 dalies 1 punkte nurodytą leidimą atlikus iš atsinaujinančių išteklių elektros energiją gaminančios elektrinės ar elektros energijos gamybos įrenginio modernizavimą, išduodami, tikslinami ir keičiami arba rašytinis motyvuotas atsisakymas išduoti, patikslinti ar pakeisti licenciją ar leidimą pateikiamas pareiškėjui ne vėliau kaip per 30 kalendorinių dienų nuo Licencijavimo taisyklėse ir Veiklos elektros energetikos sektoriuje leidimų išdavimo taisyklėse nustatyta tvarka pateikto prašymo bei visų reikalingų ir tinkamai įformintų dokumentų registravimo licencijas ar leidimus išduodančioje institucijoje dienos. Šio įstatymo 16 straipsnio 1 dalies 1 punkte nurodytas leidimas, atlikus iš atsinaujinančių išteklių elektros energiją gaminančios elektrinės ar elektros energijos gamybos įrenginio modernizavimą, ir šio įstatymo 16 straipsnio 1 dalies 8 punkte nurodytas leidimas išduodami per 20 kalendorinių dienų nuo Veiklos elektros energetikos sektoriuje leidimų išdavimo taisyklėse nustatyta tvarka pateikto prašymo ir visų reikalingų ir tinkamai įformintų dokumentų registravimo leidimus išduodančioje institucijoje dienos. Jeigu į tinkamai pateiktą prašymą išduoti, patikslinti ar pakeisti licenciją ar leidimą neatsakoma per šioje dalyje nurodytą terminą, laikoma, kad yra priimtas teigiamas sprendimas dėl licencijos ar leidimo išdavimo, patikslinimo ar pakeitimo. Šioje dalyje numatyti leidimų išdavimo terminai taikomi planuojant veiklą paspartintos atsinaujinančių išteklių energijos plėtros zonose ir už jų ribų.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-710](../../pakeitimai/2017/XIII-604--2018-01-01.md), 2017-11-07, paskelbta TAR 2017-11-16, i. k. 2017-18145
 [Nr. XIII-3017](../../pakeitimai/2020/XIII-2900.md), 2020-06-04, paskelbta TAR 2020-06-17, i. k. 2020-13234
 [Nr. XIV-1002](../../pakeitimai/2020/XIII-2900.md), 2022-03-31, paskelbta TAR 2022-04-07, i. k. 2022-07251
 [Nr. XIV-1667](../../pakeitimai/2020/XIII-2900.md), 2022-12-13, paskelbta TAR 2022-12-21, i. k. 2022-26105
+[Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
 
 3. Šio straipsnio 2 dalyje nustatyta sąlyga dėl licencijos ar leidimo išdavimo termino netaikoma, kai vyksta teisminiai ginčai su kitais asmenimis dėl licencijuojamos ar leidimais reguliuojamos veiklos sąlygų (teritorijos) ir kai yra prašoma išduoti perdavimo, skirstymo ar visuomeninio tiekimo veiklos licenciją teritorijoje, kurioje jau yra išduota perdavimo, skirstymo ar visuomeninio tiekimo veiklos licencija, ar dėl kitų priežasčių, pateisinamų svarbiais visuomenės interesais, ir pareiškėjas apie tai yra informuotas Licencijavimo taisyklėse ar Veiklos elektros energetikos sektoriuje leidimų išdavimo taisyklėse nustatyta tvarka. Šiuo atveju licencija ar leidimas išduodami arba rašytinis motyvuotas atsisakymas pareiškėjui išduoti licenciją ar leidimą pateikiamas ne vėliau kaip per 30 dienų, pasibaigus atitinkamo teisminio ginčo nagrinėjimui ar nelikus kitų priežasčių, pateisinamų svarbiais visuomenės interesais, dėl kurių buvo atidėtas sprendimo dėl licencijos ar leidimo išdavimo priėmimas.
 Straipsnio dalies pakeitimai:
@@ -1562,7 +1579,15 @@ Straipsnio naikinimas:
 
 1. Gamintojas, pasirašęs šio įstatymo 22 straipsnio 8 dalyje nurodytą ketinimų protokolą, tinklų operatoriui privalo pateikti savo prievolių įvykdymo užtikrinimą, garantuojantį tinklų operatoriui gamintojo įsipareigojimo įvykdymą, ne vėliau kaip per 10 darbo dienų nuo ketinimų protokolo pasirašymo dienos. Nuo ketinimų protokolo pasirašymo momento tinklų operatorius Pasinaudojimo elektros tinklais tvarkos apraše nustatyta tvarka rezervuoja elektros tinklų pralaidumus, reikalingus sutartam elektros energijos gamybos įrenginiuose pagamintam elektros energijos kiekiui persiųsti ir (ar) sutartai elektros energijos galiai patiekti į elektros tinklus, įskaitant atvejus, kai sutariama dėl prijungimo pajėgumų arba eksploatavimo apribojimų. Jeigu gamintojas savo iniciatyva nutraukia pasirašytą ketinimų protokolą arba pasirašo ketinimų protokolą, bet per nustatytą laiką nepateikia savo prievolių įvykdymo užtikrinimo, ketinimų protokolas tinklų operatoriaus nutraukiamas, o gamintojas 6 mėnesiams praranda teisę teikti naują prašymą dėl ketinimų protokolo pasirašymo. Gamintojo prievolių įvykdymo užtikrinimas privalo galioti 30 kalendorinių dienų ilgiau negu ketinimų protokolas. Prievolių įvykdymo užtikrinimo dydis, išskyrus dydį, skirtą gamintojo įsipareigojimo įvykdymui pagal Atsinaujinančių išteklių energetikos įstatymo 22 ir (ar) 221 straipsnius užtikrinti, apskaičiuojamas dauginant numatytą leistinos generuoti galios dydį (kW) iš 50 eurų už 1 kW. Kai prie veikiančios atsinaujinančius išteklius naudojančios elektrinės papildomai numatoma įrengti kitą atsinaujinančius išteklius naudojančią elektrinę ir (ar) kaupimo įrenginį, įrengiant hibridinę elektrinę, prievolių įvykdymo užtikrinimo dydis apskaičiuojamas dauginant numatomos įrengti kitos atsinaujinančius išteklius naudojančios elektrinės ir (ar) kaupimo įrenginio numatytą įrengtosios galios dydį (kW) iš 50 eurų už 1 kW. Prievolių įvykdymo užtikrinimo dydis, skirtas gamintojo įsipareigojimo įvykdymui pagal Atsinaujinančių išteklių energetikos įstatymo 22 ir (ar) 221 straipsnius užtikrinti, apskaičiuojamas dauginant Lietuvos Respublikos teritorinėje jūroje ir (ar) Lietuvos Respublikos išskirtinėje ekonominėje zonoje Baltijos jūroje planuojamos įrengti elektrinės numatomą leistinos generuoti galios dydį (kW) iš 75 eurų už 1 kW. Gamintojas, laimėjęs skatinimo kvotų paskirstymo aukcioną arba jo nelaimėjęs, tačiau Vyriausybės nustatyta tvarka ketinantis toliau tęsti veiklą, ir pratęsęs ketinimų protokolo galiojimo terminą, ne vėliau kaip per 10 darbo dienų nuo šio pratęsimo dienos privalo pateikti pratęstą prievolių įvykdymo užtikrinimą, kuris privalo galioti 30 kalendorinių dienų ilgiau negu ketinimų protokolas. Norint pratęsti leidimo plėtoti elektros energijos gamybos pajėgumus galiojimo terminą, kaip tai nustatyta šio įstatymo 16 straipsnio 6 dalyje, prievolių įvykdymo užtikrinimo dydis padidinamas dydžiu, kuris apskaičiuojamas dauginant numatomą leistinos generuoti galios dydį (kW) iš 50 eurų už 1 kW ir laikotarpio, kuriam norima pratęsti šio leidimo galiojimo terminą, trukmės, išreikštos metais. Įpareigojimas padidinti prievolių įvykdymo užtikrinimo dydį netaikomas, kai leidimo plėtoti elektros energijos gamybos pajėgumus galiojimo terminą siekiama pratęsti valstybės veiksmų ar nenugalimos jėgos aplinkybių buvimo laikotarpiui.
 
+11. Kai gamintojui leidimas gaminti elektros energiją išduodamas taikant šio įstatymo 16 straipsnio 9 dalies 2 punkte nurodytą išimtį dėl elektros energijos gamybos įrenginio atitikties Tarybos nutarimu tvirtinamiems bendriesiems techniniams reikalavimams ir tinklų operatoriaus Pasinaudojimo elektros tinklais tvarkos apraše nustatytiems techniniams reikalavimams, neturintiems įtakos elektros energetikos sistemos darbo saugumui, stabilumui ir patikimumui, gamintojas per 10 darbo dienų nuo tinklų operatoriaus pateiktos informacijos, kad šie neatitikimai neturi įtakos elektros energetikos sistemos darbo saugumui, stabilumui ir patikimumui, tinklų operatoriui privalo pateikti savo prievolių įvykdymo užtikrinimą, garantuojantį tinklų operatoriui gamintojo įsipareigojimo įvykdymą. Prievolių įvykdymo užtikrinimo dydis apskaičiuojamas dauginant numatytą leistinos generuoti galios dydį (kW) iš 50 Eur/kW. Gamintojo prievolių įvykdymo užtikrinimas privalo galioti 30 kalendorinių dienų ilgiau, negu šio įstatymo 16 straipsnio 9 dalies 2 punkte nurodytas terminas atitikti tinklų operatoriaus Pasinaudojimo elektros tinklais tvarkos apraše nustatytus techninius reikalavimus.
+Papildyta straipsnio dalimi:
+[Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
+
 2. Šio straipsnio 1 dalyje nurodytas gamintojo prievolių įvykdymo užtikrinimo dydis gali būti sumažintas Vyriausybės įgaliotos institucijos nustatyta tvarka ir sąlygomis, atsižvelgiant į gamintojo patirtas faktines jo įsipareigojimų įvykdymo išlaidas.
+
+21. Gamintojas turi teisę nepasibaigus ketinimo protokolo galiojimo terminui kreiptis į tinklų operatorių, siekdamas sumažinti ketinimų protokole nurodytą elektrinės ar hibridinės elektrinės leistiną generuoti galią ar įrengtąją galią. Šiuo atveju tinklų operatorius pasinaudoja prievolių įvykdymo užtikrinimo dalimi, kuri apskaičiuojama šio straipsnio 5 dalyje nurodyta tvarka.
+Papildyta straipsnio dalimi:
+[Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
 
 3. Tinklų operatorius, gavęs gamintojo prašymą, atsisako savo teisių pagal gamintojo prievolių įvykdymo užtikrinimą ir grąžina jį šiam gamintojui ar jo prievolių įvykdymo užtikrinimą išdavusiam asmeniui, o šalių teisės ir pareigos pagal ketinimų protokolą pasibaigia, jeigu:
 
@@ -1584,17 +1609,46 @@ Straipsnio naikinimas:
 
 6) gamintojas atsisako leidimo plėtrai ir eksploatacijai;
 
-7) ketinimų protokolas tinklų operatoriaus nutraukiamas, kai gamintojas neįvykdo šio įstatymo 22 straipsnio 9 dalies 3, 5 ir 6 punktuose nustatytų esminių ketinimų protokolo vykdymo sąlygų;
+7) ketinimų protokolas tinklų operatoriaus nutraukiamas, kai gamintojas neįvykdo šio įstatymo 22 straipsnio 9 dalies 5 ir 6 punktuose nustatytų esminių ketinimų protokolo vykdymo sąlygų;
+Straipsnio punkto pakeitimai:
+[Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
 
 8) Taryba Atsinaujinančių išteklių energetikos įstatymo 22 straipsnyje nustatyta tvarka panaikina sprendimą, kuriuo konkurso dalyvis buvo paskelbtas konkurso laimėtoju;
 
 9) gamintojas energetikos sritį reglamentuojančių teisės aktų nustatyta tvarka negauna leidimo plėtoti elektros energijos gamybos pajėgumus;
 
-5. Tinklų operatorius pasinaudoja gamintojo pateikta prievolių įvykdymo užtikrinimo dalimi, kuri yra lygi sumai, apskaičiuojamai 0,041 Eur/kW dauginant iš dienomis išreikšto laikotarpio nuo prievolių įvykdymo užtikrinimo pateikimo dienos iki dienos, kai gamintojas nutraukia ketinimų protokolą arba atsisako leidimo plėtoti elektros energijos gamybos pajėgumus, jeigu gamintojas nutraukia ketinimų protokolą, atsisako leidimo plėtoti elektros energijos gamybos pajėgumus Atsinaujinančių išteklių energetikos įstatymo 20 straipsnio 10 dalyje nustatyta tvarka. Šios nuostatos netaikomos, kai ketinimų protokolas pasirašomas siekiant užtikrinti gamintojo įsipareigojimo įvykdymą pagal Atsinaujinančių išteklių energetikos įstatymo 22 ir (ar) 221 straipsnius.
+10) gamintojas per šio įstatymo 16 straipsnio 9 dalies 2 punkte nurodytą terminą neįvykdė įsipareigojimo atitikti tinklų operatoriaus Pasinaudojimo elektros tinklais tvarkos apraše nustatytų techninių reikalavimų, neturinčių įtakos elektros energetikos sistemos darbo saugumui, stabilumui ir patikimumui.
+Papildyta straipsnio punktu:
+[Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
 
-6. Tinklų operatorius pasinaudoja gamintojo pateikta prievolių įvykdymo užtikrinimo dalimi proporcingai leistinos generuoti galios sumažinimo dydžiui, išskyrus atvejus, kai tokie įsipareigojimai neįvykdomi dėl aplinkybių, kurių šis gamintojas negalėjo kontroliuoti ir numatyti ketinimų protokolo ir (ar) elektrinės prijungimo prie elektros tinklų paslaugos sutarties sudarymo metu ir negalėjo užkirsti kelio šioms aplinkybėms ar jų pasekmėms atsirasti, taip pat dėl įstatymų nustatytų kitų aplinkybių, kai nėra šio gamintojo kaltės, jeigu gamintojas per leidimo plėtoti elektros energijos gamybos pajėgumus galiojimo laikotarpį, įskaitant galimus jo pratęsimus, arba per Atsinaujinančių išteklių energetikos įstatyme numatytą terminą nuo leidimo plėtrai ir eksploatacijai gavimo dienos, įskaitant galimus jo pratęsimus, pastato ar įrengia elektrinę, kurios leistina generuoti galia yra mažesnė arba turi būti sumažinta, kad atitiktų šio įstatymo 201 straipsnio 2 dalyje nustatytą sąlygą, ir sumažinta leistina generuoti galia yra mažesnė, negu nurodyta ketinimų protokole.
+5. Jeigu gamintojas nutraukia ketinimų protokolą, atsisako leidimo plėtoti elektros energijos gamybos pajėgumus Atsinaujinančių išteklių energetikos įstatymo 20 straipsnio 10 dalyje nustatyta tvarka, neįvykdo šio įstatymo 22 straipsnio 9 dalies 3 punkte nustatyto įsipareigojimo arba siekia sumažinti elektrinės leistiną generuoti galią ar hibridinės elektrinės leistiną generuoti galią ar įrengtąją galią, tinklų operatorius, išskyrus atvejus, kai šioje dalyje nurodyti veiksmai įvykdomi dėl aplinkybių, kurių gamintojas negalėjo kontroliuoti ir numatyti ketinimų protokolo ir (ar) elektrinės prijungimo prie elektros tinklų paslaugos sutarties sudarymo metu ir negalėjo užkirsti kelio šioms aplinkybėms ar jų pasekmėms atsirasti, taip pat dėl įstatymų nustatytų kitų aplinkybių, kai nėra šio gamintojo kaltės, pasinaudoja gamintojo pateikta prievolių įvykdymo užtikrinimo dalimi, kuri yra lygi sumai, apskaičiuojamai 0,068 Eur/kW, kai leidimas plėtoti elektros energijos gamybos pajėgumus išduodamas šio įstatymo 16 straipsnio 41 dalies 1 punkte nurodytam laikotarpiui, arba 0,034 Eur/kW, kai leidimas plėtoti elektros energijos gamybos pajėgumus išduodamas šio įstatymo 16 straipsnio 41 dalies 2 punkte nurodytam laikotarpiui, dauginant iš dienomis išreikšto laikotarpio nuo prievolių įvykdymo užtikrinimo pateikimo dienos iki dienos, kai:
 
-7. Tinklų operatorius pasinaudoja gamintojo pateiktu prievolių įvykdymo užtikrinimu, proporcingai nepastatytai ar neįrengtai hibridinės elektrinės įrengtajai galiai, išskyrus atvejus, kai tokie įsipareigojimai neįvykdomi dėl aplinkybių, kurių šis gamintojas negalėjo kontroliuoti ir numatyti ketinimų protokolo ir (ar) elektrinės prijungimo prie elektros tinklų paslaugos sutarties sudarymo metu ir negalėjo užkirsti kelio šioms aplinkybėms ar jų pasekmėms atsirasti, taip pat dėl įstatymų nustatytų kitų aplinkybių, kai nėra šio gamintojo kaltės, jeigu:
+1) gamintojas nutraukia ketinimų protokolą;
+
+2) gamintojas atsisako leidimo plėtoti elektros energijos gamybos pajėgumus;
+
+3) baigiasi šio įstatymo 22 straipsnio 9 dalies 3 punkte nurodytas terminas;
+
+4) gamintojas pateikia prašymą sumažinti elektrinės leistiną generuoti galią ar hibridinės elektrinės leistiną generuoti galią ar įrengtąją galią, kai nesikeičia gamintojo planuojamiems įrenginiams prijungti suteiktas šio įstatymo 31 straipsnio 21 dalyje arba šio įstatymo 39 straipsnio 21 dalyje arba Pasinaudojimo elektros tinklais tvarkos apraše nurodytas elektros tinklo pralaidumų prioritetas.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
+
+6. Šio straipsnio 5 dalies nuostatos netaikomos, kai ketinimų protokolas pasirašomas siekiant užtikrinti gamintojo įsipareigojimo įvykdymą pagal Atsinaujinančių išteklių energetikos įstatymo 22 ir (ar) 221 straipsnius.
+Papildyta straipsnio dalimi:
+[Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
+
+7. Tuo atveju, kai tinklų operatorius pasinaudoja gamintojo, siekiančio sumažinti elektrinės leistiną generuoti galią ar hibridinės elektrinės leistiną generuoti galią ar įrengtąją galią, pateikta prievolių įvykdymo užtikrinimo dalimi, vertinama tik sumažinta leistina generuoti galia ar įrengtoji galia.
+Papildyta straipsnio dalimi:
+[Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
+
+8. Tinklų operatorius pasinaudoja gamintojo pateikta prievolių įvykdymo užtikrinimo dalimi proporcingai leistinos generuoti galios sumažinimo dydžiui, išskyrus atvejus, kai tokie įsipareigojimai neįvykdomi dėl aplinkybių, kurių šis gamintojas negalėjo kontroliuoti ir numatyti ketinimų protokolo ir (ar) elektrinės prijungimo prie elektros tinklų paslaugos sutarties sudarymo metu ir negalėjo užkirsti kelio šioms aplinkybėms ar jų pasekmėms atsirasti, taip pat dėl įstatymų nustatytų kitų aplinkybių, kai nėra šio gamintojo kaltės, jeigu gamintojas per leidimo plėtoti elektros energijos gamybos pajėgumus galiojimo laikotarpį, įskaitant galimus jo pratęsimus, arba per Atsinaujinančių išteklių energetikos įstatyme numatytą terminą nuo leidimo plėtrai ir eksploatacijai gavimo dienos, įskaitant galimus jo pratęsimus, pastato ar įrengia elektrinę, kurios leistina generuoti galia yra mažesnė arba turi būti sumažinta, kad atitiktų šio įstatymo 201 straipsnio 2 dalyje nustatytą sąlygą, ir sumažinta leistina generuoti galia yra mažesnė, negu nurodyta ketinimų protokole.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
+
+9. Tinklų operatorius pasinaudoja gamintojo pateiktu prievolių įvykdymo užtikrinimu, proporcingai nepastatytai ar neįrengtai hibridinės elektrinės įrengtajai galiai, išskyrus atvejus, kai tokie įsipareigojimai neįvykdomi dėl aplinkybių, kurių šis gamintojas negalėjo kontroliuoti ir numatyti ketinimų protokolo ir (ar) elektrinės prijungimo prie elektros tinklų paslaugos sutarties sudarymo metu ir negalėjo užkirsti kelio šioms aplinkybėms ar jų pasekmėms atsirasti, taip pat dėl įstatymų nustatytų kitų aplinkybių, kai nėra šio gamintojo kaltės, jeigu:
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
 
 1) gamintojas pastato ne visas hibridinę elektrinę sudarančias elektrines arba ne visas hibridinę elektrinę sudarančias elektrines ir ne visus energijos kaupimo įrenginius ir gamintojo planuojamiems įrenginiams prijungti nebuvo suteiktas aukštesnis negu šio įstatymo 31 straipsnio 21 dalyje arba šio įstatymo 39 straipsnio 21 dalyje nurodytas elektros tinklo pralaidumų prioritetas;
 
@@ -1602,9 +1656,13 @@ Straipsnio naikinimas:
 
 3) gamintojas pastato ar įrengia mažesnės įrengtosios galios, negu nurodyta ketinimų protokole, hibridinę elektrinę sudarančią elektrinę ir (ar) energijos kaupimo įrenginį, kai ketinimų protokole nurodyta hibridinės elektrinės leistina generuoti galia nesikeičia, išskyrus šio straipsnio 4 dalies 3 punkte nurodytą atvejį.
 
-8. Kai yra šio straipsnio 4, 6 ir 7 dalyse nurodytos aplinkybės, dėl kurių tinklų operatorius nepasinaudoja visu prievolių įvykdymo užtikrinimu ar jo dalimi, gamintojas pateikia tinklų operatoriui tai įrodančius dokumentus, o tinklų operatorius įvertina pateiktus dokumentus ir priima sprendimą dėl pateikto prievolių įvykdymo užtikrinimo grąžinimo.
+10. Kai yra šio straipsnio 4, 8 ir 9 dalyse nurodytos aplinkybės, dėl kurių tinklų operatorius nepasinaudoja visu prievolių įvykdymo užtikrinimu ar jo dalimi, gamintojas pateikia tinklų operatoriui tai įrodančius dokumentus, o tinklų operatorius įvertina pateiktus dokumentus ir priima sprendimą dėl pateikto prievolių įvykdymo užtikrinimo grąžinimo.
+Straipsnio dalies pakeitimai:
+[Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
 
-9. Pagal gamintojo pateiktą prievolių įvykdymo užtikrinimą tinklų operatoriaus gautos lėšos, išskyrus atvejus, kai prievolių įvykdymo užtikrinimas pateikiamas siekiant dalyvauti Atsinaujinančių išteklių energetikos įstatymo 22 ir (ar) 221 straipsniuose nurodytuose konkursuose, įvertinamos nustatant skirstymo ir perdavimo tiekimo paslaugų kainų viršutines ribas.
+11. Pagal gamintojo pateiktą prievolių įvykdymo užtikrinimą tinklų operatoriaus gautos lėšos, išskyrus atvejus, kai prievolių įvykdymo užtikrinimas pateikiamas siekiant dalyvauti Atsinaujinančių išteklių energetikos įstatymo 22 ir (ar) 221 straipsniuose nurodytuose konkursuose, įvertinamos nustatant skirstymo ir perdavimo tiekimo paslaugų kainų viršutines ribas.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
 
 Straipsnio pakeitimai:
 [Nr. XIV-1002](../../pakeitimai/2020/XIII-2900.md), 2022-03-31, paskelbta TAR 2022-04-07, i. k. 2022-07251
@@ -1688,17 +1746,23 @@ Straipsnio punkto pakeitimai:
 
 4) tinklų operatoriaus įsipareigojimas išduoti prijungimo sąlygas per ne ilgesnį kaip vieno mėnesio laikotarpį nuo gamintojo teisės aktų reikalavimus atitinkančio prašymo išduoti šias sąlygas pateikimo dienos;
 
-5) gamintojo įsipareigojimas per 9 mėnesius nuo prijungimo sąlygų išdavimo tinklų operatoriui pateikti techninį projektą, kai toks projektas yra privalomas. Tinklų operatorius visas savo pastabas dėl gamintojo pateikto techninio projekto pateikia per ne ilgesnį kaip vieno mėnesio laikotarpį. Gamintojas per ne ilgesnį kaip vieno mėnesio laikotarpį įvertina pateiktas pastabas ir pateikia tinklų operatoriui patikslintą techninį projektą. Patikslintą techninį projektą tinklų operatorius turi suderinti per ne ilgesnį kaip 15 kalendorinių dienų laikotarpį. Šiame punkte nustatytas reikalavimas pateikti techninį projektą tinklų operatoriui per 9 mėnesius nuo prijungimo sąlygų išdavimo netaikomas, kai šio įsipareigojimo gamintojas negali įvykdyti dėl valstybės, kitų asmenų veiksmų ir (ar) neveikimo ar nenugalimos jėgos aplinkybių. Kai yra šiame punkte nurodytos aplinkybės, gamintojas pateikia tinklų operatoriui tai įrodančius dokumentus, o tinklų operatorius įvertina pateiktus dokumentus ir priima sprendimą dėl termino pratęsimo laikotarpiui, kuris negali būti ilgesnis negu nurodytų aplinkybių buvimo laikotarpis;
+5) gamintojo įsipareigojimas per 9 mėnesius nuo prijungimo sąlygų išdavimo gauti statybą leidžiančius dokumentus tinklų operatoriaus tinklo daliai, kai tokie dokumentai yra privalomi vadovaujantis šio įstatymo 75 straipsnio 1 ir 2 dalimis ir Statybos įstatymu, arba pateikti skirstomųjų tinklų operatoriui kilnojamųjų elektros energetikos objektų ir įrenginių įrengimo projektą tinklų operatoriaus tinklo daliai, jeigu toks projektas yra privalomas vadovaujantis Elektros įrenginių įrengimo bendrosiomis taisyklėmis;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-2397](../../pakeitimai/2020/XIII-2900.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25913
+[Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
 
-6) gamintojo įsipareigojimas turėti statybą leidžiantį dokumentą, jeigu toks dokumentas yra reikalingas, ne vėliau kaip likus 12 mėnesių iki leidimo plėtoti elektros energijos gamybos pajėgumus galiojimo pabaigos, įskaitant atvejus, kai leidimo galiojimas yra pratęstas, kai statomi ar įrengiami elektros energijos gamybos įrenginiai, kuriems išduotas šio įstatymo 16 straipsnio 41 dalies 1 punkte nurodytas leidimas plėtoti elektros energijos gamybos pajėgumus, arba ne vėliau kaip likus 24 mėnesiams iki leidimo plėtoti elektros energijos gamybos pajėgumus galiojimo pabaigos, įskaitant atvejus, kai leidimo galiojimas yra pratęstas, kai statomi ar įrengiami elektros energijos gamybos įrenginiai, kuriems išduotas šio įstatymo 16 straipsnio 41 dalies 2 punkte nurodytas leidimas plėtoti elektros energijos gamybos pajėgumus;
+6) gamintojo įsipareigojimas tinklų operatoriui pateikti tinklų operatoriaus tinklo dalies techninį darbo projektą, jeigu toks projektas yra reikalingas vadovaujantis šio įstatymo 75 straipsnio 1 ir 2 dalimis ir Statybos įstatymu, ne vėliau kaip likus 12 mėnesių iki leidimo plėtoti elektros energijos gamybos pajėgumus galiojimo pabaigos, įskaitant atvejus, kai leidimo galiojimas yra pratęstas, kai statomi ar įrengiami elektros energijos gamybos įrenginiai, kuriems išduotas šio įstatymo 16 straipsnio 41 dalies 1 punkte nurodytas leidimas plėtoti elektros energijos gamybos pajėgumus, arba ne vėliau kaip likus 24 mėnesiams iki leidimo plėtoti elektros energijos gamybos pajėgumus galiojimo pabaigos, įskaitant atvejus, kai leidimo galiojimas yra pratęstas, kai statomi ar įrengiami elektros energijos gamybos įrenginiai, kuriems išduotas šio įstatymo 16 straipsnio 41 dalies 2 punkte nurodytas leidimas plėtoti elektros energijos gamybos pajėgumus;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-2397](../../pakeitimai/2020/XIII-2900.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25913
+[Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
 
-7) tinklų operatoriaus įsipareigojimas per ne ilgesnį kaip 15 kalendorinių dienų laikotarpį nuo tinklų operatoriaus patvirtinimo apie su tinklų operatoriumi suderintą techninį projektą pateikimo dienos arba per ne ilgesnį kaip 15 kalendorinių dienų laikotarpį nuo ketinimų protokolo pasirašymo dienos, jeigu toks techninis projektas planuojamai statyti elektrinei yra neprivalomas, parengti elektrinės prijungimo prie elektros tinklų paslaugos sutarties projektą;
+7) tinklų operatoriaus įsipareigojimas per ne ilgesnį kaip 10 darbo dienų laikotarpį nuo gamintojo prašymo sudaryti elektrinės prijungimo prie elektros tinklų paslaugos sutartį gavimo dienos parengti elektrinės prijungimo prie elektros tinklų paslaugos sutartį, ją pasirašyti ir pateikti gamintojui;
+Straipsnio punkto pakeitimai:
+[Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
 
-8) gamintojo įsipareigojimas per 15 kalendorinių dienų nuo dienos, kai tinklų operatorius pateikia elektrinės prijungimo prie elektros tinklų paslaugos sutarties projektą, atitinkantį suderintą techninį projektą, arba elektros tinklų operatoriaus išduotas prijungimo sąlygas, jeigu techninis projektas planuojamai statyti elektrinei yra neprivalomas, pasirašyti prijungimo prie elektros tinklų paslaugos sutartį;
+8) gamintojo įsipareigojimas per 5 darbo dienas nuo dienos, kai tinklų operatorius pateikia elektrinės prijungimo prie elektros tinklų paslaugos sutartį, atitinkančią tinklų operatoriaus tinklo dalies techninį darbo projektą arba kilnojamųjų elektros energetikos objektų ir įrenginių įrengimo projektą tinklų operatoriaus tinklo daliai, kuriam pritarė tinklų operatorius, arba elektros tinklų operatoriaus išduotas prijungimo sąlygas, jeigu šie projektai planuojamai statyti elektrinei yra neprivalomi, pasirašyti prijungimo prie elektros tinklų paslaugos sutartį;
+Straipsnio punkto pakeitimai:
+[Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
 
 9) gamintojo įsipareigojimas elektrinės prijungimo prie elektros tinklų paslaugos sutartyje nustatyta tvarka apmokėti elektrinės prijungimo išlaidas per 10 kalendorinių dienų nuo prijungimo prie elektros tinklų paslaugos sutarties pasirašymo;
 
@@ -1706,22 +1770,42 @@ Straipsnio punkto pakeitimai:
 
 11) gamintojo prievolių įvykdymo užtikrinimo dydis, jo pateikimo ir panaudojimo sąlygos ir tvarka;
 
-12) teritorija, kurioje gamintojas ketina plėtoti elektros energijos iš atsinaujinančių energijos išteklių elektrinę. Gamintojas privalo pateikti operatoriui dokumentus, pagrindžiančius, kad žemės sklypo plotas pakankamas siekiamos įrengtosios galios ir (ar) kitų techninių parametrų ir technologijos elektrinei plėtoti. Teritorijos vertinimo kriterijai nustatomi tinklų operatoriaus Pasinaudojimo tinklais tvarkos apraše;
+12) teritorija, kurioje gamintojas ketina plėtoti elektros energijos iš atsinaujinančių energijos išteklių elektrinę. Gamintojas privalo pateikti operatoriui patvirtinimą, kad žemės sklypo plotas pakankamas siekiamos įrengtosios galios ir (ar) kitų techninių parametrų ir technologijos elektrinei plėtoti. Pasinaudojimo elektros tinklais tvarkos apraše nustatoma pavyzdinė patvirtinimo forma;
+Straipsnio punkto pakeitimai:
+[Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
 
-13) savivaldybės, kurioje numatoma statyti ar įrengti elektrinę, administracijos patvirtinimas, kad planuojamos plėtoti elektrinės įrengimas ar statyba yra galimi. Savivaldybės administracija patvirtinimą gamintojui ir tinklų operatoriui privalo pateikti per 10 darbo dienų nuo gamintojo prašymo gavimo dienos. Jeigu per 10 darbo dienų savivaldybės administracija nepateikia patvirtinimo ar argumentuoto prieštaravimo, laikoma, kad planuojamos plėtoti elektrinės įrengimas ar statyba yra galimi;
+13) savivaldybės, kurioje numatoma statyti ar įrengti elektrinę, mero patvirtinimas, kad planuojamos plėtoti elektrinės įrengimas ar statyba, vadovaujantis galiojančių teritorijų planavimo dokumentų sprendiniais, teritorijų planavimą reglamentuojančiais teisės aktais, saugomų teritorijų nuostatais, yra galimi. Savivaldybės meras patvirtinimą gamintojui ir tinklų operatoriui privalo pateikti per 10 darbo dienų nuo gamintojo prašymo gavimo dienos. Jeigu per šį terminą savivaldybės meras nepateikia patvirtinimo ar argumentuoto prieštaravimo, laikoma, kad planuojamos plėtoti elektrinės įrengimas ar statyba yra galimi;
+Straipsnio punkto pakeitimai:
+[Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
 
 14) Lietuvos kariuomenės patvirtinimas, kad teritorijose, kuriose, atsižvelgiant į nacionalinio saugumo reikalavimus, netaikomi apribojimai projektuoti ir statyti vėjo elektrines arba yra apribojimai projektuoti ir statyti vėjo elektrines, tačiau planuojamų statyti vėjo elektrinių keliamų trukdžių nacionaliniam saugumui užtikrinti galima išvengti panaudojant papildomas priemones, kaip tai numatyta Atsinaujinančių išteklių energetikos įstatyme.
 
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1170](../../pakeitimai/2020/XIII-2900.md), 2022-06-23, paskelbta TAR 2022-07-07, i. k. 2022-14907
 
-91.Tinklų operatorius privalo per 5 darbo dienas nuo šio straipsnio 8 dalyje nurodyto prašymo pateikimo dienos su gamintoju, siekiančiu dalyvauti Atsinaujinančių išteklių energetikos įstatymo 22 ir (ar) 221 straipsniuose nurodytuose konkursuose, pasirašyti ketinimų protokolą. Ketinimų protokole, kurį pasirašo gamintojai, siekiantys dalyvauti Atsinaujinančių išteklių energetikos įstatymo 22 ir (ar) 221 straipsniuose nurodytuose konkursuose, privalo būti nurodyta:
+91. Tinklų operatorius savo pastabas dėl pagal šio straipsnio 9 dalies 5 punktą gamintojo pateikto kilnojamųjų elektros energetikos objektų ir įrenginių įrengimo projekto tinklų operatoriaus tinklo daliai arba dėl pagal šio straipsnio 9 dalies 6 punktą gamintojo pateikto tinklų operatoriaus tinklo daliai techninio darbo projekto pateikia per ne ilgesnį kaip 20 darbo dienų laikotarpį. Gamintojas per ne ilgesnį kaip 20 darbo dienų laikotarpį įvertina pateiktas pastabas ir pateikia tinklų operatoriui patikslintą kilnojamųjų elektros energetikos objektų ir įrenginių įrengimo projektą tinklų operatoriaus tinklo daliai arba tinklų operatoriaus tinklo dalies techninį darbo projektą. Patikslintam kilnojamųjų elektros energetikos objektų ir įrenginių įrengimo projektui tinklų operatoriaus tinklo daliai arba tinklų operatoriaus tinklo dalies techniniam darbo projektui tinklų operatorius turi pritarti per ne ilgesnį kaip 10 darbo dienų laikotarpį nuo gamintojo Statybos įstatymą ir jo įgyvendinamuosius teisės aktus ar Elektros įrenginių įrengimo bendrąsias taisykles atitinkančių kilnojamųjų elektros energetikos objektų ir įrenginių įrengimo projekto tinklų operatoriaus tinklo daliai arba tinklų operatoriaus tinklo dalies techninio darbo projekto pateikimo dienos. Reikalavimas pateikti kilnojamųjų elektros energetikos objektų ir įrenginių įrengimo projektą tinklų operatoriaus tinklo daliai iki šio straipsnio 9 dalies 5 punkte nurodyto termino arba tinklų operatoriaus tinklo dalies techninį darbo projektą iki šio straipsnio 9 dalies 6 punkte nustatyto termino arba reikalavimas pateikti kilnojamųjų elektros energetikos objektų ir įrenginių įrengimo projektą tinklų operatoriaus tinklo daliai arba tinklų operatoriaus tinklo dalies techninį darbo projektą per 20 darbo dienų nuo tinklų operatoriaus pastabų gavimo dienos netaikomas, kai šio įsipareigojimo gamintojas negali įvykdyti dėl valstybės, kitų asmenų veiksmų ir (ar) neveikimo ar nenugalimos jėgos (force majeure) aplinkybių. Kai yra valstybės, kitų asmenų veiksmų ir (ar) neveikimo ar nenugalimos jėgos (force majeure) aplinkybės, gamintojas pateikia tinklų operatoriui tai įrodančius dokumentus. Tinklų operatorius įvertina pateiktus dokumentus ir priima sprendimą dėl termino pratęsimo laikotarpiui, kuris negali būti ilgesnis negu nurodytų aplinkybių buvimo laikotarpis.
+Papildyta straipsnio dalimi:
+[Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
+
+92. Gamintojo prašymas sudaryti elektrinės prijungimo prie elektros tinklų paslaugos sutartį tinklų operatoriui gali būti pateiktas tik gavus tinklų operatoriaus išvadą, kad techninio darbo projekto sprendiniai atitinka prijungimo sąlygose nustatytus reikalavimus arba tinklų operatoriui pritarus kilnojamųjų elektros energetikos objektų ir įrenginių įrengimo projektui tinklų operatoriaus tinklo daliai.
+Papildyta straipsnio dalimi:
+[Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
+
+93. Kai gamintojas pageidauja įrengti, statyti ir (ar) rekonstruoti tinklų operatoriui priklausančius energetikos objektus ir organizuoti jų įrengimą, statybą ir (ar) rekonstravimą, gamintojo prašyme sudaryti elektrinės prijungimo prie elektros tinklų paslaugos sutartį privalo būti nurodytas gamintojo pasirinktas Statybos įstatyme, Elektros įrenginių įrengimo bendrosiose taisyklėse ir (ar) elektros įrenginių prijungimą prie elektros tinklų reglamentuojančiuose teisės aktuose nustatytus reikalavimus atitinkantis rangovas, įrengsiantis, pastatysiantis ar rekonstruosiantis tinklų operatoriui priklausančius energetikos objektus. Į šio straipsnio 9 dalies 7 punkte nurodytą 10 darbo dienų laikotarpį, per kurį tinklų operatorius turi pasirašyti elektrinės prijungimo prie elektros tinklų paslaugos sutartį, neįskaičiuojama patikros dėl gamintojo pasirinkto rangovo atitikties nacionalinio saugumo interesams ir kvalifikaciniams reikalavimams trukmė.
+Papildyta straipsnio dalimi:
+[Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
+
+94.Tinklų operatorius privalo per 5 darbo dienas nuo šio straipsnio 8 dalyje nurodyto prašymo pateikimo dienos su gamintoju, siekiančiu dalyvauti Atsinaujinančių išteklių energetikos įstatymo 22 ir (ar) 221 straipsniuose nurodytuose konkursuose, pasirašyti ketinimų protokolą. Ketinimų protokole, kurį pasirašo gamintojai, siekiantys dalyvauti Atsinaujinančių išteklių energetikos įstatymo 22 ir (ar) 221 straipsniuose nurodytuose konkursuose, privalo būti nurodyta:
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
 
 1) šio straipsnio 9 dalies 1, 2, 4 ir 7–11 punktuose nurodyti reikalavimai;
 
 2) gamintojo įsipareigojimas per Valstybinės energetikos reguliavimo tarybos nustatytą konkurso dalyvių registracijos terminą pateikti Konkursų organizavimo ir leidimų išdavimo tvarkos apraše nurodytus dokumentus dėl dalyvavimo Atsinaujinančių išteklių energetikos įstatymo 22 ir (ar) 221 straipsniuose nurodytuose konkursuose;
 
-3) gamintojo įsipareigojimas iki statybą leidžiančio dokumento išdavimo tinklų operatoriui pateikti techninį projektą, kai toks projektas yra privalomas. Tinklų operatorius visas savo pastabas dėl gamintojo pateikto techninio projekto pateikia per ne ilgesnį kaip vieno mėnesio laikotarpį. Gamintojas per ne ilgesnį kaip vieno mėnesio laikotarpį įvertina pateiktas pastabas ir pateikia tinklų operatoriui patikslintą techninį projektą. Patikslintą techninį projektą tinklų operatorius turi suderinti per ne ilgesnį kaip 15 kalendorinių dienų laikotarpį;
+3) gamintojo įsipareigojimas pateikti tinklų operatoriaus tinklo dalies projektinius pasiūlymus, kai tokie pasiūlymai yra privalomi vadovaujantis Statybos įstatymu, gauti tinklų operatoriaus dalies statybą leidžiantį dokumentą ir parengti bei su tinklų operatoriumi suderinti tinklų operatoriaus dalies techninį darbo projektą, atitinkantį prijungimo sąlygas ir tinklų operatoriaus suderintus projektinius pasiūlymus, jeigu toks techninis darbo projektas yra privalomas vadovaujantis Statybos įstatymu. Tinklų operatorius savo pastabas dėl gamintojo pateiktų tinklų operatoriaus tinklo dalies projektinių pasiūlymų ar tinklų operatoriaus dalies techninio darbo projekto pateikia per ne ilgesnį kaip 20 darbo dienų laikotarpį. Gamintojas per ne ilgesnį kaip 20 darbo dienų laikotarpį įvertina pateiktas pastabas ir pateikia tinklų operatoriui patikslintus tinklų operatoriaus tinklo dalies projektinius pasiūlymus ar operatoriaus dalies techninį darbo projektą. Patikslintus tinklų operatoriaus tinklo dalies projektinius pasiūlymus ar patikslintą tinklų operatoriaus dalies techninį darbo projektą tinklų operatorius turi suderinti per ne ilgesnį kaip 10 darbo dienų laikotarpį nuo projektinių pasiūlymų ar techninio darbo projekto, atitinkančio Statybos įstatymą, pateikimo tinklų operatoriui dienos;
+Straipsnio punkto pakeitimai:
+[Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
 
 4) gamintojo įsipareigojimas gauti statybą leidžiantį dokumentą per Atsinaujinančių išteklių energetikos įstatymo 22 ar 221 straipsnyje nustatytą terminą;
 
@@ -1735,24 +1819,32 @@ Papildyta straipsnio dalimi:
 [Nr. XIV-1170](../../pakeitimai/2020/XIII-2900.md), 2022-06-23, paskelbta TAR 2022-07-07, i. k. 2022-14907
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-1700](../../pakeitimai/2020/XIII-2900.md), 2022-12-20, paskelbta TAR 2022-12-29, i. k. 2022-27273
+[Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
 
-93. Šio straipsnio 9 dalies 3, 5 ir 6 punktuose nustatytos sąlygos yra esminės ketinimų protokolo vykdymo sąlygos. Jeigu gamintojas neįvykdo šių esminių ketinimų protokolo vykdymo sąlygų, tinklų operatorius nutraukia ketinimų protokolą, apie tai informuoja Tarybą, kuri panaikina gamintojui išduoto leidimo plėtoti elektros energijos gamybos pajėgumus galiojimą
+96. Jeigu gamintojas neįvykdo šio straipsnio 9 dalies 3, 5 ir 6 punktuose nustatytų ketinimų protokolo vykdymo sąlygų, tinklų operatorius nutraukia ketinimų protokolą ir, kai leidimas plėtoti elektros energijos gamybos pajėgumus yra išduotas, apie tai informuoja Tarybą, kuri panaikina gamintojui išduoto leidimo plėtoti elektros energijos gamybos pajėgumus galiojimą.
 Papildyta straipsnio dalimi:
 [Nr. XIV-1170](../../pakeitimai/2020/XIII-2900.md), 2022-06-23, paskelbta TAR 2022-07-07, i. k. 2022-14907
+Straipsnio dalies pakeitimai:
+[Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-1700](../../pakeitimai/2020/XIII-2900.md), 2022-12-20, paskelbta TAR 2022-12-29, i. k. 2022-27273
+[Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
 
-94. Gamintojas, kurio gamybos įrenginių prijungimo taške planuojama leistina generuoti galia yra ne mažesnė kaip 6 MW, tinklų operatoriui pateiktame prašyme pasirašyti ketinimų protokolą kartu privalo pateikti informaciją apie su juridiniu asmeniu, kai gamintojas yra juridinis asmuo, susijusius asmenis, tai yra fizinius ir juridinius asmenis, kurie tiesiogiai ar netiesiogiai (per juridinį asmenį, kuriame valdo ne mažiau kaip 25 procentus akcijų (teisių, pajų), suteikiančių teisę balsuoti juridinio asmens dalyvių susirinkime) valdo daugiau kaip 25 procentus juridinio asmens akcijų (teisių, pajų), suteikiančių teisę balsuoti šio juridinio asmens dalyvių susirinkime. Jeigu ketinimų protokolo galiojimo laikotarpiu keičiasi su juridiniu asmeniu susiję asmenys, gamintojas privalo pateikti tinklų operatoriui informaciją apie su juridiniu asmeniu susijusių asmenų pasikeitimus. Šios dalies nuostata netaikoma gamintojui, siekiančiam dalyvauti Atsinaujinančių išteklių energetikos įstatymo 22 ir (ar) 221 straipsniuose nurodytuose konkursuose.
+97. Gamintojas, kurio gamybos įrenginių prijungimo taške planuojama leistina generuoti galia yra ne mažesnė kaip 6 MW, tinklų operatoriui pateiktame prašyme pasirašyti ketinimų protokolą kartu privalo pateikti informaciją apie su juridiniu asmeniu, kai gamintojas yra juridinis asmuo, susijusius asmenis, tai yra fizinius ir juridinius asmenis, kurie tiesiogiai ar netiesiogiai (per juridinį asmenį, kuriame valdo ne mažiau kaip 25 procentus akcijų (teisių, pajų), suteikiančių teisę balsuoti juridinio asmens dalyvių susirinkime) valdo daugiau kaip 25 procentus juridinio asmens akcijų (teisių, pajų), suteikiančių teisę balsuoti šio juridinio asmens dalyvių susirinkime. Jeigu ketinimų protokolo galiojimo laikotarpiu keičiasi su juridiniu asmeniu susiję asmenys, gamintojas privalo pateikti tinklų operatoriui informaciją apie su juridiniu asmeniu susijusių asmenų pasikeitimus. Šios dalies nuostata netaikoma gamintojui, siekiančiam dalyvauti Atsinaujinančių išteklių energetikos įstatymo 22 ir (ar) 221 straipsniuose nurodytuose konkursuose.
 Papildyta straipsnio dalimi:
 [Nr. XIV-1170](../../pakeitimai/2020/XIII-2900.md), 2022-06-23, paskelbta TAR 2022-07-07, i. k. 2022-14907
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1700](../../pakeitimai/2020/XIII-2900.md), 2022-12-20, paskelbta TAR 2022-12-29, i. k. 2022-27273
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
 
-95. Gamintojas, gavęs leidimą plėtoti elektros energijos gamybos pajėgumus, ne rečiau kaip kas ketvirtį tinklų operatoriui teikia informaciją, įrodančią, kad jis vykdo šiame leidime nurodytą veiklą ir ši veikla nebuvo nutrūkusi ilgiau kaip 12 mėnesių. Tinklo operatoriui kilus įtarimų, kad gamintojo leidime plėtoti elektros energijos gamybos pajėgumus nurodyta veikla buvo nutrūkusi ilgiau kaip 12 mėnesių, jis informuoja Tarybą. Taryba, įvertinusi tinklų operatoriaus pateiktą informaciją, priima sprendimą dėl išduoto leidimo plėtoti elektros energijos gamybos pajėgumus panaikinimo. Šios dalies nuostata netaikoma gamintojui, siekiančiam dalyvauti Atsinaujinančių išteklių energetikos įstatymo 22 ir (ar) 221 straipsniuose nurodytuose konkursuose.
+98. Gamintojas, gavęs leidimą plėtoti elektros energijos gamybos pajėgumus, ne rečiau kaip kas ketvirtį tinklų operatoriui teikia informaciją, įrodančią, kad jis vykdo šiame leidime nurodytą veiklą ir ši veikla nebuvo nutrūkusi ilgiau kaip 12 mėnesių. Tinklo operatoriui kilus įtarimų, kad gamintojo leidime plėtoti elektros energijos gamybos pajėgumus nurodyta veikla buvo nutrūkusi ilgiau kaip 12 mėnesių, jis informuoja Tarybą. Taryba, įvertinusi tinklų operatoriaus pateiktą informaciją, priima sprendimą dėl išduoto leidimo plėtoti elektros energijos gamybos pajėgumus panaikinimo. Šios dalies nuostata netaikoma gamintojui, siekiančiam dalyvauti Atsinaujinančių išteklių energetikos įstatymo 22 ir (ar) 221 straipsniuose nurodytuose konkursuose.
 Papildyta straipsnio dalimi:
 [Nr. XIV-1170](../../pakeitimai/2020/XIII-2900.md), 2022-06-23, paskelbta TAR 2022-07-07, i. k. 2022-14907
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1700](../../pakeitimai/2020/XIII-2900.md), 2022-12-20, paskelbta TAR 2022-12-29, i. k. 2022-27273
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
 
 10. Šio straipsnio 9 dalies 2 punkte nurodytas terminas pratęsiamas dėl šioje dalyje nurodytų priežasčių, tačiau laikotarpis, kuriam pratęsiamas nurodytas terminas, neturi viršyti leidimo plėtoti elektros energijos gamybos pajėgumus galiojimo termino:
 
@@ -1767,12 +1859,13 @@ Straipsnio punkto pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XIII-1891](../../pakeitimai/2018/XIII-1456--2019-01-01.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21884
 
-11. Ketinimų protokolo pavyzdinė forma ir šio straipsnio 9 dalies 13 punkte numatyto savivaldybės administracijos patvirtinimo forma nustatomos tinklų operatoriaus Pasinaudojimo elektros tinklais tvarkos apraše.
+11. Ketinimų protokolo pavyzdinė forma ir šio straipsnio 9 dalies 13 punkte numatyto savivaldybės mero patvirtinimo forma nustatomos tinklų operatoriaus Pasinaudojimo elektros tinklais tvarkos apraše.
 Papildyta straipsnio dalimi:
 [Nr. XIII-1891](../../pakeitimai/2018/XIII-1456--2019-01-01.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21884
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1970](../../pakeitimai/2019/XIII-1970.md), 2019-02-14, paskelbta TAR 2019-02-26, i. k. 2019-03168
 [Nr. XIV-1170](../../pakeitimai/2020/XIII-2900.md), 2022-06-23, paskelbta TAR 2022-07-07, i. k. 2022-14907
+[Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
 
 221 straipsnis. Aktyvieji vartotojai
 
@@ -2127,7 +2220,9 @@ Papildyta straipsnio punktu:
 Papildyta straipsnio punktu:
 [Nr. XIV-627](../../pakeitimai/2020/XIII-2900.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24219
 
-35) vykdyti kitas šiame įstatyme, kituose Lietuvos Respublikos įstatymuose, Reglamente (ES) 2019/943 ir tinklo kodeksuose ir gairėse, kituose Europos Sąjungos reglamentuose, reglamentuojančiuose elektros energetikos sektorių, ir jų įgyvendinamuosiuose teisės aktuose nustatytas perdavimo sistemos operatoriaus pareigas.
+36) vykdyti kitas šiame įstatyme, kituose Lietuvos Respublikos įstatymuose, Reglamente (ES) 2019/943 ir tinklo kodeksuose ir gairėse, kituose Europos Sąjungos reglamentuose, reglamentuojančiuose elektros energetikos sektorių, ir jų įgyvendinamuosiuose teisės aktuose nustatytas perdavimo sistemos operatoriaus pareigas.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
 
 2. Perdavimo sistemos operatorius užtikrina trečiųjų asmenų prieigą prie perdavimo tinklų, ją valdo ir pateikia paaiškinimus, kai tokia prieiga nesuteikiama. Tuo tikslu perdavimo sistemos operatorius Tarybos nustatytomis sąlygomis parengia, su Energetikos ministerija ir kitomis suinteresuotomis šalimis derina ir teikia Tarybai tvirtinti Pasinaudojimo elektros tinklais tvarkos aprašą, taip pat jį paskelbia savo interneto svetainėje.
 Straipsnio dalies pakeitimai:
@@ -2376,16 +2471,18 @@ Papildyta straipsnio punktu:
 Papildyta straipsnio punktu:
 [Nr. XIV-627](../../pakeitimai/2020/XIII-2900.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24219
 
-2. Skirstomųjų tinklų operatorius užtikrina trečiųjų asmenų prieigą prie skirstomųjų tinklų, ją valdo ir pateikia paaiškinimus, kai tokia prieiga nesuteikiama. Tuo tikslu skirstomųjų tinklų operatorius Tarybos nustatytomis sąlygomis parengia, su Energetikos ministerija ir kitomis suinteresuotomis šalimis derina ir teikia Tarybai tvirtinti Pasinaudojimo elektros tinklais tvarkos aprašą, taip pat jį paskelbia savo interneto svetainėje.
+2. Skirstomųjų tinklų operatorius užtikrina trečiųjų asmenų prieigą prie skirstomųjų tinklų, ją valdo ir pateikia paaiškinimus, kai tokia prieiga nesuteikiama. Tuo tikslu skirstomųjų tinklų operatorius, aptarnaujantis daugiau kaip 100 000 vartotojų, Tarybos nustatytomis sąlygomis parengia, su Energetikos ministerija ir kitomis suinteresuotomis šalimis derina ir teikia Tarybai tvirtinti Pasinaudojimo elektros tinklais tvarkos aprašą, taip pat jį skelbia savo interneto svetainėje. Skirstomųjų tinklų operatoriui, aptarnaujančiam mažiau kaip 100 000 vartotojų toje pačioje teritorijoje, mutatis mutandis taikomas skirstomųjų tinklų operatoriaus, aptarnaujančio daugiau kaip 100 000 vartotojų, parengtas ir Tarybos patvirtintas Pasinaudojimo elektros tinklais tvarkos aprašas.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1170](../../pakeitimai/2020/XIII-2900.md), 2022-06-23, paskelbta TAR 2022-07-07, i. k. 2022-14907
 [Nr. XIV-2839](../../pakeitimai/2020/XIII-2900.md), 2024-06-25, paskelbta TAR 2024-07-05, i. k. 2024-12634
+[Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
 
 21. Tarybos nustatytais principais ir kriterijais Pasinaudojimo elektros tinklais tvarkos apraše nustatoma elektros tinklų pralaidumų rezervavimo tvarka. Prijungimo pajėgumų arba eksploatavimo apribojimų nustatymo principai ir (ar) kriterijai turi užtikrinti efektyvaus tinklo išnaudojimo principų laikymąsi. Pasinaudojimo elektros tinklais tvarkos apraše turi būti užtikrinamos sąlygos įgyvendinti Atsinaujinančių išteklių energetikos įstatyme nustatytus tikslus ir uždavinius, taip pat Nacionaliniame pažangos plane ir kituose strateginio lygmens planavimo dokumentuose nustatytus energetikos politikos strateginius tikslus ir (ar) pažangos uždavinius ir (ar) Nacionaliniame energetikos ir klimato srities veiksmų plane numatytas įgyvendinimo priemones. Prie skirstomųjų elektros tinklų pralaidumai rezervuojami prioriteto tvarka:
 
-1) atsinaujinančių išteklių energijos bendrijų ar piliečių energetikos bendrijų, kai jų narių, dalininkų ar dalyvių susirinkime savivaldybėms, savivaldybių įstaigoms priklauso daugiau negu 51 procento balsų dauguma ir ne mažiau kaip 40 procentų šių bendrijų eksploatuojamų atsinaujinančius energijos išteklius naudojančių elektrinių įrengtosios galios ne vėliau kaip per 6 mėnesius nuo leidimo gaminti elektros energiją gavimo dienos bus skirta mažinti energijos nepriteklių ir (ar) teikti naudą pažeidžiamiems vartotojams, atsinaujinančius energijos išteklius naudojantiems elektros energijos gamybos įrenginiams prijungti;
+1) atsinaujinančių išteklių energijos bendrijų ar piliečių energetikos bendrijų, kai jų dalyviais yra savivaldybė, jos įstaigos ir (ar) įmonės ir ne mažiau kaip 20 procentų šių bendrijų eksploatuojamų atsinaujinančius energijos išteklius naudojančių elektrinių įrengtosios galios ne vėliau kaip per 6 mėnesius nuo leidimo gaminti elektros energiją gavimo dienos bus skirta mažinti energijos nepriteklių ir (ar) teikti naudą pažeidžiamiems vartotojams, atsinaujinančius energijos išteklius naudojantiems elektros energijos gamybos įrenginiams prijungti;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-2397](../../pakeitimai/2020/XIII-2900.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25913
+[Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
 
 2) fizinių asmenų, kurie yra gaminantys vartotojai ar siekia jais tapti, asmenų, vykdančių veiklą Atsinaujinančių išteklių energetikos įstatymo 201 straipsnio 8 dalyje nustatyta tvarka ir sąlygomis, ir juridinių asmenų, kurių pagamintai elektros energijai taikomas grynasis atsiskaitymas, ant pastatų stogų planuojamiems įrengti atsinaujinančius energijos išteklius naudojantiems elektros energijos gamybos įrenginiams prijungti;
 Straipsnio punkto pakeitimai:
@@ -2951,9 +3048,13 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2282](../../pakeitimai/2020/XIII-2900.md), 2023-11-23, paskelbta TAR 2023-11-29, i. k. 2023-23024
 
-8. Pirmuoju etapu išmaniosios apskaitos sistemos diegiamos be atskiro vartotojo sutikimo ar prašymo. Skirstomųjų tinklų operatoriui pabaigus išmaniųjų apskaitos sistemų diegimo pirmąjį etapą, vartotojas įgyja teisę prašyti įdiegti išmaniąją apskaitos sistemą anksčiau, negu nustoja galioti vartotojo įprasto apskaitos prietaiso teisinis metrologinis patvirtinimas. Išmanioji apskaitos sistema diegiama vartotojo prašymu, tokiam vartotojui padengus Tarybos nustatytą išlaidų, susijusių su išmaniosios apskaitos sistemos diegimu, dalį, kuri negali būti mažesnė kaip 50 procentų, arba nemokamai, kai tokį prašymą pateikia pažeidžiamas vartotojas ar vartotojas, kuris yra neįgalusis, kaip jis apibrėžtas Lietuvos Respublikos neįgaliųjų socialinės integracijos įstatyme. Skirstomųjų tinklų operatorius užtikrina, kad išmanioji apskaitos sistema būtų įdiegiama per protingą terminą, ne ilgesnį kaip 4 mėnesiai nuo vartotojo prašymo gavimo dienos.
+8. Pirmuoju etapu išmaniosios apskaitos sistemos diegiamos be atskiro vartotojo sutikimo ar prašymo. Skirstomųjų tinklų operatoriui pabaigus išmaniųjų apskaitos sistemų diegimo pirmąjį etapą, vartotojas įgyja teisę prašyti įdiegti išmaniąją apskaitos sistemą anksčiau, negu nustoja galioti vartotojo įprasto apskaitos prietaiso teisinis metrologinis patvirtinimas. Išmanioji apskaitos sistema diegiama vartotojo prašymu, tokiam vartotojui padengus Tarybos nustatytą išlaidų, susijusių su išmaniosios apskaitos sistemos diegimu, dalį, kuri negali būti mažesnė kaip 50 procentų, arba nemokamai, kai tokį prašymą pateikia pažeidžiamas vartotojas ar vartotojas, kuris yra asmuo su negalia, kaip jis apibrėžiamas Asmens su negalia teisių apsaugos pagrindų įstatyme. Skirstomųjų tinklų operatorius užtikrina, kad išmanioji apskaitos sistema būtų įdiegiama per protingą terminą, ne ilgesnį kaip 4 mėnesiai nuo vartotojo prašymo gavimo dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
 
-9. Siekiant įgyvendinti valstybės socialinės politikos tikslus ir nenukrypstant nuo šio straipsnio 7 ir 8 dalyse nurodytos išmaniųjų apskaitos sistemų diegimo tvarkos, išmaniosios apskaitos sistemos papildomai pirmuoju etapu nemokamai gali būti diegiamos ir vartotojams, kurie yra neįgalieji, kaip jie apibrėžti Neįgaliųjų socialinės integracijos įstatyme, pagal jų prašymus Elektros energijos tiekimo ir naudojimo taisyklėse nustatyta tvarka ir sąlygomis.
+9. Siekiant įgyvendinti valstybės socialinės politikos tikslus ir nenukrypstant nuo šio straipsnio 7 ir 8 dalyse nurodytos išmaniųjų apskaitos sistemų diegimo tvarkos, išmaniosios apskaitos sistemos papildomai pirmuoju etapu nemokamai gali būti diegiamos ir vartotojams, kurie yra asmenys su negalia, pagal jų prašymus Elektros energijos tiekimo ir naudojimo taisyklėse nustatyta tvarka ir sąlygomis.
+Straipsnio dalies pakeitimai:
+[Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
 
 10. Išmaniųjų apskaitos sistemų diegimą organizuojantis skirstomųjų tinklų operatorius užtikrina išmaniosiomis apskaitos sistemomis surenkamų ir perduodamų duomenų saugumą ir asmens duomenų apsaugą pagal tokiems duomenims tvarkyti taikomus 2016 m. balandžio 27 d. Europos Parlamento ir Tarybos reglamento (ES) 2016/679 dėl fizinių asmenų apsaugos tvarkant asmens duomenis ir dėl laisvo tokių duomenų judėjimo ir kuriuo panaikinama Direktyva 95/46/EB (Bendrasis duomenų apsaugos reglamentas), kitų Europos Sąjungos ir nacionalinių teisės aktų nustatytus reikalavimus ir jo parengtas asmens duomenų tvarkymo ir saugumo užtikrinimo taisykles, atsako už šių duomenų tvarkymą ir jį organizuoja taip, kad užtikrintų veiksmingą ir saugią prieigą prie duomenų ir (ar) jų mainus su asmenimis, turinčiais teisę tvarkyti atitinkamų vartotojų duomenis. Šioje dalyje nurodyti duomenys apima matavimo ir suvartojimo duomenis, taip pat duomenis, reikalingus vartotojui keičiant tiekėją, paklausos telkėją, taip pat siekiant naudotis vartojimo valdymo ir kitomis paslaugomis. Asmenys, pagal šio įstatymo nuostatas turintys teisę gauti prašomus vartotojų duomenis, juos turi gauti nediskriminacinėmis sąlygomis ir tuo pačiu metu, o atitinkamos prieigos prie tų duomenų procedūros turi būti skelbiamos viešai. Asmens duomenų tvarkymo ir saugumo užtikrinimo, duomenų saugumo pažeidimų valdymo, taip pat prieigos prie duomenų taisyklės skelbiamos skirstomųjų tinklų operatoriaus interneto svetainėje.
 
@@ -2969,7 +3070,9 @@ Straipsnio pakeitimai:
 SEPTINTASIS1 SKIRSNIS
 ENERGIJOS KAUPIMAS
 
-481 straipsnis. Energijos kaupimo veiklos principai ir energijos kaupimo įrenginių savininkų teisės
+481 straipsnis. Energijos kaupimo veiklos principai ir energijos kaupimo įrenginių savininkų teisės ir prieiga prie buitinių ir pramoninių baterijų informacijos
+Pakeistas straipsnio pavadinimas:
+[Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
 
 1. Energijos kaupimo veikla vykdoma ir elektros energijos kaupimo paslaugos elektros energijos rinkoje teikiamos rinkos sąlygomis. Elektros energijos kaupimo paslaugų kainos nereguliuojamos, išskyrus izoliuoto elektros energetikos sistemos darbo rezervo užtikrinimo paslaugos (toliau – izoliuoto darbo rezervo paslauga), teikiamos perdavimo sistemos operatoriui Elektros energetikos sistemos sujungimo su kontinentinės Europos elektros tinklais darbui sinchroniniu režimu įstatyme nustatyta tvarka ir sąlygomis, kainą ir kitus šio įstatymo 67 ir (ar) 68 straipsniuose nustatytus atvejus.
 
@@ -2983,27 +3086,102 @@ ENERGIJOS KAUPIMAS
 Straipsnio dalies pakeitimai:
 [Nr. XV-93](../../pakeitimai/2020/XIII-2900.md), 2024-12-19, paskelbta TAR 2024-12-23, i. k. 2024-23085
 
+6. Buitines ir pramonines baterijas gaminantis asmuo užtikrina, kad baterijų savininkai ir naudotojai, taip pat jų vardu veikiančios trečiosios šalys, kai savininkas ir naudotojas duoda aiškų sutikimą raštu ar elektronine forma, nediskriminacinėmis sąlygomis nemokamai ir laikydamiesi duomenų apsaugos taisyklių tikruoju laiku galėtų susipažinti su informacija apie bateriją, įskaitant informaciją apie baterijos talpą, būklę, įkrovos būseną ir galios vertę.
+Papildyta straipsnio dalimi:
+[Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
+
 482 straipsnis. Energijos kaupimo įrenginių prijungimas prie elektros tinklų
 
 1. Energijos kaupimo įrenginiai prijungiami prie elektros tinklų šiame įstatyme, Europos Sąjungos reglamentuose, reglamentuojančiuose energijos kaupimo įrenginių prijungimą prie elektros tinklų ir naudojimąsi elektros tinklais, ir jų įgyvendinamuosiuose teisės aktuose nustatyta tvarka ir sąlygomis.
 
 2. Tinklų operatorius neturi teisės atsisakyti prijungti naujo energijos kaupimo įrenginio prie elektros tinklų dėl ateityje galimo elektros tinklų pajėgumo apribojimo. Tinklų operatorius privalo prijungti naują energijos kaupimo įrenginį prie elektros tinklų, atsižvelgdamas į atitinkamų techninių norminių dokumentų reikalavimus, keliamus tokių įrenginių prijungimui, šio įstatymo 733 straipsnyje nurodytus reikalavimus, taip pat reikalavimus, keliamus elektros tinklų įrengimui ir (ar) atnaujinimui tinklų naudotojo elektros tinklo ir tinklų operatoriaus tinklų dalyje.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-3092](../../pakeitimai/2020/XIII-2900.md), 2024-11-12, paskelbta TAR 2024-11-19, i. k. 2024-20110
 
-3. Šio straipsnio 2 dalis nedraudžia tinklų operatoriui riboti energijos kaupimo įrenginių prijungimo prie elektros tinklų pajėgumų arba pasiūlyti prijungimo, kuriam taikomi eksploatavimo apribojimai, galimybių, kaip nustatyta šio įstatymo 31 straipsnio 2 dalyje arba 39 straipsnio 2 dalyje.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-627](../../pakeitimai/2020/XIII-2900.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24219
+3. Šio straipsnio 2 dalies nuostatos nedraudžia tinklų operatoriui riboti energijos kaupimo įrenginių prijungimo prie elektros tinklų pajėgumų arba pasiūlyti prijungimo, kuriam taikomi eksploatavimo apribojimai, galimybių, kaip nustatyta šio įstatymo 31 straipsnio 2 dalyje arba 39 straipsnio 2 dalyje.
 
-4. Neteko galios nuo 2022-01-01
-Straipsnio dalies naikinimas:
-[Nr. XIV-627](../../pakeitimai/2020/XIII-2900.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24219
+4. Tinklų operatorius privalo ne vėliau kaip per 22 mėnesius nuo statyti ar įrengti energijos kaupimo įrenginį planuojančio asmens ir tinklų operatoriaus energijos kaupimo įrenginio prijungimo prie elektros tinklų paslaugos sutarties pasirašymo dienos arba per šioje sutartyje nurodytą laikotarpį, per kurį energijos kaupimo įrenginio savininkas planuoja statyti ar įsipareigoja įrengti energijos kaupimo įrenginį, jeigu tas laikotarpis yra ilgesnis kaip 22 mėnesiai, prijungti šį įrenginį prijungimo taške, nurodytame energijos kaupimo įrenginio prijungimo sąlygose. Tinklų operatorius energijos kaupimo įrenginius prijungia vadovaudamasis energijos kaupimo įrenginių prijungimą reguliuojančiais Europos Sąjungos reglamentais ir (ar) pagal Tarybos nustatytas sąlygas jo parengtomis ir Tarybos patvirtintomis Pasinaudojimo elektros tinklais tvarkos aprašo nuostatomis, reguliuojančiomis energijos kaupimo įrenginių prijungimą, ir (ar) Energetikos ministerijos nustatyta tinklų naudotojų elektros įrenginių prijungimo prie elektros tinklų tvarka, įvertinęs specialiuosius reikalavimus ir energijos kaupimo įrenginį prijungti planuojančiam asmeniui sutikus su nustatytomis pasinaudojimo elektros tinklais sąlygomis.
 
 5. Jeigu energijos kaupimo įrenginio savininkas padengia išlaidas, susijusias su neriboto prijungimo užtikrinimu, įskaitant tinklų operatoriaus nurodytos būtinos elektros tinklų plėtros išlaidas, prijungimo pajėgumų arba eksploatavimo apribojimai netaikomi.
 
 6. Tinklų operatorius neturi teisės atsisakyti energijos kaupimo įrenginių prijungimo prie elektros tinklų nauja jungtimi dėl to, kad atsirastų papildomų išlaidų, susijusių su būtinu elektros tinklų pajėgumo padidinimu.
 
 7. Tinklų operatorius teisės aktų nustatyta tvarka teikia suinteresuotiems asmenims visą informaciją, susijusią su energijos kaupimo įrenginių prijungimu prie elektros tinklų, įskaitant techninius reikalavimus, prijungimo terminus ir reikalingas investicijas.
+
+8. Energijos kaupimo įrenginio prijungimo tašką parenka ir išankstinėse prijungimo sąlygose nustato tinklų operatorius, prie kurio valdomų elektros tinklų jungiamas energijos kaupimo įrenginys, pagal statyti ar įrengti energijos kaupimo įrenginį pageidaujančio asmens pateiktą prašymą, įvertinęs technologinius ir ekonominius prijungimo taško parinkimo kriterijus pagal Tarybos patvirtintą tinklų operatoriaus Pasinaudojimo elektros tinklais tvarkos aprašą.
+
+9. Išduodamose energijos kaupimo įrenginio išankstinėse prijungimo prie elektros tinklų sąlygose, prijungimo sąlygose ir (ar) energijos kaupimo įrenginio prijungimo prie elektros tinklų paslaugos sutartyje nurodoma įrengtoji galia, leistina naudoti galia ir leistina generuoti galia.
+
+10. Statyti ar įrengti energijos kaupimo įrenginį planuojantis asmuo, gavęs išankstines energijos kaupimo įrenginio prijungimo sąlygas, parengia ir teikia tinklų operatoriui prašymą pasirašyti ketinimų protokolą. Nuo ketinimų protokolo pasirašymo momento tinklų operatorius Pasinaudojimo elektros tinklais tvarkos apraše nustatyta tvarka rezervuoja elektros tinklų pralaidumus, reikalingus sutartam į elektros tinklą generuojamos elektros energijos kiekiui persiųsti ir (ar) sutartai elektros energijos galiai patiekti, įskaitant atvejus, kai sutariama dėl prijungimo pajėgumų arba eksploatavimo apribojimų. Ketinimų protokolą pasirašęs statyti ar įrengti energijos kaupimo įrenginį planuojantis asmuo ne vėliau kaip per 10 darbo dienų tinklų operatoriui pateikia šio įstatymo 211 straipsnio 1 dalyje nurodytą prievolių įvykdymo užtikrinimą, kuris privalo galioti 30 kalendorinių dienų ilgiau negu ketinimų protokolas ir kurio dydis apskaičiuojamas atsižvelgiant į energijos kaupimo įrenginio leistiną generuoti galios dydį (kW) dauginant iš 50 Eur/kW. Jeigu statyti ar įrengti energijos kaupimo įrenginį planuojantis asmuo savo iniciatyva nutraukia pasirašytą ketinimų protokolą arba pasirašo ketinimų protokolą, bet per nustatytą laiką nepateikia savo prievolių įvykdymo užtikrinimo, tinklų operatorius nutraukia ketinimų protokolą ir šis asmuo 6 mėnesius praranda teisę teikti naują prašymą dėl ketinimų protokolo pasirašymo. Norint pratęsti leidimo plėtoti energijos kaupimo pajėgumus galiojimo terminą, kaip tai nustatyta šio įstatymo 16 straipsnio 6 dalyje, prievolių įvykdymo užtikrinimo dydis padidinamas dydžiu, kuris apskaičiuojamas dauginant numatomų įrengti energijos kaupimo įrenginių leistinos generuoti galios dydį (kW) iš 50 Eur/kW ir laikotarpio, kuriam norima pratęsti šio leidimo galiojimo terminą, trukmės, išreikštos metais. Įpareigojimas padidinti prievolių įvykdymo užtikrinimo dydį netaikomas, kai leidimo plėtoti energijos kaupimo pajėgumus galiojimo terminą siekiama pratęsti valstybės veiksmų ar nenugalimos jėgos (force majeure) aplinkybių buvimo laikotarpiui.
+
+11. Kai energijos kaupimo įrenginių savininkui leidimas generuoti elektros energiją iš energijos kaupimo įrenginių išduodamas taikant šio įstatymo 16 straipsnio 9 dalies 2 punkte nurodytą išimtį dėl elektros energijos gamybos įrenginio atitikties bendruosiuose techniniuose reikalavimuose, patvirtintuose Tarybos nutarimu, ir tinklų operatoriaus Pasinaudojimo elektros tinklais tvarkos apraše nustatytiems techniniams reikalavimams, neturintiems įtakos elektros energetikos sistemos darbo saugumui, stabilumui ir patikimumui, energijos kaupimo įrenginių savininkas per 10 darbo dienų nuo tinklų operatoriaus informacijos, kad šie neatitikimai neturi įtakos elektros energetikos sistemos darbo saugumui, stabilumui ir patikimumui, pateikimo dienos tinklų operatoriui privalo pateikti savo prievolių įvykdymo užtikrinimą, garantuojantį tinklų operatoriui energijos kaupimo įrenginių savininko įsipareigojimo įvykdymą. Prievolių įvykdymo užtikrinimo dydis apskaičiuojamas dauginant numatytą leistinos generuoti galios dydį (kW) iš 50 Eur/kW. Energijos kaupimo įrenginių savininko prievolių įvykdymo užtikrinimas privalo galioti 30 kalendorinių dienų ilgiau, negu šio įstatymo 16 straipsnio 9 dalies 2 punkte nurodytas terminas atitikti tinklų operatoriaus Pasinaudojimo elektros tinklais tvarkos apraše nustatytus techninius reikalavimus.
+
+12. Šio straipsnio 10 dalyje nurodytas energijos kaupimo įrenginį planuojančio statyti ar įrengti asmens prievolių įvykdymo užtikrinimo dydis gali būti sumažintas Vyriausybės įgaliotos institucijos nustatyta tvarka ir sąlygomis, atsižvelgiant į energijos kaupimo įrenginio savininko patirtas faktines jo įsipareigojimų įvykdymo išlaidas.
+
+13. Tinklų operatorius ne vėliau kaip per 25 kalendorines dienas nuo šio straipsnio 10 dalyje nurodyto prašymo kartu su visais tinkamai pateiktais dokumentais, įskaitant ir kito tinklų operatoriaus išduotas išankstines prijungimo sąlygas, kai jos reikalingos ketinimų protokolui sudaryti, pateikimo dienos su energijos kaupimo įrenginį planuojančiu statyti ar įrengti asmeniu pasirašo ketinimų protokolą, išskyrus šio įstatymo 732 straipsnyje nurodytus atvejus. Kai šio įstatymo 732 straipsnyje nustatytu atveju turi būti įsitikinta, kad ketinimų protokolo pasirašymas ir (ar) ketinimų protokolą siekiantis pasirašyti asmuo nekelia rizikos nacionalinio saugumo interesams ar atitinka nacionalinio saugumo interesus, ketinimų protokolo pasirašymo terminas pratęsiamas tiek, kiek buvo vykdomos patikros procedūros. Ketinimų protokole privalo būti nurodyta:
+
+1) planuojamos statyti energijos kaupimo įrenginio įrengtoji galia, prijungimo taške leistina generuoti galia ir leistina naudoti galia;
+
+2) terminas, per kurį asmuo įsipareigoja pastatyti energijos kaupimo įrenginį, baigti savo elektros tinklų dalyje susijusius darbus ir pateikti reikalingus dokumentus Tarybai leidimui generuoti elektros energiją iš energijos kaupimo įrenginių gauti;
+
+3) asmens įsipareigojimas ne vėliau kaip per vieną mėnesį nuo ketinimų protokolo pasirašymo dienos Tarybai pateikti prašymą išduoti leidimą plėtoti energijos kaupimo pajėgumus;
+
+4) tinklų operatoriaus įsipareigojimas išduoti prijungimo sąlygas per ne ilgesnį kaip vieno mėnesio laikotarpį nuo asmens teisės aktų reikalavimus atitinkančio prašymo išduoti šias sąlygas pateikimo dienos;
+
+5) asmens įsipareigojimas per 9 mėnesius nuo prijungimo sąlygų išdavimo gauti statybą leidžiančius dokumentus tinklų operatoriaus tinklo daliai, kai tokie dokumentai yra privalomi vadovaujantis šio įstatymo 75 straipsnio 1 ir 2 dalimis ir Statybos įstatymu, arba pateikti skirstomųjų tinklų operatoriui kilnojamųjų elektros energetikos objektų ir įrenginių įrengimo projektą tinklų operatoriaus tinklo daliai, jeigu toks projektas yra privalomas vadovaujantis Elektros įrenginių įrengimo bendrosiomis taisyklėmis;
+
+6) asmens įsipareigojimas tinklų operatoriui pateikti tinklų operatoriaus tinklo dalies techninį darbo projektą, jeigu toks projektas yra reikalingas vadovaujantis šio įstatymo 75 straipsnio 1 ir 2 dalimis ir Statybos įstatymu, ne vėliau kaip likus 24 mėnesiams iki leidimo plėtoti energijos kaupimo pajėgumus galiojimo pabaigos, įskaitant atvejus, kai leidimo galiojimas yra pratęstas, kai statomi ar įrengiami energijos kaupimo įrenginiai, kuriems išduotas šio įstatymo 16 straipsnio 41 dalies 2 punkte nurodytas leidimas plėtoti energijos kaupimo pajėgumus, arba ne vėliau kaip likus 18 mėnesių iki leidimo plėtoti energijos kaupimo pajėgumus galiojimo pabaigos, įskaitant atvejus, kai leidimo galiojimas yra pratęstas, kai statomi ar įrengiami energijos kaupimo įrenginiai, kuriems išduotas šio įstatymo 16 straipsnio 43 dalyje nurodytas leidimas plėtoti energijos kaupimo pajėgumus;
+
+7) tinklų operatoriaus įsipareigojimas per ne ilgesnį kaip 10 darbo dienų laikotarpį nuo asmens prašymo sudaryti energijos kaupimo įrenginio prijungimo prie elektros tinklų paslaugos sutartį gavimo dienos parengti energijos kaupimo įrenginio prijungimo prie elektros tinklų paslaugos sutartį, ją pasirašyti ir pateikti asmeniui;
+
+8) asmens įsipareigojimas per 5 darbo dienas nuo dienos, kai tinklų operatorius pateikia energijos kaupimo įrenginio prijungimo prie elektros tinklų paslaugos sutartį, atitinkančią tinklų operatoriaus tinklo dalies techninį darbo projektą arba kilnojamųjų elektros energetikos objektų ir įrenginių įrengimo projektą tinklų operatoriaus tinklo daliai, kuriam pritarė tinklų operatorius, arba elektros tinklų operatoriaus išduotas prijungimo sąlygas, jeigu šiame punkte nurodyti projektai planuojamam statyti energijos kaupimo įrenginiui yra neprivalomi, pasirašyti energijos kaupimo įrenginio prijungimo prie elektros tinklų paslaugos sutartį;
+
+9) asmens įsipareigojimas energijos kaupimo įrenginio prijungimo prie elektros tinklų paslaugos sutartyje nustatyta tvarka apmokėti energijos kaupimo įrenginio prijungimo išlaidas per 10 kalendorinių dienų nuo energijos kaupimo įrenginio prijungimo prie elektros tinklų paslaugos sutarties pasirašymo dienos;
+
+10) prievolių įvykdymo užtikrinimo dydis, jo pateikimo ir panaudojimo sąlygos ir tvarka;
+
+11) ketinimų protokolo galiojimo laikotarpis ir (ar) sąlygos.
+
+14. Energijos kaupimo įrenginį planuojantis įrengti ar statyti asmuo turi teisę nepasibaigus ketinimo protokolo galiojimo terminui kreiptis į tinklų operatorių, siekdamas sumažinti ketinimų protokole nurodytą energijos kaupimo įrenginio leistiną generuoti galią ar įrengtąją galią. Šiuo atveju tinklų operatorius pasinaudoja prievolių įvykdymo užtikrinimo dalimi, kuri apskaičiuojama šio straipsnio 24 dalyje nurodyta tvarka, išskyrus atvejus, kai šioje dalyje nurodyti veiksmai įvykdomi dėl aplinkybių, kurių energijos kaupimo įrenginį planuojantis įrengti ar statyti asmuo negalėjo kontroliuoti ir numatyti ketinimų protokolo ir (ar) energijos kaupimo įrenginį planuojančio įrengti ar statyti asmens energijos kaupimo įrenginio prijungimo prie elektros tinklų paslaugos sutarties sudarymo metu ir negalėjo užkirsti kelio šioms aplinkybėms ar jų pasekmėms atsirasti, taip pat dėl įstatymų nustatytų kitų aplinkybių, kai nėra šio energijos kaupimo įrenginį planuojančio įrengti ar statyti asmens kaltės.
+
+15. Tinklų operatorius savo pastabas dėl pagal šio straipsnio 13 dalies 5 punktą asmens pateikto kilnojamųjų elektros energetikos objektų ir įrenginių įrengimo projekto tinklų operatoriaus tinklo daliai arba dėl pagal šio straipsnio 13 dalies 6 punktą asmens pateikto tinklų operatoriaus tinklo dalies techninio darbo projekto pateikia per ne ilgesnį kaip 20 darbo dienų laikotarpį. Asmuo per ne ilgesnį kaip 20 darbo dienų laikotarpį įvertina pateiktas pastabas ir pateikia tinklų operatoriui patikslintą kilnojamųjų elektros energetikos objektų ir įrenginių įrengimo projektą tinklų operatoriaus tinklo daliai arba tinklų operatoriaus tinklo dalies techninį darbo projektą. Patikslintam kilnojamųjų elektros energetikos objektų ir įrenginių įrengimo projektui tinklų operatoriaus tinklo daliai arba tinklų operatoriaus tinklo dalies techniniam darbo projektui tinklų operatorius turi pritarti per ne ilgesnį kaip 10 darbo dienų laikotarpį nuo asmens Statybos įstatymą ir jo įgyvendinamuosius teisės aktus atitinkančių kilnojamųjų elektros energetikos objektų ir įrenginių įrengimo projekto tinklų operatoriaus tinklo daliai arba tinklų operatoriaus tinklo dalies techninio darbo projekto pateikimo dienos. Reikalavimas pateikti kilnojamųjų elektros energetikos objektų ir įrenginių įrengimo projektą tinklų operatoriaus tinklo daliai iki šio straipsnio 13 dalies 5 punkte nurodyto termino arba tinklų operatoriaus tinklo dalies techninį darbo projektą iki šio straipsnio 13 dalies 6 punkte nurodyto termino arba reikalavimas pateikti kilnojamųjų elektros energetikos objektų ir įrenginių įrengimo projekto tinklų operatoriaus tinklo daliai arba tinklų operatoriaus tinklo dalies techninį darbo projektą per 20 darbo dienų nuo tinklų operatoriaus pastabų gavimo dienos netaikomas, kai šio įsipareigojimo gamintojas negali įvykdyti dėl valstybės, kitų asmenų veiksmų ir (ar) neveikimo ar nenugalimos jėgos (force majeure) aplinkybių. Kai yra valstybės, kitų asmenų veiksmų ir (ar) neveikimo ar nenugalimos jėgos (force majeure) aplinkybės, asmuo pateikia tinklų operatoriui tai įrodančius dokumentus, o tinklų operatorius įvertina pateiktus dokumentus ir priima sprendimą dėl termino pratęsimo laikotarpiui, kuris negali būti ilgesnis negu nurodytų aplinkybių buvimo laikotarpis.
+
+16. Asmens prašymas sudaryti energijos kaupimo įrenginių prijungimo prie elektros tinklų paslaugos sutartį tinklų operatoriui gali būti pateiktas tik gavus tinklų operatoriaus išvadą, kad techninio darbo projekto sprendiniai atitinka prijungimo sąlygose nustatytus reikalavimus arba tinklų operatoriui pritarus kilnojamųjų elektros energetikos objektų ir įrenginių įrengimo projekto tinklų operatoriaus tinklo daliai.
+
+17. Kai asmuo pageidauja įrengti, statyti ir (ar) rekonstruoti tinklų operatoriui priklausančius energetikos objektus ir organizuoti jų įrengimą, statybą ir (ar) rekonstravimą, asmens prašyme sudaryti energijos kaupimo įrenginio prijungimo prie elektros tinklų paslaugos sutartį privalo būti nurodytas asmens pasirinktas Statybos įstatyme, Elektros įrenginių įrengimo bendrosiose taisyklėse ir (ar) elektros įrenginių prijungimą prie elektros tinklų reglamentuojančiuose teisės aktuose nustatytus reikalavimus atitinkantis rangovas, įrengsiantis, pastatysiantis ar rekonstruosiantis tinklų operatoriui priklausančius energetikos objektus. Į šio straipsnio 13 dalies 7 punkte nurodytą 10 darbo dienų laikotarpį, per kurį tinklų operatorius turi pasirašyti energijos kaupimo įrenginio prijungimo prie elektros tinklų paslaugos sutartį, neįskaičiuojama patikros dėl asmens pasirinkto rangovo atitikties nacionalinio saugumo interesams ir kvalifikaciniams reikalavimams trukmė.
+
+18. Ketinimų protokolas pasirašomas tik su tuo asmeniu, kuriam išduotos išankstinės prijungimo sąlygos. Išankstinės prijungimo sąlygos ir ketinimų protokolas nėra perleidžiami kitam asmeniui.
+
+19. Jeigu energijos kaupimo įrenginį planuojantis statyti ar įrengti asmuo neįvykdo šio straipsnio 13 dalies 3, 5 ir 6 punktuose nustatytų ketinimų protokolo vykdymo sąlygų, tinklų operatorius nutraukia ketinimų protokolą ir, kai leidimas plėtoti energijos kaupimo pajėgumus yra išduotas, apie tai informuoja Tarybą, kuri panaikina šiam asmeniui išduoto leidimo plėtoti energijos kaupimo pajėgumus galiojimą.
+
+20. Tinklų operatorius, kai statyti ar įrengti energijos kaupimo įrenginį planuojantis asmuo pasirašo ketinimų protokolą ir jame nustatyta tvarka pateikia savo prievolių įvykdymo užtikrinimą, leidimą plėtoti energijos kaupimo pajėgumus, jeigu toks yra privalomas, ir suderintą tinklų operatoriaus tinklo dalies techninį darbo projektą, kai toks projektas yra privalomas vadovaujantis šio įstatymo 75 straipsnio 1 ir 2 dalimis ir Statybos įstatymu, arba kilnojamųjų elektros energetikos objektų ir įrenginių įrengimo projektą tinklų operatoriaus tinklo daliai, pasirašo energijos kaupimo įrenginio prijungimo prie elektros tinklų paslaugos sutartį.
+
+21. Ketinimų protokolo dėl energijos kaupimo įrenginio prijungimo pavyzdinė forma nustatoma tinklų operatoriaus parengtame ir Tarybos patvirtintame Pasinaudojimo elektros tinklais tvarkos apraše.
+
+22. Jeigu statyti ar įrengti energijos kaupimo įrenginį planuojantis asmuo užbaigia ketinimų protokole numatytos leistinos generuoti galios iš energijos kaupimo įrenginių energijos kaupimo įrenginio statybą Statybos įstatyme nustatyta tvarka ir tokiam asmeniui šiame įstatyme nustatyta tvarka yra išduotas leidimas generuoti elektros energiją iš energijos kaupimo įrenginių, tinklų operatorius, gavęs energijos kaupimo įrenginį pastačiusio ar įrengusio asmens prašymą, atsisako savo teisių pagal prievolių įvykdymo užtikrinimą ir grąžina jį šiam asmeniui ar jo prievolių įvykdymo užtikrinimą išdavusiam asmeniui, o šalių teisės ir pareigos pagal ketinimų protokolą pasibaigia.
+
+23. Tinklų operatorius pasinaudoja visu statyti ar įrengti energijos kaupimo įrenginį planuojančio asmens ar energijos kaupimo įrenginių savininko pateiktu prievolių įvykdymo užtikrinimu, išskyrus atvejus, kai tokie įsipareigojimai neįvykdomi dėl aplinkybių, kurių šie asmenys negalėjo kontroliuoti ir numatyti ketinimų protokolo ir (ar) energijos kaupimo įrenginio prijungimo prie elektros tinklų paslaugos sutarties sudarymo metu ir negalėjo užkirsti kelio šioms aplinkybėms ar jų pasekmėms atsirasti, taip pat dėl įstatymų nustatytų kitų aplinkybių, kai nėra šių asmenų kaltės, jeigu:
+
+1) šie asmenys energetikos sritį reglamentuojančių teisės aktų nustatyta tvarka negauna leidimo plėtoti energijos kaupimo pajėgumus;
+
+2) šie asmenys per leidimo plėtoti energijos kaupimo pajėgumus galiojimo laikotarpį, įskaitant galimus jo pratęsimus, neįvykdo ketinimų protokole nustatyto įsipareigojimo pastatyti ar įrengti ketinimų protokole nurodytos leistinos generuoti galios energijos kaupimo įrenginį;
+
+3) ketinimų protokolas tinklų operatoriaus nutraukiamas, kai asmuo neįvykdo šio straipsnio 13 dalies 5 ir 6 punktuose nustatytų esminių ketinimų protokolo vykdymo sąlygų;
+
+4) šie asmenys per šio įstatymo 16 straipsnio 9 dalies 2 punkte nurodytą terminą neįvykdė įsipareigojimo atitikti tinklų operatoriaus Pasinaudojimo elektros tinklais tvarkos apraše nustatytų techninių reikalavimų, neturinčių įtakos elektros energetikos sistemos darbo saugumui, stabilumui ir patikimumui.
+
+24. Jeigu energijos kaupimo įrenginį planuojantis įrengti ar statyti asmuo nutraukia ketinimų protokolą, tinklų operatorius pasinaudoja pateikto prievolių įvykdymo užtikrinimo dalimi, kuri apskaičiuojama 0,041 Eur/kW dauginant iš laikotarpio nuo prievolių įvykdymo užtikrinimo pateikimo dienos iki dienos, kai asmuo nutraukia ketinimų protokolą arba baigiasi šio straipsnio 13 dalies 3 punkte nurodytas terminas ir asmuo nesikreipia dėl leidimo plėtoti energijos kaupimo pajėgumus išdavimo, išreikšto dienomis, išskyrus atvejus, kai ketinimų protokolas nutraukiamas dėl aplinkybių, kurių energijos kaupimo įrenginį planuojantis įrengti ar statyti asmuo negalėjo kontroliuoti ir numatyti ketinimų protokolo ir (ar) energijos kaupimo įrenginio prijungimo prie elektros tinklų paslaugos sutarties sudarymo metu ir negalėjo užkirsti kelio šioms aplinkybėms ar jų pasekmėms atsirasti, taip pat dėl įstatymų nustatytų kitų aplinkybių, kai nėra šio asmens kaltės. Tuo atveju, kai tinklų operatorius pasinaudoja energijos kaupimo įrenginį planuojančio įrengti ar statyti asmens, siekiančio sumažinti energijos kaupimo įrenginio leistiną generuoti galią ar įrengtąją galią, pateikta prievolių įvykdymo užtikrinimo dalimi, vertinama tik sumažinta leistina generuoti galia ar įrengtoji galia.
+
+25. Jeigu energijos kaupimo įrenginį planuojantis įrengti ar statyti asmuo per leidimo plėtoti energijos kaupimo pajėgumus galiojimo laikotarpį, įskaitant galimus jo pratęsimus, pastato ar įrengia mažesnės įrengtosios galios energijos kaupimo įrenginį, negu buvo įsipareigojęs pagal ketinimų protokolą, tinklų operatorius pasinaudoja pateikto prievolių įvykdymo užtikrinimo dalimi proporcingai neįvykdytiems įsipareigojimams, išskyrus atvejus, kai tokie įsipareigojimai neįvykdomi dėl aplinkybių, kurių šis asmuo negalėjo kontroliuoti ir numatyti ketinimų protokolo ir (ar) elektrinės prijungimo prie elektros tinklų paslaugos sutarties sudarymo metu ir negalėjo užkirsti kelio šioms aplinkybėms ar jų pasekmėms atsirasti, taip pat dėl įstatymų nustatytų kitų aplinkybių, kai nėra šio asmens kaltės. Faktinė leistina generuoti galia nustatoma pagal leidime generuoti elektros energiją iš energijos kaupimo įrenginių nurodytą leistiną generuoti galią, kuri turi atitikti šio įstatymo 201 straipsnio 2 dalyje nurodytą sąlygą.
+
+26. Pagal gamintojo pateiktą prievolių įvykdymo užtikrinimą tinklų operatoriaus gautos lėšos įvertinamos nustatant skirstymo ir perdavimo tiekimo paslaugų kainų viršutines ribas.
+
+27. Energijos kaupimo įrenginį planuojantis statyti ar įrengti asmuo, kurio energijos kaupimo įrenginio ar įrenginių prijungimo taške planuojama leistina generuoti galia yra ne mažesnė kaip 6 MW, tinklų operatoriui pateiktame prašyme pasirašyti ketinimų protokolą privalo pateikti informaciją apie su juridiniu asmeniu, kai energijos kaupimo įrenginį planuojantis statyti ar įrengti asmuo yra juridinis asmuo, susijusius asmenis, tai yra fizinius ir juridinius asmenis, kurie tiesiogiai ar netiesiogiai (per juridinį asmenį, kuriame valdo ne mažiau kaip 25 procentus akcijų (teisių, pajų), suteikiančių teisę balsuoti juridinio asmens dalyvių susirinkime) valdo daugiau kaip 25 procentus juridinio asmens akcijų (teisių, pajų), suteikiančių teisę balsuoti šio juridinio asmens dalyvių susirinkime. Jeigu ketinimų protokolo galiojimo laikotarpiu keičiasi su juridiniu asmeniu susiję asmenys, energijos kaupimo įrenginį planuojantis statyti ar įrengti asmuo privalo pateikti tinklų operatoriui informaciją apie su juridiniu asmeniu susijusių asmenų pasikeitimus.
+
+28. Energijos kaupimo įrenginį planuojantis statyti ar įrengti asmuo, gavęs leidimą plėtoti energijos kaupimo pajėgumus, ne rečiau kaip kas ketvirtį tinklų operatoriui teikia informaciją, įrodančią, kad šis asmuo vykdo šiame leidime nurodytą veiklą ir ji nebuvo nutrūkusi ilgiau kaip 12 mėnesių. Tinklų operatoriui kilus įtarimų, kad šio asmens leidime plėtoti energijos kaupimo pajėgumus nurodyta veikla buvo nutrūkusi ilgiau kaip 12 mėnesių, jis apie tai informuoja Tarybą. Taryba, įvertinusi tinklų operatoriaus pateiktą informaciją, priima sprendimą dėl išduoto leidimo plėtoti energijos kaupimo pajėgumus panaikinimo.
+
+29. Šio straipsnio 4, 8–28 dalys netaikomos, kai, vadovaujantis šio įstatymo 16 straipsnio 29 dalimi, leidimai plėtoti energijos kaupimo pajėgumus ir generuoti elektros energiją iš energijos kaupimo įrenginių nereikalingi. Kai, vadovaujantis šio įstatymo 16 straipsnio 29 dalimi, leidimai plėtoti energijos kaupimo pajėgumus ir generuoti elektros energiją iš energijos kaupimo įrenginių nereikalingi ir energijos kaupimo įrenginys įrengiamas nekeičiant objektui, kurio vidaus tinkle įrengiamas energijos kaupimo įrenginys, suteiktos leistinos naudoti ir leistinos generuoti galios, energijos kaupimo įrenginiai prijungiami prie elektros tinklų supaprastinta tvarka – pateikiant tinklų operatoriaus Pasinaudojimo elektros tinklais tvarkos apraše nustatytos formos deklaraciją apie įrengtą energijos kaupimo įrenginį. Kitais atvejais, kai, vadovaujantis šio įstatymo 16 straipsnio 29 dalimi, leidimai plėtoti energijos kaupimo pajėgumus ir generuoti elektros energiją iš energijos kaupimo įrenginių nereikalingi, energijos kaupimo įrenginiai prijungiami prie elektros tinklų Energetikos ministerijos nustatyta tinklų naudotojų elektros įrenginių prijungimo prie elektros tinklų tvarka ir (ar) šių tinklų operatoriaus Pasinaudojimo elektros tinklais tvarkos apraše nustatyta tinklų naudotojų energijos kaupimo įrenginių prijungimo prie elektros tinklų tvarka ir sąlygomis.
+
+Straipsnio pakeitimai:
+[Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
 
 483 straipsnis. Perdavimo sistemos operatoriaus teisės į energijos kaupimo įrenginius
 
@@ -3036,6 +3214,8 @@ Papildyta straipsnio dalimi:
 5. Taryba kas 5 metus rengia viešąją konsultaciją dėl esamų energijos kaupimo įrenginių, siekdama įvertinti, ar yra potenciali galimybė ir kitų asmenų suinteresuotumas investuoti į tokius įrenginius. Jeigu po viešosios konsultacijos, atlikus vertinimą, paaiškėja, kad tokius energijos kaupimo įrenginius kiti asmenys gebėtų ekonomiškai efektyviai turėti nuosavybės teise, plėtoti, eksploatuoti arba valdyti, Taryba įpareigoja perdavimo sistemos operatorių nuosekliai per 18 mėnesių panaikinti veiklą šioje srityje. Energijos kaupimo įrenginių pardavimo konkurso privalomose gairėse Taryba numato galimybę perdavimo sistemos operatoriui gauti pagrįstą kompensaciją, visų pirma, susigrąžinti savo investicijų į energijos kaupimo įrenginius likutinę vertę.
 
 6. Šio straipsnio 5 dalies nuostatos netaikomos integruotiesiems elektros tinklo komponentams ir (ar) naujiems energijos kaupimo įrenginiams (baterijoms), dėl kurių galutinis investavimo sprendimas priimtas iki Direktyvos (ES) 2019/944 54 straipsnio 5 dalyje nurodytos datos, įprastu nusidėvėjimo laikotarpiu tuo atveju, jeigu tokie energijos kaupimo įrenginiai (baterijos) atitinka visas šias sąlygas:
+Straipsnio dalies pakeitimai:
+[Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
 
 1) yra prijungiami prie elektros perdavimo tinklų vėliausiai po 2 metų po to, kai dėl jų buvo priimtas galutinis investavimo sprendimas;
 
@@ -3081,6 +3261,82 @@ Papildyta straipsniu:
 
 Papildyta skirsniu:
 [Nr. XIV-232](../../pakeitimai/2020/XIII-2900.md), 2021-04-01, paskelbta TAR 2021-04-08, i. k. 2021-07423
+
+SEPTINTASIS2 SKIRSNIS
+VARTOTOJO ENERGETIKOS ĮRENGINIŲ PRIJUNGIMAS PRIE ELEKTROS PERDAVIMO TINKLO
+
+485 straipsnis. Elektros tinklų pralaidumų rezervavimas vartotojo energetikos įrenginių prijungimui prie elektros perdavimo tinklo
+
+1. Šio skirsnio nuostatos taikomos vartotojo energetikos įrenginiams, prijungiamiems prie elektros perdavimo tinklo. Vartotojo energetikos įrenginiai prijungiami prie elektros perdavimo tinklo šiame įstatyme, Statybos įstatyme, Europos Sąjungos reglamentuose, reglamentuojančiuose vartotojo energetikos įrenginių prijungimą prie elektros perdavimo tinklų ir naudojimąsi elektros perdavimo tinklais, ir jų įgyvendinamuosiuose teisės aktuose nustatyta tvarka ir sąlygomis.
+
+2. Vartotojas, siekdamas gauti informaciją apie tai, kokius veiksmus turi atlikti dėl savo elektros energetikos įrenginių prijungimo prie elektros perdavimo tinklo, ir apie planuojamus elektros tinklų išplėtimo darbų terminus, vadovaudamasis Pasinaudojimo elektros tinklais tvarkos apraše nustatyta tvarka, gali perdavimo sistemos operatoriui pateikti prašymą dėl vartotojo energetikos įrenginių išankstinių prijungimo sąlygų išdavimo. Vartotojo energetikos įrenginių išankstinėse prijungimo sąlygose nurodomos preliminarios prijungimo sąlygos, nustatančios elektros tinklų tiesimo, pertvarkymo ir (ar) plėtros reikalavimus, nurodomi preliminarūs vartotojo energetikos įrenginių prijungimo prie elektros perdavimo tinklo reikalavimai. Vartotojo energetikos įrenginių išankstinėse prijungimo sąlygose negali būti kitų reikalavimų, negu tie, kurie būtini patikimam, saugiam ir tinkamos kokybės vartotojo energetikos įrenginio ir elektros energetikos sistemos darbui užtikrinti. Vartotojo energetikos įrenginių išankstinės prijungimo sąlygos galioja 6 mėnesius, yra skirtos būsimų investicijų dydžiui ir prijungimo išlaidoms preliminariai įvertinti ir nesukuria vartotojui ir perdavimo sistemos operatoriui jokių teisių ir pareigų.
+
+3. Vartotojas, pageidaujantis rezervuoti elektros perdavimo tinklų pralaidumus vartotojo energetikos įrenginių prijungimui prie elektros perdavimo tinklo, vadovaudamasis Pasinaudojimo elektros tinklais tvarkos apraše nustatyta tvarka, privalo perdavimo sistemos operatoriui pateikti prašymą išduoti prijungimo sąlygas ir pasirašyti ketinimų protokolą. Perdavimo sistemos operatoriui įvertinus laisvus elektros perdavimo tinklo pralaidumus vartotojo energetikos įrenginiams prijungti, laikinai rezervuojami elektros perdavimo tinklo pralaidumai nuo vartotojo tinkamai pateikto prašymo išduoti prijungimo sąlygas ir pasirašyti ketinimų protokolą pateikimo dienos iki ketinimų protokolo pasirašymo dienos. Perdavimo sistemos operatorius per 20 darbo dienų nuo vartotojo tinkamai pateikto prašymo išduoti prijungimo sąlygas ir pasirašyti ketinimų protokolą pateikimo dienos išduoda prijungimo sąlygas ir pateikia vartotojui pasirašyti ketinimų protokolą. Vartotojas ketinimų protokolą privalo pasirašyti ne vėliau kaip per 10 darbo dienų nuo jo gavimo dienos. Nuo ketinimų protokolo pasirašymo dienos perdavimo sistemos operatorius rezervuoja elektros tinklo pralaidumus, reikalingus ketinimų protokole nurodytai leistinai naudoti galiai. Išduotos prijungimo sąlygos galioja 5 metus arba iki statybos procedūrų užbaigimo dienos, bet ne ilgiau, negu galioja ketinimų protokolas.
+
+4. Ketinimų protokole privalo būti nurodyta:
+
+1) planuojamo įrengti vartotojo energetikos įrenginio leistina naudoti galia;
+
+2) terminas, per kurį vartotojas įsipareigoja baigti savo elektros tinklo dalyje darbus ir pateikti Tarybos išduotą vartotojo Elektros įrenginių techninės būklės patikrinimo pažymą;
+
+3) vartotojo įsipareigojimas tinklų operatoriui pateikti ir su perdavimo sistemos operatoriumi suderinti tinklų operatoriaus tinklo dalies techninį darbo projektą, jeigu toks projektas yra reikalingas vadovaujantis Statybos įstatymu, ne vėliau kaip likus 36 mėnesiams iki prijungimo sąlygų vartotojo energetikos įrenginių prijungimui prie elektros perdavimo tinklo galiojimo pabaigos, išskyrus atvejus, kai tokie įsipareigojimai neįvykdomi dėl aplinkybių, kurių vartotojas negalėjo kontroliuoti ir numatyti ketinimų protokolo sudarymo metu ir negalėjo užkirsti kelio šioms aplinkybėms ar jų pasekmėms atsirasti, taip pat dėl įstatymų nustatytų kitų aplinkybių, kai nėra šio vartotojo kaltės;
+
+4) perdavimo sistemos operatoriaus įsipareigojimas per ne ilgesnį kaip 10 darbo dienų laikotarpį nuo vartotojo prašymo sudaryti vartotojo energetikos įrenginių prijungimo prie elektros perdavimo tinklų paslaugos sutartį gavimo dienos parengti vartotojo energetikos įrenginių prijungimo prie elektros perdavimo tinklų paslaugos sutartį, ją pasirašyti ir pateikti vartotojui;
+
+5) vartotojo įsipareigojimas per 5 darbo dienas nuo dienos, kai perdavimo sistemos operatorius pateikia vartotojo energetikos įrenginių prijungimo prie elektros perdavimo tinklų paslaugos sutartį, atitinkančią perdavimo sistemos operatoriaus tinklo dalies techninį darbo projektą, kuriam pritarė tinklų operatorius, arba perdavimo sistemos operatoriaus išduotas prijungimo sąlygas vartotojo elektros įrenginių prijungimui prie elektros perdavimo tinklo, jeigu techninis darbo projektas yra neprivalomas, pasirašyti vartotojo energetikos įrenginių prijungimo prie elektros perdavimo tinklų paslaugos sutartį;
+
+6) vartotojo įsipareigojimas vartotojo energetikos įrenginių prijungimo prie elektros perdavimo tinklų paslaugos sutartyje nustatyta tvarka apmokėti vartotojo energetikos įrenginio prijungimo išlaidas per 10 darbo dienų nuo vartotojo energetikos įrenginių prijungimo prie elektros perdavimo tinklų paslaugos sutarties pasirašymo dienos;
+
+7) perdavimo sistemos operatoriaus įsipareigojimas prijungti vartotojo energetikos įrenginį prie elektros perdavimo tinklo per ne ilgesnį kaip 34 mėnesių laikotarpį arba per laikotarpį, per kurį vartotojas įsipareigoja pastatyti ar įrengti vartotojo energetikos įrenginius, jeigu tas laikotarpis yra ilgesnis kaip 34 mėnesiai;
+
+8) vartotojo prievolių įvykdymo užtikrinimo dydis, jo pateikimo ir panaudojimo sąlygos ir tvarka;
+
+9) teritorija, kurioje vartotojas ketina įrengti vartotojo energetikos įrenginį.
+
+5. Vartotojo prašymas sudaryti vartotojo energetikos įrenginių prijungimo prie elektros perdavimo tinklų paslaugos sutartį tinklų operatoriui gali būti pateiktas tik gavus tinklų operatoriaus išvadą, kad techninio darbo projekto, jeigu toks reikalingas, sprendiniai atitinka prijungimo sąlygose nustatytus reikalavimus.
+
+6. Šio straipsnio 4 dalies 3 punkte nustatyta sąlyga yra esminė ketinimų protokolo vykdymo sąlyga. Jeigu vartotojas neįvykdo šios esminės ketinimų protokolo vykdymo sąlygos, perdavimo sistemos operatorius nutraukia ketinimų protokolą, o išduotos prijungimo sąlygos ir elektros tinklų pralaidumų rezervavimas netenka galios.
+
+7. Vartotojas, pasirašęs ketinimų protokolą, ne vėliau kaip per 10 darbo dienų nuo ketinimų protokolo pasirašymo dienos perdavimo sistemos operatoriui pateikia prievolių įvykdymo užtikrinimą, kuris privalo galioti 30 kalendorinių dienų ilgiau negu ketinimų protokolas ir kurio dydis apskaičiuojamas vartotojo energetikos įrenginio leistiną naudoti galios dydį (kW) dauginant iš 15 Eur/kW. Norint pratęsti ketinimų protokolo galiojimo terminą, prievolių įvykdymo užtikrinimo dydis padidinamas dydžiu, kuris apskaičiuojamas dauginant numatomą leistinos naudoti galios dydį (kW) iš 15 Eur/kW ir laikotarpio, kuriam norima pratęsti ketinimų protokolo galiojimo terminą, trukmės, išreikštos metais. Įpareigojimas padidinti prievolių įvykdymo užtikrinimo dydį netaikomas, kai ketinimų protokolo galiojimo terminą siekiama pratęsti valstybės veiksmų ar nenugalimos jėgos (force majeure) aplinkybių buvimo laikotarpiui.
+
+8. Ketinimų protokolas, išskyrus atvejus, kai yra neužbaigtos statybos procedūros, galioja tol, kol galioja prijungimo sąlygos vartotojo energetikos įrenginių prijungimui prie elektros perdavimo tinklo, bet ne ilgiau kaip 60 mėnesių. Ketinimų protokolo galiojimo terminą galima pratęsti šio straipsnio 7 dalyje ir perdavimo sistemos operatoriaus Pasinaudojimo elektros tinklais tvarkos apraše nustatyta tvarka.
+
+9. Jeigu vartotojas savo iniciatyva nutraukia pasirašytą ketinimų protokolą arba pasirašo ketinimų protokolą, bet per nustatytą laiką nepateikia savo prievolių įvykdymo užtikrinimo, perdavimo sistemos operatorius nutraukia ketinimų protokolą, išduotos prijungimo sąlygos netenka galios ir šis asmuo nebetenka rezervuotų elektros tinklų pralaidumų.
+
+10. Ketinimų protokolo pavyzdinę formą nustato perdavimo sistemos operatorius.
+
+11. Vartotojo parengtas perdavimo tinklo dalies techninio darbo projektas derinamas Pasinaudojimo elektros tinklais tvarkos apraše nustatyta tvarka.
+
+12. Šio straipsnio 4 dalies 7 punkte nurodytas prijungimo prie elektros tinklų laikotarpis skaičiuojamas nuo vartotojo energetikos įrenginių prijungimo prie elektros tinklų paslaugos sutarties tarp vartotojo ir elektros tinklų operatoriaus pasirašymo dienos. Tais atvejais, kai vartotojo energetikos įrenginių prijungimas prie elektros perdavimo tinklo galimas tik techniškai atnaujinus elektros tinklus, juos optimizavus, išplėtus elektros tinklus, padidinus elektros tinklų pajėgumą ar kitaip juos rekonstravus, vartotojo energetikos įrenginiai turi būti prijungiami per šalių sutartą protingą terminą, įvertinus elektros tinklų atnaujinimo ar plėtros poreikį, kiek tai pagrįstai reikalinga vartotojo energetikos įrenginiams prijungti.
+
+13. Šio straipsnio nuostatos nėra taikomos tais atvejais, kai perdavimo elektros tinklų plėtra reikalinga dėl vartotojų energetikos įrenginių, prijungiamų prie skirstomųjų elektros tinklų, ir kai perdavimo sistemos operatoriaus prijungimo sąlygos išduodamos skirstomųjų tinklų operatoriui.
+
+486 straipsnis. Vartotojo pateikto prievolių įvykdymo užtikrinimo panaudojimas
+
+1. Šio įstatymo 485 straipsnio 7 dalyje nurodytas vartotojo pateiktas prievolių įvykdymo užtikrinimo dydis gali būti sumažintas Vyriausybės įgaliotos institucijos nustatyta tvarka ir sąlygomis, atsižvelgiant į vartotojo patirtas faktinių jo įsipareigojimų įvykdymo išlaidas.
+
+2. Perdavimo sistemos operatorius, gavęs vartotojo prašymą grąžinti jo pateiktą prievolių įvykdymo užtikrinimą, atsisako savo teisių pagal vartotojo pateiktą prievolių įvykdymo užtikrinimą ir grąžina jį šiam vartotojui ar jo prievolių įvykdymo užtikrinimą išdavusiam asmeniui, o šalių teisės ir pareigos pagal ketinimų protokolą pasibaigia, jeigu vartotojas įrengia ketinimų protokole numatytos leistinos naudoti galios vartotojo energetikos įrenginį.
+
+3. Perdavimo sistemos operatorius pasinaudoja visu vartotojo pateiktu prievolių įvykdymo užtikrinimo dydžiu, o elektros tinklų pralaidumų rezervavimas netenka galios, išskyrus atvejus, kai tokie įsipareigojimai neįvykdomi dėl aplinkybių, kurių vartotojas negalėjo kontroliuoti ir numatyti ketinimų protokolo sudarymo metu ir negalėjo užkirsti kelio šioms aplinkybėms ar jų pasekmėms atsirasti, taip pat dėl įstatymų nustatytų kitų aplinkybių, kai nėra šio vartotojo kaltės, jeigu vartotojas per ketinimų protokolo galiojimo laikotarpį nepateikia Tarybos išduotos Elektros įrenginių techninės būklės patikrinimo pažymos.
+
+4. Perdavimo sistemos operatorius pasinaudoja vartotojo pateikta prievolių įvykdymo užtikrinimo dalimi, kuri yra lygi sumai, apskaičiuojamai 0,0082 Eur/kW dauginant iš dienomis išreikšto laikotarpio nuo prievolių įvykdymo užtikrinimo pateikimo dienos iki dienos, kai:
+
+1) vartotojas nutraukia ketinimų protokolą arba atsisako prijungimo sąlygų vartotojo elektros įrenginių prijungimui prie elektros perdavimo tinklo;
+
+2) vartotojas neįvykdo šio įstatymo 485 straipsnio 4 dalies 3 punkte nustatytos esminės ketinimų protokolo vykdymo sąlygos;
+
+3) vartotojas pateikia tinklų operatoriui prašymą sumažinti ketinimų protokole nurodytą vartotojo energetikos įrenginių leistiną naudoti galią.
+
+5. Jeigu vartotojas per ketinimų protokolo galiojimo laikotarpį, įskaitant galimus jo pratęsimus, pastato ar įrengia mažesnės galios vartotojo energetikos įrenginį, negu buvo įsipareigojęs pagal ketinimų protokolą, Perdavimo sistemos operatorius pasinaudoja vartotojo pateikta prievolių įvykdymo užtikrinimo dalimi proporcingai leistinos naudoti galios sumažinimo dydžiui, išskyrus atvejus, kai tokie įsipareigojimai neįvykdomi dėl aplinkybių, kurių šis vartotojas negalėjo kontroliuoti ir numatyti ketinimų protokolo sudarymo metu ir negalėjo užkirsti kelio šioms aplinkybėms ar jų pasekmėms atsirasti, taip pat dėl įstatymų nustatytų kitų aplinkybių, kai nėra šio vartotojo kaltės.
+
+6. Vartotojas turi teisę nepasibaigus ketinimo protokolo galiojimo terminui kreiptis į tinklų operatorių, siekdamas sumažinti ketinimų protokole nurodytą vartotojo energetikos įrenginių leistiną naudoti galią. Tokiu atveju tinklų operatorius pasinaudoja vartotojo pateikto prievolių įvykdymo užtikrinimo dalimi šio straipsnio 4 dalyje nustatyta tvarka, išskyrus atvejus, kai šioje dalyje nurodyti veiksmai įvykdomi dėl aplinkybių, kurių vartotojas negalėjo kontroliuoti ir numatyti ketinimų protokolo ir (ar) vartotojo energetikos įrenginių prijungimo prie elektros tinklų paslaugos sutarties sudarymo metu ir negalėjo užkirsti kelio šioms aplinkybėms ar jų pasekmėms atsirasti, taip pat dėl įstatymų nustatytų kitų aplinkybių, kai nėra šio vartotojo kaltės. Tuo atveju, kai tinklų operatorius pasinaudoja vartotojo, siekiančio sumažinti energetikos įrenginio leistiną generuoti galią, pateikta prievolių įvykdymo užtikrinimo dalimi, vertinama tik sumažinta leistina generuoti galia ar įrengtoji galia.
+
+7. Kai yra šio straipsnio 3 ir 5 dalyse nurodytos aplinkybės, kurių vartotojas negalėjo kontroliuoti ir numatyti ketinimų protokolo sudarymo metu ir negalėjo užkirsti kelio šioms aplinkybėms ar jų pasekmėms atsirasti, taip pat dėl įstatymų nustatytų kitų aplinkybių, kai nėra šio vartotojo kaltės ir dėl kurių perdavimo sistemos operatorius nepasinaudoja visu prievolių įvykdymo užtikrinimu ar jo dalimi, vartotojas pateikia perdavimo sistemos operatoriui tai įrodančius dokumentus, o perdavimo sistemos operatorius įvertina pateiktus dokumentus ir priima sprendimą dėl pateikto prievolių įvykdymo užtikrinimo grąžinimo.
+
+8. Pagal vartotojo pateiktą prievolių įvykdymo užtikrinimą perdavimo sistemos operatoriaus gautos lėšos įvertinamos nustatant perdavimo paslaugų kainų viršutines ribas.
+
+Papildyta skirsniu:
+[Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
 
 AŠTUNTASIS SKIRSNIS
 VARTOTOJŲ TEISIŲ APSAUGA
@@ -3336,7 +3592,9 @@ Straipsnio dalies numeracijos pakeitimas:
 
 6) palyginimo priemonėje turi būti teikiama tiksli ir aktuali informacija ir turi būti nurodyta, kada buvo atliktas paskutinis atnaujinimas;
 
-7) palyginimo priemonė turi būti prieinama neįgaliesiems – pastebima, paprastai naudojama, suprantama ir patvari;
+7) palyginimo priemonė turi būti prieinama asmenims su negalia – pastebima, paprastai naudojama, suprantama ir patvari;
+Straipsnio punkto pakeitimai:
+[Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
 
 8) palyginimo priemonėje turi būti numatyta veiksminga pranešimo apie neteisingą informaciją apie paskelbtus pasiūlymus procedūra;
 
@@ -4541,12 +4799,13 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsniu:
 [Nr. XIII-3139](../../pakeitimai/2020/XIII-2900.md), 2020-06-25, paskelbta TAR 2020-07-03, i. k. 2020-15000
 
-732 straipsnis. Elektros energijos gamybos ir energijos kaupimo pajėgumų plėtotojų patikra
+732 straipsnis. Elektros energijos gamybos, vartojimo ir energijos kaupimo pajėgumų plėtotojų patikra
 
-Siekiant užtikrinti elektros energetikos sistemos stabilumą ir saugumą, kai šioje sistemoje planuojami plėtoti elektros energijos gamybos ir energijos kaupimo pajėgumai, galintys daryti reikšmingą įtaką jos veikimui, tai yra, kai gamintojas ar energijos kaupimo įrenginio savininkas pateikia tinklų operatoriui prašymą sudaryti ketinimų protokolą dėl elektros energijos gamybos įrenginių ir (ar) energijos kaupimo įrenginių prijungimo, kai prijungimo taške numatoma leistina generuoti galia yra ne mažesnė kaip 50 MW, išskyrus atvejus, kai pateikiamas prašymas sudaryti ketinimų protokolą dėl Lietuvos Respublikos teritorinėje jūroje ir (ar) Lietuvos Respublikos išskirtinės ekonominės zonos Baltijos jūroje dalyje planuojamų plėtoti elektros gamybos įrenginių prijungimo, turi būti įsitikinta, kad ketinimų protokolo pasirašymas ir (ar) ketinimų protokolą siekiantis pasirašyti asmuo nekelia rizikos nacionalinio saugumo interesams ar atitinka nacionalinio saugumo interesus. Kai atlikus Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatyme nustatytus veiksmus priimamas sprendimas, patvirtinantis, kad šis asmuo ir (ar) ketinimų protokolo pasirašymas kelia riziką ar neatitinka nacionalinio saugumo interesų, prašymas pasirašyti ketinimų protokolą netenkinamas ir ketinimų protokolas nepasirašomas.
+Siekiant užtikrinti elektros energetikos sistemos stabilumą ir saugumą, kai šioje sistemoje planuojami plėtoti elektros energijos gamybos, vartojimo ir energijos kaupimo pajėgumai, galintys daryti reikšmingą įtaką jos veikimui, tai yra kai gamintojas, vartotojas ar energijos kaupimo įrenginio savininkas pateikia tinklų operatoriui prašymą sudaryti ketinimų protokolą dėl elektros energijos gamybos įrenginių, vartotojo įrenginių ir (ar) energijos kaupimo įrenginių prijungimo, kai prijungimo taške numatoma leistina generuoti galia ir (ar) leistina naudoti galia yra ne mažesnė kaip 50 MW, išskyrus atvejus, kai pateikiamas prašymas sudaryti ketinimų protokolą dėl Lietuvos Respublikos teritorinėje jūroje ir (ar) Lietuvos Respublikos išskirtinės ekonominės zonos Baltijos jūroje dalyje planuojamų plėtoti elektros gamybos įrenginių prijungimo, turi būti įsitikinta, kad ketinimų protokolo pasirašymas ir (ar) ketinimų protokolą siekiantis pasirašyti asmuo nekelia rizikos nacionalinio saugumo interesams ar atitinka nacionalinio saugumo interesus. Kai atlikus Nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatyme nustatytus veiksmus priimamas sprendimas, patvirtinantis, kad šis asmuo ir (ar) ketinimų protokolo pasirašymas kelia riziką nacionalinio saugumo interesams ar neatitinka nacionalinio saugumo interesų, prašymas pasirašyti ketinimų protokolą netenkinamas ir ketinimų protokolas nepasirašomas.
 
 Straipsnio pakeitimai:
 [Nr. XIV-1700](../../pakeitimai/2020/XIII-2900.md), 2022-12-20, paskelbta TAR 2022-12-29, i. k. 2022-27273
+[Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
 
 733 straipsnis. Elektros energijos įrenginių valdymo sistemų saugumas
 
@@ -4855,7 +5114,9 @@ Straipsnio dalies numeracijos pakeitimas:
 
 4) užtikrinti darbuotojų saugą ir sveikatą, gaisrinę saugą ir aplinkos apsaugą kilnojamųjų elektros energetikos objektų ir įrenginių įrengimo vietoje bei įrengiamame elektros energetikos objekte ar įrenginyje, taip pat gretimos aplinkos bei gamtos ir nekilnojamųjų kultūros vertybių apsaugą, kilnojamųjų elektros energetikos objektų ir įrenginių įrengimo vietoje ir šalia jos esančių žmonių apsaugą nuo įrengimo darbų keliamo pavojaus;
 
-5) prieš pradėdamas žemės darbus inžinerinių tinklų, susisiekimo komunikacijų ir kitų objektų apsaugos zonose, teisės aktų nustatyta tvarka gauti savivaldybės leidimą (rašytinį pritarimą) žemės darbams vykdyti, gauti žemės darbų vykdymo vietoje esančių požeminių statinių, susisiekimo komunikacijų, kitų inžinerinių tinklų savininkų (naudotojų, valdytojų) rašytinius sutikimus, teisės aktuose nustatytais atvejais organizuoti inžinerinių tinklų savininkų (naudotojų, valdytojų) atstovų dalyvavimą vykdant žemės darbus;
+5) prieš pradėdamas žemės darbus inžinerinių tinklų, susisiekimo komunikacijų ir kitų objektų apsaugos zonose, teisės aktų nustatyta tvarka gauti savivaldybės institucijų leidimą (rašytinį pritarimą) žemės darbams vykdyti, gauti žemės darbų vykdymo vietoje esančių požeminių statinių, susisiekimo komunikacijų, kitų inžinerinių tinklų savininkų (naudotojų, valdytojų) rašytinius sutikimus, teisės aktuose nustatytais atvejais organizuoti inžinerinių tinklų savininkų (naudotojų, valdytojų) atstovų dalyvavimą vykdant žemės darbus;
+Straipsnio punkto pakeitimai:
+[Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
 
 6) gauti skirstomųjų tinklų operatoriaus leidimą, suteikiantį teisę vykdyti darbus skirstomųjų tinklų operatoriaus elektros įrenginiuose.
 
