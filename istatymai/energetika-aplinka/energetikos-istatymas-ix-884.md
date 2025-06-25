@@ -45,9 +45,10 @@ Papildyta straipsnio dalimi:
 Straipsnio dalies naikinimas:
 [Nr. XV-310](../../pakeitimai/2025/XV-310.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11979
 
-5. Ekstremalioji energetikos padėtis – dėl ekstremaliojo įvykio energetikos sektoriuje susidariusi ekstremalioji situacija, kai yra sutrikęs normalus energijos išteklių ar energijos tiekimas energetikos įmonėms ir (ar) vartotojams ir šis tiekimas trukdomas tiek, kad energetikos įmonės šių sutrikimų nespėja laiku prognozuoti ir valdyti ūkinės veiklos metodais, ir Vyriausybė, jos įgaliota valstybės institucija ir (ar) savivaldybės administracijos direktorius pagal kompetenciją turi reguliuoti energijos išteklių ar energijos tiekimą energetikos įmonėms ir (ar) vartotojams.
+5. Ekstremalioji energetikos padėtis – dėl ekstremaliojo įvykio energetikos sektoriuje susidariusi ekstremalioji situacija, kai yra sutrikęs normalus energijos išteklių ar energijos tiekimas energetikos įmonėms ir (ar) vartotojams ir šis tiekimas trukdomas tiek, kad energetikos įmonės šių sutrikimų nespėja laiku prognozuoti ir valdyti ūkinės veiklos metodais, ir Vyriausybė, jos įgaliota valstybės institucija ir (ar) savivaldybės institucijos pagal kompetenciją turi reguliuoti energijos išteklių ar energijos tiekimą energetikos įmonėms ir (ar) vartotojams.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1645](../../pakeitimai/2022/XIV-1645.md), 2022-12-08, paskelbta TAR 2022-12-23, i. k. 2022-26592
+[Nr. XV-332](../../pakeitimai/2025/XV-332.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11992
 
 6. Energetika – valstybės ūkio šaka, apimanti energetikos veiklą.
 
@@ -387,7 +388,9 @@ Straipsnio punkto pakeitimai:
 
 3) nustato energijos ir energijos išteklių tiekimo, importo ir eksporto tvarką;
 
-4) nustato energetikos veiklos leidimų išdavimo tvarką;
+4) nustato energetikos veiklos leidimų išdavimo tvarką, išskyrus atvejus, kai kiti atskirų energetikos sektorių veiklą reglamentuojantys įstatymai nustato kitaip;
+Straipsnio punkto pakeitimai:
+[Nr. XV-332](../../pakeitimai/2025/XV-332.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11992
 
 5) nustato atskirų energetikos sektorių energijos apskaitos organizavimo, matavimo priemonių ir išmaniųjų energijos apskaitos sistemų įrengimo ir eksploatavimo tvarką;
 Straipsnio punkto pakeitimai:
@@ -780,9 +783,13 @@ Konkurencijos taryba pagal kompetenciją kontroliuoja, kaip ūkio subjektai laik
 
 Tarnyba užtikrina energijos ir (ar) energijos išteklių vartotojų teisių apsaugą, nagrinėja vartotojų skundus ir atlieka kitas jai pavestas funkcijas vartotojų teisių apsaugos srityje Lietuvos Respublikos vartotojų teisių apsaugos įstatyme ir šiame įstatyme nustatyta tvarka.
 
-13 straipsnis. Savivaldybės administracijos direktoriaus kompetencija
+13 straipsnis. Savivaldybės institucijų kompetencija
+Pakeistas straipsnio pavadinimas:
+[Nr. XV-332](../../pakeitimai/2025/XV-332.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11992
 
-Savivaldybės administracijos direktorius savivaldybės teritorijoje:
+Savivaldybės institucijos savivaldybės teritorijoje:
+Straipsnio dalies pakeitimai:
+[Nr. XV-332](../../pakeitimai/2025/XV-332.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11992
 
 1) pagal įstatymuose nustatytą kompetenciją organizuoja vartotojų aprūpinimą šilumos energija;
 
@@ -818,7 +825,9 @@ Straipsnio punkto pakeitimai:
 
 5) organizuoja šio įstatymo 28 straipsnyje nurodytų energijos vartojimo auditą atliekančių specialistų atestavimą;
 
-6) Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka vykdo atsinaujinančių išteklių energijos gamybos įrenginius montuojančių specialistų rengimo atestacijai proceso administravimą;
+6) Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka vykdo atsinaujinančių išteklių energijos gamybos įrenginius projektuojančių ir (ar) montuojančių specialistų rengimo atestacijai proceso administravimą;
+Straipsnio punkto pakeitimai:
+[Nr. XV-332](../../pakeitimai/2025/XV-332.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11992
 
 7) vykdo Energetikos ministerijos, energetikos įmonių ir energijos tiekėjų susitarimų dėl energijos sutaupymo, sudarytų Lietuvos Respublikos energijos vartojimo efektyvumo didinimo įstatymo nustatyta tvarka, įgyvendinimo priežiūrą;
 
@@ -920,7 +929,9 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-3337](../../pakeitimai/2020/XIII-3337.md), 2020-10-20, paskelbta TAR 2020-10-26, i. k. 2020-22205
 
-5. Didesnės kaip 150 MW leistinos generuoti galios elektros energijos iš atsinaujinančių išteklių gamybos ir (ar) didesnės kaip 100 MW leistinos naudoti galios elektros energijos vartojimo, kai planuojama vartoti tik iš atsinaujinančių energijos išteklių pagamintą elektros energiją, projektai yra pripažįstami valstybei svarbiais projektais. Šiems projektams valstybinė žemė be aukciono nenuomojama.
+5. Neteko galios nuo 2025-07-14
+Straipsnio dalies naikinimas:
+[Nr. XV-332](../../pakeitimai/2025/XV-332.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11992
 Papildyta straipsnio dalimi:
 [Nr. XIV-2840](../../pakeitimai/2024/XIV-2840.md), 2024-06-25, paskelbta TAR 2024-07-05, i. k. 2024-12635
 
@@ -1924,9 +1935,13 @@ EKSTREMALIOJI ENERGETIKOS PADĖTIS
 
 1. Ekstremalioji energetikos padėtis skelbiama, kai elektros energijos, gamtinių dujų, naftos produktų ar šilumos tiekimas sumažėja tiek, kad iškyla grėsmė gyventojų saugumui, sveikatai ar šalies ūkio veiklai.
 
-2. Energetikos įmonės, susidarius šio straipsnio 1 dalyje nurodytoms aplinkybėms, Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka privalo pranešti Energetikos ministerijai ir savivaldybės administracijos direktoriui apie energijos tiekimo sumažėjimą ir priemones energijos tiekimui atnaujinti.
+2. Energetikos įmonės, susidarius šio straipsnio 1 dalyje nurodytoms aplinkybėms, Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka privalo pranešti Energetikos ministerijai ir savivaldybės institucijoms apie energijos tiekimo sumažėjimą ir priemones energijos tiekimui atnaujinti.
+Straipsnio dalies pakeitimai:
+[Nr. XV-332](../../pakeitimai/2025/XV-332.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11992
 
-3. Paskelbus ekstremaliąją energetikos padėtį, energijos ir (ar) energijos išteklių tiekimas vartotojams gali būti Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka apribotas arba sustabdytas. Ekstremaliosios energetikos padėties metu energetikos įmonės, vykdančios Vyriausybės, jos įgaliotų valstybės institucijų ir (ar) savivaldybės administracijos direktoriaus nurodymus, už vartotojams padarytus nuostolius dėl energijos ar energijos išteklių tiekimo apribojimo ar nutraukimo neatsako.
+3. Paskelbus ekstremaliąją energetikos padėtį, energijos ir (ar) energijos išteklių tiekimas vartotojams gali būti Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka apribotas arba sustabdytas. Ekstremaliosios energetikos padėties metu energetikos įmonės, vykdančios Vyriausybės, jos įgaliotų valstybės institucijų ir (ar) savivaldybės institucijų nurodymus, už vartotojams padarytus nuostolius dėl energijos ar energijos išteklių tiekimo apribojimo ar nutraukimo neatsako.
+Straipsnio dalies pakeitimai:
+[Nr. XV-332](../../pakeitimai/2025/XV-332.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11992
 
 4. Paskelbus ekstremaliąją energetikos padėtį, įmonės, gaminančios, perduodančios, skirstančios, transportuojančios, pakraunančios ir iškraunančios naftą ir naftos produktus, gamtines dujas, kurą, elektros energiją ir (ar) šilumos energiją, pirmiausia privalo tenkinti Lietuvos Respublikos vidaus vartotojų poreikius, pirmenybę teikdamos civilinės saugos pajėgų, taip pat nacionaliniam saugumui užtikrinti svarbių objektų poreikiams.
 
@@ -2109,7 +2124,9 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-603](../../pakeitimai/2017/XIII-603.md), 2017-07-04, paskelbta TAR 2017-07-17, i. k. 2017-12304
 
-3. Energetikos įmonės Vyriausybės nustatyta tvarka ir sąlygomis Vyriausybės įgaliotai institucijai arba savivaldybės administracijos direktoriui pagal kompetenciją teikia informaciją apie naudojamus į apskaitą neįtrauktus energetikos objektus, kurie neturi savininko arba kurių savininkai nežinomi (toliau – bešeimininkiai energetikos objektai). Vyriausybės įgaliota institucija arba savivaldybės administracijos direktorius bešeimininkius energetikos objektus Vyriausybės nustatyta tvarka įtraukia į apskaitą ir imasi priemonių šių objektų savininkams nustatyti. Vyriausybės įgaliota institucija arba savivaldybės administracijos direktorius pareiškimą dėl bešeimininkio energetikos objekto perdavimo valstybės arba savivaldybės nuosavybėn teismui paduoda suėjus keturiems mėnesiams nuo tos dienos, kurią šis objektas įtrauktas į apskaitą. Bešeimininkiai energetikos objektai, kurie teismo sprendimu perduoti valstybės arba savivaldybės nuosavybėn, atitinkamu Vyriausybės ar savivaldybės tarybos sprendimu parduodami, išnuomojami ar kitaip suteikiami naudotis jų teritorijoje veikiančiai energijos perdavimo ar skirstymo įmonei.
+3. Energetikos įmonės Vyriausybės nustatyta tvarka ir sąlygomis Vyriausybės įgaliotai institucijai arba savivaldybės institucijoms pagal kompetenciją teikia informaciją apie naudojamus į apskaitą neįtrauktus energetikos objektus, kurie neturi savininko arba kurių savininkai nežinomi (toliau – bešeimininkiai energetikos objektai). Vyriausybės įgaliota institucija arba savivaldybės institucijos bešeimininkius energetikos objektus Vyriausybės nustatyta tvarka įtraukia į apskaitą ir imasi priemonių šių objektų savininkams nustatyti. Vyriausybės įgaliota institucija arba savivaldybės institucijos pareiškimą dėl bešeimininkio energetikos objekto perdavimo valstybės arba savivaldybės nuosavybėn teismui paduoda suėjus 4 mėnesiams nuo šio objekto įtraukimo į apskaitą dienos. Bešeimininkiai energetikos objektai, kurie teismo sprendimu perduoti valstybės arba savivaldybės nuosavybėn, atitinkamu Vyriausybės ar savivaldybės tarybos sprendimu parduodami, išnuomojami ar kitaip suteikiami naudotis jų teritorijoje veikiančiai energijos perdavimo ar skirstymo įmonei.
+Straipsnio dalies pakeitimai:
+[Nr. XV-332](../../pakeitimai/2025/XV-332.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11992
 
 4. Šio straipsnio 3 dalies nuostatos netaikomos sąžiningai įgytiems ir teisėtai valdomiems energetikos objektams, nors jų valdytojai įgyjamąja senatimi dar nėra įgiję nuosavybės teisės į šiuos objektus.
 
@@ -2146,6 +2163,10 @@ priedas
 11. 2019 m. birželio 5 d. Europos Parlamento ir Tarybos reglamentas (ES) 2019/943 dėl elektros energijos vidaus rinkos.
 
 12. 2019 m. birželio 5 d. Europos Parlamento ir Tarybos direktyva (ES) 2019/944 dėl elektros energijos vidaus rinkos bendrųjų taisyklių, kuria iš dalies keičiama Direktyva 2012/27/ES.
+
+13. 2023 m. spalio 18 d. Europos Parlamento ir Tarybos direktyva (ES) 2023/2413, kuria iš dalies keičiami Direktyva (ES) 2018/2001, Reglamentas (ES) 2018/1999 ir Direktyva 98/70/EB, kiek tai susiję su skatinimu naudoti atsinaujinančiųjų išteklių energiją, ir panaikinama Tarybos direktyva (ES) 2015/652.
+Papildyta punktu:
+[Nr. XV-332](../../pakeitimai/2025/XV-332.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11992
 
 Priedo pakeitimai:
 [Nr. XIV-630](../../pakeitimai/2021/XIV-630.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24222
@@ -2411,3 +2432,8 @@ Lietuvos Respublikos energetikos įstatymo Nr. IX-884 2, 4, 6, 8, 15, 19, 19-1, 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-310](../../pakeitimai/2025/XV-310.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11979
 Lietuvos Respublikos energetikos įstatymo Nr. IX-884 2, 8, 24-1, 24-2, 25, 26, 36 straipsnių pakeitimo ir Įstatymo papildymo 26-1 straipsniu įstatymas
+
+38.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-332](../../pakeitimai/2025/XV-332.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11992
+Lietuvos Respublikos energetikos įstatymo Nr. IX-884 2, 5, 13, 13-1, 15, 33 ir 37 straipsnių ir priedo pakeitimo įstatymas
