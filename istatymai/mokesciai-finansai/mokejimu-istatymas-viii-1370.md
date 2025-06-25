@@ -27,13 +27,19 @@ BENDROSIOS NUOSTATOS
 
 4. Darbo diena – mokėjimo paslaugų teikėjo nustatyta diena, kurią mokėtojo mokėjimo paslaugų teikėjas arba gavėjo mokėjimo paslaugų teikėjas, dalyvaujantis vykdant mokėjimo operaciją, dirba vykdydamas mokėjimo operacijai atlikti būtiną veiklą.
 
-5. Elektroniniai pinigai – kaip apibrėžta Lietuvos Respublikos elektroninių pinigų ir elektroninių pinigų įstaigų įstatyme.
+5. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-302](../../pakeitimai/2025/XV-270.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11971
 
 6. Elektroninių pinigų įstaiga – Elektroninių pinigų ir elektroninių pinigų įstaigų įstatyme apibrėžta elektroninių pinigų įstaiga, kitos valstybės narės elektroninių pinigų įstaiga, jų filialai arba užsienio valstybės elektroninių pinigų įstaigos filialas, įsteigtas Lietuvos Respublikoje.
 
-7. Elektroninių ryšių paslauga – kaip apibrėžta Lietuvos Respublikos elektroninių ryšių įstatyme.
+7. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-302](../../pakeitimai/2025/XV-270.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11971
 
-8. Elektroninių ryšių tinklas – kaip apibrėžta Elektroninių ryšių įstatyme.
+8. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-302](../../pakeitimai/2025/XV-270.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11971
 
 9. Fizinis mokėjimo paslaugų vartotojas (toliau – vartotojas) – siekiantis sudaryti arba sudaręs mokėjimo paslaugų sutartį fizinis asmuo, kuris veikia siekdamas tikslų, nesusijusių su savo verslu, prekyba ar profesine veikla.
 
@@ -41,7 +47,9 @@ BENDROSIOS NUOSTATOS
 
 11. Gavėjas – fizinis arba juridinis asmuo, kita organizacija arba jos padalinys, kurie mokėjimo nurodyme yra numatyti kaip mokėjimo operacijos lėšų gavėjai.
 
-12. Įmonių grupė – Lietuvos Respublikos įmonių grupių konsoliduotosios finansinės atskaitomybės įstatyme apibrėžta grupė, taip pat 2014 m. sausio 7 d. Komisijos deleguotojo reglamento (ES) Nr. 241/2014, kuriuo papildomos Europos Parlamento ir Tarybos reglamento (ES) Nr. 575/2013 nuostatos, susijusios su įstaigų nuosavų lėšų reikalavimų techniniais reguliavimo standartais (OL 2014 L 74, p. 8), 4, 5, 6 ir 7 straipsniuose nurodytos įmonės, kurios viena su kita susijusios 2013 m. birželio 26 d. Europos Parlamento ir Tarybos reglamento (ES) Nr. 575/2013 dėl prudencinių reikalavimų kredito įstaigoms ir investicinėms įmonėms ir kuriuo iš dalies keičiamas Reglamentas (ES) Nr. 648/2012 (OL 2013 L 176, p. 1) (toliau – Reglamentas (ES) Nr. 575/2013)10 straipsnio 1 dalyje ar 113 straipsnio 6 ar 7 dalyje nurodytais santykiais.
+12. Įmonių grupė – Lietuvos Respublikos įmonių ir įmonių grupių atskaitomybės įstatyme apibrėžta grupė, taip pat 2014 m. sausio 7 d. Komisijos deleguotojo reglamento (ES) Nr. 241/2014, kuriuo papildomos Europos Parlamento ir Tarybos reglamento (ES) Nr. 575/2013 nuostatos, susijusios su įstaigų nuosavų lėšų reikalavimų techniniais reguliavimo standartais, su visais pakeitimais, 4, 5, 6 ir 7 straipsniuose nurodytos įmonės, kurios viena su kita susijusios 2013 m. birželio 26 d. Europos Parlamento ir Tarybos reglamento (ES) Nr. 575/2013 dėl prudencinių reikalavimų kredito įstaigoms ir investicinėms įmonėms ir kuriuo iš dalies keičiamas Reglamentas (ES) Nr. 648/2012 su visais pakeitimais 10 straipsnio 1 dalyje ar 113 straipsnio 6 ar 7 dalyje nurodytais santykiais.
+Straipsnio dalies pakeitimai:
+[Nr. XV-302](../../pakeitimai/2025/XV-270.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11971
 
 13. Informaciją gaunantis mokėjimo paslaugų teikėjas (toliau – gaunantysis mokėjimo paslaugų teikėjas) – mokėjimo paslaugų teikėjas, kuris iš informaciją perduodančio mokėjimo paslaugų teikėjo gauna informaciją, būtiną vartotojo prašymu vykdomam mokėjimo sąskaitos perkėlimui atlikti.
 
@@ -93,7 +101,9 @@ BENDROSIOS NUOSTATOS
 
 37. Mokėjimo sąskaitos perkėlimas – vartotojo prašymu atliekamas informacijos apie visus arba kai kuriuos periodinio kredito pervedimo nurodymus, periodines tiesioginio debeto operacijas ir periodiškai gaunamus kredito pervedimus mokėjimo sąskaitoje perdavimas iš vieno mokėjimo paslaugų teikėjo kitam mokėjimo paslaugų teikėjui ir (arba) bet kokio teigiamo mokėjimo sąskaitos likučio pervedimas iš vienos mokėjimo sąskaitos į kitą, senąją mokėjimo sąskaitą uždarant arba jos neuždarant.
 
-38. Mokėjimo schema – kaip apibrėžta 2012 m. kovo 14 d. Europos Parlamento ir Tarybos reglamente (ES) Nr. 260/2012, kuriuo nustatomi kredito pervedimų ir tiesioginio debeto operacijų eurais techniniai ir komerciniai reikalavimai ir iš dalies keičiamas Reglamentas (EB) Nr. 924/2009 (toliau – Reglamentas (ES) Nr. 260/2012).
+38. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-302](../../pakeitimai/2025/XV-270.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11971
 
 39. Mokėjimo sistema – lėšų pervedimo sistema, kuri tvarkoma pagal bendras tos sistemos taisykles ir kuriai nustatyta standartizuota mokėjimo operacijų apdorojimo, tarpuskaitos ir (arba) atsiskaitymų tvarka.
 
@@ -131,7 +141,9 @@ Papildyta straipsnio dalimi:
 
 54. Sąskaitos informacijos paslaugos teikėjas – mokėjimo paslaugų teikėjas, kuris teikia sąskaitos informacijos paslaugą.
 
-55. Sąskaitos kreditavimo sutartis – kaip apibrėžta Lietuvos Respublikos vartojimo kredito įstatyme.
+55. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-302](../../pakeitimai/2025/XV-270.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11971
 
 56. Saugesnis autentiškumo patvirtinimas – autentiškumo patvirtinimas, kai saugiai naudojami bent du į žinojimo (tai, ką žino tik mokėjimo paslaugų vartotojas), turėjimo (tai, ką turi tik mokėjimo paslaugų vartotojas) ir būdingumo (tai, kas būdinga tik mokėjimo paslaugų vartotojui) kategorijas skirstomi elementai, o pažeidus vieną elementą neturi sumažėti kitų elementų patikimumas.
 
@@ -150,6 +162,14 @@ Papildyta straipsnio dalimi:
 63. Valstybė narė – Europos Sąjungos valstybė narė, taip pat Europos ekonominės erdvės valstybė.
 
 64. Vienkartinio mokėjimo sutartis – sutartis, kuria reglamentuojamas vienkartinių mokėjimo operacijų vykdymas. Vienkartinėms mokėjimo operacijoms vykdyti nesudaroma bendroji sutartis.
+
+65. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos elektroninių pinigų ir elektroninių pinigų įstaigų įstatyme, Lietuvos Respublikos elektroninių ryšių įstatyme, Lietuvos Respublikos vartojimo kredito įstatyme ir Reglamente (ES) 260/2012.
+Papildyta straipsnio dalimi:
+[Nr. XV-302](../../pakeitimai/2025/XV-270.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11971
+
+65. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos mobilizacijos ir priimančiosios šalies paramos įstatyme.
+Papildyta straipsnio dalimi:
+[Nr. XV-325](../../pakeitimai/2025/XV-270.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11986
 
 3 straipsnis. Įstatymo taikymo sritis
 
@@ -181,7 +201,9 @@ Papildyta straipsnio dalimi:
 
 9) mokėjimo operacijoms, kurios yra susijusios su vertybinių popierių operacijų tvarkymu, įskaitant dividendų, pajamų ir kitų lėšų paskirstymą, arba vertybinių popierių išpirkimu ar pardavimu ir kurias atlieka šios dalies 8 punkte nurodyti asmenys arba finansų maklerio įmonės, kredito įstaigos, kolektyvinio investavimo subjektai ar valdymo įmonės, teikiantys investicines paslaugas, ir kiti subjektai, kuriems leidžiama saugoti finansines priemones;
 
-10) paslaugoms, kurias teikia techninių paslaugų teikėjai, užtikrinantys mokėjimo paslaugų teikimą, bet niekada negaunantys pervedamų lėšų, įskaitant duomenų tvarkymą ir saugojimą, patikėjimo ir privatumo apsaugos paslaugas, duomenų ir subjekto autentiškumo patvirtinimą, informacinių technologijų ir elektroninių ryšių tinklo suteikimą, taip pat mokėjimo paslaugoms teikti naudojamų terminalų, prietaisų suteikimą ir techninę jų priežiūrą, išskyrus mokėjimo inicijavimo paslaugas ir sąskaitos informacijos paslaugas;
+10) paslaugoms, kurias teikia techninių paslaugų teikėjai, užtikrinantys mokėjimo paslaugų teikimą, bet niekada negaunantys pervedamų lėšų, įskaitant duomenų tvarkymą ir saugojimą, patikėjimo ir privatumo apsaugos paslaugas, duomenų ir subjekto autentiškumo patvirtinimą, informacinių ir ryšių technologijų ir elektroninių ryšių tinklo suteikimą, taip pat mokėjimo paslaugoms teikti naudojamų terminalų, prietaisų suteikimą ir techninę jų priežiūrą, išskyrus mokėjimo inicijavimo paslaugas ir sąskaitos informacijos paslaugas;
+Straipsnio punkto pakeitimai:
+[Nr. XV-302](../../pakeitimai/2025/XV-270.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11971
 
 11) paslaugoms, teikiamoms mokėjimo priemonėmis, kurias galima naudoti ribotai ir kurios atitinka vieną iš šių sąlygų:
 
@@ -1045,16 +1067,39 @@ Mokėjimo sistemų operatoriai ir mokėjimo paslaugų teikėjai turi teisę tvar
 
 3. Šio straipsnio 2 dalis taikoma tik tiesioginio debeto paslaugai, kuri teikiama vartotojams kaip mokėtojams.
 
+551 straipsnis. Mokėjimai visuotinės ar dalinės mobilizacijos Lietuvos Respublikoje metu ir mokėjimo operacijų naudojantis mokėjimo kortele vykdymas nesant ryšio
+
+1. Mokėjimo operacijos visuotinės ar dalinės mobilizacijos Lietuvos Respublikoje metu vykdomos vadovaujantis šio įstatymo ir kitų mokėjimus reglamentuojančių teisės aktų nuostatomis, išskyrus šiame straipsnyje numatytas išimtis.
+
+2. Visuotinės ar dalinės mobilizacijos Lietuvos Respublikoje metu mokėjimo paslaugų teikėjas, su kuriuo Mobilizacijos ir priimančiosios šalies paramos įstatymo nustatyta tvarka sudaryta mobilizacinio užsakymo sutartis, sudaro galimybę vartotojui vykdyti mokėjimo operacijas naudojantis mokėjimo kortele nesant ryšio iš mokėjimo sąskaitos. Mokėjimo operacijų vykdymo naudojantis mokėjimo kortele nesant ryšio sąlygas nustato priežiūros institucija.
+
+3. Šio straipsnio 2 dalyje nurodytais atvejais, kai dėl įvykdytų mokėjimo operacijų naudojantis mokėjimo kortele nesant ryšio iš mokėjimo sąskaitos viršijamas esamas mokėjimo sąskaitos likutis arba kredito limitas mokėjimo sąskaitoje, Vartojimo kredito įstatymo nuostatos nėra taikomos.
+
+4. Šio straipsnio 2 dalyje nurodytais atvejais, kai įvykdoma mokėjimo operacija naudojantis mokėjimo kortele nesant ryšio iš mokėjimo sąskaitos, kurioje esančioms piniginėms lėšoms yra nustatytas areštas, laikinas nuosavybės teisių ar bet koks kitas disponavimo piniginėmis lėšomis apribojimas, teisės aktų, reglamentuojančių turto arešto arba lėšų, kurioms nustatytas laikinas nuosavybės teisių ar bet koks kitas disponavimo apribojimas, panaudojimo tvarką, nuostatos nėra taikomos.
+
+5. Prekių ir fizinių prekybos vietų, kuriose visuotinės ar dalinės mobilizacijos Lietuvos Respublikoje metu sudaroma galimybė vykdyti mokėjimo operacijas naudojantis mokėjimo kortele nesant ryšio iš mokėjimo sąskaitos, sąrašas nustatomas įgyvendinant Mobilizacijos ir priimančiosios šalies paramos įstatymu skirtas valstybines mobilizacines užduotis.
+
+6. Už mokėjimo operacijas naudojantis mokėjimo kortele nesant ryšio iš mokėjimo sąskaitos, kurioje esančioms piniginėms lėšoms yra nustatytas areštas, laikinas nuosavybės teisių ar bet koks kitas disponavimo piniginėmis lėšomis apribojimas, taip pat viršijant sąskaitos likutį arba kredito limitą, atliktas ne visuotinės ar dalinės mobilizacijos Lietuvos Respublikoje metu, atsako gavėjas, kuris sudaro galimybę vykdyti mokėjimo operacijas naudojantis mokėjimo kortele nesant ryšio iš mokėjimo sąskaitos.
+
+7. Šiame straipsnyje nurodytos mokėjimo operacijos naudojantis mokėjimo kortele nesant ryšio iš mokėjimo sąskaitos neapima lėšų įmokėjimo ar išėmimo iš mokėjimo sąskaitos naudojantis mokėjimo kortele.
+
+Papildyta straipsniu:
+[Nr. XV-325](../../pakeitimai/2025/XV-270.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11986
+
 VI SKYRIUS
 OPERACINĖ IR SAUGUMO RIZIKA IR AUTENTIŠKUMO PATVIRTINIMAS
 
 56 straipsnis. Operacinės ir saugumo rizikos valdymas
 
-1. Mokėjimo paslaugų teikėjai turi nustatyti rizikos mažinimo priemonių ir kontrolės mechanizmų sistemą, pagal kurią valdoma su jų teikiamomis mokėjimo paslaugomis susijusi operacinė ir saugumo rizika. Šioje sistemoje turi būti nustatytos veiksmingos incidentų valdymo procedūros, įskaitant didelių operacinių ir saugumo incidentų nustatymą ir klasifikavimą.
+1. Mokėjimo paslaugų teikėjai turi nustatyti rizikos mažinimo priemonių ir kontrolės mechanizmų sistemą, pagal kurią valdoma su jų teikiamomis mokėjimo paslaugomis susijusi operacinė ir saugumo rizika. Šioje sistemoje turi būti nustatytos veiksmingos incidentų valdymo procedūros, įskaitant didelių operacinių ir saugumo incidentų nustatymą ir klasifikavimą. Įgyvendinant šioje dalyje nustatytus reikalavimus, šio įstatymo 6 straipsnio 1–3 punktuose nurodyti subjektai taip pat turi vadovautis Reglamento (ES) 2022/2554 II skyriuje nustatytais reikalavimais.
+Straipsnio dalies pakeitimai:
+[Nr. XV-302](../../pakeitimai/2025/XV-270.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11971
 
 2. Mokėjimo paslaugų teikėjai turi priežiūros institucijai periodiškai pateikti atnaujintą ir visapusišką su jų teikiamomis mokėjimo paslaugomis susijusios operacinės ir saugumo rizikos ir įgyvendintų šios rizikos mažinimo priemonių ir kontrolės mechanizmų tinkamumo vertinimo informaciją. Priežiūros institucija nustato šios informacijos teikimo tvarką ir dažnumą.
 
-3. Priežiūros institucija, atsižvelgdama į Europos bankininkystės institucijos parengtas gaires, kaip nurodyta Direktyvos Nr. 2015/2366 95 straipsnio 3 dalyje, nustato mokėjimo paslaugų teikėjams reikalavimus, susijusius su saugumo priemonių parengimu, įgyvendinimu ir stebėsena, įskaitant reikalavimus dėl sertifikavimo procesų.
+3. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-302](../../pakeitimai/2025/XV-270.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11971
 
 57 straipsnis. Pranešimai apie incidentus
 
@@ -1066,9 +1111,15 @@ OPERACINĖ IR SAUGUMO RIZIKA IR AUTENTIŠKUMO PATVIRTINIMAS
 
 4. Priežiūros institucija, gavusi pranešimą iš Europos bankininkystės institucijos arba Europos Centrinio Banko apie kitoje valstybėje narėje įvykusį didelį operacinį ar saugumo incidentą arba gavusi pranešimą iš Europos Centrinio Banko apie su mokėjimo sistemomis susijusias problemas, imasi visų būtinų priemonių, kad būtų nedelsiant užtikrintas finansų sistemos saugumas.
 
-5. Priežiūros institucija, atsižvelgdama į Europos bankininkystės institucijos parengtas gaires, kaip nurodyta Direktyvos 2015/2366 96 straipsnio 3 dalies a punkte, nustato reikalavimus mokėjimo paslaugų teikėjams dėl šio straipsnio 1 dalyje nurodytų didelių operacinių ir saugumo incidentų klasifikavimo, dėl pranešimo apie tokius incidentus turinio ir pateikimo tvarkos.
+5. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-302](../../pakeitimai/2025/XV-270.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11971
 
 6. Mokėjimo paslaugų teikėjai priežiūros institucijai turi periodiškai pateikti statistinius duomenis apie sukčiavimus, susijusius su įvairiomis mokėjimo priemonėmis. Priežiūros institucija nustato teikiamos statistinės informacijos turinį, teikimo tvarką ir dažnumą. Priežiūros institucija pateikia apibendrintus duomenis Europos bankininkystės institucijai ir Europos Centriniam Bankui.
+
+7. Šio straipsnio 1–4 dalys netaikomos šio įstatymo 6 straipsnio 1–3 punktuose nurodytiems subjektams.
+Papildyta straipsnio dalimi:
+[Nr. XV-302](../../pakeitimai/2025/XV-270.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11971
 
 58 straipsnis. Autentiškumo patvirtinimas
 
@@ -1459,10 +1510,11 @@ X SKYRIUS
 
 1. Priežiūros institucija yra Lietuvos bankas.
 
-2. Priežiūros institucija prižiūri, kaip laikomasi šio įstatymo, su jo įgyvendinimu susijusių teisės aktų, Reglamento (ES) Nr. 260/2012, Reglamento (ES) 2015/751 ir Reglamento (ES) 2021/1230 (toliau šiame skyriuje – šis įstatymas ir (arba) kiti teisės aktai) reikalavimų, ir savo nustatyta tvarka nagrinėja asmenų pateiktus skundus dėl galimo šio įstatymo ir (arba) kitų teisės aktų pažeidimo (toliau – teisės akto pažeidimas).
+2. Priežiūros institucija prižiūri, kaip laikomasi šio įstatymo, su jo įgyvendinimu susijusių teisės aktų, Reglamento (ES) Nr. 260/2012, Reglamento (ES) 2015/751, Reglamento (ES) 2021/1230 ir kitų teisės aktų, kurių laikymosi priežiūra priskirta priežiūros institucijos kompetencijai, (toliau šiame skyriuje – šis įstatymas ir (arba) kiti teisės aktai) reikalavimų, ir savo nustatyta tvarka nagrinėja asmenų pateiktus skundus dėl galimo šio įstatymo ir (arba) kitų teisės aktų pažeidimo (toliau – teisės akto pažeidimas).
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1301](../../pakeitimai/2018/XIII-1092.md), 2018-06-27, paskelbta TAR 2018-07-04, i. k. 2018-11306
 [Nr. XIV-1895](../../pakeitimai/2023/XIV-1895.md), 2023-04-25, paskelbta TAR 2023-05-05, i. k. 2023-08614
+[Nr. XV-302](../../pakeitimai/2025/XV-270.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11971
 
 3. Priežiūros institucija priežiūros funkcijas atlieka vadovaudamasi Lietuvos Respublikos Lietuvos banko įstatymu, šiuo įstatymu ir kitais finansų rinką reglamentuojančiais teisės aktais, kurių laikymosi priežiūra priskirta priežiūros institucijos kompetencijai.
 
@@ -1535,6 +1587,10 @@ Straipsnio pakeitimai:
 3) nustatyta tvarka nevykdomi arba netinkamai vykdomi priežiūros institucijos pagal šio įstatymo 761 straipsnį duoti privalomi nurodymai;
 
 4) trukdoma priežiūros institucijai arba jos įgaliotiems asmenims atlikti patikrinimus;
+
+41) pažeidžiami Reglamente (ES) 2022/2554 nustatyti reikalavimai;
+Papildyta straipsnio punktu:
+[Nr. XV-302](../../pakeitimai/2025/XV-270.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11971
 
 5) padaromas kitas teisės akto pažeidimas.
 
@@ -1695,6 +1751,14 @@ priedas
 
 5. 2021 m. liepos 14 d. Europos Parlamento ir Tarybos reglamentas (ES) 2021/1230 dėl tarptautinių mokėjimų Sąjungoje (kodifikuota redakcija), su paskutiniais pakeitimais, padarytais 2024 m. kovo 13 d. Europos Parlamento ir Tarybos reglamentu (ES) 2024/886.
 
+51. 2022 m. gruodžio 14 d. Europos Parlamento ir Tarybos direktyva (ES) 2022/2556, kuria iš dalies keičiamos direktyvos 2009/65/EB, 2009/138/EB, 2011/61/ES, 2013/36/ES, 2014/59/ES, 2014/65/ES, (ES) 2015/2366 ir (ES) 2016/2341 dėl finansų sektoriaus skaitmeninės veiklos atsparumo.
+Papildyta punktu:
+[Nr. XV-302](../../pakeitimai/2025/XV-270.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11971
+
+52. 2022 m. gruodžio 14 d. Europos Parlamento ir Tarybos reglamentas (ES) 2022/2554 dėl skaitmeninės veiklos atsparumo finansų sektoriuje, kuriuo iš dalies keičiami reglamentai (EB) Nr. 1060/2009, (ES) Nr. 648/2012, (ES) Nr. 600/2014, (ES) Nr. 909/2014 ir (ES) 2016/1011.
+Papildyta punktu:
+[Nr. XV-302](../../pakeitimai/2025/XV-270.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11971
+
 6. 2023 m. gegužės 31 d. Europos Parlamento ir Tarybos reglamentas (ES) 2023/1113 dėl informacijos, teikiamos pervedant lėšas ir tam tikrą kriptoturtą, kuriuo iš dalies keičiama Direktyva (ES) 2015/849.
 
 _________________
@@ -1805,3 +1869,18 @@ Lietuvos Respublikos mokėjimų įstatymo Nr. VIII-1370 9, 81 straipsnių ir pri
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-137](../../pakeitimai/2025/XIV-3094.md), 2025-03-27, paskelbta TAR 2025-04-02, i. k. 2025-05779
 Lietuvos Respublikos mokėjimų įstatymo Nr. VIII-1370 9, 81 straipsnių ir priedo pakeitimo ir Įstatymo papildymo 9-1 straipsniu įstatymo Nr. XIV-3094 2 straipsnio pakeitimo įstatymas
+
+21.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-270](../../pakeitimai/2025/XV-270.md), 2025-06-12, paskelbta TAR 2025-06-19, i. k. 2025-11119
+Lietuvos Respublikos mokėjimų įstatymo Nr. VIII-1370 3 straipsnio pakeitimo įstatymas
+
+22.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-302](../../pakeitimai/2025/XV-270.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11971
+Lietuvos Respublikos mokėjimų įstatymo Nr. VIII-1370 2, 3, 56, 57, 76, 80 straipsnių ir priedo pakeitimo įstatymas
+
+23.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-325](../../pakeitimai/2025/XV-270.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11986
+Lietuvos Respublikos mokėjimų įstatymo Nr. VIII-1370 2 straipsnio pakeitimo ir Įstatymo papildymo 55-1 straipsniu įstatymas
