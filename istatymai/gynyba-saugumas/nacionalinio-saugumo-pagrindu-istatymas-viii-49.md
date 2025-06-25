@@ -526,7 +526,7 @@ PirmasIS skirsnis
 ĮSTATYMŲ LEIDYBA
 
 Seimas rūpinasi, kad būtų laiku priimti nacionaliniam saugumui užtikrinti būtini įstatymai, kiti teisės aktai, galiojančių įstatymų papildymai ir pakeitimai.
-Seimas, atsižvelgdamas į ilgalaikius nacionalinio saugumo užtikrinimo poreikius, Valstybės gynimo tarybos nutarimus, įstatymu reglamentuoja krašto apsaugos sistemą, taip pat įstatymu nustato principinę kariuomenės struktūrą, ribinius karių ir Lietuvos kariuomenės darbuotojų, dirbančių pagal darbo sutartis ir gaunančių darbo užmokestį iš valstybės biudžeto ir valstybės pinigų fondų (išskyrus darbuotojus, gaunančius darbo užmokestį iš Europos Sąjungos struktūrinės, kitos Europos Sąjungos finansinės paramos ir tarptautinės finansinės paramos lėšų (išskyrus techninės paramos lėšas), ir kiekvieno laipsnio vyresniųjų karininkų, generolų ir admirolų skaičius.
+Seimas, atsižvelgdamas į ilgalaikius nacionalinio saugumo užtikrinimo poreikius, Valstybės gynimo tarybos nutarimus, įstatymu reglamentuoja krašto apsaugos sistemą, taip pat įstatymu nustato principinę kariuomenės struktūrą, ribinius karių, pulkininkų, jūrų kapitonų, generolų ir admirolų skaičius.
 Seimas įgyvendina nacionalinio saugumo pagrindų nuostatas sukurdamas teisinę nacionalinio saugumo ir gynybos bazę – įstatymais reglamentuoja nacionalinį saugumą užtikrinančių institucijų veiklą.
 Skirsnio pakeitimai:
 Nr. VIII-1997, 2000 10 10, Žin., 2000, Nr. 92-2849 (2000 10 31)
@@ -538,6 +538,7 @@ Skirsnio pakeitimai:
 [Nr. XIII-621](../../pakeitimai/2017/XIII-545.md), 2017-07-11, paskelbta TAR 2017-07-20, i. k. 2017-12472
 [Nr. XIII-1812](../../pakeitimai/2018/XIII-1812.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21827
 [Nr. XIII-2350](../../pakeitimai/2019/XIII-2255--2020-01-01.md), 2019-07-16, paskelbta TAR 2019-07-29, i. k. 2019-12440
+[Nr. XV-341](../../pakeitimai/2025/XV-341.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12001
 
 AntrasIS skirsnis
 SPRENDIMAI DĖL VALSTYBĖS GYNYBOS
@@ -586,9 +587,9 @@ Taikos metu kariuomenė savarankiškai ir bendradarbiaudama su NATO institucijom
 – įstatymų nustatytais atvejais ir tvarka gali būti pasitelkiama teikti pagalbą kitoms valstybės ir savivaldybių institucijoms, taip pat įstatymų nustatyta tvarka organizuoja, koordinuoja, vadovauja ir vykdo žmonių paieškos ir gelbėjimo bei teršimo incidentų likvidavimo darbus, organizuoja ir vykdo saugomų asmenų, atvykstančių krašto apsaugos ministro ar kariuomenės vado oficialiu kvietimu, apsaugą.
 Kariuomenė turi būti rengiama ugdant kario asmenybę, pilietiškumą ir patriotizmą, profesionalius įgūdžius ir kario etiką. Vadai turi puoselėti karių ir civilių gyventojų tarpusavio supratimą ir pasitikėjimą.
 Karo tarnybos rūšis ir atlikimo tvarką bei karių teisinį statusą reglamentuoja Lietuvos Respublikos Konstitucija, įstatymai ir kiti teisės aktai.
-Kariuomenės vienetai komplektuojami iš profesinės, savanoriškos nenuolatinės karo tarnybos, nuolatinės privalomosios pradinės karo tarnybos ir tarnybą rezerve atliekančių karių. Tarnybą rezerve atliekančių karių karinių įgūdžių atnaujinimas turi atitikti valstybės gynybinius poreikius.
+Kariuomenės vienetai komplektuojami iš profesinės, savanoriškos nenuolatinės karo tarnybos, privalomosios pradinės karo tarnybos ir tarnybą rezerve atliekančių karių. Tarnybą rezerve atliekančių karių karinių įgūdžių atnaujinimas turi atitikti valstybės gynybinius poreikius.
 Kariuomenę sudaro šios pajėgų rūšys: sausumos pajėgos, karinės oro pajėgos, karinės jūrų pajėgos, specialiųjų operacijų pajėgos. Kariuomenės pajėgų rūšių sudėtį, uždavinius ir funkcijas nustato įstatymai ir kiti teisės aktai.
-Principinę kariuomenės struktūrą krašto apsaugos ministro teikimu, jam gavus Valstybės gynimo tarybos pritarimą ir Vyriausybės įgaliojimą, tvirtina Seimas.
+Principinę kariuomenės struktūrą, ribinius karių, pulkininkų, jūrų kapitonų, generolų ir admirolų skaičius krašto apsaugos ministro teikimu svarsto Valstybės gynimo taryba. Valstybės gynimo tarybai pritarus, principinę kariuomenės struktūrą Vyriausybės teikimu tvirtina Seimas įstatymu.
 Teisėsaugą kariuomenėje ir visoje krašto apsaugos sistemoje įstatymų ir kitų teisės aktų nustatyta tvarka vykdo Lietuvos teisėsaugos institucijų specializuoti padaliniai ir karo policija. Karinės teisėsaugos specializuoti padaliniai ir pareigybės steigiami prokuratūros ir ikiteisminio tyrimo institucijose. Karių ir karininkų bylas dėl tarnybos arba su tarnyba susijusių teisės pažeidimų nagrinėja specializuotas teismas. Karo policijos statusą, jurisdikciją, uždavinius ir funkcijas nustato įstatymai.
 Skyriaus pakeitimai:
 Nr. VIII-770, 1998 06 04, Žin., 1998, Nr. 55-1520 (1998 06 17)
@@ -608,6 +609,7 @@ Skyriaus pakeitimai:
 [Nr. XIII-3239](../../pakeitimai/2020/XIII-3118.md), 2020-06-30, paskelbta TAR 2020-07-16, i. k. 2020-15876
 [Nr. XIII-3440](../../pakeitimai/2020/XIII-3118.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24617
 [Nr. XIV-2732](../../pakeitimai/2024/XIV-2650.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11569
+[Nr. XV-341](../../pakeitimai/2025/XV-341.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12001
 
 19 skyrius
 VIDAUS REIKALŲ MINISTERIJA, POLICIJA IR KITOS MINISTERIJOS VALDYMO SRIČIAI PRIKLAUSANČIOS VIEŠĄJĮ SAUGUMĄ UŽTIKRINANČIOS ĮSTAIGOS
@@ -916,3 +918,8 @@ Lietuvos Respublikos nacionalinio saugumo pagrindų įstatymo Nr. VIII-49 pried�
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2732](../../pakeitimai/2024/XIV-2650.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11569
 Lietuvos Respublikos nacionalinio saugumo pagrindų įstatymo Nr. VIII-49 5 straipsnio ir priedėlio pakeitimo įstatymas
+
+22.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-341](../../pakeitimai/2025/XV-341.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12001
+Lietuvos Respublikos nacionalinio saugumo pagrindų įstatymo Nr. VIII-49 priedėlio pakeitimo įstatymas
