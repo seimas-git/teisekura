@@ -67,7 +67,9 @@ Straipsnio dalies pakeitimai:
 
 16. Savivaldybės tarybos narių grupė – ne mažiau kaip 2 susivieniję savivaldybės tarybos nariai, nepriklausantys savivaldybės tarybos narių frakcijai, savivaldybės tarybos posėdyje viešu pareiškimu, įteiktu posėdžio pirmininkui, deklaravę, kad veiklą savivaldybės taryboje tęsia grupėje.
 
-17. Savivaldybės tarybos opozicija – savivaldybės tarybos mažumai priklausančių ir savivaldybės tarybos posėdyje viešu pareiškimu, įteiktu posėdžio pirmininkui, opozicinėmis pasiskelbusių savivaldybės tarybos narių frakcijų, savivaldybės tarybos narių grupių, į jokią frakciją ar grupę nesusivienijusių savivaldybės tarybos narių visuma, pateikusi savo veiklos kryptis.
+17. Savivaldybės tarybos opozicija – savivaldybės tarybos mažumai priklausanti (-čios) frakcija (-os), grupė (-ės), į jokią frakciją ar grupę nesusivieniję (-ęs) savivaldybės tarybos nariai (‑ys) ar jų koalicija (-os), apie savo priklausymą opozicijai paskelbę viešu (-ais) pareiškimu (-ais) savivaldybės tarybos posėdyje ir juos įteikę posėdžio pirmininkui.
+Straipsnio dalies pakeitimai:
+[Nr. XV-342](../../pakeitimai/2025/XV-342.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12012
 
 18. Savivaldybės tarybos opozicijos lyderis – daugiau nei pusės savivaldybės tarybos narių, priklausančių savivaldybės tarybos opozicijai, savivaldybės tarybos posėdyje viešu pareiškimu, įteiktu posėdžio pirmininkui, deklaruotas savivaldybės tarybos opozicijai atstovaujantis tarybos narys. Jis atlieka šiuo įstatymu ir savivaldybės tarybos reglamentu jam pavestas funkcijas, turi šiame įstatyme ir reglamente nustatytas teises.
 Straipsnio dalies pakeitimai:
@@ -801,9 +803,10 @@ Straipsnio dalies pakeitimai:
 
 6. Savivaldybės tarybos komisijų darbe patariamojo balso teise reglamento nustatyta tvarka gali dalyvauti joms nepriklausantys tarybos nariai, suinteresuoti asmenys.
 
-7. Savivaldybės tarybos komisijų posėdžių metu daromas garso ir vaizdo įrašas. Komisijų posėdžiai, išskyrus komisijų uždarus posėdžius, transliuojami tiesiogiai ir komisijų posėdžių garso ir vaizdo įrašai Dokumentų ir archyvų įstatymo nustatyta tvarka saugomi informacinėse laikmenose ir skelbiami viešai reglamento nustatyta tvarka savivaldybės interneto svetainėje. Antikorupcijos komisijai šios dalies nuostatos taikomos, jeigu ji nenusprendžia kitaip. Svarstant valstybės, tarnybos, komercinę paslaptį sudarančią, su asmens duomenimis, kurių viešinimas neatitiktų Reglamento (ES) 2016/679 reikalavimų, susijusią informaciją ir (ar) teisės aktų, kuriuose yra valstybės, tarnybos, komercinę paslaptį sudarančios, su asmens duomenimis, kurių viešinimas neatitiktų Reglamento (ES) 2016/679 reikalavimų, susijusios informacijos, projektus, posėdžių garso ir vaizdo įrašai neviešinami.
+7. Savivaldybės tarybos komisijų posėdžių metu daromas garso ir vaizdo įrašas. Komisijų posėdžiai, išskyrus komisijų uždarus posėdžius, transliuojami tiesiogiai ir komisijų posėdžių garso ir vaizdo įrašai Dokumentų ir archyvų įstatymo nustatyta tvarka saugomi informacinėse laikmenose ir skelbiami viešai reglamento nustatyta tvarka savivaldybės interneto svetainėje. Svarstant valstybės, tarnybos, komercinę paslaptį sudarančią, su asmens duomenimis, kurių viešinimas neatitiktų Reglamento (ES) 2016/679 reikalavimų, susijusią informaciją ir (ar) teisės aktų, kuriuose yra valstybės, tarnybos, komercinę paslaptį sudarančios, su asmens duomenimis, kurių viešinimas neatitiktų Reglamento (ES) 2016/679 reikalavimų, susijusios informacijos, projektus, posėdžių garso ir vaizdo įrašai neviešinami.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2688](../../pakeitimai/2024/XIV-2688.md), 2024-06-06, paskelbta TAR 2024-06-19, i. k. 2024-11166
+[Nr. XV-342](../../pakeitimai/2025/XV-342.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12012
 
 8. Savivaldybės tarybos komisijos posėdis gali vykti nuotoliniu būdu ar mišriuoju būdu. Sprendimą organizuoti posėdį nuotoliniu būdu arba mišriuoju būdu priima komisijos pirmininkas savo iniciatyva arba gavęs komisijos nario prašymą dalyvauti posėdyje nuotoliniu būdu. Apie priimtą sprendimą komisijos posėdį organizuoti nuotoliniu būdu arba mišriuoju būdu nedelsiant elektroninių ryšių priemonėmis turi būti pranešta komisijos nariams ir kitiems posėdžio dalyviams. Mišriuoju būdu organizuojamame posėdyje kiti komisijos nariai ir kiti posėdžio dalyviai savo pasirinkimu gali dalyvauti nuotoliniu būdu arba atvykę į komisijos posėdžių salę. Komisijos posėdžiai nuotoliniu būdu arba mišriuoju būdu vykti negali, jeigu tam raštu prieštarauja daugiau kaip pusė visų komisijos narių, išskyrus:
 
@@ -2887,3 +2890,8 @@ Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 6 straipsnio pakeitim
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-145](../../pakeitimai/2025/XV-145.md), 2025-04-08, paskelbta TAR 2025-04-14, i. k. 2025-06513
 Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 25 straipsnio pakeitimo įstatymas
+
+87.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-342](../../pakeitimai/2025/XV-342.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12012
+Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 3 ir 22 straipsnių pakeitimo įstatymas
