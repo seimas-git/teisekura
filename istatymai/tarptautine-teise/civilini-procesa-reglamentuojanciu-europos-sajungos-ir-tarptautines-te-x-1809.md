@@ -17,7 +17,10 @@ SUTARTIES DĖL EUROPOS SĄJUNGOS VEIKIMO 280 IR 299 STRAIPSNIŲ ĮGYVENDINIMAS
 
 2 straipsnis. Vykdomųjų raštų išdavimas
 
-Vykdomuosius raštus dėl Europos Sąjungos Tarybos, Europos Komisijos ar Europos Centrinio Banko sprendimų, kuriais asmenims, išskyrus valstybes, skiriama piniginė prievolė, taip pat dėl Europos Sąjungos Teisingumo Teismo sprendimų suinteresuotos šalies prašymu nedelsdamas, bet ne vėliau kaip per penkias darbo dienas, išduoda Lietuvos apeliacinis teismas.
+Vykdomuosius raštus dėl Europos Sąjungos Tarybos, Europos Komisijos, Europos Centrinio Banko ar Europos Sąjungos Kovos su pinigų plovimu ir teroristų finansavimu institucijos sprendimų, kuriais asmenims, išskyrus valstybes, skiriama piniginė prievolė, taip pat dėl Europos Sąjungos Teisingumo Teismo sprendimų suinteresuotos šalies prašymu nedelsdamas, bet ne vėliau kaip per penkias darbo dienas išduoda Lietuvos apeliacinis teismas.
+
+Straipsnio pakeitimai:
+[Nr. XV-328](../../pakeitimai/2025/XV-328.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11988
 
 Skirsnio pakeitimai:
 [Nr. XII-2750](../../pakeitimai/2016/XII-2750.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26872
@@ -767,6 +770,10 @@ Papildyta punktu:
 Papildyta punktu:
 [Nr. XIV-1962](../../pakeitimai/2023/XIV-1962.md), 2023-05-18, paskelbta TAR 2023-05-25, i. k. 2023-09976
 
+15. 2024 m. gegužės 31 d. Europos Parlamento ir Tarybos reglamentas (ES) 2024/1620, kuriuo įsteigiama Kovos su pinigų plovimu ir teroristų finansavimu institucija ir iš dalies keičiami reglamentai (ES) Nr. 1093/2010, (ES) Nr. 1094/2010 ir (ES) Nr. 1095/2010.
+Papildyta straipsnio dalimi:
+[Nr. XV-328](../../pakeitimai/2025/XV-328.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11988
+
 Priedo pakeitimai:
 [Nr. XIV-673](../../pakeitimai/2021/XIV-673.md), 2021-11-18, paskelbta TAR 2021-11-25, i. k. 2021-24271
 
@@ -841,3 +848,8 @@ Lietuvos Respublikos civilinį procesą reglamentuojančių Europos Sąjungos ir
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2249](../../pakeitimai/2023/XIV-2249.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22979
 Lietuvos Respublikos civilinį procesą reglamentuojančių Europos Sąjungos ir tarptautinės teisės aktų įgyvendinimo įstatymo Nr. X-1809 31-5 ir 31-9 straipsnių pakeitimo įstatymas
+
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-328](../../pakeitimai/2025/XV-328.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11988
+Lietuvos Respublikos civilinį procesą reglamentuojančių Europos Sąjungos ir tarptautinės teisės aktų įgyvendinimo įstatymo Nr. X-1809 2 straipsnio ir priedo pakeitimo įstatymas
