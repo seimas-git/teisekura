@@ -157,7 +157,9 @@ e) įsigyjamos iš atskirų turizmo paslaugų teikėjų naudojantis susietosiomi
 
 3. Šio įstatymo 4 straipsnio 1 dalies 2 punkto e papunktyje nurodytu atveju turizmo paslaugų teikėjas, kuriam perduoti keliautojo duomenys, nedelsdamas informuoja kelionių organizatorių apie organizuotos turistinės kelionės sutarties sudarymą ir pateikia kelionių organizatoriui jo, kaip kelionių organizatoriaus, prievolėms įvykdyti būtiną informaciją. Gavęs šią informaciją, kelionių organizatorius iš karto patvariojoje laikmenoje pateikia keliautojui Civilinio kodekso 6.748 straipsnio 1 dalyje ir 6.749 straipsnio 2 dalyje nurodytą informaciją.
 
-4. Informacijos teikimo formas, kurios naudojamos sudarant organizuotos turistinės kelionės sutartį fiziškai dalyvaujant kelionių organizatoriui arba kelionių pardavimo agentui ir keliautojui ar nuotoliniu būdu (telefonu, elektroniniu būdu), tvirtina ekonomikos ir inovacijų ministras.
+4. Informacijos teikimo formas, kurios naudojamos sudarant organizuotos turistinės kelionės sutartį fiziškai dalyvaujant kelionių organizatoriui arba kelionių pardavimo agentui ir keliautojui ar nuotoliniu būdu (telefonu, elektroniniu būdu), tvirtina Lietuvos Respublikos Vyriausybės įgaliota institucija.
+Straipsnio dalies pakeitimai:
+[Nr. XV-329](../../pakeitimai/2025/XV-329.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11989
 
 5. Kelionių organizatorius, kelionių pardavimo agentas atsako už pateiktos informacijos, kuri yra neatskiriama organizuotos turistinės kelionės sutarties dalis, teisingumą, išsamumą ir tikslumą.
 
@@ -165,7 +167,9 @@ e) įsigyjamos iš atskirų turizmo paslaugų teikėjų naudojantis susietosiomi
 
 1. Organizuotos turistinės kelionės sutartis tarp tiesiogiai arba per kelionių pardavimo agentus veikiančio kelionių organizatoriaus ir keliautojo sudaroma vadovaujantis Lietuvos Respublikos valstybinės kalbos įstatymo ir Civilinio kodekso nuostatomis.
 
-2. Organizuotos turistinės kelionės sutarties standartines sąlygas tvirtina Lietuvos Respublikos Vyriausybės įgaliota institucija.
+2. Organizuotos turistinės kelionės sutarties standartines sąlygas tvirtina Vyriausybės įgaliota institucija.
+Straipsnio dalies pakeitimai:
+[Nr. XV-329](../../pakeitimai/2025/XV-329.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11989
 
 ANTRASIS SKIRSNIS
 KELIONIŲ ORGANIZATORIUS
@@ -190,7 +194,9 @@ c) prašyme išduoti kelionių organizatoriaus pažymėjimą ir kartu pateiktuos
 
 4) viešai skelbti aktualią informaciją apie parduodamas organizuotas turistines keliones, kitas turizmo paslaugas;
 
-5) kai jis yra išvykstamojo turizmo kelionių organizatorius ir (ar) atvykstamojo turizmo kelionių organizatorius, ne vėliau kaip per 20 darbo dienų nuo atitinkamo ketvirčio pabaigos Vyriausybės įgaliotai institucijai pateikti šios institucijos nustatytos formos ataskaitą, kurioje pateikiami duomenys, reikalingi kelionių organizatoriaus veiklos priežiūrai atlikti (toliau – kelionių organizatoriaus ataskaita);
+5) kai jis yra išvykstamojo turizmo kelionių organizatorius ir (ar) atvykstamojo turizmo kelionių organizatorius, ne vėliau kaip per 30 darbo dienų nuo atitinkamo ketvirčio pabaigos Vyriausybės įgaliotai institucijai pateikti Vyriausybės įgaliotos institucijos nustatytos formos ataskaitą, kurioje pateikiami duomenys, reikalingi kelionių organizatoriaus veiklos priežiūrai atlikti, (toliau – kelionių organizatoriaus ataskaita);
+Straipsnio punkto pakeitimai:
+[Nr. XV-329](../../pakeitimai/2025/XV-329.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11989
 
 6) kai jis yra išvykstamojo turizmo kelionių organizatorius ir (ar) atvykstamojo turizmo kelionių organizatorius organizuojant keliones užsakomaisiais skrydžiais, pasibaigus atitinkamam mėnesiui, ne vėliau kaip per 5 darbo dienas nuo paskutinės mėnesio dienos, Vyriausybės įgaliotai institucijai pateikti įplaukų lentelę, kurios formą tvirtina Vyriausybės įgaliota institucija;
 
@@ -267,6 +273,8 @@ c) prašyme išduoti kelionių organizatoriaus pažymėjimą ir kartu pateiktuos
 3) kelionių organizatorius, likus ne mažiau kaip 20 darbo dienų iki turimo prievolių įvykdymo užtikrinimo dokumento galiojimo pabaigos, Vyriausybės įgaliotai institucijai nepateikia naujo kelionių organizatoriaus prievolių įvykdymo užtikrinimą patvirtinančio dokumento ir prievolių įvykdymo užtikrinimą patvirtinančiame dokumente nurodytą prievolių įvykdymo užtikrinimo sumą pagrindžiančių dokumentų;
 
 4) kelionių organizatorius nevykdo šio įstatymo 7 straipsnio 2 dalies 5, 6 ir 7 punktuose nustatytų įpareigojimų;
+Straipsnio punkto pakeitimai:
+[Nr. XV-329](../../pakeitimai/2025/XV-329.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11989
 
 5) kelionių organizatorius raštu praneša kreditoriams ir Vyriausybės įgaliotai institucijai apie tai, kad negali arba neketina vykdyti įsipareigojimų;
 
@@ -280,7 +288,9 @@ c) prašyme išduoti kelionių organizatoriaus pažymėjimą ir kartu pateiktuos
 
 4. Kai Vyriausybės įgaliota institucija sustabdo kelionių organizatoriaus pažymėjimo galiojimą, kelionių organizatorius nuo pranešimo apie Vyriausybės įgaliotos institucijos sprendimą sustabdyti kelionių organizatoriaus pažymėjimo galiojimą gavimo dienos neturi teisės prisiimti naujų įsipareigojimų keliautojams, tačiau privalo vykdyti visus iki Vyriausybės įgaliotos institucijos pranešimo apie sprendimą sustabdyti kelionių organizatoriaus pažymėjimo galiojimą gavimo dienos prisiimtus įsipareigojimus keliautojams.
 
-5. Vyriausybės įgaliota institucija kelionių organizatoriaus prašymu iki 12 mėnesių sustabdo kelionių organizatoriaus pažymėjimo galiojimą, jeigu kelionių organizatorius yra įvykdęs visus savo organizuotų turistinių kelionių įsipareigojimus keliautojams, pateikia tai pagrindžiančius dokumentus ir jeigu nėra šio straipsnio 1 dalyje nurodytų aplinkybių. Kelionių organizatoriaus pažymėjimo galiojimo sustabdymas kelionių organizatoriaus prašymu pratęsiamas ne daugiau kaip vieną kartą iki 6 mėnesių. Naują prašymą sustabdyti kelionių organizatoriaus pažymėjimo galiojimą kelionių organizatorius gali pateikti praėjus ne mažiau kaip 6 mėnesiams nuo kelionių organizatoriaus pažymėjimo galiojimo sustabdymo pagal šios dalies nuostatas panaikinimo.
+5. Vyriausybės įgaliota institucija kelionių organizatoriaus prašymu per 20 darbo dienų nuo prašymo ir visų sprendimui priimti būtinų dokumentų gavimo dienos iki 12 mėnesių sustabdo kelionių organizatoriaus pažymėjimo galiojimą, jeigu kelionių organizatorius yra įvykdęs visus savo organizuotų turistinių kelionių įsipareigojimus keliautojams, pateikia tai pagrindžiančius dokumentus ir jeigu nėra šio straipsnio 1 dalyje nurodytų aplinkybių. Kelionių organizatoriaus pažymėjimo galiojimo sustabdymas kelionių organizatoriaus prašymu pratęsiamas ne daugiau kaip vieną kartą iki 6 mėnesių. Naują prašymą sustabdyti kelionių organizatoriaus pažymėjimo galiojimą kelionių organizatorius gali pateikti praėjus ne mažiau kaip 6 mėnesiams nuo kelionių organizatoriaus pažymėjimo galiojimo sustabdymo pagal šios dalies nuostatas panaikinimo.
+Straipsnio dalies pakeitimai:
+[Nr. XV-329](../../pakeitimai/2025/XV-329.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11989
 
 6. Jeigu kelionių organizatorius per šio straipsnio 3 dalyje nustatytą terminą pašalina šio straipsnio 1 dalyje nurodytas aplinkybes arba kelionių organizatoriaus pažymėjimo galiojimo sustabdymo, atlikto šio straipsnio 5 dalyje nustatytu pagrindu, panaikinimo dieną nėra šio straipsnio 1 dalyje nurodytų aplinkybių, Vyriausybės įgaliota institucija ne vėliau kaip kitą darbo dieną nuo informacijos apie minėtų aplinkybių pašalinimą ar jų nebuvimą ir tai pagrindžiančių dokumentų gavimo dienos panaikina kelionių organizatoriaus pažymėjimo galiojimo sustabdymą.
 
@@ -290,9 +300,13 @@ c) prašyme išduoti kelionių organizatoriaus pažymėjimą ir kartu pateiktuos
 
 11 straipsnis. Kelionių organizatoriaus pažymėjimo galiojimo panaikinimas
 
-1. Kai paaiškėja, kad kelionių organizatorius neatitinka šio įstatymo 7 straipsnio 2 dalies 11 punkte nustatytų reikalavimų, arba kai įstatymų, reglamentuojančių finansinę atskaitomybę, nustatytais atvejais kelionių organizatorius Juridinių asmenų registro tvarkytojui Civilinio kodekso 2.66 straipsnio 4 dalyje nustatyta tvarka nepateikė metinių finansinių ataskaitų rinkinio arba metinės ataskaitos, Vyriausybės įgaliota institucija raštu įspėja kelionių organizatorių apie kelionių organizatoriaus pažymėjimo galiojimo panaikinimą, jeigu kelionių organizatorius per 3 mėnesius nuo Vyriausybės įgaliotos institucijos įspėjimo gavimo dienos nepašalina šioje dalyje nurodyto trūkumo.
+1. Kai paaiškėja, kad kelionių organizatorius neatitinka šio įstatymo 7 straipsnio 2 dalies 11 punkte nustatytų reikalavimų, arba kai įstatymų, reglamentuojančių finansinę atskaitomybę, nustatytais atvejais kelionių organizatorius Juridinių asmenų registro duomenų tvarkytojui Civilinio kodekso 2.66 straipsnio 4 dalyje nustatyta tvarka nepateikė metinių finansinių ataskaitų rinkinio (metinių konsoliduotųjų finansinių ataskaitų rinkinio), vadovybės ataskaitos (konsoliduotosios vadovybės ataskaitos) ir, kai taikytina, deklaracijos, nurodytos Įmonių ir įmonių grupių atskaitomybės įstatyme, ar veiklos ataskaitos arba metinės ataskaitos, Vyriausybės įgaliota institucija raštu įspėja kelionių organizatorių apie kelionių organizatoriaus pažymėjimo galiojimo panaikinimą, jeigu kelionių organizatorius per 3 mėnesius nuo Vyriausybės įgaliotos institucijos įspėjimo gavimo dienos nepašalina šioje dalyje nurodyto trūkumo.
+Straipsnio dalies pakeitimai:
+[Nr. XV-329](../../pakeitimai/2025/XV-329.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11989
 
-2. Vyriausybės įgaliota institucija kitą darbo dieną nuo nurodytų aplinkybių atsiradimo momento panaikina kelionių organizatoriaus pažymėjimo galiojimą, kai:
+2. Vyriausybės įgaliota institucija kitą darbo dieną nuo bent vienos iš šioje dalyje nurodytų aplinkybių atsiradimo momento panaikina kelionių organizatoriaus pažymėjimo galiojimą:
+Straipsnio dalies pakeitimai:
+[Nr. XV-329](../../pakeitimai/2025/XV-329.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11989
 
 1) kelionių organizatorius per šio įstatymo 10 straipsnio 3 dalies pirmame sakinyje nustatytą terminą arba šio įstatymo 10 straipsnio 3 dalyje nustatyta tvarka pratęstą terminą nepašalina pažeidimų, dėl kurių kelionių organizatoriaus pažymėjimo galiojimas buvo sustabdytas;
 
@@ -310,7 +324,9 @@ c) prašyme išduoti kelionių organizatoriaus pažymėjimą ir kartu pateiktuos
 
 8) Vyriausybės įgaliota institucija nustato, kad kelionių organizatorius – juridinis asmuo – turi finansinių sunkumų.
 
-3. Vyriausybės įgaliota institucija kelionių organizatoriaus prašymu panaikina kelionių organizatoriaus pažymėjimo galiojimą, jeigu kelionių organizatorius yra įvykdęs visus savo organizuotų turistinių kelionių įsipareigojimus keliautojams ir pateikia tai pagrindžiančius dokumentus.
+3. Vyriausybės įgaliota institucija kelionių organizatoriaus prašymu per 20 darbo dienų nuo prašymo ir visų sprendimui priimti būtinų dokumentų gavimo dienos panaikina kelionių organizatoriaus pažymėjimo galiojimą, jeigu kelionių organizatorius yra įvykdęs visus savo organizuotų turistinių kelionių įsipareigojimus keliautojams ir pateikia tai pagrindžiančius dokumentus.
+Straipsnio dalies pakeitimai:
+[Nr. XV-329](../../pakeitimai/2025/XV-329.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11989
 
 4. Vyriausybės įgaliota institucija ne vėliau kaip kitą darbo dieną nuo sprendimo panaikinti kelionių organizatoriaus pažymėjimo galiojimą priėmimo dienos raštu praneša kelionių organizatoriui apie Vyriausybės įgaliotos institucijos sprendimą panaikinti kelionių organizatoriaus pažymėjimo galiojimą.
 
@@ -319,13 +335,16 @@ KELIONIŲ ORGANIZATORIAUS PRIEVOLIŲ ĮVYKDYMO UŽTIKRINIMAS
 
 12 straipsnis. Kelionių organizatoriaus prievolių įvykdymo užtikrinimas
 
-1. Lietuvos Respublikoje įsteigto kelionių organizatoriaus prievolių įvykdymas užtikrinamas galiojančiu draudimo įmonės prievolių įvykdymo laidavimo draudimu ir (ar) finansų įstaigos suteikiama finansine garantija.
+1. Lietuvos Respublikoje įsteigto kelionių organizatoriaus prievolių įvykdymas užtikrinamas galiojančiu draudimo įmonės prievolių įvykdymo laidavimo draudimu ir (ar) kredito įstaigos suteikiama finansine garantija. Kelionių organizatoriaus prievolių įvykdymo užtikrinimas privalo būti išduotas Lietuvos Respublikoje, kitoje Europos Sąjungos valstybėje narėje ar Europos ekonominėje erdvėje įsisteigusios kredito įstaigos ar draudimo įmonės.
 
-2. Kelionių organizatorius privalo pateikti Vyriausybės įgaliotai institucijai draudimo įmonės pasirašytą prievolių įvykdymo laidavimo draudimo sutartį ir (ar) finansų įstaigos suteiktą finansinę garantiją, pagal kurias atitinkamai draudimo įmonė arba finansų įstaiga įsipareigoja sumokėti Vyriausybės įgaliotos institucijos reikalaujamą pagrįstą sumą keliautojų nuostoliams kompensuoti, neviršijančią atitinkamai laidavimo draudimo sutartyje ir (ar) finansų įstaigos suteiktoje finansinėje garantijoje nurodytos sumos, jeigu kelionių organizatorius nevykdys šio įstatymo 15 straipsnio 1 dalyje nustatytų prievolių.
+2. Kelionių organizatorius privalo pateikti Vyriausybės įgaliotai institucijai draudimo įmonės pasirašytą prievolių įvykdymo laidavimo draudimo sutartį ir (ar) kredito įstaigos suteiktą finansinę garantiją, pagal kurias atitinkamai draudimo įmonė arba kredito įstaiga įsipareigoja sumokėti Vyriausybės įgaliotos institucijos reikalaujamą pagrįstą sumą keliautojų nuostoliams kompensuoti, neviršijančią atitinkamai laidavimo draudimo sutartyje ir (ar) kredito įstaigos suteiktoje finansinėje garantijoje nurodytos sumos, jeigu kelionių organizatorius nevykdys šio įstatymo 15 straipsnio 1 dalyje nustatytų prievolių.
 
-3. Kelionių organizatoriaus su draudimo įmone sudarytos prievolių įvykdymo laidavimo draudimo sutarties ir (ar) finansų įstaigos suteiktos finansinės garantijos trumpiausias galiojimo terminas yra 3 mėnesiai.
+3. Kelionių organizatoriaus su draudimo įmone sudarytos prievolių įvykdymo laidavimo draudimo sutarties ir (ar) kredito įstaigos suteiktos finansinės garantijos trumpiausias galiojimo terminas yra 3 mėnesiai.
 
 4. Kelionių organizatoriaus prievolių įvykdymo užtikrinimo tvarką nustato Vyriausybė ar jos įgaliota institucija.
+
+Straipsnio pakeitimai:
+[Nr. XV-329](../../pakeitimai/2025/XV-329.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11989
 
 13 straipsnis. Kelionių organizatoriaus prievolių įvykdymo užtikrinimo sumos dydžiai
 
@@ -349,9 +368,12 @@ KELIONIŲ ORGANIZATORIAUS PRIEVOLIŲ ĮVYKDYMO UŽTIKRINIMAS
 
 14 straipsnis. Prievolių įvykdymo užtikrinimo sumos tikslinimas
 
-1. Jeigu kelionių organizatoriaus prievolių įvykdymo užtikrinimo suma tampa mažesnė, negu nustatyta šio įstatymo 13 straipsnyje, kelionių organizatorius privalo nedelsdamas, ne vėliau kaip per vieną darbo dieną nuo šioje dalyje numatytos aplinkybės atsiradimo, kreiptis į draudimo įmonę ar finansų įstaigą dėl prievolių įvykdymo užtikrinimo sumos patikslinimo. Draudimo įmonė ar finansų įstaiga ne vėliau kaip per 4 darbo dienas nuo kelionių organizatoriaus kreipimosi dienos priima sprendimą dėl prievolių įvykdymo užtikrinimo sumos patikslinimo. Kelionių organizatorius ne vėliau kaip per 5 darbo dienas nuo kelionių organizatoriaus kreipimosi į draudimo įmonę ar finansų įstaigą dienos privalo pateikti Vyriausybės įgaliotai institucijai prievolių įvykdymo užtikrinimą patvirtinantį dokumentą ir prievolių įvykdymo užtikrinimą patvirtinančiame dokumente nurodytą prievolių įvykdymo užtikrinimo sumą pagrindžiančius dokumentus.
+1. Jeigu kelionių organizatoriaus prievolių įvykdymo užtikrinimo suma tampa mažesnė, negu nustatyta šio įstatymo 13 straipsnyje, kelionių organizatorius privalo nedelsdamas, ne vėliau kaip per vieną darbo dieną nuo šioje dalyje nurodytos aplinkybės atsiradimo, kreiptis į draudimo įmonę ar kredito įstaigą dėl prievolių įvykdymo užtikrinimo sumos patikslinimo. Draudimo įmonė ar kredito įstaiga ne vėliau kaip per 4 darbo dienas nuo kelionių organizatoriaus kreipimosi dienos priima sprendimą dėl prievolių įvykdymo užtikrinimo sumos patikslinimo. Kelionių organizatorius ne vėliau kaip per 5 darbo dienas nuo kelionių organizatoriaus kreipimosi į draudimo įmonę ar kredito įstaigą dienos privalo pateikti Vyriausybės įgaliotai institucijai prievolių įvykdymo užtikrinimą patvirtinantį dokumentą ir prievolių įvykdymo užtikrinimą patvirtinančiame dokumente nurodytą prievolių įvykdymo užtikrinimo sumą pagrindžiančius dokumentus.
 
-2. Kelionių organizatorius neturi teisės prisiimti naujų įsipareigojimų keliautojams nuo jo kreipimosi į draudimo įmonę ar finansų įstaigą dėl prievolių įvykdymo užtikrinimo sumos patikslinimo dienos iki patikslinto prievolių įvykdymo užtikrinimą patvirtinančio dokumento pateikimo Vyriausybės įgaliotai institucijai.
+2. Kelionių organizatorius neturi teisės prisiimti naujų įsipareigojimų keliautojams nuo jo kreipimosi į draudimo įmonę ar kredito įstaigą dėl prievolių įvykdymo užtikrinimo sumos patikslinimo dienos iki patikslinto prievolių įvykdymo užtikrinimą patvirtinančio dokumento pateikimo Vyriausybės įgaliotai institucijai dienos.
+
+Straipsnio pakeitimai:
+[Nr. XV-329](../../pakeitimai/2025/XV-329.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11989
 
 15 straipsnis. Prievolių įvykdymo užtikrinimo mastas
 
@@ -363,7 +385,9 @@ KELIONIŲ ORGANIZATORIAUS PRIEVOLIŲ ĮVYKDYMO UŽTIKRINIMAS
 
 3) kupono keliautojui išdavimą šio įstatymo 18 straipsnyje nustatytomis sąlygomis ir tvarka.
 
-2. Vyriausybės įgaliota institucija, veikianti kaip naudos gavėja, turi teisę gauti prievolių įvykdymo užtikrinimo sumą bent dėl vienos iš nurodytų aplinkybių, atsiradusių laidavimo draudimo sutarties ir (ar) finansų įstaigos suteiktos finansinės garantijos galiojimo laikotarpiu:
+2. Vyriausybės įgaliota institucija, veikianti kaip naudos gavėja, turi teisę gauti prievolių įvykdymo užtikrinimo sumą bent dėl vienos iš šioje dalyje nurodytų aplinkybių, atsiradusių laidavimo draudimo sutarties ir (ar) kredito įstaigos suteiktos finansinės garantijos galiojimo laikotarpiu:
+Straipsnio dalies pakeitimai:
+[Nr. XV-329](../../pakeitimai/2025/XV-329.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11989
 
 1) kelionių organizatoriaus nemokumo;
 
@@ -393,11 +417,16 @@ KELIONIŲ ORGANIZATORIAUS PRIEVOLIŲ ĮVYKDYMO UŽTIKRINIMAS
 
 6. Prievolių įvykdymo laidavimo draudimo išmoka arba finansinėje garantijoje nustatyta suma mokama laikantis šių terminų:
 
-1) draudimo įmonė laidavimo draudimo išmoką ir (ar) finansų įstaiga suteiktoje finansinėje garantijoje nurodytą sumą, skirtą keliautojo grąžinimui, įskaitant būtiną organizuotos turistinės kelionės sutartyje numatytą apgyvendinimą tol, kol keliautojas grąžinamas, išmoka nedelsdama, ne vėliau kaip per vieną darbo dieną nuo Vyriausybės įgaliotos institucijos rašytinio reikalavimo ir jį patvirtinančių dokumentų gavimo dienos; šiuo atveju dokumentus ir su jais susijusią informaciją draudimo įmonei ir (ar) finansų įstaigai Vyriausybės įgaliota institucija pateikia nedelsdama, ne vėliau kaip per vieną darbo dieną nuo rašytinio reikalavimo ir jį patvirtinančių dokumentų gavimo dienos;
+1) draudimo įmonė laidavimo draudimo išmoką ir (ar) kredito įstaiga suteiktoje finansinėje garantijoje nurodytą sumą, skirtą keliautojo grąžinimui, įskaitant būtiną organizuotos turistinės kelionės sutartyje numatytą apgyvendinimą tol, kol keliautojas grąžinamas, išmoka nedelsdama, ne vėliau kaip per vieną darbo dieną nuo Vyriausybės įgaliotos institucijos rašytinio reikalavimo ir jį patvirtinančių dokumentų gavimo dienos; šiuo atveju dokumentus ir su jais susijusią informaciją draudimo įmonei ir (ar) kredito įstaigai Vyriausybės įgaliota institucija pateikia nedelsdama, ne vėliau kaip per vieną darbo dieną nuo rašytinio reikalavimo ir jį patvirtinančių dokumentų gavimo dienos;
 
-2) draudimo įmonė laidavimo draudimo išmoką ir (ar) finansų įstaiga suteiktoje finansinėje garantijoje nurodytą sumą, skirtą kitiems šiame straipsnyje nurodytiems nuostoliams kompensuoti, išmoka ne vėliau kaip per 10 darbo dienų nuo Vyriausybės įgaliotos institucijos rašytinio reikalavimo ir jį patvirtinančių dokumentų gavimo dienos.
+2) draudimo įmonė laidavimo draudimo išmoką ir (ar) kredito įstaiga suteiktoje finansinėje garantijoje nurodytą sumą, skirtą kitiems šiame straipsnyje nurodytiems nuostoliams kompensuoti, išmoka ne vėliau kaip per 10 darbo dienų nuo Vyriausybės įgaliotos institucijos rašytinio reikalavimo ir jį patvirtinančių dokumentų gavimo dienos.
 
-7. Draudimo įmonė laidavimo draudimo išmokos ir (ar) finansų įstaiga suteiktoje finansinėje garantijoje nurodytos sumos turi teisę nemokėti, kai turėtus nuostolius visiškai kompensuoja kelionių organizatorius, turizmo paslaugų rinkinio pardavėjas arba trečiasis asmuo, arba sumažinti laidavimo draudimo išmoką proporcingai kelionių organizatoriaus, turizmo paslaugų rinkinio pardavėjo arba trečiojo asmens atlygintų nuostolių sumos dydžiui. Trečiajam asmeniui, atlyginusiam nuostolius, pereina reikalavimo teisė į laidavimo draudimo išmoką ar jos dalį Civilinio kodekso nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-329](../../pakeitimai/2025/XV-329.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11989
+
+7. Draudimo įmonė laidavimo draudimo išmokos ir (ar) kredito įstaiga suteiktoje finansinėje garantijoje nurodytos sumos turi teisę nemokėti, kai turėtus nuostolius visiškai kompensuoja kelionių organizatorius, turizmo paslaugų rinkinio pardavėjas arba trečiasis asmuo, arba sumažinti laidavimo draudimo išmoką proporcingai kelionių organizatoriaus, turizmo paslaugų rinkinio pardavėjo arba trečiojo asmens atlygintų nuostolių sumos dydžiui. Trečiajam asmeniui, atlyginusiam nuostolius, pereina reikalavimo teisė į laidavimo draudimo išmoką ar jos dalį Civilinio kodekso nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-329](../../pakeitimai/2025/XV-329.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11989
 
 16 straipsnis. Prievolių įvykdymo užtikrinimo teritorija
 
@@ -442,7 +471,9 @@ KELIONIŲ PARDAVIMO AGENTAS
 
 1. Kelionių pardavimo agentas rinkodaros tikslais savo pavadinime gali vartoti žodžių junginį „kelionių agentūra“.
 
-2. Asmuo, norintis vykdyti kelionių pardavimo agento veiklą, Vyriausybės įgaliotai institucijai pateikia Vyriausybės įgaliotos institucijos nustatytos formos kelionių pardavimo agento deklaraciją, kurioje patvirtina, kad atitinka šio straipsnio 3 dalies 4 punkto reikalavimą, pateikia pelno (nuostolių) ataskaitą ir balansą, jeigu jie nėra pateikti Juridinių asmenų registro tvarkytojui (išskyrus fizinius asmenis), arba ūkinės veiklos pradžios balansą, parengtą vadovaujantis Įmonių atskaitomybės įstatymu, jeigu kelionių pardavimo agentas nevykdė veiklos. Kelionių pardavimo agentas veiklą gali vykdyti kitą dieną nuo kelionių pardavimo agento deklaracijos pateikimo Vyriausybės įgaliotai institucijai dienos arba nuo kelionių pardavimo agento deklaracijoje nurodytos dienos, jeigu ši diena vėlesnė negu kita diena po deklaracijos pateikimo dienos.
+2. Asmuo, norintis vykdyti kelionių pardavimo agento veiklą, Vyriausybės įgaliotai institucijai pateikia Vyriausybės įgaliotos institucijos nustatytos formos kelionių pardavimo agento deklaraciją, kurioje patvirtina, kad atitinka šio straipsnio 3 dalies 4 punkte nustatytą reikalavimą, pateikia pelno (nuostolių) ataskaitą ir balansą, jeigu jie nėra pateikti Juridinių asmenų registro duomenų tvarkytojui (išskyrus fizinius asmenis), arba ūkinės veiklos pradžios balansą, parengtą vadovaujantis Įmonių ir įmonių grupių atskaitomybės įstatymu, jeigu kelionių pardavimo agentas nevykdė veiklos. Kelionių pardavimo agentas veiklą gali vykdyti kitą dieną nuo kelionių pardavimo agento deklaracijos pateikimo Vyriausybės įgaliotai institucijai dienos arba nuo kelionių pardavimo agento deklaracijoje nurodytos dienos, jeigu ši diena vėlesnė negu kita diena po deklaracijos pateikimo dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-329](../../pakeitimai/2025/XV-329.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11989
 
 3. Kelionių pardavimo agentas privalo:
 
@@ -450,11 +481,15 @@ KELIONIŲ PARDAVIMO AGENTAS
 
 2) kelionių organizatoriaus vardu sudaryti organizuotos turistinės kelionės sutartis su keliautojais šio įstatymo 6 straipsnyje nustatyta tvarka;
 
-3) pasibaigus kalendoriniams metams, ne vėliau kaip per 90 darbo dienų nuo paskutinės kalendorinių metų dienos, pateikti Vyriausybės įgaliotai institucijai šios institucijos nustatytos formos ataskaitą, kurioje pateikiami duomenys, reikalingi kelionių pardavimo agento veiklos priežiūrai atlikti (toliau – kelionių pardavimo agento ataskaita);
+3) pasibaigus kalendoriniams metams, ne vėliau kaip per 110 darbo dienų nuo paskutinės kalendorinių metų dienos, pateikti Vyriausybės įgaliotai institucijai šios institucijos nustatytos formos ataskaitą, kurioje pateikiami duomenys, reikalingi kelionių pardavimo agento veiklos priežiūrai atlikti (toliau – kelionių pardavimo agento ataskaita);
+Straipsnio punkto pakeitimai:
+[Nr. XV-329](../../pakeitimai/2025/XV-329.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11989
 
 4) užtikrinti, kad kelionių pardavimo agento – akcinės bendrovės ar uždarosios akcinės bendrovės – nuosavas kapitalas būtų ne mažesnis negu 1/2 įstatuose nurodyto įstatinio kapitalo dydžio. Esant kitokiai kelionių pardavimo agento – juridinio asmens – teisinei formai, negu akcinė bendrovė ar uždaroji akcinė bendrovė, visi kelionių pardavimo agento turtiniai įsipareigojimai negali viršyti viso juridinio asmens turto. Šio punkto reikalavimas netaikomas kelionių pardavimo agentui – fiziniam asmeniui.
 
-4. Kai paaiškėja, kad kelionių pardavimo agentas neatitinka šio straipsnio 3 dalies 4 punkte nustatytų reikalavimų, arba kai įstatymų, reglamentuojančių finansinę atskaitomybę, nustatytais atvejais kelionių pardavimo agentas Juridinių asmenų registro tvarkytojui Civilinio kodekso 2.66 straipsnio 4 dalyje nustatyta tvarka nepateikė metinių finansinių ataskaitų rinkinio arba metinės ataskaitos, Vyriausybės įgaliota institucija raštu įspėja kelionių pardavimo agentą apie jo teisės teikti kelionių pardavimo paslaugas panaikinimą, jeigu kelionių pardavimo agentas per 3 mėnesius nuo Vyriausybės įgaliotos institucijos įspėjimo gavimo dienos nepašalina šioje dalyje nurodyto trūkumo.
+4. Kai paaiškėja, kad kelionių pardavimo agentas neatitinka šio straipsnio 3 dalies 4 punkte nustatytų reikalavimų, arba kai įstatymų, reglamentuojančių finansinę atskaitomybę, nustatytais atvejais kelionių pardavimo agentas Juridinių asmenų registro duomenų tvarkytojui Civilinio kodekso 2.66 straipsnio 4 dalyje nustatyta tvarka nepateikė metinių finansinių ataskaitų rinkinio (metinių konsoliduotųjų finansinių ataskaitų rinkinio), vadovybės ataskaitos (konsoliduotosios vadovybės ataskaitos) ir, kai taikytina, deklaracijos, nurodytos Įmonių ir įmonių grupių atskaitomybės įstatyme, ar veiklos ataskaitos arba metinės ataskaitos, Vyriausybės įgaliota institucija raštu įspėja kelionių pardavimo agentą apie jo teisės teikti kelionių pardavimo paslaugas panaikinimą, jeigu kelionių pardavimo agentas per 3 mėnesius nuo Vyriausybės įgaliotos institucijos įspėjimo gavimo dienos nepašalina šioje dalyje nurodyto trūkumo.
+Straipsnio dalies pakeitimai:
+[Nr. XV-329](../../pakeitimai/2025/XV-329.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11989
 
 5. Jeigu kelionių pardavimo agentas nevykdo šio straipsnio 3 dalies 3 punkte nustatyto reikalavimo, Vyriausybės įgaliota institucija įpareigoja kelionių pardavimo agentą pateikti kelionių pardavimo agento ataskaitą per 10 darbo dienų nuo Vyriausybės įgaliotos institucijos pranešimo gavimo dienos.
 
@@ -464,7 +499,15 @@ KELIONIŲ PARDAVIMO AGENTAS
 
 2) neįvykdo šio straipsnio 5 dalyje nurodyto Vyriausybės įgaliotos institucijos įpareigojimo;
 
-3) pateikia prašymą Vyriausybės įgaliotai institucijai panaikinti teisę vykdyti kelionių pardavimo agento veiklą.
+3) pateikia prašymą Vyriausybės įgaliotai institucijai panaikinti teisę vykdyti kelionių pardavimo agento veiklą;
+
+4) kuris yra fizinis asmuo – miršta, o kelionių pardavimo agentas – juridinis asmuo – likviduojamas arba pasibaigia kitais įstatymų, reglamentuojančių juridinių asmenų veiklą, nustatytais pagrindais;
+Papildyta straipsnio punktu:
+[Nr. XV-329](../../pakeitimai/2025/XV-329.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11989
+
+5) nesilaiko šio įstatymo 28 straipsnio 2 dalyje nurodytų reikalavimų.
+Papildyta straipsnio punktu:
+[Nr. XV-329](../../pakeitimai/2025/XV-329.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11989
 
 7. Vyriausybės įgaliota institucija ne vėliau kaip kitą darbo dieną nuo sprendimo panaikinti kelionių pardavimo agento teisę teikti kelionių pardavimo paslaugas priėmimo dienos raštu apie tai praneša kelionių pardavimo agentui.
 
@@ -481,7 +524,9 @@ TURIZMO PASLAUGŲ RINKINYS
 
 1) Vyriausybės įgaliotos institucijos nustatytos formos turizmo paslaugų rinkinio pardavėjo deklaraciją, kuria patvirtina, kad atitinka šio straipsnio 3 dalies 3 ir 4 punktuose nustatytus reikalavimus;
 
-2) galiojantį draudimo įmonės prievolių įvykdymo laidavimo draudimą ir (ar) finansų įstaigos suteiktą finansinę garantiją pagal šio įstatymo 24 straipsnyje nustatytus reikalavimus.
+2) galiojantį draudimo įmonės prievolių įvykdymo laidavimo draudimą ir (ar) kredito įstaigos suteiktą finansinę garantiją pagal šio įstatymo 24 straipsnyje nustatytus reikalavimus.
+Straipsnio punkto pakeitimai:
+[Nr. XV-329](../../pakeitimai/2025/XV-329.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11989
 
 2. Turizmo paslaugų rinkinio pardavėjas gali vykdyti veiklą kitą dieną nuo šio straipsnio 1 dalyje nurodytų dokumentų pateikimo Vyriausybės įgaliotai institucijai dienos arba nuo turizmo paslaugų rinkinio pardavėjo deklaracijoje nurodytos dienos, jeigu ši diena vėlesnė negu kita diena po deklaracijos pateikimo dienos.
 
@@ -489,13 +534,17 @@ TURIZMO PASLAUGŲ RINKINYS
 
 1) teikti keliautojams šio įstatymo 23 straipsnyje nurodytą informaciją;
 
-2) pasibaigus kalendoriniams metams, ne vėliau kaip per 90 darbo dienų nuo paskutinės kalendorinių metų dienos, pateikti Vyriausybės įgaliotai institucijai šios institucijos nustatytos formos ataskaitą, kurioje pateikiami duomenys, reikalingi turizmo paslaugų rinkinio pardavėjo veiklos priežiūrai atlikti (toliau – turizmo paslaugų rinkinio pardavėjo ataskaita);
+2) pasibaigus kalendoriniams metams, ne vėliau kaip per 110 darbo dienų nuo paskutinės kalendorinių metų dienos pateikti Vyriausybės įgaliotai institucijai šios institucijos nustatytos formos ataskaitą, kurioje pateikiami duomenys, reikalingi turizmo paslaugų rinkinio pardavėjo veiklos priežiūrai atlikti (toliau – turizmo paslaugų rinkinio pardavėjo ataskaita);
+Straipsnio punkto pakeitimai:
+[Nr. XV-329](../../pakeitimai/2025/XV-329.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11989
 
 3) užtikrinti, kad turizmo paslaugų rinkinio pardavėjo – akcinės bendrovės ar uždarosios akcinės bendrovės – nuosavas kapitalas būtų ne mažesnis negu 1/2 įstatuose nurodyto įstatinio kapitalo dydžio. Esant kitokiai turizmo paslaugų rinkinio pardavėjo – juridinio asmens – teisinei formai, negu akcinė bendrovė ar uždaroji akcinė bendrovė, visi turizmo paslaugų rinkinio pardavėjo turtiniai įsipareigojimai negali viršyti viso juridinio asmens turto. Šio punkto reikalavimas netaikomas turizmo paslaugų rinkinio pardavėjui – fiziniam asmeniui;
 
 4) užtikrinti, kad šio straipsnio 1 dalies 2 punkte nurodytame galiojančiame prievolių įvykdymo užtikrinimą patvirtinančiame dokumente nurodyta prievolių įvykdymo užtikrinimo suma atitinka šio įstatymo 24 straipsnio 6 ir 7 dalyse nustatytą minimalią prievolių įvykdymo užtikrinimo sumą arba turizmo paslaugų rinkinio pardavėjo įplaukų sumą pagal visas turizmo paslaugų rinkinio pardavėjo sudarytas ir neįvykdytas sutartis.
 
-4. Kai paaiškėja, kad turizmo paslaugų rinkinio pardavėjas neatitinka šio straipsnio 3 dalies 3 punkte nustatytų reikalavimų, arba kai įstatymų, reglamentuojančių finansinę atskaitomybę, nustatytais atvejais turizmo paslaugų rinkinio pardavėjas Juridinių asmenų registro tvarkytojui Civilinio kodekso 2.66 straipsnio 4 dalyje nustatyta tvarka nepateikė metinių finansinių ataskaitų rinkinio arba metinės ataskaitos, Vyriausybės įgaliota institucija raštu įspėja turizmo paslaugų rinkinio pardavėją apie jo teisės vykdyti turizmo paslaugų rinkinio pardavėjo veiklą panaikinimą, jeigu turizmo paslaugų rinkinio pardavėjas per 3 mėnesius nuo Vyriausybės įgaliotos institucijos įspėjimo gavimo dienos nepašalina nurodytų trūkumų. Kai paaiškėja, kad turizmo paslaugų rinkinio pardavėjas neatitinka šio straipsnio 3 dalies 4 punkte nustatytų reikalavimų, Vyriausybės įgaliota institucija raštu įspėja turizmo paslaugų rinkinio pardavėją apie jo teisės vykdyti turizmo paslaugų rinkinio pardavėjo veiklą panaikinimą, jeigu turizmo paslaugų rinkinio pardavėjas per 10 darbo dienų nuo Vyriausybės įgaliotos institucijos įspėjimo gavimo dienos nepašalina nurodytų trūkumų. Vyriausybės įgaliota institucija gali turizmo paslaugų rinkinio pardavėjo motyvuotu prašymu pratęsti šį terminą ne ilgiau kaip 10 darbo dienų ir ne daugiau kaip vieną kartą.
+4. Kai paaiškėja, kad turizmo paslaugų rinkinio pardavėjas neatitinka šio straipsnio 3 dalies 3 punkte nustatytų reikalavimų, arba kai įstatymų, reglamentuojančių finansinę atskaitomybę, nustatytais atvejais turizmo paslaugų rinkinio pardavėjas Juridinių asmenų registro duomenų tvarkytojui Civilinio kodekso 2.66 straipsnio 4 dalyje nustatyta tvarka nepateikė metinių finansinių ataskaitų rinkinio (metinių konsoliduotųjų finansinių ataskaitų rinkinio), vadovybės ataskaitos (konsoliduotosios vadovybės ataskaitos) ir, kai taikytina, deklaracijos, nurodytos Įmonių ir įmonių grupių atskaitomybės įstatyme, ar veiklos ataskaitos arba metinės ataskaitos, Vyriausybės įgaliota institucija raštu įspėja turizmo paslaugų rinkinio pardavėją apie jo teisės vykdyti turizmo paslaugų rinkinio pardavėjo veiklą panaikinimą, jeigu turizmo paslaugų rinkinio pardavėjas per 3 mėnesius nuo Vyriausybės įgaliotos institucijos įspėjimo gavimo dienos nepašalina nurodytų trūkumų. Kai paaiškėja, kad turizmo paslaugų rinkinio pardavėjas neatitinka šio straipsnio 3 dalies 4 punkte nustatytų reikalavimų, Vyriausybės įgaliota institucija raštu įspėja turizmo paslaugų rinkinio pardavėją apie jo teisės vykdyti turizmo paslaugų rinkinio pardavėjo veiklą panaikinimą, jeigu turizmo paslaugų rinkinio pardavėjas per 10 darbo dienų nuo Vyriausybės įgaliotos institucijos įspėjimo gavimo dienos nepašalina nurodytų trūkumų. Vyriausybės įgaliota institucija gali turizmo paslaugų rinkinio pardavėjo motyvuotu prašymu pratęsti šį terminą ne ilgiau kaip 10 darbo dienų ir ne daugiau kaip vieną kartą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-329](../../pakeitimai/2025/XV-329.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11989
 
 5. Jeigu turizmo paslaugų rinkinio pardavėjas nevykdo šio straipsnio 3 dalies 2 punkte nustatyto reikalavimo, Vyriausybės įgaliota institucija įpareigoja turizmo paslaugų rinkinio pardavėją pateikti turizmo paslaugų rinkinio pardavėjo ataskaitą per 10 darbo dienų nuo Vyriausybės įgaliotos institucijos pranešimo gavimo dienos.
 
@@ -507,7 +556,11 @@ TURIZMO PASLAUGŲ RINKINYS
 
 3) turizmo paslaugų rinkinio pardavėjas pateikia prašymą Vyriausybės įgaliotai institucijai panaikinti teisę vykdyti turizmo paslaugų rinkinio pardavėjo veiklą;
 
-4) Vyriausybės įgaliota institucija nustato, kad turizmo paslaugų rinkinio pardavėjas – juridinis asmuo – turi finansinių sunkumų.
+4) Vyriausybės įgaliota institucija nustato, kad turizmo paslaugų rinkinio pardavėjas – juridinis asmuo – turi finansinių sunkumų;
+
+5) turizmo paslaugų rinkinio pardavėjas – fizinis asmuo – miršta, o turizmo paslaugų rinkinio pardavėjas – juridinis asmuo – likviduojamas arba pasibaigia kitais įstatymų, reglamentuojančių juridinių asmenų veiklą, nustatytais pagrindais.
+Papildyta straipsnio punktu:
+[Nr. XV-329](../../pakeitimai/2025/XV-329.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11989
 
 7. Vyriausybės įgaliota institucija ne vėliau kaip kitą darbo dieną nuo sprendimo panaikinti turizmo paslaugų rinkinio pardavėjo teisę verstis turizmo paslaugų rinkinio pardavėjo veikla priėmimo dienos raštu apie tai praneša turizmo paslaugų rinkinio pardavėjui.
 
@@ -545,11 +598,17 @@ TURIZMO PASLAUGŲ RINKINYS
 
 24 straipsnis. Turizmo paslaugų rinkinio pardavėjo prievolių įvykdymo užtikrinimas
 
-1. Turizmo paslaugų rinkinio pardavėjo prievolių įvykdymas užtikrinamas galiojančiu draudimo įmonės prievolių įvykdymo laidavimo draudimu ir (ar) finansų įstaigos suteikiama finansine garantija.
+1. Turizmo paslaugų rinkinio pardavėjo prievolių įvykdymas užtikrinamas galiojančiu draudimo įmonės prievolių įvykdymo laidavimo draudimu ir (ar) kredito įstaigos suteikiama finansine garantija.
+Straipsnio dalies pakeitimai:
+[Nr. XV-329](../../pakeitimai/2025/XV-329.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11989
 
-2. Turizmo paslaugų rinkinio pardavėjas privalo pateikti Vyriausybės įgaliotai institucijai draudimo įmonės pasirašytą prievolių įvykdymo laidavimo draudimo sutartį ir (ar) finansų įstaigos suteiktą finansinę garantiją, pagal kurias atitinkamai draudimo įmonė arba finansų įstaiga įsipareigoja sumokėti Vyriausybės įgaliotos institucijos reikalaujamą pagrįstą sumą keliautojų nuostoliams kompensuoti, neviršijančią atitinkamai laidavimo draudimo sutartyje ir (ar) finansų įstaigos suteiktoje finansinėje garantijoje nurodytos sumos, jeigu turizmo paslaugų rinkinio pardavėjas nevykdys šio straipsnio 5 dalyje nustatytų prievolių.
+2. Turizmo paslaugų rinkinio pardavėjas privalo pateikti Vyriausybės įgaliotai institucijai draudimo įmonės pasirašytą prievolių įvykdymo laidavimo draudimo sutartį ir (ar) kredito įstaigos suteiktą finansinę garantiją, pagal kurias atitinkamai draudimo įmonė arba kredito įstaiga įsipareigoja sumokėti Vyriausybės įgaliotos institucijos reikalaujamą pagrįstą sumą keliautojų nuostoliams kompensuoti, neviršijančią atitinkamai laidavimo draudimo sutartyje ir (ar) kredito įstaigos suteiktoje finansinėje garantijoje nurodytos sumos, jeigu turizmo paslaugų rinkinio pardavėjas nevykdys šio straipsnio 5 dalyje nustatytų prievolių.
+Straipsnio dalies pakeitimai:
+[Nr. XV-329](../../pakeitimai/2025/XV-329.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11989
 
-3. Vyriausybės įgaliota institucija, veikianti kaip naudos gavėja, turi teisę gauti prievolių įvykdymo užtikrinimo sumą bent dėl vienos iš nurodytų aplinkybių, atsiradusių laidavimo draudimo sutarties ir (ar) finansų įstaigos suteiktos finansinės garantijos galiojimo laikotarpiu:
+3. Vyriausybės įgaliota institucija, veikianti kaip naudos gavėja, turi teisę gauti prievolių įvykdymo užtikrinimo sumą bent dėl vienos iš šioje dalyje nurodytų aplinkybių, atsiradusių laidavimo draudimo sutarties ir (ar) kredito įstaigos suteiktos finansinės garantijos galiojimo laikotarpiu:
+Straipsnio dalies pakeitimai:
+[Nr. XV-329](../../pakeitimai/2025/XV-329.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11989
 
 1) turizmo paslaugų rinkinio pardavėjo nemokumo;
 
@@ -581,7 +640,9 @@ TURIZMO PASLAUGŲ RINKINYS
 
 7. Kai turizmo paslaugų rinkinio pardavėjas yra ta šalis, kuri yra atsakinga už keleivių vežimą, turizmo paslaugų rinkinio pardavėjo prievolių įvykdymo užtikrinimo suma turi būti ne mažesnė kaip 50 000 eurų.
 
-8. Turizmo paslaugų rinkinio pardavėjo su draudimo įmone sudarytos prievolių įvykdymo laidavimo draudimo sutarties ir (ar) finansų įstaigos suteiktos finansinės garantijos trumpiausias galiojimo terminas yra 3 mėnesiai.
+8. Turizmo paslaugų rinkinio pardavėjo su draudimo įmone sudarytos prievolių įvykdymo laidavimo draudimo sutarties ir (ar) kredito įstaigos suteiktos finansinės garantijos trumpiausias galiojimo terminas yra 3 mėnesiai.
+Straipsnio dalies pakeitimai:
+[Nr. XV-329](../../pakeitimai/2025/XV-329.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11989
 
 9. Lietuvos Respublikoje įsteigto turizmo paslaugų rinkinio pardavėjo prievolių įvykdymas užtikrinamas visiems keliautojams, kurie įsigijo turizmo paslaugų rinkinį, neatsižvelgiant į jų gyvenamąją vietą, pradinę išvykimo vietą ar turizmo paslaugų rinkinio įsigijimo vietą ir į tai, kurioje valstybėje narėje yra už prievolių įvykdymo užtikrinimą atsakinga įstaiga.
 
@@ -629,7 +690,9 @@ LIETUVOS RESPUBLIKOJE NEĮSISTEIGUSIŲ TURIZMO PASLAUGŲ TEIKĖJŲ PASLAUGŲ TEI
 
 1. Trečiosios valstybės kelionių organizatorius, kelionių pardavimo agentas, parduodantys arba siūlantys parduoti organizuotas turistines keliones Lietuvos Respublikoje, privalo būti įsisteigę Lietuvos Respublikoje arba kitoje Europos Sąjungos valstybėje narėje ir atitikti atitinkamai šiame įstatyme ar įsisteigimo valstybėje narėje nustatytus reikalavimus, taikomus kelionių organizatoriui ir kelionių pardavimo agentui.
 
-2. Kelionių pardavimo agentas, parduodantis kelionių organizatoriaus, neatitinkančio šio straipsnio 1 dalyje nustatyto reikalavimo, organizuotas turistines keliones, privalo laikytis Civilinio kodekso 6.748, 6.7521, 6.7541 straipsniuose, šio įstatymo II skyriaus trečiajame skirsnyje ir 20 straipsnyje nustatytų reikalavimų, išskyrus atvejus, kai kelionių pardavimo agentas pateikia Vyriausybės įgaliotai institucijai dokumentus, patvirtinančius šioje dalyje nurodyto kelionių organizatoriaus prievolių įvykdymo užtikrinimą, atitinkantį atitinkamai šiame įstatyme ar įsisteigimo valstybėje narėje nustatytus reikalavimus.
+2. Kelionių pardavimo agentui, kuris parduoda kelionių organizatoriaus, neatitinkančio šio straipsnio 1 dalyje nustatytų reikalavimų, organizuotas turistines keliones, mutatis mutandis taikomi Civilinio kodekso 6.748, 6.7521, 6.7541 straipsniuose, šio įstatymo 7 straipsnio 2 dalyje, II skyriaus trečiajame skirsnyje ir 20 straipsnyje nustatyti reikalavimai.
+Straipsnio dalies pakeitimai:
+[Nr. XV-329](../../pakeitimai/2025/XV-329.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11989
 
 3. Trečiosios valstybės turizmo paslaugų rinkinio pardavėjas, padedantis įsigyti turizmo paslaugų rinkinį Lietuvos Respublikoje, privalo būti įsisteigęs Lietuvos Respublikoje arba kitoje Europos Sąjungos valstybėje narėje ir atitikti atitinkamai šiame įstatyme ar įsisteigimo valstybėje narėje nustatytus reikalavimus, taikomus turizmo paslaugų rinkinio pardavėjams.
 
@@ -675,17 +738,20 @@ TURISTŲ INFORMAVIMO PASLAUGOS
 
 2. Turizmo informacijos centras atlieka šias funkcijas:
 
-1) įgyvendina žinomumo ir patrauklumo didinimo priemones, skatinančias atvykstamojo ir vietinio turizmo plėtrą konkrečios savivaldybės teritorijoje;
+1) įgyvendina žinomumo ir patrauklumo didinimo priemones, skatinančias atvykstamojo ir vietinio turizmo plėtrą vienos arba kelių savivaldybių teritorijose;
 
-2) užtikrina efektyvią turizmo informacijos sklaidą konkrečios savivaldybės teritorijoje – informuoja keliautojus, turistus, lankytojus ir verslo subjektus apie turizmo paslaugas, turizmo išteklius, viešąją turizmo ir poilsio infrastruktūrą;
+2) užtikrina efektyvią turizmo informacijos sklaidą vienos arba kelių savivaldybių teritorijose – informuoja keliautojus, turistus, lankytojus ir verslo subjektus apie turizmo paslaugas, turizmo išteklius, viešąją turizmo ir poilsio infrastruktūrą;
 
-3) nustato svarbiausius spręstinus konkrečios savivaldybės teritorijoje turizmo sektoriaus uždavinius, rengia įžvalgas, atlieka aktualių užsienio turizmo rinkų analizę, turizmo stebėseną ir stebėsenos metu surinktų duomenų analizę, teikia informaciją valstybės institucijoms, įstaigoms ir tarptautinėms organizacijoms;
+3) nustato svarbiausius spręstinus vienos arba kelių savivaldybių teritorijose turizmo sektoriaus uždavinius, rengia įžvalgas, atlieka aktualių užsienio turizmo rinkų analizę, turizmo stebėseną ir stebėsenos metu surinktų duomenų analizę, teikia informaciją valstybės institucijoms, įstaigoms ir tarptautinėms organizacijoms;
 
-4) įgyvendina konkrečios savivaldybės teritorijoje strateginiuose planavimo dokumentuose numatytas priemones, siekdamas užtikrinti turizmo paslaugų ir turizmo išteklių plėtrą;
+4) įgyvendina vienos arba kelių savivaldybių teritorijose strateginiuose planavimo dokumentuose numatytas priemones, siekdamas užtikrinti turizmo paslaugų ir turizmo išteklių plėtrą;
 
-5) atlieka kitas funkcijas, susijusias su konkrečios savivaldybės, kaip turistinės vietovės, žinomumo didinimu, atvykstamojo ir vietinio turizmo plėtra tos savivaldybės teritorijoje.
+5) atlieka kitas funkcijas, susijusias su konkrečios savivaldybės, kaip turistinės vietovės, žinomumo didinimu, atvykstamojo ir vietinio turizmo plėtra vienos arba kelių savivaldybių teritorijose.
 
-3. Turizmo informacijos centras bendradarbiauja su šio įstatymo 40 straipsnyje nurodytu Vyriausybės įgaliotu viešuoju juridiniu asmeniu ir teikia jam informaciją apie konkrečios savivaldybės teritorijoje teikiamas turizmo paslaugas, turizmo išteklius ir lankytojų skaičių.
+3. Turizmo informacijos centras bendradarbiauja su šio įstatymo 40 straipsnyje nurodytu Vyriausybės įgaliotu viešuoju juridiniu asmeniu ir teikia jam informaciją apie vienos arba kelių savivaldybių teritorijose teikiamas turizmo paslaugas, turizmo išteklius ir lankytojų skaičių.
+
+Straipsnio pakeitimai:
+[Nr. XV-329](../../pakeitimai/2025/XV-329.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11989
 
 301 straipsnis. Turizmo informacijos centrų vadovai
 
@@ -693,20 +759,27 @@ TURISTŲ INFORMAVIMO PASLAUGOS
 
 2. Turizmo informacijos centrų vadovų kadencijų skaičius neribojamas.
 
-3. Pasibaigus turizmo informacijos centro vadovo penkerių metų kadencijai, mero sprendimu jis gali būti be konkurso skiriamas antrajai penkerių metų kadencijai: turizmo informacijos centro – biudžetinės įstaigos – vadovu – vadovas, kurio eitos penkerių metų kadencijos kiekvienų metų veikla buvo įvertinta kaip viršijanti lūkesčius arba atitinkanti lūkesčius (iki 2023 m. gruodžio 31 d. – labai gerai arba gerai), o turizmo informacijos centro – viešosios įstaigos – vadovu – vadovas, kurio pirmosios kadencijos laikotarpiu turizmo informacijos centras pasiekė visus jam iškeltus veiklos tikslus. Sprendimas dėl turizmo informacijos centro vadovo skyrimo be konkurso antrajai penkerių metų kadencijai turi būti priimtas likus ne mažiau kaip 2 mėnesiams iki šio vadovo kadencijos pabaigos.
+3. Pasibaigus turizmo informacijos centro vadovo penkerių metų kadencijai, jis mero arba, kai turizmo informacijos centras yra viešoji įstaiga, kurios dalininkės yra kelios savivaldybės, visuotinio dalininkų susirinkimo sprendimu gali būti be konkurso skiriamas antrajai penkerių metų kadencijai: turizmo informacijos centro – biudžetinės įstaigos – vadovu – vadovas, kurio eitos penkerių metų kadencijos kiekvienų metų veikla buvo įvertinta kaip viršijanti lūkesčius arba atitinkanti lūkesčius, o turizmo informacijos centro – viešosios įstaigos – vadovu – vadovas, kurio pirmosios kadencijos laikotarpiu turizmo informacijos centras pasiekė visus jam iškeltus veiklos tikslus. Sprendimas dėl turizmo informacijos centro vadovo skyrimo be konkurso antrajai penkerių metų kadencijai turi būti priimtas likus ne mažiau kaip 2 mėnesiams iki šio vadovo kadencijos pabaigos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-329](../../pakeitimai/2025/XV-329.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11989
 
 4. Turizmo informacijos centro vadovas, kuris be konkurso nebuvo skirtas antrajai penkerių metų kadencijai šio straipsnio 3 dalyje nurodytu atveju, turi teisę dalyvauti konkurse šio turizmo informacijos centro vadovo pareigoms eiti.
 
-5. Likus ne mažiau kaip 2 mėnesiams iki turizmo informacijos centro vadovo kadencijos pabaigos, meras skelbia konkursą turizmo informacijos centro vadovo pareigoms eiti, išskyrus šio straipsnio 3 dalyje nustatytą atvejį, kai turizmo informacijos centro vadovas antrajai penkerių metų kadencijai paskiriamas be konkurso.
+5. Likus ne mažiau kaip 2 mėnesiams iki turizmo informacijos centro vadovo kadencijos pabaigos, meras arba, kai turizmo informacijos centras yra viešoji įstaiga, kurios dalininkės yra kelios savivaldybės, visuotinis dalininkų susirinkimas skelbia konkursą turizmo informacijos centro vadovo pareigoms eiti, išskyrus šio straipsnio 3 dalyje nustatytą atvejį, kai turizmo informacijos centro vadovas antrajai penkerių metų kadencijai paskiriamas be konkurso.
+Straipsnio dalies pakeitimai:
+[Nr. XV-329](../../pakeitimai/2025/XV-329.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11989
 
-6. Jeigu konkurso metu pretendentas eiti turizmo informacijos centro vadovo pareigas nebuvo atrinktas, meras gali paskirti laikinai eiti šias pareigas iki kadencijos pabaigos turizmo informacijos centro vadovo pareigas ėjusį ar kitą asmenį, iki konkurso būdu bus paskirtas naujas turizmo informacijos centro vadovas, bet ne ilgesniam negu vienų metų laikotarpiui. Asmuo, paskirtas laikinai eiti turizmo informacijos centro vadovo pareigas, turi būti nepriekaištingos reputacijos, kaip nustatyta šio straipsnio 8 dalyje.
+6. Jeigu konkurso metu pretendentas eiti turizmo informacijos centro vadovo pareigas nebuvo atrinktas, meras arba, kai turizmo informacijos centras yra viešoji įstaiga, kurios dalininkės yra kelios savivaldybės, visuotinis dalininkų susirinkimas gali paskirti laikinai eiti šias pareigas iki kadencijos pabaigos turizmo informacijos centro vadovo pareigas ėjusį ar kitą asmenį, iki konkurso būdu bus paskirtas naujas turizmo informacijos centro vadovas, bet ne ilgesniam negu vienų metų laikotarpiui. Asmuo, paskirtas laikinai eiti turizmo informacijos centro vadovo pareigas, turi būti nepriekaištingos reputacijos, kaip nustatyta šio straipsnio 8 dalyje.
+Straipsnio dalies pakeitimai:
+[Nr. XV-329](../../pakeitimai/2025/XV-329.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11989
 
 7. Jeigu turizmo informacijos centro vadovo pareigybė atsilaisvina nepasibaigus įstaigos vadovo kadencijai, konkursas į turizmo informacijos centro vadovo pareigas paskelbiamas ne vėliau kaip per vieną mėnesį nuo pareigybės atsilaisvinimo dienos. Konkursas turi būti baigtas ir jo rezultatai paskelbti ne vėliau kaip per 2 mėnesius nuo šio konkurso paskelbimo dienos.
 
 8. Turizmo informacijos centrų vadovai, taip pat pretenduojantys eiti šias pareigas asmenys turi būti nepriekaištingos reputacijos. Kandidatas į turizmo informacijos centro vadovus ir (ar) Turizmo informacijos centro vadovas yra laikomas nepriekaištingos reputacijos šio įstatymo tikslais, jeigu jis atitinka Lietuvos Respublikos valstybės tarnybos įstatyme įstaigų vadovų nepriekaištingai reputacijai nustatytus reikalavimus.
 
-9. Paaiškėjus, kad turizmo informacijos centro vadovas neatitinka nepriekaištingos reputacijos kriterijų, nurodytų šio straipsnio 8 dalyje, meras priima sprendimą nutraukti su turizmo informacijos centro vadovu sudarytą darbo sutartį.
-TAR pastaba. 301 straipsnio 8 dalies nuostata netaikoma turizmo informacijos centrų vadovams, priimtiems į pareigas iki įstatymo Nr .XIV-2572 įsigaliojimo dienos (2024-05-06), jeigu Lietuvos Respublikos valstybės tarnybos įstatyme numatytos sąlygos, dėl kurių turizmo informacijos centro vadovas nebūtų laikomas nepriekaištingos reputacijos, atsirado iki įstatymo Nr. XIV-2572 įsigaliojimo dienos (2024-05-06), išskyrus atvejus, kai įsiteisėja teismo nuosprendis, kuriuo turizmo informacijos centro vadovas pripažįstamas kaltu dėl nusikalstamos veikos padarymo. Šiuo atveju turizmo informacijos centro vadovas, priimtas į pareigas iki įstatymo Nr. XIV-2572  įsigaliojimo dienos (2024-05-06), iš pareigų atleidžiamas pagal Turizmo įstatymo 301 straipsnio 9 dalį.
+9. Paaiškėjus, kad turizmo informacijos centro vadovas neatitinka nepriekaištingos reputacijos kriterijų, nurodytų šio straipsnio 8 dalyje, meras arba, kai turizmo informacijos centras yra viešoji įstaiga, kurios dalininkės yra kelios savivaldybės, visuotinis dalininkų susirinkimas priima sprendimą nutraukti su turizmo informacijos centro vadovu sudarytą darbo sutartį.
+Straipsnio dalies pakeitimai:
+[Nr. XV-329](../../pakeitimai/2025/XV-329.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11989
 
 Papildyta straipsniu:
 [Nr. XIV-2572](../../pakeitimai/2024/XIV-2572.md), 2024-04-25, paskelbta TAR 2024-05-02, i. k. 2024-08213
@@ -722,7 +795,9 @@ APGYVENDINIMO PASLAUGOS
 
 2) neklasifikuojamąsias apgyvendinimo paslaugas: jaunimo nakvynės namų (angl. hostel) paslaugas, kaimo turizmo paslaugas, poilsio namų paslaugas, privataus apgyvendinimo paslaugas, sanatorijos apgyvendinimo paslaugas, turistinio laivo apgyvendinimo paslaugas, turistinės stovyklos paslaugas.
 
-2. Klasifikuojamąsias apgyvendinimo paslaugas gali teikti apgyvendinimo paslaugų teikėjas, turintis šio įstatymo 33 straipsnyje nustatyta tvarka išduotą galiojantį apgyvendinimo paslaugų klasifikavimo pažymėjimą. Minimalus klasifikuojamųjų apgyvendinimo paslaugų klasifikuojamo objekto (toliau – klasifikuojamas objektas) kambarių ar aikštelių skaičius – ne mažiau kaip 5 kambariai ar aikštelės.
+2. Klasifikuojamąsias apgyvendinimo paslaugas gali teikti apgyvendinimo paslaugų teikėjas, turintis šio įstatymo 33 straipsnyje nustatyta tvarka išduotą galiojantį apgyvendinimo paslaugų klasifikavimo pažymėjimą. Minimalus klasifikuojamųjų apgyvendinimo paslaugų klasifikuojamo objekto (toliau – klasifikuojamas objektas) kambarių (numerių) ar aikštelių skaičius – ne mažiau kaip 5 kambariai (numeriai) ar aikštelės.
+Straipsnio dalies pakeitimai:
+[Nr. XV-329](../../pakeitimai/2025/XV-329.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11989
 
 3. Klasifikuojamosios apgyvendinimo paslaugos klasifikuojamos pagal ekonomikos ir inovacijų ministro patvirtintus atitinkamų apgyvendinimo paslaugų klasifikavimo reikalavimus. Pagal teikiamų paslaugų kokybę ir įvairovę klasifikuojamųjų apgyvendinimo paslaugų kokybės lygis ženklinamas žvaigždutėmis, kurių didesnis skaičius reiškia aukštesnį kokybės lygį. Aukščiausias klasifikuojamųjų apgyvendinimo paslaugų kokybės lygis žymimas penkiomis žvaigždutėmis. Viešbučio paslaugų kokybės lygis papildomai gali būti ženklinamas pliuso ženklu.
 
@@ -764,7 +839,9 @@ Straipsnio pakeitimai:
 
 1) pripažinti prašymą išduoti apgyvendinimo paslaugų klasifikavimo pažymėjimą ir klasifikavimo anketą tinkamais ir atlikti klasifikuojamo objekto apžiūrą;
 
-2) pripažinti prašymą išduoti apgyvendinimo paslaugų klasifikavimo pažymėjimą ir klasifikavimo anketą tinkamais ir išduoti tų pačių klasifikuojamųjų apgyvendinimo paslaugų ir kokybės lygio apgyvendinimo paslaugų klasifikavimo pažymėjimą neatlikus klasifikuojamo objekto apžiūros tais atvejais, kai pasikeičia apgyvendinimo paslaugų teikėjas, kuris turi galiojantį apgyvendinimo paslaugų klasifikavimo pažymėjimą, ir nuo jo išdavimo dienos yra praėję ne daugiau kaip 2 metai;
+2) pripažinti prašymą išduoti apgyvendinimo paslaugų klasifikavimo pažymėjimą ir klasifikavimo anketą tinkamais ir išduoti tų pačių klasifikuojamųjų apgyvendinimo paslaugų ir kokybės lygio apgyvendinimo paslaugų klasifikavimo pažymėjimą ta pačia galiojimo pabaigos data neatlikus klasifikuojamo objekto apžiūros tais atvejais, kai apgyvendinimo paslaugų klasifikavimo pažymėjimo galiojimo laikotarpiu pasikeičia apgyvendinimo paslaugų teikėjas, ir nuo apgyvendinimo paslaugų klasifikavimo pažymėjimo išdavimo dienos yra praėję ne daugiau kaip 2 metai;
+Straipsnio punkto pakeitimai:
+[Nr. XV-329](../../pakeitimai/2025/XV-329.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11989
 
 3) nurodyti prašymą išduoti apgyvendinimo paslaugų klasifikavimo pažymėjimą ir klasifikavimo anketą pateikusiam asmeniui per 5 darbo dienas ištaisyti pateiktų prašymo išduoti apgyvendinimo paslaugų klasifikavimo pažymėjimą ir klasifikavimo anketos trūkumus;
 
@@ -817,7 +894,9 @@ TURIZMO PASLAUGŲ TEIKĖJŲ VEIKLOS PRIEŽIŪRA IR ATSAKOMYBĖ
 
 2. Vyriausybės įgaliota institucija, atlikdama šio straipsnio 1 dalyje nurodytų turizmo paslaugų teikėjų veiklos priežiūrą, turi teisę:
 
-1) gauti iš valstybės ir savivaldybės institucijų bei įstaigų ir organizacijų, valstybės registrų informacinių sistemų, kitų fizinių ir juridinių asmenų informaciją, duomenis, įskaitant asmens duomenis, reikalingus turizmo paslaugų teikėjų priežiūros funkcijoms atlikti;
+1) gauti iš valstybės ir savivaldybės institucijų bei įstaigų ir organizacijų, registrų informacinių sistemų, kitų fizinių ir juridinių asmenų informaciją, duomenis, įskaitant asmens duomenis, reikalingus turizmo paslaugų teikėjų priežiūros funkcijoms atlikti;
+Straipsnio punkto pakeitimai:
+[Nr. XV-329](../../pakeitimai/2025/XV-329.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11989
 
 2) kreiptis į Lietuvos Respublikos, kitos Europos Sąjungos valstybės narės, Europos ekonominės erdvės valstybės, Šveicarijos Konfederacijos, trečiosios valstybės kompetentingas institucijas, turizmo paslaugų teikėjus dėl informacijos gavimo;
 
@@ -841,9 +920,13 @@ TURIZMO PASLAUGŲ TEIKĖJŲ VEIKLOS PRIEŽIŪRA IR ATSAKOMYBĖ
 
 5) asmenis, turinčius teisę laikinai ir kartais teikti gido paslaugas Lietuvos Respublikoje: asmens, turinčio teisę laikinai ir kartais teikti gido paslaugas Lietuvos Respublikoje, vardą, pavardę, įsisteigimo valstybę, paslaugų teikimo Lietuvos Respublikoje laikotarpį;
 
-6) klasifikuojamųjų apgyvendinimo paslaugų teikėjus: apgyvendinimo paslaugų teikėjo – fizinio asmens – vardą, pavardę ar juridinio asmens pavadinimą, juridinio asmens kodą, apgyvendinimo paslaugą, apgyvendinimo paslaugų kokybės lygį (žvaigždučių skaičių), klasifikuojamo objekto pavadinimą, apgyvendinimo paslaugų teikimo adresą, apgyvendinimo paslaugų klasifikavimo pažymėjimo numerį ir jo galiojimo datą, bendrą klasifikuojamo objekto kambarių ar aikštelių ir vietų skaičių;
+6) klasifikuojamųjų apgyvendinimo paslaugų teikėjus: apgyvendinimo paslaugų teikėjo – fizinio asmens – vardą, pavardę ar juridinio asmens pavadinimą, juridinio asmens kodą, apgyvendinimo paslaugą, apgyvendinimo paslaugų kokybės lygį (žvaigždučių skaičių), klasifikuojamo objekto pavadinimą, apgyvendinimo paslaugų teikimo adresą, apgyvendinimo paslaugų klasifikavimo pažymėjimo numerį ir jo galiojimo datą, bendrą klasifikuojamo objekto kambarių (numerių) ar aikštelių ir vietų skaičių;
+Straipsnio punkto pakeitimai:
+[Nr. XV-329](../../pakeitimai/2025/XV-329.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11989
 
-7) neklasifikuojamųjų apgyvendinimo paslaugų teikėjus: apgyvendinimo paslaugų teikėjo – fizinio asmens – vardą, pavardę ar juridinio asmens pavadinimą, juridinio asmens kodą, apgyvendinimo paslaugą, neklasifikuojamųjų apgyvendinimo paslaugų objekto pavadinimą, apgyvendinimo paslaugų teikimo adresą, licencijos numerį, bendrą neklasifikuojamųjų apgyvendinimo paslaugų objekto kambarių ar aikštelių ir vietų skaičių.
+7) neklasifikuojamųjų apgyvendinimo paslaugų teikėjus: apgyvendinimo paslaugų teikėjo – fizinio asmens – vardą, pavardę ar juridinio asmens pavadinimą, juridinio asmens kodą, apgyvendinimo paslaugą, neklasifikuojamųjų apgyvendinimo paslaugų objekto pavadinimą, apgyvendinimo paslaugų teikimo adresą, licencijos numerį, bendrą neklasifikuojamųjų apgyvendinimo paslaugų objekto kambarių (numerių) ar aikštelių ir vietų skaičių.
+Straipsnio punkto pakeitimai:
+[Nr. XV-329](../../pakeitimai/2025/XV-329.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11989
 
 3. Informacija, nurodyta šio straipsnio 2 dalyje, Vyriausybės įgaliotos institucijos interneto svetainėje atnaujinama ne vėliau kaip per 3 darbo dienas nuo atitinkamo Vyriausybės įgaliotos institucijos sprendimo priėmimo dienos.
 
@@ -934,7 +1017,9 @@ Savivaldybės:
 
 3) rengia ir įgyvendina viešosios turizmo ir poilsio infrastruktūros projektus;
 
-4) steigia savivaldybių turizmo informacijos centrus, dalyvauja steigiant turizmo informacijos centrus arba suteikia teisę atlikti turizmo informacijos centro funkcijas, teikia savivaldybės turizmo informacijos centrams dotacijas šio įstatymo 30 straipsnio 2 dalyje nustatytoms funkcijoms atlikti;
+4) steigia savivaldybių turizmo informacijos centrus, dalyvauja steigiant turizmo informacijos centrus, teikia savivaldybės turizmo informacijos centrams dotacijas šio įstatymo 30 straipsnio 2 dalyje nustatytoms funkcijoms atlikti;
+Straipsnio punkto pakeitimai:
+[Nr. XV-329](../../pakeitimai/2025/XV-329.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11989
 
 5) planuoja ir įgyvendina priemones, reikalingas rekreacinių teritorijų apsaugai, poilsio ir turizmo veiklai šiose teritorijose plėtoti, tvarko rekreacinių teritorijų apskaitą, tvirtina rekreacinių teritorijų naudojimo reglamentus;
 
@@ -952,7 +1037,9 @@ Savivaldybės:
 
 43 straipsnis. Nacionalinė turizmo informacinė sistema
 
-1. Nacionalinė turizmo informacinė sistema yra valstybės informacinė sistema, skirta rinkti, kaupti, saugoti, sisteminti, analizuoti, vertinti keliautojų ir turistų asmens duomenis ir turizmo išteklių duomenis, informaciją, dokumentus, taip pat teikti su jais susijusias viešąsias paslaugas.
+1. Nacionalinė turizmo informacinė sistema yra valstybės informacinė sistema, skirta keliautojų ir turistų asmens duomenims, turizmo išteklių duomenims, informacijai ir dokumentams rinkti, kaupti, saugoti, sisteminti, analizuoti, vertinti, taip pat su jais susijusioms viešosioms paslaugoms teikti. Nacionalinės turizmo informacinės sistemos valdytoja ir duomenų, įskaitant asmens duomenis, valdytoja yra Ekonomikos ir inovacijų ministerija.
+Straipsnio dalies pakeitimai:
+[Nr. XV-329](../../pakeitimai/2025/XV-329.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11989
 
 2. Asmens duomenų tvarkymo Nacionalinėje turizmo informacinėje sistemoje tikslas – keliautojų ir turistų apskaitos ir 1990 m. birželio 19 d. Konvencijos dėl Šengeno susitarimo, 1985 m. birželio 14 d. sudaryto tarp Beniliukso ekonominės sąjungos valstybių, Vokietijos Federacinės Respublikos ir Prancūzijos Respublikos Vyriausybių, dėl laipsniško jų bendrų sienų kontrolės panaikinimo įgyvendinimo 45 straipsnio 1 dalies b punkte nurodyti tikslai.
 
