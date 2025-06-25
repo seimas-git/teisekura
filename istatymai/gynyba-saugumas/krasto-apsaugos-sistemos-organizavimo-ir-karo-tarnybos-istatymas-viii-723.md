@@ -553,17 +553,20 @@ Straipsnio punkto numeracijos pakeitimas:
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XII-1445](../../pakeitimai/2014/XII-1168--2015-01-01.md), 2014-12-16, paskelbta TAR 2014-12-29, i. k. 2014-20786
 
-11) teikia Valstybės gynimo tarybai svarstyti ir, gavęs jos pritarimą, Vyriausybės įgaliotas, atsižvelgdamas į šio įstatymo 101 straipsnį, teikia Seimui tvirtinti principinę kariuomenės struktūrą, ribinius karių ir Lietuvos kariuomenės darbuotojų, dirbančių pagal darbo sutartis ir gaunančių darbo užmokestį iš valstybės biudžeto ir valstybės pinigų fondų (išskyrus darbuotojus, gaunančius darbo užmokestį iš Europos Sąjungos struktūrinės, kitos Europos Sąjungos finansinės paramos ir tarptautinės finansinės paramos lėšų (išskyrus techninės paramos lėšas), skaičius;
+11) teikia Valstybės gynimo tarybai svarstyti įstatymu tvirtinamą principinę kariuomenės struktūrą ir ribinius šio įstatymo 101 straipsnio 2 dalyje nurodytų karių skaičius;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-620](../../pakeitimai/2017/XIII-539.md), 2017-07-11, paskelbta TAR 2017-07-20, i. k. 2017-12471
 [Nr. XIII-1810](../../pakeitimai/2018/XIII-1803.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21824
 [Nr. XIII-2351](../../pakeitimai/2019/XIII-2351.md), 2019-07-16, paskelbta TAR 2019-07-29, i. k. 2019-12441
+[Nr. XV-340](../../pakeitimai/2025/XV-251.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12000
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XII-1445](../../pakeitimai/2014/XII-1168--2015-01-01.md), 2014-12-16, paskelbta TAR 2014-12-29, i. k. 2014-20786
 
-111) kiekvienais metais iki kovo 1 d. teikia Seimo Nacionalinio saugumo ir gynybos komitetui informaciją apie tarnaujančių (dirbančių) šio įstatymo 101 straipsnio 2 dalyje nurodytų karių ir Lietuvos kariuomenės darbuotojų, dirbančių pagal darbo sutartis ir gaunančių darbo užmokestį iš valstybės biudžeto ir valstybės pinigų fondų (išskyrus darbuotojus, gaunančius darbo užmokestį iš Europos Sąjungos struktūrinės, kitos Europos Sąjungos finansinės paramos ir tarptautinės finansinės paramos lėšų (išskyrus techninės paramos lėšas) skaičius;
+111) kiekvienais metais iki kovo 1 d. teikia Seimo Nacionalinio saugumo ir gynybos komitetui informaciją apie tarnaujančių  šio įstatymo 101 straipsnio 2 dalyje nurodytų karių skaičių;
 Papildyta straipsnio punktu:
 [Nr. XIII-2351](../../pakeitimai/2019/XIII-2351.md), 2019-07-16, paskelbta TAR 2019-07-29, i. k. 2019-12441
+Straipsnio punkto pakeitimai:
+[Nr. XV-340](../../pakeitimai/2025/XV-251.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12000
 
 12) nustato karių atrankos ir vadų skyrimo į pareigas sistemą bei tvarką;
 Straipsnio punkto numeracijos pakeitimas:
@@ -665,7 +668,9 @@ Straipsnio punkto pakeitimai:
 
 6) ribiniai kariūnų skaičiai;
 
-7) ribinis kiekvieno laipsnio vyresniųjų karininkų, generolų ir admirolų skaičius.
+7) ribinis pulkininkų, jūrų kapitonų, generolų ir admirolų skaičius.
+Straipsnio punkto pakeitimai:
+[Nr. XV-340](../../pakeitimai/2025/XV-251.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12000
 
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2351](../../pakeitimai/2019/XIII-2351.md), 2019-07-16, paskelbta TAR 2019-07-29, i. k. 2019-12441
@@ -1211,10 +1216,12 @@ Straipsnio dalies pakeitimai:
 [Nr. XIV-1179](../../pakeitimai/2022/XIV-1122.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15164
 [Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
-13. Kariūnų, išskyrus tuos, kurie iki studijų Akademijoje jau yra daugiau kaip pusę tos pačios arba aukštesnės pakopos studijų programos kreditų įgiję valstybės biudžeto lėšomis, studijos, karinis rengimas ir neformalusis švietimas Akademijoje ir kariūnų, išsiųstų studijuoti vadovaujantis šio straipsnio 8 dalies nuostatomis, studijos kitose Lietuvos aukštosiose mokyklose apmokamos iš Krašto apsaugos ministerijai skirtų valstybės biudžeto asignavimų. Už kariūnų studijas kitose Lietuvos aukštosiose mokyklose mokama ne didesnė negu norminė studijų kaina. Akademijoje studijuojančių kariūnų, kurie pakartotinai studijuoja pagal tos pačios pakopos studijų programą ir daugiau kaip pusę tos studijų programos kreditų įgijo valstybės biudžeto lėšomis arba pakartotinai studijuoja pagal žemesnės pakopos studijų programą, jeigu daugiau kaip pusę aukštesnės pakopos studijų programos kreditų įgijo valstybės biudžeto lėšomis, studijų valstybės nefinansuojamose studijų vietose kaina, susidedanti iš Mokslo ir studijų įstatymo 83 straipsnio 2 ir 3 dalyse nurodytų studijų išlaidų, ir karinio rengimo išlaidų dydis nustatomi krašto apsaugos ministro tvirtinamose priėmimo į Akademiją mokytis pagal universitetinių studijų programas sąlygų apraše ir kariūno tarnybos sutartyje. Kariūnams suteikiama gyvenamoji patalpa (kareivinėse). Išsiųstiems studijuoti į kitas Lietuvos aukštąsias mokyklas kariūnams gyvenamoji patalpa suteikiama krašto apsaugos ministro nustatyta tvarka. Kariūnai aprūpinami arba iš dalies aprūpinami maistu arba Akademijos statute nustatytais atvejais jiems mokama Vyriausybės nustatyto dydžio maitinimosi išlaidų piniginė kompensacija. Iš dalies maistu aprūpintiems kariūnams mokama maitinimosi išlaidų piniginė kompensacija mažinama sunaudotų maisto produktų ir maisto žaliavų, skirtų fiziologinei mitybos normai užtikrinti, kaina. Kariūnams iš Krašto apsaugos ministerijai skirtų valstybės biudžeto asignavimų skiriamos stipendijos. Kariūnams mokamų stipendijų rūšys, jų skaičius ir dydžiai, stipendijų skyrimo ir mokėjimo tvarka nustatomi Akademijos statute. Kariūnams Mokslo ir studijų įstatyme numatytos stipendijos neskiriamos. Kariūnų kelionių išlaidų atlyginimo sąlygos nustatomos Akademijos statute. Kariūnų kelionių išlaidų atlyginimo tvarką, maksimalų per dieną nuvažiuojamą atstumą į abi puses, už kurį atlyginamos kelionės išlaidos, ir kelionės ne viešuoju transportu vieno kilometro atlyginamų išlaidų dydį nustato Vyriausybė arba jos įgaliota institucija.
+13. Kariūnų, studijuojančių valstybės finansuojamose studijų vietose, įskaitant tuos, kurie iki studijų Akademijoje jau yra daugiau kaip pusę tos pačios arba aukštesnės pakopos studijų programos kreditų įgiję valstybės biudžeto lėšomis, studijos, karinis rengimas ir neformalusis švietimas Akademijoje apmokami iš Krašto apsaugos ministerijai skirtų valstybės biudžeto asignavimų. Kariūnų, studijuojančių valstybės finansuojamose studijų vietose, išskyrus tuos, kurie iki studijų Akademijoje jau yra daugiau kaip pusę tos pačios arba aukštesnės pakopos studijų programos kreditų įgiję valstybės biudžeto lėšomis, išsiųstų studijuoti vadovaujantis šio straipsnio 8 dalies nuostatomis, studijos kitose Lietuvos aukštosiose mokyklose apmokamos iš Krašto apsaugos ministerijai skirtų valstybės biudžeto asignavimų. Krašto apsaugos ministerija turi teisę apmokėti asmenų, studijuojančių valstybės nefinansuojamose studijų vietose, įskaitant tuos, kurie iki studijų Akademijoje jau yra daugiau kaip pusę tos pačios arba aukštesnės pakopos studijų programos kreditų įgiję valstybės biudžeto lėšomis, studijų, karinio rengimo ir neformalaus švietimo Akademijoje kainą arba jos dalį iš patvirtintų valstybės biudžeto asignavimų Vyriausybės nustatyta tvarka. Už kariūnų studijas kitose Lietuvos aukštosiose mokyklose mokama ne didesnė negu norminė studijų kaina. Akademijoje studijuojančių kariūnų studijų valstybės nefinansuojamose studijų vietose kaina, susidedanti iš Mokslo ir studijų įstatymo 83 straipsnio 2 ir 3 dalyse nurodytų studijų išlaidų, ir karinio rengimo išlaidų dydis nustatomi krašto apsaugos ministro tvirtinamame priėmimo į Akademiją mokytis pagal universitetinių studijų programas sąlygų apraše ir kariūno tarnybos sutartyje. Kariūnams suteikiama gyvenamoji patalpa (kareivinėse). Išsiųstiems studijuoti į kitas Lietuvos aukštąsias mokyklas kariūnams gyvenamoji patalpa suteikiama krašto apsaugos ministro nustatyta tvarka. Kariūnai aprūpinami arba iš dalies aprūpinami maistu arba Akademijos statute nustatytais atvejais jiems mokama Vyriausybės nustatyto dydžio maitinimosi išlaidų piniginė kompensacija. Iš dalies maistu aprūpintiems kariūnams mokama maitinimosi išlaidų piniginė kompensacija mažinama sunaudotų maisto produktų ir maisto žaliavų, skirtų fiziologinei mitybos normai užtikrinti, kaina. Kariūnams iš Krašto apsaugos ministerijai skirtų valstybės biudžeto asignavimų skiriamos stipendijos. Kariūnams mokamų stipendijų rūšys, jų skaičius ir dydžiai, stipendijų skyrimo ir mokėjimo tvarka nustatomi Akademijos statute. Kariūnams Mokslo ir studijų įstatyme numatytos stipendijos neskiriamos. Kariūnų kelionių išlaidų atlyginimo sąlygos nustatomos Akademijos statute. Kariūnų kelionių išlaidų atlyginimo tvarką, maksimalų per dieną nuvažiuojamą atstumą į abi puses, už kurį atlyginamos kelionės išlaidos, ir kelionės ne viešuoju transportu vieno kilometro atlyginamų išlaidų dydį nustato Vyriausybė arba jos įgaliota institucija.
+TAR pastaba.  20 straipsnio 13 dalies nuostata dėl studijų finansavimo iš Lietuvos Respublikos krašto apsaugos ministerijai skirtų valstybės biudžeto asignavimų už studijų laikotarpį nuo 2025 m. liepos 1 d. taikoma ir iki 2025 m. birželio 30 d. į nefinansuojamas studijų vietas įstojusiems kariūnams.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-437](../../pakeitimai/2021/XIV-437.md), 2021-06-22, paskelbta TAR 2021-06-30, i. k. 2021-14794
 [Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
+[Nr. XV-340](../../pakeitimai/2025/XV-251.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12000
 
 131. Kariūnams, išsiųstiems mokytis užsienio valstybių karo mokymo įstaigose ar aukštosiose mokyklose, jeigu šio straipsnio 71 dalyje nurodytuose susitarimuose nesusitarta, kad šioje dalyje numatytą stipendiją moka ir aprūpinimo sąlygas užtikrina užsienio valstybės karo mokymo įstaiga ar aukštoji mokykla, iš Krašto apsaugos ministerijai skirtų valstybės biudžeto asignavimų mokama Akademijos statute nustatyto dydžio stipendija, taikomos šio įstatymo 49 straipsnio 5, 6, 8, 9 ir 10 dalyse nustatytos aprūpinimo, išskyrus ryšių išlaidas ir netarnybinio automobilio naudojimo išmokas, sąlygos.
 Papildyta straipsnio dalimi:
@@ -1829,7 +1836,9 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
 
-7) pasibaigia profesinės karo tarnybos, kario savanorio ar savanoriškos nenuolatinės karo tarnybos kario sutarties terminas arba kariui sukanka šio įstatymo 45 straipsnio 4, 6 dalyse ar 32 straipsnio 3 dalyje, 321 straipsnio 3 dalyje nustatytas amžius;
+7) pasibaigia profesinės karo tarnybos, kario savanorio ar savanoriškos nenuolatinės karo tarnybos kario sutarties terminas arba kariui sukanka šio įstatymo 45 straipsnio 4, 6 dalyse, išskyrus šio įstatymo 461 straipsnyje nustatytą atvejį ar 32 straipsnio 3 dalyje, 321 straipsnio 3 dalyje nustatytas amžius;
+Straipsnio punkto pakeitimai:
+[Nr. XV-340](../../pakeitimai/2025/XV-251.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12000
 
 8) nuslėptos aplinkybės, prieštaraujančios šio įstatymo draudžiamosioms nuostatoms, ir tų aplinkybių negalima pašalinti;
 
@@ -2115,23 +2124,29 @@ Straipsnio naikinimas:
 Straipsnio pakeitimai:
 [Nr. XII-1780](../../pakeitimai/2015/XII-1780.md), 2015-06-11, paskelbta TAR 2015-06-19, i. k. 2015-09811
 
+461 straipsnis. Karių, sukakusių išleidimo iš profesinės karo tarnybos į atsargą amžių, tarnybos pratęsimas
+
+Krašto apsaugos ministras arba jo įgaliotas asmuo, atsižvelgdamas į krašto apsaugos sistemos poreikius, gali pratęsti kario, sukakusio šio įstatymo 45 straipsnio 4 ir 6 dalyse nustatytą amžių, išskyrus karo kapelionus, profesinę karo tarnybą pagal terminuotą profesinės karo tarnybos sutartį ne ilgiau kaip 4 metams su kario sutikimu. Profesinės karo tarnybos pratęsimo tvarką nustato krašto apsaugos ministras.
+
+Papildyta straipsniu:
+[Nr. XV-340](../../pakeitimai/2025/XV-251.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12000
+
 47 straipsnis. Dimisija
 
 1. Dimisija yra buvusio tikrosios karo tarnybos ar atsargos kario, kuris dėl amžiaus ar sveikatos visam laikui yra atleistas nuo karo prievolės, statusas.
 
 2. Į dimisiją perkeliami:
 
-1) profesinės karo tarnybos kariai išleidžiant juos į atsargą, jeigu išleidimo į atsargą metu jie jau yra sukakę 60 metų, o karo kapelionai – 65 metus;
+1) profesinės karo tarnybos kariai išleidžiant juos į atsargą, jeigu išleidimo į atsargą metu jie jau yra sukakę 65 metus;
 
-2) atsargos kariai, sukakę 60 metų, išskyrus karo kapelionus ir karius savanorius, kurie išleidžiami į dimisiją sukakę 65 metus, ir norą atlikti kitą tarnybą rezerve pareiškusius karo prievolininkus;
-Straipsnio punkto pakeitimai:
-[Nr. XIV-2740](../../pakeitimai/2024/XIV-2740.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11578
+2) atsargos kariai, sukakę 65 metus, išskyrus norą atlikti kitą tarnybą rezerve pareiškusius karo prievolininkus;
 
 3) dėl sveikatos būklės tapę netinkami mobilizacijai atsargos kariai, neatsižvelgiant į jų amžių.
 
 Straipsnio dalies pakeitimai:
 [Nr. XIII-379](../../pakeitimai/2017/XII-2510--2017-07-01.md), 2017-05-23, paskelbta TAR 2017-05-30, i. k. 2017-09160
 [Nr. XIV-2372](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25771
+[Nr. XV-340](../../pakeitimai/2025/XV-251.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12000
 
 3. Perkelti į dimisiją atsargos kariai išbraukiami iš karinės įskaitos ir į tikrąją karo tarnybą paskelbus mobilizaciją nešaukiami.
 
@@ -2340,7 +2355,9 @@ Nr. VIII-1289, 99.07.07, Žin., 1999, Nr.64-2069 (99.07.23)
 
 54 straipsnis. Aukštesnių laipsnių suteikimo sąlygos
 
-1. Tikrosios karo tarnybos kariui aukštesnis laipsnis gali būti suteikiamas vadovaujantis atrankos principais ir atsižvelgiant į krašto apsaugos sistemos struktūrą bei poreikius, taip pat į Seimo patvirtintus generolų (admirolų) ir vyresniųjų karininkų ribinius skaičius ir krašto apsaugos ministro nustatytus pareigybių sąrašus. Karių atrankos aukštesniam laipsniui suteikti kriterijus ir tvarką nustato krašto apsaugos ministras.
+1. Tikrosios karo tarnybos kariui aukštesnis laipsnis gali būti suteikiamas vadovaujantis atrankos principais ir atsižvelgiant į krašto apsaugos sistemos struktūrą bei poreikius, taip pat į įstatymu patvirtintus generolų (admirolų), pulkininkų ir jūrų kapitonų ribinius skaičius ir krašto apsaugos ministro nustatytus pareigybių sąrašus. Karių atrankos aukštesniam laipsniui suteikti kriterijus ir tvarką nustato krašto apsaugos ministras.
+Straipsnio dalies pakeitimai:
+[Nr. XV-340](../../pakeitimai/2025/XV-251.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12000
 
 2. Atrankoje aukštesniam laipsniui gauti taikos metu dalyvauja kariai, ištarnavę:
 
@@ -2660,11 +2677,21 @@ Straipsnio dalies pakeitimai:
 
 4. Profesinės karo tarnybos kariams skiriami:
 
-1) priedas už atsakomybę. Kariuomenės vadui už atsakomybę mokamas 0,47 bazinio dydžio priedas per mėnesį, Gynybos štabo viršininkui, pajėgų vadams, Lietuvos kariuomenės vyriausiajam puskarininkiui – 0,32 bazinio dydžio per mėnesį, principinėje kariuomenės struktūroje nurodytų nuolatinių kariuomenės junginių vadams, dalinių ir jiems prilygintų karinių vienetų vadams (viršininkams), Akademijos, Divizijos generolo Stasio Raštikio Lietuvos kariuomenės mokyklos, Lietuvos kariuomenės Generolo Adolfo Ramanausko kovinio rengimo centro viršininkams (vadams), Gynybos štabo ir pajėgų vyriausiesiems puskarininkiams – 0,21 bazinio dydžio per mėnesį, kuopų ir joms prilygintų padalinių vadams, junginių ir jiems prilygintų karinių vienetų, Akademijos ir Divizijos generolo Stasio Raštikio Lietuvos kariuomenės mokyklos vyriausiesiems puskarininkiams – 0,11 bazinio dydžio per mėnesį, dalinių ir jiems prilygintų karinių vienetų, Lietuvos kariuomenės Generolo Adolfo Ramanausko kovinio rengimo centro vyriausiajam puskarininkiui ir Divizijos generolo Stasio Raštikio Lietuvos kariuomenės mokyklos Puskarininkių mokyklos viršininkui – 0,06 bazinio dydžio per mėnesį. Šis priedas mokamas ir profesinės karo tarnybos kariams, laikinai einantiems šiame punkte nurodytas pareigas. Jeigu profesinės karo tarnybos karys, kuriam yra skirtas priedas už atsakomybę, laikinai eina kitas šiame punkte nurodytas pareigas, už kurias jam skiriamas didesnis priedas už atsakomybę, šiuo laikotarpiu jam mokamas didesnis priedas;
+1) priedas už atsakomybę. Kariuomenės vadui už atsakomybę mokamas 0,47 bazinio dydžio priedas per mėnesį, Gynybos štabo viršininkui, pajėgų vadams, Lietuvos kariuomenės vyriausiajam puskarininkiui – 0,32 bazinio dydžio per mėnesį, divizijos vadui – 0,27 bazinio dydžio per mėnesį, principinėje kariuomenės struktūroje nurodytų nuolatinių kariuomenės junginių vadams, dalinių ir jiems prilygintų karinių vienetų vadams (viršininkams), Akademijos, Divizijos generolo Stasio Raštikio Lietuvos kariuomenės mokyklos, Lietuvos kariuomenės Generolo Adolfo Ramanausko kovinio rengimo centro viršininkams (vadams), Gynybos štabo ir pajėgų vyriausiesiems puskarininkiams – 0,21 bazinio dydžio per mėnesį, divizijos vyriausiajam puskarininkiui – 0,16 bazinio dydžio per mėnesį, kuopų ir joms prilygintų padalinių vadams, junginių ir jiems prilygintų karinių vienetų, Akademijos ir Divizijos generolo Stasio Raštikio Lietuvos kariuomenės mokyklos vyriausiesiems puskarininkiams – 0,11 bazinio dydžio per mėnesį, dalinių ir jiems prilygintų karinių vienetų, Lietuvos kariuomenės Generolo Adolfo Ramanausko kovinio rengimo centro vyriausiesiems puskarininkiams ir Divizijos generolo Stasio Raštikio Lietuvos kariuomenės mokyklos Puskarininkių mokyklos viršininkui – 0,06 bazinio dydžio per mėnesį. Šis priedas mokamas ir profesinės karo tarnybos kariams, laikinai einantiems šiame punkte nurodytas pareigas. Jeigu profesinės karo tarnybos karys, kuriam yra skirtas priedas už atsakomybę, laikinai eina kitas šiame punkte nurodytas pareigas, už kurias jam skiriamas didesnis priedas už atsakomybę, šiuo laikotarpiu jam mokamas didesnis priedas;
+Straipsnio punkto pakeitimai:
+[Nr. XV-340](../../pakeitimai/2025/XV-251.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12000
 
 2) priedas už ypatingą pareigų specifiką. Profesinės karo tarnybos karių tiesiogiai vykdomos pareigos, susijusios su ypatinga pareigų specifika, šias pareigas atitinkančių priedų dydžiai nustatyti šio įstatymo 2 priede. Profesinės karo tarnybos kariams, atliekantiems kelias su ypatinga pareigų specifika susijusias pareigas, už kurias nustatyti skirtingo dydžio priedai, mokamas didesnis priedas. Priedas profesinės karo tarnybos kariams, atliekantiems skrydžius orlaivio įgulos sudėtyje ir krašto apsaugos ministro ar jo įgalioto asmens pasiųstiems atlikti tarnybinės užduoties tarptautinės operacijos vietovėje, didinamas 0,02 bazinio dydžio už kiekvieną tarnybos dieną, kai siunčiama iki 90 kalendorinių dienų laikotarpiui. Priedas profesinės karo tarnybos kariams, vykdantiems pratybas ar kovinį budėjimą kartu su laivo įgula bei atliekantiems tarnybą karinių jūrų pajėgų karo laive, plaukiojančiame Lietuvos Respublikos teritorinėje jūroje ar išskirtinėje ekonominėje zonoje, taip pat kitų valstybių teritorinėje jūroje ar išskirtinėje ekonominėje zonoje arba atviroje jūroje, didinamas 0,03 bazinio dydžio už kiekvieną plaukiojimo dieną (išskyrus dienas, kai įplaukiama į kitų valstybių uostus), kai išplaukiama ne trumpiau kaip vienai kalendorinei dienai. Profesinės karo tarnybos kariams, vykdantiems pareigas, susijusias su ypatinga specifika, priedo dydžius ir skyrimo tvarką, atsižvelgdamas į atliekamų veiksmų sudėtingumą, kiekį ir trukmę, nustato Lietuvos kariuomenės vadas, neviršydamas šio įstatymo 2 priede nustatytų dydžių. Priedas profesinės karo tarnybos kariams, atliekantiems šio įstatymo 2 priede nustatytas užduotis, kurioms atlikti reikia ypatingos psichologinės ir fizinės ištvermės, apskaičiuojamas proporcingai nustatytam koeficientui, mėnesio kalendorinių dienų skaičiui ir dienų skaičiui, kai Lietuvos Respublikos teritorijoje tiesiogiai buvo vykdomos užduotys, kurioms atlikti reikia ypatingos psichologinės ir fizinės ištvermės. Profesinės karo tarnybos kariams gali būti mokamas tik vienas šio įstatymo 2 priede nustatytas priedas;
 
 3) priedas už karinių specialybių kvalifikacines kategorijas – 0,27 bazinio dydžio per mėnesį už pirmą kvalifikacinę kategoriją, 0,21 bazinio dydžio per mėnesį už antrą kvalifikacinę kategoriją, 0,16 bazinio dydžio per mėnesį už trečią kvalifikacinę kategoriją, 0,11 bazinio dydžio per mėnesį už ketvirtą kvalifikacinę kategoriją ir 0,06 bazinio dydžio per mėnesį už penktą kvalifikacinę kategoriją. Specialiųjų karinių specialybių kariams priedas už karinių specialybių kvalifikacines kategorijas – 0,21 bazinio dydžio per mėnesį už pirmą kvalifikacinę kategoriją ir 0,11 bazinio dydžio per mėnesį už antrą kvalifikacinę kategoriją. Profesinės karo tarnybos kariams, kuriems suteiktos kelios kvalifikacinės kategorijos, už kurias nustatyti skirtingo dydžio priedai, mokamas didesnis priedas. Šio priedo skyrimo tvarką nustato krašto apsaugos ministras;
+
+31) priedas už tarnybinio šuns priežiūrą. Profesinės karo tarnybos kariams, prižiūrintiems priskirtą tarnybinį šunį ne tarnybos (poilsio) metu, mokamas 0,21 bazinio dydžio priedas per mėnesį;
+Papildyta straipsnio punktu:
+[Nr. XV-340](../../pakeitimai/2025/XV-251.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12000
+
+32) priedas už bazinį karinį rengimą. Profesinės karo tarnybos kariams, vedantiems bazinį karinį rengimą, mokamas ne didesnis kaip 0,11 bazinio dydžio priedas per mėnesį. Priedas apskaičiuojamas proporcingai nustatytam priedo už bazinį karinį rengimą dydžiui per mėnesį, mėnesio darbo dienų skaičiui ir dienų skaičiui atliekant nustatytas funkcijas. Priedo skyrimo sąlygas ir tvarką nustato Lietuvos kariuomenės vadas;
+Papildyta straipsnio punktu:
+[Nr. XV-340](../../pakeitimai/2025/XV-251.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12000
 
 4) iki vieno tarnybinio atlyginimo dydžio priemoka per mėnesį, trūkstant darbo rinkoje atitinkamų profesijų, atsižvelgiant į Vyriausybės ar jos įgaliotos institucijos nustatytą atskirų profesijų, kurių darbuotojų trūksta Lietuvos Respublikoje, sąrašą. Šios priemokos dydžius ir skyrimo tvarką nustato krašto apsaugos ministras, atsižvelgdamas į profesijų trūkumą krašto apsaugos sistemos institucijose ir (ar) tarnybos vietovę;
 
@@ -2727,6 +2754,10 @@ Straipsnio dalies pakeitimai:
 [Nr. XIII-2671](../../pakeitimai/2019/XIII-2671.md), 2019-12-12, paskelbta TAR 2019-12-27, i. k. 2019-21313
 [Nr. XIV-1179](../../pakeitimai/2022/XIV-1122.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15164
 
+14. Profesinės karo tarnybos kariui skiriamų priedų, nurodytų šio straipsnio 4 dalies 1–32 punktuose, suma negali viršyti 100 procentų tarnybinio atlyginimo.
+Papildyta straipsnio dalimi:
+[Nr. XV-340](../../pakeitimai/2025/XV-251.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12000
+
 Straipsnio pakeitimai:
 Nr. VIII-1289, 99.07.07, Žin., 1999, Nr.64-2069 (99.07.23)
 [Nr. IX-1359](../../pakeitimai/2003/IX-1359.md), 2003-03-13, Žin., 2003, Nr. 32-1308 (2003-04-02)
@@ -2765,7 +2796,9 @@ Straipsnio dalies pakeitimai:
 
 11. Kai šio įstatymo 42 straipsnio 3 dalyje nustatytais atvejais toje pačioje ar skirtingose Lietuvos Respublikos diplomatinėse atstovybėse, specialiosiose misijose, atstovybėse prie tarptautinių organizacijų arba užsienio valstybių ar tarptautinėse karinėse ar gynybos institucijose atlikti tarnybos paskirti kartu gyvenantys sutuoktiniai, šio straipsnio 7 ir 8 dalyse nurodytos kompensacijos mokamos tam sutuoktiniui, kuriam jos priklausytų didesnės, o šio straipsnio 9 ir 10 dalyse nurodytos išlaidos apmokamos ar kompensuojamos sutuoktinių pasirinkimu vienam iš jų.
 
-12. Profesinės karo tarnybos karys, atliekantis tarnybą šio įstatymo 42 straipsnio 3 dalyje nustatytais atvejais, ir jo šeimos nariai apdraudžiami sveikatos draudimu. Sveikatos draudimo išlaidos apmokamos iš Krašto apsaugos ministerijai skirtų valstybės biudžeto asignavimų. Valstybėse, kuriose nėra galimybių apdrausti sveikatos draudimu, išlaidos, susijusios su profesinės karo tarnybos kario, atliekančio tarnybą Lietuvos Respublikos diplomatinėje atstovybėje, specialiojoje misijoje, atstovybėje prie tarptautinės organizacijos, užsienio valstybės ar tarptautinėje karinėje ar gynybos institucijoje, arba jo šeimos narių asmens sveikatos priežiūra, apmokamos iš Krašto apsaugos ministerijai skirtų valstybės biudžeto asignavimų. Šioje dalyje nurodytos sveikatos draudimo ir su asmens sveikatos priežiūra susijusios išlaidos apmokamos krašto apsaugos ministro nustatyta tvarka, neviršijant Vyriausybės nustatytų sveikatos draudimo ir sveikatos priežiūros išlaidų ribų taikant gyvenimo lygio vietos koeficientą. Už šeimos narius iš Krašto apsaugos ministerijai skirtų asignavimų taip pat mokamos privalomojo sveikatos draudimo įmokos, jeigu jos turi būti mokamos vadovaujantis Lietuvos Respublikos sveikatos draudimo įstatymo 17 straipsnio 11 dalimi.
+12. Profesinės karo tarnybos karys, atliekantis tarnybą šio įstatymo 42 straipsnio 3 dalyje nustatytais atvejais, ir jo šeimos nariai apdraudžiami sveikatos draudimu. Sveikatos draudimo išlaidos apmokamos iš Krašto apsaugos ministerijai skirtų valstybės biudžeto asignavimų. Valstybėse, kuriose nėra galimybių apdrausti sveikatos draudimu, išlaidos, susijusios su profesinės karo tarnybos kario, atliekančio tarnybą Lietuvos Respublikos diplomatinėje atstovybėje, specialiojoje misijoje, atstovybėje prie tarptautinės organizacijos, užsienio valstybės ar tarptautinėje karinėje ar gynybos institucijoje, arba jo šeimos narių asmens sveikatos priežiūra, apmokamos iš Krašto apsaugos ministerijai skirtų valstybės biudžeto asignavimų. Šioje dalyje nurodytos sveikatos draudimo ir su asmens sveikatos priežiūra susijusios išlaidos apmokamos krašto apsaugos ministro nustatyta tvarka, neviršijant Vyriausybės nustatytų sveikatos draudimo ir sveikatos priežiūros išlaidų ribų taikant gyvenimo lygio vietos koeficientą. Už šeimos narius iš Krašto apsaugos ministerijai skirtų asignavimų taip pat mokamos privalomojo sveikatos draudimo įmokos, jeigu profesinės karo tarnybos kario šeimos nariai turi mokėti privalomojo sveikatos draudimo įmokas už save pagal Lietuvos Respublikos sveikatos draudimo įstatymo 17 straipsnio 6 ar 11 dalį.
+Straipsnio dalies pakeitimai:
+[Nr. XV-251](../../pakeitimai/2025/XV-251.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11021
 
 13. Profesinės karo tarnybos kariui kas mėnesį skiriama išmoka apsirūpinti jo karinį laipsnį ir šeimos narių skaičių atitinkančiomis gyvenamosiomis patalpomis ir komunalinėms, ryšių ir kitoms su gyvenamųjų patalpų išlaikymu susijusioms išlaidoms apmokėti, taip pat apmokamos arba kompensuojamos krašto apsaugos ministro nustatytos su gyvenamųjų patalpų nuomos sutarties sudarymu susijusios išlaidos. Be to, apmokamos arba kompensuojamos profesinės karo tarnybos kario ir jo šeimos narių persikėlimo (įskaitant asmeninio krovinio nugabenimą neviršijant Vyriausybės nustatytų limitų) iš Lietuvos Respublikos į užsienio valstybę, iš užsienio valstybės į Lietuvos Respubliką ar iš vienos užsienio valstybės į kitą užsienio valstybę išlaidos ir išmokama Vyriausybės nustatyto dydžio vienkartinė įsikūrimo užsienio valstybėje išmoka, kurią apskaičiuojant taikomas gyvenimo lygio vietos koeficientas. Išmokų apsirūpinti gyvenamosiomis patalpomis ir komunalinėms, ryšių ir kitoms su gyvenamųjų patalpų išlaikymu susijusioms išlaidoms apmokėti dydžius ir jų skyrimo tvarką, su gyvenamųjų patalpų nuomos sutarties sudarymu susijusių išlaidų apmokėjimo ar kompensavimo tvarką, persikėlimo (įskaitant asmeninio krovinio nugabenimą neviršijant Vyriausybės nustatytų limitų) išlaidų apmokėjimo ar kompensavimo sąlygas ir tvarką, vienkartinės įsikūrimo išmokos mokėjimo tvarką nustato Vyriausybė ar jos įgaliota institucija.
 
@@ -3322,11 +3355,9 @@ ir karo tarnybos įstatymo
 
 profesinės karo tarnybos karių tarnybiniO atlyginimO KOEFICIENTAI
 
-(baziniais dydžiais)
-
  Eil. Nr.
  Karių laipsniai
- Koeficientas
+ Koeficientas (pareiginės algos (atlyginimo) baziniais dydžiais)
 
  tarnybos metai pagal laipsnį
 
@@ -3338,160 +3369,161 @@ profesinės karo tarnybos karių tarnybiniO atlyginimO KOEFICIENTAI
 
  1.
  Generolas, admirolas
- 3,48
- 3,48
- 3,48
- 3,48
- 3,48
+ 3,72
+ 3,72
+ 3,72
+ 3,72
+ 3,72
 
  2.
  Generolas leitenantas, viceadmirolas
- 3,25
- 3,28
- 3,28
- 3,28
- 3,28
+ 3,48
+ 3,51
+ 3,51
+ 3,51
+ 3,51
 
  3.
  Generolas majoras, kontradmirolas
- 2,95
- 2,98
- 2,98
- 2,98
- 2,98
+ 3,16
+ 3,19
+ 3,19
+ 3,19
+ 3,19
 
  4.
  Brigados generolas, flotilės admirolas
- 2,67
- 2,70
- 2,70
- 2,70
- 2,70
+ 2,86
+ 2,89
+ 2,89
+ 2,89
+ 2,89
 
  5.
  Pulkininkas, jūrų kapitonas
- 2,33
- 2,36
- 2,39
- 2,42
- 2,42
+ 2,49
+ 2,52
+ 2,55
+ 2,58
+ 2,58
 
  6.
  Pulkininkas leitenantas, komandoras
- 1,99
- 2,02
- 2,05
- 2,08
- 2,11
+ 2,13
+ 2,16
+ 2,19
+ 2,22
+ 2,25
 
  7.
  Majoras, komandoras leitenantas
- 1,75
- 1,78
- 1,81
- 1,84
  1,87
+ 1,90
+ 1,93
+ 1,96
+ 1,99
 
  8.
  Kapitonas, kapitonas leitenantas
- 1,52
- 1,54
- 1,56
- 1,58
- 1,58
+ 1,63
+ 1,65
+ 1,67
+ 1,69
+ 1,69
 
  9.
  Vyresnysis leitenantas
+ 1,46
+ 1,48
+ 1,50
+ 1,50
+ 1,50
+
+ 10.
+ Leitenantas
+ 1,22
+ 1,24
+ 1,24
+ 1,24
+ 1,24
+
+ 11.
+ Seržantas majoras, vyresnysis laivūnas
+ 1,81
+ 1,84
+ 1,87
+ 1,87
+ 1,87
+
+ 12.
+ Viršila, laivūnas
+ 1,52
+ 1,54
+ 1,56
+ 1,56
+ 1,56
+
+ 13.
+ Štabo seržantas, štabo laivūnas, štabo seržantas specialistas, štabo laivūnas specialistas
  1,36
  1,38
  1,40
  1,40
  1,40
 
- 10.
- Leitenantas
- 1,14
- 1,16
- 1,16
- 1,16
- 1,16
-
- 11.
- Seržantas majoras, vyresnysis laivūnas
- 1,69
- 1,72
- 1,75
- 1,75
- 1,75
-
- 12.
- Viršila, laivūnas
- 1,42
- 1,44
- 1,46
- 1,46
- 1,46
-
- 13.
- Štabo seržantas, štabo laivūnas, štabo seržantas specialistas, štabo laivūnas specialistas
- 1,27
- 1,29
- 1,31
- 1,31
- 1,31
-
  14.
  Vyresnysis seržantas, vyresnysis seržantas specialistas
- 1,17
- 1,19
- 1,21
- 1,21
- 1,21
+ 1,25
+ 1,27
+ 1,29
+ 1,29
+ 1,29
 
  15.
  Seržantas, seržantas specialistas
- 1,05
- 1,07
- 1,07
- 1,07
- 1,07
+ 1,12
+ 1,14
+ 1,14
+ 1,14
+ 1,14
 
  16.
  Grandinis
- 0,99
- 1,01
- 1,01
- 1,01
- 1,01
+ 1,06
+ 1,08
+ 1,08
+ 1,08
+ 1,08
 
  17.
  Vyresnysis eilinis, vyresnysis jūreivis
- 0,91
- 0,91
- 0,91
- 0,91
- 0,91
+ 0,97
+ 0,97
+ 0,97
+ 0,97
+ 0,97
 
  18.
  Eilinis, jūreivis
- 0,83
- 0,83
- 0,83
- 0,83
- 0,83
+ 0,89
+ 0,89
+ 0,89
+ 0,89
+ 0,89
 
  19.
  Jaunesnysis eilinis, jaunesnysis jūreivis
- 0,81
- 0,81
- 0,81
- 0,81
- 0,81
+ 0,87
+ 0,87
+ 0,87
+ 0,87
+ 0,87
 
 _______________________
 
 Priedo pakeitimai:
 [Nr. XIV-2369](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25622
+[Nr. XV-340](../../pakeitimai/2025/XV-251.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12000
 
 Lietuvos Respublikos
 krašto apsaugos sistemos organizavimo
@@ -3500,55 +3532,53 @@ ir karo tarnybos įstatymo
 
 PROFESINĖS KARO TARNYBOS KARIŲ TIESIOGIAI VYKDOMOS PAREIGOS, SUSIJUSIOS SU YPATINGA SPECIFIKA, UŽDUOTYS, KURIOMS ATLIKTI REIKIA YPATINGOS PSICHOLOGINĖS IR FIZINĖS IŠTVERMĖS, IR ŠIAS PAREIGAS BEI UŽDUOTIS ATITINKANČIŲ PRIEDŲ DYDŽIAI
 
-(baziniais dydžiais)
-
  1. Profesinės karo tarnybos karių tiesiogiai vykdomos pareigos, susijusios su ypatinga specifika
- Koeficientas
+ Koeficientas (pareiginės algos (atlyginimo) baziniais dydžiais)
 
  1.1. Specialiosios operacijos ir karinis rengimasis joms
- 0,27–0,37
+ 0,27– 0,57
 
- 1.2. Skrydžiai orlaivio įgulos sudėtyje
+ 1.2. Specialiosios žvalgybos ir karinis rengimasis joms
+ 0,27–0,32
+
+ 1.3. Skrydžiai orlaivio įgulos sudėtyje
  0,11–0,21
 
- 1.3. Pratybos ir kovinis budėjimas kartu su laivo įgula
+ 1.4. Pratybos ir kovinis budėjimas kartu su laivo įgula
  0,11–0,21
 
- 1.4. Nardymas ir kiti veiksmai po vandeniu
+ 1.5. Nardymas ir kiti veiksmai po vandeniu
  0,11–0,21
 
- 1.5. Išminavimo ir sprogdinimo darbai
+ 1.6. Išminavimo ir sprogdinimo darbai
  0,11–0,21
 
- 1.6. Šuoliai parašiutu
+ 1.7. Šuoliai parašiutu
  0,11–0,21
 
- 1.7. Nusileidimas iš sraigtasparnių virve
+ 1.8. Nusileidimas iš sraigtasparnių virve
  0,11–0,21
 
- 1.8. Nusileidimas / kopimas virve į aukštus objektus
+ 1.9. Nusileidimas virve nuo aukštų objektų / kopimas virve į juos
  0,11–0,21
 
- 1.9. Laivų šturmas (iš vandens)
+ 1.10. Laivų šturmas (iš vandens)
  0,11–0,21
 
- 1.10. Persikėlimas per gilias (nuo 2 m) vandens kliūtis
+ 1.11. Persikėlimas per gilias (nuo 2 m) vandens kliūtis
  0,11–0,21
 
- 1.11. Bazinis karinis rengimas mokomuosiuose batalionuose (instruktoriai)
- 0,06–0,11
-
- 1.12. Tarnybinio šuns priežiūra ne tarnybos metu
- 0,06–0,11
+ 1.12. Tiesioginis Lietuvos Respublikos oro erdvės stebėjimas, ginkluotės valdymas ir kontroliavimas kovinio budėjimo metu
+ 0,11–0,21
 
  2. Užduotys, kurioms atlikti reikia ypatingos psichologinės ir fizinės ištvermės
- Koeficientas
+ Koeficientas (pareiginės algos (atlyginimo) baziniais dydžiais)
 
- 2.1. Pagalba kitoms valstybės ir savivaldybių institucijoms
+ 2.1. Lauko pratybos kareivinių režimu
+ 0,8
+
+ 2.2. Pagalba kitoms valstybės ir savivaldybių institucijoms
  0,32
-
- 2.2. Lauko pratybos kareivinių režimu
- 0,37
 
  2.3. Tarnyba kareivinių režimu aukštesniu negu įprastiniu budrumo lygiu
  0,27
@@ -3556,13 +3586,20 @@ PROFESINĖS KARO TARNYBOS KARIŲ TIESIOGIAI VYKDOMOS PAREIGOS, SUSIJUSIOS SU YPA
  2.4. Budėjimas greitojo reagavimo pajėgose
  0,11
 
-_____________________
+ 2.5. Budėjimas taikos meto užduočių vykdymo pajėgose
+ 0,11
+
+ 2.6. Tarnybinių užduočių vykdymas ne trumpiau nei 5 tarnybos dienas kitoje tarnybos vietovėje Lietuvos Respublikoje
+ 0,11
+
+_______________________
 
 Papildyta priedu:
 [Nr. XIII-1312](../../pakeitimai/2018/XIII-1208.md), 2018-06-27, paskelbta TAR 2018-06-30, i. k. 2018-10965
 Priedo pakeitimai:
 [Nr. XIV-1179](../../pakeitimai/2022/XIV-1122.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15164
 [Nr. XIV-2368](../../pakeitimai/2023/XIV-1179--2024-01-01.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25621
+[Nr. XV-340](../../pakeitimai/2025/XV-251.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12000
 
 Lietuvos Respublikos
 krašto apsaugos sistemos organizavimo
@@ -4182,3 +4219,13 @@ Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įs
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-75](../../pakeitimai/2024/XV-75.md), 2024-12-19, paskelbta TAR 2024-12-23, i. k. 2024-23068
 Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo Nr. VIII-723 2, 23, 28, 29, 38, 54, 61, 63-1 ir 65-1 straipsnių pakeitimo įstatymas
+
+54.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-251](../../pakeitimai/2025/XV-251.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11021
+Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo Nr. VIII-723 61 straipsnio pakeitimo įstatymas
+
+55.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-340](../../pakeitimai/2025/XV-251.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12000
+Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo Nr. VIII-723 10, 10-1, 20, 38, 47, 54, 60 straipsnių ir 1, 2 priedų pakeitimo ir Įstatymo papildymo 46-1 straipsniu įstatymas
