@@ -110,10 +110,11 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XIV-111](../../pakeitimai/2020/XIV-111.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28967
 
-2) atlieka finansų rinkos priežiūrą, išskyrus atvejus, kai pagal 2013 m. spalio 15 d. Tarybos reglamento (ES) Nr. 1024/2013, kuriuo Europos Centriniam Bankui pavedami specialūs uždaviniai, susiję su rizikos ribojimu pagrįstos kredito įstaigų priežiūros politika, nuostatas šias funkcijas atlieka Europos Centrinis Bankas, taip pat pagal Reglamentą (ES) Nr. 1024/2013 nacionalinei priežiūros institucijai priskirtas funkcijas;
+2) atlieka finansų rinkos priežiūrą, išskyrus atvejus, kai pagal 2013 m. spalio 15 d. Tarybos reglamento (ES) Nr. 1024/2013, kuriuo Europos Centriniam Bankui pavedami specialūs uždaviniai, susiję su rizikos ribojimu pagrįstos kredito įstaigų priežiūros politika, nuostatas šias funkcijas atlieka Europos Centrinis Bankas ar pagal Reglamento (ES) 2024/1620 nuostatas priežiūrą atlieka Europos Sąjungos Kovos su pinigų plovimu ir teroristų finansavimu institucija, taip pat pagal Reglamentą (ES) Nr. 1024/2013 nacionalinei priežiūros institucijai priskirtas funkcijas;
 Straipsnio punkto pakeitimai:
 [Nr. XII-1691](../../pakeitimai/2015/XII-1691.md), 2015-05-14, paskelbta TAR 2015-05-20, i. k. 2015-07667
 [Nr. XIV-771](../../pakeitimai/2021/XIV-771.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26900
+[Nr. XV-327](../../pakeitimai/2025/XV-293.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11987
 
 3) ne teismo tvarka nagrinėja vartotojų ir finansų rinkos dalyvių ginčus;
 
@@ -209,10 +210,11 @@ Straipsnio punkto pakeitimai:
 
 12) nustato Lietuvos banko tarnautojų tarnybos (darbo) principus ir tarnautojo statusą, tvirtina valdybos darbo reglamentą;
 
-13) šio įstatymo 42 straipsnio 1 dalyje nurodytiems finansų rinkos dalyviams (toliau – prižiūrimi finansų rinkos dalyviai) ir kitiems asmenims taiko įstatymų ir Europos Sąjungos teisės aktų nustatytas poveikio priemones, finansų rinką reglamentuojančiuose teisės aktuose nustatytus privalomus nurodymus ir kitas kitiems asmenims privalomas vykdyti priemones, išskyrus atvejus, kai pagal Reglamento (ES) Nr. 1024/2013 nuostatas tai atlieka Europos Centrinis Bankas;
+13) šio įstatymo 42 straipsnio 1 dalyje nurodytiems finansų rinkos dalyviams (toliau – prižiūrimi finansų rinkos dalyviai) ir kitiems asmenims taiko įstatymų ir Europos Sąjungos teisės aktų nustatytas poveikio priemones, finansų rinką reglamentuojančiuose teisės aktuose nustatytus privalomus nurodymus ir kitas kitiems asmenims privalomas vykdyti priemones, išskyrus atvejus, kai pagal Reglamento (ES) Nr. 1024/2013 nuostatas tai atlieka Europos Centrinis Bankas ar pagal Reglamento (ES) 2024/1620 nuostatas tai atlieka Europos Sąjungos Kovos su pinigų plovimu ir teroristų finansavimu institucija;
 Straipsnio punkto pakeitimai:
 [Nr. XII-1691](../../pakeitimai/2015/XII-1691.md), 2015-05-14, paskelbta TAR 2015-05-20, i. k. 2015-07667
 [Nr. XIII-1231](../../pakeitimai/2018/XIII-1231.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09837
+[Nr. XV-327](../../pakeitimai/2025/XV-293.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11987
 
 14) vadovaudamasi Finansinio tvarumo įstatymo, kitų Lietuvos Respublikos teisės aktų ir taikytinų Europos Sąjungos teisės aktų nuostatomis, priima sprendimus dėl finansų sektoriaus subjektų pertvarkymo planų tvirtinimo, minimalaus nuosavų lėšų ir tinkamų įsipareigojimų dydžio reikalavimo nustatymo, kapitalo priemonių ir tinkamų įsipareigojimų nurašymo ir (arba) konvertavimo atskirai nuo pertvarkymo veiksmų, pertvarkymo, Bendros pertvarkymo valdybos sprendimų įgyvendinimo ir kitus su finansų sektoriaus subjektų pertvarkymo institucijai priskirtų funkcijų atlikimu susijusius sprendimus, kreipiasi į teismą dėl bankroto bylų iškėlimo prižiūrimiems finansų rinkos dalyviams;
 Straipsnio punkto pakeitimai:
@@ -732,7 +734,13 @@ Straipsnio punkto pakeitimai:
 Papildyta straipsnio punktu:
 [Nr. XIV-2880](../../pakeitimai/2024/XIV-2880.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13490
 
-3. Lietuvos bankas finansų rinkos priežiūrą atlieka tiek, kiek pagal Reglamento (ES) Nr. 1024/2013 nuostatas tai nepavesta Europos Centriniam Bankui.
+19) atlieka Reglamento (ES) 2022/2554 kompetentingai institucijai priskirtas funkcijas.
+Papildyta straipsnio punktu:
+[Nr. XV-293](../../pakeitimai/2025/XV-293.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11961
+
+3. Lietuvos bankas finansų rinkos priežiūrą atlieka tiek, kiek pagal Reglamento (ES) Nr. 1024/2013 nuostatas tai nepavesta Europos Centriniam Bankui ar pagal Reglamento (ES) 2024/1620 nuostatas priežiūros neatlieka Europos Sąjungos Kovos su pinigų plovimu ir teroristų finansavimu institucija.
+Straipsnio dalies pakeitimai:
+[Nr. XV-327](../../pakeitimai/2025/XV-293.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11987
 
 4. Lietuvos bankas, atlikdamas finansų rinkos priežiūrą, turi teisę:
 
@@ -962,6 +970,10 @@ Papildyta straipsnio punktu:
 21) Finansinio stabilumo tarybai, jeigu ji reikalinga jos vykdomai priežiūrai atlikti.
 Papildyta straipsnio punktu:
 [Nr. XIV-771](../../pakeitimai/2021/XIV-771.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26900
+
+22) Europos Sąjungos Kovos su pinigų plovimu ir teroristų finansavimu institucijai, jeigu ji reikalinga Reglamente (ES) 2024/1620 nustatytoms funkcijoms atlikti.
+Papildyta straipsnio punktu:
+[Nr. XV-327](../../pakeitimai/2025/XV-293.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11987
 
 8. Šio straipsnio 7 dalies 3–7, 12, 14, 16–21 punktuose nurodytoms institucijoms priežiūros tikslais gauta informacija gali būti perduodama, jeigu joms taikomi reikalavimai saugoti informaciją yra ne mažesni, negu nustatyta šiame įstatyme.
 Straipsnio dalies pakeitimai:
@@ -1247,11 +1259,10 @@ Straipsnio pakeitimai:
 
 46 straipsnis. Bendradarbiavimas su kitų valstybių finansų rinkos priežiūros institucijomis
 
-Lietuvos bankas turi teisę sudaryti sutartis su kitų valstybių finansų rinkos priežiūros institucijomis, Europos bankininkystės institucija, Europos draudimo ir profesinių pensijų institucija, Europos vertybinių popierių ir rinkų institucija ir kitomis Lietuvos Respublikos ir užsienio valstybių institucijomis dėl bendradarbiavimo finansų rinkos priežiūros srityje.
+Lietuvos bankas turi teisę sudaryti sutartis su kitų valstybių finansų rinkos priežiūros institucijomis, Europos bankininkystės institucija, Europos draudimo ir profesinių pensijų institucija, Europos vertybinių popierių ir rinkų institucija, Europos Sąjungos Kovos su pinigų plovimu ir teroristų finansavimu institucija ir kitomis Lietuvos Respublikos ir užsienio valstybių institucijomis dėl bendradarbiavimo finansų rinkos priežiūros srityje.
+
 Straipsnio pakeitimai:
-[Nr. IX-2069](../../pakeitimai/2004/IX-2069.md), 2004-03-23, Žin., 2004, Nr. 54-1830 (2004-04-15)
-[Nr. XI-557](../../pakeitimai/2009/XI-557.md), 2009-12-10, Žin., 2009, Nr. 153-6895 (2009-12-28)
-[Nr. XI-1666](../../pakeitimai/2011/XI-1666.md), 2011-11-17, Žin., 2011, Nr. 145-6812 (2011-12-01)
+[Nr. XV-327](../../pakeitimai/2025/XV-293.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11987
 
 46(1) straipsnis. Neteko galios nuo 2012-01-01.
 Įstatymas papildytas straipsniu:
@@ -1955,11 +1966,19 @@ Papildyta punktu:
 Papildyta straipsnio dalimi:
 [Nr. XIV-2880](../../pakeitimai/2024/XIV-2880.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13490
 
+231. 2022 m. gruodžio 14 d. Europos Parlamento ir Tarybos reglamentas (ES) 2022/2554 dėl skaitmeninės veiklos atsparumo finansų sektoriuje, kuriuo iš dalies keičiami reglamentai (EB) Nr. 1060/2009, (ES) Nr. 648/2012, (ES) Nr. 600/2014, (ES) Nr. 909/2014 ir (ES) 2016/1011.
+Papildyta punktu:
+[Nr. XV-293](../../pakeitimai/2025/XV-293.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11961
+
 24. 2023 m. gegužės 31 d. Europos Parlamento ir Tarybos reglamentas (ES) 2023/1114 dėl kriptoturto rinkų, kuriuo iš dalies keičiami reglamentai (ES) Nr. 1093/2010 bei (ES) Nr. 1095/2010 ir direktyvos 2013/36/ES bei (ES) 2019/1937, su pakeitimais, padarytais 2023 m. gruodžio 13 d. Europos Parlamento ir Tarybos reglamentu (ES) 2023/2869.
 Papildyta straipsnio dalimi:
 [Nr. XIV-2880](../../pakeitimai/2024/XIV-2880.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13490
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-2880](../../pakeitimai/2024/XIV-2880.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13490
+
+25. 2024 m. gegužės 31 d. Europos Parlamento ir Tarybos reglamentas (ES) 2024/1620, kuriuo įsteigiama Kovos su pinigų plovimu ir teroristų finansavimu institucija ir iš dalies keičiami reglamentai (ES) Nr. 1093/2010, (ES) Nr. 1094/2010 ir (ES) Nr. 1095/2010.
+Papildyta punktu:
+[Nr. XV-327](../../pakeitimai/2025/XV-293.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11987
 
 Priedo pakeitimai:
 [Nr. XII-2058](../../pakeitimai/2015/XII-2058.md), 2015-11-24, paskelbta TAR 2015-12-02, i. k. 2015-19169
@@ -2317,3 +2336,13 @@ Lietuvos Respublikos Lietuvos banko įstatymo Nr. I-678 43-3, 43-6, 43-7, 47-7 s
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-153](../../pakeitimai/2025/XV-153.md), 2025-04-10, paskelbta TAR 2025-04-11, i. k. 2025-06427
 Lietuvos Respublikos Lietuvos banko įstatymo Nr. I-678 23 straipsnio pakeitimo įstatymas
+
+41.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-293](../../pakeitimai/2025/XV-293.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11961
+Lietuvos Respublikos Lietuvos banko įstatymo Nr. I-678 42 straipsnio ir 3 priedo pakeitimo įstatymas
+
+42.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-327](../../pakeitimai/2025/XV-293.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11987
+Lietuvos Respublikos Lietuvos banko įstatymo Nr. I-678 8, 11, 42, 43, 46 straipsnių ir 3 priedo pakeitimo įstatymas
