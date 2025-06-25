@@ -69,7 +69,9 @@ Straipsnio dalies pakeitimai:
 
 15. Suinteresuota visuomenė – visuomenė, kuriai daro arba gali daryti poveikį sprendimai, veiksmai ar neveikimas poveikio aplinkai vertinimo srityje arba kuri yra suinteresuota atrankos dėl poveikio aplinkai vertinimo ir (ar) poveikio aplinkai vertinimo procesu. Pagal šią apibrėžtį viešieji juridiniai asmenys (išskyrus valstybės ar savivaldybės, jų institucijų įsteigtus juridinius asmenis), kurie skatina aplinkos apsaugą, visais atvejais laikomi suinteresuotais asmenimis.
 
-16. Viršesniam viešajam interesui priskiriama ir svarbia viešajam saugumui laikoma planuojama ūkinė veikla – planuojama ūkinė veikla, skirta energijos gamybai iš atsinaujinančiųjų išteklių įrenginių, kaip ji suprantama 2022 m. gegužės 18 d. Komisijos rekomendacijoje (ES) 2022/822 dėl greitesnio leidimų atsinaujinančiųjų išteklių energijos projektams išdavimo procedūrų ir palankesnių sąlygų elektros energijos pirkimo sutartims.
+16. Neteko galios nuo 2025-07-14
+Straipsnio dalies naikinimas:
+[Nr. XV-334](../../pakeitimai/2025/XV-334.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11994
 
 17. Visuomenė – vienas arba daugiau fizinių ir (ar) juridinių asmenų, jų asociacijos, organizacijos arba grupės.
 
@@ -97,7 +99,9 @@ Straipsnio dalies pakeitimai:
 
 6. Kai planuojama ūkinė veikla uždrausta įstatymais, tokios planuojamos ūkinės veiklos atranka dėl poveikio aplinkai vertinimo ar poveikio aplinkai vertinimas negali būti atliekami.
 
-7. Kai atsakingoji institucija yra priėmusi atrankos dėl poveikio aplinkai vertinimo išvadą (toliau – atrankos išvada) ir (ar) sprendimą dėl planuojamos ūkinės veiklos poveikio aplinkai, tačiau iki ūkinės veiklos vykdymo pradžios ar pradėjus ją vykdyti planuojama ūkinė veikla keičiama, plečiama ir šis keitimas ar plėtimas atitinka šio įstatymo 1 priedo 11 punkte ar 2 priedo 14 ir 15 punktuose nurodytus atvejus, tokiu atveju atranka dėl poveikio aplinkai vertinimo ar poveikio aplinkai vertinimas atliekami.
+7. Kai atsakingoji institucija yra priėmusi atrankos dėl poveikio aplinkai vertinimo išvadą (toliau – atrankos išvada) ir (ar) sprendimą dėl planuojamos ūkinės veiklos poveikio aplinkai, tačiau iki ūkinės veiklos vykdymo pradžios ar pradėjus ją vykdyti planuojama ūkinė veikla keičiama, plečiama ir šis keitimas ar plėtimas atitinka šio įstatymo 1 priedo 11 punkte ar 2 priedo 14 ir 15 punktuose nurodytus atvejus, tokiu atveju atranka dėl poveikio aplinkai vertinimo ar poveikio aplinkai vertinimas atliekamas dėl planuojamos ūkinės veiklos keitimo ar plėtimo.
+Straipsnio dalies pakeitimai:
+[Nr. XV-334](../../pakeitimai/2025/XV-334.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11994
 
 8. Planuojama ūkinė veikla negali būti skaidoma į mažesnio masto planuojamas ūkines veiklas, jeigu taip galėtų būti išvengta poveikio aplinkai vertinimo ar atrankos dėl poveikio aplinkai vertinimo. Jeigu nustatoma, kad planuojama ūkinė veikla suskaidyta į mažesnio masto planuojamas ūkines veiklas, siekiant išvengti poveikio aplinkai vertinimo ar atrankos dėl poveikio aplinkai vertinimo, leidimas, nurodytas šio įstatymo 3 straipsnio 3 dalyje, neišduodamas ir ši planuojama ūkinė veikla negali būti vykdoma.
 
@@ -352,7 +356,9 @@ Straipsnio dalies pakeitimai:
 
 11 straipsnis. Poveikio aplinkai vertinimo ataskaita
 
-1. Poveikio aplinkai vertinimo dokumentų rengėjas ataskaitą rengia vadovaudamasis atsakingosios institucijos patvirtinta programa arba, jeigu buvo teiktas pranešimas apie PAV pradžią, atsižvelgdamas į šio įstatymo 9 straipsnio 4 dalyje nustatyta tvarka gautus pasiūlymus. Ataskaitos rengimo reikalavimus tvirtina aplinkos ministras.
+1. Poveikio aplinkai vertinimo dokumentų rengėjas ataskaitą rengia vadovaudamasis atsakingosios institucijos patvirtinta programa arba, jeigu buvo teiktas pranešimas apie PAV pradžią, atsižvelgdamas į šio įstatymo 9 straipsnio 4 dalyje nustatyta tvarka gautus pasiūlymus. Atsakingoji institucija ir poveikio aplinkai vertinimo subjektai, nagrinėdami ataskaitą, negali reikalauti išplėsti patvirtintoje programoje nustatytos ataskaitos apimties ir (ar) nagrinėti šioje programoje nenumatytų klausimų. Rengiant planuojamos ūkinės veiklos ataskaitą, kai atliekamos šio įstatymo 10 straipsnyje nustatytos tarpvalstybinio poveikio aplinkai vertinimo procedūros, privaloma atsižvelgti ir į po programos patvirtinimo gautus motyvuotus poveikį aplinkai patiriančios valstybės pateiktus pasiūlymus ir pastabas. Ataskaitos rengimo reikalavimus tvirtina aplinkos ministras.
+Straipsnio dalies pakeitimai:
+[Nr. XV-334](../../pakeitimai/2025/XV-334.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11994
 
 2. Poveikio aplinkai vertinimo dokumentų rengėjas rengiamai ataskaitai gali naudoti aktualią informaciją, gautą atliekant strateginį pasekmių aplinkai vertinimą ar kitą vertinimą.
 
@@ -360,7 +366,9 @@ Straipsnio dalies pakeitimai:
 
 4. Poveikio aplinkai vertinimo dokumentų rengėjas kartu su planuojamos ūkinės veiklos organizatoriumi aplinkos ministro nustatyta tvarka įvertina suinteresuotos visuomenės pasiūlymus, prireikus pagal juos patikslina ataskaitą ir pateikia ją poveikio aplinkai vertinimo subjektams kartu su suinteresuotos visuomenės pasiūlymais ir šių pasiūlymų įvertinimu.
 
-5. Poveikio aplinkai vertinimo subjektai išnagrinėja ataskaitą, įvertina ataskaitą, suinteresuotos visuomenės pasiūlymus ir suinteresuotos visuomenės pasiūlymų įvertinimą ir pagal šio įstatymo 6 straipsnio 5 dalyje nurodytą kompetenciją pateikia poveikio aplinkai vertinimo dokumentų rengėjui motyvuotas išvadas dėl ataskaitos ir planuojamos ūkinės veiklos poveikio aplinkai arba pastabas ir pasiūlymus šio straipsnio 7 dalyje nustatyta tvarka per 20 darbo dienų nuo ataskaitos gavimo dienos, o dėl ataskaitos dėl viršesniam viešajam interesui priskiriamos ir svarbia viešajam saugumui laikomos planuojamos ūkinės veiklos – per 15 darbo dienų nuo ataskaitos gavimo dienos. Motyvuotose išvadose poveikio aplinkai vertinimo subjektai turi nurodyti: teisės aktų reikalavimais pagrįstus motyvus dėl pritarimo ar nepritarimo planuojamai ūkinei veiklai; kokiai (-ioms) konkrečiai (-ioms) alternatyvai (-oms) pritaria ar nepritaria, jeigu ataskaitoje buvo nagrinėtos alternatyvos; konkrečių teisės aktų reikalavimais pagrįstas sąlygas, kurios turi būti įgyvendintos iki veiklos vykdymo pradžios ir (ar) ūkinės veiklos vykdymo ir (ar) ūkinės veiklos užbaigimo metu, ir pateikti pagrįstą nuomonę dėl vertinimo metodų, rezultatų, ataskaitos kokybės ir siūlomų priemonių numatomam reikšmingam neigiamam poveikiui aplinkai išvengti, sumažinti, jį kompensuoti ar atkurti tai, kas pažeista. Išvados dėl planuojamos ūkinės veiklos poveikio aplinkai formą nustato aplinkos ministras.
+5. Poveikio aplinkai vertinimo subjektai išnagrinėja ataskaitą, įvertina ataskaitą, suinteresuotos visuomenės pasiūlymus ir suinteresuotos visuomenės pasiūlymų įvertinimą ir pagal šio įstatymo 6 straipsnio 5 dalyje nurodytą kompetenciją pateikia poveikio aplinkai vertinimo dokumentų rengėjui motyvuotas išvadas dėl ataskaitos ir planuojamos ūkinės veiklos poveikio aplinkai arba pastabas ir pasiūlymus šio straipsnio 7 dalyje nustatyta tvarka per 20 darbo dienų nuo ataskaitos gavimo dienos, o dėl ataskaitos dėl planuojamos ūkinės veiklos, kurios tikslas yra gaminti energiją iš atsinaujinančių išteklių ar atsinaujinančių išteklių kurą, – per 15 darbo dienų nuo ataskaitos gavimo dienos. Motyvuotose išvadose poveikio aplinkai vertinimo subjektai turi nurodyti: teisės aktų reikalavimais pagrįstus motyvus dėl pritarimo ar nepritarimo planuojamai ūkinei veiklai; kokiai (-ioms) konkrečiai (-ioms) alternatyvai (-oms) pritaria ar nepritaria, jeigu ataskaitoje buvo nagrinėtos alternatyvos; konkrečių teisės aktų reikalavimais pagrįstas sąlygas, kurios turi būti įgyvendintos iki veiklos vykdymo pradžios ir (ar) ūkinės veiklos vykdymo ir (ar) ūkinės veiklos užbaigimo metu, ir pateikti pagrįstą nuomonę dėl vertinimo metodų, rezultatų, ataskaitos kokybės ir siūlomų priemonių numatomam reikšmingam neigiamam poveikiui aplinkai išvengti, sumažinti, jam kompensuoti ar atkurti tai, kas pažeista. Išvados dėl planuojamos ūkinės veiklos poveikio aplinkai formą nustato aplinkos ministras.
+Straipsnio dalies pakeitimai:
+[Nr. XV-334](../../pakeitimai/2025/XV-334.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11994
 
 6. Jeigu programa nebuvo rengta ir jeigu iki sprendimo dėl planuojamos ūkinės veiklos priėmimo, tačiau ne vėliau kaip per 20 darbo dienų nuo ataskaitos gavimo savivaldybės administracijoje dienos savivaldybės, kurios teritorijoje planuojama ūkinė veikla, taryba, veikdama pagal Vietos savivaldos įstatymą ir kitus įstatymus, kuriuose nustatoma savivaldybių institucijų kompetencija, neviršydama nustatytos kompetencijos, priima neigiamą motyvuotą sprendimą dėl planuojamos ūkinės veiklos galimybių, šio įstatymo 8 straipsnio 6 dalyje nustatyta tvarka procedūros stabdomos, išskyrus šio įstatymo 8 straipsnio 6 dalyje nustatytus išimties atvejus.
 Straipsnio dalies pakeitimai:
@@ -368,7 +376,9 @@ Straipsnio dalies pakeitimai:
 
 7. Poveikio aplinkai vertinimo subjektai turi teisę pateikti motyvuotus reikalavimus, kad poveikio aplinkai vertinimo dokumentų rengėjas papildytų ir (ar) pataisytų ataskaitą. Poveikio aplinkai vertinimo dokumentų rengėjas turi papildyti ar pataisyti ataskaitą ir pakartotinai pateikti ją pastabas ir (ar) pasiūlymus pateikusiems poveikio aplinkai vertinimo subjektams. Šie papildytą ir (ar) pataisytą ataskaitą išnagrinėja, įvertina ir per 10 darbo dienų nuo papildytos ir (ar) pataisytos ataskaitos gavimo dienos pateikia motyvuotas išvadas dėl ataskaitos ir planuojamos ūkinės veiklos poveikio aplinkai poveikio aplinkai vertinimo dokumentų rengėjui.
 
-8. Poveikio aplinkai vertinimo subjektas, nustatęs ataskaitos dėl viršesniam viešajam interesui priskiriamos ir svarbia viešajam saugumui laikomos planuojamos ūkinės veiklos trūkumus, prieš pateikdamas motyvuotus reikalavimus, kad poveikio aplinkai vertinimo dokumentų rengėjas papildytų ar pataisytų ataskaitą, ne vėliau kaip iki šio straipsnio 5 dalyje nustatyto termino pabaigos aplinkos ministro nustatyta tvarka informuoja apie nustatytus trūkumus ir savo iniciatyva arba poveikio aplinkai vertinimo dokumentų rengėjo prašymu organizuoja susitikimą nustatytiems ataskaitos trūkumams aptarti.
+8. Poveikio aplinkai vertinimo subjektas, nustatęs ataskaitos dėl planuojamos ūkinės veiklos, kurios tikslas yra gaminti energiją iš atsinaujinančių išteklių ar atsinaujinančių išteklių kurą, trūkumus, prieš pateikdamas motyvuotus reikalavimus, kad poveikio aplinkai vertinimo dokumentų rengėjas papildytų ar pataisytų ataskaitą, ne vėliau kaip iki šio straipsnio 5 dalyje nustatyto termino pabaigos aplinkos ministro nustatyta tvarka informuoja apie nustatytus trūkumus ir savo iniciatyva arba poveikio aplinkai vertinimo dokumentų rengėjo prašymu organizuoja susitikimą nustatytiems ataskaitos trūkumams aptarti.
+Straipsnio dalies pakeitimai:
+[Nr. XV-334](../../pakeitimai/2025/XV-334.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11994
 
 9. Poveikio aplinkai vertinimo dokumentų rengėjas atsakingajai institucijai pateikia pagal poveikio aplinkai vertinimo subjektų išvadas pataisytą ir (ar) papildytą ataskaitą, poveikio aplinkai vertinimo subjektų išvadas dėl ataskaitos ir planuojamos ūkinės veiklos poveikio aplinkai ir suinteresuotos visuomenės pasiūlymus ir pasiūlymų įvertinimą.
 
@@ -380,19 +390,28 @@ Straipsnio dalies pakeitimai:
 
 12 straipsnis. Sprendimas dėl planuojamos ūkinės veiklos poveikio aplinkai
 
-1. Atsakingoji institucija, išnagrinėjusi suinteresuotos visuomenės pasiūlymus ir šių pasiūlymų įvertinimą, išnagrinėjusi ir įvertinusi ataskaitą, remdamasi poveikio aplinkai vertinimo subjektų išvadomis dėl ataskaitos ir planuojamos ūkinės veiklos poveikio aplinkai ir atsižvelgdama į šio straipsnio 8, 9 ar 10 dalyje nustatyta tvarka organizuotų susitikimų rezultatus, per 25 darbo dienas nuo ataskaitos gavimo dienos, o dėl ataskaitos dėl viršesniam viešajam interesui priskiriamos ir svarbia viešajam saugumui laikomos planuojamos ūkinės veiklos – per 20 darbo dienų nuo ataskaitos gavimo dienos:
+1. Atsakingoji institucija, išnagrinėjusi suinteresuotos visuomenės pasiūlymus ir šių pasiūlymų įvertinimą, išnagrinėjusi ir įvertinusi ataskaitą, remdamasi poveikio aplinkai vertinimo subjektų išvadomis dėl ataskaitos ir planuojamos ūkinės veiklos poveikio aplinkai ir atsižvelgdama į šio straipsnio 8, 9 ar 10 dalyje nustatyta tvarka organizuotų susitikimų rezultatus, per 25 darbo dienas nuo ataskaitos gavimo dienos, o dėl ataskaitos dėl planuojamos ūkinės veiklos, kurios tikslas yra gaminti energiją iš atsinaujinančių išteklių ar atsinaujinančių išteklių kurą, per 20 darbo dienų nuo ataskaitos gavimo dienos:
+Straipsnio dalies pakeitimai:
+[Nr. XV-334](../../pakeitimai/2025/XV-334.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11994
 
 1) teikia motyvuotus reikalavimus ataskaitą pataisyti ar papildyti arba
 
 2) priima sprendimą dėl planuojamos ūkinės veiklos poveikio aplinkai.
 
-2. Atsakingoji institucija, nustačiusi ataskaitos dėl viršesniam viešajam interesui priskiriamos ir svarbia viešajam saugumui laikomos planuojamos ūkinės veiklos trūkumus, prieš pateikdama motyvuotus reikalavimus ataskaitą pataisyti ar papildyti, ne vėliau kaip iki šio straipsnio 1 dalyje nustatyto termino pabaigos aplinkos ministro nustatyta tvarka informuoja apie nustatytus trūkumus ir savo iniciatyva arba poveikio aplinkai vertinimo dokumentų rengėjo prašymu organizuoja susitikimą nustatytiems ataskaitos trūkumams aptarti.
+2. Atsakingoji institucija, nustačiusi ataskaitos dėl planuojamos ūkinės veiklos, kurios tikslas yra gaminti energiją iš atsinaujinančių išteklių ar atsinaujinančių išteklių kurą, trūkumus, prieš pateikdama motyvuotus reikalavimus ataskaitą pataisyti ar papildyti, ne vėliau kaip iki šio straipsnio 1 dalyje nustatyto termino pabaigos aplinkos ministro nustatyta tvarka informuoja apie nustatytus trūkumus ir savo iniciatyva arba poveikio aplinkai vertinimo dokumentų rengėjo prašymu organizuoja susitikimą nustatytiems ataskaitos trūkumams aptarti.
+Straipsnio dalies pakeitimai:
+[Nr. XV-334](../../pakeitimai/2025/XV-334.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11994
 
 3. Kai, vadovaudamasi šio įstatymo 6 straipsnio 7 dalimi, atsakingoji institucija pasitelkia konsultantų, ji atlieka veiksmus, nurodytus šio straipsnio 1 dalyje, ir, remdamasi konsultantų išvadomis, teikia motyvuotus reikalavimus ataskaitą pataisyti ar papildyti arba priima sprendimą dėl planuojamos ūkinės veiklos poveikio aplinkai per 50 darbo dienų nuo ataskaitos gavimo dienos. Atsakingoji institucija priima motyvuotą sprendimą pasitelkti konsultantų ir pateikia jį planuojamos ūkinės veiklos organizatoriui ir poveikio aplinkai vertinimo dokumentų rengėjui per 10 darbo dienų nuo ataskaitos gavimo dienos.
 
-4. Sprendimo dėl planuojamos ūkinės veiklos poveikio aplinkai priėmimo terminas vieną kartą gali būti pratęstas ne daugiau kaip 25 darbo dienomis, o dėl viršesniam viešajam interesui priskiriamos ir svarbia viešajam saugumui laikomos planuojamos ūkinės veiklos – ne daugiau kaip 20 darbo dienų, dėl nuo atsakingosios institucijos nepriklausomų objektyvių priežasčių. Atsakingoji institucija apie priimtą sprendimą pratęsti terminą privalo ne vėliau kaip likus 5 darbo dienoms iki termino pabaigos pranešti planuojamos ūkinės veiklos organizatoriui ir poveikio aplinkai vertinimo dokumentų rengėjui ir nurodyti priežastis, dėl kurių terminas pratęsiamas.
+4. Sprendimo dėl planuojamos ūkinės veiklos poveikio aplinkai priėmimo terminas vieną kartą gali būti pratęstas ne daugiau kaip 25 darbo dienų, o dėl planuojamos ūkinės veiklos, kurios tikslas yra gaminti energiją iš atsinaujinančių išteklių ar atsinaujinančių išteklių kurą, – ne daugiau kaip 20 darbo dienų dėl nuo atsakingosios institucijos nepriklausomų objektyvių priežasčių. Atsakingoji institucija apie priimtą sprendimą pratęsti terminą privalo ne vėliau kaip likus 5 darbo dienoms iki termino pabaigos pranešti planuojamos ūkinės veiklos organizatoriui ir poveikio aplinkai vertinimo dokumentų rengėjui ir nurodyti priežastis, dėl kurių terminas pratęsiamas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-334](../../pakeitimai/2025/XV-334.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11994
 
-5. Kai atsakingoji institucija pateikia motyvuotus reikalavimus ataskaitą pataisyti ir (ar) papildyti, poveikio aplinkai vertinimo dokumentų rengėjas turi pataisyti ir (ar) papildyti ataskaitą ir pakartotinai pateikti ją atsakingajai institucijai. Atsakingoji institucija pataisytą ir (ar) papildytą ataskaitą išnagrinėja ir per 15 darbo dienų, o dėl viršesniam viešajam interesui priskiriamos ir svarbia viešajam saugumui laikomos planuojamos ūkinės veiklos – per 10 darbo dienų, nuo papildytos ir (ar) pataisytos ataskaitos gavimo dienos priima sprendimą arba, nepažeisdama šio įstatymo 6 straipsnio 8 dalies nuostatų, dar kartą teikia motyvuotus reikalavimus ataskaitą pataisyti ar papildyti.
+5. Kai atsakingoji institucija pateikia motyvuotus reikalavimus ataskaitą pataisyti ir (ar) papildyti, poveikio aplinkai vertinimo dokumentų rengėjas turi pataisyti ir (ar) papildyti ataskaitą ir pakartotinai pateikti ją atsakingajai institucijai. Atsakingoji institucija pataisytą ir (ar) papildytą ataskaitą išnagrinėja ir per 15 darbo dienų, o dėl planuojamos ūkinės veiklos, kurios tikslas yra gaminti energiją iš atsinaujinančių išteklių ar atsinaujinančių išteklių kurą, per 10 darbo dienų nuo papildytos ir (ar) pataisytos ataskaitos gavimo dienos priima sprendimą arba, nepažeisdama šio įstatymo 6 straipsnio 8 dalies nuostatų, dar kartą teikia motyvuotus reikalavimus ataskaitą pataisyti ar papildyti.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-334](../../pakeitimai/2025/XV-334.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11994
 
 6. Kai dėl planuojamos ūkinės veiklos atliktas tarpvalstybinio poveikio aplinkai vertinimas pagal šio įstatymo 10 straipsnio nuostatas, poveikio aplinkai vertinimo dokumentų rengėjas turi parengti ir iki sprendimo dėl planuojamos ūkinės veiklos poveikio aplinkai priėmimo pateikti atsakingajai institucijai poveikį aplinkai patiriančios valstybės pasiūlymų įvertinimą.
 
@@ -523,7 +542,9 @@ Papildyta straipsnio dalimi:
 
 3.10.1. Lietuvos Respublikos teritorinėje jūroje ir (ar) Lietuvos Respublikos išskirtinėje ekonominėje zonoje Baltijos jūroje;
 
-3.10.2. sausumoje, kai planuojama statyti 7 ar daugiau vėjo elektrinių ir atstumas nuo planuojamų statyti vėjo elektrinių iki pastatytų, statomų ar planuojamų statyti yra 5 km ar mažesnis (matuojant tarp stiebų centrų) arba kai šie skaičiai ir atstumo dydžiai pasiekiami, įskaitant jau pastatytas, statomas ar planuojamas statyti vėjo elektrines.
+3.10.2. sausumoje, kai planuojama statyti 7 ar daugiau vėjo elektrinių, kurių aukštis – ne mažesnis kaip 50 m (matuojant iki aukščiausio konstrukcijų taško, įskaitant ir sparnuotės aukštį), ir atstumas nuo planuojamų statyti vėjo elektrinių iki pastatytų, statomų ar planuojamų statyti vėjo elektrinių yra 5 km ar mažesnis (matuojant tarp stiebų centrų) arba kai šie skaičiai ir atstumo dydžiai pasiekiami, įskaitant jau pastatytas, statomas ar planuojamas statyti vėjo elektrines, kurių aukštis ne mažesnis kaip 50 m (matuojant iki aukščiausio konstrukcijų taško, įskaitant ir sparnuotės aukštį).
+Papunkčio pakeitimai:
+[Nr. XV-334](../../pakeitimai/2025/XV-334.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11994
 
 4. Metalų gamybos ir perdirbimo pramonė:
 
@@ -724,7 +745,9 @@ Papunkčio pakeitimai:
 
 3. Energetika:
 
-3.1. šiluminių elektrinių bei kitų deginimo įrenginių, įskaitant pramoninius įrenginius elektrai, garui gaminti ar vandeniui šildyti, įrengimas (kai įrenginių vardinė (nominalioji) šiluminė galia – mažesnė kaip 150 MW, bet didesnė kaip 5 MW);
+3.1. pramoninių įrenginių elektros energijai, garui gaminti ar vandeniui šildyti įrengimas (kai įrenginių vardinė (nominalioji) šiluminė galia arba, kai gaminama tik elektros energija, įrengtoji galia – didesnė kaip 5 MW), išskyrus Planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymo 1 priedo 3.1, 3.2 ir 3.10 papunkčiuose ir šio priedo 3.7 ir 3.8 papunkčiuose nurodytas veiklas;
+Papunkčio pakeitimai:
+[Nr. XV-334](../../pakeitimai/2025/XV-334.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11994
 
 3.2. garo ar karšto vandens tiekimo vamzdynų tiesimas (kai ilgis – 2 ar daugiau km);
 
@@ -740,9 +763,12 @@ Papunkčio pakeitimai:
 
 3.8. vėjo elektrinių statyba, kai:
 
-3.8.1. planuojama statyti 3 ar daugiau vėjo elektrinių, kurių bent vienos aukštis 50 ar daugiau m (matuojant iki aukščiausio konstrukcijų taško, įskaitant ir sparnuotės aukštį), išskyrus Planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymo 1 priedo 3.10 papunktyje nurodytą veiklą;
+3.8.1. planuojama statyti 3 ar daugiau vėjo elektrinių, kurių bent vienos aukštis – 50 m ar daugiau (matuojant iki aukščiausio konstrukcijų taško, įskaitant ir sparnuotės aukštį) ir bendra įrengtoji galia – 150 kW ar didesnė, išskyrus Planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymo 1 priedo 3.10 papunktyje nurodytą veiklą;
 
-3.8.2. vėjo elektrinę planuojama statyti arčiau kaip 1 km atstumu nuo saugomos teritorijos, išskyrus atvejus, kai įrengiama ne daugiau kaip viena ir ne aukštesnė kaip 25 m (matuojant iki aukščiausio konstrukcijų taško) vėjo elektrinė sodyboje ar prie ūkinių pastatų;
+3.8.2. vėjo elektrinę planuojama statyti arčiau kaip 1 km atstumu nuo saugomos teritorijos ar nekilnojamosios kultūros vertybės, kuriai vadovaujantis Lietuvos Respublikos nekilnojamojo kultūros paveldo apsaugos įstatymu, yra nustatytas ir Kultūros vertybių registro informacinėje sistemoje registruotas kraštovaizdžio vertingųjų savybių pobūdis, išskyrus atvejus, kai įrengiama ne daugiau kaip viena ir ne aukštesnė kaip 25 m (matuojant iki aukščiausio konstrukcijų taško) vėjo elektrinė sodyboje ar prie ūkinių pastatų;
+
+Papunkčio pakeitimai:
+[Nr. XV-334](../../pakeitimai/2025/XV-334.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11994
 
 3.9. įrenginių, naudojamų anglies dioksidui (CO2), kuris saugomas geologinėse saugyklose, surinkti iš įrenginių, nenurodytų Planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymo 1 priedo 10.6 papunktyje, įrengimas.
 
@@ -907,7 +933,9 @@ Papunkčio pakeitimai:
 
 11.7.3. pavojingųjų atliekų paruošimas naudoti pakartotinai, įskaitant tokių atliekų laikymą;
 
-11.8. biodujų gamyba, išskyrus 1 MW ir mažesnės įrengtosios galios biodujų elektrines;
+11.8. biodujų gamyba, išskyrus biodujų elektrines;
+Papunkčio pakeitimai:
+[Nr. XV-334](../../pakeitimai/2025/XV-334.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11994
 
 11.9. vandenvalos įrenginių įrengimas:
 
@@ -945,9 +973,13 @@ Papunkčio pakeitimai:
 
 13. Į Planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymo 1 priede pateiktą rūšių sąrašą įrašyta planuojama ūkinė veikla, skirta eksperimentiniam tobulinimui ar bandymui ir vykdoma ne ilgiau kaip 2 metus.
 
-14. Į Planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymo 1 priede pateiktą rūšių sąrašą įrašytos planuojamos ūkinės veiklos keitimas ar išplėtimas, nenurodytas Planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymo 1 priedo 11 punkte, kai planuojamos ūkinės veiklos keitimas ar išplėtimas gali daryti reikšmingą neigiamą poveikį aplinkai arba jei toks pakeitimas ar išplėtimas lygus šiame priede nustatytiems žemutiniams ribiniams dydžiams arba didesnis už juos, jeigu jie nustatyti, įskaitant esamų statinių rekonstravimą, gamybos proceso ir technologinės įrangos modernizavimą ar keitimą, gamybos būdo, produkcijos kiekio (masto) ar rūšies pakeitimą, naujų technologijų įdiegimą.
+14. Į Planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymo 1 priede pateiktą rūšių sąrašą įrašytos planuojamos ūkinės veiklos keitimas ar išplėtimas, nenurodytas Planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymo 1 priedo 11 punkte, kai planuojamos ūkinės veiklos keitimas ar išplėtimas gali daryti reikšmingą neigiamą poveikį aplinkai arba kai toks pakeitimas ar išplėtimas lygus šiame priede nustatytiems žemutiniams ribiniams dydžiams arba didesnis už juos, jeigu jie nustatyti, įskaitant esamų statinių rekonstravimą, gamybos proceso ir technologinės įrangos modernizavimą ar keitimą, gamybos būdo, produkcijos kiekio (masto) ar rūšies pakeitimą, naujų technologijų įdiegimą. Šis punktas netaikomas atsinaujinančius išteklius naudojančių elektrinių (įrenginių) modernizavimui, jeigu jų įrengtoji galia padidinama mažiau kaip 15 procentų.
+Punkto pakeitimai:
+[Nr. XV-334](../../pakeitimai/2025/XV-334.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11994
 
-15. Į šiame priede pateiktą rūšių sąrašą įrašytos planuojamos ūkinės veiklos keitimas ar išplėtimas, įskaitant esamų statinių rekonstravimą, gamybos proceso ir technologinės įrangos modernizavimą ar keitimą, gamybos būdo, produkcijos kiekio (masto) ar rūšies pakeitimą, naujų technologijų įdiegimą, kai planuojamos ūkinės veiklos keitimas ar išplėtimas gali daryti reikšmingą neigiamą poveikį aplinkai, išskyrus Planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymo 1 priedo 11 punkte nurodytus atvejus. Šio punkto reikalavimas taikomas veiklai, kuriai:
+15. Į šiame priede pateiktą rūšių sąrašą įrašytos planuojamos ūkinės veiklos keitimas ar išplėtimas, įskaitant esamų statinių rekonstravimą, gamybos proceso ir technologinės įrangos modernizavimą ar keitimą, gamybos būdo, produkcijos kiekio (masto) ar rūšies pakeitimą, naujų technologijų įdiegimą, kai planuojamos ūkinės veiklos keitimas ar išplėtimas gali daryti reikšmingą neigiamą poveikį aplinkai, išskyrus Planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymo 1 priedo 11 punkte nurodytus atvejus ir atsinaujinančius išteklius naudojančių elektrinių (įrenginių) modernizavimą, jeigu jų įrengtoji galia padidinama mažiau kaip 15 procentų. Šio punkto reikalavimas taikomas veiklai, kuriai:
+Punkto pakeitimai:
+[Nr. XV-334](../../pakeitimai/2025/XV-334.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11994
 
 15.1. nenustatyti ribiniai dydžiai, – jeigu planuojamos ūkinės veiklos keitimas ar išplėtimas gali daryti reikšmingą neigiamą poveikį aplinkai;
 
@@ -980,6 +1012,10 @@ aplinkai vertinimo įstatymo
 1. 1992 m. gegužės 21 d. Tarybos direktyva 92/43/EEB dėl natūralių buveinių ir laukinės faunos bei floros apsaugos su paskutiniais pakeitimais, padarytais 2013 m. gegužės 13 d. Tarybos direktyva 2013/17/ES.
 
 2. 2011 m. gruodžio 13 d. Europos Parlamento ir Tarybos direktyva 2011/92/ES dėl tam tikrų valstybės ir privačių projektų poveikio aplinkai vertinimo su paskutiniais pakeitimais, padarytais 2014 m. balandžio 16 d. Europos Parlamento ir Tarybos direktyva 2014/52/ES.
+
+3. 2023 m. spalio 18 d. Europos Parlamento ir Tarybos direktyva (ES) 2023/2413, kuria iš dalies keičiami Direktyva (ES) 2018/2001, Reglamentas (ES) 2018/1999 ir Direktyva 98/70/EB, kiek tai susiję su skatinimu naudoti atsinaujinančiųjų išteklių energiją, ir panaikinama Tarybos direktyva (ES) 2015/652.
+Papildyta punktu:
+[Nr. XV-334](../../pakeitimai/2025/XV-334.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11994
 
 _______________
 
@@ -1086,3 +1122,8 @@ Lietuvos Respublikos planuojamos ūkinės veiklos poveikio aplinkai vertinimo į
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-258](../../pakeitimai/2025/XV-258.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11025
 Lietuvos Respublikos planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymo Nr. I-1495 2, 3, 7, 8, 11 straipsnių ir 1, 2 priedų pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-334](../../pakeitimai/2025/XV-334.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11994
+Lietuvos Respublikos planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymo Nr. I-1495 2, 3, 8, 11, 12 straipsnių, 1, 2 ir 3 priedų pakeitimo įstatymas
