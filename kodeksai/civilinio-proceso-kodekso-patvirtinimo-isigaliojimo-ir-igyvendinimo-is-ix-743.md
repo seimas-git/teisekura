@@ -9311,7 +9311,9 @@ Straipsnio pakeitimai:
 
 649 straipsnis. Vykdomojo dokumento dublikato išdavimo tvarka
 
-1. Jeigu vykdomasis raštas prarastas, tai išieškotojo ar antstolio prašymu išduodamas vykdomojo rašto dublikatas. Prašymas išduoti vykdomojo rašto dublikatą paduodamas bylą nagrinėjusiam pirmosios instancijos teismui.
+1. Jeigu vykdomasis raštas prarastas, tai išieškotojo ar antstolio prašymu išduodamas popierinės ar elektroninės formos vykdomojo rašto dublikatas. Išieškotojo prašymu, grąžinus anksčiau išduotą popierinės formos vykdomąjį raštą, išduodamas elektroninės formos vykdomojo rašto dublikatas. Prašymas išduoti vykdomojo rašto dublikatą paduodamas bylą nagrinėjusiam pirmosios instancijos teismui.
+Straipsnio dalies pakeitimai:
+[Nr. XV-361](../pakeitimai/2025/XIV-2806.md), 2025-06-26, paskelbta TAR 2025-06-30, i. k. 2025-12022
 
 2. Vykdomojo rašto dublikatas išduodamas tokia pat tvarka kaip vykdomasis raštas, tik jo titulinio lapo dešinėje viršutinėje dalyje įrašoma „dublikatas“.
 
@@ -9914,23 +9916,18 @@ Turto pardavimas iš varžytynių, turto perdavimas išieškotojui be varžytyni
 
 2. Jeigu pirmesnės eilės išieškotojai nesutinka pasiimti turto, jį siūloma paimti paskesnės eilės išieškotojams, laikantis proporcingumo principo ir eilės.
 
-702 straipsnis. 702 straipsnis. Turto perdavimo išieškotojui aktas
-Pakeistas straipsnio pavadinimas:
-[Nr. XIV-2317](../pakeitimai/2023/XIV-2317.md), 2023-12-12, paskelbta TAR 2023-12-22, i. k. 2023-25069
+702 straipsnis. Turto perdavimo išieškotojui aktas
 
-1. Išieškotojui, pareiškusiam norą pasiimti turtą natūra, turtas perduodamas surašant Sprendimų vykdymo instrukcijoje nustatytos formos aktą, kuris yra nuosavybės teisę patvirtinantis dokumentas. Šį turto perdavimo išieškotojui aktą antstolis surašo praėjus dvidešimt dienų nuo išieškotojo sutikimo paimti turtą gavimo antstolio kontoroje dienos, o tais atvejais, kai išieškotojas privalo sumokėti jam perduodamo turto kainos ir išieškotojo daliai tenkančios lėšų sumos skirtumą, – praėjus dvidešimt dienų nuo visos skirtumo sumos sumokėjimo.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-1934](../pakeitimai/2019/XIII-1934.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00892
+1. Išieškotojui pareiškus norą pasiimti neparduotą iš varžytynių turtą natūra ar įkeistą turtą perduodant įkeitimo kreditoriui, jeigu, vadovaujantis įkeitimo sandoriu, išieškojimas iš įkeisto turto vykdomas šį turtą perduodant įkeitimo kreditoriui, turtas perduodamas surašant Sprendimų vykdymo instrukcijoje nustatytos formos turto perdavimo išieškotojui aktą, kuris yra nuosavybės teisę patvirtinantis dokumentas. Šį aktą antstolis surašo įkeistą turtą perduodamas įkeitimo kreditoriui, o tais atvejais, kai išieškotojui perduodamas iš varžytynių neparduotas turtas, – praėjus dvidešimt dienų nuo antstolio pasiūlymo paimti turtą išsiuntimo išieškotojui dienos. Kai išieškotojas ar įkeitimo kreditorius privalo sumokėti perduodamo turto kainos ir jam priklausančių lėšų sumos skirtumą, turto perdavimo išieškotojui aktą antstolis surašo per tris darbo dienas nuo visos skirtumo sumos sumokėjimo, bet ne anksčiau kaip po dvidešimt dienų nuo antstolio pasiūlymo paimti turtą išsiuntimo išieškotojui ar įkeitimo kreditoriui dienos.
 
-2. Jeigu yra kitų išieškotojų, turtas pareiškusiam norą pasiimti turtą natūra išieškotojui perduodamas po to, kai jis antstoliui sumoka pradinės parduodamo turto kainos ir apskaičiuotos jam tenkančios lėšų sumos skirtumą.
+2. Turtas išieškotojui ar įkeitimo kreditoriui perduodamas po to, kai išieškotojas antstoliui sumoka šio Kodekso 720 straipsnio 1 dalyje ar 722 straipsnio 2 dalyje nurodytas sumas, o įkeitimo kreditorius – 746 straipsnio 5 dalies 1 punkte nurodytą sumą.
 
 3. Nuo turto perdavimo išieškotojui akto surašymo momento laikoma, kad yra tinkamai įvykdyta pareiga perduoti turtą išieškotojui ir jam pereina nuosavybės teisė. Kai išieškotojui perduodamas nekilnojamasis turtas, turto perdavimo išieškotojui aktas elektroninių ryšių priemonėmis perduodamas Nekilnojamojo turto registro tvarkytojui.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-1934](../pakeitimai/2019/XIII-1934.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00892
-[Nr. XIV-2317](../pakeitimai/2023/XIV-2317.md), 2023-12-12, paskelbta TAR 2023-12-22, i. k. 2023-25069
-
 Straipsnio pakeitimai:
 [Nr. XI-1480](../pakeitimai/2011/XI-1480.md), 2011-06-21, Žin., 2011, Nr. 85-4126 (2011-07-13)
+
+Straipsnio pakeitimai:
+[Nr. XV-361](../pakeitimai/2025/XIV-2806.md), 2025-06-26, paskelbta TAR 2025-06-30, i. k. 2025-12022
 
 703 straipsnis. Antstolio teisė atšaukti varžytynes
 
@@ -9954,7 +9951,9 @@ Straipsnio pakeitimai:
 
 5. Skolininko pasiūlytas pirkėjas, kuris areštuotą nekilnojamąjį turtą pageidauja pirkti skolintomis lėšomis, turtą parduodančiam antstoliui turi pateikti rašytinį prašymą išduoti Sprendimų vykdymo instrukcijoje nustatytos formos pažymą, patvirtinančią teisę pirkti šį areštuotą turtą. Šią pažymą antstolis išduoda ne vėliau kaip per tris darbo dienas nuo rašytinio prašymo gavimo dienos.
 
-6. Areštuotas turtas skolininko pasiūlytam pirkėjui parduodamas surašant Sprendimų vykdymo instrukcijoje nustatytos formos aktą, kuris yra nuosavybės teisę patvirtinantis dokumentas. Šį turto pardavimo skolininko pasiūlytam pirkėjui aktą antstolis surašo praėjus dvidešimt dienų nuo visos kainos už parduotą turtą sumokėjimo. Kai skolininko pasiūlytam pirkėjui parduodamas nekilnojamasis turtas, turto pardavimo skolininko pasiūlytam pirkėjui aktas elektroninių ryšių priemonėmis perduodamas Nekilnojamojo turto registro tvarkytojui.
+6. Areštuotas turtas skolininko pasiūlytam pirkėjui parduodamas surašant Sprendimų vykdymo instrukcijoje nustatytos formos aktą, kuris yra nuosavybės teisę patvirtinantis dokumentas. Šį turto pardavimo skolininko pasiūlytam pirkėjui aktą antstolis surašo per tris darbo dienas nuo visos kainos už parduotą turtą sumokėjimo, bet ne anksčiau kaip po dvidešimt dienų nuo skolininko pasiūlyto pirkėjo sutikimo pirkti turtą pateikimo antstoliui dienos. Kai skolininko pasiūlytam pirkėjui parduodamas nekilnojamasis turtas, turto pardavimo skolininko pasiūlytam pirkėjui aktas elektroninių ryšių priemonėmis perduodamas Nekilnojamojo turto registro tvarkytojui.
+Straipsnio dalies pakeitimai:
+[Nr. XV-361](../pakeitimai/2025/XIV-2806.md), 2025-06-26, paskelbta TAR 2025-06-30, i. k. 2025-12022
 
 7. Nuo turto pardavimo skolininko pasiūlytam pirkėjui akto surašymo momento laikoma, kad yra tinkamai įvykdyta pareiga perduoti turtą skolininko pasiūlytam pirkėjui ir jam pereina nuosavybės teisė.
 
@@ -10573,28 +10572,33 @@ Straipsnio pakeitimai:
 746 straipsnis. Išieškojimo iš hipoteka ar įkeitimu įkeisto turto tvarkos ypatumai
 
 1. Priėmęs vykdyti vykdomąjį įrašą, antstolis skolininkui išsiunčia raginimą įvykdyti hipoteka ar įkeitimu užtikrintą įsipareigojimą per vieną mėnesį nuo raginimo įteikimo dienos, o raginimo kopiją išsiunčia įkaito davėjui (kai jis nėra skolininkas) ir kitiems viešame registre nurodytiems kreditoriams. Šiame raginime turi būti nurodyta skolininko teisė pateikti duomenis apie įvykdytą hipoteka ar įkeitimu užtikrintą įsipareigojimą ar jo dalį. Raginimo turiniui ir įteikimui mutatis mutandis taikomos šio Kodekso XLVI skyriaus normos.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-2724](../pakeitimai/2020/XIII-2721.md), 2019-12-19, paskelbta TAR 2020-01-03, i. k. 2020-00083
 
-2. Išsiuntęs ar įteikęs raginimą įvykdyti hipoteka ar įkeitimu užtikrintą įsipareigojimą, antstolis areštuoja įkaito davėjo turtą šio Kodekso XLVIII skyriaus nustatyta tvarka.
+2. Išsiuntęs ar įteikęs raginimą įvykdyti hipoteka ar įkeitimu užtikrintą įsipareigojimą, išskyrus atvejus, kai, vadovaujantis įkeitimo sandoriu, išieškojimas iš įkeisto turto vykdomas įkeistą turtą perduodant įkeitimo kreditoriui, antstolis areštuoja įkaito davėjo turtą šio Kodekso XLVIII skyriaus nustatyta tvarka.
 
-3. Jeigu skolininkas, gavęs antstolio raginimą įvykdyti hipoteka ar įkeitimu užtikrintą įsipareigojimą, per raginime nurodytą terminą neįvykdo hipoteka ar įkeitimu užtikrinto skolinio įsipareigojimo, antstolis nustato įkeisto turto administravimą arba įkeistą turtą realizuoja priverstine tvarka. Hipotekos ar įkeitimo kreditoriaus prašymu skolininko pasiūlytam pirkėjui ar varžytynėse pardavęs įkeistą turtą ir surašęs turto pardavimo skolininko pasiūlytam pirkėjui ar turto pardavimo iš varžytynių aktą arba įkeistą turtą perdavęs hipotekos ar įkeitimo kreditoriui ir surašęs neparduoto iš varžytynių turto perdavimo išieškotojui aktą, antstolis nedelsdamas apie tai praneša viešam registrui ir pateikia tai patvirtinančius dokumentus.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-1460](../pakeitimai/2018/XIII-1460.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11774
-[Nr. XIII-1934](../pakeitimai/2019/XIII-1934.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00892
-[Nr. XIII-2724](../pakeitimai/2020/XIII-2721.md), 2019-12-19, paskelbta TAR 2020-01-03, i. k. 2020-00083
+3. Jeigu skolininkas, gavęs antstolio raginimą įvykdyti hipoteka ar įkeitimu užtikrintą įsipareigojimą, per raginime nurodytą terminą neįvykdo hipoteka ar įkeitimu užtikrinto skolinio įsipareigojimo, antstolis nustato įkeisto turto administravimą arba įkeistą turtą realizuoja priverstine tvarka, arba įkeistą turtą perduoda įkeitimo kreditoriui, jeigu, vadovaujantis įkeitimo sandoriu, išieškojimas iš įkeisto turto vykdomas šį turtą perduodant įkeitimo kreditoriui.
 
-4. Kai išieškoma pagal įmonės hipotekos sandorį, vykdomąjį įrašą priėmęs vykdyti antstolis šio Kodekso 677 straipsnyje nustatyta tvarka sudaro hipotekos objektu esančios įmonės turto aprašą ir priima patvarkymą paskirti hipotekos kreditorių arba kreditoriaus sutikimu kitą asmenį įmonės turto administratoriumi. Šiuo atveju įkeistos įmonės valdymo organai iš administruojamo įmonės turto gaunamas pajamas perveda į antstolio depozitinę sąskaitą, iš kurios lėšos paskirstomos hipotekos kreditoriams atsižvelgiant į jų reikalavimų tenkinimo eilę.
+4. Kai įkeitimo sandoryje nustatyta, kad perdavus įkeistą turtą įkeitimo kreditoriui skolininko prievolė pasibaigia ir vykdant vykdomąjį dokumentą dėl įkeisto turto perdavimo įkeitimo kreditoriui šis turtas nėra areštuotas vykdant išieškojimą iš šio skolininko kitų kreditorių naudai, antstolis įkeistą turtą perduoda įkeitimo kreditoriui.
 
-5. Kai skolininkui (įkeisto turto savininkui) pradėtas bankroto ar restruktūrizavimo procesas, įkeistas turtas parduodamas ir hipotekos ar įkeitimo kreditorių reikalavimai tenkinami atitinkamai Juridinių asmenų nemokumo įstatymo ar Fizinių asmenų bankroto įstatymo nustatyta tvarka, atsižvelgiant į Lietuvos Respublikos pakeitimo vertybiniais popieriais ir padengtųjų obligacijų įstatyme nustatytas sąlygas dėl užtikrinamojo turto valdymo, disponavimo juo, specialiųjų kreditorių ir investuotojų teisių į užtikrinamąjį turtą.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-2223](../pakeitimai/2019/XIII-2223.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10337
-[Nr. XIV-1331](../pakeitimai/2022/XIV-1331.md), 2022-06-30, paskelbta TAR 2022-07-13, i. k. 2022-15396
+5. Kai įkeitimo sandoryje nustatyta, kad įkeitimu užtikrintos prievolės pabaiga priklauso nuo įkeitimo kreditoriui perduoto įkeisto turto vertės, taip pat tais atvejais, kai vykdant vykdomąjį dokumentą dėl įkeisto turto perdavimo įkeitimo kreditoriui šis turtas yra areštuotas vykdant išieškojimą iš šio skolininko kitų kreditorių naudai, antstolis įkeistą turtą įkainoja laikydamasis šio Kodekso 681 straipsnio nuostatų ir išieškojimą iš įkeisto turto perduodant šį turtą įkeitimo kreditoriui vykdo šia tvarka:
 
+1) jeigu įkeisto turto vertė viršija įkeitimu užtikrinto pagrindinio reikalavimo ir iš šio reikalavimo atsirandančių palūkanų dydį, įkeitimo kreditorius šio Kodekso 720 straipsnyje nustatyta tvarka privalo sumokėti perduodamo turto kainos ir įkeitimo kreditoriui priklausančios sumos skirtumą;
+
+2) jeigu įkeisto turto vertė mažesnė negu įkeitimu užtikrinto pagrindinio reikalavimo ir iš šio reikalavimo atsirandančių palūkanų suma, įkeitimo kreditorius turi teisę išieškoti trūkstamą sumą iš skolininko kito turto. Šiuo atveju įkeitimo kreditorius neturi pirmenybės prieš kitus kreditorius.
+
+6. Jeigu įkeisto turto nėra (jis sunaikintas, prarastas ar sužalotas) arba įkeitimo kreditorius atsisako priimti įkeistą turtą, jis turi teisę įkeitimu užtikrintą pagrindinį reikalavimą ir iš šio reikalavimo atsirandančių palūkanų dydį išieškoti iš skolininko kito turto. Šiuo atveju įkeitimo kreditorius neturi pirmenybės prieš kitus kreditorius.
+
+7. Hipotekos ar įkeitimo kreditoriaus prašymu skolininko pasiūlytam pirkėjui ar varžytynėse pardavęs įkeistą turtą ir surašęs turto pardavimo skolininko pasiūlytam pirkėjui ar turto pardavimo iš varžytynių aktą arba įkeistą turtą perdavęs hipotekos ar įkeitimo kreditoriui ir surašęs turto perdavimo išieškotojui aktą, antstolis nedelsdamas apie tai praneša viešam registrui ir pateikia tai patvirtinančius dokumentus.
+
+8. Kai išieškoma pagal įmonės hipotekos sandorį, vykdomąjį įrašą priėmęs vykdyti antstolis šio Kodekso 677 straipsnyje nustatyta tvarka sudaro hipotekos objektu esančios įmonės turto aprašą ir priima patvarkymą paskirti hipotekos kreditorių arba kreditoriaus sutikimu kitą asmenį įmonės turto administratoriumi. Šiuo atveju įkeistos įmonės valdymo organai iš administruojamo įmonės turto gaunamas pajamas perveda į antstolio depozitinę sąskaitą, iš kurios lėšos paskirstomos hipotekos kreditoriams atsižvelgiant į jų reikalavimų tenkinimo eilę.
+
+9. Kai skolininkui (įkeisto turto savininkui) pradėtas bankroto ar restruktūrizavimo procesas, įkeistas turtas parduodamas ir hipotekos ar įkeitimo kreditorių reikalavimai tenkinami atitinkamai Juridinių asmenų nemokumo įstatymo ar Lietuvos Respublikos fizinių asmenų bankroto įstatymo nustatyta tvarka, atsižvelgiant į Lietuvos Respublikos pakeitimo vertybiniais popieriais ir padengtųjų obligacijų įstatyme nustatytas sąlygas dėl užtikrinamojo turto valdymo, disponavimo juo, specialiųjų kreditorių ir investuotojų teisių į užtikrinamąjį turtą.
 Straipsnio pakeitimai:
 [Nr. XI-1843](../pakeitimai/2011/XI-1843.md), 2011-12-22, Žin., 2012, Nr. 6-179 (2012-01-10)
 [Nr. XII-138](../pakeitimai/2012/XII-138.md), 2012-12-20, Žin., 2012, Nr. 155-8004 (2012-12-31)
 [Nr. XII-889](../pakeitimai/2014/XII-889.md), 2014-05-15, paskelbta TAR 2014-05-21, i. k. 2014-05571
+
+Straipsnio pakeitimai:
+[Nr. XV-361](../pakeitimai/2025/XIV-2806.md), 2025-06-26, paskelbta TAR 2025-06-30, i. k. 2025-12022
 
 747 straipsnis. Išieškojimo trečiųjų asmenų naudai iš įkeitimu ar hipoteka įkeisto skolininko turto tvarkos ypatumai
 
@@ -11930,3 +11934,13 @@ Lietuvos Respublikos civilinio proceso kodekso 626, 663 ir 736 straipsnių pakei
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2802](../pakeitimai/2024/XIV-2317--2024-07-03.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12133
 Lietuvos Respublikos civilinio proceso kodekso 82, 108, 145, 192, 590, 593, 596, 601, 602, 609, 610, 611, 614, 624-1, 626, 627, 631, 632, 634, 636, 648, 650, 651, 654, 656, 661, 663, 668, 685, 689, 702, 706, 710, 713, 723, 727, 731, 732, 753, 754, 755 ir 771-1 straipsnių pakeitimo įstatymo Nr. XIV-2317 15 ir 30 straipsnių pakeitimo įstatymas
+
+65.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2806](../pakeitimai/2025/XIV-2806.md), 2024-06-25, paskelbta TAR 2024-07-05, i. k. 2024-12623
+Lietuvos Respublikos civilinio proceso kodekso 646, 650, 651 straipsnių pakeitimo ir Kodekso papildymo 583-1 straipsniu įstatymas
+
+66.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-361](../pakeitimai/2025/XIV-2806.md), 2025-06-26, paskelbta TAR 2025-06-30, i. k. 2025-12022
+Lietuvos Respublikos civilinio proceso kodekso 649, 702, 704 ir 746 straipsnių pakeitimo įstatymas
