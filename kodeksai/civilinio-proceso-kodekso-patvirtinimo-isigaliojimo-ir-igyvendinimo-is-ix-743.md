@@ -10489,6 +10489,10 @@ Straipsnio punkto pakeitimai:
 Papildyta straipsnio punktu:
 [Nr. XIV-722](../pakeitimai/2021/XIII-2724.md), 2021-12-07, paskelbta TAR 2021-12-15, i. k. 2021-25840
 
+11) Lietuvos Respublikos pensijų kaupimo įstatymo 4 straipsnio 8 dalies 5 punkte nustatytais pagrindais išmokėtas pensijų fonde sukauptas pensijų turtas.
+Papildyta straipsnio punktu:
+[Nr. XV-353](../pakeitimai/2025/XV-353.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11773
+
 Straipsnio pakeitimai:
 [Nr. XI-1480](../pakeitimai/2011/XI-1480.md), 2011-06-21, Žin., 2011, Nr. 85-4126 (2011-07-13)
 Straipsnio pakeitimai:
