@@ -210,9 +210,10 @@ Straipsnio dalies numeracijos pakeitimas:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-139](../../pakeitimai/2016/XII-2280.md), 2016-12-20, paskelbta TAR 2016-12-29, i. k. 2016-29843
 
-2. Asmenys, draudžiami pensijų socialiniu draudimu, išskyrus sukakusius senatvės pensijos amžių asmenis, turi teisę jų pačių pasirinkimu kaupti įmokas pensijų kaupimo bendrovėse pagal Pensijų kaupimo įstatymą.
+2. Asmenys, draudžiami pensijų socialiniu draudimu, išskyrus sukakusius senatvės pensijos amžių asmenis, turi teisę savo pačių pasirinkimu sudaryti pensijų kaupimo sutartį ir kaupti kaupiamąsias pensijų įmokas.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1336](../../pakeitimai/2018/XIII-947.md), 2018-06-28, paskelbta TAR 2018-06-30, i. k. 2018-10978
+[Nr. XV-350](../../pakeitimai/2025/XV-350.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11765
 
 II SKYRIUS
 SOCIALINIO DRAUDIMO ĮMOKOS IR IŠMOKOS
@@ -556,6 +557,10 @@ DRAUDĖJŲ, APDRAUSTŲJŲ ASMENŲ, SOCIALINIO DRAUDIMO IŠMOKŲ IR KITŲ IŠMOK�
 15 straipsnis. Teisė gauti informaciją
 
 1. Draudėjai, apdraustieji asmenys, socialinio draudimo išmokų ir kitų išmokų, kurių mokėjimas pavestas Fondo valdybos teritoriniams skyriams, gavėjai turi teisę gauti apie juos Fondo valdybos informacinėje sistemoje sukauptą informaciją. Fondo valdyba savo iniciatyva Fondo valdybos nustatyta tvarka ir periodiškumu teikia informaciją asmeniui apie jo socialinį draudimą.
+TAR pastaba. 15 straipsnio 1 dalies redakcija nuo 2028-01-01:
+1. Draudėjai, apdraustieji asmenys, socialinio draudimo išmokų ir kitų išmokų, kurių mokėjimas pavestas Fondo valdybos teritoriniams skyriams, gavėjai turi teisę gauti apie save Fondo valdybos informacinėje sistemoje sukauptą informaciją. Fondo valdyba savo iniciatyva Fondo valdybos direktoriaus nustatyta tvarka ir periodiškumu teikia informaciją asmeniui apie jo socialinį draudimą, kaupiamąsias pensijų įmokas ir pensijų išmokas. Informaciją apie asmenų pensijų socialinio draudimo laikotarpius, pagal Socialinio draudimo pensijų įstatymą įgytų socialinio draudimo pensijų apskaitos vienetų skaičių, pensijų kaupimo bendrovių valdomuose pensijų fonduose kiekvieno pensijų kaupimo dalyvio vardu sukauptą pensijų turtą ir būsimos socialinio draudimo senatvės pensijos bei kaupiamosios pensijų išmokos dydžius Fondo valdybos direktoriaus nustatyta tvarka apdraustiesiems asmenims teikia Fondo valdyba.
+Straipsnio dalies pakeitimai:
+[Nr. XV-350](../../pakeitimai/2025/XV-350.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11765
 
 2. Informacija apie draudėją, apdraustąjį asmenį, socialinio draudimo išmokos arba kitos išmokos, kurios mokėjimas pavestas Fondo valdybos teritoriniams skyriams, gavėją gali būti pateikta kitiems asmenims tik esant rašytiniam ar jam prilyginamam draudėjo, apdraustojo asmens arba išmokos gavėjo sutikimui arba jo prašymui, išskyrus šio straipsnio 3 dalyje ir kituose įstatymuose nustatytus atvejus, kai draudėjo, apdraustojo asmens arba išmokų gavėjo sutikimo nereikia. Informacijos pateikimo tvarką nustato Fondo valdybos direktorius.
 
@@ -1266,7 +1271,7 @@ Pensijų kaupimo bendrovės:
 
 2) įstatymų nustatyta tvarka sudaro pensijų kaupimo sutartis su asmenimis, pareiškusiais norą ir turinčiais teisę tapti pensijų kaupimo dalyviais, ir apie sudarytas bei nutrauktas pensijų kaupimo sutartis praneša Fondo administravimo įstaigoms;
 
-3) ne rečiau kaip kartą per kalendorinius metus praneša kiekvienam pensijų kaupimo dalyviui apie jo asmeninėje sąskaitoje apskaičiuoto pensijų turto dydį.
+3) ne rečiau kaip kartą per kalendorinius metus praneša kiekvienam pensijų kaupimo dalyviui apie jo asmeninėje sąskaitoje apskaičiuoto pensijų turto dydį;
 
 VI SKYRIUS
 FONDO ADMINISTRAVIMO ĮSTAIGŲ TEISĖS, SPRENDIMŲ IR VEIKSMŲ APSKUNDIMAS
@@ -2170,3 +2175,8 @@ Lietuvos Respublikos valstybinio socialinio draudimo įstatymo Nr. I-1336 4 stra
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2707](../../pakeitimai/2024/XIV-2707.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11231
 Lietuvos Respublikos valstybinio socialinio draudimo įstatymo Nr. I-1336 8, 12 ir 23 straipsnių pakeitimo įstatymas
+
+56.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-350](../../pakeitimai/2025/XV-350.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11765
+Lietuvos Respublikos valstybinio socialinio draudimo įstatymo Nr. I-1336 7, 15 ir 39 straipsnių pakeitimo įstatymas
