@@ -3551,9 +3551,10 @@ Straipsnio pakeitimai:
 
 1. Per didelė sumokėta (išieškota) PVM suma grąžinama (įskaitoma) Mokesčių administravimo įstatymo nustatyta tvarka, išskyrus šio straipsnio 2 dalyje nurodytą atvejį.
 
-2. Prievolė mokėti importo PVM muitinei mutatis mutandis išnyksta Sąjungos muitinės kodekso 124 straipsnio 1 dalies d–g punktuose nustatytais atvejais. Už importuojamas prekes sumokėtas PVM grąžinamas arba atsisakoma jį išieškoti Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos nustatytais atvejais. Sprendimai dėl pateiktų prašymų grąžinti sumokėtą importo PVM arba atsisakyti jį išieškoti priimami vadovaujantis Lietuvos Respublikos muitinės įstatymo VIII skyriaus nuostatomis.
+2. Prievolė mokėti importo PVM muitinei mutatis mutandis išnyksta Sąjungos muitinės kodekso 124 straipsnio 1 dalies d, f ir g punktuose nustatytais atvejais. Už importuojamas prekes sumokėtas PVM grąžinamas arba atsisakoma jį išieškoti Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos nustatytais atvejais. Sprendimai dėl pateiktų prašymų grąžinti sumokėtą importo PVM arba atsisakyti jį išieškoti priimami vadovaujantis Lietuvos Respublikos muitinės įstatymo VIII skyriaus nuostatomis.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2697](../../pakeitimai/2016/XII-2697.md), 2016-11-03, paskelbta TAR 2016-11-16, i. k. 2016-26861
+[Nr. XV-366](../../pakeitimai/2025/XV-287.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11774
 
 3. Jeigu juridinis asmuo, kuris nėra apmokestinamasis asmuo, Lietuvos Respublikoje sumokėjo importo PVM už iš trečiųjų valstybių ar trečiųjų teritorijų atgabentas prekes, kurių gabenimas baigiasi kitoje valstybėje narėje, sumokėtas importo PVM šiam asmeniui grąžinamas Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka.
 
@@ -4246,3 +4247,13 @@ Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo Nr. IX-751 15 stra
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-155](../../pakeitimai/2025/XIV-2517.md), 2025-04-10, paskelbta TAR 2025-04-18, i. k. 2025-06915
 Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo Nr. IX-751 2, 13, 15, 28, 31, 32, 40, 57, 58, 64, 71, 71-1, 72, 74, 75, 77, 79, 80, 81, 83, 84, 85, 88-1, 89-1, 92, 95, 97, 98, 106, 117, 118 straipsnių ir 2 priedo pakeitimo ir Įstatymo papildymo 71-2, 74-1 ir 88-3 straipsniais įstatymas
+
+35.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-287](../../pakeitimai/2025/XV-287.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11283
+Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo Nr. IX-751 19 straipsnio pakeitimo įstatymas
+
+36.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-366](../../pakeitimai/2025/XV-287.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11774
+Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo Nr. IX-751 2, 15, 19, 28, 50, 78, 92, 96 ir 121 straipsnių pakeitimo įstatymas
