@@ -134,7 +134,9 @@ Straipsnio dalies pakeitimai:
 
 5. Tarp šio straipsnio 1 dalyje nurodytų įtraukimo į pensijų kaupimą laikotarpių atsisakę dalyvauti pensijų kaupime ir vyresni kaip 40 metų asmenys gali tapti dalyviais, sudarydami pensijų kaupimo sutartis su pasirinkta pensijų kaupimo bendrove savo iniciatyva.
 
-6. Asmenys, dėl svarbių priežasčių negalėję per šio straipsnio 2 dalies 1 punkte nustatytą terminą atsisakyti dalyvauti pensijų kaupime, turi teisę atsisakyti dalyvauti pensijų kaupime ir šiam terminui pasibaigus, jeigu pateikiami svarbias priežastis įrodantys dokumentai. VSDF administravimo įstaigos įgaliotas tarnautojas, įvertinęs pateiktus dokumentus, nustato, ar priežastys yra svarbios. Tokiu atveju dalyvio lėšomis sumokėtos pensijų įmokos (kartu su teigiama ar neigiama investicine grąža) grąžinamos asmeniui ne vėliau kaip per 30 kalendorinių dienų nuo atsisakymo dalyvauti pensijų kaupime įregistravimo Dalyvių ir sutarčių registre dienos. Valstybės biudžeto lėšomis sumokėtos pensijų įmokos (kartu su teigiama ar neigiama investicine grąža) pervedamos VSDF valdybai ne vėliau kaip per 30 kalendorinių dienų nuo atsisakymo dalyvauti pensijų kaupime įregistravimo Dalyvių ir sutarčių registre dienos.
+6. Asmenys, išskyrus asmenis, įtrauktus į pensijų kaupimą 2025 metais, dėl svarbių priežasčių negalėję per šio straipsnio 2 dalies 1 punkte nustatytą terminą atsisakyti dalyvauti pensijų kaupime, turi teisę atsisakyti dalyvauti pensijų kaupime ir šiam terminui pasibaigus, jeigu pateikiami svarbias priežastis įrodantys dokumentai. VSDF administravimo įstaigos įgaliotas tarnautojas, įvertinęs pateiktus dokumentus, nustato, ar priežastys yra svarbios. Tokiu atveju dalyvio lėšomis sumokėtos pensijų įmokos (kartu su teigiama ar neigiama investicine grąža) grąžinamos asmeniui ne vėliau kaip per 30 kalendorinių dienų nuo atsisakymo dalyvauti pensijų kaupime įregistravimo Dalyvių ir sutarčių registre dienos. Valstybės biudžeto lėšomis sumokėtos pensijų įmokos (kartu su teigiama ar neigiama investicine grąža) pervedamos VSDF valdybai ne vėliau kaip per 30 kalendorinių dienų nuo atsisakymo dalyvauti pensijų kaupime įregistravimo Dalyvių ir sutarčių registre dienos. Asmenys, įtraukti į pensijų kaupimą 2025 metais, per šio straipsnio 2 dalies 1 punkte nustatytą terminą neatsisakę dalyvauti pensijų kaupime, turi teisę atsisakyti dalyvauti pensijų kaupime ir šiam terminui pasibaigus, jeigu pateikia VSDF administravimo įstaigai prašymą dėl atsisakymo dalyvauti pensijų kaupime iki 2025 m. gruodžio 31 d. Jeigu asmuo, įtrauktas į pensijų kaupimą 2025 metais, atsisako dalyvauti pensijų kaupime iki 2025 m. gruodžio 31 d, 2025 metais sumokėtos pensijų įmokos (kartu su teigiama ar neigiama investicine grąža) grąžinamos šioje dalyje nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-348](../../pakeitimai/2025/XV-348.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11763
 
 7 straipsnis. Pensijų kaupimo sutartis
 
@@ -230,9 +232,10 @@ Straipsnio dalies pakeitimai:
 
 6. Teisės aktų nustatyta tvarka patikslinus mirusio dalyvio draudžiamąsias pajamas ir valstybinio socialinio draudimo įmokas už praėjusius laikotarpius, pensijų įmokos už praėjusius laikotarpius neperskaičiuojamos.
 
-7. VSDF valdybos veiklos sąnaudas, susijusias su pensijų įmokų surinkimu ir pervedimu, atlygina pensijų kaupimo bendrovės pagal patvirtintą kompensuojamąjį dydį Vyriausybės nustatyta tvarka. Dydis, skirtas VSDF valdybos sąnaudoms kompensuoti, tvirtinamas Lietuvos Respublikos valstybinio socialinio draudimo fondo biudžeto atitinkamų metų rodiklių patvirtinimo įstatymu. Už dalyvio lėšomis ir valstybės biudžeto lėšomis mokamų pensijų įmokų surinkimą ir pervedimą gali būti nustatyti skirtingi veiklos sąnaudų kompensacijų dydžiai.
+7. VSDF valdybos veiklos sąnaudas, susijusias su pensijų įmokų surinkimu ir pervedimu, atlygina pensijų kaupimo bendrovės pagal patvirtintą kompensuojamąjį dydį Vyriausybės nustatyta tvarka. Dydis, skirtas VSDF valdybos sąnaudoms kompensuoti, tvirtinamas Lietuvos Respublikos valstybės socialinių fondų biudžetų atitinkamų metų rodiklių patvirtinimo įstatymu. Už dalyvio lėšomis ir valstybės biudžeto lėšomis mokamų pensijų įmokų surinkimą ir pervedimą gali būti nustatyti skirtingi veiklos sąnaudų kompensacijų dydžiai.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2851](../../pakeitimai/2020/XIII-2851.md), 2020-04-21, paskelbta TAR 2020-04-29, i. k. 2020-08965
+[Nr. XV-348](../../pakeitimai/2025/XV-348.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11763
 
 8. VSDF valdyba, sudarydama duomenų teikimo ir pensijų įmokų sutartyje tarp pensijų kaupimo bendrovės ir VSDF valdybos nustatyto formato elektroninę dalyvių, kurių vardu apskaičiuojamos pensijų įmokos, bylą, turi teisę likus ne daugiau kaip 4 darbo dienoms iki planuojamo pensijų įmokų pervedimo pensijų kaupimo bendrovėms sustabdyti šio įstatymo 9 straipsnio 3 dalyje ir 10 straipsnio 4 dalyje nurodytų prašymų bei 30 straipsnyje numatytų pensijų išmokų sutarčių įregistravimą, iki VSDF valdyba iš pensijų kaupimo bendrovių tarpusavyje suderinta tvarka gaus informaciją apie pensijų įmokų įskaitymą į dalyvio pensijos sąskaitą. Prašymų ir pensijų išmokų sutarčių, kurios pagal šios dalies nuostatas negalėjo būti įregistruotos arba išregistruotos, įregistravimo ar išregistravimo terminai gali būti pratęsiami tiek darbo dienų, kiek buvo sustabdytas prašymų ir pensijų išmokų sutarčių įregistravimas, bet ne ilgiau kaip 4 darbo dienoms.
 
@@ -350,7 +353,9 @@ Straipsnio dalies numeracijos pakeitimas:
 
 1. Atskaitymai iš pensijų turto pensijų kaupimo bendrovės naudai gali būti daromi tik laikantis šiame įstatyme ir pensijų fondo taisyklėse nustatytų dydžių.
 
-2. Iš pensijų turto galima daryti tik šiame įstatyme numatytus atskaitymus, jeigu jie yra numatyti pensijų fondo taisyklėse. Valiutos keitimo sąnaudos, atsiradusios dėl pareigos valiutų sąnaudas buhalterinėje apskaitoje pripažinti pagal Lietuvos Respublikos buhalterinės apskaitos įstatymo 5 straipsnį, taip pat dengiamos iš pensijų turto. Visos kitos pensijų fondo taisyklėse nenumatytos arba nustatytus dydžius viršijančios išlaidos turi būti dengiamos iš pensijų kaupimo bendrovės turto.
+2. Iš pensijų turto galima daryti tik šiame įstatyme numatytus atskaitymus, jeigu jie yra numatyti pensijų fondo taisyklėse. Valiutos keitimo sąnaudos, atsiradusios dėl pareigos valiutų sąnaudas finansinėje apskaitoje pripažinti pagal Lietuvos Respublikos finansinės apskaitos įstatymo 5 straipsnį, taip pat dengiamos iš pensijų turto. Visos kitos pensijų fondo taisyklėse nenumatytos arba nustatytus dydžius viršijančios išlaidos turi būti dengiamos iš pensijų kaupimo bendrovės turto.
+Straipsnio dalies pakeitimai:
+[Nr. XV-348](../../pakeitimai/2025/XV-348.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11763
 
 3. Šio straipsnio 2 dalyje nurodyti atskaitymai iš pensijų turto pagal kiekvieną pensijų kaupimo sutartį su pensijų kaupimo bendrove per metus gali sudaryti ne daugiau kaip:
 
@@ -414,7 +419,9 @@ PENSIJŲ KAUPIMO BENDROVIŲ VEIKLOS YPATUMAI
 
 24 straipsnis. Pensijų kaupimo bendrovės likvidavimas ir bankrotas
 
-1. Pensijų kaupimo bendrovių bankroto procedūroms Lietuvos Respublikos įmonių bankroto įstatymas taikomas tiek, kiek šis įstatymas, Draudimo įstatymas arba Papildomo savanoriško pensijų kaupimo įstatymas nenustato kitaip.
+1. Pensijų kaupimo bendrovių bankroto procedūroms Lietuvos Respublikos juridinių asmenų nemokumo įstatymas taikomas tiek, kiek šis įstatymas, Draudimo įstatymas arba Papildomo savanoriško pensijų kaupimo įstatymas nenustato kitaip.
+Straipsnio dalies pakeitimai:
+[Nr. XV-348](../../pakeitimai/2025/XV-348.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11763
 
 2. Pensijų kaupimo bendrovė turi teisę pradėti savanorišką likvidavimo procedūrą (išskyrus atitinkamų sprendimų priėmimą) tik perdavusi pensijų fondų valdymą kitai pensijų kaupimo bendrovei.
 
@@ -522,7 +529,9 @@ Straipsnio dalies pakeitimai:
 
 7. Asmuo, įgijęs teisę į vienkartinę pensijų išmoką ar periodines pensijų išmokas pagal šio straipsnio 3 ir 4 dalis, gali vietoj vienkartinės pensijų išmokos ar periodinių pensijų išmokų šio įstatymo nustatyta tvarka įsigyti pensijų anuitetą.
 
-8. Šio straipsnio 3–6 dalyse nurodyti dydžiai, nuo kurių priklauso asmeniui mokėtinos pensijų išmokos rūšis, kas 3 metus indeksuojami vidutinės metinės infliacijos, apskaičiuotos pagal Lietuvos statistikos departamento skelbiamą suderintą vartotojų kainų indeksą, suminį 3 paskutinių kalendorinių metų rodiklį. Euro tikslumu suapvalintus naujus dydžius, pradedant 2023 metais taikomais dydžiais, ne vėliau kaip iki metų, einančių prieš taikymo metus, lapkričio 30 dienos savo interneto svetainėse paskelbia Socialinės apsaugos ir darbo ministerija ir pensijų anuitetų mokėtojas.
+8. Neteko galios nuo 2025-06-28
+Straipsnio dalies naikinimas:
+[Nr. XV-348](../../pakeitimai/2025/XV-348.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11763
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1251](../../pakeitimai/2022/XIV-1251.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15193
 
@@ -697,7 +706,9 @@ TAR pastaba. 351 straipsnis įsigalioja 2020 m. liepos 1 d.
 
 2. Veikdama pagal šio straipsnio 1 dalyje nurodytą paskirtį, Pensijų anuitetų taryba:
 
-1) svarsto pensijų anuitetų mokėtojo sprendimų (dokumentų), numatytų šio įstatymo 351 straipsnio 2 dalies 2–16 punktuose ir 4 dalyje, projektus ir teikia dėl jų išvadas ir rekomendacijas pensijų anuitetų mokėtojui;
+1) Socialinės apsaugos ir darbo ministerijai teikia pasiūlymus dėl pensijų kaupimą reguliuojančių teisės aktų tobulinimo, o pensijų anuitetų mokėtojui – pasiūlymus, rekomendacijas dėl pensijų anuitetų mokėtojo veiklos, Pensijų anuitetų fondo turto ir rizikos valdymo, taip pat svarsto pensijų anuitetų mokėtojo sprendimų (dokumentų), numatytų šio įstatymo 351 straipsnio 2 dalies 2–16 punktuose ir 4 dalyje, projektus ir teikia dėl jų išvadas ir rekomendacijas pensijų anuitetų mokėtojui;
+Straipsnio punkto pakeitimai:
+[Nr. XV-348](../../pakeitimai/2025/XV-348.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11763
 
 2) pensijų anuitetų mokėtojo veiklos tikslo įgyvendinimo ir Pensijų anuitetų fondo valdymo klausimais teikia išvadas ir rekomendacijas Socialinės apsaugos ir darbo ministerijai bei Vyriausybei;
 
@@ -709,17 +720,25 @@ TAR pastaba. 351 straipsnis įsigalioja 2020 m. liepos 1 d.
 
 3. Pensijų anuitetų tarybą sudaro penki nariai. Pensijų anuitetų tarybos nariais gali būti skiriami tik nepriekaištingos reputacijos asmenys, atitinkantys Vyriausybės patvirtintus kvalifikacinius reikalavimus. Pensijų anuitetų tarybos narių kvalifikacija, patirtis ir žinios vertinamos kiekvieno atskirai ir visų kartu bei turi apimti šias sritis: investicijų valdymo, rizikų valdymo, aktuarinę, finansų ir produktų valdymo.
 
-4. Pensijų anuitetų tarybos narių ir iš jų skiriamo Pensijų anuitetų tarybos pirmininko atranką vykdo Socialinės apsaugos ir darbo ministerija Vyriausybės nustatyta tvarka. Ne mažiau kaip vieną Pensijų anuitetų tarybos narį bendru sutarimu Socialinės apsaugos ir darbo ministerijos atrankai turi teisę siūlyti Lietuvos Respublikos trišalė taryba. Atrinktų kandidatų eiti Pensijų anuitetų tarybos narių pareigas reputaciją, kvalifikaciją ir patirtį šio įstatymo 353 straipsnyje nustatyta tvarka vertina priežiūros institucija. Gavus šios institucijos pritarimą, Pensijų anuitetų tarybos narius Lietuvos Respublikos socialinės apsaugos ir darbo ministro teikimu skiria Vyriausybė. Pensijų anuitetų tarybos narius šio straipsnio 8 dalyje nustatytais pagrindais atleidžia Vyriausybė socialinės apsaugos ir darbo ministro teikimu.
+4. Pensijų anuitetų tarybos narių atranką vykdo Socialinės apsaugos ir darbo ministerija Vyriausybės nustatyta tvarka. Ne mažiau kaip vieną Pensijų anuitetų tarybos narį bendru sutarimu Socialinės apsaugos ir darbo ministerijos atrankai turi teisę siūlyti Lietuvos Respublikos trišalė taryba. Atrinktų kandidatų eiti Pensijų anuitetų tarybos narių pareigas reputaciją, kvalifikaciją ir patirtį šio įstatymo 353 straipsnyje nustatyta tvarka vertina priežiūros institucija. Gavusi šios institucijos pritarimą, Pensijų anuitetų tarybos narius socialinės apsaugos ir darbo ministro teikimu skiria Vyriausybė. Pensijų anuitetų tarybos nariai iš paskirtų narių išsirenka Pensijų anuitetų tarybos pirmininką šios tarybos darbo reglamento nustatyta tvarka. Pensijų anuitetų tarybos narius šio straipsnio 8 dalyje nustatytais pagrindais atleidžia Vyriausybė socialinės apsaugos ir darbo ministro teikimu.
+Straipsnio dalies pakeitimai:
+[Nr. XV-348](../../pakeitimai/2025/XV-348.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11763
 
-5. Pensijų anuitetų tarybos nariai skiriami penkerių metų kadencijai. Tas pats asmuo Pensijų anuitetų tarybos nariu gali būti paskirtas ne daugiau kaip dviem kadencijoms iš eilės.
+5. Pensijų anuitetų tarybos nariai skiriami penkerių metų kadencijai. Jeigu penkerių metų kadencijai pasibaigus nėra paskirta naujos sudėties Pensijų anuitetų taryba, Pensijų anuitetų tarybos nariai vykdo šio įstatymo nustatytas pareigas tol, kol paskiriama naujos sudėties Pensijų anuitetų taryba. Tas pats asmuo Pensijų anuitetų tarybos nariu gali būti paskirtas ne daugiau kaip dviem kadencijoms iš eilės.
+Straipsnio dalies pakeitimai:
+[Nr. XV-348](../../pakeitimai/2025/XV-348.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11763
 
 6. Už darbą Pensijų anuitetų tarybos nariams atlygį moka pensijų anuitetų mokėtojas iš šio įstatymo 3512 straipsnio 1 dalyje nurodytų lėšų, skirtų pensijų anuitetų mokėjimo veiklai finansuoti. Pensijų anuitetų tarybos nario atlygį, kuris negali viršyti vidutinio šalies darbo užmokesčio, taikomo apdraustųjų asmenų atitinkamų metų valstybinio socialinio draudimo įmokų bazei skaičiuoti (toliau – VDU), nustato Vyriausybė. Pensijų anuitetų tarybos nario užmokestis išreiškiamas kaip atitinkama VDU dalis. Jeigu Pensijų anuitetų tarybos nario kadencijos metu VDU sumažėja, Pensijų anuitetų tarybos nariui jo skyrimo metu nustatytas atlygis nemažinamas. Vyriausybės nustatyta tvarka Pensijų anuitetų tarybos nariui pensijų anuitetų mokėtojas kompensuoja jo vykdant Pensijų anuitetų tarybos nario veiklą patirtas kelionės (transporto) išlaidas. Pensijų anuitetų tarybos nario darbo užmokesčio nustatymo, remiantis objektyviais kriterijais – kompetencijos lygiu ir veiklos reikalaujamoje srityje laikotarpiu, tvarką ir kelionės (transporto) išlaidų kompensavimo dydį bei tvarką nustato Vyriausybė. Šios taisyklės turi būti paskelbtos prieš vykdant pretendentų į Pensijų anuitetų tarybos narius atranką.
 
-7. Pensijų anuitetų taryba veikia pagal savo patvirtintą darbo reglamentą. Pensijų anuitetų tarybos sprendimai priimami šios tarybos narių balsų dauguma, posėdyje dalyvaujant ne mažiau kaip keturiems Pensijų anuitetų tarybos nariams.
+7. Pensijų anuitetų taryba veikia pagal savo patvirtintą darbo reglamentą. Pensijų anuitetų tarybos sprendimai priimami šios tarybos visų narių balsų dauguma, posėdyje dalyvaujant ne mažiau kaip trims Pensijų anuitetų tarybos nariams.
+Straipsnio dalies pakeitimai:
+[Nr. XV-348](../../pakeitimai/2025/XV-348.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11763
 
 8. Pensijų anuitetų tarybos narys atleidžiamas iš pareigų:
 
-1) pasibaigus Pensijų anuitetų tarybos nario kadencijai;
+1) pasibaigus Pensijų anuitetų tarybos nario kadencijai arba, jeigu pasibaigus kadencijai Pensijų anuitetų tarybos narys toliau eina pareigas, nes nėra paskirta naujos sudėties Pensijų anuitetų taryba, paskyrus naujos sudėties Pensijų anuitetų tarybą;
+Straipsnio punkto pakeitimai:
+[Nr. XV-348](../../pakeitimai/2025/XV-348.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11763
 
 2) jo paties prašymu;
 
@@ -894,14 +913,19 @@ TAR pastaba. 358 straipsnis įsigalioja 2020 m. liepos 1 d.
 
 3. Jeigu pagal parengtą padėties atkūrimo planą prognozuojamas padėties ištaisymas, pensijų anuitetų mokėtojas privalo įgyvendinti padėties atkūrimo plane numatytas priemones. Padėties atkūrimo planas ir informacija apie jo vykdymą teikiami priežiūros institucijai, Socialinės apsaugos ir darbo ministerijai ir Finansų ministerijai.
 
-4. Jeigu pagal parengtą padėties atkūrimo planą neprognozuojamas padėties ištaisymas, pensijų anuitetų mokėtojas privalo pateikti priežiūros institucijai, Socialinės apsaugos ir darbo ministerijai ir Finansų ministerijai padėties atkūrimo planą, jame nurodydamas lėšų, reikalingų techniniams atidėjiniams padengti, poreikį. Lėšos, reikalingos techniniams atidėjiniams padengti, numatomos Lietuvos Respublikos artimiausių biudžetinių metų valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatyme bei Lietuvos Respublikos artimiausių biudžetinių metų Pensijų anuitetų fondo biudžeto rodiklių patvirtinimo įstatyme.
-TAR pastaba. 359 straipsnis įsigalioja 2020 m. liepos 1 d.
+4. Jeigu pagal parengtą padėties atkūrimo planą neprognozuojamas padėties ištaisymas, pensijų anuitetų mokėtojas privalo pateikti priežiūros institucijai, Socialinės apsaugos ir darbo ministerijai ir Finansų ministerijai padėties atkūrimo planą, jame nurodydamas lėšų, reikalingų techniniams atidėjiniams padengti, poreikį. Lėšos, reikalingos techniniams atidėjiniams padengti, numatomos artimiausių metų Lietuvos Respublikos atitinkamų metų biudžeto patvirtinimo įstatyme bei artimiausių metų Pensijų anuitetų fondo biudžeto atitinkamų metų rodiklių patvirtinimo įstatyme.
+Straipsnio dalies pakeitimai:
+[Nr. XV-348](../../pakeitimai/2025/XV-348.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11763
 
 3510 straipsnis. Pensijų anuitetų fondo biudžeto rengimas, tvirtinimas ir atskaitomybė
 
-1. Pensijų anuitetų fondo biudžetas tvirtinamas Lietuvos Respublikos atitinkamų metų Pensijų anuitetų fondo biudžeto rodiklių patvirtinimo įstatymu. Šio įstatymo projektą tokiais pačiais terminais, kurie taikomi rengiant Lietuvos Respublikos valstybinio socialinio draudimo fondo biudžeto atitinkamų metų rodiklių patvirtinimo įstatymo projektą, rengia pensijų anuitetų mokėtojas ir teikia jį svarstyti Pensijų anuitetų tarybai. Pensijų anuitetų tarybai apsvarsčius Pensijų anuitetų fondo biudžeto projektą, pensijų anuitetų mokėtojas jį kartu su Pensijų anuitetų tarybos išvada teikia Socialinės apsaugos ir darbo ministerijai, kuri teisės aktų nustatyta tvarka teikia juos derinti Finansų ministerijai, o suderinusi teikia svarstyti Vyriausybei. Vyriausybė, pritarusi Pensijų anuitetų fondo biudžeto projektui, teikia jį tvirtinti Seimui.
+1. Pensijų anuitetų fondo biudžetas tvirtinamas Pensijų anuitetų fondo biudžeto atitinkamų metų rodiklių patvirtinimo įstatymu. Šio įstatymo projektą tokiais pačiais terminais, kurie taikomi rengiant Lietuvos Respublikos valstybės socialinių fondų biudžetų atitinkamų metų rodiklių patvirtinimo įstatymo projektą, rengia pensijų anuitetų mokėtojas ir teikia jį svarstyti Pensijų anuitetų tarybai. Pensijų anuitetų tarybai apsvarsčius Pensijų anuitetų fondo biudžeto projektą, pensijų anuitetų mokėtojas jį kartu su Pensijų anuitetų tarybos išvada teikia Socialinės apsaugos ir darbo ministerijai, kuri teikia juos derinti Finansų ministerijai, o suderinusi teikia svarstyti Vyriausybei. Vyriausybė, pritarusi Pensijų anuitetų fondo biudžeto projektui, teikia jį tvirtinti Seimui.
+Straipsnio dalies pakeitimai:
+[Nr. XV-348](../../pakeitimai/2025/XV-348.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11763
 
-2. Pensijų anuitetų mokėtojas privalo tvarkyti Pensijų anuitetų fondo buhalterinę apskaitą ir sudaryti Pensijų anuitetų fondo tarpinių ataskaitų rinkinį pasibaigus kiekvienam finansinių metų ketvirčiui ir metinių ataskaitų rinkinį pasibaigus finansiniams metams, vadovaudamasis Viešojo sektoriaus atskaitomybės įstatymu, Viešojo sektoriaus apskaitos ir finansinės atskaitomybės standartais.
+2. Pensijų anuitetų mokėtojas privalo tvarkyti Pensijų anuitetų fondo finansinę apskaitą ir sudaryti Pensijų anuitetų fondo tarpinių ataskaitų rinkinį pasibaigus kiekvienam finansinių metų ketvirčiui ir metinių ataskaitų rinkinį pasibaigus finansiniams metams, vadovaudamasis Viešojo sektoriaus atskaitomybės įstatymu, viešojo sektoriaus apskaitos ir finansinės atskaitomybės standartais.
+Straipsnio dalies pakeitimai:
+[Nr. XV-348](../../pakeitimai/2025/XV-348.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11763
 
 3. Pensijų anuitetų mokėtojas Pensijų anuitetų fondo metinių ataskaitų rinkinį kartu su Pensijų anuitetų tarybos išvada Viešojo sektoriaus atskaitomybės įstatyme nustatytais terminais teikia Socialinės apsaugos ir darbo ministerijai.
 
@@ -940,7 +964,9 @@ Išieškojimas iš periodinių pensijų išmokų ir pensijų anuiteto vykdomas L
 
 37 straipsnis. Apskaita ir atskaitomybė
 
-1. Pensijų kaupimo bendrovių ir pensijų fondo apskaita tvarkoma ir finansinės ataskaitos sudaromos Buhalterinės apskaitos įstatymo ir kitų teisės aktų, reglamentuojančių buhalterinę apskaitą ir finansinių ataskaitų rinkinio rengimą, nustatyta tvarka.
+1. Pensijų kaupimo bendrovių ir pensijų fondo apskaita tvarkoma ir finansinės ataskaitos sudaromos Finansinės apskaitos įstatymo ir kitų teisės aktų, reglamentuojančių finansinę apskaitą ir finansinių ataskaitų rinkinio rengimą, nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-348](../../pakeitimai/2025/XV-348.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11763
 
 2. Depozitoriumas, su kuriuo pensijų kaupimo bendrovė yra sudariusi pensijų fondo turto saugojimo sutartį, privalo pensijų kaupimo bendrovei pateikti visus dokumentus, reikalingus finansinių ataskaitų rinkiniams sudaryti.
 
@@ -1200,3 +1226,8 @@ Lietuvos Respublikos pensijų kaupimo įstatymo Nr. IX-1691 29 straipsnio pakeit
 Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
 [Nr. KT21-N3/2024](../../pakeitimai/2024/KT21-N3_2024.md), 2024-03-07, paskelbta TAR 2024-03-07, i. k. 2024-04342
 Dėl Lietuvos Respublikos pensijų kaupimo įstatymo (2018 m. birželio 28 d. redakcija) 4 straipsnio 8 dalies, 5 straipsnio, 29 straipsnio (su 2022 m. birželio 28 d. pakeitimu) atitikties Lietuvos Respublikos Konstitucijai
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-348](../../pakeitimai/2025/XV-348.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11763
+Lietuvos Respublikos pensijų kaupimo įstatymo Nr. IX-1691 1, 3, 4, 5, 6, 7, 8, 10, 12, 13, 15, 22, 24, 28, 29, 30, 33, 35-1, 35-2, 35-7, 35-8, 35-9, 35-10, 36, 37, 40 straipsnių, V skyriaus pavadinimo pakeitimo, Įstatymo papildymo 29-1 straipsniu ir 6 straipsnio bei Įstatymo priedo pripažinimo netekusiais galios įstatymas
