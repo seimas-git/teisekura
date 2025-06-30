@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: TAR 2021-06-22, i. k. 2021-14071
+
 LIETUVOS RESPUBLIKOS
 LAISVĖS GYNĖJO TEISINIO STATUSO
 ĮSTATYMAS
@@ -31,7 +33,7 @@ priima šį įstatymą.
 
 2 straipsnis. Laisvės gynėjas
 
-1. Laisvės gynėjas – Lietuvos Respublikos pilietis, kuris 1990 m. kovo 11 d. – 1991 m. rugpjūčio 21 d. Sovietų Sąjungos karinės agresijos metu dalyvavo atkuriant Lietuvos valstybingumą ar šalinant grėsmę Lietuvos valstybingumui ir vientisumui, įvairiomis nesmurtinio pasipriešinimo formomis priešinosi agresyviems SSRS ekonominiams ar kariniams veiksmams, saugojo ar gynė valstybės sieną, kitus valstybinės svarbos ir ūkio objektus, kūrė krašto apsaugos struktūras, muitines, specifinėmis priemonėmis padėjo atkurti Lietuvos Respublikos valstybingumą, tarnaudamas Lietuvos Respublikos Aukščiausiosios Tarybos Apsaugos skyriuje, Krašto apsaugos departamente prie Lietuvos Respublikos Vyriausybės ir jo struktūriniuose padaliniuose, Pasienio apsaugos tarnyboje, Savanoriškojoje krašto apsaugos tarnyboje, Valstybės saugumo departamente, Lietuvos Respublikos policijoje, Lietuvos šaulių sąjungoje, ir prisiekė Lietuvos valstybei iki 1991 m. rugpjūčio 21 d., priklausydamas vienai iš šio straipsnio 2 dalyje išvardytų laisvės gynėjų grupių ir šio įstatymo 3–8 straipsniuose numatytais teisiniais pagrindais.
+1. Laisvės gynėjas – Lietuvos Respublikos pilietis, kuris 1990 m. kovo 11 d. – 1991 m. rugpjūčio 21 d. Sovietų Sąjungos karinės agresijos metu dalyvavo atkuriant Lietuvos valstybingumą ar šalinant grėsmę Lietuvos valstybingumui ir vientisumui, įvairiomis nesmurtinio pasipriešinimo formomis priešinosi agresyviems SSRS ekonominiams ar kariniams veiksmams, saugojo ar gynė valstybės sieną, kitus valstybinės svarbos ir ūkio objektus, kūrė krašto apsaugos struktūras, muitines, specifinėmis priemonėmis padėjo atkurti Lietuvos Respublikos valstybingumą, tarnaudamas Lietuvos Respublikos Aukščiausiosios Tarybos Apsaugos skyriuje, Krašto apsaugos departamente prie Lietuvos Respublikos Vyriausybės ir jo struktūriniuose padaliniuose, Pasienio apsaugos tarnyboje, Savanoriškojoje krašto apsaugos tarnyboje, Valstybės saugumo departamente, Lietuvos Respublikos policijoje, Lietuvos policijos akademijoje, Lietuvos Respublikos muitinėje, Lietuvos šaulių sąjungoje arba būdamas studentu (klausytoju) Lietuvos policijos akademijoje ir prisiekė Lietuvos valstybei iki 1991 m. lapkričio 23 d., priklausydamas vienai iš šio straipsnio 2 dalyje išvardytų laisvės gynėjų grupių ir šio įstatymo 3–8 straipsniuose numatytais teisiniais pagrindais.
 
 2. Laisvės gynėjų grupės yra:
 
@@ -45,7 +47,12 @@ priima šį įstatymą.
 
 5) policijos pareigūnai;
 
-6) šauliai.
+6) Lietuvos policijos akademijos pareigūnai ar studentai (klausytojai);
+
+7) šauliai.
+
+Straipsnio pakeitimai:
+[Nr. XV-387](../../pakeitimai/2025/XV-387.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12140
 
 3 straipsnis. Laisvės gynėjo kario savanorio teisinio statuso pripažinimas
 
@@ -81,9 +88,20 @@ priima šį įstatymą.
 
 7 straipsnis. Laisvės gynėjo policijos pareigūno teisinio statuso pripažinimas
 
-1. Laisvės gynėjo policijos pareigūno teisinis statusas pripažįstamas asmenims, kurie atitinka šio įstatymo 2 straipsnio 1 dalyje apibrėžiamą laisvės gynėjo sąvoką, prisiekę būti ištikimi Lietuvos Respublikai, tarnavo Lietuvos Respublikos policijoje, kuri, vadovaujantis Lietuvos Respublikos Aukščiausiosios Tarybos 1990 m. gruodžio 11 d. nutarimu Nr. I-852 „Dėl Lietuvos Respublikos policijos įstatymo įsigaliojimo“ reorganizavus Lietuvos Respublikos vidaus reikalų ministerijos milicijos struktūras į Lietuvos Respublikos policijos struktūras ir patvirtinus Lietuvos Respublikos policijos įstatymą, priesaikos priėmimo ir priėmimo į Lietuvos Respublikos policiją tvarkos taisykles kaip sudedamąją Tarnybos policijoje statuto, atitinkančio Jungtinių Tautų Generalinės Asamblėjos 1979 m. gruodžio 17 d. rezoliucija patvirtintą Teisėtvarkos apsaugos pareigūnų elgesio kodeksą, dalį ir vadovaujantis Lietuvos Respublikos Vyriausybės 1990 m. gegužės 17 d. nutarimu Nr. 154 „Dėl Lietuvos Respublikos ministerijų pagrindinių funkcijų“, įgyvendino valstybės politiką kovos su nusikalstamumu, viešosios tvarkos ir visuomenės rimties srityje, vykdant kelių eismo saugumo priežiūrą, organizuojant ir vykdant kovą su nusikaltimais ir teisėtvarkos pažeidimais.
+1. Laisvės gynėjo policijos pareigūno teisinis statusas pripažįstamas asmenims, kurie atitinka šio įstatymo 2 straipsnio 1 dalyje apibrėžiamą laisvės gynėjo sąvoką ir kurie, prisiekę būti ištikimi Lietuvos Respublikai, tarnavo Lietuvos Respublikos policijoje, kuri, vadovaujantis Lietuvos Respublikos Aukščiausiosios Tarybos 1990 m. gruodžio 11 d. nutarimu Nr. I-852 „Dėl Lietuvos Respublikos policijos įstatymo įsigaliojimo“ reorganizavus Lietuvos Respublikos vidaus reikalų ministerijos milicijos struktūras į Lietuvos Respublikos policijos struktūras ir patvirtinus Lietuvos Respublikos policijos įstatymą, priesaikos priėmimo ir priėmimo į Lietuvos Respublikos policiją tvarkos taisykles kaip sudedamąją Tarnybos Lietuvos Respublikos vidaus reikalų sistemoje statuto, atitinkančio Jungtinių Tautų Generalinės Asamblėjos 1979 m. gruodžio 17 d. rezoliucija patvirtintą Teisėtvarkos apsaugos pareigūnų elgesio kodeksą, dalį ir vadovaujantis Lietuvos Respublikos Vyriausybės 1990 m. gegužės 17 d. nutarimu Nr. 154 „Dėl Lietuvos Respublikos ministerijų pagrindinių funkcijų“, įgyvendino valstybės politiką kovos su nusikalstamumu, viešosios tvarkos ir visuomenės rimties užtikrinimo srityje, vykdant kelių eismo saugumo priežiūrą, organizuojant ir vykdant kovą su nusikaltimais ir teisėtvarkos pažeidimais.
+Straipsnio dalies pakeitimai:
+[Nr. XV-387](../../pakeitimai/2025/XV-387.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12140
 
 2. Laisvės gynėjo policijos pareigūno teisinis statusas pripažįstamas asmeniui ir po jo mirties.
+
+71 straipsnis. Laisvės gynėjo Lietuvos policijos akademijos pareigūno ar studento (klausytojo) teisinio statuso pripažinimas
+
+1. Laisvės gynėjo Lietuvos policijos akademijos pareigūno ar studento (klausytojo) teisinis statusas pripažįstamas asmenims, kurie atitinka šio įstatymo 2 straipsnio 1 dalyje apibrėžiamą laisvės gynėjo sąvoką ir kurie, prisiekę būti ištikimi Lietuvos Respublikai, dirbo Lietuvos Respublikos Aukščiausiosios Tarybos 1990 m. liepos 13 d. nutarimu Nr. I-371 „Dėl Lietuvos policijos akademijos laikinojo statuto“ įkurtoje Lietuvos policijos akademijoje turėdami specialųjį ar vidaus tarnybos pareigūno laipsnį ar buvo jos studentai (klausytojai) ir 1990 m. kovo 11 d. – 1991 m. rugpjūčio 21 d. laikotarpiu vykdė jiems pavestas viešosios tvarkos ir visuomenės rimties užtikrinimo funkcijas, saugojo svarbius valstybinius, ūkio ir kitus civilinius objektus.
+
+2. Laisvės gynėjo Lietuvos policijos akademijos pareigūno ar studento (klausytojo) teisinis statusas pripažįstamas asmeniui ir po jo mirties.
+
+Papildyta straipsniu:
+[Nr. XV-387](../../pakeitimai/2025/XV-387.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12140
 
 8 straipsnis. Laisvės gynėjo Lietuvos šaulių sąjungos nario šaulio teisinio statuso pripažinimas
 
@@ -97,13 +115,17 @@ priima šį įstatymą.
 
 2. Dėl laisvės gynėjo teisinio statuso pripažinimo į Komisiją gali kreiptis šio įstatymo 2–8 straipsniuose nustatytus laisvės gynėjo teisinio statuso pripažinimo kriterijus atitinkantys asmenys, jų artimieji giminaičiai (sutuoktiniai, tėvai, vaikai, įvaikiai, taip pat broliai ir seserys), taip pat krašto apsaugos ministras, vidaus reikalų ministras, Valstybės saugumo departamento direktorius, Muitinės departamento generalinis direktorius, Vadovybės apsaugos tarnybos direktorius, Lietuvos gyventojų genocido ir rezistencijos tyrimo centro generalinis direktorius, Lietuvos šaulių sąjungos vadas.
 
-3. Laisvės gynėjo teisinis statusas nepripažįstamas asmenims, kurie iki 1991 m. rugpjūčio 21 d. pasišalino iš tarnybos vietos, vadovybės buvo nušalinti nuo pareigų arba dėl tarnybinio nusižengimo atleisti iš tarnybos.
+3. Laisvės gynėjo teisinis statusas nepripažįstamas asmenims, kurie iki 1991 m. rugpjūčio 21 d. pasišalino iš tarnybos vietos, vadovybės buvo nušalinti nuo pareigų arba dėl tarnybinio nusižengimo atleisti iš tarnybos. Laisvės gynėjo teisinis statusas gali būti nepripažįstamas asmenims, kurie nuteisti už tyčinį nusikaltimą ar kurių įvykdyta ar vykdoma veikla nedera su laisvės gynėjo statusu.
+Straipsnio dalies pakeitimai:
+[Nr. XV-387](../../pakeitimai/2025/XV-387.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12140
 
 4. Laisvės gynėjo teisinis statusas nepripažįstamas asmenims, kurie neatitinka šio įstatymo 2–8 straipsniuose nustatytų laisvės gynėjo teisinio statuso pripažinimo kriterijų.
 
 5. Komisija sprendimą dėl laisvės gynėjo teisinio statuso pripažinimo ar nepripažinimo turi priimti ne vėliau kaip per 6 mėnesius nuo prašymo ir dokumentų gavimo dienos.
 
-6. Pareiškėjas Komisijos sprendimą nepripažinti laisvės gynėjo teisinio statuso gali apskųsti administraciniam teismui per 30 dienų nuo pranešimo gavimo dienos, vadovaudamasis Lietuvos Respublikos administracinių bylų teisenos įstatymu.
+6. Pareiškėjas Komisijos sprendimą nepripažinti laisvės gynėjo teisinio statuso gali apskųsti administraciniam teismui per 30 dienų nuo pranešimo gavimo dienos, vadovaudamasis Lietuvos Respublikos administracinių bylų teisenos įstatymu. Dėl Komisijos priimtų sprendimų pripažinti laisvės gynėjo statusą ar nepripažinti laisvės gynėjo statuso organizacijos ar fiziniai asmenys gali kreiptis į teismą su pareiškimu, kad būtų apgintas viešasis interesas arba apgintos asmenų teisės bei įstatymų saugomi interesai.
+Straipsnio dalies pakeitimai:
+[Nr. XV-387](../../pakeitimai/2025/XV-387.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12140
 
 7. Laisvės gynėjo teisinis statusas gali būti panaikintas tik teismo sprendimu.
 
@@ -116,3 +138,10 @@ priima šį įstatymą.
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 Respublikos Prezidentas                                                                                          Gitanas Nausėda
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-387](../../pakeitimai/2025/XV-387.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12140
+Lietuvos Respublikos laisvės gynėjo teisinio statuso įstatymo Nr. XIV-389 2, 7, 9 straipsnių pakeitimo ir Įstatymo papildymo 7-1 straipsniu įstatymas
