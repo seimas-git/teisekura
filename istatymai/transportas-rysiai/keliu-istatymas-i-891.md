@@ -106,13 +106,18 @@ Straipsnio dalies numeracijos pakeitimas:
 [Nr. XII-2364](../../pakeitimai/2016/XII-2364.md), 2016-05-19, paskelbta TAR 2016-06-02, i. k. 2016-14734
 [Nr. XIII-2241](../../pakeitimai/2019/XIII-2241.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10365
 
-22. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos kelių priežiūros ir plėtros programos finansavimo įstatyme, Lietuvos Respublikos reklamos įstatyme, Lietuvos Respublikos saugaus eismo automobilių keliais įstatyme, Lietuvos Respublikos elektroninių ryšių įstatyme ir Lietuvos Respublikos žemės įstatyme.
+22. Valstybinės reikšmės kelių valdytojas – juridinis asmuo, kuriam pavesta valdyti jam priskirtus valstybinės reikšmės kelius, juos naudoti ir jais disponuoti patikėjimo teise.
+Papildyta straipsnio dalimi:
+[Nr. XV-376](../../pakeitimai/2025/XV-376.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12031
+
+23. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos kelių priežiūros ir plėtros programos finansavimo įstatyme, Lietuvos Respublikos reklamos įstatyme, Lietuvos Respublikos saugaus eismo automobilių keliais įstatyme, Lietuvos Respublikos elektroninių ryšių įstatyme ir Lietuvos Respublikos žemės įstatyme.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2201](../../pakeitimai/2023/XIV-2132.md), 2023-10-26, paskelbta TAR 2023-11-07, i. k. 2023-21641
 [Nr. XIV-3153](../../pakeitimai/2024/XIV-3153.md), 2024-11-12, paskelbta TAR 2024-11-20, i. k. 2024-20211
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XII-2364](../../pakeitimai/2016/XII-2364.md), 2016-05-19, paskelbta TAR 2016-06-02, i. k. 2016-14734
 [Nr. XIII-2241](../../pakeitimai/2019/XIII-2241.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10365
+[Nr. XV-376](../../pakeitimai/2025/XV-376.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12031
 
 Straipsnio pakeitimai:
 [Nr. XII-899](../../pakeitimai/2014/XII-899.md), 2014-05-15, paskelbta TAR 2014-05-27, i. k. 2014-05728
@@ -147,17 +152,19 @@ Straipsnio dalies pakeitimai:
 
 1. Keliai nuosavybės teise priklauso valstybei, savivaldybėms, fiziniams ar juridiniams asmenims.
 
-2. Valstybinės reikšmės keliai išimtine nuosavybės teise priklauso valstybei. Juos patikėjimo teise valdo, naudoja ir jais disponuoja akcinė bendrovė Lietuvos automobilių kelių direkcija, kurios visos akcijos nuosavybės teise priklauso Lietuvos valstybei. Akcinei bendrovei Lietuvos automobilių kelių direkcijai valstybinės reikšmės keliai ar jų ruožai perduodami patikėjimo teise Vyriausybei nutarus įrašyti kelią ar jo ruožą į valstybinės reikšmės kelių sąrašą. Akcinė bendrovė Lietuvos automobilių kelių direkcija registruoja valstybinės reikšmės kelius Nekilnojamojo turto registre Lietuvos valstybės nuosavybės ir akcinės bendrovės Lietuvos automobilių kelių direkcijos patikėjimo teise. Valstybinės reikšmės keliai į apskaitą traukiami atskirai nuo akcinės bendrovės Lietuvos automobilių kelių direkcijos nuosavybės teise valdomo turto. Akcinė bendrovė Lietuvos automobilių kelių direkcija ne vėliau kaip iki kitų metų gegužės 1 dienos savo interneto svetainėje paskelbia praėjusių finansinių metų valstybinės reikšmės kelių valdymo, naudojimo ir disponavimo jais ataskaitą, kurioje turi būti nurodyta informacija apie valdomus valstybinės reikšmės kelius: bendra vertė, trumpas detalizavimas pagal į apskaitą traukiamo turto rūšis, valstybinės reikšmės kelių būklės pasikeitimai ataskaitiniais metais, kita svarbi informacija, susijusi su valstybinės reikšmės kelių valdymu, naudojimu ir disponavimu jais. Sprendimus dėl valstybinės reikšmės kelių pripažinimo nereikalingais arba netinkamais (negalimais) naudoti Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatymo nustatyta tvarka priima akcinė bendrovė Lietuvos automobilių kelių direkcija. Į valstybinės reikšmės kelius negali būti nukreipiamas išieškojimas pagal akcinės bendrovės Lietuvos automobilių kelių direkcijos prievoles, įskaitant prievoles, atsiradusias šiuos valstybinės reikšmės kelius valdant, naudojant ir jais disponuojant. Akcinė bendrovė Lietuvos automobilių kelių direkcija valstybinės reikšmės kelių negali perduoti nuosavybės teise kitiems asmenims, jų įkeisti ar kitaip suvaržyti daiktinių teisių į juos, jais garantuoti, laiduoti ar kitu būdu jais užtikrinti savo ir kitų asmenų prievolių įvykdymo, jų išnuomoti, suteikti panaudos pagrindais ar perduoti jų kitiems asmenims naudotis kitu būdu.
+2. Valstybinės reikšmės keliai išimtine nuosavybės teise priklauso valstybei. Valstybinės reikšmės kelius, taip pat vykdant šio įstatymo 5 straipsnio 3 dalyje nustatytas funkcijas valstybės nuosavybėn įgytus su valstybinės reikšmės kelių tiesimu, statyba, rekonstravimu, taisymu (remontu) susijusius techninius projektinius dokumentus (toliau šiame straipsnyje – projektai) patikėjimo teise valdo, naudoja ir jais disponuoja valstybinės reikšmės kelių valdytoja – akcinė bendrovė „Via Lietuva“, kurios visos akcijos nuosavybės teise priklauso Lietuvos valstybei. Valstybinės reikšmės kelių valdytojui valstybinės reikšmės keliai, jų ruožai ar atskiri šių kelių elementai perduodami patikėjimo teise Vyriausybės nutarimu ir kelių atitinkami duomenys įrašomi į valstybinės reikšmės automobilių kelių sąrašą, išskyrus atvejus, kai valstybinės reikšmės automobilių kelių sąrašo duomenų pakeisti nereikia. Valstybinės reikšmės kelių valdytojas registruoja valstybinės reikšmės kelius, jų ruožus ar atskirus šių kelių elementus Nekilnojamojo turto registro informacinėje sistemoje Lietuvos valstybės nuosavybės ir valstybinės reikšmės kelių valdytojo patikėjimo teise. Valstybinės reikšmės keliai, jų ruožai ar atskiri šių kelių elementai, projektai į finansinę apskaitą traukiami atskirai nuo valstybinės reikšmės kelių valdytojo nuosavybės teise valdomo turto. Valstybinės reikšmės kelių valdytojas ne vėliau kaip iki kitų metų gegužės 1 dienos savo interneto svetainėje paskelbia praėjusių finansinių metų valstybinės reikšmės kelių valdymo, naudojimo ir disponavimo jais ataskaitą, kurioje turi būti nurodyta informacija apie valdomus valstybinės reikšmės kelius: bendra vertė, trumpas detalizavimas pagal į finansinę apskaitą traukiamo turto rūšis, valstybinės reikšmės kelių būklės pasikeitimai ataskaitiniais metais, kita svarbi informacija, susijusi su valstybinės reikšmės kelių valdymu, naudojimu ir disponavimu jais. Sprendimus dėl valstybinės reikšmės kelių, jų ruožų ar atskirų šių kelių elementų, taip pat projektų pripažinimo nereikalingais arba netinkamais (negalimais) naudoti Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatymo nustatyta tvarka priima valstybinės reikšmės kelių valdytojas. Sprendimus dėl nereikalingais arba netinkamais (negalimais) naudoti pripažintų valstybinės reikšmės kelių, jų ruožų ar atskirų šių kelių elementų, taip pat projektų, kurių vieneto likutinė vertė, neatsižvelgiant į finansinėje apskaitoje pripažintą nuvertėjimą, yra 100 tūkstančių eurų ar didesnė, nurašymo priima Vyriausybė, o sprendimus dėl nereikalingais arba netinkamais (negalimais) naudoti pripažintų valstybinės reikšmės kelių, jų ruožų ar atskirų šių kelių elementų, taip pat projektų, kurių vieneto likutinė vertė, neatsižvelgiant į finansinėje apskaitoje pripažintą nuvertėjimą, yra mažesnė negu 100 tūkstančių eurų, nurašymo priima valstybinės reikšmės kelių valdytojas, gavęs Susisiekimo ministerijos sutikimą. Į valstybinės reikšmės kelius, jų ruožus ar atskirus šių kelių elementus, projektus negali būti nukreipiamas išieškojimas pagal valstybinės reikšmės kelių valdytojo prievoles, įskaitant prievoles, atsiradusias šiuos valstybinės reikšmės kelius, jų ruožus ar atskirus šių kelių elementus, projektus valdant, naudojant ir jais disponuojant. Valstybinės reikšmės kelių valdytojas valstybinės reikšmės kelių, jų ruožų ar atskirų šių kelių elementų, projektų negali perduoti nuosavybės teise kitiems asmenims, jų įkeisti ar kitaip suvaržyti daiktinių teisių į juos, jais garantuoti, laiduoti ar kitu būdu jais užtikrinti savo ir kitų asmenų prievolių įvykdymo, jų išnuomoti, suteikti panaudos pagrindais ar perduoti jų kitiems asmenims naudotis kitu būdu.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-3087](../../pakeitimai/2020/XIII-3087.md), 2020-06-23, paskelbta TAR 2020-06-25, i. k. 2020-13964
 [Nr. XIV-661](../../pakeitimai/2022/XIII-3421.md), 2021-11-18, paskelbta TAR 2021-12-02, i. k. 2021-25026
+[Nr. XV-376](../../pakeitimai/2025/XV-376.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12031
 
 3. Vietinės reikšmės viešieji keliai ir gatvės nuosavybės teise priklauso savivaldybėms, o vidaus keliai – valstybei, savivaldybėms, kitiems juridiniams ir (ar) fiziniams asmenims.
 
-4. Nutiestas naujas valstybinės reikšmės kelias ar jo ruožas nuosavybės teise priklauso valstybei ir turi būti įrašomas į valstybinės reikšmės kelių sąrašą. Valstybinės reikšmės kelias ar jo ruožas Susisiekimo ministerijos teikimu išbraukiamas iš valstybinės reikšmės kelių sąrašo, kai pasikeičia kelio socialinė ekonominė reikšmė. Gavus atitinkamos savivaldybės tarybos sutikimą, tokie keliai ar jų ruožai teisės aktų nustatyta tvarka perduodami savivaldybių nuosavybėn su visais jiems priklausančiais statiniais ir techninėmis eismo reguliavimo priemonėmis ir įrašomi į vietinės reikšmės kelių sąrašą. Savivaldybės tarybos sutikimu vietinės reikšmės kelias ar jo ruožas išbraukiamas iš vietinės reikšmės kelių sąrašo, kai pasikeičia to kelio socialinė ekonominė reikšmė. Toks kelias ar jo ruožas teisės aktų nustatyta tvarka Susisiekimo ministerijos teikimu perduodamas su visais jam priklausančiais statiniais ir techninėmis eismo reguliavimo priemonėmis valstybės nuosavybėn ir įrašomas į valstybinės reikšmės kelių sąrašą.
+4. Nutiestas naujas valstybinės reikšmės kelias ar jo ruožas nuosavybės teise priklauso valstybei ir turi būti įrašomas į valstybinės reikšmės automobilių kelių sąrašą. Valstybinės reikšmės kelias ar jo ruožas Susisiekimo ministerijos teikimu išbraukiamas iš valstybinės reikšmės automobilių kelių sąrašo, kai pasikeičia kelio socialinė ir (ar) ekonominė reikšmė. Gavus atitinkamos savivaldybės tarybos sutikimą, tokie keliai ar jų ruožai Vyriausybės nutarimu perduodami savivaldybių nuosavybėn ir įrašomi į vietinės reikšmės kelių sąrašą. Vyriausybės nutarimu, esant savivaldybės tarybos sutikimui, savivaldybės nuosavybėn taip pat gali būti perduoti atskiri valstybinės reikšmės kelio elementai, siekiant užtikrinti, kad visi konkretaus kelio elementai turėtų vieną valdytoją. Savivaldybės tarybos sutikimu vietinės reikšmės kelias ar jo ruožas išbraukiamas iš vietinės reikšmės kelių sąrašo, kai pasikeičia to kelio socialinė ir (ar) ekonominė reikšmė. Toks kelias ar jo ruožas Susisiekimo ministerijos teikimu Vyriausybės nutarimu perimamas valstybės nuosavybėn ir įrašomas į valstybinės reikšmės automobilių kelių sąrašą. Vyriausybės nutarimu, esant savivaldybės tarybos sutikimui, valstybės nuosavybėn taip pat gali būti perimti atskiri vietinės reikšmės kelio elementai, siekiant užtikrinti, kad visi konkretaus kelio elementai turėtų vieną valdytoją.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-3087](../../pakeitimai/2020/XIII-3087.md), 2020-06-23, paskelbta TAR 2020-06-25, i. k. 2020-13964
 [Nr. XIV-661](../../pakeitimai/2022/XIII-3421.md), 2021-11-18, paskelbta TAR 2021-12-02, i. k. 2021-25026
+[Nr. XV-376](../../pakeitimai/2025/XV-376.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12031
 
 Straipsnio pakeitimai:
 [Nr. XIII-474](../../pakeitimai/2017/XIII-474.md), 2017-06-20, paskelbta TAR 2017-06-27, i. k. 2017-10838
@@ -171,7 +178,10 @@ Straipsnio dalies pakeitimai:
 [Nr. XI-1634](../../pakeitimai/2011/XI-1634.md), 2011-11-08, Žin., 2011, Nr. 141-6615 (2011-11-22), i. k. 1111010ISTA0XI-1634
 [Nr. XIV-661](../../pakeitimai/2022/XIII-3421.md), 2021-11-18, paskelbta TAR 2021-12-02, i. k. 2021-25026
 
-3. Akcinė bendrovė Lietuvos automobilių kelių direkcija organizuoja ir koordinuoja valstybinės reikšmės kelių atkūrimą, priežiūrą ir plėtrą, taip pat:
+3. Valstybinės reikšmės kelių valdytojas organizuoja ir koordinuoja valstybinės reikšmės kelių atkūrimą, priežiūrą ir plėtrą, taip pat:
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-376](../../pakeitimai/2025/XV-376.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12031
 
 1) atlieka valstybinės reikšmės kelių projektavimo, tiesimo, statybos, rekonstravimo, taisymo (remonto) ir priežiūros darbų užsakovo funkcijas;
 
@@ -187,9 +197,11 @@ Straipsnio punkto pakeitimai:
 
 6) atlieka valstybinės reikšmės kelių projektavimo, tiesimo, statybos, rekonstravimo, taisymo (remonto) ir priežiūros darbų, kurie finansuojami valstybės biudžeto lėšomis ar iš kitų finansavimo šaltinių, kokybės vertinimą, kokybės kontrolinius patikrinimus ir techninę, ekonominę ir aplinkos apsaugos stebėseną;
 
-7) skaidriomis ir nediskriminacinėmis sąlygomis, vadovaudamasi Elektroninių ryšių įstatymo 45 straipsniu (išskyrus 45 straipsnio 5 dalies nuostatą, kad Lietuvos Respublikos ryšių reguliavimo tarnyba, nagrinėdama tarp infrastruktūros naudotojo ir infrastruktūros valdytojo kilusį ginčą, turi teisę nustatyti užmokesčio už naudojimąsi elektroninių ryšių infrastruktūra ir (arba) tinkamos paskirties fizine infrastruktūra dydį), suteikia operatoriams, siekiantiems užtikrinti ryšį, reikalingą eismo dalyvių įrenginiams, transporto sistemoms ir transporto priemonėms veikti, bendrai naudotis akcinės bendrovės Lietuvos automobilių kelių direkcijos patikėjimo teise valdomais, naudojamais ir disponuojamais ryšių bokštais, esančiais valstybinės reikšmės keliuose (toliau – ryšių bokštų bendras naudojimas). Sutartyje dėl ryšių bokštų bendro naudojimo turi būti numatytas ne ilgesnis kaip 10 metų sutarties galiojimo terminas, kuris gali būti pratęsiamas tam pačiam laikotarpiui neribotą kartų skaičių, užmokesčio dydis, jo mokėjimo ir peržiūros tvarka, 0,05 procento dydžio delspinigiai nuo laiku operatoriaus nesumokėtos sumos už kiekvieną uždelstą kalendorinę dieną, operatoriaus atsakomybė už netinkamą sutarties įsipareigojimų vykdymą, sutarties nutraukimo atvejai ir tvarka. Užmokestis, kurį moka operatoriai už ryšių bokštų bendrą naudojimą, yra apskaičiuojamas susisiekimo ministro nustatyta tvarka ir turi būti pagrįstas patirtomis ryšių bokštų įrengimo, eksploatavimo sąnaudomis ir protingumo kriterijų atitinkančia investicijų grąža. Lėšos, gautos už ryšių bokštų bendrą naudojimą, yra akcinės bendrovės Lietuvos automobilių kelių direkcijos pajamos. Šios lėšos naudojamos ryšių bokštams statyti ir jiems funkcionuoti reikalingiems elektros, ryšių linijų įvadams įrengti skirtai paskolai grąžinti ir palūkanoms mokėti, taip pat ryšių bokštų ir jiems funkcionuoti reikalingų elektros, ryšių linijų įvadų eksploatavimo sąnaudoms ir kitoms su šio turto eksploatavimu, naudojimu ir priežiūra susijusioms sąnaudoms padengti.
+7) skaidriomis ir nediskriminacinėmis sąlygomis, vadovaudamasi Elektroninių ryšių įstatymo 45 straipsniu (išskyrus 45 straipsnio 5 dalies nuostatą, kad Lietuvos Respublikos ryšių reguliavimo tarnyba, nagrinėdama tarp infrastruktūros naudotojo ir infrastruktūros valdytojo kilusį ginčą, turi teisę nustatyti užmokesčio už naudojimąsi elektroninių ryšių infrastruktūra ir (arba) tinkamos paskirties fizine infrastruktūra dydį), suteikia operatoriams, siekiantiems užtikrinti ryšį, reikalingą eismo dalyvių įrenginiams, transporto sistemoms ir transporto priemonėms veikti, bendrai naudotis valstybinės reikšmės kelių valdytojo patikėjimo teise valdomais, naudojamais ir disponuojamais ryšių bokštais, esančiais valstybinės reikšmės keliuose, (toliau – ryšių bokštų bendras naudojimas). Sutartyje dėl ryšių bokštų bendro naudojimo turi būti numatytas ne ilgesnis kaip 10 metų sutarties galiojimo terminas, kuris gali būti pratęsiamas tam pačiam laikotarpiui neribotą kartų skaičių, užmokesčio dydis, jo mokėjimo ir peržiūros tvarka, 0,05 procento dydžio delspinigiai nuo laiku operatoriaus nesumokėtos sumos už kiekvieną uždelstą kalendorinę dieną, operatoriaus atsakomybė už netinkamą sutarties įsipareigojimų vykdymą, sutarties nutraukimo atvejai ir tvarka. Užmokestis, kurį moka operatoriai už ryšių bokštų bendrą naudojimą, yra apskaičiuojamas susisiekimo ministro nustatyta tvarka ir turi būti pagrįstas patirtomis ryšių bokštų įrengimo, eksploatavimo sąnaudomis ir protingumo kriterijų atitinkančia investicijų grąža. Lėšos, gautos už ryšių bokštų bendrą naudojimą, yra valstybinės reikšmės kelių valdytojo pajamos. Šios lėšos naudojamos ryšių bokštams statyti ir jiems funkcionuoti reikalingiems elektros, ryšių linijų įvadams įrengti skirtai paskolai grąžinti ir palūkanoms mokėti, taip pat ryšių bokštų ir jiems funkcionuoti reikalingų elektros, ryšių linijų įvadų eksploatavimo sąnaudoms ir kitoms su šio turto eksploatavimu, naudojimu ir priežiūra susijusioms sąnaudoms padengti.
 Papildyta straipsnio punktu:
 [Nr. XIV-2201](../../pakeitimai/2023/XIV-2132.md), 2023-10-26, paskelbta TAR 2023-11-07, i. k. 2023-21641
+Straipsnio punkto pakeitimai:
+[Nr. XV-376](../../pakeitimai/2025/XV-376.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12031
 
 Straipsnio dalies pakeitimai:
 [Nr. XII-899](../../pakeitimai/2014/XII-899.md), 2014-05-15, paskelbta TAR 2014-05-27, i. k. 2014-05728
@@ -228,14 +240,15 @@ Straipsnio dalies numeracijos pakeitimas:
 
 7 straipsnis. Informacijos kaupimas ir sklaida
 
-1. Akcinė bendrovė Lietuvos automobilių kelių direkcija informuoja visuomenę apie eismo sąlygas valstybinės ir vietinės reikšmės keliuose per visuomenės informavimo priemones.
+1. Valstybinės reikšmės kelių valdytojas informuoja visuomenę apie eismo sąlygas valstybinės ir vietinės reikšmės keliuose per visuomenės informavimo priemones.
 
-2. Kelių savininkai arba jų įgalioti valdytojai teikia kelių eismo ir kelių duomenis akcinei bendrovei Lietuvos automobilių kelių direkcijai susisiekimo ministro nustatyta tvarka.
+2. Kelių savininkai arba jų įgalioti valdytojai teikia kelių eismo ir kelių duomenis valstybinės reikšmės kelių valdytojui susisiekimo ministro ar jo įgaliotos institucijos nustatyta tvarka.
 
 Straipsnio pakeitimai:
 [Nr. XI-1634](../../pakeitimai/2011/XI-1634.md), 2011-11-08, Žin., 2011, Nr. 141-6615 (2011-11-22), i. k. 1111010ISTA0XI-1634
 [Nr. XII-899](../../pakeitimai/2014/XII-899.md), 2014-05-15, paskelbta TAR 2014-05-27, i. k. 2014-05728
 [Nr. XIV-661](../../pakeitimai/2022/XIII-3421.md), 2021-11-18, paskelbta TAR 2021-12-02, i. k. 2021-25026
+[Nr. XV-376](../../pakeitimai/2025/XV-376.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12031
 
 ANTRASIS SKIRSNIS
 KELIŲ TIESIMAS IR PRIEŽIŪRA
@@ -264,14 +277,14 @@ Straipsnio pakeitimai:
 
 1. Žemė keliams tiesti, statiniams statyti, taip pat statybinių medžiagų ir grunto karjerams įrengti perduodama Žemės įstatymo ir kitų teisės aktų nustatyta tvarka.
 
-2. Valstybinės reikšmės keliams priskirta žemė priklauso valstybei išimtine nuosavybės teise. Ją patikėjimo teise valdo, naudoja ir ja disponuoja akcinė bendrovė Lietuvos automobilių kelių direkcija. Valstybinės žemės sklypai, reikalingi valstybinės reikšmės keliams projektuoti, tiesti, statyti, rekonstruoti, taisyti (remontuoti) ar priskirti valstybinės reikšmės keliams, perduodami patikėjimo teise akcinei bendrovei Lietuvos automobilių kelių direkcijai Nacionalinės žemės tarnybos prie Aplinkos ministerijos (toliau – Nacionalinė žemės tarnyba) vadovo sprendimu Žemės įstatyme ir Vyriausybės nustatyta tvarka. Valstybinės žemės sklypo, perduodamo patikėjimo teise akcinei bendrovei Lietuvos automobilių kelių direkcijai, perdavimo–priėmimo aktą pasirašo Nacionalinės žemės tarnybos vadovas. Valstybinės reikšmės kelią ar jo ruožą išbraukus iš valstybinės reikšmės kelių sąrašo, Nacionalinės žemės tarnybos vadovas Žemės įstatyme ir Vyriausybės nustatyta tvarka priima sprendimą dėl patikėjimo teisės į šio kelio ar jo ruožo užimamą valstybinės žemės sklypą pasibaigimo ir tokį žemės sklypą akcinė bendrovė Lietuvos automobilių kelių direkcija perdavimo–priėmimo aktu grąžina Nacionalinei žemės tarnybai. \
-
+2. Valstybinės reikšmės keliams, jų ruožams ar atskiriems šių kelių elementams priskirta žemė priklauso valstybei išimtine nuosavybės teise. Ją patikėjimo teise valdo, naudoja ir ja disponuoja valstybinės reikšmės kelių valdytojas. Valstybinės žemės sklypai, reikalingi valstybinės reikšmės keliams, jų ruožams ar atskiriems šių kelių elementams projektuoti, tiesti, statyti, rekonstruoti, taisyti (remontuoti) ar priskirti valstybinės reikšmės keliams, jų ruožams ar atskiriems šių kelių elementams, perduodami patikėjimo teise valstybinės reikšmės kelių valdytojui Nacionalinės žemės tarnybos prie Aplinkos ministerijos (toliau – Nacionalinė žemės tarnyba) vadovo sprendimu Žemės įstatyme ir Vyriausybės nustatyta tvarka. Valstybinės reikšmės kelią ar jo ruožą išbraukus iš valstybinės reikšmės automobilių kelių sąrašo, Nacionalinės žemės tarnybos vadovas Žemės įstatyme ir Vyriausybės nustatyta tvarka priima sprendimą dėl patikėjimo teisės į šio kelio ar jo ruožo užimamą valstybinės žemės sklypą pasibaigimo ir tokį žemės sklypą valstybinės reikšmės kelių valdytojas grąžina Nacionalinei žemės tarnybai.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-474](../../pakeitimai/2017/XIII-474.md), 2017-06-20, paskelbta TAR 2017-06-27, i. k. 2017-10838
 [Nr. XIII-3087](../../pakeitimai/2020/XIII-3087.md), 2020-06-23, paskelbta TAR 2020-06-25, i. k. 2020-13964
 [Nr. XIV-661](../../pakeitimai/2022/XIII-3421.md), 2021-11-18, paskelbta TAR 2021-12-02, i. k. 2021-25026
 [Nr. XIV-1327](../../pakeitimai/2022/XIII-3421.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15655
 [Nr. XIV-2132](../../pakeitimai/2023/XIV-2132.md), 2023-06-29, paskelbta TAR 2023-07-11, i. k. 2023-14324
+[Nr. XV-376](../../pakeitimai/2025/XV-376.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12031
 
 Straipsnio pakeitimai:
 [Nr. XII-899](../../pakeitimai/2014/XII-899.md), 2014-05-15, paskelbta TAR 2014-05-27, i. k. 2014-05728
@@ -338,9 +351,10 @@ Straipsnio pakeitimai:
 
 13 straipsnis. Darbų vykdymas keliuose ir jų apsaugos zonose
 
-1. Keliuose, kelių juostose dirbti įvairius darbus be kelio savininko sutikimo draudžiama. Technines eismo reguliavimo valstybinės reikšmės keliuose priemones, suderinusios su akcine bendrove Lietuvos automobilių kelių direkcija, kituose keliuose – su savivaldybės institucija, jos įgaliota įstaiga ar įmone, įrengia kelius prižiūrinčios įmonės.
+1. Keliuose, kelių juostose dirbti įvairius darbus, organizuoti renginius be kelio savininko sutikimo draudžiama. Sutikimą dirbti įvairius darbus, organizuoti renginius valstybinės reikšmės keliuose ir (ar) kelių juostose išduoda valstybinės reikšmės kelių valdytojas. Technines eismo reguliavimo valstybinės reikšmės keliuose priemones, suderinusios su valstybinės reikšmės kelių valdytoju, įrengia kelius prižiūrinčios įmonės. Technines eismo reguliavimo priemones kituose keliuose (įskaitant daugiabučių kiemus ir privačias teritorijas), suderinusios su savivaldybės vykdomąja institucija (t. y. meru) ar jos įgaliota savivaldybės įmone ar įstaiga, įrengia kelius prižiūrinčios įmonės ar kelio savininkas.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-661](../../pakeitimai/2022/XIII-3421.md), 2021-11-18, paskelbta TAR 2021-12-02, i. k. 2021-25026
+[Nr. XV-376](../../pakeitimai/2025/XV-376.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12031
 
 2. Išorinės reklamos įrengimo keliuose, virš kelių, kelių juostose ir kelių apsaugos zonose reikalavimai ir ribojimai nustatyti Reklamos įstatyme ir Specialiųjų žemės naudojimo sąlygų įstatyme.
 Straipsnio dalies pakeitimai:
@@ -397,11 +411,12 @@ Straipsnio dalies pakeitimai:
 
 2. Policijos pareigūnai, įspėję kelio savininką, turi teisę keisti, apriboti ir uždrausti kelių eismą, kai tai būtina saugiam eismui užtikrinti ar eismo sąlygoms gerinti.
 
-3. Kelio savininkas arba valdytojas informaciją apie kelio uždarymą teikia akcinei bendrovei Lietuvos automobilių kelių direkcijai ir besiribojančių kelių savininkams arba valdytojams.
+3. Kelio savininkas arba valdytojas informaciją apie kelio uždarymą teikia valstybinės reikšmės kelių valdytojui ir besiribojančių kelių savininkams arba valdytojams.
 Straipsnio dalies pakeitimai:
 [Nr. XII-899](../../pakeitimai/2014/XII-899.md), 2014-05-15, paskelbta TAR 2014-05-27, i. k. 2014-05728
 [Nr. XIII-3087](../../pakeitimai/2020/XIII-3087.md), 2020-06-23, paskelbta TAR 2020-06-25, i. k. 2020-13964
 [Nr. XIV-661](../../pakeitimai/2022/XIII-3421.md), 2021-11-18, paskelbta TAR 2021-12-02, i. k. 2021-25026
+[Nr. XV-376](../../pakeitimai/2025/XV-376.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12031
 
 4. Dėl šio straipsnio 1 ir 2 dalyse nurodytų ribojimų atsiradę nuostoliai eismo dalyviams neatlyginami.
 
@@ -756,3 +771,8 @@ Lietuvos Respublikos kelių įstatymo Nr. I-891 2 ir 13 straipsnių pakeitimo į
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-34](../../pakeitimai/2024/XIV-3153.md), 2024-12-05, paskelbta TAR 2024-12-12, i. k. 2024-22106
 Lietuvos Respublikos kelių įstatymo Nr. I-891 17 straipsnio pakeitimo įstatymo Nr. XIII-3421 2 straipsnio pakeitimo įstatymas
+
+32.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-376](../../pakeitimai/2025/XV-376.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12031
+Lietuvos Respublikos kelių įstatymo Nr. I-891 2, 4, 5, 7, 10, 13, 16, 18 ir 20 straipsnių, trečiojo skirsnio pavadinimo, priedo pakeitimo ir Įstatymo papildymo 17-1, 18-1, 20-1 straipsniais, 1, 2 ir 3 priedais įstatymas
