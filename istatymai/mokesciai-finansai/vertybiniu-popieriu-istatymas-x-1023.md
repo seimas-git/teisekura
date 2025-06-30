@@ -955,6 +955,10 @@ Papildyta straipsnio dalimi:
 Papildyta punktu:
 [Nr. XIV-3078](../../pakeitimai/2024/XIV-3078.md), 2024-11-07, paskelbta TAR 2024-11-14, i. k. 2024-19833
 
+11. 2025 m. balandžio 14 d. Europos Parlamento ir Tarybos direktyva (ES) 2025/794, kuria iš dalies keičiamos direktyvos (ES) 2022/2464 ir (ES) 2024/1760, kiek tai susiję su datomis, nuo kurių valstybės narės turi taikyti tam tikrus įmonių informacijos apie tvarumą teikimo ir įmonių tvarumo išsamaus patikrinimo reikalavimus.
+Papildyta punktu:
+[Nr. XV-336](../../pakeitimai/2025/XV-336.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11996
+
 Priedo pakeitimai:
 [Nr. XIV-832](../../pakeitimai/2021/XIV-832.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27724
 
@@ -1072,3 +1076,13 @@ Lietuvos Respublikos vertybinių popierių įstatymo Nr. X-1023 2, 12, 13, 14, 2
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-3078](../../pakeitimai/2024/XIV-3078.md), 2024-11-07, paskelbta TAR 2024-11-14, i. k. 2024-19833
 Lietuvos Respublikos vertybinių popierių įstatymo Nr. X-1023 2, 36, 37, 40, 41 straipsnių ir priedo pakeitimo įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-337](../../pakeitimai/2025/XV-336.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11997
+Lietuvos Respublikos vertybinių popierių įstatymo Nr. X-1023 2, 12, 13, 14, 22, 27, 37 straipsnių, priedo pakeitimo ir Įstatymo papildymo 15-1 straipsniu įstatymo Nr. XIV-2813 10 straipsnio pakeitimo įstatymas
+
+14.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-336](../../pakeitimai/2025/XV-336.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11996
+Lietuvos Respublikos vertybinių popierių įstatymo Nr. X-1023 priedo pakeitimo įstatymas
