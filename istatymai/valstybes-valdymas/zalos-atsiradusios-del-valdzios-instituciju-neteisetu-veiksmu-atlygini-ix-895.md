@@ -67,9 +67,11 @@ Straipsnio dalies pakeitimai:
 [Nr. X-370](../../pakeitimai/2005/X-370.md), 2005-10-18, Žin., 2005, Nr. 127-4532 (2005-10-27), i. k. 1051010ISTA000X-370
 [Nr. XII-1762](../../pakeitimai/2015/IX-2092--2015-07-01.md), 2015-06-09, paskelbta TAR 2015-06-15, i. k. 2015-09298
 
-7. Žalos dalis, iš Valstybinio socialinio draudimo fondo biudžeto ar Privalomojo sveikatos draudimo fondo biudžeto neišmokėta dėl neteisėtų Valstybinio socialinio draudimo fondo administravimo įstaigų ar Valstybinės ligonių kasos prie Sveikatos apsaugos ministerijos, teritorinių ligonių kasų veiksmų (sprendimų), iš šio įstatymo 2 straipsnio 1 dalyje numatytų asignavimų neatlyginama. Šios lėšos išmokamos atitinkamai iš Valstybinio socialinio draudimo fondo biudžeto ar Privalomojo sveikatos draudimo fondo biudžeto. Iš šio įstatymo 2 straipsnio 1 dalyje numatytų asignavimų atlyginama žalos dalis, viršijanti iš Valstybinio socialinio draudimo fondo biudžeto ar Privalomojo sveikatos draudimo fondo biudžeto dėl neteisėtų veiksmų (sprendimų) išmokėtąją.
+7. Žalos dalis, iš Valstybinio socialinio draudimo fondo biudžeto ar Privalomojo sveikatos draudimo fondo biudžeto neišmokėta dėl neteisėtų Valstybinio socialinio draudimo fondo administravimo įstaigų ar Valstybinės ligonių kasos prie Sveikatos apsaugos ministerijos veiksmų (sprendimų), iš šio straipsnio 1 dalyje numatytų asignavimų neatlyginama. Šios lėšos išmokamos atitinkamai iš Valstybinio socialinio draudimo fondo biudžeto ar Privalomojo sveikatos draudimo fondo biudžeto. Iš šio straipsnio 1 dalyje numatytų asignavimų atlyginama žalos dalis, viršijanti dėl neteisėtų veiksmų (sprendimų) iš Valstybinio socialinio draudimo fondo biudžeto ar Privalomojo sveikatos draudimo fondo biudžeto išmokėtą dalį.
 Papildyta straipsnio dalimi:
 [Nr. X-370](../../pakeitimai/2005/X-370.md), 2005-10-18, Žin., 2005, Nr. 127-4532 (2005-10-27), i. k. 1051010ISTA000X-370
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2794](../../pakeitimai/2024/XIV-2794.md), 2024-06-25, paskelbta TAR 2024-07-08, i. k. 2024-12737
 
 8. Iš šio įstatymo 2 straipsnio 1 dalyje numatytų asignavimų neatlyginama žala, valdžios institucijų neteisėtais veiksmais padaryta šių valdžios institucijų darbuotojams, valstybės tarnautojams, taip pat valstybės politikams, teisėjams ir valstybės pareigūnams tais atvejais, jei buvo taikomi darbo santykius, valstybės tarnybą ar specialūs jų statusą reglamentuojantys teisės aktai. Ši žala atlyginama iš žalą padariusiai institucijai skiriamų valstybės biudžeto asignavimų.
 Papildyta straipsnio dalimi:
@@ -340,3 +342,8 @@ Lietuvos Respublikos žalos, atsiradusios dėl valdžios institucijų neteisėt�
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2004](../../pakeitimai/2023/XIV-2004.md), 2023-05-25, paskelbta TAR 2023-06-09, i. k. 2023-11580
 Lietuvos Respublikos žalos, atsiradusios dėl valdžios institucijų neteisėtų veiksmų, atlyginimo ir atstovavimo valstybei ir Lietuvos Respublikos Vyriausybei įstatymo Nr. IX-895 2 ir 5-1 straipsnių pakeitimo įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2794](../../pakeitimai/2024/XIV-2794.md), 2024-06-25, paskelbta TAR 2024-07-08, i. k. 2024-12737
+Lietuvos Respublikos žalos, atsiradusios dėl valdžios institucijų neteisėtų veiksmų, atlyginimo ir atstovavimo valstybei ir Lietuvos Respublikos Vyriausybei įstatymo Nr. IX-895 2 straipsnio pakeitimo įstatymas
