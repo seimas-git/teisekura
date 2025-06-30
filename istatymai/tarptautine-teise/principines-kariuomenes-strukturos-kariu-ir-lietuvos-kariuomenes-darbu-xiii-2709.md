@@ -1,14 +1,13 @@
 Įstatymas paskelbtas: TAR 2019-12-30, i. k. 2019-21556
 
-Nauja redakcija nuo 2024-07-18:
-[Nr. XIV-2899](../../pakeitimai/2024/XIV-2899.md), 2024-07-11, paskelbta TAR 2024-07-17, i. k. 2024-13175
+Nauja redakcija nuo 2025-07-01:
+[Nr. XV-338](../../pakeitimai/2025/XV-338.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11998
 
 LIETUVOS RESPUBLIKOS
-PRINCIPINĖS KARIUOMENĖS STRUKTŪROS, KARIŲ IR LIETUVOS KARIUOMENĖS DARBUOTOJŲ, DIRBANČIŲ PAGAL DARBO SUTARTIS IR GAUNANČIŲ DARBO UŽMOKESTĮ IŠ VALSTYBĖS BIUDŽETO IR VALSTYBĖS PINIGŲ FONDŲ (IŠSKYRUS DARBUOTOJUS, GAUNANČIUS DARBO UŽMOKESTĮ IŠ EUROPOS SĄJUNGOS STRUKTŪRINĖS, KITOS EUROPOS SĄJUNGOS FINANSINĖS PARAMOS IR TARPTAUTINĖS FINANSINĖS PARAMOS LĖŠŲ (IŠSKYRUS TECHNINĖS PARAMOS LĖŠAS), RIBINIO SKAIČIAUS PATVIRTINIMO
+PRINCIPINĖS KARIUOMENĖS STRUKTŪROS IR KARIŲ RIBINIO SKAIČIAUS PATVIRTINIMO
 ĮSTATYMAS
 
-2019 m. gruodžio 19 d. Nr. XIII-2709
-Vilnius
+2019 m. gruodžio 19 d. Nr. XIII-2709 Vilnius
 
 1 straipsnis. Įstatymo paskirtis
 
@@ -24,59 +23,55 @@ Vilnius
 
 5) ribinius karių savanorių ir kitų savanoriškos nenuolatinės karo tarnybos karių skaičius;
 
-6) ribinius kiekvienais metais į pratybas ir mokymus pašaukiamų aktyviojo kariuomenės personalo rezervo karių skaičius;
+6) ribinius kiekvienais metais į pratybas ir mokymus pašaukiamų aktyviojo kariuomenės personalo rezervo karių ir rezervo karių skaičius;
 
 7) ribinius kariūnų skaičius;
 
-8) ribinius kiekvieno laipsnio vyresniųjų karininkų, generolų ir admirolų skaičius;
+8) ribinius pulkininkų (jūrų kapitonų) ir generolų (admirolų) skaičius.
 
-9) ribinį Lietuvos kariuomenės darbuotojų, dirbančių pagal darbo sutartis ir gaunančių darbo užmokestį iš valstybės biudžeto ir valstybės pinigų fondų (išskyrus darbuotojus, gaunančius darbo užmokestį iš Europos Sąjungos struktūrinės, kitos Europos Sąjungos finansinės paramos ir tarptautinės finansinės paramos lėšų (išskyrus techninės paramos lėšas), (toliau – kariuomenės darbuotojai) skaičių.
-
-2 straipsnis. Principinė kariuomenės struktūra, ribiniai karių ir kariuomenės darbuotojų skaičiai
+2 straipsnis. Principinė kariuomenės struktūra ir ribiniai karių skaičiai
 
 1. Principinė kariuomenės struktūra:
 
 1) sausumos pajėgos:
 
-a) Pėstininkų divizija – Pėstininkų brigada „Geležinis Vilkas“ (Lietuvos didžiojo kunigaikščio Algirdo pėstininkų batalionas, Didžiosios kunigaikštienės Birutės ulonų batalionas, Kunigaikščio Vaidoto pėstininkų batalionas, Karaliaus Mindaugo husarų batalionas, Generolo Romualdo Giedraičio artilerijos batalionas, Logistikos batalionas), Lietuvos didžiojo etmono Jono Karolio Chodkevičiaus pėstininkų brigada „Žemaitija“ (Lietuvos didžiojo kunigaikščio Kęstučio pėstininkų batalionas, Lietuvos didžiojo kunigaikščio Butigeidžio dragūnų batalionas, Kunigaikščio Margirio pėstininkų batalionas, Brigados generolo Motiejaus Pečiulionio artilerijos batalionas, Logistikos batalionas), Pėstininkų brigada „Aukštaitija“, Artilerijos pulkas, Pulkininko Juozo Vitkaus inžinerijos pulkas;
+a) Lietuvos kariuomenės Pirmoji divizija – Pėstininkų brigada „Geležinis Vilkas“ (Tankų batalionas, Lietuvos didžiojo kunigaikščio Algirdo pėstininkų batalionas, Didžiosios kunigaikštienės Birutės ulonų batalionas, Generolo leitenanto Jokūbo Jasinskio logistikos batalionas), Pėstininkų brigada „Aukštaitija“ (Karaliaus Mindaugo husarų batalionas, Kunigaikščio Vaidoto pėstininkų batalionas, Logistikos batalionas), Lietuvos didžiojo etmono Jono Karolio Chodkevičiaus pėstininkų brigada „Žemaitija“ (Lietuvos didžiojo kunigaikščio Kęstučio pėstininkų batalionas, Lietuvos didžiojo kunigaikščio Butigeidžio dragūnų batalionas, Kunigaikščio Margirio pėstininkų batalionas, Logistikos batalionas), Artilerijos pulkas (Salvinės artilerijos batalionas, Generolo Romualdo Giedraičio artilerijos batalionas, Brigados generolo Motiejaus Pečiulionio artilerijos batalionas, Artilerijos batalionas), Pulkininko Juozo Vitkaus inžinerijos pulkas, Žvalgybos batalionas;
 
 b) Krašto apsaugos savanorių pajėgos – Dainavos apygardos 1-oji rinktinė, Dariaus ir Girėno apygardos 2-oji rinktinė, Žemaičių apygardos 3-ioji rinktinė, Vyčio apygardos 5-oji rinktinė, Prisikėlimo apygardos 6-oji rinktinė, Didžiosios Kovos apygardos 8-oji rinktinė;
 
-2) karinės oro pajėgos – Aviacijos bazė, Oro erdvės stebėjimo ir kontrolės valdyba, Oro gynybos pulkas (įvedus karo padėtį ar paskelbus mobilizaciją Oro gynybos pulkas yra Pėstininkų divizijos struktūroje), Ginkluotės ir technikos remonto depas;
+2) karinės oro pajėgos – Aviacijos bazė, Oro erdvės stebėjimo ir kontrolės valdyba, Kazimiero Semenavičiaus oro gynybos pulkas (Pirmasis oro gynybos batalionas, Antrasis oro gynybos batalionas), Ginkluotės ir technikos remonto depas;
 
-3) karinės jūrų pajėgos – Karo laivų flotilė, Jūros ir pakrančių stebėjimo tarnyba, Uosto ir priekrantės gynybos tarnyba;
+3) karinės jūrų pajėgos – Karo laivų flotilė, Jūros ir pakrančių stebėjimo tarnyba, Generolo Kazimiero Nestoro Sapiegos fuzilierių batalionas;
 
 4) specialiųjų operacijų pajėgos – Vytauto Didžiojo jėgerių batalionas, Ypatingos paskirties tarnyba, Kovinių narų tarnyba, Mokymo ir kovinės paramos centras;
 
-5) Logistikos valdyba – Lietuvos didžiojo kunigaikščio Vytenio bendrosios paramos logistikos batalionas, Dr. Jono Basanavičiaus karo medicinos tarnyba, Depų tarnyba;
+5) Logistikos valdyba – Lietuvos didžiojo kunigaikščio Vytenio bendrosios paramos logistikos batalionas, Dr. Jono Basanavičiaus karo medicinos tarnyba, Divizijos generolo Jono Sutkaus depų tarnyba, Įgulų aptarnavimo tarnyba, Transportavimo batalionas;
 
-6) Mokymo ir doktrinų valdyba – Didžiojo Lietuvos etmono Jonušo Radvilos mokomasis pulkas, Divizijos generolo Stasio Raštikio Lietuvos kariuomenės mokykla, Generolo Adolfo Ramanausko kovinio rengimo centras (įvedus karo padėtį ar paskelbus mobilizaciją Mokymo ir doktrinų valdyba yra Pėstininkų brigados „Aukštaitija“ struktūroje);
+6) Mokymo ir doktrinų valdyba – Didžiojo Lietuvos etmono Jonušo Radvilos mokomasis pulkas, Divizijos generolo Stasio Raštikio Lietuvos kariuomenės mokykla, Generolo Adolfo Ramanausko kovinio rengimo centras;
 
 7) Lietuvos didžiojo kunigaikščio Gedimino štabo batalionas;
 
-8) Kibernetinės gynybos valdyba – Lietuvos didžiojo etmono Kristupo Radvilos Perkūno ryšių ir informacinių sistemų batalionas, Informacinių technologijų tarnyba;
+8) Kibernetinės gynybos valdyba – Lietuvos didžiojo etmono Kristupo Radvilos Perkūno ryšių ir informacinių sistemų batalionas, Informacinių technologijų tarnyba, Ryšių batalionas;
 
 9) Karo policija;
 
-10) Generolo Jono Žemaičio Lietuvos karo akademija (įvedus karo padėtį ar paskelbus mobilizaciją Generolo Jono Žemaičio Lietuvos karo akademija yra Pėstininkų brigados „Aukštaitija“ struktūroje).
+10) Karo komendantūrų valdyba.
 
-2. Bendras ribinis karių skaičius nustatomas nuo 20 390 iki 27 370. Iš šio skaičiaus:
+2. Bendras ribinis karių skaičius nustatomas nuo 21 070 iki 32 430. Iš šio skaičiaus:
 
-1) ribinis profesinės karo tarnybos karių skaičius – nuo 11 400 iki 15 600, iš jų: generolų ir admirolų – iki 14, pulkininkų ir jūrų kapitonų – iki 66, pulkininkų leitenantų ir komandorų – iki 262, majorų ir komandorų leitenantų – iki 963;
+1) ribinis profesinės karo tarnybos karių skaičius – nuo 12 000 iki 20 000, iš jų: generolų (admirolų) – iki 22, pulkininkų (jūrų kapitonų) – iki 90;
 
 2) ribinis privalomosios pradinės karo tarnybos karių skaičius – nuo 3 790 iki 5 030 per metus, iš šio skaičiaus: pašaukiamų į nuolatinę privalomąją pradinę karo tarnybą – nuo 3 400 iki 4 400, dalyvaujančių jaunesniųjų karininkų vadų mokymuose – nuo 390 iki 630;
 
-3) ribinis karių savanorių ir kitų savanoriškos nenuolatinės karo tarnybos karių skaičius – nuo 5 000 iki 6 300;
+3) ribinis karių savanorių ir kitų savanoriškos nenuolatinės karo tarnybos karių skaičius – nuo 5 000 iki 6 800;
 
-4) ribinis kariūnų skaičius – nuo 200 iki 440.
+4) ribinis kariūnų skaičius – nuo 280 iki 600.
 
-3. Ribinis kiekvienais metais į pratybas ir mokymus pašaukiamų karių skaičius:
+3. Ribinis kiekvienais metais į pratybas ir mokymus pašaukiamų aktyviojo kariuomenės personalo rezervo karių ir rezervo karių skaičius – nuo 2 500 iki 8 000. Iš šio skaičiaus:
 
 1) aktyviojo kariuomenės personalo rezervo karių skaičius – nuo 2 500 iki 5 000;
 
-2) rezervo karių skaičius – iki 2 000.
-
-4. Ribinis kariuomenės darbuotojų skaičius – iki 2 250.
+2) rezervo karių skaičius – iki 3 000.
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
@@ -92,4 +87,14 @@ Lietuvos Respublikos principinės kariuomenės struktūros, karių ir Lietuvos k
 2.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2899](../../pakeitimai/2024/XIV-2899.md), 2024-07-11, paskelbta TAR 2024-07-17, i. k. 2024-13175
+Lietuvos Respublikos principinės kariuomenės struktūros, karių ir Lietuvos kariuomenės darbuotojų, dirbančių pagal darbo sutartis ir gaunančių darbo užmokestį iš valstybės biudžeto ir valstybės pinigų fondų (išskyrus darbuotojus, gaunančius darbo užmokestį iš Europos Sąjungos struktūrinės, kitos Europos Sąjungos finansinės paramos ir tarptautinės finansinės paramos lėšų (išskyrus techninės paramos lėšas), ribinio skaičiaus patvirtinimo įstatymo Nr. XIII-2709 pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-339](../../pakeitimai/2025/XV-338.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11999
+Lietuvos Respublikos principinės kariuomenės struktūros, karių ir Lietuvos kariuomenės darbuotojų, dirbančių pagal darbo sutartis ir gaunančių darbo užmokestį iš valstybės biudžeto ir valstybės pinigų fondų (išskyrus darbuotojus, gaunančius darbo užmokestį iš Europos Sąjungos struktūrinės, kitos Europos Sąjungos finansinės paramos ir tarptautinės finansinės paramos lėšų (išskyrus techninės paramos lėšas), ribinio skaičiaus patvirtinimo įstatymo Nr. XIII-2709 pakeitimo įstatymo Nr. XIV-2899 2 straipsnio pripažinimo netekusiu galios įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-338](../../pakeitimai/2025/XV-338.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11998
 Lietuvos Respublikos principinės kariuomenės struktūros, karių ir Lietuvos kariuomenės darbuotojų, dirbančių pagal darbo sutartis ir gaunančių darbo užmokestį iš valstybės biudžeto ir valstybės pinigų fondų (išskyrus darbuotojus, gaunančius darbo užmokestį iš Europos Sąjungos struktūrinės, kitos Europos Sąjungos finansinės paramos ir tarptautinės finansinės paramos lėšų (išskyrus techninės paramos lėšas), ribinio skaičiaus patvirtinimo įstatymo Nr. XIII-2709 pakeitimo įstatymas
