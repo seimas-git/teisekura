@@ -68,11 +68,11 @@ Papildyta straipsnio punktu:
 
 2. Kelių naudotojo mokesčio dydžius, neviršydama šio įstatymo 2 priede nustatytų maksimalių dydžių, šio mokesčio mokėjimo, administravimo ir priežiūros tvarką nustato Vyriausybė. Nustatyti mokesčio dydžiai turi būti proporcingi naudojimosi keliais trukmei. Mėnesio tarifas turi būti ne didesnis kaip 10 procentų metų tarifo, savaitės tarifas turi būti ne didesnis kaip 5 procentai metų tarifo, o dienos tarifas turi būti ne didesnis kaip 2 procentai metų tarifo.
 
-3. Kelių naudotojo mokestis nemokamas už naudojimąsi magistraliniais keliais važiuojant:
+3. Kelių naudotojo mokestis nemokamas už naudojimąsi keliais važiuojant:
 
-1) Vidaus reikalų ministerijos ir įstaigų prie šios ministerijos transporto priemonėmis, priskirtomis kovinei, kovos-mokomajai, mokomajai, rikiuotės ir transportavimo grupėms;
+1) Lietuvos Respublikos vidaus reikalų ministerijos ir vidaus reikalų ministro valdymo srityje veikiančių įstaigų transporto priemonėmis ar jų junginiais;
 
-2) savivaldybių priešgaisrinės tarnybos transporto priemonėmis;
+2) savivaldybių priešgaisrinės tarnybos transporto priemonėmis ir miškų urėdijos, kaip ji apibrėžiama Lietuvos Respublikos miškų įstatyme, priešgaisrinėmis transporto priemonėmis ar jų junginiais;
 
 3) specialiai asmenims su negalia vežti ir (ar) vairuoti pritaikytomis transporto priemonėmis;
 
@@ -82,13 +82,20 @@ Papildyta straipsnio punktu:
 
 6) transporto priemonėmis, naudojamomis valstybinės reikšmės keliams prižiūrėti;
 
-7) užsienio šalyse įregistruotomis transporto priemonėmis, kai jomis vykstama likviduoti stichinių nelaimių ar eismo įvykių padarinių, kai jomis vežamos labdaros ir humanitarinės pagalbos siuntos;
+7) užsienio šalyse įregistruotomis transporto priemonėmis, kai jomis vykstama likviduoti stichinių nelaimių ar eismo įvykių padarinių arba vežamos labdaros ir humanitarinės pagalbos siuntos;
 
 8) krašto apsaugos sistemos ir užsienio valstybių ginkluotųjų pajėgų transporto priemonėmis;
 
 9) vietinio (miesto ir priemiestinio) reguliaraus susisiekimo maršrutais (nurodytais leidimuose) važiuojančiomis keleivinėmis transporto priemonėmis;
 
 10) grynaisiais elektromobiliais ir vandenilio dujomis varomais automobiliais.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-373](../../pakeitimai/2025/XV-373.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12028
+
+4. Kelių naudotojo mokesčio lengvata (mažiausias tarifas) už naudojimąsi keliais taikoma pirminės žemės ūkio produkcijos (pieno, grūdų ir kt.), pašarų gamintojams (įskaitant ir pašarams gaminti skirtas žaliavas) už jų veiklai ir produkcijai realizuoti naudojamų transporto priemonių naudojimąsi mokamais keliais.
+Papildyta straipsnio dalimi:
+[Nr. XV-373](../../pakeitimai/2025/XV-373.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12028
 
 Straipsnio pakeitimai:
 [Nr. XIV-2037](../../pakeitimai/2023/XIV-1674.md), 2023-06-08, paskelbta TAR 2023-06-22, i. k. 2023-12399
@@ -1107,3 +1114,13 @@ Lietuvos Respublikos kelių priežiūros ir plėtros programos finansavimo įsta
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-111](../../pakeitimai/2025/XV-111.md), 2025-01-14, paskelbta TAR 2025-01-21, i. k. 2025-00692
 Lietuvos Respublikos kelių priežiūros ir plėtros programos finansavimo įstatymo Nr. VIII-2032 6, 7, 8 ir 9 straipsnių pakeitimo ir Įstatymo papildymo 7-1 straipsniu įstatymas
+
+25.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-374](../../pakeitimai/2025/XV-373.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12029
+Lietuvos Respublikos kelių priežiūros ir plėtros programos finansavimo įstatymo Nr. VIII-2032 6, 7, 8 ir 9 straipsnių pakeitimo ir Įstatymo papildymo 7-1 straipsniu įstatymo Nr. XV-111 2, 3, 6 straipsnių pakeitimo ir 1 straipsnio pripažinimo netekusiu galios įstatymas
+
+26.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-373](../../pakeitimai/2025/XV-373.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12028
+Lietuvos Respublikos kelių priežiūros ir plėtros programos finansavimo įstatymo Nr. VIII-2032 2, 6, 8, 9 straipsnių, 5 priedo pakeitimo ir 5, 7, 7-1 straipsnių, 1, 3, 4 priedų pripažinimo netekusiais galios įstatymas
