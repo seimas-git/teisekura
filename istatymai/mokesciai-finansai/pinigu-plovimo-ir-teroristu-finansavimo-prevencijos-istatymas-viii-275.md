@@ -41,9 +41,10 @@ Papildyta straipsnio dalimi:
 Papildyta straipsnio dalimi:
 [Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
 
-4. Europos priežiūros institucijos – Europos bankininkystės institucija, įsteigta 2010 m. lapkričio 24 d. Europos Parlamento ir Tarybos reglamentu (ES) Nr. 1093/2010, kuriuo įsteigiama Europos priežiūros institucija (Europos bankininkystės institucija), iš dalies keičiamas Sprendimas Nr. 716/2009/EB ir panaikinamas Komisijos sprendimas 2009/78/EB, su visais pakeitimais, Europos draudimo ir profesinių pensijų institucija, įsteigta 2010 m. lapkričio 24 d. Europos Parlamento ir Tarybos reglamentu (ES) Nr. 1094/2010, kuriuo įsteigiama Europos priežiūros institucija (Europos draudimo ir profesinių pensijų institucija), iš dalies keičiamas Sprendimas Nr. 716/2009/EB ir panaikinamas Komisijos sprendimas 2009/79/EB, su visais pakeitimais, ir Europos vertybinių popierių ir rinkų institucija, įsteigta 2010 m. lapkričio 24 d. Europos Parlamento ir Tarybos reglamentu (ES) Nr. 1095/2010, kuriuo įsteigiama Europos priežiūros institucija (Europos vertybinių popierių ir rinkų institucija) ir iš dalies keičiamas Sprendimas Nr. 716/2009/EB bei panaikinamas Komisijos sprendimas 2009/77/EB, su visais pakeitimais.
+4. Europos priežiūros institucijos – Europos bankininkystės institucija, įsteigta 2010 m. lapkričio 24 d. Europos Parlamento ir Tarybos reglamentu (ES) Nr. 1093/2010, kuriuo įsteigiama Europos priežiūros institucija (Europos bankininkystės institucija), iš dalies keičiamas Sprendimas Nr. 716/2009/EB ir panaikinamas Komisijos sprendimas 2009/78/EB, su visais pakeitimais, Europos draudimo ir profesinių pensijų institucija, įsteigta 2010 m. lapkričio 24 d. Europos Parlamento ir Tarybos reglamentu (ES) Nr. 1094/2010, kuriuo įsteigiama Europos priežiūros institucija (Europos draudimo ir profesinių pensijų institucija), iš dalies keičiamas Sprendimas Nr. 716/2009/EB ir panaikinamas Komisijos sprendimas 2009/79/EB, su visais pakeitimais, Europos vertybinių popierių ir rinkų institucija, įsteigta 2010 m. lapkričio 24 d. Europos Parlamento ir Tarybos reglamentu (ES) Nr. 1095/2010, kuriuo įsteigiama Europos priežiūros institucija (Europos vertybinių popierių ir rinkų institucija) ir iš dalies keičiamas Sprendimas Nr. 716/2009/EB bei panaikinamas Komisijos sprendimas 2009/77/EB, su visais pakeitimais, ir Europos Sąjungos Kovos su pinigų plovimu ir teroristų finansavimu institucija, įsteigta 2024 m. gegužės 31 d. Europos Parlamento ir Tarybos reglamentu (ES) 2024/1620, kuriuo įsteigiama Kovos su pinigų plovimu ir teroristų finansavimu institucija ir iš dalies keičiami reglamentai (ES) Nr. 1093/2010, (ES) Nr. 1094/2010 ir (ES) Nr. 1095/2010.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-291](../../pakeitimai/2021/XIV-291.md), 2021-05-13, paskelbta TAR 2021-05-27, i. k. 2021-11759
+[Nr. XV-326](../../pakeitimai/2025/XV-326.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12014
 
 5. Europos Sąjungos valstybė narė – valstybė Europos Sąjungos narė ir Europos ekonominės erdvės valstybė.
 
@@ -218,9 +219,10 @@ Straipsnio punkto pakeitimai:
 
 7) valstybės įmonės, akcinės bendrovės, uždarosios akcinės bendrovės, kurių akcijos ar dalis akcijų, suteikiančių daugiau kaip 1/2 visų balsų šių bendrovių visuotiniame akcininkų susirinkime, priklauso valstybei nuosavybės teise, valdymo ar priežiūros organo narys;
 
-8) savivaldybės įmonės, akcinės bendrovės, uždarosios akcinės bendrovės, kurių akcijos ar dalis akcijų, suteikiančių daugiau kaip 1/2 visų balsų šių bendrovių visuotiniame akcininkų susirinkime, priklauso savivaldybei nuosavybės teise ir kurios laikomos didelėmis įmonėmis pagal Lietuvos Respublikos įmonių atskaitomybės įstatymą, valdymo ar priežiūros organo narys;
+8) savivaldybės įmonės, akcinės bendrovės, uždarosios akcinės bendrovės, kurių akcijos ar dalis akcijų, suteikiančių daugiau kaip 1/2 visų balsų šių bendrovių visuotiniame akcininkų susirinkime, priklauso savivaldybei nuosavybės teise ir kurios laikomos didelėmis įmonėmis pagal Lietuvos Respublikos įmonių ir įmonių grupių atskaitomybės įstatymą, valdymo ar priežiūros organo narys;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-2543](../../pakeitimai/2024/XIV-2543.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07537
+[Nr. XV-326](../../pakeitimai/2025/XV-326.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12014
 
 9) tarptautinės tarpvyriausybinės organizacijos vadovas, jo pavaduotojas, valdymo ar priežiūros organo narys;
 
@@ -268,10 +270,11 @@ Straipsnio pakeitimai:
 
 4 straipsnis. Už pinigų plovimo ir (ar) teroristų finansavimo prevenciją atsakingų institucijų pareigos
 
-1. Lietuvos bankas nustato kredito įstaigoms, elektroninių pinigų įstaigoms, mokėjimo įstaigoms, valiutos keityklos operatoriams, sutelktinio finansavimo platformų operatoriams arba sutelktinio finansavimo paslaugų teikėjams, tarpusavio skolinimo platformų operatoriams, draudimo įmonėms, vykdančioms gyvybės draudimo veiklą, draudimo brokerių įmonėms, vykdančioms su gyvybės draudimu susijusią draudimo tarpininkavimo veiklą, finansų maklerio įmonėms, valdymo įmonėms, investicinėms bendrovėms, depozitoriumui ir užsienio valstybių šioje dalyje nurodytų subjektų filialams, įsteigtiems Lietuvos Respublikoje, taip pat elektroninių pinigų įstaigoms ir mokėjimo įstaigoms, kurių buveinė yra kitoje valstybėje narėje ir kurios teikia paslaugas Lietuvos Respublikoje per tarpininkus, fizinius ar juridinius asmenis, kriptoturto paslaugų teikėjams skirtus nurodymus, kuriais siekiama užkirsti kelią pinigų plovimui ir (ar) teroristų finansavimui, prižiūri šių subjektų veiklą, susijusią su pinigų plovimo ir (ar) teroristų finansavimo prevencijos priemonių įgyvendinimu, konsultuoja šiuos subjektus šioje dalyje nurodytų nurodymų įgyvendinimo klausimais. Kriptoturto paslaugų teikėjams skirti nurodymai nustatomi suderinus su Finansinių nusikaltimų tyrimo tarnyba.
+1. Lietuvos bankas nustato kredito įstaigoms, elektroninių pinigų įstaigoms, mokėjimo įstaigoms, valiutos keityklos operatoriams, sutelktinio finansavimo paslaugų teikėjams, tarpusavio skolinimo platformų operatoriams, draudimo įmonėms, vykdančioms gyvybės draudimo veiklą, draudimo brokerių įmonėms, vykdančioms su gyvybės draudimu susijusią draudimo tarpininkavimo veiklą, finansų maklerio įmonėms, valdymo įmonėms, investicinėms bendrovėms, depozitoriumui ir užsienio valstybių šioje dalyje nurodytų subjektų filialams, įsteigtiems Lietuvos Respublikoje, taip pat elektroninių pinigų įstaigoms ir mokėjimo įstaigoms, kurių buveinė yra kitoje valstybėje narėje ir kurios teikia paslaugas Lietuvos Respublikoje per tarpininkus, fizinius ar juridinius asmenis, kriptoturto paslaugų teikėjams skirtus nurodymus, kuriais siekiama užkirsti kelią pinigų plovimui ir (ar) teroristų finansavimui, prižiūri šių subjektų veiklą, susijusią su pinigų plovimo ir (ar) teroristų finansavimo prevencijos priemonių įgyvendinimu, išskyrus atvejus, kai pagal Reglamentą (ES) 2024/1620 priežiūrą atlieka Europos Sąjungos Kovos su pinigų plovimu ir teroristų finansavimu institucija (toliau – Kovos su pinigų plovimu ir teroristų finansavimu institucija), konsultuoja šiuos subjektus šioje dalyje nurodytų nurodymų įgyvendinimo klausimais. Kriptoturto paslaugų teikėjams skirti nurodymai nustatomi suderinus su Finansinių nusikaltimų tyrimo tarnyba.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-831](../../pakeitimai/2021/XIV-831.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27723
 [Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
+[Nr. XV-326](../../pakeitimai/2025/XV-326.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12014
 
 2. Kultūros paveldo departamentas nustato asmenims, kurie verčiasi ūkine komercine veikla, susijusia su prekyba kilnojamosiomis kultūros vertybėmis ir (ar) antikvariniais daiktais, skirtus nurodymus, kuriais siekiama užkirsti kelią pinigų plovimui ir (ar) teroristų finansavimui, prižiūri šių subjektų veiklą, susijusią su pinigų plovimo ir (ar) teroristų finansavimo prevencijos priemonių įgyvendinimu, konsultuoja šiuos subjektus šioje dalyje nurodytų nurodymų įgyvendinimo klausimais.
 Straipsnio dalies pakeitimai:
@@ -303,7 +306,9 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
 
-10. Šio straipsnio 1–8 dalyse nurodytos institucijos privalo paskirti vadovaujančius darbuotojus, kurie organizuotų šiame įstatyme nustatytų pinigų plovimo ir (ar) teroristų finansavimo prevencijos priemonių įgyvendinimą ir palaikytų ryšius su Finansinių nusikaltimų tyrimo tarnyba.
+10. Šio straipsnio 1–8 dalyse nurodytos institucijos, išskyrus Kovos su pinigų plovimu ir teroristų finansavimu instituciją, privalo paskirti vadovaujančius darbuotojus, kurie organizuotų šiame įstatyme nustatytų pinigų plovimo ir (ar) teroristų finansavimo prevencijos priemonių įgyvendinimą ir palaikytų ryšius su Finansinių nusikaltimų tyrimo tarnyba.
+Straipsnio dalies pakeitimai:
+[Nr. XV-326](../../pakeitimai/2025/XV-326.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12014
 
 11. Apie šio straipsnio 10 dalyje nustatytų darbuotojų paskyrimą, taip pat apie šių darbuotojų pakeitimą ne vėliau kaip per 7 darbo dienas nuo jų paskyrimo ar pakeitimo turi būti raštu pranešta Finansinių nusikaltimų tyrimo tarnybai.
 Straipsnio dalies pakeitimai:
@@ -328,9 +333,11 @@ Papildyta straipsnio dalimi:
 Papildyta straipsnio dalimi:
 [Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
 
-16. Šio straipsnio 1–9 dalyse nurodytos institucijos privalo įdiegti informaciją teikiančio asmens konfidencialumą užtikrinančias priemones, kuriomis naudodamiesi asmenys saugiais kanalais praneštų nurodytoms institucijoms apie šio įstatymo pažeidimus.
+16. Šio straipsnio 1–9 dalyse nurodytos institucijos, išskyrus Kovos su pinigų plovimu ir teroristų finansavimu instituciją, privalo įdiegti informaciją teikiančio asmens konfidencialumą užtikrinančias priemones, kuriomis naudodamiesi asmenys saugiais kanalais praneštų nurodytoms institucijoms apie šio įstatymo pažeidimus.
 Papildyta straipsnio dalimi:
 [Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
+Straipsnio dalies pakeitimai:
+[Nr. XV-326](../../pakeitimai/2025/XV-326.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12014
 
 5 straipsnis. Finansinių nusikaltimų tyrimo tarnybos funkcijos įgyvendinant pinigų plovimo ir (ar) teroristų finansavimo prevencijos priemones
 
@@ -358,9 +365,13 @@ Straipsnio punkto pakeitimai:
 
 9) informuoja finansų įstaigas ir kitus įpareigotuosius subjektus, teisėsaugos ir kitas valstybės institucijas apie jų pranešimų apie įtartinas pinigines operacijas ar sandorius, apie pastebėtus galimo pinigų plovimo ir (ar) teroristų finansavimo požymius ar šio įstatymo pažeidimus, analizės ir tyrimų rezultatus;
 
-10) pagal Reglamentą (ES) Nr. 1093/2010 bendradarbiauja su Europos bankininkystės institucija ir teikia jai visą jos užduotims atlikti būtiną informaciją.
+10) pagal Reglamentą (ES) Nr. 1093/2010 bendradarbiauja su Europos bankininkystės institucija ir teikia jai visą jos užduotims atlikti būtiną informaciją;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-555](../../pakeitimai/2021/XIV-555.md), 2021-09-30, paskelbta TAR 2021-10-08, i. k. 2021-21223
+
+11) pagal Reglamentą (ES) 2024/1620 bendradarbiauja su Kovos su pinigų plovimu ir teroristų finansavimu institucija ir teikia jos užduotims atlikti būtiną informaciją.
+Papildyta straipsnio punktu:
+[Nr. XV-326](../../pakeitimai/2025/XV-326.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12014
 
 2. Šio straipsnio 1 dalies 2 ir 3 punktuose nurodyta informacija pagal poreikį teikiama Lietuvos Respublikos Seimo Nacionalinio saugumo ir gynybos komitetui bei Teisės ir teisėtvarkos komitetui vykdant parlamentinę kontrolę.
 
@@ -415,7 +426,9 @@ Papildyta straipsniu:
 
 3. Valstybės saugumo departamentas, vykdydamas šio straipsnio 1 dalyje nurodytas funkcijas, turi teisę:
 
-1) neatlygintinai gauti iš šio įstatymo 4 straipsnio 1 dalyje nurodytų institucijų, kitų valstybės institucijų, finansų įstaigų, kitų įpareigotųjų subjektų reikalingus duomenis ir dokumentus apie pinigines operacijas ir sandorius, finansinių ir (ar) mokėjimo priemonių panaudojimą ar kitą informaciją, reikalingą šio įstatymo nustatytoms funkcijoms ir uždaviniams vykdyti;
+1) neatlygintinai gauti iš šio įstatymo 4 straipsnio 1 dalyje nurodytų institucijų, išskyrus Kovos su pinigų plovimu ir teroristų finansavimu instituciją, kitų valstybės institucijų, finansų įstaigų, kitų įpareigotųjų subjektų reikalingus duomenis ir dokumentus apie pinigines operacijas ir sandorius, finansinių ir (ar) mokėjimo priemonių panaudojimą ar kitą informaciją, reikalingą šio įstatymo nustatytoms funkcijoms ir uždaviniams vykdyti;
+Straipsnio punkto pakeitimai:
+[Nr. XV-326](../../pakeitimai/2025/XV-326.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12014
 
 2) gauti iš institucijų, finansų įstaigų, kitų įpareigotųjų subjektų informaciją, susijusią su teroristų finansavimo prevencijos priemonių įgyvendinimu.
 
@@ -423,10 +436,11 @@ Papildyta straipsniu:
 
 Finansinių nusikaltimų tyrimo tarnyba turi teisę:
 
-1) gauti iš šio įstatymo 4 straipsnio 1–8 dalyse nurodytų institucijų, kitų valstybės institucijų (toliau šiame straipsnyje – institucijos), finansų įstaigų, kitų įpareigotųjų subjektų, išskyrus advokatus ar advokatų padėjėjus, kai jie vertina savo kliento teisinę padėtį arba gina savo klientą, arba atstovauja jam teismo procese ar dėl jo, įskaitant teikiamas konsultacijas dėl teismo proceso pradėjimo arba jo vengimo, reikalingus duomenis ir dokumentus apie pinigines operacijas ar sandorius arba kriptoturto operacijas ar sandorius arba operacijas virtualiąja valiuta ar sandorius, kitą informaciją, reikalingą šio įstatymo nustatytoms funkcijoms ir uždaviniams vykdyti;
+1) gauti iš šio įstatymo 4 straipsnio 1–8 dalyse nurodytų institucijų, išskyrus Kovos su pinigų plovimu ir teroristų finansavimu instituciją, kitų valstybės institucijų (toliau šiame straipsnyje – institucijos), finansų įstaigų, kitų įpareigotųjų subjektų, išskyrus advokatus ar advokatų padėjėjus, kai jie vertina savo kliento teisinę padėtį arba gina savo klientą, arba atstovauja jam teismo procese ar dėl jo, įskaitant teikiamas konsultacijas dėl teismo proceso pradėjimo arba jo vengimo, reikalingus duomenis ir dokumentus apie pinigines operacijas ar sandorius arba kriptoturto operacijas ar sandorius arba operacijas virtualiąja valiuta ar sandorius, kitą informaciją, reikalingą šio įstatymo nustatytoms funkcijoms ir uždaviniams vykdyti;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
 [Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
+[Nr. XV-326](../../pakeitimai/2025/XV-326.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12014
 
 2) gauti iš institucijų, finansų įstaigų, kitų įpareigotųjų subjektų informaciją, susijusią su pinigų plovimo ir (ar) teroristų finansavimo prevencijos priemonių įgyvendinimu;
 
@@ -469,11 +483,15 @@ Papildyta straipsnio punktu:
 Papildyta straipsniu:
 [Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
 
-8 straipsnis. Valstybės institucijų bendradarbiavimas bei valstybės institucijų ir užsienio valstybių institucijų bendradarbiavimas
+8 straipsnis. Valstybės institucijų bendradarbiavimas bei valstybės institucijų, užsienio valstybių ir Europos Sąjungos institucijų bendradarbiavimas
+Pakeistas straipsnio pavadinimas:
+[Nr. XV-326](../../pakeitimai/2025/XV-326.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12014
 
 1. Valstybės institucijos, nevykdančios baudžiamojo persekiojimo, privalo pranešti Finansinių nusikaltimų tyrimo tarnybai, kai pastebi galimo pinigų plovimo ir (ar) teroristų finansavimo veikas, apie šio įstatymo pažeidimus ir priemones, kurių buvo imtasi prieš pažeidėjus.
 
-2. Šio įstatymo 4 straipsnio 1–8 dalyse nurodytos institucijos bendradarbiauja ir keičiasi informacija su užsienio valstybių institucijomis, įgyvendinančiomis pinigų plovimo ir (ar) teroristų finansavimo prevencijos priemones.
+2. Šio įstatymo 4 straipsnio 1–8 dalyse nurodytos institucijos bendradarbiauja ir keičiasi informacija su užsienio valstybių ir Europos Sąjungos institucijomis, įgyvendinančiomis pinigų plovimo ir (ar) teroristų finansavimo prevencijos priemones.
+Straipsnio dalies pakeitimai:
+[Nr. XV-326](../../pakeitimai/2025/XV-326.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12014
 
 3. Atsisakyti bendradarbiauti ir keistis informacija su užsienio valstybių institucijomis, įgyvendinančiomis pinigų plovimo ir (ar) teroristų finansavimo prevencijos priemones, galima motyvuotu sprendimu dėl šių aplinkybių:
 
@@ -608,9 +626,10 @@ Papildyta straipsnio punktu:
 
 12. Visais atvejais, kai yra nustatoma kliento tapatybė, finansų įstaigos ir kiti įpareigotieji subjektai turi imtis visų atitinkamų, kryptingų ir proporcingų priemonių, kad nustatytų, ar klientas veikia savo vardu, ar yra kontroliuojamas, ir nustatyti naudos gavėją, taip pat, jeigu klientas veikia per atstovą, – ir kliento atstovo tapatybę.
 
-13. Finansų įstaigos ir kiti įpareigotieji subjektai kliento ir naudos gavėjo tapatybės nustatymo metu privalo iš jų reikalauti dokumentų ir kitų duomenų, kuriais remiantis finansų įstaigoms ir kitiems įpareigotiesiems subjektams būtų suprantama kliento, kuris yra juridinis asmuo, nuosavybės ir kontrolės struktūra ir veiklos pobūdis.
+13. Finansų įstaigos ir kiti įpareigotieji subjektai kliento ir naudos gavėjo tapatybės nustatymo metu imasi pagrįstų priemonių, kad suprastų kliento, kuris yra juridinis asmuo, nuosavybės ir kontrolės struktūrą ir veiklos pobūdį.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
+[Nr. XV-326](../../pakeitimai/2025/XV-326.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12014
 
 14. Visais atvejais, kai yra nustatoma kliento ir naudos gavėjo tapatybė, finansų įstaigos ir kiti įpareigotieji subjektai privalo iš kliento gauti informaciją apie kliento dalykinių santykių tikslą ir numatomą pobūdį.
 
@@ -701,14 +720,16 @@ Papildyta straipsnio dalimi:
 
 3. Kai klientas yra juridinis asmuo, atstovaujamas fizinio asmens, arba klientui – fiziniam asmeniui atstovauja kitas fizinis asmuo, šių atstovų tapatybė nustatoma taip pat, kaip ir kliento – fizinio asmens. Taip pat klientas turi pateikti informaciją apie juridinio asmens vadovą: vadovo vardas, pavardė, asmens kodas (užsieniečiui – gimimo data (jeigu yra, – asmens kodas ar kita šiam asmeniui suteikta unikali simbolių seka, skirta asmeniui identifikuoti), pilietybė (jeigu asmuo be pilietybės, – valstybė, kuri išdavė asmens tapatybę patvirtinantį dokumentą).
 
-4. Finansų įstaigos ir kiti įpareigotieji subjektai turi teisę gauti šiame įstatyme nurodytus kliento ar naudos gavėjo tapatybei nustatyti reikalingus dokumentus, duomenis ar informaciją tiesiogiai iš Lietuvos Respublikos ir (ar) kitų valstybių informacinių sistemų ar registrų ir nereikalauti iš kliento, kad jis pats pateiktų šiuos dokumentus, duomenis ar informaciją, jeigu klientas finansų įstaigos ar kito įpareigotojo subjekto dokumentus, duomenis ar informaciją, gautus tiesiogiai iš valstybės informacinių sistemų ar registrų, patvirtina parašu (įskaitant pažangųjį elektroninį parašą arba kvalifikuotą elektroninį parašą). Finansų įstaigos ir kiti įpareigotieji subjektai turi teisę nereikalauti, kad klientas finansų įstaigos ar kito įpareigotojo subjekto tiesiogiai iš Lietuvos Respublikos ir (ar) kitų valstybių informacinių sistemų ar registrų gautus dokumentus, duomenis ar informaciją patvirtintų parašu, jeigu tokie dokumentai, duomenys ar informacija nesiskiria nuo anksčiau kliento parašu patvirtintų dokumentų, duomenų ar informacijos, taip pat jeigu tokie dokumentai, duomenys ar informacija gauti iš Lietuvos Respublikos ir (ar) kitų Europos Sąjungos valstybių narių informacinių sistemų ir (ar) registrų. Visais šioje dalyje nurodytais atvejais turi būti laikomasi šio straipsnio 1 dalyje nustatytų reikalavimų.
-
+4. Finansų įstaigos ir kiti įpareigotieji subjektai turi teisę gauti šiame įstatyme nurodytus kliento ar naudos gavėjo tapatybei nustatyti reikalingus dokumentus, duomenis ar informaciją iš Lietuvos Respublikos ir (ar) kitų valstybių informacinių sistemų ar registrų, o tais atvejais, kai Europos Sąjungos valstybėje narėje atitinkami dokumentai, duomenys ar informacija nėra kaupiami valstybės informacinėse sistemose ar registruose, – ir iš kitų patikimų ir nepriklausomų duomenų bazių ar registrų ir nereikalauti iš kliento, kad jis pats pateiktų šiuos dokumentus, duomenis ar informaciją, jeigu klientas finansų įstaigos ar kito įpareigotojo subjekto dokumentus, duomenis ar informaciją, gautus tiesiogiai iš valstybės informacinių sistemų ar registrų arba kitų patikimų ir nepriklausomų duomenų bazių ar registrų, patvirtina parašu (įskaitant pažangųjį elektroninį parašą arba kvalifikuotą elektroninį parašą). Finansų įstaigos ir kiti įpareigotieji subjektai turi teisę nereikalauti, kad klientas finansų įstaigos ar kito įpareigotojo subjekto tiesiogiai iš Lietuvos Respublikos ir (ar) kitų valstybių informacinių sistemų ar registrų gautus dokumentus, duomenis ar informaciją patvirtintų parašu, jeigu tokie dokumentai, duomenys ar informacija nesiskiria nuo anksčiau kliento parašu patvirtintų dokumentų, duomenų ar informacijos, taip pat jeigu tokie dokumentai, duomenys ar informacija gauti iš Lietuvos Respublikos ir (ar) kitų Europos Sąjungos valstybių narių informacinių sistemų ir (ar) registrų, o tais atvejais, kai Europos Sąjungos valstybėje narėje atitinkami dokumentai, duomenys ar informacija nėra kaupiami valstybės informacinėse sistemose ar registruose, – ir iš kitų patikimų ir nepriklausomų duomenų bazių ar registrų. Visais šioje dalyje nurodytais atvejais turi būti laikomasi šio straipsnio 1 dalyje nustatytų reikalavimų.
 Papildyta straipsnio dalimi:
 [Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2543](../../pakeitimai/2024/XIV-2543.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07537
+[Nr. XV-326](../../pakeitimai/2025/XV-326.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12014
 
-5. Kai klientas yra juridinis asmuo, atstovaujamas fizinio asmens, arba klientui – fiziniam asmeniui atstovauja kitas fizinis asmuo, finansų įstaiga ar kitas įpareigotasis subjektas turi pareikalauti iš jo įgaliojimo ir patikrinti jo galiojimą (tai yra jį išdavusio asmens teisę išduoti tokį įgaliojimą), įgaliojimo galiojimo laiką, kokius veiksmus atlikti nurodyta įgaliojime (įgaliojimas turi atitikti Lietuvos Respublikos civilinio kodekso reikalavimus. Užsienyje išduotas įgaliojimas turi būti legalizuotas arba patvirtintas dokumentų tvirtinimo pažyma (apostille).
+5. Kai klientas yra juridinis asmuo, atstovaujamas fizinio asmens, arba klientui – fiziniam asmeniui atstovauja kitas fizinis asmuo, finansų įstaiga ar kitas įpareigotasis subjektas turi pareikalauti iš jo įgaliojimo ir patikrinti jo galiojimą (tai yra jį išdavusio asmens teisę išduoti tokį įgaliojimą), įgaliojimo galiojimo laiką, kokius veiksmus atlikti nurodyta įgaliojime (įgaliojimas turi atitikti Lietuvos Respublikos civilinio kodekso reikalavimus). Užsienyje išduotas įgaliojimas turi būti legalizuotas arba patvirtintas dokumentų tvirtinimo pažyma (apostille), išskyrus įgaliojimus, išduotus Europos Sąjungos valstybėse narėse.
+Straipsnio dalies pakeitimai:
+[Nr. XV-326](../../pakeitimai/2025/XV-326.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12014
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
 
@@ -1069,94 +1090,60 @@ Papildyta straipsniu:
 
 15 straipsnis. Supaprastintas kliento tapatybės nustatymas
 
-1. Supaprastintas kliento tapatybės nustatymas gali būti atliekamas, jeigu pagal finansų įstaigų ar kitų įpareigotųjų subjektų nustatytas rizikos vertinimo ir valdymo procedūras nustatoma maža pinigų plovimo ir (ar) teroristų finansavimo rizika:
+1. Tais atvejais, kai pagal finansų įstaigų nustatytas rizikos vertinimo ir valdymo procedūras nustatoma maža pinigų plovimo ir (ar) teroristų finansavimo rizika, finansų įstaiga gali taikyti supaprastinto kliento tapatybės nustatymo priemones. Vertindamos, ar dalykiniai santykiai arba sandoris kelia mažą pinigų plovimo ir teroristų finansavimo riziką, finansų įstaigos atsižvelgia į toliau pateikiamus galimai mažesnės rizikos veiksnius:
+
+1) su klientu susijusios rizikos veiksniai:
+
+a) bendrovės, kurių vertybiniais popieriais leista prekiauti vienos ar kelių Europos Sąjungos valstybių narių reguliuojamose rinkose, ir kitos užsienio valstybių bendrovės, kurių vertybiniais popieriais prekiaujama reguliuojamoje rinkoje ir kurioms yra taikomi Europos Sąjungos teisės aktus atitinkantys reikalavimai atskleisti informaciją apie savo veiklą;
+
+b) valstybės ir savivaldybių institucijos ir įstaigos, kaip jos apibrėžtos Lietuvos Respublikos valstybės tarnybos įstatyme, Lietuvos bankas;
+
+c) klientai, kurie reziduoja mažesnės rizikos geografinėse teritorijose, kaip nustatyta šio straipsnio 1 dalies 3 punkte;
+
+2) su produktu, paslauga, sandoriu ar paslaugų teikimo kanalu susijusios rizikos veiksniai:
+
+a) gyvybės draudimo sutartys arba papildomo savanoriško pensijų kaupimo sutartys, kai metinė draudimo įmoka arba įmoka į pensijų fondą yra nedidelė arba vienkartinė draudimo įmoka arba įmoka į pensijų fondą yra nedidelė;
+
+b) pensijų programų draudimo liudijimai, jeigu juose nėra nuostatos dėl jų išankstinio nutraukimo ir jeigu draudimo liudijimai negali būti naudojami kaip įkeitimo objektai;
+
+c) pensijos, kaupiamos pagal Lietuvos Respublikos pensijų kaupimo įstatymą, kitos pensijos, senatvės pensijos ar kitos sistemos, kurios numato pensijas darbuotojams, kai įmokos yra išskaičiuojamos iš darbo užmokesčio, o šių sistemų veiklą reglamentuojantys teisės aktai neleidžia kitam asmeniui perduoti tokios sistemos nario dalies;
+
+d) finansinės paslaugos, kai tam tikrų rūšių klientams teikiamos tinkamai apibrėžtos ir ribotos paslaugos, kad būtų didinamos galimybės jas gauti finansinės įtraukties tikslais;
+
+e) paslaugos ir produktai, kai pinigų plovimo ir teroristų finansavimo rizika valdoma kitais būdais, įskaitant finansines paslaugas, teikiamas pagal Lietuvos Respublikos valstybės paramos daugiabučiams namams atnaujinti (modernizuoti) įstatymą;
+
+3) su kliento registracijos, steigimo ar gyvenamąja vieta susiję geografinės rizikos veiksniai:
+
+a) Europos Sąjungos valstybės narės;
+
+b) trečiosios valstybės, nustačiusios šio įstatymo reikalavimams lygiaverčius reikalavimus;
+
+c) remiantis vyriausybinių ir visuotinai pripažintų nevyriausybinių organizacijų, stebinčių ir vertinančių korupcijos lygį, duomenimis, valstybėje nustatytas mažas korupcijos ar kitos nusikalstamos veiklos lygis;
+
+d) remiantis Finansinių veiksmų darbo grupės kovai su pinigų plovimu ir teroristų finansavimu arba panašaus pobūdžio regioninės organizacijos ataskaitų ar panašių dokumentų duomenimis, valstybėje taikomi kovos su pinigų plovimu ir teroristų finansavimu reikalavimai, atitinkantys Finansinių veiksmų darbo grupės kovai su pinigų plovimu ir teroristų finansavimu rekomendacijas, ir valstybė veiksmingai tuos reikalavimus įgyvendina.
+
+2. Finansų įstaigos, nustatydamos ir taikydamos supaprastinto kliento tapatybės nustatymo priemones, vadovaujasi Europos bankininkystės institucijos 2021 m. kovo 1 d. gairėmis EBA/GL/2021/02 pagal Direktyvos (ES) 2015/849 17 straipsnį ir 18 straipsnio 4 dalį dėl deramo klientų tikrinimo ir veiksnių, į kuriuos kredito ir finansų įstaigos turėtų atsižvelgti vertindamos su atskirais dalykiniais santykiais ir vienkartiniais sandoriais ir (arba) operacijomis susijusią pinigų plovimo ir teroristų finansavimo riziką (PP / TF rizikos veiksnių gairėmis), su visais pakeitimais.
+
+3. Supaprastintas kliento tapatybės nustatymas gali būti atliekamas, jeigu pagal kitų įpareigotųjų subjektų nustatytas rizikos vertinimo ir valdymo procedūras nustatoma maža pinigų plovimo ir (ar) teroristų finansavimo rizika:
 
 1) bendrovėms, kurių vertybiniais popieriais leista prekiauti vienos ar kelių Europos Sąjungos valstybių narių reguliuojamose rinkose, ir kitoms užsienio valstybių bendrovėms, kurių vertybiniais popieriais prekiaujama reguliuojamoje rinkoje ir kurioms yra taikomi Europos Sąjungos teisės aktus atitinkantys reikalavimai atskleisti informaciją apie savo veiklą;
 
 2) valstybės ir savivaldybių institucijoms ir įstaigoms, kaip jos apibrėžtos Lietuvos Respublikos valstybės tarnybos įstatyme, Lietuvos bankui;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-1440](../../pakeitimai/2018/XIII-1440.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11752
-[Nr. XIV-291](../../pakeitimai/2021/XIV-291.md), 2021-05-13, paskelbta TAR 2021-05-27, i. k. 2021-11759
 
-3) klientui, jeigu klientas yra finansų įstaiga, kuriai taikomas šis įstatymas, arba finansų įstaiga, registruota kitoje Europos Sąjungos valstybėje narėje arba trečiojoje valstybėje, nustačiusioje šio įstatymo reikalavimams lygiaverčius reikalavimus, ir kompetentingų institucijų prižiūrima dėl šių reikalavimų laikymosi, taip pat jeigu tarptautinės organizacijos šioje valstybėje nustatė žemą korupcijos lygį;
+3) loterijų atvejais, kai piniginė vertė, skirta loterijos bilietams pirkti bei neatsiimtų laimėjimų sumoms kaupti, laikoma elektroniniu būdu, o didžiausia saugoma piniginė vertė neviršija 1 000 eurų ir negali būti pildoma ar kitaip finansuojama anoniminėmis lėšomis bei negali būti naudojama kitiems negu loterijos bilietų pirkimo atsiskaitymams.
 
-4) gyvybės draudimo sutarčių arba papildomo savanoriško pensijų kaupimo sutarčių, kai metinė draudimo įmoka arba įmoka į pensijų fondą yra ne didesnė kaip 1 000 eurų arba vienkartinė draudimo įmoka arba įmoka į pensijų fondą yra ne didesnė kaip 2 500 eurų ar ją atitinkanti suma užsienio valiuta, atvejais;
+4. Taikydami supaprastintą kliento tapatybės nustatymą, išskyrus šio straipsnio 5 dalyje nustatytą atvejį, kiti įpareigotieji subjektai, nustatydami kliento ir naudos gavėjo tapatybę, gali nukrypti nuo šio įstatymo 9 straipsnio 12, 13, 14 dalyse, 10 straipsnyje, 11 straipsnio 3 dalyje ir 12 straipsnyje nurodytų nuostatų ir privalo tik gauti šio įstatymo 10 straipsnio 1 dalies 1, 2, 3 punktuose ir 10 straipsnio 2 dalies 1, 2, 3 punktuose nurodytus duomenis.
 
-5) pensijų programų draudimo liudijimų, jeigu juose nėra nuostatos dėl jų išankstinio nutraukimo ir jeigu draudimo liudijimai negali būti naudojami kaip įkeitimo objektai, atvejais;
+5. Taikydami supaprastintą kliento tapatybės nustatymą šio straipsnio 3 dalies 2 punkte nustatytais atvejais, kiti įpareigotieji subjektai, nustatydami kliento ir naudos gavėjo tapatybę, gali nukrypti nuo šio įstatymo 10 ir 12 straipsnių nuostatų ir privalo gauti tik šio įstatymo 10 straipsnio 1 dalies 1, 2, 3 punktuose ir 10 straipsnio 2 dalies 1, 2, 3 punktuose nurodytus duomenis.
 
-6) pensijų, kaupiamų pagal Lietuvos Respublikos pensijų kaupimo įstatymą, atvejais, kitais pensijų, senatvės pensijų ar kitų sistemų, kurios numato pensijas darbuotojams, kai įmokos yra išskaičiuojamos iš darbo užmokesčio, o šių sistemų veiklą reglamentuojantys teisės aktai neleidžia kitam asmeniui perduoti tokios sistemos nario dalies, atvejais;
+6. Supaprastintas kliento tapatybės nustatymas gali būti atliekamas tik tada, kai atliekant arba atlikus supaprastintą kliento tapatybės nustatymą yra vykdoma kliento dalykinių santykių stebėsena ir yra galimybė nustatyti įtartinas pinigines operacijas ir sandorius. Ši nuostata netaikoma pensijų fondų, veikiančių pagal Lietuvos Respublikos pensijų kaupimo įstatymą, klientams.
 
-7) elektroninių pinigų atvejais, kai per kalendorinius metus išleistų elektroninių pinigų bendrai vertei taikoma 1 000 eurų arba ją atitinkančios sumos užsienio valiuta riba, išskyrus šio įstatymo 9 straipsnio 4 dalyje nurodytus atvejus ir atvejus, kai tais pačiais kalendoriniais metais elektroninių pinigų turėtojo prašymu išperkama 500 eurų arba ją atitinkanti suma užsienio valiuta ar didesnė suma grynaisiais pinigais;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
-
-8) loterijų atvejais, kai piniginė vertė, skirta loterijos bilietams pirkti bei neatsiimtų laimėjimų sumoms kaupti, laikoma elektroniniu būdu, o didžiausia saugoma piniginė vertė neviršija 1 000 eurų ir negali būti pildoma ar kitaip finansuojama anoniminėmis lėšomis bei negali būti naudojama kitiems negu loterijos bilietų pirkimo atsiskaitymams;
-
-9) mokėjimo inicijavimo ir sąskaitos informacijos paslaugų atvejais, kai teikiant šias paslaugas yra prieinami šio įstatymo 10 straipsnio 1 dalies 1 ir 2 punktuose ir 10 straipsnio 2 dalies 1 punkte nurodyti kliento duomenys ir duomenys apie kliento turimą mokėjimo sąskaitą, atidarytą Europos Sąjungos valstybės narės mokėjimo paslaugų teikėjo įstaigoje;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
-
-10) indėlių, priimamų iš fizinių asmenų, atvejais, kai bendrai per kalendorinius metus priimamų indėlių vertei taikoma 30 000 eurų arba ją atitinkančios sumos užsienio valiuta riba ir sukaupta indėlio, palūkanų ar kita mokėtina suma yra grąžinama tik į kliento kredito, mokėjimo ar elektroninių pinigų įstaigoje turimą sąskaitą, iš kurios buvo pervedamos lėšos indėliui laikyti, kaip nurodyta šio straipsnio 2 dalies 2 punkte;
-Straipsnio punkto pakeitimai:
-[Nr. XIV-831](../../pakeitimai/2021/XIV-831.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27723
-
-11) sutelktinio finansavimo paslaugų ir tarpusavio skolinimo paslaugų teikimo atvejais, kai bendra kliento per kalendorinius metus vienoje sutelktinio finansavimo platformoje arba vienoje tarpusavio skolinimo platformoje investuojama suma neviršija 30 000 eurų arba ją atitinkančios sumos užsienio valiuta ir sukaupta palūkanų ar kita mokėtina suma grąžinama tik į kliento kredito, mokėjimo ar elektroninių pinigų įstaigoje turimą sąskaitą, iš kurios buvo pervedamos lėšos, kaip nurodyta šio straipsnio 2 dalies 2 punkte;
-Papildyta straipsnio punktu:
-[Nr. XIV-831](../../pakeitimai/2021/XIV-831.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27723
-
-12) elektroninių pinigų išleidimo atvejais, kai per kalendorinius metus išleistų elektroninių pinigų bendrai vertei taikoma 1 000 eurų arba ją atitinkančios sumos užsienio valiuta riba, o elektroninių pinigų leidimo apribojimas taikomas išimtinai tik elektroninės prekybos platformų – interneto svetainių, mobiliųjų įrenginių programų ir kitų taikomųjų programų, skirtų elektroninei prekybai tarp jose registruotų vartotojų vykdyti, – vartotojų tarpusavio ir kitiems atsiskaitymams, susijusiems su vartotojų tarpusavio prekyba elektroninės prekybos platformoje, ir sukauptų lėšų pervedimas galimas tik į kliento kredito, mokėjimo ar elektroninių pinigų įstaigoje turimą sąskaitą, kai kredito, mokėjimo ar elektroninių pinigų įstaiga yra registruota Europos Sąjungos valstybėje narėje arba trečiojoje valstybėje, nustačiusioje šio įstatymo reikalavimams lygiaverčius reikalavimus, ir kompetentingos institucijos prižiūri, kaip ji šių reikalavimų laikosi, išskyrus atvejus, kai tais pačiais kalendoriniais metais elektroninių pinigų turėtojo prašymu išperkama 500 eurų arba ją atitinkanti suma užsienio valiuta ar didesnė suma grynaisiais pinigais. Elektroninės prekybos platforma šiuo atveju suprantama kaip technologinis sprendinys elektroninei prekybai tarp tos platformos registruotų vartotojų vykdyti.
-Papildyta straipsnio punktu:
-[Nr. XIV-831](../../pakeitimai/2021/XIV-831.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27723
-Straipsnio punkto pakeitimai:
-[Nr. XIV-2543](../../pakeitimai/2024/XIV-2543.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07537
-
-2. Taikydami supaprastintą kliento tapatybės nustatymą, išskyrus šio straipsnio 3 dalyje nustatytą atvejį, finansų įstaigos ir kiti įpareigotieji subjektai, nustatydami kliento ir naudos gavėjo tapatybę, gali nukrypti nuo šio įstatymo 9 straipsnio 12, 13, 14 dalyse, 10 straipsnyje, 11 straipsnio 3 dalyje ir 12 straipsnyje nurodytų nuostatų ir privalo tik:
-
-1) gauti šio įstatymo 10 straipsnio 1 dalies 1, 2, 3 punktuose ir 10 straipsnio 2 dalies 1, 2, 3 punktuose nurodytus duomenis;
-
-2) užtikrinti, kad pirmasis kliento mokėjimas būtų atliekamas iš kredito, mokėjimo ar elektroninių pinigų įstaigoje turimos sąskaitos, kai kredito, mokėjimo ar elektroninių pinigų įstaiga yra registruota Europos Sąjungos valstybėje narėje arba trečiojoje valstybėje, nustačiusioje šio įstatymo reikalavimams lygiaverčius reikalavimus, ir kompetentingos institucijos prižiūri, kaip ji šių reikalavimų laikosi.
-Straipsnio punkto pakeitimai:
-[Nr. XIV-831](../../pakeitimai/2021/XIV-831.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27723
-
-Straipsnio dalies pakeitimai:
-[Nr. XIII-1440](../../pakeitimai/2018/XIII-1440.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11752
-[Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
-
-3. Taikydami supaprastintą kliento tapatybės nustatymą šio straipsnio 1 dalies 2 ir 12 punktuose nustatytais atvejais, finansų įstaigos ir kiti įpareigotieji subjektai, nustatydami kliento ir naudos gavėjo tapatybę, gali nukrypti nuo šio įstatymo 10 ir 12 straipsnių nuostatų ir privalo gauti tik šio įstatymo 10 straipsnio 1 dalies 1, 2, 3 punktuose ir 10 straipsnio 2 dalies 1, 2, 3 punktuose nurodytus duomenis.
-Papildyta straipsnio dalimi:
-[Nr. XIII-1440](../../pakeitimai/2018/XIII-1440.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11752
-Straipsnio dalies pakeitimai:
-[Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
-[Nr. XIV-831](../../pakeitimai/2021/XIV-831.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27723
-
-4. Netenka galios 2020-01-10.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
-Straipsnio dalies numeracijos pakeitimas:
-[Nr. XIII-1440](../../pakeitimai/2018/XIII-1440.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11752
-
-5. Supaprastintas kliento tapatybės nustatymas gali būti atliekamas tik tada, kai atliekant arba atlikus supaprastintą kliento tapatybės nustatymą yra vykdoma kliento dalykinių santykių stebėsena ir yra galimybė nustatyti įtartinas pinigines operacijas ir sandorius. Ši nuostata netaikoma pensijų fondų, veikiančių pagal Lietuvos Respublikos pensijų kaupimo įstatymą, klientams.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
-Straipsnio dalies numeracijos pakeitimas:
-[Nr. XIII-1440](../../pakeitimai/2018/XIII-1440.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11752
-
-6. Netenka galios 2020-01-10.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
-Straipsnio dalies numeracijos pakeitimas:
-[Nr. XIII-1440](../../pakeitimai/2018/XIII-1440.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11752
-
-7. Supaprastintas kliento tapatybės nustatymas negalimas, jeigu yra šio įstatymo 14 straipsnyje nurodytos aplinkybės, kai būtina atlikti sustiprintą kliento tapatybės nustatymą. Ši nuostata netaikoma pensijų fondų, veikiančių pagal Lietuvos Respublikos pensijų kaupimo įstatymą, klientams, valstybės ir savivaldybių institucijoms ir įstaigoms, Lietuvos bankui.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
-[Nr. XIV-291](../../pakeitimai/2021/XIV-291.md), 2021-05-13, paskelbta TAR 2021-05-27, i. k. 2021-11759
-Straipsnio dalies numeracijos pakeitimas:
-[Nr. XIII-1440](../../pakeitimai/2018/XIII-1440.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11752
+7. Supaprastintas kliento tapatybės nustatymas negalimas, jeigu yra šio įstatymo 14 straipsnio 1 dalyje nurodytos aplinkybės, kai būtina atlikti sustiprintą kliento tapatybės nustatymą ir (arba) finansų įstaiga ar kitas įpareigotasis subjektas nustato didesnės pinigų plovimo ir (ar) teroristų finansavimo rizikos veiksnius, nurodytus šio įstatymo 14 straipsnio 10 dalyje. Ši nuostata netaikoma pensijų fondų, veikiančių pagal Lietuvos Respublikos pensijų kaupimo įstatymą, klientams, valstybės ir savivaldybių institucijoms ir įstaigoms, Lietuvos bankui.
 
 8. Jeigu vykdant nuolatinę kliento dalykinių santykių stebėseną nustatoma, kad pinigų plovimo ir (ar) teroristų finansavimo rizika nebėra maža, finansų įstaigos ir kiti įpareigotieji subjektai privalo imtis šio įstatymo 9 straipsnyje nustatytų priemonių ir nustatyti bei patikrinti ir kliento, ir naudos gavėjo tapatybę.
-Straipsnio dalies numeracijos pakeitimas:
-[Nr. XIII-1440](../../pakeitimai/2018/XIII-1440.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11752
+
+Straipsnio pakeitimai:
+[Nr. XV-326](../../pakeitimai/2025/XV-326.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12014
 
 151 straipsnis. Keitimasis informacija tarp finansų įstaigų
 
@@ -1401,13 +1388,19 @@ Straipsnio dalies pakeitimai:
 [Nr. XIV-291](../../pakeitimai/2021/XIV-291.md), 2021-05-13, paskelbta TAR 2021-05-27, i. k. 2021-11759
 [Nr. XIV-2543](../../pakeitimai/2024/XIV-2543.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07537
 
+8. Finansų įstaigos, nurodytos Reglamento (ES) 2024/1620 77 straipsnyje, privalo mokėti metinį priežiūros mokestį Kovos su pinigų plovimu ir teroristų finansavimu institucijai. Už praleistą metinio priežiūros mokesčio sumokėjimo terminą finansų įstaigos privalo mokėti delspinigius – 0,05 procento nuo nesumokėtos sumos už kiekvieną dieną. Delspinigių sumokėjimas neatleidžia nuo pareigos sumokėti visą uždelstą sumą. Nesumokėtas metinis priežiūros mokestis ir delspinigiai Kovos su pinigų plovimu ir teroristų finansavimu institucijos sprendimu gali būti išieškomi Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka.
+Papildyta straipsnio dalimi:
+[Nr. XV-326](../../pakeitimai/2025/XV-326.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12014
+
 23 straipsnis. Finansinių nusikaltimų tyrimo tarnybai pateiktos informacijos apsauga
 
 1. Šiame įstatyme nurodyta informacija, kurią gauna Finansinių nusikaltimų tyrimo tarnyba, negali būti skelbiama ar perduodama kitoms valstybės valdymo, kontrolės ar teisėsaugos institucijoms, kitiems asmenims, išskyrus šiame ir kituose įstatymuose nustatytus atvejus.
 
 2. Asmenys, pažeidę šiame įstatyme nurodytos informacijos saugojimo ir naudojimo tvarką, atsako įstatymų nustatyta tvarka.
 
-3. Šio įstatymo 4 straipsnio 1–8 dalyse nurodytoms institucijoms, jų darbuotojams, finansų įstaigoms ir jų darbuotojams, kitiems įpareigotiesiems subjektams ir jų darbuotojams draudžiama pranešti klientui ar kitiems asmenims, kad informacija apie kliento atliekamas pinigines operacijas arba sudaromus sandorius ar bet kokia kita informacija pateikta Finansinių nusikaltimų tyrimo tarnybai arba kitai priežiūros institucijai. Šioje dalyje nustatytas draudimas netaikomas notarams, notaro atstovams ar asmenis, turintiems teisę atlikti notarinius veiksmus, advokatams ir advokatų padėjėjams ir antstoliams ar antstolio atstovams, kai jie siekia įtikinti klientą neužsiimti neteisėta veikla.
+3. Šio įstatymo 4 straipsnio 1–8 dalyse nurodytoms institucijoms, išskyrus Kovos su pinigų plovimu ir teroristų finansavimu instituciją, jų darbuotojams, finansų įstaigoms ir jų darbuotojams, kitiems įpareigotiesiems subjektams ir jų darbuotojams draudžiama pranešti klientui ar kitiems asmenims, kad informacija apie kliento atliekamas pinigines operacijas arba sudaromus sandorius ar bet kokia kita informacija pateikta Finansinių nusikaltimų tyrimo tarnybai arba kitai priežiūros institucijai. Šioje dalyje nustatytas draudimas netaikomas notarams, notaro atstovams ar asmenims, turintiems teisę atlikti notarinius veiksmus, advokatams ir advokatų padėjėjams ir antstoliams ar antstolio atstovams, kai jie siekia įtikinti klientą neužsiimti neteisėta veikla.
+Straipsnio dalies pakeitimai:
+[Nr. XV-326](../../pakeitimai/2025/XV-326.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12014
 
 4. Jeigu Finansinių nusikaltimų tyrimo tarnyba nenurodo kitaip, šio straipsnio 1 dalyje nustatytas draudimas nedraudžia:
 
@@ -1609,7 +1602,9 @@ RIZIKOS VERTINIMAS
 Papildyta straipsnio punktu:
 [Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
 
-3. Į Nacionalinio pinigų plovimo ir teroristų finansavimo rizikos vertinimo rezultatus privalo atsižvelgti šio įstatymo 4 straipsnio 1–9 dalyse nurodytos institucijos, rengdamos finansų įstaigoms ir kitiems įpareigotiesiems subjektams skirtus nurodymus, kuriais siekiama užkirsti kelią pinigų plovimui ir (ar) teroristų finansavimui.
+3. Į Nacionalinio pinigų plovimo ir teroristų finansavimo rizikos vertinimo rezultatus privalo atsižvelgti šio įstatymo 4 straipsnio 1–9 dalyse nurodytos institucijos, išskyrus Kovos su pinigų plovimu ir teroristų finansavimu instituciją, rengdamos finansų įstaigoms ir kitiems įpareigotiesiems subjektams skirtus nurodymus, kuriais siekiama užkirsti kelią pinigų plovimui ir (ar) teroristų finansavimui.
+Straipsnio dalies pakeitimai:
+[Nr. XV-326](../../pakeitimai/2025/XV-326.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12014
 
 4. Nacionalinio pinigų plovimo ir teroristų finansavimo rizikos vertinimo rezultatai išdėstomi ataskaitoje, kurioje nurodoma:
 
@@ -1628,9 +1623,10 @@ Papildyta straipsnio dalimi:
 
 1. Atliekant Nacionalinį pinigų plovimo ir teroristų finansavimo rizikos vertinimą, Finansinių nusikaltimų tyrimo tarnyba yra koordinuojanti institucija.
 
-2. Nacionaliniame pinigų plovimo ir teroristų finansavimo rizikos vertinime dalyvauja visos šio įstatymo 4 straipsnio 1–8 dalyse nurodytos institucijos ir pagal poreikį gali būti pasitelkiamos kitos valstybės ar užsienio valstybės institucijos, įstaigos, organizacijos, ekspertai, specialistai ir kiti asmenys.
+2. Nacionaliniame pinigų plovimo ir teroristų finansavimo rizikos vertinime dalyvauja visos šio įstatymo 4 straipsnio 1–8 dalyse nurodytos institucijos, išskyrus Kovos su pinigų plovimu ir teroristų finansavimu instituciją, ir pagal poreikį gali būti pasitelkiamos kitos valstybės ar užsienio valstybės institucijos, įstaigos, organizacijos, ekspertai, specialistai ir kiti asmenys.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
+[Nr. XV-326](../../pakeitimai/2025/XV-326.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12014
 
 28 straipsnis. Nacionalinio pinigų plovimo ir teroristų finansavimo rizikos vertinimo atlikimo tvarka
 
@@ -1638,13 +1634,18 @@ Straipsnio dalies pakeitimai:
 
 2. Nacionalinio pinigų plovimo ir teroristų finansavimo rizikos vertinimo metodologiją parengia ir tvirtina Finansinių nusikaltimų tyrimo tarnyba.
 
-3. Nacionalinis pinigų plovimo ir teroristų finansavimo rizikos vertinimas atliekamas prieš tai šio įstatymo 4 straipsnio 1–8 dalyse nurodytoms institucijoms atlikus pinigų plovimo ir (ar) teroristų finansavimo rizikos atskiruose sektoriuose vertinimus.
+3. Nacionalinis pinigų plovimo ir teroristų finansavimo rizikos vertinimas atliekamas prieš tai šio įstatymo 4 straipsnio 1–8 dalyse nurodytoms institucijoms, išskyrus Kovos su pinigų plovimu ir teroristų finansavimu instituciją, atlikus pinigų plovimo ir (ar) teroristų finansavimo rizikos atskiruose sektoriuose vertinimus.
+Straipsnio dalies pakeitimai:
+[Nr. XV-326](../../pakeitimai/2025/XV-326.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12014
 
-4. Šio įstatymo 4 straipsnio 1–8 dalyse nurodytos institucijos sektoriaus pinigų plovimo ir (ar) teroristų finansavimo rizikos vertinimą atlieka per 8 mėnesius nuo Finansinių nusikaltimų tyrimo tarnybos pranešimo apie numatomą nacionalinį pinigų plovimo ir teroristų finansavimo rizikos vertinimą.
+4. Šio įstatymo 4 straipsnio 1–8 dalyse nurodytos institucijos, išskyrus Kovos su pinigų plovimu ir teroristų finansavimu instituciją, sektoriaus pinigų plovimo ir (ar) teroristų finansavimo rizikos vertinimą atlieka per 8 mėnesius nuo Finansinių nusikaltimų tyrimo tarnybos pranešimo apie numatomą nacionalinį pinigų plovimo ir teroristų finansavimo rizikos vertinimą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-326](../../pakeitimai/2025/XV-326.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12014
 
-5. Šio įstatymo 4 straipsnio 1–8 dalyse nurodytos institucijos šio straipsnio 3 dalyje nurodytu tikslu kaupia išsamią statistinę informaciją, susijusią su sektoriaus dydžiu ir svarba, įskaitant kiekvieno sektoriaus subjektų ir asmenų skaičių bei reikšmę ekonomikai; patikrinimų (įskaitant patikrinimų, prižiūrimų finansų įstaigų ir kitų įpareigotųjų subjektų, patalpose skaičių ir patikrinimų ne patalpose skaičių) ir už šio įstatymo pažeidimus taikytų poveikio priemonių skaičių per metus; žmogiškuosius ir finansinius išteklius, skirtus pinigų plovimo ir (ar) teroristų finansavimo prevencijai.
+5. Šio įstatymo 4 straipsnio 1–8 dalyse nurodytos institucijos, išskyrus Kovos su pinigų plovimu ir teroristų finansavimu instituciją, šio straipsnio 3 dalyje nurodytu tikslu kaupia išsamią statistinę informaciją, susijusią su sektoriaus dydžiu ir svarba, įskaitant kiekvieno sektoriaus subjektų ir asmenų skaičių bei reikšmę ekonomikai; patikrinimų (įskaitant patikrinimų, prižiūrimų finansų įstaigų ir kitų įpareigotųjų subjektų, patalpose skaičių ir patikrinimų ne patalpose skaičių) ir už šio įstatymo pažeidimus taikytų poveikio priemonių skaičių per metus; žmogiškuosius ir finansinius išteklius, skirtus pinigų plovimo ir (ar) teroristų finansavimo prevencijai.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
+[Nr. XV-326](../../pakeitimai/2025/XV-326.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12014
 
 6. Finansinių nusikaltimų tyrimo tarnyba kaupia šią statistinę informaciją:
 
@@ -1701,7 +1702,9 @@ Straipsnio punkto pakeitimai:
 
 1) Europos Komisijos ir nacionalinio pinigų plovimo ir teroristų finansavimo rizikos vertinimo rezultatus, nebent nacionalinio pinigų plovimo ir teroristų finansavimo rizikos vertinimo metu nusprendžiama nesilaikyti tam tikrų Europos Komisijos rekomendacijų;
 
-2) šio įstatymo 4 straipsnio 1–9 dalyse nurodytų institucijų patvirtintus nurodymus;
+2) šio įstatymo 4 straipsnio 1–9 dalyse nurodytų institucijų, išskyrus Kovos su pinigų plovimu ir teroristų finansavimu instituciją, patvirtintus nurodymus;
+Straipsnio punkto pakeitimai:
+[Nr. XV-326](../../pakeitimai/2025/XV-326.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12014
 
 3) Europos priežiūros institucijų išleistus dokumentus pinigų plovimo ir (ar) teroristų finansavimo prevencijos klausimais.
 
@@ -1712,7 +1715,9 @@ Straipsnio dalies pakeitimai:
 
 5. Finansų įstaigų ir kitų įpareigotųjų subjektų vidaus kontrolės procedūras tvirtina vyresnysis vadovas arba finansų įstaigos ir kitų įpareigotųjų subjektų valdymo organas, tvirtinantis panašaus pobūdžio vidaus kontrolės procedūras (valdyba, tarnybos vadovas ar pan.).
 
-6. Šio įstatymo 4 straipsnio 1–9 dalyse nurodytos institucijos bei finansų įstaigos ir kiti įpareigotieji subjektai periodiškai ar įvykus svarbiems finansų įstaigų ir kitų įpareigotųjų subjektų valdymo ir veiklos įvykiams ar pokyčiams vykdo vidaus kontrolės procedūrų įgyvendinimo bei pakankamumo stebėseną ir prireikus nurodo griežtinti, griežtina finansų įstaigų ir kitų įpareigotųjų subjektų taikomas vidaus kontrolės procedūras.
+6. Šio įstatymo 4 straipsnio 1–9 dalyse nurodytos institucijos, išskyrus Kovos su pinigų plovimu ir teroristų finansavimu instituciją, bei finansų įstaigos ir kiti įpareigotieji subjektai periodiškai ar įvykus svarbiems finansų įstaigų ir kitų įpareigotųjų subjektų valdymo ir veiklos įvykiams ar pokyčiams vykdo vidaus kontrolės procedūrų įgyvendinimo bei pakankamumo stebėseną ir prireikus nurodo griežtinti, griežtina finansų įstaigų ir kitų įpareigotųjų subjektų taikomas vidaus kontrolės procedūras.
+Straipsnio dalies pakeitimai:
+[Nr. XV-326](../../pakeitimai/2025/XV-326.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12014
 
 7. Finansų įstaigų ir kitų įpareigotųjų subjektų rizikos, susijusios su pinigų plovimu ir (arba) teroristų finansavimu, valdymas turi būti neatskiriama bendros rizikos valdymo sistemos dalis. Finansų įstaigos ir kiti įpareigotieji subjektai, atsižvelgdami į savo veiklos mastą ir pobūdį, turi įdiegti procedūras ir sistemas, skirtas pinigų plovimo ir (ar) teroristų finansavimo rizikai nustatyti, vertinti bei valdyti, ir veiksmingas šios rizikos mažinimo priemones.
 
@@ -1797,6 +1802,15 @@ Straipsnio dalies pakeitimai:
 5. Priežiūros institucijų reikalavimai, atliekant šio straipsnio 1 dalyje, išskyrus šio straipsnio 1 dalies 3 punktą, nurodytus veiksmus, yra privalomi. Už šių reikalavimų nevykdymą taikomos šiame įstatyme nustatytos poveikio priemonės.
 
 6. Šio straipsnio 1 dalyje, išskyrus 1 dalies 3 punktą, nustatytoms teisėms įgyvendinti priežiūros institucija gali pasitelkti policijos pareigūnus.
+
+321 straipsnis. Kovos su pinigų plovimu ir teroristų finansavimu institucijos rengiami patikrinimai
+
+1. Kovos su pinigų plovimu ir teroristų finansavimu institucijai priėmus sprendimą dėl patikrinimo vietoje, Reglamento (ES) 2024/1620 19 straipsnyje numatytais atvejais Kovos su pinigų plovimu ir teroristų finansavimu institucijos įgaliotas atstovas pateikia pirmosios instancijos administraciniam teismui prašymą dėl teismo leidimo atlikti patikrinimą vietoje išdavimo. Prašyme turi būti nurodytas tikrintino fizinio asmens (fizinių asmenų) vardas ir pavardė (vardai ir pavardės), statinio ir (ar) patalpų adresas, patikrinimo tikslai ir apimtis ir numatomi tyrimo veiksmai.
+
+2. Prašymą dėl teismo leidimo atlikti patikrinimą vietoje išdavimo rašytinio proceso tvarka, išskyrus atvejus, kai teismas nusprendžia prašymą nagrinėti žodinio proceso tvarka, nagrinėja pirmosios instancijos administracinis teismas ir priima motyvuotą nutartį prašymą patenkinti arba atmesti. Prašymas dėl teismo leidimo atlikti patikrinimą vietoje turi būti išnagrinėtas ir priimta nutartis ne vėliau kaip per 72 valandas nuo prašymo pateikimo momento. Jeigu Kovos su pinigų plovimu ir teroristų finansavimu institucija nesutinka su pirmosios instancijos administracinio teismo nutartimi atmesti prašymą, ji turi teisę per 7 dienas nuo nutarties, kuria atmestas jos prašymas dėl teismo leidimo atlikti patikrinimą vietoje, priėmimo šią nutartį apskųsti Lietuvos vyriausiajam administraciniam teismui. Lietuvos vyriausiasis administracinis teismas turi išnagrinėti skundą dėl pirmosios instancijos administracinio teismo nutarties ne vėliau kaip per 7 dienas. Kovos su pinigų plovimu ir teroristų finansavimu institucijos atstovas turi teisę dalyvauti nagrinėjant skundą. Teismai, nagrinėdami prašymus ir skundus dėl teismo leidimo atlikti patikrinimą vietoje išdavimo, privalo užtikrinti pateiktos informacijos ir planuojamų veiksmų slaptumą.
+
+Papildyta straipsniu:
+[Nr. XV-326](../../pakeitimai/2025/XV-326.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12014
 
 33 straipsnis. Patikrinimo tvarka ir patikrinimo metu surinktos informacijos vertinimas
 
@@ -2000,9 +2014,10 @@ Priežiūros institucija, svarstydama, ar taikyti šiame įstatyme nustatytas po
 
 2. Lietuvos bankas ir Finansinių nusikaltimų tyrimo tarnyba turi teisę finansų įstaigos dalyviui ar valdymo organo nariui už finansų įstaigos padarytus šio įstatymo pažeidimus, kai finansų įstaiga sistemingai pažeidžia šį įstatymą arba padaro vieną šiurkštų šio įstatymo pažeidimą, arba šį įstatymą pažeidžia pakartotinai per vienus metus nuo poveikio priemonės už šio įstatymo pažeidimą paskyrimo, skirti baudą nuo 2 000 iki 5 100 000 eurų.
 
-3. Jeigu finansų įstaiga ar užsienio finansų įstaigos filialas yra patronuojančioji įstaiga arba priklauso patronuojančiajai grupės įstaigai ir rengia konsoliduotąsias finansines ataskaitas Lietuvos Respublikos įmonių grupių konsoliduotosios atskaitomybės įstatymo nustatyta tvarka, bendrosios metinės pajamos, pagal kurias nustatomas skiriamos baudos dydis, yra bendrosios metinės pajamos arba atitinkamos rūšies pajamos pagal apskaitą reglamentuojančius teisės aktus, remiantis naujausiomis turimomis konsoliduotosiomis finansinėmis ataskaitomis, patvirtintomis pagrindinės patronuojančiosios įstaigos valdymo organo.
+3. Jeigu finansų įstaiga ar užsienio finansų įstaigos filialas yra patronuojančioji įstaiga arba priklauso patronuojančiajai grupės įstaigai ir rengia konsoliduotąsias finansines ataskaitas Įmonių ir įmonių grupių atskaitomybės įstatymo nustatyta tvarka, bendrosios metinės pajamos, pagal kurias nustatomas skiriamos baudos dydis, yra bendrosios metinės pajamos arba atitinkamos rūšies pajamos pagal apskaitą reglamentuojančius teisės aktus, remiantis naujausiomis turimomis konsoliduotosiomis finansinėmis ataskaitomis, patvirtintomis pagrindinės patronuojančiosios įstaigos valdymo organo.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2543](../../pakeitimai/2024/XIV-2543.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07537
+[Nr. XV-326](../../pakeitimai/2025/XV-326.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12014
 
 40 straipsnis. Baudos kitiems įpareigotiesiems subjektams
 
@@ -2024,9 +2039,10 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2543](../../pakeitimai/2024/XIV-2543.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07537
 
-3. Jeigu kiti įpareigotieji subjektai yra patronuojančioji įmonė arba priklauso patronuojančiajai grupės įmonei ir rengia konsoliduotąsias finansines ataskaitas Įmonių grupių konsoliduotosios atskaitomybės įstatymo nustatyta tvarka, bendrosios metinės pajamos, pagal kurias nustatomas skiriamos baudos dydis, yra bendrosios metinės pajamos arba atitinkamos rūšies pajamos pagal apskaitą reglamentuojančius teisės aktus, remiantis naujausiomis turimomis konsoliduotosiomis finansinėmis ataskaitomis, patvirtintomis pagrindinės patronuojančiosios įstaigos valdymo organo.
+3. Jeigu kiti įpareigotieji subjektai yra patronuojančioji įmonė arba priklauso patronuojančiajai grupės įmonei ir rengia konsoliduotąsias finansines ataskaitas Įmonių ir įmonių grupių atskaitomybės įstatymo nustatyta tvarka, bendrosios metinės pajamos, pagal kurias nustatomas skiriamos baudos dydis, yra bendrosios metinės pajamos arba atitinkamos rūšies pajamos pagal apskaitą reglamentuojančius teisės aktus, remiantis naujausiomis turimomis konsoliduotosiomis finansinėmis ataskaitomis, patvirtintomis pagrindinės patronuojančiosios įstaigos valdymo organo.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2543](../../pakeitimai/2024/XIV-2543.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07537
+[Nr. XV-326](../../pakeitimai/2025/XV-326.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12014
 
 41 straipsnis. Informacijos apie taikytas poveikio priemones viešinimas
 
@@ -2044,7 +2060,9 @@ Straipsnio dalies pakeitimai:
 
 2. Jeigu yra motyvuotas asmens prašymas, priežiūros institucija turi teisę baudos ar jos dalies mokėjimą atidėti iki šešių mėnesių, jeigu asmuo negali laiku sumokėti baudos dėl objektyvių priežasčių.
 
-3. Priežiūros institucijos sprendimas skirti baudą yra vykdomasis dokumentas, vykdomas Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka. Priežiūros institucijos sprendimas gali būti pateikiamas vykdyti ne vėliau kaip per 3 metus nuo jo priėmimo dienos ar teismo sprendimo, kuriuo atmestas skundas, įsiteisėjimo dienos.
+3. Priežiūros institucijos sprendimas skirti baudą yra vykdomasis dokumentas, vykdomas Civilinio proceso kodekso nustatyta tvarka. Priežiūros institucijos sprendimas gali būti pateikiamas vykdyti ne vėliau kaip per 3 metus nuo jo priėmimo dienos ar teismo sprendimo, kuriuo atmestas skundas, įsiteisėjimo dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-326](../../pakeitimai/2025/XV-326.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12014
 
 43 straipsnis. Finansų įstaigų ar kitų įpareigotųjų subjektų valdybos nario (narių), administracijos vadovo (vadovų), vyresniojo vadovo, užsienio finansų įstaigų ar kitų įpareigotųjų subjektų filialų vadovo (vadovų) nušalinimas nuo pareigų
 
@@ -2240,6 +2258,10 @@ Punkto pakeitimai:
 7. 2023 m. gegužės 31 d. Europos Parlamento ir Tarybos reglamentas (ES) 2023/1113 dėl informacijos, teikiamos pervedant lėšas ir tam tikrą kriptoturtą, kuriuo iš dalies keičiama Direktyva (ES) 2015/849.
 Papildyta straipsnio dalimi:
 [Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
+
+8. 2024 m. gegužės 31 d. Europos Parlamento ir Tarybos reglamentas (ES) 2024/1620, kuriuo įsteigiama Kovos su pinigų plovimu ir teroristų finansavimu institucija ir iš dalies keičiami reglamentai (ES) Nr. 1093/2010, (ES) Nr. 1094/2010 ir (ES) Nr. 1095/2010.
+Papildyta punktu:
+[Nr. XV-326](../../pakeitimai/2025/XV-326.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12014
 
 Priedo pakeitimai:
 [Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
@@ -2468,3 +2490,8 @@ Lietuvos Respublikos pinigų plovimo ir teroristų finansavimo prevencijos įsta
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-186](../../pakeitimai/2025/XV-186.md), 2025-05-08, paskelbta TAR 2025-05-15, i. k. 2025-08682
 Lietuvos Respublikos pinigų plovimo ir teroristų finansavimo prevencijos įstatymo Nr. VIII-275 2, 4, 7, 9, 14, 19, 20, 22, 25, 29, 36, 49, 51 straipsnių, priedo pakeitimo, Įstatymo papildymo 36-1 straipsniu ir 25-1, 25-3 straipsnių pripažinimo netekusiais galios įstatymo Nr. XIV-2883 18 straipsnio pakeitimo įstatymas
+
+21.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-326](../../pakeitimai/2025/XV-326.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12014
+Lietuvos Respublikos pinigų plovimo ir teroristų finansavimo prevencijos įstatymo Nr. VIII-275 2, 4, 5, 6, 7, 8, 9, 10, 15, 22, 23, 26, 27, 28, 29, 39, 40, 42 straipsnių ir priedo pakeitimo ir Įstatymo papildymo 32-1 straipsniu įstatymas
