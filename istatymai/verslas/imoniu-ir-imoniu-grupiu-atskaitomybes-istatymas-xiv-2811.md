@@ -14,7 +14,9 @@ BENDROSIOS NUOSTATOS
 
 1. Šio įstatymo tikslas – reglamentuoti įmonių atskaitomybę ir įmonių grupių konsoliduotąją atskaitomybę, siekiant įmonių ir įmonių grupių (toliau kartu – įmonės (įmonių grupės)) veiklą teisingai atskleidžiančių ataskaitų ir konsoliduotųjų ataskaitų (toliau kartu – (konsoliduotosios) ataskaitos), leidžiančių esamiems ir potencialiems investuotojams bei kitiems (konsoliduotųjų) ataskaitų vartotojams priimti pagrįstus ekonominius sprendimus.
 
-2. Šis įstatymas nustato įmonių (įmonių grupių) Juridinių asmenų registro tvarkytojui teikiamų ir įmonių interneto svetainėse skelbiamų (konsoliduotųjų) ataskaitų ir (arba) jų rinkinių sudėties, juose teikiamos informacijos reikalavimus, (konsoliduotųjų) ataskaitų parengimo, pateikimo ir paskelbimo tvarką, (konsoliduotųjų) ataskaitų kokybės užtikrinimo reikalavimus ir atsakomybę.
+2. Šis įstatymas nustato įmonių (įmonių grupių) Juridinių asmenų registro duomenų tvarkytojui teikiamų ir įmonių interneto svetainėse skelbiamų (konsoliduotųjų) ataskaitų ir (arba) jų rinkinių sudėties, juose teikiamos informacijos reikalavimus, (konsoliduotųjų) ataskaitų parengimo, pateikimo ir paskelbimo tvarką, (konsoliduotųjų) ataskaitų kokybės užtikrinimo reikalavimus ir atsakomybę.
+Straipsnio dalies pakeitimai:
+[Nr. XV-335](../../pakeitimai/2025/XV-335.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11995
 
 3. Šiuo įstatymu įgyvendinami šio įstatymo priede nurodyti Europos Sąjungos teisės aktai.
 
@@ -32,7 +34,9 @@ BENDROSIOS NUOSTATOS
 
 1) akcinėms bendrovėms, uždarosioms akcinėms bendrovėms;
 
-2) tikrosioms ūkinėms bendrijoms ir komanditinėms ūkinėms bendrijoms, kurių visi tikrieji nariai yra akcinės bendrovės ar uždarosios akcinės bendrovės;
+2) tikrosioms ūkinėms bendrijoms ir komanditinėms ūkinėms bendrijoms, kurių visi tikrieji nariai yra akcinės bendrovės ar uždarosios akcinės bendrovės arba kurios veikia kaip investicinės bendrovės;
+Straipsnio punkto pakeitimai:
+[Nr. XV-335](../../pakeitimai/2025/XV-335.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11995
 
 3) valstybės įmonėms ir savivaldybės įmonėms tiek, kiek susijusios su (konsoliduotojoje) vadovybės ataskaitoje pateikiama informacija tvarumo klausimais;
 
@@ -48,7 +52,9 @@ BENDROSIOS NUOSTATOS
 
 6. Jeigu kituose valstybės ir savivaldybių įmonių, bankų, kitų kredito ir finansų įstaigų, reguliuojamos rinkos operatoriaus, Centrinio vertybinių popierių depozitoriumo, draudimo įmonių ir perdraudimo įmonių veiklą reglamentuojančiuose įstatymuose nustatyta papildomų, negu nustatyti šiame įstatyme, reikalavimų dėl finansinių ataskaitų ir konsoliduotųjų finansinių ataskaitų (toliau kartu – (konsoliduotosios) finansinės ataskaitos), (konsoliduotosios) vadovybės ataskaitos, (konsoliduotosios) mokėjimų valdžios institucijoms ataskaitos, pelno mokesčio informacijos ataskaitos, taikomi kituose įstatymuose nustatyti reikalavimai tiek, kiek tai neprieštarauja šiam įstatymui.
 
-7. Kai įmonė savo nuožiūra pasirenka rengti šiame įstatyme nustatytas finansines ataskaitas, vadovybės ataskaitą, informaciją tvarumo klausimais, mokėjimų valdžios institucijoms ataskaitą, pelno mokesčio informacijos ataskaitą, įmonių grupė – konsoliduotąsias finansines ataskaitas, konsoliduotąją vadovybės ataskaitą, kurioje gali būti pateikiama ir informacija tvarumo klausimais, konsoliduotąją mokėjimų valdžios institucijoms ataskaitą, kurių šis įstatymas neįpareigoja jų rengti, šiame įstatyme nustatytus šioms (konsoliduotosioms) ataskaitoms keliamus reikalavimus dėl (konsoliduotųjų) ataskaitų parengimo, pateikimo Juridinių asmenų registro tvarkytojui, paskelbimo įmonės interneto svetainėje, (konsoliduotųjų) finansinių ataskaitų audito ir (konsoliduotosios) tvarumo atskaitomybės užtikrinimo jos taiko savo nuožiūra.
+7. Kai įmonė savo nuožiūra pasirenka rengti šiame įstatyme nustatytas finansines ataskaitas, vadovybės ataskaitą, informaciją tvarumo klausimais, mokėjimų valdžios institucijoms ataskaitą, pelno mokesčio informacijos ataskaitą, įmonių grupė – konsoliduotąsias finansines ataskaitas, konsoliduotąją vadovybės ataskaitą, kurioje gali būti pateikiama ir informacija tvarumo klausimais, konsoliduotąją mokėjimų valdžios institucijoms ataskaitą, kurių šis įstatymas neįpareigoja jų rengti, šiame įstatyme nustatytus šioms (konsoliduotosioms) ataskaitoms keliamus reikalavimus dėl (konsoliduotųjų) ataskaitų parengimo, pateikimo Juridinių asmenų registro duomenų tvarkytojui, paskelbimo įmonės interneto svetainėje, (konsoliduotųjų) finansinių ataskaitų audito ir (konsoliduotosios) tvarumo atskaitomybės užtikrinimo jos taiko savo nuožiūra.
+Straipsnio dalies pakeitimai:
+[Nr. XV-335](../../pakeitimai/2025/XV-335.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11995
 
 3 straipsnis. Pagrindinės šio įstatymo sąvokos
 
@@ -56,7 +62,9 @@ BENDROSIOS NUOSTATOS
 
 2. Ataskaitos – pagal šį įstatymą įmonių rengiamos finansinės ataskaitos, vadovybės ataskaitos, pelno mokesčio informacijos ataskaitos ir mokėjimų valdžios institucijoms ataskaitos.
 
-3. Ataskaitos prieinamumas visuomenei – galimybė visuomenei susipažinti su trečiųjų valstybių įmonių tvarumo ataskaitomis ir pelno mokesčio informacijos ataskaitomis, kurios yra pateiktos Juridinių asmenų registro tvarkytojui ir paskelbtos įmonės arba filialo interneto svetainėje pagal šio įstatymo reikalavimus.
+3. Ataskaitos prieinamumas visuomenei – galimybė visuomenei susipažinti su trečiųjų valstybių įmonių tvarumo ataskaitomis ir pelno mokesčio informacijos ataskaitomis, kurios yra pateiktos Juridinių asmenų registro duomenų tvarkytojui ir paskelbtos įmonės arba filialo interneto svetainėje pagal šio įstatymo reikalavimus.
+Straipsnio dalies pakeitimai:
+[Nr. XV-335](../../pakeitimai/2025/XV-335.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11995
 
 4. Ataskaitų ir konsoliduotųjų ataskaitų vartotojai (toliau – ataskaitų vartotojai) – subjektai, kuriuos gali dominti ataskaitų ir konsoliduotųjų ataskaitų turinys, – esami ir potencialūs investuotojai, skolintojai ir kiti kreditoriai, įskaitant turto valdytojus, kredito įstaigas, draudimo įmones, taip pat kiti vartotojai, įskaitant įmonės verslo partnerius, profesines sąjungas ir socialinius partnerius, visuomenę ir nevyriausybines organizacijas, valdžios sektorių, analitikus ir akademinės bendruomenės atstovus.
 
@@ -130,9 +138,10 @@ BENDROSIOS NUOSTATOS
 
 35. Šiame įstatyme vartojama sąvoka „pardavimo grynosios pajamos“ suprantama kaip ataskaitiniais finansiniais metais pardavus prekes ir paslaugas uždirbtos įmonių pajamos, iš kurių atimtos grąžintų prekių pardavimo, nukainojimo, nuolaidų sumos. Draudimo įmonių ir perdraudimo įmonių, kredito įstaigų, valdymo įmonių pardavimo grynosios pajamos suprantamos taip, kaip pajamos apibrėžtos tarptautiniuose finansinės atskaitomybės standartuose. Kai taikomos šio įstatymo 26 straipsnio nuostatos dėl trečiųjų valstybių įmonių tvarumo ataskaitų, pardavimo grynosios pajamos suprantamos taip, kaip jos apibrėžtos arba suprantamos teisės aktuose, pagal kuriuos rengiamos trečiųjų valstybių įmonių finansinės ataskaitos.
 
-36. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos 1997 m. Konvencijoje dėl kovos su užsienio pareigūnų papirkimu sudarant tarptautinius verslo sandorius, Lietuvos Respublikos akcinių bendrovių įstatyme, Lietuvos Respublikos draudimo įstatyme, Lietuvos Respublikos finansinių ataskaitų audito ir kitų užtikrinimo paslaugų įstatyme, Lietuvos Respublikos finansinės apskaitos įstatyme, Lietuvos Respublikos moterų ir vyrų lygių galimybių įstatyme, Lietuvos Respublikos vertybinių popierių įstatyme, Lietuvos Respublikos viešojo sektoriaus atskaitomybės įstatyme, Lietuvos finansinės atskaitomybės standartuose, Europos tvarumo atskaitomybės standartuose.
+36. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos arba vartojamos 1997 m. Konvencijoje dėl kovos su užsienio pareigūnų papirkimu sudarant tarptautinius verslo sandorius, Lietuvos Respublikos akcinių bendrovių įstatyme, Lietuvos Respublikos draudimo įstatyme, Lietuvos Respublikos finansinių ataskaitų audito ir kitų užtikrinimo paslaugų įstatyme, Lietuvos Respublikos finansinės apskaitos įstatyme, Lietuvos Respublikos kolektyvinio investavimo subjektų įstatyme, Lietuvos Respublikos moterų ir vyrų lygių galimybių įstatyme, Lietuvos Respublikos ūkinių bendrijų įstatyme, Lietuvos Respublikos vertybinių popierių įstatyme, Lietuvos Respublikos viešojo sektoriaus atskaitomybės įstatyme, Lietuvos finansinės atskaitomybės standartuose, Europos tvarumo atskaitomybės standartuose.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-3012](../../pakeitimai/2024/XIV-3012.md), 2024-10-03, paskelbta TAR 2024-10-10, i. k. 2024-17777
+[Nr. XV-335](../../pakeitimai/2025/XV-335.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11995
 
 II SKYRIUS
 ĮMONIŲ IR ĮMONIŲ GRUPIŲ KATEGORIJOS
@@ -169,7 +178,9 @@ II SKYRIUS
 
 6. Šio straipsnio 1–4 dalyse nurodyta įmonė priskiriama kitai įmonių kategorijai, kai šio straipsnio 1–4 dalyse nurodyti rodikliai paskutinę finansinių metų dieną neviršijami arba pradedami viršyti 2 iš eilės finansinius metus.
 
-7. Ribotos civilinės atsakomybės juridiniai asmenys, finansines ataskaitas rengiantys pagal tarptautinius finansinės atskaitomybės standartus, investicinės bendrovės, mažosios bendrijos, kredito unijos, neribotos civilinės atsakomybės juridiniai asmenys, nurodyti šio įstatymo 2 straipsnio 1 dalies 2 punkte, į šiame straipsnyje nurodytas kategorijas neskirstomi tik dėl šio įstatymo nuostatų dėl finansinių ataskaitų rengimo.
+7. Įmonės, finansines ataskaitas rengiančios pagal tarptautinius finansinės atskaitomybės standartus, investicinės bendrovės, mažosios bendrijos, kredito unijos į šiame straipsnyje nurodytas kategorijas neskirstomos tik dėl šio įstatymo nuostatų dėl finansinių ataskaitų rengimo.
+Straipsnio dalies pakeitimai:
+[Nr. XV-335](../../pakeitimai/2025/XV-335.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11995
 
 5 straipsnis. Įmonių grupių kategorijos
 
@@ -317,7 +328,9 @@ c) nešališka;
 
 1. (Konsoliduotosios) finansinės ataskaitos turi būti rengiamos taip, kad tikrai ir teisingai parodytų įmonės (įmonių grupės) turtą, nuosavą kapitalą, įsipareigojimus, pajamas, sąnaudas ir pinigų srautus, jeigu įmonė (įmonių grupė) rengia pinigų srautų ataskaitą (konsoliduotąją pinigų srautų ataskaitą).
 
-2. Metines (konsoliduotąsias) finansines ataskaitas įmonės (įmonių grupės) parengia pasibaigus jų finansiniams metams pagal finansinių metų ir jų paskutinės dienos duomenis, išskyrus šio įstatymo 15 straipsnio 2 dalyje nurodytus atvejus.
+2. Metines (konsoliduotąsias) finansines ataskaitas įmonės (įmonių grupės) parengia pasibaigus jų finansiniams metams pagal finansinių metų ir jų paskutinės dienos duomenis, išskyrus šio įstatymo 15 straipsnio 2 ir 3 dalyse nurodytus atvejus.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2811](../../pakeitimai/2024/XIV-2811.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12134
 
 3. Tarpines (konsoliduotąsias) finansines ataskaitas įmonės (įmonių grupės) parengia, kai to reikia, arba kitų teisės aktų, reglamentuojančių ataskaitų sudarymą, nustatyta tvarka ar periodiškumu pagal ataskaitinio laikotarpio ir jo paskutinės dienos duomenis.
 
@@ -351,14 +364,25 @@ c) nešališka;
 
 1. Likviduojamos įmonės nerengia vadovybės ataskaitos.
 
-2. Jeigu yra priimtas sprendimas likviduoti ar reorganizuoti įmonę, ta įmonė turi parengti finansines ataskaitas ir pagal sprendimo dėl įmonės likvidavimo ar reorganizavimo priėmimo dienos duomenis, ir pagal įmonės likvidavimo ar reorganizavimo pabaigos dienos duomenis.
+2. Jeigu įmonė yra reorganizuojama, ji turi parengti reorganizavimo pabaigos finansinę ataskaitą pagal paskutinės įmonės veiklos dienos iki reorganizavimo pabaigos dienos duomenis. Jeigu įmonė yra likviduojama, ji turi parengti likvidavimo pabaigos finansinę ataskaitą pagal paskutinės įmonės veiklos dienos iki likvidavimo pabaigos dienos duomenis.
+
+3. Jeigu nuo finansinių metų pabaigos iki paskutinės įmonės veiklos dienos iki likvidavimo pabaigos dienos praėjo ne daugiau negu 3 mėnesiai, paskutinių iki likvidavimo pasibaigusių finansinių metų metinių finansinių ataskaitų rinkinys gali būti nerengiamas, jeigu visa finansinių metų reikšminga informacija pateikiama likvidavimo pabaigos finansinėje ataskaitoje.
+
+4. Reorganizavimo pabaigos finansinės ataskaitos ir likvidavimo pabaigos finansinės ataskaitos turinys detalizuojamas Lietuvos finansinės atskaitomybės standartuose.
+
+5. Šio straipsnio nuostatos dėl reorganizavimo pabaigos finansinės ataskaitos ir likvidavimo pabaigos finansinės ataskaitos rengimo netaikomos įmonėms, tvarkančioms finansinę apskaitą vadovaujantis tarptautiniais finansinės atskaitomybės standartais.
+
+Straipsnio pakeitimai:
+[Nr. XIV-2811](../../pakeitimai/2024/XIV-2811.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12134
 
 V SKYRIUS
 KONSOLIDUOTŲJŲ FINANSINIŲ ATASKAITŲ IR KONSOLIDUOTOSIOS VADOVYBĖS ATASKAITOS PARENGIMAS
 
 16 straipsnis. Pareiga parengti konsoliduotąsias finansines ataskaitas ir konsoliduotąją vadovybės ataskaitą
 
-1. Patronuojančioji įmonė, išskyrus mažą įmonių grupę, kurioje nėra viešojo intereso įmonių, ir šio įstatymo 17 straipsnyje nurodytas išimtis, privalo parengti metines konsoliduotąsias finansines ataskaitas ir konsoliduotąją vadovybės ataskaitą.
+1. Patronuojančioji įmonė, išskyrus mažą ir vidutinę įmonių grupę, kurioje nėra viešojo intereso įmonių, ir šio įstatymo 17 straipsnyje nurodytas išimtis, privalo parengti metines konsoliduotąsias finansines ataskaitas ir konsoliduotąją vadovybės ataskaitą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-335](../../pakeitimai/2025/XV-335.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11995
 
 2. Patronuojančioji įmonė, turinti tik patronuojamąsias įmones, kurių kiekviena atskirai ir visos kartu yra nereikšmingos, kaip nurodyta šio įstatymo 18 straipsnio 1 dalies 4 punkte, konsoliduotųjų finansinių ataskaitų ir konsoliduotosios vadovybės ataskaitos gali nerengti.
 
@@ -378,11 +402,14 @@ KONSOLIDUOTŲJŲ FINANSINIŲ ATASKAITŲ IR KONSOLIDUOTOSIOS VADOVYBĖS ATASKAITO
 
 2) jos ir jos patronuojamųjų įmonių vadovybės ataskaitos įtrauktos į kitos įmonių grupės konsoliduotąją vadovybės ataskaitą, kurią patronuojančioji įmonė rengia vadovaudamasi šiuo įstatymu arba kitos valstybės narės teisės aktais;
 
-3) šios dalies 1 ir 2 punktuose nurodytos įmonių grupės konsoliduotosios finansinės ataskaitos ir konsoliduotoji vadovybės ataskaita kartu su auditoriaus išvada lietuvių ir (arba) anglų kalbomis (kalba) teikiamos Juridinių asmenų registro tvarkytojui ir skelbiamos vadovaujantis šiuo įstatymu;
+3) šios dalies 1 ir 2 punktuose nurodytas konsoliduotąsias finansines ataskaitas ir konsoliduotąją vadovybės ataskaitą parengusi patronuojančioji įmonė yra kitos valstybės narės arba trečiosios valstybės įmonė, šios ataskaitos kartu su auditoriaus išvada ir tvarumo atskaitomybės užtikrinimo išvada lietuvių ir (arba) anglų kalbomis (kalba) teikiamos Juridinių asmenų registro duomenų tvarkytojui ir skelbiamos vadovaujantis šiuo įstatymu ne vėliau kaip per 12 mėnesių nuo finansinių metų, už kuriuos parengtos konsoliduotosios finansinės ataskaitos ir konsoliduotoji vadovybės ataskaita, pabaigos;
 
-4) jos finansinių ataskaitų aiškinamajame rašte nurodytas patronuojančiosios įmonės, kuri rengia šios dalies 1 punkte nurodytas konsoliduotąsias finansines ataskaitas, pavadinimas, kodas, buveinės adresas, sprendimas atleisti nuo konsoliduotųjų finansinių ataskaitų rengimo ir atleidimo priežastys;
+4) jos finansinių ataskaitų aiškinamajame rašte nurodytas patronuojančiosios įmonės, kuri rengia šios dalies 1 punkte nurodytas konsoliduotąsias finansines ataskaitas, pavadinimas, kodas, buveinės adresas, sprendimas atleisti nuo konsoliduotųjų finansinių ataskaitų rengimo ir atleidimo priežastys bei data, kada patronuojančioji įmonė, jeigu ji yra kitos valstybės narės arba trečiosios valstybės įmonė, parengs konsoliduotąsias finansines ataskaitas;
 
-5) jos vadovybės ataskaitoje nurodytas patronuojančiosios įmonės, kuri rengia šios dalies 2 punkte nurodytą konsoliduotąją vadovybės ataskaitą, pavadinimas, kodas, buveinės adresas, sprendimas atleisti nuo konsoliduotosios vadovybės ataskaitos rengimo ir atleidimo priežastys.
+5) jos vadovybės ataskaitoje nurodytas patronuojančiosios įmonės, kuri rengia šios dalies 2 punkte nurodytą konsoliduotąją vadovybės ataskaitą, pavadinimas, kodas, buveinės adresas, sprendimas atleisti nuo konsoliduotosios vadovybės ataskaitos rengimo ir atleidimo priežastys bei data, kada patronuojančioji įmonė, jeigu ji yra kitos valstybės narės arba trečiosios valstybės įmonė, parengs konsoliduotąją vadovybės ataskaitą.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-335](../../pakeitimai/2025/XV-335.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11995
 
 3. Šiame straipsnyje nurodytos išimtys netaikomos, jeigu bent vienos iš įmonių grupės įmonių vertybiniais popieriais prekiaujama reguliuojamoje rinkoje.
 
@@ -409,13 +436,17 @@ VI SKYRIUS
 
 2. Labai mažos įmonės, kurių vertybiniais popieriais leista prekiauti reguliuojamoje rinkoje, vadovybės ataskaitoje turi pateikti šio įstatymo 20 straipsnio 1 dalyje nurodytą informaciją, informaciją apie bendrovių valdyseną ir informaciją apie atlygį.
 
-3. Kitos, negu nurodyta šio straipsnio 1 dalyje, didelės įmonės ir šio įstatymo 2 straipsnio 3 dalyje nurodytos didelės įmonės vadovybės ataskaitoje turi pateikti šio įstatymo 20 straipsnio 1 ir 2 dalyse nurodytą informaciją ir informaciją tvarumo klausimais.
+3. Kitos, negu nurodyta šio straipsnio 1 dalyje, didelės įmonės vadovybės ataskaitoje turi pateikti šio įstatymo 20 straipsnio 1 ir 2 dalyse nurodytą informaciją ir informaciją tvarumo klausimais.
+Straipsnio dalies pakeitimai:
+[Nr. XV-335](../../pakeitimai/2025/XV-335.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11995
 
 4. Kitos, negu nurodyta šio straipsnio 1 ir 2 dalyse, labai mažos ir mažos įmonės, kurios nesirenka taikyti šio straipsnio 8 dalyje leidžiamos išimties, ir vidutinės įmonės vadovybės ataskaitoje pateikia šio įstatymo 20 straipsnio 1 dalyje nurodytą informaciją.
 
 5. Didelės įmonių grupės patronuojančioji įmonė konsoliduotojoje vadovybės ataskaitoje turi pateikti šio įstatymo 20 straipsnio 3 dalyje nurodytą informaciją ir konsoliduotąją informaciją tvarumo klausimais.
 
-6. Vidutinės įmonių grupės patronuojančioji įmonė konsoliduotojoje vadovybės ataskaitoje turi pateikti šio įstatymo 20 straipsnio 3 dalyje nurodytą informaciją.
+6. Vidutinės įmonių grupės, kurioje yra viešojo intereso įmonių, patronuojančioji įmonė konsoliduotojoje vadovybės ataskaitoje turi pateikti šio įstatymo 20 straipsnio 3 dalyje nurodytą informaciją.
+Straipsnio dalies pakeitimai:
+[Nr. XV-335](../../pakeitimai/2025/XV-335.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11995
 
 7. (Konsoliduotojoje) vadovybės ataskaitoje informacijos tvarumo klausimais ir konsoliduotosios informacijos tvarumo klausimais (toliau kartu – (konsoliduotoji) informacija tvarumo klausimais) gali nepateikti įmonės, kai tenkinamos šio įstatymo 23 straipsnyje nurodytos sąlygos.
 
@@ -449,15 +480,24 @@ VI SKYRIUS
 
 12) informacija apie akcinės bendrovės ir uždarosios akcinės bendrovės vadovo, valdybos narių, stebėtojų tarybos narių kitas einamas vadovaujamas pareigas (juridinio asmens pavadinimas, kodas, vadovo, valdymo organo arba priežiūros organo nario einamos pareigos) ir informacija apie pagrindinę jų darbovietę (pareigos, juridinio asmens pavadinimas, kodas);
 
-13) jeigu nustatyta šio įstatymo 19 straipsnyje, – informacija tvarumo klausimais, parengta pagal šio įstatymo 21 straipsnyje nustatytus reikalavimus;
+13) Neteko galios nuo 2025-07-01
+Straipsnio punkto naikinimas:
+[Nr. XV-335](../../pakeitimai/2025/XV-335.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11995
 
-14) jeigu nustatyta šio įstatymo 19 straipsnyje, – informacija apie bendrovių valdyseną, parengta pagal šio įstatymo 24 straipsnyje nustatytus reikalavimus;
+14) Neteko galios nuo 2025-07-01
+Straipsnio punkto naikinimas:
+[Nr. XV-335](../../pakeitimai/2025/XV-335.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11995
 
-15) jeigu nustatyta šio įstatymo 19 straipsnyje, – informacija apie atlygį, parengta pagal šio įstatymo 25 straipsnyje nustatytus reikalavimus.
+15) Neteko galios nuo 2025-07-01
+Straipsnio punkto naikinimas:
+[Nr. XV-335](../../pakeitimai/2025/XV-335.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11995
 
 2. Šio įstatymo 19 straipsnio 1, 3 ir 5 dalyse nurodytos įmonės, be šio straipsnio 1 dalyje nurodytos informacijos, metinėje (konsoliduotojoje) vadovybės ataskaitoje pateikia informaciją apie pagrindinius nematerialiuosius išteklius ir paaiškina, kokį poveikį jie daro įmonės (įmonių grupės) verslo modeliui ir kaip prisideda prie įmonės (įmonių grupės) vertės kūrimo.
 
-3. Metinėje konsoliduotojoje vadovybės ataskaitoje turi būti pateikiama šio straipsnio 1 dalies 1, 2, 4, 6–8 ir 13 punktuose nurodyta konsoliduota informacija įmonių grupės lygmeniu, taip pat:
+3. Metinėje konsoliduotojoje vadovybės ataskaitoje turi būti pateikiama šio straipsnio 1 dalies 1, 2, 4 ir 6–8 punktuose nurodyta konsoliduota informacija įmonių grupės lygmeniu, taip pat:
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-335](../../pakeitimai/2025/XV-335.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11995
 
 1) nurodoma patronuojančiosios įmonės akcijų, priklausančių pačiai įmonei, jos patronuojamosioms įmonėms arba jų pavedimu, bet savo vardu veikiantiems asmenims, skaičius ir nominalioji vertė;
 
@@ -465,7 +505,9 @@ VI SKYRIUS
 
 4. Labai mažos, mažos ir vidutinės įmonės, nurodytos šio įstatymo 19 straipsnio 4 dalyje, savo metinėse vadovybės ataskaitose gali nepateikti šio straipsnio 1 dalies 2 punkte nurodytos nefinansinės informacijos.
 
-5. Įmonė, rengianti konsoliduotąją vadovybės ataskaitą, savo vadovybės ataskaitą gali sujungti su konsoliduotąja vadovybės ataskaita.
+5. Įmonė, rengianti konsoliduotąją vadovybės ataskaitą, savo vadovybės ataskaitą, įskaitant informaciją tvarumo klausimais, gali sujungti su konsoliduotąja vadovybės ataskaita, apimančia ir konsoliduotąją informaciją tvarumo klausimais.
+Straipsnio dalies pakeitimai:
+[Nr. XV-335](../../pakeitimai/2025/XV-335.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11995
 
 21 straipsnis. (Konsoliduotosios) informacijos tvarumo klausimais apimtis
 
@@ -565,7 +607,13 @@ b) nuorodos į interneto svetainėje skelbiamą patronuojančiosios įmonės kon
 
 c) informacija, kad įmonė atitinka sąlygas neteikti šio įstatymo 19 straipsnio 1, 3 arba 5 dalyje nurodytos informacijos tvarumo klausimais;
 
-2) kai patronuojančioji įmonė yra įsteigta trečiojoje valstybėje, jos konsoliduotoji tvarumo ataskaita ir tvarumo atskaitomybės užtikrinimo išvada dėl trečiosios valstybės įmonės konsoliduotosios tvarumo ataskaitos, kurią pateikė vienas ar daugiau asmenų arba įmonių, kurie pagal patronuojančiajai įmonei taikomą teisę įgalioti pateikti užtikrinimo išvadą dėl informacijos tvarumo klausimais, teikiamos Juridinių asmenų registro tvarkytojui šio įstatymo 36 straipsnio 5 dalyje nustatyta tvarka. Patronuojančiosios trečiosios valstybės įmonės konsoliduotoji tvarumo ataskaita teikiama lietuvių ir (arba) anglų kalbomis (kalba).
+2) kai patronuojančioji įmonė yra įsteigta trečiojoje valstybėje, jos konsoliduotoji tvarumo ataskaita ir tvarumo atskaitomybės užtikrinimo išvada dėl trečiosios valstybės įmonės konsoliduotosios tvarumo ataskaitos, kurią pateikė vienas ar daugiau asmenų arba įmonių, kurie pagal patronuojančiajai įmonei taikomą teisę įgalioti pateikti užtikrinimo išvadą dėl informacijos tvarumo klausimais, teikiamos Juridinių asmenų registro duomenų tvarkytojui šio įstatymo 36 straipsnio 5 dalyje nustatyta tvarka;
+Straipsnio punkto pakeitimai:
+[Nr. XV-335](../../pakeitimai/2025/XV-335.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11995
+
+3) patronuojančiosios įmonės konsoliduotoji vadovybės ataskaita arba konsoliduotoji tvarumo ataskaita turi būti parengta lietuvių ir (arba) anglų kalbomis (kalba).
+Papildyta straipsnio punktu:
+[Nr. XV-335](../../pakeitimai/2025/XV-335.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11995
 
 3. Siekiant taikyti šio straipsnio 1 dalyje nurodytą išimtį, kai taikomas Reglamento (ES) Nr. 575/2013 10 straipsnis, kredito įstaigos, kurios nuolat susijusios su centrine įstaiga, kuri jas prižiūri Reglamento (ES) Nr. 575/2013 10 straipsnyje nustatytomis sąlygomis, laikomos tos centrinės įstaigos patronuojamosiomis įmonėmis.
 
@@ -573,7 +621,10 @@ c) informacija, kad įmonė atitinka sąlygas neteikti šio įstatymo 19 straips
 
 5. Šio straipsnio 1 dalyje nustatytos išimties negali taikyti didelės įmonės, kurių vertybiniais popieriais leista prekiauti reguliuojamoje rinkoje.
 
-6. Kai šio straipsnio 1 dalyje nurodytos (patronuojančiosios) įmonės patronuojančioji įmonė konsoliduotąją vadovybės ataskaitą arba konsoliduotąją tvarumo ataskaitą parengia ir paskelbia vėliau, negu (konsoliduotąją) vadovybės ataskaitą turi parengti ir pateikti Juridinių asmenų registro tvarkytojui šio straipsnio 1 dalyje nurodyta (patronuojančioji) įmonė, šio straipsnio 1 dalyje nurodyta (patronuojančioji) įmonė:
+6. Kai šio straipsnio 1 dalyje nurodytos (patronuojančiosios) įmonės patronuojančioji įmonė konsoliduotąją vadovybės ataskaitą arba konsoliduotąją tvarumo ataskaitą parengia ir paskelbia vėliau, negu (konsoliduotąją) vadovybės ataskaitą turi parengti ir pateikti Juridinių asmenų registro duomenų tvarkytojui šio straipsnio 1 dalyje nurodyta (patronuojančioji) įmonė, šio straipsnio 1 dalyje nurodyta (patronuojančioji) įmonė:
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-335](../../pakeitimai/2025/XV-335.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11995
 
 1) savo (konsoliduotojoje) vadovybės ataskaitoje šio straipsnio 2 dalies 1 punkte nurodytą informaciją papildo informacija, kad jos patronuojančioji įmonė paskelbs informaciją, kaip nurodyta šio straipsnio 1 dalyje, ne vėliau kaip per 12 mėnesių nuo finansinių metų, už kuriuos parengta (konsoliduotoji) vadovybės ataskaita, paskutinės dienos, nurodydama konkrečią paskelbimo datą ir
 
@@ -692,39 +743,50 @@ PELNO MOKESČIO INFORMACIJOS ATASKAITA
 
 2) atskiroms įmonėms ir pagrindinėms patronuojančiosioms įmonėms, jeigu tokios įmonės arba jų grupės įmonės paskelbia informaciją pagal Lietuvos banko valdybos nustatomus visuomenei skelbiamos informacijos reikalavimus ir pateikia informaciją apie visą savo ir įmonių grupės įmonių, įtrauktų į metines konsoliduotąsias finansines ataskaitas, veiklą.
 
-31 straipsnis. Trečiosios valstybės įmonių pelno mokesčio informacijos ataskaitos prieinamumo visuomenei užtikrinimas
+31 straipsnis. Trečiosios valstybės įmonių pelno mokesčio informacijos ataskaitos reikalavimai ir jos prieinamumo visuomenei užtikrinimas
 
-1. Pareiga užtikrinti trečiosios valstybės pagrindinės patronuojančiosios įmonės ir atskiros įmonės pelno mokesčio ataskaitos prieinamumą visuomenei yra, kai pagrindinės patronuojančiosios įmonės metinėse konsoliduotosiose finansinėse ataskaitose nurodytos pajamos ir atskiros įmonės metinėse finansinėse ataskaitose nurodytos pajamos kiekvienais iš 2 finansinių metų iš eilės paskutinę finansinių metų dieną viršija 750 000 000 eurų.
+1. Trečiosios valstybės pagrindinės patronuojančiosios įmonės arba atskiros įmonės, tenkinančių šio straipsnio 2 dalyje nurodytą sąlygą, pelno mokesčio informacijos ataskaita turi atitikti šiuos kriterijus:
 
-2. Šio straipsnio 1 dalyje nurodytą pareigą turi:
+1) joje turi būti pateikta šio įstatymo 32 straipsnio 1 dalyje nurodyta informacija;
 
-1) vidutinės ir didelės patronuojamosios įmonės, kurių pagrindinė patronuojančioji įmonė yra šio straipsnio 1 dalyje nurodyta įmonė;
+2) ji turi tapti prieinama visuomenei nemokamai ir elektroniniu formatu, kuris nuskaitomas mašininiu būdu, pagrindinės patronuojančiosios įmonės arba atskiros įmonės interneto svetainėje lietuvių ir (arba) anglų kalbomis (kalba) ne vėliau kaip per 12 mėnesių nuo finansinių metų, už kuriuos pelno mokesčio informacijos ataskaita yra parengta, paskutinės dienos;
 
-2) šio straipsnio 1 dalyje nurodytų įmonių įsteigti filialai, kurių pardavimo grynosios pajamos kiekvienais iš 2 finansinių metų iš eilės paskutinę finansinių metų dieną viršija 8 000 000 eurų;
+3) joje turi būti nurodomas pelno mokesčio informacijos ataskaitą interneto svetainėje paskelbusios bent vienos patronuojamosios įmonės arba bent vieno filialo, kuriems taikomi valstybės narės teisės aktai, pavadinimas ir buveinė (adresas).
 
-3) šios dalies 1 punkte nenurodytos įmonės ir 2 punkte nenurodyti filialai, jeigu tokios įmonės arba filialai veikia tik tam, kad būtų išvengta šiame skyriuje nustatytų atskaitomybės reikalavimų vykdymo.
+2. Pareiga užtikrinti šio straipsnio 1 dalyje nurodytos pelno mokesčio informacijos ataskaitos prieinamumą visuomenei yra, kai trečiosios valstybės pagrindinės patronuojančiosios įmonės metinėse konsoliduotosiose finansinėse ataskaitose nurodytos pajamos arba trečiosios valstybės atskiros įmonės metinėse finansinėse ataskaitose nurodytos pajamos kiekvienais iš 2 finansinių metų iš eilės paskutinę finansinių metų dieną viršija 750 000 000 eurų.
 
-3. Kai šio straipsnio 1 dalyje nurodyta pelno mokesčio informacijos ataskaita neparengiama ir vidutinė arba didelė patronuojamoji įmonė arba filialas pelno mokesčio informacijos ataskaitai rengti reikalingos informacijos neturi, įmonė arba asmuo (asmenys), paskirtas (paskirti) vykdyti informacijos atskleidimo reikalavimus filiale, prašo savo pagrindinės patronuojančiosios įmonės arba atskiros įmonės pateikti informaciją, kuri reikalinga išsamiai pelno mokesčio informacijos ataskaitai parengti. Jeigu visa prašoma informacija nepateikiama, vidutinė arba didelė patronuojamoji įmonė arba filialas parengia pelno mokesčio informacijos ataskaitą, kurioje pateikiama visa turima arba gauta informacija, ir pareiškimą, kuriame nurodoma, kad jos pagrindinė patronuojančioji įmonė arba atskira įmonė nepateikė informacijos, kuri reikalinga išsamiai pelno mokesčio informacijos ataskaitai parengti, bei užtikrina jų prieinamumą visuomenei.
+3. Šio straipsnio 2 dalyje nurodytą pareigą turi:
 
-4. Šio straipsnio 3 dalies nuostatos filialui taikomos, jeigu filialą įsteigusios įmonės pagrindinė patronuojančioji įmonė, tenkinanti šio straipsnio 1 dalyje nurodytas sąlygas, neturi vidutinės arba didelės patronuojamosios įmonės, kaip nurodyta šio straipsnio 2 dalies 1 punkte.
+1) vidutinės ir didelės patronuojamosios įmonės, kurių pagrindinė patronuojančioji įmonė yra šio straipsnio 2 dalyje nurodyta įmonė;
 
-5. Šio straipsnio 1 ir 3 dalyse nustatytos pareigos nebetaikomos, kai 2 finansinius metus iš eilės netenkinamas šio straipsnio 1 dalyje nurodytas kriterijus.
+2) šio straipsnio 2 dalyje nurodytų įmonių, neturinčių vidutinės arba didelės patronuojamosios įmonės, nurodytos šios dalies 1 punkte, įsteigti filialai, kurių pardavimo grynosios pajamos kiekvienais iš 2 finansinių metų iš eilės paskutinę finansinių metų dieną viršija 15 000 000 eurų;
 
-6. Šio straipsnio 2 dalyje nurodyta vidutinė ir didelė patronuojamoji įmonė arba filialas neprivalo užtikrinti pelno mokesčio informacijos ataskaitos prieinamumo visuomenei, kai trečiosios valstybės pagrindinė patronuojančioji įmonė arba atskira įmonė yra parengusi pelno mokesčio informacijos ataskaitą, kuri atitinka šiuos kriterijus:
+3) šios dalies 1 punkte nenurodytos įmonės ir šios dalies 2 punkte nenurodyti filialai, jeigu tokios įmonės arba filialai veikia tik tam, kad būtų išvengta šiame skyriuje nustatytų atskaitomybės reikalavimų vykdymo.
 
-1) ataskaita prieinama visuomenei nemokamai ir elektroniniu formatu, kuris nuskaitomas mašininiu būdu, pagrindinės patronuojančiosios įmonės arba atskiros įmonės interneto svetainėje bent viena iš Europos Sąjungos oficialiųjų kalbų ne vėliau kaip per 12 mėnesių nuo finansinių metų, už kuriuos pelno mokesčio informacijos ataskaita yra parengta, paskutinės dienos;
+4. Kai šio straipsnio 1 dalyje nurodytos pelno mokesčio informacijos ataskaitos trečiosios valstybės pagrindinė patronuojančioji įmonė arba atskira įmonė neparengia ar jos parengta ataskaita neatitinka šio straipsnio 1 dalyje nustatytų kriterijų, tokią ataskaitą turi parengti vidutinė arba didelė patronuojamoji įmonė arba šio straipsnio 3 dalies 2 punkte nurodytas filialas. Jeigu jie pelno mokesčio informacijos ataskaitai rengti reikalingos informacijos neturi, įmonė arba asmuo (asmenys), paskirtas (paskirti) vykdyti informacijos atskleidimo reikalavimus filiale, prašo savo pagrindinės patronuojančiosios įmonės arba atskiros įmonės pateikti informaciją, kuri reikalinga išsamiai pelno mokesčio informacijos ataskaitai parengti. Jeigu visa prašoma informacija nepateikiama, vidutinė arba didelė patronuojamoji įmonė arba filialas parengia pelno mokesčio informacijos ataskaitą, kurioje pateikiama visa turima arba gauta informacija, ir pareiškimą, kuriame nurodoma, kad jų pagrindinė patronuojančioji įmonė arba atskira įmonė nepateikė informacijos, kuri reikalinga išsamiai pelno mokesčio informacijos ataskaitai parengti, bei užtikrina jų prieinamumą visuomenei.
 
-2) ataskaitoje nurodomas pelno mokesčio informacijos ataskaitą interneto svetainėje paskelbusios bent vienos patronuojamosios įmonės arba vieno filialo, kuriems taikomi kitos valstybės narės teisės aktai, pavadinimas ir buveinė (adresas).
+5. Šio straipsnio 2 ir 4 dalyse nustatytos pareigos nebetaikomos, kai 2 finansinius metus iš eilės netenkinamas šio straipsnio 2 dalyje nurodytas kriterijus.
+
+Straipsnio pakeitimai:
+[Nr. XV-335](../../pakeitimai/2025/XV-335.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11995
 
 32 straipsnis. Pelno mokesčio informacijos ataskaitos turinys
 
 1. Pelno mokesčio informacijos ataskaitoje pateikiama finansų ministro nustatyta informacija, susijusi su visa atskiros įmonės arba pagrindinės patronuojančiosios įmonės veikla, įskaitant visų įmonių grupės įmonių, įtrauktų į atitinkamų finansinių metų konsoliduotąsias finansines ataskaitas, veiklą.
 
-2. Šio įstatymo 30 straipsnio 1 ir 2 dalyse ir 31 straipsnio 1 dalyje nurodytos pajamos suprantamos kaip:
+2. Šio įstatymo 30 straipsnio 1 ir 2 dalyse ir 31 straipsnio 2 dalyje nurodytos pajamos suprantamos kaip:
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-335](../../pakeitimai/2025/XV-335.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11995
 
 1) įmonių, kurioms taikomi Lietuvos Respublikos arba kitos valstybės narės teisės aktai ir kurios netaiko tarptautinių finansinės atskaitomybės standartų, pardavimo grynosios pajamos;
 
 2) kitų, negu nurodyta šios dalies 1 punkte, įmonių pajamos, kaip jos apibrėžtos arba suprantamos teisės aktuose, pagal kuriuos rengiamos finansinės ataskaitos.
+
+3. Šio įstatymo 30 straipsnio 1 dalyje ir 31 straipsnio 4 dalyje nurodyta pelno mokesčio informacijos ataskaita turi būti parengta elektroniniu formatu, nustatytu 2024 m. lapkričio 29 d. Komisijos įgyvendinimo reglamentu (ES) 2024/2952, kuriuo dėl informacijos, pateiktinos pelno mokesčio informacijos ataskaitose, pagal Europos Parlamento ir Tarybos direktyvą 2013/34/ES nustatomas bendrasis šablonas ir elektroninio ataskaitų teikimo formatai.
+TAR pastaba: įstatymo 32 straipsnio 3 dalis taikoma 2025 m. sausio 1 d. ir vėliau prasidedančių ataskaitinių laikotarpių pelno mokesčio informacijos ataskaitoms.
+Papildyta straipsnio dalimi:
+[Nr. XV-335](../../pakeitimai/2025/XV-335.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11995
 
 X SKYRIUS
 (KONSOLIDUOTŲJŲ) FINANSINIŲ ATASKAITŲ AUDITAS. (KONSOLIDUOTOSIOS) TVARUMO ATSKAITOMYBĖS UŽTIKRINIMAS. (KONSOLIDUOTŲJŲ) FINANSINIŲ ATASKAITŲ IR (KONSOLIDUOTŲJŲ) VADOVYBĖS ATASKAITŲ KOKYBĖS STEBĖSENA
@@ -739,48 +801,55 @@ X SKYRIUS
 
 35 straipsnis. (Konsoliduotųjų) finansinių ataskaitų ir (konsoliduotųjų) vadovybės ataskaitų kokybės stebėsena
 
-1. Finansų ministras nustato Juridinių asmenų registro tvarkytojui pateiktų (konsoliduotųjų) finansinių ataskaitų ir (konsoliduotųjų) vadovybės ataskaitų, kai jos pagal šį ar įmonių veiklą reglamentuojančius įstatymus privalo būti parengiamos pagal reikalavimus, nustatytus (konsoliduotųjų) finansinių ataskaitų ir (konsoliduotosios) vadovybės ataskaitos rengimą reglamentuojančiuose teisės aktuose, kokybės stebėsenos (toliau šiame straipsnyje – ataskaitų kokybės stebėsena) tvarką ir paskiria stebėsenos instituciją.
+1. Finansų ministras nustato Juridinių asmenų registro duomenų tvarkytojui pateiktų (konsoliduotųjų) finansinių ataskaitų ir (konsoliduotųjų) vadovybės ataskaitų, kai jos pagal šį ar įmonių veiklą reglamentuojančius įstatymus privalo būti parengiamos pagal reikalavimus, nustatytus (konsoliduotųjų) finansinių ataskaitų ir (konsoliduotosios) vadovybės ataskaitos rengimą reglamentuojančiuose teisės aktuose, kokybės stebėsenos (toliau šiame straipsnyje – ataskaitų kokybės stebėsena) tvarką ir paskiria stebėsenos instituciją.
+Straipsnio dalies pakeitimai:
+[Nr. XV-335](../../pakeitimai/2025/XV-335.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11995
 
 2. Stebėsenos institucija, atlikdama ataskaitų kokybės stebėseną, turi teisę kreiptis į įmonę dėl papildomos informacijos, reikalingos ataskaitų kokybės stebėsenai atlikti, pateikimo.
 
 3. Įmonė, gavusi stebėsenos institucijos kreipimąsi dėl papildomos informacijos, reikalingos ataskaitų kokybės stebėsenai atlikti, pateikimo, vadovaudamasi šio straipsnio 1 dalyje nurodyta tvarka, per 10 darbo dienų turi pateikti stebėsenos institucijos prašomą informaciją.
 
-4. Jeigu stebėsenos institucija, atlikdama ataskaitų kokybės stebėseną, nustato reikšmingų trūkumų, Juridinių asmenų registro tvarkytojui pateikia pranešimą apie tai. Šio pranešimo pagrindu Juridinių asmenų registre įregistruojamas faktas, kad atliktos ataskaitų kokybės stebėsenos metu buvo nustatyta reikšmingų trūkumų. Šis faktas neturi būti išregistruotas iš Juridinių asmenų registro tol, kol Juridinių asmenų registre tvarkomos atitinkamos ataskaitos. Reikšmingų trūkumų kriterijus nustato stebėsenos institucija.
+4. Jeigu stebėsenos institucija, atlikdama ataskaitų kokybės stebėseną, nustato reikšmingų trūkumų, Juridinių asmenų registro duomenų tvarkytojui pateikia pranešimą apie tai. Šio pranešimo pagrindu Juridinių asmenų registro informacinėje sistemoje įregistruojamas faktas, kad atliekant ataskaitų kokybės stebėseną buvo nustatyta reikšmingų trūkumų. Šis faktas neturi būti išregistruotas iš Juridinių asmenų registro informacinės sistemos tol, kol Juridinių asmenų registro informacinėje sistemoje tvarkomos atitinkamos ataskaitos. Reikšmingų trūkumų kriterijus nustato stebėsenos institucija.
+Straipsnio dalies pakeitimai:
+[Nr. XV-335](../../pakeitimai/2025/XV-335.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11995
 
 XI SKYRIUS
 (KONSOLIDUOTŲJŲ) ATASKAITŲ TEIKIMAS, SKELBIMAS IR SAUGOJIMAS
 
-36 straipsnis. (Konsoliduotųjų) ataskaitų, įmonės reorganizavimo pabaigos finansinės ataskaitos, įmonės likvidavimo pabaigos finansinės ataskaitos teikimas Juridinių asmenų registro tvarkytojui
+36 straipsnis. (Konsoliduotųjų) ataskaitų, įmonės reorganizavimo pabaigos finansinės ataskaitos, įmonės likvidavimo pabaigos finansinės ataskaitos teikimas Juridinių asmenų registro duomenų tvarkytojui
 
-1. (Konsoliduotosios) finansinės ataskaitos, (konsoliduotoji) vadovybės ataskaita ir, kai taikytina, deklaracija, nurodyta šio įstatymo 23 straipsnio 6 dalyje, kartu su auditoriaus išvada, kai auditas privalomas pagal įstatymus, ir tvarumo atskaitomybės užtikrinimo išvada, kai įmonės (konsoliduotojoje) vadovybės ataskaitoje privaloma pateikti (konsoliduotąją) informaciją tvarumo klausimais, teikiamos Juridinių asmenų registro tvarkytojui įstatymų ir kitų teisės aktų, reglamentuojančių šių ataskaitų teikimo tvarką, nustatytais atvejais Vyriausybės nustatyta tvarka.
+1. (Konsoliduotosios) finansinės ataskaitos, (konsoliduotoji) vadovybės ataskaita ir, kai taikytina, deklaracija, nurodyta šio įstatymo 23 straipsnio 6 dalyje, kartu su auditoriaus išvada, kai auditas privalomas pagal įstatymus, ir tvarumo atskaitomybės užtikrinimo išvada, kai įmonės (konsoliduotojoje) vadovybės ataskaitoje privaloma pateikti (konsoliduotąją) informaciją tvarumo klausimais, teikiamos Juridinių asmenų registro duomenų tvarkytojui šio įstatymo ir kitų teisės aktų, reglamentuojančių šių ataskaitų teikimą, nustatytais atvejais Juridinių asmenų registro informacinės sistemos nuostatuose nustatyta tvarka.
 
-2. Juridinių asmenų registro tvarkytojui iki įmonės išregistravimo iš Juridinių asmenų registro dienos turi būti pateiktos įmonės reorganizavimo pabaigos finansinė ataskaita ir likvidavimo pabaigos finansinė ataskaita. Įmonės, kurių finansinės ataskaitos parengtos vadovaujantis tarptautiniais finansinės atskaitomybės standartais, vietoj reorganizavimo pabaigos finansinės ataskaitos ir likvidavimo pabaigos finansinės ataskaitos Juridinių asmenų registro tvarkytojui pateikia pagal šiuos standartus parengtas finansines ataskaitas.
+2. Juridinių asmenų registro duomenų tvarkytojui iki įmonės išregistravimo iš Juridinių asmenų registro informacinės sistemos dienos turi būti pateiktos įmonės reorganizavimo pabaigos finansinė ataskaita ir likvidavimo pabaigos finansinė ataskaita. Įmonės, kurių finansinės ataskaitos parengtos vadovaujantis tarptautiniais finansinės atskaitomybės standartais, vietoj reorganizavimo pabaigos finansinės ataskaitos ir likvidavimo pabaigos finansinės ataskaitos Juridinių asmenų registro duomenų tvarkytojui pateikia pagal šiuos standartus parengtas finansines ataskaitas.
 
-3. (Konsoliduotoji) mokėjimų valdžios institucijoms ataskaita pateikiama Juridinių asmenų registro tvarkytojui kartu su (konsoliduotosiomis) finansinėmis ataskaitomis ir (konsoliduotąja) vadovybės ataskaita.
+3. (Konsoliduotoji) mokėjimų valdžios institucijoms ataskaita pateikiama Juridinių asmenų registro duomenų tvarkytojui kartu su (konsoliduotosiomis) finansinėmis ataskaitomis ir (konsoliduotąja) vadovybės ataskaita.
 
-4. Šio įstatymo 30 straipsnyje ir 31 straipsnio 3 dalyje nurodyta pelno mokesčio informacijos ataskaita ir, kai taikytina, pareiškimas, nurodytas šio įstatymo 31 straipsnio 3 dalyje, pateikiami Juridinių asmenų registro tvarkytojui per 12 mėnesių nuo finansinių metų, už kuriuos parengta ataskaita, paskutinės dienos.
+4. Šio įstatymo 30 straipsnio 1 dalyje ir 31 straipsnio 1 ir 4 dalyse nurodyta pelno mokesčio informacijos ataskaita ir, kai taikytina, pareiškimas, nurodytas šio įstatymo 31 straipsnio 4 dalyje, pateikiami Juridinių asmenų registro duomenų tvarkytojui per 12 mėnesių nuo finansinių metų, už kuriuos parengta ataskaita, paskutinės dienos.
 
-5. Šio įstatymo 26 straipsnyje nurodyta (konsoliduotoji) tvarumo ataskaita ir, kai taikytina, pareiškimas, nurodytas šio įstatymo 26 straipsnio 6 dalyje, kartu su tvarumo atskaitomybės užtikrinimo išvada pateikiami Juridinių asmenų registro tvarkytojui per 12 mėnesių nuo finansinių metų, už kuriuos parengta (konsoliduotoji) tvarumo ataskaita, paskutinės dienos.
+5. Šio įstatymo 26 straipsnyje nurodyta (konsoliduotoji) tvarumo ataskaita ir, kai taikytina, pareiškimas, nurodytas šio įstatymo 26 straipsnio 6 dalyje, kartu su tvarumo atskaitomybės užtikrinimo išvada pateikiami Juridinių asmenų registro duomenų tvarkytojui per 12 mėnesių nuo finansinių metų, už kuriuos parengta (konsoliduotoji) tvarumo ataskaita, paskutinės dienos.
 
 6. Įmonės, išskyrus įmones, kurių vertybiniais popieriais prekiaujama reguliuojamose rinkose, kurių dalyviai yra viešojo sektoriaus subjektai, ir valstybės valdomos įmonės bei savivaldybių valdomos įmonės savo metinius finansinių ataskaitų rinkinius teikia tiems viešojo sektoriaus subjektams, kurie yra šių juridinių asmenų dalyviai ar juose įgyvendina savininko teises ir pareigas, Viešojo sektoriaus atskaitomybės įstatymo nustatyta tvarka ir terminais, ketvirčio finansinių ataskaitų duomenis pateikdami pasibaigus ketvirčiui ne vėliau kaip per 25 dienas.
 
-7. Kai (konsoliduotojoje) vadovybės ataskaitoje privaloma pateikti (konsoliduotąją) informaciją tvarumo klausimais, Juridinių asmenų registro tvarkytojui teikiama ES elektroninio ataskaitų teikimo formatu parengta (konsoliduotoji) vadovybės ataskaita.
+7. Kai (konsoliduotojoje) vadovybės ataskaitoje privaloma pateikti (konsoliduotąją) informaciją tvarumo klausimais, Juridinių asmenų registro duomenų tvarkytojui teikiama ES elektroninio ataskaitų teikimo formatu parengta (konsoliduotoji) vadovybės ataskaita.
 
-8. Juridinių asmenų registro tvarkytojui pateiktų (konsoliduotųjų) finansinių ataskaitų ir (konsoliduotosios) vadovybės ataskaitos formos ir tekstai turi būti tokie, pagal kuriuos buvo parengta auditoriaus išvada ir, kai vadovybės ataskaitoje pateikta informacija tvarumo klausimais, tvarumo atskaitomybės užtikrinimo išvada.
+8. Juridinių asmenų registro duomenų tvarkytojui pateiktų (konsoliduotųjų) finansinių ataskaitų ir (konsoliduotosios) vadovybės ataskaitos formos ir tekstai turi būti tokie, pagal kuriuos buvo parengta auditoriaus išvada ir, kai vadovybės ataskaitoje pateikta informacija tvarumo klausimais, tvarumo atskaitomybės užtikrinimo išvada.
+
+Straipsnio pakeitimai:
+[Nr. XV-335](../../pakeitimai/2025/XV-335.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11995
 
 37 straipsnis. (Konsoliduotųjų) ataskaitų skelbimas interneto svetainėse
 
 1. Viešojo intereso įmonių, valstybės ir savivaldybės įmonių, įmonių, kurių (konsoliduotojoje) vadovybės ataskaitoje pagal šį įstatymą privaloma pateikti (konsoliduotąją) informaciją tvarumo klausimais, (konsoliduotosios) finansinės ataskaitos, (konsoliduotoji) vadovybės ataskaita ir, kai taikytina, deklaracija, nurodyta šio įstatymo 23 straipsnio 6 dalyje, kartu su auditoriaus išvada ir tvarumo atskaitomybės užtikrinimo išvada skelbiamos jų interneto svetainėse.
 
-2. Šio įstatymo 26 straipsnyje nurodyta pagrindinės patronuojančiosios įmonės arba filialą įsteigusios trečiosios valstybės įmonės (konsoliduotoji) tvarumo ataskaita ir, kai taikytina, pareiškimas, nurodytas šio įstatymo 26 straipsnio 6 dalyje, skelbiami bent viena iš Europos Sąjungos oficialiųjų kalbų ne vėliau kaip per 12 mėnesių nuo finansinių metų, už kuriuos parengta trečiosios valstybės įmonės (konsoliduotoji) tvarumo ataskaita, paskutinės dienos patronuojamosios įmonės arba filialo interneto svetainėje. Ši (konsoliduotoji) tvarumo ataskaita skelbiama kartu su tvarumo atskaitomybės užtikrinimo išvada, kuri parengta pagal Finansinių ataskaitų audito ir kitų užtikrinimo paslaugų įstatymo reikalavimus, valstybės narės tvarumo atskaitomybės užtikrinimo išvadai keliamus reikalavimus arba pagal trečiosios valstybės reikalavimus, o kai trečiosios valstybės įmonė nepateikia tvarumo atskaitomybės užtikrinimo išvados, šio įstatymo 26 straipsnio 6 dalyje nurodyta patronuojamoji įmonė arba filialas pateikia informaciją, kad pagrindinė patronuojančioji įmonė arba atskira įmonė nepateikė tvarumo atskaitomybės užtikrinimo išvados.
+2. Šio įstatymo 26 straipsnyje nurodyta pagrindinės patronuojančiosios įmonės arba filialą įsteigusios trečiosios valstybės įmonės (konsoliduotoji) tvarumo ataskaita ir, kai taikytina, pareiškimas, nurodytas šio įstatymo 26 straipsnio 6 dalyje, skelbiami lietuvių ir (arba) anglų kalbomis (kalba) ne vėliau kaip per 12 mėnesių nuo finansinių metų, už kuriuos parengta trečiosios valstybės įmonės (konsoliduotoji) tvarumo ataskaita, paskutinės dienos patronuojamosios įmonės arba filialo interneto svetainėje. Ši (konsoliduotoji) tvarumo ataskaita skelbiama kartu su tvarumo atskaitomybės užtikrinimo išvada, kuri parengta pagal Finansinių ataskaitų audito ir kitų užtikrinimo paslaugų įstatymo reikalavimus, valstybės narės tvarumo atskaitomybės užtikrinimo išvadai keliamus reikalavimus arba pagal trečiosios valstybės reikalavimus, o kai trečiosios valstybės įmonė nepateikia tvarumo atskaitomybės užtikrinimo išvados, šio įstatymo 26 straipsnio 6 dalyje nurodyta patronuojamoji įmonė arba filialas pateikia informaciją, kad pagrindinė patronuojančioji įmonė arba atskira įmonė nepateikė tvarumo atskaitomybės užtikrinimo išvados.
+Straipsnio dalies pakeitimai:
+[Nr. XV-335](../../pakeitimai/2025/XV-335.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11995
 
 3. Informaciją apie atlygį įmonė skelbia savo interneto svetainėje, kur ji nemokamai turi būti prieinama 10 metų.
 
-4. Pelno mokesčio informacijos ataskaita ir, kai taikytina, pareiškimas, nurodytas šio įstatymo 31 straipsnio 3 dalyje, turi būti paskelbti bent viena iš Europos Sąjungos oficialiųjų kalbų ne vėliau kaip per 12 mėnesių nuo finansinių metų, už kuriuos parengta pelno mokesčio informacijos ataskaita, paskutinės dienos:
-
-1) įmonės interneto svetainėje, kai taikoma šio įstatymo 30 straipsnio 1 dalis;
-
-2) patronuojamosios įmonės, filialo interneto svetainėje arba įmonių grupės įmonės interneto svetainėje, kai taikoma šio įstatymo 31 straipsnio 2 ir 3 dalys.
+4. Šio įstatymo 30 straipsnio 1 dalyje ir 31 straipsnio 1 ir 4 dalyse nurodyta pelno mokesčio informacijos ataskaita ir, kai taikytina, šio įstatymo 31 straipsnio 4 dalyje nurodytas pareiškimas turi būti paskelbti lietuvių ir (arba) anglų kalbomis (kalba) ne vėliau kaip per 12 mėnesių nuo finansinių metų, už kuriuos parengta pelno mokesčio informacijos ataskaita, paskutinės dienos įmonės, nurodytos šio įstatymo 30 straipsnio 1 dalyje, patronuojamosios įmonės, nurodytos šio įstatymo 31 straipsnio 3 dalies 1 ir 3 punktuose, arba filialo, nurodyto šio įstatymo 31 straipsnio 3 dalies 2 ir 3 punktuose, interneto svetainėje.
+Straipsnio dalies pakeitimai:
+[Nr. XV-335](../../pakeitimai/2025/XV-335.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11995
 
 5. Kai (konsoliduotojoje) vadovybės ataskaitoje privaloma pateikti (konsoliduotąją) informaciją tvarumo klausimais, tokią vadovybės ataskaitą parengusios įmonės interneto svetainėje skelbiama ES elektroninio ataskaitų teikimo formatu parengta (konsoliduotoji) vadovybės ataskaita.
 
@@ -813,7 +882,9 @@ SU (KONSOLIDUOTŲJŲ) ATASKAITŲ RENGIMU SUSIJUSIOS TEISĖS, PAREIGOS IR ATSAKOM
 
 4. Valstybės valdomos įmonės ar savivaldybių valdomos įmonės, kurios pagal 2013 m. gegužės 21 d. Europos Parlamento ir Tarybos reglamento (ES) Nr. 549/2013 dėl Europos nacionalinių ir regioninių sąskaitų sistemos Europos Sąjungoje su visais pakeitimais nuostatas priskiriamos prie vietos arba centrinės valdžios sektoriaus ir nurodytos Lietuvos Respublikos oficialiosios statistikos ir valstybės duomenų valdysenos įstatyme nustatytame oficialiosios statistikos portale, turi rengti tarpines ketvirčio finansines ataskaitas ir jas skelbti savo interneto svetainėse.
 
-40 straipsnis. Atsakomybė už (konsoliduotųjų) ataskaitų parengimą, pateikimą Juridinių asmenų registro tvarkytojui ir paskelbimą
+40 straipsnis. Atsakomybė už (konsoliduotųjų) ataskaitų parengimą, pateikimą Juridinių asmenų registro duomenų tvarkytojui ir paskelbimą
+Pakeistas straipsnio pavadinimas:
+[Nr. XV-335](../../pakeitimai/2025/XV-335.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11995
 
 1. Įmonės vadovas atsakingas už:
 
@@ -827,17 +898,27 @@ SU (KONSOLIDUOTŲJŲ) ATASKAITŲ RENGIMU SUSIJUSIOS TEISĖS, PAREIGOS IR ATSAKOM
 
 2) (konsoliduotosios) vadovybės ataskaitos parengimą pagal šio įstatymo reikalavimus ir, kai pagal įstatymus (konsoliduotojoje) vadovybės ataskaitoje privaloma pateikti (konsoliduotąją) informaciją tvarumo klausimais, pagal Europos tvarumo atskaitomybės standartų arba mažoms ir vidutinėms įmonėms taikomų Europos tvarumo atskaitomybės standartų ir ES elektroninio ataskaitų teikimo formato reikalavimus;
 
-3) šios dalies 1 ir 2 punktuose nurodytų ataskaitų kartu su auditoriaus išvada (jeigu auditas privalomas pagal įstatymus) ir, kai (konsoliduotojoje) vadovybės ataskaitoje pagal įstatymus privaloma pateikti (konsoliduotąją) informaciją tvarumo klausimais, kartu su tvarumo atskaitomybės užtikrinimo išvada pateikimą Juridinių asmenų registro tvarkytojui pagal šio įstatymo reikalavimus.
+3) šios dalies 1 ir 2 punktuose nurodytų ataskaitų kartu su auditoriaus išvada (jeigu auditas privalomas pagal įstatymus) ir, kai (konsoliduotojoje) vadovybės ataskaitoje pagal įstatymus privaloma pateikti (konsoliduotąją) informaciją tvarumo klausimais, kartu su tvarumo atskaitomybės užtikrinimo išvada pateikimą Juridinių asmenų registro duomenų tvarkytojui pagal šio įstatymo reikalavimus.
+Straipsnio punkto pakeitimai:
+[Nr. XV-335](../../pakeitimai/2025/XV-335.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11995
 
 3. (Patronuojančiosios) įmonės vadovas, nevykdantis šio straipsnio 1 ir 2 dalyse nurodytų pareigų, valdymo ir priežiūros organų nariai, nevykdantys šio straipsnio 2 dalyje nurodytų pareigų arba netinkamai jas vykdantys, yra atsakingi už su tokiu nevykdymu ar netinkamu vykdymu susijusią žalą, padarytą (patronuojančiajai) įmonei ir (arba) kitiems asmenims.
+
+31. Už šio įstatymo 17 straipsnio 2 dalies 3 punkte nurodytų konsoliduotųjų finansinių ataskaitų ir konsoliduotosios vadovybės ataskaitos kartu su auditoriaus išvada ir tvarumo atskaitomybės užtikrinimo išvada pateikimą Juridinių asmenų registro duomenų tvarkytojui ir paskelbimą šiame įstatyme nustatyta tvarka atsako įmonės, pasinaudojusios šio įstatymo 17 straipsnio 2 dalyje nurodyta išimtimi, vadovas.
+Papildyta straipsnio dalimi:
+[Nr. XV-335](../../pakeitimai/2025/XV-335.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11995
 
 4. Šio įstatymo 26 straipsnio 2 dalyje nurodytos patronuojamosios įmonės vadovas, valdymo ir priežiūros organų nariai, kiek leidžia asmens (asmenų) turimos žinios ir gebėjimai, yra atsakingi už trečiosios valstybės įmonės tvarumo ataskaitos ir, kai taikytina, pareiškimo, nurodyto šio įstatymo 26 straipsnio 6 dalyje, parengimą pagal šio įstatymo 26 straipsnyje nustatytus reikalavimus ir (arba) šių dokumentų kartu su tvarumo atskaitomybės užtikrinimo išvada prieinamumo visuomenei užtikrinimą pagal įstatymuose priskirtą kompetenciją.
 
 5. Šio įstatymo 26 straipsnio 4 dalyje nurodyto filialo paskirtas (paskirti) vykdyti reikalavimus asmuo (asmenys), kiek leidžia asmens (asmenų) turimos žinios ir gebėjimai, užtikrina, kad trečiosios valstybės įmonės tvarumo ataskaita ir, kai taikytina, pareiškimas, nurodytas šio įstatymo 26 straipsnio 6 dalyje, būtų parengti pagal šio įstatymo 26 straipsnyje nustatytus reikalavimus ir (arba) užtikrintas šių dokumentų kartu su tvarumo atskaitomybės užtikrinimo išvada prieinamumas visuomenei.
 
-6. Už šio įstatymo 30 straipsnyje ir 31 straipsnio 3 dalyje nurodytos pelno mokesčio informacijos ataskaitos ir, kai taikytina, pareiškimo, nurodyto šio įstatymo 31 straipsnio 3 dalyje, parengimą ir (arba) prieinamumo visuomenei užtikrinimą pagal įstatymuose priskirtą kompetenciją, kiek leidžia asmens (asmenų) turimos žinios ir gebėjimai, atsako šio įstatymo 30 straipsnio 1 dalyje nurodytos pagrindinės patronuojančiosios įmonės ar atskiros įmonės vadovas, valdymo ir priežiūros organų nariai arba šio įstatymo 31 straipsnio 2 dalyje nurodytos patronuojamosios įmonės vadovas, valdymo ir priežiūros organų nariai arba asmuo (asmenys), paskirtas (paskirti) vykdyti informacijos atskleidimo reikalavimus filiale.
+6. Už šio įstatymo 30 straipsnio 1 dalyje ir 31 straipsnio 1 ir 4 dalyse nurodytos pelno mokesčio informacijos ataskaitos ir, kai taikytina, pareiškimo, nurodyto šio įstatymo 31 straipsnio 4 dalyje, parengimą ir (arba) prieinamumo visuomenei užtikrinimą pagal įstatymuose priskirtą kompetenciją, kiek leidžia asmens (asmenų) turimos žinios ir gebėjimai, atsako šio įstatymo 30 straipsnio 1 dalyje nurodytos pagrindinės patronuojančiosios įmonės ar atskiros įmonės vadovas, valdymo ir priežiūros organų nariai arba šio įstatymo 31 straipsnio 3 dalyje nurodytos patronuojamosios įmonės vadovas, valdymo ir priežiūros organų nariai arba asmuo (asmenys), paskirtas (paskirti) vykdyti informacijos atskleidimo reikalavimus filiale.
+Straipsnio dalies pakeitimai:
+[Nr. XV-335](../../pakeitimai/2025/XV-335.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11995
 
-7. Už (konsoliduotosios) mokėjimų valdžios institucijoms ataskaitos parengimą ir pateikimą Juridinių asmenų registro tvarkytojui atsako (patronuojamosios) įmonės vadovas.
+7. Už (konsoliduotosios) mokėjimų valdžios institucijoms ataskaitos parengimą ir pateikimą Juridinių asmenų registro duomenų tvarkytojui atsako (patronuojamosios) įmonės vadovas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-335](../../pakeitimai/2025/XV-335.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11995
 
 XIII SKYRIUS
 BAIGIAMOSIOS NUOSTATOS
@@ -869,12 +950,15 @@ BAIGIAMOSIOS NUOSTATOS
 5. Vyriausybė ir finansų ministras iki 2025 m. kovo 31 d. priima šio straipsnio 4 dalyje išdėstyto Įmonių ir įmonių grupių atskaitomybės įstatymo 15 straipsnio įgyvendinamuosius teisės aktus, susijusius su įmonių reorganizavimu ir likvidavimu.
 
 6. 2026 m. sausio 1 d. šio įstatymo 36 straipsnis papildomas 9 dalimi:
-
-„9. Juridinių asmenų registro tvarkytojas nepriima įmonės (įmonių grupės) pateikto metinių (konsoliduotųjų) finansinių ataskaitų rinkinio be auditoriaus išvados, jeigu auditas privalomas pagal įstatymus.“
+„9. Juridinių asmenų registro duomenų tvarkytojas nepriima įmonės (įmonių grupės) pateikto metinių (konsoliduotųjų) finansinių ataskaitų rinkinio be auditoriaus išvados, jeigu auditas privalomas pagal įstatymus.“
+Straipsnio dalies pakeitimai:
+[Nr. XV-335](../../pakeitimai/2025/XV-335.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11995
 
 7. 2023 m. gruodžio 31 d. pasibaigusių finansinių metų ataskaitų kokybės stebėsenai taikomas iki šio įstatymo įsigaliojimo dienos galiojęs teisinis reguliavimas.
 
-8. Jeigu sprendimas dėl įmonės reorganizavimo ar likvidavimo priimamas iki 2025 m. birželio 30 d., rengiant įmonės reorganizavimo ataskaitą ar likvidavimo ataskaitą ir teikiant ją Juridinių asmenų registro tvarkytojui taikomas iki šio įstatymo įsigaliojimo dienos galiojęs teisinis reguliavimas.
+8. Jeigu sprendimas dėl įmonės reorganizavimo ar likvidavimo priimamas iki 2025 m. birželio 30 d., rengiant įmonės reorganizavimo ataskaitą ar likvidavimo ataskaitą ir teikiant ją Juridinių asmenų registro duomenų tvarkytojui taikomas iki šio įstatymo įsigaliojimo dienos galiojęs teisinis reguliavimas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-335](../../pakeitimai/2025/XV-335.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11995
 
 9. Šio įstatymo 4 ir 5 straipsniuose nurodyti įmonių ir įmonių grupių piniginių dydžių kriterijai, pagal kuriuos nustatoma įmonės kategorija, taikomi rengiant ataskaitas pradedant 2024 m. sausio 1 d. ar vėliau prasidedančiais ataskaitiniais laikotarpiais.
 
@@ -882,9 +966,13 @@ BAIGIAMOSIOS NUOSTATOS
 
 11. Finansinių ataskaitų audito ir kitų užtikrinimo paslaugų įstatymo 2 straipsnio 39 dalies 1–3 punktuose nurodytos didelės viešojo intereso įmonės, kurių vidutinis metinis darbuotojų skaičius per ataskaitinius finansinius metus paskutinę tų metų dieną viršija 500, ir Finansinių ataskaitų audito ir kitų užtikrinimo paslaugų įstatymo 2 straipsnio 39 dalies 1–3 punktuose nurodytos didelės įmonių grupės patronuojančiosios įmonės, kurių vidutinis metinis darbuotojų skaičius per ataskaitinius finansinius metus paskutinę tų metų dieną viršija 500, informaciją tvarumo klausimais (konsoliduotojoje) vadovybės ataskaitoje pateikia pradedant 2024 m. sausio 1 d. ar vėliau prasidedančiais ataskaitiniais laikotarpiais.
 
-12. Kitos didelės įmonės, negu nurodyta šio straipsnio 11 dalyje, ir kitos didelės įmonių grupės, negu nurodyta šio straipsnio 11 dalyje, patronuojančiosios įmonės (konsoliduotąją) informaciją tvarumo klausimais (konsoliduotojoje) vadovybės ataskaitoje pateikia pradedant 2025 m. sausio 1 d. ar vėliau prasidedančiais ataskaitiniais laikotarpiais.
+12. Kitos didelės įmonės, negu nurodyta šio straipsnio 11 dalyje, ir kitos didelės įmonių grupės, negu nurodyta šio straipsnio 11 dalyje, patronuojančiosios įmonės (konsoliduotąją) informaciją tvarumo klausimais (konsoliduotojoje) vadovybės ataskaitoje pateikia pradedant 2027 m. sausio 1 d. ar vėliau prasidedančiais ataskaitiniais laikotarpiais.
+Straipsnio dalies pakeitimai:
+[Nr. XV-335](../../pakeitimai/2025/XV-335.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11995
 
-13. Mažos ir vidutinės įmonės, kurių vertybiniais popieriais leista prekiauti reguliuojamoje rinkoje, informaciją tvarumo klausimais (konsoliduotojoje) vadovybės ataskaitoje pateikia pradedant 2026 m. sausio 1 d. ar vėliau prasidedančiais ataskaitiniais laikotarpiais.
+13. Mažos ir vidutinės įmonės, kurių vertybiniais popieriais leista prekiauti reguliuojamoje rinkoje, informaciją tvarumo klausimais (konsoliduotojoje) vadovybės ataskaitoje pateikia pradedant 2028 m. sausio 1 d. ar vėliau prasidedančiais ataskaitiniais laikotarpiais.
+Straipsnio dalies pakeitimai:
+[Nr. XV-335](../../pakeitimai/2025/XV-335.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11995
 
 14. Kai (konsoliduotąją) informaciją tvarumo klausimais (konsoliduotojoje) vadovybės ataskaitoje pradėjusi teikti (patronuojančioji) įmonė pirmuosius 3 metus neturi visos reikiamos pateikti informacijos apie savo vertės grandinę, kaip nustatyta šio įstatymo 21 straipsnio 4 dalyje, ji savo (konsoliduotosios) vadovybės ataskaitos dalyje, skirtoje informacijai tvarumo klausimais, paaiškina, kokias pastangas deda siekdama gauti reikiamą informaciją apie savo vertės grandinę, nurodo priežastis, kodėl nebuvo gauta visa reikiama informacija, ir planus, kaip ji ateityje ketina gauti reikiamą informaciją.
 
@@ -941,6 +1029,10 @@ priedas
 Papildyta straipsnio dalimi:
 [Nr. XIV-3012](../../pakeitimai/2024/XIV-3012.md), 2024-10-03, paskelbta TAR 2024-10-10, i. k. 2024-17777
 
+7. 2025 m. balandžio 14 d. Europos Parlamento ir Tarybos direktyva (ES) 2025/794, kuria iš dalies keičiamos direktyvos (ES) 2022/2464 ir (ES) 2024/1760, kiek tai susiję su datomis, nuo kurių valstybės narės turi taikyti tam tikrus įmonių informacijos apie tvarumą teikimo ir įmonių tvarumo išsamaus patikrinimo reikalavimus.
+Papildyta straipsnio dalimi:
+[Nr. XV-335](../../pakeitimai/2025/XV-335.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11995
+
 _____________________
 
 Pakeitimai:
@@ -949,3 +1041,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-3012](../../pakeitimai/2024/XIV-3012.md), 2024-10-03, paskelbta TAR 2024-10-10, i. k. 2024-17777
 Lietuvos Respublikos įmonių ir įmonių grupių atskaitomybės įstatymo Nr. XIV-2811 3, 24 straipsnių ir priedo pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-335](../../pakeitimai/2025/XV-335.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11995
+Lietuvos Respublikos įmonių ir įmonių grupių atskaitomybės įstatymo Nr. XIV-2811 1, 2, 3, 4, 16, 17, 19, 20, 23, 31, 32, 35, 36, 37, 40, 41 straipsnių ir priedo pakeitimo įstatymas
