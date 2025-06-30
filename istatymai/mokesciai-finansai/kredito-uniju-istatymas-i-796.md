@@ -21,7 +21,9 @@ BENDROSIOS NUOSTATOS
 
 1. Apyvartai proporcingos išmokos – išmokos kredito unijos nariams ir asocijuotiems nariams (toliau – nariai) iš pelno, mokamos proporcingai kredito unijos narių palūkanų apyvartai kredito unijoje.
 
-2. Centrinė kredito unija – kaip ši sąvoka apibrėžta Lietuvos Respublikos centrinių kredito unijų įstatyme.
+2. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-307](../../pakeitimai/2025/XV-307.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11976
 
 3. Klientas – kredito unijos narys ar kitas asmuo, kuriam pagal šį įstatymą kredito unija teikia finansines paslaugas.
 
@@ -39,9 +41,10 @@ BENDROSIOS NUOSTATOS
 
 10. Papildomo pajaus vardinis dokumentas (toliau – papildomas pajus) – kredito unijos nario, turinčio pagrindinį pajų, įsigytas pajaus vardinis dokumentas, kuriuo suteikiama teisė gauti dividendus, taip pat kitos šiame įstatyme nustatytos teisės, tačiau nesuteikiama balso teisė kredito unijos visuotiniame narių susirinkime.
 
-11. Kitos šio įstatymo sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos finansų įstaigų įstatyme, Lietuvos Respublikos indėlių ir įsipareigojimų investuotojams draudimo įstatyme ir Lietuvos Respublikos kooperatinių bendrovių (kooperatyvų) įstatyme.
+11. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos centrinių kredito unijų įstatyme, Lietuvos Respublikos finansų įstaigų įstatyme, Lietuvos Respublikos indėlių ir įsipareigojimų investuotojams draudimo įstatyme, Lietuvos Respublikos kooperatinių bendrovių (kooperatyvų) įstatyme ir Reglamente (ES) 2022/2554.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1693](../../pakeitimai/2019/XIII-2132--2023-01-01.md), 2022-12-20, paskelbta TAR 2022-12-30, i. k. 2022-27550
+[Nr. XV-307](../../pakeitimai/2025/XV-307.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11976
 
 3 straipsnis. Kredito unijos pavadinimas, teisinė forma, buveinė, veiklos tikslas, kredito unijos veiklą reglamentuojantys teisės aktai
 
@@ -54,6 +57,10 @@ Straipsnio dalies pakeitimai:
 4. Kredito unijos pagrindinis veiklos tikslas – tenkinant savo narių ūkinius ir socialinius poreikius teikti savo nariams indėlių ir kitų grąžintinų lėšų priėmimo, skolinimo ir kitas finansines paslaugas.
 
 5. Kredito unijos savo veikloje vadovaujasi Lietuvos Respublikos civiliniu kodeksu, šiuo įstatymu, kitais įstatymais, priežiūros institucijos priimtais teisės aktais ir savo įstatais. Kredito unijos taip pat vadovaujasi Lietuvos Respublikos finansų įstaigų įstatymu, Lietuvos Respublikos kooperatinių bendrovių (kooperatyvų) įstatymu, jeigu šis įstatymas nenustato kitaip.
+
+6. Kredito unijoms, išskyrus kredito unijas, kurios paslaugoms teikti ar veiklai vykdyti valdo ir (ar) tvarko tinklų ir informacines sistemas nepriklausomai nuo centrinių kredito unijų, netaikomi Reglamente (ES) 2022/2554 nustatyti reikalavimai.
+Papildyta straipsnio dalimi:
+[Nr. XV-307](../../pakeitimai/2025/XV-307.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11976
 
 4 straipsnis. Kredito unijos narystė centrinėje kredito unijoje
 
@@ -1274,6 +1281,10 @@ Straipsnio pakeitimai:
 
 7) trukdoma priežiūros institucijai arba jos įgaliotiems asmenims atlikti patikrinimus;
 
+71) pažeidžiami kredito unijoms, kurios paslaugoms teikti ar veiklai vykdyti valdo ir (ar) tvarko tinklų ir informacines sistemas nepriklausomai nuo centrinių kredito unijų, taikomi Reglamente (ES) 2022/2554 nustatyti reikalavimai;
+Papildyta straipsnio punktu:
+[Nr. XV-307](../../pakeitimai/2025/XV-307.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11976
+
 8) padaromi kiti įstatymų, tarp jų Lietuvos Respublikos indėlių ir įsipareigojimų investuotojams draudimo įstatymo, kitų teisės aktų, kurių laikymosi priežiūra priskirta priežiūros institucijos kompetencijai, pažeidimai arba yra grėsmė, kad dėl kredito unijos veiklos arba dėl finansinės būklės būtų pažeisti visuomenės ir (arba) klientų interesai arba sutriktų Lietuvos Respublikos kredito unijų sistemos funkcionavimas.
 
 2. Poveikio priemonių taikymo tvarką nustato Lietuvos banko įstatymas.
@@ -1788,7 +1799,14 @@ priedas
 
 ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
-1. 2014 m. balandžio 16 d. Europos Parlamento ir Tarybos direktyva 2014/49/ES dėl indėlių garantijų sistemų (OL 2014 L 173, p. 149).
+1. 2014 m. balandžio 16 d. Europos Parlamento ir Tarybos direktyva 2014/49/ES dėl indėlių garantijų sistemų.
+
+2. 2022 m. gruodžio 14 d. Europos Parlamento ir Tarybos reglamentas (ES) 2022/2554 dėl skaitmeninės veiklos atsparumo finansų sektoriuje, kuriuo iš dalies keičiami reglamentai (EB) Nr. 1060/2009, (ES) Nr. 648/2012, (ES) Nr. 600/2014, (ES) Nr. 909/2014 ir (ES) 2016/1011.
+
+__________________
+
+Priedo pakeitimai:
+[Nr. XV-307](../../pakeitimai/2025/XV-307.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11976
 
 Pakeitimai:
 
@@ -1968,3 +1986,8 @@ Lietuvos Respublikos kredito unijų įstatymo Nr. I-796 2, 5, 8, 10, 22, 23, 25,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2828](../../pakeitimai/2024/XIV-2828.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12150
 Lietuvos Respublikos kredito unijų įstatymo Nr. I-796 18, 22, 24, 26, 50 ir 51 straipsnių pakeitimo įstatymas
+
+19.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-307](../../pakeitimai/2025/XV-307.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11976
+Lietuvos Respublikos kredito unijų įstatymo Nr. I-796 2, 3, 61 straipsnių ir priedo pakeitimo įstatymas
