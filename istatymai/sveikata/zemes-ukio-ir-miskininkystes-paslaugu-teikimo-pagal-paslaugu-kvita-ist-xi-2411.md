@@ -16,6 +16,8 @@ Vilnius
 1. Paslaugų kvito blankų gamybą ir pardavimą organizuoja valstybės įmonė Žemės ūkio duomenų centras.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1305](../../pakeitimai/2022/XIV-1305.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15632
+[Nr. XIV-3123](../../pakeitimai/2024/XIV-3123.md), 2024-11-12, paskelbta TAR 2024-11-20, i. k. 2024-20205
+[Nr. XV-360](../../pakeitimai/2025/XIV-3123--2025-07-01.md), 2025-06-26, paskelbta TAR 2025-06-30, i. k. 2025-12021
 
 2. Valstybinio socialinio draudimo fondo administravimo įstaigos atlieka funkcijas, susijusias su duomenų apie asmenų suteiktas žemės ūkio ir miškininkystės paslaugas pagal paslaugų kvitus administravimu ir sveikatos draudimo įmokų surinkimu.
 
@@ -105,3 +107,8 @@ Lietuvos Respublikos žemės ūkio ir miškininkystės paslaugų teikimo pagal p
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-3123](../../pakeitimai/2024/XIV-3123.md), 2024-11-12, paskelbta TAR 2024-11-20, i. k. 2024-20205
 Lietuvos Respublikos žemės ūkio ir miškininkystės paslaugų teikimo pagal paslaugų kvitą įstatymo Nr. XI-2411 2 ir 4 straipsnių pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-360](../../pakeitimai/2025/XIV-3123--2025-07-01.md), 2025-06-26, paskelbta TAR 2025-06-30, i. k. 2025-12021
+Lietuvos Respublikos žemės ūkio ir miškininkystės paslaugų teikimo pagal paslaugų kvitą įstatymo Nr. XI-2411 2 ir 4 straipsnių pakeitimo įstatymo Nr. XIV-3123 1 straipsnio pakeitimo įstatymas
