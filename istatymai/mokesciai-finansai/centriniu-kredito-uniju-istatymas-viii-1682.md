@@ -57,10 +57,11 @@ Straipsnio dalies pakeitimai:
 
 12. Papildomas pajus – centrinės kredito unijos nario įsigytas pajus, nesuteikiantis balso teisės centrinės kredito unijos visuotiniame narių susirinkime, tačiau suteikiantis teisę gauti dividendus.
 
-13. Kitos šio įstatymo sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos finansų įstaigų įstatyme, Lietuvos Respublikos finansinio tvarumo įstatyme, Lietuvos Respublikos vertybinių popierių įstatyme, 2013 m. birželio 26 d. Europos Parlamento ir Tarybos reglamente (ES) Nr. 575/2013 dėl prudencinių reikalavimų kredito įstaigoms ir investicinėms įmonėms ir kuriuo iš dalies keičiamas Reglamentas (ES) Nr. 648/2012 (su visais pakeitimais) ir 2012 m. liepos 4 d. Europos Parlamento ir Tarybos reglamente (ES) Nr. 648/2012 dėl ne biržos išvestinių finansinių priemonių, pagrindinių sandorio šalių ir sandorių duomenų saugyklų (su visais pakeitimais).
+13. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos finansų įstaigų įstatyme, Lietuvos Respublikos finansinio tvarumo įstatyme, Lietuvos Respublikos finansinės apskaitos įstatyme, Lietuvos Respublikos kredito unijų įstatyme, Lietuvos Respublikos vertybinių popierių įstatyme, 2013 m. birželio 26 d. Europos Parlamento ir Tarybos reglamente (ES) Nr. 575/2013 dėl prudencinių reikalavimų kredito įstaigoms ir investicinėms įmonėms ir kuriuo iš dalies keičiamas Reglamentas (ES) Nr. 648/2012 (su visais pakeitimais), 2012 m. liepos 4 d. Europos Parlamento ir Tarybos reglamente (ES) Nr. 648/2012 dėl ne biržos išvestinių finansinių priemonių, pagrindinių sandorio šalių ir sandorių duomenų saugyklų (su visais pakeitimais) ir Reglamente (ES) 2022/2554.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2023](../../pakeitimai/2019/XIII-2023.md), 2019-03-26, paskelbta TAR 2019-04-03, i. k. 2019-05394
 [Nr. XIV-765](../../pakeitimai/2021/XIV-765.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26894
+[Nr. XV-296](../../pakeitimai/2025/XV-296.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11965
 
 3 straipsnis. Centrinės kredito unijos pavadinimas, teisinė forma, jos veiklą reglamentuojantys teisės aktai
 
@@ -461,7 +462,9 @@ Straipsnio dalies pakeitimai:
 
 7. Stebėtojų tarybos posėdis yra teisėtas, kai jame dalyvauja daugiau kaip pusė jos narių. Nutarimas laikomas priimtu, jeigu už jį balsavo daugiau dalyvaujančių posėdyje stebėtojų tarybos narių negu prieš. Stebėtojų tarybos nariai turi lygias teises. Balsavimo metu kiekvienas narys turi vieną balsą. Balsams pasiskirsčius po lygiai, lemia stebėtojų tarybos pirmininko balsas. Jeigu stebėtojų tarybos narys negali atvykti į posėdį, jis savo valią – už ar prieš balsuojamą nutarimą, su kurio projektu jis susipažinęs, gali pranešti raštu.
 
-8. Stebėtojų taryba turi teisę pasikviesti nepriklausomą auditorių patikrinti ir įvertinti centrinės kredito unijos finansinių ataskaitų ir buhalterinės apskaitos. Centrinės kredito unijos visuotinis narių susirinkimas gali nustatyti limitą lėšų, kurias galima skirti auditoriaus paslaugoms apmokėti.
+8. Stebėtojų taryba turi teisę pasikviesti nepriklausomą auditorių patikrinti ir įvertinti centrinės kredito unijos finansinių ataskaitų ir finansinės apskaitos. Centrinės kredito unijos visuotinis narių susirinkimas gali nustatyti limitą lėšų, kurias galima skirti auditoriaus paslaugoms apmokėti.
+Straipsnio dalies pakeitimai:
+[Nr. XV-296](../../pakeitimai/2025/XV-296.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11965
 
 9. Stebėtojų tarybos reikalavimu centrinės kredito unijos valdyba ir administracijos vadovai privalo pateikti tarybai dokumentus, susijusius su centrinės kredito unijos veikla, taip pat sudaryti sąlygas patikrinti centrinės kredito unijos veiklą.
 
@@ -529,7 +532,9 @@ Straipsnio dalies numeracijos pakeitimas:
 
 2. Centrinės kredito unijos administracijos vadovai vadovauja centrinės kredito unijos veiklai ir vykdo visuotinio narių susirinkimo, stebėtojų tarybos ir valdybos nutarimus.
 
-3. Centrinės kredito unijos administracijos vadovai negali atlikti vyriausiojo buhalterio pareigų, būti centrinės kredito unijos stebėtojų tarybos nariais, kitos centrinės kredito unijos, kredito unijos ar banko valdybos nariais ar administracijos vadovais.
+3. Centrinės kredito unijos administracijos vadovai negali atlikti centrinės kredito unijos finansinę apskaitą tvarkančio asmens pareigų, būti centrinės kredito unijos stebėtojų tarybos nariais, kitos centrinės kredito unijos, kredito unijos ar banko valdybos nariais ar administracijos vadovais.
+Straipsnio dalies pakeitimai:
+[Nr. XV-296](../../pakeitimai/2025/XV-296.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11965
 
 22 straipsnis. Centrinės kredito unijos vadovai ir darbuotojai
 
@@ -890,7 +895,9 @@ CENTRINĖS KREDITO UNIJOS APSKAITA, FINANSINIŲ ATASKAITŲ RINKINIAI IR AUDITAS
 
 41 straipsnis. Apskaita
 
-1. Centrinė kredito unija buhalterinę apskaitą privalo tvarkyti vadovaudamasi Lietuvos Respublikos įstatymais ir kitais teisės aktais, taip pat centrinės kredito unijos pasirinkta apskaitos politika, įgyvendinama atsižvelgiant į konkrečias sąlygas ir vadovaujantis tarptautiniais apskaitos standartais.
+1. Centrinė kredito unija finansinę apskaitą privalo tvarkyti vadovaudamasi Lietuvos Respublikos įstatymais ir kitais teisės aktais, taip pat centrinės kredito unijos pasirinkta apskaitos politika, įgyvendinama atsižvelgiant į konkrečias sąlygas ir vadovaujantis tarptautiniais finansinės atskaitomybės standartais.
+Straipsnio dalies pakeitimai:
+[Nr. XV-296](../../pakeitimai/2025/XV-296.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11965
 
 2. Apskaitos politika turi apimti bendruosius apskaitos principus, apskaitos metodus ir taisykles, skirtas centrinės kredito unijos apskaitai tvarkyti ir finansinių ataskaitų rinkiniams sudaryti ir pateikti.
 
@@ -962,10 +969,11 @@ Straipsnio dalies pakeitimai:
 
 44 straipsnis. Reikalavimai auditoriui ir audito įmonei, jų pareigos ir atsakomybė
 
-Reikalavimus auditoriui ir audito įmonei, jų pareigas ir atsakomybę nustato Finansų įstaigų įstatymas, Lietuvos Respublikos finansinių ataskaitų audito įstatymas.
+Reikalavimus auditoriui ir audito įmonei, jų pareigas ir atsakomybę nustato Finansų įstaigų įstatymas, Lietuvos Respublikos finansinių ataskaitų audito ir kitų užtikrinimo paslaugų įstatymas.
 
 Straipsnio pakeitimai:
 [Nr. XIII-101](../../pakeitimai/2016/XIII-101.md), 2016-12-15, paskelbta TAR 2016-12-23, i. k. 2016-29413
+[Nr. XV-296](../../pakeitimai/2025/XV-296.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11965
 
 DEVINTASIS SKIRSNIS
 CENTRINĖS KREDITO UNIJOS PRIEŽIŪRA
@@ -1145,7 +1153,9 @@ Straipsnio naikinimas:
 
 5) šios dalies 1–4 punktuose nurodytų subjektų kontroliuojami asmenys;
 
-6) asmenys, su kuriais centrinė kredito unija yra sudariusi sandorius dėl centrinės kredito unijos veiklą papildančių paslaugų pirkimo, taip pat kiti asmenys, kuriems šios dalies 2, 3 ir 4 punktuose nurodyti subjektai yra perdavę veiklos funkcijas arba veiklą.
+6) asmenys, su kuriais centrinė kredito unija yra sudariusi sandorius dėl centrinės kredito unijos veiklą papildančių paslaugų pirkimo, taip pat kiti asmenys, kuriems šios dalies 1, 2, 3 ir 4 punktuose nurodyti subjektai yra perdavę funkcijų ar veiklos vykdymą, įskaitant informacinių ir ryšių technologijų paslaugas teikiančias trečiąsias šalis, nustatytas Reglamento (ES) 2022/2554 V skyriuje.
+Straipsnio punkto pakeitimai:
+[Nr. XV-296](../../pakeitimai/2025/XV-296.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11965
 
 2. Šio straipsnio 1 dalies 1–4 punktuose nurodyti asmenys privalo teikti priežiūros institucijos reikalaujamą informaciją net ir tuo atveju, jeigu tokia informacija sudaro centrinės kredito unijos paslaptį, komercinę paslaptį arba yra konfidenciali dėl kitų priežasčių.
 
@@ -1153,7 +1163,9 @@ Straipsnio naikinimas:
 
 1) reikalauti pateikti dokumentus;
 
-2) tikrinti šio straipsnio 1 dalies 1–4 punktuose nurodytų asmenų buhalterinės apskaitos registrus, dokumentus, kompiuteriuose ir kitose laikmenose esančią informaciją, kitus patikrinimui reikalingus informacijos šaltinius, gauti jų kopijas arba išrašus;
+2) tikrinti šio straipsnio 1 dalies 1–4 punktuose nurodytų asmenų finansinės apskaitos registrus, dokumentus, kompiuteriuose ir kitose laikmenose esančią informaciją, kitus patikrinimui reikalingus informacijos šaltinius, gauti jų kopijas arba išrašus;
+Straipsnio punkto pakeitimai:
+[Nr. XV-296](../../pakeitimai/2025/XV-296.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11965
 
 3) apklausti ir gauti bet kurio šio straipsnio 1 dalies 1–4 punktuose nurodyto asmens arba jų atstovų ar darbuotojų paaiškinimus raštu arba žodžiu;
 
@@ -1230,6 +1242,10 @@ Straipsnio pakeitimai:
 8) centrinės kredito unijos vadovais paskiriami arba centrinės kredito unijos vadovų pareigas eina vienas ar keli asmenys, neatitinkantys šio įstatymo ir kitų teisės aktų, kurių laikymosi priežiūra priskirta priežiūros institucijos kompetencijai, nustatytų kvalifikacijos, reputacijos ir patirties reikalavimų tokioms pareigoms eiti;
 
 9) trukdoma priežiūros institucijai ar jos įgaliotiems asmenims atlikti patikrinimus;
+
+91) pažeidžiami Reglamente (ES) 2022/2554 nustatyti reikalavimai;
+Papildyta straipsnio punktu:
+[Nr. XV-296](../../pakeitimai/2025/XV-296.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11965
 
 10) padaromi kiti įstatymų, kitų teisės aktų, kurių laikymosi priežiūra priskirta priežiūros institucijos kompetencijai, pažeidimai arba yra grėsmė, kad dėl centrinės kredito unijos veiklos arba finansinės būklės būtų pažeisti visuomenės ir (arba) klientų interesai.
 
@@ -1552,6 +1568,14 @@ Punkto pakeitimai:
 Punkto pakeitimai:
 [Nr. XIV-2887](../../pakeitimai/2024/XIV-2713.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13496
 
+5. 2022 m. gruodžio 14 d. Europos Parlamento ir Tarybos direktyva (ES) 2022/2556, kuria iš dalies keičiamos direktyvos 2009/65/EB, 2009/138/EB, 2011/61/ES, 2013/36/ES, 2014/59/ES, 2014/65/ES, (ES) 2015/2366 ir (ES) 2016/2341 dėl finansų sektoriaus skaitmeninės veiklos atsparumo.
+Papildyta punktu:
+[Nr. XV-296](../../pakeitimai/2025/XV-296.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11965
+
+6. 2022 m. gruodžio 14 d. Europos Parlamento ir Tarybos reglamentas (ES) 2022/2554 dėl skaitmeninės veiklos atsparumo finansų sektoriuje, kuriuo iš dalies keičiami reglamentai (EB) Nr. 1060/2009, (ES) Nr. 648/2012, (ES) Nr. 600/2014, (ES) Nr. 909/2014 ir (ES) 2016/1011.
+Papildyta punktu:
+[Nr. XV-296](../../pakeitimai/2025/XV-296.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11965
+
 Priedo pakeitimai:
 [Nr. XIV-765](../../pakeitimai/2021/XIV-765.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26894
 
@@ -1745,3 +1769,8 @@ Lietuvos Respublikos centrinių kredito unijų įstatymo Nr. VIII-1682 49 straip
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2887](../../pakeitimai/2024/XIV-2713.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13496
 Lietuvos Respublikos centrinių kredito unijų įstatymo Nr. VIII-1682 4 straipsnio ir priedo pakeitimo įstatymas
+
+24.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-296](../../pakeitimai/2025/XV-296.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11965
+Lietuvos Respublikos centrinių kredito unijų įstatymo Nr. VIII-1682 2, 19, 21, 41, 44, 51, 55 straipsnių ir priedo pakeitimo įstatymas
