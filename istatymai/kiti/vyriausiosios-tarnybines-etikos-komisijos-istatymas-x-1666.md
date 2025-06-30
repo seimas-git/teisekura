@@ -304,7 +304,9 @@ Papildyta straipsnio punktu:
 
 1. VTEK, vykdydama savo įgaliojimus, turi teisę:
 
-1) gauti iš institucijų ir įstaigų, kitų juridinių asmenų, įskaitant Lietuvos banką, Lietuvos Respublikos teritorijoje veikiančius bankus, finansų ar kredito įstaigas, visą reikiamą informaciją, paaiškinimus ir dokumentus, taip pat naudotis valstybės registruose ir informacinėse sistemose tvarkomais duomenimis, įskaitant asmens duomenis ir specialių kategorijų asmens duomenis, ir informacija, reikalingais VTEK įgaliojimams vykdyti. Jeigu reikiama informacija per nustatytą terminą be svarbių priežasčių nepateikiama, VTEK turi teisę teisės aktų nustatyta tvarka kreiptis į teismą dėl atitinkamo subjekto veiksmų ir atsakomybės;
+1) gauti iš fizinių asmenų, kurie motyvuotu Komisijos sprendimu gali turėti reikšmingos informacijos, dokumentų ar pateikti paaiškinimus VTEK gauto pranešimo pagrįstumui įvertinti ar atliekamam tyrimui, institucijų ir įstaigų, kitų juridinių asmenų, įskaitant Lietuvos banką, Lietuvos Respublikos teritorijoje veikiančius bankus, finansų ar kredito įstaigas, visą reikiamą informaciją, paaiškinimus ir dokumentus, taip pat naudotis valstybės registruose ir informacinėse sistemose tvarkomais duomenimis, įskaitant asmens duomenis ir specialių kategorijų asmens duomenis, ir informacija, reikalingais VTEK įgaliojimams vykdyti. Jeigu reikiama informacija per nustatytą terminą be svarbių priežasčių nepateikiama arba atsisakoma ją pateikti, VTEK turi teisę šio straipsnio 3 dalyje nustatyta tvarka kreiptis į teismą, prašydama įpareigoti fizinį asmenį, instituciją ar įstaigą, kitą juridinį asmenį pateikti Komisijai reikiamą informaciją, paaiškinimus ir dokumentus;
+Straipsnio punkto pakeitimai:
+[Nr. XV-365](../../pakeitimai/2025/XV-365.md), 2025-06-26, paskelbta TAR 2025-06-30, i. k. 2025-12026
 
 2) perduoti institucijos ar įstaigos vadovui ar įstaigos vadovą į pareigas priimančiam ar skiriančiam subjektui arba kolegialiai valstybės ar savivaldybių institucijai atlikti tyrimą, kai yra pagrįstos informacijos apie galimą Viešųjų ir privačių interesų derinimo įstatymo, Valstybės politikų elgesio kodekso ar kito tarnybinę etiką ir elgesio normas reglamentuojančio teisės akto nuostatų nesilaikymą;
 
@@ -343,6 +345,10 @@ Papildyta straipsnio punktu:
 [Nr. XIV-2169](../../pakeitimai/2023/XIV-2169.md), 2023-09-19, paskelbta TAR 2023-09-21, i. k. 2023-18496
 
 2. VTEK arba VTEK pirmininkas gali pavesti VTEK nariams kuruoti atskiras VTEK veiklos sritis.
+
+3. Šio straipsnio 1 dalies 1 punkte nurodytas prašymas dėl fizinio asmens, institucijos ar įstaigos, kito juridinio asmens įpareigojimo paduodamas pirmosios instancijos administraciniam teismui. Prašyme turi būti nurodytas prašomo įpareigoti fizinio asmens vardas ir pavardė arba institucijos ar įstaigos, kito juridinio asmens pavadinimas, aplinkybės, dėl kurių VTEK kreipiasi į teismą, bei informacija, paaiškinimai ir dokumentai, kuriuos teismo prašoma įpareigoti pateikti. Teismas prašymą išnagrinėja ir motyvuotą nutartį prašymą patenkinti arba atmesti priima ne vėliau kaip per 72 valandas nuo prašymo pateikimo momento. Jeigu VTEK nesutinka su pirmosios instancijos administracinio teismo nutartimi atmesti prašymą arba patenkinti prašymą iš dalies, ji turi teisę per 7 dienas nuo šios nutarties priėmimo dienos apskųsti šią nutartį Lietuvos vyriausiajam administraciniam teismui. Lietuvos vyriausiasis administracinis teismas Komisijos skundą dėl pirmosios instancijos administracinio teismo nutarties turi išnagrinėti ne vėliau kaip per 7 dienas nuo skundo priėmimo dienos. Teismai, nagrinėdami VTEK prašymus ir skundus dėl įpareigojimo pateikti Komisijai reikiamą informaciją, paaiškinimus ir dokumentus, privalo užtikrinti pateiktos informacijos slaptumą.
+Papildyta straipsnio dalimi:
+[Nr. XV-365](../../pakeitimai/2025/XV-365.md), 2025-06-26, paskelbta TAR 2025-06-30, i. k. 2025-12026
 
 19 straipsnis. VTEK veiklos ataskaita
 
@@ -582,7 +588,9 @@ Straipsnio punkto pakeitimai:
 
 29 straipsnis. VTEK reikalavimų privalomumas
 
-1. Asmenys VTEK reikalavimu privalo nedelsdami arba ne vėliau kaip iki VTEK nurodyto termino pabaigos pateikti informaciją, reikalingą VTEK įgaliojimams vykdyti, ar įvykdyti kitus teisėtus VTEK reikalavimus.
+1. Fiziniai asmenys, institucijos ar įstaigos, kiti juridiniai asmenys VTEK reikalavimu privalo nedelsdami arba ne vėliau kaip iki VTEK nurodyto termino pabaigos pateikti informaciją, paaiškinimus ir dokumentus, reikalingus VTEK įgaliojimams vykdyti, ar įvykdyti kitus teisėtus VTEK reikalavimus.
+Straipsnio dalies pakeitimai:
+[Nr. XV-365](../../pakeitimai/2025/XV-365.md), 2025-06-26, paskelbta TAR 2025-06-30, i. k. 2025-12026
 
 2. Nagrinėdama pranešimą, VTEK turi teisę kreiptis į asmenį, dėl kurio veikos atliekamas tyrimas, su prašymu per nurodytą terminą pateikti rašytinį paaiškinimą ir jį pagrindžiančius dokumentus.
 
@@ -738,3 +746,8 @@ Lietuvos Respublikos Vyriausiosios tarnybinės etikos komisijos įstatymo Nr. X-
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1610](../../pakeitimai/2022/XIV-1610.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25190
 Lietuvos Respublikos Vyriausiosios tarnybinės etikos komisijos įstatymo Nr. X-1666 27 ir 32 straipsnių pakeitimo įstatymas
+
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-365](../../pakeitimai/2025/XV-365.md), 2025-06-26, paskelbta TAR 2025-06-30, i. k. 2025-12026
+Lietuvos Respublikos Vyriausiosios tarnybinės etikos komisijos įstatymo Nr. X-1666 18 ir 29 straipsnių pakeitimo įstatymas
