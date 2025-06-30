@@ -3047,7 +3047,9 @@ Straipsnio punkto pakeitimai:
 
 6) barstyti iš lėktuvų chemines augalų apsaugos priemones ir mineralines trąšas;
 
-7) naudoti skystąsias trąšas;
+7) naudoti skystuosius tręšiamuosius produktus ir kitas tręšimui naudojamas skystąsias medžiagas, išskyrus tręšiant augalus per lapus;
+Straipsnio punkto pakeitimai:
+[Nr. XV-394](../../pakeitimai/2025/XV-202.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12147
 
 8) į karstines smegduobes leisti bet kokius skysčius ir versti bet kokias kietas medžiagas (nuotekas, drenažo vandenis, atliekas ir panašiai), išskyrus gruntą, kai užverčiama smegduobė;
 
@@ -4305,3 +4307,13 @@ Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatymo Nr. XIII
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-201](../../pakeitimai/2025/XV-201.md), 2025-05-15, paskelbta TAR 2025-05-22, i. k. 2025-09084
 Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatymo Nr. XIII-2166 92, 96 straipsnių, VI skyriaus antrojo skirsnio pavadinimo pakeitimo ir 91, 93, 94 straipsnių pripažinimo netekusiais galios įstatymas
+
+17.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-202](../../pakeitimai/2025/XV-202.md), 2025-05-15, paskelbta TAR 2025-05-22, i. k. 2025-09085
+Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatymo Nr. XIII-2166 X skyriaus antrojo skirsnio pakeitimo įstatymas
+
+18.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-394](../../pakeitimai/2025/XV-202.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12147
+Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatymo Nr. XIII-2166 108 straipsnio pakeitimo įstatymas
