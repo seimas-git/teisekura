@@ -1045,7 +1045,9 @@ Straipsnio dalies pakeitimai:
 
 13) užtikrina įstatymų ir kitų teisės aktų nustatytų išmokų iš valstybės biudžeto teisingą skyrimą ir (ar) mokėjimą laiku;
 
-14) nagrinėja apdraustųjų asmenų, draudėjų, socialinio draudimo ir kitų išmokų, kurių skyrimas ir (ar) mokėjimas pavestas Fondo administravimo įstaigoms, gavėjų, asmens sveikatos priežiūros įstaigų, kitų suinteresuotų asmenų skundus dėl Fondo administravimo įstaigų valstybės tarnautojų ir darbuotojų veiksmų bei sprendimų;
+14) nagrinėja apdraustųjų asmenų, draudėjų, socialinio draudimo ir kitų išmokų, kurių skyrimas ir (ar) mokėjimas pavestas Fondo administravimo įstaigoms, gavėjų, asmens sveikatos priežiūros įstaigų, kitų suinteresuotų asmenų skundus dėl Fondo valdybos teritorinių skyrių ar jų valstybės tarnautojų ir darbuotojų veiksmų bei sprendimų, įskaitant Fondo valdybos teritorinių skyrių automatizuotus veiksmus ir (ar) automatizuotus administracinius sprendimus;
+Straipsnio punkto pakeitimai:
+[Nr. XV-347](../../pakeitimai/2025/XV-347.md), 2025-06-26, paskelbta TAR 2025-06-30, i. k. 2025-12013
 
 15) organizuoja ir vykdo asmenų, kuriems ligos išmokas, netekto darbingumo, negalios pensijas ar kitas išmokas iš Fondo biudžeto ar valstybės biudžeto moka Fondo administravimo įstaigos, neįgalumo lygio, laikinojo nedarbingumo ar dalyvumo (iki 2023 m. gruodžio 31 d. – darbingumo) lygio, jo priežasties, atsiradimo laiko ar termino nustatymo pagrįstumo ir teisėtumo tikrinimus, tais klausimais teikia metodinę ir praktinę pagalbą Fondo administravimo įstaigoms;
 Straipsnio punkto pakeitimai:
@@ -1346,22 +1348,65 @@ Straipsnio dalies pakeitimai:
 
 9. Fondo administravimo įstaigų valstybės tarnautojai ar darbuotojai, įgyvendindami įstatymų jiems suteiktas teises ir eidami pareigas, atliekamus veiksmus įformina dokumentais. Jų formas (akto, pažymos, nurodymo, nutarimo, raginimo ir kt.) ir užpildymo tvarką nustato Fondo valdybos direktorius.
 
+401 straipsnis. Fondo administravimo įstaigų veiklos automatizavimas
+
+1. Fondo valdyba, įgyvendindama viešojo administravimo principus – efektyvumo, naujovių ir atvirumo permainoms bei objektyvumo, – užtikrina sisteminį Fondo administravimo įstaigų veiklos optimizavimą ir automatizavimą, įskaitant teikiamų administracinių paslaugų ir priimamų administracinių sprendimų automatizavimą.
+
+2. Automatizuotinus Fondo administravimo įstaigų veiksmus ir administracinius sprendimus, jų priėmimo technines sąlygas ir procedūras nustato Fondo valdyba.
+
+3. Automatizuotiems Fondo administravimo įstaigų administraciniams sprendimams taikomos šios nuostatos:
+
+1) automatizuotame administraciniame sprendime turi būti nurodyta:
+
+a) administracinį sprendimą priėmusios Fondo administravimo įstaigos pavadinimas;
+
+b) administracinio sprendimo data;
+
+c) administraciniam sprendimui suteiktas registracijos numeris;
+
+d) atliekamas tvarkomasis veiksmas arba asmenims nustatytos teisės ir (ar) pareigos;
+
+e) administracinio sprendimo teisinis ir faktinis pagrindai ar kitos administraciniam sprendimui įtakos turėjusios aplinkybės;
+
+f) administracinio sprendimo motyvai;
+
+g) kad administracinis sprendimas yra priimtas automatizuotai;
+
+h) informacija apie asmens, dėl kurio priimtas automatizuotas administracinis sprendimas, teisę kreiptis su prašymu į Fondo administravimo įstaigą reikalaujant žmogaus įsikišimo ir sprendimo, priimto po žmogaus vertinimo, paaiškinimo; teisės aktas, reglamentuojantis šios teisės įgyvendinimo tvarką;
+
+i) administracinio sprendimo apskundimo tvarka, nurodant konkrečią skundą nagrinėjančią instituciją ar įstaigą, skundo padavimo terminą ir teisės aktą, reglamentuojantį apskundimo tvarką;
+
+2) automatizuoto administracinio sprendimo autentiškumas ir (ar) vientisumas patvirtinamas Fondo administravimo įstaigos vadovo ar jo įgalioto valstybės tarnautojo parašu, Fondo administravimo įstaigos elektroniniu spaudu ar kitomis administracinio sprendimo autentiškumo ir (ar) vientisumo užtikrinimo technologinėmis priemonėmis, kurios gali būti naudojamos atsižvelgiant į atitinkamo dokumento specifikaciją.
+
+4. Asmuo, dėl kurio priimtas automatizuotas administracinis sprendimas, turi teisę per 5 darbo dienas nuo tos dienos, kurią sužinojo arba turėjo sužinoti apie tokio sprendimo priėmimą, bet ne vėliau kaip iki skundo dėl automatizuoto administracinio sprendimo padavimo kreiptis su prašymu į sprendimą priėmusią Fondo administravimo įstaigą, reikalaudamas žmogaus įsikišimo ir sprendimo, priimto po žmogaus vertinimo, paaiškinimo.
+
+5. Gavusi asmens, dėl kurio priimtas automatizuotas administracinis sprendimas, prašymą, reikalaujantį žmogaus įsikišimo ir sprendimo, priimto po žmogaus vertinimo, paaiškinimo, Fondo administravimo įstaiga paveda šį prašymą nagrinėti savo darbuotojui (-ams). Nagrinėdama tokį prašymą Fondo administravimo įstaiga privalo įvertinti sprendimo tinkamumą – ar jis atitinka šio straipsnio 3 dalyje nustatytus reikalavimus, ar nėra pagrindų atlikti klaidų ištaisymo procedūrą arba pripažinti sprendimą netekusiu galios Lietuvos Respublikos viešojo administravimo įstatymo nustatyta tvarka. Jeigu pripažinus automatizuotą administracinį sprendimą netekusiu galios išlieka teisinis pagrindas priimti naują administracinį sprendimą, Fondo administravimo įstaiga savo iniciatyva priima naują administracinį sprendimą. Asmeniui, kuris kreipėsi su prašymu, reikalaudamas žmogaus įsikišimo ir sprendimo, priimto po žmogaus vertinimo, paaiškinimo, pateikiami reikiami paaiškinimai, susiję atitinkamai su paliktu galioti automatizuotu administraciniu sprendimu ar dėl jo priimtu kitokiu (-iais) sprendimu (-ais).
+
+Papildyta straipsniu:
+[Nr. XV-347](../../pakeitimai/2025/XV-347.md), 2025-06-26, paskelbta TAR 2025-06-30, i. k. 2025-12013
+
 41 straipsnis. Fondo administravimo įstaigų sprendimų ir veiksmų (neveikimo) apskundimas
 
 1. Draudėjai, apdraustieji asmenys ir kiti suinteresuoti asmenys (toliau šiame straipsnyje – suinteresuoti asmenys) turi teisę apskųsti Fondo valdybos teritorinių skyrių sprendimus ir veiksmus (neveikimą) Fondo valdybai. Fondo valdyba yra privaloma išankstinio ginčų nagrinėjimo ne teismo tvarka institucija.
 
-2. Skundai Fondo valdybai dėl Fondo valdybos teritorinių skyrių sprendimų ir veiksmų (neveikimo) nagrinėjami, jeigu jie pateikti per 20 darbo dienų nuo tos dienos, kurią suinteresuotas asmuo sužinojo arba turėjo sužinoti apie skundžiamo veiksmo atlikimą (neatlikimą) ar sprendimo priėmimą, o skundai dėl nepriimto sprendimo – per 20 darbo dienų nuo tos dienos, kurią baigėsi sprendimui priimti nustatytas terminas. Skundai dėl sprendimų pensijų, rentų, šalpos išmokų, vienišo asmens išmokų ir pagal Lietuvos Respublikos profesionaliojo scenos meno įstatymą mokamų kompensacinių išmokų kūrybiniams darbuotojams skyrimo ir (ar) mokėjimo klausimais nagrinėjami, jeigu jie pateikti per 6 mėnesius nuo tos dienos, kurią suinteresuotas asmuo sužinojo arba turėjo sužinoti apie skundžiamo sprendimo priėmimą, o skundai dėl nepriimto sprendimo – per 20 darbo dienų nuo tos dienos, kurią baigėsi sprendimui priimti nustatytas terminas. Skundui paduoti nustatytas terminas, praleistas dėl svarbių priežasčių, kurias asmuo pagrindžia atitinkamais dokumentais, Fondo valdybos direktoriaus ar jo pavaduotojo sprendimu gali būti atnaujinamas. Skundų nagrinėjimo Fondo valdyboje tvarką nustato Fondo valdybos direktorius.
+2. Skundai Fondo valdybai dėl Fondo valdybos teritorinių skyrių sprendimų ir veiksmų (neveikimo), įskaitant Fondo valdybos teritorinių skyrių automatizuotus veiksmus ir (ar) automatizuotus administracinius sprendimus, nagrinėjami, jeigu jie pateikti per 20 darbo dienų nuo tos dienos, kurią suinteresuotas asmuo sužinojo arba turėjo sužinoti apie skundžiamo veiksmo atlikimą (neatlikimą) ar sprendimo priėmimą, o skundai dėl nepriimto sprendimo – per 20 darbo dienų nuo tos dienos, kurią baigėsi sprendimui priimti nustatytas terminas. Skundai dėl sprendimų pensijų, rentų, šalpos išmokų, vienišo asmens išmokų ir pagal Lietuvos Respublikos profesionaliojo scenos meno įstatymą mokamų kompensacinių išmokų kūrybiniams darbuotojams skyrimo ir (ar) mokėjimo klausimais nagrinėjami, jeigu jie pateikti per 6 mėnesius nuo tos dienos, kurią suinteresuotas asmuo sužinojo arba turėjo sužinoti apie skundžiamo sprendimo priėmimą, o skundai dėl nepriimto sprendimo – per 20 darbo dienų nuo tos dienos, kurią baigėsi sprendimui priimti nustatytas terminas. Skundui paduoti nustatytas terminas, praleistas dėl svarbių priežasčių, kurias asmuo pagrindžia atitinkamais dokumentais, Fondo valdybos direktoriaus ar jo pavaduotojo sprendimu gali būti atnaujinamas. Skundų nagrinėjimo Fondo valdyboje tvarką nustato Fondo valdybos direktorius.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-883](../../pakeitimai/2017/XIII-824.md), 2017-12-12, paskelbta TAR 2017-12-28, i. k. 2017-21484
 [Nr. XIV-357](../../pakeitimai/2021/XIV-357.md), 2021-05-27, paskelbta TAR 2021-06-09, i. k. 2021-13160
+[Nr. XV-347](../../pakeitimai/2025/XV-347.md), 2025-06-26, paskelbta TAR 2025-06-30, i. k. 2025-12013
 
 3. Šio straipsnio 2 dalyje nustatytais terminais pateiktas skundas Fondo valdyboje turi būti išnagrinėtas ir sprendimas dėl jo turi būti priimtas ne vėliau kaip per 20 darbo dienų nuo skundo gavimo dienos. Šis terminas gali būti pratęstas dar iki 20 darbo dienų, jeigu skundui nagrinėti reikia papildomo tyrimo. Apie tai turi būti raštu pranešta suinteresuotam asmeniui.
 
 4. Fondo valdyba, išnagrinėjusi skundą, gali jį patenkinti visą ar iš dalies, taip pat skundą atmesti. Fondo valdybos išankstinio ginčų nagrinėjimo ne teismo tvarka priimtas sprendimas gali būti skundžiamas teismui.
 
-5. Fondo valdybos sprendimai ir veiksmai (neveikimas) (išskyrus numatytus šio straipsnio 4 dalyje) gali būti skundžiami Lietuvos administracinių ginčų komisijai Lietuvos Respublikos ikiteisminio administracinių ginčų nagrinėjimo tvarkos įstatymo arba teismui Lietuvos Respublikos administracinių bylų teisenos įstatymo nustatyta tvarka.
+5. Fondo valdybos sprendimai ir veiksmai (neveikimas), įskaitant Fondo valdybos automatizuotus veiksmus ir (ar) automatizuotus administracinius sprendimus, (išskyrus sprendimus, numatytus šio straipsnio 4 dalyje) gali būti skundžiami Lietuvos administracinių ginčų komisijai Lietuvos Respublikos ikiteisminio administracinių ginčų nagrinėjimo tvarkos įstatymo arba teismui Lietuvos Respublikos administracinių bylų teisenos įstatymo nustatyta tvarka.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-123](../../pakeitimai/2020/XIII-3011.md), 2020-12-23, paskelbta TAR 2020-12-29, i. k. 2020-28979
+[Nr. XV-347](../../pakeitimai/2025/XV-347.md), 2025-06-26, paskelbta TAR 2025-06-30, i. k. 2025-12013
+
+51. Į šio straipsnio 2 ir 5 dalyse nurodytus terminus skundams dėl automatizuotų Fondo valdybos teritorinių skyrių ar Fondo valdybos sprendimų paduoti neįskaitomi laikotarpiai nuo šio įstatymo 401 straipsnio 4 dalyje nurodyto asmens prašymo, kuriuo reikalaujama žmogaus įsikišimo ir sprendimo, priimto po žmogaus vertinimo, paaiškinimo, pateikimo Fondo administravimo įstaigai dienos iki tos dienos, kurią asmuo sužinojo arba turėjo sužinoti apie atsakymą į tokį prašymą.
+Papildyta straipsnio dalimi:
+[Nr. XV-347](../../pakeitimai/2025/XV-347.md), 2025-06-26, paskelbta TAR 2025-06-30, i. k. 2025-12013
 
 6. Draudėjų skundai dėl tikrinant papildomai priskaičiuotų socialinio draudimo įmokų sumų, paskirtų baudų ir dėl kitų Valstybinės mokesčių inspekcijos pareigūnų veiksmų nagrinėjami Mokesčių administravimo įstatymo nustatyta tvarka.
 
@@ -2180,3 +2225,8 @@ Lietuvos Respublikos valstybinio socialinio draudimo įstatymo Nr. I-1336 8, 12 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-350](../../pakeitimai/2025/XV-350.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11765
 Lietuvos Respublikos valstybinio socialinio draudimo įstatymo Nr. I-1336 7, 15 ir 39 straipsnių pakeitimo įstatymas
+
+57.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-347](../../pakeitimai/2025/XV-347.md), 2025-06-26, paskelbta TAR 2025-06-30, i. k. 2025-12013
+Lietuvos Respublikos valstybinio socialinio draudimo įstatymo Nr. I-1336 32, 41 straipsnių pakeitimo ir Įstatymo papildymo 40-1 straipsniu įstatymas
