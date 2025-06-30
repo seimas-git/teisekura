@@ -3661,12 +3661,13 @@ Straipsnio dalies pakeitimai:
 [Nr. XIII-2249](../../pakeitimai/2019/XIII-2249.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11167
 [Nr. XIV-1540](../../pakeitimai/2022/XIV-1540.md), 2022-11-17, paskelbta TAR 2022-11-29, i. k. 2022-24190
 
-2. Jeigu akcinės bendrovės išleidžiamų perleidžiamųjų vertybinių popierių ar uždarosios akcinės bendrovės obligacijų bendra pardavimo vertė yra 1–8 milijonai eurų per 12 mėnesių laikotarpį, prieš viešą jų siūlymą Lietuvos Respublikoje turi būti parengtas ir paskelbtas informacinis dokumentas Vertybinių popierių įstatymo nustatyta tvarka arba, kai akcijos ar obligacijos platinamos per sutelktinio finansavimo paslaugų teikėjo sutelktinio finansavimo platformą, turi būti parengtas pagrindinės informacijos apie investiciją dokumentas, kaip tai nustatyta Reglamente (ES) 2020/1503.
+2. Jeigu akcinės bendrovės išleidžiamų perleidžiamųjų vertybinių popierių ar uždarosios akcinės bendrovės obligacijų bendra pardavimo vertė yra 1 milijonas eurų ir didesnė, bet mažesnė nei 12 milijonų eurų per 12 mėnesių laikotarpį, prieš viešą jų siūlymą Lietuvos Respublikoje turi būti parengtas ir paskelbtas informacinis dokumentas Vertybinių popierių įstatymo nustatyta tvarka arba, kai akcijos ar obligacijos platinamos per sutelktinio finansavimo paslaugų teikėjo sutelktinio finansavimo platformą, turi būti parengtas pagrindinės informacijos apie investiciją dokumentas, kaip tai nustatyta Reglamente (ES) 2020/1503.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1224](../../pakeitimai/2014/X-750--2014-10-23.md), 2014-10-14, paskelbta TAR 2014-10-22, i. k. 2014-14524
 [Nr. XII-2444](../../pakeitimai/2016/XII-2444.md), 2016-06-16, paskelbta TAR 2016-06-27, i. k. 2016-17729
 [Nr. XIII-2357](../../pakeitimai/2019/XIII-2357.md), 2019-07-16, paskelbta TAR 2019-07-19, i. k. 2019-11979
 [Nr. XIV-827](../../pakeitimai/2021/XIV-827.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27719
+[Nr. XV-849](../../pakeitimai/2025/XV-386.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06958
 
 3. Uždarosios akcinės bendrovės, įsteigtos iki 2014 m. sausio 1 d., kuriose yra daugiau negu vienas akcininkas ir kurių akcininkai ar duomenys apie juos nesikeitė nuo 2014 m. sausio 1 d. iki 2014 m. liepos 1 d., šio Įstatymo 411 straipsnio 2 dalies 2–6 punktuose nurodytus duomenis apie savo akcininkus Juridinių asmenų dalyvių informacinės sistemos tvarkytojui turi pateikti iki 2014 m. liepos 10 d.
 
@@ -4045,3 +4046,13 @@ Lietuvos Respublikos akcinių bendrovių įstatymo Nr. VIII-1835 18, 20, 21, 24,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2913](../../pakeitimai/2024/XIV-2637--2024-09-01.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13548
 Lietuvos Respublikos akcinių bendrovių įstatymo Nr. VIII-1835 7, 12, 37-2, 45, 46-1 ir 57 straipsnių pakeitimo įstatymo Nr. XIV-2637 3 straipsnio pakeitimo įstatymas
+
+25.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
+Lietuvos Respublikos akcinių bendrovių įstatymo Nr. VIII-1835 2, 15, 17, 19, 20, 24, 26, 26-1, 26-2, 28, 31, 32, 33, 34, 38, 39, 42, 45-1, 45-2, 46-1, 49, 51, 52, 53-1, 54, 55, 56, 57, 58, 59, 60, 60-1, 74, 76, 77 ir 78 straipsnių pakeitimo ir Įstatymo papildymo 42-1 straipsniu įstatymas
+
+26.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-849](../../pakeitimai/2025/XV-386.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06958
+Lietuvos Respublikos akcinių bendrovių įstatymo Nr. VIII-1835 26-2, 78 straipsnių ir priedo pakeitimo įstatymas
