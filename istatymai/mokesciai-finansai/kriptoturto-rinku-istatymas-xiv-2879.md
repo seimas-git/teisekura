@@ -37,7 +37,9 @@ LICENCIJAVIMUI, VEIKLAI, APSKAITAI IR AUDITUI KELIAMI REIKALAVIMAI. GINČŲ IR S
 
 2. Su turtu susietų žetonų emitento, veikiančio pagal Reglamento (ES) 2023/1114 16 straipsnio 1 dalies a punktą, ar kriptoturto paslaugų teikėjo, veikiančio pagal Reglamento (ES) 2023/1114 59 straipsnio 1 dalies a punktą, teisinė forma gali būti tik akcinė bendrovė arba uždaroji akcinė bendrovė (toliau – bendrovė).
 
-3. Su turtu susietų žetonų emitentas ar kriptoturto paslaugų teikėjas veiklą vykdo vadovaudamasis Reglamente (ES) 2023/1114 ir šiame įstatyme nustatytais reikalavimais.
+3. Su turtu susietų žetonų emitentas ar kriptoturto paslaugų teikėjas veiklą vykdo vadovaudamasis Reglamente (ES) 2023/1114, šiame įstatyme ir kituose teisės aktuose, kurių laikymosi priežiūra priskirta priežiūros institucijos kompetencijai, nustatytais reikalavimais.
+Straipsnio dalies pakeitimai:
+[Nr. XV-308](../../pakeitimai/2025/XV-308.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11977
 
 4. Bendrovė, siekianti gauti su turtu susietų žetonų emitento ar kriptoturto paslaugų teikėjo licenciją, turi pateikti priežiūros institucijai Reglamento (ES) 2023/1114 atitinkamai 18 ar 62 straipsnyje nustatytus duomenis. Priežiūros institucija gali prašyti pateikti šiuos duomenis patikslinančią informaciją. Bendrovė privalo pateikti patikslinančią informaciją per 20 darbo dienų nuo prašymo pateikti šią informaciją gavimo dienos.
 
@@ -138,11 +140,17 @@ PRIEŽIŪROS INSTITUCIJOS TEISĖS IR ĮGALIOJIMAI
 
 10 straipsnis. Priežiūros institucijos funkcijos, teisės ir pareigos
 
-1. Priežiūros institucija prižiūri, kaip laikomasi Reglamento (ES) 2023/1114, šio įstatymo ir jų įgyvendinamųjų teisės aktų reikalavimų, ir savo nustatyta tvarka nagrinėja asmenų pateiktus skundus dėl galimo Reglamento (ES) 2023/1114, šio įstatymo, jų įgyvendinamųjų teisės aktų reikalavimų pažeidimo.
+1. Priežiūros institucija prižiūri, kaip laikomasi Reglamento (ES) 2023/1114, šio įstatymo, jų įgyvendinamųjų teisės aktų ir kitų teisės aktų, kurių laikymosi priežiūra priskirta priežiūros institucijos kompetencijai, reikalavimų, ir savo nustatyta tvarka nagrinėja asmenų pateiktus skundus dėl galimo Reglamento (ES) 2023/1114, šio įstatymo, jų įgyvendinamųjų teisės aktų ir kitų teisės aktų, kurių laikymosi priežiūra priskirta priežiūros institucijos kompetencijai, reikalavimų pažeidimo.
+Straipsnio dalies pakeitimai:
+[Nr. XV-308](../../pakeitimai/2025/XV-308.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11977
 
-2. Priežiūros institucija savo funkcijas atlieka vadovaudamasi Reglamentu (ES) 2023/1114, šiuo įstatymu ir Lietuvos banko įstatymu. Prižiūrėdama, kaip bankai, centrinės kredito unijos, elektroninių pinigų įstaigos, finansų maklerio įmonės, centrinis vertybinių popierių depozitoriumas, reguliuojamos rinkos operatorius, valdymo įmonės, veikiančios pagal Lietuvos Respublikos kolektyvinio investavimo subjektų įstatymą ir Lietuvos Respublikos alternatyviųjų kolektyvinio investavimo subjektų valdytojų įstatymą, laikosi Reglamente (ES) 2023/1114 nustatytų reikalavimų, priežiūros institucija taip pat turi šių prižiūrimų subjektų veiklą reglamentuojančiuose teisės aktuose nustatytas teises.
+2. Priežiūros institucija savo funkcijas atlieka vadovaudamasi Reglamentu (ES) 2023/1114, šiuo įstatymu, Lietuvos banko įstatymu ir kitais teisės aktais, kurių laikymosi priežiūra priskirta priežiūros institucijos kompetencijai. Prižiūrėdama, kaip bankai, centrinės kredito unijos, elektroninių pinigų įstaigos, finansų maklerio įmonės, centrinis vertybinių popierių depozitoriumas, reguliuojamos rinkos operatorius, valdymo įmonės, veikiančios pagal Lietuvos Respublikos kolektyvinio investavimo subjektų įstatymą ir Lietuvos Respublikos alternatyviųjų kolektyvinio investavimo subjektų valdytojų įstatymą, laikosi Reglamente (ES) 2023/1114 nustatytų reikalavimų, priežiūros institucija taip pat turi šių prižiūrimų subjektų veiklą reglamentuojančiuose teisės aktuose nustatytas teises.
+Straipsnio dalies pakeitimai:
+[Nr. XV-308](../../pakeitimai/2025/XV-308.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11977
 
-3. Priežiūros institucija, nustačiusi arba turėdama pagrindą įtarti Reglamento (ES) 2023/1114, šio įstatymo, jų įgyvendinamųjų teisės aktų reikalavimų pažeidimų, asmens, viešai siūlančio ar prašančio įtraukti į prekybą kriptoturtą, kuris nėra su turtu susieti žetonai ar elektroninių pinigų žetonai, su turtu susietų žetonų emitento, elektroninių pinigų žetonų emitento, kriptoturto paslaugų teikėjo veiklos trūkumų, taip pat jeigu kyla grėsmė prižiūrimų subjektų veiklos stabilumui ir patikimumui arba visuomenės ir (arba) kriptoturto paslaugų vartotojų arba su turtu susietų žetonų ar elektroninių pinigų žetonų turėtojų interesams, Lietuvos banko įstatymo nustatyta tvarka asmeniui, viešai siūlančiam ar prašančiam įtraukti į prekybą kriptoturtą, kuris nėra su turtu susieti žetonai ar elektroninių pinigų žetonai, su turtu susietų žetonų emitentui, elektroninių pinigų žetonų emitentui, kriptoturto paslaugų teikėjui duoda tokius privalomuosius nurodymus:
+3. Priežiūros institucija, nustačiusi arba turėdama pagrindą įtarti teisės aktų, kurių laikymosi priežiūra priskirta jos kompetencijai, pažeidimus, asmens, viešai siūlančio ar prašančio įtraukti į prekybą kriptoturtą, kuris nėra su turtu susieti žetonai ar elektroninių pinigų žetonai, su turtu susietų žetonų emitento, elektroninių pinigų žetonų emitento, kriptoturto paslaugų teikėjo veiklos trūkumų, taip pat jeigu kyla grėsmė prižiūrimų subjektų veiklos stabilumui ir patikimumui arba visuomenės ir (arba) kriptoturto paslaugų vartotojų arba su turtu susietų žetonų ar elektroninių pinigų žetonų turėtojų interesams, Lietuvos banko įstatymo nustatyta tvarka asmeniui, viešai siūlančiam ar prašančiam įtraukti į prekybą kriptoturtą, kuris nėra su turtu susieti žetonai ar elektroninių pinigų žetonai, su turtu susietų žetonų emitentui, elektroninių pinigų žetonų emitentui, kriptoturto paslaugų teikėjui duoda tokius privalomuosius nurodymus:
+Straipsnio dalies pakeitimai:
+[Nr. XV-308](../../pakeitimai/2025/XV-308.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11977
 
 1) pašalinti teisės aktų pažeidimus ir (ar) veiklos trūkumus ir jų nebekartoti;
 
@@ -186,7 +194,9 @@ Informacijai, kurią priežiūros institucija gauna priežiūros tikslu, apsaugo
 
 12 straipsnis. Priežiūros institucijos atliekami patikrinimai
 
-1. Priežiūros institucija organizuoja ir atlieka patikrinimus, kad nustatytų, ar laikomasi Reglamento (ES) 2023/1114, šio įstatymo, jų įgyvendinamųjų teisės aktų reikalavimų.
+1. Priežiūros institucija organizuoja ir atlieka patikrinimus, kad nustatytų, ar laikomasi Reglamento (ES) 2023/1114, šio įstatymo, jų įgyvendinamųjų teisės aktų ir kitų teisės aktų, kurių laikymosi priežiūra priskirta jos kompetencijai, reikalavimų.
+Straipsnio dalies pakeitimai:
+[Nr. XV-308](../../pakeitimai/2025/XV-308.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11977
 
 2. Priežiūros institucijos atliekamiems patikrinimams taikomi reikalavimai nustatyti Lietuvos banko įstatymo 421 straipsnyje. Atlikdami patikrinimą, priežiūros institucijos tarnautojai turi Lietuvos banko įstatyme, šiame įstatyme ir jų įgyvendinamuosiuose teisės aktuose nustatytas teises.
 
@@ -213,6 +223,10 @@ ATSAKOMYBĖ UŽ REGLAMENTO (ES) 2023/1114 IR ŠIO ĮSTATYMO PAŽEIDIMUS
 
 8) pažeidžiami kiti Reglamento (ES) 2023/1114 reikalavimai;
 
+81) pažeidžiami Reglamente (ES) 2022/2554 nustatyti reikalavimai;
+Papildyta straipsnio punktu:
+[Nr. XV-308](../../pakeitimai/2025/XV-308.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11977
+
 9) padaroma kitų šio įstatymo pažeidimų arba yra grėsmė, kad dėl asmens, viešai siūlančio ar prašančio įtraukti į prekybą kriptoturtą, kuris nėra su turtu susieti žetonai ar elektroninių pinigų žetonai, su turtu susietų žetonų emitento, elektroninių pinigų žetonų emitento, kriptoturto paslaugų teikėjo veiklos arba dėl jo finansinės būklės gali būti pažeisti viešieji interesai, klientų ir (arba) žetonų turėtojų interesai arba sutriktų kriptoturto sektoriaus veikimas ar sumažėtų jo patikimumas.
 
 2. Priežiūros institucijos sprendimas taikyti poveikio priemonę gali būti priimtas, jeigu praėjo ne daugiau kaip 5 metai nuo pažeidimo padarymo (jeigu pažeidimas trunkamasis, – nuo pažeidimo pabaigimo) dienos. Priežiūros institucijai pradėjus patikrinimą dėl galimo pažeidimo ir apie tai raštu pranešus asmeniui, kuris įtariamas pažeidimo padarymu, nuo tokio pranešimo įteikimo dienos šioje dalyje nustatytas senaties terminas nutraukiamas, tačiau ir tokiu atveju priežiūros institucijos sprendimas taikyti poveikio priemonę negali būti priimtas, jeigu praėjo daugiau kaip 10 metų nuo pažeidimo padarymo (kai pažeidimas trunkamasis, – nuo pažeidimo pabaigimo) dienos.
@@ -223,9 +237,13 @@ ATSAKOMYBĖ UŽ REGLAMENTO (ES) 2023/1114 IR ŠIO ĮSTATYMO PAŽEIDIMUS
 
 1. Priežiūros institucija asmenims taiko šias poveikio priemones:
 
-1) viešai paskelbia Reglamento (ES) 2023/1114, šio įstatymo, jo įgyvendinamųjų teisės aktų reikalavimų pažeidimą ir jį padariusį asmenį Lietuvos banko įstatymo 433 straipsnio 15 dalyje nustatyta tvarka;
+1) viešai paskelbia šio įstatymo ir kitų teisės aktų, kurių laikymosi priežiūra priskirta priežiūros institucijos kompetencijai, pažeidimą ir jį padariusį asmenį;
+Straipsnio punkto pakeitimai:
+[Nr. XV-308](../../pakeitimai/2025/XV-308.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11977
 
-2) įspėja dėl Reglamente (ES) 2023/1114, šio įstatymo, jo įgyvendinamųjų teisės aktų reikalavimų pažeidimo ir nurodo per nustatytą terminą nutraukti teisės akto pažeidimą;
+2) įspėja dėl šio įstatymo ir kitų teisės aktų, kurių laikymosi priežiūra priskirta priežiūros institucijos kompetencijai, pažeidimo ir nurodo per nustatytą terminą nutraukti teisės akto pažeidimą;
+Straipsnio punkto pakeitimai:
+[Nr. XV-308](../../pakeitimai/2025/XV-308.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11977
 
 3) skiria šiame įstatyme nustatytas baudas;
 
@@ -245,7 +263,9 @@ ATSAKOMYBĖ UŽ REGLAMENTO (ES) 2023/1114 IR ŠIO ĮSTATYMO PAŽEIDIMUS
 
 2. Priežiūros institucija, atsižvelgdama į Reglamento (ES) 2023/1114 102 straipsnį, turi teisę su turtu susietų žetonų emitentui, kurio buveinės valstybė narė yra kita Europos Sąjungos valstybė narė, gavusiam veiklos leidimą pagal Reglamento (ES) 2023/1114 16 straipsnio 1 dalies a punktą, ar kriptoturto paslaugų teikėjui, kuris gavo veiklos leidimą pagal Reglamento (ES) 2023/1114 59 straipsnio 1 dalies a punktą ir kuris leidžia su turtu susietus žetonus ar teikia kriptoturto paslaugas neįsteigęs filialo arba siūlo su turtu susietus žetonus per pasitelktą fizinį asmenį, kurio gyvenamoji vieta yra Lietuvos Respublikoje, ar pasitelktą juridinį asmenį, kurio registruota buveinė yra Lietuvos Respublikoje, su turtu susietų žetonų emitentui, kurio buveinės valstybė narė yra kita Europos Sąjungos valstybė narė, ar kriptoturto paslaugų teikėjui, kuris leidžia su turtu susietus žetonus ar teikia kriptoturto paslaugas per Lietuvos Respublikoje įsteigtą filialą arba teikia kriptoturto paslaugas Lietuvos Respublikoje per tarpininką, taikyti šias poveikio priemones:
 
-1) įspėti dėl Reglamento (ES) 2023/1114, šio įstatymo, jo įgyvendinamųjų teisės aktų reikalavimų pažeidimo;
+1) įspėti dėl šio įstatymo ir kitų teisės aktų, kurių laikymosi priežiūra priskirta priežiūros institucijos kompetencijai, pažeidimo;
+Straipsnio punkto pakeitimai:
+[Nr. XV-308](../../pakeitimai/2025/XV-308.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11977
 
 2) laikinai apriboti kitos Europos Sąjungos valstybės narės su turtu susietų žetonų emitento ar kriptoturto paslaugų teikėjo įsteigtam filialui ar pasitelktam tarpininkui teisę disponuoti lėšomis, esančiomis kredito, mokėjimo ir elektroninių pinigų įstaigose, kriptoturto paslaugų teikėjo atidarytose sąskaitose, ir kitu turtu;
 
@@ -255,7 +275,9 @@ ATSAKOMYBĖ UŽ REGLAMENTO (ES) 2023/1114 IR ŠIO ĮSTATYMO PAŽEIDIMUS
 
 15 straipsnis. Baudos
 
-1. Priežiūros institucija už Reglamento (ES) 2023/1114 ir šio įstatymo pažeidimus, kai netaikomos šio straipsnio 2 ir (arba) 3 dalys, skiria baudas:
+1. Priežiūros institucija už Reglamento (ES) 2023/1114, šio įstatymo ir Reglamento (ES) 2022/2554 pažeidimus, kai netaikomos šio straipsnio 2 ir (arba) 3 dalys, skiria baudas:
+Straipsnio dalies pakeitimai:
+[Nr. XV-308](../../pakeitimai/2025/XV-308.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11977
 
 1) juridiniams asmenims – iki 5 000 000 eurų arba iki 10 procentų bendrųjų metinių pajamų, atsižvelgdama į tai, kuri suma yra didesnė;
 
@@ -425,8 +447,14 @@ priedas
 
 ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
-2023 m. gegužės 31 d. Europos Parlamento ir Tarybos reglamentas (ES) 2023/1114 dėl kriptoturto rinkų, kuriuo iš dalies keičiami reglamentai (ES) Nr. 1093/2010 bei (ES) Nr. 1095/2010 ir direktyvos 2013/36/ES bei (ES) 2019/1937, su pakeitimais, padarytais 2023 m. gruodžio 13 d. Europos Parlamento ir Tarybos reglamentu (ES) 2023/2869.
-_______________________
+1. 2022 m. gruodžio 14 d. Europos Parlamento ir Tarybos reglamentas (ES) 2022/2554 dėl skaitmeninės veiklos atsparumo finansų sektoriuje, kuriuo iš dalies keičiami reglamentai (EB) Nr. 1060/2009, (ES) Nr. 648/2012, (ES) Nr. 600/2014, (ES) Nr. 909/2014 ir (ES) 2016/1011.
+
+2. 2023 m. gegužės 31 d. Europos Parlamento ir Tarybos reglamentas (ES) 2023/1114 dėl kriptoturto rinkų, kuriuo iš dalies keičiami reglamentai (ES) Nr. 1093/2010 bei (ES) Nr. 1095/2010 ir direktyvos 2013/36/ES bei (ES) 2019/1937, su pakeitimais, padarytais 2023 m. gruodžio 13 d. Europos Parlamento ir Tarybos reglamentu (ES) 2023/2869.
+
+____________________
+
+Priedo pakeitimai:
+[Nr. XV-308](../../pakeitimai/2025/XV-308.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11977
 
 Pakeitimai:
 
@@ -434,3 +462,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-185](../../pakeitimai/2025/XV-185.md), 2025-05-08, paskelbta TAR 2025-05-15, i. k. 2025-08680
 Lietuvos Respublikos kriptoturto rinkų įstatymo Nr. XIV-2879 22 straipsnio pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-308](../../pakeitimai/2025/XV-308.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11977
+Lietuvos Respublikos kriptoturto rinkų įstatymo Nr. XIV-2879 3, 10, 12, 13, 14, 15 straipsnių ir priedo pakeitimo įstatymas
