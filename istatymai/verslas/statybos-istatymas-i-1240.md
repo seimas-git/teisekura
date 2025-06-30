@@ -1666,7 +1666,9 @@ Straipsnio dalies pakeitimai:
 [Nr. XIV-2413](../../pakeitimai/2023/XIV-1754--2024-01-01.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25634
 [Nr. XIV-2522](../../pakeitimai/2024/XIV-2413.md), 2024-03-28, paskelbta TAR 2024-04-03, i. k. 2024-06309
 
-11. Nereikia gauti statybą leidžiančio dokumento, bet privaloma pranešti apie statybos pradžią, pateikiant šio įstatymo 272 straipsnio 5 dalyje išvardytus dokumentus šiais atvejais:
+11. Nereikia gauti statybą leidžiančio dokumento, bet privaloma pranešti apie statybos pradžią, pateikiant šio įstatymo 272 straipsnio 5 ar 51 dalyse išvardytus dokumentus šiais atvejais:
+Straipsnio dalies pakeitimai:
+[Nr. XV-382](../../pakeitimai/2025/XIV-2994--2025-11-01.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12037
 
 1) daugiabučio namo, viešojo pastato kapitaliniam remontui, išskyrus šio straipsnio 1 dalies 4 punkte nurodytus atvejus (kai privalomas statybą leidžiantis dokumentas);
 
@@ -1680,16 +1682,21 @@ Straipsnio dalies pakeitimai:
 
 6) rekonstruojant nesudėtingąjį II grupės statinį magistralinio dujotiekio vietovės klasių teritorijoje;
 
-7) griaunant neypatingąjį statinį, pastatytą ne anksčiau kaip prieš 50 metų arba nepatenkantį į kultūros paveldo objekto teritoriją ar kultūros paveldo vietovę.
+7) griaunant neypatingąjį statinį, pastatytą ne anksčiau kaip prieš 50 metų arba nepatenkantį į kultūros paveldo objekto teritoriją ar kultūros paveldo vietovę;
+
+8) statant naują statinį, rekonstruojant statinį, kurie skirti Investicijų įstatyme nurodytiems stambiems projektams, išskyrus stambius projektus, Vyriausybės nutarimu pripažintus užtikrinančiais neatidėliotinus valstybės saugumo ir gynybos poreikius, įgyvendinti, arba kurie skirti Lietuvos Respublikos laisvųjų ekonominių zonų pagrindų įstatyme nurodytų laisvųjų ekonominių zonų įmonių veiklai vykdyti, arba nugriaunant statinį, esantį stambaus projekto įgyvendinimui skirtoje teritorijoje arba laisvųjų ekonominių zonų teritorijoje.
+Papildyta straipsnio punktu:
+[Nr. XV-382](../../pakeitimai/2025/XIV-2994--2025-11-01.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12037
 
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2522](../../pakeitimai/2024/XIV-2413.md), 2024-03-28, paskelbta TAR 2024-04-03, i. k. 2024-06309
 
-12. Šio įstatymo nustatyta tvarka nereikia gauti statybą leidžiančio dokumento ir (ar) pranešti apie statybos pradžią, kai statyba vykdoma krašto apsaugos tikslams skirtose teritorijose arba kai būtina skubiai atlikti statybos darbus, reikalingus avarijos grėsmei ar jos padariniams pašalinti.
+12. Šio įstatymo nustatyta tvarka nereikia gauti statybą leidžiančio dokumento ir (ar) pranešti apie statybos pradžią, kai statyba vykdoma krašto apsaugos tikslams skirtose teritorijose arba kai būtina skubiai atlikti statybos darbus, reikalingus avarijos grėsmei ar jos padariniams pašalinti, taip pat kai statomas statinys, kuris skirtas Investicijų įstatyme nurodytiems stambiems projektams, Vyriausybės nutarimu pripažintiems užtikrinančiais neatidėliotinus valstybės saugumo ir gynybos poreikius, arba gynybos ir saugumo pramonės projektams įgyvendinti.
 Papildyta straipsnio dalimi:
 [Nr. XIV-2413](../../pakeitimai/2023/XIV-1754--2024-01-01.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25634
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2522](../../pakeitimai/2024/XIV-2413.md), 2024-03-28, paskelbta TAR 2024-04-03, i. k. 2024-06309
+[Nr. XV-382](../../pakeitimai/2025/XIV-2994--2025-11-01.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12037
 
 2. Statybą leidžiančius dokumentus, išskyrus šio straipsnio 3 dalyje ir kituose Lietuvos Respublikos įstatymuose nurodytus dokumentus, išduoda savivaldybės meras ar jo įgaliotas savivaldybės administracijos direktorius arba administracijos direktorius paveda tai atlikti kitiems savivaldybės administracijos valstybės tarnautojams (toliau – meras ar jo įgaliotas savivaldybės administracijos valstybės tarnautojas). Jeigu statybą leidžiantis dokumentas išduodamas statyti ir (ar) rekonstruoti valstybinėje žemėje, kurią patikėjimo teise valdo savivaldybė, statybą leidžiančiame dokumente turi būti įrašytas savivaldybės, kaip valstybinės žemės patikėtinio, pritarimas įgyvendinti statinio projekte numatytus sprendinius. Kai išduodamas statybą leidžiantis dokumentas statyti laikinąjį statinį, jame įrašomas šio statinio naudojimo terminas. Laikinųjų statinių naudojimo termino nustatymo sąlygas ir tvarką nustato aplinkos ministras.
 Straipsnio dalies pakeitimai:
@@ -1839,7 +1846,7 @@ Straipsnio dalies pakeitimai:
 [Nr. XIII-2899](../../pakeitimai/2020/XIII-2899.md), 2020-05-07, paskelbta TAR 2020-05-22, i. k. 2020-10873
 [Nr. XIV-340](../../pakeitimai/2021/XIV-340.md), 2021-05-20, paskelbta TAR 2021-06-04, i. k. 2021-12948
 
-151. Apie statybą leidžiančio dokumento išdavimą, išskyrus Valstybės ir tarnybos paslapčių įstatymo nustatyta tvarka įslaptintus statinio projekto dokumentus ir informaciją bei statinio, kuris skirtas Lietuvos Respublikos investicijų įstatyme nurodytiems stambiems projektams, Vyriausybės nutarimu pripažintiems užtikrinančiais neatidėliotinus valstybės saugumo ir gynybos poreikius, įgyvendinti neurbanizuotose ir neurbanizuojamose teritorijose ir kuriame bus vykdoma ūkinė veikla, kuriai pagal Planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymo nuostatas atliktas planuojamos ūkinės veiklos poveikio aplinkai vertinimas, statybą leidžiantį dokumentą, siekiant sukurti galimybes visuomenei ginti teisę gyventi sveikatai ir gerovei tinkamoje aplinkoje, visuomenė informuojama per Topografijos, inžinerinės infrastruktūros, teritorijų planavimo ir statybos elektroninių vartų informacinę sistemą (toliau – TPS „Vartai“) paskelbiant Lietuvos Respublikos statybos leidimų ir statybos valstybinės priežiūros informacinėje sistemoje „Infostatyba“ statybą leidžiančio dokumento duomenis (statybą leidžiančio dokumento tipą, nurodytą šio straipsnio 1 dalyje, registracijos numerį, registracijos datą, statinių adresus, dokumento būseną (galiojantis, negaliojantis), dokumentą išdavusios institucijos pavadinimą), projektinių pasiūlymų duomenis (projekto pavadinimą, numerį, parengimo metus), statinių duomenis (statinio pavadinimą, statybos rūšį, naudojimo paskirtį, kategoriją (ypatingasis, neypatingasis, nesudėtingasis)), laikinojo statinio požymį, savavališkos statybos požymį, adresą, žemės sklypo registracijos duomenis (unikalų numerį), statinio registracijos duomenis (unikalų numerį), statinio statybos metus, planuojamų statyti naujų ar rekonstruoti esamų pastatų rodiklius (pastatų skaičių, butų skaičių, bendrą plotą, naudingą plotą, tūrį), projektinių pasiūlymų patikrinimo išvadas (rezultatus) ir prie jų pridėtus dokumentus, statinio, kuriam išduotas statybą leidžiantis dokumentas, bendruosius rodiklius (sklypo užstatymo intensyvumą, sklypo užstatymo tankį, pastato bendrą plotą, aukštų skaičių, pastato aukštį). Kai išduodamas leidimas statyti naują statinį, leidimas rekonstruoti statinį, leidimas atnaujinti (modernizuoti) pastatą, leidimas pakeisti statinio ar jo dalies paskirtį, be šioje dalyje nurodytų duomenų (dokumentų), per TPS „Vartai“ Lietuvos Respublikos statybos leidimų ir statybos valstybinės priežiūros informacinėje sistemoje „Infostatyba“ turi būti paskelbti šio straipsnio 5 dalies 2, 3, 8, 11 punktuose nurodyti dokumentai. Per TPS „Vartai“ Topografijos ir inžinerinės infrastruktūros informacinėje sistemoje (toliau – TIIIS) skelbiami suprojektuotų ir numatomų įrengti objektų erdviniai duomenys, nurodyti Geodezijos ir kartografijos įstatymo 25 straipsnio 1 dalyje. Draudžiama skelbti statytojo (užsakovo), kuris yra fizinis asmuo, ir kitų fizinių asmenų, išskyrus statinio projekto vadovą, statinio projekto dalių vadovus, statinio architektus, statinio projekto rengėjus, statinio projekto dalių rengėjus, asmenis, dalyvaujančius išduodant specialiuosius reikalavimus, prisijungimo prie inžinerinių tinklų ar susisiekimo komunikacijų sąlygas, tikrinant statinio projektą, vardą ir pavardę. Draudžiama skelbti fizinių asmenų asmens kodą, gimimo datą, gyvenamąją vietą. Už duomenų pateikimą be draudžiamų skelbti asmens duomenų atsako asmenys, teikiantys skelbti duomenis (dokumentus) informacinėse sistemose. Šioje dalyje nurodytų duomenų (dokumentų) skelbimą ir jo užbaigimą užtikrina informacinių sistemų tvarkytojai. Apie statinio, kuris skirtas Investicijų įstatyme nurodytiems stambiems projektams, Vyriausybės nutarimu pripažintiems užtikrinančiais neatidėliotinus valstybės saugumo ir gynybos poreikius, įgyvendinti neurbanizuotose ir neurbanizuojamose teritorijose ir kuriame bus vykdoma ūkinė veikla, kuriai pagal Planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymo nuostatas atliktas planuojamos ūkinės veiklos poveikio aplinkai vertinimas, statybą leidžiančio dokumento išdavimą visuomenė informuojama per TPS „Vartai“ paskelbiant Lietuvos Respublikos statybos leidimų ir statybos valstybinės priežiūros informacinėje sistemoje „Infostatyba“ statybą leidžiančio dokumento duomenis (statybą leidžiančio dokumento tipą, nurodytą šio straipsnio 1 dalyje, registracijos numerį, registracijos datą, statinių adresus, dokumento būseną (galiojantis, negaliojantis), dokumentą išdavusios institucijos pavadinimą), statinių duomenis (statinio pavadinimą, statybos rūšį, naudojimo paskirtį, kategoriją (ypatingasis, neypatingasis, nesudėtingasis)) ir teikiant nuorodą į sprendimą dėl planuojamos ūkinės veiklos poveikio aplinkai.
+151. Apie statybą leidžiančio dokumento išdavimą, išskyrus Valstybės ir tarnybos paslapčių įstatymo nustatyta tvarka įslaptintus statinio projekto dokumentus ir informaciją, siekiant sukurti galimybes visuomenei ginti teisę gyventi sveikatai ir gerovei tinkamoje aplinkoje, visuomenė informuojama per Topografijos, inžinerinės infrastruktūros, teritorijų planavimo ir statybos elektroninių vartų informacinę sistemą (toliau – TPS „Vartai“) paskelbiant Lietuvos Respublikos statybos leidimų ir statybos valstybinės priežiūros informacinėje sistemoje „Infostatyba“ statybą leidžiančio dokumento duomenis (statybą leidžiančio dokumento tipą, nurodytą šio straipsnio 1 dalyje, registracijos numerį, registracijos datą, statinių adresus, dokumento būseną (galiojantis, negaliojantis), dokumentą išdavusios institucijos pavadinimą), projektinių pasiūlymų duomenis (projekto pavadinimą, numerį, parengimo metus), statinių duomenis (statinio pavadinimą, statybos rūšį, naudojimo paskirtį, kategoriją (ypatingasis, neypatingasis, nesudėtingasis)), laikinojo statinio požymį, savavališkos statybos požymį, adresą, žemės sklypo registracijos duomenis (unikalų numerį), statinio registracijos duomenis (unikalų numerį), statinio statybos metus, planuojamų statyti naujų ar rekonstruoti esamų pastatų rodiklius (pastatų skaičių, butų skaičių, bendrą plotą, naudingąjį plotą, tūrį), projektinių pasiūlymų patikrinimo išvadas (rezultatus) ir prie jų pridėtus dokumentus, statinio, kuriam išduotas statybą leidžiantis dokumentas, bendruosius rodiklius (sklypo užstatymo intensyvumą, sklypo užstatymo tankį, pastato bendrą plotą, aukštų skaičių, pastato aukštį). Kai išduodamas leidimas statyti naują statinį, leidimas rekonstruoti statinį, leidimas atnaujinti (modernizuoti) pastatą, leidimas pakeisti statinio ar jo dalies paskirtį, be šioje dalyje nurodytų duomenų (dokumentų), per TPS „Vartai“ Lietuvos Respublikos statybos leidimų ir statybos valstybinės priežiūros informacinėje sistemoje „Infostatyba“ turi būti paskelbti šio straipsnio 5 dalies 2, 3, 8, 11 punktuose nurodyti dokumentai. Per TPS „Vartai“ Topografijos ir inžinerinės infrastruktūros informacinėje sistemoje (toliau – TIIIS) skelbiami suprojektuotų ir numatomų įrengti objektų erdviniai duomenys, nurodyti Geodezijos ir kartografijos įstatymo 25 straipsnio 1 dalyje. Draudžiama skelbti statytojo (užsakovo), kuris yra fizinis asmuo, ir kitų fizinių asmenų, išskyrus statinio projekto vadovą, statinio projekto dalių vadovus, statinio architektus, statinio projekto rengėjus, statinio projekto dalių rengėjus, asmenis, dalyvaujančius išduodant specialiuosius reikalavimus, prisijungimo prie inžinerinių tinklų ar susisiekimo komunikacijų sąlygas, tikrinant statinio projektą, vardą ir pavardę. Draudžiama skelbti fizinių asmenų asmens kodą, gimimo datą, gyvenamąją vietą. Už duomenų pateikimą be draudžiamų skelbti asmens duomenų atsako asmenys, teikiantys skelbti duomenis (dokumentus) informacinėse sistemose. Šioje dalyje nurodytų duomenų (dokumentų) skelbimą ir jo užbaigimą užtikrina informacinių sistemų tvarkytojai.
 Papildyta straipsnio dalimi:
 [Nr. XIII-1643](../../pakeitimai/2018/XIII-1643.md), 2018-11-15, paskelbta TAR 2018-11-23, i. k. 2018-18930
 Straipsnio dalies pakeitimai:
@@ -1847,6 +1854,7 @@ Straipsnio dalies pakeitimai:
 [Nr. XIV-2566](../../pakeitimai/2024/XIV-2413.md), 2024-04-23, paskelbta TAR 2024-04-26, i. k. 2024-07719
 [Nr. XIV-2413](../../pakeitimai/2023/XIV-1754--2024-01-01.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25634
 [Nr. XIV-2567](../../pakeitimai/2024/XIV-2413.md), 2024-04-23, paskelbta TAR 2024-04-26, i. k. 2024-07720
+[Nr. XV-382](../../pakeitimai/2025/XIV-2994--2025-11-01.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12037
 
 152. Šio straipsnio 151 dalyje nurodytų duomenų (dokumentų) skelbimas Lietuvos Respublikos statybos leidimų ir statybos valstybinės priežiūros informacinėje sistemoje „Infostatyba“ ir TIIIS baigiamas po vienų metų nuo statinio statybos užbaigimo.
 Papildyta straipsnio dalimi:
@@ -1951,18 +1959,9 @@ Papildyta straipsnio dalimi:
 Papildyta straipsnio dalimi:
 [Nr. XIV-2413](../../pakeitimai/2023/XIV-1754--2024-01-01.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25634
 
-34. Neturint statybą leidžiančio dokumento gali būti pradėti statyti:
-
-1) statiniai, kurie, priėmus sprendimą Lietuvos Respublikoje įvesti nepaprastąją padėtį, Vyriausybės sprendimu pripažinti tiesiogiai susijusiais su nepaprastosios padėties įvedimo tikslų ir priemonių įgyvendinimu;
-
-2) statiniai, skirti Lietuvos Respublikos investicijų įstatyme nurodytiems stambiems projektams, Vyriausybės nutarimu pripažintiems užtikrinančiais neatidėliotinus valstybės saugumo ir gynybos poreikius, įgyvendinti neurbanizuotose ir neurbanizuojamose teritorijose. Informuoti visuomenę apie numatomą šių statinių ir statinių dalių projektavimą, taip pat apie visuomenės dalyvavimą svarstant tokių statinių ir statinių dalių projektinius pasiūlymus neprivaloma. Viešai skelbti šiam statiniui išduotų specialiųjų reikalavimų ir konsultuotis su visuomene dėl specialiųjų architektūros reikalavimų nustatymo tokiam statiniui neprivaloma. Informacijos apie šių statinių statybos dalyvių pateiktus prašymus, viešojo administravimo subjektų ir prisijungimo sąlygas išduodančių subjektų priimtus sprendimus viešinti neprivaloma. Informacijos apie šiems statiniams išduotą statybą leidžiantį dokumentą, išskyrus informaciją apie statinio, kuriame bus vykdoma ūkinė veikla, kuriai pagal Planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymo nuostatas atliktas planuojamos ūkinės veiklos poveikio aplinkai vertinimas, statybą leidžiantį dokumentą, ir apie statybos pradžią viešinti neprivaloma. Informacija apie išduotą šiame punkte nurodyto statinio, kuriame bus vykdoma ūkinė veikla, kuriai pagal Planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymo nuostatas atliktas planuojamos ūkinės veiklos poveikio aplinkai vertinimas, statybą leidžiantį dokumentą viešinama šio straipsnio 151 dalyje nustatyta tvarka.
-Straipsnio punkto pakeitimai:
-[Nr. XIV-2566](../../pakeitimai/2024/XIV-2413.md), 2024-04-23, paskelbta TAR 2024-04-26, i. k. 2024-07719
-
-Papildyta straipsnio dalimi:
-[Nr. XIV-1066](../../pakeitimai/2022/XIV-1066.md), 2022-04-28, paskelbta TAR 2022-05-06, i. k. 2022-09675
+34. Neturint statybą leidžiančio dokumento gali būti pradėti statyti statiniai, kurie, priėmus sprendimą Lietuvos Respublikoje įvesti nepaprastąją padėtį, Vyriausybės sprendimu pripažinti tiesiogiai susijusiais su nepaprastosios padėties įvedimo tikslų ir priemonių įgyvendinimu.
 Straipsnio dalies pakeitimai:
-[Nr. XIV-2566](../../pakeitimai/2024/XIV-2413.md), 2024-04-23, paskelbta TAR 2024-04-26, i. k. 2024-07719
+[Nr. XV-382](../../pakeitimai/2025/XIV-2994--2025-11-01.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12037
 
 271 straipsnis. Projektinius pasiūlymus tikrinančių subjektų kompetencija
 
@@ -2111,6 +2110,25 @@ Straipsnio punkto pakeitimai:
 13) kai suprojektuoti statiniai patenka į teritorijas, kuriose taikomos specialiosios žemės naudojimo sąlygos, Specialiųjų žemės naudojimo sąlygų įstatyme nurodytų asmenų pritarimai (derinimai) statinio projektui ar numatomai veiklai (jei šie pritarimai (derinimai) nepateikti su prašymu išduoti statybą leidžiantį dokumentą).
 Papildyta straipsnio punktu:
 [Nr. XV-264](../../pakeitimai/2025/XV-264.md), 2025-06-10, paskelbta TAR 2025-06-19, i. k. 2025-11113
+
+51. Šio įstatymo 27 straipsnio 11 dalies 8 punkte nurodytais atvejais pranešimą apie statybos pradžią sudaro:
+
+1) techninis darbo projektas, pagal kurį bus vykdomi statybos darbai ir kuris parengtas aplinkos ministro nustatyta tvarka ir sąlygomis, ir dokumentas, patvirtinantis, kad statinio projektuotojas yra apsidraudęs šio įstatymo 43 straipsnyje nurodytu civilinės atsakomybės privalomuoju draudimu. Techninis darbo projektas gali būti pateikiamas dalimis aplinkos ministro nustatyta tvarka. Tokiu atveju statybvietėje galimi tik tie statybos darbai, kuriems vykdyti parengta (-os) techninio darbo projekto dalis (-ys), atlikta techninio darbo projekto dalinė ekspertizė (kai privaloma) ir šie dokumentai pateikti Lietuvos Respublikos statybos leidimų ir statybos valstybinės priežiūros informacinėje sistemoje „Infostatyba“ su pranešimu apie statybos pradžią;
+
+2) techninio darbo projekto ekspertizės aktas ir dokumentas, patvirtinantis, kad statinio projekto (jo dalies) ekspertizės rangovas yra apsidraudęs šio įstatymo 45 straipsnyje nurodytu civilinės atsakomybės privalomuoju draudimu (kai statinio projekto ekspertizė privaloma pagal šio įstatymo 34 straipsnio 1 dalį). Jeigu vietoj techninio darbo projekto pateikiama jo dalis (-ys), atitinkamai vietoj techninio darbo projekto bendrosios ekspertizės akto pateikiamas dalinės ekspertizės aktas aplinkos ministro nustatyta tvarka;
+
+3) informacija apie paskirtą statinio projekto vykdymo priežiūros vadovą, statinio statybos techninį prižiūrėtoją, statinio statybos vadovą, rangovą (generalinį rangovą) (kai jie turi būti šio įstatymo nustatyta tvarka);
+
+4) galiojanti atrankos dėl poveikio aplinkai vertinimo išvada, kai poveikio aplinkai vertinimas neprivalomas, arba galiojantis sprendimas dėl planuojamos ūkinės veiklos poveikio aplinkai, pagal kurį planuojama ūkinė veikla atitinka teisės aktuose nustatytus reikalavimus ir nedarys reikšmingo neigiamo poveikio aplinkai, kai statinio statyba arba statiniuose planuojama vykdyti ūkinė veikla patenka į Planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymo taikymo sritį;
+
+5) informacija apie pasirašytą savivaldybės infrastruktūros plėtros sutartį ar sumokėtą savivaldybės infrastruktūros plėtros įmoką, kai tai privaloma vadovaujantis Savivaldybių infrastruktūros plėtros įstatymo nuostatomis;
+
+6) dokumentas, patvirtinantis atlyginimo už teisę statyti valstybinėje žemėje sumokėjimą į valstybės biudžetą, kaip nustatyta Žemės įstatymo 10 straipsnyje;
+
+7) susisiekimo komunikacijų ir inžinerinių tinklų, kuriems statyti privalomas statybą leidžiantis dokumentas, savininkų, valdytojų ar naudotojų išvada, kad techninio darbo projekto sprendiniai atitinka prisijungimo sąlygose nustatytus reikalavimus (kai rengiant statinio projektą buvo išduotos prisijungimo sąlygos). Inžinerinių tinklų ir susisiekimo komunikacijų savininkas (valdytojas) ar naudotojas išduoda arba motyvuotai atsisako išduoti išvadą, kad techninio darbo projekto sprendiniai atitinka prisijungimo sąlygose nustatytus reikalavimus, per 10 darbo dienų nuo statytojo (užsakovo) prašymo išduoti šią išvadą gavimo ir atitinkamos techninio darbo projekto dalies pateikimo dienos.
+
+Papildyta straipsnio dalimi:
+[Nr. XV-382](../../pakeitimai/2025/XIV-2994--2025-11-01.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12037
 
 6. Už šio straipsnio 5 dalyje nurodytų dokumentų tikrumą atsako statytojas (užsakovas).
 
@@ -2882,6 +2900,10 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2413](../../pakeitimai/2023/XIV-1754--2024-01-01.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25634
 
+21. Duomenys apie pastatus, jų naudojimą, techninę priežiūrą, naudojimo priežiūrą, pastatų bendrojo naudojimo objektus, šių objektų valdymą ir valdymo priežiūrą teikiami į Pastatų duomenų banko informacinę sistemą aplinkos ministro tvirtinamuose Pastatų duomenų banko informacinės sistemos nuostatuose nustatyta tvarka arba kita aplinkos ministro nustatyta tvarka. Pastatų duomenų banko informacinė sistema pasiekiama ir paslaugos teikiamos tik per TPS „Vartai“. Per TPS „Vartai“ Pastatų duomenų banko informacinėje sistemoje skelbiami bendrojo naudojimo objektų valdytojų duomenys: juridinio asmens pavadinimas, kodas, atstovo vardas, pavardė, ryšio numeris ir elektroninio pašto adresas arba fizinio asmens vardas, pavardė, ryšio numeris ir elektroninio pašto adresas.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2994](../../pakeitimai/2024/XIV-2413--2024-11-01.md), 2024-10-01, paskelbta TAR 2024-10-10, i. k. 2024-17764
+
 3. Jeigu yra šio straipsnio 2 dalyje nurodytų dokumentų duomenų ir Lietuvos Respublikos statybos leidimų ir statybos valstybinės priežiūros informacinėje sistemoje „Infostatyba“ įregistruotų šių dokumentų duomenų neatitikimų ar prieštaravimų, viršenybė teikiama Lietuvos Respublikos statybos leidimų ir statybos valstybinės priežiūros informacinėje sistemoje „Infostatyba“ paskelbtų dokumentų duomenims.
 
 31. Informacinėse sistemose esančių duomenų pakartotinai kelti į šias sistemas neprivaloma, jeigu informacinės sistemos tvarkytojas užtikrina informacinėse sistemose esančių duomenų sąsajas. Informacinėse sistemose esančių duomenų sąsajų kūrimo sąnaudos finansuojamos iš valstybės biudžeto lėšų Vyriausybės nustatyta tvarka.
@@ -3529,3 +3551,8 @@ Lietuvos Respublikos statybos įstatymo Nr. I-1240 2, 12, 24, 27, 28, 47, 53 str
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-264](../../pakeitimai/2025/XV-264.md), 2025-06-10, paskelbta TAR 2025-06-19, i. k. 2025-11113
 Lietuvos Respublikos statybos įstatymo Nr. I-1240 24, 27, 27-1, 27-2, 28, 37 ir 49 straipsnių pakeitimo įstatymas
+
+36.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-382](../../pakeitimai/2025/XIV-2994--2025-11-01.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12037
+Lietuvos Respublikos statybos įstatymo Nr. I-1240 27 ir 27-2 straipsnių pakeitimo įstatymas
