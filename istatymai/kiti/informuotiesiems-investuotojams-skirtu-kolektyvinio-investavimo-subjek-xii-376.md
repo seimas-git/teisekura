@@ -27,11 +27,17 @@ BENDROSIOS NUOSTATOS
 
 1. Atvirojo tipo informuotiesiems investuotojams skirtas kolektyvinio investavimo subjektas – informuotiesiems investuotojams skirtas kolektyvinio investavimo subjektas, kurio investiciniai vienetai, akcijos išperkami arba tikrosios ūkinės bendrijos ar komanditinės ūkinės bendrijos dalyvio įnašas grąžinamas dalyviui pareikalavus.
 
-2. Finansinė priemonė – kaip tai apibrėžta Lietuvos Respublikos finansinių priemonių rinkų įstatyme.
+2. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-300](../../pakeitimai/2025/XV-300.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11969
 
-3. Grynieji aktyvai – kaip tai apibrėžta Kolektyvinio investavimo subjektų įstatyme.
+3. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-300](../../pakeitimai/2025/XV-300.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11969
 
-4. Įmonės kontrolė (toliau – kontrolė) – tiesioginis ir (arba) netiesioginis lemiamas poveikis įmonei, kaip tai apibrėžta Lietuvos Respublikos įmonių grupių konsoliduotosios finansinės atskaitomybės įstatyme.
+4. Įmonės kontrolė (toliau – kontrolė) – tiesioginis ir (arba) netiesioginis lemiamas poveikis įmonei, kaip tai apibrėžiama Lietuvos Respublikos įmonių ir įmonių grupių atskaitomybės įstatyme.
+Straipsnio dalies pakeitimai:
+[Nr. XV-300](../../pakeitimai/2025/XV-300.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11969
 
 5. Informuotiesiems investuotojams skirtas kolektyvinio investavimo subjektas (toliau – kolektyvinio investavimo subjektas) – Lietuvos Respublikoje įsteigtas kolektyvinio investavimo subjektas – investicinis fondas ar investicinė bendrovė, atitinkantys šio įstatymo 17 straipsnio 1 dalyje nustatytas sąlygas.
 
@@ -57,25 +63,37 @@ BENDROSIOS NUOSTATOS
 
 16. Investuotojas – kolektyvinio investavimo subjekto dalyvis, atitinkantis šio įstatymo 3 straipsnyje nustatytus reikalavimus, ar potencialus dalyvis.
 
-17. Įsigyjantysis asmuo – kaip tai apibrėžta Kolektyvinio investavimo subjektų įstatyme.
+17. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-300](../../pakeitimai/2025/XV-300.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11969
 
-18. Kartu veikiantys asmenys – kaip tai apibrėžta Kolektyvinio investavimo subjektų įstatyme.
+18. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-300](../../pakeitimai/2025/XV-300.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11969
 
 19. Kita valstybė narė – valstybė narė, išskyrus Lietuvos Respubliką.
 
 20. Kitos valstybės narės priežiūros institucija – kompetentinga kitos valstybės narės institucija, pagal toje valstybėje narėje galiojančias teisės aktų nuostatas atliekanti šiame įstatyme nustatytoms priežiūros institucijos funkcijoms analogiškas kolektyvinio investavimo subjektų ir valdymo įmonių licencijavimo, leidimų suteikimo ir veiklos priežiūros funkcijas toje kitoje valstybėje narėje.
 
-21. Nepriekaištingos reputacijos asmenys – kaip tai apibrėžta Finansinių priemonių rinkų įstatyme.
+21. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-300](../../pakeitimai/2025/XV-300.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11969
 
-22. Patronuojamoji įmonė – kaip tai apibrėžta Įmonių grupių konsoliduotosios finansinės atskaitomybės įstatyme.
+22. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-300](../../pakeitimai/2025/XV-300.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11969
 
-23. Patronuojančioji įmonė – kaip tai apibrėžta Įmonių grupių konsoliduotosios finansinės atskaitomybės įstatyme.
+23. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-300](../../pakeitimai/2025/XV-300.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11969
 
 24. Priežiūros institucija – Lietuvos bankas, šio ir kitų įstatymų nustatyta tvarka atliekantis kolektyvinio investavimo subjektų ir valdymo įmonių licencijavimo, leidimų suteikimo ir veiklos priežiūros funkcijas.
 
 25. Profesionalusis investuotojas – profesionalusis klientas, kaip jis apibrėžtas Finansinių priemonių rinkų įstatyme.
 
-26. Siūlomasis įsigijimas – kaip tai apibrėžta Kolektyvinio investavimo subjektų įstatyme.
+26. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-300](../../pakeitimai/2025/XV-300.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11969
 
 27. Trečioji valstybė – valstybė, kuri nėra valstybė narė.
 
@@ -87,9 +105,10 @@ BENDROSIOS NUOSTATOS
 
 31. Valstybė narė – valstybė Europos Sąjungos narė, taip pat Europos ekonominės erdvės valstybė.
 
-32. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Finansinių priemonių rinkų įstatyme, Finansų įstaigų įstatyme, Įmonių grupių konsoliduotosios finansinės atskaitomybės įstatyme, Kolektyvinio investavimo subjektų įstatyme, Vertybinių popierių įstatyme ir 2017 m. birželio 14 d. Europos Parlamento ir Tarybos reglamente (ES) 2017/1129 dėl prospekto, kuris turi būti skelbiamas, kai vertybiniai popieriai siūlomi viešai arba įtraukiami į prekybos reguliuojamoje rinkoje sąrašą, ir kuriuo panaikinama Direktyva 2003/71/EB (OL 2017 L 168, p. 12) (toliau – Reglamentas (ES) 2017/1129).
+32. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos finansinių priemonių rinkų įstatyme, Finansų įstaigų įstatyme, Lietuvos Respublikos finansinės apskaitos įstatyme, Įmonių ir įmonių grupių atskaitomybės įstatyme, Kolektyvinio investavimo subjektų įstatyme, Vertybinių popierių įstatyme, 2017 m. birželio 14 d. Europos Parlamento ir Tarybos reglamente (ES) 2017/1129 dėl prospekto, kuris turi būti skelbiamas, kai vertybiniai popieriai siūlomi viešai arba įtraukiami į prekybos reguliuojamoje rinkoje sąrašą, ir kuriuo panaikinama Direktyva 2003/71/EB.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2361](../../pakeitimai/2019/XIII-2361.md), 2019-07-16, paskelbta TAR 2019-07-19, i. k. 2019-11983
+[Nr. XV-300](../../pakeitimai/2025/XV-300.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11969
 
 3 straipsnis. Informuotieji investuotojai
 
@@ -399,7 +418,9 @@ VALDYMO ĮMONĖS IR INVESTICINĖS BENDROVĖS-VALDYTOJOS VEIKLOS REIKALAVIMAI
 
 8) laikytis kolektyvinio investavimo subjekto pagrindinių funkcijų atlikimo kontrolės sistemos aprašyme nustatytų reikalavimų, interesų konfliktų valdymo politikos ir investavimo rizikos valdymo politikos;
 
-9) užtikrinti, kad administravimo ir buhalterinės apskaitos procedūros, elektroninių duomenų apdorojimo kontrolės ir apsaugos priemonės būtų patikimos ir kad iš jų būtų galima sužinoti visų sandorių šalis, sandorių turinį, laiką ir vietą, nustatyti, ar turtas investuojamas laikantis steigimo dokumentuose nurodytų sąlygų ir šiame įstatyme bei kituose teisės aktuose, reglamentuojančiuose atitinkamos rūšies ir tipo kolektyvinio investavimo subjektų ar jų valdymo įmonių veiklą, nustatytų reikalavimų;
+9) užtikrinti, kad administravimo ir finansinės apskaitos procedūros, elektroninių duomenų apdorojimo kontrolės ir apsaugos priemonės būtų patikimos ir kad iš jų būtų galima sužinoti visų sandorių kilmę, šalis, sandorių turinį, laiką ir vietą, nustatyti, ar turtas investuojamas laikantis steigimo dokumentuose nurodytų sąlygų ir šiame įstatyme bei kituose teisės aktuose, reglamentuojančiuose atitinkamos rūšies ir tipo kolektyvinio investavimo subjektų ar jų valdymo įmonių veiklą, nustatytų reikalavimų;
+Straipsnio punkto pakeitimai:
+[Nr. XV-300](../../pakeitimai/2025/XV-300.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11969
 
 10) užtikrinti, kad sudarytų sandorių dokumentai ir investuotojų prašymai įsigyti ar išpirkti investicinius vienetus, akcijas arba įnešti ar grąžinti įnašus būtų saugomi visą kolektyvinio investavimo subjekto veiklos laikotarpį ir ne trumpiau kaip 3 metus po šios veiklos nutraukimo;
 
@@ -1040,13 +1061,21 @@ Straipsnio pakeitimai:
 IV SKYRIUS
 VALDYMO ĮMONIŲ IR KOLEKTYVINIO INVESTAVIMO SUBJEKTŲ AUDITAS IR METŲ IR PUSMEČIO VEIKLOS ATASKAITOS REIKALAVIMAI
 
-51 straipsnis. Valdymo įmonės, jos valdomų kolektyvinio investavimo subjektų ar investicinės bendrovės-valdytojos buhalterinė apskaita ir auditas
+51 straipsnis. Valdymo įmonės, jos valdomų kolektyvinio investavimo subjektų ar investicinės bendrovės-valdytojos finansinė apskaita ir auditas
+Pakeistas straipsnio pavadinimas:
+[Nr. XV-300](../../pakeitimai/2025/XV-300.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11969
 
-1. Valdymo įmonės buhalterinė apskaita tvarkoma ir finansinių atskaitų rinkinys rengiamas vadovaujantis Lietuvos Respublikos įstatymais, kitais teisės aktais, reglamentuojančiais buhalterinę apskaitą ir finansinių ataskaitų rinkinio rengimą, tarptautiniais apskaitos standartais.
+1. Valdymo įmonės finansinė apskaita tvarkoma ir finansinių atskaitų rinkinys rengiamas vadovaujantis Lietuvos Respublikos įstatymais, kitais teisės aktais, reglamentuojančiais finansinę apskaitą ir finansinių ataskaitų rinkinio rengimą, tarptautiniais finansinės atskaitomybės standartais.
+Straipsnio dalies pakeitimai:
+[Nr. XV-300](../../pakeitimai/2025/XV-300.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11969
 
-2. Kolektyvinio investavimo subjektų buhalterinė apskaita tvarkoma ir finansinių ataskaitų rinkinys rengiamas Lietuvos Respublikos įstatymų ir kitų teisės aktų, reglamentuojančių buhalterinę apskaitą ir finansinių ataskaitų rinkinio rengimą, nustatyta tvarka.
+2. Kolektyvinio investavimo subjektų finansinė apskaita tvarkoma ir finansinių ataskaitų rinkinys rengiamas Lietuvos Respublikos įstatymų ir kitų teisės aktų, reglamentuojančių finansinę apskaitą ir finansinių ataskaitų rinkinio rengimą, nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-300](../../pakeitimai/2025/XV-300.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11969
 
-3. Valdymo įmonės, jos valdomų kolektyvinio investavimo subjektų ar investicinės bendrovės-valdytojos finansinių ataskaitų rinkinio ir konsoliduotųjų finansinių ataskaitų rinkinio auditui (toliau – auditas) taikomi Lietuvos Respublikos finansinių ataskaitų audito įstatyme, Finansų įstaigų įstatyme ir šiame straipsnyje nustatyti reikalavimai.
+3. Valdymo įmonės, jos valdomų kolektyvinio investavimo subjektų ar investicinės bendrovės-valdytojos finansinių ataskaitų rinkinio ir konsoliduotųjų finansinių ataskaitų rinkinio auditui (toliau – auditas) taikomi Lietuvos Respublikos finansinių ataskaitų audito ir kitų užtikrinimo paslaugų įstatyme, Finansų įstaigų įstatyme ir šiame straipsnyje nustatyti reikalavimai.
+Straipsnio dalies pakeitimai:
+[Nr. XV-300](../../pakeitimai/2025/XV-300.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11969
 
 4. Kolektyvinio investavimo subjekto metinių finansinių ataskaitų rinkinys turi būti audituotas. Audito įmonė, atlikusi kolektyvinio investavimo subjektų metinių finansinių ataskaitų rinkinio auditą, turi pateikti auditoriaus išvadą dėl šių ataskaitų ir finansinių ataskaitų audito ataskaitą. Finansinių ataskaitų audito ataskaitoje auditorius turi pateikti informaciją apie tai, ar teisingai skaičiuojama grynųjų aktyvų vertė, ar turtas investuotas pagal steigimo dokumentus, ar įvertintas su kolektyvinio investavimo subjektu susijusių valdymo įmonės ar investicinės bendrovės-valdytojos patvirtintų pagrindinių funkcijų atlikimo kontrolės ir investavimo rizikos išskaidymo priemonių veiksmingumas, taip pat nurodyti visus nustatytus šio įstatymo ir kitų teisės aktų pažeidimus.
 
@@ -1481,3 +1510,8 @@ Lietuvos Respublikos informuotiesiems investuotojams skirtų kolektyvinio invest
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1591](../../pakeitimai/2022/XIV-1591.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25163
 Lietuvos Respublikos informuotiesiems investuotojams skirtų kolektyvinio investavimo subjektų įstatymo Nr. XII-376 63 straipsnio pakeitimo įstatymas
+
+14.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-300](../../pakeitimai/2025/XV-300.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11969
+Lietuvos Respublikos informuotiesiems investuotojams skirtų kolektyvinio investavimo subjektų įstatymo Nr. XII-376 2, 13 ir 51 straipsnių pakeitimo įstatymas
