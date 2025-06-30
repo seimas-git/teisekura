@@ -101,19 +101,11 @@ Straipsnio dalies pakeitimai:
 
 32. Kitos mokesčių įstatymuose vartojamos sąvokos yra apibrėžtos atskiruose šio Įstatymo straipsniuose ir atitinkamų mokesčių įstatymuose.
 
-33. Pagal šį Įstatymą Europos Sąjungos muitų teisės aktais laikomi:
-
-1) 1987 m. liepos 23 d. Tarybos reglamentas (EEB) Nr. 2658/87 dėl tarifų ir statistinės prekių nomenklatūros bei dėl Bendrojo muitų tarifo su visais pakeitimais;
-
-2) 2009 m. lapkričio 16 d. Tarybos reglamentas (EB) Nr. 1186/2009, nustatantis Bendrijos atleidimo nuo muitų sistemą, ir jo taikymą reglamentuojantys Europos Sąjungos teisės aktai;
-
-3) 2013 m. spalio 9 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 952/2013, kuriuo nustatomas Sąjungos muitinės kodeksas, su visais pakeitimais ir jį papildantys bei įgyvendinantys Europos Sąjungos teisės aktai;
-
-4) tarptautiniai susitarimai, kuriuos yra sudariusi arba prie kurių yra prisijungusi Europos Sąjunga, reglamentuojantys prekių įvežimo į Europos Sąjungos muitų teritoriją ir (arba) išvežimo iš jos tvarką bei importo ir (arba) eksporto muitų taikymo tvarką.
-
+33. Pagal šį Įstatymą Europos Sąjungos muitų teisės aktais laikomi teisės aktai, nurodyti 2013 m. spalio 9 d. Europos Parlamento ir Tarybos reglamento (ES) Nr. 952/2013, kuriuo nustatomas Sąjungos muitinės kodeksas, su visais pakeitimais 5 straipsnio 2 punkte.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2695](../../pakeitimai/2016/XII-2312.md), 2016-11-03, paskelbta TAR 2016-11-16, i. k. 2016-26858
 [Nr. XIV-761](../../pakeitimai/2021/XIV-761.md), 2021-12-14, paskelbta TAR 2021-12-22, i. k. 2021-26591
+[Nr. XV-309](../../pakeitimai/2025/XV-309.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11978
 
 Straipsnio pakeitimai:
 [Nr. X-1249](../../pakeitimai/2007/X-1249.md), 2007-07-03, Žin., 2007, Nr. 80-3220 (2007-07-19)
@@ -1627,7 +1619,9 @@ Straipsnio dalies pakeitimai:
 [Nr. XII-2695](../../pakeitimai/2016/XII-2312.md), 2016-11-03, paskelbta TAR 2016-11-16, i. k. 2016-26858
 [Nr. XIV-1658](../../pakeitimai/2022/XIV-1658.md), 2022-12-13, paskelbta TAR 2022-12-22, i. k. 2022-26362
 
-6. Šio Įstatymo 100 straipsnio 1 dalyje nustatytais pagrindais mokesčių mokėtojas gali būti atleidžiamas nuo skaičiuojamų (apskaičiuotų), bet nesumokėtų (neišieškotų) palūkanų, padidintų palūkanų, palūkanų delspinigių ar jų dalies. Šiam atleidimui mutatis mutandis taikomos šio Įstatymo 100 straipsnio nuostatos, reglamentuojančios atleidimo nuo delspinigių tvarką.
+6. Šio Įstatymo 100 straipsnio 1 dalyje nustatytais pagrindais mokesčių mokėtojas gali būti atleidžiamas nuo skaičiuojamų (apskaičiuotų) palūkanų, padidintų palūkanų, palūkanų delspinigių ar jų dalies. Šiam atleidimui mutatis mutandis taikomos šio Įstatymo 100 straipsnio nuostatos, reglamentuojančios atleidimo nuo delspinigių tvarką.
+Straipsnio dalies pakeitimai:
+[Nr. XV-309](../../pakeitimai/2025/XV-309.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11978
 
 7. Jeigu mokesčių mokėtojas nesilaiko mokestinės paskolos sutarties sąlygų, ji nutraukiama. Šiuo atveju už mokestinę paskolą sumokėta palūkanų suma perskaičiuojama atsižvelgiant į faktiškai pasinaudotą mokestinės paskolos sumą, o nuo likusių nesumokėtų sumų nepertraukiamai šio Įstatymo 96–98 straipsnių nustatyta tvarka skaičiuojami delspinigiai. Mokestinės paskolos sutartis taip pat nutraukiama, jei mokesčių mokėtojui iškeliama bankroto byla.
 
@@ -1803,7 +1797,9 @@ Straipsnio pakeitimai:
 
 100 straipsnis. Atleidimas nuo delspinigių
 
-1. Mokesčių mokėtojas gali būti atleidžiamas nuo skaičiuojamų (apskaičiuotų), bet nesumokėtų (neišieškotų) delspinigių ar jų dalies, jeigu:
+1. Mokesčių mokėtojas gali būti atleidžiamas nuo skaičiuojamų (apskaičiuotų) delspinigių ar jų dalies, jeigu:
+Straipsnio dalies pakeitimai:
+[Nr. XV-309](../../pakeitimai/2025/XV-309.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11978
 
 1) (neteko galios nuo 2007-07-19);
 
@@ -2032,7 +2028,9 @@ Straipsnio punkto pakeitimai:
 
 1) šio straipsnio 1 dalies 1 punkte nurodytu atveju – nuo sprendimo dėl mokesčių mokėtojo skundo mokestiniuose ginčuose įsiteisėjimo dienos, kai, apskundus mokesčių administratoriaus sprendimą, pagal kurį mokesčių mokėtojui naujai apskaičiuojamas ir nurodomas sumokėti mokestis ir (arba) su juo susijusios sumos, mokestinį ginčą nagrinėjanti institucija savo sprendimu nepatenkina mokesčių mokėtojo skundo ir tokio sprendimo mokesčių mokėtojas nustatytu terminu neapskundžia; arba kai mokestinį ginčą nagrinėjančios institucijos sprendimas, nepatenkinantis mokesčių mokėtojo skundo, yra galutinis;
 
-2) šio straipsnio 1 dalies 2 punkte nurodytu atveju – nuo mokestinės paskolos sutarties nutraukimo dienos;
+2) šio straipsnio 1 dalies 2 punkte nurodytu atveju – nuo dienos, kai įgyjama teisė priverstinai išieškoti mokestinę nepriemoką priėmus sprendimą neatidėti arba neišdėstyti jos sumokėjimo termino arba priėmus sprendimą nutraukti mokestinės paskolos sutartį;
+Straipsnio punkto pakeitimai:
+[Nr. XV-309](../../pakeitimai/2025/XV-309.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11978
 
 3) šio straipsnio 1 dalies 3 punkte nurodytu atveju – nuo nurodytų dvigubo apmokestinimo ginčų sprendimo procedūrų užbaigimo dienos;
 Straipsnio punkto pakeitimai:
@@ -2486,7 +2484,9 @@ Straipsnio dalies pakeitimai:
 
 3. Asmens atsakomybę lengvinančios aplinkybės yra šios:
 
-1) asmuo pripažino mokesčio įstatymo pažeidimą ir bendradarbiavo su mokesčių administratoriumi šio pažeidimo tyrimo metu (sudarė sąlygas tinkamai mokesčių administratoriaus veiklai tiriant pažeidimą, pateikė mokesčių administratoriui prašomą informaciją, padėjo mokesčių administratoriui išaiškinti šį pažeidimą ir jame dalyvavusius asmenis);
+1) asmuo pripažino mokesčio įstatymo pažeidimą ir (arba) bendradarbiavo su mokesčių administratoriumi šio pažeidimo tyrimo metu (sudarė sąlygas tinkamai mokesčių administratoriaus veiklai tiriant pažeidimą, pateikė mokesčių administratoriui prašomą informaciją, padėjo mokesčių administratoriui išaiškinti šį pažeidimą ir jame dalyvavusius asmenis);
+Straipsnio punkto pakeitimai:
+[Nr. XV-309](../../pakeitimai/2025/XV-309.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11978
 
 2) asmuo savo noru atlygino arba pašalino dėl pažeidimo padarymo atsiradusią žalą;
 
@@ -2546,7 +2546,9 @@ Straipsnio pakeitimai:
 
 4) kai mokesčių mokėtojas mokesčio įstatymą pažeidė dėl klaidingo apibendrinto mokesčio įstatymo paaiškinimo arba mokesčių administratoriaus raštu ar telefonu, jei suteikta konsultacija centrinio mokesčių administratoriaus nustatyta tvarka buvo įrašyta ir yra galimybė nustatyti skambinantį asmenį – mokesčių mokėtoją (ar jo atstovą), suteiktos klaidingos konsultacijos mokesčių mokėjimo klausimais.
 
-2. Nuo baudos atleidžiama tik tuo atveju, kai mokesčių mokėtojas mokesčio, susijusio su paskirta bauda, sumą yra sumokėjęs (mokestis įskaitytas ir (arba) priverstinai išieškotas) ar šio mokesčio sumokėjimo terminas šio Įstatymo nustatyta tvarka yra atidėtas arba išdėstytas.
+2. Neteko galios nuo 2025-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-309](../../pakeitimai/2025/XV-309.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11978
 
 3. Nuo baudų mokesčių mokėtoją gali atleisti mokesčių administratorius, o mokestinio ginčo metu – ir mokestinį ginčą nagrinėjanti institucija. Atleidimo nuo baudų tvarką, kai atitinkamo sprendimo priėmimas priklauso mokesčių administratoriaus kompetencijai, nustato centrinis mokesčių administratorius.
 
@@ -2615,10 +2617,10 @@ Mokestinius ginčus nagrinėja centrinis mokesčių administratorius, Mokestini�
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1156](../../pakeitimai/2018/XIII-1155.md), 2018-05-17, paskelbta TAR 2018-05-28, i. k. 2018-08528
 
-4. Komisijos nariai skiriami ketveriems metams. Komisijos nariu gali būti skiriamas nepriekaištingos reputacijos asmuo, turintis finansų, teisės ar ekonomikos magistro kvalifikacinį laipsnį arba jį atitinkantį aukštąjį išsilavinimą ir ne mažesnį kaip trejų metų darbo stažą mokesčių, muitų ar įmonių teisės srityje. Asmuo negali būti laikomas nepriekaištingos reputacijos, jeigu jis įsiteisėjusiu teismo nuosprendžiu pripažintas padaręs tyčinę nusikalstamą veiką ir teistumas neišnykęs arba atleistas iš teisėjo, prokuroro, advokato, notaro, antstolio, policijos arba iš valstybės tarnybos už šiurkščius profesinės ar tarnybinės veiklos pažeidimus, jeigu po šio atleidimo nepraėjo penkeri metai, arba piktnaudžiauja psichotropinėmis, narkotinėmis, toksinėmis medžiagomis, alkoholiu ar kitomis psichiką veikiančiomis medžiagomis. Pretendentus į Komisijos narius Lietuvos Respublikos Vyriausybės nustatyta tvarka atrenka Lietuvos Respublikos finansų ministro ir Lietuvos Respublikos teisingumo ministro sudaryta komisija, atsižvelgdama į šioje dalyje nustatytus reikalavimus pretendentams ir pokalbio su pretendentais, per kurį finansų ministro ir teisingumo ministro sudaryta komisija įvertina pretendento žinias ir įgūdžius, kurių reikia Komisijos nario funkcijoms atlikti, galimybes panaudoti turimas žinias ir įgūdžius praktikoje, rezultatus. Pretendentų atranką organizuoja Lietuvos Respublikos finansų ministerija. Tas pats asmuo Komisijos nariu gali būti skiriamas ne daugiau kaip dviem kadencijoms iš eilės. Komisijos nariai privalo būti Lietuvos Respublikos piliečiai. Komisijos narius, Ministro Pirmininko teikimu skiria Lietuvos Respublikos Vyriausybė. Komisijos pirmininką iš visų Komisijos narių Ministro Pirmininko teikimu skiria Lietuvos Respublikos Vyriausybė.
-TAR pastaba. Iki šio įstatymo (Nr. XIII-1156) įsigaliojimo (2019-01-01) paskirti Mokestinių ginčų komisijos prie Lietuvos Respublikos Vyriausybės nariai eina pareigas iki termino, kuriam jie buvo paskirti, pabaigos. Iki šio įstatymo įsigaliojimo paskirtų ir įsigaliojus šiam įstatymui einančių Mokestinių ginčų komisijos prie Lietuvos Respublikos Vyriausybės narių pareigas darbo šioje komisijoje laikotarpis prilyginamas pirmajai kadencijai.
+4. Komisijos nariai skiriami ketveriems metams. Komisijos nariu gali būti skiriamas nepriekaištingos reputacijos asmuo, turintis finansų, teisės ar ekonomikos magistro kvalifikacinį laipsnį arba jį atitinkantį aukštąjį išsilavinimą ir ne mažesnį kaip trejų metų darbo stažą mokesčių, muitų ar įmonių teisės srityje. Asmuo negali būti laikomas nepriekaištingos reputacijos, jeigu jis mutatis mutandis atitinka bent vieną Valstybės tarnybos įstatymo 5 straipsnio 2 dalyje nurodytą sąlygą. Pretendentus į Komisijos narius Lietuvos Respublikos Vyriausybės nustatyta tvarka atrenka finansų ministro ir teisingumo ministro sudaryta komisija, atsižvelgdama į šioje dalyje nustatytus reikalavimus pretendentams ir pokalbio su pretendentais, per kurį finansų ministro ir teisingumo ministro sudaryta komisija įvertina pretendento žinias ir įgūdžius, kurių reikia Komisijos nario funkcijoms atlikti, galimybes panaudoti turimas žinias ir įgūdžius praktikoje, rezultatus. Pretendentų atranką organizuoja Finansų ministerija. Tas pats asmuo Komisijos nariu gali būti skiriamas ne daugiau kaip dviem kadencijoms iš eilės. Komisijos nariai privalo būti Lietuvos Respublikos piliečiai. Komisijos narius Ministro Pirmininko teikimu skiria ir atleidžia Vyriausybė. Komisijos pirmininką iš visų Komisijos narių Ministro Pirmininko teikimu skiria ir atleidžia Vyriausybė.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1156](../../pakeitimai/2018/XIII-1155.md), 2018-05-17, paskelbta TAR 2018-05-28, i. k. 2018-08528
+[Nr. XV-309](../../pakeitimai/2025/XV-309.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11978
 
 5. Komisijos narys Lietuvos Respublikos Vyriausybės nutarimu atleidžiamas iš pareigų prieš terminą, kai jis:
 
@@ -2628,16 +2630,21 @@ Straipsnio dalies pakeitimai:
 
 3) pagal sveikatos priežiūros įstaigos išvadą nebegali eiti šių pareigų;
 
-4) įsiteisėjusiu teismo nuosprendžiu pripažintas padaręs tyčinę nusikalstamą veiką arba piktnaudžiauja psichotropinėmis, narkotinėmis, toksinėmis medžiagomis, alkoholiu ar kitomis psichiką veikiančiomis medžiagomis;
+4) įsiteisėja teismo nuosprendis, kuriuo jam paskirta bausmė už sunkų ar labai sunkų nusikaltimą, nusikalstamą veiką tarnybai ir viešiesiems interesams ar korupcinio pobūdžio nusikalstamą veiką arba bausmė, dėl kurios jis negali eiti savo pareigų;
+Straipsnio punkto pakeitimai:
+[Nr. XV-309](../../pakeitimai/2025/XV-309.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11978
 
-5) šiurkščiai pažeidžia darbo pareigas.
+5) padaro šiurkštų tarnybinį nusižengimą.
+Straipsnio punkto pakeitimai:
+[Nr. XV-309](../../pakeitimai/2025/XV-309.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11978
 
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1156](../../pakeitimai/2018/XIII-1155.md), 2018-05-17, paskelbta TAR 2018-05-28, i. k. 2018-08528
 
-6. Komisijos narys pareigas gali eiti tik Komisijoje, taip pat dirbti mokslinį arba pedagoginį darbą.
+6. Komisijos narys negali gauti jokio kito atlyginimo, išskyrus darbo užmokestį, nustatytą pagal einamas pareigas, užmokestį už mokslinį bei pedagoginį darbą ir autorinį atlyginimą už kūrybinę veiklą, jeigu tokia veikla nesukelia viešųjų ir privačiųjų interesų konflikto, taip pat užmokestį už dalyvavimą Europos Sąjungos, tarptautinių organizacijų, užsienio valstybių finansuojamuose arba Lietuvos vystomojo bendradarbiavimo, Komisijos vystomuose, organizuojamuose ir administruojamuose projektuose, kuriuose vykdoma su Komisijos veiklos tobulinimu susijusi pedagoginė ar kūrybinė veikla.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2005](../../pakeitimai/2023/XIV-761--2024-01-01.md), 2023-05-25, paskelbta TAR 2023-06-09, i. k. 2023-11582
+[Nr. XV-309](../../pakeitimai/2025/XV-309.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11978
 
 7. Pasibaigus įgaliojimų laikui, Komisijos nariai savo pareigas eina tol, kol paskiriami nauji nariai.
 
@@ -2645,9 +2652,11 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2005](../../pakeitimai/2023/XIV-761--2024-01-01.md), 2023-05-25, paskelbta TAR 2023-06-09, i. k. 2023-11582
 
-9. Komisijos nariams kasmetinės atostogos suteikiamos Valstybės tarnybos įstatymo nustatyta tvarka
+9. Komisijos pirmininkas Komisijos nariams suteikia atostogas, papildomas poilsio dienas, siunčia juos į komandiruotes ir priima kitus sprendimus, susijusius su Komisijos narių tarnybos santykiais, išskyrus šio straipsnio 4 ir 5 dalyse nurodytus sprendimus dėl Komisijos narių skyrimo į pareigas ar atleidimo iš jų ir Ministro Pirmininko priimamus sprendimus dėl Komisijos narių skatinimo, tarnybinių nuobaudų jiems skyrimo. Sprendimus dėl Komisijos pirmininko tarnybos santykių (išskyrus šio straipsnio 4 ir 5 dalyse nurodytus sprendimus dėl skyrimo į pareigas ir atleidimo iš jų, taip pat Ministro Pirmininko priimamus sprendimus dėl skatinimo, tarnybinių nuobaudų skyrimo) Vyriausybės pavedimu priima finansų ministras. Komisijos pirmininkui ir nariams tarnybinės nuobaudos mutatis mutandis skiriamos, jie skatinami, kasmetinės atostogos suteikiamos Valstybės tarnybos įstatymo nustatyta tvarka.
 Papildyta straipsnio dalimi:
 [Nr. XIII-2352](../../pakeitimai/2019/XIII-2352.md), 2019-07-16, paskelbta TAR 2019-07-29, i. k. 2019-12442
+Straipsnio dalies pakeitimai:
+[Nr. XV-309](../../pakeitimai/2025/XV-309.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11978
 
  Straipsnio pakeitimai:
 [Nr. X-1786](../../pakeitimai/2008/X-1786.md), 2008-11-06, Žin., 2008, Nr. 131-5036 (2008-11-15)
@@ -3416,3 +3425,8 @@ Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 40-1 straip
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2805](../../pakeitimai/2024/XIV-2805.md), 2024-06-25, paskelbta TAR 2024-07-05, i. k. 2024-12622
 Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 1, 2, 14, 26, 86, 88, 93, 105, 106, 110 straipsnių pakeitimo įstatymas
+
+45.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-309](../../pakeitimai/2025/XV-309.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11978
+Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 2, 37-1, 38, 39, 40-1, 48, 61-2, 68, 71, 88, 100, 108, 140, 141, 148, 155, 159 straipsnių ir priedo pakeitimo ir Įstatymo papildymo 37-2, 61-5 ir 61-6 straipsniais įstatymas
