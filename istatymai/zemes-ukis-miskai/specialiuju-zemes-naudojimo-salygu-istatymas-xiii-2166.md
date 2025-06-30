@@ -2508,57 +2508,51 @@ Akvakultūros tvenkinių apsaugos zonose draudžiama:
 6) užkasti kritusius gyvulius ir atliekas, įrengti sąvartynus.
 
 ANTRASIS SKIRSNIS
-MELIORUOTOS ŽEMĖS IR MELIORACIJOS STATINIŲ APSAUGOS ZONOS IR JOSE TAIKOMOS SPECIALIOSIOS ŽEMĖS NAUDOJIMO SĄLYGOS
+MELIORUOTOJE ŽEMĖJE TAIKOMOS SPECIALIOSIOS ŽEMĖS NAUDOJIMO SĄLYGOS
 
-91 straipsnis. Melioruotos žemės ir melioracijos statinių apsaugos zonos
+Pakeistas skirsnio pavadinimas:
+[Nr. XV-201](../../pakeitimai/2025/XV-201.md), 2025-05-15, paskelbta TAR 2025-05-22, i. k. 2025-09084
 
-Melioruotos žemės ir melioracijos statinių apsaugos zonos nustatomos:
-
-1) melioruotai žemei;
-
-2) melioracijos statiniams:
-
-a) melioracijos grioviui;
-
-b) bendrojo naudojimo drenažo rinktuvams;
-
-c) polderiams.
+91 straipsnis. Neteko galios nuo 2025-07-01
+Straipsnio naikinimas:
+[Nr. XV-201](../../pakeitimai/2025/XV-201.md), 2025-05-15, paskelbta TAR 2025-05-22, i. k. 2025-09084
 
 92 straipsnis. Specialiosios žemės naudojimo sąlygos melioruotoje žemėje
 
-1. Melioruotoje žemėje draudžiama važinėti per melioracijos griovius nenustatytose vietose, tvenkti melioracijos griovių vagas, melioracijos grioviuose ir jų šlaituose ganyti gyvulius, kūrenti ugnį, sandėliuoti medieną ir kitas statybines medžiagas, pašarus, trąšas, pilti gruntą, atliekas, išleisti nuotekas į drenažo sistemas, arti žemę mažesniu negu 1 metro atstumu nuo griovio šlaito viršutinės briaunos (išskyrus atvejus, kai žemė ariama persėjant daugiametę žolę). Polderių pylimo vidinio šlaito papėdžių ir polderio kanalų juostų negalima užstatyti, jose neturi augti medžiai ir krūmai, jų negalima arti.
+1. Melioruotoje žemėje draudžiama:
 
-2. Melioruotoje žemėje, Statybos įstatyme ar Lietuvos Respublikos žemės ūkio ministro nustatyta tvarka negavus savivaldybės administracijos direktoriaus įgalioto savivaldybės administracijos atstovo pritarimo projektui ar numatomai veiklai, draudžiama:
+1) važinėti per melioracijos griovius tam nepritaikytose vietose, tvenkti melioracijos griovių vagas, melioracijos grioviuose ir jų šlaituose ganyti gyvulius, sandėliuoti medieną ir kitas statybines medžiagas, pašarus, trąšas, pilti gruntą, atliekas, išleisti nuotekas į drenažo sistemas, arti žemę arčiau kaip 1 metras nuo griovio šlaito viršutinės briaunos (išskyrus atvejus, kai žemė ariama persėjant daugiametę žolę). Polderių pylimo vidinio šlaito papėdžių ir polderio kanalų juostų negalima užstatyti, jose neturi augti medžiai ir krūmai, jų negalima arti;
 
-1) vykdyti kasybos darbus, statybos reikmėms kasti gruntą, pilti atvežtinį gruntą ar vykdyti požeminius darbus;
+2) melioracijos griovio šlaite ir arčiau kaip 5 metrai iki melioracijos griovio šlaito viršutinės briaunos, ant polderio pylimo ir arčiau kaip 5 metrai nuo polderio pylimo išorinio šlaito papėdės, išilgai drenažo rinktuvo esančioje žemės juostoje, kurios ribos yra po 15 metrų į abi puses nuo bendrojo naudojimo drenažo rinktuvo ašinės linijos, o atsikasus bendrojo naudojimo drenažo rinktuvo buvimo vietą ir parengus bendrojo naudojimo drenažo rinktuvo inžinerinių tinklų planą – po 5 metrus į abi puses nuo bendrojo naudojimo drenažo rinktuvo ašinės linijos, urbanizuotose ir (ar) urbanizuojamose teritorijose – išilgai drenažo rinktuvo esančioje žemės juostoje, kurios ribos yra po 2,5 metro į abi puses nuo bendrojo naudojimo drenažo rinktuvo ašinės linijos (išskyrus taršos šaltinius), o atsižvelgiant į žemės sklype įrengtus inžinerinius įrenginius ir suderinus su savivaldybės administracija, – išilgai drenažo rinktuvo esančioje žemės juostoje, kurios ribos yra po 1 metrą į abi puses nuo bendrojo naudojimo drenažo rinktuvo ašinės linijos (išskyrus taršos šaltinius):
 
-2) statyti ar rekonstruoti statinius, įrengti įrenginius;
+a) sodinti medžius ir (ar) krūmus;
 
-3) vykdyti gręžimo ir (ar) kasimo didesniame kaip 0,7 metro gylyje, sprogdinimo darbus, atliekamus tiesioginio žemės gelmių geologinio tyrimo metu;
+b) statyti statinius, įrengti įrenginius;
 
-4) įrengti dirbtinius vandens telkinius;
+c) įrengti nepratekamus dirbtinius vandens telkinius;
 
-5) sodinti mišką.
+3) arčiau kaip 5 metrai iki melioracijos griovio šlaito viršutinės briaunos tverti tvoras, kitais statiniais, įrenginiais ir (ar) įveisiamais želdiniais sudaryti kliuvinius prižiūrėti, remontuoti ir (ar) rekonstruoti melioracijos statinius, išskyrus šio įstatymo 99 straipsnio 12 punkto c papunktyje nurodytas tvoras.
 
-3. Savivaldybės administracijos direktoriaus įgaliotas savivaldybės administracijos atstovas nepritaria projektui ar numatomai veiklai, jeigu šio straipsnio 2 dalyje nurodyti darbai trukdys funkcionuoti melioracijos sistemai.
+2. Melioruotoje žemėje, Statybos įstatyme ar žemės ūkio ministro nustatyta tvarka negavus savivaldybės administracijos pritarimo projektui ar numatomai veiklai, draudžiama:
 
-93 straipsnis. Melioracijos statinių apsaugos zonų dydis
+1) vykdyti kasybos, statybos ir (ar) požeminius darbus didesniame kaip 0,7 metro gylyje;
 
-1. Melioracijos griovio apsaugos zona – žemės juosta išilgai šio griovio, kurios ribos yra 15 metrų nuo griovio šlaito viršutinės briaunos.
+2) įrengti nepratekamus dirbtinius vandens telkinius;
 
-2. Bendrojo naudojimo drenažo rinktuvų apsaugos zona – žemės juosta išilgai drenažo rinktuvo, kurios ribos yra po 15 metrų į abi puses nuo rinktuvo ašies. Tiksliai nustačius (atsikasus) drenažo rinktuvo buvimo vietą ir suderinus su savivaldybės administracijos direktoriaus įgaliotu savivaldybės administracijos atstovu, – po 5 metrus į abi puses nuo drenažo rinktuvo (išskyrus taršos šaltinius).
+3) įveisti mišką, sodinti medžius ir (ar) krūmus.
 
-3. Polderių apsaugos zona – 15 metrų pločio žemės juosta į abi puses nuo pylimo (nuo vidinio ir išorinio šlaitų (ten, kur galima) papėdės ir kanalo viršutinės briaunos).
+3. Savivaldybės administracija nepritaria projektui ar numatomai veiklai, jeigu šio straipsnio 2 dalyje nurodyti darbai trukdys tinkamai funkcionuoti ar darys neigiamą įtaką melioracijos grioviams, bendrojo naudojimo drenažo rinktuvams ir (ar) polderiams.
 
-94 straipsnis. Specialiosios žemės naudojimo sąlygos melioracijos statinių apsaugos zonose
+Straipsnio pakeitimai:
+[Nr. XV-201](../../pakeitimai/2025/XV-201.md), 2025-05-15, paskelbta TAR 2025-05-22, i. k. 2025-09084
 
-Melioracijos statinių apsaugos zonose draudžiama:
+93 straipsnis. Neteko galios nuo 2025-07-01
+Straipsnio naikinimas:
+[Nr. XV-201](../../pakeitimai/2025/XV-201.md), 2025-05-15, paskelbta TAR 2025-05-22, i. k. 2025-09084
 
-1) statyti pastatus;
-
-2) sodinti medžius;
-
-3) įrengti dirbtinius vandens telkinius.
+94 straipsnis. Neteko galios nuo 2025-07-01
+Straipsnio naikinimas:
+[Nr. XV-201](../../pakeitimai/2025/XV-201.md), 2025-05-15, paskelbta TAR 2025-05-22, i. k. 2025-09084
 
 TREČIASIS SKIRSNIS
 MIŠKO ŽEMĖJE TAIKOMOS SPECIALIOSIOS ŽEMĖS NAUDOJIMO SĄLYGOS
@@ -2580,7 +2574,10 @@ NATŪRALIOSE PIEVOSE IR GANYKLOSE TAIKOMOS SPECIALIOSIOS ŽEMĖS NAUDOJIMO SĄLY
 
 96 straipsnis. Specialiosios žemės naudojimo sąlygos natūraliose pievose ir ganyklose
 
-Natūralias pievas ir ganyklas draudžiama suarti, sausinti arba kitaip keisti jų žolynų būklę ir sudėtį, užsodinti želdiniais ar įveisti mišką.
+Natūralias pievas ir ganyklas draudžiama suarti, persėti, kalkinti, sausinti įrengiant naujas melioracijos sistemas, užsodinti želdiniais ar įveisti mišką arba kitaip jas pažeisti ar keisti jų žolynų būklę ir sudėtį, išskyrus natūralių pievų ir ganyklų kaitą dėl krūmų kirtimo, invazinių rūšių naikinimo, gyvulių ganymo ar šienavimo ir atvejus, kai laukinių gyvūnų pažeistos natūralių pievų ir ganyklų dalys išlyginamos ir užsėjamos laukinių žolių mišiniais.
+
+Straipsnio pakeitimai:
+[Nr. XV-201](../../pakeitimai/2025/XV-201.md), 2025-05-15, paskelbta TAR 2025-05-22, i. k. 2025-09084
 
 PENKTASIS SKIRSNIS
 PAJŪRIO JUOSTOJE TAIKOMOS SPECIALIOSIOS ŽEMĖS NAUDOJIMO SĄLYGOS
@@ -4303,3 +4300,8 @@ Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatymo Nr. XIII
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-199](../../pakeitimai/2025/XV-199.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08774
 Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatymo Nr. XIII-2166 2, 6, 7, 8, 9, 11, 16, 20, 21, 22, 24, 25, 28, 31, 35, 36, 37, 40, 41, 42, 43, 46, 47, 48, 49, 53, 60, 65, 66, 67, 69, 73, 74, 75, 79, 80, 84, 86, 88, 98, 99, 100, 104, 106, 108, 110, 124, 134, 139, 141 straipsnių, III skyriaus aštuntojo skirsnio, V skyriaus šeštojo skirsnio pavadinimų ir Įstatymo 2 priedo pakeitimo įstatymas
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-201](../../pakeitimai/2025/XV-201.md), 2025-05-15, paskelbta TAR 2025-05-22, i. k. 2025-09084
+Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatymo Nr. XIII-2166 92, 96 straipsnių, VI skyriaus antrojo skirsnio pavadinimo pakeitimo ir 91, 93, 94 straipsnių pripažinimo netekusiais galios įstatymas
