@@ -916,6 +916,10 @@ c) informuodamas ir konsultuodamas gyventojus ir verslo subjektus apie turizmo p
 
 8) renka, kaupia, saugo, sistemina, analizuoja, vertina ir kitaip tvarko šio įstatymo 32 straipsnio 1 dalies 3 punkte ir kituose turizmo srities teisės aktuose nustatytus duomenis apie turizmo išteklius, keliautojų ir turistų asmens duomenis;
 
+81) įgyvendina konferencijų organizavimą Lietuvos Respublikoje skatinančias veiklas;
+Papildyta straipsnio punktu:
+[Nr. XV-329](../../pakeitimai/2025/XV-329.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11989
+
 9) atlieka kitas funkcijas, susijusias su Lietuvos Respublikos, kaip turistinės vietovės, žinomumo didinimu, atvykstamojo ir vietinio turizmo plėtra.
 
 2. Šio straipsnio 1 dalyje nustatyta veikla yra finansuojama iš Ekonomikos ir inovacijų ministerijai skirtų valstybės biudžeto asignavimų ir (ar) kitų lėšų.
@@ -1052,3 +1056,8 @@ Lietuvos Respublikos turizmo įstatymo Nr. VIII-667 1 straipsnio pakeitimo ir Į
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-3014](../../pakeitimai/2024/XIV-3014.md), 2024-10-03, paskelbta TAR 2024-10-10, i. k. 2024-17779
 Lietuvos Respublikos turizmo įstatymo Nr. VIII-667 2 ir 32 straipsnių pakeitimo įstatymas
+
+18.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-329](../../pakeitimai/2025/XV-329.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11989
+Lietuvos Respublikos turizmo įstatymo Nr. VIII-667 5, 6, 7, 10, 11, 12, 14, 15, 19, 21, 24, 28, 30, 30-1, 31, 33, 35, 36, 40, 41 ir 43 straipsnių pakeitimo įstatymas
