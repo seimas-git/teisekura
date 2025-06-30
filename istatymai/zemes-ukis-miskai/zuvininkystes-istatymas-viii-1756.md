@@ -718,11 +718,13 @@ Straipsnio pakeitimai:
 
 4) ūkio subjektas padarė:
 
-a) šiurkštų verslinės žvejybos vidaus vandenyse tvarkos pažeidimą – teisės į žvejybos kvotą galiojimas stabdomas mėnesiui;
+a) šiurkštų verslinės žvejybos vidaus vandenyse tvarkos pažeidimą – teisės į žvejybos kvotą galiojimas stabdomas 3 mėnesiams;
 
-b) du šiurkščius verslinės žvejybos vidaus vandenyse tvarkos pažeidimus per 2 metus – teisės į žvejybos kvotą galiojimas stabdomas 2 mėnesiams;
+b) šiurkštų verslinės žvejybos vidaus vandenyse tvarkos pažeidimą, kuriuo žuvų ištekliams padaryta žala viršija 140 bazinių bausmių ir nuobaudų dydžių, teisės į žvejybos kvotą galiojimas stabdomas vieniems metams.
+TAR pastaba. Už iki 2025 m. birželio 30 d. padarytą šiurkštų verslinės žvejybos vidaus vandenyse tvarkos pažeidimą pagal Lietuvos Respublikos žuvininkystės įstatymo 143 straipsnio 1 dalies 4 punkto a papunktį pradėtos teisės į žvejybos kvotą galiojimo sustabdymo procedūros, įsigaliojus šiam įstatymui, baigiamos vadovaujantis iki 2025 m. birželio 30 d. galiojusio teisinio reguliavimo nuostatomis.
 
-c) tris šiurkščius verslinės žvejybos vidaus vandenyse tvarkos pažeidimus per 2 metus – teisės į žvejybos kvotą galiojimas stabdomas vieniems metams.
+Straipsnio punkto pakeitimai:
+[Nr. XV-130](../../pakeitimai/2025/XV-130.md), 2025-03-20, paskelbta TAR 2025-03-26, i. k. 2025-04948
 
 2. Teisės į žvejybos kvotą verslinei žvejybai tam tikrame vidaus vandenų telkinyje galiojimo sustabdymas panaikinamas, kai nebelieka aplinkybių, dėl kurių buvo sustabdytas šios teisės galiojimas:
 
@@ -2327,3 +2329,8 @@ Lietuvos Respublikos žuvininkystės įstatymo Nr. VIII-1756 2, 6, 14, 14-1, 14-
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-39](../../pakeitimai/2024/XV-39.md), 2024-12-05, paskelbta TAR 2024-12-18, i. k. 2024-22441
 Lietuvos Respublikos žuvininkystės įstatymo Nr. VIII-1756 7 straipsnio pakeitimo įstatymas
+
+24.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-130](../../pakeitimai/2025/XV-130.md), 2025-03-20, paskelbta TAR 2025-03-26, i. k. 2025-04948
+Lietuvos Respublikos žuvininkystės įstatymo Nr. VIII-1756 14-3 straipsnio pakeitimo įstatymas
