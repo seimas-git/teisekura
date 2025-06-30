@@ -1234,7 +1234,9 @@ Papildyta straipsniu:
 
 1. Geležinkelio įmonės (vežėjai), pareiškėjai, sudarę sutartis dėl viešosios geležinkelių infrastruktūros pajėgumų skyrimo, ir šio Kodekso 28 straipsnio 3 dalyje nurodytos įmonės, kurioms skirti viešosios geležinkelių infrastruktūros pajėgumai, viešosios geležinkelių infrastruktūros valdytojui turi sumokėti užmokestį už minimalųjį prieigos paketą, o tuo atveju, kai viešosios geležinkelių infrastruktūros pajėgumai skirti tranzito geležinkelių transportu paslaugoms teikti, – ir užmokestį už naudojimąsi viešąja geležinkelių infrastruktūra tranzito geležinkelių transportu paslaugoms teikti.
 
-2. Užmokesčio už minimalųjį prieigos paketą ir užmokesčio už naudojimąsi viešąja geležinkelių infrastruktūra tranzito geležinkelių transportu paslaugoms teikti (toliau kartu šiame straipsnyje – užmokesčiai) sudedamąsias dalis, užmokesčių įmokų tarifų ir geležinkelio įmonių (vežėjų), pareiškėjų, sudariusių sutartis dėl viešosios geležinkelių infrastruktūros pajėgumų skyrimo, ir šio Kodekso 28 straipsnio 3 dalyje nurodytų įmonių mokėtinų užmokesčių dydžių apskaičiavimo ir mokėjimo tvarką nustato Vyriausybė.
+2. Užmokesčio už minimalųjį prieigos paketą sudedamąsias dalis, šio užmokesčio įmokų tarifų ir geležinkelio įmonių (vežėjų), pareiškėjų, sudariusių sutartis dėl viešosios geležinkelių infrastruktūros pajėgumų skyrimo, ir šio Kodekso 28 straipsnio 3 dalyje nurodytų įmonių mokėtino užmokesčio dydžio apskaičiavimo ir mokėjimo tvarką, vadovaudamasis šiame straipsnyje nustatytomis užmokesčio už minimalųjį prieigos paketą apskaičiavimo sąlygomis ir tvarka bei susisiekimo ministro nustatytais šio užmokesčio apskaičiavimo ir mokėjimo principais, nustato viešosios geležinkelių infrastruktūros valdytojas. Užmokesčio už naudojimąsi viešąja geležinkelių infrastruktūra tranzito geležinkelių transportu paslaugoms teikti sudedamąsias dalis, šio užmokesčio įmokų tarifų ir geležinkelio įmonių (vežėjų) mokėtino užmokesčio dydžio už naudojimąsi viešąja geležinkelių infrastruktūra tranzito geležinkelių transportu paslaugoms teikti apskaičiavimo ir mokėjimo tvarką nustato Vyriausybė.
+Straipsnio dalies pakeitimai:
+[Nr. XV-390](../pakeitimai/2025/XV-389.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12144
 
 3. Užmokestis už minimalųjį prieigos paketą turi būti lygus išlaidoms, tiesiogiai patiriamoms dėl traukinių eksploatavimo, išskyrus šio straipsnio 4 ir 5 dalyse numatytas išimtis. Išlaidų, tiesiogiai patiriamų dėl traukinių eksploatavimo, apskaičiavimo tvarkos aprašą, suderinęs su rinkos reguliuotoju, tvirtina viešosios geležinkelių infrastruktūros valdytojas ir tiek, kiek ji nėra susijusi su viešosios geležinkelių infrastruktūros valdytojo komercinių ir profesinių paslapčių apsauga, ją nurodo Tinklo nuostatuose. Viešosios geležinkelių infrastruktūros valdytojo nustatyta išlaidų, tiesiogiai patiriamų dėl traukinių eksploatavimo, apskaičiavimo tvarka ne rečiau kaip kas 5 metus atnaujinama pagal geriausios tarptautinės patirties principus.
 
@@ -1246,7 +1248,9 @@ Papildyta straipsniu:
 
 3) šio Kodekso 293 straipsnio 6 dalyje nustatyta tvarka viešosios geležinkelių infrastruktūros dalį paskelbus perpildyta;
 
-4) įgyvendinant viešosios geležinkelių infrastruktūros atnaujinimo, plėtros programų projektus, kurie padidina viešosios geležinkelių infrastruktūros pajėgumą ir (ar) ekonominį efektyvumą.
+4) siekiant padengti viešosios geležinkelių infrastruktūros atnaujinimo, plėtros programų projektų, kurie padidina viešosios geležinkelių infrastruktūros pajėgumą ir (ar) ekonominį efektyvumą, įgyvendinimo išlaidas ar jų dalį;
+Straipsnio punkto pakeitimai:
+[Nr. XV-390](../pakeitimai/2025/XV-389.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12144
 
 5. Užmokestis už minimalųjį prieigos paketą gali būti nustatomas didesnis negu išlaidos, tiesiogiai patiriamos dėl traukinių eksploatavimo, atsižvelgiant į poveikio aplinkai, atsirandančio dėl traukinių eksploatavimo, išlaidas ir tik tuo atveju, jeigu krovinių vežimas automobilių keliais yra apmokestinamas atsižvelgiant į krovinių vežimo automobilių keliais poveikį aplinkai.
 
@@ -1315,7 +1319,9 @@ Papildyta straipsniu:
 
 3. Viešosios geležinkelių infrastruktūros valdytojas apibrėžia kriterijus, kuriais remiantis yra nustatoma, kad viešosios geležinkelių infrastruktūros pajėgumai ar jų dalis nenaudojami reguliariai, ir pateikia juos derinti rinkos reguliuotojui. Su rinkos reguliuotoju suderintus šioje dalyje nurodytus kriterijus viešosios geležinkelių infrastruktūros valdytojas nurodo Tinklo nuostatuose.
 
-4. Užmokesčio už skirtus, bet nepanaudotus viešosios geležinkelių infrastruktūros pajėgumus dydžio apskaičiavimo ir mokėjimo tvarką nustato Vyriausybė.
+4. Užmokesčio už skirtus, bet nepanaudotus viešosios geležinkelių infrastruktūros pajėgumus dydžio apskaičiavimo ir mokėjimo tvarką, vadovaudamasis susisiekimo ministro nustatytais šio užmokesčio apskaičiavimo ir mokėjimo principais, nustato viešosios geležinkelių infrastruktūros valdytojas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-390](../pakeitimai/2025/XV-389.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12144
 
 Straipsnio pakeitimai:
 [Nr. XIV-772](../pakeitimai/2021/XIV-632.md), 2021-12-14, paskelbta TAR 2021-12-28, i. k. 2021-27357
