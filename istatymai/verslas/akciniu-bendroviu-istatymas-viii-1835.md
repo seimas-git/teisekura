@@ -57,13 +57,14 @@ Straipsnio dalies pakeitimai:
 [Nr. XII-1224](../../pakeitimai/2014/X-750--2014-10-23.md), 2014-10-14, paskelbta TAR 2014-10-22, i. k. 2014-14524
 [Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
 
-4. Uždarosios akcinės bendrovės įstatinis kapitalas turi būti ne mažesnis kaip vienas tūkstantis eurų. Uždarosios akcinės bendrovės akcijos negali būti platinamos ir jomis prekiaujama viešai, jeigu įstatymai nenustato kitaip. Jeigu uždarosios akcinės bendrovės siūlomos akcijos ar jų siūlymas atitinka bent vieną iš Vertybinių popierių įstatyme ir (arba) 2017 m. birželio 14 d. Europos Parlamento ir Tarybos reglamente (ES) 2017/1129 dėl prospekto, kuris turi būti skelbiamas, kai vertybiniai popieriai siūlomi viešai arba įtraukiami į prekybos reguliuojamoje rinkoje sąrašą, ir kuriuo panaikinama Direktyva 2003/71/EB, nustatytų sąlygų, kai vertybinius popierius viešai siūlant nereikalaujama paskelbti prospekto, akcijų siūlymas tos uždarosios akcinės bendrovės akcininkams, darbuotojams, kreditoriams, profesionaliesiems investuotojams, kurie atitinka Lietuvos Respublikos finansinių priemonių rinkų įstatyme nustatytus kriterijus, ir informuotiesiems investuotojams, kurie atitinka Informuotiesiems investuotojams skirtų kolektyvinio investavimo subjektų įstatyme nustatytus kriterijus, nėra laikomas vertybinių popierių viešu siūlymu.
+4. Uždarosios akcinės bendrovės įstatinis kapitalas turi būti ne mažesnis kaip vienas tūkstantis eurų. Uždarosios akcinės bendrovės akcijos negali būti platinamos ir jomis prekiaujama viešai, jeigu įstatymai nenustato kitaip. Uždarosios akcinės bendrovės akcijos gali būti siūlomos, jeigu tenkinamos sąlygos, nustatytos Vertybinių popierių įstatyme ir (arba) 2017 m. birželio 14 d. Europos Parlamento ir Tarybos reglamente (ES) 2017/1129 dėl prospekto, kuris turi būti skelbiamas, kai vertybiniai popieriai siūlomi viešai arba įtraukiami į prekybos reguliuojamoje rinkoje sąrašą, ir kuriuo panaikinama Direktyva 2003/71/EB, kai vertybinius popierius viešai siūlant nereikalaujama paskelbti prospekto, o akcijos siūlomos tos uždarosios akcinės bendrovės akcininkams, darbuotojams, kreditoriams, profesionaliesiems investuotojams, kurie atitinka Lietuvos Respublikos finansinių priemonių rinkų įstatyme nustatytus kriterijus, ir informuotiesiems investuotojams, kurie atitinka Informuotiesiems investuotojams skirtų kolektyvinio investavimo subjektų įstatyme nustatytus kriterijus.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1224](../../pakeitimai/2014/X-750--2014-10-23.md), 2014-10-14, paskelbta TAR 2014-10-22, i. k. 2014-14524
 [Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
 [Nr. XIII-2357](../../pakeitimai/2019/XIII-2357.md), 2019-07-16, paskelbta TAR 2019-07-19, i. k. 2019-11979
 [Nr. XIV-827](../../pakeitimai/2021/XIV-827.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27719
 [Nr. XIV-1540](../../pakeitimai/2022/XIV-1540.md), 2022-11-17, paskelbta TAR 2022-11-29, i. k. 2022-24190
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 5. Akcinės bendrovės pavadinime turi būti jos teisinę formą nusakantys žodžiai „akcinė bendrovė“ arba šių žodžių santrumpa „AB“. Uždarosios akcinės bendrovės pavadinime turi būti jos teisinę formą nusakantys žodžiai „uždaroji akcinė bendrovė“ arba šių žodžių santrumpa „UAB“.
 
@@ -460,13 +461,17 @@ Straipsnio punkto pakeitimai:
 
 4) pirmumo teise įsigyti bendrovės išleidžiamų akcijų ar konvertuojamųjų obligacijų, išskyrus atvejį, kai visuotinis akcininkų susirinkimas šio Įstatymo nustatyta tvarka nusprendžia pirmumo teisę visiems akcininkams atšaukti;
 
-5) įstatymų nustatytais būdais skolinti bendrovei, tačiau bendrovė, skolindamasi iš savo akcininkų, neturi teisės įkeisti akcininkams savo turto. Bendrovei skolinantis iš akcininko, palūkanos negali viršyti paskolos davėjo gyvenamojoje ar verslo vietoje esančių komercinių bankų vidutinės palūkanų normos, galiojusios paskolos sutarties sudarymo momentu. Tokiu atveju bendrovei ir akcininkams draudžiama susitarti dėl didesnių palūkanų dydžio;
+5) įstatymų nustatytais būdais skolinti bendrovei, tačiau bendrovė, skolindamasi iš savo akcininkų, neturi teisės įkeisti akcininkams savo turto;
+Straipsnio punkto pakeitimai:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 6) gauti likviduojamos bendrovės turto dalį;
 
 7) kitas šio ir kitų įstatymų nustatytas turtines teises.
 
-2. Šio straipsnio 1 dalies 1, 2, 3 ir 4 punktuose nurodytas teises akcinėse bendrovėse turi asmenys, kurie buvo akcinės bendrovės akcininkai dešimtos darbo dienos po atitinkamą sprendimą priėmusio visuotinio akcininkų susirinkimo pabaigoje (toliau – teisių apskaitos dienos pabaigoje).
+2. Šio straipsnio 1 dalies 1–4 punktuose nurodytas teises akcinėse bendrovėse turi asmenys, kurie buvo akcinės bendrovės akcininkai dešimtos darbo dienos po atitinkamą sprendimą priėmusio visuotinio akcininkų susirinkimo pabaigoje arba akcinės bendrovės valdybos (jei valdyba nesudaroma – akcinės bendrovės vadovo) sprendimo priėmimo dienos pabaigoje, kai šio Įstatymo nustatytais atvejais sprendimus, susijusius su šių teisių suteikimu, gali priimti akcinės bendrovės valdyba (jei valdyba nesudaroma – akcinės bendrovės vadovas), (toliau – teisių apskaitos dienos pabaiga).
+Straipsnio dalies pakeitimai:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 Straipsnio pakeitimai:
 [Nr. X-1015](../../pakeitimai/2007/X-1015.md), 2007-01-12, Žin., 2007, Nr. 12-489 (2007-01-30)
@@ -528,7 +533,9 @@ Straipsnio pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1540](../../pakeitimai/2022/XIV-1540.md), 2022-11-17, paskelbta TAR 2022-11-29, i. k. 2022-24190
 
-4. Akcininkas, išskyrus atvejį, kai jis yra įsigijęs visas bendrovės akcijas, neturi teisės balsuoti priimant sprendimą dėl pirmumo teisės įsigyti bendrovės išleidžiamų akcijų ar konvertuojamųjų obligacijų atšaukimo, jei į visuotinio akcininkų susirinkimo darbotvarkę įtraukto klausimo sprendimo projekte numatyta, kad teisė įsigyti bendrovės išleidžiamų akcijų ar konvertuojamųjų obligacijų suteikiama jam, jo artimajam giminaičiui, akcininko sutuoktiniui ar sugyventiniui, kai įstatymų nustatyta tvarka yra įregistruota partnerystė, ir sutuoktinio artimajam giminaičiui, kai akcininkas − fizinis asmuo, taip pat akcininką patronuojančiai bendrovei ar akcininko dukterinei bendrovei, kai akcininkas − juridinis asmuo.
+4. Akcininkas, išskyrus atvejį, kai jis yra įsigijęs visas bendrovės akcijas, neturi teisės balsuoti priimant sprendimą dėl finansinės pagalbos teikimo bendrovės akcijoms įsigyti sandorio (toliau – finansinės pagalbos sandoris) sudarymo, taip pat dėl pirmumo teisės įsigyti bendrovės išleidžiamų akcijų ar konvertuojamųjų obligacijų atšaukimo, jei į visuotinio akcininkų susirinkimo darbotvarkę įtraukto klausimo sprendimo projekte numatyta, kad tokia finansinė pagalba teikiama, taip pat teisė įsigyti bendrovės išleidžiamų akcijų ar konvertuojamųjų obligacijų atšaukus pirmumo teisę suteikiama jam, jo artimajam giminaičiui, akcininko sutuoktiniui ar sugyventiniui, kai įstatymų nustatyta tvarka yra įregistruota partnerystė, ir sutuoktinio artimajam giminaičiui, kai akcininkas − fizinis asmuo, taip pat akcininką patronuojančiai bendrovei ar akcininko dukterinei bendrovei, kai akcininkas − juridinis asmuo.
+Straipsnio dalies pakeitimai:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 Straipsnio pakeitimai:
 [Nr. XI-564](../../pakeitimai/2009/XI-564.md), 2009-12-15, Žin., 2009, Nr. 154-6945 (2009-12-28)
@@ -571,7 +578,9 @@ Straipsnio dalies pakeitimai:
 
 4. Jeigu bendrovėje nesudaroma valdyba, valdybos kompetencijai priskirtas funkcijas atlieka bendrovės vadovas, išskyrus šio Įstatymo nustatytas išimtis.
 
-5. Visuotinis akcininkų susirinkimas neturi teisės pavesti kitiems bendrovės organams spręsti jo kompetencijai priskirtų klausimų.
+5. Visuotinis akcininkų susirinkimas neturi teisės pavesti kitiems bendrovės organams spręsti jo kompetencijai priskirtų klausimų, išskyrus šiame Įstatyme nustatytas išimtis.
+Straipsnio dalies pakeitimai:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 6. Bendrovės santykiuose su kitais asmenimis bendrovės vardu vienvaldiškai veikia bendrovės vadovas.
 
@@ -646,12 +655,16 @@ Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
 [Nr. XIII-2249](../../pakeitimai/2019/XIII-2249.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11167
 
-14) tvirtinti tarpinių finansinių ataskaitų rinkinį, sudarytą siekiant priimti sprendimą dėl dividendų už trumpesnį negu finansiniai metai laikotarpį skyrimo;
+14) Neteko galios nuo 2026-07-01
+Straipsnio punkto naikinimas:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
 [Nr. XIII-2249](../../pakeitimai/2019/XIII-2249.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11167
 
-15) priimti sprendimą dėl dividendų už trumpesnį negu finansiniai metai laikotarpį skyrimo;
+15) priimti sprendimą dėl dividendų už trumpesnį negu finansiniai metai laikotarpį skyrimo, išskyrus šiame Įstatyme nustatytas išimtis;
+Straipsnio punkto pakeitimai:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
 [Nr. XIII-2249](../../pakeitimai/2019/XIII-2249.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11167
@@ -666,7 +679,9 @@ Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
 [Nr. XIII-2249](../../pakeitimai/2019/XIII-2249.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11167
 
-18) priimti sprendimą padidinti įstatinį kapitalą;
+18) priimti sprendimą padidinti įstatinį kapitalą, išskyrus šiame Įstatyme nustatytas išimtis;
+Straipsnio punkto pakeitimai:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
 [Nr. XIII-2249](../../pakeitimai/2019/XIII-2249.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11167
@@ -676,47 +691,63 @@ Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
 [Nr. XIII-2249](../../pakeitimai/2019/XIII-2249.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11167
 
-20) priimti sprendimą bendrovei įsigyti savų akcijų;
+20) priimti sprendimą suteikti teisę valdybai (jei valdyba nesudaroma – bendrovės vadovui) priimti sprendimą padidinti įstatinį kapitalą, išskyrus šiame Įstatyme nustatytas išimtis;
+Papildyta straipsnio punktu:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
+
+21) priimti sprendimą sudaryti finansinės pagalbos sandorį;
+Papildyta straipsnio punktu:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
+
+22) priimti sprendimą bendrovei įsigyti savų akcijų;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
 [Nr. XIII-2249](../../pakeitimai/2019/XIII-2249.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11167
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
-21) priimti sprendimą dėl Akcijų suteikimo darbuotojams ir (ar) organų nariams taisyklių (toliau – Akcijų suteikimo taisyklės) patvirtinimo;
+23) priimti sprendimą dėl Akcijų suteikimo darbuotojams ir (ar) organų nariams taisyklių (toliau – Akcijų suteikimo taisyklės) patvirtinimo;
 Papildyta straipsnio punktu:
 [Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIII-2249](../../pakeitimai/2019/XIII-2249.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11167
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
-22) priimti sprendimą dėl bendrovės reorganizavimo ar atskyrimo ir patvirtinti reorganizavimo ar atskyrimo sąlygas, išskyrus šiame Įstatyme nustatytas išimtis;
+24) priimti sprendimą dėl bendrovės reorganizavimo ar atskyrimo ir patvirtinti reorganizavimo ar atskyrimo sąlygas, išskyrus šiame Įstatyme nustatytas išimtis;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
 [Nr. XIII-2249](../../pakeitimai/2019/XIII-2249.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11167
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
-23) priimti sprendimą pertvarkyti bendrovę;
+25) priimti sprendimą pertvarkyti bendrovę;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
 [Nr. XIII-2249](../../pakeitimai/2019/XIII-2249.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11167
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
-24) priimti sprendimus dėl bendrovės restruktūrizavimo Lietuvos Respublikos juridinių asmenų nemokumo įstatymo nustatytais atvejais;
+26) priimti sprendimus dėl bendrovės restruktūrizavimo Lietuvos Respublikos juridinių asmenų nemokumo įstatymo nustatytais atvejais;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2524](../../pakeitimai/2019/XIII-2231.md), 2019-11-14, paskelbta TAR 2019-11-21, i. k. 2019-18576
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
 [Nr. XIII-2249](../../pakeitimai/2019/XIII-2249.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11167
 
-25) priimti sprendimą likviduoti bendrovę, atšaukti bendrovės likvidavimą, išskyrus šiame Įstatyme nustatytas išimtis;
+27) priimti sprendimą likviduoti bendrovę, atšaukti bendrovės likvidavimą, išskyrus šiame Įstatyme nustatytas išimtis;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
 [Nr. XIII-2249](../../pakeitimai/2019/XIII-2249.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11167
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
-26) rinkti ir atšaukti bendrovės likvidatorių, išskyrus šiame Įstatyme nustatytas išimtis;
+28) rinkti ir atšaukti bendrovės likvidatorių, išskyrus šiame Įstatyme nustatytas išimtis;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
 [Nr. XIII-2249](../../pakeitimai/2019/XIII-2249.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11167
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
-27) priimti sprendimą dėl bendrovės metinių finansinių ataskaitų audito kitais, nei nurodyta Lietuvos Respublikos finansinių ataskaitų audito ir kitų užtikrinimo paslaugų įstatyme ar numatyta bendrovės įstatuose, atvejais.
+29) priimti sprendimą dėl bendrovės metinių finansinių ataskaitų audito kitais, nei nurodyta Lietuvos Respublikos finansinių ataskaitų audito ir kitų užtikrinimo paslaugų įstatyme ar numatyta bendrovės įstatuose, atvejais.
 Papildyta straipsnio punktu:
 [Nr. XIV-2820](../../pakeitimai/2024/XIV-2637.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12157
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 2. Visuotinis akcininkų susirinkimas gali spręsti ir kitus šiame Įstatyme ar bendrovės įstatuose jo kompetencijai priskirtus klausimus, jeigu pagal šį Įstatymą tai nepriskirta kitų bendrovės organų kompetencijai ir jeigu pagal esmę tai nėra valdymo organų funkcijos.
 Straipsnio dalies pakeitimai:
@@ -833,7 +864,10 @@ Straipsnio pakeitimai:
 
 24 straipsnis. Eilinis ir neeilinis visuotinis akcininkų susirinkimas
 
-1. Eilinis visuotinis akcininkų susirinkimas turi įvykti kasmet ne vėliau kaip per 4 mėnesius nuo finansinių metų pabaigos.
+1. Eilinis visuotinis akcininkų susirinkimas turi įvykti kasmet ne vėliau kaip per 5 mėnesius nuo finansinių metų pabaigos.
+TAR pastaba. 24 straipsnio 1 dalies nuostatos dėl eilinio visuotinio akcininkų susirinkimo įvykimo termino taikomos bendrovėms, kurių finansiniai metai pasibaigė 2026 m. liepos 1 d. ar vėliau.
+Straipsnio dalies pakeitimai:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 2. Neeilinis visuotinis akcininkų susirinkimas turi būti sušauktas, jeigu:
 
@@ -863,7 +897,9 @@ Straipsnio punkto numeracijos pakeitimas:
 
 3. Visuotinis akcininkų susirinkimas šaukiamas teismo sprendimu, jeigu:
 
-1) eilinis visuotinis akcininkų susirinkimas neįvyko per 4 mėnesius nuo finansinių metų pabaigos ir dėl to į teismą kreipėsi bent vienas bendrovės akcininkas;
+1) eilinis visuotinis akcininkų susirinkimas neįvyko per 5 mėnesius nuo finansinių metų pabaigos ir dėl to į teismą kreipėsi bent vienas bendrovės akcininkas;
+Straipsnio punkto pakeitimai:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 2) į teismą kreipėsi visuotinio akcininkų susirinkimo sušaukimo iniciatyvos teisę turintys asmenys ar bendrovės organai, kad valdyba ar bendrovės vadovas šio Įstatymo nustatytais atvejais nesušaukė visuotinio akcininkų susirinkimo;
 
@@ -935,7 +971,9 @@ Straipsnio punkto pakeitimai:
 
 4. Pranešimas apie visuotinio akcininkų susirinkimo sušaukimą turi būti viešai paskelbtas įstatuose nurodytame šaltinyje arba įteiktas kiekvienam akcininkui pasirašytinai ar išsiųstas registruotu laišku ne vėliau kaip likus 21 dienai iki visuotinio akcininkų susirinkimo dienos.
 
-5. Jeigu bendrovė savo akcininkams sudaro galimybę visuotiniame akcininkų susirinkime dalyvauti ir balsuoti elektroninių ryšių priemonėmis, prieinamomis visiems akcininkams, visuotinis akcininkų susirinkimas ne mažesne kaip 2/3 visų susirinkime dalyvaujančių akcininkų akcijų suteikiamų balsų dauguma gali nuspręsti, kad bendrovė apie neeilinį visuotinį akcininkų susirinkimą akcininkams praneštų šio straipsnio 4 dalyje nurodytu būdu ne vėliau kaip likus 16 dienų iki neeilinio visuotinio akcininkų susirinkimo dienos. Toks sprendimas galioja ne ilgiau kaip iki eilinio visuotinio akcininkų susirinkimo.
+5. Jeigu bendrovė savo akcininkams sudaro galimybę visuotiniame akcininkų susirinkime dalyvauti ir balsuoti elektroninių ryšių priemonėmis, prieinamomis visiems akcininkams, visuotinis akcininkų susirinkimas ne mažesne kaip 2/3 visų susirinkime dalyvaujančių akcininkų akcijų suteikiamų balsų dauguma gali nuspręsti, kad bendrovė apie neeilinį visuotinį akcininkų susirinkimą akcininkams praneštų šio straipsnio 4 dalyje nurodytu būdu ne vėliau kaip likus 14 dienų iki neeilinio visuotinio akcininkų susirinkimo dienos. Toks sprendimas galioja ne ilgiau kaip iki eilinio visuotinio akcininkų susirinkimo.
+Straipsnio dalies pakeitimai:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 6. Jeigu visuotinis akcininkų susirinkimas neįvyksta, pakartotinis visuotinis akcininkų susirinkimas šaukiamas ne anksčiau kaip praėjus 5 dienoms ir ne vėliau kaip praėjus 21 dienai nuo neįvykusio visuotinio akcininkų susirinkimo dienos. Apie pakartotinį visuotinį akcininkų susirinkimą akcininkams turi būti pranešta šio straipsnio 4 dalyje nustatytu būdu ne vėliau kaip likus 5 dienoms iki pakartotinio visuotinio akcininkų susirinkimo.
 
@@ -975,7 +1013,9 @@ Pastaba. Pranešimas apie banko visuotinį akcininkų susirinkimą, kurio darbot
 
 3. Akcinės bendrovės, kurios akcijomis leista prekiauti reguliuojamoje rinkoje, pranešimas apie šaukiamą visuotinį akcininkų susirinkimą ne vėliau kaip likus 21 dienai iki visuotinio akcininkų susirinkimo turi būti paskelbtas viešai Lietuvos Respublikoje ir visose kitose Europos Sąjungos valstybėse narėse, taip pat Europos ekonominei erdvei priklausančiose valstybėse Vertybinių popierių įstatyme nustatyta tvarka. Pranešimas apie visuotinio akcininkų susirinkimo sušaukimą papildomai gali būti skelbiamas akcinės bendrovės, kurios akcijomis leista prekiauti reguliuojamoje rinkoje, įstatuose nurodytame šaltinyje, jeigu toks papildomas skelbimo būdas nurodytas įstatuose.
 
-4. Jeigu akcinė bendrovė, kurios akcijomis leista prekiauti reguliuojamoje rinkoje, savo akcininkams sudaro galimybę visuotiniame akcininkų susirinkime dalyvauti ir balsuoti elektroninių ryšių priemonėmis, prieinamomis visiems akcininkams, visuotinis akcininkų susirinkimas ne mažesne kaip 2/3 visų susirinkime dalyvaujančių akcininkų akcijų suteikiamų balsų dauguma gali nuspręsti, kad bendrovė apie neeilinį visuotinį akcininkų susirinkimą akcininkams praneštų šio straipsnio 3 dalyje nurodytu būdu ne vėliau kaip likus 16 dienų iki neeilinio visuotinio akcininkų susirinkimo dienos. Toks sprendimas galioja ne ilgiau kaip iki eilinio visuotinio akcininkų susirinkimo.
+4. Jeigu akcinė bendrovė, kurios akcijomis leista prekiauti reguliuojamoje rinkoje, savo akcininkams sudaro galimybę visuotiniame akcininkų susirinkime dalyvauti ir balsuoti elektroninių ryšių priemonėmis, prieinamomis visiems akcininkams, visuotinis akcininkų susirinkimas ne mažesne kaip 2/3 visų susirinkime dalyvaujančių akcininkų akcijų suteikiamų balsų dauguma gali nuspręsti, kad bendrovė apie neeilinį visuotinį akcininkų susirinkimą akcininkams praneštų šio straipsnio 3 dalyje nurodytu būdu ne vėliau kaip likus 14 dienų iki neeilinio visuotinio akcininkų susirinkimo dienos. Toks sprendimas galioja ne ilgiau kaip iki eilinio visuotinio akcininkų susirinkimo.
+Straipsnio dalies pakeitimai:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 5. Jeigu visuotinis akcininkų susirinkimas neįvyksta, pakartotinis visuotinis akcininkų susirinkimas šaukiamas ne anksčiau kaip praėjus 14 dienų ir ne vėliau kaip praėjus 21 dienai nuo neįvykusio visuotinio akcininkų susirinkimo dienos. Apie pakartotinį visuotinį akcininkų susirinkimą akcininkams turi būti pranešta šio straipsnio 3 dalyje nustatytu būdu ne vėliau kaip likus 14 dienų iki pakartotinio visuotinio akcininkų susirinkimo.
 
@@ -1000,7 +1040,9 @@ Straipsnio pakeitimai:
 
 3. Kai dėl techninių priežasčių šio straipsnio 1 dalies 4 punkte nurodytas bendrasis balsavimo biuletenis ir įgaliojimo atstovauti akcininkui visuotiniame akcininkų susirinkime forma, jeigu ji yra nustatyta, negali būti pateikiami akcinės bendrovės, kurios akcijomis leista prekiauti reguliuojamoje rinkoje, interneto svetainėje, joje nurodoma, kaip šiuos dokumentus galima gauti spausdintus. Jeigu akcininkai pareikalauja, akcinė bendrovė, kurios akcijomis leista prekiauti reguliuojamoje rinkoje, turi neatlygintinai registruotu laišku išsiųsti bendrąjį balsavimo biuletenį ir įgaliojimo atstovauti akcininkui visuotiniame akcininkų susirinkime formą, jeigu ji yra nustatyta, arba įteikti juos asmeniškai pasirašytinai to pareikalavusiems akcininkams.
 
-4. Kai pagal šio Įstatymo 261 straipsnio 4 dalį apie neeilinį visuotinį akcininkų susirinkimą pranešama ne vėliau kaip likus 16 dienų iki visuotinio akcininkų susirinkimo, o pagal šio Įstatymo 261 straipsnio 5 dalį apie pakartotinį visuotinį akcininkų susirinkimą pranešama ne vėliau kaip likus 14 dienų iki pakartotinio visuotinio akcininkų susirinkimo, šio straipsnio 1 dalyje nurodytas terminas atitinkamai sutrumpinamas.
+4. Kai pagal šio Įstatymo 261 straipsnio 4 dalį apie neeilinį visuotinį akcininkų susirinkimą pranešama ne vėliau kaip likus 14 dienų iki visuotinio akcininkų susirinkimo, taip pat kai pagal šio Įstatymo 261 straipsnio 5 dalį apie pakartotinį visuotinį akcininkų susirinkimą pranešama ne vėliau kaip likus 14 dienų iki pakartotinio visuotinio akcininkų susirinkimo, šio straipsnio 1 dalyje nurodytas terminas atitinkamai sutrumpinamas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 5. Ne vėliau kaip per 7 dienas po visuotinio akcininkų susirinkimo akcinė bendrovė, kurios akcijomis leista prekiauti reguliuojamoje rinkoje, interneto svetainėje pateikia akcininkams balsavimo rezultatus, nustatytus pagal šio Įstatymo 22 straipsnio 2 ir 3 dalis.
 
@@ -1087,39 +1129,54 @@ Straipsnio punkto numeracijos pakeitimas:
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
 
-11) sumažinti įstatinį kapitalą, išskyrus šiame Įstatyme nustatytas išimtis;
+11) sudaryti finansinės pagalbos sandorį;
+Papildyta straipsnio punktu:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
+
+12) sumažinti įstatinį kapitalą, išskyrus šiame Įstatyme nustatytas išimtis;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
-12) patvirtinti Akcijų suteikimo taisykles;
+13) patvirtinti Akcijų suteikimo taisykles;
 Papildyta straipsnio punktu:
 [Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
-13) patvirtinti akcinių bendrovių, kurių akcijomis leista prekiauti reguliuojamoje rinkoje, atlygio politiką;
+14) patvirtinti akcinių bendrovių, kurių akcijomis leista prekiauti reguliuojamoje rinkoje, atlygio politiką;
 Papildyta straipsnio punktu:
 [Nr. XIII-2249](../../pakeitimai/2019/XIII-2249.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11167
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
-14) dėl bendrovės reorganizavimo ar atskyrimo ir reorganizavimo ar atskyrimo sąlygų patvirtinimo;
+15) dėl bendrovės reorganizavimo ar atskyrimo ir reorganizavimo ar atskyrimo sąlygų patvirtinimo;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
 [Nr. XIII-2249](../../pakeitimai/2019/XIII-2249.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11167
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
-15) dėl bendrovės pertvarkymo;
+16) dėl bendrovės pertvarkymo;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
 [Nr. XIII-2249](../../pakeitimai/2019/XIII-2249.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11167
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
-16) dėl bendrovės restruktūrizavimo;
+17) dėl bendrovės restruktūrizavimo;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
 [Nr. XIII-2249](../../pakeitimai/2019/XIII-2249.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11167
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
-17) dėl bendrovės likvidavimo ir likvidavimo atšaukimo, išskyrus šiame Įstatyme nustatytas išimtis.
+18) dėl bendrovės likvidavimo ir likvidavimo atšaukimo, išskyrus šiame Įstatyme nustatytas išimtis.
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
 [Nr. XIII-2249](../../pakeitimai/2019/XIII-2249.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11167
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
-2. Kvalifikuota balsų dauguma, kuri negali būti mažesnė kaip 3/4 visų visuotiniame akcininkų susirinkime dalyvaujančių ir turinčių balsavimo teisę sprendžiant šį klausimą akcininkų akcijų suteikiamų balsų, priimamas sprendimas atšaukti visiems akcininkams pirmumo teisę įsigyti bendrovės išleidžiamų konkrečios emisijos akcijų ar bendrovės išleidžiamų konkrečios emisijos konvertuojamųjų obligacijų.
+2. Kvalifikuota balsų dauguma, kuri negali būti mažesnė kaip 3/4 visų visuotiniame akcininkų susirinkime dalyvaujančių ir turinčių balsavimo teisę sprendžiant šį klausimą akcininkų akcijų suteikiamų balsų, priimamas sprendimas atšaukti visiems akcininkams pirmumo teisę įsigyti bendrovės išleidžiamų konkrečios emisijos akcijų ar bendrovės išleidžiamų konkrečios emisijos konvertuojamųjų obligacijų, taip pat sprendimas suteikti teisę valdybai (jei valdyba nesudaroma – bendrovės vadovui) priimti sprendimą padidinti įstatinį kapitalą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 3. Bendrovės įstatai gali numatyti ir didesnę nei 2/3 kvalifikuotą balsų daugumą, reikalingą šio straipsnio 1 dalyje nurodytiems sprendimams priimti, bei didesnę nei 3/4 balsų daugumą, reikalingą šio straipsnio 2 dalyje nurodytam sprendimui priimti.
 
@@ -1248,7 +1305,9 @@ Straipsnio dalies pakeitimai:
 
 3. Stebėtojų tarybą renka visuotinis akcininkų susirinkimas. Renkant stebėtojų tarybos narius, kiekvienas akcininkas turi tokį balsų skaičių, kuris lygus balsų skaičiaus, kurį suteikia jam priklausančios akcijos, ir renkamų stebėtojų tarybos narių skaičiaus sandaugai. Šiuos balsus akcininkas skirsto savo nuožiūra – už vieną ar kelis kandidatus. Išrenkami daugiau balsų surinkę kandidatai. Jei kandidatų, surinkusių po lygiai balsų, yra daugiau nei laisvų vietų stebėtojų taryboje, rengiamas pakartotinis balsavimas, kuriame kiekvienas akcininkas gali balsuoti tik už vieną iš lygų balsų skaičių surinkusių kandidatų.
 
-4. Stebėtojų taryba renkama bendrovės įstatuose nustatytam, bet ne ilgesniam kaip 4 metų laikotarpiui. Stebėtojų taryba savo funkcijas atlieka įstatuose nustatytą laiką arba iki bus išrinkta nauja stebėtojų taryba, bet ne ilgiau kaip iki stebėtojų tarybos kadencijos pabaigos metais vyksiančio eilinio visuotinio akcininkų susirinkimo. Stebėtojų tarybos nario kadencijų skaičius neribojamas.
+4. Stebėtojų taryba renkama bendrovės įstatuose nustatytam, bet ne ilgesniam kaip 4 metų laikotarpiui. Stebėtojų taryba savo funkcijas atlieka įstatuose nustatytą laiką arba iki bus išrinkta ir pradės dirbti nauja stebėtojų taryba, bet ne ilgiau kaip iki artimiausio po stebėtojų tarybos kadencijos pabaigos vyksiančio eilinio visuotinio akcininkų susirinkimo. Stebėtojų tarybos nario kadencijų skaičius neribojamas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 5. Stebėtojų taryba iš savo narių renka stebėtojų tarybos pirmininką.
 
@@ -1293,7 +1352,9 @@ Papildyta straipsnio dalimi:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-3183](../../pakeitimai/2020/XIII-3183.md), 2020-06-26, paskelbta TAR 2020-07-10, i. k. 2020-15506
 
-9. Stebėtojų taryba ar jos nariai savo veiklą pradeda pasibaigus stebėtojų tarybą ar jos narius išrinkusiam visuotiniam akcininkų susirinkimui.
+9. Stebėtojų taryba ar jos nariai savo veiklą pradeda pasibaigus stebėtojų tarybą ar jos narius išrinkusiam visuotiniam akcininkų susirinkimui, jeigu visuotinio akcininkų susirinkimo sprendime nenurodyta kita stebėtojų tarybos ar jos narių veiklos pradžios data.
+Straipsnio dalies pakeitimai:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIII-784](../../pakeitimai/2017/XIII-784.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18847
 
@@ -1350,9 +1411,10 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-1540](../../pakeitimai/2022/XIV-1540.md), 2022-11-17, paskelbta TAR 2022-11-29, i. k. 2022-24190
 
-8) pateikia visuotiniam akcininkų susirinkimui atsiliepimus ir pasiūlymus dėl sprendimo dėl dividendų už trumpesnį negu finansiniai metai laikotarpį skyrimo projekto ir jam priimti parengto tarpinių finansinių ataskaitų rinkinio;
+8) pateikia visuotiniam akcininkų susirinkimui atsiliepimus ir pasiūlymus dėl sprendimo dėl dividendų už trumpesnį negu finansiniai metai laikotarpį skyrimo projekto ir jam priimti parengto tarpinių finansinių ataskaitų rinkinio, kai sprendimą dėl dividendų už trumpesnį negu finansiniai metai laikotarpį skyrimo priima visuotinis akcininkų susirinkimas;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-2820](../../pakeitimai/2024/XIV-2637.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12157
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-1540](../../pakeitimai/2022/XIV-1540.md), 2022-11-17, paskelbta TAR 2022-11-29, i. k. 2022-24190
 
@@ -1409,13 +1471,16 @@ Straipsnio pakeitimai:
 
 2. Valdybos narių skaičių nustato bendrovės įstatai. Turi būti ne mažiau kaip 3 valdybos nariai.
 
-3. Valdybą renka stebėtojų taryba bendrovės įstatuose nustatytam, bet ne ilgesniam kaip 4 metų, laikotarpiui. Jeigu stebėtojų taryba nesudaroma, valdybą renka visuotinis akcininkų susirinkimas šio Įstatymo 31 straipsnio 3 ir 13 dalyse nustatyta stebėtojų tarybos rinkimų tvarka. Jeigu renkami pavieniai valdybos nariai, jie renkami tik iki veikiančios valdybos kadencijos pabaigos.
+3. Valdybą renka stebėtojų taryba bendrovės įstatuose nustatytam, bet ne ilgesniam kaip 4 metų, laikotarpiui. Jeigu stebėtojų taryba nesudaroma, valdybą renka visuotinis akcininkų susirinkimas šio Įstatymo 31 straipsnio 3 dalyje nustatyta stebėtojų tarybos rinkimų tvarka. Jeigu renkami pavieniai valdybos nariai, jie renkami tik iki veikiančios valdybos kadencijos pabaigos.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-784](../../pakeitimai/2017/XIII-784.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18847
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 4. Valdyba iš savo narių renka valdybos pirmininką.
 
-5. Valdyba savo funkcijas atlieka įstatuose nustatytą laiką arba iki bus išrinkta ir pradės dirbti nauja valdyba, bet ne ilgiau kaip iki valdybos kadencijos pabaigos metais vyksiančio eilinio visuotinio akcininkų susirinkimo.
+5. Valdyba savo funkcijas atlieka įstatuose nustatytą laiką arba iki bus išrinkta ir pradės dirbti nauja valdyba, bet ne ilgiau kaip iki artimiausio po valdybos kadencijos pabaigos vyksiančio stebėtojų tarybos posėdžio arba iki artimiausio po valdybos kadencijos pabaigos vyksiančio eilinio visuotinio akcininkų susirinkimo, jeigu valdybą renka visuotinis akcininkų susirinkimas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 6. Valdybos nariu gali būti renkamas tik fizinis asmuo. Valdybos nario kadencijų skaičius neribojamas. Bendrovės valdybos nariu negali būti:
 
@@ -1438,7 +1503,9 @@ Straipsnio dalies pakeitimai:
 [Nr. XIII-3183](../../pakeitimai/2020/XIII-3183.md), 2020-06-26, paskelbta TAR 2020-07-10, i. k. 2020-15506
 [Nr. XIV-2820](../../pakeitimai/2024/XIV-2637.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12157
 
-8. Valdyba ar jos nariai savo veiklą pradeda pasibaigus valdybą ar jos narius išrinkusiems visuotiniam akcininkų susirinkimui ar stebėtojų tarybos posėdžiui.
+8. Valdyba ar jos nariai savo veiklą pradeda pasibaigus valdybą ar jos narius išrinkusiam stebėtojų tarybos (jei stebėtojų taryba nesudaroma – visuotinio akcininkų susirinkimo) posėdžiui, jeigu stebėtojų tarybos (jei stebėtojų taryba nesudaroma – visuotinio akcininkų susirinkimo) sprendime nenurodyta kita valdybos ar jos narių veiklos pradžios data.
+Straipsnio dalies pakeitimai:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 9. Kai bendrovės įstatai keičiami dėl valdybos sudarymo ar jos narių skaičiaus padidinimo, naujai išrinkti valdybos nariai savo veiklą gali pradėti tik nuo pakeistų įstatų įregistravimo dienos. Šiuo atveju sprendimo pakeisti įstatus priėmimas ir naujų valdybos narių rinkimas gali vykti tame pačiame visuotiniame akcininkų susirinkime, jei tai numatyta susirinkimo darbotvarkėje.
 
@@ -1529,7 +1596,9 @@ Straipsnio punkto pakeitimai:
 
 3) bendrovės finansinę būklę;
 
-4) ūkinės veiklos rezultatus, pajamų ir išlaidų sąmatas, inventorizacijos ir kitus turto pasikeitimo apskaitos duomenis.
+4) ūkinės veiklos rezultatus.
+Straipsnio punkto pakeitimai:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 8. Bendrovės, kurioje sudaroma stebėtojų taryba, valdyba analizuoja, vertina bendrovės vadovo pateiktą veiklos strategijos projektą ir informaciją apie bendrovės veiklos strategijos įgyvendinimą ir juos kartu su atsiliepimais ir pasiūlymais dėl jų teikia stebėtojų tarybai, o bendrovės, kurioje nesudaroma stebėtojų taryba, valdyba atlieka šio Įstatymo 32 straipsnio 1 dalies 1 punkte nustatytą funkciją.
 Papildyta straipsnio dalimi:
@@ -1549,9 +1618,10 @@ Papildyta straipsnio dalimi:
 Papildyta straipsnio dalimi:
 [Nr. XIII-2249](../../pakeitimai/2019/XIII-2249.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11167
 
-10. Valdyba analizuoja, vertina sprendimo dėl dividendų už trumpesnį negu finansiniai metai laikotarpį skyrimo projektą ir jam priimti parengtą tarpinių finansinių ataskaitų rinkinį, kuriuos kartu su atsiliepimais ir pasiūlymais dėl jų teikia stebėtojų tarybai ir visuotiniam akcininkų susirinkimui.
+10. Valdyba analizuoja, vertina sprendimo dėl dividendų už trumpesnį negu finansiniai metai laikotarpį skyrimo projektą ir jam priimti parengtą tarpinių finansinių ataskaitų rinkinį, o kai sprendimą priima visuotinis akcininkų susirinkimas, juos kartu su atsiliepimais ir pasiūlymais dėl jų teikia stebėtojų tarybai ir visuotiniam akcininkų susirinkimui.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2820](../../pakeitimai/2024/XIV-2637.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12157
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIII-784](../../pakeitimai/2017/XIII-784.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18847
 
@@ -1954,19 +2024,31 @@ BENDROVĖS KAPITALAS
 
 4) privalomasis rezervas;
 
-5) rezervas savoms akcijoms įsigyti;
+5) savų akcijų rezervas;
+Straipsnio punkto pakeitimai:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 6) rezervas akcijoms suteikti;
 Papildyta straipsnio punktu:
 [Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
 
-7) kiti rezervai;
-Straipsnio punkto numeracijos pakeitimas:
-[Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
+7) išperkamųjų akcijų rezervas;
+Papildyta straipsnio punktu:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
-8) nepaskirstytasis rezultatas − pelnas (nuostoliai).
+8) finansinės pagalbos rezervas;
+Papildyta straipsnio punktu:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
+
+9) kiti rezervai;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
+
+10) nepaskirstytasis rezultatas − pelnas (nuostoliai).
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 2. Įstatinio kapitalo dydis yra lygus visų pasirašytų bendrovės akcijų nominalių verčių sumai.
 
@@ -1989,9 +2071,10 @@ Straipsnio dalies pakeitimai:
 
 2. Privalomasis rezervas sudaromas iš paskirstytinojo pelno. Jis turi būti ne mažesnis kaip 1/10 įstatinio kapitalo dydžio ir gali būti naudojamas tik bendrovės nuostoliams padengti. Privalomojo rezervo dalis, viršijanti 1/10 įstatinio kapitalo, skirstant kitų finansinių metų pelną gali būti perskirstyta. Panaudojus privalomąjį rezervą nuostoliams padengti, jo dydis atkuriamas šio Įstatymo 59 straipsnio 5 dalyje nustatyta tvarka iš paskirstytinojo pelno.
 
-3. Šio Įstatymo 54 straipsnio 6 dalyje nustatyto dydžio bendrovės rezervas savoms akcijoms įsigyti ir šio Įstatymo 471 straipsnio 3 dalies 1 punkte nustatyto dydžio bendrovės rezervas akcijoms suteikti sudaromi iš paskirstytinojo pelno.
+3. Šio Įstatymo 54 straipsnio 6 dalyje nustatyto dydžio bendrovės savų akcijų rezervas, šio Įstatymo 471 straipsnio 3 dalies 1 punkte nustatyto dydžio bendrovės rezervas akcijoms suteikti, šio Įstatymo 421 straipsnio 4 dalyje nustatyto dydžio bendrovės išperkamųjų akcijų rezervas ir šio Įstatymo 452 straipsnio 2 dalyje nustatyto dydžio bendrovės finansinės pagalbos rezervas sudaromi iš paskirstytinojo pelno.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 4. Kiti rezervai sudaromi iš paskirstytinojo pelno ir naudojami konkretiems bendrovės tikslams įgyvendinti. Jie gali būti naudojami bendrovės nuostoliams padengti ir įstatiniam kapitalui didinti.
 
@@ -2158,7 +2241,9 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XIV-1540](../../pakeitimai/2022/XIV-1540.md), 2022-11-17, paskelbta TAR 2022-11-29, i. k. 2022-24190
 
-3. Visos paprastosios akcijos suteikia balso teisę. Paprastųjų akcijų savininkų teisė į dividendą įgyvendinama tik po to, kai yra įgyvendintos atitinkamos privilegijuotųjų akcijų savininkų turtinės teisės.
+3. Visos paprastosios akcijos suteikia balso teisę. Paprastųjų akcijų savininkų teisė į dividendą įgyvendinama tik po to, kai yra įgyvendintos atitinkamos privilegijuotųjų akcijų savininkų turtinės teisės, jeigu bendrovės įstatuose nenustatyta kitaip.
+Straipsnio dalies pakeitimai:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-1540](../../pakeitimai/2022/XIV-1540.md), 2022-11-17, paskelbta TAR 2022-11-29, i. k. 2022-24190
 
@@ -2200,6 +2285,37 @@ Straipsnio dalies numeracijos pakeitimas:
 
 Straipsnio pakeitimai:
 [Nr. XI-1798](../../pakeitimai/2011/XI-1798.md), 2011-12-15, Žin., 2011, Nr. 160-7565 (2011-12-28)
+
+421 straipsnis. Išperkamosios akcijos
+
+1. Bendrovė gali išleisti išperkamąsias akcijas, jeigu tokia galimybė nustatyta bendrovės įstatuose.
+
+2. Bendrovės įstatuose turi būti nustatytos išperkamųjų akcijų išpirkimo sąlygos ir tvarka.
+
+3. Išleisti išperkamąsias akcijas bendrovė gali, jei yra išleidusi paprastųjų akcijų, kurios nėra išperkamosios akcijos. Bendrovės išleistos akcijos negali būti konvertuojamos į išperkamąsias akcijas, o bendrovės išperkamosios akcijos negali būti konvertuojamos į akcijas, kurios nėra išperkamosios. Tiek paprastosios, tiek privilegijuotosios akcijos gali būti išperkamosios akcijos.
+
+4. Bendrovė gali išpirkti akcijas, jeigu bendrovėje yra sudarytas išperkamųjų akcijų rezervas, kurio dydis yra ne mažesnis už išperkamųjų akcijų nominalių verčių sumą. Išperkamųjų akcijų rezervas gali būti nesudaromas, jeigu siekiant išpirkti išperkamąsias akcijas išleidžiama nauja bendrovės akcijų emisija.
+
+5. Jei visuotinio akcininkų susirinkimo arba, kai teisė priimti sprendimą padidinti įstatinį kapitalą suteikta valdybai (jei valdyba nesudaroma – bendrovės vadovui), valdybos (jei valdyba nesudaroma – bendrovės vadovo) sprendime išleisti išperkamąsias akcijas numatyta išmokėti priemoką, ši priemoka gali būti mokama panaudojant rezervą, kuris sudarytas šiam tikslui arba kuris skirtas steigimo išlaidoms kompensuoti ir atlyginti už steigimą arba akcijų ar obligacijų išleidimo sąnaudoms padengti.
+
+6. Išperkamosios akcijos gali būti išperkamos bendrovės arba išperkamųjų akcijų savininko reikalavimu, jeigu bendrovės įstatuose nenustatyta kitaip.
+
+7. Bendrovei išperkant akcijas, išperkamųjų akcijų savininkams sumokama išpirkimo kaina. Išpirkimo kaina turi būti sumokėta per 12 mėnesių nuo išpirkimo dienos, išskyrus atvejus, kai bendrovės įstatuose nustatytas trumpesnis terminas.
+
+8. Išperkamosios akcijos gali būti išperkamos tik tada, kai yra visiškai apmokėtos.
+
+9. Priėmus sprendimą likviduoti bendrovę, išperkamosios akcijos negali būti išperkamos.
+
+10. Bendrovė tos pačios klasės išperkamąsias akcijas turi išpirkti vienodomis sąlygomis, išskyrus atvejus, kai, laikydamiesi bendrovės įstatuose nustatytos išperkamųjų akcijų išpirkimo sąlygų ir tvarkos, visi tos pačios klasės išperkamųjų akcijų turintys akcininkai nusprendžia kitaip.
+
+11. Bendrovei išperkant išperkamąsias akcijas, šio Įstatymo 54 straipsnio nuostatos netaikomos.
+
+12. Išpirkusi išperkamąsias akcijas, bendrovė turi sumažinti įstatinį kapitalą anuliuodama išpirktas akcijas. Bendrovei to nepadarius, įstatinis kapitalas sumažinamas anuliuojant akcijas teismo sprendimu. Teisę kreiptis į teismą turi bendrovės vadovas, valdyba, akcininkas ir kreditorius. Teismui priėmus sprendimą sumažinti bendrovės įstatinį kapitalą, bendrovės valdyba (jei valdyba nesudaroma – bendrovės vadovas) privalo bendrovės įstatuose atitinkamai pakeisti įstatinio kapitalo dydį bei akcijų skaičių ir atitinkamai anuliuoti bendrovės išpirktas akcijas. Pakeisti bendrovės įstatai turi būti pateikti juridinių asmenų registro tvarkytojui ne vėliau kaip per 30 dienų nuo teismo sprendimo įsiteisėjimo dienos.
+
+13. Apie išperkamųjų akcijų išpirkimą bendrovės vadovas turi pranešti juridinių asmenų registro tvarkytojui per 10 dienų nuo išperkamųjų akcijų išpirkimo dienos. Pranešime turi būti nurodyta išpirktų išperkamųjų akcijų klasė, skaičius, jų nominali vertė.
+
+Papildyta straipsniu:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 43 straipsnis. Darbuotojų akcijos
 
@@ -2328,7 +2444,9 @@ Straipsnio pakeitimai:
 
 2) atsirado naujų svarbių aplinkybių, kurios iki akcijų apmokėjimo nepiniginiu įnašu dienos ir apmokėjimo nepiniginiu įnašu dieną labai pakeistų nepiniginio įnašo vertę, nustatytą šio straipsnio 1 dalies 2 punkte nurodytu būdu.
 
-4. Neatlikus nepiniginio įnašo vertinimo šio straipsnio 3 dalies 2 punkte nurodytu atveju, vienas ar daugiau akcininkų, kuriems visuotinio akcininkų susirinkimo sprendimo dėl įstatinio kapitalo didinimo dieną (akcinėje bendrovėje – susirinkimo apskaitos dienos pabaigoje) iš viso priklauso ne mažiau kaip 5 procentai bendrovės akcijų, gali reikalauti, kad nepiniginis įnašas būtų įvertintas nepriklausomo turto vertintojo teisės aktų, reglamentuojančių turto vertinimą, nustatyta tvarka ir pagal šio Įstatymo 8 straipsnio 8 dalyje nustatytus reikalavimus būtų parengta turto vertinimo ataskaita. Toks akcininkas arba akcininkai gali pateikti reikalavimą iki apmokėjimo nepiniginiu įnašu dienos, jeigu reikalavimo pateikimo dieną tokiam akcininkui ar akcininkams vis dar priklauso ne mažiau kaip 5 procentai bendrovės akcijų.
+4. Neatlikus nepiniginio įnašo vertinimo šio straipsnio 3 dalies 2 punkte nurodytu atveju, vienas ar daugiau akcininkų, kuriems visuotinio akcininkų susirinkimo sprendimo dėl įstatinio kapitalo didinimo priėmimo dieną (akcinėje bendrovėje – susirinkimo apskaitos dienos pabaigoje) ar, kai teisė priimti tokį sprendimą suteikta valdybai (jei valdyba nesudaroma – bendrovės vadovui), – valdybos (bendrovės vadovo) sprendimo priėmimo dieną (akcinėje bendrovėje – penktąją darbo dieną iki sprendimo priėmimo dienos) iš viso priklauso ne mažiau kaip 5 procentai bendrovės akcijų, gali reikalauti, kad nepiniginis įnašas būtų įvertintas nepriklausomo turto vertintojo teisės aktų, reglamentuojančių turto vertinimą, nustatyta tvarka ir pagal šio Įstatymo 8 straipsnio 8 dalyje nustatytus reikalavimus būtų parengta turto vertinimo ataskaita. Toks akcininkas arba akcininkai gali pateikti reikalavimą iki apmokėjimo nepiniginiu įnašu dienos, jeigu reikalavimo pateikimo dieną tokiam akcininkui ar akcininkams vis dar priklauso ne mažiau kaip 5 procentai bendrovės akcijų.
+Straipsnio dalies pakeitimai:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 5. Jeigu apmokėjimas nepiniginiu įnašu atliekamas nesilaikant šio Įstatymo 45 straipsnio 5 dalyje nustatytų nepiniginio įnašo įvertinimo reikalavimų, ne vėliau kaip per 10 dienų nuo apmokėjimo nepiniginiu įnašu dienos turi būti parengta pažyma. Pažymoje nurodoma:
 
@@ -2354,18 +2472,38 @@ Straipsnio pakeitimai:
 [Nr. XI-393](../../pakeitimai/2009/XI-393--akciniu-bendroviu-istatymas-viii-1835.md), 2009-07-22, Žin., 2009, Nr. 93-3985 (2009-08-04)(įstatymo 45 straipsnio 5 dalies taikymas)
 Pastaba: Kai valstybė įsigyja naujai išleistas banko akcijas, Akcinių bendrovių įstatymo 45 straipsnio 5 dalies, 50 straipsnio 2 dalies nuostatos netaikomos.
 
-452 straipsnis. Finansinės pagalbos teikimo bendrovės akcijoms įsigyti apribojimai
+452 straipsnis. Finansinės pagalbos teikimas bendrovės akcijoms įsigyti
 
-1. Bendrovė negali tiesiogiai ar netiesiogiai iš anksto išmokėti lėšų, suteikti paskolos ar užtikrinti prievolių įvykdymo fiziniams ir (ar) juridiniams asmenims, jeigu šiais veiksmais siekiama sudaryti sąlygas šiems asmenims įsigyti tos bendrovės akcijų, išskyrus šio straipsnio 2 dalyje ir Finansų įstaigų įstatyme nustatytas išimtis.
+1. Bendrovė gali teikti finansinę pagalbą fiziniams ir (ar) juridiniams asmenims, šiems asmenims įsigyjant tos bendrovės akcijų, tiesiogiai ar netiesiogiai suteikdama paskolas ar užtikrindama prievolių įvykdymą šiame straipsnyje nustatyta tvarka ir sąlygomis.
 
-2. Šio straipsnio 1 dalyje nustatytas apribojimas netaikomas bendrovei, kuri tiesiogiai ar netiesiogiai iš anksto išmoka lėšų, suteikia paskolą ar užtikrina prievolių įvykdymą savo darbuotojams, patronuojančios ar dukterinės bendrovės darbuotojams, taip pat fiziniams ir (ar) juridiniams asmenims, jeigu šiais veiksmais siekiama sudaryti sąlygas bendrovės akcijų įgyti savo darbuotojams, patronuojančios ar dukterinės bendrovės darbuotojams, išskyrus atvejus, kai šie darbuotojai yra bendrovės ar patronuojančios bendrovės valdymo organo nariai.
+2. Bendrovė gali sudaryti finansinės pagalbos sandorį, jeigu visuotinis akcininkų susirinkimas yra priėmęs sprendimą tokį sandorį sudaryti ir sprendimą tokio sandorio įvykdymo laikotarpiui sudaryti finansinės pagalbos rezervą, kurio dydis ne mažesnis už numatomą teikti finansinę pagalbą.
 
-3. Šio straipsnio 2 dalyje ir Finansų įstaigų įstatyme nustatytų išimčių atveju bendrovės nuosavas kapitalas, įvertinus nuosavo kapitalo sumažėjimą, įvykusį bendrovei tiesiogiai ar netiesiogiai iš anksto išmokėjus lėšų, suteikus paskolą ar užtikrinus prievolių įvykdymą fiziniams ir (ar) juridiniams asmenims, turi būti ne mažesnis kaip apmokėto įstatinio kapitalo, privalomojo rezervo ir rezervo savoms akcijoms įsigyti suma.
+3. Bendrovės valdyba (jei valdyba nesudaroma – bendrovės vadovas) visuotiniam akcininkų susirinkimui, į kurio darbotvarkę įtrauktas klausimas dėl finansinės pagalbos sandorio sudarymo, privalo pateikti rašytinę ataskaitą, kurioje turi būti nurodyta:
 
-4. Už šiame straipsnyje nurodytų reikalavimų laikymąsi yra atsakingas bendrovės vadovas.
+1) siūlomo finansinės pagalbos sandorio sudarymo priežastis;
 
-Įstatymas papildytas straipsniu:
-[Nr. XII-912](../../pakeitimai/2014/XII-912.md), 2014-06-05, paskelbta TAR 2014-06-16, i. k. 2014-07641
+2) bendrovės suinteresuotumas sudaryti finansinės pagalbos sandorį;
+
+3) finansinės pagalbos sandorio sąlygos;
+
+4) su finansinės pagalbos sandorio sudarymu susijusios aplinkybės, galinčios turėti poveikį bendrovės likvidumui ir mokumui;
+
+5) kaina, už kurią fizinis ir (ar) juridinis asmuo ketina įsigyti bendrovės akcijų;
+
+6) išvada dėl finansinės pagalbos sandorio sudarymo.
+
+4. Šio straipsnio 3 dalyje nurodyta valdymo organo ataskaita kartu su visuotinio akcininkų susirinkimo sprendimu dėl finansinės pagalbos sandorio sudarymo per 10 dienų nuo sprendimo priėmimo dienos turi būti pateikta juridinių asmenų registro tvarkytojui.
+
+5. Dėl fiziniams ir (ar) juridiniams asmenims suteiktos finansinės pagalbos bendrovės nuosavas kapitalas negali tapti mažesnis už bendrovės įstatinio kapitalo ir rezervų, išskyrus šio Įstatymo 38 straipsnio 1 dalies 9 punkte nurodytus kitus rezervus, sumą, įvertinus bendrovės nuosavo kapitalo sumažėjimą, kuris atsirastų bendrovei įsigijus savų akcijų ar jų įgijus per asmenį, veikiantį savo vardu, bet dėl šios bendrovės interesų.
+
+6. Bendrovė privalo užtikrinti, kad finansinės pagalbos sandoris būtų sudaromas rinkos sąlygomis, ypač dėl palūkanų, kurias bendrovė gauna, ir prievolių įvykdymo užtikrinimo priemonių, bendrovei suteiktų už šio straipsnio 1 dalyje nurodytas paskolas. Bendrovė taip pat turi įvertinti šalies (šalių), su kuria (kuriomis) ketinama sudaryti finansinės pagalbos sandorį, finansinį pajėgumą įvykdyti sandorį per sutartą laikotarpį.
+
+7. Jeigu finansinės pagalbos sandorio šalis (šalys) yra tos bendrovės ar patronuojančios bendrovės valdymo organo nariai arba pati patronuojanti bendrovė, arba asmenys, veikiantys savo vardu, bet tos bendrovės valdymo organų narių, patronuojančios bendrovės arba jos valdymo organų narių naudai, visuotinio akcininkų susirinkimo sprendimas dėl finansinės pagalbos sandorio sudarymo gali būti priimamas tik esant rašytinei eksperto išvadai dėl sandorio atitikties rinkos sąlygoms ir bendrovės interesams.
+
+8. Šio straipsnio 2–4 ir 6 dalyse nustatyta tvarka ir sąlygos netaikomos bendrovei, kuri tiesiogiai ar netiesiogiai iš anksto išmoka lėšų, suteikia paskolą ar užtikrina prievolių įvykdymą fiziniams ar juridiniams asmenims, jeigu šiais veiksmais siekiama sudaryti sąlygas šiems asmenims įsigyti tos bendrovės akcijų Lietuvos Respublikos finansų įstaigų įstatyme nustatytais atvejais, taip pat jeigu bendrovė tiesiogiai ar netiesiogiai suteikia paskolą ar užtikrina prievolių įvykdymą savo darbuotojams, patronuojančios ar dukterinės bendrovės darbuotojams, taip pat fiziniams ir (ar) juridiniams asmenims, jeigu šiais veiksmais siekiama sudaryti sąlygas bendrovės akcijų įsigyti savo darbuotojams, patronuojančios ar dukterinės bendrovės darbuotojams, išskyrus atvejus, kai šie darbuotojai yra bendrovės ar patronuojančios bendrovės valdymo organo nariai.
+
+Straipsnio pakeitimai:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 46 straipsnis. Akcijų perleidimas
 
@@ -2452,7 +2590,9 @@ Straipsnio punkto pakeitimai:
 
 15. Jeigu teismo nustatyta akcijos išpirkimo kaina yra didesnė nei ta, kuri nurodyta pranešime apie akcijų išpirkimą, teismo nustatyta akcijos išpirkimo kaina taikoma visiems bendrovės išleistų tos pačios klasės akcijų, dėl kurių teikiamas pranešimas apie išpirkimą, savininkams nepriklausomai nuo to, ar jie kreipėsi į teismą.
 
-16. Jeigu akcininkas per pranešime apie akcijų išpirkimą nustatytą terminą akcijų nepardavė, laikoma, kad paskutinę pranešime apie akcijų išpirkimą nustatyto termino dieną akcijas išperkantis akcininkas įgijo teisę ne vėliau kaip per 30 dienų kreiptis į teismą ir pateikti dokumentus, kuriais įrodoma, kad atliktas mokėjimas į akcijų nepardavusio akcininko depozitinę sąskaitą Civilinio kodekso 6.56 straipsnyje nustatyta tvarka ar kitu būdu, ir reikalauti išduoti uždarosios akcinės bendrovės materialiąsias akcijas ar įpareigoti sąskaitų tvarkytojus vertybinių popierių sąskaitose padaryti įrašus apie akcijų nuosavybės teisės perėjimą akcijas superkančiam akcininkui. Teismo sprendimas išduoti uždarosios akcinės bendrovės materialiąsias akcijas ar padaryti įrašus bendrovių akcininkų asmeninėse vertybinių popierių sąskaitose laikomas teisėtu pagrindu, kuriuo remiantis išduodamos materialiosios akcijos arba padaromi įrašai akcininkų asmeninėse vertybinių popierių sąskaitose. Šioje dalyje nurodytos civilinės bylos nagrinėjamos byloms dėl juridinę reikšmę turinčių faktų nustatymo nagrinėti nustatyta tvarka.
+16. Jeigu akcininkas per pranešime apie akcijų išpirkimą nustatytą terminą akcijų nepardavė, laikoma, kad paskutinę pranešime apie akcijų išpirkimą nustatyto termino dieną akcijas išperkantis akcininkas įgijo teisę ne vėliau kaip per 30 dienų kreiptis į teismą ir pateikti dokumentus, kuriais įrodoma, kad atliktas mokėjimas į depozitinę sąskaitą Civilinio kodekso 6.56 straipsnyje nustatyta tvarka ar kitu būdu, ir reikalauti išduoti uždarosios akcinės bendrovės materialias akcijas ar įpareigoti sąskaitų tvarkytojus vertybinių popierių sąskaitose padaryti įrašus apie akcijų nuosavybės teisės perėjimą akcijas superkančiam akcininkui. Teismo sprendimas išduoti uždarosios akcinės bendrovės materialias akcijas ar padaryti įrašus bendrovių akcininkų asmeninėse vertybinių popierių sąskaitose laikomas teisėtu pagrindu, kuriuo remiantis išduodamos materialios akcijos arba padaromi įrašai akcininkų asmeninėse vertybinių popierių sąskaitose. Šioje dalyje nurodytos civilinės bylos nagrinėjamos byloms dėl juridinę reikšmę turinčių faktų nustatymo nagrinėti nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 17. Jeigu akcijas išperkantis akcininkas per pranešime apie akcijų išpirkimą nurodytą terminą nesumoka pranešime nurodytos akcijos išpirkimo kainos, laikoma, kad jo teisė išpirkti akcijas pasibaigė ir asmuo praranda teisę ateityje reikalauti kitų tos bendrovės akcininkų parduoti sau nuosavybės teise priklausančias balsavimo teisę suteikiančias bendrovės akcijas šiame straipsnyje nustatyta tvarka.
 
@@ -2596,24 +2736,28 @@ Straipsnio pakeitimai:
 
 49 straipsnis. Įstatinio kapitalo didinimas
 
-1. Bendrovės įstatinis kapitalas didinamas visuotinio akcininkų susirinkimo sprendimu. Bendrovėje, kuri yra išleidusi skirtingų klasių akcijas, sprendimas padidinti įstatinį kapitalą priimamas, jeigu jam balsuodami atskirai pritaria kiekvienos tų klasių akcijų savininkai, su kurių teisėmis yra susijęs įstatinio kapitalo padidinimas. Sprendimui dėl įstatinio kapitalo padidinimo papildomais įnašais išleidžiant privilegijuotąsias akcijas priimti būtinas ir nesuteikiančių balsavimo teisės privilegijuotųjų akcijų klasių savininkų pritarimas.
+1. Bendrovės įstatinis kapitalas didinamas visuotinio akcininkų susirinkimo sprendimu. Bendrovėje, kuri yra išleidusi skirtingų klasių akcijas, sprendimas padidinti įstatinį kapitalą priimamas, jeigu jam balsuodami atskirai pritaria kiekvienos klasės akcijų savininkai, įskaitant nesuteikiančių balsavimo teisės privilegijuotųjų akcijų savininkus, kurių su akcijų klase susijusias teises paveikia įstatinio kapitalo padidinimas.
 
-2. Bendrovės įstatinis kapitalas didinamas išleidžiant naujas akcijas arba padidinant išleistų akcijų nominalią vertę.
+2. Visuotinis akcininkų susirinkimas gali priimti sprendimą, kad ne ilgesnį kaip 5 metų laikotarpį nuo šio sprendimo priėmimo dienos bendrovės įstatinis kapitalas gali būti didinamas, taip pat dėl įstatinio kapitalo didinimo bendrovės įstatai keičiami bendrovės valdybos (jei valdyba nesudaroma – bendrovės vadovo) sprendimu. Šiame sprendime taip pat turi būti nurodyta suma, iki kurios suteikiama teisė didinti bendrovės įstatinį kapitalą, sprendimas dėl teisės šio Įstatymo nustatyta tvarka atšaukti pirmumo teisę įsigyti bendrovės išleidžiamų akcijų, taip pat dėl galimybės bendrovės įstatinį kapitalą didinti nepiniginiais įnašais. Pasibaigus šiame sprendime nustatytam laikotarpiui, visuotinis akcininkų susirinkimas gali šioje dalyje nustatyta tvarka pakartotinai priimti sprendimą suteikti teisę valdybai (jei valdyba nesudaroma – bendrovės vadovui) priimti sprendimą padidinti įstatinį kapitalą. Šios dalies nuostatos netaikomos, kai sprendimas didinti bendrovės įstatinį kapitalą priimamas kartu su sprendimu išleisti konvertuojamąsias obligacijas.
 
-3. Didinti įstatinį kapitalą bendrovė gali tik tuomet, kai visiškai apmokėtas jos įstatinis kapitalas (paskutinės laidos akcijų emisijos kaina).
+3. Bendrovės įstatinis kapitalas didinamas išleidžiant naujas akcijas arba padidinant išleistų akcijų nominalią vertę.
 
-4. Dokumentas, patvirtinantis sprendimą padidinti įstatinį kapitalą, per 10 dienų nuo sprendimo priėmimo turi būti pateiktas juridinių asmenų registro tvarkytojui.
+4. Didinti įstatinį kapitalą bendrovė gali tik tada, kai visiškai apmokėtas jos įstatinis kapitalas (paskutinės laidos akcijų emisijos kaina).
 
-5. Pirmumo teise įsigyti bendrovės išleidžiamų akcijų gali bendrovės akcininkai proporcingai nominaliai vertei akcijų, kurios jiems nuosavybės teise priklauso visuotinio akcininkų susirinkimo, priėmusio sprendimą padidinti įstatinį kapitalą papildomais įnašais, dienos pabaigoje (akcinėje bendrovėje – teisių apskaitos dienos pabaigoje), išskyrus šio Įstatymo 57 straipsnyje nustatytas išimtis. Jeigu bendrovės, turinčios skirtingų klasių akcijas, įstatinis kapitalas didinamas išleidžiant vienos klasės akcijų emisiją, kitos klasės akcijų turintys akcininkai pirmumo teisę įsigyti bendrovės išleidžiamų akcijų įgyja po to, kai šia teise pasinaudojo tos klasės, kurios akcijos yra išleidžiamos, akcijų turintys akcininkai.
+5. Dokumentas, patvirtinantis sprendimą padidinti įstatinį kapitalą, per 10 dienų nuo sprendimo priėmimo dienos turi būti pateiktas juridinių asmenų registro tvarkytojui. Kai visuotinis akcininkų susirinkimas priima sprendimą išleisti konvertuojamąsias obligacijas, dokumentas, patvirtinantis sprendimą padidinti įstatinį kapitalą, taip pat dokumentas, kuriame nurodyta akcijų, į kurias keičiamos konvertuojamosios obligacijos, klasė, skaičius, nominali vertė ir suteikiamos teisės, juridinių asmenų registro tvarkytojui pateikiamas per 10 dienų nuo visuotinio akcininkų susirinkimo sprendime nurodyto termino, per kurį, pasibaigus konvertuojamųjų obligacijų išpirkimo terminui, konvertuojamųjų obligacijų savininkai gali kreiptis dėl obligacijų konvertavimo į akcijas, pabaigos.
 
-6. Kai per akcijoms pasirašyti skirtą laiką pasirašytos ne visos akcijos, įstatinis kapitalas gali būti didinamas pasirašytų akcijų nominalių verčių suma, jeigu visuotinio akcininkų susirinkimo, priėmusio sprendimą padidinti įstatinį kapitalą, sprendime buvo numatyta tokia galimybė. Remdamasi šiuo sprendimu, bendrovės valdyba (jei valdyba nesudaroma − bendrovės vadovas) bendrovės įstatuose turi atitinkamai pakeisti įstatinio kapitalo dydį bei akcijų skaičių ar (ir) nominalią jų vertę ir pateikti pakeistus įstatus juridinių asmenų registro tvarkytojui.
+6. Tuo atveju, kai sprendimą padidinti įstatinį kapitalą pirmą kartą nuo tokios teisės suteikimo priima valdyba (jei valdyba nesudaroma – bendrovės vadovas), juridinių asmenų registro tvarkytojui kartu su šio straipsnio 5 dalyje nurodytu dokumentu turi būti pateiktas visuotinio akcininkų susirinkimo sprendimas suteikti teisę valdybai (jei valdyba nesudaroma – bendrovės vadovui) priimti sprendimą padidinti įstatinį kapitalą.
 
-7. Įstatinis kapitalas laikomas padidintu tik įregistravus pakeistus bendrovės įstatus juridinių asmenų registre. Visuotinio akcininkų susirinkimo sprendimas padidinti įstatinį kapitalą, išskyrus sprendimą dėl konvertuojamųjų obligacijų išleidimo, laikomas negaliojančiu, jeigu pakeisti bendrovės įstatai nebuvo pateikti juridinių asmenų registro tvarkytojui per 6 mėnesius nuo visuotinio akcininkų susirinkimo, priėmusio sprendimą padidinti įstatinį kapitalą, dienos. Pažeidus šį terminą, įnašai už pasirašytas akcijas jas pasirašiusio asmens raštišku pareikalavimu turi būti nedelsiant grąžinti be jokių atskaitymų.
+7. Pirmumo teise įsigyti bendrovės išleidžiamų akcijų gali bendrovės akcininkai proporcingai nominaliai vertei akcijų, kurios jiems nuosavybės teise priklauso bendrovės organo, priėmusio sprendimą padidinti įstatinį kapitalą papildomais įnašais, sprendimo priėmimo dienos pabaigoje (akcinėje bendrovėje – teisių apskaitos dienos pabaigoje), išskyrus šio Įstatymo 57 straipsnyje nustatytas išimtis. Jeigu bendrovės, turinčios skirtingų klasių akcijas, įstatinis kapitalas didinamas išleidžiant vienos klasės akcijų emisiją, kitos klasės akcijų turintys akcininkai pirmumo teisę įsigyti bendrovės išleidžiamų akcijų įgyja po to, kai šia teise pasinaudojo tos klasės, kurios akcijos yra išleidžiamos, akcijų turintys akcininkai.
 
-8. Dėl įstatinio kapitalo padidinimo pakeistus įstatus įregistravus juridinių asmenų registre, uždarosios akcinės bendrovės vadovas įstatuose nustatyta tvarka turi pranešti akcininkams apie naujų materialių akcijų ar akcijų sertifikatų atsiėmimo tvarką. Akcijas iki jų atsiėmimo saugo bendrovė. Jei akcijos nematerialios, naujos akcijos fiksuojamos įrašais akcininkų asmeninėse vertybinių popierių sąskaitose.
+8. Kai per akcijoms pasirašyti skirtą laiką pasirašytos ne visos akcijos, įstatinis kapitalas gali būti didinamas pasirašytų akcijų nominalių verčių suma, jeigu visuotinio akcininkų susirinkimo ar šio straipsnio 2 dalyje nurodytu atveju valdybos (jei valdyba nesudaroma – bendrovės vadovo), priėmusių sprendimą padidinti įstatinį kapitalą, sprendime buvo numatyta tokia galimybė. Remdamasi šiuo sprendimu, bendrovės valdyba (jei valdyba nesudaroma − bendrovės vadovas) bendrovės įstatuose turi atitinkamai pakeisti įstatinio kapitalo dydį bei akcijų skaičių ar (ir) nominalią jų vertę ir pateikti pakeistus įstatus juridinių asmenų registro tvarkytojui.
 
- Straipsnio pakeitimai:
-[Nr. X-1540](../../pakeitimai/2008/X-1540.md), 2008-05-15, Žin., 2008, Nr. 63-2378 (2008-06-03)
+9. Įstatinis kapitalas laikomas padidintu tik įregistravus pakeistus bendrovės įstatus juridinių asmenų registre. Visuotinio akcininkų susirinkimo ar šio straipsnio 2 dalyje nurodytu atveju valdybos (jei valdyba nesudaroma – bendrovės vadovo) sprendimas padidinti įstatinį kapitalą, išskyrus sprendimą dėl konvertuojamųjų obligacijų išleidimo, laikomas negaliojančiu, jeigu pakeisti bendrovės įstatai nebuvo pateikti juridinių asmenų registro tvarkytojui per 6 mėnesius nuo sprendimo padidinti įstatinį kapitalą priėmimo dienos. Pažeidus šį terminą, įnašai už pasirašytas akcijas jas pasirašiusio asmens rašytiniu pareikalavimu turi būti nedelsiant grąžinti be jokių atskaitymų.
+
+10. Dėl įstatinio kapitalo padidinimo pakeistus įstatus įregistravus juridinių asmenų registre, uždarosios akcinės bendrovės vadovas įstatuose nustatyta tvarka turi pranešti akcininkams apie naujų materialių akcijų ar akcijų sertifikatų atsiėmimo tvarką. Akcijas iki jų atsiėmimo saugo bendrovė. Jei akcijos nematerialios, naujos akcijos fiksuojamos įrašais akcininkų asmeninėse vertybinių popierių sąskaitose.
+
+Straipsnio pakeitimai:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 50 straipsnis. Įstatinio kapitalo didinimas papildomais įnašais
 
@@ -2631,32 +2775,30 @@ Pastaba: Kai valstybė įsigyja naujai išleistas banko akcijas, Akcinių bendro
 
 51 straipsnis. Įstatinio kapitalo didinimas iš bendrovės lėšų
 
-1. Įstatinis kapitalas gali būti didinamas iš bendrovės lėšų, tai yra iš nepaskirstytojo pelno, akcijų priedų ir rezervų (išskyrus savų akcijų įsigijimo ir privalomąjį rezervus). Įstatinis kapitalas iš bendrovės lėšų didinamas išleidžiant naujas akcijas, kurios neatlygintinai išduodamos akcininkams arba šio Įstatymo 471 straipsnyje nustatyta tvarka suteikiamos bendrovės, patronuojančios ar dukterinės bendrovės darbuotojams, įskaitant bendrovės, patronuojančios ar dukterinės bendrovės vadovą, stebėtojų tarybos nariams, valdybos nariams, arba padidinant anksčiau išleistų akcijų nominalias vertes.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
+1. Įstatinis kapitalas gali būti didinamas iš bendrovės lėšų, tai yra iš nepaskirstytojo pelno, akcijų priedų ir rezervų (išskyrus finansinės pagalbos, savų akcijų ir privalomąjį rezervus). Įstatinis kapitalas iš bendrovės lėšų didinamas išleidžiant naujas akcijas, kurios neatlygintinai išduodamos akcininkams arba šio Įstatymo 471 straipsnyje nustatyta tvarka suteikiamos bendrovės, patronuojančios ar dukterinės bendrovės darbuotojams, įskaitant bendrovės, patronuojančios ar dukterinės bendrovės vadovą, stebėtojų tarybos nariams, valdybos nariams, arba padidinant anksčiau išleistų akcijų nominalias vertes.
 
-2. Sprendimą padidinti įstatinį kapitalą iš bendrovės lėšų priima visuotinis akcininkų susirinkimas, vadovaudamasis bendrovės finansinių ataskaitų rinkiniu. Jei visuotinio akcininkų susirinkimo sprendimas padidinti įstatinį kapitalą priimamas ne vėliau kaip praėjus 6 mėnesiams nuo finansinių metų pabaigos, gali būti vadovaujamasi metinių finansinių ataskaitų rinkiniu. Jei sprendimas padidinti įstatinį kapitalą priimamas praėjus 6 mėnesiams nuo finansinių metų pabaigos, visuotiniam akcininkų susirinkimui turi būti pateiktas tarpinių finansinių ataskaitų rinkinys, sudarytas ne anksčiau kaip likus 3 mėnesiams iki visuotinio akcininkų susirinkimo. Tarpinių finansinių ataskaitų rinkinys turi būti pateiktas juridinių asmenų registro tvarkytojui kartu su teisės aktų nustatytais dokumentais, reikalingais pakeistiems įstatams įregistruoti.
+2. Sprendimą padidinti įstatinį kapitalą iš bendrovės lėšų visuotinis akcininkų susirinkimas arba, kai tokia teisė suteikta, valdyba (jei valdyba nesudaroma – bendrovės vadovas) priima vadovaudamiesi bendrovės finansinių ataskaitų rinkiniu. Jei sprendimas padidinti įstatinį kapitalą priimamas ne vėliau kaip praėjus 6 mėnesiams nuo finansinių metų pabaigos, gali būti vadovaujamasi metinių finansinių ataskaitų rinkiniu. Jei sprendimas padidinti įstatinį kapitalą priimamas praėjus 6 mėnesiams nuo finansinių metų pabaigos, tokį sprendimą priimančiam bendrovės organui turi būti pateiktas tarpinių finansinių ataskaitų rinkinys, parengtas ne anksčiau kaip likus 3 mėnesiams iki sprendimo padidinti įstatinį kapitalą priėmimo dienos. Siekiant įregistruoti pakeistus įstatus, juridinių asmenų registro tvarkytojui pateikiamas tarpinių finansinių ataskaitų rinkinys ir teisės aktų nustatyti dokumentai, reikalingi pakeistiems įstatams įregistruoti.
 
 3. Jeigu bendrovės balanse įrašyti nuostoliai, įstatinį kapitalą galima didinti tik iš perkainojimo rezervo.
 
-4. Kai bendrovė didina įstatinį kapitalą iš bendrovės lėšų išleisdama naujas akcijas, akcininkai, išskyrus šio Įstatymo 42 straipsnio 4 dalyje ir 47 straipsnyje nustatytus atvejus, turi teisę neatlygintinai gauti naujų paprastųjų akcijų, kurių skaičius būtų proporcingas jiems visuotinio akcininkų susirinkimo, priėmusio sprendimą padidinti įstatinį kapitalą, dienos pabaigoje (akcinėje bendrovėje – teisių apskaitos dienos pabaigoje) nuosavybės teise priklausančių akcijų nominaliai vertei.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
-[Nr. XIV-1540](../../pakeitimai/2022/XIV-1540.md), 2022-11-17, paskelbta TAR 2022-11-29, i. k. 2022-24190
+4. Kai bendrovė didina įstatinį kapitalą iš bendrovės lėšų išleisdama naujas akcijas, akcininkai, išskyrus šio Įstatymo 42 straipsnio 4 dalyje ir 471 straipsnyje nustatytus atvejus, turi teisę neatlygintinai gauti naujų paprastųjų akcijų, kurių skaičius būtų proporcingas jiems bendrovės organo, priėmusio sprendimą padidinti įstatinį kapitalą, sprendimo priėmimo dienos pabaigoje (akcinėje bendrovėje – teisių apskaitos dienos pabaigoje) nuosavybės teise priklausančių akcijų nominaliai vertei.
 
 Straipsnio pakeitimai:
-[Nr. X-1540](../../pakeitimai/2008/X-1540.md), 2008-05-15, Žin., 2008, Nr. 63-2378 (2008-06-03)
-[Nr. XI-354](../../pakeitimai/2009/XI-354.md), 2009-07-17, Žin., 2009, Nr. 91-3914 (2009-07-31)
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 52 straipsnis. Įstatinio kapitalo mažinimas
 
-1. Įstatinis kapitalas gali būti mažinamas visuotinio akcininkų susirinkimo sprendimu arba šio Įstatymo nustatytais atvejais − teismo sprendimu. Visuotinio akcininkų susirinkimo sprendime sumažinti įstatinį kapitalą turi būti nurodomas įstatinio kapitalo mažinimo tikslas. Bendrovės, kuri yra išleidusi skirtingų klasių akcijas, visuotinis akcininkų susirinkimas gali priimti sprendimą sumažinti įstatinį kapitalą, jeigu šiam sprendimui balsuodami atskirai pritaria tos klasės akcijų savininkai, su kurių teisėmis šis mažinimas yra susijęs.
+1. Įstatinis kapitalas gali būti mažinamas visuotinio akcininkų susirinkimo sprendimu arba šio Įstatymo nustatytais atvejais – teismo sprendimu. Visuotinio akcininkų susirinkimo sprendime sumažinti įstatinį kapitalą turi būti nurodomas įstatinio kapitalo mažinimo tikslas. Bendrovės, kuri yra išleidusi skirtingų klasių akcijas, visuotinis akcininkų susirinkimas gali priimti sprendimą sumažinti įstatinį kapitalą, jeigu šiam sprendimui balsuodami atskirai pritaria tos klasės akcijų savininkai, kurių su akcijų klase susijusias teises paveikia įstatinio kapitalo mažinimas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 2. Įstatinis kapitalas gali būti mažinamas tik šiems tikslams:
 
 1) vien tam, kad būtų panaikinti bendrovės balanse įrašyti nuostoliai;
 
-2) siekiant anuliuoti bendrovės įsigytas akcijas;
+2) siekiant anuliuoti bendrovės įsigytas arba išperkamąsias akcijas;
+Straipsnio punkto pakeitimai:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 3) siekiant akcininkams išmokėti bendrovės lėšų;
 
@@ -2672,11 +2814,9 @@ Straipsnio pakeitimai:
 
 5. Visuotiniam akcininkų susirinkimui priėmus sprendimą sumažinti įstatinį kapitalą vien tam, kad būtų panaikinti bendrovės balanse įrašyti nuostoliai, tame pačiame visuotiniame akcininkų susirinkime gali būti priimtas sprendimas padidinti bendrovės įstatinį kapitalą papildomais įnašais, išleidžiant naujas akcijas. Jeigu įstatinis kapitalas didinamas iki sprendimo sumažinti įstatinį kapitalą priėmimo buvusio dydžio ar daugiau, šio Įstatymo 53 straipsnio nuostatos netaikomos.
 
-6. Sprendimas sumažinti įstatinį kapitalą, siekiant akcininkams išmokėti bendrovės lėšų, gali būti priimtas tik eiliniame visuotiniame akcininkų susirinkime. Sprendimas priimamas tada, kai yra patvirtintas metinių finansinių ataskaitų rinkinys ir paskirstytas paskirstytinasis bendrovės pelnas, ir tik tuo atveju, kai yra tenkinamos visos šios sąlygos:
-
-1) bendrovės privalomojo rezervo dydis sumažinus įstatinį kapitalą ne mažesnis kaip 1/10 įstatinio kapitalo dydžio;
-
-2) bendrovės metinių finansinių ataskaitų rinkinyje nėra nepaskirstytųjų nuostolių ir ilgalaikių įsipareigojimų. Reikalavimas dėl ilgalaikių įsipareigojimų netaikomas, kai dėl to yra rašytinis visų kreditorių, kuriems bendrovė turi ilgalaikių įsipareigojimų, sutikimas.
+6. Sprendimas sumažinti įstatinį kapitalą, siekiant akcininkams išmokėti bendrovės lėšų, priimamas vadovaujantis bendrovės finansinių ataskaitų rinkiniu. Jei visuotinio akcininkų susirinkimo sprendimas sumažinti įstatinį kapitalą priimamas ne vėliau kaip praėjus 6 mėnesiams nuo finansinių metų pabaigos, gali būti vadovaujamasi metinių finansinių ataskaitų rinkiniu. Jei sprendimas sumažinti įstatinį kapitalą priimamas praėjus 6 mėnesiams nuo finansinių metų pabaigos, visuotiniam akcininkų susirinkimui turi būti pateiktas tarpinių finansinių ataskaitų rinkinys, parengtas ne anksčiau kaip likus 3 mėnesiams iki visuotinio akcininkų susirinkimo. Sprendimas priimamas tik tuo atveju, kai bendrovės finansinių ataskaitų rinkinyje nėra nurodytų nepaskirstytųjų nuostolių ir ilgalaikių įsipareigojimų. Reikalavimas dėl ilgalaikių įsipareigojimų netaikomas, kai dėl to yra rašytinis visų kreditorių, kuriems bendrovė turi ilgalaikių įsipareigojimų, sutikimas. Siekiant įregistruoti pakeistus įstatus, juridinių asmenų registro tvarkytojui pateikiamas tarpinių finansinių ataskaitų rinkinys ir teisės aktų nustatyti dokumentai, reikalingi pakeistiems įstatams įregistruoti.
+Straipsnio dalies pakeitimai:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 7. Sprendimas sumažinti įstatinį kapitalą, siekiant akcininkams išmokėti bendrovės lėšų, negali būti priimtas, jei sprendimo priėmimo dieną bendrovė yra nemoki ar išmokėjusi lėšų akcininkams taptų nemoki.
 
@@ -2750,7 +2890,9 @@ Straipsnio pakeitimai:
 
 5. Bendrovės išleistų tos pačios klasės akcijų skaičius ir akcijos nominali vertė, nekeičiant įstatinio kapitalo dydžio, laikomi pakeistais tik įregistravus pakeistus bendrovės įstatus juridinių asmenų registre.
 
-6. Bendrovės išleistų tos pačios klasės akcijų skaičiaus ir akcijos nominalios vertės keitimui, nekeičiant įstatinio kapitalo dydžio, mutatis mutandis taikomos šio Įstatymo 49 straipsnio 1, 4 ir 8 dalys.
+6. Bendrovės išleistų tos pačios klasės akcijų skaičiaus ir akcijos nominalios vertės keitimui, nekeičiant įstatinio kapitalo dydžio, mutatis mutandis taikomos šio Įstatymo 49 straipsnio 1, 5 ir 10 dalys.
+Straipsnio dalies pakeitimai:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 Papildyta straipsniu:
 [Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
@@ -2780,11 +2922,15 @@ Papildyta straipsnio dalimi:
 
 3. Bendrovės įsigyjamų savų akcijų bendra nominali vertė kartu su kitų jau turimų savų akcijų nominalia verte negali būti didesnė kaip 1/10 įstatinio kapitalo.
 
-4. Bendrovė negali įsigyti savų akcijų, jeigu tokiu atveju jos nuosavas kapitalas taptų mažesnis už apmokėto įstatinio kapitalo, privalomojo rezervo ir rezervo savoms akcijoms įsigyti sumą.
+4. Bendrovė negali įsigyti savų akcijų, jeigu tokiu atveju jos nuosavas kapitalas taptų mažesnis už apmokėto įstatinio kapitalo ir rezervų, išskyrus šio Įstatymo 38 straipsnio 1 dalies 9 punkte nurodytus kitus rezervus, sumą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 5. Bendrovei draudžiama įsigyti nevisiškai apmokėtas savas akcijas, išskyrus šio Įstatymo 45 straipsnio 12 dalyje nustatytą atvejį.
 
-6. Bendrovė gali įsigyti savas akcijas, jeigu bendrovėje yra sudarytas rezervas savoms akcijoms įsigyti, kurio dydis yra ne mažesnis už įsigyjamų savų akcijų įsigijimo verčių sumą.
+6. Bendrovė gali įsigyti savas akcijas, jeigu bendrovėje yra sudarytas savų akcijų rezervas, kurio dydis yra ne mažesnis už įsigyjamų savų akcijų įsigijimo verčių sumą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 7. Bendrovė, įsigijusi savų akcijų, neturi teisės naudotis jų suteikiamomis šio Įstatymo nustatytomis turtinėmis ir neturtinėmis teisėmis.
 
@@ -2834,7 +2980,9 @@ Straipsnio pakeitimai:
 
 10. Obligacijos yra nematerialios ir fiksuojamos įrašais jų savininkų asmeninėse vertybinių popierių sąskaitose. Obligacijų ir jų apyvartos apskaitai taikomi nematerialioms akcijoms nustatyti reikalavimai.
 
-11. Uždarosios akcinės bendrovės obligacijas, išskyrus konvertuojamąsias obligacijas, gali siūlyti viešai, jei laikomasi šiame straipsnyje nustatytų reikalavimų. Uždarosios akcinės bendrovės obligacijų, įskaitant konvertuojamąsias obligacijas, siūlymui šio Įstatymo 2 straipsnio 4 dalies nuostatos taikomos mutatis mutandis.
+11. Uždarosios akcinės bendrovės obligacijas, išskyrus konvertuojamąsias obligacijas, gali siūlyti viešai, jei laikomasi šiame straipsnyje nustatytų reikalavimų. Uždarosios akcinės bendrovės konvertuojamųjų obligacijų siūlymui mutatis mutandis taikomos šio Įstatymo 2 straipsnio 4 dalies nuostatos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 12. Viešai siūlyti obligacijas gali uždaroji akcinė bendrovė, kai ji:
 Straipsnio dalies pakeitimai:
@@ -2852,9 +3000,9 @@ Straipsnio dalies naikinimas:
 
 14. Viešai siūlomų obligacijų sąskaitos tvarkomos vertybinių popierių rinką reglamentuojančių teisės aktų nustatyta tvarka.
 
-15. Vertybinių popierių viešosios apyvartos tarpininko ir viešo vertybinių popierių siūlymo sąvokos šiame Įstatyme yra suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos vertybinių popierių įstatyme. Obligacijų savininkų patikėtinio sąvoka šiame Įstatyme yra suprantama taip, kaip ji apibrėžta Akcinių bendrovių ir uždarųjų akcinių bendrovių obligacijų savininkų interesų gynimo įstatyme.
-TAR pastaba. 55 straipsnio nuostatos taikomos akcinėms bendrovėms ir uždarosioms akcinėms bendrovėms, kurios sprendimą dėl obligacijų emisijos priėmė įsigaliojus (2016-11-01) įstatymui Nr. XII-2444.
-Akcinių bendrovių, kurios sprendimą dėl obligacijų emisijos priėmė iki įstatymo Nr. XII-2444 įsigaliojimo dienos (2016-11-01), obligacijų savininkų interesai ginami vadovaujantis sprendimo priėmimo metu galiojusiomis Lietuvos Respublikos akcinių bendrovių įstatymo 55 straipsnio 6, 7 ir 8 dalių nuostatomis.
+15. Vertybinių popierių viešosios apyvartos tarpininko sąvoka šiame Įstatyme yra suprantama taip, kaip ji apibrėžiama Vertybinių popierių įstatyme. Viešo vertybinių popierių siūlymo sąvoka šiame Įstatyme yra suprantama taip, kaip ji apibrėžiama Reglamente (ES) 2017/1129. Obligacijų savininkų patikėtinio sąvoka šiame Įstatyme yra suprantama taip, kaip ji apibrėžiama Akcinių bendrovių ir uždarųjų akcinių bendrovių obligacijų savininkų interesų gynimo įstatyme.
+Straipsnio dalies pakeitimai:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 Straipsnio pakeitimai:
 [Nr. X-271](../../pakeitimai/2005/X-271.md), 2005-06-23, Žin., 2005, Nr. 84-3109 (2005-07-12)
@@ -2867,25 +3015,31 @@ Straipsnio pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1540](../../pakeitimai/2022/XIV-1540.md), 2022-11-17, paskelbta TAR 2022-11-29, i. k. 2022-24190
 
-2. Sprendimą išleisti konvertuojamąsias obligacijas priima visuotinis akcininkų susirinkimas. Kai bendrovėje yra skirtingų klasių akcijų, sprendimas išleisti konvertuojamąsias obligacijas priimamas, jeigu jam balsuodami atskirai pritaria kiekvienos klasės akcininkai. Jei sprendime išleisti konvertuojamąsias obligacijas nurodoma, kad išleidžiamos konvertuojamosios obligacijos gali būti konvertuojamos į privilegijuotąsias akcijas, šiam sprendimui priimti būtinas ir nesuteikiančių balsavimo teisės privilegijuotųjų akcijų savininkų sutikimas, priimtas balsuojant atskirai šių akcijų savininkams.
+2. Sprendimą išleisti konvertuojamąsias obligacijas priima visuotinis akcininkų susirinkimas. Kai bendrovėje yra skirtingų klasių akcijų, sprendimas išleisti konvertuojamąsias obligacijas priimamas, jeigu jam balsuodami atskirai pritaria kiekvienos klasės akcininkai, įskaitant nesuteikiančių balsavimo teisės privilegijuotųjų akcijų savininkus, kurių su akcijų klase susijusias teises paveikia konvertuojamųjų obligacijų išleidimas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
-3. Visuotinio akcininkų susirinkimo sprendimas išleisti konvertuojamąsias obligacijas yra kartu ir sprendimas padidinti bendrovės įstatinį kapitalą suma, lygia akcijų, į kurias gali būti keičiamos konvertuojamosios obligacijos, nominalių verčių sumai. Bendrovės įstatinio kapitalo didinamoji suma nėra nurodoma, jeigu ji nėra iš anksto žinoma, ir yra apskaičiuojama obligacijų pasirašymo sutartyje nustatyta tvarka.
+3. Visuotinio akcininkų susirinkimo sprendimas išleisti konvertuojamąsias obligacijas yra kartu ir sprendimas padidinti bendrovės įstatinį kapitalą suma, lygia akcijų, į kurias gali būti keičiamos konvertuojamosios obligacijos, nominalių verčių sumai. Suma, kuria didinamas bendrovės įstatinis kapitalas, visuotinio akcininkų susirinkimo sprendime nenurodoma, jeigu ji yra apskaičiuojama visuotinio akcininkų susirinkimo sprendime išleisti konvertuojamąsias obligacijas ir obligacijų pasirašymo sutartyje nustatyta tvarka.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1540](../../pakeitimai/2022/XIV-1540.md), 2022-11-17, paskelbta TAR 2022-11-29, i. k. 2022-24190
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 4. Sprendime išleisti konvertuojamąsias obligacijas ir šių obligacijų pasirašymo sutartyje, be kita ko, turi būti nurodyta:
 
 1) konvertuojamųjų obligacijų nominali vertė, jų suteikiamos teisės;
 
-2) akcijų, į kurias keičiamos konvertuojamosios obligacijos, klasė, skaičius, nominali vertė ir suteikiamos teisės arba šių akcijų klasės, skaičiaus, nominalios vertės ir suteikiamų teisių apskaičiavimo tvarka;
+2) akcijų, į kurias keičiamos konvertuojamosios obligacijos, klasė, skaičius, nominali vertė ir suteikiamos teisės arba šių akcijų klasė, nominali vertė ir suteikiamos teisės;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-1540](../../pakeitimai/2022/XIV-1540.md), 2022-11-17, paskelbta TAR 2022-11-29, i. k. 2022-24190
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 3) santykis, kuriuo konvertuojamosios obligacijos keičiamos į akcijas, arba jo apskaičiavimo tvarka. Šis santykis turi būti toks arba jo apskaičiavimo tvarka turi užtikrinti, kad konvertuojamųjų obligacijų emisijos kaina būtų ne mažesnė už akcijų, į kurias jos keičiamos, nominalią vertę;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-1540](../../pakeitimai/2022/XIV-1540.md), 2022-11-17, paskelbta TAR 2022-11-29, i. k. 2022-24190
 
-4) laikotarpis, per kurį konvertuojamosios obligacijos keičiamos į akcijas;
+4) terminas, per kurį, pasibaigus konvertuojamųjų obligacijų išpirkimo terminui, konvertuojamųjų obligacijų savininkai gali kreiptis dėl šių obligacijų konvertavimo į akcijas;
+Straipsnio punkto pakeitimai:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 5) palūkanos ir jų mokėjimo tvarka;
 
@@ -2906,11 +3060,15 @@ Straipsnio pakeitimai:
 
 2. Pranešimas apie pasiūlymą pasinaudojant pirmumo teise įsigyti uždarosios akcinės bendrovės akcijų ar konvertuojamųjų obligacijų ir terminą, per kurį šia teise gali būti pasinaudota, turi būti viešai paskelbtas įstatuose nurodytame šaltinyje arba kiekvienam uždarosios akcinės bendrovės akcininkui įteikiamas pasirašytinai ar išsiunčiamas registruotu laišku. Pranešimas ne vėliau kaip pirmą viešo paskelbimo įstatuose nurodytame šaltinyje ar pranešimo įteikimo ar registruoto laiško išsiuntimo dieną turi būti pateiktas juridinių asmenų registro tvarkytojui.
 
-3. Visuotinio akcininkų susirinkimo nustatytas terminas, per kurį akcininkas pasinaudodamas pirmumo teise gali įsigyti akcijų ar konvertuojamųjų obligacijų, negali būti trumpesnis kaip 14 dienų nuo juridinių asmenų registro tvarkytojo viešo paskelbimo dienos ar nuo pranešimo įteikimo ar registruoto laiško išsiuntimo uždarosios akcinės bendrovės akcininkui dienos.
+3. Visuotinio akcininkų susirinkimo arba, kai teisė spręsti dėl įstatinio kapitalo didinimo suteikta valdybai (jei valdyba nesudaroma – bendrovės vadovui), valdybos (jei valdyba nesudaroma – bendrovės vadovo) nustatytas terminas, per kurį akcininkas, pasinaudodamas pirmumo teise, gali įsigyti akcijų ar konvertuojamųjų obligacijų, negali būti trumpesnis kaip 14 dienų nuo juridinių asmenų registro tvarkytojo viešo paskelbimo dienos ar nuo pranešimo įteikimo ar registruoto laiško išsiuntimo uždarosios akcinės bendrovės akcininkui dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 4. Akcinės bendrovės akcininkai turi teisę Lietuvos banko nustatyta tvarka perleisti kitiems asmenims pirmumo teisę įsigyti akcinės bendrovės išleidžiamų akcijų ar konvertuojamųjų obligacijų.
 
-5. Akcininkų pirmumo teisė įsigyti bendrovės išleidžiamų akcijų ar konvertuojamųjų obligacijų gali būti atšaukta visuotinio akcininkų susirinkimo sprendimu. Visuotinis akcininkų susirinkimas gali priimti tokį sprendimą tik tuo atveju, jeigu yra žinomas asmuo ar asmenys (tokie asmenys gali būti ir akcininkai), kuriems suteikiama teisė įsigyti bendrovės akcijų ar konvertuojamųjų obligacijų, išskyrus atvejus, kai atšaukiama pirmumo teisė įsigyti akcinės bendrovės akcijų ar konvertuojamųjų obligacijų dėl ketinimo viešai siūlyti akcijas ar konvertuojamąsias obligacijas Vertybinių popierių įstatymo nustatyta tvarka arba atšaukiama pirmumo teisė įsigyti bendrovės akcijų dėl ketinimo suteikti akcijas šio Įstatymo 471 straipsnyje nustatyta tvarka. Visuotinio akcininkų susirinkimo sprendime dėl pirmumo teisės atšaukimo, be kita ko, turi būti nurodyta:
+5. Akcininkų pirmumo teisė įsigyti bendrovės išleidžiamų akcijų ar konvertuojamųjų obligacijų gali būti atšaukta visuotinio akcininkų susirinkimo arba, kai teisė spręsti dėl įstatinio kapitalo didinimo suteikta valdybai (jei valdyba nesudaroma – bendrovės vadovui), valdybos (jei valdyba nesudaroma – bendrovės vadovo) sprendimu. Visuotinis akcininkų susirinkimas arba, kai tokia teisė suteikta, valdyba (jei valdyba nesudaroma – bendrovės vadovas) gali priimti tokį sprendimą tik tuo atveju, jeigu yra žinomas asmuo ar asmenys (tokie asmenys gali būti ir akcininkai), kuriems suteikiama teisė įsigyti bendrovės akcijų ar konvertuojamųjų obligacijų, išskyrus atvejus, kai atšaukiama pirmumo teisė įsigyti akcinės bendrovės akcijų ar konvertuojamųjų obligacijų dėl ketinimo viešai siūlyti akcijas ar konvertuojamąsias obligacijas Vertybinių popierių įstatymo nustatyta tvarka arba atšaukiama pirmumo teisė įsigyti bendrovės akcijų dėl ketinimo suteikti akcijas šio Įstatymo 471 straipsnyje nustatyta tvarka. Visuotinio akcininkų susirinkimo arba, kai tokia teisė suteikta, valdybos (jei valdyba nesudaroma – bendrovės vadovo) sprendime dėl pirmumo teisės atšaukimo, be kita ko, turi būti nurodyta:
+Straipsnio dalies pakeitimai:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 1) pirmumo teisės atšaukimo priežastys;
 
@@ -2955,11 +3113,15 @@ Skirsnio pavadinimas keistas:
 
 2. Bendrovės metinių finansinių ataskaitų rinkinį, išskyrus atvejus, kai Civilinio kodekso 2.106 straipsnio 2, 3, 4 ir 7 punktuose nustatytais atvejais bendrovė likviduojama, tvirtina eilinis visuotinis akcininkų susirinkimas. Jeigu bendrovės metinių finansinių ataskaitų auditas pagal įstatymus yra privalomas, tvirtinamas tik audituotas metinių finansinių ataskaitų rinkinys.
 
-3. Bendrovės metinių finansinių ataskaitų rinkinys kartu su vadovybės ataskaita ir auditoriaus išvada (jeigu auditas privalomas pagal įstatymus) bei tvarumo atskaitomybės užtikrinimo išvada, kai į vadovybės ataskaitą pagal Įmonių ir įmonių grupių atskaitomybės įstatymą privalo būti įtraukta informacija tvarumo klausimais, per 30 dienų nuo eilinio visuotinio akcininkų susirinkimo turi būti pateiktas juridinių asmenų registro tvarkytojui. Kai Civilinio kodekso 2.106 straipsnio 2, 3, 4 ir 7 punktuose nustatytais atvejais bendrovė likviduojama, jos nepatvirtintas metinių finansinių ataskaitų rinkinys juridinių asmenų registro tvarkytojui pateikiamas per 5 mėnesius nuo finansinių metų pabaigos.
+3. Bendrovės metinių finansinių ataskaitų rinkinys kartu su vadovybės ataskaita ir auditoriaus išvada (jeigu auditas privalomas pagal įstatymus) bei tvarumo atskaitomybės užtikrinimo išvada, kai į vadovybės ataskaitą pagal Įmonių ir įmonių grupių atskaitomybės įstatymą privalo būti įtraukta informacija tvarumo klausimais, per 5 mėnesius nuo finansinių metų pabaigos turi būti pateiktas juridinių asmenų registro tvarkytojui. Kai Civilinio kodekso 2.106 straipsnio 2, 3, 4 ir 7 punktuose nustatytais atvejais bendrovė likviduojama, jos nepatvirtintas metinių finansinių ataskaitų rinkinys juridinių asmenų registro tvarkytojui pateikiamas per 5 mėnesius nuo finansinių metų pabaigos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 4. Jeigu pagal įstatymus bendrovė privalo parengti metinių konsoliduotųjų finansinių ataskaitų rinkinį ir konsoliduotąją vadovybės ataskaitą, tokiam finansinių ataskaitų rinkiniui ir tokiai vadovybės ataskaitai mutatis mutandis taikomos šio Įstatymo nuostatos dėl bendrovės metinių finansinių ataskaitų rinkinio ir vadovybės ataskaitos.
 
-5. Jeigu šio Įstatymo 601 straipsnio 3 dalyje nustatyta tvarka bendrovė priima sprendimą dėl dividendų už trumpesnį negu finansiniai metai laikotarpį skyrimo, bendrovės tarpinių finansinių ataskaitų rinkinys ir numatytais atvejais auditoriaus išvada per 30 dienų nuo visuotinio akcininkų susirinkimo, priėmusio sprendimą skirti dividendus už trumpesnį negu finansiniai metai laikotarpį, turi būti pateikti juridinių asmenų registro tvarkytojui.
+5. Jeigu šio Įstatymo 601 straipsnio 3 dalyje nustatyta tvarka bendrovė priima sprendimą dėl dividendų už trumpesnį negu finansiniai metai laikotarpį skyrimo, bendrovės tarpinių finansinių ataskaitų rinkinys per 30 dienų nuo bendrovės organo sprendimo skirti dividendus už trumpesnį negu finansiniai metai laikotarpį priėmimo turi būti pateiktas juridinių asmenų registro tvarkytojui.
+Straipsnio dalies pakeitimai:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 Straipsnio pakeitimai:
 [Nr. XIV-2820](../../pakeitimai/2024/XIV-2637.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12157
@@ -2984,27 +3146,46 @@ Straipsnio pakeitimai:
 
 7) pelno dalis, paskirta į privalomąjį rezervą;
 
-8) pelno dalis, paskirta į rezervą savoms akcijoms įsigyti;
+8) pelno dalis, paskirta į savų akcijų rezervą;
+Straipsnio punkto pakeitimai:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 9) pelno dalis, paskirta į rezervą akcijoms suteikti;
 Papildyta straipsnio punktu:
 [Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
 
-10) pelno dalis, paskirta į kitus rezervus;
+10) pelno dalis, paskirta į išperkamųjų akcijų rezervą;
+Papildyta straipsnio punktu:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
+
+11) pelno dalis, paskirta į finansinės pagalbos rezervą;
+Papildyta straipsnio punktu:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
+
+12) pelno dalis, paskirta į rezervus, naudojamus metinėms išmokoms (tantjemoms) valdybos ir stebėtojų tarybos nariams, darbuotojų premijoms ir panašiems tikslams;
+Papildyta straipsnio punktu:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
+
+13) pelno dalis, paskirta į kitus rezervus;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
+
+14) pelno dalis, paskirta dividendams išmokėti. Atskirai nurodoma per ataskaitinius finansinius metus akcininkams už trumpesnį negu finansiniai metai laikotarpį išmokėtų dividendų suma, jeigu jie buvo paskirti;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
+
+12) Neteko galios nuo 2026-07-01
+Straipsnio punkto naikinimas:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
 
-11) pelno dalis, paskirta dividendams išmokėti. Atskirai nurodoma per ataskaitinius finansinius metus akcininkams už trumpesnį negu finansiniai metai laikotarpį išmokėtų dividendų suma, jeigu jie buvo paskirti;
+16) nepaskirstytasis pelnas (nuostoliai) ataskaitinių finansinių metų pabaigoje, perkeliamas į kitus finansinius metus.
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
-
-12) pelno dalis, paskirta metinėms išmokoms (tantjemoms) valdybos ir stebėtojų tarybos nariams, darbuotojų premijoms ir kitiems tikslams;
-Straipsnio punkto numeracijos pakeitimas:
-[Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
-
-13) nepaskirstytasis pelnas (nuostoliai) ataskaitinių finansinių metų pabaigoje, perkeliamas į kitus finansinius metus.
-Straipsnio punkto numeracijos pakeitimas:
-[Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 3. Bendrovės paskirstytinąjį pelną (nuostolius) sudaro ataskaitinių finansinių metų pelno (nuostolių) ir ankstesnių finansinių metų nepaskirstytojo pelno (nuostolių) ataskaitinių finansinių metų pabaigoje, pervedimų iš rezervų bei akcininkų įnašų nuostoliams padengti suma. Po pelno paskirstymo likusi paskirstytinojo pelno (nuostolių) suma turi būti ne mažesnė negu pagal taikomus finansinės atskaitomybės standartus nematerialiajam turtui priskirtų plėtros darbų balansinės vertės ataskaitinių finansinių metų pabaigoje suma.
 Straipsnio dalies pakeitimai:
@@ -3018,9 +3199,10 @@ Straipsnio dalies pakeitimai:
 
 1) bendrovė turi neįvykdytų prievolių, kurių terminai yra suėję iki sprendimo priėmimo;
 
-2) ataskaitinių finansinių metų paskirstytinojo pelno (nuostolių) suma yra neigiama (gauta nuostolių);
+2) bendrovės nuosavas kapitalas yra mažesnis arba išmokėjus dividendus taptų mažesnis už bendrovės įstatinio kapitalo ir rezervų, išskyrus šio Įstatymo 38 straipsnio 1 dalies 9 punkte nurodytus kitus rezervus, sumą.
 
-3) bendrovės nuosavas kapitalas yra mažesnis arba išmokėjus dividendus taptų mažesnis už bendrovės įstatinio kapitalo, privalomojo rezervo, perkainojimo rezervo ir rezervo savoms akcijoms įsigyti rezervo sumą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 7. Bendrovė šio straipsnio 2 dalies 12 punkte nurodytiems tikslams gali skirti ne daugiau kaip 1/5 grynojo ataskaitinių finansinių metų pelno. Metinėms išmokoms (tantjemoms) valdybos ir stebėtojų tarybos nariams skiriama ataskaitinių finansinių metų pelno dalis negali būti didesnė kaip1/3 pelno dalies, skirtos dividendams išmokėti.
 Straipsnio dalies pakeitimai:
@@ -3061,7 +3243,9 @@ Straipsnio pakeitimai:
 
 1. Dividendas – akcininkui paskirta pelno dalis, proporcinga jam nuosavybės teise priklausančių akcijų nominaliai vertei.
 
-2. Visuotinio akcininkų susirinkimo sprendimu paskirti dividendai yra bendrovės įsipareigojimas akcininkams. Akcininkas turi teisę dividendą išreikalauti iš bendrovės kaip jos kreditorius. Akcininkui išmokėtą dividendą bendrovė gali išieškoti, jeigu akcininkas žinojo ar turėjo žinoti, kad dividendas yra paskirtas ir (arba) išmokėtas neteisėtai.
+2. Visuotinio akcininkų susirinkimo arba, kai tokia teisė dėl tarpinių dividendų skyrimo suteikta, valdybos (jei valdyba nesudaroma – bendrovės vadovo) sprendimu paskirti dividendai yra bendrovės įsipareigojimas akcininkams. Akcininkas turi teisę dividendą išreikalauti iš bendrovės kaip jos kreditorius. Akcininkui išmokėtą dividendą bendrovė gali išieškoti, jeigu akcininkas žinojo ar turėjo žinoti, kad dividendas yra paskirtas ir (arba) išmokėtas neteisėtai.
+Straipsnio dalies pakeitimai:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 3. Dividendas gali būti skiriamas už finansinius metus ar trumpesnį negu finansiniai metai laikotarpį.
 
@@ -3071,7 +3255,9 @@ Straipsnio pakeitimai:
 
 6. Bendrovė dividendus išmoka pinigais.
 
-7. Dividendus turi teisę gauti tie asmenys, kurie visuotinio akcininkų susirinkimo, paskelbusio dividendus, dienos pabaigoje (akcinėje bendrovėje – teisių apskaitos dienos pabaigoje) buvo bendrovės akcininkai ar kitokiu teisėtu pagrindu turėjo teisę į dividendus.
+7. Dividendus turi teisę gauti tie asmenys, kurie bendrovės organo, paskelbusio dividendus, sprendimo priėmimo dienos pabaigoje (akcinėje bendrovėje – teisių apskaitos dienos pabaigoje) buvo bendrovės akcininkai ar kitokiu teisėtu pagrindu turėjo teisę į dividendus.
+Straipsnio dalies pakeitimai:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 Straipsnio pakeitimai:
 [Nr. X-1015](../../pakeitimai/2007/X-1015.md), 2007-01-12, Žin., 2007, Nr. 12-489 (2007-01-30)
@@ -3080,32 +3266,24 @@ Straipsnio pakeitimai:
 
 601 straipsnis. Dividendų skyrimas už trumpesnį negu finansiniai metai laikotarpį
 
-1. Dividendai už trumpesnį negu finansiniai metai laikotarpį skiriami visuotinio akcininkų susirinkimo sprendimu.
+1. Dividendai už trumpesnį negu finansiniai metai laikotarpį skiriami visuotinio akcininkų susirinkimo sprendimu. Dividendų už trumpesnį negu finansiniai metai laikotarpį skyrimo iniciatyvos teisę turi akcininkai, kuriems priklausančios akcijos suteikia ne mažiau negu 1/3 visų balsų, jeigu bendrovės įstatuose nenustatyta didesnė dauguma.
 
-2. Dividendų už trumpesnį negu finansiniai metai laikotarpį skyrimo iniciatyvos teisę turi akcininkai, kuriems priklausančios akcijos suteikia ne mažiau negu 1/3 visų balsų, jeigu bendrovės įstatai nenustato didesnės daugumos.
+2. Jeigu bendrovės įstatuose nustatyta tokia galimybė, dividendai už trumpesnį negu finansiniai metai laikotarpį iki juose nustatytos sumos dydžio gali būti skiriami bendrovės valdybos (jei valdyba nesudaroma – bendrovės vadovo) sprendimu.
 
-3. Jeigu bendrovė gauna iniciatyvos teisę turinčių akcininkų rašytinę paraišką, kurioje siūloma skirti dividendus už trumpesnį negu finansiniai metai laikotarpį, turi būti parengti trumpesnio negu finansiniai metai laikotarpio tarpinių finansinių ataskaitų rinkinys ir sprendimo dėl dividendų už trumpesnį negu finansiniai metai laikotarpį skyrimo projektas. Trumpesnio negu finansiniai metai laikotarpio pradžia sutampa su bendrovės einamųjų finansinių metų pradžia. Jeigu bendrovės metinių finansinių ataskaitų auditas pagal įstatymus yra privalomas, tarpinių finansinių ataskaitų rinkinys turi būti audituotas.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-2820](../../pakeitimai/2024/XIV-2637.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12157
+3. Sprendimui skirti dividendus už trumpesnį negu finansiniai metai laikotarpį priimti turi būti parengti trumpesnio negu finansiniai metai laikotarpio tarpinių finansinių ataskaitų rinkinys ir sprendimo dėl dividendų už trumpesnį negu finansiniai metai laikotarpį skyrimo projektas. Trumpesnio negu finansiniai metai laikotarpio pradžia sutampa su bendrovės einamųjų finansinių metų pradžia.
 
-4. Visuotinis akcininkų susirinkimas, kurio darbotvarkėje numatytas klausimas dėl dividendų už trumpesnį negu finansiniai metai laikotarpį skyrimo, turi įvykti per 3 mėnesius nuo laikotarpio, už kurį siūloma skirti dividendus, pabaigos, bet ne anksčiau, negu patvirtinamas metinių finansinių ataskaitų rinkinys ir paskirstomas bendrovės pelnas (nuostoliai) už ankstesnius finansinius metus, ir ne vėliau kaip iki finansinių metų pabaigos.
+4. Sprendimas dėl dividendų už trumpesnį negu finansiniai metai laikotarpį skyrimo turi būti priimtas per 3 mėnesius nuo laikotarpio, už kurį siūloma skirti dividendus, pabaigos, bet ne anksčiau, negu patvirtinamas metinių finansinių ataskaitų rinkinys ir paskirstomas bendrovės pelnas (nuostoliai) už ankstesnius finansinius metus, ir ne vėliau kaip iki finansinių metų pabaigos.
 
 5. Dividendai už trumpesnį negu finansiniai metai laikotarpį gali būti skiriami, jeigu tenkinamos visos šios sąlygos:
 
-1) patvirtintas trumpesnio negu finansiniai metai laikotarpio tarpinių finansinių ataskaitų rinkinys;
+1) dividendams išmokėti skiriama suma neviršija trumpesnio negu finansiniai metai laikotarpio pelno (nuostolių), ankstesnių finansinių metų nepaskirstytojo pelno (nuostolių), perkelto į einamuosius finansinius metus, sumos, atskaičius per trumpesnį negu finansiniai metai laikotarpį gauto pelno dalį, kuri turi būti paskirta į rezervus;
 
-2) trumpesnio negu finansiniai metai laikotarpio pelno (nuostolių) suma yra teigiama (nėra nuostolių);
-
-3) dividendams išmokėti skiriama suma neviršija trumpesnio negu finansiniai metai laikotarpio pelno (nuostolių), ankstesnių finansinių metų nepaskirstytojo pelno (nuostolių), perkelto į einamuosius finansinius metus, sumos, atskaičius per trumpesnį negu finansiniai metai laikotarpį gauto pelno dalį, kuri pagal šio Įstatymo 59 straipsnio 5 dalį ar bendrovės įstatus turi būti paskirta į rezervus;
-
-4) bendrovė neturi neįvykdytų prievolių, kurių terminai yra suėję iki sprendimo priėmimo, ir išmokėjusi dividendus būtų pajėgi įvykdyti savo prievoles už einamuosius finansinius metus.
+2) bendrovė neturi neįvykdytų prievolių, kurių terminai yra suėję iki sprendimo priėmimo, ir išmokėjusi dividendus būtų pajėgi įvykdyti savo prievoles už einamuosius finansinius metus.
 
 6. Paskyrus dividendus už trumpesnį negu finansiniai metai laikotarpį, skirti dividendus už kitą trumpesnį negu finansiniai metai laikotarpį galima ne anksčiau negu po 3 mėnesių.
 
-Įstatymas papildytas straipsniu:
-[Nr. XI-1798](../../pakeitimai/2011/XI-1798.md), 2011-12-15, Žin., 2011, Nr. 160-7565 (2011-12-28)
 Straipsnio pakeitimai:
-[Nr. XII-912](../../pakeitimai/2014/XII-912.md), 2014-06-05, paskelbta TAR 2014-06-16, i. k. 2014-07641
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 AŠTUNTASIS skirsnis
 BENDROVėS REORGANIZAVIMAS, ATSKYRIMAS,
@@ -3528,9 +3706,10 @@ Straipsnio pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2820](../../pakeitimai/2024/XIV-2637.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12157
 
-3. Jeigu bendrovės likvidavimas trunka ilgiau negu metus, po kiekvienų finansinių metų pabaigos ne vėliau kaip per 3 mėnesius likvidatorius sudaro metinių finansinių ataskaitų rinkinį ir likvidavimo ataskaitą. Metinių finansinių ataskaitų rinkinį, išskyrus atvejus, kai bendrovė likviduojama Civilinio kodekso 2.106 straipsnio 2, 3, 4 ir 7 punktuose nustatytais atvejais, ir likvidavimo ataskaitą tvirtina eilinis visuotinis akcininkų susirinkimas. Su šiais dokumentais turi teisę susipažinti visi akcininkai ir kreditoriai.
+3. Jeigu bendrovės likvidavimas trunka ilgiau negu metus, po kiekvienų finansinių metų pabaigos ne vėliau kaip per 3 mėnesius likvidatorius sudaro metinių finansinių ataskaitų rinkinį ir likvidavimo ataskaitą. Metinių finansinių ataskaitų rinkinį ir likvidavimo ataskaitą, išskyrus atvejus, kai bendrovė likviduojama Civilinio kodekso 2.106 straipsnio 2, 3, 4 ir 7 punktuose nustatytais atvejais, tvirtina eilinis visuotinis akcininkų susirinkimas. Su šiais dokumentais turi teisę susipažinti visi akcininkai ir kreditoriai.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-688](../../pakeitimai/2021/XIV-688.md), 2021-11-23, paskelbta TAR 2021-12-03, i. k. 2021-25115
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 4. Likvidatorius gali būti atšauktas Civilinio kodekso nustatyta tvarka.
 
@@ -3606,7 +3785,9 @@ Straipsnio dalies pakeitimai:
 
 3. Šio straipsnio 1 dalies 1 ir 2 punktuose nurodyti dokumentai turi būti legalizuoti teisės aktų nustatyta tvarka, išskyrus tarptautinių sutarčių nustatytus atvejus.
 
-4. Šio Įstatymo 75 straipsnio 1 dalies 1 ir 2 punktuose nurodytos užsienio bendrovės, įsteigusios daugiau nei vieną filialą, gali pasirinkti, kurio filialo byloje bus saugomi šio straipsnio 1 dalyje nurodyti dokumentai. Tokiu atveju kitų filialų bylose turi būti nurodytas tokio pasirinkto filialo pavadinimas, kodas ir registro tvarkytojas.
+4. Neteko galios nuo 2026-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 5. Šio Įstatymo 75 straipsnio 1 dalies 3 punkte nurodytos užsienio bendrovės be dokumentų, nurodytų šio straipsnio 1 dalyje, bent kartą per metus juridinių asmenų registrui turi pateikti dokumentą, patvirtinantį užsienio bendrovės pasirašyto kapitalo dydį, jeigu pasirašyto kapitalo dydis nėra nurodytas šio straipsnio 1 dalies 2 punkte nurodytuose dokumentuose.
 
@@ -3628,9 +3809,13 @@ Straipsnio pakeitimai:
 
 5) duomenys apie tai, ar šios dalies 4 punkte nurodyti asmenys, veikdami užsienio bendrovės vardu, gali veikti vienvaldiškai ar privalo veikti bendrai, jų teisių ribos, įgaliojimų terminas, jeigu jis yra nustatytas;
 
-6) duomenys apie filialo vadovą, jo paskyrimo bei įgaliojimų pabaigos datos ir parašo pavyzdys;
+6) duomenys apie filialo vadovą, jo paskyrimo bei įgaliojimų pabaigos datos;
+Straipsnio punkto pakeitimai:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
-7) užsienio bendrovės likvidatorių paskyrimo data, kai bendrovė likviduojama, duomenys apie likvidatorius, jų teisių ribos ir parašų pavyzdžiai;
+7) užsienio bendrovės likvidatorių paskyrimo data, kai bendrovė likviduojama, duomenys apie likvidatorius, jų teisių ribos;
+Straipsnio punkto pakeitimai:
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 8) užsienio bendrovės pasibaigimo data;
 
@@ -3656,10 +3841,11 @@ BAIGIAMOSIOS NUOSTATOS ir įstatymo įsigaliojimas
 
 78 straipsnis. Baigiamosios nuostatos
 
-1. Šio Įstatymo 16 straipsnio 1 dalies 6 punkto, 20 straipsnio 1 dalies 6 punkto, 22 straipsnio 3 ir 4 dalių, 261, 262 straipsnių, 28 straipsnio 1 dalies 13 punkto, 302, 303 straipsnių, 32 straipsnio 1 dalies 10 punkto, 34 straipsnio 1 dalies 4 punkto, 21, 31 ir 92 dalių, 37 straipsnio 12 dalies 5, 6 ir 7 punktų, 373 straipsnio nuostatos netaikomos Kolektyvinio investavimo subjektų įstatyme nurodytiems kolektyvinio investavimo subjektams, išskyrus uždaro tipo kolektyvinio investavimo subjektus. Šio Įstatymo 19 straipsnio 2 dalyje nustatytas reikalavimas sudaryti kolegialų organą, atliekantį priežiūros funkcijas, netaikomas Kolektyvinio investavimo subjektų įstatyme nurodytoms investicinėms bendrovėms, kurių teisinė forma yra akcinė bendrovė, kurios akcijomis leista prekiauti reguliuojamoje rinkoje.
+1. Šio Įstatymo 16 straipsnio 1 dalies 6 punkto, 20 straipsnio 1 dalies 6 punkto, 22 straipsnio 3 ir 4 dalių, 261, 262 straipsnių, 28 straipsnio 1 dalies 14 punkto, 302, 303 straipsnių, 32 straipsnio 1 dalies 10 punkto, 34 straipsnio 1 dalies 4 punkto, 21, 31 ir 92 dalių, 37 straipsnio 12 dalies 5, 6 ir 7 punktų, 373 straipsnio nuostatos netaikomos Kolektyvinio investavimo subjektų įstatyme nurodytiems kolektyvinio investavimo subjektams, išskyrus uždaro tipo kolektyvinio investavimo subjektus. Šio Įstatymo 19 straipsnio 2 dalyje nustatytas reikalavimas sudaryti kolegialų organą, atliekantį priežiūros funkcijas, netaikomas Kolektyvinio investavimo subjektų įstatyme nurodytoms investicinėms bendrovėms, kurių teisinė forma yra akcinė bendrovė, kurios akcijomis leista prekiauti reguliuojamoje rinkoje.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2249](../../pakeitimai/2019/XIII-2249.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11167
 [Nr. XIV-1540](../../pakeitimai/2022/XIV-1540.md), 2022-11-17, paskelbta TAR 2022-11-29, i. k. 2022-24190
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 2. Jeigu akcinės bendrovės išleidžiamų perleidžiamųjų vertybinių popierių ar uždarosios akcinės bendrovės obligacijų bendra pardavimo vertė yra 1 milijonas eurų ir didesnė, bet mažesnė nei 12 milijonų eurų per 12 mėnesių laikotarpį, prieš viešą jų siūlymą Lietuvos Respublikoje turi būti parengtas ir paskelbtas informacinis dokumentas Vertybinių popierių įstatymo nustatyta tvarka arba, kai akcijos ar obligacijos platinamos per sutelktinio finansavimo paslaugų teikėjo sutelktinio finansavimo platformą, turi būti parengtas pagrindinės informacijos apie investiciją dokumentas, kaip tai nustatyta Reglamente (ES) 2020/1503.
 Straipsnio dalies pakeitimai:
@@ -3671,9 +3857,10 @@ Straipsnio dalies pakeitimai:
 
 3. Uždarosios akcinės bendrovės, įsteigtos iki 2014 m. sausio 1 d., kuriose yra daugiau negu vienas akcininkas ir kurių akcininkai ar duomenys apie juos nesikeitė nuo 2014 m. sausio 1 d. iki 2014 m. liepos 1 d., šio Įstatymo 411 straipsnio 2 dalies 2–6 punktuose nurodytus duomenis apie savo akcininkus Juridinių asmenų dalyvių informacinės sistemos tvarkytojui turi pateikti iki 2014 m. liepos 10 d.
 
-4. Šio Įstatymo nuostatos dėl dividendų už trumpesnį negu finansiniai metai laikotarpį skyrimo netaikomos bankams, kitoms kredito ir finansų įstaigoms, reguliuojamosios rinkos operatoriui, kaip jis apibrėžtas Finansinių priemonių rinkų įstatyme, Centriniam vertybinių popierių depozitoriumui, draudimo ir perdraudimo įmonėms.
+4. Šio Įstatymo nuostatos dėl dividendų už trumpesnį negu finansiniai metai laikotarpį skyrimo netaikomos bankams, kitoms kredito ir finansų įstaigoms, elektroninių pinigų įstaigoms, mokėjimo įstaigoms, reguliuojamosios rinkos operatoriui, kaip jis apibrėžiamas Finansinių priemonių rinkų įstatyme, Centriniam vertybinių popierių depozitoriumui, draudimo ir perdraudimo įmonėms.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-465](../../pakeitimai/2017/XIII-465.md), 2017-06-20, paskelbta TAR 2017-06-27, i. k. 2017-10825
+[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 5. Jeigu bendrovės steigimo sutartis ar steigimo aktas sudaryti iki 2014 m. gruodžio 31 d., tačiau bendrovei įregistruoti juridinių asmenų registre reikalingus dokumentus juridinių asmenų registro tvarkytojui numatoma pateikti po šios datos, įstatinio kapitalo dydis ir akcijų nominali vertė bendrovės steigimo sutartyje ar steigimo akte ir įstatuose nurodomi eurais euro centų tikslumu.
 Papildyta straipsnio dalimi:
