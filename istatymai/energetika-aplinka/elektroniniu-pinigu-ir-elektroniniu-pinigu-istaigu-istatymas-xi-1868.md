@@ -59,7 +59,9 @@ Straipsnio dalies pakeitimai:
 
 14. Užsienio valstybės elektroninių pinigų įstaigos filialas – užsienio valstybės elektroninių pinigų įstaigos struktūrinis padalinys, kuriam išduota užsienio valstybės elektroninių pinigų įstaigos filialo licencija.
 
-15. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos finansų įstaigų įstatyme, Lietuvos Respublikos bankų įstatyme, Lietuvos Respublikos mokėjimų įstatyme ir Lietuvos Respublikos mokėjimo įstaigų įstatyme.
+15. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos finansų įstaigų įstatyme, Lietuvos Respublikos bankų įstatyme, Lietuvos Respublikos mokėjimų įstatyme, Lietuvos Respublikos mokėjimo įstaigų įstatyme, Lietuvos Respublikos finansinės apskaitos įstatyme ir Reglamente (ES) 2022/2554.
+Straipsnio dalies pakeitimai:
+[Nr. XV-305](../../pakeitimai/2025/XV-305.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11974
 
 3 straipsnis. Įstatymo netaikymo sritis
 
@@ -210,17 +212,23 @@ Papildyta straipsnio punktu:
 
 5) priemonių, kurių pagal šio įstatymo 25 straipsnio reikalavimus imtasi (bus imamasi) siekiant apsaugoti elektroninių pinigų turėtojų lėšas, aprašymą, o jeigu ketinamos teikti mokėjimo paslaugos, nesusijusios su elektroninių pinigų leidimu, – ir priemonių, kurių pagal Mokėjimo įstaigų įstatymo 17 straipsnio reikalavimus imtasi (bus imamasi) siekiant apsaugoti mokėjimo paslaugų vartotojų lėšas, aprašymą;
 
-6) taikomos (numatomos taikyti) valdymo tvarkos ir vidaus kontrolės sistemos, įskaitant administracines, rizikos valdymo ir apskaitos sistemas, aprašymą, kuriuo įrodoma, kad ta valdymo tvarka ir vidaus kontrolės sistema yra tinkamos, patikimos ir adekvačios prisiimamai rizikai;
+6) taikomos (numatomos taikyti) valdymo tvarkos ir vidaus kontrolės sistemos, įskaitant administracines, rizikos valdymo ir apskaitos sistemas bei susitarimus dėl informacinių ir ryšių technologijų paslaugų naudojimo pagal Reglamentą (ES) 2022/2554, aprašymą, kuriuo įrodoma, kad ta valdymo tvarka ir vidaus kontrolės sistema yra tinkamos, patikimos ir adekvačios prisiimamai rizikai;
+Straipsnio punkto pakeitimai:
+[Nr. XV-305](../../pakeitimai/2025/XV-305.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11974
 
 7) vidaus kontrolės procedūrų, kurios įdiegtos (bus įdiegtos) siekiant atlikti pareigas, susijusias su pinigų plovimo ir teroristų finansavimo prevencija pagal Lietuvos Respublikos pinigų plovimo ir teroristų finansavimo prevencijos įstatymą ir 2023 m. gegužės 31 d. Europos Parlamento ir Tarybos reglamentą (ES) 2023/1113 dėl informacijos, teikiamos pervedant lėšas ir tam tikrą kriptoturtą, kuriuo iš dalies keičiama Direktyva (ES) 2015/849, aprašymą;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-2885](../../pakeitimai/2024/XIV-2714.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13494
 
-8) procedūros, pagal kurią stebimi operaciniai ir saugumo incidentai ir su saugumu susiję klientų skundai, į juos reaguojama ir imamasi tolesnių veiksmų, aprašymą, įskaitant pranešimo apie didelius operacinius ir saugumo incidentus mechanizmą, nustatytą pagal Mokėjimų įstatymo 57 straipsnyje nustatytus reikalavimus;
+8) procedūros, pagal kurią stebimi operaciniai ir saugumo incidentai ir su saugumu susiję klientų skundai, į juos reaguojama ir imamasi tolesnių veiksmų, įskaitant pranešimo apie didelius su mokėjimais susijusius operacinius ir saugumo incidentus mechanizmą, kurį taikant atsižvelgiama į Reglamento (ES) 2022/2554 III skyriuje nustatytas pareigas pranešti, aprašymą;
+Straipsnio punkto pakeitimai:
+[Nr. XV-305](../../pakeitimai/2025/XV-305.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11974
 
 9) neskelbtinų mokėjimo duomenų registravimo, stebėjimo, fiksavimo ir prieigos prie jų ribojimo procedūros aprašymą;
 
-10) veiklos tęstinumo procesų aprašymą, jame aiškiai nurodydamas ypatingos svarbos operacijas, veiksmingus veiklos tęstinumo planus ir reguliaraus tokių planų adekvatumo ir efektyvumo testavimo ir peržiūros procedūrą;
+10) veiklos tęstinumo procesų aprašymą, jame aiškiai nurodydamas ypatingos svarbos operacijas, veiksmingą informacinių ir ryšių technologijų veiklos tęstinumo politiką, planus bei informacinių ir ryšių technologijų reagavimo ir veiklos atkūrimo planus ir reguliaraus tokių planų adekvatumo ir efektyvumo testavimo ir peržiūros procedūrą pagal Reglamentą (ES) 2022/2554;
+Straipsnio punkto pakeitimai:
+[Nr. XV-305](../../pakeitimai/2025/XV-305.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11974
 
 11) principų ir sąvokų, taikomų renkant veiklos rezultatų, operacijų ir sukčiavimų statistinius duomenis, aprašymą;
 
@@ -236,7 +244,9 @@ Straipsnio punkto pakeitimai:
 
 16) filialo vadovo (vadovų) tapatybės duomenis (asmens vardą, pavardę, asmens kodą (jeigu asmens kodo neturi, – gimimo datą ir vietą), jeigu numatoma šio įstatymo nustatyta tvarka leisti elektroninius pinigus ir (arba) teikti mokėjimo paslaugas kitoje valstybėje narėje įsteigus filialą;
 
-17) auditą atliekančios (atliksiančios) audito įmonės ar atestuoto auditoriaus (toliau – auditorius), kuris audito veikla verčiasi savarankiškai (toliau, kai šiame įstatyme kalbama apie audito įmonę ir auditorių, kuris audito veikla verčiasi savarankiškai, kartu – audito įmonė), atitinkančių Finansų įstaigų įstatyme ir Lietuvos Respublikos finansinių ataskaitų audito įstatyme nustatytus reikalavimus, duomenis;
+17) auditą atliekančios (atliksiančios) audito įmonės ar atestuoto auditoriaus (toliau – auditorius), kuris audito veikla verčiasi savarankiškai, (toliau, kai šiame įstatyme kalbama apie audito įmonę ir auditorių, kuris audito veikla verčiasi savarankiškai, kartu – audito įmonė), atitinkančių Finansų įstaigų įstatyme ir Lietuvos Respublikos finansinių ataskaitų audito ir kitų užtikrinimo paslaugų įstatyme nustatytus reikalavimus, duomenis;
+Straipsnio punkto pakeitimai:
+[Nr. XV-305](../../pakeitimai/2025/XV-305.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11974
 
 18) dokumentus ir duomenis, kuriais patvirtinama atitiktis Mokėjimo įstaigų įstatymo 20 straipsnyje nustatytiems reikalavimams ir pagrindžiamas profesinės civilinės atsakomybės draudimo arba kitos lygiavertės atsakomybės užtikrinimo priemonės sumos dydis, jeigu ketinama teikti mokėjimo inicijavimo ir (arba) sąskaitos informacijos paslaugą;
 
@@ -610,7 +620,9 @@ KITI ELEKTRONINIŲ PINIGŲ ĮSTAIGAI KELIAMI REIKALAVIMAI
 
 1. Elektroninių pinigų įstaiga, ketinanti perduoti elektroninių pinigų leidimo veiklos funkcijų, be kurių neįmanoma leisti elektroninių pinigų ir kurios padeda leisti elektroninius pinigus, vykdymą kitam asmeniui, apie tai ne vėliau kaip prieš vieną mėnesį privalo pranešti priežiūros institucijai.
 
-2. Svarbios elektroninių pinigų leidimo veiklos funkcijos, įskaitant funkcijas, susijusias su informacinių technologijų sistemomis, negali būti perduotos kitam asmeniui, jeigu jas perdavus iš esmės pablogėtų elektroninių pinigų įstaigos vidaus kontrolės kokybė ir priežiūros institucijos galimybė stebėti, ar elektroninių pinigų įstaiga laikosi visų šio įstatymo nustatytų ir (ar) kitų jos veiklai taikomų priežiūros institucijos teisės aktų reikalavimų. Šiame įstatyme nurodytos svarbios veiklos funkcijos – tai funkcijos, dėl kurių nevykdymo ar netinkamo vykdymo elektroninių pinigų įstaiga nebeatitiktų nustatytų licencijos išdavimo reikalavimų ar kitų šio įstatymo ir (ar) elektroninių pinigų įstaigos veiklai taikomų priežiūros institucijos teisės aktų reikalavimų arba būtų pakenkta elektroninių pinigų įstaigos veiklos stabilumui ir patikimumui, jos vykdomos elektroninių pinigų leidimo veiklos tęstinumui.
+2. Svarbios elektroninių pinigų leidimo veiklos funkcijos, įskaitant funkcijas, susijusias su informacinių ir ryšių technologijų sistemomis, negali būti perduotos kitam asmeniui, jeigu jas perdavus iš esmės pablogėtų elektroninių pinigų įstaigos vidaus kontrolės kokybė ir priežiūros institucijos galimybė stebėti, ar elektroninių pinigų įstaiga laikosi visų šio įstatymo nustatytų ir (ar) kitų jos veiklai taikomų priežiūros institucijos teisės aktų reikalavimų. Šiame įstatyme nurodytos svarbios veiklos funkcijos – tai funkcijos, dėl kurių nevykdymo ar netinkamo vykdymo elektroninių pinigų įstaiga nebeatitiktų nustatytų licencijos išdavimo reikalavimų ar kitų šio įstatymo ir (ar) elektroninių pinigų įstaigos veiklai taikomų priežiūros institucijos teisės aktų reikalavimų arba būtų pakenkta elektroninių pinigų įstaigos veiklos stabilumui ir patikimumui, jos vykdomos elektroninių pinigų leidimo veiklos tęstinumui.
+Straipsnio dalies pakeitimai:
+[Nr. XV-305](../../pakeitimai/2025/XV-305.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11974
 
 3. Elektroninių pinigų įstaiga, perduodama svarbias elektroninių pinigų leidimo veiklos funkcijas kitam asmeniui, turi laikytis šių reikalavimų:
 
@@ -651,7 +663,9 @@ Papildyta straipsniu:
 
 28 straipsnis. Elektroninių pinigų įstaigos apskaita, finansinės ir kitos ataskaitos ir auditas
 
-1. Elektroninių pinigų įstaiga privalo tvarkyti buhalterinę apskaitą vadovaudamasi Lietuvos Respublikos buhalterinės apskaitos įstatymu.
+1. Elektroninių pinigų įstaiga privalo tvarkyti finansinę apskaitą vadovaudamasi Finansinės apskaitos įstatymu.
+Straipsnio dalies pakeitimai:
+[Nr. XV-305](../../pakeitimai/2025/XV-305.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11974
 
 2. Elektroninių pinigų įstaiga turi rengti tarpinių finansinių ataskaitų ir metinių finansinių ataskaitų rinkinius. Elektroninių pinigų įstaigos finansiniai metai sutampa su kalendoriniais metais.
 
@@ -659,7 +673,9 @@ Papildyta straipsniu:
 
 4. Elektroninių pinigų įstaiga, kuriai yra privalomas finansinių ataskaitų auditas, kartu su audituotomis finansinėmis ataskaitomis priežiūros institucijai turi pateikti ir finansinių ataskaitų audito ataskaitą, kurioje turi būti atskleista atskira apskaitos informacija apie elektroninių pinigų leidimo, mokėjimo paslaugų teikimo ir kitos vykdomos veiklos atskyrimo teisingumą ir pastebėjimai dėl elektroninių pinigų įstaigos taikomų vidaus kontrolės procedūrų, užtikrinančių šio įstatymo 25 straipsnyje nustatytų elektroninių pinigų turėtojų ir mokėjimo paslaugų vartotojų, jeigu elektroninių pinigų įstaiga teikia mokėjimo paslaugas, nesusijusias su elektroninių pinigų leidimu, lėšų apsaugos reikalavimų vykdymą.
 
-5. Reikalavimai, taikomi elektroninių pinigų įstaigos finansinių ataskaitų rinkinio audito atlikimui, auditoriui ir audito įmonei, jų pareigos ir atsakomybė nustatyti Finansų įstaigų įstatyme, Akcinių bendrovių įstatyme ir Finansinių ataskaitų audito įstatyme.
+5. Reikalavimai, taikomi elektroninių pinigų įstaigos finansinių ataskaitų rinkinio audito atlikimui, auditoriui ir audito įmonei, jų pareigos ir atsakomybė nustatyti Finansų įstaigų įstatyme, Akcinių bendrovių įstatyme ir Finansinių ataskaitų audito ir kitų užtikrinimo paslaugų įstatyme.
+Straipsnio dalies pakeitimai:
+[Nr. XV-305](../../pakeitimai/2025/XV-305.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11974
 
 6. Elektroninių pinigų įstaiga, kuri yra finansų įmonė, privalo užtikrinti, kad būtų vykdomos vidaus audito funkcijos. Elektroninių pinigų įstaiga gali pavesti šias funkcijas atlikti kitam asmeniui. Vidaus audito funkcijų perdavimui netaikomos šio įstatymo 26 straipsnio nuostatos. Detalius vidaus audito funkcijų vykdymo reikalavimus nustato priežiūros institucija.
 Straipsnio dalies pakeitimai:
@@ -877,6 +893,10 @@ Straipsnio dalies naikinimas:
 
 7) trukdoma priežiūros institucijai arba jos įgaliotiems asmenims atlikti patikrinimus;
 
+71) pažeidžiami Reglamente (ES) 2022/2554 nustatyti reikalavimai;
+Papildyta straipsnio punktu:
+[Nr. XV-305](../../pakeitimai/2025/XV-305.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11974
+
 8) padaromi kiti šio įstatymo arba kitų teisės aktų, kurių laikymosi priežiūra priskirta priežiūros institucijos kompetencijai, pažeidimai arba yra grėsmė, kad dėl elektroninių pinigų įstaigos ar užsienio valstybės elektroninių pinigų įstaigos filialo veiklos arba dėl finansinės būklės būtų pažeisti visuomenės, mokėjimo paslaugų vartotojų ir (arba) elektroninių pinigų turėtojų interesai arba sutriktų Lietuvos Respublikos elektroninių pinigų įstaigų sistemos funkcionavimas.
 
 2. Poveikio priemonių taikymo tvarką nustato Lietuvos banko įstatymas.
@@ -1026,6 +1046,10 @@ priedas
 
 2. 2015 m. lapkričio 25 d. Europos Parlamento ir Tarybos direktyva (ES) 2015/2366 dėl mokėjimo paslaugų vidaus rinkoje, kuria iš dalies keičiamos direktyvos 2002/65/EB, 2009/110/EB ir 2013/36/ES bei Reglamentas (ES) Nr. 1093/2010 ir panaikinama Direktyva 2007/64/EB, su paskutiniais pakeitimais, padarytais 2024 m. kovo 13 d. Europos Parlamento ir Tarybos reglamentu (ES) 2024/886.
 
+3. 2022 m. gruodžio 14 d. Europos Parlamento ir Tarybos reglamentas (ES) 2022/2554 dėl skaitmeninės veiklos atsparumo finansų sektoriuje, kuriuo iš dalies keičiami reglamentai (EB) Nr. 1060/2009, (ES) Nr. 648/2012, (ES) Nr. 600/2014, (ES) Nr. 909/2014 ir (ES) 2016/1011.
+Papildyta straipsnio dalimi:
+[Nr. XV-305](../../pakeitimai/2025/XV-305.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11974
+
 ___________________
 
 Priedo pakeitimai:
@@ -1087,3 +1111,8 @@ Lietuvos Respublikos elektroninių pinigų ir elektroninių pinigų įstaigų į
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-3096](../../pakeitimai/2024/XIV-3096.md), 2024-11-12, paskelbta TAR 2024-11-19, i. k. 2024-20117
 Lietuvos Respublikos elektroninių pinigų ir elektroninių pinigų įstaigų įstatymo Nr. XI-1868 11, 25 straipsnių ir priedo pakeitimo ir Įstatymo papildymo 27-1 straipsniu įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-305](../../pakeitimai/2025/XV-305.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11974
+Lietuvos Respublikos elektroninių pinigų ir elektroninių pinigų įstaigų įstatymo Nr. XI-1868 2, 13, 26, 28, 40 straipsnių ir priedo pakeitimo įstatymas
