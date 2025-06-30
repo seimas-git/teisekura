@@ -218,6 +218,10 @@ Straipsnio punkto pakeitimai:
 
 3) tvirtina civilinių mobilizacijos institucijų mobilizacijos planų sudarymo metodines rekomendacijas;
 
+31) tvirtina tipinį civilinės mobilizacijos institucijos valstybės tarnautojo, atsakingo už šio įstatymo 10 straipsnio 1 dalyje nustatytų funkcijų atlikimo organizavimą, koordinavimą ir kontrolę, pareigybės aprašymą;
+Papildyta straipsnio punktu:
+[Nr. XV-272](../../pakeitimai/2025/XV-272.md), 2025-06-12, paskelbta TAR 2025-06-18, i. k. 2025-11026
+
 4) atlieka kitas šiame įstatyme ir kituose teisės aktuose nustatytas mobilizacijos ir priimančiosios šalies paramos administravimo funkcijas.
 
 9 straipsnis. Lietuvos kariuomenės įgaliojimai ir teisės mobilizacijos ir priimančiosios šalies paramos srityje
@@ -288,15 +292,15 @@ Straipsnio punkto pakeitimai:
 
 5) suderinęs su Institucija, dalyvaujančia formuojant mobilizacijos politiką (šis reikalavimas netaikomas Valstybės saugumo departamentui), tvirtina civilinės mobilizacijos institucijos mobilizacijos planą;
 
-6) priima į pareigas šio straipsnio 4 dalyje nustatytus specialiuosius reikalavimus atitinkančius valstybės tarnautojus, kurie pagal institucijos kompetenciją organizuotų, koordinuotų, kontroliuotų šio straipsnio 1 dalyje nustatytų funkcijų atlikimą;
+6) priima į pareigas šio straipsnio 4 dalyje nustatytą specialųjį reikalavimą atitinkančius valstybės tarnautojus, kurie pagal institucijos kompetenciją organizuotų, koordinuotų, kontroliuotų šio straipsnio 1 dalyje nustatytų funkcijų atlikimą;
+Straipsnio punkto pakeitimai:
+[Nr. XV-272](../../pakeitimai/2025/XV-272.md), 2025-06-12, paskelbta TAR 2025-06-18, i. k. 2025-11026
 
 7) atlieka kitas šiame įstatyme ir kituose teisės aktuose nustatytas mobilizacijos, demobilizacijos ir priimančiosios šalies paramos funkcijas.
 
-4. Asmenys, priimami į pareigas šio straipsnio 3 dalies 6 punkte nustatytoms funkcijoms atlikti, turi:
-
-1) atitikti reikalavimus, būtinus išduodant leidimą dirbti ar susipažinti su įslaptinta informacija, žymima ne žemesne slaptumo žyma negu „Slaptai“, ir dėl jų turi būti gauta kompetentingos institucijos išvada, kad jiems gali būti išduotas leidimas dirbti ar susipažinti su įslaptinta informacija;
-
-2) mokėti anglų kalbą ne žemesniu kaip B2 lygiu, kuris nustatomas vadovaujantis 2018 m. balandžio 18 d. Europos Parlamento ir Tarybos sprendimu (ES) 2018/646 dėl bendros geresnių paslaugų, susijusių su įgūdžiais ir kvalifikacijomis, teikimo sistemos („Europass“), kuriuo panaikinamas sprendimas Nr. 2241/2004/EB.
+4. Asmenys priimami į valstybės tarnautojo pareigas šio straipsnio 3 dalies 6 punkte nustatytoms funkcijoms atlikti, kai teisės aktų nustatyta tvarka priimamas sprendimas, kad šiems asmenims gali būti išduotas leidimas dirbti ar susipažinti su įslaptinta informacija, žymima ne žemesne slaptumo žyma negu „Slaptai“.
+Straipsnio dalies pakeitimai:
+[Nr. XV-272](../../pakeitimai/2025/XV-272.md), 2025-06-12, paskelbta TAR 2025-06-18, i. k. 2025-11026
 
 11 straipsnis. Civilinei mobilizacijos institucijai pavaldaus subjekto įgaliojimai ir teisės mobilizacijos ir priimančiosios šalies paramos srityje
 
@@ -381,7 +385,9 @@ PASIRENGIMAS MOBILIZACIJAI IR PRIIMANČIOSIOS ŠALIES PARAMAI TEIKTI
 
 2. Į civilinio mobilizacinio personalo rezervą įrašomi Lietuvos Respublikos piliečiai, paskirti (priimti) į ministro, viceministro, ministerijos kanclerio, savivaldybės administracijos direktoriaus, kitas mobilizacijos sistemos subjektų vadovų pareigas, išskyrus Lietuvos kariuomenės vado pareigas, deleguoti į Valstybės mobilizacijos operacijų centrą ir civilinių mobilizacijos institucijų mobilizacijos valdymo grupes, taip pat civilinės mobilizacijos institucijos vadovo sprendimu – kiti civilinėje mobilizacijos institucijoje dirbantys ar tarnaujantys Lietuvos Respublikos piliečiai, kurių atliekamos funkcijos būtinos civilinės mobilizacijos institucijos mobilizacijos plane numatytiems veiksmams ir (ar) priemonėms įgyvendinti, į civilinės mobilizacijos institucijos mobilizacijos planą įtraukto civilinei mobilizacijos institucijai pavaldaus subjekto vadovo sprendimu – kiti civilinei mobilizacijos institucijai pavaldžiame subjekte dirbantys ar tarnaujantys Lietuvos Respublikos piliečiai, kurių atliekamos funkcijos būtinos civilinės mobilizacijos institucijos mobilizacijos plane numatytiems veiksmams ir (ar) priemonėms įgyvendinti, ar mobilizacinio ūkio subjekto vadovo sprendimu – kiti mobilizaciniame ūkio subjekte dirbantys Lietuvos Respublikos piliečiai, kurių atliekamos funkcijos būtinos mobilizacinio ūkio subjekto sudarytoje mobilizacinio užsakymo ir (ar) priimančiosios šalies paramos teikimo sutartyje nustatytiems mobilizacijos metu vykdytiniems įsipareigojimams užtikrinti.
 
-3. Į civilinio mobilizacinio personalo rezervą įrašomi asmenys su savo funkcijomis, atliekamomis mobilizacijos metu ir (ar) teikiant priimančiosios šalies paramą, supažindinami pasirašytinai.
+3. Į civilinio mobilizacinio personalo rezervą įrašomi asmenys su savo funkcijomis, atliekamomis mobilizacijos metu ir (ar) teikiant priimančiosios šalies paramą, supažindinami pasirašytinai. Į civilinio mobilizacinio personalo rezervą įrašyto asmens atsisakymas susipažinti su šiomis funkcijomis neatleidžia jo nuo pareigos mobilizacijos metu ir (ar) teikiant priimančiosios šalies paramą atlikti šias funkcijas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-272](../../pakeitimai/2025/XV-272.md), 2025-06-12, paskelbta TAR 2025-06-18, i. k. 2025-11026
 
 4. Iš civilinio mobilizacinio personalo rezervo asmenys išbraukiami, kai jie:
 
@@ -723,3 +729,8 @@ Lietuvos Respublikos mobilizacijos ir priimančiosios šalies paramos įstatymo 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2947](../../pakeitimai/2024/XIV-2947.md), 2024-07-18, paskelbta TAR 2024-07-25, i. k. 2024-13612
 Lietuvos Respublikos mobilizacijos ir priimančiosios šalies paramos įstatymo Nr. I-1623 2, 10, 11, 12, 14, 17, 18, 20, 26 straipsnių pakeitimo ir Įstatymo papildymo 17-1, 18-1 straipsniais įstatymas
+
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-272](../../pakeitimai/2025/XV-272.md), 2025-06-12, paskelbta TAR 2025-06-18, i. k. 2025-11026
+Lietuvos Respublikos mobilizacijos ir priimančiosios šalies paramos įstatymo Nr. I-1623 8, 10 ir 14 straipsnių pakeitimo įstatymas
