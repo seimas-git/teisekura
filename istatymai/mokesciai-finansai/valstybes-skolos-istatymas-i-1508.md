@@ -12,7 +12,10 @@ Vilnius
 
 1 straipsnis. Įstatymo paskirtis
 
-Šis įstatymas nustato Lietuvos Respublikos Vyriausybės skolinimąsi valstybės vardu, valstybės vardu skolinantis prisiimtų įsipareigojimų valdymą, kitų centrinės valdžios sektoriaus subjektų (išskyrus Vyriausybę) skolinimąsi, valstybės garantijų teikimą, taip pat santykius, susijusius su valstybės reikalavimo teise į valstybės skolininkus ir valstybės garantuojamus skolininkus.
+Šis įstatymas nustato Lietuvos Respublikos Vyriausybės skolinimąsi valstybės vardu, valstybės vardu skolinantis prisiimtų įsipareigojimų valdymą, kitų centrinės valdžios sektoriaus subjektų skolinimąsi, valstybės garantijų teikimą, taip pat santykius, susijusius su valstybės reikalavimo teise į valstybės skolininkus ir valstybės garantuojamus skolininkus.
+
+Straipsnio pakeitimai:
+[Nr. XV-267](../../pakeitimai/2025/XV-267.md), 2025-06-12, paskelbta TAR 2025-06-19, i. k. 2025-11114
 
 2 straipsnis. Pagrindinės šio įstatymo sąvokos
 
@@ -74,17 +77,23 @@ Vilnius
 
 29. Vyriausybės vertybiniai popieriai – vidaus ar užsienio rinkose Vyriausybės valstybės vardu išleidžiami vertybiniai popieriai, kuriais patvirtinama jų turėtojų teisė nustatytais terminais gauti jų nominaliąją vertę atitinkančią sumą, palūkanas ar kitą ekvivalentą.
 
-30. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos finansinių ataskaitų audito ir kitų užtikrinimo paslaugų įstatyme, Lietuvos Respublikos biudžeto sandaros įstatyme, Lietuvos Respublikos civiliniame kodekse, Lietuvos Respublikos draudimo įstatyme, Lietuvos Respublikos turizmo įstatyme, Lietuvos Respublikos juridinių asmenų nemokumo įstatyme, Lietuvos Respublikos viešojo sektoriaus atskaitomybės įstatyme, Lietuvos Respublikos nepaprastosios padėties įstatyme, Lietuvos Respublikos krizių valdymo ir civilinės saugos įstatyme, Lietuvos Respublikos gynybos ir saugumo pramonės įstatyme, Lietuvos Respublikos nacionalinio plėtros banko įstatyme, Lietuvos Respublikos vystomojo bendradarbiavimo ir humanitarinės pagalbos įstatyme.
+30. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos biudžeto sandaros įstatyme, Lietuvos Respublikos civiliniame kodekse, Lietuvos Respublikos draudimo įstatyme, Lietuvos Respublikos finansinių ataskaitų audito ir kitų užtikrinimo paslaugų įstatyme, Lietuvos Respublikos gynybos ir saugumo pramonės įstatyme, Lietuvos Respublikos juridinių asmenų nemokumo įstatyme, Lietuvos Respublikos krizių valdymo ir civilinės saugos įstatyme, Lietuvos Respublikos mokslo ir studijų įstatyme, Lietuvos Respublikos nacionalinio plėtros banko įstatyme, Lietuvos Respublikos nepaprastosios padėties įstatyme, Lietuvos Respublikos profesinio mokymo įstatyme, Lietuvos Respublikos turizmo įstatyme, Lietuvos Respublikos valstybės iždo įstatyme, Lietuvos Respublikos viešojo sektoriaus atskaitomybės įstatyme, Lietuvos Respublikos vystomojo bendradarbiavimo ir humanitarinės pagalbos įstatyme.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-3097](../../pakeitimai/2024/XIV-2773.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20356
+[Nr. XV-267](../../pakeitimai/2025/XV-267.md), 2025-06-12, paskelbta TAR 2025-06-19, i. k. 2025-11114
 
 3 straipsnis. Vyriausybės skolinimosi valstybės vardu, valstybės garantijų teikimo ir kitų centrinės valdžios sektoriaus subjektų skolinimosi pagrindinės nuostatos
 
-1. Sprendimą dėl grynojo skolinių įsipareigojimų pokyčio, valstybės garantijų limitų ir centrinės valdžios sektoriaus subjektų (išskyrus Vyriausybę ir Lietuvos Respublikos indėlių ir įsipareigojimų investuotojams draudimo įstatyme nurodytą draudimo įmonę), turinčių teisių skolintis, (toliau – centrinės valdžios sektoriaus subjektas) bendro skolinimosi limito Vyriausybės siūlymu priima Lietuvos Respublikos Seimas, priimdamas Lietuvos Respublikos tam tikrų metų biudžeto patvirtinimo įstatymą. Nustatant tam tikrų metų grynojo skolinių įsipareigojimų pokyčio ir valstybės garantijų limitus, neįtraukiama:
+1. Sprendimą dėl grynojo skolinių įsipareigojimų pokyčio, valstybės garantijų limitų ir centrinės valdžios sektoriaus subjektų (išskyrus Vyriausybę, valstybines aukštąsias mokyklas, valstybines profesinio mokymo įstaigas ir Lietuvos Respublikos indėlių ir įsipareigojimų investuotojams draudimo įstatyme nurodytą draudimo įmonę), turinčių teisių skolintis, (toliau – centrinės valdžios sektoriaus subjektas) bendro skolinimosi limito Vyriausybės siūlymu priima Lietuvos Respublikos Seimas, priimdamas Lietuvos Respublikos tam tikrų metų biudžeto patvirtinimo įstatymą. Nustatant tam tikrų metų grynojo skolinių įsipareigojimų pokyčio, valstybės garantijų limitus ir centrinės valdžios sektoriaus subjektų bendrą skolinimosi limitą, neįtraukiama:
 
-1) į grynojo skolinių įsipareigojimų pokyčio limitą – Vyriausybės pasiskolintų lėšų suma, skirta perskolinamoms paskoloms, naudojamoms Lietuvos Respublikos indėlių ir įsipareigojimų investuotojams draudimo įstatyme nustatytų indėlių ir (ar) įsipareigojimų investuotojams draudimo išmokų mokėjimui finansuoti, teikti;
+1) į grynojo skolinių įsipareigojimų pokyčio limitą – Vyriausybės pasiskolintų lėšų suma, skirta perskolinamoms paskoloms, naudojamoms Indėlių ir įsipareigojimų investuotojams draudimo įstatyme nustatytų indėlių ir (ar) įsipareigojimų investuotojams draudimo išmokų mokėjimui finansuoti, teikti, ir trumpalaikiai įsipareigojimai Valstybės iždo įstatymo 1 straipsnio 2 dalyje nurodytoms įstaigoms už jų sukauptas lėšas įstaigos tvarkomoje sąskaitoje;
 
-2) į valstybės garantijų limitą – valstybės garantijų tarptautinėms finansų institucijoms suma.
+2) į valstybės garantijų limitą – valstybės garantijų tarptautinėms finansų institucijoms suma;
+
+3) į centrinės valdžios sektoriaus subjektų bendrą skolinimosi limitą – skoliniai įsipareigojimai, kurie prisiimami ir įvykdomi tais pačiais biudžetiniais metais ir (arba) skirti ankstesniems skoliniams įsipareigojimams refinansuoti.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-267](../../pakeitimai/2025/XV-267.md), 2025-06-12, paskelbta TAR 2025-06-19, i. k. 2025-11114
 
 2. Vyriausybės vertybinius popierius leidžia, paskolas valstybės vardu ima, valstybės garantijas teikia ir įsipareigojimus pagal kitus įsipareigojamuosius skolos dokumentus prisiima Vyriausybė, laikydamasi Lietuvos Respublikos tam tikrų metų biudžeto patvirtinimo įstatyme nustatytų limitų, šio įstatymo 5 ir 6 straipsniuose nustatyta tvarka.
 
@@ -210,21 +219,22 @@ Papildyta straipsnio punktu:
 
 2. Vyriausybė valstybės vardu gali teikti valstybės garantiją dėl:
 
-1) paskolų, naudojamų investicijų projektams finansuoti;
+1) paskolų ar ne nuosavybės vertybinių popierių, naudojamų investicijų projektams finansuoti;
 
-2) paskolų, naudojamų Lietuvos Respublikos finansinio tvarumo įstatyme nustatytiems tikslams įgyvendinti;
+2) paskolų ar ne nuosavybės vertybinių popierių, naudojamų Lietuvos Respublikos finansinio tvarumo įstatyme nustatytiems tikslams įgyvendinti;
 
 3) Mokslo ir studijų įstatyme nurodytų valstybės remiamų paskolų. Asmenims, gavusiems šiame punkte nurodytas paskolas, šio įstatymo 8 straipsnio nuostatos netaikomos;
 
-4) Lietuvos Respublikos juridinio asmens ar Lietuvos Respublikoje įsteigto Europos ekonominės erdvės valstybės narės įmonės filialo imamų paskolų, kai tokios paskolos imamos perskolinamai paskolai arba valstybės garantuojamai paskolai refinansuoti;
+4) Lietuvos Respublikos juridinio asmens ar Lietuvos Respublikoje įsteigto Europos ekonominės erdvės valstybės narės įmonės filialo imamų paskolų ar ne nuosavybės vertybinių popierių, kai tokios paskolos imamos ar ne nuosavybės vertybiniai popieriai išleidžiami perskolinamai paskolai arba valstybės garantuojamai paskolai refinansuoti ar valstybės garantuojamiems ne nuosavybės vertybiniams popieriams išpirkti;
 
-5) paskolų, naudojamų Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatyme nurodytų nacionaliniam saugumui užtikrinti svarbių įmonių apyvartinėms lėšoms papildyti, kai šios lėšos naudojamos strateginiams Lietuvos Respublikos tikslams pasiekti;
+5) paskolų ar ne nuosavybės vertybinių popierių, naudojamų Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatyme nurodytų nacionaliniam saugumui užtikrinti svarbių įmonių apyvartinėms lėšoms papildyti, kai šios lėšos naudojamos strateginiams Lietuvos Respublikos tikslams pasiekti;
 
-6) paskolų ir ne nuosavybės vertybinių popierių, naudojamų ekstremaliųjų situacijų paveiktos ekonomikos skatinimo tikslams įgyvendinti ir verslo finansiniam likvidumui didinti;
+6) paskolų ar ne nuosavybės vertybinių popierių, naudojamų ekstremaliųjų situacijų paveiktos ekonomikos skatinimo tikslams įgyvendinti ir verslo finansiniam likvidumui didinti;
 
 7) paskolų ar ne nuosavybės vertybinių popierių, kurių lėšos skiriamos investicijoms į Lietuvos Respublikoje kuriamą gynybos ir saugumo pramonę.
-Papildyta straipsnio punktu:
-[Nr. XIV-3097](../../pakeitimai/2024/XIV-2773.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20356
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-267](../../pakeitimai/2025/XV-267.md), 2025-06-12, paskelbta TAR 2025-06-19, i. k. 2025-11114
 
 3. Vyriausybė valstybės vardu gali teikti valstybės garantiją tarptautinei finansų institucijai pagal Europos Sąjungos teisės aktus, Europos Sąjungos institucijų, įstaigų ar agentūrų sprendimus ir (arba) su tuo susijusias sutartis ar susitarimus, Lietuvos Respublikos tarptautines sutartis ar šių sutarčių pagrindu su tarptautine finansų institucija pasirašytus susitarimus.
 
@@ -272,9 +282,13 @@ Papildyta straipsnio punktu:
 
 6 straipsnis. Valstybės garantijos
 
-1. Sprendimą suteikti valstybės garantiją dėl didesnės kaip 12 mln. eurų arba ekvivalentu kita valiuta paskolos, išskyrus šio straipsnio 2 dalyje nurodytus atvejus, Vyriausybės siūlymu priima Seimas.
+1. Sprendimą suteikti valstybės garantiją dėl didesnės kaip 100 mln. eurų arba ekvivalentu kita valiuta paskolos ar ne nuosavybės vertybinių popierių, išskyrus šio straipsnio 2 dalyje nurodytus atvejus, Vyriausybės siūlymu priima Seimas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-267](../../pakeitimai/2025/XV-267.md), 2025-06-12, paskelbta TAR 2025-06-19, i. k. 2025-11114
 
-2. Sprendimą suteikti valstybės garantiją dėl ne didesnės kaip 12 mln. eurų arba ekvivalentu kita valiuta paskolos, sprendimą suteikti valstybės garantiją dėl paskolos arba ne nuosavybės vertybinių popierių (valstybės garantuojamų ne nuosavybės vertybinių popierių), naudojamų ekstremaliųjų situacijų paveiktos ekonomikos skatinimo tikslams įgyvendinti ir verslo finansiniam likvidumui didinti, ir sprendimą suteikti valstybės garantiją tarptautinei finansų institucijai priima Vyriausybė, neviršydama Lietuvos Respublikos tam tikrų metų biudžeto patvirtinimo įstatyme nustatyto valstybės garantijų limito ir vadovaudamasi Europos Sąjungos teisės aktais, Europos Sąjungos institucijų, įstaigų ar agentūrų sprendimais ir (arba) susijusiomis sutartimis ar susitarimais, Lietuvos Respublikos tarptautinėmis sutartimis ar šių sutarčių pagrindu pasirašytais susitarimais arba kitais įstatymais.
+2. Sprendimą suteikti valstybės garantiją dėl ne didesnės kaip 100 mln. eurų arba ekvivalentu kita valiuta paskolos ar ne nuosavybės vertybinių popierių, sprendimą suteikti valstybės garantiją dėl paskolų ar ne nuosavybės vertybinių popierių (valstybės garantuojamų ne nuosavybės vertybinių popierių), kurie naudojami ekstremaliųjų situacijų paveiktos ekonomikos skatinimo tikslams įgyvendinti ir verslo finansiniam likvidumui didinti arba kurių lėšos skiriamos investicijoms į Lietuvos Respublikoje kuriamą gynybos ir saugumo pramonę, ir sprendimą suteikti valstybės garantiją tarptautinei finansų institucijai priima Vyriausybė, neviršydama Lietuvos Respublikos tam tikrų metų biudžeto patvirtinimo įstatyme nustatyto valstybės garantijų limito ir vadovaudamasi Europos Sąjungos teisės aktais, Europos Sąjungos institucijų, įstaigų ar agentūrų sprendimais ir (arba) susijusiomis sutartimis ar susitarimais, Lietuvos Respublikos tarptautinėmis sutartimis ar šių sutarčių pagrindu pasirašytais susitarimais arba kitais įstatymais.
+Straipsnio dalies pakeitimai:
+[Nr. XV-267](../../pakeitimai/2025/XV-267.md), 2025-06-12, paskelbta TAR 2025-06-19, i. k. 2025-11114
 
 3. Valstybės garantiją, valstybės garantiją tarptautinei finansų institucijai ir Europos Sąjungos teisės aktų, Europos Sąjungos institucijų, įstaigų ar agentūrų sprendimų ir (arba) susijusių sutarčių ar susitarimų arba Lietuvos Respublikos tarptautinės sutarties pagrindu parengtą susitarimą pasirašo finansų ministras, o kreditoriaus pageidavimu teikiamą teisinę išvadą dėl suteiktos garantijos pasirašo teisingumo ministras arba jo įgaliotas asmuo.
 
@@ -553,3 +567,8 @@ Lietuvos Respublikos valstybės skolos įstatymo Nr. I-1508 3 ir 4 straipsnių p
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-3097](../../pakeitimai/2024/XIV-2773.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20356
 Lietuvos Respublikos valstybės skolos įstatymo Nr. I-1508 2, 3, 4 ir 7 straipsnių pakeitimo įstatymas
+
+18.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-267](../../pakeitimai/2025/XV-267.md), 2025-06-12, paskelbta TAR 2025-06-19, i. k. 2025-11114
+Lietuvos Respublikos valstybės skolos įstatymo Nr. I-1508 1, 2, 3, 4 ir 6 straipsnių pakeitimo įstatymas
