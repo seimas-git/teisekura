@@ -90,9 +90,11 @@ Straipsnio dalies numeracijos pakeitimas:
 Papildyta straipsnio dalimi:
 [Nr. XIV-2375](../../pakeitimai/2023/XIV-2375.md), 2023-12-14, paskelbta TAR 2023-12-23, i. k. 2023-25329
 
-17. Startuolis – didelį ir inovacijomis grindžiamą verslo plėtros potencialą turinti labai maža ar maža įmonė, Juridinių asmenų registre registruota ne ilgiau kaip 5 metus.
+17. Startuolis – didelį ir inovacijomis grindžiamą verslo plėtros potencialą turinti labai maža ar maža įmonė, Juridinių asmenų registro informacinėje sistemoje registruota ne ilgiau kaip 5 metus arba, jeigu vykdo mokslinius tyrimus ir eksperimentinę plėtrą, – ne ilgiau kaip 10 metų.
 Papildyta straipsnio dalimi:
 [Nr. XIII-2212](../../pakeitimai/2019/XIII-2212.md), 2019-06-13, paskelbta TAR 2019-06-19, i. k. 2019-09827
+Straipsnio dalies pakeitimai:
+[Nr. XV-245](../../pakeitimai/2025/XV-245.md), 2025-06-05, paskelbta TAR 2025-06-16, i. k. 2025-10898
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-2375](../../pakeitimai/2023/XIV-2375.md), 2023-12-14, paskelbta TAR 2023-12-23, i. k. 2023-25329
 
@@ -192,7 +194,9 @@ Papildyta straipsnio dalimi:
 Papildyta straipsnio dalimi:
 [Nr. XIV-2375](../../pakeitimai/2023/XIV-2375.md), 2023-12-14, paskelbta TAR 2023-12-23, i. k. 2023-25329
 
-6. Įmonės gali deklaruoti esančios vidutinės, mažos ar labai mažos įmonės nuo jų įregistravimo Juridinių asmenų registre.
+6. Įmonės gali deklaruoti esančios vidutinės, mažos ar labai mažos įmonės nuo jų įregistravimo Juridinių asmenų registro informacinėje sistemoje.
+Straipsnio dalies pakeitimai:
+[Nr. XV-245](../../pakeitimai/2025/XV-245.md), 2025-06-05, paskelbta TAR 2025-06-16, i. k. 2025-10898
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-2375](../../pakeitimai/2023/XIV-2375.md), 2023-12-14, paskelbta TAR 2023-12-23, i. k. 2023-25329
 
@@ -212,7 +216,9 @@ Straipsnio dalies numeracijos pakeitimas:
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-2375](../../pakeitimai/2023/XIV-2375.md), 2023-12-14, paskelbta TAR 2023-12-23, i. k. 2023-25329
 
-11. Įmonės, turinčios patvirtintas trumpesnio kaip 12 mėnesių laikotarpio finansines ataskaitas ar kitus finansinius dokumentus, ir naujos įsteigtos įmonės, kurios metinės finansinės ataskaitos, metinės konsoliduotosios finansinės ataskaitos ar kiti finansiniai dokumentai dar nėra patvirtinti, šio straipsnio 1, 2 ir 3 dalyse nustatytų sąlygų atitiktis nustatoma pagal vidutinį metinį darbuotojų skaičių, finansinius duomenis (pasirinktinai – balanse nurodyto turto vertę arba metines pajamas) nuo įmonės įregistravimo Juridinių asmenų registre ir planuojamus finansinių metų duomenis.
+11. Įmonės, turinčios patvirtintas trumpesnio kaip 12 mėnesių laikotarpio finansines ataskaitas ar kitus finansinius dokumentus, ir naujos įsteigtos įmonės, kurios metinės finansinės ataskaitos, metinės konsoliduotosios finansinės ataskaitos ar kiti finansiniai dokumentai dar nėra patvirtinti, šio straipsnio 1, 2 ir 3 dalyse nustatytų sąlygų atitiktis nustatoma pagal vidutinį metinį darbuotojų skaičių, finansinius duomenis (pasirinktinai – balanse nurodyto turto vertę arba metines pajamas) nuo įmonės įregistravimo Juridinių asmenų registro informacinėje sistemoje ir planuojamus finansinių metų duomenis.
+Straipsnio dalies pakeitimai:
+[Nr. XV-245](../../pakeitimai/2025/XV-245.md), 2025-06-05, paskelbta TAR 2025-06-16, i. k. 2025-10898
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-2375](../../pakeitimai/2023/XIV-2375.md), 2023-12-14, paskelbta TAR 2023-12-23, i. k. 2023-25329
 
@@ -513,3 +519,8 @@ Lietuvos Respublikos smulkiojo ir vidutinio verslo plėtros įstatymo Nr. VIII-9
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2375](../../pakeitimai/2023/XIV-2375.md), 2023-12-14, paskelbta TAR 2023-12-23, i. k. 2023-25329
 Lietuvos Respublikos smulkiojo ir vidutinio verslo plėtros įstatymo Nr. VIII-935 2, 3 ir 4 straipsnių pakeitimo įstatymas
+
+14.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-245](../../pakeitimai/2025/XV-245.md), 2025-06-05, paskelbta TAR 2025-06-16, i. k. 2025-10898
+Lietuvos Respublikos smulkiojo ir vidutinio verslo plėtros įstatymo Nr. VIII-935 2 ir 3 straipsnių pakeitimo įstatymas
