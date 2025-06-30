@@ -1036,11 +1036,14 @@ Fiziniai ir juridiniai asmenys, pažeidę šį įstatymą, atsako Lietuvos Respu
 
 2. Laisvėje gyvenančių laukinių gyvūnų, nuosavybės teise priklausančių valstybei, padaryta žala atlyginama šiais atvejais:
 
-1) medžiojamųjų gyvūnų padaryta žala žemės, miško ir vandens telkinių sklypų savininkams, valdytojams ir naudotojams dėl žemės ūkio pasėlių, miško ir hidrotechnikos įrenginių pakenkimo bei vilkų padaryta žala ūkiniams gyvūnams atlyginama Medžioklės įstatymo nustatyta tvarka;
+1) medžiojamųjų gyvūnų padaryta žala žemės, miško ir vandens telkinių sklypų savininkams, valdytojams ir naudotojams dėl pasėlių, pievų, sumedėjusių sodo augalų, bitynų, miško, hidrotechninių ir melioracijos statinių pakenkimo bei vilkų, rudųjų lokių ar lūšių padaryta žala ūkiniams gyvūnams šių ūkinių gyvūnų savininkams ir laikytojams atlyginama Medžioklės įstatymo nustatyta tvarka;
 
 2) eismo įvykių metu padaryta žala atlyginama, jeigu įrodomi neteisėti valstybės veiksmai (neveikimas), kaltė ir priežastinis ryšys ir jeigu žala atsirado ne dėl nenugalimos jėgos, nukentėjusio asmens veiksmų arba kitų Lietuvos Respublikos civilinio kodekso 6.253 straipsnyje nurodytų veiksmų, ir išieškoma Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka;
 
-3) griežtai saugomų rūšių laukinių gyvūnų padarytą žalą žemės ūkio pasėliams, domestikuotiems gyvūnams, miškui, hidrotechnikos įrenginiams ar kitiems objektams, žemės, miško ir vandens telkinių sklypų savininkams, valdytojams ir naudotojams atlygina valstybė, jeigu neįrodoma, kad žala atsirado dėl nenugalimos jėgos, nukentėjusio asmens tyčios arba kitų Civilinio kodekso 6.253 straipsnyje nurodytų veiksmų.
+3) griežtai saugomų rūšių laukinių gyvūnų padarytą žalą pasėliams, pievoms, sumedėjusiems sodo augalams, bitynams, domestikuotiems ar ūkiniams gyvūnams, miškui, hidrotechniniams ir melioracijos statiniams ar kitiems objektams, žemės, miško ir vandens telkinių sklypų savininkams, valdytojams ir naudotojams atlygina valstybė, jeigu neįrodoma, kad žala atsirado dėl nenugalimos jėgos, nukentėjusio asmens tyčios arba kitų Civilinio kodekso 6.253 straipsnyje nurodytų veiksmų.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-396](../../pakeitimai/2025/XV-396.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12149
 
 3. Nelaisvėje laikytų ir į laisvę ištrūkusių invazinių ir svetimžemių gyvūnų rūšių, hibridų, taip pat natūraliai Lietuvoje paplitusių nelaisvėje laikytų ir į laisvę ištrūkusių laukinių gyvūnų, kai jie priklauso laukinės gyvūnijos išteklių naudotojui, padarytą žalą atlygina laukinės gyvūnijos išteklių naudotojas Civilinio kodekso nustatyta tvarka, jeigu neįrodoma, kad žala atsirado dėl nenugalimos jėgos, nukentėjusio asmens veiksmų arba kitų Civilinio kodekso 6.253 straipsnyje nurodytų veiksmų.
 
@@ -1054,11 +1057,15 @@ Fiziniai ir juridiniai asmenys, pažeidę šį įstatymą, atsako Lietuvos Respu
 
 6. Laukinių gyvūnų rūšims ir jų buveinėms padarytos žalos apskaičiavimo metodikoje nustatomi baziniai tarifai taikomi apskaičiuojant fizinių ir juridinių asmenų padarytą žalą, neteisėtais veiksmais sunaikinus ar sužalojus valstybei nuosavybės teise priklausančią Lietuvos Respublikos teritorijoje laisvėje gyvenančią laukinę gyvūniją ar jos buveines.
 
-7. Žemės, miško ir vandens telkinių sklypų savininkai, valdytojai ir naudotojai apie laisvėje gyvenančių griežtai saugomų rūšių laukinių gyvūnų, nuosavybės teise priklausančių valstybei, padarytą žalą privalo pranešti atitinkamai seniūnijai pagal žalos padarymo vietą ne vėliau kaip per 3 darbo dienas pastebėjus žalą, išsiųsdami rašytinį prašymą dėl griežtai saugomų rūšių laukinių gyvūnų, nuosavybės teise priklausančių valstybei, padarytos žalos įvertinimo. Seniūnas, gavęs rašytinį prašymą apie padarytą žalą, privalo tą pačią dieną šį faktą registruoti ir apie jį pateikti duomenis savivaldybės administracijos direktoriui.
+7. Žemės, miško ir vandens telkinių sklypų savininkai, valdytojai ir naudotojai apie laisvėje gyvenančių griežtai saugomų rūšių laukinių gyvūnų, nuosavybės teise priklausančių valstybei, padarytą žalą privalo pranešti atitinkamai seniūnijai pagal žalos padarymo vietą ne vėliau kaip per 3 darbo dienas pastebėję žalą, išsiųsdami per Biologinės įvairovės informacinę sistemą rašytinį prašymą dėl griežtai saugomų rūšių laukinių gyvūnų, nuosavybės teise priklausančių valstybei, padarytos žalos įvertinimo ir atlyginimo.
+Straipsnio dalies pakeitimai:
+[Nr. XV-396](../../pakeitimai/2025/XV-396.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12149
 
 8. Savivaldybės administracijos direktoriaus sudaryta nuostolių skaičiavimo komisija ne vėliau kaip per 7 darbo dienas nuo atitinkamo žemės, miško ar vandens telkinio sklypo savininko, valdytojo ar naudotojo prašymo gavimo seniūnijoje dienos, išskyrus atvejį, kai dėl žalos pobūdžio jos dydį įmanoma nustatyti tik praėjus daugiau negu 7 darbo dienoms (šiuo atveju pasirenkamas laikotarpis, kada žala geriausiai matoma ir įmanoma įvertinti), pagal Griežtai saugomų gyvūnų rūšių padarytos žalos apskaičiavimo metodiką privalo apskaičiuoti laisvėje gyvenančių griežtai saugomų rūšių laukinių gyvūnų padarytą žalą. Iškilus būtinybei, žalai apskaičiuoti savivaldybės administracijos direktoriaus sudarytoje nuostolių skaičiavimo komisijoje dalyvaujantys aplinkos apsaugos valstybinės kontrolės pareigūnai teikia šiai komisijai išvadas.
 
-9. Griežtai saugomų gyvūnų rūšių padarytos žalos apskaičiavimo metodikoje nustatoma, kaip apskaičiuojama griežtai saugomų rūšių laukinių gyvūnų, nuosavybės teise priklausančių valstybei, padarytos žalos žemės ūkio pasėliams, domestikuotiems gyvūnams ar gyvuliams, miškui, hidrotechnikos įrenginiams ar kitiems objektams, žemės, miško ir vandens telkinių sklypų savininkams, valdytojams ir naudotojams piniginė išraiška.
+9. Griežtai saugomų gyvūnų rūšių padarytos žalos apskaičiavimo metodikoje nustatoma, kaip apskaičiuojama griežtai saugomų rūšių laukinių gyvūnų, nuosavybės teise priklausančių valstybei, padarytos žalos pasėliams, pievoms, sumedėjusiems sodo augalams, bitynams, domestikuotiems ar ūkiniams gyvūnams, miškui, hidrotechniniams ir melioracijos statiniams ar kitiems objektams, žemės, miško ir vandens telkinių sklypų savininkams, valdytojams ir naudotojams piniginė išraiška.
+Straipsnio dalies pakeitimai:
+[Nr. XV-396](../../pakeitimai/2025/XV-396.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12149
 
 10. Savivaldybės administracijos direktoriaus sudaryta nuostolių skaičiavimo komisija ne vėliau kaip per 2 darbo dienas nuo laisvėje gyvenančių griežtai saugomų rūšių laukinių gyvūnų, nuosavybės teise priklausančių valstybei, padarytos žalos apskaičiavimo dienos informuoja žemės, miško ir vandens telkinių sklypų savininkus, valdytojus ir naudotojus apie apskaičiuotą laisvėje gyvenančių griežtai saugomų rūšių laukinių gyvūnų, nuosavybės teise priklausančių valstybei, padarytos žalos dydį.
 
@@ -1135,3 +1142,8 @@ Lietuvos Respublikos laukinės gyvūnijos įstatymo Nr. VIII-498 4 ir 18 straips
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2486](../../pakeitimai/2024/XIV-2172.md), 2024-03-14, paskelbta TAR 2024-03-21, i. k. 2024-05114
 Lietuvos Respublikos laukinės gyvūnijos įstatymo Nr. VIII-498 9 ir 14 straipsnių pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-396](../../pakeitimai/2025/XV-396.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12149
+Lietuvos Respublikos laukinės gyvūnijos įstatymo Nr. VIII-498 35 straipsnio pakeitimo įstatymas
