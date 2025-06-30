@@ -25,18 +25,16 @@ Straipsnio pakeitimai:
 
 4 straipsnis. Geležinkelių transporto kodekso taikymas
 
-1. Geležinkelių transporto kodeksas taikomas santykiams, atsirandantiems iš naudojimosi viešąja geležinkelių infrastruktūra, geležinkelių infrastruktūros valdymo, naudojimo ir disponavimo ja, geležinkelių paslaugų įrenginių valdymo, keleivių, bagažo ir (ar) krovinių vežimo Lietuvos Respublikos geležinkelių transportu, išskyrus šiame straipsnyje nustatytas išimtis. Kiti Lietuvos Respublikos įstatymai nurodytiems santykiams taikomi tiek, kiek šis Kodeksas nenustato kitaip.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-268](../pakeitimai/2016/XII-2488.md), 2017-03-30, paskelbta TAR 2017-04-07, i. k. 2017-05922
+1. Geležinkelių transporto kodeksas taikomas santykiams, atsirandantiems iš naudojimosi viešąja geležinkelių infrastruktūra ir geležinkelių paslaugų įrenginiais, geležinkelių infrastruktūros ir geležinkelių paslaugų įrenginių valdymo, naudojimo ir disponavimo jais, viešosios geležinkelių infrastruktūros priežiūros, keleivių, bagažo ir (ar) krovinių vežimo Lietuvos Respublikos geležinkelių tinkle, geležinkelių transporto rinkos priežiūros, išskyrus šiame straipsnyje nustatytas išimtis. Kiti Lietuvos Respublikos įstatymai nurodytiems santykiams taikomi tiek, kiek šis Kodeksas nenustato kitaip.
 
-2. Neteko galios nuo 2011-10-08.
-
-3. Geležinkelių transporto kodeksas netaikomas siauriesiems geležinkeliams (600 mm ir 750 mm pločio vėžė).
-
+2. Vadovaujantis Reglamento (ES) 2021/782 2 straipsnio 2 dalimi, Geležinkelių transporto kodeksas, išskyrus šio Kodekso 101, 19 straipsnius ir 33 straipsnio 2 dalį, netaikomas siauriesiems (750 mm pločio vėžės) geležinkeliams.
 Straipsnio pakeitimai:
 Nr. X-653, 2006-06-08, Žin., 2006, Nr. 72-2672 (2006-06-28)
 [Nr. XI-1596](../pakeitimai/2011/XI-1595.md), 2011-09-22, Žin., 2011, Nr. 121-5704 (2011-10-08)
 [Nr. XII-236](../pakeitimai/2013/XII-235.md), 2013-04-18, Žin., 2013, Nr. 46-2243 (2013-05-07)
+
+Straipsnio pakeitimai:
+[Nr. XV-389](../pakeitimai/2025/XV-389.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12142
 
 41 straipsnis. Atsakomybė už Geležinkelių transporto kodekso pažeidimus
 
@@ -69,7 +67,9 @@ BENDROSIOS NUOSTATOS
 
 1 straipsnis. Kodekso paskirtis
 
-1. Lietuvos Respublikos geležinkelių transporto kodeksas nustato geležinkelių transporto veiklos sąlygas, reikalavimus geležinkelių transporto darbuotojams ir reglamentuoja santykius, atsirandančius iš keleivių, bagažo ir (ar) krovinių vežimo Lietuvos Respublikos geležinkelių transportu.
+1. Lietuvos Respublikos geležinkelių transporto kodeksas nustato geležinkelių transporto veiklos sąlygas ir reglamentuoja santykius, atsirandančius iš naudojimosi viešąja geležinkelių infrastruktūra ir geležinkelių paslaugų įrenginiais, geležinkelių infrastruktūros ir geležinkelių paslaugų įrenginių valdymo, naudojimo ir disponavimo jais, viešosios geležinkelių infrastruktūros priežiūros, keleivių, bagažo ir (ar) krovinių vežimo geležinkelių transportu Lietuvos Respublikos geležinkelių tinkle, geležinkelių transporto rinkos priežiūros.
+Straipsnio dalies pakeitimai:
+[Nr. XV-390](../pakeitimai/2025/XV-389.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12144
 
 2. Šio Kodekso nuostatos suderintos su Europos Sąjungos teisės aktais, nurodytais šio Kodekso priede.
 
@@ -127,9 +127,10 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1858](../pakeitimai/2016/XII-2488.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00218
 
-13. Geležinkelių paslaugų įrenginys – įrenginys, įskaitant žemės sklypą, įrangą ir statinį, kuris visas arba iš dalies buvo specialiai paruoštas, kad būtų galima teikti vieną ar daugiau su geležinkelių transportu susijusių pagrindinių, papildomų ir (ar) pagalbinių paslaugų.
+13. Geležinkelių paslaugų įrenginys – objektas, įskaitant statinius ar jų dalis, įrangą, įrenginius, statinių ar jų dalių, įrenginių užimamą žemės sklypą, kuris visas arba iš dalies buvo specialiai paruoštas, kad būtų galima teikti vieną ar daugiau su geležinkelių transportu susijusių pagrindinių, papildomų ir (ar) pagalbinių paslaugų.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1858](../pakeitimai/2016/XII-2488.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00218
+[Nr. XV-390](../pakeitimai/2025/XV-389.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12144
 
 14. Geležinkelių tinklas – visa geležinkelių infrastruktūra.
 
@@ -157,9 +158,15 @@ Papildyta straipsnio dalimi:
 
 23. Keleivių, bagažo vežimo vietiniais maršrutais paslauga – keleivių, bagažo vežimo geležinkelių transportu paslauga, kai traukinys nekerta Europos Sąjungos valstybės narės sienos.
 
-231. Kombinuotojo keleivių vežimo vietiniais maršrutais paslauga – keleivių vežimo dviejų transporto rūšių transporto priemonėmis paslauga, kai keleiviai didesnę vietinio maršruto dalį vežami geležinkelių transportu, o likusią šio maršruto dalį – kelių transporto priemonėmis, kai toks vežimas vykdomas vienos keleivių vežimo sutarties pagrindu ir kai traukinys ir kelių transporto priemonė nekerta Europos Sąjungos valstybės narės sienos.
+231. Keleivių vežimo siaurojo geležinkelio riedmenimis veikla – fizinio, juridinio asmens, kitos organizacijos, juridinio asmens ar kitos organizacijos padalinio vykdomas keleivių vežimas turistinėms reikmėms geležinkelio, kurio vėžės plotis yra 750 mm, riedmenimis.
+Papildyta straipsnio dalimi:
+[Nr. XV-390](../pakeitimai/2025/XV-389.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12144
+
+232. Kombinuotojo keleivių vežimo vietiniais maršrutais paslauga – keleivių vežimo dviejų transporto rūšių transporto priemonėmis paslauga, kai keleiviai didesnę vietinio maršruto dalį vežami geležinkelių transportu, o likusią šio maršruto dalį – kelių transporto priemonėmis, kai toks vežimas vykdomas vienos keleivių vežimo sutarties pagrindu ir kai traukinys ir kelių transporto priemonė nekerta Europos Sąjungos valstybės narės sienos.
 Papildyta straipsnio dalimi:
 [Nr. XII-2488](../pakeitimai/2016/XII-2488.md), 2016-06-23, paskelbta TAR 2016-07-04, i. k. 2016-18458
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-390](../pakeitimai/2025/XV-389.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12144
 
 24. Kontaktinis geležinkelių tinklas – įrenginių, skirtų elektros energijai iš traukos pastočių perduoti geležinkelių riedmenims, sistemos dalis.
 
@@ -189,9 +196,10 @@ Straipsnio dalies pakeitimai:
 
 311. Negabaritinio krovinio vežimas – krovinio, kurio matmenys viršija pakrovos gabaritą, vežimas.
 
-32. Pagrįstas pelnas – geležinkelių paslaugų įrenginio operatoriaus nuosavo kapitalo grąžos norma, kuri nustatoma atsižvelgiant į riziką, įskaitant pajamų gavimo riziką arba tokios rizikos nebuvimą, ir kuri atitinka susijusių paslaugų, teikiamų atitinkamuose geležinkelių paslaugų įrenginiuose, sektoriaus pastarųjų vienų metų pelno normos vidurkį.
+32. Pagrįstas pelnas – geležinkelių paslaugų įrenginio operatoriaus naudojamo kapitalo grąžos norma, kuri nustatoma atsižvelgiant į riziką, įskaitant pajamų gavimo riziką arba tokios rizikos nebuvimą, ir kuri atitinka susijusių paslaugų, teikiamų atitinkamuose geležinkelių paslaugų įrenginiuose, sektoriaus pastarųjų vienų metų pelno normos vidurkį.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1858](../pakeitimai/2016/XII-2488.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00218
+[Nr. XV-390](../pakeitimai/2025/XV-389.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12144
 
 33. Pakrovos gabaritas – skersinis kontūras (statmenas geležinkelio kelio ašiai), kuriame turi tilpti į atvirus geležinkelių riedmenis pakrautas krovinys (įskaitant pakuotę ir tvirtinimo elementus), geležinkelių riedmenims stovint tiesiame horizontaliame geležinkelio kelyje.
 
@@ -219,7 +227,9 @@ Papildyta straipsnio dalimi:
 
 40. Tarptautinė geležinkelio įmonių (vežėjų) grupė – bent dviejų skirtingose Europos Sąjungos valstybėse narėse ar kitų Europos ekonominės erdvės susitarimo dalyvių teritorijoje įsikūrusių geležinkelio įmonių (vežėjų) susivienijimas vežti keleivius, bagažą ir (ar) krovinius geležinkelių transportu tarptautiniais maršrutais.
 
-41. Techninės pagalbos įrenginys – įrenginys, skirtas geležinkelių transporto katastrofų, geležinkelių transporto eismo įvykių ir geležinkelių transporto riktų padariniams likviduoti.
+41. Techninės pagalbos įrenginys – objektas, skirtas geležinkelių avarijų ir geležinkelių incidentų  padariniams likviduoti ir (ar) pagalbai geležinkelio kelyje suteikti.
+Straipsnio dalies pakeitimai:
+[Nr. XV-390](../pakeitimai/2025/XV-389.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12144
 
 42. Tranzitas – traukinio, kertančio išorinę Europos Sąjungos sieną, vykimas per Lietuvos Respublikos teritoriją, kai šiuo traukiniu vežami kroviniai neiškraunami ir nepakraunami Lietuvos Respublikos ar kitos Europos Sąjungos valstybės narės teritorijoje, o keleiviai neįlaipinami ir neišlaipinami Lietuvos Respublikos ar kitos Europos Sąjungos valstybės narės teritorijoje.
 Straipsnio dalies pakeitimai:
@@ -241,9 +251,10 @@ Papildyta straipsnio dalimi:
 Papildyta straipsnio dalimi:
 [Nr. XIII-1858](../pakeitimai/2016/XII-2488.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00218
 
-47. Viešoji geležinkelių infrastruktūra – geležinkelių infrastruktūra viešiesiems ir ūkio subjektų poreikiams tenkinti – keleiviams, bagažui ir (ar) kroviniams vežti ir (ar) važiuoti į geležinkelių infrastruktūros objektų statybos, remonto ir (ar) techninės priežiūros darbų atlikimo vietą ir iš jos.
+47. Viešoji geležinkelių infrastruktūra – geležinkelių infrastruktūra, kuri reikalinga keleiviams, bagažui ir (ar) kroviniams vežti ir (ar) važiuoti į geležinkelių infrastruktūros objektų statybos, remonto ir (ar) techninės priežiūros darbų atlikimo vietą ir iš jos.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-772](../pakeitimai/2021/XIV-632.md), 2021-12-14, paskelbta TAR 2021-12-28, i. k. 2021-27357
+[Nr. XV-390](../pakeitimai/2025/XV-389.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12144
 
 471. Viešosios geležinkelių infrastruktūros atnaujinimas – esamos viešosios geležinkelių infrastruktūros kapitalinio remonto darbai, kuriuos atlikus nepakeičiamos viešosios geležinkelių infrastruktūros eksploatacinės charakteristikos.
 Papildyta straipsnio dalimi:
@@ -295,12 +306,13 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1858](../pakeitimai/2016/XII-2488.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00218
 
-52. Kitos šiame Kodekse vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos civiliniame kodekse, Lietuvos Respublikos draudimo įstatyme, Lietuvos Respublikos geležinkelių transporto eismo saugos įstatyme, Lietuvos Respublikos konkurencijos įstatyme, Lietuvos Respublikos mobilizacijos ir priimančiosios šalies paramos įstatyme, Lietuvos Respublikos pavojingų krovinių vežimo automobilių, geležinkelių ir vidaus vandenų keliais įstatyme, Lietuvos Respublikos statybos įstatyme, Lietuvos Respublikos transporto veiklos pagrindų įstatyme, Lietuvos Respublikos viešojo keleivinio transporto lengvatų įstatyme, Reglamente (ES) Nr. 913/2010, Reglamente (ES) 2015/1100, Reglamente (ES) 2017/2177.
+52. Kitos šiame Kodekse vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Reglamente (ES) Nr. 913/2010, Įgyvendinimo reglamente (ES) 2015/1100, Įgyvendinimo reglamente (ES) 2017/2177, 2018 m. lapkričio 20 d. Komisijos įgyvendinimo reglamente (ES) 2018/1795, kuriuo pagal Europos Parlamento ir Tarybos direktyvos 2012/34/ES 11 straipsnį nustatoma ekonominės pusiausvyros įvertinimo tvarka ir kriterijai, Lietuvos Respublikos civiliniame kodekse, Lietuvos Respublikos draudimo įstatyme, Lietuvos Respublikos geležinkelių transporto eismo saugos įstatyme, Lietuvos Respublikos konkurencijos įstatyme, Lietuvos Respublikos mobilizacijos ir priimančiosios šalies paramos įstatyme, Lietuvos Respublikos pavojingųjų krovinių vežimo automobilių, geležinkelių ir vidaus vandenų keliais įstatyme, Lietuvos Respublikos saugos tyrimų įstatyme, Lietuvos Respublikos statybos įstatyme, Lietuvos Respublikos transporto veiklos pagrindų įstatyme, Lietuvos Respublikos viešojo keleivinio transporto lengvatų įstatyme, Lietuvos Respublikos žemės įstatyme.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1858](../pakeitimai/2016/XII-2488.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00218
 [Nr. XIII-3419](../pakeitimai/2020/XIII-3417.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24575
 [Nr. XIV-772](../pakeitimai/2021/XIV-632.md), 2021-12-14, paskelbta TAR 2021-12-28, i. k. 2021-27357
 [Nr. XV-121](../pakeitimai/2025/XV-121.md), 2025-03-13, paskelbta TAR 2025-03-18, i. k. 2025-04415
+[Nr. XV-390](../pakeitimai/2025/XV-389.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12144
 
 Straipsnio pakeitimai:
 Nr. X-653, 2006-06-08, Žin., 2006, Nr. 72-2672 (2006-06-28)
@@ -426,110 +438,61 @@ Straipsnio pakeitimai:
 
 1. Rinkos reguliuotojo funkcijos yra šios:
 
-1) savo iniciatyva ar pagal pareiškėjų skundus privaloma išankstine ne teismo tvarka nagrinėti viešosios geležinkelių infrastruktūros valdytojo, geležinkelių paslaugų įrenginių operatorių, geležinkelio įmonių (vežėjų), institucijų, įstaigų ar organizacijų veiksmus ir (ar) neveikimą, įskaitant pagal kompetenciją priimtus sprendimus dėl teisės naudotis viešąja geležinkelių infrastruktūra, geležinkelių paslaugų įrenginiais ir juose teikiamomis su geležinkelių transportu susijusiomis pagrindinėmis, papildomomis ir (ar) pagalbinėmis paslaugomis sąlygų geležinkelio įmonėms (vežėjams) apribojimo, Tinklo nuostatų turinio, viešosios geležinkelių infrastruktūros pajėgumų skyrimo, mokėtino užmokesčio už minimalųjį prieigos paketą sudedamųjų dalių ar dydžio, užmokesčio už skirtus, bet nepanaudotus viešosios geležinkelių infrastruktūros pajėgumus, taip pat užmokesčių už naudojimąsi geležinkelių paslaugų įrenginiais ir šiuose įrenginiuose teikiamomis su geležinkelių transportu susijusiomis paslaugomis ir užmokesčių už su geležinkelių transportu susijusias pagalbines ir papildomas paslaugas dydžių, kriterijų, kuriais remiantis yra nustatoma, kad viešosios geležinkelių infrastruktūros pajėgumai ar jų dalis nenaudojami reguliariai, vežimo geležinkelių transportu rinkos segmentų, kuriuose gali būti taikomi antkainiai, sąrašo, geležinkelių transporto eismo valdymo, viešosios geležinkelių infrastruktūros atnaujinimo planavimo ir planinės arba neplaninės viešosios geležinkelių infrastruktūros techninės priežiūros, taip pat viešosios geležinkelių infrastruktūros valdytojo atitikties šio Kodekso 23, 24, 241, 242, 26 ir 28 straipsniuose nustatytiems reikalavimams, susijusiems su viešosios geležinkelių infrastruktūros valdytojo valdymo, esminių viešosios geležinkelių infrastruktūros valdytojo funkcijų nešališkumu, viešosios geležinkelių infrastruktūros valdytojo funkcijų perdavimu kitiems asmenims, viešosios geležinkelių infrastruktūros valdytojo finansiniu skaidrumu; rinkos reguliuotojas pareiškėjų skundus nagrinėja ir sprendimus dėl jų priima Vyriausybės nustatyta tvarka;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-1858](../pakeitimai/2016/XII-2488.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00218
-[Nr. XIV-772](../pakeitimai/2021/XIV-632.md), 2021-12-14, paskelbta TAR 2021-12-28, i. k. 2021-27357
+1) savo iniciatyva ar pagal pareiškėjų skundus privaloma išankstine ne teismo tvarka nagrinėti viešosios geležinkelių infrastruktūros valdytojo, geležinkelių paslaugų įrenginių operatorių, geležinkelio įmonių (vežėjų), institucijų, įstaigų ar organizacijų veiksmus ir (ar) neveikimą, įskaitant pagal kompetenciją priimtus sprendimus dėl teisės naudotis viešąja geležinkelių infrastruktūra, geležinkelių paslaugų įrenginiais ir juose teikiamomis su geležinkelių transportu susijusiomis pagrindinėmis, papildomomis ir (ar) pagalbinėmis paslaugomis sąlygų geležinkelio įmonėms (vežėjams) apribojimo, Tinklo nuostatų turinio, viešosios geležinkelių infrastruktūros pajėgumų skyrimo, užmokesčio už minimalųjį prieigos paketą apskaičiavimo ir mokėjimo tvarkos, apskaičiuoto ir mokėtino užmokesčio už minimalųjį prieigos paketą dydžio, užmokesčio už minimalųjį prieigos paketą nuolaidų taikymo ar netaikymo, apskaičiuoto užmokesčio už minimalųjį prieigos paketą nuolaidos dydžio, užmokesčio už skirtus, bet nepanaudotus viešosios geležinkelių infrastruktūros pajėgumus, taip pat užmokesčių už naudojimąsi geležinkelių paslaugų įrenginiais ir šiuose įrenginiuose teikiamomis su geležinkelių transportu susijusiomis paslaugomis ir užmokesčių už su geležinkelių transportu susijusias pagalbines ir papildomas paslaugas dydžių, kriterijų, kuriais remiantis yra nustatoma, kad viešosios geležinkelių infrastruktūros pajėgumai ar jų dalis nenaudojami reguliariai, vežimo geležinkelių transportu rinkos segmentų, kuriuose gali būti taikomi antkainiai, sąrašo, geležinkelių transporto eismo valdymo, viešosios geležinkelių infrastruktūros atnaujinimo planavimo ir planinės arba neplaninės viešosios geležinkelių infrastruktūros techninės priežiūros, taip pat viešosios geležinkelių infrastruktūros valdytojo atitikties šio Kodekso 23, 24, 241, 242, 26 ir 28 straipsniuose nustatytiems reikalavimams, susijusiems su viešosios geležinkelių infrastruktūros valdytojo valdymo, esminių viešosios geležinkelių infrastruktūros valdytojo funkcijų nešališkumu, viešosios geležinkelių infrastruktūros valdytojo funkcijų perdavimu kitiems asmenims, viešosios geležinkelių infrastruktūros valdytojo finansiniu skaidrumu; rinkos reguliuotojas pareiškėjų skundus nagrinėja ir sprendimus dėl jų priima Vyriausybės nustatyta tvarka;
 
-2) vykdyti viešosios geležinkelių infrastruktūros valdytojo, prireikus geležinkelio įmonių (vežėjų) ir geležinkelių paslaugų įrenginių operatorių apskaitos atskyrimo, viešosios geležinkelių infrastruktūros valdytojo finansinio skaidrumo reikalavimų laikymosi priežiūrą; rinkos reguliuotojas, savo priimtose konsultavimosi su Lietuvos Respublikos geležinkelių transporto paslaugų rinkos dalyviais taisyklėse (toliau – konsultavimosi taisyklės) nustatyta tvarka viešai pasikonsultavęs su Lietuvos Respublikos geležinkelių transporto paslaugų rinkos dalyviais, nustato apskaitos atskyrimo tvarką; apskaitos atskyrimo tvarka gali būti keičiama tik esant objektyviam ir motyvuotam pagrindui ir būtinybei bei įvertinus išlaidas, kurias patirs Lietuvos Respublikos geležinkelių transporto rinkos dalyviai, kurie šios tvarkos laikysis; apskaitos atskyrimo tvarkos aprašas ar jo pakeitimas įsigalioja ne anksčiau kaip po 6 mėnesių nuo apskaitos atskyrimo tvarkos nustatymo ar jos pakeitimo patvirtinimo dienos ir pradedami taikyti ne anksčiau kaip kitais kalendoriniais metais;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-1858](../pakeitimai/2016/XII-2488.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00218
+2) vykdyti viešosios geležinkelių infrastruktūros valdytojo, prireikus geležinkelio įmonių (vežėjų) ir geležinkelių paslaugų įrenginių operatorių apskaitos atskyrimo, viešosios geležinkelių infrastruktūros valdytojo finansinio skaidrumo reikalavimų laikymosi priežiūrą; rinkos reguliuotojas, savo priimtose konsultavimosi su Lietuvos Respublikos geležinkelių transporto paslaugų rinkos dalyviais taisyklėse (toliau – konsultavimosi taisyklės) nustatyta tvarka viešai pasikonsultavęs su Lietuvos Respublikos geležinkelių transporto paslaugų rinkos dalyviais, nustato apskaitos atskyrimo tvarką; apskaitos atskyrimo tvarka gali būti keičiama tik esant objektyviam ir motyvuotam pagrindui ir būtinybei bei įvertinus išlaidas, kurias patirs Lietuvos Respublikos geležinkelių transporto rinkos dalyviai, kurie šios tvarkos laikysis;
 
 3) atlikti Lietuvos geležinkelių transporto paslaugų rinkos stebėseną ir, vadovaujantis Reglamentu (ES) Nr. 2015/1100, teikti Europos Komisijai geležinkelių transporto paslaugų rinkos stebėjimo ataskaitas;
 
 4) bendradarbiauti su Lietuvos Respublikos institucijomis, Europos Sąjungos valstybių narių rinkos reguliuotojais, pagal kompetenciją dalyvauti tarptautinių organizacijų ir Europos Sąjungos institucijų, komitetų ir grupių veikloje;
 
 5) vykdyti vežimo geležinkelių transportu rinkos segmentų nustatymo priežiūrą;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-1858](../pakeitimai/2016/XII-2488.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00218
 
 6) šio Kodekso pagrindu priimti teisės aktus, atlikti kitas šiame Kodekse ir kituose teisės aktuose, reglamentuojančiuose geležinkelių transporto veiklą, geležinkelių transporto rinkos reguliuotojui nustatytas funkcijas;
 
 7) vykdyti šio Kodekso 252 straipsnio 3 dalyje nustatyta tvarka viešosios geležinkelių infrastruktūros valdytojo nustatytų kriterijų, kuriais remiantis yra nustatoma, kad viešosios geležinkelių infrastruktūros pajėgumai ar jų dalis nenaudojami reguliariai, laikymosi priežiūrą;
-Papildyta straipsnio punktu:
-[Nr. XII-2488](../pakeitimai/2016/XII-2488.md), 2016-06-23, paskelbta TAR 2016-07-04, i. k. 2016-18458
 
-8) rinkos reguliuotojas vykdo iš viešosios geležinkelių infrastruktūros valdymo veiklos gautų pajamų, įskaitant valstybės biudžeto lėšas, finansinius srautus, vertikaliosios integracijos įmonių grupės juridinių asmenų tarpusavio paskolas, viešosios geležinkelių infrastruktūros valdytojo įsiskolinimus, stebėseną.
-Papildyta straipsnio punktu:
-[Nr. XIII-1858](../pakeitimai/2016/XII-2488.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00218
+8) rinkos reguliuotojas vykdo iš viešosios geležinkelių infrastruktūros valdymo veiklos gautų pajamų, įskaitant valstybės biudžeto lėšas, finansinius srautus, vertikaliosios integracijos įmonių grupės juridinių asmenų tarpusavio paskolas, viešosios geležinkelių infrastruktūros valdytojo įsiskolinimus, stebėseną;
 
-2. Rinkos reguliuotojas, nagrinėdamas pareiškėjų skundus, ne vėliau kaip per 42 dienas nuo dienos, kurią buvo gauta visa atitinkamam skundui nagrinėti reikalinga medžiaga, privalo priimti sprendimą bei apie priimtą sprendimą informuoti pareiškėją ir, jeigu skundas pripažįstamas pagrįstu, imtis veiksmų padėčiai ištaisyti, taip pat reikalauti pakeisti ar panaikinti skundžiamą sprendimą ar jo dalį. Už rinkos reguliuotojų sprendimų nevykdymą ar netinkamą vykdymą rinkos reguliuotojas taip pat turi teisę skirti šio straipsnio 3 dalyje nustatytas sankcijas. Jeigu pateikiamas skundas dėl atsisakymo skirti viešosios geležinkelių infrastruktūros pajėgumus arba dėl sąlygų, kuriomis buvo pasiūlyta skirti viešosios geležinkelių infrastruktūros pajėgumus, rinkos reguliuotojas turi patvirtinti, kad toks skundžiamas sprendimas turi likti nepakeistas, arba pareikalauti, kad jis būtų pakeistas pagal jo nurodymus. Rinkos reguliuotojui šio straipsnio 1 dalies 1 punkte nustatyta tvarka savo iniciatyva nagrinėjant viešosios geležinkelių infrastruktūros valdytojo, geležinkelių paslaugų įrenginių operatorių, geležinkelio įmonių (vežėjų), institucijų, įstaigų ar organizacijų veiksmus ir (ar) neveikimą, šios dalies nuostatos taikomos mutatis mutandis.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-1858](../pakeitimai/2016/XII-2488.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00218
+9) šio Kodekso aštuntajame skirsnyje nustatyta tvarka skirti sankcijas (įspėjimą arba baudą) už tiesiogiai taikomų Europos Sąjungos teisės aktų, reglamentuojančių geležinkelių transporto veiklą, ar šio Kodekso, jo įgyvendinamųjų teisės aktų reikalavimų, už kurių priežiūrą yra atsakingas rinkos reguliuotojas, nesilaikymą, už informacijos rinkos reguliuotojui tiesiogiai taikomuose Europos Sąjungos teisės aktuose ar šiame Kodekse, jo įgyvendinamuosiuose teisės aktuose nustatyta tvarka ir sąlygomis nepateikimą ar pateikimą ne laiku, taip pat netikslios, klaidinančios ar ne visos informacijos pateikimą rinkos reguliuotojui, taip pat už rinkos reguliuotojo sprendimų nevykdymą ar netinkamą vykdymą.
 
-3. Sankcijų skyrimo ūkio subjektams principai:
+2. Rinkos reguliuotojas, nagrinėdamas pareiškėjų skundus, ne vėliau kaip per 42 dienas nuo dienos, kurią buvo gauta visa atitinkamam skundui nagrinėti reikalinga medžiaga, privalo priimti sprendimą bei apie priimtą sprendimą informuoti pareiškėją ir, jeigu skundas pripažįstamas pagrįstu, imtis veiksmų padėčiai ištaisyti, taip pat reikalauti pakeisti ar panaikinti skundžiamą sprendimą ar jo dalį. Jeigu pateikiamas skundas dėl atsisakymo skirti viešosios geležinkelių infrastruktūros pajėgumus arba dėl sąlygų, kuriomis buvo pasiūlyta skirti viešosios geležinkelių infrastruktūros pajėgumus, rinkos reguliuotojas turi patvirtinti, kad toks skundžiamas sprendimas turi likti nepakeistas, arba pareikalauti, kad jis būtų pakeistas pagal jo nurodymus. Rinkos reguliuotojui šio straipsnio 1 dalies 1 punkte nustatytais atvejais savo iniciatyva nagrinėjant viešosios geležinkelių infrastruktūros valdytojo, geležinkelių paslaugų įrenginių operatorių, geležinkelio įmonių (vežėjų), institucijų, įstaigų ar organizacijų veiksmus ir (ar) neveikimą, šios dalies nuostatos taikomos mutatis mutandis.
 
-1) rinkos reguliuotojas ūkio subjektui turi teisę skirti iki 15 000 eurų baudą, o jeigu toks pažeidimas yra trunkamasis arba tęstinis, – iki 1 500 eurų baudą už kiekvieną pažeidimo vykdymo arba tęsimo dieną;
+3. Rinkos reguliuotojo sprendimai ar jų nepriėmimas per nustatytą terminą gali būti skundžiami teismui. Skundo dėl rinkos reguliuotojo sprendimo padavimas teismui nesustabdo šio sprendimo galiojimo, išskyrus atvejus, kai teismas nusprendžia kitaip, ypač tais atvejais, kai rinkos reguliuotojo sprendimo vykdymas sukeltų neproporcingą žalą rinkos reguliuotojo sprendimą apskundusiam asmeniui.
 
-2) jeigu šio straipsnio 3 dalies 1 punkte nurodytas pažeidimas yra mažareikšmis, rinkos reguliuotojas turi teisę ūkio subjektui skirti įspėjimą;
+4. Rinkos reguliuotojo teisės:
 
-3) skiriant ūkio subjektui sankciją, atsižvelgiama į pažeidimu padarytos žalos dydį, pažeidimo trukmę, ūkio subjekto atsakomybę lengvinančias ir (ar) sunkinančias aplinkybes;
-
-4) atsakomybę lengvinančiomis aplinkybėmis laikoma tai, kad ūkio subjektas, padaręs pažeidimą, savo noru užkirto kelią žalingoms pažeidimo pasekmėms arba padėjo rinkos reguliuotojui tyrimo metu, arba atlygino nuostolius, arba pašalino padarytą žalą;
-
-5) atsakomybę sunkinančiomis aplinkybėmis laikoma tai, kad ūkio subjektas trukdė rinkos reguliuotojo įgaliotiems pareigūnams atlikti pareigas arba slėpė padarytą pažeidimą, arba tęsė pažeidimą nepaisydamas rinkos reguliuotojo įpareigojimo nutraukti neteisėtus veiksmus, arba pakartotinai per septynerius metus padarė pažeidimą, už kurį ūkio subjektui jau buvo paskirtos šiame Kodekse numatytos sankcijos;
-
-6) už tą patį pažeidimą gali būti skiriama tik viena sankcija; sankcijos skyrimas neatleidžia ūkio subjekto, kuriam paskirta sankcija, nuo rinkos reguliuotojo sprendimo, už kurio nevykdymą paskirta sankcija, vykdymo;
-
-7) už pažeidimą, nuo kurio padarymo dienos praėjo daugiau kaip penkeri metai, sankcija negali būti skiriama;
-
-8) sankcijų dydžio nustatymo ir skyrimo tvarką nustato Vyriausybė.
-
-4. Ūkio subjektui paskirtos sankcijos vykdymas:
-
-1) ūkio subjektas rinkos reguliuotojo paskirtą baudą privalo sumokėti į valstybės biudžetą ne vėliau kaip per tris mėnesius nuo rinkos reguliuotojo sprendimo skirti ūkio subjektui sankciją gavimo dienos;
-
-2) jeigu yra rašytinis ūkio subjekto prašymas pratęsti baudos mokėjimo terminą, kadangi jis dėl objektyvių priežasčių negali sumokėti baudos, rinkos reguliuotojas turi teisę baudos mokėjimo terminą pratęsti trimis mėnesiais;
-
-3) ūkio subjekto nesumokėta bauda išieškoma į valstybės biudžetą; rinkos reguliuotojo sprendimas priverstinai išieškoti baudą yra vykdomasis dokumentas, kuris pateikiamas vykdyti antstoliui Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka ne vėliau kaip per vienus metus nuo rinkos reguliuotojo sprendimo skirti ūkio subjektui sankciją priėmimo dienos; šis terminas pratęsiamas tokiam terminui, kokiam buvo atidėtas baudos mokėjimas ir sustabdytas priverstinis baudos išieškojimas.
-
-5. Rinkos reguliuotojo sprendimai ar jų nepriėmimas per nustatytą terminą gali būti skundžiami teismui. Skundo dėl rinkos reguliuotojo sprendimo padavimas teismui nesustabdo šio sprendimo galiojimo, išskyrus atvejus, kai teismas nusprendžia kitaip, ypač tais atvejais, kai rinkos reguliuotojo sprendimo vykdymas sukeltų neproporcingą žalą rinkos reguliuotojo sprendimą apskundusiam asmeniui.
-
-6. Rinkos reguliuotojo teisės:
-
-1) rinkos reguliuotojas turi teisę gauti iš viešosios geležinkelių infrastruktūros valdytojo, geležinkelių paslaugų įrenginių operatorių, geležinkelio įmonių (vežėjų), institucijų, įstaigų ar organizacijų, kurios sudaro su geležinkelio įmonėmis (vežėjais) šio Kodekso 12 straipsnio 1 dalyje nurodytas viešųjų paslaugų teikimo sutartis, kitų institucijų, įstaigų, organizacijų ir asmenų visą rinkos reguliuotojui, taip pat kitų Europos Sąjungos valstybių narių rinkos reguliuotojams ar Europos Komisijai reikalingą su pavestų uždavinių vykdymu ar funkcijų įgyvendinimu susijusią informaciją, įskaitant ir finansinę informaciją, neatsižvelgiant į šios informacijos konfidencialumą; šiame punkte nurodyti asmenys privalo pateikti rinkos reguliuotojui jo prašomą informaciją per rinkos reguliuotojo nustatytą protingą, ne ilgesnį kaip 30 dienų terminą, kuris, esant objektyvioms aplinkybėms, rinkos reguliuotojo sprendimu gali būti pratęstas ne ilgiau kaip 14 dienų; rinkos reguliuotojas, savo priimtose konsultavimosi taisyklėse nustatyta tvarka pasikonsultavęs su Lietuvos Respublikos geležinkelių transporto paslaugų rinkos dalyviais, tvirtina informacijos teikimo rinkos reguliuotojui taisykles; šios taisyklės nustatomos ir gali būti keičiamos tik esant objektyviam ir motyvuotam pagrindui ir būtinybei bei įvertinus jų įgyvendinimo išlaidas, kurias patirs informaciją turintys teikti Lietuvos Respublikos geležinkelių transporto rinkos dalyviai; šios taisyklės ar jų pakeitimas įsigalioja ne anksčiau kaip po 6 mėnesių nuo šių taisyklių nustatymo ar jų pakeitimo dienos ir pradedami taikyti ne anksčiau kaip kitais kalendoriniais metais;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-1858](../pakeitimai/2016/XII-2488.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00218
+1) rinkos reguliuotojas turi teisę gauti iš viešosios geležinkelių infrastruktūros valdytojo, geležinkelių paslaugų įrenginių operatorių, geležinkelio įmonių (vežėjų), institucijų, įstaigų ar organizacijų, kurios sudaro su geležinkelio įmonėmis (vežėjais) šio Kodekso 12 straipsnio 1 dalyje nurodytas viešųjų paslaugų teikimo sutartis, kitų institucijų, įstaigų, organizacijų ir asmenų visą rinkos reguliuotojui, taip pat kitų Europos Sąjungos valstybių narių rinkos reguliuotojams ar Europos Komisijai reikalingą su pavestų uždavinių vykdymu ar funkcijų įgyvendinimu susijusią informaciją, įskaitant ir finansinę informaciją, neatsižvelgiant į šios informacijos konfidencialumą; šiame punkte nurodyti asmenys privalo pateikti rinkos reguliuotojui jo prašomą informaciją per rinkos reguliuotojo nustatytą protingą, ne ilgesnį kaip 30 dienų terminą, kuris, esant objektyvioms aplinkybėms, rinkos reguliuotojo sprendimu gali būti pratęstas ne ilgiau kaip 14 dienų; rinkos reguliuotojas, savo priimtose konsultavimosi taisyklėse nustatyta tvarka pasikonsultavęs su Lietuvos Respublikos geležinkelių transporto paslaugų rinkos dalyviais, tvirtina informacijos teikimo rinkos reguliuotojui taisykles; šios taisyklės nustatomos ir gali būti keičiamos tik esant objektyviam ir motyvuotam pagrindui ir būtinybei bei įvertinus jų įgyvendinimo išlaidas, kurias patirs informaciją turintys teikti Lietuvos Respublikos geležinkelių transporto rinkos dalyviai;
 
 2) rinkos reguliuotojas, vykdydamas specialiųjų viešosios geležinkelių infrastruktūros valdytojo, prireikus paslaugų įrenginių operatorių ir geležinkelio įmonių (vežėjų) apskaitos atskyrimo, viešosios geležinkelių infrastruktūros valdytojo finansinio skaidrumo reikalavimų laikymosi priežiūrą, gali inicijuoti šių asmenų išorės auditą ir (arba) pats atlikti auditą; gali būti inicijuojamas visų vertikaliosios integracijos įmonių grupės juridinių asmenų auditas; išorės auditas inicijuojamas, jeigu rinkos reguliuotojui nepakanka žmogiškųjų išteklių pačiam atlikti auditą;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-1858](../pakeitimai/2016/XII-2488.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00218
 
 3) stebėtojo teisėmis dalyvauti viešosios geležinkelių infrastruktūros valdytojo ir pareiškėjų konsultacijose ir Europos Sąjungos valstybių narių geležinkelių infrastruktūros valdytojų bendradarbiavimo, kai reikia skirti viešosios geležinkelių infrastruktūros pajėgumus daugiau kaip viename geležinkelių tinkle, procedūrose.
-Papildyta straipsnio punktu:
-[Nr. XIII-1858](../pakeitimai/2016/XII-2488.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00218
 
-7. Rinkos reguliuotojo pareigos:
+5. Rinkos reguliuotojo pareigos:
 
 1) rinkos reguliuotojas privalo ne rečiau kaip kartą per dvejus metus konsultuotis su keleivių, bagažo ir (ar) krovinių vežimo geležinkelių transportu paslaugų naudotojų atstovais, kad būtų atsižvelgiama į jų nuomonę dėl geležinkelių transporto rinkos; šios konsultacijos vykdomos rinkos reguliuotojo nustatyta tvarka;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-1858](../pakeitimai/2016/XII-2488.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00218
 
 2) rinkos reguliuotojas privalo savo interneto svetainėje paskelbti savo inicijuoto ir (arba) atlikto viešosios geležinkelių infrastruktūros valdytojo, geležinkelių paslaugų įrenginių operatorių, geležinkelio įmonės (vežėjo) audito ataskaitas;
 
 3) rinkos reguliuotojas privalo saugoti atliekant šiame straipsnyje nustatytas funkcijas sužinotas komercines ir profesines paslaptis ir gali jas naudoti tik tiems tikslams, dėl kurių jos buvo pateiktos;
 
 4) jeigu vykdydamas specialiųjų viešosios geležinkelių infrastruktūros valdytojo, prireikus paslaugų įrenginių operatorių ir geležinkelio įmonių (vežėjų) apskaitos atskyrimo reikalavimų laikymosi priežiūrą rinkos reguliuotojas nustato galimus valstybės pagalbos, kuriai taikomos Europos Sąjungos valstybės pagalbos taisyklės, teikimo pažeidimus, apie juos informuoja Lietuvos Respublikos konkurencijos tarybą.
-Papildyta straipsnio punktu:
-[Nr. XIII-1858](../pakeitimai/2016/XII-2488.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00218
 
-8. Ūkio subjektų komercinių ir profesinių paslapčių apsaugos principai:
+6. Ūkio subjektų komercinių ir profesinių paslapčių apsaugos principai:
 
-1) ūkio subjektai, norėdami, kad jų komercinės ar profesinės paslaptys nebūtų paviešintos arba nebūtų pateiktos tretiesiems asmenims, teikdami dokumentus ar kitą informaciją rinkos reguliuotojui ar sužinoję, kad rinkos reguliuotojas turi dokumentų ar kitos informacijos, sudarančios jų komercinę ar profesinę paslaptį, turi pateikti rinkos reguliuotojui prašymą dėl jų komercinių ar profesinių paslapčių apsaugos (toliau šioje dalyje – prašymas). Prašyme turi būti nurodyta, kurią informaciją rinkos reguliuotojas turėtų laikyti ūkio subjekto komercine ar profesine paslaptimi. Rinkos reguliuotojas ne vėliau kaip per 10 dienų nuo prašymo gavimo dienos priima sprendimą dėl prašymo arba paprašo patikslinti prašymą pagal šio straipsnio 8 dalies 2 punktą ir apie tai praneša ūkio subjektui;
+1) ūkio subjektai, norėdami, kad jų komercinės ar profesinės paslaptys nebūtų paviešintos arba nebūtų pateiktos tretiesiems asmenims, teikdami dokumentus ar kitą informaciją rinkos reguliuotojui ar sužinoję, kad rinkos reguliuotojas turi dokumentų ar kitos informacijos, sudarančios jų komercinę ar profesinę paslaptį, turi pateikti rinkos reguliuotojui prašymą dėl jų komercinių ar profesinių paslapčių apsaugos (toliau šioje dalyje – prašymas). Prašyme turi būti nurodyta, kurią informaciją rinkos reguliuotojas turėtų laikyti ūkio subjekto komercine ar profesine paslaptimi. Rinkos reguliuotojas ne vėliau kaip per 10 dienų nuo prašymo gavimo dienos priima sprendimą dėl prašymo arba paprašo patikslinti prašymą pagal šio straipsnio 6 dalies 2 punktą ir apie tai praneša ūkio subjektui;
 
 2) jeigu ūkio subjektas pateikia prašymą, bet nenurodo, kuri konkreti informacija turi būti laikoma ūkio subjekto komercine ar profesine paslaptimi, rinkos reguliuotojas gali įpareigoti prašymą pateikusį ūkio subjektą ne vėliau kaip per 30 dienų patikslinti prašymą nurodant šią informaciją. Rinkos reguliuotojas ne vėliau kaip per 10 dienų nuo patikslinto prašymo gavimo dienos priima sprendimą dėl prašymo. Jeigu per rinkos reguliuotojo nurodytą terminą ūkio subjektas nenurodo, kuri konkreti informacija turi būti laikoma komercine ar profesine paslaptimi, laikoma, kad ūkio subjektas nėra pateikęs prašymo;
 
 3) jeigu ūkio subjektas nepateikia prašymo, laikoma, kad rinkos reguliuotojo apie ūkio subjektą turima informacija nėra komercinę paslaptį sudaranti informacija;
 
-4) viešinamas ir tretiesiems asmenims gali būti pateikiamas rinkos reguliuotojo parengtas išrašas be ūkio subjekto komercinę ir profesinę paslaptį sudarančios informacijos;
+4)  viešinamas ir tretiesiems asmenims gali būti pateikiamas rinkos reguliuotojo parengtas išrašas be ūkio subjekto komercinę ir profesinę paslaptį sudarančios informacijos;
 
 5) už ūkio subjektų komercinių ar profesinių paslapčių atskleidimą rinkos reguliuotojas atsako Civilinio kodekso ir Lietuvos Respublikos baudžiamojo kodekso nustatyta tvarka.
 
-9. Rinkos reguliuotojo bendradarbiavimo principai:
+7. Rinkos reguliuotojo bendradarbiavimo principai:
 
 1) rinkos reguliuotojas bendradarbiauja su atitinkamos Europos Sąjungos valstybės narės rinkos reguliuotoju priimant bendrus sprendimus dėl teisės naudotis geležinkelių infrastruktūra vežant keleivius, bagažą ir (ar) krovinius tarptautiniais maršrutais tarp Lietuvos ir tos Europos Sąjungos valstybės narės sąlygų apribojimo, užmokesčio už minimalųjį prieigos paketą vežant keleivius, bagažą ir (ar) krovinius tarptautiniais maršrutais ėmimo sistemos, šio užmokesčio dydžio ar sudedamųjų dalių, taip pat Lietuvos Respublikos ir kitų Europos Sąjungos valstybių narių institucijomis pagal šių institucijų veiklą reglamentuojančių teisės aktų nustatytą kompetenciją;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-1858](../pakeitimai/2016/XII-2488.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00218
 
 2) rinkos reguliuotojas, suderinęs su geležinkelių transporto eismo saugos institucija, patvirtina rinkos reguliuotojo bendradarbiavimo su Lietuvos Respublikos ir kitų Europos Sąjungos valstybių narių institucijomis siekiant užkirsti kelią neigiamam poveikiui konkurencijai Lietuvos Respublikos geležinkelių transporto paslaugų rinkoje ir geležinkelių transporto eismo saugai tvarkos aprašą, kuriame nustatoma šių institucijų rekomendacijų teikimo viena kitai ir šių institucijų rekomendacijų nagrinėjimo tvarka;
 
@@ -538,16 +501,12 @@ Straipsnio punkto pakeitimai:
 4) rinkos reguliuotojas keičiasi su kitų Europos Sąjungos valstybių narių rinkos reguliuotojais informacija apie savo darbą, sprendimų priėmimo principus ir praktiką, atliekamų procedūrų metu sprendžiamus klausimus ir į nacionalinę teisę perkeltų Europos Sąjungos teisės aktų aiškinimo problemas rinkos reguliuotojų bendradarbiavimo susitarimuose nustatyta tvarka;
 
 5) rinkos reguliuotojas kartu su kitų Europos Sąjungos valstybių narių rinkos reguliuotojais dalyvauja nustatant bendrus sprendimų, kai nagrinėjamas skundas dėl teisės naudotis geležinkelių infrastruktūra vežant keleivius, bagažą ir (ar) krovinius tarptautiniais maršrutais tarp Lietuvos ir tos Europos Sąjungos valstybės narės sąlygų apribojimo, užmokesčio už minimalųjį prieigos paketą vežant keleivius, bagažą ir (ar) krovinius tarptautiniais maršrutais ėmimo sistemos, šio užmokesčio sudedamųjų dalių ar dydžio, priėmimo principus, taip pat tokių skundų nagrinėjimo tvarką.
-Papildyta straipsnio punktu:
-[Nr. XIII-1858](../pakeitimai/2016/XII-2488.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00218
 
-10. Rinkos reguliuotojo funkcijų finansavimo tvarka:
+8. Rinkos reguliuotojo funkcijų finansavimo tvarka:
 
-1) rinkos reguliuotojo funkcijos finansuojamos iš geležinkelio įmonių (vežėjų) mokamų įmokų; geležinkelio įmonės (vežėjo) įmoka apskaičiuojama pagal šios įmonės (vežėjo) praėjusių metų faktinę darbo Lietuvos Respublikos geležinkelių tinkle apimtį bruto tonkilometriais; šios įmokos dydis yra 10 eurų už vieną milijoną bruto tonkilometrių;
-Straipsnio punkto pakeitimai:
-[Nr. XIV-772](../pakeitimai/2021/XIV-632.md), 2021-12-14, paskelbta TAR 2021-12-28, i. k. 2021-27357
+1) rinkos reguliuotojo funkcijos finansuojamos iš geležinkelio įmonių (vežėjų) mokamų įmokų ir valstybės biudžeto lėšų; geležinkelio įmonės (vežėjo) įmoka apskaičiuojama pagal šios geležinkelio įmonės (vežėjo) praėjusių metų faktinę darbo Lietuvos Respublikos geležinkelių tinkle apimtį bruto tonkilometriais; šios įmokos dydis yra 14 eurų už vieną milijoną bruto tonkilometrių; šios įmokos dydis indeksuojamas kiekvienais metais, pasibaigus mokestiniam laikotarpiui, taikant indeksavimo koeficientą, kuris nustatomas Valstybės duomenų agentūros apskaičiuotą ir Oficialiosios statistikos portale paskelbtą mokestinių metų vartotojų kainų indeksą dalijant iš šimto. Mokestinių metų vartotojų kainų indeksas nustatomas kiekvienų mokestinių metų gruodžio mėnesio kainas palyginus su praėjusių metų gruodžio mėnesio kainomis;
 
-2) geležinkelio įmonės (vežėjai) iki kiekvienų metų kovo 10 dienos apskaičiuoja ir pateikia rinkos reguliuotojui duomenis apie praėjusių metų faktinę darbo Lietuvos Respublikos geležinkelių tinkle apimtį bruto tonkilometriais; remdamasis šiais duomenimis, rinkos reguliuotojas apskaičiuoja šios dalies 1 punkte nurodytas įmokas ir iki kiekvienų metų kovo 31 dienos informuoja geležinkelio įmones (vežėjus) apie jų kiekvieną ketvirtį mokėtiną įmokų sumą; jeigu informavus geležinkelio įmones (vežėjus) apie jų kiekvieną ketvirtį mokėtinas įmokų sumas duomenys apie faktinę darbo Lietuvos Respublikos geležinkelių tinkle apimtį bruto tonkilometriais pasikeičia, įmokų dydžiai perskaičiuojami ir apie perskaičiuotų įmokų dydžius, susidariusias įmokų permokas ar nepriemokas geležinkelio įmonės (vežėjai) informuojamos (informuojami) ne vėliau kaip per 15 darbo dienų nuo patikslintų duomenų apie faktinę darbo Lietuvos Respublikos geležinkelių tinkle apimtį bruto tonkilometriais gavimo dienos;
+2) geležinkelio įmonės (vežėjai) iki kiekvienų metų kovo 10 dienos apskaičiuoja ir pateikia rinkos reguliuotojui duomenis apie praėjusių metų faktinę darbo Lietuvos Respublikos geležinkelių tinkle apimtį bruto tonkilometriais ir planuojamą einamųjų metų darbo Lietuvos Respublikos geležinkelių tinkle apimtį bruto tonkilometriais; remdamasis šiais duomenimis, rinkos reguliuotojas apskaičiuoja šios dalies 1 punkte nurodytas įmokas ir iki kiekvienų metų kovo 31 dienos informuoja geležinkelio įmones (vežėjus) apie jų kiekvieną ketvirtį mokėtiną įmokų sumą; jeigu informavus geležinkelio įmones (vežėjus) apie jų kiekvieną ketvirtį mokėtinas įmokų sumas duomenys apie faktinę darbo Lietuvos Respublikos geležinkelių tinkle apimtį bruto tonkilometriais pasikeičia, įmokų dydžiai perskaičiuojami ir apie perskaičiuotų įmokų dydžius, susidariusias įmokų permokas ar nepriemokas geležinkelio įmonės (vežėjai) informuojamos (informuojami) ne vėliau kaip per 15 darbo dienų nuo patikslintų duomenų apie faktinę darbo Lietuvos Respublikos geležinkelių tinkle apimtį bruto tonkilometriais gavimo dienos;
 
 3) geležinkelio įmonės (vežėjai) privalo pervesti po ketvirtadalį šios dalies 2 punkte nurodytos einamųjų metų įmokos sumos į rinkos reguliuotojo sąskaitą kiekvieną einamųjų metų ketvirtį, bet ne vėliau kaip iki kito ketvirčio pirmojo mėnesio paskutinės dienos; perskaičiavus įmokas, įmokų permokos ir nepriemokos įskaičiuojamos į kitą ketvirtį mokėtinas įmokas;
 
@@ -556,30 +515,58 @@ Straipsnio punkto pakeitimai:
 5) rinkos reguliuotojas pagal šią dalį gautas įmokas privalo įmokėti į valstybės biudžetą ir jas tvarkyti Lietuvos Respublikos biudžeto sandaros įstatyme nustatyta tvarka;
 
 6) geležinkelio įmonių (vežėjų) sumokėtos įmokos naudojamos tik rinkos reguliuotojo funkcijoms finansuoti.
+TAR pastaba. 71 straipsnio 10 dalies 1 punkto nuostatos taikomos finansuojant geležinkelių transporto rinkos reguliuotojo veiklą 2026 metais ir vėlesniais kalendoriniais metais.
 
-TAR pastaba. 71 straipsnio 10 dalies nuostatos yra taikomos apskaičiuojant ir mokant 2017 metų ir vėlesnių metų geležinkelio įmonių (vežėjų) įmokas.
-
-Papildyta straipsniu:
-[Nr. XII-2488](../pakeitimai/2016/XII-2488.md), 2016-06-23, paskelbta TAR 2016-07-04, i. k. 2016-18458
+Straipsnio pakeitimai:
+[Nr. XV-390](../pakeitimai/2025/XV-389.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12144
 
 8 straipsnis. Neteko galios nuo 2011-10-08.
 Straipsnio pakeitimai:
 [Nr. XI-1595](../pakeitimai/2011/XI-1595.md), 2011-09-22, Žin., 2011, Nr. 121-5703 (2011-10-08)
 
-9 straipsnis. Viešosios geležinkelių infrastruktūros objektų, Lietuvos valstybei nuosavybės teise priklausančių geležinkelių paslaugų įrenginių statyba ir uždarymas (likvidavimas), jų užkonservavimas
+9 straipsnis. Viešosios geležinkelių infrastruktūros objektų, Lietuvos valstybei nuosavybės teise priklausančių geležinkelių paslaugų įrenginių statyba ir uždarymas
 
-1. Sprendimą dėl viešosios geležinkelių infrastruktūros objektų, Lietuvos valstybei nuosavybės teise priklausančių geležinkelių paslaugų įrenginių uždarymo (likvidavimo), jų užkonservavimo ir naujų objektų statybos priima Vyriausybė.
+1. Sprendimą dėl naujų viešosios geležinkelių infrastruktūros objektų, Lietuvos valstybei nuosavybės teise priklausysiančių geležinkelių paslaugų įrenginių, taip pat valstybinės reikšmės magistralinių geležinkelių linijų, regioninės reikšmės geležinkelių linijų ar šių linijų atkarpų, geležinkelio stočių uždarymo priima Vyriausybė.
 
-2. Pasiūlymus Vyriausybei dėl viešosios geležinkelių infrastruktūros objektų, Lietuvos valstybei nuosavybės teise priklausančių geležinkelių paslaugų įrenginių uždarymo (likvidavimo), jų užkonservavimo ir naujų objektų statybos teikia Lietuvos Respublikos susisiekimo ministras, atsižvelgdamas į viešosios geležinkelių infrastruktūros valdytojo pasiūlymus, jeigu tokie pasiūlymai buvo pateikti, ar (ir) savivaldybė, kurios teritorijoje yra atitinkamas viešosios geležinkelių infrastruktūros objektas ar Lietuvos valstybei nuosavybės teise priklausantis geležinkelių paslaugų įrenginys. Teikime turi būti nurodytos objektų statybos ar (ir) uždarymo (likvidavimo), jų užkonservavimo priežastys, teikiamų pasiūlymų ekonominis, socialinis bei aplinkosauginis pagrindimas.
+2. Sprendimą dėl viešosios geležinkelių infrastruktūros objektų, Lietuvos valstybei nuosavybės teise priklausančių geležinkelių paslaugų įrenginių, išskyrus įrenginius, nurodytus šio straipsnio 1 dalyje, kurių vieneto likutinė vertė, neatsižvelgiant į viešosios geležinkelių infrastruktūros valdytojo buhalterinėje apskaitoje pripažintą nuvertėjimą, yra 100 000 eurų ar didesnė, uždarymo priima susisiekimo ministras, o sprendimą dėl šioje dalyje nurodytų objektų, kurių vieneto likutinė vertė, neatsižvelgiant į viešosios geležinkelių infrastruktūros valdytojo buhalterinėje apskaitoje pripažintą nuvertėjimą, yra mažesnė kaip 100 000 eurų, uždarymo priima viešosios geležinkelių infrastruktūros valdytojas, gavęs rašytinį susisiekimo ministro sutikimą.
 
-3. Žemė naujų viešosios geležinkelių infrastruktūros objektų, Lietuvos valstybei nuosavybės teise priklausančių geležinkelių paslaugų įrenginių statybai suteikiama Lietuvos Respublikos žemės įstatymo nustatyta tvarka. Visuomenės poreikiams paimta ir kaip valstybinė žemė Nekilnojamojo turto registre įregistruota žemė, kurioje numatoma statyti naujus ar rekonstruoti esamus viešosios geležinkelių infrastruktūros objektus ar Lietuvos valstybei nuosavybės teise priklausančius geležinkelių paslaugų įrenginius, Nacionalinės žemės tarnybos prie Aplinkos ministerijos (toliau – Nacionalinė žemės tarnyba) vadovo sprendimu Vyriausybės nustatyta tvarka perduodama valdyti ir naudoti patikėjimo teise viešosios geležinkelių infrastruktūros valdytojui.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-1050](../pakeitimai/2022/XIV-1050.md), 2022-04-26, paskelbta TAR 2022-05-06, i. k. 2022-09663
-[Nr. XIV-1323](../pakeitimai/2022/XIV-1323.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15651
-[Nr. XIV-2134](../pakeitimai/2023/XIV-2134.md), 2023-06-29, paskelbta TAR 2023-07-11, i. k. 2023-14327
+3. Pasiūlymus Vyriausybei dėl naujų viešosios geležinkelių infrastruktūros objektų, Lietuvos valstybei nuosavybės teise priklausysiančių geležinkelių paslaugų įrenginių statybos, valstybinės reikšmės magistralinių geležinkelių linijų ir regioninės reikšmės geležinkelių linijų ar jų atkarpų, geležinkelio stočių uždarymo teikia susisiekimo ministras, atsižvelgdamas į viešosios geležinkelių infrastruktūros valdytojo pasiūlymus ir (ar) viešosios geležinkelių infrastruktūros valdytojo sprendimą dėl valstybinės reikšmės magistralinės geležinkelių linijos, regioninės reikšmės geležinkelių linijos ar šių linijų atkarpų, geležinkelio stoties pripažinimo nereikalingais arba netinkamais (negalimais) naudoti, kai ketinama šiuos objektus uždaryti.
+
+4. Teikime Vyriausybei turi būti nurodyta:
+
+1) objektų statybos ar uždarymo priežastys;
+
+2) informacija apie šio straipsnio 5 dalyje nustatytų sąlygų tenkinimą tuo atveju, kai Vyriausybei siūloma uždaryti valstybinės reikšmės magistralinę geležinkelių liniją, regioninės reikšmės geležinkelių liniją ar šių linijų atkarpą;
+
+3) informacija apie šio straipsnio 6 dalyje nustatytų sąlygų tenkinimą, kai Vyriausybei siūloma uždaryti geležinkelio stotį;
+
+4) teikiamų pasiūlymų ekonominis, socialinis bei aplinkosauginis pagrindimas.
+
+5. Sprendimas uždaryti valstybinės reikšmės magistralinę geležinkelių liniją, regioninės reikšmės geležinkelių liniją ar šių linijų atkarpą, kitus viešosios geležinkelių infrastruktūros objektus priimamas, jeigu yra tenkinamos visos šios sąlygos:
+
+1) objektas nebuvo naudojamas geležinkelių transporto paslaugoms teikti daugiau kaip 5 metus; šiame punkte nurodytas laikotarpis pradedamas skaičiuoti kitą kalendorinę dieną po to, kai tam tikras objektas buvo paskutinį kartą naudotas keleivių, bagažo ir (ar) krovinių vežimo geležinkelių transportu paslaugoms teikti;
+
+2) šio Kodekso 24 straipsnio 1 dalies 7 punkte nurodyti viešosios geležinkelių infrastruktūros naudotojai, savivaldybės, kurios teritorijoje yra tam tikras objektas, atstovai konsultacijų su jais metu raštu viešosios geležinkelių infrastruktūros valdytojui nepateikia informacijos, kad yra poreikis naudotis minėtais objektais geležinkelių transporto paslaugoms teikti;
+
+3) geležinkelių infrastruktūros valdytojai ir (ar) geležinkelių paslaugų įrenginių operatoriai, kurių valdomi objektai yra tiesiogiai susiję su objektu, kurį svarstoma uždaryti, konsultacijų su jais metu raštu viešosios geležinkelių infrastruktūros valdytojui nepateikia informacijos, kad prieštarauja tam tikro objekto uždarymui.
+
+6. Sprendimas uždaryti geležinkelio stotį, kitus Lietuvos valstybei nuosavybės teise priklausančius geležinkelių paslaugų įrenginius priimamas, jeigu yra tenkinamos visos šios sąlygos:
+
+1) šio Kodekso 24 straipsnio 1 dalies 7 punkte nurodyti viešosios geležinkelių infrastruktūros naudotojai, savivaldybės, kurios teritorijoje yra įrenginys, kurį svarstoma uždaryti, atstovai konsultacijų su jais metu raštu viešosios geležinkelių infrastruktūros valdytojui nepateikia informacijos, kad yra poreikis naudotis minėtais įrenginiais su geležinkelių transportu susijusioms pagrindinėms, papildomoms ir (ar) pagalbinėms paslaugoms teikti;
+
+2) geležinkelių infrastruktūros valdytojai ir (ar) geležinkelių paslaugų įrenginių operatoriai, kurių valdomi objektai ir (ar) įrenginiai yra tiesiogiai susiję su įrenginiu, kurį svarstoma uždaryti, konsultacijų su jais metu raštu viešosios geležinkelių infrastruktūros valdytojui nepateikia informacijos, kad prieštarauja tam tikro įrenginio uždarymui;
+
+3) Lietuvos valstybei nuosavybės teise priklausantis geležinkelių paslaugų įrenginys, kurį svarstoma uždaryti, nebuvo eksploatuojamas bent 2 metus iš eilės; šiame punkte nurodytas laikotarpis pradedamas skaičiuoti kitą kalendorinę dieną po dienos, kai tam tikras įrenginys buvo paskutinį kartą naudotas su geležinkelių transportu susijusioms pagrindinėms, papildomoms ir (ar) pagalbinėms paslaugoms teikti;
+
+4) atlikus Reglamento (ES) 2017/2177 15 straipsnyje nurodytas procedūras neatsiranda norinčių eksploatuoti šį įrenginį.
+
+7. Uždaryto viešosios geležinkelių infrastruktūros objekto, Lietuvos valstybei nuosavybės teise priklausančių geležinkelių paslaugų įrenginių turto vertės nurašymo sąnaudos nuo sprendimo uždaryti šį objektą įsigaliojimo dienos neskaičiuojamos.
+
+8. Uždarius tam tikrą viešosios geležinkelių infrastruktūros objektą, Lietuvos valstybei nuosavybės teise priklausantį geležinkelių paslaugų įrenginį, prieiga naudotis šiuo objektu ar šiuo įrenginiu vežimo geležinkelių transportu paslaugoms teikti ar su geležinkelių transportu susijusioms pagrindinėms, papildomos ir (ar) pagalbinėms paslaugoms teikti nesuteikiama.
 
 Straipsnio pakeitimai:
 [Nr. XIII-1858](../pakeitimai/2016/XII-2488.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00218
+[Nr. XV-390](../pakeitimai/2025/XV-389.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12144
 
 10 straipsnis. Geležinkelio įmonės (vežėjo) licencija
 
@@ -691,7 +678,7 @@ Straipsnio pakeitimai:
 
 101 straipsnis. Privalomasis civilinės atsakomybės draudimas
 
-1. Geležinkelio įmonių (vežėjų) civilinė atsakomybė privalo būti draudžiama privalomuoju civilinės atsakomybės draudimu, kurio objektas yra draudėjo turtiniai interesai, susiję su draudėjo civiline atsakomybe trečiajam asmeniui už žalą, atsiradusią dėl draudėjo vykdomos keleivių, bagažo ir (ar) krovinių vežimo vietiniais ir (ar) tarptautiniais maršrutais Europos Sąjungos teritorijoje, kombinuotojo keleivių vežimo vietiniais maršrutais veiklos, o šio Kodekso 28 straipsnio 3 dalyje nurodytų įmonių civilinė atsakomybė privalo būti draudžiama privalomuoju civilinės atsakomybės draudimu, kurio objektas yra draudėjo turtiniai interesai, susiję su draudėjo civiline atsakomybe trečiajam asmeniui už žalą, atsiradusią dėl draudėjo geležinkelių riedmenų naudojimo viešojoje geležinkelių infrastruktūroje veiklos.
+1. Geležinkelio įmonių (vežėjų) civilinė atsakomybė privalo būti draudžiama privalomuoju civilinės atsakomybės draudimu, kurio objektas yra draudėjo turtiniai interesai, susiję su draudėjo civiline atsakomybe trečiajam asmeniui už žalą trečiojo asmens turtui, sveikatai, tai yra kūno sužalojimą arba kitą fizinę ar psichinę žalą – dvasinius išgyvenimus, nepatogumus, dvasinį sukrėtimą, emocinę depresiją, pažeminimą, bendravimo galimybių sumažėjimą ir kitą žalą gyvybei, (toliau – žala), atsiradusią dėl draudėjo vykdomos keleivių, bagažo ir (ar) krovinių vežimo vietiniais ir (ar) tarptautiniais maršrutais Europos Sąjungos teritorijoje, kombinuotojo keleivių vežimo vietiniais maršrutais veiklos. Asmens, vykdančio keleivių vežimo siaurojo geležinkelio riedmenimis veiklą, civilinė atsakomybė privalo būti draudžiama privalomuoju civilinės atsakomybės draudimu, kurio objektas yra draudėjo turtiniai interesai, susiję su draudėjo civiline atsakomybe trečiajam asmeniui už žalą, atsiradusią dėl draudėjo vykdomos keleivių vežimo siauruoju geležinkeliu veiklos, o šio Kodekso 28 straipsnio 3 dalyje nurodytų įmonių civilinė atsakomybė privalo būti draudžiama privalomuoju civilinės atsakomybės draudimu, kurio objektas yra draudėjo turtiniai interesai, susiję su draudėjo civiline atsakomybe trečiajam asmeniui už žalą, atsiradusią dėl draudėjo geležinkelių riedmenų naudojimo viešojoje geležinkelių infrastruktūroje veiklos.
 
 2. Minimali geležinkelio įmonės (vežėjo) privalomojo civilinės atsakomybės draudimo suma turi būti:
 
@@ -699,45 +686,45 @@ Straipsnio pakeitimai:
 
 2) nuo 2027 m. sausio 1 d. – 1 mln. eurų vienam draudžiamajam įvykiui ir 5 mln. eurų visiems draudžiamiesiems įvykiams per metus.
 
-3. Minimali šio Kodekso 28 straipsnio 3 dalyje nurodytos įmonės privalomojo civilinės atsakomybės draudimo suma turi būti 100 000 eurų vienam draudžiamajam įvykiui ir 500 000 eurų visiems draudžiamiesiems įvykiams per metus.
+3. Minimali asmens, vykdančio keleivių vežimo siaurojo geležinkelio riedmenimis veiklą, privalomojo civilinės atsakomybės draudimo suma turi būti 250 000 eurų vienam draudžiamajam įvykiui ir 700 000 eurų visiems draudžiamiesiems įvykiams per metus. Minimali šio Kodekso 28 straipsnio 3 dalyje nurodytos įmonės privalomojo civilinės atsakomybės draudimo suma turi būti 100 000 eurų vienam draudžiamajam įvykiui ir 500 000 eurų visiems draudžiamiesiems įvykiams per metus.
 
-4. Draudžiamasis įvykis yra geležinkelio įmonės (vežėjo) ar šio Kodekso 28 straipsnio 3 dalyje nurodytų įmonių civilinės atsakomybės atsiradimas dėl draudimo sutarties galiojimo metu geležinkelio įmonės (vežėjo) ar šio Kodekso 28 straipsnio 3 dalyje nurodytų įmonių vykdytos keleivių, bagažo ir (ar) krovinių vežimo vietiniais ir (ar) tarptautiniais maršrutais Europos Sąjungos teritorijoje, kombinuotojo keleivių vežimo vietiniais maršrutais ar geležinkelių riedmenų naudojimo viešojoje geležinkelių infrastruktūroje veiklos pasekmių, net jeigu šios pasekmės atsirado pasibaigus draudimo sutarčiai, jeigu draudėjui ar draudikui pareikštas reikalavimas atlyginti žalą atitinka visas šias sąlygas:
+4. Draudžiamasis įvykis yra geležinkelio įmonės (vežėjo), asmens, vykdančio keleivių vežimo siaurojo geležinkelio riedmenimis veiklą, ar šio Kodekso 28 straipsnio 3 dalyje nurodytų įmonių civilinės atsakomybės atsiradimas dėl draudimo sutarties galiojimo metu geležinkelio įmonės (vežėjo), asmens, vykdančio keleivių vežimo siaurojo geležinkelio riedmenimis veiklą, ar šio Kodekso 28 straipsnio 3 dalyje nurodytų įmonių vykdytos keleivių, bagažo ir (ar) krovinių vežimo vietiniais ir (ar) tarptautiniais maršrutais Europos Sąjungos teritorijoje, kombinuotojo keleivių vežimo vietiniais maršrutais veiklos, keleivių vežimo siaurojo geležinkelio riedmenimis veiklos ar geležinkelių riedmenų naudojimo viešojoje geležinkelių infrastruktūroje veiklos pasekmių, net jeigu šios pasekmės atsirado pasibaigus draudimo sutarčiai, jeigu draudėjui ar draudikui pareikštas reikalavimas atlyginti žalą atitinka visas šias sąlygas:
 
 1) yra pateiktas kaip rašytinė pretenzija arba ieškinys;
 
 2) yra pareikštas draudimo sutarties galiojimo metu ir draudimo sutarties šalių nustatytu laikotarpiu, ne trumpesniu negu vieni metai nuo draudimo sutarties pabaigos;
 
-3) yra pareikštas dėl žalos, kuri atsirado dėl geležinkelio įmonės (vežėjo) vykdomos keleivių, bagažo vežimo vietiniais ir (ar) tarptautiniais maršrutais Europos Sąjungos teritorijoje, kombinuotojo keleivių vežimo vietiniais maršrutais veiklos ir (ar) geležinkelio įmonės (vežėjo) vykdomos krovinių vežimo vietiniais ir (ar) tarptautiniais maršrutais Europos Sąjungos teritorijoje veiklos ar šio Kodekso 28 straipsnio 3 dalyje nurodytų įmonių vykdomos geležinkelių riedmenų naudojimo viešojoje geležinkelių infrastruktūroje veiklos.
+3) yra pareikštas dėl žalos, kuri atsirado dėl geležinkelio įmonės (vežėjo) vykdomos keleivių, bagažo vežimo vietiniais ir (ar) tarptautiniais maršrutais Europos Sąjungos teritorijoje, kombinuotojo keleivių vežimo vietiniais maršrutais veiklos ir (ar) geležinkelio įmonės (vežėjo) vykdomos krovinių vežimo vietiniais ir (ar) tarptautiniais maršrutais Europos Sąjungos teritorijoje veiklos, asmens, vykdančio keleivių vežimo siaurojo geležinkelio riedmenimis veiklą, vykdomos keleivių vežimo siaurojo geležinkelio riedmenimis veiklos ar šio Kodekso 28 straipsnio 3 dalyje nurodytų įmonių vykdomos geležinkelių riedmenų naudojimo viešojoje geležinkelių infrastruktūroje veiklos.
 
-5. Vienu draudžiamuoju įvykiu laikomas įvykis, kai geležinkelio įmonė (vežėjas) ar šio Kodekso 28 straipsnio 3 dalyje nurodytos įmonės tais pačiais neteisėtais veiksmais padarė žalą, neatsižvelgiant į tai, kad dėl tokio įvykio buvo padaryta žalos daugiau negu vienam nukentėjusiam trečiajam asmeniui. Jeigu žalos padarymo momento neįmanoma nustatyti, laikoma, kad žala padaryta tuo momentu, kai geležinkelio įmonei (vežėjui) ar šio Kodekso 28 straipsnio 3 dalyje nurodytoms įmonėms ar draudikui buvo pareikštas pirmasis reikalavimas atlyginti žalą.
+5. Vienu draudžiamuoju įvykiu laikomas įvykis, kai geležinkelio įmonė (vežėjas), asmuo, vykdantis keleivių vežimo siaurojo geležinkelio riedmenimis veiklą, ar šio Kodekso 28 straipsnio 3 dalyje nurodytos įmonės tais pačiais neteisėtais veiksmais padarė žalą, neatsižvelgiant į tai, kad dėl tokio įvykio buvo padaryta žalos daugiau negu vienam nukentėjusiam trečiajam asmeniui. Jeigu žalos padarymo momento neįmanoma nustatyti, laikoma, kad žala padaryta tuo momentu, kai geležinkelio įmonei (vežėjui), asmeniui, vykdančiam keleivių vežimo siaurojo geležinkelio riedmenimis veiklą, ar šio Kodekso 28 straipsnio 3 dalyje nurodytoms įmonėms ar draudikui buvo pareikštas pirmasis reikalavimas atlyginti žalą.
 
-6. Jeigu trečiajam asmeniui dėl geležinkelio įmonės (vežėjo) vykdomos keleivių, bagažo ir (ar) krovinių vežimo vietiniais ir (ar) tarptautiniais maršrutais Europos Sąjungos teritorijoje, kombinuotojo keleivių vežimo vietiniais maršrutais ar šio Kodekso 28 straipsnio 3 dalyje nurodytų įmonių vykdomos geležinkelių riedmenų naudojimo viešojoje geležinkelių infrastruktūroje veiklos padaryta žala padidėjo po to, kai trečiasis asmuo pareiškė draudėjui ar draudikui šio straipsnio 4 dalyje nustatytas sąlygas atitinkantį reikalavimą, vėlesnis reikalavimo atlyginti padidėjusią žalą pateikimas yra draudžiamasis įvykis, jeigu jis pateiktas nepažeidžiant Civilinio kodekso 1.125 straipsnio 8 dalyje nustatyto ieškinio senaties termino.
+6. Jeigu trečiajam asmeniui dėl geležinkelio įmonės (vežėjo) vykdomos keleivių, bagažo ir (ar) krovinių vežimo vietiniais ir (ar) tarptautiniais maršrutais Europos Sąjungos teritorijoje, kombinuotojo keleivių vežimo vietiniais maršrutais veiklos, asmens, vykdančio keleivių vežimo siaurojo geležinkelio riedmenimis veiklą, vykdomos keleivių vežimo siaurojo geležinkelio riedmenimis veiklos ar šio Kodekso 28 straipsnio 3 dalyje nurodytų įmonių vykdomos geležinkelių riedmenų naudojimo viešojoje geležinkelių infrastruktūroje veiklos padaryta žala padidėjo po to, kai trečiasis asmuo pareiškė draudėjui ar draudikui šio straipsnio 4 dalyje nustatytas sąlygas atitinkantį reikalavimą, vėlesnis reikalavimo atlyginti padidėjusią žalą pateikimas yra draudžiamasis įvykis, jeigu jis pateiktas nepažeidžiant Civilinio kodekso 1.125 straipsnio 9 dalyje nustatyto ieškinio senaties termino.
 
 7. Draudikas yra atleidžiamas nuo išmokos mokėjimo, jeigu:
 
-1) žala atsirado dėl geležinkelio įmonės (vežėjo) ar šio Kodekso 28 straipsnio 3 dalyje nurodytų įmonių ir (ar) trečiųjų asmenų veiksmų siekiant neteisėtai gauti draudimo išmoką;
+1) žala atsirado dėl geležinkelio įmonės (vežėjo), asmens, vykdančio keleivių vežimo siaurojo geležinkelio riedmenimis veiklą, ar šio Kodekso 28 straipsnio 3 dalyje nurodytų įmonių ir (ar) trečiųjų asmenų veiksmų siekiant neteisėtai gauti draudimo išmoką;
 
-2) žala atsirado dėl kitos geležinkelio įmonės (vežėjo) ar šio Kodekso 28 straipsnio 3 dalyje nurodytų įmonių veiklos, nesusijusios su keleivių, bagažo ir (ar) krovinių vežimu vietiniais ir (ar) tarptautiniais maršrutais, kombinuotuoju keleivių vežimu vietiniais maršrutais ar geležinkelių riedmenų naudojimu;
+2) žala atsirado dėl kitos geležinkelio įmonės (vežėjo), asmens, vykdančio keleivių vežimo siaurojo geležinkelio riedmenimis veiklą, ar šio Kodekso 28 straipsnio 3 dalyje nurodytų įmonių veiklos, nesusijusios su keleivių, bagažo ir (ar) krovinių vežimu vietiniais ir (ar) tarptautiniais maršrutais, kombinuotuoju keleivių vežimu vietiniais maršrutais, keleivių vežimu siaurojo geležinkelio riedmenimis ar geležinkelių riedmenų naudojimu;
 
-3) atsirado finansinė žala, kuri nėra susijusi su žalos padarymu trečiojo asmens turtui, sveikatai, gyvybei ir (ar) neatsirado kaip žalos nukentėjusio trečiojo asmens turtui, sveikatai, gyvybei pasekmė;
+3) atsirado finansinė žala, kuri nėra susijusi su žalos trečiojo asmens turtui, sveikatai, gyvybei padarymu ir (ar) kuri neatsirado kaip žalos nukentėjusio trečiojo asmens turtui, sveikatai, gyvybei pasekmė;
 
 4) žala atsirado dėl sutartinių įsipareigojimų nevykdymo ar netinkamo įvykdymo;
 
-5) žala atsirado dėl geležinkelio įmonės (vežėjo) ar šio Kodekso 28 straipsnio 3 dalyje nurodytų įmonių tyčinės veikos, išskyrus socialiai vertingus tyčinius veiksmus (būtinąją gintį, pilietinės pareigos atlikimą ir kita);
+5) žala atsirado dėl geležinkelio įmonės (vežėjo), asmens, vykdančio keleivių vežimo siaurojo geležinkelio riedmenimis veiklą, ar šio Kodekso 28 straipsnio 3 dalyje nurodytų įmonių tyčinės veikos, išskyrus socialiai vertingus tyčinius veiksmus (būtinąją gintį, pilietinės pareigos atlikimą ir kita);
 
-6) žalą patiria geležinkelio įmonės (vežėjo) ar šio Kodekso 28 straipsnio 3 dalyje nurodytų įmonių darbuotojas dėl nelaimingų atsitikimų darbe ar susirgimų profesine liga;
+6) žalą patiria geležinkelio įmonės (vežėjo), asmens, vykdančio keleivių vežimo siaurojo geležinkelio riedmenimis veiklą, ar šio Kodekso 28 straipsnio 3 dalyje nurodytų įmonių darbuotojas dėl nelaimingų atsitikimų darbe ar susirgimų profesine liga;
 
 7) žala atsirado dėl žemės drebėjimo, potvynio, kitos stichinės nelaimės, karo veiksmų, teroristinių išpuolių, esant branduolinės energijos poveikiui ar nepaprastajai padėčiai;
 
 8) žala atsirado dėl oro, vandens, žemės užteršimo, atsitikusio dėl nestaigaus ir tikėto įvykio, kurio priežastis yra lėtas ar laipsniškas veiksnys arba pasikartojantys įvykiai;
 
-9) žala atsirado dėl geležinkelio įmonės (vežėjo) krovinių vežimo tam nepritaikytais geležinkelių riedmenimis arba geležinkelio įmonės (vežėjo) ar šio Kodekso 28 straipsnio 3 dalyje nurodytų įmonių naudojamų geležinkelių riedmenų gedimų ar defektų, jeigu jie buvo nustatyti atitinkamuose dokumentuose iki žalą sukėlusio įvykio ir jeigu geležinkelio įmonė (vežėjas) ar šio Kodekso 28 straipsnio 3 dalyje nurodytos įmonės ar jos atstovai apie šiuos gedimus ar defektus žinojo;
+9) žala atsirado dėl geležinkelio įmonės (vežėjo) krovinių vežimo tam nepritaikytais geležinkelių riedmenimis arba geležinkelio įmonės (vežėjo), asmens, vykdančio keleivių vežimo siaurojo geležinkelio riedmenimis veiklą, ar šio Kodekso 28 straipsnio 3 dalyje nurodytų įmonių, asmens, vykdančio keleivių vežimo siaurojo geležinkelio riedmenimis veiklą, naudojamų geležinkelių riedmenų gedimų ar defektų, jeigu jie buvo nustatyti atitinkamuose dokumentuose iki žalą sukėlusio įvykio ir jeigu geležinkelio įmonė (vežėjas), asmuo, vykdantis keleivių vežimo siaurojo geležinkelio riedmenimis veiklą, ar šio Kodekso 28 straipsnio 3 dalyje nurodytos įmonės ar jų atstovai apie šiuos gedimus ar defektus žinojo;
 
-10) žala atsirado dėl teisės aktuose nustatytų pavojingųjų krovinių vežimo geležinkelių transportu reikalavimų pažeidimų;
+10) žala atsirado dėl teisės aktuose, reglamentuojančiuose pavojingųjų krovinių vežimo geležinkelių transportu veiklą, nustatytų reikalavimų pažeidimų;
 
-11) žala atsirado dėl geležinkelio įmonės (vežėjo) ar šio Kodekso 28 straipsnio 3 dalyje nurodytų įmonių darbuotojo veiksmų, padarytų apsvaigus nuo alkoholio, narkotinių, toksinių ar psichotropinių medžiagų;
+11) žala atsirado dėl geležinkelio įmonės (vežėjo), asmens, vykdančio keleivių vežimo siaurojo geležinkelio riedmenimis veiklą, ar šio Kodekso 28 straipsnio 3 dalyje nurodytų įmonių darbuotojo veiksmų, padarytų apsvaigus nuo alkoholio, narkotinių, toksinių ar psichotropinių medžiagų;
 
-12) žala atsirado dėl geležinkelio įmonės (vežėjo) ar šio Kodekso 28 straipsnio 3 dalyje nurodytų įmonių veiklos geležinkelio keliais, kuriais geležinkelių transporto eismas draudžiamas, vykdymo;
+12) žala atsirado dėl geležinkelio įmonės (vežėjo), asmens, vykdančio keleivių vežimo siaurojo geležinkelio riedmenimis veiklą, ar šio Kodekso 28 straipsnio 3 dalyje nurodytų įmonių veiklos geležinkelio keliais, kuriais geležinkelių transporto eismas draudžiamas, vykdymo;
 
 13) žala atsirado dėl geležinkelio įmonės (vežėjo) vežamų krovinių netekimo, dingimo ar sunaikinimo;
 
@@ -745,19 +732,20 @@ Straipsnio pakeitimai:
 
 15) žala atsirado dėl bet kokio vabzdžių, graužikų, parazitų, bakterijų, virusų, grybelių, sporų poveikio;
 
-16) žala atsirado dėl ilgalaikių organinių teršalų poveikio;
+16) žala atsirado dėl ilgalaikio organinių teršalų poveikio;
 
 17) žala atsirado tiesiogiai ar netiesiogiai dėl nelegalaus bet kokių informacinių sistemų blokavimo, įsilaužimo į jas, operacijų trukdymo, bet kokio tipo kompiuterių viruso.
 
-8. Draudikas yra atleidžiamas nuo išmokos dalies, viršijančios Reglamente (EB) Nr. 1371/2007 nustatytą sumą, mokėjimo tuo atveju, kai žala atsirado dėl rankinio ir (ar) registruoto bagažo sugadinimo ar praradimo.
+8. Draudikas yra atleidžiamas nuo išmokos dalies, viršijančios Reglamente (ES) 2021/782 nustatytą sumą, mokėjimo tuo atveju, kai žala atsirado dėl rankinio ir (ar) registruoto bagažo sugadinimo ar praradimo.
 
 9. Privalomojo civilinės atsakomybės draudimo taisykles nustato Vyriausybė ar jos įgaliotos institucijos.
-
 Kodeksas papildytas straipsniu:
 [Nr. XII-235](../pakeitimai/2013/XII-235.md), 2013-04-18, Žin., 2013, Nr. 46-2242 (2013-05-07)
+
 Straipsnio pakeitimai:
 [Nr. XII-1725](../pakeitimai/2015/XII-1725.md), 2015-05-19, paskelbta TAR 2015-05-28, i. k. 2015-08225
 [Nr. XIV-772](../pakeitimai/2021/XIV-632.md), 2021-12-14, paskelbta TAR 2021-12-28, i. k. 2021-27357
+[Nr. XV-390](../pakeitimai/2025/XV-389.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12144
 
 11 straipsnis. Neteko galios nuo 2021-01-01
 Straipsnio naikinimas:
@@ -795,6 +783,10 @@ Nr. X-653, 2006-06-08, Žin., 2006, Nr. 72-2672 (2006-06-28)
 [Nr. XI-1595](../pakeitimai/2011/XI-1595.md), 2011-09-22, Žin., 2011, Nr. 121-5703 (2011-10-08)
 Straipsnio dalies pakeitimai:
 [Nr. XIV-772](../pakeitimai/2021/XIV-632.md), 2021-12-14, paskelbta TAR 2021-12-28, i. k. 2021-27357
+
+11. Savivaldybė gali iš dalies finansuoti geležinkelio įmonės (vežėjo) nuostolius, patirtus teikiant viešąsias paslaugas jų teritorijoje naujuose ir jau vykdomuose maršrutuose nepriklausomai nuo to, ar maršrutas atitinka Vyriausybės ar jos įgaliotos institucijos nustatytus viešųjų paslaugų poreikio nustatymo kriterijus.
+Papildyta straipsnio dalimi:
+[Nr. XV-390](../pakeitimai/2025/XV-389.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12144
 
 Straipsnio pakeitimai:
 [Nr. XIII-1857](../pakeitimai/2016/XII-2488.md), 2018-12-20, paskelbta TAR 2019-01-03, i. k. 2019-00093
@@ -868,7 +860,9 @@ Straipsnio pakeitimai:
 
 2. Valstybinės reikšmės magistralinės geležinkelių linijos yra į tarptautinių geležinkelių linijų tinklą įtrauktos geležinkelių linijos ir kitos reikšmingos šalies ūkiui linijos, kurių sąrašą tvirtina Vyriausybė.
 
-3. Regioninės reikšmės geležinkelių linijos yra geležinkelių linijos, skirtos susisiekimui tarp atskirų miestų (gyvenviečių), kurių sąrašą tvirtina susisiekimo ministras.
+3. Regioninės reikšmės geležinkelių linijos yra susisiekimui tarp atskirų miestų (gyvenviečių) skirtos geležinkelių linijos. Šių linijų sąrašą tvirtina Vyriausybė.
+Straipsnio dalies pakeitimai:
+[Nr. XV-390](../pakeitimai/2025/XV-389.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12144
 
 16 straipsnis. Neteko galios nuo 2021-01-01
 Straipsnio naikinimas:
@@ -891,25 +885,20 @@ Straipsnio pakeitimai:
 
 19 straipsnis. Geležinkelio kelių ir jų įrenginių, geležinkelio želdinių apsaugos zonos
 
-1. Geležinkelio keliams ir jų įrenginiams yra nustatomos apsaugos zonos, kurios skirstomos į viešosios geležinkelių infrastruktūros kelių ir jų įrenginių apsaugos, geležinkelių paslaugų įrenginiams priskiriamų geležinkelio kelių ir jų įrenginių apsaugos, privažiuojamųjų geležinkelio kelių ir jų įrenginių apsaugos, siaurųjų geležinkelių (600 mm ir 750 mm pločio vėžės) ir jų įrenginių apsaugos zonas. Geležinkelio želdiniams nustatomos geležinkelio želdinių apsaugos zonos.
-Straipsnio dalies pakeitimai:
-[Nr. XV-200](../pakeitimai/2025/XV-200.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08775
+1. Geležinkelio keliams ir jų įrenginiams yra nustatomos apsaugos zonos, kurios skirstomos į viešosios geležinkelių infrastruktūros kelių ir jų įrenginių apsaugos, geležinkelių paslaugų įrenginiams priskiriamų geležinkelio kelių ir jų įrenginių apsaugos, privažiuojamųjų geležinkelio kelių ir jų įrenginių apsaugos, geležinkelių paslaugų įrenginiams priskiriamų geležinkelio kelių ir jų įrenginių apsaugos, siaurųjų geležinkelių (750 mm pločio vėžės) ir jų įrenginių apsaugos bei geležinkelio želdinių apsaugos zonos.
 
-2. Geležinkelio kelius ir įrenginius prižiūrinčios įmonės techniniai darbuotojai ir jų įgalioti asmenys turi teisę laisvai vaikščioti šių kelių ir jų įrenginių apsaugos zonoje, atlikti remonto, statybos ar kitus darbus, susijusius su geležinkelių transporto objektų naudojimu, važinėti, kasti žemę, kirsti medžius ir krūmus, tiesti vamzdynus, kabelius, oro elektros ir ryšių linijas. Apie tai ši įmonė turi informuoti žemės savininkus ar naudotojus ir įstatymų nustatyta tvarka atlyginti jiems padarytus nuostolius. Likviduojant geležinkelių transporto katastrofas, eismo įvykius, riktus ir jų padarinius arba siekiant jų išvengti, leidžiama privažiuoti prie geležinkelių transporto objektų taip, kaip reikia pagal situaciją, o padaryti nuostoliai atlyginami įstatymų nustatyta tvarka. Tais atvejais, kai medžiai, jų grupės, krūmai auga miško paskirties žemėje, miško naudotojai, kitais atvejais – geležinkelių infrastruktūros valdytojai turi užtikrinti, kad medžiai, jų grupės, krūmai nekeltų pavojaus geležinkelių transporto eismo saugai, priešingu atveju tokie medžiai, jų grupės, krūmai kertami, genimi susisiekimo ministro nustatyta tvarka, o nuostoliai atlyginami įstatymų nustatyta tvarka. Medžių ir krūmų pripažinimo keliančiais pavojų geležinkelių transporto eismo saugai sąlygas ir tvarką nustato susisiekimo ministras.
+2. Geležinkelio kelius ir jų įrenginius prižiūrinčios įmonės techniniai darbuotojai ir jų įgalioti asmenys turi teisę laisvai vaikščioti šių kelių ir jų įrenginių apsaugos zonoje, atlikti remonto, statybos ar kitus darbus, susijusius su geležinkelių transporto objektų naudojimu, važinėti, kasti žemę, kirsti medžius ir krūmus, tiesti vamzdynus, kabelius, oro elektros ir ryšių linijas. Apie tai ši įmonė turi informuoti žemės savininkus ar naudotojus ir įstatymų nustatyta tvarka atlyginti jiems padarytus nuostolius. Likviduojant geležinkelių avarijas (toliau – avarija) ir geležinkelių incidentus (toliau – incidentas) ir jų padarinius arba siekiant jų išvengti, leidžiama privažiuoti prie geležinkelių transporto objektų taip, kaip reikia pagal situaciją, o padaryti nuostoliai atlyginami įstatymų nustatyta tvarka.
 
-3. Geležinkelio želdinių apsaugos techniniai darbuotojai turi teisę laisvai vaikščioti geležinkelio želdinių apsaugos zonoje, sodinti apsaugines želdinių juostas ir kirsti želdinius, keliančius pavojų geležinkelių transporto eismo saugai, įrengti apsaugos nuo sniego, smėlio, vėjo, vandens užtvaras ir sutvirtinti dirvą. Apie tai turi būti informuoti žemės savininkai ar naudotojai. Padarius nuostolių, jie atlyginami įstatymų nustatyta tvarka.
+3. Tais atvejais, kai medžiai, jų grupės, krūmai auga miško paskirties žemėje, miško naudotojai, kitais atvejais – geležinkelių infrastruktūros valdytojai turi užtikrinti, kad medžiai, jų grupės, krūmai nekeltų pavojaus geležinkelių transporto eismo saugai, priešingu atveju tokie medžiai, jų grupės, krūmai kertami, genimi susisiekimo ministro nustatyta tvarka, o nuostoliai atlyginami įstatymų nustatyta tvarka. Medžių ir krūmų pripažinimo keliančiais pavojų geležinkelių transporto eismo saugai sąlygas ir tvarką nustato susisiekimo ministras.
 
-4. Neteko galios nuo 2022-01-01
-Straipsnio dalies naikinimas:
-[Nr. XIV-772](../pakeitimai/2021/XIV-632.md), 2021-12-14, paskelbta TAR 2021-12-28, i. k. 2021-27357
-
-5. Geležinkelio kelių ir jų įrenginių, geležinkelio želdinių apsaugos zonų dydis ir specialiosios žemės naudojimo sąlygos šiose zonose nustatytos Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatyme.
-
+4. Geležinkelio kelių ir jų įrenginių, geležinkelio želdinių apsaugos zonų dydis ir specialiosios žemės naudojimo sąlygos šiose zonose nustatytos Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatyme.
 Straipsnio pakeitimai:
 Nr. X-653, 2006-06-08, Žin., 2006, Nr. 72-2672 (2006-06-28)
+
 Straipsnio pakeitimai:
 [Nr. XII-1725](../pakeitimai/2015/XII-1725.md), 2015-05-19, paskelbta TAR 2015-05-28, i. k. 2015-08225
 [Nr. XIII-2176](../pakeitimai/2019/XIII-2176.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09950
+[Nr. XV-390](../pakeitimai/2025/XV-389.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12144
 
 20 straipsnis. Geležinkelio kelio susikirtimo su automobilių keliais ir pėsčiųjų srautais vietų įrengimas
 
@@ -960,21 +949,28 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-588](../pakeitimai/2016/XII-2488.md), 2017-06-30, paskelbta TAR 2017-07-11, i. k. 2017-11957
 
-5. Privažiuojamieji geležinkelio keliai, jiems priskirti krovimo barai, teritorija turi atitikti Techninio geležinkelių naudojimo nuostatų bei kitų teisės aktų reikalavimus. Jų priežiūrą, remontą savo lėšomis atlieka savininkas arba naudotojas. Už eismo saugą minėtose vietose atsako atitinkamai savininkas arba naudotojas.
+5. Privažiuojamieji geležinkelio keliai, jiems priskirti krovimo barai, teritorija turi atitikti reikalavimus, nustatytus susisiekimo ministro tvirtinamuose techninio geležinkelių naudojimo nuostatuose. Jų priežiūrą, remontą savo lėšomis atlieka savininkas arba valdytojas. Už geležinkelių transporto eismo saugą minėtose vietose atsako privažiuojamojo geležinkelio kelio valdytojas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-390](../pakeitimai/2025/XV-389.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12144
 
-6. Viešosios geležinkelių infrastruktūros valdytojo ir privažiuojamojo geležinkelio kelio savininko arba naudotojo santykiai reguliuojami sutartimi.
+6. Viešosios geležinkelių infrastruktūros valdytojo ir privažiuojamojo geležinkelio kelio savininko arba valdytojo santykiai reguliuojami sutartimi.
+Straipsnio dalies pakeitimai:
+[Nr. XV-390](../pakeitimai/2025/XV-389.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12144
 
 Straipsnio pakeitimai:
 [Nr. XII-235](../pakeitimai/2013/XII-235.md), 2013-04-18, Žin., 2013, Nr. 46-2242 (2013-05-07)
 
 KETVIRTASIS SKIRSNIS
-VIEŠOSIOS GELEŽINKELIŲ INFRASTRUKTŪROS VALDYMAS, NAUDOJIMAS IR PRIEŽIŪRA
+VIEŠOSIOS GELEŽINKELIŲ INFRASTRUKTŪROS VALDYMAS, NAUDOJIMAS, PRIEŽIŪRA IR DISPONAVIMAS JA
+Pakeistas skirsnio pavadinimas:
+[Nr. XV-390](../pakeitimai/2025/XV-389.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12144
 
 23 straipsnis. Viešosios geležinkelių infrastruktūros valdymas, naudojimas ir disponavimas ja, jos pripažinimas nereikalinga arba netinkama (negalima) naudoti
 
-1. Šio Kodekso ir įstatymų, kuriuose reguliuojami valstybės turto valdymo, naudojimo ir disponavimo juo teisiniai santykiai, nustatyta tvarka viešąją geležinkelių infrastruktūrą patikėjimo teise valdo, naudoja, ja disponuoja viešosios geležinkelių infrastruktūros valdytoja – akcinės bendrovės „Lietuvos geležinkeliai“ viešosios geležinkelių infrastruktūros valdytojo funkcijoms vykdyti įsteigta dukterinė bendrovė.
+1. Šio Kodekso ir įstatymų, kuriuose reguliuojami valstybės turto valdymo, naudojimo ir disponavimo juo teisiniai santykiai, nustatyta tvarka viešąją geležinkelių infrastruktūrą, taip pat kitą valstybei nuosavybės teise priklausantį turtą, kuris funkcine paskirtimi susijęs su viešąja geležinkelių infrastruktūra ir (arba) kuris reikalingas viešajai geležinkelių infrastruktūrai eksploatuoti, tai yra inžinerinius nuotekų, vandens tiekimo, lietaus vandens surinkimo, drenažo tinklus, nuotekų valymo talpas ir kitus panašius įrenginius, ar kitą viešosios geležinkelių infrastruktūros valdytojo funkcijoms vykdyti perduotą valstybės turtą (toliau kartu – kitas valstybės turtas) patikėjimo teise valdo, naudoja, jais disponuoja viešosios geležinkelių infrastruktūros valdytoja – akcinės bendrovės „Lietuvos geležinkeliai“ viešosios geležinkelių infrastruktūros valdytojo funkcijoms vykdyti įsteigta dukterinė bendrovė.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1858](../pakeitimai/2016/XII-2488.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00218
+[Nr. XV-390](../pakeitimai/2025/XV-389.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12144
 
 2. Neteko galios 2019-12-08.
 Straipsnio dalies pakeitimai:
@@ -984,14 +980,16 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1858](../pakeitimai/2016/XII-2488.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00218
 
-4. Viešosios geležinkelių infrastruktūros turtas yra valdomas pagal šio turto patikėjimo sutartį, kurią su viešosios geležinkelių infrastruktūros valdytoju sudaro Susisiekimo ministerija. Šioje dalyje nurodyto turto patikėjimo sutartis galioja, kol akcinės bendrovės „Lietuvos geležinkeliai“ įsteigtai dukterinei bendrovei yra pavesta vykdyti šio Kodekso 24 straipsnyje nurodytas viešosios geležinkelių infrastruktūros valdytojo funkcijas. Sukurtą naują ar modernizuotą viešosios geležinkelių infrastruktūros turtą inventorizuoja ir Nekilnojamojo turto registre registruoja viešosios geležinkelių infrastruktūros valdytojas valstybės biudžeto lėšomis. Viešosios geležinkelių infrastruktūros valdytojas parengia ir tvarko šio Kodekso 24 straipsnyje nurodytoms viešosios infrastruktūros valdytojo funkcijoms vykdyti naudojamo turto ir patikėjimo teise valdomo viešosios geležinkelių infrastruktūros turto sąrašą, atskirai išskirdamas patikėjimo teise valdomą viešosios geležinkelių infrastruktūros turtą, į kurį atsižvelgus nustatoma, kokio finansavimo reikia viešosios geležinkelių infrastruktūros turtui atnaujinti ir modernizuoti, taip pat atskirai nurodo viešosios geležinkelių infrastruktūros atnaujinimo ir modernizavimo išlaidas.
+4. Viešosios geležinkelių infrastruktūros turtas ir kitas valstybės turtas yra valdomas pagal šio turto patikėjimo sutartį, kurią su viešosios geležinkelių infrastruktūros valdytoju sudaro Susisiekimo ministerija. Šioje dalyje nurodyto turto patikėjimo sutartis galioja, kol akcinės bendrovės „Lietuvos geležinkeliai“ įsteigtai dukterinei bendrovei yra pavesta vykdyti šio Kodekso 24 straipsnyje nurodytas viešosios geležinkelių infrastruktūros valdytojo funkcijas. Europos Sąjungos, valstybės biudžeto lėšomis, viešosios geležinkelių infrastruktūros valdytojo pajamomis, gautomis teikiant geležinkelio įmonėms (vežėjams) prieigą naudotis viešąja geležinkelių infrastruktūra, ir viešosios geležinkelių infrastruktūros valdytojo veiklai vykdyti paimtų paskolų, kurios grąžinamos ir palūkanos mokamos valstybės biudžeto lėšomis ar šioje dalyje nurodytomis pajamomis, lėšomis pastatytas (įrengtas) viešosios geležinkelių infrastruktūros turtas ir kitas valstybės turtas priklauso valstybės nuosavybei. Naują ar modernizuotą viešosios geležinkelių infrastruktūros turtą ir kitą valstybės turtą inventorizuoja ir Nekilnojamojo turto registre registruoja viešosios geležinkelių infrastruktūros valdytojas valstybės biudžeto lėšomis. Viešosios geležinkelių infrastruktūros valdytojas parengia ir tvarko šio Kodekso 24 straipsnyje nurodytoms viešosios geležinkelių infrastruktūros valdytojo funkcijoms vykdyti naudojamo turto sąrašą, atskirai išskirdamas patikėjimo teise valdomą viešosios geležinkelių infrastruktūros turtą ir kitą valstybės turtą, į kurį atsižvelgus nustatoma, kokio finansavimo reikia viešosios geležinkelių infrastruktūros turtui atnaujinti ir modernizuoti, taip pat atskirai nurodo viešosios geležinkelių infrastruktūros atnaujinimo ir modernizavimo išlaidas.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1858](../pakeitimai/2016/XII-2488.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00218
 [Nr. XIV-772](../pakeitimai/2021/XIV-632.md), 2021-12-14, paskelbta TAR 2021-12-28, i. k. 2021-27357
+[Nr. XV-390](../pakeitimai/2025/XV-389.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12144
 
-5. Sprendimus dėl viešosios geležinkelių infrastruktūros objektų pripažinimo nereikalingais arba netinkamais (negalimais) naudoti priima viešosios geležinkelių infrastruktūros valdytojas. Sprendimai dėl nereikalingais arba netinkamais (negalimais) naudoti pripažintų viešosios geležinkelių infrastruktūros objektų perdavimo priimami Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatymo nustatyta tvarka. Sprendimą dėl nereikalingu arba netinkamu (negalimu) naudoti pripažinto viešosios geležinkelių infrastruktūros objekto, kurio likutinė vertė, neatsižvelgiant į viešosios geležinkelių infrastruktūros valdytojo buhalterinėje apskaitoje pripažintą nuvertėjimą, yra 25 tūkstančiai eurų ir didesnė, nurašymo priima Vyriausybė, o sprendimą dėl nereikalingu arba netinkamu (negalimu) naudoti pripažinto viešosios geležinkelių infrastruktūros objekto, kurio likutinė vertė, neatsižvelgiant į viešosios geležinkelių infrastruktūros valdytojo buhalterinėje apskaitoje pripažintą nuvertėjimą, yra mažesnė negu 25 tūkstančiai eurų, nurašymo priima viešosios geležinkelių infrastruktūros valdytojas, gavęs rašytinį Susisiekimo ministerijos sutikimą.
+5. Sprendimus dėl viešosios geležinkelių infrastruktūros objektų ir kito valstybės turto pripažinimo nereikalingais arba netinkamais (negalimais) naudoti priima viešosios geležinkelių infrastruktūros valdytojas. Sprendimai dėl nereikalingais arba netinkamais (negalimais) naudoti pripažintų viešosios geležinkelių infrastruktūros objektų ir kito valstybės turto perdavimo priimami Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatymo nustatyta tvarka. Sprendimą dėl nereikalingu arba netinkamu (negalimu) naudoti pripažinto viešosios geležinkelių infrastruktūros objekto ir kito valstybės turto, kurių vieneto likutinė vertė, neatsižvelgiant į viešosios geležinkelių infrastruktūros valdytojo buhalterinėje apskaitoje pripažintą nuvertėjimą, yra 100 000 eurų ir didesnė, nurašymo priima Vyriausybė, o sprendimą dėl nereikalingu arba netinkamu (negalimu) naudoti pripažinto viešosios geležinkelių infrastruktūros objekto ir kito valstybės turto, kurių vieneto likutinė vertė, neatsižvelgiant į viešosios geležinkelių infrastruktūros valdytojo buhalterinėje apskaitoje pripažintą nuvertėjimą, yra mažesnė negu 100 000 eurų, nurašymo priima viešosios geležinkelių infrastruktūros valdytojas, gavęs rašytinį susisiekimo ministro sutikimą. Priimant sprendimą dėl nereikalingu arba netinkamu (negalimu) naudoti pripažinto viešosios geležinkelių infrastruktūros turto ir kito valstybės turto nurašymo, kartu priimamas sprendimas ir dėl liekamųjų medžiagų valdymo.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1858](../pakeitimai/2016/XII-2488.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00218
+[Nr. XV-390](../pakeitimai/2025/XV-389.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12144
 
 6. Viešosios geležinkelių infrastruktūros valdytojui netaikomi įstatymuose, kuriuose reguliuojami valstybės turto valdymo teisiniai santykiai, nustatyti apribojimai dėl valstybei nuosavybės teise priklausančios viešosios geležinkelių infrastruktūros objektų nuomos. Viešosios geležinkelių infrastruktūros objektus viešosios geležinkelių infrastruktūros valdytojas gali išnuomoti Vyriausybės nustatyta tvarka šiais atvejais ir sąlygomis:
 
@@ -1045,7 +1043,9 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XIII-1858](../pakeitimai/2016/XII-2488.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00218
 
-8) taisyklės, pagal kurias būtų priimami sprendimai įvykus didelio masto viešosios geležinkelių infrastruktūros valdymo sutrikimams ir geležinkelių transporto katastrofoms, geležinkelių transporto eismo įvykiams ar geležinkelių transporto riktams, įskaitant šių įvykių padarinių likvidavimo planus, viešosios geležinkelių infrastruktūros kokybės ir finansavimo užtikrinimo sutarties nutraukimo prieš terminą ir viešosios geležinkelių infrastruktūros naudotojų informavimo laiku taisykles;
+8) taisyklės, pagal kurias būtų priimami sprendimai įvykus didelio masto viešosios geležinkelių infrastruktūros valdymo sutrikimams ir avarijoms ar incidentams, įskaitant šių įvykių padarinių likvidavimo planus, viešosios geležinkelių infrastruktūros kokybės ir finansavimo užtikrinimo sutarties nutraukimo prieš terminą ir viešosios geležinkelių infrastruktūros naudotojų informavimo laiku taisykles;
+Straipsnio punkto pakeitimai:
+[Nr. XV-390](../pakeitimai/2025/XV-389.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12144
 
 9) taisomosios priemonės, kurių reikia imtis, jeigu kuri nors iš viešosios geležinkelių infrastruktūros kokybės ir finansavimo užtikrinimo sutarties šalių pažeidžia savo sutartinius įsipareigojimus arba išskirtinėmis aplinkybėmis, susijusiomis su valstybės finansavimo neskyrimu ar nepakankamu skyrimu (tai apima naujų derybų dėl viešosios geležinkelių infrastruktūros kokybės ir finansavimo sutarties ir šios sutarties nutraukimo prieš terminą sąlygas ir tvarką).
 
@@ -1053,10 +1053,24 @@ Straipsnio punkto pakeitimai:
 
 15. Susisiekimo ministerija ir viešosios geležinkelių infrastruktūros valdytojas per 5 darbo dienas nuo kreipimosi į juos dienos privalo pareiškėjams ir pateikusiems prašymą potencialiems pareiškėjams pateikti informaciją dėl viešosios geležinkelių infrastruktūros kokybės ir finansavimo užtikrinimo sutarties. Susisiekimo ministerija ir viešosios geležinkelių infrastruktūros valdytojas savo interneto svetainėse skelbia viešosios geležinkelių infrastruktūros kokybės ir finansavimo užtikrinimo sutarties projektą ir nurodo, per kokį terminą galima pareikšti nuomonę dėl šios sutarties turinio. Pasirašyta viešosios geležinkelių infrastruktūros kokybės ir finansavimo sutartis skelbiama Susisiekimo ministerijos ir viešosios geležinkelių infrastruktūros valdytojo interneto svetainėse per vieną mėnesį nuo šios sutarties pasirašymo dienos.
 
-16. Viešosios geležinkelių infrastruktūros kokybės ir finansavimo užtikrinimo sutartyje planuojamas valstybės biudžeto finansavimas turi būti pakankamas, kad tais atvejais, kai veiklos sąlygos yra įprastos, per ne ilgesnį kaip 5 metų laikotarpį būtų išlaikytas viešosios geležinkelių infrastruktūros valdytojo pajamų, gautų iš užmokesčio už minimalųjį prieigos paketą, užmokesčio už naudojimąsi viešąja geležinkelių infrastruktūra tranzito geležinkelių transportu paslaugoms teikti, užmokesčio už skirtus, bet nepanaudotus viešosios geležinkelių infrastruktūros pajėgumus, papildomų pajamų iš kitos komercinės veiklos, negrąžinamų pajamų iš privačių šaltinių ir valstybės biudžeto lėšų ir sąnaudų, patirtų vykdant Kodekso 24 straipsnyje nurodytas viešosios geležinkelių infrastruktūros valdytojo funkcijas, balansas. Viešosios geležinkelių infrastruktūros valdytojas susisiekimo ministro nustatyta tvarka parengia ir paskelbia veiklos planą, suderintą su Vyriausybės tvirtinama nacionaline susisiekimo plėtros programa ir atitinkantį viešosios geležinkelių infrastruktūros kokybės ir finansavimo užtikrinimo sutartyje planuojamą valstybės biudžeto finansavimą.
+16. Viešosios geležinkelių infrastruktūros kokybės ir finansavimo užtikrinimo sutartyje numatomas valstybės biudžeto finansavimas, išskyrus atvejį, kai Vyriausybė ar jos įgaliota institucija įpareigoja viešosios geležinkelių infrastruktūros valdytoją jo veiklos pajamas ir sąnaudas subalansuoti be valstybės biudžeto lėšų, turėtų būti pakankamas, kad tais atvejais, kai geležinkelio įmonių (vežėjų) veiklos Lietuvos Respublikos geležinkelių tinkle sąlygos yra įprastos, per ne ilgesnį kaip 5 metų laikotarpį būtų išlaikytas viešosios geležinkelių infrastruktūros valdytojo pajamų, gautų iš užmokesčio už minimalųjį prieigos paketą, užmokesčio už naudojimąsi viešąja geležinkelių infrastruktūra tranzito geležinkelių transportu paslaugoms teikti, užmokesčio už skirtus, bet nepanaudotus viešosios geležinkelių infrastruktūros pajėgumus, papildomų pajamų iš kitos komercinės veiklos, negrąžinamų pajamų iš privačių šaltinių ir valstybės biudžeto lėšų ir sąnaudų, patirtų vykdant šio Kodekso 24 straipsnyje nurodytas viešosios geležinkelių infrastruktūros valdytojo funkcijas, išskyrus sąnaudas, kurios nevertinamos apskaičiuojant valstybės biudžeto lėšų poreikį viešosios geležinkelių infrastruktūros valdytojo veiklos pajamoms ir sąnaudoms subalansuoti, balansas.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1858](../pakeitimai/2016/XII-2488.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00218
 [Nr. XIV-772](../pakeitimai/2021/XIV-632.md), 2021-12-14, paskelbta TAR 2021-12-28, i. k. 2021-27357
+[Nr. XV-390](../pakeitimai/2025/XV-389.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12144
+
+161. Viešosios geležinkelių infrastruktūros valdytojas gali būti įpareigotas jo veiklos pajamas ir sąnaudas subalansuoti be valstybės biudžeto lėšų, tik jei vežimas geležinkelių transportu gali konkuruoti su vežimu kitų rūšių transportu
+Papildyta straipsnio dalimi:
+[Nr. XV-390](../pakeitimai/2025/XV-389.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12144
+
+162. Susisiekimo ministras, siekdamas užtikrinti valstybės biudžeto lėšų panaudojimo pagrįstumą ir ekonomiškumą, nustato viešosios geležinkelių infrastruktūros valdytojo veiklos pajamų ir sąnaudų balansavimo tvarką, kurioje, be kita ko, nurodo sąnaudas, kurios nevertinamos apskaičiuojant valstybės biudžeto lėšų poreikį viešosios geležinkelių infrastruktūros valdytojo veiklos pajamoms ir sąnaudoms subalansuoti, ir detalizuoja skirtų valstybės biudžeto lėšų naudojimo ir atsiskaitymo už jų panaudojimą tvarką
+Papildyta straipsnio dalimi:
+[Nr. XV-390](../pakeitimai/2025/XV-389.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12144
+
+163. Viešosios geležinkelių infrastruktūros valdytojas susisiekimo ministro nustatyta tvarka parengia ir paskelbia veiklos planą, kuriame nurodytos viešosios geležinkelių infrastruktūros atnaujinimo, modernizavimo ir plėtros priemonės turi atitikti Vyriausybės tvirtinamoje nacionalinėje susisiekimo plėtros programoje nurodytas pažangos priemones, susijusias su viešosios geležinkelių infrastruktūros atnaujinimu, modernizavimu ir plėtra, ir kuris atitinka viešosios geležinkelių infrastruktūros kokybės ir finansavimo užtikrinimo sutartyje planuojamą valstybės biudžeto finansavimą.
+
+Papildyta straipsnio dalimi:
+[Nr. XV-390](../pakeitimai/2025/XV-389.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12144
 
 17. Neteko galios 2019-12-08.
 Straipsnio dalies pakeitimai:
@@ -1068,15 +1082,20 @@ Straipsnio pakeitimai:
 Straipsnio pakeitimai:
 [Nr. XII-2488](../pakeitimai/2016/XII-2488.md), 2016-06-23, paskelbta TAR 2016-07-04, i. k. 2016-18458
 
-231 straipsnis. Viešosios geležinkelių infrastruktūros objektų, Lietuvos valstybei nuosavybės teise priklausančių geležinkelių paslaugų įrenginių užimamos valstybinės žemės perdavimas, valdymas ir naudojimas
+231 straipsnis. Valstybinės žemės perdavimo viešosios geležinkelių infrastruktūros valdytojui, šios žemės valdymo ir naudojimo ypatumai
 
-1. Viešosios geležinkelių infrastruktūros objektų, Lietuvos valstybei nuosavybės teise priklausančių geležinkelių paslaugų įrenginių užimama valstybinė žemė Nacionalinės žemės tarnybos vadovo sprendimu Vyriausybės nustatyta tvarka perduodama valdyti ir naudoti patikėjimo teise viešosios geležinkelių infrastruktūros valdytojui.
+1. Viešosios geležinkelių infrastruktūros objektų, kito valstybės turto, Lietuvos valstybei nuosavybės teise priklausančių geležinkelių paslaugų įrenginių ir jiems eksploatuoti reikalingo valstybės turto užimama, taip pat šioje dalyje nurodytam turtui modernizuoti ar atnaujinti reikalinga valstybinė žemė Nacionalinės žemės tarnybos prie Aplinkos ministerijos (toliau – Nacionalinė žemės tarnyba) vadovo sprendimu Žemės įstatymo ir Vyriausybės nustatyta tvarka perduodama valdyti ir naudoti patikėjimo teise viešosios geležinkelių infrastruktūros valdytojui.
 
 2. Viešosios geležinkelių infrastruktūros objektų užimama valstybinė žemė, kurią viešosios geležinkelių infrastruktūros valdytojas valdo ir naudoja patikėjimo teise, perduodama laikinai neatlygintinai naudotis valstybės institucijoms ir įstaigoms, kurių veikla geležinkelių infrastruktūros objektuose privaloma pagal Lietuvos Respublikos įstatymus.
+
+3. Nurašius arba perduodant kitiems asmenims nereikalingu arba netinkamu (negalimu) naudoti pripažintą viešosios geležinkelių infrastruktūros turtą, kitą valstybės turtą, Lietuvos valstybei nuosavybės teise priklausantį geležinkelių paslaugų įrenginį ar jam eksploatuoti reikalingą valstybės turtą, šio turto užimtas valstybinės žemės sklypas arba valstybinės žemės sklypo dalis, prireikus viešosios geležinkelių infrastruktūros valdytojui Žemės įstatymo nustatyta tvarka atidalijus valstybinės žemės sklypo dalį, reikalingą perduodamam turtui eksploatuoti, Vyriausybės nustatyta tvarka grąžinama Nacionalinei žemės tarnybai.
+
+4. Valstybei nuosavybės teise priklausanti žemė naujų viešosios geležinkelių infrastruktūros objektų ir kito valstybės turto, Lietuvos valstybei nuosavybės teise priklausysiančių geležinkelių paslaugų įrenginių ir kito valstybei nuosavybės teise priklausysiančio turto, kuris reikalingas šiems įrenginiams eksploatuoti, statybai, Nacionalinės žemės tarnybos vadovo sprendimu Žemės įstatymo ir Vyriausybės nustatyta tvarka perduodama valdyti ir naudoti patikėjimo teise viešosios geležinkelių infrastruktūros valdytojui.
 
 Straipsnio pakeitimai:
 [Nr. XII-2363](../pakeitimai/2016/XII-2363.md), 2016-05-19, paskelbta TAR 2016-06-02, i. k. 2016-14733
 [Nr. XIV-2134](../pakeitimai/2023/XIV-2134.md), 2023-06-29, paskelbta TAR 2023-07-11, i. k. 2023-14327
+[Nr. XV-390](../pakeitimai/2025/XV-389.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12144
 
 24 straipsnis. Viešosios geležinkelių infrastruktūros valdytojo funkcijos
 
@@ -1090,7 +1109,9 @@ Straipsnio pakeitimai:
 
 4) įgyvendinti viešosios geležinkelių infrastruktūros plėtros programas ir projektus;
 
-5) eksploatuoti viešąją geležinkelių infrastruktūrą, išskyrus sprendimų, kurie pagal šį Kodeksą priskirti Lietuvos Respublikos susisiekimo ministrui, priėmimą;
+5) eksploatuoti viešąją geležinkelių infrastruktūrą, kitą valstybės turtą, išskyrus sprendimų, kurie pagal šį Kodeksą priskirti susisiekimo ministrui, priėmimą;
+Straipsnio punkto pakeitimai:
+[Nr. XV-390](../pakeitimai/2025/XV-389.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12144
 
 6) teikti minimalųjį prieigos paketą sudarančias paslaugas;
 
@@ -1123,7 +1144,9 @@ Straipsnio pakeitimai:
 
 2. Viešosios geležinkelių infrastruktūros valdytojas negali tiesiogiai ar netiesiogiai suteikti paskolos geležinkelio įmonėms (vežėjams), o geležinkelio įmonės (vežėjai) negali tiesiogiai ar netiesiogiai suteikti paskolos viešosios geležinkelių infrastruktūros valdytojui, išskyrus šio straipsnio 3 dalyje nustatytą atvejį.
 
-3. Vertikaliosios integracijos įmonių grupės juridiniai asmenys vieni kitiems paskolas teikia, išmoka, grąžina ir moka palūkanas pagal rinkos kainą ir sąlygas, atitinkančias juridinio asmens, kuriam suteikiama paskola, rizikingumą.
+3. Vertikaliosios integracijos įmonių grupės juridiniai asmenys vieni kitiems paskolas teikia, išmoka, grąžina ir moka palūkanas pagal rinkos kainą ir sąlygas, atitinkančias juridinio asmens, kuriam suteikiama paskola, rizikingumą, užtikrindami, kad vertikaliosios integracijos įmonių grupės juridiniams asmenims teikiant, išmokant, grąžinant ir mokant vieni kitiems paskolas nebus pažeisti šio straipsnio 7 dalyje ir šio Kodekso 12 straipsnio 10 dalyje nustatyti reikalavimai dėl tikslinio lėšų ir pajamų, gautų vykdant konkrečią geležinkelių transporto veiklą, panaudojimo.
+Straipsnio dalies pakeitimai:
+[Nr. XV-390](../pakeitimai/2025/XV-389.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12144
 
 4. Viešosios geležinkelių infrastruktūros valdytojo įsiskolinimai turi būti apskaitomi ir administruojami atskirai nuo kitiems vertikaliosios integracijos įmonių grupės juridiniams asmenims priskiriamų įsiskolinimų. Mokėjimo nurodymus tokiems įsiskolinimams padengti gali atlikti vertikaliosios integracijos įmonių grupės juridinis asmuo, kontroliuojantis viešosios geležinkelių infrastruktūros valdytoją ir geležinkelio įmonę (vežėją), arba kitas vertikaliosios integracijos įmonių grupės juridinis asmuo.
 
@@ -1643,7 +1666,9 @@ Papildyta straipsniu:
 
 298 straipsnis. Naudojimosi viešąja geležinkelių infrastruktūra, įvykus nenumatytiems atvejams, apribojimai
 
-1. Jeigu dėl geležinkelių transporto katastrofos, geležinkelių transporto eismo įvykio, geležinkelių transporto rikto, viešosios geležinkelių infrastruktūros, geležinkelių riedmenų techninių gedimų, atsiradusių juos naudojant geležinkelių infrastruktūroje ar geležinkelių paslaugų įrenginiuose, fizinių asmenų, kuriems draudžiama būti pavojingojoje geležinkelio zonoje, daiktų buvimo geležinkelio kelyje sutrinka geležinkelių transporto eismas, viešosios geležinkelių infrastruktūros valdytojas privalo imtis visų būtinų priemonių įprastai padėčiai atkurti. Šiuo tikslu jis iš anksto parengia nenumatytų atvejų planą, kuriame turi būti nurodyti asmenys (įskaitant geležinkelio įmones (vežėjus), valstybės institucijas ir įstaigas), kurie turi būti informuoti apie geležinkelių transporto eismą, sutrikusį dėl šioje dalyje nurodytų priežasčių.
+1. Jeigu dėl avarijos ar incidento, viešosios geležinkelių infrastruktūros, geležinkelių riedmenų techninių gedimų, atsiradusių juos naudojant geležinkelių infrastruktūroje ar geležinkelių paslaugų įrenginiuose, fizinių asmenų, kuriems draudžiama būti pavojingojoje geležinkelio zonoje, daiktų buvimo geležinkelio kelyje sutrinka geležinkelių transporto eismas, viešosios geležinkelių infrastruktūros valdytojas privalo imtis visų būtinų priemonių įprastai padėčiai atkurti. Šiuo tikslu jis iš anksto parengia nenumatytų atvejų planą, kuriame turi būti nurodyti asmenys (įskaitant geležinkelio įmones (vežėjus), valstybės institucijas ir įstaigas), kurie turi būti informuoti apie geležinkelių transporto eismą, sutrikusį dėl šioje dalyje nurodytų priežasčių.
+Straipsnio dalies pakeitimai:
+[Nr. XV-390](../pakeitimai/2025/XV-389.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12144
 
 2. Jeigu dėl šio straipsnio 1 dalyje nurodytų priežasčių laikinai negalima naudotis viešąja geležinkelių infrastruktūra, viešosios geležinkelių infrastruktūros valdytojas gali neperspėjęs apriboti galimybę naudotis skirtais viešosios geležinkelių infrastruktūros pajėgumais tokiam laikui, kurio reikia geležinkelių transporto eismui atkurti. Tokiu atveju viešosios geležinkelių infrastruktūros valdytojas informuoja geležinkelio įmones (vežėjus), kurios gali netekti galimybės pasinaudoti joms skirtais viešosios geležinkelių infrastruktūros pajėgumais (arba ta galimybė gali būti apribota).
 
@@ -1728,19 +1753,29 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XIV-772](../pakeitimai/2021/XIV-632.md), 2021-12-14, paskelbta TAR 2021-12-28, i. k. 2021-27357
 
-3) kaupiamieji kelynai, traukinių formavimo ir manevravimo įrenginiai;
+3) kaupiamieji kelynai, geležinkelio keliai, kuriuose atliekami manevravimo ir traukinių formavimo veiksmai, kiti traukinių formavimo ir manevravimo įrenginiai;
+Straipsnio punkto pakeitimai:
+[Nr. XV-390](../pakeitimai/2025/XV-389.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12144
 
 4) postovio geležinkelio keliai;
 
-5) geležinkelių riedmenų techninės priežiūros įrenginiai, išskyrus įrenginius, skirtus greitųjų traukinių ar kitų rūšių geležinkelių riedmenų, kuriems reikalingi specialieji įrenginiai, didelio masto geležinkelių riedmenų techninei priežiūrai atlikti;
+5) įrenginiai, kuriuose atliekami geležinkelių riedmenų techninės priežiūros, remonto darbai (depai, cechai, dirbtuvės), išskyrus geležinkelių paslaugų įrenginius, skirtus greitųjų traukinių ar kitų rūšių geležinkelių riedmenų, kuriems reikalingi specialieji įrenginiai, didelio masto geležinkelių riedmenų techninei priežiūrai atlikti;
+Straipsnio punkto pakeitimai:
+[Nr. XV-390](../pakeitimai/2025/XV-389.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12144
 
-6) kiti techniniai įrenginiai, valymo ir plovimo įrenginiai;
+6) įrenginiai, kuriuose teikiamos geležinkelių riedmenų valymo ir plovimo paslaugos, taip pat kiti panašūs geležinkelių paslaugų įrenginiai;
+Straipsnio punkto pakeitimai:
+[Nr. XV-390](../pakeitimai/2025/XV-389.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12144
 
 7) jūrų ir vidaus vandenų uostų įrenginiai;
 
-8) techninės pagalbos įrenginiai;
+8) traukiniai, suformuoti avarijų ir incidentų padariniams likviduoti ir (ar) pagalbai geležinkelio kelyje suteikti, taip pat kiti panašūs techninės pagalbos įrenginiai;
+Straipsnio punkto pakeitimai:
+[Nr. XV-390](../pakeitimai/2025/XV-389.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12144
 
-9) kuro pildymo įrenginiai;
+9) statiniai ir įrenginiai, kurie naudojami elektriniuose geležinkelių riedmenyse įrengtoms elektros energijos kaupimo sistemoms įkrauti, taip pat statiniai ir įrenginiai, kurie naudojami geležinkelių riedmenims parengti, kad fiziškai pakeitus aširačius geležinkelių riedmenys galėtų važiuoti kitokio pločio vėžės geležinkelio keliu, kuro pildymo įranga ir kiti panašūs geležinkelių paslaugų įrenginiai;
+Straipsnio punkto pakeitimai:
+[Nr. XV-390](../pakeitimai/2025/XV-389.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12144
 
 10) kiti geležinkelių paslaugų įrenginiai, kuriuose teikiamos šio Kodekso 303 straipsnio 2 ir 3 dalyse nurodytos paslaugos.
 
@@ -1757,7 +1792,9 @@ Straipsnio pakeitimai:
 
 4. Geležinkelių paslaugų įrenginių operatoriaus organizacinio ir sprendimų priėmimo nepriklausomumo užtikrinimas nereiškia, kad turi būti įsteigtas atskiras juridinis asmuo ir kad šį reikalavimą galima įvykdyti atitinkamai organizuojant skirtingus to paties juridinio asmens padalinius. Šiuo atveju juridinio asmens padalinys (padaliniai), vykdantis (vykdantys) juridinio asmens veiklą ir užimantis (užimantys) dominuojančią padėtį Lietuvos geležinkelių transporto paslaugų rinkoje, turi būti nepriklausomas (nepriklausomi) nuo juridinio asmens padalinio (padalinių), valdančio (valdančių) šio Kodekso 301 straipsnio 1–4, 7 ir 9 punktuose nurodytus geležinkelių paslaugų įrenginius.
 
-5. Lietuvos valstybei nuosavybės teise priklausantys geležinkelių paslaugų įrenginiai perduodami viešosios geležinkelių infrastruktūros valdytojui valdyti, naudoti ir disponuoti jais patikėjimo teise pagal patikėjimo sutartį, kurią su viešosios geležinkelių infrastruktūros valdytoju sudaro Susisiekimo ministerija. Šioje dalyje nurodyta turto patikėjimo sutartis galioja, kol akcinės bendrovės „Lietuvos geležinkeliai“ įsteigtai dukterinei bendrovei yra pavesta vykdyti viešosios geležinkelių infrastruktūros valdytojo funkcijas.
+5. Lietuvos valstybei nuosavybės teise priklausantys geležinkelių paslaugų įrenginiai ir jiems eksploatuoti reikalingas valstybės turtas perduodami viešosios geležinkelių infrastruktūros valdytojui valdyti, naudoti ir disponuoti jais patikėjimo teise pagal turto patikėjimo sutartį, kurią su viešosios geležinkelių infrastruktūros valdytoju sudaro Susisiekimo ministerija. Šioje dalyje nurodyta turto patikėjimo sutartis galioja, kol akcinės bendrovės „Lietuvos geležinkeliai“ įsteigtai dukterinei bendrovei yra pavesta vykdyti viešosios geležinkelių infrastruktūros valdytojo funkcijas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-390](../pakeitimai/2025/XV-389.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12144
 
 6. Geležinkelių paslaugų įrenginių operatorius privalo atskirai tvarkyti jo valdomų šio Kodekso 301 straipsnio 1–9 punktuose nurodytų geležinkelių paslaugų įrenginių apskaitą, sudaryti atskiras pelno (nuostolių) ataskaitas ir balansus. Viešosios geležinkelių infrastruktūros valdytojas parengia ir tvarko patikėjimo teise valdomų Lietuvos valstybei nuosavybės teise priklausančių geležinkelių paslaugų įrenginių sąrašą, taip pat atskirai nurodo šių įrenginių infrastruktūros atnaujinimo ir modernizavimo išlaidas.
 
@@ -1767,9 +1804,10 @@ Straipsnio pakeitimai:
 
 9. Kai šio Kodekso 301 straipsnio 1–9 punktuose nurodyti geležinkelių paslaugų įrenginiai ar jų dalis nenaudojami dvejus metus iš eilės arba ilgiau ir geležinkelio įmonė (vežėjas), šio Kodekso 28 straipsnio 3 dalyje nurodyta įmonė, manevravimo paslaugas teikianti įmonė ar pareiškėjas pateikia prašymą dėl prieigos prie šių įrenginių ar jų dalies, geležinkelių paslaugų įrenginių savininkas Reglamente (ES) 2017/2177 nustatytais atvejais ir tvarka paskelbia, kad šiais geležinkelių paslaugų įrenginiais ar jų dalimi galima naudotis išperkamosios nuomos ar nuomos sąlygomis. Lietuvos valstybei nuosavybės teise priklausantys geležinkelių paslaugų įrenginiai išnuomojami Vyriausybės nustatyta tvarka. Šiame straipsnyje nustatyti reikalavimai dėl išperkamosios nuomos netaikomi Lietuvos valstybei nuosavybės teise priklausantiems geležinkelių paslaugų įrenginiams.
 
-10. Vyriausybės nustatyta tvarka priimant sprendimus dėl nereikalingais arba netinkamais (negalimais) naudoti pripažintų Lietuvos valstybei nuosavybės teise priklausančių geležinkelių paslaugų įrenginių perdavimo ar juos nurašant, nuomojant Lietuvos valstybei nuosavybės teise priklausančius geležinkelių paslaugų įrenginius, mutatis mutandis taikomos šio Kodekso 23 straipsnio 5–10 dalių nuostatos.
+10. Sprendimus dėl Lietuvos valstybei nuosavybės teise priklausančių geležinkelių paslaugų įrenginių ir jiems eksploatuoti reikalingo valstybės turto pripažinimo nereikalingais arba netinkamais (negalimais) naudoti priima viešosios geležinkelių infrastruktūros valdytojas. Perduodant pripažintus nereikalingais arba netinkamais (negalimais) naudoti Lietuvos valstybei nuosavybės teise priklausančius geležinkelių paslaugų įrenginius ir jiems eksploatuoti reikalingą valstybės turtą ar juos nurašant, taip pat nuomojant Lietuvos valstybei nuosavybės teise priklausančius geležinkelių paslaugų įrenginius ir jiems eksploatuoti reikalingą valstybės turtą, mutatis mutandis taikomos šio Kodekso 23 straipsnio 5–10 dalių nuostatos.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2134](../pakeitimai/2023/XIV-2134.md), 2023-06-29, paskelbta TAR 2023-07-11, i. k. 2023-14327
+[Nr. XV-390](../pakeitimai/2025/XV-389.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12144
 
 11. Sukurtus naujus ar modernizuotus Lietuvos valstybei nuosavybės teise priklausančius geležinkelių paslaugų įrenginius inventorizuoja ir Nekilnojamojo turto registre registruoja viešosios geležinkelių infrastruktūros valdytojas valstybės biudžeto lėšomis.
 
@@ -1853,64 +1891,29 @@ Papildyta straipsnio dalimi:
 Papildyta skirsniu:
 [Nr. XII-2488](../pakeitimai/2016/XII-2488.md), 2016-06-23, paskelbta TAR 2016-07-04, i. k. 2016-18458
 
-PENKTASIS SKIRSNIS
-REIKALAVIMAI GELEŽINKELIŲ TRANSPORTO DARBUOTOJAMS
-
-31 straipsnis. Reikalavimai geležinkelių transporto darbuotojams
-
-1. Specialiuosius profesijų ir pareigybių kvalifikacinius reikalavimus geležinkelių transporto darbuotojams nustato atitinkamai geležinkelių infrastruktūros valdytojas ir geležinkelio įmonė (vežėjas).
-Straipsnio dalies pakeitimai:
-[Nr. XII-1725](../pakeitimai/2015/XII-1725.md), 2015-05-19, paskelbta TAR 2015-05-28, i. k. 2015-08225
-
-2. Reikalavimus darbuotojams, kurių darbas susijęs su traukinių eismu, nustato Geležinkelių transporto eismo saugos įstatymas.
-
-3. Geležinkelių transporto darbuotojų darbo drausmę reglamentuoja šis Kodeksas, Darbo kodeksas ir Vyriausybės patvirtintas Geležinkelių transporto darbuotojų drausmės statutas.
-
-Straipsnio pakeitimai:
-[Nr. XII-235](../pakeitimai/2013/XII-235.md), 2013-04-18, Žin., 2013, Nr. 46-2242 (2013-05-07)
-
-32 straipsnis. Geležinkelių transporto darbuotojų nušalinimas nuo darbo
-
-1. Geležinkelių transporto darbuotojas nušalinamas nuo darbo, jei:
-
-1) nustatytu laiku nebuvo galima patikrinti, ar jis atitinka suteiktą kvalifikaciją, nes darbuotojas be pateisinamų priežasčių patikrinime nedalyvavo;
-
-2) pakartotinai neišlaiko privalomo periodinio kvalifikacinių reikalavimų patikrinimo egzamino;
-
-3) dėl sveikatos būklės negali vykdyti savo pareigų, susijusių su geležinkelių transporto eismo saugos užtikrinimu arba geležinkelių infrastruktūros objektų priežiūra ar sauga;
-
-4) padarė drausmės pažeidimą, keliantį grėsmę eismo saugai, žmonių gyvybei ir sveikatai;
-
-5) padarė šiurkštų darbo pareigų pažeidimą, numatytą Darbo kodekse, ar kitokį darbo pareigų pažeidimą, numatytą Geležinkelių transporto darbuotojų drausmės statute;
-
-6) kitais Lietuvos Respublikos įstatymų nustatytais atvejais.
-
-2. Geležinkelių transporto darbuotojas nušalinamas nuo darbo Darbo kodekso ir Geležinkelių transporto darbuotojų drausmės statuto nustatyta tvarka.
+5 skirsnis. Neteko galios nuo 2025-08-01
+Skirsnio naikinimas:
+[Nr. XV-390](../pakeitimai/2025/XV-389.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12144
 
 ŠEŠTASIS SKIRSNIS
 KELEIVIŲ, BAGAŽO IR KROVINIŲ VEŽIMAS
 
-33 straipsnis. Keleivių ir bagažo vežimas
+33 straipsnis. Keleivių ir bagažo vežimas geležinkelių transportu
 
-1. Keleivių ir bagažo vežimo sąlygos ir tvarka, taip pat geležinkelio įmonės (vežėjo), keleivio, bagažo siuntėjo (gavėjo) teisės, pareigos ir atsakomybė, geležinkelių transportu keliaujančių neįgaliųjų arba ribotos judėsenos asmenų apsauga ir pagalbos taisyklės nustatytos Reglamente (EB) Nr. 1371/2007, šiame Kodekse, Civiliniame kodekse, Lietuvos Respublikos tarptautinėse sutartyse ir kituose teisės aktuose.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-772](../pakeitimai/2021/XIV-632.md), 2021-12-14, paskelbta TAR 2021-12-28, i. k. 2021-27357
+1. Keleivių ir bagažo vežimo geležinkelių transportu sąlygos ir tvarka, taip pat geležinkelio įmonės (vežėjo), keleivio, bagažo siuntėjo (gavėjo) teisės, pareigos ir atsakomybė, geležinkelių transportu keliaujančių asmenų su negalia ir riboto judumo asmenų apsauga ir pagalbos taisyklės nustatytos Reglamente (ES) 2021/782, šiame Kodekse, Civiliniame kodekse, Lietuvos Respublikos tarptautinėse sutartyse ir kituose teisės aktuose, reglamentuojančiuose keleivių ir bagažo vežimą geležinkelių transportu.
 
-2. Geležinkelio įmonė (vežėjas), teikianti keleivių ir bagažo vežimo geležinkelių transportu paslaugas, privalo sudaryti nenumatytų atvejų planus ir užtikrinti, kad šie planai būtų tinkamai koordinuojami su keleivių geležinkelio stoties operatoriumi ir viešosios geležinkelių infrastruktūros valdytoju tam, kad įvykus esminiam keleivių ir bagažo vežimo geležinkelių transportu paslaugų teikimo sutrikimui keleiviams būtų suteikta pagalba, kaip nustatyta Reglamento (EB) Nr. 1371/2007 18 straipsnyje.
-TAR pastaba. 33 straipsnio 2 dalyje nustatyti reikalavimai taikomi 2020–2021 metų tarnybinio traukinių tvarkaraščio galiojimo ir vėlesniais tarnybinio traukinių tvarkaraščio galiojimo laikotarpiais.
-Papildyta straipsnio dalimi:
-[Nr. XIII-1858](../pakeitimai/2016/XII-2488.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00218
+2. Asmens, vykdančio keleivių vežimo siaurojo geležinkelio riedmenimis veiklą, atsakomybė nustatyta Reglamento (ES) 2021/782 13 straipsnyje.
 
-3. Europos Sąjungos valstybėje narėje įregistruota geležinkelio įmonė (vežėjas), veždama keleivius tarptautiniais maršrutais, turi teisę įlaipinti keleivius bet kurioje Lietuvos Respublikos teritorijoje esančioje traukinio važiavimo maršruto geležinkelio stotyje ir išlaipinti kitoje.
-Straipsnio dalies numeracijos pakeitimas:
-[Nr. XIII-1858](../pakeitimai/2016/XII-2488.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00218
+3. Geležinkelio įmonė (vežėjas), teikianti keleivių ir bagažo vežimo geležinkelių transportu paslaugas, privalo sudaryti nenumatytų atvejų planus ir užtikrinti, kad šie planai būtų tinkamai koordinuojami su keleivių geležinkelio stoties operatoriumi ir viešosios geležinkelių infrastruktūros valdytoju tam, kad įvykus esminiam keleivių ir bagažo vežimo geležinkelių transportu paslaugų teikimo sutrikimui keleiviams būtų suteikta pagalba, kaip nustatyta Reglamento (ES) 2021/782 20 straipsnyje.
 
-4. Keleivių teisių, nurodytų Reglamente (EB) Nr. 1371/2007, apsaugą užtikrina Valstybinė vartotojų teisių apsaugos tarnyba, kuri nagrinėja keleivių skundus dėl jų teisių, nurodytų Reglamente (EB) Nr. 1371/2007, pažeidimo.
-Straipsnio dalies numeracijos pakeitimas:
-[Nr. XIII-1858](../pakeitimai/2016/XII-2488.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00218
+4. Geležinkelio įmonė (vežėjas), veždama keleivius tarptautiniais maršrutais, turi teisę įlaipinti ir išlaipinti keleivius bet kurioje Lietuvos Respublikos teritorijoje esančioje traukinio važiavimo maršruto geležinkelio stotyje, stotelėje.
+
+5. Keleivių skundus dėl jų teisių, nurodytų Reglamente (ES) 2021/782, galimo pažeidimo nagrinėja Valstybinė vartotojų teisių apsaugos tarnyba.
+
+6. Reglamento (ES) 2021/782 31 straipsnyje nurodytos nacionalinės vykdymo užtikrinimo įstaigos funkcijas, išskyrus keleivių skundų dėl jų teisių, nurodytų Reglamente (ES) 2021/782, galimo pažeidimo, atlieka geležinkelių transporto eismo saugos institucija.
 
 Straipsnio pakeitimai:
-[Nr. XI-1595](../pakeitimai/2011/XI-1595.md), 2011-09-22, Žin., 2011, Nr. 121-5703 (2011-10-08)
+[Nr. XV-390](../pakeitimai/2025/XV-389.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12144
 
 331 straipsnis. Neteko galios 2019-12-04.
 Kodeksas papildytas straipsniu:
@@ -1925,7 +1928,9 @@ Papildyta straipsniu:
 
 34 straipsnis. Keleivių ir bagažo vežimo užmokestis
 
-1. Keleivių vežimo vietinio susisiekimo maršrutais, įskaitant kombinuotąjį keleivių vežimą vietiniais maršrutais, tarifus nustato geležinkelio įmonė (vežėjas). Didžiausi leistini nustatyti tarifai turi būti suderinti su Valstybine energetikos reguliavimo taryba. Bagažo vežimo vietinio susisiekimo maršrutais tarifus nustato geležinkelio įmonė (vežėjas).
+1. Keleivių vežimo vietinio susisiekimo maršrutais, įskaitant kombinuotąjį keleivių vežimą vietiniais maršrutais, tarifus nustato geležinkelio įmonė (vežėjas). Bagažo vežimo vietinio susisiekimo maršrutais tarifus nustato geležinkelio įmonė (vežėjas).
+Straipsnio dalies pakeitimai:
+[Nr. XV-390](../pakeitimai/2025/XV-389.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12144
 
 2. Keleivių ir bagažo vežimo tarptautinio susisiekimo maršrutais užmokestį nustato geležinkelio įmonė (vežėjas) Lietuvos Respublikos tarptautinių sutarčių dėl tarptautinio susisiekimo nustatyta tvarka.
 
@@ -2274,33 +2279,35 @@ Krovinių siuntėjai (gavėjai), per nustatytą laiką neatsiskaitę už vežim�
 2. Ieškiniai dėl reikalavimų, atsirandančių iš vežimo sutarties, gali būti pareiškiami per vienus metus nuo dienos, kurią ieškovas sužinojo ar turėjo sužinoti apie savo teisių pažeidimą. Pretenzijos pareiškimas pratęsia ieškinio senaties terminą 3 mėnesiams.
 
 Lietuvos Respublikos
-geležinkelių transporto kodekso
+geležinkelių transporto
+kodekso
 priedas
 
 ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
-1. 2004 m. balandžio 29 d. Europos Parlamento ir Tarybos direktyva 2004/49/EB dėl saugos Bendrijos geležinkeliuose ir iš dalies pakeičianti Tarybos direktyvą 95/18/EB dėl geležinkelio įmonių licencijavimo bei Direktyvą 2001/14/EB dėl geležinkelių infrastruktūros pajėgumų paskirstymo, mokesčių už naudojimąsi geležinkelių infrastruktūra ėmimo ir saugos sertifikavimo (Saugos geležinkeliuose direktyva) su paskutiniais pakeitimais, padarytais 2008 m. gruodžio 16 d. Europos Parlamento ir Tarybos direktyva 2008/110/EB.
+1. 2007 m. spalio 23 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 1370/2007 dėl keleivinio geležinkelių ir kelių transporto viešųjų paslaugų ir panaikinantis Tarybos reglamentus (EEB) Nr. 1191/69 ir (EEB) Nr. 1107/70 su pakeitimais, padarytais 2016 m. gruodžio 14 d. Europos Parlamento ir Tarybos reglamentu (ES) 2016/2338.
 
-2. 2007 m. spalio 23 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 1370/2007 dėl keleivinio geležinkelių ir kelių transporto viešųjų paslaugų ir panaikinantis Tarybos reglamentus (EEB) Nr. 1191/69 ir (EEB) Nr. 1107/70.
+2. 2010 m. rugsėjo 22 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 913/2010 dėl konkurencingo krovinių vežimo Europos geležinkeliais tinklo su paskutiniais pakeitimais, padarytais 2024 m. birželio 13 d. Europos Parlamento ir Tarybos reglamentu (ES) 2024/1679.
 
-3. 2007 m. spalio 23 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 1371/2007 dėl geležinkelių keleivių teisių ir pareigų.
+3. 2012 m. lapkričio 21 d. Europos Parlamento ir Tarybos direktyva 2012/34/ES, kuria sukuriama bendra Europos geležinkelių erdvė, su paskutiniais pakeitimais, padarytais 2016 m. gruodžio 14 d. Europos Parlamento ir Tarybos direktyva (ES) 2016/2370.
 
-4. 2010 m. rugsėjo 22 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 913/2010 dėl konkurencingo krovinių vežimo Europos geležinkeliais tinklo su paskutiniais pakeitimais, padarytais 2013 m. gruodžio 11 d. Europos Parlamento ir Tarybos reglamentu (ES) Nr. 1316/2013.
+4. 2015 m. liepos 7 d. Komisijos įgyvendinimo reglamentas (ES) Nr. 2015/1100 dėl valstybių narių pareigų teikti geležinkelių rinkos stebėjimo ataskaitas.
 
-5. 2012 m. lapkričio 21 d. Europos Parlamento ir Tarybos direktyva 2012/34/ES, kuria sukuriama bendra Europos geležinkelių erdvė, su paskutiniais pakeitimais, padarytais 2016 m. gruodžio 14 d. Europos Parlamento ir Tarybos direktyva (ES) 2016/2370.
+5. 2016 m. balandžio 7 d. Komisijos įgyvendinimo reglamentas (ES) 2016/545 dėl procedūrų ir kriterijų, susijusių su pamatiniais susitarimais dėl geležinkelių infrastruktūros pajėgumų paskirstymo.
 
-6. 2015 m. liepos 7 d. Komisijos įgyvendinimo reglamentas (ES) Nr. 2015/1100 dėl valstybių narių pareigų teikti geležinkelių rinkos stebėjimo ataskaitas.
+6. 2016 m. gegužės 11 d. Europos Parlamento ir Tarybos direktyva (ES) 2016/797 dėl geležinkelių sistemos sąveikos Europos Sąjungoje su pakeitimais, padarytais 2020 m. gegužės 25 d. Europos Parlamento ir Tarybos direktyva (ES) 2020/700.
 
-7. 2016 m. gegužės 11 d. Europos Parlamento ir Tarybos direktyva (ES) 2016/797 dėl geležinkelių sistemos sąveikos Europos Sąjungoje.
+7. 2016 m. gegužės 11 d. Europos Parlamento ir Tarybos direktyva (ES) 2016/798 dėl geležinkelių saugos su paskutiniais pakeitimais, padarytais 2020 m. spalio 21 d. Europos Parlamento ir Tarybos reglamentu (ES) 2020/1530.
 
-8. 2016 m. gegužės 11 d. Europos Parlamento ir Tarybos direktyva (ES) 2016/798 dėl geležinkelių saugos.
+8. 2017 m. lapkričio 22 d. Komisijos įgyvendinimo reglamentas (ES) 2017/2177 dėl galimybės naudotis geležinkelių paslaugų įrenginiais ir su geležinkeliais susijusiomis paslaugomis.
 
-9. 2016 m. balandžio 7 d. Komisijos įgyvendinimo reglamentas (ES) 2016/545 dėl procedūrų ir kriterijų, susijusių su pamatiniais susitarimais dėl geležinkelių infrastruktūros pajėgumų paskirstymo.
+9. 2021 m. balandžio 29 d. Europos Parlamento ir Tarybos reglamentas (ES) 2021/782 dėl geležinkelių keleivių teisių ir pareigų.
 
-10. 2017 m. lapkričio 22 d. Komisijos įgyvendinimo reglamentas (ES) 2017/2177 dėl galimybės naudotis geležinkelių paslaugų įrenginiais ir su geležinkeliais susijusiomis paslaugomis.
+____________________
 
 Priedo pakeitimai:
 [Nr. XIV-772](../pakeitimai/2021/XIV-632.md), 2021-12-14, paskelbta TAR 2021-12-28, i. k. 2021-27357
+[Nr. XV-390](../pakeitimai/2025/XV-389.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12144
 
 Pakeitimai:
 
@@ -2475,3 +2482,13 @@ Lietuvos Respublikos geležinkelių transporto kodekso 3 ir 34 straipsnių pakei
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-200](../pakeitimai/2025/XV-200.md), 2025-05-15, paskelbta TAR 2025-05-16, i. k. 2025-08775
 Lietuvos Respublikos geležinkelių transporto kodekso 19 straipsnio pakeitimo įstatymas
+
+29.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-389](../pakeitimai/2025/XV-389.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12142
+Lietuvos Respublikos geležinkelių transporto kodekso patvirtinimo, įsigaliojimo ir taikymo įstatymo Nr. IX-2152 4 straipsnio pakeitimo įstatymas
+
+30.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-390](../pakeitimai/2025/XV-389.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12144
+Lietuvos Respublikos geležinkelių transporto kodekso 1, 3, 7-1, 9, 10-1, 12, 15, 19, 22, 23, 23-1, 24, 24-1, 25, 25-2, 29-8, 30-1, 30-2, 30-3, 30-4, 33, 34 straipsnių, ketvirtojo skirsnio pavadinimo, priedo pakeitimo, Kodekso papildymo 25-4, 30-5 straipsniais, aštuntuoju skirsniu ir penktojo skirsnio pripažinimo netekusiu galios įstatymas
