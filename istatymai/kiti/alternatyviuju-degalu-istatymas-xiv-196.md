@@ -14,9 +14,10 @@ BENDROSIOS NUOSTATOS
 
 1. Šis įstatymas nustato alternatyviųjų degalų naudojimo transporto sektoriuje plėtrą Lietuvos Respublikoje, siekiant įgyvendinti valstybės transporto, energetikos ir klimato kaitos politikos strateginius tikslus.
 
-2. Šio įstatymo tikslas – mažinti transporto sektoriaus poveikį klimato kaitai ir aplinkos oro taršai, siekiant, kad 2030 metais atsinaujinančių energijos išteklių dalis transporto sektoriuje, palyginti su bendruoju galutiniu energijos suvartojimu transporto sektoriuje, sudarytų ne mažiau kaip 15 procentų. Šiuo įstatymu taip pat siekiama, kad, nesukeliant ekosistemų degradacijos pavojaus, iki 2030 metų naftos degalų suvartojimas kelių transporte, palyginti su naftos degalų suvartojimu 2021 metais, sumažėtų ne mažiau kaip 39 procentais.
+2. Šio įstatymo tikslas – mažinti transporto sektoriaus poveikį klimato kaitai ir aplinkos oro taršai, siekiant, kad 2030 metais atsinaujinančių energijos išteklių dalis transporto sektoriuje, palyginti su bendruoju galutiniu energijos suvartojimu transporto sektoriuje, sudarytų ne mažiau kaip 29 procentus. Šiuo įstatymu taip pat siekiama, kad, nesukeliant ekosistemų degradacijos pavojaus, iki 2030 metų naftos degalų suvartojimas kelių transporte, palyginti su naftos degalų suvartojimu 2021 metais, sumažėtų ne mažiau kaip 39 procentais.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2966](../../pakeitimai/2024/XIV-2966.md), 2024-08-13, paskelbta TAR 2024-08-23, i. k. 2024-14756
+[Nr. XV-333](../../pakeitimai/2025/XV-333.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11993
 
 3. Šio straipsnio 2 dalyje numatyto tikslo siekiama nuosekliai didinant transporto sektoriaus energijos šaltinių įvairovę, nustatant įpareigojimus degalų tiekėjams dėl degalų iš atsinaujinančių energijos išteklių tiekimo, didinant pažangiųjų biodegalų naudojimo mastą, skatinant elektros energijos naudojimą transporte, vykdant alternatyviųjų degalų infrastruktūros plėtrą, didinant netaršių transporto priemonių, registruojamų Lietuvos Respublikoje, skaičių ir nustatant reikalavimus, keliamus viešiesiems pirkimams, atliekamiems transporto sektoriuje.
 
@@ -40,7 +41,9 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XV-123](../../pakeitimai/2025/XIV-2755.md), 2025-03-13, paskelbta TAR 2025-03-18, i. k. 2025-04417
 
-8. Degalų tiekėjas – subjektas, kuris tiekia benziną ir (ar) dyzeliną ir kuriam pagal Lietuvos Respublikos akcizų įstatymą atsiranda prievolė mokėti akcizus už patiektą benziną ir (ar) dyzeliną.
+8. Degalų tiekėjas – subjektas, kuris turi leidimą verstis didmenine ir (ar) mažmenine prekyba nefasuotais naftos produktais Lietuvos Respublikoje ir tiekia benziną ir (ar) dyzeliną, už kuriuos pagal Lietuvos Respublikos akcizų įstatymą atsiranda prievolė mokėti akcizus.
+Straipsnio dalies pakeitimai:
+[Nr. XV-333](../../pakeitimai/2025/XV-333.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11993
 
 9. Degalų tiekimas – benzino ir (ar) dyzelino pardavimas, panaikinant akcizų mokėjimo laikino atidėjimo režimą, benzino ir (ar) dyzelino įvežimas iš kitos Europos Sąjungos valstybės narės ar importas, taip pat gamtinių dujų ar degalų iš atsinaujinančių energijos išteklių pardavimas transporto sektoriaus vartotojams.
 
@@ -62,7 +65,9 @@ Papildyta straipsnio dalimi:
 
 14. Mažos taršos zona – savivaldybės tarybos nustatyta miesto teritorija, kurioje ribojamas arba visiškai draudžiamas transporto priemonių eismas, išskyrus netaršių transporto priemonių eismą.
 
-15. Nebiologiniai skystieji ir dujiniai degalai iš atsinaujinančių energijos išteklių – skystieji arba dujiniai transportui naudojami degalai, kurių energijos kiekis sukaupiamas iš atsinaujinančių energijos išteklių, išskyrus biomasę.
+15. Neteko galios nuo 2025-07-14
+Straipsnio dalies naikinimas:
+[Nr. XV-333](../../pakeitimai/2025/XV-333.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11993
 
 16. Netarši transporto priemonė – M1, M2 arba N1 kategorijos transporto priemonė, kurios išmetamo anglies dioksido (CO2) kiekis neviršija 50 g/km, o realiomis važiavimo sąlygomis išmetamų teršalų kiekis neviršija 80 procentų ribinės vertės, nustatytos 2007 m. birželio 20 d. Europos Parlamento ir Tarybos reglamente (EB) Nr. 715/2007 dėl variklinių transporto priemonių tipo patvirtinimo atsižvelgiant į išmetamųjų teršalų kiekį iš lengvųjų keleivinių ir komercinių transporto priemonių (Euro 5 ir Euro 6) ir dėl transporto priemonių remonto ir priežiūros informacijos prieigos, arba M3, N2, N3 kategorijos transporto priemonė, naudojanti alternatyviuosius degalus, išskyrus skystųjų biodegalų ir degalų mišinius.
 TAR pastaba: 16 dalies redakcija nuo 2026-01-01:
@@ -144,9 +149,10 @@ Straipsnio punkto naikinimas:
 
 3) kartu su Aplinkos ministerija ir Susisiekimo ministerija nustato biodegalų privalomuosius kokybės rodiklius;
 
-4) nustato DAEI apskaitos vienetų sistemos administravimo tvarką Energetikos ministerijos įgaliotos įstaigos ar įmonės teikimu;
+4) tvirtina DAEI apskaitos vienetų sistemos administravimo tvarkos aprašą energetikos ministro įgaliotos įstaigos ar įmonės teikimu;
 Straipsnio punkto pakeitimai:
 [Nr. XV-113](../../pakeitimai/2025/XV-113.md), 2025-01-14, paskelbta TAR 2025-01-21, i. k. 2025-00690
+[Nr. XV-333](../../pakeitimai/2025/XV-333.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11993
 
 5) atlieka kitas šio įstatymo nustatytas funkcijas.
 
@@ -201,11 +207,15 @@ Straipsnio pakeitimai:
 
 1) prižiūri ir kontroliuoja, ar degalų tiekėjai ir transporto sektoriaus gamtinių dujų tiekėjai tinkamai vykdo šio įstatymo 16 straipsnio 1, 2 ir 3 dalyse nustatytus įpareigojimus ir reikalavimus;
 
-2) atlieka fizinius patikrinimus šio įstatymo ir Tarybos nustatyta tvarka;
+2) atlieka patikrinimus šio įstatymo ir Tarybos nustatyta tvarka;
+Straipsnio punkto pakeitimai:
+[Nr. XV-333](../../pakeitimai/2025/XV-333.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11993
 
 3) nustato šio įstatymo 16 straipsnio 1, 2 ir 3 dalyse nustatytų įpareigojimų ir reikalavimų įgyvendinimo vertinimo tvarką;
 
-4) skiria šio įstatymo 32 straipsnio 1 dalyje nustatytas baudas;
+4) skiria šio įstatymo 32 straipsnio 1 dalyje nustatytas sankcijas;
+Straipsnio punkto pakeitimai:
+[Nr. XV-333](../../pakeitimai/2025/XV-333.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11993
 
 5) atlieka kitas šio įstatymo nustatytas funkcijas.
 
@@ -330,27 +340,21 @@ KETVIRTASIS SKIRSNIS
 
 1. Kiekvienais kalendoriniais metais degalai iš atsinaujinančių energijos išteklių turi sudaryti atitinkamą bendros degalų tiekėjo vidaus rinkai patiekto benzino ir dyzelino energinės vertės dalį:
 
-1) nuo 2022 metų – ne mažiau kaip 6,8 procentinio punkto, iš kurių ne mažiau kaip 0,2 procentinio punkto turi sudaryti pažangieji biodegalai ir (ar) nebiologiniai skystieji ir dujiniai degalai iš atsinaujinančių energijos išteklių;
+1) nuo 2025 metų – ne mažiau kaip 8,6 procentinio punkto, ne mažiau kaip 1 procentinį punktą turi sudaryti pažangieji biodegalai ir (ar) iš atsinaujinančių energijos išteklių pagamintas nebiologinės kilmės kuras;
 
-2) nuo 2023 metų – ne mažiau kaip 7,2 procentinio punkto, iš kurių ne mažiau kaip 0,4 procentinio punkto turi sudaryti pažangieji biodegalai ir (ar) nebiologiniai skystieji ir dujiniai degalai iš atsinaujinančių energijos išteklių;
+2) nuo 2026 metų – ne mažiau kaip 10 procentinių punktų, ne mažiau kaip 1,2 procentinio punkto turi sudaryti pažangieji biodegalai ir (ar) iš atsinaujinančių energijos išteklių pagamintas nebiologinės kilmės kuras;
 
-3) nuo 2024 metų – ne mažiau kaip 7,8 procentinio punkto, iš kurių ne mažiau kaip 0,7 procentinio punkto turi sudaryti pažangieji biodegalai ir (ar) nebiologiniai skystieji ir dujiniai degalai iš atsinaujinančių energijos išteklių;
+3) nuo 2027 metų – ne mažiau kaip 13 procentinių punktų, ne mažiau kaip 1,6 procentinio punkto turi sudaryti pažangieji biodegalai ir (ar) iš atsinaujinančių energijos išteklių pagamintas nebiologinės kilmės kuras;
 
-4) nuo 2025 metų – ne mažiau kaip 8,6 procentinio punkto, iš kurių ne mažiau kaip 1 procentinį punktą turi sudaryti pažangieji biodegalai ir (ar) nebiologiniai skystieji ir dujiniai degalai iš atsinaujinančių energijos išteklių;
+4) nuo 2028 metų – ne mažiau kaip 16 procentinių punktų, ne mažiau kaip 2,2 procentinio punkto turi sudaryti pažangieji biodegalai ir (ar) iš atsinaujinančių energijos išteklių pagamintas nebiologinės kilmės kuras;
 
-5) nuo 2026 metų – ne mažiau kaip 9,8 procentinio punkto, iš kurių ne mažiau kaip 1,4 procentinio punkto turi sudaryti pažangieji biodegalai ir (ar) nebiologiniai skystieji ir dujiniai degalai iš atsinaujinančių energijos išteklių;
+5) nuo 2029 metų – ne mažiau kaip 21 procentinį punktą, ne mažiau kaip 3,3 procentinio punkto turi sudaryti pažangieji biodegalai ir (ar) iš atsinaujinančių energijos išteklių pagamintas nebiologinės kilmės kuras;
 
-6) nuo 2027 metų – ne mažiau kaip 11,3 procentinio punkto, iš kurių ne mažiau kaip 1,8 procentinio punkto turi sudaryti pažangieji biodegalai ir (ar) nebiologiniai skystieji ir dujiniai degalai iš atsinaujinančių energijos išteklių;
+6) nuo 2030 metų – ne mažiau kaip 29 procentinius punktus, ne mažiau kaip 5,5 procentinio punkto turi sudaryti pažangieji biodegalai ir (ar) iš atsinaujinančių energijos išteklių pagamintas nebiologinės kilmės kuras, kurio procentinė dalis, palyginti su bendra degalų tiekėjo transporto sektoriui patiektų degalų ir degalų iš atsinaujinančių energijos išteklių energine verte turi sudaryti ne mažiau kaip vieną procentinį punktą ir ne mažiau kaip 1,2 procentinio punkto, palyginti su jūriniam transportui patiektų degalų energine verte.
 
-7) nuo 2028 metų – ne mažiau kaip 12,9 procentinio punkto, iš kurių ne mažiau kaip 2,2 procentinio punkto turi sudaryti pažangieji biodegalai ir (ar) nebiologiniai skystieji ir dujiniai degalai iš atsinaujinančių energijos išteklių;
+2. Degalų tiekėjai, siekdami šio straipsnio 1 dalyje numatyto įpareigojimo, išskyrus šio straipsnio 10 dalyje nurodytą išimtį, turi užtikrinti, kad kiekviename vidaus rinkai patiekto benzino litre būtų ne mažiau kaip 6,6 procento biodegalų (leistinas 0,5 procentinio punkto biodegalų trūkumas), o kiekviename vidaus rinkai patiekto dyzelino litre būtų ne mažiau kaip 6,2 procento biodegalų (leistinas 0,5 procentinio punkto biodegalų trūkumas), skaičiuojant pagal bendrą degalų ir biodegalų mišinio energinę vertę. Energetikos ministerija, gavusi informaciją apie nenugalimos jėgos aplinkybių nulemtus biodegalų tiekimo sutrikimus, gali leisti degalų tiekėjams laikinai, iki išnyks biodegalų tiekimo sutrikimai, netaikyti šioje dalyje ir šio straipsnio 6 dalyje nurodytų reikalavimų. Informacija apie biodegalų tiekimo sutrikimus teikiama ir vertinama mutatis mutandis taikant Vyriausybės tvirtinamo Vartotojų aprūpinimo energija ir (ar) energijos ištekliais esant ekstremaliajai energetikos padėčiai tvarkos aprašo nuostatas. Šios dalies nuostatos gali būti netaikomos, kai Vyriausybė paskelbia ekstremaliąją situaciją.
 
-8) nuo 2029 metų – ne mažiau kaip 14,7 procentinio punkto, iš kurių ne mažiau kaip 2,7 procentinio punkto turi sudaryti pažangieji biodegalai ir (ar) nebiologiniai skystieji ir dujiniai degalai iš atsinaujinančių energijos išteklių;
-
-9) nuo 2030 metų – ne mažiau kaip 16,8 procentinio punkto, iš kurių ne mažiau kaip 3,5 procentinio punkto turi sudaryti pažangieji biodegalai ir (ar) nebiologiniai skystieji ir dujiniai degalai iš atsinaujinančių energijos išteklių.
-
-2. Degalų tiekėjai, siekdami šio straipsnio 1 dalyje numatyto įpareigojimo, turi užtikrinti, kad kiekviename vidaus rinkai patiekto benzino litre būtų ne mažiau kaip 6,6 procento biodegalų, o kiekviename vidaus rinkai patiekto dyzelino litre būtų ne mažiau kaip 6,2 procento biodegalų, skaičiuojant pagal bendrą degalų ir biodegalų mišinio energinę vertę.
-
-3. Kiekvienais kalendoriniais metais biodujos arba nebiologiniai dujiniai degalai iš atsinaujinančių energijos išteklių turi sudaryti atitinkamą bendros transporto sektoriaus gamtinių dujų tiekėjo vidaus rinkai patiektų gamtinių dujų energinės vertės dalį:
+3. Kiekvienais kalendoriniais metais biodujos arba iš atsinaujinančių energijos išteklių pagamintas nebiologinės kilmės kuras turi sudaryti atitinkamą bendros transporto sektoriaus gamtinių dujų tiekėjo vidaus rinkai patiektų gamtinių dujų ir degalų iš atsinaujinančių energijos išteklių energinės vertės dalį:
 
 1) nuo 2025 metų – ne mažiau kaip 4,2 procentinio punkto;
 
@@ -366,47 +370,76 @@ KETVIRTASIS SKIRSNIS
 
 4. Degalų tiekėjai ir transporto sektoriaus gamtinių dujų tiekėjai privalo registruotis DAEI apskaitos vienetų sistemoje ir įgyvendinti šio straipsnio 1 ir 3 dalyse nustatytus įpareigojimus naudodami DAEI apskaitos vienetus, suteikiamus šio įstatymo 17 ir 18 straipsniuose nustatyta tvarka, atskirai vertinant kiekvieniems kalendoriniams metams nustatytus įpareigojimus.
 
-5. Šio straipsnio 3 dalyje nustatytas įpareigojimas gali būti įgyvendinamas tiekiant gamtinių dujų ir dujų, pagamintų iš atsinaujinančių energijos išteklių, mišinius arba panaudojant atsinaujinančių išteklių kilmės garantijas, kaip tai nustatyta Atsinaujinančių išteklių energetikos įstatyme.
+5. Šio straipsnio 3 dalyje nustatytas įpareigojimas gali būti įgyvendinamas tiekiant gamtinių dujų ir dujų, pagamintų iš atsinaujinančių energijos išteklių, mišinius arba panaudojant atsinaujinančių išteklių kilmės garantijas, kurios pateikiamos kartu su dujų iš atsinaujinančių energijos išteklių tvarumo ir išmetamųjų šiltnamio efektą sukeliančių dujų kiekio sumažėjimo charakteristikas patvirtinančiais dokumentais, kaip tai nustatyta Atsinaujinančių išteklių energetikos įstatyme.
 
-6. Lietuvos Respublikos teritorijoje esančiose degalinėse turi būti prekiaujama benzinu, kurio kiekviename litre yra ne mažiau kaip 6,6 procento biodegalų, ir dyzelinu, kurio kiekviename litre yra ne mažiau kaip 6,2 procento biodegalų, skaičiuojant pagal bendrą degalų ir biodegalų mišinio energinę vertę.
+6. Lietuvos Respublikos teritorijoje esančiose degalinėse turi būti prekiaujama benzinu, kurio kiekviename litre yra ne mažiau kaip 6,6 procento biodegalų (leistinas 0,5 procentinio punkto biodegalų trūkumas), ir dyzelinu, kurio kiekviename litre yra ne mažiau kaip 6,2 procento biodegalų (leistinas 0,5 procentinio punkto biodegalų trūkumas), skaičiuojant pagal bendrą degalų ir biodegalų mišinio energinę vertę, išskyrus šio straipsnio 10 dalyje nurodytą išimtį.
 
 7. Mažmeninės ir didmeninės prekybos degalais vietose gali būti prekiaujama degalų ir biodegalų mišiniais, kuriuose biodegalų, įmaišytų į naftos produktus, energinė vertė viršija šio straipsnio 2 ir 6 dalyse nurodytas energines vertes ir kurie atitinka Lietuvos arba Europos standartuose nustatytus reikalavimus.
 
-8. Šio straipsnio 1 ir 3 dalyse nustatyti įpareigojimai ir šio straipsnio 2 dalyje numatyti reikalavimai netaikomi orlaiviams ar jūriniam transportui patiektų degalų daliai.
+8. Šio straipsnio 1 ir 3 dalyse nustatyti įpareigojimai netaikomi degalų tiekėjams, kurie degalus tiekia išskirtinai tik aviacijos sektoriui. Šio straipsnio 2 dalyje numatyti reikalavimai netaikomi benzino ir dyzelino atsargoms, kurias subjektas, nurodytas Energetikos įstatymo 131 straipsnyje, kaupia ar sumažinus kaupimo apimtį realizuoja Lietuvos Respublikos naftos produktų ir naftos valstybės atsargų įstatyme nustatytomis sąlygomis. Įgyvendinant šio straipsnio 1 ir 3 dalyse nustatytus įpareigojimus, turi būti atsižvelgiama į benzino ir dyzelino atsargas, patiektas į vidaus rinką po kaupimo laikotarpio pabaigos.
 
 9. Šio straipsnio 2 dalyje nustatytas reikalavimas netaikomas parduodant dyzeliną Lietuvos kariuomenės ir Šiaurės Atlanto sutarties organizacijos šalių bei partnerių ginkluotųjų pajėgų poreikiams.
 
-10. 98 markės benzino sudėtyje neprivalo būti biodegalų.
+10. 98 markės benzino sudėtyje neprivalo būti biodegalų, tačiau, įgyvendinant šio straipsnio 1 dalyje nustatytus įpareigojimus, turi būti atsižvelgiama į 98 markės benziną, kuris buvo patiektas į vidaus rinką.
 
 11. Šio straipsnio 2 dalyje nustatyta minimali biodegalų dalis kiekviename litre yra įskaičiuojama į šio straipsnio 1 dalyje numatytus įpareigojimus.
 
-12. Biodegalų ir pažangiųjų biodegalų, taip pat nebiologinių skystųjų ir (ar) dujinių degalų iš atsinaujinančių energijos išteklių energinė vertė, įgyvendinant šio straipsnio 1 ir 3 dalyse nustatytus įpareigojimus, gali būti laikoma du kartus didesne, palyginti su jų pradine energine verte, jeigu jie yra pagaminti iš žaliavų, nurodytų energetikos ministro patvirtintame žaliavų sąraše, kaip tai nustatyta šio įstatymo 21 straipsnyje.
+12. Šio įstatymo 17 ir 18 straipsniuose nustatyta tvarka sugeneruojant DAEI apskaitos vienetus, kurie naudojami įgyvendinant šio straipsnio 1 ir 3 dalyse nustatytus įpareigojimus, taikomi šie energinės vertės daugikliai:
 
-13. Įgyvendinant šio straipsnio 1 ir 3 dalyse nustatytus įpareigojimus, skystųjų biodegalų energinė vertė šio įstatymo 21 straipsnyje nustatyta tvarka gali būti pripažinta du kartus didesne, palyginti su jų pradine energine verte, ta dalimi, kuria per metus kartu su benzinu patiektų biodegalų energinė vertė viršija šio įstatymo 20 straipsnio 1 dalies 2 punkte nustatytą dalį, ir ta dalimi, kuria per metus kartu su dyzelinu patiektų biodegalų energinė vertė viršija šio įstatymo 20 straipsnio 1 dalies 2 punkte nustatytą dalį.
+1) biodegalų ir pažangiųjų biodegalų energinė vertė laikoma 2 kartus didesne, palyginti su pradine energine verte, jeigu jie yra pagaminti iš žaliavų, nurodytų energetikos ministro tvirtinamame žaliavų sąraše, kaip tai nustatyta šio įstatymo 21 straipsnio 2 dalyje. Jeigu pažangieji biodegalai buvo patiekti į aviacijos arba jūrų transporto sektorius, jų energinė vertė laikoma 2,4 karto didesne, palyginti su pradine energine verte;
+
+2) iš atsinaujinančių energijos išteklių pagaminto nebiologinės kilmės kuro energinė vertė yra laikoma 2 kartus didesne, palyginti su pradine energine verte, jeigu jis atitinka šio straipsnio 14 dalyje nustatytas sąlygas. Jeigu iš atsinaujinančių energijos išteklių pagamintas nebiologinės kilmės kuras buvo patiektas į aviacijos arba jūrų transporto sektorius, jo energinė vertė laikoma 3 kartus didesne, palyginti su pradine energine verte;
+
+3) elektros energijos iš atsinaujinančių energijos išteklių energinė vertė laikoma 4 kartus didesne, palyginti su pradine energine verte, kai elektros energija iš atsinaujinančių energijos išteklių tiekiama kelių transportui, ir 1,5 karto didesne, palyginti su pradine energine verte, kai elektros energijos iš atsinaujinančių energijos išteklių tiekiama geležinkelių transportui.
+
+13. Įgyvendinant šio straipsnio 1 dalyje nustatytus įpareigojimus, šio straipsnio 12 dalyje nustatyti energinės vertės daugikliai skystiesiems biodegalams taikomi atskirai biodegalams, patiekiamiems kartu su benzinu, ir atskirai biodegalams, patiekiamiems kartu su dyzelinu, ta dalimi, kuria per metus kartu su benzinu patiektų biodegalų energinė vertė ir kartu su dyzelinu patiektų biodegalų energinė vertė viršija procentinę dalį, nustatytą vadovaujantis šio įstatymo 20 straipsnio 1 dalimi.
+
+14. Iš atsinaujinančių energijos išteklių pagamintas nebiologinės kilmės kuras ir kuras iš perdirbtų neatsinaujinančių išteklių atliekų įskaitomi į šio straipsnio 1 ir 3 dalyse nustatytų įpareigojimų įgyvendinimą, jeigu išmetamųjų šiltnamio efektą sukeliančių dujų, susidarančių dėl iš atsinaujinančių energijos išteklių pagaminto nebiologinės kilmės kuro ir degalų iš perdirbtų neatsinaujinančių išteklių atliekų naudojimo, kiekis sumažinamas ne mažiau kaip 70 procentų ir jeigu iš atsinaujinančių energijos išteklių pagamintas nebiologinės kilmės kuras atitinka taisykles, nustatytas 2023 m. vasario 10 d. Komisijos deleguotame reglamente (ES) 2023/1184, kuriuo Europos Parlamento ir Tarybos direktyva (ES) 2018/2001 papildoma Sąjungos metodika, kurioje išdėstytos išsamios nebiologinės kilmės kuro gamybos iš atsinaujinančiųjų išteklių taisyklės. Išmetamųjų šiltnamio efektą sukeliančių dujų kiekio sumažėjimas turi būti apskaičiuojamas vadovaujantis 2023 m. vasario 10 d. Komisijos deleguotojo reglamento (ES) 2023/1185, kuriuo nustatant minimalią išmetamo šiltnamio efektą sukeliančių dujų kiekio sumažėjimo dėl perdirbtos anglies kuro naudojimo ribą ir pateikiant išmetamo šiltnamio efektą sukeliančių dujų kiekio sumažėjimo dėl iš atsinaujinančiųjų išteklių pagaminto nebiologinės kilmės skystojo ir dujinio transporto kuro ir perdirbtos anglies kuro naudojimo vertinimo metodiką papildoma Europos Parlamento ir Tarybos direktyva (ES) 2018/2001, priede pateikta metodika.
+
+15. Iš atsinaujinančių energijos išteklių pagamintas nebiologinės kilmės kuras, atitinkantis šio straipsnio 14 dalyje nustatytus reikalavimus, energetikos ministro nustatyta tvarka gali būti įskaičiuojamas į šio straipsnio 1 dalyje nustatytų įpareigojimų įgyvendinimą, kai yra naudojamas kaip tarpinis produktas gaminant transporto degalus arba biodegalus, jeigu į sumažėjusį išmetamo šiltnamio efektą sukeliančių dujų kiekį prieš tai nebuvo atsižvelgta apskaičiuojant išmetamo šiltnamio efektą sukeliančių dujų kiekio sumažėjimą dėl biodegalų naudojimo.
+
+16. Apskaičiuojant, kokią procentinę dalį kiekvieno degalų tiekėjo transporto sektoriui patiektų degalų ir degalų iš atsinaujinančių energijos išteklių energinės vertės dalyje pagal šio straipsnio 1 dalyje nustatytus tikslus turi sudaryti pažangieji biodegalai ir iš atsinaujinančių energijos išteklių pagamintas nebiologinės kilmės kuras, į apskaičiavimo formulės vardiklį nėra įtraukiamas degalų tiekėjo transporto sektoriui patiektas iš atsinaujinančių energijos išteklių pagamintas nebiologinės kilmės kuras.
+
+Straipsnio pakeitimai:
+[Nr. XV-333](../../pakeitimai/2025/XV-333.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11993
 
 17 straipsnis. DAEI apskaitos vienetai
 
-1. DAEI apskaitos vienetų sistemos dalyviams už kiekvieną kalendoriniais metais vidaus rinkai patiektą degalų iš atsinaujinančių energijos išteklių megadžaulį (MJ) šio įstatymo 18 straipsnyje nustatyta tvarka skiriami DAEI apskaitos vienetai. DAEI apskaitos vienetai į kitus kalendorinius metus neperkeliami.
+1. DAEI apskaitos vienetų sistemos dalyviams už kiekvieną kalendoriniais metais vidaus rinkai patiektą degalų iš atsinaujinančių energijos išteklių megadžaulį (MJ) šio įstatymo 18 straipsnyje nustatyta tvarka skiriami DAEI apskaitos vienetai. DAEI apskaitos vienetai Tarybos sprendimu perkeliami į kitus kalendorinius metus, einančius po einamųjų metų, ir panaudojami įpareigojimams įgyvendinti laikantis šių sąlygų:
+
+1) DAEI apskaitos vienetus gali perkelti degalų tiekėjas ar transporto sektoriaus gamtinių dujų tiekėjas, įgyvendinęs einamųjų kalendorinių metų įpareigojimus, nustatytus šio įstatymo 16 straipsnio 1 ar 3 dalyje, arba kiti DAEI apskaitos vienetų sistemos dalyviai;
+
+2) perkeliamų DAEI apskaitos vienetų skaičius negali viršyti daugiau kaip 10 procentų DAEI apskaitos vienetų sistemos dalyvio į vidaus rinką patiektų degalų iš atsinaujinančių energijos išteklių kiekio;
+
+3) tas pats DAEI apskaitos vienetas gali būti perkeltas ne daugiau kaip vieną kartą ir panaudojamas arba perleidžiamas pirmais kalendoriniais metais, einančiais po einamųjų metų;
+
+4) DAEI apskaitos vienetai perkeliami kartu su jų energine verte ir su visais kitais DAEI apskaitos vienetams suteiktais požymiais;
+
+5) DAEI apskaitos vienetai negali būti perkeliami iš 2029 kalendorinių metų į 2030 kalendorinius metus.
 
 2. DAEI apskaitos vienetai, vadovaujantis DAEI apskaitos vienetų sistemos administravimo tvarkos aprašu, gali būti perleidžiami laikantis šių sąlygų:
 
-1) degalų tiekėjams ir transporto sektoriaus gamtinių dujų tiekėjams, turintiems pareigą įgyvendinti šio įstatymo 16 straipsnio 1 ir 3 dalyse nustatytus įpareigojimus;
+1) degalų tiekėjams ir transporto sektoriaus gamtinių dujų tiekėjams, turintiems pareigą įgyvendinti šio įstatymo 16 straipsnio 1 ar 3 dalyje nustatytus įpareigojimus;
 
-2) ne vėliau kaip iki kitų kalendorinių metų kovo 1 dienos;
+2) ne vėliau kaip iki kitų kalendorinių metų kovo 31 dienos, išskyrus DAEI apskaitos vienetus, perkeliamus šio straipsnio 1 dalyje nustatyta tvarka;
 
-3) pagal dvišales sutartis, sudarant DAEI apskaitos vienetų perleidimo sandorį, registruojamą DAEI apskaitos vienetų sistemoje, nurodant DAEI apskaitos vienetų sistemos dalyvius, perleidžiamų DAEI apskaitos vienetų kiekį, šio įstatymo 18 straipsnio 4 dalyje nurodytą informaciją.
+3) pagal dvišales sutartis, sudarant DAEI apskaitos vienetų perleidimo sandorį, registruojamą DAEI apskaitos vienetų sistemoje, nurodant DAEI apskaitos vienetų sistemos dalyvius, perleidžiamų DAEI apskaitos vienetų kiekį, šio įstatymo 18 straipsnio 4 dalyje nurodytą informaciją;
 
-3. DAEI apskaitos vienetas gali būti perleidžiamas ne daugiau kaip du kartus.
+4) kartu su DAEI apskaitos vienetu perleidžiant ir atitinkamą energinės vertės dalį.
 
-4. Taryba, atsižvelgdama į DAEI apskaitos vienetų sistemos dalyvių DAEI apskaitos vienetų sistemoje pateiktas metines atestuoto auditoriaus arba audito įmonės audito ataskaitas, kaip nurodyta šio įstatymo 18 straipsnio 1 dalyje ir 2 dalies 4 punkte, ne vėliau kaip per 30 kalendorinių dienų nuo tinkamos audito ataskaitos pateikimo DAEI apskaitos vienetų sistemoje ir visos reikiamos informacijos ar duomenų gavimo Taryboje dienos, priima vieną iš šių sprendimų:
+3. DAEI apskaitos vienetas gali būti perleidžiamas ne daugiau kaip 2 kartus.
+
+4. Taryba, atsižvelgdama į degalų tiekėjų ar transporto sektoriaus gamtinių dujų tiekėjų DAEI apskaitos vienetų sistemoje pateiktas metines atestuoto auditoriaus arba audito įmonės audito ataskaitas, kaip nurodyta šio įstatymo 18 straipsnio 1 dalyje ir 2 dalies 4 punkte, ne vėliau kaip per 90 kalendorinių dienų nuo tinkamos audito ataskaitos pateikimo DAEI apskaitos vienetų sistemoje ir visos reikiamos informacijos ar duomenų gavimo Taryboje dienos priima vieną iš šių sprendimų:
 
 1) įskaityti DAEI apskaitos vienetus (ar jų dalį) į šio įstatymo 16 straipsnio 1 ir 3 dalyse nustatytų metinių įpareigojimų įvykdymą;
 
-2) panaikinti DAEI apskaitos vienetus tokia apimtimi, kuria dėl šių vienetų metinėje atestuoto auditoriaus arba audito įmonės audito ataskaitoje nustatyta trūkumų.
+2) panaikinti DAEI apskaitos vienetus tokia apimtimi, kuria dėl šių vienetų metinėje atestuoto auditoriaus arba audito įmonės audito ataskaitoje nustatyta trūkumų;
 
-5. Tarybai per 30 kalendorinių dienų nuo tinkamos audito ataskaitos pateikimo DAEI apskaitos vienetų sistemoje ir visos reikiamos informacijos ar duomenų gavimo Taryboje dienos nepriėmus vieno iš šio straipsnio 4 dalyje nustatytų sprendimų, laikoma, kad DAEI apskaitos vienetai yra įskaitomi į šio įstatymo 16 straipsnio 1 ir 3 dalyse nustatytų metinių įpareigojimų įvykdymą.
+3) atsižvelgiant į degalų tiekėjų ir (ar) transporto sektoriaus gamtinių dujų tiekėjų dokumentais pagrįstus argumentus dėl šio įstatymo 16 straipsnio 1 ir 3 dalyse nustatytų įpareigojimų įgyvendinimo ne visa apimtimi, kai šio įstatymo 16 straipsnio 1 ir 3 dalyse nustatytų įpareigojimų neįgyvendinimo dalis neviršija 5 procentų, įpareigoti degalų tiekėją ir (ar) transporto sektoriaus gamtinių dujų tiekėją trūkstamą įpareigojimo dalį kompensuoti ateinančiais kalendoriniais metais, ją pridedant prie kitų kalendorinių metų įpareigojimų, nustatytų šio įstatymo 16 straipsnio 1 ir 3 dalyse, dydžio.
 
-6. Priėmus vieną iš šio straipsnio 4 dalyje nurodytų sprendimų, Taryba ne vėliau kaip per 5 darbo dienas nuo sprendimo priėmimo dienos informuoja DAEI apskaitos vienetų sistemos dalyvį ir DAEI apskaitos vienetų sistemos valdytoją.
+5. Tarybai per šio straipsnio 4 dalyje nustatytą laikotarpį nepriėmus vieno iš šio straipsnio 4 dalyje nustatytų sprendimų, laikoma, kad DAEI apskaitos vienetai yra įskaitomi į šio įstatymo 16 straipsnio 1 ir 3 dalyse nustatytų metinių įpareigojimų įvykdymą.
+
+6. Priėmusi vieną iš šio straipsnio 4 dalyje nurodytų sprendimų, Taryba ne vėliau kaip per 5 darbo dienas nuo sprendimo priėmimo dienos apie tai informuoja  degalų tiekėją ar transporto sektoriaus gamtinių dujų tiekėją ir DAEI apskaitos vienetų sistemos valdytoją.
 
 7. DAEI apskaitos vienetai DAEI apskaitos vienetų sistemoje panaikinami vadovaujantis DAEI apskaitos vienetų sistemos administravimo tvarkos aprašu.
 
@@ -414,9 +447,10 @@ KETVIRTASIS SKIRSNIS
 
 9. Už audito metu nustatytus trūkumus ir dėl šių trūkumų DAEI apskaitos vienetų panaikinimo pasekmes pagal šio įstatymo 32 straipsnio 1 dalies 1 punktą atsako DAEI apskaitos vienetų sistemos dalyviai, perleidę DAEI apskaitos vienetus arba patiekę degalus iš atsinaujinančių energijos išteklių, už kuriuos pirmą kartą buvo sugeneruoti DAEI apskaitos vienetai.
 
-10. DAEI apskaitos vienetai viešai prieinamų įkrovimo prieigų operatoriams, keleivių ir krovinių vežėjams elektrinėmis transporto priemonėmis ir geležinkelio įmonėms (vežėjams) suteikiami už elektros energiją iš atsinaujinančių energijos išteklių, patiektą į elektrines transporto priemones, jeigu jie atitinka dalyvavimo DAEI apskaitos vienetų sistemoje ir elektros energijos, patiektos į elektrines transporto priemones, kiekio apskaičiavimo reikalavimus, nustatytus DAEI apskaitos vienetų sistemos administravimo tvarkos apraše. Viešai prieinamų įkrovimo prieigų operatoriams, keleivių ir krovinių vežėjams elektrinėmis transporto priemonėmis DAEI apskaitos vienetai suteikiami tik už elektros energiją iš atsinaujinančių energijos išteklių, patiektą į elektrines transporto priemones per jiems priklausančias įkrovimo prieigas.
-Papildyta straipsnio dalimi:
-[Nr. XV-123](../../pakeitimai/2025/XIV-2755.md), 2025-03-13, paskelbta TAR 2025-03-18, i. k. 2025-04417
+10. DAEI apskaitos vienetai viešai prieinamų įkrovimo prieigų operatoriams, keleivių ir krovinių vežėjams elektrinėmis transporto priemonėmis ir geležinkelio įmonėms (vežėjams) suteikiami už elektros energiją iš atsinaujinančių energijos išteklių, patiektą į elektrines transporto priemones, jeigu jie atitinka dalyvavimo DAEI apskaitos vienetų sistemoje ir elektros energijos, patiektos į elektrines transporto priemones, kiekio apskaičiavimo reikalavimus, nustatytus DAEI apskaitos vienetų sistemos administravimo tvarkos apraše. Viešai prieinamų ir privačių įkrovimo prieigų operatoriams, keleivių ir krovinių vežėjams elektrinėmis transporto priemonėmis DAEI apskaitos vienetai suteikiami tik už elektros energiją iš atsinaujinančių energijos išteklių, patiektą į elektrines transporto priemones per jiems priklausančias ir (ar) kitais teisėtais pagrindais valdomas elektromobilių įkrovimo prieigas. DAEI apskaitos vienetai energetikos ministro nustatyta tvarka taip pat gali būti suteikiami už elektros energiją iš atsinaujinančių energijos išteklių, patiektą į elektrines transporto priemones per privačias (įskaitant namų ūkiuose naudojamas) elektromobilių įkrovimo prieigas. Elektros energijos iš atsinaujinančių energijos išteklių kiekis, patiektas į elektrines transporto priemones, nustatomas vadovaujantis energetikos ministro nustatyta tvarka, atsižvelgiant į Lietuvoje suvartotos elektros energijos iš atsinaujinančių išteklių vidutinę procentinę dalį, nustatytą per pastaruosius dvejus metus iki einamųjų metų.
+
+Straipsnio pakeitimai:
+[Nr. XV-333](../../pakeitimai/2025/XV-333.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11993
 
 18 straipsnis. DAEI apskaitos vienetų sistema
 
@@ -425,26 +459,16 @@ Papildyta straipsnio dalimi:
 2. DAEI apskaitos vienetų sistemos dalyviai, vadovaudamiesi DAEI apskaitos vienetų sistemos administravimo tvarkos aprašu, privalo:
 
 1) registruotis DAEI apskaitos vienetų sistemoje, kaip numatyta šio įstatymo 16 straipsnio 4 dalyje arba kai subjektai siekia įgyti DAEI apskaitos vienetus už į vidaus rinką patiektus degalus iš atsinaujinančių energijos išteklių;
-Straipsnio punkto pakeitimai:
-[Nr. XIV-1372](../../pakeitimai/2022/XIV-1372.md), 2022-06-30, paskelbta TAR 2022-07-07, i. k. 2022-14928
 
-2) mokėti šio straipsnio 10 dalyje nustatytas įmokas;
+2) mokėti šio straipsnio 9 dalyje nustatytas įmokas;
 
 3) teikti informaciją apie vidaus rinkai patiektus benzino, dyzelino, gamtinių dujų ir degalų iš atsinaujinančių energijos išteklių kiekius;
 
-4) ne vėliau kaip iki einamųjų metų balandžio 30 dienos pateikti atestuoto auditoriaus arba audito įmonės audito ataskaitą apie praėjusiais kalendoriniais metais vidaus rinkoje patiektus benzino, dyzelino, gamtinių dujų kiekius ir degalų iš atsinaujinančių energijos išteklių kiekius, už kuriuos šio įstatymo nustatyta tvarka galėjo būti suteikti DAEI apskaitos vienetai;
+4) ne vėliau kaip iki einamųjų metų gegužės 31 dienos pateikti atestuoto auditoriaus arba audito įmonės audito ataskaitą apie praėjusiais kalendoriniais metais vidaus rinkoje patiektus benzino, dyzelino, gamtinių dujų kiekius ir degalų iš atsinaujinančių energijos išteklių kiekius, už kuriuos šio įstatymo nustatyta tvarka galėjo būti suteikti DAEI apskaitos vienetai (taikoma tik degalų tiekėjams ir transporto sektoriaus gamtinių dujų tiekėjams). Tarybos nustatyta tvarka terminas gali būti pratęstas ne daugiau kaip 30 kalendorinių dienų atsižvelgiant į dokumentais pagrįstus argumentus ir aplinkybes. Iki gegužės 31 dienos nepateikus audito ataskaitos ir Tarybai nepateikus prašymo dėl audito ataskaitos pateikimo termino pratęsimo, Taryba skiria sankciją pagal šio įstatymo 32 straipsnio 1 dalies 5 punktą ir kartu įpareigoja degalų tiekėją arba transporto sektoriaus gamtinių dujų tiekėją per 30 kalendorinių dienų pateikti audito ataskaitą. Jeigu degalų tiekėjas arba transporto sektoriaus gamtinių dujų tiekėjas nepateikia audito ataskaitos per Tarybos nustatytą terminą arba pagal degalų tiekėjo ir transporto sektoriaus gamtinių dujų tiekėjo prašymu Tarybos pratęstą terminą, už praėjusius kalendorinius metus sugeneruoti DAEI apskaitos vienetai yra panaikinami ir laikoma, kad degalų tiekėjas ir (ar) transporto sektoriaus gamtinių dujų tiekėjas neįvykdė šio įstatymo 16 straipsnio 1 ar 3 dalyje numatytų įpareigojimų ir už šį pažeidimą Taryba skiria sankciją pagal šio įstatymo 32 straipsnio 1 dalies 1 punktą;
 
-5) tiekdami arba parduodami benziną ar dyzeliną, kuriame biodegalų koncentracija viršija 10 procentų, skaičiuojant pagal bendrą degalų ir biodegalų mišinio energinę vertę, DAEI apskaitos vienetų sistemoje nurodyti subjektus, kuriems degalų ir biodegalų mišinys buvo parduotas;
+5) per 14 kalendorinių dienų nuo degalų iš atsinaujinančių energijos išteklių išvežimo už Lietuvos Respublikos teritorijos ribų dienos informuoti DAEI apskaitos vienetų sistemos administratorių apie degalų iš atsinaujinančių energijos išteklių, už kuriuos buvo skirti DAEI apskaitos vienetai, išvežimą už Lietuvos Respublikos teritorijos ribų.
 
-6) per 14 kalendorinių dienų nuo degalų iš atsinaujinančių energijos išteklių išvežimo už Lietuvos Respublikos teritorijos ribų dienos informuoti DAEI apskaitos vienetų sistemos administratorių apie degalų iš atsinaujinančių energijos išteklių, už kuriuos buvo skirti DAEI apskaitos vienetai, išvežimą už Lietuvos Respublikos teritorijos ribų.
-
-21. DAEI apskaitos vienetai skiriami tik Viešai prieinamų įkrovimo prieigų informacinėje sistemoje registruotiems viešai prieinamų įkrovimo prieigų operatoriams.
-Papildyta straipsnio dalimi:
-[Nr. XIV-1372](../../pakeitimai/2022/XIV-1372.md), 2022-06-30, paskelbta TAR 2022-07-07, i. k. 2022-14928
-Straipsnio dalies pakeitimai:
-[Nr. XV-113](../../pakeitimai/2025/XV-113.md), 2025-01-14, paskelbta TAR 2025-01-21, i. k. 2025-00690
-
-3. Subjektams, kurie verčiasi didmenine prekyba nefasuotais naftos produktais, atsiranda prievolė registruotis DAEI apskaitos vienetų sistemoje ir teikti informaciją pagal šio straipsnio 2 dalies 5 punktą, kai subjektai parduoda benziną ir (ar) dyzeliną, už kuriuos jau yra sumokėtas akcizas ir kuriuose biodegalų koncentracija viršija 10 procentų, skaičiuojant pagal bendrą degalų ir biodegalų mišinio energinę vertę.
+3. DAEI apskaitos vienetai skiriami tik Viešai prieinamų įkrovimo prieigų informacinėje sistemoje registruotiems viešai prieinamų įkrovimo prieigų operatoriams.
 
 4. DAEI apskaitos vienetai sugeneruojami DAEI apskaitos vienetų sistemoje deklaruojant vidaus rinkai patiektus degalus. Deklaruojant vidaus rinkai patiektus degalus, turi būti nurodoma ši informacija:
 
@@ -452,54 +476,56 @@ Straipsnio dalies pakeitimai:
 
 2) pridėtinės vertės mokesčio sąskaitos faktūros, kuria buvo įformintas atitinkamų degalų pardavimas, numeris;
 
-3) vidaus rinkai patiektų degalų ir (ar) biodegalų kiekis, išreikštas energine verte, nustatyta energetikos ministro tvirtinamoje metodikoje;
+3) vidaus rinkai patiektų degalų ir (ar) degalų iš atsinaujinančių energijos išteklių kiekis, išreikštas energine verte, nustatyta energetikos ministro tvirtinamoje metodikoje;
 
-4) vidaus rinkai patiektų degalų ir (ar) biodegalų rūšis, įvardijant biodegalų gamybai panaudotas žaliavas ir jų kilmės šalį;
+4) vidaus rinkai patiektų degalų ir (ar) degalų iš atsinaujinančių energijos išteklių rūšis, įvardijant jų gamybai panaudotas žaliavas ir jų kilmės šalį;
 
-5) per 30 kalendorinių dienų nuo degalų patiekimo vidaus rinkai dienos turi būti pateikiamas biodegalų siuntos tvarumo charakteristikas patvirtinančio dokumento numeris kartu su informacija apie bendrą degalų ir energijos būvio ciklo metu išmetamų šiltnamio efektą sukeliančių dujų intensyvumą, išreikštą gramais anglies dioksido ekvivalentu megadžauliui (gCO2ekv./MJ);
+5) per 60 kalendorinių dienų nuo degalų iš atsinaujinančių energijos išteklių patiekimo vidaus rinkai dienos turi būti pateikiamas degalų iš atsinaujinančių energijos išteklių siuntos tvarumo ir išmetamųjų šiltnamio efektą sukeliančių dujų kiekio sumažėjimo charakteristikas patvirtinančio dokumento numeris kartu su kita dokumente pateikiama informacija, įskaitant bendrą degalų ir energijos būvio ciklo metu išmetamų šiltnamio efektą sukeliančių dujų intensyvumą, išreikštą gramais anglies dioksido ekvivalentu megadžauliui (gCO2ekv./MJ);
 
-6) transporto sektoriaus gamtinių dujų tiekėjai, viešai prieinamų įkrovimo prieigų operatoriai, keleivių ir krovinių vežėjai elektrinėmis transporto priemonėmis ir geležinkelių įmonės (vežėjai), siekdami, kad jų tiekiama energija būtų laikoma atsinaujinančių išteklių energija, turi panaudoti atsinaujinančių išteklių energijos kilmės garantijas, įrodančias degalų iš atsinaujinančių energijos išteklių patiekimą galutiniam vartotojui;
-Straipsnio punkto pakeitimai:
-[Nr. XIV-1372](../../pakeitimai/2022/XIV-1372.md), 2022-06-30, paskelbta TAR 2022-07-07, i. k. 2022-14928
-[Nr. XV-113](../../pakeitimai/2025/XV-113.md), 2025-01-14, paskelbta TAR 2025-01-21, i. k. 2025-00690
-[Nr. XV-123](../../pakeitimai/2025/XIV-2755.md), 2025-03-13, paskelbta TAR 2025-03-18, i. k. 2025-04417
+6) transporto sektoriaus gamtinių dujų tiekėjai,  siekdami, kad jų tiekiama energija būtų laikoma atsinaujinančių išteklių energija, turi panaudoti atsinaujinančių išteklių energijos kilmės garantijas, įrodančias degalų iš atsinaujinančių energijos išteklių patiekimą galutiniam vartotojui;
 
-7) kita DAEI apskaitos vienetų sistemos administravimo tvarkos apraše nurodyta informacija.
+7) teikiant informaciją apie iš atsinaujinančių energijos išteklių pagamintą nebiologinės kilmės kurą ir kurą iš perdirbtų neatsinaujinančių išteklių atliekų, turi būti pateikiami ir dokumentai, įrodantys šio kuro atitiktį 16 straipsnio 14 dalyje nustatytiems reikalavimams;
 
-5. Sudarant DAEI apskaitos vienetų perleidimo sandorį, registruojamą DAEI apskaitos vienetų sistemoje, nurodomas DAEI apskaitos vienetų registracijos numeris ir kita DAEI apskaitos vienetų sistemos administravimo tvarkos apraše nurodyta informacija.
+8) kita DAEI apskaitos vienetų sistemos administravimo tvarkos apraše nurodyta informacija.
 
-6. DAEI apskaitos vienetų sistemos valdytoja yra Energetikos ministerijos įgaliota įstaiga ar įmonė.
-Straipsnio dalies pakeitimai:
-[Nr. XV-113](../../pakeitimai/2025/XV-113.md), 2025-01-14, paskelbta TAR 2025-01-21, i. k. 2025-00690
+5. Sudarant DAEI apskaitos vienetų perleidimo sandorį, registruojamą DAEI apskaitos vienetų sistemoje, nurodomi DAEI apskaitos vienetus identifikuojantys duomenys ir kita DAEI apskaitos vienetų sistemos administravimo tvarkos apraše nurodyta informacija.
 
-7. DAEI apskaitos vienetų sistemos valdytojas turi teisę pagal duomenų teikimo sutartis gauti informaciją iš Valstybinės mokesčių inspekcijos prie Lietuvos Respublikos finansų ministerijos duomenų bazių, Muitinės departamento prie Lietuvos Respublikos finansų ministerijos Integruotoje muitinės informacinėje sistemoje registruotus duomenis, susijusius su degalų vežimu, tiekimu vidaus rinkai ir prievolės mokėti akcizus atsiradimu, ir duomenis iš elektros energijos skirstomųjų tinklų operatorių apie elektros energiją, patiektą į transporto priemones per viešai prieinamas įkrovimo prieigas.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-1372](../../pakeitimai/2022/XIV-1372.md), 2022-06-30, paskelbta TAR 2022-07-07, i. k. 2022-14928
-[Nr. XV-113](../../pakeitimai/2025/XV-113.md), 2025-01-14, paskelbta TAR 2025-01-21, i. k. 2025-00690
+6. DAEI apskaitos vienetų sistemos valdytoja yra energetikos ministro įgaliota įstaiga ar įmonė.
 
-8. DAEI apskaitos vienetų sistemoje esanti informacija nėra vieša. DAEI apskaitos vienetų sistemoje esanti informacija gali būti neatlygintinai teikiama šio įstatymo 19 straipsnyje nustatytoms priežiūrą vykdančioms institucijoms, Energetikos ministerijai ir kitoms institucijoms, kai ši informacija yra reikalinga įstatymuose ar kituose teisės aktuose nustatytoms institucijų pareigoms vykdyti ar DAEI apskaitos vienetų sistemos dalyviui, kai jam teikiama informacija yra tiesiogiai susijusi su jo paties vykdoma veikla.
+7. DAEI apskaitos vienetų sistemos valdytojas turi teisę pagal duomenų teikimo sutartis gauti informaciją iš Valstybinės mokesčių inspekcijos prie Lietuvos Respublikos finansų ministerijos duomenų bazių, Muitinės departamento prie Lietuvos Respublikos finansų ministerijos Integruotoje muitinės informacinėje sistemoje registruotus duomenis, susijusius su degalų vežimu, tiekimu vidaus rinkai ir prievolės mokėti akcizus atsiradimu, duomenis iš elektros energijos skirstomųjų tinklų operatorių apie elektros energiją, patiektą į transporto priemones per viešai prieinamas įkrovimo prieigas, duomenis apie išduotas atsinaujinančių energijos išteklių kilmės garantijas iš Vyriausybės ar jos įgaliotos institucijos paskirtų subjektų, atsakingų už kilmės garantijų išdavimą, perdavimą ir jų galiojimo panaikinimą bei kilmės garantijų naudojimo priežiūrą ir kontrolę.
 
-9. DAEI apskaitos vienetų sistemos valdytojas pagal šio straipsnio 2, 4, 5 ir 7 dalis kaupdamas ir tvarkydamas informaciją:
+8. DAEI apskaitos vienetų sistemoje esanti informacija nėra vieša. DAEI apskaitos vienetų sistemoje esanti informacija gali būti neatlygintinai teikiama šio įstatymo 19 straipsnyje nustatytoms priežiūrą vykdančioms institucijoms, Energetikos ministerijai ir kitoms Lietuvos Respublikos ar Europos Sąjungos institucijoms, kai ši informacija yra reikalinga įstatymuose ar kituose teisės aktuose nustatytoms institucijų pareigoms vykdyti, ar DAEI apskaitos vienetų sistemos dalyviui, kai jam teikiama informacija yra tiesiogiai susijusi su jo paties vykdoma veikla.
+
+9. DAEI apskaitos vienetų sistemos valdytojas pagal šio straipsnio 2, 3, 4, 5 ir 6 dalis kaupdamas ir tvarkydamas informaciją:
 
 1) užtikrina prieigą prie DAEI apskaitos vienetų sistemos šio įstatymo 19 straipsnyje nustatytoms priežiūrą vykdančioms institucijoms;
 
-2) DAEI apskaitos vienetų sistemos administravimo tvarkos apraše nustatyta tvarka skelbia apibendrintus duomenis apie Lietuvos Respublikoje patiektus degalų ir degalų iš atsinaujinančių energijos išteklių kiekius, nenurodant atskirų DAEI apskaitos vienetų sistemos dalyvių;
+2) DAEI apskaitos vienetų sistemos administravimo tvarkos apraše nustatyta tvarka skelbia apibendrintus duomenis apie Lietuvos Respublikoje patiektus degalų ir degalų iš atsinaujinančių energijos išteklių kiekius, nenurodant atskirų DAEI apskaitos vienetų sistemos dalyvių, ir duomenis apie kiekvieno degalų tiekėjo per praeitus kalendorinius metus į vidaus rinką patiektiems biodegalams pagaminti panaudotas žaliavas ir jų kilmės šalį, nenurodant konkrečių žaliavų ir iš jų pagamintų biodegalų kiekių;
 
-3) Lietuvos Respublikos teisės aktų, reglamentuojančių duomenų saugą, nustatyta tvarka, užtikrina DAEI apskaitos vienetų sistemoje esančios informacijos ir duomenų saugą ir konfidencialumą.
+3) Lietuvos Respublikos teisės aktų, reglamentuojančių duomenų saugą, nustatyta tvarka užtikrina DAEI apskaitos vienetų sistemoje esančios informacijos ir duomenų saugą ir konfidencialumą.
 
-10. DAEI apskaitos vienetų sistemos sukūrimas ir administravimas yra finansuojamas DAEI apskaitos vienetų sistemos dalyvių įmokomis, kurios surenkamos ir administruojamos energetikos ministro nustatyta tvarka ir sąlygomis. DAEI apskaitos vienetų sistemos valdytojas DAEI apskaitos vienetų sistemos dalyvių įmokas nustato suderinęs su Energetikos ministerija ir Taryba. Nustatant įmokas, atsižvelgiama į DAEI apskaitos vienetų sistemos dalyvių veiklos mastą, kuris vertinamas pagal DAEI apskaitos vienetų sistemos dalyvių patiektus degalų kiekius, už kuriuos buvo sugeneruotas atitinkamas DAEI apskaitos vienetų skaičius.
+10. DAEI apskaitos vienetų sistemos sukūrimas ir administravimas yra finansuojamas DAEI apskaitos vienetų sistemos dalyvių įmokomis, kurios surenkamos ir administruojamos energetikos ministro nustatyta tvarka ir sąlygomis. DAEI apskaitos vienetų sistemos valdytojas DAEI apskaitos vienetų sistemos dalyvių įmokas nustato suderinęs su Taryba. Nustatant įmokas, atsižvelgiama į investicijas, patirtas tobulinant DAEI apskaitos vienetų sistemos funkcionalumą, įskaitant protingumo kriterijus atitinkančią investicijų grąžą, ir į DAEI apskaitos vienetų sistemos administravimo sąnaudas, kurios apskaičiuojamos atsižvelgiant į DAEI apskaitos vienetų sistemos dalyvių veiklos mastą, vertinant DAEI apskaitos vienetų sistemos dalyvių patiektus degalų kiekius, už kuriuos buvo sugeneruotas atitinkamas DAEI apskaitos vienetų skaičius. DAEI apskaitos vienetai, padauginti iš šio įstatymo 16 straipsnio 12 dalyje nustatytų daugiklių, nustatant DAEI apskaitos vienetų sistemos dalyvių įmokas nėra laikomi papildomai sugeneruotais DAEI apskaitos vienetais.
 
-11. Per 30 kalendorinių dienų nuo finansinių metų pabaigos DAEI apskaitos vienetų sistemos valdytojas privalo pateikti Tarybai finansinių ataskaitų rinkinį, kuriame būtų aiškiai nurodytos DAEI apskaitos vienetų sistemos administravimo veiklos sąnaudos. Taryba, įvertinusi DAEI apskaitos vienetų sistemos valdytojo veiklos sąnaudas, gali pareikalauti, kad DAEI apskaitos vienetų sistemos valdytojas peržiūrėtų patvirtintas įmokas už jo teikiamas paslaugas, užtikrinant, kad DAEI apskaitos vienetų sistemos dalyvių mokamos įmokos būtų pagrįstos DAEI apskaitos vienetų sistemos valdytojo veiklos sąnaudomis.
+11. Pasibaigus finansiniams metams, DAEI apskaitos vienetų sistemos valdytojas iki po jų einančių metų gegužės 1 dienos privalo pateikti Tarybai finansinių ataskaitų rinkinį, kuriame būtų aiškiai nurodytos DAEI apskaitos vienetų sistemos administravimo veiklos sąnaudos. Taryba, įvertinusi DAEI apskaitos vienetų sistemos valdytojo veiklos sąnaudas, gali pareikalauti, kad DAEI apskaitos vienetų sistemos valdytojas peržiūrėtų patvirtintas įmokas už jo teikiamas paslaugas, siekdama užtikrinti, kad DAEI apskaitos vienetų sistemos dalyvių mokamos įmokos būtų pagrįstos DAEI apskaitos vienetų sistemos valdytojo veiklos sąnaudomis.
+
+Straipsnio pakeitimai:
+[Nr. XV-333](../../pakeitimai/2025/XV-333.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11993
 
 19 straipsnis. DAEI apskaitos vienetų sistemos dalyvių veiklos priežiūra
 
-1. Taryba, vadovaudamasi šio įstatymo, Energetikos įstatymo, Lietuvos Respublikos viešojo administravimo įstatymo nuostatomis ir Tarybos nustatyta tvarka, kontroliuodama ir prižiūrėdama šio įstatymo 16 straipsnio 1, 2 ir 3 dalyse nustatytų įpareigojimų ir reikalavimų vykdymą, atlieka fizinius patikrinimus dėl DAEI apskaitos vienetų sistemos dalyvių degalų ir biodegalų kiekių ir rūšių atitikties DAEI apskaitos vienetų sistemoje, Akcizų informacinėje sistemoje ir (ar) Integruotoje muitinės informacinėje sistemoje pateiktiems duomenims. Tarybos atliekamose patikrinimo procedūrose pagal kompetenciją dalyvauja Tarnybos įgalioti valstybės tarnautojai ir darbuotojai, dirbantys pagal darbo sutartis, kurie ima mėginius dėl degalų ir biodegalų sudėties ir rūšies nustatymo.
+1. Taryba, vadovaudamasi šio įstatymo, Energetikos įstatymo, Lietuvos Respublikos viešojo administravimo įstatymo nuostatomis ir Tarybos nustatyta tvarka, kontroliuodama ir prižiūrėdama šio įstatymo 16 straipsnio 1, 2 ir 3 dalyse nustatytų įpareigojimų ir reikalavimų vykdymą, atlieka patikrinimus dėl DAEI apskaitos vienetų sistemos dalyvių degalų ir degalų iš atsinaujinančių išteklių kiekių ir rūšių atitikties DAEI apskaitos vienetų sistemoje, Akcizų informacinėje sistemoje ir (ar) Integruotoje muitinės informacinėje sistemoje pateiktiems duomenims, vertindama dokumentus ir atlikdama faktinius degalų ir degalų iš atsinaujinančių išteklių kiekių patikrinimus. Tarybos atliekamose patikrinimo procedūrose pagal kompetenciją dalyvauja Tarnybos įgalioti valstybės tarnautojai ir darbuotojai, dirbantys pagal darbo sutartis, kurie ima mėginius dėl degalų ir biodegalų sudėties ir rūšies nustatymo. Taryba, Tarnyba ir Valstybinė mokesčių inspekcija prie Lietuvos Respublikos finansų ministerijos bendradarbiauja atlikdamos patikrinimus akciziniuose sandėliuose, kuriuose vykdomos degalų ir biodegalų maišymo procedūros. Patikrinimai mažmeninės prekybos degalais vietose ir akciziniuose sandėliuose, iš kurių degalų ir biodegalų mišiniai tiekiami į mažmeninės prekybos degalais vietas ir (ar) galutiniams vartotojams, gali būti atliekami koordinuotai. Taryba ir Tarnyba, siekdama nustatyti atitiktį šio įstatymo 16 straipsnio 2 dalyje nustatytiems reikalavimams, turi teisę atlikti patikrinimus dėl degalų, tiekiamų iš akcizinio sandėlio, ir tų pačių degalų, sumaišytų mažmeninės prekybos vietose.
+Straipsnio dalies pakeitimai:
+[Nr. XV-333](../../pakeitimai/2025/XV-333.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11993
 
 2. Taryba, atlikdama šio straipsnio 1 dalyje nurodytus patikrinimus ir vykdydama DAEI apskaitos vienetų sistemos dalyvių veiklos priežiūrą, vadovaujasi Energetikos įstatymo 241 straipsniu.
 
-3. Tarnyba atlieka fizinius patikrinimus mažmeninės prekybos degalais vietose, tikrindama, ar yra tinkamai laikomasi šio įstatymo 16 straipsnio 6 dalyje nustatytų reikalavimų ir ar pagal šio įstatymo 18 straipsnio 4 dalį pateikta informacija atitinka patikrinimo metu gautus duomenis.
+3. Tarnyba atlieka patikrinimus mažmeninės prekybos degalais vietose imdama mėginius dėl degalų ir biodegalų sudėties ir rūšies nustatymo ir tikrindama, ar yra tinkamai laikomasi šio įstatymo 16 straipsnio  6 dalyje nustatytų reikalavimų ir ar pagal šio įstatymo 18 straipsnio 4 dalį pateikta informacija atitinka patikrinimo metu gautus duomenis.
+Straipsnio dalies pakeitimai:
+[Nr. XV-333](../../pakeitimai/2025/XV-333.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11993
 
-4. Tarnyba, atlikdama degalų mėginių laboratorinius tyrimus dėl degalų ir biodegalų sudėties ir rūšies nustatymo ir šio straipsnio 3 dalyje numatytus patikrinimus, vadovaujasi šio įstatymo, Viešojo administravimo įstatymo nuostatomis ir Tarnybos nustatyta tvarka. Tarnybos įgalioti valstybės tarnautojai ir darbuotojai, dirbantys pagal darbo sutartis, turi teisę:
+4. Tarnyba, organizuodama degalų mėginių laboratorinius tyrimus dėl degalų ir biodegalų sudėties ir rūšies nustatymo ir atlikdama šio straipsnio 3 dalyje numatytus patikrinimus, vadovaujasi šio įstatymo, Viešojo administravimo įstatymo nuostatomis ir Tarnybos nustatyta tvarka. Tarnybos įgalioti valstybės tarnautojai ir darbuotojai, dirbantys pagal darbo sutartis, turi teisę:
+Straipsnio dalies pakeitimai:
+[Nr. XV-333](../../pakeitimai/2025/XV-333.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11993
 
 1) įeiti į tikrinamo DAEI apskaitos vienetų sistemos dalyvio valdomas patalpas ir tikrinti jose esančias degalų laikymo ir transportavimo talpyklas, maišymo terminalus;
 
@@ -511,7 +537,9 @@ Straipsnio dalies pakeitimai:
 
 5) atlikdami patikrinimą, naudoti Tarybos turimą informaciją, įskaitant ir informaciją, gautą kitų patikrinimų metu.
 
-5. Tarnyba, atlikusi degalų mėginių, paimtų šio straipsnio 1 dalyje nurodytų patikrinimų metu, laboratorinius tyrimus, jos nustatyta tvarka informuoja Tarybą apie gautus laboratorinių tyrimų rezultatus.
+5. Tarnyba, gavusi degalų mėginių, paimtų šio straipsnio 1 dalyje nurodytų patikrinimų metu,  laboratorinių tyrimų rezultatus apie juos Tarnybos nustatyta tvarka informuoja Tarybą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-333](../../pakeitimai/2025/XV-333.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11993
 
 6. Tarybos ir Tarnybos įgalioti administracijos valstybės tarnautojai ir darbuotojai, dirbantys pagal darbo sutartis, privalo užtikrinti patikrinimų metu gautos konfidencialios informacijos konfidencialumą.
 
@@ -533,15 +561,17 @@ Straipsnio dalies pakeitimai:
 
 20 straipsnis. Biodegalų naudojimui taikomi reikalavimai
 
-1. Degalų tiekėjai ir transporto sektoriaus gamtinių dujų tiekėjai turi užtikrinti, kad biodegalų, taip pat transporto sektoriuje suvartojamo biokuro, jeigu jie pagaminti iš maistinių ir (ar) pašarinių augalų, procentinė dalis, palyginti su bendra degalų tiekėjo ar transporto sektoriaus gamtinių dujų tiekėjo per metus patiektų degalų energine verte:
+1. Kiekvienas degalų tiekėjas ir transporto sektoriaus gamtinių dujų tiekėjas, įgyvendindami šio įstatymo 16 straipsnio 1 ir 3 dalyse numatytus įpareigojimus, turi užtikrinti, kad biodegalų, taip pat transporto sektoriuje suvartojamo biokuro, jeigu jie pagaminti iš maistinių ir (ar) pašarinių augalų, procentinė dalis, palyginti su bendra degalų tiekėjo ar transporto sektoriaus gamtinių dujų tiekėjo per kalendorinius metus patiektų gamtinių dujų, benzino, dyzelino ir (ar) degalų iš atsinaujinančių energijos išteklių energine verte, nebūtų didesnė daugiau kaip vienu procentiniu punktu, palyginti su biodegalų, pagamintų iš maistinių ir pašarinių augalų, suvartojimo Lietuvos Respublikos kelių ir geležinkelių transporto sektoriuose 2020 metais procentine dalimi, kurią, vadovaudamasis Atsinaujinančių išteklių energetikos įstatymu, nustato energetikos ministras.
+Straipsnio dalies pakeitimai:
+[Nr. XV-333](../../pakeitimai/2025/XV-333.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11993
 
-1) 2021 metais nebūtų didesnė kaip 6,2 procentinio punkto;
+2. Kiekvienas degalų tiekėjas  ir transporto sektoriaus gamtinių dujų  tiekėjas, įgyvendindami šio įstatymo 16 straipsnio 1 ir 3 dalyse numatytus įpareigojimus, turi užtikrinti, kad kiekvienais kalendoriniais metais biodegalų ir biodujų, pagamintų iš naudoto kepimo aliejaus ir 1 ir 2 kategorijų gyvūninių riebalų, kaip apibrėžiama pagal 2009 m. spalio 21 d. Europos Parlamento ir Tarybos reglamentą (EB) Nr. 1069/2009, kuriuo nustatomos žmonėms vartoti neskirtų šalutinių gyvūninių produktų ir jų gaminių sveikumo taisyklės ir panaikinamas Reglamentas (EB) Nr. 1774/2002, (Šalutinių gyvūninių produktų reglamentą), procentinė dalis, palyginti su bendra degalų tiekėjo ar transporto sektoriaus gamtinių dujų tiekėjo per kalendorinius metus patiektų gamtinių dujų, benzino, dyzelino ir (ar) degalų iš atsinaujinančių energijos išteklių energine verte, neviršys 1,7 procento ribos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-333](../../pakeitimai/2025/XV-333.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11993
 
-2) 2022 ir kitais metais nebūtų didesnė daugiau kaip vienu procentiniu punktu, palyginti su bendru galutiniu energijos suvartojimu Lietuvos Respublikos kelių ir geležinkelių transporto sektoriuose 2020 metais.
-
-2. Degalų tiekėjai ir transporto sektoriaus gamtinių dujų tiekėjai, įgyvendindami šio įstatymo 16 straipsnio 1 ir 3 dalyse numatytus įpareigojimus ir reikalavimus, turi užtikrinti, kad kiekvienais kalendoriniais metais biodegalų, pagamintų iš naudoto kepimo aliejaus ir 1 ir 2 kategorijų gyvūninių riebalų, kaip apibrėžta pagal 2009 m. spalio 21 d. Europos Parlamento ir Tarybos reglamentą (EB) Nr. 1069/2009, kuriuo nustatomos žmonėms vartoti neskirtų šalutinių gyvūninių produktų ir jų gaminių sveikumo taisyklės ir panaikinamas Reglamentas (EB) Nr. 1774/2002 (Šalutinių gyvūninių produktų reglamentas) (toliau – Reglamentas (EB) Nr. 1069/2009), procentinė dalis, palyginti su bendra degalų tiekėjo patiektų degalų energine verte, neviršys 1,7 procento ribos.
-
-3. Biodegalų, taip pat transporto sektoriuje suvartoto biokuro, jeigu jie pagaminti iš maistinių ir pašarinių augalų ir (ar) iš naudoto kepimo aliejaus ir 1 ir 2 kategorijų gyvūninių riebalų, kaip apibrėžta Reglamente (EB) Nr. 1069/2009, dalis, viršijanti šio straipsnio 1 ir 2 dalyse nustatytas ribas, nėra įskaičiuojama į šio įstatymo 16 straipsnio 1 ir 3 dalyse nustatytų įpareigojimų ir reikalavimų įgyvendinimą.
+3. Biodegalų, taip pat transporto sektoriuje suvartoto biokuro, jeigu jie pagaminti iš maistinių ir (ar) pašarinių augalų,  naudoto kepimo aliejaus ir (ar) 1 ir 2 kategorijų gyvūninių riebalų, kaip apibrėžiama Reglamente (EB) Nr. 1069/2009, dalis, viršijanti šio straipsnio 1 ir 2 dalyse nustatytas ribas, nėra įskaičiuojama į šio įstatymo 16 straipsnio 1 ir 3 dalyse nustatytų įpareigojimų  įgyvendinimą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-333](../../pakeitimai/2025/XV-333.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11993
 
 4. Taikant finansinę paramą už biodegalų naudojimą ar įmaišant biodegalus į degalus, biodegalai turi atitikti Atsinaujinančių išteklių energetikos įstatymo 38 straipsnyje nustatytus tvarumo ir išmetamųjų šiltnamio efektą sukeliančių dujų kiekio sumažėjimo kriterijus. Tarnyba prižiūri ir tikrina, kad mažmeninės prekybos nefasuotais naftos produktais veiklą vykdantys asmenys laikytųsi šioje dalyje nurodytų reikalavimų.
 
@@ -553,43 +583,57 @@ Straipsnio dalies pakeitimai:
 
 8. Iš aliejinių augalų, nurodytų 2019 m. kovo 13 d. Europos Komisijos deleguotojo reglamento (ES) 2019/807, kuriuo dėl didelę netiesioginio žemės naudojimo keitimo riziką keliančių pradinių žaliavų, kurių auginimo teritorija reikšmingai plečiama į žemės, kurioje yra didelių anglies sankaupų, plotus, nustatymo ir nedidelę netiesioginio žemės naudojimo keitimo riziką keliančių biodegalų, skystųjų bioproduktų ir biomasės kuro sertifikavimo papildoma Europos Parlamento ir Tarybos direktyva (ES) 2018/2001, priede, pagaminti degalai nuo 2023 m. gruodžio 31 d. nelaikomi biodegalais, jeigu pradinė žaliava atitinka didelę netiesioginio žemės naudojimo keitimo riziką keliančių pradinių žaliavų nustatymo kriterijus, nurodytus šiame reglamente.
 
-21 straipsnis. Biodegalų, pažangiųjų biodegalų ir nebiologinių skystųjų ir (ar) dujinių degalų iš atsinaujinančių energijos išteklių, kurių energinė vertė siekiant degalų tiekėjams nustatytų įpareigojimų gali būti laikoma du kartus didesne, palyginti su jų pradine energine verte, gamybai tinkamų naudoti žaliavų vertinimas
+201 straipsnis. Europos Sąjungos degalų duomenų bazė
 
-1. Energetikos ministras kartu su aplinkos ministru ir Lietuvos Respublikos žemės ūkio ministru, atsižvelgdami į šio straipsnio 3 dalies nuostatas, patvirtina metodiką, pagal kurią vertinamos pažangiųjų biodegalų ir nebiologinių skystųjų ir (ar) dujinių degalų iš atsinaujinančių energijos išteklių gamybai tinkamos naudoti žaliavos ir žaliavos, iš kurių pagamintų biodegalų, pažangiųjų biodegalų ir (ar) nebiologinių skystųjų ir (ar) dujinių degalų iš atsinaujinančių energijos išteklių energinė vertė, siekiant šio įstatymo 16 straipsnio 1 ir 3 dalyse nustatytų įpareigojimų, gali būti laikoma du kartus didesne, palyginti su jų pradine energine verte.
+1. Degalų tiekėjai, degalų iš atsinaujinančių energijos išteklių, išskyrus elektros energiją, gamintojai ir subjektai, vykdantys mažmeninę prekybą degalais, yra atsakingi už informacijos, susijusios su degalų iš atsinaujinančių energijos išteklių ir kuro iš atsinaujinančių energijos išteklių tiekimo transporto sektoriui sandoriais, pateikimą į Europos Sąjungos degalų duomenų bazę.
 
-2. Šio straipsnio 1 dalyje nurodytoje metodikoje nustatomi pradinių žaliavų vertinimo kriterijai ir jų reikšmės, kuriais remiantis žaliavos gali būti įtraukiamos į energetikos ministro tvirtinamą žaliavų sąrašą (toliau – žaliavų sąrašas). Į žaliavų sąrašą įtraukiamos žaliavos, kurios yra laikomos tinkamomis naudoti pažangiųjų biodegalų ir nebiologinių skystųjų ir (ar) dujinių degalų iš atsinaujinančių energijos išteklių gamybai, ir žaliavos, iš kurių pagamintų biodegalų, pažangiųjų biodegalų ir nebiologinių skystųjų ir (ar) dujinių degalų iš atsinaujinančių energijos išteklių energinė vertė yra laikoma du kartus didesne, palyginti su jų pradine energine verte.
+2. Teikiant šio straipsnio 1 dalyje nurodytą informaciją, kartu turi būti pateikiama informacija, susijusi su degalų iš atsinaujinančių energijos išteklių tvarumo ir išmetamųjų šiltnamio efektą sukeliančių dujų kiekio sumažėjimo charakteristikomis, įskaitant per tiekiamų degalų gyvavimo ciklą išmetamą šiltnamio efektą sukeliančių dujų kiekį ir konkrečios degalų siuntos gamybai suteiktą paramą (jeigu taikoma).
+
+3. Siekdamas užtikrinti efektyvų duomenų perdavimą ir (ar) priėmimą, DAEI apskaitos vienetų sistemos valdytojas užtikrina, kad DAEI apskaitos vienetų sistema per sąsają būtų susieta su Europos Sąjungos degalų duomenų baze, kai tik ši sistema atitiks Europos Sąjungos degalų duomenų bazės reikalavimus.
+
+4. Degalų tiekėjai į Europos Sąjungos degalų duomenų bazę taip pat teikia informaciją, susijusią su šio įstatymo 16 straipsnio 1 dalyje nustatytų įpareigojimų įgyvendinimu. Informacija, teikiama į Europos Sąjungos degalų duomenų bazę, turi atitikti informaciją, teikiamą į DAEI apskaitos vienetų sistemą.
+
+5. Šio straipsnio 1 dalyje nurodyti subjektai užtikrina, kad į Europos Sąjungos degalų duomenų bazę teikiamų duomenų tikslumas ir išsamumas būtų patikrintas pasitelkus sertifikavimo įmones, kurios atlieka sertifikavimą pagal Europos Komisijos sprendimu pripažintą savanorišką schemą. Šio straipsnio 1 dalyje nurodytų subjektų į Europos Sąjungos degalų duomenų bazę teikiamų duomenų tikslumas ir išsamumas taip pat gali būti užtikrinami per DAEI apskaitos vienetų sistemą, jeigu degalai iš atsinaujinančių energijos išteklių yra tiekiami vidaus rinkai, o DAEI apskaitos vienetai yra suteikti panaudojant pagal Europos Komisijos sprendimu pripažintą savanorišką schemą išduotą atitiktį tvarumo charakteristikoms patvirtinantį sertifikatą, kuris taip pat gali būti papildytas atsinaujinančių išteklių kilmės garantija.
+
+Papildyta straipsniu:
+[Nr. XV-333](../../pakeitimai/2025/XV-333.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11993
+
+21 straipsnis. Biodegalų ir pažangiųjų biodegalų gamybai tinkamų naudoti žaliavų vertinimas
+
+1. Energetikos ministras kartu su aplinkos ministru ir  žemės ūkio ministru, atsižvelgdami į šio straipsnio 3 dalies nuostatas, patvirtina metodiką, pagal kurią vertinamos pažangiųjų biodegalų gamybai tinkamos naudoti žaliavos ir žaliavos, iš kurių pagamintų biodegalų energinė vertė, siekiant šio įstatymo 16 straipsnio 1 ir 3 dalyse nustatytų įpareigojimų, gali būti laikoma 2 kartus didesne, palyginti su jų pradine energine verte.
+
+2. Šio straipsnio 1 dalyje nurodytoje metodikoje nustatomi pradinių žaliavų vertinimo kriterijai ir jų reikšmės, kuriais remiantis žaliavos gali būti įtraukiamos į energetikos ministro tvirtinamą žaliavų sąrašą (toliau – žaliavų sąrašas). Į žaliavų sąrašą įtraukiamos žaliavos, kurios yra laikomos tinkamomis naudoti pažangiųjų biodegalų  gamybai, ir žaliavos, iš kurių pagamintų biodegalų energinė vertė yra laikoma 2 kartus didesne, palyginti su jų pradine energine verte.
 
 3. Nustatant žaliavų vertinimo kriterijus ir jų reikšmes šio straipsnio 1 dalyje nurodytoje metodikoje turi būti atsižvelgiama:
 
-1) į gamybos technologijų brandą ir sąnaudas;
+1) į biodegalų gamybai naudojamų žaliavų išmetamųjų šiltnamio efektą sukeliančių dujų sumažėjimo vertes, palyginti su iškastiniu kuru, jeigu tokios yra žinomos;
 
-2) į gamybai naudojamų žaliavų išmetamųjų šiltnamio efektą sukeliančių dujų sumažėjimo vertes, palyginti su iškastiniu kuru;
+2) ar žaliavos yra priskirtinos žaliavų grupei, dėl kurių naudojimo biodegalų gamybai kyla didelė netiesioginio žemės naudojimo keitimo rizika, kaip apibrėžiama Reglamente (ES) 2019/807;
 
-3) į žaliavų tvarumą;
+3) į atliekų prevencijos ir tvarkymo prioritetus ir žiedinės ekonomikos principus;
 
-4) ar žaliavos yra priskirtinos žaliavų grupei, dėl kurių naudojimo biodegalų gamybai kyla didelė netiesioginio žemės naudojimo keitimo rizika, kaip apibrėžta Reglamente (ES) 2019/807;
+4) į žaliavų priskyrimą atliekų, perdirbimo liekanų ar šalutinių produktų grupėms, atsižvelgiant į žaliavų ekonominę vertę ir alternatyvius jų panaudojimo būdus bei poreikį išvengti iškraipančio poveikio tų žaliavų rinkoms.
 
-5) į atliekų prevencijos ir tvarkymo prioritetus ir žiedinės ekonomikos principus;
+4. Žaliavų sąrašas sudaromas vadovaujantis Direktyvos (ES) 2018/2001 IX priedu ir atsižvelgiant į jame nustatytas žaliavas ir jų kategorijas. Žaliavų sąrašas gali būti keičiamas gavus pasiūlymų iš asmenų ar institucijų, atsižvelgiant į technologijų progresą ar naujų žaliavų atsiradimą rinkoje.
 
-6) į žaliavų priskyrimą atliekų, perdirbimo liekanų ar šalutinių produktų grupėms, atsižvelgiant į žaliavų ekonominę vertę ir alternatyvius jų panaudojimo būdus bei poreikį išvengti iškraipančio poveikio tų žaliavų rinkoms.
+5. Šio straipsnio 4 dalyje nurodytus pasiūlymus ir žaliavų sąrašo keitimo poreikį pagrindžiančią informaciją vertina subjektas, nurodytas Energetikos įstatymo 131 straipsnyje, savo nustatyta tvarka ir atsižvelgdamas į šio straipsnio 1 dalyje nurodytoje metodikoje nustatytus vertinimo kriterijus ir jų reikšmes.
 
-4. Žaliavų sąrašas sudaromas vadovaujantis Direktyvos (ES) 2018/2001 IX priedu ir gali būti keičiamas gavus pasiūlymų iš asmenų ar institucijų, atsižvelgiant į technologijų progresą ar naujų žaliavų atsiradimą rinkoje, taip pat atsiradus papildomų duomenų apie žaliavų sąraše esančių žaliavų neatitiktį šio straipsnio 1 dalyje nurodytoje metodikoje nustatytiems vertinimo kriterijams.
+6. Subjektas, nurodytas Energetikos įstatymo 131 straipsnyje, žaliavų vertinimo tikslais turi teisę prašyti pasiūlymus dėl žaliavų sąrašo keitimo poreikio pateikusio subjekto pateikti papildomą informaciją apie žaliavą, kurią siūloma įtraukti į žaliavų sąrašą arba kurią siūloma pašalinti iš žaliavų sąrašo.
 
-5. Šio straipsnio 4 dalyje nurodytus pasiūlymus ir žaliavų sąrašo keitimo poreikį pagrindžiančią informaciją vertina viešoji įstaiga Lietuvos energetikos agentūra (toliau – Agentūra) jos nustatyta tvarka ir atsižvelgdama į šio straipsnio 1 dalyje nurodytoje metodikoje nustatytus vertinimo kriterijus ir jų reikšmes.
+7. Subjektas, nurodytas Energetikos įstatymo 131 straipsnyje, iki einamųjų kalendorinių metų birželio 1 dienos įvertina pasiūlymus, gautus per praėjusius kalendorinius metus, ir vertinimo išvadoje Energetikos ministerijai pateikia motyvus dėl kiekvienos žaliavos įtraukimo į žaliavų sąrašą ar pašalinimo iš jo tikslingumo.
 
-6. Agentūra žaliavų vertinimo tikslais turi teisę prašyti pasiūlymus dėl žaliavų sąrašo keitimo poreikio pateikusio subjekto pateikti papildomą informaciją apie žaliavą, kurią siūloma įtraukti į žaliavų sąrašą arba kurią siūloma pašalinti iš žaliavų sąrašo.
+8. Energetikos ministerija, gavusi subjekto, nurodyto Energetikos įstatymo 131 straipsnyje, vertinimo išvadą, kurioje pritariama žaliavų sąrašo pakeitimui, parengia ir pateikia viešai konsultacijai žaliavų sąrašo pakeitimo projektą.
 
-7. Agentūra iki einamųjų kalendorinių metų birželio 1 dienos įvertina pasiūlymus, gautus per praėjusius kalendorinius metus, ir vertinimo išvadoje Energetikos ministerijai pateikia motyvus dėl kiekvienos žaliavos įtraukimo į žaliavų sąrašą ar pašalinimo iš jo tikslingumo.
+9. Jeigu subjekto, nurodyto Energetikos įstatymo 131 straipsnyje, pateiktoje vertinimo išvadoje yra nepritariama žaliavų sąrašo pakeitimui, Energetikos ministerija, įvertinusi pateiktus duomenis, apie tai informuoja pasiūlymą teikusį subjektą, Aplinkos ministeriją ir Žemės ūkio ministeriją.
 
-8. Energetikos ministerija, gavusi Agentūros vertinimo išvadą, kurioje pritariama žaliavų sąrašo pakeitimui, parengia ir pateikia viešai konsultacijai žaliavų sąrašo pakeitimo projektą.
-
-9. Jeigu Agentūros pateiktoje vertinimo išvadoje yra nepritariama žaliavų sąrašo pakeitimui, Energetikos ministerija, įvertinusi Agentūros pateiktus duomenis, apie tai informuoja pasiūlymą teikusį subjektą, Aplinkos ministeriją ir Žemės ūkio ministeriją.
-
-10. Žaliava, kurios pašalinimui ar įtraukimui į žaliavų sąrašą nebuvo pritarta, ne anksčiau kaip po 2 kalendorinių metų nuo paskutinės vertinimo išvados apie tą žaliavą pateikimo gali būti vertinama pakartotinai, gavus pasiūlymą šio straipsnio 4 dalyje nustatyta tvarka ir esant naujų faktinių duomenų apie vertinamą žaliavą.
+10. Žaliava, kurios pašalinimui ar įtraukimui į žaliavų sąrašą nebuvo pritarta, ne anksčiau kaip po 2 kalendorinių metų nuo paskutinės vertinimo išvados apie tą žaliavą pateikimo dienos gali būti vertinama pakartotinai, gavus pasiūlymą šio straipsnio 4 dalyje nustatyta tvarka ir esant naujų faktinių duomenų apie vertinamą žaliavą.
 
 11. Žaliavą vertinant pakartotinai, galioja šiame straipsnyje nustatyta vertinimo tvarka.
 
 12. Pakeistas žaliavų sąrašas įsigalioja ne anksčiau kaip po 90 kalendorinių dienų nuo jo patvirtinimo dienos.
+
+Straipsnio pakeitimai:
+[Nr. XV-333](../../pakeitimai/2025/XV-333.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11993
 
 PENKTASIS SKIRSNIS
 ALTERNATYVIŲJŲ DEGALŲ NAUDOJIMAS TRANSPORTE
@@ -678,6 +722,10 @@ Straipsnio pakeitimai:
 26. TEN-T pagrindiniam tinklui ir TEN-T visuotiniam tinklui priklausančių Lietuvos jūrų uostų valdytojai turi užtikrinti elektros tiekimą nuo kranto jūrų konteinervežiams ir jūrų keleiviniams laivams laikantis Reglamento (ES) 2023/1804 9 straipsnio 1 dalyje nustatyto termino, reikalavimų ir šio reglamento 9 straipsnio 2 dalyje numatytų išimčių.
 
 27. TEN-T pagrindiniam tinklui ir TEN-T visuotiniam tinklui priklausančių Lietuvos vidaus vandenų uostų valdytojai turi užtikrinti įrenginių, kuriais vidaus vandenų laivams nuo kranto būtų tiekiama elektra, įrengimą laikantis Reglamento (ES) 2023/1804 10 straipsnyje nurodytų terminų.
+
+28. Elektrinių kelių transporto priemonių gamintojai suprantami taip, kaip apibrėžiami 2018 m. gegužės 30 d. Europos Parlamento ir Tarybos reglamente (ES) 2018/858 dėl motorinių transporto priemonių ir jų priekabų bei tokioms transporto priemonėms skirtų sistemų, komponentų ir atskirų techninių mazgų patvirtinimo ir rinkos priežiūros, kuriuo iš dalies keičiami reglamentai (EB) Nr. 715/2007 ir (EB) Nr. 595/2009 bei panaikinama Direktyva 2007/46/EB, turi užtikrinti, kad pagamintose elektrinėse transporto priemonėse būtų įdiegta tokia transporto priemonės informacinė valdymo sistema, kuri leistų elektrinių kelių transporto priemonių savininkams ir naudotojams, taip pat savininkų ir naudotojų vardu veikiančioms trečiosioms šalims tikruoju laiku nediskriminacinėmis sąlygomis, nemokamai, laikantis duomenų apsaugos taisyklių, susipažinti su elektrinėje kelių transporto priemonėje sukauptais duomenimis, susijusiais su elektrinės kelių transporto priemonės baterijos būkle, įkrovos būsena, įkrovimo galios parametrais ir baterijos talpa, taip pat elektrinės kelių transporto priemonės buvimo vieta, kai elektrinės kelių transporto priemonės savininkas tokį veiksmą įgalina elektrinės kelių transporto priemonės informacinėje sistemoje.
+Papildyta straipsnio dalimi:
+[Nr. XV-333](../../pakeitimai/2025/XV-333.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11993
 
 Straipsnio pakeitimai:
 [Nr. XV-113](../../pakeitimai/2025/XV-113.md), 2025-01-14, paskelbta TAR 2025-01-21, i. k. 2025-00690
@@ -877,29 +925,39 @@ ATSAKOMYBĖ UŽ PAŽEIDIMUS VYKDANT REGULIUOJAMĄJĄ VEIKLĄ IR ATSAKOMYBĖS TAI
 
 1. Taryba degalų tiekėjams ir (ar) transporto sektoriaus gamtinių dujų tiekėjams už pažeidimus vykdant reguliuojamąją veiklą Tarybos nustatyta tvarka skiria šias sankcijas:
 
-1) už įpareigojimų ir reikalavimų, nustatytų šio įstatymo 16 straipsnio 1 ir 3 dalyse, nevykdymą skiria baudą, kurios dydis yra lygus neįvykdytai įpareigojimo daliai, išreikštai energine verte (megadžauliais), padauginus ją iš keturių euro centų;
+1) už įpareigojimų ir reikalavimų, nustatytų šio įstatymo 16 straipsnio 1 ir 3 dalyse, nevykdymą skiria baudą, kurios dydis yra lygus neįvykdytai įpareigojimo daliai, išreikštai energine verte (megadžauliais), padauginus ją iš keturių euro centų. Neįgyvendinus įpareigojimo, susijusio su pažangiųjų biodegalų ir (ar) iš atsinaujinančių energijos išteklių pagaminto nebiologinės kilmės kuro tiekimu, nustatyto šio įstatymo 16 straipsnio 1 dalyje, Taryba skiria baudą, kurios dydis yra lygus neįvykdytai įpareigojimo daliai, išreikštai energine verte (megadžauliais), padauginus ją iš šešių euro centų. Jeigu degalų tiekėjas įgyvendino šio įstatymo 16 straipsnio 1 dalyje nustatytą bendrą įpareigojimą, tačiau neįgyvendino įpareigojimo dalies, susijusios su pažangiųjų biodegalų ir (ar) iš atsinaujinančių energijos išteklių pagaminto nebiologinės kilmės kuro tiekimu, bauda skiriama tik už tą energinės vertės dalį, kuri nebuvo pasiekta;
 
-2) už patikrinimų, nurodytų šio įstatymo 19 straipsnio 1 dalyje, metu nustatytus pažeidimus skiria baudą nuo vieno tūkstančio eurų iki vieno milijono eurų;
+2) už patikrinimų, nurodytų šio įstatymo 19 straipsnio 1 dalyje metu nustatytus pažeidimus skiria baudą, kurios dydis yra apskaičiuojamas susumuojant fiksuotą dešimties tūkstančių eurų baudos dydį ir kintamą baudos dydį, kuris lygus neįvykdytai reikalavimo daliai, išreikštai energine verte (megadžauliais), padauginus ją iš dvidešimties euro centų;
 
-3) už Tarybos teisėtų įpareigojimų (nurodymų) nevykdymą arba vykdymą ne nustatytu terminu skiria įspėjimą arba baudą iki penkių tūkstančių eurų.
+3) už Tarybos teisėtų įpareigojimų (nurodymų) nevykdymą arba vykdymą ne nustatytu terminu skiria įspėjimą arba baudą iki penkių tūkstančių eurų;
+
+4) už šio įstatymo 16 straipsnio 4 dalyje nustatyto įpareigojimo registruotis DAEI apskaitos vienetų sistemoje ir šio įstatymo 18 straipsnio 4 dalyje nustatytos pareigos deklaruoti vidaus rinkai patiektus degalus ir pateikti nurodytą informaciją nevykdymą skiria įspėjimą arba baudą iki dešimties tūkstančių eurų, vadovaudamasi šio įstatymo 33 straipsnyje nurodyta atsakomybės už pažeidimus vykdant reguliuojamąją veiklą taikymo tvarka. Jeigu degalų tiekėjas per 12 kalendorinių mėnesių laikotarpį pakartotinai nevykdo šiame punkte nustatytų reikalavimų, Taryba Energetikos įstatymo nustatyta tvarka turi teisę sustabdyti įpareigojimo nevykdančio degalų tiekėjo leidimo verstis mažmenine prekyba nefasuotais naftos produktais ir (ar) leidimo verstis didmenine prekyba nefasuotais naftos produktais galiojimą;
+
+5) už šio įstatymo 18 straipsnio 2 dalies 4 punkte nustatyto įpareigojimo pateikti audito ataskaitą nevykdymą iki nustatyto termino arba vykdymą ne nustatytu terminu skiria įspėjimą arba baudą iki dešimties tūkstančių eurų.
 
 2. Tarnyba degalų tiekėjams, transporto sektoriaus gamtinių dujų tiekėjams ir subjektams, vykdantiems mažmeninės prekybos degalais veiklą, už pažeidimus vykdant reguliuojamąją veiklą Tarnybos nustatyta tvarka skiria šias sankcijas:
 
-1) už reikalavimų, nustatytų šio įstatymo 16 straipsnio 6 dalyje, nevykdymą skiria baudą nuo vieno tūkstančio eurų iki vieno milijono eurų;
+1) už reikalavimų, nustatytų šio įstatymo 16 straipsnio 6 dalyje, nevykdymą skiria baudą, kurios dydis yra apskaičiuojamas susumuojant fiksuotą dešimties tūkstančių eurų baudos dydį ir kintamą baudos dydį, kuris lygus neįvykdytai reikalavimo daliai, išreikštai energine verte (megadžauliais), padauginus ją iš dvidešimties euro centų;
 
 2) už Tarnybos teisėtų įpareigojimų (nurodymų) nevykdymą arba vykdymą ne nustatytu terminu skiria įspėjimą arba baudą iki penkių tūkstančių eurų;
 
 3) už reikalavimų, nustatytų šio įstatymo 31 straipsnio 2 dalyje, nevykdymą skiria įspėjimą arba baudą iki penkių tūkstančių eurų.
 
+Straipsnio pakeitimai:
+[Nr. XV-333](../../pakeitimai/2025/XV-333.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11993
+
 33 straipsnis. Atsakomybės už pažeidimus vykdant reguliuojamąją veiklą taikymo tvarka
 
-1. Degalų tiekėjams, transporto sektoriaus gamtinių dujų tiekėjams ir subjektams, vykdantiems mažmeninės prekybos degalais veiklą, už pažeidimus, nurodytus šio įstatymo 32 straipsnio 1 dalies 2 ir 3 punktuose ir 2 dalyje, taikant atsakomybę atsižvelgiama į:
+1. Degalų tiekėjams, transporto sektoriaus gamtinių dujų tiekėjams ir subjektams, vykdantiems mažmeninės prekybos degalais veiklą, už pažeidimus, nurodytus šio įstatymo 32 straipsnio 1 dalies 3, 4 ir 5 punktuose ir 2 dalies 2 ir 3 punktuose, taikant atsakomybę atsižvelgiama į:
 
 1) pažeidimo pavojingumą;
 
 2) pažeidimo trukmę;
 
 3) degalų tiekėjo, transporto sektoriaus gamtinių dujų tiekėjo ar subjekto, vykdančio mažmeninės prekybos degalais veiklą, atsakomybę lengvinančias ar sunkinančias aplinkybes.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-333](../../pakeitimai/2025/XV-333.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11993
 
 2. Atsakomybę lengvinančiomis aplinkybėmis laikoma tai, kad pažeidimą padaręs degalų tiekėjas, transporto sektoriaus gamtinių dujų tiekėjas ar subjektas, vykdantis mažmeninės prekybos degalais veiklą:
 
@@ -917,7 +975,9 @@ ATSAKOMYBĖ UŽ PAŽEIDIMUS VYKDANT REGULIUOJAMĄJĄ VEIKLĄ IR ATSAKOMYBĖS TAI
 
 3) tęsė pažeidimą, nepaisydamas Tarybos ar Tarnybos nurodymo nutraukti neteisėtą veiklą;
 
-4) padarė pažeidimą, dėl kurio jam per paskutinius 12 mėnesių buvo skirta bauda už šio straipsnio 1 dalies 2 ir 3 punktuose ir 2 dalyje nurodytus pažeidimus.
+4) padarė pažeidimą, dėl kurio jam per paskutinius 12 mėnesių buvo skirta bauda už šio įstatymo 32 straipsnio 1 dalies 3, 4 ir 5 punktuose ir 2 dalies 2 ir 3 punktuose nurodytus pažeidimus.
+Straipsnio punkto pakeitimai:
+[Nr. XV-333](../../pakeitimai/2025/XV-333.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11993
 
 4. Taryba ar Tarnyba, taikydamos atsakomybę, atsakomybę lengvinančiomis aplinkybėmis gali pripažinti ir kitas šiame įstatyme nenurodytas aplinkybes.
 
@@ -925,9 +985,13 @@ ATSAKOMYBĖ UŽ PAŽEIDIMUS VYKDANT REGULIUOJAMĄJĄ VEIKLĄ IR ATSAKOMYBĖS TAI
 
 6. Kai Taryba ar Tarnyba svarsto pažeidimą, dalyvauja degalų tiekėjo, transporto sektoriaus gamtinių dujų tiekėjo ar subjekto, vykdančio mažmeninės prekybos degalais veiklą, kuris įtariamas padaręs pažeidimą, vadovas ar jo įgaliotas atstovas, kurie turi teisę susipažinti su bylos medžiaga, būti išklausyti, duoti paaiškinimus, teikti prašymus ir įrodymus. Jeigu šie asmenys nedalyvauja, klausimas dėl atsakomybės skyrimo gali būti išnagrinėtas tik tais atvejais, kai yra duomenų, kad jiems buvo laiku pranešta apie šio klausimo nagrinėjimo vietą ir laiką, ir negautas jų prašymas atidėti klausimo nagrinėjimą. Tuo atveju, kai yra gautas prašymas atidėti klausimo nagrinėjimą, šis klausimas gali būti išnagrinėtas nedalyvaujant asmenims, jeigu Taryba ar Tarnyba, pripažinusi neatvykimo į klausimo nagrinėjimą priežastis nesvarbiomis, atmeta asmens prašymą atidėti klausimo nagrinėjimą.
 
-7. Tarybos ar Tarnybos sprendimas dėl atsakomybės skyrimo už pažeidimus, nurodytus šio įstatymo 32 straipsnio 1 dalies 2 ir 3 punktuose ir 2 dalyje, skyrimo turi būti priimtas ne vėliau kaip per 6 mėnesius, o dėl pažeidimo, nurodyto šio įstatymo 32 straipsnio 1 dalies 1 punkte, ne vėliau kaip per 3 mėnesius nuo pažeidimo nustatymo dienos.
+7. Tarybos ar Tarnybos sprendimas dėl atsakomybės už pažeidimus, nurodytus šio įstatymo 32 straipsnio 1 dalies 2, 3, 4 ir 5 punktuose ir 2 dalyje, taikymo turi būti priimtas ne vėliau kaip per 6 mėnesius, o dėl pažeidimo, nurodyto šio įstatymo 32 straipsnio 1 dalies 1 punkte, ne vėliau kaip per 3 mėnesius nuo pažeidimo nustatymo dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-333](../../pakeitimai/2025/XV-333.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11993
 
-8. Sankcijų, nurodytų šio įstatymo 32 straipsnio 1 dalies 2 ir 3 punktuose, skyrimas neatleidžia nuo įpareigojimų, nustatytų šio įstatymo 16 straipsnio 1 ir 3 dalyse, vykdymo.
+8. Sankcijų, nurodytų šio įstatymo 32 straipsnio 1 dalies 2, 3, 4 ir 5 punktuose ir 2 dalies 1 ir 2 punktuose, taikymas neatleidžia nuo įpareigojimų, nustatytų šio įstatymo 16 straipsnio 1 ir 3 dalyse, vykdymo.
+Straipsnio dalies pakeitimai:
+[Nr. XV-333](../../pakeitimai/2025/XV-333.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11993
 
 9. Tarybos ar Tarnybos paskirta bauda į valstybės biudžetą sumokama ne vėliau kaip per 30 kalendorinių dienų nuo nutarimo įsigaliojimo dienos, o apskundus nutarimą – ne vėliau kaip per 30 kalendorinių dienų nuo teismo sprendimo, kuriuo atmestas skundas, įsiteisėjimo dienos.
 
@@ -935,7 +999,9 @@ ATSAKOMYBĖ UŽ PAŽEIDIMUS VYKDANT REGULIUOJAMĄJĄ VEIKLĄ IR ATSAKOMYBĖS TAI
 
 11. Tarybos ar Tarnybos sprendimas, kuriuo skiriama bauda, yra vykdomasis dokumentas, vykdomas Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka. Tarybos ar Tarnybos sprendimo dėl baudos skyrimo apskundimas nesustabdo šio sprendimo vykdymo, jeigu teismas nenusprendžia kitaip.
 
-12. Tarybos ar Tarnybos sprendimo, kuriuo skiriama bauda, nuorašas asmeniui išsiunčiamas ne vėliau kaip per 3 darbo dienas nuo šio sprendimo priėmimo dienos.
+12. Tarybos ar Tarnybos sprendimo, kuriuo skiriama bauda, nuorašas asmeniui išsiunčiamas ne vėliau kaip per 3 darbo dienas nuo šio sprendimo priėmimo dienos. Tarybos ar Tarnybos sprendimai, kuriais skiriama bauda, skelbiami viešai, interneto svetainėje, Tarybos ir Tarnybos nustatyta tvarka, nepažeidžiant asmens duomenų apsaugos, valstybės, tarnybos, komercinės, banko, profesinės ir kitų įstatymų saugomų paslapčių apsaugos reikalavimų, taip pat fizinio asmens teisės į privataus gyvenimo neliečiamumą. Sprendimai skelbiami 5 metus nuo jų paskelbimo dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-333](../../pakeitimai/2025/XV-333.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11993
 
 13. Taryba ir Tarnyba, vadovaudamosi šio straipsnio nuostatomis, patvirtina baudų skyrimo taisykles.
 
@@ -1070,3 +1136,8 @@ Lietuvos Respublikos alternatyviųjų degalų įstatymo Nr. XIV-196 2, 17 ir 18 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-123](../../pakeitimai/2025/XIV-2755.md), 2025-03-13, paskelbta TAR 2025-03-18, i. k. 2025-04417
 Lietuvos Respublikos alternatyviųjų degalų įstatymo Nr. XIV-196 2, 17 ir 18 straipsnių pakeitimo įstatymo Nr. XIV-2755 pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-333](../../pakeitimai/2025/XV-333.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11993
+Lietuvos Respublikos alternatyviųjų degalų įstatymo Nr. XIV-196 1, 2, 5, 11, 13, 16, 17, 18, 19, 20, 21, 23, 31, 32, 33 straipsnių pakeitimo ir Įstatymo papildymo 20-1 straipsniu įstatymas
