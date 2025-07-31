@@ -391,6 +391,10 @@ Straipsnio dalies numeracijos pakeitimas:
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIII-1932](../../pakeitimai/2019/XIII-1932.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00863
 
+661. Stacionarusis greičio matuoklis – kelyje nejudamai įtvirtintas įrenginys su programine įranga momentiniam arba vidutiniam motorinių transporto priemonių, jų junginių su priekabomis greičiui matuoti.
+Papildyta straipsnio dalimi:
+[Nr. XV-190](../../pakeitimai/2025/XV-139.md), 2025-05-08, paskelbta TAR 2025-05-14, i. k. 2025-08558
+
 67. Šaligatvis – kelio dalis pėstiesiems prie važiuojamosios kelio dalies, atskirta arba neatskirta nuo jos. Šaligatvis gali būti naudojamas dviračių, motorinių dviračių ir elektrinių mikrojudumo priemonių eismui, išskyrus savivaldybės tarybos ar jos įgalioto asmens nustatytas vietas.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2049](../../pakeitimai/2023/XIV-2049.md), 2023-06-08, paskelbta TAR 2023-06-22, i. k. 2023-12413
@@ -1221,6 +1225,19 @@ Už viešosios įstaigos Transporto kompetencijų agentūros teikiamas administr
 
 Straipsnio pakeitimai:
 [Nr. XIV-3019](../../pakeitimai/2024/XIV-1445--2025-01-01.md), 2024-10-03, paskelbta TAR 2024-10-10, i. k. 2024-17781
+
+114 straipsnis. Stacionariųjų eismo priežiūros priemonių įrengimas
+
+1. Keliuose gali būti įrengiami stacionarieji greičio matuokliai (toliau – greičio matuokliai). Greičio matuoklių įrengimo ir eksploatavimo keliuose tvarką nustato Vyriausybė ar jos įgaliota institucija.
+
+2. Greičio matuokliai keliuose įrengiami siekiant užtikrinti eismo saugumą, įvertinus kelio ar jo ruožo eismo saugumo padėtį, eismo įvykių, kilusių viršijus nustatytą greitį, aplinkybes, nustatyto greičio viršijimo atvejų mastą, eismo intensyvumą, eismo organizavimą ir kitus eismo saugumo požiūriu svarbius veiksnius ar rizikas. Greičio matuoklius keliuose įrengia kelio valdytojas.
+
+3. Greičio matuokliai, stacionariosios eismo priežiūros priemonės, kurios fiksuoja motorinės transporto priemonės ar jos junginio su priekaba greitį, ir stacionariosios eismo priežiūros priemonės, kurios fiksuoja kitus duomenis, išskyrus greitį, žymimos skirtingais kelio ženklais.
+
+4. Prieš visus įrengtus ir eksploatuojamus greičio matuoklius įrengiami (pastatomi) kelio ženklai, informuojantys apie vykdomą greičio kontrolę, bei ženklai, nurodantys ten leistiną greitį.
+
+Papildyta straipsniu:
+[Nr. XV-190](../../pakeitimai/2025/XV-139.md), 2025-05-08, paskelbta TAR 2025-05-14, i. k. 2025-08558
 
 KETVIRTASIS SKIRSNIS
 EISMO DALYVIAI
@@ -2673,6 +2690,16 @@ Lietuvos Respublikos saugaus eismo automobilių keliais įstatymo Nr. VIII-2043 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-3154](../../pakeitimai/2024/XIV-3154.md), 2024-11-12, paskelbta TAR 2024-11-20, i. k. 2024-20212
 Lietuvos Respublikos saugaus eismo automobilių keliais įstatymo Nr. VIII-2043 2 ir 11 straipsnio pakeitimo įstatymas
+
+47.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-139](../../pakeitimai/2025/XV-139.md), 2025-03-27, paskelbta TAR 2025-04-01, i. k. 2025-05662
+Lietuvos Respublikos saugaus eismo automobilių keliais įstatymo Nr. VIII-2043 17-1 straipsnio pakeitimo įstatymas
+
+48.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-190](../../pakeitimai/2025/XV-139.md), 2025-05-08, paskelbta TAR 2025-05-14, i. k. 2025-08558
+Lietuvos Respublikos saugaus eismo automobilių keliais įstatymo Nr. VIII-2043 2 straipsnio pakeitimo ir Įstatymo papildymo 11-4 straipsniu įstatymas
 
 Priedo pakeitimai:
 [Nr. XI-261](../../pakeitimai/2009/XI-261.md), 2009-05-14, Žin., 2009, Nr. 61-2405 (2009-05-26)
