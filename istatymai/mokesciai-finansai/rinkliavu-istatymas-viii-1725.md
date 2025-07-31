@@ -297,13 +297,17 @@ VIETINĖS RINKLIAVOS
 
 1. Savivaldybės taryba turi teisę savivaldybės teritorijoje nustatyti vietines rinkliavas tik už:
 
-1) leidimo atlikti kasinėjimo darbus savivaldybės viešojo naudojimo teritorijoje (gatvėse, vietinės reikšmės keliuose, aikštėse, žaliuosiuose plotuose), atitverti ją ar jos dalį arba apriboti eismą joje išdavimą;
+1) leidimo atlikti kasinėjimo, inžinerinių komunikacijų klojimo, medžiagų sandėliavimo ir kitus darbus savivaldybės viešojo naudojimo teritorijoje (gatvėse, vietinės reikšmės keliuose, kelių juostose ar jų apsaugos zonose, aikštėse, žaliuosiuose plotuose), atitverti ją ar jos dalį arba apriboti eismą joje išdavimą;
+Straipsnio punkto pakeitimai:
+[Nr. XV-388](../../pakeitimai/2025/XV-388.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12141
 
 2) leidimo prekiauti ar teikti paslaugas savivaldybės tarybos nustatytose viešosiose vietose išdavimą (viešąja vieta, kurioje vykdoma prekyba, teikiamos paslaugos, laikytina savivaldybės teritorijoje esanti savivaldybei ar valstybei nuosavybės teise priklausanti ar patikėjimo teise valdoma teritorija (išskyrus išnuomotą ar perduotą naudotis teritoriją), kurioje teikiamos paslaugos, taip pat vykdoma prekyba nuo (iš) laikinųjų prekybos įrenginių, kioskų paviljonų, prekybai pritaikytų automobilių ar priekabų, lauko kavinių);
 
 3) leidimo įrengti išorinę reklamą savivaldybės teritorijoje išdavimą;
 
-4) leidimo organizuoti komercinius renginius savivaldybei priklausančiose ar valdytojo teise valdomose viešojo naudojimo teritorijose išdavimą;
+4) leidimo organizuoti komercinius renginius savivaldybei priklausančiose ar savivaldybės valdytojo teise valdomose viešojo naudojimo teritorijose, vietinės reikšmės keliuose ir gatvėse, atitverti juos ar jų dalį arba apriboti eismą juose išdavimą;
+Straipsnio punkto pakeitimai:
+[Nr. XV-388](../../pakeitimai/2025/XV-388.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12141
 
 5) leidimo įvažiuoti mechaninėmis transporto priemonėmis į valstybės saugomas teritorijas, savivaldybių įsteigtus saugomus draustinius, jų paskelbtų kraštovaizdžio objektų teritorijas ir nustatytas vietinės reikšmės apsaugines zonas išdavimą (išskyrus važiavimą per šias teritorijas valstybinės reikšmės keliais, naudojimąsi jų statiniais, stovėjimo ir poilsio aikštelėmis, terminalais ir pasienio kontrolės punktais; šios išimtys netaikomos Neringos miestui);
 
@@ -703,3 +707,8 @@ Lietuvos Respublikos rinkliavų įstatymo Nr. VIII-1725 11 straipsnio pakeitimo 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2962](../../pakeitimai/2024/XIV-2552.md), 2024-07-18, paskelbta TAR 2024-07-25, i. k. 2024-13623
 Lietuvos Respublikos rinkliavų įstatymo Nr. VIII-1725 11 ir 13 straipsnių pakeitimo įstatymas
+
+24.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-388](../../pakeitimai/2025/XV-388.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12141
+Lietuvos Respublikos rinkliavų įstatymo Nr. VIII-1725 11 straipsnio pakeitimo įstatymas
