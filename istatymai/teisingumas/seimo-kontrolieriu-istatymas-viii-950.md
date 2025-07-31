@@ -26,9 +26,15 @@ Straipsnio pakeitimai:
 
 2. Pareigūnas – valstybės ir savivaldybių institucijos ar įstaigos tarnautojas, taip pat kitas darbuotojas, atliekantis viešojo administravimo funkcijas; viešosios įstaigos bei nevyriausybinės organizacijos, kurioms įstatymų nustatyta tvarka suteikti viešojo administravimo įgaliojimai, darbuotojas, turintis administravimo įgaliojimus nepavaldiems asmenims; valstybės įgaliotas asmuo, atliekantis įstatymų nustatytas valstybės suteiktas funkcijas.
 
-3. Pareiškėjas – fizinis ar juridinis asmuo, kuris kreipiasi į Seimo kontrolierių pateikdamas skundą dėl pareigūnų piktnaudžiavimo ar biurokratizmo.
+3. Pareiškėjas – fizinis ar juridinis asmuo, kuris kreipiasi į Seimo kontrolierių ir pateikia skundą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-392](../../pakeitimai/2025/XV-392.md), 2025-06-30, paskelbta TAR 2025-07-03, i. k. 2025-12267
 
 4. Piktnaudžiavimas – tokie pareigūno veiksmai ar neveikimas, kai jam suteikti įgaliojimai naudojami ne pagal įstatymus bei kitus teisės aktus arba savanaudiškais tikslais ar dėl kitokių asmeninių paskatų (naudojimosi tarnybine padėtimi, keršto, pavydo, karjerizmo, neteisėtų paslaugų teikimo ir t. t.), taip pat tokie pareigūno veiksmai, kai viršijami suteikti įgaliojimai ar savavaliaujama.
+
+5. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos viešojo administravimo įstatyme ir Lietuvos Respublikos smulkiojo ir vidutinio verslo plėtros įstatyme.
+Papildyta straipsnio dalimi:
+[Nr. XV-392](../../pakeitimai/2025/XV-392.md), 2025-06-30, paskelbta TAR 2025-07-03, i. k. 2025-12267
 
 3 straipsnis. Seimo kontrolierių veiklos tikslai
 
@@ -84,14 +90,15 @@ Straipsnio pakeitimai:
 
 7 straipsnis. Seimo kontrolierių skyrimas
 
-1. Seimo Pirmininko teikimu Seimas skiria 2 Seimo kontrolierius penkerių metų kadencijai. Tas pats asmuo Seimo kontrolieriumi gali būti skiriamas ne daugiau kaip dvi kadencijas iš eilės.
-TAR pastaba. Iki įstatymo Nr. XIII-1684 įsigaliojimo (2018-12-12) pareigas einantis Lietuvos Respublikos Seimo paskirtas Seimo kontrolierius pareigas eina tol, kol pasibaigia jo penkerių metų kadencija, ir Seimas paskiria Seimo kontrolierių kitai kadencijai.
-Jeigu iki įstatymo Nr. XIII-1684 įsigaliojimo (2018-12-12) pareigas ėjusį Seimo kontrolierių Lietuvos Respublikos Seimas paskiria naujai kadencijai, šio Seimo kontrolieriaus pirmoji kadencija pradedama skaičiuoti Seimui jį paskyrus po šio įstatymo įsigaliojimo.
+1. Seimo Pirmininko teikimu Seimas skiria 3 Seimo kontrolierius penkerių metų kadencijai. Tas pats asmuo Seimo kontrolieriumi gali būti skiriamas ne daugiau kaip dvi kadencijas iš eilės.
 Straipsnio dalies pakeitimai:
 [Nr. XI-667](../../pakeitimai/2010/XI-667.md), 2010-01-21, Žin., 2010, Nr. 15-700 (2010-02-04), i. k. 1101010ISTA00XI-667
 [Nr. XIII-1684](../../pakeitimai/2018/XIII-1684.md), 2018-12-04, paskelbta TAR 2018-12-11, i. k. 2018-20235
+[Nr. XV-392](../../pakeitimai/2025/XV-392.md), 2025-06-30, paskelbta TAR 2025-07-03, i. k. 2025-12267
 
-2. Seimas skiria vieną Seimo kontrolierių valstybės institucijų ir įstaigų pareigūnų veiklai tirti ir vieną Seimo kontrolierių savivaldybių institucijų ir įstaigų pareigūnų veiklai tirti.
+2. Neteko galios nuo 2025-08-01
+Straipsnio dalies naikinimas:
+[Nr. XV-392](../../pakeitimai/2025/XV-392.md), 2025-06-30, paskelbta TAR 2025-07-03, i. k. 2025-12267
 Straipsnio dalies pakeitimai:
 [Nr. XI-667](../../pakeitimai/2010/XI-667.md), 2010-01-21, Žin., 2010, Nr. 15-700 (2010-02-04), i. k. 1101010ISTA00XI-667
 [Nr. XI-741](../../pakeitimai/2010/XI-741.md), 2010-04-13, Žin., 2010, Nr. 48-2291 (2010-04-27), i. k. 1101010ISTA00XI-741
@@ -187,7 +194,9 @@ Pakeistas skirsnio pavadinimas:
 
 12 straipsnis. Seimo kontrolierių tiriami skundai
 
-1. Seimo kontrolieriai tiria pareiškėjų skundus dėl pareigūnų piktnaudžiavimo, biurokratizmo ar kitaip pažeidžiamų žmogaus teisių ir laisvių viešojo administravimo srityje.
+1. Seimo kontrolieriai tiria pareiškėjų skundus dėl pareigūnų piktnaudžiavimo, biurokratizmo ar kitaip pažeidžiamų žmogaus teisių ir laisvių viešojo administravimo srityje, taip pat skundus dėl pažeidimų, padarytų teikiant viešąsias paslaugas smulkiajam ir vidutiniam verslui.
+Straipsnio dalies pakeitimai:
+[Nr. XV-392](../../pakeitimai/2025/XV-392.md), 2025-06-30, paskelbta TAR 2025-07-03, i. k. 2025-12267
 
 2. Seimo kontrolieriai netiria Respublikos Prezidento, Seimo narių, Ministro Pirmininko, Vyriausybės (kaip kolegialios institucijos), valstybės kontrolieriaus, Konstitucinio Teismo bei kitų teismų teisėjų veiklos, savivaldybių tarybų (kaip kolegialių institucijų) ir žvalgybos institucijų veiklos.
 Straipsnio dalies pakeitimai:
@@ -199,7 +208,9 @@ Straipsnio dalies pakeitimai:
 
 13 straipsnis. Skundų pateikimas
 
-1. Pareiškėjas turi teisę pateikti Seimo kontrolieriui skundą dėl pareigūnų piktnaudžiavimo ar biurokratizmo, jei mano, kad tuo buvo pažeistos jo teisės ir laisvės.
+1. Pareiškėjas turi teisę pateikti Seimo kontrolieriui skundą dėl pareigūnų piktnaudžiavimo, biurokratizmo ar kitaip pažeistų savo teisių ar laisvių viešojo administravimo srityje, taip pat dėl savo teisių ar laisvių pažeidimų, padarytų teikiant viešąsias paslaugas smulkiajam ir vidutiniam verslui.
+Straipsnio dalies pakeitimai:
+[Nr. XV-392](../../pakeitimai/2025/XV-392.md), 2025-06-30, paskelbta TAR 2025-07-03, i. k. 2025-12267
 
 2. Seimo kontrolierius taip pat tiria Seimo narių jam perduotus pareiškėjų skundus, kurie atitinka šio įstatymo 14 straipsnio reikalavimus.
 
@@ -484,10 +495,11 @@ SEIMO KONTROLIERIŲ ĮSTAIGA
 
 24 straipsnis. Seimo kontrolierių įstaiga
 
-Seimo kontrolierių įstaiga – valstybės biudžetinė įstaiga. Seimo kontrolierių įstaiga – juridinis asmuo, turintis savo tvarkomą sąskaitą valstybės ižde ir antspaudą su Lietuvos valstybės herbu bei pavadinimu „Lietuvos Respublikos Seimo kontrolierių įstaiga“ ir finansuojamas iš valstybės biudžeto. Už Seimo kontrolierių įstaigos antspaudo naudojimą ir saugojimą atsako Seimo kontrolierių įstaigos vadovas.
+Seimo kontrolierių įstaiga – valstybės biudžetinė įstaiga. Seimo kontrolierių įstaiga yra juridinis asmuo, valstybės biudžeto asignavimų valdytojas, turintis savo tvarkomą sąskaitą valstybės ižde ir antspaudą su Lietuvos valstybės herbu bei pavadinimu „Lietuvos Respublikos Seimo kontrolierių įstaiga“ ir finansuojamas iš valstybės biudžeto. Už Seimo kontrolierių įstaigos antspaudo naudojimą ir saugojimą atsako Seimo kontrolierių įstaigos vadovas.
 
 Straipsnio pakeitimai:
 [Nr. XIV-3081](../../pakeitimai/2024/XIV-3081.md), 2024-11-07, paskelbta TAR 2024-11-18, i. k. 2024-20023
+[Nr. XV-392](../../pakeitimai/2025/XV-392.md), 2025-06-30, paskelbta TAR 2025-07-03, i. k. 2025-12267
 
 25 straipsnis. Seimo kontrolierių įstaigos struktūra
 
@@ -511,11 +523,17 @@ Straipsnio naikinimas:
 
 1. Seimo Pirmininko teikimu Seimas skiria Seimo kontrolierių įstaigos vadovu vieną iš paskirtų Seimo kontrolierių.
 
-2. Seimo kontrolierių įstaigos vadovas yra Seimo kontrolierių įstaigai skirtų valstybės biudžeto asignavimų valdytojas.
+2. Neteko galios nuo 2025-08-01
+Straipsnio dalies naikinimas:
+[Nr. XV-392](../../pakeitimai/2025/XV-392.md), 2025-06-30, paskelbta TAR 2025-07-03, i. k. 2025-12267
 
 3. Seimo kontrolierių įstaigos vadovas, be tiesioginių Seimo kontrolieriaus pareigų, atlieka ir šias funkcijas:
 
 1) atstovauja Seimo kontrolierių įstaigai kaip juridiniam asmeniui ir organizuoja jos darbą;
+
+11) pasitaręs su Seimo kontrolieriais nustato veiklos sritis;
+Papildyta straipsnio punktu:
+[Nr. XV-392](../../pakeitimai/2025/XV-392.md), 2025-06-30, paskelbta TAR 2025-07-03, i. k. 2025-12267
 
 2) tvirtina Seimo kontrolierių įstaigos struktūrą, reglamentą, nustato Seimo kontrolierių įstaigos valstybės tarnautojų ir darbuotojų, dirbančių pagal darbo sutartis, pareigybių skaičių ir sąrašą, tvirtina Seimo kontrolierių įstaigos padalinių nuostatus ir valstybės tarnautojų ir darbuotojų, dirbančių pagal darbo sutartis, pareigybių aprašymus;
 
@@ -672,3 +690,8 @@ Lietuvos Respublikos Seimo kontrolierių įstatymo Nr. VIII-950 6, 7, 9, 10, 19,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-3081](../../pakeitimai/2024/XIV-3081.md), 2024-11-07, paskelbta TAR 2024-11-18, i. k. 2024-20023
 Lietuvos Respublikos Seimo kontrolierių įstatymo Nr. VIII-950 1, 3, 4, 24 straipsnių, III skirsnio pavadinimo pakeitimo ir Įstatymo papildymo 19-3 straipsniu ir priedu įstatymas
+
+22.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-392](../../pakeitimai/2025/XV-392.md), 2025-06-30, paskelbta TAR 2025-07-03, i. k. 2025-12267
+Lietuvos Respublikos Seimo kontrolierių įstatymo Nr. VIII-950 2, 7, 12, 13, 24 ir 28 straipsnių pakeitimo įstatymas
