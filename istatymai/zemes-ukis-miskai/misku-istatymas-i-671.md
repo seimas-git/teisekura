@@ -557,45 +557,50 @@ Straipsnio dalies pakeitimai:
 
 2. Bendrosioms miško reikmėms ir kitoms valstybės biudžeto ar savivaldybių biudžetų reikmėms tenkinti Vyriausybės nustatyta tvarka valstybinių miškų valdytojams nustatomi privalomieji 15 procentų atskaitymai, o privačių miškų valdytojams – 5 procentų atskaitymai nuo pajamų už parduotą žaliavinę medieną ir nenukirstą mišką. Surinktos lėšos skirstomos taip: 85 procentai į valstybės biudžetą ir 15 procentų Vyriausybės arba jos įgaliotos institucijos nustatyta tvarka paskirstoma į savivaldybių, kurių teritorijos miškingumas yra didesnis kaip 50 procentų, biudžetus vietinės reikšmės viešųjų kelių priežiūrai ir taisymui (remontui). Bendrosioms miško reikmėms tenkinti skirtas lėšas administruoja Aplinkos ministerija ar jos įgaliota institucija, jų naudojimo tvarką nustato aplinkos ministras. Bendrosioms miško reikmėms skirtos lėšos naudojamos:
 
-1) naujiems miškams įveisti skirtai žemei įsigyti valstybės nuosavybėn ir naujiems miškams įveisti;
+1) naujiems miškams įveisti skirtai žemei įsigyti valstybės nuosavybėn ir naujiems miškams joje įveisti;
 
-2) miškams inventorizuoti, jų apskaitai, stebėsenai, miškų tvarkymo schemoms rengti;
+2) miškų inventorizacijai, monitoringui vykdyti, miškams apskaityti, medžių savaiminukais apaugusių ne miško žemės plotų inventorizacijai;
 
-3) bendrai valstybinei miško priešgaisrinės apsaugos sistemai finansuoti;
+3) bendrai valstybinei miško priešgaisrinės saugos sistemai įgyvendinti;
 
-4) stichinių nelaimių padariniams ir masinių ligų bei kenkėjų židiniams likviduoti;
+4) miškų stichinių nelaimių padariniams, masinių medžių ligų ir miško kenkėjų židiniams likviduoti;
 
-5) bendrai kelių ir miško žemės sausinimo sistemų įrenginių priežiūrai ir jų taisymui (remontui);
+5) bendrai miško kelių ir su jais susijusių miško žemės sausinimo sistemų įrenginių, taip pat miško kelius tarpusavyje ar su viešaisiais keliais jungiančių kitų vidaus kelių priežiūrai ir taisymui (remontui);
 
-6) privačių miškų savininkams konsultuoti ir mokyti, privačių miškų savininkų organizacinėms struktūroms kurtis;
+6) privačių miškų savininkams konsultuoti ir mokyti, privačių miškų savininkus vienijančioms asociacijoms, miško savininkų kooperatyvams steigtis;
 
-7) taikomiesiems miško mokslo darbams finansuoti;
+7) miškininkystės studijų programų studentų stipendijoms;
 
-8) viešosios paskirties rekreacijai ir poilsiui skirtų miško žemės sklypų, taip pat miestų miškų priežiūrai, apsaugai ir tvarkymui;
+8) neformaliojo vaikų švietimo iniciatyvoms, susijusioms su miško pažinimu, įgyvendinti;
 
-9) žemės sklypams, kuriuose yra ekologiniu požiūriu vertingų miško buveinių, įsigyti valstybės nuosavybėn;
+9) miškų sektoriaus darbuotojų neformaliajam švietimui ir mokymui;
 
-10) miškų atkūrimui prioritetinėmis miško medžių rūšimis skatinti;
+10) miškų taikomiesiems moksliniams tyrimams ir eksperimentinei plėtrai įgyvendinti;
 
-11) miškų ūkio informacinėms sistemoms kurti;
+11) viešosios paskirties rekreacijai skirtiems miško žemės sklypams, taip pat miestų ir miestelių teritorijų ribose esantiems valstybiniams miškams prižiūrėti, saugoti ir tvarkyti, savivaldybių ir saugomų teritorijų direkcijų valdomų miškų miškotvarkos projektams rengti;
 
-12) informacijai apie miškus viešinti, švietimui darnaus miškų ūkio klausimais finansuoti;
+12) medynams ar krūmynams pertvarkyti didinant jų produktyvumą ir atsparumą klimato kaitai;
 
-13) Aplinkos ministerijai pavaldžių institucijų vykdomoms programoms miškų tvarkymo srityje finansuoti;
+13) miškų informacinėms sistemoms steigti, kurti, tvarkyti, prižiūrėti ir modernizuoti;
 
-14) miško genetiniams ištekliams išsaugoti ir miško medžių selekcijos plėtrai;
+14) informacijai apie miškus viešinti, šviesti visuomenę miškų tematika;
 
-15) pažangioms miško dauginamosios medžiagos išauginimo, miškų įveisimo, atkūrimo, apsaugos, tvarkymo ir miško išteklių naudojimo technologijoms diegti;
+15) Aplinkos ministerijai pavaldžių institucijų vykdomoms programoms miškų srityje įgyvendinti;
 
-16) atstovauti Lietuvai tarptautinėse miškų ūkio srities organizacijose;
+16) genetiniams miško medžių ištekliams išsaugoti ir miško medžių selekcijos plėtrai;
 
-17) gamtotvarkos priemonėms miškuose finansuoti.
+17) miško dauginamosios medžiagos išauginimo, miškų įveisimo, atkūrimo, apsaugos, tvarkymo, miškotvarkos ir miško išteklių naudojimo pažangioms technologijoms diegti;
+
+18) atstovavimui Lietuvai tarptautinėse miškų srities organizacijose;
+
+19) kompensacijoms privačių miškų savininkams už nustatytus veiklos apribojimus miško žemėje;
+
+20) gamtotvarkos priemonėms miškuose įgyvendinti;
+
+21) bendrosioms miško reikmėms skirtoms lėšoms administruoti.
 
 Straipsnio dalies pakeitimai:
-[Nr. XIII-628](../../pakeitimai/2017/XIII-628.md), 2017-07-11, paskelbta TAR 2017-07-14, i. k. 2017-12233
-[Nr. XIII-2635](../../pakeitimai/2019/XIII-2635.md), 2019-12-10, paskelbta TAR 2019-12-19, i. k. 2019-20657
-[Nr. KT187-N15/2020](../../pakeitimai/2020/KT187-N15_2020--misku-istatymas-i-671.md), 2020-11-03, paskelbta TAR 2020-11-04, i. k. 2020-23045
-[Nr. XIV-2379](../../pakeitimai/2023/XIV-2336.md), 2023-12-14, paskelbta TAR 2023-12-23, i. k. 2023-25330
+[Nr. XV-1127](../../pakeitimai/2025/XV-426.md), 2026-06-30, paskelbta TAR 2026-07-14, i. k. 2026-11903
 
 21. Miško valdytojo, kuris yra juridinis asmuo arba užsienio valstybėje įsteigta organizacija, neturinti juridinio asmens statuso, tačiau turinti civilinį teisnumą pagal tos valstybės įstatymus, privalomųjų atskaitymų mokestinis laikotarpis yra kalendorinis mėnuo, o miško valdytojo, kuris yra fizinis asmuo, privalomųjų atskaitymų mokestinis laikotarpis yra kalendoriniai metai. Mokestiniam laikotarpiui pasibaigus, miško valdytojas, kuris yra juridinis asmuo arba užsienio valstybėje įsteigta organizacija, neturinti juridinio asmens statuso, tačiau turinti civilinį teisnumą pagal tos valstybės įstatymus, iki kito mėnesio, einančio po mokestinio laikotarpio, 15 dienos, o miško valdytojas, kuris yra fizinis asmuo, iki kalendorinių metų, einančių po mokestinio laikotarpio, gegužės 1 dienos privalo užpildyti privalomųjų atskaitymų deklaraciją ir sumokėti privalomuosius atskaitymus.
 Papildyta straipsnio dalimi:
@@ -1307,3 +1312,13 @@ Lietuvos Respublikos miškų įstatymo Nr. I-671 2 ir 11 straipsnių pakeitimo �
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-733](../../pakeitimai/2025/XV-733.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00066
 Lietuvos Respublikos miškų įstatymo Nr. I-671 2, 4 ir 5 straipsnių pakeitimo įstatymas
+
+28.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-426](../../pakeitimai/2025/XV-426.md), 2025-09-18, paskelbta TAR 2025-10-01, i. k. 2025-16537
+Lietuvos Respublikos miškų įstatymo Nr. I-671 2, 4, 5, 11, 13 straipsnių, III skyriaus pavadinimo pakeitimo ir Įstatymo papildymo 13-1 straipsniu įstatymas
+
+29.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1127](../../pakeitimai/2025/XV-426.md), 2026-06-30, paskelbta TAR 2026-07-14, i. k. 2026-11903
+Lietuvos Respublikos miškų įstatymo Nr. I-671 7 straipsnio pakeitimo įstatymas
