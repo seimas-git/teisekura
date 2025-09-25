@@ -22,9 +22,13 @@ BENDROSIOS NUOSTATOS
 
 2) finansinėms paslaugoms, tokioms kaip kredito įstaigų, kreditavimo, draudimo ir perdraudimo, profesinių ar asmeninių pensijų, vertybinių popierių, investicijų, fondų, mokėjimo ir investavimo konsultacijų paslaugos, įskaitant šio įstatymo 1 priede išvardytas paslaugas;
 
-3) elektroninių ryšių paslaugoms ir tinklams bei su jais susijusioms priemonėms ir paslaugoms, kuriems taikomas Lietuvos Respublikos elektroninių ryšių įstatymas, tiek, kiek juo įgyvendinama 2002 m. kovo 7 d. Europos Parlamento ir Tarybos direktyva 2002/19/EB dėl elektroninių ryšių tinklų ir susijusių priemonių sujungimo ir prieigos prie jų (OL 2004 m. specialusis leidimas, 13 skyrius, 29 tomas, p. 323) su paskutiniais pakeitimais, padarytais 2009 m. vasario 16 d. Tarybos priimta bendrąja pozicija (EB) Nr. 15/2009 (OL 2009 C 103E, p. 1); 2002 m. kovo 7 d. Europos Parlamento ir Tarybos direktyva 2002/20/EB dėl elektroninių ryšių tinklų ir paslaugų leidimo (OL 2004 m. specialusis leidimas, 13 skyrius, 29 tomas, p. 337) su paskutiniais pakeitimais, padarytais 2009 m. vasario 16 d. Tarybos priimta bendrąja pozicija (EB) Nr. 15/2009 (OL 2009 C 103E, p. 1); Europos Parlamento ir Tarybos direktyva 2002/21/EB dėl elektroninių ryšių tinklų ir paslaugų bendrosios reguliavimo sistemos (OL 2004 m. specialusis leidimas, 13 skyrius, 29 tomas, p. 349) su paskutiniais pakeitimais, padarytais 2009 m. vasario 16 d. Tarybos priimta bendrąja pozicija (EB) Nr. 15/2009 (OL 2009 C 103E, p. 1); 2002 m. kovo 7 d. Europos Parlamento ir Tarybos direktyva 2002/22/EB dėl universaliųjų paslaugų ir paslaugų gavėjų teisių, susijusių su elektroninių ryšių tinklais ir paslaugomis (OL 2004 m. specialusis leidimas, 13 skyrius, 29 tomas, p. 367), su paskutiniais pakeitimais, padarytais 2009 m. vasario 16 d. Tarybos priimta bendrąja pozicija (EB) Nr. 16/2009 (OL 2009 C 103E, p. 40) ir 2002 m. liepos 12 d. Europos Parlamento ir Tarybos direktyva 2002/58/EB dėl asmens duomenų tvarkymo ir privatumo apsaugos elektroninių ryšių sektoriuje (OL 2004 m. specialusis leidimas, 13 skyrius, 29 tomas, p. 514) su paskutiniais pakeitimais, padarytais 2009 m. vasario 16 d. Tarybos priimta bendrąja pozicija (EB) Nr. 16/2009 (OL 2009 C 103E, p. 40);
+3) elektroninių ryšių paslaugoms ir tinklams bei su jais susijusioms priemonėms ir paslaugoms, kuriems taikomas Lietuvos Respublikos elektroninių ryšių įstatymas, tiek, kiek juo įgyvendinami elektroninių ryšių paslaugoms ir tinklams bei su jais susijusioms priemonėms ir paslaugoms taikomi Europos Sąjungos teisės aktai;
+Straipsnio punkto pakeitimai:
+[Nr. XV-442](../../pakeitimai/2025/XV-442.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16788
 
-4) transporto paslaugoms, kurioms taikoma Europos bendrijos steigimo sutarties V antraštinė dalis, įskaitant uosto paslaugas;
+4) transporto paslaugoms, patenkančioms į Sutarties dėl Europos Sąjungos veikimo VI antraštinės dalies taikymo sritį, įskaitant uosto paslaugas;
+Straipsnio punkto pakeitimai:
+[Nr. XV-442](../../pakeitimai/2025/XV-442.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16788
 
 5) laikinojo įdarbinimo agentūrų teikiamoms paslaugoms;
 
@@ -32,7 +36,9 @@ BENDROSIOS NUOSTATOS
 
 7) azartinių lošimų veiklai, susijusiai su piniginę vertę turinčiais statymais tikimybių principu pagrįstų žaidimų metu, įskaitant loterijas, lošimą kazino ir lažybas;
 
-8) veiklai, susijusiai su viešosios valdžios funkcijų įgyvendinimu, kaip tai apibrėžta Europos bendrijos steigimo sutarties 45 straipsnyje;
+8) veiklai, susijusiai su viešosios valdžios funkcijų įgyvendinimu, kaip tai apibrėžta Sutarties dėl Europos Sąjungos veikimo 51 straipsnyje;
+Straipsnio punkto pakeitimai:
+[Nr. XV-442](../../pakeitimai/2025/XV-442.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16788
 
 9) valstybės, valstybės įgaliotų subjektų arba labdaros organizacijų teikiamoms socialinėms paslaugoms, susijusioms su socialinio būsto suteikimu, vaikų priežiūra ir parama remtinoms šeimoms ir asmenims, kuriems šios paramos reikia nuolat ar laikinai;
 
@@ -42,49 +48,56 @@ BENDROSIOS NUOSTATOS
 
 4. Šis įstatymas netaikomas mokesčių ir jų administravimo srityje.
 
-5. Jeigu yra šio įstatymo ir kitų teisės aktų prieštaravimų, taikomos šio įstatymo nuostatos, išskyrus atvejus, kai šiuo įstatymu pirmenybė suteikiama kitų įstatymų nuostatoms.
+5. Jeigu kituose įstatymuose, reguliuojančiuose paslaugų teikimą, nustatytas reguliavimas neatitinka šio įstatymo nuostatų, taikomos šio įstatymo nuostatos, išskyrus kito įstatymo nuostatas, kuriomis įgyvendinami Europos Sąjungos teisės aktų reikalavimai, ir atvejus, kai šiuo įstatymu pirmenybė suteikiama kitų įstatymų nuostatoms.
+Straipsnio dalies pakeitimai:
+[Nr. XV-442](../../pakeitimai/2025/XV-442.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16788
 
-6. Šiuo įstatymu įgyvendinamas Europos Sąjungos teisės aktas, nurodytas šio įstatymo 4 priede.
+6. Šiuo įstatymu įgyvendinami Europos Sąjungos teisės aktai, nurodyti šio įstatymo 4 priede.
+Straipsnio dalies pakeitimai:
+[Nr. XV-442](../../pakeitimai/2025/XV-442.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16788
 
 2 straipsnis. Pagrindinės šio įstatymo sąvokos
 
-1. Gavėjas – gaunantis arba pageidaujantis gauti paslaugą Lietuvos Respublikos ar kitos valstybės narės pilietis, kitas fizinis asmuo, kuris naudojasi Europos Sąjungos teisės aktuose jam suteiktomis judėjimo valstybėse narėse teisėmis, arba Lietuvos Respublikoje ar kitoje valstybėje narėje įsteigtas juridinis asmuo ar kita organizacija, taip pat jų padaliniai.
+1. Kontaktinis centras – Lietuvos Respublikos Vyriausybės įgaliotas viešasis juridinis asmuo, kuris, bendradarbiaudamas su Lietuvos Respublikos kompetentingomis institucijomis, teikia šiame įstatyme nustatytą informaciją paslaugų teikėjams ir paslaugų gavėjams ir užtikrina galimybę atlikti visas su teisės teikti paslaugas įgijimu ir paslaugų teikimo veiklos vykdymu susijusias procedūras elektroninėmis priemonėmis, taip pat atlieka kitas šiuo įstatymu jam pavestas funkcijas.
 
-2. Įsteigimas – teikėjo faktinis vertimasis ūkine komercine veikla Lietuvos Respublikoje ar kitoje valstybėje narėje neribotą laiką naudojantis infrastruktūra (pastatu, įranga ar panašiai), kurioje teikiamos paslaugos, kaip nurodyta Europos bendrijos steigimo sutarties 43 straipsnyje.
+2. Kontaktinis punktas – Lietuvos Respublikos Vyriausybės įgaliota Lietuvos Respublikos valstybės institucija, koordinuojanti per Vidaus rinkos informacinę sistemą vykstantį Lietuvos Respublikos kompetentingų institucijų administracinį bendradarbiavimą su valstybių narių kompetentingomis institucijomis ir Europos Komisija, taip pat atliekanti kitas šiuo įstatymu jai pavestas funkcijas.
 
-3. Įsteigimo valstybė narė – valstybė narė, kurios teritorijoje yra įsteigtas teikėjas.
+3. Leidimas – licencija, liudijimas, pažymėjimas, sertifikatas, atestatas, diplomas, pažyma, teikimas, įgaliojimas, sprendimas ar kitas panašaus pobūdžio dokumentas, reikalingas pradedant ir vykdant paslaugų teikimo veiklą, įpareigojimas įsiregistruoti registro informacinėje sistemoje arba pateikti informaciją prieš pradedant teisėtai vykdyti paslaugų teikimo veiklą, taip pat kitoks teisės  vykdyti paslaugų teikimo veiklą suteikimas paslaugos teikėjui ar teisės gauti paslaugą suteikimas paslaugos gavėjui.
 
-4. Kontaktinis centras – Lietuvos Respublikos Vyriausybės įgaliotas viešasis juridinis asmuo, kuris, bendradarbiaudamas su Lietuvos Respublikos kompetentingomis institucijomis, teikia šiame įstatyme nustatytą informaciją teikėjams ir gavėjams ir užtikrina galimybę atlikti visas su teisės teikti paslaugas įgijimu ir paslaugų teikimo veiklos vykdymu susijusias procedūras ir formalumus elektroninėmis priemonėmis, taip pat atlieka kitas šiuo įstatymu jam pavestas funkcijas.
+4. Leidimų išdavimo tvarka – procedūra, kuria įgyvendinamas reikalavimas paslaugos teikėjui arba paslaugos gavėjui gauti formalų arba šio įstatymo 7 straipsnio 3 dalyje nurodytą Lietuvos Respublikos kompetentingos institucijos leidimą dėl teisės teikti ar gauti paslaugą įgijimo ar paslaugų teikimo veiklos vykdymo.
 
-5. Kontaktinis punktas – Lietuvos Respublikos Vyriausybės įgaliota Lietuvos Respublikos valstybės institucija, koordinuojanti per Vidaus rinkos informacinę sistemą vykstantį Lietuvos Respublikos kompetentingų institucijų administracinį bendradarbiavimą su valstybių narių kompetentingomis institucijomis ir Europos Komisija, taip pat atliekanti kitas šiuo įstatymu jai pavestas funkcijas.
+5. Lietuvos Respublikos kompetentinga institucija – viešojo administravimo subjektas, kuris teisės aktų nustatyta tvarka yra įgaliotas atlikti paslaugų teikėjų veiklos administracinį reglamentavimą, jų veiklos priežiūrą ar teikti administracines paslaugas, taip pat teismas, profesinė organizacija ar asociacija, kurių sprendimai daro poveikį paslaugų teikėjų veiklai.
 
-6. Leidimas – licencija, liudijimas, pažymėjimas, sertifikatas, atestatas, diplomas, pažyma, teikimas, įgaliojimas, sprendimas ar kitas panašaus pobūdžio dokumentas, reikalingas pradedant ir vykdant paslaugų teikimo veiklą, įpareigojimas įsiregistruoti valstybės registre ar žinybiniame registre (toliau – registras) arba pateikti informaciją prieš pradedant teisėtai vykdyti paslaugų teikimo veiklą, taip pat kitoks leidimo vykdyti paslaugų teikimo veiklą suteikimas teikėjui ar leidimo gauti paslaugą suteikimas gavėjui.
+6. Lietuvos Respublikos paslaugos teikėjas (toliau – Lietuvos Respublikos teikėjas) – siūlantis arba teikiantis paslaugą Lietuvos Respublikos ar kitos valstybės narės pilietis, kitas fizinis asmuo, kuris naudojasi Europos Sąjungos teisės aktuose jam suteiktomis judėjimo valstybėse narėse teisėmis ir turi teisę gyventi Lietuvos Respublikoje, arba Lietuvos Respublikoje įsteigtas juridinis asmuo ar jo padalinys, taip pat kitos valstybės narės juridinio asmens ar kitos organizacijos padalinys ar patronuojamoji bendrovė, įsteigti Lietuvos Respublikoje.
 
-7. Leidimų išdavimo tvarka – bet kokia procedūra, kuria faktiškai įgyvendinamas reikalavimas, kad teikėjas arba gavėjas imtųsi priemonių gauti formalų arba šio įstatymo 7 straipsnio 3 dalyje nurodytą Lietuvos Respublikos kompetentingos institucijos leidimą dėl teisės teikti paslaugas įgijimo ar paslaugų teikimo veiklos vykdymo.
+7. Paslauga – savarankiška, paprastai už užmokestį atliekama ūkinė veikla, kurios nereglamentuoja nuostatos dėl prekių, kapitalo ar asmenų judėjimo laisvės, kaip nurodyta Sutarties dėl Europos Sąjungos veikimo 57 straipsnyje.
 
-8. Lietuvos Respublikos kompetentinga institucija – viešojo administravimo subjektas, kuris teisės aktų nustatyta tvarka yra įgaliotas atlikti teikėjų veiklos administracinį reglamentavimą, atlikti jų veiklos priežiūrą ar teikti administracines paslaugas, taip pat teismai, profesinės organizacijos ir asociacijos, kurių sprendimai daro poveikį teikėjų veiklai.
+8. Paslaugos gavėjas (toliau – gavėjas) – gaunantis arba pageidaujantis gauti paslaugą Lietuvos Respublikos ar kitos valstybės narės pilietis, kitas fizinis asmuo, kuris naudojasi Europos Sąjungos teisės aktuose jam suteiktomis judėjimo valstybėse narėse teisėmis, arba Lietuvos Respublikoje ar kitoje valstybėje narėje įsteigtas juridinis asmuo, kita organizacija ar jų padalinys.
 
-9. Lietuvos Respublikos teikėjas – siūlantis arba teikiantis paslaugą valstybės narės pilietis, kitas fizinis asmuo, kuris naudojasi Europos Sąjungos teisės aktuose jam suteiktomis judėjimo valstybėse narėse teisėmis, turintys teisę gyventi Lietuvos Respublikoje, arba Lietuvos Respublikoje įsteigtas juridinis asmuo ar jo padalinys, taip pat valstybės narės juridinio asmens ar kitos organizacijos padalinys ar dukterinė bendrovė, įsteigti Lietuvos Respublikoje.
+9. Paslaugos teikėjas (toliau – teikėjas) – Lietuvos Respublikos paslaugos teikėjas ar valstybės narės paslaugos teikėjas.
 
-10. Paslauga – bet kokia savarankiška, paprastai už užmokestį atliekama ūkinė komercinė veikla, kurios nereglamentuoja nuostatos dėl prekių, kapitalo ar asmenų judėjimo laisvės, kaip nurodyta Europos bendrijos steigimo sutarties 50 straipsnyje.
+10. Paslaugos teikėjo įsisteigimas – paslaugos teikėjo pradėjimas verstis ūkine veikla Lietuvos Respublikoje ar kitoje valstybėje narėje, kaip nurodyta Sutarties dėl Europos Sąjungos veikimo 49 straipsnyje, siekiant tai daryti neribotą laiką ir naudojantis infrastruktūra paslaugoms teikti.
 
-11. Reglamentuojama profesija – kaip ši sąvoka apibrėžta Lietuvos Respublikos reglamentuojamų profesinių kvalifikacijų pripažinimo įstatymo 3 straipsnio 16 dalyje.
+11. Paslaugos teikėjo įsteigimo valstybė narė – valstybė narė, kurios teritorijoje yra įsteigtas paslaugos teikėjas.
 
-12. Reikalavimas – bet koks įpareigojimas, draudimas, sąlyga ar apribojimas, kurie turi įtakos teisės teikti paslaugas įgijimui arba paslaugų teikimo veiklos vykdymui ir kurie nustatyti įstatymuose ir įstatymų įgyvendinamuosiuose teisės aktuose arba pagal teismų praktiką, profesinių organizacijų taisykles. Reikalavimai, kurie konkrečiai nereglamentuoja arba neturi konkretaus poveikio teisės teikti paslaugas įgijimui arba paslaugų teikimo veiklos vykdymui, tačiau kurių privalo laikytis teikėjai, vykdydami savo ekonominę veiklą, taip, kaip laikosi asmenys veikdami savo vardu (kelių eismo taisyklės, žemės naudojimo taisyklės, miesto ir kaimo planavimas, statybos standartai ir už tokių taisyklių nesilaikymą taikomos administracinės nuobaudos ir panašiai), ir socialinių partnerių kolektyviniuose susitarimuose nustatytos taisyklės nelaikomi reikalavimais.
+12. Reikalavimas – bet koks įpareigojimas, draudimas, sąlyga ar apribojimas, kurie turi įtakos teisės teikti ar gauti paslaugas įgijimui arba paslaugų teikimo veiklos vykdymui ir kurie nustatyti įstatymuose ir įstatymų įgyvendinamuosiuose teisės aktuose arba pagal teismų praktiką, profesinių organizacijų taisykles. Reikalavimai, kurie konkrečiai nereglamentuoja teisės teikti paslaugas įgijimo arba paslaugų teikimo veiklos vykdymo arba neturi jiems konkretaus poveikio, tačiau kurių privalo laikytis paslaugų teikėjai, vykdydami ūkinę veiklą, taip, kaip laikosi asmenys, veikdami savo vardu (pavyzdžiui, kelių eismo taisyklės, žemės naudojimo taisyklės, statybos standartai, už kurių nesilaikymą taikomos administracinės nuobaudos), ir socialinių partnerių kolektyviniuose susitarimuose nustatytos taisyklės nelaikomi reikalavimais.
 
-13. Svarbūs visuomenės interesai – Europos Sąjungos teisės numatytos priežastys, kuriomis galima pagrįsti reikalavimų nustatymą, įskaitant viešąją tvarką, visuomenės saugumą, visuomenės saugą, visuomenės sveikatą, socialinės apsaugos sistemos finansinės pusiausvyros išsaugojimą, vartotojų, gavėjų ir darbuotojų apsaugą, prekybos sandorių sąžiningumą, kovą su nusikalstamumu, aplinkos ir miesto aplinkos apsaugą, gyvūnų sveikatą, intelektinę nuosavybę, nacionalinio istorinio ir meninio paveldo išsaugojimą, socialinės politikos ir kultūros politikos tikslus.
+13. Svarbūs visuomenės interesai – Europos Sąjungos teisės numatytos priežastys, kuriomis galima pagrįsti reikalavimų nustatymą ir kurios apima viešąją tvarką, nacionalinį ir visuomenės saugumą, visuomenės saugą, visuomenės sveikatą, socialinės apsaugos sistemos finansinės pusiausvyros išsaugojimą, vartotojų, paslaugų gavėjų ir darbuotojų apsaugą, prekybos sandorių sąžiningumą, kovą su nusikalstamumu, aplinkos ir miesto aplinkos apsaugą, gyvūnų sveikatą, intelektinę nuosavybę, nacionalinio istorinio ir meninio paveldo išsaugojimą, socialinės politikos ir kultūros politikos tikslus.
 
-14. Teikėjas – Lietuvos Respublikos teikėjas ar valstybės narės teikėjas.
+14. Valstybė narė – Europos Sąjungos valstybė narė ar Europos ekonominės erdvės valstybė.
 
-15. Valstybė narė – bet kuri Europos Sąjungos valstybė narė ar kita Europos ekonominės erdvės valstybė.
+15. Valstybė narė, kurioje teikiama paslauga, – valstybė narė, išskyrus Lietuvos Respubliką, kurioje laikinai paslaugą teikia Lietuvos Respublikos paslaugos teikėjas.
 
-16. Valstybė narė, kurioje teikiama paslauga, – valstybė narė, kurioje laikinai paslaugą teikia Lietuvos Respublikos teikėjas.
+16. Valstybės narės kompetentinga institucija – valstybės narės įstaiga ar valstybės institucija, atliekanti paslaugų teikimo veiklos priežiūros arba reglamentavimo funkcijas, pavyzdžiui, administravimo institucijos, teismai, profesinės organizacijos ir asociacijos, kurios, įgyvendindamos savo teisinį savarankiškumą, reglamentuoja teisės teikti paslaugas įgijimą ar paslaugų teikimo veiklos vykdymą, išskyrus Lietuvos Respublikos kompetentingą instituciją.
 
-17. Valstybės narės kompetentinga institucija – bet kokia valstybės narės įstaiga ar valstybės institucija, atliekanti paslaugų teikimo veiklos priežiūros arba reglamentavimo funkcijas, pavyzdžiui, administravimo institucijos, teismai, profesinės organizacijos ir asociacijos, kurios, įgyvendindamos savo teisinį savarankiškumą, reglamentuoja teisės teikti paslaugas įgijimą ar paslaugų teikimo veiklos vykdymą, išskyrus Lietuvos Respublikos kompetentingą instituciją.
+17. Valstybės narės paslaugos teikėjas (toliau – valstybės narės teikėjas) – siūlantis arba teikiantis paslaugą valstybės narės, išskyrus Lietuvos Respubliką, pilietis, kitas fizinis asmuo, kuris naudojasi Europos Sąjungos teisės aktuose jam suteiktomis judėjimo valstybėse narėse teisėmis, arba valstybėje narėje, išskyrus Lietuvos Respubliką, įsteigtas juridinis asmuo, kita organizacija ar jų padalinys.
 
-18. Valstybės narės teikėjas – siūlantis arba teikiantis paslaugą valstybės narės pilietis, kitas fizinis asmuo, kuris naudojasi Europos Sąjungos teisės aktuose jam suteiktomis judėjimo valstybėse narėse teisėmis, arba valstybėje narėje įsteigtas juridinis asmuo, arba kita organizacija ar jų padaliniai.
+18. Vidaus rinkos informacinė sistema (toliau – VRI sistema) – Europos Komisijos sukurta informacinė sistema, skirta keistis informacija Europos Sąjungos vidaus rinkos klausimais tarp valstybių narių kompetentingų institucijų (įskaitant Lietuvos Respublikos kompetentingas institucijas), siekiant užtikrinti veiksmingą administracinį bendradarbiavimą įgyvendinant šio įstatymo 4 priedo 1 punkte nurodytą Europos Sąjungos teisės aktą.
 
-19. Vidaus rinkos informacinė sistema (toliau – VRI sistema) – Europos Komisijos sukurta Europos Sąjungos vidaus rinkos informacinė sistema, skirta keistis informacija tarp valstybių narių kompetentingų institucijų (įskaitant Lietuvos Respublikos kompetentingas institucijas), siekiant užtikrinti veiksmingą administracinį bendradarbiavimą įgyvendinant šio įstatymo 4 priede nurodytą Europos Sąjungos teisės aktą.
+19. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos konkurencijos įstatyme, Lietuvos Respublikos pinigų plovimo ir teroristų finansavimo prevencijos įstatyme, Lietuvos Respublikos reglamentuojamų profesinių kvalifikacijų pripažinimo įstatyme ir Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatyme.
+
+Straipsnio pakeitimai:
+[Nr. XV-442](../../pakeitimai/2025/XV-442.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16788
 
 ANTRASIS SKIRSNIS
 ĮSISTEIGIMO LAISVĖS ĮGYVENDINIMAS
@@ -107,7 +120,9 @@ Siekiant užtikrinti įsisteigimo laisvę, Lietuvos Respublikos teisės aktuose 
 
 7) reikalaujančių pateikti finansinę garantiją arba sudaryti draudimo sutartį su Lietuvos Respublikos teikėju. Šis draudimas neapima reikalavimo pateikti finansinę garantiją ar sudaryti draudimo sutartį;
 
-8) įpareigojančių teikėją tam tikrą laiką būti iš anksto įregistruotam Lietuvos Respublikos registre arba tam tikrą laiką būti vykdžiusiam veiklą Lietuvos Respublikoje.
+8) įpareigojančių teikėją tam tikrą laiką būti iš anksto įregistruotam Lietuvos Respublikos registro informacinėje sistemoje arba tam tikrą laiką būti vykdžiusiam veiklą Lietuvos Respublikoje.
+Straipsnio punkto pakeitimai:
+[Nr. XV-442](../../pakeitimai/2025/XV-442.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16788
 
 4 straipsnis. Įsisteigimo laisvei taikomi reikalavimai
 
@@ -266,9 +281,9 @@ LAISVĖS TEIKTI PASLAUGAS ĮGYVENDINIMAS
 
 3. Nustatant viešai skelbiamas teikėjų bendrąsias paslaugų gavimo sąlygas, draudžiama nustatyti reikalavimus, diskriminuojančius gavėjus dėl pilietybės, nuolatinės gyvenamosios vietos ar valstybės narės, kurioje gavėjas yra įsteigtas, išskyrus atvejus, kuriais šie reikalavimai yra objektyviai pateisinami.
 
-12 straipsnis. Viešosios įstaigos Europos vartotojų centro gavėjams teikiama informacija
+12 straipsnis. Europos vartotojų centro gavėjams teikiama informacija
 
-1. Viešoji įstaiga Europos vartotojų centras (toliau – Europos vartotojų centras) gavėjams teikia šią informaciją:
+1. Vyriausybės įgaliota valstybės institucija, atliekanti Europos vartotojų centro funkcijas, (toliau – Europos vartotojų centras) gavėjams teikia šią informaciją:
 
 1) bendro pobūdžio informaciją apie kitose valstybėse narėse taikomus reikalavimus, susijusius su teise teikti paslaugas arba paslaugų teikimo veiklos vykdymu, ypač apie reikalavimus, susijusius su vartotojų apsauga;
 
@@ -280,11 +295,8 @@ LAISVĖS TEIKTI PASLAUGAS ĮGYVENDINIMAS
 
 3. Vykdydamas šio straipsnio 1 dalyje nustatytus reikalavimus, Europos vartotojų centras prireikus susisiekia su atitinkama valstybės narės kompetentinga institucija.
 
-4. Europos vartotojų centras privalo užtikrinti, kad į bet kokį prašymą dėl šio straipsnio 1 dalyje nurodytos informacijos pateikimo būtų atsakoma per protingą terminą.
-
-5. Jeigu gavėjo prašymas dėl informacijos pateikimo yra klaidingas arba prašoma pateikti informaciją, nenurodytą šio straipsnio 1 dalyje ir ne pagal kompetenciją, apie tai pareiškėjui pranešama per 5 darbo dienas nuo prašymo gavimo dienos.
-
-6. Jeigu gavėjo prašymas dėl informacijos pateikimo yra neišsamus ir dėl to Europos vartotojų centras negali pateikti prašomos informacijos, pareiškėjui per 5 darbo dienas nuo prašymo gavimo dienos pranešama apie būtinybę pateikti papildomą informaciją.
+Straipsnio pakeitimai:
+[Nr. XV-442](../../pakeitimai/2025/XV-442.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16788
 
 KETVIRTASIS SKIRSNIS
 PASLAUGŲ KOKYBĖS UŽTIKRINIMAS
@@ -295,7 +307,9 @@ PASLAUGŲ KOKYBĖS UŽTIKRINIMAS
 
 1) teikėjo pavadinimą, jo teisinį statusą ir teisinę formą, buveinės adresą ir kontaktinius duomenis, pirmiausia adresą, fakso numerį ir (arba) elektroninio pašto adresą, ir (arba) telefono numerį, kuriais būtų galima greitai su juo susisiekti, bendrauti tiesiogiai ir elektroninėmis priemonėmis, kuriais gavėjas galėtų pateikti skundą arba teirautis informacijos apie teikiamas paslaugas. Jeigu teikėjo – juridinio asmens buveinės adresas skiriasi nuo adreso, kurį jis paprastai naudoja korespondencijai, teikėjas nurodo ir savo buveinės adresą;
 
-2) kai teikėjas yra įregistruotas viešame registre, – šio registro pavadinimą ir teikėjo registracijos kodą arba lygiaverčius identifikavimo duomenis iš registro;
+2) kai teikėjas yra įregistruotas registro informacinėje sistemoje, šios registro informacinės sistemos pavadinimą ir teikėjo registracijos kodą arba lygiaverčius identifikavimo duomenis iš registro informacinės sistemos;
+Straipsnio punkto pakeitimai:
+[Nr. XV-442](../../pakeitimai/2025/XV-442.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16788
 
 3) kai paslaugų teikimo veiklai taikoma leidimų išdavimo tvarka, – leidimus išduodančios Lietuvos Respublikos kompetentingos institucijos ar valstybės narės kompetentingos institucijos arba kontaktinio centro ar valstybės narės atitinkamo kontaktinio centro duomenis: pavadinimą, adresą, kontaktinius duomenis;
 
@@ -390,7 +404,9 @@ ADMINISTRACINIS SUPAPRASTINIMAS
 
 3. Kontaktinis centras Lietuvos Respublikos Vyriausybės nustatyta tvarka užtikrina galimybę teikėjams ir gavėjams atlikti visas su teisės teikti paslaugas įgijimu ir paslaugų teikimo veiklos vykdymu susijusias procedūras ir formalumus, tai yra:
 
-1) pateikti visus prašymus, dokumentus ir informaciją, būtinus leidimams gauti, taip pat deklaracijas, pranešimus ar Lietuvos Respublikos kompetentingoms institucijoms teikiamus prašymus įrašyti į registrą, sąrašą arba duomenų bazę arba įsiregistruoti profesinėje organizacijoje ir prašymus bei dokumentus, būtinus nutraukiant ūkinę veiklą;
+1) pateikti visus prašymus, deklaracijas, pranešimus, dokumentus ir informaciją, būtinus leidimams gauti, ir prašymus bei dokumentus, būtinus nutraukiant ūkinę veiklą;
+Straipsnio punkto pakeitimai:
+[Nr. XV-442](../../pakeitimai/2025/XV-442.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16788
 
 2) gauti Lietuvos Respublikos kompetentingų institucijų išduotus leidimus ir kitus dokumentus;
 
@@ -400,9 +416,9 @@ ADMINISTRACINIS SUPAPRASTINIMAS
 
 19 straipsnis. Kontaktinio centro ir Lietuvos Respublikos kompetentingų institucijų teikiama informacija
 
-1. Kontaktinis centras Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka teikėjams ir gavėjams teikia šią informaciją:
+1. Kontaktinis centras ir Lietuvos Respublikos kompetentingos institucijos Vyriausybės ar jos įgaliotos valstybės institucijos nustatyta tvarka žodžiu, raštu, elektroninėmis priemonėmis ar kitais telekomunikacijų galiniais įrenginiais teikėjams ir gavėjams teikia šią informaciją:
 
-1) informaciją apie Lietuvos Respublikoje paslaugas teikiantiems teikėjams taikomus reikalavimus, įskaitant procedūras ir formalumus, kuriuos būtina atlikti siekiant įgyti teisę teikti paslaugas arba vykdyti paslaugų teikimo veiklą;
+1) informaciją apie Lietuvos Respublikoje paslaugas teikiantiems teikėjams taikomus reikalavimus, įskaitant procedūras, kurias būtina atlikti siekiant įgyti teisę teikti paslaugas arba vykdyti paslaugų teikimo veiklą;
 
 2) Lietuvos Respublikos kompetentingų institucijų kontaktinius duomenis;
 
@@ -414,15 +430,14 @@ ADMINISTRACINIS SUPAPRASTINIMAS
 
 6) bendro pobūdžio informaciją apie paslaugų kokybės vertinimo kriterijus.
 
-2. Teikėjai ir gavėjai kontaktiniam centrui arba tiesiogiai Lietuvos Respublikos kompetentingai institucijai pateikę prašymą dėl šio straipsnio 1 dalyje nurodytos informacijos suteikimo turi teisę gauti informaciją apie tai, kaip šio straipsnio 1 dalies 1 punkte nurodyti reikalavimai paprastai aiškinami ir taikomi. Ši teisė neapima teisės gauti teisines konsultacijas konkrečiais atvejais.
+2. Teikėjai ir gavėjai, kontaktiniam centrui arba tiesiogiai Lietuvos Respublikos kompetentingai institucijai pateikę prašymą dėl šio straipsnio 1 dalyje nurodytos informacijos suteikimo, turi teisę gauti informaciją, paaiškinančią šio straipsnio 1 dalies 1 punkte nurodytus reikalavimus ir jų taikymą. Ši teisė neapima teisės gauti teisines konsultacijas konkrečiais atvejais.
 
-3. Kontaktinis centras ir Lietuvos Respublikos kompetentingos institucijos šio straipsnio 1 ir 2 dalyse nurodytą informaciją teikia žodžiu, raštu, elektroninėmis priemonėmis ar kitais telekomunikacijų galiniais įrenginiais, esant galimybei, – ne tik valstybine, bet ir kitos valstybės narės kalba. Teikiama informacija turi būti aktuali.
+3. Kontaktinis centras ir Lietuvos Respublikos kompetentingos institucijos šio straipsnio 1 ir 2 dalyse nurodytą informaciją teikia ne tik valstybine, bet ir anglų ar kita teikėjo ar gavėjo įsisteigimo valstybės narės kalba. Teikiama informacija turi būti aktuali. Kontaktinis centras užtikrina, kad šio straipsnio 1 dalyje nurodyta informacija būtų pateikta ir viešai skelbiama kontaktinio centro interneto svetainėje.
 
-4. Kontaktinis centras ir Lietuvos Respublikos kompetentingos institucijos privalo užtikrinti, kad į bet kokį prašymą dėl šio straipsnio 1 ir 2 dalyse nurodytos informacijos pateikimo būtų atsakoma per 5 darbo dienas nuo prašymo gavimo dienos.
+4. Kontaktinis centras ir Lietuvos Respublikos kompetentingos institucijos privalo užtikrinti, kad į bet kokį prašymą dėl šio straipsnio 1 ir 2 dalyse nurodytos informacijos pateikimo būtų atsakoma nedelsiant, bet ne vėliau kaip per 5 darbo dienas nuo prašymo gavimo dienos.
 
-5. Jeigu prašymas dėl informacijos pateikimo yra klaidingas, kontaktinis centras arba Lietuvos Respublikos kompetentinga institucija apie tai praneša teikėjui ar gavėjui per 5 darbo dienas nuo prašymo gavimo dienos.
-
-6. Jeigu prašymas dėl informacijos pateikimo yra pateiktas ne pagal kompetenciją, kontaktinis centras arba Lietuvos Respublikos kompetentinga institucija ne vėliau kaip per 5 darbo dienas nuo šio prašymo gavimo dienos persiunčia jį Lietuvos Respublikos kompetentingai institucijai, įgaliotai teikti prašomą informaciją, apie tai praneša teikėjui ar gavėjui ir paaiškina prašymo persiuntimo priežastis.
+Straipsnio pakeitimai:
+[Nr. XV-442](../../pakeitimai/2025/XV-442.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16788
 
 20 straipsnis. Procedūrų ir formalumų atlikimas naudojant elektronines priemones
 
@@ -477,7 +492,9 @@ ADMINISTRACINIS BENDRADARBIAVIMAS
 
 6) prireikus teikia valstybių narių kompetentingoms institucijoms prašymus dėl tose valstybėse narėse laikinai paslaugas teikiančių Lietuvos Respublikos teikėjų patikrinimų, apžiūrų ir tyrimų atlikimo;
 
-7) pagal kompetenciją užtikrina, kad vieši registrų duomenys valstybių narių kompetentingoms institucijoms būtų teikiami ta pačia tvarka kaip ir Lietuvos Respublikos kompetentingoms institucijoms.
+7) pagal kompetenciją užtikrina, kad vieši registrų informacinių sistemų duomenys valstybių narių kompetentingoms institucijoms būtų teikiami ta pačia tvarka kaip ir Lietuvos Respublikos kompetentingoms institucijoms.
+Straipsnio punkto pakeitimai:
+[Nr. XV-442](../../pakeitimai/2025/XV-442.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16788
 
 5. Lietuvos Respublikos kompetentingos institucijos, vadovaudamosi Lietuvos Respublikos teisės aktais, taiko tinkamiausias priemones, kurių reikia imtis konkrečiais atvejais siekiant kuo greičiau pateikti valstybių narių kompetentingų institucijų prašomą informaciją ar atlikti kitus šio straipsnio 4 dalyje nurodytus veiksmus.
 
@@ -579,7 +596,9 @@ FINANSINĖS PASLAUGOS, KURIOMS NETAIKOMAS LIETUVOS RESPUBLIKOS PASLAUGŲ ĮSTATY
 
 3) finansiniai ateities ir pasirinkimo sandoriai;
 
-4) valiutos keitimo ir palūkanų normos priemonės;
+4) valiutos (įskaitant virtualiąsias valiutas) keitimo ir palūkanų normos priemonės;
+Papunkčio pakeitimai:
+[Nr. XV-442](../../pakeitimai/2025/XV-442.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16788
 
 5) perleidžiamieji vertybiniai popieriai.
 
@@ -597,18 +616,33 @@ FINANSINĖS PASLAUGOS, KURIOMS NETAIKOMAS LIETUVOS RESPUBLIKOS PASLAUGŲ ĮSTATY
 
 14. Saugojimo saugyklose, seifuose paslaugos.
 
-15. Elektroninių pinigų leidimas.
+15. Elektroninių pinigų, įskaitant elektroninių pinigų žetonus, leidimas.
+Punkto pakeitimai:
+[Nr. XV-442](../../pakeitimai/2025/XV-442.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16788
 
 16. Paslaugos, kurioms taikomas Lietuvos Respublikos finansinių priemonių rinkų įstatymas.
 
 17. Paslaugos, kurioms taikomas Lietuvos Respublikos kolektyvinio investavimo subjektų įstatymas.
 
+18. Depozitinių virtualiųjų valiutų piniginių operatoriaus paslaugos.
+Papildyta punktu:
+[Nr. XV-442](../../pakeitimai/2025/XV-442.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16788
+
+19. Su turtu susietų žetonų emisija.
+Papildyta punktu:
+[Nr. XV-442](../../pakeitimai/2025/XV-442.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16788
+
+20. Kriptoturto paslaugos.
+Papildyta punktu:
+[Nr. XV-442](../../pakeitimai/2025/XV-442.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16788
+
 _________________
 
-Lietuvos Respublikos paslaugų įstatymo
+Lietuvos Respublikos
+paslaugų įstatymo
 2 priedas
 
-SRITYS, KURIOMS NETAIKOMOS LIETUVOS RESPUBLIKOS PASLAUGŲ ĮSTATYMO 9 STRAIPSNIO NUOSTATOS
+SRITYS, KURIOSE NETAIKOMOS LIETUVOS RESPUBLIKOS PASLAUGŲ ĮSTATYMO 9 STRAIPSNIO NUOSTATOS
 
 1. Lietuvos Respublikoje teikiamos bendrųjų ekonominių interesų paslaugos, įskaitant:
 
@@ -616,71 +650,84 @@ SRITYS, KURIOMS NETAIKOMOS LIETUVOS RESPUBLIKOS PASLAUGŲ ĮSTATYMO 9 STRAIPSNIO
 
 2) atliekų tvarkymo paslaugas;
 
-3) pašto paslaugas, kurioms taikoma 1997 m. gruodžio 15 d. Europos Parlamento ir Tarybos direktyva 97/67/EB dėl Bendrijos pašto paslaugų vidaus rinkos plėtros bendrųjų taisyklių ir paslaugų kokybės gerinimo (OL 2004 m. specialusis leidimas, 6 skyrius, 3 tomas, p. 71) su paskutiniais pakeitimais, padarytais 2008 m. vasario 20 d. Europos Parlamento ir Tarybos direktyva 2008/6/EB (OL 2008 L 52, p. 3);
+3) pašto paslaugas, kurioms taikoma 1997 m. gruodžio 15 d. Europos Parlamento ir Tarybos direktyva 97/67/EB dėl Bendrijos pašto paslaugų vidaus rinkos plėtros bendrųjų taisyklių ir paslaugų kokybės gerinimo su visais pakeitimais;
 
-4) elektros energetikos sektoriaus paslaugas, kurioms taikoma 2003 m. birželio 26 d. Europos Parlamento ir Tarybos direktyva 2003/54/EB dėl elektros energijos vidaus rinkos bendrųjų taisyklių, panaikinanti Direktyvą 96/92/EB (OL 2004 m. specialusis leidimas, 12 skyrius, 2 tomas, p. 211), su paskutiniais pakeitimais, padarytais 2008 m. sausio 15 d. Europos Parlamento ir Tarybos direktyva 2008/3/EB (OL 2008 L17, p. 6);
+4) elektros energetikos sektoriaus paslaugas, kurioms taikoma 2019 m. birželio 5 d. Europos Parlamento ir Tarybos direktyva (ES) 2019/944 dėl elektros energijos vidaus rinkos bendrųjų taisyklių, kuria iš dalies keičiama Direktyva 2012/27/ES, su visais pakeitimais;
 
-5) dujų energetikos sektoriaus paslaugas, kurioms taikoma 2009 m. liepos 13 d. Europos Parlamento ir Tarybos direktyva 2009/73/EB dėl gamtinių dujų vidaus rinkos bendrųjų taisyklių, panaikinanti Direktyvą 2003/55/EB (OL 2009 L 211, p. 94);
+5) dujų energetikos sektoriaus paslaugas, kurioms taikoma 2009 m. liepos 13 d. Europos Parlamento ir Tarybos direktyva 2009/73/EB dėl gamtinių dujų vidaus rinkos bendrųjų taisyklių, panaikinanti Direktyvą 2003/55/EB, su visais pakeitimais;
 
 6) šilumos energetikos sektoriaus paslaugas, kurioms taikomas Lietuvos Respublikos energetikos įstatymas ir Lietuvos Respublikos šilumos ūkio įstatymas;
 
 7) naftos energetikos sektoriaus paslaugas, kurioms taikomas Lietuvos Respublikos energetikos įstatymas ir Lietuvos Respublikos naftos produktų ir naftos valstybės atsargų įstatymas.
 
-2. Teisiniai santykiai, kuriuos reglamentuoja 1996 m. gruodžio 16 d. Europos Parlamento ir Tarybos direktyva 96/71/EB dėl darbuotojų komandiravimo paslaugų teikimo sistemoje (OL 2004 m. specialusis leidimas, 5 skyrius, 2 tomas, p. 431).
+2. Teisiniai santykiai, kuriuos reglamentuoja 1996 m. gruodžio 16 d. Europos Parlamento ir Tarybos direktyva 96/71/EB dėl darbuotojų komandiravimo paslaugų teikimo sistemoje su visais pakeitimais.
 
-3. Teisiniai santykiai, kuriuos reglamentuoja 1995 m. spalio 24 d. Europos Parlamento ir Tarybos direktyva 95/46/EB dėl asmenų apsaugos tvarkant asmens duomenis ir dėl laisvo tokių duomenų judėjimo (OL 2004 m. specialusis leidimas, 13 skyrius, 15 tomas, p. 355) su paskutiniais pakeitimais, padarytais 2003 m. rugsėjo 29 d. Europos Parlamento ir Tarybos reglamentu (EB) Nr. 1882/2003 (OL 2004 m. specialusis leidimas, 1 skyrius, 4 tomas, p. 447).
+3. Teisiniai santykiai, kuriuos reglamentuoja 2016 m. balandžio 27 d. Europos Parlamento ir Tarybos reglamentas (ES) 2016/679 dėl fizinių asmenų apsaugos tvarkant asmens duomenis ir dėl laisvo tokių duomenų judėjimo ir kuriuo panaikinama Direktyva 95/46/EB (Bendrasis duomenų apsaugos reglamentas).
 
-4. Teisiniai santykiai, kuriuos reglamentuoja 1977 m. kovo 22 d. Komisijos direktyva 77/249/EEB, skirta padėti teisininkams veiksmingai naudotis laisve teikti paslaugas (OL 2004 m. specialusis leidimas, 6 skyrius, 1 tomas, p. 52), su paskutiniais pakeitimais, padarytais 2006 m. lapkričio 20 d. Tarybos direktyva 2006/100/EB (OL 2006 L 363, p. 141).
+4. Teisiniai santykiai, kuriuos reglamentuoja 1977 m. kovo 22 d. Komisijos direktyva 77/249/EEB, skirta padėti teisininkams veiksmingai naudotis laisve teikti paslaugas, su visais pakeitimais.
 
 5. Skolų išieškojimas teismo tvarka.
 
-6. Teisiniai santykiai, kuriuos reglamentuoja 2005 m. rugsėjo 7 d. Europos Parlamento ir Tarybos direktyvos 2005/36/EB dėl profesinių kvalifikacijų pripažinimo (OL 2005 L 255, p. 22) su paskutiniais pakeitimais, padarytais 2009 m. balandžio 6 d. Komisijos reglamentu (EB) Nr. 279/2009 (OL 2009 L 93, p. 11), II antraštinė dalis, taip pat Lietuvos Respublikos reglamentuojamų profesinių kvalifikacijų pripažinimo įstatymo 5–9 straipsniai, įstatymuose įtvirtinti reikalavimai, kad tam tikrą veiklą gali vykdyti tik tam tikros profesijos atstovai.
+6. Teisiniai santykiai, kuriuos reglamentuoja 2005 m. rugsėjo 7 d. Europos Parlamento ir Tarybos direktyvos 2005/36/EB dėl profesinių kvalifikacijų pripažinimo su visais pakeitimais II antraštinė dalis, taip pat Lietuvos Respublikos reglamentuojamų profesinių kvalifikacijų pripažinimo įstatymo 7–11 straipsniai, įstatymuose įtvirtinti reikalavimai, kad tam tikrą veiklą gali vykdyti tik tam tikros profesijos atstovai.
 
-7. Teisiniai santykiai, kuriuos reglamentuoja 1971 m. birželio 14 d. Tarybos reglamentas (EEB) Nr. 1408/71 dėl socialinės apsaugos sistemų taikymo pagal darbo sutartį dirbantiems asmenims ir jų šeimos nariams, judantiems Bendrijoje (OL 2004 m. specialusis leidimas, 5 skyrius, 1 tomas, p. 35), su paskutiniais pakeitimais, padarytais 2008 m. birželio 17 d. Europos Parlamento ir Tarybos reglamentu (EB) Nr. 592/2008 (OL 2008 L 177, p. 1).
+7. Teisiniai santykiai, kuriuos reglamentuoja 1971 m. birželio 14 d. Tarybos reglamentas (EEB) Nr. 1408/71 dėl socialinės apsaugos sistemų taikymo pagal darbo sutartį dirbantiems asmenims ir jų šeimos nariams, judantiems Bendrijoje, su visais pakeitimais.
 
-8. Administracinio pobūdžio reikalavimai, susiję su laisvu asmenų judėjimu ir jų gyvenamąja vieta, kiek tai reglamentuoja 2004 m. balandžio 29 d. Europos Parlamento ir Tarybos direktyvos 2004/38/EB dėl Sąjungos piliečių ir jų šeimos narių teisės laisvai judėti ir gyventi valstybių narių teritorijoje, iš dalies keičiančios Reglamentą (EEB) Nr. 1612/68 ir panaikinančios Direktyvas 64/221/EEB, 68/360/EEB, 72/194/EEB, 73/148/EEB, 75/34/EEB, 75/35/EEB, 90/364/EEB, 90/365/EEB ir 93/96/EEB, nuostatos (OL 2004 m. specialusis leidimas, 5 skyrius, 5 tomas, p. 47) dėl administracinių formalumų, kuriuos naudos gavėjai turi atlikti Lietuvos Respublikos kompetentingose institucijose, kai paslauga teikiama Lietuvos Respublikoje.
+8. Administracinio pobūdžio reikalavimai, susiję su laisvu asmenų judėjimu ir jų gyvenamąja vieta, kiek tai reglamentuoja 2004 m. balandžio 29 d. Europos Parlamento ir Tarybos direktyvos 2004/38/EB dėl Sąjungos piliečių ir jų šeimos narių teisės laisvai judėti ir gyventi valstybių narių teritorijoje, iš dalies keičiančios Reglamentą (EEB) Nr. 1612/68 ir panaikinančios Direktyvas 64/221/EEB, 68/360/EEB, 72/194/EEB, 73/148/EEB, 75/34/EEB, 75/35/EEB, 90/364/EEB, 90/365/EEB ir 93/96/EEB, su visais pakeitimais nuostatos dėl administracinių formalumų, kuriuos naudos gavėjai turi atlikti Lietuvos Respublikos kompetentingose institucijose, kai paslauga teikiama Lietuvos Respublikoje.
 
-9. Kai teikiant paslaugą trečiųjų valstybių piliečiai iš vienos valstybės narės atvyksta į kitą valstybę narę, valstybių narių galimybė reikalauti vizos ar leidimo gyventi iš trečiųjų valstybių piliečių, kuriems netaikomas abipusio pripažinimo režimas, nustatytas 1985 m. birželio 14 d. Konvencijos dėl Šengeno susitarimo, sudaryto tarp Beniliukso ekonominės sąjungos valstybių, Vokietijos Federacinės Respublikos ir Prancūzijos Respublikos Vyriausybių dėl laipsniško jų bendrų sienų kontrolės panaikinimo įgyvendinimo (OL 2004 m. specialusis leidimas, 19 skyrius, 2 tomas, p. 9), su paskutiniais pakeitimais, padarytais 2008 m. spalio 24 d. Tarybos reglamentu (EB) Nr. 1104/2008 (OL 2008 L 299, p. 1), 21 straipsnyje, arba galimybė įpareigoti atvykstančius ar atvykusius trečiųjų valstybių piliečius prisistatyti Lietuvos Respublikos kompetentingoms institucijoms.
+9. Kai teikiant paslaugą trečiųjų valstybių piliečiai iš vienos valstybės narės atvyksta į kitą valstybę narę, valstybių narių galimybė reikalauti vizos ar leidimo gyventi iš trečiųjų valstybių piliečių, kuriems netaikomas abipusio pripažinimo režimas, nustatytas 1985 m. birželio 14 d. Konvencijos dėl Šengeno susitarimo, sudaryto tarp Beniliukso ekonominės sąjungos valstybių, Vokietijos Federacinės Respublikos ir Prancūzijos Respublikos Vyriausybių dėl laipsniško jų bendrų sienų kontrolės panaikinimo įgyvendinimo, su visais pakeitimais, 21 straipsnyje, arba galimybė įpareigoti atvykstančius ar atvykusius trečiųjų valstybių piliečius prisistatyti Lietuvos Respublikos kompetentingoms institucijoms.
 
-10. Atliekų vežimas, kai taikomas 2006 m. birželio 14 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 1013/2006 dėl atliekų vežimo (OL 2006 L 190, p. 1) su paskutiniais pakeitimais, padarytais 2009 m. balandžio 15 d. Komisijos reglamentu (EB) Nr. 368/2009 (OL 2009 L 97, p. 8).
+10. Atliekų vežimas, kai taikomas 2006 m. birželio 14 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 1013/2006 dėl atliekų vežimo su visais pakeitimais.
 
-11. Autorių teisės, gretutinės teisės, duomenų bazių gamintojų teisės ir teisės, kurioms taikoma 1986 m. gruodžio 16 d. Tarybos direktyva 87/54/EEB dėl puslaidininkių įtaisų topografijų teisinės apsaugos (OL 2004 m. specialusis leidimas, 13 skyrius, 8 tomas, p. 231) ir 1996 m. kovo 11 d. Europos Parlamento ir Tarybos direktyva 96/9/EB dėl duomenų bazių teisinės apsaugos (OL 2004 m. specialusis leidimas, 13 skyrius, 15 tomas, p. 459), taip pat pramoninės nuosavybės teisės.
+11. Autorių teisės, gretutinės teisės, duomenų bazių gamintojų teisės ir teisės, kurioms taikoma 1986 m. gruodžio 16 d. Tarybos direktyva 87/54/EEB dėl puslaidininkių įtaisų topografijų teisinės apsaugos ir 1996 m. kovo 11 d. Europos Parlamento ir Tarybos direktyva 96/9/EB dėl duomenų bazių teisinės apsaugos su visais pakeitimais, taip pat pramoninės nuosavybės teisės.
 
 12. Veiksmai, kuriems pagal Lietuvos Respublikos įstatymus reikia notaro patvirtinimo.
 
-13. Teisiniai santykiai, kuriems taikoma 2006 m. gegužės 17 d. Europos Parlamento ir Tarybos direktyva 2006/43/EB dėl teisės aktų nustatyto metinės finansinės atskaitomybės ir konsoliduotos finansinės atskaitomybės audito (OL 2006 L 157, p. 87).
+13. Teisiniai santykiai, kuriems taikoma 2006 m. gegužės 17 d. Europos Parlamento ir Tarybos direktyva 2006/43/EB dėl teisės aktų nustatyto metinės finansinės atskaitomybės ir konsoliduotos finansinės atskaitomybės audito su visais pakeitimais.
 
 14. Kitoje valstybėje narėje finansinės nuomos sąlygomis išnuomotų transporto priemonių registracija.
 
 15. Nuostatos dėl sutartinių ir nesutartinių prievolių, įskaitant sutarčių formą, nustatytos pagal tarptautinės privatinės teisės taisykles.
 
-_________________
+––––––––––––––––––––––––
+
+Priedo pakeitimai:
+[Nr. XV-442](../../pakeitimai/2025/XV-442.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16788
 
 Lietuvos Respublikos paslaugų įstatymo
 3 priedas
 
 TEISĖS AKTUOSE NURODYTI DOKUMENTAI, KURIEMS NETAIKOMOS LIETUVOS RESPUBLIKOS PASLAUGŲ ĮSTATYMO 21 STRAIPSNIO 1 DALIES 1 PUNKTO IR 2 DALIES NUOSTATOS
 
-1. Lietuvos Respublikos reglamentuojamų profesinių kvalifikacijų pripažinimo įstatymo 7 straipsnio 4 dalyje ir 46 straipsnyje nurodyti dokumentai.
+1. Lietuvos Respublikos reglamentuojamų profesinių kvalifikacijų pripažinimo įstatymo 9 straipsnio 4 dalyje ir 50 straipsnyje nurodyti dokumentai.
+Punkto pakeitimai:
+[Nr. XV-442](../../pakeitimai/2025/XV-442.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16788
 
 2. Lietuvos Respublikos viešųjų pirkimų įstatymo 48 straipsnyje ir 51 straipsnio 2 ir 4 dalyse nurodyti dokumentai.
 Punkto pakeitimai:
 [Nr. XIII-332](../../pakeitimai/2017/XIII-332.md), 2017-05-02, paskelbta TAR 2017-05-04, i. k. 2017-07555
 
-3. Lietuvos Respublikos advokatūros įstatymo 64 straipsnio 3 dalies 2 punkte nurodyti dokumentai.
+3. Lietuvos Respublikos advokatūros įstatymo 64 straipsnio 2 dalyje nurodyti dokumentai.
+Punkto pakeitimai:
+[Nr. XV-442](../../pakeitimai/2025/XV-442.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16788
 
 4. Lietuvos Respublikos akcinių bendrovių įstatyme nurodyti dokumentai, kurie privalo būti atskleisti.
 
 _________________
 
-Lietuvos Respublikos paslaugų įstatymo
+Lietuvos Respublikos
+paslaugų įstatymo
 4 priedas
 
-ĮGYVENDINAMAS EUROPOS SĄJUNGOS TEISĖS AKTAS
+ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
-2006 m. gruodžio 12 d. Europos Parlamento ir Tarybos direktyva 2006/123/EB dėl paslaugų vidaus rinkoje (OL 2006 L 376, p. 36).
+1. 2006 m. gruodžio 12 d. Europos Parlamento ir Tarybos direktyva 2006/123/EB dėl paslaugų vidaus rinkoje.
 
-_________________
+2. 2019 m. balandžio 17 d. Europos Parlamento ir Tarybos direktyva (ES) 2019/882 dėl gaminių ir paslaugų prieinamumo reikalavimų.
+
+––––––––––––––––––––––––
+
+Priedo pakeitimai:
+[Nr. XV-442](../../pakeitimai/2025/XV-442.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16788
 
 Pakeitimai:
 
@@ -688,3 +735,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-332](../../pakeitimai/2017/XIII-332.md), 2017-05-02, paskelbta TAR 2017-05-04, i. k. 2017-07555
 Lietuvos Respublikos paslaugų įstatymo Nr. XI-570 3 priedo pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-442](../../pakeitimai/2025/XV-442.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16788
+Lietuvos Respublikos paslaugų įstatymo Nr. XI-570 pakeitimo įstatymas
