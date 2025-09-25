@@ -181,6 +181,10 @@ Papildyta straipsnio dalimi:
 
 28. Elektros ir elektroninės įrangos atliekos – elektros arba elektroninė įranga pagal šio straipsnio 6 dalį laikoma atliekomis, įskaitant visas jos sudedamąsias dalis ir komplektavimo gaminius, kurie yra ardomos elektros ir elektroninės įrangos dalis.
 
+281. Europos standartas – kaip apibrėžta 2012 m. spalio 25 d. Europos Parlamento ir Tarybos reglamento (ES) Nr. 1025/2012 dėl Europos standartizacijos, kuriuo iš dalies keičiamos Tarybos direktyvos 89/686/EEB ir 93/15/EEB ir Europos Parlamento ir Tarybos direktyvos 94/9/EB, 94/25/EB, 95/16/EB, 97/23/EB, 98/34/EB, 2004/22/EB, 2007/23/EB, 2009/23/EB ir 2009/105/EB ir panaikinamas Tarybos sprendimas 87/95/EEB ir Europos Parlamento ir Tarybos sprendimas Nr. 1673/2006/EB, su visais pakeitimais 2 straipsnyje.
+Papildyta straipsnio dalimi:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
+
 29. Gaminių atliekos – atliekos, kurios susidaro pasibaigus alyvos, elektros ir elektroninės įrangos, apmokestinamųjų gaminių, vienkartinių plastikinių gaminių (drėgnųjų servetėlių, oro balionėlių, tabako gaminių su filtrais, filtrų, parduodamų naudoti kartu su tabako gaminiais), žvejybos įrankių, kurių sudėtyje yra plastiko, naudojimo laikui, ir eksploatuoti netinkamos transporto priemonės.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-595](../../pakeitimai/2021/XIV-595.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23515
@@ -2233,7 +2237,9 @@ Straipsnio dalies pakeitimai:
 
 3) perduoti tokias atliekas turinčiam teisę tvarkyti atliekų tvarkytojui.
 
-27. Elektros ir elektroninės įrangos atliekų tvarkytojai privalo elektros ir elektroninės įrangos atliekas surinkti atskirai, nemaišyti jų su kitomis atliekomis ar medžiagomis ir tvarkyti pagal atliekų tvarkymo prioritetus ir visuomenės sveikatai saugiu būdu, taikydami elektros ir elektroninės įrangos atliekų tvarkymo geriausiai prieinamus gamybos būdus.
+27. Elektros ir elektroninės įrangos atliekų tvarkytojai privalo elektros ir elektroninės įrangos atliekas surinkti atskirai, nemaišyti jų su kitomis atliekomis ar medžiagomis, tvarkyti pagal atliekų tvarkymo prioritetus ir visuomenės sveikatai saugiu būdu, taikydami elektros ir elektroninės įrangos atliekų tvarkymo geriausiai prieinamus gamybos būdus. Elektros ir elektroninės įrangos atliekų tvarkytojai, atsižvelgdami į vykdomą elektros ir elektroninės įrangos atliekų tvarkymo veiklą ir tvarkomos elektros ir elektroninės įrangos rūšis, privalo atitikti ir taikyti atitinkamus Europos standartus.
+Straipsnio dalies pakeitimai:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
 Straipsnio pakeitimai:
 [Nr. XII-832](../../pakeitimai/2014/XII-832.md), 2014-04-17, paskelbta TAR 2014-04-29, i. k. 2014-04870
@@ -3239,7 +3245,9 @@ Skirsnio pavadinimas keistas:
 Straipsnio numeracijos pakeitimas:
 [Nr. XIII-615](../../pakeitimai/2018/XIII-615.md), 2017-07-11, paskelbta TAR 2017-07-17, i. k. 2017-12339
 
-1. Gaminių ir (ar) pakuočių atliekų sutvarkymą įrodančius dokumentus turi teisę išrašyti tie gaminių ir (ar) pakuočių atliekų naudotojai (perdirbėjai), gaminių ir (ar) pakuočių atliekų eksportuotojai, gaminių ir (ar) pakuočių atliekų surinkėjai ir (ar) atliekų tvarkytojai, apdorojantys surinktas mišrias komunalines atliekas, atskiriant gaminių ir (ar) pakuotės atliekas su tikslu jas perdirbti ir (arba) kitaip panaudoti, kurie atitinka šiame straipsnyje nustatytus reikalavimus ir Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka yra įrašyti į Gaminių ir (ar) pakuočių atliekų sutvarkymą įrodančius dokumentus turinčių teisę išrašyti atliekų tvarkytojų sąrašą (toliau šiame straipsnyje – Atliekų tvarkytojų sąrašas). Gaminių ir (ar) pakuočių atliekų naudotojai (perdirbėjai), gaminių ir (ar) pakuočių atliekų eksportuotojai, gaminių ir (ar) pakuočių atliekų surinkėjai ir (ar) atliekų tvarkytojai, apdorojantys surinktas mišrias komunalines atliekas, atskiriant gaminių ir (ar) pakuotės atliekas su tikslu jas perdirbti ir (arba) kitaip panaudoti, išrašo gaminių ir (ar) pakuočių atliekų sutvarkymą įrodančius dokumentus vadovaudamiesi aplinkos ministro nustatyta tvarka. Draudžiamas neteisėtas gaminių ir (ar) pakuočių atliekų sutvarkymą įrodančių dokumentų išrašymas.
+1. Gaminių ir (ar) pakuočių atliekų sutvarkymą įrodančius dokumentus turi teisę išrašyti į Gaminių ir (ar) pakuočių atliekų sutvarkymą įrodančius dokumentus turinčių teisę išrašyti atliekų tvarkytojų sąrašą (toliau šiame straipsnyje – Atliekų tvarkytojų sąrašas) aplinkos ministro nustatyta tvarka įrašyti elektros ir elektroninės įrangos atliekų tvarkytojai, kurie, atsižvelgiant į vykdomą elektros ir elektroninės įrangos atliekų tvarkymo veiklą ir tvarkomos elektros ir elektroninės įrangos rūšis, atitinka ir taiko atitinkamus Europos standartus, ir tie gaminių ir (ar) pakuočių atliekų naudotojai, eksportuotojai, surinkėjai ir (ar) atliekų tvarkytojai, kurie apdoroja surinktas mišrias komunalines atliekas, atskirdami gaminių ir (ar) pakuočių atliekas su tikslu jas perdirbti ir (arba) kitaip panaudoti, ir kurie atitinka šio straipsnio 4, 5, 6, 7 dalyse nustatytus reikalavimus. Į Atliekų tvarkytojų sąrašą įrašyti elektros ir elektroninės įrangos atliekų tvarkytojai ir gaminių ir (ar) pakuočių atliekų naudotojai, eksportuotojai, surinkėjai ir (ar) atliekų tvarkytojai, kurie apdoroja surinktas mišrias komunalines atliekas, atskirdami gaminių ir (ar) pakuočių atliekas su tikslu jas perdirbti ir (arba) kitaip panaudoti, išrašo gaminių ir (ar) pakuočių atliekų sutvarkymą įrodančius dokumentus vadovaudamiesi aplinkos ministro nustatyta tvarka. Draudžiamas neteisėtas gaminių ir (ar) pakuočių atliekų sutvarkymą įrodančių dokumentų išrašymas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
 2. Neteisėtu gaminių ir (ar) pakuočių atliekų sutvarkymą įrodančio dokumento išrašymu laikoma, kai toks dokumentas yra išrašytas už:
 
@@ -3261,49 +3269,85 @@ Straipsnio numeracijos pakeitimas:
 Papildyta straipsnio punktu:
 [Nr. XIII-2246](../../pakeitimai/2019/XIII-2246.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10380
 
+9) tą eksportuotą elektros ir elektroninės įrangos atliekų kiekį, kuris eksportuotas atliekų naudotojui, kuris neturi įsidiegęs Europos standarto vykdyti tokią elektros ir elektroninės įrangos atliekų naudojimo veiklą.
+Papildyta straipsnio punktu:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
+
 3. Sprendimus dėl gaminių ir (ar) pakuočių atliekų sutvarkymą įrodančių dokumentų pripažinimo negaliojančiais, vadovaudamasi aplinkos ministro nustatyta tvarka, priima Aplinkos ministerijos įgaliota institucija.
 
-4. Gaminių ir (ar) pakuočių atliekų sutvarkymą įrodančius dokumentus turi teisę išrašyti ir į Atliekų tvarkytojų sąrašą įrašomi tie gaminių ir (ar) pakuočių atliekų naudotojai (perdirbėjai), kurie, be kitų šiame Įstatyme nustatytų reikalavimų atliekų naudojimo (perdirbimo) veiklai, atitinka šiuos reikalavimus:
+4. Gaminių ir (ar) pakuočių atliekų sutvarkymą įrodančius dokumentus turi teisę išrašyti ir į Atliekų tvarkytojų sąrašą įrašomi tie gaminių ir (ar) pakuočių atliekų naudotojai, kurie, be kitų šiame Įstatyme atliekų naudojimo veiklai nustatytų reikalavimų:
 
-1) gaminių ir (ar) pakuočių atliekas naudoja (perdirba) taikydami aplinkos ministro nustatytus atliekų tvarkymo geriausiai prieinamus gamybos būdus, tai yra veiksmingiausias šioje pramonės šakoje išplėtotas atliekų tvarkymo technologijas, nekenkiančias visuomenės sveikatai ir aplinkai arba, jeigu poveikio neįmanoma išvengti, darančias kuo mažesnę įtaką visuomenės sveikatai ir aplinkai;
+1) jei atliekų naudotojas perdirba elektros ir elektroninės įrangos atliekas ar atlieka tokių atliekų pradinį apdorojimą – atitinka ir taiko Europos standartus, kurie taikomi tam tikros rūšies elektros ir elektroninės įrangos atliekų perdirbimo ar pradinio apdorojimo veiklai, ir, jei elektros ir elektroninės įrangos atliekų naudotojas atlieka pradinį šių atliekų apdorojimą ir pats neperdirba elektros ir elektroninės įrangos atliekų sudedamųjų medžiagų ar dalių, – pagal sudarytas sutartis dėl elektros ir elektroninės įrangos atliekų sudedamųjų medžiagų ar dalių išvežimo perdirbti į kitas valstybes nares perduoda elektros ir elektroninės įrangos atliekų sudedamąsias medžiagas ar dalis teisėtai veikiantiems atliekų tvarkytojams, kurie šias atliekas išveža perdirbti kitoje valstybėje narėje teisėtai veikiantiems atliekų perdirbėjams, kurie turi įdiegę Europos standartą vykdyti tokių elektros ir elektroninės įrangos atliekų perdirbimo veiklą;
 
-2) pagal tarptautinių ir (ar) nacionalinių standartų reikalavimus technologinio proceso metu iš gaminių ar pakuočių atliekų pagamina produktą, kuris turi paklausą ar rinką, yra visuotinai naudojamas konkretiems tikslams ir žymimas prekių kodu pagal Kombinuotosios nomenklatūros versiją, patvirtintą 2010 m. spalio 5 d. Europos Komisijos reglamentu (ES) Nr. 861/2010, su visais pakeitimais;
-Straipsnio punkto pakeitimai:
-[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
+2) jei atliekų naudotojas perdirba, naudoja energijai gauti kitų gaminių nei elektros ir elektroninė įranga atliekas ir (ar) pakuočių atliekas ar atlieka kitų gaminių atliekų pradinį apdorojimą – atitinka šiuos reikalavimus:
 
-3) savo teritorijoje, kurioje gaminių ir (ar) pakuočių atliekos naudojamos (perdirbamos), turi įrengtą metrologiškai patikrintą ir galiojantį metrologinės patikros sertifikatą turintį svėrimo įrenginį (toliau šiame straipsnyje – svėrimo įrenginys);
+a) perdirba gaminių ir (ar) pakuočių atliekas ar panaudoja energijai gauti alyvos, padangų ir (ar) pakuočių atliekas, ar paruošia naudoti gaminių atliekas taikydami aplinkos ministro nustatytus atliekų tvarkymo geriausiai prieinamus gamybos būdus, tai yra veiksmingiausias šioje pramonės šakoje išplėtotas atliekų tvarkymo technologijas, nekenkiančias visuomenės sveikatai ir aplinkai arba, jeigu poveikio neįmanoma išvengti, darančias kuo mažesnę įtaką visuomenės sveikatai ir aplinkai;
 
-4) atlieka gaminių atliekų pradinį apdorojimą ir naudoja (perdirba) jų sudedamąsias medžiagas ar dalis ir (arba) atlieka gaminių atliekų pradinį apdorojimą ir jų sudedamąsias medžiagas ar dalis perduoda teisėtai veikiantiems tokių atliekų naudotojams (perdirbėjams) arba eksportuotojams pagal turimas su jais sutartis dėl gaminių atliekų sudedamųjų medžiagų ar dalių panaudojimo (perdirbimo) ar išvežimo panaudoti (perdirbti) į valstybes nares ir kurie gali patvirtinti, kad iš tų atliekų buvo pagamintas produktas, kaip nustatyta šios dalies 2 punkte.
+b) pagal tarptautinių ir (ar) nacionalinių standartų reikalavimus perdirbdami gaminių ar pakuočių atliekas, technologinio proceso metu iš tų gaminių ar pakuočių atliekų pagamina produktą, kuris turi paklausą ar rinką, yra visuotinai naudojamas konkretiems tikslams ir žymimas prekių kodu pagal Kombinuotosios nomenklatūros versiją, patvirtintą 2010 m. spalio 5 d. Europos Komisijos reglamentu (ES) Nr. 861/2010, su visais pakeitimais;
 
-5. Gaminių ir (ar) pakuočių atliekų sutvarkymą įrodančius dokumentus turi teisę išrašyti ir į Atliekų tvarkytojų sąrašą įrašomi tie gaminių ir (ar) pakuočių atliekų eksportuotojai, kurie, be kitų šiame Įstatyme nustatytų reikalavimų atliekų išvežimo veiklai, atitinka šiuos reikalavimus:
+c) savo teritorijoje, kurioje perdirbamos gaminių ir (ar) pakuočių atliekos ar panaudojamos energijai gauti alyvos, padangų ir (ar) pakuočių atliekos, ar paruošiamos naudoti gaminių atliekos, turi įrengtą metrologiškai patikrintą ir galiojantį metrologinės patikros sertifikatą turintį svėrimo įrenginį (toliau šiame straipsnyje – svėrimo įrenginys);
 
-1) pagal 2006 m. birželio 14 d. Europos Parlamento ir Tarybos reglamente (EB) Nr. 1013/2006 dėl atliekų vežimo su visais pakeitimais nustatytus reikalavimus turi teisę išvežti gaminių ir (ar) pakuočių atliekas;
-Straipsnio punkto pakeitimai:
-[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
+d) atlieka gaminių atliekų pradinį apdorojimą ir perdirba ar naudoja energijai gauti jų sudedamąsias medžiagas ar dalis ir (arba) atlieka gaminių atliekų pradinį apdorojimą ir jų sudedamąsias medžiagas ar dalis pagal sudarytas sutartis dėl gaminių atliekų sudedamųjų medžiagų ar dalių perdirbimo arba išvežimo perdirbti į kitas valstybes nares perduoda teisėtai veikiantiems atliekų tvarkytojams, kurie tokias atliekas perdirba ar jas išveža perdirbti į kitas valstybes nares ir kurie gali patvirtinti, kad iš tų atliekų buvo pagamintas produktas, kaip nustatyta šios dalies 2 punkto b papunktyje, arba pagal sudarytas sutartis dėl gaminių atliekų sudedamųjų medžiagų ar dalių panaudojimo energijai gauti perduoda netinkamas perdirbti gaminių atliekų sudedamąsias medžiagas ar dalis teisėtai veikiantiems atliekų tvarkytojams, kurie tokias atliekas panaudoja energijai gauti ar jas išveža panaudoti energijai gauti į kitas valstybes nares;
 
-2) atlieka pradinį gaminių atliekų apdorojimą ir išveža panaudoti (perdirbti) jų sudedamąsias medžiagas ar dalis į valstybes nares arba į valstybes nares išveža panaudoti (perdirbti) neapdorotas gaminių atliekas, arba į valstybes nares išveža panaudoti (perdirbti) pakuočių atliekas;
+e) paruošia naudoti ir panaudoja gaminių atliekas ne mažesniu, negu nustatytas Vyriausybės ar jos įgaliotos institucijos, efektyvumu.
 
-3) turi atitinkamų gaminių ir (ar) pakuočių atliekų naudojimo (perdirbimo) sutartį su šias atliekas valstybėse narėse panaudosiančiu (perdirbsiančiu) atliekų tvarkytoju (toliau šiame straipsnyje – gavėjas), kurioje nurodytas gavėjo naudojamų (perdirbamų) gaminių ir (ar) pakuočių atliekų pavadinimas (pavadinimai) ir kodas (kodai), gaminių ir (ar) pakuočių atliekų naudojimo (perdirbimo) būdas ir sutarties galiojimo terminas;
+Straipsnio dalies pakeitimai:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
-4) turi dokumentus, įrodančius, kad gavėjas turi teisę ir pakankamai pajėgumų naudoti (perdirbti) įvežamas atliekas pagal reikalavimus, nustatytus Europos Sąjungos ir (ar) nacionaliniuose aplinkos apsaugą reglamentuojančiuose teisės aktuose;
+5. Gaminių ir (ar) pakuočių atliekų sutvarkymą įrodančius dokumentus turi teisę išrašyti ir į Atliekų tvarkytojų sąrašą įrašomi tie gaminių ir (ar) pakuočių atliekų eksportuotojai, kurie, be kitų šiame Įstatyme nustatytų reikalavimų atliekų išvežimo veiklai:
 
-5) turi svėrimo įrenginį teritorijoje, kurioje laikomos ir paruošiamos išvežti gaminių ir (ar) pakuočių atliekos, arba sutartį dėl svėrimo paslaugų svėrimo įrenginiu su tokias paslaugas teikiančia įmone.
+1) jei atliekų tvarkytojas į kitas valstybes nares išveža elektros ir elektroninės įrangos atliekas – atitinka ir taiko Europos standartus, kurie taikomi tam tikros rūšies elektros ir elektroninės įrangos atliekų išvežimo veiklai, ir elektros ir elektroninės įrangos atliekas pagal sudarytas sutartis dėl atitinkamos rūšies elektros ir elektroninės įrangos atliekų perdirbimo išveža perdirbti kitoje valstybėje narėje teisėtai veikiantiems atliekų perdirbėjams, kurie turi įdiegę Europos standartą vykdyti tokių elektros ir elektroninės įrangos atliekų perdirbimo veiklą;
 
-6. Gaminių ir (ar) pakuočių atliekų sutvarkymą įrodančius dokumentus turi teisę išrašyti ir į Atliekų tvarkytojų sąrašą įrašomi tie gaminių ir (ar) pakuočių atliekų surinkėjai, kurie, be kitų šiame Įstatyme nustatytų reikalavimų atliekų surinkimo veiklai, atitinka šiuos reikalavimus:
+2) jei atliekų tvarkytojas į kitas valstybes nares išveža kitų gaminių nei elektros ir elektroninė įranga atliekas ir (ar) pakuočių atliekas – atitinka šiuos reikalavimus:
 
-1) turi sutartis teisės aktų nustatyta tvarka su tomis savivaldybėmis (ar jų įsteigtais juridiniais asmenimis, kuriems pavesta administruoti komunalinių atliekų tvarkymo sistemas), kurių organizuojamose komunalinių atliekų tvarkymo sistemose ir jas papildančiose atliekų surinkimo sistemose surenka buityje naudojamas elektros ir elektroninės įrangos ir (ar) pakuočių atliekas;
+a) pagal 2006 m. birželio 14 d. Europos Parlamento ir Tarybos reglamente (EB) Nr. 1013/2006 dėl atliekų vežimo su visais pakeitimais nustatytus reikalavimus turi teisę išvežti gaminių ir (ar) pakuočių atliekas;
 
-2) surinktas gaminių ir (ar) pakuočių atliekas perduoda tokių atliekų naudotojams (perdirbėjams) ar tokių atliekų eksportuotojams pagal turimas su jais sutartis dėl gaminių ir (ar) pakuočių atliekų panaudojimo (perdirbimo) ar išvežimo panaudoti (perdirbti) į Europos ekonominės erdvės valstybes;
+b) atlieka pradinį gaminių atliekų apdorojimą ir į kitas valstybes nares išveža perdirbti jų sudedamąsias medžiagas ar dalis ar į kitas valstybes nares išveža panaudoti energijai gauti netinkamas perdirbti gaminių atliekų sudedamąsias medžiagas ar dalis arba į kitas valstybes nares išveža perdirbti neapdorotas gaminių atliekas, arba į kitas valstybes nares išveža perdirbti pakuočių atliekas, arba į kitas valstybes nares išveža panaudoti energijai gauti netinkamas perdirbti alyvos, padangų ir (ar) pakuočių atliekas;
 
-3) turi svėrimo įrenginį teritorijoje, kurioje laikomos ir paruošiamos naudoti gaminių ir (ar) pakuočių atliekos, arba sutartį dėl svėrimo paslaugų svėrimo įrenginiu su tokias paslaugas teikiančia įmone.
+c) turi atitinkamų gaminių ir (ar) pakuočių atliekų perdirbimo ar panaudojimo energijai gauti sutartį su šias atliekas valstybėse narėse perdirbsiančiu ar panaudosiančiu energijai gauti atliekų tvarkytoju (toliau šiame straipsnyje – gavėjas), kurioje nurodytas gavėjo perdirbamų ar panaudojamų energijai gauti gaminių ir (ar) pakuočių atliekų pavadinimas (pavadinimai) ir kodas (kodai), gaminių ir (ar) pakuočių atliekų perdirbimo ar panaudojimo energijai gauti būdas ir sutarties galiojimo terminas;
 
-7. Gaminių ir (ar) pakuočių atliekų sutvarkymą įrodančius dokumentus turi teisę išrašyti ir į Atliekų tvarkytojų sąrašą įrašomi atliekų tvarkytojai, apdorojantys surinktas mišrias komunalines atliekas, atskiriant gaminių ir (ar) pakuočių atliekas su tikslu jas perdirbti ir (arba) kitaip panaudoti, kurie, be kitų šiame Įstatyme nustatytų reikalavimų, atitinka šiuos reikalavimus:
+d) turi dokumentus, įrodančius, kad gavėjas turi teisę ir pakankamai pajėgumų perdirbti ar panaudoti energijai gauti įvežamas atliekas pagal reikalavimus, nustatytus Europos Sąjungos ir (ar) Lietuvos Respublikos aplinkos apsaugą reglamentuojančiuose teisės aktuose;
+
+e) turi svėrimo įrenginį teritorijoje, kurioje laikomos ir paruošiamos išvežti gaminių ir (ar) pakuočių atliekos, arba sutartį dėl svėrimo paslaugų svėrimo įrenginiu su tokias paslaugas teikiančia įmone.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
+
+6. Gaminių ir (ar) pakuočių atliekų sutvarkymą įrodančius dokumentus turi teisę išrašyti ir į Atliekų tvarkytojų sąrašą įrašomi tie gaminių ir (ar) pakuočių atliekų surinkėjai, kurie, be kitų šiame Įstatyme atliekų surinkimo veiklai nustatytų reikalavimų:
+
+1) jei atliekų surinkėjas surenka elektros ir elektroninės įrangos atliekas – atitinka ir taiko Europos standartus, kurie taikomi tam tikros rūšies elektros ir elektroninės įrangos atliekų surinkimo veiklai, ir buityje naudojamos elektros ir elektroninės įrangos atliekas savivaldybių organizuojamose komunalinių atliekų tvarkymo sistemose ir jas papildančiose atliekų surinkimo sistemose surenka pagal teisės aktų nustatyta tvarka sudarytas sutartis su tomis savivaldybėmis, kurių teritorijoje surenkamos šios atliekos, ar jų įsteigtais juridiniais asmenimis, kuriems pavesta administruoti komunalinių atliekų tvarkymo sistemas;
+
+2) jei atliekų surinkėjas surenka kitų gaminių nei elektros ir elektroninė įranga ir (ar) pakuočių atliekas – atitinka šiuos reikalavimus:
+
+a) turi sutartis teisės aktų nustatyta tvarka su tomis savivaldybėmis (ar jų įsteigtais juridiniais asmenimis, kuriems pavesta administruoti komunalinių atliekų tvarkymo sistemas), kurių organizuojamose komunalinių atliekų tvarkymo sistemose ir jas papildančiose atliekų surinkimo sistemose surenka pakuočių atliekas;
+
+b) surinktas gaminių ir (ar) pakuočių atliekas išrūšiuoja atskirdami perdirbti tinkamas gaminių ir (ar) pakuočių atliekas ir patys perdirba šias atliekas, jei turi teisę perdirbti tokias atliekas, arba jas išveža perdirbti į kitas valstybes nares, jei turi teisę išvežti tokias gaminių ir (ar) pakuočių atliekas, ir patys panaudoja energijai gauti išrūšiavus atskirtas netinkamas perdirbti gaminių ir (ar) pakuočių atliekas, jei turi teisę tokias atliekas naudoti energijai gauti, arba jas išveža panaudoti energijai gauti į kitas valstybes nares, jei turi teisę išvežti tokias gaminių ir (ar) pakuočių atliekas;
+
+c) surinktas gaminių ir (ar) pakuočių atliekas pagal sudarytas sutartis perduoda atliekų tvarkytojams, kurie tokias atliekas rūšiuoja atskirdami perdirbti tinkamas atliekas ir patys tokias atliekas perdirba ar perduoda atliekų eksportuotojams, išvežantiems šias atliekas perdirbti į kitas valstybes nares, ir kurie patys panaudoja energijai gauti išrūšiavus atskirtas netinkamas perdirbti gaminių ir (ar) pakuočių atliekas ar jas perduoda atliekų eksportuotojams, išvežantiems šias atliekas panaudoti energijai gauti į kitas valstybes nares;
+
+d) surinktas gaminių ir (ar) pakuočių atliekas pagal sudarytas sutartis perduoda gaminių ir (ar) pakuočių atliekų perdirbėjams arba tokių atliekų eksportuotojams, kurie tokias atliekas išveža perdirbti į kitas valstybes nares;
+
+e) turi svėrimo įrenginį teritorijoje, kurioje laikomos ir paruošiamos naudoti gaminių ir (ar) pakuočių atliekos, arba sutartį dėl svėrimo paslaugų svėrimo įrenginiu su tokias paslaugas teikiančia įmone.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
+
+7. Gaminių ir (ar) pakuočių atliekų sutvarkymą įrodančius dokumentus turi teisę išrašyti ir į Atliekų tvarkytojų sąrašą įrašomi atliekų tvarkytojai, kurie apdoroja surinktas mišrias komunalines atliekas, atskirdami gaminių ir (ar) pakuočių atliekas su tikslu jas perdirbti ir (arba) panaudoti energijai gauti, ir kurie, be kitų šiame Įstatyme nustatytų reikalavimų, atitinka ir taiko Europos standartus, taikomus tam tikros rūšies elektros ir elektroninės įrangos atliekų pradinio apdorojimo veiklai, jei apdorojant mišrias komunalines atliekas atskiriamos elektros ir elektroninės įrangos atliekos, ir atitinka šiuos reikalavimus:
 
 1) turi sutartis teisės aktų nustatyta tvarka su tomis savivaldybėmis (ar jų įsteigtais juridiniais asmenimis, kuriems pavesta administruoti komunalinių atliekų tvarkymo sistemas), kurių organizuojamose komunalinių atliekų tvarkymo sistemose surenkamos mišrios komunalinės atliekos, iš kurių jas apdorojant atskiriamos gaminių ir (ar) pakuočių atliekos;
 
-2) gaminių ir (ar) pakuočių atliekas, atskirtas apdorojant mišrias komunalines atliekas, perduoda naudotojui (perdirbėjui) ar eksportuotojui arba jas eksportuoja;
+2) gaminių ir (ar) pakuočių atliekas, atskirtas apdorojant mišrias komunalines atliekas:
 
-3) turi svėrimo įrenginį teritorijoje, kurioje apdorojamos komunalinės atliekos, atskiriant gaminių ir (ar) pakuočių atliekas su tikslu jas perdirbti ir (arba) kitaip panaudoti, arba sutartį dėl svėrimo paslaugų svėrimo įrenginiu su tokias paslaugas teikiančia įmone.
+a) patys perdirba, jei turi teisę perdirbti tokias atliekas, arba jas išveža perdirbti į kitas valstybes nares, jei turi teisę išvežti tokias gaminių ir (ar) pakuočių atliekas, ir patys panaudoja energijai gauti apdorojant atskirtas netinkamas perdirbti gaminių ir (ar) pakuočių atliekas, jei turi teisę tokias atliekas naudoti energijai gauti, arba jas išveža panaudoti energijai gauti į kitas valstybes nares, jei turi teisę išvežti tokias gaminių ir (ar) pakuočių atliekas;
+
+b) pagal sudarytas sutartis perduoda atliekų eksportuotojui, kuris apdorojant atskirtas gaminių (ar) pakuočių atliekas išveža perdirbti į kitas valstybes nares;
+
+c) apdorojant atskirtas netinkamas perdirbti gaminių ir (ar) pakuočių atliekas pagal sudarytas sutartis perduoda atliekų tvarkytojui, kuris tokias atliekas naudoja energijai gauti, arba atliekų eksportuotojui, kuris tokias atliekas išveža panaudoti energijai gauti į kitas valstybes nares;
+
+3) turi svėrimo įrenginį teritorijoje, kurioje apdorojamos komunalinės atliekos, atskiriant gaminių ir (ar) pakuočių atliekas su tikslu jas perdirbti ir (arba) panaudoti energijai gauti, arba sutartį dėl svėrimo paslaugų svėrimo įrenginiu su tokias paslaugas teikiančia įmone.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
 8. Į Atliekų tvarkytojų sąrašą įrašyti gaminių ir (ar) pakuočių atliekų naudotojai (perdirbėjai) privalo svėrimo įrenginiu pasverti kiekvieną vienu kartu gautą gaminių ir (ar) pakuočių atliekų kiekį ir apskaitą tvarkyti aplinkos ministro nustatyta tvarka taip, kad būtų galima atskirti (nustatyti) šių atliekų susidarymo šaltinį, asmenį, iš kurio gauta tokia atliekų siunta, šios atliekų siuntos svorį, gavimo datą.
 
