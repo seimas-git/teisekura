@@ -1622,13 +1622,14 @@ Nagrinėjant bylas dėl ekonominių sankcijų skyrimo dalyvauja:
 
 47 straipsnis. Rašytinis įspėjimas
 
-Nustačius šio įstatymo 55 straipsnio 7 dalyje, 57 straipsnio 1, 3, 5 dalyse, 581 straipsnio 3 dalyje, 76 straipsnio 1 dalyje, 93 straipsnio 1, 4 dalyse, 931 straipsnio 1 dalyje, 94 straipsnio 1, 4 dalyse, 941 straipsnio 1, 4 dalyse, 107 straipsnio 1, 4 dalyse, 109 straipsnio 3, 4, 6, 9, 10, 11, 12, 13, 15, 19, 20 dalyse, 112 straipsnio 1 dalyje numatytus pažeidimus, juridinis asmuo įspėjamas raštu ir jam nustatomas protingas terminas nustatytiems pažeidimams pašalinti, kuris negali būti trumpesnis kaip 7 kalendorinės dienos ir ilgesnis kaip 30 kalendorinių dienų. Išimtiniais atvejais pagal motyvuotą juridinio asmens prašymą, atsižvelgiant į objektyvias aplinkybes, terminas nustatytam pažeidimui pašalinti gali būti vieną kartą pratęstas, tačiau ne daugiau kaip 15 kalendorinių dienų.
+Nustačius šio įstatymo 55 straipsnio 7 dalyje, 57 straipsnio 1, 3, 5 dalyse, 581 straipsnio 3 dalyje, 76 straipsnio 1 dalyje, 93 straipsnio 1, 4 dalyse, 931 straipsnio 1 dalyje, 94 straipsnio 1, 2 dalyse, 941 straipsnio 1, 4 dalyse, 107 straipsnio 1, 2 dalyse, 109 straipsnio 3, 4, 6, 9, 10, 11, 12, 13, 15, 19, 20 dalyse, 112 straipsnio 1 dalyje numatytus pažeidimus, juridinis asmuo įspėjamas raštu ir jam nustatomas terminas nustatytiems pažeidimams pašalinti, kuris negali būti trumpesnis kaip 7 kalendorinės dienos ir ilgesnis kaip 30 kalendorinių dienų. Išimtiniais atvejais pagal motyvuotą juridinio asmens prašymą, atsižvelgiant į objektyvias aplinkybes, terminas nustatytam pažeidimui pašalinti gali būti vieną kartą pratęstas, tačiau ne daugiau kaip 15 kalendorinių dienų.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2795](../../pakeitimai/2020/XIII-2795.md), 2020-01-28, paskelbta TAR 2020-02-07, i. k. 2020-02846
 [Nr. XIV-597](../../pakeitimai/2021/XIV-597.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23518
 [Nr. XIV-1369](../../pakeitimai/2022/XIV-1369.md), 2022-06-30, paskelbta TAR 2022-07-11, i. k. 2022-15199
 [Nr. XIV-2788](../../pakeitimai/2024/XIV-2788.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11787
 [Nr. XIV-2507](../../pakeitimai/2024/XIV-2507.md), 2024-03-21, paskelbta TAR 2024-03-27, i. k. 2024-05468
+[Nr. XV-447](../../pakeitimai/2025/XV-447.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16800
 
 Kai šio straipsnio 1 dalyje nurodytuose straipsniuose numatyti pažeidimai nustatomi juridinio asmens įgalioto atstovo akivaizdoje, šio straipsnio 1 dalyje nurodytas įspėjimas įteikiamas jam pasirašytinai, kitais atvejais – siunčiamas registruotu laišku Juridinių asmenų registre nurodytu buveinės adresu, išskyrus atvejus, kai juridinis asmuo nurodo kitą korespondencijos įteikimo adresą, arba elektroniniu paštu Juridinių asmenų registre nurodytu elektroninių siuntų pristatymo adresu.
 
@@ -2477,49 +2478,55 @@ Pavojingųjų atliekų naudojimo ar šalinimo organizavimas kito vardu, pirkimas
 
 Pavojingųjų atliekų naudojimo ar šalinimo organizavimas kito vardu, pirkimas arba pardavimas, neįsiregistravus Atliekų tvarkytojų valstybės registre, padarytas pakartotinai, kai neįsiregistravus Atliekų tvarkytojų valstybės registre organizuojamas naudojimas ar šalinimas kito vardu, perkamas arba  parduodamas 25 tonų ir didesnis pavojingųjų atliekų  kiekis, užtraukia baudą prekiautojui ir (ar) tarpininkui nuo keturiolikos tūkstančių iki trisdešimt tūkstančių eurų.
 
-84 straipsnis. Juridinių asmenų atsakomybė už nepavojingųjų atliekų laikinąjį laikymą, surinkimą, vežimą ir (ar) apdorojimą pažeidžiant atliekų tvarkymo taisyklių reikalavimus
+84 straipsnis. Juridinių asmenų atsakomybė už nepavojingųjų atliekų rūšiavimą, laikinąjį laikymą, surinkimą, vežimą ir (ar) apdorojimą pažeidžiant atliekų tvarkymo taisyklių reikalavimus
 
-Nepavojingųjų atliekų kiekio laikinasis laikymas, surinkimas, vežimas ir (ar) apdorojimas pažeidžiant atliekų tvarkymo taisyklių reikalavimus, kai pažeidžiant atliekų tvarkymo taisyklių reikalavimus laikinai laikomas, surenkamas, vežamas ir (ar) apdorojamas mažesnis kaip 0,5 tonos nepavojingųjų atliekų kiekis, užtraukia baudą nuo vieno šimto penkiasdešimt iki trijų šimtų eurų.
+Nepavojingųjų atliekų kiekio rūšiavimas, laikinasis laikymas, surinkimas, vežimas ir (ar) apdorojimas pažeidžiant atliekų tvarkymo taisyklių reikalavimus, kai pažeidžiant atliekų tvarkymo taisyklių reikalavimus rūšiuojamas, laikinai laikomas, surenkamas, vežamas ir (ar) apdorojamas mažesnis kaip 0,5 tonos nepavojingųjų atliekų kiekis, užtraukia baudą nuo vieno šimto penkiasdešimt iki trijų šimtų eurų.
 
-Nepavojingųjų atliekų kiekio laikinasis laikymas, surinkimas, vežimas ir (ar) apdorojimas pažeidžiant atliekų tvarkymo taisyklių reikalavimus, kai pažeidžiant atliekų tvarkymo taisyklių reikalavimus laikinai laikomas, surenkamas, vežamas ir (ar) apdorojamas 0,5 tonos ir didesnis, bet mažesnis kaip 5 tonų nepavojingųjų atliekų kiekis, užtraukia baudą nuo trijų šimtų iki šešių šimtų eurų.
+Nepavojingųjų atliekų kiekio rūšiavimas, laikinasis laikymas, surinkimas, vežimas ir (ar) apdorojimas pažeidžiant atliekų tvarkymo taisyklių reikalavimus, kai pažeidžiant atliekų tvarkymo taisyklių reikalavimus rūšiuojamas, laikinai laikomas, surenkamas, vežamas ir (ar) apdorojamas 0,5 tonos ar didesnis, bet mažesnis kaip 5 tonų nepavojingųjų atliekų kiekis, užtraukia baudą nuo trijų šimtų iki šešių šimtų eurų.
 
-Nepavojingųjų atliekų kiekio laikinasis laikymas, surinkimas, vežimas ir (ar) apdorojimas pažeidžiant atliekų tvarkymo taisyklių reikalavimus, kai pažeidžiant atliekų tvarkymo taisyklių reikalavimus laikinai laikomas, surenkamas, vežamas ir (ar) apdorojamas 5 tonų ir didesnis, bet mažesnis kaip 15 tonų nepavojingųjų atliekų kiekis, užtraukia baudą nuo septynių šimtų iki vieno tūkstančio keturių šimtų eurų.
+Nepavojingųjų atliekų kiekio rūšiavimas, laikinasis laikymas, surinkimas, vežimas ir (ar) apdorojimas pažeidžiant atliekų tvarkymo taisyklių reikalavimus, kai pažeidžiant atliekų tvarkymo taisyklių reikalavimus rūšiuojamas, laikinai laikomas, surenkamas, vežamas ir (ar) apdorojamas 5 tonų ar didesnis, bet mažesnis kaip 15 tonų nepavojingųjų atliekų kiekis, užtraukia baudą nuo septynių šimtų iki vieno tūkstančio keturių šimtų eurų.
 
-Nepavojingųjų atliekų kiekio laikinasis laikymas, surinkimas, vežimas ir (ar) apdorojimas pažeidžiant atliekų tvarkymo taisyklių reikalavimus, kai pažeidžiant atliekų tvarkymo taisyklių reikalavimus laikinai laikomas, surenkamas, vežamas ir (ar) apdorojamas 15 tonų ir didesnis, bet mažesnis kaip 25 tonų nepavojingųjų atliekų kiekis, užtraukia baudą nuo vieno tūkstančio keturių šimtų iki trijų tūkstančių eurų.
+Nepavojingųjų atliekų kiekio rūšiavimas, laikinasis laikymas, surinkimas, vežimas ir (ar) apdorojimas pažeidžiant atliekų tvarkymo taisyklių reikalavimus, kai pažeidžiant atliekų tvarkymo taisyklių reikalavimus rūšiuojamas, laikinai laikomas, surenkamas, vežamas ir (ar) apdorojamas 15 tonų ar didesnis, bet mažesnis kaip 25 tonų nepavojingųjų atliekų kiekis, užtraukia baudą nuo vieno tūkstančio keturių šimtų iki trijų tūkstančių eurų.
 
-Nepavojingųjų atliekų kiekio laikinasis laikymas, surinkimas, vežimas ir (ar) apdorojimas pažeidžiant atliekų tvarkymo taisyklių reikalavimus, kai pažeidžiant atliekų tvarkymo taisyklių reikalavimus laikinai laikomas, surenkamas, vežamas ir (ar) apdorojamas 25 tonų ir didesnis nepavojingųjų atliekų kiekis, užtraukia baudą nuo trijų tūkstančių iki šešių tūkstančių eurų.
+Nepavojingųjų atliekų kiekio rūšiavimas, laikinasis laikymas, surinkimas, vežimas ir (ar) apdorojimas pažeidžiant atliekų tvarkymo taisyklių reikalavimus, kai pažeidžiant atliekų tvarkymo taisyklių reikalavimus rūšiuojamas, laikinai laikomas, surenkamas, vežamas ir (ar) apdorojamas 25 tonų ar didesnis nepavojingųjų atliekų kiekis, užtraukia baudą nuo trijų tūkstančių iki šešių tūkstančių eurų.
 
-Nepavojingųjų atliekų kiekio laikinasis laikymas, surinkimas, vežimas ir (ar) apdorojimas pažeidžiant atliekų tvarkymo taisyklių reikalavimus, padarytas pakartotinai, kai pažeidžiant atliekų tvarkymo taisyklių reikalavimus laikinai laikomas, surenkamas, vežamas ir (ar) apdorojamas mažesnis kaip 0,5 tonos nepavojingųjų atliekų kiekis, užtraukia baudą nuo trijų šimtų iki šešių šimtų eurų.
+Nepavojingųjų atliekų kiekio rūšiavimas, laikinasis laikymas, surinkimas, vežimas ir (ar) apdorojimas pažeidžiant atliekų tvarkymo taisyklių reikalavimus, padarytas pakartotinai, kai pažeidžiant atliekų tvarkymo taisyklių reikalavimus rūšiuojamas, laikinai laikomas, surenkamas, vežamas ir (ar) apdorojamas mažesnis kaip 0,5 tonos nepavojingųjų atliekų kiekis, užtraukia baudą nuo trijų šimtų iki šešių šimtų eurų.
 
-Nepavojingųjų atliekų kiekio laikinasis laikymas, surinkimas, vežimas ir (ar) apdorojimas pažeidžiant atliekų tvarkymo taisyklių reikalavimus, padarytas pakartotinai, kai pažeidžiant atliekų tvarkymo taisyklių reikalavimus laikinai laikomas, surenkamas, vežamas ir (ar) apdorojamas 0,5 tonos ir didesnis, bet mažesnis kaip 5 tonų nepavojingųjų atliekų kiekis, užtraukia baudą nuo šešių šimtų iki vieno tūkstančio dviejų šimtų eurų.
+Nepavojingųjų atliekų kiekio rūšiavimas, laikinasis laikymas, surinkimas, vežimas ir (ar) apdorojimas pažeidžiant atliekų tvarkymo taisyklių reikalavimus, padarytas pakartotinai, kai pažeidžiant atliekų tvarkymo taisyklių reikalavimus rūšiuojamas, laikinai laikomas, surenkamas, vežamas ir (ar) apdorojamas 0,5 tonos ar didesnis, bet mažesnis kaip 5 tonų nepavojingųjų atliekų kiekis, užtraukia baudą nuo šešių šimtų iki vieno tūkstančio dviejų šimtų eurų.
 
-Nepavojingųjų atliekų kiekio laikinasis laikymas, surinkimas, vežimas ir (ar) apdorojimas pažeidžiant atliekų tvarkymo taisyklių reikalavimus, padarytas pakartotinai, kai pažeidžiant atliekų tvarkymo taisyklių reikalavimus laikinai laikomas, surenkamas, vežamas ir (ar) apdorojamas 5 tonų ir didesnis, bet mažesnis kaip 15 tonų nepavojingųjų atliekų kiekis, užtraukia baudą nuo vieno tūkstančio keturių šimtų iki trijų tūkstančių eurų.
+Nepavojingųjų atliekų kiekio rūšiavimas, laikinasis laikymas, surinkimas, vežimas ir (ar) apdorojimas pažeidžiant atliekų tvarkymo taisyklių reikalavimus, padarytas pakartotinai, kai pažeidžiant atliekų tvarkymo taisyklių reikalavimus rūšiuojamas, laikinai laikomas, surenkamas, vežamas ir (ar) apdorojamas 5 tonų ar didesnis, bet mažesnis kaip 15 tonų nepavojingųjų atliekų kiekis, užtraukia baudą nuo vieno tūkstančio keturių šimtų iki trijų tūkstančių eurų.
 
-Nepavojingųjų atliekų kiekio laikinasis laikymas, surinkimas, vežimas ir (ar) apdorojimas pažeidžiant atliekų tvarkymo taisyklių reikalavimus, padarytas pakartotinai, kai pažeidžiant atliekų tvarkymo taisyklių reikalavimus laikinai laikomas, surenkamas, vežamas ir (ar) apdorojamas 15 tonų ir didesnis, bet mažesnis kaip 25 tonų nepavojingųjų atliekų kiekis, užtraukia baudą nuo trijų tūkstančių iki šešių tūkstančių eurų.
+Nepavojingųjų atliekų kiekio rūšiavimas, laikinasis laikymas, surinkimas, vežimas ir (ar) apdorojimas pažeidžiant atliekų tvarkymo taisyklių reikalavimus, padarytas pakartotinai, kai pažeidžiant atliekų tvarkymo taisyklių reikalavimus rūšiuojamas, laikinai laikomas, surenkamas, vežamas ir (ar) apdorojamas 15 tonų ar didesnis, bet mažesnis kaip 25 tonų nepavojingųjų atliekų kiekis, užtraukia baudą nuo trijų tūkstančių iki šešių tūkstančių eurų.
 
-Nepavojingųjų atliekų kiekio laikinasis laikymas, surinkimas, vežimas ir (ar) apdorojimas pažeidžiant atliekų tvarkymo taisyklių reikalavimus, padarytas pakartotinai, kai pažeidžiant atliekų tvarkymo taisyklių reikalavimus laikinai laikomas, surenkamas, vežamas ir (ar) apdorojamas 25 tonų ir didesnis nepavojingųjų atliekų kiekis, užtraukia baudą nuo šešių tūkstančių iki dešimt tūkstančių eurų.
+Nepavojingųjų atliekų kiekio rūšiavimas, laikinasis laikymas, surinkimas, vežimas ir (ar) apdorojimas pažeidžiant atliekų tvarkymo taisyklių reikalavimus, padarytas pakartotinai, kai pažeidžiant atliekų tvarkymo taisyklių reikalavimus rūšiuojamas, laikinai laikomas, surenkamas, vežamas ir (ar) apdorojamas 25 tonų ar didesnis nepavojingųjų atliekų kiekis, užtraukia baudą nuo šešių tūkstančių iki dešimt tūkstančių eurų.
 
-85 straipsnis. Juridinių asmenų atsakomybė už pavojingųjų atliekų laikinąjį laikymą, surinkimą, vežimą ir (ar) apdorojimą pažeidžiant atliekų tvarkymo taisyklių reikalavimus
+Straipsnio pakeitimai:
+[Nr. XV-447](../../pakeitimai/2025/XV-447.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16800
 
-Pavojingųjų atliekų kiekio laikinasis laikymas, surinkimas, vežimas ir (ar) apdorojimas pažeidžiant atliekų tvarkymo taisyklių reikalavimus, kai pažeidžiant atliekų tvarkymo taisyklių reikalavimus laikinai laikomas, surenkamas, vežamas ir (ar) apdorojamas mažesnis kaip 0,5 tonos pavojingųjų atliekų kiekis, užtraukia baudą nuo trijų šimtų iki šešių šimtų eurų.
+85 straipsnis. Juridinių asmenų atsakomybė už pavojingųjų atliekų rūšiavimą, laikinąjį laikymą, surinkimą, vežimą ir (ar) apdorojimą pažeidžiant atliekų tvarkymo taisyklių reikalavimus
 
-Pavojingųjų atliekų kiekio laikinasis laikymas, surinkimas, vežimas ir (ar) apdorojimas pažeidžiant atliekų tvarkymo taisyklių reikalavimus, kai pažeidžiant atliekų tvarkymo taisyklių reikalavimus laikinai laikomas, surenkamas, vežamas ir (ar) apdorojamas 0,5 tonos ir didesnis, bet mažesnis kaip 5 tonų pavojingųjų atliekų kiekis, užtraukia baudą nuo šešių šimtų iki vieno tūkstančio dviejų šimtų eurų.
+Pavojingųjų atliekų kiekio rūšiavimas, laikinasis laikymas, surinkimas, vežimas ir (ar) apdorojimas pažeidžiant atliekų tvarkymo taisyklių reikalavimus, kai pažeidžiant atliekų tvarkymo taisyklių reikalavimus rūšiuojamas, laikinai laikomas, surenkamas, vežamas ir (ar) apdorojamas mažesnis kaip 0,5 tonos pavojingųjų atliekų kiekis, užtraukia baudą nuo trijų šimtų iki šešių šimtų eurų.
 
-Pavojingųjų atliekų kiekio laikinasis laikymas, surinkimas, vežimas ir (ar) apdorojimas pažeidžiant atliekų tvarkymo taisyklių reikalavimus, kai pažeidžiant atliekų tvarkymo taisyklių reikalavimus laikinai laikomas, surenkamas, vežamas ir (ar) apdorojamas 5 tonų ir didesnis, bet mažesnis kaip 15 tonų pavojingųjų atliekų kiekis, užtraukia baudą nuo vieno tūkstančio keturių šimtų iki trijų tūkstančių eurų.
+Pavojingųjų atliekų kiekio rūšiavimas, laikinasis laikymas, surinkimas, vežimas ir (ar) apdorojimas pažeidžiant atliekų tvarkymo taisyklių reikalavimus, kai pažeidžiant atliekų tvarkymo taisyklių reikalavimus rūšiuojamas, laikinai laikomas, surenkamas, vežamas ir (ar) apdorojamas 0,5 tonos ar didesnis, bet mažesnis kaip 5 tonų pavojingųjų atliekų kiekis, užtraukia baudą nuo šešių šimtų iki vieno tūkstančio dviejų šimtų eurų.
 
-Pavojingųjų atliekų kiekio laikinasis laikymas, surinkimas, vežimas ir (ar) apdorojimas pažeidžiant atliekų tvarkymo taisyklių reikalavimus, kai pažeidžiant atliekų tvarkymo taisyklių reikalavimus laikinai laikomas, surenkamas, vežamas ir (ar) apdorojamas 15 tonų ir didesnis, bet mažesnis kaip 25 tonų pavojingųjų atliekų kiekis, užtraukia baudą nuo trijų tūkstančių iki šešių tūkstančių eurų.
+Pavojingųjų atliekų kiekio rūšiavimas, laikinasis laikymas, surinkimas, vežimas ir (ar) apdorojimas pažeidžiant atliekų tvarkymo taisyklių reikalavimus, kai pažeidžiant atliekų tvarkymo taisyklių reikalavimus rūšiuojamas, laikinai laikomas, surenkamas, vežamas ir (ar) apdorojamas 5 tonų ar didesnis, bet mažesnis kaip 15 tonų pavojingųjų atliekų kiekis, užtraukia baudą nuo vieno tūkstančio keturių šimtų iki trijų tūkstančių eurų.
 
-Pavojingųjų atliekų kiekio laikinasis laikymas, surinkimas, vežimas ir (ar) apdorojimas pažeidžiant atliekų tvarkymo taisyklių reikalavimus, kai pažeidžiant atliekų tvarkymo taisyklių reikalavimus laikinai laikomas, surenkamas, vežamas ir (ar) apdorojamas 25 tonų ir didesnis pavojingųjų atliekų kiekis, užtraukia baudą nuo septynių tūkstančių iki keturiolikos tūkstančių eurų.
+Pavojingųjų atliekų kiekio rūšiavimas, laikinasis laikymas, surinkimas, vežimas ir (ar) apdorojimas pažeidžiant atliekų tvarkymo taisyklių reikalavimus, kai pažeidžiant atliekų tvarkymo taisyklių reikalavimus rūšiuojamas, laikinai laikomas, surenkamas, vežamas ir (ar) apdorojamas 15 tonų ar didesnis, bet mažesnis kaip 25 tonų pavojingųjų atliekų kiekis, užtraukia baudą nuo trijų tūkstančių iki šešių tūkstančių eurų.
 
-Pavojingųjų atliekų kiekio laikinasis laikymas, surinkimas, vežimas ir (ar) apdorojimas pažeidžiant atliekų tvarkymo taisyklių reikalavimus, padarytas pakartotinai, kai pažeidžiant atliekų tvarkymo taisyklių reikalavimus laikinai laikomas, surenkamas, vežamas ir (ar) apdorojamas mažesnis kaip 0,5 tonos pavojingųjų atliekų kiekis, užtraukia baudą nuo šešių šimtų iki vieno tūkstančio dviejų šimtų eurų.
+Pavojingųjų atliekų kiekio rūšiavimas, laikinasis laikymas, surinkimas, vežimas ir (ar) apdorojimas pažeidžiant atliekų tvarkymo taisyklių reikalavimus, kai pažeidžiant atliekų tvarkymo taisyklių reikalavimus rūšiuojamas, laikinai laikomas, surenkamas, vežamas ir (ar) apdorojamas 25 tonų ar didesnis pavojingųjų atliekų kiekis, užtraukia baudą nuo septynių tūkstančių iki keturiolikos tūkstančių eurų.
 
-Pavojingųjų atliekų kiekio laikinasis laikymas, surinkimas, vežimas ir (ar) apdorojimas pažeidžiant atliekų tvarkymo taisyklių reikalavimus, padarytas pakartotinai, kai pažeidžiant atliekų tvarkymo taisyklių reikalavimus laikinai laikomas, surenkamas, vežamas ir (ar) apdorojamas 0,5 tonos ir didesnis, bet mažesnis kaip 5 tonų pavojingųjų atliekų kiekis, užtraukia baudą nuo vieno tūkstančio dviejų šimtų iki dviejų tūkstančių trijų šimtų eurų.
+Pavojingųjų atliekų kiekio rūšiavimas, laikinasis laikymas, surinkimas, vežimas ir (ar) apdorojimas pažeidžiant atliekų tvarkymo taisyklių reikalavimus, padarytas pakartotinai, kai pažeidžiant atliekų tvarkymo taisyklių reikalavimus rūšiuojamas, laikinai laikomas, surenkamas, vežamas ir (ar) apdorojamas mažesnis kaip 0,5 tonos pavojingųjų atliekų kiekis, užtraukia baudą nuo šešių šimtų iki vieno tūkstančio dviejų šimtų eurų.
 
-Pavojingųjų atliekų kiekio laikinasis laikymas, surinkimas, vežimas ir (ar) apdorojimas pažeidžiant atliekų tvarkymo taisyklių reikalavimus, padarytas pakartotinai, kai pažeidžiant atliekų tvarkymo taisyklių reikalavimus laikinai laikomas, surenkamas, vežamas ir (ar) apdorojamas 5 tonų ir didesnis, bet mažesnis kaip 15 tonų pavojingųjų atliekų kiekis, užtraukia baudą nuo trijų tūkstančių iki šešių tūkstančių eurų.
+Pavojingųjų atliekų kiekio rūšiavimas, laikinasis laikymas, surinkimas, vežimas ir (ar) apdorojimas pažeidžiant atliekų tvarkymo taisyklių reikalavimus, padarytas pakartotinai, kai pažeidžiant atliekų tvarkymo taisyklių reikalavimus rūšiuojamas, laikinai laikomas, surenkamas, vežamas ir (ar) apdorojamas 0,5 tonos ar didesnis, bet mažesnis kaip 5 tonų pavojingųjų atliekų kiekis, užtraukia baudą nuo vieno tūkstančio dviejų šimtų iki dviejų tūkstančių trijų šimtų eurų.
 
-Pavojingųjų atliekų kiekio laikinasis laikymas, surinkimas, vežimas ir (ar) apdorojimas pažeidžiant atliekų tvarkymo taisyklių reikalavimus, padarytas pakartotinai, kai pažeidžiant atliekų tvarkymo taisyklių reikalavimus laikinai laikomas, surenkamas, vežamas ir (ar) apdorojamas 15 tonų ir didesnis, bet mažesnis kaip 25 tonų pavojingųjų atliekų kiekis, užtraukia baudą nuo šešių tūkstančių iki dešimt tūkstančių eurų.
+Pavojingųjų atliekų kiekio rūšiavimas, laikinasis laikymas, surinkimas, vežimas ir (ar) apdorojimas pažeidžiant atliekų tvarkymo taisyklių reikalavimus, padarytas pakartotinai, kai pažeidžiant atliekų tvarkymo taisyklių reikalavimus rūšiuojamas, laikinai laikomas, surenkamas, vežamas ir (ar) apdorojamas 5 tonų ar didesnis, bet mažesnis kaip 15 tonų pavojingųjų atliekų kiekis, užtraukia baudą nuo trijų tūkstančių iki šešių tūkstančių eurų.
 
-Pavojingųjų atliekų kiekio laikinasis laikymas, surinkimas, vežimas ir (ar) apdorojimas pažeidžiant atliekų tvarkymo taisyklių reikalavimus, padarytas pakartotinai, kai pažeidžiant atliekų tvarkymo taisyklių reikalavimus laikinai laikomas, surenkamas, vežamas ir (ar) apdorojamas 25 tonų ir didesnis pavojingųjų atliekų kiekis, užtraukia baudą nuo keturiolikos tūkstančių iki trisdešimt tūkstančių eurų.
+Pavojingųjų atliekų kiekio rūšiavimas, laikinasis laikymas, surinkimas, vežimas ir (ar) apdorojimas pažeidžiant atliekų tvarkymo taisyklių reikalavimus, padarytas pakartotinai, kai pažeidžiant atliekų tvarkymo taisyklių reikalavimus rūšiuojamas, laikinai laikomas, surenkamas, vežamas ir (ar) apdorojamas 15 tonų ar didesnis, bet mažesnis kaip 25 tonų pavojingųjų atliekų kiekis, užtraukia baudą nuo šešių tūkstančių iki dešimt tūkstančių eurų.
+
+Pavojingųjų atliekų kiekio rūšiavimas, laikinasis laikymas, surinkimas, vežimas ir (ar) apdorojimas pažeidžiant atliekų tvarkymo taisyklių reikalavimus, padarytas pakartotinai, kai pažeidžiant atliekų tvarkymo taisyklių reikalavimus rūšiuojamas, laikinai laikomas, surenkamas, vežamas ir (ar) apdorojamas 25 tonų ar didesnis pavojingųjų atliekų kiekis, užtraukia baudą nuo keturiolikos tūkstančių iki trisdešimt tūkstančių eurų.
+
+Straipsnio pakeitimai:
+[Nr. XV-447](../../pakeitimai/2025/XV-447.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16800
 
 851 straipsnis. Juridinių asmenų atsakomybė už Atliekų tvarkymo įstatyme nustatytų atliekas naudojančių ar šalinančių įmonių prievolių įvykdymo užtikrinimo reikalavimų ar aplinkos ministro nustatytos atliekas naudojančių ar šalinančių įmonių prievolių įvykdymo užtikrinimo tvarkos pažeidimą
 
@@ -2733,17 +2740,30 @@ Atliekų tvarkymo įstatyme nustatyto reikalavimo – parengti ir paskelbti mais
 Papildyta straipsniu:
 [Nr. XIV-2507](../../pakeitimai/2024/XIV-2507.md), 2024-03-21, paskelbta TAR 2024-03-27, i. k. 2024-05468
 
-94 straipsnis. Juridinių asmenų atsakomybė už gaminių (alyvų, apmokestinamųjų gaminių, į prietaisus ar transporto priemones įmontuotų baterijų ir akumuliatorių, elektros ir elektroninės įrangos ir transporto priemonių) tiekimo Lietuvos Respublikos vidaus rinkai apskaitos vykdymo, šių gaminių tiekimo Lietuvos Respublikos vidaus rinkai apskaitos ir atliekų tvarkymo ataskaitos ir mokesčio už aplinkos teršimą apmokestinamųjų gaminių atliekomis deklaracijos teikimo reikalavimų nevykdymą
+94 straipsnis. Juridinių asmenų atsakomybė už gaminių (alyvos, apmokestinamųjų gaminių, į prietaisus ar transporto priemones įmontuotų baterijų ir (ar) akumuliatorių, elektros ir elektroninės įrangos, transporto priemonių) apskaitos tvarkymo, šių gaminių apskaitos ataskaitos, atliekų tvarkymo organizavimo veiklos ataskaitos ir mokesčio už aplinkos teršimą apmokestinamųjų gaminių atliekomis deklaracijos teikimo reikalavimų nevykdymą
 
-Gaminių (alyvų, apmokestinamųjų gaminių, į prietaisus ar transporto priemones įmontuotų baterijų ir akumuliatorių, elektros ir elektroninės įrangos ir transporto priemonių) tiekimo Lietuvos Respublikos vidaus rinkai apskaitos vykdymas nesilaikant teisės aktuose nustatytų reikalavimų po to, kai juridinis asmuo apie pažeidimą buvo įspėtas raštu, užtraukia baudą nuo trijų šimtų iki šešių šimtų eurų.
+Gaminių (alyvos, apmokestinamųjų gaminių, į prietaisus ar transporto priemones įmontuotų baterijų ir (ar) akumuliatorių, elektros ir elektroninės įrangos, transporto priemonių) apskaitos ataskaitos, šių gaminių atliekų tvarkymo organizavimo veiklos ataskaitos ir (ar) mokesčio už aplinkos teršimą apmokestinamųjų gaminių atliekomis deklaracijos nepateikimas, kai raštu buvo įspėta apie šių dokumentų pateikimo terminus, užtraukia baudą nuo penkių šimtų iki aštuonių šimtų penkiasdešimt eurų.
 
-Šio straipsnio 1 dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo šešių šimtų iki vieno tūkstančio dviejų šimtų eurų.
+Alyvos, apmokestinamųjų gaminių, į prietaisus ar transporto priemones įmontuotų baterijų ir (ar) akumuliatorių, elektros ir elektroninės įrangos, transporto priemonių apskaitos tvarkymas nesilaikant teisės aktuose nustatytų reikalavimų ir (ar) neteisingų duomenų pateikimas apmokestinamųjų gaminių, į prietaisus ar transporto priemones įmontuotų baterijų ir (ar) akumuliatorių apskaitoje ir (ar) apskaitos ataskaitoje, kai juridinis asmuo apie pažeidimą buvo įspėtas raštu, užtraukia baudą nuo devynių šimtų iki vieno tūkstančio septynių šimtų eurų. Apmokestinamųjų gaminių atveju atsakomybė netaikoma, jeigu pagal Mokesčio už aplinkos teršimą įstatymą apskaičiuotas mokestis už nuslėptą taršą.
 
-Akivaizdžiai neteisingų ar suklastotų duomenų gaminių (alyvų, apmokestinamųjų gaminių, į prietaisus ar transporto priemones įmontuotų baterijų ir akumuliatorių, elektros ir elektroninės įrangos ir transporto priemonių) apskaitos dokumentuose ir (ar) šių gaminių tiekimo Lietuvos Respublikos vidaus rinkai apskaitos ataskaitose pateikimas užtraukia baudą nuo šešių šimtų iki vieno tūkstančio keturių šimtų eurų.
+Šio straipsnio 2 dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo vieno tūkstančio aštuonių šimtų iki trijų tūkstančių keturių šimtų eurų.
 
-Gaminių (alyvų, apmokestinamųjų gaminių, į prietaisus ar transporto priemones įmontuotų baterijų ir akumuliatorių, elektros ir elektroninės įrangos ir transporto priemonių) tiekimo Lietuvos Respublikos vidaus rinkai apskaitos ir atliekų tvarkymo ataskaitos ir (ar) mokesčio už aplinkos teršimą apmokestinamųjų gaminių atliekomis deklaracijos nepateikimas po to, kai raštu buvo įspėta apie šių dokumentų pateikimo terminus, užtraukia baudą nuo trijų šimtų iki aštuonių šimtų penkiasdešimt eurų.
+Į prietaisus ar transporto priemones įmontuotų baterijų ir (ar) akumuliatorių apskaitos nevykdymas užtraukia baudą nuo vieno tūkstančio keturių šimtų iki trijų tūkstančių eurų.
 
-Gaminių (alyvų, apmokestinamųjų gaminių, į prietaisus ar transporto priemones įmontuotų baterijų ir akumuliatorių, elektros ir elektroninės įrangos ir transporto priemonių) tiekimo Lietuvos Respublikos vidaus rinkai apskaitos nevykdymas užtraukia baudą nuo vieno tūkstančio keturių šimtų iki trijų tūkstančių eurų.
+Neteisingų duomenų transporto priemonių apskaitoje ir (ar) apskaitos ataskaitoje pateikimas užtraukia baudą nuo vieno šimto dešimties iki vieno tūkstančio vieno šimto eurų už kiekvieną neapskaitytą tiektą Lietuvos Respublikos vidaus rinkai verslo tikslais transporto priemonę.
+
+Transporto priemonių apskaitos nevykdymas užtraukia baudą nuo dviejų šimtų dvidešimties iki dviejų tūkstančių dviejų šimtų eurų už kiekvieną tiektą Lietuvos Respublikos vidaus rinkai verslo tikslais transporto priemonę.
+
+Neteisingų duomenų alyvos apskaitoje ir (ar) apskaitos ataskaitoje pateikimas užtraukia baudą nuo septyniasdešimties iki septynių šimtų eurų už kiekvieną neapskaitytą tiektą Lietuvos Respublikos vidaus rinkai verslo tikslais alyvos toną.
+
+Alyvos apskaitos nevykdymas užtraukia baudą nuo vieno šimto keturiasdešimties iki vieno tūkstančio keturių šimtų eurų už kiekvieną tiektą Lietuvos Respublikos vidaus rinkai verslo tikslais alyvos toną.
+
+Neteisingų duomenų elektros ir elektroninės įrangos apskaitoje ir (ar) apskaitos ataskaitoje pateikimas užtraukia baudą nuo vieno tūkstančio trijų šimtų iki trylikos tūkstančių eurų už kiekvieną neapskaitytą tiektą Lietuvos Respublikos vidaus rinkai verslo tikslais elektros ir elektroninės įrangos toną.
+
+Elektros ir elektroninės įrangos apskaitos nevykdymas užtraukia baudą nuo dviejų tūkstančių šešių šimtų iki dvidešimt šešių tūkstančių eurų už kiekvieną tiektą Lietuvos Respublikos vidaus rinkai verslo tikslais elektros ir elektroninės įrangos toną.
+
+Straipsnio pakeitimai:
+[Nr. XV-447](../../pakeitimai/2025/XV-447.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16800
 
 941 straipsnis. Juridinių asmenų atsakomybė už vienkartinių plastikinių gaminių (tabako gaminių su filtrais, filtrų, parduodamų naudoti kartu su tabako gaminiais, drėgnųjų servetėlių, oro balionėlių) ir (ar) žvejybos įrankių, kurių sudėtyje yra plastiko, pateikimo Lietuvos Respublikos rinkai apskaitos vykdymo ir ataskaitos teikimo reikalavimų nevykdymą
 
@@ -2760,11 +2780,14 @@ Vienkartinių plastikinių gaminių (tabako gaminių su filtrais, filtrų, pardu
 Straipsnio pakeitimai:
 [Nr. XIV-597](../../pakeitimai/2021/XIV-597.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23518
 
-95 straipsnis. Juridinių asmenų atsakomybė už gaminių (alyvų, apmokestinamųjų gaminių, į prietaisus ar transporto priemones įmontuotų baterijų ir akumuliatorių, elektros ir elektroninės įrangos ir transporto priemonių) ir (ar) pakuočių tiekimą Lietuvos Respublikos vidaus rinkai neužsiregistravus teisės aktų nustatyta tvarka
+95 straipsnis. Juridinių asmenų atsakomybė už gaminių (alyvos, į prietaisus ar transporto priemones įmontuotų baterijų ir (ar) akumuliatorių, elektros ir elektroninės įrangos, transporto priemonių) tiekimą Lietuvos Respublikos vidaus rinkai verslo tikslais ir (ar) apmokestinamųjų gaminių, pakuočių tiekimą Lietuvos Respublikos vidaus rinkai neužsiregistravus teisės aktų nustatyta tvarka
 
-Gaminių (alyvų, apmokestinamųjų gaminių, į prietaisus ar transporto priemones įmontuotų baterijų ir akumuliatorių, elektros ir elektroninės įrangos ir transporto priemonių) ir (ar) pakuočių tiekimas Lietuvos Respublikos vidaus rinkai neįsiregistravus Lietuvos Respublikos atliekų tvarkymo įstatymo ar Lietuvos Respublikos pakuočių ir pakuočių atliekų tvarkymo įstatymo nustatyta tvarka užtraukia baudą nuo septynių šimtų iki vieno tūkstančio keturių šimtų eurų.
+Gaminių (alyvos, į prietaisus ar transporto priemones įmontuotų baterijų ir (ar) akumuliatorių, elektros ir elektroninės įrangos, transporto priemonių) tiekimas Lietuvos Respublikos vidaus rinkai verslo tikslais ir (ar) apmokestinamųjų gaminių, pakuočių tiekimas Lietuvos Respublikos vidaus rinkai neįsiregistravus Atliekų tvarkymo įstatyme ar Lietuvos Respublikos pakuočių ir pakuočių atliekų tvarkymo įstatyme nustatyta tvarka užtraukia baudą nuo septynių šimtų iki vieno tūkstančio keturių šimtų eurų.
 
 Šio straipsnio 1 dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo vieno tūkstančio keturių šimtų iki trijų tūkstančių eurų.
+
+Straipsnio pakeitimai:
+[Nr. XV-447](../../pakeitimai/2025/XV-447.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16800
 
 951 straipsnis. Juridinių asmenų atsakomybė už vienkartinių plastikinių gaminių (tabako gaminių su filtrais, filtrų, parduodamų naudoti kartu su tabako gaminiais, drėgnųjų servetėlių, oro balionėlių) ir (ar) žvejybos įrankių, kurių sudėtyje yra plastiko, pateikimą Lietuvos Respublikos rinkai neįsiregistravus teisės aktų nustatyta tvarka
 
@@ -2796,9 +2819,13 @@ Platinimas elektros ir elektroninės įrangos, kurios gamintojas ar importuotoja
 
 Šio straipsnio 1 dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo aštuonių šimtų penkiasdešimt iki vieno tūkstančio septynių šimtų eurų.
 
-98 straipsnis. Juridinių asmenų atsakomybė už nustatyta tvarka nepaženklintos elektros ir elektroninės įrangos tiekimą Lietuvos Respublikos vidaus rinkai ar platinimą ir už nustatyta tvarka nepaženklintų baterijų ir akumuliatorių tiekimą Lietuvos Respublikos vidaus rinkai
+98 straipsnis. Juridinių asmenų atsakomybė už nustatyta tvarka nepaženklintos elektros ir elektroninės įrangos tiekimą Lietuvos Respublikos vidaus rinkai verslo tikslais ar platinimą, už nustatyta tvarka nepaženklintų apmokestinamiesiems gaminiams priskiriamų baterijų ir (ar) akumuliatorių tiekimą Lietuvos Respublikos vidaus rinkai ir už nustatyta tvarka nepaženklintų, į prietaisus ar transporto priemones įmontuotų baterijų ir (ar) akumuliatorių tiekimą Lietuvos Respublikos vidaus rinkai verslo tikslais
+Pakeistas straipsnio pavadinimas:
+[Nr. XV-447](../../pakeitimai/2025/XV-447.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16800
 
-Pagal nustatytus reikalavimus nepaženklintos elektros ir elektroninės įrangos tiekimas Lietuvos Respublikos vidaus rinkai užtraukia baudą nuo šešių šimtų iki vieno tūkstančio dviejų šimtų eurų.
+Pagal nustatytus reikalavimus nepaženklintos elektros ir elektroninės įrangos tiekimas Lietuvos Respublikos vidaus rinkai verslo tikslais užtraukia baudą nuo šešių šimtų iki vieno tūkstančio dviejų šimtų eurų.
+Straipsnio dalies pakeitimai:
+[Nr. XV-447](../../pakeitimai/2025/XV-447.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16800
 
 Šio straipsnio 1 dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo vieno tūkstančio dviejų šimtų iki dviejų tūkstančių trijų šimtų eurų.
 
@@ -2806,21 +2833,29 @@ Pagal nustatytus reikalavimus nepaženklintos elektros ir elektroninės įrangos
 
 Šio straipsnio 3 dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo šešių šimtų iki vieno tūkstančio dviejų šimtų eurų.
 
-Pagal nustatytus reikalavimus nepaženklintų baterijų ir akumuliatorių tiekimas Lietuvos Respublikos vidaus rinkai užtraukia baudą nuo šešių šimtų iki vieno tūkstančio dviejų šimtų eurų.
+Pagal nustatytus reikalavimus nepaženklintų apmokestinamiesiems gaminiams priskiriamų baterijų ir (ar) akumuliatorių tiekimas Lietuvos Respublikos vidaus rinkai ir (ar) nepaženklintų, į prietaisus ar transporto priemones įmontuotų baterijų ir (ar) akumuliatorių tiekimas Lietuvos Respublikos vidaus rinkai verslo tikslais užtraukia baudą nuo šešių šimtų iki vieno tūkstančio dviejų šimtų eurų.
+Straipsnio dalies pakeitimai:
+[Nr. XV-447](../../pakeitimai/2025/XV-447.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16800
 
 Šio straipsnio 5 dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo vieno tūkstančio dviejų šimtų iki dviejų tūkstančių trijų šimtų eurų.
 
-99 straipsnis. Juridinių asmenų atsakomybė už visuomenės neinformavimą gaminių ir (ar) gaminių atliekų tvarkymo klausimais
+99 straipsnis. Juridinių asmenų atsakomybė už visuomenės neinformavimą gaminių atliekų prevencijos ir tvarkymo klausimais
 
-Lietuvos Respublikos atliekų tvarkymo įstatymo nustatytos pareigos šviesti ir (ar) informuoti visuomenę gaminių atliekų tvarkymo klausimais nustatyta tvarka nevykdymas arba netinkamas vykdymas užtraukia baudą platintojui nuo trijų šimtų iki šešių šimtų eurų, gamintojui ir importuotojui – nuo vieno tūkstančio keturių šimtų iki trijų tūkstančių eurų.
+Atliekų tvarkymo įstatyme nustatytos pareigos šviesti ir informuoti visuomenę gaminių atliekų prevencijos ir tvarkymo klausimais nevykdymas arba netinkamas vykdymas užtraukia baudą platintojui nuo trijų šimtų iki šešių šimtų eurų, gamintojui ir importuotojui, individualiai organizuojančiam gaminių atliekų tvarkymą, – nuo vieno tūkstančio keturių šimtų iki trijų tūkstančių eurų.
 
-Šio straipsnio 1 dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą platintojui nuo aštuonių šimtų penkiasdešimt iki vieno tūkstančio dviejų šimtų eurų, gamintojui ir importuotojui – nuo trijų tūkstančių iki šešių tūkstančių eurų.
+Šio straipsnio 1 dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą platintojui nuo aštuonių šimtų penkiasdešimt iki vieno tūkstančio dviejų šimtų eurų, gamintojui ir importuotojui, individualiai organizuojančiam gaminių atliekų tvarkymą, – nuo trijų tūkstančių iki šešių tūkstančių eurų.
 
-100 straipsnis. Juridinių asmenų atsakomybė už baterijų ir akumuliatorių, kuriuose viršijamas nustatytas gyvsidabrio ir kadmio kiekis, tiekimą Lietuvos Respublikos vidaus rinkai
+Straipsnio pakeitimai:
+[Nr. XV-447](../../pakeitimai/2025/XV-447.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16800
 
-Baterijų ir akumuliatorių, kuriuose viršijamas teisės aktų nustatytas gyvsidabrio ir kadmio kiekis, tiekimas Lietuvos Respublikos vidaus rinkai užtraukia baudą nuo vieno tūkstančio septynių šimtų iki keturių tūkstančių eurų.
+100 straipsnis. Juridinių asmenų atsakomybė už apmokestinamiesiems gaminiams priskiriamų baterijų ir (ar) akumuliatorių, kuriuose viršijamas nustatytas gyvsidabrio ir kadmio kiekis, tiekimą Lietuvos Respublikos vidaus rinkai ir už į prietaisus ar transporto priemones įmontuotų baterijų ir (ar) akumuliatorių, kuriuose viršijamas nustatytas gyvsidabrio ir kadmio kiekis, tiekimą Lietuvos Respublikos vidaus rinkai verslo tikslais
+
+Apmokestinamiesiems gaminiams priskiriamų baterijų ir (ar) akumuliatorių, kuriuose viršijamas teisės aktų nustatytas gyvsidabrio ir kadmio kiekis, tiekimas Lietuvos Respublikos vidaus rinkai ir (ar) į prietaisus ar transporto priemones įmontuotų baterijų ir (ar) akumuliatorių, kuriuose viršijamas nustatytas gyvsidabrio ir kadmio kiekis, tiekimas Lietuvos Respublikos vidaus rinkai verslo tikslais užtraukia baudą nuo vieno tūkstančio septynių šimtų iki keturių tūkstančių eurų.
 
 Šio straipsnio 1 dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo trijų tūkstančių iki šešių tūkstančių eurų.
+
+Straipsnio pakeitimai:
+[Nr. XV-447](../../pakeitimai/2025/XV-447.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16800
 
 1001 straipsnis. Juridinių asmenų atsakomybė už iš aerobiškai skaidaus plastiko pagamintų gaminių ir draudžiamų pateikti rinkai vienkartinių plastikinių gaminių pateikimą Lietuvos Respublikos rinkai
 
@@ -2873,11 +2908,14 @@ TAR pastaba. 1001 straipsnio  22 dalis įsigalioja 2024-07-03.
 Papildyta straipsniu:
 [Nr. XIV-597](../../pakeitimai/2021/XIV-597.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23518
 
-101 straipsnis. Juridinių asmenų atsakomybė už elektros ir elektroninės įrangos tiekimą Lietuvos Respublikos vidaus rinkai neturint dokumento, įrodančio, kad elektros ir elektroninės įrangos atliekų tvarkymas bus finansuojamas
+101 straipsnis. Juridinių asmenų atsakomybė už elektros ir elektroninės įrangos tiekimą Lietuvos Respublikos vidaus rinkai verslo tikslais neturint dokumento, įrodančio, kad elektros ir elektroninės įrangos atliekų tvarkymas bus finansuojamas
 
-Lietuvos Respublikos atliekų tvarkymo įstatymo nustatytos pareigos vykdant elektros ir elektroninės įrangos tiekimą Lietuvos Respublikos vidaus rinkai turėti dokumentą, įrodantį, kad elektros ir elektroninės įrangos atliekų tvarkymas bus finansuojamas, nevykdymas užtraukia baudą nuo vieno tūkstančio keturių šimtų iki trijų tūkstančių eurų.
+Lietuvos Respublikos atliekų tvarkymo įstatymo nustatytos pareigos vykdant elektros ir elektroninės įrangos tiekimą Lietuvos Respublikos vidaus rinkai verslo tikslais turėti dokumentą, įrodantį, kad elektros ir elektroninės įrangos atliekų tvarkymas bus finansuojamas, nevykdymas užtraukia baudą nuo vieno tūkstančio keturių šimtų iki trijų tūkstančių eurų.
 
 Šio straipsnio 1 dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo keturių tūkstančių iki šešių tūkstančių eurų.
+
+Straipsnio pakeitimai:
+[Nr. XV-447](../../pakeitimai/2025/XV-447.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16800
 
 102 straipsnis. Juridinių asmenų atsakomybė už gaminių atliekų tvarkymo neorganizavimą
 
@@ -2885,7 +2923,9 @@ Lietuvos Respublikos atliekų tvarkymo įstatymo nustatytos pareigos vykdant ele
 
 Šio straipsnio 1 dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo šešių tūkstančių iki dešimt tūkstančių eurų.
 
-Įstatymuose numatytos pareigos organizuoti surinkimą, vežimą, paruošimą naudoti, naudojimą atliekų, kurios susidarė naudojant gamintojų ir importuotojų tiektus Lietuvos Respublikos vidaus rinkai elektros ir elektroninę įrangą, baterijas ir akumuliatorius, transporto priemones ir (ar) apmokestinamuosius gaminius, nevykdymas užtraukia baudą nuo šešių tūkstančių iki keturiolikos tūkstančių eurų.
+Atliekų tvarkymo įstatyme numatytos pareigos organizuoti surinkimą, vežimą, paruošimą naudoti, naudojimą atliekų, kurios susidarė naudojant gamintojų ir importuotojų tiektus Lietuvos Respublikos vidaus rinkai verslo tikslais elektros ir elektroninę įrangą, transporto priemones ir (ar) į prietaisus ar transporto priemones įmontuotas baterijas ir (ar) akumuliatorius ir (ar) tiektus Lietuvos Respublikos vidaus rinkai apmokestinamuosius gaminius, arba sudaryti sutartis nevykdymas užtraukia baudą nuo šešių tūkstančių iki keturiolikos tūkstančių eurų.
+Straipsnio dalies pakeitimai:
+[Nr. XV-447](../../pakeitimai/2025/XV-447.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16800
 
 Šio straipsnio 3 dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo keturiolikos tūkstančių iki dvidešimt trijų tūkstančių eurų.
 
@@ -2904,6 +2944,17 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsniu:
 [Nr. XIV-597](../../pakeitimai/2021/XIV-597.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23518
 
+1022 straipsnis. Juridinių asmenų atsakomybė už gaminių ar pakuočių atliekų kolektyvaus tvarkymo organizavimo reikalavimų nevykdymą
+
+Pareigos visuomenės švietimui ir informavimui atliekų prevencijos ir tvarkymo klausimais skirti ne mažiau kaip 3 procentus gamintojų ir importuotojų organizacijos gautų pajamų nevykdymas, kai gaminių ar pakuočių atliekų tvarkymo licenciją turinti gamintojų ir importuotojų organizacija visuomenės švietimui ir informavimui atliekų prevencijos ir tvarkymo klausimais skyrė mažiau kaip 3 procentus, bet daugiau kaip 2,5 procento gamintojų ir importuotojų organizacijos gautų pajamų, užtraukia baudą nuo 0,5 iki 1 procento gamintojų ir importuotojų organizacijos pajamų, gautų kalendoriniais metais, kuriais gaminių ar pakuočių atliekų tvarkymo licenciją turinti gamintojų ir importuotojų organizacija nevykdė pareigos visuomenės švietimui ir informavimui atliekų prevencijos ir tvarkymo klausimais skirti ne mažiau kaip 3 procentus gamintojų ir importuotojų organizacijos gautų pajamų.
+
+Pareigos visuomenės švietimui ir informavimui atliekų prevencijos ir tvarkymo klausimais skirti ne mažiau kaip 3 procentus gamintojų ir importuotojų organizacijos gautų pajamų nevykdymas, kai gaminių ar pakuočių atliekų tvarkymo licenciją turinti gamintojų ir importuotojų organizacija visuomenės švietimui ir informavimui atliekų prevencijos ir tvarkymo klausimais skyrė 2,5 procento ar mažiau kaip 2,5 procento, bet daugiau kaip 1 procentą gamintojų ir importuotojų organizacijos gautų pajamų, užtraukia baudą nuo 1,5 iki 2,5 procento gamintojų ir importuotojų organizacijos pajamų, gautų kalendoriniais metais, kuriais gaminių ar pakuočių atliekų tvarkymo licenciją turinti gamintojų ir importuotojų organizacija nevykdė pareigos visuomenės švietimui ir informavimui atliekų prevencijos ir tvarkymo klausimais skirti ne mažiau kaip 3 procentus gamintojų ir importuotojų organizacijos gautų pajamų.
+
+Pareigos visuomenės švietimui ir informavimui atliekų prevencijos ir tvarkymo klausimais skirti ne mažiau kaip 3 procentus gamintojų ir importuotojų organizacijos gautų pajamų nevykdymas, kai gaminių ar pakuočių atliekų tvarkymo licenciją turinti gamintojų ir importuotojų organizacija visuomenės švietimui ir informavimui atliekų prevencijos ir tvarkymo klausimais skyrė 1 procentą ar mažiau kaip 1 procentą gamintojų ir importuotojų organizacijos gautų pajamų, užtraukia baudą nuo 2,5 iki 3,5 procento gamintojų ir importuotojų organizacijos pajamų, gautų kalendoriniais metais, kuriais gaminių ar pakuočių atliekų tvarkymo licenciją turinti gamintojų ir importuotojų organizacija nevykdė pareigos visuomenės švietimui ir informavimui atliekų prevencijos ir tvarkymo klausimais skirti ne mažiau kaip 3 procentus gamintojų ir importuotojų organizacijos gautų pajamų.
+
+Papildyta straipsniu:
+[Nr. XV-447](../../pakeitimai/2025/XV-447.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16800
+
 103 straipsnis. Juridinių asmenų atsakomybė už gaminių ir (ar) pakuočių atliekų tvarkymo organizavimą neturint Lietuvos Respublikos atliekų tvarkymo įstatyme nurodytos gaminių ir (ar) pakuočių atliekų tvarkymo organizavimo licencijos
 
 Gaminių ir (ar) pakuočių atliekų tvarkymo organizavimas neturint Lietuvos Respublikos atliekų tvarkymo įstatyme nurodytos gaminių ir (ar) pakuočių atliekų tvarkymo organizavimo licencijos užtraukia baudą nuo septynių tūkstančių iki keturiolikos tūkstančių eurų.
@@ -2914,11 +2965,14 @@ Gaminių ir (ar) pakuočių atliekų tvarkymo organizavimas neturint Lietuvos Re
 
 Pakuočių, kuriose kenksmingos medžiagos viršija leistiną ribinį kiekį, tiekimas Lietuvos Respublikos vidaus rinkai užtraukia baudą nuo vieno tūkstančio septynių šimtų iki keturių tūkstančių eurų.
 
-105 straipsnis. Juridinių asmenų atsakomybė už pareigos šviesti ir (ar) informuoti visuomenę apie pakuotes ir (ar) pakuočių atliekų tvarkymą nustatyta tvarka nevykdymą arba netinkamą vykdymą
+105 straipsnis. Juridinių asmenų atsakomybė už pareigos šviesti ir informuoti visuomenę pakuočių ir (ar) pakuočių atliekų prevencijos ir tvarkymo klausimais nustatyta tvarka nevykdymą arba netinkamą vykdymą
 
-Lietuvos Respublikos pakuočių ir pakuočių atliekų tvarkymo įstatymo nustatytos pareigos šviesti ir (ar) informuoti visuomenę apie pakuotes ir (ar) pakuočių atliekų tvarkymą nustatyta tvarka nevykdymas arba netinkamas vykdymas užtraukia baudą pakuočių platintojui nuo trijų šimtų iki šešių šimtų eurų, pakuočių gamintojui ir importuotojui – nuo vieno tūkstančio keturių šimtų iki trijų tūkstančių eurų.
+Pakuočių ir pakuočių atliekų tvarkymo įstatyme nustatytos pareigos šviesti ir informuoti visuomenę pakuočių ir (ar) pakuočių atliekų prevencijos ir tvarkymo klausimais nevykdymas arba netinkamas vykdymas užtraukia baudą pakuočių platintojui nuo trijų šimtų iki šešių šimtų eurų, individualiai pakuočių atliekų tvarkymą organizuojančiam gamintojui ir importuotojui – nuo vieno tūkstančio keturių šimtų iki trijų tūkstančių eurų.
 
-Šio straipsnio 1 dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą platintojui nuo aštuonių šimtų penkiasdešimt iki vieno tūkstančio dviejų šimtų eurų, gamintojui ir importuotojui – nuo trijų tūkstančių iki šešių tūkstančių eurų.
+Šio straipsnio 1 dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą pakuočių platintojui nuo aštuonių šimtų penkiasdešimt iki vieno tūkstančio dviejų šimtų eurų, individualiai pakuočių atliekų tvarkymą organizuojančiam gamintojui ir importuotojui – nuo trijų tūkstančių iki šešių tūkstančių eurų.
+
+Straipsnio pakeitimai:
+[Nr. XV-447](../../pakeitimai/2025/XV-447.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16800
 
 106 straipsnis. Juridinių asmenų atsakomybė už atsisakymą priimti pakuotes
 
@@ -2926,17 +2980,16 @@ Lietuvos Respublikos pakuočių ir pakuočių atliekų tvarkymo įstatymo nustat
 
 Šio straipsnio 1 dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo aštuonių šimtų penkiasdešimt iki vieno tūkstančio septynių šimtų eurų.
 
-107 straipsnis. Juridinių asmenų atsakomybė už pakuočių apskaitos vykdymo, Lietuvos Respublikos vidaus rinkai patiektų tuščių pakuočių apskaitos ataskaitos teikimo ir mokesčio už aplinkos teršimą pakuotės atliekomis deklaracijos teikimo reikalavimų nevykdymą
+107 straipsnis. Juridinių asmenų atsakomybė už pakuočių apskaitos tvarkymo, pakuočių apskaitos ataskaitos teikimo ir mokesčio už aplinkos teršimą pakuotės atliekomis deklaracijos teikimo reikalavimų nevykdymą
 
-Pakuočių apskaitos vykdymas nesilaikant teisės aktuose nustatytų reikalavimų po to, kai juridinis asmuo buvo raštu įspėtas apie pažeidimą, užtraukia baudą nuo vieno šimto penkiasdešimt iki trijų šimtų eurų.
+Pakuočių apskaitos ataskaitos ir (ar) mokesčio už aplinkos teršimą pakuotės atliekomis deklaracijos nepateikimas, kai raštu buvo įspėta apie šios ataskaitos ir (ar) deklaracijos pateikimo terminus, užtraukia baudą nuo penkių šimtų iki aštuonių šimtų eurų.
 
-Šio straipsnio 1 dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo trijų šimtų iki šešių šimtų eurų.
+Pakuočių apskaitos tvarkymas nesilaikant teisės aktuose nustatytų reikalavimų ir (ar) neteisingų duomenų pakuočių apskaitoje ir (ar) apskaitos ataskaitoje pateikimas, kai juridinis asmuo buvo raštu įspėtas apie pažeidimą, užtraukia baudą nuo devynių šimtų iki vieno tūkstančio septynių šimtų eurų. Atsakomybė netaikoma, jeigu pagal Mokesčio už aplinkos teršimą įstatymą apskaičiuotas mokestis už nuslėptą taršą.
 
-Akivaizdžiai neteisingų ar suklastotų duomenų pakuočių apskaitos dokumentuose, Lietuvos Respublikos vidaus rinkai patiektų tuščių pakuočių apskaitos ataskaitoje pateikimas užtraukia baudą nuo dviejų šimtų penkiasdešimt iki aštuonių šimtų penkiasdešimt eurų.
+Šio straipsnio 2 dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo vieno tūkstančio aštuonių šimtų iki trijų tūkstančių keturių šimtų eurų.
 
-Lietuvos Respublikos vidaus rinkai patiektų tuščių pakuočių apskaitos ataskaitos ir (ar) mokesčio už aplinkos teršimą pakuotės atliekomis deklaracijos nepateikimas po to, kai raštu buvo įspėta apie šių dokumentų pateikimo terminus, užtraukia baudą nuo dviejų šimtų penkiasdešimt iki keturių šimtų penkiasdešimt eurų.
-
-Pakuočių apskaitos nevykdymas užtraukia baudą nuo septynių šimtų iki vieno tūkstančio keturių šimtų eurų.
+Straipsnio pakeitimai:
+[Nr. XV-447](../../pakeitimai/2025/XV-447.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16800
 
 108 straipsnis. Juridinių asmenų atsakomybė už pakuočių atliekų tvarkymo neorganizavimą
 
@@ -4126,3 +4179,8 @@ Lietuvos Respublikos aplinkos apsaugos įstatymo Nr. I-2223 papildymo 108-3 ir 1
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-257](../../pakeitimai/2025/XV-257.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11024
 Lietuvos Respublikos aplinkos apsaugos įstatymo Nr. I-2223 15, 19, 19-1, 19-2, 55, 56 straipsnių pakeitimo ir Įstatymo papildymo 15-1 straipsniu įstatymas
+
+37.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-447](../../pakeitimai/2025/XV-447.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16800
+Lietuvos Respublikos aplinkos apsaugos įstatymo Nr. I-2223 47, 84, 85, 94, 95, 98, 99, 100, 101, 102, 105 ir 107 straipsnių pakeitimo ir Įstatymo papildymo 102-2 ir 102-3 straipsniais įstatymas
