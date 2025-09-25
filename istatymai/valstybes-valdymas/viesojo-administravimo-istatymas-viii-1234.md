@@ -340,9 +340,7 @@ Straipsnio dalies numeracijos pakeitimas:
 
 1. Asmenų prašymus ir skundus viešojo administravimo subjektai nagrinėja pagal Vyriausybės patvirtintas taisykles.
 
-2. Prašymas ar skundas gali būti pateiktas per E. pristatymo sistemą, kitomis elektroninių ryšių priemonėmis, paštu, kreipiantis asmeniškai arba per atstovą. Atstovo teisė atstovauti turi būti įrodoma rašytiniu sutikimu.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-2987](../../pakeitimai/2020/XIII-2987.md), 2020-05-28, paskelbta TAR 2020-06-11, i. k. 2020-12819
+2. Prašymas ar skundas viešojo administravimo subjektui gali būti pateiktas per E. pristatymo sistemą, kitomis elektroninių ryšių priemonėmis, paštu, kreipiantis asmeniškai arba per atstovą. Atstovo teisė atstovauti turi būti įrodoma rašytiniu sutikimu.
 
 3. Prašymas ar skundas viešojo administravimo subjekto vadovo arba jo įgalioto pareigūno ar valstybės tarnautojo, kito įstatymų nustatytą specialų statusą turinčio fizinio asmens sprendimu gali būti nenagrinėjamas, jeigu:
 
@@ -355,20 +353,31 @@ Straipsnio dalies pakeitimai:
 4) paaiškėja, kad skundą dėl to paties klausimo pradėjo nagrinėti išankstinio ginčų nagrinėjimo ne teismo tvarka institucija ar teismas;
 
 5) nuo skunde nurodytų pažeidimų paaiškėjimo asmeniui dienos iki skundo padavimo dienos yra praėjęs daugiau kaip vienas mėnuo;
-Straipsnio punkto pakeitimai:
-[Nr. XIV-2243](../../pakeitimai/2023/XIV-2007.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22972
 
-6) prašymas ar skundas viešojo administravimo subjektui pateiktas ne pagal kompetenciją.
+6) viešojo administravimo subjektas pagal jam nustatytą kompetenciją negali spręsti asmens prašyme ar skunde išdėstytų klausimų;
 
-4. Jeigu viešojo administravimo subjektas pagal kompetenciją negali spręsti prašyme ar skunde išdėstytų klausimų ar priimti administracinės procedūros sprendimo dėl prašyme ar skunde išdėstyto klausimo, jis jo nenagrinėja ir ne vėliau kaip per 5 darbo dienas nuo prašymo ar skundo gavimo dienos persiunčia jį kompetentingam viešojo administravimo subjektui, ir apie tai praneša asmeniui. Jeigu nėra kito viešojo administravimo subjekto, kuriam galėtų būti perduotas nagrinėti pagal kompetenciją prašymas ar skundas, viešojo administravimo subjektas ne vėliau kaip per 5 darbo dienas nuo prašymo ar skundo gavimo dienos apie tai praneša asmeniui, paaiškindamas jo prašymo ar skundo nenagrinėjimo priežastis.
+7) šio įstatymo 12 straipsnio 3 dalyje nurodytu atveju viešojo administravimo subjektui paprašius pateikti trūkstamus dokumentus ir (ar) informaciją, reikalingus administraciniam sprendimui priimti, ir (ar) pašalinti kitus viešojo administravimo subjekto nurodytus prašymo ar skundo trūkumus, asmuo per viešojo administravimo subjekto nurodytą terminą nepateikia šių dokumentų ir (ar) informacijos ir (ar) nepašalina nurodytų prašymo ar skundo trūkumų.
 
-12 straipsnis. Administraciniam sprendimui priimti reikalingos informacijos gavimas ir tarnybinė pagalba
+4. Šio straipsnio 3 dalies 6 punkte nurodytu atveju viešojo administravimo subjektas ne vėliau kaip per 5 darbo dienas nuo prašymo ar skundo gavimo dienos persiunčia jį kompetentingam viešojo administravimo subjektui ir apie tai praneša asmeniui. Jeigu nėra kito viešojo administravimo subjekto, kuriam galėtų būti perduotas nagrinėti pagal kompetenciją prašymas ar skundas, viešojo administravimo subjektas ne vėliau kaip per 5 darbo dienas nuo prašymo ar skundo gavimo dienos apie tai praneša asmeniui, paaiškindamas jo prašymo ar skundo nenagrinėjimo priežastis.
 
-1. Dokumentų ir informacijos, reikalingų administraciniam sprendimui priimti, reikalavimas iš asmenų turi būti teisėtas ir motyvuotas.
+Straipsnio pakeitimai:
+[Nr. XV-441](../../pakeitimai/2025/XV-441.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16787
 
-2. Viešojo administravimo subjektas gali reikalauti tik tų dokumentų ir informacijos, kurių nėra valstybės registruose (kadastruose), žinybiniuose registruose, valstybės informacinėse sistemose ir kitose informacinėse sistemose, finansuojamose iš valstybės ar savivaldybės biudžeto ir (ar) valstybės pinigų fondų.
+12 straipsnis. Administraciniam sprendimui priimti reikalingi dokumentai ir (ar) informacija, asmens prašymo ar skundo trūkumų pašalinimas ir tarnybinė pagalba
+Pakeistas straipsnio pavadinimas:
+[Nr. XV-441](../../pakeitimai/2025/XV-441.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16787
 
-3. Dokumentams ir informacijai pateikti turi būti nustatytas konkretus terminas. Reikalauti papildomų dokumentų ir papildomos informacijos iš prašymą ar skundą pateikusių asmenų galima tik išimtiniais atvejais ir tinkamai motyvuojant šių dokumentų ir informacijos būtinumą.
+1. Viešojo administravimo subjektas gali reikalauti iš asmens tik tokių administraciniam sprendimui priimti reikalingų dokumentų ir (ar) informacijos, kurių nėra informacinėse sistemose, finansuojamose iš valstybės ar savivaldybės biudžeto ir (ar) valstybės pinigų fondų, arba kurie nėra paskelbti viešai.
+Straipsnio dalies pakeitimai:
+[Nr. XV-441](../../pakeitimai/2025/XV-441.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16787
+
+2. Viešojo administravimo subjekto nustatyti reikalavimai pateikti konkrečius dokumentus ir (ar) informaciją turi būti pagrįsti, o asmeniui paprašius, viešojo administravimo subjektas privalo argumentuotai paaiškinti, kodėl tokių dokumentų ir (ar) informacijos yra prašoma.
+Straipsnio dalies pakeitimai:
+[Nr. XV-441](../../pakeitimai/2025/XV-441.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16787
+
+3. Jeigu asmuo nepateikia visų įstatyme, norminiame administraciniame akte, kitame teisės akte ar (ir) viešojo administravimo subjekto nustatytų dokumentų ir (ar) informacijos arba asmens pateiktas prašymas ar skundas neatitinka šio įstatymo 11 straipsnio 1 dalyje nurodytose taisyklėse nustatytų reikalavimų, viešojo administravimo subjektas privalo vienu kartu informuoti asmenį apie visus šiuos trūkumus. Trūkstamiems dokumentams ir (ar) informacijai pateikti ir (ar) kitiems konkretiems trūkumams pašalinti viešojo administravimo subjektas turi nustatyti protingą, tačiau ne trumpesnį kaip 5 darbo dienų terminą, jeigu kitoks terminas nėra nustatytas įstatyme, norminiame administraciniame akte ar kitame teisės akte, reglamentuojančiame administracinio sprendimo priėmimą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-441](../../pakeitimai/2025/XV-441.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16787
 
 4. Viešojo administravimo subjektas motyvuotai gali prašyti kito viešojo administravimo subjekto pateikti dokumentus, informaciją ar nuomonę pagal kompetenciją, kurių reikia administraciniam sprendimui priimti, arba tarnybinės pagalbos.
 
