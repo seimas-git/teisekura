@@ -31,6 +31,10 @@ Straipsnio dalies pakeitimai:
 
 6. Šio įstatymo 11 straipsnio nuostatos mutatis mutandis taikomos subjektams, teikiantiems viešąsias paslaugas ir nagrinėjantiems prašymus ir skundus dėl šių viešųjų paslaugų.
 
+61. Jeigu kituose įstatymuose įtvirtintais reikalavimais teikiamiems dokumentams ir (ar) informacijai, kurie reikalingi administraciniam sprendimui priimti, nustatoma kitaip nei šio įstatymo 12 straipsnio 1 dalies nuostatomis, taikomas šis įstatymas, išskyrus atvejus, kai kiti įstatymai įtvirtina šiems dokumentams ir (ar) informacijai privalomus Europos Sąjungos teisės aktų ar Lietuvos Respublikos tarptautinių sutarčių reikalavimus.
+Papildyta straipsnio dalimi:
+[Nr. XV-441](../../pakeitimai/2025/XV-441.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16787
+
 7. Šio įstatymo 33 ir 331 straipsniai, 37 straipsnio 11 dalis netaikomi didelę rinkos galią turinčių mažmeninės prekybos įmonių rinkos galios panaudojimo priežiūrą ir konkurencijos priežiūrą atliekantiems viešojo administravimo subjektams.
 Straipsnio dalies pakeitimai:
 [Nr. XV-441](../../pakeitimai/2025/XV-441.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16787
@@ -38,6 +42,10 @@ Straipsnio dalies pakeitimai:
 8. Šio įstatymo 38 straipsnis netaikomas mokesčių administratoriui, muitinei, finansų rinkos priežiūrą, asmens duomenų apsaugos priežiūrą, energetikos kontrolę, taip pat konkurencijos priežiūrą atliekantiems viešojo administravimo subjektams.
 
 9. Jeigu kituose įstatymuose nustatyti ūkio subjektų veiklos priežiūrai taikytini reikalavimai prieštarauja šio įstatymo ketvirtojo skyriaus nuostatoms, taikomas šis įstatymas, išskyrus atvejus, kai kiti ūkio subjektų veiklos priežiūrą reglamentuojantys įstatymai įtvirtina privalomus Europos Sąjungos teisės aktų ar Lietuvos Respublikos tarptautinių sutarčių reikalavimus arba įtvirtina ūkio subjektams palankesnį reglamentavimą.
+
+10. Šiuo įstatymu įgyvendinami Europos Sąjungos teisės aktai, nurodyti šio įstatymo priede.
+Papildyta straipsnio dalimi:
+[Nr. XV-441](../../pakeitimai/2025/XV-441.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16787
 
 2 straipsnis. Pagrindinės šio įstatymo sąvokos
 
@@ -51,7 +59,9 @@ Straipsnio dalies pakeitimai:
 
 5. Administracinis sprendimas – teisės aktų reglamentuotu būdu ir (ar) forma išreikšta vienkartinė viešojo administravimo subjekto valia dėl teisės taikymo, privaloma ir skirta konkrečiam asmeniui ar individualiai apibrėžtai asmenų grupei.
 
-6. Kontrolinis pirkimas – prekių ir (ar) paslaugų pirkimas, vykdomas atliekant ūkio subjekto veiklos neplaninį patikrinimą, kurio tikslas – nustatyti, ar ūkio subjektas parduoda prekes ir (ar) teikia paslaugas laikydamasis teisės aktų nustatytų reikalavimų.
+6. Kontrolinis pirkimas – prekių ir (ar) paslaugų pirkimas, vykdomas atliekant ūkio subjekto veiklos patikrinimą, kurio tikslas – nustatyti, ar ūkio subjektas parduoda prekes ir (ar) teikia paslaugas laikydamasis teisės aktų nustatytų reikalavimų.
+Straipsnio dalies pakeitimai:
+[Nr. XV-441](../../pakeitimai/2025/XV-441.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16787
 
 7. Licencija – dokumentas ar įrašas Licencijų informacinėje sistemoje, kuriuo įstatymų nustatytais atvejais suteikiama teisė vykdyti tam tikros rūšies ūkinę veiklą.
 
@@ -89,9 +99,11 @@ Straipsnio dalies pakeitimai:
 
 22. Viešųjų paslaugų teikimo administravimas – įstatymų nustatyta tvarka atliekama viešojo administravimo subjektų veikla nustatant viešųjų paslaugų teikimo taisykles ir tvarką, išduodant leidimus teikti viešąsias paslaugas, steigiant atitinkamos formos juridinius asmenis arba parenkant kitus asmenis, teiksiančius viešąsias paslaugas, taip pat viešųjų paslaugų teikimo priežiūra.
 
-23. Šiame įstatyme vartojamos sąvokos „valstybės valdoma įmonė“ ir „savivaldybės valdoma įmonė“ suprantamos taip, kaip jos apibrėžiamos Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatyme.
+23. Šiame įstatyme vartojamos sąvokos „valstybės valdoma įmonė“ ir „savivaldybės valdoma įmonė“ suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatyme. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos ir vartojamos Lietuvos Respublikos aplinkos apsaugos įstatyme, Lietuvos Respublikos civiliniame kodekse, Lietuvos Respublikos dokumentų ir archyvų įstatyme, Koncesijų įstatyme, Lietuvos Respublikos konkurencijos įstatyme, Paslaugų įstatyme, Lietuvos Respublikos produktų saugos įstatyme, Lietuvos Respublikos švietimo įstatyme, Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatyme ir Lietuvos Respublikos valstybės ir tarnybos paslapčių įstatyme.
 Papildyta straipsnio dalimi:
 [Nr. XIV-2243](../../pakeitimai/2023/XIV-2007.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22972
+Straipsnio dalies pakeitimai:
+[Nr. XV-441](../../pakeitimai/2025/XV-441.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16787
 
 3 straipsnis. Viešojo administravimo principai
 
@@ -315,7 +327,14 @@ Straipsnio pakeitimai:
 
 8) administracinį sprendimą priėmusio asmens vardas, pavardė ir pareigos.
 
-6. Administracinis sprendimas turi būti pasirašytas jį priėmusio pareigūno, valstybės tarnautojo, kito įstatymų nustatytą specialų statusą turinčio fizinio asmens arba viešojo administravimo subjekto vadovo, jo pavaduotojo ar įgalioto asmens. Kai administracinis sprendimas priimamas naudojantis valstybės informacinėmis sistemomis, sprendimo pasirašymui prilyginamas patvirtinimas (autorizavimas) valstybės informacinėje sistemoje.
+6. Kai susijęs su laisvu prekių judėjimu Europos Sąjungoje administracinis sprendimas priimamas vertinant prekes, kurioms taikomos 2019 m. kovo 19 d. Europos Parlamento ir Tarybos reglamento (ES) 2019/515 dėl kitoje valstybėje narėje teisėtai parduodamų prekių abipusio pripažinimo, kuriuo panaikinamas Reglamentas (EB) Nr. 764/2008, nuostatos, šiame administraciniame sprendime taip pat turi būti nurodoma informacija apie teisę kreiptis dėl administracinio sprendimo poveikio ūkio subjektui ir galimybė administracinį sprendimą nagrinėti pagal Reglamento (ES) 2019/515 8 straipsnyje nustatytą tvarką. Šiame sprendime nurodomas konkretus tokiu būdu skundą nagrinėjantis subjektas, tokio skundo pateikimo terminas ir Reglamento (ES) 2019/515 nuostatos, reglamentuojančios tokią apskundimo tvarką.
+Papildyta straipsnio dalimi:
+[Nr. XV-441](../../pakeitimai/2025/XV-441.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16787
+
+7. Administracinis sprendimas turi būti pasirašytas jį priėmusio pareigūno, valstybės tarnautojo, kito įstatymų nustatytą specialų statusą turinčio fizinio asmens arba viešojo administravimo subjekto vadovo, jo pavaduotojo ar įgalioto asmens. Kai administracinis sprendimas priimamas naudojantis valstybės informacinėmis sistemomis, sprendimo pasirašymui prilyginamas patvirtinimas (autorizavimas) valstybės informacinėje sistemoje.
+
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-441](../../pakeitimai/2025/XV-441.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16787
 
 11 straipsnis. Prašymų ir skundų administraciniam sprendimui priimti pateikimas ir nagrinėjimas
 
@@ -614,15 +633,18 @@ Straipsnio dalies pakeitimai:
 
 2) nediskriminavimo. Šis principas reiškia, kad ūkio subjektų veiklos priežiūrą atliekantys subjektai negali vykdyti ūkio subjektų veiklos priežiūros, kuria būtų diskriminuojami ūkio subjektai dėl jų nuosavybės formos, pilietybės, gyvenamosios vietos ar valstybės, kurioje ūkio subjektas yra įsisteigęs, ar pagal kitus objektyvius šių subjektų požymius, jeigu kitos sąlygos, turinčios reikšmės ūkio subjekto rizikingumui, iš esmės nesiskiria;
 
-3) planavimo. Šis principas reiškia, kad ūkio subjektų veiklos priežiūra turi būti planuojama. Šio įstatymo 31 straipsnio 3 dalies 4 punkte nurodyta veikla ir šios veiklos rodikliai (poveikio priemonių skaičius, dydis, vertė) negali būti planavimo objektas;
+3) planavimo. Šis principas reiškia, kad ūkio subjektų veiklos priežiūra turi būti planuojama. Šio įstatymo 31 straipsnio 3 dalies 4 punkte nurodyta veikla ir šios veiklos rodikliai (teisės aktų reikalavimų pažeidimų skaičius, poveikio priemonių skaičius, dydis, vertė) negali būti planavimo objektas;
+Straipsnio punkto pakeitimai:
+[Nr. XV-441](../../pakeitimai/2025/XV-441.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16787
 
 4) viešumo. Šis principas reiškia, kad informacija apie ūkio subjektų veiklos priežiūros atlikimo principus, procedūras ir rezultatus, atskleidžiamus apibendrinta forma, yra vieša. Šis principas netaikomas, jeigu informacijos atskleidimas trukdo siekti ūkio subjektų veiklos priežiūros tikslų arba gali būti pažeisti kituose teisės aktuose nustatyti konfidencialumo reikalavimai;
 
 5) metodinės pagalbos teikimo. Šis principas reiškia, kad ūkio subjektų veiklos priežiūrą atliekantys subjektai bendradarbiauja su ūkio subjektais, teikia vienodas ir neprieštaringas konsultacijas ūkio subjektams priežiūrą atliekančio subjekto kompetencijos klausimais, įgyvendina kitas prevencinio pobūdžio priemones, padedančias ūkio subjektams laikytis teisės aktų reikalavimų. Šis principas netaikomas ūkio subjektų veiklos patikrinimų metu, jeigu jo taikymas trukdo siekti ūkio subjektų veiklos priežiūros tikslų, susijusių su teisės aktų reikalavimų laikymosi priežiūra, laikytis ūkio subjektų veiklos priežiūrą reglamentuojančiuose įstatymuose ir jų įgyvendinamuosiuose teisės aktuose, Europos Sąjungos teisės aktuose ar Lietuvos Respublikos tarptautinėse sutartyse įtvirtintų atitinkamai priežiūrai keliamų reikalavimų;
 
-6) funkcijų atskyrimo. Šis principas reiškia, kad šio įstatymo 31 straipsnio 1 dalyje ir 3 dalies 4 punkte nurodytus veiksmus atlieka skirtingi ūkio subjektų veiklos priežiūrą atliekančio subjekto pareigūnai ar priežiūrą atliekančio subjekto struktūriniai padaliniai arba kad nurodytos funkcijos yra priskirtos skirtingiems viešojo administravimo subjektams. Šis principas netaikomas, jeigu kituose ūkio subjektų veiklos priežiūrą reglamentuojančiuose įstatymuose ir jų įgyvendinamuosiuose teisės aktuose patikrinimo ir poveikio priemonių taikymo funkcijos yra priskirtos vienam pareigūnui (struktūriniam padaliniui);
+6) funkcijų atskyrimo. Šis principas reiškia, kad šio įstatymo 31 straipsnio 2 dalyje ir 3 dalies 4 punkte nurodytus veiksmus atlieka skirtingi ūkio subjektų veiklos priežiūrą atliekančio subjekto pareigūnai ar priežiūrą atliekančio subjekto struktūriniai padaliniai arba kad nurodytos funkcijos yra priskirtos skirtingiems viešojo administravimo subjektams. Šis principas netaikomas, jeigu kituose ūkio subjektų veiklos priežiūrą reglamentuojančiuose įstatymuose ir jų įgyvendinamuosiuose teisės aktuose patikrinimo ir poveikio priemonių taikymo funkcijos yra priskirtos vienam pareigūnui (struktūriniam padaliniui);
 Straipsnio punkto pakeitimai:
 [Nr. XIV-2243](../../pakeitimai/2023/XIV-2007.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22972
+[Nr. XV-441](../../pakeitimai/2025/XV-441.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16787
 
 7) rizikos vertinimo. Šis principas reiškia, kad ūkio subjektų veiklos priežiūrą atliekančių subjektų veiksmai pirmiausia nukreipiami didžiausios rizikos atvejams šalinti, riziką siejant su žalos teisės normų saugomoms vertybėms atsiradimo tikimybe ir šios žalos dydžiu bei mastu.
 
@@ -632,11 +654,15 @@ Straipsnio punkto pakeitimai:
 
 1. Viešojo administravimo subjektas, atlikdamas ūkio subjektų veiklos priežiūrą, turi teikti metodinę pagalbą ūkio subjektams, siekti užkirsti kelią žalai teisės normų saugomoms vertybėms atsirasti (teisės aktų pažeidimų prevencijai) ir išlaikyti tvarų ekonominės veiklos vykdymą bei verslo plėtrą.
 
-2. Laikoma, kad viešojo administravimo subjektas vykdo ūkio subjekto veiklos priežiūrą, jeigu atlieka ūkio subjekto veiklos patikrinimus. Ūkio subjektų veiklos priežiūrą atliekantys subjektai šią priežiūrą vykdo vadovaudamiesi Vyriausybės patvirtintu Gairių dėl ūkio subjektų veiklos priežiūros funkcijų atlikimo aprašu.
+2. Laikoma, kad viešojo administravimo subjektas vykdo ūkio subjekto veiklos priežiūrą, jeigu atlieka ūkio subjekto veiklos patikrinimus. Ūkio subjektų veiklos priežiūrą atliekantys subjektai šią priežiūrą vykdo vadovaudamiesi Vyriausybės patvirtintu institucijų atliekamų priežiūros funkcijų optimizavimo gairių aprašu.
+Straipsnio dalies pakeitimai:
+[Nr. XV-441](../../pakeitimai/2025/XV-441.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16787
 
 3. Ūkio subjektų veiklos priežiūrą atliekantis subjektas taip pat atlieka šias ūkio subjektų veiklos priežiūros funkcijas:
 
-1) konsultuoja ūkio subjektus jų priežiūrą atliekančio subjekto kompetencijos klausimais ir imasi veiksmų užkirsti kelią žalai teisės normų saugomoms vertybėms atsirasti, kurie numatyti Vyriausybės patvirtintame Gairių dėl ūkio subjektų veiklos priežiūros funkcijų atlikimo apraše arba kituose ūkio subjektų veiklos priežiūrą reglamentuojančiuose įstatymuose ar jų įgyvendinamuosiuose teisės aktuose;
+1) konsultuoja ūkio subjektus savo kompetencijos klausimais ir imasi veiksmų užkirsti kelią žalai teisės normų saugomoms vertybėms atsirasti, kurie numatyti Vyriausybės patvirtintame institucijų atliekamų priežiūros funkcijų optimizavimo gairių apraše arba kituose ūkio subjektų veiklos priežiūrą reglamentuojančiuose teisės aktuose;
+Straipsnio punkto pakeitimai:
+[Nr. XV-441](../../pakeitimai/2025/XV-441.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16787
 
 2) skleidžia informaciją apie pagrindinius atitinkamos srities ūkio subjektų veiklos priežiūros reikalavimus;
 
@@ -666,50 +692,78 @@ Straipsnio punkto pakeitimai:
 
 33 straipsnis. Ūkio subjektų veiklos patikrinimai
 
-1. Ūkio subjektų veiklos patikrinimai gali būti planiniai ir neplaniniai. Planinių patikrinimų pirminis tikslas – informacijos apie ūkio subjektą vertinimas ir metodinės pagalbos ūkio subjektui teikimas.
+1. Ūkio subjektų veiklos patikrinimai gali būti planiniai ir neplaniniai. Planiniu patikrinimu laikomas ūkio subjekto veiklos patikrinimas, apie kurį ūkio subjektas iš anksto informuojamas šio straipsnio 5 ir 6 dalyse nustatyta tvarka ir kurio pagrindinis tikslas – informacijos apie ūkio subjektą vertinimas ir metodinės pagalbos ūkio subjektui teikimas.
 
-2. Ūkio subjektų veiklos priežiūrą atliekantis subjektas tvirtina:
+2. Ūkio subjektų veiklos patikrinimai gali būti atliekami taikant kontrolinio pirkimo metodą, kai tokią ūkio subjektų veiklos priežiūrą atliekančio subjekto teisę nustato Lietuvos Respublikos įstatymai ar Europos Sąjungos tiesiogiai taikomi teisės aktai. Kontroliniai pirkimai atliekami iš anksto neinformavus ūkio subjekto. Ūkio subjektų veiklos priežiūrą atliekančio subjekto sprendimas atlikti kontrolinį pirkimą ūkio subjektui turi būti pateiktas iš karto po atlikto kontrolinio pirkimo, bet ne vėliau kaip per vieną darbo dieną nuo įsigytų prekių ar paslaugų gavimo dienos.
 
-1) patikrinimų plano sudarymo kriterijus, planinių patikrinimų atlikimo tvarką ir trukmę įtvirtinančias taisykles (toliau – planinių patikrinimų taisyklės), patikrinimų planą;
+3. Ūkio subjektų veiklos priežiūrą atliekantis subjektas tvirtina:
 
-2) neplaninių patikrinimų tvarkos aprašą ir trukmę, atrankos neplaniniam patikrinimui kriterijus įtvirtinančias taisykles (toliau – neplaninių patikrinimų taisyklės).
+1) ūkio subjektų planinių patikrinimų plano sudarymo kriterijus, planinių patikrinimų atlikimo tvarką ir trukmę nustatančias taisykles, planinių patikrinimų planą (toliau – patikrinimų planas);
 
-3. Ūkio subjektų veiklos priežiūrą atliekantys subjektai savo veiklą organizuoja taip, kad patikrinimų planas būtų įgyvendintas. Patikrinimų plano keitimas galimas tik tuo atveju, kai yra motyvuotas ūkio subjektų veiklos priežiūrą atliekančio subjekto sprendimas.
+2) neplaninių patikrinimų atlikimo tvarką ir trukmę nustatančias taisykles (toliau – neplaninių patikrinimų taisyklės);
 
-4. Planinių patikrinimų taisyklės ir neplaninių patikrinimų taisyklės turi būti rengiamos vadovaujantis šio įstatymo 30 straipsnyje įtvirtintais minimalios ir proporcingos priežiūros naštos bei nediskriminavimo principais ir juos atitikti.
+3) kontrolinių pirkimų organizavimo ir atlikimo tvarką nustatančias taisykles.
 
-5. Ūkio subjekto veiklos planinių patikrinimų atlikimo periodiškumas turi būti pagrįstas ūkio subjekto rizikingumu.
+4. Ūkio subjektų veiklos priežiūrą atliekantys subjektai savo veiklą organizuoja taip, kad patikrinimų planas būtų įgyvendintas. Patikrinimų plano keitimas galimas tik tuo atveju, kai yra motyvuotas ūkio subjektų veiklos priežiūrą atliekančio subjekto sprendimas.
 
-6. Patvirtintas patikrinimų planas ir jo pakeitimai skelbiami ūkio subjektų veiklos priežiūrą atliekančio subjekto interneto svetainėje arba į planą įtraukti ūkio subjektai informuojami individualiai ne vėliau kaip per 3 darbo dienas po patikrinimų plano patvirtinimo ar jo pakeitimo. Ūkio subjektų veiklos priežiūrą atliekantis subjektas, prieš pradėdamas ūkio subjekto veiklos planinį patikrinimą, likus ne mažiau kaip 10 darbo dienų, privalo ūkio subjektą informuoti apie numatomą atlikti planinį patikrinimą, nurodyti atliekamo patikrinimo pagrindą, terminą, dalyką ir pateikti preliminarų dokumentų, kuriuos ūkio subjektas turi pateikti ūkio subjektų veiklos priežiūrą atliekančiam subjektui, sąrašą.
+5. Patvirtintas patikrinimų planas ir jo pakeitimai ne vėliau kaip per 3 darbo dienas po patikrinimų plano patvirtinimo ar jo pakeitimo visuomenės ir ūkio subjekto informavimo apie būsimą patikrinimą tikslu iki patikrinimo plano galiojimo pabaigos skelbiami ūkio subjektų veiklos priežiūrą atliekančio subjekto interneto svetainėje. Patikrinimų plane turi būti nurodyta planuojamo patikrinti juridinio asmens (juridinio asmens ar kitos organizacijos filialo) pavadinimas arba fizinio asmens, vykdančio ūkinę veiklą, vardas ir pavardė, buveinės ar veiklos vykdymo adresas ir numatoma patikrinimo data arba terminas. Į patikrinimų planą įtraukti ūkio subjektai gali būti informuojami individualiai.
 
-7. Ūkio subjekto veiklos patikrinimas atliekamas po to, kai užregistruojamas Priežiūrą atliekančių institucijų informacinėje sistemoje (PAIIS). Neužregistruoto patikrinimo metu nustatytos aplinkybės negali būti pagrindas ūkio subjektų veiklos priežiūrą atliekančio subjekto sprendimui.
+6. Ūkio subjektų veiklos priežiūrą atliekantis subjektas, prieš pradėdamas ūkio subjekto veiklos planinį patikrinimą, likus ne mažiau kaip 10 darbo dienų, privalo ūkio subjektą informuoti apie numatomą atlikti planinį patikrinimą, nurodyti atliekamo patikrinimo pagrindą, terminą, dalyką, pateikti patikrinimo metu naudojamą kontrolinį klausimyną (jeigu jis naudojamas) ir preliminarų dokumentų, kuriuos ūkio subjektas turi pateikti ūkio subjektų veiklos priežiūrą atliekančiam subjektui, sąrašą.
 
-8. Pirmaisiais metais po ūkio subjekto veiklos, dėl kurios atliekama priežiūra, pradžios šiam subjektui už atliekamo pirmojo planinio patikrinimo metu nustatytus pažeidimus negali būti taikomos poveikio priemonės, susijusios su ūkio subjekto veiklos ribojimu (sustabdomos ar naikinamos veiklos licencijos). Nustačius teisės aktų reikalavimų nesilaikymo, netinkamo taikymo faktą, ūkio subjektui nustatomas protingas (paprastai ne trumpesnis kaip vieno mėnesio) terminas pažeidimams ištaisyti.
+7. Pirmaisiais metais po ūkio subjekto veiklos, dėl kurios atliekamas veiklos patikrinimas, pradžios šiam ūkio subjektui už patikrinimo metu nustatytus teisės aktų reikalavimų pažeidimus negali būti taikomos poveikio priemonės, susijusios su ūkio subjekto veiklos ribojimu, (sustabdomas ar naikinamas licencijos galiojimas), išskyrus išimtinius atvejus, kai nustatytas teisės akto reikalavimo pažeidimas kelia realią grėsmę teisės normų saugomoms vertybėms ar pažeidimu padaryta didelė žala ir ūkio subjektas nesiėmė veiksmų pažeidimui ištaisyti ir žalai atlyginti. Nustačius teisės aktų reikalavimų nesilaikymo, netinkamo taikymo faktą, ūkio subjektui nustatomas protingas (ne trumpesnis kaip vieno mėnesio) terminas nustatytų teisės aktų reikalavimų pažeidimams ištaisyti.
 
-9. Šio straipsnio 8 dalyje nustatyta išlyga netaikyti poveikio priemonių ir nustatyti terminą pažeidimams ištaisyti netaikoma, jeigu poveikio priemonės yra būtinos ir neišvengiamos siekiant užkirsti kelią žalai teisės normų saugomoms vertybėms atsirasti.
+8. Ūkio subjekto pirmaisiais veiklos metais laikomas ne trumpesnis kaip 12 mėnesių terminas, skaičiuojamas nuo ūkio subjekto veiklos pradžios momento, kuris nustatomas remiantis bent vienu iš šių kriterijų:
 
-10. Ūkio subjektų veiklos priežiūrą atliekantis subjektas po licencijos išdavimo ūkio subjektui 6 mėnesius neatlieka šio subjekto planinių patikrinimų, išskyrus atvejus, kai licencija ūkio subjektui išduota be patikrinimo.
+1) ūkio subjekto duomenys teisės aktų nustatytais pagrindais ir tvarka įregistruojami informacinėse sistemose;
+
+2) kai ūkio subjekto vykdoma veikla licencijuojama – nuo licencijos įsigaliojimo datos;
+
+3) ūkio subjektas faktiškai pradėjo vykdyti ūkio subjektų veiklos priežiūrą atliekančio subjekto prižiūrimą ūkinę veiklą ir institucija tai gali pagrįsti turima informacija arba prireikus veiklos pradžiai nustatyti ūkio subjektas gali pateikti tai patvirtinančius dokumentus;
+
+4) ūkio subjektas priežiūros institucijai praneša apie savo vykdomos veiklos pradžią.
+
+9. Remiantis šio straipsnio 8 dalyje nurodytais kriterijais, ūkio subjekto veiklos pradžios momentas konkrečioje prižiūrimoje veiklos srityje nustatomas ūkio subjektų veiklos priežiūrą atliekančio subjekto vadovo sprendimu.
+
+10. Ūkio subjektų veiklos priežiūrą atliekantis subjektas po licencijos išdavimo 6 mėnesius neatlieka ūkio subjekto licencijuojamos veiklos planinių patikrinimų, išskyrus atvejus, kai licencija išduodama pagal licencijavimo modelį „D“.
 
 11. Vienu metu gali būti atliekami ne daugiau kaip du ūkio subjekto veiklos planiniai patikrinimai. Ūkio subjektų veiklos priežiūrą atliekantys subjektai, kurių priežiūros dalykas ir forma yra tarpusavyje susiję, gali atlikti bendrą dviejų ar daugiau ūkio subjektų veiklos priežiūrą atliekančių subjektų planinį patikrinimą, jeigu taip sumažėja priežiūros našta ūkio subjektui.
 
-12. Ūkio subjekto veiklos neplaninis patikrinimas atliekamas, kai ūkio subjektų veiklos priežiūrą atliekantis subjektas priima motyvuotą sprendimą atlikti šį patikrinimą. Neplaninis patikrinimas turi atitikti neplaninių patikrinimų taisykles ir turi būti atliekamas šio straipsnio 13 dalyje nurodytu pagrindu. Ūkio subjektų veiklos priežiūrą atliekantis subjektas, pradėdamas ūkio subjekto veiklos neplaninį patikrinimą, pateikia tikrinamam ūkio subjektui sprendimo atlikti neplaninį patikrinimą kopiją. Įstatymų nustatytais atvejais kontroliniai pirkimai gali būti atliekami nepateikus ūkio subjektui sprendimo atlikti neplaninį patikrinimą kopijos. Šiais atvejais sprendimo atlikti neplaninį patikrinimą kopija ūkio subjektui turi būti pateikta iš karto po atlikto kontrolinio pirkimo.
+12. Ūkio subjekto veiklos neplaninis patikrinimas atliekamas, kai ūkio subjektų veiklos priežiūrą atliekantis subjektas priima motyvuotą sprendimą atlikti šį patikrinimą. Neplaninis patikrinimas turi atitikti neplaninių patikrinimų taisykles ir turi būti atliekamas šio straipsnio 13 dalyje nurodytu pagrindu. Ūkio subjektų veiklos priežiūrą atliekantis subjektas, pradėdamas ūkio subjekto veiklos neplaninį patikrinimą, pateikia tikrinamam ūkio subjektui sprendimą atlikti neplaninį patikrinimą.
 
 13. Ūkio subjekto veiklos neplaninis patikrinimas gali būti atliekamas:
 
-1) gavus kito kompetentingo viešojo administravimo subjekto rašytinį motyvuotą prašymą ar pavedimą atlikti ūkio subjekto veiklos patikrinimą ar kitos valstybės kompetentingos institucijos prašymą;
+1) gavus viešojo administravimo subjekto rašytinį motyvuotą prašymą ar pavedimą atlikti ūkio subjekto veiklos patikrinimą ar kitos valstybės kompetentingos institucijos prašymą;
 
-2) įvertinus turimą informaciją ir kilus įtarimų dėl ūkio subjekto veiklos, kuri gali kelti grėsmę teisės normų saugomoms vertybėms;
+2) įvertinus riziką, susijusią su ūkio subjekto galimai daromais teisės aktų reikalavimų pažeidimais, kurie gali kelti grėsmę teisės normų saugomoms vertybėms;
 
-3) gavus anoniminį skundą dėl konkretaus ūkio subjekto veiksmų ar neveikimo, kai įvertinus turimą informaciją kyla įtarimų, kad ūkio subjekto veikla gali kelti grėsmę teisės normų saugomoms vertybėms;
+3) turint įtarimų, kad iš anksto informuotas apie patikrinimą ūkio subjektas gali slėpti vykdomą neteisėtą veiklą ar sunaikinti patikrinimui reikalingus dokumentus, objektus ar kitus patikrinimui reikalingus įrodymus;
 
-4) siekiant užtikrinti, kad buvo pašalinti ūkio subjekto veiklos ankstesnio patikrinimo metu nustatyti teisės aktų pažeidimai ir įgyvendinti priimti sprendimai;
+4) gavus skundą dėl ūkio subjekto veiksmų ar neveikimo, kai įvertinus turimą informaciją kyla pagrįstų įtarimų, kad ūkio subjekto veikla gali kelti grėsmę teisės normų saugomoms vertybėms;
 
-5) jeigu neplaninio patikrinimo atlikimo pagrindą nustato kitas ūkio subjektų veiklos priežiūrą reglamentuojantis įstatymas.
+5) siekiant užtikrinti, kad buvo pašalinti ūkio subjekto veiklos ankstesnio patikrinimo metu nustatyti teisės aktų reikalavimų pažeidimai ir įgyvendinti priimti sprendimai;
 
-14. Informacija apie atliekamą patikrinimą su patikrinimu nesusijusiems asmenims negali būti teikiama tol, kol patikrinimas nėra baigtas, išskyrus įstatymuose nustatytus atvejus, kai šią informaciją privaloma pateikti.
+6) jeigu neplaninio patikrinimo atlikimo pagrindą nustato kitas ūkio subjektų veiklos priežiūrą reglamentuojantis įstatymas ir (ar) Europos Sąjungos teisės aktas.
+
+14. Informacija apie atliekamą ūkio subjekto veiklos patikrinimą su patikrinimu nesusijusiems asmenims negali būti teikiama tol, kol patikrinimas nėra baigtas, išskyrus atvejus, kai šią informaciją privaloma pateikti teisėtvarkos institucijai, viešojo administravimo subjektui, Europos Sąjungos ar Europos Sąjungos valstybės narės kompetentingoms institucijoms teisės aktuose nustatytoms funkcijoms atlikti.
 
 Straipsnio pakeitimai:
 [Nr. XIII-2987](../../pakeitimai/2020/XIII-2987.md), 2020-05-28, paskelbta TAR 2020-06-11, i. k. 2020-12819
+[Nr. XV-441](../../pakeitimai/2025/XV-441.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16787
+
+331 straipsnis. Rizikos vertinimas ir valdymas
+
+1. Ūkio subjektų veiklos priežiūrą atliekantis subjektas ūkio subjektų veiklos priežiūros prioritetus nustato remdamasis rizikos vertinimu grindžiamos analizės išvadomis. Atliekamas visų prižiūrimų ūkio subjektų, taip pat ūkio subjektų veiklos priežiūrą atliekančio subjekto kompetencijai priskirtų veiklos sričių rizikos vertinimas. Patikrinimų planai, planinių patikrinimų atlikimo periodiškumas, sprendimai šio įstatymo 33 straipsnio 13 dalies 1–5 punktuose nurodytais atvejais atlikti neplaninius patikrinimus turi būti pagrįsti atliekamu ūkio subjektų ir veiklos sričių rizikos vertinimu.
+
+2. Ne mažiau kaip 50 procentų ūkio subjektų veiklos priežiūrą atliekančio subjekto patikrinimų, palyginti su visais patikrinimais, turi sudaryti rizikingiausių ūkio subjektų patikrinimai.
+
+3. Ūkio subjektų rizikos vertinimo ir valdymo tvarkos aprašas, kuriuo nustatomi rizikos vertinimo kriterijai, jų svarba, rizikingumo nustatymo metodika ir taikomi priežiūros veiksmai, tvirtinamas ūkio subjektų veiklos priežiūrą atliekančio subjekto sprendimu.
+
+4. Vertinant riziką, atsižvelgiama į ūkio subjektų veiklos, ūkinės veiklos sektorių potencialiai sukeliamos žalos teisės normų saugomoms vertybėms pasireiškimo tikimybę ir mastą.
+
+5. Ūkio subjektų veiklos priežiūrą atliekantis subjektas viešai skelbia tuos rizikos vertinimo kriterijus, kurių viešas paskelbimas nekliudo atlikti su ūkio subjektų veiklos priežiūra susijusių veiksmų, kad ūkio subjektas žinotų, kas lemia jo rizikingumo lygio nustatymą ir jo atžvilgiu vykdomos ūkio subjekto priežiūros intensyvumą.
+
+Papildyta straipsniu:
+[Nr. XV-441](../../pakeitimai/2025/XV-441.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16787
 
 34 straipsnis. Ūkio subjektų informavimas
 
@@ -733,7 +787,9 @@ Straipsnio pakeitimai:
 
 2. Ūkio subjektas turi teisę neteikti jo veiklos priežiūrą atliekančiam subjektui dokumentų, jeigu tuos pačius dokumentus jis yra pateikęs nors vienam jo veiklos priežiūrą atliekančiam subjektui. Atsisakydamas teikti dokumentus, ūkio subjektas turi raštu nurodyti, kokiam jo veiklos priežiūrą atliekančiam subjektui šie dokumentai yra pateikti.
 
-3. Ūkio subjektų veiklos priežiūrą atliekantys subjektai Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka tarpusavyje keičiasi jiems suteiktiems įgaliojimams įgyvendinti būtinais dokumentais ir kita informacija, kuriuos jiems yra pateikę ūkio subjektai.
+3. Ūkio subjektų veiklos priežiūrą atliekantys subjektai tarpusavyje keičiasi jiems suteiktiems įgaliojimams įgyvendinti būtinais dokumentais ir kita informacija.
+Straipsnio dalies pakeitimai:
+[Nr. XV-441](../../pakeitimai/2025/XV-441.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16787
 
 36 straipsnis. Ūkio subjektų veiklos priežiūrą atliekančių subjektų veiklos vertinimas ir atskaitomybė
 
@@ -749,15 +805,38 @@ Straipsnio pakeitimai:
 
 37 straipsnis. Poveikio priemonių ūkio subjektams taikymas
 
-1. Poveikio priemonės ūkio subjektui skiriamos, atsižvelgiant į pažeidimo pobūdį, padarytos žalos dydį, mastą ir kitas įstatymuose numatytas aplinkybes.
+1. Poveikio priemonės ūkio subjektui skiriamos, atsižvelgiant į pažeidimo pobūdį ir (arba) padarytos žalos dydį, mastą ir kitas įstatymuose nustatytas aplinkybes.
+Straipsnio dalies pakeitimai:
+[Nr. XV-441](../../pakeitimai/2025/XV-441.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16787
+
+11. Taikant ūkio subjektų veiklą reglamentuojančiuose įstatymuose nustatytą atsakomybę, lengvinančia aplinkybe laikoma tai, kad ūkio subjektas veiklą vykdo pirmuosius metus.
+Papildyta straipsnio dalimi:
+[Nr. XV-441](../../pakeitimai/2025/XV-441.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16787
 
 2. Ūkio subjektui turi būti pranešta apie galimą ūkio subjekto veiklą reglamentuojančių teisės aktų pažeidimą. Jam turi būti aiškiai, nedviprasmiškai suformuluota galimo pažeidimo esmė, įvardytas galbūt pažeisto įstatymo ar kito teisės akto straipsnis, dalis, punktas ir nurodyta, kokiais įrodymais tai grindžiama.
 
-3. Ūkio subjektas turi teisę galimo pažeidimo nagrinėjimo metu susipažinti su surinkta medžiaga, pateikti įrodymus, duoti paaiškinimus raštu ar žodžiu, teikti prašymus. Jam turi būti suteikiama pakankamai laiko įrodymams pateikti ir paaiškinimams duoti.
+3. Ūkio subjektas turi teisę galimo pažeidimo nagrinėjimo metu susipažinti su surinkta medžiaga, pateikti įrodymus, paaiškinimus raštu ar žodžiu, teikti prašymus, jam turi būti suteikiama pakankamai laiko įrodymams ir paaiškinimams pateikti, išskyrus išimtis, kai kiti ūkio subjektų veiklos priežiūrą reguliuojantys įstatymai nustato ūkio subjektų veiklos priežiūrą atliekančio subjekto teisę riboti galimai pažeidimą padariusio ūkio subjekto teises teikti paaiškinimus ir dalyvauti jo veiklą ribojančių poveikio priemonių skyrimo procese, siekiant nedelsiant imtis priemonių, kad būtų apsaugotos teisės normų saugomos vertybės ar viešieji interesai ir užkirstas kelias pažeidimo sukeliamai didelei žalai atsirasti. Tokiu atveju ūkio subjektui teisė pateikti paaiškinimus, įrodymus ir ginčyti veiklą ribojančių poveikio priemonių taikymo pagrindą suteikiama ūkio subjekto veiklos priežiūrą atliekančiam subjektui priėmus sprendimą dėl poveikio priemonės taikymo.
+Straipsnio dalies pakeitimai:
+[Nr. XV-441](../../pakeitimai/2025/XV-441.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16787
 
 4. Sprendimas, priimtas ūkio subjekto veiklą reglamentuojančių teisės aktų pažeidimo byloje, grindžiamas tik tais įrodymais, kurie buvo ištirti bylos nagrinėjimo metu ir su kuriais turėjo galimybę susipažinti ūkio subjektas. Turi būti pateikti sprendimo motyvai dėl visų bylai reikšmingų aspektų, kuriuos savo paaiškinime ar nagrinėjant žodžiu ūkio subjektas buvo nurodęs.
 
 5. Sprendimas ūkio subjekto veiklą reglamentuojančių teisės aktų pažeidimo byloje gali būti skundžiamas Lietuvos Respublikos administracinių bylų teisenos įstatymo nustatyta tvarka.
+
+6. Siekdamas užtikrinti pažeidimų atgrasomąjį poveikį, visuomenės ir suinteresuotųjų asmenų informavimą apie ūkio subjekto patikimumą, ūkio subjektų veiklos priežiūrą atliekantis subjektas savo interneto svetainėje skelbia informaciją apie priimtus administracinius sprendimus dėl poveikio priemonių taikymo. Skelbiama informacija, įskaitant informaciją apie teisės akto reikalavimo pažeidimą padariusio ūkio subjekto tapatybę (fizinio asmens, vykdančio ūkinę veiklą, vardą, pavardę, juridinio asmens (juridinio asmens ar kitos organizacijos filialo) pavadinimą, kodą), padaryto teisės akto reikalavimo pažeidimo esmę, pritaikytos poveikio priemonės rūšį (baudą ir (ar) licencijos galiojimo sustabdymą ar naikinimą) ir dydį, bet tuo neapsiribojant. Informacija skelbiama laikantis šių reikalavimų:
+
+1) skelbiama informacija apie administracinius sprendimus, kuriais ūkio subjektui sustabdomas ar naikinamas licencijos galiojimas ir (arba) skiriama bauda, viršijanti įstatyme už atitinkamą pažeidimą nustatytos baudos vidurkį, išskyrus atvejus, kai kiti ūkio subjektų veiklos priežiūrą reglamentuojantys įstatymai nustato kitus baudų dydžio viešinimo kriterijus;
+
+2) skelbiama informacija apie administracinius sprendimus dėl poveikio priemonių taikymo, kai pasibaigia įstatymų nustatyti šių sprendimų apskundimo terminai, išskyrus atvejus, kai kiti ūkio subjektų veiklos priežiūrą reguliuojantys įstatymai nustato, kad sprendimai dėl poveikio priemonių taikymo turi būti skelbiami nedelsiant po jų priėmimo. Kai ūkio subjektų veiklos priežiūrą atliekančio subjekto sprendimas dėl poveikio priemonės taikymo skelbiamas nedelsiant po jo priėmimo ir šis sprendimas yra skundžiamas, kartu skelbiama ir informacija apie šio sprendimo apskundimą ir jo nagrinėjimo rezultatus;
+
+3) kai administracinis sprendimas dėl poveikio priemonės taikymo yra apskundžiamas, informacija skelbiama, kai įsiteisėja ikiteisminio ginčo nagrinėjimo institucijos ar teismo priimtas sprendimas;
+
+4) informacija apie administracinius sprendimus dėl poveikio priemonių taikymo viešai skelbiama vienus metus, jeigu kitokie terminai nėra nustatyti kituose ūkio subjektų veiklos priežiūrą reguliuojančiuose įstatymuose;
+
+5) ūkio subjektų veiklos priežiūrą atliekantis subjektas užtikrina, kad informacijos skelbimas nepažeis asmens duomenų apsaugos, valstybės, tarnybos, profesinės, komercinės, kitos įstatymų saugomą paslaptį sudarančios ar kitos įstatymų saugomos informacijos apsaugos reikalavimų ir (ar) negalės neigiamai paveikti atliekamo ikiteisminio tyrimo.
+
+Papildyta straipsnio dalimi:
+[Nr. XV-441](../../pakeitimai/2025/XV-441.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16787
 
 38 straipsnis. Mažareikšmio teisės aktų reikalavimų pažeidimo nustatymas
 
