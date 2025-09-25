@@ -1547,6 +1547,10 @@ Papildyta straipsnio punktu:
 Papildyta straipsnio punktu:
 [Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
+21) užtikrinti komunalinių atliekų turėtojų vykdomo komunalinių atliekų ir kitų buityje susidarančių atliekų rūšiavimo kokybę, vykdant nurodyto rūšiavimo priežiūros ir kontrolės veiklas (komunalinių atliekų ir kitų buityje susidarančių atliekų rūšiavimo priemonių turinio patikrą ir (ar) sudėties tyrimus, šių atliekų rūšiavimo pažeidimų nustatymą, registravimą, prevenciją ir kitas), o nustačius komunalinių atliekų ir kitų buityje susidarančių atliekų rūšiavimo pažeidimus – perduoti informaciją apie šiuos pažeidimus savivaldybės vykdomosios institucijos Vietos savivaldos įstatyme nustatyta tvarka įgaliotam asmeniui, atsakingam už tolesnį šių pažeidimų nagrinėjimą ir, esant pagrindui, pažeidėjų patraukimą atsakomybėn pagal Administracinių nusižengimų kodekso nuostatas.
+Papildyta straipsnio punktu:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
+
 4. Komunalinių atliekų tvarkymo sistemos administratoriui nepavestas komunalinių atliekų tvarkymo sistemos organizavimo ir (ar) komunalinių atliekų tvarkymo sistemos administravimo funkcijas savivaldybė atlieka įstatymų nustatyta tvarka.
 Straipsnio dalies pakeitimai:
 [Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
@@ -1567,7 +1571,9 @@ Papildyta straipsnio dalimi:
 Straipsnio dalies pakeitimai:
 [Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
-8. Minimalius komunalinių atliekų tvarkymo paslaugos kokybės reikalavimus nustato Aplinkos ministerija.
+8. Aplinkos ministras nustato minimalius komunalinių atliekų tvarkymo paslaugos kokybės reikalavimus ir komunalinių atliekų tvarkymo paslaugos teikimo administravimo reikalavimus.
+Straipsnio dalies pakeitimai:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
 9. Savivaldybių komunalinių atliekų tvarkymo sistemose gali būti tvarkomos visos atliekos, išskyrus atliekas įmonių, kurių leidimuose nustatyti atliekų tvarkymo reikalavimai negali būti įvykdyti šiose sistemose.
 
