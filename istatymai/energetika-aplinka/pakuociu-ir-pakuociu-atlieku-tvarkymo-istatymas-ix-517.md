@@ -277,7 +277,9 @@ Nr. X-286, 2005-06-30, Žin., 2005, Nr. 86-3206 (2005-07-16)
 
 6 straipsnis. Pakuočių ir pakuočių atliekų apskaita
 
-1. Ūkinės veiklos vykdytojai, nurodyti šio įstatymo 2 straipsnio 26 dalies 1 punkte, pakuočių ir pakuočių atliekų apskaitą tvarko ir pagal šios apskaitos duomenis atsiskaito Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka.
+1. Ūkinės veiklos vykdytojai, nurodyti šio įstatymo 2 straipsnio 26 dalies 1 punkte, pakuočių apskaitą tvarko ir pagal šios apskaitos duomenis atsiskaito aplinkos ministro įgaliotai institucijai aplinkos ministro nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-445](../../pakeitimai/2025/XV-445.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16797
 
 2. Pakuočių gamintojai, įpareigoti tvarkyti pakuočių apskaitą, privalo būti užsiregistravę Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka.
 Straipsnio pakeitimai:
@@ -307,9 +309,10 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XIV-408](../../pakeitimai/2021/XIV-408.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14791
 
-5) tvarkyti pakuočių apskaitą ir teikti apskaitos ataskaitas Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka.
+5) tvarkyti pakuočių apskaitą ir teikti apskaitos ataskaitas aplinkos ministro nustatyta tvarka.
 Straipsnio punkto pakeitimai:
 [Nr. XIII-1017](../../pakeitimai/2018/XIII-1017.md), 2018-01-12, paskelbta TAR 2018-01-23, i. k. 2018-01030
+[Nr. XV-445](../../pakeitimai/2025/XV-445.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16797
 
 2. Be šio straipsnio 1 dalyje nustatytų pareigų, pakuotes ir supakuotus gaminius Lietuvos Respublikos vidaus rinkai tiekiantys gamintojai ir importuotojai privalo imtis visų priemonių, kad tuščios prekinės, grupinės, transporto pakuotės ir šių pakuočių atliekos būtų tvarkomos vadovaujantis šio įstatymo 3 straipsnyje nustatytais prioritetais.
 
@@ -636,6 +639,43 @@ Nr. X-286, 2005-06-30, Žin., 2005, Nr. 86-3206 (2005-07-16)
 [Nr. XI-1893](../../pakeitimai/2011/XI-1893.md), 2011-12-22, Žin., 2012, Nr. 6-191 (2012-01-10)
 [Nr. XII-714](../../pakeitimai/2013/XII-714.md), 2013-12-19, paskelbta TAR 2014-01-06, i. k. 2014-00038
 [Nr. XII-864](../../pakeitimai/2014/XII-864.md), 2014-05-08, paskelbta TAR 2014-01-21, i. k. 2014-05579
+
+101 straipsnis. Augalų apsaugos produktų pripildytas prekines pakuotes Lietuvos Respublikos vidaus rinkai tiekiančių gamintojų ir importuotojų teisės ir pareigos, reikalavimai augalų apsaugos produktų pakuočių atliekų tvarkymą organizuojančiai gamintojų ir importuotojų organizacijai
+
+1. Augalų apsaugos produktų pripildytas prekines pakuotes Lietuvos Respublikos vidaus rinkai tiekiantys gamintojai ir importuotojai, vykdydami šio įstatymo 7 straipsnio 1 dalies  2–4 punktuose nustatytas pareigas, privalo:
+
+1) organizuoti rūšiuojamąjį surinkimą, vežimą, paruošimą naudoti, įskaitant pradinį apdorojimą, naudojimą prekinių pakuočių atliekų, kurios susidarė panaudojus gamintojų ir importuotojų Lietuvos Respublikos vidaus rinkai tiektus prekinėje pakuotėje supakuotus augalų apsaugos produktus;
+
+2) aplinkos ministro nustatyta tvarka šviesti ir informuoti visuomenę augalų apsaugos produktų prekinių pakuočių atliekų prevencijos ir tvarkymo klausimais apie augalų apsaugos produktų prekinių pakuočių atliekų netinkamo tvarkymo žalą aplinkai ir visuomenės sveikatai, tokių pakuočių atliekų paruošimo naudoti ir kitas atliekų tvarkymo galimybes;
+
+3) apmokėti šios dalies 1 punkte nurodyto atliekų tvarkymo ir šios dalies 2 punkte nurodyto visuomenės švietimo ir informavimo išlaidas.
+
+2. Augalų apsaugos produktų pripildytas prekines pakuotes Lietuvos Respublikos vidaus rinkai tiekiantys gamintojai ir importuotojai, siekdami įvykdyti šio straipsnio 1 dalies 1 punkte nustatytą pareigą, gali diegti augalų apsaugos produktų prekinių pakuočių atliekų atskiro surinkimo sistemą.
+
+3. Augalų apsaugos produktų pripildytas prekines pakuotes Lietuvos Respublikos vidaus rinkai tiekiantys gamintojai ir importuotojai šio straipsnio 1 dalyje nurodytas pareigas turi teisę vykdyti:
+
+1) individualiai – organizuodami savo Lietuvos Respublikos vidaus rinkai tiektų augalų apsaugos produktų prekinių pakuočių atliekų tvarkymą, Atliekų tvarkymo įstatymo ir kitų teisės aktų nustatyta tvarka šias atliekas tvarkydami patys, jeigu turi teisę tvarkyti tokias atliekas, arba jas perduodami tokias atliekas turinčiam teisę tvarkyti atliekų tvarkytojui;
+
+2) kolektyviai – steigdami augalų apsaugos produktų pakuočių atliekų tvarkymą organizuojančią gamintojų ir importuotojų organizaciją (toliau – augalų apsaugos produktų pakuočių organizacija) ir (ar) tapdami tokios organizacijos dalyviais ir jai pavesdami vykdyti šiame straipsnyje nustatytas pareigas arba organizacijai sutartiniais pagrindais pavesdami vykdyti šiame straipsnyje nustatytas pareigas netapdami šios organizacijos dalyviais.
+
+4. Augalų apsaugos produktų pakuočių organizacija ir (ar) individualiai augalų apsaugos produktų prekinių pakuočių atliekų tvarkymą organizuojantys gamintojai ir (ar) importuotojai, siekdami įvykdyti šio straipsnio 1 dalies 1 punkte nustatytą pareigą ir organizuodami šio straipsnio 2 dalyje nurodytą augalų apsaugos produktų prekinių pakuočių atliekų atskiro surinkimo sistemą, organizuoja augalų apsaugos produktų prekinių pakuočių atliekų atskirą surinkimą iš tokius produktus naudojančių asmenų, tokių surinktų pakuočių atliekų vežimą, paruošimą naudoti, naudojimą ir:
+
+1) sudaro sutartis su augalų apsaugos produktų pakuočių organizacijos parinktais pagal aplinkos ministro nustatytą tvarką, jeigu augalų apsaugos produktų prekinių pakuočių atliekų tvarkymas organizuojamas kolektyviai, ar individualiai augalų apsaugos produktų prekinių pakuočių atliekų tvarkymą organizuojančio gamintojo ir (ar) importuotojo parinktais, jeigu augalų apsaugos produktų prekinių pakuočių atliekų tvarkymas organizuojamas individualiai, pakuočių atliekų tvarkytojais dėl augalų apsaugos produktų prekinių pakuočių atliekų rūšiuojamojo surinkimo, įskaitant rūšiuojamąjį surinkimą iš šios dalies 2 punkte nurodytų pardavėjų, jeigu augalų apsaugos produktų pakuočių organizacija ar individualiai augalų apsaugos produktų prekinių pakuočių atliekų tvarkymą organizuojantys gamintojai ir (ar) importuotojai su tokiais pardavėjais sudarė sutartis dėl augalų apsaugos produktų prekinių pakuočių priėmimo ir perdavimo šiame punkte nurodytiems pakuočių atliekų tvarkytojams, vežimo, rūšiuojamojo surinkimo būdu surinktų augalų apsaugos produktų prekinių pakuočių atliekų paruošimo naudoti, įskaitant pradinį apdorojimą, naudojimo. Šiose sutartyse turi būti numatyta apmokėjimo už augalų apsaugos produktų prekinių pakuočių atliekų rūšiuojamąjį surinkimą, vežimą, rūšiuojamojo surinkimo būdu surinktų augalų apsaugos produktų prekinių pakuočių atliekų paruošimą naudoti, įskaitant pradinį apdorojimą, naudojimo tvarka, augalų apsaugos produktų prekinių pakuočių atliekų sutvarkymą įrodančių dokumentų pateikimo tvarka ir sutartinių įsipareigojimų vykdymo kontrolės tvarka;
+
+2) gali sudaryti sutartis su augalų apsaugos produktais prekiaujančiais pardavėjais dėl augalų apsaugos produktų tuščių prekinių pakuočių priėmimo iš asmenų, savo veikloje naudojančių augalų apsaugos produktus, ir priimtų pakuočių atliekų perdavimo šios dalies 1 punkte nurodytiems pakuočių atliekų tvarkytojams.
+
+5. Augalų apsaugos produktų pakuočių organizacija ir individualiai augalų apsaugos produktų prekinių pakuočių atliekų tvarkymą organizuojantys gamintojai ir (ar) importuotojai šio straipsnio 4 dalies 1 punkte nurodytas sutartis sudaro su atliekų tvarkytojais, kurie pagal Atliekų tvarkymo įstatymo 3431 straipsnio 1 dalį turi teisę išrašyti pakuočių atliekų sutvarkymą įrodančius dokumentus.
+
+6. Savo veikloje augalų apsaugos produktus naudojantys asmenys privalo tuščias šių produktų prekines pakuotes išskalauti žemės ūkio ministro tvirtinamose augalų apsaugos produktų saugojimo, tiekimo rinkai, naudojimo taisyklėse nustatyta tvarka ir, kaip numatyta Atliekų tvarkymo įstatymo 13 straipsnyje, identifikuoti šias pakuočių atliekas pagal aplinkos ministro tvirtinamą pavojingųjų atliekų identifikavimo metodiką.
+
+7. Augalų apsaugos produktais prekiaujantys pardavėjai, kurie su augalų apsaugos produktų pakuočių organizacija ir (ar) individualiai augalų apsaugos produktų prekinių pakuočių atliekų tvarkymą organizuojančiais gamintojais ir (ar) importuotojais sudarė šio straipsnio 4 dalies 2 punkte nurodytas sutartis, nemokamai priima iš asmenų tuščias augalų apsaugos produktų, kuriais jie prekiauja, prekines pakuotes (bet ne didesnį jų kiekį negu šio pardavėjo parduotas tokių augalų apsaugos produktų kiekis) ir jas perduoda šio straipsnio 4 dalies 1 punkte išvardytiems pakuočių atliekų tvarkytojams.
+
+8. Augalų apsaugos produktų pakuočių organizacija augalų apsaugos produktų pakuočių atliekų tvarkymą gali organizuoti tik gavusi Atliekų tvarkymo įstatymo 3424 straipsnio 14 punkte nurodytą konkrečių gaminių (šiuo atveju – augalų apsaugos produktų) pakuočių atliekų tvarkymo organizavimo licenciją.
+
+9. Augalų apsaugos produktų pakuočių organizacija steigiama ir veikia, gamintojai ir importuotojai jos veikloje dalyvauja laikydamiesi Atliekų tvarkymo įstatymo 3422 straipsnyje nustatytų reikalavimų.
+
+Papildyta straipsniu:
+[Nr. XV-445](../../pakeitimai/2025/XV-445.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16797
 
 11 straipsnis. Užstatai už pakuotes
 
