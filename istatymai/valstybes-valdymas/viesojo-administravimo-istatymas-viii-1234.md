@@ -31,7 +31,9 @@ Straipsnio dalies pakeitimai:
 
 6. Šio įstatymo 11 straipsnio nuostatos mutatis mutandis taikomos subjektams, teikiantiems viešąsias paslaugas ir nagrinėjantiems prašymus ir skundus dėl šių viešųjų paslaugų.
 
-7. Šio įstatymo 33 ir 37 straipsniai netaikomi atliekant nelegalaus, nedeklaruoto darbo ar nedeklaruotos savarankiškos veiklos priežiūrą, taip pat mokesčių administratoriui, muitinei, finansų rinkos priežiūrą, asmens duomenų apsaugos priežiūrą, didelę rinkos galią turinčių mažmeninės prekybos įmonių rinkos galios panaudojimo priežiūrą ir konkurencijos priežiūrą atliekantiems viešojo administravimo subjektams.
+7. Šio įstatymo 33 ir 331 straipsniai, 37 straipsnio 11 dalis netaikomi didelę rinkos galią turinčių mažmeninės prekybos įmonių rinkos galios panaudojimo priežiūrą ir konkurencijos priežiūrą atliekantiems viešojo administravimo subjektams.
+Straipsnio dalies pakeitimai:
+[Nr. XV-441](../../pakeitimai/2025/XV-441.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16787
 
 8. Šio įstatymo 38 straipsnis netaikomas mokesčių administratoriui, muitinei, finansų rinkos priežiūrą, asmens duomenų apsaugos priežiūrą, energetikos kontrolę, taip pat konkurencijos priežiūrą atliekantiems viešojo administravimo subjektams.
 
@@ -174,7 +176,9 @@ b) Vyriausybės nutarimu, priimamu įgyvendinant įstatymų, tiesiogiai taikomų
 
 3) asociacijoms, kurios veikia pagal atskirus jų veiklą reglamentuojančius įstatymus, gali būti suteikiami įgaliojimai atlikti funkcijas šio įstatymo 6 straipsnyje nustatytose viešojo administravimo srityse, kai tokie įgaliojimai yra tiesiogiai susiję su tokių asociacijų veiklos tikslais;
 
-4) valstybės ar savivaldybių valdomoms įmonėms gali būti suteikiami įgaliojimai atlikti funkcijas šio įstatymo 6 straipsnio 2 ir 3 punktuose nustatytose viešojo administravimo srityse ir tik tais atvejais, kai pagrindžiama, kad nėra valstybės ar savivaldybių institucijų ar įstaigų, kurioms šie įgaliojimai gali būti suteikti, ir kai tokie įgaliojimai yra tiesiogiai susiję su tų valstybės ar savivaldybių valdomų įmonių veiklos tikslais, išskyrus atvejus, kai registrų (kadastrų), įskaitant valstybės registrus ir žinybinius registrus, valstybės ir kitų informacinių sistemų valdytojais ir (ar) tvarkytojais yra valstybės valdomos įmonės, – joms gali būti suteikiami įgaliojimai atlikti funkcijas šio įstatymo 6 straipsnio 1, 2 ir 3 punktuose nustatytose viešojo administravimo srityse;
+4) valstybės ar savivaldybių valdomoms įmonėms gali būti suteikiami įgaliojimai atlikti funkcijas šio įstatymo 6 straipsnio 2 ir 3 punktuose nustatytose viešojo administravimo srityse ir tik tais atvejais, kai pagrindžiama, kad nėra valstybės ar savivaldybių institucijų ar įstaigų, kurioms šie įgaliojimai gali būti suteikti, ir kai tokie įgaliojimai yra tiesiogiai susiję su tų valstybės ar savivaldybių valdomų įmonių veiklos tikslais, išskyrus atvejus, kai informacinių sistemų valdytojai ir (ar) tvarkytojai yra valstybės valdomos įmonės, – joms gali būti suteikiami įgaliojimai atlikti funkcijas šio įstatymo 6 straipsnio 1, 2 ir 3 punktuose nustatytose viešojo administravimo srityse;
+Straipsnio punkto pakeitimai:
+[Nr. XV-441](../../pakeitimai/2025/XV-441.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16787
 
 5) regionų plėtros taryboms gali būti suteikiami įgaliojimai atlikti funkcijas šio įstatymo 6 straipsnio 1, 2 ir 5 punktuose nustatytose viešojo administravimo srityse;
 
@@ -262,7 +266,9 @@ Straipsnio pakeitimai:
 
 1. Viešojo administravimo subjektai turi, o asmenys gali rengiamus oficialius elektroninius dokumentus vieni kitiems siųsti ir gauti per Nacionalinę elektroninių siuntų pristatymo naudojant pašto tinklą informacinę sistemą (toliau – E. pristatymo sistema), išskyrus šio straipsnio 2 dalyje nurodytus atvejus. E. pristatymo sistemos elektroninė siunta turi tokią pačią teisinę ir įrodomąją galią kaip ir registruotoji pašto siunta.
 
-2. Viešojo administravimo subjektai gali oficialius elektroninius dokumentus vieni kitiems siųsti ir gauti kitais, negu nurodyta šio straipsnio 1 dalyje, būdais, jeigu tokią keitimosi oficialiais elektroniniais dokumentais tarp valstybės registrų ir informacinių sistemų funkciją užtikrina jų sąveika arba viešojo administravimo subjektai naudojasi bendra dokumentų valdymo informacine sistema. Viešojo administravimo subjektai gali sudaryti galimybę asmenims rengti ir (ar) teikti elektroninius dokumentus per viešojo administravimo subjektų jau sukurtas ar kitas elektronines priemones, leidžiančias identifikuoti asmenį (šis reikalavimas netaikomas, kai identifikuoti asmenį nebūtina).
+2. Viešojo administravimo subjektai gali oficialius elektroninius dokumentus vieni kitiems siųsti ir gauti kitais, negu nurodyta šio straipsnio 1 dalyje, būdais, jeigu tokią keitimosi oficialiais elektroniniais dokumentais tarp informacinių sistemų funkciją užtikrina jų sąveika arba viešojo administravimo subjektai naudojasi bendra dokumentų valdymo informacine sistema. Viešojo administravimo subjektai gali sudaryti galimybę asmenims rengti ir (ar) teikti elektroninius dokumentus per viešojo administravimo subjektų jau sukurtas ar kitas elektronines priemones, leidžiančias identifikuoti asmenį (šis reikalavimas netaikomas, kai identifikuoti asmenį nebūtina).
+Straipsnio dalies pakeitimai:
+[Nr. XV-441](../../pakeitimai/2025/XV-441.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16787
 
 3. E. pristatymo sistema yra valstybės informacinė sistema, kurios nuostatus tvirtina Vyriausybė. E. pristatymo sistemos valdytoja yra Vyriausybės įgaliota institucija, tvarkytojai – valstybės įmonė Registrų centras ir pašto paslaugos teikėjai, pristatantys pašto siuntas, atspausdintas iš E. pristatymo sistemos. Elektroninio pristatymo paslaugų teikimo E. pristatymo sistemos priemonėmis taisykles tvirtina Vyriausybė arba jos įgaliota institucija. E. pristatymo sistemos duomenys, įskaitant fizinių asmenų asmens duomenis, nėra vieši.
 
@@ -431,9 +437,10 @@ Straipsnio pakeitimai:
 
 4) teisės aktų nustatytos informacijos registravimas valstybės registruose ar valstybės informacinėse sistemose asmens prašymu.
 
-2. Administracines paslaugas teikia tik viešojo administravimo subjektai. Viešojo administravimo subjektas turi sudaryti savo teikiamų administracinių paslaugų sąrašą ir, vadovaudamasis vidaus reikalų ministro nustatyta tvarka parengti, patvirtinti ir paskelbti teikiamų administracinių paslaugų aprašymus. Administracinių paslaugų aprašymai, atsižvelgiant į viešojo administravimo subjekto veiklos ir teisės aktų, reglamentuojančių šių paslaugų teikimą, pakeitimus, turi būti peržiūrimi ir prireikus atnaujinami ne vėliau kaip per 20 darbo dienų nuo tokių pasikeitimų įsigaliojimo dienos.
+2. Administracines paslaugas teikia tik viešojo administravimo subjektai. Viešojo administravimo subjektas turi sudaryti savo teikiamų administracinių paslaugų sąrašą ir, vadovaudamasis vidaus reikalų ministro nustatyta tvarka, parengti, patvirtinti ir centriniame elektroninių valdžios vartų portale paskelbti teikiamų administracinių paslaugų aprašymus. Administracinių paslaugų aprašymai turi būti skelbiami lietuvių ir papildomai anglų ir (ar) kita Europos Sąjungos valstybės narės kalba. Administracinių paslaugų aprašymai, atsižvelgiant į viešojo administravimo subjekto veiklos ir teisės aktų, reglamentuojančių šių paslaugų teikimą, pakeitimus, turi būti peržiūrimi ir prireikus atnaujinami ne vėliau kaip per 20 darbo dienų nuo tokių pasikeitimų įsigaliojimo dienos.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2243](../../pakeitimai/2023/XIV-2007.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22972
+[Nr. XV-441](../../pakeitimai/2025/XV-441.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16787
 
 3. Neteko galios nuo 2024-01-01
 Straipsnio dalies naikinimas:
@@ -524,7 +531,9 @@ Asmuo, dėl kurio galimai pažeistų teisių ar teisėtų interesų yra pradėta
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2243](../../pakeitimai/2023/XIV-2007.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22972
 
-3. Administracinei procedūrai pradėti reikalingą informaciją, kurią turi viešojo administravimo subjektas arba kuri yra valstybės registruose ar kitose valstybės ar savivaldybių informacinėse sistemose, surenka pats skundą gavęs viešojo administravimo subjektas.
+3. Administracinei procedūrai pradėti reikalingą informaciją, kurią turi viešojo administravimo subjektas arba kuri yra informacinėse sistemose, surenka pats skundą gavęs viešojo administravimo subjektas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-441](../../pakeitimai/2025/XV-441.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16787
 
 24 straipsnis. Pareigūno, valstybės tarnautojo, kito įstatymų nustatytą specialų statusą turinčio fizinio asmens ar darbuotojo nušalinimas
 
@@ -581,19 +590,17 @@ LICENCIJAVIMAS IR ŪKIO SUBJEKTŲ VEIKLOS PRIEŽIŪRA
 
 29 straipsnis. Licencijų išdavimas
 
-1. Administraciniai sprendimai dėl licencijų priimami Licencijų informacinėje sistemoje.
+1. Licencijas išduodantys viešojo administravimo subjektai licencijų duomenis įrašo Licencijų informacinėje sistemoje, kurios valdytoja ir duomenų valdytoja yra Lietuvos Respublikos ekonomikos ir inovacijų ministerija.
+Straipsnio dalies pakeitimai:
+[Nr. XV-441](../../pakeitimai/2025/XV-441.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16787
 
 2. Jeigu licencijuojamą veiklą reglamentuojančiuose įstatymuose nustatyta, kad, prieš ūkio subjektui įgyjant teisę vykdyti veiklą, išankstinis ūkio subjekto patikrinimas neatliekamas ir laikoma, kad licencija ūkio subjektui išduota kitą dieną po pranešimo apie numatomą vykdyti ūkinę veiklą pateikimo licencijas išduodančiam viešojo administravimo subjektui dienos arba nuo pranešime nurodytos dienos, jeigu ši diena yra vėlesnė negu kita diena po pranešimo pateikimo licencijas išduodančiam viešojo administravimo subjektui dienos, licencijas išduodantys viešojo administravimo subjektai ūkio subjekto pateikto pranešimo duomenis Licencijų informacinėje sistemoje įrašo ne vėliau kaip kitą darbo dieną po pranešimo gavimo licencijas išduodančiame viešojo administravimo subjekte dienos arba pranešime nurodytą dieną, jeigu ši diena yra vėlesnė negu kita diena po pranešimo pateikimo licencijas išduodančiam viešojo administravimo subjektui dienos.
 
 3. Jeigu licencijuojamą veiklą reglamentuojančiame įstatyme nustatyta, kad, pateikus tinkamai įformintą prašymą išduoti licenciją kartu su visais licencijai išduoti reikalingais dokumentais ir informacija, licencija neišduodama ir nepateikiamas motyvuotas atsisakymas ją išduoti per licencijuojamą veiklą reglamentuojančių įstatymų nustatytą terminą, o licencijos išdavimo diena laikoma paskutinė licencijuojamą veiklą reglamentuojančiuose įstatymuose nustatyto licencijos išdavimo termino diena, licencijas išduodantis viešojo administravimo subjektas licencijos išdavimo duomenis turi įrašyti Licencijų informacinėje sistemoje šią dieną.
 
-4. Vyriausybė ar jos įgaliota institucija nustato:
-
-1) licencijų rūšių sąrašą;
-
-2) licencijų išdavimo modelius ir jų taikymo pagrindus. Teisė pradėti ar vykdyti tam tikrą veiklą ūkio subjekto įgyjama vadovaujantis vienu iš licencijavimo modelių: „G“ („griežtuoju“) arba „D“ („deklaravimu“). Licencijų išdavimo modelis „G“ taikomas, kai prieš išduodant licenciją reikalingas ūkio subjekto patikrinimas. Licencijų išdavimo modelis „D“ taikomas, kai ūkio subjekto išankstinis patikrinimas nėra atliekamas ir ūkio subjektui pakanka pateikti deklaraciją;
-
-3) licencijos duomenų įrašymo Licencijų informacinėje sistemoje tvarką.
+4. Vyriausybė ar jos įgaliota institucija nustato licencijų išdavimo modelius ir jų taikymo pagrindus. Teisė pradėti ar vykdyti tam tikrą veiklą ūkio subjekto įgyjama vadovaujantis vienu iš licencijavimo modelių: „G“ („griežtuoju“) arba „D“ („deklaravimu“). Licencijų išdavimo modelis „G“ taikomas, kai prieš išduodant licenciją reikalingas ūkio subjekto patikrinimas. Licencijų išdavimo modelis „D“ taikomas, kai ūkio subjekto išankstinis patikrinimas nėra atliekamas ir ūkio subjektui pakanka pateikti deklaraciją.
+Straipsnio dalies pakeitimai:
+[Nr. XV-441](../../pakeitimai/2025/XV-441.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16787
 
 30 straipsnis. Ūkio subjektų veiklos priežiūros principai
 
@@ -761,14 +768,15 @@ BAIGIAMOSIOS NUOSTATOS
 
 Turtinė ir neturtinė žala, atsiradusi dėl viešojo administravimo subjektų neteisėtų administracinių aktų, atlyginama Civilinio kodekso ir Lietuvos Respublikos žalos, atsiradusios dėl valdžios institucijų neteisėtų veiksmų, atlyginimo ir atstovavimo valstybei ir Lietuvos Respublikos Vyriausybei įstatymo nustatytais pagrindais ir tvarka.
 
-40 straipsnis. Reikalavimai valstybės registrams ir informacinėms sistemoms
+40 straipsnis. Reikalavimai informacinėms sistemoms
 
-1. Viešojo administravimo subjektas, steigdamas, kurdamas ar modernizuodamas valstybės registrus ar informacines sistemas, turi užtikrinti oficialių elektroninių dokumentų siuntimo ir gavimo per E. pristatymo sistemą galimybę.
+1. Viešojo administravimo subjektas, steigdamas, kurdamas ar modernizuodamas informacines sistemas, turi užtikrinti oficialių elektroninių dokumentų siuntimo ir gavimo per E. pristatymo sistemą galimybę.
 
-2. Licencijų išdavimo funkcijoms atlikti negali būti steigiami nauji valstybės registrai ir informacinės sistemos, jeigu Europos Sąjungos teisės aktuose ar jų įgyvendinamuosiuose Lietuvos Respublikos teisės aktuose, ar Lietuvos Respublikos tarptautinėse sutartyse nėra nustatyta kitaip.
+2. Licencijų išdavimo funkcijoms atlikti negali būti steigiamos naujos informacinės sistemos, jeigu Europos Sąjungos teisės aktuose ar jų įgyvendinamuosiuose Lietuvos Respublikos teisės aktuose arba Lietuvos Respublikos tarptautinėse sutartyse nėra nustatyta kitaip.
 
 Straipsnio pakeitimai:
 [Nr. XIII-2987](../../pakeitimai/2020/XIII-2987.md), 2020-05-28, paskelbta TAR 2020-06-11, i. k. 2020-12819
+[Nr. XV-441](../../pakeitimai/2025/XV-441.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16787
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
@@ -962,3 +970,8 @@ Lietuvos Respublikos viešojo administravimo įstatymo Nr. VIII-1234 2 straipsni
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2243](../../pakeitimai/2023/XIV-2007.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22972
 Lietuvos Respublikos viešojo administravimo įstatymo Nr. VIII-1234 1, 2, 3, 4, 5, 7, 8, 9, 11, 14, 19, 20, 23, 25 ir 30 straipsnių pakeitimo įstatymas
+
+17.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-441](../../pakeitimai/2025/XV-441.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16787
+Lietuvos Respublikos viešojo administravimo įstatymo Nr. VIII-1234 1, 2, 5, 9, 10, 11, 12, 19, 23, 24, 29, 30, 31, 33, 35, 37, 40 straipsnių ir IV skyriaus pavadinimo pakeitimo, Įstatymo papildymo III-1 skyriumi, 33-1 straipsniu ir priedu bei 29 straipsnio pripažinimo netekusiu galios įstatymas
