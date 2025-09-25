@@ -1582,9 +1582,11 @@ Straipsnio punkto pakeitimai:
 
 18. Savivaldybės privalo užtikrinti, kad sąvartynuose būtų šalinamos jų teritorijose surinktos tik po rūšiavimo likusios netinkamos naudoti komunalinės atliekos.
 
-19. Siekdamos komunalinių atliekų tvarkymo paslaugų kainodaroje vadovautis atliekų tvarkymo srityje taikomu principu „teršėjas moka“, savivaldybės (arba savivaldybių įsteigti juridiniai asmenys, kuriems pavesta administruoti komunalinių atliekų tvarkymo sistemą) privalo su gamintojais ir importuotojais, jų įsteigtomis organizacijomis kiekvienais kalendoriniais metais iki vasario 1 dienos sudaryti šio Įstatymo 3433, 3434, 3436, 3437 straipsniuose ir Pakuočių ir pakuočių atliekų tvarkymo įstatymo 72 ir 10 straipsniuose nurodytas sutartis dėl vienkartinių plastikinių gaminių atliekų ir šiukšlių išrinkimo ir tvarkymo finansavimo. Komunalinių atliekų sraute susidarančių vienkartinių plastikinių gaminių atliekų ir šiukšlių surinkėjus, vežėjus, apdorotojus savivaldybės turi išrinkti Lietuvos Respublikos įstatymų ir kitų teisės aktų nustatyta tvarka. Aplinkos ministras tvirtina rekomendacijas dėl šių atliekų, išmestų į viešas surinkimo sistemas, ir šiukšlių išrinkimo, surinkimo, vežimo ir apdorojimo finansavimo kriterijų ir tokio finansavimo sutarčių sudarymo pagrindinių sąlygų.
+19. Siekdamos komunalinių atliekų tvarkymo paslaugų kainodaroje vadovautis atliekų tvarkymo srityje taikomu principu „teršėjas moka“, savivaldybės (arba savivaldybių įsteigti juridiniai asmenys, kuriems pavesta administruoti komunalinių atliekų tvarkymo sistemą) privalo su gamintojais ir importuotojais, jų įsteigtomis organizacijomis kiekvienais kalendoriniais metais iki vasario 1 dienos sudaryti Pakuočių ir pakuočių atliekų tvarkymo įstatymo 72 ir 10 straipsniuose nurodytas vienkartinių plastikinių gaminių atliekų ir šiukšlių išrinkimo ir tvarkymo finansavimo sutartis. Komunalinių atliekų sraute susidarančių vienkartinių plastikinių gaminių atliekų ir šiukšlių surinkėjus, vežėjus, apdorotojus savivaldybės turi išrinkti Lietuvos Respublikos įstatymų ir kitų teisės aktų nustatyta tvarka. Aplinkos ministras tvirtina šių atliekų, išmestų į viešas surinkimo sistemas, ir šiukšlių išrinkimo, surinkimo, vežimo ir apdorojimo finansavimo kriterijų ir tokio finansavimo sutarčių sudarymo pagrindinių sąlygų rekomendacijas.
 Papildyta straipsnio dalimi:
 [Nr. XIV-595](../../pakeitimai/2021/XIV-595.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23515
+Straipsnio dalies pakeitimai:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
 Straipsnio pakeitimai:
 [Nr. IX-2214](../../pakeitimai/2004/IX-2214.md), 2004-04-29, Žin., 2004, Nr. 73-2544 (2004-04-30)
@@ -2927,17 +2929,24 @@ Nustatomos šios gaminių ir pakuočių atliekų tvarkymo organizavimo licencij�
 Papildyta straipsnio punktu:
 [Nr. XIV-595](../../pakeitimai/2021/XIV-595.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23515
 
-12) tabako gaminių su filtrais ir filtrų, parduodamų naudoti kartu su tabako gaminiais, atliekų ir šiukšlių išrinkimo ir tvarkymo finansavimo organizavimo licencija;
+12) Neteko galios nuo 2025-12-31
+Straipsnio punkto naikinimas:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 Papildyta straipsnio punktu:
 [Nr. XIV-595](../../pakeitimai/2021/XIV-595.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23515
 
-13) drėgnųjų servetėlių ir oro balionėlių šiukšlių išrinkimo ir tvarkymo finansavimo organizavimo licencija.
+13) Neteko galios nuo 2025-12-31
+Straipsnio punkto naikinimas:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 Papildyta straipsnio punktu:
 [Nr. XIV-595](../../pakeitimai/2021/XIV-595.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23515
 
 3425 straipsnis. Gaminių ir pakuočių atliekų tvarkymo organizavimo licencijų išdavimo sąlygos
 
-1. Gaminių ar pakuočių atliekų tvarkymo organizavimo licencija (toliau – licencija) išduodama atitinkamų gaminių ar pakuočių atliekų tvarkymo organizavimo veiklai, vykdomai pagal šio Įstatymo 342, 345, 3412, 3416, 3419, 3422, 3433, 3436, 3439 straipsniuose ir Pakuočių ir pakuočių atliekų tvarkymo įstatymo 10 straipsnyje nustatytus kolektyvaus gaminių ir (ar) pakuočių atliekų tvarkymo organizavimo reikalavimus, ir licencijas išduodančiai institucijai pateikus:
+1. Gaminių ar pakuočių atliekų tvarkymo organizavimo licencija (toliau – licencija) išduodama atitinkamų gaminių ar pakuočių atliekų tvarkymo organizavimo veiklai, vykdomai pagal šio Įstatymo 342, 345, 3412, 3416, 3419, 3422, 3439 straipsniuose ir Pakuočių ir pakuočių atliekų tvarkymo įstatymo 10 straipsnyje nustatytus kolektyvaus gaminių ir (ar) pakuočių atliekų tvarkymo organizavimo reikalavimus, ir licencijas išduodančiai institucijai pateikus:
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
 1) prašymą išduoti licenciją;
 
@@ -3022,13 +3031,17 @@ Straipsnio punkto pakeitimai:
 
 11) praėjusių finansinių metų turto, nuosavo kapitalo, finansavimo sumų ir įsipareigojimų balansas turi būti teigiamas;
 
-12) sudaryti šio Įstatymo 3433 straipsnio 2 dalyje nurodytas sutartis bei šiose sutartyse ir šio Įstatymo 3433 straipsnio 3 dalyje nustatyta tvarka finansuoti atliekų, išmestų į viešas surinkimo sistemas, ir šiukšlių išrinkimą ir tvarkymą;
+12) sudaryti šio Įstatymo 345 straipsnio 3 dalyje, 3416 straipsnio 3 dalyje, 3419 straipsnio 2 ir 3 dalyse nurodytas sutartis ir šiose sutartyse nustatyta tvarka finansuoti eksploatuoti netinkamų transporto priemonių, baterijų ir akumuliatorių, apmokestinamųjų gaminių (išskyrus baterijas ir akumuliatorius) atliekų tvarkymą;
 Papildyta straipsnio punktu:
 [Nr. XIV-595](../../pakeitimai/2021/XIV-595.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23515
+Straipsnio punkto pakeitimai:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
-13) sudaryti šio Įstatymo 3436 straipsnio 2 dalyje nurodytas sutartis bei šiose sutartyse ir šio Įstatymo 3436 straipsnio 3 dalyje nustatyta tvarka finansuoti šiukšlių išrinkimą ir tvarkymą;
+13) sudaryti šio Įstatymo 3412 straipsnio 3 dalyje nurodytas sutartis ir šiose sutartyse nustatyta tvarka finansuoti alyvos atliekų, kurios neturi vertės rinkoje ar jų vertė yra neigiama, atliekų tvarkymą, kompensuoti tokių alyvos atliekų tvarkymo išlaidas;
 Papildyta straipsnio punktu:
 [Nr. XIV-595](../../pakeitimai/2021/XIV-595.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23515
+Straipsnio punkto pakeitimai:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
 14) sudaryti šio Įstatymo 3439 straipsnio 2 dalyje nurodytas sutartis bei šiose sutartyse ir šio Įstatymo 3439 straipsnio 3 dalyje nustatyta tvarka finansuoti atliekų, pristatytų į uostų priėmimo įrenginius arba kitas lygiavertes surinkimo sistemas, atskirą surinkimą ir tolesnį tvarkymą;
 Papildyta straipsnio punktu:
@@ -3312,7 +3325,9 @@ sudėtyje yra plastiko, ATLIEKŲ ir šiukšlių TVARKYMO YPATUMAI
 
 4) aplinkos ministro nustatyta tvarka šviesti ir informuoti visuomenę tabako gaminių su filtrais ir (ar) filtrų, parduodamų naudoti kartu su tabako gaminiais, atliekų prevencijos ir tvarkymo klausimais: apie esamus daugkartinius alternatyvius gaminius ir jų naudojimo galimybes, pakartotinio naudojimo sistemas, atliekų tvarkymo galimybes, taip pat geriausią tinkamo šių atliekų tvarkymo praktiką, taikomą pagal šio Įstatymo 41 straipsnį, taršos šiukšlėmis ir kitokio netinkamo šių atliekų šalinimo poveikį aplinkai, visų pirma jūros aplinkai, ir nuotekų kanalizacijos tinklui;
 
-5) apmokėti šios dalies 2 ir 3 punktuose nurodyto tabako gaminių su filtrais ir (ar) filtrų, parduodamų naudoti kartu su tabako gaminiais, atliekų, išmestų į viešas surinkimo sistemas, ir šiukšlių išrinkimo, surinkimo, vežimo, apdorojimo išlaidas, taip pat šios dalies 4 punkte nurodyto visuomenės švietimo ir informavimo organizavimo ir vykdymo išlaidas, neviršijant šioms paslaugoms ekonomiškai efektyviai teikti būtinų išlaidų;
+5) apmokėti šios dalies 2 ir 3 punktuose nurodyto tabako gaminių su filtrais ir (ar) filtrų, parduodamų naudoti kartu su tabako gaminiais, atliekų, išmestų į viešas surinkimo sistemas, ir šiukšlių išrinkimo, surinkimo, vežimo, apdorojimo išlaidas, įskaitant išlaidas nustatant šio straipsnio 6 dalyje nurodytus referencinius skaičius, taip pat šios dalies 4 punkte nurodyto visuomenės švietimo ir informavimo organizavimo ir vykdymo išlaidas;
+Straipsnio punkto pakeitimai:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
 6) tvarkyti tabako gaminių su filtrais ir (ar) filtrų, parduodamų naudoti kartu su tabako gaminiais, apskaitą ir teikti apskaitos ataskaitas aplinkos ministro nustatyta tvarka.
 
@@ -3320,49 +3335,36 @@ sudėtyje yra plastiko, ATLIEKŲ ir šiukšlių TVARKYMO YPATUMAI
 
 3. Tabako gaminių su filtrais ir (ar) filtrų, parduodamų naudoti kartu su tabako gaminiais, gamintojas ir (ar) importuotojas, įregistravę savo veiklą Lietuvos Respublikoje ir, naudodami nuotolinio ryšio priemones, iš Lietuvos Respublikos tiesiogiai atlygintinai perleidžiantys kitos valstybės narės, kurioje nėra įregistravę savo veiklos, vartotojams tabako gaminius su filtrais ir (ar) filtrus, parduodamus naudoti kartu su tabako gaminiais, privalo paskirti toje valstybėje narėje savo veiklą įregistravusį fizinį ar juridinį asmenį įgaliotuoju atstovu, kuris būtų atsakingas už teisės aktuose nustatytų pareigų, susijusių su gamintojo atsakomybės principu, vykdymą tos valstybės narės teritorijoje. Tabako gaminių su filtrais ir (ar) filtrų, parduodamų naudoti kartu su tabako gaminiais, gamintojas ir (ar) importuotojas su įgaliotuoju atstovu privalo sudaryti pavedimo sutartį.
 
-4. Šiame straipsnyje nustatytas pareigas tabako gaminių su filtrais ir (ar) filtrų, parduodamų naudoti kartu su tabako gaminiais, gamintojai ir importuotojai turi teisę vykdyti:
+4. Šio straipsnio 1 dalies 5 punkte numatytoms išlaidoms apmokėti skirtas lėšas aplinkos ministro nustatyta tvarka iki aplinkos ministro nustatytų terminų į aplinkos ministro įgaliotos institucijos sąskaitą sumoka tabako gaminių su filtrais ir (ar) filtrų, parduodamų naudoti kartu su tabako gaminiais, gamintojai ir importuotojai, apskaičiuoja ir savivaldybėms paskirsto aplinkos ministro įgaliota institucija. Tabako gaminių su filtrais ir (ar) filtrų, parduodamų naudoti kartu su tabako gaminiais, gamintojai ir (ar) importuotojai šio straipsnio 1 dalies 2 ir 3 punktuose nurodytų paslaugų, susijusių su savivaldybių vykdoma veikla, išlaidas kompensuoja neviršydami šioms paslaugoms ekonomiškai efektyviai teikti būtinų išlaidų, lėšos apskaičiuojamos ir paskirstomos laikantis skaidrumo principo.
+Straipsnio dalies pakeitimai:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
-1) individualiai – organizuodami po jų Lietuvos Respublikos rinkai pateiktų tabako gaminių su filtrais ir (ar) filtrų, parduodamų naudoti kartu su tabako gaminiais, naudojimo susidariusių atliekų, išmestų į viešas surinkimo sistemas, ir šiukšlių išrinkimo ir tvarkymo finansavimą;
+5. Tabako gaminių su filtrais ir (ar) filtrų, parduodamų naudoti kartu su tabako gaminiais, gamintojai ir (ar) importuotojai šio straipsnio 1 dalies 2 ir 3 punktuose nurodytas išlaidas turi finansuoti už praėjusius kalendorinius metus proporcingai pagal tokių atliekų, išmestų į viešas surinkimo sistemas, ir šiukšlių svorį ir proporcingai jo užimamai rinkos daliai, kuri Vyriausybės įgaliotos institucijos nustatyta tvarka aplinkos ministro įgaliotos institucijos apskaičiuojama pagal gamintojo ir (ar) importuotojo deklaruotą ataskaitiniu laikotarpiu Lietuvos Respublikos rinkai pateiktų tabako gaminių su filtrais ir (ar) filtrų, parduodamų naudoti kartu su tabako gaminiais, kiekį.
+Papildyta straipsnio dalimi:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
-2) kolektyviai – steigdami šio Įstatymo 3433 straipsnyje nurodytą gamintojų ir importuotojų organizaciją ir (ar) tapdami tokios organizacijos dalyviais ir, kaip numatyta šio Įstatymo 3433 straipsnio 1 dalyje, jai pavesdami vykdyti šiame straipsnyje nustatytas pareigas ar organizacijai sutartiniais pagrindais pavesdami vykdyti šiame straipsnyje nustatytas pareigas netapdami organizacijos dalyviais.
+6. Apskaičiuojant tabako gaminių su filtrais ir (ar) filtrų, parduodamų naudoti kartu su tabako gaminiais, atliekų, išmestų į viešas surinkimo sistemas, ir šiukšlių svorį, kuriuo remiantis nustatomas šio straipsnio 4 dalyje nurodytas finansavimas, vadovaujamasi pagal aplinkos ministro nustatyta tvarka atliekamų tyrimų duomenis aplinkos ministro nustatytais referenciniais skaičiais, kuriais apibrėžiama, kiek tabako gaminių su filtrais ir (ar) filtrų, parduodamų naudoti kartu su tabako gaminiais:
 
-3433 straipsnis. Papildomi kolektyvaus tabako gaminių su filtrais ir (ar) filtrų, parduodamų naudoti kartu su tabako gaminiais, atliekų, išmestų į viešas surinkimo sistemas, ir šiukšlių išrinkimo ir tvarkymo finansavimo organizavimo reikalavimai
+1) suvartojama viešose vietose (viešuose paplūdimiuose, vandens telkiniuose ir jų pakrantėse, miškuose, parkuose, skveruose, aikštelėse, stotelėse, pakelėse ir panašiose vietose, kurias administruoja savivaldybė) iš visų Lietuvos Respublikos rinkai pateikiamų;
 
-1. Siekdami kolektyviai organizuoti tabako gaminių su filtrais ir (ar) filtrų, parduodamų naudoti kartu su tabako gaminiais, atliekų, išmestų į viešas surinkimo sistemas, ir šiukšlių išrinkimo ir tvarkymo finansavimą, gamintojai ir importuotojai gali steigti šio Įstatymo 3422 straipsnyje nurodytą Organizaciją ir (ar) tapti įsteigtos Organizacijos dalyviais ir jai pavesti organizuoti tabako gaminių su filtrais ir (ar) filtrų, parduodamų naudoti kartu su tabako gaminiais, atliekų, išmestų į viešas surinkimo sistemas, ir šiukšlių išrinkimo ir tvarkymo finansavimą ir vykdyti šio Įstatymo 3432 straipsnio 1 dalies 2, 3, 4, 5 punktuose nustatytas pareigas ar Organizacijai sutartiniais pagrindais pavesti organizuoti tabako gaminių su filtrais ir (ar) filtrų, parduodamų naudoti kartu su tabako gaminiais, atliekų, išmestų į viešas surinkimo sistemas, ir šiukšlių išrinkimo ir tvarkymo finansavimą bei vykdyti šio Įstatymo 3432 straipsnio 1 dalies 2, 3, 4, 5 punktuose nustatytas pareigas netapdami Organizacijos dalyviais.
+2) suvartotų viešose vietose (viešuose paplūdimiuose, vandens telkiniuose ir jų pakrantėse, miškuose, parkuose, skveruose, aikštelėse, stotelėse, pakelėse ir panašiose vietose, kurias administruoja savivaldybė), išmetama į viešas surinkimo sistemas (kiek atliekų išmesta į viešas surinkimo sistemas);
 
-2. Siekdama įvykdyti šio Įstatymo 3432 straipsnyje tabako gaminių su filtrais ir (ar) filtrų, parduodamų naudoti kartu su tabako gaminiais, gamintojams ir importuotojams nustatytas pareigas, Organizacija privalo kiekvienais kalendoriniais metais iki vasario 1 dienos sudaryti:
+3) suvartotų viešose vietose (viešuose paplūdimiuose, vandens telkiniuose ir jų pakrantėse, miškuose, parkuose, skveruose, aikštelėse, stotelėse, pakelėse ir panašiose vietose, kurias administruoja savivaldybė), netinkamai išmetama (kiek susidaro šiukšlių).
 
-1) sutartis su visomis savivaldybėmis (arba savivaldybių įsteigtais juridiniais asmenimis, kuriems pavesta administruoti komunalinių atliekų tvarkymo sistemą) dėl tabako gaminių su filtrais ir (ar) filtrų, parduodamų naudoti kartu su tabako gaminiais, šiukšlių išrinkimo, vykdomo savivaldybės ar jos vardu, surinkimo, vežimo ir apdorojimo finansavimo. Aplinkos ministras tvirtina rekomendacijas dėl šių šiukšlių išrinkimo, surinkimo, vežimo ir apdorojimo finansavimo kriterijų ir tokio finansavimo sutarčių sudarymo pagrindinių sąlygų. Šiose sutartyse turi būti numatyta tabako gaminių su filtrais ir (ar) filtrų, parduodamų naudoti kartu su tabako gaminiais, šiukšlių išrinkimo, surinkimo, vežimo ir apdorojimo išlaidų finansavimo tvarka, sutarčių sudarymo, įsigaliojimo ir nutraukimo tvarka, savivaldybių ar jų vardu vykdomos šiukšlių išrinkimo veiklos sąlygos, paslaugų teikimo tvarka ir sąlygos, atsiskaitymo tvarka, šalių teisės, pareigos ir atsakomybė už įsipareigojimų nevykdymą, pretenzijų pateikimo, nagrinėjimo ir ginčų sprendimo tvarka, sutarties galiojimo terminas, jos keitimo ar nutraukimo sąlygos ir tvarka;
+Papildyta straipsnio dalimi:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
-2) sutartis su visomis savivaldybėmis (arba savivaldybių įsteigtais juridiniais asmenimis, kuriems pavesta administruoti komunalinių atliekų tvarkymo sistemą) dėl tabako gaminių su filtrais ir (ar) filtrų, parduodamų naudoti kartu su tabako gaminiais, atliekų, išmestų į viešas surinkimo sistemas, surinkimo savivaldybės organizuojamoje komunalinių atliekų tvarkymo sistemoje, vežimo ir apdorojimo finansavimo. Aplinkos ministras tvirtina rekomendacijas dėl šių atliekų, išmestų į viešas surinkimo sistemas, surinkimo, vežimo ir apdorojimo finansavimo kriterijų ir tokio finansavimo sutarčių sudarymo pagrindinių sąlygų. Šiose sutartyse turi būti numatyta tabako gaminių su filtrais ir (ar) filtrų, parduodamų naudoti kartu su tabako gaminiais, atliekų, išmestų į viešas surinkimo sistemas, surinkimo, įskaitant tabako gaminių su filtrais ir (ar) filtrų, parduodamų naudoti kartu su tabako gaminiais, atliekų infrastruktūrą ir jos veikimą, vežimo ir apdorojimo išlaidų finansavimo tvarka, sutarčių sudarymo, įsigaliojimo ir nutraukimo tvarka, savivaldybių organizuojamos komunalinių atliekų tvarkymo sistemos infrastruktūros plėtros ir naudojimo sąlygos, paslaugų teikimo tvarka ir sąlygos, atsiskaitymo tvarka, šalių teisės, pareigos ir atsakomybė už įsipareigojimų nevykdymą, pretenzijų pateikimo, nagrinėjimo ir ginčų sprendimo tvarka, sutarties galiojimo terminas, jos keitimo ar nutraukimo sąlygos ir tvarka.
+7. Šio straipsnio 6 dalyje nurodytus referencinius skaičius, apskaičiuojant tabako gaminių su filtrais ir (ar) filtrų, parduodamų naudoti kartu su tabako gaminiais, atliekų, išmestų į viešas surinkimo sistemas, ir šiukšlių svorį, kuriuo remiantis nustatomas šio straipsnio 4 dalyje nurodytas finansavimas, aplinkos ministras nustato trejiems kalendoriniams metams ne vėliau kaip iki einamojo trejų kalendorinių metų laikotarpio pabaigos.
+Papildyta straipsnio dalimi:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
-3. Organizacija šio straipsnio 2 dalies 1 ir 2 punktuose nurodytas išlaidas turi finansuoti proporcingai pagal tokių atliekų, išmestų į viešas surinkimo sistemas, ir šiukšlių svorį bei proporcingai jos dalyvių ir jai organizuoti tabako gaminių su filtrais ir (ar) filtrų, parduodamų naudoti kartu su tabako gaminiais, atliekų, išmestų į viešas surinkimo sistemas, ir šiukšlių išrinkimo ir tvarkymo finansavimą sutartiniais pagrindais pavedusių gamintojų ir importuotojų užimamai rinkos daliai, kuri Vyriausybės įgaliotos institucijos nustatyta tvarka apskaičiuojama pagal šių gamintojų ir importuotojų bei dalyvių deklaruotą ataskaitiniu laikotarpiu Lietuvos Respublikos rinkai pateiktų tabako gaminių su filtrais ir (ar) filtrų, parduodamų naudoti kartu su tabako gaminiais, kiekį.
+3433 straipsnis. Neteko galios nuo 2025-12-31
+Straipsnio naikinimas:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
-4. Apskaičiuojant tabako gaminių su filtrais ir (ar) filtrų, parduodamų naudoti kartu su tabako gaminiais, atliekų, išmestų į viešas surinkimo sistemas, ir šiukšlių svorį, kuriuo remiantis nustatomas šio straipsnio 2 dalyje nurodytas finansavimas, vadovaujamasi aplinkos ministro nustatytais referenciniais skaičiais, apibrėžiančiais, kiek tabako gaminių su filtrais ir (ar) filtrų, parduodamų naudoti kartu su tabako gaminiais:
-
-1) suvartojama viešose vietose (viešuose paplūdimiuose, vandens telkiniuose ir jų pakrantėse, miškuose, parkuose, skveruose, aikštelėse, stotelėse, pakelėse ir pan.) iš visų Lietuvos Respublikos rinkai pateikiamų;
-
-2) jų, suvartotų viešose vietose (viešuose paplūdimiuose, vandens telkiniuose ir jų pakrantėse, miškuose, parkuose, skveruose, aikštelėse, stotelėse, pakelėse ir pan.), išmetama į viešas surinkimo sistemas (t. y. kiek yra atliekų, išmestų į viešas surinkimo sistemas);
-
-3) jų, suvartotų viešose vietose (viešuose paplūdimiuose, vandens telkiniuose ir jų pakrantėse, miškuose, parkuose, skveruose, aikštelėse, stotelėse, pakelėse ir pan.), netinkamai išmetama (t. y. kiek yra šiukšlių).
-
-3434 straipsnis. Individualus tabako gaminių su filtrais ir (ar) filtrų, parduodamų naudoti kartu su tabako gaminiais, atliekų, išmestų į viešas surinkimo sistemas, ir šiukšlių išrinkimo ir tvarkymo finansavimo organizavimas
-
-1. Vykdydami šio Įstatymo 3432 straipsnyje nustatytas pareigas, aplinkos ministro nustatyta tvarka užsiregistravę individualiai tabako gaminių su filtrais ir (ar) filtrų, parduodamų naudoti kartu su tabako gaminiais, atliekų, išmestų į viešas surinkimo sistemas, ir šiukšlių išrinkimo ir tvarkymo finansavimą organizuojantys gamintojai ir (ar) importuotojai privalo kiekvienais kalendoriniais metais iki vasario 1 dienos sudaryti:
-
-1) sutartis su visomis savivaldybėmis (arba savivaldybių įsteigtais juridiniais asmenimis, kuriems pavesta administruoti komunalinių atliekų tvarkymo sistemą) dėl tabako gaminių su filtrais ir (ar) filtrų, parduodamų naudoti kartu su tabako gaminiais, šiukšlių išrinkimo, vykdomo savivaldybės ar jos vardu, surinkimo, vežimo ir apdorojimo finansavimo. Aplinkos ministras tvirtina rekomendacijas dėl šių šiukšlių išrinkimo, surinkimo, vežimo ir apdorojimo finansavimo kriterijų ir tokio finansavimo sutarčių sudarymo pagrindinių sąlygų. Šiose sutartyse turi būti numatyta tabako gaminių su filtrais ir (ar) filtrų, parduodamų naudoti kartu su tabako gaminiais, šiukšlių išrinkimo, surinkimo, vežimo ir apdorojimo išlaidų finansavimo tvarka, sutarčių sudarymo, įsigaliojimo ir nutraukimo tvarka, savivaldybių ar jų vardu vykdomos šiukšlių išrinkimo veiklos sąlygos, paslaugų teikimo tvarka ir sąlygos, atsiskaitymo tvarka, šalių teisės, pareigos ir atsakomybė už įsipareigojimų nevykdymą, pretenzijų pateikimo, nagrinėjimo ir ginčų sprendimo tvarka, sutarties galiojimo terminas, jos keitimo ar nutraukimo sąlygos ir tvarka;
-
-2) sutartis su visomis savivaldybėmis (arba savivaldybių įsteigtais juridiniais asmenimis, kuriems pavesta administruoti komunalinių atliekų tvarkymo sistemą) dėl tabako gaminių su filtrais ir (ar) filtrų, parduodamų naudoti kartu su tabako gaminiais, atliekų, išmestų į viešas surinkimo sistemas, surinkimo savivaldybės organizuojamoje komunalinių atliekų tvarkymo sistemoje, vežimo ir apdorojimo finansavimo. Aplinkos ministras tvirtina rekomendacijas dėl šių atliekų, išmestų į viešas surinkimo sistemas, surinkimo, vežimo ir apdorojimo finansavimo kriterijų ir tokio finansavimo sutarčių sudarymo pagrindinių sąlygų. Šiose sutartyse turi būti numatyta tabako gaminių su filtrais ir (ar) filtrų, parduodamų naudoti kartu su tabako gaminiais, atliekų, išmestų į viešas surinkimo sistemas, surinkimo, įskaitant tabako gaminių su filtrais ir (ar) filtrų, parduodamų naudoti kartu su tabako gaminiais, atliekų infrastruktūrą ir jos veikimą, vežimo ir apdorojimo išlaidų finansavimo tvarka, sutarčių sudarymo, įsigaliojimo ir nutraukimo tvarka, savivaldybių organizuojamos komunalinių atliekų tvarkymo sistemos infrastruktūros plėtros ir naudojimo sąlygos, paslaugų teikimo tvarka ir sąlygos, atsiskaitymo tvarka, šalių teisės, pareigos ir atsakomybė už įsipareigojimų nevykdymą, pretenzijų pateikimo, nagrinėjimo ir ginčų sprendimo tvarka, sutarties galiojimo terminas, jos keitimo ar nutraukimo sąlygos ir tvarka.
-
-2. Individualiai tabako gaminių su filtrais ir (ar) filtrų, parduodamų naudoti kartu su tabako gaminiais, atliekų, išmestų į viešas surinkimo sistemas, ir šiukšlių išrinkimo ir tvarkymo finansavimą organizuojantys gamintojai ir (ar) importuotojai šio straipsnio 1 dalies 1 ir 2 punktuose nurodytas išlaidas turi finansuoti proporcingai pagal tokių atliekų, išmestų į viešas surinkimo sistemas, ir šiukšlių svorį bei proporcingai jo užimamai rinkos daliai, kuri Vyriausybės įgaliotos institucijos nustatyta tvarka apskaičiuojama pagal gamintojo ir (ar) importuotojo deklaruotą ataskaitiniu laikotarpiu Lietuvos Respublikos rinkai pateiktų tabako gaminių su filtrais ir (ar) filtrų, parduodamų naudoti kartu su tabako gaminiais, kiekį.
-
-3. Apskaičiuojant tabako gaminių su filtrais ir (ar) filtrų, parduodamų naudoti kartu su tabako gaminiais, atliekų, išmestų į viešas surinkimo sistemas, ir šiukšlių svorį, kuriuo remiantis nustatomas šio straipsnio 1 dalyje nurodytas finansavimas, vadovaujamasi aplinkos ministro nustatytais referenciniais skaičiais, apibrėžiančiais, kiek tabako gaminių su filtrais ir (ar) filtrų, parduodamų naudoti kartu su tabako gaminiais:
-
-1) suvartojama viešose vietose (viešuose paplūdimiuose, vandens telkiniuose ir jų pakrantėse, miškuose, parkuose, skveruose, aikštelėse, stotelėse, pakelėse ir pan.) iš visų Lietuvos Respublikos rinkai pateikiamų;
-
-2) jų, suvartotų viešose vietose (viešuose paplūdimiuose, vandens telkiniuose ir jų pakrantėse, miškuose, parkuose, skveruose, aikštelėse, stotelėse, pakelėse ir pan.), išmetama į viešas surinkimo sistemas (t. y. kiek yra atliekų, išmestų į viešas surinkimo sistemas);
-
-3) jų, suvartotų viešose vietose (viešuose paplūdimiuose, vandens telkiniuose ir jų pakrantėse, miškuose, parkuose, skveruose, aikštelėse, stotelėse, pakelėse ir pan.), netinkamai išmetama (t. y. kiek yra šiukšlių).
+3434 straipsnis. Neteko galios nuo 2025-12-31
+Straipsnio naikinimas:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
 3435 straipsnis. Drėgnųjų servetėlių ir (ar) oro balionėlių šiukšlių išrinkimo ir tvarkymo sistemos dalyvių teisės ir pareigos
 
@@ -3374,7 +3376,9 @@ sudėtyje yra plastiko, ATLIEKŲ ir šiukšlių TVARKYMO YPATUMAI
 
 3) aplinkos ministro nustatyta tvarka šviesti ir informuoti visuomenę drėgnųjų servetėlių ir (ar) oro balionėlių atliekų prevencijos ir tvarkymo klausimais: apie esamus daugkartinius alternatyvius gaminius, pakartotinio naudojimo sistemas, atliekų tvarkymo galimybes, taip pat geriausią tinkamo šių atliekų tvarkymo praktiką, taikomą pagal šio Įstatymo 41 straipsnį, taršos šiukšlėmis ir kitokio netinkamo šių atliekų šalinimo poveikį aplinkai, visų pirma jūros aplinkai, ir nuotekų kanalizacijos tinklui;
 
-4) apmokėti šios dalies 2 punkte nurodyto drėgnųjų servetėlių ir (ar) oro balionėlių šiukšlių išrinkimo, surinkimo, vežimo, apdorojimo išlaidas, taip pat šios dalies 3 punkte nurodyto visuomenės švietimo ir informavimo organizavimo ir vykdymo išlaidas, neviršijant šioms paslaugoms ekonomiškai efektyviai teikti būtinų išlaidų;
+4) apmokėti šios dalies 2 punkte nurodyto drėgnųjų servetėlių ir (ar) oro balionėlių šiukšlių išrinkimo, surinkimo, vežimo, apdorojimo išlaidas, įskaitant išlaidas nustatant šio straipsnio 6 dalyje nurodytus referencinius skaičius, taip pat šios dalies 3 punkte nurodyto visuomenės švietimo ir informavimo organizavimo ir vykdymo išlaidas;
+Straipsnio punkto pakeitimai:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
 5) tvarkyti drėgnųjų servetėlių ir (ar) oro balionėlių apskaitą ir teikti apskaitos ataskaitas aplinkos ministro nustatyta tvarka.
 
@@ -3382,37 +3386,34 @@ sudėtyje yra plastiko, ATLIEKŲ ir šiukšlių TVARKYMO YPATUMAI
 
 3. Drėgnųjų servetėlių ir (ar) oro balionėlių gamintojas ir (ar) importuotojas, įregistravę savo veiklą Lietuvos Respublikoje ir, naudodami nuotolinio ryšio priemones, iš Lietuvos Respublikos tiesiogiai atlygintinai perleidžiantys kitos valstybės narės, kurioje nėra įregistravę savo veiklos, vartotojams drėgnąsias servetėles ir (ar) oro balionėlius, privalo paskirti toje valstybėje narėje savo veiklą įregistravusį fizinį ar juridinį asmenį įgaliotuoju atstovu, kuris būtų atsakingas už teisės aktuose nustatytų pareigų, susijusių su gamintojo atsakomybės principu, vykdymą tos valstybės narės teritorijoje. Drėgnųjų servetėlių ir (ar) oro balionėlių gamintojas ir (ar) importuotojas su įgaliotuoju atstovu privalo sudaryti pavedimo sutartį.
 
-4. Šiame straipsnyje nustatytas pareigas drėgnųjų servetėlių ir (ar) oro balionėlių gamintojai ir importuotojai turi teisę vykdyti:
+4. Šio straipsnio 1 dalies 4 punkte numatytoms išlaidoms apmokėti skirtas lėšas aplinkos ministro nustatyta tvarka iki aplinkos ministro nustatytų terminų į aplinkos ministro įgaliotos institucijos sąskaitą sumoka drėgnųjų servetėlių ir (ar) oro balionėlių gamintojai ir importuotojai, apskaičiuoja ir savivaldybėms paskirsto aplinkos ministro įgaliota institucija. Drėgnųjų servetėlių ir (ar) oro balionėlių gamintojai ir (ar) importuotojai šio straipsnio 1 dalies 2 ir 3 punktuose nurodytų paslaugų, susijusių su savivaldybių vykdoma veikla, išlaidas kompensuoja neviršydami šioms paslaugoms ekonomiškai efektyviai teikti būtinų išlaidų, lėšos apskaičiuojamos ir paskirstomos laikantis skaidrumo principo.
+Straipsnio dalies pakeitimai:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
-1) individualiai – organizuodami po jų Lietuvos Respublikos rinkai pateiktų drėgnųjų servetėlių ir (ar) oro balionėlių naudojimo susidariusių šiukšlių išrinkimo ir tvarkymo finansavimą;
+5. Drėgnųjų servetėlių ir (ar) oro balionėlių gamintojai ir (ar) importuotojai šio straipsnio 1 dalies 2 punkte nurodytas išlaidas turi finansuoti už praėjusius kalendorinius metus proporcingai pagal tokių šiukšlių svorį ir proporcingai jo užimamai rinkos daliai, kuri Vyriausybės įgaliotos institucijos nustatyta tvarka aplinkos ministro įgaliotos institucijos apskaičiuojama pagal gamintojo ir (ar) importuotojo deklaruotą ataskaitiniu laikotarpiu Lietuvos Respublikos rinkai pateiktų drėgnųjų servetėlių ir (ar) oro balionėlių kiekį.
+Papildyta straipsnio dalimi:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
-2) kolektyviai – steigdami šio Įstatymo 3436 straipsnyje nurodytą gamintojų ir importuotojų organizaciją ir (ar) tapdami tokios organizacijos dalyviais ir, kaip numatyta šio Įstatymo 3436 straipsnio 1 dalyje, jai pavesdami vykdyti šiame straipsnyje nustatytas pareigas ar organizacijai sutartiniais pagrindais pavesdami vykdyti šiame straipsnyje nustatytas pareigas netapdami organizacijos dalyviais.
+6. Apskaičiuojant drėgnųjų servetėlių ir (ar) oro balionėlių šiukšlių svorį, kuriuo remiantis nustatomas šio straipsnio 4 dalyje nurodytas finansavimas, vadovaujamasi pagal aplinkos ministro nustatyta tvarka atliekamų tyrimų duomenis aplinkos ministro nustatytais referenciniais skaičiais, kuriais apibrėžiama, kiek drėgnųjų servetėlių ir (ar) oro balionėlių:
 
-3436 straipsnis. Papildomi kolektyvaus drėgnųjų servetėlių ir (ar) oro balionėlių šiukšlių išrinkimo ir tvarkymo finansavimo organizavimo reikalavimai
+1) suvartojama viešose vietose (viešuose paplūdimiuose, vandens telkiniuose ir jų pakrantėse, miškuose, parkuose, skveruose, aikštelėse, stotelėse, pakelėse ir panašiose vietose, kurias administruoja savivaldybė) iš visų Lietuvos Respublikos rinkai pateikiamų;
 
-1. Siekdami kolektyviai organizuoti drėgnųjų servetėlių ir (ar) oro balionėlių šiukšlių išrinkimo ir tvarkymo finansavimą, gamintojai ir importuotojai gali steigti šio Įstatymo 3422 straipsnyje nurodytą Organizaciją ir (ar) tapti įsteigtos Organizacijos dalyviais ir jai pavesti organizuoti drėgnųjų servetėlių ir (ar) oro balionėlių šiukšlių išrinkimo ir tvarkymo finansavimą ir vykdyti šio Įstatymo 3435 straipsnio 1 dalies 2, 3, 4 punktuose nustatytas pareigas ar Organizacijai sutartiniais pagrindais pavesti organizuoti drėgnųjų servetėlių ir (ar) oro balionėlių šiukšlių išrinkimo ir tvarkymo finansavimą ir vykdyti šio Įstatymo 3435 straipsnio 1 dalies 2, 3, 4 punktuose nustatytas pareigas netapdami Organizacijos dalyviais.
+2) suvartotų viešose vietose (viešuose paplūdimiuose, vandens telkiniuose ir jų pakrantėse, miškuose, parkuose, skveruose, aikštelėse, stotelėse, pakelėse ir panašiose vietose, kurias administruoja savivaldybė), netinkamai išmetama (kiek susidaro šiukšlių).
 
-2. Siekdama įvykdyti šio Įstatymo 3435 straipsnyje drėgnųjų servetėlių ir (ar) oro balionėlių gamintojams ir importuotojams nustatytas pareigas, Organizacija privalo kiekvienais kalendoriniais metais iki vasario 1 dienos sudaryti sutartis su visomis savivaldybėmis (arba savivaldybių įsteigtais juridiniais asmenimis, kuriems pavesta administruoti komunalinių atliekų tvarkymo sistemą) dėl drėgnųjų servetėlių ir (ar) oro balionėlių šiukšlių išrinkimo, vykdomo savivaldybės ar jos vardu, surinkimo, vežimo ir apdorojimo finansavimo. Aplinkos ministras tvirtina rekomendacijas dėl šių šiukšlių išrinkimo, surinkimo, vežimo ir apdorojimo finansavimo kriterijų ir tokio finansavimo sutarčių sudarymo pagrindinių sąlygų. Šiose sutartyse turi būti numatyta drėgnųjų servetėlių ir (ar) oro balionėlių šiukšlių išrinkimo, surinkimo, vežimo ir apdorojimo išlaidų finansavimo tvarka, sutarčių sudarymo, įsigaliojimo ir nutraukimo tvarka, savivaldybių ar jų vardu vykdomos šiukšlių išrinkimo veiklos sąlygos, paslaugų teikimo tvarka ir sąlygos, atsiskaitymo tvarka, šalių teisės, pareigos ir atsakomybė už įsipareigojimų nevykdymą, pretenzijų pateikimo, nagrinėjimo ir ginčų sprendimo tvarka, sutarties galiojimo terminas, jos keitimo ar nutraukimo sąlygos ir tvarka.
+Papildyta straipsnio dalimi:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
-3. Organizacija šio straipsnio 2 dalyje nurodytas išlaidas turi finansuoti proporcingai pagal tokių šiukšlių svorį bei proporcingai jos dalyvių ir jai organizuoti drėgnųjų servetėlių ir (ar) oro balionėlių šiukšlių išrinkimo ir tvarkymo finansavimą sutartiniais pagrindais pavedusių gamintojų ir importuotojų užimamai rinkos daliai, kuri Vyriausybės įgaliotos institucijos nustatyta tvarka apskaičiuojama pagal šių gamintojų ir importuotojų bei dalyvių deklaruotą ataskaitiniu laikotarpiu Lietuvos Respublikos rinkai pateiktų drėgnųjų servetėlių ir (ar) oro balionėlių kiekį.
+7. Šio straipsnio 6 dalyje nurodytus referencinius skaičius, apskaičiuojant drėgnųjų servetėlių ir (ar) oro balionėlių šiukšlių svorį, kuriuo remiantis nustatomas šio straipsnio 4 dalyje nurodytas finansavimas, aplinkos ministras nustato trejiems kalendoriniams metams ne vėliau kaip iki einamojo trejų kalendorinių metų laikotarpio pabaigos.
+Papildyta straipsnio dalimi:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
-4. Apskaičiuojant drėgnųjų servetėlių ir (ar) oro balionėlių šiukšlių svorį, kuriuo remiantis nustatomas šio straipsnio 2 dalyje nurodytas finansavimas, vadovaujamasi aplinkos ministro nustatytais referenciniais skaičiais, apibrėžiančiais, kiek drėgnųjų servetėlių ir (ar) oro balionėlių:
+3436 straipsnis. Neteko galios nuo 2025-12-31
+Straipsnio naikinimas:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
-1) suvartojama viešose vietose (viešuose paplūdimiuose, vandens telkiniuose ir jų pakrantėse, miškuose, parkuose, skveruose, aikštelėse, stotelėse, pakelėse ir pan.) iš visų Lietuvos Respublikos rinkai pateikiamų;
-
-2) jų, suvartotų viešose vietose (viešuose paplūdimiuose, vandens telkiniuose ir jų pakrantėse, miškuose, parkuose, skveruose, aikštelėse, stotelėse, pakelėse ir pan.), netinkamai išmetama (t. y. kiek yra šiukšlių).
-
-3437 straipsnis. Individualus drėgnųjų servetėlių ir (ar) oro balionėlių šiukšlių išrinkimo ir tvarkymo finansavimo organizavimas
-
-1. Vykdydami šio Įstatymo 3435 straipsnyje nustatytas pareigas, aplinkos ministro nustatyta tvarka užsiregistravę individualiai drėgnųjų servetėlių ir (ar) oro balionėlių šiukšlių išrinkimo ir tvarkymo finansavimą organizuojantys gamintojai ir (ar) importuotojai privalo kiekvienais kalendoriniais metais iki vasario 1 dienos sudaryti sutartis su visomis savivaldybėmis (arba savivaldybių įsteigtais juridiniais asmenimis, kuriems pavesta administruoti komunalinių atliekų tvarkymo sistemą) dėl drėgnųjų servetėlių ir (ar) oro balionėlių šiukšlių išrinkimo, vykdomo savivaldybės ar jos vardu, surinkimo, vežimo ir apdorojimo finansavimo. Aplinkos ministras tvirtina rekomendacijas dėl šių šiukšlių išrinkimo, surinkimo, vežimo ir apdorojimo finansavimo kriterijų ir tokio finansavimo sutarčių sudarymo pagrindinių sąlygų. Šiose sutartyse turi būti numatyta drėgnųjų servetėlių ir (ar) oro balionėlių šiukšlių išrinkimo, surinkimo, vežimo ir apdorojimo išlaidų finansavimo tvarka, sutarčių sudarymo, įsigaliojimo ir nutraukimo tvarka, savivaldybių ar jų vardu vykdomos šiukšlių išrinkimo veiklos sąlygos, paslaugų teikimo tvarka ir sąlygos, atsiskaitymo tvarka, šalių teisės, pareigos ir atsakomybė už įsipareigojimų nevykdymą, pretenzijų pateikimo, nagrinėjimo ir ginčų sprendimo tvarka, sutarties galiojimo terminas, jos keitimo ar nutraukimo sąlygos ir tvarka.
-
-2. Individualiai drėgnųjų servetėlių ir (ar) oro balionėlių šiukšlių išrinkimo ir tvarkymo finansavimą organizuojantys gamintojai ir (ar) importuotojai šio straipsnio 1 dalyje nurodytas išlaidas turi finansuoti proporcingai pagal tokių šiukšlių svorį bei proporcingai jo užimamai rinkos daliai, kuri Vyriausybės įgaliotos institucijos nustatyta tvarka apskaičiuojama pagal gamintojo ir (ar) importuotojo deklaruotą ataskaitiniu laikotarpiu Lietuvos Respublikos rinkai pateiktų drėgnųjų servetėlių ir (ar) oro balionėlių kiekį.
-
-3. Apskaičiuojant drėgnųjų servetėlių ir (ar) oro balionėlių šiukšlių svorį, kuriuo remiantis nustatomas šio straipsnio 1 dalyje nurodytas finansavimas, vadovaujamasi aplinkos ministro nustatytais referenciniais skaičiais, apibrėžiančiais, kiek drėgnųjų servetėlių ir (ar) oro balionėlių:
-
-1) suvartojama viešose vietose (viešuose paplūdimiuose, vandens telkiniuose ir jų pakrantėse, miškuose, parkuose, skveruose, aikštelėse, stotelėse, pakelėse ir pan.) iš visų Lietuvos Respublikos rinkai pateikiamų;
-
-2) jų, suvartotų viešose vietose (viešuose paplūdimiuose, vandens telkiniuose ir jų pakrantėse, miškuose, parkuose, skveruose, aikštelėse, stotelėse, pakelėse ir pan.), netinkamai išmetama (t. y. kiek yra šiukšlių).
+3437 straipsnis. Neteko galios nuo 2025-12-31
+Straipsnio naikinimas:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
 3438 straipsnis. Žvejybos įrankių, kurių sudėtyje yra plastiko, atliekų tvarkymo sistemos dalyvių teisės ir pareigos
 
