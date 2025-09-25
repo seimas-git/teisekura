@@ -111,7 +111,9 @@ TAR pastaba. 4 straipsnio 2 punkto nuostatos taikomos apskaičiuojant ir deklaru
 Papildyta straipsnio punktu:
 [Nr. XIV-876](../../pakeitimai/2022/XIV-876.md), 2021-12-23, paskelbta TAR 2022-01-06, i. k. 2022-00168
 
-3) Lietuvos Respublikos vidaus rinkai tiekti gaminiai, nurodyti šio įstatymo 3 priede, kurie buvo tiekti Lietuvos Respublikos vidaus rinkai kaip atskiri gaminiai, neįeinantys į kito gaminio sudėtį;
+3) Lietuvos Respublikos vidaus rinkai tiekti gaminiai (išskyrus padangas), nurodyti šio įstatymo 3 priede, kurie buvo tiekti Lietuvos Respublikos vidaus rinkai kaip atskiri gaminiai, neįeinantys į kito gaminio sudėtį;
+Straipsnio punkto pakeitimai:
+[Nr. XV-446](../../pakeitimai/2025/XV-446.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16799
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-876](../../pakeitimai/2022/XIV-876.md), 2021-12-23, paskelbta TAR 2022-01-06, i. k. 2022-00168
 
@@ -134,6 +136,10 @@ Straipsnio punkto numeracijos pakeitimas:
 8) žemės ūkio veiklai naudojami ne keliais judantys mechanizmai, registruojami pirmą kartą Lietuvoje ar keičiantis žemės ūkio veiklai naudojamo ne keliais judančio mechanizmo valdytojui Traktorių, savaeigių ir žemės ūkio mašinų bei jų priekabų registre (toliau – Registras).
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-876](../../pakeitimai/2022/XIV-876.md), 2021-12-23, paskelbta TAR 2022-01-06, i. k. 2022-00168
+
+9) Lietuvos Respublikos vidaus rinkai tiektos padangos, nurodytos šio įstatymo 3 priede, kaip atskiri gaminiai, neįeinantys į kito gaminio sudėtį, ir kaip gaminiai, įeinantys į kito gaminio, išskyrus Atliekų tvarkymo įstatymo 2 straipsnio 65 dalyje nurodytas transporto priemones, sudėtį.
+Papildyta straipsnio punktu:
+[Nr. XV-446](../../pakeitimai/2025/XV-446.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16799
 
 5 straipsnis. Mokesčio mokėtojai
 
@@ -256,11 +262,20 @@ Straipsnio dalies numeracijos pakeitimas:
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-876](../../pakeitimai/2022/XIV-876.md), 2021-12-23, paskelbta TAR 2022-01-06, i. k. 2022-00168
 
-9. Mokesčio už aplinkos teršimą tarifai indeksuojami kiekvienais metais, pasibaigus mokestiniam laikotarpiui, taikant indeksavimo koeficientą, kuris nustatomas Valstybės duomenų agentūros apskaičiuotą ir Oficialiosios statistikos portale paskelbtą mokestinių metų vartotojų kainų indeksą dalijant iš šimto. Mokestinių metų vartotojų kainų indeksas nustatomas kiekvienų mokestinių metų gruodžio mėnesio kainas palyginus su 2018 metų gruodžio mėnesio kainomis.
+9. Mokesčio už aplinkos teršimą tarifai indeksuojami taikant indeksavimo koeficientą, kuris nustatomas Valstybės duomenų agentūros apskaičiuotą ir Oficialiosios statistikos portale paskelbtą atitinkamų metų vartotojų kainų indeksą dalijant iš šimto. Jeigu apskaičiuoto vartotojų kainų indekso reikšmė yra mažesnė už 100, mokesčio už aplinkos teršimą tarifai indeksuojami taikant indeksavimo koeficientą, lygų 1.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1708](../../pakeitimai/2022/XIV-876.md), 2022-12-20, paskelbta TAR 2022-12-30, i. k. 2022-27556
+[Nr. XV-446](../../pakeitimai/2025/XV-446.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16799
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-876](../../pakeitimai/2022/XIV-876.md), 2021-12-23, paskelbta TAR 2022-01-06, i. k. 2022-00168
+
+10. Mokestinių metų vartotojų kainų indeksas mokesčio už aplinkos teršimą tarifams, išskyrus nurodytus šio įstatymo 8 priede, nustatomas atitinkamų mokestinių metų gruodžio mėnesio kainas palyginus su 2018 metų gruodžio mėnesio kainomis
+Papildyta straipsnio dalimi:
+[Nr. XV-446](../../pakeitimai/2025/XV-446.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16799
+
+11. Mokestinių metų vartotojų kainų indeksas šio įstatymo 8 priede nurodytiems mokesčio už aplinkos teršimą tarifams nustatomas prieš atitinkamus mokestinius metus einančių metų liepos mėnesio kainas palyginus su 2018 metų liepos mėnesio kainomis.
+Papildyta straipsnio dalimi:
+[Nr. XV-446](../../pakeitimai/2025/XV-446.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16799
 
 8 straipsnis. Mokestinis laikotarpis
 
@@ -398,9 +413,22 @@ Straipsnio punkto numeracijos pakeitimas:
 
 2) 70 procentų įskaitoma į savivaldybės, kurios teritorijoje yra stacionarusis taršos objektas (įrenginys), o teršiant iš mobiliojo taršos šaltinio – į savivaldybės, kurios teritorijoje registruotas mokesčio mokėtojas, eksploatuojantis (naudojantis) mobilųjį taršos šaltinį, biudžetą. Šios lėšos naudojamos pagal tikslinę paskirtį Savivaldybių aplinkos apsaugos rėmimo specialiojoje programoje numatytoms priemonėms finansuoti.
 
-2. Mokestis už aplinkos teršimą gaminių ir (ar) pakuočių atliekomis ir mokestis už aplinkos teršimą sąvartyne šalinamomis atliekomis mokamas į valstybės biudžetą.
+2. Mokestis už aplinkos teršimą gaminių ir (ar) pakuočių atliekomis mokamas į valstybės biudžetą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-446](../../pakeitimai/2025/XV-446.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16799
 
-3. Mokestis už aplinkos teršimą, kai jis taikomas už nuslėptą taršą, mokamas arba išieškomas iš pažeidėjo į valstybės biudžetą.
+3. Mokestis už aplinkos teršimą sąvartyne šalinamomis atliekomis mokamas taip:
+
+1) 70 procentų įskaitoma į valstybės biudžetą;
+
+2) 30 procentų įskaitoma į savivaldybės, kurios teritorijoje yra sąvartynas, biudžetą. Šios lėšos naudojamos pagal tikslinę paskirtį Savivaldybių aplinkos apsaugos rėmimo specialiojoje programoje numatytoms priemonėms finansuoti.
+
+Papildyta straipsnio dalimi:
+[Nr. XV-446](../../pakeitimai/2025/XV-446.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16799
+
+4. Mokestis už aplinkos teršimą, kai jis taikomas už nuslėptą taršą, mokamas arba išieškomas iš pažeidėjo į valstybės biudžetą.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-446](../../pakeitimai/2025/XV-446.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16799
 
 Straipsnio pakeitimai:
 [Nr. XIV-1708](../../pakeitimai/2022/XIV-876.md), 2022-12-20, paskelbta TAR 2022-12-30, i. k. 2022-27556
@@ -667,14 +695,14 @@ TERŠALAI, IŠMETAMI Į VANDENS TELKINIUS, ŽEMĖS PAVIRŠIŲ IR JOS GELMES
 
 *Išskyrus kietąsias daleles, susidarančias deginant kietąjį, skystąjį arba dujinį kurą ar atliekas, ir asbesto turinčias kietąsias daleles
 
-Lietuvos Respublikos
+„Lietuvos Respublikos
 mokesčio už aplinkos teršimą įstatymo
 3 priedas
 
 GAMINIŲ SĄRAŠAS IR MOKESČIO UŽ APLINKOS TERŠIMĄ TARIFAI
 
  Gaminys
- Kodas*
+ Kodas
  Tarifas, Eur/t
 
  naujos
@@ -682,16 +710,16 @@ GAMINIŲ SĄRAŠAS IR MOKESČIO UŽ APLINKOS TERŠIMĄ TARIFAI
  naudotos
 
  1. Motociklų ir lengvųjų automobilių padangos
- 4011 10, 4011 40
- 4012 11, ex 4012 19
- ex 4012 20
- 300
+ 4011 10 00, 4011 40 00
+ 4012 11 00, ex 4012 19 00
+ ex 4012 20 00
+ 536
 
- 2. Autobusų, krovininių automobilių, žemės ūkio, miško ūkio, orlaivių, statybos ir pramonės paskirties transporto priemonių padangos ir kitos padangos, sveriančios daugiau kaip 3 kg
- 4011 20, 4011 30, 4011 70, 4011 80, ex 4011 90
- 4012 12, 4012 13, ex 4012 19
- ex 4012 20
- 600
+ 2. Autobusų, krovininių automobilių, žemės ūkio, miško ūkio, orlaivių, statybos, pramonės paskirties transporto priemonių padangos ir kitos padangos, sveriančios daugiau kaip 3 kg
+ ex 4011 20, ex 4011 30 00, ex 4011 70 00, ex 4011 80 00, ex 4011 90 00
+ ex 4012 12 00, ex 4012 13 00, ex 4012 19 00
+ ex 4012 20 00
+ 536
 
  4012 90 20
 
@@ -699,24 +727,28 @@ GAMINIŲ SĄRAŠAS IR MOKESČIO UŽ APLINKOS TERŠIMĄ TARIFAI
  8507
  222
 
- 4. Galvaniniai elementai (baterijos)
+ 4. Baterijos (galvaniniai elementai)
  8506
  4 469
 
  5. Vidaus degimo variklių degalų arba tepalų filtrai, jų dalys ir komponentai
- 8421 23, ex 8421 99 90
+ 8421 23 00, ex 8421 99 90
  714
 
  6. Vidaus degimo variklių įsiurbiamo oro filtrai, jų dalys ir komponentai
- 8421 31, ex 8421 99 90
+ 8421 31 00, ex 8421 99 90
  714
 
  7. Autotransporto priemonių amortizatoriai
  ex 8708 80
  535
 
-*Prekių kodai pateikti pagal Kombinuotąją nomenklatūrą, patvirtintą 2016 m. spalio 6 d. Komisijos įgyvendinimo reglamentu (ES) 2016/1821, kuriuo iš dalies keičiamas Tarybos reglamento (EEB) Nr. 2658/87 dėl tarifų ir statistinės nomenklatūros bei dėl Bendrojo muitų tarifo I priedas, su paskutiniais pakeitimais, padarytais 2017 m. spalio 12 d. Komisijos įgyvendinimo reglamentu (ES) 2017/1925, kuriuo iš dalies keičiamas Tarybos reglamento (EEB) Nr. 2658/87 dėl tarifų ir statistinės nomenklatūros bei dėl Bendrojo muitų tarifo I priedas.
-Pastaba. Prie kodo nurodomas raidžių junginys ex reiškia, kad apmokestinami tik tie atitinkamam Kombinuotosios nomenklatūros kodui priskiriami gaminiai, kurie atitinka lentelės pirmoje skiltyje pateiktų atitinkamų gaminių aprašymą
+Pastaba. Prekių kodai pateikti pagal Kombinuotąją nomenklatūrą, patvirtintą 1987 m. liepos 23 d. Tarybos reglamentu (EEB) Nr. 2658/87 dėl tarifų ir statistinės nomenklatūros bei dėl Bendrojo muitų tarifo su visais pakeitimais. Prie kodo nurodomas raidžių junginys ex reiškia, kad apmokestinami tik atitinkamam Kombinuotosios nomenklatūros kodui priskiriami gaminiai, atitinkantys lentelės pirmoje skiltyje pateiktų atitinkamų gaminių aprašymą.
+
+––––––––––––––––––“.
+
+Priedo pakeitimai:
+[Nr. XV-446](../../pakeitimai/2025/XV-446.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16799
 
 Lietuvos Respublikos
 mokesčio už aplinkos teršimą įstatymo
