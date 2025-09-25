@@ -912,7 +912,9 @@ Straipsnio pakeitimai:
 
 7 straipsnis. Atliekų apskaita ir ataskaitų teikimo tvarka
 
-1. Atliekų apskaitą tvarko ir ataskaitas apie atliekų susidarymą ir tvarkymą, naudodamiesi Vieninga gaminių, pakuočių ir atliekų apskaitos informacine sistema, aplinkos ministro įgaliotai institucijai Vyriausybės ar jos įgaliota institucijos nustatyta tvarka teikia:
+1. Tvarko atliekų apskaitą ir teikia ataskaitas apie atliekų susidarymą ir tvarkymą per Vieningą gaminių, pakuočių ir atliekų apskaitos informacinę sistemą aplinkos ministro įgaliotai institucijai aplinkos ministro įgaliotų institucijų nustatyta tvarka:
+Straipsnio dalies pakeitimai:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
 1) atliekas surenkančios, vežančios ar apdorojančios įmonės, prekiautojai atliekomis ir tarpininkai;
 
@@ -3255,7 +3257,7 @@ Straipsnio numeracijos pakeitimas:
 
 7) tą eksportuotą gaminių ir (ar) pakuočių atliekų kiekį, apie kurio išvežimą neinformuota ir (ar) nepateiktas iš gavėjo gautas dokumentas, patvirtinantis išvežtų gaminių ir (ar) pakuočių atliekų panaudojimą, teisės aktų nustatyta tvarka ir terminais;
 
-8) gaminių ir (ar) pakuočių atliekų kiekį, kurio gavimą ir sutvarkymą pagal atliekų tvarkymą reglamentuojančių teisės aktų reikalavimus patvirtinantys dokumentai nepateikti aplinkos apsaugos valstybinę kontrolę atliekančiai institucijai.
+8) gaminių ir (ar) pakuočių atliekų kiekį, kurio gavimą ir sutvarkymą pagal atliekų tvarkymą reglamentuojančių teisės aktų reikalavimus patvirtinantys dokumentai nepateikti aplinkos apsaugos valstybinę kontrolę atliekančiai institucijai;
 Papildyta straipsnio punktu:
 [Nr. XIII-2246](../../pakeitimai/2019/XIII-2246.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10380
 
