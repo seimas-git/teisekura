@@ -389,6 +389,10 @@ BENDROSIOS KONCESIJŲ SUTEIKIMO TAISYKLĖS
 
 5. Suteikiančioji institucija užtikrina, kad, atliekant koncesijos suteikimo procedūras, nustatant laimėtoją ir vykdant koncesijos sutartį, būtų laikomasi lygiateisiškumo, nediskriminavimo, abipusio pripažinimo, proporcingumo, skaidrumo, efektyvumo principų.
 
+51. Suteikiančioji institucija turi siekti, kad vykdant koncesijos sutartis būtų daromas kuo mažesnis neigiamas poveikis aplinkai. Siekdama šio tikslo, Vyriausybė ar jos įgaliota institucija nustato suteikiančiosioms institucijoms keliamus rodiklius ir (ar) jų koncesijose taikytinus reikalavimus, taip pat jų taikymo tvarką.
+Papildyta straipsnio dalimi:
+[Nr. XV-244](../../pakeitimai/2025/XV-244.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11013
+
 6. Koncesijos suteikimo procedūra negali būti vykdoma taip, kad tam tikriems ekonominės veiklos vykdytojams arba tam tikriems darbams, prekėms ar paslaugoms būtų sudaromos palankesnės arba nepalankesnės sąlygos.
 
 7. Vykdydami koncesijos sutartis, koncesininkai ir jų subrangovai ar subtiekėjai (toliau – subrangovai) turi laikytis aplinkos apsaugos, socialinės ir darbo teisės įsipareigojimų, nustatytų Europos Sąjungos, nacionalinėje teisėje, kolektyvinėse sutartyse ir šio įstatymo 5 priede nurodytose tarptautinėse socialinėse ir aplinkos apsaugos konvencijose.
@@ -889,7 +893,13 @@ Straipsnio punkto pakeitimai:
 
 25) informacija apie atidėjimo termino taikymą, ginčų nagrinėjimo tvarką;
 
-26) kita Viešųjų pirkimų tarnybos nustatyta informacija.
+26) energijos vartojimo efektyvumo ir aplinkos apsaugos reikalavimai, jeigu taikytini;
+Papildyta straipsnio punktu:
+[Nr. XV-244](../../pakeitimai/2025/XV-244.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11013
+
+27) kita Viešųjų pirkimų tarnybos nustatyta informacija.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XV-244](../../pakeitimai/2025/XV-244.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11013
 
 3. Koncesijos dokumentų sudedamoji dalis yra koncesijos skelbimas. Suteikiančioji institucija skelbimuose esamos informacijos vėliau papildomai gali neteikti.
 
@@ -2229,11 +2239,18 @@ koncesijų įstatymo
 
 ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
-1. 2014 m. vasario 26 d. Europos Parlamento ir Tarybos direktyva 2014/23/ES dėl koncesijos sutarčių suteikimo (OL 2014 L 94, p. 1).
+1. 2014 m. vasario 26 d. Europos Parlamento ir Tarybos direktyva 2014/23/ES dėl koncesijos sutarčių suteikimo su paskutiniais pakeitimais, padarytais 2023 m. lapkričio 15 d. Komisijos deleguotuoju reglamentu (ES) 2023/2497.
 
-2. 2014 m. balandžio 16 d. Europos Parlamento ir Tarybos direktyva 2014/55/ES dėl elektroninių sąskaitų faktūrų naudojimo viešuosiuose pirkimuose (OL 2014 L 133, p. 1).
-Papildyta punktu:
-[Nr. XIII-2160](../../pakeitimai/2019/XIII-2160.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09413
+2. 2014 m. balandžio 16 d. Europos Parlamento ir Tarybos direktyva 2014/55/ES dėl elektroninių sąskaitų faktūrų naudojimo viešuosiuose pirkimuose.
+
+3. 2022 m. lapkričio 23 d. Europos Parlamento ir Tarybos direktyva (ES) 2022/2381 dėl biržinių bendrovių direktorių pareigas einančių asmenų lyčių pusiausvyros gerinimo ir susijusių priemonių.
+
+4. 2023 m. rugsėjo 13 d. Europos Parlamento ir Tarybos direktyva (ES) 2023/1791 dėl energijos vartojimo efektyvumo, kuria iš dalies keičiamas Reglamentas (ES) 2023/955.
+
+_______________
+
+Priedo pakeitimai:
+[Nr. XV-244](../../pakeitimai/2025/XV-244.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11013
 
 Pakeitimai:
 
@@ -2316,3 +2333,8 @@ Lietuvos Respublikos koncesijų įstatymo Nr. I-1510 58, 62 ir 65 straipsnių pa
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-3042](../../pakeitimai/2024/XIV-3042.md), 2024-10-17, paskelbta TAR 2024-10-24, i. k. 2024-18466
 Lietuvos Respublikos koncesijų įstatymo Nr. I-1510 5, 14, 16, 26, 31, 60, 65, 66 straipsnių ir 5 priedo pakeitimo įstatymas
+
+17.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-244](../../pakeitimai/2025/XV-244.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11013
+Lietuvos Respublikos koncesijų įstatymo Nr. I-1510 14, 31 straipsnių ir 7 priedo pakeitimo įstatymas
