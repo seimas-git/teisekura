@@ -372,7 +372,9 @@ Elektros energetikos sektoriaus veiklos valstybinis valdymas, reguliavimas, prie
 
 1) elektros energijos tiekimo ir elektros energetikos sistemos darbo saugumo ir patikimumo;
 
-2) elektros energijos vartojimo efektyvumo didinimo;
+2) elektros energijos vartojimo efektyvumo didinimo pirmumo;
+Straipsnio punkto pakeitimai:
+[Nr. XV-239](../../pakeitimai/2020/XIII-2900.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11007
 
 3) neigiamo elektros energetikos sektoriaus poveikio aplinkai mažinimo ir darnios elektros energetikos sektoriaus plėtros, įgyvendinant valstybės aplinkos apsaugos, ekonominės ir socialinės politikos tikslus;
 
@@ -2332,7 +2334,9 @@ Straipsnio dalies pakeitimai:
 
 3) visų investicinių projektų planuojami įgyvendinimo terminai;
 
-4) investiciniuose projektuose pateikiamos galimos paklausos mažinimo, diegiant ar skatinant diegti energijos vartojimo efektyvumo didinimo priemones perdavimo tinkluose, alternatyvos, siekiant įgyvendinti Lietuvos Respublikos energijos vartojimo efektyvumo didinimo įstatyme nurodytą energijos vartojimo efektyvumo didinimo pirmumo principą.
+4) investiciniuose projektuose pateikiamos galimos paklausos mažinimo diegiant ar skatinant diegti energijos vartojimo efektyvumo didinimo priemones perdavimo tinkluose alternatyvos, siekiant įgyvendinti energijos vartojimo efektyvumo didinimo pirmumo principą Lietuvos Respublikos energijos vartojimo efektyvumo didinimo įstatymo 4 straipsnyje nustatyta tvarka;
+Straipsnio punkto pakeitimai:
+[Nr. XV-239](../../pakeitimai/2020/XIII-2900.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11007
 
 5) stebėjimo duomenų pagrindu kiekybiškai įvertintas bendras perdavimo sistemos operatoriaus perdavimo tinklų elektros energijos nuostolių dydis, perdavimo tinklų optimizavimo ir efektyvumo didinimo priemonės, kurias įmanoma techniškai ir finansiškai įgyvendinti, ir mažinant perdavimo tinklų elektros energijos nuostolius numatomas sutaupyti energijos kiekis.
 Papildyta straipsnio punktu:
@@ -2344,13 +2348,17 @@ Straipsnio dalies pakeitimai:
 
 4. Taryba dėl perdavimo sistemos operatoriaus pateikto 10 metų perdavimo tinklų plėtros plano vykdo skaidrias ir viešas konsultacijas su visais suinteresuotais tinklų naudotojais. Taryba savo interneto svetainėje skelbia konsultacijų rezultatus, visų pirma galimą investicijų į tinklų plėtrą poreikį.
 
-5. Taryba įvertina, ar perdavimo sistemos operatoriaus pateiktame 10 metų perdavimo tinklų plėtros plane atsižvelgta į visus investicijų poreikius, kurie buvo nustatyti konsultacijų metu, ir ar planas neprieštarauja Europos Sąjungos tinklo plėtros planui ir Nacionaliniam energetikos ir klimato srities veiksmų planui. Taryba 10 metų perdavimo tinklų plėtros planą derina pagal jos nustatytus šio plano vertinimo principus ir kriterijus Tarybos nustatyta tvarka. Taryba turi teisę konsultuotis su Energetikos reguliavimo institucijų bendradarbiavimo agentūra dėl šio plano suderinamumo su Europos Sąjungos tinklo plėtros planu.
+5. Taryba įvertina, ar perdavimo sistemos operatoriaus pateiktame 10 metų perdavimo tinklų plėtros plane atsižvelgta į visus investicijų poreikius, kurie buvo nustatyti konsultacijų metu, ar planas neprieštarauja Europos Sąjungos tinklo plėtros planui ir Nacionaliniam energetikos ir klimato srities veiksmų planui, ar pagal perdavimo sistemos operatoriaus ir (ar) asociacijų, kurių narys jis yra, nustatytą kaštų ir naudos analizės atlikimo tvarką kaštų ir naudos analizėje įvertinamos alternatyvos ir atsižvelgiama į platesnę energijos vartojimo efektyvumo sprendimų naudą, paklausos lankstumą ir prie klimato kaitos švelninimo prisidedančias investicijas į turtą. Taryba 10 metų perdavimo tinklų plėtros planą derina pagal jos nustatytus šio plano vertinimo principus ir kriterijus Tarybos nustatyta tvarka. Taryba turi teisę konsultuotis su Energetikos reguliavimo institucijų bendradarbiavimo agentūra dėl šio plano suderinamumo su Europos Sąjungos tinklo plėtros planu.
+Straipsnio dalies pakeitimai:
+[Nr. XV-239](../../pakeitimai/2020/XIII-2900.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11007
 
 51. Perdavimo sistemos operatorius privalo vykdyti 10 metų perdavimo tinklų plėtros plane numatytas priemones, įskaitant perdavimo tinklų optimizavimo ir perdavimo tinklų efektyvumo didinimo priemones.
 Papildyta straipsnio dalimi:
 [Nr. XIV-627](../../pakeitimai/2020/XIII-2900.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24219
 
-6. Taryba vykdo 10 metų perdavimo tinklų plėtros plano įgyvendinimo stebėseną ir atlieka jo vertinimą. Taryba, nustačiusi 10 metų perdavimo tinklų plėtros plano neatitiktį šiame straipsnyje nustatytiems reikalavimams, teikia perdavimo sistemos operatoriui rekomendacijas dėl šio tinklų plėtros plano koregavimo ar keitimo ir nurodo protingą terminą šiems veiksmams atlikti. Perdavimo sistemos operatorius, nepateikęs 10 metų perdavimo tinklų plėtros plano šio straipsnio 1 dalyje nustatytais terminais arba pateikęs jį nesilaikydamas šiame straipsnyje nustatytų reikalavimų ir nepašalinęs nustatytų pažeidimų per Tarybos nurodytą terminą, laikomas pažeidusiu reguliuojamosios energetikos veiklos sąlygas.
+6. Taryba vykdo 10 metų perdavimo tinklų plėtros plano įgyvendinimo stebėseną ir atlieka jo vertinimą, įskaitant vertinimą, kaip perdavimo sistemos operatorius taiko energijos vartojimo efektyvumo didinimo pirmumo principą Energijos vartojimo efektyvumo didinimo įstatymo 4 straipsnyje nustatyta tvarka. Taryba, nustačiusi, kad 10 metų perdavimo tinklų plėtros planas neatitinka šiame straipsnyje nustatytų reikalavimų, teikia perdavimo sistemos operatoriui rekomendacijas dėl šio tinklų plėtros plano koregavimo ar keitimo ir nurodo protingą terminą šiems veiksmams atlikti. Perdavimo sistemos operatorius, nepateikęs 10 metų perdavimo tinklų plėtros plano per šio straipsnio 1 dalyje nustatytus terminus arba pateikęs jį nesilaikydamas šiame straipsnyje nustatytų reikalavimų ir nepašalinęs nustatytų pažeidimų per Tarybos nurodytą terminą, laikomas pažeidusiu reguliuojamosios energetikos veiklos sąlygas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-239](../../pakeitimai/2020/XIII-2900.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11007
 
 7. Tuo atveju, kai perdavimo sistemos operatorius neatlieka investicijų, kurios pagal 10 metų perdavimo tinklų plėtros planą turėjo būti padarytos per ateinančius 3 metus, Taryba imasi bent vienos iš šių priemonių tam, kad atitinkamos investicijos būtų atliktos, jeigu jos yra reikalingos atsižvelgiant į naujausią 10 metų perdavimo tinklų plėtros planą:
 
@@ -2534,7 +2542,9 @@ Papildyta straipsnio dalimi:
 
 3. Skirstomųjų tinklų operatorius, atlikdamas elektros energijos srautų skirstomuosiuose tinkluose dispečerinį valdymą ir atsižvelgdamas į skirstymo sistemos darbo saugumo reikalavimus, remdamasis skaidriais ir nediskriminaciniais kriterijais, pirmumo teise užtikrina elektros energijos priėmimą ir persiuntimą skirstomaisiais tinklais bei elektros energijos, įskaitant dėl neigiamo vartotojo paklausos pokyčio susidariusį elektros energijos kiekį, perskirstymą skirstomuosiuose tinkluose mutatis mutandis, vadovaudamasis šio įstatymo 31 straipsnio 3–9 dalyse nustatytais reikalavimais.
 
-4. Vykdydamas savo veiklą ir atlikdamas jam pavestas funkcijas, skirstomųjų tinklų operatorius tvarko elektros energijos suvartojimo, gamybos ir kitus išmaniosiose apskaitos sistemose fiksuojamus asmens duomenis, vadovaudamasis 2016 m. balandžio 27 d. Europos Parlamento ir Tarybos reglamente (ES) 2016/679 dėl fizinių asmenų apsaugos tvarkant asmens duomenis ir dėl laisvo tokių duomenų judėjimo ir kuriuo panaikinama Direktyva 95/46/EB (Bendrasis duomenų apsaugos reglamentas), kituose asmens duomenų apsaugos sritį reguliuojančiuose Europos Sąjungos ir nacionaliniuose teisės aktuose nustatytais reikalavimais. Nuostatos dėl asmens duomenų tvarkymo ir privatumo užtikrinimo įtvirtinamos Elektros energijos tiekimo ir naudojimo taisyklėse.
+4. Vykdydamas savo veiklą ir atlikdamas jam pavestas funkcijas, skirstomųjų tinklų operatorius tvarko elektros energijos suvartojimo, gamybos ir kitus išmaniosiose apskaitos sistemose fiksuojamus asmens duomenis, vadovaudamasis 2016 m. balandžio 27 d. Europos Parlamento ir Tarybos reglamente (ES) 2016/679 dėl fizinių asmenų apsaugos tvarkant asmens duomenis ir dėl laisvo tokių duomenų judėjimo ir kuriuo panaikinama Direktyva 95/46/EB (Bendrajame duomenų apsaugos reglamente) (toliau – Bendrasis duomenų apsaugos reglamentas), kituose asmens duomenų apsaugos sritį reguliuojančiuose Europos Sąjungos ir nacionaliniuose teisės aktuose nustatytais reikalavimais. Nuostatos dėl asmens duomenų tvarkymo ir privatumo užtikrinimo įtvirtinamos Elektros energijos tiekimo ir naudojimo taisyklėse.
+Straipsnio dalies pakeitimai:
+[Nr. XV-239](../../pakeitimai/2020/XIII-2900.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11007
 
 Straipsnio pakeitimai:
 [Nr. XII-2704](../../pakeitimai/2016/XII-2704.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26485
@@ -2542,17 +2552,20 @@ Straipsnio pakeitimai:
 
 391 straipsnis. Skirstomųjų tinklų plėtros planavimas
 
-1. Skirstomųjų tinklų plėtra ir jai skirtos investicijos grindžiamos tinklo plėtros planu. Skirstomųjų tinklų operatorius, aptarnaujantis daugiau kaip 100 000 vartotojų, kas 2 metus rengia 10 metų skirstomųjų tinklų plėtros, atnaujinimo, modernizavimo ir investicijų planą, grindžiamą jo veiklos licencijoje nurodytoje teritorijoje esama ir numatoma elektros energijos pasiūla ir paklausa (planuojamais naujai prijungti gamybos pajėgumais ir vartotojų skaičiumi, įskaitant elektromobilių įkrovimo prieigas) bei perdavimo sistemos operatoriaus pagrįstomis prielaidomis apie elektros energijos gamybos, tiekimo, vartojimo ir tarpsisteminių elektros energijos srautų tendencijas, elektros tinklo patikimumu, leistinu įrangos tarnavimo amžiumi, taip pat Nacionaliniame pažangos plane ir kituose strateginio lygmens planavimo dokumentuose nustatytais energetikos politikos strateginiais tikslais ir (ar) pažangos uždaviniais ir (ar) Nacionaliniame energetikos ir klimato srities veiksmų plane numatytomis įgyvendinimo priemonėmis, įskaitant išmaniųjų energijos tinklų ir išmaniųjų apskaitos sistemų plėtros tikslus ir (ar) uždavinius, elektros energetikos sektoriaus veiklos reguliavimo bendraisiais principais, taip pat tinklo optimizavimo galimybėmis, grindžiamomis energijos vartojimo efektyvumo didinimu, siekiant įgyvendinti Energijos vartojimo efektyvumo didinimo įstatyme nurodytą energijos vartojimo efektyvumo didinimo pirmumo principą, reikiamomis vidutinės trukmės ir (ar) ilgalaikėmis lankstumo paslaugomis. Skirstomųjų tinklų operatoriaus licencijoje nurodyta teritorija planavimo tikslais skirstoma į atskiras planavimo teritorijas pagal skirstomųjų tinklų operatoriaus analitiškai įvertinamą skirstomojo tinklo savybių vienarūšiškumą, taip pat atsižvelgiant į Lietuvos Respublikos teritorijos bendrojo plano koncepcijoje numatytas erdvinio vystymo kryptis ir teritorijų naudojimo funkcinius prioritetus.
+1. Skirstomųjų tinklų plėtra ir jai skirtos investicijos grindžiamos tinklo plėtros planu. Skirstomųjų tinklų operatorius, aptarnaujantis daugiau kaip 100 000 vartotojų, kas 2 metus rengia 10 metų skirstomųjų tinklų plėtros, atnaujinimo, modernizavimo ir investicijų planą, grindžiamą jo veiklos licencijoje nurodytoje teritorijoje esama ir numatoma elektros energijos pasiūla ir paklausa (planuojamais naujai prijungti gamybos pajėgumais ir vartotojų skaičiumi, įskaitant elektromobilių įkrovimo prieigas) bei perdavimo sistemos operatoriaus pagrįstomis prielaidomis apie elektros energijos gamybos, tiekimo, vartojimo ir tarpsisteminių elektros energijos srautų tendencijas, elektros tinklo patikimumu, leistinu įrangos tarnavimo amžiumi, taip pat Nacionaliniame pažangos plane ir kituose strateginio lygmens planavimo dokumentuose nustatytais energetikos politikos strateginiais tikslais ir (ar) pažangos uždaviniais ir (ar) Nacionaliniame energetikos ir klimato srities veiksmų plane numatytomis įgyvendinimo priemonėmis, įskaitant išmaniųjų energijos tinklų ir išmaniųjų apskaitos sistemų plėtros tikslus ir (ar) uždavinius, elektros energetikos sektoriaus veiklos reguliavimo bendraisiais principais, taip pat tinklo optimizavimo galimybėmis, grindžiamomis energijos vartojimo efektyvumo didinimu, siekiant įgyvendinti Energijos vartojimo efektyvumo didinimo įstatyme nurodytą energijos vartojimo efektyvumo didinimo pirmumo principą, reikiamomis vidutinės trukmės ir (ar) ilgalaikėmis lankstumo paslaugomis. Taip pat skirstomųjų tinklų operatorius 10 metų skirstomųjų tinklų plėtros, atnaujinimo, modernizavimo ir investicijų plane stebėjimo duomenų pagrindu kiekybiškai įvertina bendrą skirstomųjų tinklų operatoriaus skirstomųjų tinklų elektros energijos nuostolių dydį, nurodo skirstomųjų tinklų optimizavimo ir efektyvumo didinimo priemones, kurias įmanoma techniškai ir finansiškai įgyvendinti, ir mažinant skirstomųjų tinklų elektros energijos nuostolius numatomą sutaupyti energijos kiekį. Skirstomųjų tinklų operatoriaus licencijoje nurodyta teritorija planavimo tikslais skirstoma į atskiras planavimo teritorijas pagal skirstomųjų tinklų operatoriaus analitiškai įvertinamą skirstomojo tinklo savybių vienarūšiškumą, taip pat atsižvelgiant į Lietuvos Respublikos teritorijos bendrojo plano koncepcijoje numatytas erdvinio vystymo kryptis ir teritorijų naudojimo funkcinius prioritetus.
 
 2. Rengdamas 10 metų skirstomųjų tinklų plėtros, atnaujinimo, modernizavimo ir investicijų planą, skirstomųjų tinklų operatorius vykdo skaidrias ir viešas konsultacijas su perdavimo sistemos operatoriumi, taip pat su kitais suinteresuotais asmenimis. 10 metų skirstomųjų tinklų plėtros, atnaujinimo, modernizavimo ir investicijų planas ir konsultacijų proceso rezultatai ne vėliau kaip iki šio plano rengimo metų gruodžio 1 dienos pateikiami Tarybai derinti ir paskelbiami skirstomųjų tinklų operatoriaus interneto svetainėje.
 
-3. Taryba 10 metų skirstomųjų tinklų plėtros, atnaujinimo, modernizavimo ir investicijų planą derina pagal jos nustatytus plano vertinimo principus ir kriterijus Tarybos nustatyta tvarka ir gali prašyti pakeisti pateiktą planą.
+3. Taryba 10 metų skirstomųjų tinklų plėtros, atnaujinimo, modernizavimo ir investicijų planą derina pagal jos nustatytus plano vertinimo principus ir kriterijus Tarybos nustatyta tvarka ir gali prašyti pakeisti pateiktą planą. Taryba, derindama planą, vertina, ar rengiant planą pagal skirstomųjų tinklų operatoriaus ir (ar) asociacijų, kurių narys jis yra, nustatytą kaštų ir naudos analizės atlikimo tvarką kaštų ir naudos analizėje įvertinamos alternatyvos ir atsižvelgiama į platesnę energijos vartojimo efektyvumo sprendimų naudą, paklausos lankstumą ir prie klimato kaitos švelninimo prisidedančias investicijas į turtą. Taryba taip pat vertina, kaip skirstomųjų tinklų operatorius taiko energijos vartojimo efektyvumo didinimo pirmumo principą Energijos vartojimo efektyvumo didinimo įstatymo 4 straipsnyje nustatyta tvarka.
 
-4. Tuo atveju, kai skirstomųjų tinklų operatorius neatlieka 10 metų skirstomųjų tinklų plėtros, atnaujinimo, modernizavimo ir investicijų plano investicijų, kurios taip pat yra numatytos Vyriausybės nutarimuose, Taryba gali įpareigoti skirstomųjų tinklų operatorių pateikti derinti atitinkamas investicijas ir suderinusi investicijų projektą įpareigoti šias investicijas atlikti. Tuo atveju, kai Taryba pasinaudoja šioje dalyje nurodytais įgaliojimais, atitinkamų suderintų investicijų sąnaudos įvertinamos nustatant skirstomųjų tinklų operatoriaus paslaugos ir susijusių paslaugų kainas.
+4. Skirstomųjų tinklų operatorius privalo vykdyti 10 metų skirstomųjų tinklų plėtros, atnaujinimo, modernizavimo ir investicijų plane numatytas priemones, įskaitant perdavimo tinklų optimizavimo ir perdavimo tinklų efektyvumo didinimo priemones.
+
+5. Tuo atveju, kai skirstomųjų tinklų operatorius neatlieka 10 metų skirstomųjų tinklų plėtros, atnaujinimo, modernizavimo ir investicijų plano investicijų, kurios taip pat yra numatytos Vyriausybės nutarimuose, Taryba gali įpareigoti skirstomųjų tinklų operatorių pateikti derinti atitinkamas investicijas ir suderinusi investicijų projektą įpareigoti šias investicijas atlikti. Tuo atveju, kai Taryba pasinaudoja šioje dalyje nurodytais įgaliojimais, atitinkamų suderintų investicijų sąnaudos įvertinamos nustatant skirstomųjų tinklų operatoriaus paslaugos ir susijusių paslaugų kainas.
 
 Straipsnio pakeitimai:
 [Nr. XIII-1456](../../pakeitimai/2018/XIII-1456.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11769
 [Nr. XIV-627](../../pakeitimai/2020/XIII-2900.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24219
+[Nr. XV-239](../../pakeitimai/2020/XIII-2900.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11007
 
 40 straipsnis. Atsiskaitymo už elektros energijos persiuntimą skirstomaisiais tinklais garantijos
 
@@ -3056,7 +3069,9 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
 
-10. Išmaniųjų apskaitos sistemų diegimą organizuojantis skirstomųjų tinklų operatorius užtikrina išmaniosiomis apskaitos sistemomis surenkamų ir perduodamų duomenų saugumą ir asmens duomenų apsaugą pagal tokiems duomenims tvarkyti taikomus 2016 m. balandžio 27 d. Europos Parlamento ir Tarybos reglamento (ES) 2016/679 dėl fizinių asmenų apsaugos tvarkant asmens duomenis ir dėl laisvo tokių duomenų judėjimo ir kuriuo panaikinama Direktyva 95/46/EB (Bendrasis duomenų apsaugos reglamentas), kitų Europos Sąjungos ir nacionalinių teisės aktų nustatytus reikalavimus ir jo parengtas asmens duomenų tvarkymo ir saugumo užtikrinimo taisykles, atsako už šių duomenų tvarkymą ir jį organizuoja taip, kad užtikrintų veiksmingą ir saugią prieigą prie duomenų ir (ar) jų mainus su asmenimis, turinčiais teisę tvarkyti atitinkamų vartotojų duomenis. Šioje dalyje nurodyti duomenys apima matavimo ir suvartojimo duomenis, taip pat duomenis, reikalingus vartotojui keičiant tiekėją, paklausos telkėją, taip pat siekiant naudotis vartojimo valdymo ir kitomis paslaugomis. Asmenys, pagal šio įstatymo nuostatas turintys teisę gauti prašomus vartotojų duomenis, juos turi gauti nediskriminacinėmis sąlygomis ir tuo pačiu metu, o atitinkamos prieigos prie tų duomenų procedūros turi būti skelbiamos viešai. Asmens duomenų tvarkymo ir saugumo užtikrinimo, duomenų saugumo pažeidimų valdymo, taip pat prieigos prie duomenų taisyklės skelbiamos skirstomųjų tinklų operatoriaus interneto svetainėje.
+10. Išmaniųjų apskaitos sistemų diegimą organizuojantis skirstomųjų tinklų operatorius užtikrina išmaniosiomis apskaitos sistemomis surenkamų ir perduodamų duomenų saugumą ir asmens duomenų apsaugą pagal tokiems duomenims tvarkyti taikomus Bendrojo duomenų apsaugos reglamento, kitų Europos Sąjungos ir nacionalinių teisės aktų nustatytus reikalavimus ir jo parengtas asmens duomenų tvarkymo ir saugumo užtikrinimo taisykles, atsako už šių duomenų tvarkymą ir jį organizuoja taip, kad užtikrintų veiksmingą ir saugią prieigą prie duomenų ir (ar) jų mainus su asmenimis, turinčiais teisę tvarkyti atitinkamų vartotojų duomenis. Šioje dalyje nurodyti duomenys apima matavimo ir suvartojimo duomenis, taip pat duomenis, reikalingus vartotojui keičiant tiekėją, paklausos telkėją, taip pat siekiant naudotis vartojimo valdymo ir kitomis paslaugomis. Asmenys, pagal šio įstatymo nuostatas turintys teisę gauti prašomus vartotojų duomenis, juos turi gauti nediskriminacinėmis sąlygomis ir tuo pačiu metu, o atitinkamos prieigos prie tų duomenų procedūros turi būti skelbiamos viešai. Asmens duomenų tvarkymo ir saugumo užtikrinimo, duomenų saugumo pažeidimų valdymo, taip pat prieigos prie duomenų taisyklės skelbiamos skirstomųjų tinklų operatoriaus interneto svetainėje.
+Straipsnio dalies pakeitimai:
+[Nr. XV-239](../../pakeitimai/2020/XIII-2900.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11007
 
 11. Vartotojų prašymu per standartizuotą elektroninių ryšių sąsają arba nuotoliniu būdu jiems arba jų įgaliotiems asmenims išmaniųjų apskaitos prietaisų užfiksuoti jų į elektros tinklą persiųstos elektros energijos ir jų suvartotos elektros energijos duomenys, laikantis šiame įstatyme ir jo įgyvendinamuosiuose teisės aktuose nustatytų reikalavimų, teikiami lengvai suprantama forma ir neatlygintinai, kad būtų galima palyginti nepriklausomų tiekėjų pasiūlymus naudojant vienodus kriterijus.
 
@@ -4062,7 +4077,9 @@ Papildyta straipsnio dalimi:
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-627](../../pakeitimai/2020/XIII-2900.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24219
 
-2. Perdavimo, skirstymo ir visuomeninio tiekimo paslaugų ir visuomeninės elektros energijos kainos reguliuojamos Tarybai nustatant viršutines kainų ribas. Konkrečias perdavimo, skirstymo ir visuomeninio tiekimo paslaugų ir visuomenines elektros energijos kainas ir tarifus nustato ir keičia paslaugos teikėjas.
+2. Perdavimo, skirstymo ir visuomeninio tiekimo paslaugų ir visuomeninės elektros energijos kainos reguliuojamos Tarybai nustatant viršutines kainų ribas. Visuomeninės elektros energijos kainos viršutinės ribos gali būti diferencijuojamos pagal vartotojų grupes, siekiant apsaugoti pažeidžiamų vartotojų teises ir teisėtus interesus. Konkrečias perdavimo, skirstymo ir visuomeninio tiekimo paslaugų ir visuomenines elektros energijos kainas ir tarifus nustato ir keičia paslaugos teikėjas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-167](../../pakeitimai/2020/XIII-2900.md), 2025-04-17, paskelbta TAR 2025-04-25, i. k. 2025-07427
 
 3. Nustatant šio straipsnio 2 dalyje nurodytas kainų viršutines ribas ir įvertinus kiekvienos energijos vartojimo efektyvumą didinančios priemonės sąnaudas ir naudą, turi būti numatytos būtinos ir pagrįstos tinklų operatorių reguliuojamos veiklos investicijos į energijos vartojimo efektyvumo didinimo priemones, įskaitant išmaniųjų elektros tinklų plėtrą ir išmaniųjų apskaitos sistemų diegimą, kurios skatintų tinklų operatorius efektyviau vykdyti reguliuojamą veiklą ir teikti tinklų naudotojams tokias paslaugas, kurios sudaro sąlygas toliau diegiant išmaniuosius elektros tinklus įgyvendinti energijos vartojimo efektyvumą didinančias priemones. Tokios tinklų operatorių teikiamos paslaugos negali turėti neigiamos įtakos sistemos saugumui ir patikimumui.
 Straipsnio dalies pakeitimai:
@@ -4082,7 +4099,9 @@ Papildyta straipsnio dalimi:
 
 2) protingumo, teisingumo, sąžiningumo, objektyvumo, skaidrumo ir sąnaudų pagrįstumo;
 
-3) elektros energijos vartojimo efektyvumo;
+3) elektros energijos vartojimo efektyvumo didinimo pirmumo principu;
+Straipsnio punkto pakeitimai:
+[Nr. XV-239](../../pakeitimai/2020/XIII-2900.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11007
 
 4) elektros energetikos sistemos efektyvumo ilguoju laikotarpiu;
 
@@ -4514,9 +4533,10 @@ Straipsnio dalies pakeitimai:
 
 10. Šio straipsnio 2 ir 4 dalyse nustatytų pareigų vykdymas laikomas elektros energetikos įmonių reguliuojamosios veiklos sąlyga. Už šios reguliuojamosios veiklos sąlygos nesilaikymą Energetikos įstatymo nustatyta tvarka gali būti panaikinamas energetikos veiklos licencijos, leidimo ir atestato galiojimas, jeigu tam asmeniui yra išduotas leidimas ar atestatas veiklai, kuriai leidimai ar atestatai yra išduodami.
 
-11. Perdavimo sistemos operatorius yra Pajėgumų užtikrinimo mechanizmo registro valdytojas. Pajėgumų užtikrinimo mechanizmo registre informacija kaupiama ir tvarkoma siekiant užtikrinti skaidrų ir patikimą pajėgumų užtikrinimo mechanizmo įgyvendinimą. Pajėgumų užtikrinimo mechanizmo registrą ir jam įgyvendinti skirtas priemones bei Pajėgumų užtikrinimo registro informaciją Pajėgumų aukcionų nuostatuose bei Reglamente (ES) 2019/943 nustatyta tvarka ir terminais tvarko ir organizuoja perdavimo sistemos operatorius. Perdavimo sistemos operatorius asmens duomenis tvarko vadovaudamasis 2016 m. balandžio 27 d. Europos Parlamento ir Tarybos reglamentu (ES) 2016/679 dėl fizinių asmenų apsaugos tvarkant asmens duomenis ir dėl laisvo tokių duomenų judėjimo ir kuriuo panaikinama Direktyva 95/46/EB (Bendrasis duomenų apsaugos reglamentas), Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatymu ir kitais teisės aktais, reglamentuojančiais asmens duomenų tvarkymą elektros energetikos srityje.
+11. Perdavimo sistemos operatorius yra Pajėgumų užtikrinimo mechanizmo registro valdytojas. Pajėgumų užtikrinimo mechanizmo registre informacija kaupiama ir tvarkoma siekiant užtikrinti skaidrų ir patikimą pajėgumų užtikrinimo mechanizmo įgyvendinimą. Pajėgumų užtikrinimo mechanizmo registrą ir jam įgyvendinti skirtas priemones bei Pajėgumų užtikrinimo registro informaciją Pajėgumų aukcionų nuostatuose bei Reglamente (ES) 2019/943 nustatyta tvarka ir terminais tvarko ir organizuoja perdavimo sistemos operatorius. Perdavimo sistemos operatorius asmens duomenis tvarko vadovaudamasis Bendruoju duomenų apsaugos reglamentu, Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatymu ir kitais teisės aktais, reglamentuojančiais asmens duomenų tvarkymą elektros energetikos srityje.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-627](../../pakeitimai/2020/XIII-2900.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24219
+[Nr. XV-239](../../pakeitimai/2020/XIII-2900.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11007
 
 704 straipsnis. Pajėgumų aukciono organizavimas
 
@@ -4950,7 +4970,9 @@ Straipsnio dalies pakeitimai:
 
 3) neturi pradelstų mokėjimų viešuosius interesus atitinkančių paslaugų lėšų administratoriui už viešuosius interesus atitinkančias paslaugas;
 
-4) Lietuvos Respublikos energijos vartojimo efektyvumo didinimo įstatymo nustatyta tvarka pateikia energijos vartojimo audito ataskaitą ir sudaro šio straipsnio 5 dalyje nurodytą sutartį su Energetikos ministerijos įgaliota institucija ar įstaiga, kuria įsipareigoja pateikti energijos vartojimo audito ataskaitą ne rečiau kaip kas 4 metai po anksčiau atlikto energijos vartojimo audito, ir numato šio straipsnio 5 dalyje nurodytų energijos vartojimo efektyvumo didinimo priemonių diegimo tvarką;
+4) Energijos vartojimo efektyvumo didinimo įstatymo 13 straipsnyje nustatyta tvarka pateikia energijos vartojimo audito ataskaitą ir su energetikos ministro įgaliota institucija ar įstaiga sudaro šio straipsnio 5 dalyje nurodytą sutartį, kuria įsipareigoja pateikti energijos vartojimo audito ataskaitą ne rečiau kaip kas 4 metai po anksčiau atlikto energijos vartojimo audito, ir numato šio straipsnio 5 dalyje nurodytų energijos vartojimo efektyvumo didinimo priemonių diegimo tvarką;
+Straipsnio punkto pakeitimai:
+[Nr. XV-239](../../pakeitimai/2020/XIII-2900.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11007
 
 5) yra įsidiegę energijos vartojimo audito ataskaitoje nurodytas geriausias esamas energijos vartojimo efektyvumo didinimo priemones arba jas diegia šio straipsnio 5 dalyje nustatyta tvarka;
 
@@ -5299,53 +5321,60 @@ priedas
 
 ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
-1. 2006 m. rugsėjo 6 d. Europos Parlamento ir Tarybos sprendimas Nr. 1364/2006/EB, nustatantis gaires transeuropiniams energetikos tinklams ir panaikinantis Sprendimą 96/391/EB ir Sprendimą Nr. 1229/2003/EB.
+1. 2010 m. rugsėjo 23 d. Europos Komisijos reglamentas (ES) Nr. 838/2010 dėl perdavimo sistemos operatorių tarpusavio kompensavimo mechanizmo ir bendro perdavimo mokesčių reguliavimo metodo taikymo gairių nustatymo.
 
-2. 2009 m. balandžio 23 d. Europos Parlamento ir Tarybos direktyva 2009/28/EB dėl skatinimo naudoti atsinaujinančių išteklių energiją, iš dalies keičianti bei vėliau panaikinanti Direktyvas 2001/77/EB ir 2003/30/EB, su pakeitimais, padarytais 2015 m. rugsėjo 9 d. Europos Parlamento ir Tarybos direktyva (ES) 2015/1513.
+2. 2011 m. spalio 25 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 1227/2011 dėl didmeninės energijos rinkos vientisumo ir skaidrumo su paskutiniais pakeitimais, padarytais 2024 m. balandžio 11 d. Europos Parlamento ir Tarybos reglamentu (ES) 2024/1106.
 
-3. 2009 m. liepos 13 d. Europos Parlamento ir Tarybos direktyva 2009/72/EB dėl elektros energijos vidaus rinkos bendrųjų taisyklių, panaikinanti Direktyvą 2003/54/EB.
+3. 2015 m. liepos 24 d. Komisijos reglamentas (ES) 2015/1222, kuriuo nustatomos pralaidumo paskirstymo ir perkrovos valdymo gairės, su paskutiniais pakeitimais, padarytais 2021 m. vasario 22 d. Komisijos įgyvendinimo reglamentu (ES) 2021/280.
 
-4. 2010 m. birželio 24 d. Tarybos reglamentas (ES, Euratomas) Nr. 617/2010 dėl pranešimo Komisijai apie energetikos infrastruktūros investicinius projektus Europos Sąjungoje ir dėl Reglamento (EB) Nr. 736/96 panaikinimo.
+4. 2016 m. balandžio 14 d. Komisijos reglamentas (ES) 2016/631 dėl tinklo kodekso, kuriame nustatomi generatorių prijungimo prie elektros energijos tinklo reikalavimai.
 
-5. 2010 m. rugsėjo 23 d. Europos Komisijos reglamentas (ES) Nr. 838/2010 dėl perdavimo sistemos operatorių tarpusavio kompensavimo mechanizmo ir bendro perdavimo mokesčių reguliavimo metodo taikymo gairių nustatymo.
+5. 2016 m. rugpjūčio 17 d. Komisijos reglamentas (ES) 2016/1388 dėl tinklo kodekso, kuriame nustatomi apkrovos prijungimo reikalavimai.
 
-6. 2011 m. spalio 25 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 1227/2011 dėl didmeninės energijos rinkos vientisumo ir skaidrumo.
+6. 2016 m. rugpjūčio 26 d. Komisijos reglamentas (ES) 2016/1447 dėl tinklo kodekso, kuriame nustatomi aukštosios įtampos nuolatinės srovės sistemų ir nuolatinės srovės linija jungiamų elektros jėgainių parko modulių prijungimo prie tinklo reikalavimai.
 
-7. 2012 m. spalio 25 d. Europos Parlamento ir Tarybos direktyva 2012/27/ES dėl energijos vartojimo efektyvumo, kuria iš dalies keičiamos direktyvos 2009/125/EB ir 2010/30/ES bei kuria panaikinamos direktyvos 2004/8/EB ir 2006/32/EB, su paskutiniais pakeitimais, padarytais 2019 m. birželio 5 d. Europos Parlamento ir Tarybos direktyva (ES) 2019/944.
+7. 2016 m. rugsėjo 26 d. Komisijos reglamentas (ES) 2016/1719, kuriuo nustatomos prognozuojamo pralaidumo paskirstymo gairės, su paskutiniais pakeitimais, padarytais 2021 m. vasario 22 d. Komisijos įgyvendinimo reglamentu (ES) 2021/280.
 
-8. 2014 m. spalio 22 d. Europos Parlamento ir Tarybos direktyva 2014/94/ES dėl alternatyviųjų degalų infrastruktūros diegimo su pakeitimais, padarytais 2017 m. lapkričio 17 d. Komisijos deleguotuoju reglamentu (ES) 2018/674.
+8. 2017 m. rugpjūčio 2 d. Komisijos reglamentas (ES) 2017/1485, kuriuo nustatomos elektros energijos perdavimo sistemos eksploatavimo gairės, su paskutiniais pakeitimais, padarytais 2021 m. vasario 22 d. Komisijos įgyvendinimo reglamentu (ES) 2021/280.
 
-9. 2015 m. liepos 24 d. Komisijos reglamentas (ES) 2015/1222, kuriuo nustatomos pralaidumo paskirstymo ir perkrovos valdymo gairės.
+9. 2017 m. lapkričio 23 d. Komisijos reglamentas (ES) 2017/2195, kuriuo nustatomos elektros energijos balansavimo gairės, su paskutiniais pakeitimais, padarytais 2021 m. vasario 22 d. Komisijos įgyvendinimo reglamentu (ES) 2021/280.
 
-10. 2016 m. balandžio 14 d. Komisijos reglamentas (ES) 2016/631 dėl tinklo kodekso, kuriame nustatomi generatorių prijungimo prie elektros energijos tinklo reikalavimai.
+10. 2017 m. lapkričio 24 d. Komisijos reglamentas (ES) 2017/2196 dėl tinklo kodekso, kuriame nustatomi elektros sistemos avarijų šalinimo ir veikimo atkūrimo reikalavimai.
 
-11. 2016 m. rugpjūčio 17 d. Komisijos reglamentas (ES) 2016/1388 dėl tinklo kodekso, kuriame nustatomi apkrovos prijungimo reikalavimai.
+11. 2018 m. gruodžio 11 d. Europos Parlamento ir Tarybos direktyva (ES) 2018/2001 dėl skatinimo naudoti atsinaujinančiųjų išteklių energiją su paskutiniais pakeitimais, padarytais 2024 m. birželio 13 d. Europos Parlamento ir Tarybos direktyva (ES) 2024/1711.
 
-12. 2016 m. rugpjūčio 26 d. Komisijos reglamentas (ES) 2016/1447 dėl tinklo kodekso, kuriame nustatomi aukštosios įtampos nuolatinės srovės sistemų ir nuolatinės srovės linija jungiamų elektros jėgainių parko modulių prijungimo prie tinklo reikalavimai.
+12. 2019 m. birželio 5 d. Europos Parlamento ir Tarybos reglamentas (ES) 2019/941 dėl pasirengimo valdyti riziką elektros energijos sektoriuje, kuriuo panaikinama Direktyva 2005/89/EB.
 
-13. 2016 m. rugsėjo 26 d. Komisijos reglamentas (ES) 2016/1719, kuriuo nustatomos prognozuojamo pralaidumo paskirstymo gairės.
+13. 2019 m. birželio 5 d. Europos Parlamento ir Tarybos reglamentas (ES) 2019/942, kuriuo įsteigiama Europos Sąjungos energetikos reguliavimo institucijų bendradarbiavimo agentūra, su paskutiniais pakeitimais, padarytais 2024 m. birželio 13 d. Europos Parlamento ir Tarybos reglamentu (ES) 2024/1787.
 
-14. 2017 m. rugpjūčio 2 d. Komisijos reglamentas (ES) 2017/1485, kuriuo nustatomos elektros energijos perdavimo sistemos eksploatavimo gairės.
+14. 2019 m. birželio 5 d. Europos Parlamento ir Tarybos reglamentas (ES) 2019/943 dėl elektros energijos vidaus rinkos su paskutiniais pakeitimais, padarytais 2024 m. birželio 13 d. Europos Parlamento ir Tarybos reglamentu (ES) 2024/1747.
 
-15. 2017 m. lapkričio 23 d. Komisijos reglamentas (ES) 2017/2195, kuriuo nustatomos elektros energijos balansavimo gairės.
+15. 2019 m. birželio 5 d. Europos Parlamento ir Tarybos direktyva (ES) 2019/944 dėl elektros energijos vidaus rinkos bendrųjų taisyklių, kuria iš dalies keičiama Direktyva 2012/27/ES, su paskutiniais pakeitimais, padarytais 2024 m. birželio 13 d. Europos Parlamento ir Tarybos direktyva (ES) 2024/1711.
 
-16. 2017 m. lapkričio 24 d. Komisijos reglamentas (ES) 2017/2196 dėl tinklo kodekso, kuriame nustatomi elektros sistemos avarijų šalinimo ir veikimo atkūrimo reikalavimai.
+16. 2022 m. gegužės 30 d. Europos Parlamento ir Tarybos reglamentas (ES) 2022/869 dėl transeuropinės energetikos infrastruktūros gairių, kuriuo iš dalies keičiami reglamentai (EB) 715/2009, (ES) 2019/942 bei (ES) 2019/943 ir direktyvos 2009/73/EB bei (ES) 2019/944 ir panaikinamas Reglamentas (ES) 374/2013, su paskutiniais pakeitimais, padarytais 2024 m. birželio 24 d. Europos Parlamento ir Tarybos reglamentu (ES) 2024/1991.
 
-17. 2018 m. gruodžio 11 d. Europos Parlamento ir Tarybos direktyva (ES) 2018/2001 dėl skatinimo naudoti atsinaujinančiųjų išteklių energiją.
+17. 2023 m. rugsėjo 13 d. Europos Parlamento ir Tarybos direktyva (ES) 2023/1791 dėl energijos vartojimo efektyvumo, kuria iš dalies keičiamas Reglamentas (ES) 2023/955 (nauja redakcija).
 
-18. 2019 m. birželio 5 d. Europos Parlamento ir Tarybos reglamentas (ES) 2019/941 dėl pasirengimo valdyti riziką elektros energijos sektoriuje, kuriuo panaikinama Direktyva 2005/89/EB.
+18. 2023 m. rugsėjo 13 d. Europos Parlamento ir Tarybos reglamentas (ES) 2023/1804 dėl alternatyviųjų degalų infrastruktūros diegimo, kuriuo panaikinama Direktyva 2014/94/ES.
 
-19. 2019 m. birželio 5 d. Europos Parlamento ir Tarybos reglamentas (ES) 2019/942, kuriuo įsteigiama Europos Sąjungos energetikos reguliavimo institucijų bendradarbiavimo agentūra.
+19. 2023 m. liepos 12 d. Europos Parlamento ir Tarybos reglamentas (ES) 2023/1542 dėl baterijų ir baterijų atliekų, kuriuo iš dalies keičiama Direktyva 2008/98/EB bei Reglamentas (ES) 2019/1020 ir panaikinama Direktyva 2006/66/EB, su pakeitimais, padarytais 2024 m. birželio 13 d. Europos Parlamento ir Tarybos reglamentu (ES) 2024/1781, kuriuo nustatoma tvarių gaminių ekologinio projektavimo reikalavimų nustatymo sistema, iš dalies keičiami Direktyva (ES) 2020/1828 bei Reglamentas (ES) 2023/1542 ir panaikinama Direktyva 2009/125/EB.
+Papildyta punktu:
+[Nr. XIV-627](../../pakeitimai/2020/XIII-2900.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24219
 
-20. 2019 m. birželio 5 d. Europos Parlamento ir Tarybos reglamentas (ES) 2019/943 dėl elektros energijos vidaus rinkos.
+20. 2023 m. spalio 18 d. Europos Parlamento ir Tarybos direktyva (ES) 2023/2413, kuria iš dalies keičiami Direktyva (ES) 2018/2001, Reglamentas (ES) 2018/1999 ir Direktyva 98/70/EB, kiek tai susiję su skatinimu naudoti atsinaujinančiųjų išteklių energiją, ir panaikinama Tarybos direktyva (ES) 2015/652.
+Papildyta priedu:
+[Nr. XIV-627](../../pakeitimai/2020/XIII-2900.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24219
 
-21. 2019 m. birželio 5 d. Europos Parlamento ir Tarybos direktyva (ES) 2019/944 dėl elektros energijos vidaus rinkos bendrųjų taisyklių, kuria iš dalies keičiama Direktyva 2012/27/ES su paskutiniais pakeitimais, padarytais 2024 m. birželio 13 d. Europos Parlamento ir Tarybos direktyva (ES) 2024/1711.
-Punkto pakeitimai:
-[Nr. XV-93](../../pakeitimai/2020/XIII-2900.md), 2024-12-19, paskelbta TAR 2024-12-23, i. k. 2024-23085
+21. 2023 m. birželio 6 d. Komisijos įgyvendinimo reglamentas (ES) 2023/1162 dėl sąveikumo reikalavimų ir nediskriminacinių bei skaidrių prieigos prie matavimo ir suvartojimo duomenų procedūrų.
+Papildyta straipsnio dalimi:
+[Nr. XIV-627](../../pakeitimai/2020/XIII-2900.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24219
+
+__________________
 
 Priedo pakeitimai:
 [Nr. XIII-3017](../../pakeitimai/2020/XIII-2900.md), 2020-06-04, paskelbta TAR 2020-06-17, i. k. 2020-13234
 [Nr. XIV-627](../../pakeitimai/2020/XIII-2900.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24219
+[Nr. XV-239](../../pakeitimai/2020/XIII-2900.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11007
 
 Pakeitimai:
 
