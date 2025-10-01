@@ -119,7 +119,9 @@ Straipsnio dalies pakeitimai:
 
 36. Pavojingoji zona – nustatyto dydžio oro erdvė, kurioje tam tikru laiku skraidyti orlaiviams gali būti pavojinga.
 
-37. Ribojamoji zona – nustatyto dydžio oro erdvė virš valstybės sausumos teritorijos arba teritorinių vandenų, kurioje orlaivio skrydis yra ribojamas pagal tam tikras kariuomenės vado nustatytas sąlygas.
+37. Ribojamoji zona – nustatyto dydžio oro erdvė virš valstybės sausumos teritorijos arba teritorinių vandenų, kurioje orlaivio skrydis yra ribojamas pagal tam tikras kariuomenės vado arba šio įstatymo 181 straipsnyje nustatytas sąlygas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-433](../../pakeitimai/2025/XV-433.md), 2025-09-23, paskelbta TAR 2025-10-01, i. k. 2025-16544
 
 38. Skrydžio įgula – asmenys, kuriems suteikta teisė eksploatuoti orlaivį.
 
@@ -143,11 +145,12 @@ Papildyta straipsnio dalimi:
 
 44. Valstybės orlaivis – krašto apsaugos, muitinės ir vidaus reikalų įstaigų naudojamas orlaivis.
 
-45. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatyme, Lietuvos Respublikos saugomų teritorijų įstatyme, Lietuvos Respublikos vidaus tarnybos statute, Reglamente (EEB) Nr. 95/93, Reglamente (EB) Nr. 549/2004, Reglamente (EB) Nr. 300/2008, Reglamente (EB) Nr. 1008/2008, Reglamente (ES) Nr. 1178/2011, Reglamente (ES) Nr. 923/2012, Reglamente (ES) Nr. 965/2012, Reglamente (ES) 2017/373, Reglamente (ES) 2018/1139, Reglamente (ES) 2019/945, Reglamente (ES) 2019/947 ir Reglamente (ES) 2021/664.
+45. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Reglamente (EEB) Nr. 95/93, Reglamente (EB) Nr. 300/2008, Reglamente (EB) Nr. 1008/2008, Reglamente (ES) Nr. 1178/2011, Reglamente (ES) Nr. 923/2012, Reglamente (ES) Nr. 965/2012, Reglamente (ES) 2017/373, Reglamente (ES) 2018/1139, Reglamente (ES) 2019/945, Reglamente (ES) 2019/947, Reglamente (ES) 2021/664, 2024 m. spalio 23 d. Europos Parlamento ir Tarybos reglamente (ES) 2024/2803 dėl Bendro Europos dangaus iniciatyvos įgyvendinimo, Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatyme, Lietuvos Respublikos saugomų teritorijų įstatyme ir Lietuvos Respublikos vidaus tarnybos statute.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-439](../../pakeitimai/2021/XIV-439.md), 2021-06-22, paskelbta TAR 2021-06-29, i. k. 2021-14596
 [Nr. XIV-1911](../../pakeitimai/2023/XIV-1911.md), 2023-04-27, paskelbta TAR 2023-05-05, i. k. 2023-08615
 [Nr. XIV-3144](../../pakeitimai/2024/XIV-2984.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20387
+[Nr. XV-433](../../pakeitimai/2025/XV-433.md), 2025-09-23, paskelbta TAR 2025-10-01, i. k. 2025-16544
 
 3 straipsnis. Įstatymo ir kitų teisės aktų, susijusių su aviacijos veikla, taikymas
 
@@ -433,7 +436,9 @@ ORO ERDVĖ, ORO EISMO IR KITOS PASLAUGOS
 
 2) operatyvųjį oro eismą – visi karinių orlaivių skrydžiai, kurie yra vykdomi laikantis kariuomenės vado su LTSA suderintų ir patvirtintų operatyviojo oro eismo taisyklių.
 
-3. Visuomenės saugos sumetimais susisiekimo ministras nustato draudžiamąsias, ribojamąsias arba pavojingąsias zonas. Tokie sprendimai priimami LTSA teikimu, suderintu su kariuomenės vadu, arba, reaguojant į vietinio pobūdžio ginkluotus incidentus ir valstybės sienos pažeidimus, pagal savo pobūdį neprilygstančius agresijos aktams, – kariuomenės vado teikimu. Draudimai ir apribojimai neturi būti taikomi ilgiau, negu to reikalauja juos lėmusios priežastys.
+3. Visuomenės saugos sumetimais susisiekimo ministras nustato draudžiamąsias, ribojamąsias arba pavojingąsias zonas. Tokie sprendimai priimami LTSA teikimu, suderintu su kariuomenės vadu ar jo įgaliotu asmeniu, arba, reaguojant į galimus ar įvykusius oro erdvės pažeidimus, nustatytus stebint, kontroliuojant ir ginant Lietuvos Respublikos oro erdvę, ar į vietinio pobūdžio ginkluotus incidentus ir valstybės sienos pažeidimus, pagal savo pobūdį neprilygstančius agresijos aktams, kariuomenės vado ar jo įgalioto asmens teikimu. Draudimai ir apribojimai neturi būti taikomi ilgiau, negu to reikalauja juos lėmusios priežastys.
+Straipsnio dalies pakeitimai:
+[Nr. XV-433](../../pakeitimai/2025/XV-433.md), 2025-09-23, paskelbta TAR 2025-10-01, i. k. 2025-16544
 
 4. Bepiločių orlaivių sistemų (UAS) geografines zonas Lietuvos Respublikos oro erdvėje, išskyrus zonas virš karinių teritorijų ir krašto apsaugos ministro nustatytu ne didesniu negu 2 km spinduliu aplink šias teritorijas bei pasienio zonoje, pagal Reglamentą (ES) 2019/947 ir Reglamentą (ES) 2021/664, suderinusi su oro eismo paslaugų teikėju, o šių reglamentų numatytais atvejais remdamasi ir Agentūros atliktu bei LTSA pateiktu oro erdvės rizikos vertinimu, nustato LTSA savo nustatyta tvarka.
 
@@ -455,6 +460,23 @@ ORO ERDVĖ, ORO EISMO IR KITOS PASLAUGOS
 
 Straipsnio pakeitimai:
 [Nr. XIV-3144](../../pakeitimai/2024/XIV-2984.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20387
+
+181 straipsnis. Oro erdvės tvarkyba ir oro eismas ribojamosiose zonose, reaguojant į galimus ar įvykusius oro erdvės pažeidimus, nustatytus stebint, kontroliuojant ir ginant Lietuvos Respublikos oro erdvę, ar į vietinio pobūdžio ginkluotus incidentus ir valstybės sienos pažeidimus, pagal savo pobūdį neprilygstančius agresijos aktams
+
+1. Kariuomenės vadas ar jo įgaliotas asmuo, reaguodamas į galimus ar įvykusius oro erdvės pažeidimus, nustatytus stebint, kontroliuojant ir ginant Lietuvos Respublikos oro erdvę, ar į vietinio pobūdžio ginkluotus incidentus ir valstybės sienos pažeidimus, pagal savo pobūdį neprilygstančius agresijos aktams, pateikia prašymą oro eismo paslaugų teikėjui dėl ribojamosios (-ųjų) zonos (-ų), nustatytos (-ų) reaguojant į galimus ar įvykusius oro erdvės pažeidimus, nustatytus stebint, kontroliuojant ir ginant Lietuvos Respublikos oro erdvę, ar į vietinio pobūdžio ginkluotus incidentus ir valstybės sienos pažeidimus, pagal savo pobūdį neprilygstančius agresijos aktams, aktyvavimo. Išnykus aplinkybėms, dėl kurių ši (šios) ribojamoji (-osios) zona (-os) buvo aktyvuota (-os), kariuomenės vadas ar jo įgaliotas asmuo pateikia prašymą oro eismo paslaugų teikėjui dėl aktyvuotos (-ų) ribojamosios (-ųjų) zonos (-ų) deaktyvavimo.
+
+2. Oro eismo paslaugų teikėjas, gavęs kariuomenės vado ar jo įgalioto asmens prašymą, nurodytą šio straipsnio 1 dalyje, prašyme nurodytu laiku aktyvuoja arba deaktyvuoja prašyme nurodytą (-as) ribojamąją (-ąsias) zoną (-as).
+
+3. Kol šio straipsnio 2 dalyje nurodyta (-os) ribojamoji (-osios) zona (-os) yra aktyvi (-ios), visos kitos į šią (šias) ribojamąją (-ąsias) zoną (-as) patenkančios Lietuvos Respublikos oro eismo paslaugų oro erdvės, draudžiamosios, ribojamosios, pavojingosios, laikinai išskirtos (nustatyto dydžio oro erdvės, kurios laikinai skiriamos konkrečiai aviacijos veiklai; per šias erdves kitoms reikmėms oro eismui vykti neleidžiama), specialiosios sklandymo (nustatyto dydžio oro erdvės, kurios nurodytu laikotarpiu aktyvuojamos naudoti išimtinai konkretiems oro erdvės naudotojams ir kurios vertikaliosios ir horizontaliosios ribos negali būti keičiamos ribojamosios zonos aktyvavimo laikotarpiu), bepiločių orlaivių sistemų (UAS) geografinės zonos ir rezervuojamosios oro erdvės (tam tikram laikotarpiui nustatyto dydžio oro erdvės, skirtos konkrečiai aviacijos veiklai) negalioja.
+
+4. Oro eismo paslaugų teikėjas, teikiantis skrydžių valdymo paslaugas valdomojoje oro erdvėje, užtikrina, kad informacija apie šio straipsnio 2 dalyje nurodytos (-ų) ribojamosios (-ųjų) zonos (-ų) numatomą aktyvavimą būtų perduota oro erdvės naudotojams, esantiems oro erdvėje, kurioje jis teikia paslaugas, ir oro erdvės valdymo paslaugų teikėjui ne vėliau kaip likus 10 minučių iki šio straipsnio 1 dalyje nurodytame prašyme nurodyto ribojamosios (-ųjų) zonos (-ų) aktyvavimo laiko, ir nurodo oro erdvės naudotojams nedelsiant palikti numatomą (-as) aktyvuoti ribojamąją (-ąsias) zoną (-as) (iš jos (jų) išskristi arba nusileisti).
+
+5. Oro eismo paslaugų teikėjas, teikiantis skrydžių informacijos paslaugas nevaldomojoje oro erdvėje, perduoda informaciją apie numatomą ribojamosios (-ųjų) zonos (-ų) aktyvavimą oro erdvės naudotojams, esantiems oro erdvėje, kurioje jis teikia paslaugas, ne vėliau kaip likus 10 minučių iki šio straipsnio 1 dalyje nurodytame prašyme nurodyto ribojamosios (-ųjų) zonos  (-ų) aktyvavimo laiko. Visi oro erdvės naudotojai, gavę informaciją apie numatomą (-as) aktyvuoti ribojamąją (-ąsias) zoną (-as) ir esantys joje (jose), privalo nedelsdami ją (jas) palikti (iš jos (jų) išskristi arba nusileisti).
+
+6. Oro erdvės valdymo paslaugų teikėjas užtikrina, kad informacija apie šio straipsnio 2 dalyje nurodytos (-ų) ribojamosios (-ųjų) zonos (-ų) numatomą aktyvavimą ne vėliau kaip likus 10 minučių iki šio straipsnio 1 dalyje nurodytame prašyme nurodyto ribojamosios (-ųjų)  zonos (-ų) aktyvavimo laiko būtų perduota į šią (šias) ribojamąją (-ąsias) zoną (-as) patenkančių oro eismo paslaugų oro erdvės ir draudžiamųjų, ribojamųjų, pavojingųjų, laikinai išskirtų, specialiųjų sklandymo zonų, bepiločių orlaivių sistemų (UAS) geografinių zonų ir rezervuojamųjų oro erdvių steigėjams ir (arba) valdytojams.
+
+Papildyta straipsniu:
+[Nr. XV-433](../../pakeitimai/2025/XV-433.md), 2025-09-23, paskelbta TAR 2025-10-01, i. k. 2025-16544
 
 19 straipsnis. Oro eismo paslaugos
 
@@ -698,15 +720,20 @@ SKRYDŽIŲ VYKDYMAS
 
 35 straipsnis. Skrydžių vykdymas valdomąja ir nevaldomąja oro erdve, pasienio, draudžiamojoje ir ribojamojoje zonose
 
-1. Orlaiviuose, skrendančiuose Lietuvos Respublikos valdomąja oro erdve, nevaldomąja oro erdve virš teritorinės jūros, Kuršių marių, virš draudžiamųjų zonų viršutinės ribos, taip pat užsienio šalių valstybės orlaiviuose, skrendančiuose Lietuvos Respublikos nevaldomąja oro erdve, turi būti:
+1. Orlaiviuose, skrendančiuose Lietuvos Respublikos valdomąja oro erdve ir nevaldomąja oro erdve, turi būti:
 
 1) įrengta radijo ryšio aparatūra, kuria būtų galima palaikyti abipusį radijo ryšį su oro eismo paslaugų teikėju;
 
-2) radiolokacinis atsakiklis, veikiantis „A + C“ arba „S“ režimu.
+2) radiolokacinis atsakiklis, veikiantis „A + C“ arba „S“ režimu, išskyrus orlaivius, vykdančius skrydžius išimtinai tik aerodromo oro eismo zonoje, sklandytuvus, motorizuotas skraidykles, laisvuosius aerostatus ir paprastuosius orlaivius. Sklandytuvuose, motorizuotose skraidyklėse, laisvuosiuose aerostatuose ir paprastuosiuose orlaiviuose, neturinčiuose radiolokacinio atsakiklio, turi būti kita oro eismo paslaugų teikėjo šiam tikslui tinkamu pripažinta identifikavimo įranga.
+TAR pastaba. 35 straipsnio 1 dalies 2 punkte nustatytas reikalavimas, kad orlaiviuose, skrendančiuose nevaldomąja oro erdve, būtų radiolokacinis atsakiklis, veikiantis „A + C“ arba „S“ režimu, taikomas nuo 2026-05-01.
 
-2. Orlaivių, kuriuose nėra radiolokacinio atsakiklio, veikiančio „A + C“ arba „S“ režimu, išskyrus užsienio šalių valstybės orlaivius, skrydžiai Lietuvos Respublikos valdomąja oro erdve galimi tik gavus oro eismo paslaugų teikėjo leidimą oro eismo paslaugų teikėjo teikimu LTSA nustatyta tvarka. Apie suteiktus leidimus oro eismo paslaugų teikėjas nedelsdamas, ne vėliau kaip per 12 valandų nuo leidimo suteikimo, praneša Lietuvos kariuomenės Karinių oro pajėgų vadui ar jo įgaliotam karininkui.
+Straipsnio dalies pakeitimai:
+[Nr. XV-433](../../pakeitimai/2025/XV-433.md), 2025-09-23, paskelbta TAR 2025-10-01, i. k. 2025-16544
+
+2. Orlaivių, kuriuose nėra radiolokacinio atsakiklio, veikiančio „A + C“ arba „S“ režimu, skrydžiai Lietuvos Respublikos valdomąja oro erdve ir nevaldomąja oro erdve galimi tik gavus oro eismo paslaugų teikėjo leidimą oro eismo paslaugų teikėjo teikimu LTSA nustatyta tvarka. Apie suteiktus leidimus oro eismo paslaugų teikėjas nedelsdamas, bet ne vėliau kaip per 12 valandų nuo leidimo suteikimo praneša Lietuvos kariuomenės Karinių oro pajėgų vadui ar jo įgaliotam karininkui.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1911](../../pakeitimai/2023/XIV-1911.md), 2023-04-27, paskelbta TAR 2023-05-05, i. k. 2023-08615
+[Nr. XV-433](../../pakeitimai/2025/XV-433.md), 2025-09-23, paskelbta TAR 2025-10-01, i. k. 2025-16544
 
 3. Orlaivių skrydžiai pasienio zonoje galimi, jeigu:
 
@@ -1658,3 +1685,8 @@ Lietuvos Respublikos aviacijos įstatymo Nr. VIII-2066 III skyriaus septintojo s
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-3144](../../pakeitimai/2024/XIV-2984.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20387
 Lietuvos Respublikos aviacijos įstatymo Nr. VIII-2066 2 ir 18 straipsnių pakeitimo įstatymas
+
+34.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-433](../../pakeitimai/2025/XV-433.md), 2025-09-23, paskelbta TAR 2025-10-01, i. k. 2025-16544
+Lietuvos Respublikos aviacijos įstatymo Nr. VIII-2066 2, 18 ir 35 straipsnių pakeitimo ir Įstatymo papildymo 18-1 straipsniu įstatymas
