@@ -2184,6 +2184,10 @@ priedas
 
 12. 2024 m. birželio 13 d. Europos Parlamento ir Tarybos reglamentas (ES) 2024/1789 dėl dujų iš atsinaujinančiųjų išteklių, gamtinių dujų ir vandenilio vidaus rinkų, kuriuo iš dalies keičiami reglamentai (ES) Nr. 1227/2011, (ES) 2017/1938, (ES) 2019/942 bei (ES) 2022/869 ir Sprendimas (ES) 2017/684 bei panaikinamas Reglamentas (EB) Nr. 715/2009.
 
+13. 2023 m. spalio 18 d. Europos Parlamento ir Tarybos direktyva (ES) 2023/2413, kuria iš dalies keičiami Direktyva (ES) 2018/2001, Reglamentas (ES) 2018/1999 ir Direktyva 98/70/EB, kiek tai susiję su skatinimu naudoti atsinaujinančiųjų išteklių energiją, ir panaikinama Tarybos direktyva (ES) 2015/652.
+Papildyta punktu:
+[Nr. XV-332](../../pakeitimai/2025/XV-332.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11992
+
 ____________________
 
 Priedo pakeitimai:
