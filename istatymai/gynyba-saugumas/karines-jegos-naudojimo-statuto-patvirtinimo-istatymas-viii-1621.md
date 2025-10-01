@@ -47,9 +47,10 @@ Straipsnio dalies pakeitimai:
 
 5. Svarbus karinis turtas – kovos veiksmų taisyklėse nurodytas Lietuvos kariuomenės valdomas ir (arba) naudojamas materialusis ir (arba) nematerialusis turtas, būtinas karinei operacijai sėkmingai įvykdyti arba karinio vieneto saugumui užtikrinti, kurio netekus karinis vienetas negalėtų vykdyti ir (arba) įvykdyti karinės operacijos arba kiltų grėsmė karinio vieneto ar asmenų saugumui.
 
-6. Kitos Statute vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos ginklų ir šaudmenų kontrolės įstatyme, Lietuvos Respublikos karo policijos įstatyme, Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatyme, Lietuvos Respublikos krizių valdymo ir civilinės saugos įstatyme, Lietuvos Respublikos nacionalinio saugumo pagrindų įstatyme, Lietuvos Respublikos tarptautinių operacijų, pratybų ir kitų karinio bendradarbiavimo renginių įstatyme ir kituose teisės aktuose.
+6. Kitos Statute vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos aviacijos įstatyme, Lietuvos Respublikos ginklų ir šaudmenų kontrolės įstatyme, Lietuvos Respublikos karo policijos įstatyme, Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatyme, Lietuvos Respublikos krizių valdymo ir civilinės saugos įstatyme, Lietuvos Respublikos nacionalinio saugumo pagrindų įstatyme, Lietuvos Respublikos tarptautinių operacijų, pratybų ir kitų karinio bendradarbiavimo renginių įstatyme ir 2019 m. kovo 12 d. Komisijos deleguotajame reglamente (ES) 2019/945 dėl bepiločių orlaivių sistemų ir trečiųjų valstybių bepiločių orlaivių sistemų naudotojų su visais pakeitimais.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1647](../../pakeitimai/2022/XIV-1647.md), 2022-12-08, paskelbta TAR 2022-12-23, i. k. 2022-26595
+[Nr. XV-434](../../pakeitimai/2025/XV-434.md), 2025-09-23, paskelbta TAR 2025-10-01, i. k. 2025-16545
 
 3 straipsnis. Statuto taikymas
 
@@ -159,6 +160,10 @@ Papildyta straipsnio punktu:
 1. Kai yra pagrindas manyti, kad orlaivis, vykdantis bet kurį komercinį oro susisiekimą, išskyrus skrydžius, kuriais reguliariai, pagal paskelbtą tvarkaraštį, nurodytais maršrutais, mokamai vežami keleiviai, bagažas, kroviniai ir paštas, veža Lietuvos Respublikos oro erdvėje draudžiamus naudoti ir vežti masinio naikinimo ginklus, taip pat draudžiamus vežti pavojingus gaminius ir medžiagas, numatytus Tarptautinės civilinės aviacijos konvencijos 18 priede, krašto apsaugos ministras ar jo įgaliotas asmuo turi teisę uždrausti orlaiviui įskristi į Lietuvos Respublikos oro erdvę, nukreipti orlaivį, nutupdyti jį, atlikti orlaivio gaudymo veiksmus – pasivyti orlaivį arba pasitikti, turint tikslą jį identifikuoti arba suteikti jam pagalbą, palydėti, nutupdyti.
 
 2. Krašto apsaugos ministro ar jo įgalioto asmens sprendimu karinė jėga gali būti panaudota prieš orlaivį, įskridusį į draudžiamą zoną, kai jo skrydžio kryptis kelia realų pavojų svarbiems valstybinės reikšmės objektams, virš kurių skrydžiai yra draudžiami.
+
+21. Krašto apsaugos ministro ar jo įgalioto asmens sprendimu karinė jėga gali būti panaudota prieš bepiločius orlaivius draudžiamojoje ar ribojamojoje zonoje, jeigu jų skrydžiai vykdomi nesilaikant kariuomenės vado nustatytos tvarkos.
+Papildyta straipsnio dalimi:
+[Nr. XV-434](../../pakeitimai/2025/XV-434.md), 2025-09-23, paskelbta TAR 2025-10-01, i. k. 2025-16545
 
 3. Krašto apsaugos ministro ar jo įgalioto asmens sprendimu karinė jėga gali būti panaudota prieš orlaivį, kuris galbūt naudojamas kaip ginklas, siekiant padaryti žalą turtui ar asmenų gyvybei ir sveikatai.
 
@@ -347,3 +352,8 @@ Lietuvos Respublikos karinės jėgos naudojimo statuto 13 ir 14 straipsnių pake
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1647](../../pakeitimai/2022/XIV-1647.md), 2022-12-08, paskelbta TAR 2022-12-23, i. k. 2022-26595
 Lietuvos Respublikos karinės jėgos naudojimo statuto 2 ir 13 straipsnių pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-434](../../pakeitimai/2025/XV-434.md), 2025-09-23, paskelbta TAR 2025-10-01, i. k. 2025-16545
+Lietuvos Respublikos karinės jėgos naudojimo statuto 2 ir 10 straipsnių pakeitimo įstatymas
