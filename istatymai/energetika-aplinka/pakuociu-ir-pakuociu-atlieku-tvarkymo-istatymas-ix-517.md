@@ -57,7 +57,9 @@ Papildyta straipsnio dalimi:
 
 5. Grupinė, arba antrinė, pakuotė (toliau – grupinė pakuotė) – pakuotė, kurioje vartotojams ar gaminio naudotojams pateikiama tam tikra grupė prekinių vienetų ar kuri naudojama prekių atsargoms papildyti. Grupinę pakuotę galima pašalinti nepažeidus gaminio.
 
-6. Importuotojas – kaip ši sąvoka apibrėžta Lietuvos Respublikos atliekų tvarkymo įstatyme.
+6. Neteko galios nuo 2025-10-07
+Straipsnio dalies naikinimas:
+[Nr. XV-445](../../pakeitimai/2025/XV-445.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16797
 
 61. Kombinuotoji pakuotė – iš dviejų ar daugiau skirtingų medžiagų sluoksnių, kurių negalima atskirti rankomis, pagaminta pakuotė, kurią sudaro vidinis ir išorinis medžiagų sluoksniai (vidinė talpyklė ir išorinis gaubtas) ir kuri kaip neatsiejama daugiasluoksnė skirtingų medžiagų visuma užpildoma, sandėliuojama, transportuojama ir ištuštinama kartu.
 Papildyta straipsnio dalimi:
@@ -97,7 +99,9 @@ Straipsnio dalies naikinimas:
 
 11. Pakuočių atliekų sutvarkymą įrodantys dokumentai – Vyriausybės ar jos įgaliotos institucijos nustatyti dokumentai, patvirtinantys susidariusių pakuočių atliekų sutvarkymą.
 
-12. Pakuočių atliekų sutvarkymas – Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka pakuočių atliekų surinkimas ir perdirbimas arba surinkimas ir naudojimas pagal Vyriausybės nustatytą užduotį (pakuočių atliekų šalinimas nėra sutvarkymas).
+12. Pakuočių atliekų sutvarkymas – pakuočių atliekų surinkimas ir perdirbimas arba surinkimas ir naudojimas pagal Vyriausybės ar jos įgaliotos institucijos nustatytą užduotį (pakuočių atliekų šalinimas nėra sutvarkymas).
+Straipsnio dalies pakeitimai:
+[Nr. XV-445](../../pakeitimai/2025/XV-445.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16797
 
 13. Neteko galios nuo 2021-07-01
 Straipsnio dalies naikinimas:
@@ -115,7 +119,14 @@ Straipsnio dalies pakeitimai:
 
 18. Pakuočių platintojas – asmuo, platinantis (perduodantis kitiems asmenims) gamintojų ir importuotojų Lietuvos Respublikos vidaus rinkai tiekiamas pakuotes ir supakuotus (sufasuotus) produktus.
 
-19. Pakuočių sunaudojimas savoms reikmėms – į Lietuvos Respublikos teritoriją įvežtų ar Lietuvos Respublikos teritorijoje pagamintų supakuotų gaminių išpakavimas siekiant šiuos gaminius panaudoti savo vykdomoje veikloje ar perleisti kitam asmeniui.
+19. Pakuočių sunaudojimas savo reikmėms:
+
+1) importuotojo į Lietuvos Respublikos teritoriją įvežtų supakuotų gaminių išpakavimas, kai šiuos gaminius išpakuoja juos į Lietuvos Respublikos teritoriją įvežęs importuotojas, planuodamas šiuos gaminius panaudoti savo vykdomoje veikloje ir (ar) perleisti kitam asmeniui;
+
+2) gamintojo Lietuvos Respublikos teritorijoje supakuotų gaminių išpakavimas, kai šiuos gaminius išpakuoja juos supakavęs gamintojas, planuodamas šiuos gaminius panaudoti savo vykdomoje veikloje ir (ar) perleisti kitam asmeniui.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-445](../../pakeitimai/2025/XV-445.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16797
 
 20. Pakuočių vartotojas – asmuo, naudojantis ar vartojantis supakuotus (sufasuotus) produktus.
 Straipsnio dalies pakeitimai:
@@ -139,7 +150,9 @@ Papildyta straipsnio dalimi:
 
 23. Prekinė, arba pirminė, pakuotė (toliau – prekinė pakuotė) – pakuotė, kuri kartu su gaminiu sudaro prekinį vienetą ir pateikiama vartotojams ar gaminio naudotojams.
 
-24. Tiekimas Lietuvos Respublikos vidaus rinkai – tuščių ar gaminiais pripildytų pakuočių perleidimas už atlygį ar nemokamai kitam asmeniui Lietuvos Respublikos teritorijoje arba gaminiais pripildytų pakuočių sunaudojimas savoms reikmėms.
+24. Neteko galios nuo 2025-10-07
+Straipsnio dalies naikinimas:
+[Nr. XV-445](../../pakeitimai/2025/XV-445.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16797
 
 25. Transporto, arba tretinė, pakuotė (toliau – transporto pakuotė) – pakuotė, kuri palengvina prekinėje ar grupinėje pakuotėje supakuotų gaminių gabenimą, tvarkymą ir gabenimo bei tvarkymo metu apsaugo juos nuo pažeidimo. Transporto pakuotėms nepriklauso kelių, geležinkelių, laivų ir lėktuvų konteineriai.
 
@@ -163,7 +176,9 @@ Papildyta straipsnio dalimi:
 Papildyta straipsnio dalimi:
 [Nr. XIV-2951](../../pakeitimai/2024/XIV-2951.md), 2024-07-18, paskelbta TAR 2024-07-25, i. k. 2024-13618
 
-30. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos atliekų tvarkymo įstatyme.
+30. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos atliekų tvarkymo įstatyme, Lietuvos Respublikos mokesčio už aplinkos teršimą įstatyme.
+Straipsnio dalies pakeitimai:
+[Nr. XV-445](../../pakeitimai/2025/XV-445.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16797
 
 Straipsnio pakeitimai:
 Nr. X-286, 2005-06-30, Žin., 2005, Nr. 86-3206 (2005-07-16)
@@ -338,6 +353,10 @@ Nr. X-286, 2005-06-30, Žin., 2005, Nr. 86-3206 (2005-07-16)
 Papildyta straipsniu :
 [Nr. XI-1893](../../pakeitimai/2011/XI-1893.md), 2011-12-22, Žin., 2012, Nr. 6-191 (2012-01-10)
 
+3) jeigu Lietuvos Respublikos teritorijoje pagaminama ar įvežama (importuojama) į Lietuvos Respublikos teritoriją ir sunaudojama valstybės institucijos reikmėms ar perleidžiama kitai valstybės institucijai supakuota alyva, baterijos ir akumuliatoriai, apmokestinamieji gaminiai, transporto priemonės, elektros ir elektroninė įranga ar kita įranga arba gaminiai, skirti krašto apsaugos tikslams. Pakuočių atliekų, susidariusių valstybės institucijai naudojant šiuos gaminius ar įrangą, tvarkymas organizuojamas Atliekų tvarkymo įstatymo 4 straipsnio 1 dalyje nustatyta tvarka.
+Papildyta straipsnio punktu:
+[Nr. XV-445](../../pakeitimai/2025/XV-445.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16797
+
 Straipsnio pakeitimai:
 [Nr. XIII-1017](../../pakeitimai/2018/XIII-1017.md), 2018-01-12, paskelbta TAR 2018-01-23, i. k. 2018-01030
 
@@ -351,7 +370,9 @@ Straipsnio pakeitimai:
 
 3) aplinkos ministro nustatyta tvarka šviesti ir informuoti visuomenę vienkartinių plastikinių gaminių, nurodytų šio įstatymo 11 priede, atliekų prevencijos ir tvarkymo klausimais: apie esamus daugkartinius alternatyvius gaminius ir jų naudojimo galimybes, pakartotinio naudojimo sistemas, atliekų tvarkymo galimybes, taip pat geriausią tinkamo šių atliekų tvarkymo praktiką, taikomą pagal Atliekų tvarkymo įstatymo 41 straipsnį, taršos šiukšlėmis ir kitokio netinkamo šių atliekų šalinimo poveikį aplinkai, visų pirma jūros aplinkai, ir nuotekų kanalizacijos tinklui;
 
-4) apmokėti šios dalies 1 ir 2 punktuose nurodyto vienkartinių plastikinių gaminių, nurodytų šio įstatymo 11 priede, atliekų, išmestų į viešas surinkimo sistemas, ir šiukšlių išrinkimo, surinkimo, vežimo, apdorojimo išlaidas, taip pat šios dalies 3 punkte nurodyto visuomenės švietimo ir informavimo organizavimo ir vykdymo išlaidas, neviršijant šioms paslaugoms ekonomiškai efektyviai teikti būtinų išlaidų.
+4) apmokėti šios dalies 1 ir 2 punktuose nurodyto vienkartinių plastikinių gaminių, nurodytų šio įstatymo 11 priede, atliekų, išmestų į viešas surinkimo sistemas, ir šiukšlių išrinkimo, surinkimo, vežimo, apdorojimo išlaidas, įskaitant išlaidas, patirtas nustatant šio straipsnio 9 dalyje ir šio įstatymo 10 straipsnio 54 dalyje nurodytus referencinius skaičius, taip pat šios dalies 3 punkte nurodyto visuomenės švietimo ir informavimo organizavimo ir vykdymo išlaidas, neviršijant šioms paslaugoms ekonomiškai efektyviai teikti būtinų išlaidų.
+Straipsnio punkto pakeitimai:
+[Nr. XV-445](../../pakeitimai/2025/XV-445.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16797
 
 2. Be šio įstatymo 7 straipsnyje ir šio straipsnio 1 dalyje nustatytų pareigų, užpildytus ne didesnius kaip trijų litrų talpos gėrimų butelius pateikiantys Lietuvos Respublikos rinkai gamintojai ir importuotojai privalo užtikrinti, kad:
 
@@ -466,11 +487,23 @@ Straipsnio pakeitimai:
 
 10 straipsnis. Kolektyvaus pakuočių atliekų tvarkymo organizavimo reikalavimai
 
-1. Siekdami kolektyviai organizuoti pakuočių atliekų tvarkymą, gamintojai ir importuotojai gali steigti gamintojų ir importuotojų organizaciją (toliau – organizacija) ir (ar) tapti įsteigtos organizacijos dalyviais ir jai pavesti organizuoti pakuočių atliekų tvarkymą ir vykdyti šio įstatymo 7 straipsnio 1 dalies 2, 3, 4 punktuose ir 2 dalyje bei šio įstatymo 72 straipsnio 1 dalyje nustatytas pareigas arba organizacijai pavesti organizuoti pakuočių atliekų tvarkymą ir vykdyti šio įstatymo 7 straipsnio 1 dalies 2, 3, 4 punktuose ir 2 dalyje bei šio įstatymo 72 straipsnio 1 dalyje nustatytas pareigas netapdami organizacijos dalyviais. Gamintojai ir importuotojai, siekiantys organizuoti pakuočių atliekų tvarkymą kolektyviai, privalo kiekvienais metais iki gruodžio 1 dienos pavesti organizacijai organizuoti pakuočių atliekų tvarkymą ateinančiais kalendoriniais metais (išskyrus atvejus, kai gamintojas ar importuotojas ūkinę veiklą pradeda vykdyti po gruodžio 1 dienos. Šiuo atveju gamintojai ir importuotojai organizacijai privalo pavesti pareigų vykdymą per vieną mėnesį nuo registravimo Gamintojų ir importuotojų sąvade dienos). Gamintojai ir importuotojai, pavedę savo pareigas vykdyti vienai organizacijai, negali pavesti savo pareigų vykdymo kitai organizacijai einamųjų kalendorinių metų laikotarpiu (išskyrus atvejus, kai organizacijai išduotos licencijos galiojimas yra sustabdytas arba panaikintas).
+1. Siekdami kolektyviai organizuoti pakuočių atliekų tvarkymą, gamintojai ir importuotojai gali steigti gamintojų ir importuotojų organizaciją (toliau – organizacija) ir (ar) tapti įsteigtos organizacijos dalyviais, jai pavesti organizuoti pakuočių atliekų tvarkymą ir vykdyti šio įstatymo 7 straipsnio 1 dalies 2, 3, 4 punktuose ir 2 dalyje nustatytas pareigas arba organizacijai pavesti organizuoti pakuočių atliekų tvarkymą ir vykdyti šio įstatymo 7 straipsnio 1 dalies 2, 3, 4 punktuose ir 2 dalyje nustatytas pareigas netapdami organizacijos dalyviais. Pavedant organizacijai vykdyti šias pareigas, privaloma laikytis šių reikalavimų:
+
+1) siekdami kolektyviai organizuoti pakuočių atliekų tvarkymą ir vykdyti šio įstatymo 7 straipsnio 1 dalies 2, 3, 4 punktuose ir 2 dalyje nustatytas pareigas, gamintojai ir (ar) importuotojai pirmą kartą pavesti organizacijai vykdyti šias pareigas arba pakeisti organizaciją, kuri jų pavedimu ateinančiais kalendoriniais metais vykdys šias pareigas, gali ne vėliau kaip iki einamųjų metų gruodžio 1 dienos, išskyrus atvejus, kai gamintojas ir (ar) importuotojas pakuočių tiekimą Lietuvos Respublikos vidaus rinkai pradeda vykdyti po gruodžio 1 dienos;
+
+2) gamintojai ir importuotojai, kurie pakuočių tiekimą Lietuvos Respublikos vidaus rinkai pradeda vykdyti po gruodžio 1 dienos, vykdyti šioje dalyje nurodytas pareigas organizacijai gali pavesti per vieną mėnesį nuo šių gamintojų ir importuotojų užsiregistravimo aplinkos ministro nustatyta tvarka Vieningoje gaminių, pakuočių ir atliekų apskaitos informacinėje sistemoje dienos;
+
+3) gamintojai ir importuotojai, pavedę vienai organizacijai vykdyti šioje dalyje nurodytas pareigas, negali pavesti kitai organizacijai vykdyti šių pareigų tuo pačiu kalendorinių metų laikotarpiu, išskyrus atvejus, kai organizacijai, kuriai pavesta vykdyti šioje dalyje nurodytas pareigas, išduotos licencijos galiojimas sustabdomas arba panaikinamas;
+
+4) sustabdžius ar panaikinus organizacijai išduotos licencijos galiojimą, per vieną mėnesį gamintojai ir (ar) importuotojai gali pavesti kitai organizacijai einamaisiais metais vykdyti gamintojams ir (ar) importuotojams šioje dalyje nustatytas pareigas;
+
+5) visiems gamintojams ir (ar) importuotojams, kurie šios dalies 2 ir 4 punktuose nurodytais atvejais paveda organizacijai einamaisiais metais vykdyti šioje dalyje nurodytas pareigas po einamųjų kalendorinių metų I ketvirčio pabaigos, turi būti taikomos vienodos pareigų vykdymo sąlygos, tai yra vienodi pakuočių atliekų tvarkymo įkainiai, įsipareigojimas dėl Vyriausybės ar jos įgaliotos institucijos nustatytų pakuočių atliekų tvarkymo užduočių įvykdymo lygio, nuostolių kompensavimo tvarka, jeigu, organizacijai neįvykdžius įsipareigojimo įvykdyti Vyriausybės ar jos įgaliotos institucijos nustatytas pakuočių atliekų tvarkymo užduotis, gamintojams ir (ar) importuotojams reikėtų sumokėti mokestį už aplinkos teršimą pakuočių atliekomis, bet šiuo likusiu einamųjų metų laikotarpiu šios sąlygos gali skirtis nuo pareigų vykdymo sąlygų, kurios nuo šių einamųjų metų pradžios taikomos anksčiau šioje dalyje nustatytų pareigų vykdymą organizacijai pavedusiems gamintojams ir (ar) importuotojams.
+
 Straipsnio dalies pakeitimai:
 [Nr. XII-2586](../../pakeitimai/2016/XII-2586.md), 2016-06-30, paskelbta TAR 2016-07-13, i. k. 2016-20335
 [Nr. XIII-1017](../../pakeitimai/2018/XIII-1017.md), 2018-01-12, paskelbta TAR 2018-01-23, i. k. 2018-01030
 [Nr. XIV-596](../../pakeitimai/2021/XIV-596.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23516
+[Nr. XV-445](../../pakeitimai/2025/XV-445.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16797
 
 2. Organizacija steigiama ir veikia, gamintojai ir importuotojai jos veikloje dalyvauja Atliekų tvarkymo įstatymo nustatyta tvarka.
 
@@ -508,15 +541,25 @@ Papildyta straipsnio dalimi:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-408](../../pakeitimai/2021/XIV-408.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14791
 
-51. Organizacija privalo Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka ir terminais licencijas išduodančiai institucijai pateikti banko garantiją ar laidavimo draudimo sutartį, įrodančią, kad bus finansuojamas komunalinių atliekų sraute susidarančių pakuočių atliekų tvarkymas, įskaitant pakuočių atliekų rūšiuojamojo surinkimo sistemos infrastruktūrą, jos įrengimą, atnaujinimą, priežiūrą ir plėtrą, šių paslaugų ir veiklų administravimą, sumai, lygiai 1/4 komunalinių atliekų sraute susidarančių pakuočių atliekų rūšiuojamajam surinkimui, vežimui, paruošimui naudoti, įskaitant pradinį apdorojimą, ir naudojimui bei Vyriausybės nustatytų pakuočių atliekų tvarkymo užduočių vykdymui skirtos lėšų sumos, nurodytos organizacijos metinėje ataskaitoje apie praėjusių ataskaitinių metų atliekų tvarkymo veiklos organizavimo plano vykdymą ir atliekų tvarkymo finansavimo schemoje ir visuomenės švietimo ir informavimo atliekų tvarkymo klausimais programoje numatytų priemonių įgyvendinimą. Tokių dokumentų sudarymo, pateikimo ir jų reikalavimų vykdymo tvarką, lėšų, gautų pagal šiuos dokumentus, kaupimo, naudojimo ir grąžinimo tvarką nustato Vyriausybė ar jos įgaliota institucija.
+51. Organizacija privalo aplinkos ministro nustatyta tvarka ir terminais licencijas išduodančiai institucijai pateikti banko garantiją ir (ar) laidavimo draudimo sutartį, įrodančią, kad bus finansuojamas komunalinių atliekų sraute susidarančių pakuočių atliekų tvarkymas, įskaitant pakuočių atliekų rūšiuojamojo surinkimo sistemos infrastruktūrą, jos įrengimą, atnaujinimą, priežiūrą ir plėtrą, šių paslaugų ir veiklų administravimą, už sumą, lygią 1/4 komunalinių atliekų sraute susidarančių pakuočių atliekų rūšiuojamajam surinkimui, vežimui, paruošimui naudoti, įskaitant pradinį apdorojimą, ir naudojimui skirtos lėšų sumos, nurodytos organizacijos metinėje ataskaitoje apie praėjusių ataskaitinių metų atliekų tvarkymo veiklos organizavimo plano vykdymą ir atliekų tvarkymo finansavimo schemoje ir visuomenės švietimo ir informavimo pakuočių atliekų prevencijos ir tvarkymo klausimais programoje numatytų priemonių įgyvendinimą. Tokių dokumentų sudarymo, pateikimo ir jų reikalavimų vykdymo tvarką, lėšų, gautų pagal šiuos dokumentus, kaupimo, naudojimo ir grąžinimo tvarką nustato aplinkos ministras.
 Papildyta straipsnio dalimi:
 [Nr. XIV-408](../../pakeitimai/2021/XIV-408.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14791
+Straipsnio dalies pakeitimai:
+[Nr. XV-445](../../pakeitimai/2025/XV-445.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16797
 
-52. Organizacija šio straipsnio 42 dalyje nurodytas išlaidas turi finansuoti proporcingai pagal tokių atliekų, išmestų į viešas surinkimo sistemas, ir šiukšlių svorį bei proporcingai jos dalyvių ir jai organizuoti vienkartinių plastikinių gaminių, nurodytų šio įstatymo 11 priede, atliekų, išmestų į viešas surinkimo sistemas, ir šiukšlių išrinkimo ir tvarkymo finansavimą sutartiniais pagrindais pavedusių gamintojų ir importuotojų užimamai rinkos daliai, kuri Vyriausybės įgaliotos institucijos nustatyta tvarka apskaičiuojama pagal šių gamintojų ir importuotojų bei dalyvių deklaruotą ataskaitiniu laikotarpiu Lietuvos Respublikos rinkai pateiktų užpildytų vienkartinių plastikinių gaminių, nurodytų šio įstatymo 11 priede, kiekį.
+52. Naujos organizacijos, gavusios pakuočių atliekų tvarkymo organizavimo licenciją, pirmaisiais kalendoriniais šios organizacijos veiklos metais teikiamos banko garantijos ir (ar) laidavimo draudimo suma aplinkos ministro nustatyta tvarka apskaičiuojama remiantis pakuočių atliekų tvarkymo organizavimo licenciją turinčių organizacijų pateiktų banko garantijų ir (ar) laidavimo draudimo sutarčių duomenų vidurkiu ir pakuočių atliekų tvarkymo organizavimo licenciją gavusios naujos organizacijos planuojama užimti rinkos dalimi.
+Papildyta straipsnio dalimi:
+[Nr. XV-445](../../pakeitimai/2025/XV-445.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16797
+
+53. Organizacija šio straipsnio 42 dalyje nurodytas išlaidas turi finansuoti proporcingai pagal tokių atliekų, išmestų į viešas surinkimo sistemas, ir šiukšlių svorį bei proporcingai jos dalyvių ir jai organizuoti vienkartinių plastikinių gaminių, nurodytų šio įstatymo 11 priede, atliekų, išmestų į viešas surinkimo sistemas, ir šiukšlių išrinkimo ir tvarkymo finansavimą sutartiniais pagrindais pavedusių gamintojų ir importuotojų užimamai rinkos daliai, kuri Vyriausybės įgaliotos institucijos nustatyta tvarka apskaičiuojama pagal šių gamintojų ir importuotojų bei dalyvių deklaruotą ataskaitiniu laikotarpiu Lietuvos Respublikos rinkai pateiktų užpildytų vienkartinių plastikinių gaminių, nurodytų šio įstatymo 11 priede, kiekį.
 Papildyta straipsnio dalimi:
 [Nr. XIV-596](../../pakeitimai/2021/XIV-596.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23516
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-445](../../pakeitimai/2025/XV-445.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16797
 
-53. Apskaičiuojant vienkartinių plastikinių gaminių, nurodytų šio įstatymo 11 priede, atliekų, išmestų į viešas surinkimo sistemas, ir šiukšlių svorį, kuriuo remiantis nustatomas šio straipsnio 42 dalyje nurodytas finansavimas, vadovaujamasi aplinkos ministro nustatytais referenciniais skaičiais, apibrėžiančiais, kiek vienkartinių plastikinių gaminių, nurodytų šio įstatymo 11 priede:
+54. Apskaičiuojant vienkartinių plastikinių gaminių, nurodytų šio įstatymo 11 priede, atliekų, išmestų į viešas surinkimo sistemas, ir šiukšlių svorį, kuriuo remiantis nustatomas šio straipsnio 42 dalyje nurodytas finansavimas, vadovaujamasi aplinkos ministro nustatytais referenciniais skaičiais, apibrėžiančiais, kiek vienkartinių plastikinių gaminių, nurodytų šio įstatymo 11 priede:
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-445](../../pakeitimai/2025/XV-445.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16797
 
 1) suvartojama viešose vietose (viešuose paplūdimiuose, vandens telkiniuose ir jų pakrantėse, miškuose, parkuose, skveruose, aikštelėse, stotelėse, pakelėse ir pan.) iš visų Lietuvos Respublikos rinkai pateikiamų;
 
@@ -550,6 +593,23 @@ Papildyta straipsnio dalimi:
 11. Organizacija, vadovaudamasi aplinkos ministro tvirtinamais kriterijais, kuriais remiantis aplinkos ministro nustatytais atvejais turi būti diferencijuojami organizacijų įkainių dydžiai atsižvelgus į pakuočių savybes, nustatydama organizacijos įkainių dydžius, juos diferencijuoja atsižvelgdama į pakuočių patvarumą, taisomumą ir į tai, ar pakuotėse yra pavojingųjų medžiagų.
 Papildyta straipsnio dalimi:
 [Nr. XIV-408](../../pakeitimai/2021/XIV-408.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14791
+
+12. Vykdydama pakuočių atliekų tvarkytojų, su kuriais sudarė šio straipsnio 4 dalies 2–4 punktuose nurodytas sutartis, sutartinių įsipareigojimų kontrolę, organizacija turi teisę atlikti šių pakuočių atliekų tvarkytojų patikrinimus, kad įsitikintų, ar teisinga jų pateikiama informacija apie surenkamų, vežamų, paruošiamų naudoti, naudojamų pakuočių atliekų kiekį. Kilus įtarimų, kad šie pakuočių atliekų tvarkytojai galimai pažeidžia pakuočių atliekų tvarkymą reglamentuojančių teisės aktų reikalavimus, organizacija privalo apie šiuos įtariamus pažeidimus ne vėliau kaip per 2 darbo dienas nuo dienos, kai kilo šie įtarimai atlikus pakuočių atliekų tvarkytojo patikrinimą, raštu informuoti aplinkos apsaugos valstybinę kontrolę vykdančią instituciją, pateikdama duomenis, informaciją ir (ar) dokumentus, kurie patvirtina šio įtariamo pažeidimo faktą.
+Papildyta straipsnio dalimi:
+[Nr. XV-445](../../pakeitimai/2025/XV-445.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16797
+
+13. Jeigu kontrolės tarybai atliekant šio straipsnio 7 dalies 1 ir 2 punktuose nurodytų sutartinių įsipareigojimų vykdymo kontrolę kyla įtarimų, kad subjektai, nurodyti šio straipsnio 7 dalies 1 ir 2 punktuose, galimai pažeidžia pakuočių atliekų tvarkymą reglamentuojančių teisės aktų reikalavimus, kontrolės taryba privalo apie įtariamus pažeidimus ne vėliau kaip per 2 darbo dienas nuo dienos, kai kilo šie įtarimai vykdant sutartinių įsipareigojimų vykdymo kontrolę, raštu informuoti, pateikdama duomenis, informaciją ir (ar) dokumentus, kurie patvirtina šių įtariamų pažeidimų faktą:
+
+1) licencijuojamos veiklos priežiūrą vykdančią instituciją ir licencijas išduodančią instituciją, jeigu kyla įtarimų, kad pakuočių atliekų tvarkymą reglamentuojančių teisės aktų reikalavimus galimai pažeidžia organizacija;
+
+2) aplinkos apsaugos valstybinę kontrolę vykdančią instituciją, jeigu kyla įtarimų, kad pakuočių atliekų tvarkymą reglamentuojančių teisės aktų reikalavimus galimai pažeidžia gamintojas, importuotojas ar pakuočių atliekų tvarkytojas.
+
+Papildyta straipsnio dalimi:
+[Nr. XV-445](../../pakeitimai/2025/XV-445.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16797
+
+14. Kontrolės taryba privalo kiekvienais metais iki balandžio 1 dienos ją sudariusiai organizacijai pateikti apibendrintą informaciją apie kontrolės rezultatus, tai yra kiek organizuota subjektų patikrinimų, nustatyta sutartinių įsipareigojimų pažeidimų, pastebėta atvejų, kad subjektai galimai pažeidė pakuočių atliekų tvarkymą reglamentuojančių teisės aktų reikalavimus, ar apie šiuos atvejus informuota licencijuojamos veiklos priežiūrą vykdanti institucija, licencijas išduodanti institucija ir (ar) aplinkos apsaugos valstybinę kontrolę vykdanti institucija, kaip numatyta šio straipsnio 13 dalyje. Organizacija šią informaciją ne vėliau kaip per 5 darbo dienas nuo jos gavimo dienos paskelbia savo interneto svetainėje. Ši informacija turi būti nuolat viešai prieinama organizacijos interneto svetainėje.
+Papildyta straipsnio dalimi:
+[Nr. XV-445](../../pakeitimai/2025/XV-445.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16797
 
 Straipsnio pakeitimai:
 Nr. X-286, 2005-06-30, Žin., 2005, Nr. 86-3206 (2005-07-16)
@@ -1020,3 +1080,8 @@ Lietuvos Respublikos pakuočių ir pakuočių atliekų tvarkymo įstatymo Nr. IX
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2951](../../pakeitimai/2024/XIV-2951.md), 2024-07-18, paskelbta TAR 2024-07-25, i. k. 2024-13618
 Lietuvos Respublikos pakuočių ir pakuočių atliekų tvarkymo įstatymo Nr. IX-517 2 straipsnio pakeitimo ir Įstatymo papildymo 8-3 straipsniu įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-445](../../pakeitimai/2025/XV-445.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16797
+Lietuvos Respublikos pakuočių ir pakuočių atliekų tvarkymo įstatymo Nr. IX-517 2, 6, 7, 7-1, 7-2, 10, 11-2 straipsnių pakeitimo ir Įstatymo papildymo 10-1 straipsniu įstatymas
