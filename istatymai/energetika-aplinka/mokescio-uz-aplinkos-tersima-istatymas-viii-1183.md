@@ -16,6 +16,10 @@ Vilnius
 
 3. Šio įstatymo nuostatos suderintos su Europos Sąjungos teisės aktais, nurodytais šio įstatymo 9 priede.
 
+4. Asmens duomenys tvarkomi vadovaujantis Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatymu, 2016 m. balandžio 27 d. Europos Parlamento ir Tarybos reglamentu (ES) 2016/679 dėl fizinių asmenų apsaugos tvarkant asmens duomenis ir dėl laisvo tokių duomenų judėjimo ir kuriuo panaikinama Direktyva 95/46/EB (Bendruoju duomenų apsaugos reglamentu) ir kitais teisės aktais, reglamentuojančiais asmens duomenų tvarkymą ir mokesčių administravimą.
+Papildyta straipsnio dalimi:
+[Nr. XV-446](../../pakeitimai/2025/XV-446.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16799
+
 2 straipsnis. Pagrindinės šio įstatymo sąvokos
 
 1. Akumuliatorius – daugkartinis cheminis elektros srovės šaltinis, kurio veikimas grindžiamas grįžtamosiomis elektrocheminėmis reakcijomis ir kurį iškrautą vėl galima įkrauti, leidžiant per jį priešingos krypties nuolatinę srovę.
@@ -28,7 +32,9 @@ Vilnius
 
 5. Kilimo ir tūpimo ciklas – ciklas, apimantis orlaivio riedėjimą žeme, kilimą, aukštėjimą, artėjimą, tūpimą ir visus kitus jo manevrus, atliekamus mažesniame negu 3 000 pėdų (914,4 metro) aukštyje.
 
-6. Kombinuota pakuotė – daugiasluoksnė pakuotė, sudaryta iš kelių medžiagų.
+6. Neteko galios nuo 2025-10-07
+Straipsnio dalies naikinimas:
+[Nr. XV-446](../../pakeitimai/2025/XV-446.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16799
 
 7. Laikinai leidžiamos taršos normatyvas – taršos integruotos prevencijos ir kontrolės leidime ar taršos leidime (toliau – leidimas) konkrečiam objektui ar įrenginiui konkrečiu atveju ir konkrečiam laikotarpiui nustatomo tam tikro teršalo kiekio, tam tikrą laiką, kol bus galima nustatyti didžiausios leidžiamos taršos normatyvą, galimo išmesti į aplinką per laiko vienetą, rodiklis.
 
@@ -53,7 +59,9 @@ Straipsnio punkto pakeitimai:
 
 1) pagaminta taip, kad ją sudarančias medžiagas būtų galima perdirbti į produktus, atitinkančius tiems produktams Europos Sąjungoje ir (ar) tik Lietuvos Respublikoje taikomus standartus, arba ją sudarančias medžiagas būtų galima biologiškai suskaidyti taip, kad didžioji pagaminto komposto dalis galėtų skaidytis į anglies dioksidą, biomasę ir vandenį, ir (ar)
 
-2) tapusi atlieka, Lietuvos Respublikos atliekų tvarkymo įstatyme nurodytame Gaminių ir (ar) pakuočių atliekų sutvarkymą įrodančius dokumentus turinčių teisę išrašyti atliekų tvarkytojų sąraše nurodytų atliekų naudotojų (perdirbėjų) perdirbama ar tokiame sąraše nurodytų atliekų eksportuotojų išvežama (eksportuojama) į Europos Sąjungos valstybes nares perdirbti į produktus, atitinkančius tiems produktams Europos Sąjungoje ir (ar) tik Lietuvos Respublikoje taikomus standartus.
+2) tapusi atlieka, Lietuvos Respublikos atliekų tvarkymo įstatyme nurodytame Gaminių ir (ar) pakuočių atliekų sutvarkymą įrodančius dokumentus turinčių teisę išrašyti atliekų tvarkytojų sąraše nurodytų atliekų naudotojų (perdirbėjų) perdirbama ar tokiame sąraše nurodytų atliekų eksportuotojų išvežama (eksportuojama) į valstybes nares perdirbti į produktus, atitinkančius tiems produktams Europos Sąjungoje ir (ar) tik Lietuvos Respublikoje taikomus standartus.
+Straipsnio punkto pakeitimai:
+[Nr. XV-446](../../pakeitimai/2025/XV-446.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16799
 
 13. Sąvartyne šalinamos atliekos – nepavojingųjų atliekų sąvartyne šalinamos atliekos, išskyrus nepavojingųjų atliekų sąvartyno atskirose sekcijose šalinamas asbesto atliekas; inertinių atliekų sąvartyne šalinamos atliekos ir nepavojingųjų atliekų sąvartyno atskirose sekcijose šalinamos asbesto atliekos; pavojingųjų atliekų sąvartyne šalinamos pavojingosios atliekos.
 
@@ -177,7 +185,7 @@ Straipsnio dalies pakeitimai:
 4) iki 2017 m. gruodžio 31 d. sąvartyne saugotas ir teisės aktų nustatyta tvarka pripažintas pašalintomis po mišrių komunalinių atliekų apdorojimo likusias netinkamas pakartotinai panaudoti ir perdirbti, tačiau energetinę vertę turinčias komunalines atliekas.
 
 9. Po mišrių komunalinių atliekų apdorojimo likusios netinkamos pakartotinai panaudoti ir perdirbti, energetinę vertę turinčios atliekos, kurios iki 2020 m. gruodžio 31 d. buvo perduotos saugoti sąvartyne, tačiau teisės aktų nustatyta tvarka buvo pripažintos pašalintomis, apmokestinamos mokesčiu už aplinkos teršimą sąvartyne šalinamomis atliekomis, taikant tarifą, galiojusį šių atliekų perdavimo saugoti dieną.
-6 straipsnio redakcija nuo 2028-01-01:
+TAR pastaba. 6 straipsnio redakcija nuo 2028-01-01:
 
 6 straipsnis. Mokesčio lengvatos
 
@@ -201,17 +209,14 @@ Straipsnio dalies pakeitimai:
 
 8. Nuo mokesčio už aplinkos teršimą sąvartyne šalinamomis atliekomis atleidžiami sąvartynų operatoriai už:
 
-1) šalintas fosfogipso atliekas;
+1) šalintas pavojingųjų atliekų sąvartyne po pavojingųjų atliekų deginimo susidariusias pavojingąsias atliekas (dugno ir lakiuosius pelenus);
 
-2) šalintas pavojingųjų atliekų sąvartyne po pavojingųjų atliekų deginimo susidariusias pavojingąsias atliekas (dugno ir lakiuosius pelenus);
-
-3) šalintas pavojingųjų atliekų sąvartyne cheminėmis medžiagomis užterštų teritorijų atliekas, kurių sąrašą tvirtina aplinkos ministras;
-
-4) iki 2017 m. gruodžio 31 d. sąvartyne saugotas ir teisės aktų nustatyta tvarka pripažintas pašalintomis po mišrių komunalinių atliekų apdorojimo likusias netinkamas pakartotinai panaudoti ir perdirbti, tačiau energetinę vertę turinčias komunalines atliekas.
+2) šalintas pavojingųjų atliekų sąvartyne cheminėmis medžiagomis užterštų teritorijų atliekas, kurių sąrašą tvirtina aplinkos ministras.
 
 Straipsnio pakeitimai:
 [Nr. XIV-1709](../../pakeitimai/2022/XIV-876.md), 2022-12-20, paskelbta TAR 2022-12-30, i. k. 2022-27558
 [Nr. XIV-2174](../../pakeitimai/2023/XIV-2174.md), 2023-09-21, paskelbta TAR 2023-10-03, i. k. 2023-19346
+[Nr. XV-449](../../pakeitimai/2025/XV-446.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16802
 
 7 straipsnis. Mokesčio tarifų nustatymo ir jų indeksavimo tvarka
 
@@ -948,7 +953,7 @@ SĄVARTYNE ŠALINAMŲ ATLIEKŲ SĄRAŠAS IR MOKESČIO UŽ APLINKOS TERŠIMĄ TAR
  Atliekų rūšis
  Tarifas, Eur/t
 
- 1. Nepavojingųjų atliekų sąvartyne šalinamos atliekos, išskyrus atskirose sekcijose šalinamas asbesto atliekas
+ 1. Nepavojingųjų atliekų sąvartyne šalinamos atliekos, išskyrus šio priedo 2 punkte nurodytas atskirose sekcijose šalinamas asbesto atliekas ir nepavojingųjų atliekų sąvartyne šalinamas fosfogipso atliekas
  50,00
 
  2. Nepavojingųjų atliekų sąvartyno atskirose sekcijose šalinamos asbesto atliekos
@@ -960,9 +965,13 @@ SĄVARTYNE ŠALINAMŲ ATLIEKŲ SĄRAŠAS IR MOKESČIO UŽ APLINKOS TERŠIMĄ TAR
  4. Pavojingųjų atliekų sąvartyne šalinamos atliekos
  50,00
 
+ Punkto redakcija nuo 2026-07-01 5. Nepavojingųjų atliekų sąvartyne šalinamos fosfogipso atliekos. TAR pastaba. 5 punkto  nuostata taikomos apskaičiuojant ir deklaruojant 2026–2029 metų mokestinių laikotarpių mokestį už aplinkos teršimą sąvartyne šalinamomis atliekomis
+ 0,50
+
 TAR pastaba. 8 priedo nuostatos taikomos apskaičiuojant ir deklaruojant 2023 metų ir vėlesnių metų mokestinio laikotarpio mokestį už aplinkos teršimą.
 Priedo pakeitimai:
 [Nr. XIV-876](../../pakeitimai/2022/XIV-876.md), 2021-12-23, paskelbta TAR 2022-01-06, i. k. 2022-00168
+[Nr. XV-446](../../pakeitimai/2025/XV-446.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16799
 
 Lietuvos Respublikos
 mokesčio už aplinkos teršimą įstatymo
@@ -1157,3 +1166,13 @@ Lietuvos Respublikos mokesčio už aplinkos teršimą įstatymo Nr. VIII-1183 9 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-359](../../pakeitimai/2025/XIV-3118.md), 2025-06-26, paskelbta TAR 2025-06-30, i. k. 2025-12020
 Lietuvos Respublikos mokesčio už aplinkos teršimą įstatymo Nr. VIII-1183 9 straipsnio pakeitimo įstatymo Nr. XIV-3118 1 straipsnio pakeitimo įstatymas
+
+19.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-449](../../pakeitimai/2025/XV-446.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16802
+Lietuvos Respublikos mokesčio už aplinkos teršimą įstatymo Nr. VIII-1183 pakeitimo įstatymo Nr. XIII-3158 2 straipsnio pakeitimo įstatymas
+
+20.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-446](../../pakeitimai/2025/XV-446.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16799
+Mokesčio už aplinkos teršimą įstatymo Nr. VIII-1183 1, 2, 4, 6, 7, 9, 11, 12 straipsnių ir 3, 7, 8 priedų pakeitimo
