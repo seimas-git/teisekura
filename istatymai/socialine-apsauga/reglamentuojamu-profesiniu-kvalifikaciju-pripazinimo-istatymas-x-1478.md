@@ -1,10 +1,5 @@
 Įstatymas paskelbtas: Žin. 2008, Nr. 47-1747, i. k. 1081010ISTA00X-1478
 
-TAR pastaba. Iki 2024-10-03 įstatymo Nr. XIV-3013 įsigaliojimo dienos (2024-10-11) Lietuvos Respublikos kompetentingų institucijų priimti sprendimai dėl Rumunijoje įgytos bendrosios praktikos slaugytojo kvalifikacijos, kuri neatitiko minimalių rengimo reikalavimų, pripažinimo galioja ir įsigaliojus 2024-10-03  įstatymui  Nr. XIV-3013.
-Lietuvos Respublikos Seimas, Įstatymas
-[Nr. XIV-3013](../../pakeitimai/2024/XIV-3013.md), 2024-10-03, paskelbta TAR 2024-10-10, i. k. 2024-17778
-Lietuvos Respublikos reglamentuojamų profesinių kvalifikacijų pripažinimo įstatymo Nr. X-1478 29, 31 straipsnių ir 6 priedo pakeitimo įstatymas
-
 Nauja redakcija nuo 2016-01-18:
 [Nr. XII-2233](../../pakeitimai/2015/XII-2233.md), 2015-12-22, paskelbta TAR 2016-01-06, i. k. 2016-00361
 
@@ -415,7 +410,9 @@ Straipsnio dalies pakeitimai:
 
 Tais atvejais, kai paslauga teikiama naudojant įsisteigimo valstybės narės suteiktą profesinį vardą arba naudojantis paslaugos teikėjo kvalifikacija, kompetentinga institucija gali reikalauti, kad paslaugos teikėjas suteiktų paslaugos gavėjui tokią informaciją:
 
-1) registro, kuriame jis įregistruotas, pavadinimą, jo registracijos numerį arba lygiavertes tame registre nurodytas tapatumo nustatymo priemones, jeigu paslaugos teikėjas yra įregistruotas komerciniame registre ar panašiame viešajame registre;
+1) valstybės narės, išskyrus Lietuvos Respubliką, registro, kuriame jis įregistruotas, pavadinimą, jo registracijos numerį arba lygiavertes tame registre nurodytas tapatumo nustatymo priemones, jeigu paslaugos teikėjas yra įregistruotas komerciniame registre ar panašiame viešajame registre;
+Straipsnio punkto pakeitimai:
+[Nr. XV-496](../../pakeitimai/2025/XV-496.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17650
 
 2) institucijos, įgaliotos teisės aktų nustatyta tvarka išduoti tokį leidimą, pavadinimą ir adresą, jeigu veiklai vykdyti įsisteigimo valstybėje narėje būtinas leidimas;
 
@@ -832,13 +829,27 @@ Straipsnio dalies pakeitimai:
 
 1) išsamių mokslų, kuriais grindžiama bendroji slauga, žinių ir pakankamą supratimą apie sveiko ir sergančio žmogaus sandarą, fiziologines funkcijas ir elgseną, taip pat ryšį tarp asmens sveikatos būklės ir fizinės bei socialinės aplinkos;
 
-2) žinių apie profesijos pobūdį bei etiką ir bendruosius sveikatos priežiūros bei slaugos principus;
+2) žinių apie bendrosios praktikos slaugytojo profesijos pobūdį bei etiką ir bendruosius sveikatos priežiūros bei slaugos principus;
+Straipsnio punkto pakeitimai:
+[Nr. XV-496](../../pakeitimai/2025/XV-496.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17650
 
 3) pakankamą klinikinę patirtį (parenkamą pagal jos mokomąją vertę ir įgyjamą prižiūrint kvalifikuotam slaugos personalui tose mokymo bazėse, kuriose kvalifikuoto personalo skaičius ir įranga atitinka paciento slaugymo reikalavimus);
 
 4) gebėjimą dalyvauti praktiškai rengiant sveikatos priežiūros personalą ir darbo su tokiu personalu patirtį;
 
-5) darbo su kitais sveikatos priežiūros sektoriaus darbuotojais patirtį.
+5) darbo su kitais sveikatos priežiūros sektoriaus darbuotojais patirtį;
+
+6) gebėjimą teikti individualizuotą slaugą ir įgalinti pacientus, jų giminaičius ir kitus susijusius asmenis veiksmingai užsiimti savirūpa ir taikyti sveikos gyvensenos principus;
+Papildyta straipsnio punktu:
+[Nr. XV-496](../../pakeitimai/2025/XV-496.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17650
+
+7) gebėjimą plėtoti veiksmingą lyderystės metodą, taip pat sprendimų priėmimo įgūdžių;
+Papildyta straipsnio punktu:
+[Nr. XV-496](../../pakeitimai/2025/XV-496.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17650
+
+8) žinių apie technines inovacijas, susijusias su sveikatos priežiūra ir slaugos metodais.
+Papildyta straipsnio punktu:
+[Nr. XV-496](../../pakeitimai/2025/XV-496.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17650
 
 7. Pateikiamas bendrosios praktikos slaugytojo formalios kvalifikacijos įrodymas patvirtina, kad specialistas, nesvarbu, ar jo rengimas vyko universitetuose, ar aukštojo mokslo institucijose, pripažintose lygiavertėse universitetams, ar profesinėse mokyklose, rengiančiose slaugytojus, arba pagal slaugos profesinio rengimo programas, turi turėti bent šias kompetencijas:
 
@@ -914,7 +925,11 @@ GYDYTOJAI ODONTOLOGAI
 
 4) pakankamai klinikinių disciplinų ir metodikos žinių, leidžiančių gydytojui odontologui visapusiškai susipažinti su dantų, burnos, žandikaulių ir su jais susijusių audinių anomalijomis, pakitimais ir ligomis, su profilaktine, diagnostine ir terapine odontologija;
 
-5) atitinkamą klinikinę patirtį esant tinkamai priežiūrai.
+5) atitinkamą klinikinę patirtį esant tinkamai priežiūrai;
+
+6) pakankamai skaitmeninės odontologijos žinių ir gerai suprasti jos naudojimą ir saugų taikymą praktikoje.
+Papildyta straipsnio punktu:
+[Nr. XV-496](../../pakeitimai/2025/XV-496.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17650
 
 4. Pagrindinis gydytojų odontologų rengimas turi suteikti jiems įgūdžių, būtinų visiems veiksmams atlikti, įskaitant dantų, burnos, žandikaulių ir kitų audinių anomalijų ir ligų profilaktiką, diagnostiką ir gydymą.
 
@@ -1111,17 +1126,28 @@ VAISTININKAI
 
 3. Šio straipsnio 2 dalyje nurodytas rengimas turi apimti bent šio įstatymo 3 priedo 3.6.1 papunktyje nurodytą studijų programą.
 
-4. Asmuo, baigęs vaistininkų rengimą, privalo turėti pakankamai žinių ir įgūdžių apie:
+4. Asmuo, baigęs vaistininkų rengimą, privalo turėti tokių žinių ir įgūdžių:
 
-1) vaistinius preparatus ir jiems gaminti naudojamas medžiagas;
+1) pakankamai žinių apie vaistinius preparatus ir jiems gaminti naudojamas medžiagas;
 
-2) vaistinių preparatų gamybos technologiją ir fizinius, cheminius, biologinius ir mikrobiologinius vaistinių preparatų tyrimus;
+2) pakankamai žinių apie vaistinių preparatų gamybos technologiją ir fizinius, cheminius, biologinius ir mikrobiologinius vaistinių preparatų tyrimus;
 
-3) metabolizmą, vaistinių preparatų ir toksinių medžiagų poveikį organizmui ir vaistinių preparatų vartojimą;
+3) pakankamai žinių apie metabolizmą, vaistinių preparatų ir toksinių medžiagų poveikį organizmui ir vaistinių preparatų vartojimą;
 
-4) mokslinius duomenis apie vaistinius preparatus, kurie leidžia suteikti teisingą informaciją apie vaistinius preparatus;
+4) pakankamai žinių vertinti mokslinius duomenis apie vaistinius preparatus, kad gebėtų suteikti reikiamą informaciją apie šiuos preparatus, remdamasis savo žiniomis;
 
-5) teisinius ir kitus reikalavimus, kuriuos reikia išmanyti siekiant užsiimti farmacine veikla.
+5) pakankamai žinių apie teisinius ir kitus reikalavimus, kuriuos reikia išmanyti siekiant užsiimti farmacine veikla;
+
+6) pakankamai žinių apie klinikinę farmaciją ir farmacinę rūpybą, taip pat jų praktinio taikymo įgūdžių;
+
+7) pakankamai žinių ir įgūdžių, susijusių su visuomenės sveikata ir jos poveikiu sveikatinimui ir ligų valdymui;
+
+8) pakankamai žinių ir įgūdžių, susijusių su tarpdalykiniu ir daugiadalykiu bendradarbiavimu, tarpšakine praktika ir komunikacija;
+
+9) pakankamai žinių apie informacines ir skaitmenines technologijas, reikalingas jo veikloje, ir jų praktinio taikymo įgūdžių.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-496](../../pakeitimai/2025/XV-496.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17650
 
 43 straipsnis. Vaistininkų profesinė veikla
 
@@ -1545,7 +1571,9 @@ Papildyta straipsniu:
 
 3. Lietuvos Respublikos Vyriausybė paskiria kompetentingas institucijas pateikti kitoms valstybėms narėms šio straipsnio 1 ir 2 dalyse nurodytą informaciją ir ją tvarkyti.
 
-4. Lietuvos Respublikos kompetentingos institucijos naudojasi Lietuvos Respublikos registruose ir informacinėse sistemose tvarkoma informacija apie paskirtus draudimus asmenims, užsiimantiems veikla, nurodyta šio straipsnio 2 dalyje, ir šią informaciją pateikia kitoms valstybėms narėms.
+4. Lietuvos Respublikos kompetentingos institucijos naudojasi Lietuvos Respublikos registrų informacinėse sistemose, valstybės informacinėse sistemose ir vidaus administravimo informacinėse sistemose tvarkoma informacija apie paskirtus draudimus asmenims, užsiimantiems veikla, nurodyta šio straipsnio 2 dalyje, ir šią informaciją pateikia kitoms valstybėms narėms.
+Straipsnio dalies pakeitimai:
+[Nr. XV-496](../../pakeitimai/2025/XV-496.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17650
 
 5. Įspėjimo sistemos organizavimo tvarką ir informacijos, nurodytos šio straipsnio 1 ir 2 dalyse, tvarkymo procedūras nustato Lietuvos Respublikos Vyriausybė ar jos įgaliota institucija.
 
@@ -2056,8 +2084,8 @@ Lentelė. Pagrindinių medicinos studijų formalios kvalifikacijos įrodymų pav
  Atskaitos data
 
  1.
- Belgija / België / Belgique / Belgien
- Diploma van arts / Diplôme de docteur en médecine
+ Belgija / België /  Belgique / Belgien
+ Diploma van arts / Diplôme de docteur en médecine Diplôme de „médecin“ / Master in de geneeskunde
  – Les universités / De universiteiten – Le Jury compétent d'enseignement de la Communauté française / De bevoegde Examencommissie van de Vlaamse Gemeenschap
 
  1976 m. gruodžio 20 d.
@@ -2065,22 +2093,22 @@ Lentelė. Pagrindinių medicinos studijų formalios kvalifikacijos įrodymų pav
  2.
  Bulgarija / България
  Диплома за висше образование на образователно-квалификационна степен „магистър“ по „Медицина“ и професионална квалификация „Магистър-лекар“
- Медицински факултет във Висше медицинско училище (Медицински университет, Висш медицински институт в Република България)
+ Университет
 
  2007 m. sausio 1 d.
 
  3.
- Čekijos Respublika /  Česká republika
+ Čekija / Česko
  Diplom o ukončení studia ve studijním programu všeobecné lékařství (doktor medicíny, MUDr.)
  Lékářská fakulta univerzity v České republice
- Vysvědčení o státní rigorózní zkoušce
+
  2004 m. gegužės 1 d.
 
  4.
  Danija /  Danmark
- Bevis for bestået lægevidenska- belig embedseksamen
- Medicinsk universitetsfakultet
- – Autorisation som læge, udstedt af Sundhedsstyrelsen og – Tilladelse til selvstændigt virke som læge (dokumentation for gennemført praktisk uddannelse), udstedt af Sundhedsstyrelsen
+ Bevis for kandidatuddannelsen i medicin (cand.med.)  Bevis for bestået lægevidenskabelig embedseksamen (cand.med.)
+ Universitet
+ 1. Autorisation som læge 2. Tilladelse til selvstændigt virke som læge
  1976 m. gruodžio 20 d.
 
  5.
@@ -2088,11 +2116,11 @@ Lentelė. Pagrindinių medicinos studijų formalios kvalifikacijos įrodymų pav
  – Zeugnis über die Ärztliche Prüfung – Zeugnis über die Ärztliche Staatsprüfung und Zeugnis über die Vorbereitungszeit als Medizinalassistent, soweit diese nach den deutschen Rechtsvorschriften noch für den Abschluss der ärztlichen Ausbildung vorgesehen war
  Zuständige Behörden
 
- 1976 m. gruodžio  20 d.
+ 1976 m. gruodžio 20 d.
 
  6.
  Estija / Eesti
- Diplom arstiteaduse õppekava läbimise kohta
+ Arstikraad Degree in Medicine (MD) Diplom arstiteaduse õppekava läbimise kohta
  Tartu Ülikool
 
  2004 m. gegužės 1 d.
@@ -2100,20 +2128,20 @@ Lentelė. Pagrindinių medicinos studijų formalios kvalifikacijos įrodymų pav
  7.
  Graikija / Ελλάς
  Πτυχίo Iατρικής
- – Iατρική Σχoλή Παvεπιστηµίoυ, – ΣχoλήΕπιστηµώv   Υγείας, Τµήµα Iατρικής Παvεπιστηµίoυ
+ – Iατρική Σχoλή Παvεπιστηµίoυ, – ΣχoλήΕπιστηµώv  Υγείας, Τµήµα Iατρικής Παvεπιστηµίoυ
 
  1981 m. sausio 1 d.
 
  8.
  Ispanija / España
- Título de Licenciado en Medicina y Cirugía
- – Ministerio de Educación y Cultura – El rector de una Universidad
+ Título de Licenciado en Medicina y Cirugía Título de Licenciado en Medicina Título de Graduado / a en Medicina
+ – Ministerio de Educación y Cultura   – El rector de una Universidad
 
  1986 m. sausio 1 d.
 
  9.
  Prancūzija /  France
- Diplôme d'État de docteur en médecine
+ Diplôme d'État de docteur en Médecine   Diplôme de fin de deuxième cycle des études médicales (7 pastaba)
  Universités
 
  1976 m. gruodžio 20 d.
@@ -2136,83 +2164,83 @@ Lentelė. Pagrindinių medicinos studijų formalios kvalifikacijos įrodymų pav
  Italija / Italia
  Diploma di laurea in medicina e chirurgia
  Università
- Diploma di abilitazione all'esercizio della medicina e chirurgia
+ Diploma di abilitazione all'esercizio della medicina e chirurgia  (9 pastaba)
  1976 m. gruodžio 20 d.
 
  13.
  Kipras / Κύπρος
- Πιστοποιητικό Εγγραφής Ιατρού
- Ιατρικό Συµβούλιο
+ Πιστοποιητικό Εγγραφής Ιατρού   Πτυχίο Ιατρικής
+ Ιατρικό Συµβούλιο   Ιατρικη σχολη πανεπιστη­ μιου κυπρου (1 pastaba)   Ευρωπαϊκό Πανεπιστήμιο Κύπρου  (2 pastaba)   Πανεπιστήμιο Λευκωσίας (3 pastaba)
 
  2004 m. gegužės 1 d.
 
  14.
  Latvija
- ārsta diploms
- Universitātes tipa augstskola
+ Ārsta diploms
+ Universitātes tipa augstskola Universitāte
 
  2004 m. gegužės 1 d.
 
  15.
  Lietuva
- Aukštojo mokslo diplomas, nurodantis suteiktą gydytojo kvalifikaciją
+ 1. Aukštojo mokslo diplomas, nurodantis suteiktą gydytojo kvalifikaciją   2. Magistro diplomas (medicinos magistro kvalifikacinis laipsnis ir gydytojo kvalifikacija)
  Universitetas
- Internatūros pažymėjimas, nurodantis suteiktą medicinos gydytojo profesinę kvalifikaciją
+ 1. Internatūros pažymėjimas, nurodantis suteiktą medicinos gydytojo profesinę kvalifikaciją 2. Internatūros pažymėjimas (medicinos gydytojo profesinė kvalifikacija)
  2004 m. gegužės 1 d.
 
  16.
  Liuksemburgas / Luxembourg
  Diplôme d'État de docteur en médecine, chirurgie et accouche- ments
- Jury d'examen d'État
+ Jury d'examen d'Etat
  Certificat de stage
  1976 m. gruodžio 20 d.
 
  17.
  Vengrija /  Magyarország
- Általános orvos oklevél (doctor medicinae universae, röv.: dr. med. univ.)
+ Okleveles orvosdoktor oklevél (dr. med)
  Egyetem
 
  2004 m. gegužės 1 d.
 
  18.
  Malta
- Lawrja ta' Tabib tal-Medi- ċina u  l-Kirurġija
- Universita´ ta' Malta
+ Lawrja ta' Tabib tal-Mediċina u  l-Kirurġija
+ Università ta' Malta
  Ċertifikat ta' reġistrazzjoni maħruġ mill-Kunsill Mediku
  2004 m. gegužės 1 d.
 
  19.
  Nyderlandai /  Nederland
- Getuigschrift van met goed gevolg afgelegd artsexamen
+ Getuigschrift van met goed gevolg afgelegd artsexamen   Master of Science in de  Geneeskunde (8 pastaba)
  Faculteit Geneeskunde
 
  1976 m. gruodžio 20 d.
 
  20.
  Austrija /  Österreich
- 1. Urkunde über die Verleihung des akademischen Grades Doktor der gesamten Heil- kunde (bzw. Doctor medicinae universae, Dr. med. univ.)   2. Diplom über die spezifische Ausbildung zum Arzt für Allgemeinmedizin bzw. Facharztdiplom
- 1. Medizinische Fakultät einer Universität         2. Österreichische Ärztekammer
+ Urkunde über die Verleihung des akademischen Grades Doktor der gesamten Heilkunde (bzw. Doctor medicinae universae, Dr. med. univ.)
+ Medizinische Fakultät einer Universität, bzw. Medizinische Universität
 
  1994 m. sausio 1 d.
 
  21.
  Lenkija / Polska
  Dyplom ukończenia studiów wyższych na kierunku lekarskim z tytułem „lekarza“
- 1. Akademia Medyczna 2. Uniwersytet Medyczny 3. Collegium Medicum Uniwersytetu Jagiellońskiego
- Lekarski Egzamin Państwowy
+ Szkoły wyższe
+ Świadectwo złożenia Lekarskiego Egzaminu Państwowego (4 pastaba) / Świadectwo złożenia Lekarskiego Egzaminu Końcowego (5 pastaba)   Zaświadczenie o ukończeniu stażu podyplomowego
  2004 m. gegužės 1 d.
 
  22.
  Portugalija /  Portugal
- Carta de Curso de licenciatura em medicina
+ Carta de Curso de licenciatura em medicina Certificado de mestrado integrado em medicina
  Universidades
- Diploma comprovativo da conclusão do internato geral emitido pelo Ministério da Saúde
+ Certificado emitido pela Ordem dos Médicos
  1986 m. sausio 1 d.
 
  23.
  Rumunija /  România
- Diplomă de licenţă de doctor medic
- Universităţi
+ Diplomă de licenţă de doctor medic Diploma de licenţă și master  (6 pastaba)
+ Universităţi Ministerul Educaţiei Naţionale (6 pastaba)
 
  2007 m. sausio 1 d.
 
@@ -2220,36 +2248,48 @@ Lentelė. Pagrindinių medicinos studijų formalios kvalifikacijos įrodymų pav
  Slovėnija /  Slovenija
  Diploma, s katero se podeljuje strokovni naslov „doktor medicine / doktorica medicine“
  Univerza
-
+ Potrdilo o Opravljenem Strokovnem Izpitu za Poklic Zdravnik / Zdravnica
  2004 m. gegužės 1 d.
 
  25.
  Slovakija /  Slovensko
- Vysokoškolský diplom o udelení akademického titulu „doktor medicíny“ („MUDr.“)
- Vysoká škola
+ DIPLOM všeobecné lekárstvo doktor všeobecného lekárstva („MUDr.“)
+ Univerzita
 
  2004 m. gegužės 1 d.
 
  26.
  Suomija /  Suomi / Finland
  Lääketieteen   lisensiaatin tutkinto / Medicine licentiatexamen
- – Helsingin yliopisto / Helsingfors universitet – Kuopion yliopisto – Oulun yliopisto – Tampereen yliopisto – Turun yliopisto
- Todistus lääkärin perusterveydenhuollon lisäkoulutuksesta/ Examenbevis om tilläggsutbildning  för läkare inom primärvården
+ Yliopisto
+
  1994 m. sausio 1 d.
 
  27.
  Švedija /  Sverige
  Läkarexamen
- Universitet
- Bevis om praktisk utbildning som utfärdas av Socialstyrelsen
+ Universitet eller högskola
+ Bevis om legitimation som läkare, utfärdat av Socialstyrelsen
  1994 m. sausio 1 d.
 
  28.
  Jungtinė Karalystė /  United Kingdom
- Primary qualification
+ Primary qualification (10 pastaba)
  Competent examining body
  Certificate of experience
  1976 m. gruodžio 20 d.
+
+Pastabos:
+1. Nuo 2013 m. rugsėjo mėn.
+2. Nuo 2013 m. rugsėjo mėn.
+3. Nuo 2014 m. spalio mėn.
+4. Iki 2012 m.
+5. Nuo 2013 m.
+6. Nuo 2011 m.
+7. Nuo 2003–2004 m. iki 2013–2014 m.
+8. Nuo 2001–2002 m.
+9. Iki 2020 m. balandžio 2 d.
+10. Išduoti iki 2021 m. sausio 1 d.
 
 3.1.2. Gydytojų specialistų formalios kvalifikacijos įrodymai
 
@@ -2262,7 +2302,7 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  Atskaitos data
 
  1.
- Belgija /  België /  Belgique / Belgien
+ Belgija /  België / Belgique / Belgien
  Bijzondere beroepstitel van geneesheer-specialist / Titre professionnel particulier de médecin spécialiste
  Minister bevoegd voor Volksgezondheid / Ministre de la Santé publique
  1976 m. gruodžio 20 d.
@@ -2270,19 +2310,19 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  2.
  Bulgarija /  България
  Свидетелство за призната специалност
- Медицински университет, Висш медицински институт или Военномедицинска академия
+ Университет
  2007 m. sausio 1 d.
 
  3.
- Čekijos Respublika /  Česká republika
+ Čekija /  Česko
  Diplom o specializaci
  Ministerstvo zdravotnictví
- 2004 m. gegužės  1 d.
+ 2004 m. gegužės 1 d.
 
  4.
  Danija /  Danmark
  Bevis for tilladelse til at betegne sig som speciallæge
- Sundhedsstyrelsen
+ Sundhedsstyrelsen   Styrelsen for Patientsikkerhed
  1976 m. gruodžio 20 d.
 
  5.
@@ -2293,26 +2333,26 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  6.
  Estija / Eesti
- Residentuuri lõputunnistus eriarstiabi erialal
+ Residentuuri lõpetamist tõendav tunnistus   Residentuuri lõputunnistus eriarstiabi erialal
  Tartu Ülikool
- 2004 m. gegužės  1 d.
+ 2004 m. gegužės 1 d.
 
  7.
  Graikija /  Ελλάς
  Τίτλoς Iατρικής Ειδικότητας
- 1. Νoµαρχιακή Αυτoδιoίκηση 2. Νoµαρχία
+ 1. Περιφέρεια 2. Νoµαρχιακή Αυτoδιoίκηση 3. Νoµαρχία
  1981 m. sausio 1 d.
 
  8.
  Ispanija /  España
  Título de Especialista
- Ministerio de Educación y Cultura
+ – Ministerio competente en el ámbito de la Educación / Universidades – Ministerio competente en el ámbito de la Sanidad (4 pastaba)
  1986 m. sausio 1 d.
 
  9.
  Prancūzija /  France
- 1. Certificat d'études spéciales de médecine 2. Attestation de médecin spécialiste qualifié 3. Certificat d'études spéciales de médecine 4. Diplôme d'études spécialisées ou spécialisation complémentaire qualifiante de médecine
- 1. Universités   2. Conseil de l'Ordre des médecins 3. Universités   4. Universités
+ 1. Certificat d’études spéciales de médecine accompagné du diplôme d’Etat de docteur en médecine 2. Attestation de médecin spécialiste qualifié accompagnée du diplôme d’Etat de docteur en médecine 3. Diplôme d’études spécialisées ou diplôme d’études spécialisées complémentaires qualifiant de médecine accompagné du diplôme d’Etat de docteur en médecine
+ 1. Universités     2. Conseil de l'Ordre des médecins     3. Universités
  1976 m. gruodžio 20 d.
 
  10.
@@ -2337,42 +2377,42 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  Kipras /  Κύπρος
  Πιστοποιητικό Αναγνώρισης Ειδικότητας
  Ιατρικό Συµβούλιο
- 2004 m. gegužės  1 d.
+ 2004 m. gegužės 1 d.
 
  14.
  Latvija
- „Sertifikāts“ – kompetentu iestāžu izsniegts dokuments, kas apliecina, ka persona ir nokārtojusi sertifikācijas eksāmenu specialitātē
- Latvijas Ārstu biedrība Latvijas Ārstniecības personu profesionālo organizāciju savienība
- 2004 m. gegužės  1 d.
+ 1. „Sertifikāts“ – kompetentu iestāžu izsniegts dokuments, kas apliecina, ka persona ir nokārtojusi sertifikācijas eksāmenu specialitātē (5 pastaba) 2. Ārstniecības personas sertifikāts
+ Latvijas Ārstu biedrība   Latvijas Ārstniecības personu profesionālo organizāciju savienība (6 pastaba)
+ 2004 m. gegužės 1 d.
 
  15.
  Lietuva
- Rezidentūros pažymėjimas,  nurodantis suteiktą gydytojo specialisto profesinę kvalifikaciją
+ 1. Rezidentūros pažymėjimas, nurodantis suteiktą gydytojo specialisto profesinę kvalifikaciją 2. Rezidentūros pažymėjimas (gydytojo specialisto profesinė kvalifikacija)
  Universitetas
- 2004 m. gegužės  1 d.
+ 2004 m. gegužės 1 d.
 
  16.
- Liuksemburgas / Luxembourg
- Certificat de médecin spécialiste
- Ministre de la Santé publique
- 1976 m. gruodžio 20 d.
+ Liuksembur-gas / Luxem-bourg
+ 1. Certificat de médecin spécialiste 2. Diplôme d’études spécialisées en médecine
+ 1. Ministre de la Santé publique 2. Université du Luxembourg
+ 1976 m. gruodžio 20 d. 2021 m. rugsėjo 15 d.
 
  17.
- Vengrija /  Magyarország
+ Vengrija /  Magyaror-szág
  Szakorvosi bizonyítvány
- Az Egészségügyi, Szociális és Családügyi Minisztérium illetékes testülete
- 2004 m. gegužės  1 d.
+ Nemzeti Vizsgabizottság
+ 2004 m. gegužės 1 d.
 
  18.
  Malta
  Ċertifikat ta' Speċjalista Mediku
  Kumitat ta' Approvazzjoni dwar Speċjalisti
- 2004 m. gegužės  1 d.
+ 2004 m. gegužės 1 d.
 
  19.
- Nyderlandai /  Nederland
- Bewijs van inschrijving in een Specialistenregister
- – Medisch Specialisten Registratie Commissie (MSRC) van de Koninklijke Nederlandsche Maatschappij tot Bevordering der Geneeskunst   – Sociaal-Geneeskundigen Registratie Commissie van de Koninklijke Nederlandsche Maatschappij tot Bevordering der Geneeskunst
+ Nyderlandai / Nederland
+ Bewijs van inschrijving in een Specialistenregister                 Diploma geneeskundig specialist
+ – Medisch Specialisten Registratie Commissie (MSRC) van de Koninklijke Nederlandsche Maatschappij tot Bevordering der Geneeskunst – Sociaal-Geneeskundigen Registratie Commissie (SGRC) van de Koninklijke Nederlandsche Maatschappij tot Bevordering der Geneeskunst – Registratiecommissie Geneeskundig Specialisten (RGS) van de Koninklijke Nederlandsche Maats­ chappij tot Bevordering der Geneeskunst (1 pastaba)
  1976 m. gruodžio 20 d.
 
  20.
@@ -2385,36 +2425,36 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  Lenkija /  Polska
  Dyplom uzyskania tytułu specjalisty
  Centrum Egzaminów Medycznych
- 2004 m. gegužės  1 d.
+ 2004 m. gegužės 1 d.
 
  22.
  Portugalija /  Portugal
- 1. Grau de assistente 2. Titulo de especialista
- 1. Ministério da Saúde 2. Ordem dos Médicos
+ Titulo de especialista
+ Ordem dos Médicos
  1986 m. sausio 1 d.
 
  23.
  Rumunija /  România
  Certificat de medic specialist
- Ministerul Sănătăţii Publici
+ Ministerul Sănătăţii
  2007 m. sausio 1 d.
 
  24.
  Slovėnija /  Slovenija
  Potrdilo o opravljenem specialističnem izpitu
  1. Ministrstvo za zdravje 2. Zdravniška zbornica Slovenije
- 2004 m. gegužės  1 d.
+ 2004 m. gegužės 1 d.
 
  25.
  Slovakija /  Slovensko
  Diplom o špecializácii
- Slovenská zdravotnícka univerzita
- 2004 m. gegužės  1 d.
+ 1. Slovenská zdravotnícka univerzita 2. Univerzita Komenského v Bratislave 3. Univerzita Pavla Jozefa Šafárika v Košiciach
+ 2004 m. gegužės 1 d.
 
  26.
  Suomija /  Suomi /  Finland
- Erikoislääkärin tutkinto / Specialläkarexamen
- 1. Helsingin yliopisto /  Helsingfors universitet 2. Kuopion yliopisto 3. Oulun yliopisto 4. Tampereen yliopisto 5. Turun yliopisto
+ Erikoislääkärin tutkinto / Specialläkarexamen (7 pastaba)   Erikoislääkärikoulutus / Specialistläkarutbildning (8 pastaba)
+ Yliopisto
  1994 m. sausio 1 d.
 
  27.
@@ -2425,25 +2465,35 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  28.
  Jungtinė Karalystė /  United Kingdom
- Certificate of Completion of specialist training
- Competent authority
- 1976 m. gruodžio 20 d.
+ Certificate of Completion of training (2 pastaba)
+ Postgraduate Medical Education and Training Board   General Medical Council
+ 1976 m. gruodžio 20 d.   2010 m. balandžio 1 d.
+
+Pastabos:
+1. Nuo 2013 m. sausio mėn.
+2. Išduoti iki 2021 m. sausio 1 d.
+3. Nuo 2021 m. rugsėjo 15 d.
+4. Nuo 2022 m. sausio 1 d.
+5. Iki 2012 m. gruodžio 31 d.
+6. Iki 2008 m. gruodžio 31 d.
+7. Iki 2015 m. sausio 31 d.
+8. Nuo 2015 m. vasario 1 d.
 
 3.1.3. Gydytojų specialistų studijų programų pavadinimai
 
-1 lentelė. Anesteziologijos ir Bendrosios chirurgijos studijų programų pavadinimai
+1 lentelė. Anesteziologijos studijų programos ir bendrosios chirurgijos studijų programos pavadinimai
 
  Eil. Nr.
  Valstybė
- Anesteziologija Minimali studijų trukmė –  3 metai
- Bendroji chirurgija Minimali studijų trukmė – 5 metai
+ Anesteziologija (minimali studijų  trukmė – 3 metai)
+ Bendroji chirurgija (minimali studijų trukmė – 5 metai)
 
  Pavadinimas
-   Pavadinimas
+ Pavadinimas
 
  1.
- Belgija / België /  Belgique / Belgien
- Anesthésie-réanimation /  Anesthesie reanimatie
+ Belgija / Belgique / België /  / Belgien
+ Anesthésie-réanimation /  Anesthesie-reanimatie
  Chirurgie / Heelkunde
 
  2.
@@ -2452,14 +2502,14 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  Хирургия
 
  3.
- Čekijos Respublika /  Česká republika
- Anesteziologie a resuscitace
+ Čekija /  Česko
+ Anesteziologie a intenzivní medicína
  Chirurgie
 
  4.
  Danija / Danmark
  Anæstesiologi
- Kirurgi elsler kirurgiske sygdomme
+ Kirurgi
 
  5.
  Vokietija /  Deutschland
@@ -2483,7 +2533,7 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  9.
  Prancūzija / France
- Anesthésiologie-Réanimation chirurgicale
+ Anesthésie-Réanimation
  Chirurgie générale
 
  10.
@@ -2493,12 +2543,12 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  11.
  Airija / Ireland
- Anaesthesia
+ Anaesthesia (3 pastaba) Anaesthesiology (4 pastaba)
  General surgery
 
  12.
  Italija / Italia
- Anestesia e rianimazione
+ Anestesia, rianimazione e terapia intensiva Anestesia, rianimazione, terapia intensiva e del dolore (2 pastaba)
  Chirurgia generale
 
  13.
@@ -2508,7 +2558,7 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  14.
  Latvija
- Anestezioloģija un  reanimatoloģija
+ Anestezioloģija un reanimatoloģija
  Ķirurģija
 
  15.
@@ -2539,7 +2589,7 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  20.
  Austrija /  Österreich
  Anästhesiologie und Intensivmedizin
- Chirurgie
+ – Chirurgie – Allgemeinchirurgie und Viszeralchirurgie (1 pastaba)
 
  21.
  Lenkija / Polska
@@ -2578,38 +2628,45 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  28.
  Jungtinė Karalystė /  United Kingdom
- Anaesthetics
- General surgery
+ Anaesthetics (5 pastaba)
+ General surgery (5 pastaba)
 
-2 lentelė. Neurochirurgijos, Akušerijos ir ginekologijos studijų programų pavadinimai
+Pastabos:
+1. Nuo 2015 m. birželio mėn.
+2. Nuo 2015 m. vasario mėn.
+3. Iki 2018 m.
+4. Nuo 2019 m.
+5. Išduoti iki 2021 m. sausio 1 d.
+
+2 lentelė. Neurochirurgijos studijų programos ir akušerijos ir ginekologijos studijų programos pavadinimai
 
  Eil. Nr.
  Valstybė
-   Neurochirurgija Minimali studijų trukmė –  5 metai
-   Akušerija ir ginekologija Minimali studijų trukmė – 4 metai
+ Neurochirurgija (minimali studijų  trukmė – 5 metai)
+ Akušerija ir ginekologija (minimali studijų  trukmė – 4 metai)
 
-   Pavadinimas
-   Pavadinimas
+ Pavadinimas
+ Pavadinimas
 
  1.
- Belgija / België / Belgique / Belgien
+ Belgija / Belgique / België / Belgien
  Neurochirurgie
- Gynécologie – obstétrique /  Gynaecologie en verloskunde
+ Gynécologie – obstétrique / Gynaecologie – verloskunde
 
  2.
  Bulgarija /  България
  Неврохирургия
- Акушерство, гинекология и репродуктивна медицина
+ Акушерство и гинекология
 
  3.
- Čekijos Respublika /  Česká republika
+ Čekija / Česko
  Neurochirurgie
  Gynekologie a porodnictví
 
  4.
  Danija / Danmark
- Neurokirurgi eller kirurgiske nervesygdomme
- Gynækologi og obstetrik eller kvindesygdomme og fødselshjælp
+ Neurokirurgi
+ Gynækologi og obstetrik
 
  5.
  Vokietija /  Deutschland
@@ -2664,7 +2721,7 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  15.
  Lietuva
  Neurochirurgija
- Akušerija ir ginekologija
+ Akušerija ginekologija
 
  16.
  Liuksemburgas /  Luxembourg
@@ -2684,7 +2741,7 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  19.
  Nyderlandai /  Nederland
  Neurochirurgie
- Verloskunde en gynaecologie
+   Obstetrie en Gynaecologie
 
  20.
  Austrija / Österreich
@@ -2717,7 +2774,7 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  Gynekológia a pôrodníctvo
 
  26.
- Suomija / Suomi /  Finland
+ Suomija / Suomi / Finland
  Neurokirurgia /  Neurokirurgi
  Naistentaudit ja synnytykset / Kvinnosjukdomar och förlossningar
 
@@ -2728,21 +2785,23 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  28.
  Jungtinė Karalystė /  United Kingdom
- Neurosurgery
- Obstetrics and gynaecology
+ Neurosurgery (pastaba)
+ Obstetrics and gynaecology  (pastaba)
 
-3 lentelė. Vidaus ligų ir Oftalmologijos studijų programų pavadinimai
+Pastaba. Išduoti iki 2021 m. sausio 1 d.
+
+3 lentelė. Vidaus ligų studijų programos ir oftalmologijos studijų programos pavadinimai
 
  Eil. Nr.
  Valstybė
-   Vidaus ligos Minimali studijų trukmė –  5 metai
-   Oftalmologija Minimali studijų trukmė –  3 metai
+ Vidaus ligos (minimali studijų  trukmė – 5 metai)
+ Oftalmologija (minimali studijų trukmė – 3 metai)
 
-   Pavadinimas
-   Pavadinimas
+ Pavadinimas
+ Pavadinimas
 
  1.
- Belgija / België /  Belgique / Belgien
+ Belgija / Belgique/ België / Belgien
  Médecine interne / Inwendige geneeskunde
  Ophtalmologie / Oftalmologie
 
@@ -2752,14 +2811,14 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  Очни болести
 
  3.
- Čekijos Respublika /  Česká republika
+ Čekija / Česko
  Vnitřní lékařství
  Oftalmologie
 
  4.
  Danija / Danmark
- Intern medicin
- Oftalmologi eller øjensygdomme
+
+ Oftalmologi
 
  5.
  Vokietija /  Deutschland
@@ -2783,7 +2842,7 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  9.
  Prancūzija / France
- Médecine interne
+ Médecine interne   Médecine interne et immunologie clinique (3 pastaba)
  Ophtalmologie
 
  10.
@@ -2793,8 +2852,8 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  11.
  Airija / Ireland
- General medicine
- Ophthalmic surgery
+ General (Internal) Medicine
+ Ophthalmic surgery Ophthalmology (1 pastaba)
 
  12.
  Italija / Italia
@@ -2837,7 +2896,7 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  Oogheelkunde
 
  20.
- Austrija / Österreich
+ Austrija /  Österreich
  Innere Medizin
  Augenheilkunde und Optometrie
 
@@ -2877,39 +2936,44 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  Ögonsjukdomar (oftalmologi)
 
  28.
- Jungtinė Karalystė /  United Kingdom
- General (internal) medicine
- Ophthalmology
+ Jungtinė Karalystė / United Kingdom
+ General (internal) medicine  (2 pastaba)
+ Ophthalmology (2 pastaba)
 
-4 lentelė. Otorinolaringologijos ir Vaikų ligų studijų programų pavadinimai
+Pastabos:
+1. Nuo 1991–1992 m.
+2. Išduoti iki 2021 m. sausio 1 d.
+3. Nuo 2017–2018 m.
+
+4 lentelė. Otorinolaringologijos studijų programos ir vaikų ligų studijų programos pavadinimai
 
  Eil. Nr.
  Valstybė
-   Otorinolaringologija Minimali studijų trukmė –  3 metai
- Vaikų ligos Minimali studijų trukmė – 4 metai
+ Otorinolaringologija (minimali studijų  trukmė – 3 metai)
+ Vaikų ligos (minimali studijų  trukmė – 4 metai)
 
-   Pavadinimas
-   Pavadinimas
+ Pavadinimas
+ Pavadinimas
 
  1.
- Belgija / België / Belgique / Belgien
- Oto-rhinolaryngologie /  Otorhinolaryngologie
+ Belgija / Belgique / België / Belgien
+ Oto-rhino-laryngo-logie /  Otorhinolaryngologie
  Pédiatrie / Pediatrie
 
  2.
- Bulgarija /  България
+ Bulgarija / България
  Ушно-носно-гърлени болести
- Детски болести
+ Педиатрия
 
  3.
- Čekijos Respublika /  Česká republika
+ Čekija / Česko
  Otorinolaryngologie
  Dětské lékařství
 
  4.
  Danija / Danmark
- Oto-rhino-laryngologi eller øre-næse-halssygdomme
- Pædiatri eller sygdomme hos børn
+ Oto-rhino-laryngologi
+ Pædiatri
 
  5.
  Vokietija /  Deutschland
@@ -2949,7 +3013,7 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  12.
  Italija / Italia
  Otorinolaringoiatria
- Pédiatria
+ Pediatria
 
  13.
  Kipras / Κύπρος
@@ -2978,17 +3042,17 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  18.
  Malta
- Otorinolaringoloġija
+ Otorinolaringoloġija   Otorinolarinġoloġija – Kirurġija tar-Ras u l-Għonq (2 pastaba)
  Pedjatrija
 
  19.
  Nyderlandai /  Nederland
- Keel-, neus- en oorheelkunde
+ Keel-neus-oorheelkunde
  Kindergeneeskunde
 
  20.
  Austrija / Österreich
- Hals-, Nasen- und Ohrenkrankheiten
+ – Hals-, Nasen- und Ohrenkrankheiten – Hals-, Nasen- und Ohrenheilkunde (1 pastaba)
  Kinder- und Jugendheilkunde
 
  21.
@@ -2997,27 +3061,27 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  Pediatria
 
  22.
- Portugalija /  Portugal
+ Portugalija / Portugal
  Otorrinolaringologia
  Pediatria
 
  23.
- Rumunija /  România
+ Rumunija / România
  Otorinolaringologie
  Pediatrie
 
  24.
- Slovėnija /  Slovenija
+ Slovėnija / Slovenija
  Otorinolaringológija
  Pediatrija
 
  25.
- Slovakija /  Slovensko
+ Slovakija / Slovensko
  Otorinolaryngológia
  Pediatria
 
  26.
- Suomija / Suomi / Finland
+ Suomija / Suomi /  Finland
  Korva-, nenä- ja kurkkutaudit / Öron-, näs- och halssjukdomar
  Lastentaudit / Barnsjukdomar
 
@@ -3028,42 +3092,47 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  28.
  Jungtinė Karalystė /  United Kingdom
- Otolaryngology
- Paediatrics
+ Otolaryngology (3 pastaba)
+ Paediatrics (3 pastaba)
 
-5 lentelė. Pulmonologijos ir Urologijos studijų programų pavadinimai
+Pastabos:
+1. Nuo 2015 m. birželio mėn.
+2. Nuo 2018 m. sausio 19 d.
+3. Išduoti iki 2021 m. sausio 1 d.
+
+5 lentelė. Pulmonologijos studijų programos ir urologijos studijų programos pavadinimai
 
  Eil. Nr.
  Valstybė
-   Pulmonologija Minimali studijų trukmė –  4 metai
- Urologija Minimali studijų trukmė – 5 metai
+ Pulmonologija (minimali studijų  trukmė – 4 metai)
+ Urologija (minimali studijų trukmė – 5 metai)
 
-   Pavadinimas
-   Pavadinimas
+ Pavadinimas
+ Pavadinimas
 
  1.
- Belgija / België /  Belgique / Belgien
+ Belgija / Belgique / België / Belgien
  Pneumologie
  Urologie
 
  2.
- Bulgarija /  България
+ Bulgarija / България
  Пневмология и фтизиатрия
  Урология
 
  3.
- Čekijos Respublika /  Česká republika
- Tuberkulóza a respirační nemoci
+ Čekija / Česko
+ Pneumologie a ftizeologie
  Urologie
 
  4.
  Danija / Danmark
- Medicinske lungesygdomme
- Urologi eller urinvejenes kirurgiske sygdomme
+ Intern medicin: lungesygdomme
+ Urologi
 
  5.
  Vokietija /  Deutschland
- Pneumologie
+ – Pneumologie – Innere Medizin und Pneumologie (1 pastaba)
  Urologie
 
  6.
@@ -3084,7 +3153,7 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  9.
  Prancūzija / France
  Pneumologie
- Urologie
+ Chirurgie urologique Urologie (4 pastaba)
 
  10.
  Kroatija / Hrvatska
@@ -3138,7 +3207,7 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  20.
  Austrija / Österreich
- Lungenkrankheiten
+ – Lungenkrankheiten – Innere Medizin und Pneumologie (2 pastaba)
  Urologie
 
  21.
@@ -3178,42 +3247,48 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  28.
  Jungtinė Karalystė /  United Kingdom
- Respiratory medicine
- Urology
+ Respiratory medicine (3 pastaba)
+ Urology (3 pastaba)
 
-6 lentelė. Ortopedijos ir Pataloginės anatomijos studijų programų pavadinimai
+Pastabos:
+1. Nuo 2011 m. liepos mėn.
+2. Nuo 2015 m. birželio mėn.
+3. Išduoti iki 2021 m. sausio 1 d.
+4. Nuo 2017–2018 m.
+
+6 lentelė. Ortopedijos studijų programos ir patologinės anatomijos studijų programos pavadinimai
 
  Eil. Nr.
  Valstybė
-   Ortopedija Minimali studijų trukmė –  5 metai
-   Patologinė anatomija Minimali studijų trukmė – 4 metai
+ Ortopedija (minimali studijų  trukmė – 5 metai)
+ Patologinė anatomija (minimali studijų  trukmė – 4 metai)
 
-   Pavadinimas
-   Pavadinimas
+ Pavadinimas
+ Pavadinimas
 
  1.
- Belgija / Belgija / België /  Belgique / Belgien
+ Belgija / Belgique / België / Belgien
  Chirurgie orthopédique / Orthopedische heelkunde
  Anatomie pathologique / Pathologische anatomie
 
  2.
- Bulgarija /  България
+ Bulgarija / България
  Ортопедия и травматология
  Обща и клинична патология
 
  3.
- Čekijos Respublika /  Česká republika
+ Čekija / Česko
  Ortopedie
- Patologická anatomie
+ Patologie
 
  4.
  Danija / Danmark
  Ortopædisk kirurgi
- Patologisk anatomi eller vævs- og celleundersøgelser
+ Patologisk anatomi og cytology
 
  5.
  Vokietija /  Deutschland
- Orthopädie (und Unfallchirurgie)
+ – Orthopädie (und Unfallchirurgie) – Orthopädie und Unfallchirurgie  (1 pastaba)
  Pathologie
 
  6.
@@ -3239,7 +3314,7 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  10.
  Kroatija / Hrvatska
  Ortopedija i traumatologija
- Patologija
+ Patologija   Patologija i citologija (3 pastaba)
 
  11.
  Airija / Ireland
@@ -3273,7 +3348,7 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  17.
  Vengrija /  Magyarország
- Ortopédia
+ Ortopédia és traumatológia
  Patológia
 
  18.
@@ -3288,31 +3363,31 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  20.
  Austrija / Österreich
- Orthopädie und Orthopädische Chirurgie
- Pathologie
+ – Orthopädie und Orthopädische  Chirurgie – Orthopädie und Traumatologie  (2 pastaba)
+ – Pathologie – Klinische Pathologie und Molekularpathologie (2 pastaba) – Klinische Pathologie und Neuropathologie
 
  21.
  Lenkija / Polska
- Ortopedia i traumatologia narządu ruchu
+ Ortopedia i traumatologia  narządu ruchu
  Patomorfologia
 
  22.
- Portugalija /  Portugal
+ Portugalija / Portugal
  Ortopedia
  Anatomia patologica
 
  23.
- Rumunija /  România
+ Rumunija / România
  Ortopedie şi traumatologie
  Anatomie patologică
 
  24.
- Slovėnija /  Slovenija
- Ortopedska kirurgija
- Anatomska patologija in citopatologija
+ Slovėnija / Slovenija
+ – Ortopedska kirurgija; Travmatologija
+ Patologija
 
  25.
- Slovakija /  Slovensko
+ Slovakija / Slovensko
  Ortopédia
  Patologická anatómia
 
@@ -3328,41 +3403,47 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  28.
  Jungtinė Karalystė /  United Kingdom
- Trauma and orthopaedic surgery
- Histopathology
+ Trauma and orthopaedic surgery  (4 pastaba)
+ Histopathology (4 pastaba)
 
-7 lentelė. Neurologijos ir Psichiatrijos studijų programų pavadinimai
+Pastabos:
+1. Nuo 2006 m. gegužės mėn.
+2. Nuo 2015 m. birželio mėn.
+3. Nuo 2015 m. lapkričio 3 d.
+4. Išduoti iki 2021 m. sausio 1 d.
+
+7 lentelė. Neurologijos studijų programos ir psichiatrijos studijų programos pavadinimai
 
  Eil. Nr.
  Valstybė
-   Neurologija Minimali studijų trukmė –  4 metai
-   Psichiatrija Minimali studijų trukmė – 4 metai
+ Neurologija (minimali studijų  trukmė – 4 metai)
+ Psichiatrija (minimali studijų  trukmė – 4 metai)
 
  Pavadinimas
  Pavadinimas
 
  1.
- Belgija / België /  Belgique / Belgien
+ Belgija / Belgique / België / Belgien
  Neurologie
- Psychiatrie de l'adulte / Volwassen psychiatrie
+ Psychiatrie, particulièrement de l'adulte / Psychiatrie, meer bepaald in de volwassenpsychiatrie
 
  2.
- Bulgarija /  България
+ Bulgarija / България
  Нервни болести
  Психиатрия
 
  3.
- Čekijos Respublika /  Česká republika
+ Čekija / Česko
  Neurologie
  Psychiatrie
 
  4.
  Danija / Danmark
- Neurologi eller medicinske nervesygdomme
+ Neurologi
  Psykiatri
 
  5.
- Vokietija /  Deutschland
+ Vokietija / Deutschland
  Neurologie
  Psychiatrie und Psychotherapie
 
@@ -3422,7 +3503,7 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  Psychiatrie
 
  17.
- Vengrija /  Magyarország
+ Vengrija / Magyarország
  Neurológia
  Pszichiátria
 
@@ -3432,14 +3513,14 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  Psikjatrija
 
  19.
- Nyderlandai /  Nederland
+ Nyderlandai / Nederland
  Neurologie
  Psychiatrie
 
  20.
  Austrija / Österreich
  Neurologie
- Psychiatrie
+ Psychiatrie und Psychotherapeutische Medizin
 
  21.
  Lenkija / Polska
@@ -3447,27 +3528,27 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  Psychiatria
 
  22.
- Portugalija /  Portugal
+ Portugalija / Portugal
  Neurologia
  Psiquiatria
 
  23.
- Rumunija /  România
+ Rumunija / România
  Neurologie
  Psihiatrie
 
  24.
- Slovėnija /  Slovenija
+ Slovėnija / Slovenija
  Nevrologija
  Psihiatrija
 
  25.
- Slovakija /  Slovensko
+ Slovakija / Slovensko
  Neurológia
  Psychiatria
 
  26.
- Suomija / Suomi /  Finland
+ Suomija / Suomi / Finland
  Neurologia / Neurologi
  Psykiatria / Psykiatri
 
@@ -3477,39 +3558,41 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  Psykiatri
 
  28.
- Jungtinė Karalystė /  United Kingdom
- Neurology
- General psychiatry
+ Jungtinė Karalystė / United Kingdom
+ Neurology (pastaba)
+ General psychiatry (pastaba)
 
-8 lentelė. Radiologinės diagnostikos ir Radioterapijos studijų programų pavadinimai
+Pastaba. Išduoti iki 2021 m. sausio 1 d.
+
+8 lentelė. Radiologinės diagnostikos studijų programos ir radioterapijos studijų programos pavadinimai
 
  Eil. Nr.
  Valstybė
-   Radiologinė diagnostika Minimali studijų trukmė –  4 metai
-   Radioterapija Minimali studijų trukmė – 4 metai
+ Radiologinė diagnostika (minimali studijų  trukmė – 4 metai)
+ Radioterapija (minimali studijų  trukmė – 4 metai)
 
-   Pavadinimas
-   Pavadinimas
+ Pavadinimas
+ Pavadinimas
 
  1.
- Belgija / België /  Belgique / Belgien
+ Belgija / Belgique / België / Belgien
  Radiodiagnostic / Röntgendiagnose
  Radiothérapie-oncologie / Radiotherapie-oncologie
 
  2.
- Bulgarija /  България
+ Bulgarija / България
  Образна диагностика
  Лъчелечение
 
  3.
- Čekijos Respublika / Česká republika
+ Čekija / Česko
  Radiologie a zobrazovací metody
  Radiační onkologie
 
  4.
  Danija / Danmark
- Diagnostik radiologi eller røntgenundersøgelse
- Onkologi
+ Radiologi
+ Klinisk Onkologi
 
  5.
  Vokietija /  Deutschland
@@ -3533,8 +3616,8 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  9.
  Prancūzija / France
- Radiodiagnostic et imagerie médicale
- Oncologie radiothérapique
+ Radiodiagnostic et imagerie médicale Radiologie et imagerie médicale (4 pastaba)
+ Oncologie option radiothérapie
 
  10.
  Kroatija / Hrvatska
@@ -3543,7 +3626,7 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  11.
  Airija / Ireland
- Diagnostic radiology
+ Radiology
  Radiation oncology
 
  12.
@@ -3582,13 +3665,13 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  Onkoloġija u Radjoterapija
 
  19.
- Nyderlandai /  Nederland
+ Nyderlandai / Nederland
  Radiologie
  Radiotherapie
 
  20.
- Austrija /  Österreich
- Medizinische Radiologie-Diagnostik
+ Austrija / Österreich
+ Radiologie
  Strahlentherapie – Radioonkologie
 
  21.
@@ -3597,22 +3680,22 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  Radioterapia onkologiczna
 
  22.
- Portugalija /  Portugal
+ Portugalija / Portugal
  Radiodiagnóstico
- Radioterapia
+ Radioterapia Radioncologia
 
  23.
- Rumunija /  România
+ Rumunija / România
  Radiologie-imagistică medicală
  Radioterapie
 
  24.
- Slovėnija /  Slovenija
+ Slovėnija / Slovenija
  Radiologija
  Radioterapija in onkologija
 
  25.
- Slovakija /  Slovensko
+ Slovakija / Slovensko
  Rádiológia
  Radiačná onkológia
 
@@ -3623,36 +3706,42 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  27.
  Švedija / Sverige
- Medicinsk radiologi
- Tumörsjukdomar (allmän onkologi)
+ Medicinsk radiologi   Radiologi (2 pastaba)
+ Tumörsjukdomar (allmän onkologi)   Onkologi (1 pastaba)
 
  28.
  Jungtinė Karalystė /  United Kingdom
- Clinical radiology
- Clinical oncology
+ Clinical radiology (3 pastaba)
+ Clinical oncology (3 pastaba)
 
-9 lentelė. Plastinės chirurgijos ir Klinikinės biologijos studijų programų pavadinimai
+Pastabos:
+1. Nuo 2008 m. rugsėjo mėn.
+2. Nuo 2015 m. gegužės mėn.
+3. Išduoti iki 2021 m. sausio 1 d.
+4. Nuo 2017–2018 m.
+
+9 lentelė. Plastinės chirurgijos studijų programos ir klinikinės biologijos studijų programos pavadinimai
 
  Eil. Nr.
  Valstybė
- Plastinė chirurgija Minimali studijų trukmė –  5 metai
- Klinikinė biologija Minimali studijų trukmė –  4 metai
+ Plastinė chirurgija (minimali studijų trukmė – 5 metai)
+ Klinikinė biologija (minimali studijų  trukmė – 4 metai)
 
  Pavadinimas
  Pavadinimas
 
  1.
- Belgija / België /  Belgique / Belgien
+ Belgija / Belgique / België / Belgien
  Chirurgie plastique, reconstructrice  et esthétique / Plastische, reconstructieve en esthetische heelkunde
  Biologie clinique / Klinische biologie
 
  2.
- Bulgarija /  България
- Пластично-възстановителна хирургия
+ Bulgarija / България
+ Пластично-възстановителна и естетична хирургия
  Клинична лаборатория
 
  3.
- Čekijos Respublika /  Česká republika
+ Čekija / Česko
  Plastická chirurgie
 
  4.
@@ -3661,7 +3750,8 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  5.
  Vokietija /  Deutschland
- Plastische (und Ästhetische)  Chirurgie
+ – Plastische (und Ästhetische)  Chirurgie – Plastische und Ästhetische Chirurgie (1 pastaba)
+ Laboratoriumsmedizin (2 pastaba)
 
  6.
  Estija / Eesti
@@ -3671,6 +3761,7 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  7.
  Graikija / Ελλάς
  Πλαστική Χειρoυργική
+ Ιατρική βιοπαθολογία (5 pastaba)
 
  8.
  Ispanija / España
@@ -3688,12 +3779,12 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  11.
  Airija / Ireland
- Plastic reconstructive and aesthetic surgery
+ Plastic, reconstructive and aesthetic surgery
 
  12.
  Italija / Italia
- Chirurgia plastica e ricostruttiva
- Patologia clinica
+ Chirurgia plastica, ricostruttiva ed estetica
+ Patologia clinica Patologia clinica e biochimica clinica (4 pastaba)
 
  13.
  Kipras / Κύπρος
@@ -3715,7 +3806,7 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  17.
  Vengrija /  Magyarország
- Plasztikai (égési) sebészet
+ – Plasztikai (égési) sebészet – Plasztikai és égés-sebészet (6 pastaba)
  Orvosi laboratóriumi diagnosztika
 
  18.
@@ -3724,11 +3815,11 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  19.
  Nyderlandai /  Nederland
- Plastische Chirurgie
+ Plastische chirurgie
 
  20.
  Austrija / Österreich
- Plastische Chirurgie
+ Plastische, Ästhetische und Rekonstruktive Chirurgie   Plastische, Rekonstruktive und Ästhe­ tische Chirurgie (3 pastaba)
  Medizinische Biologie
 
  21.
@@ -3737,21 +3828,21 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  Diagnostyka laboratoryjna
 
  22.
- Portugalija /  Portugal
- Cirurgia plástica e reconstrutiva
+ Portugalija / Portugal
+ Cirurgia plástica, estética e reconstrutiva
  Patologia clínica
 
  23.
- Rumunija /  România
- Chirurgie plastică – microchirurgie reconstructivă
+ Rumunija / România
+ Chirurgie plastică, estetică şi microchirurgie reconstructivă
  Medicină de laborator
 
  24.
- Slovėnija /  Slovenija
+ Slovėnija / Slovenija
  Plastična, rekonstrukcijska in  estetska kirurgija
 
  25.
- Slovakija /  Slovensko
+ Slovakija / Slovensko
  Plastická chirurgia
  Laboratórna medicína
 
@@ -3765,28 +3856,38 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  28.
  Jungtinė Karalystė /  United Kingdom
- Plastic surgery
+ Plastic surgery (7 pastaba)
 
-10 lentelė. Mikrobiologinės bakteriologijos ir Biochemijos studijų programų pavadinimai
+Pastabos:
+1. Nuo 2006 m.
+2. Nuo 2012 m.
+3. Nuo 2015 m. birželio mėn.
+4. Nuo 2015 m. birželio mėn.
+5. Panaikinimo data, kaip apibrėžiama šio įstatymo 25 straipsnio 3 dalyje, – 1994 m. gruodžio 30 d.
+6. Nuo 2012 m.
+7. Išduoti iki 2021 m. sausio 1 d.
+
+10 lentelė. Mikrobiologinės bakteriologijos studijų programos ir biochemijos studijų programos pavadinimai
 
  Eil. Nr.
  Valstybė
- Mikrobiologinė bakteriologija Minimali studijų trukmė –  4 metai
-   Biochemija Minimali studijų trukmė – 4 metai
+ Mikrobiologinė bakteriologija (minimali studijų trukmė – 4 metai)
+ Biochemija (minimali studijų trukmė – 4 metai)
 
-   Pavadinimas
-   Pavadinimas
+ Pavadinimas
+ Pavadinimas
 
  1.
- Belgija / België /  Belgique / Belgien
+ Belgija / Belgique / België / Belgien
+ Microbiologie médicale / medische microbiologie  (11 pastaba)
 
  2.
- Bulgarija /  България
+ Bulgarija / България
  Микробиология
  Биохимия
 
  3.
- Čekijos Respublika /  Česká republika
+ Čekija / Česko
  Lékařská mikrobiologie
  Klinická biochemie
 
@@ -3797,8 +3898,8 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  5.
  Vokietija /  Deutschland
- Mikrobiologie (Virologie) und Infektionsepidemiologie
- Laboratoriumsmedizin
+ – Mikrobiologie (Virologie) und Infektionsepidemiologie   – Mikrobiologie, Virologie und Infektionsepidemiologie (3 pastaba)
+ Laboratoriumsmedizin (1 pastaba)
 
  6.
  Estija / Eesti
@@ -3806,6 +3907,7 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  7.
  Graikija / Ελλάς
  – Iατρική Βιoπαθoλoγία   – Μικρoβιoλoγία
+ Ιατρική βιοπαθολογία (6 pastaba)
 
  8.
  Ispanija / España
@@ -3821,13 +3923,13 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  11.
  Airija / Ireland
- Microbiology
+ Microbiology  Microbiology (clinical and laboratory) (12 pastaba)
  Chemical pathology
 
  12.
  Italija / Italia
  Microbiologia e virologia
- Biochimica clinica
+ Biochimica clinica (5 pastaba)   Biochimica (9 pastaba)
 
  13.
  Kipras / Κύπρος
@@ -3851,17 +3953,17 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  18.
  Malta
- Mikrobijoloġija
+ Mikrobijoloġija / Batterjoloġija
  Patoloġija Kimika
 
  19.
  Nyderlandai /  Nederland
  Medische microbiologie
- Klinische chemie
+ Klinische chemie (2 pastaba)
 
  20.
  Austrija / Österreich
- Hygiene und Mikrobiologie
+ – Hygiene und Mikrobiologie – Klinische    Mikrobiologie und Hygiene (4 pastaba) – Klinische    Mikrobiologie und Virologie (4 pastaba)
  Medizinische und Chemische Labordiagnostik
 
  21.
@@ -3869,65 +3971,79 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  Mikrobiologia lekarska
 
  22.
- Portugalija /  Portugal
+ Portugalija / Portugal
 
  23.
- Rumunija /  România
+ Rumunija / România
 
  24.
- Slovėnija /  Slovenija
+ Slovėnija / Slovenija
  Klinična mikrobiologija
  Medicinska biokemija
 
  25.
- Slovakija /  Slovensko
+ Slovakija / Slovensko
  Klinická mikrobiológia
  Klinická biochémia
 
  26.
- Suomija / Suomi /  Finland
+ Suomija / Suomi / Finland
  Kliininen mikrobiologia / Klinisk mikrobiologi
  Kliininen kemia / Klinisk kemi
 
- 27
+ 27.
  Švedija / Sverige
- Klinisk bakteriologi
+ Klinisk bakteriologi   Klinisk mikrobiologi (7 pastaba)
  Klinisk kemi
 
  28.
  Jungtinė Karalystė /  United Kingdom
- Medical microbiology and virology
- Chemical pathology
+ Medical microbiology and virology (8 pastaba) (10 pastaba)
+ Chemical pathology (10 pastaba)
 
-11 lentelė. Imunologijos ir Krūtinės chirurgijos studijų programų pavadinimai
+Pastabos:
+1. Iki 2012 m.
+2. Panaikinimo data, kaip apibrėžiama šio įstatymo 25 straipsnio 3 dalyje, – 2000 m. balandžio 4 d.
+3. Nuo 2006 m. gegužės mėn.
+4. Nuo 2015 m. birželio mėn.
+5. Panaikinimo data, kaip apibrėžiama šio įstatymo 25 straipsnio 3 dalyje, – 2015 m. birželio 3 d.
+6. Panaikinimo data, kaip apibrėžiama šio įstatymo 25 straipsnio 3 dalyje, – 1994 m. gruodžio 30 d.
+7. Nuo 2015 m. gegužės mėn.
+8. Iki 2018 m. spalio 11 d.
+9. Nuo 2015 m. birželio 3 d.
+10. Išduoti iki 2021 m. sausio 1 d.
+11. Nuo 2020–2021 m.
+12. Nuo 2020–2021 m.
+
+11 lentelė. Imunologijos studijų programos ir krūtinės chirurgijos studijų programos pavadinimai
 
  Eil. Nr.
  Valstybė
- Imunologija Minimali studijų trukmė –  4 metai
-   Krūtinės chirurgija Minimali studijų trukmė – 5 metai
+ Imunologija (minimali studijų trukmė – 4 metai)
+ Krūtinės chirurgija (minimali studijų  trukmė – 5 metai)
 
-   Pavadinimas
-   Pavadinimas
+ Pavadinimas
+ Pavadinimas
 
  1.
- Belgija / België /  Belgique / Belgien
+ Belgija / Belgique / België / Belgien
 
- Chirurgie thoracique / Heelkunde op de  thorax (studijų programos  panaikinimo data 1983 m. sausio 1 d.)
+ Chirurgie thoracique / Heelkunde op de  thorax (1 pastaba)
 
  2.
- Bulgarija /  България
- Клинична имунология Имунология
+ Bulgarija / България
+ Клинична имунология
  Гръдна хирургия Кардиохирургия
 
  3.
- Čekijos Respublika /  Česká republika
+ Čekija / Česko
  Alergologie a klinická imunologie
- Kardiochirurgie
+ Hrudní chirurgie
 
  4.
  Danija / Danmark
  Klinisk immunologi
- Thoraxkirurgi eller brysthulens kirurgiske sygdomme
+ Thoraxkirurgi
 
  5.
  Vokietija /  Deutschland
@@ -3951,22 +4067,23 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  9.
  Prancūzija / France
-
+ Médecine interne et immunologie clinique (6 pastaba)
  Chirurgie thoracique et cardiovasculaire
 
  10.
  Kroatija / Hrvatska
  Alergologija i klinička imunologija
+ Specijalist kardiotorakalna kirurgija (4 pastaba)
 
  11.
  Airija / Ireland
  Immunology (clinical and laboratory)
- Thoracic surgery
+ Cardiothoracic surgery
 
  12.
  Italija / Italia
 
- – Chirurgia toracica – Cardiochirurgia
+ – Chirurgia toracica
 
  13.
  Kipras / Κύπρος
@@ -3976,7 +4093,7 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  14.
  Latvija
  Imunoloģija
- Torakālā ķirurģija
+ Torakālā ķirurģija   Sirds ķirurgs
 
  15.
  Lietuva
@@ -4005,7 +4122,8 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  20.
  Austrija / Österreich
- Immunologie
+ – Immunologie – Klinische Immunologie (2 pastaba)
+ Thoraxchirurgie
 
  21.
  Lenkija / Polska
@@ -4018,67 +4136,75 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  Cirurgia cardiotorácica
 
  23.
- Rumunija /  România
+ Rumunija / România
 
  Chirurgie toracică
 
  24.
- Slovėnija /  Slovenija
+ Slovėnija / Slovenija
 
  Torakalna kirurgija
 
  25.
- Slovakija /  Slovensko
+ Slovakija / Slovensko
  Klinická imunológia a  alergológia
  Hrudníková chirurgia
 
  26.
  Suomija / Suomi /  Finland
 
- Sydän-ja rintaelinkirurgia/Hjärt och thoraxkirurgi
+ Sydän-ja rintaelinkirurgia / Hjärt- och thoraxkirurgi
 
  27.
  Švedija / Sverige
- Klinisk immunologi
+ Klinisk immunologi (3 pastaba)
  Thoraxkirurgi
 
  28.
  Jungtinė Karalystė /  United Kingdom
- Immunology
- Cardo-thoracic surgery
+ Immunology (5 pastaba)
+ Cardo-thoracic surgery (5 pastaba)
 
-12 lentelė. Vaikų chirurgijos ir Kraujagyslių chirurgijos studijų programų pavadinimai
+Pastabos:
+1. Panaikinimo data, kaip apibrėžiama šio įstatymo 25 straipsnio 3 dalyje, – 1983 m. sausio 1 d.
+2. Nuo 2015 m. birželio mėn.
+3. Panaikinimo data, kaip apibrėžiama šio įstatymo 25 straipsnio 3 dalyje, – 2017 m. birželio 14 d.
+4. Nuo 2011 m. rugsėjo mėn.
+5. Išduoti iki 2021 m. sausio 1 d.
+6. Nuo 2017–2018 m.
+
+12 lentelė. Vaikų chirurgijos studijų programos ir kraujagyslių chirurgijos studijų programos pavadinimai
 
  Eil. Nr.
  Valstybė
-   Vaikų chirurgija Minimali studijų trukmė –  5 metai
-   Kraujagyslių chirurgija Minimali studijų trukmė – 5 metai
+ Vaikų chirurgija (minimali studijų  trukmė – 5 metai)
+ Kraujagyslių chirurgija (minimali studijų  trukmė – 5 metai)
 
-   Pavadinimas
-   Pavadinimas
+ Pavadinimas
+ Pavadinimas
 
  1.
- Belgija / België /  Belgique / Belgien
+ Belgija / Belgique / België / Belgien
 
- Chirurgie des vaisseaux / Bloedvatenheelkunde (studijų programos panaikinimo data 1983 m. sausio 1 d.)
+ Chirurgie des vaisseaux / Bloedvatenheelkunde (1 pastaba)
 
  2.
- Bulgarija /  България
+ Bulgarija / България
  Детска хирургия
  Съдова хирургия
 
  3.
- Čekijos Respublika /  Česká republika
+ Čekija / Česko
  Dětská chirurgie
  Cévní chirurgie
 
  4.
- Danija /  Danmark
+ Danija / Danmark
 
- Karkirurgi eller kirurgiske blodkarsygdomme
+ Karkirurgi
 
  5.
- Vokietija /  Deutschland
+ Vokietija / Deutschland
  Kinderchirurgie
  Gefäßchirurgie
 
@@ -4088,28 +4214,29 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  Kardiovaskulaarkirurgia
 
  7.
- Graikija /  Ελλάς
+ Graikija / Ελλάς
  Χειρoυργική Παίδωv
  Αγγειoχειρoυργική
 
  8.
- Ispanija /  España
+ Ispanija / España
  Cirugía pediátrica
  Angiología y cirugía vascular
 
  9.
- Prancūzija /  France
- Chirurgie infantile
+ Prancūzija / France
+ Chirurgie infantile   Chirurgie pédiatrique (4 pastaba)
  Chirurgie vasculaire
 
  10.
- Kroatija /  Hrvatska
+ Kroatija / Hrvatska
  Dječja kirurgija
  Vaskularna kirurgija
 
  11.
  Airija / Ireland
  Paediatric surgery
+ Vascular surgery (2 pastaba)
 
  12.
  Italija / Italia
@@ -4117,7 +4244,7 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  Chirurgia vascolare
 
  13.
- Kipras /  Κύπρος
+ Kipras / Κύπρος
  Χειρουργική Παίδων
  Χειρουργική Αγγείων
 
@@ -4150,81 +4277,90 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  Nyderlandai /  Nederland
 
  20.
- Austrija /  Österreich
- Kinderchirurgie
+ Austrija / Österreich
+ Kinder- und Jugendchirurgie
+ Allgemeinchirurgie und Gefäßchirurgie
 
  21.
- Lenkija /  Polska
+ Lenkija / Polska
  Chirurgia dziecięca
  Chirurgia naczyniowa
 
  22.
  Portugalija / Portugal
  Cirurgia pediátrica
- Cirurgia vascular
+ Angologia / Cirurgia vascular
 
  23.
- Rumunija /  România
+ Rumunija / România
  Chirurgie pediatrică
  Chirurgie vasculară
 
  24.
- Slovėnija /  Slovenija
-
+ Slovėnija / Slovenija
+ Otroška kirurgija
  Kardiovaskularna kirurgija
 
  25.
- Slovakija /  Slovensko
+ Slovakija / Slovensko
  Detská chirurgia
  Cievna chirurgia
 
  26.
- Suomija /  Suomi / Finland
+ Suomija / Suomi / Finland
  Lastenkirurgia / Barnkirurgi
  Verisuonikirurgia / Kärlkirurgi
 
  27.
- Švedija /  Sverige
+ Švedija / Sverige
  Barn-och ungdomskirurgi
+ Kärlkirurgi
 
  28.
  Jungtinė Karalystė /  United Kingdom
- Paediatric surgery
+ Paediatric surgery (3 pastaba)
+ Vascular surgery (3 pastaba)
 
-13 lentelė. Kardiologijos ir Gastroenterologijos studijų programų pavadinimai
+Pastabos:
+1. Panaikinimo data, kaip apibrėžiama šio įstatymo 25 straipsnio 3 dalyje, – 1983 m. sausio 1 d.
+2. Nuo 2017 m. birželio mėn.
+3. Išduoti iki 2021 m. sausio 1 d.
+4. Nuo 2017–2018 m.
+
+13 lentelė. Kardiologijos studijų programos ir gastroenterologijos studijų programos pavadinimai
 
  Eil. Nr.
  Valstybė
-   Kardiologija Minimali studijų trukmė –  4 metai
-   Gastroenterologija Minimali studijų trukmė – 4 metai
+ Kardiologija (minimali studijų  trukmė – 4 metai)
+ Gastroenterologija (minimali studijų  trukmė – 4 metai)
 
-   Pavadinimas
-   Pavadinimas
+ Pavadinimas
+ Pavadinimas
 
  1.
- Belgija / België /  Belgique / Belgien
+ Belgija / Belgique / België / Belgien
  Cardiologie
  Gastro-entérologie / Gastro-enterologie
 
  2.
- Bulgarija /  България
+ Bulgarija / България
  Кардиология
  Гастроентерология
 
  3.
- Čekijos Respublika /  Česká republika
+ Čekija / Česko
  Kardiologie
  Gastroenterologie
 
  4.
  Danija / Danmark
- Kardiologi
- Medicinsk gastroenterologi eller medicinske mavetarmsygdomme
+ Intern medicin: kardiologi
+ Intern medicin: gastroenterology og hepatologi
 
  5.
  Vokietija /  Deutschland
- Innere Medizin und Schwerpunkt Kardiologie
- Innere Medizin und Schwerpunkt Gastroenterologie
+ – Innere Medizin und Schwerpunkt Kardiologie – Innere Medizin und Kardiologie (1 pastaba)
+ – Innere Medizin und Schwerpunkt Gastroenterologie – Innere Medizin und Gastroenterologie (1 pastaba)
 
  6.
  Estija / Eesti
@@ -4238,13 +4374,13 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  8.
  Ispanija / España
- Cardiologķa
+ Cardiología
  Aparato digestivo
 
  9.
  Prancūzija / France
- Pathologie cardio-vasculaire
- Gastro-entérologie et hépatologie
+ Cardiologie et maladies vasculaires    Médecine cardio-vasculaire (4 pastaba)
+ Gastro-entérologie et hépatologie (5 pastaba)   Hépato-gastro-entérologie (6 pastaba)
 
  10.
  Kroatija / Hrvatska
@@ -4258,8 +4394,8 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  12.
  Italija / Italia
- Cardiologia
- Gastroenterologia
+ Malattie dell’apparato cardiovascolare
+ Gastroenterologia   Malattie dell’apparato digerente (2 pastaba)
 
  13.
  Kipras / Κύπρος
@@ -4294,10 +4430,12 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  19.
  Nyderlandai /  Nederland
  Cardiologie
- Leer van maag-darm-leverziekten
+ Maag-darm-leverziekten
 
  20.
  Austrija / Österreich
+ Innere Medizin und Kardiologie
+ Innere Medizin und Gastroenterologie und Hepatologie
 
  21.
  Lenkija / Polska
@@ -4310,22 +4448,22 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  Gastrenterologia
 
  23.
- Rumunija /  România
+ Rumunija / România
  Cardiologie
  Gastroenterologie
 
  24.
- Slovėnija /  Slovenija
-
+ Slovėnija / Slovenija
+ Kardiologija in vaskularna medicina
  Gastroenterologija
 
  25.
- Slovakija /  Slovensko
+ Slovakija / Slovensko
  Kardiológia
  Gastroenterológia
 
  26.
- Suomija /  Suomi / Finland
+ Suomija / Suomi / Finland
  Kardiologia / Kardiologi
  Gastroenterologia /  Gastroenterologi
 
@@ -4336,42 +4474,50 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  28.
  Jungtinė Karalystė /  United Kingdom
- Cardiology
- Gastro-enterology
+ Cardiology (3 pastaba)
+ Gastroenterology (3 pastaba)
 
-14 lentelė. Reumatologijos ir Bendrosios hematologijos studijų programų pavadinimai
+Pastabos:
+1. Nuo 2009 m. spalio mėn.
+2. Nuo 2015 m. birželio mėn.
+3. Išduoti iki 2021 m. sausio 1 d.
+4. Nuo 2017–2018 m.
+5. Iki 2017 m. balandžio 20 d.
+6. Nuo 2017 m. balandžio 21 d.
+
+14 lentelė. Reumatologijos studijų programos ir bendrosios hematologijos studijų programos pavadinimai
 
  Eil. Nr.
  Valstybė
- Reumatologija Minimali studijų trukmė –  4 metai
- Bendroji hematologija Minimali studijų trukmė – 3 metai
+ Reumatologija (minimali studijų  trukmė – 4 metai)
+ Bendroji hematologija (minimali studijų trukmė – 3 metai)
 
-   Pavadinimas
-   Pavadinimas
+ Pavadinimas
+ Pavadinimas
 
  1.
- Belgija / België /  Belgique / Belgien
+ Belgija / Belgique / België / Belgien
  Rhumathologie / reumatologie
 
  2.
- Bulgarija /  България
+ Bulgarija / България
  Ревматология
- Трансфузионна хематология
+ Клинична хематология
 
  3.
- Čekijos Respublika /  Česká republika
+ Čekija / Česko
  Revmatologie
  Hematologie a transfúzní lékařství
 
  4.
  Danija / Danmark
- Reumatologi
- Hæmatologi eller blodsygdomme
+ Intern medicin: reumatologi
+ Intern medicin: hæmatologi
 
  5.
  Vokietija /  Deutschland
- Innere Medizin und Schwerpunkt Rheumatologie
- Innere Medizin und Schwerpunkt Hämatologie und Onkologie
+ – Innere Medizin und Schwerpunkt Rheumatologie – Innere Medizin und Rheumatologie (1 pastaba)
+ – Innere Medizin und Schwerpunkt Hämatologie und Onkologie – Innere Medizin und Hämatologie und Onkologie (1 pastaba)
 
  6.
  Estija / Eesti
@@ -4391,6 +4537,7 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  9.
  Prancūzija / France
  Rhumatologie
+ Hématologie (2 pastaba)
 
  10.
  Kroatija / Hrvatska
@@ -4443,6 +4590,8 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  20.
  Austrija / Österreich
+ Innere Medizin und Rheumatologie
+ Innere Medizin und Hämatologie und internistische Onkologie
 
  21.
  Lenkija / Polska
@@ -4450,20 +4599,22 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  Hematologia
 
  22.
- Portugalija /  Portugal
+ Portugalija / Portugal
  Reumatologia
  Imuno-hemoterapia
 
  23.
- Rumunija /  România
+ Rumunija / România
  Reumatologie
  Hematologie
 
  24.
- Slovėnija /  Slovenija
+ Slovėnija / Slovenija
+ Revmatologija
+ Hematologija
 
  25.
- SSlovakija /  SSlovensko
+ SSlovakija / SSlovensko
  Reumatológia
  Hematológia a transfúziológia
 
@@ -4479,21 +4630,26 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  28.
  Jungtinė Karalystė /  United Kingdom
- Rheumatology
- Haematology
+ Rheumatology (3 pastaba)
+ Haematology (3 pastaba)
 
-15 lentelė. Endokrinologijos ir Fizioterapijos studijų programų pavadinimai
+Pastabos:
+1. Nuo 2009 m. spalio mėn.
+2. Nuo 2017 m.
+3. Išduoti iki 2021 m. sausio 1 d.
+
+15 lentelė. Endokrinologijos studijų programos ir fizinės medicinos ir reabilitacijos studijų programos pavadinimai
 
  Eil. Nr.
  Valstybė
- Endokrinologija Minimali studijų trukmė –  3 metai
- Fizioterapija Minimali studijų trukmė – 3 metai
+ Endokrinologija (minimali studijų trukmė – 3 metai)
+ Fizinė medicina ir reabilitacija (minimali studijų  trukmė – 3 metai)
 
  Pavadinimas
  Pavadinimas
 
  1.
- Belgija / België /  Belgique / Belgien
+ Belgija / Belgique / België / Belgien
 
  Médecine physique et réadaptation / Fysische geneeskunde en  revalidatie
 
@@ -4503,17 +4659,17 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  Физикална и рехабилитационна медицина
 
  3.
- Čekijos Respublika /  Česká republika
- Endokrinologie
+ Čekija / Česko
+ Diabelotologie a endokrinologie
  Rehabilitační a fyzikální medicína
 
  4.
  Danija / Danmark
- Medicinsk endokrinologi eller medicinske hormonsyg- domme
+ Intern medicin: endokrinologi
 
  5.
  Vokietija /  Deutschland
- Innere Medizin und Schwerpunkt Endokrinologie und Diabetologie
+ – Innere Medizin und Schwerpunkt Endokrinologie und Diabetologie – Innere Medizin und Endokrinologie und Diabetologie (1 pastaba)
  Physikalische und Rehabilitative Medizin
 
  6.
@@ -4533,8 +4689,8 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  9.
  Prancūzija / France
- Endocrinologie, maladies métaboliques
- Rééducation et réadaptation fonctionnelles
+ Endocrinologie-diabète- maladies métaboliques    Endocrinologie-diabétologie-nutrition (9 pastaba)
+ Médecine physique et de réadaptation
 
  10.
  Kroatija / Hrvatska
@@ -4547,8 +4703,8 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  12.
  Italija / Italia
- Endocrinologia e malattie del ricambio
- Medicina fisica e riabilitazione
+ Endocrinologia e malattie del ricambio   Endocrinologia e malattie del metabolismo (2 pastaba)
+ Medicina fisica e riabilitazione     Medicina fisica e riabilitativa  (2 pastaba)
 
  13.
  Kipras / Κύπρος
@@ -4558,7 +4714,7 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  14.
  Latvija
  Endokrinoloģija
- Rehabilitoloģija Fiziskā rehabilitācija Fizikālā medicīna
+ Rehabilitoloģija Fiziskā rehabilitācija   Fizikālā medicīna
 
  15.
  Lietuva
@@ -4572,22 +4728,23 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  17.
  Vengrija /  Magyarország
- Endokrinológia
- Fizioterápia
+ – Endokrinológia – Endokrinológia és anyagcsere- betegségek (4 pastaba)
+ – Fizikális medicina és rehabilitációs orvoslás – Rehabilitációs medicina (5 pastaba)
 
  18.
  Malta
  Endokrinoloġija u Dijabete
+ Mediċina ta’ Rijabilitazzjoni  (6 pastaba)
 
  19.
- Nyderlandai /  Nederland
+ Nyderlandai / Nederland
 
  Revalidatiegeneeskunde
 
  20.
  Austrija / Österreich
-
- Physikalische Medizin
+ Innere Medizin und Endokrinologie und Diabetologie
+ Physikalische Medizin und Allgemeine Rehabilitation
 
  21.
  Lenkija / Polska
@@ -4595,68 +4752,79 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  Rehabilitacja medyczna
 
  22.
- Portugalija /  Portugal
- Endocrinologia
- – Fisiatria – Medicina física e de reabilitação
+ Portugalija / Portugal
+ Endocrinologia / Nutrição
+ Medicina física e de reabilitação
 
-    23.
- Rumunija /  România
+ 23.
+ Rumunija / România
  Endocrinologie
- Recuperare, medicină fizică şi balneologie
+ Reabilitare Medicală Medicină Fizică și de Reabilitare  (8 pastaba)
 
  24.
- Slovėnija /  Slovenija
+ Slovėnija / Slovenija
 
  Fizikalna in rehabilitacijska medicina
 
  25.
- Slovakija /  Slovensko
+ Slovakija / Slovensko
  Endokrinológia
  Fyziatria, balneológia a liečebná rehabilitácia
 
  26.
- Suomija /  Suomi / Finland
+ Suomija / Suomi / Finland
  Endokrinologia / Endokrinologi
  Fysiatria / Fysiatri
 
  27.
  Švedija / Sverige
- Endokrina sjukdomar
+ Endokrina sjukdomar   Endokrinologi och diabetologi  (3 pastaba)
  Rehabiliteringsmedicin
 
  28.
- Jungtinė Karalystė /  United Kingdom
- Endocrinology and diabetes mellitus
+ Jungtinė Karalystė / United Kingdom
+ Endocrinology and diabetes mellitus (7 pastaba)
 
-16 lentelė. Neuropsichiatrijos ir Dermatovenerologijos studijų programų pavadinimai
+Pastabos:
+1. Nuo 2009 m. spalio mėn.
+2. Nuo 2015 m. vasario mėn.
+3. Nuo 2008 m. rugsėjo mėn.
+4. Nuo 2012 m.
+5. Nuo 2016 m.
+6. Nuo 2011 m.
+7. Išduoti iki 2021 m. sausio 1 d.
+8. Nuo 2017 m.
+9. Nuo 2017–2018 m.
+
+16 lentelė. Neuropsichiatrijos studijų programos ir dermatovenerologijos studijų programos pavadinimai
 
  Eil. Nr.
  Valstybė
-   Neuropsichiatrija Minimali studijų trukmė –  5 metai
-   Dermatovenerologija Minimali studijų trukmė – 3 metai
+ Neuropsichiatrija (minimali studijų trukmė – 5 metai)
+ Dermatovenerologija (minimali studijų  trukmė – 3 metai)
 
-   Pavadinimas
-   Pavadinimas
+ Pavadinimas
+ Pavadinimas
 
  1.
- Belgija / België /  Belgique /  Belgien
- Neuropsychiatrie (studijų  programa panaikinta 1987 m.  rugpjūčio 1 d., išskyrus asmenims, baigusiems rengimą iki tos datos)
+ Belgija / Belgique / België / Belgien
+ Neuropsychiatrie (1 pastaba)
  Dermato-vénéréologie / Dermato-venerologie
 
  2.
- Bulgarija /  България
+ Bulgarija / България
 
  Кожни и венерически болести
 
  3.
- Čekijos Respublika /  Česká republika
+ Čekija / Česko
 
  Dermatovenerologie
 
  4.
  Danija / Danmark
 
- Dermato-venerologi eller hud- og kønssygdomme
+ Dermato-venerologi
 
  5.
  Vokietija /  Deutschland
@@ -4679,8 +4847,8 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  Dermatología médico-quirúrgica y venereología
 
  9.
- Prancūzija /  France
- Neuropsychiatrie (studijų programos panaikinimo data 1971 m. gruodžio 31 d.)
+ Prancūzija / France
+ Neuropsychiatrie (2 pastaba)
  Dermatologie et vénéréologie
 
  10.
@@ -4693,7 +4861,7 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  12.
  Italija / Italia
- Neuropsichiatria (studijų programos panaikinimo data 1999 m. spalio 31 d.)
+ Neuropsichiatria (3 pastaba)
  Dermatologia e venerologia
 
  13.
@@ -4713,7 +4881,7 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  16.
  Liuksemburgas /  Luxembourg
- Neuropsychiatrie (baigus rengimą, prasidėjusį po 1982 m. kovo 5 d., formalios  kvalifikacijos įrodymai  nebeišduodami)
+ Neuropsychiatrie (4 pastaba)
  Dermato-vénéréologie
 
  17.
@@ -4728,12 +4896,12 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  19.
  Nyderlandai /  Nederland
- Zenuw en zielsziekten (studijų  programos panaikinimo data  1984 m. liepos 9 d.)
+ Zenuw – en zielsziekten  (5 pastaba)
  Dermatologie en venerologie
 
  20.
- Austrija /  Österreich
- Neurologie und Psychiatrie
+ Austrija / Österreich
+ Neurologie und Psychiatrie  (6 pastaba)
  Haut- und Geschlechtskrankheiten
 
  21.
@@ -4742,27 +4910,27 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  Dermatologia i wenerologia
 
  22.
- Portugalija /  Portugal
+ Portugalija / Portugal
 
  Dermatovenereologia
 
  23.
- Rumunija /  România
+ Rumunija / România
 
  Dermatovenerologie
 
  24.
- Slovėnija /  Slovenija
+ Slovėnija / Slovenija
 
  Dermatovenerologija
 
  25.
- Slovakija /  Slovensko
+ Slovakija / Slovensko
  Neuropsychiatria
  Dermatovenerológia
 
  26.
- Suomija /  Suomi / Finland
+ Suomija / Suomi / Finland
 
  Ihotaudit ja allergologia /  Hudsjukdomar och allergologi
 
@@ -4774,28 +4942,36 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  28.
  Jungtinė Karalystė /  United Kingdom
 
-17 lentelė. Radiologijos ir Vaikų psichiatrijos studijų programų pavadinimai
+Pastabos:
+1. Panaikinimo data, kaip apibrėžiama šio įstatymo 25 straipsnio 3 dalyje, – 1987 m. rugpjūčio 1 d., išskyrus asmenims, pradėjusiems studijuoti iki tos datos.
+2. Panaikinimo data, kaip apibrėžiama šio įstatymo 25 straipsnio 3 dalyje, – 1971 m. gruodžio 31 d.
+3. Panaikinimo data, kaip apibrėžiama šio įstatymo 25 straipsnio 3 dalyje, – 1999 m. spalio 31 d.
+4. Baigus studijas, prasidėjusias po 1982 m. kovo 5 d., kvalifikacijos įrodymai nebeišduodami.
+5. Panaikinimo data, kaip apibrėžiama šio įstatymo 25 straipsnio 3 dalyje, – 1984 m. liepos 9 d.
+6. Panaikinimo data, kaip apibrėžiama šio įstatymo 25 straipsnio 3 dalyje, – 2004 m. kovo 31 d.
+
+17 lentelė. Radiologijos studijų programos ir vaikų psichiatrijos studijų programos pavadinimai
 
  Eil. Nr.
  Valstybė
- Radiologija Minimali studijų trukmė –  4 metai
- Vaikų psichiatrija Minimali studijų trukmė – 4 metai
+ Radiologija (minimali studijų trukmė – 4 metai)
+ Vaikų psichiatrija (minimali studijų  trukmė – 4 metai)
 
  Pavadinimas
  Pavadinimas
 
  1.
- Belgija / België /  Belgique / Belgien
+ Belgija / Belgique / België / Belgien
 
- Psychiatrie infanto-juvénile / Kinder- en jeugdpsychiatrie
+ Psychiatrie, particulièrement en psychiatrie infanto-juvénile / Psychiatrie, meer bepaald in de kinder- en jeugdpsychiatrie
 
  2.
- Bulgarija /  България
+ Bulgarija / България
  Радиобиология
  Детска психиатрия
 
  3.
- Čekijos Respublika /  Česká republika
+ Čekija / Česko
 
  Dětská a dorostová psychiatrie
 
@@ -4819,26 +4995,27 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  8.
  Ispanija / España
- Electrorradiología
+ Electroradiología (1 pastaba)
+ Psiquiatría Infantil y de la Adolescencia (10 pastaba)
 
  9.
- Prancūzija /  France
- Electro-radiologie (studijų programos panaikinimo data  1971 m. gruodžio 3 d.)
- Pédo-psychiatrie
+ Prancūzija / France
+ Electro-radiologie (2 pastaba)
+ Pédopsychiatrie (7 pastaba)
 
  10.
- Kroatija /  Hrvatska
+ Kroatija / Hrvatska
  Klinička radiologija
  Dječja i adolescentna psihijatrija
 
  11.
  Airija / Ireland
- Radiology
+
  Child and adolescent psychiatry
 
  12.
  Italija / Italia
- Radiologia (studijų programos  panaikinimo data 1993 m. spalio  31 d.)
+ Radiologia (3 pastaba)
  Neuropsichiatria infantile
 
  13.
@@ -4858,24 +5035,25 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  16.
  Liuksemburgas /  Luxembourg
- Électroradiologie (baigus rengimą, prasidėjusį po 1982 m. kovo 5 d., formalios kvalifikacijos įrodymai nebeišduodami)
+ Électroradiologie (4 pastaba)
  Psychiatrie infantile
 
  17.
  Vengrija /  Magyarország
  Radiológia
- Gyermek-és ifjúságpszichiátria
+ Gyermek-és ifjúsági pszichiátria
 
  18.
  Malta
 
  19.
- Nyderlandai /  Nederland
- Radiologie (studijų programos panaikinimo data 1984 m. liepos  8 d.)
+ Nyderlandai / Nederland
+ Radiologie (5 pastaba)
 
  20.
- Austrija /  Österreich
- Radiologie
+ Austrija / Österreich
+ Radiologie (6 pastaba)
+ – Kinder- und Jugendpsychiatrie – Kinder- und Jugendpsychiatrie und Psychotherapeutische Medizin  (8 pastaba)
 
  21.
  Lenkija / Polska
@@ -4883,27 +5061,27 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  Psychiatria dzieci i młodzieży
 
  22.
- Portugalija /  Portugal
+ Portugalija / Portugal
  Radiologia
- Pedopsiquiatria
+ Psiquiatria da infância e da adolescência
 
  23.
- Rumunija /  România
+ Rumunija / România
 
  Psihiatrie pediatrică
 
  24.
- Slovėnija /  Slovenija
-
+ Slovėnija / Slovenija
+ Radiologija
  Otroška in mladostniška psihiatrija
 
  25.
- Slovakija /  Slovensko
+ Slovakija / Slovensko
 
  Detská psychiatria
 
  26.
- Suomija /  Suomi / Finland
+ Suomija / Suomi / Finland
 
  Lastenpsykiatria / Barnpsykiatri
 
@@ -4915,40 +5093,53 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  28.
  Jungtinė Karalystė /  United Kingdom
 
- Child and adolescent psychiatry
+ Child and adolescent psychiatry  (9 pastaba)
 
-18 lentelė. Geriatrijos ir Inkstų ligų studijų programų pavadinimai
+Pastabos:
+1. Panaikinimo data, kaip apibrėžiama šio įstatymo 25 straipsnio 3 dalyje, – 1984 m. vasario 1 d.
+2. Panaikinimo data, kaip apibrėžiama šio įstatymo 25 straipsnio 3 dalyje, – 1971 m. gruodžio 3 d.
+3. Panaikinimo data, kaip apibrėžiama šio įstatymo 25 straipsnio 3 dalyje, – 1993 m. spalio 31 d.
+4. Baigus studijas, prasidėjusias po 1982 m. kovo 5 d., kvalifikacijos įrodymai nebeišduodami.
+5. Panaikinimo data, kaip apibrėžiama šio įstatymo 25 straipsnio 3 dalyje, – 1984 m. liepos 8 d.
+6. Panaikinimo data, kaip apibrėžiama šio įstatymo 25 straipsnio 3 dalyje, – 2004 m. kovo 31 d.
+7. Panaikinimo data, kaip apibrėžiama šio įstatymo 25 straipsnio 3 dalyje, – 1991 m. sausio 1 d.
+8. Nuo 2015 m. birželio mėn.
+9. Išduoti iki 2021 m. sausio 1 d.
+10. Nuo 2022–2023 m.
+
+18 lentelė. Geriatrijos studijų programos ir inkstų ligų studijų programos pavadinimai
 
  Eil. Nr.
  Valstybė
-   Geriatrija Minimali studijų trukmė –  4 metai
- Inkstų ligos Minimali studijų trukmė – 4 metai
+ Geriatrija (minimali studijų trukmė – 4 metai)
+ Inkstų ligos (minimali studijų  trukmė – 4 metai)
 
-   Pavadinimas
-   Pavadinimas
+ Pavadinimas
+ Pavadinimas
 
  1.
- Belgija / België /  Belgique / Belgien
+ Belgija / Belgique / België / Belgien
+ Gériatrie / Geriatrie (4 pastaba)
 
  2.
- Bulgarija /  България
+ Bulgarija / България
  Гериатрична медицина
  Нефрология
 
  3.
- Čekijos Respublika /  Česká republika
+ Čekija / Česko
  Geriatrie
  Nefrologie
 
  4.
  Danija / Danmark
- Geriatri eller alderdommens sygdomme
- Nefrologi eller medicinske nyresygdomme
+ Intern medicin: geriatric
+ Intern medicin: nefrologi
 
  5.
  Vokietija /  Deutschland
 
- Innere Medizin und Schwerpunkt Nephrologie
+ – Innere Medizin und Schwerpunkt Nephrologie – Innere Medizin und Nephrologie (1 pastaba)
 
  6.
  Estija / Eesti
@@ -4967,12 +5158,12 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  9.
  Prancūzija / France
-
+ Gériatrie (3 pastaba)
  Néphrologie
 
  10.
  Kroatija / Hrvatska
-
+ Gerijatrija
  Nefrologija
 
  11.
@@ -4992,7 +5183,7 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  14.
  Latvija
-
+ Geriatrs (6 pastaba)
  Nefroloģija
 
  15.
@@ -5022,58 +5213,69 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  20.
  Austrija / Österreich
 
+ Innere Medizin und Nephrologie
+
  21.
  Lenkija / Polska
  Geriatria
  Nefrologia
 
  22.
- Portugalija /  Portugal
+ Portugalija / Portugal
 
  Nefrologia
 
  23.
- Rumunija /  România
+ Rumunija / România
  Geriatrie şi gerontologie
  Nefrologie
 
  24.
- Slovėnija /  Slovenija
+ Slovėnija / Slovenija
 
  Nefrologija
 
  25.
- Slovakija /  Slovensko
+ Slovakija / Slovensko
  Geriatria
  Nefrológia
 
  26.
- Suomija /  Suomi / Finland
+ Suomija / Suomi / Finland
  Geriatria / Geriatri
  Nefrologia / Nefrologi
 
  27.
  Švedija / Sverige
  Geriatrik
- Medicinska njursjukdomar (nefrologi)
+ Medicinska njursjukdomar (nefrologi) Njurmedicin (2 pastaba)
 
  28.
  Jungtinė Karalystė /  United Kingdom
- Geriatrics
- Renal medicine
+ Geriatric medicine (5 pastaba)
+ Renal medicine (5 pastaba)
 
-19 lentelė. Užkrečiamųjų ligų ir Socialinės medicinos studijų programų pavadinimai
+Pastabos:
+1. Nuo 2009 m. spalio mėn.
+2. Nuo 2015 m. gegužės mėn.
+3. Nuo 2017 m.
+4. Nuo 2005 m.
+5. Išduoti iki 2021 m. sausio 1 d.
+6. Nuo 2010–2011 m.
+
+19 lentelė. Užkrečiamųjų ligų studijų programos ir socialinės medicinos studijų programos pavadinimai
 
  Eil. Nr.
  Valstybė
-   Užkrečiamosios ligos Minimali studijų trukmė –  4 metai
-   Socialinė medicina Minimali studijų trukmė – 4 metai
+ Užkrečiamosios ligos (minimali studijų  trukmė – 4 metai)
+ Socialinė medicina (minimali studijų  trukmė – 4 metai)
 
-   Pavadinimas
-   Pavadinimas
+ Pavadinimas
+ Pavadinimas
 
  1.
- Belgija / België /  Belgique / Belgien
+ Belgija / Belgique / België / Belgien
+ Infectiologie clinique / klinische infectiologie (7 pastaba)
 
  2.
  Bulgarija /  България
@@ -5081,13 +5283,13 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  Социална медицина и здравен мениджмънт комунална хигиена
 
  3.
- Čekijos Respublika /  Česká republika
+ Čekija / Česko
  Infekční lékařství
  Hygiena a epidemiologie
 
  4.
  Danija / Danmark
- Infektionsmedicin
+ Intern medicin: infektionsmedicin
  Samfundsmedicin
 
  5.
@@ -5111,8 +5313,8 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  9.
  Prancūzija / France
-
- Santé publique et médecine sociale
+ Maladies infectieuses et tropicales (4 pastaba)
+ Santé publique et médecine sociale   Santé publique (6 pastaba)
 
  10.
  Kroatija / Hrvatska
@@ -5126,13 +5328,13 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  12.
  Italija / Italia
- Malattie infettive
+ Malattie infettive   Malattie infettive e tropicali  (2 pastaba)
  Igiene e medicina preventiva
 
  13.
  Kipras / Κύπρος
- Λοιµώδη Νοσήµατα
- Υγειονολογία/Κοινοτική Ιατρική
+ Λοιµώδη Νοσήµατα (3 pastaba)
+ – Υγειονολογία – Κοινοτική Ιατρική
 
  14.
  Latvija
@@ -5140,7 +5342,7 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  15.
  Lietuva
- Infektologija
+ Infektologija   Infekcinės ligos
 
  16.
  Liuksemburgas /  Luxembourg
@@ -5164,8 +5366,8 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  20.
  Austrija / Österreich
-
- Sozialmedizin
+ Innere Medizin und Infektiologie
+ – Sozialmedizin – Public Health (1 pastaba)
 
  21.
  Lenkija / Polska
@@ -5173,27 +5375,27 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  Zdrowie publiczne, epidemiologia
 
  22.
- Portugalija /  Portugal
- Infecciologia
+ Portugalija / Portugal
+ Doenças infecciosas
  Saúde pública
 
  23.
- Rumunija /  România
+ Rumunija / România
  Boli infecţioase
  Sănătate publică şi management
 
  24.
- Slovėnija /  Slovenija
+ Slovėnija / Slovenija
  Infektologija
  Javno zdravje
 
  25.
- Slovakija /  Slovensko
+ Slovakija / Slovensko
  Infektológia
  Verejné zdravotníctvo
 
  26.
- Suomija /  Suomi / Finland
+ Suomija / Suomi / Finland
  Infektiosairaudet / Infektionssjukdomar
  Terveydenhuolto / Hälsovård
 
@@ -5204,31 +5406,40 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  28.
  Jungtinė Karalystė /  United Kingdom
- Infectious diseases
- Public health medicine
+ Infectious diseases (5 pastaba)
+ Public health medicine (5 pastaba)
 
-20 lentelė. Farmakologijos ir Darbo medicinos studijų programų pavadinimai
+Pastabos:
+1. Nuo 2015 m. birželio mėn.
+2. Nuo 2015 m. vasario mėn.
+3. Panaikinimo data, kaip apibrėžiama šio įstatymo 25 straipsnio 3 dalyje, – 2016 m. gruodžio 8 d.
+4. Nuo 2017 m.
+5. Išduoti iki 2021 m. sausio 1 d.
+6. Nuo 2017–2018 m.
+7. Nuo 2020–2021 m.
+
+20 lentelė. Farmakologijos studijų programos ir darbo medicinos studijų programos pavadinimai
 
  Eil. Nr.
  Valstybė
-   Farmakologija Minimali studijų trukmė –  4 metai
-   Darbo medicina Minimali studijų trukmė – 4 metai
+ Farmakologija (minimali studijų trukmė – 4 metai)
+ Darbo medicina (minimali studijų trukmė – 4 metai)
 
-   Pavadinimas
-   Pavadinimas
+ Pavadinimas
+ Pavadinimas
 
  1.
- Belgija / België /  Belgique / Belgien
+ Belgija / Belgique / België / Belgien
 
  Médecine du travail / Arbeidsgeneeskunde
 
  2.
- Bulgarija /  България
+ Bulgarija / България
  Клинична фармакология и терапия Фармакология
  Трудова медицина
 
  3.
- Čekijos Respublika /  Česká republika
+ Čekija / Česko
  Klinická farmakologie
  Pracovní lékařství
 
@@ -5253,12 +5464,12 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  8.
  Ispanija / España
  Farmacología clínica
- Medicina del trabajo
+ Medicina del trabajo (5 pastaba)
 
  9.
  Prancūzija / France
 
- Médecine du travail
+ Médecine du travail (7 pastaba)   Médecine et santé au travail  (8 pastaba)
 
  10.
  Kroatija / Hrvatska
@@ -5267,12 +5478,12 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  11.
  Airija / Ireland
- Clinical pharmacology and therapeutics
+ Clinical pharmacology and therapeutics Pharmaceutical Medicine  (4 pastaba)
  Occupational medicine
 
  12.
  Italija / Italia
- Farmacologia
+ Farmacologia   Farmacologia e tossicologia clinica (2 pastaba)
  Medicina del lavoro
 
  13.
@@ -5287,7 +5498,7 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  15.
  Lietuva
-
+ Klinikinė farmakologija  (9 pastaba)
  Darbo medicina
 
  16.
@@ -5308,12 +5519,12 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  19.
  Nyderlandai /  Nederland
 
- – Arbeid en gezondheid, bedrijfsgeneeskunde   – Arbeid en gezondheid, verzekeringsgeneeskunde
+ – Arbeid en gezondheid, bedrijfsgeneeskunde – Arbeid en gezondheid, verzekeringsgeneeskunde
 
  20.
  Austrija / Österreich
  Pharmakologie und Toxikologie
- Arbeits- und Betriebsmedizin
+ – Arbeitsmedizin – Arbeitsmedizin und angewandte Physiologie (1 pastaba)
 
  21.
  Lenkija / Polska
@@ -5321,68 +5532,79 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  Medycyna pracy
 
  22.
- Portugalija /  Portugal
+ Portugalija / Portugal
 
  Medicina do trabalho
 
  23.
- Rumunija /  România
+ Rumunija / România
  Farmacologie clinică
  Medicina muncii
 
  24.
- Slovėnija /  Slovenija
+ Slovėnija / Slovenija
 
  Medicina dela, prometa in športa
 
  25.
- Slovakija /  Slovensko
+ Slovakija / Slovensko
  Klinická farmakológia
  Pracovné lekárstvo
 
  26.
- Suomija /  Suomi / Finland
+ Suomija / Suomi / Finland
  Kliininen farmakologia ja lääkehoito / Klinisk farmakologi och läkemedelsbehandling
  Työterveyshuolto / Företagshälsovård
 
  27.
  Švedija / Sverige
  Klinisk farmakologi
- Yrkes- och miljömedicin
+ Yrkes- och miljömedicin   Arbets- och miljömedicin (3 pastaba)
 
  28.
  Jungtinė Karalystė /  United Kingdom
- Clinical pharmacology and therapeutics
- Occupational medicine
+ Clinical pharmacology and therapeutics (6 pastaba)
+ Occupational medicine (6 pastaba)
 
-21 lentelė. Alergologijos ir Branduolinės medicinos studijų programų pavadinimai
+Pastabos:
+1. Nuo 2015 m. birželio mėn.
+2. Nuo 2015 m. vasario mėn.
+3. Nuo 2008 m. rugsėjo mėn.
+4. Nuo 2017 m. liepos mėn.
+5. Nuo 2009 m. gegužės mėn.
+6. Išduoti iki 2021 m. sausio 1 d.
+7. Iki 2017 m. balandžio 20 d.
+8. Nuo 2017 m. balandžio 21 d.
+9. Nuo 2016–2017 m.
+
+21 lentelė. Alergologijos studijų programos ir branduolinės medicinos studijų programos pavadinimai
 
  Eil. Nr.
  Valstybė
-   Alergologija Minimali studijų trukmė –  3 metai
-   Branduolinė medicina Minimali studijų trukmė – 4 metai
+ Alergologija (minimali studijų trukmė – 3 metai)
+ Branduolinė medicina (minimali studijų  trukmė – 4 metai)
 
-   Pavadinimas
-   Pavadinimas
+ Pavadinimas
+ Pavadinimas
 
  1.
- Belgija / België /  Belgique / Belgien
+ Belgija / Belgique / België / Belgien
 
  Médecine nucléaire / Nucleaire geneeskunde
 
  2.
- Bulgarija /  България
+ Bulgarija / България
  Клинична алергология
  Нуклеарна медицина
 
  3.
- Čekijos Respublika /  Česká republika
+ Čekija / Česko
  Alergologie a klinická  imunologie
  Nukleární medicína
 
  4.
  Danija / Danmark
- Medicinsk allergologi eller medicinske overfølsomhedssyg- domme
+
  Klinisk fysiologi og nuklearmedicin
 
  5.
@@ -5405,7 +5627,7 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  9.
  Prancūzija / France
-
+ Allergologie (4 pastaba)
  Médecine nucléaire
 
  10.
@@ -5442,7 +5664,7 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  17.
  Vengrija /  Magyarország
  Allergológia és klinikai immunológia
- Nukleáris medicina (izotóp diagnosztika)
+ Nukleáris medicina
 
  18.
  Malta
@@ -5451,7 +5673,7 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  19.
  Nyderlandai / Nederland
- Allergologie en inwendige geneeskunde
+ Allergologie (1 pastaba)
  Nucleaire geneeskunde
 
  20.
@@ -5465,64 +5687,71 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  Medycyna nuklearna
 
  22.
- Portugalija /  Portugal
+ Portugalija / Portugal
  Imuno-alergologia
  Medicina nuclear
 
  23.
- Rumunija /  România
+ Rumunija / România
  Alergologie şi imunologie clinică
  Medicină nucleară
 
  24.
- Slovėnija /  Slovenija
-
+ Slovėnija / Slovenija
+ Alergologije in klinične imunologije (odrasli) (3 pastaba)
  Nuklearna medicina
 
  25.
- Slovakija /  Slovensko
+ Slovakija / Slovensko
  Klinická imunológia a alergológia
  Nukleárna medicína
 
  26.
- Suomija /  Suomi / Finland
+ Suomija / Suomi / Finland
 
  Kliininen fysiologia ja isotooppilääketiede / Klinisk fysiologi och nukleärmedicin
 
  27.
  Švedija / Sverige
  Allergisjukdomar
- Nukleärmedicin
+ Nukleärmedicin   Nuklearmedicin (2 pastaba)
 
  28.
  Jungtinė Karalystė /  United Kingdom
 
- Nuclear medicine
+ Nuclear medicine (5 pastaba)
 
-22 lentelė. Veido ir žandikaulio chirurgijos studijų programų pavadinimai
+Pastabos:
+1. Panaikinimo data, kaip apibrėžiama šio įstatymo 25 straipsnio 3 dalyje, – 1996 m. rugpjūčio 12 d.
+2. Nuo 2008 m. rugsėjo mėn.
+3. Nuo 2018 m.
+4. Nuo 2017 m.
+5. Išduoti iki 2021 m. sausio 1 d.
+
+22 lentelė. Veido žandikaulių chirurgijos studijų programos pavadinimai
 
  Eil. Nr.
  Valstybė
- Veido ir žandikaulio chirurgija (pagrindinės medicinos studijos) Minimali studijų trukmė – 5 metai
+ Veido žandikaulių chirurgija (pagrindinės medicinos studijos) (minimali studijų trukmė – 5 metai)
 
-   Pavadinimas
+ Pavadinimas
 
  1.
- Belgija / België /  Belgique / Belgien
+ Belgija / Belgique / België / Belgien
 
  2.
- Bulgarija /  България
+ Bulgarija / България
  Лицево-челюстна хирургия
 
  3.
- Čekijos Respublika /  Česká republika
+ Čekija / Česko
  Maxilofaciální chirurgie
 
  4.
  Danija / Danmark
 
  5.
- Vokietija /  Deutschland
+ Vokietija / Deutschland
 
  6.
  Estija / Eesti
@@ -5536,7 +5765,7 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  9.
  Prancūzija / France
- Chirurgie maxillo-faciale et stomatologie
+ Chirurgie maxillo-faciale et stomatologie   Chirurgie maxillo-faciale (3 pastaba)
 
  10.
  Kroatija / Hrvatska
@@ -5554,7 +5783,6 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  14.
  Latvija
- Mutes, sejas un žokļu ķirurģija
 
  15.
  Lietuva
@@ -5566,39 +5794,39 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  17.
  Vengrija /  Magyarország
- Szájsebészet
+ Szájsebészet (1 pastaba)
 
  18.
  Malta
 
  19.
- Nyderlandai /  Nederland
+ Nyderlandai / Nederland
 
  20.
  Austrija / Österreich
- Mund-, Kiefer- und Gesichtschirurgie
+ Mund- Kiefer- und Gesichtschirurgie (2 pastaba)
 
  21.
  Lenkija / Polska
  Chirurgia szczekowo-twarzowa
 
  22.
- Portugalija /  Portugal
+ Portugalija / Portugal
  Cirurgia maxilo-facial
 
  23.
- Rumunija /  România
+ Rumunija / România
 
  24.
- Slovėnija /  Slovenija
+ Slovėnija / Slovenija
  Maxilofaciálna kirurgija
 
  25.
- Slovakija /  Slovensko
+ Slovakija / Slovensko
  Maxilofaciálna chirurgia
 
  26.
- Suomija /  Suomi / Finland
+ Suomija / Suomi / Finland
 
  27.
  Švedija / Sverige
@@ -5606,30 +5834,34 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  28.
  Jungtinė Karalystė /  United Kingdom
 
-23 lentelė. Biologinės hematologijos studijų programų pavadinimai
+Pastabos:
+1. Panaikinimo data, kaip apibrėžiama šio įstatymo 25 straipsnio 3 dalyje, – 2007 m. rugsėjo 30 d.
+2. Panaikinimo data, kaip apibrėžiama šio įstatymo 25 straipsnio 3 dalyje, – 2013 m. vasario 28 d.
+3. Nuo 2017–2018 m.
+
+23 lentelė. Biologinės hematologijos studijų programos pavadinimai
 
  Eil. Nr.
  Valstybė
-   Biologinė hematologija Minimali studijų trukmė – 4 metai
+ Biologinė hematologija (minimali studijų trukmė – 4 metai)
 
-   Pavadinimas
+ Pavadinimas
 
  1.
- Belgija / België /  Belgique / Belgien
+ Belgija / Belgique / België / Belgien
 
  2.
- Bulgarija /  България
- Клинична хематология
+ Bulgarija / България
+ Трансфузионна хематология
 
  3.
- Čekijos Respublika /  Česká republika
+ Čekija / Česko
 
  4.
  Danija / Danmark
- Klinisk blodtypeserologi (1983 m. sausio 1 d., išskyrus atvejus, kai asmenys pradėjo rengimą prieš šią datą ir baigė iki 1988 m. pabaigos)
 
  5.
- Vokietija /  Deutschland
+ Vokietija / Deutschland
 
  6.
  Estija / Eesti
@@ -5663,64 +5895,64 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  Lietuva
 
  16.
- Liuksemburgas /  Luxembourg
+ Liuksemburgas / Luxembourg
  Hématologie biologique
 
  17.
- Vengrija /  Magyarország
+ Vengrija / Magyarország
 
  18.
  Malta
 
  19.
- Nyderlandai /  Nederland
+ Nyderlandai / Nederland
 
  20.
- Austrija /  Österreich
+ Austrija / Österreich
 
  21.
  Lenkija / Polska
 
  22.
- Portugalija /  Portugal
+ Portugalija / Portugal
  Hematologia clinica
 
  23.
- Rumunija /  România
+ Rumunija / România
 
  24.
- Slovėnija /  Slovenija
+ Slovėnija / Slovenija
 
  25.
- Slovakija /  Slovensko
+ Slovakija / Slovensko
 
  26.
- Suomija /  Suomi / Finland
+ Suomija / Suomi / Finland
 
  27.
  Švedija / Sverige
 
  28.
- Jungtinė Karalystė /  United Kingdom
+ Jungtinė Karalystė / United Kingdom
 
-24 lentelė. Stomatologijos ir Dermatologijos studijų programų pavadinimai
+24 lentelė. Stomatologijos studijų programos ir dermatologijos studijų programos pavadinimai
 
  Eil. Nr.
  Valstybė
- Stomatologija Minimali studijų trukmė –  3 metai
-   Dermatologija Minimali studijų trukmė – 4 metai
+ Stomatologija (minimali studijų trukmė – 3 metai)
+ Dermatologija (minimali studijų trukmė – 4 metai)
 
-   Pavadinimas
-   Pavadinimas
+ Pavadinimas
+ Pavadinimas
 
  1.
- Belgija / België /  Belgique / Belgien
+ Belgija /Belgique /  België / Belgien
 
  2.
- Bulgarija /  България
+ Bulgarija / България
 
  3.
- Čekijos Respublika /  Česká republika
+ Čekija / Česko
 
  4.
  Danija / Danmark
@@ -5736,7 +5968,7 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  8.
  Ispanija / España
- Estomatología
+ Estomatología (3 pastaba)
 
  9.
  Prancūzija / France
@@ -5752,7 +5984,7 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  12.
  Italija / Italia
- Odontostomatologia (studijų programos panaikinimo data  1994 m. gruodžio 31 d.)
+ Odontostomatologia (1 pastaba)
 
  13.
  Kipras / Κύπρος
@@ -5785,20 +6017,20 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  Lenkija / Polska
 
  22.
- Portugalija /  Portugal
+ Portugalija / Portugal
  Estomatologia
 
  23.
- Rumunija /  România
+ Rumunija / România
 
  24.
- Slovėnija /  Slovenija
+ Slovėnija / Slovenija
 
  25.
- Slovakija /  Slovensko
+ Slovakija / Slovensko
 
  26.
- Suomija /  Suomi / Finland
+ Suomija / Suomi / Finland
 
  27.
  Švedija / Sverige
@@ -5806,26 +6038,31 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  28.
  Jungtinė Karalystė /  United Kingdom
 
- Dermatology
+ Dermatology (2 pastaba)
 
-25 lentelė. Venerologijos ir Tropinės medicinos studijų programų pavadinimai
+Pastabos:
+1. Panaikinimo data, kaip apibrėžiama šio įstatymo 25 straipsnio 3 dalyje, – 1994 m. gruodžio 31 d.
+2. Išduoti iki 2021 m. sausio 1 d.
+3. Iki 2008 m. vasario 21 d.
+
+25 lentelė. Venerologijos studijų programos ir tropinės medicinos studijų programos pavadinimai
 
  Eil. Nr.
  Valstybė
-   Venerologija Minimali studijų trukmė –  4 metai
- Tropinė medicina Minimali studijų trukmė – 4 metai
+ Venerologija (minimali studijų trukmė – 4 metai)
+ Tropinė medicina (minimali studijų trukmė – 4 metai)
 
-   Pavadinimas
-   Pavadinimas
+ Pavadinimas
+ Pavadinimas
 
  1.
- Belgija / België /  Belgique / Belgien
+ Belgija / Belgique / België / Belgien
 
  2.
  Bulgarija /  България
 
  3.
- Čekijos Respublika /  Česká republika
+ Čekija / Česko
 
  4.
  Danija / Danmark
@@ -5856,7 +6093,7 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  12.
  Italija / Italia
 
- Medicina tropicale
+ Medicina tropicale (2 pastaba)
 
  13.
  Kipras / Κύπρος
@@ -5871,7 +6108,7 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  Liuksemburgas /  Luxembourg
 
  17.
- Vengrija /  Magyarország
+ Vengrija / Magyarország
 
  Trópusi betegségek
 
@@ -5885,7 +6122,7 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  20.
  Austrija / Österreich
 
- Spezifische Prophylaxe und Tropenhygiene
+ – Spezifische Prophylaxe und Tropenhygiene   – Klinische Immunologie und  Spezifische Prophylaxe und Tropenmedizin (1 pastaba)
 
  21.
  Lenkija / Polska
@@ -5898,54 +6135,60 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  Medicina tropical
 
  23.
- Rumunija /  România
+ Rumunija / România
 
  24.
- Slovėnija /  Slovenija
+ Slovėnija / Slovenija
 
  25.
- Slovakija /  Slovensko
+ Slovakija / Slovensko
 
  Tropická medicína
 
  26.
- Suomija /  Suomi / Finland
+ Suomija / Suomi / Finland
 
  27.
  Švedija / Sverige
 
  28.
  Jungtinė Karalystė /  United Kingdom
- Genito-urinary medicine
- Tropical medicine
+ Genito-urinary medicine  (3 pastaba)
+ Tropical medicine (3 pastaba)
 
-26 lentelė. Gastroenterologinės chirurgijos ir Skubiosios medicinos studijų programų pavadinimai
+Pastabos:
+1. Nuo 2015 m. birželio mėn.
+2. Nuo 2020 m. birželio 3 d.
+3. Išduoti iki 2021 m. sausio 1 d.
+
+26 lentelė. Gastroenterologinės chirurgijos studijų programos ir skubiosios medicinos studijų programos pavadinimai
 
  Eil. Nr.
  Valstybė
-   Gastroenterologinė chirurgija Minimali studijų trukmė –  5 metai
- Skubioji medicina Minimali studijų trukmė – 5 metai
+ Gastroenterologinė chirurgija (minimali studijų trukmė – 5 metai)
+ Skubioji medicina (minimali studijų trukmė – 5 metai)
 
-   Pavadinimas
-   Pavadinimas
+ Pavadinimas
+ Pavadinimas
 
  1.
- Belgija / België /  Belgique / Belgien
- Chirurgie abdominale / Heelkundeop het abdomen (studijų programos panaikinimo data 1983 m. sausio 1 d.)
+ Belgija / Belgique / België / Belgien
+ Chirurgie abdominale / Heelkunde op het abdomen (1 pastaba)
 
  2.
  Bulgarija /  България
-
+ Гастроентерологичнa хирургия (7 pastaba)
  Спешна медицина
 
  3.
- Čekijos Respublika /  Česká republika
+ Čekija / Česko
 
  – Traumatologie – Urgentní medicína
 
  4.
  Danija / Danmark
- Kirurgisk gastroenterologi eller kirurgiske mavetarmsygdomme
+
+ Akutmedicin (5 pastaba)
 
  5.
  Vokietija /  Deutschland
@@ -5954,12 +6197,13 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  6.
  Estija / Eesti
 
+ Erakorralise meditsiini eriarst  (6 pastaba)
+
  7.
  Graikija / Ελλάς
 
  8.
  Ispanija / España
- Cirugía del aparato digestivo
 
  9.
  Prancūzija / France
@@ -5977,7 +6221,8 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  12.
  Italija / Italia
- Chirurgia dell'apparato digerente
+ Chirurgia dell'apparato digerente (3 pastaba)
+ Medicina d’emergenza-urgenza  (2 pastaba)
 
  13.
  Kipras / Κύπρος
@@ -5985,9 +6230,12 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  14.
  Latvija
 
+ Neatliekamās medicīnas ārsts  (9 pastaba)
+
  15.
  Lietuva
  Abdominalinė chirurgija
+ Skubioji medicina (10 pastaba)
 
  16.
  Liuksemburgas /  Luxembourg
@@ -5996,12 +6244,12 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  17.
  Vengrija /  Magyarország
 
- Traumatológia
+ Oxyológia és sürgősségi orvostan
 
  18.
  Malta
 
- Mediċina tal-Aċċidenti u l-Emerġenza
+ Mediċina tal-Aċċidenti u l-Emerġenza   Mediċina tal-Emerġenza (4 pastaba)
 
  19.
  Nyderlandai /  Nederland
@@ -6015,69 +6263,88 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  Medycyna ratunkowa
 
  22.
- Portugalija /  Portugal
+ Portugalija / Portugal
 
  23.
- Rumunija /  România
+ Rumunija / România
 
  Medicină de urgenţă
 
  24.
- Slovėnija /  Slovenija
+ Slovėnija / Slovenija
  Abdominalna kirurgija
+ Urgentna medicina
 
  25.
- Slovakija /  Slovensko
+ Slovakija / Slovensko
  Gastroenterologická chirurgia
  – Úrazová chirurgia – Urgentná medicína
 
  26.
- Suomija /  Suomi /  Finland
+ Suomija / Suomi /  Finland
  Gastroenterologinen kirurgia / Gastroenterologisk kirurgi
+ Akuuttilääketiede / Akutmedicin
 
  27.
  Švedija / Sverige
 
+ Akutsjukvård
+
  28.
  Jugtinė Karalystė /  United Kingdom
 
- Accident and emergency medicine
+ Emergency medicine (8 pastaba)
 
-27 lentelė. Klinikinės neurofiziologijos ir Dantų, burnos, veido ir žandikaulių chirurgijos studijų programų pavadinimai
+Pastabos:
+1. Panaikinimo data, kaip apibrėžiama šio įstatymo 25 straipsnio 3 dalyje, – 1983 m. sausio 1 d.
+2. Nuo 2006 m. vasario 17 d.
+3. Panaikinimo data, kaip apibrėžiama šio įstatymo 25 straipsnio 3 dalyje, – 2015 m. birželio 3 d.
+4. Nuo 2015 m. rugsėjo 11 d.
+5. Nuo 2018 m. vasario mėn.
+6. Nuo 2016 m. rugsėjo mėn.
+7. Iki 2010 m. rugsėjo 14 d.
+8. Išduoti iki 2021 m. sausio 1 d.
+9. Nuo 2009–2010 m.
+10. Nuo 2013–2014 m.
+
+27 lentelė. Klinikinės neurofiziologijos studijų programos ir dantų, burnos, veido ir žandikaulių chirurgijos studijų programos pavadinimai
 
  Eil. Nr.
  Valstybė
- Klinikinė neurofiziologija Minimali studijų trukmė –  4 metai
- Dantų, burnos, veido ir žandikaulių chirurgija (rengimas (pagrindinis medicinos gydytojų ir gydytojų odontologų rengimas), kurį baigus gaunamas dantų, burnos, veido ir žandikaulių chirurgo formalios kvalifikacijos įrodymas, patvirtina, kad baigtas šio įstatymo 22 straipsnyje nustatytas pagrindinis medicinos gydytojų rengimas ir papildomai šio įstatymo 32 straipsnyje numatytas pagrindinis gydytojų odontologų rengimas) Minimali studijų trukmė – 4 metai
+ Klinikinė neurofiziologija (minimali studijų  trukmė – 4 metai)
+ Dantų, burnos, veido ir žandikaulių chirurgija (pagrindinis medicinos gydytojų ir gydytojų odontologų rengimas) (1 pastaba) (minimali studijų trukmė – 4 metai)
 
  Pavadinimas
  Pavadinimas
 
  1.
- Belgija / België /  Belgique / Belgien
+ Belgija / Belgique / België / Belgien
 
  Stomatologie et chirurgie orale et maxillo-faciale / Stomatologie en mond-, kaak- en aangezichtschirurgie
 
  2.
- Bulgarija /  България
+ Bulgarija / България
+
+ Дентална, орална и лицево-челюстна хирургия
 
  3.
- Čekijos Respublika /  Česká republika
+ Čekija / Česko
 
  4.
  Danija / Danmark
- Klinisk neurofysiologi
 
  5.
  Vokietija /  Deutschland
 
- Mund-, Kiefer- und Gesichtschirurgie
+ – Mund-, Kiefer- und Gesichtschirurgie – Mund-Kiefer-Gesichtschirurgie  (2 pastaba)
 
  6.
  Estija / Eesti
 
  7.
  Graikija / Ελλάς
+
+ Στοματική και Γναθοπροσωπική Χειρουργική (3 pastaba)
 
  8.
  Ispanija / España
@@ -6104,6 +6371,8 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  14.
  Latvija
+ Neirofiziologs (5 pastaba)
+ Mutes, sejas un žokļu ķirurgs  (7 pastaba)
 
  15.
  Lietuva
@@ -6111,7 +6380,7 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  16.
  Liuksemburgas /  Luxembourg
 
- Chirurgie dentaire, orale et maxillo-faciale
+ Chirurgie dentaire, orale et  maxillo-faciale
 
  17.
  Vengrija /  Magyarország
@@ -6124,28 +6393,32 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
  Kirurġija tal-għadam tal-wiċċ
 
  19.
- Nyderlandai /  Nederland
+ Nyderlandai / Nederland
 
  20.
  Austrija / Österreich
+
+ Mund-, Kiefer- und Gesichtschirurgie
 
  21.
  Lenkija / Polska
 
  22.
- Portugalija /  Portugal
+ Portugalija / Portugal
 
  23.
- Rumunija /  România
+ Rumunija / România
+
+ Chirurgie Orală şi Maxilo-facială  (4 pastaba)
 
  24.
- Slovėnija /  Slovenija
+ Slovėnija / Slovenija
 
  25.
- Slovakija /  Slovensko
+ Slovakija / Slovensko
 
  26.
- Suomija /  Suomi / Finland
+ Suomija / Suomi / Finland
  Kliininen neurofysiologia / Klinisk neurofysiologi
  Suu- ja leukakirurgia / Oral och maxillofacial kirurgi
 
@@ -6155,8 +6428,302 @@ Lentelė. Gydytojų specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  28.
  Jungtinė Karalystė /  United Kingdom
- Clinical neurophysiology
- Oral and maxillo-facial surgery
+ Clinical neurophysiology  (6 pastaba)
+ Oral and maxillo-facial surgery  (6 pastaba)
+
+Pastabos:
+1. Rengimas (pagrindinis medicinos gydytojų ir gydytojų odontologų rengimas), kurį baigus gaunamas dantų, burnos, veido ir žandikaulių chirurgo formalios kvalifikacijos įrodymas, patvirtina, kad baigtas šio įstatymo 22 straipsnyje nustatytas pagrindinis medicinos gydytojų rengimas ir papildomai šio įstatymo 32 straipsnyje nustatytas pagrindinis gydytojų odontologų rengimas.
+2. Nuo 2006 m.
+3. Nuo 2014 m. liepos 10 d.
+4. Nuo 2009 m.
+5. Nuo 2020–2021 m.
+6. Išduoti iki 2021 m. sausio 1 d.
+7. Nuo 2016–2017 m.
+
+28 lentelė. Chemoterapinės onkologijos studijų programos ir genetikos studijų programos pavadinimai
+
+ Eil. Nr.
+ Valstybė
+ Chemoterapinė onkologija (minimali studijų trukmė – 5 metai)
+ Genetika (minimali studijų trukmė – 4 metai)
+
+ Pavadinimas
+ Pavadinimas
+
+ 1.
+ Belgija / Belgique / België / Belgien
+ Oncologie médicale / Medische oncologie
+ Klinische genetica / génétique clinique (1 pastaba)
+
+ 2.
+ Bulgarija /  България
+ Медицинска онкология
+ Медицинска генетика
+
+ 3.
+ Čekija / Česko
+ Klinická onkologie
+ Lékařská genetika
+
+ 4.
+ Danija / Danmark
+
+ Klinisk genetik
+
+ 5.
+ Vokietija /  Deutschland
+
+ Humangenetik
+
+ 6.
+ Estija / Eesti
+
+ Meditsiinigeneetika
+
+ 7.
+ Graikija / Ελλάς
+ Παθολογική Ογκολογία
+
+ 8.
+ Ispanija / España
+ Oncología Médica
+
+ 9.
+ Prancūzija / France
+ – Oncologie – Oncologie option oncologie medicale (3 pastaba)
+ Génétique médicale
+
+ 10.
+ Kroatija / Hrvatska
+
+ Medicinska genetika (4 pastaba)
+
+ 11.
+ Airija / Ireland
+ Medical oncology
+ Clinical genetics
+
+ 12.
+ Italija / Italia
+ Oncologia medica
+ Genetica medica
+
+ 13.
+ Kipras / Κύπρος
+ Ακτινοθεραπευτική Ογκολογία
+
+ 14.
+ Latvija
+ Onkoloģija ķīmijterapija
+ Medicīnas ģenētika
+
+ 15.
+ Lietuva
+ Chemoterapinė onkologija
+ Genetika
+
+ 16.
+ Liuksemburgas /  Luxembourg
+ Oncologie médicale
+ Médecine génétique
+
+ 17.
+ Vengrija /  Magyarország
+ Klinikai onkológia
+ Klinikai genetika
+
+ 18.
+ Malta
+
+ Ġenetika Klinika / Medika
+
+ 19.
+ Nyderlandai /  Nederland
+
+ Klinische genetica
+
+ 20.
+ Austrija / Österreich
+
+ Medizinische Genetik
+
+ 21.
+ Lenkija / Polska
+ Onkologia kliniczna
+ Genetyka kliniczna
+
+ 22.
+ Portugalija /  Portugal
+ Oncologia médica
+ Genética médica
+
+ 23.
+ Rumunija / România
+ Oncologie medicală
+ Genetică medicală
+
+ 24.
+ Slovėnija /  Slovenija
+ Internistična onkologija
+ Klinična genetika
+
+ 25.
+ Slovakija /  Slovensko
+ Klinická onkológia
+ Lekárska genetica
+
+ 26.
+ Suomija / Suomi /  Finland
+
+ Perinnöllisyyslääketiede / Medicinsk genetik
+
+ 27.
+ Švedija / Sverige
+ Onkologi
+ Klinisk genetik
+
+ 28.
+ Jugtinė Karalystė /  United Kingdom
+ Medical oncology (2 pastaba)
+ Clinical genetics (2 pastaba)
+
+Pastabos:
+1. Nuo 2017 m.
+2. Išduoti iki 2021 m. sausio 1 d.
+3. Nuo 2017–2018 m.
+4. Nuo 2022–2023 m.
+
+29 lentelė. Kardiochirurgijos studijų programos ir sporto medicinos studijų programos pavadinimai
+
+ Eil. Nr.
+ Valstybė
+ Kardiochirurgija (minimali studijų  trukmė – 5 metai)
+ Sporto medicina (minimali studijų trukmė – 5 metai)
+
+ Pavadinimas
+ Pavadinimas
+
+ 1.
+ Belgija / Belgique / België / Belgien
+
+ 2.
+ Bulgarija /  България
+ лекар – специалист по Кардиохирургия
+ лекар – специалист по Спортна медицина
+
+ 3.
+ Čekija / Česko
+ Kardiochirurg
+
+ 4.
+ Danija / Danmark
+
+ 5.
+ Vokietija /  Deutschland
+ Herzchirurgie
+
+ 6.
+ Estija / Eesti
+ Kardiokirurg (1 pastaba)
+ Spordimeditsiini eriarst (4 pastaba)
+
+ 7.
+ Graikija / Ελλάς
+
+ 8.
+ Ispanija / España
+ Cirugía Cardiovascular
+
+ 9.
+ Prancūzija / France
+
+ 10.
+ Kroatija / Hrvatska
+ Kardiotorakalne kirurgije
+ Medicina rada i športa
+
+ 11.
+ Airija / Ireland
+
+ 12.
+ Italija / Italia
+ Cardiochirurgia (2 pastaba)
+ Medicina dello sport e dell’esercizio fisico (5 pastaba)
+
+ 13.
+ Kipras / Κύπρος
+
+ 14.
+ Latvija
+ Sirds ķirurgs
+ Sporta ārsts
+
+ 15.
+ Lietuva
+ Širdies chirurgija
+ Sporto medicina (6 pastaba)
+
+ 16.
+ Liuksemburgas /  Luxembourg
+
+ 17.
+ Vengrija /  Magyarország
+ Szívsebész szakorvos
+
+ 18.
+ Malta
+
+ Mediċina tal-Isport u l-Eżerċizzju (7 pastaba)
+
+ 19.
+ Nyderlandai /  Nederland
+
+ 20.
+ Austrija /  Österreich
+ Herzchirurgie (3 pastaba)
+
+ 21.
+ Lenkija / Polska
+ Kardiochirurgia
+ Medycyna sportowa
+
+ 22.
+ Portugalija /  Portugal
+
+ Especialista em Medicina Desportiva (8 pastaba)
+
+ 23.
+ Rumunija /  România
+ Chirurgie Cardiovasculara
+ Medicina Sportiva
+
+ 24.
+ Slovėnija /  Slovenija
+
+ 25.
+ Slovakija /  Slovensko
+ Kardiochirurgia
+
+ 26.
+ Suomija / Suomi / Finland
+
+ Liikuntalääketiede / idrottsmedicin
+
+ 27.
+ Švedija / Sverige
+
+ 28.
+ Jugtinė Karalystė /  United Kingdom
+
+Pastabos:
+1. Nuo 2014–2015 m.
+2. Nuo 2015–2016 m.
+3. Nuo 2007–2008 m.
+4. Nuo 2016 m. rugsėjo 1 d.
+5. Nuo 2017 m. liepos 13 d.
+6. Nuo 2023 m. sausio 1 d.
+7. Nuo 2011 m. gegužės 31 d.
+8. Nuo 2009 m.
 
 3.1.4. Šeimos gydytojų formalios kvalifikacijos įrodymai
 
@@ -6169,26 +6736,26 @@ Lentelė. Šeimos gydytojų formalios kvalifikacijos įrodymų dokumentų pavadi
  Atskaitos data
 
  1.
- Belgija / België /  Belgique / Belgien
- Ministerieel erkenningsbesluit van huisarts / Arrêté ministériel d'agrément de médecin généraliste
+ Belgija / Belgique / België / Belgien
+ Bijzondere beroepstitel van huisarts / Titre professionnel particulier de médecin généraliste
  Huisarts / Médecin généraliste
  1994 m. gruodžio 31 d.
 
  2.
- Bulgarija /  България
+ Bulgarija / България
  Свидетелство за призната специалност по Обща медицина
  Лекар-специалист по Обща медицина
  2007 m. sausio 1 d.
 
  3.
- Čekijos  Respublika / Česká republika
- Diplom o specializaci „všeobecné lékařství“
- Všeobecný lékař
+ Čekija / Česko
+ Diplom o specializaci všeobecné praktické lékařství
+ Všeobecný praktický lékař
  2004 m. gegužės 1 d.
 
  4.
  Danija / Danmark
- Tilladelse til at anvende betegnelsen alment praktiserende læge / Speciallægel i almen medicin
+ Bevis for tilladelse til at betegne sig som speciallæge i almen medicin
  Almen praktiserende læge / Speciallæge i almen medicin
  1994 m. gruodžio 31 d.
 
@@ -6200,7 +6767,7 @@ Lentelė. Šeimos gydytojų formalios kvalifikacijos įrodymų dokumentų pavadi
 
  6.
  Estija / Eesti
- Diplom peremeditsiini erialal
+ Residentuuri lõpetamist tõendav tunnistus Diplom peremeditsiini erialal
  Perearst
  2004 m. gegužės 1 d.
 
@@ -6218,7 +6785,7 @@ Lentelė. Šeimos gydytojų formalios kvalifikacijos įrodymų dokumentų pavadi
 
  9.
  Prancūzija / France
- Diplôme d'État de docteur en médecine (avec document annexé attestant la formation spécifique en médecine générale)
+ Diplômes d’études spécialisées de médecine générale accompagnés du diplôme d’Etat de docteur en médecine
  Médecin qualifié en médecine générale
  1994 m. gruodžio 31 d.
 
@@ -6230,13 +6797,13 @@ Lentelė. Šeimos gydytojų formalios kvalifikacijos įrodymų dokumentų pavadi
 
  11.
  Airija / Ireland
- Certificate of specific qualifications in general medical practice
- General medical practitioner
+ Certificate of specific qualifications in general medical practice Certificate of specific qualifications in general practice (3pastaba)
+ General medical practitioner General practitioner (3 pastaba)
  1994 m. gruodžio 31 d.
 
  12.
  Italija / Italia
- Attestato di formazione specifica in medicina generale
+ – Attestato di formazione specifica in medicina generale – Diploma di formazione specifica in medicina generale
  Medico di medicina generale
  1994 m. gruodžio 31 d.
 
@@ -6248,21 +6815,21 @@ Lentelė. Šeimos gydytojų formalios kvalifikacijos įrodymų dokumentų pavadi
 
  14.
  Latvija
- Ģimenes ārsta sertifikāts
+ 1. Ģimenes ārsta sertifikāts (2 pastaba) 2. Ārstniecības personas sertifikāts ģimenes (vispārējās prakses) ārsta specialitātē
  Ģimenes (vispārējās prakses) ārsts
  2004 m. gegužės 1 d.
 
  15.
  Lietuva
- Šeimos gydytojo rezidentūros pažymėjimas
- Šeimos medicinos gydytojas
+ 1. Šeimos gydytojo rezidentūros pažymėjimas 2. Rezidentūros pažymėjimas (šeimos gydytojo profesinė kvalifikacija)
+ Šeimos medicinos gydytojas Šeimos gydytojas
  2004 m. gegužės 1 d.
 
  16.
  Liuksemburgas / Luxembourg
- Diplôme de formation spécifique en medicine générale
- Médecin généraliste
- 1994 m. gruodžio 31 d.
+ 1. Diplôme de formation spécifique en medicine générale 2. Diplôme d’études spécialisées en médecine - médecine génerale
+ Médecin généraliste Docteur en médecine, médecin- généraliste
+ 1994 m. gruodžio 31 d. 2021 m. rugsėjo 15 d.
 
  17.
  Vengrija / Magyarország
@@ -6272,32 +6839,32 @@ Lentelė. Šeimos gydytojų formalios kvalifikacijos įrodymų dokumentų pavadi
 
  18.
  Malta
- Tabib tal-familja
- Mediċina tal-familja
+ Ċertifikat ta’ Speċjalista Mediku fil-Mediċina tal-Familja
+ Tabib Speċjalista fil-Mediċina tal-Familja
  2004 m. gegužės 1 d.
 
  19.
  Nyderlandai / Nederland
- Certificaat van inschrijving in het register van erkende huisartsen van de Koninklijke Nederlandsche Maats- chappij tot bevordering der genees- kunst
+ Certificaat van inschrijving in een specialistenregister van huisartsen Diploma geneeskundig specialist
  Huisarts
  1994 m. gruodžio 31 d.
 
  20.
  Austrija / Österreich
+ Diplom über die besondere Ausbil­ dung in der Allgemeinmedizin
  Arzt für Allgemeinmedizin
- Arztfür Allgemeinmedizin
  1994 m. gruodžio 31 d.
 
  21.
  Lenkija / Polska
- Dyplôme: dyplom uzyskania tytułu specjalisty w dziedzinie medycyny rodzinnej
+ Dyplom uzyskania tytułu specjalisty w dziedzinie medycyny rodzinnej
  Specjalista w dziedzinie medycyny rodzinnej
  2004 m. gegužės 1 d.
 
  22.
  Portugalija / Portugal
- Diploma do internato complementar de clínica geral
- Assistente de clínica geral
+ Título de especialista em medicina geral e familiar
+ Especialista em medicina geral e familiar
  1994 m. gruodžio 31 d.
 
  23.
@@ -6308,8 +6875,8 @@ Lentelė. Šeimos gydytojų formalios kvalifikacijos įrodymų dokumentų pavadi
 
  24.
  Slovėnija / Slovenija
- Potrdilo o opravljeni specializaciji iz družinske medicine
- Specialist družinske medicine/ Specialistka družinske medicine
+ Potrdilo o opravljenem specialističnem izpitu iz družinske medicine
+ Specialist družinske medicine / Specialistka družinske medicine
  2004 m. gegužės 1 d.
 
  25.
@@ -6320,21 +6887,26 @@ Lentelė. Šeimos gydytojų formalios kvalifikacijos įrodymų dokumentų pavadi
 
  26.
  Suomija / Suomi / Finland
- Todistus lääkärin perusterveyden- huollon lisäkoulutuksesta / Bevis om tilläggsutbildning av läkare i primärvård
- Yleislääkäri / Allmänläkare
- 1994 m. gruodžio 31 d.
+ Todistus yleislääketieteen erityiskoulu­ tuksesta / Bevis om särskild allmänläkarutbildning
+ Yleislääketieteen erityiskoulutuksen suorittanut laillistettu lääkäri / Legiti­ merad läkare som har fullgjort särskild allmänläkarutbildning
+ 1994 m. sausio 1 d.
 
  27.
  Švedija / Sverige
- Bevis om kompetens som allmänpraktiserande läkare (Europaläkare) utfärdat av Socialstyrelsen
- Allmänpraktiserande läkare (Europaläkare)
+ Bevis om specialistkompetens i allmänmedicin
+ Specialist i allmänmedicin
  1994 m. gruodžio 31 d.
 
  28.
  Jungtinė Karalystė / United Kingdom
- Certificate ofprescribed / equivalent experience
- General medical practitioner
+ Certificate of completion of training (1 pastaba)
+ General practitioner
  1994 m. gruodžio 31 d.
+
+Pastabos:
+1. Išduoti iki 2021 m. sausio 1 d.
+2. Iki 2012 m. gruodžio 31 d.
+3. Nuo 2020–2021 m.
 
 3.2. BENDROSIOS PRAKTIKOS SLAUGYTOJAS
 
@@ -6342,13 +6914,14 @@ Lentelė. Šeimos gydytojų formalios kvalifikacijos įrodymų dokumentų pavadi
 
 Bendrosios praktikos slaugytojų rengimą, kurį baigus įteikiamas formalios kvalifikacijos įrodymas, sudaro dvi dalys:
 
-A.  Teorinis rengimas
+A. Teorinis rengimas
 
- a.   Slauga: – Profesijos pobūdis ir etika – Bendrieji sveikatos ir slaugos principai – Slaugos principai, susiję su: – bendrąja ir specialiąja medicina – bendrąja ir specialiąja chirurgija – vaiko priežiūra ir pediatrija – nėščiųjų priežiūra – psichikos sveikata ir psichiatrija – senyvo amžiaus žmonių priežiūra ir geriatrija
- b.   Pagrindinės mokslo disciplinos: – Anatomija ir  fiziologija – Patologija – Bakteriologija,  virusologija ir  parazitologija – Biofizika, biochemija ir radiologija – Dietologija – Higiena: – profilaktika – sveikatos mokymas – Farmakologija
- c.   Socialiniai mokslai: – Sociologija – Psichologija – Administravimo principai – Mokymo  principai – Socialinės ir sveikatos sričių teisės aktai – Slaugos teisiniai aspektai
+ a. Slauga: – Sveikatos ir slaugos pobūdis, etika ir bendrieji principai, įskaitant į asmenį orientuotos priežiūros teorijas – Slaugos principai, susiję su: – bendrąja ir specialiąja medicina  – bendrąja ir specialiąja chirurgija – vaiko priežiūra ir pediatrija – nėščiųjų ir pagimdžiusių moterų priežiūra – psichikos sveikata ir psichiatrija – senyvo amžiaus žmonių priežiūra ir geriatrija – Įrodymais pagrįsta slaugos praktika ir moksliniai tyrimai
+ b. Bendrieji sveikatos mokslai: – Anatomija ir fiziologija – Patologija – Bakteriologija, virusologija ir parazitologija – Biofizika, biochemija ir radiologija – Dietologija – Higiena: – profilaktika – sveikatos mokymas – Farmakologija
+ c. Socialiniai mokslai: – Sociologija – Psichologija – Administravimo ir vadybos principai  – Mokymo principai – Socialinės ir sveikatos sričių teisės aktai – Slaugos teisiniai aspektai
+ d. Mokslas ir technologijos: – e. sveikata
 
-B.  Klinikinis rengimas
+B. Klinikinis rengimas
 – Slauga, susijusi su:
 – bendrąja ir specialiąja medicina
 – bendrąja ir specialiąja chirurgija
@@ -6356,10 +6929,13 @@ B.  Klinikinis rengimas
 – nėščiųjų priežiūra
 – psichikos sveikata ir psichiatrija
 – senyvo amžiaus žmonių priežiūra ir geriatrija
-– slaugymu namuose
+– slauga bendruomenėse
+– į asmenį orientuotu požiūriu
+– Mokslas ir technologijos:
+– e. sveikata
 
 Vienas ar daugiau šių dalykų gali būti įtraukta į kitus dėstomuosius dalykus arba mokoma kartu su jais.
-Teorinis rengimas turi būti pagrindinis ir derinamas su klinikiniu rengimu taip, kad būtų įgyjamos atitinkamos šiame priede nurodytos žinios ir įgūdžiai.
+Teorinis rengimas turi būti pagrindinis ir derinamas su klinikiniu rengimu taip, kad būtų įgyjamos reikiamos šiame priede nurodytos žinios ir įgūdžiai.
 
 3.2.2. Bendrosios praktikos slaugytojų formalios kvalifikacijos įrodymai
 
@@ -6373,11 +6949,11 @@ Lentelė. Bendrosios praktikos slaugytojų formalios kvalifikacijos įrodymų pa
  Atskaitos data
 
  1.
- Belgija / België / Belgique / Belgien
- – Diploma gegradueerde verpleger / verpleegster/ Diplôme d'infirmier(ère) gradué(e) / Diplom eines (einer) graduierten Krankenpflegers  (-pflegerin)     – Diploma in de ziekenhuisver- pleegkunde / Brevet d'infirmier(ère) hospitalier(ère) / Brevet eines (einer) Krankenp- flegers (-pflegerin)     – Brevet van verpleegassistent(e) / Brevet  d'hospita-lier(ère) / Brevet einer Pflegeassistentin
- – De erkende opleidingsinstituten / Les établissements d'enseignement reconnus / Die anerkannten Ausbildungsanstalten     – De bevoegde Examencommissie van de Vlaamse Gemeenschap / Le Jury compétent d'enseignement de la Communauté française / Der zuständige Prüfungsausschüß der Deutschsprachigen Gemeinschaft
- – Hospitalier(ère) / Verpleegassis-tent(e)     – Infirmier(ère) hospitalier(ère) / Ziekenhuisver-pleger    (-verpleegster)
- 1979 m. birželio  29 d.
+ Belgija /  Belgique / België / Belgien
+ – Diploma gegradueerde verpleger / verpleegster/ Diplôme d'infirmier(ère) gradué(e) / Diplom eines (einer) graduierten Krankenpflegers (-pflegerin) – Diploma in de ziekenhuisver- pleegkunde / Brevet d'infirmier(ère) hospitalier(ère) / Brevet eines (einer) Krankenpflegers  (-pflegerin) – Brevet van verpleegassistent(e) / Brevet  d'hospitalier(ère) / Brevet einer Pflegeassistentin
+ – De erkende opleidingsinstituten / Les établissements d'enseignement reconnus / Die anerkannten Ausbildungsanstalten – De bevoegde Examencommissie van de Vlaamse Gemeenschap / Le Jury compétent d'enseignement de la Communauté française / Der zuständige Prüfungsausschüß der Deutschsprachigen Gemeinschaft
+ – Hospitalier(ère) / Verpleegassis-tent(e) – Infirmier(ère) hospitalier(ère) / Ziekenhuisver-pleger  (-verpleegster)
+ 1979 m. birželio 29 d.
 
  2.
  Bulgarija / България
@@ -6387,142 +6963,142 @@ Lentelė. Bendrosios praktikos slaugytojų formalios kvalifikacijos įrodymų pa
  2007 m. sausio 1 d.
 
  3.
- Čekijos Respublika / Česká republika
- 1.1. Diplom o ukončení studia ve studijním programu ošetřovatelství ve studijním oboru všeobecná sestra (bakalář, Bc.), prie jo pridedamas šis sertifikatas: Vysvědčení o státní závěrečné zkoušce   2.2. Diplom o ukončení studia ve studijním `oboru diplomovaná všeobecná sestra (diplomovaný specialista, DiS.), prie jo pridedamas šis sertifikatas: Vysvědčení o absolutoriu
- 1.1. Vysoká škola zřízená nebo uznaná státem         2.2. Vyšší odborná škola zřízená nebo uznaná státem
- 1. Všeobecná sestra           2. Všeobecný ošetřovatel
+ Čekija / Česko
+ Diplom o ukončení studia ve studijním programu ošetřovatelství ve studijním oboru všeobecná sestra (bakalář, Bc.) (9 pastaba)    Diplom o ukončení studia ve studijním programu Všeobecné ošetřovatelství (6 pastaba)   Diplom o ukončení studia ve studijním `oboru diplomovaná všeobecná sestra (diplomovaný specialista, DiS.), prie jo pridedamas šis sertifikatas: Vysvědčení o absolutoriu
+ Vysoká škola zřízená nebo uznaná státem       Vyšší odborná škola zřízená nebo uznaná státem
+ – Všeobecná sestra
  2004 m. gegužės 1 d.
 
  4.
  Danija / Danmark
- Eksamensbevis efter gennemført  sygeplejerskeuddannelse
- Sygeplejeskole godkendt af Under- visningsministeriet
+ Bevis for uddannelsen til professionsbachelor i sygepleje
+ Professionshøjskole
  Sygeplejerske
  1979 m. birželio 29 d.
 
  5.
- Vokietija / Deutschland
- Zeugnis über die staatliche Prüfung in der Krankenpflege
- Staatlicher Prüfungsausschuss
- Gesundheits- und Krankenpflegerin /  Gesundheits- und Krankenpfleger
+ Vokietija / Deutsch-land
+ 1. Zeugnis über die staatliche Prüfung in der Krankenpflege 2. Zeugnis über die staatliche Prüfung der beruflichen Pflegeausbildung (11 pastaba) 3. Zeugnis über die Prüfung der hochschulischen Pflegeausbildung (11 pastaba)
+ 1. Staatlicher Prüfungsausschuss 2. Hochschule (11 pastaba)
+ 1. Gesundheits- und Krankenpflegerin / Gesundheits- und Krankenpfleger 2. Pflegefachfrau / Pflegefachmann (11 pastaba)
  1979 m. birželio 29 d.
 
  6.
  Estija / Eesti
- Diplom õe erialal
- 1. Tallinna Meditsiinikool   2. Tartu Meditsiinikool   3. Kohtla-Järve Meditsiinikool
+ 1. Diplom õe erialal           2. Õe põhikoolituse diplom 3. Õe põhiõpe diplom
+ 1. Tallinna Meditsiinikool   Tartu Meditsiinikool   Kohtla-Järve Meditsiinikool   2. Tallinna Tervishoiu Kõrgkool 3. Tartu Tervishoiu Kõrgkool
  õde
  2004 m. gegužės 1 d.
 
  7.
  Graikija / Ελλάς
- 1. Πτυχίο Νοσηλευτικής Παν/µίου Αθηνών   2. Πτυχίο Νοσηλευτικής Τεχνολο- γικών Εκπαιδευτικών Ιδρυµάτων (Τ.Ε.Ι.)     3. Πτυχίο Αξιωµατικών Νοσηλευ- τικής   4. Πτυχίο Αδελφών Νοσοκόµων πρώην Ανωτέρων Σχολών Υπουρ- γείου Υγείας και Πρόνοιας   5. Πτυχίο Αδελφών Νοσοκόµων και Επισκεπτριών πρώην Ανωτέρων Σχολών Υπουργείου Υγείας και Πρόνοιας   6. Πτυχίο Τµήµατος Νοσηλευτικής
- 1. Πανεπιστήµιο Αθηνών     2. Τεχνολογικά   Εκπαιδευτικά Ιδρύµατα Υπουργείο Εθνικής Παιδείας και Θρησκευµάτων   3. Υπουργείο Εθνικής 'Αµυνας   4. Υπουργείο Υγείας και Πρόνοιας         5. Υπουργείο Υγείας και Πρόνοιας       6. ΚΑΤΕΕ Υπουργείου Εθνικής Παιδείας και Θρησκευµάτων
+ 1. Πτυχίο Νοσηλευτικής Παν/µίου Αθηνών 2. Πτυχίο Νοσηλευτικής Τεχνολογικών Εκπαιδευτικών Ιδρυµάτων (Τ.Ε.Ι.)   3. Πτυχίο Αξιωµατικών Νοσηλευτικής 4. Πτυχίο Αδελφών Νοσοκόµων πρώην Ανωτέρων Σχολών Υπουργείου Υγείας και Πρόνοιας 5. Πτυχίο Αδελφών Νοσοκόµων και Επισκεπτριών πρώην Ανωτέρων Σχολών Υπουργείου Υγείας και Πρόνοιας 6. Πτυχίο Τµήµατος Νοσηλευτικής 7. Πτυχίο Τμήματος Νοσηλευτικής Πανεπιστήμιου Πελοποννήσου
+ 1. Πανεπιστήµιο Αθηνών   2. Τεχνολογικά Εκπαιδευτικά Ιδρύµατα Υπουργείο Εθνικής Παιδείας και Θρησκευµάτων 3. Υπουργείο Εθνικής 'Αµυνας 4. Υπουργείο Υγείας και Πρόνοιας     5. Υπουργείο Υγείας και Πρόνοιας     6. ΚΑΤΕΕ Υπουργείου Εθνικής Παιδείας και Θρησκευµάτων 7. Πανεπιστήμιο Πελοποννήσου
  ∆ιπλωµατούχος ή πτυχιούχος νοσο- κόµος, νοσηλευτής ή νοσηλεύτρια
  1981 m. sausio 1 d.
 
  8.
  Ispanija / España
- Título de Diplomado universitario en Enfermería
- – Ministerio de Educación y Cultura   – El rector de una universidad
- Enfermero/a diplomado/a
- 1986 m. sausio 1 d.
+ Título de Diplomado universitario en Enfermería   Titulo de Graduado/a en Enfermería
+ – Ministerio de Educación y Cultura – El rector de una universidad – El rector de una Universidad
+ Enfermero/a diplomado/a   Graduado/a en Enfermería
+ 1986 m. sausio 1 d.   1986 m. sausio 1 d.
 
  9.
  Prancūzija / France
- – Diplôme d'État d'infirmier(ère)   – Diplôme d'État d'infirmier(ère) délivré en vertu du décret no 99-1147 du 29 décembre 1999
+ – Diplôme d'État d'infirmier(ère) – Diplôme d'État d'infirmier(ère) délivré en vertu du décret no 99-1147 du 29 décembre 1999
  Le ministère de la santé
  Infirmer(ère)
  1979 m. birželio 29 d.
 
  10.
  Kroatija / Hrvatska
- 1. Svjedodžba „medicinska sestra  opće  njege / medicinski tehničar opće njege“       2. Svjedodžba „prvostupnik (baccalaureus) sestrinstva / prvostupnica (baccalaurea) sestrinstva“
- 1. Srednje strukovne škole koje izvode program za stjecanje kvalifikacije „medicinska sestra opće njege / medicinski tehničar opće njege“   2. Medicinski fakulteti sveučilišta u Republici Hrvatskoj Sveučilišta u Republici Hrvatskoj Veleučilišta u Republici Hrvatskoj
- 1. Medicinska sestra opće njege / medicinski tehničar opće njege    2. Prvostupnik (baccalaureus) sestrinstva /  prvostupnica (baccalaurea) sestrinstva
+ 1. Svjedodžba „medicinska sestra opće njege / medicinski tehničar opće njege“       2. Svjedodžba „prvostupnik (baccalaureus) sestrinstva / prvostupnica (baccalaurea) sestrinstva“
+ 1. Srednje strukovne škole koje izvode program za stjecanje kvalifikacije „medicinska sestra opće njege / medicinski tehničar opće njege“ 2. Medicinski fakulteti sveučilišta u Republici Hrvatskoj  Sveučilišta u Republici Hrvatskoj    Veleučilišta u Republici Hrvatskoj
+ 1. Medicinska sestra opće njege / medicinski tehničar opće njege  2. Prvostupnik (baccalaureus) sestrinstva / prvostupnica (baccalaurea) sestrinstva
  2013 m. liepos 1 d.
 
  11.
  Airija / Ireland
- Certificate of Registered General Nurse
- An Bord Altranais (The Nursing Board)
- Registered General Nurse
+ 1. Certificate of Registered General Nurse (1 pastaba)           2. B.Sc. in Nursing Studies (General) approved by the NMBI (2 pastaba)     3. B.Sc. in Children’s and General (Integrated) Nursing approved by the NMBI (2 pastaba)
+ 1. An Bord Altranais (The Nursing Board) [up to 1.10.2012];  Bórd Altranais agus Cnáimhseachais na hEireann (The Nursing and Midwifery Board of Ireland) [from 2.10.2012] 2. Third-level Institution delivering the B.Sc. in Nursing Studies approved by the NMBI [as of September 2002] 3. Third-level Institution delivering the B.Sc. in Children’s and General (Integrated) Nursing approved by the NMBI [as of September 2006]
+ Registered General Nurse (RGN)
  1979 m. birželio 29 d.
 
  12.
- Italija / Italia
- Diploma di infermiere professionale
- Scuole riconosciute dallo Stato
- Infermiere professionale
+ Italija /  Italia
+ 1. Diploma di infermiere professionale (4 pastaba)   2. Diploma di laurea in infermieristica (5 pastaba)
+ 1. Scuole riconosciute dallo Stato (4 pastaba)   2. Università (5 pastaba)
+ 1. Infermiere professionale  (4 pastaba) 2. Infermiere  (5 pastaba)
  1979 m. birželio 29 d.
 
  13.
  Kipras / Κύπρος
- ∆ίπλωµα Γενικής Νοσηλευτικής
- Νοσηλευτική Σχολή
- Εγγεγραµµένος Νοσηλευτής
+ ∆ίπλωµα Γενικής Νοσηλευτικής   Πτυχίο Νοσηλευτικής Τεχνολογικού Πανεπιστημίου Κύπρου   Πτυχίο Νοσηλευτικής Ευρωπαϊκού Πανεπιστημίου Κύπρου   Πτυχίο Νοσηλευτικής Πανεπιστημίου Λευκωσίας - BSc in Nursing   Πτυχίο Γενικής Νοσηλευτικής
+ Νοσηλευτική Σχολή   Τεχνολογικό Πανεπιστήμιο Κύπρου   Ευρωπαϊκό Πανεπιστήμιο Κύπρου   Πανεπιστήμιο Λευκωσίας University of Nicosia   Σχολή Επιστημών Υγείας, Πανεπιστήμιο Frederick
+ Εγγεγραµµένος Νοσηλευτής   Νοσηλευτής(τρια) Γενικής Νοσηλευτικής
  2004 m. gegužės 1 d.
 
  14.
  Latvija
- 1. Diploms par māsas kvalifikācijas iegūšanu   2. Māsas diploms
- 1. Māsu skolas   2. Universitātes tipa augstskola pamatojoties uz Valsts eksāmenu komisijas lēmumu
+ 1. Diploms par māsas kvalifikācijas iegūšanu 2. Māsas diploms
+ 1. Māsu skolas 2. Universitātes tipa augstskola pamatojoties uz Valsts eksāmenu komisijas lēmumu
  Māsa
  2004 m. gegužės 1 d.
 
  15.
  Lietuva
- 1. Aukštojo mokslo diplomas, nurodantis suteiktą bendrosios praktikos slaugytojo profesinę kvalifikaciją   2. Aukštojo mokslo diplomas (neuniversitetinės studijos), nurodantis suteiktą bendrosios praktikos slaugytojo profesinę kvalifikaciją
- 1. Universitetas       2. Kolegija
+ 1. Aukštojo mokslo diplomas, nurodantis suteiktą bendrosios praktikos slaugytojo profesinę kvalifikaciją 2. Aukštojo mokslo diplomas (neuniversitetinės studijos), nurodantis suteiktą bendrosios praktikos slaugytojo profesinę kvalifikaciją 3. Bakalauro diplomas (slaugos bakalauro kvalifikacinis laipsnis ir bendrosios praktikos slaugytojo profesinė kvalifikacija) 4. Profesinio bakalauro diplomas (slaugos profesinio bakalauro kvalifikacinis laipsnis ir bendrosios praktikos slaugytojo profesinė kvalifikacija)
+ 1. Universitetas     2. Kolegija       3. Universitetas       4. Kolegija
  Bendrosios praktikos slaugytojas
  2004 m. gegužės 1 d.
 
  16.
  Liuksembur-gas / Luxembourg
- – Diplôme d'État d'infirmier – Diplôme d'État d'infirmier hospitalier gradué
- Ministère de l'éducation nationale, de la formation professionnelle et des sports
+ – Diplôme d'État d'infirmier – Diplôme d'État d'infirmier hospitalier gradué (7 pastaba) – Brevet de Technicien Supérieur - Spécialité: Infirmier responsable en soins généraux (8 pastaba)
+ Ministère de l'éducation nationale, de la formation professionnelle et des sports   Lycée Technique pour Professions de Santé
  Infirmier
  1979 m. birželio 29 d.
 
  17.
- Vengrija / Magyarország
- 1. Ápoló bizonyítvány   2. Diplomás ápoló oklevél   3. Egyetemi okleveles ápoló oklevél
- 1. Iskola   2. Egyetem / főiskola   3. Egyetem
+ Vengrija / Magyaror-szág
+ 1. Ápoló bizonyítvány 2. Ápoló oklevél 3. Okleveles ápoló oklevél
+ 1. Szakképző iskola 2. Felsőoktatási intézmény  3. Felsőoktatási intézmény
  Ápoló
  2004 m. gegužės 1 d.
 
  18.
  Malta
- Lawrja jew diploma fl-istudji talinfermerija
- Universita´ ta' Malta
+ Lawrja jew diploma fl-istudji tal-infermerija
+ Università ta' Malta
  Infermier Registrat tal-Ewwel Livell
  2004 m. gegužės 1 d.
 
  19.
  Nyderlandai / Nederland
- 1. Diploma's verpleger A, verpleegster A, verpleegkundige A   2. Diploma verpleegkundige MBOV (Middelbare Beroepsopleiding Verpleegkundige)   3. Diploma verpleegkundige HBOV (Hogere Beroepsopleiding Verpleegkundige)   4. Diploma Beroepson derwijs verpleegkundige – Kwalificatieniveau 4   5. Diploma hogere beroepsopleiding verpleegkundige – Kwalificatieniveau 5
- 1. Door een van overheidswege benoemde examencommissie   2. Door een van overheidswege benoemde examencommissie   3. Door een van overheidswege benoemde examencommissie   4. Door een van overheidswege aangewezen opleidingsinstelling     5. Door een van overheidswege aangewezen opleidingsinstelling
+ 1. Diploma's verpleger A, verpleegster A, verpleegkundige A 2. Diploma verpleegkundige MBOV (Middelbare Beroepsopleiding Verpleegkundige) 3. Diploma verpleegkundige HBOV (Hogere Beroepsopleiding Verpleegkundige) 4. Diploma Beroepsonderwijs verpleegkundige – Kwalificatieniveau 4 5. Diploma hogere beroepsopleiding verpleegkundige – Kwalificatieniveau 5
+ 1. Door een van overheidswege benoemde examencommissie 2. Door een van overheidswege benoemde examencommissie   3. Door een van overheidswege benoemde examencommissie   4. Door een van overheidswege aangewezen opleidingsinstelling 5. Door een van overheidswege aangewezen opleidingsinstelling
  Verpleegkundige
  1979 m. birželio 29 d.
 
  20.
  Austrija / Österreich
-   1. Diplom als „Diplomierte Gesundheits- und Krankenschwester, Diplomierter Gesundheits- und Krankenpfleger“ 2. Diplom als „Diplomierte Krankenschwester, Diplomierter Krankenpfleger“
- 1. Schule für allgemeine Gesundheits- und Krankenpflege   2. Allgemeine Krankenpflegeschule
- – Diplomierte Krankenschwester   – Diplomierter Krankenpfleger
+ 1. Diplom über die Ausbildung in der all-gemeinen Gesundheits- und Krankenpflege 2. Diplom als „Diplomierte Krankenschwester, Diplomierter Krankenpfleger“ 3. Diplom über den Abschluss des Fachhochschul- Bachelorstudiengangs „Gesundheits- und Krankenpflege“
+ 1. Schule für allgemeine Gesundheits- und Krankenpflege   2. Allgemeine Krankenpflegeschule     3. Fachhochschulrat / Fachhochschule
+ – Diplomierte Gesundheits- und Krankenschwester – Diplomierter Gesundheits- und Krankenpfleger
  1994 m. sausio 1 d.
 
  21.
  Lenkija / Polska
- Dyplom ukończenia studiów wyższych na kierunku pielęgniarstwo z tytułem „magister pielęgniarstwa“
- Instytucja prowadząca kształcenie na poziomie wyższym uznana przez właściwe władze (Higher educational institution recognized by the competent authorities)
+ – Dyplom ukończenia studiów wyższych na kierunku pielęgniarstwo z tytułem „magister pielęgniarstwa“ – Dyplom ukończenia studiów wyższych zawodowych na kierunku / specjalności pielęgniarstwo z tytułem „licencjat pielęgniarstwa“
+ Instytucja prowadząca kształcenie na poziomie wyższym uznana przez właściwe władze
  Pielegniarka
  2004 m. gegužės 1 d.
 
  22.
  Portugalija / Portugal
- 1. Diploma do curso de enfermagem geral 2. Diploma / carta de curso de bacharelato em enfermagem 3. Carta de curso de licenciatura em enfermagem
- 1. Escolas de Enfermagem 2. Escolas Superiores de Enfermagem 3. Escolas Superiores de Enfermagem; Escolas Superiores de Saúde
+ 1. Diploma do curso de enfermagem geral 2. Diploma / carta de curso de bacharelato em enfermagem 3. Diploma / Carta de curso de licenciatura em enfermagem
+ 1. Escolas de Enfermagem 2. Escolas Superiores de  Enfermagem 3. Escolas Superiores de Enfermagem; Escolas Superiores de Saúde
  Enfermeiro
  1986 m. sausio 1 d.
 
@@ -6533,27 +7109,27 @@ Lentelė. Bendrosios praktikos slaugytojų formalios kvalifikacijos įrodymų pa
  Asistent medical generalist
  2007 m. sausio 1 d.
 
- 2. Diplomă de licenţă de asistent medical generalist cu studii superioare de lungă durată
- 2. Universităţi
+ 2. Diplomă de licenţă de asistent medical generalist cu studii superioare de lungă durată 3. Certificat de competenţe profesionale (de asistent medical generalist) 4. Certificat de calificare nivel 5 5. Certificat de calificare profesională nivel 5
+ 2. Universităţi     3. Ministerul Educaţiei Naţionale
 
  24.
  Slovėnija / Slovenija
  Diploma, s katero se podeljuje strokovni naslov „diplomirana medicinska sestra / diplomirani zdravstvenik“
- 1. Univerza   2. Visoka strokovna šola
+ 1. Univerza 2. Visoka strokovna šola
  Diplomirana medicinska sestra / Diplomirani zdravstvenik
  2004 m. gegužės 1 d.
 
  25.
  Slovakija / Slovensko
- 1. Vysokoškolský diplom o udelení akademického titulu „magister z ošetrovateľstva“ („Mgr.“)   2. Vysokoškolský diplom o udelení akademického titulu „bakalár z ošetrovateľstva“ („Bc.“)   3. Absolventský diplom v študijnom odbore diplomovaná všeobecná sestra
- 1. Vysoká škola       2. Vysoká škola       3. Stredná zdravotnícka škola
+ 1. DIPLOM ošetrovateľstvo „magister“ („Mgr.“ 2. DIPLOM ošetrovateľstvo „bakalár“ („Bc.“) 3. DIPLOM diplomovaná všeobecná sestra
+ 1. Vysoká škola / Univerzita   2. Vysoká škola / Univerzita   3. Stredná zdravotnícka škola
  Sestra
  2004 m. gegužės 1 d.
 
  26.
  Suomija / Suomi / Finland
- 1.   Sairaanhoitajan tutkinto / Sjuks- kötarexamen   2. Sosiaali- ja terveysalan ammattikorkeakou-lututkinto, sairaanhoitaja (AMK) / Yrkeshögs-koleexamen inom hälsovård och det sociala området, sjukskötare (YH)
- 1. Rerveydenhuolto- oppilaitokset / Hälsovårdsläroans-talter 2. Ammattikorkeakoulut / Yrkeshögskolor
+ 1. Sairaanhoitajan tutkinto / Sjukskötarexamen 2. Sosiaali- ja terveysalan ammattikorkeakou-lututkinto, sairaanhoitaja (AMK) / Yrkeshögskoleexamen inom hälsovård och det sociala området, sjukskötare (YH)
+ 1. Terveydenhuolto-oppilaitokset / Hälsovårdsläroans-talter 2. Ammattikorkeakoulut / Yrkeshögskolor
  Sairaanhoitaja / Sjukskötare
  1994 m. sausio 1 d.
 
@@ -6566,20 +7142,34 @@ Lentelė. Bendrosios praktikos slaugytojų formalios kvalifikacijos įrodymų pa
 
  28.
  Jungtinė Karalystė / United Kingdom
- Statement of Registration as a Registered General Nurse in part 1 or part 12 of the register kept by the United Kingdom Central Council for Nursing, Midwifery and Health Visiting
- Various
- – State Registered Nurse   – Registered General Nurse
+ A qualification approved by the Nursing and Midwifery Council or one of its predecessor bodies as attesting to the completion of training required for general nurses by Article 31 and the standard of proficiency as required for registration as a Registered Nurse – Adult in its register (3 pastaba) (10 pastaba)
+ Education institutions approved by the Nursing and Midwifery Council or one of its predecessor bodies
+ Registered Nurse – Adult
  1979 m. birželio 29 d.
+
+Pastabos:
+1. Šį formalios kvalifikacijos įrodymą įgijusio asmens kvalifikacija pripažįstama vadovaujantis automatinio profesinės kvalifikacijos pripažinimo principu, jei jis išduotas valstybių narių piliečiams, įgijusiems kvalifikaciją Airijoje.
+2. Ši informacija apie kvalifikacijos įrodymą buvo įtraukta siekiant užtikrinti, kad Airijoje studijas baigusių asmenų kvalifikacija būtų pripažįstama vadovaujantis automatinio profesinės kvalifikacijos pripažinimo principu netaikant faktinės registracijos Airijoje reikalavimo, nes tokia registracija nėra kvalifikacijos įgijimo proceso dalis.
+3. Šia informacija apie kvalifikacijos įrodymą pakeičiami ankstesni Jungtinės Karalystės įrašai siekiant užtikrinti, kad Jungtinėje Karalystėje studijas baigusių asmenų kvalifikacija būtų pripažįstama vadovaujantis automatinio profesinės kvalifikacijos pripažinimo principu netaikant faktinės registracijos reikalavimo, nes tokia registracija nėra kvalifikacijos įgijimo proceso dalis.
+4. Galioja iki 2001 m.
+5. Nuo 2001–2002 m.
+6. Nuo 2018–2019 m.
+7. Iki 2012 m. rugsėjo 14 d.
+8. Nuo 2012 m. rugsėjo 15 d.
+9. Iki 2018 m. gruodžio 31 d.
+10. Išduoti iki 2021 m. sausio 1 d.
+11. Nuo 2020 m. sausio 1 d.
 
 3.3. GYDYTOJAS ODONTOLOGAS
 
 3.3.1. Gydytojų odontologų studijų programa
 
-Į gydytojų odontologų studijų, kurias baigus įteikiamas formalios kvalifikacijos įrodymas, programą įtraukiami bent jau toliau išvardyti dalykai. Vienas ar daugiau šių dalykų gali būti įtraukta į kitus dėstomuosius dalykus arba mokoma kartu su jais.
+Į gydytojų odontologų studijų, kurias baigus įteikiamas formalios kvalifikacijos įrodymas, programą įtraukiami bent jau toliau išvardyti dalykai.
+Vienas ar daugiau šių dalykų gali būti įtraukta į kitus dėstomuosius dalykus arba mokoma kartu su jais.
 
- A.   Pagrindiniai dalykai: – Chemija – Fizika – Biologija
- B.   Medicinos ir biologijos bei bendrosios medicinos dalykai: – Anatomija – Embriologija – Histologija, įskaitant citologiją – Fiziologija – Biochemija (arba fiziologinė chemija) – Patologinė anatomija – Bendroji patologija – Farmakologija – Mikrobiologija – Higiena – Prevencinė medicina ir epidemiologija – Radiologija – Fizinė medicina ir  reabilitacija – Bendroji chirurgija – Vidaus ligos, įskaitant vaikų ligas – Otorinolaringologija – Dermatovenerologija – Bendroji psichologija, psichopatologija, neurologija – Anesteziologija
- C. Tiesiogiai su odontologija susiję dalykai: – Dantų protezavimas – Odontologinės medžiagos ir įranga – Konservatyvioji odontologija – Prevencinė odontologija – Skausmą malšinančios ir raminamosios priemonės odontologijoje – Specialioji chirurgija – Specialioji patologija – Klinikinė praktika – Vaikų odontologija – Ortodontologija – Periodontologija – Odontologinė radiologija – Dantų sąkandis ir žandikaulio funkcija – Profesijos organizavimas, etika ir teisės aktai – Gydytojo odontologo veiklos socialiniai aspektai
+ A. Pagrindiniai dalykai: – Chemija – Fizika – Biologija, genetika ir regeneracinė medicina
+ B. Medicinos ir biologijos bei bendrosios medicinos dalykai: – Anatomija – Embriologija – Histologija, įskaitant citologiją – Fiziologija – Biochemija (arba fiziologinė chemija) – Patologinė anatomija – Bendroji patologija – Farmakologija – Mikrobiologija – Higiena – Prevencinė medicina ir odontologinė visuomenės sveikata – Radiologija – Fizinė medicina ir reabilitacija – Bendroji chirurgija – Vidaus ligos, įskaitant vaikų ligas – Otorinolaringologija – Dermatovenerologija – Bendroji psichologija, psichopatologija, neurologija – Anesteziologija – Imunologija
+ C. Tiesiogiai su odontologija susiję dalykai: – Dantų protezavimas – Odontologinės medžiagos ir įranga – Konservatyvioji odontologija – Prevencinė odontologija – Skausmo malšinimo ir raminamosios  priemonės odontologijoje – Specialioji chirurgija – Specialioji patologija – Klinikinė praktika – Vaikų odontologija – Ortodontija – Periodontologija – Odontologinė radiologija – Dantų sąkandis ir žandikaulio funkcija – Veiklos vadyba, profesionalumas, etika ir teisės aktai – Gydytojo odontologo veiklos socialiniai aspektai – Geriatrinė odontologija – Burnos implantologija – Tarpšakiniu bendradarbiavimu grindžiama priežiūra – Odontologijoje naudojamos skaitmeninės technologijos
 
 3.3.2. Gydytojų odontologų formalios kvalifikacijos įrodymai
 
@@ -6594,34 +7184,34 @@ Lentelė. Gydytojų odontologų formalios kvalifikacijos įrodymų pavadinimai
  Atskaitos data
 
  1.
- Belgija / België / Belgique / Belgien
+ Belgija / Belgique / België / Belgien
  Diploma van tandarts / Diplôme licencié en science dentaire
- – De universiteiten / Les universités – De bevoegde Examen-commissie van de Vlaamse Gemeenschap / Le Jury  compétent d'enseignement de la Communauté française
+ – De universiteiten / Les universités – De bevoegde  Examencommissie  van de Vlaamse Gemeenschap / Le Jury  compétent d'enseignement de la Communauté française
 
  Licentiaat in  de tandheel- kunde /  Licencié en science  dentaire
- 2008 m. sausio 28 d.
+ 1980 m. sausio 28 d.
 
  2.
  Bulgarija / България
- Диплома за висше образование на образователно квалификационна степен „Магистър“ по „Дентална медицина“ с професионална квалификация „Магистър-лекар по дентална медицина“
- Факултет по дентална медицина към Медицински университет
+ Диплома за висше образование на образователно-квалификационна степен „Магистър“ по „Дентална медицина“ с професионална квалификация „Магистър-лекар по дентална медицина“
+ Университет
 
  Лекар по дентална медицина
  2007 m. sausio 1 d.
 
  3.
- Čekijos Respublika / Česká republika
+ Čekija / Česko
  Diplom o ukončení studia ve studijním programu zubní lékařství (doktor zubního lékařství, MDDr)
  Lékařská fakulta univerzity v České republice
- Vysvědčení o státní rigorózní zkoušce
+
  Zubní lékař
  2004 m. gegužės 1 d.
 
  4.
  Danija / Danmark
- Bevis for tandlægeeksamen (odontologisk kandidateksamen)
- Tandlægehøjskolerne, Sundhedsvidenskabeligt universitetsfakultet
- Autorisation som tandlæge, udstedt af Sundhedssty-relsen
+ Bevis for kandida­ tuddannelsen i odontologi (cand.odont.)
+ Universitet
+ 1. Autorisation som tandlæge  2. Tilladelse til selvstændigt virke som tandlæge
  Tandlæge
  1980 m. sausio 28 d.
 
@@ -6635,7 +7225,7 @@ Lentelė. Gydytojų odontologų formalios kvalifikacijos įrodymų pavadinimai
 
  6.
  Estija / Eesti
- Diplom hambaarstiteaduse õppekava läbimise kohta
+ Hambaarstikraad Degree in Dentistry (DD) Diplom hambaarstiteaduse õppekava  läbimise kohta
  Tartu Ülikool
 
  Hambaarst
@@ -6651,11 +7241,11 @@ Lentelė. Gydytojų odontologų formalios kvalifikacijos įrodymų pavadinimai
 
  8.
  Ispanija / España
- Título de Licenciado en Odontología
- El rector de una universidad
+ Título de Licenciado en Odontología   Título de Graduado/a en Odontología
+ El rector de una  universidad   El rector de una Universidad
 
- Licenciado en odontología
- 1986 m. sausio 1 d.
+ Licenciado en Odontología   Graduado/a en Odontología
+ 1986 m. sausio 1 d.   1986 m. sausio 1 d.
 
  9.
  Prancūzija / France
@@ -6667,18 +7257,18 @@ Lentelė. Gydytojų odontologų formalios kvalifikacijos įrodymų pavadinimai
 
  10.
  Kroatija / Hrvatska
- Diploma „doktor dentalne medicine /  doktorica dentalne medicine“
- Fakulteti sveučilišta u Republici Hrvatskoj
+ Diploma „doktor dentalne medicine / doktorica dentalne medicine“
+ Fakulteti sveučilišta u  Republici Hrvatskoj
 
- Doktor dentalne medicine / doktorica dentalne medicine
+ doktor dentalne medicine / doktorica dentalne medicine
  2013 m. liepos 1 d.
 
  11.
  Airija / Ireland
- – Bachelor in Dental Science (B.Dent.Sc.)   – Bachelor of Dental Surgery (BDS) – Licentiate in Dental Surgery (LDS)
- – Universities   – Royal College of Surgeons in Ireland
+ – Bachelor in Dental Science (B.Dent.Sc.) – Bachelor of Dental Surgery (BDS) – Licentiate in Dental Surgery (LDS)
+ – Universities – Royal College of Surgeons in Ireland
 
- – Dentist   – Dental practitioner   – Dental surgeon
+ – Dentist – Dental  Practitioner – Dental surgeon
  1980 m. sausio 28 d.
 
  12.
@@ -6691,30 +7281,30 @@ Lentelė. Gydytojų odontologų formalios kvalifikacijos įrodymų pavadinimai
 
  13.
  Kipras / Κύπρος
- Πιστοποιητικό Εγγραφής Οδοντιάτρου
- Οδοντιατρικό Συµβούλιο
+ 1.Πιστοποιητικό Εγγραφής Οδοντιάτρου 2. Πτυχίο Οδοντιατρικής
+ 1. Οδοντιατρικό Συµβούλιο 2. Ευρωπαϊκο Πανεπιστημιο Κυπρου
 
  Οδοντίατρος
- 2004 m. gegužės 1 d.
+ 2004 m. gegužės 1 d. 2017 m. rugsėjo 1 d.
 
  14.
  Latvija
  Zobārsta diploms
- Universitātes tipa augstskola
- Rezidenta diploms  par zobārsta pēcdiploma izglītības programmas pabeigšanu, ko izsniedz universitātes tipa augsts-kola un „Sertifikāts“ – kompetentas iestādes izsniegts dokuments, kas ap liecina, ka persona ir nokārtojusi sertifikācijas eksāmenu zobārstniecībā
+ – Universitātes tipa augstskola – Universitāte
+ – Sertifikāts kompetentas iestādes izsniegts  dokuments, kas apliecina, ka persona ir nokārtojusi sertifikācijas eksāmenu zobārstniecībā  (8 pastaba) – Ārstniecības personas sertifikāts zobārsta pamat­ specialitātē  (9 pastaba)
  Zobārsts
  2004 m. gegužės 1 d.
 
  15.
  Lietuva
- Aukštojo mokslo diplomas, nurodantis suteiktą gydytojo odontologo kvalifikaciją
+ 1. Aukštojo mokslo diplomas, nurodantis suteiktą gydytojo odontologo kvalifikaciją     2. Magistro diplomas (odontologijos magistro kvalifikacinis laipsnis ir gydytojo odontologo kvalifikacija)
  Universitetas
- Internatūros pažymėjimas, nurodantis suteiktą gydytojo odontologo profesinę kvalifikaciją
+ 1. Internatūros pažymėjimas, nurodantis suteiktą gydytojo odontologo profesinę kvalifikaciją 2. Internatūros pažymėjimas (gydytojo odontologo profesinė kvalifikacija)
  Gydytojas odontologas
  2004 m. gegužės 1 d.
 
  16.
- Liuksembur-gas / Luxembourg
+ Liuksemburgas / Luxembourg
  Diplôme d'État de docteur en médecine dentaire
  Jury d'examen d'État
 
@@ -6723,7 +7313,7 @@ Lentelė. Gydytojų odontologų formalios kvalifikacijos įrodymų pavadinimai
 
  17.
  Vengrija / Magyarország
- Fogorvos oklevél (doctor medicinae dentariae, röv.: dr. med. dent.)
+ Okleveles fogorvos doktor oklevél (doctor medicinae dentariae, dr. med. dent)
  Egyetem
 
  Fogorvos
@@ -6739,7 +7329,7 @@ Lentelė. Gydytojų odontologų formalios kvalifikacijos įrodymų pavadinimai
 
  19.
  Nyderlandai / Nederland
- Universitairgetuigschrift van een met goed gevolg afgelegd tandartsexamen
+ 1. Universitair getuigschrift van een met goed gevolg afgelegd tandartsexamen 2. Master of Science in de Tand­ heelkunde (6 pastaba)
  Faculteit Tandheelkunde
 
  Tandarts
@@ -6748,74 +7338,86 @@ Lentelė. Gydytojų odontologų formalios kvalifikacijos įrodymų pavadinimai
  20.
  Austrija / Österreich
  Bescheid über die Verleihung des akademischen Grades „Doktor der Zahnheilkunde“
- Medizinische Fakultät der Universität
+ – Medizinische Universität – Medizinische Fakultät der Universität
 
  Zahnarzt
  1994 m. sausio 1 d.
 
  21.
  Lenkija / Polska
- Dyplom ukończenia studiów wyższych z tytułem „lekarz dentysta“
- 1. Akademia Medyczna   2. Uniwersytet Medyczny   3. Collegium Medicum Uniwersytetu Jagiellońskiego
- Lekarsko – Dentystyczny Egzamin Państwowy
+ Dyplom ukończenia studiów wyższych na kierunku lekarsko- dentystycznym z tytułem „lekarz dentysta“
+ Szkoły wyższe
+ Świadectwo złożenia Lekarsko – Dentystycznego Egzaminu Państwowego (1 pastaba)/  Świadectwo złożenia Lekarsko-Dentystycznego Egzaminu Końcowego (2 pastaba) Zaświadczenie o ukończeniu stażu podyplomowego  (3 pastaba)
  Lekarz dentysta
  2004 m. gegužės 1 d.
 
  22.
  Portugalija / Portugal
- Carta de curso de licenciatura em medicina dentária
- – Faculdades   – Institutos Superiores
+ – Carta de curso de licenciatura em medicina dentária – Mestrado integrado em medicina dentária
+ – Faculdades – Institutos Superiores
 
  Médico dentista
- 1986 m. sausio 1 d.
+ 1986 m. sausio 1 d.   2006 m. kovo 24 d.
 
  23.
  Rumunija / România
- Diplomă de licenţă de medic dentist
- Universităţi
+ Diplomă de licenţă de medic dentist   Diploma de licenţă și master  (4 pastaba)
+ – Universităţi     – Ministerul Educaţiei Naţionale (4 pastaba)
 
- medic dentist
+ Medic dentist   Doctor-medic stomatolog  (5 pastaba)
  2003 m. spalio 1 d.
 
  24.
  Slovėnija / Slovenija
  Diploma, s katero se podeljuje strokovni naslov „doktor dentalne medicine / doktorica dentalne medicine“
- Univerza
- Potrdilo o opravljenem strokovnem izpitu za poklic zobozdravnik /  zobozdravnica
- Doktor dentalne medicine /  Doktorica dentalne medicine
+ – Univerza
+ Potrdilo o opravljenem strokovnem izpitu za poklic  doktor dentalne medicine / doktorica dentalne medicine
+ Doktor dentalne medicine / Doktorica dentalne medicine
  2004 m. gegužės 1 d.
 
  25.
  Slovakija / Slovensko
- Vysokoškolský diplom o udelení akademického titulu „doktor zubného lekárstva“ („MDDr.“)
- Vysoká škola
+ DIPLOM zubné lekárstvo doktor zubného lekárstva („MDDr.“)
+ Univerzita
 
  Zubný lekár
  2004 m. gegužės 1 d.
 
  26.
  Suomija / Suomi /  Finland
- Hammaslääketie-teen lisensiaatin tutkinto / Odontologie licentiatexamen
- – Helsinginy-liopisto /  Helsingfors universitet   – Oulun yliopisto   – Turun yliopisto
- Terveyden-huollon oikeusturvakeskuksen päätös käytännön palvelun hyväksymi- sestä / Beslut av Rätts- kyddscentralen för hälsovården om godkännande av praktisk tjänstgöring
- Hammaslääkäri/ Tandlä-kare
+ Hammaslääketieteen lisensiaatin tutkinto / Odontologie licentiatexamen
+ – Helsingin yliopisto / Helsingfors universitet – Oulun yliopisto – Itä-Suomen yliopisto – Turun yliopisto
+ Sosiaali- ja tervey­ salan lupa- ja valvontaviraston päätös käytännön palvelun hyväksy­ misestä / Beslut av Tillstånds- och till­ synsverket för social- och hälso­ vården om godkän­ nande av prakisk tjänstgöring (10 pastaba)
+ Hammaslää- käri/ Tandläkare
  1994 m. sausio 1 d.
 
  27.
  Švedija / Sverige
  Tandläkarexamen
- – Universitetet i Umeå   – Universitetet i Göteborg   – Karolinska Institutet   – Malmö Högskola
- Endast för examensbevis som erhållits före den 1 juli 1995, ett utbildningsbe-vis som utfärdats av Socialstyrel-sen
+ Universitetet  ellerhögskola
+ Bevis om legitimation som tandläkare, utfärdat av Socialstyrelsen
  Tandläkare
  1994 m. sausio 1 d.
 
  28.
  Jungtinė Karalystė / United Kingdom
- – Bachelor of Dental Surgery (BDS or B.Ch.D.) – Licentiate in Dental Surgery
- – Universities   – Royal Colleges
+ – Bachelor of Dental Surgery (BDS or B.Ch.D.) (7 pastaba) – Licentiate in Dental Surgery  (7 pastaba)
+ – Universities – Royal Colleges
 
- – Dentist   – Dental practitioner   – Dental surgeon
+ – Dentist – Dental practitioner – Dental surgeon
  1980 m. sausio 28 d.
+
+Pastabos:
+1. Iki 2012 m.
+2. Nuo 2013 m.
+3. Kartu su formalios kvalifikacijos įrodymu turėtų būti išduodamas pažymėjimas, patvirtinantis, kad po studijų buvo atlikta internatūra (lenk. staż podyplomowy). Tai netaikoma asmenims, kurie internatūrą pradėjo po 2016 m. spalio 2 d. ir prašymus dėl teisės užsiimti gydytojo odontologo profesija pateikė 2016 m. spalio 2 d. – 2017 m. vasario 28 d.
+4. Nuo 2011 m. spalio 1 d.
+5. Nuo 2017 m. rugsėjo 1 d.
+6. Nuo 2002–2003 m.
+7. Išduoti iki 2021 m. sausio 1 d.
+8. Iki 2012 m. gruodžio 31 d.
+9. Nuo 2013 m. sausio 1 d.
+10. Kartu su formalios kvalifikacijos įrodymu reikalaujama išduoto pažymėjimo dėl rengimo, kuris prasidėjo iki 2011 m. rugpjūčio 1 d. ir buvo baigtas iki tos dienos pagal galiojusią programą.
 
 3.3.3. Gydytojų odontologų specialistų formalios kvalifikacijos įrodymai
 
@@ -6828,7 +7430,7 @@ Lentelė. Gydytojų odontologų formalios kvalifikacijos įrodymų pavadinimai
  Atskaitos data
 
  1.
- Belgija / België / Belgique / Belgien
+ Belgija / Belgique / België / Belgien
  Titre professionnel particulier de dentiste spécialiste en orthodontie / Bijzondere beroepstitel van tandarts specialist in de orthodontie
  Ministre de la Santé publique / Minister bevoegd voor Volksgezondheid
  2005 m. sausio 27 d.
@@ -6840,216 +7442,319 @@ Lentelė. Gydytojų odontologų formalios kvalifikacijos įrodymų pavadinimai
  2007 m. sausio 1 d.
 
  3.
- Danija / Danmark
- Bevis for tilladelse til at betegne sig som special- tandlæge i ortodonti
- Sundhedsstyrelsen
- 1980 m. sausio 28 d.
+ Čekija / Česko
+ Diplom o specializaci (v oboru ortodoncie)
+ 1. Institut postgraduálního vzdělávání ve zdravotnictví 2. Ministerstvo zdravotnictví
+ 2007 m. liepos 19 d.
 
  4.
+ Danija / Danmark
+ Bevis for tilladelse til at betegne sig som special- tandlæge i ortodonti
+ Sundhedsstyrelsen Styrelsen for Patientsikkerhed
+ 1980 m. sausio 28 d.
+
+ 5.
  Vokietija / Deutschland
  Fachzahnärztliche Anerkennung für Kieferortho- pädie
  Landeszahnärztekammer
  1980 m. sausio 28 d.
 
- 5.
+ 6.
  Estija / Eesti
- Residentuuri lõputunnistus ortodontia erialal
+ Residentuuri lõputunnistus ortodontia erialal   Ortodontia residentuuri lõpetamist tõendav tunnistus
  Tartu Ülikool
  2004 m. gegužės 1 d.
 
- 6.
+ 7.
  Graikija / Ελλάς
  Τίτλoς Οδovτιατρικής ειδικότητας της Ορθoδov-τικής
- – Νoµαρχιακή Αυτoδιoίκηση – Νoµαρχία
+ – Περιφέρεια – Νoµαρχιακή Αυτoδιoίκηση – Νoµαρχία
  1981 m. sausio 1 d.
 
- 7.
+ 8.
+ Ispanija / España
+
+ 9.
  Prancūzija / France
  Titre de spécialiste en orthodontie
  Conseil National de l'Ordre des chirurgiens dentistes
  1980 m. sausio 28 d.
 
- 8.
+ 10.
+ Kroatija / Hrvatska
+
+ 11.
  Airija / Ireland
  Certificate of specialist dentist in orthodontics
  Competent authority recognised for this purpose by the competent minister
  1980 m. sausio 28 d.
 
- 9.
+ 12.
  Italija / Italia
  Diploma di specialista in Ortognatodonzia
  Università
  2005 m. gegužės 21 d.
 
- 10.
+ 13.
  Kipras / Κύπρος
  Πιστοποιητικό Αναγνώρισης του Ειδικού  Οδοντιάτρου στην Ορθοδοντική
  Οδοντιατρικό Συµβούλιο
  2004 m. gegužės 1 d.
 
- 11.
+ 14.
  Latvija
- „Sertifikāts“ – kompetentas iestādes izsniegts dokuments, kas apliecina, ka persona ir nokārtojusi sertifikācijas eksāmenu ortodontijā
+ – „Sertifikāts“ – kompetentas iestādes izsniegts dokuments, kas apliecina, ka persona ir nokārtojusi sertifikācijas eksāmenu ortodontijā (4 pastaba) – Ārstniecības personas sertifikāts ortodonta apakšspecialitātē (5 pastaba)
  Latvijas Ārstu biedrība
  2004 m. gegužės 1 d.
 
- 12.
+ 15.
  Lietuva
- Rezidentūros pažymėjimas, nurodantis suteiktą gydytojo ortodonto profesinę kvalifikaciją
+ 1. Rezidentūros pažymėjimas, nurodantis suteiktą gydytojo ortodonto profesinę kvalifikaciją 2. Rezidentūros pažymėjimas (gydytojo ortodonto profesinė kvalifikacija)
  Universitetas
  2004 m. gegužės 1 d.
 
- 13.
+ 16.
+ Liuksemburgas / Luxembourg
+
+ 17.
  Vengrija / Magyarország
  Fogszabályozás szakorvosa bizonyítvány
- Az Egészségügyi, Szociális és Családügyi Minisztérium illetékes testülete
+ Nemzeti Vizsgabizottság
  2004 m. gegužės 1 d.
 
- 14.
+ 18.
  Malta
  Ċertifikat ta' speċjalista dentali fl-Ortodonzja
  Kumitat ta' Approvazzjoni dwar Speċjalisti
  2004 m. gegužės 1 d.
 
- 15.
+ 19.
  Nyderlandai / Nederland
- Bewijs van inschrijving als orthodontist in het Specialistenregister
- Specialisten Registratie Commissie (SRC) van de Nederlandse Maatschappij tot bevordering der Tandheelkunde
+ Bewijs van inschrijving als orthodontist in het Specialistenregister (1 pastaba)   Diploma tandheelkundig specialist (2 pastaba)
+ Registratiecommissie Tandheelkundige Specialismen (RTS) van de Koninklijke Nederlandse Maatschappij tot bevordering der Tandheelkunde
  1980 m. sausio 28 d.
 
- 16.
+ 20.
+ Austrija / Österreich
+
+ 21.
  Lenkija / Polska
  Dyplom uzyskania tytułu specjalisty w dziedzinie ortodoncji
  Centrum Egzaminów Medycznych
  2004 m. gegužės 1 d.
 
- 17.
+ 22.
+ Portugalija / Portugal
+ Título de Especialista em Ortodontia
+ Ordem dos Médicos Dentistas (OMD)
+ 2008 m. birželio 4 d.
+
+ 23.
+ Rumunija / România
+ Certificatul de specialist în Ortodonţie şi Ortopedie dento-facialǎ
+ Ministerul Sǎnǎtǎţii
+ 2008 m. gruodžio 17 d.
+
+ 24.
  Slovėnija / Slovenija
  Potrdilo o opravljenem specialističnem izpitu iz čeljustne in zobne ortopedije
  1. Ministrstvo za zdravje 2. Zdravniška zbornica Slovenije
  2004 m. gegužės 1 d.
 
- 18.
+ 25.
+ Slovakija / Slovensko
+ Diplom o špecializácii v špecializačnom odbore čeľustná ortopédia
+ Univerzita
+ 2008 m. gruodžio 17 d.
+
+ 26.
  Suomija / Suomi / Finland
- Erikoishammaslääkärin tutkinto, hampaiston oikomishoito / Specialtand-läkarexamen, Tandreglering
- – Helsingin yliopisto / Helsingfors universitet – Oulun yliopisto – Turun yliopisto
+ Erikoishammaslääkärin tutkinto, hampaiston oikomishoito / Specialtand-läkarexamen, tandreglering (6 pastaba)   Erikoishammaslääkärikoulutus, hampaiston oikomishoito / Specialist­ tandläkarutbildning, tandreglering (7 pastaba)
+ Yliopisto
  1994 m. sausio 1 d.
 
- 19.
+ 27.
  Švedija / Sverige
  Bevis om specialistkompetens i tandreglering
  Socialstyrelsen
  1994 m. sausio 1 d.
 
- 20.
+ 28.
  Jungtinė Karalystė / United Kingdom
- Certificate of Completion of specialist training in orthodontics
+ Certificate of Completion of specialist training in orthodontics (3 pastaba)
  Competent authority recognised for this purpose
  1980 m. sausio 28 d.
+
+Pastabos:
+1. Iki 2020 m. gruodžio 31 d.
+2. Nuo 2021 m. sausio 1 d.
+3. Išduoti iki 2021 m. sausio 1 d.
+4. Iki 2012 m. gruodžio 31 d.
+5. Nuo 2013 m. sausio 1 d.
+6. Iki 2015 m. sausio 31 d.
+7. Nuo 2015 m. vasario 1 d.
 
 2 lentelė. Gydytojų odontologų burnos chirurgijos specializacijos specialistų formalios kvalifikacijos įrodymų pavadinimai
 
  Eil. Nr.
  Valstybė
-   Formalios kvalifikacijos įrodymas
+ Formalios kvalifikacijos įrodymas
  Kvalifikacijos įrodymą išduodanti institucija
  Atskaitos data
 
  1.
+ Belgija / Belgique / België / Belgien
+
+ 2.
  Bulgarija / България
- Свидетелство за призната специалност по  „Орална хирургия“
+ Свидетелство за призната специалност по „Орална хирургия“
  Факултет по дентална медицина към Медицински университет
  2007 m. sausio 1 d.
 
- 2.
+ 3.
+ Čekija / Česko
+ Diplom o specializaci (v oboru orální a maxilofaciální chirurgie)
+ 1. Institut postgraduálního vzdělávání ve zdravotnictví 2. Ministerstvo zdravotnictví
+ 2007 m. liepos 19 d.
+
+ 4.
  Danija / Danmark
- Bevis for tilladelse til at betegne sig som specialtandlæge i hospitalsodontologi
- Sundhedsstyrelsen
+ Bevis for tilladelse til at betegne sig som specialtandlæge i i tand-, mund- og kæbekirurgi
+ Sundhedsstyrelsen Styrelsen for Patientsikkerhed
  1980 m. sausio 28 d.
 
- 3.
+ 5.
  Vokietija / Deutschland
- Fachzahnärztliche Anerkennung für Oralchirurgie / Mund- chirurgie
+ Fachzahnärztliche Anerkennung für Oralchirurgie / Mundchirurgie
  Landeszahnärztekammer
  1980 m. sausio 28 d.
 
- 4.
+ 6.
+ Estija / Eesti
+
+ 7.
  Graikija / Ελλάς
  Τίτλoς Οδovτιατρικής ειδικότητας της Γvαθoχειρoυργικής (iki 2002 m. gruodžio 31 d.)
- – Νoµαρχιακή Αυτoδιoίκηση   – Νoµαρχία
+ – Περιφέρεια – Νoµαρχιακή Αυτoδιoίκηση – Νoµαρχία
  2003 m. sausio 1 d.
 
- 5.
+ 8.
+ Ispanija / España
+
+ 9.
+ Prancūzija / France
+ Diplôme d’études spécilisées de chirurgie orale
+ Universités
+ 2011 m. kovo 31 d.
+
+ 10.
+ Kroatija / Hrvatska
+
+ 11.
  Airija / Ireland
  Certificate of specialist dentist in oral surgery
  Competent authority recognised for this purpose by the competent minister
  1980 m. sausio 28 d.
 
- 6.
+ 12.
  Italija / Italia
  Diploma di specialista in Chirurgia Orale
  Università
  2005 m. gegužės 21 d.
 
- 7.
+ 13.
  Kipras / Κύπρος
  Πιστοποιητικό Αναγνώρισης του Ειδικού Οδοντιάτρου στην Στοµατική Χειρουργική
  Οδοντιατρικό Συµβούλιο
  2004 m. gegužės 1 d.
 
- 8.
+ 14.
+ Latvija
+
+ 15.
  Lietuva
- Rezidentūros pažymėjimas, nurodantis suteiktą burnos chirurgo profesinę kvalifikaciją
+ 1. Rezidentūros pažymėjimas, nurodantis  suteiktą burnos chirurgo profesinę kvalifikaciją 2. Rezidentūros pažymėjimas (burnos chirurgo profesinė kvalifikacija)
  Universitetas
  2004 m. gegužės 1 d.
 
- 9.
+ 16.
+ Liuksemburgas / Luxembourg
+
+ 17.
  Vengrija / Magyarország
  Dento-alveoláris sebészet szakorvosa  bizonyítvány
- Az Egészségügyi, Szociális és Családügyi  Minisztérium illetékes testülete
+ Nemzeti Vizsgabizottság
  2004 m. gegužės 1 d.
 
- 10.
+ 18.
  Malta
- Ċertifikat ta' speċjalista dentali fil-Kirurġija tal-ħalq
+ Ċertifikat ta' speċjalista dentali fil-Kirurġija  tal-ħalq
  Kumitat ta' Approvazzjoni dwar Speċjalisti
  2004 m. gegužės 1 d.
 
- 11.
+ 19.
  Nyderlandai / Nederland
- Bewijs van inschrijving als kaakchirurg in het Specialistenregister
- Specialisten Registratie Commissie (SRC) van de Nederlandse Maatschappij tot bevordering der Tandheelkunde
+ Bewijs van inschrijving als kaakchirurg in het Specialistenregister (1 pastaba) Diploma tandheelkundig specialist (2 pastaba)
+ Registratiecommissie Tandheelkundige Specialismen (RTS) van de Koninklijke Nederlandse Maatschappij tot bevordering der Tandheelkunde
  1980 m. sausio 28 d.
 
- 12.
+ 20.
+ Austrija / Österreich
+
+ 21.
  Lenkija / Polska
  Dyplom uzyskania tytułu specjalisty w dziedzinie chirurgii stomatologicznej
  Centrum Egzaminów Medycznych
  2004 m. gegužės 1 d.
 
- 13.
+ 22.
+ Portugalija / Portugal
+ Título de Especialista em Cirurgia Oral
+ Ordem dos Médicos Dentistas (OMD)
+ 2008 m. birželio 4 d.
+
+ 23.
+ Rumunija / România
+ Certificatul de specialist în Chirurgie dento-alveolarǎ
+ Ministerul Sǎnǎtǎţii
+ 2008 m. gruodžio 17 d.
+
+ 24.
  Slovėnija / Slovenija
  Potrdilo o opravljenem specialističnem izpitu iz oralne kirurgije
- 1. Ministrstvo za zdravje   2. Zdravniška zbornica Slovenije
+ 1. Ministrstvo za zdravje 2. Zdravniška zbornica Slovenije
  2004 m. gegužės 1 d.
 
- 14.
- Suomija / Suomi /  Finland
- Erikoishammaslääkärin tutkinto, suuja  liauka-kirurgia / Specialtandläkar-examen, oral och maxillofacial kirurgi
- – Helsinginyliopisto / Helsingfors universitet   – Oulun yliopisto   – Turun yliopisto
+ 25.
+ Slovakija / Slovensko
+ Diplom o špecializácii v špecializačnom odbore maxilofaciálna chirurgia
+ Univerzita
+ 2008 m. gruodžio 17 d.
+
+ 26.
+ Suomija / Suomi / Finland
+ Erikoishammaslääkärin tutkinto, suu-ja leukakirurgia / Specialtandläkarexamen, oral och maxillofacial kirurgi (4 pastaba)    Erikoishammaslääkärikoulutus, suu- ja leukakirurgia/Specialisttandläkarutbildning, oral och maxillofacial kirurgi (5 pastaba)
+ Yliopisto
  1994 m. sausio 1 d.
 
- 15.
+ 27.
  Švedija / Sverige
- Bevis om specialist-kompetens i tandsystemets kirurgiska sjukdomar
+ Bevis om specialistkompetens i i oral kirurgi
  Socialstyrelsen
  1994 m. sausio 1 d.
 
- 16.
+ 28.
  Jungtinė Karalystė / United Kingdom
- Certificate of completion of specialist training in oral surgery
+ Certificate of completion of specialist training in oral surgery (3 pastaba)
  Competent authority recognised for this purpose
  1980 m. sausio 28 d.
+
+Pastabos:
+1. Iki 2020 m. gruodžio 31 d.
+2. Nuo 2021 m. sausio 1 d.
+3. Išduoti iki 2021 m. sausio 1 d.
+4. Iki 2015 m. sausio 31 d.
+5. Nuo 2015 m. vasario 1 d.
 
 3.4. VETERINARIJOS GYDYTOJAS
 
@@ -7071,8 +7776,8 @@ B. Specifiniai dalykai
  c. Gyvūnų auginimas: – Gyvūnų auginimas – Gyvūnų šėrimas – Agronomija – Kaimo ekonomika – Gyvulininkystė – Veterinarinė higiena – Gyvūnų etologija ir apsauga
  d. Maisto higiena: – Gyvūninių maisto produktų ar gyvūninės kilmės maisto produktų tikrinimas ir kontrolė – Maisto higiena ir technologija – Praktinis darbas (įskaitant praktinį darbą vietose, kur skerdžiami gyvūnai ir gaminami maisto produktai)
 
-Praktinis rengimas gali vykti tam tikrą rengimo laikotarpį, jeigu tai nuolatinės formos studijos, kurias tiesiogiai kontroliuoja kompetentinga institucija, ir jų trukmė neviršija šešių mėnesių per visą penkerių metų studijų laikotarpį.
-Teorinio ir praktinio rengimo paskirstymas įvairių dalykų grupėse gretinamas ir derinamas taip, kad būtų tinkamu būdu įgyjamos žinios ir patirtis, kurios padėtų veterinarijos gydytojams atitinkamai vykdyti visas savo pareigas.
+Praktinis rengimas gali vykti tam tikrą rengimo laikotarpį, jeigu tai nuolatinės formos studijos, kurias tiesiogiai kontroliuoja kompetentinga institucija ir jų trukmė neviršija šešių mėnesių per visą penkerių metų studijų laikotarpį.
+Teorinio ir praktinio rengimo paskirstymas įvairių dalykų grupėse gretinamas ir derinamas taip, kad būtų tinkamu būdu įgyjamos žinios ir patirtis, kurios padėtų veterinarijos gydytojams atitinkamai atlikti visas savo pareigas.
 
 3.4.2. Veterinarijos gydytojų formalios kvalifikacijos įrodymai
 
@@ -7086,64 +7791,65 @@ Lentelė. Veterinarijos gydytojų formalios kvalifikacijos įrodymų pavadinimai
  Atskaitos data
 
  1.
- Belgija / België / Belgique / Belgien
- Diploma van dierenarts / Diplôme de docteur en médecine vétérinaire
- – De universiteiten /  Les universités   – De bevoegde Examen- commissie van de Vlaamse Gemeenschap / Le Jury compétent d'enseignement de la Communauté française
+ Belgija / Belgique / België / Belgien
+ – Diploma van dierenarts / Diplôme de docteur en médecine vétérinaire – Médecin vétérinaire (10 pastaba)
+ – De universiteiten /  Les universités – De bevoegde Examen- commissie van de Vlaamse Gemeenschap / Le Jury compétent d'enseignement de la Communauté française
 
- 1980 m. sausio 28 d.
+ 1980 m. gruodžio 21 d.
 
  2.
  Bulgarija /  България
- Диплома за висше образование на образователно-квалификационна степен магистър по специалност Ветеринарна медицина с профе-сионална квалификация Ветери-нарен лекар
- – Лесотехнически университет  – Факултет по ветеринарна меди-цина – Тракийски университет  – Факултет по ветеринарна меди-цина
+ Диплома за висше образование на образователно-квалификационна    степен магистър по специалност Ветеринарна медицина с профе-сионална квалификация Ветери-нарен лекар
+ – Лесотехнически университет София Факултет Ветеринарна медицина – Тракийски университет  Стара Загора,  Ветеринарномедицински  факултет
 
  2007 m. sausio 1 d.
 
  3.
- Čekijos Respublika /  Česká respublika
- – Diplom o ukončení studia ve studijním programu veterinární lékařství (doktor veterinární medicíny, MVDr.)   – Diplom o ukončení studia ve studijním programu veterinární hygiena a ekologie (doktor veteri-nární medicíny, MVDr.)
+ Čekija / Česko
+ – Diplom o ukončení studia ve studijním programu veterinární lékařství (doktor veterinární medicíny, MVDr.) – Diplom o ukončení studia ve studijním programu veterinární hygiena a ekologie (doktor veteri-nární medicíny, MVDr.)
  Veterinární fakulta univerzity v České republice
 
  2004 m. gegužės 1 d.
 
  4.
- Danija /  Danmark
- Bevis for bestået kandidateksamen i veterinærvidenskab
- Kongelige Veterinær- og Landbohøjskole
+ Danija / Danmark
+ Bevis for kandidatuddannelsen i veterinærmedicin (cand.med.vet.)
+ Københavns Universitet
 
  1980 m. gruodžio 21 d.
 
  5.
  Vokietija /  Deutschland
- Zeugnis über das Ergebnis des Dritten Abscnitts der Tierärztlichen Prüfung und das Gesamtergebnis der Tierärztlichen Prüfung
+ – Zeugnis über das Ergebnis des Dritten Abschnitts der Tierärztlichen Prüfung und das Gesamtergebnis der Tierärztlichen Prüfung – Zeugnis über das Ergebnis der Tierärztlichen Prüfung und das Gesamtergebnis der Tierärztlichen Prüfung
  Der Vorsitzende des Prüfungsausschusses für die Tierärztliche Prüfung einer Universität oder Hochschule
 
- 1980 m. gruodžio 21 d.
+ 1980 m. gruodžio 21 d.   2006 m. sausio 1 d.
 
  6.
  Estija / Eesti
- Diplom: täitnud veterinaarmeditsiini õppekava
- Eesti Põllumajandusülikool
+ Diplom: täitnud veterinaarmeditsiini õppekava   Loomaarstikraad Degree in Veterinary Medicine (DVM)
+ Eesti Põllumajandusülikool     Eesti Maaülikool
 
  2004 m. gegužės 1 d.
 
  7.
- Graikija /  Ελλάς
+ Graikija / Ελλάς
  Πτυχίo Κτηvιατρικής
- Πανεπιστήµιο Θεσσαλονίκης και Θεσσαλίας
+ 1. Αριστοτέλειο Πανεπιστήμιο Θεσσαλονίκης  2. Πανεπιστήμιο Θεσσαλία
 
  1981 m. sausio 1 d.
 
  8.
- Ispanija /  España
- Título de Licenciado en Veterinaria
- – Ministerio de Educación y Cultura   – El rector de una universidad
+ Ispanija / España
+ Título de Licenciado en Veterinaria   Título de Graduado / a en Veterinaria
+ – Ministerio de Educación y Cultura – El rector de una universidad – El rector de una Universidad
 
- 1986 m. sausio 1 d.
+ 1986 m. sausio 1 d.   1986 m. sausio 1 d.
 
  9.
- Prancūzija /  France
+ Prancūzija / France
  Diplôme d'État de docteur vétérinaire
+ Ministère chargé de l’enseignement supérieur (Université Paris-Est-Créteil, Université Claude-Bernard Lyon I, Université de Nantes, Université Paul-Sabatier-Toulouse III) et ministère chargé de l’agriculture (École nationale vétérinaire d’Alfort, Institut d’enseignement supérieur et de recherche en alimentation, santé animale, sciences agronomiques et de l’environnement-VetAgroSup, École nationale vétérinaire, agroalimentaire et de l’alimentation-Oniris, École nationale vétérinaire de Toulouse)
 
  1980 m. gruodžio 21 d.
 
@@ -7155,10 +7861,10 @@ Lentelė. Veterinarijos gydytojų formalios kvalifikacijos įrodymų pavadinimai
  2013 m. liepos 1 d.
 
  11.
- Airija /  Ireland
- – Diploma of Bachelor in / of Veterinary Medicine (MVB)   – Diploma of Membership of the Royal College of Veterinary Surgeons (MRCVS)
+ Airija / Ireland
+ – Diploma of Bachelor in / of Veterinary Medicine (MVB) – Diploma of Membership of the Royal College of Veterinary Surgeons (MRCVS)
 
- 1980 m. gruodžio  21 d.
+ 1980 m. gruodžio 21 d.
 
  12.
  Italija / Italia
@@ -7168,9 +7874,9 @@ Lentelė. Veterinarijos gydytojų formalios kvalifikacijos įrodymų pavadinimai
  1985 m. sausio 1 d.
 
  13.
- Kipras /  Κύπρος
- Πιστοποιητικό Εγγραφής Kτηνιάτρου
- Κτηνιατρικό Συµβούλιο
+ Kipras / Κύπρος
+ Πιστοποιητικό Εγγραφής Kτηνιάτρου Πτυχίο Κτηνιατρικής (12 pastaba)
+ Κτηνιατρικό Συµβούλιο Πανεπιστήμιο Λευκωσίας  (12 pastaba)
 
  2004 m. gegužės 1 d.
 
@@ -7183,22 +7889,22 @@ Lentelė. Veterinarijos gydytojų formalios kvalifikacijos įrodymų pavadinimai
 
  15.
  Lietuva
- Aukštojo mokslo diplomas (veteri-narijos gydytojo (DVM)
- Lietuvos veterinarijos akademija
+ 1. Aukštojo mokslo diplomas (veterinarijos gydytojo (DVM)   2. Magistro diplomas (veterinarinės medicinos magistro kvalifikacinis laipsnis ir veterinarijos gydytojo profesinė kvalifikacija)
+ 1. Lietuvos veterinarijos akademija   2. Lietuvos sveikatos mokslų universitetas
 
  2004 m. gegužės 1 d.
 
  16.
- Luxembourg
+ Liuksemburgas / Luxembourg
  Diplôme d'État de docteur en médecine vétérinaire
  Jury d'examen d'État
 
- 1980 m. gruodžio  21 d.
+ 1980 m. gruodžio 21 d.
 
  17.
  Vengrija /  Magyarország
- Állatorvos doktor oklevél – dr. med. vet.
- Szent István Egyetem Állatorvostudományi Kar
+ Okleveles állatorvos doktor oklevél (dr. vet)
+ Felsőoktatási intézmény
 
  2004 m. gegužės 1 d.
 
@@ -7211,78 +7917,94 @@ Lentelė. Veterinarijos gydytojų formalios kvalifikacijos įrodymų pavadinimai
 
  19.
  Nyderlandai /  Nederland
- Getuigschrift van met goed gevolg afgelegd diergeneeskundig/ veeartsenijkundig examen
+ Getuigschrift van met goed gevolg afgelegd diergeneeskundig/ veeartsenijkundig examen   Masterdiploma diergeneeskunde / Medicinae Veterinariae / Master’s degree in Veterinary Medicine (8 pastaba)
+         Faculteit Diergeneeskunde
 
- 1980 m. gruodžio  21 d.
+ 1980 m. gruodžio 21 d.
 
  20.
  Austrija /  Österreich
- – Diplom-Tierarzt   – Magister medicinae veterinariae
+ – Diplom-Tierarzt – Magister medicinae veterinariae
  Universität
- – Doktor der Veterinärmedizin   – Doctor medicinae veterinariae   – Fachtierarzt
+
  1994 m. sausio 1 d.
 
  21.
- Lenkija /  Polska
+ Lenkija / Polska
  Dyplom lekarza weterynarii
- 1. Szkoła Główna Gospodarstwa Wiejskiego w Warszawie   2. Akademia Rolnicza we Wrocławiu   3. Akademia Rolnicza w Lublinie   4. Uniwersytet Warmińsko-Mazurski w Olsztynie
+ 1. Szkoła Główna Gospodarstwa Wiejskiego w Warszawie 2. Akademia Rolnicza we Wrocławiu (1 pastaba) 3. Uniwersytet Przyrodniczy we Wrocławiu (2 pastaba) 4. Akademia Rolnicza w Lublinie (3 pastaba) 5. Uniwersytet Przyrodniczy w Lublinie (4 pastaba) 6. Uniwersytet Warmińsko- Mazurski w Olsztynie 7. Uniwersytet Przyrodniczy w Poznaniu (6 pastaba)  8. Uniwersytet Rolniczy im. Hugona Kołłątaja w Krakowie oraz Uniwersytet Jagielloński w Krakowie (7 pastaba)  9. Uniwersytet Mikołaja Kopernika w Toruniu (11 pastaba)
 
  2004 m. gegužės 1 d.
 
  22.
  Portugalija /  Portugal
- Carta de curso de licenciatura em medicina veterinária
+ – Carta de curso de licenciatura em medicina veterinária – Carta de mestrado integrado em medicina veterinária
  Universidade
 
  1986 m. sausio 1 d.
 
  23.
  Rumunija /  România
- Diplomă de licenţă de doctor medic veterinar
- Universităţi
+ Diplomă de licenţă de doctor medic veterinar Diplomă de licenţă și master de doctor medic veterinar
+ Universităţi Ministerul Educatiei Nationale (5 pastaba)
 
  2007 m. sausio 1 d.
 
  24.
  Slovėnija /  Slovenija
- Diploma, s katero se podeljuje stro-kovni naslov „doktor veterinarske medicine / doktorica veterinarske medicine“
+ Diploma, s katero se podeljuje strokovni naslov „doktor veterinarske medicine / doktorica veterinarske medicine“
  Univerza
  Spričevalo o opravljenem državnem izpitu s področja veterinarstva
  2004 m. gegužės 1 d.
 
  25.
  Slovakija /  Slovensko
- Vysokoškolský diplom o udelení akademického titulu „doktor veterinárskej medicíny“ („MVDr.“)
- Univerzita veterinárskeho lekárstva
+ Vysokoškolský diplom o udelení akademického titulu „doktor veterinárskeho lekárstva“ („MVDr.“)
+ Univerzita
 
  2004 m. gegužės 1 d.
 
  26.
  Suomija /  Suomi / Finland
- Eläinlääketieteen lisensiaatin tutkinto / Veterinärmedici-ne licentiatexamen
- Helsingin yliopisto / Helsingfors universitet
+ Eläinlääketieteen lisensiaatin tutkinto / Veterinärmedicine licentiatexamen
+ Yliopisto
 
  1994 m. sausio 1 d.
 
- 28.
- Švedija /  Sverige
+ 27.
+ Švedija / Sverige
  Veterinärexamen
  Sveriges Lantbruksuniversitet
 
  1994 m. sausio 1 d.
 
- 29.
+ 28.
  Jungtinė Karalystė /  United Kingdom
- 1. Bachelor of Veterinary Science (BVSc) 2. Bachelor of Veterinary Science (BVSc) 3. Bachelor of Veterinary Medicine (BvetMB) 4. Bachelor of Veterinary Medicine and Surgery (BVM&S) 5. Bachelor of Veterinary Medicine and Surgery (BVM&S) 6. Bachelor of Veterinary Medicine (BvetMed)
- 1. University of Bristol   2. University of Liverpool   3. University of Cambridge   4. University of Edinburgh   5. University of Glasgow   6. University of London
+ 1. Bachelor of Veterinary Science (BVSc) (9 pastaba) 2. Bachelor of Veterinary Science (BVSc) (9 pastaba) 3. Bachelor of Veterinary Medicine (Vet MB) (9 pastaba) 4. Bachelor of Veterinary Medicine and Surgery (BVM&S) (9 pastaba) 5. Bachelor of Veterinary Medicine and Surgery (BVMS) (9 pastaba) 6. Bachelor of Veterinary Medicine (BvetMed) (9 pastaba) 7. Bachelor of Veterinary Medicine and Bachelor of Veterinary Surgery (B.V.M., B.V.S., B.V.S.)) (9 pastaba)
+ 1. University of Bristol   2. University of Liverpool   3. University of Cambridge   4. University of Edinburgh   5. University of Glasgow   6. University of London   7. University of Nottingham
 
- 1980 m. gruodžio  21 d.
+ 1980 m. gruodžio 21 d.
+
+Pastabos:
+1. Galioja iki 2006 m. lapkričio 22 d.
+2. Nuo 2006 m. lapkričio 23 d.
+3. Galioja iki 2008 m. balandžio 10 d.
+4. Nuo 2008 m. balandžio 11 d.
+5. Nuo 2011 m. sausio 10 d.
+6. Nuo 2011 m. spalio 1 d.
+7. Nuo 2012 m. spalio 1 d.
+8. Nuo 2012 m. gruodžio 31 d.
+9. Išduoti iki 2021 m. sausio 1 d.
+10. Nuo 2023–2024 m.
+11. Nuo 2018–2019 m.
+12. Nuo 2022 m. spalio 24 d.
 
 3.5. AKUŠERIS
 
 3.5.1. Akušerių studijų ar mokymo programa (I ir II rengimo tipai)
 
 Studijų ar mokymo programą, siekiant gauti akušerio formalios kvalifikacijos įrodymą, sudaro šios dvi dalys:
+
 A. Teorinis ir techninis rengimas
 
  a. Bendrieji dalykai
@@ -7291,7 +8013,7 @@ A. Teorinis ir techninis rengimas
 
  – Patologijos pagrindai
 
- – Bakteriologijos, virusologijos ir  parazitologijos pagrindai
+ – Bakteriologijos, virusologijos ir parazitologijos pagrindai
 
  – Biofizikos, biochemijos ir radiologijos pagrindai
 
@@ -7338,18 +8060,18 @@ A. Teorinis ir techninis rengimas
  – Psichologiniai ir socialiniai veiksniai
 
 B. Praktinis ir klinikinis rengimas
-
 Turi būti mokoma, atitinkamai prižiūrint:
-– Patarimai nėščioms moterims, įskaitant ne mažiau nei 100 nėščiųjų sveikatos patikrinimų.
-– Rūpinimasis ne mažiau nei 40 nėščių moterų ir jų priežiūra.
-– Studento dalyvavimas, priimant ne mažiau nei 40 gimdymų; jeigu tai neįmanoma dėl gimdančių moterų trūkumo, šis skaičius gali būti sumažintas iki 30, jeigu studentas vėliau padės priimti 20 gimdymų.
-– Aktyvi pagalba, dalyvaujant gimdymuose esant sėdmeninei pirmeigai. Jeigu tai neįmanoma, kadangi nebuvo gimdymų sėdmenine pirmeiga atvejų, galima imituojančios situacijos praktika.
+– Patarimai nėščioms moterims, įskaitant ne mažiau kaip 100 nėščiųjų sveikatos patikrinimų.
+– Rūpinimasis ne mažiau kaip 40 nėščių moterų ir jų priežiūra.
+– Studento dalyvavimas, priimant ne mažiau kaip 40 gimdymų; jeigu tai neįmanoma dėl gimdančių moterų trūkumo, šis skaičius gali būti sumažintas iki 30, jeigu studentas vėliau padės priimti 20 gimdymų.
+– Aktyvi pagalba, dalyvaujant gimdymuose esant sėdmeninei pirmeigai. Jeigu tai neįmanoma, kadangi nebuvo gimdymų sėdmenine pirmeiga, galima imituojamosios situacijos praktika.
 – Patirtis taikant epiziotomiją ir užsiuvant žaizdą. Teorinis instruktažas ir klinikinė praktika. Užsiuvimo praktiką sudaro žaizdos po epiziotomijos ir paprasto tarpvietės plyšimo užsiuvimas. Jeigu neabejotinai reikalinga, tai gali būti atliekama imituojant situaciją.
 – Rūpinimasis 40 moterų, esant rizikingam jų nėštumui, gimdymo metu arba po gimdymo ir jų priežiūra.
-– Rūpinimasis ne mažiau nei 100 moterų po gimdymo ir sveikų naujagimių bei jų priežiūra (įskaitant patikrinimus).
+– Rūpinimasis ne mažiau kaip 100 moterų po gimdymo ir sveikų naujagimių bei jų priežiūra (įskaitant patikrinimus).
 – Stebėjimas ir rūpinimasis naujagimiais, kuriems reikia specialaus dėmesio, įskaitant gimusius per anksti, per vėlai, per mažo svorio ir sergančius kūdikius.
 – Rūpinimasis moterimis esant patologiniams ginekologijos ir akušerijos atvejams.
 – Susipažinimas su medicinine priežiūra ir chirurgija. Teorinis instruktažas ir klinikinė praktika.
+
 Teorinis ir praktinis rengimas (rengimo programos A dalis) paskirstomas ir derinamas su klinikiniu rengimu (tos pačios programos B dalis) taip, kad būtų tinkamu būdu įgyjamos šiame priede išvardytos žinios ir patirtis.
 Klinikinis instruktažas atliekamas vadovaujantis kvalifikacijos kėlimo kursų neatsitraukiant nuo darbo forma ligoninių skyriuose ar kitose kompetentingų institucijų patvirtintose sveikatos apsaugos tarnybose. Dalį tokio rengimo sudaro studentų akušerių dalyvavimas padalinių veikloje, jeigu tokia veikla susijusi su jų rengimu. Jie mokomi su akušerių veikla susijusių pareigų.
 
@@ -7365,10 +8087,10 @@ Lentelė. Akušerių formalios kvalifikacijos įrodymų pavadinimai
  Atskaitos data
 
  1.
- Belgija / België /  Belgique / Belgien
- Diploma van vroedvrouw / Diplôme d'accoucheuse
+ Belgija / Belgique / België / Belgien
+ Diploma van vroedvrouw / Diplôme d'accoucheuse   Bachelier sage-femme  (10 pastaba)
  – De erkende opleidingsinstituten / Les établissements d'enseignement – De bevoegde Examencommissie van de Vlaamse Gemeenschap / Le Jury compétent d'enseignement de la Communauté française
- Vroedvrouw / Accoucheuse
+ Vroedvrouw /    Accoucheuse   Sage-femme  (10 pastaba)
  1983 m. sausio 23 d.
 
  2.
@@ -7379,116 +8101,116 @@ Lentelė. Akušerių formalios kvalifikacijos įrodymų pavadinimai
  2007 m. sausio 1 d.
 
  3.
- Čekijos Respublika /  Česká republika
- 1. Diplom o ukončení studia ve studijním programu ošetřovatelstvíve studijním oboru porodní asistentka (bakalář, Bc.) – Vysvědčení o státní závěrečné zkoušce 2. Diplom o ukončení studia ve studijním oboru diplomovaná porodní asistentka (diplomovaný specialista, DiS.) – Vysvědčení o absolutoriu
- 1. Vysoká škola zřízená nebo uznaná státem         2. Vyšší odborná škola zřízená nebo uznaná státem
- Porodní asistentka /  porodní asistent
+ Čekija / Česko
+ 1. Diplom o ukončení studia ve studijním programu ošetřovatelstvíve studijním oboru porodní asistentka (bakalář, Bc.) 2. Diplom o ukončení studia ve studijním programu porodní asistence ve studijním oboru porodní asistentka (bakalář, Bc.) 3. Diplom o ukončení studia ve studijním oboru diplomovaná porodní asistentka (diplomovaný specialista, DiS.)
+ 1. Vysoká škola zřízená nebo uznaná státem       2. Vyšší odborná škola zřízená nebo uznaná státem     3. Vyšší odborná škola zřízená nebo uznaná státem
+ Porodní asistentka
  2004 m. gegužės 1 d.
 
  4.
- Danija /  Danmark
- Bevis for bestået jordemoderek- samen
- Danmarks jordemoderskole
+ Danija / Danmark
+ Bevis for uddannelsen til professionsbachelor i jordemoderkundskab
+ Professionshøjskole
  Jordemoder
  1983 m. sausio 23 d.
 
  5.
  Vokietija /  Deutschland
  Zeugnis über die staatliche Prüfung für Hebammen und Entbindungspfleger
- Staatlicher Prüfungsausschuss
- – Hebamme   – Entbindungs- pfleger
+ Staatlicher  Prüfungsausschuss
+ – Hebamme   – Entbindungspfleger
  1983 m. sausio 23 d.
 
  6.
  Estija / Eesti
- Diplom ämmaemanda erialal
- 1. Tallinna Meditsiinikool   2. Tartu Meditsiinikool
- – Ämmaemand
+ Diplom ämmaemanda erialal     Ämmaemanda diplom
+ – Tallinna Meditsiinikool   – Tartu Meditsiinikool   – Tallinna Tervishoiu Kõrgkool – Tartu Tervishoiu Kõrgkool
+ Ämmaemand
  2004 m. gegužės 1 d.
 
  7.
  Graikija /  Ελλάς
- 1. Πτυχίο Τµήµατος Μαιευτικής Τεχνολογικών Εκπαιδευτικών Ιδρυµάτων (Τ.Ε.Ι.) 2. Πτυχίο του Τµήµατος Μαιών της Ανωτέρας Σχολής Στελεχών Υγείας  και Κοινων. Πρόνοιας (ΚΑΤΕΕ) 3. Πτυχίο Μαίας Ανωτέρας Σχολής Μαιών
- 1. Τεχνολογικά Εκπαιδευτικά Ιδρύµατα (Τ.Ε.Ι.) 2. ΚΑΤΕΕ Υπουργείου Εθνικής  Παιδείας και Θρησκευµάτων 3. Υπουργείο Υγείας και Πρόνοιας
- – Μαία   – Μαιευτής
+ 1. Πτυχίο Τµήµατος Μαιευτικής Τεχνολογικών Εκπαιδευτικών Ιδρυµάτων (Τ.Ε.Ι.)   2. Πτυχίο του Τµήµατος Μαιών της Ανωτέρας Σχολής Στελεχών Υγείας  και Κοινων. Πρόνοιας (ΚΑΤΕΕ)   3. Πτυχίο Μαίας Ανωτέρας Σχολής Μαιών
+ 1. Τεχνολογικά Εκπαιδευτικά Ιδρύµατα (Τ.Ε.Ι.)     2. ΚΑΤΕΕ Υπουργείου Εθνικής  Παιδείας και Θρησκευµάτων         3. Υπουργείο Υγείας και Πρόνοιας
+ – Μαία         – Μαιευτής
  1983 m. sausio 23 d.
 
  8.
  Ispanija /  España
- – Título de Matrona   – Título de Asistente obstétrico (matrona)   – Título de Enfermería obstétrica- ginecológica
- Ministerio de Educación y Cultura
+ – Título de Matrona   – Título de asistente obstétrico (matrona)   – Título de Enfermería obstétrica- ginecológica
+ – Ministerio    competente en el ámbito de la Educación/Universidades – Ministerio competente en el ámbito de la Sanidad (11pastaba)
  – Matrona   – Asistente obstétrico
  1986 m. sausio 1 d.
 
  9.
  Prancūzija /  France
- Diplôme de sage-femme
- L'État
+ Diplôme de d’Etat sage-femme
+ L'État   Université
  Sage-femme
  1983 m. sausio 23 d.
 
  10.
  Kroatija /  Hrvatska
- Svjedodžba „prvostupnik (baccalaureus) primaljstva /  sveučilišna prvostupnica (baccalaurea) primaljstva“
+ Svjedodžba „prvostupnik (baccalaureus) primaljstva / sveučilišna prvostupnica (baccalaurea) primaljstva“
  – Medicinski fakulteti Sveučilišta u Republici Hrvatskoj – Sveučilišta u Republici Hrvatskoj – Veleučilišta i visoke škole u Republici Hrvatskoj
- Prvostupnik (baccalaureus) primaljstva /  prvostupnica (baccalaurea) primaljstva
+ Prvostupnik (baccalaureus) Primaljstva /  Prvostupnica (baccalaurea) primaljstva
  2013 m. liepos 1 d.
 
  11.
  Airija / Ireland
- Certificate in Midwifery
- An Board Altranais
- Midwife
+ 1. Certificate in Midwifery  (1 pastaba)               2. B.Sc. in Midwifery approved by the NMBI (2 pastaba)   3. Higher / Post-graduate Diploma in Midwifery approved by the NMBI (2 pastaba)
+ 1. An Bórd Altranais (The Nursing Board) [up to 1.10.2012]; Bórd Altranais agus Cnáimhseachais na hEireann (The Nursing and Midwifery Board of Ireland, NMBI) [from 2.10.2012]. 2. A third-level Institution delivering a Midwifery education programme approved by the NMBI 3. Third-level Institution delivering Higher / Post- graduate Diploma in Midwifery approved by the NMBI
+ Registred Midwife (RM)
  1983 m. sausio 23 d.
 
  12.
  Italija / Italia
- Diploma d'ostetrica
- Scuole riconosciute dallo Stato
- Ostetrica
+ 1. Diploma d'ostetrica  (4 pastaba) 2. Laurea in ostetricia (5 pastaba)
+ 1. Scuole riconosciute dallo Stato  (4 pastaba) 2. Università (5 pastaba)
+ Ostetrica (4 pastaba)
  1983 m. sausio 23 d.
 
  13.
- Kipras /  Κύπρος
- ∆ίπλωµα στο µεταβασικό πρόγραµµα Μαιευτικής
- Νοσηλευτική Σχολή
+ Kipras / Κύπρος
+ 1. ∆ίπλωµα στο µεταβασικό πρόγραµµα Μαιευτικής 2. Μεταπτυχιακο Μαιευτικησ (9 pastaba)
+ – Νοσηλευτική Σχολή – Τεχνολογίκο Πανεπισ­ τήμιο Κύπρου (9 pastaba)
  Εγγεγραµµένη Μαία
  2004 m. gegužės 1 d.
 
  14.
  Latvija
- Diploms par vecmātes kvalifikācijas iegūšanu
- Māsu skolas
+ Diploms par vecmātes kvalifikācijas iegūšanu   Profesionālā bakalaura diploms par galvenās vecmātes kvalifikācijas iegūšanu  (12 pastaba)
+ Māsu skolas Universitātes tipa augstskola Universitātes (12 pastaba)
    Vecmāte
  2004 m. gegužės 1 d.
 
  15.
  Lietuva
- 1. Aukštojo mokslo diplomas, nurodantis suteiktą bendrosios praktikos slaugytojo profesinę kalifikaciją, ir profesinės kvalifikacijos pažymėjimas, nurodantis suteiktą akušerio profesinę kvalifikaciją  – Pažymėjimas, liudijantis profesinę praktiką akušerijoje
+ 1.   Aukštojo mokslo diplomas, nurodantis suteiktą bendrosios praktikos slaugytojo profesinę kvalifikaciją, ir profesinės kvalifikacijos pažymėjimas, nurodantis suteiktą akušerio profesinę kvalifikaciją    – Pažymėjimas, liudijantis akušerio profesinę praktiką
  1. Universitetas
  Akušeris
  2004 m. gegužės 1 d.
 
- 2. Aukštojo mokslo diplomas (neuniversitetinės studijos), nurodantis suteiktą bendrosios praktikos slaugytojo profesinę kvalifikaciją, ir profesinės kvalifikacijos pažymėjimas, nurodantis suteiktą akušerio profesinę kvalifikaciją – Pažymėjimas, liudijantis profesinę praktiką akušerijoje   3. Aukštojo mokslo diplomas (neuniversitetinės studijos), nurodantis suteiktą akušerio  profesinę kvalifikaciją
- 2. Kolegija                       3. Kolegija
+ 2. Aukštojo mokslo diplomas (neuniversitetinės studijos), nurodantis suteiktą bendrosios praktikos slaugytojo profesinę kvalifikaciją, ir profesinės kvalifikacijos pažymėjimas, nurodantis suteiktą akušerio profesinę kvalifikaciją   – Pažymėjimas, liudijantis akušerio profesinę praktiką  3. Aukštojo mokslo diplomas (neuniversitetinės studijos), nurodantis suteiktą akušerio  profesinę kvalifikaciją 4. Bakalauro diplomas (slaugos bakalauro kvalifikacinis laipsnis ir bendrosios praktikos slaugytojo profesinė  kvalifikacija) ir profesinės kvalifikacijos pažymėjimas (akušerio profesinė kvalifikacija) 5. Profesinio bakalauro diplomas (slaugos profesinio bakalauro kvalifikacinis laipsnis ir bendrosios praktikos slaugytojo profesinė kvalifikacija) ir profesinės kvalifikacijos pažymėjimas (akušerio profesinė kvalifikacija) 6. Profesinio bakalauro diplomas (akušerijos profesinio bakalauro kvalifikacinis laipsnis ir akušerio profesinė kvalifikacija)
+ 2. Kolegija                   3. Kolegija         4. Universitetas               5. Kolegija                 6. Kolegija
 
  16.
  Liuksemburgas /  Luxembourg
- Diplôme de sage-femme
- Ministère de l'éducation nationale, de la formation professionnelle et des sports
+ Diplôme de sage-femme  (6 pastaba)   Brevet de Technicien  Supé­ rieur - Spécialité: Sage-femme (7 pastaba)
+ Ministère de l'éducation nationale, de la formation professionnelle et des sports Lycée Technique pour Professions de Santé
  Sage-femme
-   1983 m. sausio 23 d.
+ 1983 m. sausio 23 d.
 
  17.
  Vengrija /  Magyarország
- Szülésznő bizonyítvány
- Iskola / főiskola
+ 1. Szülésznő bizonyítvány 2. Szülésznő oklevél
+ 1. Iskola / főiskola 2. Felsőoktatási intézmény
  Szülésznő
  2004 m. gegužės 1 d.
 
  18.
  Malta
- Lawrja jew diploma fl- istudji tal-Qwiebel
+ Lawrja jew diploma fl-Istudji tal-Qwiebel
  Universita´ ta' Malta
  Qabla
  2004 m. gegužės 1 d.
@@ -7502,30 +8224,30 @@ Lentelė. Akušerių formalios kvalifikacijos įrodymų pavadinimai
 
  20.
  Austrija /  Österreich
- Hebammen-Diplom
- – Hebammenakademie   – Bundeshebammen-lehranstalt
+ 1. Hebammen-Diplom   2. Diplom über den Abschluss des Fachhochschul-Bachelorstudiengangs „Hebamme“
+ 1. – Hebammenakademie   – Bundeshebam-menlehranstalt 2. Fachhochschulrat
  Hebamme
  1994 m. sausio 1 d.
 
  21.
  Lenkija /  Polska
- Dyplom ukończenia studiów wyższych na kierunku położnictwo z tytułem „magister położnictwa“
+ – Dyplomukończenia studiów wyższych na kierunku położnictwo z tytułem „magister położnictwa“ – Dyplom ukończenia studiów wyższych zawodowych na kierunku / specjalności położnictwo z tytułem „licencjat położnictwa“
  Instytucja prowadząca kształcenie na poziomie wyższym uznana przez właściwe władze (Aukštojo mokslo institucija pripažinta kompetentingos institucijos)
  Położna
  2004 m. gegužės 1 d.
 
  22.
  Portugalija /  Portugal
- 1. Diploma de enfermeiro especia- lista em enfermagem de saúde materna e obstétrica
+ 1. Diploma / Carta de Curso de especialização em enfermagem de saúde materna e obstétrica
  1. Ecolas de Enfermagem
  Enfermeiro especialista em enfermagem de saúde materna e obstétrica
  1986 m. sausio 1 d.
 
- 2. Diploma / carta de curso de estudos superiores especiali- zados em enfermagem de saúde materna e obstétrica
+ 2. Diploma / carta de curso de estudos superiores especializados em enfermagem de saúde materna e obstétrica
  2. Escolas Superiores de Enfermagem
 
- 3. Diploma (do curso de pós-licenciatura) de especialização em enfermagem de saúde materna e obstétrica
- 3. – Escolas Superiores de Enfermagem – Escolas Superiores de Saúde
+ 3. Diploma (do curso de pós-licenciatura) de especialização em enfermagem de saúde materna e obstétrica 4. Diploma do Curso de Mestrado em Enfermagem de Saúde Materna e Obstétrica
+ 3. – Escolas Superiores de Enfermagem – Escolas Superiores de Saúde     4. – Escolas Superiores de Enfermagem – Escolas Superiores de Saúde
 
  23.
  Rumunija /  România
@@ -7543,31 +8265,45 @@ Lentelė. Akušerių formalios kvalifikacijos įrodymų pavadinimai
 
  25.
  Slovakija /  Slovensko
- 1. Vysokoškolský diplom o udelení akademického titulu „bakalár z pôrodnej asistencie“ („Bc.“) 2. Absolventský diplom v študijnom odbore diplomovaná  pôrodná asistentka
- 1. Vysoká škola         2. Stredná zdravotnícka škola
+ 1. DIPLOM pôrodná asistencia „bakalár“ („Bc.“) 2. DIPLOM diplomovaná pôrodná asistentka
+ 1. Vysoká škola / Univerzita     2. Stredná zdravotnícka škola
  Pôrodná asistentka
  2004 m. gegužės 1 d.
 
- 24.
- Suomija /  Suomi / Finland
- 1. Kätilön tutkinto /  barnmorskeexamen 2. Sosiaali- ja terveysalan ammatti- korkeakoulututkinto, kätilö (AMK) / Yrkeshögs-koleexamen inom hälsovård och det sociala området, barnmorska (YH)
- 1. Terveydenhuoltoop-pilaitokset /  hälsovårdsläroanstalter 2. Ammattikorkeakoulut /  Yrkeshögskolor
+ 26.
+ Suomija / Suomi / Finland
+ 1. Kätilön tutkinto /  Barnmorskeexamen 2. Sosiaali- ja terveysalan ammattikorkeakoulututkinto, kätilö (AMK) / Yrkeshögs-koleexamen inom hälsovård och det sociala området, barnmorska (YH)
+ 1. Terveydenhuoltoop-pilaitokset /  Hälsovårdsläroanstalter 2. Ammattikorkeakoulut /  Yrkeshögskolor
  Kätilö / Barnmorska
  1994 m. sausio 1 d.
 
- 25.
- Švedija /  Sverige
+ 27.
+ Švedija / Sverige
  Barnmorskeexamen
  Universitet eller högskola
  Barnmorska
  1994 m. sausio 1 d.
 
- 26.
+ 28.
  Jungtinė Karalystė /  United Kingdom
- Statement of registration as a Mid-wife on part 10 of the register kept by the United Kingdom Central Council for Nursing, Midwifery and Health visiting
- Various
- Midwife
+ A qualification approved by the Nursing and Midwifery Council or its predecessor bodies as attesting to the completion of training as required for midwives by Article 40 and the standard of proficiency as required for registration as a Regis­ tered Midwife in its register (3 pastaba ) (8 pastaba)
+ Education institution approved by the Nursing and Midwifery Council or its predecessor bodies
+ Registered Midwife
  1983 m. sausio 23 d.
+
+Pastabos:
+1. Šį formalios kvalifikacijos įrodymą įgijusio asmens kvalifikacija pripažįstama vadovaujantis automatinio profesinės kvalifikacijos pripažinimo principu, jei formalios kvalifikacijos įrodymas išduotas valstybių narių piliečiams, įgijusiems kvalifikaciją Airijoje.
+2. Ši informacija apie formalios kvalifikacijos įrodymą buvo įtraukta siekiant užtikrinti, kad Airijoje studijas baigusių asmenų kvalifikacija būtų pripažįstama vadovaujantis automatinio profesinės kvalifikacijos pripažinimo principu netaikant faktinės registracijos Airijoje reikalavimo, nes tokia registracija nėra kvalifikacijos įgijimo proceso dalis.
+3. Ši informacija apie formalios kvalifikacijos įrodymą buvo įtraukta siekiant užtikrinti, kad Jungtinėje Karalystėje studijas baigusių asmenų kvalifikacija būtų pripažįstama vadovaujantis automatinio profesinės kvalifikacijos pripažinimo principu netaikant faktinės registracijos reikalavimo, nes tokia registracija nėra kvalifikacijos įgijimo proceso dalis.
+4. Galioja iki 2001 m.
+5. Nuo 2001–2002 m.
+6. Iki 2012 m. rugsėjo 14 d.
+7. Nuo 2012 m. rugsėjo 15 d.
+8. Išduoti iki 2021 m. sausio 1 d.
+9. Nuo 2016 m. rugsėjo 1 d.
+10. Nuo 2016 m. rugsėjo 14 d.
+11. Nuo 2022 m. sausio 1 d.
+12. Nuo 2008 m. rugsėjo 1 d.
 
 3.6. VAISTININKAS
 
@@ -7580,13 +8316,23 @@ Lentelė. Akušerių formalios kvalifikacijos įrodymų pavadinimai
 – Analitinė chemija
 – Farmacinė chemija, įskaitant vaistinių preparatų analizę
 – Bendroji ir taikomoji biochemija (medicininė)
-– Anatomija ir fiziologija; medicinos terminologija
+– Anatomija, fiziologija, patologija ir patofiziologija; medicinos terminologija
 – Mikrobiologija
 – Farmakologija ir farmakoterapija
 – Vaistų technologija
+– Biologinių vaistų technologija
 – Toksikologija
 – Farmakognozija
+– Genetika ir farmakogenomika
+– Imunologija
+– Klinikinė farmacija
+– Farmacinė rūpyba
+– Socialinė farmacija
+– Visuomenės sveikata, įskaitant epidemiologiją
+– Farmacijos praktika
+– Farmakoekonomika
 – Teisės aktai ir, jeigu reikia, profesinė etika
+
 Kiekvieno dėstomojo dalyko teorinio ir praktinio rengimo santykis yra toks, kad būtų skiriama pakankamai dėmesio teorijai, siekiant išlaikyti universitetinio mokymo lygį.
 
 3.6.2. Vaistininkų formalios kvalifikacijos įrodymai
@@ -7601,30 +8347,30 @@ Lentelė. Vaistininkų formalios kvalifikacijos įrodymų pavadinimai
  Atskaitos data
 
  1.
- Belgija /  België / Belgique / Belgien
- Diploma van apotheker / Diplôme de pharmacien
- – De universiteiten / Les universités   – De bevoegde Examencommissie van de Vlaamse Gemeenschap / Le Jury compétent d'enseignement de la Communauté française
+ Belgija / België / Belgique / Belgien
+   Diploma van apotheker / Diplôme de pharmacien   Master en sciences pharmaceutiques (8 pastaba)
+   – De universiteiten / Les universities   – De bevoegde Examencommissie van de Vlaamse Gemeenschap / Le Jury compétent  d’enseignement de la Communauté française
 
  1987 m. spalio 1 d.
 
  2.
  Bulgarija /  България
  Диплома за висше образование на образователно-квалификационна степен „Магистър“ по „Фармация“ с професионална квалификация „Магистър-фармацевт“
- Фармацевтичен факултет към Медицински университет
+ Университет
 
  2007 m. sausio 1 d.
 
  3.
- Čekijos Respublika /  Česká republika
- Diplom o ukončení studia ve studijním programu farmacine (magistr, Mgr.)
+ Čekija / Česko
+ Diplom o ukončení studia ve studijním programu farmacie (magistr, Mgr.)
  Farmaceutická fakulta univerzity v České republice
- Vysvědčení o státní závěrečné zkoušce
+
  2004 m. gegužės 1 d.
 
  4.
  Danija / Danmark
- Bevis for bestået farmaceutisk kandidateksamen
- Danmarks Farmaceutiske Højskole
+ Bevis for kandidatuddannelsen i farmaci (cand.pharm.)   Bevis for kandidatuddannelsen i farmaci (cand.pharm.)
+ Det Farmaceutiske Fakultet, Københavns Universitet   Syddansk Universitet
 
  1987 m. spalio 1 d.
 
@@ -7637,43 +8383,44 @@ Lentelė. Vaistininkų formalios kvalifikacijos įrodymų pavadinimai
 
  6.
  Estija / Eesti
- Diplom proviisori õppekava läbi- misest
+ Diplom proviisori õppekava läbimisest   Farmaatsiamagister Master of Science in Pharmacy (MSc)
  Tartu Ülikool
 
  2004 m. gegužės 1 d.
 
  7.
  Graikija / Ελλάς
- Άδεια             άσκησης φαρµακευτικού επαγγέλµατος
- Νοµαρχιακή Αυτοδιοίκηση
+ Άδεια άσκησης φαρμακευτικού επαγγέλματος
+ – Περιφέρεια – Νομαρχιακή Αυτοδιοίκηση
 
  1987 m. spalio 1 d.
 
  8.
  Ispanija / España
- Título de Licenciado en Farmacia
- – Ministerio de Educación y Cultura   – El rector de una Universidad
+ Título de Licenciado en Farmacia   Título de Graduado/a en Farmacia
+ – Ministerio de Educación y Cultura – El rector de una universidad – El rector de una Universidad
 
- 1987 m. spalio 1 d.
+ 1987 m. spalio 1 d.   1986 m. sausio 1 d.
 
  9.
- Prancūzija /  France
+ Prancūzija / France
  – Diplôme d'État de pharmacien – Diplôme d'État de docteur en pharmacie
  Universités
 
  1987 m. spalio 1 d.
 
  10.
- Kroatija /  Hrvatska
- Diploma „magistar farmacije/magistra farmacije“
+ Kroatija / Hrvatska
+ Diploma „magistar farmacije/magistra farmacije ’
  – Farmaceutsko-biokemijski fakultet Sveučilišta u Zagrebu – Medicinski fakultet Sveučilišta u Splitu  – Kemijsko-tehnološki fakultet Sveučilišta u Splitu
 
  2013 m. liepos 1 d.
 
  11.
  Airija / Ireland
- Certificate of Registered Pharmaceutical Chemist
-
+ 1. Certificate of Registered Pharmaceutical Chemist (1 pastaba) Certificate of Registration as a Pharmacist (1 pastaba) 2. A degree in Pharmacy recognised by the Pharmaceutical Society of Ireland (2 pastaba)
+ 1. Cumann Cógaiseoirí na hEireann (Pharmaceutical Society of Ireland) 2. Universities delivering degrees in pharmacy recognised by the Pharmaceutical Society of Ireland
+ 2. Notification from the Pharmaceutical Society of Ireland that the person named therein is the holder of a qualification appropriate for practicing as a pharmacist
  1987 m. spalio 1 d.
 
  12.
@@ -7685,21 +8432,21 @@ Lentelė. Vaistininkų formalios kvalifikacijos įrodymų pavadinimai
 
  13.
  Kipras / Κύπρος
- Πιστοποιητικό Εγγραφής Φαρµακοποιού
- Συµβούλιο Φαρµακευτικής
-
+ Πτυχίο Φαρμακευτικής
+ Πανεπιστήμιο Fredck   Πανεπιστήμιο Λευκωσίας   Ευρωπαϊκό Πανεπιστήμιο Κύπρου
+ Βεβαίωση Επιτυχίας στις εξετάσεις για την Εγγραφή Φαρμακοποιού
  2004 m. gegužės 1 d.
 
  14.
  Latvija
- Farmaceita diploms
- Universitātes tipa augstskola
+ Farmaceita diploms   Veselības zinātņu maģistra grāds farmācijā
+ Universitātes tipa augstskola   Universitāte
 
  2004 m. gegužės 1 d.
 
  15.
  Lietuva
- Aukštojo mokslo diplomas, nurodantis suteiktą vaistininko profesinę kvalifikaciją
+ 1. Aukštojo mokslo diplomas, nurodantis suteiktą vaistininko profesinę kvalifikaciją 2. Magistro diplomas (farmacijos magistro kvalifikacinis laipsnis ir vaistininko profesinė kvalifikacija)
  Universitetas
 
  2004 m. gegužės 1 d.
@@ -7707,14 +8454,14 @@ Lentelė. Vaistininkų formalios kvalifikacijos įrodymų pavadinimai
  16.
  Liuksemburgas /  Luxembourg
  Diplôme d'État de pharmacien
- Jury d'examen d'État, visa du ministre de l'éducation nationale
+ Jury d'examen d'État,+ visa du ministre de l'éducation nationale
 
  1987 m. spalio 1 d.
 
  17.
  Vengrija /  Magyarország
- Okleveles gyógyszerész oklevél (magister pharmaciae, röv: mag. Pharm)
- EG Egyetem
+ Okleveles gyógyszerész oklevél (magister pharmaciae, abbrev: mag. Pharm)
+ Egyetem
 
  2004 m. gegužės 1 d.
 
@@ -7727,7 +8474,7 @@ Lentelė. Vaistininkų formalios kvalifikacijos įrodymų pavadinimai
 
  19.
  Nyderlandai /  Nederland
- Getuigschrift van met goed gevolg afgelegd apothekersexamen
+ Getuigschrift van met goed gevolg afgelegd apothekersexamen   Master of Science Farmacie (6 pastaba)
  Faculteit Farmacie
 
  1987 m. spalio 1 d.
@@ -7735,28 +8482,28 @@ Lentelė. Vaistininkų formalios kvalifikacijos įrodymų pavadinimai
  20.
  Austrija /  Österreich
  Staatliches Apothekerdiplom
- Bundesministerium für Arbeit, Gesundheit und Soziales
+ Österreichische Apothekerkammer
 
  1994 m. spalio 1 d.
 
  21.
  Lenkija / Polska
- Dyplom ukończenia studiów wyższych na kierunku farmacja z tytułem magistra
- 1. Akademia Medyczna   2. Uniwersytet Medyczny   3. Collegium Medicum Uniwersytetu Jagiellońskiego
+ Dyplom ukończenia studiów wyższych na kierunku farmacja z tytułem „magister farmacji“
+ Szkoły wyższe
 
  2004 m. gegužės 1 d.
 
  22.
  Portugalija /  Portugal
- Carta de cursode licenciatura em Ciências Farmacêuticas
- Universidades
+ 1. Licenciatura em Farmácia 2. Carta de cursode licenciatura em Ciências Farmacêuticas 3. Mestrado Integrado em Ciências Farmacêuticas
+ Instituição de Ensino Superior Universitário
 
  1987 m. spalio 1 d.
 
  23.
  Rumunija /  România
- Diplomă de licenţă de farmacist
- Universităţi
+ Diplomă de licenţă de farmacist   Diploma de licență și master (5 pastaba)
+ Universităţi Ministerul Educației Nationale
 
  2007 m. sausio 1 d.
 
@@ -7769,30 +8516,41 @@ Lentelė. Vaistininkų formalios kvalifikacijos įrodymų pavadinimai
 
  25.
  Slovakija /  Slovensko
- Vysokoškolský diplom o udelení akademického titulu „magister farmácie“ („Mgr.“)
- Vysoká škola
+ DIPLOM farmácia magister („Mgr.“)
+ Univerzita
 
  2004 m. gegužės 1 d.
 
  26.
  Suomija /  Suomi / Finland
- Proviisorin tutkinto / Provisore- xamen
- – Helsingin yliopisto /  Helsingfors universitet   – Kuopion yliopisto
+ Proviisorin tutkinto / Provisorexamen
+ Yliopisto
 
  1994 m. spalio 1 d.
 
  27.
  Švedija / Sverige
  Apotekarexamen
- Uppsala universitet
+ Universitet och högskolor
 
  1994 m. spalio 1 d.
 
  28.
- Jungtinė Karalystė /  United Kingdom
- Certificate of Registered Pharmaceutical Chemist
-
+ Jungtinė Karalystė / United Kingdom
+ 1. Certificate of Registered Pharmacist  (3, 7 pastabos) 2. A degree in pharmacy approved by either the General Pharmaceutical Council (formerly Royal Pharmaceutical Society of Great Britain) or the Pharmaceutical Society of Northern Ireland  (4, 7 pastabos)
+ Universities delivering pharmacy degrees approved by the General Pharmaceutical Council (formerly Royal Pharmaceutical Society of Great Britain) or the Pharmaceutical Society of Northern Ireland
+ Notification from the General Pharmaceutical Council or Pharmaceutical Society of Northern Ireland confirming successful completion of the approved pharmacy degree, 12 months practical training and a pass of the registration assessment.
  1987 m. spalio 1 d.
+
+Pastabos:
+1. Šį formalios kvalifikacijos įrodymą įgijusio asmens kvalifikacija pripažįstama vadovaujantis automatinio profesinės kvalifikacijos pripažinimo principu, jei formalios kvalifikacijos įrodymas išduotas valstybių narių piliečiams, įgijusiems kvalifikaciją Airijoje.
+2. Ši informacija apie formalios kvalifikacijos įrodymą buvo įtraukta siekiant užtikrinti, kad Airijoje studijas baigusių asmenų kvalifikacija būtų pripažįstama vadovaujantis automatinio profesinės kvalifikacijos pripažinimo principu netaikant faktinės registracijos Airijoje reikalavimo. Tokiais atvejais kartu su formalios kvalifikacijos įrodymu išduotas pažymėjimas patvirtina visų su kvalifikacijos įgijimu siejamų reikalavimų įvykdymą.
+3. Šį formalios kvalifikacijos įrodymą įgijusio asmens kvalifikacija pripažįstama vadovaujantis automatinio profesinės kvalifikacijos pripažinimo principu, jei formalios kvalifikacijos įrodymas išduotas valstybių narių piliečiams, įgijusiems kvalifikaciją Jungtinėje Karalystėje.
+4. Ši informacija apie formalios kvalifikacijos įrodymą buvo įtraukta siekiant užtikrinti, kad Jungtinėje Karalystėje studijas baigusių asmenų kvalifikacija būtų pripažįstama vadovaujantis automatinio profesinės kvalifikacijos pripažinimo principu netaikant faktinės registracijos reikalavimo. Tokiais atvejais kartu su formalios kvalifikacijos įrodymu išduotas pažymėjimas patvirtina visų su kvalifikacijos įgijimu siejamų reikalavimų įvykdymą.
+5. Nuo 2011 m. sausio 10 d.
+6. Nuo 2002 m. rugsėjo 1 d.
+7. Išduoti iki 2021 m. sausio 1 d.
+8. Nuo 2023–2024 m.
 
 3.7. ARCHITEKTAS
 
@@ -7808,115 +8566,236 @@ Lentelė. Architektų formalios kvalifikacijos įrodymų pavadinimai
  Atskaitos akademiniai metai
 
  1.
- Belgija België /  Belgique / Belgien
- 1. Architect / Architecte   2. Architect / Architecte   3. Architect   4. Architect / Architecte   5. Architect / Architecte   6. Burgelijke ingenieur-architect           1. Architecte / Architect   2. Architecte / Architect   3. Architect   4. Architecte / Architect   5. Architecte / Architect 6. Ingénieur-civil – architecte
- 1. Nationale hogescholen voor architectuur 2. Hogere-architectuur-instituten   3. Provinciaal Hoger Instituut voor Architectuur te Hasselt   4. Koninklijke Academies voor Schone Kunsten   5. Sint-Lucasscholen 6. Faculteiten Toegepaste Wetenschappen van de Universiteiten   6. „Faculté Polytechnique“ van Mons   1. Ecoles nationales supérieures d'architecture   2. Instituts supérieurs d'architecture   3. École provinciale supérieure d'architecture de Hasselt   4. Académies royales des Beaux-Arts   5. Écoles Saint-Luc   6. Facultés des sciences appliquées des universités   6. Faculté polytechnique de Mons
-
- 1988–1989 m.
+ Belgija Belgique / België /  Belgien
+ 1. Architect / Architecte                             2. Burgelijke ingenieur-architect / Ingénieur Civil Architecte         3. Burgerlijk Ingenieur- Architect (Ir. Arch.)         4. Master en architecture         5. Master en architecture, à finalité spécialisée                   6. Master en architecture, à finalité spécialisée (Art de bâtir et Urbanisme)   7. Master en architecture, à finalité spécialisée en art de bâtir   8. Master en architecture, à finalité spécialisée en urbanisme   9. Master en ingénieur civil architecte, à finalité spécialisée           10. Master Ingénieur Civil Architecte, à finalité spécialisée   11. Master en ingénieur civil architecte, à fina­ lité spécialisée / approfondie   12. Master of Science in Architectural Engineering
+ – Nationale hogescholen voor architectuur / Ecoles nationales supérieures d’architecture – Hogere architectuurinstituten / Instituts supérieurs d’architecture  (iki 2007–2008 m.) – Provinciaal Hoger Instituut voor Architectuur te Hasselt/ Ecole provinciale supérieure d’architecture de Hasselt – Koninklijke Academies voor Schone Kunsten/ Académies royales des Beaux-Arts – Sint-Lucasscholen / Ecoles Saint-Luc   – Faculteiten Toegepaste Wetenschappen van de Universiteiten / Facultés des sciences appliquées des universités (iki 2007–2008 m.) – Faculté Polytechnique“ van Mons (iki 2007–2008 m.)   – Katholieke Universiteit Leuven, faculteit inge­ nieurswetenschappen (iki 2007–2008 m.) – Vrije Universiteit Brussel, faculteit ingenieurswetenschappen   – Instituts Supérieurs d’architecture (iki 2009–2010 m.) – Université de Liège (nuo 2010–2011 m. iki 2011–2012 m.)   – Faculté d’architecture et d’urbanisme de l’Université de Mons (nuo 2010–2011 m. iki 2015–2016 m.) – Faculté d’Architecture, d’ingénierie architecturale, d’urbanisme de l’Université Catholique de Louvain (nuo 2010–2011 m.) – Faculté d’architecture La Cambre-Horta de l’Université Libre de Bruxelles (nuo 2010–2011 m.)   – Université de Liège         – Faculté d’architecture et d’urbanisme de l’Université de Mons     – Faculté d’architecture et d’urbanisme de l’Université de Mons     – Ecole Polytechnique de Louvain de l’Université Catholique de Louvain (iki 2009–2010 m.) – Faculté d’Architecture, d’ingénierie architecturale, d’urbanisme de l’Université Catholique de Louvain (nuo 2010–2011 m.)   – Faculté Polytechnique de Mons – Université de Mons, Faculté Polytechnique (nuo 2009–2010 m.)   – Faculté des Sciences appliquées de l’Université de Liège       – Vrije Universiteit Brussel (VUB) / Université Libre de Bruxelles (ULB)
+ Certificat de stage délivré par l’Ordre des Architectes / Stagege­ tuigschrift afgeleverd door de Orde van Architecten
+ 1988–1989 m.                                 2004–2005 m.        2008–2009 m.                               2012–2013 m.         2016–2017 m.       2016–2017 m.       2008–2009 m.               2008–2009 m.       2008–2009 m.         2021–2022 m.
 
  2.
- Danija /  Danmark
- Arkitekt cand. arch.
- – Kunstakademiets  Arkitektskole København;   – Arkitektskolen i Århus.
-
- 1988–1989 m.
+ Bulgarija / България
+ Магистър-Специалност aрхитектура                 Диплома на архитект
+ – Университет по архитектура, строителство и геодезия – София, Архитектурен факултет – Варненски свободен университет „Черноризец Храбър“, Варна, Архитектурен факултет – Висше строително училище „Любен Каравелов“, Архитектурен факултет   – Нов Български Университет
+ Свидетелство, издадено от компетентната Камара на архитектите, удостоверяващо изпълнението на предпоставките, необходими за регистрация като архитект с пълна проектантска правоспособност в регистъра на архитектите   Свидетелство, издадено от компетентната Камара на архитектите, удостоверяващо   изпълнението на предпоставките, необходими за регитрация като архитект с пълна   проектантска правоспособност в регистъра на архитектите
+ 2010–2011 m.     2007–2008 m.     2009–2010 m.       2016–2017 m.
 
  3.
- Vokietija / Deutschland
- Diplom-Ingenieur, Diplom-Ingenieur Univ.                 Diplom-Ingenieur, Diplom-Ingenieur FH
- – Universitäten (Architektur  / Hochbau); – Technische Hochschulen (Architektur / Hochbau); – Technische Universitäten (Architektur / Hochbau); – Universitäten-Gesamthochschulen (Architektur / Hochbau); – Hochschulen für bildende Künste; – Hochschulen für Künste;   – Fachhochschulen (Architektur / Hochbau) (Diese Diplome sind je nach Dauer der durch sie abgeschlossenen Ausbildung gemäß Artikel 47 Absatz 1 anzuerkennen); – Universitäten-Gesamthochschulen (Architektur / Hochbau) bei entsprechenden Fachhochschulstudien- gängen
-
- 1988–1989 m.
+ Čekija / Česko
+ Architektura a urbanismus       Inženýr architekt (Ing.Arch.)   Magistr umění v oboru architektura (MgA.)   Magistr umění v oboru Architektonická tvorba, MgA   Master of Architecture and Urbanism, Ing.arch.
+ – Fakulta architektury, České vysoké učení technické (ČVUT) v Praze – Vysoké učení technické v Brně, Fakulta architektury   – Technická univerzita v Liberci, Fakulta umění a architektury   – Vysoká škola umělecko­ průmyslová v Praze   – Akademie výtvarných umění v Praze       – Architectural Institute in Prague (ARCHIP)
+ Osvědčení o splnění kvalifikačních požadavků pro samostatný výkon profese architekta vydané Českou komorou architektů
+ 2007–2008 m.                     2007–2008 m.       2015–2016 m.
 
  4.
- Graikija /  Eλλάς
- ∆ίπλωµα αρχιτέκτονα – µηχανικού
- – Εθνικό Μετσόβιο Πολυτεχνείο (ΕΜΠ), τµήµα αρχιτεκτόνων – µηχανικών; – Αριστοτέλειο Πανεπιστήµο Θεσσαλονίκης (ΑΠΘ), τµήµα αρχιτεκτόνων – µηχανικών της  Πολυτεχνικής σχολής
- Βεβαίωση που χορηγεί το Τεχνικό Επιµελητήριο Ελλάδας (ΤΕΕ) και η οποία επιτρέπει την άσκηση δραστηριοτήτων στον τοµέα της αρχιτεκτονικής
+ Danija /  Danmark
+ Bevis for kandidatuddan­ nelsen i arkitektur (cand.arch.)
+ – Kunstakademiets Arkitektskole København – Arkitektskolen i Århus
+
  1988–1989 m.
 
  5.
- Ispanija /  España
- Título oficial de arquitecto
- Rectores de las universidades enume- radas a continuación: – Universidad Politécnica de Cataluña, Escuelas Técnicas Superiores de Arquitectura de Barcelona o del Vallès; – Universidad Politécnica de Madrid, Escuela Técnica Superior de Arquitectura de Madrid; – Universidad Politécnica de Las Palmas, Escuela Técnica Superior de Arquitectura de Las Palmas; – Universidad Politécnica de Valencia, Escuela Técnica Superior de Arquitectura de Valencia; – Universidad de Sevilla, Escuela Técnica Superior de Arquitectura de Sevilla; – Universidad de Valladolid, EscuelaTécnica Superior de Arquitectura de Valladolid; – Universidad de A Coruña, Escuela Técnica Superior de Arquitectura de La Coruña; – Universidad del País Vasco, Escuela Técnica Superior de Arquitectura de San Sebastián; – Universidad de Navarra, Escuela Técnica Superior de Arquitectura de Pamplona; – Universidad de Alcalá de Henares, Escuela Politécnica de Alcalá de Henares; – Universidad Alfonso X El Sabio, Centro Politécnico Superior de Villanueva de la Cañada;   – Universidad de Alicante, Escuela Politécnica Superior de Alicante;   – Universidad Europea de Madrid; – Universidad de Cataluña, Escuela Técnica Superior de Arquitectura de Barcelona; – Universidad Ramón Llull, Escuela Técnica Superior de Arquitectura de La Salle; – Universidad S.E.K. de Segovia, Centro de Estudios Integrados de Arquitectura de Segovia; – Universidad de Granada, Escuela Técnica Superior de Arquitectura de Granada
-
- 1988–1989 m.                                                           1999–2000 m.     1999–2000 m.     1997–1998 m.   1998–1999 m. 1999–2000 m.     1998–1999 m.     1999–2000 m.     1994–1995 m.
+ Vokietija / Deutschland
+ Diplom-Ingenieur,    Diplom-Ingenieur Univ.                 Diplom-Ingenieur, Diplom-Ingenieur FH           Master of Arts – M.A.                                                                                                                           Master of Arts (in Kombination mit einem Bachelorabschluss in Architektur)   Master of Engineering (in Kombination mit einem Bachelorabschluss in Engineering)   Bachelor of Arts - B.A.                     Bachelor of Sciences (B.Sc.)   Bachelor of Engineering (B.Eng.)     Master of Science                               Master of Science (M.Sc.) in Kombination mit dem Bachelor of Science (B.Sc.)
+ – Universitäten (Architektur / Hochbau)   – Technische Hochschulen (Architektur / Hochbau) – Technische Universitäten (Architektur / Hochbau) – Universitäten-Gesamthochschulen (Architektur / Hochbau) – Hochschulen für bildende Künste – Hochschulen für Künste   – Fachhochschulen (Architektur / Hochbau)  – Universitäten-Gesamthochschulen (Architektur / Hochbau) bei entsprechenden Fachhochschulstudien- gängen   – Hochschule Bremen – University of applied Sciences, Fakultät Architektur, Bau und Umwelt – School of Architecture Bremen – Fachhochschule Münster (University of Applied Sciences) – Muenster School of Architecture – Georg-Simon-Ohm- Hochschule Nürnberg Fakultät Architektur – Hochschule Anhalt (University of Applied Sciences) Fachbereich Architektur, Facility Management und Geoinformation – Hochschule Regensburg (University of Applied Sciences), Fakultät für Architektur – Technische Universität München, Fakultät für Architektur – Hochschule Lausitz, Studiengang Architektur, Fakultät für Bauen – „seit Juli 2013: Brandenburgische Technische Universität Cottbus-Senftenberg“ – Fachhochschule Lübeck, University of Applied Sciences, Fachbereich Bauwesen – Fachhochschule für Technik und Wirtschaft Dresden, Fakultät Bauingenieurwesen / Architektur – Fachhochschule Erfurt / University of Applied Sciences – Hochschule Augsburg / Augsburg University of Applied Sciences – Hochschule Koblenz, Fachbereich Bauwesen – Hochschule München / Fakultät für Architektur – Hochschule für Technik Stuttgart, Fakultät Architektur und Gestaltung – SRH Hochschule Heidelberg – Staatliche Akademie der Bildenden Künste Stuttgart, Fachbereich Architektur – Hochschule Konstanz Technik, Wirtschaft und Gestaltung (HTWG) – Jade Hochschule Fach­ bereich Archtektur – Fachhochschule Potsdam, Fachbereich Architektur und Städtebau – Hochschule Darmstadt – HAWK Hochschule für angewandte Wissenschaft und Kunst Hildesheim / Holzminden / Göttingen -Fakultät Bauen und Erhalten, Studiengang Architektur – Fachhochschule für Technik und Wirtschaft des Saarlandes – Alanus Hochschule für Kunst und Gesellschaft – Hochschule Karlsruhe Technik und Wirtschaft   Hochschule Trier Fachbereich Gestaltung – Fachrichtung Architektur       Technische Hochschule Mittelhessen (University of Applied Sciences) Fachbe­ reich Bauwesen     – Hochschule Anhalt (University of Applied Sciences) Fachbereich Architektur, Facility Management und Geoinformation – Technische Universität München, Fakultät für Architektur – Alanus Hochschule für Kunst und Gesellschaft, Bonn – Hochschule Konstanz Technik, Wirtschaft und Gestaltung (HTWG)   Hochschule Bochum, Fachbereich Architektur   – Universität Stuttgart, Fakultät 1: Architektur und Stadtplanung – Hochschule Mainz   Technische Universität Braunschweig, Fakultät Architektur, Bauingenieurwesen und Umweltwissenschaften – Leibniz Universität Hannover, Fakultät für Architektur und Landschaft – Fachhochschule Aachen, Fachbereich Architektur – Universität Stuttgart, Architektur und Stadtplanung – Hochschule Biberach, Fakultät Architektur und Energie-Ingenieurwesen, Studiengang Architektur   – Bauhaus-Universität Weimar – Bauhaus-Universität Weimar, Fakultät Architektur – Bauhaus-Universität Weimar, Fakultät Architektur und Urbanistik – Brandenburgische Technische Universität Cottbus-Senftenberg, Fakultät 6: Architektur, Bauingenieurwesen und Stadtplanung
+ Bescheinigung einer zuständigen Architektenkammer über die Erfüllung der Qualifi­ kationsvoraussetzungen im Hinblick auf eine Eintragung in die Architektenliste
+ 1988–1989 m.                                   2003–2004 m.       2000–2001 m.     2005–2006 m.    2010–2011 m.       2007–2008 m.     2009–2010 m.   2009–2010 m.         2004–2005 m.     2005–2006 m.      2006–2007 m.   2005–2006 m.   2004–2005 m.   2005–2006 m.    2005–2006 m.   2013–2014 m. 2006–2007 m.     2014–2015 m.   2016–2017 m.   2016–2017 m.   2012 m.  2003 m.         2008 m.   2016 m.   2016–2017 m.     2007–2008 m.         2010–2011 m.          2010–2011 m.       2009–2010 m.   2007–2008 m.   2014–2015 m.     2003–2004 m.     2009–2010 m.   2018–2019 m.   2007–2008 m.       2011–2012 m.     2018–2019 m.   2013–2014 m.   2003–2004 m.          2005–2006 m 2008–2009 m.     2013–2014 m. 2020–2021 m.
 
  6.
- Prancūzija /  France
- 1. Diplôme d'architecte DPLG, y compris dans le cadre de la formation professionnelle continue et de la promotion sociale 2. Diplôme d'architecte ESA   3. Diplôme d'architecte ENSAIS
- 1. Le ministre chargé de l'architecture           2. École spéciale d'architecture de Paris     3. École nationale supérieure des arts et industries de Strasbourg, section architecture
+ Estija / Eesti
+ Arhitektuurimagister
+ Eesti Kunstiakadeemia
 
- 1988–1989 m.
+ 2006–2007 m.
 
  7.
- Kroatija /  Hrvatska
+ Graikija /  Eλλάς
+ Δίπλωμα Αρχιτέκτονα - Μηχανικού
+ – Εθνικό Μετσόβιο Πολυτεχνείο (ΕΜΠ), τµήµα αρχιτεκτόνων – µηχανικών       – Αριστοτέλειο Πανεπιστήµο Θεσσαλονίκης (ΑΠΘ), τµήµα αρχιτεκτόνων – µηχανικών της  Πολυτεχνικής σχολής – Πανεπιστήμιο Πατρών, τμήμα αρχιτεκτόνων - μηχανικών της Πολυ­ τεχνικής σχολής – Πανεπιστήμιο Θεσσαλίας, Πολυτεχνική Σχολή, Τμήμα Αρχιτεκτόνων Μηχανικών – Δημοκρίτειο Πανεπισ­ τήμιο Θράκης, Πολυ­ τεχνική Σχολή, Τμήμα Αρχιτεκτόνων Μηχανικών – Πολυτεχνείο Κρήτης, Σχολή Αρχιτεκτόνων Μηχανικών
+ Βεβαίωση που χορηγεί το Τεχνικό Επιµελητήριο Ελλάδας (ΤΕΕ) και η οποία επιτρέπει την άσκηση δραστηριοτήτων στον τομέα της αρχιτεκτονικής
+ 1988–1989 m.                   2003–2004 m.     1999–2000 m.     1999–2000 m.     2004–2005 m.
 
  8.
- Airija /  Ireland
- 1. Degree of Bachelor of Architecture (B.Arch. NUI)   2. Degree of Bachelor of Architecture (B.Arch.)  (Previously, until 2002 – Degree standard diploma in  architecture (Dip. Arch.)   3. Certificate of associateship (ARIAI)   4. Certificate of Membership (MRIAI)
- 1. National University of Ireland to architecture graduates of University College Dublin   2. Dublin Institute of Technology, Bolton Street, Dublin (College of Technology, Bolton Street, Dublin)         3. Royal Institute of Architects of Ireland     4. Royal Institute of Architects of Ireland
+ Ispanija /  España
+ Título oficial de arquitecto                                                                                                                                       Título de Graduado/a en Arquitectura                                                                                       Graduado en fundamentos de la arquitectura + Máster en Arquitectura                                           Graduado en Estudios de Arquitectura + Máster Universitario en Arquitectura Graduado o Graduada en Estudios deArquitectura + Máster Universitario en Arquitectura
+ Rectores de las universidades enume- radas a continuación: – Universidad politécnica de Cataluña, sscuelas écnicas superiores de rquitectura de Barcelona o del Vallès – Universidad politécnica de Madrid, escuela técnica Superior de arquitectura de Madrid – Escuela de Arquitectura de la Universidad de Las Palmas de Gran Canaria – Universidad politécnica de Valencia, escuela técnica superior de arquitectura de Valencia – Universidad de Sevilla, escuela técnica superior de Arquitectura de Sevilla – Universidad de Valladolid, escuela técnica superior de arquitectura de Valladolid – Universidad de Santiago de Compostela, escuela técnica superior de arquitectura de La Coruña – Universidad de País Vasco, escuela técnica superior de arquitectura de San Sebastián – Universidad de Navarra, escuela técnica superior de arquitectura de Pamplona – Universidad de A Coruña,  – Universidad de Granada, Escuela Técnica Superior de Arquitectura de Granada – Universidad de Alicante, escuela politécnica superior de Alicante – Universidad Europea de Madrid – Universidad Ramón Llull, escuela técnica superior de arquitectura de La Salle – Universidad politécnica de Cataluña, escuela técnica superior de arquitectura de Barcelona – Universidad Alfonso X El Sabio, centro politécnico superior de Villa­ nueva de la Cañada – Universidad de Alcalá (Escuela de Arquitectura) – Universidad Internacional de Cataluña, Escuela Técnica Superior de Arquitectura – Universidad S.E.K. de Segovia, centro de estudios integrados de arquitectura de Segovia; – Universidad Camilo José Cela de Madrid – Universidad San Pablo CEU – Universidad CEU Cardenal Herrera, Valencia-Escuela Superior de Enseñanzas Técnicas – Universidad Rovira i Virgili – Universidad de Málaga. Escuela Técnica Superior de Arquitectura – Universidad de Girona. Escuela Politécnica Superior – Universidad Pontificia de Salamanca – Universidad Francisco de Vitoria – IE Universidad. Escuela Técnica Superior de Estudios Integrados de Arquitectura   – IE Universidad, Escuela Técnica Superior de Estudios Integrados de Arquitectura – Universidad de Zaragoza. Escuela de Ingeniería y Arquitectura – Universidad Católica San Antonio de Murcia – Universidad Politécnica de Cartagena – Universidad Europea de Madrid – Universitat Internacional de Catalunya – Universidad San Jorge (Zaragoza) – Universidad de Navarra – Universidad de Girona. Escuela Politécnica Superior – Universitat Ramon Llull, la Salle – Universidad Alfonso X el Sabio – Universidad San Pablo CEU - Madrid – Universitat Politècnica de València – Universidad de A Coruña. Escuela Técnica Superior de Arquitectura de A Coruña – Universidad Rovira i Virgili – Universidad Cardenal Herrera CEU – Universidad Francisco de Vitoria – Universidad de Málaga. Escuela Técnica Supe­ rior de Arquitectura – Universidad de Las Palmas de Gran Canaria. Escuela de Arquitectura – Universidad de Castilla La Mancha. Escuela de Arquitectura – Universidad Camilo José Cela de Madrid – Universidad de Alicante, escuela politécnica supe­ rior de Alicante – Universidad de Sevilla, escuela técnica superior de arquitectura de Sevilla – Universitat Politècnica de Catalunya – Universidad de Valladolid - Escuela Técnica Superior de Arquitectura – Universidad de Alcalá (Escuela de Arquitectura) – Universidad Politécnica de Madrid. Escuela Técnica Superior de Arquitectura de Madrid   – Universidad Antonio de Nebrija – Escuela Técnica Superior de Arquitectura - Universidad del Pais Vasco / Euskal Herriko Unibertsitatea – Universidad Europea de Madrid – Universidad Politécnica de Valencia. Escuela Técnica Superior de Arquitectura – Universidad de Alicante, escuela politécnica supe­ rior de Alicante – Universidad de Alcalá de Henares. Escuela Poli­ técnica de Alcalá de Henares – Universidad Cardenal Herrera CEU – Universidad Europea de Valencia – Universidad Europea de Canarias – Universidad de Sevilla, Escuela Técnica Superior de Arquitectura – Universidad Rey Juan Carlos – Universidad de Valladolid – Escuela Técnica Superior de Arquitectura – Universidad de Zaragoza, Escuela de Ingeniería y Arquitectura   – Universidad de A Coruña. Escuela Técnica Superior de Arquitectura de A Coruña – Universidad Politécnica de Catalunya – Universidad de Navarra – Universidad de Granada
 
- 1988–1989 m.
+ 1988–1989 m.                                                       1991–1992 m. 1994–1995 m.     1997–1998 m.   1998–1999 m.       1999–2000 m.                           2000–2001 m.   2001–2002 m. 2002–2003 m.     2005–2006 m.           2006–2007 m. 2009–2010 m.       2008–2009 m.               2009–2010 m.               2010–2011 m.                                             2010–2011 m.   2015–2016 m.       2010–2011 m. 2011–2012 m.       2014–2015 m.         2015–2016 m.     2016–2017 m. 2013–2014 m. 2012–2013 m.  2013–2014 m.    2011–2012 m.  2015–2016 m.   2011–2012 m.     2015–2016 m.      2014–2015 m. 2017–2018 m. 2010–2011 m.
 
  9.
- Italija / Italia
- – Laurea in architettura                                         – Laurea in ingegneria edile – architettura
- – Università di Camerino – Università di Catania – Sede di Siracusa – Università di Chieti – Università di Ferrara – Università di Firenze – Università di Genova – Università di Napoli Federico II – Università di Napoli II – Università di Palermo – Università di Parma – Università di Reggio Calabria – Università di Roma „La Sapienza“ – Università di Roma III – Università di Trieste – Politecnico di Bari – Politecnico di Milano – Politecnico di Torino – Istituto universitario di architettura di Venezia   – Università dell'Aquilla – Università di Pavia – Università di Roma „La Sapienza“
- Diploma di abilitazione all'esercizo indipendente della professione che  viene rilasciato dal ministero della Pubblica istruzione dopo che il candidato ha sostenuto con esito positivo l'esame di Stato davanti ad una commissione competente                           Diploma di abilitazione all'esercizo indipendente della professione che viene rilasciato dal ministero della Pubblica istruzione dopo che il candidato ha sostenuto con esito positivo l'esame di Stato davanti ad una commissione competente
- 1988–1989 m.                                         1998–1999 m.
-
- – Laurea specialistica in ingegneria edile – architettura                             – Laurea specialistica quinquennale in Architettura               – Laurea specialistica quinquennale in Architettura               – Laurea specialistica quinquennale in Architettura             – Laurea specialistica in Architettura
- – Università dell'Aquilla – Università di Pavia – Università di Roma „La Sapienza“ – Università di Ancona – Università di Basilicata –  Potenza – Università di Pisa – Università di Bologna – Università di Catania – Università di Genova – Università di Palermo – Università di Napoli Federico II – Università di Roma Tor Vergata – Università di Trento – Politecnico di Bari – Politecnico di Milano   – Prima Facoltà di Architettura dell'Università di Roma „La Sapienza“                 – Università di Ferrara – Università di Genova – Università di Palermo – Politecnico di Milano – Politecnico di Bari           – Università di Roma III                   – Università di Firenze – Università di Napoli II – Politecnico di Milano II
- Diploma di abilitazione all'esercizo indipendente della professione che viene rilasciato dal  ministero della Pubblica istruzione dopo che il candidato ha sostenuto con esito positivo l'esame di Stato davanti ad una commissione competente                   Diploma di abilitazione all'esercizo indipendente della professione che viene rilasciato dal ministero della Pubblica istruzione dopo che il candidato ha sostenuto con esito positivo l'esame di Stato davanti ad una commissione competente   Diploma di abilitazione all'esercizo indipendente della professione che viene rilasciato dal ministero della Pubblica istruzione dopo che il candidato ha sostenuto  con esito positivo l'esame di Stato davanti ad una commissione competente   Diploma di abilitazione all'esercizo indipendente della professione che viene rilasciato dal ministero della Pubblica istruzione dopo che il candidato ha sostenuto con esito positive l'esame di Stato davanti ad una commissione competente     Diploma di abilitazione all'esercizo indipendente della professione che viene rilasciato dal ministero della Pubblica istruzione dopo che il candidato ha sostenuto con esito positivo l'esame di Stato davanti ad una commissione competente
- 2003–2004 m.                                   1998–1999 m.                   1999–2000 m.                 2003–2004 m.                 2004–2005 m.
+ Prancūzija /  France
+ 1. Diplôme d'architecte DPLG, y compris dans le cadre de la formation professionnelle continue et de la promotion sociale.   2. Diplôme d'architecte ESA   3. Diplôme d'architecte ENSAIS     4. Diplôme d’Etat d’architecte (DEA)                                                                                                                                                                                                       Diplôme d’Etat d’architecte (DEA), dans le cadre de la formation professionnelle continue                                           5. Diplôme d’études de l’école spéciale d’architecture Grade 2 équivalent au diplôme d’Etat d’architecte         6. Diplôme d’architecte INSA de Strasbourg équivalent au diplôme d’Etat d’architecte confé­ rant le grade de master (parcours architecte)   Diplôme d’architecte INSA de Strasbourg équivalent au diplôme d’Etat d’architecte conférant le grade de master (parcoursd’architecte pour ingénieur)
+ 1. Le ministre chargé de l'architecture               2. École spéciale d'architecture de Paris     3. École nationale supérieure des arts et industries de Strasbourg, section architecture   4. Ecole Nationale Supérieured’Architecture et de Paysage de Bordeaux (Ministère chargé de l’architecture et Ministère chargé de l’enseignement supérieur)   Ecole Nationale Supérieure d’Architecture de Bretagne (Ministère chargé de l’architecture et Ministère chargé de l’enseignement supérieur   Ecole nationale supérieure d’architecture de Clermont-Ferrand (Ministère chargé de l’architecture et ministère chargé de l’enseignement supérieur)   Ecole nationale supérieure d’architecture de Grenoble (Ministère chargé de l’architecture et ministère chargé de l’enseignement supérieur)   Ecole nationale supérieure d’architecture et de paysage de Lille (Ministère chargé de l’architecture et ministère chargé de l’enseignement supérieur)   Ecole nationale supérieure d’architecture de Lyon (Ministère chargé de l’architecture et ministère chargé de l’enseignement supérieur)   Ecole nationale supérieure d’architecture de Marne La Vallée (Ministère chargé de l’architecture et ministère chargé de l’enseignement supérieur)   Ecole nationale supérieure d’architecture de Marseille (Ministère chargé de l’architecture et ministère chargé de l’enseignement supérieur)   Ecole nationale supérieure d’architecture de Montpellier (Ministère chargé de l’architecture et ministère chargé de l’enseignement supérieur)   Ecole nationale supérieure d’architecture de Nancy (Ministère chargé de l’architecture et ministère chargé de l’enseignement supérieur)   Ecole nationale supérieure d’architecture de Nantes (Ministère chargé de l’architecture et ministère chargé de l’enseignement supérieur)   Ecole nationale supérieure d’architecture de Normandie (Ministère chargé de l’architecture et ministère chargé de l’enseignement supérieur)   Ecole nationale supérieure d’architecture de Paris-Belleville (Ministère chargé de l’architecture et ministère chargé de l’enseignement supérieur)   Ecole nationale supérieure d’architecture de Paris-La Villette (Ministère chargé de l’architecture et ministère chargé de l’enseignement supérieur)   Ecole nationale supérieure d’architecture de Paris Malaquais (Ministère chargé de l’architecture et ministère chargé de l’enseignement supérieur)   Ecole nationale supérieure d’architecture de Paris Val-de-Seine (Ministère chargé de l’architecture et ministère chargé de l’enseignement supérieur)   Ecole nationale supérieure d’architecture de Saint-Etienne (Ministère chargé de l’architecture et ministère chargé de l’enseignement supérieur)   Ecole nationale supérieure d’architecture de Strasbourg (Ministère chargé de l’architecture et ministère chargé de l’enseignement supérieur)   Ecole nationale supérieure d’architecture de Toulouse (Ministère chargé de l’architecture et ministère chargé de l’enseignement supérieur)   Ecole nationale supérieure d’architecture de Versailles (Ministère chargé de l’architecture et ministère chargé de l’enseignement supérieur)   Ecole nationale supérieure d’architecture de Lyon (Ministère chargé de l’architecture et ministère chargé de l’enseignement supérieur)   Ecole nationale supérieure d’architecture de Marseille (Ministère chargé de l’architecture et ministère chargé de l’enseignement supérieur)   Ecole nationale supérieure d’architecture de Montpellier (Ministère chargé de l’architecture et ministère chargé de l’enseignement supérieur)   Ecole nationale supérieure d’architecture de Nantes (Ministère chargé de l’architecture et ministère chargé de l’enseignement supérieur)   Ecole nationale supérieure d’architecture de Strasbourg (Ministère chargé de l’architecture et ministère chargé de l’enseignement supérieur)   5. Ecole spéciale d’architecture (Ministère chargé de l’architecture et ministère chargé de l’enseignement supérieur)           6. Institutnational des sciences appliquées de Strasbourg (INSA) (Ministère chargé de l’architecture et ministère chargé de l’enseignement supérieur)     Institut national des sciences appliquées de Strasbourg (INSA) (Ministère chargé de l’architecture et ministère chargé de l’enseignement supérieur)
+                                                                                                                                                                                                                                                                                           Diplôme d’architecte de l’ESA habilitant à exercer la maitrise d’œuvre en son nom propre, équivalent à l’habilitation de l’architecte diplômé d’Etat à l’exercice de la maîtrise d’œuvre en son nom propre, reconnu par le Ministère chargé de l’architecture     Habilitation de l’architecte de l’INSA à exercer la maîtrise d’œuvre en son nom propre équivalent à l’HMONP, reconnue par le ministère chargé de l’architecture   Habilitation de l’architecte de l’INSA à exercer la maîtrise d’œuvre en son nom propre équivalent à l’HMONP, délivrée par le ministère chargé de l’architecture
+ 1988–1989 m.                             2005–2006 m.           2005–2006 m.          2004–2005 m.          2004–2005 m.         2004–2005 m.          2004–2005 m.          2004–2005 m.         2005–2006 m.          2004–2005 m.          2004–2005 m.         2005–2006 m.          2004–2005 m.         2005–2006 m.          2006–2007 m.          2005–2006 m.         2004–2005 m.          2004–2005 m.          2005–2006 m.          2004–2005 m.          2004–2005 m.          2006–2007 m.         2006–2007 m.         2006–2007 m.         2006–2007 m.         2006–2007 m.         2006–2007 m.                   2005–2006 m.             2005–2006 m.
 
  10.
- Nyderlandai /  Nederland
- 1. Het getuigschrift van het met goed gevolg afgelegde doctoraal examen van de studierichting bouwkunde, afstudeerrichting architectuur
- 1. Technische Universiteit te Delft
- Verklaring van de Stichting Bureau Architectenregister die bevestigt dat de opleiding voldoet aan de normen van artikel 46
- 1988–1989 m.
-
- 2. Het getuigschrift van het met goed gevolg afgelegde doctoraal examen van de studierichting bouwkunde, differentiatie architectuur en urbanistiek
- 2. Technische Universiteit te Eindhoven
-
- 3. Het getuigschrift hoger beroepsonderwijs, op grond van het met goed gevolg afgelegde examen verbonden aan de opleiding van de tweede fase voor beroepen op het terrein van de architectuur, afgegeven door de betrokken examencommissies van respectievelijk:  – de Amsterdamse Hogeschool voor de Kunsten te Amsterdam; – de Hogeschool Rotterdam en omstreken te Rotterdam; – de Hogeschool Katholieke  Leergangen te Tilburg; – de Hogeschool voor de Kunsten te Arnhem; – de Rijkshogeschool Groningen te Groninge – de Hogeschool Maastricht te Maastricht
+ Kroatija /  Hrvatska
+ Magistar / Magistrica inženjer / inženjerka arhitekture i urbanizma     Magistar / magistra inženjer / inženjerka arhitekture i urbanizma
+ Sveučilište u Zagrebu, Arhitektonski fakultet       Sveučilište u Splitu – Fakultet građevinarstva, arhitekture i geodezije
+ Diploma; Dopunska isprava o studiju; Potvrda HKA da podnositelj zahtjeva ispunjava kvalifikacijske uvje   Potvrda Hrvatske komore arhitekata da podnositelj zahtjeva zadovoljava uvijete za upis u komoru.
+ 2005–2006 m.         2016–2017 m.
 
  11.
- Austrija /  Österreich
- 1. Diplom-Ingenieur, Dipl.-Ing. 2. Diplom-Ingenieur, Dipl.-Ing. 3. Diplom-Ingenieur, Dipl.-Ing. 4. Magister der Architektur, Magister architecturae, Mag. Arch. 5. Magister der Architektur, Magister architecturae, Mag. Arch. 6. Magister der Architektur, Magister architecturae, Mag. Arch.
- 1. Technische Universität Graz (Erzherzog-Johann-Universität Graz) 2. Technische Universität Wien   3. Universität Innsbruck (Leopold- Franzens-Universität Innsbruck) 4. Hochschule für Angewandte Kunst in Wien     5. Akademie der Bildenden Künste in Wien     6. Hochschule für künstlerishe und industrielle Gestaltung in Linz
-
- 1998–1999 m.
+ Airija /  Ireland
+ 1. Degree of Bachelor of Architecture (B.Arch. NUI)   2. Degree of Bachelor of Architecture (B.Arch.)    (Previously, until 2002 – Degree standard diploma in architecture (Dip. Arch.)   3. Certificate of associate-ship (ARIAI)   4. Certificate of Membership (MRIAI)   5. Degree of Bachelor of Architecture (Honours) (B.Arch. (Hons) UL)   6. Degree of Bachelor of Architecture (Honours) (B.Arch. (Hons) WIT)   7. Master of Architecture (M.Arch)       8. Master of Architecture (March)
+ 1. National University of Ireland to architecture graduates of University College Dublin   2. Technological University Dublin (Previously, until 2019 – Dublin Institute of Technology, Bolton Street, Dublin (College of Technology, Bolton Street, Dublin))       3. Royal Institute of Architects of Ireland   4. Royal Institute of Architects of Ireland   5. University of Limerick       6. Waterford Institute of Technology       7. University College Cork and the Cork Institute of Technology through the Cork Centre for Architectural Education   8. University College Dublin
+ Certificate of fulfilment of qualifications requirements for professional recognition as an architect in Ireland issued by the Royal Institute of Architects of Ireland (RIAI)
+ 1988–1989 m.                                   2005–2006 m.       2005–2006 m.       2006–2007 m.         2007–2008 m.
 
  12.
- Portugalija /  Portugal
- Carta de curso de licenciatura em Arquitectura        Para os cursos iniciados a partir do ano académico de 1991/1992
- – Faculdade de arquitectura da Universidade técnica de Lisboa; – Faculdade de arquitectura da Universidade do Porto – Escola Superior Artística do Porto   – Faculdade de Arquitectura e Artes da Universidade Lusíada do Porto
+ Italija / Italia (1 pastaba)
+ Laurea in architettura   Laurea in ingegneria edile – architettura
+ – Università di Camerino – Università di Catania – Sede di Siracusa – Università di Chieti – Università di Ferrara – Università di Firenze – Università di Genova – Università di Napoli Federico II – Università di Napoli II – Università di Palermo – Università di Parma – Università di Reggio Calabria – Università di Roma „La Sapienza“ – Università di Roma III – Università di Trieste – Politecnico di Bari – Politecnico di Milano – Politecnico di Torino – Istituto universitario di architettura di Venezia – Università degli Studi „Mediterranea“ di Reggio Calabria – Università dell'Aquilla – Università di Pavia – Università di Roma „La Sapienza“
+ Diploma di abilitazione all'esercizo indipendente della professione che viene rilasciato dal ministero della Pubblica istruzione (ora Ministero dell’istruzione, dell’università e della ricerca) dopo che il candidato ha sostenuto con esito positivo l'esame di Stato davanti ad una commissione competente
+ 1988–1989 m.                                       2000–2001 m.    1998–1999 m.
 
- 1988–1989 m.           1991–1992 m.
+ Laurea specialistica in ingegneria edile – architettura                                       Laurea magistrale in ingegneria edile – architettura                                     Laurea specialistica quinquennale in Architettura               Laurea magistrale quinquennale in Architettura               Laurea specialistica in architettura (Progettazione architettonica)   Laurea magistrale in architettura (Progettazione architettonica)   Laurea specialistica in Architettura                                                     Laurea Specialistica in Architettura (Progettazione Urbanistica)   Laurea Specialistica in Progettazione dell’Architettura   Laurea magistrale in Architettura                                                         Laurea specialistica in architettura -progettazione architettonica e urbana (13 pastaba)   Laurea Magistrale in architettura -progettazione architettonica e urbana (13 pastaba)   Laurea Specialistica in Architettura (Progettazione Urbana)   Laurea Magistrale in Architettura (Progettazione Urbana)     Laurea Specialistica in Architettura (Progettazione urbana e territoriale)   Laurea Specialistica in architettura (Architettura delle costruzioni)   Laurea magistrale in architettura (Architettura delle costruzioni)   Laurea Specialistica Architettura delle Costruzioni   Laurea Specialistica in Architettura (Restauro)             Laurea Magistrale in Architettura (Restauro)             Laurea Specialista in Architettura (costruzione)   Laurea Specialistica in Architettura (Restauro e Valorizzazione)   Laurea Specialistica in Architettura (Ambiente e Paesaggio)   Laurea Specialistica in Architettura (Nuove Qualità delle Costruzioni e dei Contesti)   Laurea Magistrale in Architettura e Ingegneria Edile     Laurea Magistrale in Archi tettura e Progetto dell’Am ­ biente Urbano     Laurea Magistrale in Architettura - Progettazione degli Interni e per l’Autonomia     Laurea Specialistica Progettazione delle Scenografie, degli allestimenti e delle Architetture di Interno (3 pastaba)   Laurea Specialistica Architettura e Restauro (4 pastaba)     Laurea Specialistica Architettura e Progettazione Urbana (5 pastaba)   Laurea Specialistica Architettura, Progettazione Strutturale e Riabilitazione (6 pastaba)   Laurea Specialistica Architettura, Progettazione Strutturale e Riabilitazione (7 pastaba)   Laurea Specialistica Restauro dell’Architettura (8 pastaba)   Laurea Specialistica Architettura - Restauro dell’Architettura (9 pastaba)   Laurea Magistrale in Architettura - Progettazione architettonica       Laurea Magistrale in Architettura e Città, Valutazione e progetto   Laurea Specialistica in Architettura e Città, Valutazione e progetto   Laurea Magistrale in Architettura - Arredamento e Progetto   Laurea Magistrale in Architettura Manutenzione e Gestione   Laurea Magistrale Architettura - Interni e Allestimenti (10 pastaba)   Laurea Magistrale Architettura - Restauro dell’Architettura (11 pastaba)   Laurea Magistrale Architettura – Costruzione (12 pastaba)   Laurea Magistrale in Architettura Costruzione Città   Laurea Magistrale in Architettura per il Progetto Sostenibile   Laurea Magistrale in Architettura per il Restauro e la Valorizzazione del Patrimonio   Laurea Magistrale Architettura per la Sostenibilità     Laurea Magistrale Architettura per l’Ambiente Costruito   Laurea Magistrale in Architettura e Culture del Progetto   Laurea Magistrale in Architettura e Innovazione   Laurea Magistrale in Architettura per il Nuovo e l’Antico   Laurea Magistrale in Architettura - Restauro     Laurea Magistrale Sustainable Architecture and Landscape Design – Architettura Sostenibile e Progetto del Paesaggio   Laurea Magistrale Architectural Design and History – Progettazione Architettonica e Storia   Laurea Magistrale Architettura e Disegno Urbano     Laurea Magistrale Architettura-Ambiente Costruito-Interni     Laurea Magistrale Architec­ ture and Creative Practices for the City and Landscape
+ – Università dell'Aquilla – Università di Pavia – Università di Roma „La Sapienza“ – Università di Ancona – Università di Basilicata –  Potenza – Università di Pisa – Università di Bologna – Università di Catania – Università di Genova – Università di Palermo – Università di Napoli Federico II – Università di Roma Tor Vergata – Università di Trento – Politecnico di Bari – Politecnico di Milano – Università degli studi di Brescia – Università degli Studi di Cagliari – Università Politecnica delle Marche – Università degli studi della Calabria – Università degli studi di Salerno   – Università dell’Aquila – Università di Pavia – Università di Roma „La Sapienza“ – Università di Pisa – Università di BolognaUniversità di Catania – Università di Genova – Università di Palermo – Università di Napoli Federico II – Università di Roma – Tor Vergata – Università di Trento – Politecnico di Bari – Politecnico di Milano – Università degli studi di Salerno – Università degli studi della Calabria – Università degli studi di Brescia – Università Politecnica delle Marche – Università degli Studi di Perugia – Università degli Studi di Padova – Università degli Studi di Genova   – Prima Facoltà di Architettura dell'Università di Roma „La Sapienza“ – Università di Ferrara – Università di Genova – Università di Palermo – Politecnico di Milano – Politecnico di Bari – Università di Firenze   – Prima Facoltà di Architettura dell’Università di Roma „La Sapienza“ – Università di Ferrara – Università di Genova – Università di Palermo – Politecnico di Milano – Politecnico di Bari – Università di Firenze   – Università di Roma Tre – Università degli Studi di Napoli „Federico II“     Università di Roma Tre         – Università di Napoli II – Politecnico di Milano II – Facoltà di architettura dell’Università degli Studi G. D’Annunzio di Chieti-Pescara – Facoltà di architettura, Pianificazione e Ambiente del Politecnico di Milano – Facoltà di Architettura dell’Università degli studi di Trieste – Facoltà di Architettura di Siracusa, Università di Catania – Facoltà di architettura, Università degli Studi di Parma – Facoltà di Architettura, Università di Bologna – Università IUAV di Venezia – Politecnico di Torino – Facoltà di Architettura Valle Giulia, Università degli Studi di Roma „La Sapienza“ – Università degli Studi di Camerino – Università di Napoli Federico II – Università degli Studi „Mediterranea“ di Reggio Calabria – Università degli Studi di Sassari     – Università degli Studi „Mediterranea“ di Reggio Calabria     – Università di Firenze       – Politecnico di Milano II – Università di Napoli II – Università di Napoli Federico II – Facoltà di architettura dell’Università degli Studi G. D’Annunzio di Chieti-Pescara – Facoltà di architettura, Pianificazione e Ambiente del Politecnico di Milano – Università IUAV di Venezia – Facoltà di Architettura, Università di Bologna – Facoltà di Architettura di Siracusa, Università di Catania – Facoltà di architettura, Università degli Studi di Parma – Facoltà di architettura dell’Università degli Studi di Trieste – Università degli Studi di Trieste – Università degli Studi di Camerino – Università degli Studi di Enna „Kore“ – Università degli Studi di Firenze – Università degli Studi di Cagliari – Università degli Studi di Udine – Università degli Studi „Mediterranea“ di Reggio Calabria – Università degli Studi di Sassari – Università degli Studi della Basilicata – Università degli Studi di Genova – Università di Bologna   Facoltà „Ludovico Quaroni“ dell’Università degli Studi „La Sapienza“ di Roma       Facoltà „Ludovico Quaroni“ dell’Università degli Studi „La Sapienza“ di Roma       Università di Roma Tre       Università di Roma Tre         Politecnico di Torino         Politecnico di Milano (Facoltà di Architettura civile)     Politecnico di Milano (Facoltà di Architettura civile)     Università degli Studi di Cagliari       – Facoltà di architettura di Valle Giulia dell’Università degli Studi „La Sapienza“ di Roma – Università degli Studi di Roma Tre - Facoltà di Architettura – Università degli Studi di Napoli „Federico II“   – Facoltà di architettura di Valle Giulia dell’Università degli Studi „La Sapienza“ di Roma – Università degli Studi di Roma Tre - Facoltà di Architettura – Università degli Studi di Napoli „Federico II“   Politecnico di Torino     Politecnico di Torino       Politecnico di Torino       Università degli Studi della Campania „Luigi Vanvitelli“ (Seconda Università degli Studi di Napoli) (2 pastaba)     Università degli Studi della Campania „Luigi Vanvitelli“ (Seconda Università degli Studi di Napoli) (2 pastaba)     Università degli Studi della Campania „Luigi Vanvitelli“ (Seconda Università degli Studi di Napoli) (2 pastaba)     Università degli Studi della Campania „Luigi Vanvitelli“ (Seconda Università degli Studi di Napoli) (2 pastaba)       Università degli Studi di Roma „La Sapienza“                                                         Università degli Studi di Napoli „Federico II“ – Politecnico di Torino               Università degli Studi di Napoli „Federico II“     Università degli Studi di Napoli „Federico II“     Università degli Studi di Napoli „Federico II“     Università degli Studi di Napoli „Federico II“     Università degli Studi di Roma „La Sapienza“                       Politecnico di Torino       Politecnico di Torino       Politecnico di Torino           Politecnico di Torino         Politecnico di Torino       Università IUAV di Venezia       Università IUAV di Venezia     Università IUAV di Venezia       Università degli Studi „Mediterranea“ di Reggio Calabria     Politecnico di Milano                                         Università di Bologna
+
+ 2000–2001 m.                               2001–2002 m.   2002–2003 m. 2003–2004 m.  2005–2006 m.    2004–2005 m.                         2010–2011 m. 2004–2005 m. 2004–2005 m. 2004–2005 m. 2006–2007 m. 2008–2009 m. 2014–2015 m.    1998–1999 m.      1999–2000 m.          2001–2002 m.    2004–2005 m.                   2001–2002 m. 2005–2006 m.        2004–2005 m.         2001–2002 m.                                2002–2003 m.   2004–2005 m.             2005–2006 m.     2005–2006 m.       2001–2002 m.       2004–2005 m.                                 2014–2015 m. 2006–2007 m. 2004–2005 m. 2008–2009 m.   2009–2010 m.     2010–2011 m.    2014–2015 m. 2021–2022 m.   2000–2001 m.           2004–2005 m.           2001–2002 m.       2004–2005m.          2002–2003 m.          2001–2002 m.       2004–2005 m.       2005–2006 m.       2004–2005 m.     2001–2002 m.   2005–2006 m.     2004–2005 m.      2009–2010 m.   2004–2005 m.      2002–2003 m.     2005–2006 m.       2005–2006 m.       2007–2008 m.          2009–2010 m.          2009–2010 m.         2011–2012 m.           2002–2003 m.                                         2005–2006 m.         2005–2006 m.       2004–2005 m.    2013–2014 m.               2004–2005 m.       2007–2008 m.       2008–2009 m.       2008–2009 m.       2009–2010 m.                         2010–2011 m.       2010–2011 m.       2010–2011 m.           2010–2011 m.          2010–2011 m.       2013–2014 m.       2013–2014 m.     2013–2014 m.       2013–2014 m.       2015–2016 m.           2015–2016 m.         2017–2018 m.         2017–2018 m.         2021–2022 m.
 
  13.
- Suomija /  Suomi /  Finland
- Arkkitehdin tutkinto / Arkitektexamen
- – Teknillinen korkeakoulu / Tekniska högskolan (Helsinki) – Tampereen teknillinen korkeakoulu /  Tammerfors tekniska högskola – Oulun yliopisto / Uleåborgs universitet
-
- 1998–1999 m.
+ Kipras /  Κύπρος
+ Δίπλωμα Αρχιτέκτονα - Μηχανικού στην αρχιτεκτονική   Professional Diploma in Architecture   Δίπλωμα Αρχιτεκτονικής (5 έτη)       Δίπλωμα Αρχιτέκτονα Μηχανικού (5 ετούς φοίτησης)     Δίπλωμα Αρχιτέκτονα Μηχανικού (5 ετούς φοίτησης)
+ – Πανεπιστήμιο Κύπρου       – University of Nicosia     – Frederick University, Σχολή Αρχιτεκτονικής, Καλών και Εφαρμοσμένων Τεχνών του Πανεπιστημίου Frederick   – Frederick University, Σχολή Αρχιτεκτονικής, Καλών και Εφαρμοσμένων Τεχνών του Πανεπιστημίου Frederick   Frederick University, Πολυτεχνική Σχολή, Τμήμα Αρχιτεκτόνων Μηχανικών του Πανεπιστημίου Frederick
+ Βεβαίωση που εκδίδεται από το Επιστημονικό και Τεχνικό Επιμελητήριο Κύπρου (ΕΤΕΚ) η οποία επιτρέπει την άσκηση δραστηριοτήτων στον τομέα της αρχιτεκτονικής
+ 2005–2006 m.       2006–2007 m.     2008–2009 m.         2008–2009 m.         2014–2015 m.
 
  14.
- Švedija /  Sverige
- Arkitektexamen
- Chalmers Tekniska Högskola AB Kungliga Tekniska Högskolan Lunds Universitet
-
- 1998–1999 m.
+ Latvija
+ Arhitekta diploms       Profesionālais maģistra  grāds arhitektūrā Arhitekta profesionālā kvalifikācija
+ Rīgas Tehniskā universitāte       Biznesa, mākslas un tehnoloģiju augstskola „RISEBA“
+ Latvijas Arhitektu savienības sertificēšanas centra Arhitekta prakses sertifikāts
+ 2007–2008 m.       2016–2017 m.
 
  15.
+ Lietuva
+ Bakalauro diplomas (architektūros bakalauras)           Magistro diplomas (architektūros magistras)           Magistro diplomas (architektūros magistras)
+ – Kauno technologijos universitetas   – Vilniaus Gedimino technikos universitetas   – Vilniaus dailės akademija   – Kauno technologijos universitetas   – Vilniaus Gedimino technikos universitetas   – Vilniaus dailės akademija   – Kauno technologijos universitetas   – Vilniaus Gedimino technikos universitetas   – Vilniaus dailės akademija
+ Architekto kvalifikacijos atestatas (atestuotas architektas)
+ 2007–2008 m.                           2016–2017 m.
+
+ 16.
+ Liuksembur- gas /  Luxembourg
+ Master en Architecture
+ Université du Luxembourg
+
+ 2017–2018 m.
+
+ 17.
+ Vengrija /  Magyarország
+ Okleveles épitészmérnök MS     Okleveles épitészmérnök     Okleveles építészmérnök
+ – Budapesti Müszaki és Gazdaságtudományi Egyetem – Épitészmérnöki Kar    – Széchenyi István Egyetem, Györ – Müszaki Tudományi Kar   – Pécsi Tudományegyetem – Pollack Mihály Műszaki Kar
+ A területi illetékes építészkamara hatósági bizonyítványa a szakmagyakorlási jogosultságról.
+ 2007–2008 m.       2007–2008 m.     2007–2008 m.
+
+ 18.
+ Malta
+ Degree in Bachelor of Engineering and Architecture (Hons)
+ Università ta’ Malta
+ Warrant b’titlu ta’ „Perit“ mahrug mill-Bord tal-Warran
+ 2007–2008 m.
+
+ 19.
+ Nyderlandai /  Nederland
+ 1. Het getuigschrift van het met goed gevolg afgelegde doctoraal examen van de studierichting bouwkunde, afstudeerrichting architectuur   Master of Science in Architecture, Urbanism & Building Sciences variant Architecture
+ 1. Technische Universiteit te Delft                 Technische Universiteit Delft, Faculteit Bouwkunde
+ Verklaring van de Stichting Bureau Architectenregister die bevestigt dat de opleiding voldoet aan de normen van artikel 46.           Nuo 2014/2015: Verklaring van Bureau Architectenregister die bevestigt dat aan de eisen voor de beroepskwalificatie van architect is voldaan
+ 1988–1989 m.                 2002–2003 m.
+
+ 2. Het getuigschrift van het met goed gevolg afgelegde doctoraal examen van de studierichting bouwkunde, differentiatie architectuur en urbanistiek   Master of Science in Architecture, Building and Planning (specialisatie: Architecture)
+ 2. Technische Universiteit te Eindhoven                   Technische Universiteit Eindhoven
+
+                   2002–2003 m.
+
+ 3. Het getuigschrift hoger beroepsonderwijs, op grond van het met goed gevolg afgelegde examen verbonden aan de opleiding van de tweede fase voor beroepen op het terrein van de architectuur, afgegeven door de betrokken examencommissies van respectievelijk                                     Master of Architecture                                 Master of Science
+ – de Amsterdamse Hogeschool voor de Kunsten te Amsterdam                           – de Hogeschool Rotterdam en omstreken te Rotterdam   – de Hogeschool Katholieke  Leergangen te Tilburg   – de Hogeschool voor de Kunsten te Arnhem   – de Rijkshogeschool Groningen te Groninge   – de Hogeschool Maastricht te Maastricht     ArtEZ hogeschool voor de kunsten / ArtEZ Academie van Bouwkunst   Amsterdamse Hogeschool voor de Kunsten / Academie van Bouwkunst Amsterdam    Hanze Hogeschool Groningen / Academie van Bouwkunst Groningen    Hogeschool Rotterdam / Rotterdamse Academie van Bouwkunst    Fontys Hogeschool voor de Kunsten / Academie voor Architectuur en Stedenbouw in Tilburg   ArtEZ hogeschool voor de kunsten / ArtEZ Academie van Bouwkunst   Amsterdamse Hogeschool voor de Kunsten / Academie van Bouwkunst Amsterdam   Hanze Hogeschool Groningen / Academie van Bouwkunst Groningen   Hogeschool Rotterdam / Rotterdamse Academie van Bouwkunst   Fontys Hogeschool voor de Kunsten / Academie voor Architectuur en Stedenbouw in Tilburg
+
+ 1988–1989 m.                                                              2003–2004 m.                                 2015–2016 m.
+
+ 20.
+ Austrija /  Österreich
+ 1. Diplom-Ingenieur, Dipl.-Ing.   2. Diplom-Ingenieur, Dipl.-Ing.   3. Diplom-Ingenieur, Dipl.-Ing.   4. Magister der Architektur, Magister architecturae, Mag. Arch.   5. Magister der Architektur, Magister architecturae, Mag. Arch.   6. Magister der Architektur, Magister architecturae, Mag. Arch.   7. Bachelor of Science in Engineering (BSc) (aufgrund eines Bachelorstudiums), Diplom-Ingenieur/in (Dipl.-Ing. oder DI) für technisch-wissenschaftlich Berufe (aufgrund eines Bachelor- und eines Masterstudiums entspricht MSc)   8. Diplom-Ingenieur, Dipl.-Ing   9. Diplom-Ingenieur, Dipl.-Ing.   10. Diplom-Ingenieur, Dipl.-Ing.   11. Master of Architecture (MArch) (aufgrund eines Bachelor- und eines Masterstudiums entspricht MSc)   12. Masterstudium der Architektur   13. BA-Studiengang Bauplanung u. Bauwirtschaft Studienzweig Architektur u. MA-Studiengang Architektur   14. Bachelorstudiengang „Green Building“ und Masterstudiengang „Architektur - Green Building“
+ 1. Technische Universität Graz (Erzherzog-Johann-Universität Graz)   2. Technische Universität Wien     3. Universität Innsbruck (Leopold- Franzens-Universität Innsbruck)   4. Universität für Angewandte Kunst in Wien       5. Akademie der Bildenden Künste in Wien       6. Universität für künstlerishe und industrielle Gestaltung in Linz       7. Fachhochschule Kärnten                         8. Universität Innsbruck (Leopold-Franzens-Universität Innsbruck)   9. Technische Universität Graz (Erzherzog-Johann- Universität Graz)   10. Technische Universität Wien     11. Universität für künstlerische und industrielle Gestaltung Linz     11. Akademie der bildenden Künste Wien     12. Universität für angewandte Kunst Wien   13. Fachhochschule Joanneum Graz               14. Fachhochschule Campus Wien
+ Bescheinigung des Bundesministers für Wissenschaft, Forschung und Wirtschaft über die Erfüllung der Voraussetzung für die Eintragung in die Architektenkammer / Bescheinigung einer Bezirksverwaltungsbehörde über die Ausbildung oder Befähigung, die zur Ausübung des Baumeistergewerbes (Berechtigung für Hochbauplanung) berechtigt
+ 1998–1999 m.                                               2004–2005 m.                         2008–2009 m.     2008–2009 m.     2006–2007 m.     2008–2009 m.       2008–2009 m.     2011–2012 m.     2015–2016 m.               2016–2017 m.
+
+ 21.
+ Lenkija /  Polska
+ Magister inżynier architekt (mgr inż. arch.)                       Dyplom ukończenia studiów wyższych potwierdzający uzyskanie tytułu zawodowego magistra inżyniera architekta                                   Dyplom studiów wyższych potwierdzający uzyskanie tytułu zawodowego magistra inżyniera architekta
+ – Politechnika Białostocka – Politechnika Gdańska – Politechnika Łódzka – Politechnika Śląska – Zachodniopomorski Uniwersytet Technologiczny w Szczecinie – Politechnika Warszawska – Politechnika Krakowska – Politechnika Wrocławska   – Krakowska Akademia im. Andrzeja Frycza Modrzewskiego   – Wyższa Szkoła Ekologii i Zarządzania w Warszawie           – Politechnika Lubelska    – Uniwersytet Techniczno-Przyrodniczy im. Jana i Jędrzeja Śniadeckich w Bydgoszczy    – Politechnika Poznańska    – Uniwersytet Zielonogórski  – Politechnika Rzeszowska   – Sopocka Szkoła Wyższa (16 pastaba)    – Sopocka Akademia Nauk Stosowanych    Politechnika Świętokrzyska
+ Zaświadczenie o członkostwie w okręgowej izbie architektów / Zaświadczenie Krajowej Rady Izby Architektów RP potwierdzające posiadanie kwalifikacji do wykonywania zawodu architekta zgodnych z wymaganiami wynikającymi z przepisów prawa Unii Europejskiej osoby nie będącej członkiem Izby
+ 2007–2008 m.                   2003–2004 m.     2011–2012 m.              2008–2009 m.    2011–2012 m.        2007–2008 m.   2008–2009 m.     2015–2016 m.   2021–2022 m.     2012–2013 m.
+
+ 22.
+ Portugalija /  Portugal
+ Carta de curso de licenciatura em Arquitectura                                                          Carta de Curso de Licenciatura em Arquitectura e Urbanismo   Para os cursos iniciados a partir do ano académico de 1991–1992 m.   Mestrado integrado em Arquitectura                Carta de curso de Mestrado integrado em Arquitectura                                                   Carta de curso de Mestrado Integrado em Arquitectura e Urbanismo     Diploma de Mestre em Arquitectura         Carta de Curso, Grau de Licenciado   Carta de curso de mestre em Arquitectura   Certidão de Licenciatura em Arquitectura   Diploma de Mestrado Integrado em Arquitectu
+ – Faculdade de arquitectura da Universidade técnica de Lisboa – Faculdade de arquitectura da Universidade do Porto – Escola Superior Artística do Porto – Faculdade de Ciências e Tecnologia da Universidade de Coimbra   – Universidade Lusíada de Lisboa   – Faculdade de Arquitectura e Artes da Universidade Lusíada de Vila Nova de Famalicão   – Universidade Lusófona de Humanidades e Tecnologia    – Instituto Superior Manuel Teixeira Gomes    – Universidade do Minho    – Instituto Superior Técnico da Universidade Técnica de Lisboa    – ISCTE-Instituto Universitário de Lisboa          – Escola Superior Gallaecia    – UPT Universidade Portucalense Infante D. Henrique   – Faculdade de Arquitectura e Artes da Universidade Lusíada do Porto      – Universidade Autónoma de Lisboa   – Universidade Técnica de Lisboa (Instituto Superior Técnico)    – Escola Superior Artística do Porto    – Universidade Lusófona do Porto    – Universidade do Minho    – ISCTE-Instituto Universitário de Lisboa    – Universidade Lusíada de Vila Nova de Famalicão    – Universidade Lusófona de Humanidades e Tecnologias    – Faculdade de Arquitectura da Universidade Técnica de Lisboa    – Universidade de Évora    – Escola Superior Artística do Porto (ESAP)          – Instituto Superior Manuel Teixeira Gomes    – Universidade Lusíada do Porto      – Universidade Fernando Pessoa        – ESG/Escola Superior Gallaecia    – Universidade Lusíada de Lisboa    – Universidade da Beira Interior    – Universidade de Coimbra    – Universidade de Évora      – Universidade do Porto      Universidade Católica Portuguesa Centro Regional das Beiras    Universidade Católica Portuguesa Centro Regional das Beiras
+ Certificado de cumprimento dos pré-requisitos de qualificação para inscrição na Ordem dos Arquitectos, emitido pela competente Ordem dos Arquitectos
+ 1988–1989 m.               1986–1987 m.   1993–1994 m.       1995–1996 m.     1997–1998 m.     1997–1998 m.   1998–1999 m.     1998–1999 m.           2002–2003 m.   2021–2022 m.     1991–1992 m.       2001–2002 m.   2001–2002 m.     2003–2004 m.   2005–2006 m.   1997–1998 m.   1999–2000 m.     2006–2007 m.     1995–1996 m.     2008–2009 m.     2007–2008 m.   1988–1989 m. (Licenciatura)   2007–2008 m. (Mestrado)   2006–2007 m.     2006–2007 m.     2006–2007 m.       2002–2003 m.   1988–1989 m.   2003–2004 m.   2008–2009 m.   2001–2002 m.      2003–2004 m.     2001–2002 m.     2001–2002 m.
+
+ 23.
+ Rumunija / România
+ Diploma de arhitect                         Diploma de licenţă (15 pastaba)                                 Diploma de licenţă și master
+ – Universitatea de arhitectură şi urbanism „ION MINCU“     – Universitatea „Politeh­ nică“ din Timişoara   – Universitatea Tehnică din Cluj–Napoca   – Universitatea Tehnică „Gheorghe Asachi“ din Iaşi   –Universitatea Spiru Haret – Facultatea de Arhitectură   – Universitatea de arhitectură şi urbanism „ION MINCU“   – Universitatea „Politeh­ nică“ din Timişoara   – Universitatea Tehnică din Cluj–Napoca   – Universitatea Tehnică „Gheorghe Asachi“ din Iaşi   – Universitatea Spiru Haret – Facultatea de Arhitectură   – Universitatea de arhitectură şi urbanism „ION MINCU“   — Universitatea „Politehnică“ din Timişoara   – Universitatea Tehnică din Cluj–Napoca   – Universitatea Tehnică „Gheorghe Asachi“ din Iaşi   –Universitatea Spiru Haret – Facultatea de Arhitectură
+ Certificat de dobândire a dreptului de semnătură si de înscriere în Tabloul Naţional al Arhitecţilor
+ 2010–2011 m.       2011–2012 m.     2010–2011 m.     2007–2008 m.     2009–2010 m. 2011–2012 m.   2011–2012 m.                             2011–2012 m.
+
+ 24.
+ Slovėnija / Slovenija
+ Magister inženir arhitek­ ture / Magistrica inženirka arhitekture       Diploma o pridobljeni magistrski izobrazbi 2. Stopnje
+ Univerza v Ljubljani, Fakulteta za Arhitekturo         Univerza v Mariboru, Fakulteta za gradbeništvo, prometno inženirstvo in arhitekturo
+ Potrdilo Zbornice za arhitekturo in prostor o usposobljenosti za opravljanje nalog odgovornega projektanta arhitekture (galioja iki 2019 m. birželio 1 d.)   Potrdilo Zbornice za arhitekturo in prostor Slovenije o vpisu v imenik pooblaščenih arhitektov ali Potrdilo Zbornice za arhitekturo in prostor Slovenije o izpolnjevanju pogojev za vpis v imenik pooblaščenih arhitektov (nuo 2019 m. birželio 1 d.)
+ 2007–2008 m.
+
+ 25.
+ Slovakija /  Slovensko
+ Diplom inžiniera Architekta (titul Ing. arch.)             Diplom magistra umení (titul Mgr. art.)
+ – Slovenská technická univerzita v Bratislave, Fakulta architektúry, študijný odbor 5.1.1 Architektúra a urbanizmus   – Technická univerzita v Košiciach, Fakulta umení, študijný odbor 5.1.1. Architektúra a urbanizmus   – Vysoká škola výtvarných umení v Bratislave, študijný odbor 2.2.7 ‘Architektonická tvorba’
+ Certifikát vydaný Slovenskou komorou architektov na základe  3-ročnej praxe pod dohľadom a vykonania autorizačnej skúšky
+ 2007–2008 m.         2004–2005 m.       2007–2008 m.
+
+ 26.
+ Suomija /  Suomi /  Finland
+ Arkkitehdin tutkinto / Arkitektexamen
+ – Teknillinen korkeakoulu / Tekniska högskolan (Helsinki) – Tampereen teknillinen korkeakoulu /  Tammerfors tekniska högskola – Oulun yliopisto / Uleåborgs universitet – Aalto-yliopisto / Aaltouniversitetet – Tampereen teknillinen yliopisto / Tammerfors tekniska universitet (iki 2017–2018 m.) – Tampereen yliopisto / Tammerfors universitet (nuo 2018–2019 m.) – Oulun yliopisto – Tampereen teknillinen yliopisto – Aalto-yliopisto / Aaltouniversitetet
+
+ 1998–1999 m.                     2010–2011 m. 2010–2011 m. 2010–2011 m.
+
+ 27.
+ Švedija /  Sverige
+ Arkitektexamen
+ – Chalmers Tekniska Högskola AB  – Kungliga Tekniska Högskolan  – Lunds Universitet  – Umeå universitet
+
+ 1998–1999 m.     2009–2010 m.
+
+ 28.
  Jungtinė Karalystė / United Kingdom
- 1. Diplomas in architecture                                                           2. Degrees in architecture 3. Final examination 4. Examination in architecture 5. Examination Part II
- 1.– Universities – Colleges of Art – Schools of Art                                                       2. Universities 3. Architectural Association 4. Royal College of Art   5. Royal Institute of British Architects
- Certificate of architectural education, issued by the Architects Registration Board. The diploma and degree courses in architecture of the universities, schools and colleges of art should have met the requisite threshold standards as laid down in Article 46 of  Directive 2005/36/EB and in Criteria for validation published by the Validation Panel of the Royal Institute of British Architects and the Architects Registration Board. EU nationals who  possess the Royal Institute of British Architects Part I and Part II certificates, which are recognised by ARB as the competent authority, are eligible. Also EU nationals who do not possess the ARB recognised Part I and Part II certificates will be eligible for the Certificate of Architectural Education if they can satisfy the Board that their standard and length of education has met the requisite threshold standards of Article 46 of Directive 2005/36/EB and of the Criteria for validation
- 1988–1989 m.
+ 1. Diplomas in architecture  (14 pastaba)                         2. Degrees in architecture  (14 pastaba)   3. Final examination  (14 pastaba)   – Final Examination (ARB/RIBA Part 2)  (14 pastaba)   4. Examination in architecture (14 pastaba)   5. Examination Part II (14 pastaba)   6. Master of Architecture (14 pastaba)                                                                     7. Graduate Diploma in Architecture (14 pastaba)    8. Professional Diploma in Architecture  (14 pastaba)      9. Graduate Diploma in Architecture / MArch Architecture (14 pastaba)    10. Postgraduate Diploma in Architecture  (14 pastaba)    11. MArch Architecture (ARB/RIBA Part 2) (14 pastaba)        12. Master of Architecture (MArch) (14 pastaba)                     13. Postgraduate Diploma in Architecture and Architectural Conservation (14 pastaba)    14. Postgraduate Diploma in Architecture and URBAN Design (14 pastaba)    15. MPhil in Environmental Design in Architecture (Option B) (14 pastaba)    – MPhil in Architecture and URBAN Design  (14 pastaba)   16. Professional Diploma in Architecture: Advanced Environmental and Energy Studies  (14 pastaba)    17. MArchD in Applied Design in Architecture  (14 pastaba)   18. M’Arch (14 pastaba)    19. Master of Architecture (International) (14 pastaba)    20. Master of Architecture with Honours (14 pastaba)   21. MArch (Architecture) (14 pastaba)    22. The degree of Master of Architecture in the College of Humanities and Social Science  (14 pastaba)    23. MArch Architecture (14 pastaba)        24. MArch: Master of Architecture (14 pastaba)    25. Master of Architecture with URBAN Planning (14 pastaba)    26. MArch Architecture: Collaborative Practice  (14 pastaba)    27. Master of Architecture M.Arch (14 pastaba)    28. Professional diploma in Designing Architecture (14 pastaba)    29. Master of Architecture in Architecture  (14 pastaba)    30. Master of Architecture, in Architecture  (14 pastaba)    31. Master of Architecture (MArch) in Architecture  (14 pastaba)    32. M.Arch in Architecture (14 pastaba)    33. MArch Architecture Part 2 (14 pastaba)    34. Master of Architecture (ARB/RIBA Part 2) (14 pastaba)    35. MArch Architecture with Collaborative Practice Research (ARB/RIBA Part 2) (14 pastaba)    36. MArch Sustainable Architecture (14 pastaba)
+ 1. – Universities   – Colleges of Art   – Schools of Art   – Cardiff University   – University for the Creative Arts   – Birmingham City University   – University of Nottingham   2. Universities     3. Architectural Association     – Architectural Association       4. Royal College of Art       5. Royal Institute of British Architects     6.– University of Liverpool   – Cardiff University   – University of Plymouth   – Queens University, Belfast   – Northumbria University   – University of Brighton   – University of Kent   – University of Ulster   – University of Edinburgh/Edinburgh School of Architecture and Landscape Architecture   – University of Newcastle upon Tyne   – University of Lincoln   – University of Huddersfield   – University of the West of England   – University of Westminster   – University for the Creative Arts   – University of Central Lancashire    – Coventry Universi   7. University College London       8. University of East London      – Northumbria University   9. University College London          10. – Leeds Metropolitan University – University of Edinburgh  – Sheffield Hallam University    11. – University College London      – University of Nottingham – University of East London   12. Birmingham City University)   – Arts University Bournemouth   – Leeds Metropolitan University   – Leeds Beckett University  (until 2014 Leeds Metropolitan University)   – University of Brighton    13. University of Edinburgh            14. University of Edinburgh          15. University of Cambridge        – University of Cambridge        16. University of East London/Centre for Alternative Technology          17. Oxford Brookes University        18. University of Portsmouth    19. University of Huddersfield       20. University of Liverpool       21. Kingston University     22. University of Edinburgh / Edinburgh School of Architecture and Landscape Architecture       23. University of the Arts London is the awarding body and the MArch Architecture is offered by Central Saint Martins   24. London South Bank University       25. University of Dundee       26. University of Sheffield       27. Hull School of Art and Design (Open University)   28. London Metropolitan University (qualification offered by the London School of Architecture)   29. De Montfort University       30. Liverpool John Moores University       31. Nottingham Trent University         32. Sheffield Hallam University     33. University of Greenwich     34. Arts University Bournemouth       35. University of Nottingham           36. The University of East London (qualification offered by the Centre for Alternative Technology)
+ Certificate of architectural education, issued by the Architects Registration Board.   The diploma and degree courses in architecture of the universities, schools and colleges of art should have met the requisite threshold standards as laid down in Article 46 of Directive 2005/36/EB and in Criteria for validation published by the Validation Panel of the Royal Institute of British Architects and the Architects Registration Board.   EU nationals who possess the Royal Institute of British Architects Part I and Part II certificates, which are recognised by ARB as the competent authority, are eligible. Also EU nationals who do not possess the ARB recognised Part I and Part II certificates will be eligible for the Certificate of Architectural Education if they can satisfy the Board that their standard and length of education has met the requisite threshold standards of Article 46 of Directive 2005/36/EB and of the Criteria for validation   An Architects Registration Board Part 3 Certificate of Architectural Education
+ 1988–1989 m.           2006–2007 m.   2008–2009 m.   2008–2009 m.   2008–2009 m.   1988–1989 m.           2011–2012 m.                     2006–2007 m.   2006–2007 m.   2007–2008 m.   2009–2010 m.   2009–2010 m.   2010–2011 m.   2006–2007 m.   2008–2009 m.   2009–2010 m.       2011–2012 m.    2011–2012 m.    2012–2013 m.    2011–2012 m.    2011–2012 m.    2013–2014 m.    2014–2015 m.    2017–2018 m.    2006–2007 m.        2007–2008 m.      2008–2009 m.    2008–2009 m.         2007–2008 m. 2008–2009 m. 2009–2010 m.   2011–2012 m.     2013–2014 m. 2013–2014 m.   2010–2011 m.   2011–2012 m.   2011–2012 m. 2014–2015 m. 2015–2016 m.           2008–2009 m.           2008–2009 m.         2009–2010 m.       2013–2014 m.       2008–2009 m.           2011–2012 m.       2011–2012 m.   2012–2013 m.       2013–2014 m.       2013–2014 m.     2012–2013 m.           2015–2016 m.         2015–2016 m.       2015–2016 m.       2015–2016 m.       2015–2016 m.     2016–2017 m.       2011–2012 m.       2011–2012 m.       2012–2013 m.         2013–2014 m.     2013–2014 m.     2013–2014 m.       2017–2018 m.           2017–2018 m.
+
+Pastabos:
+1. Abu pavadinimai – „Università degli studi di (miestas)“ ir „Università di (miestas)“ – yra lygiaverčiai, jais nurodomas tas pats universitetas.
+2. Nuo 2016 m. spalio mėn. pavadinimas pakeistas į „Università degli Studi della Campania „Luigi Vanvitelli“.
+3. Iki 2008–2009 m.
+4. Iki 2003–2004 m.
+5. Iki 2003–2004 m.
+6. Iki 2004–2005 m.
+7. Iki 2008–2009 m.
+8. Iki 2004–2005 m.
+9. Iki 2008–2009 m.
+10. Iki 2009–2010 m.
+11. Iki 2009–2010 m.
+12. Iki 2009–2010 m.
+13. Iki 2009–2010 m.
+14. Išduotiems iki 2021 m. sausio 1 d.
+15. Formalios kvalifikacijos įrodymai pavadinimu „Diploma de licenţă“ išduoti tik 2017 m. studijas baigusiems absolventams.
+16. Iki 2022 m. vasario 28 d.
+
+Priedo pakeitimai:
+[Nr. XV-496](../../pakeitimai/2025/XV-496.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17650
 
 Lietuvos Respublikos
 reglamentuojamų profesinių
@@ -8107,9 +8986,10 @@ kvalifikacijų pripažinimo įstatymo
 
 ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
-1. 2005 m. rugsėjo 7 d. Europos Parlamento ir Tarybos direktyva 2005/36/EB dėl profesinių kvalifikacijų pripažinimo su paskutiniais pakeitimais, padarytais 2024 m. vasario 7 d. Europos Parlamento ir Tarybos direktyva (ES) 2024/505.
+1. 2005 m. rugsėjo 7 d. Europos Parlamento ir Tarybos direktyva 2005/36/EB dėl profesinių kvalifikacijų pripažinimo su paskutiniais pakeitimais, padarytais 2024 m. kovo 5 d. Komisijos deleguotuoju sprendimu (ES) 2024/1395.
 Punkto pakeitimai:
 [Nr. XIV-3013](../../pakeitimai/2024/XIV-3013.md), 2024-10-03, paskelbta TAR 2024-10-10, i. k. 2024-17778
+[Nr. XV-496](../../pakeitimai/2025/XV-496.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17650
 
 2. 2018 m. birželio 28 d. Europos Parlamento ir Tarybos direktyva (ES) 2018/958 dėl proporcingumo patikros prieš priimant naujas profesijų reglamentavimo nuostatas.
 
@@ -8161,3 +9041,8 @@ Lietuvos Respublikos reglamentuojamų profesinių kvalifikacijų pripažinimo į
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-3013](../../pakeitimai/2024/XIV-3013.md), 2024-10-03, paskelbta TAR 2024-10-10, i. k. 2024-17778
 Lietuvos Respublikos reglamentuojamų profesinių kvalifikacijų pripažinimo įstatymo Nr. X-1478 29, 31 straipsnių ir 6 priedo pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-496](../../pakeitimai/2025/XV-496.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17650
+Lietuvos Respublikos reglamentuojamų profesinių kvalifikacijų pripažinimo įstatymo Nr. X-1478 11, 29, 32, 42, 61 straipsnių, 3 ir 6 priedų pakeitimo įstatymas
