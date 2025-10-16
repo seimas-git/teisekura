@@ -169,22 +169,13 @@ Papildyta straipsnio dalimi:
 
 13 straipsnis. Topografijos registravimas ir skelbimas
 
-1. Topografija registruojama Lietuvos Respublikos topografijų registre.
+1. Topografijas registruoja Valstybinis patentų biuras.
 
-2. Lietuvos Respublikos topografijų registro valdytoja yra Lietuvos Respublikos teisingumo ministerija, registro tvarkytojas – Valstybinis patentų biuras. Lietuvos Respublikos Vyriausybė gali skirti papildomą registro tvarkytoją.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-266](../../pakeitimai/2017/XIII-266.md), 2017-03-30, paskelbta TAR 2017-04-12, i. k. 2017-06266
-
-3. Lietuvos Respublikos topografijų registro objektų registravimo tvarką, registro duomenų tvarkymą reglamentuoja Lietuvos Respublikos topografijų registro nuostatai.
-
-4. Apie registravimą skelbiama Valstybinio patentų biuro oficialiame biuletenyje.
-
-5. Neteko galios nuo 2017-07-01
-Straipsnio dalies naikinimas:
-[Nr. XIII-266](../../pakeitimai/2017/XIII-266.md), 2017-03-30, paskelbta TAR 2017-04-12, i. k. 2017-06266
+2. Apie topografijų registravimą skelbiama Valstybinio patentų biuro oficialiame biuletenyje.
 
 Straipsnio pakeitimai:
 [Nr. XI-2398](../../pakeitimai/2012/XI-2398.md), 2012-11-08, Žin., 2012, Nr. 135-6872 (2012-11-22), i. k. 1121010ISTA0XI-2398
+[Nr. XV-495](../../pakeitimai/2025/XV-495.md), 2025-10-16, paskelbta TAR 2025-10-21, i. k. 2025-17510
 
 14 straipsnis. Protesto pareiškimas
 
@@ -218,7 +209,9 @@ IŠIMTINIŲ TEISIŲ PERDAVIMAS
 
 1. Išimtinės teisės į topografiją kitam asmeniui visiškai arba iš dalies perduodamos pagal rašytinę sutartį.
 
-2. Išimtinių teisių į topografiją perdavimo sutartis galioja tik įrašius sutartį į Lietuvos Respublikos topografijų registrą.
+2. Neteko galios nuo 2025-10-22
+Straipsnio dalies naikinimas:
+[Nr. XV-495](../../pakeitimai/2025/XV-495.md), 2025-10-16, paskelbta TAR 2025-10-21, i. k. 2025-17510
 
 3. Išimtinės teisės į topografiją gali būti paveldimos įstatymų nustatyta tvarka.
 
@@ -226,7 +219,9 @@ IŠIMTINIŲ TEISIŲ PERDAVIMAS
 
 1. Topografijos savininkas turi teisę suteikti kitam asmeniui išimtinę ar neišimtinę licenciją naudoti topografiją.
 
-2. Licencinė sutartis įrašoma į Lietuvos Respublikos topografijų registrą, kai pateikiamas vienos iš licencinės sutarties šalių prašymas.
+2. Neteko galios nuo 2025-10-22
+Straipsnio dalies naikinimas:
+[Nr. XV-495](../../pakeitimai/2025/XV-495.md), 2025-10-16, paskelbta TAR 2025-10-21, i. k. 2025-17510
 Straipsnio dalies pakeitimai:
 [Nr. XI-2398](../../pakeitimai/2012/XI-2398.md), 2012-11-08, Žin., 2012, Nr. 135-6872 (2012-11-22), i. k. 1121010ISTA0XI-2398
 
@@ -404,3 +399,8 @@ Lietuvos Respublikos puslaidininkinių gaminių topografijų teisinės apsaugos 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-266](../../pakeitimai/2017/XIII-266.md), 2017-03-30, paskelbta TAR 2017-04-12, i. k. 2017-06266
 Lietuvos Respublikos puslaidininkinių gaminių topografijų teisinės apsaugos įstatymo Nr. VIII-791 13 straipsnio pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-495](../../pakeitimai/2025/XV-495.md), 2025-10-16, paskelbta TAR 2025-10-21, i. k. 2025-17510
+Lietuvos Respublikos puslaidininkinių gaminių topografijų teisinės apsaugos įstatymo Nr. VIII-791 13, 16 ir 17 straipsnių pakeitimo įstatymas
