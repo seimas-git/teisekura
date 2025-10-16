@@ -13,9 +13,9 @@ BENDROSIOS NUOSTATOS
 
 1 straipsnis. Įstatymo tikslas ir paskirtis
 
-1. Šio įstatymo tikslas – reglamentuoti ginklų, ginklų priedėlių, šaudmenų, jų dalių apyvartą siekiant užtikrinti žmogaus, visuomenės ir valstybės saugumą.
+1. Šio įstatymo tikslas – reglamentuoti ginklų, ginklų priedėlių, šaudmenų, jų pagrindinių dalių apyvartą siekiant užtikrinti žmogaus, visuomenės ir valstybės saugumą.
 
-2. Šio įstatymo paskirtis – nustatyti ginklų, ginklų priedėlių ir šaudmenų klasifikavimo į kategorijas nuostatas, ginklų, ginklų priedėlių, šaudmenų, jų dalių apyvartos ir jos kontrolės teisinius pagrindus ir subjektų, kurių veikla susijusi su ginklais, ginklų priedėliais, šaudmenimis ir jų dalimis, teises ir pareigas.
+2. Šio įstatymo paskirtis – nustatyti ginklų, ginklų priedėlių ir šaudmenų klasifikavimo į kategorijas nuostatas, ginklų, ginklų priedėlių, šaudmenų, jų pagrindinių dalių apyvartos ir jos kontrolės teisinius pagrindus ir subjektų, kurių veikla susijusi su ginklais, ginklų priedėliais, šaudmenimis ir jų pagrindinėmis dalimis, teises ir pareigas.
 
 3. Šio įstatymo nuostatos netaikomos:
 
@@ -29,9 +29,7 @@ BENDROSIOS NUOSTATOS
 
 5) lankams ir jų strėlėms;
 
-6) karinei įrangai, išskyrus A, B, C, D kategorijų ginklus, ginklų priedėlius, šaudmenis, jų dalis;
-Straipsnio punkto pakeitimai:
-[Nr. XIV-1740](../../pakeitimai/2022/XIV-1740.md), 2022-12-22, paskelbta TAR 2023-01-04, i. k. 2023-00152
+6) karinei įrangai, išskyrus A, B, C, D kategorijų ginklus, ginklų priedėlius, šaudmenis, jų pagrindines dalis;
 
 7) pirotechnikos priemonėms ir jų paleidimo įtaisams;
 
@@ -39,17 +37,22 @@ Straipsnio punkto pakeitimai:
 
 9) sprogstamosioms medžiagoms.
 
-4. Daiktų ir įrenginių modelius ginklams, ginklų priedėliams, šaudmenims, jų dalims ir konkrečiai jų kategorijai šio įstatymo 7 straipsnio 5 dalyje nustatyta tvarka priskiria Lietuvos Respublikos Vyriausybės arba jos įgaliotos institucijos sudaryta ekspertų komisija.
+4. Daiktų ir įrenginių modelius ginklams, ginklų priedėliams, šaudmenims, jų pagrindinėms dalims ir konkrečiai jų kategorijai šio įstatymo 7 straipsnio 5 dalyje nustatyta tvarka priskiria Lietuvos Respublikos Vyriausybės arba jos įgaliotos institucijos sudaryta ekspertų komisija.
 
-5. Specialiojo statuso subjektų veiklai, susijusiai su ginklų, ginklų priedėlių, šaudmenų, jų dalių apyvarta, galioja jų veiklą reglamentuojantys įstatymai ir specialiojo statuso subjekto vadovo priimti teisės aktai, išskyrus šio įstatymo nustatytus atvejus.
+5. Specialiojo statuso subjektų veiklai, susijusiai su ginklų, ginklų priedėlių, šaudmenų, jų pagrindinių dalių apyvarta, galioja jų veiklą reglamentuojantys įstatymai ir specialiojo statuso subjekto vadovo priimti teisės aktai, išskyrus šio įstatymo nustatytus atvejus.
 
 6. Šio įstatymo nuostatos suderintos su Europos Sąjungos teisės aktais, nurodytais šio įstatymo priede.
+
+Straipsnio pakeitimai:
+[Nr. XV-483](../../pakeitimai/2025/XV-483.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17642
 
 2 straipsnis. Pagrindinės šio įstatymo sąvokos
 
 1. Automatinis šaunamasis ginklas – šaunamasis ginklas, kuris po kiekvieno šūvio užsitaiso automatiškai ir kuriuo, vieną kartą nuspaudus nuleistuką, galima iššauti daugiau kaip vieną kartą.
 
-2. Civilinė ginklų, ginklų priedėlių, šaudmenų, jų dalių apyvarta (toliau – civilinė apyvarta) – ginklų, ginklų priedėlių, šaudmenų, jų dalių gamyba, taisymas, perdirbimas, pardavimas, perdavimas, įgijimas, dovanojimas, laikymas, saugojimas, gabenimas, nešiojimasis, naudojimas, paėmimas, realizavimas, sunaikinimas, eksportas, importas, vežimas, reeksportas (kaip tai apibrėžta Reglamento (ES) Nr. 258/2012 2 straipsnyje), kai šią veiklą vykdo fiziniai ir juridiniai asmenys, kitos organizacijos ar jų padaliniai, išskyrus specialiojo statuso subjektus.
+2. Civilinė ginklų, ginklų priedėlių, šaudmenų, jų pagrindinių dalių apyvarta (toliau – civilinė apyvarta) – ginklų, ginklų priedėlių, šaudmenų, jų pagrindinių dalių apyvarta, kai šią veiklą vykdo fiziniai ir juridiniai asmenys, kitos organizacijos ar jų padaliniai, išskyrus specialiojo statuso subjektus.
+Straipsnio dalies pakeitimai:
+[Nr. XV-483](../../pakeitimai/2025/XV-483.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17642
 
 3. Dujinis ginklas – šaunamasis ginklas, sukonstruotas ar pritaikytas šaudyti tik kenksmingosiomis, dirginamosiomis ar kitomis dujinėmis veikliosiomis medžiagomis, jų užtaisais ar imitaciniais šaudmenimis.
 
@@ -69,7 +72,9 @@ Straipsnio punkto pakeitimai:
 
 11. Ginklas – daiktas ar įrenginys, sukonstruoti arba pritaikyti taikiniams naikinti, žaloti ar kitaip jiems paveikti.
 
-12. Ginklininkas – fizinis asmuo, atsakingas už subjekto, kuris verčiasi šiame įstatyme nustatyta licencijuojama veikla, ar jo padalinio ginklų, ginklų priedėlių, šaudmenų, jų dalių gabenimą, priėmimą, laikymą, išdavimą, apskaitą.
+12. Ginklininkas – fizinis asmuo, atsakingas už subjekto, kuris verčiasi šiame įstatyme nustatyta licencijuojama veikla, ar jo padalinio ginklų, ginklų priedėlių, šaudmenų, jų pagrindinių dalių gabenimą, priėmimą, laikymą, išdavimą, apskaitą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-483](../../pakeitimai/2025/XV-483.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17642
 
 13. Ginklo ir (ar) šaudmenų gabenimas – ginklo ir (ar) šaudmenų pervežimas, pernešimas ir kiti transportavimo būdai tokiomis sąlygomis, kurios užtikrina, kad nebūtų galimybės ginklo ir (ar) šaudmenų panaudoti nedelsiant.
 
@@ -85,29 +90,49 @@ Straipsnio punkto pakeitimai:
 
 19. Ginklo priedėlis – duslintuvas, kompensatorius, lazerinis, optinis ir naktinis taikikliai.
 
-20. Ginklo priedėlio dalis – bet kuri dalis, būtina, kad ginklo priedėlis veiktų.
+20. Neteko galios nuo 2026-01-01
+Straipsnio dalies naikinimas:
+[Nr. XV-483](../../pakeitimai/2025/XV-483.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17642
 
 21. Ginklo taisymas – ginklo defektų šalinimas.
 
-22. Ginklų, ginklų priedėlių, šaudmenų, jų dalių apyvarta – ginklų, ginklų priedėlių, šaudmenų, jų dalių gamyba, taisymas, perdirbimas, pardavimas, perdavimas, įgijimas, dovanojimas, laikymas, saugojimas, gabenimas, nešiojimasis, naudojimas, paėmimas, realizavimas, sunaikinimas, eksportas, importas, vežimas, reeksportas (kaip tai apibrėžta Reglamento (ES) Nr. 258/2012 2 straipsnyje).
+22. Ginklų, ginklų priedėlių, šaudmenų, jų pagrindinių dalių apyvarta (toliau – ginklų, ginklų priedėlių, šaudmenų, jų dalių apyvarta) – ginklų, ginklų priedėlių, šaudmenų, jų pagrindinių dalių gamyba, taisymas, perdirbimas, pardavimas, perdavimas, įgijimas, dovanojimas, laikymas, saugojimas, gabenimas, nešiojimasis, naudojimas, paėmimas, realizavimas, sunaikinimas, eksportas, importas, vežimas, reeksportas (kaip apibrėžiama Reglamento (ES) Nr. 258/2012 2 straipsnyje).
+Straipsnio dalies pakeitimai:
+[Nr. XV-483](../../pakeitimai/2025/XV-483.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17642
 
-23. Ginklų, ginklų priedėlių, šaudmenų, jų dalių eksportas (toliau – ginklų eksportas) – ginklų, ginklų priedėlių, šaudmenų, jų dalių išvežimas iš Lietuvos Respublikos muitų teritorijos į Europos Sąjungos muitų teritorijai nepriskiriamas šalis arba teritorijas.
+23. Ginklų, ginklų priedėlių, šaudmenų, jų pagrindinių dalių eksportas (toliau – ginklų eksportas) – ginklų, ginklų priedėlių, šaudmenų, jų pagrindinių dalių išvežimas iš Lietuvos Respublikos muitų teritorijos į Europos Sąjungos muitų teritorijai nepriskiriamas šalis arba teritorijas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-483](../../pakeitimai/2025/XV-483.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17642
 
-24. Ginklų, ginklų priedėlių, šaudmenų, jų dalių gabenimas tranzitu (toliau – ginklų gabenimas tranzitu) – ginklų, ginklų priedėlių, šaudmenų, jų dalių, neturinčių Europos Sąjungos prekių muitinio statuso, vežimas per Europos Sąjungos muitų teritoriją iš vienos šiai teritorijai nepriskiriamos šalies ar teritorijos į kitą šiai teritorijai nepriskiriamą šalį ar teritoriją.
+24. Ginklų, ginklų priedėlių, šaudmenų, jų pagrindinių dalių gabenimas tranzitu (toliau – ginklų gabenimas tranzitu) – ginklų, ginklų priedėlių, šaudmenų, jų pagrindinių dalių, neturinčių Europos Sąjungos prekių muitinio statuso, vežimas per Europos Sąjungos muitų teritoriją iš vienos šiai teritorijai nepriskiriamos šalies ar teritorijos į kitą šiai teritorijai nepriskiriamą šalį ar teritoriją.
+Straipsnio dalies pakeitimai:
+[Nr. XV-483](../../pakeitimai/2025/XV-483.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17642
 
-25. Ginklų, ginklų priedėlių, šaudmenų, jų dalių gamyba – ginklų, ginklų priedėlių, šaudmenų, jų dalių gaminimas, ginklų, ginklų priedėlių, šaudmenų dalių surinkimas į visumą.
+25. Ginklų, ginklų priedėlių, šaudmenų, jų pagrindinių dalių gamyba (toliau – ginklų, ginklų priedėlių, šaudmenų, jų dalių gamyba) – ginklų, ginklų priedėlių, šaudmenų, jų pagrindinių dalių gaminimas, pagrindinių ginklų, ginklų priedėlių, šaudmenų dalių surinkimas į visumą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-483](../../pakeitimai/2025/XV-483.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17642
 
-26. Ginklų, ginklų priedėlių, šaudmenų, jų dalių importas (toliau – ginklų importas) – ginklų, ginklų priedėlių, šaudmenų, jų dalių įvežimas į Lietuvos Respublikos muitų teritoriją iš Europos Sąjungos muitų teritorijai nepriskiriamų šalių arba teritorijų.
+26. Ginklų, ginklų priedėlių, šaudmenų, jų pagrindinių dalių importas (toliau – ginklų importas) – ginklų, ginklų priedėlių, šaudmenų, jų pagrindinių dalių įvežimas į Lietuvos Respublikos muitų teritoriją iš Europos Sąjungos muitų teritorijai nepriskiriamų šalių arba teritorijų.
+Straipsnio dalies pakeitimai:
+[Nr. XV-483](../../pakeitimai/2025/XV-483.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17642
 
-27. Ginklų, ginklų priedėlių, šaudmenų, jų dalių partija (toliau – ginklų partija) – tam tikras kiekis vienu metu vieno siuntėjo vienam gavėjui siunčiamų ginklų, ginklų priedėlių, šaudmenų, jų dalių, kuriems taikoma ta pati muitinės procedūra.
+27. Ginklų, ginklų priedėlių, šaudmenų, jų pagrindinių dalių partija (toliau – ginklų partija) – tam tikras kiekis vienu metu vieno siuntėjo vienam gavėjui siunčiamų ginklų, ginklų priedėlių, šaudmenų, jų pagrindinių dalių, kuriems taikoma ta pati muitinės procedūra.
+Straipsnio dalies pakeitimai:
+[Nr. XV-483](../../pakeitimai/2025/XV-483.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17642
 
-28. Ginklų, ginklų priedėlių, šaudmenų, jų dalių vežimas (toliau – ginklų vežimas) – ginklų, ginklų priedėlių, šaudmenų, jų dalių išvežimas iš Lietuvos Respublikos į kitą Europos Sąjungos valstybę narę arba įvežimas iš kitos Europos Sąjungos valstybės narės į Lietuvos Respubliką.
+28. Ginklų, ginklų priedėlių, šaudmenų, jų pagrindinių dalių vežimas (toliau – ginklų vežimas) – ginklų, ginklų priedėlių, šaudmenų, jų pagrindinių dalių išvežimas iš Lietuvos Respublikos į kitą Europos Sąjungos valstybę narę arba įvežimas iš kitos Europos Sąjungos valstybės narės į Lietuvos Respubliką.
+Straipsnio dalies pakeitimai:
+[Nr. XV-483](../../pakeitimai/2025/XV-483.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17642
 
 29. Ginklų, ginklų priedėlių, šaudmenų klasifikacija – šiame įstatyme nustatytas ginklų, ginklų priedėlių ir šaudmenų priskyrimas pagal jų pavojingumą vienai iš kategorijų (A, B, C arba D). Pavojingiausi yra A kategorijos ginklai, jų priedėliai ir šaudmenys, mažiausiai pavojingi – D kategorijos ginklai.
 
-30. Ginklų prekybos tarpininkas (toliau – tarpininkas) – Europos fizinis asmuo ar Europos juridinis asmuo (išskyrus prekiautoją), kurių vykdomą prekybą ar verslą visiškai arba iš dalies sudaro derybos dėl šaunamųjų ginklų, ginklų priedėlių, šaudmenų, jų dalių pirkimo, pardavimo, tiekimo sandorių organizavimo, taip pat tokių sandorių organizavimas arba šaunamųjų ginklų, ginklų priedėlių, šaudmenų, jų dalių perdavimo Lietuvos Respublikoje, iš vienos Europos Sąjungos valstybės narės ar Europos ekonominės erdvės valstybės į kitą Europos Sąjungos valstybę narę ar Europos ekonominės erdvės valstybę, iš vienos Europos Sąjungos valstybės narės ar Europos ekonominės erdvės valstybės į trečiąją šalį ar iš trečiosios šalies į Europos Sąjungos valstybę narę ar Europos ekonominės erdvės valstybę organizavimas.
+30. Ginklų prekybos tarpininkas (toliau – tarpininkas) – Europos fizinis asmuo ar Europos juridinis asmuo (išskyrus prekiautoją), kurių vykdomą prekybą ar verslą visiškai arba iš dalies sudaro derybos dėl šaunamųjų ginklų, ginklų priedėlių, šaudmenų, jų pagrindinių dalių pirkimo, pardavimo, tiekimo sandorių organizavimo, taip pat tokių sandorių organizavimas arba šaunamųjų ginklų, ginklų priedėlių, šaudmenų, jų pagrindinių dalių perdavimo Lietuvos Respublikoje, iš vienos Europos Sąjungos valstybės narės ar Europos ekonominės erdvės valstybės į kitą Europos Sąjungos valstybę narę ar Europos ekonominės erdvės valstybę, iš vienos Europos Sąjungos valstybės narės ar Europos ekonominės erdvės valstybės į trečiąją šalį ar iš trečiosios šalies į Europos Sąjungos valstybę narę ar Europos ekonominės erdvės valstybę organizavimas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-483](../../pakeitimai/2025/XV-483.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17642
 
-31. Ginklų, šaudmenų, tūtelių ar kulkų kolekcija – ginklų, šaudmenų ir (ar) jų dalių, turinčių istorinę, kultūrinę, kriminalistinę ar pažintinę vertę, rinkinys.
+31. Ginklų, šaudmenų, tūtelių ar kulkų kolekcija – ginklų, šaudmenų ir (ar) jų pagrindinių dalių, turinčių istorinę, kultūrinę, kriminalistinę ar pažintinę vertę, rinkinys.
+Straipsnio dalies pakeitimai:
+[Nr. XV-483](../../pakeitimai/2025/XV-483.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17642
 
 32. Ilgasis šaunamasis ginklas – bet kuris kitas šaunamasis ginklas, išskyrus trumpąjį šaunamąjį ginklą.
 
@@ -115,9 +140,13 @@ Straipsnio punkto pakeitimai:
 
 34. Imitacinis šaudmuo – šaudmuo be sviedinio (susidedantis iš tūtos, kapsulės, parako užtaiso ir kamščio; kamščio gali nebūti) šūviui iš šaunamojo ginklo imituoti.
 
-35. Išankstinis sutikimas dėl ginklų, ginklų priedėlių, šaudmenų, jų dalių vežimo (toliau – išankstinis sutikimas dėl ginklų vežimo) – dokumentas, kuriuo Europos Sąjungos valstybės narės kompetentinga institucija patvirtina, kad neprieštarauja dėl jame nurodytų ginklų, ginklų priedėlių, šaudmenų, jų dalių vežimo į šios valstybės teritoriją.
+35. Išankstinis sutikimas dėl ginklų, ginklų priedėlių, šaudmenų, jų pagrindinių dalių vežimo (toliau – išankstinis sutikimas dėl ginklų vežimo) – dokumentas, kuriuo Europos Sąjungos valstybės narės kompetentinga institucija patvirtina, kad neprieštarauja dėl jame nurodytų ginklų, ginklų priedėlių, šaudmenų, jų pagrindinių dalių vežimo į šios valstybės teritoriją.
+Straipsnio dalies pakeitimai:
+[Nr. XV-483](../../pakeitimai/2025/XV-483.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17642
 
-36. Kolekcininkas – Lietuvos Respublikos kultūros ministerijos ar jos įgaliotos įstaigos pripažintas fizinis, juridinis asmuo, kita organizacija ar jų padalinys, istoriniais, kultūriniais, moksliniais, techniniais, švietimo ar paveldo išsaugojimo tikslais renkantys šaunamuosius ginklus, jų šaudmenis, perdirbtus taip, kad jų nebūtų galima panaudoti pagal paskirtį, taip pat jų dalis, senovinius ginklus ir šaudmenis, nešaunamuosius ginklus ir visiškai netinkamus naudoti ginklus.
+36. Kolekcininkas – Lietuvos Respublikos kultūros ministerijos ar kultūros ministro įgaliotos įstaigos pripažintas fizinis, juridinis asmuo, kita organizacija ar jų padalinys, istoriniais, kultūriniais, moksliniais, techniniais, švietimo ar paveldo išsaugojimo tikslais renkantys šaunamuosius ginklus, jų šaudmenis, perdirbtus taip, kad jų nebūtų galima panaudoti pagal paskirtį, taip pat jų pagrindines dalis, senovinius ginklus ir šaudmenis, nešaunamuosius ginklus ir visiškai netinkamus naudoti ginklus.
+Straipsnio dalies pakeitimai:
+[Nr. XV-483](../../pakeitimai/2025/XV-483.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17642
 
 37. Kompensatorius – prie šaunamojo ginklo vamzdžio laibgalio tvirtinamas arba į šaunamojo ginklo konstrukciją integruotas įtaisas, kurio pagrindinė paskirtis mažinti ginklo atatranką.
 
@@ -131,13 +160,17 @@ Straipsnio punkto pakeitimai:
 
 42. Leidimas įsigyti ginklus – dokumentas, kuriuo patvirtinama, kad ne Lietuvos Respublikoje įregistruotas juridinis asmuo, kita organizacija ar jų padalinys arba nenuolatinis Lietuvos Respublikos gyventojas gali įsigyti leidime įrašytus ginklus. Šiuo leidimu taip pat suteikiama teisė įsigyti šaudmenų.
 
-43. Leidimas įvežti (išvežti) pavienius ginklus – dokumentas, kuriuo suteikiama teisė įvežti ginklus, ginklų priedėlius, šaudmenis, jų dalis į Lietuvos Respublikos muitų teritoriją iš Europos Sąjungos muitų teritorijai nepriskirtų šalių ir teritorijų arba išvežti iš Lietuvos Respublikos muitų teritorijos į Europos Sąjungos muitų teritorijai nepriskirtas šalis ir teritorijas, gabenti per Lietuvos Respublikos muitų teritoriją tranzitu Europos Sąjungos prekių muitinio statuso neturinčius leidime nurodytus ginklus, ginklų priedėlius, šaudmenis, jų dalis.
+43. Leidimas įvežti (išvežti) pavienius ginklus – dokumentas, kuriuo suteikiama teisė įvežti ginklus, ginklų priedėlius, šaudmenis, jų pagrindines dalis į Lietuvos Respublikos muitų teritoriją iš Europos Sąjungos muitų teritorijai nepriskirtų šalių ir teritorijų arba išvežti iš Lietuvos Respublikos muitų teritorijos į Europos Sąjungos muitų teritorijai nepriskirtas šalis ir teritorijas, gabenti per Lietuvos Respublikos muitų teritoriją tranzitu Europos Sąjungos prekių muitinio statuso neturinčius leidime nurodytus ginklus, ginklų priedėlius, šaudmenis, jų pagrindines dalis.
+Straipsnio dalies pakeitimai:
+[Nr. XV-483](../../pakeitimai/2025/XV-483.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17642
 
 44. Leidimas laikyti ginklus – dokumentas, kuriuo patvirtinama, kad fizinis, juridinis asmuo, kita organizacija ar jų padalinys turi teisę laikyti jame nurodytus ginklus.
 
 45. Leidimas nešiotis ginklus – dokumentas, kuriuo patvirtinama, kad fizinis asmuo turi teisę laikyti ir nešiotis jame nurodytus ginklus.
 
-46. Leidimas vežti ginklus, ginklų priedėlius, šaudmenis, jų dalis (toliau – leidimas vežti ginklus) – dokumentas, kuriuo suteikiama teisė vežti ginklus, ginklų priedėlius, šaudmenis, jų dalis iš vienos Europos Sąjungos valstybės narės į kitą Europos Sąjungos valstybę narę.
+46. Leidimas vežti ginklus, ginklų priedėlius, šaudmenis, jų pagrindines dalis (toliau – leidimas vežti ginklus) – dokumentas, kuriuo suteikiama teisė vežti ginklus, ginklų priedėlius, šaudmenis, jų pagrindines dalis iš vienos Europos Sąjungos valstybės narės į kitą Europos Sąjungos valstybę narę.
+Straipsnio dalies pakeitimai:
+[Nr. XV-483](../../pakeitimai/2025/XV-483.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17642
 
 47. Naktinis taikiklis – prie ginklo tvirtinamas ir ginklui nutaikyti į taikinį skirtas elektroninis prietaisas, kuriuo išryškinamas silpnai apšviestas arba neapšviestas taikinys arba kuriuo išryškinamas silpnai matomas ar nematomas taikinys, skleidžiantis infraraudonuosius spindulius arba kuris gali aptikti taikinį, skleidžiantį šilumą.
 
@@ -147,15 +180,34 @@ Straipsnio punkto pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1740](../../pakeitimai/2022/XIV-1740.md), 2022-12-22, paskelbta TAR 2023-01-04, i. k. 2023-00152
 
-50. Pavienis ginklas – ginklas, ginklo priedėlis, šaudmenys, jų dalys, kurie įvežami į Lietuvos Respublikos muitų teritoriją, išvežami iš jos ar gabenami per ją tranzitu, neturint tikslo jų realizuoti ar kitaip perduoti.
+491. Pagrindinė ginklo dalis (toliau – ginklo dalis) – ginklo, įskaitant šaunamąjį ginklą, dalis, specialiai sukurta ir (ar) pritaikyta, kad ginklas veiktų pagal paskirtį. Prie pagrindinių ginklo dalių nepriskiriamos dalys, kurios turi ūkinę ar buitinę paskirtį ir gali būti naudojamos pagal šią paskirtį.
+Papildyta straipsnio dalimi:
+[Nr. XV-483](../../pakeitimai/2025/XV-483.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17642
+
+492. Pagrindinė ginklo priedėlio dalis (toliau – ginklo priedėlio dalis) – dalis, būtina, kad ginklo priedėlis veiktų pagal paskirtį. Prie pagrindinių ginklo priedėlio dalių nepriskiriamos dalys, kurios turi ūkinę ar buitinę paskirtį ir gali būti naudojamos pagal šią paskirtį.
+Papildyta straipsnio dalimi:
+[Nr. XV-483](../../pakeitimai/2025/XV-483.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17642
+
+493. Pagrindinė šaudmens dalis (toliau – šaudmens dalis) – sviedinys su užtaisu, užtaisas, sprogdiklis, kapsulė, kapsulinė tūtelė.
+Papildyta straipsnio dalimi:
+[Nr. XV-483](../../pakeitimai/2025/XV-483.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17642
+
+494. Pagrindinė šaunamojo ginklo dalis (toliau – šaunamojo ginklo dalis) – vamzdis, rėmas, uoksas, įskaitant viršutinį ir apatinį uoksus, būgnelis, spyna (užraktas), spynos (užrakto) rėmas, šovinio lizdas (kai jis yra atskira dalis) ir į šaunamojo ginklo vamzdį įdedamas įdėklas (mažesnio kalibro vamzdis), jų pusgaminiai.
+Papildyta straipsnio dalimi:
+[Nr. XV-483](../../pakeitimai/2025/XV-483.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17642
+
+50. Pavienis ginklas – ginklas, ginklo priedėlis, šaudmenys, jų pagrindinės dalys, kurie įvežami į Lietuvos Respublikos muitų teritoriją, išvežami iš jos ar gabenami per ją tranzitu, neturint tikslo jų realizuoti ar kitaip perduoti.
+Straipsnio dalies pakeitimai:
+[Nr. XV-483](../../pakeitimai/2025/XV-483.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17642
 
 51. Pertaisomasis šaunamasis ginklas – šaunamasis ginklas, kuris po kiekvieno šūvio rankos veiksmu užtaisomas šaunamuoju mechanizmu iš dėtuvės ar būgnelio.
 
 52. Pneumatinis ginklas – nešaunamasis ginklas, iš kurio paleidžiamos kulkos ar kitokio sviedinio kryptingas judėjimas atsiranda dėl suspausto oro ar kitų dujų jėgos.
 
-53. Prekiautojas – fizinis ar juridinis asmuo, kita organizacija ar jų padalinys, kurių vykdomą veiklą ar verslą visiškai arba iš dalies sudaro ginklų, ginklų priedėlių, šaudmenų, jų dalių gamyba, prekyba, mainai, nuoma, panauda, taisymas ar perdirbimas arba šaudmenų, jų dalių gamyba, prekyba, mainai, perdirbimas.
+53. Prekiautojas – fizinis ar juridinis asmuo, kita organizacija ar jų padalinys, kurių vykdomą veiklą ar verslą visiškai arba iš dalies sudaro ginklų, ginklų priedėlių, šaudmenų, jų pagrindinių dalių gamyba, prekyba, mainai, nuoma, panauda, taisymas ar perdirbimas arba šaudmenų, jų pagrindinių dalių gamyba, prekyba, mainai, perdirbimas.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2535](../../pakeitimai/2024/XIV-2535.md), 2024-04-11, paskelbta TAR 2024-04-19, i. k. 2024-07268
+[Nr. XV-483](../../pakeitimai/2025/XV-483.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17642
 
 54. Profesinė veikla – fizinio, juridinio asmens, kitos organizacijos ar jų padalinių veikla, už kurią jie gauna pajamų ir kuriai vykdyti reikia nešiotis (naudoti) ginklus.
 
@@ -180,13 +232,17 @@ Straipsnio dalies pakeitimai:
 
 62. Šaudykla – vietovė, pritaikyta saugiai šaudyti.
 
-63. Šaudmens dalis – sviedinys, užtaisas, sprogdiklis, kapsulė, tūta, kapsulinė tūtelė, tūtelė.
+63. Neteko galios nuo 2026-01-01
+Straipsnio dalies naikinimas:
+[Nr. XV-483](../../pakeitimai/2025/XV-483.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17642
 
 64. Šaudmuo – tai, kuo šaudoma iš šaunamųjų ginklų.
 
 65. Šaunamasis ginklas – ginklas, iš kurio sprogstamųjų medžiagų degimo produktų slėgio jėga per vamzdį paleidžiamos kulkos, sviediniai arba kenksmingosios, dirginančiosios ar kitos dujinės veikliosios medžiagos mechaniškai, termiškai, chemiškai ar kitaip taikiniui per atstumą paveikti arba duodamas garso ar šviesos signalas. Šaunamaisiais ginklais šiame įstatyme laikomos ir pagrindinės šaunamųjų ginklų dalys.
 
-66. Šaunamojo ginklo dalis – šaunamojo ginklo sudėtinis elementas, būtinas tam, kad šaunamasis ginklas veiktų, įskaitant pistoleto (revolverio) rėmą, jo ir pagrindinių šaunamojo ginklo dalių pusgaminius. Vamzdis, rėmas, uoksas, įskaitant viršutinį ir apatinį uoksus, būgnelis, spyna (užraktas), spynos (užrakto) rėmas, šovinio lizdas (kai jis yra atskira dalis) ir į šaunamojo ginklo vamzdį įdedamas įdėklas (mažesnio kalibro vamzdis) priskiriami prie pagrindinių šaunamojo ginklo dalių.
+66. Neteko galios nuo 2026-01-01
+Straipsnio dalies naikinimas:
+[Nr. XV-483](../../pakeitimai/2025/XV-483.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17642
 
 67. Šovinys – šaudmuo, susidedantis iš tūtos ar tūtelės su kapsule, sviedžiamojo užtaiso, sviedinio.
 
@@ -365,9 +421,15 @@ Straipsnio punkto pakeitimai:
 
 1) priima sprendimą dėl daiktų, skleidžiančių radioaktyvųjį, elektromagnetinį, šviesos, šilumos, infragarso ar ultragarso spinduliavimą, pavojingą biologinį poveikį, pavojingas gyvybei ar sveikatai dujas ar kitokias pavojingas gyvybei ar sveikatai medžiagas arba energiją, pripažinimo ginklais, nurodytais šio įstatymo 3 straipsnio 20 punkte;
 
-2) įvertina naujai rinkoje atsiradusius daiktus, įrenginius dėl jų atitikties šiame įstatyme ginklo, ginklo priedėlio, šaudmens, jų dalies sąvokų apibrėžtims ir priima sprendimą dėl jų pripažinimo ginklais, ginklų priedėliais, šaudmenimis, jų dalimis bei priskyrimo tam tikrai kategorijai;
+2) įvertina kuriamus ir naujai rinkoje atsiradusius daiktus, įrenginius dėl jų atitikties šiame įstatyme apibrėžiamoms ginklo, ginklo priedėlio, šaudmens, jų dalies sąvokoms ir priima sprendimą dėl jų pripažinimo ginklais, ginklų priedėliais, šaudmenimis, jų dalimis bei priskyrimo tam tikrai kategorijai;
+Straipsnio punkto pakeitimai:
+[Nr. XV-483](../../pakeitimai/2025/XV-483.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17642
 
 3) įvertina naujus dujinių ginklų modelius, ar jų negalima perdirbti taip, kad sprogstamųjų medžiagų degimo produktų slėgio jėga per vamzdį būtų paleistos kulkos, sviediniai, ir priima sprendimą dėl tokių ginklų kategorijos.
+
+6. Šio straipsnio 5 dalyje nurodytus sprendimus ekspertų komisija, nurodyta šio įstatymo 1 straipsnio 4 dalyje, priima per 30 darbo dienų nuo šiems sprendimams priimti reikalingos informacijos ir (arba) dokumentų gavimo dienos. Šių sprendimų priėmimo ir ekspertų komisijos darbo organizavimo tvarką nustato Vyriausybė ar jos įgaliota institucija.
+Papildyta straipsnio dalimi:
+[Nr. XV-483](../../pakeitimai/2025/XV-483.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17642
 
 IV SKYRIUS
 Ginklų registras ir Ginklų APSKAITA
@@ -694,10 +756,10 @@ Straipsnio punkto pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1740](../../pakeitimai/2022/XIV-1740.md), 2022-12-22, paskelbta TAR 2023-01-04, i. k. 2023-00152
 
-3. Lietuvos Respublikoje verstis šio straipsnio 1 dalyje nurodyta veikla turi teisę valstybių narių paslaugų teikėjai, pateikę licencijas išduodančiai institucijai savo registracijos valstybėje narėje gautas licencijas ir (ar) leidimus verstis atitinkama veikla. Licencijas išduodanti institucija, patikrinusi pateiktos licencijos ir (ar) leidimo galiojimą ir gavusi licenciją ir (ar) leidimą išdavusios valstybės narės patikrintų asmenų, kurie dirba su licencijuojama veikla tiesiogiai susijusį darbą, sąrašus, išduoda rašytinį sutikimą verstis Lietuvos Respublikoje licencijuojama veikla (toliau – rašytinis sutikimas). Rašytinis sutikimas galioja neterminuotai.
-
+3. Lietuvos Respublikoje verstis šio straipsnio 1 dalyje nurodyta veikla turi teisę valstybių narių paslaugų teikėjai, pateikę licencijas išduodančiai institucijai savo registracijos valstybėje narėje gautas licencijas ir (ar) leidimus verstis atitinkama veikla. Licencijas išduodanti institucija, patikrinusi pateiktos licencijos ir (ar) leidimo galiojimą ir gavusi licenciją ir (ar) leidimą išdavusios valstybės narės patikrintų darbuotojų, kurie pagal jiems priskirtas darbo funkcijas turi teisę laikyti, nešioti, saugoti ir (ar) naudoti Europos fizinio asmens ar Europos juridinio asmens valdomus, naudojamus ir (ar) disponuojamus ginklus, ginklų priedėlius, šaudmenis, jų dalis (toliau – su licencijuojama veikla tiesiogiai susijęs darbas), sąrašus, išduoda rašytinį sutikimą verstis Lietuvos Respublikoje licencijuojama veikla (toliau – rašytinis sutikimas). Rašytinis sutikimas galioja neterminuotai.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1740](../../pakeitimai/2022/XIV-1740.md), 2022-12-22, paskelbta TAR 2023-01-04, i. k. 2023-00152
+[Nr. XV-483](../../pakeitimai/2025/XV-483.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17642
 
 4. Sprendimas dėl licencijos ar rašytinio sutikimo išdavimo priimamas ir licencija ar rašytinis sutikimas išduodami arba pateikiamas motyvuotas rašytinis atsisakymas išduoti licenciją ar rašytinį sutikimą ne vėliau kaip per 30 kalendorinių dienų nuo visų tinkamai įformintų dokumentų, nurodytų šio straipsnio 10 dalyje nurodytose licencijavimo taisyklėse ir reikalingų licencijai ar rašytiniam sutikimui išduoti (toliau šiame straipsnyje – dokumentai), gavimo licencijas išduodančioje institucijoje dienos.
 
@@ -719,7 +781,9 @@ Straipsnio punkto pakeitimai:
 
 4) šio straipsnio 2 ir 3 dalyse nurodytų asmenų veikla kelia grėsmę valstybės saugumui. Informaciją dėl šių asmenų veiklos keliamos grėsmės valstybės saugumui teikia Valstybės saugumo departamentas.
 
-9. Rašytinis sutikimas neišduodamas ir tuo atveju, kai iš paslaugų teikėjo registracijos valstybės narės gaunama informacija, kad paslaugų teikėjo registracija, licencija ir (ar) leidimas negalioja, licencijos ir (ar) leidimo galiojimas sustabdytas, taip pat jeigu į patikrintų asmenų, kurie dirba su licencijuojama veikla tiesiogiai susijusį darbą, sąrašus yra įtraukti asmenys, neturintys teisės dirbti su licencijuojama veikla tiesiogiai susijusio darbo.
+9. Rašytinis sutikimas neišduodamas ir tuo atveju, kai iš paslaugų teikėjo registracijos valstybės narės gaunama informacija, kad paslaugų teikėjo registracija, licencija ir (ar) leidimas negalioja, licencijos ir (ar) leidimo galiojimas sustabdytas, taip pat jeigu į patikrintų darbuotojų, kurie dirba su licencijuojama veikla tiesiogiai susijusį darbą, sąrašus yra įtraukti asmenys, neturintys teisės dirbti su licencijuojama veikla tiesiogiai susijusio darbo.
+Straipsnio dalies pakeitimai:
+[Nr. XV-483](../../pakeitimai/2025/XV-483.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17642
 
 10. Ūkinės veiklos, nurodytos šio straipsnio 1 dalyje, licencijavimo taisykles tvirtina Vyriausybė.
 
@@ -759,9 +823,12 @@ Straipsnio punkto pakeitimai:
 
 16. Rašytinio sutikimo galiojimas panaikinamas ir tuo atveju, kai iš paslaugų teikėjo registracijos valstybės narės gaunama informacija apie šioje valstybėje narėje priimtą sprendimą panaikinti licencijos ir (ar) leidimo galiojimą.
 
-20 straipsnis. Teisės dirbti darbą, tiesiogiai susijusį su licencijuojama veikla, apribojimai
+20 straipsnis. Teisės dirbti su licencijuojama veikla tiesiogiai susijusį darbą apribojimai
 
-Fiziniu asmeniu, kuris verčiasi licencijuojama veikla, ar juridinio asmens, kitos organizacijos arba jų padalinio, kuris verčiasi licencijuojama veikla, darbuotoju, tiesiogiai susijusiu su licencijuojama veikla, taip pat ginklininku negali būti asmuo, kuriam taikomos šio įstatymo 17 straipsnio 1 dalies 3, 10, 11 punktų ir (ar) 18 straipsnio 2 dalies nuostatos.
+Fiziniu asmeniu, kuris verčiasi licencijuojama veikla, ar juridinio asmens, kitos organizacijos arba jų padalinio, kuris verčiasi licencijuojama veikla, darbuotoju, dirbančiu su licencijuojama veikla tiesiogiai susijusį darbą, taip pat ginklininku negali būti asmuo, kuriam taikomos šio įstatymo 17 straipsnio 1 dalies 3, 10, 11 punktų ir (ar) 18 straipsnio 2 dalies nuostatos.
+
+Straipsnio pakeitimai:
+[Nr. XV-483](../../pakeitimai/2025/XV-483.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17642
 
 21 straipsnis. Licencijos ir rašytinio sutikimo turėtojų pareigos, veiklos sąlygos ir taikomi draudimai
 
@@ -777,18 +844,22 @@ Fiziniu asmeniu, kuris verčiasi licencijuojama veikla, ar juridinio asmens, kit
 
 4) paskirti ginklininką;
 
-5) kontroliuojančiųjų institucijų reikalavimu pateikti informaciją apie darbuotojus, dirbančius tiesiogiai su licencijuojama veikla susijusį darbą, ir jų asmens duomenis (vardus, pavardes, asmens kodus);
+5) kontroliuojančiųjų institucijų reikalavimu pateikti informaciją apie darbuotojus, dirbančius su licencijuojama veikla tiesiogiai susijusį darbą, ir jų asmens duomenis (vardus, pavardes, asmens kodus, jeigu asmens kodo neturi – gimimo datą). Darbuotojus, dirbančius su licencijuojama veikla tiesiogiai susijusį darbą, paskiria licencijos ar rašytinio sutikimo turėtojas, atsižvelgdamas į darbuotojams priskirtas darbo funkcijas;
+Straipsnio punkto pakeitimai:
+[Nr. XV-483](../../pakeitimai/2025/XV-483.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17642
 
 6) sudaryti sąlygas kontroliuojančiosioms institucijoms tikrinti licencijuojamą veiklą;
 
-7) gaminti, sandėliuoti, laikyti, realizuoti, taisyti, perdirbti, naudoti ginklus, ginklų priedėlius, šaudmenis, jų dalis tik tose patalpose, kurios atitinka Vyriausybės ar jos įgaliotos institucijos nustatytus atitinkamoms ginklų, ginklų priedėlių, šaudmenų kategorijoms taikomus reikalavimus, atsižvelgiant į vykdomos veiklos pobūdį;
+7) gaminti, sandėliuoti, laikyti, realizuoti, taisyti, perdirbti, naudoti ginklus, ginklų priedėlius, šaudmenis, jų dalis tik tose patalpose, kurios atitinka Vyriausybės ar jos įgaliotos institucijos nustatytus atitinkamoms ginklų, ginklų priedėlių, šaudmenų kategorijoms taikomus reikalavimus, atsižvelgiant į vykdomos veiklos pobūdį ar etapą;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-2649](../../pakeitimai/2024/XIV-2535.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09687
+[Nr. XV-483](../../pakeitimai/2025/XV-483.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17642
 
-8) prieš priimdamas į darbą naują darbuotoją, kurio darbas yra tiesiogiai susijęs su licencijuojama veikla, pateikti policijos įstaigai šio asmens duomenis (vardą, pavardę, asmens kodą, gyvenamosios vietos adresą) ir sveikatos patikrinimo išvadą, patvirtinančią, kad jis neserga ligomis ar neturi fizinių trūkumų, dėl kurių asmuo negali įsigyti ar turėti ginklo;
+8) prieš priimdamas į darbą naują darbuotoją, kuris dirbs su licencijuojama veikla tiesiogiai susijusį darbą, pateikti policijos įstaigai šio asmens duomenis (vardą, pavardę, asmens kodą, jeigu asmens kodo neturi – gimimo datą, gyvenamosios vietos adresą) ir informuoti šį asmenį apie jo pareigą gauti sveikatos patikrinimo išvadą, patvirtinančią, kad jis neserga ligomis ar neturi fizinių trūkumų, dėl kurių asmuo negali įsigyti ar turėti ginklo;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-283](../../pakeitimai/2021/XIV-283.md), 2021-04-29, paskelbta TAR 2021-05-04, i. k. 2021-09685
 [Nr. XIV-1740](../../pakeitimai/2022/XIV-1740.md), 2022-12-22, paskelbta TAR 2023-01-04, i. k. 2023-00152
+[Nr. XV-483](../../pakeitimai/2025/XV-483.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17642
 
 9) ginklų, ginklų priedėlių, šaudmenų, jų dalių apskaitos dokumentus saugoti ne mažiau kaip 20 metų nuo paskutinio įrašo padarymo juose dienos, neatsižvelgiant į tai, ar verčiamasi licencijuojama veikla, ar ne (likvidavus juridinį asmenį, kitą organizaciją ar jų padalinį ar mirus fiziniam asmeniui, ginklų, ginklų priedėlių, šaudmenų, jų dalių apskaitos dokumentai perduodami policijos įstaigai, kuri tvarko civilinėje apyvartoje esančių ginklų, jų savininkų ir valdytojų apskaitą);
 Straipsnio punkto pakeitimai:
@@ -821,9 +892,10 @@ Straipsnio punkto pakeitimai:
 
 22 straipsnis. Ginklų, ginklų priedėlių, šaudmenų, jų dalių gamyba
 
-1. Licenciją verstis ginklų, ginklų priedėlių, šaudmenų, jų dalių gamyba Vyriausybės nustatyta tvarka išduoda policijos įstaiga.
+1. Licenciją verstis ginklų, ginklų priedėlių, šaudmenų, jų dalių gamyba Vyriausybės nustatyta tvarka išduoda policijos įstaiga. Lietuvos Respublikos gynybos ir saugumo pramonės įstatyme nurodyta mokslinių tyrimų ir eksperimentinės plėtros veikla užsiimantys asmenys, planuojantys savo vykdomoje mokslinių tyrimų ir eksperimentinės plėtros veikloje naudoti ginklų, ginklų priedėlių, šaudmenų dalis, privalo gauti licenciją verstis ginklų, ginklų priedėlių, šaudmenų, jų dalių gamyba. Kai šie asmenys nėra įsitikinę, ar jų kuriamas daiktas, produktas ar jų dalys būtų laikomi ginklu, ginklo priedėliu, šaudmenimis, jų dalimis, jie privalo kreiptis į ekspertų komisiją, nurodytą šio įstatymo 1 straipsnio 4 dalyje, su prašymu įvertinti, ar jų kuriamas daiktas, produktas ar jų dalys būtų laikomi ginklu, ginklo priedėliu, šaudmenimis, jų dalimis. Šiai ekspertų komisijai atlikus įvertinimą ir priėmus sprendimą pripažinti kuriamą daiktą, produktą ar jų dalis ginklu, ginklo priedėliu, šaudmenimis, jų dalimis bei priskyrus tam tikrai kategorijai, privaloma gauti licenciją verstis ginklų, ginklų priedėlių, šaudmenų, jų dalių gamyba.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1740](../../pakeitimai/2022/XIV-1740.md), 2022-12-22, paskelbta TAR 2023-01-04, i. k. 2023-00152
+[Nr. XV-483](../../pakeitimai/2025/XV-483.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17642
 
 2. Visi Europos juridiniai asmenys, gaminantys ginklus, ginklų priedėlius, šaudmenis, jų dalis, privalo užtikrinti gamybos saugumą ir kontrolę. Pagamintas ginklas, ginklo priedėlis, šaudmenys, jų dalys turi atitikti techniniuose dokumentuose nurodytus techninius duomenis.
 
@@ -833,7 +905,9 @@ Straipsnio dalies pakeitimai:
 
 2) žymėti šaudmenis identifikaciniais gamintojo žymenimis ir ant kiekvienos šaudmenų pakuotės nurodyti gamintojo pavadinimą ir ginklų partijos identifikacinį numerį, kalibrą ir šaudmenų tipą;
 
-3) ant pagamintų ginklų, jų pagrindinių dalių ir ginklų priedėlių nurodyti šalį gamintoją, gamybos vietą, markę, modelį, kalibrą, gamintojo pavadinimą, pagaminimo metus (jeigu jie nėra identifikacinio numerio dalis) ir identifikacinį numerį. Kai ginklo pagrindinė dalis yra pernelyg maža, kad būtų pažymėta pagal šiame punkte nustatytus reikalavimus, ji žymima bent identifikaciniu numeriu;
+3) ant pagamintų ginklų, jų dalių ir ginklų priedėlių nurodyti šalį gamintoją, gamybos vietą, markę, modelį, kalibrą, gamintojo pavadinimą, pagaminimo metus (jeigu jie nėra identifikacinio numerio dalis) ir identifikacinį numerį. Kai ginklo dalis yra pernelyg maža, kad būtų pažymėta pagal šiame punkte nustatytus reikalavimus, ji žymima bent identifikaciniu numeriu;
+Straipsnio punkto pakeitimai:
+[Nr. XV-483](../../pakeitimai/2025/XV-483.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17642
 
 4) tinkamai laikyti produkcijos gamybai naudojamas žaliavas ir medžiagas, nebaigtą ir pagamintą produkciją, užtikrinti jų saugumą ir nekenksmingumą žmonių sveikatai bei aplinkai;
 
@@ -871,7 +945,9 @@ Straipsnio punkto pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XV-184](../../pakeitimai/2025/XV-184.md), 2025-05-08, paskelbta TAR 2025-05-15, i. k. 2025-08679
 
-3. Europos fiziniai ir Europos juridiniai asmenys, kurie verčiasi ginklų, ginklų priedėlių, šaudmenų, jų dalių gamyba, importu ar ginklų taisymu, ginklų ir šaudmenų perdirbimu, A kategorijos ginklus, ginklų priedėlius, šaudmenis, jų dalis importuoja, eksportuoja Strateginių prekių kontrolės įstatymo nustatyta tvarka.
+3. Europos fiziniai ir Europos juridiniai asmenys, kurie verčiasi ginklų, ginklų priedėlių, šaudmenų, jų dalių gamyba, importu ar ginklų taisymu, ginklų ir šaudmenų perdirbimu, A kategorijos ginklus, ginklų priedėlius, šaudmenis, jų dalis importuoja, eksportuoja, siunčia Strateginių prekių kontrolės įstatymo nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-483](../../pakeitimai/2025/XV-483.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17642
 
 4. Europos fizinis asmuo ar Europos juridinis asmuo, norintis verstis B, C, D kategorijų ginklų, ginklų priedėlių, šaudmenų, jų dalių eksporto, importo, vežimo veikla, privalo turėti licenciją ar rašytinį sutikimą. Tokią licenciją ar rašytinį sutikimą Vyriausybės nustatyta tvarka išduoda policijos įstaiga. Licencija ar rašytinis sutikimas eksportuoti, importuoti, vežti ginklus, ginklų priedėlius, šaudmenis, jų dalis licencijos ir rašytinio sutikimo turėtojui suteikia teisę:
 
@@ -1024,7 +1100,9 @@ Straipsnio dalies pakeitimai:
 
 3) juridiniam asmeniui, kitai organizacijai ar jų padaliniui, fiziniam asmeniui verstis tarpininko veikla uždrausta teismo nuosprendžiu;
 
-4) paaiškėja, kad Europos juridinio asmens darbuotojui, kurio darbas yra tiesiogiai susijęs su ginklų, ginklų priedėlių, šaudmenų, jų dalių apyvarta, tarpininkui (kai tarpininkas fizinis asmuo) taikomos šio įstatymo 17 straipsnio 1 dalies 3, 10 ir 11 punktų ir (ar) 18 straipsnio 2 dalies nuostatos arba Europos juridinio asmens administracijos vadovui ar kontroliuojančiajam asmeniui taikomos šio įstatymo 17 straipsnio 1 dalies 10, 11 punktų ir (ar) 18 straipsnio 2 dalies nuostatos;
+4) paaiškėja, kad Europos juridinio asmens darbuotojui, kuris pagal jam priskirtas darbo funkcijas turi teisę laikyti, nešioti, saugoti ir (ar) naudoti Europos juridinio asmens valdomus, naudojamus ir (ar) disponuojamus ginklus, ginklų priedėlius, šaudmenis, jų dalis (toliau – su ginklų, ginklų priedėlių, šaudmenų, jų dalių apyvarta tiesiogiai susijęs darbas), tarpininkui (kai tarpininkas fizinis asmuo) taikomos šio įstatymo 17 straipsnio 1 dalies 3, 10 ir 11 punktų ir (ar) 18 straipsnio 2 dalies nuostatos arba Europos juridinio asmens administracijos vadovui ar kontroliuojančiajam asmeniui taikomos šio įstatymo 17 straipsnio 1 dalies 10, 11 punktų ir (ar) 18 straipsnio 2 dalies nuostatos;
+Straipsnio punkto pakeitimai:
+[Nr. XV-483](../../pakeitimai/2025/XV-483.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17642
 
 5) jo įregistravimas buvo panaikintas ir nuo įregistravimo panaikinimo nepraėjo 3 metai, išskyrus atvejus, kai įregistravimas panaikintas šio straipsnio 8 dalies 1, 5 ir 9 punktuose nustatytais pagrindais.
 
@@ -1070,13 +1148,17 @@ Straipsnio dalies pakeitimai:
 
 3) ne vėliau kaip per 10 darbo dienų nuo veiklos pobūdžio ar kitų sąlygų, kurios buvo nurodytos dokumentuose, pateiktuose įregistruojant tarpininką, pasikeitimo informuoti apie tai policijos įstaigą;
 
-4) kontroliuojančiųjų institucijų reikalavimu pateikti informaciją apie darbuotojus, dirbančius tiesiogiai su ginklų, ginklų priedėlių, šaudmenų, jų dalių apyvarta susijusį darbą, ir jų asmens duomenis;
+4) kontroliuojančiųjų institucijų reikalavimu pateikti informaciją apie darbuotojus, dirbančius su ginklų, ginklų priedėlių, šaudmenų, jų dalių apyvarta tiesiogiai susijusį darbą, ir jų asmens duomenis; darbuotojus, dirbančius su ginklų, ginklų priedėlių, šaudmenų, jų dalių apyvarta tiesiogiai susijusį darbą, paskiria tarpininkas, atsižvelgdamas į darbuotojams priskirtas darbo funkcijas;
+Straipsnio punkto pakeitimai:
+[Nr. XV-483](../../pakeitimai/2025/XV-483.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17642
 
 5) sudaryti sąlygas kontroliuojančiosioms institucijoms tikrinti veiklą, susijusią su tarpininko veikla;
 
 6) sandėliuoti, laikyti, realizuoti ginklus, ginklų priedėlius, šaudmenis, jų dalis tik tose patalpose, kurios atitinka Vyriausybės arba jos įgaliotos institucijos nustatytus reikalavimus;
 
-7) prieš priimdamas į darbą naują darbuotoją, kurio darbas bus tiesiogiai susijęs su ginklų, ginklų priedėlių, šaudmenų, jų dalių apyvarta, pateikti policijos įstaigai šio asmens duomenis (vardą, pavardę, asmens kodą, gyvenamosios vietos adresą) ir sveikatos patikrinimo išvadą, patvirtinančią, kad jis neserga ligomis ar neturi fizinių trūkumų, dėl kurių asmuo negali įsigyti ar turėti ginklo;
+7) prieš priimdamas į darbą naują darbuotoją, kuris dirbs su ginklų, ginklų priedėlių, šaudmenų, jų dalių apyvarta tiesiogiai susijusį darbą, pateikti policijos įstaigai šio asmens duomenis (vardą, pavardę, asmens kodą, jeigu asmens kodo neturi – gimimo datą, gyvenamosios vietos adresą) ir informuoti šį asmenį apie jo pareigą gauti sveikatos patikrinimo išvadą, patvirtinančią, kad jis neserga ligomis ar neturi fizinių trūkumų, dėl kurių asmuo negali įsigyti ar turėti ginklo;
+Straipsnio punkto pakeitimai:
+[Nr. XV-483](../../pakeitimai/2025/XV-483.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17642
 
 8) ginklų, ginklų priedėlių, šaudmenų, jų dalių apskaitos dokumentus ir kitus su tarpininko veikla susijusius dokumentus saugoti ne mažiau kaip 20 metų nuo paskutinio įrašo padarymo juose dienos, neatsižvelgiant į tai, ar tarpininkas verčiasi tarpininko veikla, ar ne (likvidavus juridinį asmenį, kitą organizaciją ar jų padalinį ar mirus fiziniam asmeniui, ginklų, ginklų priedėlių, šaudmenų, jų dalių apskaitos dokumentai ir kiti su tarpininko veikla susiję dokumentai perduodami policijos įstaigai);
 Straipsnio punkto pakeitimai:
@@ -1122,7 +1204,9 @@ Straipsnio dalies pakeitimai:
 
 2. Perdirbti ginklai ir ginklai, į kuriuos taisant įstatomas neišbandytas (nepaženklintas atitinkamu žymeniu) vamzdis, turi būti išbandomi šio įstatymo 22 straipsnio 3 dalies 1 punkte nustatyta tvarka.
 
-3. Europos fizinis asmuo ar Europos juridinis asmuo ginklus, jų pagrindines dalis gali paimti taisyti, perdirbti tik įsitikinęs, kad taisyti, perdirbti ginklą, jų pagrindines dalis atiduodantis asmuo juos turi teisėtai (turi leidimą laikyti ginklus ar leidimą nešiotis ginklus). Ginklo perdirbimo atveju Europos fizinis asmuo ar Europos juridinis asmuo, kuris priima ginklą perdirbti, papildomai turi pareikalauti pateikti leidimą perdirbti ginklą.
+3. Europos fizinis asmuo ar Europos juridinis asmuo ginklus, jų dalis gali paimti taisyti, perdirbti tik įsitikinęs, kad taisyti, perdirbti ginklą, jų dalis atiduodantis asmuo juos turi teisėtai (turi leidimą laikyti ginklus ar leidimą nešiotis ginklus). Ginklo perdirbimo atveju Europos fizinis asmuo ar Europos juridinis asmuo, kuris priima ginklą perdirbti, papildomai turi pareikalauti pateikti leidimą perdirbti ginklą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-483](../../pakeitimai/2025/XV-483.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17642
 
 4. Ginklo savininkas gali ginklą ar šaudmenis pateikti perdirbti tik turėdamas leidimą perdirbti ginklą. Leidimą perdirbti ginklą policijos generalinio komisaro nustatyta tvarka išduoda policijos įstaiga, kuri išdavė leidimą nešiotis ginklus arba leidimą laikyti ginklus, pagal ginklo savininko ar teisėto valdytojo prašymą. Ginklui taisyti leidimas nereikalingas.
 
@@ -1995,3 +2079,8 @@ Lietuvos Respublikos ginklų ir šaudmenų kontrolės įstatymo Nr. IX-705 13, 1
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-184](../../pakeitimai/2025/XV-184.md), 2025-05-08, paskelbta TAR 2025-05-15, i. k. 2025-08679
 Lietuvos Respublikos ginklų ir šaudmenų kontrolės įstatymo Nr. IX-705 3, 7, 13, 23, 24, 37, 41 ir 42 straipsnių pakeitimo įstatymas
+
+28.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-483](../../pakeitimai/2025/XV-483.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17642
+Lietuvos Respublikos ginklų ir šaudmenų kontrolės įstatymo Nr. IX-705 1, 2, 7, 19, 20, 21, 22, 23, 25 ir 26 straipsnių pakeitimo įstatymas
