@@ -141,11 +141,12 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XIII-3161](../../pakeitimai/2020/XIII-3161.md), 2020-06-26, paskelbta TAR 2020-07-10, i. k. 2020-15492
 
-27. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos karo padėties įstatyme, Lietuvos Respublikos krizių valdymo ir civilinės saugos įstatyme, Lietuvos Respublikos nepaprastosios padėties įstatyme, Lietuvos Respublikos įstatyme „Dėl užsieniečių teisinės padėties“.
+27. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos gynybos ir saugumo pramonės įstatyme, Lietuvos Respublikos karo padėties įstatyme, Lietuvos Respublikos krizių valdymo ir civilinės saugos įstatyme, Lietuvos Respublikos nepaprastosios padėties įstatyme, Lietuvos Respublikos įstatyme „Dėl užsieniečių teisinės padėties“.
 Papildyta straipsnio dalimi:
 [Nr. XIII-3161](../../pakeitimai/2020/XIII-3161.md), 2020-06-26, paskelbta TAR 2020-07-10, i. k. 2020-15492
 Straipsnio dalies pakeitimai:
 [Nr. XV-136](../../pakeitimai/2025/XV-136.md), 2025-03-27, paskelbta TAR 2025-04-02, i. k. 2025-05777
+[Nr. XV-478](../../pakeitimai/2025/XV-478.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17632
 
 3 straipsnis. Investicijų rūšys
 
@@ -424,11 +425,12 @@ Straipsnio punkto pakeitimai:
 [Nr. XIV-3041](../../pakeitimai/2024/XIV-3041.md), 2024-10-17, paskelbta TAR 2024-10-24, i. k. 2024-18465
 [Nr. XV-380](../../pakeitimai/2025/XV-380.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12035
 
-14) Žemės įstatymo nustatyta tvarka valstybė rezervuoja investicinius valstybinės žemės sklypus apdirbamosios gamybos ir (ar) duomenų apdorojimo, interneto serverių (prieglobos) paslaugų ir susijusios veiklos, ir (ar) mokslinių tyrimų ar taikomosios veiklos privačių investicijų projektams, dėl kurių šio įstatymo nustatyta tvarka tarp privataus subjekto ir Vyriausybės įgaliotos institucijos ar savivaldybės yra sudaromos investicijų sutartys ir kuriuos įgyvendinant bus pasiekti ne mažesni negu šio straipsnio 1 dalies 6 punkte nustatyti privačių investicijų, kuriamų darbo vietų, jų išlaikymo ir mokamo darbo užmokesčio kriterijai. Lietuvos Respublikos ekonomikos ir inovacijų ministerija Vyriausybės arba jos įgaliotų institucijų nustatyta tvarka, įvertinusi privačių investicijų projektu sukuriamų naujų darbo vietų skaičių, privačių kapitalo investicijų dydį, aukštos profesinės kvalifikacijos darbuotojų dalį, naujų darbo vietų darbo užmokesčio vidurkį, lyginamą su Valstybės duomenų agentūros skelbiamu savivaldybės, kurioje įgyvendinamas privačių investicijų projektas, darbo užmokesčio vidurkiu, privačių investicijų projekto įgyvendinimo vietą, privačių investicijų projekto atitiktį reikšmingos žalos nedarymo principui, apskaičiuoja privačių investicijų projekto kvalifikacinį balą ir priima sprendimą dėl privačių investicijų projekto naudingumo, kuriuo remiantis teikia siūlymą Nacionalinei žemės tarnybai prie Aplinkos ministerijos dėl tikslingumo konkrečiam privačių investicijų projektui įgyvendinti išnuomoti rezervuotą investicinį valstybinės žemės sklypą;
+14) Žemės įstatymo nustatyta tvarka valstybė rezervuoja investicinius valstybinės žemės sklypus apdirbamosios gamybos ir (ar) duomenų apdorojimo, interneto serverių (prieglobos) paslaugų ir susijusios veiklos, ir (ar) mokslinių tyrimų ar taikomosios veiklos privačių investicijų projektams, dėl kurių šio įstatymo nustatyta tvarka tarp privataus subjekto ir Lietuvos Respublikos Vyriausybės įgaliotos institucijos ar savivaldybės yra sudaromos investicijų sutartys ir kuriuos įgyvendinant bus pasiekti ne mažesni negu šio straipsnio 1 dalies 6 punkte nustatyti privačių investicijų, kuriamų darbo vietų, jų išlaikymo ir mokamo darbo užmokesčio kriterijai. Lietuvos Respublikos ekonomikos ir inovacijų ministerija Lietuvos Respublikos Vyriausybės arba jos įgaliotų institucijų nustatyta tvarka, įvertinusi privačių investicijų projektu sukuriamų naujų darbo vietų skaičių, privačių kapitalo investicijų dydį, aukštos profesinės kvalifikacijos darbuotojų dalį, naujų darbo vietų darbo užmokesčio vidurkį, lyginamą su Valstybės duomenų agentūros skelbiamu savivaldybės, kurioje įgyvendinamas privačių investicijų projektas, darbo užmokesčio vidurkiu, privačių investicijų projekto įgyvendinimo vietą, privačių investicijų projekto atitiktį reikšmingos žalos nedarymo principui, apskaičiuoja privačių investicijų projekto kvalifikacinį balą ir priima sprendimą dėl privačių investicijų projekto naudingumo, kuriuo remdamasi teikia siūlymą Nacionalinei žemės tarnybai prie Aplinkos ministerijos dėl tikslingumo konkrečiam privačių investicijų projektui įgyvendinti išnuomoti rezervuotą investicinį valstybinės žemės sklypą. Taip pat Žemės įstatymo nustatyta tvarka valstybė rezervuoja investicinius valstybinės žemės sklypus gynybos ir saugumo pramonės produktų gamybos vystymo projektams įgyvendinti. Lietuvos Respublikos Vyriausybės įgaliota institucija, atsižvelgdama į gynybos ir saugumo pramonės produktų gamybos vystymo projekto vystytojo pagal Gynybos ir saugumo pramonės įstatymo 131 straipsnio 3 dalies 2 punkto a ir c papunkčius deklaruotą poreikį, teikia siūlymą Nacionalinei žemės tarnybai prie Aplinkos ministerijos, suderinusi su Ekonomikos ir inovacijų ministerija, dėl tikslingumo konkrečiam gynybos ir saugumo pramonės produktų gamybos vystymo projektui įgyvendinti išnuomoti rezervuotą investicinį valstybinės žemės sklypą.
 Papildyta straipsnio punktu:
 [Nr. XIV-2446](../../pakeitimai/2023/XIV-2446.md), 2023-12-21, paskelbta TAR 2023-12-29, i. k. 2023-25939
 Straipsnio punkto pakeitimai:
 [Nr. XV-380](../../pakeitimai/2025/XV-380.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12035
+[Nr. XV-478](../../pakeitimai/2025/XV-478.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17632
 
 15) dėl investicijų į gynybos ir saugumo pramonę sudaromos gynybos ir saugumo pramonės projektų investicijų sutartys.
 Papildyta straipsnio punktu:
@@ -1039,3 +1041,8 @@ Lietuvos Respublikos investicijų įstatymo Nr. VIII-1312 1, 2, 10, 15-6, 15-7 i
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-380](../../pakeitimai/2025/XV-380.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12035
 Lietuvos Respublikos investicijų įstatymo Nr. VIII-1312 2, 12, 13, 13-1 straipsnių, ketvirtojo-2 skirsnio pakeitimo ir Įstatymo papildymo 13-2 straipsniu įstatymas
+
+34.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-478](../../pakeitimai/2025/XV-478.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17632
+Lietuvos Respublikos investicijų įstatymo Nr. VIII-1312 2 ir 13 straipsnių pakeitimo įstatymas
