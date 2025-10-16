@@ -39,9 +39,12 @@ Straipsnio dalies numeracijos pakeitimas:
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XV-476](../../pakeitimai/2025/XV-476.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17630
 
-3 straipsnis. Mokslinių tyrimų ir eksperimentinės plėtros veiklos, susijusios su ginklų, ginklų priedėlių ir šaudmenų, jų dalių kūrimu, reikalavimai
+3 straipsnis. Mokslinių tyrimų ir eksperimentinės plėtros veiklos, susijusios su ginklų, ginklų priedėlių ir šaudmenų, jų pagrindinių dalių kūrimu, reikalavimai
 
-Asmenys, užsiimantys mokslinių tyrimų ir eksperimentinės plėtros veikla, susijusia su ginklų, ginklų priedėlių ir šaudmenų, jų dalių kūrimu, apimančiu ginklų, ginklų priedėlių ir šaudmenų, jų dalių projektavimą, aprašymų, techninių specifikacijų, brėžinių rengimą, vienetinių gabaritinių maketų, kuriuose nėra panaudota tikrų ginklų, ginklų priedėlių, šaudmenų dalių, gamybą, privalo užtikrinti Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos nustatytus kuriamų ginklų, ginklų priedėlių ir šaudmenų, jų dalių apskaitos, apsaugos ir kontrolės reikalavimus.
+Asmenys, užsiimantys mokslinių tyrimų ir eksperimentinės plėtros veikla, susijusia su ginklų, ginklų priedėlių ir šaudmenų, jų pagrindinių dalių kūrimu, apimančiu ginklų, ginklų priedėlių ir šaudmenų, jų pagrindinių dalių projektavimą, aprašymų, techninių specifikacijų, brėžinių rengimą, vienetinių gabaritinių maketų, kuriuose nėra panaudota tikrų pagrindinių ginklų, ginklų priedėlių, šaudmenų dalių, gamybą, privalo užtikrinti Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos nustatytus kuriamų ginklų, ginklų priedėlių ir šaudmenų, jų pagrindinių dalių apskaitos, apsaugos ir kontrolės reikalavimus.
+
+Straipsnio pakeitimai:
+[Nr. XV-484](../../pakeitimai/2025/XV-484.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17643
 
 II SKYRIUS
 GYNYBOS IR SAUGUMO PRAMONĖS POLITIKOS FORMAVIMAS IR ĮGYVENDINIMAS
@@ -92,7 +95,9 @@ GYNYBOS IR SAUGUMO PRAMONĖS POLITIKOS FORMAVIMAS IR ĮGYVENDINIMAS
 
 4. Vidaus reikalų ministerija:
 
-1) formuoja su ginklais, ginklų priedėliais ir šaudmenimis, jų dalimis susijusios veiklos licencijavimo ir kontrolės srities politiką ir atlieka su šiais produktais susijusios veiklos licencijavimo ir kontrolės srities teisinio reguliavimo peržiūrą;
+1) formuoja su ginklais, ginklų priedėliais ir šaudmenimis, jų pagrindinėmis dalimis susijusios veiklos licencijavimo ir kontrolės srities politiką ir atlieka su šiais produktais susijusios veiklos licencijavimo ir kontrolės srities teisinio reguliavimo peržiūrą;
+Straipsnio punkto pakeitimai:
+[Nr. XV-484](../../pakeitimai/2025/XV-484.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17643
 
 2) organizuoja ir koordinuoja viešojo saugumo reikmėms skirtų pramonės produktų testavimą vidaus reikalų ministro valdymo srities statutinėse įstaigose, prireikus dalyvauja Lietuvos kariuomenei testuojant naujus pramonės produktus ir technologijas;
 
@@ -410,3 +415,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-476](../../pakeitimai/2025/XV-476.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17630
 Lietuvos Respublikos gynybos ir saugumo pramonės įstatymo Nr. XIV-2647 1 ir 2 straipsnių pakeitimo ir Įstatymo papildymo 13-1 straipsniu įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-484](../../pakeitimai/2025/XV-484.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17643
+Lietuvos Respublikos gynybos ir saugumo pramonės įstatymo Nr. XIV-2647 3 ir 5 straipsnių pakeitimo įstatymas
