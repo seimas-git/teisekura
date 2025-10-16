@@ -1,262 +1,139 @@
 Įstatymas paskelbtas: Žin. 2002, Nr. 72-3017, i. k. 1021010ISTA0IX-1005
 
+Nauja redakcija nuo 2026-01-12:
+[Nr. XV-490](../../pakeitimai/2025/XV-490.md), 2025-10-16, paskelbta TAR 2025-10-28, i. k. 2025-17893
+
 LIETUVOS RESPUBLIKOS
-
-APLINKOS APSAUGOS VALSTYBINĖS KONTROLĖS
-
+APLINKOS APSAUGOS VALSTYBINĖS PRIEŽIŪROS
 ĮSTATYMAS
 
-2002 m. liepos 1 d. Nr. IX-1005 Vilnius
+2002 m. liepos 1 d. Nr. IX-1005
+Vilnius
 
 I SKYRIUS
 BENDROSIOS NUOSTATOS
 
 1 straipsnis. Įstatymo paskirtis
 
-1. Šis Įstatymas nustato aplinkos apsaugos valstybinę kontrolę Lietuvos Respublikoje vykdančią instituciją ir aplinkos apsaugos valstybinės kontrolės pareigūnus, jų teisinį statusą, veiklos teisinius pagrindus bei pagrindinius principus, veiklos organizavimą, reglamentuoja aplinkos apsaugos valstybinės kontrolės procesą.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-3195](../../pakeitimai/2020/XIII-3195.md), 2020-06-26, paskelbta TAR 2020-07-09, i. k. 2020-15388
+1. Šis įstatymas nustato aplinkos apsaugos valstybinės priežiūros Lietuvos Respublikoje organizavimo ir vykdymo teisinius pagrindus ir tvarką, principus, aplinkos apsaugos valstybinę priežiūrą Lietuvos Respublikoje atliekančios institucijos veiklos teisinius pagrindus, funkcijas, veiklos organizavimą; aplinkos apsaugos valstybinės priežiūros pareigūnų teisinį statusą, teises ir pareigas, socialines garantijas, teisinę atsakomybę; neetatinių aplinkos apsaugos inspektorių veiklos teisinius pagrindus, teises ir pareigas, socialines garantijas, skatinimą, veiklos organizavimą.
 
-2. Šio Įstatymo nuostatos suderintos su Europos Sąjungos teisės aktais, nurodytais Įstatymo priede.
+2. Aplinkos apsaugos valstybinės priežiūros objektai:
 
-Straipsnio pakeitimai:
-[Nr. X-648](../../pakeitimai/2006/X-648.md), 2006-06-08, Žin., 2006, Nr. 72-2667 (2006-06-28)
+1) aplinkos apsaugos ir taršos prevencijos srityje (toliau – aplinkos apsaugos sritis) – kraštovaizdis ir biologinė įvairovė, genetiškai modifikuoti organizmai, paviršinis ir požeminis vanduo ir nuotekos, atliekos, išskyrus radioaktyviąsias atliekas, cheminės medžiagos ir cheminiai mišiniai, aplinkos oras, planuojamos ūkinės veiklos poveikio aplinkai vertinimas, strateginis pasekmių aplinkai vertinimas, klimato kaita, aplinkos monitoringas, išskyrus radiologinį aplinkos monitoringą;
 
-2 straipsnis. Pagrindinės šio Įstatymo sąvokos
+2) gamtos išteklių naudojimo srityje – žemė, žemės gelmės, paviršinis ir požeminis vanduo, aplinkos oras, augalija, gyvūnija, miškai ir kiti gamtos ištekliai.
 
-1. Aplinkos apsaugos valstybinė kontrolė – aplinkos apsaugos valstybinę kontrolę Lietuvos Respublikoje vykdančios institucijos ir aplinkos apsaugos valstybinės kontrolės pareigūnų veikla ūkio subjektų, kitų fizinių ir juridinių asmenų atžvilgiu, kuria siekiama užtikrinti teisėtumą ir teisėtvarką aplinkos apsaugos ir gamtos išteklių naudojimo srityje, pasireiškianti aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių įstatymų ir kitų teisės aktų pažeidimų prevencija, pažeidimų nutraukimu ir asmenų, padariusių šiuos pažeidimus, nustatymu, jų patraukimu teisinėn atsakomybėn.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-3195](../../pakeitimai/2020/XIII-3195.md), 2020-06-26, paskelbta TAR 2020-07-09, i. k. 2020-15388
+3. Šio įstatymo nuostatos suderintos su Europos Sąjungos teisės aktais, nurodytais šio įstatymo priede.
 
-2. Aplinkos apsaugos valstybinės kontrolės pareigūnai – Lietuvos Respublikos aplinkos ministerijos sistemos pareigūnai, turintys šio ir kitų įstatymų jiems suteiktas galias.
+2 straipsnis. Pagrindinės šio įstatymo sąvokos
 
-3. Augalų ar gyvūnų masinis žuvimas – staigus arba laipsniškas augalų ar gyvūnų individų ar populiacijų skaičiaus sumažėjimas, dėl kurio gali būti pažeista ekologinė pusiausvyra ar grėsti augalų ar gyvūnų populiacijų visiškas išnykimas, atsiradęs dėl fizinių ar juridinių asmenų vykdomos veiklos.
+1. Aplinkos apsaugos valstybinė priežiūra – aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos ir aplinkos apsaugos valstybinės priežiūros pareigūnų veikla, kuria siekiama užtikrinti aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų reikalavimų laikymąsi, rizikų aplinkai valdymą aplinkos apsaugos ir gamtos išteklių naudojimo srityse ir kuri apima aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų pažeidimų prevenciją, šių pažeidimų nutraukimą, juos padariusių asmenų nustatymą, patraukimą teisinėn atsakomybėn ir šių pažeidimų neigiamų pasekmių aplinkai pašalinimo, aplinkos būklės atkūrimo ir (ar) aplinkai padarytos žalos atlyginimo užtikrinimą.
 
-4. Ekologinis įvykis ‒ aplinkos oro, vandens, dirvožemio, grunto užteršimas cheminėmis, biologinėmis ir radioaktyviosiomis medžiagomis arba kitoks aplinkai padarytas poveikis.
+2. Aplinkos apsaugos valstybinės priežiūros pareigūnas – aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos valstybės tarnautojas, turintis šio įstatymo nustatyta tvarka jam suteiktus įgaliojimus.
 
-5. Kontrolinis pirkimas – prekių ir (ar) paslaugų pirkimas, vykdomas atliekant ūkio subjekto veiklos neplaninį patikrinimą, kitų fizinių ir juridinių asmenų patikrinimą, kurio tikslas – nustatyti, ar ūkio subjektas, kiti fiziniai ir juridiniai asmenys parduoda prekes ir (ar) teikia paslaugas laikydamiesi aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų nustatytų reikalavimų.
+3. Kontrolinis pirkimas – prekių ir (ar) paslaugų pirkimas, kuris vykdomas atliekant asmenų patikrinimą ir kurio tikslas – nustatyti, ar asmenys parduoda prekes ir (ar) teikia paslaugas laikydamiesi aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų reikalavimų.
 
-6. Privalomasis nurodymas – rašytinės formos aplinkos apsaugos valstybinės kontrolės pareigūno įpareigojimas fiziniam ar juridiniam asmeniui per tam tikrą terminą įgyvendinti aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių įstatymų ar kitų teisės aktų reikalavimus arba imtis priemonių, kad aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių įstatymų ir kitų teisės aktų pažeidimų arba žalos aplinkai būtų išvengta ar ji būtų sumažinta, arba likviduoti aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių įstatymų ar kitų teisės aktų pažeidimo sukeltas pasekmes, arba įgyvendinti aplinkos atkūrimo priemones.
+4. Prievarta – aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos veikla, kuria siekiama įgyvendinti šiai institucijai pavestas funkcijas ir kuri taikoma, kai nevykdomi aplinkos apsaugos valstybinės priežiūros pareigūno teisėti reikalavimai ar nurodymai arba siekiama išvengti pavojaus aplinkos apsaugos valstybinės priežiūros pareigūno ar kito asmens gyvybei arba sveikatai.
 
-7. Privati teritorija – fizinių arba privačių juridinių asmenų nuosavybės teise ar kitais pagrindais valdoma, naudojama teritorija, išskyrus fizinių asmenų gyvenamąsias patalpas.
+5. Privalomasis nurodymas – rašytinis aplinkos apsaugos valstybinės priežiūros pareigūno įpareigojimas asmeniui per paskirtą terminą įgyvendinti aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų reikalavimus arba imtis priemonių, kad aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų pažeidimų arba žalos aplinkai būtų išvengta ar ji būtų sumažinta, arba likviduoti aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų pažeidimo sukeltas pasekmes ar įgyvendinti aplinkos atkūrimo priemones.
 
-8. Ūkio subjektas – kaip tai apibrėžta Lietuvos Respublikos viešojo administravimo įstatyme.
+6. Psichinė prievarta – įspėjimas apie ketinimą naudoti fizinę prievartą ar šaunamąjį ginklą. Psichinei prievartai prilyginamos specialiosios priemonės ar tarnybinio šaunamojo ginklo parengimas prireikus naudoti.
 
-9. Valstybiniai laboratoriniai tyrimai – aplinkos apsaugos valstybinės kontrolės tikslais atliekami į aplinką patenkančių teršalų, jų paveiktos aplinkos ir atliekų cheminės sudėties ir fizikinių savybių tyrimai ir matavimai (ėminių ėmimas, laboratorinių tyrimų ir matavimų atlikimas).
+7. Reidas – be išankstinio aplinkos apsaugos valstybinės priežiūros pareigūnų įspėjimo nuotoliniu būdu arba atvykus į tam tikrą teritoriją atliekama jos apžiūra, kai aplinkos apsaugos valstybinės priežiūros tikslais renkami duomenys apie toje teritorijoje vykdomą veiklą, galimus aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų pažeidimus ar siekiama juos nustatyti ir (ar) išaiškinti, ir (ar) vykdomos kitos aplinkos apsaugos valstybinės priežiūros priemonės.
 
-10. Kitos šiame Įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos arba vartojamos Lietuvos Respublikos aplinkos apsaugos įstatyme, Lietuvos Respublikos jūros aplinkos apsaugos įstatyme, Lietuvos Respublikos saugomų teritorijų įstatyme, Lietuvos Respublikos atliekų tvarkymo įstatyme, Lietuvos Respublikos cheminių medžiagų ir preparatų įstatyme, Lietuvos Respublikos policijos įstatyme, Lietuvos Respublikos ginklų ir šaudmenų kontrolės įstatyme, Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatyme ir Lietuvos Respublikos medžioklės įstatyme.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-3195](../../pakeitimai/2020/XIII-3195.md), 2020-06-26, paskelbta TAR 2020-07-09, i. k. 2020-15388
-[Nr. XIV-3137](../../pakeitimai/2024/XIV-3137.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20375
+8. Specialiosios priemonės – tiesioginio pavojaus asmens gyvybei nekeliančios priemonės, kuriomis siekiama atgrasyti galimus teisės pažeidėjus, sulaikyti administracinius nusižengimus ar nusikalstamą veiką galimai padariusius asmenis, šiuos asmenis ir agresyvius ar linkusius žalotis asmenis sutramdyti ir pristatyti į teisėtvarkos ir (ar) sveikatos priežiūros įstaigą, priverstinai sustabdyti transporto priemones ir patekti į teritorijas ir jose esančius objektus, tokius kaip statiniai, įrenginiai, patalpos, ar transporto priemones.
 
-Straipsnio pakeitimai:
-[Nr. X-648](../../pakeitimai/2006/X-648.md), 2006-06-08, Žin., 2006, Nr. 72-2667 (2006-06-28)
-[Nr. XI-1463](../../pakeitimai/2011/XI-1463.md), 2011-06-20, Žin., 2011, Nr. 85-4124 (2011-07-13)
-[Nr. XII-884](../../pakeitimai/2014/XII-884.md), 2014-05-15, paskelbta TAR 2014-06-02, i. k. 2014-06008
-Straipsnio pakeitimai:
-[Nr. XIII-2794](../../pakeitimai/2020/XIII-2794.md), 2020-01-28, paskelbta TAR 2020-02-07, i. k. 2020-02845
+9. Valstybiniai laboratoriniai tyrimai – aplinkos apsaugos valstybinės priežiūros tikslais atliekami į aplinką patenkančių teršalų, jų paveiktos aplinkos ir atliekų cheminės sudėties ir fizikinių savybių tyrimai ir matavimai (ėminių ėmimas, laboratorinių tyrimų ir matavimų atlikimas).
 
-3 straipsnis. Aplinkos apsaugos valstybinės kontrolės turinys
+10. Šiame įstatyme vartojama sąvoka „fizinė prievarta“ suprantama taip, kaip apibrėžiama Lietuvos Respublikos policijos įstatyme, sąvoka „ūkio subjektas“ – kaip apibrėžiama Lietuvos Respublikos viešojo administravimo įstatyme, sąvoka „ūkinė veikla“ – kaip apibrėžiama Lietuvos Respublikos konkurencijos įstatyme. Kitos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos aplinkos apsaugos įstatyme, Lietuvos Respublikos atliekų tvarkymo įstatyme, Lietuvos Respublikos baudžiamajame kodekse, Lietuvos Respublikos baudžiamojo proceso kodekse, Lietuvos Respublikos cheminių medžiagų ir cheminių mišinių įstatyme, Lietuvos Respublikos ginklų ir šaudmenų kontrolės įstatyme, Lietuvos Respublikos jūros aplinkos apsaugos įstatyme, Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatyme, Lietuvos Respublikos krizių valdymo ir civilinės saugos įstatyme, Lietuvos Respublikos medžioklės įstatyme, Lietuvos Respublikos miškų įstatyme, Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatyme, Lietuvos Respublikos saugaus eismo automobilių keliais įstatyme, Lietuvos Respublikos saugomų teritorijų įstatyme, Lietuvos Respublikos valstybės sienos ir jos apsaugos įstatyme, Lietuvos Respublikos valstybės tarnybos įstatyme, Viešojo administravimo įstatyme, Lietuvos Respublikos viešųjų ir privačių interesų derinimo įstatyme ir Lietuvos Respublikos žmonių palaikų laidojimo įstatyme.
 
-Siekdami užtikrinti teisėtumą ir teisėtvarką aplinkos apsaugos ir gamtos išteklių naudojimo srityje, aplinkos apsaugos valstybinę kontrolę vykdanti institucija ir aplinkos apsaugos valstybinės kontrolės pareigūnai:
-Straipsnio dalies pakeitimai:
-[Nr. XIII-3195](../../pakeitimai/2020/XIII-3195.md), 2020-06-26, paskelbta TAR 2020-07-09, i. k. 2020-15388
+3 straipsnis. Pagrindiniai aplinkos apsaugos valstybinės priežiūros principai
 
-1) organizuoja ir vykdo prevencinę veiklą, kuria siekiama, kad fiziniai ir juridiniai asmenys laikytųsi įstatymų ir kitų teisės aktų, reglamentuojančių aplinkos apsaugą ir gamtos išteklių naudojimą, reikalavimų;
+Aplinkos apsaugos valstybinė priežiūra grindžiama šiais principais:
 
-2) kontroliuoja, ar teisėtai, laikantis įstatymų ir kitų teisės aktų, fiziniai ir juridiniai asmenys naudoja žemės, žemės gelmių, paviršinių ir požeminių vandenų, aplinkos oro, augalijos (įskaitant miškus), gyvūnijos (įskaitant žuvų išteklius) bei kitus gamtos išteklius;
+1) prevencijos principu. Šis principas reiškia, kad aplinkos apsaugos valstybinę priežiūrą atliekanti institucija ir aplinkos apsaugos valstybinės priežiūros pareigūnas turi siekti užkirsti kelią aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų pažeidimams, siekti išvengti neigiamo poveikio aplinkai;
 
-3) kontroliuoja, ar fiziniai ir juridiniai asmenys, turintys pareigą įveisti ar atkurti gamtos išteklius, laiku ir tinkamai šią pareigą vykdo;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-3195](../../pakeitimai/2020/XIII-3195.md), 2020-06-26, paskelbta TAR 2020-07-09, i. k. 2020-15388
+2) atsakomybės neišvengiamumo principu. Šis principas reiškia, kad aplinkos apsaugos valstybinę priežiūrą atliekanti institucija ir aplinkos apsaugos valstybinės priežiūros pareigūnas turi siekti, kad asmuo, padaręs aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų pažeidimą, būtų nustatytas ir patrauktas teisinėn atsakomybėn, pašalintų pažeidimo sukeltas neigiamas pasekmes, atkurtų aplinkos būklę ir (ar) visiškai atlygintų aplinkai padarytą žalą;
 
-4) kontroliuoja, ar fiziniai ir juridiniai asmenys vykdo savo pareigą saugoti aplinką;
-
-5) kontroliuoja, ar fiziniai ir juridiniai asmenys laikosi nustatytų teršalų išmetimo ir išleidimo į aplinką bei aplinkos kokybės reikalavimų normų;
-
-6) kontroliuoja, ar tinkamai tvarkoma aplinkos komponentų užterštumo, aplinkos komponentų tyrimų kokybės, gamtos išteklių naudojimo, atliekų apskaita, ar pateikiami teisingi šios apskaitos duomenys;
-
-7) kontroliuoja, kaip įgyvendinamos aplinkos apsaugos programos ir priemonės;
-
-8) esant šiame Įstatyme numatytiems pagrindams, duoda fiziniams ir juridiniams asmenims privalomuosius nurodymus;
-
-9) taiko aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų pažeidėjams šiame ir kituose įstatymuose nustatytas teisinio poveikio priemones – nustatyta tvarka skiria administracines nuobaudas (įstatymų nustatytais atvejais perduoda medžiagą teisėsaugos institucijoms spręsti klausimą dėl kaltų asmenų patraukimo baudžiamojon atsakomybėn) ir ekonomines baudas, taiko kitas įstatymų nustatytas teisinio poveikio priemones;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-772](../../pakeitimai/2017/XIII-772.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18826
-[Nr. XIII-2794](../../pakeitimai/2020/XIII-2794.md), 2020-01-28, paskelbta TAR 2020-02-07, i. k. 2020-02845
-
-10) nustatyta tvarka įvertina aplinkos apsaugos įstatymų ar kitų teisės aktų pažeidimais padarytą žalą aplinkai ir teikia ieškinius dėl jos atlyginimo;
-
-11) kontroliuoja, ar cheminės medžiagos ir preparatai (išskyrus tiekiamas rinkai chemines medžiagas ir preparatus, skirtus vartotojų asmeniniams ir namų ūkio poreikiams tenkinti) klasifikuojami, ženklinami, pakuojami, įtraukiami į apskaitą ir jų apskaita tvarkoma pagal teisės aktų reikalavimus; ar laikomasi cheminių medžiagų registracijos, pavojingų cheminių medžiagų autorizacijos reikalavimų ir sąlygų, cheminių medžiagų ar preparatų saugos duomenų lapų sudarymo ir pateikimo, informacijos apie chemines medžiagas perdavimo jų tiekimo grandinėje, ataskaitų dėl cheminių medžiagų ir preparatų teikimo, pavojingų cheminių medžiagų, preparatų ir gaminių gamybos, naudojimo, tiekimo rinkai apribojimų reikalavimų; taip pat pagal kompetenciją kontroliuoja, ar nepažeidžiami pavojingų cheminių medžiagų, jų turinčių preparatų ar gaminių importo (įvežimo) į Lietuvos Respublikos teritoriją ar eksporto (išvežimo) iš Lietuvos Respublikos teritorijos reikalavimai;
-
-12) kontroliuoja, ar genetiškai modifikuoti mikroorganizmai ir organizmai ribotai naudojami, išleidžiami į aplinką laikantis teisės aktuose nustatytų reikalavimų;
-
-13) kontroliuoja, ar teisėtai ir laikantis nustatytų reikalavimų naudojamas Bendrijos aplinkosaugos vadybos ir audito sistemos  logotipas ir Europos Sąjungos ekologinis ženklas;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-3195](../../pakeitimai/2020/XIII-3195.md), 2020-06-26, paskelbta TAR 2020-07-09, i. k. 2020-15388
-
-14) konsultuoja ūkio subjektus Viešojo administravimo įstatymo ir šio įstatymo nustatyta tvarka;
-
-15) atlieka ūkio subjektų veiklos patikrinimus Viešojo administravimo įstatymo ir šio įstatymo nustatyta tvarka;
-
-16) vertina teisės aktų nustatyta tvarka gautą informaciją apie ūkio subjektų veiklą.
-
-17) prireikus atlieka patikrinimus prieš išduodant ar pakeičiant taršos integruotos prevencijos ir kontrolės leidimus, taršos leidimus, taip pat prireikus ir jeigu būtina ištirti su aplinkosauga susijusius skundus, ekologinius įvykius, jų priežastis ir pasekmes, teršimo incidentus ir kitus aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių įstatymų ir kitų teisės aktų pažeidimus, nustatyti, ar laikomasi aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių įstatymų ir kitų teisės aktų reikalavimų;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-772](../../pakeitimai/2017/XIII-772.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18826
-[Nr. XIII-1322](../../pakeitimai/2018/XIII-1322.md), 2018-06-27, paskelbta TAR 2018-07-04, i. k. 2018-11316
-
-18) atlieka valstybinę saugomų teritorijų kontrolę aplinkos apsaugos ir gamtos išteklių naudojimo srityje;
-Papildyta straipsnio punktu:
-[Nr. XIII-3195](../../pakeitimai/2020/XIII-3195.md), 2020-06-26, paskelbta TAR 2020-07-09, i. k. 2020-15388
-
-19) kai yra pagrindas manyti, kad viešasis interesas pažeistas aplinkos apsaugos ir gamtos išteklių naudojimo srityje, kreipiasi į teismą dėl viešojo intereso gynimo, išskyrus atvejus, kai viešasis interesas pažeistas dėl Aplinkos apsaugos departamento prie Aplinkos ministerijos veiksmų ar neveikimo. Tais atvejais, kai viešasis interesas pažeistas dėl Aplinkos apsaugos departamento prie Aplinkos ministerijos veiksmų ar neveikimo, Aplinkos apsaugos departamentas prie Aplinkos ministerijos dėl viešojo intereso gynimo kreipiasi į prokuratūrą.
-Papildyta straipsnio punktu:
-[Nr. XIII-3195](../../pakeitimai/2020/XIII-3195.md), 2020-06-26, paskelbta TAR 2020-07-09, i. k. 2020-15388
-
-Straipsnio pakeitimai:
-[Nr. IX-2075](../../pakeitimai/2004/IX-2075.md), 2004-03-23, Žin., 2004, Nr. 50-1636 (2004-04-06)
-[Nr. X-648](../../pakeitimai/2006/X-648.md), 2006-06-08, Žin., 2006, Nr. 72-2667 (2006-06-28)
-[Nr. X-1510](../../pakeitimai/2008/X-1510.md), 2008-04-24, Žin., 2008, Nr. 53-1954 (2008-05-10)
-[Nr. XI-1463](../../pakeitimai/2011/XI-1463.md), 2011-06-20, Žin., 2011, Nr. 85-4124 (2011-07-13)
-[Nr. XII-294](../../pakeitimai/2013/XII-294.md), 2013-05-14, Žin., 2013, Nr. 57-2838 (2013-06-01)
-[Nr. XII-884](../../pakeitimai/2014/XII-884.md), 2014-05-15, paskelbta TAR 2014-06-02, i. k. 2014-06008
-
-4 straipsnis. Pagrindiniai aplinkos apsaugos valstybinės kontrolės principai
-
-Aplinkos apsaugos valstybinė kontrolė grindžiama šiais principais:
-
-1) prevencijos principas – užkirsti kelią aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių įstatymų ir kitų teisės aktų pažeidimams, siekti išvengti neigiamo poveikio aplinkai;
-
-2) minimalios ir proporcingos kontrolės naštos principas – aplinkos apsaugos valstybinę kontrolę vykdančios institucijos ir aplinkos apsaugos valstybinės kontrolės pareigūnų veiksmai privalo būti proporcingi ir tinkami siekiamam tikslui įgyvendinti, proporcingi ūkio subjektų dydžiui ir administraciniams gebėjimams, atliekami siekiant kuo mažiau trikdyti ūkio subjektų, kitų fizinių ir juridinių asmenų veiklą;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-3195](../../pakeitimai/2020/XIII-3195.md), 2020-06-26, paskelbta TAR 2020-07-09, i. k. 2020-15388
-
-3) sprendimų priėmimo savarankiškumo ir pareigūnų asmeninės atsakomybės už priimtus sprendimus principas – aplinkos apsaugos valstybinės kontrolės pareigūnai sprendimus pagal savo kompetenciją priima savarankiškai ir asmeniškai už juos atsako;
-
-4) atsakomybės neišvengiamumo principas – aplinkos apsaugos valstybinę kontrolę vykdanti institucija ir aplinkos apsaugos valstybinės kontrolės pareigūnai turi siekti, kad asmuo, padaręs aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių įstatymų ar kitų teisės aktų pažeidimą, būtų nustatytas, patrauktas teisinėn atsakomybėn, nubaustas, visiškai atlygintų aplinkai padarytą žalą ir pašalintų pažeidimo sukeltas neigiamas pasekmes;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-3195](../../pakeitimai/2020/XIII-3195.md), 2020-06-26, paskelbta TAR 2020-07-09, i. k. 2020-15388
-[Nr. XIV-621](../../pakeitimai/2021/XIV-621.md), 2021-11-11, paskelbta TAR 2021-11-12, i. k. 2021-23539
-
-5) objektyvumo principas – sprendimų priėmimas ir kiti aplinkos apsaugos valstybinę kontrolę vykdančios institucijos ir aplinkos apsaugos valstybinės kontrolės pareigūnų veiksmai turi būti nešališki ir objektyvūs;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-3195](../../pakeitimai/2020/XIII-3195.md), 2020-06-26, paskelbta TAR 2020-07-09, i. k. 2020-15388
-
-6) nepiktnaudžiavimo valdžia principas – aplinkos apsaugos valstybinę kontrolę vykdančiai institucijai ir aplinkos apsaugos valstybinės kontrolės pareigūnams draudžiama vykdyti veiklą neturint tam suteiktų galių arba priimti sprendimus pagal savo kompetenciją siekiant kitų, negu įstatymų nustatyta, tikslų;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-3195](../../pakeitimai/2020/XIII-3195.md), 2020-06-26, paskelbta TAR 2020-07-09, i. k. 2020-15388
-
-7) viešumo principas – informacija apie ūkio subjektų, kitų fizinių ir juridinių asmenų veiklos aplinkos apsaugos valstybinės kontrolės atlikimo principus, procedūras ir rezultatus, atskleidžiamus apibendrinta forma, yra vieša. Šis principas netaikomas, jeigu informacijos atskleidimas trukdo siekti ūkio subjektų veiklos priežiūros tikslų arba gali būti pažeisti kituose teisės aktuose nustatyti konfidencialumo reikalavimai;
-
-8) nediskriminavimo principas – aplinkos apsaugos valstybinę kontrolę vykdanti institucija ir aplinkos apsaugos valstybinės kontrolės pareigūnai negali atlikti ūkio subjektų, kitų fizinių ir juridinių asmenų veiklos kontrolės, kuria būtų diskriminuojami ūkio subjektai, kiti fiziniai ir juridiniai asmenys dėl jų nuosavybės formos, pilietybės, gyvenamosios vietos ar valstybės, kurioje asmuo yra įsisteigęs, ar pagal kitus objektyvius šių asmenų požymius, jeigu kitos sąlygos, turinčios reikšmės asmens veiklos rizikingumo laipsniui, iš esmės nesiskiria;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-3195](../../pakeitimai/2020/XIII-3195.md), 2020-06-26, paskelbta TAR 2020-07-09, i. k. 2020-15388
-
-9) planavimo principas – ūkio subjektų veiklos aplinkos apsaugos valstybinė kontrolė turi būti planuojama. Poveikio priemonių ūkio subjektams skaičius, dydis, vertė negali būti planavimo objektas;
-
-10) metodinės pagalbos teikimo principas – aplinkos apsaugos valstybinę kontrolę vykdanti institucija ir aplinkos apsaugos valstybinės kontrolės pareigūnai bendradarbiauja su ūkio subjektais, konsultuoja ūkio subjektus savo kompetencijos klausimais, įgyvendina kitas prevencinio pobūdžio priemones, padedančias ūkio subjektams laikytis teisės aktų reikalavimų, o poveikio priemones taiko kaip ultima ratio priemonę. Šis principas netaikomas ūkio subjektų veiklos patikrinimų metu, jeigu šio principo taikymas trukdo siekti ūkio subjektų veiklos aplinkos apsaugos valstybinės kontrolės tikslų, susijusių su teisės aktų reikalavimų laikymosi priežiūra.
-Straipsnio punkto pakeitimai:
-[Nr. XIII-3195](../../pakeitimai/2020/XIII-3195.md), 2020-06-26, paskelbta TAR 2020-07-09, i. k. 2020-15388
-
-Straipsnio pakeitimai:
-[Nr. XI-1463](../../pakeitimai/2011/XI-1463.md), 2011-06-20, Žin., 2011, Nr. 85-4124 (2011-07-13)
+3) Viešojo administravimo įstatyme įtvirtintais viešojo administravimo ir ūkio subjektų veiklos priežiūros principais.
 
 II SKYRIUS
-APLINKOS APSAUGOS VALSTYBINĖS KONTROLĖS ORGANIZAVIMAS, VYKDYMAS IR PRIEŽIŪRA
+APLINKOS APSAUGOS VALSTYBINĖS PRIEŽIŪROS ORGANIZAVIMAS, VYKDYMAS IR KONTROLĖ
 
-5 straipsnis. Aplinkos apsaugos valstybinės kontrolės organizavimas
+4 straipsnis. Aplinkos apsaugos valstybinės priežiūros organizavimas ir kontrolė
 
-Aplinkos apsaugos valstybinę kontrolę Lietuvos Respublikoje organizuoja Aplinkos ministerija.
+1. Aplinkos apsaugos valstybinę priežiūrą Lietuvos Respublikoje organizuoja ir kontroliuoja Lietuvos Respublikos aplinkos ministerija (toliau – aplinkos apsaugos valstybinės priežiūros kontrolę vykdanti institucija).
 
-6 straipsnis. Aplinkos apsaugos valstybinės kontrolės vykdymas
+2. Atlikdama šio straipsnio 1 dalyje nurodytas funkcijas, aplinkos apsaugos valstybinės priežiūros kontrolę vykdanti institucija:
 
-Aplinkos apsaugos valstybinę kontrolę Lietuvos Respublikoje vykdo biudžetinė įstaiga Aplinkos apsaugos departamentas prie Aplinkos ministerijos.
-Straipsnio pakeitimai:
-[Nr. X-1510](../../pakeitimai/2008/X-1510.md), 2008-04-24, Žin., 2008, Nr. 53-1954 (2008-05-10)
-[Nr. XI-1463](../../pakeitimai/2011/XI-1463.md), 2011-06-20, Žin., 2011, Nr. 85-4124 (2011-07-13)
-[Nr. XII-884](../../pakeitimai/2014/XII-884.md), 2014-05-15, paskelbta TAR 2014-06-02, i. k. 2014-06008
+1) formuoja valstybės politiką aplinkos apsaugos valstybinės priežiūros srityje, organizuoja, koordinuoja ir kontroliuoja jos įgyvendinimą;
 
-Straipsnio pakeitimai:
-[Nr. XII-1952](../../pakeitimai/2015/XII-1952.md), 2015-10-01, paskelbta TAR 2015-10-08, i. k. 2015-14939
-[Nr. XIII-772](../../pakeitimai/2017/XIII-772.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18826
-[Nr. XIII-3195](../../pakeitimai/2020/XIII-3195.md), 2020-06-26, paskelbta TAR 2020-07-09, i. k. 2020-15388
+2) metodiškai vadovauja aplinkos apsaugos valstybinę priežiūrą atliekančiai institucijai;
 
-61 straipsnis. Valstybinių laboratorinių tyrimų atlikimas ir organizavimas
+3) kontroliuoja aplinkos apsaugos valstybinę priežiūrą reglamentuojančių teisės aktų įgyvendinimą.
 
-1. Valstybinius laboratorinius tyrimus pagal aplinkos apsaugos valstybinę kontrolę vykdančios institucijos pavedimus šiame straipsnyje ir kitų teisės aktų, reglamentuojančių laboratorinių tyrimų ir matavimų vykdymą, nustatyta tvarka atlieka arba valstybinių laboratorinių tyrimų atlikimą organizuoja Vyriausybės įgaliota institucija. Vyriausybės įgaliota institucija valstybiniams laboratoriniams tyrimams atlikti turi teisę pasitelkti kitus nešališkus, turinčius reikiamų specialiųjų žinių ir (ar) patirties, ir (ar) reikiamą įrangą asmenis arba įsigyti valstybinių laboratorinių tyrimų atlikimą Lietuvos Respublikos viešųjų pirkimų įstatymo ir jo įgyvendinamųjų teisės aktų nustatyta tvarka. Į aplinką patenkančių teršalų ir jų paveiktos aplinkos užterštumo matavimus, kurių rezultatai gaunami matavimo vietoje, turi teisę atlikti ir aplinkos apsaugos valstybinės kontrolės pareigūnai aplinkos ministro nustatytais atvejais.
+5 straipsnis. Aplinkos apsaugos valstybinę priežiūrą atliekanti institucija
 
-2. Pavedimai atlikti valstybinius laboratorinius tyrimus Vyriausybės įgaliotai institucijai duodami šio straipsnio 7 dalyje nustatyta tvarka, kai yra šio straipsnio 6 dalyje nurodyti pagrindai.
+Aplinkos apsaugos valstybinę priežiūrą Lietuvos Respublikoje atlieka Lietuvos Respublikos Vyriausybės įgaliota institucija.
 
-3. Vyriausybės įgaliotos institucijos darbuotojai, pateikę darbuotojo pažymėjimą ir aplinkos apsaugos valstybinę kontrolę vykdančios institucijos pavedimą atlikti valstybinius laboratorinius tyrimus, be išankstinio įspėjimo tikrinamo objekto darbo metu arba kai yra pagrįstos informacijos ar pagrįstų įtarimų, kad viršijami teisės aktuose nustatyti aplinkos apsaugos normatyvai ar standartai ir (ar) kitaip neteisėtai teršiama aplinka, ir (ar) netinkamai tvarkomos atliekos, bet kuriuo metu turi teisę, laikydamiesi teisės aktuose nustatytų sąlygų, patekti į pavedime atlikti valstybinius laboratorinius tyrimus nurodytą teritoriją ir (ar) objektą ir atlikti pavedime nurodytus matavimus ir (ar) paimti ėminius. Įeiti į fizinių asmenų gyvenamąsias patalpas galima tik turint šio Įstatymo 121 straipsnyje nustatyta tvarka gautą teismo leidimą.
+6 straipsnis. Aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos funkcijos
 
-4. Aplinkos apsaugos valstybinę kontrolę vykdančios institucijos pavedime atlikti valstybinius laboratorinius tyrimus nurodomas asmuo, kurio valdomoje, naudojamoje teritorijoje ir (ar) objekte turi būti atlikti valstybiniai laboratoriniai tyrimai, ir (arba) kiti duomenys, aiškiai identifikuojantys tyrimų atlikimo vietą ar objektą, valstybinių laboratorinių tyrimų atlikimo pagrindas, tikslas, veiksmai, matavimai, asmens, kurio valdomoje, naudojamoje teritorijoje ir (ar) objekte turi būti atlikti valstybiniai laboratoriniai tyrimai, informavimo apie valstybinių laboratorinių tyrimų rezultatus tvarka, valstybinių laboratorinių tyrimų rezultatų apskundimo tvarka, kiti duomenys.
+Aplinkos apsaugos valstybinę priežiūrą atliekanti institucija:
 
-5. Asmenys, kurių valdomoje, naudojamoje teritorijoje ir (ar) objekte (statinyje, įrenginyje, patalpose ir kt.) yra taršos šaltinis ir (ar) užteršta aplinka, ir (ar) atliekos, privalo bet kuriuo metu leisti patekti į teritoriją ir (ar) objektą, sudaryti sąlygas patekti prie taršos šaltinių ar užterštų vietų Vyriausybės įgaliotos institucijos darbuotojams, pateikusiems šio straipsnio 3 dalyje nurodytus dokumentus, ir Vyriausybės įgaliotos institucijos pasitelktiems asmenims, pateikusiems asmens tapatybę patvirtinančius dokumentus. Į asmens gyvenamąsias patalpas privaloma leisti patekti, kai, be šioje dalyje nurodytų dokumentų, pateikiamas šio Įstatymo 121 straipsnyje nustatyta tvarka gautas teismo leidimas.
+1) organizuoja ir vykdo prevencinę veiklą, kuria siekiama, kad asmenys elgtųsi aplinkai palankiai ir laikytųsi aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų reikalavimų;
 
-6. Valstybiniai laboratoriniai tyrimai atliekami:
+2) pagal kompetenciją teikia metodinę pagalbą asmenims, juos konsultuoja, atlieka jų veiklos patikrinimus;
 
-1) vykdant aplinkos ministro nustatyta tvarka sudarytus valstybinių laboratorinių tyrimų metinius planus; šie planai sudaromi remiantis šio Įstatymo 14 straipsnio 2 dalyje nustatyta tvarka patvirtintais patikrinimų planais;
+3) tiria aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų nustatytų reikalavimų pažeidimus, aplinkos teršimo įvykius, renka ir vertina duomenis, susijusius su aplinkos apsaugos srities įvykiais, įskaitant ekstremaliuosius įvykius, jų priežastimis ir pasekmėmis;
 
-2) turint pagrįstos informacijos ar kilus pagrįstiems įtarimams, kad viršijami teisės aktuose nustatyti aplinkos apsaugos normatyvai ar standartai ir (ar) kitaip neteisėtai teršiama aplinka, ir (ar) netinkamai tvarkomos atliekos.
+4) vertina aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų reikalavimų pažeidimų pasekmes aplinkai ir (ar) žalą aplinkai, imasi priemonių, kad pažeidėjas atlygintų žalą aplinkai ir kitus nuostolius;
 
-7. Valstybinių laboratorinių tyrimų organizavimo, planavimo, pavedimų atlikti tyrimus teikimo ir atlikimo, valstybinių laboratorinių tyrimų rezultatų teikimo tvarką nustato, pavedimo atlikti valstybinius laboratorinius tyrimus formą tvirtina aplinkos ministras.
+5) taiko aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų pažeidėjams teisinę atsakomybę, šiame ir kituose įstatymuose nustatytas teisinio poveikio priemones – nustatyta tvarka skiria administracines nuobaudas, įstatymų nustatytais atvejais perduoda medžiagą teisėsaugos institucijoms spręsti klausimą dėl asmenų, įtariamų padariusių nusikalstamą veiką, patraukimo baudžiamojon atsakomybėn ir taiko ekonomines sankcijas, taip pat taiko kitas įstatymų nustatytas teisinio poveikio priemones;
 
-8. Fiziniai ir (ar) juridiniai asmenys (teršėjai) apmoka valstybinių laboratorinių tyrimų išlaidas, jeigu šio Įstatymo ir kitų teisės aktų, reglamentuojančių aplinkos apsaugą, nustatyta tvarka patvirtinama, kad šiais valstybiniais laboratoriniais tyrimais nustatyta leistinas normas viršijanti arba neleistina tarša ir (ar) netinkamai tvarkomos atliekos.
+6) prižiūri, ar asmenys laikosi teisės aktuose, reglamentuojančiuose teršalų išmetimą ir išleidimą į aplinką, nustatytų reikalavimų ir aplinkos kokybės normų;
 
-9. Aplinkos ministras, suderinęs su Lietuvos Respublikos konkurencijos taryba, tvirtina valstybinių laboratorinių tyrimų kainų nustatymo metodiką (toliau – metodika), pagal kurią apskaičiuojamos šio straipsnio 8 dalyje nurodytų tyrimų išlaidos. Vadovaudamasis metodika, Vyriausybės įgaliotos institucijos vadovas tvirtina valstybinių laboratorinių tyrimų kainas. Valstybinių laboratorinių tyrimų apmokėjimo tvarką nustato aplinkos ministras.
+7) prižiūri, ar asmenys laikosi taršos integruotos prevencijos ir kontrolės leidimų ir (ar) taršos leidimų sąlygų, išskyrus kitų institucijų šiuose leidimuose pagal kompetenciją nustatytas triukšmo ir kvapų valdymo sąlygas, leidimų naudoti žemės gelmių išteklius ar žemės gelmių ertmes sąlygų;
 
-Straipsnio pakeitimai:
-[Nr. XIV-2212](../../pakeitimai/2023/XIV-2212.md), 2023-10-31, paskelbta TAR 2023-11-10, i. k. 2023-21808
+8) prižiūri, ar asmenys laikosi aplinkos tyrimų apskaitos ir (ar) ataskaitų teikimo reikalavimų, nustatytų aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančiuose teisės aktuose;
 
-7 straipsnis. Aplinkos apsaugos valstybinės kontrolės priežiūra
+9) prižiūri, ar asmenys, turintys pareigą įveisti ar atkurti gamtos išteklius, laiku ir tinkamai šią pareigą vykdo;
 
-Aplinkos apsaugos valstybinės kontrolės Lietuvos Respublikoje priežiūrą atlieka Aplinkos ministerija.
+10) prižiūri, ar cheminės medžiagos ir cheminiai mišiniai, išskyrus tiekiamas rinkai chemines medžiagas ir cheminius mišinius, skirtus vartotojų asmeniniams ir namų ūkio poreikiams tenkinti, klasifikuojami, ženklinami, pakuojami, įtraukiami į apskaitą ir jų apskaita tvarkoma pagal teisės aktų reikalavimus; ar laikomasi cheminių medžiagų registracijos, pavojingųjų cheminių medžiagų autorizacijos reikalavimų ir sąlygų, cheminių medžiagų ar cheminių mišinių saugos duomenų lapų sudarymo ir pateikimo, informacijos apie chemines medžiagas perdavimo jų tiekimo grandinėje, ataskaitų apie cheminių medžiagų ir cheminių mišinių teikimo, pavojingųjų cheminių medžiagų, cheminių mišinių ir gaminių gamybos, naudojimo, tiekimo rinkai apribojimų reikalavimų; pagal kompetenciją prižiūri, ar laikomasi pavojingųjų cheminių medžiagų, jų turinčių cheminių mišinių ar gaminių importo ar eksporto reikalavimų;
 
-Straipsnio pakeitimai:
-[Nr. IX-2075](../../pakeitimai/2004/IX-2075.md), 2004-03-23, Žin., 2004, Nr. 50-1636 (2004-04-06)
-[Nr. X-1510](../../pakeitimai/2008/X-1510.md), 2008-04-24, Žin., 2008, Nr. 53-1954 (2008-05-10)
-[Nr. XI-1463](../../pakeitimai/2011/XI-1463.md), 2011-06-20, Žin., 2011, Nr. 85-4124 (2011-07-13)
-[Nr. XII-884](../../pakeitimai/2014/XII-884.md), 2014-05-15, paskelbta TAR 2014-06-02, i. k. 2014-06008
-Straipsnio pakeitimai:
-[Nr. XII-1952](../../pakeitimai/2015/XII-1952.md), 2015-10-01, paskelbta TAR 2015-10-08, i. k. 2015-14939
+11) prižiūri, ar genetiškai modifikuoti mikroorganizmai ir organizmai ribotai naudojami, išleidžiami į aplinką laikantis teisės aktuose nustatytų reikalavimų;
 
-8 straipsnis. Aplinkos apsaugos valstybinės kontrolės priežiūrą atliekančios institucijos pagrindinės funkcijos
+12) prižiūri, ar žmonių palaikų kremavimo veikla vykdoma laikantis Žmonių palaikų laidojimo įstatymo 9 straipsnio 1 dalyje, 11 straipsnio 1 ir 2 dalyse, 13 straipsnyje, 14 straipsnio 1 ir 2 dalyse nustatytų reikalavimų;
 
-Aplinkos apsaugos valstybinės kontrolės priežiūrą atliekanti institucija:
+13) prižiūri, ar Savivaldybių aplinkos apsaugos rėmimo specialiosios programos lėšos naudojamos Lietuvos Respublikos Savivaldybių aplinkos apsaugos rėmimo specialiosios programos įstatyme numatytiems tikslams;
 
-1) tikrina, ar aplinkos apsaugos valstybinę kontrolę vykdanti institucija ir aplinkos apsaugos valstybinės kontrolės pareigūnai laikosi jų veiklą reglamentuojančių teisės aktų reikalavimų aplinkos apsaugos valdymo srityje, tinkamai atlieka savo funkcijas ir pareigas, tikrina, analizuoja ir vertina, ar aplinkos apsaugos valstybinę kontrolę vykdanti institucija efektyviai vykdo aplinkos apsaugos valstybinę kontrolę;
+14) prižiūri, ar asmenys laikosi teisės aktuose, reglamentuojančiuose medžiagų ir daiktų priskyrimo prie šalutinių produktų kriterijus, nustatytų reikalavimų;
 
-2) aplinkos apsaugos valstybinę kontrolę vykdančios institucijos ir aplinkos apsaugos valstybinės kontrolės pareigūnų veiklos efektyvumui įvertinti tikrina, ar fiziniai ir juridiniai asmenys laikosi aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių įstatymų ir kitų teisės aktų reikalavimų;
+15) prižiūri, ar asmenys laikosi atliekų tvarkymą reglamentuojančiuose įstatymuose nustatytų gamintojų ir importuotojų atsakomybės reikalavimų;
 
-3) vykdo aplinkos apsaugos valstybinės kontrolės valdymą ir metodiškai vadovauja aplinkos apsaugos valstybinę kontrolę vykdančiai institucijai;
+16) prižiūri, ar asmenys naudoja žemės, žemės gelmių, paviršinio ir požeminio vandens, aplinkos oro, augalijos, gyvūnijos, miškų ir kitus gamtos išteklius laikydamiesi žemės, žemės gelmių, paviršinio ir požeminio vandens, aplinkos oro, augalijos, gyvūnijos, miškų ir kitų gamtos išteklių naudojimą reglamentuojančių teisės aktų reikalavimų.
 
-4) šio Įstatymo ir kitų teisės aktų nustatytais atvejais nagrinėja ginčus dėl aplinkos apsaugos valstybinę kontrolę vykdančios institucijos ar aplinkos apsaugos valstybinės kontrolės pareigūnų priimtų sprendimų;
+7 straipsnis. Viešojo intereso gynimas aplinkos apsaugos ir gamtos išteklių naudojimo srityse
 
-5) atlieka kitas šio Įstatymo ir kitų teisės aktų pavestas funkcijas.
+Kai kyla įtarimas, kad viešasis interesas pažeistas aplinkos apsaugos srityje ar gamtos išteklių naudojimo srityje, aplinkos apsaugos valstybinę priežiūrą atliekanti institucija kreipiasi į teismą dėl viešojo intereso gynimo.
 
-Straipsnio pakeitimai:
-[Nr. IX-2075](../../pakeitimai/2004/IX-2075.md), 2004-03-23, Žin., 2004, Nr. 50-1636 (2004-04-06)
-Straipsnio pakeitimai:
-[Nr. XIII-3195](../../pakeitimai/2020/XIII-3195.md), 2020-06-26, paskelbta TAR 2020-07-09, i. k. 2020-15388
+8 straipsnis. Aplinkos apsaugos valstybinę priežiūrą atliekančios ir aplinkos apsaugos valstybinės priežiūros kontrolę vykdančios institucijų santykiai su kitomis valstybės ir savivaldybių institucijomis, visuomene
 
-9 straipsnis. Aplinkos apsaugos valstybinę kontrolę vykdančios ir aplinkos apsaugos valstybinės kontrolės priežiūrą atliekančios institucijų santykiai su kitomis valstybės ir savivaldybių institucijomis
+1. Aplinkos apsaugos valstybinę priežiūrą atliekanti institucija bendradarbiauja su valstybės ir savivaldybių institucijomis, įstaigomis, asociacijomis, kitais asmenimis vykdydama aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų pažeidimų prevencijos programas, atlikdama aplinkos apsaugos valstybinės priežiūros veiksmus. Aplinkos apsaugos valstybinę priežiūrą atliekanti institucija bendradarbiauja su visuomene, siekdama, kad būtų ugdomas visuomenės narių aplinkosaugos raštingumas, visuomenės nariai laikytųsi aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų reikalavimų ir dalyvautų užtikrinant šių reikalavimų laikymąsi.
 
-1. Aplinkos apsaugos valstybinę kontrolę vykdanti institucija ir aplinkos apsaugos valstybinės kontrolės priežiūrą atliekanti institucija kitų valstybės bei savivaldybių institucijų prašymu privalo neatlygintinai joms pateikti turimą informaciją, būtiną šių institucijų funkcijoms atlikti.
+2. Aplinkos apsaugos valstybinę priežiūrą atliekanti institucija ir aplinkos apsaugos valstybinės priežiūros kontrolę vykdanti institucija, skatindamos aplinkai palankų asmenų elgesį, inicijuoja prevencines ir aplinkosaugos švietimo programas, aplinkosaugos žinių švietimo įstaigose ir visuomenės informavimo priemonėmis sklaidą.
 
-2. Kitos valstybės bei savivaldybių institucijos, valstybės, savivaldybių įmonės aplinkos apsaugos valstybinę kontrolę vykdančios ir aplinkos apsaugos valstybinės kontrolės priežiūrą atliekančios institucijų prašymu privalo neatlygintinai teikti turimą informaciją, būtiną aplinkos apsaugos valstybinei kontrolei organizuoti, vykdyti, priežiūrai atlikti.
+3. Aplinkos apsaugos valstybinę priežiūrą atliekanti institucija ir aplinkos apsaugos valstybinės priežiūros kontrolę vykdanti institucija kitų valstybės ir savivaldybių institucijų prašymu privalo neatlygintinai joms pateikti turimą informaciją, būtiną šių institucijų funkcijoms atlikti.
 
-Straipsnio pakeitimai:
-[Nr. IX-2075](../../pakeitimai/2004/IX-2075.md), 2004-03-23, Žin., 2004, Nr. 50-1636 (2004-04-06)
-Straipsnio pakeitimai:
-[Nr. XIII-3195](../../pakeitimai/2020/XIII-3195.md), 2020-06-26, paskelbta TAR 2020-07-09, i. k. 2020-15388
+4. Kitos valstybės ir savivaldybių institucijos ir įstaigos, valstybės ir savivaldybių valdomos įmonės aplinkos apsaugos valstybinę priežiūrą atliekančios ir aplinkos apsaugos valstybinės priežiūros kontrolę vykdančios institucijų prašymu privalo neatlygintinai teikti turimą informaciją, būtiną aplinkos apsaugos valstybinei priežiūrai organizuoti, vykdyti ir priežiūros kontrolei atlikti.
+
+5. Aplinkos apsaugos valstybinę priežiūrą atliekanti institucija, Lietuvos Respublikos prokuratūra ir ikiteisminio tyrimo įstaigos bendradarbiauja siekdamos užtikrinti efektyvią aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų pažeidimų prevenciją, šių pažeidimų išaiškinimą, kaltų asmenų patraukimą teisinėn atsakomybėn.
 
 III SKYRIUS
-APLINKOS APSAUGOS VALSTYBINĖS KONTROLĖS PAREIGŪNAI
+APLINKOS APSAUGOS VALSTYBINĖS PRIEŽIŪROS PAREIGŪNŲ STATUSAS, TEISĖS, PAREIGOS IR SOCIALINĖS GARANTIJOS
 
-10 straipsnis. Aplinkos apsaugos valstybinės kontrolės pareigūnai
+9 straipsnis. Aplinkos apsaugos valstybinės priežiūros pareigūnai
 
-Aplinkos apsaugos valstybinę kontrolę Lietuvos Respublikoje vykdo Aplinkos ministerijos sistemos pareigūnai, kurie pagal jiems suteikiamas galias skirstomi į:
+1. Aplinkos apsaugos valstybinę priežiūrą Lietuvos Respublikoje atlieka aplinkos apsaugos valstybinės priežiūros pareigūnai, kurie pagal jiems suteikiamus įgaliojimus skirstomi į:
 
 1) vyriausiuosius valstybinius aplinkos apsaugos inspektorius;
 
@@ -264,854 +141,690 @@ Aplinkos apsaugos valstybinę kontrolę Lietuvos Respublikoje vykdo Aplinkos min
 
 3) valstybinius aplinkos apsaugos inspektorius.
 
-11 straipsnis. Aplinkos apsaugos valstybinės kontrolės pareigūnų galių suteikimas, sustabdymas ir atėmimas
+2. Aplinkos apsaugos valstybinės priežiūros pareigūnai valstybės lėšomis aprūpinami tarnybine uniforma. Tarnybinių uniformų su aplinkos apsaugos valstybinės priežiūros pareigūnų skiriamaisiais ženklais pavyzdžius, tarnybinės uniformos išdavimo, dėvėjimo ir grąžinimo tvarką nustato aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos vadovas.
 
-1. Vyriausiojo valstybinio aplinkos apsaugos inspektoriaus, vyresniojo valstybinio aplinkos apsaugos inspektoriaus, valstybinio aplinkos apsaugos inspektoriaus galios suteikiamos aplinkos apsaugos valstybinės kontrolės priežiūrą atliekančios institucijos ir aplinkos apsaugos valstybinę kontrolę vykdančios institucijos valstybės tarnautojams priimant juos į šias pareigas arba aplinkos ministro įsakymu.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-3195](../../pakeitimai/2020/XIII-3195.md), 2020-06-26, paskelbta TAR 2020-07-09, i. k. 2020-15388
+3. Aplinkos apsaugos valstybinės priežiūros pareigūno statusą įrodo tarnybinis pažymėjimas, tarnybinė uniforma su aplinkos apsaugos valstybinės priežiūros pareigūnų skiriamaisiais ženklais arba aplinkos apsaugos valstybinės priežiūros pareigūno tarnybinis ženklas. Aplinkos apsaugos valstybinės priežiūros pareigūnų tarnybiniai pažymėjimai ir ženklai išduodami ir apskaitomi aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos vadovo nustatyta tvarka.
 
-2. Neteko galios nuo 2018-07-01.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-772](../../pakeitimai/2017/XIII-772.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18826
+4. Aplinkos apsaugos valstybinės priežiūros pareigūnai Vyriausybės nustatyta tvarka turi būti specialiai parengti ir reguliariai tikrinami, ar jie geba veikti situacijose, kuriose gali būti naudojama psichinė ar fizinė prievarta ir šaunamasis ginklas.
 
-3. Neteko galios nuo 2018-07-01.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-772](../../pakeitimai/2017/XIII-772.md), 2017-11-21, paskelbta TAR 2017-11-28, i. k. 2017-18826
+10 straipsnis. Aplinkos apsaugos valstybinės priežiūros pareigūnų įgaliojimų suteikimas, sustabdymas ir įgaliojimų sustabdymo panaikinimas, įgaliojimų panaikinimas
 
-4. Aplinkos apsaugos valstybinės kontrolės pareigūnų galių sustabdymo ir atėmimo atvejus bei tvarką nustato aplinkos ministras.
+1. Vyriausiojo valstybinio aplinkos apsaugos inspektoriaus, vyresniojo valstybinio aplinkos apsaugos inspektoriaus, valstybinio aplinkos apsaugos inspektoriaus įgaliojimai suteikiami aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos valstybės tarnautojams, kurių pareigybės aprašymuose nustatytas aplinkos apsaugos valstybinės priežiūros funkcijos atlikimas, priėmus juos į pareigas.
 
-Straipsnio pakeitimai:
-[Nr. X-1510](../../pakeitimai/2008/X-1510.md), 2008-04-24, Žin., 2008, Nr. 53-1954 (2008-05-10)
+2. Aplinkos apsaugos valstybinės priežiūros pareigūnų įgaliojimai sustabdomi, kai jie nušalinami nuo pareigų Valstybės tarnybos įstatymo 29 straipsnyje nurodytais atvejais. Aplinkos apsaugos valstybinės priežiūros pareigūnų įgaliojimų sustabdymas panaikinamas, kai aplinkos apsaugos valstybinės priežiūros pareigūnai grąžinami į pareigas Valstybės tarnybos įstatymo 29 straipsnio 8 dalyje nustatytais atvejais arba kai sueina nušalinimo nuo pareigų terminas.
 
-12 straipsnis. Aplinkos apsaugos valstybinės kontrolės pareigūnų teisės ir pareigos
+3. Aplinkos apsaugos valstybinės priežiūros pareigūnų įgaliojimai panaikinami, kai aplinkos apsaugos valstybinės priežiūros pareigūnai atleidžiami iš pareigų Valstybės tarnybos įstatymo 35 straipsnyje nurodytais atvejais.
 
-1. Aplinkos apsaugos valstybinės kontrolės pareigūnai turi šias teises ir pareigas:
+11 straipsnis. Aplinkos apsaugos valstybinės priežiūros pareigūnų teisės ir pareigos
 
-1) pateikę tarnybinį pažymėjimą, netrukdomi patekti (įeiti, įvažiuoti) į visų įmonių, įstaigų, organizacijų, ūkių, karinių dalinių, pasienio ruožo bei privačias teritorijas ir jose esančius objektus (statinius, įrenginius, patalpas ir kt.), kitus ūkinės veiklos objektus ir tikrinti, ar juose laikomasi aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių įstatymų ir kitų teisės aktų reikalavimų, imti ėminius, atlikti kontrolinius pirkimus, tyrimus ir matavimus, fiksuoti patikrinimą garso ir (ar) vaizdo fiksavimo priemonėmis, neatlygintinai gauti cheminių medžiagų ir preparatų pavyzdžius tyrimams, jų sudėčiai bei savybėms ištirti ar bandymams atlikti, taip pat įstatymų nustatyta tvarka gauti informaciją bei duomenis, kurie yra valstybės ar tarnybos, komercinė ar pramoninė paslaptis, cheminių medžiagų ir preparatų kontrolei atlikti, aplinkos ministro nustatyta tvarka ne ilgiau kaip 20 darbo dienų (aplinkos apsaugos valstybinę kontrolę vykdančios institucijos vadovo ar jo įgalioto asmens sprendimu šis terminas gali būti pratęstas ne daugiau kaip 20 darbo dienų) paimti dokumentus ar patvirtintas jų kopijas ir daiktus, reikalingus patikrinimui atlikti, jeigu šių dokumentų ar daiktų paėmimo nereglamentuoja Lietuvos Respublikos mokesčių administravimo įstatymas;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-1322](../../pakeitimai/2018/XIII-1322.md), 2018-06-27, paskelbta TAR 2018-07-04, i. k. 2018-11316
-[Nr. XIII-1685](../../pakeitimai/2018/XIII-1685.md), 2018-12-04, paskelbta TAR 2018-12-10, i. k. 2018-20185
-[Nr. XIII-2794](../../pakeitimai/2020/XIII-2794.md), 2020-01-28, paskelbta TAR 2020-02-07, i. k. 2020-02845
+1. Aplinkos apsaugos valstybinės priežiūros pareigūnai turi šias teises:
 
-2) tikrinti dokumentus, liudijančius gamtos išteklių įsigijimo teisėtumą bei gamtos išteklius – ar jų kiekis, rūšis, kokybė ir kt. atitinka dokumentuose nurodytus duomenis;
+1) netrukdomai patekti į teritorijas ir jose esančius objektus ir tikrinti, ar juose laikomasi aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų reikalavimų, imti ėminius Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka, atlikti kontrolinius pirkimus, tyrimus ir matavimus, fiksuoti patikrinimą garso ir (ar) vaizdo fiksavimo priemonėmis, neatlygintinai gauti cheminių medžiagų ir cheminių mišinių mėginius (ėminius) jų sudėčiai nustatyti ir savybėms ištirti ar bandymams atlikti. Į karines teritorijas turi teisę patekti patekimą į karines teritorijas reglamentuojančių teisės aktų nustatyta tvarka. Į tikrinamo fizinio asmens gyvenamosios paskirties patalpas, tarp jų ir nuomojamas ar naudojamas kitu pagrindu, (toliau – gyvenamosios patalpos) be fizinio asmens sutikimo turi teisę patekti pateikę šio įstatymo 12 straipsnyje nustatyta tvarka gautą teismo leidimą;
 
-3) nepažeisdami tarptautinės teisės ir Lietuvos Respublikos įstatymų, Vyriausybės nustatyta tvarka stabdyti su Lietuvos valstybės vėliava ar užsienio valstybės vėliava Lietuvos Respublikos vidaus vandenyse, Lietuvos Respublikos teritorinėje jūroje ir Lietuvos Respublikos išskirtinėje ekonominėje zonoje plaukiojančius laivus, vykdyti juose aplinkos apsaugos valstybinę kontrolę; šio įstatymo nustatyta tvarka atlikti tyrimą dėl jūros aplinkos teršimo ar kitų aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių įstatymų ar kitų teisės aktų pažeidimų, sulaikyti laivus, nuplukdyti juos į uostą; vykdyti aplinkos apsaugos valstybinę kontrolę atviroje jūroje su Lietuvos Respublikos vėliava plaukiojančiuose laivuose. Šio punkto nuostatos netaikomos karo laivams, pagalbiniams karo laivyno laivams arba kitiems valstybei nuosavybės teise priklausantiems ar jos eksploatuojamiems ir tuo metu vien nekomercine valstybės veikla užsiimantiems laivams;
+2) neatlygintinai gauti iš asmenų informaciją ir (ar) duomenis, ir (ar) dokumentus, susijusius su galimais aplinkos apsaugą ar gamtos išteklių naudojimą reglamentuojančių teisės aktų pažeidimais ir reikalingus aplinkos apsaugos valstybinei priežiūrai atlikti, keliui aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų pažeidimams ar žalai aplinkai užkirsti, pažeidimams išaiškinti ir pažeidėjams nustatyti, jiems teisinėn atsakomybėn patraukti, žalai aplinkai įvertinti, taip pat gauti informaciją apie ūkinės veiklos poveikį aplinkai, informaciją apie teisės aktais, reglamentuojančiais prievoles mokėti mokesčius už valstybinius gamtos ir angliavandenilių išteklius, už aplinkos teršimą, nustatytų prievolių vykdymą, atskaitymų nuo pajamų pagal Miškų įstatymą vykdymą; taip pat teisės aktų, reglamentuojančių valstybės ir tarnybos paslaptis, komercines paslaptis, nustatyta tvarka gauti informaciją ir duomenis, kurie yra valstybės, tarnybos ar komercinė paslaptis, bet būtini cheminių medžiagų ir cheminių mišinių tvarkymo priežiūrai atlikti; aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos nustatyta tvarka ne ilgiau kaip iki patikrinimo pabaigos paimti dokumentus ar patvirtintas jų kopijas (nuorašus) ir daiktus, reikalingus patikrinimui atlikti, jeigu šių dokumentų ar daiktų paėmimo nereglamentuoja Lietuvos Respublikos mokesčių administravimo įstatymas;
 
-4) kad būtų užkirstas kelias aplinkos apsaugos įstatymų pažeidimams, už kuriuos numatyta teisinė atsakomybė, Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka sustabdyti ir apžiūrėti transporto priemones, atlikti transporto priemonių į aplinką išmetamų teršalų kontrolę;
-Straipsnio punkto pakeitimai:
-[Nr. XIV-2212](../../pakeitimai/2023/XIV-2212.md), 2023-10-31, paskelbta TAR 2023-11-10, i. k. 2023-21808
+3) siekdami vykdyti aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų pažeidimų prevenciją, atskleisti ir ištirti aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų pažeidimus, be išankstinio įspėjimo atlikti teritorijų, išskyrus karines teritorijas, ir (ar) jose esančių objektų, statinių, įrenginių, patalpų, išskyrus gyvenamąsias patalpas, transporto priemonių, ir (ar) daiktų, gamtos išteklių, medžiagų, įrankių ir priemonių apžiūrą iš sausumos, vandens ir oro vaizdo stebėjimo ir (ar) fiksavimo priemonėmis aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos vadovo nustatyta tvarka, laikydamiesi šiame įstatyme ir kituose teisės aktuose, reglamentuojančiuose asmens duomenų tvarkymą, įtvirtintų reikalavimų; atlikdami kontrolinius pirkimus atliekų tvarkymo srityje, naudoti atliekų buvimo vietos nustatymo įrangą, o gyvosios gamtos apsaugos ir gamtos išteklių naudojimo priežiūros srityje naudoti valstybinių gamtos išteklių buvimo vietos nustatymo įrangą;
 
-5) įstatymų nustatyta tvarka atlikti asmens apžiūrą ir daiktų patikrinimą, paimti daiktus ir dokumentus, apžiūrėti įvykio vietą, priverstinai nuvežti neteisėtai pastatytus, laikomus ar apgyvendinimo, nakvynės, maitinimo ar kitiems tikslams naudojamus vagonėlius ar kitus kilnojamuosius objektus arba įrenginius;
-Straipsnio punkto pakeitimai:
-[Nr. XII-2298](../../pakeitimai/2016/XII-2298.md), 2016-04-14, paskelbta TAR 2016-04-26, i. k. 2016-10402
+4) tikrinti dokumentų, daiktų (gamtos išteklių, medžiagų, įrankių ir priemonių), vykdomos veiklos atitiktį aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų reikalavimams;
 
-6) šio Įstatymo nustatytais atvejais ir nustatyta tvarka duoti privalomuosius nurodymus fiziniams ir juridiniams asmenims;
+5) šio įstatymo nustatyta tvarka organizuoti ir vykdyti reidus ir (ar) dalyvauti kitų institucijų organizuojamuose reiduose;
 
-7) neteko galios 2020-05-01;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-2794](../../pakeitimai/2020/XIII-2794.md), 2020-01-28, paskelbta TAR 2020-02-07, i. k. 2020-02845
+6) aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos vadovo nustatyta tvarka stabdyti su Lietuvos valstybės vėliava ar užsienio valstybės vėliava Lietuvos Respublikos vidaus vandenyse, Lietuvos Respublikos teritorinėje jūroje, Lietuvos Respublikos išskirtinėje ekonominėje zonoje plaukiojančius laivus, atlikti juose aplinkos apsaugos valstybinę priežiūrą; šio įstatymo nustatyta tvarka atlikti tyrimą dėl jūros aplinkos teršimo ar kitų aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų pažeidimų, sulaikyti laivus, nukreipti juos į saugų uostą ar kitą saugią stovėjimo nekeliant pavojaus jūros aplinkai vietą; atlikti aplinkos apsaugos valstybinę priežiūrą atviroje jūroje su Lietuvos valstybės vėliava plaukiojančiuose laivuose. Šio punkto ir šio įstatymo IV skyriaus trečiojo skirsnio nuostatos netaikomos karo laivams, pagalbiniams karo laivyno laivams arba kitiems valstybei nuosavybės teise priklausantiems ar jos eksploatuojamiems ir tuo metu tik nekomercine valstybės veikla užsiimantiems laivams;
 
-8) surašyti protokolus, aktus ir kitokius nustatytos formos dokumentus;
+7) kad būtų išaiškinti aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų pažeidimai, už kuriuos numatyta teisinė atsakomybė, ar užkirstas kelias jiems, taip pat žalos aplinkai grėsmei, aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos vadovo nustatyta tvarka apžiūrėti transporto priemones, atlikti transporto priemonių į aplinką išmetamų teršalų kontrolę;
 
-9) įstatymų nustatyta tvarka nagrinėti administracinių nusižengimų bylas ir skirti administracines nuobaudas;
-Straipsnio punkto pakeitimai:
-[Nr. XII-2638](../../pakeitimai/2016/XII-2374.md), 2016-09-27, paskelbta TAR 2016-10-05, i. k. 2016-24614
+8) šio įstatymo ir kitų teisės aktų, reglamentuojančių fizinės, psichinės prievartos, šaunamojo ginklo ir specialiųjų priemonių naudojimą, nustatyta tvarka naudoti fizinę, psichinę prievartą, šaunamąjį ginklą ir specialiąsias priemones;
 
-10) įstatymų nustatytais atvejais pristatyti aplinkos apsaugos įstatymų pažeidėjus į policijos, muitinės, Valstybės sienos apsaugos tarnybos prie Vidaus reikalų ministerijos ir savivaldybės patalpas asmenybei nustatyti;
+9) vairuodami specialiąsias transporto priemones, Saugaus eismo automobilių keliais įstatymo nustatyta tvarka naudoti mėlynos ir raudonos arba tik mėlynos spalvos švyturėlius ir specialiuosius garso signalus, Lietuvos Respublikos administracinių nusižengimų kodekse nustatyta tvarka stabdyti transporto priemones;
 
-11) šio ir kitų įstatymų nustatyta tvarka saugoti, nešioti ir panaudoti šaunamąjį ginklą bei specialiąsias priemones;
-Straipsnio punkto pakeitimai:
-[Nr. XII-2374](../../pakeitimai/2016/XII-2374.md), 2016-05-19, paskelbta TAR 2016-05-27, i. k. 2016-14182
+10) pasitelkti ekspertus ir (ar) specialistus, turinčius reikiamą įrangą, dalyvauti atliekant patikrinimą ir (ar) vertinti patikrinimo duomenis, ir (ar) imti ėminius, ir (ar) atlikti tyrimus ir matavimus, kai reikia specialiųjų žinių ir (ar) įrangos;
 
-12) vykdami į įvykio vietą ar persekiodami transporto priemones, kurias vairuoja arba kuriose yra asmenys, įtariami padarę aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių įstatymų ar kitų teisės aktų pažeidimus, Vyriausybės nustatyta tvarka naudoti mėlynos spalvos švyturėlius;
+11) įtardami, kad medžioklėje dalyvaujantis medžiotojas yra neblaivus ir (ar) apsvaigęs nuo narkotinių, psichotropinių ar kitų psichiką veikiančių medžiagų, Vyriausybės nustatyta tvarka tikrinti, ar jis yra blaivus ir (ar) neapsvaigęs;
 
-13) gauti iš juridinių ir fizinių asmenų informaciją, reikalingą užkirsti kelią aplinkos apsaugos įstatymų pažeidimams, išaiškinti pažeidimus ir nustatyti pažeidėjus, patraukti juos atsakomybėn, taip pat gauti informaciją apie ūkinės veiklos poveikį aplinkai, informaciją, susijusią su mokesčiais už aplinkos teršimą bei gamtos išteklių naudojimą;
+12) šio įstatymo 18 straipsnyje nustatyta tvarka atlikti į aplinką patenkančių teršalų ir jų paveiktos aplinkos užterštumo matavimus;
 
-14) dėvėti nustatyto pavyzdžio uniformą;
+13) naudotis kitomis šiame įstatyme ir kituose teisės aktuose, reglamentuojančiuose aplinkos apsaugą ir gamtos išteklių naudojimą, numatytomis teisėmis.
 
-15) gavę pranešimą ir (ar) informaciją apie galimus aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių įstatymų ir kitų teisės aktų pažeidimus, imtis priemonių, kad pažeidimas būtų išaiškintas ir nustatyti pažeidėjai, o jeigu patys to padaryti negali, informuoti kompetentingą valstybės instituciją, kad ši imtųsi priemonių pažeidimui išaiškinti ir pažeidėjui nustatyti. Priimant sprendimą dėl reagavimo ar nereagavimo į pranešimus ar gautą informaciją apie galimus aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių įstatymų ir kitų teisės aktų pažeidimus, įvertinamas informacijos pagrįstumas, patikimumas, įtariamo pažeidimo keliama grėsmė saugomai vertybei (reikšmingumas), institucijos išteklių naudojimo efektyvumas ir pagrįstumas. Sprendimų dėl reagavimo į pranešimus ir (ar) informaciją apie galimus aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių įstatymų ir kitų teisės aktų pažeidimus priėmimo tvarką nustato aplinkos ministras ar jo įgaliota institucija;
-Straipsnio punkto pakeitimai:
-[Nr. XIV-621](../../pakeitimai/2021/XIV-621.md), 2021-11-11, paskelbta TAR 2021-11-12, i. k. 2021-23539
+2. Aplinkos apsaugos valstybinės priežiūros pareigūnai turi šias pareigas:
 
-16) nustačius aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių įstatymų ar kitų teisės aktų pažeidimą, kuriuo aplinkai buvo padaryta žala, ir apskaičiavus padarytą žalą aplinkai, išskyrus atvejus, kai padarytas reikšmingas neigiamas poveikis aplinkai, dėl kurio turi būti taikomas aplinkos būklės atkūrimas iki pirminės būklės, privalo aplinkos ministro nustatyta tvarka pasiūlyti pažeidėjui gera valia atlyginti žalą ir kitus susijusius nuostolius. Jeigu pažeidėjas per aplinkos apsaugos valstybinės kontrolės pareigūno nurodytą terminą savanoriškai žalos ir kitų susijusių nuostolių neatlygina, aplinkos apsaugos valstybinės kontrolės pareigūnas aplinkos ministro nustatyta tvarka privalo pateikti ieškinį teisme dėl padarytos aplinkai žalos ir kitų susijusių nuostolių atlyginimo;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-1322](../../pakeitimai/2018/XIII-1322.md), 2018-06-27, paskelbta TAR 2018-07-04, i. k. 2018-11316
+1) gavę pranešimą ir (ar) informacijos apie galimus aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų pažeidimus, imtis priemonių, kad pažeidimas būtų išaiškintas ir nustatyti pažeidėjai, jeigu pagal kompetenciją patys to padaryti negali, – informuoti kompetentingą valstybės instituciją, kad ši imtųsi priemonių pažeidimui išaiškinti ir pažeidėjui nustatyti. Priimant sprendimą dėl reagavimo ar nereagavimo į pranešimus ar gautą informaciją apie galimus aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų pažeidimus, įvertinamas informacijos pagrįstumas, patikimumas, galimo pažeidimo keliama grėsmė saugomai vertybei (reikšmingumas), aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos išteklių naudojimo efektyvumas ir pagrįstumas. Sprendimų dėl reagavimo į pranešimus ir (ar) informaciją apie galimus aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų pažeidimus priėmimo tvarką nustato aplinkos ministras ar jo įgaliotos institucijos vadovas;
 
-17) pateikę teismo nutartį, įeiti į tikrinamo fizinio asmens gyvenamąsias patalpas (tarp jų ir nuomojamas ar naudojamas kitu pagrindu);
+2) nustatę aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų pažeidimą, kuriuo aplinkai padaryta žala, ir įvertinę šią žalą, išskyrus atvejus, kai padarytas reikšmingas neigiamas poveikis aplinkai, dėl kurio turi būti taikomas aplinkos pirminės būklės atkūrimas, privalo aplinkos ministro nustatyta tvarka pasiūlyti pažeidėjui atlyginti žalą aplinkai ir kitus nuostolius. Jeigu pažeidėjas per aplinkos apsaugos valstybinės priežiūros pareigūno nurodytą terminą savanoriškai neatlygina žalos aplinkai ir kitų nuostolių, aplinkos apsaugos valstybinę priežiūrą atliekanti institucija privalo pateikti ieškinį teismui dėl žalos aplinkai ir kitų nuostolių atlyginimo;
 
-18) įstatymų nustatyta tvarka nagrinėti bylas dėl ekonominių sankcijų skyrimo ir skirti ekonomines sankcijas;
-Papildyta straipsnio punktu:
-[Nr. XII-2298](../../pakeitimai/2016/XII-2298.md), 2016-04-14, paskelbta TAR 2016-04-26, i. k. 2016-10402
+3) Administracinių nusižengimų kodekse ir Aplinkos apsaugos įstatyme nustatyta tvarka vykdyti administracinių nusižengimų teiseną ir bylų dėl ekonominių sankcijų skyrimo teiseną;
 
-19) pasitelkti nešališkus ekspertus ar specialistus, turinčius reikiamų specialiųjų žinių ir (ar) reikiamą įrangą, dalyvauti patikrinime ir (ar) vertinti patikrinimo duomenis, ir (ar) imti ėminius, ir (ar) atlikti tyrimus ir matavimus, kai reikalingos specialiosios žinios ir (ar) įranga;
-Papildyta straipsnio punktu:
-[Nr. XIII-1322](../../pakeitimai/2018/XIII-1322.md), 2018-06-27, paskelbta TAR 2018-07-04, i. k. 2018-11316
-Straipsnio punkto pakeitimai:
-[Nr. XIII-2794](../../pakeitimai/2020/XIII-2794.md), 2020-01-28, paskelbta TAR 2020-02-07, i. k. 2020-02845
+4) šio įstatymo nustatytais atvejais ir tvarka duoti privalomuosius nurodymus asmenims;
 
-20) įtardami, kad medžioklėje dalyvaujantis medžiotojas yra neblaivus ar (ir) apsvaigęs nuo narkotinių, psichotropinių ar kitų psichiką veikiančių medžiagų, Vyriausybės nustatyta tvarka tikrinti, ar jis yra neblaivus ar apsvaigęs, taip pat esant įtarimų dėl neblaivumo ar apsvaigimo, kai medžioklėje dalyvaujantis medžiotojas nesutinka tikrintis dėl neblaivumo ar apsvaigimo, ar užfiksavus, kad medžioklėje dalyvaujantis medžiotojas yra neblaivus ar apsvaigęs, neleisti šiam medžiotojui dalyvauti medžioklėje;
-Papildyta straipsnio punktu:
-[Nr. XIII-1322](../../pakeitimai/2018/XIII-1322.md), 2018-06-27, paskelbta TAR 2018-07-04, i. k. 2018-11316
-Straipsnio punkto pakeitimai:
-[Nr. XIII-3195](../../pakeitimai/2020/XIII-3195.md), 2020-06-26, paskelbta TAR 2020-07-09, i. k. 2020-15388
+5) kilus įtarimų dėl medžioklėje dalyvaujančio medžiotojo neblaivumo ar apsvaigimo nuo narkotinių, psichotropinių ar kitų psichiką veikiančių medžiagų, kai šis medžiotojas nesutinka dėl to tikrintis, ar užfiksavus, kad medžioklėje dalyvaujantis medžiotojas yra neblaivus ar apsvaigęs, neleisti šiam medžiotojui dalyvauti medžioklėje;
 
-21) šio Įstatymo 61 straipsnyje nustatyta tvarka atlikti į aplinką patenkančių teršalų ir jų paveiktos aplinkos užterštumo matavimus;
-Papildyta straipsnio punktu:
-[Nr. XIV-2212](../../pakeitimai/2023/XIV-2212.md), 2023-10-31, paskelbta TAR 2023-11-10, i. k. 2023-21808
+6) gavę iš Vyriausybės paskirtos kompetentingos institucijos, atsakingos už Bendrijoje ir ne Bendrijoje esančių organizacijų registravimą pagal Reglamentą (EB) Nr. 1221/2009 ir kitų pagal šį reglamentą kompetentingai institucijai nustatytų funkcijų atlikimą, ir (ar) Vyriausybės paskirtos kompetentingos institucijos, atsakingos už Reglamente (EB) Nr. 66/2010 numatytų užduočių vykdymą, informaciją, kad neteisėtai ir nesilaikant nustatytų reikalavimų naudojami Bendrijos aplinkosaugos vadybos ir audito sistemos logotipas ir (ar) Europos Sąjungos ekologinis ženklas, vykdyti administracinių nusižengimų teiseną Administracinių nusižengimų kodekse nustatyta tvarka, inicijuoti bylos dėl ekonominės sankcijos skyrimo nagrinėjimą Aplinkos apsaugos įstatymo nustatyta tvarka;
 
-22) atlikti kituose įstatymuose nustatytus aplinkos apsaugos valstybinės kontrolės veiksmus.
-Papildyta straipsnio punktu:
-[Nr. XIV-2212](../../pakeitimai/2023/XIV-2212.md), 2023-10-31, paskelbta TAR 2023-11-10, i. k. 2023-21808
+7) šio įstatymo ir kitų teisės aktų, reglamentuojančių šaunamojo ginklo ir specialiųjų priemonių saugojimą ir nešiojimą, nustatyta tvarka saugoti ir nešioti šaunamąjį ginklą ir specialiąsias priemones;
 
-2. Vyresnieji aplinkos apsaugos inspektoriai neturi šio straipsnio 1 dalies 18 punkte nustatytų aplinkos apsaugos valstybinės kontrolės pareigūnų teisių ir pareigų.
-Straipsnio dalies pakeitimai:
-[Nr. XII-2298](../../pakeitimai/2016/XII-2298.md), 2016-04-14, paskelbta TAR 2016-04-26, i. k. 2016-10402
-[Nr. XIII-2794](../../pakeitimai/2020/XIII-2794.md), 2020-01-28, paskelbta TAR 2020-02-07, i. k. 2020-02845
-[Nr. XIII-3195](../../pakeitimai/2020/XIII-3195.md), 2020-06-26, paskelbta TAR 2020-07-09, i. k. 2020-15388
+8) vykdyti kitas šiame įstatyme ir kituose teisės aktuose, reglamentuojančiuose aplinkos apsaugą ir gamtos išteklių naudojimą, numatytas pareigas.
 
-3. Valstybiniai aplinkos apsaugos inspektoriai neturi šio straipsnio 1 dalies 18 punkte nustatytų aplinkos apsaugos valstybinės kontrolės pareigūnų teisių ir pareigų vykdyti aplinkos apsaugos valstybinę kontrolę tarptautiniuose vandenyse
-Straipsnio dalies pakeitimai:
-[Nr. XII-2298](../../pakeitimai/2016/XII-2298.md), 2016-04-14, paskelbta TAR 2016-04-26, i. k. 2016-10402
-[Nr. XIII-2794](../../pakeitimai/2020/XIII-2794.md), 2020-01-28, paskelbta TAR 2020-02-07, i. k. 2020-02845
-[Nr. XIII-3195](../../pakeitimai/2020/XIII-3195.md), 2020-06-26, paskelbta TAR 2020-07-09, i. k. 2020-15388
+3. Bylas dėl ekonominių sankcijų skyrimo nagrinėja ir ekonomines sankcijas skiria vyriausieji valstybiniai aplinkos apsaugos inspektoriai.
 
-4. Aplinkos apsaugos valstybinės kontrolės pareigūnai, nepaisant jų tarnybos vietos, turi teisę vykdyti aplinkos apsaugos valstybinę kontrolę visoje Lietuvos Respublikos teritorijoje, jos teritoriniuose vandenyse ir ekonominėje zonoje Baltijos jūroje.
+4. Aplinkos apsaugos valstybinės priežiūros pareigūnai, neatsižvelgiant į jų tarnybos vietą, turi teisę atlikti aplinkos apsaugos valstybinę priežiūrą visoje Lietuvos Respublikos teritorijoje, Lietuvos Respublikos teritorinėje jūroje, Lietuvos Respublikos išskirtinėje ekonominėje zonoje plaukiojančiuose laivuose ir atviroje jūroje su Lietuvos valstybės vėliava plaukiojančiuose laivuose.
 
-5. Aplinkos apsaugos valstybinę kontrolę vykdančios institucijos aplinkos apsaugos valstybinės kontrolės pareigūnams jų galias patvirtinančius pažymėjimus išduoda Aplinkos apsaugos departamento prie Aplinkos ministerijos vadovas, o aplinkos apsaugos valstybinės kontrolės priežiūrą atliekančios institucijos aplinkos apsaugos valstybinės kontrolės pareigūnams – aplinkos ministras.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-3195](../../pakeitimai/2020/XIII-3195.md), 2020-06-26, paskelbta TAR 2020-07-09, i. k. 2020-15388
+5. Aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos vadovas, gavęs aplinkos apsaugos valstybinės priežiūros pareigūno sutikimą pasyviai budėti namie, nustato pasyviojo budėjimo namie laiką. Aplinkos apsaugos valstybinės priežiūros pareigūnas gali bet kuriuo metu sutikimą atšaukti tokia pat tvarka, kokia sutikimas duotas. Sutikimo davimo, atšaukimo tvarką nustato aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos vadovas.
 
-6. Aplinkos apsaugos valstybinės kontrolės pareigūnai ne darbo metu turi šio straipsnio 1 dalies 2 ir 15 punktuose nustatytas aplinkos apsaugos valstybinės kontrolės pareigūnų teises.
+6. Aplinkos apsaugos valstybinės priežiūros pareigūnas, davęs šio straipsnio 5 dalyje nurodytą sutikimą, privalo pasyviojo budėjimo namie metu būti pasirengęs pradėti atlikti aplinkos apsaugos valstybinę priežiūrą. Aplinkos apsaugos valstybinės priežiūros pareigūnas pasyviojo budėjimo namie metu privalo priimti informaciją ir pranešimus apie aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų pažeidimus.
 
-7. Aplinkos apsaugos valstybinę kontrolę vykdanti institucija, gavusi aplinkos apsaugos valstybinės kontrolės pareigūno sutikimą, turi teisę nustatyti laiką, kada aplinkos apsaugos valstybinės kontrolės pareigūnas turi būti pasirengęs vykdyti aplinkos apsaugos valstybinę kontrolę ne darbo metu.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-3195](../../pakeitimai/2020/XIII-3195.md), 2020-06-26, paskelbta TAR 2020-07-09, i. k. 2020-15388
+7. Aplinkos apsaugos valstybinės priežiūros pareigūnas, pasyviojo budėjimo namie metu gavęs informacijos arba pranešimą apie daromą aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų pažeidimą, privalo pradėti aplinkos apsaugos valstybinę priežiūrą. Už pasyvųjį budėjimą namie ir laiką, kada šioje dalyje nustatytais atvejais pradedama ir atliekama aplinkos apsaugos valstybinė priežiūra, mokama teisės aktų, reglamentuojančių darbo užmokesčio skaičiavimą, mokėjimą valstybės tarnautojams, nustatyta tvarka. Laikas, kada šioje dalyje nustatytais atvejais pradedama ir atliekama aplinkos apsaugos valstybinė priežiūra, įskaitomas į aplinkos apsaugos valstybinės priežiūros pareigūno darbo laiką.
 
-8. Aplinkos apsaugos valstybinės kontrolės pareigūnas turi teisę ne darbo metu aplinkos ministro nustatyta tvarka būti pasirengęs bet kuriuo metu pradėti vykdyti aplinkos apsaugos valstybinę kontrolę (pasyvusis budėjimas namie). Pareigūnas, būdamas pasirengęs priimti pranešimus ir pradėti vykdyti aplinkos apsaugos valstybinę kontrolę bet kuriuo laiku ne darbo metu, privalo priimti pranešimus, susijusius su aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių įstatymų ir kitų teisės aktų pažeidimais.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-1322](../../pakeitimai/2018/XIII-1322.md), 2018-06-27, paskelbta TAR 2018-07-04, i. k. 2018-11316
+8. Pasyviojo budėjimo namie laiko nustatymo, pasyviojo budėjimo namie, pranešimų apie aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų pažeidimus priėmimo, perdavimo, reagavimo į juos ir aplinkos apsaugos valstybinės priežiūros vykdymo pasyviojo budėjimo namie metu tvarką nustato aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos vadovas.
 
-9. Aplinkos apsaugos valstybinės kontrolės pareigūnas, ne darbo metu gavęs informacijos apie daromą aplinkos apsaugos įstatymų pažeidimą, turi teisę, o tuo laiku, kai privalo būti pasirengęs priimti pranešimus ir pradėti vykdyti aplinkos apsaugos valstybinę kontrolę, – pareigą pradėti vykdyti aplinkos apsaugos valstybinę kontrolę aplinkos ministro nustatyta tvarka. Laikas, kada šioje dalyje nustatytais atvejais pradedama ir vykdoma aplinkos apsaugos valstybinė kontrolė, įskaitomas į pareigūno darbo laiką ir už jį mokama įstatymų nustatyta tvarka.
+12 straipsnis. Teismo leidimų patekti į fizinių asmenų gyvenamąsias patalpas išdavimo tvarka
 
-10. Laiko, kada aplinkos apsaugos valstybinės kontrolės pareigūnas turi būti pasirengęs vykdyti aplinkos apsaugos valstybinę kontrolę, nustatymo, pranešimų, susijusių su aplinkos apsaugos įstatymų pažeidimais, priėmimo, perdavimo ir reagavimo į juos tvarkos aprašą tvirtina aplinkos ministras.
+1. Jeigu aplinkos apsaugos valstybinę priežiūrą atliekanti institucija priima sprendimą atlikti patikrinimą fizinio asmens gyvenamosiose patalpose, pirmosios instancijos administraciniam teismui teikiamas prašymas išduoti teismo leidimą patekti į fizinio asmens gyvenamąsias patalpas, išskyrus atvejus, kai aplinkos apsaugos valstybinę priežiūrą atliekanti institucija kreipiasi į fizinį asmenį ir gauna jo sutikimą patekti į jo gyvenamąsias patalpas.
 
-Straipsnio pakeitimai:
-[Nr. IX-2075](../../pakeitimai/2004/IX-2075.md), 2004-03-23, Žin., 2004, Nr. 50-1636 (2004-04-06)
-[Nr. X-648](../../pakeitimai/2006/X-648.md), 2006-06-08, Žin., 2006, Nr. 72-2667 (2006-06-28)
-[Nr. X-1299](../../pakeitimai/2007/X-1299.md), 2007-10-18, Žin., 2007, Nr. 116-4741 (2007-11-13)
-[Nr. XII-884](../../pakeitimai/2014/XII-884.md), 2014-05-15, paskelbta TAR 2014-06-02, i. k. 2014-06008
+2. Prašyme išduoti teismo leidimą patekti į fizinio asmens gyvenamąsias patalpas turi būti nurodytas tikrinamo fizinio asmens vardas, pavardė, gyvenamųjų patalpų adresas, galimų pažeidimų pobūdis.
 
-121 straipsnis. Teismo leidimų įeiti į fizinių asmenų gyvenamąsias patalpas išdavimo tvarka
+3. Prašymas išduoti teismo leidimą patekti į tikrinamo fizinio asmens gyvenamąsias patalpas turi būti išnagrinėtas ir motyvuota nutartis priimta ne vėliau kaip per 72 valandas nuo prašymo priėmimo momento.
 
-1. Jeigu aplinkos apsaugos valstybinę kontrolę vykdanti institucija priima sprendimą atlikti patikrinimą fizinio asmens gyvenamosiose patalpose (tarp jų ir nuomojamose ar naudojamose kitu pagrindu), administraciniam teismui teikiamas prašymas dėl teismo leidimo įeiti į fizinio asmens gyvenamąsias patalpas išdavimo.
+4. Jeigu aplinkos apsaugos valstybinę priežiūrą atliekanti institucija nesutinka su pirmosios instancijos administracinio teismo nutartimi, ji turi teisę per 7 kalendorines dienas nuo šios nutarties priėmimo ją apskųsti Lietuvos vyriausiajam administraciniam teismui.
 
-2. Prašyme dėl teismo leidimo įeiti į fizinio asmens gyvenamąsias patalpas išdavimo turi būti nurodytas tikrinamo fizinio asmens vardas, pavardė, gyvenamųjų patalpų adresas, įtariamų pažeidimų pobūdis.
+5. Lietuvos vyriausiasis administracinis teismas turi išnagrinėti aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos skundą dėl pirmosios instancijos administracinio teismo nutarties ne vėliau kaip per 7 kalendorines dienas nuo šio skundo priėmimo dienos.
 
-3. Prašymą dėl teismo leidimo įeiti į tikrinamo fizinio asmens gyvenamąsias patalpas išdavimo išnagrinėja administracinio teismo teisėjas ir priima motyvuotą nutartį prašymą patenkinti arba atmesti.
+13 straipsnis. Aplinkos apsaugos valstybinės priežiūros pareigūnų socialinės garantijos
 
-4. Prašymas dėl teismo leidimo įeiti į tikrinamo fizinio asmens gyvenamąsias patalpas išdavimo turi būti išnagrinėtas ir nutartis priimta ne vėliau kaip per 72 valandas nuo prašymo priėmimo momento.
+1. Valstybės tarnybos įstatymas, darbo santykius ir socialines garantijas reglamentuojantys įstatymai ir kiti teisės aktai aplinkos apsaugos valstybinės priežiūros pareigūnams taikomi, kiek jų statuso ir socialinių garantijų nereglamentuoja šis įstatymas.
 
-5. Jeigu aplinkos apsaugos valstybinę kontrolę vykdanti institucija nesutinka su administracinio teismo teisėjo nutartimi, ji turi teisę per 7 kalendorines dienas nuo šios nutarties priėmimo ją apskųsti Lietuvos vyriausiajam administraciniam teismui.
+2. Aplinkos apsaugos valstybinės priežiūros pareigūnui, kurio sužalojimas, susižalojimas ar sveikatos sutrikdymas susijęs su jo tarnybinių pareigų atlikimu, jei tarnybinių pareigų atlikimas buvo susijęs su didesniu pavojumi ar didesne rizika pareigūno gyvybei ar sveikatai, arba kurio sveikata sutrikdyta dėl tarnybinių pareigų atlikimo ar pareigūno statuso, išmokama kompensacija:
 
-6. Lietuvos vyriausiasis administracinis teismas turi išnagrinėti aplinkos apsaugos valstybinę kontrolę vykdančios institucijos skundą dėl administracinio teismo teisėjo nutarties ne vėliau kaip per 7 kalendorines dienas nuo šio skundo priėmimo dienos.
+1) netekusiam 75–100 procentų dalyvumo dėl sužalojimo ar susižalojimo – 46,55 mėnesio pareigūno vidutinio darbo užmokesčio dydžio;
 
-7. Lietuvos vyriausiojo administracinio teismo priimta nutartis yra galutinė ir neskundžiama.
+2) netekusiam 60–70 procentų dalyvumo dėl sužalojimo ar susižalojimo – 37,24 mėnesio pareigūno vidutinio darbo užmokesčio dydžio;
 
-Papildyta straipsniu:
-[Nr. XII-884](../../pakeitimai/2014/XII-884.md), 2014-05-15, paskelbta TAR 2014-06-02, i. k. 2014-06008
+3) netekusiam 45–55 procentų dalyvumo dėl sužalojimo ar susižalojimo – 27,93 mėnesio pareigūno vidutinio darbo užmokesčio dydžio;
 
-13 straipsnis. Aplinkos apsaugos valstybinės kontrolės pareigūnų socialinės garantijos
+4) netekusiam iki 40 procentų dalyvumo dėl sužalojimo ar susižalojimo ir dėl to pripažintiems netinkamais tarnybai – 23,28 mėnesio pareigūno vidutinio darbo užmokesčio dydžio;
 
-1. Aplinkos apsaugos valstybinės kontrolės pareigūnų gyvybė ir sveikata valstybės biudžeto lėšomis privalomai draudžiamos nuo nelaimingų atsitikimų tarnybinių pareigų vykdymo metu.
+5) sunkaus sveikatos sutrikdymo atveju – 18,62 mėnesio pareigūno vidutinio darbo užmokesčio dydžio;
 
-2. Aplinkos apsaugos valstybinės kontrolės pareigūnas apdraudžiamas suma, lygia jo vidutiniam darbo užmokesčiui, padaugintam iš 12, bet ne didesne kaip Vyriausybės nustatytos 48 minimaliosios mėnesinės algos.
+6) apysunkio sveikatos sutrikdymo atveju – 13,97 mėnesio pareigūno vidutinio darbo užmokesčio dydžio;
 
-3. Pripažinimo draudiminiais įvykiais atvejus, draudimo išmokų dydžius, atsižvelgiant į sveikatos sutrikimo laipsnį, ir išmokėjimo tvarką nustato Vyriausybė.
+7) lengvo sveikatos sutrikdymo atveju – nuo 0,78 iki 9,31 mėnesio pareigūno vidutinio darbo užmokesčio dydžio.
 
-4. Aplinkos apsaugos valstybinės kontrolės pareigūnui žuvus vykdant tarnybines pareigas, išmokama vienkartinė dešimties metų (120 mėnesių) vidutinio darbo užmokesčio dydžio kompensacija lygiomis dalimis jo sutuoktiniui, nepilnamečiams vaikams (įvaikiams), kuriems nėra sukakę 18 metų, taip pat vaikams (įvaikiams), kurie mokosi nustatyta tvarka įregistruotose aukštosiose mokyklose pagal dieninės, nuolatinės ar ištęstinės studijų formų programas, jeigu jiems nėra sukakę 24 metai, žuvusiojo vaikams, gimusiems po jo mirties, tėvui (motinai) bei nedarbingiems asmenims, kurie buvo žuvusiojo išlaikomi arba jo mirties dieną turėjo teisę gauti jo išlaikymą.
-Straipsnio dalies pakeitimai:
-[Nr. XII-1579](../../pakeitimai/2015/XII-1579.md), 2015-03-26, paskelbta TAR 2015-04-13, i. k. 2015-05693
+3. Aplinkos apsaugos valstybinės priežiūros pareigūno, kuris žuvo atlikdamas tarnybines pareigas arba kurio mirties priežastis susijusi su jo tarnybinių pareigų atlikimu, arba kuris nužudytas dėl tarnybinių pareigų atlikimo ar pareigūno statuso, šeimos nariams (sutuoktiniui, partneriui, sugyventiniui, nepilnamečiams vaikams (įvaikiams) iki 18 metų, taip pat vyresniems vaikams (įvaikiams), jeigu jie mokosi pagal bendrojo ugdymo programą, pagal formaliojo profesinio mokymo programą pirmajai kvalifikacijai įgyti ar studijuoja aukštojoje mokykloje pagal nuolatinės studijų formos programą, įskaitant ir akademinių atostogų laikotarpiu, – iki 24 metų, mirusiojo vaikams (įvaikiams), vyresniems kaip 18 metų, jeigu jie yra asmenys su negalia (iki 2023 m. gruodžio 31 d. pripažinti neįgaliaisiais ar iki 2005 m. liepos 1 d. – invalidais) iki 18 metų, žuvusiojo (mirusiojo) vaikams, gimusiems po jo mirties, tėvui (įtėviui), motinai (įmotei)) per 1 metus nuo pareigūno mirties išmokama 120 mėnesių jo vidutinio darbo užmokesčio dydžio vienkartinė kompensacija, sumažinta priklausančios išmokėti Valstybės tarnybos įstatyme nustatytos vienkartinės socialinio draudimo išmokos apdraustajam mirus dydžiu. Ši kompensacija išmokama lygiomis dalimis kiekvienam žuvusio pareigūno šeimos nariui ir išlaikytiniams, kurių globėju ar rūpintoju buvo paskirtas pareigūnas ar jo sutuoktinis, sugyventinis (partneris).
 
-5. Žuvusysis laidojamas valstybės lėšomis.
+4. Ar pareigūno mirtis, susižalojimas, sužalojimas arba sveikatos sutrikdymas yra susijęs su jo tarnybinių pareigų atlikimu ar pareigūno statusu, ar tarnybinių pareigų atlikimas yra susijęs su didesniu pavojumi ar didesne rizika pareigūno gyvybei ar sveikatai, taip pat kompensacijos, mokėtinos lengvo sveikatos sutrikdymo atveju, dydis nustatomas aplinkos apsaugos valstybinės priežiūros institucijos vadovo nustatyta tvarka.
 
-6. Aplinkos apsaugos valstybinės kontrolės pareigūnui, sužalotam vykdant tarnybines pareigas, jei dėl šio sužalojimo jis neteko darbingumo ar jo darbingumas sumažėjo, neatsižvelgiant į draudimo išmokas, išmokama nuo 1 iki 5 metų (nuo 12 iki 60 mėnesių) vidutinio darbo užmokesčio dydžio kompensacija.
+5. Aplinkos apsaugos valstybinės priežiūros pareigūnų profesinė civilinė atsakomybė už vykdant tarnybines funkcijas asmenims padarytą žalą draudžiama civilinės atsakomybės draudimu iš aplinkos apsaugos valstybinę priežiūrą atliekančiai institucijai skirtų asignavimų aplinkos apsaugos valstybinės priežiūros institucijos vadovo nustatyta tvarka.
 
-7. Kompensacijos dydį, atsižvelgiant į darbingumo sumažėjimą, ir kompensacijų išmokėjimo tvarką nustato Vyriausybė.
+6. Aplinkos apsaugos valstybinės priežiūros pareigūnui, kuris atlikdamas tarnybines pareigas viršijo tarnybinės rizikos ribas ir todėl padarė nusikalstamą veiką ar kitokį teisės pažeidimą ir tapo įtariamuoju, specialiuoju liudytoju, kaltinamuoju arba kuris nukentėjo atlikdamas jam priskirtas tarnybines funkcijas ar dėl savo tarnybos, iš aplinkos apsaugos valstybinę priežiūrą atliekančiai institucijai skirtų asignavimų kompensuojamos teisinės pagalbos išlaidos. Šią kompensaciją iš įstaigai skirtų asignavimų skiria aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos vadovas.
+
+7. Aplinkos apsaugos valstybinės priežiūros pareigūnų, jų šeimos narių (vaiko, tėvo (įtėvio), motinos (įmotės), sutuoktinio, partnerio) ir jų nuosavybės apsauga, kai dėl aplinkos apsaugos valstybinės priežiūros pareigūno tarnybos kyla reali grėsmė jų gyvybei, sveikatai ar turtui, užtikrinama aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos vadovo nustatyta tvarka iš aplinkos apsaugos valstybinę priežiūrą atliekančiai institucijai skirtų asignavimų.
 
 IV SKYRIUS
-APLINKOS APSAUGOS VALSTYBINĖS KONTROLĖS PROCESAS
+APLINKOS APSAUGOS VALSTYBINĖS PRIEŽIŪROS PROCESAS
 
 PIRMASIS SKIRSNIS
-ŪKIO SUBJEKTŲ KONSULTAVIMAS, ŪKIO SUBJEKTŲ IR KITŲ FIZINIŲ IR JURIDINIŲ ASMENŲ VEIKLOS PATIKRINIMAS
-Skirsnio pavadinimo pakeitimai:
-[Nr. XI-1463](../../pakeitimai/2011/XI-1463.md), 2011-06-20, Žin., 2011, Nr. 85-4124 (2011-07-13)
+KONSULTAVIMAS, METODINĖS PAGALBOS TEIKIMAS, VEIKLOS PATIKRINIMAS
 
-14 straipsnis. Ūkio subjektų konsultavimas, veiklos patikrinimas
+14 straipsnis. Konsultavimas, metodinės pagalbos teikimas ir aplinkos apsaugos valstybinės priežiūros viešumas
 
-1. Ūkio subjektų konsultavimas, tam tikru laikotarpiu planuojamų tikrinti ūkio subjektų sąrašo (toliau – patikrinimų planas) įgyvendinimas, informacijos apie atliekamą patikrinimą visuomenės informavimo priemonėms ir kitiems su patikrinimu nesusijusiems asmenims pateikimas, poveikio priemonių taikymas ūkio subjektams, su ūkio subjektų veiklos aplinkos apsaugos valstybine kontrole susijusios informacijos skelbimas, informacijos aplinkos apsaugos valstybinę kontrolę vykdančiai institucijai teikimas, aplinkos apsaugos valstybinę kontrolę vykdančios institucijos veiklos vertinimas ir atskaitomybė atliekami Viešojo administravimo įstatymo ir kitų teisės aktų nustatyta tvarka.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-3195](../../pakeitimai/2020/XIII-3195.md), 2020-06-26, paskelbta TAR 2020-07-09, i. k. 2020-15388
+1. Asmenų konsultavimas yra neatsiejama aplinkos apsaugos valstybinės priežiūros dalis. Ūkio subjektų konsultavimas atliekamas Viešojo administravimo įstatyme nustatyta tvarka.
 
-2. Patikrinimų planų sudarymo kriterijus, planinių patikrinimų tvarką ir trukmę įtvirtinančios taisyklės, neplaninių patikrinimų atlikimo pagrindus, tvarką ir trukmę, tikrinamų ūkio subjektų atrankos kriterijus įtvirtinančios taisyklės rengiamos ir tvirtinamos, taip pat patikrinimų planas rengiamas, tvirtinamas, skelbiamas ir keičiamas Viešojo administravimo įstatymo ir aplinkos ministro nustatyta tvarka.
+2. Aplinkos apsaugos valstybinę priežiūrą atliekanti institucija, atlikdama asmenų veiklos priežiūrą, turi teikti metodinę pagalbą, siekti užkirsti kelią žalai įstatymų saugomoms vertybėms atsirasti (teisės aktų pažeidimų prevencija); atlikdama ūkio subjektų veiklos priežiūrą – siekti užtikrinti tvarų ūkinės veiklos vykdymą ir verslo plėtrą.
 
-3. Ūkio subjekto veiklos patikrinimą atlikti ir poveikio priemones jam taikyti gali tas pats aplinkos apsaugos valstybinės kontrolės pareigūnas.
+3. Planuojamų ūkio subjektų patikrinimų plano įgyvendinimas, informacijos apie atliekamą patikrinimą visuomenės informavimo priemonėms ir su patikrinimu nesusijusiems asmenims pateikimas, poveikio priemonių taikymas ūkio subjektams, su ūkio subjektų veiklos aplinkos apsaugos valstybine priežiūra susijusios informacijos skelbimas, informacijos aplinkos apsaugos valstybinę priežiūrą atliekančiai institucijai teikimas, aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos veiklos vertinimas ir atskaitomybė atliekami Viešojo administravimo įstatyme nustatyta tvarka.
 
-Straipsnio pakeitimai:
-[Nr. XI-1463](../../pakeitimai/2011/XI-1463.md), 2011-06-20, Žin., 2011, Nr. 85-4124 (2011-07-13)
+15 straipsnis. Reidai
 
-141 straipsnis. Kontrolinių pirkimų atlikimas
+1. Aplinkos apsaugos valstybinę priežiūrą atliekanti institucija reidus organizuoja ir vykdo aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos vadovo nustatyta tvarka.
 
-1. Kontroliniai pirkimai atliekami nepateikus ūkio subjektui teisės aktų nustatyta tvarka patvirtintos sprendimo atlikti neplaninį patikrinimą kopijos. Šiais atvejais teisės aktų nustatyta tvarka patvirtinta sprendimo atlikti neplaninį patikrinimą kopija ūkio subjektui turi būti pateikta iš karto po atlikto kontrolinio pirkimo.
+2. Aplinkos apsaugos valstybinę priežiūrą atliekanti institucija organizuodama reidus turi teisę siūlyti kompetentingiems viešojo administravimo subjektams juose dalyvauti.
 
-2. Kontroliniai pirkimai gali būti atliekami nedėvint nustatyto pavyzdžio uniformos, pasitelkiant neetatinius aplinkos apsaugos inspektorius, kitus liudininkus, neatliekant veiksmų, nurodytų šio Įstatymo 15 ir 16 straipsniuose, kurie trukdytų aplinkos apsaugos valstybinės kontrolės pareigūnui atlikti kontrolinį pirkimą.
+3. Aplinkos apsaugos valstybinę priežiūrą atliekanti institucija pagal kompetenciją turi teisę dalyvauti kitų viešojo administravimo subjektų organizuojamuose reiduose.
 
-3. Baigus kontrolinį pirkimą, ūkio subjektui, kitam fiziniam ar juridiniam asmeniui aplinkos apsaugos valstybinės kontrolės pareigūnas turi prisistatyti, parodyti savo galias patvirtinantį dokumentą, nurodyti patikrinimo priežastį.
+16 straipsnis. Asmenų veiklos patikrinimas
 
-Papildyta straipsniu:
-[Nr. XIII-1685](../../pakeitimai/2018/XIII-1685.md), 2018-12-04, paskelbta TAR 2018-12-10, i. k. 2018-20185
+1. Aplinkos apsaugos valstybinę priežiūrą atliekanti institucija ūkio subjektų patikrinimų planų sudarymo kriterijus, planinių ir neplaninių patikrinimų tvarką ir trukmę nustatančias taisykles, tikrinamų asmenų atrankos kriterijus nustatančias taisykles rengia ir tvirtina, taip pat ūkio subjektų patikrinimų planą rengia, tvirtina, skelbia ir keičia Viešojo administravimo įstatyme nustatyta tvarka. Kitų asmenų patikrinimų planų sudarymo kriterijus, patikrinimų tvarką ir trukmę nustatančias taisykles, tikrinamų asmenų atrankos kriterijus nustatančias taisykles rengia ir tvirtina, taip pat kitų asmenų patikrinimų planą rengia, tvirtina, skelbia ir keičia aplinkos apsaugos valstybinę priežiūrą atliekanti institucija šios institucijos vadovo nustatyta tvarka.
 
-15 straipsnis. Aplinkos apsaugos valstybinės kontrolės pareigūnų veiksmai atliekant fizinių asmenų veiklos patikrinimą
+2. Patikrinimo įforminimo dokumentų formas ir jų pildymo reikalavimus tvirtina aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos vadovas.
 
-Tikrindamas fizinio asmens veiklą, aplinkos apsaugos valstybinės kontrolės pareigūnas privalo:
+3. Tikrindamas veiklą, aplinkos apsaugos valstybinės priežiūros pareigūnas privalo:
 
-1) prisistatyti asmeniui, kurio veikla tikrinama, parodyti savo galias patvirtinantį dokumentą, nurodyti patikrinimo priežastį;
+1) prisistatyti nurodydamas vardą, pavardę ir pareigas, nurodyti tikrinimo priežastį ir, kai neturi aplinkos apsaugos valstybinės priežiūros pareigūno tarnybinio ženklo ar nedėvi tarnybinės uniformos su aplinkos apsaugos valstybinės priežiūros pareigūnų skiriamaisiais ženklais arba kai asmuo reikalauja, parodyti tarnybinį pažymėjimą;
 
-2) asmens, kurio veikla tikrinama, prašymu pateikti papildomą informaciją, tiesiogiai susijusią su patikrinimu;
+2) paaiškinti asmens teisę dalyvauti atliekant patikrinimą, atlikdamas neplaninį patikrinimą, įteikti sprendimo atlikti patikrinimą kopiją (nuorašą), asmens prašymu pateikti papildomą informaciją apie patikrinimą;
 
-3) nustatęs pažeidimą, trumpai nurodyti pažeidėjui pažeidimo esmę ir pareigą nutraukti pažeidimą;
+3) nustatęs pažeidimą, nurodyti šio pažeidimo esmę ir pareigą jį nutraukti;
 
-4) atlikęs patikrinimą, jei reikia, surašyti patikrinimą įforminantį dokumentą;
+4) atlikęs ūkio subjekto patikrinimą, surašyti šio patikrinimo įforminimo dokumentą ir jo kopiją (nuorašą) įteikti ūkio subjektui. Jeigu ūkio subjekto atstovas atliekant patikrinimą nedalyvauja, apie tai įrašoma patikrinimo įforminimo dokumente; atlikus fizinio asmens, kuris nevykdo ūkinės veiklos, patikrinimą ir nustačius aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų pažeidimų, surašomi Administracinių nusižengimų kodekse numatyti dokumentai;
 
-5) asmens, kurio veikla tikrinama, prašymu išklausyti ir, jei reikia, užrašyti jo paaiškinimus arba, jeigu jie pateikiami raštu, juos priimti ir pridėti prie patikrinimo medžiagos.
+5) asmens, kurio veikla tikrinama, ar jo atstovo prašymu išklausyti paaiškinimus arba, jeigu jie pateikiami raštu, priimti tikrinamo asmens ar jo atstovo raštu pateiktus paaiškinimus ir juos pridėti prie patikrinimo medžiagos.
 
-Straipsnio pakeitimai:
-[Nr. IX-2075](../../pakeitimai/2004/IX-2075.md), 2004-03-23, Žin., 2004, Nr. 50-1636 (2004-04-06)
-[Nr. XI-1463](../../pakeitimai/2011/XI-1463.md), 2011-06-20, Žin., 2011, Nr. 85-4124 (2011-07-13)
-Straipsnio pakeitimai:
-[Nr. XIII-1322](../../pakeitimai/2018/XIII-1322.md), 2018-06-27, paskelbta TAR 2018-07-04, i. k. 2018-11316
+4. Aplinkos apsaugos valstybinės priežiūros pareigūnai, prieš patekdami į fizinio asmens gyvenamąsias patalpas, informuoja fizinį asmenį, kad jis turi teisę aplinkos apsaugos valstybinės priežiūros pareigūnų neįleisti į gyvenamąsias patalpas, arba pateikia šio įstatymo 12 straipsnyje nustatyta tvarka gautą teismo leidimą.
 
-16 straipsnis. Aplinkos apsaugos valstybinės kontrolės pareigūnų veiksmai atliekant juridinių asmenų veiklos patikrinimą
+5. Patikrinimų dokumentai saugomi ne trumpiau kaip 5 metus Lietuvos Respublikos dokumentų ir archyvų įstatyme nustatyta tvarka.
 
-Tikrindamas juridinių asmenų veiklą, aplinkos apsaugos valstybinės kontrolės pareigūnas privalo:
+17 straipsnis. Kontrolinių pirkimų atlikimas
 
-1) prisistatyti juridinio asmens savininkui, vadovui ar jų įgaliotam atstovui (toliau – juridinio asmens atstovas) ir parodyti savo galias patvirtinantį dokumentą, nurodyti patikrinimo priežastį;
+1. Kontroliniai pirkimai tikrinant asmenis atliekami Viešojo administravimo įstatymo nustatyta tvarka. Kontrolinių pirkimų atlikimo taisykles nustato aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos vadovas.
 
-2) paaiškinti juridinio asmens atstovui jo teisę dalyvauti patikrinime, jo prašymu pateikti papildomą informaciją, tiesiogiai susijusią su patikrinimu;
+2. Kontroliniai pirkimai gali būti atliekami pasitelkiant neetatinius aplinkos apsaugos inspektorius, kitus liudininkus, šio įstatymo 16 straipsnio 3 dalyje nurodytus veiksmus atliekant po kontrolinio pirkimo, taip pat neatliekant kitų veiksmų, kurie trukdytų aplinkos apsaugos valstybinės priežiūros pareigūnui atlikti kontrolinį pirkimą.
 
-3) nustatęs pažeidimą, dėl kurio yra kaltas juridinis asmuo, nurodyti juridinio asmens atstovui pažeidimo esmę ir pareigą nutraukti pažeidimą;
+3. Atlikęs kontrolinį pirkimą, aplinkos apsaugos valstybinės priežiūros pareigūnas turi prisistatyti asmeniui, nurodydamas vardą, pavardę ir pareigas, parodyti savo tarnybinį pažymėjimą ir pateikti sprendimo atlikti neplaninį patikrinimą kopiją (nuorašą).
 
-4) atlikęs patikrinimą surašyti patikrinimą įforminantį dokumentą. Jeigu juridinio asmens atstovas patikrinime nedalyvauja dėl to, kad negalima jo rasti, arba vengia dalyvauti patikrinime, patikrinime turi dalyvauti liudytojas ir apie tai įrašoma patikrinimą įforminančiame dokumente;
+18 straipsnis. Valstybinių laboratorinių tyrimų atlikimas ir organizavimas
 
-5) juridinio asmens, kurio veikla tikrinama, atstovo prašymu išklausyti ir, jei reikia, užrašyti jo paaiškinimus arba, jeigu jie pateikiami raštu, priimti tikrinamo juridinio asmens atstovo raštu pateiktus paaiškinimus ir juos pridėti prie patikrinimo medžiagos.
+1. Valstybinius laboratorinius tyrimus pagal aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos pavedimus šiame straipsnyje ir kituose teisės aktuose, reglamentuojančiuose laboratorinių tyrimų ir matavimų atlikimą, nustatyta tvarka atlieka ir (ar) valstybinių laboratorinių tyrimų atlikimą organizuoja aplinkos ministro įgaliota institucija. Aplinkos ministro įgaliota institucija aplinkos ministro nustatyta tvarka valstybiniams laboratoriniams tyrimams atlikti turi teisę pasitelkti kitas laboratorijas, akredituotas atlikti laboratorinius tyrimus pagal LST EN ISO/IEC 17025 standartą, asmenis, turinčius specialiųjų žinių, arba pirkti valstybinių laboratorinių tyrimų atlikimo paslaugas Lietuvos Respublikos viešųjų pirkimų įstatymo ir jo įgyvendinamųjų teisės aktų nustatyta tvarka. Į aplinką patenkančių teršalų ir jų paveiktos aplinkos užterštumo matavimus, kurių rezultatai gaunami matavimo vietoje, turi teisę atlikti ir aplinkos apsaugos valstybinės priežiūros pareigūnai.
 
-Straipsnio pakeitimai:
-[Nr. XI-1463](../../pakeitimai/2011/XI-1463.md), 2011-06-20, Žin., 2011, Nr. 85-4124 (2011-07-13)
-[Nr. XII-884](../../pakeitimai/2014/XII-884.md), 2014-05-15, paskelbta TAR 2014-06-02, i. k. 2014-06008
-Straipsnio pakeitimai:
-[Nr. XIII-1322](../../pakeitimai/2018/XIII-1322.md), 2018-06-27, paskelbta TAR 2018-07-04, i. k. 2018-11316
+2. Pavedimai atlikti valstybinius laboratorinius tyrimus aplinkos ministro įgaliotai institucijai duodami, kai yra šio straipsnio 6 dalyje nurodytų sąlygų.
 
-161 straipsnis. Patikrinimą įforminančio dokumento surašymas ir įteikimas
+3. Aplinkos ministro įgaliotos institucijos darbuotojai, pateikę darbuotojo pažymėjimą ir aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos pavedimą atlikti valstybinius laboratorinius tyrimus, be išankstinio įspėjimo tikrinamo objekto darbo metu arba kai yra pagrįstos informacijos ar įtarimų, kad viršijami teisės aktuose nustatyti aplinkos apsaugos normatyvai ar standartai ir (ar) kitaip neteisėtai teršiama aplinka, ir (ar) netinkamai tvarkomos atliekos, bet kuriuo metu turi teisę, laikydamiesi teisės aktuose nustatytų sąlygų, patekti į pavedime atlikti valstybinius laboratorinius tyrimus nurodytą teritoriją ir jose esančius objektus atlikti pavedime nurodytų matavimų ir (ar) paimti ėminių. Be fizinio asmens sutikimo patekti į fizinių asmenų gyvenamąsias patalpas galima tik turint šio įstatymo 12 straipsnyje nustatyta tvarka gautą teismo leidimą.
 
-1. Patikrinimą įforminančių dokumentų formas ir jų pildymo reikalavimus tvirtina aplinkos ministras. Patikrinimą įforminantį dokumentą privalo pasirašyti patikrinimą atlikęs pareigūnas.
+4. Aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos pavedime atlikti valstybinius laboratorinius tyrimus nurodomas asmuo, kurio valdomoje, naudojamoje teritorijoje ir (ar) joje esančiame objekte turi būti atlikti valstybiniai laboratoriniai tyrimai, ir (arba) kiti duomenys, aiškiai identifikuojantys valstybinių laboratorinių tyrimų atlikimo vietą ar objektą, valstybinių laboratorinių tyrimų atlikimo pagrindas, tikslas, veiksmai, matavimai, asmens, kurio valdomoje, naudojamoje teritorijoje ir (ar) objekte turi būti atlikti valstybiniai laboratoriniai tyrimai, informavimo apie valstybinių laboratorinių tyrimų rezultatus tvarka, valstybinių laboratorinių tyrimų rezultatų apskundimo tvarka, kiti duomenys.
 
-2. Surašius patikrinimą įforminantį dokumentą, jo antrasis egzempliorius pasirašytinai įteikiamas patikrintam fiziniam asmeniui ar jo atstovui arba patikrinto juridinio asmens atstovui. Kai patikrinimą įforminantis dokumentas surašomas ne tikrinamo fizinio asmens ar juridinio asmens veiklos vietoje, kai nėra galimybės fiziniam asmeniui ar jo atstovui arba juridinio asmens atstovui pasirašytinai įteikti surašyto patikrinimą įforminančio dokumento arba kai šie asmenys atsisako jį pasirašyti, patikrinimą įforminančio dokumento antrasis egzempliorius ne vėliau kaip kitą darbo dieną nuo jo surašymo išsiunčiamas šiems asmenims registruotu laišku (fizinio asmens deklaruotos gyvenamosios vietos adresu ar kitu jo nurodytu dokumentų įteikimo adresu, jeigu fizinio asmens deklaruotos gyvenamosios vietos adresas ar kitas dokumentų įteikimo adresas nežinomas, – darbdavio  registruotos buveinės adresu, Juridinių asmenų registre nurodytos juridinio asmens buveinės adresu).
+5. Asmenys, kurių valdomoje, naudojamoje teritorijoje ir (ar) joje esančiame objekte yra taršos šaltinis ir (ar) užteršta aplinka, ir (ar) atliekos, privalo bet kuriuo metu leisti patekti į teritoriją ir (ar) joje esantį objektą, sudaryti sąlygas patekti prie taršos šaltinių ar užterštų vietų aplinkos ministro įgaliotos institucijos darbuotojams, pateikusiems šio straipsnio 3 dalyje nurodytus dokumentus, ir aplinkos ministro įgaliotos institucijos pasitelktiems asmenims, pateikusiems asmens tapatybę patvirtinančius dokumentus. Į fizinio asmens gyvenamąsias patalpas privaloma leisti patekti, kai su šioje dalyje nurodytais dokumentais pateikiamas ir šio įstatymo 12 straipsnyje nustatyta tvarka gautas teismo leidimas.
 
-Papildyta straipsniu:
-[Nr. XIII-1322](../../pakeitimai/2018/XIII-1322.md), 2018-06-27, paskelbta TAR 2018-07-04, i. k. 2018-11316
+6. Valstybiniai laboratoriniai tyrimai atliekami:
 
-17 straipsnis. Patekimas į privačias teritorijas
+1) vykdant aplinkos ministro nustatyta tvarka sudarytus valstybinių laboratorinių tyrimų metinius planus; šie planai sudaromi remiantis šio įstatymo 16 straipsnio 1 dalyje nustatyta tvarka patvirtintais patikrinimų planais;
 
-1. Į privačias teritorijas aplinkos apsaugos valstybinės kontrolės pareigūnai turi teisę patekti (įeiti ar įvažiuoti) su teritorijos savininku, valdytoju ar jų įgaliotu atstovu.
+2) turint informacijos ar kilus įtarimų, kad viršijami teisės aktuose nustatyti aplinkos apsaugos normatyvai ar standartai ir (ar) kitaip neteisėtai teršiama aplinka, ir (ar) netinkamai tvarkomos atliekos.
 
-2. Esant būtinybei, kai privačios teritorijos savininko arba valdytojo rasti negalima arba jie atsisako dalyvauti patikrinime ir vengia skirti įgaliotą atstovą, arba atsisako įleisti aplinkos apsaugos valstybinės kontrolės pareigūnus į privačią teritoriją, aplinkos apsaugos valstybinės kontrolės pareigūnai gali į ją patekti bei vykdyti aplinkos apsaugos valstybinę kontrolę ir be jų. Tokiu atveju turi dalyvauti liudytojas. Apie jo dalyvavimą įrašoma patikrinimo akte ir liudytojas šį aktą pasirašo.
+7. Valstybinių laboratorinių tyrimų organizavimo, planavimo, pavedimų atlikti tyrimus teikimo ir atlikimo, valstybinių laboratorinių tyrimų rezultatų teikimo tvarką nustato, pavedimo atlikti valstybinius laboratorinius tyrimus formą tvirtina aplinkos ministras.
+
+8. Asmenys (teršėjai) apmoka valstybinių laboratorinių tyrimų išlaidas, jeigu šio įstatymo ir kitų teisės aktų, reglamentuojančių aplinkos apsaugą, nustatyta tvarka patvirtinama, kad šiais valstybiniais laboratoriniais tyrimais nustatyta leidžiamąsias normas viršijanti arba neleidžiamoji tarša ir (ar) netinkamai tvarkomos atliekos.
+
+9. Aplinkos ministras, suderinęs su konkurencijos priežiūros institucija, tvirtina valstybinių laboratorinių tyrimų kainų nustatymo metodiką (toliau – metodika), pagal kurią apskaičiuojamos šio straipsnio 8 dalyje nurodytų valstybinių laboratorinių tyrimų išlaidos. Vadovaudamasis metodika, aplinkos ministro įgaliotos institucijos vadovas tvirtina valstybinių laboratorinių tyrimų kainas. Mokėjimo už valstybinius laboratorinius tyrimus tvarką nustato aplinkos ministras.
+
+19 straipsnis. Patekimas į teritorijas ir jose esančius objektus
+
+1. Aplinkos apsaugos valstybinės priežiūros pareigūnai turi teisę patekti į aptvertas teritorijas ir jose esančius objektus su teritorijos ir (ar) objektų valdytoju ar jo įgaliotu atstovu.
+
+2. Teritorijos ir (ar) objektų valdytojas privalo bet kuriuo metu leisti ir sudaryti sąlygas aplinkos apsaugos priežiūros pareigūnams patekti į tikrinamą teritoriją ir (ar) objektus. Aplinkos apsaugos valstybinės priežiūros pareigūnai, siekdami užkirsti kelią aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų pažeidimams ir (ar) atskleisti ir ištirti aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų pažeidimus, ir (ar) paimti pažeidimo padarymo įrankius ir priemones, kai teritorijos ir (ar) objektų valdytojas atsisako dalyvauti atliekant patikrinimą arba Lietuvos Respublikos civilinio kodekso 2.137 ir (ar) 2.140 straipsniuose nustatyta tvarka iki patikrinimo atlikimo dienos neskiria įgalioto atstovo, arba atsisako įleisti aplinkos apsaugos valstybinės priežiūros pareigūnus į teritoriją ir (ar) jose esančius objektus, išskyrus fizinių asmenų gyvenamąsias patalpas, bet kuriuo metu turi teisę patekti į teritoriją, atidaryti joje esančius užrakintus objektus, išskyrus fizinių asmenų gyvenamąsias patalpas, ir (ar) pašalinti patekti į teritoriją, objektus, išskyrus fizinių asmenų gyvenamąsias patalpas, trukdančias fizines kliūtis ir atlikti aplinkos apsaugos valstybinę priežiūrą teritorijos valdytojui nedalyvaujant aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos vadovo nustatyta tvarka.
+
+3. Aplinkos apsaugos valstybinės priežiūros pareigūnai, prireikus nedelsiant patekti į teritoriją ir (ar) joje esančius objektus, išskyrus fizinių asmenų gyvenamąsias patalpas, turi teisę bet kuriuo metu patekti į teritoriją, atidaryti joje esančius užrakintus objektus, išskyrus fizinių asmenų gyvenamąsias patalpas, ir (ar) pašalinti patekti į teritoriją, objektus, išskyrus fizinių asmenų gyvenamąsias patalpas, trukdančias fizines kliūtis ir atlikti aplinkos apsaugos valstybinę priežiūrą teritorijos valdytojui nedalyvaujant aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos nustatyta tvarka.
+
+4. Aplinkos apsaugos valstybinės priežiūros pareigūnai, patekę į teritoriją ir joje esančius objektus, išskyrus fizinių asmenų gyvenamąsias patalpas, be valdytojo sutikimo ar žinios, ne vėliau kaip kitą dieną po patekimo į teritoriją ir joje esančius objektus, išskyrus fizinių asmenų gyvenamąsias patalpas, apie tai informuoja teritorijos ir joje esančių objektų valdytoją.
 
 ANTRASIS SKIRSNIS
 PRIVALOMIEJI NURODYMAI
 
-18 straipsnis. Privalomojo nurodymo davimas
+20 straipsnis. Privalomojo nurodymo davimas
 
-1. Privalomasis nurodymas duodamas šiais atvejais:
+1. Privalomasis nurodymas duodamas:
 
-1) kai dėl taršos integruotos prevencijos ir kontrolės leidimo ar taršos leidimo sąlygų nesilaikymo kyla reali grėsmė, kad bus padarytas tiesioginis reikšmingas neigiamas poveikis aplinkai, ir (ar) kyla tiesioginis pavojus žmonių sveikatai ar gyvybei, ir nėra galimybės kitais būdais to išvengti, duodamas privalomasis nurodymas sustabdyti įrenginio ar jo dalies eksploatavimą;
+1) kai dėl taršos integruotos prevencijos ir kontrolės leidimo ar taršos leidimo sąlygų nesilaikymo kyla reali grėsmė, kad bus padarytas tiesioginis reikšmingas neigiamas poveikis aplinkai ir (ar) kyla tiesioginis pavojus žmonių gyvybei arba sveikatai, nėra galimybės kitais būdais to išvengti, duodamas privalomasis nurodymas sustabdyti įrenginio, kuriam eksploatuoti išduotas taršos integruotos prevencijos ir kontrolės leidimas ar taršos leidimas, ar jo dalies eksploatavimą;
 
-2) jeigu nustatytas taršos integruotos prevencijos ir kontrolės leidimo ar taršos leidimo sąlygų nesilaikymas, susijęs su neleistinu teršalų išmetimu, atliekų susidarymu, laikymu ar apdorojimu arba neteisėtu gamtos išteklių naudojimu, ir (ar) vykdomas neteisėtas aplinkos teršimas ir (ar) neteisėtai naudojami ar naikinami gamtos ištekliai, ir (ar) daroma žala aplinkai ir vykdoma veikla didina pažeidimo mastą, duodamas privalomasis nurodymas sustabdyti tai lemiančią konkrečią veiklą;
+2) jeigu nustatytas taršos integruotos prevencijos ir kontrolės leidimo ar taršos leidimo sąlygų nesilaikymas dėl neleidžiamo teršalų išmetimo, atliekų susidarymo, laikymo ar apdorojimo arba neteisėto gamtos išteklių naudojimo ir (ar) vykdomas neteisėtas aplinkos teršimas, ir (ar) neteisėtai naudojami ar naikinami gamtos ištekliai, ir (ar) daroma žala aplinkai ir vykdoma veikla didina pažeidimo mastą, duodamas privalomasis nurodymas sustabdyti tai lemiančią veiklą;
 
-3) įvykus esminiam objekto ar įrenginio savybių pokyčiui, dėl kurio negali būti laikomasi taršos integruotos prevencijos ir kontrolės leidimo ar taršos leidimo sąlygų ar negali būti vykdoma nurodytuose leidimuose numatyta veikla arba negali būti tinkamai vykdoma valstybinė aplinkos apsaugos kontrolė, duodamas privalomasis nurodymas sustabdyti taršos integruotos prevencijos ir kontrolės leidime ar taršos leidime nurodytą veiklą;
+3) įvykus objekto ar įrenginio savybių pokyčiui, dėl kurio negali būti laikomasi taršos integruotos prevencijos ir kontrolės leidimo ar taršos leidimo sąlygų ar negali būti vykdoma nurodytuose leidimuose numatyta veikla arba negali būti tinkamai atliekama valstybinė aplinkos apsaugos priežiūra, duodamas privalomasis nurodymas sustabdyti taršos integruotos prevencijos ir kontrolės leidime ar taršos leidime nurodytą veiklą;
 
-4) kai yra reali grėsmė, kad gali būti padaryta žala aplinkai, ir nesiimama visų būtinų žalos aplinkai prevencijos priemonių, kad būtų išvengta žalos aplinkai ar ji būtų sumažinta, duodamas privalomasis nurodymas taikyti konkrečias žalos aplinkai prevencijos priemones;
+4) kai yra reali grėsmė, kad gali būti padaryta žala aplinkai ir nesiimama visų būtinų šios žalos prevencijos priemonių, kad būtų išvengta žalos aplinkai ar ji būtų sumažinta, duodamas privalomasis nurodymas taikyti reikiamas žalos aplinkai prevencijos priemones;
 
-5) kai padaryta žala aplinkai ir nesiimama veiksmų, užtikrinančių teršalų ir (ar) kitokių darančių žalą aplinkai veiksnių kontrolę, sulaikymą, pašalinimą ar kitokį valdymą, duodamas privalomasis nurodymas užtikrinti teršalų ir (ar) kitokių darančių žalą aplinkai veiksnių kontrolę, sulaikymą, pašalinimą ar kitokį valdymą;
+5) kai padaryta žala aplinkai ir nesiimama veiksmų, kuriais užtikrinama teršalų ir (ar) kitokių žalą aplinkai darančių veiksnių priežiūra, sulaikymas, pašalinimas ar kitoks valdymas, duodamas privalomasis nurodymas užtikrinti teršalų ir (ar) kitokių žalą aplinkai darančių veiksnių priežiūrą, sulaikymą, pašalinimą ar kitokį valdymą;
 
-6) kai esant žalai aplinkai nevykdomos ar netinkamai vykdomos aplinkos atkūrimo priemonės, duodamas privalomasis nurodymas vykdyti ar tinkamai vykdyti aplinkos atkūrimo priemones;
+6) kai atsiradus žalai aplinkai nevykdomos ar netinkamai vykdomos aplinkos atkūrimo priemonės, duodamas privalomasis nurodymas vykdyti ar tinkamai vykdyti aplinkos atkūrimo priemones;
 
-7) kai dėl asmens veikos kyla reali grėsmė, kad bus pažeisti aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų reikalavimai, ir nesiimama reikiamų veiksmų pažeidimui išvengti, duodamas privalomasis nurodymas imtis reikiamų veiksmų pažeidimui išvengti;
+7) kai dėl asmens veikos kyla reali grėsmė, kad bus pažeisti aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų reikalavimai ir nesiimama veiksmų pažeidimui išvengti, duodamas privalomasis nurodymas imtis veiksmų pažeidimui išvengti;
 
 8) kai iki veiklos patikrinimo pabaigos aplinkos apsaugą ir (ar) gamtos išteklių naudojimą reglamentuojančių teisės aktų pažeidimas nenutraukiamas ir (ar) jo pasekmės nepašalinamos, duodamas privalomasis nurodymas nutraukti pažeidimą ir (ar) pašalinti jo pasekmes;
 
-9) kai aplinkos apsaugą ir (ar) gamtos išteklių naudojimą reglamentuojančių teisės aktų nustatyta tvarka neteikiamos ataskaitos ar (ir) neteikiama kita privaloma pateikti informacija, ar (ir) nevykdomi teisėti aplinkos apsaugos valstybinės kontrolės pareigūnų ar aplinkos apsaugos valstybinę kontrolę vykdančios institucijos reikalavimai (išskyrus reikalavimus, duotus pagal privalomuosius nurodymus), duodamas privalomasis nurodymas pateikti ataskaitas ar (ir) kitą privalomą pateikti informaciją ar (ir) vykdyti teisėtus reikalavimus.
+9) kai aplinkos apsaugą ir (ar) gamtos išteklių naudojimą reglamentuojančių teisės aktų nustatyta tvarka neteikiamos ataskaitos ir (ar) neteikiama kita privaloma informacija, ir (ar) nevykdomi teisėti aplinkos apsaugos valstybinės priežiūros pareigūnų ar aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos reikalavimai, išskyrus reikalavimus, duotus pagal privalomuosius nurodymus, duodamas privalomasis nurodymas pateikti ataskaitas ir (ar) kitą privalomą informaciją, ir (ar) vykdyti teisėtus reikalavimus;
 
-2. Jeigu duodamas privalomasis nurodymas sustabdyti įrenginio ar jo dalies eksploatavimą ar kitą veiklą šio straipsnio 1 dalies 1, 2 ir 3 punktuose nurodytais atvejais, privalomajame nurodyme turi būti nurodytos sąlygos ar priemonės, kurias įgyvendinus galima atnaujinti sustabdytą įrenginio ar jo dalies eksploatavimą ar kitą veiklą, nurodytą privalomajame nurodyme.
+10) jeigu nustatytas pareigos turėti prievolių įvykdymo užtikrinimo dokumentus netinkamas laikymasis, duodamas privalomasis nurodymas sustabdyti ūkinę veiklą, kol bus užtikrintas pareigos turėti prievolių įvykdymo užtikrinimo dokumentus tinkamas laikymasis;
 
-3. Tais atvejais, kai nėra galimybės operatyviai surašyti privalomojo nurodymo, tačiau atsižvelgiant į situaciją būtina nedelsiant imtis priemonių, arba kai pažeidimas gali būti pašalintas nedelsiant, aplinkos apsaugos valstybinės kontrolės pareigūnai žodžiu pareikalauja iš atsakingų asmenų atlikti veikas, kad būtų išvengta žalos aplinkai ar ji būtų sumažinta arba kad būtų išvengta tiesioginio pavojaus žmonių sveikatai ar gyvybei ar jis būtų sumažintas. Informacija apie aplinkos apsaugos valstybinės kontrolės pareigūnų žodžiu duotus reikalavimus (nurodymus) atlikti veikas (nurodymo turinys, vykdymo tvarka, sąlygos ir terminai) nurodoma dokumente, kuriuo įforminamas patikrinimas. Asmenys privalo vykdyti aplinkos apsaugos valstybinės kontrolės pareigūnų žodžiu duotus reikalavimus. Aplinkos apsaugos valstybinės kontrolės pareigūnų žodžiu duoti reikalavimai, nurodyti patikrinimą įforminančiame dokumente, gali būti skundžiami mutatis mutandis šio Įstatymo 25 straipsnyje nustatyta tvarka. Skundo padavimas nesustabdo aplinkos apsaugos valstybinės kontrolės pareigūno žodžiu duoto reikalavimo vykdymo.
+11) jeigu nustatytas Aplinkos apsaugos įstatymo 151 straipsnio 3 ar 4 dalyje nurodytos ūkinės veiklos vykdymas, duodamas privalomasis nurodymas sustabdyti šią ūkinę veiklą, kol bus atlikta planuojamos ūkinės veiklos atranka dėl poveikio aplinkai vertinimo ir (ar) planuojamos ūkinės veiklos poveikio aplinkai vertinimas.
 
-4. Aplinkos apsaugos valstybinės kontrolės pareigūnas gali aplinkos ministro nustatyta tvarka laikinai, ne ilgiau kaip iki privalomojo nurodymo įvykdymo dienos, užplombuoti patalpas, įrenginius ir kitus objektus, jeigu nėra kitos galimybės užtikrinti privalomojo nurodymo ar aplinkos apsaugos valstybinės kontrolės pareigūno žodžiu duoto reikalavimo vykdymą. Toks sprendimas pažymimas privalomajame nurodyme ir skundžiamas kartu su privalomuoju nurodymu šio Įstatymo 25 straipsnyje nustatyta tvarka.
+2. Jeigu duodamas privalomasis nurodymas sustabdyti įrenginio ar jo dalies eksploatavimą ar kitą veiklą šio straipsnio 1 dalies 1, 2, 3, 10 ir 11 punktuose nurodytais atvejais, privalomajame nurodyme turi būti nurodytos sąlygos ar priemonės, kurias įgyvendinus galima atnaujinti sustabdytą įrenginio ar jo dalies eksploatavimą ar kitą veiklą, nurodytą privalomajame nurodyme.
 
-5. Draudžiama sustabdyti veiklą, jeigu toks veiklos sustabdymas galėtų sukelti didesnę žalą visuomenės interesams (sutrikdyti viešąjį vandens tiekimą, nuotekų tvarkymą, centralizuotą šilumos ar elektros energijos tiekimą, mišrių komunalinių atliekų tvarkymą) negu veiklos tęsimas. Šiame punkte nurodytą žalos visuomenės interesams vertinimą atlieka aplinkos apsaugos valstybinę kontrolę vykdančios institucijos vadovo sudaryta komisija.
+3. Kai nėra galimybės operatyviai surašyti privalomąjį nurodymą, tačiau atsižvelgiant į situaciją būtina nedelsiant imtis priemonių arba kai pažeidimas gali būti pašalinamas nedelsiant, aplinkos apsaugos valstybinės priežiūros pareigūnai žodžiu pareikalauja iš atsakingų asmenų imtis veiksmų ar susilaikyti nuo jų, kad būtų išvengta žalos aplinkai ar ji būtų sumažinta arba kad būtų išvengta tiesioginio pavojaus žmonių gyvybei arba sveikatai ar jis būtų sumažintas. Informacija apie aplinkos apsaugos valstybinės priežiūros pareigūnų žodinius reikalavimus imtis veiksmų ar susilaikyti nuo jų (reikalavimo turinys, vykdymo tvarka, sąlygos ir terminai) nurodoma dokumente, kuriuo įforminamas patikrinimas. Asmuo, nesutikdamas su aplinkos apsaugos valstybinės priežiūros pareigūno žodiniu reikalavimu, turi teisę teikti skundą raštu dėl aplinkos apsaugos valstybinės priežiūros pareigūno veikimo ar neveikimo Viešojo administravimo įstatyme nustatyta tvarka. Skundo padavimas nesustabdo žodinio reikalavimo vykdymo. Asmenys privalo vykdyti aplinkos apsaugos valstybinės priežiūros pareigūnų žodinius reikalavimus.
 
-19 straipsnis. Privalomojo nurodymo turinys ir forma
+4. Aplinkos apsaugos valstybinės priežiūros pareigūnas gali aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos vadovo nustatyta tvarka laikinai, ne ilgiau kaip iki privalomojo nurodymo įvykdymo dienos užplombuoti patalpas, įrenginius ir kitus objektus, jeigu nėra kitos galimybės užtikrinti privalomojo nurodymo ar aplinkos apsaugos valstybinės priežiūros pareigūno žodinio reikalavimo vykdymą.
+
+5. Draudžiama sustabdyti veiklą, jeigu toks sustabdymas galėtų sukelti didesnę žalą visuomenės interesams (sutrikdyti viešąjį geriamojo vandens tiekimą, nuotekų tvarkymą, centralizuotą šilumos ar elektros energijos tiekimą, mišrių komunalinių atliekų tvarkymą) negu veiklos tęsimas. Šioje dalyje nurodytą žalos visuomenės interesams vertinimą atlieka aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos sudaryta komisija.
+
+21 straipsnis. Privalomojo nurodymo turinys, forma, įteikimas
 
 1. Privalomajame nurodyme turi būti šie duomenys:
 
-1) aplinkos apsaugos valstybinės kontrolės pareigūno, duodančio privalomąjį nurodymą, vardas, pavardė, pareigos;
+1) aplinkos apsaugos valstybinės priežiūros pareigūno, duodančio privalomąjį nurodymą, vardas, pavardė, pareigos;
 
 2) privalomojo nurodymo surašymo data ir vieta;
 
-3) kam duodamas privalomasis nurodymas – juridinio asmens pavadinimas, juridinio asmens kodas, adresas, kontaktinė informacija. Jeigu privalomasis nurodymas duodamas fiziniam asmeniui, – jo vardas, pavardė, asmens kodas, gyvenamoji vieta, kontaktinė informacija;
+3) kam duodamas privalomasis nurodymas – juridinio asmens pavadinimas, juridinio asmens kodas, buveinės adresas, kontaktinė informacija (ryšio numeris, elektroninio pašto adresas). Jeigu privalomasis nurodymas duodamas fiziniam asmeniui, turi būti nurodomas jo vardas, pavardė, asmens kodas (jeigu privalomasis nurodymas duodamas užsienio piliečiui, nurodoma asmens gimimo data), gyvenamoji vieta, kita kontaktinė informacija (ryšio numeris, elektroninio pašto adresas, Nacionalinės elektroninių siuntų pristatymo informacinės sistemos (toliau – E. pristatymo sistema) dėžutės adresas, darbo vieta ir kt., jeigu šie asmens duomenys turimi ir žinomi);
 
-4) privalomojo nurodymo davimo pagrindas – pažeisti aplinkos apsaugą ir (ar) gamtos išteklių naudojimą reglamentuojančių įstatymų ar kitų teisės aktų reikalavimai, veika, dėl kurios gali atsirasti pažeidimas, kitos nustatytos aplinkybės, pagrindžiančios privalomojo nurodymo davimą;
+4) privalomojo nurodymo davimo pagrindas – pažeisti aplinkos apsaugą ir (ar) gamtos išteklių naudojimą reglamentuojančių įstatymų ar kitų teisės aktų reikalavimai, veika, dėl kurios gali atsirasti pažeidimas, kitos nustatytos aplinkybės, kuriomis pagrindžiamas privalomasis nurodymas;
 
-5) kokius veiksmus turi atlikti asmuo, kuriam duodamas privalomasis nurodymas, ir per kokius terminus jis tai turi padaryti;
+5) kokius veiksmus turi atlikti asmuo, kuriam duodamas privalomasis nurodymas, per kokį terminą jis tai turi padaryti;
 
-6) privalomojo nurodymo terminų pratęsimo tvarka;
+6) privalomojo nurodymo įvykdymo termino pratęsimo tvarka;
 
 7) privalomojo nurodymo apskundimo tvarka;
 
 8) informacija, kaip asmuo turi pranešti apie įvykdytą privalomąjį nurodymą;
 
-9) atsakomybė už privalomojo nurodymo neįvykymą;
+9) atsakomybė už privalomojo nurodymo neįvykdymą;
 
-10) kita reikalinga informacija.
+10) kita privalomajam nurodymui duoti reikalinga informacija.
 
-2. Privalomojo nurodymo formą ir pildymo reikalavimus, laikydamasi šio straipsnio 1 dalies nuostatų, tvirtina aplinkos apsaugos valstybinę kontrolę vykdanti institucija.
+2. Privalomojo nurodymo formą ir jos pildymo reikalavimų tvarką nustato aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos vadovas.
 
-20 straipsnis. Privalomojo nurodymo įteikimas
+3. Privalomojo nurodymo kopija (nuorašas) pasirašytinai įteikiama fiziniam asmeniui, kuriam šis nurodymas duodamas, ar jo atstovui arba juridinio asmens, kuriam šis nurodymas duodamas, atstovui. Kai nėra galimybės fiziniam asmeniui ar jo atstovui arba juridinio asmens atstovui pasirašytinai įteikti privalomojo nurodymo arba šie asmenys atsisako jį pasirašyti, privalomojo nurodymo kopija (nuorašas) ne vėliau kaip kitą darbo dieną nuo jo surašymo dienos išsiunčiamas šiems asmenims E. pristatymo sistema, elektroniniu laišku ar kitomis elektroninėmis ryšių priemonėmis arba registruotąja pašto siunta fizinio asmens deklaruotos gyvenamosios vietos adresu ar kitu jo nurodytu dokumentų įteikimo adresu, jeigu fizinio asmens deklaruotos gyvenamosios vietos adresas ar kitas dokumentų įteikimo adresas nežinomas, – darbdavio registruotos buveinės adresu, Juridinių asmenų registre nurodytos juridinio asmens buveinės adresu. Įteikiant asmeniui privalomąjį nurodymą E. pristatymo sistema, elektroniniu laišku ar kitomis elektroninių ryšių priemonėmis, privalomojo nurodymo įteikimo asmeniui diena laikoma po privalomojo nurodymo išsiuntimo dienos einanti darbo diena.
 
-Privalomojo nurodymo antrasis egzempliorius pasirašytinai įteikiamas fiziniam asmeniui, kuriam šis nurodymas duodamas, ar jo atstovui arba juridinio asmens, kuriam šis nurodymas duodamas, atstovui. Kai nėra galimybės fiziniam asmeniui ar jo atstovui arba juridinio asmens atstovui pasirašytinai įteikti privalomojo nurodymo arba šie asmenys atsisako jį pasirašyti, privalomojo nurodymo antrasis egzempliorius ne vėliau kaip kitą darbo dieną nuo jo surašymo išsiunčiamas šiems asmenims registruotu laišku (fizinio asmens deklaruotos gyvenamosios vietos adresu ar kitu jo nurodytu dokumentų įteikimo adresu, jeigu fizinio asmens deklaruotos gyvenamosios vietos adresas ar kitas dokumentų įteikimo adresas nežinomas, – darbdavio registruotos buveinės adresu, Juridinių asmenų registre nurodytos juridinio asmens buveinės adresu).
+22 straipsnis. Privalomojo nurodymo įvykdymo terminai
 
-21 straipsnis. Privalomojo nurodymo įvykdymo terminai, privalomųjų nurodymų derinimas
+1. Privalomojo nurodymo įvykdymo terminus, ne ilgesnius kaip 1 mėnuo, skiria privalomąjį nurodymą duodantis aplinkos apsaugos valstybinės priežiūros pareigūnas, atsižvelgdamas į asmens, kuriam duodamas privalomasis nurodymas, pateiktą ir kitą informaciją, objektyvias aplinkybes, kiek reikia laiko privalomajame nurodyme nustatytiems reikalavimams įgyvendinti. Ilgesnius kaip 1 mėnuo, bet ne ilgesnius kaip 3 mėnesiai privalomojo nurodymo įvykdymo terminus skiria privalomąjį nurodymą duodantis aplinkos apsaugos valstybinės priežiūros pareigūnas, atsižvelgdamas į asmens, kuriam duodamas privalomasis nurodymas, pateiktą ir kitą informaciją, objektyvias aplinkybes, kiek reikia laiko privalomajame nurodyme nustatytiems reikalavimams įgyvendinti, ir privalomojo nurodymo įvykdymo terminą suderinęs su tiesioginiu vadovu.
 
-1. Privalomojo nurodymo įvykdymo terminus, ne ilgesnius kaip vienas mėnuo, nustato privalomąjį nurodymą duodantis aplinkos apsaugos valstybinės kontrolės pareigūnas pagal tai, koks laikotarpis, atsižvelgiant į asmens, kuriam duodamas privalomasis nurodymas, pateiktą informaciją, kitą informaciją ir objektyvias aplinkybes, yra reikalingas privalomajame nurodyme nustatytiems reikalavimams įgyvendinti.
+2. Ilgesnius privalomojo nurodymo įvykdymo terminus už nurodytus šio straipsnio 1 dalyje, bet ne ilgesnius kaip 6 mėnesiai skiria aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos vadovas, atsižvelgdamas į Privalomųjų nurodymų įvykdymo terminų nustatymo ir pratęsimo komisijos rekomendacijas ir į asmens, kuriam duodamas privalomasis nurodymas, pateiktą ir kitą informaciją, objektyvias aplinkybes, kiek reikia laiko privalomajame nurodyme nustatytiems reikalavimams įgyvendinti. Ilgesnius kaip 6 mėnesių, bet ne ilgesnius kaip 1 metų terminus aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos vadovas šioje dalyje nustatyta tvarka gali nustatyti tik išimtiniais atvejais, kai privalomiesiems nurodymams įvykdyti būtina atnaujinti įrenginius, pakeisti technologijas ar atlikti kitus sudėtingus pertvarkymus, procedūras, kurie negali būti įgyvendinti per 6 mėnesius.
 
-2. Ilgesnius, negu nurodyta šio straipsnio 1 dalyje, bet ne ilgesnius kaip 3 mėnesiai, privalomojo nurodymo įvykdymo terminus aplinkos apsaugos valstybinės kontrolės pareigūnas, įvertinęs asmens, kuriam duodamas privalomasis nurodymas, pateiktą informaciją, kitą informaciją ir objektyvias aplinkybes, nustato suderinęs su aplinkos apsaugos valstybinę kontrolę vykdančios institucijos vadovu arba jo įgaliotu asmeniu.
+3. Skirdamas privalomojo nurodymo įvykdymo terminą, aplinkos apsaugos valstybinės priežiūros pareigūnas ar aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos vadovas įvertina:
 
-3. Ilgesnius, negu nurodyta šio straipsnio 2 dalyje, bet ne ilgesnius kaip 6 mėnesiai, privalomojo nurodymo įvykdymo terminus aplinkos apsaugos valstybinės kontrolės pareigūnas duoda atsižvelgęs į Komisijos dėl privalomųjų nurodymų įvykdymo terminų nustatymo sprendimą, įvertinus asmens, kuriam duodamas privalomasis nurodymas, pateiktą informaciją, kitą informaciją ir objektyvias aplinkybes. Ilgesni kaip 6 mėnesių terminai šioje dalyje nustatyta tvarka gali būti nustatyti išimtiniais atvejais, kai privalomiesiems nurodymams įvykdyti būtina atnaujinti įrenginius, pakeisti technologijas ar atlikti kitus sudėtingus pertvarkymus, kurie negali būti įgyvendinti per 6 mėnesių terminą, ir kai dėl ilgesnio privalomojo nurodymo įvykdymo termino nebus padaryta žala aplinkai.
+1) aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų pažeidimo, kurį pašalinti duotas privalomasis nurodymas, mąstą, kompleksiškumą, daromą neigiamą poveikį aplinkai ar šio poveikio aplinkai kilimo tikimybę;
 
-4. Jeigu duodamas privalomasis nurodymas dėl šio Įstatymo 18 straipsnio 1 dalies 1, 2 ir 3 punktuose nurodytų veikų, nepriklausomai nuo duodamo privalomojo nurodymo termino privalomasis nurodymas turi būti duodamas jį suderinus su aplinkos apsaugos valstybinę kontrolę vykdančios institucijos vadovu arba jo įgaliotu asmeniu.
+2) taikytinų priemonių, kurių turi būti imamasi siekiant pašalinti pažeidimą, pobūdį, reikiamą taikymo trukmę, sezoniškumą;
 
-5. Privalomojo nurodymo dėl aplinkos atkūrimo priemonių terminai nustatomi atsižvelgiant į teisės aktų nustatyta tvarka parengtą aplinkos atkūrimo priemonių planą.
+3) realios grėsmės, kad bus padarytas tiesioginis reikšmingas neigiamas poveikis aplinkai ir (ar) kils tiesioginis pavojus žmonių gyvybei arba sveikatai, kilimo tikimybę.
 
-22 straipsnis. Privalomojo nurodymo įvykdymo terminų pratęsimas
+4. Jeigu pažeidimu daroma žala aplinkai, privalomojo nurodymo įvykdymo terminas nustatomas ne ilgesnis, nei būtinas teršalų ir (ar) kitokių darančių žalą aplinkai veiksnių priežiūrai, sulaikymui, pašalinimui ar kitokiam valdymui užtikrinti.
 
-1. Asmens, kuriam duotas privalomasis nurodymas, rašytiniu prašymu, jeigu jis dėl objektyvių priežasčių negali laiku įvykdyti privalomojo nurodymo, privalomojo nurodymo įvykdymo terminas gali būti pratęstas vieną kartą ne ilgesniam kaip 6 mėnesių terminui.
+5. Jeigu duodamas privalomasis nurodymas dėl šio įstatymo 20 straipsnio 1 dalies 1, 2, 3, 10 ir 11 punktuose nurodytų veikų, neatsižvelgiant į jo įvykdymo terminą šis privalomasis nurodymas turi būti duodamas jį suderinus su aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos vadovu arba jo įgaliotu asmeniu.
 
-2. Asmens rašytinis motyvuotas prašymas pratęsti privalomojo nurodymo įvykdymo terminą aplinkos apsaugos valstybinę kontrolę vykdančiai institucijai turi būti pateiktas iki privalomojo nurodymo įvykdymo termino pabaigos likus ne mažiau kaip 5 darbo dienoms. Tais atvejais, kai privalomojo nurodymo įvykdymo terminas yra trumpesnis kaip 5 darbo dienos, prašymas pratęsti privalomojo nurodymo įvykdymo terminą turi būti pateiktas iki privalomojo nurodymo įvykdymo termino pabaigos. Sprendimą dėl privalomojo nurodymo įvykdymo termino pratęsimo priima aplinkos apsaugos valstybinę kontrolę vykdančios institucijos vadovas ar jo įgaliotas asmuo, atsižvelgdamas į Komisijos dėl privalomųjų nurodymų terminų nustatymo siūlymą, ne vėliau kaip per 5 darbo dienas nuo prašymo gavimo dienos, išskyrus atvejus, kai nuo prašymo gavimo iki privalomojo nurodymo įvykdymo termino pabaigos liko mažiau kaip 5 darbo dienos, – tokiu atveju sprendimą priima aplinkos apsaugos valstybinę kontrolę vykdančios institucijos vadovas ar jo įgaliotas asmuo ne vėliau kaip iki privalomojo nurodymo įvykdymo termino pabaigos.
+6. Privalomojo nurodymo dėl aplinkos atkūrimo priemonių įvykdymo terminai skiriami atsižvelgiant į teisės aktais nustatytus aplinkos atkūrimo priemonių įgyvendinimo terminus.
 
-3. Aplinkos apsaugos valstybinę kontrolę vykdančios institucijos vadovo ar jo įgalioto asmens sprendimas dėl privalomojo nurodymo įvykdymo terminų nepratęsimo gali būti skundžiamas teismui įstatymų nustatyta tvarka.
+7. Aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos vadovas sudaro Privalomųjų nurodymų įvykdymo terminų nustatymo ir pratęsimo komisiją, tvirtina jos sudėtį ir darbo reglamentą.
 
-23 straipsnis. Komisija dėl privalomųjų nurodymų įvykdymo terminų nustatymo
+23 straipsnis. Privalomojo nurodymo įvykdymo terminų pratęsimas
 
-Komisijos dėl privalomųjų nurodymų įvykdymo terminų nustatymo sudėtį, darbo reglamentą tvirtina ir jos sprendimų įgyvendinimo tvarką nustato aplinkos ministras. Komisija dėl privalomųjų nurodymų terminų įvykdymo yra nuolat veikianti komisija.
+1. Jeigu dėl nuo asmens, kuriam duotas privalomasis nurodymas, nepriklausančių objektyvių priežasčių šis privalomasis nurodymas per nustatytą terminą negali būti įvykdytas, asmuo gali iki šio privalomojo nurodymo įvykdymo termino pabaigos likus ne mažiau kaip 7 darbo dienoms rašytiniu motyvuotu prašymu kreiptis į aplinkos apsaugos valstybinę priežiūrą atliekančią instituciją pratęsti privalomojo nurodymo įvykdymo terminą. Aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos vadovas ar jo įgaliotas asmuo, įvertinęs prašymo pagrįstumą ir atsižvelgdamas į Privalomųjų nurodymų įvykdymo terminų nustatymo ir pratęsimo komisijos rekomendacijas, vadovaudamasis Viešojo administravimo įstatyme numatyta tvarka, ne vėliau kaip iki privalomojo nurodymo įvykdymo termino pabaigos priima motyvuotą ir pagrįstą sprendimą pratęsti privalomojo nurodymo įvykdymo terminą. Kai privalomojo nurodymo įvykdymo terminas yra trumpesnis kaip 7 darbo dienos, prašymas pratęsti privalomojo nurodymo įvykdymo terminą turi būti pateikiamas iki privalomojo nurodymo įvykdymo termino pabaigos. Priėmus sprendimą pratęsti šį terminą, terminas pratęsiamas ne ilgesniam nei 6 mėnesiai terminui.
+
+2. Aplinkos apsaugos valstybinę priežiūrą atliekanti institucija, išnagrinėjusi prašymą pratęsti privalomojo nurodymo įvykdymo terminą, priima vieną iš šių sprendimų:
+
+1) prašymą tenkinti, pratęsiant privalomojo nurodymo įvykdymo terminą prašomam laikotarpiui, tačiau ne ilgesniam nei 6 mėnesiai;
+
+2) prašymą tenkinti, iš dalies pratęsiant privalomojo nurodymo įvykdymo terminą kitam laikotarpiui, nei prašoma, tačiau ne ilgesniam nei 6 mėnesiai;
+
+3) prašymo netenkinti ir privalomojo nurodymo įvykdymo termino nepratęsti.
+
+3. Jeigu duodamas privalomasis nurodymas dėl šio įstatymo 20 straipsnio 1 dalies 1, 2, 3, 10 ir 11 punktuose nurodytų veikų, privalomojo nurodymo įvykdymo terminas negali būti pratęsiamas, nebent esama nenugalimos jėgos (force majeure) aplinkybių.
+
+4. Asmuo, nesutikdamas su aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos priimtu sprendimu dėl privalomojo nurodymo įvykdymo termino pratęsimo, turi teisę teikti skundą Viešojo administravimo įstatyme nustatyta tvarka.
 
 24 straipsnis. Privalomojo nurodymo įvykdymas, privalomajame nurodyme nurodytų sąlygų ar priemonių įgyvendinimas
 
-1. Apie privalomojo nurodymo reikalavimų įvykdymą asmuo ne vėliau kaip per 2 darbo dienas nuo įvykdymo turi informuoti aplinkos apsaugos valstybinę kontrolę vykdančią instituciją ar jos įgaliotą asmenį privalomajame nurodyme nurodytu būdu.
+1. Apie privalomojo nurodymo įvykdymą asmuo ne vėliau kaip per 3 darbo dienas nuo įvykdymo dienos informuoja aplinkos apsaugos valstybinę priežiūrą atliekančią instituciją privalomajame nurodyme nurodytu būdu.
 
-2. Aplinkos apsaugos valstybinės kontrolės pareigūnas privalo atlikti patikrinimą dėl privalomojo nurodymo įvykdymo ne vėliau kaip per 5 darbo dienas nuo informacijos apie privalomojo nurodymo įvykdymą gavimo dienos, o jeigu informacija apie privalomojo nurodymo įvykdymą nepateikta, – per 5 darbo dienas nuo privalomojo nurodymo įvykdymo termino pabaigos. Patikrinimas gali būti neatliekamas, kai neatlikus patikrinimo nustatoma, kad asmuo privalomąjį nurodymą įvykdė.
+2. Aplinkos apsaugos valstybinę priežiūrą atliekanti institucija, privalomajame nurodyme nurodytu būdu gavusi informaciją apie šio privalomojo nurodymo įvykdymą iki jo įvykdymo termino pabaigos arba suėjus šiam terminui, ne vėliau kaip per 10 darbo dienų atitinkamai nuo šios informacijos gavimo dienos arba nuo privalomojo nurodymo įvykdymo termino pabaigos aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos vadovo nustatyta tvarka patikrina, ar privalomasis nurodymas įvykdytas tinkamai.
 
-3. Jeigu privalomasis nurodymas įvykdytas, tai pažymima aplinkos apsaugos valstybinės kontrolės pareigūno turimame privalomojo nurodymo egzemplioriuje ir apie tai nedelsiant, bet ne vėliau kaip per 2 darbo dienas, informuojamas asmuo, kuriam buvo duotas privalomasis nurodymas. Taip pat, privalomajame nurodyme darant įrašą apie jo įvykdymą, pateikiama informacija, kokiu būdu įsitikinta, kad privalomasis nurodymas įvykdytas.
+25 straipsnis. Privalomojo nurodymo apskundimas, privalomojo nurodymo pripažinimas netekusiu galios
 
-4. Tais atvejais, kai privalomuoju nurodymu nurodyta sustabdyti įrenginio ar jo dalies eksploatavimą ar kitą veiklą, atnaujinti įrenginio ar jo dalies eksploatavimą ir (ar) sustabdytą veiklą galima tik įgyvendinus privalomajame nurodyme nurodytas sąlygas, apie tai informavus aplinkos apsaugos valstybinę kontrolę vykdančią instituciją ar jos įgaliotą asmenį privalomajame nurodyme nurodytu būdu ir šio straipsnio 3 dalyje nustatyta tvarka gavus informaciją, kad privalomajame nurodyme nurodytos sąlygos ar priemonės įgyvendintos tinkamai. Aplinkos apsaugos valstybinės kontrolės pareigūnas, gavęs informaciją apie privalomajame nurodyme nustatytų sąlygų ar priemonių įgyvendinimą, ne vėliau kaip per 5 darbo dienas nuo šios informacijos gavimo dienos privalo atlikti patikrinimą, ar privalomajame nurodyme nustatytos sąlygos ar priemonės įgyvendintos tinkamai, ir apie patikrinimo rezultatus informuoti asmenį šio straipsnio 3 dalyje nustatyta tvarka. Taip pat, privalomajame nurodyme darant įrašą apie sąlygų ar priemonių įgyvendinimą, pateikiama informacija, kokiu būdu įsitikinta, kad privalomasis nurodymas įvykdytas.
+1. Asmuo per 10 darbo dienų nuo privalomojo nurodymo įteikimo dienos turi teisę teikti skundą dėl jam duoto privalomojo nurodymo aplinkos apsaugos valstybinę priežiūrą atliekančiai institucijai per E. pristatymo sistemą, kitomis elektroninių ryšių priemonėmis, pašto siunta, kreipdamasis asmeniškai arba per atstovą. Atstovo teisė atstovauti turi būti įrodoma teisės aktų nustatyta tvarka išduotu įgaliojimu.
 
-5. Jeigu privalomuoju nurodymu sustabdytas įrenginio ar jo dalies eksploatavimas ar sustabdyta kita veikla atnaujinama negavus šio straipsnio 4 dalyje nustatyta tvarka informacijos, kad sąlygos ar priemonės įgyvendintos tinkamai, laikoma, kad įrenginio ar jo dalies eksploatavimas ar veikla atnaujinti neteisėtai.
+2. Aplinkos apsaugos valstybinę priežiūrą atliekančiai institucijai pateiktas skundas dėl privalomojo nurodymo išnagrinėjamas per 10 darbo dienų nuo šio skundo gavimo aplinkos apsaugos valstybinę priežiūrą atliekančioje institucijoje dienos ir ne vėliau kaip per 3 darbo dienas nuo administracinio sprendimo priėmimo dienos Viešojo administravimo įstatyme numatyta tvarka pranešama skundą padavusiam asmeniui apie priimtą administracinį sprendimą.
 
-25 straipsnis. Privalomojo nurodymo apskundimas, privalomojo nurodymo panaikinimas institucijos iniciatyva
-
-1. Privalomąjį nurodymą gali apskųsti asmuo, dėl kurio jis priimtas.
-
-2. Privalomasis nurodymas per 10 darbo dienų nuo jo įteikimo gali būti skundžiamas aplinkos apsaugos valstybinę kontrolę vykdančios institucijos vadovui arba jo įgaliotam asmeniui.
-
-3. Jeigu privalomąjį nurodymą davė aplinkos apsaugos valstybinę kontrolę vykdančios institucijos vadovas, privalomasis nurodymas įstatymų nustatyta tvarka gali būti skundžiamas teismui.
-
-4. Aplinkos apsaugos valstybinę kontrolę vykdančios institucijos vadovui arba jo įgaliotam asmeniui pateiktas skundas dėl privalomojo nurodymo turi būti išnagrinėtas per 10 darbo dienų.
-
-5. Aplinkos apsaugos valstybinę kontrolę vykdančios institucijos vadovas arba jo įgaliotas asmuo, išnagrinėjęs skundą, priima vieną iš šių sprendimų:
+3. Aplinkos apsaugos valstybinę priežiūrą atliekanti institucija, išnagrinėjusi skundą, priima vieną iš šių sprendimų:
 
 1) privalomąjį nurodymą palieka nepakeistą;
 
-2) privalomąjį nurodymą pakeičia iš dalies, sumažindamas jame nustatytus reikalavimus arba nustatydamas kitus jo įvykdymo terminus. Aplinkos apsaugos valstybinę kontrolę vykdančios institucijos vadovas arba jo įgaliotas asmuo, nustatydamas kitus privalomojo nurodymo įvykdymo terminus, mutatis mutandis vadovaujasi šio Įstatymo 21 straipsnio nuostatomis;
+2) privalomąjį nurodymą pakeičia iš dalies, sumažindama jame nustatytus reikalavimus arba nustatydama kitus jo įvykdymo terminus. Aplinkos apsaugos valstybinę priežiūrą atliekanti institucija, nustatydama kitus privalomojo nurodymo įvykdymo terminus, mutatis mutandis vadovaujasi šio įstatymo 22 straipsnio nuostatomis;
 
-3) privalomąjį nurodymą panaikina ir perduoda jį priėmusiam pareigūnui pateikti iš naujo;
+3) privalomąjį nurodymą pripažįsta netekusiu galios ir paveda jį priėmusiam aplinkos apsaugos valstybinės priežiūros pareigūnui pateikti iš naujo;
 
-4) privalomąjį nurodymą panaikina.
+4) privalomąjį nurodymą pripažįsta netekusiu galios.
 
-6. Aplinkos apsaugos valstybinę kontrolę vykdančios institucijos vadovo arba jo įgalioto asmens sprendimas dėl privalomojo nurodymo įstatymų nustatyta tvarka gali būti skundžiamas teismui.
+4. Asmuo, nesutikdamas su aplinkos apsaugos valstybinės priežiūros institucijos sprendimu dėl privalomojo nurodymo, turi teisę teikti skundą Viešojo administravimo įstatyme nustatyta tvarka.
 
-7. Skundo padavimas nesustabdo privalomojo nurodymo vykdymo.
+5. Skundo padavimas nesustabdo privalomojo nurodymo vykdymo.
 
-8. Aplinkos apsaugos valstybinę kontrolę vykdanti institucija, paaiškėjus naujoms aplinkybėms, gali panaikinti privalomąjį nurodymą motyvuotu sprendimu ir turi apie tai informuoti asmenį, kuriam buvo duotas privalomasis nurodymas.
+6. Aplinkos apsaugos valstybinę priežiūrą atliekanti institucija, paaiškėjus naujų aplinkybių, gali privalomąjį nurodymą pripažinti netekusiu galios, taip pat gali savo iniciatyva pripažinti netekusiu galios neteisėtą privalomąjį nurodymą. Apie priimtą sprendimą per 1 darbo dieną nuo sprendimo priėmimo dienos privaloma informuoti asmenį, kuriam duotas šis privalomasis nurodymas.
 
 26 straipsnis. Veiksmai, kai privalomasis nurodymas neįvykdomas
 
-1. Jeigu privalomasis nurodymas neįvykdytas, suėjus privalomojo nurodymo įvykdymo terminui, aplinkos apsaugos valstybinę kontrolę vykdanti institucija, atsižvelgdama į privalomajame nurodyme nurodytų įpareigojimų turinį, kuo skubiau, bet ne vėliau kaip per 3 mėnesius, kreipiasi į teismą dėl įpareigojimo asmeniui, kuriam duotas privalomasis nurodymas, įvykdyti privalomajame nurodyme nustatytus reikalavimus, išskyrus atvejus, nurodytus šio straipsnio 2 ir 3 dalyse.
+1. Jeigu privalomasis nurodymas neįvykdomas, suėjus privalomojo nurodymo įvykdymo terminui, aplinkos apsaugos valstybinę priežiūrą atliekanti institucija perduoda privalomąjį nurodymą priverstinai vykdyti antstoliui, išskyrus atvejus, kai iškelta byla dėl privalomojo nurodymo teisėtumo arba privalomojo nurodymo įvykdymo termino pratęsimo. Šiais atvejais privalomasis nurodymas perduodamas vykdyti antstoliui įsiteisėjus teismo sprendimui nepanaikinti privalomojo nurodymo arba kai sueina teismo nustatyti papildomi privalomojo nurodymo įvykdymo terminai ar įsiteisėja teismo sprendimas nepratęsti privalomojo nurodymo termino.
 
-2. Kai privalomojo nurodymo teisėtumas ar privalomojo nurodymo įvykdymo termino pratęsimas nagrinėjami šio Įstatymo nustatyta tvarka aplinkos apsaugos valstybinę kontrolę vykdančioje institucijoje, priėmus sprendimą nepanaikinti privalomojo nurodymo arba kai sueina sprendime nustatyti papildomi privalomojo nurodymo įvykdymo terminai ar priimamas sprendimas dėl privalomojo nurodymo įvykdymo termino nepratęsimo, jeigu privalomasis nurodymas neįvykdomas laiku, aplinkos apsaugos valstybinę kontrolę vykdanti institucija, atsižvelgdama į privalomajame nurodyme nurodytų įpareigojimų turinį, kuo skubiau, bet ne vėliau kaip per 3 mėnesius, kreipiasi į teismą dėl įpareigojimo asmeniui, kuriam duotas privalomasis nurodymas, įvykdyti privalomajame nurodyme nustatytus reikalavimus.
+2. Privalomasis nurodymas yra vykdomasis dokumentas, vykdomas Lietuvos Respublikos civilinio proceso kodekse nustatyta tvarka.
 
-3. Kai byla dėl privalomojo nurodymo teisėtumo arba privalomojo nurodymo įvykdymo termino pratęsimo nagrinėjama teisme, įsiteisėjus teismo sprendimui nepanaikinti privalomojo nurodymo arba kai sueina teismo nustatyti papildomi privalomojo nurodymo įvykdymo terminai ar įsiteisėja teismo sprendimas dėl privalomojo nurodymo termino nepratęsimo, privalomasis nurodymas neįvykdomas laiku, aplinkos apsaugos valstybinę kontrolę vykdanti institucija, atsižvelgdama į privalomajame nurodyme nurodytų įpareigojimų turinį, kuo skubiau, bet ne vėliau kaip per 3 mėnesius, kreipiasi į teismą dėl įpareigojimo asmeniui, kuriam duotas privalomasis nurodymas, įvykdyti privalomajame nurodyme nustatytus reikalavimus.
+3. Aplinkos apsaugos valstybinę priežiūrą atliekanti institucija apie privalomųjų nurodymų, duotų šio įstatymo 20 straipsnio 1 dalies 1, 2, 3, 10 ir 11 punktuose nustatytais atvejais, neįvykdymą E. pristatymo sistema, elektroniniu laišku ar kitomis elektroninėmis ryšių priemonėmis arba raštu per 3 darbo dienas nuo patikrinimo akto, kuriuo konstatuojamas privalomojo nurodymo neįvykdymo faktas, surašymo dienos informuoja taršos integruotos prevencijos ir kontrolės leidimus ir taršos leidimus išdavusią instituciją.
 
-4. Jeigu privalomasis nurodymas neįvykdytas, suėjus privalomojo nurodymo įvykdymo terminui, aplinkos apsaugos valstybinės kontrolės pareigūnas privalo asmenį, kuriam duotas privalomasis nurodymas, patraukti atsakomybėn už privalomajame nurodyme nustatytų reikalavimų neįvykdymą laiku, išskyrus atvejus, kai byla dėl privalomojo nurodymo teisėtumo arba privalomojo nurodymo įvykdymo termino pratęsimo nagrinėjama teisme. Tokiais atvejais už privalomojo nurodymo neįvykdymą asmuo traukiamas atsakomybėn įsiteisėjus teismo sprendimui nepanaikinti privalomojo nurodymo arba kai sueina teismo nustatyti papildomi privalomojo nurodymo įvykdymo terminai ar įsiteisėja teismo sprendimas dėl privalomojo nurodymo termino nepratęsimo.
+TREČIASIS SKIRSNIS
+TYRIMAS DĖL JŪROS APLINKOS TERŠIMO IŠ LAIVO ARBA KITO JŪROS APLINKOS APSAUGĄ IR GAMTOS IŠTEKLIŲ NAUDOJIMĄ REGLAMENTUOJANČIŲ KITŲ TEISĖS AKTŲ PAŽEIDIMO
 
-Skirsnio pakeitimai:
-[Nr. XIII-2794](../../pakeitimai/2020/XIII-2794.md), 2020-01-28, paskelbta TAR 2020-02-07, i. k. 2020-02845
+27 straipsnis. Tyrimo dėl jūros aplinkos teršimo iš laivo arba kito jūros aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų pažeidimo iniciatyvos teisė
 
-3 skirsnis. Neteko galios nuo 2020-05-01
-Skirsnio naikinimas:
-[Nr. XIII-2794](../../pakeitimai/2020/XIII-2794.md), 2020-01-28, paskelbta TAR 2020-02-07, i. k. 2020-02845
+1. Aplinkos apsaugos valstybinės priežiūros pareigūnas pradeda tyrimą dėl jūros aplinkos teršimo iš laivo arba kito jūros aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų pažeidimo, jeigu:
 
-KETVIRTASIS SKIRSNIS
-TYRIMAS DĖL JŪROS APLINKOS TERŠIMO IŠ LAIVO ARBA KITO JŪROS APLINKOS APSAUGĄ IR GAMTOS IŠTEKLIŲ NAUDOJIMĄ REGLAMENTUOJANČIŲ ĮSTATYMŲ AR KITŲ TEISĖS AKTŲ PAŽEIDIMO
-IV skyrius papildytas ketvirtuoju skirsniu:
-[Nr. X-1299](../../pakeitimai/2007/X-1299.md), 2007-10-18, Žin., 2007, Nr. 116-4741 (2007-11-13)
+1) įtaria, kad savanoriškai uoste ar jūros terminale esantis laivas Lietuvos Respublikos vidaus vandenyse, teritorinėje jūroje arba išskirtinėje ekonominėje zonoje užteršė jūros aplinką arba šiose teritorijose kitaip pažeidė jūros aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančius teisės aktus;
 
-39(1) straipsnis. Tyrimo dėl jūros aplinkos teršimo iš laivo arba kito jūros aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių įstatymų ar kitų teisės aktų pažeidimo iniciatyvos teisė
-Aplinkos apsaugos valstybinės kontrolės pareigūnas pradeda tyrimą dėl jūros aplinkos teršimo iš laivo arba kito jūros aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių įstatymų ar kitų teisės aktų pažeidimo, jeigu:
+2) įtaria, kad Lietuvos Respublikos teritorinėje jūroje plaukiantis laivas ją užteršė arba joje kitaip pažeidė jūros aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančius teisės aktus;
 
-1) pagrįstai įtaria, kad laivas, savanoriškai įplaukęs į uostą ar uosto terminalą, Lietuvos Respublikos vidaus vandenyse, teritorinėje jūroje arba išskirtinėje ekonominėje zonoje užteršė jūros aplinką arba šiose teritorijose kitaip pažeidė jūros aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančius įstatymus ar kitus teisės aktus;
+3) pagrįstai įtaręs, kad Lietuvos Respublikos teritorinėje jūroje ar išskirtinėje ekonominėje zonoje plaukiantis laivas Lietuvos Respublikos išskirtinėje ekonominėje zonoje užteršė jūros aplinką ar kitaip pažeidė jūros aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančius teisės aktus ir dėl to padaryta didelė žala jūros aplinkai ar kilo didelės žalos jūros aplinkai grėsmė, yra atlikęs šio įstatymo 28 straipsnyje nurodytus veiksmus, o pažeidimu įtariamo laivo kapitonas nėra pateikęs reikalaujamos informacijos arba laivo kapitono pateikta informacija neatitinka tikrovės;
 
-2) pagrįstai įtaria, kad Lietuvos Respublikos teritorinėje jūroje esantis laivas ją užteršė arba joje kitaip pažeidė jūros aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančius įstatymus ar kitus teisės aktus;
+4) iš užsienio valstybės kompetentingų institucijų gaunamas pranešimas, kad su Lietuvos valstybės vėliava plaukiojantis laivas įtariamas užteršęs jūros aplinką arba kitaip pažeidęs užsienio valstybės aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančius teisės aktus šios užsienio valstybės teritorinėje jūroje arba išskirtinėje ekonominėje zonoje;
 
-3) pagrįstai įtaręs, kad laivas, esantis Lietuvos Respublikos teritorinėje jūroje ar išskirtinėje ekonominėje zonoje, užteršė jūros aplinką ar kitaip pažeidė jūros aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančius įstatymus ar kitus teisės aktus Lietuvos Respublikos išskirtinėje ekonominėje zonoje ir dėl to buvo padaryta didelė žala jūros aplinkai ar kilo tokios žalos grėsmė, atliko šio įstatymo 39(2 )straipsnyje nurodytus veiksmus, o pažeidimu įtariamas laivas nepateikė reikalaujamos informacijos arba laivo pateikta informacija neatitinka tikrovės;
+5) iš užsienio valstybės kompetentingų institucijų gaunamas prašymas pradėti tyrimą dėl savanoriškai Lietuvos Respublikos uoste ar jūros terminale esančio laivo, pažeidusio prašančios valstybės vidaus vandenyse, teritorinėje jūroje ar išskirtinėje ekonominėje zonoje jūros aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančius teisės aktus;
 
-4) yra gautas pranešimas iš užsienio kompetentingų institucijų, kad su Lietuvos valstybės vėliava plaukiojantis laivas įtariamas užteršęs jūros aplinką arba kitaip pažeidęs užsienio valstybės aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančius įstatymus ar kitus teisės aktus šios užsienio valstybės teritorinėje jūroje arba išskirtinėje ekonominėje zonoje;
+6) iš užsienio valstybės kompetentingos institucijos ar tarptautinės organizacijos gaunamas pranešimas, kad su Lietuvos valstybės vėliava plaukiojantis laivas užteršė jūros aplinką atviroje jūroje;
 
-5) yra gautas prašymas iš užsienio valstybės kompetentingų institucijų pradėti tyrimą dėl savanoriškai įplaukusio į Lietuvos Respublikos uostą ar terminalą laivo, pažeidusio prašančios valstybės vidaus vandenyse, teritorinėje jūroje ar išskirtinėje ekonominėje zonoje jūros aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančius įstatymus ar kitus teisės aktus;
+7) įtaria, kad savanoriškai Lietuvos Respublikos uoste ar jūros terminale esantis laivas pažeidė Europos Sąjungos valstybės narės vidaus vandenyse, teritorinėje jūroje ar išskirtinėje ekonominėje zonoje arba atviroje jūroje jūros aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančius teisės aktus.
 
-6) yra gautas pranešimas iš užsienio valstybės kompetentingos institucijos ar tarptautinės organizacijos, kad su Lietuvos valstybės vėliava plaukiojantis laivas užteršė jūros aplinką atviroje jūroje;
+2. Teršalų išmetimas iš laivo jūros vidaus vandenyse, įskaitant uostą, teritorinėje jūroje, tarptautinei laivybai naudojamuose sąsiauriuose, kuriuose Lietuvos Respublika įgyvendina jurisdikciją, išskirtinėje ekonominėje zonoje ar lygiavertėje zonoje ir atviroje jūroje nelaikomas pažeidimu, jeigu teršalų išmetimas vykdomas laikantis 1973 m. Tarptautinės konvencijos dėl teršimo iš laivų prevencijos (MARPOL) ir 1992 m. Helsinkio konvencijos dėl Baltijos jūros baseino jūrinės aplinkos apsaugos reikalavimų, Jūros aplinkos apsaugos įstatymo.
 
-7) pagrįstai įtaria, kad savanoriškai įplaukęs į Lietuvos Respublikos uostą ar terminalą laivas pažeidė Europos Sąjungos valstybės narės vidaus vandenyse, teritorinėje jūroje ar išskirtinėje ekonominėje zonoje arba atviroje jūroje jūros aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančius įstatymus ar kitus teisės aktus.
+28 straipsnis. Aplinkos apsaugos valstybinės priežiūros pareigūnų veiksmai įtarus, kad laivas užteršė jūros aplinką ar kitaip pažeidė jūros aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančius teisės aktus ir dėl to padaryta didelė žala jūros aplinkai ar kilo didelės žalos jūros aplinkai grėsmė
 
-Straipsnio pakeitimai:
-[Nr. XI-856](../../pakeitimai/2010/XI-856.md), 2010-05-28, Žin., 2010, Nr. 70-3470 (2010-06-17)
+Aplinkos apsaugos valstybinės priežiūros pareigūnas, įtaręs, kad laivas, plaukiantis Lietuvos Respublikos teritorinėje jūroje ar išskirtinėje ekonominėje zonoje, užteršė jūrą ar kitaip pažeidė jūros aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų reikalavimus Lietuvos Respublikos išskirtinėje ekonominėje zonoje ir dėl to padaryta didelė žala jūros aplinkai ar kilo didelės žalos jūros aplinkai grėsmė, privalo nedelsdamas kreiptis į laivo kapitoną, prašydamas pateikti informaciją, susijusią su jūros aplinkos teršimu ar kitu aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų reikalavimų pažeidimu. Laivo kapitonas privalo nedelsdamas pateikti aplinkos apsaugos valstybinės priežiūros pareigūnui prašomą informaciją.
 
-39(2) straipsnis. Aplinkos apsaugos valstybinės kontrolės pareigūnų veiksmai pagrįstai įtarus, kad laivas, esantis Lietuvos Respublikos teritorinėje jūroje ar išskirtinėje ekonominėje zonoje, užteršė jūros aplinką ar kitaip pažeidė jūros aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančius įstatymus ar kitus teisės aktus Lietuvos Respublikos išskirtinėje ekonominėje zonoje ir dėl to buvo padaryta didelė žala jūros aplinkai ar kilo tokios žalos grėsmė
-Jei aplinkos apsaugos valstybinės kontrolės pareigūnas pagrįstai įtaria, kad laivas, esantis Lietuvos Respublikos teritorinėje jūroje ar išskirtinėje ekonominėje zonoje, užteršė jūrą ar kitaip pažeidė jūros aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančius įstatymus ar kitus teisės aktus Lietuvos Respublikos išskirtinėje ekonominėje zonoje ir dėl to buvo padaryta didelė žala jūros aplinkai ar kilo tokios žalos grėsmė, jis privalo nedelsdamas kreiptis į laivo kapitoną su prašymu pateikti informaciją, susijusią su jūros aplinkos teršimu ar kitu aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių įstatymų ar kitų teisės aktų pažeidimu.
+29 straipsnis. Laivų stabdymas ir tikrinimas
 
-39(3) straipsnis. Laivų stabdymas
+1. Aplinkos apsaugos valstybinės priežiūros pareigūnai, siekdami ištirti šio įstatymo 27 straipsnio 1 dalies 2 ir 3 punktuose nurodytus pažeidimus, turi teisę Vyriausybės nustatyta tvarka stabdyti ir tikrinti laivą.
 
-1. Aplinkos apsaugos valstybinės kontrolės pareigūnai, siekdami ištirti 39(1) straipsnio 2 ir 3 punktuose nurodytus pažeidimus, turi teisę Vyriausybės nustatyta tvarka stabdyti laivą.
+2. Jeigu laivas nesustoja, kai to reikalauja aplinkos apsaugos valstybinės priežiūros pareigūnai, jie apie tai informuoja Lietuvos Respublikos institucijas, įgaliotas prievarta sustabdyti laivus. Šios institucijos privalo imtis teisės aktuose numatytų veiksmų, kad nepaklusęs aplinkos apsaugos valstybinės priežiūros pareigūno reikalavimui sustoti laivas būtų sustabdytas.
 
-2. Jeigu laivas nesustoja, kai to reikalauja aplinkos apsaugos valstybinės kontrolės pareigūnai, šie pareigūnai apie tai informuoja Lietuvos Respublikos institucijas, įgaliotas prievarta sustabdyti laivus. Šios institucijos privalo imtis teisės aktuose numatytų veiksmų, kad nepaklusęs aplinkos apsaugos valstybinės kontrolės pareigūno reikalavimui sustoti laivas būtų sustabdytas.
+3. Apie laivo sustabdymą aplinkos apsaugos valstybinės priežiūros pareigūnai nedelsdami informuoja valstybės sienos apsaugą ir jos kirtimo kontrolę įgyvendinančią instituciją.
 
-3. Apie laivo sustabdymą aplinkos apsaugos valstybinės kontrolės pareigūnai nedelsdami informuoja Valstybės sienos apsaugos tarnybą prie Lietuvos Respublikos vidaus reikalų ministerijos.
+4. Aplinkos apsaugos valstybinės priežiūros pareigūnai tikrina laivus Vyriausybės nustatyta tvarka.
 
-39(4) straipsnis. Laivų tikrinimas
+30 straipsnis. Laivo sulaikymas
 
-1. Aplinkos apsaugos valstybinės kontrolės pareigūnai, siekdami ištirti šio įstatymo 39(1) straipsnyje nurodytus pažeidimus, turi teisę tikrinti laivus.
+1. Aplinkos apsaugos valstybinės priežiūros pareigūnas, surinkęs pakankamai duomenų, leidžiančių manyti, kad laivas įvykdė šio įstatymo 27 straipsnio 1 dalies 1, 2 ir 3 punktuose nurodytus pažeidimus, turi teisę priimti sprendimą sulaikyti laivą, kad galėtų išsamiai ir objektyviai šiuos pažeidimus ištirti.
 
-2. Tikrindamas laivą, aplinkos apsaugos valstybinės kontrolės pareigūnas privalo:
+2. Sprendimas sulaikyti laivą įteikiamas laivo kapitonui, Lietuvos Respublikos saugios laivybos įstatymo 4 straipsnyje nurodytai Vyriausybės įgaliotai institucijai ir, jeigu aplinkos apsaugos valstybinės priežiūros pareigūno sprendimu sulaikytas laivas privalo plaukti į uostą, – uosto kapitonui. Sprendimo sulaikyti laivą formą tvirtina aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos vadovas.
 
-1) prisistatyti laivo kapitonui ar kapitono paskirtam įgulos nariui, pateikti galias patvirtinantį dokumentą ir paaiškinti patikrinimo priežastis;
+3. Aplinkos apsaugos valstybinės priežiūros pareigūno sprendimu sulaikytas laivas privalo plaukti į sprendime nurodytą saugų uostą, laivo stovėjimo vietą suderinus su uosto kapitonu, ar saugią stovėjimo vietą. Sprendimas nukreipti sulaikytą laivą į uostą derinamas su Saugios laivybos įstatymo 4 straipsnyje nurodyta Vyriausybės įgaliota institucija, taip pat sprendime turi būti nurodytas laivo agentas, atstovaujantis laivo savininkui ar valdytojui. Jei laivo kapitonas atsisako vykdyti aplinkos apsaugos valstybinės priežiūros pareigūno sprendimą, aplinkos apsaugos valstybinės priežiūros pareigūnas apie tai informuoja Lietuvos Respublikos institucijas, įgaliotas prievarta atplukdyti laivus į uostą, ir prašo imtis veiksmų, kad nepaklusęs aplinkos apsaugos valstybinės priežiūros pareigūno reikalavimui laivas būtų sulaikytas. Apie sulaikyto laivo vykimą ar priverstinį laivo plukdymą į uostą ar saugią stovėjimo vietą aplinkos apsaugos valstybinės priežiūros pareigūnas nedelsdamas informuoja valstybės sienos apsaugą ir jos kirtimo kontrolę įgyvendinančią instituciją.
 
-2) išaiškinti laivo kapitonui ar jo paskirtam įgulos nariui jo teisę dalyvauti patikrinime, pateikti su patikrinimu susijusius prašymus ir pasiūlymus;
+4. Jeigu sulaikytas laivas įplaukia į uostą, uosto kapitonas neleidžia šiam laivui išplaukti iš uosto, kai priimtas aplinkos apsaugos valstybinės priežiūros pareigūno sprendimas sulaikyti laivą.
 
-3) nustatęs pažeidimą, nurodyti laivo kapitonui ar jo paskirtam įgulos nariui pažeidimo esmę ir pareigą nutraukti pažeidimą;
+5. Asmuo, nesutikdamas su sprendimu sulaikyti laivą, turi teisę teikti skundą pirmosios instancijos administraciniam teismui Lietuvos Respublikos administracinių bylų teisenos įstatyme nustatyta tvarka. Teismas skundą dėl sprendimo sulaikyti laivą išnagrinėja per 5 dienas nuo skundo priėmimo dienos.
 
-4) atlikęs patikrinimą, surašyti Vyriausybės ar jos įgaliotos institucijos nustatytos formos patikrinimo aktą. Jis surašomas dviem egzemplioriais. Patikrinimo akte turi būti nurodomas patikrinimą atlikusio aplinkos apsaugos valstybinės kontrolės pareigūno vardas, pavardė ir pareigos, tarnybos vieta, patikrinimo data, patikrinimo priežastys, patikrinimo metu nustatyti pažeidimai. Patikrinimo aktą pasirašo patikrinimą atlikęs aplinkos apsaugos valstybinės kontrolės pareigūnas ir laivo kapitonas ar jo paskirtas įgulos narys (jei laivo kapitonas ar jo paskirtas įgulos narys pasirašyti atsisako, apie tai pažymima patikrinimo akte). Patikrinimą atlikęs aplinkos apsaugos valstybinės kontrolės pareigūnas vieną patikrinimo akto egzempliorių perduoda laivo kapitonui ar jo paskirtam įgulos nariui, kitą ne vėliau kaip per 3 darbo dienas užregistruoja patikrinimų žurnale. Tokiais atvejais, kai laivo kapitonas ar jo paskirtas įgulos narys patikrinime nedalyvauja dėl to, kad negalima jų rasti, arba vengia dalyvauti patikrinime, turi dalyvauti liudytojas ir apie tai įrašoma patikrinimo akte;
+6. Sprendimo sulaikyti laivą apskundimas nesustabdo sprendimo vykdymo.
 
-5) tikrinamo laivo kapitono ar jo paskirto įgulos nario prašymus, skundus aplinkos apsaugos valstybinės kontrolės pareigūnas privalo įrašyti patikrinimo akte.
+7. Jeigu buvo sukelta didelė žala aplinkai ar didelės žalos aplinkai grėsmė, uosto kapitonas neleidžia sulaikytam laivui išplaukti iš uosto, kol sulaikyto laivo kapitonas ar savininkas ar valdytojas pateikia prievolių įvykdymo užtikrinimo Lietuvos Respublikos įstatymų nustatytais būdais sprendimą sulaikyti laivą priėmusiam aplinkos apsaugos valstybinės priežiūros pareigūnui arba administracinio nusižengimo bylą nagrinėjančiam teismui, ikiteisminį tyrimą atliekančiam prokurorui ar baudžiamąją bylą nagrinėjančiam teismui, kuriems perduota bylos medžiaga, kad bus atlygintos žalos aplinkai ir (ar) žalos aplinkai grėsmės suvaldymo išlaidos, ir (ar) aplinkos būklės atkūrimo išlaidos laivui išplaukus.
 
-39(5) straipsnis. Laivo sulaikymas
+8. Apie priimtą sprendimą sulaikyti laivą, taip pat apie šio sprendimo pripažinimą netekusiu galios ar pasibaigusį sprendimo galiojimą aplinkos apsaugos valstybinę priežiūrą atliekanti institucija nedelsdama raštu informuoja, aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos vadovo nustatyta tvarka pateikdama sprendimo kopiją (nuorašą), valstybės, su kurios vėliava laivas plaukia, kompetentingas institucijas, saugią laivybą ir taršos iš laivų prevenciją užtikrinančią instituciją, valstybės sienos apsaugą ir jos kirtimo kontrolę įgyvendinančią instituciją ir, jeigu aplinkos apsaugos valstybinės priežiūros pareigūno sprendimu sulaikytas laivas privalo plaukti į uostą, – uosto kapitoną.
 
-1. Aplinkos apsaugos valstybinės kontrolės pareigūnas, surinkęs pakankamai duomenų, leidžiančių manyti, kad laivas įvykdė šio įstatymo 39(1) straipsnio 1, 2 ir 3 punktuose nurodytus pažeidimus, turi teisę sulaikyti laivą, kad galėtų išsamiai ir objektyviai šiuos pažeidimus ištirti.
+9. Jeigu laivas sulaikomas nepagrįstai, laivo savininko ar valdytojo patirti nuostoliai dėl laivo sulaikymo atlyginami Civiliniame kodekse ir kituose teisės aktuose, reglamentuojančiuose nuostolių atlyginimą, nustatyta tvarka.
 
-2. Laivą aplinkos apsaugos valstybinės kontrolės pareigūnas sulaiko priimdamas Vyriausybės įgaliotos institucijos nustatytos formos sprendimą sulaikyti laivą.
+31 straipsnis. Sprendimo sulaikyti laivą panaikinimas ir galiojimas
 
-3. Sprendimas sulaikyti laivą surašomas trim egzemplioriais. Pirmasis egzempliorius lieka šį sprendimą priėmusiam aplinkos apsaugos valstybinės kontrolės pareigūnui, antrasis įteikiamas laivo kapitonui, trečiasis – jūrų uosto kapitonui.
+1. Aplinkos apsaugos valstybinės priežiūros pareigūnas priima nutarimą pripažinti netekusiu galios sprendimą sulaikyti laivą, jeigu yra bent viena iš šių sąlygų:
 
-4. Aplinkos apsaugos valstybinės kontrolės pareigūnui priėmus sprendimą sulaikyti laivą, laivas privalo plaukti į uostą. Jei laivas atsisako plaukti į uostą, aplinkos apsaugos valstybinės kontrolės pareigūnas apie tai informuoja Lietuvos Respublikos institucijas, įgaliotas prievarta atplukdyti laivus į uostą. Šios institucijos privalo imtis teisės aktuose nustatytų veiksmų, kad nepaklusęs aplinkos apsaugos valstybinės kontrolės pareigūno reikalavimui plaukti į uostą laivas būtų nuplukdytas į uostą. Apie sustabdyto laivo vykimą ar priverstinį laivo plukdymą į uostą aplinkos apsaugos valstybinės kontrolės pareigūnas nedelsdamas informuoja Valstybės sienos apsaugos tarnybą prie Lietuvos Respublikos vidaus reikalų ministerijos.
+1) nepasitvirtina šio įstatymo 27 straipsnyje nurodyti įtarimai;
 
-5. Sprendimą sulaikyti laivą vykdo jūrų uosto kapitonas.
+2) atlyginama žala, padaryta aplinkai teršiant jūros aplinką ar pažeidžiant kitus jūros aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų reikalavimus, ir (arba) įvykdomos visos skirtos nuobaudos, ekonominės sankcijos ar bausmės, jei tarptautinės sutartys nenustato kitaip;
 
-6. Sprendimas sulaikyti laivą per dešimt dienų nuo jo priėmimo dienos gali būti skundžiamas apygardos administraciniam teismui, kai sprendimas sulaikyti laivą priimtas užtikrinant bylos dėl ekonominės sankcijos skyrimo teiseną, arba rajono (miesto) apylinkės teismui, kai sprendimas sulaikyti laivą priimtas užtikrinant administracinio nusižengimo bylos teiseną. Teismas skundą dėl sprendimo sulaikyti laivą išnagrinėja per penkias dienas nuo skundo priėmimo dienos. Teismo sprendimas dėl skundo dėl sprendimo sulaikyti laivą yra neskundžiamas.
-Straipsnio dalies pakeitimai:
-[Nr. XII-2298](../../pakeitimai/2016/XII-2298.md), 2016-04-14, paskelbta TAR 2016-04-26, i. k. 2016-10402
+3) pateikiamas prievolių įvykdymo užtikrinimas Lietuvos Respublikos įstatymų nustatytais būdais, kad sankcijos už jūros aplinkos teršimą iš laivo ar kitą jūros aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų pažeidimą bus įvykdytos, bus atlygintos žalos aplinkai ir (ar) žalos aplinkai grėsmės suvaldymo ir (ar) aplinkos būklės atkūrimo išlaidos.
 
-7. Sprendimo sulaikyti laivą apskundimas nesustabdo jo vykdymo.
+2. Nutarimo pripažinti netekusiu galios sprendimą sulaikyti laivą formą tvirtina aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos vadovas.
 
-8. Laivo savininkas (valdytojas) apmoka sulaikyto laivo stovėjimo uoste išlaidas, išskyrus atvejus, kai nepasitvirtinus 391 straipsnyje nurodytiems įtarimams nusprendžiama nutraukti laivo sulaikymą ar pasibaigia laivo sulaikymo galiojimo terminas. Sulaikytam laivui neleidžiama išplaukti iš uosto tol, kol neapmokėtos sulaikyto laivo stovėjimo uoste išlaidos ar sulaikyto laivo kapitonas arba savininkas, arba valdytojas nepateikia garantijų priėmusiam sprendimą sulaikyti laivą aplinkos apsaugos valstybinės kontrolės pareigūnui arba administracinio nusižengimo bylą nagrinėjančiam teismui, ikiteisminį tyrimą atliekančiam prokurorui ar baudžiamąją bylą nagrinėjančiam teismui, kuriems yra perduota bylos medžiaga, kad šios išlaidos bus apmokėtos po laivo išplaukimo.
-Straipsnio dalies pakeitimai:
-[Nr. XII-2638](../../pakeitimai/2016/XII-2374.md), 2016-09-27, paskelbta TAR 2016-10-05, i. k. 2016-24614
+3. Kai aplinkos apsaugos valstybinės priežiūros pareigūnas perduoda bylos medžiagą ikiteisminio tyrimo institucijai, sprendimas sulaikyti laivą galioja iki nutarimo pradėti ar atsisakyti pradėti ikiteisminį tyrimą įsiteisėjimo dienos.
 
-9. Apie priimtą sprendimą sulaikyti laivą aplinkos apsaugos valstybinės kontrolės pareigūnas nedelsdamas informuoja valstybės, su kurios vėliava laivas plaukia, kompetentingas institucijas, Lietuvos transporto saugos administraciją, Valstybės sienos apsaugos tarnybą prie Lietuvos Respublikos vidaus reikalų ministerijos.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-755](../../pakeitimai/2017/XIII-755.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18806
+4. Šio straipsnio 1 ir 3 dalyse minimų procesinių dokumentų kopijos (nuorašai) nedelsiant išsiunčiamos (-i) sulaikyto laivo kapitonui, valstybės, su kurios vėliava plaukia laivas, kompetentingoms institucijoms, saugią laivybą ir taršos iš laivų prevenciją užtikrinančiai institucijai, valstybės sienos apsaugą ir jos kirtimo kontrolę įgyvendinančiai institucijai ir uosto kapitonui. Jei sprendimas sulaikyti laivą pripažįstamas netekusiu galios pagal šio straipsnio 1 dalyje numatytas sąlygas, aplinkos apsaugos valstybinę priežiūrą atliekanti institucija apie laivo sulaikymo termino pabaigą nedelsdama informuoja šio įstatymo 30 straipsnio 8 dalyje nurodytas institucijas ir laivo kapitoną.
 
-39(6) straipsnis. Sprendimo sulaikyti laivą panaikinimas ir galiojimas
+32 straipsnis. Aplinkos apsaugos valstybinės priežiūros pareigūnų veiksmai įtarus, kad laivai teršia jūros aplinką arba kitaip pažeidžia jūros aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančius teisės aktus, jei tyrimo dėl tokios veikos negalima pradėti
 
-1. Aplinkos apsaugos valstybinės kontrolės pareigūnas priima Vyriausybės įgaliotos institucijos nustatytos formos nutarimą panaikinti sprendimą sulaikyti laivą, jeigu:
+Jei aplinkos apsaugos valstybinės priežiūros pareigūnas įtaria, kad su užsienio valstybės vėliava plaukiantis laivas užteršė jūros aplinką arba kitaip pažeidė jūros aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančius teisės aktus, o dėl šios veikos tyrimo iniciatyvos teisės nesuteikia šio įstatymo 27 straipsnis, aplinkos apsaugos valstybinę priežiūrą atliekanti institucija informaciją apie jūros aplinkos teršimą arba kitą jūros aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų pažeidimą aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos vadovo nustatyta tvarka raštu pateikia artimiausio uosto, į kurį ketina įplaukti ar yra įplaukęs tokią veiką įvykdęs laivas, valstybės kompetentingoms institucijoms arba valstybės, su kurios vėliava plaukia laivas, kompetentingoms institucijoms ir paprašo atlikti šios veikos tyrimą.
 
-1) nepasitvirtino 39(1) straipsnyje nurodyti įtarimai; arba
+33 straipsnis. Tarptautinis bendradarbiavimas
 
-2) atlyginta žala, padaryta aplinkai teršiant jūros aplinką ar pažeidžiant kitus aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių įstatymų ar kitų teisės aktų reikalavimus ir (arba) įvykdžius visas skirtas nuobaudas, ekonomines sankcijas ar bausmes, jei tarptautinės sutartys nenustato kitaip; arba
-Straipsnio punkto pakeitimai:
-[Nr. XII-2298](../../pakeitimai/2016/XII-2298.md), 2016-04-14, paskelbta TAR 2016-04-26, i. k. 2016-10402
-
-3) pateiktos garantijos, kad sankcijos už jūros aplinkos teršimą iš laivo ar kitą aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių įstatymų ar kitų teisės aktų pažeidimą bus įvykdytos.
-
-2. Kai aplinkos apsaugos valstybinės kontrolės pareigūnas, priėmęs sprendimą sulaikyti laivą, perduoda bylos medžiagą teismui, nagrinėjančiam administracinio nusižengimo bylą, teismas patikrina laivo sulaikymo pagrįstumą ir, jei reikia, priima nutartį dėl laivo sulaikymo nutraukimo.
-Straipsnio dalies pakeitimai:
-[Nr. XII-2638](../../pakeitimai/2016/XII-2374.md), 2016-09-27, paskelbta TAR 2016-10-05, i. k. 2016-24614
-
-3. Kai aplinkos apsaugos valstybinės kontrolės pareigūnas perduoda bylos medžiagą ikiteisminio tyrimo institucijai, sprendimas sulaikyti laivą galioja 5 kalendorines dienas nuo bylos medžiagos perdavimo ikiteisminio tyrimo institucijai dienos, išskyrus atvejus, kai prokuroras priima nutarimą nutraukti laivo sulaikymą ar Lietuvos Respublikos baudžiamojo proceso kodekso nustatyta tvarka priima nutarimą dėl laikino nuosavybės teisės apribojimo. Šiuo atveju sprendimas sulaikyti laivą galioja iki nutarimo nutraukti laivo sulaikymą priėmimo ar nutarimo dėl laikino nuosavybės teisės apribojimo priėmimo.
-
-4. Priimto aplinkos apsaugos valstybinės kontrolės pareigūno nutarimo panaikinti sprendimą sulaikyti laivą administracinio nusižengimo bylą nagrinėjančio teismo nutarties, prokuroro nutarimo nutraukti laivo sulaikymą ar nutarimo dėl laikino nuosavybės teisės apribojimo paskyrimo, ikiteisminio tyrimo teisėjo nutarties dėl laikino nuosavybės teisės apribojimo panaikinimo ar termino pratęsimo, baudžiamąją bylą nagrinėjančio teismo nutarties dėl laikino nuosavybės teisės apribojimo paskyrimo, termino pratęsimo ar panaikinimo kopijos nedelsiant išsiunčiamos sulaikyto laivo kapitonui, valstybės, su kurios vėliava plaukia laivas, kompetentingoms institucijoms, Lietuvos transporto saugos administracijai, Valstybės sienos apsaugos tarnybai prie Lietuvos Respublikos vidaus reikalų ministerijos ir jūrų uosto kapitonui.
-Straipsnio dalies pakeitimai:
-[Nr. XII-2638](../../pakeitimai/2016/XII-2374.md), 2016-09-27, paskelbta TAR 2016-10-05, i. k. 2016-24614
-[Nr. XIII-755](../../pakeitimai/2017/XIII-755.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18806
-
-5. Jei nutarimas sulaikyti laivą nustoja galioti šio straipsnio 3 dalies numatytais pagrindais, prokuroras apie laivo sulaikymo galiojimo termino pabaigą nedelsdamas informuoja šio straipsnio 4 dalyje nurodytas institucijas ir laivo kapitoną.
-
-39(7) straipsnis. Aplinkos apsaugos valstybinės kontrolės pareigūnų veiksmai įtarus, kad laivai teršia jūros aplinką arba kitaip pažeidžia jūros aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančius įstatymus ar kitus teisės aktus, jei tyrimo dėl tokios veikos negalima pradėti šio įstatymo 39(1) straipsnyje numatytais pagrindais
-Jei aplinkos apsaugos valstybinės kontrolės pareigūnas įtaria su užsienio valstybės vėliava plaukiojantį laivą, kad jis užteršė jūros aplinką arba kitaip pažeidė jūros aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančius įstatymus ar kitus teisės aktus, o dėl tokios veikos tyrimo iniciatyvos teisės nesuteikia šio įstatymo 39(1) straipsnis, aplinkos apsaugos valstybinės kontrolės pareigūnas turimą informaciją apie jūros aplinkos teršimą arba kitą jūros aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių įstatymų ar kitų teisės aktų pažeidimą pateikia artimiausio uosto, į kurį ketina įplaukti ar įplaukė tokią veiką įvykdęs laivas, valstybei ir paprašo atlikti šios veikos tyrimą.
-
-398 straipsnis. Tarptautinis bendradarbiavimas
-
-Aplinkos apsaugos valstybinę kontrolę vykdanti institucija ir aplinkos apsaugos valstybinės kontrolės pareigūnai privalo užsienio valstybių kompetentingoms institucijoms teikti turimą informaciją, susijusią su jūros aplinkos teršimu arba kitu jūros aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių įstatymų ar kitų teisės aktų pažeidimu, taip pat atlikti kitus veiksmus, kurie padeda ar gali padėti nustatyti jūros aplinką teršiančius arba kitaip jūros aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančius įstatymus ar kitus teisės aktus pažeidžiančius laivus ir (ar) su tokia veika susijusias aplinkybes.
-
-Straipsnio pakeitimai:
-[Nr. XIII-3195](../../pakeitimai/2020/XIII-3195.md), 2020-06-26, paskelbta TAR 2020-07-09, i. k. 2020-15388
+Aplinkos apsaugos valstybinę priežiūrą atliekanti institucija ir aplinkos apsaugos valstybinės priežiūros pareigūnai privalo užsienio valstybių kompetentingoms institucijoms teikti turimą informaciją apie jūros aplinkos teršimą arba kitą jūros aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų pažeidimą, taip pat atlikti kitus veiksmus, kuriais nustatomi ar gali būti nustatomi jūros aplinką teršiantys arba kitaip jūros aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančius teisės aktus pažeidžiantys laivai ir (ar) su tokia veika susijusios aplinkybės.
 
 V SKYRIUS
-ŠAUNAMŲJŲ GINKLŲ, FIZINĖS IR PSICHINĖS PRIEVARTOS PANAUDOJIMAS
+PSICHINĖS, FIZINĖS PRIEVARTOS IR ŠAUNAMŲJŲ GINKLŲ NAUDOJIMAS
 
-Pakeistas skyriaus pavadinimas:
-[Nr. XII-2374](../../pakeitimai/2016/XII-2374.md), 2016-05-19, paskelbta TAR 2016-05-27, i. k. 2016-14182
+34 straipsnis. Prievartos naudojimo sąlygos
 
-40 straipsnis. Aplinkos apsaugos valstybinės kontrolės pareigūnai, turintys teisę panaudoti fizinę prievartą
+1. Aplinkos apsaugos valstybinės priežiūros pareigūnas šio įstatymo ir kitų teisės aktų, reglamentuojančių psichinės ir (ar) fizinės prievartos naudojimą, nustatytais atvejais ir tvarka gali naudoti psichinę ir (ar) fizinę prievartą.
 
-Aplinkos apsaugos valstybinės kontrolės pareigūnai, pagal pareigas vykdantys miškų ir jų išteklių, gyvosios gamtos (įskaitant žuvis) apsaugos ir naudojimo teisėtumo valstybinę kontrolę, atlikdami tarnybines pareigas, šio ir kitų įstatymų nustatytais atvejais ir tvarka turi teisę panaudoti psichinę ir fizinę prievartą bei šaunamuosius ginklus.
+2. Aplinkos apsaugos valstybinės priežiūros pareigūnas turi teisę naudoti prievartą tik tarnybinio būtinumo atvejais ir tik tiek, kiek to reikia tarnybinėms pareigoms vykdyti. Aplinkos apsaugos valstybinės priežiūros pareigūnas naudoti prievartą privalo adekvačiai esamoms aplinkybėms ir proporcingai esamam pavojui, atsižvelgdamas į konkrečią situaciją, teisės pažeidimo pobūdį, intensyvumą, individualias pažeidėjo savybes ir (ar) pavojų keliančio objekto savybes. Fizinė prievarta naudojama tik tada, kai psichinė prievarta yra neveiksminga arba neįmanoma arba kai bet koks delsimas kelia pavojų aplinkos apsaugos valstybinės priežiūros pareigūno ar kito asmens gyvybei, sveikatai ar turtui arba aviacijos saugumui, Lietuvos Respublikos valstybės sienos apsaugai, nacionaliniam saugumui užtikrinti svarbioms įmonėms, nacionaliniam saugumui užtikrinti svarbiems įrenginiams ir turtui ar kitiems aplinkos apsaugos valstybinės priežiūros pareigūno saugomiems objektams.
 
-Straipsnio pakeitimai:
-[Nr. XII-2374](../../pakeitimai/2016/XII-2374.md), 2016-05-19, paskelbta TAR 2016-05-27, i. k. 2016-14182
+3. Psichinę prievartą aplinkos apsaugos valstybinės priežiūros pareigūnas turi teisę naudoti šio straipsnio 4 ir 5 dalyse arba šio įstatymo 35 straipsnio 2 dalyje nurodytais atvejais.
 
-41 straipsnis. Prievartos naudojimo sąlygos
+4. Fizinę prievartą aplinkos apsaugos valstybinės priežiūros pareigūnas turi teisę naudoti:
 
-1. Aplinkos apsaugos valstybinės kontrolės pareigūnas turi teisę panaudoti prievartą tik tarnybinio būtinumo atvejais ir tik tiek, kiek to reikia tarnybinėms pareigoms įvykdyti. Aplinkos apsaugos valstybinės kontrolės pareigūnas naudoti prievartą privalo adekvačiai esamoms aplinkybėms ir proporcingai esamam pavojui, atsižvelgdamas į konkrečią situaciją, teisės pažeidimo pobūdį, intensyvumą, individualias pažeidėjo savybes ir (ar) pavojų keliančio objekto savybes. Fizinė prievarta naudojama tik tada, kai psichinė prievarta buvo neveiksminga arba neįmanoma arba kai bet koks delsimas kelia pavojų aplinkos apsaugos valstybinės kontrolės pareigūno ar kito asmens gyvybei, sveikatai ar turtui arba aviacijos saugumui, Lietuvos Respublikos valstybės sienos apsaugai, nacionaliniam saugumui užtikrinti svarbioms įmonėms, nacionaliniam saugumui užtikrinti svarbiems įrenginiams ir turtui ar kitiems aplinkos apsaugos valstybinės kontrolės pareigūno saugomiems objektams.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-3137](../../pakeitimai/2024/XIV-3137.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20375
+1) saugodamasis ar siekdamas apsaugoti kitus asmenis nuo gresiančio pavojaus gyvybei arba sveikatai ar turtui;
 
-2. Psichinė prievarta šiame Įstatyme suprantama kaip įspėjimas apie ketinimą naudoti fizinę prievartą ar šaunamąjį ginklą.
+2) kai asmuo vengia vykdyti aplinkos apsaugos valstybinės priežiūros pareigūnų reido ar atliekant asmens veiklos patikrinimą duodamus teisėtus ir pagrįstus reikalavimus ar nurodymus, siekdamas asmenį priversti paklusti, taip pat sulaikydamas asmenį, jeigu jis priešinasi;
 
-3. Fizinė prievarta šiame Įstatyme suprantama kaip fizinės jėgos ir (ar) specialiųjų priemonių panaudojimas.
+3) atremdamas kėsinimąsi į šaunamąjį ginklą, specialiąsias priemones, ryšio priemones ir mėgindamas šias priemones susigrąžinti;
 
-4. Psichinę prievartą aplinkos apsaugos valstybinės kontrolės pareigūnas turi teisę panaudoti šio straipsnio 5 ir 6 dalyse arba šio Įstatymo 43 straipsnio 2 dalyje nurodytais atvejais.
+4) patekdamas į teritorijas ir jose esančius objektus, apžiūrėdamas transporto priemones esant šio įstatymo 19 straipsnio 2 dalyje išvardytoms sąlygoms;
 
-5. Fizinę prievartą aplinkos apsaugos valstybinės kontrolės pareigūnas turi teisę panaudoti šiais atvejais:
+5) tarnybinio būtinumo atvejais stabdydamas transporto priemonę, laivą, orlaivį, autonomiškai arba nuotoliniu būdu valdomą objektą, judantį oru, žemės, vandens paviršiumi arba po vandeniu;
 
-1) saugodamasis ar siekdamas apsaugoti kitus asmenis nuo gresiančio pavojaus gyvybei, sveikatai ar turtui;
-Straipsnio punkto pakeitimai:
-[Nr. XIV-3137](../../pakeitimai/2024/XIV-3137.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20375
+6) kai būtina pašalinti orlaivio, autonomiškai arba nuotoliniu būdu valdomo objekto, judančio oru, žemės, vandens paviršiumi arba po vandeniu, keliamą pavojų aviacijos saugumui, Lietuvos Respublikos valstybės sienos apsaugai, nacionaliniam saugumui užtikrinti svarbioms įmonėms, nacionaliniam saugumui užtikrinti svarbiems įrenginiams ir turtui ar kitiems jo saugomiems objektams.
 
-2) kai asmenys vengia vykdyti pareigūnų reikalavimus ar nurodymus (siekdamas priversti asmenis paklusti), taip pat sulaikydamas asmenis (jeigu jie priešinasi);
+5. Aplinkos apsaugos valstybinės priežiūros pareigūnas turi teisę naudoti antrankius ir surišimo priemones:
 
-3) atremdamas kėsinimąsi į šaunamąjį ginklą, specialiąsias priemones, ryšio priemones ir siekdamas šiuos objektus susigrąžinti;
+1) agresyviems ar linkusiems žalotis asmenims;
 
-4) atremdamas statinių (įskaitant patalpas), transporto priemonių ar kito turto, teritorijų užpuolimą arba šiuos užimtus objektus išlaisvindamas;
+2) pristatydamas į policijos įstaigą, kitą instituciją ar įstaigą administracinius nusižengimus ar nusikalstamas veikas padariusius (galimai padariusius) asmenis, atlikdamas šių asmenų apžiūrą.
 
-5) patekdamas į teritorijas, patalpas ar transporto priemones per kratą ar poėmį arba kai, turimais duomenimis, jose gali slėptis asmenys, galimai padarę administracinius nusižengimus ar nusikalstamas veikas;
+6. Draudžiama naudoti fizinę prievartą, specialiąsias priemones, išskyrus antrankius, asmenų sulaikymo, surišimo ar tramdymo priemones ar įrankius:
 
-6) stabdydamas transporto priemonę, laivą, orlaivį, autonomiškai arba nuotoliniu būdu valdomą objektą, judantį oru, žemės, vandens paviršiumi arba po vandeniu, (tarnybinio būtinumo atvejais);
-Straipsnio punkto pakeitimai:
-[Nr. XIV-3137](../../pakeitimai/2024/XIV-3137.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20375
+1) asmenims, jeigu akivaizdu arba aplinkos apsaugos valstybinės priežiūros pareigūnas žino, kad jie yra asmenys su negalia;
 
-7) užkirsdamas kelią administraciniams nusižengimams ar nusikalstamoms veikoms;
+2) asmenims, jeigu aplinkos apsaugos valstybinės priežiūros pareigūnams žinoma, kad šie asmenys turi neliečiamybės teisę;
 
-8) kai būtina pašalinti orlaivio, autonomiškai arba nuotoliniu būdu valdomo objekto, judančio oru, žemės, vandens paviršiumi arba po vandeniu, keliamą pavojų aviacijos saugumui, Lietuvos Respublikos valstybės sienos apsaugai, nacionaliniam saugumui užtikrinti svarbioms įmonėms, nacionaliniam saugumui užtikrinti svarbiems įrenginiams ir turtui ar kitiems jo saugomiems objektams.
-Papildyta straipsnio punktu:
-[Nr. XIV-3137](../../pakeitimai/2024/XIV-3137.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20375
+3) moterims, jeigu akivaizdu arba aplinkos apsaugos valstybinės priežiūros pareigūnas žino, kad jos yra nėščios;
 
-6. Aplinkos apsaugos valstybinės kontrolės pareigūnas turi teisę naudoti antrankius ir surišimo priemones:
+4) nepilnamečiams asmenims, jeigu jų išvaizda atitinka amžių.
 
-1) prieš agresyvius ar linkusius žalotis asmenis;
+7. Aplinkos apsaugos valstybinės priežiūros pareigūnas, jei jis su savimi neturi specialiųjų priemonių ar šaunamojo ginklo, gali panaudoti bet kokias pagalbines priemones, būtinas kėsinimuisi į jo ar kito asmens gyvybę arba sveikatą atremti, pavojaus aplinkos apsaugos valstybinės priežiūros pareigūno ar kito asmens gyvybei arba sveikatai šaltiniui likviduoti.
 
-2) konvojuodamas arba pristatydamas į policijos įstaigą, kitą instituciją ar įstaigą administracinius nusižengimus ar nusikalstamas veikas padariusius (galimai padariusius) asmenis, atlikdamas šių asmenų apžiūrą.
+8. Aplinkos apsaugos valstybinės priežiūros pareigūnas, panaudojęs psichinę ar fizinę prievartą ir taip sukėlęs pavojų asmens gyvybei arba sveikatai, turi suteikti asmeniui reikalingą neatidėliotiną medicinos ar kitą būtinąją pagalbą, pranešti skubiosios pagalbos tarnybų telefonu 112, imtis kitų priemonių pavojingiems savo veiksmų padariniams pašalinti. Apie aplinkos apsaugos valstybinės priežiūros pareigūno panaudotą fizinę ar psichinę prievartą nedelsiant pranešama tiesioginiam vadovui.
 
-7. Aplinkos apsaugos valstybinės kontrolės pareigūnas turi teisę transporto priemone stabdyti kitą transporto priemonę šią blokuodamas. Kai stabdoma transporto priemonė ar joje esantys asmenys savo veiksmais kelia neišvengiamą pavojų aplinkos apsaugos valstybinės kontrolės pareigūno ar kito asmens gyvybei ar sveikatai, aplinkos apsaugos valstybinės kontrolės pareigūnas turi teisę kita transporto priemone ar tam skirta specialiąja priemone taranuoti stabdomą transporto priemonę. Jeigu aplinkos apsaugos valstybinės kontrolės pareigūnas, vairuodamas transporto priemonę, blokuoja arba taranuoja kitą transporto priemonę ir dėl to kyla pavojus asmenų gyvybei ar sveikatai, po šių veiksmų jis nedelsdamas turi imtis priemonių šių veiksmų padariniams pašalinti.
+9. Specialiųjų priemonių specifikaciją ir jų naudojimo tvarką nustato Vyriausybė.
 
-8. Aplinkos apsaugos valstybinės kontrolės pareigūnas turi teisę kaip specialiąją priemonę panaudoti šaunamąjį ginklą, iššaudamas į specialiųjų priemonių specifikaciją įtrauktus užtaisus, kurių keliamas poveikis sukurtas nesukelti tiesioginio pavojaus nei asmens, prieš kurį naudojamas šaunamasis ginklas, nei kitų asmenų gyvybei.
+35 straipsnis. Šaunamojo ginklo naudojimas
 
-9. Kai nėra neišvengiamo pavojaus aplinkos apsaugos valstybinės kontrolės pareigūnų ar kitų asmenų gyvybei ar sveikatai, specialiąsias priemones (išskyrus antrankius, asmenų sulaikymo, surišimo ar tramdymo priemones ar įrankius) naudoti draudžiama:
+1. Aplinkos apsaugos valstybinės priežiūros pareigūnas, vykdydamas aplinkos apsaugos valstybinę priežiūrą gyvosios gamtos apsaugos ir naudojimo srityje, gali naudoti šaunamąjį ginklą šio įstatymo nustatytais atvejais ir tvarka. Šaunamasis ginklas gali būti naudojamas tik išimtiniais atvejais, kai tai neišvengiamai būtina ir kai psichinė ar fizinė prievarta yra neveiksminga arba kyla neišvengiamas pavojus asmens gyvybei arba sveikatai, arba aviacijos saugumui, Lietuvos Respublikos valstybės sienos apsaugai, nacionaliniam saugumui užtikrinti svarbioms įmonėms, nacionaliniam saugumui užtikrinti svarbiems įrenginiams ir turtui, kitiems aplinkos apsaugos valstybinės priežiūros pareigūno saugomiems objektams, arba nusikalstamoms veikoms užkardyti.
 
-1) prieš asmenis, jeigu akivaizdu arba aplinkos apsaugos valstybinės kontrolės pareigūnui žinoma, kad jie neįgalūs;
+2. Aplinkos apsaugos valstybinės priežiūros pareigūnas turi teisę naudoti šaunamąjį ginklą prieš asmenis:
 
-2) prieš asmenis, jeigu aplinkos apsaugos valstybinės kontrolės pareigūnui yra žinoma, kad jie turi neliečiamybės teisę;
+1) gindamasis ar gindamas kitą asmenį nuo pradėto ar tiesiogiai gresiančio pavojingo gyvybei arba sveikatai nusikalstamo kėsinimosi;
 
-3) prieš moteris, jeigu akivaizdu arba aplinkos apsaugos valstybinės kontrolės pareigūnui žinoma, kad jos nėščios;
+2) sulaikydamas nusikalstamą veiką galimai padariusį asmenį, jeigu kyla neišvengiamas pavojus aplinkos apsaugos valstybinės priežiūros pareigūno ar kito asmens gyvybei arba sveikatai;
 
-4) prieš nepilnamečius asmenis, jeigu aplinkos apsaugos valstybinės kontrolės pareigūnui žinomas jų amžius arba jų išvaizda atitinka amžių.
-Straipsnio punkto pakeitimai:
-[Nr. XIV-3137](../../pakeitimai/2024/XIV-3137.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20375
+3) sulaikydamas transporto priemonę vairuojantį asmenį, kuris savo veiksmais kelia neišvengiamą pavojų aplinkos apsaugos valstybinės priežiūros pareigūno ar kito asmens gyvybei arba sveikatai.
 
-10. Aplinkos apsaugos valstybinės kontrolės pareigūnas, panaudojęs psichinę ar fizinę prievartą ir taip sukėlęs pavojų asmens gyvybei ar sveikatai, turi suteikti asmeniui reikalingą neatidėliotiną medicinos ar kitą būtinąją pagalbą ir imtis kitų reikalingų priemonių pavojingiems savo veiksmų padariniams pašalinti. Apie aplinkos apsaugos valstybinės kontrolės pareigūno panaudotą fizinę ar psichinę prievartą, jeigu tai lėmė asmens mirtį arba gyvybei pavojingą sveikatos sutrikdymą, nedelsiant pranešama prokurorui.
+3. Aplinkos apsaugos valstybinės priežiūros pareigūnas, nekeldamas tiesioginio pavojaus asmens gyvybei, turi teisę panaudoti šaunamąjį ginklą prieš gyvūną, laivą, orlaivį arba transporto priemonę, jeigu kyla neišvengiamas pavojus aplinkos apsaugos valstybinės priežiūros pareigūno arba kitų asmenų gyvybei arba sveikatai. Aplinkos apsaugos valstybinės priežiūros pareigūnas, nekeldamas tiesioginio pavojaus asmens gyvybei, taip pat turi teisę panaudoti šaunamąjį ginklą prieš orlaivį, autonomiškai arba nuotoliniu būdu valdomą objektą, judantį oru, žemės, vandens paviršiumi arba po vandeniu, šiais atvejais:
 
-11. Aplinkos apsaugos valstybinės kontrolės pareigūnai turi būti specialiai parengti ir reguliariai tikrinami, ar jie geba veikti situacijomis, susijusiomis su psichinės ar fizinės prievartos panaudojimu. Aplinkos apsaugos valstybinės kontrolės pareigūnų parengimo ir tikrinimo tvarką nustato Vyriausybė.
-
-12. Specialiųjų priemonių specifikaciją ir jų panaudojimo tvarką nustato Vyriausybė.
-
-Straipsnio pakeitimai:
-[Nr. XII-884](../../pakeitimai/2014/XII-884.md), 2014-05-15, paskelbta TAR 2014-06-02, i. k. 2014-06008
-Straipsnio pakeitimai:
-[Nr. XII-2374](../../pakeitimai/2016/XII-2374.md), 2016-05-19, paskelbta TAR 2016-05-27, i. k. 2016-14182
-
-42 straipsnis. Neteko galios nuo 2017-01-01
-Straipsnio naikinimas:
-[Nr. XII-2374](../../pakeitimai/2016/XII-2374.md), 2016-05-19, paskelbta TAR 2016-05-27, i. k. 2016-14182
-
-43 straipsnis. Šaunamojo ginklo naudojimas
-
-1. Šaunamasis ginklas gali būti panaudotas tik išimtiniais atvejais, kai tai neišvengiamai būtina ir kai psichinė ar fizinė prievarta buvo neveiksminga arba kyla neišvengiamas pavojus asmens gyvybei, sveikatai arba aviacijos saugumui, Lietuvos Respublikos valstybės sienos apsaugai, nacionaliniam saugumui užtikrinti svarbioms įmonėms, nacionaliniam saugumui užtikrinti svarbiems įrenginiams ir turtui, kitiems aplinkos apsaugos valstybinės kontrolės pareigūno saugomiems objektams arba nusikalstamų veikų užkardymui.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-3137](../../pakeitimai/2024/XIV-3137.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20375
-
-2. Aplinkos apsaugos valstybinės kontrolės pareigūnas turi teisę panaudoti šaunamąjį ginklą prieš asmenis šiais atvejais:
-
-1) gindamasis ar gindamas kitą asmenį nuo pradėto ar tiesiogiai gresiančio pavojingo gyvybei ar sveikatai nusikalstamo kėsinimosi;
-
-2) sulaikydamas nusikalstamą veiką galimai padariusį asmenį, jeigu kyla neišvengiamas pavojus aplinkos apsaugos valstybinės kontrolės pareigūno ar kito asmens gyvybei ar sveikatai;
-
-3) sulaikydamas transporto priemonę vairuojantį asmenį, kuris savo veiksmais kelia neišvengiamą pavojų aplinkos apsaugos valstybinės kontrolės pareigūno arba kito asmens gyvybei.
-
-3. Aplinkos apsaugos valstybinės kontrolės pareigūnas, nekeldamas tiesioginio pavojaus asmens gyvybei, turi teisę panaudoti šaunamąjį ginklą prieš gyvūną, laivą arba transporto priemonę, kai kyla neišvengiamas pavojus aplinkos apsaugos valstybinės kontrolės pareigūno arba kitų asmenų gyvybei ar sveikatai. Aplinkos apsaugos valstybinės kontrolės pareigūnas, nekeldamas tiesioginio pavojaus asmens gyvybei, taip pat turi teisę panaudoti šaunamąjį ginklą prieš orlaivį, autonomiškai arba nuotoliniu būdu valdomą objektą, judantį oru, žemės, vandens paviršiumi arba po vandeniu, šiais atvejais:
-
-1) kai kyla neišvengiamas pavojus aplinkos apsaugos valstybinės kontrolės pareigūno ar kitų asmenų gyvybei ar sveikatai;
+1) kai kyla neišvengiamas pavojus aplinkos apsaugos valstybinės priežiūros pareigūno arba kitų asmenų gyvybei arba sveikatai;
 
 2) užkirsdamas kelią nusikalstamoms veikoms, taip pat kai būtina pašalinti orlaivio, autonomiškai arba nuotoliniu būdu valdomo objekto, judančio oru, žemės, vandens paviršiumi arba po vandeniu, keliamą pavojų aviacijos saugumui, Lietuvos Respublikos valstybės sienos apsaugai, nacionaliniam saugumui užtikrinti svarbioms įmonėms, nacionaliniam saugumui užtikrinti svarbiems įrenginiams ir turtui ar kitiems jo saugomiems objektams.
 
-Straipsnio dalies pakeitimai:
-[Nr. XIV-3137](../../pakeitimai/2024/XIV-3137.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20375
+4. Ketindamas naudoti šaunamąjį ginklą, aplinkos apsaugos valstybinės priežiūros pareigūnas privalo įspėti apie šį ketinimą, suteikdamas asmeniui galimybę įvykdyti teisėtus reikalavimus, išskyrus atvejus, kai delsimas kelia neišvengiamą pavojų aplinkos apsaugos valstybinės priežiūros pareigūno arba kito asmens gyvybei arba sveikatai arba kai įspėti neįmanoma.
 
-4. Ketindamas naudoti šaunamąjį ginklą, aplinkos apsaugos valstybinės kontrolės pareigūnas privalo įspėti apie šį ketinimą, suteikdamas asmeniui galimybę įvykdyti teisėtus reikalavimus, išskyrus atvejus, kai delsimas kelia neišvengiamą pavojų aplinkos apsaugos valstybinės kontrolės pareigūno arba kito asmens gyvybei ar sveikatai arba kai toks įspėjimas yra neįmanomas.
+5. Aplinkos apsaugos valstybinės priežiūros pareigūnas, nekeldamas pavojaus įstatymų saugomoms vertybėms, turi teisę iššauti iš šaunamojo ginklo, kai būtina duoti pavojaus signalą arba išsikviesti pagalbą.
 
-5. Aplinkos apsaugos valstybinės kontrolės pareigūnas, nekeldamas pavojaus įstatymų saugomoms vertybėms, turi teisę iššauti iš šaunamojo ginklo, kai būtina duoti pavojaus signalą, išsikviesti pagalbą.
-
-6. Kai nėra neišvengiamo pavojaus aplinkos apsaugos valstybinės kontrolės pareigūno arba kitų asmenų gyvybei ar sveikatai, naudoti šaunamąjį ginklą draudžiama:
+6. Kai nėra neišvengiamo pavojaus aplinkos apsaugos valstybinės priežiūros pareigūno arba kitų asmenų gyvybei arba sveikatai, naudoti šaunamąjį ginklą draudžiama:
 
 1) žmonių susibūrimo vietose, jeigu dėl to gali nukentėti pašaliniai asmenys;
 
-2) patalpose, kuriose yra sprogstamųjų medžiagų, lengvai užsidegančių medžiagų, galinčių sukelti pavojų asmens gyvybei ir sveikatai ar visuomenės saugumui.
+2) patalpose, kuriose yra sprogstamųjų ir (ar) lengvai užsidegančių medžiagų, galinčių sukelti pavojų asmens gyvybei ir sveikatai arba visuomenės saugumui.
 
-7. Aplinkos apsaugos valstybinės kontrolės pareigūnas, panaudojęs šaunamąjį ginklą ir taip sukėlęs pavojų asmens gyvybei ar sveikatai, turi suteikti asmeniui reikalingą neatidėliotiną medicinos ar kitą būtinąją pagalbą ir imtis kitų reikalingų priemonių pavojingiems savo veiksmų padariniams pašalinti. Apie aplinkos apsaugos valstybinės kontrolės pareigūno panaudotą šaunamąjį ginklą, jeigu tai lėmė asmens mirtį arba sveikatos sutrikdymą, nedelsiant pranešama prokurorui.
+7. Aplinkos apsaugos valstybinės priežiūros pareigūnas, panaudojęs šaunamąjį ginklą ir taip sukėlęs pavojų asmens gyvybei arba sveikatai, turi suteikti tam asmeniui reikalingą neatidėliotiną medicinos ar kitą būtinąją pagalbą, pranešti skubiosios pagalbos tarnybų telefonu 112, imtis kitų reikalingų priemonių pavojingiems savo veiksmų padariniams pašalinti. Apie aplinkos apsaugos valstybinės priežiūros pareigūno panaudotą šaunamąjį ginklą nedelsiant pranešama tiesioginiam vadovui.
 
-8. Aplinkos apsaugos valstybinės kontrolės pareigūnai turi būti specialiai parengti ir reguliariai tikrinami, ar jie geba veikti situacijomis, susijusiomis su šaunamojo ginklo panaudojimu. Aplinkos apsaugos valstybinės kontrolės pareigūnų parengimo ir tikrinimo tvarką nustato Vyriausybė.
+8. Šio straipsnio 1, 2, 3 dalių ir 6 dalies 1 punkto nuostatos netaikomos, kai šaunamasis ginklas naudojamas kaip specialioji priemonė.
 
-9. Šio straipsnio 1, 2, 3 dalių ir 6 dalies 1 punkto nuostatos netaikomos tais atvejais, kai šaunamasis ginklas naudojamas kaip specialioji priemonė.
-
-Straipsnio pakeitimai:
-[Nr. XII-2374](../../pakeitimai/2016/XII-2374.md), 2016-05-19, paskelbta TAR 2016-05-27, i. k. 2016-14182
+9. Šaunamojo ginklo ir šaudmenų išdavimo, saugojimo, laikymo, nešiojimo ar gabenimo tvarką aplinkos apsaugos valstybinę priežiūrą atliekančioje institucijoje nustato aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos vadovas.
 
 VI SKYRIUS
 NEETATINIAI APLINKOS APSAUGOS INSPEKTORIAI
 
-44 straipsnis. Neetatiniai aplinkos apsaugos inspektoriai
+36 straipsnis. Neetatiniai aplinkos apsaugos inspektoriai
 
-Aplinkos apsaugos valstybinės kontrolės pareigūnams aplinkos apsaugos valstybinę kontrolę padeda vykdyti visuomeniniais pagrindais veikiantys aplinkos apsaugos valstybinės kontrolės pareigūnų pagalbininkai – neetatiniai aplinkos apsaugos inspektoriai.
+1. Aplinkos apsaugos valstybinės priežiūros pareigūnams aplinkos apsaugos valstybinę priežiūrą padeda vykdyti visuomeniniais pagrindais veikiantys aplinkos apsaugos valstybinės priežiūros pareigūnų pagalbininkai – neetatiniai aplinkos apsaugos inspektoriai.
 
-45 straipsnis. Neetatinių aplinkos apsaugos inspektorių veiklos pagrindai
+2. Neetatiniai aplinkos apsaugos inspektoriai savo veikloje vadovaujasi Lietuvos Respublikos Konstitucija, Aplinkos apsaugos įstatymu, šiuo įstatymu ir kitais teisės aktais, reglamentuojančiais aplinkos apsaugą, neetatinių aplinkos apsaugos inspektorių veiklą, aplinkos apsaugos valstybinės priežiūros pareigūnų, su kuriais atlieka šiame įstatyme nustatytas pareigas, nurodymais.
 
-Neetatiniai aplinkos apsaugos inspektoriai savo veikloje vadovaujasi Lietuvos Respublikos Konstitucija, Aplinkos apsaugos įstatymu, šiuo ir kitais įstatymais bei kitais norminiais teisės aktais, aplinkos apsaugos valstybinės kontrolės pareigūnų, su kuriais dirba, nurodymais.
+3. Neetatinių aplinkos apsaugos inspektorių uždavinys – teikti pagalbą aplinkos apsaugos valstybinę priežiūrą atliekančiai institucijai ir aplinkos apsaugos valstybinės priežiūros pareigūnams.
 
-46 straipsnis. Neetatinių aplinkos apsaugos inspektorių uždaviniai
+37 straipsnis. Reikalavimai asmenims, norintiems tapti neetatiniais aplinkos apsaugos inspektoriais
 
-Pagrindinis neetatinių aplinkos apsaugos inspektorių uždavinys – teikti visokeriopą pagalbą aplinkos apsaugos valstybinę kontrolę vykdančiai institucijai ir aplinkos apsaugos valstybinės kontrolės pareigūnams.
+1. Neetatiniais aplinkos apsaugos inspektoriais gali tapti 18 metų sulaukę Lietuvos Respublikos piliečiai, kurie yra nepriekaištingos reputacijos aplinkos apsaugos srityje: neturi teistumo, jiems per paskutinius 1 metus nebuvo įsiteisėjęs teismo apkaltinamasis nuosprendis už baudžiamuosius nusižengimus aplinkai, per paskutinius 1 metus nebuvo bausti administracinėmis nuobaudomis už teisės pažeidimus aplinkos apsaugos ir gamtos išteklių naudojimo srityje, taip pat buvę aplinkos apsaugos valstybinės priežiūros pareigūnai, kurie nebuvo atleisti už tarnybinius nusižengimus arba nuo kurių atleidimo dienos yra praėję daugiau kaip 5 metai, taip pat buvę neetatiniai aplinkos apsaugos inspektoriai, kuriems neetatinių aplinkos apsaugos inspektorių įgaliojimai buvo panaikinti kitais, o ne šio įstatymo 44 straipsnio 1 dalies 3 ir 5 punktuose nustatytais pagrindais arba nuo įgaliojimų panaikinimo dienos yra praėję daugiau kaip 5 metai.
 
-Straipsnio pakeitimai:
-[Nr. XIII-3195](../../pakeitimai/2020/XIII-3195.md), 2020-06-26, paskelbta TAR 2020-07-09, i. k. 2020-15388
+2. Asmenys, pretenduojantys tapti neetatiniais aplinkos apsaugos inspektoriais, turi pagal mokymo programą išklausyti mokymo kursą ir išlaikyti testą. Šis reikalavimas netaikomas buvusiems aplinkos apsaugos valstybinės priežiūros pareigūnams, atleistiems ne daugiau kaip prieš 5 metus. Neetatinio aplinkos apsaugos inspektoriaus mokymo kurso programą ir testavimo tvarką nustato aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos vadovas.
 
-47 straipsnis. Reikalavimai asmenims, norintiems tapti neetatiniais aplinkos apsaugos inspektoriais
+38 straipsnis. Įgaliojimų neetatiniams aplinkos apsaugos inspektoriams suteikimas
 
-Neetatiniais aplinkos apsaugos inspektoriais gali tapti Lietuvos Respublikos piliečiai, sulaukę 18 metų, esantys nepriekaištingos reputacijos aplinkos apsaugos srityje: neturintys teistumo, kuriems per paskutinius vienus metus nebuvo įsiteisėjęs teismo apkaltinamasis nuosprendis už baudžiamuosius nusižengimus aplinkai, kurie neturi administracinių nuobaudų už teisės pažeidimus aplinkos apsaugos, gamtos išteklių naudojimo, gamtos, istorijos ir kultūros paminklų apsaugos srityje, taip pat buvę aplinkos apsaugos valstybinės kontrolės pareigūnai, kurie nebuvo atleisti už tarnybinius nusižengimus arba nuo kurių atleidimo dienos praėjo daugiau kaip 5 metai, taip pat buvę neetatiniai aplinkos apsaugos inspektoriai, kuriems neetatinių aplinkos apsaugos inspektorių galios nebuvo panaikintos šio įstatymo 53 straipsnio 1 dalies 3 ir 5 punktuose numatytais pagrindais arba nuo galių panaikinimo dienos praėjo daugiau kaip 5 metai. Asmenys, pretenduojantys tapti neetatiniais aplinkos apsaugos inspektoriais, turi pagal mokymo programą išklausyti mokymo kursą ir išlaikyti testą. Šis reikalavimas netaikomas buvusiems (atleistiems ne daugiau kaip prieš 5 metus) aplinkos apsaugos valstybinės kontrolės pareigūnams. Neetatinio aplinkos apsaugos inspektoriaus mokymo kurso programą ir testavimo tvarką nustato aplinkos ministras ar jo įgaliota institucija.
+1. Įgaliojimai neetatiniams aplinkos apsaugos inspektoriams suteikiami 5 metams ir gali būti pratęsiami kas 5 metus. Prieš suteikiant neetatiniams aplinkos apsaugos inspektoriams įgaliojimus, tikrinama, ar asmens žinios pagal šio įstatymo 37 straipsnio 2 dalyje nurodyto testo rezultatus, kvalifikacija ir reputacija atitinka neetatiniam aplinkos apsaugos inspektoriui keliamus reikalavimus. Ar neetatiniais aplinkos apsaugos inspektoriais pageidaujantys tapti asmenys atitinka šiame įstatyme nustatytus reikalavimus, jų patikrinimo, įgaliojimų neetatiniams aplinkos apsaugos inspektoriams suteikimo ir pratęsimo tvarką nustato aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos vadovas.
 
-Straipsnio pakeitimai:
-[Nr. IX-2075](../../pakeitimai/2004/IX-2075.md), 2004-03-23, Žin., 2004, Nr. 50-1636 (2004-04-06)
-Straipsnio pakeitimai:
-[Nr. XIV-621](../../pakeitimai/2021/XIV-621.md), 2021-11-11, paskelbta TAR 2021-11-12, i. k. 2021-23539
+2. Įgaliojimai neetatiniams aplinkos apsaugos inspektoriams suteikiami ir pratęsiami aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos vadovo ar jo įgalioto asmens sprendimu. Neetatinio aplinkos apsaugos inspektoriaus įgaliojimų patvirtinimo pažymėjimus išduoda aplinkos apsaugos valstybinę priežiūrą atliekanti institucija. Neetatinio aplinkos apsaugos inspektoriaus pažymėjimo formą tvirtina aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos vadovas.
 
-48 straipsnis. Neetatinių aplinkos apsaugos inspektorių galių suteikimas
+39 straipsnis. Neetatinių aplinkos apsaugos inspektorių veiklos organizavimas ir vertinimas
 
-1. Neetatiniams aplinkos apsaugos inspektoriams galios suteikiamos 5 metams ir gali būti pratęsiamos kas 5 metai. Prieš suteikiant neetatiniams aplinkos apsaugos inspektoriams galias, tikrinama, ar asmens žinios, kvalifikacija ir reputacija atitinka neetatiniam aplinkos apsaugos inspektoriui keliamus reikalavimus. Asmenų, ketinančių tapti neetatiniais aplinkos apsaugos inspektoriais, atitikties keliamiems reikalavimams, nustatytiems šiame įstatyme, patikrinimo, neetatinių aplinkos apsaugos inspektorių galių suteikimo ir pratęsimo tvarką nustato aplinkos ministras ar jo įgaliota institucija.
+1. Aplinkos apsaugos valstybinę priežiūrą atliekanti institucija organizuoja neetatinių aplinkos apsaugos inspektorių veiklą, renka, sistemina ir analizuoja informaciją apie neetatinių aplinkos apsaugos inspektorių veiklos rezultatus, vertina neetatinių aplinkos apsaugos inspektorių veiklos efektyvumą ir atitiktį keliamiems reikalavimams, rengia kvalifikacijos tobulinimo mokymus.
 
-2. Neetatiniams aplinkos apsaugos inspektoriams galios suteikiamos ir pratęsiamos Aplinkos apsaugos departamento prie Aplinkos ministerijos vadovo ar jo įgalioto asmens sprendimu. Neetatinio aplinkos apsaugos inspektoriaus galias patvirtinančius pažymėjimus išduoda Aplinkos apsaugos departamentas prie Aplinkos ministerijos. Neetatinio aplinkos apsaugos inspektoriaus pažymėjimo formą tvirtina aplinkos ministras ar jo įgaliota institucija.
+2. Neetatiniai aplinkos apsaugos inspektoriai yra atskaitingi aplinkos apsaugos valstybinę priežiūrą atliekančiai institucijai.
 
-Straipsnio pakeitimai:
-[Nr. IX-2075](../../pakeitimai/2004/IX-2075.md), 2004-03-23, Žin., 2004, Nr. 50-1636 (2004-04-06)
-Straipsnio pakeitimai:
-[Nr. XIV-621](../../pakeitimai/2021/XIV-621.md), 2021-11-11, paskelbta TAR 2021-11-12, i. k. 2021-23539
+3. Aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos vadovas nustato neetatinių aplinkos apsaugos inspektorių pareigų atlikimo, įskaitant veiklos saugos ir sveikatos apsaugos užtikrinimą atliekant pareigas, ir kvalifikacijos tobulinimo mokymų tvarką, veiklos vertinimo kriterijus, elgesio taisykles.
 
-481 straipsnis. Neetatinių aplinkos apsaugos inspektorių veiklos organizavimas ir vertinimas
+40 straipsnis. Neetatinių aplinkos apsaugos inspektorių pareigos
 
-1. Aplinkos apsaugos departamentas prie Aplinkos ministerijos organizuoja neetatinių aplinkos apsaugos inspektorių veiklą, renka, sistemina ir analizuoja informaciją apie neetatinių aplinkos apsaugos inspektorių veiklos rezultatus, vertina neetatinių aplinkos apsaugos inspektorių veiklos efektyvumą ir atitiktį keliamiems reikalavimams, rengia kvalifikacijos tobulinimo mokymus.
+1. Neetatiniai aplinkos apsaugos inspektoriai, tikrindami, ar asmenys laikosi aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų reikalavimų, privalo:
 
-2. Neetatiniai aplinkos apsaugos inspektoriai yra atskaitingi Aplinkos apsaugos departamentui prie Aplinkos ministerijos.
+1) pastebėję daromą aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų pažeidimą, nedelsdami apie tai pranešti aplinkos apsaugos valstybinę priežiūrą atliekančiai institucijai, pagal šiame įstatyme neetatiniams aplinkos apsaugos inspektoriams nustatytas teises imtis priemonių, kad užkirstų pažeidimui kelią, nustatyti aplinkybes, liudytojus ar suteikti kitokią pagalbą pažeidimą tiriantiems aplinkos apsaugos valstybinės priežiūros pareigūnams;
 
-3. Aplinkos ministras ar jo įgaliota institucija nustato neetatinių aplinkos apsaugos inspektorių funkcijų atlikimo ir kvalifikacijos tobulinimo mokymų organizavimo tvarką, veiklos vertinimo kriterijus, elgesio taisykles.
+2) pranešti aplinkos apsaugos valstybinę priežiūrą atliekančiai institucijai apie pastebėtus aplinkos užteršimo, gyvūnų žuvimo, augalijos naikinimo, ekologinių pokyčių atvejus ir dalyvauti likviduojant padarinius;
 
-Papildyta straipsniu:
-[Nr. XIV-621](../../pakeitimai/2021/XIV-621.md), 2021-11-11, paskelbta TAR 2021-11-12, i. k. 2021-23539
+3) užfiksavę aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų reikalavimų pažeidimą, aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos vadovo nustatyta tvarka perduoti aplinkos apsaugos valstybinės priežiūros pareigūnams šio pažeidimo įrodymus.
 
-49 straipsnis. Neetatinių aplinkos apsaugos inspektorių pareigos
+2. Neetatiniai aplinkos apsaugos inspektoriai, atlikdami pareigas, privalo laikytis teisės aktų reikalavimų, visuotinai priimtinų elgesio ir etikos normų, gerbti ir užtikrinti žmogaus teises ir laisves, laiku ir tiksliai atlikti aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos ir aplinkos apsaugos valstybinės priežiūros pareigūnų pavestas užduotis, vykdyti teisėtus aplinkos apsaugos valstybinės priežiūros pareigūnų nurodymus, laikytis aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos vadovo nustatytų neetatinių aplinkos apsaugos inspektorių pareigų atlikimo ir elgesio taisyklių.
 
-1. Neetatiniai aplinkos apsaugos inspektoriai, tikrindami, ar fiziniai ir juridiniai asmenys laikosi aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių įstatymų ir kitų teisės aktų reikalavimų, privalo:
+3. Šio straipsnio 1 ir 2 dalyse numatytų pareigų atlikimo tvarką nustato aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos vadovas.
 
-1) pastebėję daromą aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių įstatymų ar kitų teisės aktų pažeidimą, nedelsdami pranešti Aplinkos apsaugos departamentui prie Aplinkos ministerijos, pagal šiame įstatyme neetatiniams aplinkos apsaugos inspektoriams nustatytą kompetenciją imtis priemonių užkirsti pažeidimui kelią, nustatyti aplinkybes, liudytojus ar suteikti kitokią pagalbą aplinkos apsaugos valstybinės kontrolės pareigūnams, tiriantiems pažeidimą;
+41 straipsnis. Neetatinių aplinkos apsaugos inspektorių teisės
 
-2) pranešti Aplinkos apsaugos departamentui prie Aplinkos ministerijos apie pastebėtus avarinius ir kitus aplinkos užteršimo, gyvūnų žuvimo, augalijos naikinimo, ekologinių pokyčių atvejus ir dalyvauti likviduojant padarinius;
+1. Neetatiniai aplinkos apsaugos inspektoriai savarankiškai, nedalyvaujant aplinkos apsaugos valstybinės priežiūros pareigūnui, turi teisę:
 
-3) užfiksavę aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių įstatymų ar kitų teisės aktų reikalavimų pažeidimą, nustatyta tvarka perduoti aplinkos apsaugos valstybinės kontrolės pareigūnams arba įstatymų nustatyta tvarka kitiems pareigūnams ar institucijoms pažeidimą fiksuojančius įrodymus.
+1) reikalauti, kad asmenys laikytųsi aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų reikalavimų, nutrauktų daromus šių reikalavimų pažeidimus;
 
-2. Neetatiniai aplinkos apsaugos inspektoriai, atlikdami funkcijas, privalo laikytis įstatymų ir kitų teisės aktų reikalavimų, visuotinai priimtinų elgesio ir etikos normų, gerbti ir užtikrinti žmogaus teises ir laisves, laiku ir tiksliai atlikti patikėtas užduotis, vykdyti teisėtus aplinkos apsaugos valstybinės kontrolės pareigūnų nurodymus.
+2) fiksuoti aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų reikalavimų pažeidimus, vaizdo fiksavimo priemonėmis fiksuoti asmenis, įtariamus darant ar darančius aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų reikalavimų pažeidimus, šių asmenų veiksmus ir jų transporto priemones;
 
-3. Šio straipsnio 1 ir 2 dalyse numatytų pareigų, taip pat kitų neetatinių aplinkos apsaugos inspektorių funkcijų atlikimo tvarką nustato aplinkos ministras ar jo įgaliota institucija.
+3) aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų reikalavimų pažeidimų prevencijai užtikrinti aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos vadovo nustatyta tvarka ne mažiau kaip po 2 neetatinius aplinkos apsaugos inspektorius patruliuoti, tai yra vykdyti neetatiniam aplinkos apsaugos inspektoriui pavestas užduotis užtikrinant aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų reikalavimų pažeidimų prevenciją aplinkos apsaugos valstybinės priežiūros pareigūno nustatytoje teritorijoje ir (ar) maršrutuose.
 
-Straipsnio pakeitimai:
-[Nr. IX-2075](../../pakeitimai/2004/IX-2075.md), 2004-03-23, Žin., 2004, Nr. 50-1636 (2004-04-06)
-Straipsnio pakeitimai:
-[Nr. XIV-621](../../pakeitimai/2021/XIV-621.md), 2021-11-11, paskelbta TAR 2021-11-12, i. k. 2021-23539
+2. Neetatiniai aplinkos apsaugos inspektoriai kartu su aplinkos apsaugos valstybinės priežiūros pareigūnais turi teisę:
 
-50 straipsnis. Neetatinių aplinkos apsaugos inspektorių teisės
-
-1. Neetatiniai aplinkos apsaugos inspektoriai turi teisę:
-
-1) reikalauti, kad asmenys laikytųsi aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių įstatymų ar kitų teisės aktų reikalavimų, nutrauktų daromus aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių įstatymų ar kitų teisės aktų reikalavimų pažeidimus;
-
-2) techninėmis priemonėmis fiksuoti asmenis, įtariamus darant ar darančius aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių įstatymų ar kitų teisės aktų pažeidimus, šių asmenų veiksmus ir jų transporto priemones;
-
-3) aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių įstatymų ar kitų teisės aktų pažeidimų prevencijai aplinkos ministro ar jo įgaliotos institucijos nustatyta tvarka patruliuoti savarankiškai (ne mažiau kaip po 2 neetatinius aplinkos apsaugos inspektorius).
-
-2. Neetatiniai aplinkos apsaugos inspektoriai kartu su aplinkos apsaugos valstybinės kontrolės pareigūnais turi teisę:
-
-1) įstatymų nustatyta tvarka įeiti į gyvenamąsias ir kitas patalpas, patekti į ūkinių objektų teritorijas ir atlikti aplinkos apsaugos valstybinės kontrolės pareigūnų pavestas užduotis aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių įstatymų ar kitų teisės aktų pažeidimams išaiškinti ar jų padariniams likviduoti;
+1) patekti į teritorijas ir jose esančius objektus atlikdami aplinkos apsaugos valstybinės priežiūros pareigūnų pavestas užduotis aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių teisės aktų pažeidimams išaiškinti ar jų padariniams likviduoti. Į karines teritorijas turi teisę patekti patekimą į karines teritorijas reglamentuojančių teisės aktų nustatyta tvarka. Į tikrinamo fizinio asmens gyvenamąsias patalpas be šio fizinio asmens sutikimo turi teisę patekti, kai šio įstatymo 12 straipsnyje nustatyta tvarka gautas teismo leidimas;
 
 2) tikrinti asmenų dokumentus, suteikiančius teisę naudoti gamtos išteklius;
 
-3) padėti aplinkos apsaugos valstybinės kontrolės pareigūnams atlikti kontrolinius pirkimus, pristatyti administracinėn atsakomybėn traukiamą asmenį jo sutikimu į atitinkamų institucijų patalpas administracinio nusižengimo protokolui surašyti; reikalauti asmens tapatybę patvirtinančių dokumentų pažeidėjo asmens tapatybei nustatyti, jos nenustačius – kreiptis į policiją dėl administracinėn atsakomybėn traukiamo asmens sulaikymo.
+3) padėti aplinkos apsaugos valstybinės priežiūros pareigūnams atlikti kontrolinius pirkimus;
 
-3. Neetatiniai aplinkos apsaugos inspektoriai, kurie yra žvejybos ar medžioklės plotų naudotojai ar juridinių asmenų, kurie yra žvejybos ar medžioklės plotų naudotojai, nariai ar darbuotojai, vadovaudamiesi šio įstatymo 49 straipsnio 3 dalyje nurodyta tvarka, turi teisę naudojamuose žvejybos ar medžioklės plotuose, vykdant medžioklės ar žvejybos ploto naudotojui įstatymuose nustatytas pareigas, savarankiškai (dalyvaujant ne mažiau kaip 2 neetatiniams aplinkos apsaugos inspektoriams) tikrinti asmenų dokumentus, suteikiančius teisę naudoti gamtos išteklius.
+4) reikalauti asmens tapatybę patvirtinančių dokumentų pažeidėjo asmens tapatybei nustatyti.
 
-4. Neetatiniai aplinkos apsaugos inspektoriai funkcijas atlieka koordinuojami aplinkos apsaugos valstybinės kontrolės pareigūno.
+3. Neetatiniai aplinkos apsaugos inspektoriai, kurie yra žvejybos ar medžioklės plotų naudotojai ar juridinių asmenų, kurie yra žvejybos ar medžioklės plotų naudotojai, nariai, dalyviai ar darbuotojai, vadovaudamiesi šio įstatymo 40 straipsnio 3 dalyje nurodyta tvarka, turi teisę naudojamuose žvejybos ar medžioklės plotuose, vykdant medžioklės ar žvejybos ploto naudotojui įstatymuose nustatytas pareigas, savarankiškai, dalyvaujant ne mažiau kaip 2 neetatiniams aplinkos apsaugos inspektoriams, tikrinti asmenų dokumentus, kuriais suteikiama teisė naudoti gamtos išteklius.
 
-Straipsnio pakeitimai:
-[Nr. XII-2638](../../pakeitimai/2016/XII-2374.md), 2016-09-27, paskelbta TAR 2016-10-05, i. k. 2016-24614
-[Nr. XIV-621](../../pakeitimai/2021/XIV-621.md), 2021-11-11, paskelbta TAR 2021-11-12, i. k. 2021-23539
+4. Neetatiniai aplinkos apsaugos inspektoriai pareigas atlieka aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos vadovo nustatyta tvarka koordinuojami aplinkos apsaugos valstybinės priežiūros pareigūno.
 
-51 straipsnis. Neetatinių aplinkos apsaugos inspektorių skatinimas
+42 straipsnis. Neetatinių aplinkos apsaugos inspektorių skatinimas
 
-Aktyviai dirbantys neetatiniai aplinkos apsaugos inspektoriai aplinkos ministro nustatyta tvarka gali būti materialiai skatinami.
+Neetatiniai aplinkos apsaugos inspektoriai, pasižymėję gerais veiklos rezultatais vykdant šiame įstatyme nustatytas pareigas, taip pat aplinkos apsaugos valstybinės priežiūros pareigūnų nurodymus, gali būti skatinami padėka ir (ar) apdovanojami aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos vadovo nustatyta tvarka.
 
-52 straipsnis. Neetatinių aplinkos apsaugos inspektorių socialinės garantijos
+43 straipsnis. Neetatinių aplinkos apsaugos inspektorių socialinės garantijos
 
-1. Neetatiniam aplinkos apsaugos inspektoriui valstybė išmoka vienkartinę pašalpą, jeigu jam atliekant neetatinio aplinkos apsaugos inspektoriaus funkcijas buvo padarytas kūno sužalojimas, dėl kurio jam nustatytas:
+1. Neetatiniam aplinkos apsaugos inspektoriui valstybė išmoka vienkartinę pašalpą, jeigu jam atliekant neetatinio aplinkos apsaugos inspektoriaus pareigas buvo padarytas kūno sužalojimas, dėl kurio jam nustatytas:
 
-1) 0–25 procentų darbingumo lygis arba didelių specialiųjų poreikių lygis, – 60 bazinių socialinių išmokų dydžio;
+1) iki 15 procentų dalyvumo lygis, – 60 bazinių socialinių išmokų dydžio;
 
-2) 30–40 procentų darbingumo lygis arba vidutinių specialiųjų poreikių lygis, – 50 bazinių socialinių išmokų dydžio;
+2) 20–40 procentų dalyvumo lygis, – 50 bazinių socialinių išmokų dydžio;
 
-3) 45–55 procentų darbingumo lygis arba nedidelių specialiųjų poreikių lygis, – 40 bazinių socialinių išmokų dydžio.
+3) 45–55 procentų dalyvumo lygis, – 40 bazinių socialinių išmokų dydžio.
 
-Straipsnio dalies pakeitimai:
-[Nr. XII-1151](../../pakeitimai/2014/XII-1151.md), 2014-09-25, paskelbta TAR 2014-10-03, i. k. 2014-13602
+2. Neetatiniam aplinkos apsaugos inspektoriui žuvus atliekant neetatinio aplinkos apsaugos inspektoriaus pareigas, jo šeimos nariams (sutuoktiniui, partneriui, sugyventiniui, nepilnamečiams vaikams (įvaikiams) iki 18 metų, taip pat vyresniems vaikams (įvaikiams), jeigu jie mokosi pagal bendrojo ugdymo programą, pagal formaliojo profesinio mokymo programą pirmajai kvalifikacijai įgyti ar studijuoja aukštojoje mokykloje pagal nuolatinės studijų formos programą, įskaitant ir akademinių atostogų laikotarpiu, – iki 24 metų, mirusiojo vaikams (įvaikiams), vyresniems kaip 18 metų, jeigu jie pripažinti asmenimis su negalia (iki 2023 m. gruodžio 31 d. pripažinti neįgaliaisiais ar iki 2005 m. birželio 30 d. – invalidais) iki 18 metų, žuvusiojo (mirusiojo) vaikams, gimusiems po jo mirties, tėvui (įtėviui), motinai (įmotei)) išmokama lygiomis dalimis 120 bazinių socialinių išmokų dydžio vienkartinė pašalpa.
 
-2. Neetatiniam aplinkos apsaugos inspektoriui žuvus atliekant neetatinio aplinkos apsaugos inspektoriaus funkcijas, jo šeimos nariams (sutuoktiniui, nepilnamečiams vaikams (įvaikiams), vaikams, gimusiems po žuvusiojo mirties) ir nedarbingiems asmenims, kurie buvo žuvusiojo išlaikomi ar jo žuvimo dieną turėjo teisę gauti jo išlaikymą, išmokama lygiomis dalimis  120 bazinių socialinių išmokų dydžio vienkartinė pašalpa.
+3. Šio straipsnio 1 ir 2 dalyse nurodytos pašalpos nemokamos, jeigu:
 
-3. Šio straipsnio 1 ir 2 dalyse numatytų pašalpų išmokėjimo atvejus ir tvarką nustato Vyriausybė ar jos įgaliota institucija.
+1) neetatinis aplinkos apsaugos inspektorius žuvo ar susižalojo darydamas tyčinę nusikalstamą veiką;
 
-Straipsnio pakeitimai:
-[Nr. XII-884](../../pakeitimai/2014/XII-884.md), 2014-05-15, paskelbta TAR 2014-06-02, i. k. 2014-06008
+2) neetatinio aplinkos apsaugos inspektoriaus žūties ar susižalojimo priežastis – apsvaigimas nuo alkoholio, narkotinių ar kitų psichiką veikiančių medžiagų;
 
-53 straipsnis. Neetatinių aplinkos apsaugos inspektorių galių panaikinimas, sustabdymas ir atsakomybė
+3) neetatinis aplinkos apsaugos inspektorius nusižudė, kėsinosi nusižudyti ar tyčia susižalojo;
 
-1. Neetatiniam aplinkos apsaugos inspektoriui galios panaikinamos ir (ar) nepratęsiamos:
+4) neetatinio aplinkos apsaugos inspektoriaus žūties ar susižalojimo priežastis – transporto priemonės vairavimas neturint teisės ją vairuoti arba perdavimas ją vairuoti asmeniui, apsvaigusiam nuo alkoholio, narkotinių ar kitų psichiką veikiančių medžiagų arba neturinčiam teisės vairuoti;
 
-1) jo prašymu;
+5) neetatinio aplinkos apsaugos inspektoriaus sveikata sutriko ar jis mirė dėl ligos ar kitų veiksnių, nesusijusių su jo pareigų vykdymu;
 
-2) jeigu jis ilgiau kaip vienus metus neatlieka neetatinio aplinkos apsaugos inspektoriaus funkcijų;
+6) dėl neetatinio aplinkos apsaugos inspektoriaus sužalojimų atliekant neetatinio aplinkos apsaugos inspektoriaus pareigas nenustatytas sumažėjęs dalyvumo lygis;
 
-3) dėl neetatinio aplinkos apsaugos inspektoriaus vardo diskreditavimo;
+7) neetatinis aplinkos apsaugos inspektorius žuvo ar susižalojo dėl savo kaltės – netinkamai atlikdamas neetatinio aplinkos apsaugos inspektoriaus pareigas.
 
-4) jeigu jis nebeatitinka šio įstatymo 47 straipsnyje nustatytų reikalavimų;
+4. Šio straipsnio 1 ir 2 dalyse numatytos pašalpos išmokamos aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos vadovo nustatyta tvarka.
 
-5) jeigu jis netinkamai atlieka neetatinio aplinkos apsaugos inspektoriaus pareigas ir (ar) funkcijas, viršija jam suteiktas galias, piktnaudžiauja suteiktomis galiomis, vykdo veiklą, nesuderinamą su neetatinio aplinkos apsaugos inspektoriaus statusu, sukeliančią interesų konfliktą atliekant neetatinio aplinkos apsaugos inspektoriaus funkcijas.
+44 straipsnis. Neetatinių aplinkos apsaugos inspektorių įgaliojimų panaikinimas, sustabdymas
 
-2. Neetatiniam aplinkos apsaugos inspektoriui galios sustabdomos:
+1. Neetatiniam aplinkos apsaugos inspektoriui įgaliojimai panaikinami ir (ar) nepratęsiami:
 
 1) jo prašymu;
 
-2) jeigu dėl jo atliekamas tyrimas dėl veiksmų viršijus suteiktas galias ar jomis piktnaudžiaujant, netinkamai atliekant pareigas ir (ar) funkcijas ar su neetatinio aplinkos apsaugos inspektoriaus statusu ir pareigų atlikimu nesuderinamos veiklos, sukeliančios interesų konfliktą atliekant neetatinio aplinkos apsaugos inspektoriaus funkcijas;
+2) jeigu jis ilgiau kaip 1 metus neatlieka neetatinio aplinkos apsaugos inspektoriaus pareigų;
 
-3) jeigu jis įtariamas padaręs nusikaltimą, baudžiamąjį nusižengimą aplinkai, administracinį nusižengimą aplinkos apsaugos, gamtos išteklių naudojimo, gamtos, istorijos ir kultūros paminklų apsaugos srityje.
+3) dėl neetatinio aplinkos apsaugos inspektoriaus vardo pažeminimo ar aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos diskreditavimo;
 
-3. Atvejus, kada laikoma, kad neetatinis aplinkos apsaugos inspektorius vykdė veiklą, nesuderinamą su neetatinio aplinkos apsaugos inspektoriaus statusu, diskreditavo neetatinio aplinkos apsaugos inspektoriaus vardą, nustato Aplinkos apsaugos departamento prie Aplinkos ministerijos vadovas.
+4) jeigu jis nebeatitinka šio įstatymo 37 straipsnyje nustatytų reikalavimų;
 
-4. Neetatiniams aplinkos apsaugos inspektoriams galios sustabdomos ir panaikinamos Aplinkos apsaugos departamento prie Aplinkos ministerijos vadovo ar jo įgalioto asmens sprendimu. Neetatinių aplinkos apsaugos inspektorių galių sustabdymo ir panaikinimo tvarką nustato aplinkos ministras ar jo įgaliota institucija.
+5) jeigu jis netinkamai atlieka neetatinio aplinkos apsaugos inspektoriaus pareigas, viršija jam suteiktus įgaliojimus, piktnaudžiauja suteiktais įgaliojimais, vykdo su neetatinio aplinkos apsaugos inspektoriaus statusu nesuderinamą veiklą, sukeliančią interesų konfliktą atliekant neetatinio aplinkos apsaugos inspektoriaus pareigas.
 
-5. Neetatiniai aplinkos apsaugos inspektoriai, viršiję jiems suteiktas galias ar jomis piktnaudžiavę, atsako Lietuvos Respublikos įstatymų nustatyta tvarka.
+2. Neetatiniam aplinkos apsaugos inspektoriui įgaliojimai sustabdomi:
 
-Straipsnio pakeitimai:
-[Nr. XIV-621](../../pakeitimai/2021/XIV-621.md), 2021-11-11, paskelbta TAR 2021-11-12, i. k. 2021-23539
+1) jo prašymu – prašyme nurodytam laikotarpiui;
+
+2) jeigu atliekamas tyrimas dėl jo veiksmų viršijus suteiktus įgaliojimus ar jais piktnaudžiaujant, netinkamai atliekant neetatinio aplinkos apsaugos inspektoriaus pareigas ar su neetatinio aplinkos apsaugos inspektoriaus statusu ir pareigų atlikimu nesuderinamos veiklos, sukeliančios interesų konfliktą atliekant neetatinio aplinkos apsaugos inspektoriaus pareigas, – atliekamo tyrimo laikotarpiui;
+
+3) jeigu jis įtariamas padaręs nusikaltimą, baudžiamąjį nusižengimą aplinkai, administracinį nusižengimą aplinkos apsaugos ir gamtos išteklių naudojimo srityje, – iki baudžiamojo proceso pabaigos arba nutarimo administracinio nusižengimo byloje įsiteisėjimo, arba administracinio nurodymo įvykdymo.
+
+3. Atvejus, kai laikoma, kad neetatinis aplinkos apsaugos inspektorius vykdė veiklą, nesuderinamą su neetatinio aplinkos apsaugos inspektoriaus statusu, pažemino neetatinio aplinkos apsaugos inspektoriaus vardą ar diskreditavo aplinkos apsaugos valstybinę priežiūrą atliekančią instituciją, nustato aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos vadovas.
+
+4. Neetatiniams aplinkos apsaugos inspektoriams įgaliojimai sustabdomi ir panaikinami aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos vadovo ar jo įgalioto asmens sprendimu. Neetatinių aplinkos apsaugos inspektorių įgaliojimų sustabdymo ir panaikinimo tvarką nustato aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos vadovas.
 
 VII SKYRIUS
 BAIGIAMOSIOS NUOSTATOS
 
-54 straipsnis. Fizinių ir juridinių asmenų teisės ir pareigos
+45 straipsnis. Asmenų teisės ir pareigos
 
-1. Fiziniai ir juridiniai asmenys įstatymų nustatyta tvarka turi teisę apskųsti aplinkos apsaugos valstybinę kontrolę vykdančios institucijos ir aplinkos apsaugos valstybinės kontrolės pareigūnų veiksmus (neveikimą).
-Straipsnio dalies pakeitimai:
-[Nr. XIII-3195](../../pakeitimai/2020/XIII-3195.md), 2020-06-26, paskelbta TAR 2020-07-09, i. k. 2020-15388
+1. Asmenys šiame įstatyme, Viešojo administravimo įstatyme nustatyta tvarka turi teisę apskųsti aplinkos apsaugos valstybinę priežiūrą atliekančios institucijos ir aplinkos apsaugos valstybinės priežiūros pareigūnų veiksmus ir (ar) neveikimą.
 
-2. Fiziniai ir juridiniai asmenys privalo sudaryti visas sąlygas, būtinas aplinkos apsaugos valstybinės kontrolės pareigūnams aplinkos apsaugos valstybinei kontrolei vykdyti, ir paklusti aplinkos apsaugos valstybinės kontrolės pareigūnų teisėtiems reikalavimams.
+2. Asmenys privalo aplinkos apsaugos valstybinės priežiūros pareigūnams sudaryti visas būtinas sąlygas atlikti aplinkos apsaugos valstybinę priežiūrą, paklusti aplinkos apsaugos valstybinės priežiūros pareigūnų ir neetatinių aplinkos apsaugos inspektorių teisėtiems reikalavimams.
 
-55 straipsnis. Atsakomybė už Įstatymo pažeidimus
+46 straipsnis. Atsakomybė už įstatymo pažeidimus
 
-1. Asmenys, pažeidę šio Įstatymo reikalavimus, atsako įstatymų nustatyta tvarka.
-Straipsnio dalies pakeitimai:
-[Nr. XII-2298](../../pakeitimai/2016/XII-2298.md), 2016-04-14, paskelbta TAR 2016-04-26, i. k. 2016-10402
+1. Aplinkos apsaugos valstybinės priežiūros pareigūnai, nesiimantys veiksmų, kuriais užtikrinamas aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančiuose teisės aktuose įtvirtintų reikalavimų laikymasis, ar viršijantys jiems suteiktus įgaliojimus, traukiami teisinėn atsakomybėn įstatymų nustatyta tvarka.
 
-2. Aplinkos apsaugos valstybinės kontrolės pareigūnai, nesiimantys veiksmų, užtikrinančių aplinkos apsaugą reglamentuojančiuose įstatymuose ar kituose teisės aktuose įtvirtintų reikalavimų laikymąsi, ar viršijantys jiems suteiktas galias, traukiami teisinėn atsakomybėn įstatymų nustatyta tvarka.
-
-56 straipsnis. Įstatymo įsigaliojimas
-
-Šis Įstatymas įsigalioja nuo 2003 m. sausio 1 d.
+2. Asmenys už neteisėtą aplinkos apsaugos valstybinės priežiūros pareigūno tarnybinio pažymėjimo, tarnybinės uniformos su aplinkos apsaugos valstybinės priežiūros pareigūnų skiriamaisiais ženklais, atskirų jos dalių ar aplinkos apsaugos valstybinės priežiūros pareigūnų skiriamųjų ženklų ar aplinkos apsaugos valstybinės priežiūros pareigūno tarnybinio ženklo naudojimą atsako Administracinių nusižengimų kodekse nustatyta tvarka
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                            VALDAS ADAMKUS
 
 Lietuvos Respublikos
-aplinkos apsaugos valstybinės
-kontrolės įstatymo
+aplinkos apsaugos valstybinės priežiūros įstatymo
 priedas
 
 ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
-1. 2004 m. balandžio 21 d. Europos Parlamento ir Tarybos direktyva 2004/35/EB dėl atsakomybės už aplinkos apsaugą siekiant išvengti žalos aplinkai ir ją ištaisyti (atlyginti) (OL 2004 m. specialusis leidimas, 15 skyrius, 8 tomas, p. 357).
+1. 2001 m. kovo 12 d. Europos Parlamento ir Tarybos direktyva 2001/18/EB dėl genetiškai modifikuotų organizmų apgalvoto išleidimo į aplinką ir panaikinanti Tarybos direktyvą 90/220/EEB su paskutiniais pakeitimais, padarytais 2019 m. birželio 20 d. Europos Parlamento ir Tarybos reglamentu (ES) 2019/1381.
 
-2. 2005 m. rugsėjo 7 d. Europos Parlamento ir Tarybos direktyva 2005/35/EB dėl taršos iš laivų ir sankcijų už pažeidimus įvedimo (OL 2005 L 255, p. 11).
+2. 2004 m. balandžio 21 d. Europos Parlamento ir Tarybos direktyva 2004/35/EB dėl atsakomybės už aplinkos apsaugą siekiant išvengti žalos aplinkai ir ją ištaisyti (atlyginti) su paskutiniais pakeitimais, padarytais 2019 m. birželio 5 d. Europos Parlamento ir Tarybos reglamentu (ES) 2019/1010.
 
-3. 2006 m. gruodžio 18 d. Europos Parlamento ir Tarybos reglamentas (EB)  Nr. 1907/2006 dėl cheminių medžiagų registracijos, įvertinimo, autorizacijos ir apribojimų (REACH), įsteigiantis Europos cheminių medžiagų agentūrą, iš dalies keičiantis Direktyvą 1999/45/EB bei panaikinantis Tarybos reglamentą (EEB) Nr. 793/93, Komisijos reglamentą (EB) Nr. 1488/94, Tarybos direktyvą 76/769/EEB ir Komisijos direktyvas 91/155/EEB, 93/67/EEB, 93/105/EB bei 2000/21/EB (OL 2006 L 396, p. 1).
+3. 2005 m. rugsėjo 7 d. Europos Parlamento ir Tarybos direktyva 2005/35/EB dėl taršos iš laivų ir sankcijų už pažeidimus įvedimo.
 
-4. 2009 m. lapkričio 25 d. Europos Parlamento ir Tarybos reglamentas (EB)  Nr. 1221/2009 dėl organizacijų savanoriško Bendrijos aplinkosaugos vadybos ir audito sistemos (EMAS) taikymo, panaikinantis Reglamentą (EB) Nr. 761/2001 ir Komisijos sprendimus 2001/681/EB bei 2006/193/EB (OL 2009 L 342, p. 1).
+4. 2006 m. gruodžio 18 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 1907/2006 dėl cheminių medžiagų registracijos, įvertinimo, autorizacijos ir apribojimų (REACH), įsteigiantis Europos cheminių medžiagų agentūrą, iš dalies keičiantis Direktyvą 1999/45/EB bei panaikinantis Tarybos reglamentą (EEB) Nr. 793/93, Komisijos reglamentą (EB) Nr. 1488/94, Tarybos direktyvą 76/769/EEB ir Komisijos direktyvas 91/155/EEB, 93/67/EEB, 93/105/EB bei 2000/21/EB.
 
-5. 2009 m. lapkričio 25 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 66/2010 dėl ES ekologinio ženklo (OL 2010 L 27, p. 1).
+5. 2008 m. gruodžio 16 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 1272/2008 dėl cheminių medžiagų ir mišinių klasifikavimo, ženklinimo ir pakavimo, iš dalies keičiantis ir panaikinantis direktyvas 67/548/EEB bei 1999/45/EB ir iš dalies keičiantis Reglamentą (EB) Nr. 1907/2006.
 
-6. 2010 m. lapkričio 24 d. Europos Parlamento ir Tarybos direktyva 2010/75/ES dėl pramoninių išmetamų teršalų (taršos integruotos prevencijos ir kontrolės) (OL 2010 L 334, p. 17).
+6. 2009 m. lapkričio 25 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 1221/2009 dėl organizacijų savanoriško Bendrijos aplinkosaugos vadybos ir audito sistemos (EMAS) taikymo, panaikinantis Reglamentą (EB) Nr. 761/2001 ir Komisijos sprendimus 2001/681/EB bei 2006/193/EB, su paskutiniais pakeitimais, padarytais 2023 m. birželio 21 d. Komisijos reglamentu (ES) 2023/1199.
 
-7. 2001 m. kovo 12 d. Europos Parlamento ir Tarybos direktyva 2001/18/EB dėl genetiškai modifikuotų organizmų apgalvoto išleidimo į aplinką ir panaikinanti Tarybos direktyvą 90/220/EEB (OL 2004 m. specialusis leidimas, 15 skyrius, 6 tomas, p. 77), su paskutiniais pakeitimais, padarytais 2008 m. kovo 11 d. Europos Parlamento ir Tarybos direktyva 2008/27/EB (OL 2008 L 81, p. 45).
+7. 2009 m. lapkričio 25 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 66/2010 dėl ES ekologinio ženklo su paskutiniais pakeitimais, padarytais 2017 m. spalio 24 d. Komisijos reglamentu (ES) 2017/1941.
 
-Įstatymas papildytas priedu:
-[Nr. X-648](../../pakeitimai/2006/X-648.md), 2006-06-08, Žin., 2006, Nr. 72-2667 (2006-06-28)
-Priedo pakeitimai:
-[Nr. X-1299](../../pakeitimai/2007/X-1299.md), 2007-10-18, Žin., 2007, Nr. 116-4741 (2007-11-13)
-[Nr. X-1510](../../pakeitimai/2008/X-1510.md), 2008-04-24, Žin., 2008, Nr. 53-1954 (2008-05-10)
-[Nr. XI-1463](../../pakeitimai/2011/XI-1463.md), 2011-06-20, Žin., 2011, Nr. 85-4124 (2011-07-13)
-[Nr. XII-884](../../pakeitimai/2014/XII-884.md), 2014-05-15, paskelbta TAR 2014-06-02, i. k. 2014-06008
+8. 2010 m. lapkričio 24 d. Europos Parlamento ir Tarybos direktyva 2010/75/ES dėl pramoninių ir gyvulininkystės sektoriuje išmetamų teršalų (taršos integruotos prevencijos ir kontrolės) su pakeitimais, padarytais 2024 m. balandžio 24 d. Europos Parlamento ir Tarybos direktyva (ES) 2024/1785.
+
+9. 2012 m. liepos 4 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 649/2012 dėl pavojingų cheminių medžiagų eksporto ir importo (nauja redakcija) su paskutiniais pakeitimais, padarytais 2024 m. spalio 15 d. Komisijos reglamentu (ES) 2024/3199.
+
+10. 2017 m. gegužės 17 d. Europos Parlamento ir Tarybos reglamentas (ES) 2017/852 dėl gyvsidabrio, kuriuo panaikinamas Reglamentas (EB) Nr. 1102/2008, su paskutiniais pakeitimais, padarytais 2024 m. birželio 13 d. Europos Parlamento ir Tarybos reglamentu (ES) 2024/1849.
+
+11. 2019 m. birželio 20 d. Europos Parlamento ir Tarybos reglamentas (ES) 2019/1021 dėl patvariųjų organinių teršalų (nauja redakcija) su paskutiniais pakeitimais, padarytais 2025 m. gegužės 5 d. Komisijos reglamentu (ES) 2025/843.
+
+12. 2024 m. vasario 7 d. Europos Parlamento ir Tarybos reglamentas (ES) 2024/573 dėl fluorintų šiltnamio efektą sukeliančių dujų, kuriuo iš dalies keičiama Direktyva (ES) 2019/1937 ir panaikinamas Reglamentas (ES) Nr. 517/2014.
+
+13. 2024 m. vasario 7 d. Europos Parlamento ir Tarybos reglamentas (ES) 2024/590 dėl ozono sluoksnį ardančių medžiagų, kuriuo panaikinamas Reglamentas (EB) Nr. 1005/2009.
+
+_________________________________
 
 Pakeitimai:
 
@@ -1235,3 +948,8 @@ Lietuvos Respublikos aplinkos apsaugos valstybinės kontrolės įstatymo Nr. IX-
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-3137](../../pakeitimai/2024/XIV-3137.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20375
 Lietuvos Respublikos aplinkos apsaugos valstybinės kontrolės įstatymo Nr. IX-1005 2, 41 ir 43 straipsnių pakeitimo įstatymas
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-490](../../pakeitimai/2025/XV-490.md), 2025-10-16, paskelbta TAR 2025-10-28, i. k. 2025-17893
+Lietuvos Respublikos aplinkos apsaugos valstybinės kontrolės įstatymo Nr. IX-1005 pakeitimo įstatymas
