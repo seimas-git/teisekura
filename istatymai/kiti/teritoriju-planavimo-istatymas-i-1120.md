@@ -17,12 +17,13 @@ BENDROSIOS NUOSTATOS
 
 1. Šis įstatymas reglamentuoja Lietuvos Respublikos teritorijos, kontinentinio šelfo ir išskirtinės ekonominės zonos Baltijos jūroje teritorijų planavimą ir nustato šiame procese dalyvaujančių asmenų teises ir pareigas. Šio įstatymo tikslas – užtikrinti darnią teritorijų plėtrą ir racionalią urbanizaciją, nustatant teritorijų planavimo proceso sprendinių sistemiškumo, skirtingo lygmens dokumentų suderinamumo ir tarpusavio poveikio reikalavimus, sudaryti sąlygas gamtinės ir antropogeninės aplinkos darnai, urbanistinei kokybei, išsaugant vertingą kraštovaizdį, biologinę įvairovę, gamtos ir kultūros paveldo vertybes.
 
-11. Šio įstatymo nuostatos, išskyrus šio įstatymo 4 straipsnio 6 dalį, netaikomos teritorijoms, kurioms Lietuvos Respublikos žemės įstatymo nustatyta tvarka rengiami karinės infrastruktūros projektai karinei infrastruktūrai, nurodytai Lietuvos Respublikos mobilizacijos ir priimančiosios šalies paramos įstatymo 6 straipsnio 10 punkte nurodytame sąraše, pritaikyti ir (ar) sukurti arba specialiosios paskirties projektai stambiems projektams arba gynybos ir saugumo pramonės projektams, Lietuvos Respublikos Vyriausybės nutarimu pripažintiems užtikrinančiais neatidėliotinus valstybės saugumo ir gynybos poreikius, įgyvendinti.
+11. Šio įstatymo nuostatos, išskyrus šio įstatymo 4 straipsnio 6 dalį, netaikomos teritorijoms, kurioms Lietuvos Respublikos žemės įstatymo nustatyta tvarka rengiami karinės infrastruktūros projektai karinei infrastruktūrai, nurodytai Lietuvos Respublikos mobilizacijos ir priimančiosios šalies paramos įstatymo 6 straipsnio 10 punkte nurodytame sąraše, pritaikyti ir (ar) sukurti arba specialiosios paskirties projektai stambiems projektams arba gynybos ir saugumo pramonės projektams, Lietuvos Respublikos Vyriausybės nutarimu pripažintiems užtikrinančiais neatidėliotinus valstybės saugumo ir gynybos poreikius, arba gynybos ir saugumo pramonės produktų gamybos vystymo projektams įgyvendinti.
 Papildyta straipsnio dalimi:
 [Nr. XIV-1533](../../pakeitimai/2022/XIV-1533.md), 2022-11-17, paskelbta TAR 2022-11-29, i. k. 2022-24177
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2564](../../pakeitimai/2024/XIV-2420--2024-05-01.md), 2024-04-23, paskelbta TAR 2024-04-26, i. k. 2024-07717
 [Nr. XV-384](../../pakeitimai/2025/XV-384.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12039
+[Nr. XV-480](../../pakeitimai/2025/XV-480.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17635
 
 2. Šio įstatymo nuostatos suderintos su Europos Sąjungos teisės aktais, nurodytais šio įstatymo priede.
 
@@ -160,6 +161,10 @@ Papildyta straipsnio dalimi:
 Straipsnio dalies pakeitimai:
 [Nr. XV-384](../../pakeitimai/2025/XV-384.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12039
 
+48. Sąvoka „gynybos ir saugumo pramonės produktų gamybos vystymo projektas“ suprantama taip, kaip apibrėžiama Lietuvos Respublikos gynybos ir saugumo pramonės įstatyme.
+Papildyta straipsnio dalimi:
+[Nr. XV-480](../../pakeitimai/2025/XV-480.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17635
+
 3 straipsnis. Teritorijų planavimo tikslai
 
 1. Teritorijų planavimo tikslai:
@@ -210,13 +215,14 @@ Straipsnio punkto pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1320](../../pakeitimai/2018/XIII-1320.md), 2018-06-27, paskelbta TAR 2018-07-04, i. k. 2018-11314
 
-6. Krašto apsaugos tikslams skirtų teritorijų žemės valdytojai ir naudotojai vadovaujasi vietovės lygmens bendrojo plano sprendiniais, jeigu jis neparengtas, – savivaldybės lygmens bendrojo plano sprendiniais, o neurbanizuotose ir neurbanizuojamose teritorijose – ir specialiojo teritorijų planavimo dokumentais, tiek, kiek jie neprieštarauja karinės infrastruktūros projektų sprendiniams, o Investicijų įstatyme nurodytiems stambiems projektams įgyvendinti ar pritraukti skirtos teritorijos, kurioms specialiosios paskirties projektai neparengti, (toliau – stambiems projektams skirtos teritorijos) vystomos vadovaujantis valstybei svarbių projektų teritorijų planavimo dokumentais arba vietovės lygmens bendrojo plano sprendiniais, jeigu jie neparengti, – savivaldybės lygmens bendrojo plano sprendiniais. Neurbanizuotos ir neurbanizuojamos teritorijos, kurioms parengti specialiosios paskirties projektai, vystomos vadovaujantis teritorijų planavimo dokumentais, tiek, kiek jie neprieštarauja specialiosios paskirties projektų sprendiniams.
+6. Krašto apsaugos tikslams skirtų teritorijų žemės valdytojai ir naudotojai vadovaujasi vietovės lygmens bendrojo plano sprendiniais, jeigu jis neparengtas, – savivaldybės lygmens bendrojo plano sprendiniais, o neurbanizuotose ir neurbanizuojamose teritorijose – ir specialiojo teritorijų planavimo dokumentais, tiek, kiek jie neprieštarauja karinės infrastruktūros projektų sprendiniams, o Investicijų įstatyme nurodytiems stambiems projektams įgyvendinti ar pritraukti skirtos teritorijos, kurioms specialiosios paskirties projektai neparengti, (toliau – stambiems projektams skirtos teritorijos) vystomos vadovaujantis valstybei svarbių projektų teritorijų planavimo dokumentais arba vietovės lygmens bendrojo plano sprendiniais, jeigu jie neparengti, – savivaldybės lygmens bendrojo plano sprendiniais. Neurbanizuotos ir neurbanizuojamos teritorijos, kurioms parengti specialiosios paskirties projektai, (išskyrus teritorijas, kurioms parengti valstybei svarbių projektų teritorijų planavimo dokumentai) vystomos vadovaujantis teritorijų planavimo dokumentais tiek, kiek jie neprieštarauja specialiosios paskirties projektų sprendiniams. Taikant valstybei svarbių projektų teritorijų planavimo dokumentų sprendinius, specialiosios paskirties projektų sprendiniai galioja tiek, kiek jie neprieštarauja valstybei svarbių projektų teritorijų planavimo dokumentų sprendiniams.
 Papildyta straipsnio dalimi:
 [Nr. XIII-1320](../../pakeitimai/2018/XIII-1320.md), 2018-06-27, paskelbta TAR 2018-07-04, i. k. 2018-11314
 Straipsnio dalies pakeitimai:
 [Nr. XIII-3163](../../pakeitimai/2020/XIII-2896.md), 2020-06-26, paskelbta TAR 2020-07-10, i. k. 2020-15495
 [Nr. XIV-1533](../../pakeitimai/2022/XIV-1533.md), 2022-11-17, paskelbta TAR 2022-11-29, i. k. 2022-24177
 [Nr. XIV-2564](../../pakeitimai/2024/XIV-2420--2024-05-01.md), 2024-04-23, paskelbta TAR 2024-04-26, i. k. 2024-07717
+[Nr. XV-480](../../pakeitimai/2025/XV-480.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17635
 
 5 straipsnis. Teritorijų planavimo dokumentų rūšys
 
@@ -1890,3 +1896,8 @@ Lietuvos Respublikos teritorijų planavimo įstatymo Nr. I-1120 6, 17, 18, 20, 2
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-384](../../pakeitimai/2025/XV-384.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12039
 Lietuvos Respublikos teritorijų planavimo įstatymo Nr. I-1120 1, 2 ir 23 straipsnių pakeitimo įstatymas
+
+32.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-480](../../pakeitimai/2025/XV-480.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17635
+Lietuvos Respublikos teritorijų planavimo įstatymo Nr. I-1120 1, 2 ir 4 straipsnių pakeitimo įstatymas
