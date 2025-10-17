@@ -4446,17 +4446,19 @@ Straipsnio pakeitimai:
 
 228 straipsnis. Piktnaudžiavimas
 
-1. Valstybės tarnautojas ar jam prilygintas asmuo, piktnaudžiavęs tarnybine padėtimi arba viršijęs įgaliojimus, jeigu dėl to didelės žalos patyrė valstybė, Europos Sąjunga, tarptautinė viešoji organizacija, juridinis ar fizinis asmuo,
-baudžiamas bauda arba areštu, arba laisvės atėmimu iki penkerių metų.
+1. Valstybės tarnautojas ar jam prilygintas asmuo, piktnaudžiavęs tarnybine padėtimi arba viršijęs įgaliojimus, jeigu dėl to didelę žalą patyrė valstybė, Europos Sąjunga, tarptautinė viešoji organizacija, juridinis ar fizinis asmuo,
+baudžiamas bauda arba areštu, arba laisvės atėmimu iki ketverių metų.
 
 2. Tas, kas padarė šio straipsnio 1 dalyje numatytą veiką siekdamas turtinės ar kitokios asmeninės naudos, jeigu nebuvo kyšininkavimo požymių,
-baudžiamas bauda arba laisvės atėmimu iki septynerių metų.
+baudžiamas bauda arba laisvės atėmimu iki šešerių metų.
 
 3. Už šiame straipsnyje numatytas veikas atsako ir juridinis asmuo.
-
 Straipsnio pakeitimai:
 [Nr. X-1233](../pakeitimai/2007/X-1233.md), 2007-06-28, Žin., 2007, Nr. 81-3309 (2007-07-21)
 [Nr. XI-1472](../pakeitimai/2011/XI-1472.md), 2011-06-21, Žin., 2011, Nr. 81-3959 (2011-07-05)
+
+Straipsnio pakeitimai:
+[Nr. XV-474](../pakeitimai/2025/XV-474.md), 2025-10-16, paskelbta TAR 2025-10-17, i. k. 2025-17375
 
 2281 straipsnis. Neteisėtas teisių į daiktą įregistravimas
 
@@ -7098,3 +7100,8 @@ Lietuvos Respublikos baudžiamojo kodekso 3, 60, 99, 100, 100-1, 100-2, 100-3, 1
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-204](../pakeitimai/2025/XV-204.md), 2025-05-15, paskelbta TAR 2025-05-20, i. k. 2025-08906
 Lietuvos Respublikos baudžiamojo kodekso 123-1 straipsnio ir priedo pakeitimo įstatymas
+
+71.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-474](../pakeitimai/2025/XV-474.md), 2025-10-16, paskelbta TAR 2025-10-17, i. k. 2025-17375
+Lietuvos Respublikos baudžiamojo kodekso 228 straipsnio pakeitimo įstatymas
