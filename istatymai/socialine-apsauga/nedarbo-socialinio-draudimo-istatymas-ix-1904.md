@@ -13,7 +13,12 @@ BENDROSIOS NUOSTATOS
 
 1 straipsnis. Įstatymo paskirtis
 
-Lietuvos Respublikos nedarbo socialinio draudimo įstatymas nustato nedarbo socialinio draudimo (toliau – nedarbo draudimas) teisinius santykius, asmenų, kurie draudžiami nedarbo draudimu, kategorijas, teisę į nedarbo socialinio draudimo išmoką (toliau – nedarbo draudimo išmoka) ir dalinio darbo išmoką, jų skyrimo, apskaičiavimo ir mokėjimo sąlygas, šios draudimo rūšies finansavimą, administravimą ir asmenų, dėl kurių kaltės neteisingai apskaičiuotos ir išmokėtos nedarbo draudimo ir dalinio darbo išmokos, atsakomybę.
+1. Lietuvos Respublikos nedarbo socialinio draudimo įstatymas nustato nedarbo socialinio draudimo (toliau – nedarbo draudimas) teisinius santykius, asmenų, kurie draudžiami nedarbo draudimu, kategorijas, teisę į nedarbo socialinio draudimo išmoką (toliau – nedarbo draudimo išmoka) ir dalinio darbo išmoką, jų skyrimo, apskaičiavimo ir mokėjimo sąlygas, šios draudimo rūšies finansavimą, administravimą ir asmenų, dėl kurių kaltės neteisingai apskaičiuotos ir išmokėtos nedarbo draudimo ir dalinio darbo išmokos, atsakomybę.
+
+2. Šio įstatymo nuostatos suderintos su Europos Sąjungos teisės aktais, nurodytais šio įstatymo priede.
+
+Straipsnio pakeitimai:
+[Nr. XV-500](../../pakeitimai/2025/XV-500.md), 2025-10-21, paskelbta TAR 2025-10-28, i. k. 2025-17895
 
 2 straipsnis. Nedarbo draudimas
 
@@ -122,10 +127,6 @@ Straipsnio dalies pakeitimai:
 [Nr. XIII-945](../../pakeitimai/2017/XIII-835.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21633
 [Nr. XIII-1340](../../pakeitimai/2018/XIII-1340.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11436
 [Nr. XIV-1532](../../pakeitimai/2022/XIV-1532.md), 2022-11-17, paskelbta TAR 2022-11-29, i. k. 2022-24176
-
-7. Ne viso mėnesio nedarbo draudimo išmoka apskaičiuojama pagal kalendorines to mėnesio, už kurį mokama nedarbo draudimo išmoka, dienas.
-Papildyta straipsnio dalimi:
-[Nr. XIII-2652](../../pakeitimai/2019/XIII-2652.md), 2019-12-12, paskelbta TAR 2019-12-21, i. k. 2019-20993
 
 9 straipsnis. Nedarbo draudimo išmokos mokėjimo sustabdymas ir nutraukimas
 
@@ -287,6 +288,20 @@ Nedarbo draudimo įmokų mokėjimo tvarką nustato Valstybinio socialinio draudi
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                            ROLANDAS PAKSAS
+
+Lietuvos Respublikos
+nedarbo socialinio
+draudimo įstatymo
+priedas
+
+ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
+
+2024 m. balandžio 24 d. Europos Parlamento ir Tarybos direktyva (ES) 2024/1233 dėl vienos prašymų išduoti vieną leidimą trečiųjų valstybių piliečiams gyventi ir dirbti valstybės narės teritorijoje teikimo procedūros ir dėl valstybėje narėje teisėtai gyvenančių trečiųjų valstybių darbuotojų bendrų teisių.
+
+__________________________
+
+Papildyta priedu:
+[Nr. XV-500](../../pakeitimai/2025/XV-500.md), 2025-10-21, paskelbta TAR 2025-10-28, i. k. 2025-17895
 
 Pakeitimai:
 
@@ -494,3 +509,8 @@ Lietuvos Respublikos nedarbo socialinio draudimo įstatymo Nr. IX-1904 7 ir 15 s
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2739](../../pakeitimai/2024/XIV-2739.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11576
 Lietuvos Respublikos nedarbo socialinio draudimo įstatymo Nr. IX-1904 5 straipsnio pakeitimo įstatymas
+
+20.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-500](../../pakeitimai/2025/XV-500.md), 2025-10-21, paskelbta TAR 2025-10-28, i. k. 2025-17895
+Lietuvos Respublikos nedarbo socialinio draudimo įstatymo Nr. IX-1904 1, 3, 5, 6, 8, 9, 11, 12, 17, 21 straipsnių pakeitimo, Įstatymo papildymo priedu ir 10 straipsnio pripažinimo netekusiu galios įstatymas
