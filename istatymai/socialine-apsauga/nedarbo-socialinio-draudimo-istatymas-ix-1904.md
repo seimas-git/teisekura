@@ -32,13 +32,16 @@ Straipsnio pakeitimai:
 
 1. Apdraustasis – fizinis asmuo, už kurį draudėjas įstatymų nustatyta tvarka privalo mokėti nedarbo draudimo įmokas. Šis asmuo šio įstatymo nustatytomis sąlygomis ir tvarka turi teisę gauti nedarbo draudimo išmoką arba dalinio darbo išmoką.
 
-2. Apdraustojo draudžiamosios pajamos – visos asmens pajamos ir kitos sumos, nuo kurių nustatyta tvarka priskaičiuotos ir privalo būti įmokėtos valstybinio socialinio draudimo įmokos nedarbo draudimui, taip pat priskaičiuotos nedarbo draudimo išmokos ir dalinio darbo išmokos, nustatytos šiame įstatyme, priskaičiuotos ligos (įskaitant darbdavio mokamas 2 pirmąsias ligos dienas), profesinės reabilitacijos, motinystės, tėvystės, vaiko priežiūros išmokos, nustatytos Lietuvos Respublikos ligos ir motinystės socialinio draudimo įstatyme, priskaičiuotos ligos dėl nelaimingo atsitikimo darbe arba profesinės ligos išmokos, nustatytos Lietuvos Respublikos nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatyme.
+2. Apdraustojo draudžiamosios pajamos – visos asmens pajamos ir kitos sumos, nuo kurių nustatyta tvarka priskaičiuotos ir privalo būti sumokėtos valstybinio socialinio draudimo įmokos nedarbo draudimui, taip pat priskaičiuotos dalinio darbo išmokos, nustatytos šiame įstatyme, priskaičiuotos ligos (įskaitant darbdavio mokamą išmoką už 2 pirmąsias ligos dienas), profesinės reabilitacijos, motinystės, tėvystės, vaiko priežiūros išmokos, nustatytos Lietuvos Respublikos ligos ir motinystės socialinio draudimo įstatyme, priskaičiuotos ligos dėl nelaimingo atsitikimo darbe arba profesinės ligos išmokos, nustatytos Lietuvos Respublikos nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatyme.
+Straipsnio dalies pakeitimai:
+[Nr. XV-500](../../pakeitimai/2025/XV-500.md), 2025-10-21, paskelbta TAR 2025-10-28, i. k. 2025-17895
 
 3. Draudėjas – juridinis asmuo, kita organizacija ar jų padalinys, taip pat fizinis asmuo, kurie privalo mokėti įstatymų nustatytas nedarbo draudimo įmokas.
 
-4. Nedarbo draudimo stažas – laikotarpiai, per kuriuos mokamos arba pagal įstatymus turėjo būti mokamos valstybinio socialinio draudimo įmokos nedarbo draudimui, taip pat laikotarpiai, per kuriuos apdraustasis gavo šio ir kitų socialinio draudimo įstatymų nustatytas nedarbo draudimo ir dalinio darbo išmokas, ligos (įskaitant darbdavio mokamas 2 pirmąsias ligos dienas), profesinės reabilitacijos, motinystės, tėvystės, vaiko priežiūros išmokas, mokamas vadovaujantis Ligos ir motinystės socialinio draudimo įstatymu, ligos dėl nelaimingų atsitikimų darbe arba profesinės ligos išmokas, mokamas vadovaujantis Nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatymu. Lietuvos Respublikos valstybinio socialinio draudimo įstatymo 5 straipsnio 2 dalyje nurodytų individualių įmonių savininkų, mažųjų bendrijų narių ir ūkinių bendrijų tikrųjų narių, kurie yra draudžiami nedarbo draudimu, nedarbo draudimo stažas nustatomas pagal sumokėtas nedarbo draudimo įmokas. Jeigu šios įmokos įmokėtos nuo Lietuvos Respublikos Vyriausybės patvirtintos minimaliosios mėnesinės algos dydžio sumos, įgyjamas vieno mėnesio nedarbo draudimo stažas. Tais atvejais, kai šios įmokos įmokėtos nuo mažesnės arba didesnės negu Lietuvos Respublikos Vyriausybės patvirtinta minimalioji mėnesinė alga sumos, nedarbo draudimo stažas nustatomas proporcingai mažesnis arba didesnis. Nedarbo draudimo stažas taip pat nustatomas pagal ligos, profesinės reabilitacijos, motinystės, tėvystės, vaiko priežiūros, ligos dėl nelaimingų atsitikimų darbe ir profesinių ligų, nedarbo ir dalinio darbo socialinio draudimo išmokų iš Valstybinio socialinio draudimo fondo biudžeto gavimo laikotarpius. Nedarbo draudimo stažas apskaičiuojamas Lietuvos Respublikos Vyriausybės patvirtintuose Nedarbo socialinio draudimo išmokų nuostatuose nustatyta tvarka.
+4. Nedarbo draudimo stažas – laikotarpiai, per kuriuos mokamos arba pagal įstatymus turėjo būti mokamos valstybinio socialinio draudimo įmokos nedarbo draudimui, taip pat laikotarpiai, per kuriuos apdraustasis gavo šio įstatymo nustatytas dalinio darbo išmokas, ligos (įskaitant darbdavio mokamą išmoką už 2 pirmąsias ligos dienas), profesinės reabilitacijos, motinystės, tėvystės, vaiko priežiūros išmokas, mokamas vadovaujantis Lietuvos Respublikos ligos ir motinystės socialinio draudimo įstatymu, ligos dėl nelaimingų atsitikimų darbe arba profesinės ligos išmokas, mokamas vadovaujantis Lietuvos Respublikos nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatymu. Lietuvos Respublikos valstybinio socialinio draudimo įstatymo 5 straipsnio 2 dalyje nurodytų individualių įmonių savininkų, mažųjų bendrijų narių ir ūkinių bendrijų tikrųjų narių, kurie yra draudžiami nedarbo draudimu, nedarbo draudimo stažas nustatomas pagal sumokėtas nedarbo draudimo įmokas. Jeigu šios įmokos sumokėtos nuo Lietuvos Respublikos Vyriausybės patvirtintos minimaliosios mėnesinės algos dydžio sumos, įgyjamas vieno mėnesio nedarbo draudimo stažas. Jeigu šios įmokos sumokėtos nuo mažesnės arba didesnės negu Lietuvos Respublikos Vyriausybės patvirtinta minimalioji mėnesinė alga sumos, nedarbo draudimo stažas nustatomas proporcingai mažesnis arba didesnis. Nedarbo draudimo stažas taip pat nustatomas pagal ligos, profesinės reabilitacijos, motinystės, tėvystės, vaiko priežiūros, ligos dėl nelaimingų atsitikimų darbe ir profesinių ligų, dalinio darbo socialinio draudimo išmokų iš Valstybinio socialinio draudimo fondo biudžeto gavimo laikotarpius. Nedarbo draudimo stažas apskaičiuojamas socialinės apsaugos ir darbo ministro nustatyta nedarbo draudimo išmokų skyrimo ir mokėjimo tvarka.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1340](../../pakeitimai/2018/XIII-1340.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11436
+[Nr. XV-500](../../pakeitimai/2025/XV-500.md), 2025-10-21, paskelbta TAR 2025-10-28, i. k. 2025-17895
 
 5. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Užimtumo įstatyme.
 
@@ -51,13 +54,16 @@ NEDARBO DRAUDIMO IŠMOKA
 
 5 straipsnis. Teisė į nedarbo draudimo išmoką
 
-1. Teisę į nedarbo draudimo išmoką turi Užimtumo tarnyboje prie Lietuvos Respublikos socialinės apsaugos ir darbo ministerijos (toliau – Užimtumo tarnyba) įsiregistravę šio įstatymo 4 straipsnyje nurodyti asmenys, kuriems suteiktas bedarbio statusas, jeigu Užimtumo tarnyba jiems nepasiūlė tinkamo darbo ar aktyvios darbo rinkos politikos priemonių ir jeigu jie atitinka bent vieną iš šių sąlygų:
+1. Teisę į nedarbo draudimo išmoką turi Užimtumo tarnyboje prie Lietuvos Respublikos socialinės apsaugos ir darbo ministerijos (toliau – Užimtumo tarnyba) įsiregistravę šio įstatymo 4 straipsnyje nurodyti asmenys, kuriems suteiktas bedarbio statusas, jeigu Užimtumo tarnyba jiems nepasiūlė tinkamo darbo ar aktyvios darbo rinkos politikos priemonių, jie dėl nedarbo draudimo išmokos skyrimo kreipiasi ne vėliau kaip per 12 mėnesių nuo bedarbio statuso įgijimo dienos ir atitinka bent vieną iš šių sąlygų:
 
-1) iki bedarbio statuso įgijimo dienos turi ne mažesnį kaip 12 mėnesių nedarbo draudimo stažą per paskutinius 30 mėnesių;
+1) iki bedarbio statuso įgijimo dienos yra įgiję ne trumpesnį kaip 12 mėnesių nedarbo draudimo stažą per paskutinius 24 mėnesius ir jiems netaikomas šios dalies 3 punktas;
 
-2) baigė privalomąją pradinę karo tarnybą ar alternatyviąją krašto apsaugos tarnybą arba buvo paleisti iš privalomosios pradinės karo tarnybos, kurios metu įgijo pagrindinį karinį parengtumą.
-Straipsnio punkto pakeitimai:
-[Nr. XIV-2739](../../pakeitimai/2024/XIV-2739.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11576
+2) baigė privalomąją pradinę karo tarnybą ar alternatyviąją krašto apsaugos tarnybą arba buvo paleisti iš privalomosios pradinės karo tarnybos, kurios metu įgijo pagrindinį karinį parengtumą;
+
+3) nuo laikotarpio, už kurį priskaičiuota ankstesnė nedarbo draudimo išmoka, pradžios iki bedarbio statuso įgijimo dienos jų įgytas nedarbo draudimo stažas yra ne trumpesnis kaip 12 mėnesių ir į laikotarpį nedarbo draudimo stažui apskaičiuoti patenka visas arba dalis laikotarpio, už kurį yra priskaičiuota ankstesnė nedarbo draudimo išmoka.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-500](../../pakeitimai/2025/XV-500.md), 2025-10-21, paskelbta TAR 2025-10-28, i. k. 2025-17895
 
 2. Šio straipsnio 1 dalies 2 punkte nurodyti bedarbiai turi teisę gauti nedarbo draudimo išmoką, kai jie įgyja bedarbio statusą ne vėliau kaip per 6 kalendorinius mėnesius po paleidimo iš privalomosios pradinės karo tarnybos ar alternatyviosios krašto apsaugos tarnybos.
 
@@ -69,9 +75,10 @@ Straipsnio pakeitimai:
 
 1. Nedarbo draudimo išmoka skiriama bedarbiais Užimtumo tarnyboje registruotiems asmenims ir pradedama mokėti nuo aštuntos po bedarbio statuso įgijimo dienos, išskyrus šio straipsnio 2 ir 3 dalyse nurodytus atvejus.
 
-2. Bedarbiams, nurodytiems šio įstatymo 5 straipsnio 1 dalies 1 punkte, atleistiems iš darbo (tarnybos) dėl darbuotojo (tarnautojo) kaltės, nedarbo draudimo išmoka pradedama mokėti praėjus 3 mėnesiams nuo įsiregistravimo Užimtumo tarnyboje dienos, tačiau ne anksčiau negu nuo bedarbio statuso įgijimo dienos.
+2. Bedarbiams, nurodytiems šio įstatymo 5 straipsnio 1 dalies 1 ir 3 punktuose, atleistiems iš darbo (tarnybos) dėl darbuotojo (tarnautojo) kaltės, nedarbo draudimo išmoka pradedama mokėti praėjus 3 mėnesiams nuo įsiregistravimo Užimtumo tarnyboje dienos, tačiau ne anksčiau negu nuo bedarbio statuso įgijimo dienos.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2072](../../pakeitimai/2023/XIV-2072.md), 2023-06-15, paskelbta TAR 2023-06-23, i. k. 2023-12584
+[Nr. XV-500](../../pakeitimai/2025/XV-500.md), 2025-10-21, paskelbta TAR 2025-10-28, i. k. 2025-17895
 
 3. Bedarbiams, gaunantiems ligos, profesinės reabilitacijos, motinystės, tėvystės, vaiko priežiūros ar ligos dėl nelaimingo atsitikimo darbe ar profesinės ligos socialinio draudimo išmoką, paskirtą iki bedarbio statuso įgijimo dienos, nedarbo draudimo išmoka pradedama mokėti ne anksčiau, negu baigiasi šių išmokų mokėjimo laikas.
 
@@ -96,48 +103,45 @@ Straipsnio dalies pakeitimai:
 
 1. Nedarbo draudimo išmoka apskaičiuojama kaip pastovios ir kintamos dalių suma.
 
-2. Pastovią nedarbo draudimo išmokos dalį sudaro 23,27 procento mėnesį, už kurį mokama nedarbo draudimo išmoka, galiojančios Lietuvos Respublikos Vyriausybės patvirtintos minimaliosios mėnesinės algos.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-1340](../../pakeitimai/2018/XIII-1340.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11436
+2. Pastovią nedarbo draudimo išmokos dalį sudaro 15 procentų mėnesį, už kurį mokama nedarbo draudimo išmoka, galiojančios Lietuvos Respublikos Vyriausybės patvirtintos minimaliosios mėnesinės algos.
 
 3. Kintama nedarbo draudimo išmokos dalis apskaičiuojama taip:
 
-1) pirmą–trečią nedarbo draudimo išmokos mokėjimo mėnesį – 38,79 procento apdraustojo vidutinių mėnesinių draudžiamųjų pajamų;
+1) pirmą–trečią nedarbo draudimo išmokos mokėjimo mėnesį – 45 procentai apdraustojo vidutinių mėnesinių draudžiamųjų pajamų;
 
-2) ketvirtą–šeštą nedarbo draudimo išmokos mokėjimo mėnesį – 31,03 procento apdraustojo vidutinių mėnesinių draudžiamųjų pajamų;
+2) ketvirtą–šeštą nedarbo draudimo išmokos mokėjimo mėnesį – 35 procentai apdraustojo vidutinių mėnesinių draudžiamųjų pajamų;
 
-3) septintą–devintą nedarbo draudimo išmokos mokėjimo mėnesį – 23,27 procento apdraustojo vidutinių mėnesinių draudžiamųjų pajamų.
-
-Straipsnio dalies pakeitimai:
-[Nr. XIII-417](../../pakeitimai/2017/XII-2471.md), 2017-06-06, paskelbta TAR 2017-06-14, i. k. 2017-10025
-[Nr. XIII-1340](../../pakeitimai/2018/XIII-1340.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11436
+3) septintą–devintą nedarbo draudimo išmokos mokėjimo mėnesį – 25 procentai apdraustojo vidutinių mėnesinių draudžiamųjų pajamų.
 
 4. Pratęsiant nedarbo draudimo išmokos mokėjimą šio įstatymo 12 straipsnio 1, 2 ir 5 dalyse numatytais atvejais, mokama nedarbo draudimo išmoka, kurios dydis lygus mokėjimo termino pabaigos dieną galiojusiam nedarbo draudimo išmokos dydžiui.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-2072](../../pakeitimai/2023/XIV-2072.md), 2023-06-15, paskelbta TAR 2023-06-23, i. k. 2023-12584
 
-5. Apdraustojo vidutinės mėnesinės draudžiamosios pajamos apskaičiuojamos kaip 30 mėnesių, praėjusių iki užpraeito kalendorinio mėnesio pabaigos nuo bedarbio statuso įgijimo dienos, vidurkis. Jeigu kurį nors mėnesį draudžiamųjų pajamų nėra, jos prilyginamos nuliui.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-417](../../pakeitimai/2017/XII-2471.md), 2017-06-06, paskelbta TAR 2017-06-14, i. k. 2017-10025
-[Nr. XIII-945](../../pakeitimai/2017/XIII-835.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21633
-[Nr. XIV-1532](../../pakeitimai/2022/XIV-1532.md), 2022-11-17, paskelbta TAR 2022-11-29, i. k. 2022-24176
+5. Apdraustojo vidutinės mėnesinės draudžiamosios pajamos apskaičiuojamos kaip 24 mėnesių, praėjusių iki užpraeito kalendorinio mėnesio pabaigos nuo bedarbio statuso įgijimo dienos, apdraustojo draudžiamųjų pajamų vidurkis. Jeigu kurį nors mėnesį draudžiamųjų pajamų nėra, jos prilyginamos nuliui.
 
-6. Kiekvienu iš šio straipsnio 3 dalyje nurodytų laikotarpių mokama nedarbo draudimo išmoka negali būti didesnė kaip 58,18 procento Valstybės duomenų agentūros skelbiamo vidutinio mėnesinio bruto darbo užmokesčio (įtraukiant ir individualių įmonių darbo užmokesčio duomenis) šalies ūkyje, galiojusio užpraeitą kalendorinį ketvirtį nuo bedarbio statuso įgijimo dienos.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-945](../../pakeitimai/2017/XIII-835.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21633
-[Nr. XIII-1340](../../pakeitimai/2018/XIII-1340.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11436
-[Nr. XIV-1532](../../pakeitimai/2022/XIV-1532.md), 2022-11-17, paskelbta TAR 2022-11-29, i. k. 2022-24176
+6. Paskirta nedarbo draudimo išmoka kiekvienu iš šio straipsnio 3 dalyje nurodytų laikotarpių negali būti didesnė kaip 70 procentų atitinkamų metų Lietuvos Respublikos valstybės socialinių fondų biudžetų rodiklių patvirtinimo įstatymu patvirtinto vidutinio šalies darbo užmokesčio, taikomo apdraustųjų asmenų valstybinio socialinio draudimo įmokų bazei apskaičiuoti tais metais, kuriais asmuo įgijo bedarbio statusą, ir negali būti mažesnė kaip 5 bazinės socialinės išmokos dydžiai, galiojantys mėnesį, už kurį mokama nedarbo draudimo išmoka.
+
+7. Ne viso mėnesio nedarbo draudimo išmoka apskaičiuojama pagal kalendorines to mėnesio, už kurį mokama nedarbo draudimo išmoka, dienas.
+
+Straipsnio pakeitimai:
+[Nr. XV-500](../../pakeitimai/2025/XV-500.md), 2025-10-21, paskelbta TAR 2025-10-28, i. k. 2025-17895
 
 9 straipsnis. Nedarbo draudimo išmokos mokėjimo sustabdymas ir nutraukimas
 
 1. Nedarbo draudimo išmokos mokėjimas sustabdomas, kai bedarbiui Užimtumo įstatymo nustatyta tvarka sustabdomas bedarbio statusas.
 
-2. Nedarbo draudimo išmokos mokėjimas nutraukiamas, kai bedarbiui Užimtumo įstatymo nustatyta tvarka panaikinamas bedarbio statusas, pasibaigia nedarbo draudimo išmokos mokėjimo terminas, jeigu jis negali būti pratęstas šio įstatymo nustatyta tvarka.
+2. Nedarbo draudimo išmokos mokėjimas nutraukiamas, kai:
 
-10 straipsnis. Pakartotinis nedarbo draudimo išmokos skyrimas
+1) bedarbiui Užimtumo įstatymo nustatyta tvarka panaikinamas bedarbio statusas – nuo bedarbio statuso panaikinimo dienos;
 
-Kai nedarbo draudimo išmokos mokėjimas buvo nutrauktas, nedarbo draudimo išmoka pakartotinai gali būti paskirta bedarbiui, atitinkančiam šio įstatymo 5 straipsnyje nustatytas sąlygas, pakartotinai įsiregistravusiam Užimtumo tarnyboje, įgijusiam bedarbio statusą ir pateikusiam prašymą skirti nedarbo draudimo išmoką, po 12 mėnesių nuo ankstesnės nedarbo draudimo išmokos mokėjimo nutraukimo dienos.
+2) pasibaigia nedarbo draudimo išmokos mokėjimo bedarbiui terminas, jeigu jis negali būti pratęstas šio įstatymo nustatyta tvarka, – nuo kitos dienos pasibaigus nedarbo draudimo išmokos mokėjimo terminui;
 
+3) bedarbis be pateisinamų priežasčių pažeidė sveikatos apsaugos ministro ir socialinės apsaugos ir darbo ministro nustatytą elgesio nedarbingumo metu tvarką – nuo dienos, kurią padarytas elgesio nedarbingumo metu tvarkos pažeidimas.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-500](../../pakeitimai/2025/XV-500.md), 2025-10-21, paskelbta TAR 2025-10-28, i. k. 2025-17895
+
+10 straipsnis. Neteko galios nuo 2026-07-01
+Straipsnio naikinimas:
+[Nr. XV-500](../../pakeitimai/2025/XV-500.md), 2025-10-21, paskelbta TAR 2025-10-28, i. k. 2025-17895
 Straipsnio pakeitimai:
 [Nr. XIII-945](../../pakeitimai/2017/XIII-835.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21633
 [Nr. XIV-1532](../../pakeitimai/2022/XIV-1532.md), 2022-11-17, paskelbta TAR 2022-11-29, i. k. 2022-24176
@@ -146,14 +150,17 @@ Straipsnio pakeitimai:
 
 1. Sustabdytos pagal šio įstatymo 9 straipsnio 1 dalį nedarbo draudimo išmokos mokėjimas atnaujinamas nuo tos dienos (įskaitytinai), nuo kurios atnaujinamas bedarbio statusas.
 
-2. Nutrauktos dėl Užimtumo įstatymo 24 straipsnio 4 dalies 1, 2, 4 ir 13 punktuose nustatytų atvejų nedarbo draudimo išmokos mokėjimas atnaujinamas visiems bedarbiams, iš naujo įgijusiems bedarbio statusą per 6 mėnesius po nedarbo draudimo išmokos mokėjimo nutraukimo, nuo bedarbio statuso įgijimo dienos.
+2. Nutrauktos pagal šio įstatymo 9 straipsnio 2 dalies 1 punktą nedarbo draudimo išmokos mokėjimas atnaujinamas bedarbiams, iš naujo įgijusiems bedarbio statusą, nuo bedarbio statuso įgijimo dienos, išskyrus atvejį, kai bedarbis įgyja teisę į nedarbo draudimo išmoką esant šio įstatymo 5 straipsnio 1 dalies 3 punkte nustatytai sąlygai.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-835](../../pakeitimai/2017/XIII-835.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20028
 [Nr. XIII-945](../../pakeitimai/2017/XIII-835.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21633
 [Nr. XIV-376](../../pakeitimai/2021/XIV-376.md), 2021-06-08, paskelbta TAR 2021-06-15, i. k. 2021-13641
 [Nr. XIV-1532](../../pakeitimai/2022/XIV-1532.md), 2022-11-17, paskelbta TAR 2022-11-29, i. k. 2022-24176
+[Nr. XV-500](../../pakeitimai/2025/XV-500.md), 2025-10-21, paskelbta TAR 2025-10-28, i. k. 2025-17895
 
-3. Nutrauktos nedarbo draudimo išmokos mokėjimo atnaujinimas pagal šio straipsnio 2 dalį gali būti taikomas du kartus.
+3. Neteko galios nuo 2026-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-500](../../pakeitimai/2025/XV-500.md), 2025-10-21, paskelbta TAR 2025-10-28, i. k. 2025-17895
 Straipsnio dalies pakeitimai:
 [Nr. XIV-376](../../pakeitimai/2021/XIV-376.md), 2021-06-08, paskelbta TAR 2021-06-15, i. k. 2021-13641
 
@@ -161,7 +168,9 @@ Straipsnio dalies pakeitimai:
 
 12 straipsnis. Nedarbo draudimo išmokos mokėjimo pratęsimas
 
-1. Bedarbiams, kuriems paskirtos arba atnaujintos nedarbo draudimo išmokos mokėjimo termino pabaigos dieną iki senatvės pensijos amžiaus yra likę ne daugiau kaip 5 metai, nedarbo draudimo išmokos mokėjimas pratęsiamas dar 2 mėnesiams, jeigu asmeniui nepaskirta išankstinė senatvės pensija pagal Lietuvos Respublikos valstybinių socialinio draudimo senatvės pensijų išankstinio mokėjimo įstatymą (iki 2017 m. gruodžio 31 d.) arba pagal Lietuvos Respublikos socialinio draudimo pensijų įstatymą (nuo 2018 m. sausio 1 d.).
+1. Bedarbiams, kuriems laikotarpio, už kurį jiems mokamos paskirtos arba atnaujintos nedarbo draudimo išmokos, pabaigos dieną iki socialinio draudimo senatvės pensijos amžiaus yra likę ne daugiau kaip 5 metai, nedarbo draudimo išmokos mokėjimas pratęsiamas dar 2 mėnesiams (toliau – pratęsimo terminas), jeigu jiems nepaskirta išankstinė socialinio draudimo senatvės pensija pagal Lietuvos Respublikos socialinio draudimo pensijų įstatymą. Nedarbo draudimo išmokos mokėjimas šioje dalyje nurodytiems bedarbiams pratęsiamas dar 4 mėnesiams, jeigu paskutinę pratęsimo termino laikotarpio, kurį jiems mokamos paskirtos ar atnaujintos nedarbo draudimo išmokos, dieną jie yra įgiję ne mažesnį kaip 20 metų pensijų socialinio draudimo stažą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-500](../../pakeitimai/2025/XV-500.md), 2025-10-21, paskelbta TAR 2025-10-28, i. k. 2025-17895
 
 2. Bedarbiams, nedarbo draudimo išmokos mokėjimo metu tapusiems laikinai nedarbingiems dėl ligos arba traumos, ir bedarbiams, kurie asmens sveikatos priežiūros įstaigose, teikiančiose dienos stacionaro ar stacionarinio priklausomybės ligų gydymo paslaugas, savanoriškai gydosi patologinį potraukį į azartinius lošimus, abstinencijos būklę dėl psichoaktyviųjų medžiagų vartojimo ir (ar) priklausomybės nuo psichoaktyviųjų medžiagų vartojimo sindromą, mokama jiems paskirta nedarbo draudimo išmoka. Pasibaigus paskirtos nedarbo draudimo išmokos mokėjimo trukmei, jos mokėjimo trukmė pratęsiama tiek kalendorinių dienų, kiek asmuo buvo laikinai nedarbingas, bet ne ilgiau kaip 30 kalendorinių dienų.
 Straipsnio dalies pakeitimai:
@@ -190,9 +199,13 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2072](../../pakeitimai/2023/XIV-2072.md), 2023-06-15, paskelbta TAR 2023-06-23, i. k. 2023-12584
 
-7. Bedarbiams, be pateisinamų priežasčių pažeidusiems elgesio nedarbingumo metu tvarką, nustatytą sveikatos apsaugos ministro ir socialinės apsaugos ir darbo ministro patvirtintose Elektroninių nedarbingumo pažymėjimų bei elektroninių nėštumo ir gimdymo atostogų pažymėjimų išdavimo taisyklėse, nedarbo draudimo išmokos mokėjimas nutraukiamas nuo tos dienos, kurią padarytas pažeidimas, Lietuvos Respublikos Vyriausybės patvirtintuose Nedarbo socialinio draudimo išmokų nuostatuose nustatyta tvarka.
+7. Neteko galios nuo 2026-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-500](../../pakeitimai/2025/XV-500.md), 2025-10-21, paskelbta TAR 2025-10-28, i. k. 2025-17895
 
-8. Nedarbo draudimo išmokos pratęsimo dėl ligos arba traumos, taip pat dėl nėštumo ir gimdymo atostogų sąlygos ir tvarka nustatyti Lietuvos Respublikos Vyriausybės patvirtintuose Nedarbo socialinio draudimo išmokų nuostatuose.
+8. Nedarbo draudimo išmokos mokėjimas pratęsiamas dėl ligos arba traumos, taip pat dėl nėštumo ir gimdymo atostogų socialinės apsaugos ir darbo ministro nustatyta nedarbo draudimo išmokų skyrimo ir mokėjimo tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-500](../../pakeitimai/2025/XV-500.md), 2025-10-21, paskelbta TAR 2025-10-28, i. k. 2025-17895
 
 13 straipsnis. Nedarbo draudimo išmokos mokėjimas kartu su kitomis socialinės apsaugos išmokomis
 
@@ -230,7 +243,9 @@ Teisę į dalinio darbo išmoką turi apdraustieji, kuriems Lietuvos Respublikos
 
 17 straipsnis. Dalinio darbo išmokos skyrimo ir mokėjimo sąlygos
 
-1. Jeigu yra Darbo kodekso 48 straipsnio 1 dalyje nustatytos aplinkybės, dėl dalinio darbo išmokos skyrimo darbuotojams darbdavys kreipiasi į Valstybinio socialinio draudimo fondo valdybos teritorinį skyrių, pateikdamas motyvuotą prašymą skirti dalinio darbo išmoką ir nurodydamas kiekvieno darbuotojo darbo laiko normos sutrumpinimą iki 50 procentų, planuojamą dalinio darbo pradžią, kuri negali būti ankstesnė kaip po 30 dienų nuo kreipimosi dienos, ir pabaigą. Prašymas skirti dalinio darbo išmoką svarstomas Valstybinio socialinio draudimo fondo taryboje. Valstybinio socialinio draudimo fondo valdybos teritorinis skyrius sprendimą dėl dalinio darbo išmokos skyrimo priima gavęs Valstybinio socialinio draudimo fondo tarybos išvadą. Valstybinio socialinio draudimo fondo valdybos teritorinis skyrius dalinio darbo išmoką skiria Lietuvos Respublikos Vyriausybės nustatyta tvarka. Pakartotinai dėl dalinio darbo išmokų skyrimo tam pačiam darbuotojui darbdavys į Valstybinio socialinio draudimo fondo valdybos teritorinį skyrių gali kreiptis ne anksčiau kaip po 12 mėnesių nuo dalinio darbo išmokų, skirtų pagal ankstesnį kreipimąsi, mokėjimo paskutinės dienos.
+1. Jeigu yra Darbo kodekso 48 straipsnio 1 dalyje nustatytos aplinkybės, dėl dalinio darbo išmokos skyrimo darbuotojams darbdavys kreipiasi į Valstybinio socialinio draudimo fondo valdybos teritorinį skyrių, pateikdamas motyvuotą prašymą skirti dalinio darbo išmoką ir nurodydamas kiekvieno darbuotojo darbo laiko normos sutrumpinimą iki 50 procentų, planuojamą dalinio darbo pradžią, kuri negali būti ankstesnė kaip po 30 dienų nuo kreipimosi dienos, ir pabaigą. Prašymas skirti dalinio darbo išmoką svarstomas Valstybinio socialinio draudimo fondo taryboje. Valstybinio socialinio draudimo fondo valdybos teritorinis skyrius sprendimą dėl dalinio darbo išmokos skyrimo priima gavęs Valstybinio socialinio draudimo fondo tarybos išvadą. Valstybinio socialinio draudimo fondo valdybos teritorinis skyrius dalinio darbo išmoką skiria socialinės apsaugos ir darbo ministro nustatyta dalinio darbo išmokų skyrimo ir mokėjimo tvarka. Pakartotinai dėl dalinio darbo išmokų skyrimo tam pačiam darbuotojui darbdavys į Valstybinio socialinio draudimo fondo valdybos teritorinį skyrių gali kreiptis ne anksčiau kaip po 12 mėnesių nuo dalinio darbo išmokų, skirtų pagal ankstesnį kreipimąsi, mokėjimo paskutinės dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-500](../../pakeitimai/2025/XV-500.md), 2025-10-21, paskelbta TAR 2025-10-28, i. k. 2025-17895
 
 2. Valstybinio socialinio draudimo fondo valdybos teritorinis skyrius sprendimą dėl dalinio darbo išmokos mokėjimo priima per 30 dienų nuo šio straipsnio 1 dalyje nurodytų dokumentų gavimo dienos.
 
@@ -279,7 +294,9 @@ Nedarbo draudimo įmokų mokėjimo tvarką nustato Valstybinio socialinio draudi
 
 21 straipsnis. Nedarbo draudimo ir dalinio darbo išmokas apskaičiuojanti, skirianti ir mokanti įstaiga ir atsakomybė už neteisingą išmokų apskaičiavimą ir išmokėjimą
 
-1. Nedarbo draudimo ir dalinio darbo išmokas apskaičiuoja, skiria ir moka Valstybinio socialinio draudimo fondo valdybos teritoriniai skyriai Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka.
+1. Nedarbo draudimo ir dalinio darbo išmokas apskaičiuoja, skiria ir moka Valstybinio socialinio draudimo fondo valdybos teritoriniai skyriai socialinės apsaugos ir darbo ministro nustatytomis nedarbo draudimo išmokų skyrimo ir mokėjimo tvarka bei dalinio darbo išmokų skyrimo ir mokėjimo tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-500](../../pakeitimai/2025/XV-500.md), 2025-10-21, paskelbta TAR 2025-10-28, i. k. 2025-17895
 
 2. Valstybinio socialinio draudimo fondo valdyba ir jos teritoriniai skyriai yra atsakingi už nedarbo draudimo ir dalinio darbo išmokų apskaičiavimą, skyrimą ir mokėjimą.
 
