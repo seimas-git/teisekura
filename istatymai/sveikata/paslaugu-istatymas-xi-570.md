@@ -152,9 +152,25 @@ Straipsnio punkto pakeitimai:
 
 8) įpareigojimas teikėjui teikiant paslaugą teikti ir kitas paslaugas.
 
-3. Rengdama teisės akto projektą, taip pat priėmusi teisės aktą, kuriame nustatyti šio straipsnio 2 dalyje nurodyti reikalavimai, Lietuvos Respublikos kompetentinga institucija Lietuvos Respublikos Vyriausybės nustatyta tvarka pateikia Lietuvos Respublikos Vyriausybės įgaliotai valstybės institucijai informaciją apie tokių reikalavimų nustatymą. Su šia informacija pateikiamas pagrindimas, kad nustatomi reikalavimai atitinka šio straipsnio 1 dalyje nurodytus principus.
+3. Rengdama teisės akto projektą, kuriame nustatomi šio straipsnio 2 dalyje nurodyti reikalavimai (toliau – vertinamieji reikalavimai), Lietuvos Respublikos kompetentinga institucija Vyriausybės nustatyta tvarka pateikia Vyriausybės įgaliotai valstybės institucijai informaciją apie tokių reikalavimų nustatymą. Su šia informacija pateikiamas pagrindimas, kad nustatomi vertinamieji reikalavimai atitinka šio straipsnio 1 dalyje nurodytus principus, ir nurodomos šių reikalavimų nustatymo priežastys.
+Straipsnio dalies pakeitimai:
+[Nr. XV-442](../../pakeitimai/2025/XV-442.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16788
 
-4. Lietuvos Respublikos Vyriausybės įgaliota valstybės institucija, gavusi iš Lietuvos Respublikos kompetentingos institucijos šio straipsnio 3 dalyje nurodytą informaciją, Lietuvos Respublikos Vyriausybės nustatyta tvarka praneša Europos Komisijai apie šio straipsnio 2 dalyje nurodytų reikalavimų nustatymą ir pateikia šių reikalavimų atitikties šio straipsnio 1 dalyje nurodytiems principams pagrindimą.
+31. Tais atvejais, kai Vyriausybės prašoma pateikti išvadą dėl Lietuvos Respublikos Seime svarstomo įstatymo projekto, institucija, rengianti Vyriausybės išvadą, Vyriausybės nustatyta tvarka pateikia Vyriausybės įgaliotai valstybės institucijai informaciją apie siūlymą nustatyti tokius reikalavimus ir nurodo, ar nustatomi vertinamieji reikalavimai atitinka šio straipsnio 1 dalyje nurodytus principus.
+Papildyta straipsnio dalimi:
+[Nr. XV-442](../../pakeitimai/2025/XV-442.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16788
+
+4. Vyriausybės įgaliota valstybės institucija, gavusi iš Lietuvos Respublikos kompetentingos institucijos ar institucijos, rengiančios Vyriausybės išvadą dėl Seime svarstomo įstatymo projekto, šio straipsnio 3 ar 31 dalyje nurodytą informaciją, Vyriausybės nustatyta tvarka praneša Europos Komisijai apie vertinamųjų reikalavimų nustatymą ir pateikia šių reikalavimų atitikties šio straipsnio 1 dalyje nurodytiems principams pagrindimą, išskyrus atvejus, kai iš institucijos, rengiančios Vyriausybės išvadą dėl Seime svarstomo įstatymo projekto, gauna informaciją, kad nustatomi vertinamieji reikalavimai neatitinka šio straipsnio 1 dalyje nurodytų principų. Teisės akto projektas, kuriame siūloma nustatyti vertinamuosius reikalavimus, gali būti priimamas po pranešimo Europos Komisijai pateikimo, išskyrus šio straipsnio 5 dalyje nustatytus atvejus.
+Straipsnio dalies pakeitimai:
+[Nr. XV-442](../../pakeitimai/2025/XV-442.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16788
+
+5. Tais atvejais, kai institucija, rengianti Vyriausybės išvadą dėl Seime svarstomo įstatymo projekto, Vyriausybės įgaliotai valstybės institucijai praneša, kad nustatomi vertinamieji reikalavimai neatitinka šio straipsnio 1 dalyje nurodytų principų, taip pat tais atvejais, kai vertinamieji reikalavimai buvo pasiūlyti Seime svarstant įstatymo projektą, dėl kurio nebuvo prašoma pateikti Vyriausybės išvados, pranešimą Europos Komisijai Vyriausybės įgaliota valstybės institucija teikia po įstatymo, kuriame nustatomi vertinamieji reikalavimai, priėmimo, gavusi iš Lietuvos Respublikos kompetentingos institucijos šio straipsnio 3 dalyje nurodytą informaciją.
+Papildyta straipsnio dalimi:
+[Nr. XV-442](../../pakeitimai/2025/XV-442.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16788
+
+6. Šio straipsnio 1 ir 2 dalys taikomos šio įstatymo 2 priedo 1 punkte nurodytas paslaugas reglamentuojantiems teisės aktams tik tais atvejais, kai jų taikymas netrukdo atlikti su tomis paslaugomis susijusių specialių užduočių.
+Papildyta straipsnio dalimi:
+[Nr. XV-442](../../pakeitimai/2025/XV-442.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16788
 
 5 straipsnis. Teisės teikti paslaugas įgijimui ir paslaugų teikimo veiklos vykdymui taikomos leidimų išdavimo tvarkos reglamentavimas
 
@@ -239,25 +255,50 @@ LAISVĖS TEIKTI PASLAUGAS ĮGYVENDINIMAS
 
 1. Valstybių narių teikėjams neribojama laisvė laikinai teikti paslaugas Lietuvos Respublikoje, išskyrus šio įstatymo 2 priede nurodytas sritis ir kitus šiame įstatyme nustatytus atvejus.
 
-2. Lietuvos Respublikos kompetentingos institucijos paslaugų teikimo laikinumą vertina atsižvelgdamos į paslaugų teikimo trukmę, reguliarumą, dažnumą ir tęstinumą, taip pat į konkrečios paslaugos ypatumus. Konkretūs tam tikrų paslaugų teikimo laikinumo vertinimo kriterijai nustatomi šių paslaugų teikimo veiklą reglamentuojančiuose teisės aktuose.
+2. Lietuvos Respublikos kompetentingos institucijos paslaugų teikimo laikinumą vertina kiekvienu paslaugų teikimo atveju atskirai atsižvelgdamos ne tik į paslaugų teikimo trukmę, bet ir į reguliarumą, dažnumą ir tęstinumą, taip pat į konkrečios paslaugos ypatumus.
 
-3. Laikinai Lietuvos Respublikoje paslaugas teikiantiems valstybių narių teikėjams Lietuvos Respublikos įstatymais gali būti nustatoma reikalavimų teisės teikti paslaugas įgijimui ir paslaugų teikimo veiklos vykdymui, tačiau jie negali pažeisti šių principų:
+3. Siekiant užtikrinti viešąją tvarką, nacionalinį ir (ar) visuomenės saugumą, visuomenės sveikatą ar aplinkos apsaugą, laikinai Lietuvos Respublikoje paslaugas teikiantiems valstybių narių teikėjams gali būti nustatoma reikalavimų teisės teikti paslaugas įgijimui ir paslaugų teikimo veiklos vykdymui, tačiau jie negali pažeisti šių principų:
 
-1) nediskriminavimo; t. y. reikalavimai negali tiesiogiai ar netiesiogiai diskriminuoti teikėją dėl pilietybės, gyvenamosios vietos ar valstybės narės, kurioje teikėjas yra įsteigtas;
+1) nediskriminavimo, t. y. reikalavimai negali tiesiogiai ar netiesiogiai diskriminuoti valstybės narės teikėjo dėl pilietybės, gyvenamosios vietos ar valstybės narės, kurioje teikėjas yra įsteigtas;
 
-2) būtinumo; t. y. reikalavimai privalo būti pagrįsti viešosios tvarkos, visuomenės saugumo, visuomenės sveikatos ar aplinkos apsaugos tikslais;
+2) būtinumo, t. y. reikalavimai privalo būti pagrįsti viešosios tvarkos, nacionalinio ir (ar) visuomenės saugumo, visuomenės sveikatos ar aplinkos apsaugos tikslais;
 
-3) proporcingumo; t. y. reikalavimai privalo būti proporcingi ir tinkami siekiamam tikslui įgyvendinti ir neriboti laisvės teikti paslaugas daugiau, negu to reikia siekiamam tikslui įgyvendinti.
+3) proporcingumo, t. y. reikalavimai privalo būti proporcingi ir tinkami siekiamam tikslui įgyvendinti ir neriboti laisvės teikti paslaugas daugiau negu to reikia siekiamam tikslui įgyvendinti.
 
-4. Tais atvejais, kai, laikantis šio straipsnio 3 dalyje nustatytų principų, prieš pradedant laikinai teikti paslaugas Lietuvos Respublikoje reikalaujama gauti leidimą, negali būti reikalaujama pakartotinai įvykdyti tokius pat arba iš esmės panašius reikalavimus ir (arba) kontrolės priemones, kuriuos valstybės narės teikėjas jau yra įvykdęs kitoje valstybėje narėje arba Lietuvos Respublikoje gaudamas kitą leidimą. Toks teikėjas, kartu su prašymu dėl leidimo išdavimo, tiesiogiai Lietuvos Respublikos kompetentingai institucijai arba per kontaktinį centrą pateikia visą būtiną informaciją apie šiuos teikėjo kitoje valstybėje narėje arba Lietuvos Respublikoje įvykdytus reikalavimus.
+4. Laikinai Lietuvos Respublikoje paslaugas teikiantiems valstybių narių teikėjams negali būti nustatomi šie reikalavimai teisės teikti paslaugas įgijimui ir paslaugų teikimo veiklos vykdymui, išskyrus atvejus, kai tai pagrindžiama šio straipsnio 3 dalyje nustatytais tikslais ir principais:
 
-5. Rengdama teisės akto projektą, taip pat priėmusi teisės aktą, kuriame nustatomi ar panaikinami šio straipsnio 3 dalyje nurodyti reikalavimai, Lietuvos Respublikos kompetentinga institucija Lietuvos Respublikos Vyriausybės nustatyta tvarka pateikia Lietuvos Respublikos Vyriausybės įgaliotai institucijai informaciją apie tokių reikalavimų nustatymą ar panaikinimą. Su šia informacija pateikiamas nustatytų reikalavimų pagrindimas viešosios tvarkos, visuomenės saugumo, visuomenės sveikatos ar aplinkos apsaugos tikslais ir jų atitiktis šio straipsnio 3 dalyje nurodytiems principams arba pateikiamos tokių reikalavimų panaikinimo priežastys.
+1) reikalavimas valstybės narės teikėjui būti įsisteigusiam Lietuvos Respublikoje;
 
-6. Lietuvos Respublikos Vyriausybės įgaliota institucija, gavusi iš Lietuvos Respublikos kompetentingos institucijos šio straipsnio 5 dalyje nurodytą informaciją, Lietuvos Respublikos Vyriausybės nustatyta tvarka praneša Europos Komisijai apie šio straipsnio 3 dalyje nurodytų reikalavimų nustatymą ar panaikinimą ir pateikia tokių nustatytų reikalavimų atitikties šio straipsnio 3 ir 5 dalių nuostatoms pagrindimą arba nurodo reikalavimų panaikinimo priežastis.
+2) įpareigojimas valstybės narės teikėjui gauti iš Lietuvos Respublikos kompetentingos institucijos leidimą, išskyrus Europos Sąjungos teisės aktuose nustatytus atvejus;
+
+3) draudimas valstybės narės teikėjui Lietuvos Respublikos teritorijoje sukurti tam tikros formos ar rūšies infrastruktūrą, įskaitant biurus arba kontoras, reikalingas valstybės narės teikėjui atitinkamoms paslaugoms teikti;
+
+4) specifinių valstybės narės teikėjo ir gavėjo susitarimų, kurie apriboja savarankiškai dirbančių asmenų paslaugų teikimą arba neleidžia jiems jų teikti, taikymas;
+
+5) valstybės narės teikėjo pareiga turėti specialų tapatybės dokumentą, reikalingą paslaugų teikimo veiklai vykdyti, išduotą Lietuvos Respublikos kompetentingų institucijų;
+
+6) reikalavimas naudoti įrangą ir medžiagas, kurios yra sudedamoji teikiamų paslaugų dalis, išskyrus būtinus sveikatos ir saugos darbe reikalavimus;
+
+7) laisvės teikti paslaugas apribojimai, nurodyti šio įstatymo 11 straipsnyje.
+
+5. Rengdama teisės akto projektą, kuriame nustatomi ar panaikinami reikalavimai, taikomi laikinai Lietuvos Respublikoje paslaugas teikiantiems valstybių narių teikėjams, Lietuvos Respublikos kompetentinga institucija Vyriausybės nustatyta tvarka pateikia Vyriausybės įgaliotai valstybės institucijai informaciją apie tokių reikalavimų nustatymą ar panaikinimą. Su šia informacija pateikiamas nustatomų reikalavimų pagrindimas viešosios tvarkos, nacionalinio ir (ar) visuomenės saugumo, visuomenės sveikatos ar aplinkos apsaugos tikslais ir jų atitiktis šio straipsnio 3 dalyje nurodytiems principams arba pateikiamos tokių reikalavimų panaikinimo priežastys.
+
+6. Tais atvejais, kai Vyriausybės prašoma pateikti išvadą dėl Seime svarstomo įstatymo projekto, institucija, rengianti Vyriausybės išvadą, Vyriausybės nustatyta tvarka pateikia Vyriausybės įgaliotai valstybės institucijai informaciją apie siūlymą nustatyti reikalavimus, taikomus laikinai Lietuvos Respublikoje paslaugas teikiantiems valstybių narių teikėjams, ir nurodo, ar nustatomi reikalavimai atitinka šio straipsnio 3 dalyje nurodytus principus ir yra pagrįsti viešosios tvarkos, nacionalinio ir (ar) visuomenės saugumo, visuomenės sveikatos ar aplinkos apsaugos tikslais.
+
+7. Vyriausybės įgaliota valstybės institucija, gavusi iš Lietuvos Respublikos kompetentingos institucijos ar institucijos, rengiančios Vyriausybės išvadą dėl Seime svarstomo įstatymo projekto, šio straipsnio 5 ar 6 dalyje nurodytą informaciją, Vyriausybės nustatyta tvarka praneša Europos Komisijai apie šio straipsnio 5 ar 6 dalyje nurodytų reikalavimų nustatymą ar panaikinimą ir pateikia tokių reikalavimų atitikties šio straipsnio 3 dalies nuostatoms pagrindimą arba nurodo reikalavimų panaikinimo priežastis, išskyrus atvejus, kai iš institucijos, rengiančios Vyriausybės išvadą dėl Seime svarstomo įstatymo projekto, gauna informaciją, kad nustatomi reikalavimai neatitinka šio straipsnio 3 dalyje nurodytų principų ar (ir) nėra pagrįsti bent vienu iš viešosios tvarkos, nacionalinio ir (ar) visuomenės saugumo, visuomenės sveikatos ar aplinkos apsaugos tikslų. Teisės akto projektas, kuriame siūloma nustatyti reikalavimus, taikomus laikinai Lietuvos Respublikoje paslaugas teikiantiems valstybių narių teikėjams, gali būti priimamas po pranešimo Europos Komisijai pateikimo, išskyrus šio straipsnio 8 ir 9 dalyse nustatytus atvejus.
+
+8. Jeigu teisės akto projektu yra nustatomas bent vienas iš šio straipsnio 4 dalyje nurodytų reikalavimų, taikomų laikinai Lietuvos Respublikoje paslaugas teikiantiems valstybių narių teikėjams, teisės akto projektas gali būti priimamas ne anksčiau kaip po 3 mėnesių nuo pranešimo Europos Komisijai pateikimo, jeigu Europos Komisija nepriima sprendimo, kad reikalavimai, apie kuriuos pranešta, negali būti priimti.
+
+9. Tais atvejais, kai institucija, rengianti Vyriausybės išvadą dėl Seime svarstomo įstatymo projekto, Vyriausybės įgaliotai valstybės institucijai praneša, kad nustatomi reikalavimai, taikomi laikinai Lietuvos Respublikoje paslaugas teikiantiems valstybių narių teikėjams, neatitinka šio straipsnio 3 dalyje nurodytų principų ar (ir) nėra pagrįsti bent vienu iš viešosios tvarkos, nacionalinio ir (ar) visuomenės saugumo, visuomenės sveikatos ar aplinkos apsaugos tikslų, taip pat tais atvejais, kai tie reikalavimai buvo pasiūlyti nustatyti Seime, svarstant įstatymo projektą, dėl kurio nebuvo paprašyta pateikti Vyriausybės išvados, pranešimą Europos Komisijai Vyriausybės įgaliota valstybės institucija teikia po įstatymo, kuriame nustatomi reikalavimai, taikomi laikinai Lietuvos Respublikoje paslaugas teikiantiems valstybių narių teikėjams, priėmimo, gavusi iš Lietuvos Respublikos kompetentingos institucijos šio straipsnio 5 dalyje nurodytą informaciją.
+
+Straipsnio pakeitimai:
+[Nr. XV-442](../../pakeitimai/2025/XV-442.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16788
 
 10 straipsnis. Laisvės teikti paslaugas apribojimai išimtiniais atvejais
 
-1. Lietuvos Respublikos kompetentinga institucija, nesilaikydama šio įstatymo 9 straipsnio 1, 2 ir 3 dalyse nustatytų reikalavimų, konkrečiam valstybės narės teikėjui, laikinai teikiančiam paslaugas Lietuvos Respublikoje, išimtiniais atvejais įstatymų nustatyta tvarka gali taikyti laisvę teikti paslaugas ribojančias priemones, susijusias su jo teikiamų paslaugų saugumo užtikrinimu. Konkrečios priemonės nustatomos tam tikrų paslaugų teikimo veiklą reglamentuojančiuose teisės aktuose.
+1. Lietuvos Respublikos kompetentinga institucija, nesilaikydama šio įstatymo 9 straipsnio 1–4 dalyse nustatytų reikalavimų, valstybės narės teikėjui, laikinai teikiančiam paslaugas Lietuvos Respublikoje, išimtiniais atvejais įstatymų nustatyta tvarka gali taikyti laisvę teikti paslaugas ribojančias priemones, susijusias su jo teikiamų paslaugų saugumo užtikrinimu. Konkrečios priemonės nustatomos tam tikrų paslaugų teikimo veiklą reglamentuojančiuose teisės aktuose.
+Straipsnio dalies pakeitimai:
+[Nr. XV-442](../../pakeitimai/2025/XV-442.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16788
 
 2. Laisvę teikti paslaugas ribojančias priemones šio straipsnio 1 dalyje nurodytu atveju galima taikyti tik laikantis šio įstatymo 27 straipsnyje nustatytos tvarkos ir šiomis sąlygomis:
 
