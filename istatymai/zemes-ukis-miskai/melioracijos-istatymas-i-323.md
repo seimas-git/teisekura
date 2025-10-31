@@ -13,7 +13,10 @@ BENDROSIOS NUOSTATOS
 
 1 straipsnis. Įstatymo paskirtis
 
-Šis Įstatymas nustato melioracijos statinių nuosavybės santykius, žemės savininkų ir kitų naudotojų teises ir pareigas, susijusias su melioracijos statinių statyba, naudojimu ir apsauga, taip pat melioracijos organizavimą, valdymą, projektavimą, ekspertizę, melioruotos žemės ir melioracijos statinių apskaitą bei melioracijos finansavimo tvarką.
+Šis įstatymas nustato melioracijos statinių nuosavybės santykius, žemės savininkų ir kitų naudotojų teises ir pareigas, susijusias su melioracijos statinių statyba, naudojimu ir apsauga, taip pat melioracijos organizavimą, valdymą, projektavimą, ekspertizę, melioruotos žemės ir melioracijos statinių apskaitą, melioracijos statinių nurašymą bei melioracijos finansavimo tvarką.
+
+Straipsnio pakeitimai:
+[Nr. XV-282](../../pakeitimai/2025/XV-282.md), 2025-06-16, paskelbta TAR 2025-06-20, i. k. 2025-11278
 
 2 straipsnis. Pagrindinės šio Įstatymo sąvokos
 
@@ -27,9 +30,15 @@ BENDROSIOS NUOSTATOS
 
 5. Melioracijos statiniai – melioracijai naudojami įvairūs statiniai (grioviai, slenksčiai, greitvietės, vandens pralaidos, drenažo rinktuvai ir sausintuvai, siurblinės, tvenkinių žemės užtvankos, pylimai, drėkinimo vamzdynai, šuliniai, vandens nuleistuvai ir kiti).
 
-6. Melioruota žemė – žemės sklypas su įrengta ir veikiančia melioracijos sistema bei įgyvendintomis kultūrtechninėmis, agromelioracinėmis ir kitomis priemonėmis, sudarančiomis palankias sąlygas žemdirbystei vystyti.
+6. Melioruota žemė – žemės plotas, kuriame drėgmės režimas reguliuojamas melioracijos sistema.
+Straipsnio dalies pakeitimai:
+[Nr. XV-282](../../pakeitimai/2025/XV-282.md), 2025-06-16, paskelbta TAR 2025-06-20, i. k. 2025-11278
 
 7. Ūkinė melioracijos sistema – grupė melioracijos statinių, esančių viename melioruotos žemės sklype.
+
+8. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatyme, Lietuvos Respublikos statybos įstatyme, Lietuvos Respublikos žemės įstatyme.
+Papildyta straipsnio dalimi:
+[Nr. XV-282](../../pakeitimai/2025/XV-282.md), 2025-06-16, paskelbta TAR 2025-06-20, i. k. 2025-11278
 
 II SKYRIUS
 MELIORACIJOS STATINIŲ NUOSAVYBĖ
@@ -91,11 +100,17 @@ MELIORACIJOS PROJEKTAVIMAS, STATYBA, EKSPERTIZĖ, MELIORUOTOS ŽEMĖS IR MELIORA
 Straipsnio dalies pakeitimai:
 [Nr. XIII-3131](../../pakeitimai/2020/XIII-3131.md), 2020-06-25, paskelbta TAR 2020-07-09, i. k. 2020-15376
 
-2. Melioracijos darbų ir melioracijos statinių naudojimo valstybinę priežiūrą atlieka žemės ūkio ministro įgaliota institucija.
+2. Žemės ūkio ministro įgaliota institucija žemės ūkio ministro nustatyta tvarka:
+
+1) atlieka melioracijos darbų ir melioracijos statinių naudojimo valstybinę priežiūrą;
+
+2) kontroliuoja ir koordinuoja valstybei nuosavybės teise priklausančių melioracijos statinių rekonstravimo darbų investicijų projektų, finansuojamų valstybės biudžeto, Europos Sąjungos struktūrinių fondų ir kitomis teisėtai gautomis lėšomis, rengimą.
+
 Straipsnio dalies pakeitimai:
 [Nr. XI-787](../../pakeitimai/2010/XI-787.md), 2010-04-27, Žin., 2010, Nr. 54-2650 (2010-05-11), i. k. 1101010ISTA00XI-787
 [Nr. XIV-1308](../../pakeitimai/2022/XIV-1308.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15635
 [Nr. XIV-2069](../../pakeitimai/2023/XIV-2069.md), 2023-06-15, paskelbta TAR 2023-06-26, i. k. 2023-12752
+[Nr. XV-282](../../pakeitimai/2025/XV-282.md), 2025-06-16, paskelbta TAR 2025-06-20, i. k. 2025-11278
 
 3. Valstybei nuosavybės teise priklausančius melioracijos statinius patikėjimo teise valdo ir naudoja savivaldybės.
 
@@ -115,7 +130,10 @@ Straipsnio dalies pakeitimai:
 
 9 straipsnis. Melioruotos žemės ir melioracijos statinių apskaita
 
-Melioruotos žemės ir melioracijos statinių apskaita yra sudėtinė žemės informacinės sistemos dalis ir apima visumą žinių apie teisinę, geografinę ir ūkinę melioruotos žemės ir melioracijos statinių būklę. Melioruotos žemės ir melioracijos statinių apskaitos tvarką nustato Žemės ūkio ministerija.
+Melioruotos žemės ir melioracijos statinių apskaita yra sudedamoji Žemės įstatymo 35 straipsnio 2 dalies 3 punkte nurodyto rinkinio dalis. Melioruotos žemės ir melioracijos statinių apskaitos tvarką nustato žemės ūkio ministras.
+
+Straipsnio pakeitimai:
+[Nr. XV-282](../../pakeitimai/2025/XV-282.md), 2025-06-16, paskelbta TAR 2025-06-20, i. k. 2025-11278
 
 V SKYRIUS
 MELIORACIJOS FINANSAVIMAS
@@ -127,6 +145,22 @@ MELIORACIJOS FINANSAVIMAS
 2. Vyriausybės arba jos įgaliotos institucijos nustatyta tvarka valstybė teikia finansinę paramą melioruotos žemės savininkams melioracijos statinių statybos, rekonstravimo, remonto ir priežiūros darbams atlikti. Tam tikslui naudojamos valstybės biudžeto, Europos Sąjungos struktūrinių ir kitų fondų lėšos.
 
 3. Valstybei nuosavybės teise priklausančių melioracijos statinių rekonstravimą dėl būtinumo statyti inžinerinius statinius, nesusijusius su žemės melioravimu, finansuoja inžinerinių statinių statytojai. Kitų melioracijos statinių rekonstravimą dėl būtinumo statyti inžinerinius statinius, nesusijusius su žemės melioravimu, finansuoja inžinerinių statinių statytojai, jeigu nesusitariama kitaip.
+
+VI SKYRIUS
+MELIORACIJOS STATINIŲ NURAŠYMAS
+
+11 straipsnis. Melioracijos statinių nurašymas
+
+1. Nurašyti valstybei nuosavybės teise priklausantys urbanizuotose ir (ar) urbanizuojamose teritorijose esantys drenažo rinktuvai, kurie statybos metu buvo įrengti iš aplinkai ir žmogaus sveikatai nekenksmingų medžiagų ir kurių išardymo išlaidos viršija liekamųjų medžiagų vertę, neišardomi, paliekami savaime sunykti.
+
+2. Nurašyti valstybei nuosavybės teise priklausantys grioviai ir (ar) sureguliuoti upeliai neišardomi, paliekami savaime atsikurti.
+
+3. Pagrindinė žemės ūkio paskirties žemės naudojimo paskirtis, išskyrus šio straipsnio 1 dalyje nustatytą atvejį, keičiama tik nurašius, išardžius bei likvidavus šio įstatymo 3 straipsnio 2 dalyje nurodytus valstybei nuosavybės teise priklausančius urbanizuotose ir (ar) urbanizuojamose teritorijose esančius melioracijos statinius ir savivaldybės tarybai priėmus sprendimą dėl šių melioracijos statinių likvidavimo. Jeigu keičiant pagrindinę žemės ūkio paskirties žemės naudojimo paskirtį šio įstatymo 3 straipsnio 2 dalyje nurodytų valstybei nuosavybės teise priklausančių melioracijos statinių išardymas bei likvidavimas darys žalą kitų asmenų interesams, turtui ir (ar) gamtinei aplinkai, šiuos melioracijos statinius privačios žemės savininkas, savivaldybė ar valstybinės žemės naudotojas privalo iškelti į kitą vietą arba kitaip pertvarkyti parengęs melioracijos statinių iškėlimo projektą vadovaudamasis žemės ūkio ministro nustatyta tvarka.
+
+4. Nurašius melioracijos statinius, melioracijos statiniai ir melioruota žemė išbraukiami iš melioruotos žemės ir melioracijos statinių apskaitos.
+
+Papildyta skyriumi:
+[Nr. XV-282](../../pakeitimai/2025/XV-282.md), 2025-06-16, paskelbta TAR 2025-06-20, i. k. 2025-11278
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
@@ -178,3 +212,8 @@ Lietuvos Respublikos melioracijos įstatymo Nr. I-323 7 straipsnio pakeitimo įs
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2069](../../pakeitimai/2023/XIV-2069.md), 2023-06-15, paskelbta TAR 2023-06-26, i. k. 2023-12752
 Lietuvos Respublikos melioracijos įstatymo Nr. I-323 7 straipsnio pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-282](../../pakeitimai/2025/XV-282.md), 2025-06-16, paskelbta TAR 2025-06-20, i. k. 2025-11278
+Lietuvos Respublikos melioracijos įstatymo Nr. I-323 1, 2, 7 ir 9 straipsnių pakeitimo ir Įstatymo papildymo VI skyriumi įstatymas
