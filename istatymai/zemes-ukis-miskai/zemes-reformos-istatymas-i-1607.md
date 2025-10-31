@@ -259,7 +259,11 @@ Straipsnio punkto pakeitimai:
 
 9) neteko galios nuo 2015-01-01;
 
-10) yra valstybinės reikšmės vandens telkiniuose esančios salos (išskyrus natūra grąžinamas salas).
+10) yra valstybinės reikšmės vandens telkiniuose esančios salos (išskyrus natūra grąžinamas salas);
+
+11) Žemės įstatymo 131 straipsnyje numatyta tvarka įtraukta į rezervuotų investicinių valstybinės žemės sklypų sąrašą.
+Papildyta straipsnio punktu:
+[Nr. XV-385](../../pakeitimai/2025/XV-385.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12040
 
 Straipsnio pakeitimai:
 Nr. VIII-1757, 00.06.27, Žin., 2000, Nr.56-1649 (00.07.12)
@@ -768,3 +772,8 @@ Lietuvos Respublikos žemės reformos įstatymo Nr. I-1607 8, 9, 15, 16, 17, 18,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-213](../../pakeitimai/2025/XV-213.md), 2025-05-15, paskelbta TAR 2025-05-28, i. k. 2025-09428
 Lietuvos Respublikos žemės reformos įstatymo Nr. I-1607 8, 9, 10, 13 ir 19 straipsnių pakeitimo įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-385](../../pakeitimai/2025/XV-385.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12040
+Lietuvos Respublikos žemės reformos įstatymo Nr. I-1607 13 straipsnio pakeitimo įstatymas
