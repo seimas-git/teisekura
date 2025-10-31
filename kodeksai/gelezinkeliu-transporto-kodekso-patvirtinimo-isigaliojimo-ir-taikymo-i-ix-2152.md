@@ -1825,9 +1825,10 @@ Straipsnio dalies pakeitimai:
 
 2. Papildomos paslaugos yra šios:
 
-1) traukos srovės, už kurią sąskaitose faktūrose užmokestis nurodomas atskirai nuo užmokesčio už minimalųjį prieigos paketą, apskaičiuoto už naudojimąsi elektros energijos tiekimo įrenginiais, traukos srovei užtikrinti, tiekimas;
+1) traukos srovės, išskyrus elektros energiją, iš kontaktinio geležinkelių tinklo į geležinkelių riedmenis, tiekimo užtikrinimas;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-632](../pakeitimai/2021/XIV-632.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24225
+[Nr. XV-390](../pakeitimai/2025/XV-389.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12144
 
 2) keleivinių traukinių šildymas prieš kelionę;
 
@@ -1855,7 +1856,9 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1858](../pakeitimai/2016/XII-2488.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00218
 
-6. Jeigu šio Kodekso 303 straipsnio 2 dalies 1 punkte nurodytai su geležinkelių transportu susijusiai papildomai paslaugai gauti geležinkelio įmonė (vežėjas) geležinkelių paslaugų įrenginio operatoriumi pasirenka nepriklausomą tiekėją, nurodytą Lietuvos Respublikos elektros energetikos įstatyme, apie šį pasirinkimą geležinkelio įmonės (vežėjo) pasirinktas nepriklausomas tiekėjas ne vėliau kaip per 10 darbo dienų nuo naudojimosi geležinkelių paslaugų įrenginiais sutarties su geležinkelio įmone (vežėju) sudarymo dienos informuoja viešosios geležinkelių infrastruktūros valdytoją.
+6. Neteko galios nuo 2025-11-01
+Straipsnio dalies naikinimas:
+[Nr. XV-390](../pakeitimai/2025/XV-389.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12144
 Papildyta straipsnio dalimi:
 [Nr. XIV-632](../pakeitimai/2021/XIV-632.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24225
 
@@ -1878,7 +1881,9 @@ Straipsnio dalies pakeitimai:
 [Nr. XIII-1858](../pakeitimai/2016/XII-2488.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00218
 [Nr. XIV-632](../pakeitimai/2021/XIV-632.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24225
 
-41. Jeigu šio Kodekso 303 straipsnio 2 dalies 1 punkte nurodytą su geležinkelių transportu susijusią papildomą paslaugą teikia geležinkelių paslaugų įrenginio operatorius, kuris yra ir viešosios geležinkelių infrastruktūros valdytojas, užmokestis už šią paslaugą negali būti mažesnis už šios paslaugos teikimo išlaidas.
+41. Neteko galios nuo 2025-11-01
+Straipsnio dalies naikinimas:
+[Nr. XV-390](../pakeitimai/2025/XV-389.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12144
 Papildyta straipsnio dalimi:
 [Nr. XIV-632](../pakeitimai/2021/XIV-632.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24225
 
@@ -1887,6 +1892,29 @@ Papildyta straipsnio dalimi:
 6. Geležinkelių paslaugų įrenginių operatoriai privalo įrodyti geležinkelio įmonei (vežėjui), kad jų pagal šio straipsnio 1–4 dalis nustatyti užmokesčiai, kuriuos geležinkelio įmonė (vežėjas) turi sumokėti geležinkelių paslaugų įrenginių operatoriams pagal pateiktas sąskaitas, atitinka geležinkelių paslaugų įrenginių operatoriaus nustatytą ir taikytą šių užmokesčių nustatymo metodiką ir Tinklo nuostatus, jeigu informacija apie šią metodiką buvo nurodyta Tinklo nuostatuose.
 
 7. Geležinkelių paslaugų įrenginių operatoriai viešosios geležinkelių infrastruktūros valdytojui teikia informaciją apie jų pagal šio straipsnio 1–4 dalis nustatytus užmokesčius, kurie turi būti nurodyti Tinklo nuostatuose, arba nurodo interneto svetainę, kurioje ši informacija prieinama neatlygintinai elektroniniu formatu.
+
+305 straipsnis. Traukos srovės iš kontaktinio geležinkelių tinklo į geležinkelių riedmenis tiekimo ypatumai
+
+1. Elektros energijos tiekimui, kuris reikalingas šio Kodekso 303 straipsnio 2 dalies 1 punkte nurodytai su geležinkelių transportu susijusiai papildomai paslaugai gauti, geležinkelio įmonė (vežėjas) gali pasirinkti viešosios geležinkelių infrastruktūros valdytoją arba nepriklausomą elektros energijos tiekėją, kaip jis yra suprantamas pagal Lietuvos Respublikos elektros energetikos įstatymą.
+
+2. Geležinkelio įmonei (vežėjui) pasirinkus nepriklausomą elektros energijos tiekėją, geležinkelio įmonės (vežėjo) pasirinktas nepriklausomas elektros energijos tiekėjas ne vėliau kaip prieš 10 darbo dienų iki elektros energijos pirkimo–pardavimo sutarties su geležinkelio įmone (vežėju) įsigaliojimo dienos arba šioje sutartyje nurodytos elektros energijos tiekimo pradžios dienos, jeigu šios dienos nesutampa, apie šį pasirinkimą informuoja viešosios geležinkelių infrastruktūros valdytoją.
+
+3. Elektros energijos tiekimui, kuris yra būtinas šio Kodekso 303 straipsnio 2 dalies 1 punkte nurodytai su geležinkelių transportu susijusiai papildomai paslaugai gauti, taikomas Elektros energetikos įstatymas, išskyrus atvejus, kai šį elektros energijos tiekimą užtikrina viešosios geležinkelių infrastruktūros valdytojas, parduodamas savo gaunamą elektros energiją.
+
+4. Jeigu elektros energiją geležinkelio įmonei (vežėjui) tiekia viešosios geležinkelių infrastruktūros valdytojas, viešosios geležinkelių infrastruktūros valdytojo taikomas užmokestis už tiekiamą elektros energiją negali būti mažesnis už užmokestį, kurį viešosios geležinkelių infrastruktūros valdytojas sumoka už jam tiekiamą elektros energiją.
+
+5. Viešosios geležinkelių infrastruktūros valdytojo išlaidos, patirtos dėl elektros energijos praradimo teikiant šio Kodekso 303 straipsnio 2 dalies 1 punkte nurodytą su geležinkelių transportu susijusią papildomą paslaugą, priskiriamos šios paslaugos teikimo išlaidoms viešosios geležinkelių infrastruktūros valdytojo nustatyta ir jo interneto svetainėje paskelbta tvarka.
+
+6. Gavęs šio straipsnio 2 dalyje nurodytą informaciją, viešosios geležinkelių infrastruktūros valdytojas ir nepriklausomas elektros energijos tiekėjas sudaro bendradarbiavimo sutartį, kurioje nustatomi šios sutarties šalių tarpusavio santykiai ir bendradarbiavimo principai apskaitant ir tarpusavyje perduodant duomenis apie geležinkelio įmonių (vežėjų) sunaudotą elektros energiją. Šioje dalyje nurodytos sutarties tipinę formą parengia ir savo interneto svetainėje paskelbia viešosios geležinkelių infrastruktūros valdytojas.
+
+7. Tais atvejais, kai geležinkelio įmonės (vežėjo) pasirinktas nepriklausomas elektros energijos tiekėjas dėl elektros energijos pirkimo–pardavimo sutartyje numatytų priežasčių nutraukia elektros energijos tiekimą ir geležinkelio įmonė (vežėjas) nepasirenka kito nepriklausomo elektros energijos tiekėjo, šio Kodekso 303 straipsnio 2 dalies 1 punkte nurodytai su geležinkelių transportu susijusiai papildomai paslaugai gauti būtiną elektros energijos tiekimą užtikrina viešosios geležinkelių infrastruktūros valdytojas, o dėl tokio elektros energijos tiekimo patirtas viešosios geležinkelių infrastruktūros valdytojo išlaidas padengia geležinkelio įmonė (vežėjas), kuriai elektros energijos tiekimą, būtiną šio Kodekso 303 straipsnio 2 dalies 1 punkte nurodytai su geležinkelių transportu susijusiai papildomai paslaugai gauti, užtikrina viešosios geležinkelių infrastruktūros valdytojas.
+
+8. Geležinkelių riedmenų, kuriuose neįrengtos elektros energijos apskaitos sistemos, sunaudotos elektros energijos kiekis apskaitomas, geležinkelių riedmenyse įrengtų energijos apskaitos sistemų perduodamų duomenų apie sunaudotą elektros energiją netikslumai fiksuojami ir vertinami viešosios geležinkelių infrastruktūros valdytojo nustatyta ir jo interneto svetainėje paskelbta tvarka.
+
+9. Šio straipsnio nuostatos mutatis mutandis taikomos teikiant traukos srovės iš kontaktinio geležinkelių tinklo į geležinkelių riedmenis tiekimo paslaugą šio Kodekso 28 straipsnio 3 dalyje nurodytoms įmonėms.
+
+Papildyta straipsniu:
+[Nr. XV-390](../pakeitimai/2025/XV-389.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12144
 
 Papildyta skirsniu:
 [Nr. XII-2488](../pakeitimai/2016/XII-2488.md), 2016-06-23, paskelbta TAR 2016-07-04, i. k. 2016-18458
@@ -2277,6 +2305,76 @@ Krovinių siuntėjai (gavėjai), per nustatytą laiką neatsiskaitę už vežim�
 1. Ieškiniai dėl reikalavimų, kylančių iš vežimo sutarties, pareiškiami teismui, jeigu šalių sutartys nenustato kitaip. Ieškovas iki ieškinio pareiškimo gali pateikti pretenziją geležinkelio įmonei (vežėjui). Pretenzija turi būti išnagrinėta per 3 mėnesius nuo jos pateikimo geležinkelio įmonei (vežėjui) dienos.
 
 2. Ieškiniai dėl reikalavimų, atsirandančių iš vežimo sutarties, gali būti pareiškiami per vienus metus nuo dienos, kurią ieškovas sužinojo ar turėjo sužinoti apie savo teisių pažeidimą. Pretenzijos pareiškimas pratęsia ieškinio senaties terminą 3 mėnesiams.
+
+AŠTUNTASIS SKIRSNIS
+ATSAKOMYBĖ UŽ GELEŽINKELIŲ TRANSPORTO VEIKLOS REIKALAVIMŲ PAŽEIDIMUS
+
+68 straipsnis. Rinkos reguliuotojo veiksmai nustačius pažeidimą
+
+1. Rinkos reguliuotojas, nustatęs, kad viešosios geležinkelių infrastruktūros valdytojas, geležinkelių paslaugų įrenginių operatorius ar geležinkelio įmonė (vežėjas) (toliau – rinkos dalyvis) nesilaikė ar nesilaiko tiesiogiai taikomų Europos Sąjungos teisės aktų, reglamentuojančių geležinkelių transporto veiklą, ar šio Kodekso, jo įgyvendinamųjų teisės aktų reikalavimų, už kurių priežiūrą yra atsakingas rinkos reguliuotojas, nevykdo rinkos reguliuotojo sprendimo ar netinkamai vykdo šį sprendimą (toliau – pažeidimas), raštu praneša rinkos dalyviui apie nustatytą pažeidimą ir suteikia jam galimybę pateikti paaiškinimus per ne trumpesnį kaip 10 darbo dienų terminą nuo pranešimo gavimo dienos.
+
+2. Rinkos reguliuotojas turi teisę reikalauti, kad pažeidimas būtų nutrauktas nedelsiant ar per rinkos reguliuotojo nustatytą terminą. Rinkos reguliuotojas šio Kodekso 70 straipsnio 2 dalyje nustatyta tvarka skiria įspėjimą ar baudą net ir tuo atveju, jeigu pažeidimas buvo nutrauktas.
+
+69 straipsnis. Pažeidimo nagrinėjimo procesas
+
+Pažeidimo nagrinėjimo procesas inicijuojamas, apie pažeidimo nagrinėjimą rinkos dalyviui pranešama, teisė susipažinti su pažeidimo nagrinėjimo proceso medžiaga įgyvendinama, pažeidimas nagrinėjamas, sprendimas dėl įspėjimo ar baudos skyrimo priimamas, sprendimas skirti įspėjimą ar baudą skundžiamas mutatis mutandis taikant Lietuvos Respublikos elektroninių ryšių įstatymo 85 straipsnio 2 ir 3 dalių, 86, 88, 89, 92, 93 ir 94 straipsnių nuostatas.
+
+70 straipsnis. Pažeidimo nagrinėjimo ir įspėjimo ar baudos paskyrimo terminai
+
+1. Rinkos dalyvio padarytas pažeidimas turi būti išnagrinėtas ne vėliau kaip per 2 mėnesius nuo šio Kodekso 68 straipsnio 1 dalyje nurodyto pranešimo apie nustatytą pažeidimą pateikimo dienos.
+
+2. Įspėjimas ar bauda turi būti paskirti ne vėliau kaip per 2 metus nuo pažeidimo padarymo dienos, o trunkamojo pažeidimo atveju – per 2 metus nuo jo paaiškėjimo dienos.
+
+71 straipsnis. Įspėjimas ir bauda
+
+1. Rinkos reguliuotojas rinkos dalyviui skiria:
+
+1) už rinkos reguliuotojo sprendimų nevykdymą ar netinkamą vykdymą, tiesiogiai taikomų Europos Sąjungos teisės aktų, reglamentuojančių geležinkelių transporto veiklą, ar už šio Kodekso, jo įgyvendinamųjų teisės aktų reikalavimų, už kurių priežiūrą yra atsakingas rinkos reguliuotojas, nesilaikymą iki 15 000 eurų baudą, o jeigu toks pažeidimas yra trunkamasis arba tęstinis, – iki 1 500 eurų baudą už kiekvieną pažeidimo vykdymo arba tęsimo dieną;
+
+2) už informacijos rinkos reguliuotojui tiesiogiai taikomuose Europos Sąjungos teisės aktuose, šiame Kodekse, jo įgyvendinamuosiuose teisės aktuose nustatyta tvarka nepateikimą ar pateikimą ne laiku, taip pat netikslios, klaidinančios ar ne visos informacijos pateikimą rinkos reguliuotojui – iki 2 000 eurų baudą.
+
+2. Jeigu pažeidimo nagrinėjimo metu rinkos reguliuotojas nustato, kad padarytas šio straipsnio 1 dalyje numatytas pažeidimas yra mažareikšmis, tai yra rinkos dalyvis nepadarė esminės žalos kitų rinkos dalyvių interesams ir Lietuvos valstybei, nutraukė pažeidimą, pašalino pažeidimo padarinius, o teisės aktų reikalavimų laikymasis, atsižvelgiant į pažeidimo faktines aplinkybes ir vadovaujantis teisingumo bei protingumo principais, gali būti užtikrintas ne skiriant baudą, o kitais būdais ir (ar) priemonėmis, rinkos reguliuotojas skiria įspėjimą.
+
+3. Už tą patį pažeidimą gali būti skiriama tik viena sankcija (įspėjimas arba bauda).
+
+72 straipsnis. Baudos dydžio nustatymas
+
+1. Skiriant baudą, atsižvelgiama į:
+
+1) kaltę;
+
+2) pažeidimo pobūdį ir jo trukmę;
+
+3) pažeidimu kitiems rinkos dalyviams ir (ar) kitiems asmenims padarytos žalos dydį;
+
+4) rinkos dalyvio atsakomybę lengvinančias ar sunkinančias aplinkybes;
+
+5) rinkos dalyviui dėl pažeidimo tekusių pajamų dydį;
+
+6) kiekvieno rinkos dalyvio įtaką pažeidimo padarymui, kai pažeidimą padaro keli rinkos dalyviai.
+
+2. Konkretus baudos dydis nustatomas pagal šio Kodekso 71 straipsnio 1 dalyje nustatytas maksimalias baudos dydžių ribas, įvertinus aplinkybes, nurodytas šio straipsnio 1 dalyje. Konkretus skiriamos baudos dydis nustatomas pirmiausia apskaičiuojant bazinį baudos dydį, kuris lygus 50 procentų šio Kodekso 71 straipsnyje nurodytos maksimalios už pažeidimą galimos skirti baudos dydžio. Jeigu yra nustatoma vien tik atsakomybę lengvinančių aplinkybių, bazinis baudos dydis mažinamas, o jeigu yra nustatoma vien tik atsakomybę sunkinančių aplinkybių, bazinis baudos dydis didinamas. Jeigu yra nustatoma ir atsakomybę lengvinančių, ir atsakomybę sunkinančių aplinkybių, baudos dydis nustatomas atsižvelgiant į jų kiekį ir reikšmingumą.
+
+3. Nustatant pažeidimu rinkos dalyviams ir (ar) kitiems asmenims padarytos žalos dydį, atsižvelgiama į pažeidimo sukeltas pasekmes (kai tai įmanoma nustatyti), turto netekimą arba sugadinimą, patirtas išlaidas (tiesioginius nuostolius), taip pat negautas pajamas, kurios galėjo būti gautos, jeigu nebūtų buvę pažeidimo, ir išlaidas, skirtas žalos prevencijai ar žalai sumažinti.
+
+4. Įvertinant kiekvieno rinkos dalyvio įtaką pažeidimo padarymui, kai pažeidimą padaro keli rinkos dalyviai, atsižvelgiama į tai, ar rinkos dalyvis buvo pažeidimo iniciatorius, ar darant pažeidimą jis atliko aktyvų ar pasyvų vaidmenį, taip pat į rinkos dalyvio užimamą rinkos dalį.
+
+5. Atsakomybę lengvinančiomis aplinkybėmis laikoma tai, kad rinkos dalyviai, padarę pažeidimą, savo noru užkirto kelią žalai atsirasti, ėmėsi veiksmų žalai sumažinti, padėjo rinkos reguliuotojui pažeidimo tyrimo metu, atlygino nuostolius ir (ar) pašalino padarytą žalą.
+
+6. Atsakomybę sunkinančiomis aplinkybėmis laikoma tai, kad rinkos dalyviai kliudė vykdyti tyrimą, slėpė padarytą pažeidimą, tęsė pažeidimą nepaisydami rinkos reguliuotojo įpareigojimo pašalinti pažeidimą.
+
+73 straipsnis. Rinkos reguliuotojo sprendimo skirti baudą vykdymas
+
+1. Rinkos dalyvis, kuriam skirta bauda, privalo ją sumokėti į valstybės biudžetą ne vėliau kaip per 60 darbo dienų nuo sprendimo skirti baudą gavimo dienos.
+
+2. Kai yra motyvuotas rinkos dalyvio, kuriam skirta bauda, prašymas, rinkos reguliuotojas, atsižvelgęs į asmens turtinę padėtį, kitas reikšmingas aplinkybes, turi teisę baudos ar jos dalies mokėjimą atidėti iki 6 mėnesių nuo sprendimo skirti baudą priėmimo dienos.
+
+3. Rinkos reguliuotojo sprendimas dėl baudos skyrimo yra vykdomasis dokumentas. Jeigu šis sprendimas neįvykdomas per nustatytą terminą, jis pateikiamas vykdyti antstoliams Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka. Sprendimas turi būti pateikiamas vykdyti ne vėliau kaip per vienus metus nuo šio straipsnio 1 ar 2 dalyje nustatyto termino pabaigos.
+
+4. Įspėjimo ar baudos skyrimas neatleidžia ūkio subjekto, kuriam paskirtas įspėjimas ar bauda, nuo rinkos reguliuotojo sprendimo, už kurio nevykdymą paskirtas įspėjimas ar bauda, vykdymo.
+
+Papildyta skirsniu:
+[Nr. XV-390](../pakeitimai/2025/XV-389.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12144
 
 Lietuvos Respublikos
 geležinkelių transporto
