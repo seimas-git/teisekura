@@ -8174,7 +8174,9 @@ TURTO PATIKĖJIMO TEISĖ
 
 4.107 straipsnis. Turto patikėjimo teisės subjektai
 
-1. Turto patikėjimo teisės subjektai (patikėtiniai) Lietuvos Respublikoje yra valstybės ar savivaldybių įmonės, įstaigos ir organizacijos, taip pat gali būti kiti juridiniai ir fiziniai asmenys.
+1. Turto patikėjimo teisės subjektai (patikėtiniai) Lietuvos Respublikoje yra įstatymų nustatyti valstybės ar savivaldybių turto patikėjimo teisės subjektai, taip pat gali būti kiti juridiniai ir fiziniai asmenys.
+Straipsnio dalies pakeitimai:
+[Nr. XV-529](../pakeitimai/2025/XV-443.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19761
 
 2. Patikėtojas ar keli patikėtojai gali skirti vieną ar keletą patikėtinių, nustatyti jų skyrimo ar keitimo tvarką.
 
@@ -8184,7 +8186,9 @@ Turto patikėjimo teisės atsiradimo pagrindas gali būti: įstatymas, administr
 
 4.109 straipsnis. Turto patikėjimo teisės turinys
 
-1. Valstybės ar savivaldybės įmonės, įstaigos, organizacijos valdo, naudoja atitinkamai valstybės ar savivaldybės joms perduotą turtą, juo disponuoja savo įstatuose (nuostatuose), taip pat valstybės ar savivaldybių įmonių, įstaigų, organizacijų veiklą reglamentuojančiuose norminiuose aktuose nustatyta tvarka bei sąlygomis, nepažeisdamos įstatymų ir kitų asmenų teisių bei interesų.
+1. Valstybės ar savivaldybių turto valdytojai jiems patikėjimo teise perduotą atitinkamai valstybės ar savivaldybių turtą valdo, naudoja ir juo disponuoja įstatymų nustatyta tvarka bei sąlygomis, nepažeisdami įstatymų ir kitų asmenų teisių bei interesų.
+Straipsnio dalies pakeitimai:
+[Nr. XV-529](../pakeitimai/2025/XV-443.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19761
 
 2. Kiti juridiniai ir fiziniai asmenys valdo, naudoja patikėtojo jiems perduotą turtą bei disponuoja juo tiek, tokia tvarka bei sąlygomis, kaip nustatyta turto perdavimo patikėjimo teise sutartyje, testamente, teismo sprendime ar įstatyme.
 
@@ -20123,7 +20127,9 @@ Papildyta straipsnio dalimi:
 
 1. Patikėjimo teisės objektais gali būti nekilnojamieji ir kilnojamieji daiktai, vertybiniai popieriai ar kitoks turtas.
 
-2. Valstybės ar savivaldybės turtas, kurį patikėjimo teise valdo, naudoja ar juo disponuoja valstybės ar savivaldybės įmonė, įstaiga ar organizacija, negali būti perduotas kitam asmeniui patikėjimo teise, išskyrus atvejus, kai ta įmonė, įstaiga ar organizacija likviduojama ar reorganizuojama, taip pat kitus įstatymo nustatytus atvejus.
+2. Valstybės ar savivaldybių turtas, kurį patikėjimo teise valdo, naudoja ar kuriuo disponuoja valstybės ar savivaldybių turto valdytojai, negali būti perduotas kitam asmeniui patikėjimo teise, išskyrus atvejus, kai valstybės ar savivaldybių turto valdytojas likviduojamas arba reorganizuojamas, taip pat kitus įstatymo nustatytus atvejus.
+Straipsnio dalies pakeitimai:
+[Nr. XV-529](../pakeitimai/2025/XV-443.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19761
 
 6.957 straipsnis. Patikėjimo teisės steigėjas (patikėtojas)
 
