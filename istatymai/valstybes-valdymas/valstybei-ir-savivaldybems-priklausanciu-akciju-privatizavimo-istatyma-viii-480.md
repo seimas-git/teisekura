@@ -31,7 +31,9 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1373](../../pakeitimai/2022/XIV-1373.md), 2022-06-30, paskelbta TAR 2022-07-11, i. k. 2022-15202
 
-5. Privatizavimo objekto valdytojas – centralizuotai valdomo valstybės turto valdytojas ar kita Lietuvos Respublikos valstybės įstaiga ar įmonė, ar savivaldybė, patikėjimo ar nuosavybės teise valdantys, naudojantys privatizavimo objektą ir juo disponuojantys.
+5. Privatizavimo objekto valdytojas – centralizuotai valdomo valstybės turto valdytojas arba kitas įstatymuose nustatytas patikėjimo teisės subjektas, patikėjimo teise valdantis, naudojantis privatizavimo objektą ir juo disponuojantis.
+Straipsnio dalies pakeitimai:
+[Nr. XV-534](../../pakeitimai/2025/XV-534.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19766
 
 6. Privatizavimo sandoris – vadovaujantis šiuo įstatymu sudaryta sutartis, pagal kurią privatizavimo objekto valdytojas įsipareigoja perduoti privatizavimo objektą potencialaus pirkėjo nuosavybėn, o potencialus pirkėjas įsipareigoja sumokėti sutartyje nustatytą pinigų sumą ir (ar) įvykdyti kitus sutartyje nustatytus įsipareigojimus.
 
@@ -76,36 +78,37 @@ Straipsnio dalies pakeitimai:
 2. Centralizuotai valdomo valstybės turto valdytojas:
 
 1) parengia privatizavimo objektų sąrašo projektą ir teikia jį Vyriausybei tvirtinti, šio įstatymo 10 straipsnio 12 dalyje nustatytu atveju tvirtina valstybei perduotų akcijų privatizavimo sąrašą;
-Straipsnio punkto pakeitimai:
-[Nr. XIV-1373](../../pakeitimai/2022/XIV-1373.md), 2022-06-30, paskelbta TAR 2022-07-11, i. k. 2022-15202
 
-2) nustato privatizavimo objekto privatizavimo būdą ir atskiro objekto (arba objektų grupės) privatizavimo sąlygas;
+2) valdo, naudoja patikėjimo teise perduotas į Vyriausybės patvirtintą privatizavimo objektų sąrašą įtrauktų akcinių bendrovių ir uždarųjų akcinių bendrovių valstybei nuosavybės teise priklausančias akcijas ir jomis disponuoja;
 
-3) viešuosius pirkimus reglamentuojančių teisės aktų nustatyta tvarka sudaro viešojo pirkimo–pardavimo sutartis privatizavimo užduotims atlikti (įskaitant privatizavimo objektų vertinimą);
+3) nustato privatizavimo objekto privatizavimo būdą ir atskiro objekto (arba objektų grupės) privatizavimo sąlygas;
 
-4) šio įstatymo 12 straipsnyje nustatytais atvejais duoda leidimą valstybės valdomos įmonės sudaromiems sandoriams arba jiems nepritaria;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-1169](../../pakeitimai/2018/XIII-1169.md), 2018-05-17, paskelbta TAR 2018-05-29, i. k. 2018-08642
+4) viešuosius pirkimus reglamentuojančių teisės aktų nustatyta tvarka sudaro viešojo pirkimo–pardavimo sutartis privatizavimo užduotims atlikti (įskaitant privatizavimo objektų vertinimą);
 
-5) leidžia informacinį biuletenį, kuriame turi būti skelbiama šio įstatymo 11 straipsnyje nustatyta informacija apie privatizavimo objektą, rengia kitus reklaminius dokumentus ir organizuoja privatizavimo objekto reklamą Lietuvoje ar užsienyje;
+5) šio įstatymo 12 straipsnyje nustatytais atvejais duoda leidimą valstybės valdomos įmonės sudaromiems sandoriams arba jiems nepritaria;
 
-6) valstybės vardu pasirašo privatizavimo sandorius;
+6) leidžia informacinį biuletenį, kuriame skelbiama šio įstatymo 11 straipsnyje nustatyta informacija apie privatizavimo objektą, rengia kitus reklaminius dokumentus ir organizuoja privatizavimo objekto reklamą Lietuvoje ar užsienyje;
 
-7) kontroliuoja privatizavimo sandorių vykdymą, iki bus įvykdytos visos privatizavimo sandorio sąlygos;
+7) valstybės vardu pasirašo privatizavimo sandorius;
 
-8) perduoda privatizavimo objektus įsigijusiems asmenims nuosavybės teisės perdavimo patvirtinimo dokumentus;
+8) kontroliuoja privatizavimo sandorių vykdymą, iki kol įvykdomos visos privatizavimo sandorio sąlygos;
 
-9) informuoja vertybinių popierių sąskaitų tvarkytoją ir uždarąją akcinę bendrovę, kurios valstybei (savivaldybei) priklausančios akcijos privatizuojamos, kai ji pati tvarko nematerialių akcijų savininkų asmeninių vertybinių popierių apskaitą arba registruoja materialių akcijų savininkus, apie įvykusį valstybei (savivaldybei) priklausančių akcijų privatizavimo sandorį;
+9) perduoda privatizavimo objektus įsigijusiems asmenims nuosavybės teisės perdavimo patvirtinimo dokumentus;
 
-10) sudaro sutartis su savivaldybėmis dėl joms nuosavybės teise priklausančių akcijų privatizavimo, taip pat turi teisę sudaryti sutartis su kitais privatizuojamo objekto akcininkais dėl valstybei (savivaldybei) nuosavybės teise priklausančių akcijų pardavimo viešo akcijų pardavimo būdu, viešo aukciono būdu arba akcijų pardavimo uždarosios akcinės bendrovės akcininkams būdu, Vyriausybės nustatyta tvarka, kartu su šių akcininkų akcijomis;
+10) informuoja vertybinių popierių sąskaitų tvarkytoją ir uždarąją akcinę bendrovę, kurios valstybei (savivaldybei) priklausančios akcijos privatizuojamos, kai ji pati tvarko nematerialių akcijų savininkų asmeninių vertybinių popierių apskaitą arba registruoja materialių akcijų savininkus, apie įvykusį valstybei (savivaldybei) priklausančių akcijų privatizavimo sandorį;
 
-11) kaupia duomenis apie valstybei ir savivaldybėms priklausančių akcijų privatizavimo sandorius;
+11) sudaro sutartis su savivaldybėmis dėl joms nuosavybės teise priklausančių akcijų privatizavimo, taip pat turi teisę sudaryti sutartis su kitais privatizuojamo objekto akcininkais dėl valstybei (savivaldybei) nuosavybės teise priklausančių akcijų pardavimo viešo akcijų pardavimo būdu, viešo aukciono būdu arba akcijų pardavimo uždarosios akcinės bendrovės akcininkams būdu Vyriausybės nustatyta tvarka kartu su šių akcininkų akcijomis;
 
-12) atstovauja valstybei teisme dėl valstybės turto privatizavimo;
+12) kaupia duomenis apie valstybei ir savivaldybėms priklausančių akcijų privatizavimo sandorius;
 
-13) kreipiasi į teismą dėl valstybės valdomos įmonės sudarytų sandorių, pažeidžiančių šį ir kitus įstatymus, pripažinimo negaliojančiais ir dėl nuostolių atlyginimo.
-Straipsnio punkto pakeitimai:
-[Nr. XIII-1169](../../pakeitimai/2018/XIII-1169.md), 2018-05-17, paskelbta TAR 2018-05-29, i. k. 2018-08642
+13) atstovauja valstybei teisme dėl valstybei nuosavybės teise priklausančių akcijų privatizavimo;
+
+14) kreipiasi į teismą dėl valstybės valdomos įmonės sudarytų sandorių, pažeidžiančių šį ir kitus įstatymus, pripažinimo negaliojančiais ir dėl nuostolių atlyginimo;
+
+15) atlieka kitas įstatymuose nustatytas funkcijas, susijusias su valstybei ir savivaldybėms nuosavybės teise priklausančių akcijų privatizavimu.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-534](../../pakeitimai/2025/XV-534.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19766
 
 5 straipsnis. Privatizavimo komisija
 
@@ -131,7 +134,9 @@ Straipsnio punkto pakeitimai:
 
 5) priima sprendimą dėl pritarimo (nepritarimo) valstybei (savivaldybei) nuosavybės teise priklausančių akcijų paketų, kurie pagal sutartį perduoti privatizuoti centralizuotai valdomo valstybės turto valdytojui ir kurie visuotiniame akcininkų susirinkime suteikia mažiau kaip 1/4 balsų, pardavimui, kai Lietuvos Respublikos vertybinių popierių įstatymo (toliau – Vertybinių popierių įstatymas) nustatyta tvarka yra pateiktas privalomas oficialus pasiūlymas pirkti šį akcijų paketą;
 
-6) priima sprendimą dėl pritarimo (nepritarimo) reikalavimui, kad būtų nupirkti valstybei (savivaldybei) nuosavybės teise priklausantys akcijų paketai, kurie pagal sutartį perduoti privatizuoti centralizuotai valdomo valstybės turto valdytojui ir kurie suteikia mažiau kaip 1/20 visų balsų, kai Vertybinių popierių įstatymo nustatytais atvejais ir tvarka privalomai perkamos akcijos;
+6) priima sprendimą dėl pritarimo (nepritarimo) reikalavimui, kad būtų nupirkti ar parduoti valstybei (savivaldybei) nuosavybės teise priklausantys akcijų paketai, kurie pagal sutartį perduoti privatizuoti centralizuotai valdomo valstybės turto valdytojui ir kurie suteikia mažiau kaip 1/20 visų balsų, kai Vertybinių popierių įstatyme ir Lietuvos Respublikos akcinių bendrovių įstatyme nustatytais atvejais ir tvarka privalomai perkami, parduodami valstybei (savivaldybei) nuosavybės teise priklausantys akcijų paketai arba gaunamas siūlymas šiuos paketus išpirkti;
+Straipsnio punkto pakeitimai:
+[Nr. XV-534](../../pakeitimai/2025/XV-534.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19766
 
 7) atlieka ir kitas įstatymų nustatytas funkcijas.
 
@@ -153,9 +158,10 @@ Straipsnio dalies pakeitimai:
 
 1. Savivaldybės privatizavimo komisija sudaroma savivaldybės tarybos sprendimu.
 
-2. Savivaldybės privatizavimo komisija sudaroma 4 metų kadencijai iš ne mažiau kaip 7 narių, iš kurių ne mažiau kaip 2 narius teikia ir atšaukia savivaldybės tarybos opozicinės frakcijos, jeigu tokios yra. Tas pats asmuo savivaldybės privatizavimo komisijos nariu gali būti skiriamas ne daugiau kaip dviem kadencijoms iš eilės. Savivaldybės privatizavimo komisija savivaldybės lygiu atlieka tas pačias funkcijas, kaip ir Privatizavimo komisija. Jeigu savivaldybės taryba savivaldybės privatizavimo komisijos nesudaro, jos funkcijas atlieka Privatizavimo komisija.
+2. Savivaldybės privatizavimo komisija sudaroma 4 metų kadencijai iš ne mažiau kaip 7 narių, iš kurių ne mažiau kaip 2 nariai yra teikiami savivaldybės tarybos opozicijos, o jeigu ji nesudaryta, – savivaldybės tarybos reglamente nustatyta tvarka savivaldybės tarybos mažumos siūlymu. Savivaldybės tarybos opozicijos, o jeigu ji nesudaryta, savivaldybės tarybos reglamente nustatyta tvarka savivaldybės tarybos mažumos siūlymas dėl savivaldybės privatizavimo komisijos narių teikiamas savivaldybės tarybos reglamente nustatyta tvarka. Tas pats asmuo savivaldybės privatizavimo komisijos nariu gali būti skiriamas ne daugiau kaip dviem kadencijoms iš eilės. Savivaldybės privatizavimo komisija savivaldybės lygiu atlieka tas pačias funkcijas, kaip ir Privatizavimo komisija. Jeigu savivaldybės taryba savivaldybės privatizavimo komisijos nesudaro, jos funkcijas atlieka Privatizavimo komisija.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1373](../../pakeitimai/2022/XIV-1373.md), 2022-06-30, paskelbta TAR 2022-07-11, i. k. 2022-15202
+[Nr. XV-534](../../pakeitimai/2025/XV-534.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19766
 
 3. Savivaldybės privatizavimo komisijos sudėtį, pirmininką ir nuostatus tvirtina savivaldybės taryba.
 
@@ -170,11 +176,15 @@ Straipsnio dalies pakeitimai:
 
 1. Privatizavimo lėšos yra:
 
-1) lėšos, gautos iš privatizavimo sandorių ir pardavus valstybei (savivaldybei) nuosavybės teise priklausančius akcijų paketus pagal Vertybinių popierių įstatymą šio įstatymo 13 straipsnio 6 dalyje nurodytais atvejais;
+1) lėšos, gautos iš privatizavimo sandorių ir pardavus valstybei (savivaldybei) nuosavybės teise priklausančius akcijų paketus pagal Vertybinių popierių įstatymą ir Akcinių bendrovių įstatymą šio įstatymo 13 straipsnio 6 dalyje nurodytais atvejais;
+Straipsnio punkto pakeitimai:
+[Nr. XV-534](../../pakeitimai/2025/XV-534.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19766
 
 2) palūkanos už atidėtas įmokas, netesybos (baudos ir delspinigiai už privatizavimo sandoriuose numatytų sąlygų nevykdymą) ir kiti su privatizavimo sutarties vykdymu susiję mokėjimai, taip pat pirkėjų, pripažintų privatizavimo objekto įgijėjais, sumokėtos privalomosios įmokos, kai privatizavimo sandoris neįvyksta dėl jų kaltės.
 
-2. Jeigu privatizavimo objektas nuosavybės teise priklauso valstybei, šio straipsnio 1 dalyje nurodytos privatizavimo lėšos, išskyrus lėšas, gautas privatizavus valstybei perduotas akcijas, atskaičius atlygį centralizuotai valdomo valstybės turto valdytojui, apskaičiuotą pagal Vyriausybės nustatytą atlygio už akcijų privatizavimą apskaičiavimo tvarką, pervedamos į Lietuvos Respublikos valstybės biudžetą. Lėšos, gautos privatizavus valstybei perduotas akcijas, pervedamos į Lietuvos Respublikos valstybės biudžetą.
+2. Jeigu privatizavimo objektas nuosavybės teise priklauso valstybei, šio straipsnio 1 dalyje nurodytos privatizavimo lėšos, taip pat lėšos, gautos privatizavus valstybei perduotas akcijas, pervedamos į Lietuvos Respublikos valstybės biudžetą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-534](../../pakeitimai/2025/XV-534.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19766
 
 3. Iš Lietuvos Respublikos valstybės biudžeto centralizuotai valdomo valstybės turto valdytojui:
 
@@ -182,7 +192,9 @@ Straipsnio dalies pakeitimai:
 
 2) dengiamos išlaidos įsiteisėjusiems teismo sprendimams, kuriais valstybė arba centralizuotai valdomo valstybės turto valdytojas įpareigoti grąžinti iš privatizavimo sandorių valstybės gautas lėšas, vykdyti;
 
-3) mokamas atlygis už centralizuotai valdomo valstybės turto valdytojo valdomų valstybei perduotų akcijų administravimą ir privatizavimą;
+3) mokamas Vyriausybės nustatyta tvarka apskaičiuotas atlygis už valstybei nuosavybės teise priklausančių akcijų privatizavimą ir centralizuotai valdomo valstybės turto valdytojo valdomų valstybei perduotų akcijų administravimą ir privatizavimą;
+Straipsnio punkto pakeitimai:
+[Nr. XV-534](../../pakeitimai/2025/XV-534.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19766
 
 4) skiriamos lėšos valstybės įsipareigojimams, susijusiems su valstybei perduotomis akcijomis, padengti.
 
@@ -251,9 +263,10 @@ Pakeistas straipsnio pavadinimas:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1373](../../pakeitimai/2022/XIV-1373.md), 2022-06-30, paskelbta TAR 2022-07-11, i. k. 2022-15202
 
-3. Valstybei nuosavybės teise priklausančios įmonių akcijos į privatizavimo objektų sąrašo projektą įtraukiamos įmonės akcijų valdytojo motyvuotu teikimu. Savivaldybei nuosavybės teise priklausančios įmonių akcijos į privatizavimo objektų sąrašo projektą įtraukiamos savivaldybės administracijos direktoriaus teikimu, kai yra priimtas savivaldybės tarybos sprendimas į privatizavimo objektų sąrašą įtraukti savivaldybei nuosavybės teise priklausančias įmonių akcijas.
+3. Valstybei nuosavybės teise priklausančios įmonių akcijos į privatizavimo objektų sąrašo projektą įtraukiamos įmonės akcijų valdytojo motyvuotu teikimu. Savivaldybei nuosavybės teise priklausančios įmonių akcijos į privatizavimo objektų sąrašo projektą įtraukiamos savivaldybės administracijos teikimu, kai yra priimtas savivaldybės tarybos sprendimas į privatizavimo objektų sąrašą įtraukti savivaldybei nuosavybės teise priklausančias įmonių akcijas.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1373](../../pakeitimai/2022/XIV-1373.md), 2022-06-30, paskelbta TAR 2022-07-11, i. k. 2022-15202
+[Nr. XV-534](../../pakeitimai/2025/XV-534.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19766
 
 4. Privatizavimo objekto privatizavimo programa yra dokumentas, kuriame nurodoma:
 
@@ -279,7 +292,9 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1169](../../pakeitimai/2018/XIII-1169.md), 2018-05-17, paskelbta TAR 2018-05-29, i. k. 2018-08642
 
-8. Savivaldybės vykdomoji institucija privalo per Vyriausybės nustatytą laiką perduoti centralizuotai valdomo valstybės turto valdytojui privatizavimo objektų sąrašo ir privatizavimo objektų privatizavimo programų duomenis, kad šie duomenys būtų paskelbti informaciniame biuletenyje.
+8. Savivaldybės administracija privalo per Vyriausybės nustatytą laiką perduoti centralizuotai valdomo valstybės turto valdytojui privatizavimo objektų sąrašo ir privatizavimo objektų privatizavimo programų duomenis, kad šie duomenys būtų paskelbti informaciniame biuletenyje.
+Straipsnio dalies pakeitimai:
+[Nr. XV-534](../../pakeitimai/2025/XV-534.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19766
 
 9. Vyriausybė ir centralizuotai valdomo valstybės turto valdytojas neturi teisės koreguoti savivaldybei nuosavybės teise priklausančių privatizavimo objektų sąrašo ir privatizavimo objekto privatizavimo programos duomenų, jeigu šie duomenys atitinka šio įstatymo reikalavimus.
 
@@ -350,9 +365,11 @@ Straipsnio punkto pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XIV-1373](../../pakeitimai/2022/XIV-1373.md), 2022-06-30, paskelbta TAR 2022-07-11, i. k. 2022-15202
 
-5. Per 2 mėnesius nuo kalendorinių metų pabaigos centralizuotai valdomo valstybės turto valdytojas savo interneto svetainėje paskelbia metines valstybei nuosavybės teise priklausančių akcijų privatizavimo apžvalgas, o savivaldybės administracijos savo interneto svetainėse paskelbia metines savivaldybėms nuosavybės teise priklausančių akcijų privatizavimo apžvalgas. Šių apžvalgų turinio reikalavimus nustato Vyriausybė. Apžvalgos yra skelbiamos neribotą laikotarpį užtikrinant jų skelbimo tęstinumą.
+5. Per 2 mėnesius nuo kalendorinių metų pabaigos centralizuotai valdomo valstybės turto valdytojas savo interneto svetainėje paskelbia metines valstybei nuosavybės teise priklausančių akcijų privatizavimo apžvalgas, o savivaldybės administracija savivaldybės interneto svetainėje paskelbia metines savivaldybei nuosavybės teise priklausančių akcijų privatizavimo apžvalgas. Šių apžvalgų turinio reikalavimus nustato Vyriausybė. Apžvalgos yra skelbiamos neribotą laikotarpį užtikrinant jų skelbimo tęstinumą.
 Papildyta straipsnio dalimi:
 [Nr. XIV-1373](../../pakeitimai/2022/XIV-1373.md), 2022-06-30, paskelbta TAR 2022-07-11, i. k. 2022-15202
+Straipsnio dalies pakeitimai:
+[Nr. XV-534](../../pakeitimai/2025/XV-534.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19766
 
 12 straipsnis. Valstybės ar savivaldybės valdomos įmonės veiklos apribojimai
 
@@ -409,9 +426,13 @@ Straipsnio dalies pakeitimai:
 
 5. Privatizavimo objektai privačion nuosavybėn gali būti perleisti pagal šį įstatymą, taip pat šio įstatymo nurodytais atvejais – pagal Vertybinių popierių įstatymą ir Akcinių bendrovių įstatymą.
 
-6. Pagal Vertybinių popierių įstatymą privatizavimo institucijos turi teisę parduoti valstybei (savivaldybei) nuosavybės teise priklausančius akcijų paketus, kurie visuotiniame akcininkų susirinkime suteikia mažiau kaip 1/4 visų balsų, kai yra pateiktas privalomas oficialus pasiūlymas, taip pat nustatytais atvejais privalo parduoti valstybei (savivaldybei) nuosavybės teise priklausančius akcijų paketus, kurie suteikia mažiau kaip 1/20 visų balsų, ir turi teisę reikalauti, kad tokie akcijų paketai būtų nupirkti, kai privalomai parduodamos ar perkamos akcijos.
+6. Pagal Vertybinių popierių įstatymą, privatizavimo institucijos turi teisę parduoti valstybei (savivaldybei) nuosavybės teise priklausančius akcijų paketus, kurie visuotiniame akcininkų susirinkime suteikia mažiau kaip 1/4 visų balsų, kai yra pateiktas privalomas oficialus pasiūlymas, taip pat Vertybinių popierių įstatyme ir Akcinių bendrovių įstatyme nustatytais atvejais privalo parduoti valstybei (savivaldybei) nuosavybės teise priklausančius akcijų paketus, kurie suteikia mažiau kaip 1/20 visų balsų, ir turi teisę reikalauti, kad tokie akcijų paketai būtų nupirkti, kai privalomai parduodamos, perkamos akcijos ar gaunamas siūlymas šias akcijas išpirkti.
+Straipsnio dalies pakeitimai:
+[Nr. XV-534](../../pakeitimai/2025/XV-534.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19766
 
-7. Vertybinių popierių įstatymo nustatyta tvarka privatizavimo institucijos turi parduoti valstybei (savivaldybei) nuosavybės teise priklausančius akcijų paketus, kai akcinės bendrovės akcininkas, veikdamas savarankiškai ar sutartinai su kitais asmenimis, įsigyja akcijų, sudarančių ne mažiau kaip 95 procentus balsavimo teisę suteikiančio kapitalo ir ne mažiau kaip 95 procentus visų balso teisę šios akcinės bendrovės visuotiniame akcininkų susirinkime suteikiančių akcijų.
+7. Vertybinių popierių įstatyme ir Akcinių bendrovių įstatyme nustatyta tvarka privatizavimo institucijos turi parduoti valstybei (savivaldybei) nuosavybės teise priklausančius akcijų paketus, kai akcinės bendrovės akcininkas, veikdamas savarankiškai ar sutartinai su kitais asmenimis, įsigyja akcijų, sudarančių ne mažiau kaip 95 procentus balsavimo teisę suteikiančio kapitalo ir ne mažiau kaip 95 procentus visų balso teisę šios akcinės bendrovės visuotiniame akcininkų susirinkime suteikiančių akcijų.
+Straipsnio dalies pakeitimai:
+[Nr. XV-534](../../pakeitimai/2025/XV-534.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19766
 
 14 straipsnis. Viešas akcijų pardavimas
 
@@ -419,7 +440,9 @@ Straipsnio dalies pakeitimai:
 
 2. Akcinių bendrovių arba uždarųjų akcinių bendrovių akcijos parduodamos vadovaujantis reguliuojamos rinkos operatoriaus patvirtintomis taisyklėmis. Viešam akcijų pardavimui vykdyti centralizuotai valdomo valstybės turto valdytojas ar tam tikra savivaldybės institucija turi teisę sudaryti sutartis su vertybinių popierių viešosios apyvartos tarpininku.
 
-3. Jeigu viešo akcijų pardavimo būdu yra parduodamas uždarosios akcinės bendrovės akcijų paketas, kuris suteikia valstybei (savivaldybei) 1/2 balsų visuotiniame akcininkų susirinkime, arba akcinės bendrovės akcijų paketas, apie šias bendroves turi būti rengiamas informacinis leidinys centralizuotai valdomo valstybės turto valdytojo nustatyta tvarka. Informaciniai leidiniai apie viešo akcijų pardavimo būdu parduodamus akcinių bendrovių ir uždarųjų akcinių bendrovių akcijų paketus yra rengiami centralizuotai valdomo valstybės turto valdytojo nustatyta tvarka. Šiems informaciniams leidiniams vertybinių popierių rinką reglamentuojančių teisės aktų reikalavimai netaikomi.
+3. Jeigu viešo akcijų pardavimo būdu yra parduodamas uždarosios akcinės bendrovės akcijų paketas, kuris suteikia valstybei (savivaldybei) 1/2 ar daugiau balsų visuotiniame akcininkų susirinkime, arba akcinės bendrovės akcijų paketas, apie šias bendroves turi būti rengiamas informacinis leidinys centralizuotai valdomo valstybės turto valdytojo nustatyta tvarka. Informaciniai leidiniai apie viešo akcijų pardavimo būdu parduodamus akcinių bendrovių ir uždarųjų akcinių bendrovių akcijų paketus yra rengiami centralizuotai valdomo valstybės turto valdytojo nustatyta tvarka. Šiems informaciniams leidiniams vertybinių popierių rinką reglamentuojančių teisės aktų reikalavimai netaikomi.
+Straipsnio dalies pakeitimai:
+[Nr. XV-534](../../pakeitimai/2025/XV-534.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19766
 
 15 straipsnis. Viešas aukcionas
 
@@ -510,9 +533,14 @@ Straipsnio dalies pakeitimai:
 PENKTASIS SKIRSNIS
 BAIGIAMOSIOS NUOSTATOS
 
-22 straipsnis. Ginčų sprendimo tvarka
+22 straipsnis. Atsakomybė ir ginčų sprendimo tvarka
 
-Ginčai sprendžiami Lietuvos Respublikos įstatymuose, Lietuvos Respublikos tarptautinėse sutartyse ir privatizavimo sandoriuose nustatyta tvarka.
+1. Centralizuotai valdomo valstybės turto valdytojas vienus metus po privatizavimo sandorio pasirašymo dienos atsako už bendrovių, kurių valstybei nuosavybės teise priklausančios akcijos privatizuotos, suteiktas garantijas, laidavimus, padarytą žalą aplinkai ir kitas prievoles, kurios atsirado iki privatizavimo sandorio pasirašymo dienos ir kurių vertė viršija 5 procentus privatizavimo sandorio vertės arba 5 procentus nominaliosios parduodamų akcijų paketo vertės, kai sandorio vertė mažesnė už šio akcijų paketo nominaliąją vertę, jeigu apie tokių prievolių atsiradimą pirkėjas nebuvo informuotas arba tokios prievolės yra privalomos pagal Lietuvos Respublikos įstatymus ir nebuvo perduotos pirkėjui (asmeniui, įsigijusiam bendrovės kontrolinį akcijų paketą) pagal sudarytą privatizavimo sandorį. Sprendimą dėl prievolių vykdymo priima Vyriausybė, jeigu šioje dalyje nurodytų prievolių bendra vertė pagal vieną sandorį viršija 1/3 įplaukų, kurias iš šio sandorio gauna centralizuotai valdomo valstybės turto valdytojas.
+
+2. Ginčai sprendžiami Lietuvos Respublikos įstatymuose, Lietuvos Respublikos tarptautinėse sutartyse ir privatizavimo sandoriuose nustatyta tvarka.
+
+Straipsnio pakeitimai:
+[Nr. XV-534](../../pakeitimai/2025/XV-534.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19766
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
@@ -614,3 +642,8 @@ Lietuvos Respublikos valstybei ir savivaldybėms priklausančių akcijų privati
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1373](../../pakeitimai/2022/XIV-1373.md), 2022-06-30, paskelbta TAR 2022-07-11, i. k. 2022-15202
 Lietuvos Respublikos valstybei ir savivaldybėms priklausančių akcijų privatizavimo įstatymo Nr. VIII-480 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 19, 20 ir 21 straipsnių pakeitimo įstatymas
+
+20.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-534](../../pakeitimai/2025/XV-534.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19766
+Lietuvos Respublikos valstybei ir savivaldybėms priklausančių akcijų privatizavimo įstatymo Nr. VIII-480 2, 4, 5, 6, 7, 10, 11, 13, 14 ir 22 straipsnių pakeitimo įstatymas
