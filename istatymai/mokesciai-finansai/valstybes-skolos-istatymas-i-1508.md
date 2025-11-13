@@ -107,7 +107,9 @@ Straipsnio dalies pakeitimai:
 
 4. Valdant perskolinamas paskolas, valstybės garantijas ir kitus turtinius įsipareigojimus, Vyriausybei atstovauja Finansų ministerija. Finansų ministerija Vyriausybės sprendimu ir jos nustatyta tvarka:
 
-1) sudaro su centralizuotai valdomo valstybės turto valdytoju pavedimo sutartis dėl Finansų ministerijos perduodamų administruoti perskolinamų paskolų, valstybės garantijų ir kitų turtinių įsipareigojimų. Perskolinamas paskolas, valstybės garantijas ir kitus turtinius įsipareigojimus, perduodamus centralizuotai valdomo valstybės turto valdytojui, ir jų administravimo tvarką nustato Vyriausybė;
+1) sudaro pavedimo sutartis dėl perskolinamų paskolų, valstybės garantijų ir kitų turtinių įsipareigojimų administravimo;
+Straipsnio punkto pakeitimai:
+[Nr. XV-538](../../pakeitimai/2026/XV-538.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19769
 
 2) nurašo šio įstatymo 10 straipsnyje nurodytas beviltiškomis pripažintas perskolinamas paskolas arba skolas;
 
@@ -133,7 +135,9 @@ Straipsnio dalies pakeitimai:
 
 7) skelbia duomenis apie valstybės skolininkus ir valstybės garantuojamus skolininkus, laikydamasi 2016 m. balandžio 27 d. Europos Parlamento ir Tarybos reglamento (ES) 2016/679 dėl fizinių asmenų apsaugos tvarkant asmens duomenis ir dėl laisvo tokių duomenų judėjimo ir kuriuo panaikinama Direktyva 95/46/EB (Bendrojo duomenų apsaugos reglamento).
 
-6. Finansų ministerija arba centralizuotai valdomo valstybės turto valdytojas, kai šis valdytojas administruoja Finansų ministerijos perduotas perskolinamas paskolas, valstybės garantijas ir kitus turtinius įsipareigojimus:
+6. Finansų ministerija arba kitas subjektas, kuris pagal pavedimo sutartį administruoja Finansų ministerijos perduotas perskolinamas paskolas, valstybės garantijas ir kitus turtinius įsipareigojimus, (toliau – kitas subjektas, administruojantis perduotas perskolinamas paskolas, valstybės garantijas ir kitus turtinius įsipareigojimus):
+Straipsnio dalies pakeitimai:
+[Nr. XV-538](../../pakeitimai/2026/XV-538.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19769
 
 1) organizuoja perskolinamų paskolų teikimą ir kontroliuoja jų paskirstymą, grąžinimą, naudojimą ir kitų finansinių įsipareigojimų, susijusių su perskolinamomis paskolomis, vykdymą;
 
@@ -155,9 +159,10 @@ Straipsnio dalies pakeitimai:
 
 12. Perskolinamų paskolų ir valstybės garantijų teikimo, suteiktų perskolinamų paskolų grąžinimo ir valstybės garantijų administravimo tvarką nustato Vyriausybė.
 
-13. Valstybės skolininkai arba valstybės garantuojami skolininkai, išskyrus Lietuvos Respublikos ir užsienio valstybių kredito įstaigas, Mokslo ir studijų įstatyme nurodytos valstybės remiamos paskolos gavėjus, garantijų institucijas ir savivaldybes, iki nėra visiškai įvykdyti turtiniai įsipareigojimai, be Finansų ministerijos arba centralizuotai valdomo valstybės turto valdytojo, kai šis valdytojas administruoja Finansų ministerijos perduotas perskolinamas paskolas, valstybės garantijas ir kitus turtinius įsipareigojimus, rašytinio leidimo ir nesuderinę šių veiksmų atlikimo sąlygų neturi teisės:
+13. Valstybės skolininkai arba valstybės garantuojami skolininkai, išskyrus Lietuvos Respublikos ir užsienio valstybių kredito įstaigas, Mokslo ir studijų įstatyme nurodytos valstybės remiamos paskolos gavėjus, garantijų institucijas ir savivaldybes, iki nėra visiškai įvykdyti turtiniai įsipareigojimai, be Finansų ministerijos arba kito subjekto, administruojančio perduotas perskolinamas paskolas, valstybės garantijas ir kitus turtinius įsipareigojimus, rašytinio leidimo ir nesuderinę šių veiksmų atlikimo sąlygų neturi teisės:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-3097](../../pakeitimai/2024/XIV-2773.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20356
+[Nr. XV-538](../../pakeitimai/2026/XV-538.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19769
 
 1) reorganizuoti juridinio asmens;
 
@@ -320,13 +325,17 @@ Straipsnio dalies pakeitimai:
 
 1. Asmenys, norintys gauti perskolinamą paskolą arba valstybės garantiją, dėl gaunamos paskolos arba išleidžiamų ne nuosavybės vertybinių popierių Finansų ministerijai privalo pateikti Vyriausybės nustatytus dokumentus.
 
-2. Valstybės skolininkai ir valstybės garantuojami skolininkai, išskyrus fizinius asmenis, privalo rengti, teikti ir skelbti savo įmonės finansinių ataskaitų rinkinius finansinę atskaitomybę reglamentuojančių teisės aktų nustatyta tvarka, Finansų ministerijai arba centralizuotai valdomo valstybės turto valdytojui, kai šis valdytojas administruoja Finansų ministerijos perduotas perskolinamas paskolas, valstybės garantijas ir kitus turtinius įsipareigojimus, pareikalavus pateikti laikotarpio, kai buvo disponuojama perskolinama valstybės garantuojama paskola arba lėšomis, gautomis už išleistus valstybės garantuojamus ne nuosavybės vertybinius popierius, auditoriaus išvadą, kito laikotarpio auditoriaus išvadą, taip pat informaciją apie esamas ir atidaromas naujas sąskaitas Lietuvos Respublikos ir užsienio valstybių kredito įstaigose, Lietuvos Respublikos ir užsienio valstybių kredito įstaigų sąskaitų ir kitų rekvizitų, nurodytų sutartyse, pasikeitimus.
+2. Valstybės skolininkai ir valstybės garantuojami skolininkai, išskyrus fizinius asmenis, privalo rengti, teikti ir skelbti savo įmonės finansinių ataskaitų rinkinius finansinę atskaitomybę reglamentuojančių teisės aktų nustatyta tvarka, Finansų ministerijai arba kitam subjektui, administruojančiam perduotas perskolinamas paskolas, valstybės garantijas ir kitus turtinius įsipareigojimus, pareikalavus pateikti laikotarpio, kai buvo disponuojama perskolinama valstybės garantuojama paskola arba lėšomis, gautomis už išleistus valstybės garantuojamus ne nuosavybės vertybinius popierius, auditoriaus išvadą, kito laikotarpio auditoriaus išvadą, taip pat informaciją apie esamas ir atidaromas naujas sąskaitas Lietuvos Respublikos ir užsienio valstybių kredito įstaigose, Lietuvos Respublikos ir užsienio valstybių kredito įstaigų sąskaitų ir kitų rekvizitų, nurodytų sutartyse, pasikeitimus.
+Straipsnio dalies pakeitimai:
+[Nr. XV-538](../../pakeitimai/2026/XV-538.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19769
 
 3. Už audito paslaugas sumokama iš valstybės skolininko arba valstybės garantuojamo skolininko lėšų.
 
 4. Valstybės ir savivaldybių kontrolės institucijos ir įstaigos (toliau – kontrolės institucijos ir įstaigos) tikrina valstybės skolininkų ir valstybės garantuojamų skolininkų, išskyrus fizinius asmenis, veiklą ir finansinę būklę, taip pat perskolinamų paskolų ir valstybės garantijų teikimą, perskolinamų paskolų ir lėšų, gautų už išleistus valstybės garantuojamus ne nuosavybės vertybinius popierius, naudojimą pagal tikslinę paskirtį ir grąžinimą.
 
-5. Valstybės skolininkas arba valstybės garantuojamas skolininkas privalo pateikti Finansų ministerijai arba centralizuotai valdomo valstybės turto valdytojui, kai šis valdytojas administruoja Finansų ministerijos perduotas perskolinamas paskolas, valstybės garantijas ir kitus turtinius įsipareigojimus, audito įmonėms, kontrolės institucijoms ir įstaigoms jų reikalaujamus dokumentus jų nustatytais terminais, išskyrus dokumentus, kurių pateikimo tvarką nustato Vyriausybė.
+5. Valstybės skolininkas arba valstybės garantuojamas skolininkas privalo pateikti Finansų ministerijai arba kitam subjektui, administruojančiam perduotas perskolinamas paskolas, valstybės garantijas ir kitus turtinius įsipareigojimus, audito įmonėms, kontrolės institucijoms ir įstaigoms jų reikalaujamus dokumentus jų nustatytais terminais, išskyrus dokumentus, kurių pateikimo tvarką nustato Vyriausybė.
+Straipsnio dalies pakeitimai:
+[Nr. XV-538](../../pakeitimai/2026/XV-538.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19769
 
 9 straipsnis. Prievolių neįvykdymo teisinės pasekmės
 
@@ -345,11 +354,17 @@ Straipsnio dalies pakeitimai:
 
 3. Finansų ministerija arba, kai teikiamos Mokslo ir studijų įstatyme nurodytos valstybės remiamos paskolos, Vyriausybės įgaliota institucija ar įstaiga turi teisę išieškoti iš valstybės skolininko arba valstybės garantuojamo skolininko laiku negrąžintą perskolinamą paskolą arba skolą ar jos dalį, nesumokėtas palūkanas, delspinigius, valiutų kursų skirtumą arba kitas sutartyse nurodytas įmokas ir valstybės patirtas išlaidas, susijusias su reikalavimo įvykdyti prievolę pareiškimu. Jeigu valstybės garantuojamas skolininkas nevykdo sutartinių įsipareigojimų ir dėl to valstybei, kaip garantui, tenka juos įvykdyti, Finansų ministerija arba, kai teikiamos Mokslo ir studijų įstatyme nurodytos valstybės remiamos paskolos, Vyriausybės įgaliota institucija ar įstaiga įgyja atgręžtinio reikalavimo teisę valstybės garantuojamam skolininkui. Jeigu valstybės skolininkas arba valstybės garantuojamas skolininkas praleidžia prievolės įvykdymo terminą, o po šio termino pabaigos dėl valiutų kursų pasikeitimo valiuta, kuria turi būti mokama, nuvertėja, šie skolininkai privalo sumokėti Finansų ministerijai arba, kai teikiamos Mokslo ir studijų įstatyme nurodytos valstybės remiamos paskolos, Vyriausybės įgaliotai institucijai ar įstaigai valiutos kurso, buvusio prievolės įvykdymo termino suėjimo metu, ir mokėjimo metu esančio valiutos kurso skirtumą. Finansų ministerijos sprendimai dėl skolos išieškojimo iš valstybės skolininko arba valstybės garantuojamo skolininko perduodami antstoliams vykdyti Civilinio proceso kodekso nustatyta tvarka.
 
-4. Kai centralizuotai valdomo valstybės turto valdytojas administruoja Finansų ministerijos perduotas perskolinamas paskolas, valstybės garantijas ir kitus turtinius įsipareigojimus, jis turi teisę perimti valstybės nuosavybėn valstybės skolininko arba valstybės garantuojamo skolininko, arba trečiųjų asmenų turtą, jeigu nepavyksta jo realizuoti Civilinio proceso kodekso ir (ar) Juridinių asmenų nemokumo įstatymo nustatyta tvarka, jį administruoti ir realizuoti Vyriausybės arba jos įgaliotos institucijos nustatyta tvarka, kad būtų įvykdyti visi skolininkų turtiniai įsipareigojimai, taip pat atlygintos valstybės ir centralizuotai valdomo valstybės turto valdytojo išlaidos, susijusios su reikalavimo įvykdyti prievolę pareiškimu.
+4. Finansų ministerijos siūlymu kitas subjektas, administruojantis perduotas perskolinamas paskolas, valstybės garantijas ir kitus turtinius įsipareigojimus, turi teisę perimti valstybės nuosavybėn valstybės skolininko arba valstybės garantuojamo skolininko, arba trečiųjų asmenų turtą, jeigu nepavyksta jo realizuoti Civilinio proceso kodekso ir (ar) Juridinių asmenų nemokumo įstatymo nustatyta tvarka, jį administruoti ir realizuoti Vyriausybės arba jos įgaliotos institucijos nustatyta tvarka, kad būtų įvykdyti visi skolininkų turtiniai įsipareigojimai, taip pat atlygintos valstybės ir kito subjekto, administruojančio perduotas perskolinamas paskolas, valstybės garantijas ir kitus turtinius įsipareigojimus, išlaidos, susijusios su reikalavimo įvykdyti prievolę pareiškimu.
+Straipsnio dalies pakeitimai:
+[Nr. XV-538](../../pakeitimai/2026/XV-538.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19769
 
-5. Jeigu valstybės skolininkas arba valstybės garantuojamas skolininkas laiku nevykdo turtinių įsipareigojimų pagal sutartis arba jeigu prievolės įvykdymo užtikrinimo priemonė yra nepakankama, Finansų ministerija arba centralizuotai valdomo valstybės turto valdytojas, kai šis valdytojas administruoja Finansų ministerijos perduotas perskolinamas paskolas, valstybės garantijas ir kitus turtinius įsipareigojimus, gali pareikalauti iš šių skolininkų pateikti papildomą prievolės įvykdymo užtikrinimo priemonę.
+5. Jeigu valstybės skolininkas arba valstybės garantuojamas skolininkas laiku nevykdo turtinių įsipareigojimų pagal sutartis arba jeigu prievolės įvykdymo užtikrinimo priemonė yra nepakankama, Finansų ministerija arba kitas subjektas, administruojantis perduotas perskolinamas paskolas, valstybės garantijas ir kitus turtinius įsipareigojimus, gali pareikalauti iš šių skolininkų pateikti papildomą prievolės įvykdymo užtikrinimo priemonę.
+Straipsnio dalies pakeitimai:
+[Nr. XV-538](../../pakeitimai/2026/XV-538.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19769
 
-6. Jeigu valstybės skolininkas arba valstybės garantuojamas skolininkas laiku nevykdo turtinių įsipareigojimų ir ekonominiu požiūriu netikslinga šiam skolininkui keisti perskolinamos paskolos ir (arba) skolos grąžinimo sąlygas arba priimti ir pateikti vykdyti Finansų ministerijos sprendimą išieškoti skolą, Finansų ministerija arba centralizuotai valdomo valstybės turto valdytojas, kai šis valdytojas administruoja Finansų ministerijos perduotas perskolinamas paskolas, valstybės garantijas ir kitus turtinius įsipareigojimus, turi teisę inicijuoti bankroto procesą valstybės skolininkui arba valstybės garantuojamam skolininkui.
+6. Jeigu valstybės skolininkas arba valstybės garantuojamas skolininkas laiku nevykdo turtinių įsipareigojimų ir ekonominiu požiūriu netikslinga šiam skolininkui keisti perskolinamos paskolos ir (arba) skolos grąžinimo sąlygas arba priimti ir pateikti vykdyti Finansų ministerijos sprendimą išieškoti skolą, Finansų ministerija arba kitas subjektas, administruojantis perduotas perskolinamas paskolas, valstybės garantijas ir kitus turtinius įsipareigojimus, turi teisę inicijuoti bankroto procesą valstybės skolininkui arba valstybės garantuojamam skolininkui.
+Straipsnio dalies pakeitimai:
+[Nr. XV-538](../../pakeitimai/2026/XV-538.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19769
 
 10 straipsnis. Perskolinamų paskolų arba skolų pripažinimas beviltiškomis
 
