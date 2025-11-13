@@ -111,7 +111,9 @@ Muitinė, įgyvendindama jai pavestus uždavinius, atlieka šias funkcijas:
 
 4) renka, apdoroja ir teikia importo ir eksporto bei prekybos su kitomis Europos Sąjungos valstybėmis narėmis statistinius duomenis;
 
-5) tvarko muitinės kompetencijai priskirtus registrus;
+5) Neteko galios nuo 2026-07-01
+Straipsnio punkto naikinimas:
+[Nr. XV-516](../../pakeitimai/2025/XV-516.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19753
 
 6) atlieka muitinės įgyvendinamų teisės aktų pažeidimų prevenciją, išaiškinimą ir tyrimą, pagal savo kompetenciją koordinuoja veiksmus, susijusius su Europos Sąjungos išorinės sienos apsauga;
 
@@ -584,7 +586,9 @@ Muitinės įstaigų sprendimai priimami pagal Reglamento (ES) Nr. 952/2013 22, 2
 
 1) tiesiogiai įteikiant;
 
-2) siunčiant registruotu laišku;
+2) siunčiant registruotąja pašto siunta;
+Straipsnio punkto pakeitimai:
+[Nr. XV-516](../../pakeitimai/2025/XV-516.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19753
 
 3) telekomunikacijų galiniais įrenginiais;
 
@@ -592,7 +596,9 @@ Muitinės įstaigų sprendimai priimami pagal Reglamento (ES) Nr. 952/2013 22, 2
 
 5) jeigu sprendimai priimami prekių muitinio tikrinimo ir (arba) įforminimo metu, – muitinės naudojamų informacinių sistemų priemonėmis arba tomis pačiomis priemonėmis (pažymint muitinei pateiktas deklaracijas ar kitus dokumentus, žodžiu arba kitu veiksmu), kurios naudojamos deklaracijai arba prašymui pateikti.
 
-2. Registruotu laišku, įteikiamu pasirašytinai, sprendimai ir (arba) dokumentai siunčiami pagal prašyme ar kitame asmens muitinės įstaigai pateiktame dokumente ar informacijoje nurodytą jo adresą arba asmens nurodytą adresą korespondencijai gauti. Tais atvejais, kai minėtų duomenų muitinės įstaiga neturi, dokumentai siunčiami pagal atitinkamame registre nurodytą asmens adresą, jeigu tokie duomenys atitinkamame registre yra. Dokumentų, siunčiamų registruotu laišku, įteikiamu pasirašytinai, įteikimo diena laikoma registruoto laiško įteikimo asmeniui diena.
+2. Registruotąja pašto siunta, įteikiama pasirašytinai, sprendimai ir (arba) dokumentai siunčiami pagal prašyme ar kitame asmens muitinės įstaigai pateiktame dokumente ar informacijoje nurodytą jo adresą arba asmens nurodytą adresą korespondencijai gauti. Tais atvejais, kai adreso duomenų muitinės įstaiga neturi, dokumentai siunčiami pagal Muitinės prievolininkų registro informacinėje sistemoje nurodytą asmens adresą. Dokumentų, siunčiamų registruotąja pašto siunta, įteikiama pasirašytinai, įteikimo diena laikoma registruotosios pašto siuntos įteikimo asmeniui diena.
+Straipsnio dalies pakeitimai:
+[Nr. XV-516](../../pakeitimai/2025/XV-516.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19753
 
 3. Telekomunikacijų galiniais įrenginiais sprendimai ir (arba) dokumentai siunčiami per asmens naudojamas sąsajas su muitinės informacinėmis sistemomis arba asmens nurodytu elektroninio pašto adresu ir tvirtinami teisės aktų nustatyta tvarka. Sprendimai ir (arba) dokumentai laikomi įteiktais jų išsiuntimo dieną. Asmuo gali suderinti su muitinės įstaiga kitokias šio sprendimų ir (arba) dokumentų įteikimo būdo naudojimo sąlygas, jeigu asmeniui žinomas pats jų išsiuntimo faktas.
 
@@ -628,7 +634,10 @@ Skundai dėl teritorinių muitinių ir specialiųjų muitinės įstaigų sprendi
 
 35 straipsnis. Su skundais susijusių sprendimų perdavimas
 
-Šio įstatymo 34 straipsnyje nurodyti sprendimai ne vėliau kaip kitą darbo dieną po jų priėmimo turi būti įteikti skundą pateikusiam asmeniui pasirašytinai arba išsiųsti registruotu laišku skunde arba prašyme nurodytu adresu.
+Šio įstatymo 34 straipsnyje nurodyti sprendimai ne vėliau kaip kitą darbo dieną po jų priėmimo turi būti įteikti skundą pateikusiam asmeniui pasirašytinai arba išsiųsti registruotąja pašto siunta skunde arba prašyme nurodytu adresu.
+
+Straipsnio pakeitimai:
+[Nr. XV-516](../../pakeitimai/2025/XV-516.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19753
 
 36 straipsnis. Sprendimo, dėl kurio pateiktas skundas, galiojimas ir atvejai, kai jo vykdymas sustabdomas
 
@@ -778,11 +787,40 @@ PREKIŲ MUITINIS TIKRINIMAS IR ĮFORMINIMAS. MUITINĖS PROCEDŪROS
 
 Deklaracijų, pranešimų, prašymų, sprendimų ir kitų dokumentų bei informacijos, naudojamų atliekant prekių muitinį tikrinimą ir įforminimą, turinį ir formą bei jų priėmimo, tikrinimo ir įforminimo tvarką, įskaitant duomenų mainų tarp asmenų ir muitinės įstaigų naudojantis muitinės informacinių sistemų priemonėmis sąlygas, arba konkrečius su tuo susijusius reikalavimus, kai juos nustatyti priskirta Europos Sąjungos valstybių narių arba muitinės kompetencijai, nustato Muitinės departamento generalinis direktorius.
 
-53 straipsnis. Muitinės prievolininkų registravimas
+53 straipsnis. Muitinės prievolininkų registras, asmenų registravimas
 
-1. Ekonominės veiklos vykdytojai ir kiti asmenys, Lietuvos Respublikos teritorijoje atliekantys Reglamento (ES) 2015/2446 5 straipsnio 1 dalyje ir 6 straipsnio 1 dalyje nurodytus veiksmus, jeigu jiems netaikomos Reglamento (ES) 2015/2446 5 straipsnio 2–5 dalyse ir 6 straipsnio 2 dalyje nustatytos išimtys, turi būti muitinės įtraukti į Lietuvos Respublikoje tvarkomą Muitinės prievolininkų registrą arba turėti ekonominės veiklos vykdytojo registracijos ir identifikavimo (EORI) kodą, kurį vadovaudamasi Reglamento (ES) Nr. 952/2013 9 straipsniu ir Reglamento (ES) 2015/2446 3, 4, 5 ir 6 straipsniais suteikė kitos Europos Sąjungos valstybės narės muitinė.
+1. Muitinės prievolininkų registro informacinėje sistemoje tvarkomi duomenų apie šio straipsnio 2 dalyje nurodytus Muitinės prievolininkų registro objektus, jų identifikatorius kitose informacinėse sistemose, registravimo procedūras ir šio registro objektų registravimą rinkiniai. Duomenų rinkinius sudarantys duomenys, įskaitant asmens duomenis, nustatomi Muitinės prievolininkų registro informacinės sistemos nuostatuose. Muitinės prievolininkų registro informacinės sistemos nuostatuose nustatyti duomenys teikiami Muitinės prievolininkų registro duomenų tvarkytojui neatlygintinai.
 
-2. Muitinės departamentas arba Muitinės departamento generalinio direktoriaus įgaliotos muitinės įstaigos registruoja šio straipsnio 1 dalyje nurodytus asmenis Muitinės prievolininkų registre, tvarko šį registrą ir įkelia jo duomenis į centrinę elektroninę informacijos ir ryšių sistemą, kurioje kaupiami visų Europos Sąjungos valstybių narių pateikti duomenys, Reglamento (ES) 2015/2446 I antraštinės dalies 2 skyriaus 1 skirsnio 2 poskirsnyje ir Vyriausybės arba jos įgaliotos institucijos nustatyta tvarka.
+2. Muitinės prievolininkų registro objektai:
+
+1) Lietuvos Respublikoje įsisteigę asmenys, vykdantys ar numatantys vykdyti veiklą, reglamentuojamą muitų teisės aktų;
+
+2) ne Sąjungos muitų teritorijoje įsisteigę asmenys, kuriems nesuteiktas ekonominės veiklos vykdytojo registracijos ir identifikavimo (toliau – EORI) kodas kitoje Europos Sąjungos valstybėje narėje ir kurie vykdo ar numato vykdyti Lietuvos Respublikoje veiklą, reglamentuojamą muitų teisės aktų;
+
+3) Lietuvos Respublikoje ir ne Sąjungos muitų teritorijoje įsisteigę asmenys, kurie nėra ekonominės veiklos vykdytojai, tarp jų fiziniai asmenys, kai tenkinamos Reglamento (ES) 2015/2446 6 straipsnio 1 dalies b punkte nurodytos sąlygos;
+
+4) Sąjungos muitų teritorijoje (išskyrus Lietuvos Respubliką) įsisteigę asmenys, kuriems EORI kodas nesuteiktas Europos Sąjungos valstybės narės, kurioje jie įsisteigę, muitinės, atsakingos už šių asmenų registravimą ir EORI kodų suteikimą, kai tai susiję su muitinės formalumų atlikimu Lietuvos Respublikoje;
+
+5) Lietuvos Respublikoje registruoti Sąjungos muitų teritorijoje įsisteigusių juridinių asmenų filialai, kai juos įsteigęs juridinis asmuo Lietuvos Respublikoje vykdo arba numato vykdyti veiklą, reguliuojamą muitų teisės aktų, arba veikia kaip garantas;
+
+6) Lietuvos Respublikoje registruotos Sąjungos muitų teritorijoje įsisteigusių juridinių asmenų atstovybės, kai jas įsteigęs juridinis asmuo Lietuvos Respublikoje vykdo arba numato vykdyti veiklą, reguliuojamą muitų teisės aktų, arba veikia kaip garantas.
+
+3. Muitinės prievolininkų registro informacinės sistemos valdytojas ir duomenų, įskaitant asmens duomenis, valdytojas yra Muitinės departamentas.
+
+4. Muitinės prievolininkų registro informacinės sistemos objektai Muitinės prievolininkų registro informacinėje sistemoje registruojami neatlygintinai.
+
+5. Šio straipsnio 2 dalyje kaip Muitinės prievolininkų registro objektai nurodyti ekonominės veiklos vykdytojai ir kiti asmenys privalo Muitinės prievolininkų registro duomenų tvarkytojui pateikti Muitinės prievolininkų registro informacinės sistemos nuostatuose nurodytus registravimo duomenis.
+
+6. Muitinės prievolininkų registro duomenų tvarkytojas, remdamasis disponuojama informacija, gali Muitinės prievolininkų registro informacinėje sistemoje savo iniciatyva registruoti ekonominės veiklos vykdytojus ir kitus asmenis arba patikslinti jų duomenis, jeigu jie tinkamai nevykdo šio straipsnio 5 dalyje nurodytų pareigų, taip pat kitais Muitinės prievolininkų registro informacinės sistemos nuostatuose nustatytais atvejais, kai tokie atvejai būtini muitinės funkcijoms atlikti. Apie nurodytus veiksmus ekonominės veiklos vykdytojai ir kiti asmenys informuojami Muitinės prievolininkų registro informacinės sistemos nuostatuose nustatyta tvarka ir, jeigu duomenų tvarkymo veiksmai yra susiję su fiziniu asmeniu, laikantis 2016 m. balandžio 27 d. Europos Parlamento ir Tarybos reglamente (ES) 2016/679 dėl fizinių asmenų apsaugos tvarkant asmens duomenis ir dėl laisvo tokių duomenų judėjimo ir kuriuo panaikinama Direktyva 95/46/EB (Bendrajame duomenų apsaugos reglamente) nustatytų reikalavimų.
+
+7. Muitinės prievolininkų registro informacinėje sistemoje tvarkomi duomenys, išskyrus asmens duomenis, yra vieši. Muitinės prievolininkų registro informacinės sistemos duomenys teikiami laikantis Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatymo 28 straipsnio 11 dalyje nurodytų apribojimų ir, jeigu teikiami fizinio asmens duomenys, Reglamento (ES) 2016/679 5 straipsnyje apibrėžtų asmens duomenų tvarkymo principų bei 6 straipsnyje nustatytų asmens duomenų teisėto tvarkymo sąlygų ir atsižvelgiant į Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatymo 3 straipsnyje nustatytus asmens kodo tvarkymo ypatumus.
+
+8. Muitinės prievolininkų registro informacinėje sistemoje tvarkomi duomenys, išskyrus asmens duomenis, duomenis, susijusius su visuomenės ir nacionaliniu saugumu, ir duomenis, sudarančius juridinio asmens konfidencialią informaciją ar galinčius atskleisti jo komercinę (verslo) paslaptį, yra atveriami pakartotinai naudoti.
+
+9. Muitinės prievolininkų registro duomenų tvarkymo Muitinės prievolininkų registro informacinėje sistemoje tikslas – užtikrinti muitinės kontrolę, palengvinti muitinės formalumų atlikimą ir sumažinti mokesčių vengimo ar kitų pažeidimų riziką.
+
+Straipsnio pakeitimai:
+[Nr. XV-516](../../pakeitimai/2025/XV-516.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19753
 
 54 straipsnis. Deklaracijų ir kitų dokumentų kopijos
 
@@ -1003,3 +1041,8 @@ Lietuvos Respublikos muitinės įstatymo Nr. IX-2183 3, 22 ir 23 straipsnių pak
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-249](../../pakeitimai/2025/XV-249.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11018
 Lietuvos Respublikos muitinės įstatymo Nr. IX-2183 3 ir 46 straipsnių pakeitimo įstatymas
+
+17.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-516](../../pakeitimai/2025/XV-516.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19753
+Lietuvos Respublikos muitinės įstatymo Nr. IX-2183 10, 30, 35 ir 53 straipsnių pakeitimo įstatymas
