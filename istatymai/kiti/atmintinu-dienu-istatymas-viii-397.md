@@ -209,152 +209,181 @@ Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-2693](../../pakeitimai/2024/XIV-2693.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10826
 [Nr. XV-178](../../pakeitimai/2025/XV-178.md), 2025-05-06, paskelbta TAR 2025-05-07, i. k. 2025-08218
 
-48) birželio 14-oji – Gedulo ir vilties diena, Palaimintojo arkivyskupo Teofiliaus Matulionio diena;
+48) birželio 11-oji – Lietuvos oreivių diena;
+Papildyta straipsnio punktu:
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
+
+49) birželio 14-oji – Gedulo ir vilties diena, Palaimintojo arkivyskupo Teofiliaus Matulionio diena, Pasaulinė kraujo donorų diena;
+Straipsnio punkto pakeitimai:
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-2693](../../pakeitimai/2024/XIV-2693.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10826
 [Nr. XV-178](../../pakeitimai/2025/XV-178.md), 2025-05-06, paskelbta TAR 2025-05-07, i. k. 2025-08218
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
 
-49) birželio 15-oji – Okupacijos ir genocido diena;
+50) birželio 15-oji – Okupacijos ir genocido diena;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-2693](../../pakeitimai/2024/XIV-2693.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10826
 [Nr. XV-178](../../pakeitimai/2025/XV-178.md), 2025-05-06, paskelbta TAR 2025-05-07, i. k. 2025-08218
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
 
-50) birželio 23-ioji – Birželio sukilimo diena, Tarptautinė valstybės tarnautojų diena;
+51) birželio 23-ioji – Birželio sukilimo diena, Tarptautinė valstybės tarnautojų diena;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-2693](../../pakeitimai/2024/XIV-2693.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10826
 [Nr. XV-178](../../pakeitimai/2025/XV-178.md), 2025-05-06, paskelbta TAR 2025-05-07, i. k. 2025-08218
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
 
-51) liepos pirmasis šeštadienis – Giminių diena;
+52) liepos pirmasis šeštadienis – Giminių diena;
 Papildyta straipsnio punktu:
 [Nr. XIV-3160](../../pakeitimai/2024/XIV-3160.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20395
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XV-178](../../pakeitimai/2025/XV-178.md), 2025-05-06, paskelbta TAR 2025-05-07, i. k. 2025-08218
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
 
-52) liepos pirmasis sekmadienis – Globėjų diena;
+53) liepos pirmasis sekmadienis – Globėjų diena;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-2693](../../pakeitimai/2024/XIV-2693.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10826
 [Nr. XIV-3160](../../pakeitimai/2024/XIV-3160.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20395
 [Nr. XV-178](../../pakeitimai/2025/XV-178.md), 2025-05-06, paskelbta TAR 2025-05-07, i. k. 2025-08218
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
 
-53) liepos 13-oji – Durbės mūšio diena;
+54) liepos 13-oji – Durbės mūšio diena;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-2693](../../pakeitimai/2024/XIV-2693.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10826
 [Nr. XIV-3160](../../pakeitimai/2024/XIV-3160.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20395
 [Nr. XV-178](../../pakeitimai/2025/XV-178.md), 2025-05-06, paskelbta TAR 2025-05-07, i. k. 2025-08218
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
 
-54) liepos 15-oji – Žalgirio mūšio diena;
+55) liepos 15-oji – Žalgirio mūšio diena;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-2693](../../pakeitimai/2024/XIV-2693.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10826
 [Nr. XIV-3160](../../pakeitimai/2024/XIV-3160.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20395
 [Nr. XV-178](../../pakeitimai/2025/XV-178.md), 2025-05-06, paskelbta TAR 2025-05-07, i. k. 2025-08218
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
 
-55) liepos 16-oji – Agronomų diena;
+56) liepos 16-oji – Agronomų diena;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-2693](../../pakeitimai/2024/XIV-2693.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10826
 [Nr. XIV-3160](../../pakeitimai/2024/XIV-3160.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20395
 [Nr. XV-178](../../pakeitimai/2025/XV-178.md), 2025-05-06, paskelbta TAR 2025-05-07, i. k. 2025-08218
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
 
-56) liepos 17-oji – Pasaulio lietuvių vienybės diena;
+57) liepos 17-oji – Pasaulio lietuvių vienybės diena;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-2693](../../pakeitimai/2024/XIV-2693.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10826
 [Nr. XIV-3160](../../pakeitimai/2024/XIV-3160.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20395
 [Nr. XV-178](../../pakeitimai/2025/XV-178.md), 2025-05-06, paskelbta TAR 2025-05-07, i. k. 2025-08218
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
 
-57) liepos paskutinis sekmadienis – Jūros diena, Žvejų diena;
+58) liepos paskutinis sekmadienis – Jūros diena, Žvejų diena;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-2693](../../pakeitimai/2024/XIV-2693.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10826
 [Nr. XIV-3160](../../pakeitimai/2024/XIV-3160.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20395
 [Nr. XV-178](../../pakeitimai/2025/XV-178.md), 2025-05-06, paskelbta TAR 2025-05-07, i. k. 2025-08218
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
 
-58) liepos 31-oji – Medininkų žudynių diena;
+59) liepos 31-oji – Medininkų žudynių diena;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-2693](../../pakeitimai/2024/XIV-2693.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10826
 [Nr. XIV-3160](../../pakeitimai/2024/XIV-3160.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20395
 [Nr. XV-178](../../pakeitimai/2025/XV-178.md), 2025-05-06, paskelbta TAR 2025-05-07, i. k. 2025-08218
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
 
-59) rugpjūčio 2-oji – Romų genocido atminimo diena;
+60) rugpjūčio 2-oji – Romų genocido atminimo diena;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-2693](../../pakeitimai/2024/XIV-2693.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10826
 [Nr. XIV-3160](../../pakeitimai/2024/XIV-3160.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20395
 [Nr. XV-178](../../pakeitimai/2025/XV-178.md), 2025-05-06, paskelbta TAR 2025-05-07, i. k. 2025-08218
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
 
-60) rugpjūčio pirmasis šeštadienis – Bitininkų diena;
+61) rugpjūčio pirmasis šeštadienis – Bitininkų diena;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-2693](../../pakeitimai/2024/XIV-2693.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10826
 [Nr. XIV-3160](../../pakeitimai/2024/XIV-3160.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20395
 [Nr. XV-178](../../pakeitimai/2025/XV-178.md), 2025-05-06, paskelbta TAR 2025-05-07, i. k. 2025-08218
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
 
-61) rugpjūčio 10-oji – Lituanistinės mokyklos diena;
+62) rugpjūčio 10-oji – Lituanistinės mokyklos diena;
 Papildyta straipsnio punktu:
 [Nr. XIV-2561](../../pakeitimai/2024/XIV-2561.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07557
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-2693](../../pakeitimai/2024/XIV-2693.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10826
 [Nr. XIV-3160](../../pakeitimai/2024/XIV-3160.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20395
 [Nr. XV-178](../../pakeitimai/2025/XV-178.md), 2025-05-06, paskelbta TAR 2025-05-07, i. k. 2025-08218
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
 
-62) rugpjūčio 12-oji – Tarptautinė jaunimo diena;
+63) rugpjūčio 12-oji – Tarptautinė jaunimo diena;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-2561](../../pakeitimai/2024/XIV-2561.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07557
 [Nr. XIV-2693](../../pakeitimai/2024/XIV-2693.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10826
 [Nr. XIV-3160](../../pakeitimai/2024/XIV-3160.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20395
 [Nr. XV-178](../../pakeitimai/2025/XV-178.md), 2025-05-06, paskelbta TAR 2025-05-07, i. k. 2025-08218
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
 
-63) rugpjūčio 23-ioji – Europos diena stalinizmo ir nacizmo aukoms atminti, Baltijos kelio diena;
+64) rugpjūčio 23-ioji – Europos diena stalinizmo ir nacizmo aukoms atminti, Baltijos kelio diena;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-2561](../../pakeitimai/2024/XIV-2561.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07557
 [Nr. XIV-2693](../../pakeitimai/2024/XIV-2693.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10826
 [Nr. XIV-3160](../../pakeitimai/2024/XIV-3160.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20395
 [Nr. XV-178](../../pakeitimai/2025/XV-178.md), 2025-05-06, paskelbta TAR 2025-05-07, i. k. 2025-08218
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
 
-64) rugpjūčio 31-oji – Laisvės diena;
+65) rugpjūčio 31-oji – Laisvės diena;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-2561](../../pakeitimai/2024/XIV-2561.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07557
 [Nr. XIV-2693](../../pakeitimai/2024/XIV-2693.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10826
 [Nr. XIV-3160](../../pakeitimai/2024/XIV-3160.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20395
 [Nr. XV-178](../../pakeitimai/2025/XV-178.md), 2025-05-06, paskelbta TAR 2025-05-07, i. k. 2025-08218
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
 
-65) rugsėjo 1-oji – Mokslo ir žinių diena;
+66) rugsėjo 1-oji – Mokslo ir žinių diena;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-2561](../../pakeitimai/2024/XIV-2561.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07557
 [Nr. XIV-2693](../../pakeitimai/2024/XIV-2693.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10826
 [Nr. XIV-3160](../../pakeitimai/2024/XIV-3160.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20395
 [Nr. XV-178](../../pakeitimai/2025/XV-178.md), 2025-05-06, paskelbta TAR 2025-05-07, i. k. 2025-08218
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
 
-66) rugsėjo pirmasis sekmadienis – Senelių diena;
+67) rugsėjo pirmasis sekmadienis – Senelių diena;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-2561](../../pakeitimai/2024/XIV-2561.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07557
 [Nr. XIV-2693](../../pakeitimai/2024/XIV-2693.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10826
 [Nr. XIV-3160](../../pakeitimai/2024/XIV-3160.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20395
 [Nr. XV-178](../../pakeitimai/2025/XV-178.md), 2025-05-06, paskelbta TAR 2025-05-07, i. k. 2025-08218
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
 
-67) rugsėjo 8-oji – Šilinė (Švč. Mergelės Marijos gimimo diena), Vytauto Didžiojo karūnavimo diena, Padėkos už Lietuvos nepriklausomybės ir laisvės apgynimą diena;
+68) rugsėjo 8-oji – Šilinė (Švč. Mergelės Marijos gimimo diena), Vytauto Didžiojo karūnavimo diena, Padėkos už Lietuvos nepriklausomybės ir laisvės apgynimą diena;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-2561](../../pakeitimai/2024/XIV-2561.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07557
 [Nr. XIV-2693](../../pakeitimai/2024/XIV-2693.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10826
 [Nr. XIV-3160](../../pakeitimai/2024/XIV-3160.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20395
 [Nr. XV-178](../../pakeitimai/2025/XV-178.md), 2025-05-06, paskelbta TAR 2025-05-07, i. k. 2025-08218
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
 
-68) rugsėjo 14-oji – Vilko vaikų atminimo diena;
+69) rugsėjo 14-oji – Vilko vaikų atminimo diena;
 Papildyta straipsnio punktu:
 [Nr. XIV-2693](../../pakeitimai/2024/XIV-2693.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10826
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-3160](../../pakeitimai/2024/XIV-3160.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20395
 [Nr. XV-178](../../pakeitimai/2025/XV-178.md), 2025-05-06, paskelbta TAR 2025-05-07, i. k. 2025-08218
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
 
-69) rugsėjo antrasis šeštadienis – Statybininkų diena;
+70) rugsėjo antrasis šeštadienis – Statybininkų diena;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-2561](../../pakeitimai/2024/XIV-2561.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07557
 [Nr. XIV-2693](../../pakeitimai/2024/XIV-2693.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10826
 [Nr. XIV-3160](../../pakeitimai/2024/XIV-3160.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20395
 [Nr. XV-178](../../pakeitimai/2025/XV-178.md), 2025-05-06, paskelbta TAR 2025-05-07, i. k. 2025-08218
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
 
-70) rugsėjo trečiasis šeštadienis – Miškininkų diena;
+71) rugsėjo trečiasis šeštadienis – Miškininkų diena;
 Papildyta straipsnio punktu:
 [Nr. XIV-3160](../../pakeitimai/2024/XIV-3160.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20395
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XV-178](../../pakeitimai/2025/XV-178.md), 2025-05-06, paskelbta TAR 2025-05-07, i. k. 2025-08218
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
 
-71) rugsėjo 22-oji – Baltų vienybės diena, Kultūros diena;
+72) rugsėjo 22-oji – Baltų vienybės diena, Kultūros diena;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-3160](../../pakeitimai/2024/XIV-3160.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20395
 Straipsnio punkto numeracijos pakeitimas:
@@ -362,187 +391,218 @@ Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-2693](../../pakeitimai/2024/XIV-2693.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10826
 [Nr. XIV-3160](../../pakeitimai/2024/XIV-3160.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20395
 [Nr. XV-178](../../pakeitimai/2025/XV-178.md), 2025-05-06, paskelbta TAR 2025-05-07, i. k. 2025-08218
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
 
-72) rugsėjo 23-ioji – Lietuvos žydų genocido atminimo diena, Tarptautinė gestų kalbų diena;
+73) rugsėjo 23-ioji – Lietuvos žydų genocido atminimo diena, Tarptautinė gestų kalbų diena;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-2561](../../pakeitimai/2024/XIV-2561.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07557
 [Nr. XIV-2693](../../pakeitimai/2024/XIV-2693.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10826
 [Nr. XIV-3160](../../pakeitimai/2024/XIV-3160.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20395
 [Nr. XV-178](../../pakeitimai/2025/XV-178.md), 2025-05-06, paskelbta TAR 2025-05-07, i. k. 2025-08218
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
 
-73) rugsėjo 27-oji – Lietuvos socialinių darbuotojų diena;
+74) rugsėjo 27-oji – Lietuvos socialinių darbuotojų diena;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-2561](../../pakeitimai/2024/XIV-2561.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07557
 [Nr. XIV-2693](../../pakeitimai/2024/XIV-2693.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10826
 [Nr. XIV-3160](../../pakeitimai/2024/XIV-3160.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20395
 [Nr. XV-178](../../pakeitimai/2025/XV-178.md), 2025-05-06, paskelbta TAR 2025-05-07, i. k. 2025-08218
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
 
-74) rugsėjo 28-oji – Tuskulėnų aukų atminimo diena;
+75) rugsėjo 28-oji – Tuskulėnų aukų atminimo diena;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-2561](../../pakeitimai/2024/XIV-2561.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07557
 [Nr. XIV-2693](../../pakeitimai/2024/XIV-2693.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10826
 [Nr. XIV-3160](../../pakeitimai/2024/XIV-3160.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20395
 [Nr. XV-178](../../pakeitimai/2025/XV-178.md), 2025-05-06, paskelbta TAR 2025-05-07, i. k. 2025-08218
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
 
-75) spalio 1-oji – Tarptautinė pagyvenusių žmonių diena, Besimokančių senjorų diena;
+76) spalio 1-oji – Tarptautinė pagyvenusių žmonių diena, Besimokančių senjorų diena;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-2561](../../pakeitimai/2024/XIV-2561.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07557
 [Nr. XIV-2693](../../pakeitimai/2024/XIV-2693.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10826
 [Nr. XIV-3160](../../pakeitimai/2024/XIV-3160.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20395
 [Nr. XV-178](../../pakeitimai/2025/XV-178.md), 2025-05-06, paskelbta TAR 2025-05-07, i. k. 2025-08218
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
 
-76) spalio 4-oji – Pasaulinė gyvūnijos diena, Šv. Pranciškaus Asyžiečio, gyvūnų globėjo, diena;
+77) spalio 4-oji – Pasaulinė gyvūnijos diena, Šv. Pranciškaus Asyžiečio, gyvūnų globėjo, diena;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-2561](../../pakeitimai/2024/XIV-2561.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07557
 [Nr. XIV-2693](../../pakeitimai/2024/XIV-2693.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10826
 [Nr. XIV-3160](../../pakeitimai/2024/XIV-3160.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20395
 [Nr. XV-178](../../pakeitimai/2025/XV-178.md), 2025-05-06, paskelbta TAR 2025-05-07, i. k. 2025-08218
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
 
-77) spalio pirmasis šeštadienis – Kūno kultūros ir sporto diena;
+78) spalio pirmasis šeštadienis – Kūno kultūros ir sporto diena;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-2561](../../pakeitimai/2024/XIV-2561.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07557
 [Nr. XIV-2693](../../pakeitimai/2024/XIV-2693.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10826
 [Nr. XIV-3160](../../pakeitimai/2024/XIV-3160.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20395
 [Nr. XV-178](../../pakeitimai/2025/XV-178.md), 2025-05-06, paskelbta TAR 2025-05-07, i. k. 2025-08218
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
 
-78) spalio 5-oji – Tarptautinė mokytojų diena;
+79) spalio 5-oji – Tarptautinė mokytojų diena;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-2561](../../pakeitimai/2024/XIV-2561.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07557
 [Nr. XIV-2693](../../pakeitimai/2024/XIV-2693.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10826
 [Nr. XIV-3160](../../pakeitimai/2024/XIV-3160.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20395
 [Nr. XV-178](../../pakeitimai/2025/XV-178.md), 2025-05-06, paskelbta TAR 2025-05-07, i. k. 2025-08218
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
 
-79) spalio 10-oji – Vietos savivaldos diena, Pasaulinė psichikos sveikatos diena;
+80) spalio 10-oji – Vietos savivaldos diena, Pasaulinė psichikos sveikatos diena;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-2561](../../pakeitimai/2024/XIV-2561.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07557
 [Nr. XIV-2693](../../pakeitimai/2024/XIV-2693.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10826
 [Nr. XIV-3160](../../pakeitimai/2024/XIV-3160.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20395
 [Nr. XV-178](../../pakeitimai/2025/XV-178.md), 2025-05-06, paskelbta TAR 2025-05-07, i. k. 2025-08218
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
 
-80) spalio antrasis šeštadienis – Derliaus diena;
+81) spalio antrasis šeštadienis – Derliaus diena;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-2561](../../pakeitimai/2024/XIV-2561.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07557
 [Nr. XIV-2693](../../pakeitimai/2024/XIV-2693.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10826
 [Nr. XIV-3160](../../pakeitimai/2024/XIV-3160.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20395
 [Nr. XV-178](../../pakeitimai/2025/XV-178.md), 2025-05-06, paskelbta TAR 2025-05-07, i. k. 2025-08218
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
 
-81) spalio 15-oji – Pasaulinė baltosios lazdelės diena;
+82) spalio 15-oji – Pasaulinė baltosios lazdelės diena;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-2561](../../pakeitimai/2024/XIV-2561.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07557
 [Nr. XIV-2693](../../pakeitimai/2024/XIV-2693.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10826
 [Nr. XIV-3160](../../pakeitimai/2024/XIV-3160.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20395
 [Nr. XV-178](../../pakeitimai/2025/XV-178.md), 2025-05-06, paskelbta TAR 2025-05-07, i. k. 2025-08218
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
 
-82) spalio 16-oji – Mažosios Lietuvos gyventojų genocido diena;
+83) spalio 16-oji – Mažosios Lietuvos gyventojų genocido diena;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-2561](../../pakeitimai/2024/XIV-2561.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07557
 [Nr. XIV-2693](../../pakeitimai/2024/XIV-2693.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10826
 [Nr. XIV-3160](../../pakeitimai/2024/XIV-3160.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20395
 [Nr. XV-178](../../pakeitimai/2025/XV-178.md), 2025-05-06, paskelbta TAR 2025-05-07, i. k. 2025-08218
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
 
-83) spalio 20-oji – 1791 m. Abiejų Tautų (Lietuvos ir Lenkijos) tarpusavio įžado paskelbimo diena;
+84) spalio 20-oji – 1791 m. Abiejų Tautų (Lietuvos ir Lenkijos) tarpusavio įžado paskelbimo diena;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-2561](../../pakeitimai/2024/XIV-2561.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07557
 [Nr. XIV-2693](../../pakeitimai/2024/XIV-2693.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10826
 [Nr. XIV-3160](../../pakeitimai/2024/XIV-3160.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20395
 [Nr. XV-178](../../pakeitimai/2025/XV-178.md), 2025-05-06, paskelbta TAR 2025-05-07, i. k. 2025-08218
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
 
-84) spalio 25-oji – Konstitucijos diena;
+85) spalio 25-oji – Konstitucijos diena;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-2561](../../pakeitimai/2024/XIV-2561.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07557
 [Nr. XIV-2693](../../pakeitimai/2024/XIV-2693.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10826
 [Nr. XIV-3160](../../pakeitimai/2024/XIV-3160.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20395
 [Nr. XV-178](../../pakeitimai/2025/XV-178.md), 2025-05-06, paskelbta TAR 2025-05-07, i. k. 2025-08218
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
 
-85) spalio 29-oji – Teismo ekspertų diena;
+86) spalio 29-oji – Teismo ekspertų diena;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-2561](../../pakeitimai/2024/XIV-2561.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07557
 [Nr. XIV-2693](../../pakeitimai/2024/XIV-2693.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10826
 [Nr. XIV-3160](../../pakeitimai/2024/XIV-3160.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20395
 [Nr. XV-178](../../pakeitimai/2025/XV-178.md), 2025-05-06, paskelbta TAR 2025-05-07, i. k. 2025-08218
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
 
-86) spalio 31-oji – Reformacijos diena;
+87) spalio 31-oji – Reformacijos diena;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-2561](../../pakeitimai/2024/XIV-2561.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07557
 [Nr. XIV-2693](../../pakeitimai/2024/XIV-2693.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10826
 [Nr. XIV-3160](../../pakeitimai/2024/XIV-3160.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20395
 [Nr. XV-178](../../pakeitimai/2025/XV-178.md), 2025-05-06, paskelbta TAR 2025-05-07, i. k. 2025-08218
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
 
-87) lapkričio 12-oji – Karjeros specialistų diena;
+88) lapkričio 12-oji – Karjeros specialistų diena;
 Papildyta straipsnio punktu:
 [Nr. XIV-3160](../../pakeitimai/2024/XIV-3160.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20395
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XV-178](../../pakeitimai/2025/XV-178.md), 2025-05-06, paskelbta TAR 2025-05-07, i. k. 2025-08218
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
 
-88) lapkričio 15-oji – Mecenatystės diena;
+89) lapkričio 14-oji – Pasaulinė diabeto diena;
+Papildyta straipsnio punktu:
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
+
+90) lapkričio 15-oji – Mecenatystės diena;
 Papildyta straipsnio punktu:
 [Nr. XIV-2561](../../pakeitimai/2024/XIV-2561.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07557
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-2693](../../pakeitimai/2024/XIV-2693.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10826
 [Nr. XIV-3160](../../pakeitimai/2024/XIV-3160.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20395
 [Nr. XV-178](../../pakeitimai/2025/XV-178.md), 2025-05-06, paskelbta TAR 2025-05-07, i. k. 2025-08218
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
 
-89) lapkričio 16-oji – Tarptautinė tolerancijos diena, Lietuvių polifoninių dainų – sutartinių diena;
+91) lapkričio 16-oji – Tarptautinė tolerancijos diena, Lietuvių polifoninių dainų – sutartinių diena;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-2561](../../pakeitimai/2024/XIV-2561.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07557
 [Nr. XIV-2693](../../pakeitimai/2024/XIV-2693.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10826
 [Nr. XIV-3160](../../pakeitimai/2024/XIV-3160.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20395
 [Nr. XV-178](../../pakeitimai/2025/XV-178.md), 2025-05-06, paskelbta TAR 2025-05-07, i. k. 2025-08218
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
 
-90) lapkričio 20-oji – Pasaulinė vaiko teisių diena;
+92) lapkričio 20-oji – Pasaulinė vaiko teisių diena;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-2561](../../pakeitimai/2024/XIV-2561.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07557
 [Nr. XIV-2693](../../pakeitimai/2024/XIV-2693.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10826
 [Nr. XIV-3160](../../pakeitimai/2024/XIV-3160.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20395
 [Nr. XV-178](../../pakeitimai/2025/XV-178.md), 2025-05-06, paskelbta TAR 2025-05-07, i. k. 2025-08218
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
 
-91) lapkričio 23-ioji – Lietuvos kariuomenės diena;
+93) lapkričio 23-ioji – Lietuvos kariuomenės diena;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-2561](../../pakeitimai/2024/XIV-2561.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07557
 [Nr. XIV-2693](../../pakeitimai/2024/XIV-2693.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10826
 [Nr. XIV-3160](../../pakeitimai/2024/XIV-3160.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20395
 [Nr. XV-178](../../pakeitimai/2025/XV-178.md), 2025-05-06, paskelbta TAR 2025-05-07, i. k. 2025-08218
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
 
-92) lapkričio 30-oji – Mažosios Lietuvos prisijungimo prie Didžiosios Lietuvos akto diena;
+94) lapkričio 30-oji – Mažosios Lietuvos prisijungimo prie Didžiosios Lietuvos akto diena;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-2561](../../pakeitimai/2024/XIV-2561.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07557
 [Nr. XIV-2693](../../pakeitimai/2024/XIV-2693.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10826
 [Nr. XIV-3160](../../pakeitimai/2024/XIV-3160.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20395
 [Nr. XV-178](../../pakeitimai/2025/XV-178.md), 2025-05-06, paskelbta TAR 2025-05-07, i. k. 2025-08218
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
 
-93) gruodžio 3-ioji – Lietuvos advokatūros diena, Tarptautinė žmonių su negalia diena;
+95) gruodžio 3-ioji – Lietuvos advokatūros diena, Tarptautinė žmonių su negalia diena;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-2561](../../pakeitimai/2024/XIV-2561.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07557
 [Nr. XIV-2693](../../pakeitimai/2024/XIV-2693.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10826
 [Nr. XIV-3160](../../pakeitimai/2024/XIV-3160.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20395
 [Nr. XV-178](../../pakeitimai/2025/XV-178.md), 2025-05-06, paskelbta TAR 2025-05-07, i. k. 2025-08218
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
 
-94) gruodžio 5-oji – Padėkos savanoriams diena;
+96) gruodžio 5-oji – Padėkos savanoriams diena;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-2561](../../pakeitimai/2024/XIV-2561.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07557
 [Nr. XIV-2693](../../pakeitimai/2024/XIV-2693.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10826
 [Nr. XIV-3160](../../pakeitimai/2024/XIV-3160.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20395
 [Nr. XV-178](../../pakeitimai/2025/XV-178.md), 2025-05-06, paskelbta TAR 2025-05-07, i. k. 2025-08218
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
 
-95) gruodžio 7-oji – Nacionalinė vyno kultūros diena;
+97) gruodžio 7-oji – Nacionalinė vyno kultūros diena;
 Papildyta straipsnio punktu:
 [Nr. XIV-3160](../../pakeitimai/2024/XIV-3160.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20395
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XV-178](../../pakeitimai/2025/XV-178.md), 2025-05-06, paskelbta TAR 2025-05-07, i. k. 2025-08218
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
 
-96) gruodžio 10-oji – Tarptautinė žmogaus teisių diena;
+98) gruodžio 10-oji – Tarptautinė žmogaus teisių diena;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-2561](../../pakeitimai/2024/XIV-2561.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07557
 [Nr. XIV-2693](../../pakeitimai/2024/XIV-2693.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10826
 [Nr. XIV-3160](../../pakeitimai/2024/XIV-3160.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20395
 [Nr. XV-178](../../pakeitimai/2025/XV-178.md), 2025-05-06, paskelbta TAR 2025-05-07, i. k. 2025-08218
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
 
-97) gruodžio 15-oji – Lietuvos teismų diena.
+99) gruodžio 15-oji – Lietuvos teismų diena.
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-2561](../../pakeitimai/2024/XIV-2561.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07557
 [Nr. XIV-2693](../../pakeitimai/2024/XIV-2693.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10826
 [Nr. XIV-3160](../../pakeitimai/2024/XIV-3160.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20395
 [Nr. XV-178](../../pakeitimai/2025/XV-178.md), 2025-05-06, paskelbta TAR 2025-05-07, i. k. 2025-08218
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
 
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2280](../../pakeitimai/2023/XIV-2280.md), 2023-11-21, paskelbta TAR 2023-11-30, i. k. 2023-23061
@@ -783,4 +843,9 @@ Lietuvos Respublikos atmintinų dienų įstatymo Nr. VIII-397 1 straipsnio pakei
 25.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-178](../../pakeitimai/2025/XV-178.md), 2025-05-06, paskelbta TAR 2025-05-07, i. k. 2025-08218
+Lietuvos Respublikos atmintinų dienų įstatymo Nr. VIII-397 1 straipsnio pakeitimo įstatymas
+
+26.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-539](../../pakeitimai/2025/XV-539.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19770
 Lietuvos Respublikos atmintinų dienų įstatymo Nr. VIII-397 1 straipsnio pakeitimo įstatymas
