@@ -24,7 +24,9 @@ Straipsnio pakeitimai:
 
 2 straipsnis. Pagrindinės šio įstatymo sąvokos
 
-1. Aktyvusis elektros energijos vartotojas (toliau – aktyvusis vartotojas) – elektros energijos vartotojas arba grupė kartu veikiančių tokių vartotojų, kurie vartoja ir (ar) kaupia elektros energiją, pagamintą jiems nuosavybės teise priklausančiuose elektros įrenginiuose, arba parduoda pačių pasigamintą elektros energiją, arba dalyvauja teikiant elektros energetikos sistemos lankstumo paslaugas ir (ar) diegiant energijos vartojimo efektyvumo didinimo priemones, jeigu tokia ūkinė veikla nėra jų pagrindinė veikla.
+1. Aktyvusis elektros energijos vartotojas (toliau – aktyvusis vartotojas) – elektros energijos vartotojas arba grupė kartu veikiančių tokių vartotojų, kurie vartoja ir (ar) kaupia elektros energiją, pagamintą jiems nuosavybės teise ar kartu su bendraturčiais bendrosios nuosavybės teise priklausančiuose ar kitais teisėtais pagrindais valdomuose elektros energijos gamybos ar energijos kaupimo įrenginiuose, įskaitant Lietuvos Respublikos teritorijoje esančius elektros energijos gamybos ar energijos kaupimo įrenginius, kurie yra geografiškai nutolę nuo aktyviojo elektros energijos vartotojo elektros energijos vartojimo vietos, arba parduoda pačių pasigamintą elektros energiją, arba dalyvauja teikiant elektros energetikos sistemos lankstumo paslaugas ir (ar) diegiant energijos vartojimo efektyvumo didinimo priemones, jeigu tokia ūkinė veikla nėra jų pagrindinė veikla.
+Straipsnio dalies pakeitimai:
+[Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
 
 2. Atsinaujinančių išteklių elektros energijos pirkimo–pardavimo sutartis – sutartis, pagal kurią fizinis arba juridinis asmuo sutinka iš elektros energijos iš atsinaujinančių išteklių gamintojo tiesiogiai pirkti elektros energiją, o gamintojas – ją parduoti.
 
@@ -78,7 +80,9 @@ Papildyta straipsnio dalimi:
 
 23. Elektros energetikos sistemos pajėgumų pateikimo laikotarpis (toliau – pajėgumų pateikimo laikotarpis) – laikotarpis, per kurį vykdoma elektros energetikos sistemos pajėgumų užtikrinimo prievolė.
 
-24. Elektros energetikos sistemos pajėgumų užtikrinimo mechanizmas (toliau – pajėgumų užtikrinimo mechanizmas) – laikina priemonė, kuria užtikrinama, kad atlyginant už pajėgumus užtikrinančių įrenginių parengtį bus pasiekiamas reikiamas elektros energijos tiekimo saugumo lygis, išskyrus su papildomomis paslaugomis ar perkrovos valdymu susijusias priemones, apibrėžiamas Reglamente (ES) Nr. 2019/943.
+24. Neteko galios nuo 2026-01-01
+Straipsnio dalies naikinimas:
+[Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
 
 25. Elektros energetikos sistemos pajėgumų užtikrinimo mechanizmo registras (toliau – Pajėgumų užtikrinimo mechanizmo registras) – elektros energijos perdavimo sistemos operatoriaus valdoma duomenų bazė, kurioje kaupiama ir tvarkoma informacija apie kvalifikacinių atrankų ir pajėgumų aukcionų rezultatus, pajėgumų aukcionų dalyvius ir jų nuosavybės teise ar kitais teisėtais pagrindais valdomus ir (ar) sutelktus esamus ir (ar) planuojamus pajėgumus užtikrinančius įrenginius, taip pat elektros energetikos sistemos pajėgumų užtikrinimo prievolės vykdytojų sudarytus susitarimus dėl elektros energetikos sistemos pajėgumų užtikrinimo prievolės perleidimo.
 
@@ -480,9 +484,14 @@ Papildyta straipsnio punktu:
 Papildyta straipsnio punktu:
 [Nr. XIV-627](../../pakeitimai/2020/XIII-2900.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24219
 
-5) atlieka kitas Lietuvos Respublikos įstatymų ir kitų teisės aktų nustatytas funkcijas.
+5) remdamasi šio įstatymo 9 straipsnio 3 dalies 512 punkte nurodyta ataskaita, nustato orientacinį nacionalinį atsinaujinančių išteklių suteikiamo lankstumo tikslą pagal Reglamento (ES) 2019/943 19f straipsnyje nustatytus reikalavimus;
+Papildyta straipsnio punktu:
+[Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
+
+6) atlieka kitas Lietuvos Respublikos įstatymų ir kitų teisės aktų nustatytas funkcijas.
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-627](../../pakeitimai/2020/XIII-2900.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24219
+[Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
 
 7 straipsnis. Energetikos ministerijos funkcijos elektros energetikos sektoriuje
 
@@ -643,9 +652,11 @@ Straipsnio punkto pakeitimai:
 Papildyta straipsnio punktu:
 [Nr. XIII-2900](../../pakeitimai/2020/XIII-2900.md), 2020-05-07, paskelbta TAR 2020-05-14, i. k. 2020-10395
 
-22) derina perdavimo sistemos operatoriaus parengtą Pradinės elektros energijos paklausos nustatymo metodiką;
+22) derina perdavimo sistemos operatoriaus parengtą telkiant perdavimo sistemos operatoriui suteiktų paslaugų apimties nustatymo tvarkos aprašą;
 Papildyta straipsnio punktu:
 [Nr. XIII-3017](../../pakeitimai/2020/XIII-2900.md), 2020-06-04, paskelbta TAR 2020-06-17, i. k. 2020-13234
+Straipsnio punkto pakeitimai:
+[Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
 
 23) rengia ir tvirtina Pajėgumų aukciono dalyvių pasiūlymų ir aukciono didžiausių kainų nustatymo metodiką, nustato didžiausias kainų ribas esamus ir planuojamus pajėgumus užtikrinančius įrenginius valdančių asmenų pasiūlymams bei atitinkamiems aukcionams;
 Papildyta straipsnio punktu:
@@ -773,6 +784,14 @@ Papildyta straipsnio punktu:
 Papildyta straipsnio punktu:
 [Nr. XIV-1170](../../pakeitimai/2020/XIII-2900.md), 2022-06-23, paskelbta TAR 2022-07-07, i. k. 2022-14907
 
+512) Reglamento (ES) 2019/943 19e straipsnio 1 dalyje nustatytu dažnumu tvirtina ir viešai skelbia ataskaitą dėl numatomų nacionalinio lygmens lankstumo poreikių kitų 10 metų laikotarpiui nuo jos paskelbimo, perdavimo sistemos operatoriaus parengtą pagal Reglamento (ES) 2019/943 19e straipsnyje nustatytus reikalavimus;
+Papildyta straipsnio punktu:
+[Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
+
+513) atlieka nacionalinės kompetentingos institucijos funkcijas, nurodytas Reglamento (ES) 2023/1162 4, 9, 10 straipsniuose;
+Papildyta straipsnio punktu:
+[Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
+
 52) šio įstatymo ir kitų Lietuvos Respublikos teisės aktų bei tiesiogiai taikomų Europos Sąjungos teisės aktų, reglamentuojančių šio įstatymo reguliavimo dalyką, pagrindu priima teisės aktus, atlieka kitas Lietuvos Respublikos įstatymų, tiesiogiai taikomu Europos Sąjungos teisės aktu ir ratifikuota Lietuvos Respublikos tarptautine sutartimi pavestas funkcijas.
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2868](../../pakeitimai/2020/XIII-2868.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09587
@@ -825,9 +844,11 @@ Papildyta straipsnio punktu:
 Papildyta straipsnio punktu:
 [Nr. XIV-627](../../pakeitimai/2020/XIII-2900.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24219
 
-13) kaip užtikrinamos aktyviųjų vartotojų ir piliečių energetikos bendrijų teisės ir teisėti interesai, įskaitant nepagrįstų kliūčių ir apribojimų jų veiklai ir veiklos plėtrai šalinimą;
+13) kaip užtikrinamos aktyviųjų vartotojų ir piliečių energetikos bendrijų teisės ir teisėti interesai, įskaitant nepagrįstų kliūčių ir apribojimų jų veiklai ir su pasigaminamos elektros energijos vartojimu susijusios veiklos plėtrai šalinimą;
 Papildyta straipsnio punktu:
 [Nr. XIV-627](../../pakeitimai/2020/XIII-2900.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24219
+Straipsnio punkto pakeitimai:
+[Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
 
 14) ne rečiau kaip kartą per metus savo interneto svetainėje skelbia rekomendacijas dėl asmenų, veikiančių elektros energijos rinkoje ar atskiruose jos segmentuose, taikomų parduodamos elektros energijos ir (ar) teikiamų paslaugų nereguliuojamų kainų atitikties šiame įstatyme ir jo įgyvendinamuosiuose teisės aktuose nustatytiems reikalavimams ir teikia jas Konkurencijos tarybai;
 Papildyta straipsnio punktu:
@@ -1361,9 +1382,12 @@ Papildyta straipsnio dalimi:
 Papildyta straipsnio dalimi:
 [Nr. XIV-1170](../../pakeitimai/2020/XIII-2900.md), 2022-06-23, paskelbta TAR 2022-07-07, i. k. 2022-14907
 
-29. Leidimai plėtoti energijos kaupimo pajėgumus ir generuoti elektros energiją iš energijos kaupimo įrenginių nereikalingi, jeigu asmuo numato statyti ar įrengti ne didesnės kaip 100 kW įrengtosios galios energijos kaupimo įrenginį tik savo reikmėms ir ūkio poreikiams, nepatiekiant elektros energijos į elektros tinklus, tai yra kai leistina generuoti galia lygi nuliui, taip pat jeigu asmuo generuoja iš energijos kaupimo įrenginio elektros energiją, pagamintą ne didesnės kaip 100 kW elektros energijos įrengtosios galios iš atsinaujinančių išteklių gamybos įrenginiuose, kai energijos kaupimo įrenginio įrengtoji galia ne didesnė kaip 100 kW.
+29. Leidimai plėtoti energijos kaupimo pajėgumus ir generuoti elektros energiją iš energijos kaupimo įrenginių nereikalingi, jeigu asmuo numato statyti ar įrengti energijos kaupimo įrenginį tik savo reikmėms ir ūkio poreikiams, nepatiekiant elektros energijos į elektros tinklus, tai yra kai leistina generuoti galia lygi nuliui, taip pat jeigu asmuo generuoja iš energijos kaupimo įrenginio elektros energiją, pagamintą ne didesnės kaip 100 kW elektros energijos įrengtosios galios iš atsinaujinančių išteklių gamybos įrenginiuose, kai energijos kaupimo įrenginio įrengtoji galia ne didesnė kaip 100 kW.
+
 Papildyta straipsnio dalimi:
 [Nr. XIV-1170](../../pakeitimai/2020/XIII-2900.md), 2022-06-23, paskelbta TAR 2022-07-07, i. k. 2022-14907
+Straipsnio dalies pakeitimai:
+[Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
 
 Straipsnio pakeitimai:
 [Nr. XII-1665](../../pakeitimai/2015/XII-1665.md), 2015-05-07, paskelbta TAR 2015-05-20, i. k. 2015-07656
@@ -1627,7 +1651,7 @@ Straipsnio punkto pakeitimai:
 Papildyta straipsnio punktu:
 [Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
 
-5. Jeigu gamintojas nutraukia ketinimų protokolą, atsisako leidimo plėtoti elektros energijos gamybos pajėgumus Atsinaujinančių išteklių energetikos įstatymo 20 straipsnio 10 dalyje nustatyta tvarka, neįvykdo šio įstatymo 22 straipsnio 9 dalies 3 punkte nustatyto įsipareigojimo arba siekia sumažinti elektrinės leistiną generuoti galią ar hibridinės elektrinės leistiną generuoti galią ar įrengtąją galią, tinklų operatorius, išskyrus atvejus, kai šioje dalyje nurodyti veiksmai įvykdomi dėl aplinkybių, kurių gamintojas negalėjo kontroliuoti ir numatyti ketinimų protokolo ir (ar) elektrinės prijungimo prie elektros tinklų paslaugos sutarties sudarymo metu ir negalėjo užkirsti kelio šioms aplinkybėms ar jų pasekmėms atsirasti, taip pat dėl įstatymų nustatytų kitų aplinkybių, kai nėra šio gamintojo kaltės, pasinaudoja gamintojo pateikta prievolių įvykdymo užtikrinimo dalimi, kuri yra lygi sumai, apskaičiuojamai 0,068 Eur/kW, kai leidimas plėtoti elektros energijos gamybos pajėgumus išduodamas šio įstatymo 16 straipsnio 41 dalies 1 punkte nurodytam laikotarpiui, arba 0,034 Eur/kW, kai leidimas plėtoti elektros energijos gamybos pajėgumus išduodamas šio įstatymo 16 straipsnio 41 dalies 2 punkte nurodytam laikotarpiui, dauginant iš dienomis išreikšto laikotarpio nuo prievolių įvykdymo užtikrinimo pateikimo dienos iki dienos, kai:
+5. Jeigu gamintojas nutraukia ketinimų protokolą, atsisako leidimo plėtoti elektros energijos gamybos pajėgumus Atsinaujinančių išteklių energetikos įstatymo 20 straipsnio 10 dalyje nustatyta tvarka arba priimamas šio įstatymo 732 straipsnyje nurodytas sprendimas, kad šis asmuo neatitinka nacionalinio saugumo interesų, arba jis neįvykdo šio įstatymo 22 straipsnio 9 dalies 3 punkte nustatyto įsipareigojimo arba siekia sumažinti elektrinės leistiną generuoti galią ar hibridinės elektrinės leistiną generuoti galią ar įrengtąją galią, tinklų operatorius, išskyrus atvejus, kai šioje dalyje nurodyti veiksmai įvykdomi dėl aplinkybių, kurių gamintojas negalėjo kontroliuoti ir numatyti ketinimų protokolo ir (ar) elektrinės prijungimo prie elektros tinklų paslaugos sutarties sudarymo metu ir negalėjo užkirsti kelio šioms aplinkybėms ar jų pasekmėms atsirasti, taip pat dėl įstatymų nustatytų kitų aplinkybių, kai nėra šio gamintojo kaltės, pasinaudoja gamintojo pateikta prievolių įvykdymo užtikrinimo dalimi, kuri yra lygi sumai, apskaičiuojamai 0,068 Eur/kW, kai leidimas plėtoti elektros energijos gamybos pajėgumus išduodamas šio įstatymo 16 straipsnio 41 dalies 1 punkte nurodytam laikotarpiui, arba 0,034 Eur/kW, kai leidimas plėtoti elektros energijos gamybos pajėgumus išduodamas šio įstatymo 16 straipsnio 41 dalies 2 punkte nurodytam laikotarpiui, dauginant iš dienomis išreikšto laikotarpio nuo prievolių įvykdymo užtikrinimo pateikimo dienos iki dienos, kai:
 
 1) gamintojas nutraukia ketinimų protokolą;
 
@@ -1635,10 +1659,12 @@ Papildyta straipsnio punktu:
 
 3) baigiasi šio įstatymo 22 straipsnio 9 dalies 3 punkte nurodytas terminas;
 
-4) gamintojas pateikia prašymą sumažinti elektrinės leistiną generuoti galią ar hibridinės elektrinės leistiną generuoti galią ar įrengtąją galią, kai nesikeičia gamintojo planuojamiems įrenginiams prijungti suteiktas šio įstatymo 31 straipsnio 21 dalyje arba šio įstatymo 39 straipsnio 21 dalyje arba Pasinaudojimo elektros tinklais tvarkos apraše nurodytas elektros tinklo pralaidumų prioritetas.
+4) gamintojas pateikia prašymą sumažinti elektrinės leistiną generuoti galią ar hibridinės elektrinės leistiną generuoti galią ar įrengtąją galią, kai nesikeičia gamintojo planuojamiems įrenginiams prijungti suteiktas šio įstatymo 31 straipsnio 21 dalyje arba šio įstatymo 39 straipsnio 21 dalyje arba Pasinaudojimo elektros tinklais tvarkos apraše nurodytas elektros tinklo pralaidumų prioritetas;
+
+5) priimamas šio įstatymo 732 straipsnyje nurodytas sprendimas, kad šis asmuo neatitinka nacionalinio saugumo interesų.
 
 Straipsnio dalies pakeitimai:
-[Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
+[Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
 
 6. Šio straipsnio 5 dalies nuostatos netaikomos, kai ketinimų protokolas pasirašomas siekiant užtikrinti gamintojo įsipareigojimo įvykdymą pagal Atsinaujinančių išteklių energetikos įstatymo 22 ir (ar) 221 straipsnius.
 Papildyta straipsnio dalimi:
@@ -1735,10 +1761,11 @@ Straipsnio punkto pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1170](../../pakeitimai/2020/XIII-2900.md), 2022-06-23, paskelbta TAR 2022-07-07, i. k. 2022-14907
 
-9. Tinklų operatorius privalo per 25 kalendorines dienas nuo šio straipsnio 8 dalyje nurodyto prašymo kartu su visais tinkamai pateiktais dokumentais, įskaitant ir kito tinklų operatoriaus išduotas išankstines prijungimo sąlygas, kai jos reikalingos ketinimų protokolui sudaryti, pateikimo dienos su gamintoju pasirašyti ketinimų protokolą, išskyrus atvejį, kai prašymas pasirašyti ketinimų protokolą pateikiamas siekiant dalyvauti Atsinaujinančių išteklių energetikos įstatymo 22 straipsnyje nurodytame konkurse, ir šio įstatymo 732 straipsnyje nurodytą atvejį. Kai šio įstatymo 732 straipsnyje nustatytu atveju turi būti įsitikinta, kad ketinimų protokolo pasirašymas ir (ar) ketinimų protokolą siekiantis pasirašyti asmuo nekelia rizikos nacionalinio saugumo interesams ar atitinka nacionalinio saugumo interesus, ketinimų protokolo pasirašymo terminas pratęsiamas tiek, kiek buvo vykdomos patikros procedūros. Ketinimų protokole, išskyrus ketinimų protokolą, kurį pasirašo gamintojai, siekiantys dalyvauti Atsinaujinančių išteklių energetikos įstatymo 22 ir (ar) 221 straipsniuose nurodytuose konkursuose, privalo būti nurodyta:
+9. Tinklų operatorius privalo per 25 kalendorines dienas nuo šio straipsnio 8 dalyje nurodyto prašymo kartu su visais tinkamai pateiktais dokumentais, įskaitant ir kito tinklų operatoriaus išduotas išankstines prijungimo sąlygas, kai jos reikalingos ketinimų protokolui sudaryti, pateikimo dienos su gamintoju pasirašyti ketinimų protokolą, išskyrus atvejį, kai prašymas pasirašyti ketinimų protokolą pateikiamas siekiant dalyvauti Atsinaujinančių išteklių energetikos įstatymo 22 ir (ar) 221 straipsniuose nurodytuose konkursuose. Ketinimų protokole, išskyrus ketinimų protokolą, kurį pasirašo gamintojai, siekiantys dalyvauti Atsinaujinančių išteklių energetikos įstatymo 22 ir (ar) 221 straipsniuose nurodytuose konkursuose, privalo būti nurodyta:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1700](../../pakeitimai/2020/XIII-2900.md), 2022-12-20, paskelbta TAR 2022-12-29, i. k. 2022-27273
 [Nr. XIV-2397](../../pakeitimai/2020/XIII-2900.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25913
+[Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
 
 1) planuojamos statyti elektrinės įrengtoji galia, leistina generuoti galia, didžiausias pajėgumas ir naudojama energijos rūšis;
 Straipsnio punkto pakeitimai:
@@ -1836,11 +1863,12 @@ Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-1700](../../pakeitimai/2020/XIII-2900.md), 2022-12-20, paskelbta TAR 2022-12-29, i. k. 2022-27273
 [Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
 
-97. Gamintojas, kurio gamybos įrenginių prijungimo taške planuojama leistina generuoti galia yra ne mažesnė kaip 6 MW, tinklų operatoriui pateiktame prašyme pasirašyti ketinimų protokolą kartu privalo pateikti informaciją apie su juridiniu asmeniu, kai gamintojas yra juridinis asmuo, susijusius asmenis, tai yra fizinius ir juridinius asmenis, kurie tiesiogiai ar netiesiogiai (per juridinį asmenį, kuriame valdo ne mažiau kaip 25 procentus akcijų (teisių, pajų), suteikiančių teisę balsuoti juridinio asmens dalyvių susirinkime) valdo daugiau kaip 25 procentus juridinio asmens akcijų (teisių, pajų), suteikiančių teisę balsuoti šio juridinio asmens dalyvių susirinkime. Jeigu ketinimų protokolo galiojimo laikotarpiu keičiasi su juridiniu asmeniu susiję asmenys, gamintojas privalo pateikti tinklų operatoriui informaciją apie su juridiniu asmeniu susijusių asmenų pasikeitimus. Šios dalies nuostata netaikoma gamintojui, siekiančiam dalyvauti Atsinaujinančių išteklių energetikos įstatymo 22 ir (ar) 221 straipsniuose nurodytuose konkursuose.
+97. Gamintojas, kurio gamybos įrenginių prijungimo taške planuojama leistina generuoti galia yra ne mažesnė kaip 6 MW, tinklų operatoriui pateiktame prašyme pasirašyti ketinimų protokolą kartu privalo pateikti informaciją apie su juridiniu asmeniu, kai gamintojas yra juridinis asmuo, susijusius asmenis, tai yra fizinius ir juridinius asmenis, kurie tiesiogiai ar netiesiogiai (per juridinį asmenį, kuriame valdo ne mažiau kaip 25 procentus akcijų (teisių, pajų), suteikiančių teisę balsuoti juridinio asmens dalyvių susirinkime) valdo daugiau kaip 25 procentus juridinio asmens akcijų (teisių, pajų), suteikiančių teisę balsuoti šio juridinio asmens dalyvių susirinkime. Jeigu ketinimų protokolo galiojimo laikotarpiu keičiasi su juridiniu asmeniu susiję asmenys, gamintojas privalo pateikti tinklų operatoriui informaciją apie su juridiniu asmeniu susijusių asmenų pasikeitimus, o tuo atveju, kai keičiasi su gamintoju, kurio gamybos įrenginių prijungimo taške planuojama leistina generuoti galia yra ne mažesnė kaip 50 MW, susiję asmenys, gamintojas apie su juridiniu asmeniu susijusių asmenų pasikeitimus, dėl kurių turi būti atlikta šio įstatymo 732 straipsnyje numatyta patikra, privalo informuoti tinklų operatorių. Šios dalies nuostata netaikoma gamintojui, siekiančiam dalyvauti Atsinaujinančių išteklių energetikos įstatymo 22 ir (ar) 221 straipsniuose nurodytuose konkursuose.
 Papildyta straipsnio dalimi:
 [Nr. XIV-1170](../../pakeitimai/2020/XIII-2900.md), 2022-06-23, paskelbta TAR 2022-07-07, i. k. 2022-14907
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1700](../../pakeitimai/2020/XIII-2900.md), 2022-12-20, paskelbta TAR 2022-12-29, i. k. 2022-27273
+[Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
 
@@ -2226,9 +2254,10 @@ Papildyta straipsnio punktu:
 Papildyta straipsnio punktu:
 [Nr. XIV-627](../../pakeitimai/2020/XIII-2900.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24219
 
-36) vykdyti kitas šiame įstatyme, kituose Lietuvos Respublikos įstatymuose, Reglamente (ES) 2019/943 ir tinklo kodeksuose ir gairėse, kituose Europos Sąjungos reglamentuose, reglamentuojančiuose elektros energetikos sektorių, ir jų įgyvendinamuosiuose teisės aktuose nustatytas perdavimo sistemos operatoriaus pareigas.
+38) vykdyti kitas šiame įstatyme, kituose Lietuvos Respublikos įstatymuose, Reglamente (ES) 2019/943 ir tinklo kodeksuose ir gairėse, kituose Europos Sąjungos reglamentuose, reglamentuojančiuose elektros energetikos sektorių, ir jų įgyvendinamuosiuose teisės aktuose nustatytas perdavimo sistemos operatoriaus pareigas.
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
+[Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
 
 2. Perdavimo sistemos operatorius užtikrina trečiųjų asmenų prieigą prie perdavimo tinklų, ją valdo ir pateikia paaiškinimus, kai tokia prieiga nesuteikiama. Tuo tikslu perdavimo sistemos operatorius Tarybos nustatytomis sąlygomis parengia, su Energetikos ministerija ir kitomis suinteresuotomis šalimis derina ir teikia Tarybai tvirtinti Pasinaudojimo elektros tinklais tvarkos aprašą, taip pat jį paskelbia savo interneto svetainėje.
 Straipsnio dalies pakeitimai:
@@ -2291,7 +2320,9 @@ Papildyta straipsnio dalimi:
 
 9. Elektros energijos, įskaitant dėl neigiamo vartotojo paklausos pokyčio susidariusį elektros energijos kiekį, perskirstymą perdavimo tinkluose atlieka perdavimo sistemos operatorius, vadovaudamasis šio straipsnio 2 dalyje nurodyta tvarka.
 
-10. Perdavimo sistemos operatorius, siekdamas skatinti paklausos telkimo plėtrą, konsultuojasi su rinkos dalyviais ir, atsižvelgdamas į paklausos telkimo galimybes (paklausos telkimo potencialą ir galimybes jį panaudoti elektros energetikos sistemoje), remdamasis elektros energetikos sistemos techniniais reikalavimais ir poreikiais, nustato ir savo interneto svetainėje paskelbia paklausos telkėjų dalyvavimo elektros energijos rinkoje nediskriminacines technines sąlygas, kuriomis įgyvendinama paklausos telkėjų teisė teikti prekybos pasiūlymus viename ar daugiau elektros energijos rinkos segmentų, tarp jų ir balansavimo paslaugų rinkoje, ir (ar) siūlyti paslaugas elektros energijos rinkoje. Perdavimo sistemos operatorius taip pat rengia Pradinės elektros energijos paklausos nustatymo metodiką, kurią suderina su Taryba ir paskelbia savo interneto svetainėje.
+10. Perdavimo sistemos operatorius, siekdamas skatinti paklausos telkimo plėtrą, konsultuojasi su rinkos dalyviais ir, atsižvelgdamas į paklausos telkimo galimybes (paklausos telkimo potencialą ir galimybes jį panaudoti elektros energetikos sistemoje), remdamasis elektros energetikos sistemos techniniais reikalavimais ir poreikiais, nustato ir savo interneto svetainėje paskelbia paklausos telkėjų dalyvavimo elektros energijos rinkoje nediskriminacines technines sąlygas, kuriomis įgyvendinama paklausos telkėjų teisė teikti prekybos pasiūlymus viename ar daugiau elektros energijos rinkos segmentų, tarp jų ir balansavimo paslaugų rinkoje, ir (ar) siūlyti paslaugas elektros energijos rinkoje. Perdavimo sistemos operatorius taip pat rengia telkiant perdavimo sistemos operatoriui suteiktų paslaugų apimties nustatymo tvarkos aprašą, kurį suderina su Taryba ir paskelbia savo interneto svetainėje. Šiame apraše nustatyta pradinės elektros energijos paklausos nustatymo tvarka diferencijuojama pagal perdavimo sistemos operatoriaus numatytą telkimo modelį, teikiamas papildomas paslaugas ir (ar) naudojamo elektros įrenginio pobūdį.
+Straipsnio dalies pakeitimai:
+[Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
 
 11. Perdavimo sistemos operatorius įsigyja perdavimo tinklams eksploatuoti būtinų su dažnio reguliavimu nesusijusių papildomų paslaugų ir jomis naudojasi, vadovaudamasis Tarybos patvirtintu Perdavimo sistemos operatoriaus prekybos su dažnio reguliavimu nesusijusiomis papildomomis paslaugomis tvarkos aprašu. Perdavimo sistemos operatorius perka su dažnio reguliavimu nesusijusias papildomas paslaugas iš tokias paslaugas teikiančių rinkos dalyvių, prioriteto tvarka rinkdamasis energijos vartojimo efektyvumą didinančias priemones, kai tokios paslaugos ekonomiškai veiksmingai sumažina poreikį atnaujinti ar pakeisti perdavimo tinklų elementus ir padeda užtikrinti saugų, patikimą ir efektyvų šių tinklų darbą. Perdavimo sistemos operatoriaus teisė įsigyti ir naudoti su dažnio reguliavimu nesusijusias papildomas paslaugas gali būti ribojama tik Tarybos sprendimu, kuris priimamas Tarybos iniciatyva arba perdavimo sistemos operatoriaus pagrįstu prašymu patvirtinti Perdavimo sistemos operatoriaus prekybos su dažnio reguliavimu nesusijusiomis papildomomis paslaugomis tvarkos aprašą ir (ar) riboti jo teisę įsigyti ir naudoti su dažnio reguliavimu nesusijusias papildomas paslaugas, jeigu tokių paslaugų pirkimas nėra ekonomiškai efektyvus.
 
@@ -2408,7 +2439,9 @@ ELEKTROS ENERGIJOS SKIRSTYMAS
 
 1. Skirstomųjų tinklų operatorius yra atsakingas už jam priklausančius skirstomuosius tinklus nuo perdavimo tinklų įrenginių prijungimo taško iki vartotojų, gamintojų ar energijos kaupimo įrenginių prijungimo taško ir už jų saugumą, patikimumą, eksploatavimą, priežiūrą, valdymą bei plėtojimą pagal skirstomųjų tinklų naudotojų ilgalaikius poreikius, taip pat už elektros energijos persiuntimą vartotojams skirstomaisiais tinklais, persiunčiamos elektros energijos kokybę bei persiunčiamos elektros energijos apskaitą ir apskaitos prietaisų diegimą.
 
-2. Skirstomųjų tinklų operatorius privalo užtikrinti elektros tinklų naudotojams ir paklausos telkėjams nediskriminacines naudojimosi skirstomaisiais tinklais sąlygas, atsižvelgdamas į technines paklausos telkimo galimybes ir sąlygas.
+2. Skirstomųjų tinklų operatorius privalo užtikrinti tinklų naudotojams, įskaitant piliečių energetikos bendrijas ir atsinaujinančių išteklių energijos bendrijas, ir paklausos telkėjams nediskriminacines naudojimosi skirstomaisiais tinklais sąlygas, atsižvelgdamas į technines paklausos telkimo galimybes ir sąlygas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
 
 3. Skirstomųjų tinklų operatorius privalo teikti elektros tinklų naudotojams informaciją, reikalingą efektyviai prieigai prie skirstomųjų tinklų. Energetikos ministerija nustato tokios informacijos teikimo tvarką ir sąlygas.
 
@@ -2558,7 +2591,9 @@ Straipsnio pakeitimai:
 
 391 straipsnis. Skirstomųjų tinklų plėtros planavimas
 
-1. Skirstomųjų tinklų plėtra ir jai skirtos investicijos grindžiamos tinklo plėtros planu. Skirstomųjų tinklų operatorius, aptarnaujantis daugiau kaip 100 000 vartotojų, kas 2 metus rengia 10 metų skirstomųjų tinklų plėtros, atnaujinimo, modernizavimo ir investicijų planą, grindžiamą jo veiklos licencijoje nurodytoje teritorijoje esama ir numatoma elektros energijos pasiūla ir paklausa (planuojamais naujai prijungti gamybos pajėgumais ir vartotojų skaičiumi, įskaitant elektromobilių įkrovimo prieigas) bei perdavimo sistemos operatoriaus pagrįstomis prielaidomis apie elektros energijos gamybos, tiekimo, vartojimo ir tarpsisteminių elektros energijos srautų tendencijas, elektros tinklo patikimumu, leistinu įrangos tarnavimo amžiumi, taip pat Nacionaliniame pažangos plane ir kituose strateginio lygmens planavimo dokumentuose nustatytais energetikos politikos strateginiais tikslais ir (ar) pažangos uždaviniais ir (ar) Nacionaliniame energetikos ir klimato srities veiksmų plane numatytomis įgyvendinimo priemonėmis, įskaitant išmaniųjų energijos tinklų ir išmaniųjų apskaitos sistemų plėtros tikslus ir (ar) uždavinius, elektros energetikos sektoriaus veiklos reguliavimo bendraisiais principais, taip pat tinklo optimizavimo galimybėmis, grindžiamomis energijos vartojimo efektyvumo didinimu, siekiant įgyvendinti Energijos vartojimo efektyvumo didinimo įstatyme nurodytą energijos vartojimo efektyvumo didinimo pirmumo principą, reikiamomis vidutinės trukmės ir (ar) ilgalaikėmis lankstumo paslaugomis. Taip pat skirstomųjų tinklų operatorius 10 metų skirstomųjų tinklų plėtros, atnaujinimo, modernizavimo ir investicijų plane stebėjimo duomenų pagrindu kiekybiškai įvertina bendrą skirstomųjų tinklų operatoriaus skirstomųjų tinklų elektros energijos nuostolių dydį, nurodo skirstomųjų tinklų optimizavimo ir efektyvumo didinimo priemones, kurias įmanoma techniškai ir finansiškai įgyvendinti, ir mažinant skirstomųjų tinklų elektros energijos nuostolius numatomą sutaupyti energijos kiekį. Skirstomųjų tinklų operatoriaus licencijoje nurodyta teritorija planavimo tikslais skirstoma į atskiras planavimo teritorijas pagal skirstomųjų tinklų operatoriaus analitiškai įvertinamą skirstomojo tinklo savybių vienarūšiškumą, taip pat atsižvelgiant į Lietuvos Respublikos teritorijos bendrojo plano koncepcijoje numatytas erdvinio vystymo kryptis ir teritorijų naudojimo funkcinius prioritetus.
+1. Skirstomųjų tinklų plėtra ir jai skirtos investicijos grindžiamos tinklo plėtros planu. Skirstomųjų tinklų operatorius, aptarnaujantis daugiau kaip 100 000 vartotojų, kas 2 metus rengia 10 metų skirstomųjų tinklų plėtros, atnaujinimo, modernizavimo ir investicijų planą, grindžiamą jo veiklos licencijoje nurodytoje teritorijoje esama ir numatoma elektros energijos pasiūla ir paklausa (planuojamais naujai prijungti gamybos pajėgumais ir vartotojų skaičiumi, įskaitant įkrovimo prieigas) bei perdavimo sistemos operatoriaus pagrįstomis prielaidomis apie elektros energijos gamybos, tiekimo, vartojimo ir tarpsisteminių elektros energijos srautų tendencijas, elektros tinklo patikimumu, leistinu įrangos tarnavimo amžiumi, taip pat strateginio lygmens planavimo dokumentuose nustatytais energetikos politikos strateginiais tikslais ir (ar) pažangos uždaviniais ir (ar) Nacionaliniame energetikos ir klimato srities veiksmų plane numatytomis įgyvendinimo priemonėmis, įskaitant išmaniųjų energijos tinklų ir išmaniųjų apskaitos sistemų plėtros tikslus ir (ar) uždavinius, elektros energetikos sektoriaus veiklos reguliavimo bendraisiais principais, taip pat tinklo optimizavimo galimybėmis, grindžiamomis energijos vartojimo efektyvumo didinimu siekiant įgyvendinti Energijos vartojimo efektyvumo didinimo įstatyme nurodytą energijos vartojimo efektyvumo didinimo pirmumo principą, reikiamomis vidutinės trukmės ir (ar) ilgalaikėmis lankstumo paslaugomis. Taip pat skirstomųjų tinklų operatoriaus 10 metų skirstomųjų tinklų plėtros, atnaujinimo, modernizavimo ir investicijų plane stebėjimo duomenų pagrindu kiekybiškai įvertina bendrą skirstomųjų tinklų operatoriaus skirstomųjų tinklų elektros energijos nuostolių dydį, nurodo skirstomųjų tinklų optimizavimo ir efektyvumo didinimo priemones, kurias įmanoma techniškai ir finansiškai įgyvendinti, ir mažinant skirstomųjų tinklų elektros energijos nuostolius numatomą sutaupyti energijos kiekį. Skirstomųjų tinklų operatoriaus licencijoje nurodyta teritorija planavimo tikslais skirstoma į atskiras planavimo teritorijas pagal skirstomųjų tinklų operatoriaus analitiškai įvertinamą skirstomojo tinklo savybių vienarūšiškumą, taip pat atsižvelgiant į Lietuvos Respublikos teritorijos bendrojo plano koncepcijoje numatytas erdvinio vystymo kryptis ir teritorijų naudojimo funkcinius prioritetus.
+Straipsnio dalies pakeitimai:
+[Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
 
 2. Rengdamas 10 metų skirstomųjų tinklų plėtros, atnaujinimo, modernizavimo ir investicijų planą, skirstomųjų tinklų operatorius vykdo skaidrias ir viešas konsultacijas su perdavimo sistemos operatoriumi, taip pat su kitais suinteresuotais asmenimis. 10 metų skirstomųjų tinklų plėtros, atnaujinimo, modernizavimo ir investicijų planas ir konsultacijų proceso rezultatai ne vėliau kaip iki šio plano rengimo metų gruodžio 1 dienos pateikiami Tarybai derinti ir paskelbiami skirstomųjų tinklų operatoriaus interneto svetainėje.
 
@@ -2589,7 +2624,9 @@ Straipsnio pakeitimai:
 
 1. Skirstomųjų tinklų operatorius turi teisę įsigyti lankstumo paslaugas ir jomis naudotis skirstomuosiuose tinkluose, vadovaudamasis Tarybos patvirtintu Prekybos lankstumo paslaugomis tvarkos aprašu. Lankstumo paslaugos apima su elektros energijos pasiūlos ir paklausos valdymu, vartotojo paklausos pokyčio valdymu, paklausos telkimu, energijos kaupimu ir perkrovos valdymu susijusias paslaugas, taip pat skirstomųjų tinklų operatoriaus veikloje reikalingas kitas paslaugas, kurios būtinos nepertraukiamam ir efektyviam elektros energijos skirstymo paslaugų teikimui užtikrinti, įskaitant efektyviai vykdomą tinklų plėtrą.
 
-2. Skirstomųjų tinklų operatorius, įsigydamas lankstumo paslaugas ir jomis naudodamasis, taiko Prekybos lankstumo paslaugomis tvarkos apraše nustatytas lankstumo paslaugų specifikacijas. Prekybos lankstumo paslaugomis tvarkos apraše nustatant lankstumo paslaugų specifikacijas ir (ar) standartizuotus lankstumo paslaugų produktus, turi būti užtikrintos visų rinkos dalyvių galimybės dalyvauti teikiant šias paslaugas nediskriminacinėmis sąlygomis. Rengdamas Prekybos lankstumo paslaugomis tvarkos aprašą ir jį vykdydamas, skirstomųjų tinklų operatorius privalo užtikrinti, kad lankstumo paslaugoms įsigyti būtų taikoma skaidri, dalyvavimu ir rinkos veikimu grindžiama procedūra, užtikrinanti veiksmingą ir nediskriminacinį visų susijusių rinkos dalyvių, įskaitant rinkos dalyvių, vykdančių elektros energijos gamybą iš atsinaujinančių išteklių, elektros energijos pasiūlos ir paklausos valdymą, paklausos telkimą ir energijos kaupimą, dalyvavimą.
+2. Skirstomųjų tinklų operatorius, įsigydamas lankstumo paslaugas ir jomis naudodamasis, taiko prekybos lankstumo paslaugomis tvarkos apraše nustatytas lankstumo paslaugų specifikacijas. Prekybos lankstumo paslaugomis tvarkos apraše nustatant lankstumo paslaugų specifikacijas ir (ar) standartizuotus lankstumo paslaugų produktus, turi būti užtikrintos visų rinkos dalyvių galimybės dalyvauti teikiant šias paslaugas nediskriminacinėmis sąlygomis. Rengdamas prekybos lankstumo paslaugomis tvarkos aprašą ir jį taikydamas, skirstomųjų tinklų operatorius privalo užtikrinti, kad lankstumo paslaugoms įsigyti būtų taikoma skaidri, dalyvavimu ir rinkos veikimu grindžiama procedūra, užtikrinanti veiksmingą ir nediskriminacinį visų susijusių rinkos dalyvių, įskaitant rinkos dalyvius, vykdančius elektros energijos gamybą iš atsinaujinančių išteklių, elektros energijos pasiūlos ir paklausos valdymą, paklausos telkimą ir energijos kaupimą, dalyvavimą. Skirstomųjų tinklų operatorius, rengdamas prekybos lankstumo paslaugomis tvarkos aprašą, įtraukia pradinės elektros energijos paklausos kiekio apskaičiavimo tvarką ir sąlygas, kurios diferencijuojamos pagal skirstomųjų tinklų operatoriaus taikomą telkimo modelį, teikiamas lankstumo paslaugas ir (ar) naudojamo elektros įrenginio pobūdį.
+Straipsnio dalies pakeitimai:
+[Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
 
 3. Skirstomųjų tinklų operatorius, rengdamas Prekybos lankstumo paslaugomis tvarkos aprašą, savo nustatyta tvarka, skelbiama jo interneto svetainėje, vykdo viešąsias konsultacijas su rinkos dalyviais, derina šį aprašą su perdavimo sistemos operatoriumi, įvertina lankstumo paslaugų poreikį ir pagrįstai numato jų įsigijimo mastą ir tvarką. Prekybos lankstumo paslaugomis tvarkos aprašą skirstomųjų tinklų operatorius teikia Tarybai tvirtinti.
 
@@ -2648,16 +2685,18 @@ Straipsnio dalies pakeitimai:
 Straipsnio pakeitimai:
 [Nr. XIV-627](../../pakeitimai/2020/XIII-2900.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24219
 
-411 straipsnis. Elektromobilių įkrovimo prieigos
+411 straipsnis. Įkrovimo prieigos
 
-1. Skirstomųjų tinklų operatoriui neleidžiama turėti nuosavybės teise, plėtoti, valdyti arba eksploatuoti elektromobilių įkrovimo prieigų, išskyrus atvejus, kai skirstomųjų tinklų operatorius nuosavybės teise turi elektromobilių įkrovimo prieigas tik savo reikmėms.
+1. Skirstomųjų tinklų operatoriui neleidžiama turėti nuosavybės teise, plėtoti, valdyti arba eksploatuoti įkrovimo prieigų, išskyrus atvejus, kai skirstomųjų tinklų operatorius nuosavybės teise turi įkrovimo prieigas tik savo reikmėms.
 
-2. Elektromobilių įkrovimo prieigų prijungimo prie elektros tinklų sąnaudos paskirstomos šio įstatymo 67 straipsnio 7 dalies 6 punkte nustatyta tvarka.
+2. Įkrovimo prieigų prijungimo prie elektros tinklų sąnaudos paskirstomos šio įstatymo 67 straipsnio 7 dalies 6 punkte nustatyta tvarka.
 
-3. Skirstomųjų tinklų operatorius nediskriminuodamas bendradarbiauja dėl elektromobilių prieigų prijungimo su visais elektromobilių įkrovimo prieigų operatoriais ar kitais asmenimis, kurie turi nuosavybės teise, plėtoja, eksploatuoja arba valdo elektromobilių įkrovimo prieigas.
+3. Skirstomųjų tinklų operatorius dėl įkrovimo prieigų, įskaitant įkrovimo prieigas, turinčias išmaniojo įkrovimo ir abikrypčio įkrovimo funkcijas pagal Reglamento (ES) 2023/1804 reikalavimus, prijungimo nediskriminuodamas bendradarbiauja su visais įkrovimo prieigų operatoriais ar kitais asmenimis, kurie turi nuosavybės teise, plėtoja, eksploatuoja arba valdo įkrovimo prieigas.
 
-Papildyta straipsniu:
-[Nr. XIV-627](../../pakeitimai/2020/XIII-2900.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24219
+4. Įkrovimo prieigos ir įkrovimo stotelės gali būti prijungiamos prie bendrosios dalinės nuosavybės teisės objektuose esančio lokaliojo elektros tinklo arba elektros tinklų vieno iš bendraturčių iniciatyva (įskaitant įkrovimo stotelės montavimą prie statinio konstrukcijos) be kitų bendraturčių sutikimo, jeigu dėl įkrovimo prieigos ir (ar) įkrovimo stotelės prijungimo kiti bendraturčiai nepatirs išlaidų, dėl kurių jie nėra davę sutikimo.
+
+Straipsnio pakeitimai:
+[Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
 
 42 straipsnis. Visuomeninis tiekėjas
 
@@ -2802,15 +2841,17 @@ Straipsnio dalies pakeitimai:
 
 2. Garantinis elektros energijos tiekėjas garantinį tiekimą atlieka laikydamasis šių sąlygų:
 
-1) garantinis tiekimas vartotojui užtikrinamas, kai vartotojas, ne vėliau kaip prieš 3 savaites iki nepriklausomo tiekėjo nutraukiamos veiklos arba su vartotoju sudarytos elektros energijos pirkimo–pardavimo sutarties, arba elektros energijos pirkimo–pardavimo ir persiuntimo paslaugos teikimo sutarties nutraukimo gavęs nepriklausomo tiekėjo rašytinį ar elektroninių ryšių priemonėmis pateiktą įspėjimą, per 2 savaites nuo šio pranešimo gavimo dienos nepasirenka kito nepriklausomo tiekėjo ar paaiškėja šio straipsnio 3 dalyje nurodytos aplinkybės, – tokiais atvejais vartotojų su nepriklausomu tiekėju sudaryta elektros energijos pirkimo–pardavimo arba elektros energijos pirkimo–pardavimo ir persiuntimo paslaugos teikimo sutartis laikoma nutraukta. Garantinis tiekimas vartotojams, išskyrus buitinius vartotojus, užtikrinamas persiuntimo paslaugos teikimo sutarties su skirstomųjų tinklų operatoriumi pagrindu. Buitiniams vartotojams garantinis elektros energijos tiekimas užtikrinamas pagal garantinio elektros energijos tiekėjo viešai skelbiamas garantinio elektros energijos tiekimo užtikrinimo ir persiuntimo paslaugos teikimo sąlygas, kurios rengiamos Elektros energijos tiekimo ir naudojimo taisyklėse nustatyta tvarka. Vartotojui, kuriam užtikrinamas garantinis tiekimas, nusprendusiam sudaryti elektros energijos pirkimo–pardavimo arba elektros energijos pirkimo–pardavimo ir persiuntimo paslaugos teikimo sutartį su nepriklausomu tiekėju, garantinis tiekimas nutraukiamas ne vėliau kaip per 3 savaites nuo nepriklausomo tiekėjo pranešimo garantiniam elektros energijos tiekėjui pateikimo dienos. Garantinio tiekimo trukmė – ne ilgiau kaip 6 mėnesiai. Jeigu per 6 mėnesius vartotojas nepasirenka naujo nepriklausomo tiekėjo, garantinis elektros energijos tiekėjas įgyja teisę nutraukti elektros energijos tiekimą vartotojui. Apie garantinio tiekimo nutraukimą garantinis elektros energijos tiekėjas įspėja vartotoją ne vėliau kaip prieš 3 savaites iki elektros energijos tiekimo nutraukimo dienos;
+1) garantinis tiekimas vartotojui užtikrinamas, kai vartotojas, ne vėliau kaip prieš 3 savaites iki nepriklausomo tiekėjo nutraukiamos veiklos arba su vartotoju sudarytos elektros energijos pirkimo–pardavimo sutarties, arba elektros energijos pirkimo–pardavimo ir persiuntimo paslaugos teikimo sutarties nutraukimo gavęs nepriklausomo tiekėjo rašytinį ar elektroninių ryšių priemonėmis pateiktą įspėjimą, per 2 savaites nuo šio pranešimo gavimo dienos nepasirenka kito nepriklausomo tiekėjo ar paaiškėja šio straipsnio 3 dalyje nurodytos aplinkybės, – tokiais atvejais vartotojų su nepriklausomu tiekėju sudaryta elektros energijos pirkimo–pardavimo arba elektros energijos pirkimo–pardavimo ir persiuntimo paslaugos teikimo sutartis laikoma nutraukta. Garantinis tiekimas vartotojams, išskyrus buitinius vartotojus, užtikrinamas persiuntimo paslaugos teikimo sutarties su skirstomųjų tinklų operatoriumi pagrindu. Buitiniams vartotojams garantinis elektros energijos tiekimas užtikrinamas pagal garantinio elektros energijos tiekėjo viešai skelbiamas garantinio elektros energijos tiekimo užtikrinimo ir persiuntimo paslaugos teikimo sąlygas, kurios rengiamos Elektros energijos tiekimo ir naudojimo taisyklėse nustatyta tvarka. Vartotojui, kuriam užtikrinamas garantinis tiekimas, nusprendusiam sudaryti elektros energijos pirkimo–pardavimo arba elektros energijos pirkimo–pardavimo ir persiuntimo paslaugos teikimo sutartį su nepriklausomu tiekėju, garantinis tiekimas nutraukiamas ne vėliau kaip per 3 savaites nuo nepriklausomo tiekėjo pranešimo garantiniam elektros energijos tiekėjui pateikimo dienos. Garantinio tiekimo trukmė – ne ilgiau kaip 6 mėnesiai, išskyrus pažeidžiamus vartotojus. Jeigu per 6 mėnesius vartotojas, išskyrus pažeidžiamus vartotojus, nepasirenka naujo nepriklausomo tiekėjo, garantinis elektros energijos tiekėjas įgyja teisę nutraukti elektros energijos tiekimą vartotojui. Apie garantinio tiekimo nutraukimą garantinis elektros energijos tiekėjas įspėja vartotoją ne vėliau kaip prieš 3 savaites iki elektros energijos tiekimo nutraukimo dienos;
 
 2) jeigu vartotojas, kuriam buvo suteiktas garantinis tiekimas, garantinio tiekimo laikotarpiu pasirenka nepriklausomą tiekėją, vartotojas privalo sumokėti garantiniam elektros energijos tiekėjui už suvartotą elektros energiją pagal garantinio elektros energijos tiekėjo pateiktą mokėjimo dokumentą;
 
-3) buitiniams vartotojams, kuriems užtikrinamas garantinis tiekimas, taikoma garantinio tiekimo kaina, kuri apskaičiuojama vidutinę praėjusio ataskaitinio mėnesio elektros energijos biržos kainą, susiformavusią Lietuvos kainų zonoje kitos paros rinkoje, padauginus iš koeficiento 1,15. Vartotojams, išskyrus buitinius vartotojus, kuriems užtikrinamas garantinis tiekimas, taikoma garantinio tiekimo kaina, kuri apskaičiuojama vidutinę praėjusio ataskaitinio mėnesio elektros energijos biržos kainą, susiformavusią Lietuvos kainų zonoje kitos paros rinkoje, padauginus iš koeficiento 1,25. Šią kainą apskaičiuoja garantinis elektros energijos tiekėjas ir paskelbia savo interneto svetainėje. Skirtumas tarp faktinių ataskaitinio laikotarpio pajamų ir garantinio elektros energijos tiekėjo patirtų garantinio elektros energijos tiekimo veiklos sąnaudų, įskaitant elektros energijos įsigijimo sąnaudas, priskiriamas garantinio elektros energijos tiekėjo sąnaudoms ar pajamoms pagal šio įstatymo 9 straipsnio 3 dalies 4 punkte nurodytą metodiką.
-TAR pastaba. 44 straipsnio 2 dalies 3 punkte nurodytą 1,15 koeficientą, naudojamą elektros energijos garantinio tiekimo kainai buitiniams elektros energijos vartotojams apskaičiuoti, garantinis elektros energijos tiekėjas taiko buitiniams elektros energijos vartotojams, apskaičiuodamas elektros energijos garantinio tiekimo kainą už buitinių elektros energijos vartotojų 2022 m. gruodžio mėnesį ir vėlesniais mėnesiais suvartotą elektros energiją.
+3) buitiniams vartotojams, kuriems užtikrinamas garantinis tiekimas, taikoma garantinio tiekimo kaina, kuri apskaičiuojama vidutinę einamojo ataskaitinio mėnesio elektros energijos biržos kainą, susiformavusią Lietuvos kainų zonoje kitos paros rinkoje, padauginus iš koeficiento 1,15. Vartotojams, išskyrus buitinius vartotojus, kuriems užtikrinamas garantinis tiekimas, taikoma garantinio tiekimo kaina, kuri apskaičiuojama vidutinę einamojo ataskaitinio mėnesio elektros energijos biržos kainą, susiformavusią Lietuvos kainų zonoje kitos paros rinkoje, padauginus iš koeficiento 1,25. Šią kainą apskaičiuoja garantinis elektros energijos tiekėjas ir paskelbia savo interneto svetainėje. Skirtumas tarp faktinių ataskaitinio laikotarpio pajamų ir garantinio elektros energijos tiekėjo patirtų garantinio elektros energijos tiekimo veiklos sąnaudų, įskaitant elektros energijos įsigijimo sąnaudas, priskiriamas garantinio elektros energijos tiekėjo sąnaudoms ar pajamoms pagal šio įstatymo 9 straipsnio 3 dalies 4 punkte nurodytą metodiką.
+Straipsnio punkto pakeitimai:
+[Nr. XV-167](../../pakeitimai/2020/XIII-2900.md), 2025-04-17, paskelbta TAR 2025-04-25, i. k. 2025-07427
 
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1667](../../pakeitimai/2020/XIII-2900.md), 2022-12-13, paskelbta TAR 2022-12-21, i. k. 2022-26105
+[Nr. XIV-1668](../../pakeitimai/2020/XIII-2900.md), 2022-12-13, paskelbta TAR 2022-12-21, i. k. 2022-26106
 
 3. Šio straipsnio 2 dalies 1 punkte nurodytas 3 savaičių nepriklausomo tiekėjo pranešimo terminas netaikomas ir garantinis tiekimas užtikrinamas nedelsiant, ne vėliau kaip per 3 darbo dienas nuo bet kurios iš šių aplinkybių atsiradimo:
 
@@ -2917,9 +2958,11 @@ Straipsnio dalies pakeitimai:
 
 7) ne vėliau kaip per 2 darbo dienas pranešti Tarybai apie įsiteisėjusią teismo nutartį iškelti bankroto bylą ar apie priimtą kreditorių susirinkimo nutarimą dėl bankroto procedūros atlikimo ne teismo tvarka;
 
-8) siūlyti buitiniams vartotojams 12 ir 24 mėnesių elektros energijos tiekimo fiksuotos kainos sutartis. Nepriklausomas tiekėjas taip pat gali siūlyti ir kitokios trukmės elektros energijos tiekimo fiksuotos kainos sutartis.
+8) siūlyti buitiniams vartotojams 12 ir 24 mėnesių, o kitiems vartotojams – 12 mėnesių fiksuotos kainos sutartis, kai turi daugiau kaip 200 000 vartotojų. Nepriklausomas tiekėjas taip pat gali siūlyti ir kitokios trukmės ar neterminuotas fiksuotos kainos sutartis. Nepriklausomo tiekėjo ir vartotojo sudarytoje fiksuotos kainos sutartyje nustatyta elektros energijos kaina gali būti diferencijuojama piko ir ne piko valandomis. Nepriklausomas tiekėjas negali vienašališkai pakeisti su vartotoju sudarytos terminuotos fiksuotos kainos sutarties sąlygų ar nutraukti tokios sutarties nepasibaigus jos terminui, išskyrus atvejus, nustatytus šio įstatymo 51 straipsnio 31 dalyje, ar kai vartotojas nesilaiko su nepriklausomu tiekėju sudaryto skolos už suvartotą elektros energiją, įskaitant jos persiuntimą ir su tuo susijusias paslaugas bei viešuosius interesus atitinkančias paslaugas, padengimo dalimis grafiko. Elektros energijos tiekimui pagal terminuotas fiksuotos kainos sutartis inter alia taikomos šio įstatymo 41, 47, 49, 51, 52 ir 61 straipsnių nuostatos tiek, kiek jos neprieštarauja šio straipsnio nuostatoms.
 Papildyta straipsnio punktu:
 [Nr. XIII-2900](../../pakeitimai/2020/XIII-2900.md), 2020-05-07, paskelbta TAR 2020-05-14, i. k. 2020-10395
+Straipsnio punkto pakeitimai:
+[Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
 
 Papildyta straipsnio dalimi:
 [Nr. XIII-2900](../../pakeitimai/2020/XIII-2900.md), 2020-05-07, paskelbta TAR 2020-05-14, i. k. 2020-10395
@@ -2982,7 +3025,9 @@ Papildyta straipsniu:
 
 2. Nepriklausomi tiekėjai, turintys daugiau kaip 200 000 vartotojų, vartotojo, kurio objekte yra įrengtas išmanusis apskaitos prietaisas, prašymu privalo sudaryti su tokiu vartotoju kintamosios kainos sutartį. Tokiu atveju nepriklausomas tiekėjas ne vėliau kaip per 10 dienų nuo vartotojo prašymo pateikimo dienos privalo parengti ir pateikti kintamosios kainos sutarties projektą. Elektros energijos tiekimui pagal kintamosios kainos sutartis taikomos šio įstatymo 46 ir 51 straipsnių nuostatos tiek, kiek jos neprieštarauja šio straipsnio nuostatoms.
 
-3. Tiekėjai privalo Elektros energijos tiekimo ir naudojimo taisyklėse nustatyta tvarka informuoti vartotojus, su kuriais ketinama sudaryti kintamosios kainos sutartį, apie kintamosios kainos sutarčių teikiamas galimybes, veiksnius, kurie turi įtakos kintamosios kainos sandarai ir kainos kitimui, su tokiomis sutartimis susijusias išlaidas ir jų keliamą riziką, taip pat apie poreikį įrengti išmaniąsias apskaitos sistemas.
+3. Neteko galios nuo 2026-01-01
+Straipsnio dalies naikinimas:
+[Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
 
 4. Taryba jos nustatyta tvarka iki 2032 m. gruodžio 31 d. vykdo kintamosios kainos sutarčių pagrindinių pokyčių, įskaitant pasiūlymus rinkoje, poveikį vartotojų sąskaitoms, kainų svyravimo lygį, stebėseną ir teikia viešai informaciją apie tokios stebėsenos rezultatus.
 
@@ -3067,15 +3112,19 @@ Straipsnio dalies pakeitimai:
 
 6. Vartotojui įdiegta išmanioji apskaitos sistema turi atitikti Elektros įrenginių įrengimo bendrosiose taisyklėse nustatytus minimalius techninius, funkcijų ir sąveikumo reikalavimus.
 
-7. Išmaniosios apskaitos sistemos diegiamos vadovaujantis skirstomųjų tinklų operatoriaus parengtu planu laikotarpiui iki 10 metų dviem etapais. Pirmuoju etapu per išmaniųjų apskaitos sistemų ilgalaikių sąnaudų ir numatomos naudos rinkai ir atskiriems vartotojams ekonominiame vertinime numatytą laikotarpį išmaniosios apskaitos sistemos diegiamos vartotojų grupėms, atitinkančioms šiame vertinime nurodytus kriterijus, įskaitant kriterijus, susijusius su elektros energijos suvartojimu. Antruoju etapu išmaniosios apskaitos sistemos diegiamos kitiems vartotojams, kai nustoja galioti vartotojo apskaitos prietaiso, kuris nėra išmanusis apskaitos prietaisas (toliau – įprastas apskaitos prietaisas), teisinis metrologinis patvirtinimas, arba pagal atskirą skirstomųjų tinklų operatoriaus nustatytą planą, jeigu išmaniųjų apskaitos sistemų ilgalaikių sąnaudų ir numatomos naudos rinkai ir atskiriems vartotojams ekonominiame vertinime nenumatyta kitaip. Skirstomųjų tinklų operatorius savo interneto svetainėje paskelbia tvarkos aprašą, pagal kurį vartotojai gali susipažinti su išmaniųjų apskaitos sistemų diegimo planu, ir informaciją apie išmaniųjų apskaitos sistemų diegimo etapų pradžią ir pabaigą. Prieš įdiegiant išmaniąją apskaitos sistemą arba jos įrengimo metu skirstomųjų tinklų operatorius vartotojams teikia informaciją apie visas išmaniosios apskaitos sistemos galimybes, susijusias su išmaniojo apskaitos prietaiso rodmenų valdymu ir energijos vartojimo stebėjimu. Tarybai patvirtinus teigiamus išmaniųjų apskaitos sistemų ilgalaikių sąnaudų ir numatomos naudos rinkai ir atskiriems vartotojams ekonominio vertinimo rezultatus, išmaniosios apskaitos sistemos turi būti įdiegtos bent 80 procentų vartotojų per 7 metus po šio vertinimo atlikimo arba ne vėliau kaip iki 2024 m. gruodžio 31 d., jeigu išmaniosios apskaitos sistemos pradėtos diegti iki 2019 m. liepos 4 d.
+7. Išmaniosios apskaitos sistemos diegiamos vadovaujantis skirstomųjų tinklų operatoriaus parengtu planu laikotarpiui iki 10 metų dviem etapais. Pirmuoju etapu per išmaniųjų apskaitos sistemų ilgalaikių sąnaudų ir numatomos naudos rinkai ir atskiriems vartotojams ekonominiame vertinime numatytą laikotarpį išmaniosios apskaitos sistemos diegiamos vartotojų grupėms, atitinkančioms šiame vertinime nurodytus kriterijus, įskaitant kriterijus, susijusius su elektros energijos suvartojimu. Antruoju etapu išmaniosios apskaitos sistemos diegiamos likusiems vartotojams pagal skirstomųjų tinklų operatoriaus nustatytą planą, atitinkantį išmaniųjų apskaitos sistemų ilgalaikių sąnaudų ir numatomos naudos rinkai ir atskiriems vartotojams ekonominį vertinimą. Skirstomųjų tinklų operatorius savo interneto svetainėje paskelbia tvarkos aprašą, pagal kurį vartotojai gali susipažinti su išmaniųjų apskaitos sistemų diegimo planu, ir informaciją apie išmaniųjų apskaitos sistemų diegimo etapų pradžią ir pabaigą. Prieš įdiegiant išmaniąją apskaitos sistemą arba jos įrengimo metu skirstomųjų tinklų operatorius vartotojams teikia informaciją apie visas išmaniosios apskaitos sistemos galimybes, susijusias su išmaniojo apskaitos prietaiso rodmenų valdymu ir energijos vartojimo stebėjimu. Tarybai patvirtinus teigiamus išmaniųjų apskaitos sistemų ilgalaikių sąnaudų ir numatomos naudos rinkai ir atskiriems vartotojams ekonominio vertinimo rezultatus, išmaniosios apskaitos sistemos turi būti įdiegtos bent 80 procentų vartotojų per 7 metus po šio vertinimo atlikimo arba ne vėliau kaip iki 2024 m. gruodžio 31 d., jeigu išmaniosios apskaitos sistemos pradėtos diegti iki 2019 m. liepos 4 d.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2282](../../pakeitimai/2020/XIII-2900.md), 2023-11-23, paskelbta TAR 2023-11-29, i. k. 2023-23024
+[Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
 
-8. Pirmuoju etapu išmaniosios apskaitos sistemos diegiamos be atskiro vartotojo sutikimo ar prašymo. Skirstomųjų tinklų operatoriui pabaigus išmaniųjų apskaitos sistemų diegimo pirmąjį etapą, vartotojas įgyja teisę prašyti įdiegti išmaniąją apskaitos sistemą anksčiau, negu nustoja galioti vartotojo įprasto apskaitos prietaiso teisinis metrologinis patvirtinimas. Išmanioji apskaitos sistema diegiama vartotojo prašymu, tokiam vartotojui padengus Tarybos nustatytą išlaidų, susijusių su išmaniosios apskaitos sistemos diegimu, dalį, kuri negali būti mažesnė kaip 50 procentų, arba nemokamai, kai tokį prašymą pateikia pažeidžiamas vartotojas ar vartotojas, kuris yra asmuo su negalia, kaip jis apibrėžiamas Asmens su negalia teisių apsaugos pagrindų įstatyme. Skirstomųjų tinklų operatorius užtikrina, kad išmanioji apskaitos sistema būtų įdiegiama per protingą terminą, ne ilgesnį kaip 4 mėnesiai nuo vartotojo prašymo gavimo dienos.
+8. Pirmuoju ir antruoju etapais išmaniosios apskaitos sistemos diegiamos be atskiro vartotojo sutikimo. Skirstomųjų tinklų operatoriui pabaigus išmaniųjų apskaitos sistemų diegimo pirmąjį etapą, vartotojas įgyja teisę prašyti įdiegti išmaniąją apskaitos sistemą anksčiau, negu nustoja galioti vartotojo apskaitos prietaiso, kuris nėra išmanusis apskaitos prietaisas, teisinis metrologinis patvirtinimas, tokiam vartotojui padengus Tarybos nustatytą išlaidų, susijusių su išmaniosios apskaitos sistemos diegimu, dalį, kuri negali būti mažesnė kaip 50 procentų, arba nemokamai, kai tokį prašymą pateikia pažeidžiamas vartotojas. Skirstomųjų tinklų operatorius užtikrina, kad išmanioji apskaitos sistema būtų įdiegiama per protingą terminą, ne ilgesnį kaip 4 mėnesiai nuo vartotojo prašymo gavimo dienos.
 Straipsnio dalies pakeitimai:
 [Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
+[Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
 
-9. Siekiant įgyvendinti valstybės socialinės politikos tikslus ir nenukrypstant nuo šio straipsnio 7 ir 8 dalyse nurodytos išmaniųjų apskaitos sistemų diegimo tvarkos, išmaniosios apskaitos sistemos papildomai pirmuoju etapu nemokamai gali būti diegiamos ir vartotojams, kurie yra asmenys su negalia, pagal jų prašymus Elektros energijos tiekimo ir naudojimo taisyklėse nustatyta tvarka ir sąlygomis.
+9. Neteko galios nuo 2026-01-01
+Straipsnio dalies naikinimas:
+[Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
 Straipsnio dalies pakeitimai:
 [Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
 
@@ -3141,7 +3190,9 @@ Papildyta straipsnio dalimi:
 
 12. Šio straipsnio 10 dalyje nurodytas energijos kaupimo įrenginį planuojančio statyti ar įrengti asmens prievolių įvykdymo užtikrinimo dydis gali būti sumažintas Vyriausybės įgaliotos institucijos nustatyta tvarka ir sąlygomis, atsižvelgiant į energijos kaupimo įrenginio savininko patirtas faktines jo įsipareigojimų įvykdymo išlaidas.
 
-13. Tinklų operatorius ne vėliau kaip per 25 kalendorines dienas nuo šio straipsnio 10 dalyje nurodyto prašymo kartu su visais tinkamai pateiktais dokumentais, įskaitant ir kito tinklų operatoriaus išduotas išankstines prijungimo sąlygas, kai jos reikalingos ketinimų protokolui sudaryti, pateikimo dienos su energijos kaupimo įrenginį planuojančiu statyti ar įrengti asmeniu pasirašo ketinimų protokolą, išskyrus šio įstatymo 732 straipsnyje nurodytus atvejus. Kai šio įstatymo 732 straipsnyje nustatytu atveju turi būti įsitikinta, kad ketinimų protokolo pasirašymas ir (ar) ketinimų protokolą siekiantis pasirašyti asmuo nekelia rizikos nacionalinio saugumo interesams ar atitinka nacionalinio saugumo interesus, ketinimų protokolo pasirašymo terminas pratęsiamas tiek, kiek buvo vykdomos patikros procedūros. Ketinimų protokole privalo būti nurodyta:
+13. Tinklų operatorius ne vėliau kaip per 25 kalendorines dienas nuo šio straipsnio 10 dalyje nurodyto prašymo kartu su visais tinkamai pateiktais dokumentais, įskaitant ir kito tinklų operatoriaus išduotas išankstines prijungimo sąlygas, kai jos reikalingos ketinimų protokolui sudaryti, pateikimo dienos su energijos kaupimo įrenginį planuojančiu statyti ar įrengti asmeniu pasirašo ketinimų protokolą. Ketinimų protokole privalo būti nurodyta:
+Straipsnio dalies pakeitimai:
+[Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
 
 1) planuojamos statyti energijos kaupimo įrenginio įrengtoji galia, prijungimo taške leistina generuoti galia ir leistina naudoti galia;
 
@@ -3193,13 +3244,17 @@ Papildyta straipsnio dalimi:
 
 4) šie asmenys per šio įstatymo 16 straipsnio 9 dalies 2 punkte nurodytą terminą neįvykdė įsipareigojimo atitikti tinklų operatoriaus Pasinaudojimo elektros tinklais tvarkos apraše nustatytų techninių reikalavimų, neturinčių įtakos elektros energetikos sistemos darbo saugumui, stabilumui ir patikimumui.
 
-24. Jeigu energijos kaupimo įrenginį planuojantis įrengti ar statyti asmuo nutraukia ketinimų protokolą, tinklų operatorius pasinaudoja pateikto prievolių įvykdymo užtikrinimo dalimi, kuri apskaičiuojama 0,041 Eur/kW dauginant iš laikotarpio nuo prievolių įvykdymo užtikrinimo pateikimo dienos iki dienos, kai asmuo nutraukia ketinimų protokolą arba baigiasi šio straipsnio 13 dalies 3 punkte nurodytas terminas ir asmuo nesikreipia dėl leidimo plėtoti energijos kaupimo pajėgumus išdavimo, išreikšto dienomis, išskyrus atvejus, kai ketinimų protokolas nutraukiamas dėl aplinkybių, kurių energijos kaupimo įrenginį planuojantis įrengti ar statyti asmuo negalėjo kontroliuoti ir numatyti ketinimų protokolo ir (ar) energijos kaupimo įrenginio prijungimo prie elektros tinklų paslaugos sutarties sudarymo metu ir negalėjo užkirsti kelio šioms aplinkybėms ar jų pasekmėms atsirasti, taip pat dėl įstatymų nustatytų kitų aplinkybių, kai nėra šio asmens kaltės. Tuo atveju, kai tinklų operatorius pasinaudoja energijos kaupimo įrenginį planuojančio įrengti ar statyti asmens, siekiančio sumažinti energijos kaupimo įrenginio leistiną generuoti galią ar įrengtąją galią, pateikta prievolių įvykdymo užtikrinimo dalimi, vertinama tik sumažinta leistina generuoti galia ar įrengtoji galia.
+24. Jeigu energijos kaupimo įrenginį planuojantis įrengti ar statyti asmuo nutraukia ketinimų protokolą, tinklų operatorius pasinaudoja pateikto prievolių įvykdymo užtikrinimo dalimi, kuri apskaičiuojama 0,041 Eur/kW dauginant iš laikotarpio nuo prievolių įvykdymo užtikrinimo pateikimo dienos iki dienos, kai asmuo nutraukia ketinimų protokolą arba baigiasi šio straipsnio 13 dalies 3 punkte nurodytas terminas ir asmuo nesikreipia dėl leidimo plėtoti energijos kaupimo pajėgumus išdavimo, išreikšto dienomis, išskyrus atvejus, kai ketinimų protokolas nutraukiamas dėl aplinkybių, kurių energijos kaupimo įrenginį planuojantis įrengti ar statyti asmuo negalėjo kontroliuoti ir numatyti ketinimų protokolo ir (ar) energijos kaupimo įrenginio prijungimo prie elektros tinklų paslaugos sutarties sudarymo metu ir negalėjo užkirsti kelio šioms aplinkybėms ar jų pasekmėms atsirasti, taip pat dėl įstatymų nustatytų kitų aplinkybių, kai nėra šio asmens kaltės. Tuo atveju, kai tinklų operatorius pasinaudoja energijos kaupimo įrenginį planuojančio įrengti ar statyti asmens, siekiančio sumažinti energijos kaupimo įrenginio leistiną generuoti galią ar įrengtąją galią, pateikta prievolių įvykdymo užtikrinimo dalimi, vertinama tik sumažinta leistina generuoti galia ar įrengtoji galia. Šioje dalyje nustatyta tvarka prievolių įvykdymo užtikrinimu pasinaudojama ir tuo atveju, kai priimamas šio įstatymo 732 straipsnyje nurodytas sprendimas, patvirtinantis, kad energijos kaupimo įrenginį planuojantis įrengti ar statyti asmuo neatitinka nacionalinio saugumo interesų.
+Straipsnio dalies pakeitimai:
+[Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
 
 25. Jeigu energijos kaupimo įrenginį planuojantis įrengti ar statyti asmuo per leidimo plėtoti energijos kaupimo pajėgumus galiojimo laikotarpį, įskaitant galimus jo pratęsimus, pastato ar įrengia mažesnės įrengtosios galios energijos kaupimo įrenginį, negu buvo įsipareigojęs pagal ketinimų protokolą, tinklų operatorius pasinaudoja pateikto prievolių įvykdymo užtikrinimo dalimi proporcingai neįvykdytiems įsipareigojimams, išskyrus atvejus, kai tokie įsipareigojimai neįvykdomi dėl aplinkybių, kurių šis asmuo negalėjo kontroliuoti ir numatyti ketinimų protokolo ir (ar) elektrinės prijungimo prie elektros tinklų paslaugos sutarties sudarymo metu ir negalėjo užkirsti kelio šioms aplinkybėms ar jų pasekmėms atsirasti, taip pat dėl įstatymų nustatytų kitų aplinkybių, kai nėra šio asmens kaltės. Faktinė leistina generuoti galia nustatoma pagal leidime generuoti elektros energiją iš energijos kaupimo įrenginių nurodytą leistiną generuoti galią, kuri turi atitikti šio įstatymo 201 straipsnio 2 dalyje nurodytą sąlygą.
 
 26. Pagal gamintojo pateiktą prievolių įvykdymo užtikrinimą tinklų operatoriaus gautos lėšos įvertinamos nustatant skirstymo ir perdavimo tiekimo paslaugų kainų viršutines ribas.
 
-27. Energijos kaupimo įrenginį planuojantis statyti ar įrengti asmuo, kurio energijos kaupimo įrenginio ar įrenginių prijungimo taške planuojama leistina generuoti galia yra ne mažesnė kaip 6 MW, tinklų operatoriui pateiktame prašyme pasirašyti ketinimų protokolą privalo pateikti informaciją apie su juridiniu asmeniu, kai energijos kaupimo įrenginį planuojantis statyti ar įrengti asmuo yra juridinis asmuo, susijusius asmenis, tai yra fizinius ir juridinius asmenis, kurie tiesiogiai ar netiesiogiai (per juridinį asmenį, kuriame valdo ne mažiau kaip 25 procentus akcijų (teisių, pajų), suteikiančių teisę balsuoti juridinio asmens dalyvių susirinkime) valdo daugiau kaip 25 procentus juridinio asmens akcijų (teisių, pajų), suteikiančių teisę balsuoti šio juridinio asmens dalyvių susirinkime. Jeigu ketinimų protokolo galiojimo laikotarpiu keičiasi su juridiniu asmeniu susiję asmenys, energijos kaupimo įrenginį planuojantis statyti ar įrengti asmuo privalo pateikti tinklų operatoriui informaciją apie su juridiniu asmeniu susijusių asmenų pasikeitimus.
+27. Energijos kaupimo įrenginį planuojantis statyti ar įrengti asmuo, kurio energijos kaupimo įrenginio ar įrenginių prijungimo taške planuojama leistina generuoti galia yra ne mažesnė kaip 6 MW, tinklų operatoriui pateiktame prašyme pasirašyti ketinimų protokolą privalo pateikti informaciją apie su juridiniu asmeniu, kai energijos kaupimo įrenginį planuojantis statyti ar įrengti asmuo yra juridinis asmuo, susijusius asmenis, tai yra fizinius ir juridinius asmenis, kurie tiesiogiai ar netiesiogiai (per juridinį asmenį, kuriame valdo ne mažiau kaip 25 procentus akcijų (teisių, pajų), suteikiančių teisę balsuoti juridinio asmens dalyvių susirinkime) valdo daugiau kaip 25 procentus juridinio asmens akcijų (teisių, pajų), suteikiančių teisę balsuoti šio juridinio asmens dalyvių susirinkime. Jeigu ketinimų protokolo galiojimo laikotarpiu keičiasi su juridiniu asmeniu susiję asmenys, energijos kaupimo įrenginį planuojantis statyti ar įrengti asmuo privalo pateikti tinklų operatoriui informaciją apie su juridiniu asmeniu susijusių asmenų pasikeitimus, o tuo atveju, kai keičiasi su energijos kaupimo įrenginį planuojančiu statyti ar įrengti asmeniu, kurio energijos kaupimo įrenginio ar įrenginių prijungimo taške planuojama leistina generuoti galia yra ne mažesnė kaip 50 MW, susiję asmenys, energijos kaupimo įrenginį planuojantis statyti ar įrengti asmuo apie su juridiniu asmeniu susijusių asmenų pasikeitimus, dėl kurių turi būti atlikta šio įstatymo 732 straipsnyje numatyta patikra, privalo informuoti tinklų operatorių.
+Straipsnio dalies pakeitimai:
+[Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
 
 28. Energijos kaupimo įrenginį planuojantis statyti ar įrengti asmuo, gavęs leidimą plėtoti energijos kaupimo pajėgumus, ne rečiau kaip kas ketvirtį tinklų operatoriui teikia informaciją, įrodančią, kad šis asmuo vykdo šiame leidime nurodytą veiklą ir ji nebuvo nutrūkusi ilgiau kaip 12 mėnesių. Tinklų operatoriui kilus įtarimų, kad šio asmens leidime plėtoti energijos kaupimo pajėgumus nurodyta veikla buvo nutrūkusi ilgiau kaip 12 mėnesių, jis apie tai informuoja Tarybą. Taryba, įvertinusi tinklų operatoriaus pateiktą informaciją, priima sprendimą dėl išduoto leidimo plėtoti energijos kaupimo pajėgumus panaikinimo.
 
@@ -3220,9 +3275,11 @@ Straipsnio dalies pakeitimai:
 
 2) energijos kaupimo įrenginiai arba su dažnio reguliavimu nesusijusios papildomos paslaugos yra būtini, kad perdavimo sistemos operatorius galėtų įvykdyti savo pareigas, siekdamas veiksmingo, patikimo ir saugaus perdavimo sistemos eksploatavimo, ir kad jie nebūtų naudojami elektros energijai pirkti arba parduoti elektros energijos rinkoje.
 
-21. Šio straipsnio 1 dalis netaikoma ir perdavimo tinklų operatorius neprivalo Tarybai teikti prašymo leisti turėti nuosavybės teise, plėtoti, valdyti arba eksploatuoti šio įstatymo 2 straipsnio 63 dalyje nurodytus įrenginius, kai šie įrenginiai yra kondensatoriai ir yra naudojami tik elektros tinklų įtampos parametrams gerinti, reaktyvios ir aktyvios galios balansui tinkle užtikrinti, įtampos kokybės ar kitoms tinklo stabilumą užtikrinančioms funkcijoms atlikti, o ne energijai kaupti.
+21. Šio straipsnio 1 dalis netaikoma ir perdavimo tinklų operatorius neprivalo Tarybai teikti prašymo leisti turėti nuosavybės teise, plėtoti, valdyti arba eksploatuoti šio įstatymo 2 straipsnio 63 dalyje nurodytus įrenginius, kai šie įrenginiai yra kondensatoriai ar kitos technologijos ir bus naudojami tik elektros tinklų įtampos parametrams gerinti, reaktyvios ir aktyvios galios balansui tinkle užtikrinti, įtampos kokybės ar kitoms tinklo saugumą, stabilumą ir (ar) patikimumą užtikrinančioms funkcijoms atlikti bei prisidėti prie skirtingų elektros energetikos sistemos dalių sinchronizavimo, o ne energijai kaupti.
 Papildyta straipsnio dalimi:
 [Nr. XIV-627](../../pakeitimai/2020/XIII-2900.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24219
+Straipsnio dalies pakeitimai:
+[Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
 
 22. Šio straipsnio 1 ir 2 dalys netaikomos perdavimo sistemos operatoriui ir (ar) su perdavimo sistemos operatoriumi susijusioms įmonėms, teikiantiems balansavimo paslaugas ne ilgiau kaip 3 metus nuo Lietuvos Respublikos elektros energetikos sistemos sujungimo su kontinentinės Europos elektros tinklais darbui sinchroniniu režimu momento. Šis laikotarpis, suderinus su Europos Komisija, gali būti pratęstas ne ilgiau kaip 5 metams, jeigu būtina užtikrinti elektros energijos tiekimo saugumą.
 Papildyta straipsnio dalimi:
@@ -3263,9 +3320,11 @@ Papildyta straipsniu:
 
 2) energijos kaupimo įrenginiai būtini, kad skirstomųjų tinklų operatorius galėtų įvykdyti savo teisės aktuose nustatytas pareigas, siekdamas veiksmingo, patikimo ir saugaus skirstymo sistemos eksploatavimo, o įrenginiai nėra naudojami elektros energijai pirkti arba parduoti elektros energijos rinkoje.
 
-21. Šio straipsnio 1 dalis netaikoma ir skirstomųjų tinklų operatorius neprivalo Tarybai teikti prašymo leisti turėti nuosavybės teise, plėtoti, valdyti arba eksploatuoti šio įstatymo 2 straipsnio 63 dalyje nurodytus įrenginius, kai šie įrenginiai yra kondensatoriai ir bus naudojami tik elektros tinklų įtampos parametrams gerinti, reaktyvios ir aktyvios galios balansui tinkle užtikrinti, įtampos kokybės ar kitoms tinklo stabilumą užtikrinančioms funkcijoms vykdyti, o ne energijai kaupti.
+21. Šio straipsnio 1 dalis netaikoma ir skirstomųjų tinklų operatorius neprivalo Tarybai teikti prašymo leisti turėti nuosavybės teise, plėtoti, valdyti arba eksploatuoti šio įstatymo 2 straipsnio 63 dalyje nurodytus įrenginius, kai šie įrenginiai yra kondensatoriai ar kitos technologijos ir bus naudojami tik elektros tinklų įtampos parametrams gerinti, reaktyvios ir aktyvios galios balansui tinkle užtikrinti, įtampos kokybės ar kitoms tinklo saugumą, stabilumą ir (ar) patikimumą užtikrinančioms funkcijoms vykdyti bei prisidėti prie skirtingų elektros energetikos sistemos dalių sinchronizavimo, o ne energijai kaupti.
 Papildyta straipsnio dalimi:
 [Nr. XIV-627](../../pakeitimai/2020/XIII-2900.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24219
+Straipsnio dalies pakeitimai:
+[Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
 
 3. Taryba rengia ir tvirtina privalomas gaires, kurios padėtų skirstomųjų tinklų operatoriui užtikrinti sąžiningą konkursą.
 
@@ -3442,10 +3501,10 @@ Straipsnio punkto pakeitimai:
 
 3) gauti skaidrią informaciją apie taikomas kainas, tarifus ir apie visas sąlygas, susijusias su elektros energijos paslaugomis.
 
-2. Elektros energijos pirkimo–pardavimo ir (ar) paslaugų teikimo sutarčių, teisės aktų nustatyta tvarka sudaromų su elektros energijos vartotojais, sąlygos turi būti sąžiningos ir iš anksto žinomos. Tokiose sutartyse, atsižvelgiant į atskirų sutarčių dalyko ypatumus, be kita ko, turi būti nurodoma:
-
+2. Elektros energijos pirkimo–pardavimo ir (ar) paslaugų teikimo sutarčių, kintamosios kainos sutarčių, fiksuotos kainos sutarčių, teisės aktų nustatyta tvarka sudaromų, keičiamų ar pratęsiamų su vartotojais, sąlygos turi būti sąžiningos ir iš anksto žinomos. Tokiose sutartyse, atsižvelgiant į atskirų sutarčių dalyko ypatumus, be kita ko, turi būti nurodoma:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-627](../../pakeitimai/2020/XIII-2900.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24219
+[Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
 
 1) sutarties šalies pavadinimas, juridinio asmens, kitos organizacijos ar kitos valstybės narės juridinio asmens padalinio, įregistruoto Lietuvos Respublikoje, kodas, registruotos buveinės adresas ir adresas korespondencijai, sutarties šalies fizinio asmens vardas ir pavardė, asmens kodas, adresas, telefono numeris ir elektroninio pašto adresas (jeigu tokie yra);
 
@@ -3464,6 +3523,10 @@ Straipsnio dalies pakeitimai:
 8) ginčų, kylančių iš sutartinių santykių, sprendimo tvarka;
 
 9) informacija apie vartotojų teises.
+
+21. Prieš sudarant, keičiant ar pratęsiant fiksuotos kainos sutartį ar kintamosios kainos sutartį, nepriklausomi tiekėjai privalo pateikti vartotojams suprantamą ir glaustą pagrindinių sutarties sąlygų santrauką, apimančią šio straipsnio 2 ir 3 dalyse nurodytą informaciją, taip pat informaciją apie elektros energijos kainą, nurodydami jos sudedamąsias dalis ir paaiškindami, ar elektros energijos kaina yra fiksuota ar kintamoji, lanksčius atsiskaitymo pasiūlymus, vienkartinius mokėjimus, papildomas paslaugas ir nuolaidas. Nepriklausomi tiekėjai santraukoje privalo informuoti vartotojus, su kuriais ketinama sudaryti fiksuotos kainos sutartį ar kintamosios kainos sutartį, apie fiksuotos kainos sutarčių ar kintamosios kainos sutarčių teikiamas galimybes, veiksnius, kurie turi įtakos kintamosios elektros energijos kainos sandarai ir kainos kitimui, su tokiomis sutartimis susijusias išlaidas ir jų keliamą riziką, taip pat kintamosios elektros energijos kainos sutarties atveju informuoti apie reikalingumą įrengti išmaniąsias apskaitos sistemas.
+Papildyta straipsnio dalimi:
+[Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
 
 3. Vartotojai turi būti raštu ir (ar) elektroninių ryšių priemonėmis informuojami apie elektros energetikos įmonės ketinimą pakeisti sutarties sąlygas. Teikiant informaciją apie šį ketinimą, turi būti pranešama apie vartotojų teisę nepritarti sutarties sąlygų pakeitimui ir, vartotojui neišreiškus savo valios dėl energetikos įmonės siūlomų sutarties sąlygų pakeitimo, sutartis laikoma nepakeista.
 Straipsnio dalies pakeitimai:
@@ -3566,20 +3629,25 @@ Straipsnio punkto pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2900](../../pakeitimai/2020/XIII-2900.md), 2020-05-07, paskelbta TAR 2020-05-14, i. k. 2020-10395
 
-2. Papildomos pažeidžiamų vartotojų teisių ir teisėtų interesų apsaugos priemonės:
+2. Papildomos pažeidžiamų vartotojų ir energijos nepriteklių patiriančių asmenų teisių ir teisėtų interesų apsaugos priemonės:
 
-1) pažeidžiamiems vartotojams negali būti apribotas ir (ar) nutrauktas elektros energijos tiekimas ir (ar) persiuntimas, kai jie per nustatytą terminą neatsiskaito už patiektą elektros energiją, elektros energijos persiuntimo paslaugą ar kitas su tuo susijusias paslaugas, jeigu šių pažeidžiamų vartotojų įsiskolinimas garantiniam elektros energijos tiekėjui ar tiekėjui yra ar buvo ne didesnis kaip 3 bazinės socialinės išmokos, išskyrus šio įstatymo 71 straipsnyje ir 72 straipsnio 1 ir 3 dalyse numatytus atvejus;
+1) pažeidžiamiems vartotojams ir energijos nepriteklių patiriantiems asmenims negali būti apribotas ir (ar) nutrauktas elektros energijos tiekimas ir (ar) persiuntimas, kai jie per nustatytą terminą neatsiskaito už patiektą elektros energiją, elektros energijos persiuntimo paslaugą ar kitas su tuo susijusias paslaugas, jeigu šių pažeidžiamų vartotojų ir energijos nepriteklių patiriančių asmenų įsiskolinimas garantiniam elektros energijos tiekėjui ar tiekėjui yra ar buvo ne didesnis kaip 6 bazinės socialinės išmokos, išskyrus šio įstatymo 71 straipsnyje ir 72 straipsnio 1 ir 3 dalyse numatytus atvejus;
 
-2) pažeidžiamiems vartotojams per nustatytą terminą neatsiskaičius už patiektą elektros energiją, elektros energijos persiuntimo paslaugą ar kitas su tuo susijusias paslaugas, elektros energijos tiekimas ir (ar) persiuntimas negali būti nutrauktas penktadieniais, šeštadieniais, sekmadieniais, švenčių ir prieššventinėmis dienomis arba kai vidutinė paros oro temperatūra yra žemesnė negu ˗15 °C ar aukštesnė negu +30 °C, išskyrus šio įstatymo 71 straipsnyje ir 72 straipsnio 1 ir 3 dalyse numatytus atvejus. Tokiais atvejais tiekimas vartotojui gali būti nutrauktas kitą dieną pasibaigus šiame punkte nustatytoms aplinkybėms, jeigu pažeidžiamas vartotojas apie tai buvo įspėtas Elektros energijos tiekimo ir naudojimo taisyklėse ir kituose šio įstatymo įgyvendinamuosiuose teisės aktuose nustatyta tvarka;
+2) pažeidžiamiems vartotojams ir energijos nepriteklių patiriantiems asmenims per nustatytą terminą neatsiskaičius už patiektą elektros energiją, elektros energijos persiuntimo paslaugą ar kitas su tuo susijusias paslaugas, elektros energijos tiekimas ir (ar) persiuntimas negali būti nutrauktas penktadieniais, šeštadieniais, sekmadieniais, švenčių ir prieššventinėmis dienomis arba kai vidutinė paros oro temperatūra yra žemesnė negu ˗15 °C ar aukštesnė negu +30 °C, išskyrus šio įstatymo 71 straipsnyje ir 72 straipsnio 1 ir 3 dalyse numatytus atvejus. Tokiais atvejais tiekimas vartotojui gali būti nutrauktas kitą dieną, pasibaigus šiame punkte nustatytoms aplinkybėms, jeigu pažeidžiamas vartotojas ir energijos nepriteklių patiriantis asmuo apie tai buvo įspėti Elektros energijos tiekimo ir naudojimo taisyklėse ir kituose šio įstatymo įgyvendinamuosiuose teisės aktuose nustatyta tvarka;
 
-3) pažeidžiami vartotojai turi teisę iki paskutinės mėnesio, einančio po kalendorinio mėnesio, per kurį persiunčiama ir (ar) tiekiama elektros energija ar teikiamos kitos su tuo susijusios paslaugos vartotojui, dienos (išskyrus atvejus, kai pažeidžiamo vartotojo prašymu yra susitarta dėl ilgesnių atsiskaitymo terminų) atsiskaityti su garantiniu elektros energijos tiekėju ar tiekėju;
+3) pažeidžiami vartotojai ir energijos nepriteklių patiriantys asmenys turi teisę iki paskutinės mėnesio, einančio po kalendorinio mėnesio, per kurį persiunčiama ir (ar) tiekiama elektros energija ar teikiamos kitos su tuo susijusios paslaugos vartotojui, dienos (išskyrus atvejus, kai pažeidžiamo vartotojo ar energijos nepriteklių patiriančio asmens prašymu yra susitarta dėl ilgesnių atsiskaitymo terminų) atsiskaityti su garantiniu elektros energijos tiekėju ar tiekėju;
 
-4) pažeidžiamiems vartotojams vykdant elektros įrenginių prijungimą prie skirstomųjų tinklų operatoriaus valdomų elektros tinklų, jeigu prijungimo įmoka didesnė kaip 600 eurų, 60 procentų prijungimo įmokos dalis sumokama per 10 kalendorinių dienų nuo vartotojo prijungimo paslaugos sutarties pasirašymo, kita įmokos dalis – per 10 kalendorinių dienų nuo rangos darbų pabaigos. Prijungimo paslauga pradedama teikti, kai pažeidžiamas vartotojas sumoka pirmąją prijungimo paslaugos įmokos dalį. Apie rangos sutartyje nustatytų darbų pabaigą skirstomųjų tinklų operatorius praneša pažeidžiamam vartotojui ir pateikia jam mokėti reikalingus dokumentus prijungimo paslaugos sutartyje nustatyta tvarka;
+4) pažeidžiamiems vartotojams ar energijos nepriteklių patiriantiems asmenims vykdant elektros įrenginių prijungimą prie skirstomųjų tinklų operatoriaus valdomų elektros tinklų, jeigu prijungimo įmoka didesnė kaip 600 eurų, 60 procentų prijungimo įmokos dalis sumokama per 10 kalendorinių dienų nuo vartotojo prijungimo paslaugos sutarties pasirašymo, kita įmokos dalis – per 10 kalendorinių dienų nuo rangos darbų pabaigos. Prijungimo paslauga pradedama teikti, kai pažeidžiamas vartotojas ar energijos nepriteklių patiriantis asmuo sumoka pirmąją prijungimo paslaugos įmokos dalį. Apie rangos sutartyje nustatytų darbų pabaigą skirstomųjų tinklų operatorius praneša pažeidžiamam vartotojui ar energijos nepriteklių patiriančiam asmeniui ir pateikia jam mokėti reikalingus dokumentus prijungimo paslaugos sutartyje nustatyta tvarka;
 
-5) pažeidžiamiems vartotojams per nustatytą terminą neatsiskaičius už patiektą elektros energiją, elektros energijos persiuntimo paslaugą ar kitas su tuo susijusias paslaugas, 3 mėnesius nuo termino praleidimo dienos delspinigiai nėra skaičiuojami.
+5) pažeidžiamiems vartotojams ar energijos nepriteklių patiriantiems asmenims per nustatytą terminą neatsiskaičius už patiektą elektros energiją, elektros energijos persiuntimo paslaugą ar kitas su tuo susijusias paslaugas, 3 mėnesius nuo termino praleidimo dienos delspinigiai nėra skaičiuojami;
+
+6) pažeidžiami vartotojai ir energijos nepriteklių patiriantys asmenys, kuriems šiame straipsnyje nustatyta tvarka ir sąlygomis užtikrinamas elektros energijos tiekimas, turi teisę garantiniam elektros energijos tiekėjui ar tiekėjui pateikti prašymą išdėstyti skolą už suvartotą elektros energiją, įskaitant jos persiuntimą ir su tuo susijusias paslaugas bei viešuosius interesus atitinkančias paslaugas, dalimis, sudarant skolos padengimo dalimis grafiką ne ilgesniam kaip 12 mėnesių terminui. Pakartotinai prašymas išdėstyti skolą už suvartotą elektros energiją, įskaitant jos persiuntimą ir su tuo susijusias paslaugas bei viešuosius interesus atitinkančias paslaugas, dalimis gali būti teikiamas tik tada, kai pažeidžiamas vartotojas ar energijos nepriteklių patiriantis asmuo yra atsiskaitęs su garantiniu elektros energijos tiekėju ar tiekėju pagal anksčiau sudarytą skolos padengimo dalimis grafiką;
+
+7) garantinis elektros energijos tiekėjas ar tiekėjas, sudaręs elektros energijos pirkimo–pardavimo ir persiuntimo paslaugos teikimo sutartį ar fiksuotos kainos sutartį su pažeidžiamu vartotoju ar energijos nepriteklių patiriančiu asmeniu, nustatęs 30 ir daugiau procentų didesnį negu praėjusio mėnesio elektros energijos suvartojimą, informuoja tokį vartotoją apie elektros energijos suvartojimo pokyčius.
 
 Straipsnio dalies pakeitimai:
 [Nr. XIV-627](../../pakeitimai/2020/XIII-2900.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24219
+[Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
 
 3. Sutartyse, sudaromose su buitiniais vartotojais, privalomai nurodoma informacija apie buitinių vartotojų teises, susijusias su ginčų sprendimo būdais, kaip numatyta šio įstatymo 78 straipsnyje.
 Straipsnio dalies numeracijos pakeitimas:
@@ -3617,9 +3685,10 @@ Straipsnio dalies numeracijos pakeitimas:
 
 6) palyginimo priemonėje turi būti teikiama tiksli ir aktuali informacija ir turi būti nurodyta, kada buvo atliktas paskutinis atnaujinimas;
 
-7) palyginimo priemonė turi būti prieinama asmenims su negalia – pastebima, paprastai naudojama, suprantama ir patvari;
+7) palyginimo priemonė turi būti prieinama asmenims su negalia, kaip jie apibrėžiami Asmens su negalia teisių apsaugos pagrindų įstatyme, – pastebima, paprastai naudojama, suprantama ir patvari;
 Straipsnio punkto pakeitimai:
 [Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
+[Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
 
 8) palyginimo priemonėje turi būti numatyta veiksminga pranešimo apie neteisingą informaciją apie paskelbtus pasiūlymus procedūra;
 
@@ -3631,7 +3700,10 @@ Straipsnio punkto pakeitimai:
 
 8. Taryba savo interneto svetainėje skelbia nuorodas į Tarybos valdomą palyginimo priemonę ir palyginimo priemones, kurioms suteiktas patikimumo ženklas. Palyginimo priemones, kurioms suteiktas patikimumo ženklas, valdantys asmenys palyginimo priemonės svetainėje turi nurodyti, kad ši palyginimo priemonė turi Tarybos suteiktą palyginimo priemonės patikimumo ženklą.
 
-9. Nepriklausomi tiekėjai Tarybos nustatyta tvarka, terminais ir (ar) periodiškumu privalo pateikti Tarybai, kai ji yra palyginimo priemonę valdantis asmuo, informaciją apie nepriklausomų tiekėjų mažmeninės elektros energijos tiekimo kainos pasiūlymus, įskaitant mažmeninės kintamosios elektros energijos kainos pasiūlymus, teikiamus šio straipsnio 1 dalyje nurodytiems asmenims, ir (ar) viešai skelbti nepriklausomų tiekėjų mažmeninės elektros energijos tiekimo kainos pasiūlymus, įskaitant mažmeninės kintamosios elektros energijos kainos pasiūlymus, šio straipsnio 1 dalyje nurodytiems asmenims.
+9. Nepriklausomi tiekėjai Tarybos nustatyta tvarka, terminais ir (ar) periodiškumu privalo pateikti Tarybai, kai ji yra palyginimo priemonę valdantis asmuo, informaciją apie nepriklausomų tiekėjų mažmeninės elektros energijos tiekimo kainos pasiūlymus, įskaitant mažmeninės kintamosios elektros energijos kainos ir fiksuotos kainos pasiūlymus, teikiamus šio straipsnio 1 dalyje nurodytiems asmenims, ir (ar) viešai skelbti nepriklausomų tiekėjų mažmeninės elektros energijos tiekimo kainos pasiūlymus, įskaitant mažmeninės kintamosios elektros energijos kainos ir fiksuotos kainos pasiūlymus, šio straipsnio 1 dalyje nurodytiems asmenims.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
 
 10. Palyginimo priemones, kurioms suteiktas patikimumo ženklas, valdantiems asmenims mutatis mutandis taikomas Energetikos įstatymo 36 straipsnis.
 
@@ -3952,26 +4024,74 @@ Straipsnio pakeitimai:
 [Nr. XIII-1456](../../pakeitimai/2018/XIII-1456.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11769
 [Nr. XIII-2900](../../pakeitimai/2020/XIII-2900.md), 2020-05-07, paskelbta TAR 2020-05-14, i. k. 2020-10395
 
-611 straipsnis. Vartotojo ir paklausos telkėjo sutartis
+611 straipsnis. Vartotojo dalyvavimas telkiant elektros energijos paklausą
 
-1. Vartotojas, nepriklausomai nuo pasirinkto elektros energijos rinkos dalyvio, turi teisę iš jo pirkti ir (ar) jam parduoti elektros energijos paslaugas, įskaitant dalyvavimą telkiant elektros energijos paklausą, kai tai nėra susiję su vartotojui pagal su nepriklausomu tiekėju sudarytą elektros energijos tiekimo sutartį teikiama elektros energijos tiekimo paslauga. Vartotojas, nusprendęs dalyvauti telkiant elektros energijos paklausą, turintis tam tinkamą elektros apskaitos prietaisą, sudaro sutartį su paklausos telkėju dėl paklausos telkimo paslaugų. Vartotojas turi teisę sudaryti tokią sutartį su nepriklausomu paklausos telkėju arba su tiekėju, kuris vartotojui tiekia elektros energiją, kaip nurodyta šio įstatymo 41 straipsnio 4 dalyje. Sutartį su nepriklausomu paklausos telkėju vartotojas gali sudaryti be tiekėjo, kuris vartotojui tiekia elektros energiją, sutikimo.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-2282](../../pakeitimai/2020/XIII-2900.md), 2023-11-23, paskelbta TAR 2023-11-29, i. k. 2023-23024
+1. Vartotojas turi teisę pirkti ir (ar) parduoti elektros energijos paslaugas, įskaitant dalyvavimą telkiant elektros energijos paklausą, kai tai nėra susiję su vartotojui pagal su nepriklausomu tiekėju sudarytą elektros energijos tiekimo sutartį teikiama elektros energijos tiekimo paslauga. Vartotojas, nusprendęs dalyvauti telkiant elektros energijos paklausą ir pagal telkiant perdavimo sistemos operatoriui suteiktų paslaugų apimties nustatymo tvarkos apraše ir (ar) prekybos lankstumo paslaugomis tvarkos apraše nustatytus reikalavimus įsirengęs arba po sutarties dėl paklausos telkimo paslaugų pasirašymo su paklausos telkėju įsirengsiantis tam tinkamą elektros išmanųjį apskaitos prietaisą ir (ar) skirtąjį matuoklį, sudaro sutartį su paklausos telkėju dėl paklausos telkimo paslaugų elektros energijos tiekimo ir naudojimo taisyklėse nustatyta tvarka. Vartotojas turi teisę sudaryti tokią sutartį su nepriklausomu paklausos telkėju arba su tiekėju, kuris vartotojui tiekia elektros energiją, kaip nurodyta šio įstatymo 41 straipsnio 4 dalyje. Sutartį su nepriklausomu paklausos telkėju vartotojas gali sudaryti be tiekėjo, kuris vartotojui tiekia elektros energiją, sutikimo.
 
-2. Vartotojo ir paklausos telkėjo sutartis yra konfidenciali ir gali būti atskleista tik perdavimo sistemos operatoriui ir tinklų operatoriui, prie kurio valdomų tinklų yra prijungti vartotojo įrenginiai, ir priežiūros institucijoms. Vartotojas turi teisę kitiems asmenims atskleisti informaciją apie sutarties su paklausos telkėju sudarymo faktą, tačiau negali atskleisti šios sutarties nuostatų ir sąlygų turinio, negavęs paklausos telkėjo rašytinio sutikimo.
+2. Paklausos telkėjas, prieš sudarydamas sutartį su vartotoju, privalo informuoti vartotoją apie jam siūlomos pasirašyti sutarties nuostatas ir sąlygas.
 
-3. Paklausos telkėjas, prieš sudarydamas sutartį su vartotoju, privalo išsamiai informuoti vartotoją apie jam siūlomos pasirašyti sutarties nuostatas ir sąlygas.
+3. Paklausos telkėjas, ketindamas sudaryti arba nutraukti sutartį su vartotoju, prieš 2 savaites apie tai raštu privalo pranešti tinklų operatoriui, prie kurio valdomų tinklų yra prijungti vartotojo įrenginiai.
 
-4. Paklausos telkėjas, prieš sudarydamas arba nutraukdamas sutartį su vartotoju, prieš 2 savaites apie tai raštu privalo pranešti tinklų operatoriui, prie kurio valdomų tinklų yra prijungti vartotojo įrenginiai.
+4. Vartotojo ir paklausos telkėjo sutartyje dėl paklausos telkimo paslaugų turi būti numatyta:
 
-5. Vartotojo ir paklausos telkėjo sutartyje turi būti numatyta, kad vartotojo prašymu paklausos telkėjas neatlygintinai pateikia vartotojui informaciją apie sutelktą vartotojo paklausos pokytį ir, kai taikoma, informaciją apie į elektros tinklus patiektą ir parduotą elektros energiją. Vartotojas dėl tokios informacijos pateikimo turi teisę kreiptis į paklausos telkėją pasibaigus kiekvienam vartotojo ir paklausos telkėjo sutartyje numatytam atsiskaitymo laikotarpiui.
+1) informacija apie iki šios sutarties sudarymo vartotojui (ar vartotojo objekte) įrengtus apskaitos prietaisus ir skirtuosius matuoklius, naudojamus telkiant paklausą;
 
-6. Šiame straipsnyje nurodytos teisės vartotojams suteikiamos jų nediskriminuojant išlaidų, pastangų ir (ar) laiko požiūriu. Tiekėjai neturi teisės taikyti vartotojams diskriminacinių techninių ir (ar) administracinių reikalavimų, procedūrų ir (ar) įkainių, nepaisant to, ar vartotojai yra sudarę sutartį su nepriklausomu paklausos telkėju, ar nėra sudarę.
+2) informacija, ar dėl sutartyje numatytų teikti paklausos telkimo paslaugų bus įrengiamas skirtasis matuoklis, taip pat jo įrengimo sąlygos, o jeigu toks yra ir (ar) tokio matuoklio įrengti nereikia, nuostatos, kad skirtųjų matuoklių pakanka;
 
-7. Vartotojas turi teisę vienašališkai nutraukti sutartį su paklausos telkėju, įskaitant telkėjo pakeitimą šio įstatymo 47 straipsnio 2 dalyje ir 49 straipsnio 2 dalies 2 punkte nustatyta tvarka ir sąlygomis.
+3) atsakomybė ir atsiskaitymas už skirtųjų matuoklių įrengimą, jeigu skirtieji matuokliai bus įrengti po sutarties sudarymo dienos;
+
+4) teisė į skirtųjų matuoklių nuosavybę vykdant sutartį ir (ar) jai pasibaigus;
+
+5) sąlyga, kad vartotojo prašymu paklausos telkėjas neatlygintinai pateikia vartotojui informaciją apie sutelktą vartotojo paklausos pokytį ir, kai taikoma, informaciją apie į elektros tinklus patiektą ir parduotą elektros energiją. Vartotojas dėl tokios informacijos pateikimo turi teisę kreiptis į paklausos telkėją pasibaigus kiekvienam vartotojo ir paklausos telkėjo sutartyje numatytam atsiskaitymo laikotarpiui;
+
+6) paklausos telkėjo prieigos teisė prie telkiant paklausą dalyvaujančio vartotojo skirtųjų matuoklių duomenų.
+
+5. Šiame straipsnyje nurodytos teisės vartotojams suteikiamos jų nediskriminuojant išlaidų, pastangų ir (ar) laiko požiūriu. Tiekėjai neturi teisės taikyti vartotojams diskriminacinių techninių ir (ar) administracinių reikalavimų, procedūrų ir (ar) įkainių, nepaisant to, ar vartotojai yra sudarę sutartį su nepriklausomu paklausos telkėju, ar nėra sudarę.
+
+6. Vartotojas turi teisę vienašališkai nutraukti sutartį su paklausos telkėju, įskaitant telkėjo pakeitimą šio įstatymo 47 straipsnio 2 dalyje ir 49 straipsnio 2 dalies 2 punkte nustatyta tvarka ir sąlygomis.
 
 Straipsnio pakeitimai:
 [Nr. XIV-627](../../pakeitimai/2020/XIII-2900.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24219
+[Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
+
+612 straipsnis. Paklausos telkėjų dalyvavimo elektros energijos rinkoje principai
+
+1. Paklausos telkimas, be kita ko, vykdomas paklausos telkėjams teikiant prekybos pasiūlymus perdavimo sistemos operatoriui ir (ar) skirstomųjų tinklų operatoriui.
+
+2. Prekybos pasiūlymų teikimo perdavimo sistemos operatoriui principai:
+
+1) prekybos pasiūlymai perdavimo sistemos operatoriui teikiami dėl papildomų paslaugų;
+
+2) paklausos telkimo sąlygos teikiant prekybos pasiūlymus dėl balansavimo paslaugų nustatomos balansavimo paslaugų teikimo sutarties (balansavimo paslaugų teikėjams taikomų nuostatų ir sąlygų) ir atsiskaitymo už disbalansą sutarties (už balansą atsakingoms šalims taikomų nuostatų ir sąlygų) standartinėse sąlygose;
+
+3) paklausos telkimo sąlygos teikiant prekybos pasiūlymus dėl su dažnio reguliavimu nesusijusių papildomų paslaugų nustatomos perdavimo sistemos operatoriaus prekybos su dažnio reguliavimu nesusijusiomis papildomomis paslaugomis tvarkos apraše.
+
+3. Prekybos pasiūlymų teikimo skirstomųjų tinklų operatoriui principai:
+
+1) prekybos pasiūlymai teikiami dėl lankstumo paslaugų;
+
+2) paklausos telkimo sąlygos teikiant prekybos pasiūlymus dėl lankstumo paslaugų nustatomos prekybos lankstumo paslaugomis tvarkos apraše.
+
+4. Atsiskaitant už tinklų operatoriams suteiktas paslaugas, kai buvo telkiama paklausa, pradinės paklausos pokytis skaičiuojamas naudojant išmaniųjų apskaitos prietaisų ir (ar) skirtųjų matuoklių duomenis. Šie duomenys naudojami pagal tokiems duomenims tvarkyti taikomus 2016 m. balandžio 27 d. Europos Parlamento ir Tarybos reglamento (ES) 2016/679 dėl fizinių asmenų apsaugos tvarkant asmens duomenis ir dėl laisvo tokių duomenų judėjimo ir kuriuo panaikinama Direktyva 95/46/EB (Bendrojo duomenų apsaugos reglamento), kitų Europos Sąjungos ir Lietuvos Respublikos teisės aktų nustatytus reikalavimus ir tinklų operatorių parengtas asmens duomenų tvarkymo ir saugumo užtikrinimo taisykles.
+
+5. Remiantis Metrologijos įstatymo nuostatomis, skirtųjų matuoklių techniniai, funkciniai ir sąveikumo reikalavimai nustatomi energetikos ministro įsakymu tvirtinamose Elektros įrenginių įrengimo bendrosiose taisyklėse.
+
+6. Skirtieji matuokliai įrengiami ir (ar) patikrinami telkiant perdavimo sistemos operatoriui suteiktų paslaugų apimties nustatymo tvarkos apraše ir (ar) prekybos lankstumo paslaugomis tvarkos apraše nustatyta tvarka, atskiru asmens, ketinančio dalyvauti vykdant paklausos telkimą, prašymu. Tuo atveju, kai skirtuosius matuoklius įrengia tinklų operatoriai, asmuo, ketinantis dalyvauti telkiant paklausą, atlygina įrengimo ir eksploatavimo sąnaudas Elektros įrenginių įrengimo bendrosiose taisyklėse nustatyta tvarka.
+
+7. Paklausos telkėjo ir tinklų operatoriaus susitarime nurodomas pradinę elektros energijos paklausą skaičiuojantis asmuo, kuris apskaičiuoja pradinę elektros energijos paklausą pagal:
+
+1) perdavimo sistemos operatoriui suteiktą ir jam tvirtinti pateiktą papildomų paslaugų kiekį, vadovaudamasis telkiant perdavimo sistemos operatoriui suteiktų paslaugų apimties nustatymo tvarkos aprašu;
+
+2) skirstomųjų tinklų operatoriui suteiktą ir jam tvirtinti pateiktą lankstumo paslaugų kiekį, vadovaudamasis prekybos lankstumo paslaugomis tvarkos aprašu.
+
+8. Paklausos telkėjas, kuris dalyvauja telkiant paklausą, per tą patį disbalanso laikotarpį su tais pačiais vartojimo ir (ar) gamybos įrenginiais gali teikti pasiūlymus tik viename elektros energijos rinkos segmente.
+
+9. Perdavimo sistemos operatorius ir skirstomųjų tinklų operatorius keičiasi informacija apie paklausos telkėjų telkiamus vartotojų objektus ir (ar) elektros energijos gamybos įrenginius naudojimosi centralizuota energijos duomenų platforma tvarkos apraše nustatyta tvarka.
+
+10. Perdavimo sistemos operatorius ir skirstomųjų tinklų operatorius turi teisę gauti duomenis iš skirtųjų matuoklių. Duomenų mainų sąlygos nustatomos perdavimo sistemos operatoriaus rengiamame telkiant perdavimo sistemos operatoriui suteiktų paslaugų apimties nustatymo tvarkos apraše ir skirstomųjų tinklų operatoriaus rengiamame prekybos lankstumo paslaugomis tvarkos apraše.
+
+Papildyta straipsniu:
+[Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
 
 62 straipsnis. Naujų elektros energijos gamintojų dalyvavimas rinkoje
 
@@ -4152,7 +4272,9 @@ Straipsnio dalies pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XIV-1170](../../pakeitimai/2020/XIII-2900.md), 2022-06-23, paskelbta TAR 2022-07-07, i. k. 2022-14907
 
-6) vartotojai, siekiantys prijungti elektros įrenginius terminuotam laikotarpiui, taip pat siekiantys prijungti elektros įrenginius kilnojamuosiuose daiktuose ar laikinuosiuose statiniuose, apmoka 100 procentų skirstomųjų tinklų operatoriaus sąnaudų arba moka pagal šį dydį apskaičiuotą ir Tarybos patvirtintą įkainį. Jeigu elektros įrenginys yra elektromobilio įkrovimo prieiga, jos prijungimui prie elektros tinklų nebuvo suteikta parama iš valstybės biudžeto ar Europos Sąjungos lėšų ir ji įregistruojama Viešųjų ir pusiau viešųjų elektromobilių įkrovimo prieigų informacinėje sistemoje, skirstomųjų tinklų operatorius Energetikos ministerijos nustatyta tvarka ir sąlygomis kompensuoja elektromobilių įkrovimo prieigos prijungimą organizavusiam asmeniui 50 procentų skirstomųjų tinklų operatoriaus įrengimo sąnaudų arba pagal šį dydį apskaičiuoto ir Tarybos patvirtinto įkainio;
+6) vartotojai, siekiantys prijungti elektros įrenginius terminuotam laikotarpiui, taip pat siekiantys prijungti elektros įrenginius kilnojamuosiuose daiktuose ar laikinuosiuose statiniuose, apmoka 100 procentų skirstomųjų tinklų operatoriaus sąnaudų arba moka pagal šį dydį apskaičiuotą ir Tarybos patvirtintą įkainį. Jeigu elektros įrenginys yra įkrovimo prieiga, jos prijungimui prie elektros tinklų nebuvo suteikta parama iš valstybės biudžeto ar Europos Sąjungos lėšų ir ji įregistruojama Viešai prieinamų įkrovimo prieigų informacinėje sistemoje, skirstomųjų tinklų operatorius energetikos ministro nustatyta tvarka ir sąlygomis kompensuoja įkrovimo prieigos prijungimą organizavusiam asmeniui 50 procentų skirstomųjų tinklų operatoriaus įrengimo sąnaudų arba pagal šį dydį apskaičiuoto ir Tarybos patvirtinto įkainio;
+Straipsnio punkto pakeitimai:
+[Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
 
 7) vartotojai, siekiantys pirmą kartą prijungti elektros įrenginius statiniuose, kuriems elektros įrenginių prijungimo prie elektros tinklų paslaugos sutarties sudarymo momentu leidimas statyti naują statinį nėra privalomas, apmoka 100 procentų skirstomųjų tinklų operatoriaus sąnaudų arba moka pagal šį dydį apskaičiuotą ir Tarybos patvirtintą įkainį. Jeigu vartotojas per 3 metus nuo prijungimo paslaugos užbaigimo pateikia skirstomųjų tinklų operatoriui statinio ar nebaigto statinio įregistravimo Nekilnojamojo turto registro informacinėje sistemoje išrašą, skirstomųjų tinklų operatorius šiam vartotojui Energetikos ministerijos nustatyta tvarka ir sąlygomis kompensuoja 50 procentų skirstomųjų tinklų operatoriaus sąnaudų arba pagal šį dydį apskaičiuoto ir Tarybos patvirtinto įkainio; tuo atveju, kai prijungiami pažeidžiamo vartotojo elektros įrenginiai, – 80 procentų skirstomųjų tinklų operatoriaus sąnaudų arba pagal šį dydį apskaičiuoto ir Tarybos patvirtinto įkainio. Vartotojai, kurie kreipdamiesi dėl prijungimo paslaugos suteikimo pateikia skirstomųjų tinklų operatoriui statinio ar nebaigto statinio įregistravimo Nekilnojamojo turto registro informacinėje sistemoje išrašą, apmoka 50 procentų skirstomųjų tinklų operatoriaus sąnaudų arba pagal šį dydį apskaičiuotą ir Tarybos patvirtintą įkainį, pažeidžiami vartotojai – 20 procentų skirstomųjų tinklų operatoriaus sąnaudų arba pagal šį dydį apskaičiuotą ir Tarybos patvirtintą įkainį;
 Straipsnio punkto pakeitimai:
@@ -4284,13 +4406,14 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-627](../../pakeitimai/2020/XIII-2900.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24219
 
-4. Nustatydama viršutines perdavimo, skirstymo ir visuomeninio tiekimo paslaugų kainas ir vertindama paslaugų teikėjų pateiktas kainas ir tarifus, Taryba užtikrina, kad perdavimo sistemos ir skirstomųjų tinklų operatoriams būtų suteiktos tinkamos paskatos diegti energetikos inovacijas, trumpalaikiu ir ilgalaikiu laikotarpiu didinti, sudarant sąlygas diegti išmaniuosius elektros tinklus ir užtikrinti sistemos saugumą, elektros energijos vartojimo efektyvumą, taip pat plėtoti elektros energijos paklausos valdymo priemonių, įskaitant paklausos telkimą, papildomų ir lankstumo paslaugų panaudojimą, skatinti elektros energijos rinkos integraciją ir tiekimo saugumą bei remti susijusius mokslinius tyrimus. Siekdama elektros energijos vartojimo efektyvumo didinimo, nustatydama viršutines perdavimo ir skirstymo paslaugų kainas ir vertindama paslaugų teikėjų pateiktas kainas ir tarifus, Taryba įvertina perdavimo sistemos ir skirstomųjų tinklų operatorių veiklos sąnaudų sumažėjimą dėl paklausos mažinimo ir paklausos valdymo priemonių diegimo perdavimo ir skirstomuosiuose tinkluose, įskaitant paklausos telkimo plėtrą, ir dėl gamybos pajėgumų plėtros, įskaitant sutaupymą dėl elektros energijos perdavimo ar skirstymo paslaugų teikimo ar investicijų į tinklus sąnaudų sumažėjimo bei optimalaus tinklo eksploatavimo.
+4. Nustatydama viršutines perdavimo, skirstymo ir visuomeninio tiekimo paslaugų kainas ir vertindama paslaugų teikėjų pateiktas kainas ir tarifus, Taryba, vadovaudamasi Reglamento (ES) 2019/943 18 straipsnio nuostatomis, skatina perdavimo sistemos ir skirstomųjų tinklų operatorius užtikrinti ekonomiškai efektyviausią savo tinklų eksploatavimą ir plėtrą, siekiant nustatytų nacionalinės energetikos politikos strateginių tikslų įgyvendinimo. Taip pat Taryba užtikrina, kad perdavimo sistemos ir skirstomųjų tinklų operatoriams būtų suteiktos tinkamos paskatos diegti energetikos inovacijas, trumpalaikiu ir ilgalaikiu laikotarpiu didinti, sudarant sąlygas diegti išmaniuosius elektros tinklus ir užtikrinti sistemos saugumą, elektros energijos vartojimo efektyvumą, taip pat plėtoti elektros energijos paklausos valdymo priemonių, įskaitant paklausos telkimą, energijos kaupimą, papildomų ir lankstumo paslaugų panaudojimą, skatinti elektros energijos rinkos integraciją, atsinaujinančių išteklių energijos integravimą, visuomenės informavimą, susijusį su nacionalinės energetikos politikos strateginiais tikslais, lankstųjį prijungimą ir tiekimo saugumą bei remti susijusius mokslinius tyrimus, skatinti efektyvias ir laiku vykdomas investicijas, įskaitant sprendimus, kaip optimizuoti esamą tinklą ir pagrįstas išankstines perspektyvos investicijas. Siekdama didinti elektros energijos vartojimo efektyvumą, nustatydama viršutines perdavimo ir skirstymo paslaugų kainas ir vertindama paslaugų teikėjų pateiktas kainas ir tarifus, Taryba įvertina perdavimo sistemos ir skirstomųjų tinklų operatorių veiklos sąnaudų sumažėjimą dėl paklausos mažinimo ir paklausos valdymo priemonių diegimo perdavimo ir skirstomuosiuose tinkluose, įskaitant paklausos telkimo plėtrą, ir dėl gamybos pajėgumų plėtros, įskaitant sutaupymą dėl elektros energijos perdavimo ar skirstymo paslaugų teikimo ar investicijų į tinklus sąnaudų sumažėjimo bei optimalaus tinklo eksploatavimo.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2704](../../pakeitimai/2016/XII-2704.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26485
 [Nr. XIII-1970](../../pakeitimai/2019/XIII-1970.md), 2019-02-14, paskelbta TAR 2019-02-26, i. k. 2019-03168
 [Nr. XIII-2868](../../pakeitimai/2020/XIII-2868.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09587
 [Nr. XIII-3017](../../pakeitimai/2020/XIII-2900.md), 2020-06-04, paskelbta TAR 2020-06-17, i. k. 2020-13234
 [Nr. XIV-627](../../pakeitimai/2020/XIII-2900.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24219
+[Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
 
 41. Taryba, nustatydama viršutines perdavimo ir skirstymo paslaugų kainų ribas, įvertina tinklų operatoriaus patirtas pagrįstas išlaidas, susijusias su kompensacijų, nurodytų šio įstatymo 721 straipsnio 2 ir 3 dalyse, apskaičiavimo ir išmokėjimo administravimu, bei tinklų operatoriaus patirtas pagrįstas išlaidas, susijusias su pagrįstų tiesioginių nuostolių tinklų naudotojams, įskaitant gamintojus, atlyginimo administravimu viršijus šio įstatymo 71 straipsnio 4 ar 5 dalyje nustatytą elektros energijos persiuntimo nutraukimo laikotarpį arba pagal šio įstatymo 71 straipsnio 8 dalį sutartą laikotarpį.
 Papildyta straipsnio dalimi:
@@ -4835,11 +4958,12 @@ Papildyta straipsniu:
 
 732 straipsnis. Elektros energijos gamybos, vartojimo ir energijos kaupimo pajėgumų plėtotojų patikra
 
-Siekiant užtikrinti elektros energetikos sistemos stabilumą ir saugumą, kai šioje sistemoje planuojami plėtoti elektros energijos gamybos, vartojimo ir energijos kaupimo pajėgumai, galintys daryti reikšmingą įtaką jos veikimui, tai yra kai gamintojas, vartotojas ar energijos kaupimo įrenginio savininkas pateikia tinklų operatoriui prašymą sudaryti ketinimų protokolą dėl elektros energijos gamybos įrenginių, vartotojo įrenginių ir (ar) energijos kaupimo įrenginių prijungimo, kai prijungimo taške numatoma leistina generuoti galia ir (ar) leistina naudoti galia yra ne mažesnė kaip 50 MW, išskyrus atvejus, kai pateikiamas prašymas sudaryti ketinimų protokolą dėl Lietuvos Respublikos teritorinėje jūroje ir (ar) Lietuvos Respublikos išskirtinės ekonominės zonos Baltijos jūroje dalyje planuojamų plėtoti elektros gamybos įrenginių prijungimo, turi būti įsitikinta, kad ketinimų protokolo pasirašymas ir (ar) ketinimų protokolą siekiantis pasirašyti asmuo nekelia rizikos nacionalinio saugumo interesams ar atitinka nacionalinio saugumo interesus. Kai atlikus Nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatyme nustatytus veiksmus priimamas sprendimas, patvirtinantis, kad šis asmuo ir (ar) ketinimų protokolo pasirašymas kelia riziką nacionalinio saugumo interesams ar neatitinka nacionalinio saugumo interesų, prašymas pasirašyti ketinimų protokolą netenkinamas ir ketinimų protokolas nepasirašomas.
+Siekiant užtikrinti elektros energetikos sistemos stabilumą ir saugumą, kai šioje sistemoje planuojami plėtoti elektros energijos gamybos, vartojimo ir energijos kaupimo pajėgumai, galintys daryti reikšmingą įtaką jos veikimui, tai yra kai gamintojas, vartotojas ar energijos kaupimo įrenginio savininkas su tinklų operatoriumi sudaro ketinimų protokolą dėl elektros energijos gamybos įrenginių, vartotojo energetikos įrenginių ir (ar) energijos kaupimo įrenginių prijungimo, kai prijungimo taške numatoma leistina generuoti galia ir (ar) leistina naudoti galia yra ne mažesnė kaip 50 MW ir tinklų operatoriui pateikia prievolių įvykdymo užtikrinimą atitinkamai šio įstatymo 211 straipsnio 1 dalyje, 482 straipsnio 10 dalyje ar 485 straipsnio 3 dalyje nustatyta tvarka, išskyrus atvejus, kai sudaromas ketinimų protokolas dėl Lietuvos Respublikos teritorinėje jūroje ir (ar) Lietuvos Respublikos išskirtinės ekonominės zonos Baltijos jūroje dalyje planuojamų plėtoti elektros gamybos įrenginių prijungimo, turi būti įsitikinta, kad elektros energijos gamybos, vartojimo ar energijos kaupimo pajėgumų plėtotojas atitinka nacionalinio saugumo interesus. Elektros energijos gamybos, vartojimo ar energijos kaupimo pajėgumų plėtotojų patikra taip pat gali būti atliekama pakartotinai bet kuriuo metu ketinimų protokolo galiojimo laikotarpiu šio įstatymo 22 straipsnio 97 dalyje, 482 straipsnio 24 dalyje ar kitais Nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatyme numatytais atvejais. Kai atlikus nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatyme nustatytus veiksmus priimamas sprendimas, patvirtinantis, kad elektros energijos gamybos, vartojimo ar energijos kaupimo pajėgumų plėtotojas neatitinka nacionalinio saugumo interesų, laikoma, kad toks asmuo netenka teisės plėtoti elektros energijos gamybos, vartojimo ar energijos kaupimo pajėgumus, nuo tokio sprendimo įsigaliojimo momento ketinimų protokolas netenka galios dėl gamintojo ar vartotojo energijos kaupimo įrenginio savininko kaltės be atskiro įspėjimo, o tinklų operatorius pasinaudoja prievolių įvykdymo užtikrinimu atitinkamai šio įstatymo 211 straipsnio 5 dalyje ar 482 straipsnio 24 dalyje nustatyta tvarka.
 
 Straipsnio pakeitimai:
 [Nr. XIV-1700](../../pakeitimai/2020/XIII-2900.md), 2022-12-20, paskelbta TAR 2022-12-29, i. k. 2022-27273
 [Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
+[Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
 
 733 straipsnis. Elektros energijos įrenginių valdymo sistemų saugumas
 
@@ -5214,9 +5338,11 @@ Straipsnio dalies pakeitimai:
 
 4. Taryba, bendradarbiaudama su Energetikos reguliavimo institucijų bendradarbiavimo agentūra ir užsienio valstybių nacionalinėmis energetikos sektoriaus reguliavimo institucijomis, keičiasi informacija, reikalinga Tarybos veiklos tikslams pasiekti. Taryba užtikrina gautos informacijos konfidencialumą.
 
-5. Taryba, bendradarbiaudama su kitų valstybių narių nacionalinėmis reguliavimo institucijomis elektros energetikos sektoriuje, užtikrina, kad Europos elektros energijos perdavimo sistemos operatorių tinklas (ENTSO-E), veikiantis pagal Reglamentą (ES) 2019/943 (toliau – Europos elektros energijos perdavimo sistemos operatorių tinklas), ir skirstomųjų tinklų operatorių Europos Sąjungoje organizacija, veikianti pagal Reglamentą (ES) 2019/943, vykdytų Reglamente (ES) 2019/943, tinklo kodeksuose ir gairėse, kituose Europos Sąjungos reglamentuose ir (ar) kituose teisės aktuose, įskaitant teisės aktus, reglamentuojančius tarpvalstybinius santykius, taip pat Energetikos reguliavimo institucijų bendradarbiavimo agentūros privalomuose sprendimuose nustatytas pareigas, ir konsultuojasi su nurodytomis institucijomis siekdama kartu nustatyti atvejus, kai šios organizacijos nevykdo joms priskirtų pareigų. Jeigu nacionalinėms reguliavimo institucijoms nepavyksta susitarti per 4 mėnesių laikotarpį nuo konsultacijų pradžios siekiant kartu nustatyti atvejus, kai šios organizacijos nevykdo joms priskirtų pareigų, klausimas perduodamas svarstyti Energetikos reguliavimo institucijų bendradarbiavimo agentūrai.
+5. Taryba, bendradarbiaudama su kitų valstybių narių nacionalinėmis reguliavimo institucijomis elektros energetikos sektoriuje, užtikrina, kad bendroji paskirstymo platforma, veikianti pagal Reglamentą (ES) 2016/1719, Europos elektros energijos perdavimo sistemos operatorių tinklas (ENTSO-E), veikiantis pagal Reglamentą (ES) 2019/943, (toliau – Europos elektros energijos perdavimo sistemos operatorių tinklas) ir skirstomųjų tinklų operatorių Europos Sąjungoje organizacija, veikianti pagal Reglamentą (ES) 2019/943, vykdytų Reglamente (ES) 2019/943, tinklo kodeksuose ir gairėse, kituose Europos Sąjungos reglamentuose ir (ar) kituose teisės aktuose, įskaitant teisės aktus, reglamentuojančius tarpvalstybinius santykius, taip pat Energetikos reguliavimo institucijų bendradarbiavimo agentūros privalomuose sprendimuose nustatytas pareigas, ir konsultuojasi su nurodytomis institucijomis siekdama kartu nustatyti atvejus, kai šios organizacijos nevykdo joms priskirtų pareigų. Jeigu nacionalinėms reguliavimo institucijoms nepavyksta susitarti per 4 mėnesių laikotarpį nuo konsultacijų siekiant kartu nustatyti atvejus, kai šios organizacijos nevykdo joms priskirtų pareigų, pradžios, klausimas perduodamas svarstyti Energetikos reguliavimo institucijų bendradarbiavimo agentūrai.
 Papildyta straipsnio dalimi:
 [Nr. XIV-627](../../pakeitimai/2020/XIII-2900.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24219
+Straipsnio dalies pakeitimai:
+[Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
 
 6. Šio straipsnio 1 dalyje nurodytus veiksmus Taryba vykdo konsultuodamasi su kitomis kompetentingomis Lietuvos Respublikos institucijomis, nedarydama poveikio teisės aktuose nustatytai jų kompetencijai.
 Papildyta straipsnio dalimi:
