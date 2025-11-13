@@ -1122,7 +1122,9 @@ Straipsnio punkto pakeitimai:
 
 11) vykdydama savo funkcijas, įstatymų nustatyta tvarka gauti reikalingą informaciją ir duomenis;
 
-12) perleisti įmonės, kuriai iškelta bankroto ar restruktūrizavimo byla, socialinio draudimo įmokų, delspinigių, baudų ir palūkanų skolos reikalavimo teisę centralizuotai valdomo valstybės turto valdytojui abipusio susitarimo pagrindu;
+12) Neteko galios nuo 2026-06-01
+Straipsnio punkto naikinimas:
+[Nr. XV-533](../../pakeitimai/2025/XV-533.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19765
 
 13) neteko galios 2020-05-22;
 Straipsnio punkto pakeitimai:
@@ -2268,3 +2270,8 @@ Lietuvos Respublikos valstybinio socialinio draudimo įstatymo Nr. I-1336 5, 10,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-959](../../pakeitimai/2026/XV-959.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08551
 Lietuvos Respublikos valstybinio socialinio draudimo įstatymo Nr. I-1336 11 straipsnio pakeitimo įstatymas
+
+62.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-533](../../pakeitimai/2025/XV-533.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19765
+Lietuvos Respublikos valstybinio socialinio draudimo įstatymo Nr. I-1336 32 straipsnio pakeitimo įstatymas
