@@ -221,7 +221,9 @@ Valstybinė žemė
 
 2) savivaldybės – savivaldybės teritorijoje esančių miestų ir miestelių teritorijų ribose valstybinės žemės, perduotos Vyriausybės nutarimu, išskyrus žemę, kuri šio ir kitų įstatymų nustatyta tvarka patikėjimo teise perduota kitiems subjektams, ir valstybinės žemės, perduotos savivaldybėms patikėjimo teise Vyriausybės nustatyta tvarka šio straipsnio 2 dalyje nurodytoms reikmėms ar kitų įstatymų nustatytais atvejais ir sąlygomis šio straipsnio 3 dalyje nurodytoms reikmėms, taip pat valstybinės miško žemės sklypų, perduotų savivaldybėms patikėjimo teise Vyriausybės nutarimais šio straipsnio 5 dalyje nustatyta tvarka ir sąlygomis;
 
-3) centralizuotai valdomo valstybės turto valdytojas – kai valstybinė žemė priskirta centralizuotai valdomo valstybės turto valdytojo patikėjimo teise valdomam valstybės nekilnojamajam turtui arba kai valstybinė žemė, kuri, pritarus Nacionalinei žemės tarnybai Vyriausybės nustatyta tvarka, gali būti parduodama, priskirta parduodamam valstybės arba savivaldybės nekilnojamajam turtui ir viešųjų įstaigų, kurių savininkė ar dalininkė, turinti pusę ar daugiau balsų visuotiniame dalininkų susirinkime, yra valstybė, nuosavybės teise priklausantiems statiniams, patalpoms ar jų dalims ir kitų viešųjų įstaigų nuosavybės teise priklausantiems statiniams, patalpoms ar jų dalims, kurių pardavimui centralizuotai valdomo valstybės turto valdytojas konkurencingos procedūros būdu buvo atrinktas kaip atitinkamų paslaugų teikėjas, arba kai valstybinė žemė reikalinga administracinės paskirties valstybės nekilnojamojo turto atnaujinimo projektams įgyvendinti;
+3) centralizuotai valdomo valstybės turto valdytojas – kai valstybinė žemė priskirta centralizuotai valdomo valstybės turto valdytojo patikėjimo teise valdomam valstybės nekilnojamajam turtui arba kai valstybinė žemė, kuri, pritarus Nacionalinei žemės tarnybai Vyriausybės nustatyta tvarka, gali būti parduodama, priskirta įstatymų nustatyta tvarka parduodamam valstybės nekilnojamajam turtui ir viešųjų įstaigų, kurių savininkė ar dalininkė, turinti pusę ar daugiau balsų visuotiniame dalininkų susirinkime, yra valstybė, nuosavybės teise priklausantiems statiniams, patalpoms ar jų dalims, arba kai valstybinė žemė reikalinga administracinės paskirties valstybės nekilnojamojo turto atnaujinimo projektams įgyvendinti;
+Straipsnio punkto pakeitimai:
+[Nr. XV-535](../../pakeitimai/2025/XV-535.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19767
 
 4) Neteko galios nuo 2025-07-01
 Straipsnio punkto naikinimas:
@@ -388,7 +390,9 @@ Straipsnio pakeitimai:
 
 1) merai – valstybinės žemės sklypus (jų dalis), perduotus patikėjimo teise savivaldybėms. Valstybinės žemės nuomos sutartį sudaro meras arba jo įgaliotas savivaldybės administracijos direktorius;
 
-2) centralizuotai valdomo valstybės turto valdytojas – kai valstybinės žemės sklypas (jo dalis) yra priskirtas centralizuotai valdomo valstybės turto valdytojo patikėjimo teise valdomam valstybės nekilnojamajam turtui. Sprendimą išnuomoti valstybinės žemės sklypą (jo dalį) priima ir valstybinės žemės nuomos sutartį sudaro centralizuotai valdomo valstybės turto valdytojo vadovas;
+2) Neteko galios nuo 2026-06-01
+Straipsnio punkto naikinimas:
+[Nr. XV-535](../../pakeitimai/2025/XV-535.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19767
 
 3) kituose įstatymuose nurodyti valstybinės žemės patikėtiniai – šių įstatymų nustatytais atvejais, kai valstybinės žemės sklypai (jų dalys) jiems perduoti patikėjimo teise;
 
@@ -601,7 +605,9 @@ Straipsnio pakeitimai:
 
 1. Valstybinės žemės sklypus (jų dalis) kitų asmenų nuosavybėn įstatymų ir kitų teisės aktų nustatyta tvarka perleidžia:
 
-1) centralizuotai valdomo valstybės turto valdytojas – kai valstybinės žemės sklypai (jų dalys) pagal teritorijų planavimo dokumentus ar žemės valdos projektus yra priskirti įstatymų nustatyta tvarka, pritarus Nacionalinei žemės tarnybai Vyriausybės nustatyta tvarka, parduodamam valstybei arba savivaldybei nuosavybės teise priklausančiam nekilnojamajam turtui arba viešųjų įstaigų, kurių savininkė ar dalininkė, turinti pusę ar daugiau balsų visuotiniame dalininkų susirinkime, yra valstybė, nuosavybės teise priklausantiems statiniams, patalpoms ar jų dalims ir kitų viešųjų įstaigų nuosavybės teise priklausantiems statiniams, patalpoms ar jų dalims, kurių pardavimui centralizuotai valdomo valstybės turto valdytojas konkurencingos procedūros būdu buvo atrinktas kaip atitinkamų paslaugų teikėjas. Valstybinės žemės pirkimo–pardavimo sutartį sudaro centralizuotai valdomo valstybės turto valdytojo vadovas;
+1) centralizuotai valdomo valstybės turto valdytojas – kai valstybinės žemės sklypai pagal teritorijų planavimo dokumentus ar žemės valdos projektus yra priskirti įstatymų nustatyta tvarka, pritarus Nacionalinei žemės tarnybai Vyriausybės nustatyta tvarka, parduodamam valstybei nuosavybės teise priklausančiam nekilnojamajam turtui arba viešųjų įstaigų, kurių savininkė ar dalininkė, turinti pusę ar daugiau balsų visuotiniame dalininkų susirinkime, yra valstybė, nuosavybės teise priklausantiems statiniams, patalpoms ar jų dalims. Valstybinės žemės pirkimo–pardavimo sutartį sudaro centralizuotai valdomo valstybės turto valdytojo vadovas arba jo įgaliotas centralizuotai valdomo valstybės turto valdytojo darbuotojas;
+Straipsnio punkto pakeitimai:
+[Nr. XV-535](../../pakeitimai/2025/XV-535.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19767
 
 2) Vyriausybė – kai šio ir kitų įstatymų nustatytais atvejais valstybinės žemės sklypai (jų dalys) yra perduodami neatlygintinai savivaldybių nuosavybėn;
 
@@ -2955,3 +2961,8 @@ Lietuvos Respublikos žemės įstatymo Nr. I-446 11 ir 40 straipsnių pakeitimo 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-704](../../pakeitimai/2025/XV-675.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23003
 Lietuvos Respublikos žemės įstatymo Nr. I-446 2, 7, 8, 9, 10, 11, 13, 13-1, 15, 22, 23, 29, 30-1, 31, 32, 34, 35, 36-1, 36-2, 37, 39, 40, 45, 46, 47, 49, 50, 51, 52 straipsnių pakeitimo ir 55 straipsnio pripažinimo netekusiu galios įstatymas
+
+53.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-535](../../pakeitimai/2025/XV-535.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19767
+Lietuvos Respublikos žemės įstatymo Nr. I-446 7, 9 ir 11 straipsnių pakeitimo įstatymas
