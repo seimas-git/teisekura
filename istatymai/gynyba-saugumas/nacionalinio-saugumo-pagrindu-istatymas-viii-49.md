@@ -242,6 +242,14 @@ TAUTINĖ POLITIKA
 
 Valstybė privalo užtikrinti lietuvių tautos ilgalaikių gyvybinių interesų apsaugą saugodama Lietuvos teritorijos vientisumą, kalbą, etninę kultūrą, kultūros savitumą ir papročius, kultūros paveldą ir puoselėdama tradicinę šeimą.
 Tautinių mažumų bendrijoms priklausančių piliečių teises puoselėti savo kalbą, kultūrą ir papročius gina įstatymai. Tautinės bendrijos yra integrali Lietuvos pilietinės visuomenės dalis.
+
+ŽEMĖS ŪKIO IR (AR) MAISTO ŪKIO POLITIKA
+
+Valstybė pripažįsta, kad žemės ūkio ir (ar) maisto ūkio sektoriai yra strategiškai svarbūs nacionaliniam saugumui, užtikrinant šalies gyventojų apsirūpinimą maisto produktais.
+Svarbus valstybės uždavinys – kurti ir palaikyti atsparią ir savarankišką šalies apsirūpinimo maistu sistemą.
+Valstybė turi užtikrinti palankias gyventojų apsirūpinimo maisto ištekliais sąlygas.
+Valstybės žemės ūkio ir (ar) maisto ūkio politika turi sudaryti sąlygas darniai, konkurencingai ir veiksmingai žemės ūkio ir (ar) maisto ūkio plėtrai, užtikrinti saugių, geros kokybės ir plataus asortimento žemės ūkio ir (ar) maisto ūkio produktų tiekimą rinkai.
+Valstybė, siekdama gyventojus aprūpinti maisto produktais, susidarius ekstremaliajai situacijai ar ištikus krizei ir šalinant jų padarinius, paskelbus mobilizaciją, įvedus nepaprastąją ar karo padėtį, žemės ūkio ir (ar) maisto ūkio veiklą nurodytais atvejais turintiems vykdyti ūkio subjektams turi sudaryti teisines, ekonomines ir kitas reikalingas sąlygas, kuriomis būtų užtikrinama šių subjektų veikla, reikalinga maisto produktų gamybai ir tiekimui nurodytais atvejais.
 Skyriaus pakeitimai:
 [Nr. IX-1524](../../pakeitimai/2003/IX-1524.md), 2003-04-22, Žin., 2003, Nr. 42-1922 (2003-05-01)
 [Nr. IX-2030](../../pakeitimai/2004/IX-2030.md), 2004-02-19, Žin., 2004, Nr. 39-1270 (2004-03-13)
@@ -250,6 +258,7 @@ Skyriaus pakeitimai:
 [Nr. XIII-1004](../../pakeitimai/2018/XIII-1004.md), 2018-01-12, paskelbta TAR 2018-01-23, i. k. 2018-01017
 [Nr. XIII-3118](../../pakeitimai/2020/XIII-3118.md), 2020-06-25, paskelbta TAR 2020-07-09, i. k. 2020-15355
 [Nr. XIV-1649](../../pakeitimai/2022/XIV-1508.md), 2022-12-08, paskelbta TAR 2022-12-23, i. k. 2022-26605
+[Nr. XV-519](../../pakeitimai/2025/XV-519.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19755
 
 5 skyrius
 SVARBIAUSIOS NACIONALINĮ SAUGUMĄ UŽTIKRINANČIOS LIETUVOS UŽSIENIO POLITIKOS NUOSTATOS
@@ -924,4 +933,9 @@ Lietuvos Respublikos nacionalinio saugumo pagrindų įstatymo Nr. VIII-49 5 stra
 22.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-341](../../pakeitimai/2025/XV-341.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12001
+Lietuvos Respublikos nacionalinio saugumo pagrindų įstatymo Nr. VIII-49 priedėlio pakeitimo įstatymas
+
+23.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-519](../../pakeitimai/2025/XV-519.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19755
 Lietuvos Respublikos nacionalinio saugumo pagrindų įstatymo Nr. VIII-49 priedėlio pakeitimo įstatymas
