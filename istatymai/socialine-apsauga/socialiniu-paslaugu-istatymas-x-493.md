@@ -235,6 +235,10 @@ Straipsnio punkto pakeitimai:
 
 4) steigia naujas socialinių paslaugų įstaigas, jeigu veikiančios socialinių paslaugų įstaigos teikia nepakankamai savivaldybės teritorijos gyventojų poreikius atitinkančių paslaugų arba nėra socialines paslaugas teikiančių įstaigų;
 
+5) priima sprendimus dėl asmens (šeimos) finansinių galimybių vertinimą atliekančių savivaldybės administravimo subjektų ir nustato asmens (šeimos) finansinių galimybių vertinimo tvarką.
+Papildyta straipsnio punktu:
+[Nr. XV-521](../../pakeitimai/2025/XV-521.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19756
+
 3. Savivaldybės meras:
 
 1) organizuoja socialinių paslaugų rūšių pagal gyventojų poreikius ir jų teikimo masto prognozavimą, vadovaudamasis socialinės apsaugos ir darbo ministro tvirtinamomis socialinių paslaugų planavimo metodinėmis rekomendacijomis ir socialinės apsaugos ir darbo ministro nustatytais socialinių paslaugų išvystymo normatyvais;
@@ -257,7 +261,9 @@ Straipsnio punkto pakeitimai:
 
 2) pagal nustatytą asmens (šeimos) socialinių paslaugų poreikį skiria socialines paslaugas asmeniui (šeimai);
 
-3) vertina asmens (šeimos) finansines galimybes ir nustato asmens (šeimos) mokėjimo už socialines paslaugas dydį;
+3) nustato asmens (šeimos) mokėjimo už socialines paslaugas dydį;
+Straipsnio punkto pakeitimai:
+[Nr. XV-521](../../pakeitimai/2025/XV-521.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19756
 
 4) viešuosius pirkimus reglamentuojančių teisės aktų nustatyta tvarka perka socialines paslaugas savivaldybės teritorijos gyventojams;
 
@@ -268,6 +274,10 @@ Straipsnio punkto pakeitimai:
 7) teikia Socialinės paramos šeimai informacinėje sistemoje (toliau – SPIS) duomenis apie gyventojams skirtas, teikiamas, sustabdytas, nutrauktas ar neskirtas (nurodomos jų neskyrimo priežastys) socialines paslaugas, nurodytus socialinės apsaugos ir darbo ministro tvirtinamame asmens (šeimos) socialinių paslaugų poreikio nustatymo, skyrimo ir organizavimo tvarkos apraše. Šioje sistemoje savivaldybės administracija teikia duomenis ir apie akredituotą socialinę priežiūrą, akredituotą laikino atokvėpio paslaugą teikiančius socialinių paslaugų teikėjus, nurodytus šio įstatymo įgyvendinamuosiuose teisės aktuose;
 
 8) gavusi informacijos, kad savivaldybės teritorijoje veikiančioje socialinės globos įstaigoje socialinė globa, įskaitant ir šios įstaigos teikiamą socialinę globą asmens namuose, galimai teikiama neturint licencijos ar nesilaikant licencijuojamos veiklos sąlygų, nedelsdama, ne vėliau kaip per 3 darbo dienas nuo informacijos gavimo dienos informuoja Socialinių paslaugų priežiūros departamentą.
+
+51. Savivaldybės administracija ir (ar) kiti administravimo subjektai, kuriems savivaldybės taryba suteikė įgaliojimus šio straipsnio 2 dalies 5 punkte nurodytu sprendimu, vertina asmens (šeimos) finansines galimybes savivaldybės tarybos nustatyta tvarka.
+Papildyta straipsnio dalimi:
+[Nr. XV-521](../../pakeitimai/2025/XV-521.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19756
 
 6. Socialinių paslaugų įstaigos, sudariusios sutartis dėl duomenų teikimo SPIS, teikia SPIS šio straipsnio 5 dalies 7 punkte nurodytus duomenis.
 
@@ -986,7 +996,9 @@ b) neturi viršyti 60 procentų šios kompensacijos dydžio, jeigu šios paslaug
 
 4) autorinis atlyginimas, pajamos, gautos iš sporto veiklos, atlikėjo veiklos;
 
-5) pensijos, socialinio draudimo senatvės, negalios arba netekto darbingumo ir invalidumo pensijų priemokos, pensijų išmokos ir vietoj pensijų mokamos kompensacijos, rentos, išskyrus socialinio draudimo našlių pensijas;
+5) pensijos, išskyrus socialinio draudimo našlių pensijas, socialinio draudimo senatvės, negalios arba netekto darbingumo ir invalidumo pensijų priemokos, pensijų išmokos, išskyrus Lietuvos Respublikos pensijų kaupimo įstatymo 4 straipsnio 8 dalies 5 punkte nustatytais pagrindais išmokėtą pensijų fonde sukauptą pensijų turtą, ir vietoj pensijų mokamos kompensacijos, rentos;
+Straipsnio punkto pakeitimai:
+[Nr. XV-521](../../pakeitimai/2025/XV-521.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19756
 
 6) šalpos išmokos, mokamos pagal Lietuvos Respublikos šalpos pensijų įstatymą;
 
@@ -1034,7 +1046,9 @@ b) neturi viršyti 60 procentų šios kompensacijos dydžio, jeigu šios paslaug
 
 2) žemė (įskaitant užimtą miško ir vandens telkinių);
 
-3) piniginės lėšos.
+3) piniginės lėšos, išskyrus Pensijų kaupimo įstatymo 4 straipsnio 8 dalies 5 punkte nustatytais pagrindais išmokėtą pensijų fonde sukauptą pensijų turtą.
+Straipsnio punkto pakeitimai:
+[Nr. XV-521](../../pakeitimai/2025/XV-521.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19756
 
 2. Į asmens turtą įskaitomas šio straipsnio 1 dalyje išvardytas turtas, perduotas kitam fiziniam ar juridiniam asmeniui pagal rentos ar išlaikymo iki gyvos galvos sutartis.
 
