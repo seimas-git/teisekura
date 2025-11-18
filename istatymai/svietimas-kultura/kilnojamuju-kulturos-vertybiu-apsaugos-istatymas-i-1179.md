@@ -1,10 +1,5 @@
 Įstatymas paskelbtas: Žin. 1996, Nr. 14-352, i. k. 0961010ISTA00I-1179
 
-TAR pastaba. Įstatymo Nr. XIV-608 nuostatos dėl iš trečiųjų užsienio valstybių į Europos Sąjungos muitų teritoriją importuojamų kultūros vertybių importo licencijų išdavimo pagal 2019 m. balandžio 17 d. Europos Parlamento ir Tarybos reglamentą (ES) 2019/880 dėl kultūros vertybių įvežimo ir importo taikomos nuo tos dienos, kai Europos Komisija pagal šio reglamento 16 straipsnį paskelbia apie elektroninės sistemos veiklos pradžią.
-Lietuvos Respublikos Seimas, Įstatymas
-[Nr. XIV-608](../../pakeitimai/2021/XIV-608.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23530
-Lietuvos Respublikos kilnojamųjų kultūros vertybių apsaugos įstatymo Nr. I-1179 2, 4, 14, 17, 18 straipsnių, priedo pakeitimo ir Įstatymo papildymo 15-1 straipsniu įstatymas
-
 Nauja įstatymo redakcija nuo 2009-07-01:
 [Nr. X-1682](../../pakeitimai/2008/X-1682.md), 2008-07-03, Žin., 2008, Nr. 81-3183 (2008-07-17)
 
@@ -41,7 +36,9 @@ Straipsnio pakeitimai:
 
 6. Kilnojamųjų kultūros vertybių apsauga – visuma techninių ir organizacinių priemonių, kuriomis siekiama kilnojamąsias kultūros vertybes išsaugoti dabartinei ir ateities kartoms.
 
-7. Konservavimas – tyrimais pagrįsti veiksmai, kurių tikslas – sustabdyti naikinantį ar žalingą poveikį kilnojamajai kultūros vertybei ir sutvirtinti autentiškumo požymius, apsaugoti kilnojamąją kultūros vertybę nuo savaiminio gedimo.
+7. Kilnojamosios kultūros vertybės konservavimas (toliau – konservavimas) – tyrimais grindžiami veiksmai, kurių tikslas – sustabdyti naikinamąjį ar žalingą poveikį kilnojamajai kultūros vertybei ir sutvirtinti jos autentiškumo požymius, apsaugoti kilnojamąją kultūros vertybę nuo savaiminio gedimo.
+Straipsnio dalies pakeitimai:
+[Nr. XV-548](../../pakeitimai/2025/XV-548.md), 2025-11-18, paskelbta TAR 2025-12-02, i. k. 2025-20532
 
 8. Kultūrinė vertė – kilnojamojo daikto ar jo dalies savybė, vertinga etniniu, archeologiniu, istoriniu, meniniu, moksliniu, techniniu, religiniu, estetiniu, memorialiniu ar kitu požiūriu.
 
@@ -49,7 +46,9 @@ Straipsnio pakeitimai:
 
 10. Kultūros objekto grąžinimas – fizinis kultūros objekto grąžinimas į prašančiosios valstybės narės teritoriją.
 
-11. Kultūros paminklas – kilnojamoji kultūros vertybė, įrašyta į Kultūros vertybių registrą, turinti ypatingą kultūrinę vertę, šio įstatymo nustatyta tvarka paskelbta kultūros paminklu.
+11. Kilnojamasis kultūros paminklas – kilnojamoji kultūros vertybė, įrašyta į Kultūros vertybių registrą, turinti ypatingą kultūrinę vertę, šio įstatymo nustatyta tvarka paskelbta kilnojamuoju kultūros paminklu.
+Straipsnio dalies pakeitimai:
+[Nr. XV-548](../../pakeitimai/2025/XV-548.md), 2025-11-18, paskelbta TAR 2025-12-02, i. k. 2025-20532
 
 12. Neteisėtai iš Lietuvos Respublikos, Europos Sąjungos valstybės narės ar trečiosios užsienio valstybės teritorijos išvežti kultūros objektai – kultūros objektai, išvežti pažeidžiant Lietuvos Respublikos, Europos Sąjungos valstybės narės arba trečiosios užsienio valstybės nacionalinių vertybių apsaugą reglamentuojančius teisės aktus, Reglamentą (EB) Nr. 116/2009 arba, pasibaigus kultūros objektų teisėto laikino išvežimo laikotarpiui, negrąžinti į Lietuvos Respubliką, Europos Sąjungos valstybę narę arba trečiąją užsienio valstybę arba negrąžinti pažeidus kitą tokį laikiną išvežimą reglamentuojančią sąlygą.
 Straipsnio dalies pakeitimai:
@@ -57,7 +56,9 @@ Straipsnio dalies pakeitimai:
 
 13. Prašančioji valstybė narė – Europos Sąjungos valstybė narė, iš kurios teritorijos kultūros objektas neteisėtai išvežtas.
 
-14. Restauravimas – tyrimais pagrįsti veiksmai, kurių tikslas – atskleisti kultūrinę vertę pašalinant pažeidimus, gedimus, užkonservuojant ir atkuriant trūkstamas dalis.
+14. Kilnojamosios kultūros vertybės restauravimas (toliau – restauravimas) – tyrimais grindžiami veiksmai, kurių tikslas – išsaugoti kilnojamosios kultūros vertybės kultūrinę vertę pašalinant pažeidimus, gedimus, užkonservuojant ir atkuriant trūkstamas dalis.
+Straipsnio dalies pakeitimai:
+[Nr. XV-548](../../pakeitimai/2025/XV-548.md), 2025-11-18, paskelbta TAR 2025-12-02, i. k. 2025-20532
 
 15. Trečioji užsienio valstybė – bet kuri užsienio valstybė, kuri nėra Europos Sąjungos valstybė narė.
 
@@ -114,7 +115,9 @@ ADMINISTRAVIMAS
 
 2. Lietuvos Respublikos kultūros ministerija (toliau – Kultūros ministerija):
 
-1) dalyvauja formuojant ir įgyvendinant kilnojamųjų kultūros vertybių apsaugos politiką, atsižvelgdama į Valstybinės kultūros paveldo komisijos teikiamus siūlymus;
+1) formuoja kilnojamųjų kultūros vertybių apsaugos politiką, organizuoja, koordinuoja ir kontroliuoja jos įgyvendinimą, atsižvelgdama į Valstybinės kultūros paveldo komisijos teikiamus siūlymus;
+Straipsnio punkto pakeitimai:
+[Nr. XV-548](../../pakeitimai/2025/XV-548.md), 2025-11-18, paskelbta TAR 2025-12-02, i. k. 2025-20532
 
 2) rengia įstatymų ir kitų teisės aktų, reglamentuojančių kilnojamųjų kultūros vertybių apsaugą, projektus;
 
@@ -150,9 +153,10 @@ Straipsnio punkto pakeitimai:
 
 6) kreipiasi į teismą apginti viešąjį interesą dėl įrašytų į Kultūros vertybių registrą kilnojamųjų kultūros vertybių paėmimo visuomenės poreikiams, valstybės lėšų, skirtų į Kultūros vertybių registrą įrašytoms kilnojamosioms kultūros vertybėms tirti, restauruoti ir konservuoti, išieškojimo, taip pat dėl atlyginimo žalos, padarytos dėl netinkamo į Kultūros vertybių registrą įrašytų kilnojamųjų kultūros vertybių restauravimo ir konservavimo, netinkamo saugojimo ir naudojimo;
 
-7) finansuoja kultūrinę vertę turinčių kilnojamųjų daiktų įrašymą į Kultūros vertybių registrą, į Kultūros vertybių registrą įrašytų kilnojamųjų kultūros vertybių, taip pat vertybės, kuri yra viena iš nekilnojamojo kultūros paveldo statinio vertingųjų savybių, tyrimus, konservavimą, restauravimą, apsaugos priemonių įrengimą ir pažinimo sklaidą iš Kultūros paveldo departamentui skiriamų valstybės biudžeto asignavimų. Šių darbų ar jų dalių įgyvendinimą Kultūros paveldo departamentas gali pavesti biudžetinėms įstaigoms, kurių savininko teises ir pareigas jis įgyvendina;
+7) finansuoja kultūrinę vertę turinčių kilnojamųjų daiktų įrašymą į Kultūros vertybių registrą, kilnojamųjų kultūros vertybių, įrašytų į Kultūros vertybių registrą, įskaitant kilnojamąsias kultūros vertybes, kurios kartu yra ir nekilnojamojo kultūros paveldo objekto vertingosios savybės, tyrimus, tyrimo, konservavimo ir restauravimo programų parengimą, konservavimą, restauravimą, apsaugos priemonių įrengimą ir pažinimo sklaidą iš Kultūros paveldo departamentui skiriamų valstybės biudžeto asignavimų;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2142](../../pakeitimai/2019/XIII-2142.md), 2019-05-30, paskelbta TAR 2019-06-04, i. k. 2019-09047
+[Nr. XV-548](../../pakeitimai/2025/XV-548.md), 2025-11-18, paskelbta TAR 2025-12-02, i. k. 2025-20532
 
 8) išduoda leidimus išvežti iš Lietuvos Respublikos kilnojamąsias kultūros vertybes ir antikvarinius daiktus;
 
@@ -271,13 +275,18 @@ KILNOJAMŲJŲ KULTŪROS VERTYBIŲ, ĮRAŠYTŲ Į KULTŪROS VERTYBIŲ REGISTRĄ, 
 
 2. Jeigu kilnojamosios kultūros vertybės savininkas arba valdytojas nesilaiko kilnojamosios kultūros vertybės apsaugos reglamente nustatytų reikalavimų, Kultūros paveldo departamentas raštu įspėja jį ir nustato terminą šio reglamento reikalavimams įvykdyti. Jeigu kilnojamosios kultūros vertybės savininkas arba valdytojas iki nurodyto termino neįvykdo šio reglamento reikalavimų, Kultūros paveldo departamentas turi teisę traukti administracinėn atsakomybėn, o po pakartotinio reikalavimo ir jo neįvykdymo, esant praradimo ar sunaikinimo grėsmei, – be išankstinio įspėjimo teisės aktų nustatyta tvarka inicijuoti kilnojamosios kultūros vertybės paėmimą visuomenės poreikiams iš savininko, teisingai jam atlyginant.
 
-3. Kilnojamajai kultūros vertybei, esančiai paskelbtame saugomu kultūros paveldo statinyje ir įrašytai nekilnojamosios kultūros vertybės pase bei Kultūros vertybių registre kaip statinio vertingoji savybė, taikomos šio įstatymo ir Nekilnojamojo kultūros paveldo apsaugos įstatymo nuostatos.
+3. Kilnojamajai kultūros vertybei, esančiai nekilnojamajame kultūros paveldo objekte ir registruotai Kultūros vertybių registre kaip šio objekto vertingoji savybė, taikomos šio įstatymo ir Nekilnojamojo kultūros paveldo apsaugos įstatymo nuostatos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-548](../../pakeitimai/2025/XV-548.md), 2025-11-18, paskelbta TAR 2025-12-02, i. k. 2025-20532
 
-9 straipsnis. Kultūros paminklai
+9 straipsnis. Kilnojamieji kultūros paminklai
 
-1. Kilnojamąsias kultūros vertybes, įrašytas į Kultūros vertybių registrą ir turinčias ypatingą kultūrinę vertę, kultūros ministro siūlymu, pateiktu remiantis Kilnojamųjų kultūros vertybių vertinimo komisijos išvadomis, pritarus Valstybinei kultūros paveldo komisijai, Vyriausybė nutarimu skelbia kultūros paminklais.
+1. Kilnojamąsias kultūros vertybes, įrašytas į Kultūros vertybių registrą ir turinčias ypatingą kultūrinę vertę, kultūros ministro siūlymu, pateiktu remiantis Kilnojamųjų kultūros vertybių vertinimo komisijos išvadomis, pritarus Valstybinei kultūros paveldo komisijai, Vyriausybė savo nutarimu skelbia kilnojamaisiais kultūros paminklais.
 
-2. Sprendimas dėl kilnojamosios kultūros vertybės paskelbimo kultūros paminklu gali būti panaikintas Vyriausybės nutarimu, laikantis šio straipsnio 1 dalyje nustatytos tvarkos.
+2. Sprendimas dėl kilnojamosios kultūros vertybės paskelbimo kilnojamuoju kultūros paminklu gali būti panaikintas Vyriausybės nutarimu, laikantis šio straipsnio 1 dalyje nustatytos tvarkos.
+
+Straipsnio pakeitimai:
+[Nr. XV-548](../../pakeitimai/2025/XV-548.md), 2025-11-18, paskelbta TAR 2025-12-02, i. k. 2025-20532
 
 10 straipsnis. Kompensavimas kilnojamųjų kultūros vertybių savininkams
 
@@ -285,17 +294,12 @@ KILNOJAMŲJŲ KULTŪROS VERTYBIŲ, ĮRAŠYTŲ Į KULTŪROS VERTYBIŲ REGISTRĄ, 
 
 11 straipsnis. Kilnojamųjų kultūros vertybių tyrimas, konservavimas ir restauravimas
 
-1. Tirti, konservuoti ir restauruoti kilnojamąsias kultūros vertybes, taip pat vertybę, kuri yra viena iš nekilnojamojo kultūros paveldo statinio vertingųjų savybių, ir dailės nekilnojamojo kultūros paveldo objektus gali tik Kilnojamųjų kultūros vertybių restauratorių atestavimo komisijos atestuoti restauratoriai, turintys atitinkamas kvalifikacines kategorijas. Europos Sąjungos valstybės narės subjektų, įgijusių teisę teikti atitinkamas paslaugas savo valstybėje narėje, profesinė kvalifikacija pripažįstama Reglamentuojamų profesinių kvalifikacijų pripažinimo įstatymo nustatyta tvarka.
-Straipsnio dalies pakeitimai:
-[Nr. XII-2726](../../pakeitimai/2016/XII-2618.md), 2016-11-03, paskelbta TAR 2016-11-16, i. k. 2016-26896
+1. Tirti, rengti tyrimo, konservavimo ir restauravimo programas, konservuoti ir restauruoti kilnojamąsias kultūros vertybes, įskaitant kilnojamąsias kultūros vertybes, kurios kartu yra ir nekilnojamojo kultūros paveldo objekto vertingosios savybės, ir dailės nekilnojamojo kultūros paveldo objektus gali tik Kilnojamųjų kultūros vertybių restauratorių atestavimo komisijos atestuoti restauratoriai, turintys atitinkamas kvalifikacines kategorijas. Europos Sąjungos valstybės narės subjektų, įgijusių teisę teikti atitinkamas paslaugas savo valstybėje narėje, profesinė kvalifikacija pripažįstama Lietuvos Respublikos reglamentuojamų profesinių kvalifikacijų pripažinimo įstatymo nustatyta tvarka.
 
-2. Restauravimo taryba tvirtina kilnojamųjų kultūros vertybių, taip pat vertybės, kuri yra viena iš nekilnojamojo kultūros paveldo statinio vertingųjų savybių, ir dailės nekilnojamojo kultūros paveldo objektų tyrimo, konservavimo ir restauravimo programas, kontroliuoja darbų procesą ir kokybę ir priima darbą.
-
-3. Neteko galios.
+2. Restauravimo taryba tvirtina kilnojamųjų kultūros vertybių, įskaitant kilnojamąsias kultūros vertybes, kurios kartu yra ir nekilnojamojo kultūros paveldo objekto vertingosios savybės, ir dailės nekilnojamojo kultūros paveldo objektų tyrimo, konservavimo ir restauravimo programas, kontroliuoja darbų procesą ir kokybę ir priima darbą.
 
 Straipsnio pakeitimai:
-[Nr. XI-780](../../pakeitimai/2010/XI-780.md), 2010-04-27, Žin., 2010, Nr. 54-2643 (2010-05-11)
-[Nr. XI-1977](../../pakeitimai/2012/XI-1977.md), 2012-04-19, Žin., 2012, Nr. 53-2638 (2012-05-08)
+[Nr. XV-548](../../pakeitimai/2025/XV-548.md), 2025-11-18, paskelbta TAR 2025-12-02, i. k. 2025-20532
 
 PENKTASIS SKIRSNIS
 KULTŪROS OBJEKTŲ SAVININKŲ IR VALDYTOJŲ PASIKEITIMAS
@@ -308,7 +312,9 @@ KULTŪROS OBJEKTŲ SAVININKŲ IR VALDYTOJŲ PASIKEITIMAS
 
 3. Kultūros paveldo departamentas įrašo į kilnojamosios kultūros vertybės pasą naująjį savininką ir jam išduoda šios vertybės apsaugos reglamentą.
 
-4. Visi žemėje, jos paviršiuje, vandenyje, pastatuose ir statiniuose arba jų dalyse rasti šio įstatymo 3 straipsnyje nurodyti kilnojamieji daiktai, turintys kultūrinę vertę, kurių savininkas ar valdytojas negali būti nustatytas arba pagal įstatymus yra netekę teisės į juos, pereina valstybės nuosavybėn. Ieškoti tokių daiktų, vykdant kasinėjimus ar naudojantis metalo ieškikliais arba bet kokia kita paieškos įranga, gali tik Nekilnojamojo kultūros paveldo apsaugos įstatymo 18 straipsnio 2 dalyje nurodyti atestuoti tyrėjai. Asmenys, atsitiktinai radę šio įstatymo 3 straipsnyje nurodytus kilnojamuosius daiktus, privalo per savaitę juos pateikti įvertinti Kultūros paveldo departamentui. Už istorinę, kultūrinę ar archeologinę vertę turinčius radinius Lietuvos Respublikos teisės aktų nustatytais atvejais ir tvarka išmokamas atlyginimas.
+4. Visi žemėje, jos paviršiuje, vandenyje, pastatuose ir statiniuose arba jų dalyse rasti šio įstatymo 3 straipsnyje nurodyti kilnojamieji daiktai, kurie turi kultūrinę vertę ir kurių savininkas ar valdytojas negali būti nustatytas arba pagal įstatymus yra netekęs teisės į juos, pereina valstybės nuosavybėn. Ieškoti tokių daiktų vykdant kasinėjimus ar naudojantis metalo ieškikliais arba bet kokia kita paieškos įranga galima tik Nekilnojamojo kultūros paveldo apsaugos įstatymo nustatyta tvarka gavus leidimą atlikti archeologinius tyrimus. Asmenys, atsitiktinai radę šio įstatymo 3 straipsnyje nurodytų kilnojamųjų daiktų, privalo per 5 darbo dienas juos pateikti įvertinti Kultūros paveldo departamentui. Už istorinę, kultūrinę ar archeologinę vertę turinčius radinius Nekilnojamojo kultūros paveldo apsaugos įstatyme ir Lietuvos Respublikos civiliniame kodekse nustatyta tvarka išmokamas atlyginimas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-548](../../pakeitimai/2025/XV-548.md), 2025-11-18, paskelbta TAR 2025-12-02, i. k. 2025-20532
 
 Straipsnio pakeitimai:
 [Nr. XI-780](../../pakeitimai/2010/XI-780.md), 2010-04-27, Žin., 2010, Nr. 54-2643 (2010-05-11)
@@ -316,9 +322,10 @@ Straipsnio pakeitimai:
 
 13 straipsnis. Prekyba antikvariniais daiktais
 
-1. Lietuvos Respublikos ar Europos Sąjungos valstybės narės pilietis, kitas fizinis asmuo, kuris naudojasi Europos Sąjungos teisės aktuose jam suteiktomis judėjimo Europos Sąjungos valstybėse narėse teisėmis, arba Lietuvos Respublikoje ar Europos Sąjungos valstybėje narėje įsteigtas juridinis asmuo, kita organizacija, ar jų filialai ir (arba) trečiosiose užsienio valstybėse įsteigtų juridinių asmenų ar kitų organizacijų filialai Lietuvos Respublikoje (toliau – ūkio subjektas) prekiauti antikvariniais daiktais, įrašytais į Kultūros vertybių registrą ar sukurtais (pagamintais) iki 1800 metų, gali gavę Kultūros paveldo departamento išduotą licenciją (toliau – licencija). Šie reikalavimai taikomi ir parduodant antikvarinius daiktus elektroninėmis priemonėmis. Licencijų išdavimo tvarką ir prekybos antikvariniais daiktais tvarką nustato Vyriausybė. Licencijuojamos veiklos sąlygų laikymosi priežiūrą atlieka, licencijas išduoda, apie galimą licencijos galiojimo sustabdymą ir panaikinimą įspėja, licencijos galiojimą sustabdo, licencijos galiojimo sustabdymą panaikina ir licencijos galiojimą panaikina Kultūros paveldo departamentas Vyriausybės nustatyta licencijų išdavimo tvarka. Pirkti, parduoti, mainyti, dovanoti, įkeisti, išnuomoti, suteikti panaudai archeologinius radinius ar kitaip perleisti nuosavybės arba valdymo teises į juos draudžiama, išskyrus archeologinius radinius, kurie teisėtai įgyti kitose valstybėse ir įvežti į Lietuvos Respubliką, taip pat archeologinius radinius, kurie perleidžiami nacionaliniam, respublikiniam ar savivaldybės muziejui, arba tarp šių muziejų yra perduodami ir priimami laikinam ar ilgam saugojimui, arba pagal šio įstatymo 12 straipsnio 4 dalies nuostatas išmokamas atlyginimas asmenims už atsitiktinai rastus archeologinius radinius, turinčius istorinę, kultūrinę ar archeologinę vertę, arba pagal Nekilnojamojo kultūros paveldo apsaugos įstatymo 18 straipsnio 5 dalį atlyginama už visuomenės poreikiams paimamus lobius, kuriuose yra archeologinių radinių. Įvežant į Lietuvos Respubliką užsienio valstybėse teisėtai įgytus archeologinius radinius, būtina turėti ir iki išvežimo iš Lietuvos Respublikos saugoti jų įsigijimą patvirtinančius dokumentus, kuriuose būtų nurodytas įsigyto archeologinio radinio pavadinimas, individualūs jo požymiai, įsigijimo vieta, data.
+1. Lietuvos Respublikos ar Europos Sąjungos valstybės narės pilietis, kitas fizinis asmuo, kuris naudojasi Europos Sąjungos teisės aktuose jam suteiktomis judėjimo Europos Sąjungos valstybėse narėse teisėmis, arba Lietuvos Respublikoje ar Europos Sąjungos valstybėje narėje įsteigtas juridinis asmuo, kita organizacija ar jų filialai ir (arba) trečiosiose užsienio valstybėse įsteigtų juridinių asmenų ar kitų organizacijų filialai Lietuvos Respublikoje (toliau – ūkio subjektas) prekiauti antikvariniais daiktais, įrašytais į Kultūros vertybių registrą ar sukurtais (pagamintais) iki 1800 metų, gali gavę Kultūros paveldo departamento išduotą licenciją (toliau – licencija). Šie reikalavimai taikomi ir parduodant antikvarinius daiktus elektroninėmis priemonėmis. Licencijų išdavimo tvarką ir prekybos antikvariniais daiktais tvarką nustato Vyriausybė. Licencijuojamos veiklos sąlygų laikymosi priežiūrą atlieka, licencijas išduoda, apie galimą licencijos galiojimo sustabdymą ir panaikinimą įspėja, licencijos galiojimą sustabdo, licencijos galiojimo sustabdymą panaikina ir licencijos galiojimą panaikina Kultūros paveldo departamentas Vyriausybės nustatyta licencijų išdavimo tvarka. Pirkti, parduoti, mainyti, dovanoti, įkeisti, išnuomoti, suteikti panaudai archeologinius radinius ar kitaip perleisti nuosavybės arba valdymo teises į juos draudžiama, išskyrus archeologinius radinius, kurie teisėtai įgyti kitose valstybėse ir įvežti į Lietuvos Respubliką, taip pat archeologinius radinius, kurie perleidžiami nacionaliniam, respublikiniam ar savivaldybės muziejui arba tarp šių muziejų yra perduodami ir priimami laikinam ar ilgam saugojimui, arba pagal šio įstatymo 12 straipsnio 4 dalies nuostatas išmokamas atlyginimas asmenims už atsitiktinai rastus archeologinius radinius, turinčius istorinę, kultūrinę ar archeologinę vertę, arba Nekilnojamojo kultūros paveldo apsaugos įstatyme ir Civiliniame kodekse nustatyta tvarka atlyginama už visuomenės poreikiams paimamus lobius, kuriuose yra archeologinių radinių. Įvežant į Lietuvos Respubliką užsienio valstybėse teisėtai įgytus archeologinius radinius, būtina turėti ir iki išvežimo iš Lietuvos Respublikos saugoti jų įsigijimą patvirtinančius dokumentus, kuriuose būtų nurodytas įsigyto archeologinio radinio pavadinimas, individualūs jo požymiai, įsigijimo vieta, data.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2726](../../pakeitimai/2016/XII-2618.md), 2016-11-03, paskelbta TAR 2016-11-16, i. k. 2016-26896
+[Nr. XV-548](../../pakeitimai/2025/XV-548.md), 2025-11-18, paskelbta TAR 2025-12-02, i. k. 2025-20532
 
 2. Kultūros paveldo departamentas turi teisę 20 darbo dienų sustabdyti antikvarinio daikto pardavimą, jeigu pagal Kultūros paveldo departamento direktoriaus patvirtintas Ūkio subjektų veiklos planinių ir neplaninių patikrinimų taisykles (toliau – Patikrinimų taisyklės), vykdant ūkio subjekto planinį arba neplaninį patikrinimą, kyla įtarimas dėl jo įsigijimo teisėtumo arba svarbos Lietuvos kultūros paveldui. Antikvarinio daikto pardavimo sustabdymas įforminamas Patikrinimų taisyklėse nustatyta tvarka surašant patikrinimo aktą. Jeigu per 20 darbo dienų Kilnojamųjų kultūros vertybių vertinimo komisija nustato, kad antikvarinis daiktas atitinka Kultūros ministerijos patvirtintus siūlomų įrašyti į Kultūros vertybių registrą kilnojamųjų daiktų vertinimo kriterijus, jis savininko sutikimu gali būti valstybės išperkamas Vyriausybės nustatyta tvarka arba šio įstatymo nustatyta tvarka savininko sutikimu įrašomas į Kultūros vertybių registrą. Jeigu per antikvarinio daikto pardavimo sustabdymo terminą nustatoma, kad antikvarinis daiktas galėjo būti įgytas neteisėtai, Kultūros paveldo departamentas surinktą informaciją ir medžiagą įstatymų nustatyta tvarka perduoda teisėsaugos institucijoms.
 
@@ -666,3 +673,8 @@ Lietuvos Respublikos kilnojamųjų kultūros vertybių apsaugos įstatymo Nr. I-
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-608](../../pakeitimai/2021/XIV-608.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23530
 Lietuvos Respublikos kilnojamųjų kultūros vertybių apsaugos įstatymo Nr. I-1179 2, 4, 14, 17, 18 straipsnių, priedo pakeitimo ir Įstatymo papildymo 15-1 straipsniu įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-548](../../pakeitimai/2025/XV-548.md), 2025-11-18, paskelbta TAR 2025-12-02, i. k. 2025-20532
+Lietuvos Respublikos kilnojamųjų kultūros vertybių apsaugos įstatymo Nr. I-1179 2, 4, 8, 9, 11, 12 ir 13 straipsnių pakeitimo įstatymas
