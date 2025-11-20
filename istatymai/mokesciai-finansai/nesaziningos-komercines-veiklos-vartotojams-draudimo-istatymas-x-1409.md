@@ -24,41 +24,106 @@ Straipsnio dalies pakeitimai:
 
 2 straipsnis. Pagrindinės šio įstatymo sąvokos
 
-1. Elgesio kodeksas – vienos arba kelių konkrečių komercinės veiklos arba verslo sričių komercinės veiklos subjektų susitarimo pagrindu nustatytos ir įstatymais arba kitais teisės aktais nepatvirtintos jų elgesio normos (taisyklės).
+1. Bendrasis ekologiškumo teiginys – raštu arba žodžiu pateikiamas, įskaitant audiovizualinės žiniasklaidos priemonėmis pateikiamą, ekologiškumo teiginys, kuris nėra įtrauktas į tvarumo ženklą ir nėra aiškiai ir pastebimai pagrįstas tomis pačiomis priemonėmis.
+Papildyta straipsnio dalimi:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
 
-2. Informacijos perdavimo priemonė – priemonė, kuria vartotojui teikiama informacija apie produktus (televizijos ir radijo reklamos, skelbimai spaudoje, trumposios žinutės, skrajutės ir kt.).
+2. Ekologiškumo teiginys – bet kokios formos pranešimas ar pareiškimas, įskaitant tekstus, paveikslus, grafinius vaizdus ar simbolius, pavyzdžiui, žymenis, ženklus, komercinės veiklos subjekto ar produkto pavadinimus, kurio pateikimas nėra privalomas pagal Europos Sąjungos ar Lietuvos Respublikos teisės aktus ir kuris teikiamas kaip komercinis pareiškimas, kad produktas, produkto kategorija, žymuo ar komercinės veiklos subjektas daro teigiamą poveikį, nedaro jokio poveikio aplinkai, aplinkai kenkia mažiau nei kiti produktai, produktų kategorijos, žymenys ar komercinės veiklos subjektai arba neigiamas poveikis ilgainiui sumažėjo.
+Papildyta straipsnio dalimi:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
 
-3. Iš esmės iškreipti vartotojų ekonominį elgesį – vykdant komercinę veiklą vartotojų atžvilgiu stebimai susilpninti vartotojo gebėjimą priimti informacija paremtą sprendimą ir taip paskatinti vartotoją priimti sprendimą dėl sandorio, kurio jis kitomis aplinkybėmis nebūtų priėmęs.
+3. Elgesio kodeksas – vienos arba kelių konkrečių komercinės veiklos arba verslo sričių komercinės veiklos subjektų susitarimo pagrindu nustatytos ir įstatymais arba kitais teisės aktais nepatvirtintos jų elgesio normos (taisyklės).
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
 
-4. Komercinė veikla vartotojams (toliau – komercinė veikla) – komercinės veiklos subjekto veiksmai, neveikimas, elgesys arba pareiškimas, įskaitant reklamą ir rinkodarą, tiesiogiai susiję su produkto pirkimo skatinimu, pardavimu arba teikimu vartotojams.
+4. Informacijos perdavimo priemonė – priemonė, kuria vartotojui teikiama informacija apie produktus (televizijos ir radijo reklamos, skelbimai spaudoje, trumposios žinutės, skrajutės ir kt.).
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
 
-5. Komercinės veiklos subjektas – fizinis arba juridinis asmuo ar kita organizacija, veikiantys komercinėje veikloje, kuriai taikomas šis įstatymas, siekdami savo prekybos, verslo, amato arba profesijos tikslų, ar tokių asmenų vardu arba jų naudai veikiantis bet kuris asmuo.
+5. Iš esmės iškreipti vartotojų ekonominį elgesį – vykdant komercinę veiklą vartotojų atžvilgiu stebimai susilpninti vartotojo gebėjimą priimti informacija paremtą sprendimą ir taip paskatinti vartotoją priimti sprendimą dėl sandorio, kurio jis kitomis aplinkybėmis nebūtų priėmęs.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
+
+6. Keičiamoji priemonė – prekės komponentas, kuris naudojamas pakartotinai ir kuris turi būti pakeistas ar papildytas, kad prekė veiktų, kaip numatyta.
+Papildyta straipsnio dalimi:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
+
+7. Komercinė veikla vartotojams (toliau – komercinė veikla) – komercinės veiklos subjekto veiksmai, neveikimas, elgesys arba pareiškimas, įskaitant reklamą ir rinkodarą, tiesiogiai susiję su produkto pirkimo skatinimu, pardavimu arba teikimu vartotojams.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
+
+8. Komercinės veiklos subjektas – fizinis arba juridinis asmuo ar kita organizacija, veikiantys komercinėje veikloje, kuriai taikomas šis įstatymas, siekdami savo prekybos, verslo, amato arba profesijos tikslų, ar tokių asmenų vardu arba jų naudai veikiantis bet kuris asmuo.
 Straipsnio dalies pakeitimai:
 [Nr. XII-628](../../pakeitimai/2013/XII-628.md), 2013-12-03, Žin., 2013, Nr. 128-6519 (2013-12-14), i. k. 1131010ISTA0XII-628
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
 
-6. Komercinis pasiūlymas – pranešimas, kuris produkto savybes ir kainą, ir (arba) standartinio vieneto kainą nurodo tokiu būdu, kuris yra įprastas informacijos perdavimo priemonėms, ir taip suteikia vartotojui galimybę pirkti.
+9. Komercinis pasiūlymas – pranešimas, kuris produkto savybes ir kainą, ir (arba) standartinio vieneto kainą nurodo tokiu būdu, kuris yra įprastas informacijos perdavimo priemonėms, ir taip suteikia vartotojui galimybę pirkti.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
 
-7. Pernelyg didelė įtaka – komercinės veiklos subjekto pasinaudojimas pranašesne padėtimi vartotojo atžvilgiu, darant jam spaudimą, net ir nenaudojant arba negrasinant panaudoti fizinę jėgą, tokiu būdu, kuris labai apriboja vartotojo gebėjimą priimti informacija paremtą sprendimą.
+10. Naujinys – programinės įrangos naujinimo priemonė, kuri būtina skaitmeninių elementų turinčių prekių, skaitmeninio turinio ir skaitmeninių paslaugų kokybės reikalavimams pagal Lietuvos Respublikos civilinį kodeksą užtikrinti. Prie naujinių priskiriami ir saugumo ir funkcionalumo naujiniai.
+Papildyta straipsnio dalimi:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
 
-8. Produktas – prekė arba paslauga (veikla ir (arba) jos rezultatas), įskaitant nekilnojamuosius daiktus, skaitmenines paslaugas ir skaitmeninį turinį, teises ir pareigas.
+11. Pernelyg didelė įtaka – komercinės veiklos subjekto pasinaudojimas pranašesne padėtimi vartotojo atžvilgiu, darant jam spaudimą, net ir nenaudojant arba negrasinant panaudoti fizinę jėgą, tokiu būdu, kuris labai apriboja vartotojo gebėjimą priimti informacija paremtą sprendimą.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
+
+12. Pripažintas puikus aplinkosauginis veiksmingumas – aplinkosauginis veiksmingumas, atitinkantis 2009 m. lapkričio 25 d. Europos Parlamento ir Tarybos reglamento (EB) Nr. 66/2010 dėl ES ekologinio ženklo su visais pakeitimais reikalavimus, I tipo ekologinio ženklo reikalavimus pagal standartą LST EN ISO 14024 ar kitą standarto EN ISO 14024 perimtąjį standartą arba aukščiausią aplinkosauginį veiksmingumą pagal kitą taikomą Europos Sąjungos teisės aktą.
+Papildyta straipsnio dalimi:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
+
+13. Produktas – prekė arba paslauga (veikla ir (arba) jos rezultatas), įskaitant nekilnojamuosius daiktus, skaitmenines paslaugas ir skaitmeninį turinį, teises ir pareigas.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-887](../../pakeitimai/2021/XIV-887.md), 2021-12-23, paskelbta TAR 2022-01-04, i. k. 2022-00068
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
 
-9. Profesinis atidumas – specialiųjų įgūdžių ir rūpestingumo standartas, kurio pagrįstai galima tikėtis iš komercinės veiklos subjekto vartotojų atžvilgiu ir kuris atitinka sąžiningą praktiką rinkoje ir (arba) bendrą sąžiningumo principą šio subjekto veiklos srityje.
+14. Profesinis atidumas – specialiųjų įgūdžių ir rūpestingumo standartas, kurio pagrįstai galima tikėtis iš komercinės veiklos subjekto vartotojų atžvilgiu ir kuris atitinka sąžiningą praktiką rinkoje ir (arba) bendrą sąžiningumo principą šio subjekto veiklos srityje.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
 
-10. Sprendimas dėl sandorio – vartotojo sprendimas veikti ar neveikti, kurį vartotojas priima dėl produkto pirkimo, pirkimo būdo ir sąlygų, visos kainos sumokėjimo ar mokėjimo dalimis, produkto įsigijimo ar atsisakymo, ar pasinaudojimo su produktu susijusia sutartine teise.
+15. Sprendimas dėl sandorio – vartotojo sprendimas veikti ar neveikti, kurį vartotojas priima dėl produkto pirkimo, pirkimo būdo ir sąlygų, visos kainos sumokėjimo ar mokėjimo dalimis, produkto įsigijimo ar atsisakymo, ar pasinaudojimo su produktu susijusia sutartine teise.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
 
-11. Už elgesio kodeksą atsakingas subjektas – asmuo, įskaitant komercinės veiklos subjektą, komercinės veiklos subjektų grupę ar jų įsteigtą savanoriškos kontrolės instituciją, kurie atsakingi už elgesio kodekso sudarymą ir peržiūrą, ir (arba) elgesio kodekso saistomų subjektų kontrolę.
+16. Tvarumo ženklas – savanoriškai naudojamas viešas ar privatus patikimumo, kokybės ar kitoks lygiavertis ženklas, kuriuo siekiama išskirti ir reklamuoti produktą, procesą, komercinės veiklos subjektą ar jo veiklą dėl aplinkosauginių ir (ar) socialinių savybių. Tvarumo ženklu nelaikomas ženklas, kurį naudoti privaloma pagal Europos Sąjungos ar Lietuvos Respublikos teisės aktus.
+Papildyta straipsnio dalimi:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
 
-12. Vartotojas – fizinis asmuo, veikiantis komercinėje veikloje, kuriai taikomas šis įstatymas, siekdamas su savo verslu, prekyba, amatu ar profesija nesusijusių tikslų (vartojimo tikslų).
+17. Tvarumo ženklo sertifikavimo sistema – atitikties vertinimo įstaigos patikrinimo sistema, kuria patvirtinama, kad produktas, procesas ar komercinės veiklos subjektas atitinka tvarumo ženklo naudojimo reikalavimus, kurie kartu su kitomis sąlygomis yra viešai prieinami, ir kuri atitinka visus šiuos kriterijus:
+
+1) sistema skaidriomis, sąžiningomis ir nediskriminacinėmis sąlygomis gali naudotis visi komercinės veiklos subjektai;
+
+2) sistemos reikalavimus nustato tvarumo ženklo savininkas, konsultuodamasis su ekspertais ir suinteresuotaisiais subjektais;
+
+3) sistemoje nustatytos procedūros, kurios taikomos, kai nesilaikoma sistemos reikalavimų, numatant leidimo komercinės veiklos subjektui naudoti tvarumo ženklą panaikinimą ar galiojimo sustabdymą;
+
+4) komercinės veiklos subjekto atitikties sistemos reikalavimams stebėsenai taikoma objektyvi procedūra ir ją atlieka nacionalinė akreditacijos įstaiga ar kitas asmuo, kurio kompetencija ir nepriklausomumas nuo tvarumo ženklo savininko ir komercinės veiklos subjekto grindžiami tarptautiniais, Europos Sąjungos ar nacionaliniais standartais ir procedūromis.
+
+Papildyta straipsnio dalimi:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
+
+18. Už elgesio kodeksą atsakingas subjektas – asmuo, įskaitant komercinės veiklos subjektą, komercinės veiklos subjektų grupę ar jų įsteigtą savanoriškos kontrolės instituciją, kurie atsakingi už elgesio kodekso sudarymą ir peržiūrą, ir (arba) elgesio kodekso saistomų subjektų kontrolę.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
+
+19. Vartotojas – fizinis asmuo, veikiantis komercinėje veikloje, kuriai taikomas šis įstatymas, siekdamas su savo verslu, prekyba, amatu ar profesija nesusijusių tikslų (vartojimo tikslų).
 Straipsnio dalies pakeitimai:
 [Nr. XII-628](../../pakeitimai/2013/XII-628.md), 2013-12-03, Žin., 2013, Nr. 128-6519 (2013-12-14), i. k. 1131010ISTA0XII-628
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
 
-13. Vidutinis vartotojas – vartotojas, kuris yra pakankamai informuotas, protingai atidus ir apdairus, atsižvelgiant į socialinius, kultūrinius ir kalbinius veiksnius.
+20. Vidutinis vartotojas – vartotojas, kuris yra pakankamai informuotas, protingai atidus ir apdairus, atsižvelgiant į socialinius, kultūrinius ir kalbinius veiksnius.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
 
-14. Šiame įstatyme vartojamos sąvokos „elektroninės prekyvietės paslauga“, „elektroninės prekyvietės paslaugos teikėjas“ ir „produktų reitingas“ yra suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos civiliniame kodekse.
+21. Šiame įstatyme vartojamos sąvokos „elektroninės prekyvietės paslauga“, „elektroninės prekyvietės paslaugos teikėjas“, „funkcionalumas“, „patvarumas“, „prekė“ ir „produktų reitingas“ yra suprantamos taip, kaip apibrėžiamos Civiliniame kodekse.
 Papildyta straipsnio dalimi:
 [Nr. XIV-887](../../pakeitimai/2021/XIV-887.md), 2021-12-23, paskelbta TAR 2022-01-04, i. k. 2022-00068
+Straipsnio dalies pakeitimai:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
 
 ANTRASIS SKIRSNIS
 NESĄŽININGA KOMERCINĖ VEIKLA
@@ -91,7 +156,9 @@ Klaidinančia komercine veikla yra klaidinantys veiksmai arba klaidinantis infor
 
 1) produkto egzistavimo arba pobūdžio;
 
-2) pagrindinių produkto savybių, pavyzdžiui, prieinamumo, naudingumo, pavojingumo, atlikimo, sudėties, priedų, pagalbos ir skundų nagrinėjimo vartotojui įsigijus produktą, pagaminimo ar pateikimo metodo ir datos, pristatymo, tinkamumo paskirčiai, vartojimo (naudojimo) sąlygų, kiekio, techninių reikalavimų, geografinės arba komercinės kilmės, rezultatų, kurių galima tikėtis jį vartojant (naudojant), arba produkto bandymų ar patikrų rezultatų;
+2) pagrindinių produkto savybių, pavyzdžiui, prieinamumo, naudingumo, pavojingumo, atlikimo, sudėties, aplinkosauginių arba socialinių savybių, priedų, žiediškumo aspektų, pavyzdžiui, patvarumo, taisomumo ar perdirbamumo, vartotojui teikiamos garantinės priežiūros, skundų nagrinėjimo, pagaminimo ar pateikimo metodo ir datos, pristatymo, tinkamumo paskirčiai, vartojimo (naudojimo) sąlygų, kiekio, techninių reikalavimų, geografinės arba komercinės kilmės, rezultatų, kurių galima tikėtis jį vartojant (naudojant), arba produkto bandymų ar patikrų esminių bruožų ir rezultatų;
+Straipsnio punkto pakeitimai:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
 
 3) komercinės veiklos subjekto įsipareigojimų, komercinės veiklos tikslų ir produkto pardavimo būdų, pareiškimo arba žymens, susijusio su komercinės veiklos subjekto ar produkto tiesioginiu ar netiesioginiu rėmimu arba produkto patvirtinimu;
 
@@ -112,9 +179,17 @@ Straipsnio dalies pakeitimai:
 
 2) komercinės veiklos subjekto įsipareigojimų, įtvirtintų elgesio kodeksuose, kurių komercinės veiklos subjektas įsipareigojo laikytis, nesilaikymą, jeigu tokie įsipareigojimai nėra tik siekiamybė, jų laikymąsi galima patikrinti ir jeigu komercinės veiklos subjektas, užsiimdamas komercine veikla, nurodo, kad yra saistomas tokio kodekso;
 
-3) bet kokį prekės pateikimą, siūlymą ar pardavimą vartotojams Lietuvos Respublikoje kaip tapačios kitose Europos Sąjungos valstybėse narėse parduodamai prekei, nors šių prekių sudėtis ar savybės reikšmingai skiriasi, išskyrus atvejus, kai tai pagrįsta teisėtomis ir objektyviomis priežastimis.
+3) bet kokį prekės pateikimą, siūlymą ar pardavimą vartotojams Lietuvos Respublikoje kaip tapačios kitose Europos Sąjungos valstybėse narėse parduodamai prekei, nors šių prekių sudėtis ar savybės reikšmingai skiriasi, išskyrus atvejus, kai tai pagrįsta teisėtomis ir objektyviomis priežastimis;
 Papildyta straipsnio punktu:
 [Nr. XIV-887](../../pakeitimai/2021/XIV-887.md), 2021-12-23, paskelbta TAR 2022-01-04, i. k. 2022-00068
+
+4) ekologiškumo teiginio, susijusio su būsimu aplinkosauginiu veiksmingumu, skelbimą nenustačius aiškių, objektyvių, viešai prieinamų ir patikrinamų įsipareigojimų, nustatytų išsamiame ir realistiškame įgyvendinimo plane, į kurį įtraukti išmatuojami ir per nustatytą laiką įvykdytini tikslai ir kiti aktualūs elementai, būtini jo įgyvendinimui užtikrinti, pavyzdžiui, išteklių skyrimas, ir kurį reguliariai tikrina nepriklausomas trečiojo asmens ekspertas, kurio išvados pateikiamos vartotojams;
+Papildyta straipsnio punktu:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
+
+5) pranašumų, kurie yra nereikšmingi ir nėra susiję su jokia produkto ar komercinės veiklos subjekto ypatybe, reklamą vartotojams.
+Papildyta straipsnio punktu:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
 
 6 straipsnis. Klaidinantis informacijos neatskleidimas
 
@@ -156,11 +231,16 @@ Papildyta straipsnio dalimi:
 Papildyta straipsnio dalimi:
 [Nr. XIV-887](../../pakeitimai/2021/XIV-887.md), 2021-12-23, paskelbta TAR 2022-01-04, i. k. 2022-00068
 
-6. Jeigu Europos Sąjungos teisės aktuose nustatoma, kad vykdant komercinę veiklą privaloma pateikti ir kitą informaciją, ta informacija laikoma esmine.
+6. Jeigu komercinės veiklos subjektas teikia paslaugą, kurią teikiant galima palyginti projektus, ir vartotojui teikia informaciją apie produktų arba tų produktų tiekėjų veiklos aplinkosaugines ir (ar) socialines savybes arba žiediškumo aspektus, pavyzdžiui, patvarumą, taisomumą ar perdirbamumą, informacija apie lyginamąjį metodą, lyginamus produktus ir jų tiekėjus, taip pat šios informacijos atnaujinimo priemones laikoma esmine.
+Papildyta straipsnio dalimi:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
+
+7. Jeigu Europos Sąjungos teisės aktuose nustatoma, kad vykdant komercinę veiklą privaloma pateikti ir kitą informaciją, ta informacija laikoma esmine.
 Straipsnio dalies pakeitimai:
 [Nr. XII-628](../../pakeitimai/2013/XII-628.md), 2013-12-03, Žin., 2013, Nr. 128-6519 (2013-12-14), i. k. 1131010ISTA0XII-628
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-887](../../pakeitimai/2021/XIV-887.md), 2021-12-23, paskelbta TAR 2022-01-04, i. k. 2022-00068
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
 
 7 straipsnis. Klaidinanti komercinė veikla, kurios nereikia įrodinėti
 
@@ -170,77 +250,175 @@ Preziumuojama, kad komercinė veikla yra klaidinanti, jeigu ji pasireiškia kaip
 
 2) patikimumo, kokybės ar lygiaverčio ženklo nurodymas, kai teisė nurodyti tokį ženklą nėra suteikta;
 
-3) apgaulingas tvirtinimas, kad elgesio kodeksui pritarė kompetentinga institucija ar įstaiga;
+3) tvarumo ženklo, kuris nėra pagrįstas tvarumo ženklo sertifikavimo sistema arba nėra patvirtintas kompetentingos institucijos ar įstaigos, nurodymas;
+Papildyta straipsnio punktu:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
 
-4) apgaulingas tvirtinimas, kad komercinės veiklos subjektui (įskaitant jo vykdomą komercinę veiklą) yra suteikta licencija (leidimas), arba apgaulingas tvirtinimas, kad produktas yra patvirtintas (atlikta produkto atitikties nustatytiems reikalavimams (teisės aktams, standartams ir pan.) procedūra), arba tvirtinimas apie suteiktą licenciją (leidimą) arba apie produkto patvirtinimą, nors komercinės veiklos subjektas nesilaiko licencijos (leidimo) suteikimo ar produkto patvirtinimo sąlygų;
+4) apgaulingas tvirtinimas, kad elgesio kodeksui pritarė kompetentinga institucija ar įstaiga;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
+
+5) apgaulingas tvirtinimas, kad komercinės veiklos subjektui (įskaitant jo vykdomą komercinę veiklą) yra suteikta licencija (leidimas), arba apgaulingas tvirtinimas, kad produktas yra patvirtintas (atlikta produkto atitikties nustatytiems reikalavimams (teisės aktams, standartams ir pan.) procedūra), arba tvirtinimas apie suteiktą licenciją (leidimą) arba apie produkto patvirtinimą, nors komercinės veiklos subjektas nesilaiko licencijos (leidimo) suteikimo ar produkto patvirtinimo sąlygų;
 Straipsnio punkto pakeitimai:
 [Nr. XII-628](../../pakeitimai/2013/XII-628.md), 2013-12-03, Žin., 2013, Nr. 128-6519 (2013-12-14), i. k. 1131010ISTA0XII-628
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
 
-5) komercinis pasiūlymas nurodant kainą, tačiau neinformuojant, kad komercinės veiklos subjektas turi pagrįstų priežasčių manyti, kad jis negalės pateikti arba nurodyti kitą komercinės veiklos subjektą, kuris galėtų pateikti tų pačių ar lygiaverčių produktų už tą pačią kainą tokiu laikotarpiu ir kiekiu, kurie atitiktų protingumo kriterijus atsižvelgiant į produktą, jo reklamos mastą ir siūlomą kainą;
+6) bendrojo ekologiškumo teiginio pateikimas, jeigu komercinės veiklos subjektas negali pagrįsti su teiginiu susijusio pripažinto puikaus aplinkosauginio veiksmingumo;
+Papildyta straipsnio punktu:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
 
-6) komercinis pasiūlymas nurodyta kaina, kai vėliau vartotojams atsisakoma parodyti reklamuotą produktą arba priimti to produkto užsakymą, arba pristatyti jį per protingumo kriterijus atitinkantį laiką, arba netinkamos kokybės to produkto pavyzdžio rodymas ketinant reklamuoti kitą produktą;
+7) ekologiškumo teiginio apie visą produktą arba visą komercinės veiklos subjekto veiklą skelbimas, jeigu jis iš tikrųjų susijęs tik su tam tikru produkto aspektu ar konkrečiu komercinės veiklos subjekto veiklos aspektu;
+Papildyta straipsnio punktu:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
 
-7) apgaulingas tvirtinimas, kad produktą bus galima įsigyti tik per ypač trumpą laikotarpį arba kad tik tuo laikotarpiu jį bus galima įsigyti nustatytomis sąlygomis, taip siekiant paskatinti vartotoją nedelsiant priimti sprendimą, nesuteikiant vartotojui galimybės ar pakankamai laiko priimti informacija paremtą sprendimą;
+8) tvirtinimas, kad produktas turi neutralų, sumažintą arba teigiamą poveikį aplinkai, kiek tai susiję su šiltnamio efektą sukeliančių dujų išmetimu, kuris grindžiamas išmetamų šiltnamio efektą sukeliančių dujų kiekio kompensavimu;
+Papildyta straipsnio punktu:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
 
-8) įsipareigojimas teikti parduoto produkto priežiūros paslaugas vartotojams, su kuriais komercinės veiklos subjektas iki sandorio sudarymo bendravo ne valstybės narės, kurioje įsikūręs komercinės veiklos subjektas, valstybine kalba, o vėliau priežiūros paslaugų teikimas tik kita kalba, apie tai aiškiai neinformavus vartotojo iki sandorio sudarymo;
+9) komercinis pasiūlymas nurodant kainą, tačiau neinformuojant, kad komercinės veiklos subjektas turi pagrįstų priežasčių manyti, kad jis negalės pateikti arba nurodyti kitą komercinės veiklos subjektą, kuris galėtų pateikti tų pačių ar lygiaverčių produktų už tą pačią kainą tokiu laikotarpiu ir kiekiu, kurie atitiktų protingumo kriterijus atsižvelgiant į produktą, jo reklamos mastą ir siūlomą kainą;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
 
-9) apgaulingas tvirtinimas arba įspūdžio sudarymas, kad produktas gali būti teisėtai parduotas;
+10) komercinis pasiūlymas nurodyta kaina, kai vėliau vartotojams atsisakoma parodyti reklamuotą produktą arba priimti to produkto užsakymą, arba pristatyti jį per protingumo kriterijus atitinkantį laiką, arba netinkamos kokybės to produkto pavyzdžio rodymas ketinant reklamuoti kitą produktą;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
 
-10) teisės aktuose numatytų vartotojo teisių nurodymas kaip išskirtinė komercinės veiklos subjekto pasiūlymo sąlyga;
+11) apgaulingas tvirtinimas, kad produktą bus galima įsigyti tik per ypač trumpą laikotarpį arba kad tik tuo laikotarpiu jį bus galima įsigyti nustatytomis sąlygomis, taip siekiant paskatinti vartotoją nedelsiant priimti sprendimą, nesuteikiant vartotojui galimybės ar pakankamai laiko priimti informacija paremtą sprendimą;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
 
-11) iš esmės netikslus tvirtinimas apie pavojaus vartotojo ar jo šeimos asmeniniam saugumui pobūdį ir mastą, jeigu vartotojas nepirks produkto;
+12) įsipareigojimas teikti parduoto produkto priežiūros paslaugas vartotojams, su kuriais komercinės veiklos subjektas iki sandorio sudarymo bendravo ne valstybės narės, kurioje įsikūręs komercinės veiklos subjektas, valstybine kalba, o vėliau priežiūros paslaugų teikimas tik kita kalba, apie tai aiškiai neinformavus vartotojo iki sandorio sudarymo;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
+
+13) apgaulingas tvirtinimas arba įspūdžio sudarymas, kad produktas gali būti teisėtai parduotas;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
+
+14) teisės aktuose numatytų vartotojo teisių nurodymas kaip išskirtinė komercinės veiklos subjekto pasiūlymo sąlyga;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
+
+15) teisės aktais visiems tam tikros kategorijos produktams Europos Sąjungos rinkoje nustatytų reikalavimų pateikimas kaip komercinės veiklos subjekto pasiūlymo išskirtinės savybės;
+Papildyta straipsnio punktu:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
+
+16) iš esmės netikslus tvirtinimas apie pavojaus vartotojo ar jo šeimos asmeniniam saugumui pobūdį ir mastą, jeigu vartotojas nepirks produkto;
 Straipsnio punkto pakeitimai:
 [Nr. XII-628](../../pakeitimai/2013/XII-628.md), 2013-12-03, Žin., 2013, Nr. 128-6519 (2013-12-14), i. k. 1131010ISTA0XII-628
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
 
-12) produkto, panašaus į kito gamintojo produktą, reklamavimas siekiant sąmoningai suklaidinti vartotojus, kad produktą pagamino tas kitas gamintojas;
+17) produkto, panašaus į kito gamintojo produktą, reklamavimas siekiant sąmoningai suklaidinti vartotojus, kad produktą pagamino tas kitas gamintojas;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
 
-13) apgaulingas tvirtinimas, kad komercinės veiklos subjektas ketina netrukus nutraukti prekybą arba pakeisti prekybos vietą;
+18) apgaulingas tvirtinimas, kad komercinės veiklos subjektas ketina netrukus nutraukti prekybą arba pakeisti prekybos vietą;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
 
-14) tvirtinimas, kad produktai gali padėti laimėti žaidimuose, grindžiamuose atsitiktinumu;
+19) tvirtinimas, kad produktai gali padėti laimėti žaidimuose, grindžiamuose atsitiktinumu;
 Straipsnio punkto pakeitimai:
 [Nr. XII-628](../../pakeitimai/2013/XII-628.md), 2013-12-03, Žin., 2013, Nr. 128-6519 (2013-12-14), i. k. 1131010ISTA0XII-628
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
 
-15) apgaulingas tvirtinimas, kad produktas gali gydyti ligas, funkcinius ar vystymosi sutrikimus;
+20) apgaulingas tvirtinimas, kad produktas gali gydyti ligas, funkcinius ar vystymosi sutrikimus;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
 
-16) iš esmės netikslios informacijos apie rinkos sąlygas arba informacijos, kur galima rasti produktą, teikimas siekiant paskatinti vartotoją įsigyti produktą mažiau palankiomis negu įprastinės rinkos sąlygos;
+21) iš esmės netikslios informacijos apie rinkos sąlygas arba informacijos, kur galima rasti produktą, teikimas siekiant paskatinti vartotoją įsigyti produktą mažiau palankiomis negu įprastinės rinkos sąlygos;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
 
-17) komercinėje veikloje naudojamas tvirtinimas, kad siūloma dalyvauti konkurse ar gauti prizą, nesuteikiant nurodytų prizų ar jų tinkamų atitikmenų;
+22) komercinėje veikloje naudojamas tvirtinimas, kad siūloma dalyvauti konkurse ar gauti prizą, nesuteikiant nurodytų prizų ar jų tinkamų atitikmenų;
 Straipsnio punkto pakeitimai:
 [Nr. XII-628](../../pakeitimai/2013/XII-628.md), 2013-12-03, Žin., 2013, Nr. 128-6519 (2013-12-14), i. k. 1131010ISTA0XII-628
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
 
-18) produkto apibūdinimas kaip „nemokamas“ ar panašiai, jeigu vartotojas turi mokėti, išskyrus neišvengiamas išlaidas, susidarančias dėl vartotojo reakcijos į komercinę veiklą (pavyzdžiui, vartotojo pašto ar telefono ryšio išlaidos pagal įprastus tarifus ir panašiai), ir išlaidas dėl produkto paėmimo ar mokėjimo už jo pristatymą;
+23) produkto apibūdinimas kaip „nemokamas“ ar panašiai, jeigu vartotojas turi mokėti, išskyrus neišvengiamas išlaidas, susidarančias dėl vartotojo reakcijos į komercinę veiklą (pavyzdžiui, vartotojo pašto ar telefono ryšio išlaidos pagal įprastus tarifus ir panašiai), ir išlaidas dėl produkto paėmimo ar mokėjimo už jo pristatymą;
 Straipsnio punkto pakeitimai:
 [Nr. XII-628](../../pakeitimai/2013/XII-628.md), 2013-12-03, Žin., 2013, Nr. 128-6519 (2013-12-14), i. k. 1131010ISTA0XII-628
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
 
-19) sąskaitos ar panašaus mokėjimo dokumento įtraukimas į rinkodaros medžiagą, sukeliantis vartotojui apgaulingą įspūdį, kad jis jau užsakė parduodamą produktą;
+24) sąskaitos ar panašaus mokėjimo dokumento įtraukimas į rinkodaros medžiagą, sukeliantis vartotojui apgaulingą įspūdį, kad jis jau užsakė parduodamą produktą;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
 
-20) apgaulingas tvirtinimas arba įspūdžio, kad komercinės veiklos subjektas veikia ne su savo prekyba, verslu, amatu arba profesija susijusiais tikslais, sudarymas ar apgaulingas prisistatymas vartotoju;
+25) apgaulingas tvirtinimas arba įspūdžio, kad komercinės veiklos subjektas veikia ne su savo prekyba, verslu, amatu arba profesija susijusiais tikslais, sudarymas ar apgaulingas prisistatymas vartotoju;
 Straipsnio punkto pakeitimai:
 [Nr. XII-628](../../pakeitimai/2013/XII-628.md), 2013-12-03, Žin., 2013, Nr. 128-6519 (2013-12-14), i. k. 1131010ISTA0XII-628
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
 
-21) apgaulingo įspūdžio sudarymas, kad produktui bus suteikiamos priežiūros paslaugos kitoje valstybėje narėje, negu jis buvo parduotas;
+26) apgaulingo įspūdžio sudarymas, kad produktui bus suteikiamos priežiūros paslaugos kitoje valstybėje narėje, negu jis buvo parduotas;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
 
-22) piramidės pobūdžio skatinimo sistemos sukūrimas, kai vartotojas sumoka už galimybę gauti atlygį pirmiausia už kitų vartotojų įtraukimą į tą sistemą, o ne už produktų pardavimą ar naudojimą, taip pat šios sistemos naudojimas ar reklamavimas;
+27) piramidės pobūdžio skatinimo sistemos sukūrimas, kai vartotojas sumoka už galimybę gauti atlygį pirmiausia už kitų vartotojų įtraukimą į tą sistemą, o ne už produktų pardavimą ar naudojimą, taip pat šios sistemos naudojimas ar reklamavimas;
 Straipsnio punkto pakeitimai:
 [Nr. XII-628](../../pakeitimai/2013/XII-628.md), 2013-12-03, Žin., 2013, Nr. 128-6519 (2013-12-14), i. k. 1131010ISTA0XII-628
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
 
-23) produkto reklama per visuomenės informavimo priemones už komercinės veiklos subjekto užmokestį ar kitokį atlygį, kai tokia reklama nėra tinkamai pažymėta arba atskirta nuo kitos redakcinio pobūdžio informacijos vaizdo ar garso priemonėmis, kuriomis vartotojas galėtų aiškiai atpažinti, kad tai reklama;
+28) produkto reklama per visuomenės informavimo priemones už komercinės veiklos subjekto užmokestį ar kitokį atlygį, kai tokia reklama nėra tinkamai pažymėta arba atskirta nuo kitos redakcinio pobūdžio informacijos vaizdo ar garso priemonėmis, kuriomis vartotojas galėtų aiškiai atpažinti, kad tai reklama;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
 
-24) paieškos rezultatų pagal vartotojo interneto paieškos užklausą pateikimas aiškiai neatskleidžiant jokios apmokėtos reklamos ar mokėjimo, kuriuo siekiama aukštesnio produktų reitingo paieškos rezultatuose;
+29) paieškos rezultatų pagal vartotojo interneto paieškos užklausą pateikimas aiškiai neatskleidžiant jokios apmokėtos reklamos ar mokėjimo, kuriuo siekiama aukštesnio produktų reitingo paieškos rezultatuose;
 Papildyta straipsnio punktu:
 [Nr. XIV-887](../../pakeitimai/2021/XIV-887.md), 2021-12-23, paskelbta TAR 2022-01-04, i. k. 2022-00068
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
 
-25) bilietų į renginius, kuriuos komercinės veiklos subjektas įsigijo naudodamasis automatizuotomis priemonėmis, kad išvengtų nustatyto bilietų, kuriuos asmuo gali nusipirkti, kiekio apribojimo arba kitų bilietų pirkimui–pardavimui taikomų taisyklių, pardavimas vartotojams (perpardavimas);
+30) bilietų į renginius, kuriuos komercinės veiklos subjektas įsigijo naudodamasis automatizuotomis priemonėmis, kad išvengtų nustatyto bilietų, kuriuos asmuo gali nusipirkti, kiekio apribojimo arba kitų bilietų pirkimui–pardavimui taikomų taisyklių, pardavimas vartotojams (perpardavimas);
 Papildyta straipsnio punktu:
 [Nr. XIV-887](../../pakeitimai/2021/XIV-887.md), 2021-12-23, paskelbta TAR 2022-01-04, i. k. 2022-00068
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
 
-26) skelbimas, kad atsiliepimus apie produktą pateikė vartotojai, kurie iš tikrųjų juo naudojosi ar jį įsigijo, – kai komercinės veiklos subjektas nesiima pagrįstų ir proporcingų veiksmų patikrinti, ar atsiliepimus pateikė tokie vartotojai;
+31) skelbimas, kad atsiliepimus apie produktą pateikė vartotojai, kurie iš tikrųjų juo naudojosi ar jį įsigijo, – kai komercinės veiklos subjektas nesiima pagrįstų ir proporcingų veiksmų patikrinti, ar atsiliepimus pateikė tokie vartotojai;
 Papildyta straipsnio punktu:
 [Nr. XIV-887](../../pakeitimai/2021/XIV-887.md), 2021-12-23, paskelbta TAR 2022-01-04, i. k. 2022-00068
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
 
-27) neteisingų vartotojų atsiliepimų arba rekomendacijų pateikimas ar pavedimas tai padaryti kitam juridiniam arba fiziniam asmeniui, vartotojų atsiliepimų arba rekomendacijų socialinėse medijose iškraipymas, siekiant reklamuoti produktus.
+32) neteisingų vartotojų atsiliepimų arba rekomendacijų pateikimas ar pavedimas tai padaryti kitam juridiniam arba fiziniam asmeniui, vartotojų atsiliepimų arba rekomendacijų socialinėse medijose iškraipymas, siekiant reklamuoti produktus.
 Papildyta straipsnio punktu:
 [Nr. XIV-887](../../pakeitimai/2021/XIV-887.md), 2021-12-23, paskelbta TAR 2022-01-04, i. k. 2022-00068
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
+
+33) nesuteikimas vartotojui informacijos apie tai, kad naujinys turės neigiamą poveikį skaitmeninių elementų turinčių prekių veikimui arba skaitmeninio turinio ar skaitmeninių paslaugų naudojimui;
+Papildyta straipsnio punktu:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
+
+34) nurodymas, kad naujinys yra būtinas, nors jis tik pagerina funkcionalumą;
+Papildyta straipsnio punktu:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
+
+35) bet kokio pobūdžio komercinis pranešimas dėl prekės, kurioje įdiegta ypatybė siekiant sumažinti tos prekės patvarumą, nepaisant to, kad komercinės veiklos subjektas turi informacijos apie tą ypatybę ir jos poveikį prekės patvarumui;
+Papildyta straipsnio punktu:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
+
+36) apgaulingas tvirtinimas, kad įprastomis naudojimo sąlygomis prekei būdingas patvarumas tam tikrą naudojimo laiką ar ją naudojant tam tikru intensyvumu;
+Papildyta straipsnio punktu:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
+
+37) tvirtinimas, kad prekes galima taisyti, nors iš tikrųjų taip nėra;
+Papildyta straipsnio punktu:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
+
+38) vartotojo skatinimas pakeisti ar papildyti prekės keičiamąsias priemones anksčiau, nei būtina tai padaryti dėl techninių priežasčių;
+Papildyta straipsnio punktu:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
+
+39) nesuteikimas vartotojui informacijos apie prekės funkcionalumo pablogėjimą, jei bus naudojamos ne pirminio gamintojo teikiamos keičiamosios priemonės, atsarginės dalys ar priedai, arba apgaulingas tvirtinimas, kad toks prekės funkcionalumas pablogės.
+Papildyta straipsnio punktu:
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
 
 8 straipsnis. Agresyvi komercinė veikla
 
@@ -554,10 +732,11 @@ priedas
 
 ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
-2005 m. gegužės 11 d. Europos Parlamento ir Tarybos direktyva 2005/29/EB dėl nesąžiningos įmonių komercinės veiklos vartotojų atžvilgiu vidaus rinkoje ir iš dalies keičianti Tarybos direktyvą 84/450/EEB, Europos Parlamento ir Tarybos direktyvas 97/7/EB, 98/27/EB bei 2002/65/EB ir Europos Parlamento ir Tarybos reglamentą (EB) Nr. 2006/2004 („Nesąžiningos komercinės veiklos direktyva“) su paskutiniais pakeitimais, padarytais 2019 m. lapkričio 27 d. Europos Parlamento ir Tarybos direktyva (ES) 2019/2161.
+2005 m. gegužės 11 d. Europos Parlamento ir Tarybos direktyva 2005/29/EB dėl nesąžiningos įmonių komercinės veiklos vartotojų atžvilgiu vidaus rinkoje ir iš dalies keičianti Tarybos direktyvą 84/450/EEB, Europos Parlamento ir Tarybos direktyvas 97/7/EB, 98/27/EB bei 2002/65/EB ir Europos Parlamento ir Tarybos reglamentą (EB) Nr. 2006/2004 (Nesąžiningos komercinės veiklos direktyva) su paskutiniais pakeitimais, padarytais 2024 m. vasario 28 d. Europos Parlamento ir Tarybos direktyva (ES) 2024/825.
+___________________
 
 Priedo pakeitimai:
-[Nr. XIV-887](../../pakeitimai/2021/XIV-887.md), 2021-12-23, paskelbta TAR 2022-01-04, i. k. 2022-00068
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
 
 Pakeitimai:
 
@@ -595,3 +774,8 @@ Lietuvos Respublikos nesąžiningos komercinės veiklos vartotojams draudimo įs
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-905](../../pakeitimai/2026/XV-905.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08237
 Lietuvos Respublikos nesąžiningos komercinės veiklos vartotojams draudimo įstatymo Nr. X-1409 22 straipsnio pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-577](../../pakeitimai/2025/XV-577.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20386
+Lietuvos Respublikos nesąžiningos komercinės veiklos vartotojams draudimo įstatymo Nr. X-1409 2, 5, 6 ir 7 straipsnių ir priedo pakeitimo įstatymas
