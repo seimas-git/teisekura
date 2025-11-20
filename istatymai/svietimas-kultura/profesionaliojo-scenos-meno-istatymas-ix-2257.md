@@ -36,17 +36,34 @@ BENDROSIOS NUOSTATOS
 
 5. Profesionaliojo scenos meno įstaigos kūrybinis darbuotojas – profesionaliojo scenos meno įstaigos darbuotojas, dirbantis pagal darbo sutartį ir vykdantis kūrybinę veiklą.
 
-6. Profesionaliojo scenos meno įstaigos repertuaras – profesionaliojo scenos meno įstaigoje sukurtų ir tam tikru laikotarpiu viešai atliekamų scenos meno kūrinių visuma.
+6. Profesionaliojo scenos meno įstaigos meno vadovas (toliau – meno vadovas) – profesionaliojo scenos meno įstaigos kūrybinis darbuotojas: šios įstaigos vadovo pavaduotojas, struktūrinio padalinio vadovas ar jo pavaduotojas, ar vadovaujančiam darbuotojui prilygintas darbuotojas, atsakingas už šios įstaigos repertuaro formavimą.
+Papildyta straipsnio dalimi:
+[Nr. XV-573](../../pakeitimai/2025/XV-573.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20653
 
-7. Profesionaliojo scenos meno kūrinys – pasitelkiant erdvinius, garsinius elementus ir (ar) judesį sukurtas originalus aukšto meistriškumo ir meninio lygio kūrinys – spektaklis, koncertas ar kitas renginys.
+7. Profesionaliojo scenos meno įstaigos repertuaras – profesionaliojo scenos meno įstaigoje sukurtų ir tam tikru laikotarpiu viešai atliekamų scenos meno kūrinių visuma.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-573](../../pakeitimai/2025/XV-573.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20653
 
-8. Profesionalusis scenos menas – autoriaus (autorių) ir (ar) atlikėjo (atlikėjų) aukšto meistriškumo ir meninio lygio scenos meno kūryba (sukurti, viešai atlikti ir (ar) įvairiomis viešinimo priemonėmis skleidžiami kūriniai), įvertinta profesionaliųjų meno vertintojų.
+8. Profesionaliojo scenos meno kūrinys – pasitelkiant erdvinius, garsinius elementus ir (ar) judesį sukurtas originalus aukšto meistriškumo ir meninio lygio kūrinys – spektaklis, koncertas ar kitas renginys.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-573](../../pakeitimai/2025/XV-573.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20653
 
-9. Repeticija – pagrindinis parengiamasis darbas meno kūriniui atlikti.
+9. Profesionalusis scenos menas – autoriaus (autorių) ir (ar) atlikėjo (atlikėjų) aukšto meistriškumo ir meninio lygio scenos meno kūryba (sukurti, viešai atlikti ir (ar) įvairiomis viešinimo priemonėmis skleidžiami kūriniai), įvertinta profesionaliųjų meno vertintojų.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-573](../../pakeitimai/2025/XV-573.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20653
 
-10. Užsienio scenos meno organizacija – profesionaliojo scenos meno srityje veikiantis užsienio valstybės juridinis asmuo ar jo padalinys, kita organizacija ar jos padalinys, organizuojantys scenos meno kūrinių sukūrimą ir (ar) viešą atlikimą.
+10. Repeticija – pagrindinis parengiamasis darbas meno kūriniui atlikti.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-573](../../pakeitimai/2025/XV-573.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20653
 
-11. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžiamos Lietuvos Respublikos biudžetinių įstaigų įstatyme, Lietuvos Respublikos biudžeto sandaros įstatyme, Lietuvos Respublikos civiliniame kodekse, Lietuvos Respublikos darbo kodekse, Lietuvos Respublikos meno kūrėjo ir meno kūrėjų organizacijų statuso įstatyme, Lietuvos Respublikos socialinio draudimo pensijų įstatyme, Lietuvos Respublikos švietimo įstatyme, Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatyme ir Lietuvos Respublikos viešųjų įstaigų įstatyme.
+11. Užsienio scenos meno organizacija – profesionaliojo scenos meno srityje veikiantis užsienio valstybės juridinis asmuo ar jo padalinys, kita organizacija ar jos padalinys, organizuojantys scenos meno kūrinių sukūrimą ir (ar) viešą atlikimą.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-573](../../pakeitimai/2025/XV-573.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20653
+
+12. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžiamos Lietuvos Respublikos biudžetinių įstaigų įstatyme, Lietuvos Respublikos biudžeto sandaros įstatyme, Lietuvos Respublikos civiliniame kodekse, Lietuvos Respublikos darbo kodekse, Lietuvos Respublikos meno kūrėjo ir meno kūrėjų organizacijų statuso įstatyme, Lietuvos Respublikos socialinio draudimo pensijų įstatyme, Lietuvos Respublikos švietimo įstatyme, Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatyme ir Lietuvos Respublikos viešųjų įstaigų įstatyme.
+
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-573](../../pakeitimai/2025/XV-573.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20653
 
 II SKYRIUS
 PROFESIONALIOJO SCENOS MENO VALSTYBINIS VALDYMAS
@@ -85,7 +102,9 @@ PROFESIONALIOJO SCENOS MENO VALSTYBINIS VALDYMAS
 
 4 straipsnis. Profesionaliojo scenos meno įstaigų taryba
 
-1. Prie Kultūros ministerijos sudaroma kolegiali, patariamojo balso teisę turinti Profesionaliojo scenos meno įstaigų taryba. Ši taryba atlieka eksperto ir konsultanto funkcijas sprendžiant Lietuvos profesionaliojo scenos meno įstaigų politikos formavimo ir įgyvendinimo klausimus. Profesionaliojo scenos meno įstaigų taryba sudaroma iš profesionaliojo scenos meno srityje veikiančių asociacijų atstovų. Kultūros ministras tvirtina Profesionaliojo scenos meno įstaigų tarybos nuostatus ir šios tarybos personalinę sudėtį. Profesionaliojo scenos meno įstaigų tarybos narių darbas apmokamas Lietuvos Respublikos valstybės ir savivaldybių įstaigų darbuotojų darbo apmokėjimo ir komisijų narių atlygio už darbą įstatymo nustatyta tvarka.
+1. Prie Kultūros ministerijos sudaroma kolegiali, patariamojo balso teisę turinti Profesionaliojo scenos meno įstaigų taryba. Ši taryba atlieka eksperto ir konsultanto funkcijas sprendžiant Lietuvos profesionaliojo scenos meno įstaigų politikos formavimo ir įgyvendinimo klausimus. Profesionaliojo scenos meno įstaigų taryba sudaroma iš profesionaliojo scenos meno srityje veikiančių asociacijų atstovų. Kultūros ministras tvirtina Profesionaliojo scenos meno įstaigų tarybos nuostatus ir šios tarybos personalinę sudėtį. Profesionaliojo scenos meno įstaigų tarybos narių darbas apmokamas Lietuvos Respublikos biudžetinių įstaigų darbuotojų darbo apmokėjimo ir komisijų narių atlygio už darbą įstatymo nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-573](../../pakeitimai/2025/XV-573.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20653
 
 2. Profesionaliojo scenos meno įstaigų taryba teikia išvadas ir pasiūlymus Kultūros ministerijai ar kitai jos įgaliotai biudžetinei įstaigai, kurios savininko teises ir pareigas įgyvendina Kultūros ministerija, dėl:
 
@@ -211,9 +230,14 @@ Profesionaliojo scenos meno įstaigų steigimo dokumentuose, be duomenų, nurody
 2. Nacionalinių, valstybinių ir savivaldybių teatrų ir koncertinių įstaigų gastrolių planai rengiami vadovaujantis įstaigos savininko teises ir pareigas įgyvendinančių institucijų patvirtintais strateginiais ir (ar) metiniais veiklos planais, jeigu jų vadovams įstaigos savininko teises ir pareigas įgyvendinančių institucijų nėra pavesta tvirtinti savo vadovaujamų įstaigų metinius veiklos planus.
 
 IV SKYRIUS
-NACIONALINIŲ, VALSTYBINIŲ IR SAVIVALDYBIŲ TEATRŲ IR KONCERTINIŲ ĮSTAIGŲ VALDYMAS, JŲ VADOVŲ DARBO SANTYKIŲ YPATUMAI
+NACIONALINIŲ, VALSTYBINIŲ IR SAVIVALDYBIŲ TEATRŲ IR KONCERTINIŲ ĮSTAIGŲ VALDYMAS, JŲ VADOVŲ IR KŪRYBINIŲ DARBUOTOJŲ DARBO SANTYKIŲ YPATUMAI
 
-10 straipsnis. Nacionalinių, valstybinių ir savivaldybių teatrų ir koncertinių įstaigų vadovų darbo santykių ir šių įstaigų darbo laiko apskaitos tvarkos nustatymo ypatumai
+Pakeistas skyriaus pavadinimas:
+[Nr. XV-573](../../pakeitimai/2025/XV-573.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20653
+
+10 straipsnis. Nacionalinių, valstybinių ir savivaldybių teatrų ir koncertinių įstaigų vadovų ir kūrybinių darbuotojų darbo santykių ir šių įstaigų darbo laiko apskaitos tvarkos nustatymo ypatumai
+Pakeistas straipsnio pavadinimas:
+[Nr. XV-573](../../pakeitimai/2025/XV-573.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20653
 
 1. Nacionalinių, valstybinių ir savivaldybių teatrų ir koncertinių įstaigų vadovai priimami į pareigas 5 metų kadencijai konkurso būdu Vyriausybės nustatyta tvarka. Kultūros ministras nustato nacionalinio, valstybinio ir savivaldybės teatro ir koncertinės įstaigos vadovui keliamus specialiuosius kvalifikacinius reikalavimus.
 
@@ -231,7 +255,14 @@ TAR pastaba. 1 punktas netaikomas nacionalinių, valstybinių ir savivaldybių t
 
 5. Paaiškėjus, kad nacionalinio, valstybinio ar savivaldybės teatro ar koncertinės įstaigos vadovas neatitinka nepriekaištingos reputacijos kriterijų, nurodytų šio straipsnio 4 dalyje, savininko teises ir pareigas įgyvendinanti institucija priima sprendimą vadovą atleisti iš pareigų ir nutraukia su juo sudarytą darbo sutartį.
 
-6. Nacionalinių, valstybinių ir savivaldybių teatrų ir koncertinių įstaigų vadovai, suderinę su atitinkamos įstaigos meno taryba, nustato darbo laiko, į kurį įeina individualus darbas, repeticijos ir viešieji renginiai, apskaitos tvarką.
+6. Su nacionalinių, valstybinių ir savivaldybių teatrų ir koncertinių įstaigų kūrybiniais darbuotojais, išskyrus nacionalinių, valstybinių ir savivaldybių teatrų ir koncertinių įstaigų vadovų pavaduotojus, šių įstaigų struktūrinių padalinių, kurie vykdo kūrybinę veiklą, vadovus ir meno vadovus, gali būti sudaroma terminuota darbo sutartis ar kelios paeiliui einančios terminuotos darbo sutartys, kurios (-ių) maksimalus terminas negali būti ilgesnis kaip treji metai. Su nacionalinių, valstybinių ir savivaldybių teatrų ir koncertinių įstaigų vadovų pavaduotojais, šių įstaigų struktūrinių padalinių, kurie vykdo kūrybinę veiklą, vadovais ir meno vadovais gali būti sudaroma terminuota darbo sutartis ar kelios paeiliui einančios terminuotos darbo sutartys, kurios (-ių) maksimalus terminas negali būti ilgesnis kaip penkeri metai. Paeiliui einančiomis terminuotomis darbo sutartimis laikomos darbo sutartys, kurias skiria ne ilgesnis kaip dviejų mėnesių laikotarpis. Pažeidus šioje dalyje nustatytus maksimalius terminuotos darbo sutarties reikalavimus, tokia darbo sutartis tampa neterminuota, o laikotarpiai tarp terminuotų darbo sutarčių įskaitomi į darbuotojo darbo santykių su darbdaviu trukmę, tačiau neturi būti apmokami.
+Papildyta straipsnio dalimi:
+[Nr. XV-573](../../pakeitimai/2025/XV-573.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20653
+
+7. Nacionalinių, valstybinių ir savivaldybių teatrų ir koncertinių įstaigų vadovai, suderinę su atitinkamos įstaigos meno taryba, nustato darbo laiko, į kurį įeina individualus darbas, repeticijos ir viešieji renginiai, apskaitos tvarką.
+
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-573](../../pakeitimai/2025/XV-573.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20653
 
 11 straipsnis. Nacionalinių, valstybinių ir savivaldybių teatrų ir koncertinių įstaigų meno taryba
 
@@ -460,3 +491,8 @@ Lietuvos Respublikos profesionaliojo scenos meno įstatymo Nr. IX-2257 16 straip
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1717](../../pakeitimai/2022/XIV-1717.md), 2022-12-20, paskelbta TAR 2022-12-30, i. k. 2022-27561
 Lietuvos Respublikos profesionaliojo scenos meno įstatymo Nr. IX-2257 pakeitimo įstatymas
+
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-573](../../pakeitimai/2025/XV-573.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20653
+Lietuvos Respublikos profesionaliojo scenos meno įstatymo Nr. IX-2257 2, 4, 10 straipsnių ir IV skyriaus pavadinimo pakeitimo įstatymas
