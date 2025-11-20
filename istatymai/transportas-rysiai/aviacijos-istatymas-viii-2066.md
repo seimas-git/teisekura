@@ -517,13 +517,25 @@ Papildyta straipsniu:
 
 19 straipsnis. Oro eismo paslaugos
 
-1. Oro eismo paslaugas civiliniams ir valstybės orlaiviams, įskaitant orlaivius, vykdančius skrydžius Šiaulių kariniame aerodrome, naudojamame civilinių orlaivių skrydžiams, teikia susisiekimo ministro paskirtas juridinis asmuo, turintis pagal Reglamentą (ES) 2017/373 išduotą paslaugų teikėjo pažymėjimą ir atitinkantis Reglamento (ES) 2024/2803 8 straipsnyje nurodytas sąlygas.
+1. Poreikį teikti oro eismo paslaugas civilinei aviacijai nustato Agentūra, savo nustatyta tvarka atlikusi poreikio analizę, atsižvelgdama į Reglamento (ES) 2017/373 3a straipsnyje nurodytus veiksnius.
+Papildyta straipsnio dalimi:
+[Nr. XV-567](../../pakeitimai/2025/XV-567.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20651
 
-2. Teikiant oro eismo paslaugas galima naudoti tik tuos ryšių, navigacijos, stebėjimo ir oro eismo valdymo sistemos įrenginius, kurie atitinka Reglamento (ES) 2018/1139 ir juo remiantis priimtų deleguotųjų ir įgyvendinimo aktų reikalavimus. Šių įrenginių naudojimo ir techninės priežiūros tvarką, kiek to nereglamentuoja Reglamentas (ES) 2018/1139 ir juo remiantis priimti deleguotieji ir įgyvendinimo aktai, nustato LTSA. Karinėje aviacijoje naudojamų įrenginių, turinčių įtakos civilinių orlaivių skrydžių saugai, naudojimui bei techninei priežiūrai taikoma LTSA nustatyta tvarka.
+2. Oro eismo paslaugas civiliniams ir valstybės orlaiviams, įskaitant orlaivius, vykdančius skrydžius Šiaulių kariniame aerodrome, naudojamame civilinių orlaivių skrydžiams, teikia susisiekimo ministro paskirtas juridinis asmuo, turintis pagal Reglamentą (ES) 2017/373 išduotą paslaugų teikėjo pažymėjimą ir atitinkantis Reglamento (ES) 2024/2803 8 straipsnyje nurodytas sąlygas.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-567](../../pakeitimai/2025/XV-567.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20651
 
-3. Oro eismo paslaugų teikimo tvarką tvirtina LTSA, suderinusi su kariuomenės vadu.
+3. Teikiant oro eismo paslaugas galima naudoti tik tuos ryšių, navigacijos, stebėjimo ir oro eismo valdymo sistemos įrenginius, kurie atitinka Reglamento (ES) 2018/1139 ir juo remiantis priimtų deleguotųjų ir įgyvendinimo aktų reikalavimus. Šių įrenginių naudojimo ir techninės priežiūros tvarką, kiek to nereglamentuoja Reglamentas (ES) 2018/1139 ir juo remiantis priimti deleguotieji ir įgyvendinimo aktai, nustato LTSA. Karinėje aviacijoje naudojamų įrenginių, turinčių įtakos civilinių orlaivių skrydžių saugai, naudojimui bei techninei priežiūrai taikoma LTSA nustatyta tvarka.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-567](../../pakeitimai/2025/XV-567.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20651
 
-4. Susisiekimo ministras turi teisę sudaryti su kitų valstybių paslaugų teikėjais, turinčiais Europos Sąjungoje išduotą paslaugų teikėjo pažymėjimą, institucijomis arba tarptautinėmis organizacijomis susitarimus dėl oro eismo paslaugų teikimo ir su tuo susijusių kitų funkcijų perdavimo tam tikrose Lietuvos Respublikos oro erdvės dalyse arba prisiimti tokius įsipareigojimus iš kitų valstybių ar tarptautinių organizacijų.
+4. Oro eismo paslaugų teikimo tvarką tvirtina LTSA, suderinusi su kariuomenės vadu.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-567](../../pakeitimai/2025/XV-567.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20651
+
+5. Susisiekimo ministras turi teisę sudaryti su kitų valstybių paslaugų teikėjais, turinčiais Europos Sąjungoje išduotą paslaugų teikėjo pažymėjimą, institucijomis arba tarptautinėmis organizacijomis susitarimus dėl oro eismo paslaugų teikimo ir su tuo susijusių kitų funkcijų perdavimo tam tikrose Lietuvos Respublikos oro erdvės dalyse arba prisiimti tokius įsipareigojimus iš kitų valstybių ar tarptautinių organizacijų.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-567](../../pakeitimai/2025/XV-567.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20651
 
 Straipsnio pakeitimai:
 [Nr. XV-567](../../pakeitimai/2025/XV-567.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20651
@@ -538,6 +550,13 @@ Straipsnio pakeitimai:
 
 Papildyta straipsniu:
 [Nr. XIV-1911](../../pakeitimai/2023/XIV-1911.md), 2023-04-27, paskelbta TAR 2023-05-05, i. k. 2023-08615
+
+192 straipsnis. Oro erdvės valdymo paslaugos
+
+Oro erdvės valdymo paslaugas teikia fizinis ar juridinis asmuo, turintis Agentūros pagal Reglamentą (ES) 2017/373 išduotą atitinkamą paslaugų teikėjo pažymėjimą.
+
+Papildyta straipsniu:
+[Nr. XV-567](../../pakeitimai/2025/XV-567.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20651
 
 193 straipsnis. Skrydžio procedūrų planavimo paslaugos ir oro erdvės struktūrų projektavimas
 
@@ -684,6 +703,53 @@ Tarptautinio oro uosto teritorijoje Lietuvos Respublikos valstybės sienos ir jo
 31 straipsnis. Aerodromai ir lauko aikštelės
 
 LTSA nustato aerodromų, kuriems netaikomos Reglamento (ES) Nr. 139/2014 nuostatos, taip pat lauko aikštelių įrengimo ir naudojimo skrydžiams reikalavimus.
+
+312 straipsnis. Skrydžių koordinatorius
+
+1. Civiliniuose aerodromuose, kuriuose neteikiamos oro eismo paslaugos, ir lauko aikštelėse aerodromo pažymėjimo ar lauko aikštelės leidimo turėtojai privalo paskirti skrydžių koordinatorių, jeigu:
+
+1) vyksta parodomasis renginys ar aviacijos sporto varžybos;
+
+2) vienu metu vykdomi pilotų mokomieji ir kiti skrydžiai;
+
+3) vykdomi skrydžiai, kai orlaiviams pakelti naudojami mechaniniai išvilktuvai.
+
+2. Aerodromo pažymėjimo ar lauko aikštelės leidimo turėtojas gali paskirti skrydžių koordinatorių ir kitais nei šio straipsnio 1 dalyje numatytais atvejais, jeigu mano, kad tai yra būtina skrydžių saugai užtikrinti. Paskirtasis skrydžių koordinatorius negali teikti Reglamente (ES) 2017/373 ir Reglamente (ES) Nr. 923/2012 numatytų skrydžių informacijos, įskaitant oro eismo ir meteorologinę informaciją, paslaugų.
+
+3. Skrydžių koordinatoriumi gali būti skiriamas asmuo, atitinkantis šiuos reikalavimus:
+
+1) turintis arba turėjęs bet kokios kategorijos piloto licenciją arba turintis arba turėjęs skrydžių vadovo licenciją (išskyrus atvejį, numatytą šio straipsnio 6 dalies 2 punkte), arba asmuo, baigęs Reglamente (ES) 2015/340 nurodytą pradinį skrydžių vadovų mokymą;
+
+2) baigęs skrydžių koordinatorių kursus, kuriuos organizuoja ir vykdo aerodromo pažymėjimo ar lauko aikštelės leidimo turėtojai arba pagal Reglamento (ES) Nr. 1178/2011 ar Reglamento (ES) 2015/340 reikalavimus patvirtintos ar deklaruotos mokymo organizacijos.
+
+4. Šio straipsnio 3 dalies nuostatos netaikomos skiriant skrydžių koordinatorius, teikiančius paslaugas išimtinai valstybės orlaivių, išskyrus krašto apsaugos sistemos institucijų naudojamus valstybės orlaivius, reikmėms.
+
+5. Skrydžių koordinatoriumi, teikiančiu paslaugas išimtinai valstybės orlaivių, išskyrus krašto apsaugos sistemos institucijų naudojamus valstybės orlaivius, reikmėms, gali būti skiriamas skiriančios valstybės institucijos valstybės tarnautojas, vidaus tarnybos sistemos pareigūnas ar darbuotojas, dirbantis pagal darbo sutartį ir baigęs šio straipsnio 9 dalyje nurodytą mokymų programą.
+
+6. Paskirtą skrydžių koordinatorių jį paskyręs asmuo atšaukia vieniems metams, jeigu paaiškėja bent viena iš šių aplinkybių:
+
+1) skrydžių koordinatorius per pastaruosius metus yra vykdęs pareigas būdamas apsvaigęs nuo alkoholio, narkotinių, toksinių, psichotropinių ar kitų psichiką veikiančių medžiagų;
+
+2) šio straipsnio 3 dalies 1 punkte nurodytos licencijos galiojimas buvo sustabdytas ar panaikintas, kai asmuo per pastaruosius metus yra naudojęsis licencijos suteikiamomis teisėmis būdamas apsvaigęs nuo alkoholio, narkotinių, toksinių, psichotropinių ar kitų psichiką veikiančių medžiagų.
+
+7. Skrydžių koordinatorius atšaukiamas per 3 darbo dienas nuo šio straipsnio 6 dalyje nurodytų aplinkybių paaiškėjimo dienos.
+
+8. Skrydžių koordinatorių funkcijos:
+
+1) prieš skrydžių pradžią įsitikinti, kad aerodromo ar lauko aikštelės būklė tinkama atlikti skrydžius, kilimo ir tūpimo takas atitinkamai paženklintas, ant jo ir jo prieigose nėra kliūčių, radijo ryšio stotis patikimai veikia naudojamu dažniu, yra telefono ryšys su artimiausiu skrydžių valdymo centru ir yra tinkamos gaisro gesinimo bei pirmosios medicinos pagalbos priemonės;
+
+2) įrašyti aerodromo skrydžių koordinatoriaus žurnale duomenis apie aerodromo tinkamumą skrydžiams, radijo ryšio stoties veikimą, skrydžių koordinatoriaus vardą ir pavardę bei pareigų vykdymo pradžios ir pabaigos laiką;
+
+3) klausyti radijo ryšiu perduodamos informacijos, stebėti aerodrome ir aerodromo oro eismo zonoje, lauko aikštelėje ir jos prieigose judančius orlaivius;
+
+4) įvykus orlaivio avarijai arba incidentui, jeigu būtina, nedelsiant pranešti skubiosios pagalbos tarnyboms ir informuoti apie įvykį, kaip nustatyta pranešimų apie orlaivių avarijas, incidentus ir civilinės aviacijos įvykius teikimo tvarką reglamentuojančiuose teisės aktuose;
+
+5) pastebėjus skrydžių saugos reikalavimų pažeidimus, skubiai, bet ne vėliau kaip per 72 valandas nuo sužinojimo apie pažeidimą informuoti apie tai Agentūrą jos nustatyta tvarka arba valstybės institucijos, paskyrusios skrydžių koordinatorių, teikiantį paslaugas išimtinai valstybės orlaivių, išskyrus krašto apsaugos sistemos institucijų naudojamus valstybės orlaivius, reikmėms, vadovą arba jo įgaliotą asmenį Agentūros nustatyta tvarka.
+
+9. Skrydžių koordinatorių, teikiančių paslaugas išimtinai valstybės orlaivių, išskyrus krašto apsaugos sistemos institucijų naudojamus valstybės orlaivius, reikmėms, rengimo tvarką ir mokymo programą tvirtina Valstybės sienos apsaugos tarnybos vadas, suderinęs su Agentūra.
+
+Papildyta straipsniu:
+[Nr. XV-567](../../pakeitimai/2025/XV-567.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20651
 
 32 straipsnis. Orlaivių atskridimo ir išskridimo laiko koordinavimas
 
