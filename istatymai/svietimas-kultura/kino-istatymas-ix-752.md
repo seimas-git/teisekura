@@ -129,15 +129,14 @@ KINO FINANSAVIMAS
 
 1) valstybės biudžeto lėšų, atsižvelgiant į Lietuvos kino centro parengtas programas;
 
-2) 60 procentų praėjusių metų faktinių įplaukų iš pridėtinės vertės mokesčio už filmų platinimą ir rodymą kino teatruose. Suma apskaičiuojama pagal Lietuvos statistikos departamento paskelbtus duomenis;
+2) valstybės gautų pajamų pagal licencines sutartis už suteiktas audiovizualinių kūrinių autorių ir gretutines turtines teises, kuriomis disponuoja Lietuvos kino centras;
 
-3) valstybės gautų pajamų pagal licencines sutartis už suteiktas audiovizualinių kūrinių autorių ir gretutines turtines teises, kuriomis disponuoja Lietuvos kino centras;
+3) tikslinio kino valstybinio finansavimo, kurį skiria Vyriausybė valstybės užsakymui atlikti;
 
-4) 10 procentų praėjusių metų faktinių įplaukų iš pridėtinės vertės mokesčio, sumokėto interneto paslaugų teikėjų;
+4) grąžinto arba išieškoto kino valstybinio finansavimo, Lietuvos kino centrui nutraukus su juridiniu arba fiziniu asmeniu sudarytą kino valstybinio finansavimo sutartį.
 
-5) tikslinio kino valstybinio finansavimo, kurį skiria Vyriausybė valstybės užsakymui atlikti;
-
-6) grąžinto arba išieškoto kino valstybinio finansavimo, Lietuvos kino centrui nutraukus su juridiniu arba fiziniu asmeniu sudarytą kino valstybinio finansavimo sutartį.
+Straipsnio dalies pakeitimai:
+[Nr. XV-572](../../pakeitimai/2025/XV-572.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20652
 
 2. Kinas papildomai finansuojamas iš šių šaltinių:
 
@@ -157,7 +156,9 @@ KINO FINANSAVIMAS
 
 3) kino paveldui kaupti, išsaugoti ir rodyti.
 
-3. Per kalendorinius metus nepanaudotos kino valstybiniam finansavimui skirtos lėšos lieka Lietuvos kino centro sąskaitoje ir naudojamos kitais metais numatytiems kino valstybinio finansavimo projektams finansuoti.
+3. Neteko galios nuo 2025-12-05
+Straipsnio dalies naikinimas:
+[Nr. XV-572](../../pakeitimai/2025/XV-572.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20652
 
 8 straipsnis. Kino valstybinio finansavimo kriterijai
 
@@ -241,9 +242,10 @@ KINO FINANSAVIMAS
 
 3. Ekspertų komisijos sudaromos iš Lietuvos kino meno kūrėjų, profesionalių kino meno vertintojų, filmų gamintojų.
 
-4. Lietuvos kino centro direktorius, suderinęs su kultūros ministru, nustato ekspertų komisijų skaičių, nuostatus ir personalinę sudėtį. Ekspertų komisijų narių darbas apmokamas Lietuvos Respublikos valstybės ir savivaldybių įstaigų darbuotojų ir komisijų narių darbo apmokėjimo įstatymo nustatyta tvarka.
+4. Lietuvos kino centro direktorius, suderinęs su kultūros ministru, nustato ekspertų komisijų skaičių, nuostatus ir personalinę sudėtį. Ekspertų komisijų narių darbas apmokamas Lietuvos Respublikos biudžetinių įstaigų darbuotojų darbo apmokėjimo ir komisijų narių atlygio už darbą įstatymo nustatyta tvarka.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1747](../../pakeitimai/2018/XIII-1747.md), 2018-12-11, paskelbta TAR 2018-12-18, i. k. 2018-20720
+[Nr. XV-572](../../pakeitimai/2025/XV-572.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20652
 
 5. Ekspertų komisijos nariai turi veikti nešališkai, sąžiningai ir tinkamai atlikti komisijos nario pareigas, vengti viešųjų ir privačių interesų konflikto ir, esant privačių interesų konflikto grėsmei, nedelsdami informuoti apie tai Lietuvos kino centro direktorių, ir nusišalinti nuo sprendimų rengimo, svarstymo, priėmimo ar kitokio poveikio sprendimams, kurie sukelia interesų konfliktą.
 
@@ -310,9 +312,10 @@ FILMŲ PLATINIMAS, RODYMAS IR PADARYMAS VIEŠAI PRIEINAMŲ ELEKTRONINIŲ RYŠIŲ
 
 8) necenzūrinės (obsceniškos) kalbos vartojimo scenos.
 
-5. Filmų indeksavimo komisijos sudėtį, nuostatus, kuriuose nustatomi filmų vertinimo pagal žiūrovų amžiaus cenzą kriterijai, tvirtina Lietuvos kino centro direktorius, suderinęs su kultūros ministru. Komisijos narių darbas apmokamas Lietuvos Respublikos valstybės ir savivaldybių įstaigų darbuotojų ir komisijų narių darbo apmokėjimo įstatymo nustatyta tvarka.
+5. Filmų indeksavimo komisijos sudėtį, nuostatus, kuriuose nustatomi filmų vertinimo pagal žiūrovų amžiaus cenzą kriterijai, tvirtina Lietuvos kino centro direktorius, suderinęs su kultūros ministru. Komisijos narių darbas apmokamas Biudžetinių įstaigų darbuotojų darbo apmokėjimo ir komisijų narių atlygio už darbą įstatymo nustatyta tvarka.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1747](../../pakeitimai/2018/XIII-1747.md), 2018-12-11, paskelbta TAR 2018-12-18, i. k. 2018-20720
+[Nr. XV-572](../../pakeitimai/2025/XV-572.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20652
 
 6. Filmų indeksai suteikiami iki filmų įregistravimo Filmų registre.
 
@@ -348,7 +351,9 @@ Straipsnio dalies pakeitimai:
 
 14. Informacija apie Lietuvos Respublikoje filmams suteiktus indeksus skelbiama Filmų registre. Asmens, turinčio teisę platinti filmą kino teatrams, pageidavimu išduodamas filmo indekso išrašas.
 
-15. Filmai, rodomi festivaliuose, seminaruose, retrospektyvose ir kituose visuomenės kultūriniams, meniniams, edukaciniams poreikiams tenkinti skirtuose renginiuose, šio straipsnio 7–11 dalyse nustatyta tvarka neindeksuojami. Juos indeksais pagal žiūrovų amžiaus cenzą pažymi renginių rengėjai, įvertinę filmus pagal Filmų indeksavimo nuostatuose, patvirtintuose Lietuvos kino centro direktoriaus įsakymu, išvardytus filmų vertinimo pagal žiūrovų amžiaus cenzą kriterijus. Jeigu filmui indeksas pagal žiūrovų amžiaus cenzą Lietuvos Respublikoje yra suteiktas, tokį filmą renginių rengėjai privalo pažymėti Lietuvos Respublikoje jam suteiktu indeksu.
+15. Filmai, rodomi festivaliuose, seminaruose, retrospektyvose ir kituose visuomenės kultūriniams, meniniams, edukaciniams poreikiams tenkinti skirtuose renginiuose, šio straipsnio 7–11 dalyse nustatyta tvarka neindeksuojami. Juos indeksais pagal žiūrovų amžiaus cenzą pažymi renginių rengėjai, įvertinę filmus pagal Lietuvos kino centro direktoriaus tvirtinamus filmų vertinimo pagal žiūrovų amžiaus cenzą kriterijus, suderintus su kultūros ministru. Jeigu filmui indeksas pagal žiūrovų amžiaus cenzą Lietuvos Respublikoje yra suteiktas, tokį filmą renginių rengėjai privalo pažymėti Lietuvos Respublikoje jam suteiktu indeksu.
+Straipsnio dalies pakeitimai:
+[Nr. XV-572](../../pakeitimai/2025/XV-572.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20652
 
 16. Visi filmai, padaromi viešai prieinami elektroninių ryšių tinklais, turi būti indeksuojami pagal žiūrovų amžiaus cenzą Nepilnamečių apsaugos nuo neigiamo viešosios informacijos poveikio įstatymo nustatyta tvarka.
 TAR pastaba. 14 straipsnio nuostatos taikomos po šio įstatymo (Nr. XIII-885) įsigaliojimo (2018-01-01) naujai indeksuojamiems pagal žiūrovų amžiaus cenzą ir registruojamiems Filmų registre filmams.
@@ -426,3 +431,8 @@ Lietuvos Respublikos kino įstatymo Nr. IX-752 pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-1747](../../pakeitimai/2018/XIII-1747.md), 2018-12-11, paskelbta TAR 2018-12-18, i. k. 2018-20720
 Lietuvos Respublikos kino įstatymo Nr. IX-752 10 ir 14 straipsnių pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-572](../../pakeitimai/2025/XV-572.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20652
+Lietuvos Respublikos kino įstatymo Nr. IX-752 4, 6, 7, 10, 13, 14, 15 ir 16 straipsnių pakeitimo įstatymas
