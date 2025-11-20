@@ -19,7 +19,9 @@ BENDROSIOS NUOSTATOS
 
 2 straipsnis. Pagrindinės šio įstatymo sąvokos
 
-1. Aerodromas – nustatyta sausumos ar vandens zona arba stacionariojo sausumos, stacionariojo jūrinio ar plūdriojo statinio zona, įskaitant visus ten esančius pastatus, įrenginius ir įrangą, kuri visa arba kurios dalis skirta naudoti orlaiviams atskristi, išskristi ir judėti paviršiumi.
+1. Neteko galios nuo 2025-12-05
+Straipsnio dalies naikinimas:
+[Nr. XV-567](../../pakeitimai/2025/XV-567.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20651
 Straipsnio dalies pakeitimai:
 [Nr. XIV-439](../../pakeitimai/2021/XIV-439.md), 2021-06-22, paskelbta TAR 2021-06-29, i. k. 2021-14596
 
@@ -83,9 +85,13 @@ Papildyta straipsnio dalimi:
 
 27. Oro eismas – visi skrendantys arba aerodromo manevravimo lauke judantys orlaiviai.
 
-28. Oro eismo paslaugos – skrydžių informacijos, įspėjimo, konsultacinės oro eismo ir skrydžių valdymo paslaugos.
+28. Neteko galios nuo 2025-12-05
+Straipsnio dalies naikinimas:
+[Nr. XV-567](../../pakeitimai/2025/XV-567.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20651
 
-29. Oro navigacijos paslaugos – oro eismo paslaugos, ryšių, navigacijos ir stebėjimo paslaugos, oro navigacijai skirtos meteorologijos paslaugos, oro navigacijos informacijos paslaugos.
+29. Neteko galios nuo 2025-12-05
+Straipsnio dalies naikinimas:
+[Nr. XV-567](../../pakeitimai/2025/XV-567.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20651
 
 30. Oro susisiekimas – keleivių, krovinių, bagažo ir (arba) pašto vežimas oru už atlygį ir (arba) samdos pagrindais.
 
@@ -125,9 +131,13 @@ Straipsnio dalies pakeitimai:
 
 38. Skrydžio įgula – asmenys, kuriems suteikta teisė eksploatuoti orlaivį.
 
-39. Skrydžio įgulos narys – licencijuotas įgulos narys, kuris yra įgaliotas tarnybinį skrydžio laiką vykdyti orlaivio naudojimui būtinas pareigas.
+39. Neteko galios nuo 2025-12-05
+Straipsnio dalies naikinimas:
+[Nr. XV-567](../../pakeitimai/2025/XV-567.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20651
 
-40. Skrydžio laikas – bendras laikas nuo tada, kai orlaivis pajuda kilti, iki galutinio sustojimo pasibaigus skrydžiui.
+40. Neteko galios nuo 2025-12-05
+Straipsnio dalies naikinimas:
+[Nr. XV-567](../../pakeitimai/2025/XV-567.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20651
 
 401. Specialusis tinkamumo skraidyti pažymėjimas – dokumentas, kuriuo patvirtinama eksperimentinės kategorijos orlaivio atitiktis galiojantiems tinkamumo skraidyti reikalavimams ir suteikiama teisė naudoti šį orlaivį pagal nustatytus apribojimus, kurie turi būti įrašyti šio orlaivio specialiojo tinkamumo skraidyti pažymėjimo priede.
 Papildyta straipsnio dalimi:
@@ -145,12 +155,13 @@ Papildyta straipsnio dalimi:
 
 44. Valstybės orlaivis – krašto apsaugos, muitinės ir vidaus reikalų įstaigų naudojamas orlaivis.
 
-45. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Reglamente (EEB) Nr. 95/93, Reglamente (EB) Nr. 300/2008, Reglamente (EB) Nr. 1008/2008, Reglamente (ES) Nr. 1178/2011, Reglamente (ES) Nr. 923/2012, Reglamente (ES) Nr. 965/2012, Reglamente (ES) 2017/373, Reglamente (ES) 2018/1139, Reglamente (ES) 2019/945, Reglamente (ES) 2019/947, Reglamente (ES) 2021/664, 2024 m. spalio 23 d. Europos Parlamento ir Tarybos reglamente (ES) 2024/2803 dėl Bendro Europos dangaus iniciatyvos įgyvendinimo, Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatyme, Lietuvos Respublikos saugomų teritorijų įstatyme ir Lietuvos Respublikos vidaus tarnybos statute.
+45. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Reglamente (EEB) Nr. 95/93, Reglamente (EB) Nr. 300/2008, Reglamente (EB) Nr. 1008/2008, Reglamente (ES) Nr. 1178/2011, Reglamente (ES) Nr. 923/2012, Reglamente (ES) Nr. 965/2012, Reglamente (ES) 2017/373, Reglamente (ES) 2018/1139, Reglamente (ES) 2019/945, Reglamente (ES) 2019/947, Reglamente (ES) 2021/664, Reglamente (ES) 2024/2803, Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatyme, Lietuvos Respublikos saugomų teritorijų įstatyme ir Lietuvos Respublikos vidaus tarnybos statute.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-439](../../pakeitimai/2021/XIV-439.md), 2021-06-22, paskelbta TAR 2021-06-29, i. k. 2021-14596
 [Nr. XIV-1911](../../pakeitimai/2023/XIV-1911.md), 2023-04-27, paskelbta TAR 2023-05-05, i. k. 2023-08615
 [Nr. XIV-3144](../../pakeitimai/2024/XIV-2984.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20387
 [Nr. XV-433](../../pakeitimai/2025/XV-433.md), 2025-09-23, paskelbta TAR 2025-10-01, i. k. 2025-16544
+[Nr. XV-567](../../pakeitimai/2025/XV-567.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20651
 
 3 straipsnis. Įstatymo ir kitų teisės aktų, susijusių su aviacijos veikla, taikymas
 
@@ -212,9 +223,10 @@ Straipsnio dalies pakeitimai:
 
 2. Agentūrai išlaikyti naudojamos šios lėšos:
 
-1) rinkliavų už oro navigacijos paslaugas atskaitymai, kuriuos Agentūrai perveda oro eismo paslaugų teikėjai arba Europos saugios oro navigacijos organizacija Agentūros veiklos, susijusios su oro navigacijos paslaugų teikėjų valstybine priežiūra pagal Reglamento (EB) Nr. 549/2004 nuostatas, sąnaudoms kompensuoti;
+1) rinkliavų už oro navigacijos paslaugas atskaitymai, kuriuos Agentūrai perveda oro eismo paslaugų teikėjai arba Europos saugios oro navigacijos organizacija Agentūros veiklos, susijusios su oro navigacijos paslaugų teikėjų valstybine priežiūra pagal Reglamento (ES) 2024/2803 nuostatas, sąnaudoms kompensuoti;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-439](../../pakeitimai/2021/XIV-439.md), 2021-06-22, paskelbta TAR 2021-06-29, i. k. 2021-14596
+[Nr. XV-567](../../pakeitimai/2025/XV-567.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20651
 
 2) rinkliavų už naudojimąsi oro uostais atskaitymai, kuriuos iki kiekvieno ketvirčio pirmojo mėnesio 25 dienos Agentūrai perveda tarptautinį oro uostą valdanti įmonė dalimis, lygiomis vienai ketvirtajai Agentūros einamųjų metų planuotų sąnaudų, susijusių su Lietuvos Respublikos tarptautinių oro uostų valstybine priežiūra;
 
@@ -228,14 +240,17 @@ Straipsnio punkto pakeitimai:
 
 2) organizuoja Nacionalinės civilinės aviacijos saugumo programos įgyvendinimą;
 
-3) atlieka Reglamente (EB) Nr. 300/2008 nurodytos atitinkamos institucijos, Reglamente (ES) Nr. 1178/2011, Reglamente (ES) Nr. 748/2012, Reglamente (ES) Nr. 923/2012, Reglamente (ES) Nr. 965/2012, Reglamente (ES) Nr. 139/2014, Reglamente (ES) Nr. 376/2014, Reglamente (ES) Nr. 1321/2014, Reglamente (ES) 2015/340, Reglamente (ES) 2017/373, Reglamente (ES) 2018/1976 ir Reglamente (ES) 2018/395 nurodytos kompetentingos institucijos, taip pat Reglamente (ES) 2019/947 nurodytos kompetentingos institucijos, atsakingos už šio reglamento 18 straipsnio a–e ir g–m punktų nuostatų vykdymą, Reglamente (ES) 2018/1139 nurodytos nacionalinės kompetentingos institucijos ir Reglamente (EB) Nr. 549/2004, Reglamente (ES) 2019/317 nurodytos nacionalinės priežiūros institucijos funkcijas ir kompetentingos institucijos funkcijas, nurodytas Reglamento (ES) 2021/664 18 straipsnio a, e, g–i ir k punktuose, ir nustato šiuose reglamentuose ir Čikagos konvencijos 1, 2, 6, 7, 8, 9, 10, 11, 14, 15, 17, 18, 19 prieduose atitinkamai institucijai ar nacionalinei priežiūros institucijai arba kompetentingai institucijai pavestus nustatyti techninius reikalavimus (techninius standartus, technines sąlygas, technines instrukcijas ir pan.) ir procedūras;
+3) atlieka Reglamente (EB) Nr. 300/2008 nurodytos atitinkamos institucijos, Reglamente (ES) Nr. 1178/2011, Reglamente (ES) Nr. 748/2012, Reglamente (ES) Nr. 923/2012, Reglamente (ES) Nr. 965/2012, Reglamente (ES) Nr. 139/2014, Reglamente (ES) Nr. 376/2014, Reglamente (ES) Nr. 1321/2014, Reglamente (ES) 2015/340, Reglamente (ES) 2017/373, Reglamente (ES) 2018/395, Reglamente (ES) 2018/1976 ir Reglamente (ES) 2024/1109 nurodytos kompetentingos institucijos, taip pat Reglamente (ES) 2019/947 nurodytos kompetentingos institucijos, atsakingos už šio reglamento 18 straipsnio a–e ir g–m punktų nuostatų vykdymą, Reglamente (ES) 2018/1139 nurodytos nacionalinės kompetentingos institucijos ir Reglamente (ES) 2019/317, Reglamente (ES) 2024/2803 nurodytos nacionalinės priežiūros institucijos funkcijas ir kompetentingos institucijos funkcijas, nurodytas Reglamento (ES) 2021/664 18 straipsnio a, e, g–i ir k punktuose, ir nustato šiuose reglamentuose ir Čikagos konvencijos 1, 2, 6–11, 14, 15, 17–19 prieduose atitinkamai institucijai ar nacionalinei priežiūros institucijai arba kompetentingai institucijai pavestus nustatyti techninius reikalavimus (techninius standartus, technines sąlygas, technines instrukcijas ir pan.) ir procedūras;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-115](../../pakeitimai/2020/XIV-115.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28973
 [Nr. XIV-439](../../pakeitimai/2021/XIV-439.md), 2021-06-22, paskelbta TAR 2021-06-29, i. k. 2021-14596
 [Nr. XIV-1911](../../pakeitimai/2023/XIV-1911.md), 2023-04-27, paskelbta TAR 2023-05-05, i. k. 2023-08615
 [Nr. XIV-2399](../../pakeitimai/2023/XIV-1954.md), 2023-12-19, paskelbta TAR 2023-12-23, i. k. 2023-25337
+[Nr. XV-567](../../pakeitimai/2025/XV-567.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20651
 
-4) išduoda pažymėjimus, patvirtinimus, leidimus ir aviacijos specialistų licencijas;
+4) išduoda pažymėjimus, patvirtinimus, leidimus ir aviacijos specialistų licencijas, pratęsia, apriboja, sustabdo jų galiojimą, panaikina apribojimus, panaikina galiojimo sustabdymą, panaikina jų galiojimą;
+Straipsnio punkto pakeitimai:
+[Nr. XV-567](../../pakeitimai/2025/XV-567.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20651
 
 5) teikia metodinę pagalbą ir konsultacijas civilinės aviacijos klausimais;
 
@@ -395,7 +410,9 @@ Pakeistas straipsnio pavadinimas:
 
 5. Karinių orlaivių skrydžių reikalavimus tvirtina kariuomenės vadas, suderinęs su Agentūra. Šie reikalavimai turi nekelti grėsmės civilinių orlaivių saugai. Karinių orlaivių eksploatavimo priežiūrą atlieka kariuomenės vadas.
 
-6. Nekariniai valstybės orlaiviai registruojami Lietuvos Respublikos civilinių orlaivių registre šio įstatymo III skyriuje nustatyta tvarka. Agentūra gali padaryti taikomų reikalavimų išimtis. Nekarinių valstybės orlaivių tinkamumo skraidyti reikalavimus tvirtina atitinkamos vidaus reikalų ar muitinės įstaigos vadovas, suderinęs su Agentūra. Šie reikalavimai turi nekelti grėsmės civilinių orlaivių saugai. Nekarinių valstybės orlaivių eksploatavimo  priežiūrą atlieka Agentūra.
+6. Valstybės orlaiviai, išskyrus karinius orlaivius, registruojami Lietuvos Respublikos civilinių orlaivių registro informacinėje sistemoje šio įstatymo III skyriuje nustatyta tvarka. Valstybės orlaivių, išskyrus karinius orlaivius, tinkamumo skraidyti reikalavimus tvirtina atitinkamos vidaus reikalų ar muitinės įstaigos vadovas, suderinęs su Agentūra. Šie reikalavimai turi nekelti grėsmės civilinių orlaivių saugai. Valstybės orlaivių, išskyrus karinius orlaivius, tinkamumo skraidyti priežiūrą atlieka Agentūra.
+Straipsnio dalies pakeitimai:
+[Nr. XV-567](../../pakeitimai/2025/XV-567.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20651
 
 7. Karinių orlaivių avarijos ir incidentai tiriami krašto apsaugos ministro nustatyta tvarka.
 
@@ -424,7 +441,9 @@ ORO ERDVĖ, ORO EISMO IR KITOS PASLAUGOS
 
 3. Vyriausybė nustato oro erdvės pažeidimų fiksavimo ir informacijos apie užfiksuotus oro erdvės pažeidimus perdavimo tvarką.
 
-4. Lietuvos Respublikos oro erdvė, nepažeidžiant šio straipsnio 1 dalies nuostatų, gali būti funkcinio oro erdvės bloko dalimi, kaip tai numatyta Reglamente (EB) Nr. 550/2004.
+4. Lietuvos Respublikos oro erdvė, nepažeidžiant šio straipsnio 1 dalies nuostatų, gali būti funkcinio oro erdvės bloko dalimi, kaip tai numatyta Reglamente (ES) 2024/2803.
+Straipsnio dalies pakeitimai:
+[Nr. XV-567](../../pakeitimai/2025/XV-567.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20651
 
 18 straipsnis. Oro erdvės tvarkyba ir oro eismas
 
@@ -480,13 +499,16 @@ Papildyta straipsniu:
 
 19 straipsnis. Oro eismo paslaugos
 
-1. Oro eismo paslaugas civiliniams ir valstybės orlaiviams teikia susisiekimo ministro paskirtas juridinis asmuo, turintis atitinkamą oro navigacijos paslaugų teikėjo pažymėjimą.
+1. Oro eismo paslaugas civiliniams ir valstybės orlaiviams, įskaitant orlaivius, vykdančius skrydžius Šiaulių kariniame aerodrome, naudojamame civilinių orlaivių skrydžiams, teikia susisiekimo ministro paskirtas juridinis asmuo, turintis pagal Reglamentą (ES) 2017/373 išduotą paslaugų teikėjo pažymėjimą ir atitinkantis Reglamento (ES) 2024/2803 8 straipsnyje nurodytas sąlygas.
 
-2. Oro eismo paslaugų teikimo tvarką tvirtina LTSA, suderinusi su kariuomenės vadu.
+2. Teikiant oro eismo paslaugas galima naudoti tik tuos ryšių, navigacijos, stebėjimo ir oro eismo valdymo sistemos įrenginius, kurie atitinka Reglamento (ES) 2018/1139 ir juo remiantis priimtų deleguotųjų ir įgyvendinimo aktų reikalavimus. Šių įrenginių naudojimo ir techninės priežiūros tvarką, kiek to nereglamentuoja Reglamentas (ES) 2018/1139 ir juo remiantis priimti deleguotieji ir įgyvendinimo aktai, nustato LTSA. Karinėje aviacijoje naudojamų įrenginių, turinčių įtakos civilinių orlaivių skrydžių saugai, naudojimui bei techninei priežiūrai taikoma LTSA nustatyta tvarka.
 
-3. Teikiant oro eismo paslaugas galima naudoti tik tuos ryšių, navigacijos, stebėjimo ir skrydžių valdymo sistemos įrenginius, kurie atitinka LTSA nustatytus reikalavimus. Karinėje aviacijoje ir koviniam valdymui naudojamiems įrenginiams, turintiems įtakos civilinių orlaivių skrydžių saugai, taikomi LTSA nustatyti reikalavimai.
+3. Oro eismo paslaugų teikimo tvarką tvirtina LTSA, suderinusi su kariuomenės vadu.
 
 4. Susisiekimo ministras turi teisę sudaryti su kitų valstybių paslaugų teikėjais, turinčiais Europos Sąjungoje išduotą paslaugų teikėjo pažymėjimą, institucijomis arba tarptautinėmis organizacijomis susitarimus dėl oro eismo paslaugų teikimo ir su tuo susijusių kitų funkcijų perdavimo tam tikrose Lietuvos Respublikos oro erdvės dalyse arba prisiimti tokius įsipareigojimus iš kitų valstybių ar tarptautinių organizacijų.
+
+Straipsnio pakeitimai:
+[Nr. XV-567](../../pakeitimai/2025/XV-567.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20651
 
 191 straipsnis. Bendros informacijos paslaugos ir sistemos „U-space“ paslaugos
 
@@ -529,55 +551,54 @@ CIVILINĖ AVIACIJA
 PIRMASIS SKIRSNIS
 ORLAIVIŲ REGISTRAVIMAS IR ŽENKLINIMAS
 
-24 straipsnis. Lietuvos Respublikos civilinių orlaivių registro valdytojas ir tvarkytojas, orlaivių registravimo sąlygos, laikinas registravimas ir registravimo panaikinimas
+24 straipsnis. Lietuvos Respublikos civilinių orlaivių registras
 
-1. Lietuvos Respublikos civilinių orlaivių registro valdytoja yra Susisiekimo ministerija.
+1. Lietuvos Respublikos civilinių orlaivių registro objektai yra orlaiviai, bepiločiai orlaiviai ir bepiločių orlaivių naudotojai.
 
-2. Lietuvos Respublikos civilinių orlaivių registro tvarkytoją skiria Vyriausybė.
+2. Lietuvos Respublikos civilinių orlaivių registro informacinės sistemos valdytoja ir duomenų, įskaitant asmens duomenis, valdytoja yra Susisiekimo ministerija.
 
-3. Orlaivis, išskyrus šio straipsnio 5 dalyje numatytą atvejį, registruojamas Lietuvos Respublikos civilinių orlaivių registre, jeigu:
+3. Lietuvos Respublikos civilinių orlaivių registro informacinėje sistemoje tvarkomi duomenų rinkiniai apie bepiločių orlaivių naudotojus, bepiločius orlaivius, orlaivius, orlaivių ir bepiločių orlaivių savininkus, orlaivių naudotojus ir gamintojus, taikomus apribojimus ir registraciją.
+
+4. Lietuvos Respublikos civilinių orlaivių registro duomenų rinkiniai, nurodyti šio straipsnio 3 dalyje, detalizuojami šio registro informacinės sistemos nuostatuose.
+
+5. Orlaivis, išskyrus šio straipsnio 7 dalyje numatytą atvejį, registruojamas Lietuvos Respublikos civilinių orlaivių registro informacinėje sistemoje, jeigu:
 
 1) orlaivis turi tinkamumo skraidyti pažymėjimą;
 
 2) orlaivis neregistruotas kitos valstybės orlaivių registre;
 
-3) orlaivio savininkas yra Lietuvos Respublikos pilietis, kitos Europos Sąjungos valstybės narės pilietis, kitas fizinis asmuo, kuris naudojasi Europos Sąjungos teisės aktuose jam suteiktomis judėjimo Europos Sąjungos valstybėse narėse teisėmis (toliau – Lietuvos Respublikos pilietis ar kitas fizinis asmuo), arba juridinis asmuo, registruotas Lietuvos Respublikoje, Lietuvos valstybė arba savivaldybė; arba orlaivio savininkas yra ne Lietuvos Respublikos pilietis ar kitas fizinis asmuo arba juridinis asmuo, registruotas Lietuvos Respublikoje, bet orlaivis daugiau kaip pusę skrydžių vykdo iš Lietuvos Respublikos oro uosto; arba orlaivio naudotojas yra Lietuvos Respublikos pilietis ar kitas fizinis asmuo arba juridinis asmuo, registruotas Lietuvos Respublikoje;
-Straipsnio punkto pakeitimai:
-[Nr. XIV-439](../../pakeitimai/2021/XIV-439.md), 2021-06-22, paskelbta TAR 2021-06-29, i. k. 2021-14596
+3) orlaivio savininkas yra Lietuvos Respublikos pilietis, kitos Europos Sąjungos valstybės narės pilietis, kitas fizinis asmuo, kuris naudojasi Europos Sąjungos teisės aktuose jam suteiktomis judėjimo Europos Sąjungos valstybėse narėse teisėmis, (toliau – Lietuvos Respublikos pilietis ar kitas fizinis asmuo) arba juridinis asmuo, registruotas Lietuvos Respublikoje, Lietuvos valstybė arba savivaldybė; arba orlaivio savininkas yra ne Lietuvos Respublikos pilietis ar kitas fizinis asmuo arba juridinis asmuo, registruotas Lietuvos Respublikoje, bet orlaivis daugiau kaip pusę skrydžių vykdo iš Lietuvos Respublikos oro uosto; arba orlaivio naudotojas yra Lietuvos Respublikos pilietis ar kitas fizinis asmuo arba juridinis asmuo, registruotas Lietuvos Respublikoje;
 
-4) orlaivis neregistruotas Lietuvos Respublikos karinių orlaivių registre.
+4) orlaivis neregistruotas Lietuvos Respublikos karinių orlaivių registro informacinėje sistemoje.
 
-4. Šio straipsnio 3 dalies 1 punkte numatytas reikalavimas netaikomas tais atvejais, kai tinkamumo skraidyti pažymėjimui išduoti būtina atlikti bandomuosius skrydžius.
+6. Šio straipsnio 5 dalies 1 punkte numatytas reikalavimas netaikomas tais atvejais, kai tinkamumo skraidyti pažymėjimui išduoti būtina atlikti bandomuosius skrydžius.
 
-5. Orlaivis 4 mėnesiams gali būti laikinai įregistruotas Lietuvos Respublikos civilinių orlaivių registre, jeigu jo savininkas ar naudotojas yra vienas iš šio straipsnio 3 dalies 3 punkte nurodytų asmenų, tačiau ne visos sąlygos, būtinos galutiniam įregistravimui, yra patenkintos. Tam, kad orlaivis būtų laikinai įregistruotas Lietuvos Respublikos civilinių orlaivių registre, turi būti įvykdytos ir šio straipsnio 3 dalies 2 ir 4 punktuose nurodytos sąlygos.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-439](../../pakeitimai/2021/XIV-439.md), 2021-06-22, paskelbta TAR 2021-06-29, i. k. 2021-14596
+7. Orlaivis 4 mėnesiams gali būti laikinai įregistruotas Lietuvos Respublikos civilinių orlaivių registro informacinėje sistemoje, jeigu jo savininkas ar naudotojas yra vienas iš šio straipsnio 5 dalies 3 punkte nurodytų asmenų, tačiau ne visos sąlygos, būtinos galutiniam įregistravimui, yra patenkintos. Tam, kad orlaivis būtų laikinai įregistruotas Lietuvos Respublikos civilinių orlaivių registro informacinėje sistemoje, turi būti įvykdytos ir šio straipsnio 5 dalies 2 ir 4 punktuose nurodytos sąlygos.
 
-6. Orlaivio registravimas panaikinamas, jeigu:
+8. Orlaivio registravimas panaikinamas, jeigu:
 
 1) orlaivio savininkas arba jo įgaliotas atstovas pateikia paraišką;
 
-2) pažeidžiamos šio straipsnio 3 dalies 2, 3 ar 4 punkte nustatytos sąlygos;
+2) pažeidžiamos šio straipsnio 5 dalies 2, 3 ar 4 punkte nustatytos sąlygos;
 
-3) orlaivis registruojamas Lietuvos Respublikos karinių orlaivių registre;
+3) orlaivis yra sunaikintas arba prarastas, o prarasto orlaivio paieška nutraukta;
 
-4) orlaivis yra sunaikintas arba prarastas, o prarasto orlaivio paieška nutraukta;
+4) orlaivis pastaruosius 3 metus iki sprendimo panaikinti orlaivio registravimą priėmimo dienos neturėjo galiojančio tinkamumo skraidyti pažymėjimo.
 
-5) orlaivis pastaruosius 3 metus iki sprendimo panaikinti orlaivio registravimą priėmimo dienos neturėjo galiojančio tinkamumo skraidyti pažymėjimo.
+9. Jeigu Lietuvos Respublikos civilinių orlaivių registro informacinėje sistemoje įrašyta, kad orlaivis yra įkeistas arba areštuotas, arba tarptautiniame registre, įsteigtame pagal 2001 m. Konvenciją dėl tarptautinių interesų, susijusių su mobiliąja įranga, yra įregistruotas tarptautinis interesas dėl orlaivio ar jame įrengtų komponentų, orlaivio registravimas negali būti panaikintas be kreditoriaus ir įkaito davėjo sutikimo arba valstybės įmonės Registrų centro išrašo ar teismo rašytinio pranešimo, kad orlaivio įkeitimas arba areštas panaikintas Sutarčių ir teisių suvaržymų registro informacinėje sistemoje ar Turto arešto aktų registro informacinėje sistemoje.
 
-7. Jeigu Lietuvos Respublikos civilinių orlaivių registre įrašyta, kad orlaivis yra įkeistas arba areštuotas, jo registravimas negali būti panaikintas be įkaito davėjo sutikimo arba valstybės įmonės Registrų centro išrašo ar teismo rašytinio pranešimo, kad orlaivio įkeitimas arba areštas panaikintas.
+10. Šio straipsnio 5 dalies 1 punktas, 6, 7 dalys, 8 dalies 4 punktas netaikomi Lietuvos Respublikos civilinių orlaivių registro informacinėje sistemoje registruojant šio įstatymo 6 straipsnio 3 dalies 6 punkte nurodytus objektus.
 
-71. Šio straipsnio 3 dalies 1 punktas, 4, 5 dalys, 6 dalies 5 punktas netaikomi Lietuvos Respublikos civilinių orlaivių registre registruojant šio įstatymo 6 straipsnio 3 dalies 6 punkte nurodytus objektus.
-Papildyta straipsnio dalimi:
-[Nr. XIV-115](../../pakeitimai/2020/XIV-115.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28973
+11. Bepiločių orlaivių ir bepiločių orlaivių naudotojų, nurodytų Reglamento (ES) 2019/947 14 straipsnio 1 dalyje, ir orlaivių duomenys tvarkomi Lietuvos Respublikos civilinių orlaivių registro informacinės sistemos nuostatuose nustatyta tvarka.
 
-8. Bepiločių orlaivių ir bepiločių orlaivių naudotojų, nurodytų Reglamento (ES) 2019/947 14 straipsnio 1 dalyje, ir orlaivių duomenys tvarkomi Lietuvos Respublikos civilinių orlaivių registro nuostatuose nustatyta tvarka.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-439](../../pakeitimai/2021/XIV-439.md), 2021-06-22, paskelbta TAR 2021-06-29, i. k. 2021-14596
+12. Lietuvos Respublikos civilinių orlaivių registro informacinės sistemos tvarkytojas fiziniams ir juridiniams asmenims neatlygintinai teikia šio registro informacinės sistemos duomenis, registro informacinės sistemos informaciją, registro informacinei sistemai pateiktus dokumentus ir (arba) jų kopijas.
 
-9. Lietuvos Respublikos civilinių orlaivių registro tvarkytojas fiziniams ir juridiniams asmenims neatlygintinai teikia šio registro duomenis, registro informaciją, registrui pateiktus dokumentus ir (arba) jų kopijas.
-Papildyta straipsnio dalimi:
-[Nr. XIV-439](../../pakeitimai/2021/XIV-439.md), 2021-06-22, paskelbta TAR 2021-06-29, i. k. 2021-14596
+13. Lietuvos Respublikos civilinių orlaivių registro informacinės sistemos duomenys, išskyrus asmens duomenis, yra vieši. Šio registro informacinės sistemos duomenys teikiami laikantis Valstybės informacinių išteklių valdymo įstatymo 28 straipsnio 11 dalyje nurodytų apribojimų, Reglamento (ES) 2016/679 5 straipsnyje apibrėžtų asmens duomenų tvarkymo principų bei 6 straipsnyje nustatytų asmens duomenų teisėto tvarkymo sąlygų, atsižvelgiant į Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatymo 3 straipsnyje nustatytus asmens kodo tvarkymo ypatumus.
+
+14. Lietuvos Respublikos civilinių orlaivių registro informacinės sistemos duomenys, išskyrus asmens duomenis, yra atveriami pakartotinai naudoti.
+
+Straipsnio pakeitimai:
+[Nr. XV-567](../../pakeitimai/2025/XV-567.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20651
 
 25 straipsnis. Funkcijų ir pareigų, susijusių su orlaiviu, perdavimas
 
@@ -591,7 +612,9 @@ Protokolo dėl Tarptautinės civilinės aviacijos konvencijos pakeitimo (83 bis 
 
 27 straipsnis. Nacionaliniai ir registravimo ženklai
 
-1. Orlaiviai, registruoti Lietuvos Respublikos civilinių orlaivių registre, ženklinami ICAO suteiktu valstybės nacionaliniu ženklu „LY“ ir registro tvarkytojo suteiktu registravimo ženklu.
+1. Orlaiviai, registruoti Lietuvos Respublikos civilinių orlaivių registro informacinėje sistemoje, ženklinami ICAO suteiktu valstybės nacionaliniu ženklu „LY“ ir registro informacinės sistemos tvarkytojo suteiktu registravimo ženklu.
+Straipsnio dalies pakeitimai:
+[Nr. XV-567](../../pakeitimai/2025/XV-567.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20651
 
 2. Registravimo ženklų suteikimo ir orlaivių ženklinimo tvarką nustato LTSA.
 
@@ -762,7 +785,9 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1911](../../pakeitimai/2023/XIV-1911.md), 2023-04-27, paskelbta TAR 2023-05-05, i. k. 2023-08615
 
-8. Lietuvos Respublikos ar kitos valstybės civilinių orlaivių registre įregistruotų orlaivių skrydžiai leidžiami tik iš aerodromų, turinčių pagal Reglamento (ES) Nr. 139/2014 arba LTSA nustatytus reikalavimus Agentūros išduotą aerodromo pažymėjimą ar aerodromo tinkamumo naudoti pažymėjimą, arba į aerodromus, turinčius pagal Reglamento (ES) Nr. 139/2014 arba LTSA nustatytus reikalavimus Agentūros išduotą aerodromo pažymėjimą ar aerodromo tinkamumo naudoti pažymėjimą, taip pat iš lauko aikštelių arba į lauko aikšteles, kurioms yra išduotas leidimas naudoti jas skrydžiams. Ši nuostata netaikoma:
+8. Lietuvos Respublikos civilinių orlaivių registro informacinėje sistemoje ar kitos valstybės civilinių orlaivių registre įregistruotų orlaivių skrydžiai leidžiami tik iš aerodromų, turinčių pagal Reglamento (ES) Nr. 139/2014 arba LTSA nustatytus reikalavimus Agentūros išduotą aerodromo pažymėjimą ar aerodromo tinkamumo naudoti pažymėjimą, arba į aerodromus, turinčius pagal Reglamento (ES) Nr. 139/2014 arba LTSA nustatytus reikalavimus Agentūros išduotą aerodromo pažymėjimą ar aerodromo tinkamumo naudoti pažymėjimą, taip pat iš lauko aikštelių arba į lauko aikšteles, kurioms yra išduotas leidimas naudoti jas skrydžiams. Ši nuostata netaikoma:
+Straipsnio dalies pakeitimai:
+[Nr. XV-567](../../pakeitimai/2025/XV-567.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20651
 
 1) oro balionų skrydžiams;
 
@@ -1447,77 +1472,74 @@ aviacijos įstatymo
 
 ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
-1. 1993 m. sausio 18 d. Tarybos reglamentas (EEB) Nr. 95/93 dėl laiko tarpsnių paskirstymo Bendrijos oro uostuose bendrųjų taisyklių su paskutiniais pakeitimais, padarytais 2021 m. gruodžio 15 d. Komisijos deleguotuoju reglamentu (ES) 2022/255.
+1. 1993 m. sausio 18 d. Tarybos reglamentas (EEB) Nr. 95/93 dėl laiko tarpsnių paskirstymo Bendrijos oro uostuose bendrųjų taisyklių su paskutiniais pakeitimais, padarytais 2022 m. spalio 19 d. Europos Parlamento ir Tarybos reglamentu (ES) 2022/2038.
 
-2. 1996 m. spalio 15 d. Tarybos direktyva 96/67/EB dėl patekimo į Bendrijos oro uostuose teikiamų antžeminių paslaugų rinką su paskutiniais pakeitimais, padarytais 2003 m. rugsėjo 29 d. Europos Parlamento ir Tarybos reglamentu (EB) Nr. 1882/2003.
+2. 1996 m. spalio 15 d. Tarybos direktyva 96/67/EB dėl patekimo į Bendrijos oro uostuose teikiamų antžeminių paslaugų rinką su paskutiniais pakeitimais, padarytais 2024 m. balandžio 24 d. Europos Parlamento ir Tarybos sprendimu (ES) 2024/1254.
 
 3. 2004 m. vasario 11 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 261/2004, nustatantis bendras kompensavimo ir pagalbos keleiviams taisykles atsisakymo vežti ir skrydžių atšaukimo arba atidėjimo ilgam laikui atveju, panaikinantis Reglamentą (EEB) Nr. 295/91.
 
-4. 2004 m. kovo 10 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 549/2004, nustatantis bendro Europos dangaus sukūrimo pagrindą (pagrindų reglamentas), su paskutiniais pakeitimais, padarytais 2009 m. spalio 21 d. Europos Parlamento ir Tarybos reglamentu (EB) Nr. 1070/2009.
+4. 2004 m. balandžio 21 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 785/2004 dėl draudimo reikalavimų oro vežėjams ir orlaivių naudotojams su paskutiniais pakeitimais, padarytais 2020 m. balandžio 27 d. Komisijos deleguotuoju reglamentu (ES) 2020/1118.
 
-5. 2004 m. kovo 10 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 550/2004 dėl oro navigacijos paslaugų teikimo bendrame Europos danguje (paslaugų teikimo reglamentas) su paskutiniais pakeitimais, padarytais 2009 m. spalio 21 d. Europos Parlamento ir Tarybos reglamentu (EB) Nr. 1070/2009.
+5. 2004 m. balandžio 29 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 847/2004 dėl derybų dėl valstybių narių ir trečiųjų šalių susitarimų dėl oro susisiekimo ir jų įgyvendinimo.
 
-6. 2004 m. balandžio 21 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 785/2004 dėl draudimo reikalavimų oro vežėjams ir orlaivių naudotojams su paskutiniais pakeitimais, padarytais 2020 m. balandžio 27 d. Komisijos deleguotuoju reglamentu (ES) 2020/1118.
+6. 2005 m. gruodžio 14 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 2111/2005 dėl oro vežėjų, kuriems taikomas draudimas vykdyti veiklą Bendrijoje, Bendrijos sąrašo sudarymo ir oro transporto keleivių informavimo apie skrydį vykdančio oro vežėjo tapatybę bei panaikinantis Direktyvos 2004/36/EB 9 straipsnį su paskutiniais pakeitimais, padarytais 2022 m. gruodžio 2 d. Komisijos deleguotuoju reglamentu (ES) 2023/661.
 
-7. 2004 m. balandžio 29 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 847/2004 dėl derybų dėl valstybių narių ir trečiųjų šalių susitarimų dėl oro susisiekimo ir jų įgyvendinimo.
+7. 2006 m. liepos 5 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 1107/2006 dėl neįgalių asmenų ir ribotos judėsenos asmenų teisių keliaujant oru.
 
-8. 2005 m. gruodžio 14 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 2111/2005 dėl oro vežėjų, kuriems taikomas draudimas vykdyti veiklą Bendrijoje, Bendrijos sąrašo sudarymo ir oro transporto keleivių informavimo apie skrydį vykdančio oro vežėjo tapatybę bei panaikinantis Direktyvos 2004/36/EB 9 straipsnį su paskutiniais pakeitimais, padarytais 2019 m. birželio 20 d. Europos Parlamento ir Tarybos reglamentu (ES) 2019/1243.
+8. 2008 m. kovo 11 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 300/2008 dėl civilinės aviacijos saugumo bendrųjų taisyklių ir panaikinantis Reglamentą (EB) Nr. 2320/2002 su paskutiniais pakeitimais, padarytais 2010 m. sausio 8 d. Komisijos reglamentu (ES) Nr. 18/2010.
 
-9. 2006 m. liepos 5 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 1107/2006 dėl neįgalių asmenų ir ribotos judėsenos asmenų teisių keliaujant oru.
+9. 2008 m. rugsėjo 24 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 1008/2008 dėl oro susisiekimo paslaugų teikimo Bendrijoje bendrųjų taisyklių su paskutiniais pakeitimais, padarytais 2020 m. gruodžio 16 d. Komisijos deleguotuoju reglamentu (ES) 2020/2115.
 
-10. 2008 m. kovo 11 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 300/2008 dėl civilinės aviacijos saugumo bendrųjų taisyklių ir panaikinantis Reglamentą (EB) Nr. 2320/2002 su paskutiniais pakeitimais, padarytais 2010 m. sausio 8 d. Komisijos reglamentu (ES) Nr. 18/2010.
+10. 2009 m. balandžio 2 d. Komisijos reglamentas (EB) Nr. 272/2009, kuriuo papildomi Europos Parlamento ir Tarybos reglamento (EB) Nr. 300/2008 priede nustatyti bendrieji pagrindiniai civilinės aviacijos saugumo standartai, su paskutiniais pakeitimais, padarytais 2013 m. kovo 19 d. Komisijos reglamentu (ES) Nr. 245/2013.
 
-11. 2008 m. rugsėjo 24 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 1008/2008 dėl oro susisiekimo paslaugų teikimo Bendrijoje bendrųjų taisyklių su paskutiniais pakeitimais, padarytais 2020 m. gruodžio 16 d. Komisijos deleguotuoju reglamentu (ES) 2020/2115.
+11. 2011 m. lapkričio 3 d. Komisijos reglamentas (ES) Nr. 1178/2011, kuriuo pagal Europos Parlamento ir Tarybos reglamentą (EB) Nr. 216/2008 nustatomi su civilinės aviacijos orlaivių įgula susiję techniniai reikalavimai ir administracinės procedūros, su paskutiniais pakeitimais, padarytais 2024 m. liepos 24 d. Komisijos įgyvendinimo reglamentu (ES) 2024/2076.
 
-12. 2009 m. balandžio 2 d. Komisijos reglamentas (EB) Nr. 272/2009, kuriuo papildomi Europos Parlamento ir Tarybos reglamento (EB) Nr. 300/2008 priede nustatyti bendrieji pagrindiniai civilinės aviacijos saugumo standartai, su paskutiniais pakeitimais, padarytais 2013 m. kovo 19 d. Komisijos reglamentu (ES) Nr. 245/2013.
+12. 2012 m. rugpjūčio 3 d. Komisijos reglamentas (ES) Nr. 748/2012, kuriuo nustatomos orlaivio tinkamumo skraidyti sertifikavimo, orlaivio ir susijusių gaminių, dalių bei prietaisų aplinkosauginio sertifikavimo, taip pat projektavimo ir gamybinių organizacijų sertifikavimo įgyvendinimo taisyklės, su paskutiniais pakeitimais, padarytais 2023 m. kovo 20 d. Komisijos deleguotuoju reglamentu (ES) 2023/1028.
 
-13. Neteko galios nuo 2025-01-01
-Punkto naikinimas:
-[Nr. XIV-3073](../../pakeitimai/2024/XIV-2984.md), 2024-11-07, paskelbta TAR 2024-11-18, i. k. 2024-20017
+13. 2012 m. rugsėjo 26 d. Komisijos įgyvendinimo reglamentas (ES) Nr. 923/2012, kuriuo nustatomos bendrosios skrydžių taisyklės ir veiklos nuostatos dėl oro navigacijos paslaugų ir procedūrų ir iš dalies keičiami Įgyvendinimo reglamentas (ES) Nr. 1035/2011 ir reglamentai (EB) Nr. 1265/2007, (EB) Nr. 1794/2006, (EB) Nr. 730/2006, (EB) Nr. 1033/2006 ir (ES) Nr. 255/2010, su paskutiniais pakeitimais, padarytais 2024 m. sausio 30 d. Komisijos įgyvendinimo reglamentu (ES) 2024/404.
 
-14. 2011 m. lapkričio 3 d. Komisijos reglamentas (ES) Nr. 1178/2011, kuriuo pagal Europos Parlamento ir Tarybos reglamentą (EB) Nr. 216/2008 nustatomi su civilinės aviacijos orlaivių įgula susiję techniniai reikalavimai ir administracinės procedūros, su paskutiniais pakeitimais, padarytais 2021 m. gruodžio 14 d. Komisijos įgyvendinimo reglamentu (ES) 2021/2227.
+14. 2012 m. spalio 5 d. Komisijos reglamentas (ES) Nr. 965/2012, kuriuo pagal Europos Parlamento ir Tarybos reglamentą (EB) Nr. 216/2008 nustatomi su orlaivių naudojimu skrydžiams susiję techniniai reikalavimai ir administracinės procedūros, su paskutiniais pakeitimais, padarytais 2024 m. liepos 24 d. Komisijos įgyvendinimo reglamentu (ES) 2024/2076.
 
-15. 2012 m. rugpjūčio 3 d. Komisijos reglamentas (ES) Nr. 748/2012, kuriuo nustatomos orlaivio tinkamumo skraidyti sertifikavimo, orlaivio ir susijusių gaminių, dalių bei prietaisų aplinkosauginio sertifikavimo, taip pat projektavimo ir gamybinių organizacijų sertifikavimo įgyvendinimo taisyklės, su paskutiniais pakeitimais, padarytais 2022 m. vasario 14 d. Komisijos įgyvendinimo reglamentu (ES) 2022/203.
+15. 2014 m. vasario 12 d. Komisijos reglamentas (ES) Nr. 139/2014, kuriuo pagal Europos Parlamento ir Tarybos reglamentą (EB) Nr. 216/2008 nustatomi su aerodromais susiję reikalavimai ir administracinės procedūros, su paskutiniais pakeitimais, padarytais 2024 m. kovo 13 d. Komisijos įgyvendinimo reglamentu (ES) 2024/894.
 
-16. 2012 m. rugsėjo 26 d. Komisijos įgyvendinimo reglamentas (ES) Nr. 923/2012, kuriuo nustatomos bendrosios skrydžių taisyklės ir veiklos nuostatos dėl oro navigacijos paslaugų ir procedūrų ir iš dalies keičiami Įgyvendinimo reglamentas (ES) Nr. 1035/2011 ir reglamentai (EB) Nr. 1265/2007, (EB) Nr. 1794/2006, (EB) Nr. 730/2006, (EB) Nr. 1033/2006 ir (ES) Nr. 255/2010, su paskutiniais pakeitimais, padarytais 2020 m. birželio 26 d. Komisijos įgyvendinamuoju reglamentu (ES) 2020/886.
+16. 2014 m. balandžio 3 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 376/2014 dėl pranešimo apie civilinės aviacijos įvykius, jų analizės ir tolesnės veiklos, kuriuo iš dalies keičiamas Europos Parlamento ir Tarybos reglamentas (ES) Nr. 996/2010 ir panaikinama Europos Parlamento ir Tarybos direktyva 2003/42/EB ir Komisijos reglamentai (EB) Nr. 1321/2007 ir (EB) Nr. 1330/2007, su paskutiniais pakeitimais, padarytais 2018 m. liepos 4 d. Europos Parlamento ir Tarybos reglamentu (ES) 2018/1139.
 
-17. 2012 m. spalio 5 d. Komisijos reglamentas (ES) Nr. 965/2012, kuriuo pagal Europos Parlamento ir Tarybos reglamentą (EB) Nr. 216/2008 nustatomi su orlaivių naudojimu skrydžiams susiję techniniai reikalavimai ir administracinės procedūros, su paskutiniais pakeitimais, padarytais 2021 m. rugpjūčio 4 d. Komisijos įgyvendinimo reglamentu (ES) 2021/1296.
+17. 2014 m. balandžio 16 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 598/2014, kuriuo pagal darnųjį metodą nustatomos su triukšmu susijusių naudojimo apribojimų taikymo Sąjungos oro uostuose taisyklės ir procedūros ir panaikinama Direktyva 2002/30/EB.
 
-18. 2014 m. vasario 12 d. Komisijos reglamentas (ES) Nr. 139/2014, kuriuo pagal Europos Parlamento ir Tarybos reglamentą (EB) Nr. 216/2008 nustatomi su aerodromais susiję reikalavimai ir administracinės procedūros, su paskutiniais pakeitimais, padarytais 2020 m. spalio 8 d. Komisijos deleguotuoju reglamentu (ES) 2020/2148.
+18. 2014 m. balandžio 29 d. Komisijos reglamentas (ES) Nr. 452/2014, kuriuo pagal Europos Parlamento ir Tarybos reglamentą (EB) Nr. 216/2008 nustatomi su orlaivių naudojimu skrydžiams, vykdomiems trečiųjų šalių vežėjų, susiję techniniai reikalavimai ir administracinės procedūros, su paskutiniais pakeitimais, padarytais 2022 m. gruodžio 2 d. Komisijos deleguotuoju reglamentu (ES) 2023/659.
 
-19. 2014 m. balandžio 3 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 376/2014 dėl pranešimo apie civilinės aviacijos įvykius, jų analizės ir tolesnės veiklos, kuriuo iš dalies keičiamas Europos Parlamento ir Tarybos reglamentas (ES) Nr. 996/2010 ir panaikinama Europos Parlamento ir Tarybos direktyva 2003/42/EB ir Komisijos reglamentai (EB) Nr. 1321/2007 ir (EB) Nr. 1330/2007, su paskutiniais pakeitimais, padarytais 2018 m. liepos 4 d. Europos Parlamento ir Tarybos reglamentu (ES) 2018/1139.
+19. 2014 m. lapkričio 26 d. Komisijos reglamentas (ES) Nr. 1321/2014 dėl orlaivių nepertraukiamojo tinkamumo skraidyti ir aviacijos produktų, dalių bei prietaisų tinkamumo naudoti ir šias užduotis atliekančių organizacijų bei darbuotojų patvirtinimo su paskutiniais pakeitimais, padarytais 2023 m. gegužės 22 d. Komisijos įgyvendinimo reglamentu (ES) 2023/989.
 
-20. 2014 m. balandžio 16 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 598/2014, kuriuo pagal darnųjį metodą nustatomos su triukšmu susijusių naudojimo apribojimų taikymo Sąjungos oro uostuose taisyklės ir procedūros ir panaikinama Direktyva 2002/30/EB.
+20. 2015 m. vasario 20 d. Komisijos reglamentas (ES) 2015/340, kuriuo pagal Europos Parlamento ir Tarybos reglamentą (EB) Nr. 216/2008 nustatomi su skrydžių vadovų licencijomis ir pažymėjimais susiję techniniai reikalavimai ir administracinės procedūros, iš dalies keičiamas Komisijos įgyvendinimo reglamentas (ES) Nr. 923/2012 ir panaikinamas Komisijos reglamentas (ES) Nr. 805/2011, su paskutiniais pakeitimais, padarytais 2023 m. spalio 17 d. Komisijos įgyvendinimo reglamentu (ES) 2023/2163.
 
-21. 2014 m. balandžio 29 d. Komisijos reglamentas (ES) Nr. 452/2014, kuriuo pagal Europos Parlamento ir Tarybos reglamentą (EB) Nr. 216/2008 nustatomi su orlaivių naudojimu skrydžiams, vykdomiems trečiųjų šalių vežėjų, susiję techniniai reikalavimai ir administracinės procedūros, su paskutiniais pakeitimais, padarytais 2016 m. liepos 15 d. Komisijos reglamentu (ES) 2016/1158.
+21. 2015 m. lapkričio 5 d. Komisijos įgyvendinimo reglamentas (ES) 2015/1998, kuriuo nustatomos išsamios bendrųjų pagrindinių aviacijos saugumo standartų įgyvendinimo priemonės, su paskutiniais pakeitimais, padarytais 2024 m. liepos 29 d. Komisijos įgyvendinimo reglamentu (ES) 2024/2108.
 
-22. 2014 m. lapkričio 26 d. Komisijos reglamentas (ES) Nr. 1321/2014 dėl orlaivių nepertraukiamojo tinkamumo skraidyti ir aviacijos produktų, dalių bei prietaisų tinkamumo naudoti ir šias užduotis atliekančių organizacijų bei darbuotojų patvirtinimo su paskutiniais pakeitimais, padarytais 2022 m. kovo 10 d. Komisijos įgyvendinimo reglamentu (ES) 2022/410.
+22. 2017 m. kovo 1 d. Komisijos įgyvendinimo reglamentas (ES) 2017/373, kuriuo nustatomi oro eismo valdymo ir oro navigacijos paslaugų teikėjų, kitų oro eismo valdymo tinklo funkcijų vykdytojų ir tų subjektų priežiūros bendrieji reikalavimai, panaikinamas Reglamentas (EB) Nr. 482/2008, įgyvendinimo reglamentai (ES) Nr. 1034/2011, (ES) Nr. 1035/2011 ir (ES) 2016/1377 ir iš dalies keičiamas Reglamentas (ES) Nr. 677/2011, su paskutiniais pakeitimais, padarytais 2025 m. vasario 17 d. Komisijos įgyvendinimo reglamentu (ES) 2025/343.
 
-23. 2015 m. vasario 20 d. Komisijos reglamentas (ES) 2015/340, kuriuo pagal Europos Parlamento ir Tarybos reglamentą (EB) Nr. 216/2008 nustatomi su skrydžių vadovų licencijomis ir pažymėjimais susiję techniniai reikalavimai ir administracinės procedūros, iš dalies keičiamas Komisijos įgyvendinimo reglamentas (ES) Nr. 923/2012 ir panaikinamas Komisijos reglamentas (ES) Nr. 805/2011.
+23. 2018 m. kovo 13 d. Komisijos reglamentas (ES) 2018/395, kuriuo pagal Europos Parlamento ir Tarybos reglamentą (EB) Nr. 216/2008 nustatomos išsamios skrydžių oro balionais vykdymo taisyklės, su paskutiniais pakeitimais, padarytais 2020 m. kovo 4 d. Komisijos įgyvendinimo reglamentu (ES) 2020/357.
 
-24. 2015 m. lapkričio 5 d. Komisijos įgyvendinimo reglamentas (ES) 2015/1998, kuriuo nustatomos išsamios bendrųjų pagrindinių aviacijos saugumo standartų įgyvendinimo priemonės, su paskutiniais pakeitimais, padarytais 2022 m. liepos 7 d. Komisijos įgyvendinimo reglamentu (ES) 2022/1174.
+24. 2018 m. liepos 4 d. Europos Parlamento ir Tarybos reglamentas (ES) 2018/1139 dėl bendrųjų civilinės aviacijos taisyklių, ir kuriuo įsteigiama Europos Sąjungos aviacijos saugos agentūra, iš dalies keičiami Europos Parlamento ir Tarybos reglamentai (EB) Nr. 2111/2005, (EB) Nr. 1008/2008, (ES) Nr. 996/2010, (ES) Nr. 376/2014 ir direktyvos 2014/30/ES ir 2014/53/ES bei panaikinami Europos Parlamento ir Tarybos reglamentai (EB) Nr. 552/2004 ir (EB) Nr. 216/2008 bei Tarybos reglamentas (EEB) Nr. 3922/91, su paskutiniais pakeitimais, padarytais 2024 m. spalio 23 d. Europos Parlamento ir Tarybos reglamentu (ES) 2024/2803.
 
-25. 2017 m. kovo 1 d. Komisijos įgyvendinimo reglamentas (ES) 2017/373, kuriuo nustatomi oro eismo valdymo ir oro navigacijos paslaugų teikėjų, kitų oro eismo valdymo tinklo funkcijų vykdytojų ir tų subjektų priežiūros bendrieji reikalavimai, panaikinamas Reglamentas (EB) Nr. 482/2008, įgyvendinimo reglamentai (ES) Nr. 1034/2011, (ES) Nr. 1035/2011 ir (ES) 2016/1377 ir iš dalies keičiamas Reglamentas (ES) Nr. 677/2011, su paskutiniais pakeitimais, padarytais 2021 m. rugpjūčio 11 d. Komisijos įgyvendinimo reglamentu (ES) 2021/1338.
+25. 2018 m. gruodžio 14 d. Komisijos įgyvendinimo reglamentas (ES) 2018/1976, kuriuo pagal Europos Parlamento ir Tarybos reglamentą (ES) 2018/1139 nustatomos išsamios skrydžių vykdymo sklandytuvais ir sklandytuvų skrydžio įgulos licencijavimo taisyklės, su paskutiniais pakeitimais, padarytais 2020 m. kovo 4 d. Komisijos įgyvendinimo reglamentu (ES) 2020/358.
 
-26. 2018 m. kovo 13 d. Komisijos reglamentas (ES) 2018/395, kuriuo pagal Europos Parlamento ir Tarybos reglamentą (EB) Nr. 216/2008 nustatomos išsamios skrydžių oro balionais vykdymo taisyklės, su paskutiniais pakeitimais, padarytais 2020 m. kovo 4 d. Komisijos įgyvendinimo reglamentu (ES) 2020/357.
+26. 2019 m. vasario 11 d. Komisijos įgyvendinimo reglamentas (ES) 2019/317, kuriuo nustatoma Bendro Europos dangaus veiklos rezultatų ir mokesčių sistema ir panaikinami įgyvendinimo reglamentai (ES) Nr. 390/2013 ir (ES) Nr. 391/2013, su paskutiniais pakeitimais, padarytais 2024 m. gruodžio 16 d. Komisijos įgyvendinimo reglamentu (ES) 2024/3128.
 
-27. 2018 m. liepos 4 d. Europos Parlamento ir Tarybos reglamentas (ES) 2018/1139 dėl bendrųjų civilinės aviacijos taisyklių, ir kuriuo įsteigiama Europos Sąjungos aviacijos saugos agentūra, iš dalies keičiami Europos Parlamento ir Tarybos reglamentai (EB) Nr. 2111/2005, (EB) Nr. 1008/2008, (ES) Nr. 996/2010, (ES) Nr. 376/2014 ir direktyvos 2014/30/ES ir 2014/53/ES bei panaikinami Europos Parlamento ir Tarybos reglamentai (EB) Nr. 552/2004 ir (EB) Nr. 216/2008 bei Tarybos reglamentas (EEB) Nr. 3922/91, su paskutiniais pakeitimais, padarytais 2021 m. balandžio 7 d. Komisijos deleguotuoju reglamentu (ES) 2021/1087.
+27. 2019 m. kovo 12 d. Komisijos deleguotasis reglamentas (ES) 2019/945 dėl bepiločių orlaivių sistemų ir trečiųjų valstybių bepiločių orlaivių sistemų naudotojų su paskutiniais pakeitimais, padarytais 2020 m. balandžio 27 d. Komisijos deleguotuoju reglamentu (ES) 2020/1058.
 
-28. 2018 m. gruodžio 14 d. Komisijos įgyvendinimo reglamentas (ES) 2018/1976, kuriuo pagal Europos Parlamento ir Tarybos reglamentą (ES) 2018/1139 nustatomos išsamios skrydžių vykdymo sklandytuvais ir sklandytuvų skrydžio įgulos licencijavimo taisyklės, su paskutiniais pakeitimais, padarytais 2020 m. kovo 4 d. Komisijos įgyvendinimo reglamentu (ES) 2020/358.
+28. 2019 m. gegužės 24 d. Komisijos įgyvendinimo reglamentas (ES) 2019/947 dėl bepiločių orlaivių naudojimo taisyklių ir tvarkos su paskutiniais pakeitimais, padarytais 2022 m. kovo 14 d. Komisijos įgyvendinimo reglamentu (ES) 2022/425.
 
-29. 2019 m. vasario 11 d. Komisijos įgyvendinimo reglamentas (ES) 2019/317, kuriuo nustatoma Bendro Europos dangaus veiklos rezultatų ir mokesčių sistema ir panaikinami įgyvendinimo reglamentai (ES) Nr. 390/2013 ir (ES) Nr. 391/2013.
+29. 2021 m. balandžio 22 d. Komisijos įgyvendinimo reglamentas (ES) 2021/664 dėl sistemos „U-space“ reglamentavimo sistemos.
 
-30. 2019 m. kovo 12 d. Komisijos deleguotasis reglamentas (ES) 2019/945 dėl bepiločių orlaivių sistemų ir trečiųjų valstybių bepiločių orlaivių sistemų naudotojų su paskutiniais pakeitimais, padarytais 2020 m. balandžio 27 d. Komisijos deleguotuoju reglamentu (ES) 2020/1058.
+30. 2024 m. balandžio 10 d. Komisijos įgyvendinimo reglamentas (ES) 2024/1109, kuriuo nustatomos Europos Parlamento ir Tarybos reglamento (ES) 2018/1139 taikymo taisyklės dėl kompetentingų institucijų reikalavimų ir administracinių procedūrų, susijusių su sertifikuotų bepiločių orlaivių sistemų nepertraukiamojo tinkamumo skraidyti patvirtinimu, priežiūra ir vykdymo užtikrinimu, ir iš dalies keičiamas Įgyvendinimo reglamentas (ES) 2023/203.
 
-31. 2019 m. gegužės 24 d. Komisijos įgyvendinimo reglamentas (ES) 2019/947 dėl bepiločių orlaivių naudojimo taisyklių ir tvarkos su paskutiniais pakeitimais, padarytais 2022 m. kovo 14 d. Komisijos įgyvendinimo reglamentu (ES) 2022/425.
+31. 2024 m. spalio 23 d. Europos Parlamento ir Tarybos reglamentas (ES) 2024/2803 dėl Bendro Europos dangaus iniciatyvos įgyvendinimo.
 
-32. 2021 m. balandžio 22 d. Komisijos įgyvendinimo reglamentas (ES) 2021/664 dėl sistemos „U-space“ reglamentavimo sistemos.
-
-__________________
+–––––––––––––––––––
 
 Priedo pakeitimai:
 [Nr. XIV-439](../../pakeitimai/2021/XIV-439.md), 2021-06-22, paskelbta TAR 2021-06-29, i. k. 2021-14596
 [Nr. XIV-1911](../../pakeitimai/2023/XIV-1911.md), 2023-04-27, paskelbta TAR 2023-05-05, i. k. 2023-08615
+[Nr. XV-567](../../pakeitimai/2025/XV-567.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20651
 
 Pakeitimai:
 
@@ -1690,3 +1712,8 @@ Lietuvos Respublikos aviacijos įstatymo Nr. VIII-2066 2 ir 18 straipsnių pakei
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-433](../../pakeitimai/2025/XV-433.md), 2025-09-23, paskelbta TAR 2025-10-01, i. k. 2025-16544
 Lietuvos Respublikos aviacijos įstatymo Nr. VIII-2066 2, 18 ir 35 straipsnių pakeitimo ir Įstatymo papildymo 18-1 straipsniu įstatymas
+
+35.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-567](../../pakeitimai/2025/XV-567.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20651
+Lietuvos Respublikos aviacijos įstatymo Nr. VIII-2066 2, 6, 16, 17, 19, 24, 27, 35, 41, 41-1, 50 straipsnių, III skyriaus dešimtojo skirsnio pavadinimo ir 3 priedo pakeitimo ir Įstatymo papildymo 19-2, 19-3, 31-2, 53-1, 53-2 straipsniais įstatymas
