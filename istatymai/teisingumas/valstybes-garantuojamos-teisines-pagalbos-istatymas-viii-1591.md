@@ -334,11 +334,15 @@ Straipsnio punkto pakeitimai:
 [Nr. XIII-1437](../../pakeitimai/2018/XIII-730.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11748
 
 10) iš esmės išnagrinėjus reikalavimą, nustatoma, kad antrinės teisinės pagalbos galimos išlaidos viršytų pareiškėjo turtinių reikalavimų (turtinių interesų) dydį;
+TAR pastaba. Pripažinti, kad Lietuvos Respublikos valstybės garantuojamos teisinės pagalbos įstatymo 11 straipsnio 10 dalis (2020 m. birželio 26 d., TAR, 2020-07-03, Nr. 15005; 2023 m. birželio 29 d. redakcijos, TAR, 2023-07-05, Nr. 14031) tiek, kiek joje nebuvo nustatyta, kad Valstybės garantuojamos teisinės pagalbos tarnyba turi teisę išimtiniais atvejais, atsižvelgdama į šio straipsnio 11 dalyje nurodytą pareiškėjo prašymą ir įvertinusi konkretaus pareiškėjo individualią situaciją, suteikti antrinę teisinę pagalbą, kai yra šio straipsnio 7 dalies 9 punkte nustatytas antrinės teisinės pagalbos neteikimo pagrindas, prieštaravo Lietuvos Respublikos Konstitucijos 30 straipsnio 1 daliai, konstituciniam teisinės valstybės principui.
+Straipsnio punkto pakeitimai:
+[Nr. KT62-N13/2025](../../pakeitimai/2025/KT62-N13_2025.md), 2025-11-26, paskelbta TAR 2025-11-26, i. k. 2025-19822
 
 11) pareiškėjui buvo suteikta antrinė teisinė pagalba kitoje byloje, tačiau jis iki nurodyto termino neapmokėjo nustatytų antrinės teisinės pagalbos išlaidų arba jų dalies;
-TAR pastaba. Pripažinti, kad Lietuvos Respublikos valstybės garantuojamos teisinės pagalbos įstatymo (2013 m. gegužės 9 d. redakcija; Žin., 2013, Nr. 54-2675) 11 straipsnio 7 dalies 11 punktas tiek, kiek pagal jame nustatytą teisinį reguliavimą antrinė teisinė pagalba neteikiama, jeigu pareiškėjui tokia pagalba buvo suteikta kitoje byloje, tačiau jis iki nurodyto termino neapmokėjo nustatytų tos pagalbos išlaidų arba jų dalies, tais atvejais, kai asmeniui tokia pagalba yra itin sunkiai prieinama dėl finansinių priežasčių ir ją užtikrinti baudžiamojoje byloje būtina teisingumo interesais, prieštarauja Lietuvos Respublikos Konstitucijos 30 straipsnio 1 daliai, 31 straipsnio 2, 6 dalims, konstituciniam teisinės valstybės principui.
+TAR pastaba. Pripažinti, kad Lietuvos Respublikos valstybės garantuojamos teisinės pagalbos įstatymo 11 straipsnio 11 dalis (2020 m. birželio 26 d. redakcija; TAR, 2020-07-03, Nr. 15005) tiek, kiek joje nebuvo nustatyta, kad kai Valstybės garantuojamos teisinės pagalbos tarnyba, vadovaudamasi šio straipsnio 7 dalies 9 punktu, priima sprendimą atsisakyti teikti antrinę teisinę pagalbą, pareiškėjas turi teisę kreiptis į šią tarnybą su motyvuotu rašytiniu prašymu dėl savo individualios situacijos papildomo įvertinimo, prieštaravo Lietuvos Respublikos Konstitucijos 30 straipsnio 1 daliai, konstituciniam teisinės valstybės principui.
 Straipsnio punkto pakeitimai:
 [Nr. KT20-N11/2018](../../pakeitimai/2018/KT20-N11_2018.md), 2018-10-11, paskelbta TAR 2018-10-11, i. k. 2018-16105
+[Nr. KT62-N13/2025](../../pakeitimai/2025/KT62-N13_2025.md), 2025-11-26, paskelbta TAR 2025-11-26, i. k. 2025-19822
 
 12) nustatoma, kad pareiškėjas savarankiškai, be advokato pagalbos, gali įgyvendinti arba apginti savo teises ar įstatymų saugomus interesus;
 
@@ -1306,3 +1310,8 @@ Lietuvos Respublikos valstybės garantuojamos teisinės pagalbos įstatymo Nr. V
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-3110](../../pakeitimai/2024/XIV-2674.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20358
 Lietuvos Respublikos valstybės garantuojamos teisinės pagalbos įstatymo Nr. VIII-1591 12 ir 13 straipsnių pakeitimo įstatymas
+
+20.
+Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
+[Nr. KT62-N13/2025](../../pakeitimai/2025/KT62-N13_2025.md), 2025-11-26, paskelbta TAR 2025-11-26, i. k. 2025-19822
+Dėl Lietuvos Respublikos valstybės garantuojamos teisinės pagalbos įstatymo 11 straipsnio 10 dalies (2020 m. birželio 26 d., 2023 m. birželio 29 d. redakcijos), 11 dalies (2020 m. birželio 26 d. redakcija) atitikties Lietuvos Respublikos Konstitucijai
