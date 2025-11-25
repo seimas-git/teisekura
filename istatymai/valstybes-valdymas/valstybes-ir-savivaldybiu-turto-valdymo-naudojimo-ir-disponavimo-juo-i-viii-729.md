@@ -1,10 +1,5 @@
 Įstatymas paskelbtas: Žin. 1998, Nr. 54-1492, i. k. 0981010ISTAVIII-729
 
-TAR pastaba. Koncesijos sutartims, sudarytoms vadovaujantis iki 2024-10-17  įstatymo Nr. XIV-3044 įsigaliojimo dienos (2024-12-01) galiojusiomis Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatymo 14 straipsnio nuostatomis, įgyvendinti perduoto valstybės ir savivaldybių turto panaudos sutartys galioja ir joms taikomos iki 2024-10-17 įstatymo Nr. XIV-3044 įsigaliojimo dienos (2024-12-01) galiojusios Valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatymo 14 straipsnio nuostatos.
-Lietuvos Respublikos Seimas, Įstatymas
-[Nr. XIV-3044](../../pakeitimai/2024/XIV-3044.md), 2024-10-17, paskelbta TAR 2024-10-24, i. k. 2024-18469
-Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatymo Nr. VIII-729 2, 14, 20 ir 22 straipsnių pakeitimo įstatymas
-
 Nauja įstatymo redakcija nuo 2014-10-01:
 [Nr. XII-802](../../pakeitimai/2014/XII-802.md), 2014-03-25, paskelbta TAR 2014-04-03, i. k. 2014-04025
 
@@ -1255,3 +1250,8 @@ Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir dis
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-3044](../../pakeitimai/2024/XIV-3044.md), 2024-10-17, paskelbta TAR 2024-10-24, i. k. 2024-18469
 Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatymo Nr. VIII-729 2, 14, 20 ir 22 straipsnių pakeitimo įstatymas
+
+26.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-528](../../pakeitimai/2025/XV-528.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19760
+Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatymo Nr. VIII-729 5, 6, 10, 12, 14, 15, 16, 19, 20, 21, 24 straipsnių pakeitimo ir 18 straipsnio pripažinimo netekusiu galios įstatymo Nr. XIII-2398 13 straipsnio pakeitimo įstatymas
