@@ -1287,7 +1287,9 @@ Straipsnio punkto pakeitimai:
 
 10) valstybės ir savivaldybių institucijos (įstaigos) – už ieškinius dėl lėšų išieškojimo;
 
-11) Lietuvos bankas, akcinė bendrovė Turto bankas, valstybės įmonė Valstybės turto fondas;
+11) Lietuvos bankas, centralizuotai valdomo valstybės turto valdytojas;
+Straipsnio punkto pakeitimai:
+[Nr. XV-530](../pakeitimai/2025/XV-353.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19762
 
 12) sutuoktiniai – už prašymus nutraukti santuoką bendru sutikimu (Civilinio kodekso 3.51 straipsnis) ir vieno sutuoktinio prašymu (Civilinio kodekso 3.55 straipsnis);
 
@@ -11944,3 +11946,13 @@ Lietuvos Respublikos civilinio proceso kodekso 646, 650, 651 straipsnių pakeiti
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-361](../pakeitimai/2025/XIV-2806.md), 2025-06-26, paskelbta TAR 2025-06-30, i. k. 2025-12022
 Lietuvos Respublikos civilinio proceso kodekso 649, 702, 704 ir 746 straipsnių pakeitimo įstatymas
+
+67.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-353](../pakeitimai/2025/XV-353.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11773
+Lietuvos Respublikos civilinio proceso kodekso 739 straipsnio pakeitimo įstatymas
+
+68.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-530](../pakeitimai/2025/XV-353.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19762
+Lietuvos Respublikos civilinio proceso kodekso 83 straipsnio pakeitimo įstatymas
