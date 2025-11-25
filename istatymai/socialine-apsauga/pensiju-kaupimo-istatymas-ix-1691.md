@@ -198,7 +198,9 @@ Straipsnio dalies pakeitimai:
 
 7. Dalyvio perėjimas iš vienos pensijų kaupimo bendrovės valdomo pensijų fondo į kitos bendrovės valdomą pensijų fondą turi vykti laikantis sąlygų, nustatytų priežiūros institucijos patvirtintose standartinėse pensijų fondų taisyklėse. Dalyvis turi teisę kartą per kalendorinius metus pereiti į kitos pensijų kaupimo bendrovės valdomą pensijų fondą, padengdamas tik pensijų kaupimo bendrovės, iš kurios valdomo pensijų fondo pereinama, su asmens perėjimu į kitos pensijų kaupimo bendrovės valdomą pensijų fondą susijusias išlaidas, nurodytas šio įstatymo 22 straipsnio 5 dalyje, jeigu pensijų kaupimo bendrovė yra priėmusi sprendimą taikyti tokio pobūdžio atskaitymus, atsižvelgdama į priežiūros institucijos patvirtintose standartinėse pensijų fondų taisyklėse nustatytus leidžiamus išlaidų dydžius.
 
-8. Jeigu pensijų kaupimo bendrovė ketina perduoti pensijų fondo valdymą kitai pensijų kaupimo bendrovei, pensijų fondas panaikinamas dėl pensijų kaupimo bendrovės bankroto ar likvidavimo arba pensijų fondai jungiami, perduodamo arba panaikinamo pensijų fondo arba jungime dalyvaujančių pensijų fondų dalyviai per pensijų kaupimo bendrovės nustatytą terminą, kuris negali būti trumpesnis kaip 3 mėnesiai nuo informacijos apie atitinkamą sprendimą išsiuntimo dalyviams dienos, turi teisę pereiti į kitą jų pasirinktą pensijų fondą nedarant jokių atskaitymų. Jeigu per šioje dalyje nurodytą laikotarpį dalyviai neperėjo į kitą pensijų kaupimo bendrovę, Priežiūros institucijos nustatyta tvarka tokie dalyviai ir jiems priklausančios lėšos perkeliami į kitos pensijų kaupimo bendrovės valdomą jų amžių atitinkantį tikslinės grupės pensijų fondą nedarant jokių atskaitymų. Šioje dalyje nurodytą informaciją apie atitinkamą sprendimą pensijų kaupimo bendrovė privalo skelbti ir savo interneto svetainėje.
+8. Jeigu pensijų kaupimo bendrovė ketina perduoti pensijų fondo valdymą kitai pensijų kaupimo bendrovei, pensijų fondas panaikinamas dėl pensijų kaupimo bendrovės bankroto ar likvidavimo arba pensijų fondai jungiami, perduodamo arba panaikinamo pensijų fondo arba jungime dalyvaujančių pensijų fondų dalyviai per pensijų kaupimo bendrovės nustatytą terminą, kuris negali būti trumpesnis kaip 3 mėnesiai nuo informacijos apie atitinkamą sprendimą išsiuntimo dalyviams dienos, turi teisę pereiti į kitą jų pasirinktą pensijų fondą nedarant jokių atskaitymų. Jeigu per šioje dalyje nurodytą laikotarpį dalyviai nepereina į kitą pensijų kaupimo bendrovę, priežiūros institucijos nustatyta tvarka tokie dalyviai ir jiems priklausantis pensijų turtas perkeliami į kitos pensijų kaupimo bendrovės valdomą jų amžių atitinkantį tikslinės grupės pensijų fondą nedarant jokių atskaitymų. Šioje dalyje nurodytą informaciją apie atitinkamą sprendimą pensijų kaupimo bendrovė privalo skelbti ir savo interneto svetainėje.
+Straipsnio dalies pakeitimai:
+[Nr. XV-522](../../pakeitimai/2025/XV-487.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19757
 
 9. VSDF valdyba, suderinusi informacijos pateikimo tvarką su pensijų kaupimo bendrovėmis, informuoja kiekvieną pensijų kaupimo bendrovę apie visų pensijų kaupimo bendrovių valdomų pensijų fondų piniginių lėšų sąskaitų bankuose rekvizitus. Pensijų kaupimo bendrovė pateikia VSDF valdybai informaciją apie jos valdomų pensijų fondų sąskaitų bankuose rekvizitus (banko pavadinimas, filialo pavadinimas, banko kodas, sąskaitos numeris) ne vėliau kaip per vieną darbo dieną nuo sąskaitos atidarymo banke ar sąskaitos rekvizitų pakeitimo.
 
@@ -256,7 +258,9 @@ PENSIJŲ FONDŲ STEIGIMAS IR VALDYMAS
 
 2. Kiekviena pensijų kaupimo bendrovė turi įsteigti ir valdyti visoms tikslinėms pensijų fondų dalyvių grupėms skirtus tikslinės grupės pensijų fondus ir vieną turto išsaugojimo pensijų fondą. Pensijų kaupimo bendrovė turi įsteigti ir valdyti tiek tikslinės grupės pensijų fondų, kad kiekvienas dalyvis nuo 22 metų iki senatvės pensijos amžiaus būtų priskiriamas atitinkamai tikslinei pensijų fondų dalyvių grupei skirtam tikslinės grupės pensijų fondui. Kiekvienai tikslinei pensijų fondų dalyvių grupei priskiriamų dalyvių gimimo metų ribos prasideda atitinkamų metų sausio 1 dieną ir baigiasi septintųjų metų gruodžio 31 dieną. Tikslinės pensijų fondų dalyvių grupės narių gimimo metų ribos yra vienodos ir privalomos visoms pensijų kaupimo bendrovėms.
 
-3. Pensijų kaupime dalyvaujančių jaunesnių negu 22 metų asmenų tikslinės grupės pensijų fondu laikomas jauniausiai tikslinei pensijų fondų dalyvių grupei skirtas tikslinės grupės pensijų fondas. Pensijų kaupimo bendrovei įsteigus tokių dalyvių amžių atitinkantį tikslinės grupės pensijų fondą, dalyviai kartu su jiems priklausančiomis lėšomis perkeliami į jų amžių atitinkantį tikslinės grupės pensijų fondą penktą darbo dieną nuo atitinkamo tikslinės grupės pensijų fondo įsteigimo dienos nedarant jokių atskaitymų iš pensijų turto. Pensijų kaupimo bendrovė ne vėliau kaip per 5 darbo dienas nuo dalyvio perkėlimo į jo amžių atitinkantį tikslinės grupės pensijų fondą privalo apie tai pranešti dalyviui priežiūros institucijos patvirtintose standartinėse pensijų fondų taisyklėse nustatytu būdu.
+3. Pensijų kaupime dalyvaujančių jaunesnių negu 22 metų asmenų tikslinės grupės pensijų fondu laikomas jauniausiai tikslinei pensijų fondų dalyvių grupei skirtas tikslinės grupės pensijų fondas. Pensijų kaupimo bendrovei įsteigus tokių dalyvių amžių atitinkantį tikslinės grupės pensijų fondą, dalyviai kartu su jiems priklausančiu pensijų turtu perkeliami į jų amžių atitinkantį tikslinės grupės pensijų fondą ne vėliau kaip penktą darbo dieną nuo atitinkamo tikslinės grupės pensijų fondo veiklos pradžios dienos nedarant jokių atskaitymų iš pensijų turto. Pensijų kaupimo bendrovė ne vėliau kaip per 5 darbo dienas nuo dalyvio perkėlimo į jo amžių atitinkantį tikslinės grupės pensijų fondą dienos privalo apie tai pranešti dalyviui priežiūros institucijos patvirtintose standartinėse pensijų fondų taisyklėse nustatytu būdu.
+Straipsnio dalies pakeitimai:
+[Nr. XV-522](../../pakeitimai/2025/XV-487.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19757
 
 Straipsnio pakeitimai:
 [Nr. XIV-105](../../pakeitimai/2020/XIV-105.md), 2020-12-22, paskelbta TAR 2020-12-28, i. k. 2020-28790
@@ -269,7 +273,9 @@ Straipsnio pakeitimai:
 
 3. Pensijų fondas laikomas įsteigtu nuo šio straipsnio 2 dalyje nurodyto priežiūros institucijos sprendimo pritarti pensijų fondo steigimui priėmimo dienos.
 
-4. Tikslinės grupės pensijų fondas veikia tol, kol visi jo dalyviai sukanka senatvės pensijos amžių ir kartu su jiems priklausančiu pensijų turtu perkeliami į turto išsaugojimo pensijų fondą. Turto išsaugojimo pensijų fondo veiklos trukmė yra neribota.
+4. Tikslinės grupės pensijų fondas veikia tol, kol visi dalyviai, kuriems yra skirtas šis tikslinės grupės pensijų fondas, sukanka senatvės pensijos amžių ir visi tikslinės grupės pensijų fondo dalyviai kartu su jiems priklausančiu pensijų turtu perkeliami į turto išsaugojimo pensijų fondą. Turto išsaugojimo pensijų fondo veiklos trukmė yra neribota.
+Straipsnio dalies pakeitimai:
+[Nr. XV-522](../../pakeitimai/2025/XV-487.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19757
 
 5. Įsteigto naujo tikslinės grupės pensijų fondo finansinių priemonių portfeliui 24 mėnesius nuo pirmosios pensijų įmokos į pensijų fondą gavimo dienos netaikomi šio įstatymo ir priežiūros institucijos nustatyti turto diversifikavimo reikalavimai, išskyrus atvejus, kai įsteigto naujo tikslinės grupės pensijų fondo turtas viršija 100 000 eurų.
 
@@ -283,25 +289,34 @@ Straipsnio pakeitimai:
 
 1. Turto išsaugojimo pensijų fondo investavimo strategija grindžiama investavimu į mažiausios rizikos turto klasių finansines priemones ir kitą turtą, kuris galėtų apsaugoti sukauptą pensijų turtą nuo infliacijos rizikos. Turto išsaugojimo pensijų fondo investavimo strategija patvirtinama fondo steigimo metu atsižvelgiant į priežiūros institucijos nustatytus reikalavimus.
 
-2. Turto išsaugojimo pensijų fondo investicijų portfelis sudaromas ir valdomas siekiant apsaugoti sukauptą pensijų turtą nuo infliacijos rizikos, kartu kiek įmanoma labiau ribojant dalyviui tenkančią investavimo riziką. Į turto išsaugojimo pensijų fondą kartu su jiems priklausančiu pensijų turtu perkeliami senatvės pensijos amžių sukakę tikslinės grupės pensijų fondo dalyviai, kurie per vieną mėnesį nuo senatvės pensijos amžiaus sukakties dienos nesudaro pensijų išmokos sutarties, taip pat mirusių dalyvių pensijų turtas, kol jis nėra paveldėtas. Dalyvių ir jiems priklausančio pensijų turto perkėlimas atliekamas penktą darbo dieną nuo šioje dalyje numatyto vieno mėnesio termino pabaigos. Mirusių dalyvių pensijų turto, kol jis nėra paveldėtas, perkėlimas atliekamas penktą darbo dieną po informacijos apie dalyvių mirtį gavimo pensijų kaupimo bendrovėje dienos. Pensijų kaupimo bendrovė ne vėliau kaip per 5 darbo dienas nuo dalyvio perkėlimo į turto išsaugojimo pensijų fondą privalo apie tai pranešti dalyviui priežiūros institucijos patvirtintose standartinėse pensijų fondų taisyklėse nustatytu būdu.
-
-18 straipsnis. Tikslinės grupės pensijų fondų likvidavimas ir dalyvių perkėlimas
-
-1. Tikslinės grupės pensijų fondas, kurio tikslinės pensijų fondų dalyvių grupės visi nariai yra sukakę senatvės pensijos amžių ir kartu su jiems priklausančiu pensijų turtu yra perkelti į turto išsaugojimo pensijų fondą, likviduojamas.
-
-2. Šio straipsnio 1 dalyje nurodyto likviduojamo tikslinės grupės pensijų fondo dalyviai kartu su jiems priklausančiomis lėšomis šio įstatymo 17 straipsnio 2 dalyje nustatyta tvarka perkeliami į tos pačios pensijų kaupimo bendrovės valdomą turto išsaugojimo pensijų fondą nedarant jokių atskaitymų iš pensijų turto. Į turto išsaugojimo pensijų fondą perkelti dalyviai turi teisę pereiti į tos pačios arba kitos pensijų kaupimo bendrovės valdomą kitą pensijų fondą – tokiais atvejais šio įstatymo 9 ir 10 straipsnių nuostatos taikomos mutatis mutandis.
+2. Turto išsaugojimo pensijų fondo investicijų portfelis sudaromas ir valdomas siekiant apsaugoti sukauptą pensijų turtą nuo infliacijos rizikos, kartu kiek įmanoma labiau ribojant dalyviui tenkančią investavimo riziką.
 Straipsnio dalies pakeitimai:
-[Nr. XIII-2851](../../pakeitimai/2020/XIII-2851.md), 2020-04-21, paskelbta TAR 2020-04-29, i. k. 2020-08965
+[Nr. XV-522](../../pakeitimai/2025/XV-487.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19757
 
-3. Kai pensijų kaupimas baigiasi dėl dalyvio mirties, mirusio dalyvio pensijų turtas perkeliamas į turto išsaugojimo pensijų fondą nedarant jokių atskaitymų iš pensijų turto.
+18 straipsnis. Tikslinės grupės pensijų fondų likvidavimas ir dalyvių perkėlimas į turto išsaugojimo pensijų fondą
 
-4. Jeigu iki planuojamo tikslinės grupės pensijų fondo likvidavimo yra likę mažiau kaip vieni metai arba jeigu pensijų fondo turtas yra mažesnis negu 4 000 000 eurų, šios tikslinės grupės pensijų fondui šio įstatymo ir priežiūros institucijos nustatyti turto diversifikavimo reikalavimai netaikomi.
-Papildyta straipsnio dalimi:
-[Nr. XIII-2851](../../pakeitimai/2020/XIII-2851.md), 2020-04-21, paskelbta TAR 2020-04-29, i. k. 2020-08965
+1. Tikslinės grupės pensijų fondas, kurio dalyviai su jiems priklausančiu pensijų turtu yra perkelti į turto išsaugojimo pensijų fondą, likviduojamas.
 
-5. Priežiūros institucija nustato tikslinės grupės pensijų fondų likvidavimo tvarką.
-Straipsnio dalies numeracijos pakeitimas:
-[Nr. XIII-2851](../../pakeitimai/2020/XIII-2851.md), 2020-04-21, paskelbta TAR 2020-04-29, i. k. 2020-08965
+2. Į turto išsaugojimo pensijų fondą kartu su jiems priklausančiu pensijų turtu perkeliami:
+
+1) senatvės pensijos amžių sukakę tikslinės grupės pensijų fondo dalyviai, kurie per vieną mėnesį nuo senatvės pensijos amžiaus sukakties dienos nesudaro pensijų išmokos sutarties. Dalyvių ir jiems priklausančio pensijų turto perkėlimas atliekamas penktą darbo dieną nuo šiame punkte nustatyto vieno mėnesio termino pabaigos, išskyrus, kai tikslinės grupės pensijų fondas yra likviduojamas;
+
+2) dalyviai, kaupiantys pensijų įmokas tikslinės grupės pensijų fonde, kuris yra likviduojamas. Dalyvių perkėlimas atliekamas ne vėliau kaip per 2 mėnesius nuo dienos, kai visi dalyviai, kuriems yra skirtas šis tikslinės grupės pensijų fondas, sukanka senatvės pensijos amžių;
+
+3) mirusių dalyvių pensijų turtas, kol jis nėra paveldėtas. Mirusių dalyvių pensijų turto, kol jis nėra paveldėtas, perkėlimas atliekamas penktą darbo dieną po informacijos apie dalyvio mirtį gavimo pensijų kaupimo bendrovėje dienos.
+
+3. Tikslinės grupės pensijų fondo dalyviai kartu su jiems priklausančiu pensijų turtu į tos pačios pensijų kaupimo bendrovės valdomą turto išsaugojimo pensijų fondą perkeliami nedarant jokių atskaitymų iš pensijų turto. Į turto išsaugojimo pensijų fondą perkelti dalyviai turi teisę pereiti į tos pačios arba kitos pensijų kaupimo bendrovės valdomą kitą pensijų fondą – tokiais atvejais šio įstatymo 9 ir 10 straipsnių nuostatos taikomos mutatis mutandis.
+
+4. Pensijų kaupimo bendrovė ne vėliau kaip per 5 darbo dienas nuo dalyvio perkėlimo į turto išsaugojimo pensijų fondą dienos privalo apie tai pranešti dalyviui priežiūros institucijos patvirtintose standartinėse pensijų fondų taisyklėse nustatytu būdu.
+
+5. Kai pensijų kaupimas baigiasi dėl dalyvio mirties, mirusio dalyvio pensijų turtas perkeliamas į turto išsaugojimo pensijų fondą nedarant jokių atskaitymų iš pensijų turto.
+
+6. Jeigu iki planuojamo tikslinės grupės pensijų fondo likvidavimo yra likę mažiau kaip vieni metai arba jeigu pensijų fondo turtas yra mažesnis negu 4 000 000 eurų, šios tikslinės grupės pensijų fondui šio įstatymo ir priežiūros institucijos nustatyti turto diversifikavimo reikalavimai netaikomi.
+
+7. Priežiūros institucija nustato tikslinės grupės pensijų fondų likvidavimo tvarką.
+
+Straipsnio pakeitimai:
+[Nr. XV-522](../../pakeitimai/2025/XV-487.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19757
 
 19 straipsnis. Investavimo principai
 
@@ -1231,3 +1246,13 @@ Dėl Lietuvos Respublikos pensijų kaupimo įstatymo (2018 m. birželio 28 d. re
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-348](../../pakeitimai/2025/XV-348.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11763
 Lietuvos Respublikos pensijų kaupimo įstatymo Nr. IX-1691 1, 3, 4, 5, 6, 7, 8, 10, 12, 13, 15, 22, 24, 28, 29, 30, 33, 35-1, 35-2, 35-7, 35-8, 35-9, 35-10, 36, 37, 40 straipsnių, V skyriaus pavadinimo pakeitimo, Įstatymo papildymo 29-1 straipsniu ir 6 straipsnio bei Įstatymo priedo pripažinimo netekusiais galios įstatymas
+
+14.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-487](../../pakeitimai/2025/XV-487.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17645
+Lietuvos Respublikos pensijų kaupimo įstatymo Nr. IX-1691 20 ir 21 straipsnių pakeitimo ir Įstatymo papildymo 26-1 straipsniu įstatymas
+
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-522](../../pakeitimai/2025/XV-487.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19757
+Lietuvos Respublikos pensijų kaupimo įstatymo Nr. IX-1691 10, 14, 15, 17 ir 18 straipsnių pakeitimo įstatymas
