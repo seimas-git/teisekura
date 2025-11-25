@@ -1,5 +1,10 @@
 Įstatymas paskelbtas: Žin. 1996, Nr. 55-1287; Žin. 1996, Nr.99-0, i. k. 0961010ISTA00I-1343
 
+TAR pastaba. Asmens sveikatos priežiūros paslaugos, pradėtos teikti iki 2026 m. balandžio 30 d., nuo 2026 m. gegužės 1 d. baigiamos teikti pagal iki 2026 m. balandžio 30 d. galiojusio teisinio reguliavimo, išdėstyto Lietuvos Respublikos sveikatos draudimo įstatymo 10 straipsnio 5 dalyje, nuostatas.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-584](../../pakeitimai/2025/XV-584.md), 2025-11-25, paskelbta TAR 2025-12-04, i. k. 2025-20655
+Lietuvos Respublikos sveikatos draudimo įstatymo Nr. I-1343 9, 10 ir 26 straipsnių pakeitimo įstatymas
+
 Nauja įstatymo redakcija nuo 2003-01-01:
 Nr. IX-1219, 2002-12-03, Žin., 2002, Nr. 123-5512 (2002-12-24)
 
@@ -424,11 +429,17 @@ Pakeistas skyriaus pavadinimas:
 
 4. Privalomojo sveikatos draudimo fondo biudžeto lėšomis kompensuojamas dantų protezavimas, kai asmenų kramtymo funkcija atitinka sveikatos apsaugos ministro nustatytus kriterijus, atliekamas šiems apdraustiesiems: vaikams, asmenims, kuriems sukako senatvės pensijos amžius, asmenims, kuriems nustatytas 55 procentų ar mažesnis dalyvumo lygis (iki 2023 m. gruodžio 31 d. nustatytas 55 procentų ar mažesnis darbingumo lygis), bei asmenims, kuriems buvo taikytas gydymas dėl burnos, veido ir žandikaulių onkologinės ligos.
 
+41. Vaistų, vienkartinių priemonių, odontologinių ir kitų medžiagų, sunaudotų teikiant Privalomojo sveikatos draudimo fondo biudžeto lėšomis apmokamas odontologinės priežiūros paslaugas, išskyrus atvejus, kai šios paslaugos teikiamos vaikams ir nedirbantiems asmenims, kurie mokosi pagal bendrojo ugdymo programas ar pagal formaliojo profesinio mokymo programą pirmajai kvalifikacijai įgyti, kol jiems sukanka 24 metai, ir socialinę pašalpą pagal Lietuvos Respublikos piniginės socialinės paramos nepasiturintiems gyventojams įstatymą gaunantiems asmenims, sąnaudos nekompensuojamos.
+Papildyta straipsnio dalimi:
+[Nr. XV-584](../../pakeitimai/2025/XV-584.md), 2025-11-25, paskelbta TAR 2025-12-04, i. k. 2025-20655
+
 5. Privalomojo sveikatos draudimo fondo biudžeto lėšomis apmokamos asmens sveikatos priežiūros paslaugos nurodomos Privalomojo sveikatos draudimo fondo biudžeto lėšomis apmokamų asmens sveikatos priežiūros paslaugų sąrašuose. Šiuos sąrašus tvirtina sveikatos apsaugos ministras.
 
 6. Privalomojo sveikatos draudimo fondo biudžeto lėšomis asmens sveikatos priežiūros įstaigoms apmokamos asmens sveikatos priežiūros paslaugos, atitinkančios Vyriausybės nustatytas Privalomojo sveikatos draudimo fondo biudžeto lėšomis apmokamų asmens sveikatos priežiūros paslaugų teikimo sąlygas.
 
-7. Šio straipsnio 2, 3 ir 4 dalyse nurodytos sveikatos priežiūros teikimo ir kompensavimo Privalomojo sveikatos draudimo fondo biudžeto lėšomis tvarką nustato sveikatos apsaugos ministras.
+7. Šio straipsnio 2, 3, 4 ir 41 dalyse nurodytos sveikatos priežiūros teikimo ir kompensavimo Privalomojo sveikatos draudimo fondo biudžeto lėšomis tvarką nustato sveikatos apsaugos ministras.
+Straipsnio dalies pakeitimai:
+[Nr. XV-584](../../pakeitimai/2025/XV-584.md), 2025-11-25, paskelbta TAR 2025-12-04, i. k. 2025-20655
 
 8. Neteko galios nuo 2025-07-01
 Straipsnio dalies naikinimas:
@@ -562,7 +573,9 @@ Papildyta straipsniu:
 
 3) asmenims, kuriems nustatytas 30–40 procentų dalyvumo lygis (iki 2023 m. gruodžio 31 d. nustatytas 30–40 procentų darbingumo lygis ar iki 2005 m. liepos 1 d. pripažintiems II grupės invalidais).
 
-5. Vaistų ir medicinos pagalbos priemonių, naudojamų hospitalizuotiems stacionarinėse asmens sveikatos priežiūros įstaigose apdraustiesiems gydyti, išlaidos apmokamos iš Privalomojo sveikatos draudimo fondo biudžeto, išskyrus atvejus, kai apdraustasis savo iniciatyva gydančiojo gydytojo rekomendavimu pasirenka brangesnius vaistus ar medicinos pagalbos priemones, negu Lietuvos Respublikoje yra taikomi pagal nustatytas gydymo metodikas. Šiuo atveju apdraustasis privalo sveikatos priežiūros įstaigai apmokėti gydytojo skiriamų ir apdraustojo pasirenkamų vaistų ar medicinos pagalbos priemonių kainų skirtumą (šis skirtumas gali būti apmokamas ir iš papildomojo (savanoriškojo) sveikatos draudimo ar kitų lėšų).
+5. Vaistų ir medicinos pagalbos priemonių, naudojamų hospitalizuotiems stacionarinėse asmens sveikatos priežiūros įstaigose apdraustiesiems gydyti, išlaidos apmokamos Privalomojo sveikatos draudimo fondo biudžeto lėšomis, išskyrus Lietuvos Respublikos sveikatos sistemos įstatymo 49 straipsnio 5 dalyje nurodytus atvejus.
+Straipsnio dalies pakeitimai:
+[Nr. XV-584](../../pakeitimai/2025/XV-584.md), 2025-11-25, paskelbta TAR 2025-12-04, i. k. 2025-20655
 
 6. Paciento priemokos už kompensuojamuosius vaistus, įrašytus į Ligų ir kompensuojamųjų vaistų joms gydyti sąrašą, ir medicinos pagalbos priemones bei specialiosios medicininės paskirties maisto produktus, įrašytus į Kompensuojamųjų medicinos pagalbos priemonių sąrašą, skiriamus senatvės pensijos amžių sukakusiems arba Lietuvos Respublikos asmens su negalia teisių apsaugos pagrindų įstatyme nurodytiems asmenims su negalia, kurių užpraeitą mėnesį gautų socialinio draudimo pensijų, išskyrus socialinio draudimo našlių pensiją (kartu su socialinio draudimo senatvės arba netekto dalyvumo (darbingumo (invalidumo) pensijų priemokomis), šalpos išmokų, valstybinių pensijų, kompensacinių išmokų profesionaliojo scenos meno įstaigų kūrybiniams darbuotojams, valstybinių signataro rentų, valstybinių signataro našlių ir našlaičių rentų, rentų buvusiems sportininkams, kompensacijų už ypatingas darbo sąlygas ir (ar) draudžiamųjų pajamų, kaip jos apibrėžtos Lietuvos Respublikos valstybinio socialinio draudimo įstatyme, suma sudaro mažiau kaip 100 procentų einamųjų metų minimalių vartojimo poreikių dydžio, apskaičiuoto Lietuvos Respublikos socialinės paramos išmokų atskaitos rodiklių ir bazinio bausmių ir nuobaudų dydžio nustatymo įstatymo nustatyta tvarka, arba 75 metų ir vyresniems asmenims, padengiamos Vyriausybės nustatyta tvarka.
 
@@ -978,7 +991,9 @@ Straipsnio pakeitimai:
 
 3) teikti asmens sveikatos priežiūros paslaugas, dėl kurių pageidaujama sudaryti sutartis ir kurios atitinka šių paslaugų teikimo kokybės reikalavimus. Atitikties kokybės reikalavimams vertinimo metodiką nustato sveikatos apsaugos ministras;
 
-4) užtikrinti Privalomojo sveikatos draudimo fondo biudžeto lėšomis kompensuojamų asmens sveikatos priežiūros paslaugų teikimą pacientams bazinėmis kainomis (išskyrus Sveikatos sistemos įstatymo numatytas išimtis).
+4) užtikrinti Privalomojo sveikatos draudimo fondo biudžeto lėšomis kompensuojamų asmens sveikatos priežiūros paslaugų teikimą pacientams bazinėmis kainomis.
+Straipsnio punkto pakeitimai:
+[Nr. XV-584](../../pakeitimai/2025/XV-584.md), 2025-11-25, paskelbta TAR 2025-12-04, i. k. 2025-20655
 
 5. Sutartys su asmens sveikatos priežiūros įstaigomis, su kuriomis Valstybinė ligonių kasa nėra sudariusi sutarčių dėl tam tikrų asmens sveikatos priežiūros paslaugų teikimo ir apmokėjimo Privalomojo sveikatos draudimo fondo biudžeto lėšomis, sudaromos tais atvejais, kai asmens sveikatos priežiūros įstaigos, su kuriomis Valstybinė ligonių kasa yra sudariusi sutartis dėl šių paslaugų, nepatenkina Sveikatos priežiūros įstaigų įstatymo 11 straipsnio 5 dalyje nurodytu pagrindu nustatyto šių paslaugų poreikio ir, atsižvelgiant į šį poreikį, neužtikrina Sveikatos sistemos įstatymo 12 straipsnio 5 ir 9 dalyse nurodytu pagrindu nustatyto sveikatos priežiūros masto. Sutartys sudaromos vadovaujantis šiais kriterijais:
 
@@ -2047,3 +2062,8 @@ Lietuvos Respublikos sveikatos draudimo įstatymo Nr. I-1343 6 straipsnio pakeit
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-653](../../pakeitimai/2025/XV-354.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22527
 Lietuvos Respublikos sveikatos draudimo įstatymo Nr. I-1343 16 straipsnio pakeitimo įstatymas
+
+61.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-584](../../pakeitimai/2025/XV-584.md), 2025-11-25, paskelbta TAR 2025-12-04, i. k. 2025-20655
+Lietuvos Respublikos sveikatos draudimo įstatymo Nr. I-1343 9, 10 ir 26 straipsnių pakeitimo įstatymas
