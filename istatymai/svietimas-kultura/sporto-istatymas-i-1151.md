@@ -726,7 +726,9 @@ Straipsnio dalies pakeitimai:
 
 1) juridinio asmens veikla sustabdyta ar apribota įstatymų nustatytais pagrindais;
 
-2) juridinis asmuo nėra įvykdęs įsipareigojimų, susijusių su mokesčių mokėjimu (išskyrus atvejus, kai mokesčių administratoriaus sprendimu mokestinės nepriemokos mokėjimas yra atidėtas ir (arba) išdėstytas per tam tikrą laikotarpį ir šio sprendimo pagrindu sudaryta nevyriausybinės organizacijos ar kito asmens ir mokesčių administratoriaus mokestinės paskolos sutartis);
+2) juridinis asmuo nėra įvykdęs įsipareigojimų, susijusių su mokestinių ir (ar) nemokestinių prievolių mokėjimu, išskyrus atvejus, kai mokesčių administratoriaus sprendimu mokestinės ir (ar) nemokestinės nepriemokos mokėjimas yra atidėtas ir (arba) išdėstytas per tam tikrą laikotarpį ir šio sprendimo pagrindu sudaryta juridinio asmens ir mokesčių administratoriaus mokestinės paskolos sutartis;
+Straipsnio punkto pakeitimai:
+[Nr. XV-609](../../pakeitimai/2025/XV-609.md), 2025-11-27, paskelbta TAR 2025-12-04, i. k. 2025-20662
 
 3) juridiniam asmeniui taikomas turto areštas ir išieškojimas galėtų būti nukreiptas į projektui ar programai įgyvendinti skirtas valstybės biudžeto lėšas, juridinis asmuo yra likviduojamas arba dėl juridinio asmens pradėtos bankroto procedūros ir išieškojimas galėtų būti nukreiptas į projektui ar programai įgyvendinti skirtas valstybės biudžeto lėšas;
 
