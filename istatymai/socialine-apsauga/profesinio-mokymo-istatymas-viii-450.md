@@ -203,7 +203,9 @@ Straipsnio dalies pakeitimai:
 
 3. Profesinio mokymo programų ar jų modulių rengimą ir tobulinimą turi teisę inicijuoti ir (arba) rengti profesinio mokymo teikėjas, Lietuvos Respublikos ar kitos valstybės narės pilietis, kitas fizinis asmuo, kuris naudojasi Europos Sąjungos teisės aktuose jam suteiktomis judėjimo valstybėse narėse teisėmis, Lietuvos Respublikos ar kitos valstybės narės juridinis asmuo (toliau – fizinis ir juridinis asmuo) arba kita juridinio asmens statuso neturinti organizacija ir jų padaliniai. Profesinio mokymo programų ar jų modulių rengimą ir atnaujinimą koordinuoja ir (arba) vykdo kvalifikacijų tvarkymo institucija, derindama su sektoriniu profesiniu komitetu.
 
-4. Profesinio mokymo programa yra skirta kvalifikacijai, įregistruotai Studijų, mokymo programų ir kvalifikacijų registre, įgyti.
+4. Profesinio mokymo programa yra skirta kvalifikacijai, įregistruotai Studijų, mokymo programų ir kvalifikacijų registro informacinėje sistemoje, įgyti.
+Straipsnio dalies pakeitimai:
+[Nr. XV-607](../../pakeitimai/2025/XV-607.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20819
 
 5. Profesinio mokymo programos vienų metų įprastinė apimtis yra 60 mokymosi kreditų, bet ne mažiau kaip 30 mokymosi kreditų.
 
@@ -219,15 +221,21 @@ Straipsnio dalies pakeitimai:
 
 8. Formalusis profesinis mokymas gali būti vykdomas kartu su bendrojo ugdymo programomis arba papildomas kitomis programomis, skirtomis asmens socializacijai, savirealizacijai, įsitvirtinimui darbo rinkoje, profesinei reabilitacijai.
 
-9. Formaliojo profesinio mokymo programos, kvalifikacijos, profesiniai standartai registruojami Studijų, mokymo programų ir kvalifikacijų registre.
+9. Formaliojo profesinio mokymo programos ir jų moduliai, kvalifikacijos, profesiniai standartai registruojami Studijų, mokymo programų ir kvalifikacijų registro informacinėje sistemoje.
+Straipsnio dalies pakeitimai:
+[Nr. XV-607](../../pakeitimai/2025/XV-607.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20819
 
 10. Formaliojo profesinio mokymo programos turi atitikti profesinius standartus, jos turi būti suderintos su profesiniais standartais ne vėliau kaip per 12 mėnesių nuo profesinio standarto patvirtinimo ar pakeitimo dienos.
 
 11. Neformaliojo profesinio mokymo programa yra skirta kompetencijoms įgyti ar joms tobulinti.
 
-12. Neformaliojo profesinio mokymo programų ir jų modulių registravimo Studijų, mokymo programų ir kvalifikacijų registre reikalavimus nustato kvalifikacijų tvarkymo institucija, pasitarusi su sektoriniais profesiniais komitetais. Papildomus neformaliojo profesinio mokymo programų reikalavimus, kai mokymas vykdomas pagal Lietuvos Respublikos užimtumo įstatymą, nustato mokymą pagal šią programą užsakanti ar jį finansuojanti institucija.
+12. Neformaliojo profesinio mokymo programų ir jų modulių registravimo Studijų, mokymo programų ir kvalifikacijų registro informacinėje sistemoje reikalavimus nustato kvalifikacijų tvarkymo institucija, pasitarusi su sektoriniais profesiniais komitetais. Papildomus neformaliojo profesinio mokymo programų reikalavimus, kai mokymas vykdomas pagal Lietuvos Respublikos užimtumo įstatymą, nustato mokymą pagal šią programą užsakanti ar jį finansuojanti institucija.
+Straipsnio dalies pakeitimai:
+[Nr. XV-607](../../pakeitimai/2025/XV-607.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20819
 
-13. Neformaliojo profesinio mokymo programos registruojamos Studijų, mokymo programų ir kvalifikacijų registre.
+13. Neformaliojo profesinio mokymo programos ir jų moduliai registruojami Studijų, mokymo programų ir kvalifikacijų registro informacinėje sistemoje.
+Straipsnio dalies pakeitimai:
+[Nr. XV-607](../../pakeitimai/2025/XV-607.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20819
 
 14. Profesiniai standartai rengiami, atnaujinami ir tvirtinami Lietuvos Respublikos Vyriausybės nustatyta tvarka. Profesinius standartus tvirtina švietimo, mokslo ir sporto ministro įgaliota institucija, suderinusi su sektoriniais profesiniais komitetais. Profesiniai standartai atnaujinami ne rečiau kaip kartą per penkerius metus, gavus sektorinių profesinių komitetų išvadas. Profesinių standartų rengimą ir atnaujinimą, suderinusi su sektoriniais profesiniais komitetais, vykdo kvalifikacijų tvarkymo institucija.
 Straipsnio dalies pakeitimai:
@@ -235,9 +243,13 @@ Straipsnio dalies pakeitimai:
 
 14 straipsnis. Licencija vykdyti formalųjį profesinį mokymą
 
-1. Formalųjį profesinį mokymą ir su profesiniu mokymu susijusią veiklą gali vykdyti juridiniai asmenys, kitos juridinio asmens statuso neturinčios kitos valstybės narės organizacijos ir jų padaliniai, įsteigti Lietuvos Respublikoje, arba fiziniai asmenys, kurie naudojasi Europos Sąjungos teisės aktuose jiems suteiktomis judėjimo valstybėse narėse teisėmis, turintys formaliojo profesinio mokymo licenciją (toliau – licencija), kuri suteikia teisę vykdyti Licencijų registre juridiniam ar fiziniam asmeniui įrašytas formaliojo profesinio mokymo programas ar jų modulius.
+1. Formalųjį profesinį mokymą ir su profesiniu mokymu susijusią veiklą gali vykdyti juridiniai asmenys, kitos juridinio asmens statuso neturinčios kitos valstybės narės organizacijos ir jų padaliniai, įsteigti Lietuvos Respublikoje, arba fiziniai asmenys, kurie naudojasi Europos Sąjungos teisės aktuose jiems suteiktomis judėjimo valstybėse narėse teisėmis, turintys formaliojo profesinio mokymo licenciją (toliau – licencija), kuri suteikia teisę vykdyti Licencijų registro informacinėje sistemoje juridiniam ar fiziniam asmeniui įrašytas formaliojo profesinio mokymo programas ar jų modulius.
+Straipsnio dalies pakeitimai:
+[Nr. XV-607](../../pakeitimai/2025/XV-607.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20819
 
-2. Licencijas išduoda, papildo, atsisako jas išduoti, licencijų duomenis patikslina, licencijų galiojimą sustabdo, galiojimo sustabdymą panaikina ir galiojimą panaikina švietimo, mokslo ir sporto ministro įgaliota įstaiga, vadovaudamasi šiuo įstatymu ir švietimo, mokslo ir sporto ministro tvirtinamomis formaliojo profesinio mokymo licencijavimo taisyklėmis. Duomenys apie licencijų išdavimą, papildymą, patikslinimą, galiojimo sustabdymą, galiojimo sustabdymo panaikinimą ir galiojimo panaikinimą perduodami Licencijų registrui šio registro nuostatuose nustatyta tvarka.
+2. Licencijas išduoda, papildo, atsisako jas išduoti, licencijų duomenis patikslina, licencijų galiojimą sustabdo, galiojimo sustabdymą panaikina ir galiojimą panaikina švietimo, mokslo ir sporto ministro įgaliota įstaiga, vadovaudamasi šiuo įstatymu ir švietimo, mokslo ir sporto ministro tvirtinamomis formaliojo profesinio mokymo licencijavimo taisyklėmis. Duomenys apie licencijų išdavimą, papildymą, patikslinimą, galiojimo sustabdymą, galiojimo sustabdymo panaikinimą ir galiojimo panaikinimą perduodami Licencijų registro informacinei sistemai šios informacinės sistemos nuostatuose nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-607](../../pakeitimai/2025/XV-607.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20819
 
 3. Fiziniams ir juridiniams asmenims, kitoms juridinio asmens statuso neturinčioms kitos valstybės narės organizacijoms ir jų padaliniams, įsteigtiems Lietuvos Respublikoje, norintiems gauti licenciją vykdyti formalųjį profesinį mokymą, keliami šie reikalavimai:
 
@@ -295,7 +307,9 @@ Straipsnio dalies pakeitimai:
 
 6) pakartotinio išorinio institucijos vertinimo metu profesinio mokymo įstaigos ar kito profesinio mokymo teikėjo veikla įvertinama neigiamai, kai po išorinio institucijos įvertinimo profesinio mokymo įstaiga ar kitas profesinio mokymo teikėjas, bendradarbiaudami su kvalifikacijos tvarkymo institucija ar kita švietimo, mokslo ir sporto ministro įgaliota institucija, neįgyvendino išorinio vertinimo metu pateiktų rekomendacijų;
 
-7) nelikus licencijoje nė vienos formaliojo profesinio mokymo programos ar jos modulio, kai formaliojo profesinio mokymo programa išregistruota iš Studijų, mokymo programų ir kvalifikacijų registro kaip neatitinkanti reikalavimų;
+7) nelikus licencijoje nė vienos formaliojo profesinio mokymo programos ar jos modulio, kai formaliojo profesinio mokymo programa išregistruota iš Studijų, mokymo programų ir kvalifikacijų registro informacinės sistemos kaip neatitinkanti reikalavimų;
+Straipsnio punkto pakeitimai:
+[Nr. XV-607](../../pakeitimai/2025/XV-607.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20819
 
 8) mirus licencijos turėtojui – fiziniam asmeniui.
 
@@ -313,7 +327,9 @@ Straipsnio dalies pakeitimai:
 
 19. Licencijos turėtojas turi teisę:
 
-1) vykdyti Licencijų registre įrašytas formaliojo profesinio mokymo programas ar jų modulius;
+1) vykdyti Licencijų registro informacinėje sistemoje įregistruotas formaliojo profesinio mokymo programas ar jų modulius;
+Straipsnio punkto pakeitimai:
+[Nr. XV-607](../../pakeitimai/2025/XV-607.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20819
 
 2) vykdyti su profesiniu mokymu susijusią veiklą;
 
@@ -625,7 +641,9 @@ PROFESINIO MOKYMO DALYVIŲ TEISĖS IR PAREIGOS
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2369](../../pakeitimai/2019/XIII-2369.md), 2019-07-16, paskelbta TAR 2019-07-29, i. k. 2019-12449
 
-3) rengti formaliojo ir neformaliojo profesinio mokymo programas ir (ar) jų modulius ir jas suderinus su kvalifikacijų tvarkymo institucija teikti Studijų, mokymo programų ir kvalifikacijų registro tvarkytojui registruoti šiame registre;
+3) rengti formaliojo ir neformaliojo profesinio mokymo programas ir (ar) jų modulius ir jas suderinus su kvalifikacijų tvarkymo institucija teikti Studijų, mokymo programų ir kvalifikacijų registro informacinės sistemos tvarkytojui registruoti šioje informacinėje sistemoje;
+Straipsnio punkto pakeitimai:
+[Nr. XV-607](../../pakeitimai/2025/XV-607.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20819
 
 4) įskaityti asmeniui bendrojo ugdymo technologijų dalykų mokymąsi, asmens savišvietos ir neformaliuoju būdu įgytas kompetencijas kaip dalį profesinio mokymo programos švietimo, mokslo ir sporto ministro nustatyta tvarka;
 Straipsnio punkto pakeitimai:
@@ -678,7 +696,9 @@ Straipsnio punkto naikinimas:
 
 8) planuoja profesinį orientavimą;
 
-9) steigia ir valdo Diplomų, atestatų ir kvalifikacijos pažymėjimų registrą ir Studijų, mokymo programų ir kvalifikacijų registrą;
+9) Neteko galios nuo 2026-01-01
+Straipsnio punkto naikinimas:
+[Nr. XV-607](../../pakeitimai/2025/XV-607.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20819
 
 10) kvalifikacijų tvarkymo institucijos teikimu akredituoja institucijas ir suteikia joms teisę vertinti asmens įgytas kompetencijas;
 
@@ -1251,3 +1271,8 @@ Lietuvos Respublikos profesinio mokymo įstatymo Nr. VIII-450 2, 6, 7, 13, 14, 1
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2408](../../pakeitimai/2023/XIV-1732--2024-01-01.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25922
 Lietuvos Respublikos profesinio mokymo įstatymo Nr. VIII-450 15, 18, 28 ir 37 straipsnių pakeitimo ir Įstatymo papildymo 29-1 straipsniu įstatymas
+
+20.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-607](../../pakeitimai/2025/XV-607.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20819
+Lietuvos Respublikos profesinio mokymo įstatymo Nr. VIII-450 13, 14, 25 ir 26 straipsnių pakeitimo įstatymas
