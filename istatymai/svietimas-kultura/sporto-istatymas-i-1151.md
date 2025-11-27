@@ -89,7 +89,9 @@ BENDROSIOS NUOSTATOS
 
 33. Teisėjas – asmuo, užtikrinantis sporto šakos tarptautinės nevyriausybinės sporto organizacijos ar sporto šakos federacijos patvirtintų taisyklių ir paskelbtų nuostatų (tiek, kiek tai neprieštarauja tarptautinės sporto šakos federacijos patvirtintoms taisyklėms) laikymąsi tos sporto šakos aukšto meistriškumo sporto varžybose.
 
-34. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Tarptautinėje konvencijoje prieš dopingo vartojimą sporte, Lietuvos Respublikos nevyriausybinių organizacijų plėtros įstatyme, Lietuvos Respublikos švietimo įstatyme, Pasauliniame antidopingo kodekse.
+34. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Tarptautinėje konvencijoje prieš dopingo vartojimą sporte, Pasauliniame antidopingo kodekse, Lietuvos Respublikos mokesčių administravimo įstatyme, Lietuvos Respublikos nevyriausybinių organizacijų plėtros įstatyme, Lietuvos Respublikos švietimo įstatyme.
+Straipsnio dalies pakeitimai:
+[Nr. XV-609](../../pakeitimai/2025/XV-609.md), 2025-11-27, paskelbta TAR 2025-12-04, i. k. 2025-20662
 
 3 straipsnis. Sporto principai
 
@@ -152,7 +154,13 @@ Sporto sistema apima šias sritis:
 
 6) skatina sportininkus ir jų aukšto meistriškumo sporto trenerius už pasiektus aukšto meistriškumo sporto laimėjimus;
 
-7) atlieka kitas šiame ir kituose įstatymuose nustatytas ar švietimo, mokslo ir sporto ministro pavestas funkcijas.
+7) administruoja ir finansuoja pasaulio lietuvių sporto žaidynes;
+Papildyta straipsnio punktu:
+[Nr. XV-609](../../pakeitimai/2025/XV-609.md), 2025-11-27, paskelbta TAR 2025-12-04, i. k. 2025-20662
+
+8) atlieka kitas šiame ir kituose įstatymuose nustatytas ar švietimo, mokslo ir sporto ministro pavestas funkcijas.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XV-609](../../pakeitimai/2025/XV-609.md), 2025-11-27, paskelbta TAR 2025-12-04, i. k. 2025-20662
 
 6. Švietimo, mokslo ir sporto ministro įgaliota institucija turi teisę gauti iš valstybės ir savivaldybės institucijų bei įstaigų ir organizacijų, jų valdomų valstybės informacinių išteklių, kitų asmenų informaciją, būtiną nustatytoms funkcijoms atlikti.
 
@@ -190,7 +198,9 @@ Sporto sistema apima šias sritis:
 
 2) rengia ir, suderinusi su Pasauline antidopingo agentūra, teikia švietimo, mokslo ir sporto ministrui tvirtinti nacionalines antidopingo taisykles ir jas įgyvendina;
 
-3) nacionalinėse antidopingo taisyklėse nustatyta tvarka vertina, ar valstybės biudžeto lėšų prašantys juridiniai asmenys įgyvendina šio įstatymo 22 straipsnio 1 dalies 6 punkte nurodytą reikalavimą, ir apie šio reikalavimo įgyvendinimą teikia informaciją švietimo, mokslo ir sporto ministro įgaliotai institucijai;
+3) švietimo, mokslo ir sporto ministro nustatyta tvarka vertina, ar valstybės biudžeto lėšų prašantys juridiniai asmenys įgyvendina šio įstatymo 23 straipsnio 1 dalies 6 punkte nurodytą reikalavimą, ir apie šio reikalavimo įgyvendinimą teikia informaciją švietimo, mokslo ir sporto ministro įgaliotai institucijai;
+Straipsnio punkto pakeitimai:
+[Nr. XV-609](../../pakeitimai/2025/XV-609.md), 2025-11-27, paskelbta TAR 2025-12-04, i. k. 2025-20662
 
 4) koordinuoja Tarptautinės konvencijos prieš dopingo vartojimą sporte (toliau – Konvencija prieš dopingo vartojimą sporte), Europos Tarybos Antidopingo konvencijos ir Europos Tarybos Antidopingo konvencijos Papildomo protokolo įgyvendinimą;
 
@@ -262,7 +272,9 @@ Sporto sistema apima šias sritis:
 
 3. Sportininkų atstovą konkurso būdu į pareigas 4 metams skiria ir iš jų atleidžia švietimo, mokslo ir sporto ministras. Konkursas organizuojamas ir vykdomas Vyriausybės nustatyta tvarka. Sportininkų atstovas yra Švietimo, mokslo ir sporto ministerijos darbuotojas, dirbantis pagal darbo sutartį. Tas pats asmuo sportininkų atstovo pareigas gali eiti ne daugiau kaip 2 kadencijas iš eilės. Jeigu sportininkų atstovo veikla per visus jo eitos kadencijos laikotarpiu atliktus vertinimus įvertinama kaip atitinkanti lūkesčius ir (ar) viršijanti lūkesčius, jis švietimo, mokslo ir sporto ministro sprendimu antrajai kadencijai gali būti skiriamas be konkurso.
 
-4. Sportininkų atstovo veikla grindžiama nešališkumo principu. Sportininkų atstovas, įgyvendindamas šiame įstatyme jam pavestas funkcijas ir priimdamas sprendimus ar siūlymus (rekomendacijas), yra nepriklausomas. Valstybės ir savivaldybių institucijos, sporto organizacijos ir kiti juridiniai ar fiziniai asmenys neturi teisės sportininkų atstovui daryti jokio politinio, ekonominio, psichologinio, socialinio spaudimo ar kitokio neteisėto poveikio. Švietimo, mokslo ir sporto ministras užtikrina sportininkų atstovo veiklos ir organizacinį nepriklausomumą, veiklai reikalingus išteklius. Sportininkų atstovą techniškai ir ūkiškai aptarnauja Vyriausybės įgaliota įstaiga. Sportininkų atstovo darbo užmokesčio dydis nustatomas vadovaujantis Lietuvos Respublikos biudžetinių įstaigų darbuotojų darbo apmokėjimo ir komisijų narių atlygio už darbą įstatymu.
+4. Sportininkų atstovo veikla grindžiama nešališkumo principu. Sportininkų atstovas, įgyvendindamas šiame įstatyme jam pavestas funkcijas ir priimdamas sprendimus ar siūlymus (rekomendacijas), yra nepriklausomas. Valstybės ir savivaldybių institucijos ir įstaigos, sporto organizacijos ir kiti juridiniai ar fiziniai asmenys neturi teisės sportininkų atstovui daryti jokio politinio, ekonominio, psichologinio, socialinio spaudimo ar kitokio neteisėto poveikio. Švietimo, mokslo ir sporto ministras užtikrina sportininkų atstovo veiklos ir organizacinį nepriklausomumą, veiklai reikalingus išteklius. Sportininkų atstovo darbo užmokesčio dydis nustatomas vadovaujantis Lietuvos Respublikos biudžetinių įstaigų darbuotojų darbo apmokėjimo ir komisijų narių atlygio už darbą įstatymu.
+Straipsnio dalies pakeitimai:
+[Nr. XV-609](../../pakeitimai/2025/XV-609.md), 2025-11-27, paskelbta TAR 2025-12-04, i. k. 2025-20662
 
 5. Sportininkų atstovas atlieka šias funkcijas:
 
@@ -306,7 +318,9 @@ Sporto sistema apima šias sritis:
 
 1. Sportininkui, aukšto meistriškumo sporto treneriui ar teisėjui darbo užmokestis ar atlygis už jų vykdomą veiklą gali būti mokamas pagal darbo, sporto veiklos arba paslaugų sutartis.
 
-2. Paralimpiniam, regos, klausos, judėjimo ar intelekto negalią turinčių asmenų sporto judėjimams Lietuvoje vadovaujančios nevyriausybinės organizacijos ir sporto šakų federacijos, įgyvendinančios sporto programas, privalo sudaryti švietimo, mokslo ir sporto ministro nustatytos formos sporto veiklos sutartis su sportininkais, kurie yra suaugusiųjų ar jaunimo amžiaus grupių nacionalinių rinktinių nariai ir (ar) gauna valstybės stipendiją.
+2. Regos, klausos, judėjimo ar intelekto negalią turinčių asmenų sporto judėjimams Lietuvoje vadovaujančios nevyriausybinės organizacijos ir sporto šakų federacijos, įgyvendinančios sporto programas, privalo sudaryti švietimo, mokslo ir sporto ministro nustatytos formos sporto veiklos sutartis su sportininkais, kurie yra suaugusiųjų ar jaunimo amžiaus grupių nacionalinių rinktinių nariai ir (ar) gauna valstybės stipendiją.
+Straipsnio dalies pakeitimai:
+[Nr. XV-609](../../pakeitimai/2025/XV-609.md), 2025-11-27, paskelbta TAR 2025-12-04, i. k. 2025-20662
 
 3. Sporto veiklos sutartis turi būti rašytinė. Sporto veiklos sutartyje turi būti aptartos sutarties šalių teisės ir pareigos, atsakomybės, susijusios su sportininkų rengimu ir dalyvavimu sporto varžybose atstovaujant Lietuvos Respublikai, nacionalinių antidopingo taisyklių laikymusi, atlygis, sutarties šalių atsakomybė už sporto veiklos sutartyje nurodytų įsipareigojimų nevykdymą, sutarties galiojimo terminas, sutarties keitimo ir nutraukimo sąlygos, kuriose turi būti numatyta, kad sutartis nutraukiama, kai atsiranda šio įstatymo 27 straipsnio 7 dalyje nustatyti valstybės stipendijos nemokėjimo pagrindai, ginčų nagrinėjimo tvarka. Sporto veiklos sutartis gali būti neatlygintinė.
 
@@ -417,6 +431,80 @@ SPORTO PRATYBOSE, SPORTO VARŽYBOSE, FIZINIO AKTYVUMO PRATYBOSE AR KITUOSE SPORT
 
 10. Sporto pratybų, sporto varžybų, fizinio aktyvumo pratybų ir kitų sporto renginių, vykstančių vandenyje, metu turi būti asmuo (-ys), atsakingas (-i) už asmenų saugumą vandenyje.
 
+V1 SKYRIUS
+PASAULIO LIETUVIŲ SPORTO ŽAIDYNĖS
+
+181 straipsnis. Pasaulio lietuvių sporto žaidynių tikslas, periodiškumas ir finansavimas
+
+1. Pasaulio lietuvių sporto žaidynės yra Lietuvos Respublikos teritorijoje organizuojamas sporto renginys, kurio tikslas – skatinti pasaulio lietuvius įsitraukti į Lietuvos sporto veiklas, tęsti tautinio bendravimo, lietuvybės išsaugojimo tradicijas.
+
+2. Pasaulio lietuvių sporto žaidynės rengiamos kas 4 metai.
+
+3. Pasaulio lietuvių sporto žaidynės finansuojamos iš Švietimo, mokslo ir sporto ministerijai skirtų valstybės biudžeto asignavimų, savivaldybių biudžetų ir kitų teisėtai gautų lėšų.
+
+182 straipsnis. Pasaulio lietuvių sporto žaidynių organizavimą užtikrinantys subjektai ir jų funkcijos
+
+1. Švietimo, mokslo ir sporto ministras:
+
+1) tvirtina Lietuvos diasporos įsitraukimą skatinančių iniciatyvų programą kiekvienoms pasaulio lietuvių sporto žaidynėms;
+
+2) tvirtina švietimo, mokslo ir sporto ministro įgaliotos institucijos parengtą 4 metų trukmės pasaulio lietuvių sporto žaidynių veiksmų planą, kuriame numatomi pasaulio lietuvių sporto žaidynių organizavimą užtikrinančių subjektų uždaviniai, konkretūs veiksmai, valstybės biudžeto lėšos jiems įgyvendinti, kiekybiniai ir kokybiniai rezultatų vertinimo kriterijai, ir kontroliuoja jo įgyvendinimą;
+
+3) atsižvelgdamas į Pasaulio lietuvių sporto žaidynių tarybos pasiūlymą, priima sprendimą dėl kitų po 4 metų vyksiančių pasaulio lietuvių sporto žaidynių vykdymo datos ir vietos.
+
+2. Švietimo, mokslo ir sporto ministro įgaliota institucija:
+
+1) organizuoja rengimosi pasaulio lietuvių sporto žaidynėms procesą ir metodiškai jam vadovauja;
+
+2) organizuoja pasaulio lietuvių sporto žaidynes, atrenka žaidynėms organizuoti būtinų paslaugų ar žaidynių metu teikiamų paslaugų teikėjus, vadovaudamasi Lietuvos Respublikos viešųjų pirkimų įstatymu;
+
+3) finansuoja ir koordinuoja pasaulio lietuvių sporto žaidynių pasirengimo veiklas, vykdo jų kontrolę ir atskaitomybę, atsižvelgdama į Pasaulio lietuvių sporto žaidynių tarybos patvirtintą pasaulio lietuvių sporto žaidynių veiksmų plano įgyvendinimo priemonių planą ir pasaulio lietuvių sporto žaidynių nuostatus;
+
+4) ne vėliau kaip likus 6 mėnesiams iki pasaulio lietuvių sporto žaidynių pradžios pradeda pasaulio lietuvių sporto žaidynių dalyvių registraciją;
+
+5) ne vėliau kaip iki metų, kuriais vyko pasaulio lietuvių sporto žaidynės, gruodžio 31 dienos parengia ir, suderinusi su Pasaulio lietuvių sporto žaidynių taryba, teikia švietimo, mokslo ir sporto ministrui tvirtinti 4 metų trukmės kitų pasaulio lietuvių sporto žaidynių veiksmų planą;
+
+6) ne vėliau kaip per 2 mėnesius pasibaigus pasaulio lietuvių sporto žaidynėms parengia pasaulio lietuvių sporto žaidynių veiklos ir finansinę ataskaitą, teikia ją Pasaulio lietuvių sporto žaidynių tarybai ir, Pasaulio lietuvių sporto žaidynių tarybai pritarus, ją tvirtina. Pasaulio lietuvių sporto žaidynių tarybai nepritarus pasaulio lietuvių sporto žaidynių veiklos ir finansinei ataskaitai, Pasaulio lietuvių sporto žaidynių taryba pateikia motyvuotus pasiūlymus švietimo, mokslo ir sporto ministro įgaliotai institucijai, kuri patikslina pasaulio lietuvių sporto žaidynių veiklos ir finansinę ataskaitą ir pakartotinai ją teikia Pasaulio lietuvių sporto žaidynių tarybai. Jeigu Pasaulio lietuvių sporto žaidynių taryba per 1 mėnesį neinformuoja apie pritarimą pasaulio lietuvių sporto žaidynių veiklos ir finansinei ataskaitai arba nepateikia dėl jos pasiūlymų, laikoma, kad ji pritaria ataskaitai, ir švietimo, mokslo ir sporto ministro įgaliota institucija patvirtina parengtą pasaulio lietuvių sporto žaidynių veiklos ir finansinę ataskaitą;
+
+7) techniškai aptarnauja Pasaulio lietuvių sporto žaidynių tarybos veiklą;
+
+8) atlieka kitas šiame įstatyme nustatytas funkcijas.
+
+3. Savivaldybių, kurių teritorijoje vyksta pasaulio lietuvių sporto žaidynės, institucijos ir įstaigos:
+
+1) padeda švietimo, mokslo ir sporto ministro įgaliotai institucijai organizuoti pasaulio lietuvių sporto žaidynių dalyvių apgyvendinimą, iki kalendorinių metų, einančių prieš kalendorinius metus, kuriais turi vykti pasaulio lietuvių sporto žaidynės, spalio 31 dienos teikia preliminarią informaciją apie pasaulio lietuvių sporto žaidynių dalyvių apgyvendinimo galimybes;
+
+2) sprendžia pasaulio lietuvių sporto žaidynių dalyvių pavėžėjimo viešuoju miesto transportu klausimus;
+
+3) pasaulio lietuvių sporto žaidynių organizatoriams ir dalyviams užtikrina neatlygintiną naudojimąsi savivaldybei nuosavybės teise priklausančia infrastruktūra.
+
+183 straipsnis. Pasaulio lietuvių sporto žaidynių taryba ir jos funkcijos
+
+1. Pasaulio lietuvių sporto žaidynių taryba yra kolegiali institucija, sudaroma pasaulio lietuvių sporto žaidynių planavimui, įgyvendinimui ir priežiūrai koordinuoti.
+
+2. Pasaulio lietuvių sporto žaidynių taryba atlieka šias funkcijas:
+
+1) rengia ir tvirtina Pasaulio lietuvių sporto žaidynių tarybos darbo reglamentą ir pasaulio lietuvių sporto žaidynių nuostatus;
+
+2) ne vėliau kaip iki pasaulio lietuvių sporto žaidynių pradžios švietimo, mokslo ir sporto ministrui teikia pasiūlymą dėl kitų po 4 metų vyksiančių pasaulio lietuvių sporto žaidynių vykdymo datos ir vietos;
+
+3) rengia ir tvirtina pasaulio lietuvių sporto žaidynių renginių programą;
+
+4) atsižvelgdama į švietimo, mokslo ir sporto ministro tvirtinamą pasaulio lietuvių sporto žaidynių veiksmų planą, rengia ir ne vėliau kaip kitais metais, einančiais po metų, kuriais vyko pasaulio lietuvių sporto žaidynės, tvirtina pasaulio lietuvių sporto žaidynių veiksmų plano įgyvendinimo priemonių planą ir vykdo jo įgyvendinimo stebėseną, koordinuoja pasaulio lietuvių sporto žaidynių organizavimo ir įgyvendinimo darbus;
+
+5) rengia ir ne vėliau kaip paskutinę pasaulio lietuvių sporto žaidynių dieną tvirtina pasaulio lietuvių sporto žaidynių rezoliuciją, kurioje nurodoma pasibaigusių žaidynių reikšmė ir kitų žaidynių lūkesčiai;
+
+6) pritaria arba teikia pasiūlymus dėl švietimo, mokslo ir sporto ministro įgaliotos institucijos parengtos pasaulio lietuvių sporto žaidynių veiklos ir finansinės ataskaitos ne vėliau kaip per 1 mėnesį nuo jos gavimo dienos;
+
+7) atlieka kitas šiame įstatyme nustatytas funkcijas.
+
+3. Pasaulio lietuvių sporto žaidynių tarybos institucinę sudėtį ir narių skaičių nustato Vyriausybė. Į Pasaulio lietuvių sporto žaidynių tarybą įtraukiami valstybės ir savivaldybių institucijų ir įstaigų, skėtinių organizacijų, veikiančių valstybės sporto politikos srityje, Lietuvos savivaldybių asociacijos, Lietuvos nacionalinio radijo ir televizijos ir Pasaulio lietuvių bendruomenės atstovai. Personalinę Pasaulio lietuvių sporto žaidynių tarybos sudėtį tvirtina švietimo, mokslo ir sporto ministras.
+
+4. Švietimo, mokslo ir sporto ministras naują Pasaulio lietuvių sporto žaidynių tarybos personalinę sudėtį patvirtina ne vėliau kaip likus 2 metams iki kalendorinių metų, kuriais turi vykti pasaulio lietuvių sporto žaidynės. Pasaulio lietuvių sporto žaidynių tarybos nariai savo pareigas eina tol, kol patvirtinama nauja Pasaulio lietuvių sporto žaidynių tarybos personalinė sudėtis.
+
+Papildyta skyriumi:
+[Nr. XV-609](../../pakeitimai/2025/XV-609.md), 2025-11-27, paskelbta TAR 2025-12-04, i. k. 2025-20662
+
 VI SKYRIUS
 SPORTO FINANSAVIMAS
 
@@ -468,7 +556,9 @@ Sporto finansavimą sudaro:
 
 6) skėtinė organizacija savo interneto svetainėje turi skelbti šiuos einamųjų kalendorinių metų duomenis (išskyrus duomenis, kuriuos įstatymai draudžia viešinti): metinio biudžeto sąmatą (išskiriant skėtinės organizacijos veiklai administruoti numatytas išlaidas), strateginį veiklos planą, nacionalinę fizinio aktyvumo programą, kuriai įgyvendinti prašoma valstybės biudžeto lėšų, nacionalinių fizinio aktyvumo programų, kurioms įgyvendinti buvo skirta valstybės biudžeto lėšų, įgyvendinimo ataskaitas.
 
-5. Šio straipsnio 1 dalies 2 ir 3 punktuose nurodyti projektai, sudarius Sporto rėmimo fondą, finansuojami švietimo, mokslo ir sporto ministro nustatyta tvarka. Nacionalinis fizinio aktyvumo projektas turi būti įgyvendinamas ne mažiau kaip penkiose savivaldybėse iš ne mažiau kaip dviejų Lietuvos apskričių, regioninis fizinio aktyvumo projektas – vienoje Lietuvos apskrityje. Ne mažiau kaip 10 procentų valstybės biudžeto lėšų, skirtų šio straipsnio 1 dalies 2 ir 3 punktuose nurodytiems projektams finansuoti, skiriama asmenų su negalia fizinio aktyvumo plėtros skatinimo projektams įgyvendinti.
+5. Šio straipsnio 1 dalies 2 ir 3 punktuose nurodyti projektai, sudarius Sporto rėmimo fondą, finansuojami švietimo, mokslo ir sporto ministro nustatyta tvarka. Nacionalinius ir regioninius fizinio aktyvumo projektus rengia fizinio aktyvumo ar aukšto meistriškumo sporto organizacijos. Nacionalinis fizinio aktyvumo projektas turi būti įgyvendinamas ne mažiau kaip penkiose savivaldybėse iš ne mažiau kaip dviejų Lietuvos apskričių, regioninis fizinio aktyvumo projektas – vienoje Lietuvos apskrityje. Ne mažiau kaip 10 procentų valstybės biudžeto lėšų, skirtų šio straipsnio 1 dalies 2 ir 3 punktuose nurodytiems projektams finansuoti, skiriama asmenų su negalia fizinio aktyvumo plėtros skatinimo projektams įgyvendinti.
+Straipsnio dalies pakeitimai:
+[Nr. XV-609](../../pakeitimai/2025/XV-609.md), 2025-11-27, paskelbta TAR 2025-12-04, i. k. 2025-20662
 
 6. Nacionaliniai ir regioniniai fizinio aktyvumo projektai ir sporto bazių pagerinimo projektai atrenkami konkurso būdu taikant šiuos bendruosius vertinimo kriterijus:
 
@@ -502,7 +592,9 @@ Sporto finansavimą sudaro:
 
 9. Komisija įvertina jai švietimo, mokslo ir sporto ministro įgaliotos institucijos pateiktus tinkamus valstybės biudžeto lėšomis finansuoti šio straipsnio 1 dalies 2 ir 3 punktuose nurodytus projektus ir teikia rekomendacinius pasiūlymus švietimo, mokslo ir sporto ministro įgaliotai institucijai dėl konkrečių šio straipsnio 1 dalies 2 ir 3 punktuose nurodytų projektų finansavimo.
 
-10. Komisijos personalinę sudėtį ir komisijos nuostatus tvirtina švietimo, mokslo ir sporto ministras. Komisiją sudaro 7 nariai. Į komisiją po vieną skiriami trijų valstybės institucijų atstovai ir vienas Lietuvos savivaldybių atstovas. Tris atstovus į komisijos narius, atstovaujančius sporto organizacijoms, įskaitant vieną asmenų su negalia sporto judėjimams Lietuvoje vadovaujančių nevyriausybinių organizacijų atstovą, skiria Nacionalinė sporto taryba.
+10. Komisijos personalinę sudėtį ir komisijos nuostatus tvirtina švietimo, mokslo ir sporto ministras. Komisiją sudaro 7 nariai. Į komisiją po vieną skiriami trijų valstybės institucijų atstovai ir vienas Lietuvos savivaldybių asociacijos atstovas. Tris atstovus į komisijos narius, atstovaujančius sporto organizacijoms, įskaitant vieną asmenų su negalia sporto judėjimams Lietuvoje vadovaujančių nevyriausybinių organizacijų atstovą, skiria Nacionalinė sporto taryba.
+Straipsnio dalies pakeitimai:
+[Nr. XV-609](../../pakeitimai/2025/XV-609.md), 2025-11-27, paskelbta TAR 2025-12-04, i. k. 2025-20662
 
 11. Komisijos nariai turi būti nepriekaištingos reputacijos. Komisijos nariams taikomi tokie patys kaip ir valstybės tarnautojams Valstybės tarnybos įstatymo 5 straipsnio 2 dalyje nustatyti kriterijai, kuriais remiantis asmuo negali būti laikomas nepriekaištingos reputacijos.
 
@@ -624,7 +716,9 @@ TAR pastaba.  22 str. 1 dalies 10 punto redakcija nuo 2027-01-01:
 
 5) turi turėti nuosavybės teise ar kitais teisėtais pagrindais valdomą ar naudojamą sporto pratyboms ir sporto varžyboms būtiną infrastruktūrą sporto programai įgyvendinti.
 
-3. Olimpiniam, paralimpiniam, regos, klausos, judėjimo ar intelekto negalią turinčių asmenų sporto, studentų sporto judėjimams Lietuvoje vadovaujančioms nevyriausybinėms organizacijoms, siekiančioms gauti valstybės biudžeto lėšų šio įstatymo 21 straipsnio 3 dalyje nurodytoms sporto programoms įgyvendinti, mutatis mutandis taikomi šio straipsnio 1 dalies  6–12 punktuose nustatyti kriterijai, išskyrus intelekto negalią turinčių asmenų sporto judėjimui vadovaujančią organizaciją, kuriai netaikomas šio straipsnio 1 dalies 6 punkte nustatytas reikalavimas savo veiklos dokumentuose įtvirtinti atsakomybę už Pasaulinio antidopingo kodekso ir antidopingo taisyklių pažeidimus, be to, tarptautinės nevyriausybinės sporto organizacijos, kurių narėmis yra olimpiniam, paralimpiniam, regos, klausos ar judėjimo negalią turinčių asmenų sporto, studentų sporto judėjimams Lietuvoje vadovaujančios nevyriausybinės organizacijos, turi būti pasirašiusios Pasaulinį antidopingo kodeksą.
+3. Olimpiniam, paralimpiniam, regos, klausos, judėjimo ar intelekto negalią turinčių asmenų sporto, studentų sporto judėjimams Lietuvoje vadovaujančioms nevyriausybinėms organizacijoms, siekiančioms gauti valstybės biudžeto lėšų šio įstatymo 21 straipsnio 3 dalyje nurodytoms sporto programoms įgyvendinti, mutatis mutandis taikomi šio straipsnio 1 dalies 1, 6–13 punktuose nustatyti kriterijai, išskyrus intelekto negalią turinčių asmenų sporto judėjimui vadovaujančią organizaciją, kuriai netaikomas šio straipsnio 1 dalies 6 punkte nustatytas reikalavimas savo veiklos dokumentuose įtvirtinti atsakomybę už Pasaulinio antidopingo kodekso ir antidopingo taisyklių pažeidimus, be to, tarptautinės nevyriausybinės sporto organizacijos, kurių narėmis yra olimpiniam, paralimpiniam, regos, klausos ar judėjimo negalią turinčių asmenų sporto, studentų sporto judėjimams Lietuvoje vadovaujančios nevyriausybinės organizacijos, turi būti pasirašiusios Pasaulinį antidopingo kodeksą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-609](../../pakeitimai/2025/XV-609.md), 2025-11-27, paskelbta TAR 2025-12-04, i. k. 2025-20662
 
 23 straipsnis. Finansavimo valstybės biudžeto lėšomis neskyrimo pagrindai ir išmokėtų lėšų grąžinimas
 
@@ -640,9 +734,13 @@ TAR pastaba.  22 str. 1 dalies 10 punto redakcija nuo 2027-01-01:
 
 5) juridinis asmuo, naudodamas valstybės biudžeto lėšas, buvo neįvykdęs valstybės biudžeto lėšų naudojimo sutarties su ta pačia valstybės institucija, priimančia sprendimą dėl valstybės biudžeto lėšų skyrimo projektams ar programoms, ar netinkamai ją įvykdęs ir tai buvo esminis valstybės biudžeto lėšų naudojimo sutarties pažeidimas arba valstybės institucija yra gavusi informaciją apie kitų valstybės biudžeto lėšų naudojimo sutarčių su kitomis valstybės institucijomis neįvykdymą ar netinkamą jų įvykdymą ir tai buvo esminis valstybės biudžeto lėšų naudojimo sutarčių pažeidimas, ir nuo šių pažeidimų paaiškėjimo dienos yra praėję mažiau kaip 3 metai; šis punktas netaikomas, jeigu nuo esminių valstybės biudžeto lėšų naudojimo sutarties sąlygų pažeidimo padarymo dienos iki jo paaiškėjimo dienos yra praėję daugiau kaip 5 metai;
 
-6) juridinis asmuo prašo skirti valstybės biudžeto lėšų sporto programai įgyvendinti, tačiau jis neįgyvendina nacionalinių antidopingo taisyklių, šios programos priemonės nedera su Pasauliniu antidopingo kodeksu ir nacionalinėmis antidopingo taisyklėmis arba tos sporto šakos tarptautinė sporto šakos federacija, kurios narys yra juridinis asmuo, yra nepasirašiusi Pasaulinio antidopingo kodekso;
+6) juridinis asmuo prašo skirti valstybės biudžeto lėšų sporto programai ar tarptautinių sporto varžybų projektui įgyvendinti, tačiau jis neįgyvendina nacionalinių antidopingo taisyklių, sporto programos priemonės nedera su Pasauliniu antidopingo kodeksu ir nacionalinėmis antidopingo taisyklėmis arba tos sporto šakos tarptautinė sporto šakos federacija, kurios narys yra juridinis asmuo, yra nepasirašiusi Pasaulinio antidopingo kodekso;
+Straipsnio punkto pakeitimai:
+[Nr. XV-609](../../pakeitimai/2025/XV-609.md), 2025-11-27, paskelbta TAR 2025-12-04, i. k. 2025-20662
 
-7) juridinis asmuo prašo skirti valstybės biudžeto lėšų sporto programai įgyvendinti, tačiau jis nesilaiko kovos su manipuliavimu aukšto meistriškumo sporto varžybomis taisyklių, kurias tvirtina švietimo, mokslo ir sporto ministras;
+7) juridinis asmuo prašo skirti valstybės biudžeto lėšų sporto programai ar tarptautinių sporto varžybų projektui įgyvendinti, tačiau jis nesilaiko kovos su manipuliavimu aukšto meistriškumo sporto varžybomis taisyklių, kurias tvirtina švietimo, mokslo ir sporto ministras;
+Straipsnio punkto pakeitimai:
+[Nr. XV-609](../../pakeitimai/2025/XV-609.md), 2025-11-27, paskelbta TAR 2025-12-04, i. k. 2025-20662
 
 8) juridinio asmens vadovas, kolegialaus valdymo organo nariai, asmuo, turintis teisę juridinio asmens vardu sudaryti sandorį, finansininkas (-ai) ar kitas (-i) asmuo (-ys), tvarkantis (-ys) juridinio asmens apskaitą:
 
@@ -651,17 +749,31 @@ TAR pastaba. 23 straipsnio 1 dalies 8 punkto a papunkčio nuostata „neatsižve
 Papunkčio pakeitimai:
 [Nr. KT25-N6/2025](../../pakeitimai/2025/KT25-N6_2025.md), 2025-05-21, paskelbta TAR 2025-05-21, i. k. 2025-09007
 
-b) yra baustas administracine nuobauda arba jam yra pritaikyta administracinio poveikio priemonė už neteisėtą vertimąsi komercine, ūkine, finansine ar profesine veikla ar už su asmens darbo, socialinėmis teisėmis bei su asmens lygiateisiškumu susijusius pažeidimus, komercinės ar ūkinės veiklos tvarkos, viešųjų pirkimų tvarkos, ataskaitų, deklaracijų ar kitų mokesčių administratoriaus funkcijoms įgyvendinti reikalingų dokumentų ir duomenų pateikimo tvarkos, apmokestinamųjų pajamų apskaičiavimo arba mokesčių ar kitų įmokų apskaičiavimo, mokėjimo tvarkos, buhalterinę apskaitą reglamentuojančių teisės aktų pažeidimą ir nuo administracinės nuobaudos ar administracinio poveikio priemonės įvykdymo dienos nepraėjo vieni metai;
+b) Neteko galios nuo 2026-01-01
+Papunkčio naikinimas:
+[Nr. XV-609](../../pakeitimai/2025/XV-609.md), 2025-11-27, paskelbta TAR 2025-12-04, i. k. 2025-20662
 
 c) jam pritaikytos atitinkamos nevyriausybinės organizacijos, veikiančios aukšto meistriškumo sporto srityje, sankcijos už manipuliavimą aukšto meistriškumo sporto varžybomis arba antidopingo organizacijos sankcijos už antidopingo taisyklių pažeidimą ir jų galiojimo terminas yra nepasibaigęs;
 
-9) juridinis asmuo buvo patrauktas baudžiamojon atsakomybėn ir nepraėjo 10 metų nuo nuosprendžio įsiteisėjimo dienos;
+9) juridinio asmens vadovas, asmuo, turintis teisę juridinio asmens vardu sudaryti sandorį, finansininkas (-ai) ar kitas (-i) asmuo (-ys), tvarkantis (-ys) juridinio asmens apskaitą, yra baustas (-i) administracine nuobauda arba jam (jiems) yra pritaikyta administracinio poveikio priemonė už neteisėtą vertimąsi komercine, ūkine, finansine ar profesine veikla ar už su asmens darbo, socialinėmis teisėmis bei su asmens lygiateisiškumu susijusius pažeidimus, komercinės ar ūkinės veiklos tvarkos, viešųjų pirkimų tvarkos, ataskaitų, deklaracijų ar kitų mokesčių administratoriaus funkcijoms įgyvendinti reikalingų dokumentų ir duomenų pateikimo tvarkos, apmokestinamųjų pajamų apskaičiavimo arba mokesčių ar kitų įmokų apskaičiavimo, mokėjimo tvarkos, finansinę apskaitą reglamentuojančių teisės aktų pažeidimą ir nuo administracinės nuobaudos ar administracinio poveikio priemonės įvykdymo dienos nepraėjo 1 metai;
+Papildyta straipsnio punktu:
+[Nr. XV-609](../../pakeitimai/2025/XV-609.md), 2025-11-27, paskelbta TAR 2025-12-04, i. k. 2025-20662
 
-10) juridinis asmuo, atlikęs praėjusių kalendorinių metų finansinių ataskaitų auditą, pateikė nepriklausomo auditoriaus neigiamą išvadą;
+10) juridinis asmuo buvo patrauktas baudžiamojon atsakomybėn ir nepraėjo 10 metų nuo nuosprendžio įsiteisėjimo dienos;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XV-609](../../pakeitimai/2025/XV-609.md), 2025-11-27, paskelbta TAR 2025-12-04, i. k. 2025-20662
 
-11) juridinis asmuo ilgiau negu 12 mėnesių Juridinių asmenų registro tvarkytojui nepateikė metinės finansinės atskaitomybės dokumentų;
+11) juridinis asmuo, atlikęs praėjusių kalendorinių metų finansinių ataskaitų auditą, pateikė nepriklausomo auditoriaus neigiamą išvadą;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XV-609](../../pakeitimai/2025/XV-609.md), 2025-11-27, paskelbta TAR 2025-12-04, i. k. 2025-20662
 
-12) juridinis asmuo 12 mėnesių neteikia duomenų Sporto registro informacinei sistemai Sporto registro informacinės sistemos nuostatuose nustatyta tvarka ir nėra įregistravęs objektų Sporto registro informacinės sistemos nuostatuose nustatyta tvarka.
+12) juridinis asmuo ilgiau negu 12 mėnesių Juridinių asmenų registro informacinės sistemos tvarkytojui nepateikė metinės finansinės atskaitomybės dokumentų;
+Straipsnio punkto pakeitimai:
+[Nr. XV-609](../../pakeitimai/2025/XV-609.md), 2025-11-27, paskelbta TAR 2025-12-04, i. k. 2025-20662
+
+13) juridinis asmuo 12 mėnesių neteikia duomenų Sporto registro informacinei sistemai Sporto registro informacinės sistemos nuostatuose nustatyta tvarka ir nėra įregistravęs objektų Sporto registro informacinės sistemos nuostatuose nustatyta tvarka.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XV-609](../../pakeitimai/2025/XV-609.md), 2025-11-27, paskelbta TAR 2025-12-04, i. k. 2025-20662
 
 2. Jeigu šio straipsnio 1 dalyje nurodytos aplinkybės atsiranda priėmus sprendimą skirti valstybės biudžeto lėšų projektui ar programai įgyvendinti, valstybės biudžeto lėšų mokėjimas sustabdomas, o šiomis aplinkybėmis išmokėtos valstybės biudžeto lėšos atitinkamai finansavimą skyrusių institucijų ar įstaigų nustatyta tvarka ir per nustatytus terminus turi būti grąžintos į valstybės biudžeto lėšų naudojimo sutartyje nurodytą valstybės iždo sąskaitą; jų negrąžinus, išmokėtos lėšos išieškomos įstatymų nustatyta tvarka. Jeigu aplinkybės išnyksta nepasibaigus projekto ar programos įgyvendinimo terminui, valstybės biudžeto lėšų mokėjimas atnaujinamas projektams ar toms programos priemonėms, kurių vykdymo terminai nėra pasibaigę, įgyvendinti; priešingu atveju priimamas sprendimas nutraukti valstybės biudžeto lėšų mokėjimą projektui ar programai įgyvendinti.
 
@@ -682,7 +794,9 @@ Valstybė užtikrina lygiateisiškumo principo įgyvendinimą ir skatina sportin
 
 26 straipsnis. Valstybės premijos už pasiektus aukšto meistriškumo sporto laimėjimus
 
-1. Sportininkams ir jų aukšto meistriškumo sporto treneriams už šio straipsnio 2 dalyje nurodytus aukšto meistriškumo sporto laimėjimus (toliau – laimėjimai) valstybės premijų dydžius, vadovaudamasi šio įstatymo 25 straipsnyje nustatytais kriterijais, nustato Vyriausybė.
+1. Sportininkams ir jų aukšto meistriškumo sporto treneriams už šio straipsnio 2 dalyje nurodytus aukšto meistriškumo sporto laimėjimus (toliau – laimėjimai) valstybės premijų dydžius, vadovaudamasi šio įstatymo 25 straipsnyje nustatytais kriterijais, nustato Vyriausybė. Valstybės premija neskiriama tos sporto šakos, kurios tarptautinė sporto šakos federacija nėra pasirašiusi Pasaulinio antidopingo kodekso, sportininkams ir jų aukšto meistriškumo sporto treneriams.
+Straipsnio dalies pakeitimai:
+[Nr. XV-609](../../pakeitimai/2025/XV-609.md), 2025-11-27, paskelbta TAR 2025-12-04, i. k. 2025-20662
 
 2. Asmuo turi teisę gauti valstybės premiją, jeigu jis, pagal tam tikros sporto šakos tarptautinės (pasaulio) federacijos ar kitų tarptautinių sporto organizacijų nustatytas taisykles atstovaudamas Lietuvos Respublikai, tapo šio rango varžybų:
 
@@ -770,7 +884,9 @@ Valstybė užtikrina lygiateisiškumo principo įgyvendinimą ir skatina sportin
 
 10) jis per 2 metus nuo tam tikro laimėjimo pasiekimo dienos nebuvo dalyvavęs bent vienose šio straipsnio 1 dalyje nurodytose tarptautinėse aukšto meistriškumo sporto varžybose (išskyrus atvejus, kai jis tarptautinėse aukšto meistriškumo sporto varžybose nedalyvavo dėl aplinkybių, kurių sąrašą nustato švietimo, mokslo ir sporto ministras);
 
-11) jis nėra sudaręs sporto veiklos sutarties su šio įstatymo 21 straipsnio 3 dalyje nurodytais subjektais, įgyvendinančiais sporto programas, kaip nustatyta šio įstatymo 13 straipsnio 2 dalyje, ir ilgiau nei vienus metus nesilaiko sportininko rengimo aukšto meistriškumo sporto varžyboms plano, išskyrus pagrįstas priežastis, kurių sąrašą nustato švietimo, mokslo ir sporto ministras. Tuo atveju, kai šio įstatymo 13 straipsnio 2 dalyje nurodyta sporto veiklos sutartis nesudaroma su šio įstatymo 21 straipsnio 3 dalyje nurodytais subjektais dėl aplinkybių, nepriklausančių nuo sportininko, laikoma, kad sportininkas yra sudaręs sporto veiklos sutartį, ir valstybės stipendija sportininkui yra skiriama, o paskirtoji – mokama.
+11) jis nėra sudaręs sporto veiklos sutarties su šio įstatymo 21 straipsnio 3 dalyje nurodytais subjektais, įgyvendinančiais sporto programas, kaip nustatyta šio įstatymo 13 straipsnio 2 dalyje, ir (ar) ilgiau negu 1 metus nesilaiko sportininko rengimo aukšto meistriškumo sporto varžyboms plano, išskyrus pagrįstas priežastis, kurių sąrašą nustato švietimo, mokslo ir sporto ministras. Tuo atveju, kai šio įstatymo 13 straipsnio 2 dalyje nurodyta sporto veiklos sutartis nesudaroma su šio įstatymo 21 straipsnio 3 dalyje nurodytais subjektais dėl aplinkybių, nepriklausančių nuo sportininko, laikoma, kad sportininkas yra sudaręs sporto veiklos sutartį, ir valstybės stipendija sportininkui yra skiriama, o paskirtoji – mokama.
+Straipsnio punkto pakeitimai:
+[Nr. XV-609](../../pakeitimai/2025/XV-609.md), 2025-11-27, paskelbta TAR 2025-12-04, i. k. 2025-20662
 
 8. Švietimo, mokslo ir sporto ministro nustatyta tvarka šio straipsnio 1 dalyje nurodytas valstybės stipendijas iš valstybės biudžeto lėšų skiria ir moka švietimo, mokslo ir sporto ministro įgaliota institucija iš Švietimo, mokslo ir sporto ministerijai skirtų valstybės biudžeto asignavimų.
 
@@ -944,3 +1060,8 @@ Lietuvos Respublikos sporto įstatymo Nr. I-1151 pakeitimo įstatymas
 Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
 [Nr. KT25-N6/2025](../../pakeitimai/2025/KT25-N6_2025.md), 2025-05-21, paskelbta TAR 2025-05-21, i. k. 2025-09007
 Dėl Lietuvos Respublikos sporto įstatymo kai kurių nuostatų atitikties Lietuvos Respublikos Konstitucijai
+
+24.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-609](../../pakeitimai/2025/XV-609.md), 2025-11-27, paskelbta TAR 2025-12-04, i. k. 2025-20662
+Lietuvos Respublikos sporto įstatymo Nr. I-1151 2, 6, 8, 11, 13, 20, 22, 23, 26 ir 27 straipsnių pakeitimo ir Įstatymo papildymo V-1 skyriumi įstatymas
