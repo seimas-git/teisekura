@@ -263,9 +263,13 @@ Straipsnio punkto naikinimas:
 Straipsnio punkto naikinimas:
 [Nr. XII-1668](../../pakeitimai/2015/XII-1668.md), 2015-05-07, paskelbta TAR 2015-05-20, i. k. 2015-07659
 
-29) motorinių transporto priemonių registracijos mokestis.
+29) motorinių transporto priemonių registracijos mokestis;
 Papildyta straipsnio punktu:
 [Nr. XIII-2691](../../pakeitimai/2019/XIII-2352--2020-07-01.md), 2019-12-17, paskelbta TAR 2019-12-30, i. k. 2019-21547
+
+30) saugumo įnašas.
+Papildyta straipsnio punktu:
+[Nr. XV-284](../../pakeitimai/2025/XV-284.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11280
 
 Straipsnio pakeitimai:
 Nr. IX-2333, 2004-07-08, Žin., 2004, Nr. 116-4320 (2004-07-27)
@@ -617,11 +621,12 @@ Straipsnio punkto numeracijos pakeitimas:
 
 Mokesčių administratorius (jo pareigūnas), atlikdamas jam pavestas funkcijas, turi teisę:
 
-1) gauti iš asmenų, tarp jų iš kredito, mokėjimo ir elektroninių pinigų įstaigų, mokesčių administravimo ir kitoms teisės aktuose nustatytoms funkcijoms atlikti reikiamus duomenis ir dokumentų nuorašus, kompiuterinių laikmenų duomenis (kopijas) apie to arba kitų konkrečiai įvardytų asmenų, įskaitant naudos gavėjus, turtą, pajamas, išlaidas ir veiklą, naudotis savo ir kitų juridinių asmenų valdomų ar tvarkomų registrų, duomenų bazių informacija;
+1) gauti iš asmenų, tarp jų iš kredito, mokėjimo ir elektroninių pinigų įstaigų, taip pat dėl Lietuvos Respublikos valstybės iždo įstatyme nurodytų įstaigų tvarkomų sąskaitų – iš valstybės iždo valdytojos Finansų ministerijos (toliau – valstybės iždo valdytojas), mokesčių administravimo ir kitoms teisės aktuose nustatytoms funkcijoms atlikti reikiamus duomenis ir dokumentų nuorašus, kompiuterinių laikmenų duomenis (kopijas) apie to arba kitų konkrečiai įvardytų asmenų, įskaitant naudos gavėjus, turtą, pajamas, išlaidas ir veiklą, naudotis savo ir kitų juridinių asmenų valdomų ar tvarkomų registrų, duomenų bazių informacija;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-1441](../../pakeitimai/2018/XIII-1155.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11753
 [Nr. XIII-2586](../../pakeitimai/2019/XIII-2586.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20554
 [Nr. XIV-1658](../../pakeitimai/2022/XIV-1658.md), 2022-12-13, paskelbta TAR 2022-12-22, i. k. 2022-26362
+[Nr. XV-616](../../pakeitimai/2025/XV-284.md), 2025-11-27, paskelbta TAR 2025-12-02, i. k. 2025-20537
 
 2) šio Įstatymo nustatyta tvarka patekti į mokesčių mokėtojo teritoriją, pastatus ir patalpas;
 
@@ -750,7 +755,9 @@ Straipsnio pakeitimai:
 
 1. Mokesčių mokėtojas turi teisę kreiptis į mokesčių administratorių su prašymu pritarti jo siūlomam mokesčių teisės aktų nuostatų taikymui būsimajam sandoriui (toliau šiame straipsnyje – prašymas). Šiame prašyme mokesčių mokėtojas turi tiksliai ir vienareikšmiškai apibūdinti būsimąjį sandorį, aplinkybes, su kuriomis pagal mokesčių įstatymus sietinas apmokestinimas, taikytinas mokesčių teisės aktų nuostatas ir pateikti kitą informaciją ir įrodymus, kuriais grindžia siūlomą mokesčių teisės aktų nuostatų taikymą. Šiame straipsnyje vartojama sąvoka „būsimasis sandoris“ suprantama kaip mokesčių mokėtojo sandoris, ūkinė operacija ar bet kokia jų grupė, kurie bus pradėti vykdyti po šioje dalyje nurodyto prašymo pateikimo mokesčių administratoriui dienos. Prašymas negali būti pateiktas dėl mokesčio dydžio.
 
-2. Mokesčių administratorius turi priimti sprendimą dėl prašymo per 60 dienų nuo jo gavimo dienos. Prašymų, gautų iki 2013 m. liepos 1 d., nagrinėjimui papildomai skiriama 30 dienų. Prašymo nagrinėjimo terminas mokesčių administratoriaus sprendimu gali būti pratęstas dar 60 dienų, jeigu prašymui nagrinėti reikia papildomo tyrimo. Apie prašymo nagrinėjimo termino pratęsimą turi būti raštu pranešta prašymą pateikusiam mokesčių mokėtojui.
+2. Mokesčių administratorius turi priimti sprendimą dėl prašymo per 60 dienų nuo jo gavimo dienos. Prašymo nagrinėjimo terminas mokesčių administratoriaus sprendimu gali būti pratęstas dar 60 dienų, jeigu prašymui nagrinėti reikia papildomo tyrimo. Apie prašymo nagrinėjimo termino pratęsimą turi būti raštu pranešta prašymą pateikusiam mokesčių mokėtojui ne vėliau kaip iki prašymo nagrinėjimo termino pabaigos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-309](../../pakeitimai/2025/XV-309.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11978
 
 3. Mokesčių administratorius, išnagrinėjęs prašymą, priima vieną iš šių sprendimų:
 
@@ -758,9 +765,13 @@ Straipsnio pakeitimai:
 
 2) nepritarti prašyme nurodytam mokesčių teisės aktų nuostatų taikymui būsimajam sandoriui. Šiame sprendime mokesčių administratorius turi nurodyti nepritarimo priežastis.
 
-4. Jeigu šiame straipsnyje nenustatyta kitaip, šio straipsnio 3 dalies 1 punkte nurodytas sprendimas galioja visą prašyme nurodyto būsimojo sandorio vykdymo laikotarpį, bet ne ilgiau kaip einamuosius ir 5 kalendorinius metus nuo šio sprendimo priėmimo dienos, o tuo atveju, kai priimami nauji mokesčių teisės aktai, kuriais pakeičiamos, papildomos arba pripažįstamos netekusiomis galios šiame sprendime nurodytos mokesčių teisės aktų nuostatos, – iki naujų mokesčių teisės aktų nuostatų įsigaliojimo dienos.
+4. Jeigu šiame straipsnyje ar Dvigubo apmokestinimo ginčų sprendimo įstatyme nenustatyta kitaip, šio straipsnio 3 dalies 1 punkte nurodytas sprendimas galioja visą prašyme nurodyto būsimojo sandorio vykdymo laikotarpį, bet ne ilgiau kaip einamuosius ir 5 kalendorinius metus nuo šio sprendimo priėmimo dienos, o tuo atveju, kai priimami mokesčių teisės aktai, kuriais pakeičiamos, papildomos arba pripažįstamos netekusiomis galios šiame sprendime nurodytos mokesčių teisės aktų nuostatos, – iki jų įsigaliojimo dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-309](../../pakeitimai/2025/XV-309.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11978
 
-5. Jeigu po šio straipsnio 3 dalies 1 punkte nurodyto sprendimo priėmimo Lietuvos vyriausiojo administracinio teismo biuletenyje arba Europos Sąjungos oficialiajame leidinyje paskelbiami Lietuvos vyriausiojo administracinio teismo arba Europos Sąjungos teisminių institucijų įstatymų ir kitų teisės aktų taikymo išaiškinimai, kuriems šis sprendimas prieštarauja, mokesčių administratorius pakeičia sprendimo galiojimo laikotarpį ir apie tai nedelsdamas praneša mokesčių mokėtojui. Tokiu atveju šio straipsnio 3 dalies 1 punkte nurodytas sprendimas galioja iki atitinkamo išaiškinimo paskelbimo dienos.
+5. Jeigu po šio straipsnio 3 dalies 1 punkte nurodyto sprendimo priėmimo dienos Lietuvos vyriausiojo administracinio teismo biuletenyje arba Europos Sąjungos oficialiajame leidinyje paskelbiami Lietuvos vyriausiojo administracinio teismo arba Europos Sąjungos teisminių institucijų įstatymų ir kitų teisės aktų taikymo išaiškinimai, kuriems šis sprendimas prieštarauja, mokesčių administratorius pakeičia sprendimo galiojimo laikotarpį ir apie tai nedelsdamas, ne vėliau kaip per 3 darbo dienas nuo atitinkamo išaiškinimo paskelbimo dienos praneša mokesčių mokėtojui nurodydamas, kad sprendimas galioja iki atitinkamo išaiškinimo paskelbimo dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-309](../../pakeitimai/2025/XV-309.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11978
 
 6. Mokesčių administratorius netaiko sprendimo dėl prašymo, jeigu mokestinio patikrinimo metu nustato, kad faktinės sandorio vykdymo aplinkybės neatitinka mokesčių mokėtojo prašyme nurodytų aplinkybių.
 
@@ -770,6 +781,43 @@ Straipsnio pakeitimai:
 
 Įstatymas papildytas straipsniu :
 [Nr. XI-1159](../../pakeitimai/2010/XI-1159.md), 2010-11-23, Žin., 2010, Nr. 145-7416 (2010-12-11)
+
+372 straipsnis. Mokesčių administratoriaus išankstinis įsipareigojimas dėl būsimojo sandorio kainodaros taisyklių
+
+1. Mokesčių mokėtojas turi teisę kreiptis į mokesčių administratorių su prašymu dėl būsimojo sandorio kainodaros taisyklių išankstinio suderinimo (toliau šiame straipsnyje – prašymas dėl suderinimo), kuriame mokesčių mokėtojas turi tiksliai apibūdinti būsimąjį sandorį ir jo sąlygas: vykdymo aplinkybes, sandorio šalių įsipareigojimus, prisiimamas rizikas ir naudojamą turtą, (toliau šiame straipsnyje – būsimojo sandorio sąlygos), taikytinas kainodaros taisykles (kainodaros metodą, su būsimuoju sandoriu lyginamus sandorius tarp neasocijuotų asmenų, taikant kainodaros metodą apskaičiuotą kainą (kainų intervalą), sąlygas, kurioms esant galima pasirinkta kainodara) ir pateikti kitą informaciją, kuria grindžiama siūloma būsimojo sandorio kainodara. Šiame straipsnyje vartojama sąvoka „būsimasis sandoris“ suprantama kaip mokesčių mokėtojo su asocijuotu asmeniu, kaip jis apibrėžiamas Lietuvos Respublikos pelno mokesčio įstatyme ir Lietuvos Respublikos gyventojų pajamų mokesčio įstatyme, sudaromas sandoris, ūkinė operacija ar bet kokia jų grupė, kurie bus pradėti vykdyti po prašymo dėl suderinimo pateikimo mokesčių administratoriui dienos. Prašymas negali būti teikiamas dėl mokesčio dydžio.
+
+2. Mokesčių administratorius turi priimti sprendimą dėl prašymo dėl suderinimo per 90 dienų nuo jo gavimo dienos. Prašymo dėl suderinimo nagrinėjimo terminas mokesčių administratoriaus sprendimu gali būti pratęstas dar 90 dienų, jeigu prašymui dėl suderinimo nagrinėti reikia papildomo tyrimo. Apie prašymo dėl suderinimo nagrinėjimo termino pratęsimą turi būti raštu pranešta prašymą dėl suderinimo pateikusiam mokesčių mokėtojui ne vėliau kaip iki prašymo dėl suderinimo nagrinėjimo termino pabaigos.
+
+3. Mokesčių administratorius, išnagrinėjęs prašymą dėl suderinimo, priima vieną iš šių sprendimų:
+
+1) pritarti prašyme dėl suderinimo nurodytoms būsimojo sandorio kainodaros taisyklėms;
+
+2) pakeisti prašyme dėl suderinimo nurodytas būsimojo sandorio kainodaros taisykles, jeigu dėl to tinkamiau parodoma kainodara, dėl kurios gali susitarti neasocijuoti asmenys. Prieš priimdamas šį sprendimą, mokesčių administratorius turi keičiamas būsimojo sandorio kainodaros taisykles suderinti su mokesčių mokėtoju. Negavus mokesčių mokėtojo pritarimo pakeisti jo prašyme dėl suderinimo nurodytas būsimojo sandorio kainodaros taisykles, priimamas šios dalies 3 punkte nurodytas sprendimas;
+
+3) nepritarti prašyme dėl suderinimo nurodytoms būsimojo sandorio kainodaros taisyklėms. Šiame sprendime mokesčių administratorius turi nurodyti nepritarimo priežastis.
+
+4. Priėmęs šio straipsnio 3 dalies 1 ar 2 punkte nurodytą sprendimą, mokesčių administratorius įsipareigoja, kontroliuodamas, ar prašymą dėl suderinimo pateikęs mokesčių mokėtojas teisingai apskaičiavo, deklaravo ir mokėjo mokesčius, taikyti sprendime nurodytas būsimojo sandorio kainodaros taisykles.
+
+5. Jeigu šiame straipsnyje ar Dvigubo apmokestinimo ginčų sprendimo įstatyme nenustatyta kitaip, šio straipsnio 3 dalies 1 ir 2 punktuose nurodyti sprendimai galioja visą prašyme dėl suderinimo nurodytą būsimojo sandorio vykdymo laikotarpį, bet ne ilgiau kaip einamuosius ir 5 kalendorinius metus nuo mokesčių administratoriaus sprendimo priėmimo dienos, o tuo atveju, kai priimami mokesčių teisės aktai, kuriais pakeičiamos, papildomos arba pripažįstamos netekusiomis galios tokiame mokesčių administratoriaus sprendime nurodytos mokesčių teisės aktų nuostatos, – iki jų įsigaliojimo dienos, išskyrus šio straipsnio 7 dalį.
+
+6. Jeigu po šio straipsnio 3 dalies 1 ar 2 punkte nurodyto sprendimo priėmimo dienos Lietuvos vyriausiojo administracinio teismo biuletenyje arba Europos Sąjungos oficialiajame leidinyje paskelbiami Lietuvos vyriausiojo administracinio teismo arba Europos Sąjungos teisminių institucijų įstatymų ir kitų teisės aktų taikymo išaiškinimai, kuriems šis sprendimas prieštarauja, mokesčių administratorius pakeičia sprendimo galiojimo laikotarpį ir apie tai nedelsdamas, ne vėliau kaip per 3 darbo dienas nuo atitinkamo išaiškinimo paskelbimo dienos praneša mokesčių mokėtojui nurodydamas, kad sprendimas galioja iki atitinkamo išaiškinimo paskelbimo dienos.
+
+7. Šio straipsnio 3 dalies 1 ir 2 punktuose nurodyti sprendimai gali būti keičiami, jeigu dėl įvykusių veiklos, ekonominių rinkos sąlygų pokyčių ar priimtų mokesčių teisės aktų, kuriais pakeičiamos, papildomos arba pripažįstamos netekusiomis galios šiuose sprendimuose nurodytos mokesčių teisės aktų nuostatos, šiuose sprendimuose nurodytas būsimojo sandorio kainodaros taisykles taikyti tampa sudėtinga, tačiau šie pasikeitimai nėra tokie reikšmingi, kad būtų pažeistos suderintos sąlygos, kurioms esant galima pasirinkta kainodara, ir taptų neįmanoma taikyti suderintų būsimojo sandorio kainodaros taisyklių. Tokiu atveju mokesčių mokėtojas turi pateikti prašymą dėl sprendimo pakeitimo, jame nurodyti keitimo priežastis ir siūlomus pakeitimus. Prašymo dėl sprendimo pakeitimo nagrinėjimo terminai ir tvarka nustatyti šio straipsnio 2 dalyje. Priimtas sprendimas dėl mokesčio mokėtojo pateikto prašymo dėl sprendimo pakeitimo galioja ne ilgiau negu iki keičiamo sprendimo galiojimo pabaigos.
+
+8. Jeigu prognozuojama, kad būsimojo sandorio sąlygos ir kainodaros taisyklės, išskyrus susijusias su sandoriais tarp neasocijuotų asmenų, lyginamais su būsimuoju sandoriu, ir apskaičiuota kaina (kainų intervalu), liks nepakitusios po šio straipsnio 3 dalies 1 ar 2 punkte nurodyto sprendimo galiojimo termino pabaigos, mokesčių mokėtojas likus ne mažiau kaip 180 dienų iki sprendimo galiojimo termino pabaigos gali pateikti prašymą dėl suderintų būsimojo sandorio kainodaros taisyklių taikymo galiojimo pratęsimo nurodydamas šio straipsnio 3 dalies 1 ar 2 punkte nurodyto sprendimo vykdymą, pokyčių nebuvimą ir būsimojo sandorio kainodaros taisyklių galiojimo tinkamumą ateityje. Prašymo dėl suderintų būsimojo sandorio kainodaros taisyklių taikymo galiojimo pratęsimo nagrinėjimo terminai ir tvarka nustatyti šio straipsnio 2 dalyje.
+
+9. Mokesčių administratorius netaiko pagal šio straipsnio 1, 7 ir 8 dalyse nurodytus prašymus priimtuose sprendimuose nurodytų būsimojo sandorio kainodaros taisyklių, jeigu kontroliuodamas, ar mokesčių mokėtojas teisingai apskaičiavo, deklaravo ir sumokėjo mokesčius, nustato, kad faktinės būsimojo sandorio sąlygos neatitinka mokesčių mokėtojo prašymuose nurodytų sąlygų.
+
+10. Priėmus šio straipsnio 3 dalies 1 ir 2 punktuose nurodytus sprendimus arba pagal šio straipsnio 8 dalį pratęsus sprendimo galiojimą, šių sprendimų galiojimo laikotarpiu mokesčių mokėtojas turi teikti mokesčių administratoriui metines ataskaitas, kuriose nurodoma, kaip laikomasi sprendimų, ir pateikiamos sąlygų, kurioms esant galima pasirinkta kainodara, galiojimo aplinkybės.
+
+11. Jeigu mokesčių mokėtojas pateikia mokesčių administratoriui prašymą dėl suderinimo, kuriame kartu prašo centrinį mokesčių administratorių sudaryti susitarimą su kitos užsienio valstybės mokesčių administracija (kompetentinga institucija) pagal Lietuvos Respublikos sudarytas ir taikomas dvigubo apmokestinimo išvengimo sutartis arba Daugiašalės konvencijos nuostatas, šis straipsnis taikomas mutatis mutandis, kiek tai neprieštarauja tarptautinėms sutartims ir centrinis mokesčių administratorius ir užsienio valstybės mokesčių administracija (kompetentinga institucija) nesusitaria kitaip.
+
+12. Jeigu iki prašymo dėl suderinimo pateikimo dienos vykdyto sandorio su tuo pačiu asocijuotu asmeniu vykdymo faktinės sąlygos atitinka šiame prašyme nurodytas būsimojo sandorio sąlygas, dėl kurių gali būti taikomos tokios pat būsimojo sandorio kainodaros taisyklės, mokesčių mokėtojas gali pateikti šio straipsnio 11 dalyje nurodytą prašymą dėl praeitų mokestinių laikotarpių. Toks prašymas galimas, jeigu bus laikomasi šio Įstatymo 68 straipsnio 4 dalyje nustatyto mokesčių apskaičiavimo ir perskaičiavimo senaties termino ir jeigu dėl šio mokestinio laikotarpio su prašyme nurodytais sandoriais susijusių mokestinių prievolių nevyksta (nevyko) mokesčių mokėtojo mokestinis patikrinimas ar mokestinis ginčas.
+
+13. Šiame straipsnyje nurodytų prašymų formas, šių prašymų pateikimo ir nagrinėjimo tvarką (be kita ko, detalizuojant kartu su prašymu privalomus pateikti dokumentus), ataskaitų formas, šių ataskaitų pateikimo mokesčių administratoriui tvarką ir terminus, mokesčių administratoriaus sprendimų dėl šiame straipsnyje nurodytų prašymų priėmimo ir sprendimų pakeitimo tvarką ir šių sprendimų formas nustato centrinis mokesčių administratorius.
+
+Papildyta straipsniu:
+[Nr. XV-309](../../pakeitimai/2025/XV-309.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11978
 
 38 straipsnis. Informacijos apie mokesčių mokėtoją slaptumas, asmens duomenų apsauga ir viešinimas
 Pakeistas straipsnio pavadinimas:
@@ -795,7 +843,13 @@ a) juridinių asmenų duomenys: juridinio asmens teisinė forma ir jo pavadinima
 
 b) informacija apie mokesčių mokėtoją – juridinį asmenį arba individualia veikla užsiimantį fizinį asmenį, kuris neatitinka minimalių patikimo mokesčių mokėtojo kriterijų: minimalių patikimo mokesčių mokėtojo kriterijų neatitinkančio juridinio asmens identifikacinis kodas, juridinio asmens pavadinimas, minimalių patikimo mokesčių mokėtojo kriterijų neatitinkančio individualia veikla užsiimančio fizinio asmens vardas ir pavardė, individualios veiklos vykdymo patvirtinimo dokumento numeris, informacija apie veiklos vykdymo teritoriją (vietą), laikotarpis, kuriuo mokesčių mokėtojas bus laikomas neatitinkančiu minimalių patikimo mokesčių mokėtojo kriterijų. Duomenų skelbimo laikotarpis – terminas, iki kada asmuo laikomas neatitinkančiu minimalių patikimo mokesčių mokėtojo kriterijų;
 
-c) duomenys apie visus asmenis, kurie yra pridėtinės vertės mokesčio mokėtojai, ir fizinius asmenis, vykdančius individualią veiklą: visais atvejais skelbiama informacija apie tai, kokiai mokesčių mokėtojų grupei priskiriamas konkretus mokesčių mokėtojas; jeigu pridėtinės vertės mokesčio mokėtojo statusą turi juridinis asmuo, papildomai skelbiamas juridinio asmens – pridėtinės vertės mokesčio mokėtojo kodas ir šio kodo galiojimo pradžios data; jeigu pridėtinės vertės mokesčio mokėtojo statusą turi fizinis asmuo, papildomai skelbiami šie fizinio asmens duomenys: fizinio asmens, kuris yra pridėtinės vertės mokesčio mokėtojas, vardas ir pavardė, pridėtinės vertės mokesčio mokėtojo kodas ir data, nuo kada mokesčių mokėtojas yra pridėtinės vertės mokesčio mokėtojas; jeigu vykdoma individuali veikla, papildomai skelbiami šie duomenys: fizinio asmens vardas, pavardė, individualios veiklos pažymos numeris, informacija apie individualios veiklos rūšį, o jeigu išduotas verslo liudijimas, papildomai skelbiami šie duomenys: verslo liudijimo galiojimo data, veiklos, kuria verčiamasi turint verslo liudijimą, kodas, verslo liudijimo numeris, veiklos, kuria verčiamasi turint verslo liudijimą, pavadinimas ir vykdymo teritorija. Šie duomenys skelbiami tol, kol asmuo, kuris yra pridėtinės vertės mokesčio mokėtojas, netenka pridėtinės vertės mokesčio mokėtojo statuso, o kai vykdoma individuali veikla, ‒ kol asmuo nutraukia individualią veiklą;
+c) duomenys apie visus asmenis, kurie yra pridėtinės vertės mokesčio mokėtojai, fizinius asmenis, vykdančius individualią veiklą, ir ūkininkus, kuriems taikoma kompensacinio pridėtinės vertės mokesčio tarifo ūkininkams schema pagal Pridėtinės vertės mokesčio įstatymą (toliau – kompensacinio PVM tarifo schema): visais atvejais skelbiama informacija apie tai, kokiai mokesčių mokėtojų grupei priskiriamas konkretus mokesčių mokėtojas; informacija, ar mokesčių mokėtojas (fizinis ar juridinis asmuo) yra pasirinkęs taikyti smulkiojo verslo schemą Lietuvoje pagal Pridėtinės vertės mokesčio įstatymą, bei smulkiojo verslo schemos pradžios ir pabaigos data; jeigu pridėtinės vertės mokesčio mokėtojo statusą turi juridinis asmuo, papildomai skelbiamas juridinio asmens – pridėtinės vertės mokesčio mokėtojo kodas ir šio kodo galiojimo pradžios, pabaigos datos; jeigu pridėtinės vertės mokesčio mokėtojo statusą turi fizinis asmuo, papildomai skelbiami šie fizinio asmens duomenys: fizinio asmens, kuris yra pridėtinės vertės mokesčio mokėtojas, vardas ir pavardė, pridėtinės vertės mokesčio mokėtojo kodas ir šio kodo galiojimo pradžios, pabaigos datos; jeigu pridėtinės vertės mokesčio mokėtojas (fizinis ar juridinis asmuo) taiko specialų apmokestinimo momento nustatymą, papildomai skelbiamos specialaus apmokestinimo momento nustatymo pradžios, pabaigos datos; jeigu ūkininkui taikoma kompensacinio PVM tarifo schema, papildomai skelbiami šie duomenys: ūkininko, kuriam taikoma kompensacinio PVM tarifo schema, fizinio asmens vardas ir pavardė, ūkininko kodas, šio kodo galiojimo pradžios, pabaigos datos; jeigu vykdoma individuali veikla, papildomai skelbiami šie duomenys: fizinio asmens vardas, pavardė, individualios veiklos pažymos numeris, informacija apie individualios veiklos rūšį, o jeigu išduotas verslo liudijimas, papildomai skelbiami šie duomenys: verslo liudijimo galiojimo data, veiklos, kuria verčiamasi turint verslo liudijimą, kodas, verslo liudijimo numeris, veiklos, kuria verčiamasi turint verslo liudijimą, pavadinimas ir vykdymo teritorija. Šie duomenys skelbiami už einamuosius ir 3 praėjusius kalendorinius metus;
+Papunkčio pakeitimai:
+[Nr. XV-309](../../pakeitimai/2025/XV-309.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11978
+
+d) duomenys apie juridiniams ir fiziniams asmenims suteiktus ar panaikintus leidimus steigti pridėtinės vertės mokesčio lengvatų sandėlį, kaip jis suprantamas pagal Pridėtinės vertės mokesčio įstatymą, (toliau šiame papunktyje – sandėlis): mokesčių mokėtojo vardas ir pavardė ar pavadinimas, centrinio mokesčių administratoriaus sprendimo dėl suteikto ar panaikinto leidimo steigti sandėlį data, šio sprendimo galiojimo panaikinimo data, sandėlio adresas, sandėlio veiklos pradžios ir pabaigos datos. Šie duomenys skelbiami už einamuosius ir 3 praėjusius kalendorinius metus.
+Papildyta papunkčiu:
+[Nr. XV-309](../../pakeitimai/2025/XV-309.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11978
 
 7) mokestinių prievolių vykdymo užtikrinimo, trečiųjų asmenų teisėtų interesų apsaugos užtikrinimo, mokesčių teisės pažeidimų prevencijos tikslais centrinio mokesčių administratoriaus interneto svetainėje centrinio mokesčių administratoriaus nustatyta tvarka skelbiami šie duomenys apie paramos gavėjo statusą įgijusius asmenis (turinčius paramos gavėjo ar meno kūrėjo, turinčio paramos gavėjo statusą, teisinį statusą): juridinio asmens pavadinimas, fizinio asmens vardas ir pavardė, paramos gavėjo statuso suteikimo data, paramos gavėjo identifikacinis numeris (išskyrus fizinio asmens kodą) ir savivaldybė, kurioje yra (veikia) šis paramos gavėjas, individualios veiklos vykdymo patvirtinimo dokumento (individualios veiklos pažymos, verslo liudijimo) numeris, informacija apie tai, ar fizinis asmuo turi pridėtinės vertės mokesčio mokėtojo statusą, informacija apie tai, kokiai mokesčių mokėtojų grupei priskiriamas konkretus mokesčių mokėtojas. Fizinių asmenų atveju duomenys skelbiami atlikus paiešką pagal mokesčių mokėtojo identifikacinius duomenis, leidžiančius vienareikšmiškai identifikuoti asmenį. Šie duomenys skelbiami tol, kol asmuo netenka paramos gavėjo statuso;
 
@@ -833,9 +887,19 @@ Straipsnio pakeitimai:
 
 2. Asmuo, gaunantis informaciją pagal šio straipsnio 1 dalies 1, 4–8 punktus, taip pat kai minėta informacija asmeniui tampa žinoma vykdant šio Įstatymo 31 straipsnyje nurodytos sutarties nuostatas, privalo ją saugoti paslaptyje.
 
-3. Šio straipsnio 1 dalies 2 punkte nurodytos institucijos pateiktą informaciją naudoja apmokestinimo, taip pat teisės pažeidimų mokesčių srityje tyrimo tikslais. Mokesčių administratorius gali duoti rašytinį sutikimą užsienio valstybių mokesčių administracijoms (kompetentingoms institucijoms) perduoti jo pateiktą informaciją tų užsienio valstybių teismams ar kitiems subjektams, taip pat trečiųjų valstybių mokesčių administracijoms (kompetentingoms institucijoms), jeigu tokia galimybė numatyta Lietuvos Respublikos tarptautinėse sutartyse, susitarimuose ar Europos Sąjungos teisės aktuose ir jeigu tokia informacija reikalinga šių subjektų funkcijoms atlikti.
+3. Mokesčių administratorius šio straipsnio 1 dalies 2 punkte nurodytoms institucijoms gali pateikti informaciją apmokestinimo, taip pat teisės pažeidimų mokesčių srityje tyrimo tikslams. Mokesčių administratorius gali duoti rašytinį sutikimą užsienio valstybių mokesčių administracijoms (kompetentingoms institucijoms) perduoti jo pateiktą informaciją tų užsienio valstybių teismams ar kitiems subjektams, taip pat trečiųjų valstybių mokesčių administracijoms (kompetentingoms institucijoms), jeigu tokia galimybė numatyta Lietuvos Respublikos tarptautinėse sutartyse, susitarimuose ar Europos Sąjungos teisės aktuose ir jeigu tokia informacija reikalinga šių subjektų funkcijoms atlikti.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1658](../../pakeitimai/2022/XIV-1658.md), 2022-12-13, paskelbta TAR 2022-12-22, i. k. 2022-26362
+[Nr. XV-309](../../pakeitimai/2025/XV-309.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11978
+
+31. Be šio straipsnio 3 dalyje nurodytų tikslų, mokesčių administratorius Europos Sąjungos valstybių narių mokesčių administracijoms (kompetentingoms institucijoms) gali pateikti informaciją:
+
+1) muitams apskaičiuoti, administruoti ir jų mokėjimui užtikrinti, taip pat kovoti su pinigų plovimu ir teroristų finansavimu;
+
+2) bet kuriam tikslui, kuriam taikomas Sutarties dėl Europos Sąjungos veikimo 215 straipsniu grindžiamas aktas, ir tuo tikslu informacija dalytis su tos Europos Sąjungos valstybės narės, kuriai informacija yra teikiama, už ribojamąsias priemones atsakinga institucija.
+
+Papildyta straipsnio dalimi:
+[Nr. XV-309](../../pakeitimai/2025/XV-309.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11978
 
 4. Informacija apie mokesčių mokėtoją teikiama teisės aktuose, taip pat tarptautinėse sutartyse (susitarimuose) nustatytais būdais.
 
@@ -910,18 +974,15 @@ Straipsnio pakeitimai:
 
 3) juridinis asmuo ir (ar) jo vadovas arba individualia veikla užsiimantis asmuo per paskutinius 3 metus iki jo vertinimo dienos įsiteisėjusiu apkaltinamuoju nuosprendžiu nebuvo nuteistas už sukčiavimą, neteisėtą praturtėjimą, nusikalstamą veiką ekonomikai ir verslo tvarkai, nusikalstamą veiką finansų sistemai, ir
 
-4) juridinio asmens vadovui ar kitam atsakingam asmeniui arba individualia veikla užsiimančiam asmeniui per paskutinius vienus metus iki jo vertinimo dienos nebuvo paskirta 1 500 eurų ar didesnė bauda už padarytą administracinį nusižengimą, numatytą Administracinių nusižengimų kodekso 99, 127, 132, 134, 137, 143, 150, 151, 158, 159, 160, 162, 163, 164, 165, 166, 167, 170, 171, 172, 173, 174, 176, 187, 188, 1881, 1883, 1884, 1885, 190, 192, 193, 198, 205, 207, 2071, 208, 209, 210, 211, 212, 213, 214, 215, 218, 223, 3621, 505 straipsniuose.
-Straipsnio punkto pakeitimai:
-[Nr. XIV-1950](../../pakeitimai/2023/XIV-761--2024-01-01.md), 2023-05-11, paskelbta TAR 2023-05-23, i. k. 2023-09694
-[Nr. XIV-2655](../../pakeitimai/2024/XIV-2655.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09693
-[Nr. XIV-2682](../../pakeitimai/2024/XIV-2682.md), 2024-06-06, paskelbta TAR 2024-06-19, i. k. 2024-11165
+4) juridinio asmens vadovui ar kitam atsakingam asmeniui arba individualia veikla užsiimančiam asmeniui per paskutinius vienus metus iki jo vertinimo dienos nebuvo paskirta 1 500 eurų ar didesnė bauda už padarytą administracinį nusižengimą, numatytą Administracinių nusižengimų kodekso 99, 127, 132, 134, 137, 143, 150, 151, 158, 159, 160, 162, 163, 164, 165, 166, 167, 170, 172, 173, 174, 176, 187, 188, 1881, 1883, 1884, 1885, 1886, 190, 192, 193, 198, 205, 207, 2071, 208, 209, 210, 211, 212, 213, 214, 215, 218, 223, 3621, 505 straipsniuose.
 
-2. Šio straipsnio 1 dalyje nurodytų fizinio asmens duomenų, kuriems taikytinas 2016 m. balandžio 27 d. Europos Parlamento ir Tarybos reglamentas (ES) 2016/679 dėl fizinių asmenų apsaugos tvarkant asmens duomenis ir dėl laisvo tokių duomenų judėjimo ir kuriuo panaikinama Direktyva 95/46/EB (Bendrasis duomenų apsaugos reglamentas), valdytoja yra Valstybinė mokesčių inspekcija, šie duomenys tvarkomi ir naudojami šio Įstatymo 25 straipsnio 1 dalies 7, 9, 10, 11, 16, 17, 19 ir 21 punktuose bei 26 straipsnio 1 dalies 2, 3, 4, 7, 8, 9, 10, 11, 12 ir 13 punktuose nurodytoms mokesčių administratoriaus funkcijoms atlikti ir 33 straipsnyje nurodytoms teisėms įgyvendinti, taip pat siekiant užtikrinti Lietuvos Respublikos viešųjų pirkimų įstatymo 46 straipsnio nuostatų, reglamentuojančių tiekėjo pašalinimo iš pirkimo procedūros pagrindus, įgyvendinimą bei siekiant užtikrinti Lietuvos Respublikos labdaros ir paramos įstatymo 13 straipsnio nuostatų, reglamentuojančių paramos gavėjo statuso suteikimą ir panaikinimą, įgyvendinimą. Fizinio asmens duomenų tvarkymo terminas yra 10 metų.
+2. Šio straipsnio 1 dalyje nurodytų fizinio asmens duomenų, kuriems taikytinas Reglamentas (ES) 2016/679, valdytoja yra Valstybinė mokesčių inspekcija, šie duomenys tvarkomi ir naudojami šio Įstatymo 25 straipsnio 1 dalies 7, 9, 10, 11, 16, 17, 19 ir 21 punktuose bei 26 straipsnio 1 dalies 2, 3, 4, 7, 8, 9, 10, 11, 12 ir 13 punktuose nurodytoms mokesčių administratoriaus funkcijoms atlikti ir 33 straipsnyje nurodytoms teisėms įgyvendinti, taip pat siekiant užtikrinti Lietuvos Respublikos viešųjų pirkimų įstatymo 46 straipsnio nuostatų, reglamentuojančių tiekėjo pašalinimo iš pirkimo procedūros pagrindus, įgyvendinimą bei siekiant užtikrinti Lietuvos Respublikos labdaros ir paramos įstatymo 13 straipsnio nuostatų, reglamentuojančių paramos gavėjo statuso suteikimą ir panaikinimą, įgyvendinimą. Fizinio asmens duomenų tvarkymo terminas yra 10 metų.
 
-3. Šio straipsnio 1 dalies nuostatos netaikomos asmenims, nurodytiems Lietuvos Respublikos pelno mokesčio įstatymo 3 straipsnio 2 dalyje.
+3. Šio straipsnio 1 dalies nuostatos netaikomos asmenims, nurodytiems Pelno mokesčio įstatymo 3 straipsnio 2 dalyje.
 
 Straipsnio pakeitimai:
 [Nr. XIV-1658](../../pakeitimai/2022/XIV-1658.md), 2022-12-13, paskelbta TAR 2022-12-22, i. k. 2022-26362
+[Nr. XV-309](../../pakeitimai/2025/XV-309.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11978
 
 41 straipsnis. Paaiškinimų apie turto įsigijimo ir pajamų gavimo šaltinius pateikimas
 
@@ -1030,9 +1091,20 @@ Mokesčių mokėtojų duomenų rinkimo, kaupimo, apdorojimo, sisteminimo, saugoj
 TREČIASIS SKIRSNIS
 TRETIEJI ASMENYS IR JŲ PAREIGOS
 
-48 straipsnis. Trečiųjų asmenų pareigų nustatymo tikslai
+48 straipsnis. Trečiųjų asmenų pareigų nustatymo tikslai ir pareigų vykdymo reikalavimai
 
-Trečiųjų asmenų pareigos mokesčių administravimo procedūrų taikymo srityje, susijusios su informacijos pateikimu mokesčių administratoriui, mokestinės nepriemokos priverstiniu išieškojimu bei mokesčių įstatymų pažeidimų prevencija, nustatomos siekiant užtikrinti efektyvaus mokesčių administratoriaus funkcijų atlikimo sąlygas.
+1. Trečiųjų asmenų pareigos mokesčių administravimo procedūrų taikymo srityje, susijusios su informacijos pateikimu mokesčių administratoriui, mokestinės nepriemokos priverstiniu išieškojimu bei mokesčių įstatymų pažeidimų prevencija, nustatomos siekiant užtikrinti efektyvaus mokesčių administratoriaus funkcijų atlikimo sąlygas.
+
+2. Asmenims, apie kuriuos tretieji asmenys turi pateikti mokesčių administratoriui šiame skirsnyje nurodytą informaciją, taip pat kitiems tretiesiems asmenims ar kitiems asmenims neleidžiama sukurti, pakeisti ir (ar) panaikinti tokių aplinkybių, kurioms esant atsiranda trečiųjų asmenų pareiga teikti mokesčių administratoriui šiame skirsnyje nurodytą informaciją, jeigu šie asmenys tokiu būdu siekia išvengti teisingos ir išsamios informacijos pateikimo mokesčių administratoriui.
+
+3. Šio straipsnio 2 dalyje nurodyta veika, apie kurią tretieji asmenys žinojo ar turėjo žinoti, negali būti pagrindas šiems tretiesiems asmenims neteikti mokesčių administratoriui šiame skirsnyje nurodytos informacijos arba teikti mokesčių administratoriui neteisingą ir (ar) neišsamią informaciją.
+
+4. Tretieji asmenys, turintys pareigą pateikti mokesčių administratoriui šiame skirsnyje nurodytą informaciją, privalo priimti sprendimus dėl šiame skirsnyje nurodytos informacijos teikimo ar neteikimo mokesčių administratoriui ir už einamuosius ir 5 praėjusius kalendorinius metus saugoti įrodymus, kurių pagrindu šie tretieji asmenys priima ar priėmė sprendimus teikti mokesčių administratoriui šiame skirsnyje nurodytą informaciją ar jos neteikti.
+
+5. Šis straipsnis taikomas tretiesiems asmenims vykdant informacijos apie asmenų teisinį statusą, veiklą, turtą, pajamas ir (ar) išlaidas arba kituose mokesčių įstatymuose ir (ar) jų įgyvendinamuosiuose teisės aktuose nustatytos kitos informacijos, reikalingos mokesčių administratoriaus funkcijoms atlikti ir jo teisėms įgyvendinti, teikimo mokesčių administratoriui pareigą.
+
+Straipsnio pakeitimai:
+[Nr. XV-309](../../pakeitimai/2025/XV-309.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11978
 
 49 straipsnis. Informacijos, būtinos mokesčių administratoriaus funkcijoms atlikti, pateikimas
 
@@ -1165,7 +1237,9 @@ Papildyta straipsniu:
 
 4) Lietuvoje būti registruotas profesinės asociacijos, teikiančios teisines, mokesčių ar konsultavimo paslaugas, narys.
 
-3. Tais atvejais, kai tarpininko nėra arba kai tarpininkas praneša suinteresuotam mokesčių mokėtojui ar kitam tarpininkui apie naudojimąsi teise būti atleistam nuo prievolės pateikti informaciją apie praneštiną tarpvalstybinį susitarimą, prievolė pateikti Valstybinei mokesčių inspekcijai informaciją apie praneštiną tarpvalstybinį susitarimą tenka kitam tarpininkui, kuriam pranešta apie naudojimąsi teise būti atleistam nuo prievolės pateikti informaciją, o kai tokio tarpininko nėra, suinteresuotam mokesčių mokėtojui. Suinteresuotu mokesčio mokėtoju šiame straipsnyje laikomas asmuo, kuriam sudarytos sąlygos įgyvendinti praneštiną tarpvalstybinį susitarimą arba kuris pasirengęs įgyvendinti praneštiną tarpvalstybinį susitarimą, arba kuris pradėjo įgyvendinti praneštiną tarpvalstybinį susitarimą.
+3. Tais atvejais, kai tarpininko nėra arba kai tarpininkas praneša suinteresuotam mokesčių mokėtojui ar kitam tarpininkui apie naudojimąsi profesinės paslapties neatskleidimo teise būti atleistam nuo prievolės pateikti informaciją apie praneštiną tarpvalstybinį susitarimą, prievolė pateikti Valstybinei mokesčių inspekcijai informaciją apie praneštiną tarpvalstybinį susitarimą tenka kitam tarpininkui, kuriam pranešta apie naudojimąsi profesinės paslapties neatskleidimo teise ir kuris yra pranešusio tarpininko klientas, o kai tokio tarpininko nėra, suinteresuotam mokesčių mokėtojui, kuris yra pranešusio tarpininko klientas. Suinteresuotu mokesčių mokėtoju šiame straipsnyje laikomas asmuo, kuriam sudarytos sąlygos įgyvendinti praneštiną tarpvalstybinį susitarimą arba kuris pasirengęs įgyvendinti praneštiną tarpvalstybinį susitarimą, arba kuris pradėjo įgyvendinti praneštiną tarpvalstybinį susitarimą. Klientu šioje dalyje laikomas tarpininkas arba suinteresuotas mokesčių mokėtojas, kuris iš tarpininko, kuriam praneštino tarpvalstybinio susitarimo atžvilgiu taikoma profesinės paslapties neatskleidimo teisė, gauna paslaugas, įskaitant pagalbą, patarimus, konsultacijas ar rekomendacijas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-309](../../pakeitimai/2025/XV-309.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11978
 
 4. Tuo atveju, kai yra daugiau negu vienas tarpininkas, prievolė pateikti informaciją apie praneštiną tarpvalstybinį susitarimą tenka visiems su tuo praneštinu tarpvalstybiniu susitarimu susijusiems tarpininkams.
 
@@ -1265,27 +1339,83 @@ Papildyta straipsniu:
 Papildyta straipsniu:
 [Nr. XIV-1659](../../pakeitimai/2023/XIV-1598.md), 2022-12-13, paskelbta TAR 2022-12-22, i. k. 2022-26363
 
+615 straipsnis. Informacijos, susijusios su kriptoturto naudotojais, kaupimas, saugojimas ir pateikimas, su informacijos pateikimu susijusių prievolių vykdymas
+
+1. Duomenis teikiantis kriptoturto paslaugų teikėjas privalo kaupti ir kartą per metus už praėjusius kalendorinius metus Valstybinei mokesčių inspekcijai jos nustatyta tvarka ir terminais teikti informaciją, susijusią su savo kriptoturto naudotojais, apie kuriuos turi būti pranešama.
+
+2. Šiame straipsnyje:
+
+1) duomenis teikiantis kriptoturto paslaugų teikėjas – kriptoturto paslaugų teikėjas ar kriptoturto operatorius, kurie teikia vieną ar daugiau kriptoturto paslaugų, susijusių su mainų sandorių vykdymu kriptoturto naudotojo, apie kurį turi būti pranešama, naudai arba jo vardu, ir kurie informaciją, susijusią su savo kriptoturto naudotojais, teikia mokesčių administratoriui;
+
+2) kriptoturto naudotojas – fizinis asmuo arba subjektas, kuris yra duomenis teikiančio kriptoturto paslaugų teikėjo klientas praneštinų sandorių vykdymo tikslu;
+
+3) kriptoturto operatorius – kriptoturto paslaugas teikiantis asmuo, kuris neatitinka kriptoturto paslaugų teikėjui nustatytų reikalavimų;
+
+4) kriptoturto paslauga – kaip apibrėžiama 2023 m. gegužės 31 d. Europos Parlamento ir Tarybos reglamento (ES) 2023/1114 dėl kriptoturto rinkų, kuriuo iš dalies keičiami reglamentai (ES) Nr. 1093/2010 bei (ES) Nr. 1095/2010 ir direktyvos 2013/36/ES bei (ES) 2019/1937, 3 straipsnio 1 dalies 16 punkte, įskaitant užstatymo ir skolinimo paslaugas;
+
+5) mainų sandoris – sandoris, kuriuo susitariama dėl praneštino kriptoturto ir dekretinių valiutų mainų ir vienos ar kelių kitų rūšių praneštino kriptoturto mainų;
+
+6) praneštinas kriptoturtas – kriptoturtas, kaip jis apibrėžiamas Reglamento (ES) 2023/1114 3 straipsnio 1 dalies 5 punkte, išskyrus centrinio banko išleistą skaitmeninę dekretinę valiutą, elektroninius pinigus ar bet kokį kriptoturtą, kurio, kaip duomenis teikiantis kriptoturto paslaugų teikėjas yra nustatęs, negalima naudoti mokėjimo arba investavimo tikslais ir apie kurį turi būti pranešama mokesčių administratoriui;
+
+7) praneštinas sandoris – mainų sandoris ar praneštino kriptoturto sandoris, kuriuo praneštinas kriptoturtas perkeliamas iš kriptoturto naudotojo kriptoturto adreso ar sąskaitos arba į kriptoturto naudotojo kriptoturto adresą ar sąskaitą, išskyrus tą adresą ar sąskaitą, kuriuos to paties kriptoturto naudotojo vardu tvarko duomenis teikiantis kriptoturto paslaugų teikėjas, kai, remdamasis sandorio vykdymo metu turimomis žiniomis, duomenis teikiantis kriptoturto paslaugų teikėjas negali nustatyti, kad tas sandoris yra mainų sandoris, ir apie kurį turi būti pranešama mokesčių administratoriui;
+
+8) subjektas – juridinis asmuo arba bet kurios kitos teisinės ir (arba) veiklos formos asmuo, išskyrus fizinį asmenį;
+
+9) susijęs subjektas – subjektas, kuris kontroliuoja kitą subjektą ar yra jo kontroliuojamas arba jie abu yra bendrai kontroliuojami. Šiuo tikslu kontrolė apima tiesioginę ar netiesioginę daugiau negu 50 procentų subjekto balsų ar vertės nuosavybę;
+
+10) sąvokos „kriptoturtas“ ir „kriptoturto paslaugų teikėjas“ suprantamos taip, kaip apibrėžiamos Reglamente (ES) 2023/1114.
+
+3. Nereikalaujama, kad duomenis teikiantis kriptoturto paslaugų teikėjas pateiktų informaciją apie šiuos asmenis: viešojo administravimo subjektą; subjektą, kurio akcijomis reguliariai prekiaujama vienoje ar keliose pripažintose vertybinių popierių rinkose, ar su juo susijusį subjektą; tarptautinę organizaciją; centrinį banką; pasaugos įstaigą; indėlių įstaigą; nurodytąją draudimo bendrovę; investicinę įmonę, išskyrus kito subjekto valdomą investicinę įmonę, kurios pagrindinės bendrosios pajamos gautos už investavimą, reinvestavimą arba prekybą finansiniu turtu ar praneštinu kriptoturtu.
+
+4. Kriptoturto operatorius privalo būti užsiregistravęs Valstybinėje mokesčių inspekcijoje centrinio mokesčių administratoriaus nustatyta tvarka ir terminais. Kriptoturto operatoriui neprivaloma registruotis Valstybinėje mokesčių inspekcijoje ir pateikti jai šio straipsnio 1 dalyje nurodytos informacijos, jeigu reikalavimus, analogiškus šio straipsnio 1 dalyje nustatytiems reikalavimams, jis vykdo kitoje valstybėje narėje.
+
+5. Jeigu kriptoturto operatorius nevykdo pareigos registruotis Valstybinėje mokesčių inspekcijoje arba jeigu jo registracija buvo panaikinta, taip pat jeigu Europos Sąjungos valstybės narės koordinuodamos veiksmus, kuriais siekiama užtikrinti registravimosi ir informacijos teikimo reikalavimų vykdymą, be kita ko, sutaria neleisti kriptoturto operatoriui veikti Europos Sąjungoje, centrinis mokesčių administratorius atlieka poveikio vertinimą ir priima sprendimą, kuriuo Elektroninių ryšių įstatymo 98 straipsnyje nustatyta tvarka duoda privalomą nurodymą panaikinti galimybę pasiekti šio kriptoturto operatoriaus interneto svetainę tol, kol šis įvykdo pareigą užsiregistruoti Valstybinėje mokesčių inspekcijoje arba iš naujo užsiregistruoja, jeigu jo registracija buvo panaikinta.
+
+6. Centrinis mokesčių administratorius nedelsdamas, bet ne vėliau kaip per 20 darbo dienų informuoja Europos Komisiją apie kiekvieną kriptoturto operatorių, kuris turi Europos Sąjungoje reziduojančių praneštinų kriptoturto naudotojų, tačiau nevykdo pareigos registruotis Valstybinėje mokesčių inspekcijoje.
+
+7. Duomenis teikiantys kriptoturto paslaugų teikėjai privalo kaupti informaciją apie veiksmus, kurių ėmėsi įgyvendindami šiame Įstatyme nustatytus reikalavimus, susijusius su informacijos apie kriptoturto naudotojus teikimu Valstybinei mokesčių inspekcijai, ir saugoti šią informaciją 5 metus nuo kalendorinių metų, kuriais tie veiksmai įvykdyti, pabaigos.
+
+8. Jeigu kriptoturto naudotojas nepateikia kriptoturto paslaugų teikėjui centrinio mokesčių administratoriaus nustatytos informacijos ir duomenis teikiantis kriptoturto paslaugų teikėjas savo nustatyta tvarka jam yra pateikęs 2 priminimus pateikti nustatytą informaciją, ir nuo to laiko, kai duomenis teikiantis kriptoturto paslaugų teikėjas pateikė pirmąjį priminimą, praėjo 60 dienų, šis kriptoturto paslaugų teikėjas privalo neleisti kriptoturto naudotojui vykdyti praneštinų sandorių. Kai kriptoturto naudotojas, kuriam nebuvo leista vykdyti praneštinų sandorių dėl nustatytos informacijos nepateikimo, pateikia nustatytą informaciją kriptoturto paslaugų teikėjui, šis vėl leidžia kriptoturto naudotojui vykdyti praneštinus sandorius.
+
+9. Jeigu kriptoturto operatorius, užsiregistravęs Valstybinėje mokesčių inspekcijoje pagal šio straipsnio 4 dalį, nevykdo pareigos teikti Valstybinei mokesčių inspekcijai informacijos pagal šio straipsnio 1 dalį, centrinis mokesčių administratorius, pateikęs šiam kriptoturto operatoriui 2 priminimus, ne vėliau kaip per 90 dienų nuo pirmojo priminimo pateikimo dienos, bet ne anksčiau kaip po 30 dienų nuo antrojo priminimo pateikimo dienos priima sprendimą panaikinti šio kriptoturto operatoriaus registraciją tol, kol šis pateiks šiame straipsnyje nurodomą informaciją. Pirmasis priminimas kriptoturto operatoriui vienu iš Įstatymo 164 straipsnyje nurodytų būdų turi būti pateikiamas ne vėliau kaip per 30 dienų nuo nustatytos informacijos teikimo termino pabaigos. Antrasis priminimas turi būti pateikiamas ne vėliau kaip per 30 dienų nuo dienos, kada pirmasis priminimas laikomas įteiktu pagal šio Įstatymo 164 straipsnį.
+
+10. Lietuvos bankas kasmet ne vėliau kaip iki kalendorinių metų gruodžio 31 dienos pateikia centriniam mokesčių administratoriui visų kriptoturto paslaugų teikėjų, veikiančių Lietuvos Respublikoje pagal Reglamento (ES) 2023/1114 59 straipsnį, sąrašą.
+
+11. Centrinis mokesčių administratorius, atsižvelgdamas į Europos Sąjungos teisės aktų, susijusių su informacijos apie kriptoturto naudotojus teikimu, ir Lietuvos Respublikos tarptautinėse sutartyse ar susitarimuose dėl automatinių informacijos apie kriptoturtą mainų nuostatas, nustato šiame straipsnyje nurodytų reikalavimų įgyvendinimo tvarką, be kita ko, detalizuoja, kada ir apie kuriuos asmenis duomenis teikiantys kriptoturto paslaugų teikėjai neturi teikti Valstybinei mokesčių inspekcijai šio straipsnio 1 dalyje nurodytos informacijos, taip pat duomenis teikiančių kriptoturto paslaugų teikėjų atliekamas procedūras, kuriomis siekiama nustatyti kriptoturto naudotojus, apie kuriuos turi būti pranešama, ir atvejus, kada tokių procedūrų nereikia atlikti, šio straipsnio 1 dalyje nurodytos informacijos apimtį ir jos teikimo Valstybinei mokesčių inspekcijai ir kitų valstybių narių kompetentingoms institucijoms tvarką, informacijos apie kriptoturto operatorius, kurie turi Europos Sąjungoje reziduojančių praneštinų kriptoturto naudotojų, tačiau nevykdo pareigos registruotis Valstybinėje mokesčių inspekcijoje, teikimo Europos Komisijai tvarką, kaip tai numatyta šio straipsnio 6 dalyje, kriptoturto operatorių registravimo pagal šio straipsnio 4 dalį ir tokios registracijos panaikinimo tvarką, procedūras, skirtas patikrinti, ar duomenis teikiantys kriptoturto paslaugų teikėjai laikosi šio straipsnio 1 dalyje nurodytų informacijos teikimo, įskaitant veiksmus, kai pateikiama neišsami ar netiksli informacija, reikalavimų.
+
+Papildyta straipsniu:
+[Nr. XV-309](../../pakeitimai/2025/XV-309.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11978
+
+616 straipsnis. Asmens duomenų apsauga
+
+1. Europos Sąjungos valstybių narių finansų sistemas saugant nuo galimos žalos, taip pat mokestinių prievolių vykdymo užtikrinimo ir kovos su sukčiavimu ir mokesčių įstatymų pažeidimų tyrimo tikslais visais atvejais, kiek tai susiję su keitimusi informacija tarp centrinio mokesčių administratoriaus ir užsienio valstybių mokesčių administracijų (kompetentingų institucijų), ribojamos fizinių asmenų teisės, nurodytos Reglamento (ES) 2016/679 13 straipsnio 1 dalies c, d, e ir f punktuose, 13 straipsnio 2 dalies a ir b punktuose, 14 straipsnio 1 dalyje ir 15 straipsnyje. Ribojimai taikomi fiziniams asmenims, kurių asmens duomenis teikia subjektai, nurodyti šio įstatymo 611, 612, 613, 615 straipsniuose, ir tik ta apimtimi, kuria šie subjektai teikia informaciją ir dokumentus centriniam mokesčių administratoriui. Dokumentai ir kita informacija, kuriuose yra asmens duomenų, saugomi einamuosius ir 5 kalendorinius metus nuo šių duomenų gavimo iš subjektų dienos. Siekiant užtikrinti Europos Sąjungos valstybių narių finansų sistemų apsaugą nuo galimos žalos, mokestinių prievolių vykdymą, mokesčių įstatymų pažeidimų tyrimą ir kovojant su sukčiavimu, fiziniai asmenys neinformuojami apie jiems pritaikytą ribojimą.
+
+2. Neatsižvelgiant į šio straipsnio 1 dalį, Valstybinei mokesčių inspekcijai informaciją teikiantys subjektai, nurodyti šio Įstatymo 611, 612 613 ir 615 straipsniuose, bet kokiu atveju prieš pateikdami informaciją Valstybinei mokesčių inspekcijai privalo kiekvieną fizinį asmenį informuoti apie tai, kad, kiek tai susiję su keitimusi informacija automatizuotu būdu, renkami ir užsienio valstybių mokesčių administracijoms (kompetentingoms institucijoms) bei Valstybinei mokesčių inspekcijai perduodami su juo susiję duomenys, ir kiekvienam fiziniam asmeniui iš anksto pateikti visą informaciją, kurią jis turi teisę gauti iš duomenų valdytojo pagal Reglamentą (ES) 2016/679, kad tas fizinis asmuo galėtų pasinaudoti teisėmis į asmens duomenų apsaugą.
+
+Papildyta straipsniu:
+[Nr. XV-309](../../pakeitimai/2025/XV-309.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11978
+
 62 straipsnis. Nurodymo pašalinti aplinkybes ir sąlygas, trukdančias mokesčių administratoriui tinkamai atlikti funkcijas, vykdymas
 
 Asmenys privalo įvykdyti mokesčių administratoriaus nurodymą pašalinti aplinkybes ir sąlygas, trukdančias mokesčių administratoriui tinkamai atlikti funkcijas, per mokesčių administratoriaus nurodytą protingą (optimalų atitinkamiems veiksmams atlikti) terminą, jei įstatymai nenustato ko kita. Tuo atveju, jei nurodyto nurodymo neįmanoma įvykdyti dėl objektyvių priežasčių, asmuo nedelsdamas privalo apie tai informuoti mokesčių administratorių. Apie priimtas priemones mokesčių administratorius turi būti informuojamas per 3 darbo dienas po nurodymų įvykdymo dienos.
 
-63 straipsnis. Nurodymo dėl mokestinės nepriemokos nurašymo iš asmens sąskaitos (sąskaitų) kredito, mokėjimo ir (ar) elektroninių pinigų įstaigoje vykdymas
+63 straipsnis. Nurodymo dėl mokestinės nepriemokos nurašymo iš asmens sąskaitos (sąskaitų) kredito, mokėjimo, elektroninių pinigų įstaigoje ir (ar) valstybės ižde vykdymas
 
-1. Mokesčių administratoriaus nurodymas kredito, mokėjimo ir (ar) elektroninių pinigų įstaigai nurašyti mokestinės nepriemokos sumas iš asmens sąskaitos (sąskaitų) privalo būti įvykdytas visiškai. Šis mokesčių administratoriaus nurodymas turi būti priimamas bei vykdomas ir tuo atveju, kai mokesčių mokėtojo sąskaitoje nėra pinigų arba yra mažesnė pinigų suma negu nurašytina. Tokiu atveju nurašymas turi būti atliekamas tol, kol iš mokesčių mokėtojo sąskaitos (sąskaitų) bus nurašyta visa nurodyme nurodyta suma. Mokesčių administratorius sumažina savo nurodyme, kuris jau pateiktas kredito, mokėjimo ir (ar) elektroninių pinigų įstaigai, numatytą nurašytiną sumą, jei mokestinė nepriemoka iš dalies padengiama kitokiu būdu.
+1. Mokesčių administratoriaus nurodymas kredito, mokėjimo, elektroninių pinigų įstaigai ir (ar) valstybės iždo valdytojui nurašyti mokestinės nepriemokos sumas iš asmens sąskaitos (sąskaitų) privalo būti įvykdytas visiškai. Šis mokesčių administratoriaus nurodymas turi būti priimamas bei vykdomas ir tuo atveju, kai mokesčių mokėtojo sąskaitoje nėra pinigų arba yra mažesnė pinigų suma negu nurašytina. Tokiu atveju nurašymas turi būti atliekamas tol, kol iš mokesčių mokėtojo sąskaitos (sąskaitų) bus nurašyta visa nurodyme nurodyta suma. Mokesčių administratorius sumažina savo nurodyme, kuris jau pateiktas kredito, mokėjimo, elektroninių pinigų įstaigai ir (ar) valstybės iždo valdytojui, numatytą nurašytiną sumą, jei mokestinė nepriemoka iš dalies padengiama kitokiu būdu.
 
-2. Mokesčių administratoriaus nurodymas nurašyti mokestinės nepriemokos sumas iš asmens sąskaitos (sąskaitų) kredito, mokėjimo ir (ar) elektroninių pinigų įstaigai pateikiamas ir vykdomas vadovaujantis Civilinio proceso kodekse nustatyta tvarka.
+2. Mokesčių administratoriaus nurodymas nurašyti mokestinės nepriemokos sumas iš asmens sąskaitos (sąskaitų) kredito, mokėjimo, elektroninių pinigų įstaigai ir (ar) valstybės iždo valdytojui pateikiamas ir vykdomas vadovaujantis Civilinio proceso kodekse nustatyta tvarka.
 
-Straipsnio pakeitimai:
-[Nr. XI-558](../../pakeitimai/2009/XI-558.md), 2009-12-10, Žin., 2009, Nr. 153-6896 (2009-12-28)
-[Nr. XI-1875](../../pakeitimai/2011/XI-1875.md), 2011-12-22, Žin., 2011, Nr. 163-7766 (2011-12-31)
 Straipsnio pakeitimai:
 [Nr. XII-1454](../../pakeitimai/2014/XII-1454.md), 2014-12-16, paskelbta TAR 2014-12-31, i. k. 2014-21202
+[Nr. XV-616](../../pakeitimai/2025/XV-284.md), 2025-11-27, paskelbta TAR 2025-12-02, i. k. 2025-20537
 
 64 straipsnis. Mokesčių mokėtojo identifikacinio numerio naudojimo užtikrinimas
 
 1. Esant galimybei, kredito įstaigos užtikrina, kad mokesčių mokėtojo pateikiamuose mokėjimų nurodymuose pervesti sumas į biudžetą būtų nurodytas mokesčių mokėtojo identifikacinis numeris ir kad identifikacinis numeris būtų perduotas per atsiskaitymo tarp bankų sistemą.
 
-2. Mokėjimo ir elektroninių pinigų įstaigoms mutatis mutandis taikomos šio straipsnio 1 dalies nuostatos.
+2. Mokėjimo, elektroninių pinigų įstaigoms ir valstybės iždo valdytojui mutatis mutandis taikomos šio straipsnio 1 dalies nuostatos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-616](../../pakeitimai/2025/XV-284.md), 2025-11-27, paskelbta TAR 2025-12-02, i. k. 2025-20537
 
 Straipsnio pakeitimai:
 [Nr. XI-558](../../pakeitimai/2009/XI-558.md), 2009-12-10, Žin., 2009, Nr. 153-6896 (2009-12-28)
@@ -1338,9 +1468,13 @@ Straipsnio pakeitimai:
 
 3) kai, remiantis šio Įstatymo 611 straipsniu, mokesčių administratorius mokesčius apskaičiuoja ar perskaičiuoja pagal automatinių informacijos mainų pagrindu gautą informaciją;
 
-4) kai mokestis apskaičiuojamas ar perskaičiuojamas taikant Lietuvos Respublikos pelno mokesčio įstatymo 40 straipsnio 2 dalį, taip pat tikrinant Pelno mokesčio įstatymo 5 straipsnio 7 dalies ir 461 straipsnio taikymo pagrįstumą. Šiuo atveju apskaičiuoti ar perskaičiuoti mokestį už ilgesnį negu šio straipsnio 1 dalyje numatytas terminas galima tik tiek, kiek tai susiję su šiame punkte nurodytąja aplinkybe;
+4) kai mokestis apskaičiuojamas ar perskaičiuojamas taikant Pelno mokesčio įstatymo 40 straipsnio 2 dalį, taip pat tikrinant Pelno mokesčio įstatymo 5 straipsnio 7 dalies ir 461 straipsnio taikymo pagrįstumą. Šiuo atveju apskaičiuoti ar perskaičiuoti mokestį už ilgesnį negu šio straipsnio 1 dalyje numatytas terminas galima tik tiek, kiek tai susiję su šiame punkte nurodytąja aplinkybe;
+Straipsnio punkto pakeitimai:
+[Nr. XV-309](../../pakeitimai/2025/XV-309.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11978
 
-5) kai siekiama įrodyti skolų beviltiškumą ir pastangas susigrąžinti šias skolas pagal Pridėtinės vertės mokesčio įstatymo 891 straipsnį, Lietuvos Respublikos gyventojų pajamų mokesčio įstatymo 18 straipsnį, Pelno mokesčio įstatymo 25 straipsnį. Šiuo atveju apskaičiuoti ar perskaičiuoti mokestį už ilgesnį negu šio straipsnio 1 dalyje numatytas terminas galima tik tiek, kiek tai susiję su šiame punkte nurodytąja aplinkybe;
+5) kai siekiama įrodyti skolų beviltiškumą ir pastangas susigrąžinti šias skolas pagal Pridėtinės vertės mokesčio įstatymo 891 straipsnį, Gyventojų pajamų mokesčio įstatymo 18 straipsnį, Pelno mokesčio įstatymo 25 straipsnį. Šiuo atveju apskaičiuoti ar perskaičiuoti mokestį už ilgesnį negu šio straipsnio 1 dalyje numatytas terminas galima tik tiek, kiek tai susiję su šiame punkte nurodytąja aplinkybe;
+Straipsnio punkto pakeitimai:
+[Nr. XV-309](../../pakeitimai/2025/XV-309.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11978
 
 6) kai mokestis apskaičiuojamas ar perskaičiuojamas teismui pripažinus mokesčio mokėtojo bankrotą tyčiniu;
 
@@ -1371,9 +1505,14 @@ Straipsnio pakeitimai:
 
 71 straipsnis. Susitarimas dėl mokesčio dydžio
 
-1. Mokesčių administratorius ir mokesčių mokėtojas gali pasirašyti susitarimą dėl mokesčio ir su juo susijusių sumų dydžio, jei, apskaičiuojant mokesčius, nė viena iš šalių neturi pakankamai įrodymų savo apskaičiavimams pagrįsti. Pasirašius tokį susitarimą, mokesčių mokėtojas praranda teisę ginčyti mokesčio apskaičiavimo teisingumą, o mokesčių administratorius – apskaičiuoti didesnę sumą negu nurodyta susitarime. Minėtas susitarimas gali būti pasirašytas mokestinio tyrimo ar mokestinio patikrinimo metu, taip pat visų mokestinių ginčų nagrinėjimo etapų metu.
+1. Mokesčių administratorius ir mokesčių mokėtojas centrinio mokesčių administratoriaus nustatyta tvarka gali pasirašyti susitarimą dėl mokesčio ir su juo susijusių sumų dydžio, jei, apskaičiuojant mokesčius, nė viena iš šalių neturi pakankamai įrodymų savo apskaičiavimams pagrįsti. Pasirašius tokį susitarimą, mokesčių mokėtojas praranda teisę ginčyti mokesčio apskaičiavimo teisingumą, o mokesčių administratorius – apskaičiuoti didesnę sumą, negu nurodyta susitarime. Minėtas susitarimas gali būti pasirašytas mokestinio tyrimo ar mokestinio patikrinimo metu, taip pat visų mokestinių ginčų nagrinėjimo etapų metu.
 
-2. Šio straipsnio nuostatos netaikomos administruojant muitus.
+2. Kai inicijuojamas šio straipsnio 1 dalyje nurodytas susitarimas, centrinis mokesčių administratorius arba Mokestinių ginčų komisija stabdo pastabų dėl patikrinimo akto arba mokestinio ginčo nagrinėjimą. Pastabų dėl patikrinimo akto arba mokestinio ginčo nagrinėjimas tęsiamas, jeigu nepasirašomas šio straipsnio 1 dalyje nurodytas susitarimas. Pasirašius šio straipsnio 1 dalyje nurodytą susitarimą, pastabų dėl patikrinimo akto arba mokestinio ginčo nagrinėjimas nutraukiamas.
+
+3. Šio straipsnio nuostatos netaikomos administruojant muitus.
+
+Straipsnio pakeitimai:
+[Nr. XV-309](../../pakeitimai/2025/XV-309.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11978
 
 72 straipsnis. Mokesčio apskaičiavimas pagal kitų valstybės institucijų dokumentus
 
@@ -1729,7 +1868,9 @@ MOKESTINĖS PRIEVOLĖS ĮVYKDYMO UŽTIKRINIMAS
 
 2) turto areštas;
 
-3) nurodymas kredito, mokėjimo ar elektroninių pinigų įstaigai nutraukti pinigų išdavimą ir pervedimą iš mokesčių mokėtojo sąskaitos (sąskaitų);
+3) nurodymas kredito, mokėjimo, elektroninių pinigų įstaigai ar valstybės iždo valdytojui nutraukti pinigų išdavimą ir pervedimą iš mokesčių mokėtojo sąskaitos (sąskaitų);
+Straipsnio punkto pakeitimai:
+[Nr. XV-616](../../pakeitimai/2025/XV-284.md), 2025-11-27, paskelbta TAR 2025-12-02, i. k. 2025-20537
 
 4) hipoteka ar įkeitimas;
 
@@ -1842,17 +1983,15 @@ Straipsnio dalies pakeitimai:
 
 6. Mokesčių administratoriaus vykdomam turto areštui mutatis mutandis taikomos Civilinio proceso kodekso XLVIII skyriaus 675 straipsnio 1, 2, 4 ir 5 dalyse, 677, 678, 679, 680, 683, 684 straipsniuose, 686 straipsnio 1 ir 2 dalyse bei 688 straipsnyje nustatytos taisyklės. Šiuo atveju mokesčių administratoriaus pareigūnas turi visas teises ir pareigas dėl mokesčių mokėtojo ir trečiųjų asmenų, kaip ir šio kodekso nustatyta tvarka turtą areštuojantis antstolis.
 
-102 straipsnis. Nurodymas kredito, mokėjimo ir (ar) elektroninių pinigų įstaigai nutraukti pinigų išdavimą iš mokesčių mokėtojo sąskaitos (sąskaitų)
+102 straipsnis. Nurodymas kredito, mokėjimo, elektroninių pinigų įstaigai ir (ar) valstybės iždo valdytojui nutraukti pinigų išdavimą iš mokesčių mokėtojo sąskaitos (sąskaitų)
 
-1. Mokesčių administratorius turi teisę duoti nurodymus nutraukti pinigų išdavimą ir pervedimą iš mokesčių mokėtojo sąskaitos (sąskaitų), jeigu mokesčių mokėtojas neleidžia patikrinti, ar teisingai apskaičiuoti ir sumokėti mokesčiai, arba jeigu dėl mokesčių mokėtojo yra priimtas sprendimas nurašyti mokestinės nepriemokos sumas iš asmens sąskaitos (sąskaitų) kredito, mokėjimo ir (ar) elektroninių pinigų įstaigoje.
+1. Mokesčių administratorius turi teisę duoti nurodymus nutraukti pinigų išdavimą ir pervedimą iš mokesčių mokėtojo sąskaitos (sąskaitų), jeigu mokesčių mokėtojas neleidžia patikrinti, ar teisingai apskaičiuoti ir sumokėti mokesčiai, arba jeigu dėl mokesčių mokėtojo yra priimtas sprendimas nurašyti mokestinės nepriemokos sumas iš asmens sąskaitos (sąskaitų) kredito, mokėjimo, elektroninių pinigų įstaigoje ir (ar) valstybės ižde.
 
 2. Tuo atveju, kai duodamas šio straipsnio 1 dalyje arba šio Įstatymo 63 straipsnyje numatytą nurodymą mokesčių administratorius nurodo, kad asmuo gali vykdyti tam tikras operacijas sąskaitoje (sąskaitose), turi būti nurodyta konkreti lėšų suma, kuri per vieną kalendorinį mėnesį gali būti panaudota mokėjimams atlikti.
 
 Straipsnio pakeitimai:
-[Nr. XI-558](../../pakeitimai/2009/XI-558.md), 2009-12-10, Žin., 2009, Nr. 153-6896 (2009-12-28)
-[Nr. XI-1875](../../pakeitimai/2011/XI-1875.md), 2011-12-22, Žin., 2011, Nr. 163-7766 (2011-12-31)
-Straipsnio pakeitimai:
 [Nr. XII-1454](../../pakeitimai/2014/XII-1454.md), 2014-12-16, paskelbta TAR 2014-12-31, i. k. 2014-21202
+[Nr. XV-616](../../pakeitimai/2025/XV-284.md), 2025-11-27, paskelbta TAR 2025-12-02, i. k. 2025-20537
 
 103 straipsnis. Hipoteka (įkeitimas)
 
@@ -1958,15 +2097,17 @@ Straipsnio pakeitimai:
 
 1. Mokestinė nepriemoka priverstinai gali būti išieškoma:
 
-1) duodant kredito, mokėjimo ir (ar) elektroninių pinigų įstaigai nurodymą nurašyti mokestinės nepriemokos sumas iš asmens sąskaitos (sąskaitų). Šis nurodymas vykdomas šio Įstatymo 63 straipsnyje nustatyta tvarka;
+1) duodant kredito, mokėjimo, elektroninių pinigų įstaigai ir (ar) valstybės iždo valdytojui nurodymą nurašyti mokestinės nepriemokos sumas iš asmens sąskaitos (sąskaitų). Šis nurodymas vykdomas šio Įstatymo 63 straipsnyje nustatyta tvarka;
 Straipsnio punkto pakeitimai:
 [Nr. XII-1454](../../pakeitimai/2014/XII-1454.md), 2014-12-16, paskelbta TAR 2014-12-31, i. k. 2014-21202
+[Nr. XV-616](../../pakeitimai/2025/XV-284.md), 2025-11-27, paskelbta TAR 2025-12-02, i. k. 2025-20537
 
 2) pateikiant laiduotojui arba garantui reikalavimą įvykdyti mokesčių mokėtojo prievolę ir už mokesčių mokėtoją sumokėti mokestinę nepriemoką (jeigu mokestinės prievolės įvykdymas užtikrintas laidavimu arba garantija);
 
-3) duodant kredito, mokėjimo ir (ar) elektroninių pinigų įstaigai nurodymą nurašyti mokestinės nepriemokos sumas iš laiduotojo arba garanto sąskaitos (sąskaitų), jeigu laiduotojas arba garantas nevykdo šio straipsnio 2 punkto reikalavimo. Šis nurodymas vykdomas šio Įstatymo 63 straipsnyje nustatyta tvarka;
+3) duodant kredito, mokėjimo, elektroninių pinigų įstaigai ir (ar) valstybės iždo valdytojui nurodymą nurašyti mokestinės nepriemokos sumas iš laiduotojo arba garanto sąskaitos (sąskaitų), jeigu laiduotojas arba garantas nevykdo šio straipsnio 2 punkto reikalavimo. Šis nurodymas vykdomas šio Įstatymo 63 straipsnyje nustatyta tvarka;
 Straipsnio punkto pakeitimai:
 [Nr. XII-1454](../../pakeitimai/2014/XII-1454.md), 2014-12-16, paskelbta TAR 2014-12-31, i. k. 2014-21202
+[Nr. XV-616](../../pakeitimai/2025/XV-284.md), 2025-11-27, paskelbta TAR 2025-12-02, i. k. 2025-20537
 
 4) priimant sprendimą dėl priverstinio mokestinės nepriemokos išieškojimo iš mokesčių mokėtojo, laiduotojo arba garanto turto. Šį sprendimą vykdo antstoliai Civilinio proceso kodekso nustatyta tvarka;
 
@@ -2755,7 +2896,9 @@ Papildyta straipsnio punktu:
 
 1. Skundas dėl mokestinio ginčo Mokestinių ginčų komisijai paduodamas per centrinį mokesčių administratorių.
 
-2. Centrinis mokesčių administratorius per 3 darbo dienas nuo skundo gavimo dienos parengia mokestinio ginčo bylą ir perduoda ją Mokestinių ginčų komisijai. Mokesčių mokėtojas ir mokesčių administratorius turi teisę Mokestinių ginčų komisijoje susipažinti su byloje esančia medžiaga.
+2. Centrinis mokesčių administratorius per 3 darbo dienas nuo skundo gavimo dienos parengia mokestinio ginčo bylą ir perduoda ją Mokestinių ginčų komisijai. Mokesčių mokėtojas ir mokesčių administratorius turi teisę Mokestinių ginčų komisijoje susipažinti su mokestinio ginčo byloje esančia medžiaga. Mokesčių mokėtojas turi teisę gauti mokamas mokestinio ginčo bylos dokumentų kopijas ir (arba) skaitmenines kopijas, išskyrus atvejus, kai dokumentų duomenys sudaro valstybės, tarnybos, profesinę, komercinę ar kitą įstatymų saugomą paslaptį. Mokesčių mokėtojo prašymu mokestinio ginčo bylos dokumentų kopijos ir (arba) skaitmeninės kopijos gaunamos mokesčių mokėtojui atvykus į Mokestinių ginčų komisiją arba gali būti jam išsiunčiamos registruotu laišku arba elektroninių ryšių priemonėmis. Mokestinio ginčo bylos dokumentų kopijų ir (arba) skaitmeninių kopijų pateikimo tvarką, taip pat šių kopijų įkainius, kurių dydžiai negali viršyti įkainių, nustatytų Ikiteisminio tyrimo įstaigose, prokuratūrose ir teismuose esančių baudžiamųjų bylų ir jose esančių dokumentų kopijų, teismuose esančių administracinių, civilinių bylų ir jose esančių dokumentų kopijų įkainių nustatymo ir mokėjimo už bylos medžiagos kopijas tvarkos apraše, patvirtintame Lietuvos Respublikos Vyriausybės 2004 m. lapkričio 3 d. nutarimu Nr. 1368 „Dėl Ikiteisminio tyrimo įstaigose, prokuratūrose ir teismuose esančių baudžiamųjų bylų ir jose esančių dokumentų kopijų, teismuose esančių administracinių, civilinių bylų ir jose esančių dokumentų kopijų įkainių nustatymo ir mokėjimo už bylos medžiagos kopijas tvarkos aprašo patvirtinimo“, ir mokėjimo už šias kopijas tvarką nustato Mokestinių ginčų komisija.
+Straipsnio dalies pakeitimai:
+[Nr. XV-309](../../pakeitimai/2025/XV-309.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11978
 
 3. Mokestinių ginčų komisija sprendimą dėl skundo dėl mokestinio ginčo priima per 60 dienų nuo skundo gavimo dienos. Mokesčių mokėtojo prašymu šis terminas Mokestinių ginčų komisijos sprendimu gali būti sutrumpinamas iki 30 dienų. Apie tai turi būti raštu pranešta skundą padavusiam mokesčių mokėtojui bei centriniam mokesčių administratoriui.
 
@@ -2809,6 +2952,10 @@ Straipsnio dalies pakeitimai:
 [Nr. XIV-1598](../../pakeitimai/2023/XIV-1598.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25172
 
 5. Centrinis mokesčių administratorius Mokestinių ginčų komisijos sprendimą teismui, taip pat teismo sprendimą aukštesnės instancijos teismui skundžia atsižvelgdamas į finansų ministro patvirtintus sprendimų dėl mokestinių ginčų apskundimo ekonominio tikslingumo kriterijus.
+
+6. Skundą nagrinėjantis teismas, atsižvelgdamas į padaryto mokesčių įstatymo pažeidimo pobūdį, mastą, atsakomybę lengvinančias ir kitas reikšmingas aplinkybes, dėl kurių asmeniui skirta bauda akivaizdžiai per didelė ir neproporcinga (neadekvati) jo padarytam mokesčių įstatymo pažeidimui ir dėl to neteisinga, turi teisę skirti mažesnio, negu nustatyta šio Įstatymo 139 straipsnyje ar specialiajame mokesčio įstatyme, dydžio baudą.
+Papildyta straipsnio dalimi:
+[Nr. XV-309](../../pakeitimai/2025/XV-309.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11978
 
 160 straipsnis. Mokestinių ginčų bylų proceso atnaujinimas
 
@@ -3068,7 +3215,9 @@ priedas
 
 1. 2010 m. kovo 16 d. Tarybos direktyva 2010/24/ES dėl savitarpio pagalbos vykdant reikalavimus, susijusius su mokesčiais, muitais ir kitomis priemonėmis.
 
-2. 2011 m. vasario 15 d. Tarybos direktyva 2011/16/ES dėl administracinio bendradarbiavimo apmokestinimo srityje ir panaikinanti Direktyvą 77/799/EEB su paskutiniais pakeitimais, padarytais 2021 m. kovo 22 d. Tarybos direktyva (ES) 2021/514.
+2. 2011 m. vasario 15 d. Tarybos direktyva 2011/16/ES dėl administracinio bendradarbiavimo apmokestinimo srityje ir panaikinanti Direktyvą 77/799/EEB su paskutiniais pakeitimais, padarytais 2023 m. spalio 17 d. Tarybos direktyva (ES) 2023/2226.
+Punkto pakeitimai:
+[Nr. XV-309](../../pakeitimai/2025/XV-309.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11978
 
 3. 2015 m. gegužės 20 d. Europos Parlamento ir Tarybos direktyva (ES) 2015/849 dėl finansų sistemos naudojimo pinigų plovimui ar teroristų finansavimui prevencijos, kuria iš dalies keičiamas Europos Parlamento ir Tarybos reglamentas (ES) Nr. 648/2012 ir panaikinama Europos Parlamento ir Tarybos direktyva 2005/60/EB bei Komisijos direktyva 2006/70/EB, su paskutiniais pakeitimais, padarytais 2018 m. gegužės 30 d. Europos Parlamento ir Tarybos direktyva (ES) 2018/843.
 
@@ -3430,3 +3579,18 @@ Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 1, 2, 14, 2
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-309](../../pakeitimai/2025/XV-309.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11978
 Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 2, 37-1, 38, 39, 40-1, 48, 61-2, 68, 71, 88, 100, 108, 140, 141, 148, 155, 159 straipsnių ir priedo pakeitimo ir Įstatymo papildymo 37-2, 61-5 ir 61-6 straipsniais įstatymas
+
+46.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-284](../../pakeitimai/2025/XV-284.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11280
+Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 13 straipsnio pakeitimo įstatymas
+
+47.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-532](../../pakeitimai/2025/XV-284.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19764
+Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 33, 39 ir 93 straipsnių pakeitimo įstatymas
+
+48.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-616](../../pakeitimai/2025/XV-284.md), 2025-11-27, paskelbta TAR 2025-12-02, i. k. 2025-20537
+Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 33, 63, 64, 95, 102 ir 106 straipsnių pakeitimo įstatymas
