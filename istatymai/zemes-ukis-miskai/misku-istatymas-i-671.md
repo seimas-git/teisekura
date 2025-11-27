@@ -219,6 +219,10 @@ Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIII-628](../../pakeitimai/2017/XIII-628.md), 2017-07-11, paskelbta TAR 2017-07-14, i. k. 2017-12233
 [Nr. XIII-3198](../../pakeitimai/2020/XIII-3198.md), 2020-06-26, paskelbta TAR 2020-07-09, i. k. 2020-15391
 
+36. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos gynybos ir saugumo pramonės įstatyme, Lietuvos Respublikos investicijų įstatyme, Lietuvos Respublikos saugomų teritorijų įstatyme, Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatyme, Lietuvos Respublikos teritorijų planavimo įstatyme ir Lietuvos Respublikos žemės įstatyme.
+Papildyta straipsnio dalimi:
+[Nr. XV-628](../../pakeitimai/2025/XV-628.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20829
+
 Straipsnio pakeitimai:
 [Nr. IX-1925](../../pakeitimai/2003/IX-1925.md), 2003-12-18, Žin., 2003, Nr. 123-5593 (2003-12-30)
 [Nr. X-119](../../pakeitimai/2005/X-119.md), 2005-02-15, Žin., 2005, Nr. 31-977 (2005-03-05)
@@ -720,13 +724,17 @@ Papildyta straipsniu:
 
 1. Miško žemės pavertimo kitomis naudmenomis tvarką nustato Vyriausybė. Miško žemė gali būti paverčiama kitomis naudmenomis tik šiame įstatyme nustatytais išimtiniais atvejais:
 
-1) valstybei svarbiems projektams įgyvendinti;
+1) valstybei svarbiems projektams, stambiam projektui, Vyriausybės nutarimu pripažintam užtikrinančiu neatidėliotinus valstybės saugumo ir gynybos poreikius, arba gynybos ir saugumo pramonės projektams, arba gynybos ir saugumo pramonės produktų gamybos vystymo projektams įgyvendinti;
+Straipsnio punkto pakeitimai:
+[Nr. XV-628](../../pakeitimai/2025/XV-628.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20829
 
 2) inžinerinės infrastruktūros teritorijoms, apimančioms komunikacinius koridorius, inžinerinius tinklus, susisiekimo komunikacijas ir aptarnavimo objektus, formuoti;
 
 3) visuomeninės paskirties, bendrojo naudojimo ir atskirųjų želdynų teritorijoms formuoti;
 
-4) naudingųjų iškasenų eksploatavimo teritorijoms formuoti ir naudoti, kai nėra galimybės šių iškasenų eksploatuoti ne miško žemėje savivaldybės teritorijoje arba kai baigiamas eksploatuoti pradėtas naudoti telkinys ar jo dalis, dėl kurių yra išduotas leidimas naudoti naudingąsias iškasenas;
+4) naudingųjų iškasenų eksploatavimo teritorijoms formuoti ir naudoti ne miestų ir miestelių administracinėse ribose, kai nėra galimybės šių iškasenų eksploatuoti ne miško žemėje savivaldybės teritorijoje arba kai baigiamas eksploatuoti pradėtas naudoti telkinys ar jo dalis, dėl kurių yra išduotas leidimas naudoti naudingąsias iškasenas;
+Straipsnio punkto pakeitimai:
+[Nr. XV-628](../../pakeitimai/2025/XV-628.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20829
 
 5) teritorijose, skirtose valstybės sienos apsaugos tikslams ir krašto apsaugos tikslams;
 Straipsnio punkto pakeitimai:
@@ -750,9 +758,10 @@ Straipsnio punkto pakeitimai:
 
 3) III grupės – draustinių miškuose ir valstybinių rezervatų apsaugos zonų miškuose, išskyrus šio straipsnio 1 dalies 1, 3, 5, 7 ir 9 punktuose nustatytus atvejus;
 
-4) kituose miškuose, esančiuose vieno kilometro atstumu nuo Baltijos jūros ir Kuršių marių, II grupės rekreaciniuose miškuose ir III grupės vandens telkinių apsaugos zonų, laukų apsauginiuose ir valstybinių parkų apsaugos zonų miškuose, išskyrus šio straipsnio 1 dalies 1, 2, 3, 7, 8, 9 punktuose nurodytus atvejus ir šio straipsnio 1 dalies 4 punkte nurodytą atvejį, kai baigiama eksploatuoti šiuo metu naudojamo telkinio dalis, dėl kurios yra išduotas leidimas naudoti naudingąsias iškasenas, ir nėra galimybės tęsti telkinio eksploatavimo ne miško žemėje, jeigu atitinkamų objektų statyba ar atitinkamų teritorijų formavimas numatytas bendruosiuose planuose ar valstybei svarbių projektų teritorijų planavimo dokumentuose arba šių saugomų teritorijų specialiojo teritorijų planavimo dokumentuose. Šiame punkte nustatyti draudimai ir apribojimai netaikomi miško žemę paverčiant kitomis naudmenomis šio straipsnio 1 dalies 5 punkte nustatytu atveju.
+4) kituose miškuose, esančiuose vieno kilometro atstumu nuo Baltijos jūros ir Kuršių marių, II grupės rekreaciniuose miškuose ir III grupės vandens telkinių apsaugos zonų, laukų apsauginiuose ir valstybinių parkų apsaugos zonų miškuose, išskyrus šio straipsnio 1 dalies 1, 2, 3, 7, 8, 9 punktuose nurodytus atvejus, jeigu atitinkamų objektų statyba ar atitinkamų teritorijų formavimas numatytas bendruosiuose planuose ar valstybei svarbių projektų teritorijų planavimo dokumentuose arba šių saugomų teritorijų specialiojo teritorijų planavimo dokumentuose. Šiame punkte nustatyti draudimai ir apribojimai netaikomi miško žemę paverčiant kitomis naudmenomis šio straipsnio 1 dalies 5 punkte nustatytu atveju.
 Straipsnio punkto pakeitimai:
 [Nr. XIII-1404](../../pakeitimai/2018/XIII-1404.md), 2018-06-29, paskelbta TAR 2018-07-05, i. k. 2018-11465
+[Nr. XV-628](../../pakeitimai/2025/XV-628.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20829
 
 Straipsnio dalies pakeitimai:
 [Nr. XIII-616](../../pakeitimai/2017/XIII-616.md), 2017-07-11, paskelbta TAR 2017-07-17, i. k. 2017-12308
@@ -773,7 +782,9 @@ Straipsnio punkto pakeitimai:
 
 5. Miško žemės pavertimas kitomis naudmenomis turi būti suplanuotas vietovės lygmens bendruosiuose planuose arba specialiojo teritorijų planavimo dokumentuose, arba detaliuosiuose planuose, arba žemės valdos projektuose.
 
-6. Miško žemę paversti kitomis naudmenomis valstybinės reikšmės miškuose galima tik po to, kai miško žemės pavertimas kitomis naudmenomis suplanuotas vietovės lygmens bendruosiuose planuose arba specialiojo teritorijų planavimo dokumentuose, arba detaliuosiuose planuose ir Vyriausybė priima nutarimą dėl tam tikrų valstybinės reikšmės miškų plotų išbraukimo iš valstybinės reikšmės miškų plotų.
+6. Miško žemę paversti kitomis naudmenomis valstybinės reikšmės miškuose galima tik kai miško žemės pavertimas kitomis naudmenomis suplanuotas vietovės lygmens bendruosiuose planuose arba specialiojo teritorijų planavimo dokumentuose, arba detaliuosiuose planuose, arba specialiosios paskirties projektuose ir Vyriausybė priima nutarimą išbraukti tam tikrus valstybinės reikšmės miškų plotus iš valstybinės reikšmės miškų plotų.
+Straipsnio dalies pakeitimai:
+[Nr. XV-628](../../pakeitimai/2025/XV-628.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20829
 
 7. Kai miško žemę planuojama paversti kitomis naudmenomis, pirmenybė teikiama tai miško žemei, kuri neapaugusi mišku (kirtavietės, žuvę medynai, miško aikštės) ir kurioje auga mažo skalsumo stichinių veiksnių sudarkyti ar kitaip išretėję medynai. Visais atvejais turi būti atsižvelgiama į miškų aplinkosaugos reikšmę.
 
@@ -792,9 +803,11 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XIII-616](../../pakeitimai/2017/XIII-616.md), 2017-07-11, paskelbta TAR 2017-07-17, i. k. 2017-12308
 
-13. Jeigu šio straipsnio 1 dalies 1 punkte nurodyti atvejai yra numatyti bendruosiuose planuose ar valstybei svarbių projektų teritorijų planavimo dokumentuose, miško žemė gali būti paverčiama kitomis naudmenomis ir netaikant šio straipsnio 5 ir 6 dalyse nustatytų reikalavimų, kai tai reikalinga valstybei svarbiems projektams įgyvendinti ir kai Vyriausybė priima nutarimą dėl tam tikrų valstybinės miško žemės plotų pavertimo kitomis naudmenomis, o jeigu tai valstybinės reikšmės miškai, – ir nutarimą dėl tam tikrų valstybinės reikšmės miškų plotų išbraukimo iš valstybinės reikšmės miškų plotų.
+13. Jeigu šio straipsnio 1 dalies 1 punkte nurodyti atvejai numatyti bendruosiuose planuose ar valstybei svarbių projektų teritorijų planavimo dokumentuose, miško žemė gali būti paverčiama kitomis naudmenomis ir netaikant šio straipsnio 5 ir 6 dalyse nustatytų reikalavimų, kai tai reikalinga valstybei svarbiems projektams, stambiam projektui, Vyriausybės nutarimu pripažintam užtikrinančiu neatidėliotinus valstybės saugumo ir gynybos poreikius, arba gynybos ir saugumo pramonės projektams, arba gynybos ir saugumo pramonės produktų gamybos vystymo projektams įgyvendinti ir kai Vyriausybė priima nutarimą paversti tam tikrus miško žemės plotus kitomis naudmenomis, jeigu tai valstybinės reikšmės miškai, – ir nutarimą išbraukti tam tikrus valstybinės reikšmės miškų plotus iš valstybinės reikšmės miškų plotų.
 Papildyta straipsnio dalimi:
 [Nr. XIII-1988](../../pakeitimai/2019/XIII-1988.md), 2019-03-14, paskelbta TAR 2019-03-25, i. k. 2019-04584
+Straipsnio dalies pakeitimai:
+[Nr. XV-628](../../pakeitimai/2025/XV-628.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20829
 
 Straipsnio pakeitimai:
 Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
@@ -1275,3 +1288,8 @@ Lietuvos Respublikos miškų įstatymo Nr. I-671 2 ir 4 straipsnių pakeitimo į
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2379](../../pakeitimai/2023/XIV-2336.md), 2023-12-14, paskelbta TAR 2023-12-23, i. k. 2023-25330
 Lietuvos Respublikos miškų įstatymo Nr. I-671 2, 3, 7, 10-1, 12 straipsnių pakeitimo ir Įstatymo papildymo 10-2 straipsniu įstatymas
+
+26.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-628](../../pakeitimai/2025/XV-628.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20829
+Lietuvos Respublikos miškų įstatymo Nr. I-671 2 ir 11 straipsnių pakeitimo įstatymas
