@@ -2230,3 +2230,8 @@ Lietuvos Respublikos valstybinio socialinio draudimo įstatymo Nr. I-1336 7, 15 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-347](../../pakeitimai/2025/XV-347.md), 2025-06-26, paskelbta TAR 2025-06-30, i. k. 2025-12013
 Lietuvos Respublikos valstybinio socialinio draudimo įstatymo Nr. I-1336 32, 41 straipsnių pakeitimo ir Įstatymo papildymo 40-1 straipsniu įstatymas
+
+58.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-570](../../pakeitimai/2025/XV-570.md), 2025-11-20, paskelbta TAR 2025-11-28, i. k. 2025-20157
+Lietuvos Respublikos valstybinio socialinio draudimo įstatymo Nr. I-1336 7, 15 ir 39 straipsnių pakeitimo įstatymo Nr. XV-350 4 straipsnio pakeitimo įstatymas
