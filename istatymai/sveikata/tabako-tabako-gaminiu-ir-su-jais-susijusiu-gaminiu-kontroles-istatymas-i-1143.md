@@ -1143,9 +1143,10 @@ Straipsnio pakeitimai:
 
 171 straipsnis. Elektroninių cigarečių, elektroninių cigarečių pildyklių ir rūkomųjų žolinių gaminių reklamos draudimas
 
-1. Lietuvos Respublikoje elektroninių cigarečių, elektroninių cigarečių pildyklių ir rūkomųjų žolinių gaminių reklama (įskaitant interneto svetainėse pateiktas jų kainas), taip pat paslėpta elektroninių cigarečių, elektroninių cigarečių pildyklių ir rūkomųjų žolinių gaminių reklama draudžiama.
+1. Lietuvos Respublikoje elektroninių cigarečių, elektroninių cigarečių pildyklių ir rūkomųjų žolinių gaminių reklama (įskaitant interneto svetainėse pateiktas jų kainas, mobiliosiose programėlėse ir socialiniuose tinkluose paskelbtus pranešimus apie jų pardavimą), taip pat paslėpta elektroninių cigarečių, elektroninių cigarečių pildyklių ir rūkomųjų žolinių gaminių reklama draudžiama.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-3378](../../pakeitimai/2020/XIII-3378.md), 2020-11-05, paskelbta TAR 2020-11-20, i. k. 2020-24525
+[Nr. XV-578](../../pakeitimai/2025/XV-578.md), 2025-11-20, paskelbta TAR 2025-11-28, i. k. 2025-20159
 
 2. Lietuvos Respublikoje komerciniai pranešimai teikiant informacinės visuomenės paslaugas, spaudoje ir kituose spausdintiniuose leidiniuose, išskyrus leidinius, kurie skirti išimtinai prekybos elektroninėmis cigaretėmis, elektroninių cigarečių pildyklėmis ir (ar) rūkomaisiais žoliniais gaminiais specialistams, ir leidinius, kurie yra spausdinami ir leidžiami užsienio valstybėse, kuriose šie leidiniai nėra iš esmės skirti Europos Sąjungos rinkai, tiesioginės ar netiesioginės elektroninių cigarečių, elektroninių cigarečių pildyklių ir rūkomųjų žolinių gaminių reklamos tikslais yra draudžiami.
 
@@ -1191,10 +1192,11 @@ Pakeistas straipsnio pavadinimas:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-295](../../pakeitimai/2021/XIV-295.md), 2021-05-13, paskelbta TAR 2021-05-27, i. k. 2021-11763
 
-2. Lietuvos Respublikoje juridiniams asmenims ir užsienio juridinių asmenų filialams, kurie gamina tabako gaminius ir (ar) su jais susijusius gaminius arba kurių pagrindinė veikla yra prekyba tabako gaminiais ir (ar) su jais susijusiais gaminiais, draudžiama bet kokia forma ir bet kokiomis priemonėmis remti visus renginius, veiklas, asmenis ir visuomenės informavimo priemones. Šioje dalyje nurodytiems subjektams leidžiama teikti valstybės institucijoms ir įstaigoms paramą, skirtą kovai su tabako gaminių ir (ar) su jais susijusių gaminių kontrabanda ir nelegalia prekyba, vadovaujantis Lietuvos Respublikos labdaros ir paramos įstatymu.
+2. Lietuvos Respublikoje juridiniams asmenims ir užsienio juridinių asmenų filialams, kurie gamina tabako gaminius ir (ar) su jais susijusius gaminius arba kurių pagrindinė veikla yra prekyba tabako gaminiais ir (ar) su jais susijusiais gaminiais, draudžiama bet kokia forma ir bet kokiomis priemonėmis remti visus renginius, veiklas, asmenis ir visuomenės informavimo priemones. Šioje dalyje nurodytiems subjektams leidžiama teikti valstybės institucijoms ir įstaigoms bei valstybinėms ir savivaldybių mokykloms paramą, skirtą kovai su tabako gaminių ir (ar) su jais susijusių gaminių kontrabanda, nelegalia prekyba, draudžiama reklama bei pagal šį įstatymą draudžiamu elektroninių cigarečių ir elektroninių cigarečių pildyklių vartojimu ar turėjimu vadovaujantis Lietuvos Respublikos labdaros ir paramos įstatymu.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-69](../../pakeitimai/2016/XIII-69.md), 2016-12-08, paskelbta TAR 2016-12-14, i. k. 2016-28885
 [Nr. XIV-2403](../../pakeitimai/2023/XIV-1620.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25915
+[Nr. XV-578](../../pakeitimai/2025/XV-578.md), 2025-11-20, paskelbta TAR 2025-11-28, i. k. 2025-20159
 
 Straipsnio pakeitimai:
 [Nr. X-390](../../pakeitimai/2005/X-390.md), 2005-11-15, Žin., 2005, Nr. 142-5105 (2005-12-03)
@@ -1898,3 +1900,8 @@ Lietuvos Respublikos tabako, tabako gaminių ir su jais susijusių gaminių kont
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-3163](../../pakeitimai/2024/XIV-3163.md), 2024-11-12, paskelbta TAR 2024-11-20, i. k. 2024-20219
 Lietuvos Respublikos tabako, tabako gaminių ir su jais susijusių gaminių kontrolės įstatymo Nr. I-1143 11 ir 26 straipsnių pakeitimo įstatymas
+
+33.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-578](../../pakeitimai/2025/XV-578.md), 2025-11-20, paskelbta TAR 2025-11-28, i. k. 2025-20159
+Lietuvos Respublikos tabako, tabako gaminių ir su jais susijusių gaminių kontrolės įstatymo Nr. I-1143 17-1 ir 18 straipsnių pakeitimo įstatymas
