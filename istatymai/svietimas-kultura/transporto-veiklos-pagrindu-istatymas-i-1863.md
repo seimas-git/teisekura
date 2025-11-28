@@ -40,7 +40,9 @@ Papildyta straipsnio dalimi:
 
 2. Intelektinės transporto sistemos – informacinėmis ir elektroninių ryšių technologijomis grindžiamos sistemos, skirtos geležinkelių, kelių, jūrų, oro ir vidaus vandenų transporto eismui, įskaitant infrastruktūrą, transporto priemones ir naudotojus, elektroninį keleivinio transporto bilietą, valdyti, taip pat sąsajoms tarp šių transporto rūšių užtikrinti.
 
-3. Intelektinių transporto sistemų paslauga – intelektinių transporto sistemų prietaikos veikimo užtikrinimas tinkamai parengtoje organizacinėje ir operacinėje sistemoje, siekiant padidinti naudotojo saugumą ir patogumą ir (arba) palengvinti transporto ir kelionių operacijas, padidinti jų veiksmingumą arba padėti jas atlikti.
+3. Intelektinių transporto sistemų paslauga – intelektinių transporto sistemų prietaikos veikimo užtikrinimas tinkamai parengtoje organizacinėje ir operacinėje sistemoje siekiant padidinti naudotojo saugumą, darnų judumą ir patogumą ir (arba) palengvinti transporto ir kelionių operacijas, padidinti jų veiksmingumą arba padėti jas atlikti.
+Straipsnio dalies pakeitimai:
+[Nr. XV-518](../../pakeitimai/2025/XV-518.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20136
 
 4. Intelektinių transporto sistemų prietaika – intelektinių transporto sistemų taikymo operacinė priemonė.
 
@@ -54,59 +56,80 @@ Papildyta straipsnio dalimi:
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-1141](../../pakeitimai/2022/XIV-1141.md), 2022-06-21, paskelbta TAR 2022-06-28, i. k. 2022-13853
 
-8. Transportas – sudėtinė Lietuvos Respublikos ūkio dalis, skirta viešiesiems ir ūkio subjektų poreikiams tenkinti – keleiviams, bagažui ir (arba) kroviniams vežti.
+8. Sąveikiosios intelektinės transporto sistemos – intelektinės transporto sistemos, kurių naudotojai gali palaikyti ryšį ir bendradarbiauti keisdamiesi saugiais ir patikimais pranešimais, vieni apie kitus neturėdami jokių išankstinių žinių ir nediskriminacinėmis sąlygomis
+Papildyta straipsnio dalimi:
+[Nr. XV-518](../../pakeitimai/2025/XV-518.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20136
+
+9. Sąveikiųjų intelektinių transporto sistemų paslauga – per sąveikiąsias intelektines transporto sistemas teikiama intelektinių transporto sistemų paslauga.
+Papildyta straipsnio dalimi:
+[Nr. XV-518](../../pakeitimai/2025/XV-518.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20136
+
+10. Transportas – sudėtinė Lietuvos Respublikos ūkio dalis, skirta viešiesiems ir ūkio subjektų poreikiams tenkinti – keleiviams, bagažui ir (arba) kroviniams vežti.
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-1141](../../pakeitimai/2022/XIV-1141.md), 2022-06-21, paskelbta TAR 2022-06-28, i. k. 2022-13853
+[Nr. XV-518](../../pakeitimai/2025/XV-518.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20136
 
-9. Transporto infrastruktūra – sausumos ir vandens, oro kelių, eismo valdymo sistemų, su jais susijusių statinių, specialiai įrengtų teritorijų, įrenginių ir konstrukcijų visuma, skirta transporto veiklai užtikrinti.
+11. Transporto infrastruktūra – sausumos ir vandens, oro kelių, eismo valdymo sistemų, su jais susijusių statinių, specialiai įrengtų teritorijų, įrenginių ir konstrukcijų visuma, skirta transporto veiklai užtikrinti.
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-1141](../../pakeitimai/2022/XIV-1141.md), 2022-06-21, paskelbta TAR 2022-06-28, i. k. 2022-13853
+[Nr. XV-518](../../pakeitimai/2025/XV-518.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20136
 
-10. Transporto infrastruktūros objektas – atskiras transporto infrastruktūros elementas, kuris gali savarankiškai funkcionuoti.
+12. Transporto infrastruktūros objektas – atskiras transporto infrastruktūros elementas, kuris gali savarankiškai funkcionuoti.
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-1141](../../pakeitimai/2022/XIV-1141.md), 2022-06-21, paskelbta TAR 2022-06-28, i. k. 2022-13853
+[Nr. XV-518](../../pakeitimai/2025/XV-518.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20136
 
-11. Transporto infrastruktūros objekto naudotojas – transporto priemonių savininkas arba valdytojas, taip pat ūkio subjektas, kurio veikla galima tik naudojantis transporto infrastruktūros objektu.
+13. Transporto infrastruktūros objekto naudotojas – transporto priemonių savininkas arba valdytojas, taip pat ūkio subjektas, kurio veikla galima tik naudojantis transporto infrastruktūros objektu.
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-1141](../../pakeitimai/2022/XIV-1141.md), 2022-06-21, paskelbta TAR 2022-06-28, i. k. 2022-13853
+[Nr. XV-518](../../pakeitimai/2025/XV-518.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20136
 
-12. Transporto infrastruktūros objekto valdytojas – fizinis asmuo, juridinis asmuo ar kita organizacija ar jų padalinys (toliau – fizinis asmuo ar juridinis asmuo), teisėtai valdantys transporto infrastruktūros objektą.
+14. Transporto infrastruktūros objekto valdytojas – fizinis asmuo, juridinis asmuo ar kita organizacija ar jų padalinys (toliau – fizinis asmuo ar juridinis asmuo), teisėtai valdantys transporto infrastruktūros objektą.
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-1141](../../pakeitimai/2022/XIV-1141.md), 2022-06-21, paskelbta TAR 2022-06-28, i. k. 2022-13853
+[Nr. XV-518](../../pakeitimai/2025/XV-518.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20136
 
-13. Transporto objektai – transporto infrastruktūra, transporto priemonės ir kitos su transporto veikla susijusios priemonės.
+15. Transporto objektai – transporto infrastruktūra, transporto priemonės ir kitos su transporto veikla susijusios priemonės.
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-1141](../../pakeitimai/2022/XIV-1141.md), 2022-06-21, paskelbta TAR 2022-06-28, i. k. 2022-13853
+[Nr. XV-518](../../pakeitimai/2025/XV-518.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20136
 
-14. Transporto priemonė – bet koks savaeigis mechanizmas ar mechanizmų junginys keleiviams, bagažui ir (arba) kroviniams vežti.
+16. Transporto priemonė – bet koks savaeigis mechanizmas ar mechanizmų junginys keleiviams, bagažui ir (arba) kroviniams vežti.
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-1141](../../pakeitimai/2022/XIV-1141.md), 2022-06-21, paskelbta TAR 2022-06-28, i. k. 2022-13853
+[Nr. XV-518](../../pakeitimai/2025/XV-518.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20136
 
-15. Transporto priemonės valstybinė techninė apžiūra (priežiūra) – Lietuvos Respublikoje įregistruotos transporto priemonės privalomas periodinis techninės būklės patikrinimas Lietuvos Respublikos teisės aktų nustatyta tvarka.
+17. Transporto priemonės valstybinė techninė apžiūra (priežiūra) – Lietuvos Respublikoje įregistruotos transporto priemonės privalomas periodinis techninės būklės patikrinimas Lietuvos Respublikos teisės aktų nustatyta tvarka.
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-1141](../../pakeitimai/2022/XIV-1141.md), 2022-06-21, paskelbta TAR 2022-06-28, i. k. 2022-13853
+[Nr. XV-518](../../pakeitimai/2025/XV-518.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20136
 
-16. Transporto veikla – keleivių, bagažo ir (arba) krovinių vežimas transporto priemonėmis, geležinkelių, kelių, oro ir vandens transporto infrastruktūros valdymas, plėtra ir priežiūra, kelių tiesimas ir priežiūra, taip pat kita veikla, tiesiogiai susijusi su transporto infrastruktūra, keleivių, bagažo ir (arba) krovinių vežimu.
+18. Transporto veikla – keleivių, bagažo ir (arba) krovinių vežimas transporto priemonėmis, geležinkelių, kelių, oro ir vandens transporto infrastruktūros valdymas, plėtra ir priežiūra, kelių tiesimas ir priežiūra, taip pat kita veikla, tiesiogiai susijusi su transporto infrastruktūra, keleivių, bagažo ir (arba) krovinių vežimu.
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-1141](../../pakeitimai/2022/XIV-1141.md), 2022-06-21, paskelbta TAR 2022-06-28, i. k. 2022-13853
+[Nr. XV-518](../../pakeitimai/2025/XV-518.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20136
 
-17. Vežėjas – fizinis arba juridinis asmuo, kuris verčiasi keleivių, bagažo ir (arba) krovinių vežimu ir atitinka Lietuvos Respublikos įstatymų nustatytas sąlygas bei reikalavimus.
+19. Vežėjas – fizinis arba juridinis asmuo, kuris verčiasi keleivių, bagažo ir (arba) krovinių vežimu ir atitinka Lietuvos Respublikos įstatymų nustatytas sąlygas bei reikalavimus.
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-1141](../../pakeitimai/2022/XIV-1141.md), 2022-06-21, paskelbta TAR 2022-06-28, i. k. 2022-13853
+[Nr. XV-518](../../pakeitimai/2025/XV-518.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20136
 
-18. Viešasis transportas – keleivių, bagažo ir (arba) krovinių vežimo nustatytais maršrutais nustatytu laiku paslauga, teikiama visiems, kurie kreipiasi.
+20. Viešasis transportas – keleivių, bagažo ir (arba) krovinių vežimo nustatytais maršrutais nustatytu laiku paslauga, teikiama visiems, kurie kreipiasi.
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-1141](../../pakeitimai/2022/XIV-1141.md), 2022-06-21, paskelbta TAR 2022-06-28, i. k. 2022-13853
+[Nr. XV-518](../../pakeitimai/2025/XV-518.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20136
 
-19. Viešoji transporto infrastruktūra – transporto infrastruktūra, kuri skirta keleiviams, bagažui ir (arba) kroviniams vežti ir kurią sudaro viešoji geležinkelių infrastruktūra, Lietuvos valstybei nuosavybės teise priklausantys geležinkelių paslaugų įrenginiai, valstybinės reikšmės ir vietinės reikšmės viešieji keliai, tarptautinių oro uostų infrastruktūra, skrydžių valdymo sistemos įrenginiai, vidaus vandenų transporto infrastruktūra, jūrų uostų infrastruktūra. Konkretūs viešosios transporto infrastruktūros objektai nurodyti specialiuosiuose transporto rūšių įstatymuose.
+21. Viešoji transporto infrastruktūra – transporto infrastruktūra, kuri skirta keleiviams, bagažui ir (arba) kroviniams vežti ir kurią sudaro viešoji geležinkelių infrastruktūra, Lietuvos valstybei nuosavybės teise priklausantys geležinkelių paslaugų įrenginiai, valstybinės reikšmės ir vietinės reikšmės viešieji keliai, tarptautinių oro uostų infrastruktūra, skrydžių valdymo sistemos įrenginiai, vidaus vandenų transporto infrastruktūra, jūrų uostų infrastruktūra. Konkretūs viešosios transporto infrastruktūros objektai nurodyti specialiuosiuose transporto rūšių įstatymuose.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-524](../../pakeitimai/2021/XIV-524.md), 2021-09-16, paskelbta TAR 2021-09-17, i. k. 2021-19617
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-1141](../../pakeitimai/2022/XIV-1141.md), 2022-06-21, paskelbta TAR 2022-06-28, i. k. 2022-13853
+[Nr. XV-518](../../pakeitimai/2025/XV-518.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20136
 
-20. Visuomenės aptarnavimo įsipareigojimai – įsipareigojimai organizuoti darbą, vežti ir laikytis nustatytų tarifų, kurių vežėjas, atsižvelgdamas į komercinius interesus, neprisiimtų arba neprisiimtų tokiu mastu ar tokiomis pačiomis sąlygomis; įsipareigojimas organizuoti darbą – įsipareigojimas, nustatytas vežėjui, kuris turi teisę dirbti pagal licenciją ar leidimą bet kokio maršruto ar įrangos atžvilgiu, kad būtų užtikrintas transporto paslaugų teikimo nenutrūkstamumas, reguliarumas ir atitinkamas mastas; įpareigojimas vežti – įpareigojimas, nustatytas vežėjui priimti ir vežti keleivius ar krovinius, taikant konkrečius tarifus ir pagal nustatytas sąlygas; įsipareigojimas dėl tarifų – įpareigojimas, nustatytas vežėjui, kad jis tam tikroms keleivių kategorijoms, tam tikros kategorijos kroviniams arba atitinkamiems maršrutams taikytų valstybės ar savivaldybių institucijų patvirtintus tarifus, kurie neatitinka vežėjo komercinių interesų.
+22. Visuomenės aptarnavimo įsipareigojimai – įsipareigojimai organizuoti darbą, vežti ir laikytis nustatytų tarifų, kurių vežėjas, atsižvelgdamas į komercinius interesus, neprisiimtų arba neprisiimtų tokiu mastu ar tokiomis pačiomis sąlygomis; įsipareigojimas organizuoti darbą – įsipareigojimas, nustatytas vežėjui, kuris turi teisę dirbti pagal licenciją ar leidimą bet kokio maršruto ar įrangos atžvilgiu, kad būtų užtikrintas transporto paslaugų teikimo nenutrūkstamumas, reguliarumas ir atitinkamas mastas; įpareigojimas vežti – įpareigojimas, nustatytas vežėjui priimti ir vežti keleivius ar krovinius, taikant konkrečius tarifus ir pagal nustatytas sąlygas; įsipareigojimas dėl tarifų – įpareigojimas, nustatytas vežėjui, kad jis tam tikroms keleivių kategorijoms, tam tikros kategorijos kroviniams arba atitinkamiems maršrutams taikytų valstybės ar savivaldybių institucijų patvirtintus tarifus, kurie neatitinka vežėjo komercinių interesų.
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-1141](../../pakeitimai/2022/XIV-1141.md), 2022-06-21, paskelbta TAR 2022-06-28, i. k. 2022-13853
+[Nr. XV-518](../../pakeitimai/2025/XV-518.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20136
 
 Straipsnio pakeitimai:
 [Nr. X-214](../../pakeitimai/2005/X-214.md), 2005-05-19, Žin., 2005, Nr. 71-2560 (2005-06-07)
@@ -248,16 +271,20 @@ Papildyta straipsnio dalimi:
 Papildyta straipsnio dalimi:
 [Nr. XIV-1141](../../pakeitimai/2022/XIV-1141.md), 2022-06-21, paskelbta TAR 2022-06-28, i. k. 2022-13853
 
-3. Asmens duomenys intelektinių transporto sistemų srityje tvarkomi vadovaujantis Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatymo, Lietuvos Respublikos elektroninių ryšių įstatymo ir 2016 m. balandžio 27 d. Europos Parlamento ir Tarybos reglamento (ES) 2016/679 dėl fizinių asmenų apsaugos tvarkant asmens duomenis ir dėl laisvo tokių duomenų judėjimo ir kuriuo panaikinama Direktyva 95/46/EB (Bendrojo duomenų apsaugos reglamento) nuostatomis. Tais atvejais, kai nėra būtini asmens tapatybę nustatantys duomenys, intelektinių transporto sistemų srityje tvarkomi tokie duomenys, iš kurių negalima nustatyti asmens tapatybės.
+3. Asmens duomenys intelektinių transporto sistemų ir sąveikiųjų intelektinių transporto sistemų srityse tvarkomi vadovaujantis Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatymo, Lietuvos Respublikos elektroninių ryšių įstatymo ir 2016 m. balandžio 27 d. Europos Parlamento ir Tarybos reglamento (ES) 2016/679 dėl fizinių asmenų apsaugos tvarkant asmens duomenis ir dėl laisvo tokių duomenų judėjimo ir kuriuo panaikinama Direktyva 95/46/EB (Bendrojo duomenų apsaugos reglamento) nuostatomis. Tais atvejais, kai nėra būtini asmens tapatybę nustatantys duomenys, intelektinių transporto sistemų ir sąveikiųjų intelektinių transporto sistemų srityse tvarkomi tokie duomenys, iš kurių negalima nustatyti asmens tapatybės.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1856](../../pakeitimai/2018/XIII-1856.md), 2018-12-20, paskelbta TAR 2019-01-03, i. k. 2019-00092
 [Nr. XV-104](../../pakeitimai/2025/XV-104.md), 2025-01-14, paskelbta TAR 2025-01-22, i. k. 2025-00714
+[Nr. XV-518](../../pakeitimai/2025/XV-518.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20136
 
-4. Atsakomybę už intelektinių transporto sistemų prietaikų ir paslaugų saugos ir kokybės pažeidimus reglamentuoja Lietuvos Respublikos produktų saugos įstatymas ir Lietuvos Respublikos administracinių nusižengimų kodeksas.
+4. Atsakomybę už intelektinių transporto sistemų ir sąveikiųjų intelektinių transporto sistemų prietaikų ir paslaugų saugos ir kokybės pažeidimus reglamentuoja Lietuvos Respublikos produktų saugos įstatymas ir Lietuvos Respublikos administracinių nusižengimų kodeksas.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1856](../../pakeitimai/2018/XIII-1856.md), 2018-12-20, paskelbta TAR 2019-01-03, i. k. 2019-00092
+[Nr. XV-518](../../pakeitimai/2025/XV-518.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20136
 
-5. Žala, atsiradusi dėl netinkamų intelektinių transporto sistemų prietaikų ir paslaugų, atlyginama vadovaujantis Lietuvos Respublikos civilinio kodekso nuostatomis.
+5. Žala, atsiradusi dėl netinkamų intelektinių transporto sistemų ir sąveikiųjų intelektinių transporto sistemų prietaikų ir paslaugų, atlyginama vadovaujantis Lietuvos Respublikos civilinio kodekso nuostatomis.
+Straipsnio dalies pakeitimai:
+[Nr. XV-518](../../pakeitimai/2025/XV-518.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20136
 
 Straipsnio pakeitimai:
 [Nr. XI-1832](../../pakeitimai/2011/XI-1832.md), 2011-12-21, Žin., 2011, Nr. 163-7746 (2011-12-31)
@@ -295,16 +322,16 @@ Straipsnio pakeitimai:
 [Nr. XI-1744](../../pakeitimai/2011/XI-1744.md), 2011-11-29, Žin., 2011, Nr. 150-7049 (2011-12-08)
 [Nr. XI-1832](../../pakeitimai/2011/XI-1832.md), 2011-12-21, Žin., 2011, Nr. 163-7746 (2011-12-31)
 
-131 straipsnis. Intelektinių transporto sistemų koordinavimas
+131 straipsnis. Intelektinių transporto sistemų ir sąveikiųjų intelektinių transporto sistemų koordinavimas
 
-1. Susisiekimo ministerija koordinuoja intelektinių transporto sistemų diegimą ir naudojimą.
+1. Susisiekimo ministerija ir susisiekimo ministro įgaliotos institucijos koordinuoja intelektinių transporto sistemų ir sąveikiųjų intelektinių transporto sistemų diegimą ir naudojimą.
 
-2. Susisiekimo ministras pagal kompetenciją leidžia teisės aktus, kuriuose nustatoma intelektinių transporto sistemų diegimo ir naudojimo tvarka Lietuvos Respublikoje.
+2. Susisiekimo ministras ir jo įgaliotos institucijos pagal kompetenciją leidžia teisės aktus, kuriuose nustatoma intelektinių transporto sistemų ir sąveikiųjų intelektinių transporto sistemų diegimo ir naudojimo tvarka Lietuvos Respublikoje.
 
-3. Viešojo keleivinio transporto kelionių duomenys kaupiami viešojo transporto kelionių duomenų informacinėje sistemoje, kurios valdytoją paskiria Vyriausybė ar jos įgaliota institucija. Viešojo transporto kelionių duomenų kaupimo tvarką nustato Vyriausybė ar jos įgaliota institucija. Vežėjai ir savivaldybės teikia viešojo transporto kelionių duomenis, susijusius su tvarkaraščiais ir tarifais, ir informuoja duomenų tvarkytoją apie jų pasikeitimus.
+3. Viešojo keleivinio transporto kelionių duomenys kaupiami Viešojo transporto kelionių duomenų informacinėje sistemoje. Viešojo transporto kelionių duomenų informacinės sistemos valdytoja ir duomenų valdytoja yra Susisiekimo ministerija. Viešojo transporto kelionių duomenų kaupimo tvarką nustato susisiekimo ministras. Vežėjai ir savivaldybės teikia viešojo transporto kelionių duomenis, susijusius su tvarkaraščiais ir tarifais, ir informuoja duomenų tvarkytoją apie jų pasikeitimus.
 
-Įstatymas papildytas straipsniu:
-[Nr. XI-1832](../../pakeitimai/2011/XI-1832.md), 2011-12-21, Žin., 2011, Nr. 163-7746 (2011-12-31)
+Straipsnio pakeitimai:
+[Nr. XV-518](../../pakeitimai/2025/XV-518.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20136
 
 ANTRASIS SKIRSNIS
 VIEŠOJO NAUDOJIMO INFRASTRUKTŪROS VALDYMAS IR PLĖTRA
@@ -478,7 +505,9 @@ Straipsnio pakeitimai:
 
 2. Apie bylos nagrinėjimo vietą ir laiką kitiems proceso dalyviams raštu pranešama ne vėliau kaip prieš 8 darbo dienas iki bylos nagrinėjimo.
 
-3. Tinkamu pranešimu apie bylos nagrinėjimo vietą ir laiką laikomas pranešimas, išsiųstas registruotu paštu Juridinių asmenų registre nurodytu proceso šalies buveinės adresu, išskyrus atvejus, kai proceso šalis nurodo kitą korespondencijos įteikimo adresą, arba pranešimas, išsiųstas Juridinių asmenų registre nurodytu proceso šalies elektroninių siuntų pristatymo adresu, arba pranešimas, pasirašytinai įteiktas proceso šaliai ar kitam proceso dalyviui, arba pranešimas, proceso šalims ar kitiems proceso dalyviams išsiųstas registruotu paštu jų deklaruotos gyvenamosios vietos ar kitu jų raštu nurodytu adresu.
+3. Tinkamu pranešimu apie bylos nagrinėjimo vietą ir laiką laikomas pranešimas, išsiųstas registruotąja pašto siunta Juridinių asmenų registro informacinės sistemos nurodytu proceso šalies buveinės adresu, išskyrus atvejus, kai proceso šalis nurodo kitą korespondencijos įteikimo adresą, arba pranešimas, išsiųstas Juridinių asmenų registro informacinės sistemos nurodytu proceso šalies elektroninių siuntų pristatymo adresu, arba pranešimas, pasirašytinai įteiktas proceso šaliai ar kitam proceso dalyviui, arba pranešimas, proceso šalims ar kitiems proceso dalyviams išsiųstas registruotąja pašto siunta jų deklaruotos gyvenamosios vietos ar kitu jų raštu nurodytu adresu.
+Straipsnio dalies pakeitimai:
+[Nr. XV-518](../../pakeitimai/2025/XV-518.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20136
 
 Straipsnio pakeitimai:
 [Nr. X-747](../../pakeitimai/2006/X-747.md), 2006-07-04, Žin., 2006, Nr. 82-3250 (2006-07-27)
@@ -647,7 +676,9 @@ transporto veiklos pagrindų įstatymo
 
 2. 2004 m. balandžio 29 d. Tarybos direktyva 2004/82/EB dėl vežėjų įpareigojimo perduoti keleivių duomenis.
 
-3. 2010 m. liepos 7 d. Europos Parlamento ir Tarybos direktyva 2010/40/ES dėl kelių transporto ir jo sąsajų su kitų rūšių transportu srities intelektinių transporto sistemų diegimo sistemos.
+3. 2010 m. liepos 7 d. Europos Parlamento ir Tarybos direktyva 2010/40/ES dėl kelių transporto ir jo sąsajų su kitų rūšių transportu srities intelektinių transporto sistemų diegimo sistemos su paskutiniais pakeitimais, padarytais 2023 m. lapkričio 22 d. Europos Parlamento ir Tarybos direktyva (ES) 2023/2661.
+Punkto pakeitimai:
+[Nr. XV-518](../../pakeitimai/2025/XV-518.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20136
 
 4. 2016 m. balandžio 27 d. Europos Parlamento ir Tarybos direktyva 2016/681 dėl keleivio duomenų įrašo (PNR) duomenų naudojimo teroristinių nusikaltimų ir sunkių nusikaltimų prevencijos, nustatymo, tyrimo ir patraukimo už juos baudžiamojon atsakomybėn tikslais.
 
@@ -779,3 +810,8 @@ Lietuvos Respublikos transporto veiklos pagrindų įstatymo Nr. I-1863 2, 11, 19
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-288](../../pakeitimai/2025/XV-288.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11224
 Lietuvos Respublikos transporto veiklos pagrindų įstatymo Nr. I-1863 12 straipsnio ir 3 priedo pakeitimo įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-518](../../pakeitimai/2025/XV-518.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20136
+Lietuvos Respublikos transporto veiklos pagrindų įstatymo Nr. I-1863 2, 11, 13-1, 23 straipsnių ir 3 priedo pakeitimo įstatymas
