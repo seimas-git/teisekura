@@ -167,13 +167,17 @@ Straipsnio dalies pakeitimai:
 Straipsnio pakeitimai:
 [Nr. XIV-225](../../pakeitimai/2021/XIV-225.md), 2021-03-30, paskelbta TAR 2021-04-08, i. k. 2021-07286
 
-7 straipsnis. Asmens tapatybės kortelės ir (ar) paso praradimas, rastų asmens tapatybės kortelės ir (ar) paso atidavimas, asmens grįžimo pažymėjimo ir laikino paso išdavimas
+7 straipsnis. Asmens tapatybės kortelės ir (ar) paso praradimas, rastų asmens tapatybės kortelės ir (ar) paso atidavimas, Europos Sąjungos laikinojo kelionės dokumento ir laikino paso išdavimas
+Pakeistas straipsnio pavadinimas:
+[Nr. XIV-2932](../../pakeitimai/2024/XIV-2932.md), 2024-07-16, paskelbta TAR 2024-07-24, i. k. 2024-13519
 
 1. Praradęs asmens tapatybės kortelę ir (ar) pasą, pilietis apie tai turi pranešti Migracijos departamentui arba Lietuvos Respublikos konsulinei įstaigai. Lietuvos Respublikoje gyvenančiam piliečiui, praradusiam asmens tapatybės kortelę ir (ar) pasą, gali būti išduodamas laikinasis pažymėjimas. Šio pažymėjimo formą ir išdavimo tvarką nustato vidaus reikalų ministras.
 
 2. Lietuvos Respublikos teritorijoje rastą piliečio asmens tapatybės kortelę ir (ar) pasą asmuo turi atiduoti apskrities vyriausiajam policijos komisariatui arba Migracijos departamentui. Kitos valstybės teritorijoje rastą piliečio asmens tapatybės kortelę ir (ar) pasą pilietis turi atiduoti Lietuvos Respublikos diplomatinei atstovybei ar konsulinei įstaigai, apskrities vyriausiajam policijos komisariatui arba Migracijos departamentui.
 
-3. Kai asmens tapatybės kortelė ir (ar) pasas prarandami, tampa netinkami naudoti, pasibaigia jų galiojimo laikas ar yra šio įstatymo 6 straipsnio 9 dalyje nurodytų priežasčių, dėl kurių užsienio valstybėje esančiam piliečiui asmens tapatybės kortelė ir (ar) pasas negali būti išduoti, Lietuvos Respublikos konsulinė įstaiga, vadovaudamasi Konsuliniu statutu, gali išduoti asmens grįžimo pažymėjimą.
+3. Kai asmens tapatybės kortelė ir (ar) pasas prarandami, tampa netinkami naudoti, pasibaigia jų galiojimo laikas ar yra šio įstatymo 6 straipsnio 9 dalyje nurodytų priežasčių, dėl kurių užsienio valstybėje esančiam piliečiui asmens tapatybės kortelė ir (ar) pasas negali būti išduoti, Lietuvos Respublikos konsulinė įstaiga, vadovaudamasi Konsuliniu statutu, gali išduoti Europos Sąjungos laikinąjį kelionės dokumentą.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2932](../../pakeitimai/2024/XIV-2932.md), 2024-07-16, paskelbta TAR 2024-07-24, i. k. 2024-13519
 
 4. Kai asmens tapatybės kortelė ir (ar) pasas prarandami, tampa netinkami naudoti, pasibaigia jų galiojimo laikas ar užsienio valstybėje esantis pilietis neturi galiojančio kelionės dokumento, piliečio, pageidaujančio tęsti kelionę, prašymu Lietuvos Respublikos konsulinė įstaiga, vadovaudamasi Konsuliniu statutu, jeigu nėra šio įstatymo 6 straipsnio 9 dalyje nurodytų aplinkybių, gali išduoti laikiną kelionės dokumentą – laikiną pasą. Pilietis, atsiimdamas naują asmens tapatybės kortelę ir (ar) naują pasą, privalo grąžinti laikiną pasą Lietuvos Respublikos konsulinei įstaigai ar Migracijos departamentui.
 
@@ -272,3 +276,8 @@ Lietuvos Respublikos asmens tapatybės kortelės ir paso įstatymo Nr. XII-1519 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1236](../../pakeitimai/2022/XIV-225--2023-01-01.md), 2022-06-28, paskelbta TAR 2022-07-15, i. k. 2022-15603
 Lietuvos Respublikos asmens tapatybės kortelės ir paso įstatymo Nr. XII-1519 9 straipsnio pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2932](../../pakeitimai/2024/XIV-2932.md), 2024-07-16, paskelbta TAR 2024-07-24, i. k. 2024-13519
+Lietuvos Respublikos asmens tapatybės kortelės ir paso įstatymo Nr. XII-1519 7 straipsnio pakeitimo įstatymas
