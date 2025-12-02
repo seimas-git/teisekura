@@ -188,7 +188,10 @@ Straipsnio dalies pakeitimai:
 
 3) tvirtina LRT įstatus;
 
-4) svarsto ir tvirtina LRT veiklos kasmetinius planus;
+4) svarsto ir tvirtina LRT strateginius veiklos planus ir metinius veiklos planus;
+TAR pastaba. 11 straipsnio 2 dalies 4 punkto nuostatos taikomos rengiant Lietuvos nacionalinio radijo ir televizijos 2026–2028 m. ar vėlesnių metų strateginius veiklos planus.
+Straipsnio punkto pakeitimai:
+[Nr. XV-618](../../pakeitimai/2025/XV-618.md), 2025-11-27, paskelbta TAR 2025-12-02, i. k. 2025-20539
 
 5) tvirtina LRT administracijos – LRT įstatuose nustatyta tvarka sudaromo struktūrinio padalinio, kurio paskirtis užtikrinti LRT ir jo valdymo organų veiklą, – teikiamas LRT metines pajamų ir išlaidų sąmatas bei jų vykdymo ataskaitas;
 
@@ -431,9 +434,15 @@ LRT TURTAS, FINANSINĖ IR ŪKINĖ VEIKLA
 
 4. LRT netaikomas bankroto procesas.
 
-5. LRT iš valstybės biudžeto skiriamų lėšų dydis kiekvienais metais sudaro užpraeitų metų faktiškai gautų 1 procento valstybės biudžeto ir savivaldybių biudžetų pajamų iš gyventojų pajamų mokesčio ir 1,3 procento iš akcizo pajamų. LRT skiriamų asignavimų dydis neturi būti mažesnis už 2019 metais LRT skirtus valstybės biudžeto asignavimus.
+5. LRT iš valstybės biudžeto skiriamų lėšų dydis kiekvienais metais sudaro užpraeitų metų faktiškai gautų 0,75 procento valstybės biudžeto ir savivaldybių biudžetų pajamų iš gyventojų pajamų mokesčio ir 0,8 procento iš akcizo pajamų. LRT skiriamų asignavimų dydis neturi būti mažesnis už paskutinių trejų biudžetinių metų LRT skirtų valstybės biudžeto asignavimų vidurkį.
+TAR pastaba. 19 straipsnio 5 dalies nuostatos taikomos apskaičiuojant ir skiriant Lietuvos nacionaliniam radijui ir televizijai valstybės biudžeto asignavimus 2029 m. ar vėlesniais metais.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-645](../../pakeitimai/2021/XIV-645.md), 2021-11-16, paskelbta TAR 2021-11-25, i. k. 2021-24254
+[Nr. XV-618](../../pakeitimai/2025/XV-618.md), 2025-11-27, paskelbta TAR 2025-12-02, i. k. 2025-20539
+
+6. 2026–2028 metais LRT skiriami valstybės biudžeto asignavimai yra lygūs 2025 metų LRT skirtiems valstybės biudžeto asignavimams.
+Papildyta straipsnio dalimi:
+[Nr. XV-618](../../pakeitimai/2025/XV-618.md), 2025-11-27, paskelbta TAR 2025-12-02, i. k. 2025-20539
 
 20 straipsnis. LRT reorganizavimas ir likvidavimas
 
@@ -591,3 +600,8 @@ Lietuvos Respublikos Lietuvos nacionalinio radijo ir televizijos įstatymo Nr. I
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-40](../../pakeitimai/2024/XV-40.md), 2024-12-05, paskelbta TAR 2024-12-18, i. k. 2024-22442
 Lietuvos Respublikos Lietuvos nacionalinio radijo ir televizijos įstatymo Nr. I-1571 5 straipsnio pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-618](../../pakeitimai/2025/XV-618.md), 2025-11-27, paskelbta TAR 2025-12-02, i. k. 2025-20539
+Lietuvos Respublikos Lietuvos nacionalinio radijo ir televizijos įstatymo Nr. I-1571 11 ir 19 straipsnių pakeitimo įstatymas
