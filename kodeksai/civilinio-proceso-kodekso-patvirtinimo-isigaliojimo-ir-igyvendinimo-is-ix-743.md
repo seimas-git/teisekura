@@ -8880,8 +8880,11 @@ Straipsnio dalies pakeitimai:
 [Nr. XIV-2317](../pakeitimai/2023/XIV-2317.md), 2023-12-12, paskelbta TAR 2023-12-22, i. k. 2023-25069
 
 4. Antstolis, iš Užimtumo tarnybos prie Lietuvos Respublikos socialinės apsaugos ir darbo ministerijos gavęs duomenis apie skolininką, kuris paskutinius 6 mėnesius nedirbo pagal darbo sutartį arba darbo santykiams prilygintų teisinių santykių pagrindu ir pradėjo dirbti pagal darbo sutartį arba darbo santykiams prilygintų teisinių santykių pagrindu, esant rašytiniam skolininko prašymui, privalo sustabdyti išieškojimą iš skolininko darbo užmokesčio ir jam prilygintų išmokų bei davinių.
+TAR pastaba. Pripažinti, kad Lietuvos Respublikos civilinio proceso kodekso 626 straipsnio 4 dalis (2024 m. gegužės 16 d. redakcija, TAR, 2024-05-30, Nr. 9690, identifikacinis kodas 2024-09690) tiek, kiek pagal ją sustabdomas nepilnamečių vaikų išlaikymo išieškojimas, prieštarauja Lietuvos Respublikos Konstitucijos 38 straipsnio 2, 6 dalims, 39 straipsnio 3 daliai.
 Papildyta straipsnio dalimi:
 [Nr. XIV-2652](../pakeitimai/2024/XIV-2138--2024-07-01.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09690
+Straipsnio dalies pakeitimai:
+[Nr. KT66-N14/2025](../pakeitimai/2025/XV-615.md), 2025-12-04, paskelbta TAR 2025-12-04, i. k. 2025-20677
 
 5. Šio straipsnio 4 dalyje nurodytu atveju išieškojimas stabdomas 6 mėnesių terminui, kuris pradedamas skaičiuoti nuo skolininko darbo pradžios, kai šis skolininkas prašymą stabdyti išieškojimą antstoliui pateikia savo darbo pradžios dieną. Šis terminas yra nepertraukiamas, nenutrūksta ir nėra pratęsiamas, įskaitant atvejus, kai keičiasi skolininko darbdavys, bet jais neapsiribojant. Jeigu skolininkas prašymą stabdyti išieškojimą antstoliui pateikia vėliau nei nuo savo darbo pradžios, išieškojimas stabdomas tik likusiam terminui po šio skolininko prašymo pateikimo antstoliui dienos. Išieškojimas iš skolininko darbo užmokesčio ir jam prilygintų išmokų bei davinių gali būti stabdomas tik esant šio straipsnio 4 dalyje nustatytoms sąlygoms, iš viso ne daugiau kaip du kartus per penkerius metus.
 Papildyta straipsnio dalimi:
@@ -9823,10 +9826,6 @@ Straipsnio dalies pakeitimai:
 9. Piniginių lėšų apribojimų informacinės sistemos tvarkytojas gauna iš Valstybinės mokesčių inspekcijos informaciją apie Lietuvos ir užsienio juridinių asmenų (jų filialų ir atstovybių) bei fizinių asmenų atidarytas ir uždarytas sąskaitas kredito, mokėjimo ir (ar) elektroninių pinigų įstaigose.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2719](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26505
-
-10. Jeigu kredito, mokėjimo ir (ar) elektroninių pinigų įstaiga, kurioje atidaryta skolininko sąskaita (sąskaitos), nėra prisijungusi prie Piniginių lėšų apribojimų informacinės sistemos arba skolininko sąskaitos (sąskaitų) numeris (numeriai) yra ne IBAN formatu, antstolis, institucija ar pareigūnas šio straipsnio 2 ir 3 dalyse nurodytus nurodymus pateikia kredito, mokėjimo ir (ar) elektroninių pinigų įstaigai, kuri mutatis mutandis atlieka šio straipsnio 6 dalyje Piniginių lėšų apribojimų informacinei sistemai priskirtus veiksmus.
-Papildyta straipsnio dalimi:
-[Nr. XIV-2317](../pakeitimai/2023/XIV-2317.md), 2023-12-12, paskelbta TAR 2023-12-22, i. k. 2023-25069
 
 Straipsnio pakeitimai:
 [Nr. XII-1452](../pakeitimai/2014/XII-1452.md), 2014-12-16, paskelbta TAR 2014-12-31, i. k. 2014-21188
@@ -11956,3 +11955,13 @@ Lietuvos Respublikos civilinio proceso kodekso 739 straipsnio pakeitimo įstatym
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-530](../pakeitimai/2025/XV-353.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19762
 Lietuvos Respublikos civilinio proceso kodekso 83 straipsnio pakeitimo įstatymas
+
+69.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-615](../pakeitimai/2025/XV-615.md), 2025-11-27, paskelbta TAR 2025-12-02, i. k. 2025-20536
+Lietuvos Respublikos civilinio proceso kodekso 145, 648, 668, 688 ir 689 straipsnių pakeitimo įstatymas
+
+70.
+Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
+[Nr. KT66-N14/2025](../pakeitimai/2025/XV-615.md), 2025-12-04, paskelbta TAR 2025-12-04, i. k. 2025-20677
+Dėl Lietuvos Respublikos civilinio proceso kodekso 626 straipsnio 4 dalies (2024 m. gegužės 16 d. redakcija) atitikties Lietuvos Respublikos Konstitucijai
