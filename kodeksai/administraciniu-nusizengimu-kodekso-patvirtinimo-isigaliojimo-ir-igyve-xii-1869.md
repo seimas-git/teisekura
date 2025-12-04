@@ -1400,7 +1400,7 @@ užtraukia baudą nuo vieno šimto aštuoniasdešimt iki keturių šimtų keturi
 Straipsnio pakeitimai:
 [Nr. XIII-731](../pakeitimai/2017/XII-2482--2018-01-01.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18854
 
-77 straipsnis. Tabako gaminių ar susijusių gaminių nupirkimas, perdavimas ar kitoks realizavimas nepilnamečiams
+77 straipsnis. Tabako gaminių, susijusių gaminių, prekių, skirtų tabako gaminiams rūkyti ar pasiruošti rūkyti, įrenginių, skirtų tabako gaminiams ir (ar) susijusiems gaminiams vartoti, nupirkimas, perdavimas ar kitoks realizavimas nepilnamečiams
 
 1. Tabako gaminių ar susijusių gaminių, išskyrus elektronines cigaretes ir (ar) elektroninių cigarečių pildykles, nupirkimas, perdavimas ar kitoks realizavimas nepilnamečiui
 užtraukia baudą nuo dviejų šimtų dvidešimt iki trijų šimtų dvidešimt eurų.
@@ -1414,12 +1414,19 @@ užtraukia baudą nuo trijų šimtų dvidešimt iki penkių šimtų aštuoniasde
 4. Šio straipsnio 3 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
 užtraukia baudą nuo penkių šimtų aštuoniasdešimt iki aštuonių šimtų dvidešimt eurų.
 
-5. Už šio straipsnio 1, 2, 3, 4 dalyse numatytus administracinius nusižengimus privaloma skirti tabako gaminių ar susijusių gaminių konfiskavimą.
+5. Prekių, skirtų tabako gaminiams rūkyti ar pasiruošti rūkyti, įrenginių, skirtų tabako gaminiams ir (ar) susijusiems gaminiams vartoti, nupirkimas, perdavimas ar kitoks realizavimas nepilnamečiui
+užtraukia baudą nuo dviejų šimtų iki trijų šimtų eurų.
+
+6. Šio straipsnio 5 dalyje numatytas administracinis pažeidimas, padarytas pakartotinai,
+užtraukia baudą nuo trijų šimtų iki penkių šimtų eurų.
+
+7. Už šio straipsnio 1, 2, 3, 4, 5, 6 dalyse numatytus administracinius nusižengimus privaloma skirti tabako gaminių, susijusių gaminių, prekių, skirtų tabako gaminiams rūkyti ar pasiruošti rūkyti, įrenginių, skirtų tabako gaminiams ir (ar) susijusiems gaminiams vartoti, konfiskavimą.
 
 Straipsnio pakeitimai:
 [Nr. XIV-365](../pakeitimai/2021/XIV-365.md), 2021-05-27, paskelbta TAR 2021-06-01, i. k. 2021-12497
 [Nr. XIV-2463](../pakeitimai/2023/XIV-1953.md), 2023-12-23, paskelbta TAR 2023-12-29, i. k. 2023-25957
 [Nr. XV-56](../pakeitimai/2024/XV-56.md), 2024-12-12, paskelbta TAR 2024-12-23, i. k. 2024-23065
+[Nr. XV-621](../pakeitimai/2025/XV-621.md), 2025-11-27, paskelbta TAR 2025-12-04, i. k. 2025-20663
 
 78 straipsnis. Energinių gėrimų pardavimas, nupirkimas ar kitoks perdavimas jaunesniems kaip 18 metų asmenims
 
@@ -15141,3 +15148,8 @@ Lietuvos Respublikos administracinių nusižengimų kodekso 251-1, 317, 318, 426
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-575](../pakeitimai/2025/XV-491.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20384
 Lietuvos Respublikos administracinių nusižengimų kodekso 291 straipsnio pakeitimo įstatymas
+
+275.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-621](../pakeitimai/2025/XV-621.md), 2025-11-27, paskelbta TAR 2025-12-04, i. k. 2025-20663
+Lietuvos Respublikos administracinių nusižengimų kodekso 77 straipsnio pakeitimo įstatymas
