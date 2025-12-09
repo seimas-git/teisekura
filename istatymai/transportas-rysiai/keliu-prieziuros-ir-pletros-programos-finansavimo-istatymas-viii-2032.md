@@ -269,11 +269,14 @@ Straipsnio dalies pakeitimai:
 [Nr. XIV-1702](../../pakeitimai/2022/XIV-1702.md), 2022-12-20, paskelbta TAR 2022-12-29, i. k. 2022-27285
 [Nr. XV-111](../../pakeitimai/2025/XV-111.md), 2025-01-14, paskelbta TAR 2025-01-21, i. k. 2025-00692
 
-5. 3 metų Programos finansavimo lėšų naudojimo sąmatoje šio straipsnio 1 dalyje nustatytoms veikloms numatoma: 2025 metais – 62 procentai, nuo 2026 metų – 57 procentai Programos finansavimo lėšų. Nuo 2027 metų 5 procentai Programos finansavimo lėšų, skiriamų šio straipsnio 1 dalyje numatytoms veikloms, Vyriausybės nustatyta tvarka paskirstomi atrinktiems valstybinės reikšmės rajoninių kelių, kuriuos savivaldybių institucijos sutinka perimti savivaldybių nuosavybėn su visais jiems priklausančiais statiniais, objektams finansuoti.
+5. 3 metų Programos finansavimo lėšų naudojimo sąmatoje šio straipsnio 1 dalyje nustatytoms veikloms numatoma: 2025 metais – 62 procentai, nuo 2026 metų – 52,7 procento Programos finansavimo lėšų. Nuo 2027 metų 5 procentai Programos finansavimo lėšų, skiriamų šio straipsnio 1 dalyje numatytoms veikloms, Vyriausybės nustatyta tvarka paskirstomi atrinktiems valstybinės reikšmės rajoninių kelių, kuriuos savivaldybių institucijos sutinka perimti savivaldybių nuosavybėn su visais jiems priklausančiais statiniais, objektams finansuoti.
 Straipsnio dalies pakeitimai:
 [Nr. XV-111](../../pakeitimai/2025/XV-111.md), 2025-01-14, paskelbta TAR 2025-01-21, i. k. 2025-00692
+[Nr. XV-636](../../pakeitimai/2025/XV-634.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21470
 
-6. 3 metų Programos finansavimo lėšų naudojimo sąmatoje šio straipsnio 2 dalyje nustatytoms veikloms, taip pat skoloms (jeigu jų yra) sumokėti ir išlaidoms kompensuoti, kai deklaruojamos patirtos ir apmokėtos išlaidos už praėjusiais finansiniais metais atliktus darbus ir suteiktas paslaugas, kurių vertė neviršijo praėjusiais finansiniais metais planuotų asignavimų, numatoma: 2025 metais – 38 procentai, nuo 2026 metų – 43 procentai Programos finansavimo lėšų, iš jų iki 9 procentų lėšų Vyriausybės nustatyta tvarka paskirstoma atrinktiems valstybei svarbiems vietinės reikšmės kelių objektams finansuoti, likusi lėšų dalis, ne mažiau kaip 91 procentas, akcinės bendrovės „Via Lietuva“ paskirstoma taip:
+6. 3 metų Programos finansavimo lėšų naudojimo sąmatoje šio straipsnio 2 dalyje nustatytoms veikloms, taip pat skoloms (jeigu jų yra) sumokėti ir išlaidoms kompensuoti, kai deklaruojamos patirtos ir apmokėtos išlaidos už praėjusiais finansiniais metais atliktus darbus ir suteiktas paslaugas, kurių vertė neviršijo praėjusiais finansiniais metais planuotų asignavimų, numatoma: 2025 metais – 38 procentai, nuo 2026 metų – 47,3 procento Programos finansavimo lėšų, iš jų iki 9 procentų lėšų Vyriausybės nustatyta tvarka paskirstoma atrinktiems valstybei svarbiems vietinės reikšmės kelių objektams finansuoti, likusi lėšų dalis, ne mažiau kaip 91 procentas, akcinės bendrovės „Via Lietuva“ paskirstoma taip:
+Straipsnio dalies pakeitimai:
+[Nr. XV-636](../../pakeitimai/2025/XV-634.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21470
 
 1) vietinės reikšmės keliams Birštono, Druskininkų, Palangos miesto ir Neringos savivaldybėse – 2 procentai lėšų, iš jų 50 procentų lėšų šioms savivaldybėms paskirstoma po lygiai ir 50 procentų lėšų – pagal per paskutinius 12 mėnesių suteiktų nakvynių apgyvendinimo įstaigose skaičių (vadovaujamasi Valstybės duomenų agentūros duomenimis, skelbiamais einamųjų biudžetinių metų vasario 1 d.); lėšos paskirstomos toms savivaldybėms, kurių savivaldybių tarybos, vadovaudamosi Lietuvos Respublikos savivaldybių infrastruktūros plėtros įstatymu, patvirtino savivaldybės infrastruktūros plėtros įmokos tarifą (tarifus);
 
@@ -1124,3 +1127,13 @@ Lietuvos Respublikos kelių priežiūros ir plėtros programos finansavimo įsta
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-373](../../pakeitimai/2025/XV-373.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12028
 Lietuvos Respublikos kelių priežiūros ir plėtros programos finansavimo įstatymo Nr. VIII-2032 2, 6, 8, 9 straipsnių, 5 priedo pakeitimo ir 5, 7, 7-1 straipsnių, 1, 3, 4 priedų pripažinimo netekusiais galios įstatymas
+
+27.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-634](../../pakeitimai/2025/XV-634.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21467
+Lietuvos Respublikos kelių priežiūros ir plėtros programos finansavimo įstatymo Nr. VIII-2032 2, 6, 9 straipsnių ir 2, 5 priedų pakeitimo ir Įstatymo papildymo 6-1 straipsniu įstatymo Nr. XIII-3420 7 straipsnio pakeitimo įstatymas
+
+28.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-636](../../pakeitimai/2025/XV-634.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21470
+Lietuvos Respublikos kelių priežiūros ir plėtros programos finansavimo įstatymo Nr. VIII-2032 9 straipsnio pakeitimo įstatymas
