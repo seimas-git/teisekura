@@ -80,7 +80,9 @@ Vaikas turi teisę į išmokas, jeigu kreipiantis ir priimant sprendimą dėl i�
 
 8 straipsnis. Kreipimasis dėl išmokų
 
-Pareiškėjas, kreipdamasis į išmokų administratorių, Lietuvos Respublikos Vyriausybės patvirtintuose Vaikų išlaikymo išmokų nuostatuose (toliau – Nuostatai) nustatyta tvarka turi pateikti:
+Pareiškėjas, kreipdamasis į išmokų administratorių, socialinės apsaugos ir darbo ministro tvirtinamuose vaikų išlaikymo išmokų nuostatuose (toliau – Nuostatai) nustatyta tvarka turi pateikti:
+Straipsnio dalies pakeitimai:
+[Nr. XV-646](../../pakeitimai/2025/XV-646.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21477
 
 1) prašymą skirti ir mokėti išmoką (toliau – prašymas);
 
