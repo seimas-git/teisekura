@@ -132,21 +132,30 @@ Straipsnio pakeitimai:
 
 2) krašto kelius. Tai keliai ir jų tęsiniai – gatvių važiuojamoji dalis, kuriais vyksta intensyvus transporto priemonių eismas tarp Lietuvos Respublikos teritorijos administracinių vienetų centrų, taip pat tranzitinio ir turistinio transporto priemonių eismas;
 
-3) rajoninius kelius. Tai keliai, jungiantys miestų ir kaimų gyvenamąsias vietoves su magistraliniais ir krašto keliais.
+3) rajoninius kelius. Tai keliai, jungiantys miestų ir miestelių gyvenamąsias vietoves nuo jų teritorijų ribų su magistraliniais ir krašto keliais;
+Straipsnio punkto pakeitimai:
+[Nr. XV-112](../../pakeitimai/2025/XV-112.md), 2025-01-14, paskelbta TAR 2025-01-21, i. k. 2025-00691
+[Nr. XV-637](../../pakeitimai/2025/XV-112--2026-01-01.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21471
+
+4) rajoninius kelius miestų ir miestelių teritorijose.
+Papildyta straipsnio punktu:
+[Nr. XV-637](../../pakeitimai/2025/XV-112--2026-01-01.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21471
 
 Straipsnio dalies pakeitimai:
 [Nr. XII-899](../../pakeitimai/2014/XII-899.md), 2014-05-15, paskelbta TAR 2014-05-27, i. k. 2014-05728
 
 3. Vietinės reikšmės keliai skirstomi į:
 
-1) viešuosius kelius. Tai keliai, jungiantys rajoninius kelius, gyvenamąsias vietoves, sąvartynus, rekreacijos objektus, lankomus gamtos, kultūros paminklus, taip pat gatvės gyvenamosiose vietovėse, jungiamieji ir kiti keliai, nepriskirti valstybinės reikšmės keliams;
-Straipsnio punkto pakeitimai:
-[Nr. XII-2364](../../pakeitimai/2016/XII-2364.md), 2016-05-19, paskelbta TAR 2016-06-02, i. k. 2016-14734
+1) viešuosius kelius. Tai keliai, jungiantys rajoninius kelius, gyvenamąsias vietoves, sąvartynus, rekreacijos objektus, lankomus gamtos, kultūros paminklus, taip pat gatvės gyvenamosiose vietovėse, jungiamieji ir kiti keliai, nepriskiriami valstybinės reikšmės keliams;
 
-2) vidaus kelius. Tai fizinių ar juridinių asmenų, kitų organizacijų, jų padalinių (toliau – fiziniai ar juridiniai asmenys) reikmėms naudojami keliai (miškų, nacionalinių parkų, valstybės saugomų teritorijų, pasienio, karjerų, privažiavimo prie hidrotechninių įrenginių, ribotų teritorijų – kiemų keliai ir visi kiti keliai, nepriskirti viešiesiems keliams).
+2) savivaldybėms perduotus rajoninius kelius miestų ir miestelių teritorijose;
+
+3) vidaus kelius. Tai fizinių ar juridinių asmenų, kitų organizacijų, jų padalinių (toliau – fiziniai ar juridiniai asmenys) reikmėms naudojami keliai: miškų, nacionalinių parkų, valstybės saugomų teritorijų, pasienio, karjerų, privažiavimo prie hidrotechninių įrenginių, ribotų teritorijų – kiemų keliai ir visi kiti keliai, nepriskirti viešiesiems keliams ar vietinės reikšmės savivaldybėms perduotiems rajoniniams keliams miestų ir miestelių teritorijose.
 
 Straipsnio dalies pakeitimai:
 [Nr. XII-899](../../pakeitimai/2014/XII-899.md), 2014-05-15, paskelbta TAR 2014-05-27, i. k. 2014-05728
+[Nr. XV-112](../../pakeitimai/2025/XV-112.md), 2025-01-14, paskelbta TAR 2025-01-21, i. k. 2025-00691
+[Nr. XV-637](../../pakeitimai/2025/XV-112--2026-01-01.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21471
 
 4 straipsnis. Kelių suskirstymas pagal nuosavybės formas
 
@@ -158,13 +167,22 @@ Straipsnio dalies pakeitimai:
 [Nr. XIV-661](../../pakeitimai/2022/XIII-3421.md), 2021-11-18, paskelbta TAR 2021-12-02, i. k. 2021-25026
 [Nr. XV-376](../../pakeitimai/2025/XV-376.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12031
 
-3. Vietinės reikšmės viešieji keliai ir gatvės nuosavybės teise priklauso savivaldybėms, o vidaus keliai – valstybei, savivaldybėms, kitiems juridiniams ir (ar) fiziniams asmenims.
+3. Vietinės reikšmės viešieji keliai, savivaldybėms perduoti rajoniniai keliai miestų ir miestelių teritorijose ir gatvės nuosavybės teise priklauso savivaldybėms, o vidaus keliai – valstybei, savivaldybėms, kitiems juridiniams ir (ar) fiziniams asmenims.
+Straipsnio dalies pakeitimai:
+[Nr. XV-112](../../pakeitimai/2025/XV-112.md), 2025-01-14, paskelbta TAR 2025-01-21, i. k. 2025-00691
+[Nr. XV-637](../../pakeitimai/2025/XV-112--2026-01-01.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21471
 
 4. Nutiestas naujas valstybinės reikšmės kelias ar jo ruožas nuosavybės teise priklauso valstybei ir turi būti įrašomas į valstybinės reikšmės automobilių kelių sąrašą. Valstybinės reikšmės kelias ar jo ruožas Susisiekimo ministerijos teikimu išbraukiamas iš valstybinės reikšmės automobilių kelių sąrašo, kai pasikeičia kelio socialinė ir (ar) ekonominė reikšmė. Gavus atitinkamos savivaldybės tarybos sutikimą, tokie keliai ar jų ruožai Vyriausybės nutarimu perduodami savivaldybių nuosavybėn ir įrašomi į vietinės reikšmės kelių sąrašą. Vyriausybės nutarimu, esant savivaldybės tarybos sutikimui, savivaldybės nuosavybėn taip pat gali būti perduoti atskiri valstybinės reikšmės kelio elementai, siekiant užtikrinti, kad visi konkretaus kelio elementai turėtų vieną valdytoją. Savivaldybės tarybos sutikimu vietinės reikšmės kelias ar jo ruožas išbraukiamas iš vietinės reikšmės kelių sąrašo, kai pasikeičia to kelio socialinė ir (ar) ekonominė reikšmė. Toks kelias ar jo ruožas Susisiekimo ministerijos teikimu Vyriausybės nutarimu perimamas valstybės nuosavybėn ir įrašomas į valstybinės reikšmės automobilių kelių sąrašą. Vyriausybės nutarimu, esant savivaldybės tarybos sutikimui, valstybės nuosavybėn taip pat gali būti perimti atskiri vietinės reikšmės kelio elementai, siekiant užtikrinti, kad visi konkretaus kelio elementai turėtų vieną valdytoją.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-3087](../../pakeitimai/2020/XIII-3087.md), 2020-06-23, paskelbta TAR 2020-06-25, i. k. 2020-13964
 [Nr. XIV-661](../../pakeitimai/2022/XIII-3421.md), 2021-11-18, paskelbta TAR 2021-12-02, i. k. 2021-25026
 [Nr. XV-376](../../pakeitimai/2025/XV-376.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12031
+
+5. Rajoninių kelių ruožų, priskiriamų rajoniniams keliams miestų ir miestelių teritorijose, perdavimo savivaldybėms tvarką nustato Vyriausybė.
+Papildyta straipsnio dalimi:
+[Nr. XV-112](../../pakeitimai/2025/XV-112.md), 2025-01-14, paskelbta TAR 2025-01-21, i. k. 2025-00691
+Straipsnio dalies pakeitimai:
+[Nr. XV-637](../../pakeitimai/2025/XV-112--2026-01-01.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21471
 
 Straipsnio pakeitimai:
 [Nr. XIII-474](../../pakeitimai/2017/XIII-474.md), 2017-06-20, paskelbta TAR 2017-06-27, i. k. 2017-10838
@@ -267,11 +285,14 @@ Papildyta straipsnio dalimi:
 
 9 straipsnis. Kelių kategorijos nustatymas
 
-Kelių kategorijos nustatomos atsižvelgiant į kelių funkcinę paskirtį, transporto priemonių eismo pralaidumą ir kelių padėtį gyvenamųjų vietovių atžvilgiu bei vadovaujantis aplinkos ministro ir susisiekimo ministro nustatyta tvarka ir kriterijais. Kelio kategoriją priskiria kelio savininkai ar valdytojai: valstybinės reikšmės kelių kategorijas priskiria akcinė bendrovė Lietuvos automobilių kelių direkcija, vietinės reikšmės viešųjų kelių kategorijas – savivaldybės, o vidaus kelių – juridiniai ar fiziniai asmenys.
+Kelių kategorijos nustatomos atsižvelgiant į kelių funkcinę paskirtį, transporto priemonių eismo pralaidumą ir kelių padėtį gyvenamųjų vietovių atžvilgiu bei vadovaujantis aplinkos ministro ir susisiekimo ministro nustatyta tvarka ir kriterijais. Kelio kategoriją priskiria kelio savininkai ar valdytojai: valstybinės reikšmės kelių kategorijas priskiria valstybinės reikšmės kelių valdytojas, vietinės reikšmės viešųjų kelių ir savivaldybėms perduotų rajoninių kelių miestų ir miestelių teritorijose kategorijas – savivaldybės, o vidaus kelių – juridiniai ar fiziniai asmenys.
 
 Straipsnio pakeitimai:
 [Nr. XIII-3087](../../pakeitimai/2020/XIII-3087.md), 2020-06-23, paskelbta TAR 2020-06-25, i. k. 2020-13964
 [Nr. XIV-661](../../pakeitimai/2022/XIII-3421.md), 2021-11-18, paskelbta TAR 2021-12-02, i. k. 2021-25026
+[Nr. XV-112](../../pakeitimai/2025/XV-112.md), 2025-01-14, paskelbta TAR 2025-01-21, i. k. 2025-00691
+[Nr. XV-377](../../pakeitimai/2025/XV-112.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12032
+[Nr. XV-637](../../pakeitimai/2025/XV-112--2026-01-01.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21471
 
 10 straipsnis. Žemės naudojimas kelių reikmėms
 
@@ -375,16 +396,17 @@ Kelių priežiūros tvarką nustato Vyriausybė.
 
 16 straipsnis. Kelių finansavimas
 
-1. Kelių ir kelio statinių projektavimas, tiesimas, statyba, rekonstravimas, taisymas (remontas) ir priežiūra yra finansuojami įstatymų nustatyta tvarka. Tais atvejais, kai dalis savivaldybei nuosavybės teise priklausančio kelio ir kelio statinio projektavimo, tiesimo, statybos, rekonstravimo ir (ar) taisymo (remonto) išlaidų yra padengiama privačiomis fizinių ir (ar) juridinių asmenų lėšomis, tokio kelio ir kelio statinio projektavimo, tiesimo, statybos, rekonstravimo ir (ar) taisymo (remonto) darbams gali būti teikiamas prioritetas kitų savivaldybei nuosavybės teise priklausančių kelių ir kelių statinių projektavimo, tiesimo, statybos, rekonstravimo ir (ar) taisymo (remonto) atžvilgiu tos savivaldybės, kuriai nuosavybės teise priklauso kelias ir kelio statiniai, institucijos nustatyta tvarka ir sąlygomis.
-TAR pastaba. 1 dalies nuostatos taikomos kelio ir kelio statinio projektavimo, tiesimo, statybos, rekonstravimo ir (ar) taisymo (remonto) darbų, finansuojamų privačiomis fizinių ir (ar) juridinių asmenų lėšomis, sutartims, sudarytoms po įstatymo Nr. XIII-1788 įsigaliojimo.
-
-2. Nepanaudota atitinkamų metų Kelių priežiūros ir plėtros programos (toliau – Programa) finansavimo lėšų dalis, kuri yra ne mažesnė kaip 25 procentai nepanaudotų atitinkamų metų Programos lėšų, naudojama vietinės reikšmės keliams ir gatvėms tiesti, rekonstruoti, taisyti (remontuoti) ir prižiūrėti.
+Kelių ir kelio statinių projektavimas, tiesimas, statyba, rekonstravimas, taisymas (remontas) ir priežiūra yra finansuojami Lietuvos Respublikos valstybinio kelių fondo įstatymo ir Kelių priežiūros ir plėtros programos finansavimo įstatymo ir jų įgyvendinamųjų teisės aktų nustatyta tvarka. Kai dalis savivaldybei nuosavybės teise priklausančio kelio ir kelio statinio projektavimo, tiesimo, statybos, rekonstravimo ir (ar) taisymo (remonto) išlaidų yra padengiama privačiomis fizinių ir (ar) juridinių asmenų lėšomis, tokio kelio ir kelio statinio projektavimo, tiesimo, statybos, rekonstravimo ir (ar) taisymo (remonto) darbams gali būti teikiamas prioritetas kitų savivaldybei nuosavybės teise priklausančių kelių ir kelio statinių projektavimo, tiesimo, statybos, rekonstravimo ir (ar) taisymo (remonto) atžvilgiu tos savivaldybės, kuriai nuosavybės teise priklauso kelias ir kelio statiniai, institucijos nustatyta tvarka ir sąlygomis.
 
 Straipsnio pakeitimai:
 [Nr. XIII-1788](../../pakeitimai/2018/XIII-1788.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21116
+[Nr. XV-376](../../pakeitimai/2025/XV-376.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12031
 
 TREČIASIS SKIRSNIS
-NAUDOJIMASIS KELIAIS
+NAUDOJIMASIS KELIAIS IR MOKESČIAI
+
+Skirsnio pakeitimai:
+[Nr. XV-376](../../pakeitimai/2025/XV-376.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12031
 
 17 straipsnis. Teisė naudotis keliais
 
@@ -406,6 +428,27 @@ Straipsnio dalies pakeitimai:
 [Nr. XIII-3421](../../pakeitimai/2022/XIII-3421.md), 2020-11-10, paskelbta TAR 2020-11-18, i. k. 2020-24273
 [Nr. XV-635](../../pakeitimai/2025/XV-112.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21468
 
+171 straipsnis. Mokestis už Lietuvos Respublikoje įregistruotas krovinines transporto priemones
+
+1. Transporto priemonių, nurodytų šio įstatymo 1 priede, valdytojai moka kasmetinį mokestį už Lietuvos Respublikoje įregistruotas krovinines transporto priemones.
+
+2. Mokesčio mokėjimo, administravimo ir priežiūros tvarką bei dydžius, neviršydama šio įstatymo 1 priede nustatytų ribinių tarifų, nustato Vyriausybė.
+
+3. Mokestis į Lietuvos Respublikos valstybės biudžetą sumokamas iki transporto priemonės privalomosios techninės apžiūros.
+
+4. Mokestis nemokamas:
+
+1) už Vidaus reikalų ministerijos ir vidaus reikalų ministro valdymo srityje veikiančių įstaigų krovinines transporto priemones ar jų junginius;
+
+2) už specialiai asmenims su negalia vairuoti pritaikytas krovinines transporto priemones, priklausančias savivaldybių administracijoms ir asmenų su negalia organizacijoms;
+
+3) už Lietuvos Respublikos krašto apsaugos sistemos krovinines transporto priemones ar jų junginius.
+
+5. Mokesčio už Lietuvos Respublikoje įregistruotas krovinines transporto priemones lėšos naudojamos Valstybinio kelių fondo nuostatuose nustatyta tvarka.
+
+Papildyta straipsniu:
+[Nr. XV-376](../../pakeitimai/2025/XV-376.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12031
+
 18 straipsnis. Eismo ribojimas
 
 1. Kelio savininkas Vyriausybės nustatyta tvarka gali laikinai apriboti, nutraukti eismą ar uždaryti kelią dėl avarijų, stichinių nelaimių, per polaidį, esant itin karštiems orams, kai dėl to gali būti sugadintas kelias, kelio tiesimo ar taisymo (remonto), priežiūros darbų metu, kilus grėsmei saugiam eismui.
@@ -421,6 +464,21 @@ Straipsnio dalies pakeitimai:
 
 4. Dėl šio straipsnio 1 ir 2 dalyse nurodytų ribojimų atsiradę nuostoliai eismo dalyviams neatlyginami.
 
+181 straipsnis. Mokestis už eismo ribojimą valstybinės reikšmės keliuose
+
+1. Asmenys, valstybinės reikšmės keliuose, kelių juostose ar jų apsaugos zonose organizuojantys įvairius darbus, rengiantys masinius (sporto ar kitokius) renginius, kai ribojamas ar uždaromas eismas, moka mokestį už eismo ribojimą valstybinės reikšmės keliuose.
+
+2. Mokesčio už eismo ribojimą valstybinės reikšmės keliuose tarifai nurodomi šio įstatymo 2 priede. Mokesčio už eismo ribojimą valstybinės reikšmės keliuose tarifai indeksuojami kiekvienais metais, pasibaigus mokestiniam laikotarpiui, taikant indeksavimo koeficientą, kuris nustatomas Valstybės duomenų agentūros apskaičiuotą ir Oficialiosios statistikos portale paskelbtą mokestinių metų vartotojų kainų indeksą dalijant iš šimto. Mokestinių metų vartotojų kainų indeksas nustatomas kiekvienų mokestinių metų gruodžio mėnesio kainas lyginant su praėjusių metų gruodžio mėnesio kainomis.
+
+3. Mokesčio už eismo ribojimą valstybinės reikšmės keliuose mokėjimo, administravimo ir priežiūros tvarką nustato susisiekimo ministras.
+
+4. Mokestis už eismo ribojimą valstybinės reikšmės keliuose nemokamas, kai darbai atliekami iš Valstybinio kelių fondo lėšų pagal Valstybinio kelių fondo įstatymą, iš Valstybės gynybos fondo lėšų pagal Lietuvos Respublikos valstybės gynybos fondo įstatymą ar iš Kelių priežiūros ir plėtros programos finansavimo lėšų pagal Kelių priežiūros ir plėtros programos finansavimo įstatymą, taip pat iš valstybinės reikšmės kelių valdytojo lėšų ir kai įrengiamos, rekonstruojamos ar taisomos (remontuojamos) melioracijos sistemos kelių apsaugos zonoje, jeigu nepažeidžiama kelio sankasa ir (ar) kiti kelio statiniai.
+
+5. Mokesčio už eismo ribojimą valstybinės reikšmės keliuose lėšos yra valstybinės reikšmės kelių valdytojo pajamos. Šios lėšos naudojamos Valstybinio kelių fondo nuostatuose nustatyta tvarka.
+
+Papildyta straipsniu:
+[Nr. XV-376](../../pakeitimai/2025/XV-376.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12031
+
 19 straipsnis. Saugaus eismo užtikrinimas ir jo priežiūra
 
 1. Saugaus eismo keliais reikalavimus reglamentuoja Saugaus eismo automobilių keliais įstatymas ir kiti teisės aktai.
@@ -433,9 +491,17 @@ Straipsnio dalies pakeitimai:
 
 1. Naudotis valstybinės ir vietinės reikšmės keliais važiuojant didžiagabaritėmis ir (ar) sunkiasvorėmis transporto priemonėmis galima tik suderinus su kelio savininku ir gavus jo sutikimą.
 
-2. Sutikimai naudotis valstybinės reikšmės keliais važiuojant didžiagabaritėmis ir (ar) sunkiasvorėmis transporto priemonėmis suteikiami susisiekimo ministro nustatyta tvarka. Sutikimai naudotis vietinės reikšmės viešaisiais keliais važiuojant didžiagabaritėmis ir (ar) sunkiasvorėmis transporto priemonėmis suteikiami savivaldybių tarybų nustatyta tvarka. Sutikimai naudotis valstybinės ir vietinės reikšmės viešaisiais keliais važiuojant didžiagabaritėmis ir (ar) sunkiasvorėmis transporto priemonėmis (toliau kartu – sutikimas naudotis keliais) suteikiami pateikus prašymą gauti sutikimą naudotis keliais ir sumokėjus Vyriausybės ar savivaldybių tarybų nustatyto dydžio mokestį, kuris negali būti didesnis už Kelių priežiūros ir plėtros programos finansavimo įstatyme nustatytus ribinius tarifus, už naudojimąsi keliais važiuojant didžiagabaritėmis ir (ar) sunkiasvorėmis transporto priemonėmis arba pateikus važiavimo deklaraciją, kai naudojamasi keliais važiuojant Kelių priežiūros ir plėtros programos finansavimo įstatyme nurodytomis transporto priemonėmis, už kurias šis mokestis nemokamas.
+2. Sutikimai naudotis valstybinės reikšmės keliais važiuojant didžiagabaritėmis ir (ar) sunkiasvorėmis transporto priemonėmis suteikiami susisiekimo ministro nustatyta tvarka. Sutikimai naudotis vietinės reikšmės viešaisiais keliais ir savivaldybėms perduotais rajoniniais keliais miestų ir miestelių teritorijose važiuojant didžiagabaritėmis ir (ar) sunkiasvorėmis transporto priemonėmis suteikiami savivaldybių tarybų nustatyta tvarka. Sutikimai naudotis valstybinės reikšmės rajoniniais keliais, rajoniniais keliais miestų ir miestelių teritorijose, vietinės reikšmės viešaisiais keliais ir savivaldybėms perduotais rajoniniais keliais miestų ir miestelių teritorijose važiuojant didžiagabaritėmis ir (ar) sunkiasvorėmis transporto priemonėmis (toliau kartu – sutikimas naudotis keliais) suteikiami pateikus prašymą gauti sutikimą naudotis keliais ir sumokėjus Vyriausybės ar savivaldybių tarybų nustatyto dydžio mokestį, kuris negali būti didesnis už šio įstatymo 3 priede nustatytus ribinius tarifus, už naudojimąsi keliais važiuojant didžiagabaritėmis ir (ar) sunkiasvorėmis transporto priemonėmis arba pateikus važiavimo deklaraciją, kai naudojamasi keliais važiuojant šiame įstatyme nurodytomis transporto priemonėmis, už kurias šis mokestis nemokamas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-112](../../pakeitimai/2025/XV-112.md), 2025-01-14, paskelbta TAR 2025-01-21, i. k. 2025-00691
+[Nr. XV-377](../../pakeitimai/2025/XV-112.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12032
+[Nr. XV-637](../../pakeitimai/2025/XV-112--2026-01-01.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21471
 
-3. Sutikimą naudotis valstybinės reikšmės keliais važiuojant didžiagabaritėmis ir (ar) sunkiasvorėmis transporto priemonėmis suteikia akcinė bendrovė Lietuvos automobilių kelių direkcija, važiavimo maršrutą suderinusi su Alytaus miesto, Druskininkų, Kauno miesto, Klaipėdos miesto, Marijampolės, Palangos miesto, Panevėžio miesto, Šiaulių miesto, Vilniaus miesto savivaldybių administracijomis, kai važiuojama jų teritorijose esančiomis gatvėmis, kurios yra valstybinės reikšmės kelių tąsa, o sutikimą naudotis vietinės reikšmės viešaisiais keliais važiuojant didžiagabaritėmis ir (ar) sunkiasvorėmis transporto priemonėmis – savivaldybių vykdomosios institucijos (toliau kartu – sutikimus suteikiantis subjektas).
+3. Sutikimą naudotis valstybinės reikšmės keliais važiuojant didžiagabaritėmis ir (ar) sunkiasvorėmis transporto priemonėmis suteikia valstybinės reikšmės kelių valdytojas, o sutikimą naudotis vietinės reikšmės viešaisiais keliais ir savivaldybėms perduotais rajoniniais keliais miestų ir miestelių teritorijose važiuojant didžiagabaritėmis ir (ar) sunkiasvorėmis transporto priemonėmis – savivaldybių vykdomosios institucijos ar jų įgalioti savivaldybių administracijų direktoriai (toliau kartu – sutikimus suteikiantis subjektas).
+Straipsnio dalies pakeitimai:
+[Nr. XV-112](../../pakeitimai/2025/XV-112.md), 2025-01-14, paskelbta TAR 2025-01-21, i. k. 2025-00691
+[Nr. XV-377](../../pakeitimai/2025/XV-112.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12032
+[Nr. XV-637](../../pakeitimai/2025/XV-112--2026-01-01.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21471
 
 4. Sutikimo naudotis keliais nereikia, jeigu:
 
@@ -503,7 +569,9 @@ Straipsnio dalies pakeitimai:
 
 2) transporto priemonės masė su kroviniu ar be jo yra didesnė už transporto priemonės gamintojo nustatytą didžiausiąją leidžiamąją masę;
 
-3) nesumokėta nustatyto dydžio valstybės rinkliava už sutikimo naudotis keliais suteikimą, jeigu yra nustatyta, ir (ar) Vyriausybės ar savivaldybių tarybų nustatyto dydžio mokestis, kuris negali būti didesnis už Kelių priežiūros ir plėtros programos finansavimo įstatyme nustatytus ribinius tarifus, už naudojimąsi keliais važiuojant didžiagabaritėmis ir (ar) sunkiasvorėmis transporto priemonėmis, išskyrus Kelių priežiūros ir plėtros programos finansavimo įstatyme nurodytas didžiagabarites ir (ar) sunkiasvores transporto priemones, už kurias šis mokestis nemokamas, arba jeigu toks mokestis gali būti sumokėtas ne vėliau kaip po 2 darbo dienų po sutikimo naudotis keliais suteikimo dienos;
+3) nesumokėta nustatyto dydžio valstybės rinkliava už sutikimo naudotis keliais suteikimą, jeigu yra nustatyta, ir (ar) Vyriausybės ar savivaldybių tarybų nustatyto dydžio mokestis, kuris negali būti didesnis už šio įstatymo 3 priede nustatytus ribinius tarifus, už naudojimąsi keliais važiuojant didžiagabaritėmis ir (ar) sunkiasvorėmis transporto priemonėmis, išskyrus šiame įstatyme nurodytas didžiagabarites ir (ar) sunkiasvores transporto priemones, už kurias šis mokestis nemokamas, arba jeigu toks mokestis gali būti sumokėtas ne vėliau kaip po 2 darbo dienų po sutikimo naudotis keliais suteikimo dienos;
+Straipsnio punkto pakeitimai:
+[Nr. XV-376](../../pakeitimai/2025/XV-376.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12031
 
 4) kelio savininkas nesuderino važiavimo maršruto;
 
@@ -513,7 +581,10 @@ Straipsnio dalies pakeitimai:
 
 17. Sutikimas naudotis keliais laikomas suteiktu, kai sutikimus suteikiantis subjektas gavo važiavimo deklaraciją ir kitus dokumentus ir duomenis, kurių reikia sutikimui naudotis keliais gauti.
 
-18. Sutikimas naudotis keliais atšaukiamas ir sumokėtas Vyriausybės ar savivaldybių tarybų nustatyto dydžio mokestis, kuris negali būti didesnis už Kelių priežiūros ir plėtros programos finansavimo įstatyme nustatytus ribinius tarifus, už naudojimąsi keliais važiuojant didžiagabaritėmis ir (ar) sunkiasvorėmis transporto priemonėmis grąžinamas arba transporto priemonės savininko ar valdytojo prašymu įskaitomas kitam važiavimui, jeigu sutikimus suteikiantis subjektas:
+18. Sutikimas naudotis keliais atšaukiamas ir sumokėtas Vyriausybės ar savivaldybių tarybų nustatyto dydžio mokestis, kuris negali būti didesnis už šio įstatymo 3 priede nustatytus ribinius tarifus, už naudojimąsi keliais važiuojant didžiagabaritėmis ir (ar) sunkiasvorėmis transporto priemonėmis grąžinamas arba transporto priemonės savininko ar valdytojo prašymu įskaitomas kitam važiavimui, jeigu sutikimus suteikiantis subjektas:
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-376](../../pakeitimai/2025/XV-376.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12031
 
 1) likus ne mažiau kaip vienai valandai iki subjekto darbo dienos, esančios prieš sutikime naudotis keliais nurodyto laikotarpio pradžios dieną, darbo laiko pabaigos gauna transporto priemonės savininko ar valdytojo pateiktą prašymą atšaukti sutikimą naudotis keliais (sutikimas naudotis keliais turi būti atšauktas iki jo galiojimo pradžios);
 
@@ -521,19 +592,27 @@ Straipsnio dalies pakeitimai:
 
 19. Jeigu nustatoma, kad didžiagabaritės ir (ar) sunkiasvorės transporto priemonės faktiniai matmenys, ašies (ašių) apkrova ir (ar) masė, kurie yra didesni už didžiausiuosius leidžiamus naudojantis keliais transporto priemonių ar jų junginių techninius parametrus, yra didesni už sutikime naudotis keliais nurodytus matmenis, ašies (ašių) apkrovą ir (ar) masę, laikoma, kad jos vairuotojas neturi sutikimo naudotis keliais, ir tokiai didžiagabaritei ir (ar) sunkiasvorei transporto priemonei leidžiama:
 
-1) važiuoti tik įforminus administracinį nusižengimą ir gavus naują sutikimą naudotis keliais šio straipsnio 2 dalyje nustatyta tvarka; jeigu sutikimas naudotis keliais važiuojant tokia transporto priemone negali būti suteiktas, už nuvažiuotą maršrutą turi būti sumokėtas Vyriausybės ar savivaldybių tarybų nustatyto dydžio mokestis, kuris negali būti didesnis už Kelių priežiūros ir plėtros programos finansavimo įstatyme nustatytus ribinius tarifus, už naudojimąsi keliais važiuojant didžiagabaritėmis ir (ar) sunkiasvorėmis transporto priemonėmis, išskyrus Kelių priežiūros ir plėtros programos finansavimo įstatyme nurodytas didžiagabarites ir (ar) sunkiasvores transporto priemones, už kurias šis mokestis nemokamas, o transporto priemonei turi būti draudžiama važiuoti toliau tol, kol transporto priemone vežamas krovinys nebus nukrautas arba krovinys nebus perkrautas į kitą transporto priemonę, kuriai yra suteiktas sutikimas naudotis keliais;
+1) važiuoti tik įforminus administracinį nusižengimą ir gavus naują sutikimą naudotis keliais šio straipsnio 2 dalyje nustatyta tvarka; jeigu sutikimas naudotis keliais važiuojant tokia transporto priemone negali būti suteiktas, už nuvažiuotą maršrutą turi būti sumokėtas Vyriausybės ar savivaldybių tarybų nustatyto dydžio mokestis, kuris negali būti didesnis už šio įstatymo 3 priede nustatytus ribinius tarifus, už naudojimąsi keliais važiuojant didžiagabaritėmis ir (ar) sunkiasvorėmis transporto priemonėmis, išskyrus šiame įstatyme nurodytas didžiagabarites ir (ar) sunkiasvores transporto priemones, už kurias šis mokestis nemokamas, o transporto priemone turi būti draudžiama važiuoti toliau tol, kol transporto priemone vežamas krovinys nebus nukrautas arba krovinys nebus perkrautas į kitą transporto priemonę, kuria važiuojama turint sutikimą naudotis keliais;
+Straipsnio punkto pakeitimai:
+[Nr. XV-376](../../pakeitimai/2025/XV-376.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12031
 
 2) įvažiuoti į Lietuvos Respublikos teritoriją tik gavus naują sutikimą naudotis keliais šio straipsnio 2 dalyje nustatyta tvarka;
 
-3) išvažiuoti iš Lietuvos Respublikos teritorijos tik įforminus administracinį nusižengimą ir sumokėjus Vyriausybės ar savivaldybių tarybų nustatyto dydžio mokestį, kuris negali būti didesnis už Kelių priežiūros ir plėtros programos finansavimo įstatyme nustatytus ribinius tarifus, už naudojimąsi keliais važiuojant didžiagabaritėmis ir (ar) sunkiasvorėmis transporto priemonėmis už visą nuvažiuotą maršrutą, išskyrus Kelių priežiūros ir plėtros programos finansavimo įstatyme nurodytas didžiagabarites ir (ar) sunkiasvores transporto priemones, už kurias šis mokestis nemokamas.
+3) išvažiuoti iš Lietuvos Respublikos teritorijos tik įforminus administracinį nusižengimą ir sumokėjus Vyriausybės ar savivaldybių tarybų nustatyto dydžio mokestį, kuris negali būti didesnis už šio įstatymo 3 priede nustatytus ribinius tarifus, už naudojimąsi keliais važiuojant didžiagabaritėmis ir (ar) sunkiasvorėmis transporto priemonėmis už visą nuvažiuotą maršrutą, išskyrus šiame įstatyme nurodytas didžiagabarites ir (ar) sunkiasvores transporto priemones, už kurias šis mokestis nemokamas.
+Straipsnio punkto pakeitimai:
+[Nr. XV-376](../../pakeitimai/2025/XV-376.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12031
 
 20. Jeigu nustatoma, kad didžiagabaritės ir (ar) sunkiasvorės transporto priemonės faktiniai matmenys su kroviniu ar be jo yra didesni už didžiausiuosius leidžiamus naudojantis keliais transporto priemonių ar jų junginių matmenis: ilgį daugiau kaip 1 m, aukštį daugiau kaip 10 cm, plotį daugiau kaip 9 cm, ir (ar) ašies (ašių) apkrova su kroviniu ar be jo yra didesnė už didžiausiąją leidžiamąją ašies (ašių) apkrovą daugiau kaip 0,6 t, ir (ar) bendroji masė su kroviniu ar be jo yra didesnė už didžiausiąją leidžiamąją masę daugiau kaip 1 t, o jos vairuotojas neturi sutikimo naudotis keliais, tokiai didžiagabaritei ir (ar) sunkiasvorei transporto priemonei leidžiama:
 
-1) važiuoti tik įforminus administracinį nusižengimą ir gavus sutikimą naudotis keliais šio straipsnio 2 dalyje nustatyta tvarka; jeigu sutikimas naudotis keliais važiuojant tokia didžiagabarite ir (ar) sunkiasvore transporto priemone negali būti suteiktas, už nuvažiuotą maršrutą turi būti sumokėtas Vyriausybės ar savivaldybių tarybų nustatyto dydžio mokestis, kuris negali būti didesnis už Kelių priežiūros ir plėtros programos finansavimo įstatyme nustatytus ribinius tarifus, už naudojimąsi keliais važiuojant didžiagabaritėmis ir (ar) sunkiasvorėmis transporto priemonėmis, išskyrus Kelių priežiūros ir plėtros programos finansavimo įstatyme nurodytas didžiagabarites ir (ar) sunkiasvores transporto priemones, už kurias šis mokestis nemokamas, o transporto priemonei turi būti draudžiama važiuoti toliau tol, kol transporto priemone vežamas krovinys nebus nukrautas arba krovinys nebus perkrautas į kitą transporto priemonę, kuriai yra suteiktas sutikimas naudotis keliais;
+1) važiuoti tik įforminus administracinį nusižengimą ir gavus sutikimą naudotis keliais šio straipsnio 2 dalyje nustatyta tvarka; jeigu sutikimas naudotis keliais važiuojant tokia didžiagabarite ir (ar) sunkiasvore transporto priemone negali būti suteiktas, už nuvažiuotą maršrutą turi būti sumokėtas Vyriausybės ar savivaldybių tarybų nustatyto dydžio mokestis, kuris negali būti didesnis už šio įstatymo 3 priede nustatytus ribinius tarifus, už naudojimąsi keliais važiuojant didžiagabaritėmis ir (ar) sunkiasvorėmis transporto priemonėmis, išskyrus šiame įstatyme nurodytas didžiagabarites ir (ar) sunkiasvores transporto priemones, už kurias šis mokestis nemokamas, o transporto priemonei turi būti draudžiama važiuoti toliau tol, kol transporto priemone vežamas krovinys nebus nukrautas arba krovinys nebus perkrautas į kitą transporto priemonę, kuria važiuojama turint sutikimą naudotis keliais;
+Straipsnio punkto pakeitimai:
+[Nr. XV-376](../../pakeitimai/2025/XV-376.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12031
 
 2) įvažiuoti į Lietuvos Respublikos teritoriją tik gavus sutikimą naudotis keliais šio straipsnio 2 dalyje nustatyta tvarka;
 
-3) išvažiuoti iš Lietuvos Respublikos teritorijos tik įforminus administracinį nusižengimą ir sumokėjus Vyriausybės ar savivaldybių tarybų nustatyto dydžio mokestį, kuris negali būti didesnis už Kelių priežiūros ir plėtros programos finansavimo įstatyme nustatytus ribinius tarifus, už naudojimąsi keliais važiuojant didžiagabaritėmis ir (ar) sunkiasvorėmis transporto priemonėmis už visą nuvažiuotą maršrutą, išskyrus Kelių priežiūros ir plėtros programos finansavimo įstatyme nurodytas didžiagabarites ir (ar) sunkiasvores transporto priemones, už kurias šis mokestis nemokamas.
+3) išvažiuoti iš Lietuvos Respublikos teritorijos tik įforminus administracinį nusižengimą ir sumokėjus Vyriausybės ar savivaldybių tarybų nustatyto dydžio mokestį, kuris negali būti didesnis už šio įstatymo 3 priede nustatytus ribinius tarifus, už naudojimąsi keliais važiuojant didžiagabaritėmis ir (ar) sunkiasvorėmis transporto priemonėmis už visą nuvažiuotą maršrutą, išskyrus šiame įstatyme nurodytas didžiagabarites ir (ar) sunkiasvores transporto priemones, už kurias šis mokestis nemokamas.
+Straipsnio punkto pakeitimai:
+[Nr. XV-376](../../pakeitimai/2025/XV-376.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12031
 
 21. Didžiagabarites transporto priemones turi lydėti:
 
@@ -548,7 +627,9 @@ Straipsnio dalies pakeitimai:
 
 1) didžiagabaritės ir (ar) sunkiasvorės transporto priemonės savininkas ar valdytojas savo lėšomis organizuoja išsamią važiavimo maršruto analizę, apimančią kelio juostos ir kelio statinių laikančiųjų konstrukcijų savybių ir būklės įvertinimą; važiavimo maršruto analizė atliekama vadovaujantis kompetentingų institucijų, atsakingų už kelių infrastruktūros reglamentavimą, priimtais teisės aktais; važiavimo maršruto analizę atlieka pagal Lietuvos standartą LST EN ISO/IEC 17025:2018 „Tyrimų, bandymų ir kalibravimo laboratorijų kompetencijai keliami bendrieji reikalavimai“ akredituotos laboratorijos;
 
-2) didžiagabaritės ir (ar) sunkiasvorės transporto priemonės savininkas ar valdytojas su kelio savininku, kai kelias yra vietinės reikšmės, kelią patikėjimo teise valdančiu subjektu, kai kelias yra valstybinės reikšmės, sudaro sutartį dėl kelio ir (ar) kelio statinių paprastojo ar kapitalinio remonto (arba kelio taisymo ir (ar) kelio statinių atstatymo), reikalingo šiuo keliu pravažiavus didžiagabaritei ir (ar) sunkiasvorei transporto priemonei, šios transporto priemonės savininko ir (ar) valdytojo lėšomis; sutartyje turi būti nurodytas kelio taisymo ir (ar) kelio statinių atstatymo terminas, siektini kelio taisymo ir (ar) kelio statinių atstatymo rodikliai;
+2) didžiagabaritės ir (ar) sunkiasvorės transporto priemonės savininkas ar valdytojas su kelio savininku, kai kelias yra vietinės reikšmės, su valstybinės reikšmės kelių valdytoju, kai kelias yra valstybinės reikšmės, sudaro sutartį dėl kelio ir (ar) kelio statinių paprastojo ar kapitalinio remonto (arba kelio taisymo ir (ar) kelio statinių atstatymo), reikalingo šiuo keliu pravažiavus didžiagabaritei ir (ar) sunkiasvorei transporto priemonei, šios transporto priemonės savininko ir (ar) valdytojo lėšomis; sutartyje turi būti nurodytas kelio taisymo ir (ar) kelio statinių atstatymo terminas, siektini kelio taisymo ir (ar) kelio statinių atstatymo rodikliai;
+Straipsnio punkto pakeitimai:
+[Nr. XV-376](../../pakeitimai/2025/XV-376.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12031
 
 3) kelio savininkas ar valdytojas didžiagabaritės ir (ar) sunkiasvorės transporto priemonės savininko ar valdytojo lėšomis atlieka šios transporto priemonės maršruto apimamų kelių būklės tyrimą prieš šiai transporto priemonei važiuojant šiuo maršrutu ir (ar) juo pravažiavus ir nustato būklės pokytį. Kelių būklės tyrimas atliekamas vadovaujantis kompetentingų institucijų, atsakingų už kelių infrastruktūros reglamentavimą, priimtais teisės aktais. Kelių būklės tyrimą atlieka pagal Lietuvos standartą LST EN ISO/IEC 17025:2018 „Tyrimų, bandymų ir kalibravimo laboratorijų kompetencijai keliami bendrieji reikalavimai“ akredituotos laboratorijos.
 
@@ -557,6 +638,21 @@ Straipsnio pakeitimai:
 [Nr. XIII-2241](../../pakeitimai/2019/XIII-2241.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10365
 [Nr. XIV-661](../../pakeitimai/2022/XIII-3421.md), 2021-11-18, paskelbta TAR 2021-12-02, i. k. 2021-25026
 [Nr. XIV-1780](../../pakeitimai/2021/XIV-661.md), 2022-12-23, paskelbta TAR 2022-12-30, i. k. 2022-27593
+
+201 straipsnis. Mokestis už naudojimąsi keliais važiuojant didžiagabaritėmis ir (ar) sunkiasvorėmis transporto priemonėmis
+
+1. Transporto priemonių ar jų junginių, kurių techniniai parametrai viršija didžiausiuosius leidžiamus naudojantis keliais transporto priemonės ar jų junginio techninius parametrus, valdytojai moka mokestį už naudojimąsi valstybinės reikšmės ir vietinės reikšmės viešaisiais keliais bei savivaldybėms perduotais rajoniniais keliais miestų ir miestelių teritorijose važiuojant didžiagabaritėmis ir (ar) sunkiasvorėmis transporto priemonėmis. Mokesčio už naudojimąsi valstybinės reikšmės keliais važiuojant didžiagabaritėmis ir (ar) sunkiasvorėmis transporto priemonėmis mokėjimo, administravimo, priežiūros tvarką ir dydžius, neviršydama šio įstatymo 3 priede nustatytų ribinių tarifų, nustato Vyriausybė arba jos įgaliota institucija. Mokesčio už naudojimąsi vietinės reikšmės viešaisiais keliais bei savivaldybėms perduotais rajoniniais keliais miestų ir miestelių teritorijose važiuojant didžiagabaritėmis ir (ar) sunkiasvorėmis transporto priemonėmis dydį, neviršydamos šio įstatymo 3 priede nustatytų ribinių tarifų, ir mokesčio mokėjimo, administravimo ir priežiūros tvarką nustato savivaldybių tarybos. Mokesčio už naudojimąsi valstybinės reikšmės ir vietinės reikšmės viešaisiais keliais bei savivaldybėms perduotais rajoniniais keliais miestų ir miestelių teritorijose važiuojant didžiagabaritėmis ir (ar) sunkiasvorėmis transporto priemonėmis tarifai indeksuojami kiekvienais metais, pasibaigus mokestiniam laikotarpiui, taikant indeksavimo koeficientą, kuris nustatomas Valstybės duomenų agentūros apskaičiuotą ir Oficialiosios statistikos portale paskelbtą mokestinių metų vartotojų kainų indeksą dalijant iš šimto. Mokestinių metų vartotojų kainų indeksas nustatomas kiekvienų mokestinių metų gruodžio mėnesio kainas lyginant su ankstesnių metų gruodžio mėnesio kainomis.
+
+2. Mokestis nemokamas:
+
+1) už Vidaus reikalų ministerijos ir vidaus reikalų ministro valdymo srityje veikiančių įstaigų didžiagabarites ir (ar) sunkiasvores transporto priemones ar jų junginius;
+
+2) už krašto apsaugos sistemos ir užsienio valstybių ginkluotųjų pajėgų didžiagabarites ir (ar) sunkiasvores transporto priemones ar jų junginius.
+
+3. Mokesčio už naudojimąsi valstybinės reikšmės keliais važiuojant didžiagabaritėmis ir (ar) sunkiasvorėmis transporto priemonėmis lėšos yra valstybinės reikšmės kelių valdytojo pajamos. Šios lėšos naudojamos Valstybinio kelių fondo nuostatuose nustatyta tvarka. Mokesčio už naudojimąsi vietinės reikšmės viešaisiais keliais bei savivaldybėms perduotais rajoniniais keliais miestų ir miestelių teritorijose važiuojant didžiagabaritėmis ir (ar) sunkiasvorėmis transporto priemonėmis lėšos yra savivaldybės biudžeto.
+
+Straipsnio pakeitimai:
+[Nr. XV-638](../../pakeitimai/2025/XV-112--2026-01-01.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21472
 
 KETVIRTASIS SKIRSNIS
 UŽ KELIŲ PRIEŽIŪRĄ ATSAKINGŲ ASMENŲ TEISĖS
@@ -603,18 +699,419 @@ Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                     ALGIRDAS BRAZAUSKAS
 
-Lietuvos Respublikos
-kelių įstatymo
-priedas
+Lietuvos Respublikos kelių įstatymo
+1 priedas
 
-ĮGYVENDINAMI Europos Sąjungos TEISĖS AKTAI
+MOKESČIO UŽ LIETUVOS RESPUBLIKOJE ĮREGISTRUOTAS KROVININES TRANSPORTO PRIEMONES RIBINIAI TARIFAI
 
-1. 1996 m. liepos 25 d. Tarybos direktyva 96/53/EB, nustatanti tam tikrų Bendrijoje nacionaliniam ir tarptautiniam vežimui naudojamų kelių transporto priemonių didžiausius leistinus matmenis ir tarptautiniam vežimui naudojamų kelių transporto priemonių didžiausią leistiną masę (OL 2004 m. specialusis leidimas, 7 skyrius, 2 tomas, p. 478), su paskutiniais pakeitimais, padarytais 2002 m. vasario 18 d. Europos Parlamento ir Tarybos direktyva 2002/7/EB (OL 2004 m. specialusis leidimas, 7 skyrius, 6 tomas, p. 85).
+Transporto priemonių valdytojų kasmetinio mokesčio už Lietuvos Respublikoje įregistruotas krovinines transporto priemones ribiniai tarifai:
 
-2. 1999 m. birželio 17 d. Europos Parlamento ir Tarybos direktyva 1999/62/EB dėl sunkiasvorių krovininių transporto priemonių apmokestinimo už naudojimąsi tam tikra infrastruktūra (OL 2004 m. specialusis leidimas, 7 skyrius, 4 tomas, p. 372) su paskutiniais pakeitimais, padarytais 2006 m. gegužės 17 d. Europos Parlamento ir Tarybos direktyva 2006/38/EB (OL 2006 L 157, p. 8).
+ Eil. Nr.
+ Transporto priemonės kategorija ir klasė, didžiausioji leidžiama masė3
+ Ribiniai tarifai, eurais
+
+ 1.
+ N2 ir N3 klasių krovininiai automobiliai,  O4 klasės krovininių automobilių priekabos ir puspriekabės
+ nuo 12 t (įskaitytinai) iki 15 t didžiausiosios leidžiamos masės1
+ 86–179
+
+ nuo 12 t (įskaitytinai) iki 15 t didžiausiosios leidžiamos masės2
+ 127–254
+
+ nuo 15 t (įskaitytinai) iki 23 t didžiausiosios leidžiamos masės1
+ 127–301
+
+ nuo 15 t (įskaitytinai) iki 23 t didžiausiosios leidžiamos masės2
+ 286–573
+
+ nuo 23 t (įskaitytinai) iki 29 t didžiausiosios leidžiamos masės1
+ 237–474
+
+ nuo 23 t (įskaitytinai) iki 29 t didžiausiosios leidžiamos masės2
+ 376–753
+
+ nuo 29 t (įskaitytinai) iki 33 t didžiausiosios leidžiamos masės1
+ 376–753
+
+ nuo 29 t (įskaitytinai) iki 33 t didžiausiosios leidžiamos masės2
+ 558–1 120
+
+ nuo 33 t (įskaitytinai) iki 40 t didžiausiosios leidžiamos masės1
+ 535–1 071
+
+ nuo 33 t (įskaitytinai) iki 40 t didžiausiosios leidžiamos masės2
+ 735–1 471
+
+ 2.
+ Krovininių transporto priemonių junginys – N3O4, susidedantis iš dviašio vilkiko ir triašės puspriekabės, kuriuo, vykdant kombinuotąjį vežimą, vežami vienas arba keli kombinuotojo vežimo vienetai (puspriekabės, nuimamieji kėbulai ir konteineriai, kurių bendras maksimalus ilgis – ne didesnis kaip 45 pėdos)
+ nuo 40 t (įskaitytinai) iki 42 t didžiausiosios leidžiamos masės1
+ 654–1 222
+
+ nuo 40 t (įskaitytinai) iki 42 t didžiausiosios leidžiamos masės2
+ 967–1 778
+
+ 3.
+ Krovininių transporto priemonių junginys – N3O4, susidedantis iš triašio vilkiko ir dviašės ar triašės puspriekabės, kuriuo, vykdant kombinuotąjį vežimą, vežami vienas arba keli kombinuotojo vežimo vienetai (puspriekabės, nuimamieji kėbulai ir konteineriai, kurių bendras maksimalus ilgis – ne didesnis kaip 45 pėdos)
+ nuo 40 t (įskaitytinai) iki 44 t didžiausiosios leidžiamos masės1
+ 654–1 309
+
+ nuo 40 t (įskaitytinai) iki 44 t didžiausiosios leidžiamos masės2
+ 967–1 937
+
+Pastabos:
+
+1. Kai ašis (ašys) su pneumatine pakaba.
+
+2. Kai yra kita ašies (ašių) pakabų sistema.
+
+3. Didžiausioji leidžiama naudojantis keliais transporto priemonės ar jų junginio masė pagal šį įstatymą arba didžiausioji leidžiama masė pagal Lietuvos Respublikos saugaus eismo automobilių keliais įstatymą (taikoma ta, kuri yra mažesnė).
+
+____________________
 
 Papildyta priedu:
-[Nr. XII-899](../../pakeitimai/2014/XII-899.md), 2014-05-15, paskelbta TAR 2014-05-27, i. k. 2014-05728
+[Nr. XV-376](../../pakeitimai/2025/XV-376.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12031
+
+Lietuvos Respublikos kelių įstatymo
+2 priedas
+
+MOKESČIO UŽ EISMO RIBOJIMĄ TARIFAI
+
+1. Mokesčio už eismo ribojimą tarifai:
+
+ Eil. Nr.
+ Eismo ribojimo priežastys
+ Tarifai, eurais
+
+ Valstybinės reikšmės keliai
+
+ magistraliniai
+ krašto
+ rajoniniai
+
+ 1.1.
+ Įvairūs darbai kelio juostoje su važiuojamosios dalies asfalto (cemento) danga iki 3 parų imtinai, kai nepažeidžiama kelio važiuojamoji dalis
+ 80
+ 58
+ 37
+
+ 1.2.
+ Įvairūs darbai kelio juostoje su važiuojamosios dalies žvyro danga iki 3 parų imtinai, kai nepažeidžiama kelio važiuojamoji dalis
+ –
+ 5
+ 2
+
+ 1.3.
+ Įvairūs darbai kelio važiuojamojoje dalyje iki 3 parų imtinai, kai pažeidžiama asfalto (cemento) danga ir kai kelias visai uždaromas, o transporto priemonių eismas nukreipiamas kitais keliais arba įrengiama uždarytos vietos apylanka
+ 1 013
+ 738
+ 463
+
+ 1.4.
+ Įvairūs darbai kelio važiuojamojoje dalyje iki 3 parų imtinai, kai pažeidžiama žvyro danga ir kai kelias visai uždaromas, o transporto priemonių eismas nukreipiamas kitais keliais arba įrengiama uždarytos vietos apylanka
+ –
+ 75
+ 75
+
+ 1.5.
+ Įvairūs darbai kelio važiuojamojoje dalyje iki 3 parų imtinai, kai pažeidžiama asfalto (cemento) danga ir kai kelias iš dalies uždaromas (ribojamas greitis)
+ 253
+ 184
+ 115
+
+ 1.6.
+ Įvairūs darbai kelio važiuojamojoje dalyje iki 3 parų imtinai, kai pažeidžiama žvyro danga ir kai kelias iš dalies uždaromas (ribojamas greitis)
+ –
+ 23
+ 23
+
+ 1.7.
+ Inžinerinių komunikacijų klojimas, medžiagų ar įrenginių sandėliavimas kelio juostoje, išskyrus kelio važiuojamąją dalį (1 parai 1 km kelio ar 1 parai 1 vieta)
+ 28
+ 14
+ 7
+
+ 1.8.
+ Visiškas kelio uždarymas, eismo nukreipimas apylanka kitais keliais (1 parai 1 km apylankos)
+ –
+ 2
+ 5
+
+ 1.9.
+ Masiniai (sporto ar kitokie) renginiai ir kiti atvejai, kai kelias uždaromas: 1 parai 1 km kelio arba 1 parai 1 vieta; 1 valandai 1 km kelio arba 1 valandai 1 vieta
+     290 17
+     174 8
+     35 2
+
+ 1.10.
+ Masiniai (sporto ar kitokie) renginiai ir kiti atvejai, kai apribojamas transporto priemonių eismas: 1 parai 1 km kelio; 1 valandai 1 km kelio arba 1 valandai 1 vieta
+       144 8
+       86 5
+       17 1
+
+2. Jeigu pratęsiama šio priedo 1 punkto 1.1–1.6 papunkčiuose nurodytų darbų trukmė, už kiekvienas kitas 3 paras mokestis už eismo ribojimą didinamas 5 procentais.
+
+3. Jeigu šio priedo 1 punkte nurodytas eismo ribojimas nebaigiamas nurodytu laiku, už kiekvieną pradelstą dieną taikomas 3 kartus didesnis mokesčio tarifas.
+
+4. Mokestis didinamas 2 kartus, kai eismas ribojamas kelių su 4 ar daugiau eismo juostų važiuojamojoje dalyje.
+
+5. Mokestis didinamas 4 kartus, kai eismas ribojamas:
+
+5.1. gyvenamosiose vietovėse valstybinės reikšmės kelio važiuojamojoje dalyje ir kai tie darbai susiję su kelio dangos ardymu nuo lapkričio 1 d. iki gegužės 1 d.;
+
+5.2. važiuojamojoje kelio dalyje, kurioje asfalto danga paklota mažiau kaip prieš 5 metus.
+
+____________________
+
+Papildyta priedu:
+[Nr. XV-376](../../pakeitimai/2025/XV-376.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12031
+
+Lietuvos Respublikos kelių įstatymo
+3 priedas
+
+MOKESČIŲ UŽ NAUDOJIMĄSI KELIAIS RIBINIAI TARIFAI
+
+I SKYRIUS
+MOKESČIŲ UŽ NAUDOJIMĄSI KELIAIS VAŽIUOJANT DIDŽIAGABARITĖMIS MOTORINĖMIS TRANSPORTO PRIEMONĖMIS AR JŲ JUNGINIAIS, KURIŲ MATMENYS SU KROVINIU AR BE JO YRA DIDESNI UŽ DIDŽIAUSIUOSIUS LEIDŽIAMUS NAUDOJANTIS KELIAIS TRANSPORTO PRIEMONIŲ AR JŲ JUNGINIŲ MATMENIS, RIBINIAI TARIFAI
+
+1. Mokesčio už naudojimąsi keliais važiuojant didžiagabaritėmis motorinėmis transporto priemonėmis ar jų junginiais, kurių matmenys su kroviniu ar be jo yra didesni už didžiausiuosius leidžiamus naudojantis keliais transporto priemonių ar jų junginių matmenis (toliau – didžiausieji leidžiami matmenys), ribiniai tarifai:
+
+ Didžiausieji leidžiami matmenys viršyti, cm
+ Ribiniai tarifai, eurais
+
+ aukščio
+ pločio
+ ilgio
+ vienkar-tiniai, 10 km
+ mėnesio
+ metų
+
+ savival-dybės teritori-joje
+ šalies terito-rijoje
+ savivaldybės teritorijoje
+ šalies teritorijoje
+
+ –
+ 10–20
+ –
+ 1,4–1,7
+ 67–81
+ 168–185
+ 337–405
+ 844–929
+
+ 11–30
+ 21–60
+ 101–300
+ 1,7–2,0
+ 82–94
+ 206–236
+ 412–473
+ 1 031–1 183
+
+ 31–50
+ 61–100
+ 301–500
+ 2,0–2,1
+ 95–101
+ 239–253
+ 480–506
+ 1 199–1 267
+
+ –
+ 101–145*
+ 501–750*
+ 2,3–2,4
+ –
+ –
+ –
+ –
+
+Pastaba. *Automagistralėse ir I kategorijos valstybinės reikšmės keliuose su skiriamąja juosta.
+
+2. Jeigu didžiagabaritės motorinės transporto priemonės ar jų junginio matmenys su kroviniu ar be jo viršija didžiausiuosius leidžiamus naudojantis keliais transporto priemonių ar jų junginių matmenis daugiau, negu nurodyta šio priedo 1 punkto lentelėje, didžiagabaritė motorinė transporto priemonė ar jų junginys tampa ypač pavojingi saugiam eismui. Tokioms didžiagabaritėms motorinėms transporto priemonėms ar jų junginiams taikomas vienkartinis tarifas, kuris apskaičiuojamas taip: prie didžiausiojo ribinio tarifo už atitinkamo didžiausiojo leidžiamo matmens viršijimą pridedamas papildomas 0,28 euro mokestis už kiekvieną aukščio viršijimą 10 cm, pločio viršijimą 10 cm ar ilgio viršijimą 1 m ir dauginama iš koeficiento 1,5. Visais atvejais, kai viršijami du ar visi trys matmenys, mokestis nustatomas sumuojant mokesčius už atskirų didžiausiųjų leidžiamų matmenų viršijimą.
+
+II SKYRIUS
+MOKESČIO UŽ NAUDOJIMĄSI KELIAIS VAŽIUOJANT SUNKIASVORĖMIS TRANSPORTO PRIEMONĖMIS, KURIŲ AŠIES (AŠIŲ) APKROVA SU KROVINIU AR BE JO YRA DIDESNĖ UŽ DIDŽIAUSIĄJĄ LEIDŽIAMĄ NAUDOJANTIS KELIAIS TRANSPORTO PRIEMONIŲ AR JŲ JUNGINIŲ AŠIES (AŠIŲ) APKROVĄ, RIBINIAI TARIFAI
+
+3. Mokesčio už naudojimąsi keliais sunkiasvorėmis motorinėmis transporto priemonėmis, kurių ašies (ašių) apkrova su kroviniu ar be jo yra didesnė už didžiausiąją leidžiamą naudojantis keliais transporto priemonių ar jų junginių ašies (ašių) apkrovą (toliau – didžiausioji leidžiama ašies (ašių) apkrova), ribiniai tarifai:
+
+ Didžiausioji leidžiama ašies (ašių) apkrova viršyta, t
+ Ribiniai tarifai, eurais
+
+ vienkartiniai, 10 km
+ mėnesio
+
+ savivaldybės teritorijoje
+ šalies teritorijoje
+
+ 0,6–1,0
+ 0,69–0,97
+ 48–68
+ 121–170
+
+ 1,1–1,5
+ 1,39–1,52
+ 97–107
+ 243–267
+
+ 1,6–2,0
+ 1,94–2,22
+ 136–155
+ 340–389
+
+ 2,1–3,0
+ 3,47–3,85
+ 243–269
+ 608–675
+
+ 3,1–4,0
+ 5,56–6,25
+ 389–437
+ 973–1 094
+
+ 4,1–5,0
+ 7,64–9,03
+ –
+ –
+
+ 5,1–6,0
+ 9,73–11,12
+ –
+ –
+
+ 6,1–7,0
+ 11,81–13,20
+ –
+ –
+
+ 7,1–8,0 įskaitytinai
+ 13,90–15,98
+ –
+ –
+
+4. Mokestis nustatomas sumuojant mokesčius už kiekvienos ašies (ašių) didžiausiosios leidžiamos ašies (ašių) apkrovos viršijimą. Jeigu sunkiasvorės motorinės transporto priemonės ar jų junginio ašies (ašių) apkrova su kroviniu ar be jo viršija 8 t, tokioms sunkiasvorėms motorinėms transporto priemonėms ar jų junginiams taikomas vienkartinis tarifas, kuris apskaičiuojamas taip: prie didžiausiojo ribinio tarifo pridedamas papildomas 2 eurų mokestis už kiekvieną ašies (ašių) apkrovos viršijimą 1 t.
+
+5. Mokesčio už naudojimąsi keliais važiuojant sunkiasvoriais traktoriais ir savaeigėmis mašinomis ar jų junginiais, kurių ašies (ašių) apkrova su kroviniu ar be jo yra didesnė už didžiausiąją leidžiamą ašies (ašių) apkrovą, ribiniai tarifai:
+
+ Didžiausioji leidžiama ašies (ašių) apkrova viršyta, t
+ Ribiniai tarifai, eurais
+
+ vienkartiniai, 10 km
+ mėnesio
+
+ savivaldybės teritorijoje
+ šalies teritorijoje
+
+ 0,6–1,0
+ 0,23–0,32
+ 16–22
+ 40–56
+
+ 1,1–1,5
+ 0,46–0,51
+ 32–35
+ 81–89
+
+ 1,6–2,0
+ 0,64–0,74
+ 45–51
+ 113–129
+
+ 2,1–3,0
+ 1,15–1,28
+ 81–90
+ 202–225
+
+ 3,1–4,0
+ 1,85–2,08
+ 129–145
+ 324–364
+
+ 4,1–5,0
+ 2,54–3,01
+ –
+ –
+
+ 5,1–6,0
+ 3,24–3,70
+ –
+ –
+
+ 6,1–7,0
+ 3,93–4,40
+ –
+ –
+
+ 7,1–8,0 įskaitytinai
+ 4,63–5,32
+ –
+ –
+
+6. Mokestis nustatomas sumuojant mokesčius už kiekvienos ašies didžiausiosios leidžiamos ašies (ašių) apkrovos viršijimą.
+
+7. Kai viršijama didžiausioji leidžiama ašies (ašių) apkrova ir masė, nustatomas tas mokesčio dydis, kuris yra didesnis.
+
+III SKYRIUS
+MOKESČIO UŽ NAUDOJIMĄSI KELIAIS VAŽIUOJANT SUNKIASVORĖMIS TRANSPORTO PRIEMONĖMIS AR JŲ JUNGINIAIS, KURIŲ MASĖ SU KROVINIU AR BE JO YRA DIDESNĖ UŽ DIDŽIAUSIĄJĄ LEIDŽIAMĄ NAUDOJANTIS KELIAIS TRANSPORTO PRIEMONĖS AR JŲ JUNGINIŲ MASĘ, RIBINIAI TARIFAI
+
+8. Mokesčio už naudojimąsi keliais važiuojant sunkiasvorėmis motorinėmis transporto priemonėmis ar jų junginiais, kurių masė su kroviniu ar be jo yra didesnė už didžiausiąją leidžiamą naudojantis keliais transporto priemonės ar jų junginių masę ir yra didesnė kaip 40 t, o vežant vieną arba kelis kombinuotojo vežimo vienetus (puspriekabes, nuimamuosius kėbulus ir konteinerius, kurių bendras maksimalus ilgis ne didesnis kaip 45 pėdos) magistraliniais keliais ir kitais keliais 50 km spinduliu nuo Klaipėdos valstybinio jūrų uosto, oro uostų, geležinkelio ir vidaus vandenų stočių teritorijų, kuriose iškraunami ir (arba) pakraunami kombinuotojo vežimo vienetai, – 44 t (toliau – didžiausioji leidžiama masė), ribiniai tarifai:
+
+ Didžiausioji leidžiama masė viršyta, t
+ Vienkartiniai ribiniai tarifai už kiekvieną viršytą toną, eurais už 10 km
+ Mėnesio ribiniai tarifai*, eurais
+ Metų ribiniai tarifai*, eurais
+
+ 1,0–20,0
+ 1,01–1,30
+ 115–173
+ 920–1 384
+
+ 21,0–40,0
+ 1,30–1,44
+ –
+ –
+
+ > 40
+ 1,59–1,88
+ –
+ –
+
+Pastaba. *Taikoma 6 ar daugiau ašių transporto priemonėms, kurias sudaro motorinė transporto priemonė ir priekaba (puspriekabė), kurių ne mažiau kaip 5 ašių ratai yra suporinti, ašies (ašių) apkrova yra ne didesnė už didžiausiąją leidžiamą ašies (ašių) apkrovą ir masė yra didesnė už didžiausiąją leidžiamą masę, tačiau ne didesnė kaip 48 t.
+
+9. Mokesčio už naudojimąsi keliais važiuojant sunkiasvoriais traktoriais ir savaeigėmis mašinomis ar jų junginiais, kurių masė su kroviniu ar be jo yra didesnė už didžiausiąją leidžiamą masę, ribiniai tarifai:
+
+ Didžiausioji leidžiama masė viršyta, t
+ Vienkartiniai ribiniai tarifai už kiekvieną viršytą toną, eurais už 10 km
+
+ 1,0–20,0
+ 0,14–0,19
+
+ 21,0–40,0
+ 0,19–0,28
+
+ > 40
+ 0,28–0,41
+
+10. Kai viršijama didžiausioji leidžiama ašies (ašių) apkrova ir masė, nustatomas tas mokesčio dydis, kuris yra didesnis.
+
+____________________
+
+Papildyta priedu:
+[Nr. XV-376](../../pakeitimai/2025/XV-376.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12031
+
+Lietuvos Respublikos kelių įstatymo
+4 priedas
+
+ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
+
+1. 1996 m. liepos 25 d. Tarybos direktyva 96/53/EB, nustatanti tam tikrų Bendrijoje nacionaliniam ir tarptautiniam vežimui naudojamų kelių transporto priemonių didžiausius leistinus matmenis ir tarptautiniam vežimui naudojamų kelių transporto priemonių didžiausią leistiną masę, su paskutiniais pakeitimais, padarytais 2019 m. birželio 20 d. Europos Parlamento ir Tarybos reglamentu (ES) 2019/1242.
+
+2. 1999 m. birželio 17 d. Europos Parlamento ir Tarybos direktyva 1999/62/EB dėl sunkiasvorių krovininių transporto priemonių apmokestinimo už naudojimąsi tam tikra infrastruktūra su paskutiniais pakeitimais, padarytais 2022 m. vasario 24 d. Europos Parlamento ir Tarybos direktyva (ES) 2022/362.
+
+____________________
+
+Priedo pakeitimai:
+[Nr. XV-376](../../pakeitimai/2025/XV-376.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12031
 
 Pakeitimai:
 
@@ -792,3 +1289,13 @@ Lietuvos Respublikos kelių įstatymo Nr. I-891 3, 4, 9 ir 20 straipsnių pakeit
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-635](../../pakeitimai/2025/XV-112.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21468
 Lietuvos Respublikos kelių įstatymo Nr. I-891 17 straipsnio pakeitimo įstatymo Nr. XIII-3421 2 straipsnio pakeitimo įstatymas
+
+36.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-638](../../pakeitimai/2025/XV-112--2026-01-01.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21472
+Lietuvos Respublikos kelių įstatymo Nr. I-891 2, 4, 5, 7, 10, 13, 16, 18 ir 20 straipsnių, trečiojo skirsnio pavadinimo, priedo pakeitimo ir Įstatymo papildymo 17-1, 18-1, 20-1 straipsniais, 1, 2 ir 3 priedais įstatymo Nr. XV-376 13 straipsnio pakeitimo įstatymas
+
+37.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-637](../../pakeitimai/2025/XV-112--2026-01-01.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21471
+Lietuvos Respublikos kelių įstatymo Nr. I-891 3, 4, 9 ir 20 straipsnių pakeitimo įstatymo Nr. XV-112 pakeitimo įstatymas
