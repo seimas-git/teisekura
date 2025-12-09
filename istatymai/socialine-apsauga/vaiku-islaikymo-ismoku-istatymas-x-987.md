@@ -1,10 +1,5 @@
 Įstatymas paskelbtas: Žin. 2006, Nr. 144-5464, i. k. 1061010ISTA000X-987
 
-TAR pastaba. Vaikų išlaikymo išmokų įstatymo nauja redakcija, išskyrus 7 straipsnio 1, 3, 4 punktus ir 10 straipsnio 1 dalies 1 ir 3 punktus, įsigalioja 2022 m. spalio 1 d.
-Lietuvos Respublikos Seimas, Įstatymas
-[Nr. XIV-1147](../../pakeitimai/2022/XIV-1147.md), 2022-06-21, paskelbta TAR 2022-06-28, i. k. 2022-13886
-Lietuvos Respublikos vaikų išlaikymo išmokų įstatymo Nr. X-987 pakeitimo įstatymas
-
 Nauja redakcija nuo 2022-06-29:
 [Nr. XIV-1147](../../pakeitimai/2022/XIV-1147.md), 2022-06-21, paskelbta TAR 2022-06-28, i. k. 2022-13886
 
@@ -22,13 +17,17 @@ BENDROSIOS NUOSTATOS
 
 1. Šiuo įstatymu nustatomas valstybės įsipareigojimo garantuoti šio įstatymo nustatyto dydžio vaiko išlaikymą, kai yra šiame įstatyme nustatytos sąlygos, vykdymas ir valstybės mokamų išmokų, skirtų vaikams išlaikyti (toliau – išmokos), administravimo pagrindai.
 
-2. Šis įstatymas taikomas asmenims, nesukakusiems 18 metų, taip pat vyresniems negu 18 metų asmenims, kuriems nustatytas 0–25 procentų darbingumo lygis ir kuriems iki sukankant 18 metų buvo nustatytas neįgalumas (toliau – vaikas), ir vienam iš tėvų, su kuriuo teismo sprendimu arba tėvų susitarimu nustatyta vaiko gyvenamoji vieta, arba globėjui (rūpintojui), kuris kreipiasi dėl išmokų mokėjimo ir kuris atitinka šiame įstatyme nustatytas sąlygas, taip pat asmenims, kurie teismo sprendimu arba pagal teismo patvirtintą vaiko išlaikymo sutartį privalo mokėti vaiko išlaikymo lėšas, bet nevykdo teismo sprendimo arba nemoka visos teismo priteistos sumos.
+2. Šis įstatymas taikomas asmenims, nesukakusiems 18 metų, taip pat vyresniems negu 18 metų asmenims, kuriems nustatytas 0–25 procentų dalyvumo lygis (iki 2023 m. gruodžio 31 d. – 0–25 procentų darbingumo lygis ar didelių specialiųjų poreikių lygis arba iki 2005 m. birželio 30 d. – I invalidumo grupė) ir kuriems iki sukankant 18 metų buvo nustatytas neįgalumo lygis (toliau – vaikas), ir vienam iš tėvų, su kuriuo teismo sprendimu arba tėvų susitarimu nustatyta vaiko gyvenamoji vieta, arba globėjui (rūpintojui), kurie kreipiasi dėl išmokų ir kurie atitinka šiame įstatyme nustatytas sąlygas, taip pat asmenims, kurie teismo sprendimu arba pagal teismo patvirtintą vaiko išlaikymo sutartį privalo mokėti vaiko išlaikymo lėšas, bet nevykdo teismo sprendimo arba nemoka visos teismo priteistos sumos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-646](../../pakeitimai/2025/XV-646.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21477
 
 2 straipsnis. Pagrindinės šio įstatymo sąvokos
 
 1. Išmokų administratorius – Valstybinio socialinio draudimo fondo valdyba prie Socialinės apsaugos ir darbo ministerijos ir jos paskirta Valstybinio socialinio draudimo fondo administravimo įstaiga.
 
-2. Pareiškėjas – vienas iš tėvų, su kuriuo teismo sprendimu arba tėvų susitarimu nustatyta vaiko gyvenamoji vieta, arba vyresnis negu 18 metų asmuo, kuriam nustatytas 0–25 procentų darbingumo lygis ir kuriam iki sukankant 18 metų buvo nustatytas neįgalumas, arba globėjas (rūpintojas), kuris kreipiasi į išmokų administratorių dėl išmokų mokėjimo.
+2. Pareiškėjas – vienas iš tėvų, su kuriuo teismo sprendimu arba tėvų susitarimu nustatyta vaiko gyvenamoji vieta, arba vyresnis negu 18 metų asmuo, kuriam nustatytas 0–25 procentų dalyvumo lygis (iki 2023 m. gruodžio 31 d. – 0–25 procentų darbingumo lygis ar didelių specialiųjų poreikių lygis arba iki 2005 m. birželio 30 d. – I invalidumo grupė) ir kuriam iki sukankant 18 metų buvo nustatytas neįgalumo lygis, arba globėjas (rūpintojas), kurie kreipiasi į išmokų administratorių dėl išmokų.
+Straipsnio dalies pakeitimai:
+[Nr. XV-646](../../pakeitimai/2025/XV-646.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21477
 
 3. Skolininkas – asmuo, kuris teismo sprendimu arba pagal teismo patvirtintą vaiko išlaikymo sutartį privalo mokėti vaiko išlaikymo lėšas, bet nevykdo teismo sprendimo arba nemoka visos teismo priteistos sumos.
 
@@ -45,7 +44,10 @@ Išmokos mokamos iš Lietuvos Respublikos socialinės apsaugos ir darbo minister
 
 4 straipsnis. Išmokų administratoriaus veiklos sąnaudų kompensavimas
 
-Išmokų administratoriaus patiriamos išmokų skyrimo, mokėjimo ir išieškojimo sąnaudos kompensuojamos pagal Lietuvos Respublikos Valstybinio socialinio draudimo fondo biudžeto atitinkamų metų rodiklių patvirtinimo įstatyme nustatytą procentinį dydį šioms sąnaudoms kompensuoti iš Socialinės apsaugos ir darbo ministerijai skirtų valstybės biudžeto asignavimų.
+Išmokų administratoriaus patiriamos išmokų skyrimo, mokėjimo ir išieškojimo sąnaudos kompensuojamos pagal Lietuvos Respublikos valstybės socialinių fondų biudžetų atitinkamų metų rodiklių patvirtinimo įstatyme nustatytą procentinį dydį šioms sąnaudoms kompensuoti iš Socialinės apsaugos ir darbo ministerijai skirtų valstybės biudžeto asignavimų.
+
+Straipsnio pakeitimai:
+[Nr. XV-646](../../pakeitimai/2025/XV-646.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21477
 
 5 straipsnis. Išmokų administratoriaus teisės
 
@@ -228,3 +230,8 @@ Dėl Lietuvos Respublikos vaikų išlaikymo fondo įstatymo ir Lietuvos Respubli
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1147](../../pakeitimai/2022/XIV-1147.md), 2022-06-21, paskelbta TAR 2022-06-28, i. k. 2022-13886
 Lietuvos Respublikos vaikų išlaikymo išmokų įstatymo Nr. X-987 pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-646](../../pakeitimai/2025/XV-646.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21477
+Lietuvos Respublikos vaikų išlaikymo išmokų įstatymo Nr. X-987 1, 2, 4, 6 ir 8 straipsnių pakeitimo įstatymas
