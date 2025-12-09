@@ -1085,3 +1085,8 @@ Lietuvos Respublikos pakuočių ir pakuočių atliekų tvarkymo įstatymo Nr. IX
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-445](../../pakeitimai/2025/XV-445.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16797
 Lietuvos Respublikos pakuočių ir pakuočių atliekų tvarkymo įstatymo Nr. IX-517 2, 6, 7, 7-1, 7-2, 10, 11-2 straipsnių pakeitimo ir Įstatymo papildymo 10-1 straipsniu įstatymas
+
+14.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-648](../../pakeitimai/2025/XV-648.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21482
+Lietuvos Respublikos pakuočių ir pakuočių atliekų tvarkymo įstatymo Nr. IX-517 2, 6, 7, 7-1, 7-2, 10, 11-2 straipsnių pakeitimo ir Įstatymo papildymo 10-1 straipsniu įstatymo Nr. XV-445 10 straipsnio pakeitimo įstatymas
