@@ -647,7 +647,9 @@ Straipsnio dalies pakeitimai:
 
 8. Jeigu apdraustasis asmuo, gaunantis vaiko priežiūros išmoką, įgyja teisę gauti motinystės išmoką dėl kito vaiko gimimo, globos ar įvaikinimo, jam mokamos abi šios išmokos, tačiau bendra išmokų suma negali būti didesnė kaip 78 procentai išmokos gavėjo palankesnio kompensuojamojo uždarbio dydžio, pagal kurį yra apskaičiuota motinystės išmoka arba vaiko priežiūros išmoka. Jeigu apdraustasis asmuo, gaunantis vaiko priežiūros išmoką, įgyja teisę gauti vaiko priežiūros išmoką dėl kito vaiko gimimo, globos ar įvaikinimo, jam mokamos abi šios išmokos, tačiau bendra išmokų suma negali būti didesnė kaip 78 procentai išmokos gavėjo palankesnio kompensuojamojo uždarbio dydžio, pagal kurį yra apskaičiuota vaiko priežiūros išmoka. Vaiko priežiūros išmokos mokamos neatsižvelgiant į tai, kurio vaiko priežiūrai suteiktos vaiko priežiūros atostogos.
 
-9. Asmeniui, neturinčiam teisės gauti vaiko priežiūros išmokos iš Valstybinio socialinio draudimo fondo lėšų ir atitinkančiam Išmokų vaikams įstatyme nustatytas sąlygas, mokama išmoka besimokančio ar studijuojančio asmens vaiko priežiūrai pagal Išmokų vaikams įstatymą.
+9. Asmeniui, neturinčiam teisės gauti vaiko priežiūros išmokos iš Valstybinio socialinio draudimo fondo lėšų ir atitinkančiam Išmokų vaikams įstatyme nustatytas sąlygas, mokama išmoka vaiko priežiūrai pagal Išmokų vaikams įstatymą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-643](../../pakeitimai/2025/XV-643.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21473
 
 10. Vaiko priežiūros išmoką gaunančiam vienam iš tėvų (įtėvių) ar globėjui, ar vienam iš senelių, ar buvusiam vienam iš vaiko tėvų nuolatinių globėjų (rūpintojų), tapusiam neapdraustu asmeniu (pasibaigus darbo sutarčiai, jį atleidus iš tarnybos, jam nutraukus individualią ar kitą veiklą, sporto, atlikėjo veiklą arba pasibaigus draudimui pagal autorinę sutartį, taip pat Valstybinio socialinio draudimo įstatymo 5 straipsnio 2 dalies antrajame sakinyje nurodytiems asmenims sustabdžius veiklą ir apie tai informavus mokesčių administratorių centrinio mokesčių administratoriaus nustatyta tvarka ar įgijus likviduojamo ar bankrutuojančio asmens statusą), vaiko priežiūros išmoka mokama šio įstatymo 23 ir 24 straipsniuose nustatyta tvarka. Ši nuostata taip pat taikoma skiriant vaiko priežiūros išmoką, jeigu teisė ją gauti atsirado prieš tai gimusio, globojamo ar įvaikinto vaiko auginimo iki 3 metų laikotarpiu.
 Straipsnio dalies pakeitimai:
@@ -1272,4 +1274,9 @@ Lietuvos Respublikos ligos ir motinystės socialinio draudimo įstatymo Nr. IX-1
 40.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2629](../../pakeitimai/2024/XIV-2629.md), 2024-05-14, paskelbta TAR 2024-05-21, i. k. 2024-09145
+Lietuvos Respublikos ligos ir motinystės socialinio draudimo įstatymo Nr. IX-110 22 straipsnio pakeitimo įstatymas
+
+41.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-643](../../pakeitimai/2025/XV-643.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21473
 Lietuvos Respublikos ligos ir motinystės socialinio draudimo įstatymo Nr. IX-110 22 straipsnio pakeitimo įstatymas
