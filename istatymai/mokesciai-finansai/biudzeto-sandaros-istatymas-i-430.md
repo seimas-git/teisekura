@@ -519,7 +519,9 @@ Straipsnio dalies pakeitimai:
 
 2) savivaldybės biudžeto lėšas pervesdami į savivaldybės iždo sąskaitą.
 
-5. Šio straipsnio 4 dalis netaikoma šio įstatymo 28 straipsnio 1 dalyje nurodytiems nepanaudotiems valstybės biudžeto asignavimams, skirtiems programoms finansuoti, politinėms partijoms paskirstytiems valstybės biudžeto asignavimams, Lietuvos Respublikos nacionalinių plėtros įstaigų įstatyme apibrėžtoms skatinamosioms finansinėms priemonėms, kai fondų fondas nesteigiamas, įgyvendinti ir (arba) fondų fondams valdyti pagal finansavimo sutartis, kurių šalys yra asignavimų valdytojai, skatinamųjų finansinių priemonių ir (arba) fondų fondų valdytojai ir (arba) Finansų ministerija.
+5. Šio straipsnio 4 dalis netaikoma šio įstatymo 28 straipsnio 1 dalyje nurodytiems nepanaudotiems valstybės biudžeto asignavimams, skirtiems programoms finansuoti, politinėms partijoms paskirstytiems valstybės biudžeto asignavimams, Lietuvos Respublikos nacionalinio plėtros banko įstatyme apibrėžtoms skatinamosioms finansinėms priemonėms, kai fondų fondas nesteigiamas, įgyvendinti ir (arba) fondų fondams valdyti pagal finansavimo sutartis, kurių šalys yra asignavimų valdytojai, skatinamųjų finansinių priemonių ir (arba) fondų fondų valdytojai ir (arba) Finansų ministerija. Lėšos, grąžintos iš investicijų įgyvendinant skatinamąsias finansines priemones, įskaitant nepanaudotas garantijoms skirtas lėšas, pelną ir kitas pajamas iš šių investicijų, Vyriausybės sprendimu Vyriausybės nustatyta tvarka gali būti panaudotos nacionalinio plėtros banko įstatiniam kapitalui didinti.
+Straipsnio dalies pakeitimai:
+[Nr. XV-629](../../pakeitimai/2025/XV-629.md), 2025-12-09, paskelbta TAR 2025-12-11, i. k. 2025-21238
 
 6. Metų pabaigoje likusios nepanaudotos valstybės biudžeto dotacijos, nustatytos savivaldybių biudžetams tam tikrų metų biudžeto patvirtinimo įstatyme, išskyrus nepanaudotą Europos Sąjungos ir kitos tarptautinės finansinės paramos ir bendrojo finansavimo lėšų dalį, lėšos, kurios per metus buvo paskirtos savivaldybių biudžetams pagal atskirus įstatymus ar Vyriausybės nutarimus arba panaudotos ne pagal savo paskirtį, iki sausio 10 dienos grąžinamos į valstybės biudžetą – pervedamos iš savivaldybių biudžetų sąskaitų į valstybės iždo pagrindinę sąskaitą, jeigu tam tikrų metų biudžeto patvirtinimo įstatyme nenustatyta kitaip.
 
@@ -1031,3 +1033,8 @@ Lietuvos Respublikos biudžeto sandaros įstatymo Nr. I-430 1, 4, 5 ir 11 straip
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-757](../../pakeitimai/2025/XV-757.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23072
 Lietuvos Respublikos biudžeto sandaros įstatymo Nr. I-430 2, 6, 15, 18, 19, 20, 21, 27 straipsnių, VII skyriaus, priedo pakeitimo ir VIII skyriaus pripažinimo netekusiu galios įstatymas
+
+36.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-629](../../pakeitimai/2025/XV-629.md), 2025-12-09, paskelbta TAR 2025-12-11, i. k. 2025-21238
+Lietuvos Respublikos biudžeto sandaros įstatymo Nr. I-430 27 straipsnio pakeitimo įstatymas
