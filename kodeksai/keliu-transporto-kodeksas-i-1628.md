@@ -87,18 +87,14 @@ Straipsnio dalies pakeitimai:
 
 4 straipsnis. Kelių transporto valstybinis valdymas
 
-1. Kelių transporto valstybinį valdymą vykdo Susisiekimo ministerija ir savivaldybių institucijos.
-Straipsnio dalies pakeitimai:
-[Nr. IX-790](../pakeitimai/2002/IX-790.md), 2002-03-19, Žin., 2002, Nr. 37-1342 (2002-04-09), i. k. 1021010ISTA00IX-790
+1. Kelių transporto valstybinį valdymą vykdo Lietuvos Respublikos Vyriausybė, Lietuvos Respublikos susisiekimo ministerija ir savivaldybių institucijos.
 
-2. Susisiekimo ministerija pagal savo kompetenciją leidžia savivaldybėms, fiziniams ir juridiniams asmenims privalomus teisės aktus, reguliuojančius kelių transporto veiklą ir keleivių bei krovinių vežimą. Susisiekimo ministerija arba jos įgaliota institucija valdo ir organizuoja keleivių vežimą tolimojo ir tarptautinio susisiekimo maršrutais.
-Straipsnio dalies pakeitimai:
-[Nr. IX-790](../pakeitimai/2002/IX-790.md), 2002-03-19, Žin., 2002, Nr. 37-1342 (2002-04-09), i. k. 1021010ISTA00IX-790
+2. Vyriausybė ir Susisiekimo ministerija pagal savo kompetenciją leidžia savivaldybėms, fiziniams ir juridiniams asmenims privalomus teisės aktus, reguliuojančius kelių transporto veiklą ir keleivių bei krovinių vežimą. Susisiekimo ministerija ir Lietuvos transporto saugos administracija (toliau – Transporto saugos administracija) pagal savo kompetenciją valdo ir organizuoja keleivių vežimą tolimojo ir tarptautinio susisiekimo maršrutais.
 
-3. Savivaldybių institucijos arba jų įgaliotos įstaigos valdo ir organizuoja keleivių vežimą vietinio susisiekimo maršrutais. Savivaldybių institucijos pagal savo kompetenciją leidžia vežėjams privalomus teisės aktus.
-Straipsnio dalies pakeitimai:
-[Nr. IX-790](../pakeitimai/2002/IX-790.md), 2002-03-19, Žin., 2002, Nr. 37-1342 (2002-04-09), i. k. 1021010ISTA00IX-790
-[Nr. XIII-2444](../pakeitimai/2019/XIII-2444.md), 2019-09-26, paskelbta TAR 2019-10-14, i. k. 2019-16283
+3. Savivaldybių institucijos kartu su savivaldybių administracijomis arba savivaldybių atstovaujamųjų institucijų įgaliotais viešaisiais juridiniais asmenimis valdo ir organizuoja keleivių vežimą vietinio susisiekimo maršrutais. Savivaldybių institucijos pagal savo kompetenciją leidžia vežėjams privalomus teisės aktus.
+
+Straipsnio pakeitimai:
+[Nr. XV-658](../pakeitimai/2025/XV-658.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22529
 
 5 straipsnis. Kelių transporto teisės aktai
 
@@ -113,24 +109,39 @@ Vežimų organizavimas
 
 7 straipsnis. Vežimų organizavimas
 
-1. Vežimų organizavimas – techninių ir organizacinių vežimo sąlygų ir keleivio, krovinio ar (ir) bagažo siuntėjo, gavėjo ir vežėjo teisinių santykių nustatymas.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-1167](../pakeitimai/2022/XIV-1167.md), 2022-06-23, paskelbta TAR 2022-07-11, i. k. 2022-15210
+1. Keleivių vežimo viešosios paslaugos – keleivių vežimas reguliariaisiais reisais vietinio ir tolimojo susisiekimo maršrutais pagal viešųjų paslaugų sutartis, nurodytas 2007 m. spalio 23 d. Europos Parlamento ir Tarybos reglamento (EB) Nr. 1370/2007 2 straipsnyje.
 
-2. Vežėjas – įmonė, kuri suprantama taip, kaip ji apibrėžta Reglamento (EB) Nr. 1071/2009 2 straipsnio 4 dalyje.
+2. Vežimų organizavimas apima šią veiklą:
 
-3. Keleivių vežimo organizatorius – fizinis ar juridinis asmuo, kita organizacija, jų padalinys, sudarantis technines sąlygas vežėjui ir keleiviui elektroninių ryšių priemonėmis susitarti dėl keleivių vežimo už atlygį lengvaisiais automobiliais pagal užsakymą paslaugos.
+1) kai nėra teikiamos keleivių vežimo viešosios paslaugos – keleivių vežimo techninių ir organizacinių sąlygų arba keleivio, krovinio ir (ar) bagažo siuntėjo, gavėjo ir vežėjo teisinių santykių nustatymą;
 
-4. Taksi dispečerinė – taksi užsakymų valdymo centras, kuriame ryšio priemonėmis ar telekomunikacijų galiniais įrenginiais priimami keleivių užsakymai keleivių vežimo už atlygį lengvaisiais automobiliais taksi veiklos vykdytojams, kurie yra sudarę sutartis su šiuo centru.
+2) kai yra teikiamos keleivių vežimo viešosios paslaugos – šių viešųjų paslaugų teikimo administravimą.
 
-5. Keleivių vežimo organizatorius negali vykdyti taksi dispečerinės veiklos, taip pat savo reklamoje vartoti žodžio „taksi“ ar kitokio jo junginio. Taksi dispečerinė negali vykdyti keleivių vežimo organizatoriaus veiklos.
+3. Vežėjas – įmonė, kuri suprantama taip, kaip apibrėžiama 2009 m. spalio 21 d. Europos Parlamento ir Tarybos reglamento (EB) Nr. 1071/2009 2 straipsnio 4 dalyje.
 
-6. Profesinė vežimo kelių transportu veikla suprantama taip, kaip ji apibrėžta Reglamento (EB) Nr. 1071/2009 2 straipsnio 3 dalyje. Profesinei vežimo kelių transportu veiklai, išskyrus keleivių vežimą už atlygį lengvaisiais automobiliais, vadovauja transporto vadybininkas arba, kai transporto vadybininkas laikinai nėra paskirtas Lietuvos Respublikos Vyriausybės tvirtinamų kelių transporto veiklos licencijavimo taisyklių nurodytais atvejais, – vežėjo vadovas ar vežėjo paskirtas kitas atsakingas atstovas (toliau – vežėjo vadovas). Transporto vadybininkas laikomas paskirtu, kai apie jo paskyrimą vadovauti profesinei vežimo kelių transportu veiklai yra informuota Lietuvos transporto saugos administracija (toliau – Transporto saugos administracija) šio kodekso nustatyta tvarka ir terminais.
-Papildyta straipsnio dalimi:
-[Nr. XIV-1167](../pakeitimai/2022/XIV-1167.md), 2022-06-23, paskelbta TAR 2022-07-11, i. k. 2022-15210
+4. Keleivių vežimo reguliariaisiais reisais organizatorius:
+
+1) Transporto saugos administracija, administruojanti keleivių vežimo reguliariaisiais reisais tolimojo susisiekimo maršrutais viešųjų paslaugų teikimą;
+
+2) savivaldybės administracija, administruojanti keleivių vežimo reguliariaisiais reisais vietinio susisiekimo maršrutais viešųjų paslaugų teikimą, arba savivaldybės atstovaujamosios institucijos ar kelių savivaldybių atstovaujamųjų institucijų sprendimais įgaliotas administruoti keleivių vežimo reguliariaisiais reisais vietinio susisiekimo maršrutais viešųjų paslaugų teikimą viešasis juridinis asmuo (toliau – savivaldybės organizatorius).
+
+5. Keleivių vežimo reguliariaisiais reisais organizatoriai atlieka teisės aktų ir administracinių sprendimų, reguliuojančių keleivių ir bagažo vežimą, įgyvendinimo priežiūrą, planuoja keleivių vežimo viešųjų paslaugų poreikį, nustato, keičia ir panaikina maršrutus, atrenka keleivių vežimo viešąsias paslaugas teikiančius vežėjus, sudaro viešųjų paslaugų sutartis ir prižiūri jų laikymąsi, atsižvelgdami į Vyriausybės įgaliotos institucijos nustatytus kriterijus ir (vietinio susisiekimo maršrutų atveju) savivaldybės atstovaujamosios institucijos nustatytus kriterijus, vertina keleivių vežimo viešųjų paslaugų kokybę, sudaro maršrutų, kuriuose teikiamos keleivių vežimo viešosios paslaugos, tvarkaraščius ir skelbia juos Viešojo transporto kelionių duomenų informacinėje sistemoje „Vintra“ (toliau – IS „Vintra“), atlieka kitas techninio pobūdžio funkcijas, būtinas šioje dalyje nurodytų funkcijų įgyvendinimui užtikrinti, organizuoja keleivių vežimo viešosioms paslaugoms teikti naudojamų sistemų, skirtų keleivio bilietams įsigyti, diegimą ir priežiūrą.
+
+6. Keleivių vežimo reguliariaisiais reisais organizatoriai keleivių vežimo viešąsias paslaugas administruoja šio kodekso 171 straipsnyje nustatytais atvejais ir tvarka.
+
+7. Jeigu, įvertinus keleivių vežimo viešųjų paslaugų poreikį, atskiruose maršrutuose ar jų dalyse keleivius reikia vežti kitomis keleiviams vežti skirtomis transporto priemonėms, išskyrus autobusus ir troleibusus, ir šių maršrutų (jų dalių) bendras atstumas yra ne didesnis kaip 20 procentų visų atitinkamo keleivių vežimo reguliariaisiais reisais organizatoriaus nustatytų maršrutų, tokių maršrutų nustatymui ir keleivių vežimo viešųjų paslaugų tokiuose maršrutuose administravimui mutatis mutandis taikomos šio kodekso ir jo įgyvendinamųjų teisės aktų nuostatos.
+
+8. Keleivių vežimo lengvaisiais automobiliais organizatorius – fizinis asmuo arba juridinis asmuo, kita organizacija ar jų padalinys, sudarantys technines sąlygas vežėjui ir keleiviui elektroninių ryšių priemonėmis susitarti dėl keleivių vežimo už atlygį lengvaisiais automobiliais pagal užsakymą paslaugos.
+
+9. Taksi dispečerinė – taksi užsakymų valdymo centras, kuriame ryšio priemonėmis ar telekomunikacijų galiniais įrenginiais priimami keleivių užsakymai keleivių vežimo už atlygį lengvaisiais automobiliais taksi veiklos vykdytojams, kurie yra sudarę sutartis su šiuo centru.
+
+10. Keleivių vežimo lengvaisiais automobiliais organizatorius negali vykdyti taksi dispečerinės veiklos, taip pat savo reklamoje vartoti žodžio „taksi“ ar kitokio jo junginio. Taksi dispečerinė negali vykdyti keleivių vežimo lengvaisiais automobiliais organizatoriaus veiklos.
+
+11. Profesinė vežimo kelių transportu veikla suprantama taip, kaip apibrėžiama Reglamento (EB) Nr. 1071/2009 2 straipsnio 3 dalyje. Profesinei vežimo kelių transportu veiklai, išskyrus keleivių vežimą už atlygį lengvaisiais automobiliais, vadovauja transporto vadybininkas arba, kai transporto vadybininkas laikinai nėra paskirtas Vyriausybės tvirtinamų kelių transporto veiklos licencijavimo taisyklėse nurodytais atvejais, – vežėjo vadovas ar vežėjo paskirtas kitas atsakingas atstovas (toliau – vežėjo vadovas). Transporto vadybininkas laikomas paskirtu, kai apie jo paskyrimą vadovauti profesinei vežimo kelių transportu veiklai yra informuota Transporto saugos administracija šio kodekso nustatyta tvarka ir terminais.
 
 Straipsnio pakeitimai:
 [Nr. XIII-2444](../pakeitimai/2019/XIII-2444.md), 2019-09-26, paskelbta TAR 2019-10-14, i. k. 2019-16283
+[Nr. XV-658](../pakeitimai/2025/XV-658.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22529
 
 8 straipsnis. Profesinės vežimo kelių transportu veiklos licencijavimas
 
@@ -288,7 +299,9 @@ Straipsnio pakeitimai:
 
 7) būti nepriekaištingos reputacijos, kai leidimo prašo ar jį yra gavęs fizinis asmuo.
 
-3. Leidimus išduoda, leidimų galiojimą sustabdo, leidimų galiojimo sustabdymą ar leidimų galiojimą panaikina Transporto saugos administracija šio kodekso ir susisiekimo ministro nustatyta tvarka. Savivaldybių institucijų arba jų įgaliotų įstaigų priežiūros tarnybos dėl šio straipsnio 10 dalies 3 punkto ir šio straipsnio 12 dalies 4 ir 5 punktų pažeidimų per 5 darbo dienas nuo pažeidimo nustatymo dienos privalo pateikti informaciją Transporto saugos administracijai.
+3. Leidimus išduoda, leidimų galiojimą sustabdo, leidimų galiojimo sustabdymą ar leidimų galiojimą panaikina Transporto saugos administracija šio kodekso ir susisiekimo ministro nustatyta tvarka. Savivaldybių atstovaujamųjų institucijų įgalioti vykdyti valstybinę kelių transporto priežiūrą viešieji juridiniai asmenys (toliau – savivaldybių tarnybos) dėl šio straipsnio 10 dalies 3 punkte ir šio straipsnio 12 dalies 4 ir 5 punktuose nurodytų pažeidimų per 5 darbo dienas nuo pažeidimo nustatymo dienos privalo pateikti informaciją Transporto saugos administracijai.
+Straipsnio dalies pakeitimai:
+[Nr. XV-658](../pakeitimai/2025/XV-658.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22529
 
 4. Leidimai galioja neterminuotai.
 
@@ -662,9 +675,10 @@ Papildyta straipsniu:
 
 11 straipsnis. Stotys ir stotelės
 
-1. Miestuose ir didesnėse gyvenvietėse steigiamos autobusų stotys, kurių pagrindinė paskirtis – aptarnauti keleivius, vykstančius reguliariaisiais reisais vietinio (priemiestinio), tolimojo ir tarptautinio susisiekimo maršrutais, organizuoti autobusų ekipažų priešreisinį patikrinimą ir tarpreisinį poilsį, kontroliuoti autobusų išvykimo ir atvykimo laiką, parduoti keleiviams bilietus, teikti jiems informaciją ir bagažo saugojimo paslaugas. Ši pagrindinė autobusų stočių paskirtis negali būti keičiama. Autobusų stotis gali būti juridinis asmuo, kita organizacija ar jos padalinys.
+1. Miestuose ir prireikus kitose gyvenamosiose vietovėse steigiamos autobusų stotys, kurių pagrindinė paskirtis – aptarnauti keleivius, vykstančius reguliariaisiais reisais priemiestinio, tarpsavivaldybinio, tolimojo ir tarptautinio susisiekimo maršrutais, organizuoti autobusų ekipažų priešreisinį patikrinimą ir tarpreisinį poilsį, vykdyti autobusų išvykimo ir atvykimo laikų stebėseną, parduoti keleiviams bilietus, teikti jiems informaciją ir bagažo saugojimo paslaugas. Ši pagrindinė autobusų stočių paskirtis negali būti keičiama. Autobusų stotis gali būti juridinis asmuo, kita organizacija ar jos padalinys.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2444](../pakeitimai/2019/XIII-2444.md), 2019-09-26, paskelbta TAR 2019-10-14, i. k. 2019-16283
+[Nr. XV-658](../pakeitimai/2025/XV-658.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22529
 
 2. Autobusų stotis gali steigti savivaldybė, fiziniai ir juridiniai asmenys, kitos organizacijos ir jų padaliniai. Autobusų stočių priežiūrą atlieka Transporto saugos administracija. Stočių valdytojai turi sudaryti visiems vežėjams vienodas sąlygas ir rinkodarą naudotis stočių infrastruktūra.
 Straipsnio dalies pakeitimai:
@@ -683,11 +697,12 @@ Papildyta straipsnio dalimi:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1167](../pakeitimai/2022/XIV-1167.md), 2022-06-23, paskelbta TAR 2022-07-11, i. k. 2022-15210
 
-5. Autobusų stotys, taip pat oro uostai, kuriuose prasideda arba baigiasi tolimojo susisiekimo maršrutai, privalo sudaryti vienodas nediskriminacines sąlygas visų nuosavybės formų vežėjams naudotis autobusų stočių, taip pat oro uostų, kuriuose prasideda arba baigiasi tolimojo susisiekimo maršrutai, teikiamomis paslaugomis ir teikti Transporto saugos administracijai ir savivaldybės vykdomajai institucijai arba jos įgaliotam viešojo administravimo subjektui (jeigu dėl duomenų teikimo yra sutarta) pranešimus apie tolimojo susisiekimo maršrute vežėjų nutrauktus reisus bei nukrypimus nuo reisų tvarkaraščio. Šie duomenys teikiami per Transporto saugos administracijos informacinę sistemą nedelsiant, o savivaldybės vykdomajai institucijai arba jos įgaliotam viešojo administravimo subjektui (jeigu dėl šių duomenų teikimo yra sutarta) – jų nurodytu būdu per jų nustatytą terminą.
+5. Autobusų stočių valdytojai, taip pat oro uostų, kuriuose prasideda arba baigiasi priemiestinio, tarpsavivaldybinio, tolimojo ar tarptautinio susisiekimo maršrutai, valdytojai privalo sudaryti vienodas nediskriminacines sąlygas visų nuosavybės formų vežėjams, vežantiems keleivius šiais maršrutais, ir keleivių vežimo reguliariaisiais reisais organizatoriams naudotis autobusų stočių infrastruktūra ir teikiamomis paslaugomis, taip pat atitinkama oro uostų teritorijose esančia infrastruktūra ir teikiamomis paslaugomis. Autobusų stočių valdytojai privalo viešai skelbti informaciją apie galimybes naudotis savo infrastruktūra ir paslaugomis ir nedelsdamos informuoti maršrutus nustačiusius keleivių vežimo reguliariaisiais reisais organizatorius apie vežėjų nutrauktus reisus bei nukrypimus nuo reisų tvarkaraščio. Ši informacija teikiama per Transporto saugos administracijos informacinę sistemą ir skelbiama viešai susisiekimo ministro tvirtinamuose autobusų stočių veiklos nuostatuose nustatyta tvarka.
 Papildyta straipsnio dalimi:
 [Nr. XIII-2444](../pakeitimai/2019/XIII-2444.md), 2019-09-26, paskelbta TAR 2019-10-14, i. k. 2019-16283
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1827](../pakeitimai/2023/XIV-1827.md), 2023-03-23, paskelbta TAR 2023-03-30, i. k. 2023-05727
+[Nr. XV-658](../pakeitimai/2025/XV-658.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22529
 
 6. Autobusų stotys steigiamos pagal savivaldybės atstovaujamosios institucijos nustatytus kriterijus ir tvarką bei patvirtintų teritorijų planavimo dokumentų nustatytose vietose.
 Straipsnio dalies pakeitimai:
@@ -742,7 +757,9 @@ Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIII-2444](../pakeitimai/2019/XIII-2444.md), 2019-09-26, paskelbta TAR 2019-10-14, i. k. 2019-16283
 [Nr. XIV-1827](../pakeitimai/2023/XIV-1827.md), 2023-03-23, paskelbta TAR 2023-03-30, i. k. 2023-05727
 
-12. Keleiviams aptarnauti skirtų stotelių miestuose, gyvenvietėse ir keliuose įrengimą ir priežiūrą reguliuoja Susisiekimo ministerijos patvirtintos Keleivių ir bagažo vežimo taisyklės.
+12. Keleiviams aptarnauti skirtų stotelių įrengimą ir priežiūrą reguliuoja susisiekimo ministro tvirtinamos keleivių ir bagažo vežimo taisyklės, o informacijos keleiviams teikimą stotelėse organizuoja jų valdytojas susisiekimo ministro tvirtinamuose autobusų stočių veiklos nuostatuose ir susisiekimo ministro tvirtinamose keleivių ir bagažo vežimo taisyklėse nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-658](../pakeitimai/2025/XV-658.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22529
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIII-2444](../pakeitimai/2019/XIII-2444.md), 2019-09-26, paskelbta TAR 2019-10-14, i. k. 2019-16283
 [Nr. XIV-1827](../pakeitimai/2023/XIV-1827.md), 2023-03-23, paskelbta TAR 2023-03-30, i. k. 2023-05727
@@ -784,7 +801,9 @@ Pakeistas skirsnio pavadinimas:
 
 1) Transporto saugos administracija;
 
-2) savivaldybių institucijų arba jų įgaliotų įstaigų priežiūros tarnybos (toliau – savivaldybių tarnybos);
+2) savivaldybių tarnybos;
+Straipsnio punkto pakeitimai:
+[Nr. XV-658](../pakeitimai/2025/XV-658.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22529
 
 3) kitos valstybės institucijos: policija, Valstybinė mokesčių inspekcija prie Lietuvos Respublikos finansų ministerijos ir Lietuvos Respublikos muitinė.
 
@@ -855,17 +874,22 @@ Straipsnio pakeitimai:
 Pakeistas straipsnio pavadinimas:
 [Nr. XIII-2444](../pakeitimai/2019/XIII-2444.md), 2019-09-26, paskelbta TAR 2019-10-14, i. k. 2019-16283
 
-1. Keleivių vežimo reguliariais reisais tolimojo susisiekimo maršrutais tarifus nustato vežėjas.
+1. Keleivių vežimo reguliariaisiais reisais tolimojo susisiekimo maršrutais tarifus nustato vežėjas. Keleivių vežimo reguliariaisiais reisais tolimojo susisiekimo maršrutais, kuriuose teikiamos keleivių vežimo viešosios paslaugos, tarifus nustato Vyriausybės įgaliota institucija jos nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-658](../pakeitimai/2025/XV-658.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22529
 
-2. Keleivių vežimo reguliariais reisais vietinio susisiekimo maršrutais konkrečius tarifų dydžius nustato savivaldybės atstovaujamoji institucija. Šie tarifų dydžiai peržiūrimi ne rečiau kaip kartą per metus, atsižvelgiant į vežimo sąnaudų, gautų pajamų pokyčius ir viešųjų paslaugų sutartyse tarp savivaldybių ir vežėjų numatytus įsipareigojimus. Atskiriems maršrutams gali būti nustatomi skirtingi tarifų dydžiai.
+2. Keleivių vežimo reguliariaisiais reisais vietinio susisiekimo maršrutais konkrečius tarifų dydžius nustato savivaldybės atstovaujamoji institucija. Šie tarifų dydžiai peržiūrimi ne rečiau kaip kartą per metus, atsižvelgiant į vežimo sąnaudų, gautų pajamų pokyčius ir viešųjų paslaugų sutartyse numatytus įsipareigojimus. Atskiriems maršrutams gali būti nustatomi skirtingi tarifų dydžiai.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1827](../pakeitimai/2023/XIV-1827.md), 2023-03-23, paskelbta TAR 2023-03-30, i. k. 2023-05727
+[Nr. XV-658](../pakeitimai/2025/XV-658.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22529
 
 3. Keleivių vežimo lengvaisiais automobiliais taksi tarifus nustato vežėjas, apie nustatytus tarifus informuoja savivaldybių institucijas arba jų įgaliotas įstaigas ir juos skelbia Susisiekimo ministerijos tvirtinamose Keleivių vežimo lengvaisiais automobiliais taksi taisyklėse nustatyta tvarka.
 
 4. Keleivių vežimo reguliariais reisais tarptautinio susisiekimo maršrutais tarifus nustato ir juos skelbia vežėjas Susisiekimo ministerijos tvirtinamose Keleivių tarptautinio vežimo kelių transportu taisyklėse nustatyta tvarka.
 
-5. Autobusų stotyse paslaugų teikimo vežėjams tarifus nustato paslaugų teikėjai. Autobusų stotys visiems vežėjams, vežantiems keleivius tos pačios susisiekimo rūšies (vietinio (priemiestinio), tolimojo arba tarptautinio susisiekimo) maršrutais, taiko vienodus paslaugų tarifus.
+5. Naudojimosi autobusų stočių infrastruktūra ir paslaugų teikimo autobusų stotyse tarifus vežėjams nustato autobusų stočių valdytojai. Visiems vežėjams, vežantiems keleivius tos pačios susisiekimo rūšies (priemiestinio, tarpsavivaldybinio, tolimojo arba tarptautinio susisiekimo) maršrutais, taikomi vienodi tarifai. Autobusų stoties valdytojas, prieš nustatydamas tarifus, privalo juos suderinti su Vyriausybės įgaliota institucija jos nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-658](../pakeitimai/2025/XV-658.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22529
 
 6. Kiti keleivių ir krovinių vežimo tarifai nustatomi šalių susitarimu. Su keleivių ir krovinių vežimu susijusių papildomų paslaugų tarifus nustato šių paslaugų teikėjai.
 
@@ -887,55 +911,50 @@ Straipsnio pakeitimai:
 [Nr. IX-790](../pakeitimai/2002/IX-790.md), 2002-03-19, Žin., 2002, Nr. 37-1342 (2002-04-09), i. k. 1021010ISTA00IX-790
 [Nr. XIV-1167](../pakeitimai/2022/XIV-1167.md), 2022-06-23, paskelbta TAR 2022-07-11, i. k. 2022-15210
 
-171 straipsnis. Viešųjų paslaugų teikimo organizavimas
+171 straipsnis. Keleivių vežimo viešųjų paslaugų teikimo organizavimas
 
-1. Transporto saugos administracija, vadovaudamasi Reglamentu (EB) Nr. 1370/2007, užtikrina bendrus interesus tenkinančių keleivinio kelių transporto viešųjų paslaugų tolimojo susisiekimo maršrutais teikimą, kurio, atsižvelgdami į savo komercinius interesus, vežėjai neprisiimtų arba neprisiimtų tokiu mastu ar tokiomis pačiomis sąlygomis negaudami atlygio. Savivaldybių institucijos, vadovaudamosi Reglamentu (EB) Nr. 1370/2007, užtikrina bendrus interesus tenkinančių keleivinio kelių transporto viešųjų paslaugų vietinio susisiekimo maršrutais teikimą, kurio, atsižvelgdami į savo komercinius interesus, vežėjai neprisiimtų arba neprisiimtų tokiu mastu ar tokiomis pačiomis sąlygomis negaudami atlygio.
+1. Viešųjų paslaugų sutarčių turinį, trukmę, jų sudarymo sąlygas ir vežėjų sąnaudų, patirtų vykdant keleivių vežimo viešųjų paslaugų įsipareigojimus, kompensacijai apskaičiuoti taikomas taisykles nustato Reglamentas (EB) Nr. 1370/2007.
 
-2. Užtikrindami viešųjų paslaugų prieinamumą savivaldybių teritorijose, viešųjų paslaugų teikimo vietinio susisiekimo maršrutais poreikį numato savivaldybės vykdomoji institucija arba jos įgaliotas viešojo administravimo subjektas, vadovaudamiesi savivaldybės atstovaujamosios institucijos nustatyta tvarka. Savivaldybės vykdomoji institucija arba jos įgaliotas viešojo administravimo subjektas vežėjus teikti viešąsias paslaugas vietinio susisiekimo maršrutais pagal viešųjų paslaugų įsipareigojimus parenka:
+2. Atsižvelgdama į Reglamentą (EB) Nr. 1370/2007, Vyriausybės įgaliota institucija nustato keleivių vežimo viešųjų paslaugų teikimo reikalavimus, šių paslaugų kokybės vertinimo kriterijus, keleivių vežimo tolimojo susisiekimo maršrutais poreikio planavimo tvarką, tolimojo susisiekimo maršrutų, kuriuose turi būti teikiamos keleivių vežimo viešosios paslaugos, atrankos kriterijus, sąnaudų, patirtų vykdant keleivių vežimo viešųjų paslaugų įsipareigojimus, kompensacijos apskaičiavimo tvarką ir viešųjų paslaugų sutarčių sudarymo, keitimo ir nutraukimo tvarką (toliau kartu – keleivių vežimo viešųjų paslaugų teikimo administravimo tvarka). Vyriausybė nustato keleivių vežimo tarpsavivaldybinio susisiekimo maršrutais skatinimo finansines priemones, šių priemonių taikymo atvejus ir tvarką.
 
-1) konkurso būdu, vadovaudamiesi Reglamento (EB) Nr. 1370/2007 5 straipsnyje nurodytais reikalavimais;
+3. Transporto saugos administracija, vadovaudamasi Reglamentu (EB) Nr. 1370/2007 ir laikydamasi keleivių vežimo viešųjų paslaugų teikimo administravimo tvarkos, užtikrina bendrus interesus tenkinančių keleivių vežimo viešųjų paslaugų tolimojo susisiekimo maršrutais teikimą, kurio, atsižvelgdami į savo komercinius interesus, vežėjai neprisiimtų arba neprisiimtų tokiu mastu ar tokiomis pačiomis sąlygomis negaudami atlygio. Savivaldybių atstovaujamosios institucijos ir savivaldybių organizatoriai, vadovaudamiesi Reglamentu (EB) Nr. 1370/2007 ir laikydamiesi keleivių vežimo viešųjų paslaugų teikimo administravimo tvarkos, užtikrina bendrus interesus tenkinančių keleivių vežimo viešųjų paslaugų vietinio susisiekimo maršrutais teikimą, kurio, atsižvelgdami į savo komercinius interesus, vežėjai neprisiimtų arba neprisiimtų tokiu mastu ar tokiomis pačiomis sąlygomis negaudami atlygio.
 
-2) tiesiogiai sudarydami viešųjų paslaugų teikimo sutartį su vežėju, atitinkančiu Reglamento (EB) Nr. 1370/2007 5 straipsnyje nurodytus reikalavimus.
+4. Užtikrindami keleivių vežimo viešųjų paslaugų prieinamumą, šių viešųjų paslaugų teikimo vietinio susisiekimo maršrutais poreikį planuoja ir vietinio susisiekimo maršrutus, kuriuose teikiamos keleivių vežimo viešosios paslaugos, savivaldybių atstovaujamųjų institucijų nustatyta tvarka nustato savivaldybių organizatoriai. Savivaldybių organizatoriai vežėjus keleivių vežimo viešosioms paslaugoms vietinio susisiekimo maršrutais teikti parenka ir šias paslaugas administruoja vadovaudamiesi Reglamento (EB) Nr. 1370/2007 5 straipsnyje nurodytais reikalavimais, laikydamiesi keleivių vežimo viešųjų paslaugų teikimo administravimo tvarkos ir atsižvelgdami į savivaldybės atstovaujamosios institucijos nustatytus keleivių vežimo viešųjų paslaugų kokybės vertinimo kriterijus.
 
-3. Transporto saugos administracija nustato viešosios paslaugos tolimojo susisiekimo maršrutais poreikį, remdamasi šio straipsnio 5 dalyje nustatytais kriterijais, ir užtikrina jų teikimą, sudarydama viešųjų paslaugų teikimo sutartis su vežėjais. Transporto saugos administracija vežėjus teikti viešąsias paslaugas tolimojo susisiekimo maršrutais pagal viešųjų paslaugų įsipareigojimus parenka konkurso būdu, vadovaudamasi Reglamento (EB) Nr. 1370/2007 5 straipsnyje nurodytais reikalavimais. Teikti viešąsias paslaugas tolimojo susisiekimo maršrutais gali tik vežėjai, turintys šio kodekso 8 straipsnio 2 dalies 1 ar 4 punkte nurodytą licenciją.
+5. Transporto saugos administracija planuoja keleivių vežimo tolimojo susisiekimo maršrutais poreikį, atrenka tolimojo susisiekimo maršrutus, kuriuose bus teikiamos keleivių vežimo viešosios paslaugos, administruoja šių paslaugų teikimą laikydamasi keleivių vežimo viešųjų paslaugų teikimo administravimo tvarkos ir užtikrina jų teikimą sudarydama viešųjų paslaugų sutartis su vežėjais. Transporto saugos administracija vežėjus keleivių vežimo viešosioms paslaugoms tolimojo susisiekimo maršrutais teikti parenka konkurso būdu, vadovaudamasi Reglamento (EB) Nr. 1370/2007 5 straipsnyje nurodytais reikalavimais.
 
-4. Viešųjų paslaugų sutarčių turinį, trukmę, jų sudarymo sąlygas, vežėjų nuostolių, patirtų vykdant viešųjų paslaugų įsipareigojimus, kompensacijai apskaičiuoti taikomas taisykles nustato Reglamentas (EB) Nr. 1370/2007. Nuostolių, patirtų vykdant viešųjų paslaugų įsipareigojimus, kompensacijos apskaičiavimo, viešųjų paslaugų sutarčių sudarymo ir nutraukimo tvarka pagal Reglamente (EB) Nr. 1370/2007 išdėstytas taisykles nustatoma Vyriausybės tvirtinamame vežėjų (operatorių) parinkimo viešųjų paslaugų įsipareigojimams vykdyti konkurso organizavimo ir viešųjų paslaugų sutarčių sudarymo ir nutraukimo tvarkos apraše.
+6. Keleivių vežimo viešosios paslaugos tolimojo susisiekimo maršrute turi būti teikiamos, jeigu ilgiau kaip 3 mėnesius maršrute nėra nė vieno vežėjo, turinčio galiojantį šio kodekso 182 straipsnio 1 dalyje nurodytą leidimą vežti keleivius, arba yra vienas ar keli turintys tokius leidimus vežėjai, kurie, atsižvelgdami į savo komercinius interesus, nesutinka užtikrinti keleivių vežimo tokiu mastu ar sąlygomis, kokios būtų taikomos patenkinat Vyriausybės įgaliotos institucijos nustatyta tvarka Transporto saugos administracijos suplanuotą keleivių vežimo šiuo maršrutu poreikį.
 
-5. Viešoji paslauga tolimojo susisiekimo maršrutais privalo būti teikiama, jeigu tenkinami visi šie kriterijai:
+7. Kai tolimojo susisiekimo maršrutu keleivius veža šio kodekso 182 straipsnio 1 dalyje nurodytą leidimą vežti keleivius turintis vežėjas ar vežėjai, tačiau jų vykdomo keleivių vežimo mastas ar sąlygos netenkina Vyriausybės įgaliotos institucijos nustatyta tvarka Transporto saugos administracijos suplanuoto keleivių vežimo tolimojo susisiekimo maršrutais poreikio, Transporto saugos administracija raštu kreipiasi į šį vežėją (-us) siūlydama įgyvendinti konkrečias priemones, užtikrinančias suplanuoto keleivių vežimo tolimojo susisiekimo maršrutais poreikio patenkinimą, ir nustato ne trumpesnį kaip 3 mėnesių terminą šioms priemonėms įgyvendinti. Vežėjo keleivių vežimo viešosioms paslaugoms tolimojo susisiekimo maršrutais teikti parinkimo konkursas skelbiamas vežėjui (-ams) raštu atsisakius įgyvendinti šias priemones arba jų neįgyvendinus per nustatytus terminus.
 
-1) praėjus 2 mėnesiams nuo tolimojo susisiekimo maršruto paskelbimo, nebuvo gauta vežėjų prašymų dėl šio kodekso 182 straipsnio 1 dalyje nurodyto leidimo gavimo;
+8. Vežėjas privalo užtikrinti, kad valstybės lėšos, skirtos vežėjui keleivių vežimo viešosioms paslaugoms tolimojo susisiekimo maršrutais teikti, būtų traukiamos į apskaitą atskirai nuo kitų vežėjo vykdomų veiklų ir nebūtų naudojamos kitai veiklai.
 
-2) tolimojo susisiekimo maršrutas, kuriame bus teikiama viešoji paslauga, užtikrins susisiekimą su miestais, kuriuose yra iki 10 000 gyventojų (maršruto pradžioje ir pabaigoje) ir kuriuose nėra organizuojamas vietinis susisiekimas;
-
-3) tolimojo susisiekimo maršruto, kuriame bus teikiama viešoji paslauga, pradžia ir pabaiga nesutampa su geležinkelių transporto vietinio maršruto, kuriame teikiama viešoji keleivių, bagažo vežimo geležinkelių transportu paslauga ir (ar) viešoji kombinuotojo keleivių vežimo vietiniais maršrutais paslauga, kaip jos apibrėžiamos Lietuvos Respublikos geležinkelių transporto kodekse, pradžia ir pabaiga.
-
-6. Vežėjas privalo užtikrinti, kad valstybės lėšos, skirtos vežėjui viešosioms paslaugoms tolimojo susisiekimo maršrutais teikti, būtų traukiamos į apskaitą atskirai nuo kitų vežėjo vykdomų veiklų ir negali būti naudojamos kitai veiklai.
-
-7. Transporto saugos administracija privalo nedelsdama, ne vėliau kaip per 3 darbo dienas, nutraukti viešųjų paslaugų tolimojo susisiekimo maršrutais teikimo sutartį, jeigu paaiškėja, kad šio kodekso 8 straipsnio 2 dalies 1 ar 4 punkte nurodytos vežėjo licencijos galiojimas panaikinamas arba pasibaigia jos galiojimo terminas. Transporto saugos administracija, paaiškėjus, kad vežėjo, su kuriuo sudaryta viešųjų paslaugų tolimojo susisiekimo maršrutais teikimo sutartis, licencijos galiojimas sustabdytas, užtikrina laikiną paslaugos teikimą paskirdama naują vežėją, kurį parenka apklausos būdu. Naujo vežėjo parinkimas atliekamas ne vėliau kaip per 5 darbo dienas nuo licencijos galiojimo sustabdymo vežėjui, su kuriuo sudaryta viešųjų paslaugų tolimojo susisiekimo maršrutais teikimo sutartis. Transporto saugos administracija, nutraukusi viešųjų paslaugų tolimojo susisiekimo maršrutais teikimo sutartį, užtikrina šios paslaugos teikimo tęstinumą Reglamento Nr. 1370/2007 5 straipsnio 5 dalyje nustatyta tvarka.
-
-8. Vežti keleivius tolimojo susisiekimo maršrutu, dėl kurio sudaroma sutartis dėl viešosios paslaugos teikimo, šios sutarties galiojimo laikotarpiu šio kodekso 182 straipsnio 1 dalyje nurodytas leidimas neišduodamas tiek sudariusiam sutartį dėl viešosios paslaugos teikimo vežėjui, tiek kitiems šio kodekso 182 straipsnio 1 dalyje nurodytą leidimą norintiems gauti vežėjams.
+9. Šio kodekso 182 straipsnio 1 dalyje nurodytas leidimas vežti keleivius tolimojo susisiekimo maršrutu, dėl kurio sudaryta viešųjų paslaugų sutartis, šios sutarties galiojimo laikotarpiu neišduodamas tiek sudariusiam viešųjų paslaugų sutartį vežėjui, tiek kitiems šio kodekso 182 straipsnio 1 dalyje nurodytą leidimą norintiems gauti vežėjams.
 
 Straipsnio pakeitimai:
 [Nr. XI-573](../pakeitimai/2009/XI-573.md), 2009-12-17, Žin., 2009, Nr. 154-6952 (2009-12-28), i. k. 1091010ISTA00XI-573
 [Nr. XIV-1827](../pakeitimai/2023/XIV-1827.md), 2023-03-23, paskelbta TAR 2023-03-30, i. k. 2023-05727
+[Nr. XV-658](../pakeitimai/2025/XV-658.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22529
 
-18 straipsnis. Keleivių vežimas už atlygį autobusais
+18 straipsnis. Keleivių vežimas autobusais
 
-1. Keleivių vežimą autobusais reglamentuoja šis kodeksas, taip pat susisiekimo ministro tvirtinamos keleivių ir bagažo vežimo taisyklės. Savivaldybės atstovaujamoji institucija, detalizuodama keleivių ir bagažo vežimo taisykles ir tvirtindama keleivių ir bagažo vežimo vietinio (miesto ir priemiestinio) susisiekimo maršrutais taisykles, keleivių įlaipinimo ir išlaipinimo stotelėse tvarkos aprašus, privalo užtikrinti, kad stotelės būtų įrengiamos tose vietose, kuriose yra užtikrintas patogus sveikatos, švietimo, mokslo, socialinių, kultūros, oro uostų, geležinkelio stočių ir kitų viešųjų paslaugų teikimas. Keleivių ir bagažo vežimo taisyklėse nustatoma ir gyvūnų vežimo tvarka.
+1. Keleivių vežimą autobusais reglamentuoja šis kodeksas, Vyriausybės įgaliotos institucijos tvirtinami tolimojo susisiekimo maršrutų nustatymo tvarkos aprašas ir keleivių vežimo viešųjų paslaugų teikimo administravimo tvarkos aprašas, taip pat susisiekimo ministro tvirtinamos keleivių ir bagažo vežimo taisyklės. Savivaldybės atstovaujamoji institucija, detalizuodama keleivių ir bagažo vežimo taisykles ir tvirtindama keleivių ir bagažo vežimo vietinio susisiekimo maršrutais taisykles, vietinio susisiekimo maršrutų nustatymo tvarkos, keleivių įlaipinimo ir išlaipinimo stotelėse tvarkos aprašus, privalo užtikrinti, kad stotelės būtų įrengiamos tose vietose ir maršrutai sudaromi taip, kad būtų užtikrintas patogus socialinės infrastruktūros objektų, kuriuose teikiamos viešosios paslaugos, pasiekimas ir jungtys su oro uostais, geležinkelio ir autobusų stotimis ir reguliariojo susisiekimo laivų ir keltų uostais. Keleivių ir bagažo vežimo taisyklėse nustatoma ir gyvūnų vežimo tvarka.
 
-2. Reisas – keleivių vežimas nustatytu maršrutu į vieną pusę.
+2. Maršrutas – iš anksto nustatyta išvykimo vieta, tarpiniai punktai (autobusų stotys, geležinkelio stotys, oro uostai, stotelės) (toliau – tarpiniai punktai, jeigu tokių yra, ir atvykimo vieta, tarp kurių keleiviai vežami autobusu (įskaitant troleibusus ir maršrutinius taksi) arba daugiau kaip 80 procentų atstumo vežama autobusu (įskaitant troleibusus), o likusią atstumo dalį – kitomis keleiviams vežti skirtomis transporto priemonėmis.
 
-3. Keleiviai vežami reguliariais, specialiais ir užsakomaisiais reisais vietinio (miesto ir priemiestinio), tolimojo ir tarptautinio susisiekimo maršrutais. Transporto saugos administracija, tvirtindama tolimojo susisiekimo maršrutus, ir savivaldybės vykdomoji institucija arba jos įgaliotas viešojo administravimo subjektas, tvirtindami vietinio susisiekimo maršrutus, atsižvelgia į visuomenės interesus, poreikius ir paslaugų patogumą.
+3. Reisas – keleivių vežimas nustatytu maršrutu į vieną pusę, išlaikant maršruto išvykimo ir atvykimo vietą ir visus tarpinius punktus. Laikoma, kad reisas yra vykdomas nustatytu maršrutu ir tada, kai keleiviai paimami ir išleidžiami stotelėse, kurios nėra maršruto tarpiniai punktai, (jeigu šiose stotelėse leidžiama paimti ir išleisti keleivius vadovaujantis šio straipsnio 18 ir 19 dalimis), taip pat tais atvejais, kai nuo numatytos trasos nukrypstama arba tarpinis punktas praleidžiamas dėl eismo apribojimų ar kitų nuo vežėjo nepriklausančių priežasčių.
 
-4. Reguliarūs reisai – reisai, kuriais keleiviai vežami nustatytu dažnumu ir maršrutais, kelionės metu paimant ir išleidžiant keleivius tam tikslui nustatytose stotelėse, laikantis iš anksto nustatytų reisų tvarkaraščių ir tarifų. Reisų tvarkaraštyje turi būti nurodyti stotelių, kuriose bus įlaipinami ir išlaipinami keleiviai, pavadinimai, išvykimo iš stotelių laikai. Reguliarūs reisai organizuojami, jeigu gatvių ir kelių būklė atitinka susisiekimo ministro nustatytus reikalavimus. Keleiviai reguliariais reisais vežami tik autobusais, troleibusais ir maršrutiniais taksi.
+4. Keleiviai vežami reguliariaisiais ir specialiaisiais reisais vietinio, tolimojo ir tarptautinio susisiekimo maršrutais ir užsakomaisiais reisais. Transporto saugos administracija, nustatydama tolimojo susisiekimo maršrutus, savivaldybių organizatoriai, nustatydami vietinio susisiekimo maršrutus, atsižvelgia į visuomenės interesus, poreikius ir paslaugų patogumą.
 
-5. Užsakomieji reisai – reisai, kai pagal išankstinį užsakymą vežamos iš anksto sudarytos, bendrą kelionės tikslą (vykstant turizmo, verslo reikalais, į parodas, simpoziumus, konferencijas, seminarus, pasitarimus, koncertus, spektaklius, vestuves ir panašiais atvejais) turinčios keleivių grupės. Vien tik vykimas į tą patį paskirties punktą nelaikomas bendru kelionės tikslu. Iš anksto sudarytos keleivių grupės vežamos turint keleivių vežimo sutartis ir keleivių vežimo lapus. Keleivių vežimo lapai nebūtini, jeigu keleivių grupės vežamos į tos pačios savivaldybės teritorijoje vykstančius renginius. Keleivių vežimo lapų formą, jų apskaitos, užsakymo, gamybos, technologinės apsaugos, platinimo, įsigijimo, naudojimo ir sunaikinimo tvarką nustato susisiekimo ministras. Draudžiama rinkti ir vežti užsakomaisiais reisais ne iš anksto sudarytas ir neturinčias bendro kelionės tikslo keleivių grupes, taip pat rinkti ir vežti šiais reisais keleivius iš gatvių ir aikštelių teritorijų, kurios ribojasi su autobusų stotimis. Šių gatvių ir aikštelių teritorijų ribas nustato savivaldybės vykdomoji institucija arba jos įgaliotas viešojo administravimo subjektas. Dėl užsakomojo reiso paslaugos užsakovas susitaria su vežėju.
+5. Reguliarieji reisai – reisai, kuriais keleiviai vežami kelionės metu paimant ir išleidžiant juos tam tikslui įrengtose stotyse ar stotelėse, laikantis iš anksto nustatytų reisų tvarkaraščių ir tarifų. Reisų tvarkaraštyje turi būti nurodyti stočių ir (ar) stotelių, kuriose bus įlaipinami ir išlaipinami keleiviai, pavadinimai, atvykimo į stotis ir išvykimo iš stočių ir (ar) stotelių laikai. Atvykimo į stoteles laikai reisų tvarkaraštyje turi būti nurodomi tada, kai sustojimas stotelėje trunka ilgiau, negu reikia keleiviams išlaipinti ir įlaipinti.
 
-6. Keleivių vežimo užsakomuoju reisu sutartyje turi būti nurodyta:
+6. Užsakomieji reisai – reisai, kai pagal išankstinį užsakymą vežamos iš anksto sudarytos, bendrą kelionės tikslą (vykstant turizmo, verslo reikalais, į parodas, simpoziumus, konferencijas, seminarus, pasitarimus, koncertus, spektaklius, vestuves ir panašiais atvejais) turinčios keleivių grupės. Vien tik vykimas į tą patį galutinį punktą nelaikomas bendru kelionės tikslu. Iš anksto sudarytos keleivių grupės vežamos turint keleivių vežimo sutartis ir keleivių vežimo lapus. Keleivių vežimo lapai nebūtini, jeigu keleivių grupės vežamos į tos pačios savivaldybės teritorijoje vykstančius renginius. Keleivių vežimo lapų formą, jų apskaitos, užsakymo, gamybos, technologinės apsaugos, platinimo, įsigijimo, naudojimo ir sunaikinimo tvarką nustato susisiekimo ministras. Draudžiama rinkti ir vežti užsakomaisiais reisais ne iš anksto sudarytas ir neturinčias bendro kelionės tikslo keleivių grupes, taip pat rinkti ir vežti šiais reisais keleivius iš gatvių ir aikštelių teritorijų, kurios ribojasi su autobusų stotimis. Šių gatvių ir aikštelių teritorijų ribas nustato savivaldybės tarnyba. Dėl užsakomojo reiso paslaugos užsakovas susitaria su vežėju.
+
+7. Keleivių vežimo užsakomuoju reisu sutartyje turi būti nurodyta:
 
 1) sutarties sudarymo data, vieta ir numeris;
 
-2) keleivių grupės vežimo tikslas ir maršruto pradinio, svarbiausių tarpinių punktų ir galinio punkto vietovių pavadinimai, taip pat autobuso važiavimo be keleivių maršruto dalis;
+2) keleivių grupės vežimo tikslas ir maršrutas, taip pat autobuso važiavimo be keleivių  atkarpa;
 
 3) keleivių grupės paėmimo ir išleidimo vietų adresai ir laikas;
 
@@ -945,57 +964,50 @@ Straipsnio pakeitimai:
 
 6) vežėjo ir užsakovo susitarimu – kitos sutarties sąlygos.
 
-7. Specialūs reisai – reisai, kai vežamos specialios keleivių grupės (darbininkų – į darbovietes ir iš jų, mokinių – į mokyklas ir iš jų, keleivių vykdant kombinuotąjį keleivių vežimą pagal Lietuvos Respublikos transporto veiklos pagrindų įstatymo, Geležinkelių transporto kodekso nuostatas, kai viena iš transporto rūšių, sudarančių kombinuotąjį keleivių vežimą, yra kelių transportas). Dėl specialaus reiso paslaugos su vežėju susitaria ne keleiviai, kurie tokio reiso atveju laikomi specialia keleivių grupe, o užsakovas.
+8. Specialieji reisai – reisai, kai vežamos specialios keleivių grupės (darbuotojų – į darbovietes ir iš jų, mokinių – į mokyklas ir iš jų, keleivių vežimas vykdant kombinuotąjį keleivių vežimą pagal Transporto veiklos pagrindų įstatymo, Geležinkelių transporto kodekso nuostatas, kai viena iš transporto rūšių, sudarančių kombinuotąjį keleivių vežimą, yra kelių transportas). Dėl specialiojo reiso paslaugos su vežėju susitaria ne keleiviai, kurie tokio reiso atveju laikomi specialia keleivių grupe, o užsakovas.
 
-8. Vietinio (miesto) susisiekimo maršrutas – savivaldybės vykdomosios institucijos arba jos įgalioto viešojo administravimo subjekto nustatyta gatvių (kelių) trasa, kuria keleiviai vežami miesto teritorijoje.
+9. Vietinio susisiekimo maršrutas – miesto, priemiestinio arba tarpsavivaldybinio susisiekimo maršrutas.
 
-9. Vietinio (priemiestinio) susisiekimo maršrutas – savivaldybės vykdomosios institucijos arba jos įgalioto viešojo administravimo subjekto nustatyta gatvių (kelių) trasa, kuria keleiviai vežami vienos savivaldybės (neįskaitant miestų savivaldybių) teritorijoje. Miesto savivaldybė šiame straipsnyje suprantama kaip didmiestis arba tankiai apgyvendinta vietovė, kaip jie apibrėžiami 2003 m. gegužės 26 d. Europos Parlamento ir Tarybos reglamente (EB) Nr. 1059/2003 dėl bendro teritorinių statistinių vienetų klasifikatoriaus (NUTS) nustatymo. Atskirais atvejais, suderinus su Transporto saugos administracija, maršrutas gali tęstis per dviejų ir daugiau gretimų savivaldybių (neįskaitant miestų savivaldybių) teritorijas. Kai maršrutas tęsiasi per daugiau kaip dviejų savivaldybių (neįskaitant miestų savivaldybių) teritorijas, jo trasa negali būti ilgesnė kaip 50 km.
+10. Miesto susisiekimo maršrutas – savivaldybės organizatoriaus nustatytas maršrutas, kuriuo keleiviai vežami tame pačiame mieste arba toje pačioje miesto savivaldybėje, prireikus įtraukiant į maršrutą kelių ir (ar) gatvių dalis ir stoteles, esančias su miestu ar miesto savivaldybe besiribojančiose gyvenamosiose vietovėse. Miesto savivaldybe šiame straipsnyje yra laikomas didmiestis arba tankiai apgyvendinta vietovė, nustatyta pagal 2003 m. gegužės 26 d. Europos Parlamento ir Tarybos reglamentą (EB) Nr. 1059/2003 dėl bendro teritorinių statistinių vienetų klasifikatoriaus (NUTS) nustatymo su visais pakeitimais.
 
-10. Keleivių vežimas maršrutiniais taksi – keleivių vežimas autobusais, turinčiais nuo 10 iki 17 sėdimųjų vietų, įskaitant vairuotojo vietą, ir atpažinimo ženklą – plafoną. Maršrutiniais taksi vežama tik sėdimosiose vietose pagal patvirtintus reisų tvarkaraščius savivaldybės vykdomosios institucijos arba jos įgalioto viešojo administravimo subjekto nustatytais vietinio (miesto ir priemiestinio) reguliaraus susisiekimo maršrutais. Keleiviai paimami ir išleidžiami stotelėse arba kitose pagal pageidavimą vietose, kuriose nedraudžia sustoti Vyriausybės tvirtinamos kelių eismo taisyklės.
+11. Priemiestinio susisiekimo maršrutas – savivaldybės organizatoriaus nustatytas maršrutas, kuriuo keleiviai vežami toje pačioje savivaldybėje arba į su šia savivaldybe besiribojančią miesto savivaldybę. Atskirais atvejais, suderinus su besiribojančios savivaldybės organizatoriumi, priemiestinio susisiekimo maršrutas gali prasidėti ar baigtis tarpusavyje besiribojančiose savivaldybėse arba tęstis per šių savivaldybių teritoriją į su bent viena iš jų besiribojančią miesto savivaldybę.
 
-11. Tolimojo susisiekimo maršrutas – Transporto saugos administracijos nustatyta gatvių ir kelių trasa tarp dviejų ir daugiau Lietuvos Respublikos savivaldybių centrų, esančių bendros ribos neturinčiose savivaldybėse (neįskaitant miestų savivaldybių), ilgesnė kaip 50 km, kuria vežami keleiviai. Vėžėjai turi teisę siūlyti Transporto saugos administracijai nustatyti tolimojo susisiekimo maršrutus ar keisti maršrutų reisų skaičių pagal šio straipsnio 14 dalyje nustatytus reikalavimus.
+12. Tarpsavivaldybinio susisiekimo maršrutas – dviejų ar daugiau savivaldybių atstovaujamųjų institucijų įgalioto savivaldybės organizatoriaus nustatytas maršrutas, kuriuo keleiviai vežami tarpusavyje besiribojančiose savivaldybėse arba per šių savivaldybių teritoriją į su bent viena iš jų besiribojančią miesto savivaldybę ir kuriame keleivių vežimo viešosios paslaugos teikimą administruoja šių savivaldybių bendrai įsteigtas savivaldybės organizatorius arba savivaldybių atstovaujamųjų institucijų sutarimu vienos iš savivaldybių įsteigtas savivaldybės organizatorius.
 
-12. Tarptautinio susisiekimo maršrutas – Transporto saugos administracijos ir užsienio valstybės, kurios teritorijoje numatytas maršrutas, įgaliotos institucijos nustatyta gatvių ir kelių trasa, kertanti valstybės sieną.
+13. Keleivių vežimas maršrutiniais taksi – keleivių vežimas autobusais, turinčiais nuo 10 iki 17 sėdimųjų vietų, įskaitant vairuotojo vietą, ir atpažinimo ženklą – plafoną. Maršrutiniais taksi vežama tik sėdimosiose vietose pagal patvirtintus reisų tvarkaraščius savivaldybės organizatoriaus nustatytais miesto ir priemiestinio susisiekimo maršrutais. Keleiviai paimami ir išleidžiami stotelėse arba kitose pagal pageidavimą vietose, kuriose nedraudžia sustoti Vyriausybės tvirtinamos kelių eismo taisyklės.
 
-13. Keleiviams vežti reguliariais reisais nustatytu maršrutu išduodamas leidimas, išskyrus šio kodekso 171 straipsnyje numatytus atvejus. Leidimus vežti keleivius tolimojo susisiekimo maršrutais išduoda Transporto saugos administracija, vadovaudamasi šio kodekso 182 straipsniu ir susisiekimo ministro tvirtinamomis leidimų išdavimo taisyklėmis. Leidimus vežti keleivius tarptautinio susisiekimo maršrutais išduoda Transporto saugos administracija, vadovaudamasi Reglamentu (EB) Nr. 1073/2009, Lietuvos Respublikos ir užsienio šalies ar daugiašaliais susitarimais ir susisiekimo ministro nustatyta paraiškų gauti leidimą vežti keleivius tarptautinio susisiekimo maršrutais nagrinėjimo tvarka.
+14. Tolimojo susisiekimo maršrutas – Transporto saugos administracijos nustatytas maršrutas tarp dviejų ir daugiau Lietuvos Respublikos savivaldybių centrų, kuris prasideda ir baigiasi tarpusavyje nesiribojančiose savivaldybėse arba tęsiasi per šių savivaldybių teritorijas iki miesto savivaldybės (-ių). Tolimojo susisiekimo maršrutu keleiviai gali būti vežami tik tarp stotelių, nesančių tame pačiame mieste ar toje pačioje miesto savivaldybėje, jeigu savivaldybės atstovaujamoji institucija nenustato kitaip.
 
-14. Tolimojo susisiekimo maršrutus ir autobusų išvykimo dažnumą nustato ir Viešojo transporto kelionių duomenų informacinėje sistemoje „Vintra“ (toliau – IS „Vintra“) skelbia Transporto saugos administracija. Nustatant tolimojo susisiekimo maršrutą, nurodomas išvykimo punktas, tarpiniai punktai, jeigu tokių yra (autobusų stotis, geležinkelio stotis, oro uostas, miestas ar gyvenamoji vietovė), ir galinis punktas. Jeigu šalia nustatomo tolimojo susisiekimo maršruto 100 m atstumu yra Lietuvos nacionalinės sveikatos sistemos įstaiga, kaip ji suprantama pagal Lietuvos Respublikos sveikatos priežiūros įstaigų įstatymo 3 straipsnio 1 dalį, teikianti Lietuvos Respublikos sveikatos sistemos įstatymo 12 straipsnio 2 dalies 2 ir 3 punktuose nurodytų lygių viešąsias sveikatos priežiūros paslaugas, ir jos lankytojams skirta stotelė, maršrute turi būti numatomas tarpinis punktas, kad šias įstaigas būtų lengviau pasiekti. Tolimojo susisiekimo maršrutas ir su juo susietas autobusų išvykimo dažnumas nustatomi laikantis šių kriterijų:
+15. Tarptautinio susisiekimo maršrutas – Transporto saugos administracijos ir užsienio valstybės, kurios teritorija tęsiasi maršruto trasa, įgaliotos institucijos patvirtintas maršrutas, kertantis valstybės sieną.
 
-1) maršrutas nustatomas tarp dviejų ir daugiau savivaldybių centrų, esančių bendros ribos neturinčiose savivaldybėse (neįskaitant miestų savivaldybių), tarp kurių yra ne mažesnis kaip 50 km atstumas automobilių keliais;
+16. Keleiviams vežti reguliariaisiais reisais tolimojo susisiekimo maršrutu, išskyrus maršrutus, kuriuose teikiamos keleivių vežimo viešosios paslaugos, ir tarptautinio susisiekimo maršrutu išduodamas leidimas. Leidimus vežti keleivius tolimojo susisiekimo maršrutais išduoda Transporto saugos administracija, vadovaudamasi šio kodekso 182 straipsniu ir susisiekimo ministro tvirtinamomis leidimų išdavimo taisyklėmis. Leidimus vežti keleivius tarptautinio susisiekimo maršrutais išduoda Transporto saugos administracija, vadovaudamasi Reglamentu (EB) Nr. 1073/2009, Lietuvos Respublikos ir užsienio šalies ar daugiašaliais susitarimais ir susisiekimo ministro nustatyta paraiškų gauti leidimą vežti keleivius tarptautinio susisiekimo maršrutais nagrinėjimo tvarka.
 
-2) maršrutas prasideda ir baigiasi autobusų stotyse, o savivaldybių centruose, kuriuose nėra autobusų stoties, – savivaldybės vykdomosios institucijos arba jos įgalioto viešojo administravimo subjekto nurodytoje stotelėje, maršrutas taip pat gali prasidėti ir (arba) baigtis oro uostuose;
+17. Tolimojo susisiekimo maršrutus Vyriausybės įgaliotos institucijos nustatyta tvarka nustato, keičia, panaikina ir IS „Vintra“ skelbia Transporto saugos administracija. Jeigu šalia nustatomo ar keičiamo tolimojo susisiekimo maršruto trasos 100 m ar mažesniu atstumu yra Lietuvos nacionalinės sveikatos sistemos įstaiga, kaip ji suprantama pagal Lietuvos Respublikos sveikatos priežiūros įstaigų įstatymo 3 straipsnio 1 dalį, teikianti Lietuvos Respublikos sveikatos sistemos įstatymo 12 straipsnio 2 dalies 2 ir 3 punktuose nurodytų lygių viešąsias sveikatos priežiūros paslaugas, ir jos lankytojams skirta stotelė, maršrute turi būti nustatomas tarpinis punktas, kad šią įstaigą būtų lengviau pasiekti. Nustatytas ar pakeistas tolimojo susisiekimo maršrutas turi atitikti šiuos kriterijus:
 
-3) maršruto trasa sudaroma tik gatvėmis ir keliais su kieta danga (betono, asfalto danga, grindinys), išskyrus atvejus, kai maršruto trasos dalis keliais su kita kelio danga yra mažesnė kaip 10 procentų viso maršruto ilgio;
+1) maršrutas prasideda ir baigiasi autobusų stotyse, o savivaldybių centruose, kuriuose nėra autobusų stoties, – savivaldybės organizatoriaus nurodytoje stotelėje; maršrutas taip pat gali prasidėti ir (arba) baigtis oro uostuose;
 
-4) sudaromo maršruto trasa nesutampa su kitų maršrutų trasomis daugiau kaip 50 procentų, palyginti su kiekvienu esamu maršrutu atskirai;
+2) maršruto trasa arba trasos dalis, kuria keleiviai vežami autobusu, sudaroma tik gatvėmis ir keliais su kieta danga (betono, asfalto danga, grindinys), išskyrus atvejus, kai maršruto trasos dalis keliais su kita kelio danga yra mažesnė kaip 10 procentų viso maršruto ilgio;
 
-5) autobusų išvykimo dažnumas nustatomas pagal gyventojų skaičių, kuris vertinamas pagal Valstybės duomenų agentūros skelbiamus duomenis, maršruto pradžios ir pabaigos miestuose, vertinant mažesnį gyventojų skaičių turinčio miesto, kuriame yra maršruto pradžios arba pabaigos punktas, gyventojų skaičių:
+3) sudaromo maršruto trasa, išskyrus maršrutus, kuriuose bus teikiamos keleivių vežimo viešosios paslaugos, nesutampa su kitų tolimojo susisiekimo maršrutų trasomis daugiau kaip 50 procentų, palyginti su kiekvienu esamu maršrutu atskirai.
 
-a) miestuose, turinčiuose iki 10 000 gyventojų, turi būti ne mažiau kaip po 1 reisą pirmyn ir atgal per dieną;
+18. Kai maršrutas (išskyrus tarpsavivaldybinio susisiekimo maršrutus) tęsis tarp dviejų ar daugiau savivaldybių, savivaldybės, kurios teritorijoje bus vežami keleiviai, savivaldybės organizatorius, gavęs iš maršrutą nustatančio ar keičiančio keleivių vežimo reguliariaisiais reisais organizatoriaus informacijos apie nustatomą ar keičiamą maršrutą, per 10 darbo dienų nuo informacijos gavimo dienos nustato gatves, kuriomis vyks eismas šiuo maršrutu, taip pat stoteles, kuriose gali būti paimami ir išleidžiami keleiviai, ir apie tai praneša maršrutą nustatančiam keleivių vežimo reguliariaisiais reisais organizatoriui.
 
-b) miestuose, turinčiuose nuo 10 001 iki 50 000 gyventojų, turi būti ne mažiau kaip po 2 reisus pirmyn ir atgal per dieną;
+19. Jeigu savivaldybės, kurios teritorijoje nustatomu maršrutu bus vežami keleiviai, savivaldybės organizatorius per šio straipsnio 18 dalyje nustatytą terminą nenustato gatvių, kuriomis vyks eismas nustatomu ar keičiamu maršrutu, arba stotelių, kuriose gali būti paimami ir išleidžiami keleiviai, maršrutą nustatantis keleivių vežimo reguliariaisiais reisais organizatorius šias gatves ir stoteles nustato savarankiškai.
 
-c) miestuose, turinčiuose nuo 50 001 iki 100 000 gyventojų, turi būti ne mažiau kaip po 3 reisus pirmyn ir atgal per dieną;
-
-d) miestuose, turinčiuose daugiau kaip 100 000 gyventojų, turi būti ne mažiau kaip po 5 reisus pirmyn ir atgal per dieną.
-
-15. Savivaldybės vykdomoji institucija arba jos įgaliotas viešojo administravimo subjektas, gavę iš Transporto saugos administracijos informaciją apie organizuojamus ir (ar) keičiamus tolimojo susisiekimo maršrutus, per 10 darbo dienų nuo informacijos gavimo dienos nustato gatves, kuriomis vyks eismas tolimojo susisiekimo maršrutais, ir raštu apie tai praneša Transporto saugos administracijai.
-
-16. Jeigu savivaldybės vykdomoji institucija arba jos įgaliotas viešojo administravimo subjektas per šio straipsnio 15 dalyje nustatytą terminą nenustato gatvių, kuriomis vyks eismas tolimojo susisiekimo maršrutais, Transporto saugos administracija gatves, kuriomis vyks eismas tolimojo susisiekimo maršrutais, nustato savarankiškai.
-
-17. Transporto saugos administracija gali keisti, panaikinti maršrutus arba nustatyti viešųjų paslaugų teikimą šio kodekso 171 straipsnyje nustatyta tvarka maršrutuose, kuriuose ilgiau kaip 2 mėnesius nuo tolimojo susisiekimo maršruto paskelbimo nėra nė vieno vežėjo, kuriam būtų išduotas leidimas vežti keleivius tolimojo susisiekimo maršrutu, taip pat, įvertinusi keleivių srautus, keisti autobusų išvykimo dažnumą. Vežėjas, įvertindamas sezoninius (vasaros ir žiemos) keleivių srautų pasikeitimus, gali keisti autobusų išvykimo laikus du kartus per metus.
-
-18. Leidimas vežti keleivius tarptautinio susisiekimo maršrutu išduodamas, jeigu tenkinami visi Reglamento (EB) Nr. 1073/2009 8 straipsnyje nustatyti reikalavimai. Leidimo vežti keleivius tarptautinio susisiekimo maršrutu galiojimas pratęsiamas ir leidimas vežti keleivius tarptautinio susisiekimo maršrutu keičiamas Reglamento (EB) Nr. 1073/2009 9 straipsnyje nustatytais atvejais. Leidimo vežti keleivius tarptautinio susisiekimo maršrutu galiojimas pasibaigia Reglamento (EB) Nr. 1073/2009 10 straipsnyje nustatytais atvejais.
+20. Leidimas vežti keleivius tarptautinio susisiekimo maršrutu išduodamas, jeigu tenkinami visi Reglamento (EB) Nr. 1073/2009 8 straipsnyje nustatyti reikalavimai. Leidimo vežti keleivius tarptautinio susisiekimo maršrutu galiojimas pratęsiamas ir leidimas vežti keleivius tarptautinio susisiekimo maršrutu keičiamas Reglamento (EB) Nr. 1073/2009 9 straipsnyje nustatytais atvejais. Leidimo vežti keleivius tarptautinio susisiekimo maršrutu galiojimas pasibaigia Reglamento (EB) Nr. 1073/2009 10 straipsnyje nustatytais atvejais.
 
 Straipsnio pakeitimai:
 [Nr. IX-790](../pakeitimai/2002/IX-790.md), 2002-03-19, Žin., 2002, Nr. 37-1342 (2002-04-09), i. k. 1021010ISTA00IX-790
 [Nr. XIV-1827](../pakeitimai/2023/XIV-1827.md), 2023-03-23, paskelbta TAR 2023-03-30, i. k. 2023-05727
+[Nr. XV-658](../pakeitimai/2025/XV-658.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22529
 
 181 straipsnis. Keleivių vežimas už atlygį lengvaisiais automobiliais
 
 1. Keleivių vežimo už atlygį lengvaisiais automobiliais pagal užsakymą ir lengvaisiais automobiliais taksi taisykles tvirtina susisiekimo ministras.
 
-2. Keleiviai vežami už atlygį lengvaisiais automobiliais pagal užsakymą tik naudojantis keleivių vežimo organizatoriaus paslaugomis pagal elektroninių ryšių priemonėmis vežėjo su keleiviais sudarytas sutartis Lietuvos Respublikos informacinės visuomenės paslaugų įstatymo nustatyta tvarka.
+2. Keleiviai vežami už atlygį lengvaisiais automobiliais pagal užsakymą tik naudojantis keleivių vežimo lengvaisiais automobiliais organizatoriaus (toliau šiame straipsnyje – keleivių vežimo organizatorius) paslaugomis pagal elektroninių ryšių priemonėmis vežėjo su keleiviais sudarytas sutartis Lietuvos Respublikos informacinės visuomenės paslaugų įstatymo nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-658](../pakeitimai/2025/XV-658.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22529
 
 3. Vežėjas valstybinę kelių transporto priežiūrą atliekančių institucijų reikalavimu privalo pateikti keleivių vežimo už atlygį lengvaisiais automobiliais pagal užsakymą sutarties duomenis ir kitus pagal susisiekimo ministro tvirtinamose keleivių vežimo už atlygį lengvaisiais automobiliais pagal užsakymą ir lengvaisiais automobiliais taksi taisyklėse valstybinės kelių transporto priežiūros tikslais numatytus dokumentus, kurių reikia tinkamai veiklai užtikrinti ir keleivių vežimo reikalavimams vykdyti.
 
@@ -1098,7 +1110,9 @@ Straipsnio pakeitimai:
 
 2) turėti įrangą realaus laiko geografinės padėties duomenims teikti į IS „Vintra“, kaip numatyta susisiekimo ministro tvirtinamame viešojo transporto kelionių duomenų kaupimo tvarkos apraše;
 
-3) būti sudaręs sutartis dėl infrastruktūros naudojimo su autobusų stotimis ar oro uostais, o savivaldybių centruose, kuriuose nėra autobusų stoties, – savivaldybės vykdomosios institucijos arba jos įgalioto viešojo administravimo subjekto nurodytos stotelės infrastruktūros valdytoju, vadovaudamasis šio kodekso 18 straipsnio 14 dalyje nurodytais maršrutų sudarymo kriterijais ir susisiekimo ministro tvirtinamuose autobusų stočių veiklos nuostatuose nustatytais tvarkaraščių sudarymo principais ir kriterijais. Sutartys dėl infrastruktūros naudojimo su autobusų stotimis ir oro uostais sudaromos pagal Transporto saugos administracijos patvirtintas sąlygas; autobusų atvykimo arba išvykimo tvarkaraštį Transporto saugos administracija turi teisę derinti prie geležinkelio transporto atvykimo arba išvykimo tvarkaraščio tokiu būdu, kad keleivis, atvykęs autobusu, galėtų persėsti į traukinį arba, baigęs kelionę traukiniu, galėtų tęsti kelionę tolimojo susisiekimo autobusu;
+3) būti sudaręs sutartis dėl infrastruktūros naudojimo su autobusų stotimis ar oro uostais, o savivaldybių centruose, kuriuose nėra autobusų stoties, – savivaldybės vykdomosios institucijos arba jos įgalioto viešojo administravimo subjekto nurodytos stotelės infrastruktūros valdytoju, vadovaudamasis šio kodekso 18 straipsnio 17 dalyje nurodytais maršrutų sudarymo kriterijais ir susisiekimo ministro tvirtinamuose autobusų stočių veiklos nuostatuose nustatytais tvarkaraščių sudarymo principais ir kriterijais. Sutartys dėl infrastruktūros naudojimo su autobusų stotimis ir oro uostais sudaromos pagal Transporto saugos administracijos patvirtintas sąlygas; autobusų atvykimo arba išvykimo tvarkaraštį Transporto saugos administracija turi teisę derinti prie geležinkelio transporto atvykimo arba išvykimo tvarkaraščio tokiu būdu, kad keleivis, atvykęs autobusu, galėtų persėsti į traukinį arba, baigęs kelionę traukiniu, galėtų tęsti kelionę tolimojo susisiekimo autobusu;
+Straipsnio punkto pakeitimai:
+[Nr. XV-658](../pakeitimai/2025/XV-658.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22529
 
 4) turėti autobusų, atitinkančių šio straipsnio 14 dalyje nustatytus reikalavimus, kad būtų užtikrintas keleivių vežimas leidime ir reisų tvarkaraštyje nurodytomis sąlygomis, ir turinčių galiojančias autobusams išduotas šios dalies 1 punkte nurodytas licencijas atitinkančias licencijų kopijas;
 
@@ -1130,7 +1144,9 @@ Straipsnio pakeitimai:
 
 3) pateikė netikslią ar neišsamią ir (ar) ne visą informaciją, dokumentus ar klaidingus duomenis, netinkamai įformintus dokumentus dėl atitikties šio straipsnio 2 dalyje nustatytiems reikalavimams;
 
-4) daugiau kaip 2 kartus per metus pažeidžia nuolaidų, nurodytų Lietuvos Respublikos transporto lengvatų įstatyme, taikymo tvarką;
+4) daugiau kaip 2 kartus per metus pažeidžia nuolaidų, nurodytų Lietuvos Respublikos viešojo keleivinio transporto lengvatų įstatyme, taikymo tvarką;
+Straipsnio punkto pakeitimai:
+[Nr. XV-658](../pakeitimai/2025/XV-658.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22529
 
 5) Transporto saugos administracijai jos nustatytu laiku ir tvarka nepateikia keleivių srautų, realaus laiko autobusų stebėsenos (arba prisijungimo prie realaus laiko autobusų stebėsenos sistemų) ataskaitų.
 
@@ -1152,7 +1168,11 @@ Straipsnio pakeitimai:
 
 3) nuo Transporto saugos administracijos pranešimo apie leidimo galiojimo sustabdymą gavimo dienos vežėjas tęsia veiklą pagal leidime nurodytą veiklą;
 
-4) vežėjas, sustabdžius leidimo galiojimą, per ne ilgesnį kaip 30 darbo dienų terminą, skaičiuojamą nuo Transporto saugos administracijos pranešimo gavimo dienos, nepašalina nustatytų pažeidimų, dėl kurių leidimo galiojimas buvo sustabdytas.
+4) vežėjas, sustabdžius leidimo galiojimą, per ne ilgesnį kaip 30 darbo dienų terminą, skaičiuojamą nuo Transporto saugos administracijos pranešimo gavimo dienos, nepašalina nustatytų pažeidimų, dėl kurių leidimo galiojimas buvo sustabdytas;
+
+5) tolimojo susisiekimo maršrute pradėtos teikti keleivių vežimo viešosios paslaugos. Tokiu atveju leidimo galiojimas panaikinamas paslaugų tolimojo susisiekimo maršrute teikimo pradžios dieną, apie tai informavus leidimą turintį vežėją ne vėliau kaip prieš 6 mėnesius iki viešųjų paslaugų sutartyje numatyto paslaugų teikimo pradžios termino.
+Papildyta straipsnio punktu:
+[Nr. XV-658](../pakeitimai/2025/XV-658.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22529
 
 12. Jeigu leidimo galiojimas panaikinamas dėl nevykdomo šio straipsnio 13 dalies 10 punkte nurodyto įpareigojimo vežti keleivius ne trumpiau kaip 12 mėnesių nuo leidimo išdavimo dienos, vežėjas turi sumokėti Transporto saugos administracijai visą garantijos sumą viešųjų paslaugų teikimo tolimojo susisiekimo maršrutais organizavimui kompensuoti.
 
@@ -1170,9 +1190,13 @@ Straipsnio pakeitimai:
 
 6) teikti realaus laiko autobusų geografinės padėties duomenis į IS „Vintra“ susisiekimo ministro tvirtinamame viešojo transporto kelionių duomenų kaupimo tvarkos apraše nustatyta tvarka;
 
-7) taikyti nuolaidas Transporto lengvatų įstatyme nurodytų kategorijų asmenims;
+7) taikyti nuolaidas Viešojo keleivinio transporto lengvatų įstatyme nurodytų kategorijų asmenims;
+Straipsnio punkto pakeitimai:
+[Nr. XV-658](../pakeitimai/2025/XV-658.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22529
 
-8) netaikyti papildomų tokio paties dydžio nuolaidų, kaip nustatyta Transporto lengvatų įstatyme;
+8) netaikyti papildomų tokio paties dydžio nuolaidų, kaip nustatyta Viešojo keleivinio transporto lengvatų įstatyme;
+Straipsnio punkto pakeitimai:
+[Nr. XV-658](../pakeitimai/2025/XV-658.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22529
 
 9) užtikrinti asmenų su negalia ir riboto judumo asmenų vežimą tolimojo susisiekimo maršrutais, vadovaudamasis Reglamento (ES) Nr. 181/2011 nuostatomis;
 
@@ -1194,7 +1218,9 @@ Straipsnio pakeitimai:
 
 15. Draudžiama vežti keleivius tolimojo susisiekimo maršrutu:
 
-1) neturint galiojančio leidimo ir sutarties su Transporto saugos administracija;
+1) neturint galiojančio leidimo ir sutarties su Transporto saugos administracija, išskyrus atvejus, kai vežėjas veža keleivius maršrutu, dėl kurio su juo yra sudaryta viešųjų paslaugų sutartis;
+Straipsnio punkto pakeitimai:
+[Nr. XV-658](../pakeitimai/2025/XV-658.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22529
 
 2) neturint galiojančios šio straipsnio 2 dalies 1 punkte nurodytos licencijos;
 
@@ -1213,10 +1239,11 @@ Keleivio vežimo sutartyje vežėjas įsipareigoja keleivį nuvežti jo biliete 
 
 20 straipsnis. Keleivio bilietas
 
-1. Keleivio bilietas – dokumentas, kuriuo patvirtinama, kad yra sudaryta keleivių vežimo reguliariu reisu sutartis, arba skaitmeninėje duomenų bazėje saugomas įrašas, kuriuo patvirtinama, kad yra sumokėta už vežimo paslaugą.
+1. Keleivio bilietas – dokumentas, kuriuo patvirtinama, kad yra sudaryta keleivių vežimo reguliariuoju reisu sutartis, arba skaitmeninėje duomenų bazėje saugomas įrašas, kuriuo patvirtinama, kad yra sumokėta už vežimo paslaugą ir (ar) pritaikyta Viešojo keleivinio transporto lengvatų įstatyme nurodyta lengvata.
 Straipsnio dalies pakeitimai:
 [Nr. IX-790](../pakeitimai/2002/IX-790.md), 2002-03-19, Žin., 2002, Nr. 37-1342 (2002-04-09), i. k. 1021010ISTA00IX-790
 [Nr. XIII-2444](../pakeitimai/2019/XIII-2444.md), 2019-09-26, paskelbta TAR 2019-10-14, i. k. 2019-16283
+[Nr. XV-658](../pakeitimai/2025/XV-658.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22529
 
 2. Bilietų rekvizitus, jų pardavimo ir grąžinimo tvarką nustato Keleivių ir bagažo vežimo taisyklės.
 
@@ -1228,9 +1255,10 @@ Straipsnio dalies pakeitimai:
 
 2) Keleivių ir bagažo vežimo taisyklėse nustatyta tvarka nemokamai vežtis nustatyto svorio ir dydžio bagažą;
 
-3) nemokamai vežtis vieną ar du vaikus iki 7 metų (imtinai), jeigu jie neužima atskiros sėdimosios vietos, reguliariųjų reisų vietinio (miesto ir priemiestinio) susisiekimo maršrutų autobusais ir troleibusais bei tolimojo susisiekimo maršrutų autobusais;
+3) reguliariaisiais reisais vietinio susisiekimo maršrutų autobusais ir troleibusais, kuriuose įrengtos ir sėdimosios, ir stovimosios vietos, nemokamai vežtis vieną ar du vaikus iki 7 metų (imtinai), jeigu jie neužima atskiros sėdimosios vietos, o tolimojo susisiekimo maršrutų autobusais ir vietinio susisiekimo maršrutų autobusais, kuriuose įrengtos tik sėdimosios vietos, nemokamai vežtis vieną arba du vaikus iki 3 metų (imtinai) neužimant atskiros sėdimosios vietos;
 Straipsnio punkto pakeitimai:
 [Nr. XV-120](../pakeitimai/2025/XV-120.md), 2025-03-13, paskelbta TAR 2025-03-18, i. k. 2025-04414
+[Nr. XV-658](../pakeitimai/2025/XV-658.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22529
 
 4) važiuoti to paties vežėjo ar jų susitarimu kitomis transporto priemonėmis su tuo pačiu bilietu į tą patį paskirties punktą, kai biliete nurodyta transporto priemonė dėl kokių nors priežasčių negali važiuoti, ir nemokėti priemokos už pakeistą patogesnę transporto priemonę, tačiau gauti bilieto kainos skirtumą, jeigu transporto priemonė pakeista į mažiau patogią, negu buvo nurodyta keleivio biliete, o vežėjui nepateikus kitos transporto priemonės, gauti atitinkamą kompensaciją Keleivių ir bagažo vežimo taisyklėse nustatyta tvarka;
 
@@ -1595,9 +1623,10 @@ Straipsnio dalies pakeitimai:
 Pakeistas straipsnio pavadinimas:
 [Nr. XI-2380](../pakeitimai/2012/XI-2380.md), 2012-11-08, Žin., 2012, Nr. 135-6868 (2012-11-22), i. k. 1121010ISTA0XI-2380
 
-1. Vežėjas, pažeidęs keleivio, bagažo ar krovinio vežimo terminus (išskyrus keleivio vežimą miesto ir priemiesčio maršrutais), privalo atlyginti keleiviui, krovinio siuntėjui arba gavėjui turėtus nuostolius, atsiradusius dėl transporto priemonės vėlavimo, jeigu sutartyje nebuvo numatyta atsakomybė netesybomis. Negautos pajamos neatlyginamos.
+1. Vežėjas, pažeidęs keleivio, bagažo ar krovinio vežimo terminus (išskyrus keleivio vežimą miesto ir priemiestinio susisiekimo maršrutais), privalo atlyginti keleiviui, krovinio siuntėjui arba gavėjui turėtus nuostolius, atsiradusius dėl transporto priemonės vėlavimo, jeigu sutartyje nebuvo numatyta atsakomybė netesybomis. Negautos pajamos neatlyginamos.
 Straipsnio dalies pakeitimai:
 [Nr. XI-2380](../pakeitimai/2012/XI-2380.md), 2012-11-08, Žin., 2012, Nr. 135-6868 (2012-11-22), i. k. 1121010ISTA0XI-2380
+[Nr. XV-658](../pakeitimai/2025/XV-658.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22529
 
 2. Vežimo terminas laikomas nepraleistu, jeigu vežėjas savo įsipareigojimo negalėjo įvykdyti dėl nenugalimos jėgos, transporto priemonės gedimo, gresiančio keleivių sveikatai ar gyvybei, šalinimo arba kitokių nuo vežėjo nepriklausančių aplinkybių.
 
@@ -1846,3 +1875,8 @@ Lietuvos Respublikos kelių transporto kodekso 9 straipsnio ir priedo pakeitimo 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-659](../pakeitimai/2025/XV-659.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22530
 Lietuvos Respublikos kelių transporto kodekso 8-1, 11, 16, 17-1, 18, 18-2 straipsnių pakeitimo ir Kodekso papildymo 18-2 straipsniu įstatymo Nr. XIV-1827 pavadinimo, 8 straipsnio pakeitimo ir 7 straipsnio pripažinimo netekusiu galios įstatymas
+
+28.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-658](../pakeitimai/2025/XV-658.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22529
+Lietuvos Respublikos kelių transporto kodekso 4, 7, 8-2, 11, 13, 16, 17-1, 18, 18-1, 18-2, 20, 21 ir 47 straipsnių pakeitimo įstatymas
