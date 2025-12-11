@@ -65,17 +65,22 @@ Straipsnio pakeitimai:
 
 9) valstybės biudžeto pajamos, gautos iš saugumo įnašo;
 
-10) valstybės biudžeto pajamos, gautos iš nekilnojamojo turto mokesčio pagal Nekilnojamojo turto mokesčio įstatymo 13 straipsnio 3 dalį.
+10) valstybės biudžeto pajamos, gautos iš nekilnojamojo turto mokesčio pagal Nekilnojamojo turto mokesčio įstatymo 13 straipsnio 3 dalį;
+
+11) 80 procentų valstybės biudžeto pajamų, gautų už parduotus valstybinės žemės ūkio paskirties žemės sklypus.
+Papildyta straipsnio punktu:
+[Nr. XV-674](../../pakeitimai/2025/XV-674.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22564
 
 Straipsnio dalies pakeitimai:
 [Nr. XV-346](../../pakeitimai/2025/XV-346.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11760
 
 2. Valstybės gynybos fondo lėšos kaupiamos ir laikomos Krašto apsaugos ministerijos tvarkomoje Valstybės gynybos fondo sąskaitoje, kurią valstybės ižde finansų ministro nustatyta tvarka atidaro ir kurioje esančiomis lėšomis disponuoja Krašto apsaugos ministerija.
 
-3. Šio straipsnio 1 dalies 1, 3, 4, 6–10 punktuose nurodytas lėšas į Valstybės gynybos fondo sąskaitą perveda Lietuvos Respublikos finansų ministerija finansų ministro nustatyta tvarka.
+3. Šio straipsnio 1 dalies 1, 3, 4, 6–11 punktuose nurodytas lėšas į Valstybės gynybos fondo sąskaitą perveda Lietuvos Respublikos finansų ministerija finansų ministro nustatyta tvarka.
 Straipsnio dalies pakeitimai:
 [Nr. XV-154](../../pakeitimai/2025/XV-154.md), 2025-04-10, paskelbta TAR 2025-04-11, i. k. 2025-06428
 [Nr. XV-346](../../pakeitimai/2025/XV-346.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11760
+[Nr. XV-674](../../pakeitimai/2025/XV-674.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22564
 
 4. Šio straipsnio 1 dalies 2 ir 5 punktuose nurodytos įmokos mokamos ir kitos teisėtai gautos lėšos pervedamos į Valstybės gynybos fondo sąskaitą.
 
@@ -162,3 +167,8 @@ Lietuvos Respublikos valstybės gynybos fondo įstatymo Nr. XIV-2775 2, 4, 5 ir 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-631](../../pakeitimai/2025/XV-346.md), 2025-12-09, paskelbta TAR 2025-12-11, i. k. 2025-21240
 Lietuvos Respublikos valstybės gynybos fondo įstatymo Nr. XIV-2775 5 ir 7 straipsnių pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-674](../../pakeitimai/2025/XV-674.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22564
+Lietuvos Respublikos valstybės gynybos fondo įstatymo Nr. XIV-2775 4 straipsnio pakeitimo įstatymas
