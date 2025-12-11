@@ -328,9 +328,11 @@ Straipsnio pakeitimai:
 
 4) valstybės ir savivaldybių institucijos, įstaigos, tarnybos ar organizacijos;
 
-5) valstybės įmonė „Indėlių ir investicijų draudimas“;
+5) viešoji įstaiga „Indėlių ir investicijų draudimas“;
+Straipsnio punkto pakeitimai:
+[Nr. XV-630](../../pakeitimai/2025/XV-630.md), 2025-12-09, paskelbta TAR 2025-12-11, i. k. 2025-21239
 
-6) Europos ekonominių interesų grupės.
+6) Europos ekonominių interesų grupės;
 
 Straipsnio pakeitimai:
 Nr. IX-976, 2002-06-20, Žin., 2002, Nr. 65-2636 (2002-06-28)
@@ -2933,3 +2935,8 @@ Lietuvos Respublikos pelno mokesčio įstatymo Nr. IX-675 58 straipsnio pakeitim
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2774](../../pakeitimai/2024/XIV-2443.md), 2024-06-20, paskelbta TAR 2024-06-28, i. k. 2024-12078
 Lietuvos Respublikos pelno mokesčio įstatymo Nr. IX-675 5, 12, 17, 30, 33, 34, 35, 38-2, 41 ir 43 straipsnių pakeitimo ir Įstatymo papildymo 30-2 straipsniu įstatymas
+
+30.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-630](../../pakeitimai/2025/XV-630.md), 2025-12-09, paskelbta TAR 2025-12-11, i. k. 2025-21239
+Lietuvos Respublikos pelno mokesčio įstatymo Nr. IX-675 3 straipsnio pakeitimo įstatymas
