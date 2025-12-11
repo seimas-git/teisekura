@@ -1806,7 +1806,9 @@ Straipsnio pakeitimai:
 
 19. Žvalgybos pareigūnui, naudojančiam netarnybinį automobilį tarnybos reikmėms, kompensuojamos degalų įsigijimo ir automobilio amortizacijos išlaidos. Kompensuojamų išlaidų dydį ir kompensavimo atvejus, taip pat automobilio, naudojamo tarnybos reikmėms, nuomos ir veiklos nuomos išlaidų atlyginimo sąlygas, tvarką ir pareigų, kurias einantiems žvalgybos pareigūnams suteikiama teisė nuomotis automobilį, sąrašą nustato žvalgybos institucijos asignavimų valdytojo vadovas. Kompensuojamų išlaidų dydis negali viršyti 0,39 Valstybės duomenų agentūros paskutinį kartą paskelbto šalies ūkio vidutinio mėnesinio bruto darbo užmokesčio dydžio.
 
-20. Žvalgybos pareigūnui žvalgybos institucijos asignavimų valdytojo vadovo nustatyta tvarka apmokamos ar kompensuojamos važiavimo tarnybos tikslais keleivių vežimą vietinio (miesto ir priemiestinio) reguliaraus susisiekimo maršrutais vykdančiomis transporto priemonėmis išlaidos tais atvejais, kai toks važiavimas nėra laikomas komandiruote. Šioje dalyje nurodytos išlaidos neapmokamos ir nekompensuojamos, jeigu žvalgybos pareigūnas gauna šio straipsnio 19 dalyje nurodytą kompensaciją.
+20. Žvalgybos pareigūnui žvalgybos institucijos asignavimų valdytojo nustatyta tvarka apmokamos ar kompensuojamos važiavimo tarnybos tikslais reguliariaisiais reisais vietinio susisiekimo maršrutais išlaidos tais atvejais, kai toks važiavimas nėra laikomas komandiruote. Šioje dalyje nurodytos išlaidos neapmokamos ir nekompensuojamos, jeigu žvalgybos pareigūnas gauna šio straipsnio 19 dalyje nurodytą kompensaciją.
+Straipsnio dalies pakeitimai:
+[Nr. XV-665](../../pakeitimai/2025/XV-665.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22538
 
 21. Žvalgybos pareigūnams, kuriems užsienio valstybių ar tarptautinės karinės ar gynybos institucijos moka užmokestį už einamas pareigas ir (ar) skiria dienpinigius, šio straipsnio 5 dalyje nustatytos kompensacijos nemokamos.
 
@@ -2314,3 +2316,8 @@ Lietuvos Respublikos žvalgybos įstatymo Nr. VIII-1861 64-1 straipsnio pakeitim
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-740](../../pakeitimai/2025/XV-740.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00071
 Lietuvos Respublikos žvalgybos įstatymo Nr. VIII-1861 pakeitimo įstatymas
+
+27.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-665](../../pakeitimai/2025/XV-665.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22538
+Lietuvos Respublikos žvalgybos įstatymo Nr. VIII-1861 64-1 straipsnio pakeitimo įstatymas
