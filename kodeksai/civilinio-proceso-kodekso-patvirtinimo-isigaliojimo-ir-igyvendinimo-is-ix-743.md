@@ -7404,10 +7404,11 @@ Pareiškime turi būti nurodyta:
 
 Pareiškime turi būti pateikti duomenys apie vaiką, nurodyti šio Kodekso 498 straipsnio 1 punkte, taip pat:
 
-1) prašoma taikyti globos ar rūpybos forma ir jos pagrindimas, o tais atvejais, kai vaiko globėju ar rūpintoju rekomenduojama skirti vaikų globos (rūpybos) instituciją, taip pat duomenys apie priemones, kurios buvo panaudotos siekiant užtikrinti vaiko globą ar rūpybą šeimoje arba šeimynoje;
+1) prašoma taikyti globos ar rūpybos forma ir jos pagrindimas, o tais atvejais, kai vaiko globėja ar rūpintoja rekomenduojama skirti vaikų globos (rūpybos) instituciją, taip pat duomenys apie priemones, kurios buvo taikytos siekiant užtikrinti vaiko globą ar rūpybą šeimoje, globos centre arba šeimynoje;
 TAR pastaba. Iki įstatymo Nr. XII-2236 įsigaliojimo (2016-01-01) pradėtos bylos, nurodytos Lietuvos Respublikos civilinio proceso kodekso V dalies XXIX skyriuje ir XXX skyriaus antrajame skirsnyje, nagrinėjamos pagal iki šio įstatymo įsigaliojimo galiojusias Lietuvos Respublikos civilinio proceso kodekso nuostatas.
 Straipsnio punkto pakeitimai:
 [Nr. XII-2236](../pakeitimai/2015/XII-1567.md), 2015-12-22, paskelbta TAR 2015-12-30, i. k. 2015-21022
+[Nr. XV-668](../pakeitimai/2025/XV-668.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22542
 
 2) duomenys apie asmenį, kurį rekomenduojama skirti globėju ar rūpintoju (fizinio asmens – vardas, pavardė, asmens kodas, gimimo data ir vieta, gyvenamoji vieta, darbovietė, šeiminė ir materialinė padėtis, sveikatos būklė, giminystės ryšys ir santykiai su globos ar rūpybos reikalingu vaiku, moralinės ir kitokios savybės, jo galimybė būti globėju ar rūpintoju ir atlikti globėjo ar rūpintojo pareigas; juridinio asmens – kodas, kredito, mokėjimo ir (ar) elektroninių pinigų įstaigų rekvizitai, buveinė, finansinė būklė);
 Straipsnio punkto pakeitimai:
@@ -7461,7 +7462,9 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
-2. Apie bylos nagrinėjimą pranešama valstybinei vaiko teisių apsaugos institucijai, prokurorui, jeigu jis yra pareiškėjas, asmeniui, rekomenduojamam skirti globėju ar rūpintoju, kitiems asmenims, pareiškusiems sutikimą tapti to paties vaiko globėjais ar rūpintojais, taip pat suinteresuotiems asmenims.
+2. Apie bylos nagrinėjimą pranešama valstybinei vaiko teisių apsaugos institucijai, prokurorui, jeigu jis yra pareiškėjas, asmeniui, rekomenduojamam skirti globėju ar rūpintoju, kitiems asmenims, pareiškusiems norą tapti to paties vaiko globėjais ar rūpintojais, taip pat suinteresuotiems asmenims.
+Straipsnio dalies pakeitimai:
+[Nr. XV-668](../pakeitimai/2025/XV-668.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22542
 
 3. Byla nagrinėjama būtinai dalyvaujant prokurorui, jeigu jis yra pareiškėjas, valstybinės vaiko teisių apsaugos institucijos atstovui, kuris duoda išvadą teisme, ir asmeniui, kurį rekomenduojama skirti globėju ar rūpintoju.
 
@@ -11969,3 +11972,8 @@ Lietuvos Respublikos civilinio proceso kodekso 145, 648, 668, 688 ir 689 straips
 Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
 [Nr. KT66-N14/2025](../pakeitimai/2025/XV-615.md), 2025-12-04, paskelbta TAR 2025-12-04, i. k. 2025-20677
 Dėl Lietuvos Respublikos civilinio proceso kodekso 626 straipsnio 4 dalies (2024 m. gegužės 16 d. redakcija) atitikties Lietuvos Respublikos Konstitucijai
+
+71.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-668](../pakeitimai/2025/XV-668.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22542
+Lietuvos Respublikos civilinio proceso kodekso 499 ir 502 straipsnių pakeitimo įstatymas
