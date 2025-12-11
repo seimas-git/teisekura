@@ -74,7 +74,9 @@ Straipsnio naikinimas:
 
 8) krašto apsaugos sistemos ir užsienio valstybių ginkluotųjų pajėgų transporto priemonėmis;
 
-9) vietinio (miesto ir priemiestinio) reguliaraus susisiekimo maršrutais (nurodytais leidimuose) važiuojančiomis keleivinėmis transporto priemonėmis.
+9) vietinio susisiekimo maršrutais važiuojančiomis keleivinėmis transporto priemonėmis;
+Straipsnio punkto pakeitimai:
+[Nr. XV-662](../../pakeitimai/2025/XV-662.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22534
 
 10) Neteko galios nuo 2026-01-01
 Straipsnio punkto naikinimas:
@@ -271,6 +273,7 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XIV-1702](../../pakeitimai/2022/XIV-1702.md), 2022-12-20, paskelbta TAR 2022-12-29, i. k. 2022-27285
 [Nr. XV-663](../../pakeitimai/2025/XV-663.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22535
+[Nr. XV-662](../../pakeitimai/2025/XV-662.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22534
 
 5) juridinių asmenų, turinčių Kuršių nerijoje registruotą buveinę, transporto priemonių ir darbuotojų;
 
@@ -743,3 +746,8 @@ Lietuvos Respublikos kelių priežiūros ir plėtros programos finansavimo įsta
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-737](../../pakeitimai/2025/XV-737.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23028
 Lietuvos Respublikos Kelių priežiūros ir plėtros programos finansavimo įstatymo Nr. VIII-2032 9 straipsnio pakeitimo įstatymas
+
+31.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-662](../../pakeitimai/2025/XV-662.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22534
+Lietuvos Respublikos kelių priežiūros ir plėtros programos finansavimo įstatymo Nr. VIII-2032 6 ir 9 straipsnių pakeitimo įstatymas
