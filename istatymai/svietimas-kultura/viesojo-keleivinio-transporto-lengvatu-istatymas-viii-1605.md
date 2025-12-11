@@ -43,7 +43,9 @@ BENDROSIOS NUOSTATOS
 
 2. Šiame įstatyme numatytos viešojo keleivinio transporto lengvatos teikiamos vykstantiesiems viešuoju keleiviniu transportu:
 
-1) reguliariaisiais reisais autobusais ir troleibusais;
+1) reguliariaisiais reisais tolimojo ir vietinio susisiekimo maršrutais;
+Straipsnio punkto pakeitimai:
+[Nr. XV-660](../../pakeitimai/2025/XV-660.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22531
 
 2) keleiviniais traukiniais vietiniais maršrutais 2 ir 3 klasės vagonuose;
 
@@ -98,7 +100,9 @@ Savivaldybės, kurių teritorijose yra švietimo įstaigų ir kitų šiame strai
 
 10) asmenys, kurie būtinosios karinės tarnybos ar karinių mokymų sovietinėje armijoje metu atliko tarnybą Afganistane.
 
-2. Įsigyti važiavimo bilietą vykti viešuoju keleiviniu transportu vietinio (miesto ar priemiestinio) susisiekimo maršrutais su 80 procentų nuolaida turi teisę:
+2. Įsigyti važiavimo bilietą vykti viešuoju keleiviniu transportu vietinio susisiekimo maršrutais su 80 procentų nuolaida turi teisę:
+Straipsnio dalies pakeitimai:
+[Nr. XV-660](../../pakeitimai/2025/XV-660.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22531
 
 1) vaikai iki 7 metų (imtinai), užimantys atskirą sėdimąją ar miegamąją vietą;
 
@@ -112,7 +116,9 @@ Savivaldybės, kurių teritorijose yra švietimo įstaigų ir kitų šiame strai
 
 1. Įsigyti važiavimo bilietą vykti viešuoju keleiviniu transportu su 50 procentų nuolaida turi teisę asmenys, kuriems nustatytas 30–55 procentų dalyvumo lygis (iki 2023 m. gruodžio 31 d.  nustatytas 30–55 procentų darbingumo lygis arba vidutinių specialiųjų poreikių lygis arba iki 2005 m. birželio 30 d. pripažinti II grupės invalidais).
 
-2. Įsigyti važiavimo bilietą vykti viešuoju keleiviniu transportu vietinio (miesto ar priemiestinio) susisiekimo maršrutais su 50 procentų nuolaida turi teisę asmenys nuo 70 iki 80 metų.
+2. Įsigyti važiavimo bilietą vykti viešuoju keleiviniu transportu vietinio susisiekimo maršrutais su 50 procentų nuolaida turi teisę asmenys nuo 70 iki 80 metų.
+Straipsnio dalies pakeitimai:
+[Nr. XV-660](../../pakeitimai/2025/XV-660.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22531
 
 3. Įsigyti važiavimo bilietą vykti viešuoju keleiviniu transportu, išskyrus viešąjį keleivinį transportą, nurodytą šio įstatymo 6 straipsnio 2 dalyje, su 50 procentų nuolaida turi teisę:
 
@@ -149,9 +155,13 @@ Vežėjų išlaidos (negautos pajamos), susijusios su viešojo keleivinio transp
 
 2) išlaidos, patirtos dėl šio įstatymo 6 straipsnio 1 dalyje ir 7 straipsnyje nustatytų lengvatų, taikomų asmenims, vykstantiems vidaus vandenų laivais, – iš savivaldybių, kuriose įregistruotos šių vežėjų įmonės, biudžetų;
 
-3) išlaidos, patirtos dėl šio įstatymo 6 straipsnio 1 dalyje ir 7 straipsnyje nustatytų lengvatų, taikomų asmenims, vykstantiems tolimojo susisiekimo maršrutais autobusais, – iš valstybės biudžeto;
+3) išlaidos, patirtos dėl šio įstatymo 6 straipsnio 1 dalyje ir 7 straipsnyje nustatytų lengvatų, taikomų asmenims, vykstantiems tolimojo susisiekimo maršrutais, – iš valstybės biudžeto;
+Straipsnio punkto pakeitimai:
+[Nr. XV-660](../../pakeitimai/2025/XV-660.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22531
 
-4) išlaidos, patirtos dėl šio įstatymo 6 ir 7 straipsniuose nustatytų lengvatų, taikomų asmenims, vykstantiems autobusais ir troleibusais vietinio (miesto ar priemiestinio) susisiekimo maršrutais, – iš savivaldybių biudžetų; jeigu keleiviai vežami per gretimų savivaldybių (įskaitant miestų savivaldybes) teritorijas, – iš šių savivaldybių biudžetų solidariai pagal tarpusavio susitarimą.
+4) išlaidos, patirtos dėl šio įstatymo 6 ir 7 straipsniuose nustatytų lengvatų, taikomų asmenims, vykstantiems vietinio susisiekimo maršrutais, – iš savivaldybių biudžetų; jeigu keleiviai vežami per gretimų savivaldybių (įskaitant miestų savivaldybes) teritorijas, – iš šių savivaldybių biudžetų solidariai pagal tarpusavio susitarimą.
+Straipsnio punkto pakeitimai:
+[Nr. XV-660](../../pakeitimai/2025/XV-660.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22531
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
@@ -300,3 +310,8 @@ Lietuvos Respublikos transporto lengvatų įstatymo Nr. VIII-1605 7 ir 7-1 strai
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-119](../../pakeitimai/2025/XV-119.md), 2025-03-13, paskelbta TAR 2025-03-18, i. k. 2025-04413
 Lietuvos Respublikos transporto lengvatų įstatymo Nr. VIII-1605 pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-660](../../pakeitimai/2025/XV-660.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22531
+Lietuvos Respublikos viešojo keleivinio transporto lengvatų įstatymo Nr. VIII-1605 3, 6, 7 ir 9 straipsnių pakeitimo įstatymas
