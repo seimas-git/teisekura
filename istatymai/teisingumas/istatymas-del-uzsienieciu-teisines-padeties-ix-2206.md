@@ -1046,10 +1046,11 @@ Straipsnio dalies pakeitimai:
 
 2. Skiriant atstovą nelydimam nepilnamečiam užsieniečiui, į teismą dėl teismo leidimo paimti vaiką iš jo atstovų pagal įstatymą nesikreipiama.
 
-3. Jeigu nelydimo nepilnamečio užsieniečio atstovu paskiriamas juridinis asmuo, jis ne vėliau kaip kitą darbo dieną nuo savivaldybės mero potvarkio dėl vaiko laikinosios globos (rūpybos) nustatymo priėmimo dienos paskiria atsakingą darbuotoją, kuris vykdo nelydimo nepilnamečio užsieniečio atstovo pareigas.
-TAR pastaba. 3 dalies nuostatos pradedamos taikyti, kai 2023 m. naujai išrinktos savivaldybių tarybos susirenka į pirmuosius posėdžius. Iki pirmųjų 2023 m. naujai išrinktų savivaldybių tarybų posėdžių taikomos iki šio įstatymo įsigaliojimo dienos galiojusios Lietuvos Respublikos įstatymo „Dėl užsieniečių teisinės padėties“ nuostatos.
+3. Jeigu nelydimo nepilnamečio užsieniečio atstovu paskiriamas juridinis asmuo, jis ne vėliau kaip kitą darbo dieną nuo Valstybės vaiko teisių apsaugos ir įvaikinimo tarnybos prie Socialinės apsaugos ir darbo ministerijos sprendimo dėl vaiko laikinosios globos (rūpybos) nustatymo priėmimo dienos paskiria atsakingą darbuotoją, kuris vykdys nelydimo nepilnamečio užsieniečio atstovo pareigas.
+TAR pastaba. Iki 2026 m. balandžio 30 d. pradėtos nelydimo nepilnamečio užsieniečio atstovo skyrimo procedūros baigiamos pagal Lietuvos Respublikos įstatyme „Dėl užsieniečių teisinės padėties“ nustatytą teisinį reguliavimą, galiojusį iki 2026-04-30.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1852](../../pakeitimai/2015/XI-392--2015-03-01.md), 2023-03-28, paskelbta TAR 2023-03-30, i. k. 2023-05756
+[Nr. XV-671](../../pakeitimai/2025/XV-671.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22549
 
 4. Nelydimi nepilnamečiai užsieniečiai, neatsižvelgiant į jų buvimo Lietuvos Respublikos teritorijoje teisėtumą, turi šias teises:
 
@@ -5555,3 +5556,8 @@ Lietuvos Respublikos įstatymo „Dėl užsieniečių teisinės padėties“ Nr.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-3159](../../pakeitimai/2024/XIV-3159.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20394
 Lietuvos Respublikos įstatymo „Dėl užsieniečių teisinės padėties“ Nr. IX-2206 1 ir 44 straipsnių pakeitimo įstatymas
+
+41.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-671](../../pakeitimai/2025/XV-671.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22549
+Lietuvos Respublikos įstatymo „Dėl užsieniečių teisinės padėties“ Nr. IX-2206 32 straipsnio pakeitimo įstatymas
