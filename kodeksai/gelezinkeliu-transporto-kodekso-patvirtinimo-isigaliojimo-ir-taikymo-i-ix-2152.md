@@ -1333,6 +1333,22 @@ Straipsnio pakeitimai:
 Papildyta straipsniu:
 [Nr. XIV-772](../pakeitimai/2021/XIV-632.md), 2021-12-14, paskelbta TAR 2021-12-28, i. k. 2021-27357
 
+254 straipsnis. Užmokesčio už minimalųjį prieigos paketą nuolaidos
+
+1. Siekdamas paskatinti naujų vežimo geležinkelių transportu paslaugų teikimą Lietuvos Respublikos geležinkelių tinkle ir (arba) padidinti naudojimąsi konkrečiomis geležinkelių linijomis, kuriose geležinkelių transporto eismo intensyvumas yra mažesnis nei viešosios geležinkelių infrastruktūros valdytojo nustatyta ir Tinklo nuostatuose nurodyta mažo geležinkelių transporto eismo intensyvumo reikšmė, viešosios geležinkelių infrastruktūros valdytojas gali geležinkelio įmonėms (vežėjams) taikyti fiksuoto dydžio užmokesčio už minimalųjį prieigos paketą sudarančių įmokų, išskyrus įmokas, kurios apskaičiuojamos taikant šio Kodekso 25 straipsnio 3 dalyje nurodytą reikalavimą, tarifų nuolaidas (toliau – nuolaidos).
+
+2. Naujomis vežimo geležinkelių transportu paslaugomis laikomos vežimo geležinkelių transportu paslaugos viešosios geležinkelių infrastruktūros valdytojo nurodytuose geležinkelių transporto rinkos segmentuose, kuriuose geležinkelio įmonės (vežėjai) iš viso nevykdė vežimo geležinkelių transportu veiklos arba ją vykdė daugiau kaip prieš tris tarnybinio traukinių tvarkaraščio galiojimo laikotarpius, arba ją vykdo ne ilgiau kaip tris tarnybinio traukinių tvarkaraščio galiojimo laikotarpius iš eilės.
+
+3. Nuolaidos naujoms vežimo geležinkelių transportu paslaugoms paskatinti gali būti taikomos ne ilgiau kaip tris tarnybinio traukinių tvarkaraščio galiojimo laikotarpius.
+
+4. Jeigu viešosios geležinkelių infrastruktūros valdytojas nusprendžia taikyti nuolaidas, vienodo dydžio nuolaidos turi būti taikomos be diskriminacijos visoms geležinkelio įmonėms (vežėjams), teikiančioms tokias pat vežimo geležinkelių transportu paslaugas geležinkelių infrastruktūros valdytojo nurodytuose segmentuose.
+
+5. Nuolaidų dydžius ir jų taikymo tvarką viešosios geležinkelių infrastruktūros valdytojas turi nurodyti Tinklo nuostatuose ne vėliau kaip prieš 12 mėnesių iki tarnybinio traukinių tvarkaraščio, kurio metu būtų taikomos nuolaidos, įsigaliojimo dienos.
+TAR pastaba. Taikoma 2025–2026 m. ir vėlesniais tarnybinio traukinių tvarkaraščio galiojimo laikotarpiais
+
+Papildyta straipsniu:
+[Nr. XV-390](../pakeitimai/2025/XV-389.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12144
+
 26 straipsnis. Viešosios geležinkelių infrastruktūros techninė priežiūra ir geležinkelių transporto eismas
 
 1. Viešosios geležinkelių infrastruktūros valdytojas geležinkelių transporto eismo valdymą ir viešosios geležinkelių infrastruktūros techninę priežiūrą planuoja skaidriai, laikydamasis nediskriminavimo principo, ir taip, kad joks interesų konfliktas neturėtų poveikio darbuotojams, atsakingiems už sprendimų dėl šių funkcijų priėmimą.
