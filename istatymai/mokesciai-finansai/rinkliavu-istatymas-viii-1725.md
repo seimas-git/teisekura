@@ -265,7 +265,9 @@ Straipsnio pakeitimai:
 
 1. Valstybės rinkliava yra mokėjimo dieną galiojančio dydžio ir mokama iki institucijų teikiamų paslaugų suteikimo momento, išskyrus šio straipsnio 2 ir 3 dalyse nurodytus atvejus.
 
-2. Kai įstatymuose, Europos Sąjungos reglamentuose ar sprendimuose, reglamentuojančiuose dokumento (leidimo, licencijos, liudijimo, teikimo, atestato, sprendimo, sertifikato, pažymėjimo ar panašiai), reikalingo tam tikrai ūkinei veiklai pradėti ar vykdyti, išdavimą, įrašymą ar įsirašymą į sąrašą, registrą ar valstybės informacinę sistemą, kuriuo įgyjama teisė pradėti ar vykdyti tam tikrą ūkinę veiklą, privalomą informacijos pateikimą prieš pradedant teisėtai vykdyti ūkinę veiklą, taip pat kitokį leidimo vykdyti ūkinę veiklą suteikimą (toliau – leidimas vykdyti ūkinę veiklą), nustatyta, kad leidimas vykdyti ūkinę veiklą laikomas išduotu asmeniui kitą dieną nuo pranešimo ar kito dokumento apie ketinimą vykdyti veiklą (toliau – pranešimas) pateikimo institucijai dienos arba nuo pranešime nurodytos dienos, jeigu ji yra vėlesnė negu pranešimo pateikimo institucijai diena, valstybės rinkliava turi būti sumokama iki pranešimo pateikimo momento.
+2. Kai įstatymuose, Europos Sąjungos reglamentuose ar sprendimuose, reglamentuojančiuose dokumento (leidimo, licencijos, liudijimo, teikimo, atestato, sprendimo, sertifikato, pažymėjimo ar panašiai), reikalingo tam tikrai ūkinei veiklai pradėti ar vykdyti, išdavimą, įrašymą ar įsirašymą į sąrašą ar informacines sistemas, kuriuo įgyjama teisė pradėti ar vykdyti tam tikrą ūkinę veiklą, privalomą informacijos pateikimą prieš pradedant teisėtai vykdyti ūkinę veiklą, taip pat kitokį leidimo vykdyti ūkinę veiklą suteikimą (toliau – leidimas vykdyti ūkinę veiklą), nustatyta, kad leidimas vykdyti ūkinę veiklą laikomas išduotu asmeniui kitą dieną nuo pranešimo ar kito dokumento apie ketinimą vykdyti veiklą (toliau – pranešimas) pateikimo institucijai dienos arba nuo pranešime nurodytos dienos, jeigu ji yra vėlesnė negu pranešimo pateikimo institucijai diena, valstybės rinkliava turi būti sumokama iki pranešimo pateikimo momento.
+Straipsnio dalies pakeitimai:
+[Nr. XV-623](../../pakeitimai/2025/XV-623.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20826
 
 3. Kai pagal institucijų teikiamas paslaugas reglamentuojančius įstatymus, Europos Sąjungos reglamentus ar sprendimus valstybės rinkliavos dydis yra apskaičiuojamas tik suteikus paslaugą, valstybės rinkliava sumokama per 10 darbo dienų nuo institucijos pranešimo ar kito dokumento, kuriame nurodytas valstybės rinkliavos dydis, išsiuntimo asmeniui dienos.
 
@@ -309,7 +311,9 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XV-388](../../pakeitimai/2025/XV-388.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12141
 
-5) leidimo įvažiuoti mechaninėmis transporto priemonėmis į valstybės saugomas teritorijas, savivaldybių įsteigtus saugomus draustinius, jų paskelbtų kraštovaizdžio objektų teritorijas ir nustatytas vietinės reikšmės apsaugines zonas išdavimą (išskyrus važiavimą per šias teritorijas valstybinės reikšmės keliais, naudojimąsi jų statiniais, stovėjimo ir poilsio aikštelėmis, terminalais ir pasienio kontrolės punktais; šios išimtys netaikomos Neringos miestui);
+5) leidimo įvažiuoti mechaninėmis transporto priemonėmis į valstybės saugomas teritorijas, savivaldybių įsteigtus saugomus draustinius, jų paskelbtų kraštovaizdžio objektų teritorijas išdavimą (išskyrus važiavimą per šias teritorijas valstybinės reikšmės keliais, naudojimąsi jų statiniais, stovėjimo ir poilsio aikštelėmis, terminalais ir pasienio kontrolės punktais; šios išimtys netaikomos Neringos miestui);
+Straipsnio punkto pakeitimai:
+[Nr. XV-623](../../pakeitimai/2025/XV-623.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20826
 
 6) naudojimąsi savivaldybės tarybos nustatytomis vietomis automobiliams statyti (išskyrus vietas automobiliams statyti prie valstybinės reikšmės kelių, 5–15 m pažymėtoje atkarpoje prie valstybės įstaigų, institucijų ir tarnybų, taip pat vietas, kurias nustato Vyriausybė, atsižvelgdama į saugumą, tarptautinį protokolą ar kitus viešuosius interesus užtikrinančius reikalavimus; taip pat išskyrus automobilių, kuriuos vairuoja ar kuriais vežami asmenys su negalia, turintys jiems išduotą asmens su negalia automobilio statymo kortelę (savivaldybės taryba gali nustatyti šios išimties taikymo sąlygas ir tvarką), ir mokyklinių autobusų statymą savivaldybės tarybos nustatytose nerezervuotose mokamose vietose automobiliams statyti ir Lietuvos Respublikos vadovybės apsaugos tarnybos transporto priemonių, naudojamų saugomų asmenų ir (ar) saugomų objektų apsaugai, statymą);
 Straipsnio punkto pakeitimai:
@@ -336,9 +340,13 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XII-1669](../../pakeitimai/2015/XII-1669.md), 2015-05-07, paskelbta TAR 2015-05-20, i. k. 2015-07660
 
-12) naudojimąsi savivaldybės tarybos nustatytomis vietomis vidaus vandenų transporto priemonėms švartuoti ar stovėti (kai vidaus vandenų transporto priemonė iškeliama ant kranto), išskyrus vidaus vandenų transporto priemonių švartavimą (stovėjimą) vidaus vandenų uostuose ir (ar) prieplaukose, kurie yra valstybės ar privatūs.
+12) naudojimąsi savivaldybės tarybos nustatytomis vietomis vidaus vandenų transporto priemonėms švartuoti ar stovėti (kai vidaus vandenų transporto priemonė iškeliama ant kranto), išskyrus vidaus vandenų transporto priemonių švartavimą (stovėjimą) vidaus vandenų uostuose ir (ar) prieplaukose, kurie yra valstybės ar privatūs;
 Papildyta straipsnio punktu:
 [Nr. XIV-2871](../../pakeitimai/2024/XIV-2552.md), 2024-06-27, paskelbta TAR 2024-07-05, i. k. 2024-12656
+
+13) įvažiavimą į savivaldybės tarybos nustatytą mažos taršos zoną.
+Papildyta straipsnio punktu:
+[Nr. XV-623](../../pakeitimai/2025/XV-623.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20826
 
 2. Iš vietinės rinkliavos mokėtojo negali būti reikalaujama atlyginti už objektą, už kurį pagal šį įstatymą nustatyta vietinė rinkliava, kitaip negu sumokant vietinę rinkliavą.
 
@@ -492,11 +500,13 @@ priedas
 
 ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
-2009 m. liepos 13 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 810/2009, nustatantis Bendrijos vizų kodeksą (Vizų kodeksas), su paskutiniais pakeitimais, padarytais 2019 m. birželio 20 d. Europos Parlamento ir Tarybos reglamentu (ES) 2019/1155.
-Įstatymas papildytas priedu:
-[Nr. XII-608](../../pakeitimai/2013/XII-608.md), 2013-11-21, Žin., 2013, Nr. 124-6284 (2013-12-05)
+2009 m. liepos 13 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 810/2009, nustatantis Bendrijos vizų kodeksą (Vizų kodeksas), su paskutiniais pakeitimais, padarytais 2023 m. lapkričio 22 d. Europos Parlamento ir Tarybos reglamentu (ES) 2023/2667.
+
+_____________________
+
 Priedo pakeitimai:
 [Nr. XIII-2973](../../pakeitimai/2020/XIII-2477.md), 2020-05-21, paskelbta TAR 2020-06-04, i. k. 2020-12204
+[Nr. XV-623](../../pakeitimai/2025/XV-623.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20826
 
 Pakeitimai:
 
@@ -712,3 +722,8 @@ Lietuvos Respublikos rinkliavų įstatymo Nr. VIII-1725 11 ir 13 straipsnių pak
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-388](../../pakeitimai/2025/XV-388.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12141
 Lietuvos Respublikos rinkliavų įstatymo Nr. VIII-1725 11 straipsnio pakeitimo įstatymas
+
+25.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-623](../../pakeitimai/2025/XV-623.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20826
+Lietuvos Respublikos rinkliavų įstatymo Nr. VIII-1725 9, 11 straipsnių ir priedo pakeitimo įstatymas
