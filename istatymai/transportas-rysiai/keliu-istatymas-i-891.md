@@ -404,6 +404,7 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XII-899](../../pakeitimai/2014/XII-899.md), 2014-05-15, paskelbta TAR 2014-05-27, i. k. 2014-05728
 [Nr. XIII-3421](../../pakeitimai/2022/XIII-3421.md), 2020-11-10, paskelbta TAR 2020-11-18, i. k. 2020-24273
+[Nr. XV-635](../../pakeitimai/2025/XV-112.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21468
 
 18 straipsnis. Eismo ribojimas
 
@@ -776,3 +777,18 @@ Lietuvos Respublikos kelių įstatymo Nr. I-891 17 straipsnio pakeitimo įstatym
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-376](../../pakeitimai/2025/XV-376.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12031
 Lietuvos Respublikos kelių įstatymo Nr. I-891 2, 4, 5, 7, 10, 13, 16, 18 ir 20 straipsnių, trečiojo skirsnio pavadinimo, priedo pakeitimo ir Įstatymo papildymo 17-1, 18-1, 20-1 straipsniais, 1, 2 ir 3 priedais įstatymas
+
+33.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-112](../../pakeitimai/2025/XV-112.md), 2025-01-14, paskelbta TAR 2025-01-21, i. k. 2025-00691
+Lietuvos Respublikos kelių įstatymo Nr. I-891 3, 4, 9 ir 20 straipsnių pakeitimo įstatymas
+
+34.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-377](../../pakeitimai/2025/XV-112.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12032
+Lietuvos Respublikos kelių įstatymo Nr. I-891 3, 4, 9 ir 20 straipsnių pakeitimo įstatymo Nr. XV-112 3 ir 4 straipsnių pakeitimo įstatymas
+
+35.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-635](../../pakeitimai/2025/XV-112.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21468
+Lietuvos Respublikos kelių įstatymo Nr. I-891 17 straipsnio pakeitimo įstatymo Nr. XIII-3421 2 straipsnio pakeitimo įstatymas
