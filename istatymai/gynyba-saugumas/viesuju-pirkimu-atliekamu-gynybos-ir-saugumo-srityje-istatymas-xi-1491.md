@@ -27,9 +27,10 @@ BENDROSIOS NUOSTATOS
 
 4. Šio įstatymo nuostatos suderintos su šio įstatymo 4 priede nurodytais Europos Sąjungos teisės aktais.
 
-5. Atliekant šio įstatymo reglamentuojamus pirkimus, laikomasi Sutarties dėl Europos Sąjungos veikimo 346 straipsnio nuostatų. Sprendimą, ar yra Sutarties dėl Europos Sąjungos veikimo 346 straipsnio 1 dalies b punkte nurodytos aplinkybės ir yra būtina netaikyti šio įstatymo nuostatų bei kokią karinę įrangą būtina įsigyti siekiant apsaugoti esminius valstybės saugumo interesus, priima Lietuvos Respublikos Vyriausybė, įvertinusi Lietuvos Respublikos krašto apsaugos ministerijos pateiktą pagrindimą.
+5. Atliekant šio įstatymo reglamentuojamus pirkimus, laikomasi Sutarties dėl Europos Sąjungos veikimo 346 straipsnio nuostatų. Sprendimą, ar yra Sutarties dėl Europos Sąjungos veikimo 346 straipsnio 1 dalies b punkte nurodytos aplinkybės ir yra būtina netaikyti šio įstatymo nuostatų bei kokią karinę įrangą arba kokias tiesiogiai su karine įranga susijusias paslaugas, arba kokius tiesiogiai su karine įranga susijusius darbus būtina įsigyti siekiant apsaugoti esminius valstybės saugumo interesus, priima Lietuvos Respublikos Vyriausybė, įvertinusi Lietuvos Respublikos krašto apsaugos ministerijos pateiktą pagrindimą.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2648](../../pakeitimai/2024/XIV-2648.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09686
+[Nr. XV-684](../../pakeitimai/2025/XV-684.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22574
 
 2 straipsnis. Įstatymo taikymo sritis
 
@@ -2233,3 +2234,8 @@ Lietuvos Respublikos viešųjų pirkimų, atliekamų gynybos ir saugumo srityje,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-3148](../../pakeitimai/2024/XIV-3148.md), 2024-11-12, paskelbta TAR 2024-11-20, i. k. 2024-20206
 Lietuvos Respublikos viešųjų pirkimų, atliekamų gynybos ir saugumo srityje, įstatymo Nr. XI-1491 34 straipsnio pakeitimo įstatymas
+
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-684](../../pakeitimai/2025/XV-684.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22574
+Lietuvos Respublikos viešųjų pirkimų, atliekamų gynybos ir saugumo srityje, įstatymo Nr. XI-1491 1 straipsnio pakeitimo įstatymas
