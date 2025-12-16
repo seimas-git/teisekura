@@ -56,9 +56,13 @@ b) A2 lygio – pareigybės, kurioms būtinas ne žemesnis kaip aukštasis unive
 
 2) B lygio – pareigybės, kurioms būtinas ne žemesnis kaip aukštesnysis išsilavinimas, įgytas iki 2009 metų, ar specialusis vidurinis išsilavinimas, įgytas iki 1995 metų;
 
-3) C lygio – pareigybės, kurioms būtinas ne žemesnis kaip vidurinis išsilavinimas ir (ar) įgyta profesinė kvalifikacija;
+3) C lygio – pareigybės, kurioms būtinas ne žemesnis kaip vidurinis išsilavinimas ir (ar) įgyta kvalifikacija;
+Straipsnio punkto pakeitimai:
+[Nr. XV-682](../../pakeitimai/2025/XV-682.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22571
 
-4) D lygio – pareigybės, kurioms netaikomi išsilavinimo ar profesinės kvalifikacijos reikalavimai.
+4) D lygio – pareigybės, kurioms netaikomi išsilavinimo ar kvalifikacijos reikalavimai.
+Straipsnio punkto pakeitimai:
+[Nr. XV-682](../../pakeitimai/2025/XV-682.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22571
 
 3 straipsnis. Pareigybių grupės
 
@@ -102,7 +106,9 @@ b) jeigu mokiniai ugdomi pagal profesinio mokymo ir neformaliojo švietimo progr
 
 3) konkretus pareigybės lygis;
 
-4) specialieji reikalavimai, keliami šias pareigas einančiam darbuotojui (išsilavinimas, darbo patirtis, profesinė kvalifikacija ar kiti specialieji reikalavimai);
+4) specialieji reikalavimai, keliami šias pareigas einančiam darbuotojui (išsilavinimas, darbo patirtis, kvalifikacija ar kiti specialieji reikalavimai);
+Straipsnio punkto pakeitimai:
+[Nr. XV-682](../../pakeitimai/2025/XV-682.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22571
 
 5) pareigybei priskirtos funkcijos.
 
@@ -143,39 +149,53 @@ Straipsnio dalies pakeitimai:
 [Nr. XIV-2836](../../pakeitimai/2024/XIV-2836.md), 2024-06-25, paskelbta TAR 2024-07-05, i. k. 2024-12631
 [Nr. XIV-2865](../../pakeitimai/2024/XIV-2865.md), 2024-06-27, paskelbta TAR 2024-07-05, i. k. 2024-12650
 
-2. Pareiginės algos koeficiento vienetas yra Lietuvos Respublikos pareiginės algos (atlyginimo) bazinio dydžio nustatymo ir asignavimų darbo užmokesčiui perskaičiavimo įstatyme nustatytas pareiginės algos (atlyginimo) bazinis dydis. Pareiginė alga apskaičiuojama pareiginės algos koeficientą dauginant iš pareiginės algos (atlyginimo) bazinio dydžio.
+2. Pareiginės algos koeficiento vienetas yra Lietuvos Respublikos pareiginės algos (atlyginimo) bazinio dydžio nustatymo įstatyme nustatytas pareiginės algos (atlyginimo) bazinis dydis. Pareiginė alga apskaičiuojama pareiginės algos koeficientą dauginant iš pareiginės algos (atlyginimo) bazinio dydžio.
+Straipsnio dalies pakeitimai:
+[Nr. XV-682](../../pakeitimai/2025/XV-682.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22571
 
 3. Darbininkų pareiginė alga negali būti mažesnė negu MMA.
 
-4. A1 lygio pareigybių pareiginės algos koeficientai darbo apmokėjimo sistemoje didinami 20 procentų, palyginti su to paties lygmens (pakopos) pareigybėmis, kurių pagal pareigybės aprašymą priskirtoms funkcijoms atlikti magistro kvalifikacinio laipsnio nereikalaujama (išskyrus biudžetinių įstaigų vadovus).
+4. A1 lygio pareigybių pareiginės algos koeficientai darbo apmokėjimo sistemoje nustatyta tvarka didinami 20 procentų, palyginti su to paties lygmens (pakopos) pareigybėmis, kurių pagal pareigybės aprašymą priskirtoms funkcijoms atlikti magistro kvalifikacinio laipsnio nereikalaujama (išskyrus biudžetinių įstaigų vadovus). Jeigu įstaigoje nėra kitų to paties lygmens (pakopos) pareigybių, su kuriomis galėtų būti lyginamos A1 lygio pareigybės, A1 lygio pareigybių pareiginės algos koeficientai darbo apmokėjimo sistemoje nustatyta tvarka didinami 20 procentų, palyginti su žemesnio lygmens (pakopos) pareigybėmis.
 Straipsnio dalies pakeitimai:
 [Nr. XV-82](../../pakeitimai/2024/XIV-2865.md), 2024-12-19, paskelbta TAR 2024-12-23, i. k. 2024-23077
+[Nr. XV-682](../../pakeitimai/2025/XV-682.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22571
 
-5. Socialinių paslaugų srities darbuotojų šio įstatymo 1 priede nustatyti minimalūs pareiginės algos koeficientai didinami 21 procentu.
+5. Šio įstatymo 1 priede nustatyti minimalūs pareiginės algos koeficientai socialinių paslaugų srities darbuotojams didinami 21 procentu, treneriams – 7,65 procento.
+Straipsnio dalies pakeitimai:
+[Nr. XV-682](../../pakeitimai/2025/XV-682.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22571
 
 6. Nustatant pareiginės algos koeficientą, papildomai įvertinamas nacionalinių, valstybinių ir savivaldybių kultūros ir meno įstaigų aukščiausio profesinio meninio lygio kultūros ir meno darbuotojų nacionaliniu ir tarptautiniu mastu įgytas pripažinimas, Vyriausybės ar jos įgaliotos institucijos nustatytas tam tikrų profesijų atstovų trūkumas Lietuvos Respublikos darbo rinkoje, trenerių ir socialinių paslaugų srities darbuotojų aukšta kvalifikacinė kategorija, nustatyta pagal tam tikrai darbuotojų grupei keliamus kvalifikacinius reikalavimus. Šiais atvejais biudžetinės įstaigos darbuotojui pagal įstaigos darbo apmokėjimo sistemą nustatytas pareiginės algos koeficientas gali būti didinamas iki 100 procentų. Trenerio pareiginės algos koeficientas didinamas atsižvelgiant į jo turimą galiojančią kvalifikacinę kategoriją: jeigu trenerio kvalifikacinė kategorija pirma, jo pareiginės algos koeficientas didinamas 45 procentais, jeigu antra, – 55 procentais, jeigu trečia, – 65 procentais, jeigu ketvirta, – 75 procentais, jeigu penkta, – 90 procentų, jeigu šešta, – 100 procentų. Treneriams, neturintiems kvalifikacinės kategorijos, pareiginės algos koeficientai gali būti didinami iki 40 procentų. Socialinių paslaugų srities darbuotojo pareiginės algos koeficientas didinamas atsižvelgiant į jo turimą galiojančią kvalifikacinę kategoriją: jeigu socialinių paslaugų srities darbuotojo kvalifikacinė kategorija pirma (žemiausia), jo pareiginės algos koeficientas didinamas 15 procentų, jeigu antra (aukštesnė), – 20 procentų, jeigu trečia (aukščiausia), – 30 procentų. Socialinių paslaugų srities darbuotojams, neturintiems kvalifikacinės kategorijos, pareiginės algos koeficientai gali būti didinami iki 10 procentų.
 
 7. Biudžetinės įstaigos darbuotojo pareiginės algos koeficientą pagal darbo apmokėjimo sistemoje numatytus kriterijus ir koeficientų dydžius nustato darbuotoją į pareigas priimantis asmuo.
 
-8. Biudžetinės įstaigos darbuotojo pareiginė alga, nustatyta pagal šio įstatymo nuostatas ir biudžetinės įstaigos darbo apmokėjimo sistemą, sulygstama darbo sutartyje. Pareiginės algos koeficientas, išskyrus šio įstatymo 7 straipsnyje nurodytus darbuotojus, keičiamas (nustatomas iš naujo) darbo apmokėjimo sistemoje numatytais atvejais. Šio įstatymo 7 straipsnyje nurodytų darbuotojų pareiginės algos koeficientas turi būti keičiamas (nustatomas iš naujo), pasikeitus darbuotojo pareiginės algos koeficiento nustatymo kriterijams, nurodytiems šio įstatymo 2 priede ir (arba) darbo apmokėjimo sistemoje.
+8. Biudžetinės įstaigos darbuotojo pareiginė alga, nustatyta pagal šio įstatymo nuostatas ir biudžetinės įstaigos darbo apmokėjimo sistemą, sulygstama darbo sutartyje. Pareiginės algos koeficientas, išskyrus šio įstatymo 7 straipsnyje nurodytus darbuotojus, keičiamas (nustatomas iš naujo) darbo apmokėjimo sistemoje numatytais atvejais. Šio įstatymo 7 straipsnyje nurodytų darbuotojų pareiginės algos koeficientas turi būti keičiamas (nustatomas iš naujo), pasikeitus darbuotojo pareiginės algos koeficiento nustatymo kriterijams, nurodytiems šio įstatymo 2 priede ir (arba) darbo apmokėjimo sistemoje, o mokyklos vadovo, jo pavaduotojo ugdymui, mokyklos ugdymą organizuojančio skyriaus vedėjo, švietimo pagalbos įstaigos vadovo, jo pavaduotojo ir švietimo pagalbos įstaigos skyriaus vedėjo, kurių darbas laikomas pedagoginiu, pareiginės algos koeficientas turi būti keičiamas (nustatomas iš naujo) ir tada, kai šio įstatymo 9 straipsnio 9 dalies 1 punkte nurodytu atveju šiems darbuotojams nustatomas didesnis pareiginės algos koeficientas arba kai šio įstatymo 9 straipsnio 11 dalies 1 punkte nurodytu atveju šiems darbuotojams nustatomas mažesnis pareiginės algos koeficientas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-682](../../pakeitimai/2025/XV-682.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22571
+
+9. Šio įstatymo 9 straipsnio 9 dalies 1 punkte nurodytu atveju švietimo įstaigos vadovui nustatytas didesnis pareiginės algos koeficientas taikomas, jeigu pasibaigus švietimo įstaigos vadovo pirmajai kadencijai jis be konkurso skiriamas antrajai kadencijai toje pačioje švietimo įstaigoje.
+Papildyta straipsnio dalimi:
+[Nr. XV-682](../../pakeitimai/2025/XV-682.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22571
 
 7 straipsnis. Mokytojų (išskyrus trenerius), pagalbos mokiniui specialistų, mokyklų vadovų, jų pavaduotojų ugdymui, ugdymą organizuojančių skyrių vedėjų, švietimo pagalbos įstaigų vadovų, jų pavaduotojų ir skyrių vedėjų, kurių darbas laikomas pedagoginiu, pareiginė alga ir darbo krūvio sandara
 
 1. Mokytojų (išskyrus trenerius) ir pagalbos mokiniui specialistų pareiginės algos koeficientai nustatomi pagal šio įstatymo 2 priedą, atsižvelgiant į pedagoginio darbo stažą, kvalifikacinę kategoriją ir veiklos sudėtingumą.
 
-2. Mokyklų vadovų, jų pavaduotojų ugdymui pareiginės algos koeficientai nustatomi pagal šio įstatymo 2 priedą, atsižvelgiant į mokykloje ugdomų mokinių skaičių, pedagoginio darbo stažą ir veiklos sudėtingumą.
+2. Mokyklų vadovų, jų pavaduotojų ugdymui pareiginės algos koeficientai nustatomi pagal šio įstatymo 2 priedą, atsižvelgiant į mokykloje ugdomų mokinių skaičių, pedagoginio darbo stažą ir veiklos sudėtingumą, taip pat pareiginės algos koeficiento pakeitimus, susijusius su darbuotojo veiklos vertinimu. Pareiginės algos koeficientas, nustatytas pagal šio įstatymo 2 priedą, ir jo pakeitimai, susiję su darbuotojo veiklos vertinimu, nurodomi darbo sutartyje.
 
-3. Švietimo pagalbos įstaigų vadovų, jų pavaduotojų, kurių darbas laikomas pedagoginiu, pareiginės algos koeficientai nustatomi pagal šio įstatymo 2 priedą, atsižvelgiant į biudžetinės įstaigos pareigybių sąraše nustatytą pareigybių skaičių, vadovaujamo darbo patirtį, kuri apskaičiuojama sumuojant laikotarpius, kai buvo vadovaujama įmonėms, įstaigoms, organizacijoms ir (ar) jų padaliniams, ir kitus darbo apmokėjimo sistemoje nustatytus kriterijus.
+3. Švietimo pagalbos įstaigų vadovų, jų pavaduotojų, kurių darbas laikomas pedagoginiu, pareiginės algos koeficientai nustatomi pagal šio įstatymo 2 priedą, atsižvelgiant į biudžetinės įstaigos pareigybių sąraše nustatytą pareigybių skaičių, vadovaujamo darbo patirtį, kuri apskaičiuojama sumuojant laikotarpius, kai buvo vadovaujama įmonėms, įstaigoms, organizacijoms ir (ar) jų padaliniams, veiklos sudėtingumą ir kitus darbo apmokėjimo sistemoje nustatytus kriterijus, taip pat pareiginės algos koeficiento pakeitimus, susijusius su darbuotojo veiklos vertinimu. Pareiginės algos koeficientas, nustatytas pagal šio įstatymo 2 priedą, ir jo pakeitimai, susiję su darbuotojo veiklos vertinimu, nurodomi darbo sutartyje.
 
-4. Mokyklų ugdymą organizuojančių skyrių vedėjų pareiginės algos koeficientai nustatomi pagal šio įstatymo 2 priedą, atsižvelgiant į pedagoginio darbo stažą ir veiklos sudėtingumą.
+4. Mokyklų ugdymą organizuojančių skyrių vedėjų pareiginės algos koeficientai nustatomi pagal šio įstatymo 2 priedą, atsižvelgiant į pedagoginio darbo stažą ir veiklos sudėtingumą, taip pat pareiginės algos koeficiento pakeitimus, susijusius su darbuotojo veiklos vertinimu. Pareiginės algos koeficientas, nustatytas pagal šio įstatymo 2 priedą, ir jo pakeitimai, susiję su darbuotojo veiklos vertinimu, nurodomi darbo sutartyje.
 
-5. Švietimo pagalbos įstaigų skyrių vedėjų, kurių darbas laikomas pedagoginiu, pareiginės algos koeficientai nustatomi pagal šio įstatymo 2 priedą, atsižvelgiant į pareigybės lygį, vadovaujamo darbo patirtį, kuri apskaičiuojama sumuojant laikotarpius, kai buvo vadovaujama įmonėms, įstaigoms ir organizacijoms ir (ar) jų padaliniams, profesinio darbo patirtį, kuri apskaičiuojama sumuojant laikotarpius, kai buvo dirbamas darbas, analogiškas pareigybės aprašyme nustatytam tam tikros profesijos ar specialybės darbui, arba atliekamos funkcijos, analogiškos pareigybės aprašyme nustatytoms funkcijoms, kitus darbo apmokėjimo sistemoje nustatytus kriterijus.
+5. Švietimo pagalbos įstaigų skyrių vedėjų, kurių darbas laikomas pedagoginiu, pareiginės algos koeficientai nustatomi pagal šio įstatymo 2 priedą, atsižvelgiant į pareigybės lygį, vadovaujamo darbo patirtį, kuri apskaičiuojama sumuojant laikotarpius, kai buvo vadovaujama įmonėms, įstaigoms, organizacijoms ir (ar) jų padaliniams, profesinio darbo patirtį, kuri apskaičiuojama sumuojant laikotarpius, kai buvo dirbamas darbas, analogiškas pareigybės aprašyme nustatytam tam tikros profesijos ar specialybės darbui, arba atliekamos funkcijos, analogiškos pareigybės aprašyme nustatytoms funkcijoms, veiklos sudėtingumą ir kitus darbo apmokėjimo sistemoje nustatytus kriterijus, taip pat pareiginės algos koeficiento pakeitimus, susijusius su darbuotojo veiklos vertinimu. Pareiginės algos koeficientas, nustatytas pagal šio įstatymo 2 priedą, ir jo pakeitimai, susiję su darbuotojo veiklos vertinimu, nurodomi darbo sutartyje.
 
 6. Mokytojų (išskyrus trenerius), pagalbos mokiniui specialistų kvalifikacinės kategorijos, atsižvelgiant į mokytojų (išskyrus trenerius), pagalbos mokiniui specialistų išsilavinimą ir jų turimų kompetencijų, reikalingų profesinei veiklai, visumą, nustatomos švietimo, mokslo ir sporto ministro nustatyta tvarka. Mokytojams (išskyrus trenerius) ir pagalbos mokiniui specialistams, įgijusiems vidurinį išsilavinimą, mokytojams (išskyrus trenerius) ir pagalbos mokiniui specialistams, baigusiems profesinio mokymo programą, įgijusiems vidurinį išsilavinimą ir kvalifikaciją, gali būti suteikiamos atitinkamai mokytojo, vyresniojo mokytojo, pagalbos mokiniui specialisto ar vyresniojo pagalbos mokiniui specialisto kvalifikacinės kategorijos. Mokytojams (išskyrus trenerius) ir pagalbos mokiniui specialistams, įgijusiems aukštąjį (aukštesnįjį, įgytą iki 2009 metų, ar specialųjį vidurinį, įgytą iki 1995 metų) išsilavinimą, gali būti suteikiamos atitinkamai mokytojo, vyresniojo mokytojo, mokytojo metodininko, mokytojo eksperto ar pagalbos mokiniui specialisto, vyresniojo pagalbos mokiniui specialisto, pagalbos mokiniui specialisto metodininko, pagalbos mokiniui specialisto eksperto kvalifikacinės kategorijos. Mokytojams (išskyrus trenerius) ir pagalbos mokiniui specialistams, įgijusiems aukštąjį (aukštesnįjį, įgytą iki 2009 metų, ar specialųjį vidurinį, įgytą iki 1995 metų) išsilavinimą ir pedagogo kvalifikaciją, iš karto suteikiama mokytojo ar pagalbos mokiniui specialisto kvalifikacinė kategorija.
 
-7. Pareigybių, kurias atliekant darbas laikomas pedagoginiu ir įskaitomas į pedagoginio darbo stažą, sąrašą tvirtina švietimo, mokslo ir sporto ministras.
+7. Pareigybių, kurias einant atliekamas darbas laikomas pedagoginiu ir įskaitomas į pedagoginio darbo stažą, sąrašą tvirtina švietimo, mokslo ir sporto ministras.
 
 8. Mokytojų (išskyrus trenerius) ir pagalbos mokiniui specialistų darbo krūvio sandara (darbo pareigų paskirstymas pagal laiką) pateikiama šio įstatymo 2 priede.
+
+Straipsnio pakeitimai:
+[Nr. XV-682](../../pakeitimai/2025/XV-682.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22571
 
 8 straipsnis. Priemokos
 
@@ -217,19 +237,20 @@ Straipsnio dalies pakeitimai:
 
 4) neatitinkanti lūkesčių.
 
-8. Jeigu biudžetinės įstaigos darbuotojo veikla įvertinama kaip atitinkanti lūkesčius, teisinė jo padėtis nesikeičia ir biudžetinės įstaigos darbuotojo veiklos vertinimas baigiamas, išskyrus atvejus, kai darbuotojas nesutinka su tiesioginio vadovo pateiktu veiklos vertinimu. Taip pat kolektyvinėje sutartyje arba vietiniuose norminiuose teisės aktuose gali būti numatyta galimybė taikyti šio įstatymo 10 straipsnio 2 dalies 6 ir 7 punktuose nustatytas skatinimo priemones.
+8. Jeigu biudžetinės įstaigos darbuotojo veikla įvertinama kaip atitinkanti lūkesčius, jo teisinė padėtis nesikeičia ir jo veiklos vertinimas baigiamas, išskyrus atvejus, kai darbuotojas nesutinka su tiesioginio vadovo pateiktu veiklos vertinimu. Taip pat kolektyvinėje sutartyje arba vietiniuose norminiuose teisės aktuose gali būti numatyta galimybė taikyti šio įstatymo 10 straipsnio 2 dalies 1, 6 ir 7 punktuose nustatytas skatinimo priemones.
+Straipsnio dalies pakeitimai:
+[Nr. XV-682](../../pakeitimai/2025/XV-682.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22571
 
-9. Jeigu biudžetinės įstaigos darbuotojo (išskyrus biudžetinės įstaigos vadovą) veikla įvertinama kaip viršijanti lūkesčius, tiesioginio vadovo rašytiniu motyvuotu pasiūlymu biudžetinės įstaigos darbuotoją į pareigas priimančio asmens sprendimu, o jeigu biudžetinės įstaigos vadovo veikla įvertinama kaip viršijanti lūkesčius, biudžetinės įstaigos vadovą į pareigas priimančio asmens įgalioto asmens (jeigu biudžetinės įstaigos vadovo veiklos vertinimą buvo įgaliotas atlikti kitas asmuo) rašytiniu motyvuotu pasiūlymu biudžetinės įstaigos vadovą į pareigas priimančio asmens sprendimu (pasirinktinai vienas iš šios dalies 1–3 punktuose nustatytų atvejų ir papildomai gali būti taikomos šios dalies 4 punkte nustatytos priemonės):
+9. Jeigu biudžetinės įstaigos darbuotojo (išskyrus biudžetinės įstaigos vadovą) veikla įvertinama kaip viršijanti lūkesčius, tiesioginio vadovo rašytiniu motyvuotu pasiūlymu biudžetinės įstaigos darbuotoją į pareigas priimančio asmens sprendimu arba, jeigu biudžetinės įstaigos vadovo veikla įvertinama kaip viršijanti lūkesčius, biudžetinės įstaigos vadovą į pareigas priimančio asmens įgalioto asmens (jeigu biudžetinės įstaigos vadovo veiklos vertinimą buvo įgaliotas atlikti kitas asmuo) rašytiniu motyvuotu pasiūlymu biudžetinės įstaigos vadovą į pareigas priimančio asmens sprendimu (pasirenkama viena iš šios dalies 1–3 punktuose nustatytų priemonių, taip pat papildomai gali būti taikomos šio įstatymo 10 straipsnio 2 dalies 1 ir 7 punktuose numatytos skatinimo priemonės):
 
-1) biudžetinės įstaigos vadovui ar darbuotojui, atsižvelgiant į darbo apmokėjimo sistemos nuostatas, gali būti nustatomas didesnis pareiginės algos koeficientas, taikant ne mažiau kaip 0,06 didesnį pareiginės algos koeficientą, tačiau ne didesnį, negu nustatytas tos pareigybės didžiausias pareiginės algos koeficientas, o mokyklos vadovui, jo pavaduotojui ugdymui, mokyklos ugdymą organizuojančio skyriaus vedėjui, švietimo pagalbos įstaigos vadovui, jo pavaduotojui ir švietimo pagalbos įstaigos skyriaus vedėjui, kurių darbas laikomas pedagoginiu, gali būti nustatomas didesnis pareiginės algos koeficientas, taikant ne mažiau kaip 0,06 didesnį pareiginės algos koeficientą, tačiau padidintas pareiginės algos koeficientas negali viršyti šio įstatymo 2 priede nustatyto pareiginės algos koeficiento, padauginto iš 1,4, arba
+1) biudžetinės įstaigos vadovui ar darbuotojui pagal darbo apmokėjimo sistemą gali būti nustatomas ne mažiau kaip 0,06 didesnis pareiginės algos koeficientas, kuris negali viršyti nustatyto didžiausio tos pareigybės pareiginės algos koeficiento, o mokyklos vadovui, jo pavaduotojui ugdymui, mokyklos ugdymą organizuojančio skyriaus vedėjui, švietimo pagalbos įstaigos vadovui, jo pavaduotojui ir švietimo pagalbos įstaigos skyriaus vedėjui, kurių darbas laikomas pedagoginiu, gali būti nustatomas ne mažiau kaip 0,06 didesnis pareiginės algos koeficientas, kuris negali viršyti šio įstatymo 2 priede nustatyto pareiginės algos koeficiento (įskaitant padidinimą dėl veiklos sudėtingumo), padauginto iš 1,4, arba
 
-2) biudžetinės įstaigos vadovui ar darbuotojui gali būti taikomos šio įstatymo 10 straipsnio 2 dalyje nustatytos skatinimo priemonės, arba
+2) biudžetinės įstaigos vadovui ar darbuotojui darbo apmokėjimo sistemoje nustatyta tvarka gali būti taikoma viena ar kelios šio įstatymo 10 straipsnio 2 dalies 2–6 punktuose nustatytos skatinimo priemonės, arba
 
-3) biudžetinės įstaigos darbuotojas (išskyrus biudžetinės įstaigos vadovą) gali būti perkeliamas į toje pačioje biudžetinėje įstaigoje esančias aukštesnes biudžetinės įstaigos darbuotojo pareigas, kurios įstaigos darbo apmokėjimo sistemoje priskirtos aukštesniam pareigybių lygmeniui (pakopai), jeigu jis atitinka šiai pareigybei keliamus reikalavimus ir jeigu toks perkėlimas neprieštarauja Lietuvos Respublikos viešųjų ir privačių interesų derinimo įstatymo 23 straipsniui (biudžetinės įstaigos darbuotojas gali būti perkeliamas į pareigas, dėl kurių turi būti rengiamas konkursas, tik jeigu tai atitinka Vyriausybės tvirtinamame pareigybių, dėl kurių rengiamas konkursas, sąraše nurodytas sąlygas), arba
-Straipsnio punkto pakeitimai:
-[Nr. XV-82](../../pakeitimai/2024/XIV-2865.md), 2024-12-19, paskelbta TAR 2024-12-23, i. k. 2024-23077
+3) biudžetinės įstaigos darbuotojas (išskyrus biudžetinės įstaigos vadovą) gali būti perkeliamas į toje pačioje biudžetinėje įstaigoje esančias aukštesnes biudžetinės įstaigos darbuotojo pareigas, kurios įstaigos darbo apmokėjimo sistemoje priskirtos aukštesniam pareigybių lygmeniui (pakopai), jeigu jis atitinka šiai pareigybei keliamus reikalavimus ir jeigu toks perkėlimas neprieštarauja Lietuvos Respublikos viešųjų ir privačių interesų derinimo įstatymo 23 straipsniui (biudžetinės įstaigos darbuotojas gali būti perkeliamas į pareigas, dėl kurių turi būti rengiamas konkursas, tik jeigu tai atitinka Vyriausybės tvirtinamame pareigybių, dėl kurių rengiamas konkursas, sąraše nurodytas sąlygas). Perkeliant biudžetinės įstaigos darbuotoją į aukštesnes pareigas, jam pagal įstaigos darbo apmokėjimo sistemą nustatomas ne mažiau kaip 0,06 didesnis pareiginės algos koeficientas, kuris negali viršyti nustatyto didžiausio to pareigybių lygmens (pakopos), į kurį darbuotojas perkeliamas, pareigybių pareiginės algos koeficiento.
 
-4) biudžetinės įstaigos vadovui ar darbuotojui gali būti taikomos kitos biudžetinėje įstaigoje nustatytos skatinimo priemonės.
+Straipsnio dalies pakeitimai:
+[Nr. XV-682](../../pakeitimai/2025/XV-682.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22571
 
 10. Jeigu biudžetinės įstaigos vadovo ar darbuotojo veikla įvertinama kaip iš dalies atitinkanti lūkesčius, jo teisinė padėtis nesikeičia, tačiau biudžetinės įstaigos vadovui ar darbuotojui gali būti nustatomas kvalifikacijos tobulinimas.
 
@@ -237,9 +258,10 @@ Straipsnio punkto pakeitimai:
 
 1) biudžetinės įstaigos vadovui ar darbuotojui, atsižvelgiant į darbo apmokėjimo sistemos nuostatas, gali būti nustatomas mažesnis pareiginės algos koeficientas, taikant ne mažiau kaip 0,06 ir ne daugiau kaip 0,18 mažesnį pareiginės algos koeficientą, tačiau ne mažesnį, negu nustatytas tos pareigybės minimalus pareiginės algos koeficientas, o mokyklos vadovui, jo pavaduotojui ugdymui, mokyklos ugdymą organizuojančio skyriaus vedėjui, švietimo pagalbos įstaigos vadovui, jo pavaduotojui ir švietimo pagalbos įstaigos skyriaus vedėjui, kurių darbas laikomas pedagoginiu, taikant 0,1 mažesnį pareiginės algos koeficientą, arba
 
-2) biudžetinės įstaigos vadovas ar darbuotojas gali būti perkeliamas į toje pačioje biudžetinėje įstaigoje esančias žemesnes pareigas, kurios įstaigos darbo apmokėjimo sistemoje priskirtos žemesniam pareigybių lygmeniui (pakopai), jeigu tai neprieštarauja Viešųjų ir privačių interesų derinimo įstatymo 23 straipsniui (biudžetinės įstaigos darbuotojas gali būti perkeliamas į pareigas, dėl kurių turi būti rengiamas konkursas, tik jeigu tai atitinka Vyriausybės tvirtinamame pareigybių, dėl kurių rengiamas konkursas, sąraše nurodytas sąlygas), arba
+2) biudžetinės įstaigos vadovas ar darbuotojas gali būti perkeliamas į toje pačioje biudžetinėje įstaigoje esančias žemesnes pareigas, kurios įstaigos darbo apmokėjimo sistemoje priskirtos žemesniam pareigybių lygmeniui (pakopai), jeigu tai neprieštarauja Viešųjų ir privačių interesų derinimo įstatymo 23 straipsniui (biudžetinės įstaigos darbuotojas gali būti perkeliamas į pareigas, dėl kurių turi būti rengiamas konkursas, tik jeigu tai atitinka Vyriausybės tvirtinamame pareigybių, dėl kurių rengiamas konkursas, sąraše nurodytas sąlygas). Perkeliant biudžetinės įstaigos darbuotoją į žemesnes pareigas, jam pagal įstaigos darbo apmokėjimo sistemą gali būti nustatomas ne mažiau kaip 0,06 ir ne daugiau kaip 0,18 mažesnis pareiginės algos koeficientas, kuris negali būti mažesnis kaip nustatytas mažiausias to pareigybių lygmens (pakopos), į kurį darbuotojas perkeliamas, pareigybių pareiginės algos koeficientas, arba
 Straipsnio punkto pakeitimai:
 [Nr. XV-82](../../pakeitimai/2024/XIV-2865.md), 2024-12-19, paskelbta TAR 2024-12-23, i. k. 2024-23077
+[Nr. XV-682](../../pakeitimai/2025/XV-682.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22571
 
 3) gali būti sudaromas ne trumpesnės negu 2 mėnesių ir ne ilgesnės negu 6 mėnesių trukmės biudžetinės įstaigos vadovo ar darbuotojo veiklos gerinimo planas. Jeigu, pasibaigus biudžetinės įstaigos darbuotojo veiklos gerinimo plano terminui, biudžetinės įstaigos darbuotojo veikla neeilinio vertinimo metu įvertinama kaip neatitinkanti lūkesčių, biudžetinės įstaigos darbuotojas gali būti atleidžiamas iš pareigų.
 
@@ -316,7 +338,8 @@ Respublikos Prezidentė                                                         
 
 Lietuvos Respublikos
 biudžetinių įstaigų darbuotojų darbo
-apmokėjimo ir komisijų narių atlygio už darbą įstatymo
+apmokėjimo ir komisijų narių
+atlygio už darbą įstatymo
 1 priedas
 
 BIUDŽETINIŲ ĮSTAIGŲ VADOVŲ PAREIGINĖS ALGOS KOEFICIENTAI
@@ -353,25 +376,25 @@ IR DARBUOTOJŲ minimalūs PAREIGINĖS ALGOS KOEFICIENTAI
  0,83
 
  B
- 0,72
+ 0,78
 
  5.
  Specialistas
  A
- 0,7
+ 0,76
 
  B
- 0,67
+ 0,73
 
  6.
  Kvalifikuotas darbuotojas
  C
- 0,64
+ 0,71“.
 
-____________________
-
+___________________
 Priedo pakeitimai:
 [Nr. XV-82](../../pakeitimai/2024/XIV-2865.md), 2024-12-19, paskelbta TAR 2024-12-23, i. k. 2024-23077
+[Nr. XV-682](../../pakeitimai/2025/XV-682.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22571
 
 Lietuvos Respublikos
 biudžetinių įstaigų darbuotojų darbo apmokėjimo ir komisijų narių atlygio už darbą įstatymo
@@ -401,53 +424,54 @@ MOKYTOJŲ, DIRBANČIŲ PAGAL BENDROJO UGDYMO, PROFESINIO MOKYMO IR NEFORMALIOJO 
  Nesuteiktos kvalifikacinės kategorijos
 
  Mokytojas
- 1,1041
- 1,1082
- 1,1177
- 1,1381
- 1,1735
- 1,1775
- 1,1844
+ 1,1886
+ 1,1930
+ 1,2032
+ 1,2252
+ 1,2633
+ 1,2676
+ 1,2750
 
  Suteiktos kvalifikacinės kategorijos
 
  Mokytojas
- 1,1857
- 1,1886
- 1,1899
- 1,1966
- 1,1994
- 1,2034
- 1,2129
+ 1,2764
+ 1,2795
+ 1,2809
+ 1,2881
+ 1,2912
+ 1,2955
+ 1,3057
 
  Vyresnysis mokytojas
 
- 1,2144
- 1,2185
- 1,2240
- 1,2730
- 1,2797
- 1,2851
+ 1,3073
+ 1,3117
+ 1,3176
+ 1,3704
+ 1,3776
+ 1,3834
 
  Mokytojas metodininkas
 
- 1,2974
- 1,3206
- 1,3627
- 1,3683
- 1,3778
+ 1,3967
+ 1,4216
+ 1,4669
+ 1,4730
+ 1,4832
 
  Mokytojas ekspertas
 
- 1,4744
- 1,4989
- 1,5371
- 1,5439
- 1,5507
+ 1,5872
+ 1,6136
+ 1,6547
+ 1,6620
+ 1,6693
 
 Punkto pakeitimai:
 [Nr. XIV-2341](../../pakeitimai/2023/XIV-2341.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25599
 [Nr. XV-82](../../pakeitimai/2024/XIV-2865.md), 2024-12-19, paskelbta TAR 2024-12-23, i. k. 2024-23077
+[Nr. XV-682](../../pakeitimai/2025/XV-682.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22571
 
 2. Pareiginės algos koeficientai dėl veiklos sudėtingumo mokytojams:
 
@@ -513,7 +537,7 @@ MOKYTOJŲ, DIRBANČIŲ PAGAL IKIMOKYKLINIO UGDYMO PROGRAMĄ, IR MENINIO UGDYMO M
 12. Šiame skyriuje nurodytų darbuotojų pareiginės algos koeficientai:
 (pareiginės algos (atlyginimo) baziniais dydžiais)
 
- Kvalifikacinė  kategorija
+ Kvalifikacinė kategorija
  Pareiginės algos koeficientai
 
  Pedagoginio darbo stažas (metais)
@@ -529,53 +553,54 @@ MOKYTOJŲ, DIRBANČIŲ PAGAL IKIMOKYKLINIO UGDYMO PROGRAMĄ, IR MENINIO UGDYMO M
  Nesuteiktos kvalifikacinės kategorijos
 
  Mokytojas
- 1,1041
- 1,1082
- 1,1177
- 1,1381
- 1,1735
- 1,1775
- 1,1844
+ 1,1886
+ 1,1930
+ 1,2032
+ 1,2252
+ 1,2633
+ 1,2676
+ 1,2750
 
  Suteiktos kvalifikacinės kategorijos
 
  Mokytojas
- 1,1857
- 1,1886
- 1,1899
- 1,1966
- 1,1994
- 1,2034
- 1,2129
+ 1,2764
+ 1,2795
+ 1,2809
+ 1,2881
+ 1,2912
+ 1,2955
+ 1,3057
 
  Vyresnysis mokytojas
 
- 1,2144
- 1,2185
- 1,2240
- 1,2730
- 1,2797
- 1,2851
+ 1,3073
+ 1,3117
+ 1,3176
+ 1,3704
+ 1,3776
+ 1,3834
 
  Mokytojas metodininkas
 
- 1,2974
- 1,3206
- 1,3627
- 1,3683
- 1,3778
+ 1,3967
+ 1,4216
+ 1,4669
+ 1,4730
+ 1,4832
 
  Mokytojas ekspertas
 
- 1,4744
- 1,4989
- 1,5371
- 1,5439
- 1,5507
+ 1,5872
+ 1,6136
+ 1,6547
+ 1,6620
+ 1,6693
 
 Punkto pakeitimai:
 [Nr. XIV-2341](../../pakeitimai/2023/XIV-2341.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25599
 [Nr. XV-82](../../pakeitimai/2024/XIV-2865.md), 2024-12-19, paskelbta TAR 2024-12-23, i. k. 2024-23077
+[Nr. XV-682](../../pakeitimai/2025/XV-682.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22571
 
 13. Pareiginės algos koeficientai dėl veiklos sudėtingumo:
 
@@ -611,9 +636,10 @@ Punkto pakeitimai:
 
 14. Jeigu mokytojo, dirbančio pagal ikimokyklinio ugdymo programą, ir meninio ugdymo mokytojų, dirbančių pagal ikimokyklinio ir (arba) priešmokyklinio ugdymo programas, veikla atitinka du ar daugiau šio priedo 13 punkte nustatytų kriterijų, jų pareiginės algos koeficientas didinamas ne daugiau kaip 25 procentais. Pareiginės algos koeficientų didinimo dėl veiklos sudėtingumo kriterijai, nurodyti šio priedo 13 punkte, atsižvelgiant į veiklos sudėtingumo mastą, detalizuojami biudžetinės įstaigos darbo apmokėjimo sistemoje.
 
-15. Mokytojų, dirbančių pagal ikimokyklinio ugdymo programą, išskyrus mokytojus, nurodytus šio priedo 16 punkte, darbo laikas per savaitę yra 36 valandos, iš jų 30 valandų skiriama tiesioginiam darbui su mokiniais, 6 valandos – netiesioginiam darbui su mokiniais (darbams planuoti, dokumentams, susijusiems su ugdymu, rengti, bendradarbiauti su mokytojais, tėvais (globėjais) ugdymo klausimais ir kt.).
+15. Mokytojų, dirbančių pagal ikimokyklinio ugdymo programą, išskyrus mokytojus, nurodytus šio priedo 16 punkte, darbo laikas per savaitę yra 36 valandos, iš jų 30 valandų skiriama tiesioginiam darbui su mokiniais, 6 valandos – netiesioginiam darbui su mokiniais (ugdomosioms veikloms planuoti ir joms pasirengti, dokumentams, susijusiems su ugdymu, rengti, bendradarbiauti su mokytojais, kitais ugdymo procese dalyvaujančiais asmenimis, tėvais (globėjais) ugdymo ir (ar) švietimo pagalbos klausimais, dalyvauti su mokyklos veiklos organizavimu susijusiose veiklose).
 Punkto pakeitimai:
 [Nr. XIV-2341](../../pakeitimai/2023/XIV-2341.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25599
+[Nr. XV-682](../../pakeitimai/2025/XV-682.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22571
 
 16. Mokytojų, dirbančių pagal ikimokyklinio ugdymo programą mokyklose (ikimokyklinio ugdymo grupėse), skirtose mokiniams, dėl įgimtų ar įgytų sutrikimų turintiems didelių ar labai didelių specialiųjų ugdymosi poreikių, sanatorijų mokyklose (ikimokyklinio ugdymo grupėse), sutrikusio vystymosi kūdikių namuose, darbo laikas per savaitę yra 36 valandos, iš jų 24 valandos skiriamos tiesioginiam darbui su mokiniais, 12 valandų – netiesioginiam darbui su mokiniais (darbams planuoti, dokumentams, susijusiems su ugdymu, rengti, bendradarbiauti su mokytojais, tėvais (globėjais) ugdymo klausimais ir kt.).
 Punkto pakeitimai:
@@ -629,7 +655,7 @@ MOKYTOJŲ, DIRBANČIŲ PAGAL PRIEŠMOKYKLINIO UGDYMO PROGRAMĄ, PAREIGINĖS ALGO
 18. Šiame skyriuje nurodytų darbuotojų pareiginės algos koeficientai:
 (pareiginės algos (atlyginimo) baziniais dydžiais)
 
- Kvalifikacinė  kategorija
+ Kvalifikacinė kategorija
  Pareiginės algos koeficientai
 
  Pedagoginio darbo stažas (metais)
@@ -645,53 +671,54 @@ MOKYTOJŲ, DIRBANČIŲ PAGAL PRIEŠMOKYKLINIO UGDYMO PROGRAMĄ, PAREIGINĖS ALGO
  Nesuteiktos kvalifikacinės kategorijos
 
  Mokytojas
- 1,1041
- 1,1082
- 1,1177
- 1,1381
- 1,1735
- 1,1775
- 1,1844
+ 1,1886
+ 1,1930
+ 1,2032
+ 1,2252
+ 1,2633
+ 1,2676
+ 1,2750
 
  Suteiktos kvalifikacinės kategorijos
 
  Mokytojas
- 1,1857
- 1,1886
- 1,1899
- 1,1966
- 1,1994
- 1,2034
- 1,2129
+ 1,2764
+ 1,2795
+ 1,2809
+ 1,2881
+ 1,2912
+ 1,2955
+ 1,3057
 
  Vyresnysis mokytojas
 
- 1,2144
- 1,2185
- 1,2240
- 1,2730
- 1,2797
- 1,2851
+ 1,3073
+ 1,3117
+ 1,3176
+ 1,3704
+ 1,3776
+ 1,3834
 
  Mokytojas metodininkas
 
- 1,2974
- 1,3206
- 1,3627
- 1,3683
- 1,3778
+ 1,3967
+ 1,4216
+ 1,4669
+ 1,4730
+ 1,4832
 
  Mokytojas ekspertas
 
- 1,4744
- 1,4989
- 1,5371
- 1,5439
- 1,5507
+ 1,5872
+ 1,6136
+ 1,6547
+ 1,6620
+ 1,6693
 
 Punkto pakeitimai:
 [Nr. XIV-2341](../../pakeitimai/2023/XIV-2341.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25599
 [Nr. XV-82](../../pakeitimai/2024/XIV-2865.md), 2024-12-19, paskelbta TAR 2024-12-23, i. k. 2024-23077
+[Nr. XV-682](../../pakeitimai/2025/XV-682.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22571
 
 19. Pareiginės algos koeficientai dėl veiklos sudėtingumo mokytojams, dirbantiems pagal priešmokyklinio ugdymo programą:
 
@@ -719,9 +746,10 @@ Punkto pakeitimai:
 
 20. Jeigu mokytojo, dirbančio pagal priešmokyklinio ugdymo programą, veikla atitinka du ar daugiau šio priedo 19 punkte nustatytų kriterijų, jo pareiginės algos koeficientas didinamas ne daugiau kaip 25 procentais. Pareiginės algos koeficientų didinimo dėl veiklos sudėtingumo kriterijai, nurodyti šio priedo 19 punkte, atsižvelgiant į veiklos sudėtingumo apimtį, detalizuojami biudžetinės įstaigos darbo apmokėjimo sistemoje.
 
-21. Mokytojų, dirbančių pagal priešmokyklinio ugdymo programą, išskyrus mokytojus, nurodytus šio priedo 22 punkte, darbo laikas per savaitę yra 36 valandos, iš jų 30 valandų skiriama tiesioginiam darbui su mokiniais, 6 valandos – netiesioginiam darbui su mokiniais (darbams planuoti, dokumentams, susijusiems su ugdymu, rengti, bendradarbiauti su mokytojais, tėvais (globėjais) ugdymo klausimais ir kt.).
+21. Mokytojų, dirbančių pagal priešmokyklinio ugdymo programą, išskyrus mokytojus, nurodytus šio priedo 22 punkte, darbo laikas per savaitę yra 36 valandos, iš jų 30 valandų skiriama tiesioginiam darbui su mokiniais, 6 valandos – netiesioginiam darbui su mokiniais (ugdomosioms veikloms planuoti ir joms pasirengti, dokumentams, susijusiems su ugdymu, rengti, bendradarbiauti su mokytojais, kitais ugdymo procese dalyvaujančiais asmenimis, tėvais (globėjais) ugdymo ir (ar) švietimo pagalbos klausimais, dalyvauti su mokyklos veiklos organizavimu susijusiose veiklose).
 Punkto pakeitimai:
 [Nr. XIV-2341](../../pakeitimai/2023/XIV-2341.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25599
+[Nr. XV-682](../../pakeitimai/2025/XV-682.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22571
 
 22. Mokytojų, dirbančių pagal priešmokyklinio ugdymo programą mokyklose (priešmokyklinio ugdymo grupėse), skirtose mokiniams, dėl įgimtų ar įgytų sutrikimų turintiems didelių ar labai didelių specialiųjų ugdymosi poreikių, sanatorijų mokyklose (priešmokyklinio ugdymo grupėse), sutrikusio vystymosi kūdikių namuose, darbo laikas per savaitę yra 36 valandos, iš jų 24 valandos skiriamos tiesioginiam darbui su mokiniais, 12 valandų – netiesioginiam darbui su mokiniais (darbams planuoti, dokumentams, susijusiems su ugdymu, rengti, bendradarbiauti su mokytojais, tėvais (globėjais, rūpintojais) ugdymo klausimais ir kt.).
 Punkto pakeitimai:
@@ -749,53 +777,54 @@ SPECIALIŲJŲ PEDAGOGŲ, LOGOPEDŲ, SURDOPEDAGOGŲ, TIFLOPEDAGOGŲ, IŠSKYRUS DI
  Nesuteiktos kvalifikacinės kategorijos
 
  Specialusis pedagogas, logopedas, surdopedagogas, tiflopedagogas, judesio korekcijos specialistas, karjeros specialistas
- 1,1041
- 1,1082
- 1,1177
- 1,1381
- 1,1735
- 1,1775
- 1,1844
+ 1,1886
+ 1,1930
+ 1,2032
+ 1,2252
+ 1,2633
+ 1,2676
+ 1,2750
 
  Suteiktos kvalifikacinės kategorijos
 
  Specialusis pedagogas, logopedas, surdopedagogas, tiflopedagogas
- 1,1857
- 1,1886
- 1,1899
- 1,1966
- 1,1994
- 1,2034
- 1,2129
+ 1,2764
+ 1,2795
+ 1,2809
+ 1,2881
+ 1,2912
+ 1,2955
+ 1,3057
 
  Vyresnysis specialusis pedagogas, vyresnysis logopedas, vyresnysis surdopedagogas, vyresnysis tiflopedagogas
 
- 1,2144
- 1,2185
- 1,2240
- 1,2730
- 1,2797
- 1,2851
+ 1,3073
+ 1,3117
+ 1,3176
+ 1,3704
+ 1,3776
+ 1,3834
 
  Specialusis pedagogas metodininkas, logopedas metodininkas, surdopedagogas metodininkas, tiflopedagogas metodininkas
 
- 1,2974
- 1,3206
- 1,3627
- 1,3683
- 1,3778
+ 1,3967
+ 1,4216
+ 1,4669
+ 1,4730
+ 1,4832
 
  Specialusis pedagogas ekspertas, logopedas ekspertas, surdopedagogas ekspertas, tiflopedagogas ekspertas
 
- 1,4744
- 1,4989
- 1,5371
- 1,5439
- 1,5507
+ 1,5872
+ 1,6136
+ 1,6547
+ 1,6620
+ 1,6693
 
 Punkto pakeitimai:
 [Nr. XIV-2341](../../pakeitimai/2023/XIV-2341.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25599
 [Nr. XV-82](../../pakeitimai/2024/XIV-2865.md), 2024-12-19, paskelbta TAR 2024-12-23, i. k. 2024-23077
+[Nr. XV-682](../../pakeitimai/2025/XV-682.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22571
 
 24. Judesio korekcijos specialistams, karjeros specialistams, kuriems įskaitytos kvalifikacinės kategorijos švietimo, mokslo ir sporto ministro nustatyta tvarka, pareiginės algos koeficientai nustatomi taikant pareiginės algos koeficientus, nurodytus šio priedo 23 punkte nustatytą atitinkamą kvalifikacinę kategoriją įgijusiems darbuotojams.
 
@@ -855,53 +884,54 @@ PSICHOLOGŲ ASISTENTŲ, PSICHOLOGŲ, SOCIALINIŲ PEDAGOGŲ IR ŠVIETIMO PAGALBOS
  Nesuteiktos kvalifikacinės kategorijos
 
  Psichologo asistentas, specialusis pedagogas, logopedas, surdopedagogas, tiflopedagogas, socialinis pedagogas
- 1,1041
- 1,1082
- 1,1177
- 1,1381
- 1,1735
- 1,1775
- 1,1844
+ 1,1886
+ 1,1930
+ 1,2032
+ 1,2252
+ 1,2633
+ 1,2676
+ 1,2750
 
  Suteiktos kvalifikacinės kategorijos
 
  Specialusis pedagogas, logopedas, surdopedagogas, tiflopedagogas, socialinis pedagogas, ketvirtos kategorijos psichologas
- 1,1857
- 1,1886
- 1,1899
- 1,1966
- 1,1994
- 1,2034
- 1,2129
+ 1,2764
+ 1,2795
+ 1,2809
+ 1,2881
+ 1,2912
+ 1,2955
+ 1,3057
 
  Vyresnysis specialusis pedagogas, vyresnysis logopedas, vyresnysis surdopedagogas, vyresnysis tiflopedagogas, vyresnysis socialinis pedagogas, trečios kategorijos psichologas
 
- 1,2144
- 1,2185
- 1,2240
- 1,2730
- 1,2797
- 1,2851
+ 1,3073
+ 1,3117
+ 1,3176
+ 1,3704
+ 1,3776
+ 1,3834
 
  Specialusis pedagogas metodininkas, logopedas metodininkas, surdopedagogas metodininkas, tiflopedagogas metodininkas, socialinis pedagogas metodininkas, antros kategorijos psichologas
 
- 1,2974
- 1,3206
- 1,3627
- 1,3683
- 1,3778
+ 1,3967
+ 1,4216
+ 1,4669
+ 1,4730
+ 1,4832
 
  Specialusis pedagogas ekspertas, logopedas ekspertas, surdopedagogas ekspertas, tiflopedagogas ekspertas, socialinis pedagogas ekspertas, pirmos kategorijos psichologas
 
- 1,4744
- 1,4989
- 1,5371
- 1,5439
- 1,5507
+ 1,5872
+ 1,6136
+ 1,6547
+ 1,6620
+ 1,6693
 
 Punkto pakeitimai:
 [Nr. XIV-2341](../../pakeitimai/2023/XIV-2341.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25599
 [Nr. XV-82](../../pakeitimai/2024/XIV-2865.md), 2024-12-19, paskelbta TAR 2024-12-23, i. k. 2024-23077
+[Nr. XV-682](../../pakeitimai/2025/XV-682.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22571
 
 29. Pareiginės algos koeficientai dėl veiklos sudėtingumo:
 
@@ -946,10 +976,10 @@ AUKLĖTOJŲ, KONCERTMEISTERIŲ, AKOMPANIATORIŲ PAREIGINIŲ ALGŲ KOEFICIENTAI I
  Nesuteiktos kvalifikacinės kategorijos
 
  Auklėtojas, koncertmeisteris, akompaniatorius
- 0,8305
- 0,8454
- 0,8603
- 0,8686
+ 0,8940
+ 0,9101
+ 0,9261
+ 0,9350
 
  Pedagoginio darbo stažas (metais)
 
@@ -960,28 +990,29 @@ AUKLĖTOJŲ, KONCERTMEISTERIŲ, AKOMPANIATORIŲ PAREIGINIŲ ALGŲ KOEFICIENTAI I
  Suteiktos kvalifikacinės kategorijos
 
  Koncertmeisteris, akompaniatorius
- 0,8754
- 0,8835
- 0,8902
+ 0,9424
+ 0,9511
+ 0,9583
 
  Vyresnysis koncertmeisteris, vyresnysis akompaniatorius
- 0,8972
- 0,9054
- 0,9122
+ 0,9658
+ 0,9747
+ 0,9820
 
  Koncertmeisteris metodininkas, akompaniatorius metodininkas
- 0,9203
- 0,9273
- 0,9353
+ 0,9907
+ 0,9982
+ 1,0069
 
  Koncertmeisteris ekspertas, akompaniatorius ekspertas
- 0,9503
- 0,9612
- 0,9857
+ 1,0230
+ 1,0347
+ 1,0611
 
 Punkto pakeitimai:
 [Nr. XIV-2341](../../pakeitimai/2023/XIV-2341.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25599
 [Nr. XV-82](../../pakeitimai/2024/XIV-2865.md), 2024-12-19, paskelbta TAR 2024-12-23, i. k. 2024-23077
+[Nr. XV-682](../../pakeitimai/2025/XV-682.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22571
 
 321. Auklėtojams, kuriems įskaitytos kvalifikacinės kategorijos švietimo, mokslo ir sporto ministro nustatyta tvarka, pareiginės algos koeficientai nustatomi taikant pareiginės algos koeficientus, taikomus šio priedo 32 punkte nustatytą atitinkamą kvalifikacinę kategoriją įgijusiems darbuotojams.
 Papildyta punktu:
@@ -1027,17 +1058,18 @@ PAGALBOS MOKINIUI SPECIALISTŲ, NENURODYTŲ ŠIO PRIEDO IV, V IR VI SKYRIUOSE, P
  Pareiginės algos koeficientai
 
  iki 10
- 0,9503
+ 1,0230
 
  nuo daugiau kaip 10 iki 15
- 1,0620
+ 1,1432
 
  daugiau kaip 15
- 1,1735
+ 1,2633
 
 Punkto pakeitimai:
 [Nr. XIV-2341](../../pakeitimai/2023/XIV-2341.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25599
 [Nr. XV-82](../../pakeitimai/2024/XIV-2865.md), 2024-12-19, paskelbta TAR 2024-12-23, i. k. 2024-23077
+[Nr. XV-682](../../pakeitimai/2025/XV-682.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22571
 
 39. Pagalbos mokiniui specialistams, kuriems suteiktos kvalifikacinės kategorijos, pareiginės algos koeficientai didinami: už eksperto kvalifikacinę kategoriją – 30 procentų, už metodininko kvalifikacinę kategoriją – 20 procentų, už vyresniojo pagalbos mokiniui specialisto kvalifikacinę kategoriją – 10 procentų.
 
@@ -1071,33 +1103,34 @@ MOKYKLŲ VADOVŲ IR JŲ PAVADUOTOJŲ UGDYMUI PAREIGINĖS ALGOS KOEFICIENTAI
  daugiau kaip 15
 
  iki 200
- 2,1703
- 2,2492
- 2,3035
+ 2,3363
+ 2,4213
+ 2,4797
 
  201–400
- 2,3710
- 2,3914
- 2,3928
+ 2,5524
+ 2,5743
+ 2,5758
 
  401–600
- 2,3798
- 2,3959
- 2,4018
+ 2,5619
+ 2,5792
+ 2,5855
 
  601–1 000
- 2,5527
- 2,5586
- 2,5629
+ 2,7480
+ 2,7543
+ 2,7590
 
  1 001 ir daugiau
- 2,5586
- 2,5614
- 2,5703
+ 2,7543
+ 2,7573
+ 2,7669
 
 Punkto pakeitimai:
 [Nr. XIV-2341](../../pakeitimai/2023/XIV-2341.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25599
 [Nr. XV-82](../../pakeitimai/2024/XIV-2865.md), 2024-12-19, paskelbta TAR 2024-12-23, i. k. 2024-23077
+[Nr. XV-682](../../pakeitimai/2025/XV-682.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22571
 
 43. Mokyklų vadovų pavaduotojų ugdymui pareiginės algos koeficientai:
 (pareiginės algos (atlyginimo) baziniais dydžiais)
@@ -1112,18 +1145,19 @@ Punkto pakeitimai:
  daugiau kaip 15
 
  iki 500
- 2,1159
- 2,1205
- 2,1232
+ 2,2778
+ 2,2827
+ 2,2856
 
  501 ir daugiau
- 2,1291
- 2,1584
- 2,1893
+ 2,2920
+ 2,3235
+ 2,3568
 
 Punkto pakeitimai:
 [Nr. XIV-2341](../../pakeitimai/2023/XIV-2341.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25599
 [Nr. XV-82](../../pakeitimai/2024/XIV-2865.md), 2024-12-19, paskelbta TAR 2024-12-23, i. k. 2024-23077
+[Nr. XV-682](../../pakeitimai/2025/XV-682.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22571
 
 44. Pareiginės algos koeficientai dėl veiklos sudėtingumo:
 
@@ -1157,17 +1191,18 @@ MOKYKLŲ UGDYMĄ ORGANIZUOJANČIŲ SKYRIŲ VEDĖJŲ PAREIGINĖS ALGOS KOEFICIENT
  Pareiginės algos koeficientai
 
  iki 10
- 1,8449
+ 1,9860
 
  nuo daugiau kaip 10 iki 15
- 1,9241
+ 2,0713
 
  daugiau kaip 15
- 2,0266
+ 2,1816
 
 Punkto pakeitimai:
 [Nr. XIV-2341](../../pakeitimai/2023/XIV-2341.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25599
 [Nr. XV-82](../../pakeitimai/2024/XIV-2865.md), 2024-12-19, paskelbta TAR 2024-12-23, i. k. 2024-23077
+[Nr. XV-682](../../pakeitimai/2025/XV-682.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22571
 
 48. Pareiginės algos koeficientai dėl veiklos sudėtingumo:
 
@@ -1193,7 +1228,7 @@ X SKYRIUS
 ŠVIETIMO PAGALBOS ĮSTAIGŲ VADOVŲ, JŲ PAVADUOTOJŲ IR SKYRIŲ VEDĖJŲ, KURIŲ DARBAS LAIKOMAS PEDAGOGINIU, PAREIGINĖS ALGOS KOEFICIENTAI
 
 50. Švietimo pagalbos įstaigų vadovų ir jų pavaduotojų, kurių darbas laikomas pedagoginiu, pareiginės algos koeficientai:
-(pareiginės algos (atlyginimo) baziniais dydžiais
+(pareiginės algos (atlyginimo) baziniais dydžiais)
 
  Pareigybių skaičius
  Vadovaujamo darbo patirtis (metais)
@@ -1204,46 +1239,47 @@ X SKYRIUS
 
  201 ir daugiau pareigybių
  iki 5
- 2,1584
- 1,9445
+ 2,3235
+ 2,0933
 
  nuo daugiau kaip 5 iki 10
- 2,1893
- 1,9768
+ 2,3568
+ 2,1280
 
  daugiau kaip 10
- 2,2186
- 2,0061
+ 2,3883
+ 2,1596
 
  51–200 pareigybių
  iki 5
- 2,0661
- 1,8844
+ 2,2242
+ 2,0286
 
  nuo daugiau kaip 5 iki 10
- 2,0969
- 1,9152
+ 2,2573
+ 2,0617
 
  daugiau kaip 10
- 2,1291
- 1,9445
+ 2,2920
+ 2,0933
 
  50 ir mažiau pareigybių
  iki 5
- 1,9768
- 1,8243
+ 2,1280
+ 1,9639
 
  nuo daugiau kaip 5 iki 10
- 2,0061
- 1,8537
+ 2,1596
+ 1,9955
 
  daugiau kaip 10
- 2,0370
- 1,8844
+ 2,1928
+ 2,0286
 
 Punkto pakeitimai:
 [Nr. XIV-2341](../../pakeitimai/2023/XIV-2341.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25599
 [Nr. XV-82](../../pakeitimai/2024/XIV-2865.md), 2024-12-19, paskelbta TAR 2024-12-23, i. k. 2024-23077
+[Nr. XV-682](../../pakeitimai/2025/XV-682.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22571
 
 51. Švietimo pagalbos įstaigų skyrių vedėjų, kurių darbas laikomas pedagoginiu, pareiginės algos koeficientai:
 (pareiginės algos (atlyginimo) baziniais dydžiais)
@@ -1265,32 +1301,33 @@ Punkto pakeitimai:
  daugiau kaip 10
 
  iki 5
- 1,7438
- 1,7760
- 1,8054
- 1,4419
- 1,4800
- 1,5401
+ 1,8772
+ 1,9119
+ 1,9435
+ 1,5522
+ 1,5932
+ 1,6579
 
  nuo daugiau kaip 5 iki 10
- 1,7760
- 1,8054
- 1,8346
- 1,4800
- 1,5401
- 1,5679
+ 1,9119
+ 1,9435
+ 1,9749
+ 1,5932
+ 1,6579
+ 1,6878
 
  daugiau kaip 10
- 1,8054
- 1,8346
- 1,8639
- 1,5401
- 1,5679
- 1,5971
+ 1,9435
+ 1,9749
+ 2,0065
+ 1,6579
+ 1,6878
+ 1,7193
 
 Punkto pakeitimai:
 [Nr. XIV-2341](../../pakeitimai/2023/XIV-2341.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25599
 [Nr. XV-82](../../pakeitimai/2024/XIV-2865.md), 2024-12-19, paskelbta TAR 2024-12-23, i. k. 2024-23077
+[Nr. XV-682](../../pakeitimai/2025/XV-682.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22571
 
 52. Pareiginės algos koeficientai švietimo pagalbos įstaigų vadovams gali būti didinami dėl veiklos sudėtingumo pagal savininko teises ir pareigas įgyvendinančios institucijos nustatytus kriterijus, švietimo pagalbos įstaigų vadovų pavaduotojams ir skyrių vedėjams, kurių darbas laikomas pedagoginiu, – pagal biudžetinės įstaigos darbo apmokėjimo sistemoje nustatytus kriterijus. Jeigu švietimo pagalbos įstaigos vadovo, jo pavaduotojo, kurio darbas laikomas pedagoginiu, ar skyriaus vedėjo, kurio darbas laikomas pedagoginiu, veikla atitinka vieną veiklos sudėtingumo kriterijų, jo pareiginės algos koeficientas gali būti didinamas ne daugiau kaip 20 procentų, jeigu veikla atitinka du ar daugiau veiklos sudėtingumo kriterijų, – ne daugiau kaip 25 procentais.
 
@@ -1412,3 +1449,8 @@ Lietuvos Respublikos biudžetinių įstaigų darbuotojų darbo apmokėjimo ir ko
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-82](../../pakeitimai/2024/XIV-2865.md), 2024-12-19, paskelbta TAR 2024-12-23, i. k. 2024-23077
 Lietuvos Respublikos biudžetinių įstaigų darbuotojų darbo apmokėjimo ir komisijų narių atlygio už darbą įstatymo Nr. XIII-198 1, 5, 6, 8, 9 straipsnių ir 1 ir 2 priedų pakeitimo įstatymas
+
+24.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-682](../../pakeitimai/2025/XV-682.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22571
+Lietuvos Respublikos biudžetinių įstaigų darbuotojų darbo apmokėjimo ir komisijų narių atlygio už darbą įstatymo Nr. XIII-198 2, 4, 6, 7, 9 straipsnių ir 1, 2 priedų pakeitimo įstatymas
