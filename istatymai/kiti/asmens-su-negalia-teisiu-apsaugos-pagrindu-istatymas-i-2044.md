@@ -960,3 +960,8 @@ Lietuvos Respublikos neįgaliųjų socialinės integracijos įstatymo Nr. I-2044
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2362](../../pakeitimai/2023/XIV-1722.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25615
 Lietuvos Respublikos neįgaliųjų socialinės integracijos įstatymo Nr. I-2044 pakeitimo įstatymo Nr. XIV-1722 1 straipsnio pakeitimo įstatymas
+
+39.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-683](../../pakeitimai/2025/XV-683.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22572
+Lietuvos Respublikos neįgaliųjų socialinės integracijos įstatymo Nr. I-2044 pakeitimo įstatymo Nr. XIV-1722 3 straipsnio pakeitimo įstatymas
