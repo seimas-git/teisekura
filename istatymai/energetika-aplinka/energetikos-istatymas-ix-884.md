@@ -1111,8 +1111,6 @@ Papildyta straipsniu:
 
 192 straipsnis. Energijos kainos dalies kompensavimas elektros energijos ir (ar) gamtinių dujų buitiniams vartotojams
 
-1. Kai Tarybos prognozuojami elektros energijos ir (ar) gamtinių dujų tarifai, palyginti su taikomais tarifais, didėja daugiau kaip 40 procentų, siekiant sumažinti energijos išlaidas elektros energijos ir (ar) gamtinių dujų buitiniams vartotojams, įvertinus valstybės finansines galimybes, iš valstybės biudžeto lėšų kompensuojama energijos kainos dalis, tokiam kompensavimui numatant lėšas atitinkamų metų valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatyme (toliau – dalinis kompensavimas). Šiame straipsnyje nustatytas dalinis kompensavimas skirtas visiems elektros energijos ir (ar) gamtinių dujų buitiniams vartotojams ir negali būti didesnis kaip 60 procentų galutinės elektros energijos kainos ir (ar) 80 procentų galutinės gamtinių dujų kainos, taikomos elektros energijos ir (ar) gamtinių dujų buitiniams vartotojams. Elektros energijos buitiniams vartotojams, kuriems užtikrinamas elektros energijos garantinis tiekimas dėl to, kad jų pasirinktas nepriklausomas elektros energijos tiekėjas nevykdo prisiimtų įsipareigojimų tiekti elektros energiją sutartomis su elektros energijos vartotojais sąlygomis, nutraukia veiklą arba vienašališkai nutraukia elektros energijos pirkimo–pardavimo sutartį, arba elektros energijos pirkimo–pardavimo ir persiuntimo paslaugos teikimo sutartį, dalinis kompensavimas apskaičiuojamas kaip skirtumas tarp elektros energijos buitiniams vartotojams taikomos elektros energijos garantinio tiekimo kainos ir minimalios 1 kWh elektros energijos kainos ribos, žemiau kurios elektros energijos dalinis kompensavimas netaikomas, ir šis skirtumas negali būti didesnis kaip 60 procentų galutinės elektros energijos kainos, taikomos elektros energijos buitiniams vartotojams. Šiuo paskutiniuoju atveju nustatytas dalinis kompensavimas netaikomas, jei nepriklausomas elektros energijos tiekėjas nevykdo prisiimtų įsipareigojimų tiekti elektros energiją sutartomis su elektros energijos vartotojais sąlygomis, vienašališkai nutraukia elektros energijos pirkimo–pardavimo sutartį arba elektros energijos pirkimo–pardavimo ir persiuntimo paslaugos teikimo sutartį dėl to, kad buitinis elektros energijos vartotojas nevykdo ar netinkamai vykdo sutartinius įpareigojimus ir tai yra esminis sutarties pažeidimas.
-1 dalies redakcija, įsigaliojanti 2023-05-01:
 1. Kai Tarybos prognozuojami elektros energijos ir (ar) gamtinių dujų tarifai, palyginti su taikomais tarifais, didėja daugiau kaip 40 procentų, siekiant sumažinti energijos išlaidas elektros energijos ir (ar) gamtinių dujų buitiniams vartotojams, įvertinus valstybės finansines galimybes, iš valstybės biudžeto lėšų kompensuojama energijos kainos dalis, tokiam kompensavimui numatant lėšas atitinkamų metų valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatyme (toliau – dalinis kompensavimas). Šiame straipsnyje nustatytas dalinis kompensavimas skirtas visiems elektros energijos ir (ar) gamtinių dujų buitiniams vartotojams ir negali būti didesnis kaip 60 procentų galutinės elektros energijos kainos ir (ar) 80 procentų galutinės gamtinių dujų kainos, taikomos elektros energijos ir (ar) gamtinių dujų buitiniams vartotojams.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1666](../../pakeitimai/2022/XIV-1666.md), 2022-12-13, paskelbta TAR 2022-12-21, i. k. 2022-26103
@@ -1290,7 +1288,7 @@ Straipsnio pakeitimai:
 
 6) suskystintų naftos dujų įrenginių eksploatavimo;
 
-7) naftos ir naftos produktų įrenginių eksploatavimo.
+7) naftos ir naftos produktų įrenginių eksploatavimo;
 
 2. Energetikos įrenginių įrengimo ir eksploatavimo veiklos atestatai, nurodyti šio straipsnio 1 dalyje, išduodami ne ilgesniam kaip penkerių metų laikotarpiui. Konkretūs atestatų galiojimo terminai ir jų nustatymo kriterijai, taip pat atestatuose įrašytų duomenų keitimo atvejai ir tvarka nustatomi šiame įstatyme ir Tarybos tvirtinamose asmenų, turinčių teisę įrengti ir eksploatuoti energetikos įrenginius, atestavimo taisyklėse.
 Straipsnio dalies pakeitimai:
@@ -1328,6 +1326,10 @@ Straipsnio punkto pakeitimai:
 7. Šio straipsnio 1 dalyje nurodytus energetikos įrenginių įrengimo ir eksploatavimo veiklos atestatus išduoda, juos keičia, sustabdo atestatų galiojimą, panaikina galiojimo sustabdymą, panaikina atestatų galiojimą ir energetikos įrenginių įrengimo ir eksploatavimo reguliuojamąją veiklą kontroliuoja Taryba.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1968](../../pakeitimai/2019/XIII-1968.md), 2019-02-14, paskelbta TAR 2019-02-26, i. k. 2019-03166
+
+8. Reikalavimas dėl energetikos įrenginių įrengimo ir eksploatavimo veiklos atestatų, nurodytų šio straipsnio 1 dalyje, netaikomas Lietuvos Respublikoje ar kitose valstybėse narėse, Šiaurės Atlanto sutarties organizacijos valstybėse narėse arba trečiosiose šalyse, pasirašiusiose Pasaulio prekybos organizacijos sutartį dėl viešųjų pirkimų ir kitus tarptautinius susitarimus, kurie privalomi šios organizacijos valstybėms narėms, (toliau – nustatytos valstybės) įsteigtiems juridiniams asmenims ar kitoms organizacijoms arba jų padaliniams, taip pat nustatytų valstybių piliečiams ir kitiems fiziniams asmenims, kurie naudojasi Europos Sąjungos teisės aktuose jiems suteiktomis judėjimo valstybėse narėse teisėmis, kai jie su elektros energijos perdavimo sistemos operatoriumi, gamtinių dujų perdavimo sistemos operatoriumi, suskystintų gamtinių dujų terminalo operatoriumi, naftos perdirbimo įrenginių ir magistralinių naftotiekių operatoriumi ir (ar) asmeniu, turinčiu leidimą naudoti jūrinės teritorijos dalį (dalis) atsinaujinančius energijos išteklius naudojančių elektrinių plėtrai ir eksploatacijai, savo valdomuose energetikos objektuose ir (ar) energetikos įrenginiuose yra sudarę rašytinį susitarimą dėl energetikos įrenginių įrengimo ir (ar) eksploatavimo darbų atlikimo, kuriame energetikos įmonių sprendimu numatyti energetikos įrenginių įrengimo ir (ar) eksploatavimo kvalifikaciniai reikalavimai. Nustatytų valstybių juridiniai asmenys ar kitos organizacijos arba jų padaliniai, nustatytų valstybių piliečiai ir kiti fiziniai asmenys, kurie naudojasi Europos Sąjungos teisės aktuose jiems suteiktomis judėjimo valstybėse narėse teisėmis, sudarę šioje dalyje nurodytą rašytinį susitarimą dėl energetikos įrenginių įrengimo ir (ar) eksploatavimo darbų atlikimo energetikos įmonėje, atsako už savo vykdomos veiklos saugumą, patikimumą ir atitiktį energetikos įrenginių įrengimą ir (ar) eksploatavimą reglamentuojančių teisės aktų reikalavimams. Su energetikos įmone sudarytas rašytinis susitarimas, suteikiantis teisę šioje energetikos įmonėje atlikti energetikos įrenginių įrengimo ir (ar) eksploatavimo darbus, nepašalina ir nesumažina šį susitarimą sudariusio juridinio ir (ar) fizinio asmens atsakomybės energetikos įmonei ir tretiesiems asmenims. Fiziniai ir juridiniai asmenys, kurie atlieka energetikos įrenginių įrengimo ir (ar) eksploatavimo darbus pagal rašytinį susitarimą su energetikos įmone, privalo laikytis atitinkamai (mutatis mutandis) taikomų šio straipsnio nuostatų arba turėti lygiavertį draudimo dokumentą, jeigu toks yra suteiktas kitoje valstybėje narėje pagal tos valstybės teisės aktus.
+Papildyta straipsnio dalimi:
+[Nr. XV-688](../../pakeitimai/2025/XV-513.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22578
 
 Straipsnio pakeitimai:
 [Nr. XIII-1455](../../pakeitimai/2018/XIII-1449.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11768
@@ -1445,6 +1447,21 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XIII-2085](../../pakeitimai/2019/XIII-2085.md), 2019-04-26, paskelbta TAR 2019-05-07, i. k. 2019-07395
 
+10. Ūkio subjektams, vykdantiems mažmeninę prekybą suskystintomis naftos dujomis, neprivaloma įsigyti leidimo, nurodyto šio straipsnio 1 dalies 2 punkte, kai jų vykdoma veikla atitinka visas šias sąlygas:
+
+1) ūkio subjektas, kuris neturi šio straipsnio 1 dalies 2 punkte nurodyto leidimo, ir asmuo, kuris turi šio straipsnio 1 dalies 2 punkte nurodytą leidimą, yra sudarę suskystintų naftos dujų pirkimo–pardavimo sutartį;
+
+2) ūkio subjektas, kuris neturi šio straipsnio 1 dalies 2 punkte nurodyto leidimo, ir ūkio subjektas (galutinis pirkėjas) yra sudarę suskystintų naftos dujų pirkimo–pardavimo sutartį;
+
+3) ūkio subjektui (galutiniam pirkėjui) suskystintas naftos dujas fiziškai perduoda (patiekia) prekybos vietoje (degalinėje) asmuo, kuris turi šio straipsnio 1 dalies 2 punkte nurodytą leidimą.
+
+Papildyta straipsnio dalimi:
+[Nr. XV-688](../../pakeitimai/2025/XV-513.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22578
+
+11. Jeigu ūkio subjekto veikla, nurodyta šio straipsnio 10 dalyje, apima mokėjimo priemonių išleidimą (įskaitant riboto naudojimo mokėjimo priemones), tokiam ūkio subjektui taikomas Lietuvos Respublikos mokėjimų įstatymas, įskaitant šiame įstatyme nustatytas išimtis.
+Papildyta straipsnio dalimi:
+[Nr. XV-688](../../pakeitimai/2025/XV-513.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22578
+
 Straipsnio pakeitimai:
 [Nr. XII-382](../../pakeitimai/2013/XII-382.md), 2013-06-18, Žin., 2013, Nr. 68-3414 (2013-06-28)
 
@@ -1561,9 +1578,26 @@ Papildyta straipsnio dalimi:
 Papildyta straipsnio dalimi:
 [Nr. XIII-2085](../../pakeitimai/2019/XIII-2085.md), 2019-04-26, paskelbta TAR 2019-05-07, i. k. 2019-07395
 
-15. Lietuvos energetikos agentūros pagal Lietuvos Respublikos naftos produktų ir naftos valstybės atsargų įstatymą naftos produktų ir naftos valstybės atsargų keitimo veikla nėra laikoma didmenine prekyba naftos produktais ir šiai veiklai neprivaloma įsigyti leidimo, nurodyto šio straipsnio 1 dalies 1 punkte.
+15. Lietuvos energetikos agentūros veikla pagal Lietuvos Respublikos naftos produktų ir naftos valstybės atsargų įstatymą nėra laikoma didmenine prekyba naftos produktais ir šiai veiklai neprivaloma įsigyti leidimo, nurodyto šio straipsnio 1 dalies 1 punkte.
 Papildyta straipsnio dalimi:
 [Nr. XIII-3138](../../pakeitimai/2020/XIII-3138.md), 2020-06-25, paskelbta TAR 2020-06-30, i. k. 2020-14375
+Straipsnio dalies pakeitimai:
+[Nr. XV-688](../../pakeitimai/2025/XV-513.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22578
+
+16. Ūkio subjektams, vykdantiems mažmeninę prekybą nefasuotais naftos produktais, neprivaloma įsigyti leidimo, nurodyto šio straipsnio 1 dalies 4 punkte, kai jų vykdoma veikla atitinka visas šias sąlygas:
+
+1) ūkio subjektas, kuris neturi šio straipsnio 1 dalies 4 punkte nurodyto leidimo, ir asmuo, kuris turi šio straipsnio 1 dalies 4 punkte nurodytą leidimą, yra sudarę nefasuotų naftos produktų pirkimo–pardavimo sutartį;
+
+2) ūkio subjektas, kuris neturi šio straipsnio 1 dalies 4 punkte nurodyto leidimo, ir ūkio subjektas (galutinis pirkėjas) yra sudarę nefasuotų naftos produktų pirkimo–pardavimo sutartį;
+
+3) ūkio subjektui (galutiniam pirkėjui) nefasuotus naftos produktus fiziškai perduoda (patiekia) prekybos vietoje (degalinėje) asmuo, kuris turi šio straipsnio 1 dalies 4 punkte nurodytą leidimą.
+
+Papildyta straipsnio dalimi:
+[Nr. XV-688](../../pakeitimai/2025/XV-513.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22578
+
+17. Jeigu ūkio subjekto veikla, nurodyta šio straipsnio 16 dalyje, apima mokėjimo priemonių išleidimą (įskaitant riboto naudojimo mokėjimo priemones), tokiam ūkio subjektui taikomas Mokėjimų įstatymas, įskaitant šiame įstatyme nustatytas išimtis.
+Papildyta straipsnio dalimi:
+[Nr. XV-688](../../pakeitimai/2025/XV-513.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22578
 
 241 straipsnis. Reglamento (ES) Nr. 1227/2011 pažeidimo tyrimai, energetikos įmonių reguliuojamosios veiklos, energetikos objektų, energetikos įrenginių ir vartotojų energetikos įrenginių patikrinimai
 
@@ -1828,6 +1862,10 @@ Straipsnio dalies pakeitimai:
 8. Energetikos inžinerinių kategorijų darbuotojai, vadovaujantys energetikos objektų, įrenginių įrengimo ir (ar) eksploatavimo darbams ir (ar) juos vykdantys, kurie neturi šio straipsnio 3 dalyje nurodyto išsilavinimo, tačiau iki 2018 m. gruodžio 31 d. buvo atestuoti šio straipsnio 3 dalyje nurodytiems darbams ir (ar) funkcijoms atlikti, gali būti periodiškai atestuojami atestavimo įstaigoje netaikant šio straipsnio 3 dalyje nustatyto reikalavimo turėti ne žemesnį kaip inžinerijos, technologijų ir (ar) fizinių mokslų studijų krypčių grupės aukštąjį koleginį arba jam prilygintą išsilavinimą.
 Papildyta straipsnio dalimi:
 [Nr. XIV-2401](../../pakeitimai/2023/XIV-2401.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25633
+
+9. Šiame straipsnyje nustatyti energetikos darbuotojų kvalifikacijos ir atestavimo reikalavimai netaikomi nustatytose valstybėse įsteigtų juridinių asmenų ar kitų organizacijų arba jų padalinių darbininkų kategorijų energetikos darbuotojams, taip pat nustatytų valstybių piliečiams ir kitiems fiziniams asmenims, kurie naudojasi Europos Sąjungos teisės aktuose jiems suteiktomis judėjimo valstybėse narėse teisėmis ir kurie atlieka darbininkų kategorijų energetikos įrenginių įrengimo ir (ar) eksploatavimo darbus šio įstatymo 22 straipsnio 8 dalyje nurodyto rašytinio susitarimo pagrindu. Tokiu atveju šie energetikos darbuotojai ir nustatytų valstybių piliečiai ir kiti fiziniai asmenys, kurie naudojasi Europos Sąjungos teisės aktuose jiems suteiktomis judėjimo valstybėse narėse teisėmis, turi atitikti šiame rašytiniame susitarime numatytus kvalifikacijos reikalavimus. Šioje dalyje nurodyti nustatytų valstybių juridiniai asmenys ar kitos organizacijos arba jų padaliniai atsako už savo pasitelktų darbuotojų atliekamų darbų ir veiklos saugumą, patikimumą ir atitiktį teisiniam reguliavimui. Šio įstatymo 22 straipsnio 8 dalyje nurodytas rašytinis susitarimas, sudarytas su energetikos įmone ir suteikiantis teisę šioje energetikos įmonėje atlikti darbininkų kategorijų energetikos įrenginių įrengimo ir (ar) eksploatavimo darbus, nepašalina ir nesumažina šiuos darbuotojus pasamdžiusio juridinio asmens ir (ar) energetikos darbuotojo atsakomybės energetikos įmonei ir tretiesiems asmenims.
+Papildyta straipsnio dalimi:
+[Nr. XV-688](../../pakeitimai/2025/XV-513.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22578
 
 Straipsnio pakeitimai:
 [Nr. XIII-1455](../../pakeitimai/2018/XIII-1449.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11768
@@ -2465,3 +2503,13 @@ Lietuvos Respublikos energetikos įstatymo Nr. IX-884 2, 5, 13, 13-1, 15, 33 ir 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-238](../../pakeitimai/2025/XV-238.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11006
 Lietuvos Respublikos energetikos įstatymo Nr. IX-884 2, 8 straipsnių ir priedo pakeitimo įstatymas
+
+40.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-513](../../pakeitimai/2025/XV-513.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20134
+Lietuvos Respublikos energetikos įstatymo Nr. IX-884 16-1 ir 34 straipsnių pakeitimo įstatymas
+
+41.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-688](../../pakeitimai/2025/XV-513.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22578
+Lietuvos Respublikos energetikos įstatymo Nr. IX-884 22, 23, 24 ir 28 straipsnių pakeitimo įstatymas
