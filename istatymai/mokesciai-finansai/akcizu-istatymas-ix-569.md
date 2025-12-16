@@ -36,13 +36,24 @@ Papildyta straipsnio dalimi:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-446](../../pakeitimai/2021/XIV-446.md), 2021-06-29, paskelbta TAR 2021-07-07, i. k. 2021-15450
 
-7. Apmokestinant akcizais elektroninių cigarečių skystį, kaip jis apibrėžtas šio įstatymo 3 straipsnio 111 dalyje, taikomos tik šio įstatymo 11, 13 straipsnių, 19 straipsnio 1, 2 ir 4 dalių, 20, 21, 22 straipsnių ir II skyriaus septintojo skirsnio nuostatos.
+7. Apmokestinant akcizais elektroninių cigarečių skystį, kaip jis apibrėžtas šio įstatymo 3 straipsnio 112 dalyje, taikomos tik šio įstatymo 11, 13 straipsnių, 19 straipsnio 1, 2 ir 4 dalių, 20, 21, 22 straipsnių ir II skyriaus septintojo skirsnio nuostatos.
+TAR pastaba. Įstatymo Nr. XV-286 pakeitimai taikomi nuo 2026-01-01 importuotiems, verslo reikmėms gautiems iš kitos valstybės narės, verslo reikmėms Lietuvos Respublikoje pagamintiems ar Lietuvos Respublikoje verslo reikmėms įsigytiems saldintiems gėrimams, išskyrus atvejus, kai saldinti gėrimai buvo importuoti, verslo reikmėms gauti iš kitos valstybės narės ar Lietuvos Respublikoje pagaminti iki 2025 m. gruodžio 31 d. ir Lietuvos Respublikoje verslo reikmėms įsigyti 2026 m. sausio 1 d. ar vėliau.
 Papildyta straipsnio dalimi:
 [Nr. XIII-1327](../../pakeitimai/2018/XIII-1327.md), 2018-06-28, paskelbta TAR 2018-07-04, i. k. 2018-11320
+Straipsnio dalies pakeitimai:
+[Nr. XV-286](../../pakeitimai/2025/XIV-1933--2026-01-01.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11282
 
-8. Apmokestinant akcizais neapdorotą tabaką, kaip jis apibrėžtas šio įstatymo 3 straipsnio 221 dalyje, taikomos tik šio įstatymo 11, 13, 20, 21 straipsnių, 22 straipsnio 1 dalies ir II skyriaus aštuntojo skirsnio nuostatos.
+8. Apmokestinant akcizais neapdorotą tabaką, kaip jis apibrėžtas šio įstatymo 3 straipsnio 222 dalyje, taikomos tik šio įstatymo 11, 13, 20, 21 straipsnių, 22 straipsnio 1 dalies ir II skyriaus aštuntojo skirsnio nuostatos.
+TAR pastaba. Įstatymo Nr. XV-286 pakeitimai taikomi nuo 2026-01-01 importuotiems, verslo reikmėms gautiems iš kitos valstybės narės, verslo reikmėms Lietuvos Respublikoje pagamintiems ar Lietuvos Respublikoje verslo reikmėms įsigytiems saldintiems gėrimams, išskyrus atvejus, kai saldinti gėrimai buvo importuoti, verslo reikmėms gauti iš kitos valstybės narės ar Lietuvos Respublikoje pagaminti iki 2025 m. gruodžio 31 d. ir Lietuvos Respublikoje verslo reikmėms įsigyti 2026 m. sausio 1 d. ar vėliau.
 Papildyta straipsnio dalimi:
 [Nr. XIII-2279](../../pakeitimai/2019/XIII-2279.md), 2019-07-09, paskelbta TAR 2019-07-25, i. k. 2019-12227
+Straipsnio dalies pakeitimai:
+[Nr. XV-286](../../pakeitimai/2025/XIV-1933--2026-01-01.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11282
+
+81. Apmokestinant akcizais nealkoholinius saldintus gėrimus, kaip jie apibrėžti šio įstatymo 3 straipsnio 221 dalyje, taikomos tik šio įstatymo 11, 13 straipsnių, 19 straipsnio 1, 2 ir 4 dalių, 20, 21, 22 straipsnių ir II skyriaus devintojo skirsnio nuostatos.
+TAR pastaba. Įstatymo Nr. XV-286 pakeitimai taikomi nuo 2026-01-01 importuotiems, verslo reikmėms gautiems iš kitos valstybės narės, verslo reikmėms Lietuvos Respublikoje pagamintiems ar Lietuvos Respublikoje verslo reikmėms įsigytiems saldintiems gėrimams, išskyrus atvejus, kai saldinti gėrimai buvo importuoti, verslo reikmėms gauti iš kitos valstybės narės ar Lietuvos Respublikoje pagaminti iki 2025 m. gruodžio 31 d. ir Lietuvos Respublikoje verslo reikmėms įsigyti 2026 m. sausio 1 d. ar vėliau.
+Papildyta straipsnio dalimi:
+[Nr. XV-286](../../pakeitimai/2025/XIV-1933--2026-01-01.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11282
 
 9. Šio įstatymo nuostatos, reglamentuojančios akcizais apmokestinamų prekių, kurioms taikomas akcizų mokėjimo laikino atidėjimo režimas, gamybos, perdirbimo, laikymo (įskaitant saugojimą) ir gabenimo tvarką, taip pat akcizais apmokestinamų prekių, kurioms netaikomas akcizų mokėjimo laikino atidėjimo režimas, gabenimo tvarką, netaikomos akcizais apmokestinamoms prekėms, kurių muitinis statusas yra ne Sąjungos prekės, kaip tai apibrėžta 2013 m. spalio 9 d. Europos Parlamento ir Tarybos reglamento (ES) Nr. 952/2013, kuriuo nustatomas Sąjungos muitinės kodeksas, su visais pakeitimais (toliau – Sąjungos muitinės kodeksas) 5 straipsnio 24 punkte.
 Straipsnio dalies pakeitimai:
@@ -69,7 +80,12 @@ Straipsnio dalies numeracijos pakeitimas:
 Straipsnio punkto pakeitimai:
 [Nr. XIV-1933](../../pakeitimai/2023/XIV-1933.md), 2023-05-09, paskelbta TAR 2023-05-19, i. k. 2023-09520
 
-7) elektros energija.
+7) elektros energija;
+
+8) nealkoholiniai saldinti gėrimai.
+TAR pastaba. Įstatymo Nr. XV-286 pakeitimai taikomi nuo 2026-01-01 importuotiems, verslo reikmėms gautiems iš kitos valstybės narės, verslo reikmėms Lietuvos Respublikoje pagamintiems ar Lietuvos Respublikoje verslo reikmėms įsigytiems saldintiems gėrimams, išskyrus atvejus, kai saldinti gėrimai buvo importuoti, verslo reikmėms gauti iš kitos valstybės narės ar Lietuvos Respublikoje pagaminti iki 2025 m. gruodžio 31 d. ir Lietuvos Respublikoje verslo reikmėms įsigyti 2026 m. sausio 1 d. ar vėliau.
+Papildyta straipsnio punktu:
+[Nr. XV-286](../../pakeitimai/2025/XIV-1933--2026-01-01.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11282
 
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1327](../../pakeitimai/2018/XIII-1327.md), 2018-06-28, paskelbta TAR 2018-07-04, i. k. 2018-11320
@@ -137,11 +153,18 @@ Papildyta straipsnio dalimi:
 
 3) tabako ritinėliai, kurie nepramoniniu būdu gali būti įvynioti į cigarečių popierių.
 
-111. Elektroninių cigarečių skystis – elektroninėms cigaretėms skirtas skystas gaminys, 2019 metų KN versijoje klasifikuojamas 3824 99 56 ir 3824 99 57 subpozicijose (įskaitant atvejus, kai šie gaminiai yra gaminio, klasifikuojamo KN 8543 70 70 subpozicijoje, sudedamoji dalis).
+111. Cukrūs – kaip apibrėžta 2011 m. spalio 25 d. Europos Parlamento ir Tarybos reglamento (ES) Nr. 1169/2011 dėl informacijos apie maistą teikimo vartotojams, kuriuo iš dalies keičiami Europos Parlamento ir Tarybos reglamentai (EB) Nr. 1924/2006 ir (EB) Nr. 1925/2006 bei kuriuo panaikinami Komisijos direktyva 87/250/EEB, Tarybos direktyva 90/496/EEB, Komisijos direktyva 1999/10/EB, Europos Parlamento ir Tarybos direktyva 2000/13/EB, Komisijos direktyvos 2002/67/EB ir 2008/5/EB bei Komisijos reglamentas (EB) Nr. 608/2004, su visais pakeitimais I priedo 8 dalyje.
+TAR pastaba. Įstatymo Nr. XV-286 pakeitimai taikomi nuo 2026-01-01 importuotiems, verslo reikmėms gautiems iš kitos valstybės narės, verslo reikmėms Lietuvos Respublikoje pagamintiems ar Lietuvos Respublikoje verslo reikmėms įsigytiems saldintiems gėrimams, išskyrus atvejus, kai saldinti gėrimai buvo importuoti, verslo reikmėms gauti iš kitos valstybės narės ar Lietuvos Respublikoje pagaminti iki 2025 m. gruodžio 31 d. ir Lietuvos Respublikoje verslo reikmėms įsigyti 2026 m. sausio 1 d. ar vėliau.
+Papildyta straipsnio dalimi:
+[Nr. XV-286](../../pakeitimai/2025/XIV-1933--2026-01-01.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11282
+
+112. Elektroninių cigarečių skystis – elektroninėms cigaretėms skirtas skystas gaminys, 2019 metų KN versijoje klasifikuojamas 3824 99 56 ir 3824 99 57 subpozicijose (įskaitant atvejus, kai šie gaminiai yra gaminio, klasifikuojamo KN 8543 70 70 subpozicijoje, sudedamoji dalis).
 Papildyta straipsnio dalimi:
 [Nr. XIII-1327](../../pakeitimai/2018/XIII-1327.md), 2018-06-28, paskelbta TAR 2018-07-04, i. k. 2018-11320
 Straipsnio dalies pakeitimai:
 [Nr. XIV-777](../../pakeitimai/2021/XIV-446.md), 2021-12-16, paskelbta TAR 2021-12-28, i. k. 2021-27358
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-286](../../pakeitimai/2025/XIV-1933--2026-01-01.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11282
 
 12. Elektros energija – KN 2716 pozicijoje klasifikuojama energija.
 
@@ -166,6 +189,11 @@ Straipsnio dalies pakeitimai:
 16. Europos Sąjungos teritorija – valstybių narių teritorijos, kaip jos apibrėžtos šio straipsnio 33 dalyje.
 
 17. Faktinė tūrinė alkoholio koncentracija procentais – 20 °C temperatūros gryno alkoholio tūrio dalių skaičius, tenkantis tos pačios temperatūros produkto 100 tūrio dalių.
+
+171. Gėrimų koncentratai – maisto produktai, kuriuos skiedžiant vandeniu arba kitais skysčiais ruošiami nealkoholiniai saldinti gėrimai.
+TAR pastaba. Įstatymo Nr. XV-286 pakeitimai taikomi nuo 2026-01-01 importuotiems, verslo reikmėms gautiems iš kitos valstybės narės, verslo reikmėms Lietuvos Respublikoje pagamintiems ar Lietuvos Respublikoje verslo reikmėms įsigytiems saldintiems gėrimams, išskyrus atvejus, kai saldinti gėrimai buvo importuoti, verslo reikmėms gauti iš kitos valstybės narės ar Lietuvos Respublikoje pagaminti iki 2025 m. gruodžio 31 d. ir Lietuvos Respublikoje verslo reikmėms įsigyti 2026 m. sausio 1 d. ar vėliau.
+Papildyta straipsnio dalimi:
+[Nr. XV-286](../../pakeitimai/2025/XIV-1933--2026-01-01.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11282
 
 18. Importo vieta – vieta, kurioje prekės yra tuo metu, kai jos išleidžiamos į laisvą apyvartą pagal Sąjungos muitinės kodekso 201 straipsnį.
 Straipsnio dalies pakeitimai:
@@ -195,25 +223,45 @@ Straipsnio punkto pakeitimai:
 
 2) jų faktinė tūrinė alkoholio koncentracija procentais yra didesnė kaip 1,2 procento, bet ne didesnė kaip 15 procentų, o jeigu ji yra didesnė kaip 5,5 procento, ji turi būti gauta tik fermentuojant.
 
-221. Neapdorotas tabakas – prie apdoroto tabako, kaip jis apibrėžtas šio straipsnio 9 dalyje, ir kaitinamojo tabako produktų, kaip jie apibrėžti šio straipsnio 181 dalyje, nepriskiriami 2019 metų KN versijos KN 2401 pozicijoje klasifikuojami produktai.
+221. Nealkoholiniai saldinti gėrimai (toliau – saldinti gėrimai) – pridėtinių cukrų, kai jų kiekis 100 ml gėrimo viršija 2,5 g, ar saldiklių turintis vanduo, mineralinis vanduo ir kiti gėrimai, kurie nepriskiriami prie alkoholinių gėrimų ir etilo alkoholio. Šio įstatymo taikymo tikslais nealkoholiniais saldintais gėrimais taip pat laikomi gėrimų koncentratai, tačiau jais nelaikomi farmacijos produktai, medicinos priemonės, maisto papildai, specialiosios medicininės paskirties maisto produktai, pradinio maitinimo kūdikių mišiniai ir tolesnio maitinimo kūdikių mišiniai.
+TAR pastaba. Įstatymo Nr. XV-286 pakeitimai taikomi nuo 2026-01-01 importuotiems, verslo reikmėms gautiems iš kitos valstybės narės, verslo reikmėms Lietuvos Respublikoje pagamintiems ar Lietuvos Respublikoje verslo reikmėms įsigytiems saldintiems gėrimams, išskyrus atvejus, kai saldinti gėrimai buvo importuoti, verslo reikmėms gauti iš kitos valstybės narės ar Lietuvos Respublikoje pagaminti iki 2025 m. gruodžio 31 d. ir Lietuvos Respublikoje verslo reikmėms įsigyti 2026 m. sausio 1 d. ar vėliau.
+Papildyta straipsnio dalimi:
+[Nr. XV-286](../../pakeitimai/2025/XIV-1933--2026-01-01.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11282
+
+222. Neapdorotas tabakas – prie apdoroto tabako, kaip jis apibrėžtas šio straipsnio 9 dalyje, ir kaitinamojo tabako produktų, kaip jie apibrėžti šio straipsnio 181 dalyje, nepriskiriami 2019 metų KN versijos KN 2401 pozicijoje klasifikuojami produktai.
 Papildyta straipsnio dalimi:
 [Nr. XIII-2279](../../pakeitimai/2019/XIII-2279.md), 2019-07-09, paskelbta TAR 2019-07-25, i. k. 2019-12227
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-286](../../pakeitimai/2025/XIV-1933--2026-01-01.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11282
 
-222. Neteisėtas prekių įvežimas – prekių, kurioms nebuvo įforminta išleidimo į laisvą apyvartą procedūra pagal Sąjungos muitinės kodekso 201 straipsnį ir dėl kurių atsirado skola muitinei pagal Sąjungos muitinės kodekso 79 straipsnio 1 dalį arba tokia skola būtų atsiradusi, jei prekėms būtų buvęs taikomas muitas, įvežimas į Europos Sąjungos teritoriją.
+223. Neteisėtas prekių įvežimas – prekių, kurioms nebuvo įforminta išleidimo į laisvą apyvartą procedūra pagal Sąjungos muitinės kodekso 201 straipsnį ir dėl kurių atsirado skola muitinei pagal Sąjungos muitinės kodekso 79 straipsnio 1 dalį arba tokia skola būtų atsiradusi, jei prekėms būtų buvęs taikomas muitas, įvežimas į Europos Sąjungos teritoriją.
 Papildyta straipsnio dalimi:
 [Nr. XIV-777](../../pakeitimai/2021/XIV-446.md), 2021-12-16, paskelbta TAR 2021-12-28, i. k. 2021-27358
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-286](../../pakeitimai/2025/XIV-1933--2026-01-01.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11282
 
-223. Paskirties valstybė narė – valstybė narė, į kurią turi būti pristatytos arba kurioje turi būti naudojamos akcizais apmokestinamos prekės pagal šio įstatymo ar tolygias kitų valstybių narių teisės aktų nuostatas.
+224. Paskirties valstybė narė – valstybė narė, į kurią turi būti pristatytos arba kurioje turi būti naudojamos akcizais apmokestinamos prekės pagal šio įstatymo ar tolygias kitų valstybių narių teisės aktų nuostatas.
 Papildyta straipsnio dalimi:
 [Nr. XIV-777](../../pakeitimai/2021/XIV-446.md), 2021-12-16, paskelbta TAR 2021-12-28, i. k. 2021-27358
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-286](../../pakeitimai/2025/XIV-1933--2026-01-01.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11282
 
-224. Patvirtintas akcizais apmokestinamų prekių gavėjas (toliau – patvirtintas gavėjas) – asmuo, kuris šio įstatymo ir jo įgyvendinamųjų teisės aktų nustatyta tvarka yra įsiregistravęs gauti iš kitos valstybės narės komerciniams tikslams akcizais apmokestinamų prekių, kurioms netaikomas akcizų mokėjimo laikino atidėjimo režimas. Patvirtintais gavėjais laikomi ir kitų valstybių narių kompetentingų institucijų pripažinti asmenys.
+225. Patvirtintas akcizais apmokestinamų prekių gavėjas (toliau – patvirtintas gavėjas) – asmuo, kuris šio įstatymo ir jo įgyvendinamųjų teisės aktų nustatyta tvarka yra įsiregistravęs gauti iš kitos valstybės narės komerciniams tikslams akcizais apmokestinamų prekių, kurioms netaikomas akcizų mokėjimo laikino atidėjimo režimas. Patvirtintais gavėjais laikomi ir kitų valstybių narių kompetentingų institucijų pripažinti asmenys.
 Papildyta straipsnio dalimi:
 [Nr. XIV-777](../../pakeitimai/2021/XIV-446.md), 2021-12-16, paskelbta TAR 2021-12-28, i. k. 2021-27358
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-286](../../pakeitimai/2025/XIV-1933--2026-01-01.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11282
 
-225. Patvirtintas akcizais apmokestinamų prekių siuntėjas (toliau – patvirtintas siuntėjas) – asmuo, kuris šio įstatymo ir jo įgyvendinamųjų teisės aktų nustatyta tvarka yra įsiregistravęs išsiųsti į kitą valstybę narę komerciniams tikslams akcizais apmokestinamų prekių, kurioms netaikomas akcizų mokėjimo laikino atidėjimo režimas. Patvirtintais siuntėjais laikomi ir kitų valstybių narių kompetentingų institucijų pripažinti asmenys.
+226. Patvirtintas akcizais apmokestinamų prekių siuntėjas (toliau – patvirtintas siuntėjas) – asmuo, kuris šio įstatymo ir jo įgyvendinamųjų teisės aktų nustatyta tvarka yra įsiregistravęs išsiųsti į kitą valstybę narę komerciniams tikslams akcizais apmokestinamų prekių, kurioms netaikomas akcizų mokėjimo laikino atidėjimo režimas. Patvirtintais siuntėjais laikomi ir kitų valstybių narių kompetentingų institucijų pripažinti asmenys.
 Papildyta straipsnio dalimi:
 [Nr. XIV-777](../../pakeitimai/2021/XIV-446.md), 2021-12-16, paskelbta TAR 2021-12-28, i. k. 2021-27358
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-286](../../pakeitimai/2025/XIV-1933--2026-01-01.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11282
+
+227. Pridėtiniai cukrūs – nealkoholinių saldintų gėrimų gamybos metu pridedami cukrūs.
+TAR pastaba. Įstatymo Nr. XV-286 pakeitimai taikomi nuo 2026-01-01 importuotiems, verslo reikmėms gautiems iš kitos valstybės narės, verslo reikmėms Lietuvos Respublikoje pagamintiems ar Lietuvos Respublikoje verslo reikmėms įsigytiems saldintiems gėrimams, išskyrus atvejus, kai saldinti gėrimai buvo importuoti, verslo reikmėms gauti iš kitos valstybės narės ar Lietuvos Respublikoje pagaminti iki 2025 m. gruodžio 31 d. ir Lietuvos Respublikoje verslo reikmėms įsigyti 2026 m. sausio 1 d. ar vėliau.
+Papildyta straipsnio dalimi:
+[Nr. XV-286](../../pakeitimai/2025/XIV-1933--2026-01-01.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11282
 
 23. Putojantis vynas iš šviežių vynuogių – alkoholinis gėrimas, kuris atitinka visus šiuos požymius:
 
@@ -246,6 +294,11 @@ Straipsnio dalies pakeitimai:
 1) suplėšytas, supjaustytas ar kitaip susmulkintas ir suspaustas į briketus (kubelius) arba nesuspaustas tabakas, tinkamas rūkyti jo papildomai neapdorojus pramoniniu būdu;
 
 2) mažmeninei prekybai skirtos tabako liekanos (tabako lapų liekanos ir šalutiniai produktai, gauti apdorojant tabaką ir gaminant tabako produktus), nepriskirtinos prie šio straipsnio 10 ir 11 dalyse nurodytų produktų, jeigu jos gali būti rūkomos.
+
+271. Saldikliai – kaip apibrėžta 2008 m. gruodžio 16 d. Europos Parlamento ir Tarybos reglamento (EB) Nr. 1333/2008 dėl maisto priedų su visais pakeitimais I priedo 1 punkte.
+TAR pastaba. Įstatymo Nr. XV-286 pakeitimai taikomi nuo 2026-01-01 importuotiems, verslo reikmėms gautiems iš kitos valstybės narės, verslo reikmėms Lietuvos Respublikoje pagamintiems ar Lietuvos Respublikoje verslo reikmėms įsigytiems saldintiems gėrimams, išskyrus atvejus, kai saldinti gėrimai buvo importuoti, verslo reikmėms gauti iš kitos valstybės narės ar Lietuvos Respublikoje pagaminti iki 2025 m. gruodžio 31 d. ir Lietuvos Respublikoje verslo reikmėms įsigyti 2026 m. sausio 1 d. ar vėliau.
+Papildyta straipsnio dalimi:
+[Nr. XV-286](../../pakeitimai/2025/XIV-1933--2026-01-01.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11282
 
 28. Neteko galios nuo 2023-02-13.
 Straipsnio dalies pakeitimai:
@@ -500,9 +553,10 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2581](../../pakeitimai/2019/XIII-2581.md), 2019-12-03, paskelbta TAR 2019-12-12, i. k. 2019-20017
 
-10) akcizais apmokestinamas prekes, kurioms šio įstatymo 37 straipsnio 2 ar 3 dalyje, 38 straipsnio 2 dalyje arba 39 straipsnio 2 ar 3 dalyje nustatyta tvarka buvo pritaikytos nurodytose dalyse nustatytos akcizų lengvatos, tačiau kurios buvo panaudotos kitiems negu šiose dalyse nurodytiems tikslams;
+10) akcizais apmokestinamas prekes, kurioms šio įstatymo 37 straipsnio 2 ar 3 dalyje, 371 straipsnio 2 dalyje, 38 straipsnio 2 dalyje arba 39 straipsnio 2 ar 3 dalyje nustatyta tvarka buvo pritaikytos nurodytose dalyse nustatytos akcizų lengvatos, tačiau kurios buvo panaudotos kitiems negu šiose dalyse nurodytiems tikslams;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-2473](../../pakeitimai/2024/XIV-2473.md), 2024-02-15, paskelbta TAR 2024-02-20, i. k. 2024-03206
+[Nr. XV-679](../../pakeitimai/2025/XIV-1933--2026-01-01.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22568
 
 11) laikomus KN 2710 19 91‒2710 19 99 subpozicijose klasifikuojamus energinius produktus, už kuriuos akcizai vadovaujantis šio įstatymo nuostatomis nesumokėti.
 Papildyta straipsnio punktu:
@@ -907,7 +961,7 @@ ETILO ALKOHOLIS IR ALKOHOLINIAI GĖRIMAI
 
 23 straipsnis. Alui taikomi akcizų tarifai
 
-1. Alui taikomas 10,97 euro už 1 procentą faktinės tūrinės alkoholio koncentracijos procentais akcizų tarifas, kuris nustatomas už produkto hektolitrą.
+1. Alui taikomas 12,74 euro už 1 procentą faktinės tūrinės alkoholio koncentracijos procentais akcizų tarifas, kuris nustatomas už produkto hektolitrą.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1120](../../pakeitimai/2014/XII-1120.md), 2014-09-23, paskelbta TAR 2014-10-03, i. k. 2014-13632
 [Nr. XII-1358](../../pakeitimai/2014/XII-1358.md), 2014-11-25, paskelbta TAR 2014-12-03, i. k. 2014-18645
@@ -931,9 +985,9 @@ Straipsnio pakeitimai:
 
 Vynui iš šviežių vynuogių ir kitiems fermentuotiems gėrimams taikomi akcizų tarifai:
 
-1) vynui ir kitiems fermentuotiems gėrimams, kurių faktinė tūrinė etilo alkoholio koncentracija (kitų fermentuotų gėrimų atveju – gauta tik fermentuojant) procentais yra ne didesnė kaip 8,5 procento, – 127 eurai už produkto hektolitrą;
+1) vynui ir kitiems fermentuotiems gėrimams, kurių faktinė tūrinė etilo alkoholio koncentracija (kitų fermentuotų gėrimų atveju – gauta tik fermentuojant) procentais yra ne didesnė kaip 8,5 procento, – 148 eurai už produkto hektolitrą;
 
-2) šio straipsnio 1 punkte nenurodytiems gėrimams – 254 eurai už produkto hektolitrą.
+2) šio straipsnio 1 punkte nenurodytiems gėrimams – 296 eurai už produkto hektolitrą.
 
 Straipsnio pakeitimai:
 [Nr. XII-1120](../../pakeitimai/2014/XII-1120.md), 2014-09-23, paskelbta TAR 2014-10-03, i. k. 2014-13632
@@ -947,9 +1001,9 @@ Straipsnio pakeitimai:
 
 Tarpiniams produktams taikomi tokie akcizų tarifai:
 
-1) tarpiniams produktams, kurių faktinė tūrinė alkoholio koncentracija procentais yra ne didesnė kaip 15 procentų, – 292 eurai už produkto hektolitrą;
+1) tarpiniams produktams, kurių faktinė tūrinė alkoholio koncentracija procentais yra ne didesnė kaip 15 procentų, – 365 eurai už produkto hektolitrą;
 
-2) tarpiniams produktams, kurių faktinė tūrinė alkoholio koncentracija procentais yra didesnė kaip 15 procentų, – 370 eurų už produkto hektolitrą.
+2) tarpiniams produktams, kurių faktinė tūrinė alkoholio koncentracija procentais yra didesnė kaip 15 procentų, – 411 eurų už produkto hektolitrą.
 
 Straipsnio pakeitimai:
 [Nr. XII-1120](../../pakeitimai/2014/XII-1120.md), 2014-09-23, paskelbta TAR 2014-10-03, i. k. 2014-13632
@@ -961,7 +1015,7 @@ Straipsnio pakeitimai:
 
 26 straipsnis. Etilo alkoholiui taikomi akcizų tarifai
 
-1. Etilo alkoholiui taikomas 2 778 eurų už gryno etilo alkoholio hektolitrą akcizų tarifas.
+1. Etilo alkoholiui taikomas 3 130 eurų už gryno etilo alkoholio hektolitrą akcizų tarifas.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1120](../../pakeitimai/2014/XII-1120.md), 2014-09-23, paskelbta TAR 2014-10-03, i. k. 2014-13632
 [Nr. XII-1358](../../pakeitimai/2014/XII-1358.md), 2014-11-25, paskelbta TAR 2014-12-03, i. k. 2014-18645
@@ -1047,7 +1101,7 @@ APDOROTAS TABAKAS
 
 2. Cigaretėms taikomas toks akcizų tarifas:
 
-1) specifinis elementas – 92,6 euro;
+1) specifinis elementas – 100,5 euro;
 Straipsnio punkto pakeitimai:
 [Nr. XII-1358](../../pakeitimai/2014/XII-1358.md), 2014-11-25, paskelbta TAR 2014-12-03, i. k. 2014-18645
 [Nr. XII-2145](../../pakeitimai/2015/XII-2145.md), 2015-12-08, paskelbta TAR 2015-12-10, i. k. 2015-19628
@@ -1059,7 +1113,7 @@ Straipsnio punkto pakeitimai:
 
 2) vertybinis elementas – 25 procentai.
 
-3. Šio straipsnio 1 dalyje cigaretėms nustatytas kombinuotasis akcizų tarifas turi būti ne mažesnis kaip 149,7 euro už 1 000 cigarečių.
+3. Šio straipsnio 1 dalyje cigaretėms nustatytas kombinuotasis akcizų tarifas turi būti ne mažesnis kaip 162,4 euro už 1 000 cigarečių.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1358](../../pakeitimai/2014/XII-1358.md), 2014-11-25, paskelbta TAR 2014-12-03, i. k. 2014-18645
 [Nr. XII-2145](../../pakeitimai/2015/XII-2145.md), 2015-12-08, paskelbta TAR 2015-12-10, i. k. 2015-19628
@@ -1083,9 +1137,9 @@ Straipsnio pakeitimai:
 
 31 straipsnis. Kitam apdorotam tabakui taikomi akcizų tarifai
 
-1. Cigarams ir cigarilėms taikomas 109,7 euro už kilogramą produkto akcizų tarifas.
+1. Cigarams ir cigarilėms taikomas 126,7 euro už kilogramą produkto akcizų tarifas.
 
-2. Rūkomajam tabakui taikomas 123,5 euro už kilogramą produkto akcizų tarifas.
+2. Rūkomajam tabakui taikomas 135,2 euro už kilogramą produkto akcizų tarifas.
 
 Straipsnio pakeitimai:
 [Nr. XIII-1327](../../pakeitimai/2018/XIII-1327.md), 2018-06-28, paskelbta TAR 2018-07-04, i. k. 2018-11320
@@ -1151,7 +1205,9 @@ Straipsnio pakeitimai:
 
 1. Gazoliams, jeigu šiame straipsnyje nenustatyta kitaip, taikomas akcizų tarifas, susidedantis iš:
 
-1) pastoviosios dalies – 466 eurų už 1 000 litrų produkto;
+1) pastoviosios dalies – 500 eurų už 1 000 litrų produkto;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1933](../../pakeitimai/2023/XIV-1933.md), 2023-05-09, paskelbta TAR 2023-05-19, i. k. 2023-09520
 
 2) kintamosios dalies – CO2 dedamosios, nurodytos šio įstatymo 3 priede.
 
@@ -1398,13 +1454,17 @@ Akcizų už akmens anglis, koksą, lignitą ir (arba) šildymui skirtas durpes m
 
 1. Akmens anglims taikomas akcizų tarifas, susidedantis iš:
 
-1) pastoviosios dalies – 15 eurų už toną produkto;
+1) pastoviosios dalies – 30 eurų už toną produkto;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1933](../../pakeitimai/2023/XIV-1933.md), 2023-05-09, paskelbta TAR 2023-05-19, i. k. 2023-09520
 
 2) kintamosios dalies – CO2 dedamosios, nurodytos šio įstatymo 3 priede.
 
 2. Koksui ir lignitui taikomas akcizų tarifas, susidedantis iš:
 
-1) pastoviosios dalies – 15 eurų už toną produkto;
+1) pastoviosios dalies – 30 eurų už toną produkto;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-1933](../../pakeitimai/2023/XIV-1933.md), 2023-05-09, paskelbta TAR 2023-05-19, i. k. 2023-09520
 
 2) kintamosios dalies – CO2 dedamosios, nurodytos šio įstatymo 3 priede.
 
@@ -1477,7 +1537,9 @@ Straipsnio pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XIV-1933](../../pakeitimai/2023/XIV-1933.md), 2023-05-09, paskelbta TAR 2023-05-19, i. k. 2023-09520
 
-4) buitiniams gamtinių dujų vartotojams, kaip jie apibrėžti Gamtinių dujų įstatyme, taip pat asmenims, kurie pagal Labdaros ir paramos įstatymą turi paramos gavėjo statusą, tiekiamos gamtinės dujos;
+4) Neteko galios nuo 2026-01-01
+Straipsnio punkto naikinimas:
+[Nr. XIV-1933](../../pakeitimai/2023/XIV-1933.md), 2023-05-09, paskelbta TAR 2023-05-19, i. k. 2023-09520
 
 5) gamtinės dujos, naudojamos technologinėms reikmėms gamtinių dujų perdavimo ir skirstymo tinkluose ir gamtinių dujų skystinimo bei suskystintų gamtinių dujų pakartotinio dujinimo procesų metu;
 Straipsnio punkto pakeitimai:
@@ -1495,17 +1557,18 @@ Straipsnio pakeitimai:
 
 59 straipsnis. Gamtinėms dujoms taikomi akcizų tarifai
 
-1. Gamtinėms dujoms, išskyrus šio straipsnio 2 ir 3 dalyse nurodytas gamtines dujas, taikomas 23,60 euro už vieną megavatvalandę produkto akcizų tarifas.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-814](../../pakeitimai/2017/XIII-814.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20008
+1. Gamtinėms dujoms, išskyrus šio straipsnio 2, 3 ir 4 dalyse nurodytas gamtines dujas, taikomas 23,60 euro už vieną megavatvalandę produkto akcizų tarifas.
 
-2. Gamtinėms dujoms, kurios naudojamos kaip šildymui skirtas kuras, išskyrus šio straipsnio 3 dalyje nurodytą atvejį, taikomas 1,08 euro už vieną megavatvalandę produkto akcizų tarifas.
+2. Gamtinėms dujoms, kurios naudojamos kaip šildymui skirtas kuras, išskyrus šio straipsnio 3 dalyje nurodytą atvejį, taikomas 1,50 euro už vieną megavatvalandę produkto akcizų tarifas.
 
-3. Gamtinėms dujoms, kurios naudojamos kaip šildymui skirtas kuras verslo reikmėms, taikomas 0,54 euro už vieną megavatvalandę produkto akcizų tarifas. Šiame įstatyme gamtinių dujų kaip šildymui skirto kuro naudojimas verslo reikmėms suprantamas kaip jų naudojimas asmens, kuris vykdo ekonominę veiklą, kaip ji apibrėžta Pridėtinės vertės mokesčio įstatyme.
+3. Gamtinėms dujoms, kurios naudojamos kaip šildymui skirtas kuras verslo reikmėms, taikomas 1 euro už vieną megavatvalandę produkto akcizų tarifas. Šiame įstatyme gamtinių dujų, kaip šildymui skirto kuro, naudojimas verslo reikmėms suprantamas kaip jų naudojimas asmens, kuris vykdo ekonominę veiklą, kaip ji apibrėžta Pridėtinės vertės mokesčio įstatyme.
+
+4. Gamtinėms dujoms, kurios tiekiamos buitiniams gamtinių dujų vartotojams, kaip jie apibrėžti Lietuvos Respublikos gamtinių dujų įstatyme, taip pat asmenims, kurie pagal Labdaros ir paramos įstatymą turi paramos gavėjo statusą, taikomas 0,50 euro už vieną megavatvalandę produkto akcizų tarifas.
 
 Straipsnio pakeitimai:
 [Nr. XII-1120](../../pakeitimai/2014/XII-1120.md), 2014-09-23, paskelbta TAR 2014-10-03, i. k. 2014-13632
 [Nr. XII-2128](../../pakeitimai/2015/XII-2128.md), 2015-12-03, paskelbta TAR 2015-12-09, i. k. 2015-19496
+[Nr. XIV-1933](../../pakeitimai/2023/XIV-1933.md), 2023-05-09, paskelbta TAR 2023-05-19, i. k. 2023-09520
 
 60 straipsnis. Akcizų už gamtines dujas deklaracijos pateikimas ir mokesčio sumokėjimas
 
@@ -1622,9 +1685,9 @@ Papildyta straipsnio dalimi:
 
 65 straipsnis. Kaitinamojo tabako produktams ir elektroninių cigarečių skysčiui taikomi akcizų tarifai
 
-1. Kaitinamojo tabako produktams taikomas 89,4 euro už 1 000 vienetų kaitinamojo tabako produktų akcizų tarifas.
+1. Kaitinamojo tabako produktams taikomas 100,6 euro už 1 000 vienetų kaitinamojo tabako produktų akcizų tarifas.
 
-2. Elektroninių cigarečių skysčiui taikomas 0,63 euro už mililitrą skysčio akcizų tarifas.
+2. Elektroninių cigarečių skysčiui taikomas 1,56 euro už mililitrą skysčio akcizų tarifas.
 
 Straipsnio pakeitimai:
 [Nr. XIV-446](../../pakeitimai/2021/XIV-446.md), 2021-06-29, paskelbta TAR 2021-07-07, i. k. 2021-15450
@@ -1747,7 +1810,7 @@ Straipsnio dalies pakeitimai:
 
 74 straipsnis. Neapdorotam tabakui taikomas akcizų tarifas
 
-Neapdorotam tabakui taikomas 123,5 euro už kilogramą neapdoroto tabako akcizų tarifas.
+Neapdorotam tabakui taikomas 135,2 euro už kilogramą neapdoroto tabako akcizų tarifas.
 
 Straipsnio pakeitimai:
 [Nr. XIV-446](../../pakeitimai/2021/XIV-446.md), 2021-06-29, paskelbta TAR 2021-07-07, i. k. 2021-15450
@@ -1756,10 +1819,85 @@ Straipsnio pakeitimai:
 Papildyta skirsniu:
 [Nr. XIII-2279](../../pakeitimai/2019/XIII-2279.md), 2019-07-09, paskelbta TAR 2019-07-25, i. k. 2019-12227
 
+DEVINTASIS SKIRSNIS
+SALDINTŲ GĖRIMŲ APMOKESTINIMAS AKCIZAIS
+
+75 straipsnis. Prievolė mokėti akcizus už saldintus gėrimus
+
+1. Prievolė mokėti akcizus už saldintus gėrimus atsiranda, jeigu už juos akcizai nesumokėti:
+
+1) verslo reikmėms gautus iš kitos valstybės narės saldintus gėrimus arba
+
+2) verslo reikmėms Lietuvos Respublikoje pagamintus saldintus gėrimus, arba
+
+3) importuojamus saldintus gėrimus, arba
+
+4) verslo reikmėms Lietuvos Respublikoje įsigytus saldintus gėrimus.
+
+2. Prievolė mokėti akcizus už šio straipsnio 1 dalyje nurodytus saldintus gėrimus atsiranda tuo metu, kai susidaro bent viena iš šio straipsnio 1 dalyje nurodytų aplinkybių.
+
+3. Šiame įstatyme saldintų gėrimų naudojimas verslo reikmėms suprantamas kaip jų naudojimas asmens, kuris vykdo ekonominę veiklą, kaip ji apibrėžta Pridėtinės vertės mokesčio įstatyme, (toliau šiame skirsnyje – asmuo).
+
+4. Asmuo, verslo reikmėms gaunantis iš kitos valstybės narės ir (arba) Lietuvos Respublikoje gaminantis saldintus gėrimus, privalo centrinio mokesčių administratoriaus nustatyta tvarka įsiregistruoti akcizų už saldintus gėrimus mokėtoju.
+
+76 straipsnis. Akcizų už saldintus gėrimus mokėtojai
+
+Akcizų už saldintus gėrimus mokėtojai yra registruoti akcizų už saldintus gėrimus mokėtojai, saldintų gėrimų importuotojai ir (arba) asmenys, verslo reikmėms Lietuvos Respublikoje įsigyjantys saldintų gėrimų.
+
+77 straipsnis. Saldintų gėrimų atleidimas nuo akcizų
+
+1. Be šio įstatymo 19 straipsnio 1 dalyje nurodytų atvejų, nuo akcizų už saldintus gėrimus atleidžiami:
+
+1) į kitą valstybę narę išgabenti saldinti gėrimai;
+
+2) saldinti gėrimai, skirti farmacijos produktų, medicinos priemonių, maisto papildų, specialiosios medicininės paskirties maisto produktų, pradinio maitinimo kūdikių mišinių, tolesnio maitinimo kūdikių mišinių gamybai, farmacijos produktų kontrolei bei kitai farmacinei veiklai vykdyti, taip pat saldinti gėrimai, naudojami valstybinę farmacijos produktų ir maisto kontrolę atliekančių institucijų funkcijoms įgyvendinti;
+
+3) saldinti gėrimai, skirti maisto produktų gamybai;
+
+4) saldinti gėrimai, panaudoti etilo alkoholio, alkoholinių gėrimų ir saldintų gėrimų, už kuriuos akcizai sumokėti, gamybai;
+
+5) nefasuoti saldinti gėrimai, pagaminti viešojo maitinimo įstaigose;
+
+6) saldinti gėrimai, panaudoti būtiniems bandymams gamybos metu atlikti, privalomiems tyrimams, kai saldintų gėrimų pavyzdžiai paimami tam įgaliotų institucijų, taip pat saldinti gėrimai, skirti moksliniams tyrimams;
+
+7) verslo reikmėms Lietuvos Respublikoje įsigyti saldinti gėrimai, jeigu už šiuos saldintus gėrimus akcizai jau sumokėti gaunant juos iš kitos valstybės narės, importuojant ar pagaminus juos Lietuvos Respublikoje.
+
+2. Akcizai neskaičiuojami arba sumokėti akcizai grąžinami už prarastą saldintų gėrimų kiekį, neviršijantį natūralios netekties normų, mutatis mutandis taikant Lietuvos Respublikos pelno mokesčio įstatymo 23 straipsnio nuostatas, taip pat už saldintus gėrimus, prarastus dėl nenugalimos jėgos (force majeure) aplinkybių, jeigu tai įrodyta Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka, taip pat už kitus dėl nuo asmens nepriklausančių priežasčių (prekių sunaikinimo dėl realizacijos terminų pasibaigimo, nusikalstamos trečiųjų asmenų veikos ir kt.) negrįžtamai prarastus ar visiškai sunaikintus saldintus gėrimus, jeigu asmuo gali pateikti tai patvirtinančius dokumentus.
+
+3. Tais atvejais, kai akcizai už saldintus gėrimus, kurie vadovaujantis šio straipsnio nuostatomis yra atleidžiami nuo akcizų, yra sumokėti, jie grąžinami centrinio mokesčių administratoriaus nustatyta tvarka.
+
+78 straipsnis. Saldintiems gėrimams taikomi akcizų tarifai
+
+1. Saldintiems gėrimams (neatsižvelgiant į tai, ar jų sudėtyje yra saldiklių), išskyrus gėrimų koncentratus, taikomi akcizų tarifai:
+
+1) saldintiems gėrimams, kuriuose pridėtinių cukrų 100 ml gėrimo yra mažiau kaip 8 g, taikomas 7,4 euro už produkto hektolitrą akcizų tarifas;
+
+2) saldintiems gėrimams, kuriuose pridėtinių cukrų 100 ml gėrimo yra 8 g arba daugiau, taikomas 21 euro už produkto hektolitrą akcizų tarifas.
+
+2. Gėrimų koncentratams taikomas 105 eurų už produkto hektolitrą akcizų tarifas (jeigu jie skysti) arba 4,3 euro už produkto kilogramą akcizų tarifas (kitais atvejais).
+
+3. Šio straipsnio 1 dalyje nenurodytiems saldintiems gėrimams, turintiems pridėtinių cukrų, kurių 100 ml gėrimo yra iki 2,5 g, ir saldiklių arba tik saldiklių, taikomas šio straipsnio 1 dalies 1 punkte nustatytas akcizų tarifas.
+
+79 straipsnis. Akcizų už saldintus gėrimus deklaracijos pateikimas ir mokesčio sumokėjimas
+
+1. Akcizų už saldintus gėrimus mokestinis laikotarpis yra kalendorinis mėnuo. Jam pasibaigus, iki kito mėnesio 15 dienos asmuo, kuriam šio įstatymo 75 straipsnio 1 dalies 1, 2 ir 4 punktuose nustatytais pagrindais atsiranda prievolė mokėti akcizus už saldintus gėrimus, privalo pateikti akcizų už saldintus gėrimus deklaraciją, kurioje privalo būti deklaruota akcizų suma, apskaičiuota už saldintus gėrimus, už kuriuos šio įstatymo 75 straipsnyje nustatytais pagrindais atsirado prievolė tą mokestinį laikotarpį sumokėti akcizus. Akcizų už saldintus gėrimus deklaracijos formą, jos pildymo, tikslinimo ir pateikimo tvarką nustato centrinis mokesčių administratorius. Akcizai už saldintus gėrimus privalo būti sumokėti iki šioje dalyje nustatyto akcizų už saldintus gėrimus deklaracijos pateikimo termino pabaigos.
+
+2. Jeigu asmuo netenka saldintų gėrimų mokėtojo statuso, jis privalo šio straipsnio 1 dalyje nustatytais terminais pateikti akcizų už saldintus gėrimus deklaraciją, kurioje turi būti deklaruoti akcizai už visą verslo reikmėms gautą ir (arba) Lietuvos Respublikoje įsigytą, ir (arba) pagamintą saldintų gėrimų kiekį, už kurį dar nesumokėti akcizai, ir šiuos akcizus sumokėti iki šio straipsnio 1 dalyje nustatyto akcizų už saldintus gėrimus deklaracijos pateikimo termino pabaigos.
+
+3. Tais atvejais, kai prievolė mokėti akcizus už saldintus gėrimus tenka keliems asmenims, jie solidariai atsako už akcizų sumokėjimą.
+
+4. Už importuotus saldintus gėrimus akcizai mokami tokiais pačiais terminais, kaip būtų mokami importo muitai už šiuos produktus (jeigu jie šiam produktui būtų nustatyti), kaip tai nustatyta Sąjungos muitinės kodekse, jį papildančiuose ir įgyvendinančiuose Europos Sąjungos teisės aktuose.
+TAR pastaba. Įstatymo Nr. XV-286 pakeitimai taikomi nuo 2026-01-01 importuotiems, verslo reikmėms gautiems iš kitos valstybės narės, verslo reikmėms Lietuvos Respublikoje pagamintiems ar Lietuvos Respublikoje verslo reikmėms įsigytiems saldintiems gėrimams, išskyrus atvejus, kai saldinti gėrimai buvo importuoti, verslo reikmėms gauti iš kitos valstybės narės ar Lietuvos Respublikoje pagaminti iki 2025 m. gruodžio 31 d. ir Lietuvos Respublikoje verslo reikmėms įsigyti 2026 m. sausio 1 d. ar vėliau.
+
+Papildyta skirsniu:
+[Nr. XV-286](../../pakeitimai/2025/XIV-1933--2026-01-01.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11282
+
 III SKYRIUS
 BAIGIAMOSIOS NUOSTATOS
 
-75 straipsnis. Akcizų įskaitymas į biudžetą
+80 straipsnis. Akcizų įskaitymas į biudžetą
+Straipsnio numeracijos pakeitimas:
+[Nr. XV-286](../../pakeitimai/2025/XIV-1933--2026-01-01.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11282
 
 Akcizai įskaitomi į valstybės biudžetą.
 
@@ -1831,10 +1969,9 @@ Lietuvos Respublikos
 akcizų įstatymo
 3 priedas
 
-ANGLIES DIOKSIDO DEDAMOJI 2025–2030 METAIS
+ANGLIES DIOKSIDO DEDAMOJI 2026–2030 METAIS
 
  Energiniai produktai
- 2025 m.
  2026 m.
  2027 m.
  2028 m.
@@ -1842,7 +1979,6 @@ ANGLIES DIOKSIDO DEDAMOJI 2025–2030 METAIS
  2030 m.
 
  Benzinas, Eur/1 000 l
- 47
  96
  120
  144
@@ -1850,15 +1986,20 @@ ANGLIES DIOKSIDO DEDAMOJI 2025–2030 METAIS
  144
 
  Žibalas, Eur/1 000 l
- 53,6
  108,4
  135,5
  162,6
  162,6
  162,6
 
- Lietuvos Respublikos akcizų įstatymo 37 straipsnio 1 ir 2 dalyse nurodyti gazoliai, KN  2710 19 91‒2710 19 99 subpozicijose klasifikuojami energiniai produktai, Akcizų įstatymo 38 straipsnio 2 dalyje nurodytas skystasis kuras (mazutai), Eur/1 000 l
+ Lietuvos Respublikos akcizų įstatymo 37 straipsnio 1 ir 2 dalyse nurodyti gazoliai, Eur/1 000 l
  53,6
+ 131
+ 157,2
+ 157,2
+ 157,2
+
+ KN 2710 19 91‒2 710 19 99 subpozicijose klasifikuojami energiniai produktai, Akcizų įstatymo 38 straipsnio 2 dalyje nurodytas skystasis kuras (mazutai), Eur/1 000 l
  104,8
  131
  157,2
@@ -1866,7 +2007,6 @@ ANGLIES DIOKSIDO DEDAMOJI 2025–2030 METAIS
  157,2
 
  Akcizų įstatymo 38 straipsnio 1 dalyje nurodytas skystasis kuras (mazutai, orimulsija), Eur/t
- 68,6
  124,8
  156
  187,2
@@ -1875,14 +2015,12 @@ ANGLIES DIOKSIDO DEDAMOJI 2025–2030 METAIS
 
  Naftos dujos ir dujiniai angliavandeniliai (išskyrus gamtines dujas), Eur/t
  66,8
- 122,4
  153
  183,6
  183,6
  183,6
 
  Akmens anglys, Eur/t
- 40,4
  87,2
  109
  130,8
@@ -1890,7 +2028,6 @@ ANGLIES DIOKSIDO DEDAMOJI 2025–2030 METAIS
  130,8
 
  Koksas ir lignitas, Eur/t
- 71
  128
  160
  192
@@ -1898,17 +2035,15 @@ ANGLIES DIOKSIDO DEDAMOJI 2025–2030 METAIS
  192
 
  Šildymui skirtos durpės, Eur/t
- 24,8
  66,4
  83
  99,6
  99,6
  99,6
 
-SAUGUMO DEDAMOJI 2025–2030 METAIS
+SAUGUMO DEDAMOJI 2026–2030 METAIS
 
  Energiniai produktai
- 2025 m.
  2026 m.
  2027 m.
  2028 m.
@@ -1921,14 +2056,11 @@ SAUGUMO DEDAMOJI 2025–2030 METAIS
  50
  50
  50
- 50
 
 _________________
 
-Papildyta priedu:
-[Nr. XIV-1933](../../pakeitimai/2023/XIV-1933.md), 2023-05-09, paskelbta TAR 2023-05-19, i. k. 2023-09520
 Priedo pakeitimai:
-[Nr. XIV-2770](../../pakeitimai/2024/XIV-2769.md), 2024-06-20, paskelbta TAR 2024-06-28, i. k. 2024-12069
+[Nr. XV-679](../../pakeitimai/2025/XIV-1933--2026-01-01.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22568
 
 Lietuvos Respublikos
 akcizų įstatymo
@@ -2290,5 +2422,15 @@ Lietuvos Respublikos akcizų įstatymo Nr. IX-569 23, 24, 25, 26, 30, 31, 65 ir 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-83](../../pakeitimai/2024/XIV-2769.md), 2024-12-19, paskelbta TAR 2024-12-23, i. k. 2024-23078
 Lietuvos Respublikos akcizų įstatymo Nr. IX-569 43 straipsnio pakeitimo įstatymas
+
+31.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-286](../../pakeitimai/2025/XIV-1933--2026-01-01.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11282
+Lietuvos Respublikos akcizų įstatymo Nr. IX-569 1, 2, 3 straipsnių pakeitimo ir II skyriaus papildymo devintuoju skirsniu įstatymas
+
+32.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-679](../../pakeitimai/2025/XIV-1933--2026-01-01.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22568
+Lietuvos Respublikos akcizų įstatymo Nr. IX-569 9 straipsnio ir 3 priedo pakeitimo įstatymas
 
 * Jeigu yra centrinio mokesčių administratoriaus ir kitos valstybės narės kompetentingos institucijos susitarimas, visiems arba kai kuriems šiame priede nurodytiems tarp Lietuvos Respublikos ir kitos valstybės narės gabenamiems energiniams produktams gali būti netaikomi visi Lietuvos Respublikos akcizų įstatyme nustatyti akcizais apmokestinamų prekių gabenimo tarp valstybių narių reikalavimai arba jų dalis.
