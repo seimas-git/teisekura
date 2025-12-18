@@ -55,9 +55,10 @@ Straipsnio pakeitimai:
 
 4 straipsnis. Vidaus vandenų transporto valstybinis valdymas
 
-1. Vidaus vandenų transporto valstybinį valdymą pagal savo kompetenciją Lietuvos Respublikoje vykdo Vyriausybė, Susisiekimo ministerija ir Lietuvos transporto saugos administracija (toliau – Transporto saugos administracija).
+1. Vidaus vandenų transporto valstybinį valdymą pagal savo kompetenciją Lietuvos Respublikoje vykdo Lietuvos Respublikos Vyriausybė, Lietuvos Respublikos susisiekimo ministerija, Lietuvos transporto saugos administracija, savivaldybių institucijos ir jų įgalioti viešieji juridiniai asmenys, kuriems gali būti suteikti viešojo administravimo įgaliojimai.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-764](../pakeitimai/2017/XIII-764.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18816
+[Nr. XV-711](../pakeitimai/2025/XV-711.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23009
 
 2. Neteko galios nuo 2019-11-01.
 Straipsnio dalies pakeitimai:
@@ -982,13 +983,19 @@ Straipsnio pakeitimai:
 Pakeistas straipsnio pavadinimas:
 [Nr. XIV-913](../pakeitimai/2022/XIV-913.md), 2022-01-20, paskelbta TAR 2022-01-28, i. k. 2022-01357
 
-1. Valstybinę laivybos Lietuvos Respublikos vidaus vandenyse priežiūrą atlieka Transporto saugos administracija ir kitos priežiūros institucijos, kurioms įstatymų suteikta valstybinės laivybos Lietuvos Respublikos vidaus vandenyse priežiūros teisė. Transporto saugos administracijos priežiūros įgaliojimus nustato šis kodeksas.
+1. Valstybinę laivybos Lietuvos Respublikos vidaus vandenyse priežiūrą atlieka Transporto saugos administracija, savivaldybių institucijos ir jų įgalioti viešieji juridiniai asmenys, kuriems gali būti suteikti viešojo administravimo įgaliojimai, ir kitos priežiūros institucijos, kurioms įstatymų suteikta valstybinės laivybos Lietuvos Respublikos vidaus vandenyse priežiūros teisė.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-913](../pakeitimai/2022/XIV-913.md), 2022-01-20, paskelbta TAR 2022-01-28, i. k. 2022-01357
+[Nr. XV-711](../pakeitimai/2025/XV-711.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23009
 
-2. Transporto saugos administracijos pareigūnai turi teisę sustabdyti vidaus vandenų transporto priemones, nurodyti joms plaukti paskui paženklintą Transporto saugos administracijos vidaus vandenų transporto priemonę iki patikrinimo vietos, tikrinti vidaus vandenų transporto priemonių techninės būklės patikros dokumentus, aprūpinimo įranga pagal plaukiojimo rajoną reikalavimų atitiktį, techninės apžiūros atlikimo periodiškumą, vidaus vandenų transporto priemonių ir įgulos narių dokumentus, keleiviams, bagažui ir kroviniams vežti privalomus dokumentus, tarp jų keleivių bilietus ir bagažo kvitus, važtaraščius, taip pat gauti paaiškinimus raštu ir (ar) žodžiu. Transporto saugos administracijos pareigūnai, įtarę, kad vidaus vandenų transporto priemonę vairuojantis asmuo yra neblaivus arba apsvaigęs nuo narkotinių, psichotropinių ar kitų psichiką veikiančių medžiagų, vengia ar atsisako pasitikrinti dėl blaivumo, turi teisę nušalinti jį nuo vidaus vandenų transporto priemonės vairavimo, Vyriausybės nustatyta tvarka specialiosiomis techninėmis priemonėmis patikrinti jo blaivumą arba siųsti jį blaivumui ar apsvaigimui nustatyti.
+2. Transporto saugos administracijos pareigūnai turi teisę sustabdyti vidaus vandenų transporto priemones, nurodyti joms plaukti paskui paženklintą Transporto saugos administracijos vidaus vandenų transporto priemonę iki patikrinimo vietos, tikrinti vidaus vandenų transporto priemonių techninės būklės patikros dokumentus, aprūpinimo įranga pagal plaukiojimo rajoną reikalavimų atitiktį, techninės apžiūros atlikimo periodiškumą, vidaus vandenų transporto priemonių ir įgulos narių dokumentus, keleiviams, bagažui ir kroviniams vežti privalomus dokumentus, tarp jų keleivių bilietus ir bagažo kvitus, išskyrus viešąjį keleivinį transportą, važtaraščius, taip pat gauti paaiškinimus raštu ir (ar) žodžiu. Transporto saugos administracijos pareigūnai, įtarę, kad vidaus vandenų transporto priemonę vairuojantis asmuo yra neblaivus arba apsvaigęs nuo narkotinių, psichotropinių ar kitų psichiką veikiančių medžiagų, vengia ar atsisako pasitikrinti dėl blaivumo, turi teisę nušalinti jį nuo vidaus vandenų transporto priemonės vairavimo, Vyriausybės nustatyta tvarka specialiosiomis techninėmis priemonėmis patikrinti jo blaivumą arba siųsti jį blaivumui ar apsvaigimui nustatyti.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-913](../pakeitimai/2022/XIV-913.md), 2022-01-20, paskelbta TAR 2022-01-28, i. k. 2022-01357
+[Nr. XV-711](../pakeitimai/2025/XV-711.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23009
+
+21. Savivaldybių administracijų ir savivaldybių vykdomųjų institucijų įgaliotų įstaigų ar įmonių pareigūnai turi teisę savo savivaldybės teritorijoje tikrinti viešojo keleivinio transporto vidaus vandenų transporto priemonių keleiviams ir bagažui vežti privalomus dokumentus, tarp jų keleivių bilietus ir bagažo kvitus.
+Papildyta straipsnio dalimi:
+[Nr. XV-711](../pakeitimai/2025/XV-711.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23009
 
 3. Transporto saugos administracijos pareigūnai, nustatę, kad vidaus vandenų transporto priemonė kelia grėsmę joje esančių asmenų sveikatai, gyvybei, laivybos saugumui ar aplinkai, susisiekimo ministro nustatyta tvarka uždraudžia toliau eksploatuoti šią vidaus vandenų transporto priemonę ir šio kodekso 161 straipsnio 8 dalyje nustatytais pagrindais paima dokumentą (kai šio dokumento laive nėra, įpareigoja per 2 darbo dienas jį pristatyti Transporto saugos administracijai), kuriuo patvirtinama, kad vidaus vandenų transporto priemonė įregistruota Vidaus vandenų laivų registre, ir panaikina techninės apžiūros, jeigu ji yra privaloma, galiojimą.
 Straipsnio dalies pakeitimai:
@@ -1705,3 +1712,8 @@ Lietuvos Respublikos vidaus vandenų transporto kodekso 30 ir 34 straipsnių pak
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-738](../pakeitimai/2025/XV-738.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23029
 Lietuvos Respublikos vidaus vandenų transporto kodekso 31 straipsnio pakeitimo įstatymas
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-711](../pakeitimai/2025/XV-711.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23009
+Lietuvos Respublikos vidaus vandenų transporto kodekso 4 ir 26 straipsnių pakeitimo įstatymas
