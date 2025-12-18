@@ -381,7 +381,11 @@ Nevyriausybinės organizacijos:
 
 4) organizuoja ir vykdo visuomenės švietimą asmens su negalia teisių apsaugos klausimais;
 
-5) teikia kandidatus į Tarybos narius.
+5) teikia kandidatus į Tarybos narius
+
+6) teikia asmeniui, turinčiam akivaizdžių negalios požymių, iki jam dar nenustatytas neįgalumo lygis ar dalyvumo lygis, jo ar jo šeimos narių sutikimu ankstyvąją pagalbą, finansuojamą iš valstybės biudžeto ir (ar) savivaldybės biudžeto lėšų.
+Papildyta straipsnio punktu:
+[Nr. XV-695](../../pakeitimai/2025/XV-695.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22988
 
 IV SKYRIUS
 NEĮGALUMO LYGIO, DALYVUMO LYGIO, INDIVIDUALIOS PAGALBOS TEIKIMO IŠLAIDŲ KOMPENSACIJOS POREIKIO, LENGVOJO AUTOMOBILIO AR JO TECHNINIO PRITAIKYMO IŠLAIDŲ KOMPENSACIJOS POREIKIO NUSTATYMAS. ASMENS SU NEGALIA AUTOMOBILIO STATYMO KORTELĖ IR JOS GALIOJIMO TERMINAI. PROFESINĖ REABILITACIJA
@@ -965,3 +969,8 @@ Lietuvos Respublikos neįgaliųjų socialinės integracijos įstatymo Nr. I-2044
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-683](../../pakeitimai/2025/XV-683.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22572
 Lietuvos Respublikos neįgaliųjų socialinės integracijos įstatymo Nr. I-2044 pakeitimo įstatymo Nr. XIV-1722 3 straipsnio pakeitimo įstatymas
+
+40.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-695](../../pakeitimai/2025/XV-695.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22988
+Lietuvos Respublikos asmens su negalia teisių apsaugos pagrindų įstatymo Nr. I-2044 10 ir 17 straipsnių pakeitimo įstatymas
