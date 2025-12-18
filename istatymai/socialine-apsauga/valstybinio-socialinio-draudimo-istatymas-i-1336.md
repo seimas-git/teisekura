@@ -287,16 +287,20 @@ Straipsnio dalies numeracijos pakeitimas:
 Papildyta straipsnio punktu:
 [Nr. XIV-750](../../pakeitimai/2021/XIII-2737.md), 2021-12-14, paskelbta TAR 2021-12-22, i. k. 2021-26582
 
-2. Meno kūrėjo statusą turinčių darbingo amžiaus asmenų ir šio įstatymo 5 straipsnio 1 dalyje nurodytų asmenų, gaunančių pajamas pagal autorines sutartis, iš sporto ar atlikėjo veiklos, socialinio draudimo įmokos skaičiuojamos nuo apskaičiuoto 50 procentų atlygio pagal sudarytas sutartis.
+2. Meno kūrėjo statusą turinčių darbingo amžiaus asmenų ir šio įstatymo 5 straipsnio 1 dalyje nurodytų asmenų, gaunančių pajamas pagal autorines sutartis, iš sporto ar atlikėjo veiklos, socialinio draudimo įmokos skaičiuojamos nuo apskaičiuoto 90 procentų atlygio pagal sudarytas sutartis.
+TAR pastaba. 10 straipsnio 2 dalies nuostatos taikomos apskaičiuojant ir mokant valstybinio socialinio draudimo įmokas už laikotarpius nuo 2026 m. liepos 1 d.
+Straipsnio dalies pakeitimai:
+[Nr. XV-633](../../pakeitimai/2025/XV-350--2026-01-01.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21466
 
 3. Šio įstatymo 5 straipsnio 2 dalyje nurodytų asmenų socialinio draudimo įmokos skaičiuojamos taip:
 
-1) individualios įmonės savininko, mažosios bendrijos nario, taip pat ūkinės bendrijos tikrojo nario socialinio draudimo įmokų bazę sudaro individualios įmonės, mažosios bendrijos ar ūkinės bendrijos išsiimama individualios įmonės savininko, mažosios bendrijos nario ar ūkinės bendrijos tikrojo nario asmeniniams poreikiams 50 procentų lėšų suma, kuri deklaruojama Valstybinei mokesčių inspekcijai prie Lietuvos Respublikos finansų ministerijos (toliau – Valstybinė mokesčių inspekcija) kaip su darbo santykiais ar jų esmę atitinkančiais santykiais susijusios pajamos;
+1) individualios įmonės savininko, mažosios bendrijos nario, taip pat tikrosios ūkinės bendrijos ir komanditinės ūkinės bendrijos tikrojo nario socialinio draudimo įmokų bazę sudaro individualios įmonės, mažosios bendrijos, tikrosios ūkinės bendrijos ar komanditinės ūkinės bendrijos išsiimama individualios įmonės savininko, mažosios bendrijos nario, tikrosios ūkinės bendrijos ar komanditinės ūkinės bendrijos tikrojo nario asmeniniams poreikiams 90 procentų lėšų suma, kuri deklaruojama Valstybinei mokesčių inspekcijai prie Lietuvos Respublikos finansų ministerijos (toliau – Valstybinė mokesčių inspekcija) kaip su darbo santykiais ar jų esmę atitinkančiais santykiais susijusios pajamos;
 
-2) asmenų, kurie verčiasi individualia veikla, kaip ji apibrėžta Gyventojų pajamų mokesčio įstatyme, socialinio draudimo įmokų bazę sudaro 90 procentų individualios veiklos apmokestinamųjų pajamų (neatėmus privalomojo sveikatos draudimo, socialinio draudimo įmokų) suma. Ūkininkų ir jų partnerių socialinio draudimo įmokų bazę sudaro kiekvieno asmens žemės ūkio veiklos 90 procentų apmokestinamųjų pajamų (neatėmus privalomojo sveikatos draudimo, socialinio draudimo įmokų) suma. Ūkininkų ir jų partnerių, kurių pajamos mokestiniu laikotarpiu nėra apmokestinamos gyventojų pajamų mokesčiu pagal Gyventojų pajamų mokesčio įstatymo nuostatas ir šie asmenys nedeklaruoja individualios žemės ūkio veiklos pajamų, socialinio draudimo įmokų baze laikoma 12 Vyriausybės patvirtintų minimaliųjų mėnesinių algų suma. Šeimynos dalyvių socialinio draudimo įmokų bazę sudaro šeimynos dalyvio išlaikymo pajamos, numatytos Šeimynų įstatyme.
-TAR pastaba. 10 straipsnio 3 dalies 2 punkto ir 9 dalies nuostatos taikomos apskaičiuojant 2019 metų ir vėlesnių mokestinių laikotarpių socialinio draudimo įmokas.
-Straipsnio punkto pakeitimai:
-[Nr. XIII-1720](../../pakeitimai/2018/XIII-823--2019-01-01.md), 2018-12-11, paskelbta TAR 2018-12-20, i. k. 2018-20974
+2) asmenų, kurie verčiasi individualia veikla, kaip ji apibrėžiama Gyventojų pajamų mokesčio įstatyme, socialinio draudimo įmokų bazę sudaro 90 procentų individualios veiklos apmokestinamųjų pajamų (neatėmus privalomojo sveikatos draudimo, socialinio draudimo įmokų), apmokestinamų gyventojų pajamų mokesčiu pagal Gyventojų pajamų mokesčio įstatymą, suma. Ūkininkų socialinio draudimo įmokų bazę sudaro individualios žemės ūkio veiklos 90 procentų apmokestinamųjų pajamų (neatėmus privalomojo sveikatos draudimo, socialinio draudimo įmokų), apmokestinamų gyventojų pajamų mokesčiu pagal Gyventojų pajamų mokesčio įstatymą, suma, išskyrus atvejį, kai ūkininkų individualios žemės ūkio veiklos apmokestinamosios pajamos (neatėmus privalomojo sveikatos draudimo, socialinio draudimo įmokų), apmokestinamos gyventojų pajamų mokesčiu pagal Gyventojų pajamų mokesčio įstatymą, per mokestinį laikotarpį yra mažesnės negu 12 Vyriausybės patvirtintų minimaliųjų mėnesinių algų suma arba tokių pajamų per mokestinį laikotarpį jie neturi, tačiau tuo pačiu mokestiniu laikotarpiu turi individualios žemės ūkio veiklos neapmokestinamųjų pajamų, neapmokestinamų gyventojų pajamų mokesčiu pagal Gyventojų pajamų mokesčio įstatymo 17 straipsnio 1 dalies 5, 23 ir (ar) 43 punktą, – tokiu atveju ūkininkų socialinio draudimo įmokų baze gali būti laikoma 90 procentų jų individualios žemės ūkio veiklos apmokestinamųjų pajamų (neatėmus privalomojo sveikatos draudimo, socialinio draudimo įmokų) (jeigu yra) ir neapmokestinamųjų pajamų, neapmokestinamų gyventojų pajamų mokesčiu pagal Gyventojų pajamų mokesčio įstatymo 17 straipsnio 1 dalies 5, 23 ir (ar) 43 punktą, suma, bet ne didesnė kaip 12 Vyriausybės patvirtintų minimaliųjų mėnesinių algų suma. Ūkininkų, kurių pajamos mokestiniu laikotarpiu nėra apmokestinamos gyventojų pajamų mokesčiu pagal Gyventojų pajamų mokesčio įstatymą ir kurie nedeklaruoja individualios žemės ūkio veiklos pajamų, socialinio draudimo įmokų baze laikoma 12 Vyriausybės patvirtintų minimaliųjų mėnesinių algų suma. Šeimynos dalyvių socialinio draudimo įmokų bazę sudaro šeimynos dalyvio išlaikymo pajamos, numatytos Šeimynų įstatyme.
+TAR pastaba. 10 straipsnio 3 dalies nuostatos taikomos apskaičiuojant ir mokant valstybinio socialinio draudimo įmokas už laikotarpius nuo 2026 m. liepos 1 d.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-633](../../pakeitimai/2025/XV-350--2026-01-01.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21466
 
 4. Šio įstatymo 5 straipsnio 3 dalyje nurodytų asmenų socialinio draudimo įmokos skaičiuojamos nuo minimaliosios mėnesinės algos. Asmenų, kurie pagal verslo liudijimą dirba ne visą kalendorinį mėnesį ir nėra pateikę prašymo sumokėti socialinio draudimo įmokas už visą kalendorinį mėnesį, socialinio draudimo įmokos skaičiuojamos verslo liudijimo galiojimo laikotarpiu, pagal veiklos vykdymo kalendorinių dienų skaičių.
 Straipsnio dalies pakeitimai:
@@ -468,13 +472,13 @@ Straipsnio dalies pakeitimai:
 
 12 straipsnis. Socialinio draudimo įmokų mokėjimas
 
-1. Draudėjo ir apdraustojo asmens socialinio draudimo įmokas į Fondą apskaičiuoja, išskaičiuoja ir moka draudėjas nuo tos dienos, kurią apdraustasis asmuo pradeda dirbti, neatsižvelgdamas į draudėjo įregistravimo Mokesčių mokėtojų registre datą. Socialinio draudimo įmokas už asmenis, nurodytus šio įstatymo 6 straipsnio 1 dalyje, sumoka valstybės institucija, perkėlusi ar išsiuntusi valstybės tarnautoją į pareigas Lietuvos Respublikos diplomatinėje atstovybėje, konsulinėje įstaigoje, Lietuvos Respublikos atstovybėje prie tarptautinės organizacijos, tarptautinėje ar Europos Sąjungos institucijoje arba užsienio valstybės institucijoje, pasiuntusi dirbti į specialiąją misiją ar paskyrusi profesinės karo tarnybos karį atlikti karo tarnybą Lietuvos Respublikos diplomatinėje atstovybėje, konsulinėje įstaigoje, Lietuvos Respublikos atstovybėje prie tarptautinės organizacijos, užsienio valstybės ar tarptautinėje karinėje arba gynybos institucijoje, taip pat asmenį delegavusi Lietuvos Respublikos deleguojančioji institucija ar Lietuvos Respublikos Prezidento kanceliarija. Socialinio draudimo įmokos mokamos iš institucijoms patvirtintų Lietuvos Respublikos valstybės biudžeto asignavimų. Socialinio draudimo įmokas į Fondą už asmenis, gaunančius pajamų pagal autorines sutartis, taip pat už asmenis, gaunančius pajamų iš sporto ir (ar) atlikėjo veiklos (šio įstatymo 4 straipsnio 1 dalis ir 5 straipsnio 1 dalis), apskaičiuoja, išskaičiuoja ir sumoka draudėjas atitinkamo atlygio išmokėjimo dieną, kuri laikoma asmens socialinio draudimo pradžios data. Socialinio draudimo įmokas į Fondą už meno kūrėjo statusą turinčius asmenis, nurodytus šio įstatymo 6 straipsnio 7 dalyje, Fondų biudžetų sudarymo ir vykdymo taisyklėse nustatyta tvarka ir terminais apskaičiuoja Fondo valdyba, o sumoka Lietuvos Respublikos tam tikrų metų biudžeto patvirtinimo įstatyme nurodytas valstybės biudžeto asignavimų valdytojas iš Meno kūrėjų socialinės apsaugos programos Vyriausybės nustatyta tvarka. Socialinio draudimo įmokas į Fondą už sportininkus, nurodytus šio įstatymo 6 straipsnio 11 dalyje, Fondų biudžetų sudarymo ir vykdymo taisyklėse nustatyta tvarka ir terminais apskaičiuoja Fondo valdyba. Jeigu pagal Nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatymą draudėjas privalo sumokėti papildomą vienkartinę įmoką, jis ją sumoka ne vėliau kaip per 2 mėnesius nuo nutarimo administracinio nusižengimo byloje dėl darbuotojų saugos ir sveikatos norminių teisės aktų pažeidimo, dėl kurio galėjo įvykti nelaimingas atsitikimas darbe, avarija ar atsirasti kitų sunkių padarinių, įsiteisėjimo dienos.
-TAR pastaba: 12 straipsnio 1 dalies nuostatos taikomos draudėjui, kuriam arba kurio vadovui ar kitam atsakingam asmeniui už nusižengimą, padarytą 2024 m. lapkričio 1 d. ar vėliau, įsiteisėjo nutarimas administracinio nusižengimo byloje dėl darbuotojų saugos ir sveikatos norminių teisės aktų pažeidimo, dėl kurio galėjo įvykti nelaimingas atsitikimas darbe, avarija ar atsirasti kitų sunkių padarinių.
+1. Draudėjo ir apdraustojo asmens socialinio draudimo įmokas į Fondą apskaičiuoja, išskaičiuoja ir moka draudėjas nuo tos dienos, kurią apdraustasis asmuo pradeda dirbti, neatsižvelgdamas į draudėjo įregistravimo Mokesčių mokėtojų registro informacinėje sistemoje datą. Socialinio draudimo įmokas už asmenis, nurodytus šio įstatymo 6 straipsnio 1 dalyje, sumoka valstybės institucija, perkėlusi ar išsiuntusi valstybės tarnautoją į pareigas Lietuvos Respublikos diplomatinėje atstovybėje, konsulinėje įstaigoje, Lietuvos Respublikos atstovybėje prie tarptautinės organizacijos, tarptautinėje ar Europos Sąjungos institucijoje arba užsienio valstybės institucijoje, pasiuntusi dirbti į specialiąją misiją ar paskyrusi profesinės karo tarnybos karį atlikti karo tarnybą Lietuvos Respublikos diplomatinėje atstovybėje, konsulinėje įstaigoje, Lietuvos Respublikos atstovybėje prie tarptautinės organizacijos, užsienio valstybės ar tarptautinėje karinėje arba gynybos institucijoje, taip pat asmenį delegavusi Lietuvos Respublikos deleguojančioji institucija ar Lietuvos Respublikos Prezidento kanceliarija. Socialinio draudimo įmokos mokamos iš institucijoms patvirtintų Lietuvos Respublikos valstybės biudžeto asignavimų. Socialinio draudimo įmokas į Fondą už asmenis, gaunančius pajamų pagal autorines sutartis, taip pat už asmenis, gaunančius pajamų iš sporto ir (ar) atlikėjo veiklos (šio įstatymo 4 straipsnio 1 dalis ir 5 straipsnio 1 dalis), apskaičiuoja, išskaičiuoja ir sumoka draudėjas atitinkamo atlygio išmokėjimo dieną, kuri laikoma asmens socialinio draudimo pradžios data. Socialinio draudimo įmokas į Fondą už meno kūrėjo statusą turinčius asmenis, nurodytus šio įstatymo 6 straipsnio 7 dalyje, Fondų biudžetų sudarymo ir vykdymo taisyklėse nustatyta tvarka ir terminais apskaičiuoja Fondo valdyba, o sumoka Lietuvos Respublikos tam tikrų metų biudžeto patvirtinimo įstatyme nurodytas valstybės biudžeto asignavimų valdytojas iš Meno kūrėjų socialinės apsaugos programos Vyriausybės nustatyta tvarka. Socialinio draudimo įmokas į Fondą už sportininkus, nurodytus šio įstatymo 6 straipsnio 11 dalyje, Fondų biudžetų sudarymo ir vykdymo taisyklėse nustatyta tvarka ir terminais apskaičiuoja Fondo valdyba. Jeigu pagal Nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatymą draudėjas privalo sumokėti papildomą vienkartinę įmoką, jis ją sumoka ne vėliau kaip per 2 mėnesius nuo nutarimo administracinio nusižengimo byloje dėl darbuotojų saugos ir sveikatos norminių teisės aktų pažeidimo, dėl kurio galėjo įvykti nelaimingas atsitikimas darbe, avarija ar atsirasti kitų sunkių padarinių, įsiteisėjimo dienos.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1175](../../pakeitimai/2022/XIV-1120.md), 2022-06-27, paskelbta TAR 2022-06-28, i. k. 2022-13891
 [Nr. XIV-1967](../../pakeitimai/2023/XIV-1967.md), 2023-05-23, paskelbta TAR 2023-05-30, i. k. 2023-10360
 [Nr. XIV-2778](../../pakeitimai/2024/XIV-2778.md), 2024-06-20, paskelbta TAR 2024-06-26, i. k. 2024-11585
 [Nr. XIV-2707](../../pakeitimai/2024/XIV-2707.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11231
+[Nr. XV-589](../../pakeitimai/2025/XV-589.md), 2025-11-27, paskelbta TAR 2025-12-04, i. k. 2025-20658
 
 2. Priskaičiuotas socialinio draudimo įmokas draudėjas sumoka ne vėliau kaip iki kito mėnesio 15 dienos, išskyrus šiame įstatyme nustatytus atvejus.
 
@@ -599,6 +603,10 @@ Straipsnio punkto pakeitimai:
 Papildyta straipsnio punktu:
 [Nr. XIV-123](../../pakeitimai/2020/XIII-3011.md), 2020-12-23, paskelbta TAR 2020-12-29, i. k. 2020-28979
 
+7) draudėjo, kurio apdraustųjų asmenų (darbuotojų) skaičius yra 25 ir daugiau, apdraustųjų asmenų (darbuotojų) su negalia skaičius procentais, apskaičiuotas nuo bendro apdraustųjų asmenų (darbuotojų) skaičiaus.
+Papildyta straipsnio punktu:
+[Nr. XV-693](../../pakeitimai/2025/XV-589.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22986
+
 4. Neteko galios 2019-01-01.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1720](../../pakeitimai/2018/XIII-823--2019-01-01.md), 2018-12-11, paskelbta TAR 2018-12-20, i. k. 2018-20974
@@ -637,7 +645,9 @@ Straipsnio dalies pakeitimai:
 
 3) komandiruoto užsieniečio darbo pas komandiruoto užsieniečio draudėją pabaigos data ar komandiruoto užsieniečio socialinio draudimo pagal šį įstatymą pradžios pas komandiruoto užsieniečio draudėją data.
 
-4. Šio straipsnio 1 dalies 1, 2 ir 3 punktuose nurodytiems apdraustiesiems asmenims suformuotas kodas išduodamas tik pačiam apdraustajam asmeniui ir jo draudėjui, komandiruotam užsieniečiui suformuotas kodas – tik pačiam komandiruotam užsieniečiui ir komandiruoto užsieniečio draudėjui. Draudėjas arba komandiruoto užsieniečio draudėjas gali gauti tik tuos kodus, kurie yra suformuoti asmenims, kaip to draudėjo (arba komandiruoto užsieniečio draudėjo) apdraustiesiems asmenims (arba komandiruotiems užsieniečiams). Kitiems asmenims kodai, koduose užšifruoti duomenys ir su jais susiję duomenys teikiami vadovaujantis šio įstatymo 15 straipsnio 2 dalimi. Kodas negali būti suformuotas asmenims, jeigu jie nenurodyti šio straipsnio 1 dalyje arba jeigu Fondo valdybos informacinėje sistemoje nėra iš Mokesčių mokėtojų registro gautos informacijos apie šio straipsnio 1 dalies 1, 2 ir 3 punktuose nurodytus asmenis.
+4. Šio straipsnio 1 dalies 1, 2 ir 3 punktuose nurodytiems apdraustiesiems asmenims suformuotas kodas išduodamas tik pačiam apdraustajam asmeniui ir jo draudėjui, komandiruotam užsieniečiui suformuotas kodas – tik pačiam komandiruotam užsieniečiui ir komandiruoto užsieniečio draudėjui. Draudėjas arba komandiruoto užsieniečio draudėjas gali gauti tik tuos kodus, kurie yra suformuoti asmenims, kaip to draudėjo (arba komandiruoto užsieniečio draudėjo) apdraustiesiems asmenims (arba komandiruotiems užsieniečiams). Kitiems asmenims kodai, koduose užšifruoti duomenys ir su jais susiję duomenys teikiami vadovaujantis šio įstatymo 15 straipsnio 2 dalimi. Kodas negali būti suformuotas asmenims, jeigu jie nenurodyti šio straipsnio 1 dalyje arba jeigu Fondo valdybos informacinėje sistemoje nėra iš Mokesčių mokėtojų registro informacinės sistemos gautos informacijos apie šio straipsnio 1 dalies 1, 2 ir 3 punktuose nurodytus asmenis.
+Straipsnio dalies pakeitimai:
+[Nr. XV-589](../../pakeitimai/2025/XV-589.md), 2025-11-27, paskelbta TAR 2025-12-04, i. k. 2025-20658
 
 5. Kodo formą, jo išdavimo ir panaikinimo tvarką nustato Fondo valdybos direktorius.
 
@@ -676,11 +686,14 @@ Straipsnio pakeitimai:
 
 17 straipsnis. Draudėjų pareigos
 
-1. Visi draudėjai privalo registruotis pas atitinkamą vietos mokesčių administratorių (registro tvarkymo įstaigą) Mokesčių administravimo įstatymo nustatyta tvarka, išskyrus draudėjus, kuriems taikomas automatinis draudėjų registravimas.
+1. Visi draudėjai privalo registruotis Mokesčių mokėtojų registro informacinėje sistemoje Mokesčių administravimo įstatymo nustatyta tvarka, išskyrus draudėjus, kuriems taikomas automatinis draudėjų registravimas.
 
 2. Draudėjai privalo teisingai ir laiku apskaičiuoti bei mokėti socialinio draudimo įmokas pagal tarifus ir terminus, nustatytus šiame ir kituose įstatymuose.
 
-3. Draudėjai privalo atitinkamam vietos mokesčių administratoriui (registro tvarkymo įstaigai) ir Fondo administravimo įstaigoms šio įstatymo ir kitų teisės aktų nustatyta tvarka pateikti teisingus duomenis apie save ir apdraustuosius asmenis.
+3. Draudėjai privalo mokesčių administratoriui ir Fondo administravimo įstaigoms šio įstatymo ir kitų teisės aktų, nustatančių valstybinio socialinio draudimo įmokų bei išmokų apskaičiavimo ir jų mokėjimo tvarką, nustatyta tvarka pateikti teisingus duomenis apie save ir apdraustuosius asmenis.
+
+Straipsnio pakeitimai:
+[Nr. XV-589](../../pakeitimai/2025/XV-589.md), 2025-11-27, paskelbta TAR 2025-12-04, i. k. 2025-20658
 
 18 straipsnis. Apdraustųjų asmenų ir socialinio draudimo išmokų ar kitų išmokų, kurių mokėjimas pavestas Fondo valdybos teritoriniams skyriams, gavėjų pareigos
 
@@ -2275,3 +2288,13 @@ Lietuvos Respublikos valstybinio socialinio draudimo įstatymo Nr. I-1336 11 str
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-533](../../pakeitimai/2025/XV-533.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19765
 Lietuvos Respublikos valstybinio socialinio draudimo įstatymo Nr. I-1336 32 straipsnio pakeitimo įstatymas
+
+63.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-589](../../pakeitimai/2025/XV-589.md), 2025-11-27, paskelbta TAR 2025-12-04, i. k. 2025-20658
+Lietuvos Respublikos valstybinio socialinio draudimo įstatymo Nr. I-1336 12, 13, 14, 15, 15-1, 17, 32, 34, 40 straipsnių pakeitimo ir Įstatymo papildymo 12-1 straipsniu įstatymas
+
+64.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-693](../../pakeitimai/2025/XV-589.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22986
+Lietuvos Respublikos valstybinio socialinio draudimo įstatymo Nr. I-1336 15 straipsnio pakeitimo įstatymas
