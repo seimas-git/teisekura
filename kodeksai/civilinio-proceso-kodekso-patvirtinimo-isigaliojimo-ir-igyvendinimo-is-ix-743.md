@@ -1553,27 +1553,33 @@ Straipsnio dalies pakeitimai:
 [Nr. XII-1241](../pakeitimai/2014/XII-771--2015-01-01.md), 2014-10-16, paskelbta TAR 2014-10-28, i. k. 2014-15011
 [Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
 
-3. Kai yra pagrindas manyti, kad ieškinį (pradinį ar priešieškinį), apeliacinį, atskirąjį ar kasacinį skundą, prašymą atnaujinti procesą, pareiškimą ar prašymą ypatingosios teisenos tvarka pateikęs asmuo gali piktnaudžiauti procesinėmis teisėmis ir neatlyginti bylinėjimosi išlaidų, teismas turi teisę įpareigoti šį asmenį sumokėti užstatą galimų bylinėjimosi išlaidų atlyginimui užtikrinti. Užstato per nustatytą terminą nesumokėjus, teismas procesinį dokumentą palieka nenagrinėtą. Užstato dydis nustatomas, užstatas grąžinamas, bylinėjimosi išlaidos iš užstato atlyginamos mutatis mutandis taikant šio Kodekso 795, 796, 797 ir 798 straipsnius.
+3. Kai yra pagrindas manyti, kad ieškinį (pradinį ar priešieškinį), apeliacinį, atskirąjį ar kasacinį skundą, prašymą atnaujinti procesą, pareiškimą ar prašymą ypatingosios teisenos tvarka pateikęs asmuo gali piktnaudžiauti procesinėmis teisėmis ir neatlyginti bylinėjimosi išlaidų, teismas turi teisę įpareigoti šį asmenį sumokėti užstatą galimų bylinėjimosi išlaidų atlyginimui užtikrinti. Kai užstatą prašo taikyti dalyvaujantis byloje asmuo, šis prašymas turi būti išnagrinėtas ne vėliau kaip per septynias darbo dienas nuo prašymo gavimo dienos. Užstato per teismo nustatytą terminą nesumokėjus, teismas procesinį dokumentą palieka nenagrinėtą. Užstato dydis nustatomas, užstatas grąžinamas, bylinėjimosi išlaidos iš užstato atlyginamos mutatis mutandis taikant šio Kodekso 795, 796, 797 ir 798 straipsnius.
 Papildyta straipsnio dalimi:
 [Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
+Straipsnio dalies pakeitimai:
+[Nr. XV-700](../pakeitimai/2025/XV-700.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22993
 
 Straipsnio pakeitimai:
 [Nr. XI-1480](../pakeitimai/2011/XI-1480.md), 2011-06-21, Žin., 2011, Nr. 85-4126 (2011-07-13)
 
-951 straipsnis. Piktnaudžiavimas procesinėmis teisėmis siekiant pakenkti atsakovo vykdomai veiklai
+951 straipsnis. Piktnaudžiavimas procesinėmis teisėmis siekiant pakenkti atsakovui dėl jo užsiėmimo visuomenės dalyvavimo viešojo intereso klausimais veikla
 
-1. Jeigu atsakovas mano, kad ieškovas nesąžiningai pareiškė nepagrįstą ieškinį siekdamas pakenkti atsakovo vykdomai visuomenės informavimo ar kitokiai su viešojo intereso tenkinimu ar gynimu susijusiai veiklai ar atgrasyti atsakovą nuo šios veiklos, jis turi teisę atsiliepime į ieškinį pateikti teismui prašymą taikyti šio straipsnio 2 dalyje nurodytą procedūrą.
+1. Jeigu atsakovas mano, kad ieškovas nesąžiningai pareiškė akivaizdžiai nepagrįstą ieškinį atsakovui dėl to, kad jis užsiima visuomenės dalyvavimo viešojo intereso klausimais (toliau – visuomenės dalyvavimas), kaip ši sąvoka suprantama pagal Lietuvos Respublikos civilinį procesą reglamentuojančių Europos Sąjungos ir tarptautinės teisės aktų įgyvendinimo įstatymą, veikla, jis turi teisę atsiliepime į ieškinį arba kitame dalyvaujančio byloje asmens procesiniame dokumente iki bylos nagrinėjimo iš esmės pradžios pateikti teismui prašymą taikyti šio straipsnio 2 dalyje nurodytą procedūrą siekiant akivaizdžiai nepagrįsto ieškinio ankstyvo atmetimo.
 
-2. Gavęs šio straipsnio 1 dalyje nurodytą atsakovo prašymą ir preliminariai įsitikinęs jo pagrįstumu, teismas ne vėliau kaip per tris darbo dienas nuo prašymo gavimo dienos persiunčia jo kopiją ieškovui. Kartu su prašymo kopija teismas ieškovui nusiunčia pranešimą, kuriuo įpareigoja jį ne vėliau kaip per keturiolika dienų raštu pateikti atsikirtimus į atsakovo prašymą, tikėtinai pagrindžiant savo ieškinio reikalavimą ir pateikiant įrodymus, patvirtinančius ieškovo nurodomas aplinkybes, jei tokie įrodymai nebuvo pateikti su ieškiniu, taip pat informuoja apie atsikirtimų nepateikimo pasekmes.
+2. Gavęs šio straipsnio 1 dalyje nurodytą atsakovo prašymą, jį įvertinęs ir preliminariai įsitikinęs jo pagrįstumu, teismas ne vėliau kaip per tris darbo dienas nuo prašymo gavimo dienos persiunčia jo kopiją ieškovui. Kartu su prašymo kopija teismas ieškovui nusiunčia pranešimą, kuriuo įpareigoja jį ne vėliau kaip per keturiolika dienų raštu pateikti atsikirtimus į atsakovo prašymą, tikėtinai pagrindžiant savo ieškinio reikalavimą ir pateikiant įrodymus, patvirtinančius ieškovo nurodomas aplinkybes, jei tokie įrodymai nebuvo pateikti su ieškiniu, taip pat informuoja, kad nepateikus atsikirtimų gali kilti šio straipsnio 3 dalyje nurodytos pasekmės. Šioje dalyje nurodyto termino atsikirtimams į atsakovo prašymą pateikti teismas negali pratęsti.
 
-3. Jeigu ieškovas per šio straipsnio 2 dalyje nustatytą terminą nepateikia atsikirtimų į atsakovo prašymą arba nepateikia įrodymų, patvirtinančių ieškovo nurodomas aplinkybes, jei tokie įrodymai nebuvo pateikti su ieškiniu, arba teismas nustato, kad ieškovas nesąžiningai pareiškė nepagrįstą ieškinį siekdamas pakenkti atsakovo vykdomai visuomenės informavimo ar kitokiai su viešojo intereso tenkinimu ar gynimu susijusiai veiklai ar atgrasyti atsakovą nuo šios veiklos, ieškinys paliekamas nenagrinėtas. Teismas, vertindamas, ar ieškovas nesąžiningai pareiškė šioje dalyje nurodytą nepagrįstą ieškinį, atsižvelgia į šią teismo byloje turimą informaciją: į ieškinyje pareikšto reikalavimo ar jo dalies neproporcingumą, perteklinį pobūdį, į tai, kad ieškovas dėl panašių reikalavimų yra inicijavęs daugiau bylų, į tai, kad yra požymių, kad ieškovas baugina atsakovą ar jam grasina, į kitas reikšmingas aplinkybes. Ieškovo pateiktus atsikirtimus teismas turi įvertinti ir priimti nutartį ne vėliau kaip per trisdešimt dienų nuo atsikirtimų gavimo teisme dienos arba, kai ieškovas nepateikia atsikirtimų, – nuo šio straipsnio 2 dalyje nurodyto termino ieškovo atsikirtimams pateikti pabaigos dienos. Šioje dalyje nurodytą nutartį teismas priima rašytinio proceso tvarka.
+3. Jeigu ieškovas per šio straipsnio 2 dalyje nustatytą terminą nepateikia atsikirtimų į atsakovo prašymą arba nepateikia įrodymų, patvirtinančių ieškovo nurodomas aplinkybes, jei tokie įrodymai nebuvo pateikti su ieškiniu, arba teismas, įvertinęs ieškovo atsikirtimus, nustato, kad ieškovas, teismo preliminariu įsitikinimu, nesąžiningai pareiškė akivaizdžiai nepagrįstą ieškinį atsakovui dėl to, kad jis užsiima visuomenės dalyvavimo veikla, teismas ne vėliau kaip per septynias darbo dienas nuo ieškovo atsikirtimų gavimo teisme dienos arba, kai ieškovas nepateikia atsikirtimų, nuo šio straipsnio 2 dalyje nurodyto termino ieškovo atsikirtimams pateikti pabaigos dienos priima nutartį nagrinėti ieškinį per šio straipsnio 4 dalyje nustatytą terminą. Šioje dalyje nurodytą nutartį teismas priima rašytinio proceso tvarka. Ši teismo nutartis atskiruoju skundu neskundžiama.
 
-4. Jeigu teismas, gavęs šio straipsnio 1 dalyje nurodytą atsakovo prašymą ar įvertinęs ieškovo pateiktus atsikirtimus, priima nutartį atmesti atsakovo prašymą kaip nepagrįstą, ši teismo nutartis gali būti skundžiama atskiruoju skundu.
+4. Teismas, priėmęs šio straipsnio 3 dalyje nurodytą nutartį, papildomų pasirengimo nagrinėti bylą veiksmų neatlieka ir nedelsdamas, bet ne vėliau kaip per tris darbo dienas nuo šio straipsnio 3 dalyje nurodytos nutarties priėmimo dienos priima šio Kodekso 232 straipsnyje nurodytą nutartį skirti bylą nagrinėti teismo posėdyje. Byla turi būti išnagrinėta ne vėliau kaip per trisdešimt dienų nuo nutarties skirti bylą nagrinėti teismo posėdyje priėmimo dienos. Bylą nagrinėjantis teismas turi teisę savo iniciatyva rinkti įrodymus, kuriais šalys nesiremia, jeigu, jo nuomone, tai yra būtina siekiant teisingai išspręsti bylą. Teismas savo iniciatyva gali taikyti laikinąsias apsaugos priemones, pareikalauti užtikrinti nuostolių atlyginimą, vieną laikinąją apsaugos priemonę pakeisti kita, panaikinti laikinąsias apsaugos priemones.
 
-5. Pritaikius šio straipsnio 2 dalyje nurodytą procedūrą, teismui įstatymuose nustatyti bylos išnagrinėjimo terminai pradedami skaičiuoti nuo šio straipsnio 4 dalyje nurodytos teismo nutarties priėmimo dienos.
+5. Teismas, vertindamas, ar ieškovas nesąžiningai pareiškė akivaizdžiai nepagrįstą ieškinį, atsižvelgia į teismo byloje turimą informaciją apie piktnaudžiaujamojo pobūdžio teismo proceso dėl visuomenės dalyvavimo tikslo požymius, nurodytus Lietuvos Respublikos civilinį procesą reglamentuojančių Europos Sąjungos ir tarptautinės teisės aktų įgyvendinimo įstatyme, ir kitas reikšmingas aplinkybes.
 
-Papildyta straipsniu:
-[Nr. XIV-1748](../pakeitimai/2022/XIV-1202.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27568
+6. Jeigu teismas, gavęs ir įvertinęs šio straipsnio 1 dalyje nurodytą atsakovo prašymą ar įvertinęs ieškovo pateiktus atsikirtimus, priima nutartį atmesti atsakovo prašymą kaip nepagrįstą, ši teismo nutartis gali būti skundžiama atskiruoju skundu. Šioje dalyje nurodyta nutartis priimama ne vėliau kaip per septynias darbo dienas nuo šio straipsnio 1 dalyje nurodyto atsakovo prašymo gavimo dienos arba, kai atsakovo prašymo kopija šio straipsnio 2 dalyje nustatyta tvarka buvo persiųsta ieškovui, – nuo ieškovo atsikirtimų gavimo teisme dienos.
+
+7. Pritaikius šio straipsnio 2 dalyje nurodytą procedūrą, teismui įstatymuose nustatyti bylos išnagrinėjimo terminai pradedami skaičiuoti nuo šio straipsnio 6 dalyje nurodytos teismo nutarties priėmimo dienos.
+
+Straipsnio pakeitimai:
+[Nr. XV-700](../pakeitimai/2025/XV-700.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22993
 
 96 straipsnis. Bylinėjimosi išlaidų atlyginimas valstybei
 
@@ -2231,9 +2237,11 @@ Straipsnio pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XIII-535](../pakeitimai/2018/XIII-535.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12054
 
-7) atsakovo prašymas taikyti šio Kodekso 951 straipsnio 2 dalyje nurodytą procedūrą, kai atsakovas pageidauja, kad ji būtų taikoma, ir aplinkybės, pagrindžiančios, kodėl atsakovas mano, kad ieškovas siekia pakenkti atsakovo vykdomai visuomenės informavimo ar kitokiai su viešojo intereso tenkinimu ar gynimu susijusiai veiklai ar atgrasyti atsakovą nuo šios veiklos, šias aplinkybes pagrindžiantys įrodymai.
+7) atsakovo prašymas taikyti šio Kodekso 951 straipsnio 2 dalyje nurodytą procedūrą siekiant akivaizdžiai nepagrįsto ieškinio ankstyvo atmetimo, kai atsakovas pageidauja, kad ji būtų taikoma, ir aplinkybės, pagrindžiančios, kodėl atsakovas mano, kad ieškovas nesąžiningai pareiškė akivaizdžiai nepagrįstą ieškinį atsakovui dėl to, kad jis užsiima visuomenės dalyvavimo veikla, šias aplinkybes pagrindžiantys įrodymai.
 Papildyta straipsnio punktu:
 [Nr. XIV-1748](../pakeitimai/2022/XIV-1202.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27568
+Straipsnio punkto pakeitimai:
+[Nr. XV-700](../pakeitimai/2025/XV-700.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22993
 
 3. Teismas turi teisę atsisakyti priimti įrodymus ir motyvus, kurie galėjo būti pateikti atsiliepime į ieškinį, jeigu mano, kad vėlesnis jų pateikimas užvilkins sprendimo priėmimą byloje.
 
@@ -11450,6 +11458,19 @@ Skirsnio pakeitimas:
 Lietuvos Respublikos
 civilinio proceso kodekso
 priedas
+
+ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
+
+2024 m. balandžio 11 d. Europos Parlamento ir Tarybos direktyva (ES) 2024/1069 dėl asmenų, užsiimančių visuomenės dalyvavimo veikla, apsaugos nuo akivaizdžiai nepagrįstų ieškinių ar piktnaudžiaujamojo pobūdžio teismo procesų (Strateginiai ieškiniai dėl visuomenės dalyvavimo).
+
+__________________
+
+Papildyta priedu:
+[Nr. XV-700](../pakeitimai/2025/XV-700.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22993
+
+Lietuvos Respublikos
+civilinio proceso kodekso
+priedas
 Neteko galios nuo 2008-11-29.
 Priedo pakeitimas:
 [Nr. X-1810](../pakeitimai/2008/X-1810.md), 2008-11-13, Žin., 2008, Nr. 137-5367 (2008-11-29)
@@ -11977,3 +11998,8 @@ Dėl Lietuvos Respublikos civilinio proceso kodekso 626 straipsnio 4 dalies (202
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-668](../pakeitimai/2025/XV-668.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22542
 Lietuvos Respublikos civilinio proceso kodekso 499 ir 502 straipsnių pakeitimo įstatymas
+
+72.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-700](../pakeitimai/2025/XV-700.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22993
+Lietuvos Respublikos civilinio proceso kodekso 95, 95-1, 142 straipsnių pakeitimo ir Kodekso papildymo priedu įstatymas
