@@ -533,9 +533,10 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XIV-2688](../../pakeitimai/2024/XIV-2688.md), 2024-06-06, paskelbta TAR 2024-06-19, i. k. 2024-11166
 
-20) sprendimų dėl savivaldybei patikėjimo teise perduotos valstybinės žemės valdymo, naudojimo ir disponavimo ja, išskyrus šio įstatymo 27 straipsnio 2 dalies 29 punkte nurodytus sutikimus ir sprendimus, ir sprendimų dėl sutikimo perimti kitą valstybės turtą savivaldybės nuosavybėn priėmimas;
+20) sprendimų dėl savivaldybei patikėjimo teise perduotos valstybinės žemės valdymo, naudojimo ir disponavimo ja, išskyrus sprendimus ir sutikimus, nurodytus šio įstatymo 27 straipsnio 2 dalies 29 ir 291 punktuose, ir sprendimų dėl sutikimo perimti kitą valstybės turtą savivaldybės nuosavybėn priėmimas;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-2332](../../pakeitimai/2023/XIV-2006.md), 2023-12-14, paskelbta TAR 2023-12-22, i. k. 2023-25086
+[Nr. XV-706](../../pakeitimai/2025/XV-706.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23006
 
 21) sprendimų dėl savivaldybės prisiimamų įsipareigojimų pagal paskolų, finansinės nuomos (lizingo), kitų įsipareigojamųjų skolos dokumentų sutartis ir garantijų teikimo už savivaldybės valdomų įmonių prisiimamus įsipareigojimus pagal paskolų, finansinės nuomos (lizingo) ir kitų įsipareigojamųjų skolos dokumentų sutartis priėmimas, laikantis Lietuvos Respublikos fiskalinės sutarties įgyvendinimo konstituciniame įstatyme numatytų ir Lietuvos Respublikos tam tikrų metų biudžeto patvirtinimo įstatyme nustatytų limitų (jeigu tokie limitai nustatomi) ir gavus savivaldybės kontrolės ir audito tarnybos išvadą;
 Straipsnio punkto pakeitimai:
@@ -998,11 +999,16 @@ Straipsnio punkto pakeitimai:
 Papildyta straipsnio punktu:
 [Nr. XIV-2332](../../pakeitimai/2023/XIV-2006.md), 2023-12-14, paskelbta TAR 2023-12-22, i. k. 2023-25086
 
-29) išduoda sutikimus ir priima sprendimus dėl savivaldybės patikėjimo teise valdomos valstybinės žemės naudojimo, susijusius su statytojo teisės įgyvendinimu, susisiekimo komunikacijų, inžinerinių tinklų tiesimu, veikla vandens telkiniuose ir žemės gelmių tyrimu; valstybinės žemės nuomos teisės perleidimo ar įkeitimo; teritorijų, kuriose taikomos specialiosios žemės naudojimo sąlygos, nustatymo; sandoriu nustatomų servitutų patikėjimo teise valdomuose valstybinės žemės sklypuose nustatymo, bendraturčio teisių įgyvendinimo ir pasirašymo žemės sklypo ribų paženklinimo akte ir (ar) žemės sklypo plane;
+29) išduoda sutikimus ir priima sprendimus dėl savivaldybės patikėjimo teise valdomos valstybinės žemės naudojimo, kurie susiję su: žemės valdytojo pritarimu Lietuvos Respublikos teritorijų planavimo įstatyme nustatytais atvejais, statytojo teisės įgyvendinimu, susisiekimo komunikacijų, inžinerinių tinklų tiesimu, veikla vandens telkiniuose ir žemės gelmių tyrimu; valstybinės žemės nuomos teisės perleidimu ar įkeitimu; teritorijų, kuriose taikomos specialiosios žemės naudojimo sąlygos, nustatymu; sandoriu ir administraciniu aktu nustatomų servitutų Lietuvos Respublikos žemės įstatyme nustatytais atvejais; bendraturčio teisių įgyvendinimu; žemės sklypo ribų paženklinimo akto ir (ar) žemės sklypo plano, žemės sklypo dalių plano pasirašymu ir (ar) tvirtinimu, pasirašo priėmimo–perdavimo aktą dėl savivaldybės patikėjimo teise valdomų valstybinės žemės sklypų perdavimo centralizuotai valdomo valstybės turto valdytojui valdyti patikėjimo teise;
 Papildyta straipsnio punktu:
 [Nr. XIV-2332](../../pakeitimai/2023/XIV-2006.md), 2023-12-14, paskelbta TAR 2023-12-22, i. k. 2023-25086
 Straipsnio punkto pakeitimai:
 [Nr. XIV-2688](../../pakeitimai/2024/XIV-2688.md), 2024-06-06, paskelbta TAR 2024-06-19, i. k. 2024-11166
+[Nr. XV-706](../../pakeitimai/2025/XV-706.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23006
+
+291) Žemės įstatyme nustatytais atvejais ir tvarka priima sprendimą ir pasirašo sutartis dėl savivaldybei patikėjimo teise valdyti perduotų valstybinės žemės sklypų (jų dalių) nuomos ir (ar) jų perdavimo neatlygintinai naudotis ir informaciją apie priimtus sprendimus skelbia savivaldybės interneto svetainėje;
+Papildyta straipsnio punktu:
+[Nr. XV-706](../../pakeitimai/2025/XV-706.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23006
 
 30) išduoda sutikimus laikinai naudotis žemės ūkio veiklai vykdyti žemės sklypais nesuformuotais laisvos valstybinės žemės fondo žemės plotais, patikėjimo teise valdomais savivaldybių;
 
@@ -1021,14 +1027,12 @@ Papildyta straipsnio dalimi:
 
 3. Meras turi nuolat bendrauti su savivaldybės nuolatiniais gyventojais. Meras reglamento nustatyta tvarka atsiskaito savivaldybės bendruomenei už savo veiklą. Ši informacija apie mero veiklos rezultatus įtraukiama į šio įstatymo 62 straipsnyje nurodytą savivaldybės metinių ataskaitų rinkinį.
 
-4. Šio straipsnio 2 dalies 12, 13, 28, 29 ir 30 punktuose nustatytas funkcijas meras, merą pavaduojantis vicemeras arba laikinai mero pareigas einantis savivaldybės tarybos narys turi teisę įgalioti atlikti savivaldybės administracijos direktorių.
-
-Straipsnio dalies redakcija nuo 2027-01-01:
-4. Šio straipsnio 2 dalies 12, 13, 28 ir 29 punktuose nustatytas funkcijas meras, merą pavaduojantis vicemeras arba laikinai mero pareigas einantis savivaldybės tarybos narys turi teisę įgalioti atlikti savivaldybės administracijos direktorių.
+4. Šio straipsnio 2 dalies 12, 13, 28, 29, 291 ir 30 punktuose nustatytas funkcijas meras, merą pavaduojantis vicemeras arba laikinai mero pareigas einantis savivaldybės tarybos narys turi teisę įgalioti atlikti savivaldybės administracijos direktorių.
 Papildyta straipsnio dalimi:
 [Nr. XIV-2332](../../pakeitimai/2023/XIV-2006.md), 2023-12-14, paskelbta TAR 2023-12-22, i. k. 2023-25086
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2557](../../pakeitimai/2024/XIV-2360.md), 2024-04-18, paskelbta TAR 2024-04-24, i. k. 2024-07455
+[Nr. XV-706](../../pakeitimai/2025/XV-706.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23006
 
 28 straipsnis. Savivaldybės tarybos priimto teisės akto grąžinimas pakartotinai svarstyti, jo svarstymas ir priėmimas
 
@@ -2895,3 +2899,8 @@ Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 25 straipsnio pakeiti
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-342](../../pakeitimai/2025/XV-342.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12012
 Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 3 ir 22 straipsnių pakeitimo įstatymas
+
+88.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-706](../../pakeitimai/2025/XV-706.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23006
+Lietuvos Respublikos vietos savivaldos įstatymo Nr. I-533 15 ir 27 straipsnių pakeitimo įstatymas
