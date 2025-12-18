@@ -1,83 +1,66 @@
 Įstatymas paskelbtas: Žin. 2001, Nr. 62-2224, i. k. 1011010ISTA00IX-413
 
-Nauja redakcija nuo 2010-01-01:
-[Nr. XI-343](../../pakeitimai/2010/XI-343.md), 2009-07-14, Žin. 2009, Nr. 89-3801 (2009-07-28), i. k. 1091010ISTA00XI-343
+TAR pastaba. Bendrosios slaugos praktikos ir akušerijos praktikos licencijų (toliau – licencijos) išdavimo, licencijų galiojimo sustabdymo, panaikinimo, licencijų galiojimo sustabdymo panaikinimo, bendrosios praktikos slaugytojo ar akušerio profesinės kompetencijos vertinimo procedūros, pradėtos iki 2026 m. balandžio 30 d., vykdomos ir sprendimai priimami pagal iki 2026 m. balandžio 30 d. galiojusių teisės aktų nuostatas. Licencijos galiojimo sustabdymo procedūros, pradėtos iki 2026 m. balandžio 30 d. galiojusios Lietuvos Respublikos slaugos praktikos ir akušerijos praktikos įstatymo redakcijos 7 straipsnio 1 dalies 9 punkte nurodytu pagrindu, ir licencijos galiojimo panaikinimo procedūros, pradėtos iki 2026 m. balandžio 30 d. galiojusios Slaugos praktikos ir akušerijos praktikos įstatymo redakcijos 8 straipsnio 1 dalies 5 punkte nurodytu pagrindu, yra nutraukiamos. Iki 2026 m. balandžio 30 d. išduotos licencijos laikomos išduotomis vadovaujantis šiuo įstatymu nauja redakcija išdėstytu Slaugos praktikos ir akušerijos praktikos įstatymu
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-697](../../pakeitimai/2025/XV-697.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22990
+Lietuvos Respublikos slaugos praktikos ir akušerijos praktikos įstatymo Nr. IX-413 pakeitimo įstatymas
 
-LIETUVOS RESPUBLIKOS SLAUGOS PRAKTIKOS IR AKUŠERIJOS PRAKTIKOS ĮSTATYMAS
-2001 m. birželio 28 d. Nr. IX-413
-Vilnius
+Nauja redakcija nuo 2026-05-01:
+[Nr. XV-697](../../pakeitimai/2025/XV-697.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22990
+
+LIETUVOS RESPUBLIKOS
+SLAUGOS PRAKTIKOS IR AKUŠERIJOS PRAKTIKOS
+ĮSTATYMAS
+
+2001 m. birželio 28 d. Nr. IX-413 Vilnius
 
 PIRMASIS SKIRSNIS
 BENDROSIOS NUOSTATOS
 
 1 straipsnis. Įstatymo paskirtis
 
-Šis įstatymas nustato bendrosios praktikos slaugytojų, išplėstinės praktikos slaugytojų ir akušerių profesinės kvalifikacijos įgijimą, praktikos sąlygas, teises, pareigas ir atsakomybę, slaugos praktikos ir akušerijos praktikos valdymą.
-
-Straipsnio pakeitimai:
-[Nr. XIII-1334](../../pakeitimai/2018/XIII-1334.md), 2018-06-28, paskelbta TAR 2018-07-04, i. k. 2018-11322
+Šis įstatymas nustato bendrosios praktikos slaugytojų, išplėstinės praktikos slaugytojų ir akušerių profesinės kvalifikacijos įgijimą, praktikos sąlygas, teises, pareigas ir atsakomybę, slaugos praktikos ir akušerijos praktikos asmens sveikatos priežiūros įstaigoje valdymą.
 
 2 straipsnis. Pagrindinės šio įstatymo sąvokos
 
-1. Akušeris – asmuo, šio įstatymo ir kitų teisės aktų nustatyta tvarka įgijęs akušerio profesinę kvalifikaciją.
+1. Akušerijos praktika – šio įstatymo ir kitų teisės aktų, reguliuojančių asmens sveikatos priežiūros paslaugų teikimą, reglamentuojamos akušerio teikiamos asmens sveikatos priežiūros paslaugos.
 
-2. Akušerijos praktika – šio įstatymo ir kitų teisės aktų reglamentuotos akušerio, turinčio galiojančią akušerijos praktikos licenciją, teikiamos asmens sveikatos priežiūros paslaugos.
+2. Akušeris – asmuo, šio įstatymo ir aukštojo mokslo studijas reglamentuojančių teisės aktų nustatyta tvarka įgijęs akušerio profesinę kvalifikaciją.
 
-3. Neteko galios nuo 2020-01-01
-Straipsnio dalies naikinimas:
-[Nr. XIII-2560](../../pakeitimai/2019/XIII-2380.md), 2019-11-28, paskelbta TAR 2019-12-10, i. k. 2019-19868
+3. Bendroji slaugos praktika – šio įstatymo ir kitų teisės aktų, reguliuojančių asmens sveikatos priežiūros paslaugų teikimą, reglamentuojamos bendrosios praktikos slaugytojo teikiamos asmens sveikatos priežiūros paslaugos.
 
-4. Bendroji slaugos praktika – šio įstatymo ir kitų teisės aktų reglamentuotos bendrosios praktikos slaugytojo, turinčio galiojančią bendrosios slaugos praktikos licenciją, teikiamos asmens sveikatos priežiūros paslaugos.
+4. Bendrosios praktikos slaugytojas – asmuo, šio įstatymo ir aukštojo mokslo studijas reglamentuojančių teisės aktų nustatyta tvarka įgijęs bendrosios praktikos slaugytojo profesinę kvalifikaciją.
 
-5. Bendrosios praktikos slaugytojas – asmuo, šio įstatymo ir kitų teisės aktų nustatyta tvarka įgijęs bendrosios praktikos slaugytojo profesinę kvalifikaciją.
+5. Išplėstinė slaugos praktika – šio įstatymo ir kitų teisės aktų, reguliuojančių asmens sveikatos priežiūros paslaugų teikimą, reglamentuojamos išplėstinės praktikos slaugytojo teikiamos asmens sveikatos priežiūros paslaugos.
 
-6. Neteko galios nuo 2020-01-01
-Straipsnio dalies naikinimas:
-[Nr. XIII-2560](../../pakeitimai/2019/XIII-2380.md), 2019-11-28, paskelbta TAR 2019-12-10, i. k. 2019-19868
+6. Išplėstinės praktikos slaugytojas – bendrosios praktikos slaugytojas, šio įstatymo ir aukštojo mokslo studijas reglamentuojančių teisės aktų nustatyta tvarka įgijęs išplėstinės praktikos slaugytojo profesinę kvalifikaciją.
 
-61. Išplėstinė slaugos praktika – šio įstatymo ir kitų teisės aktų reglamentuotos bendrosios praktikos slaugytojo, turinčio galiojančią bendrosios slaugos praktikos licenciją, kurioje teisės aktų nustatyta tvarka yra įrašas apie įgytą išplėstinės praktikos slaugytojo profesinę kvalifikaciją, teikiamos asmens sveikatos priežiūros paslaugos.
-Papildyta straipsnio dalimi:
-[Nr. XI-343](../../pakeitimai/2010/XI-343.md), 2009-07-14, Žin., 2009, Nr. 89-3801 (2009-07-28), i. k. 1091010ISTA00XI-343
+7. Slaugytojas – bendrosios praktikos slaugytojas, išplėstinės praktikos slaugytojas arba specialiosios praktikos slaugytojas.
 
-62. Išplėstinės praktikos slaugytojas – bendrosios praktikos slaugytojas, šio įstatymo ir kitų teisės aktų nustatyta tvarka įgijęs išplėstinės praktikos slaugytojo profesinę kvalifikaciją.
-Papildyta straipsnio dalimi:
-[Nr. XI-343](../../pakeitimai/2010/XI-343.md), 2009-07-14, Žin., 2009, Nr. 89-3801 (2009-07-28), i. k. 1091010ISTA00XI-343
+8. Slaugos praktika – bendroji, išplėstinė ir (ar) specialioji slaugos praktika.
 
-7. Šiurkšti slaugos ar akušerijos praktikos klaida – slaugytojo ar akušerio veika, kai dėl jų kaltės paciento sveikatai buvo padaryta žala, sukėlusi paciento neįgalumą arba mirtį.
-Straipsnio dalies pakeitimai:
-[Nr. XII-1913](../../pakeitimai/2010/XI-343.md), 2015-06-30, paskelbta TAR 2015-07-07, i. k. 2015-11091
+9. Slaugos praktikos ar akušerijos praktikos klaida – slaugytojo ar akušerio veika, kai dėl jo kaltės kyla pavojus arba padaroma žala paciento sveikatai.
 
-8. Slaugos ar akušerijos praktikos klaida – slaugytojo ar akušerio veika, kai dėl jų kaltės kyla pavojus arba padaroma žala paciento sveikatai.
+10. Slaugos specializacija – papildomos sveikatos apsaugos ministro nustatytos specializuotos slaugos srities bendrosios praktikos slaugytojo arba išplėstinės praktikos slaugytojo, arba akušerio kompetencijos turėjimas.
 
-9. Slaugos praktika – bendroji, išplėstinė ir (ar) specialioji slaugos praktika.
-Straipsnio dalies pakeitimai:
-[Nr. XII-1913](../../pakeitimai/2010/XI-343.md), 2015-06-30, paskelbta TAR 2015-07-07, i. k. 2015-11091
+11. Specialioji slaugos praktika – šio įstatymo ir kitų teisės aktų, reguliuojančių asmens sveikatos priežiūros paslaugų teikimą, reglamentuojamos bendrosios praktikos slaugytojo, išplėstinės praktikos slaugytojo arba akušerio, įgijusių atitinkamą slaugos specializaciją, teikiamos asmens sveikatos priežiūros paslaugos.
 
-10. Specialioji slaugos praktika – šio įstatymo ir kitų teisės aktų reglamentuotos bendrosios praktikos slaugytojo, turinčio galiojančią bendrosios slaugos praktikos licenciją, arba akušerio, turinčio galiojančią akušerijos praktikos licenciją, ir turinčių įgytą atitinkamą slaugos specializaciją patvirtinantį dokumentą, teikiamos asmens sveikatos priežiūros paslaugos.
+12. Specialiosios praktikos slaugytojas – bendrosios praktikos slaugytojas, išplėstinės praktikos slaugytojas arba akušeris, šio įstatymo nustatyta tvarka įgiję slaugos specializaciją.
 
-11. Slaugos specializacija – papildomos sveikatos apsaugos ministro nustatytos specializuotos slaugos srities bendrosios praktikos slaugytojo arba išplėstinės praktikos slaugytojo, arba akušerio kompetencijos turėjimas.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-1334](../../pakeitimai/2018/XIII-1334.md), 2018-06-28, paskelbta TAR 2018-07-04, i. k. 2018-11322
+13. Šiurkšti slaugos praktikos ar akušerijos praktikos klaida – slaugytojo ar akušerio veika, kai dėl jo kaltės paciento sveikatai buvo padaryta žala, sukėlusi paciento negalią arba mirtį.
 
-12. Valstybė narė – Europos Sąjungos valstybė narė, Europos ekonominės erdvės valstybė arba Šveicarijos Konfederacija.
-
-13. Valstybės narės pilietis – Europos Sąjungos valstybės narės, Europos ekonominės erdvės valstybės arba Šveicarijos Konfederacijos pilietis.
+14. Valstybė narė – Europos Sąjungos valstybė narė, Europos ekonominės erdvės valstybė arba Šveicarijos Konfederacija.
 
 ANTRASIS SKIRSNIS
 SLAUGOS PRAKTIKA IR AKUŠERIJOS PRAKTIKA
 
-3 straipsnis. Bendrosios praktikos slaugytojų, išplėstinės praktikos slaugytojų ir akušerių profesinės kvalifikacijos ir slaugos specializacijos įgijimas ir kompetencijos nustatymas
+3 straipsnis. Bendrosios praktikos slaugytojų, išplėstinės praktikos slaugytojų ir akušerių profesinės kvalifikacijos įgijimas, slaugos specializacijos įgijimas ir profesinės kompetencijos nustatymas
 
-1. Bendrosios praktikos slaugytojo ar akušerio profesinė kvalifikacija įgyjama aukštojoje mokykloje baigus slaugos ar akušerijos studijų programas. Išplėstinės praktikos slaugytojo profesinė kvalifikacija įgyjama universitete baigus slaugos magistrantūros studijų programą ir išlaikius kvalifikacinį egzaminą.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-2452](../../pakeitimai/2023/XIV-2192.md), 2023-12-21, paskelbta TAR 2023-12-29, i. k. 2023-25943
+1. Bendrosios praktikos slaugytojo profesinė kvalifikacija ir akušerio profesinė kvalifikacija įgyjama aukštojoje mokykloje baigus slaugos ir akušerijos studijų krypties pirmosios pakopos atitinkamai slaugos ar akušerijos studijas. Išplėstinės praktikos slaugytojo profesinė kvalifikacija įgyjama universitete baigus slaugos ir akušerijos studijų krypties slaugos magistrantūros studijas ir išlaikius kvalifikacinį egzaminą.
 
-2. Slaugos specializaciją aukštojoje mokykloje įgyja bendrosios praktikos slaugytojai arba išplėstinės praktikos slaugytojai, arba akušeriai, baigę pasirinktos specializuotos slaugos srities neformaliojo švietimo programą. Specializuotų slaugos sričių sąrašą ir specializuotų slaugos sričių neformaliojo švietimo programų reikalavimus nustato sveikatos apsaugos ministras.
+2. Bendrosios praktikos slaugytojai, išplėstinės praktikos slaugytojai arba akušeriai, baigę pasirinktos specializuotos slaugos srities neformaliojo švietimo programą aukštojoje mokykloje, vykdančioje slaugos ir akušerijos studijų krypties studijas, įgyja slaugos specializaciją, kuri patvirtinama aukštosios mokyklos išduodamu pažymėjimu.
 
-3. Bendrosios praktikos slaugytojų, išplėstinės praktikos slaugytojų ir akušerių kompetencijos reikalavimus nustato sveikatos apsaugos ministras.
-
-Straipsnio pakeitimai:
-[Nr. XIII-1334](../../pakeitimai/2018/XIII-1334.md), 2018-06-28, paskelbta TAR 2018-07-04, i. k. 2018-11322
+3. Slaugytojų ir akušerių profesinės kompetencijos reikalavimus nustato sveikatos apsaugos ministras.
 
 4 straipsnis. Slaugos praktikos ir akušerijos praktikos sąlygos
 
@@ -85,463 +68,322 @@ Straipsnio pakeitimai:
 
 2. Bendrąja slaugos praktika Lietuvos Respublikoje galima verstis tik turint galiojančią bendrosios slaugos praktikos licenciją, išskyrus šio įstatymo 9 straipsnyje nurodytus atvejus.
 
-3. Specialiąja slaugos praktika Lietuvos Respublikoje galima verstis tik turint galiojančią bendrosios slaugos praktikos licenciją ar akušerijos praktikos licenciją ir įgytą atitinkamą slaugos specializaciją patvirtinantį dokumentą, išskyrus šio įstatymo 9 straipsnyje nurodytus atvejus.
+3. Specialiąja slaugos praktika Lietuvos Respublikoje galima verstis tik turint galiojančią bendrosios slaugos praktikos licenciją ar akušerijos praktikos licenciją ir įgytą atitinkamą slaugos specializaciją patvirtinantį aukštosios mokyklos išduotą pažymėjimą, išskyrus šio įstatymo 9 straipsnyje nurodytus atvejus.
 
-4. Išplėstine slaugos praktika Lietuvos Respublikoje galima verstis tik turint galiojančią bendrosios slaugos praktikos licenciją, kurioje sveikatos apsaugos ministro nustatyta tvarka yra įrašas apie įgytą išplėstinės praktikos slaugytojo profesinę kvalifikaciją.
-Papildyta straipsnio dalimi:
-[Nr. XI-343](../../pakeitimai/2010/XI-343.md), 2009-07-14, Žin., 2009, Nr. 89-3801 (2009-07-28), i. k. 1091010ISTA00XI-343
+4. Išplėstine slaugos praktika Lietuvos Respublikoje galima verstis tik turint galiojančią bendrosios slaugos praktikos licenciją, kurioje sveikatos apsaugos ministro nustatyta tvarka yra padarytas įrašas apie įgytą išplėstinės praktikos slaugytojo profesinę kvalifikaciją.
 
 5. Akušerijos praktika Lietuvos Respublikoje galima verstis tik turint galiojančią akušerijos praktikos licenciją, išskyrus šio įstatymo 9 straipsnyje nurodytus atvejus.
-Straipsnio dalies numeracijos pakeitimas:
-[Nr. XII-1913](../../pakeitimai/2010/XI-343.md), 2015-06-30, paskelbta TAR 2015-07-07, i. k. 2015-11091
 
-6. Slaugos ir (ar) akušerijos paslaugas asmenims teikia juridiniai asmenys, turintys asmens sveikatos priežiūros licenciją atitinkamoms sveikatos priežiūros paslaugoms teikti.
-Straipsnio dalies numeracijos pakeitimas:
-[Nr. XII-1913](../../pakeitimai/2010/XI-343.md), 2015-06-30, paskelbta TAR 2015-07-07, i. k. 2015-11091
+6. Slaugytojas ir akušeris verčiasi slaugos praktika ir akušerijos praktika Lietuvos Respublikoje tik asmens sveikatos priežiūros įstaigoje, turinčioje asmens sveikatos priežiūros veiklos licenciją teikti slaugos ar akušerijos paslaugas ir (ar) kitas asmens sveikatos priežiūros paslaugas, kurias pagal teisės aktų, reguliuojančių asmens sveikatos priežiūros paslaugų teikimą, reikalavimus kartu su kitais asmens sveikatos priežiūros specialistais turi teikti ir slaugytojas ar akušeris.
 
-7. Bendrosios praktikos slaugytojai ir akušeriai, užsienyje įgiję Lietuvos Respublikoje pripažįstamą profesinę kvalifikaciją, profesine veikla Lietuvos Respublikoje verčiasi tokiomis pačiomis sąlygomis kaip ir asmenys, įgiję atitinkamą profesinę kvalifikaciją Lietuvos Respublikoje.
-Straipsnio dalies numeracijos pakeitimas:
-[Nr. XII-1913](../../pakeitimai/2010/XI-343.md), 2015-06-30, paskelbta TAR 2015-07-07, i. k. 2015-11091
+7. Užsienyje įgyta slaugytojo ar akušerio profesinė kvalifikacija pripažįstama Lietuvos Respublikos reglamentuojamų profesinių kvalifikacijų pripažinimo įstatymo ir kitų teisės aktų, reglamentuojančių profesinių kvalifikacijų pripažinimą, nustatyta tvarka.
+
+8. Slaugytojo ir akušerio užsienyje įgytos profesinės kvalifikacijos pripažinimą atlieka sveikatos apsaugos ministro įgaliota institucija.
+
+9. Slaugytojai ir akušeriai, kurių užsienyje įgyta profesinė kvalifikacija yra pripažinta Lietuvos Respublikoje, profesine veikla Lietuvos Respublikoje verčiasi tokiomis pačiomis sąlygomis kaip ir asmenys, įgiję atitinkamą profesinę kvalifikaciją Lietuvos Respublikoje.
 
 5 straipsnis. Bendrosios slaugos praktikos ir akušerijos praktikos licencijavimo tvarka
 
-1. Bendrosios slaugos praktikos ir akušerijos praktikos licencijas (toliau – licencija) išduoda, atsisako jas išduoti, jų galiojimą sustabdo, galiojimo sustabdymą panaikina, galiojimą panaikina, licencijos duomenis tikslina ir prižiūri, kaip laikomasi licencijuojamos veiklos sąlygų, Valstybinė akreditavimo sveikatos priežiūros veiklai tarnyba prie Sveikatos apsaugos ministerijos (toliau – Licencijavimo institucija), vadovaudamasi šiuo įstatymu ir sveikatos apsaugos ministro patvirtintomis Slaugos praktikos licencijavimo taisyklėmis ir Akušerijos praktikos licencijavimo taisyklėmis (toliau – Taisyklės). Licencijavimo institucija, siekdama patikrinti, ar yra įvykdytos licencijos išdavimo sąlygos, ar licencijos turėtojas laikosi šio įstatymo 13 arba 14 straipsnyje nurodytų pareigų, ar yra pagrindas sustabdyti licencijos galiojimą, panaikinti licencijos galiojimą, panaikinti licencijos galiojimo sustabdymą, patikslinti licencijos duomenis, turi teisę iš valstybės ir savivaldybių institucijų ir įstaigų, kitų juridinių asmenų, tvarkančių duomenis, susijusius su šiuo įstatymu reglamentuojama slaugos praktika ar akušerijos praktika, gauti duomenis apie bendrosios praktikos slaugytojo ar akušerio atitiktį šio įstatymo 5 straipsnio 4 dalyje nurodytoms licencijos išdavimo sąlygoms, šio įstatymo 13 ir 14 straipsniuose nurodytų pareigų vykdymą, juridinių faktų, nurodytų šio įstatymo 6 straipsnyje, 7 straipsnio 1 dalies 2–7 punktuose ir 8 straipsnio 1 dalies 2–8 punktuose, buvimą. Valstybės ir savivaldybių institucijos ir įstaigos, kiti juridiniai asmenys, tvarkantys duomenis, susijusius su šiuo įstatymu reglamentuojama slaugos praktika ar akušerijos praktika, privalo pateikti šioje dalyje nurodytus duomenis Licencijavimo institucijai per jos nurodytą terminą, kuris negali būti trumpesnis kaip 15 dienų.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-2560](../../pakeitimai/2019/XIII-2380.md), 2019-11-28, paskelbta TAR 2019-12-10, i. k. 2019-19868
+1. Bendrosios slaugos praktikos ir akušerijos praktikos licencijas (toliau – licencija) išduoda, atsisako jas išduoti, jų galiojimą sustabdo, galiojimo sustabdymą panaikina, galiojimą panaikina, licencijos duomenis tikslina ir prižiūri, kaip laikomasi licencijuojamos veiklos sąlygų, sveikatos apsaugos ministro įgaliota institucija (toliau – Licencijavimo institucija), vadovaudamasi šiuo įstatymu ir sveikatos apsaugos ministro tvirtinamomis Slaugos praktikos licencijavimo taisyklėmis ir Akušerijos praktikos licencijavimo taisyklėmis (toliau kartu – Taisyklės). Licencijavimo institucija, siekdama patikrinti, ar yra įvykdytos licencijos išdavimo sąlygos, ar licencijos turėtojas laikosi šio įstatymo 14 ir 15 straipsniuose nurodytų pareigų, ar yra pagrindas sustabdyti licencijos galiojimą, panaikinti licencijos galiojimą, panaikinti licencijos galiojimo sustabdymą, patikslinti licencijos duomenis, turi teisę iš valstybės ir savivaldybių institucijų ir įstaigų, kitų juridinių asmenų, tvarkančių duomenis, susijusius su šio įstatymo reglamentuojama slaugos praktika ar akušerijos praktika, gauti duomenis apie bendrosios praktikos slaugytojo ar akušerio atitiktį šio straipsnio 4 dalyje nurodytoms licencijos išdavimo sąlygoms, šio įstatymo 14 ir 15 straipsniuose nurodytų pareigų vykdymą, juridinių faktų, nurodytų šio įstatymo 6 straipsnyje, 7 straipsnio 1 dalies 2–7 punktuose ir 8 straipsnio 1 dalies 2–8 punktuose, buvimą. Valstybės ir savivaldybių institucijos ir įstaigos, kiti juridiniai asmenys, tvarkantys duomenis, susijusius su šio įstatymo reglamentuojama slaugos praktika ar akušerijos praktika, privalo pateikti šioje dalyje nurodytus duomenis Licencijavimo institucijai per jos nurodytą terminą, kuris negali būti trumpesnis kaip 15 darbo dienų.
 
-2. Bendrosios praktikos slaugytojas ar akušeris, siekiantys gauti licenciją, turi atitikti šio straipsnio 4 dalyje numatytas licencijos išdavimo sąlygas. Jeigu bendrosios praktikos slaugytojas ar akušeris, siekiantys gauti licenciją, profesinę kvalifikaciją įgijo ne anksčiau negu prieš dvejus metus iki kreipimosi dėl licencijos išdavimo dienos, laikoma, kad licencija yra išduota kitą dieną nuo deklaracijos apie ketinimą verstis bendrąja slaugos praktika ar akušerijos praktika (toliau – deklaracija), kuria bendrosios praktikos slaugytojas ar akušeris deklaruoja minėto reikalavimo bei licencijos išdavimo sąlygų atitiktį ir įsipareigoja per 30 dienų nuo deklaracijos pateikimo dienos pateikti Taisyklėse nurodytus licencijai gauti reikalingus dokumentus (toliau – dokumentai), jeigu jų nepateikia kartu su deklaracija, pateikimo Licencijavimo institucijai dienos arba nuo šioje deklaracijoje nurodytos dienos, jeigu ši diena yra vėlesnė negu deklaracijos pateikimo Licencijavimo institucijai diena. Kitais atvejais Licencijavimo institucija nuo tos dienos, kai bendrosios praktikos slaugytojas ar akušeris pateikė paraišką ir dokumentus, išduoda licenciją arba pateikia motyvuotą atsisakymą ją išduoti:
+2. Bendrosios praktikos slaugytojas ar akušeris, siekiantis gauti licenciją, turi atitikti šio straipsnio 4 dalyje nurodytas licencijos išdavimo sąlygas. Jeigu bendrosios praktikos slaugytojas ar akušeris, siekiantis gauti licenciją, profesinę kvalifikaciją yra įgijęs ne anksčiau negu prieš 2 metus iki kreipimosi dėl licencijos išdavimo dienos ir jam netaikytina užsienyje įgytos profesinės kvalifikacijos pripažinimo procedūra, laikoma, kad licencija yra išduota kitą dieną nuo deklaracijos apie ketinimą verstis bendrąja slaugos praktika ar akušerijos praktika (toliau – deklaracija), kuria bendrosios praktikos slaugytojas ar akušeris deklaruoja minėto reikalavimo ir licencijos išdavimo sąlygų atitiktį ir įsipareigoja per 22 darbo dienas nuo šios deklaracijos pateikimo dienos pateikti Taisyklėse nurodytus licencijai gauti reikalingus dokumentus (toliau – licencijai gauti reikalingi dokumentai), jeigu jų nepateikia kartu su deklaracija, pateikimo Licencijavimo institucijai dienos arba nuo šioje deklaracijoje nurodytos dienos, jeigu ši diena yra vėlesnė negu deklaracijos pateikimo Licencijavimo institucijai diena. Jeigu bendrosios praktikos slaugytojas ar akušeris, siekiantis gauti licenciją, profesinę kvalifikaciją yra įgijęs anksčiau negu prieš 2 metus iki kreipimosi dėl licencijos išdavimo dienos arba jam taikytina užsienyje įgytos profesinės kvalifikacijos pripažinimo procedūra, Licencijavimo institucija nuo tos dienos, kai bendrosios praktikos slaugytojas ar akušeris pateikė paraišką ir licencijai gauti reikalingus dokumentus, išduoda licenciją arba pateikia motyvuotą atsisakymą ją išduoti:
 
-1) ne vėliau kaip per tris mėnesius, jeigu bendrosios praktikos slaugytojui ar akušeriui taikytina kitoje valstybėje narėje įgytos profesinės kvalifikacijos pripažinimo procedūra;
+1) ne vėliau kaip per 3 mėnesius, jeigu bendrosios praktikos slaugytojui ar akušeriui taikytina užsienyje įgytos profesinės kvalifikacijos pripažinimo procedūra;
 
-2) ne vėliau kaip per 30 dienų, jeigu bendrosios praktikos slaugytojui ar akušeriui netaikytina kitoje valstybėje narėje įgytos profesinės kvalifikacijos pripažinimo procedūra.
+2) ne vėliau kaip per 22 darbo dienas, jeigu bendrosios praktikos slaugytojui ar akušeriui netaikytina užsienyje įgytos profesinės kvalifikacijos pripažinimo procedūra.
 
-3. Užsienio valstybėse išduoti dokumentai, teikiami Licencijavimo institucijai, turi būti legalizuoti ar patvirtinti pažyma (Apostille), išskyrus Lietuvos Respublikos tarptautinėse sutartyse ar Europos Sąjungos teisės aktuose nustatytus atvejus. Šie dokumentai turi būti pateikti išversti į lietuvių kalbą, o vertimas turi būti patvirtintas dokumentus išvertusio asmens parašu teisės aktų nustatyta tvarka.
+3. Licencija išduodama neterminuotam laikui.
 
-4. Licencija išduodama neterminuotam laikui, jeigu yra įvykdytos licencijos išdavimo sąlygos:
+4. Licencija išduodama, kai yra įvykdytos licencijos išdavimo sąlygos:
 
-1) bendrosios praktikos slaugytojas ar akušeris yra Lietuvos Respublikos pilietis arba turi teisę gyventi ir dirbti Lietuvos Respublikoje;
+1) bendrosios praktikos slaugytojas ar akušeris turi teisę dirbti Lietuvos Respublikoje;
 
-2) bendrosios praktikos slaugytojo ar akušerio valstybinės kalbos mokėjimo kategorija atitinka Lietuvos Respublikos Vyriausybės nustatytus reikalavimus;
+2) bendrosios praktikos slaugytojo ar akušerio valstybinės kalbos mokėjimo lygis atitinka Lietuvos Respublikos Vyriausybės nustatytus reikalavimus;
 
-3) bendrosios praktikos slaugytojas yra įgijęs bendrosios praktikos slaugytojo profesinę kvalifikaciją, o akušeris – akušerio profesinę kvalifikaciją šio įstatymo 3 straipsnyje nustatyta tvarka;
+3) bendrosios praktikos slaugytojas yra įgijęs bendrosios praktikos slaugytojo profesinę kvalifikaciją, akušeris – akušerio profesinę kvalifikaciją šio įstatymo 3 straipsnio 1 dalyje nustatyta tvarka;
 
-4) bendrosios praktikos slaugytojas ar akušeris neserga trukdančiomis verstis bendrąja slaugos praktika ar akušerijos praktika ligomis, kurių sąrašą nustato sveikatos apsaugos ministras;
+4) jeigu po profesinės kvalifikacijos įgijimo yra praėję daugiau kaip 2 metai – bendrosios praktikos slaugytojas ar akušeris sveikatos apsaugos ministro nustatyta tvarka yra tobulinęs profesinę kvalifikaciją;
 
-5) bendrosios praktikos slaugytojas ar akušeris sveikatos apsaugos ministro nustatyta tvarka tobulino savo profesinę kvalifikaciją, jeigu po jo profesinės kvalifikacijos įgijimo praėjo daugiau kaip dveji metai;
+5) bendrosios praktikos slaugytojui ar akušeriui įsiteisėjusiu teismo nuosprendžiu nėra atimta teisė verstis atitinkamai bendrąja slaugos praktika ar akušerijos praktika;
 
-6) bendrosios praktikos slaugytojas ar akušeris įvykdė šio straipsnio 6 ir 61 dalyse nustatytus reikalavimus, jeigu licencijos galiojimas jam buvo panaikintas.
-TAR pastaba. Slaugos praktikos ir akušerijos praktikos licencijų, kurių galiojimas sustabdytas iki įstatymo Nr. XIII-2380 įsigaliojimo (2020-01-01), galiojimo sustabdymas panaikinamas arba galiojimas panaikinamas iki įstatymo Nr. XIII-2380 įsigaliojimo (2020-01-01) galiojusių teisės aktų nustatyta tvarka.
-Straipsnio punkto pakeitimai:
-[Nr. XIII-2380](../../pakeitimai/2019/XIII-2380.md), 2019-07-18, paskelbta TAR 2019-08-02, i. k. 2019-12803
+6) teismas nėra pripažinęs bendrosios praktikos slaugytojo ar akušerio neveiksniu arba ribotai veiksniu asmens sveikatos priežiūros paslaugų teikimo srityje;
 
-5. Už licencijos išdavimą imama nustatyto dydžio valstybės rinkliava.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-2560](../../pakeitimai/2019/XIII-2380.md), 2019-11-28, paskelbta TAR 2019-12-10, i. k. 2019-19868
+7) užsienio valstybėje įgyta bendrosios praktikos slaugytojo ar akušerio profesinė kvalifikacija yra pripažinta Lietuvos Respublikoje.
 
-6. Bendrosios praktikos slaugytojas ar akušeris, kurių licencijos galiojimas buvo panaikintas, dėl naujos licencijos išdavimo gali kreiptis Taisyklėse nustatyta tvarka pateikdamas paraišką ir licencijai gauti reikalingus dokumentus:
+5. Bendrosios praktikos slaugytojas ar akušeris, kurio licencijos galiojimas yra panaikintas vadovaujantis šio įstatymo 8 straipsnio 1 dalies 2, 3 arba 8 punktu, dėl naujos licencijos verstis atitinkamai bendrąja slaugos praktika ar akušerijos praktika išdavimo gali kreiptis šio straipsnio 2 dalyje ir Taisyklėse nustatyta tvarka:
 
-1) praėjus trims mėnesiams nuo licencijos galiojimo panaikinimo dienos, jeigu licencijos galiojimas buvo panaikintas vadovaujantis šio įstatymo 8 straipsnio 1 dalies 5 punktu;
+1) praėjus 6 mėnesiams nuo licencijos galiojimo panaikinimo dienos, jeigu licencijos galiojimas yra panaikintas vadovaujantis šio įstatymo 8 straipsnio 1 dalies 2 arba 8 punktu;
 
-2) praėjus šešiems mėnesiams nuo licencijos galiojimo panaikinimo dienos, jeigu licencijos galiojimas buvo panaikintas vadovaujantis šio įstatymo 8 straipsnio 1 dalies 2 punktu;
+2) praėjus 1 metams nuo licencijos galiojimo panaikinimo dienos, jeigu licencijos galiojimas yra panaikintas vadovaujantis šio įstatymo 8 straipsnio 1 dalies 3 punktu.
 
-3) praėjus vieniems metams nuo licencijos galiojimo panaikinimo dienos, jeigu licencijos galiojimas buvo panaikintas vadovaujantis šio įstatymo 8 straipsnio 1 dalies 3 ir 4 punktais.
+6. Slaugytojas ar akušeris, kurio licencijos galiojimas yra panaikintas vadovaujantis šio įstatymo 8 straipsnio 1 dalies 4, 5 ar 7 punktu, gali kreiptis dėl naujos licencijos išdavimo šio straipsnio 2 dalyje ir Taisyklėse nustatyta tvarka, tik kai išnyksta licencijos galiojimo panaikinimo pagrindas.
 
-61. Jeigu licencijos galiojimas buvo panaikintas šio įstatymo 8 straipsnio 1 dalies 3 punkte nustatytu pagrindu, slaugytojas ar akušeris sveikatos apsaugos ministro nustatyta tvarka privalo tobulinti savo profesinę kvalifikaciją.
-TAR pastaba. Slaugos praktikos ir akušerijos praktikos licencijų, kurių galiojimas sustabdytas iki įstatymo Nr. XIII-2380 įsigaliojimo (2020-01-01), galiojimo sustabdymas panaikinamas arba galiojimas panaikinamas iki įstatymo Nr. XIII-2380 įsigaliojimo (2020-01-01) galiojusių teisės aktų nustatyta tvarka.
-Papildyta straipsnio dalimi:
-[Nr. XIII-2380](../../pakeitimai/2019/XIII-2380.md), 2019-07-18, paskelbta TAR 2019-08-02, i. k. 2019-12803
+7. Duomenys apie licencijas įrašomi Licencijų informacinėje sistemoje kitą dieną nuo deklaracijos pateikimo Licencijavimo institucijai dienos arba nuo deklaracijoje nurodytos dienos, jeigu ši diena yra vėlesnė negu deklaracijos pateikimo Licencijavimo institucijai diena, arba licencijos išdavimo dieną, kai vadovaujantis šio įstatymo 5 straipsnio 2 dalimi licencija išduodama.
 
-7. Bendrosios praktikos slaugytojas ar akušeris, kurių licencijos galiojimas buvo panaikintas vadovaujantis šio įstatymo 8 straipsnio 1 dalies 6 ar 7 punktu, gali kreiptis dėl naujos licencijos išdavimo, kai išnyksta licencijos galiojimo panaikinimo pagrindas ir įvykdytos šio straipsnio 4 dalyje numatytos licencijos išdavimo sąlygos, Taisyklėse nustatyta tvarka pateikdamas paraišką ir licencijai gauti reikalingus dokumentus.
+8. Bendrosios praktikos slaugytojų ir akušerių, siekiančių gauti licenciją, ir licencijų turėtojų asmens duomenys tvarkomi šio įstatymo ir Taisyklėse nustatyta tvarka vykdant bendrosios slaugos praktikos ir akušerijos praktikos licencijavimą, įskaitant ir licencijuojamos veiklos priežiūrą, siekiant užtikrinti bendrosios praktikos slaugytojų ir akušerių teikiamų asmens sveikatos priežiūros paslaugų kokybę. Asmens duomenys tvarkomi laikantis 2016 m. balandžio 27 d. Europos Parlamento ir Tarybos reglamento (ES) 2016/679 dėl fizinių asmenų apsaugos tvarkant asmens duomenis ir dėl laisvo tokių duomenų judėjimo ir kuriuo panaikinama Direktyva 95/46/EB (Bendrojo duomenų apsaugos reglamento), Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatymo ir kitų teisės aktų, reglamentuojančių asmens duomenų tvarkymą.
 
-8. Licencijos išduodamos ir registruojamos Sveikatos priežiūros ir farmacijos specialistų praktikos licencijų registre.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-2560](../../pakeitimai/2019/XIII-2380.md), 2019-11-28, paskelbta TAR 2019-12-10, i. k. 2019-19868
-
-9. Licencijavimo institucija, siekdama užtikrinti pacientų teisę į tinkamas ir kokybiškas slaugos ir akušerijos paslaugas ir informuoti visuomenę bei bendrosios praktikos slaugytojus ir akušerius apie išduotas, patikslintas, sustabdytas ir panaikintas licencijas, Taisyklėse nustatyta tvarka skelbia savo interneto svetainėje šiuos aktualius duomenis: licencijos numerį, licencijos turėtojo vardą, pavardę, spaudo numerį, licencijos turėtojo praktikos rūšį, licencijos išdavimo datą, licencijos duomenų patikslinimo datą, patvirtinimo, kad laikytasi licencijuojamos veiklos sąlygų, datą, licencijos galiojimo sustabdymo, licencijos galiojimo sustabdymo panaikinimo  ir licencijos galiojimo panaikinimo datą. Šioje dalyje nurodyti duomenys, išskyrus duomenis apie licencijos galiojimo panaikinimą, skelbiami iki licencijos galiojimo panaikinimo dienos. Duomenys apie licencijos galiojimo panaikinimą skelbiami vienus metus nuo jos galiojimo panaikinimo dienos.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-2560](../../pakeitimai/2019/XIII-2380.md), 2019-11-28, paskelbta TAR 2019-12-10, i. k. 2019-19868
-
-Straipsnio pakeitimai:
-[Nr. XII-1956](../../pakeitimai/2015/XII-1956.md), 2015-10-15, paskelbta TAR 2015-10-27, i. k. 2015-16897
+9. Licencijavimo institucija, siekdama užtikrinti pacientų teisę į tinkamas ir kokybiškas slaugos ir akušerijos paslaugas ir informuoti visuomenę bei bendrosios praktikos slaugytojus ir akušerius apie išduotas, patikslintas licencijas ir licencijas, kurių galiojimas sustabdytas ar panaikintas, Taisyklėse nustatyta tvarka skelbia savo interneto svetainėje šiuos aktualius licencijų duomenis: licencijos numerį, licencijos turėtojo vardą, pavardę, spaudo numerį, licencijos turėtojo praktikos rūšį, licencijos išdavimo datą, licencijos duomenų patikslinimo įrašant duomenis apie įgytą išplėstinės praktikos slaugytojo profesinę kvalifikaciją datą, licencijos galiojimo sustabdymo ir licencijos galiojimo panaikinimo datą. Šioje dalyje nurodyti licencijų duomenys, išskyrus duomenis apie licencijos galiojimo panaikinimą, skelbiami iki licencijos galiojimo panaikinimo dienos. Duomenys apie licencijos galiojimo panaikinimą skelbiami 1 metus nuo jos galiojimo panaikinimo dienos. Licencijų informacinėje sistemoje tvarkomi licencijų duomenys – licencijos turėtojo vardas, pavardė, licencijos numeris, licencijos turėtojo praktikos rūšis ir licencijos galiojimo būsena – yra vieši.
 
 6 straipsnis. Atsisakymo išduoti licenciją pagrindai
 
-Paraišką ir dokumentus pateikusiam bendrosios praktikos slaugytojui ar akušeriui licenciją išduoti atsisakoma, kai:
+1. Paraišką ir licencijai gauti reikalingus dokumentus pateikusiam bendrosios praktikos slaugytojui ar akušeriui licenciją išduoti atsisakoma, esant bent vienai iš šių sąlygų:
 
-1) pateikti klaidingi duomenys, netinkamai įforminti ar ne visi dokumentai ir bendrosios praktikos slaugytojas ar akušeris per Taisyklėse nurodytą terminą nepašalina šio Licencijavimo institucijos nurodyto trūkumo;
+1) pateikiami netinkamai įforminti ar ne visi licencijai gauti reikalingi dokumentai ir (ar) juose pateikiama ne visa ir (ar) netiksli informacija ir bendrosios praktikos slaugytojas ar akušeris per 90 kalendorinių dienų nuo Licencijavimo institucijos reikalavimo ištaisyti šiuos trūkumus išsiuntimo dienos neįvykdo šio reikalavimo;
 
-2) bendrosios praktikos slaugytojas ar akušeris pateikė suklastotus dokumentus licencijai gauti;
+2) bendrosios praktikos slaugytojas ar akušeris neatitinka bent vienos šio įstatymo 5 straipsnio 4 dalyje nustatytos licencijos išdavimo sąlygos;
 
-3) bendrosios praktikos slaugytojas ar akušeris neįvykdė bent vienos šio įstatymo 5 straipsnio 4 dalyje nustatytos licencijos išdavimo sąlygos.
+3) nėra praėjęs šio įstatymo 5 straipsnio 5 dalyje nurodytas terminas nuo licencijos galiojimo panaikinimo dienos, kai licencija ar licencijos galiojimas yra panaikintas vadovaujantis šio įstatymo 8 straipsnio 1 dalies 2, 3 arba 8 punktu, arba nėra išnykęs licencijos galiojimo panaikinimo pagrindas, kai licencijos galiojimas yra panaikintas vadovaujantis šio įstatymo 8 straipsnio 1 dalies 5 punktu dėl nepateiktų šio įstatymo 7 straipsnio 6 dalies 2 punkte nurodytų dokumentų, patvirtinančių licencijos galiojimo sustabdymo pagrindo išnykimą.
 
-Straipsnio pakeitimai:
-[Nr. XII-1956](../../pakeitimai/2015/XII-1956.md), 2015-10-15, paskelbta TAR 2015-10-27, i. k. 2015-16897
+2. Šio straipsnio 1 dalyje nurodytas sprendimas paraišką ir licencijai gauti reikalingus dokumentus pateikusiam bendrosios praktikos slaugytojui ar akušeriui pateikiamas raštu per 3 darbo dienas nuo sprendimo priėmimo dienos.
+
+3. Bendrosios praktikos slaugytojas ar akušeris, kuriam yra atsisakyta išduoti licenciją, dėl naujos licencijos išdavimo gali kreiptis nedelsdamas, Taisyklėse nustatyta tvarka pateikdamas paraišką ir licencijai gauti reikalingus dokumentus.
 
 7 straipsnis. Licencijos galiojimo sustabdymas ir licencijos galiojimo sustabdymo panaikinimas
-Pakeistas straipsnio pavadinimas:
-[Nr. XIII-2560](../../pakeitimai/2019/XIII-2380.md), 2019-11-28, paskelbta TAR 2019-12-10, i. k. 2019-19868
 
-1. Licencijos galiojimas sustabdomas:
+1. Licencijos galiojimas sustabdomas, kai yra bent viena iš šių sąlygų:
 
-1) licencijos turėtojo prašymu;
+1) gaunamas licencijos turėtojo prašymas sustabdyti licencijos galiojimą;
 
-2) kai licencijos turėtojas nevykdo licencijuojamos veiklos sąlygų ir per Taisyklėse nustatytą terminą nepašalina šio Licencijavimo institucijos nurodyto trūkumo;
-Straipsnio punkto pakeitimai:
-[Nr. XII-1956](../../pakeitimai/2015/XII-1956.md), 2015-10-15, paskelbta TAR 2015-10-27, i. k. 2015-16897
+2) licencijos turėtojas per 1 metus nuo paskutinio bent vienos iš šio įstatymo 14 ar 15 straipsniuose nurodytų pareigų pažeidimo dar kartą pažeidžia bent vieną šio įstatymo 14 ar 15 straipsniuose nurodytą pareigą;
 
-3) kai sveikatos apsaugos ministro sudaryta Profesinės kompetencijos vertinimo komisija (toliau – Profesinės kompetencijos vertinimo komisija) nustato, kad licencijos turėtojo profesinė kompetencija nepakankama;
+3) teismas priima sprendimą dėl slaugytojo ar akušerio laikino nušalinimo nuo pareigų ar laikino teisės verstis slaugos ar akušerijos praktika sustabdymo;
 
-4) kai teismas priima sprendimą dėl laikino nušalinimo nuo pareigų ar laikino teisės verstis slaugos ar akušerijos praktika sustabdymo;
+4) deklaraciją pateikęs bendrosios praktikos slaugytojas ar akušeris per 22 darbo dienas nuo deklaracijos pateikimo Licencijavimo institucijai dienos nepateikia licencijai gauti reikalingų dokumentų, jeigu jie nėra pateikti kartu su deklaracija;
 
-5) neteko galios nuo 2020-01-01;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-2380](../../pakeitimai/2019/XIII-2380.md), 2019-07-18, paskelbta TAR 2019-08-02, i. k. 2019-12803
+5) deklaraciją pateikęs bendrosios praktikos slaugytojas ar akušeris pateikia ne visus, netinkamai įformintus licencijai gauti reikalingus dokumentus ir (ar) juose pateikia ne visą informaciją ir Licencijavimo institucijos įspėtas apie galimą licencijos sustabdymą, jeigu per Taisyklėse nustatytą terminą nepašalins Licencijavimo institucijos nurodyto trūkumo, nepašalina šio trūkumo;
 
-6) kai deklaraciją pateikęs bendrosios praktikos slaugytojas ar akušeris per 30 dienų nuo deklaracijos pateikimo dienos Licencijavimo institucijai nepateikė dokumentų;
-Papildyta straipsnio punktu:
-[Nr. XII-1956](../../pakeitimai/2015/XII-1956.md), 2015-10-15, paskelbta TAR 2015-10-27, i. k. 2015-16897
+6) Profesinės kompetencijos vertinimo komisija nustato, kad licencijos turėtojas yra padaręs šiurkščią slaugos praktikos ar akušerijos praktikos klaidą arba per 1 metus nuo paskutinės slaugos praktikos ar akušerijos praktikos klaidos padarymo dienos dar kartą yra padaręs slaugos praktikos ar akušerijos praktikos klaidą, ir nusprendžia, kad licencijos turėtojo profesinė kompetencija neatitinka sveikatos apsaugos ministro nustatytų reikalavimų;
 
-7) kai deklaraciją pateikęs bendrosios praktikos slaugytojas ar akušeris pateikė klaidingus duomenis, netinkamai įformintus ar ne visus dokumentus ir per Taisyklėse nustatytą terminą nepašalino šio Licencijavimo institucijos nurodyto trūkumo;
-Papildyta straipsnio punktu:
-[Nr. XII-1956](../../pakeitimai/2015/XII-1956.md), 2015-10-15, paskelbta TAR 2015-10-27, i. k. 2015-16897
+7) licencijos turėtojas netenka teisės dirbti Lietuvos Respublikoje.
 
-8) kai Profesinės kompetencijos vertinimo komisija nustato, kad licencijos turėtojas padarė šiurkščią slaugos praktikos ar akušerijos praktikos klaidą arba per vienus metus nuo paskutinės slaugos ar akušerijos praktikos klaidos padarymo padarė slaugos ar akušerijos praktikos klaidą, ir nusprendžia, kad licencijos turėtojo profesinė kompetencija nepakankama;
-TAR pastaba. Slaugos praktikos ir akušerijos praktikos licencijų, kurių galiojimas sustabdytas iki įstatymo Nr. XIII-2380 įsigaliojimo (2020-01-01), galiojimo sustabdymas panaikinamas arba galiojimas panaikinamas iki įstatymo Nr. XIII-2380 įsigaliojimo (2020-01-01) galiojusių teisės aktų nustatyta tvarka.
-Papildyta straipsnio punktu:
-[Nr. XIII-2380](../../pakeitimai/2019/XIII-2380.md), 2019-07-18, paskelbta TAR 2019-08-02, i. k. 2019-12803
+2. Licencijos galiojimas sustabdomas:
 
-9) bendrosios praktikos slaugytojas ar akušeris suserga viena iš trukdančių verstis bendrąja slaugos praktika ar akušerijos praktika ligų, kurių sąrašą tvirtina sveikatos apsaugos ministras.
-Papildyta straipsnio punktu:
-[Nr. XIII-2560](../../pakeitimai/2019/XIII-2380.md), 2019-11-28, paskelbta TAR 2019-12-10, i. k. 2019-19868
+1) iki dokumentų ir (ar) duomenų, patvirtinančių, kad pašalintas (-i) ar išnykęs (-ę) licencijos galiojimo sustabdymo pagrindas (-ai), pateikimo Licencijavimo institucijai dienos, bet ne ilgiau kaip 1 metams, jeigu licencijos galiojimas stabdomas vadovaujantis šio straipsnio 1 dalies 4, 5 ar 7 punktu;
 
-2. Licencijos galiojimo sustabdymo terminą, kuris gali būti ne ilgesnis kaip vieni metai, išskyrus šio straipsnio 1 dalies 4 punkte nurodytą atvejį, nustato Licencijavimo institucija Taisyklėse nustatyta tvarka.
+2) 1 metams, jeigu licencijos galiojimas stabdomas vadovaujantis šio straipsnio 1 dalies 2 ar 6 punktu;
+
+3) teismo sprendime nurodytam slaugytojo ar akušerio nušalinimo nuo pareigų ar laikino teisės verstis slaugos praktika ar akušerijos praktika sustabdymo laikotarpiui, jeigu licencijos galiojimas stabdomas vadovaujantis šio straipsnio 1 dalies 3 punktu;
+
+4) bendrosios praktikos slaugytojo ar akušerio prašyme sustabdyti licencijos galiojimą nurodytam laikotarpiui, kuris negali būti ilgesnis kaip 2 metai, jeigu licencijos galiojimas stabdomas vadovaujantis šio straipsnio 1 dalies 1 punktu.
 
 3. Sustabdžius licencijos galiojimą, licencijos turėtojas negali verstis slaugos ar akušerijos praktika.
 
-4. Neteko galios nuo 2020-01-01
-Straipsnio dalies naikinimas:
-[Nr. XIII-2560](../../pakeitimai/2019/XIII-2380.md), 2019-11-28, paskelbta TAR 2019-12-10, i. k. 2019-19868
+4. Licencijavimo institucija sprendimą sustabdyti licencijos galiojimą ne vėliau kaip kitą darbo dieną nuo šio sprendimo priėmimo dienos pateikia:
 
-5. Licencijavimo institucija sprendimą sustabdyti licencijos galiojimą ne vėliau kaip  kitą darbo dieną nuo šio sprendimo priėmimo dienos išsiunčia bendrosios praktikos slaugytojui ar akušeriui ir asmens sveikatos priežiūros įstaigos, kurioje bendrosios praktikos slaugytojas ar akušeris verčiasi slaugos praktika ar akušerijos praktika, vadovui arba jo įgaliotam atstovui (toliau – darbdavys). Vykdydamas Licencijavimo institucijos sprendimą sustabdyti licencijos galiojimą, darbdavys privalo licencijos galiojimo sustabdymo laikotarpiu nušalinti licencijos turėtoją nuo pareigų Lietuvos Respublikos darbo kodekso nustatyta tvarka.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-2560](../../pakeitimai/2019/XIII-2380.md), 2019-11-28, paskelbta TAR 2019-12-10, i. k. 2019-19868
+1) slaugytojui ar akušeriui ir, jeigu licencijos galiojimas buvo sustabdytas vadovaujantis šio straipsnio 1 dalies 2 arba 4–7 punktais, kartu nurodo, kad, per 1 metus nuo sprendimo sustabdyti licencijos galiojimą priėmimo dienos nepateikus šio straipsnio 6 dalies 1 ar 2 punkte nurodytų dokumentų, licencijos galiojimas bus panaikintas;
 
-6. Licencijavimo institucija, vadovaudamasi Taisyklėmis, sustabdo licencijos galiojimą savo iniciatyva arba kai dėl to kreipiasi licencijos turėtojas, teisėsaugos institucijos, Sveikatos apsaugos ministerija, Lietuvos bioetikos komitetas, Valstybinė ligonių kasa prie Sveikatos apsaugos ministerijos, juridinių asmenų, turinčių asmens sveikatos priežiūros licenciją atitinkamoms slaugos ir akušerijos paslaugoms teikti, vadovai.
-Straipsnio dalies pakeitimai:
-[Nr. XI-2373](../../pakeitimai/2010/XI-343.md), 2012-11-06, Žin., 2012, Nr. 135-6864 (2012-11-22), i. k. 1121010ISTA0XI-2373
+2) asmens sveikatos priežiūros įstaigos, kurioje slaugytojas ar akušeris verčiasi slaugos praktika ar akušerijos praktika, vadovui arba jo įgaliotam atstovui (toliau – darbdavys). Vykdydamas Licencijavimo institucijos sprendimą sustabdyti licencijos galiojimą, darbdavys privalo licencijos galiojimo sustabdymo laikotarpiu nušalinti licencijos turėtoją nuo pareigų Lietuvos Respublikos darbo kodekso nustatyta tvarka.
 
-7. Licencijos galiojimo sustabdymas panaikinamas Licencijavimo institucijos sprendimu:
+5. Licencijos galiojimą, paaiškėjus šio straipsnio 1 dalyje nurodytoms aplinkybėms, Taisyklėse nustatyta tvarka sustabdo Licencijavimo institucija. Dėl licencijų galiojimo sustabdymo į Licencijavimo instituciją privalo kreiptis Lietuvos Respublikos sveikatos apsaugos ministerija, Lietuvos bioetikos komitetas, Valstybinė ligonių kasa prie Sveikatos apsaugos ministerijos (toliau – Valstybinė ligonių kasa), kitos valstybės ir savivaldybių institucijos, kurių veikla yra susijusi su asmens sveikatos priežiūra, asmens sveikatos priežiūros įstaigų dalininkai (savininkai) ir (ar) dalininko (savininko) teises ir pareigas įgyvendinančios institucijos, asmens sveikatos priežiūros įstaigų vadovai, asmens sveikatos priežiūros specialistų profesinės organizacijos, pacientų teises ginančios organizacijos, teisėsaugos institucijos, teismai, turintys duomenų apie šio straipsnio 1 dalyje nurodytų pagrindų buvimą. Licencijavimo institucija, gavusi informacijos iš šioje dalyje nurodytų subjektų, vadovaudamasi šio įstatymo 5 straipsnio 1 dalimi, Taisyklėse nustatyta tvarka kreipiasi į kompetentingas institucijas dėl informacijos pagrįstumo, siekdama patikrinti, ar yra pagrindas sustabdyti licencijos galiojimą.
 
-1) gavus dokumentus ir (ar) duomenis, patvirtinančius, kad išnykęs (išnykę) licencijos galiojimo sustabdymo pagrindas (pagrindai), jeigu licencijos galiojimas buvo sustabdytas šio straipsnio 1 dalies 2, 4, 6, 7 ir 9 punktuose nurodytais pagrindais;
+6. Licencijos galiojimo sustabdymas panaikinamas Licencijavimo institucijos sprendimu:
 
-2) gavus dokumentus ir (ar) duomenis, patvirtinančius, kad įvykdyta šio straipsnio 8 dalyje nurodyta sąlyga, jeigu licencijos galiojimas buvo sustabdytas šio straipsnio 1 dalies 3 ar 8 punkte nurodytais pagrindais;
+1) gavus dokumentus ir (ar) duomenis, patvirtinančius, kad išnykęs (-ę) licencijos galiojimo sustabdymo pagrindas (-ai), jeigu licencijos galiojimas yra sustabdytas šio straipsnio 1 dalies 4, 5 ar 7 punkte nurodytais pagrindais;
 
-3) gavus licencijos turėtojo prašymą panaikinti licencijos galiojimo sustabdymą, jeigu licencijos galiojimas buvo sustabdytas šio straipsnio 1 dalies 1 punkte nurodytu pagrindu.
+2) gavus dokumentus ir (ar) duomenis, patvirtinančius, kad įvykdyta šio straipsnio 7 dalyje nurodyta sąlyga, jeigu licencijos galiojimas yra sustabdytas šio straipsnio 1 dalies 6 punkte nurodytu pagrindu;
 
-Straipsnio dalies pakeitimai:
-[Nr. XIII-2560](../../pakeitimai/2019/XIII-2380.md), 2019-11-28, paskelbta TAR 2019-12-10, i. k. 2019-19868
+3) pasibaigus licencijos turėtojo prašyme sustabdyti licencijos galiojimą nurodytam laikotarpiui arba gavus licencijos turėtojo prašymą panaikinti licencijos galiojimo sustabdymą, jeigu licencijos galiojimas yra sustabdytas šio straipsnio 1 dalies 1 punkte nurodytu pagrindu;
 
-8. Jeigu licencijos galiojimas buvo sustabdytas šio straipsnio 1 dalies 3 ar 8 punkte nustatytu pagrindu, bendrosios praktikos slaugytojas ar akušeris sveikatos apsaugos ministro nustatyta tvarka privalo tobulinti savo profesinę kvalifikaciją.
-TAR pastaba. Slaugos praktikos ir akušerijos praktikos licencijų, kurių galiojimas sustabdytas iki įstatymo Nr. XIII-2380 įsigaliojimo (2020-01-01), galiojimo sustabdymas panaikinamas arba galiojimas panaikinamas iki įstatymo Nr. XIII-2380 įsigaliojimo (2020-01-01) galiojusių teisės aktų nustatyta tvarka.
-Papildyta straipsnio dalimi:
-[Nr. XIII-2380](../../pakeitimai/2019/XIII-2380.md), 2019-07-18, paskelbta TAR 2019-08-02, i. k. 2019-12803
+4) pasibaigus teismo sprendime nurodytam laikino licencijos turėtojo nušalinimo nuo pareigų ar laikino teisės verstis slaugos praktika ar akušerijos praktika sustabdymo laikotarpiui, jeigu licencijos galiojimas yra sustabdytas šio straipsnio 1 dalies 3 punkte nurodytu pagrindu.
 
-9. Sprendimas panaikinti licencijos galiojimo sustabdymą priimamas Taisyklėse nustatyta tvarka ne vėliau kaip per:
+7. Jeigu licencijos galiojimas sustabdomas šio straipsnio 1 dalies 6 punkte nurodytu pagrindu, licencijos turėtojas, siekdamas, kad būtų panaikintas licencijos galiojimo sustabdymas, sveikatos apsaugos ministro nustatyta tvarka privalo tobulinti savo profesinę kvalifikaciją vadovaujantis šio įstatymo 16 straipsnio 4 dalimi.
 
-1) 20 dienų nuo prašymo panaikinti licencijos galiojimo sustabdymą ir šio straipsnio 7 dalies 1 ar 2 punkte nurodytų dokumentų ir (ar) duomenų gavimo Licencijavimo institucijoje dienos;
+8. Sprendimas panaikinti licencijos galiojimo sustabdymą priimamas Taisyklėse nustatyta tvarka ne vėliau kaip:
 
-2) 2 darbo dienas nuo licencijos turėtojo prašymo panaikinti licencijos galiojimo sustabdymą, jeigu licencijos galiojimas buvo sustabdytas šio straipsnio 1 dalies 1 punkte nurodytu pagrindu.
+1) per 10 darbo dienų nuo prašymo panaikinti licencijos galiojimo sustabdymą ir šio straipsnio 6 dalies 1 ar 2 punkte nurodytų dokumentų ir (ar) duomenų gavimo Licencijavimo institucijoje dienos;
 
-Papildyta straipsnio dalimi:
-[Nr. XIII-2560](../../pakeitimai/2019/XIII-2380.md), 2019-11-28, paskelbta TAR 2019-12-10, i. k. 2019-19868
+2) per 2 darbo dienas nuo licencijos turėtojo prašymo panaikinti licencijos galiojimo sustabdymą gavimo Licencijavimo institucijoje dienos, jeigu licencijos galiojimas yra sustabdytas šio straipsnio 1 dalies 1 punkte nurodytu pagrindu ir prašoma panaikinti licencijos galiojimo sustabdymą nepasibaigus licencijos galiojimo sustabdymo laikotarpiui;
 
-10. Licencijavimo institucija sprendimą panaikinti licencijos galiojimo sustabdymą ne vėliau kaip kitą dieną nuo šio sprendimo priėmimo dienos išsiunčia bendrosios praktikos slaugytojui ar akušeriui ir bendrosios praktikos slaugytojo ar akušerio darbdaviui.
-Papildyta straipsnio dalimi:
-[Nr. XIII-2560](../../pakeitimai/2019/XIII-2380.md), 2019-11-28, paskelbta TAR 2019-12-10, i. k. 2019-19868
+3) kitą darbo dieną nuo teismo sprendime nurodyto laikino licencijos turėtojo nušalinimo nuo pareigų ar laikino teisės verstis slaugos praktika ar akušerijos praktika sustabdymo laikotarpio pabaigos, jeigu licencijos galiojimas yra sustabdytas šio straipsnio 1 dalies 3 punkte nurodytu pagrindu.
+
+9. Licencijavimo institucija sprendimą panaikinti licencijos galiojimo sustabdymą ar atsisakyti panaikinti licencijos galiojimo sustabdymą ne vėliau kaip kitą darbo dieną nuo šio sprendimo priėmimo dienos išsiunčia bendrosios praktikos slaugytojui ar akušeriui ir bendrosios praktikos slaugytojo ar akušerio darbdaviui.
 
 8 straipsnis. Licencijos galiojimo panaikinimas
 
-1. Licencijos galiojimas panaikinamas:
+1. Licencijos galiojimas panaikinamas, kai yra bent viena iš šių sąlygų:
 
-1) licencijos turėtojo prašymu;
+1) gaunamas licencijos turėtojo prašymas panaikinti licencijos galiojimą;
 
-2) kai paaiškėja, kad licencijai gauti pateikti suklastoti dokumentai;
+2) paaiškėja, kad licencijai gauti bendrosios praktikos slaugytojas ar akušeris nuslėpė arba pateikė tikrovės neatitinkančius duomenis;
 
-3) kai licencijos turėtojas per vienus metus nuo paskutinės šiurkščios slaugos ar akušerijos praktikos klaidos padarymo padaro šiurkščią slaugos ar akušerijos praktikos klaidą, kurią nustato Profesinės kompetencijos vertinimo komisija;
-TAR pastaba. Slaugos praktikos ir akušerijos praktikos licencijų, kurių galiojimas sustabdytas iki įstatymo Nr. XIII-2380 įsigaliojimo (2020-01-01), galiojimo sustabdymas panaikinamas arba galiojimas panaikinamas iki įstatymo Nr. XIII-2380 įsigaliojimo (2020-01-01) galiojusių teisės aktų nustatyta tvarka.
-Straipsnio punkto pakeitimai:
-[Nr. XII-1913](../../pakeitimai/2010/XI-343.md), 2015-06-30, paskelbta TAR 2015-07-07, i. k. 2015-11091
-[Nr. XIII-2380](../../pakeitimai/2019/XIII-2380.md), 2019-07-18, paskelbta TAR 2019-08-02, i. k. 2019-12803
+3) Profesinės kompetencijos vertinimo komisija nustato, kad licencijos turėtojas per 1 metus nuo paskutinės šiurkščios slaugos praktikos ar akušerijos praktikos klaidos padarymo dienos, o jeigu licencijos galiojimas yra sustabdytas šio įstatymo 7 straipsnio 1 dalies 6 punkte nurodytu pagrindu, per 1 metus nuo licencijos galiojimo sustabdymo panaikinimo dienos yra padaręs šiurkščią slaugos praktikos ar akušerijos praktikos klaidą;
 
-4) neteko galios nuo 2020-01-01;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-2380](../../pakeitimai/2019/XIII-2380.md), 2019-07-18, paskelbta TAR 2019-08-02, i. k. 2019-12803
+4) įsiteisėjusiu teismo nuosprendžiu licencijos turėtojui atimama teisė verstis slaugos praktika ar akušerijos praktika;
 
-5) kai licencijos turėtojas šiurkščiai pažeidžia paciento teises: šiurkščiai elgiasi ir žemina paciento orumą; seksualiai priekabiauja prie paciento; būdamas neblaivus ar apsvaigęs nuo narkotinių, psichotropinių ar kitų psichiką veikiančių medžiagų teikia pacientui asmens sveikatos priežiūros paslaugas;
+5) bendrosios praktikos slaugytojas ar akušeris per 1 metus nuo sprendimo sustabdyti licencijos galiojimą priėmimo dienos nepateikia šio įstatymo 7 straipsnio 6 dalies 1 ar 2 punkte nurodytų dokumentų, patvirtinančių licencijos galiojimo sustabdymo pagrindo išnykimą;
 
-6) kai įsiteisėjusiu teismo sprendimu licencijos turėtojui uždrausta verstis slaugos praktika ar akušerijos praktika;
+6) licencijos turėtojas miršta;
 
-7) kai per Licencijavimo institucijos nustatytą terminą nebuvo pašalintos ar neišnyko priežastys, dėl kurių buvo sustabdytas licencijos galiojimas;
-Straipsnio punkto pakeitimai:
-[Nr. XII-1956](../../pakeitimai/2015/XII-1956.md), 2015-10-15, paskelbta TAR 2015-10-27, i. k. 2015-16897
+7) teismas pripažįsta bendrosios praktikos slaugytoją ar akušerį neveiksniu ar ribotai veiksniu asmens sveikatos priežiūros paslaugų teikimo srityje;
 
-8) licencijos turėtojui mirus.
+8) bendrosios praktikos slaugytojas ar akušeris verčiasi praktika, kai jo licencijos galiojimas yra sustabdytas.
 
-2. Licencijos galiojimą, vadovaudamasi Taisyklėmis, Licencijavimo institucija panaikina savo iniciatyva arba kai dėl to kreipiasi licencijos turėtojas, teisėsaugos institucijos, Sveikatos apsaugos ministerija, Lietuvos bioetikos komitetas, Valstybinė ligonių kasa prie Sveikatos apsaugos ministerijos, juridinių asmenų, turinčių asmens sveikatos priežiūros licenciją atitinkamoms slaugos ir akušerijos paslaugoms teikti, vadovai.
-Straipsnio dalies pakeitimai:
-[Nr. XI-2373](../../pakeitimai/2010/XI-343.md), 2012-11-06, Žin., 2012, Nr. 135-6864 (2012-11-22), i. k. 1121010ISTA0XI-2373
+2. Panaikinus licencijos galiojimą vadovaujantis šio straipsnio 1 dalies 6 ar 7 punktu, panaikinamas visų licencijos turėtojui pagal šio įstatymo nuostatas išduotų licencijų galiojimas.
 
-3. Licencijavimo institucija sprendimą panaikinti licencijos galiojimą, išskyrus šio straipsnio 1 dalies 8 punkte nurodytą atvejį, ne vėliau kaip kitą darbo dieną nuo šio sprendimo priėmimo dienos išsiunčia bendrosios praktikos slaugytojui ar akušeriui ir bendrosios praktikos slaugytojo ar akušerio darbdaviui.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-2560](../../pakeitimai/2019/XIII-2380.md), 2019-11-28, paskelbta TAR 2019-12-10, i. k. 2019-19868
+3. Licencijos galiojimą, paaiškėjus šio straipsnio 1 dalyje nurodytoms aplinkybėms, Taisyklėse nustatyta tvarka panaikina Licencijavimo institucija. Dėl licencijų galiojimo panaikinimo į Licencijavimo instituciją privalo kreiptis Sveikatos apsaugos ministerija, Lietuvos bioetikos komitetas, Valstybinė ligonių kasa, kitos valstybės ir savivaldybių institucijos, kurių veikla yra susijusi su asmens sveikatos priežiūra, asmens sveikatos priežiūros įstaigų dalininkai (savininkai) ir (ar) dalininko (savininko) teises ir pareigas įgyvendinančios institucijos, asmens sveikatos priežiūros įstaigų vadovai, asmens sveikatos priežiūros specialistų profesinės organizacijos, pacientų teises ginančios organizacijos, teisėsaugos institucijos, teismai, turintys duomenų apie šio straipsnio 1 dalyje nurodytų pagrindų buvimą. Licencijavimo institucija, gavusi informacijos iš šioje dalyje nurodytų subjektų, vadovaudamasi šio įstatymo 5 straipsnio 1 dalimi, Taisyklėse nustatyta tvarka kreipiasi į kompetentingas institucijas dėl informacijos pagrįstumo, siekdama patikrinti, ar yra pagrindas naikinti licencijos galiojimą.
 
-4. Neteko galios nuo 2016-01-01
-Straipsnio dalies naikinimas:
-[Nr. XII-1956](../../pakeitimai/2015/XII-1956.md), 2015-10-15, paskelbta TAR 2015-10-27, i. k. 2015-16897
+4. Licencijavimo institucija sprendimą panaikinti licencijos galiojimą priima nedelsdama, bet ne vėliau nei kitą darbo dieną nuo šio straipsnio 1 dalyje nurodytų aplinkybių paaiškėjimo dienos.
 
-9 straipsnis. Kitų valstybių narių bendrosios praktikos slaugytojų ir akušerių teisės teikti laikinas ar vienkartines slaugos ar akušerijos paslaugas Lietuvos Respublikoje įgijimo sąlygos
+5. Licencijavimo institucija sprendimą panaikinti licencijos galiojimą, išskyrus šio straipsnio 1 dalies 6 punkte nurodytą atvejį, ne vėliau kaip kitą darbo dieną nuo šio sprendimo priėmimo dienos išsiunčia bendrosios praktikos slaugytojui ar akušeriui ir bendrosios praktikos slaugytojo ar akušerio darbdaviui.
 
-1. Bendrosios praktikos slaugytojas ar akušeris, kuris yra kitos valstybės narės pilietis, vadovaudamasis Lietuvos Respublikos reglamentuojamų profesinių kvalifikacijų pripažinimo įstatymu, turi teisę teikti laikinas ar vienkartines slaugos ar akušerijos paslaugas Lietuvos Respublikoje ir neturėdamas licencijos.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-2560](../../pakeitimai/2019/XIII-2380.md), 2019-11-28, paskelbta TAR 2019-12-10, i. k. 2019-19868
+9 straipsnis. Kitų valstybių narių slaugytojų ir akušerių teisės laikinai ir kartais teikti slaugos ar akušerijos paslaugas Lietuvos Respublikoje įgijimo sąlygos
 
-2. Bendrosios praktikos slaugytojas ar akušeris, kuris yra kitos valstybės narės pilietis, teikdamas laikinas ar vienkartines slaugos ar akušerijos paslaugas Lietuvos Respublikoje, turi tokias pačias teises ir pareigas kaip ir Lietuvos Respublikoje išduotos licencijos turėtojas.
+1. Slaugytojas ar akušeris, kuris yra teisėtai įsisteigęs kitoje valstybėje narėje, vadovaujantis Reglamentuojamų profesinių kvalifikacijų pripažinimo įstatymu, turi teisę laikinai ir kartais teikti slaugos ar akušerijos paslaugas Lietuvos Respublikoje ir neturėdamas licencijos.
 
-3. Informacija apie šio straipsnio 1 dalyje nurodytus kitų valstybių narių bendrosios praktikos slaugytojus ir akušerius kaupiama Registre.
+2. Slaugytojas ar akušeris, kuris yra teisėtai įsisteigęs kitoje valstybėje narėje, laikinai ir kartais teikdamas slaugos ar akušerijos paslaugas Lietuvos Respublikoje, turi šio įstatymo 11–13 straipsniuose nurodytas teises ir šio įstatymo 14 straipsnio 2, 3, 6–10 punktuose bei 15 straipsnio 2, 3, 6–10 punktuose nurodytas pareigas.
 
-10 straipsnis. Neteisėta slaugos ar akušerijos praktika
+3. Licencijavimo institucija teisėtai įsisteigusių kitoje valstybėje narėje slaugytojų ar akušerių vardą, pavardę, įsisteigimo šalį, licencijos numerį, duomenis apie jos galiojimą ir praktikos rūšį skelbia savo interneto svetainėje 12 mėnesių nuo Licencijavimo institucijos sprendimo leisti laikinai ir kartais teikti paslaugas pagal reglamentuojamą profesinę kvalifikaciją, įskaitant atvejus, kai priimamas sprendimas netikrinti profesinės kvalifikacijos, priėmimo dienos arba profesinės kvalifikacijos pripažinimo dienos, siekiant užtikrinti pacientų teisę į tinkamas ir kokybiškas slaugos ir akušerijos paslaugas ir informuoti visuomenę apie šių slaugytojų ir akušerių teikiamas asmens sveikatos priežiūros paslaugas Lietuvos Respublikoje. Šioje dalyje nurodytų duomenų apie teisėtai įsisteigusius kitoje valstybėje narėje slaugytojus ar akušerius, laikinai ir kartais teikiančius atitinkamai slaugos ar akušerijos paslaugas Lietuvos Respublikoje, skelbimo Licencijavimo institucijos interneto svetainėje terminas pratęsiamas, jeigu slaugytojas ar akušeris, vadovaudamasis Reglamentuojamų profesinių kvalifikacijų pripažinimo įstatymo 9 straipsnio 2 dalimi, deklaruoja apie ketinimą dar 1 metus teikti atitinkamai slaugos ar akušerijos paslaugas laikinai ir kartais.
 
-1. Neteisėta slaugos ar akušerijos praktika – veikla, kai asmuo:
+4. Jeigu slaugytojas ar akušeris, laikinai ir kartais besiverčiantis atitinkama praktika, nevykdo šio straipsnio 2 dalyje nurodytų pareigų ir (ar) Licencijavimo institucija sužino faktų, kad slaugytojas ar akušeris laikinai ir kartais verčiasi atitinkama praktika nesilaikydamas Reglamentuojamų profesinių kvalifikacijų pripažinimo įstatyme nustatytos tvarkos, Licencijavimo institucija vertina, ar slaugytojas ar akušeris gali toliau laikinai ir kartais verstis atitinkama praktika Lietuvos Respublikoje, ir, jeigu priimamas sprendimas, kad jis netenka teisės laikinai ir kartais verstis atitinkama praktika Lietuvos Respublikoje, nedelsdama apie tai informuoja slaugytoją ar akušerį bei asmens sveikatos priežiūros įstaigą, kurioje jis laikinai ir kartais verčiasi atitinkama praktika, taip pat praneša apie tai slaugytojo ar akušerio, laikinai ir kartais besiverčiančio atitinkama praktika, kilmės valstybės narės arba tos valstybės narės, iš kurios jis yra atvykęs, atsakingai institucijai.
 
-1) verčiasi bendrąja slaugos ar akušerijos praktika neturėdamas galiojančios licencijos, išskyrus šio įstatymo 9 straipsnyje nurodytus atvejus;
+10 straipsnis. Neteisėta slaugos praktika ar akušerijos praktika
+
+1. Neteisėta slaugos praktika ar akušerijos praktika – veikla, kai asmuo:
+
+1) verčiasi bendrąja slaugos, išplėstine slaugos ar akušerijos praktika neturėdamas galiojančios licencijos, išskyrus šio įstatymo 9 straipsnyje nurodytus atvejus;
 
 2) verčiasi specialiąja slaugos praktika neturėdamas galiojančios bendrosios slaugos praktikos ar akušerijos praktikos licencijos, išskyrus šio įstatymo 9 straipsnyje nurodytus atvejus;
 
-3) verčiasi specialiąja slaugos praktika turėdamas galiojančią bendrosios slaugos praktikos ar galiojančią akušerijos praktikos licenciją, bet neturėdamas įgytą atitinkamą slaugos specializaciją patvirtinančio dokumento;
+3) verčiasi specialiąja slaugos praktika turėdamas galiojančią bendrosios slaugos praktikos ar galiojančią akušerijos praktikos licenciją, bet nėra įgijęs atitinkamos slaugos specializacijos;
 
-4) teikia slaugos ar akušerijos paslaugas, būdamas susijęs darbo santykiais su juridiniu asmeniu, neturinčiu asmens sveikatos priežiūros licencijos atitinkamoms slaugos ar akušerijos paslaugoms teikti;
+4) verčiasi išplėstine slaugos praktika turėdamas galiojančią bendrosios slaugos praktikos licenciją, kurioje nėra įrašo apie įgytą išplėstinės praktikos slaugytojo profesinę kvalifikaciją;
 
-5) teikia slaugos ar akušerijos paslaugas, nebūdamas susijęs darbo santykiais su juridiniu asmeniu, teikiančiu asmens sveikatos priežiūros paslaugas.
+5) teikia slaugos ar akušerijos paslaugas, nebūdamas susijęs darbo santykiais su asmens sveikatos priežiūros įstaiga, turinčia asmens sveikatos priežiūros veiklos licenciją teikti slaugos ar akušerijos paslaugas ir (ar) kitas asmens sveikatos priežiūros paslaugas, kurias pagal teisės aktų, reguliuojančių asmens sveikatos priežiūros paslaugų teikimą, reikalavimus kartu su kitais asmens sveikatos priežiūros specialistais turi teikti ir slaugytojas ar akušeris.
 
-2. Asmuo už neteisėtą vertimąsi slaugos ar akušerijos praktika atsako Lietuvos Respublikos įstatymų nustatyta tvarka.
+2. Asmuo už vertimąsi neteisėta slaugos praktika ar akušerijos praktika atsako Lietuvos Respublikos įstatymų nustatyta tvarka.
 
 TREČIASIS SKIRSNIS
-BENDROSIOS PRAKTIKOS SLAUGYTOJO, IŠPLĖSTINĖS PRAKTIKOS SLAUGYTOJO IR AKUŠERIO TEISĖS, PAREIGOS IR ATSAKOMYBĖ
-Pakeistas skirsnio pavadinimas:
-[Nr. XII-1913](../../pakeitimai/2010/XI-343.md), 2015-06-30, paskelbta TAR 2015-07-07, i. k. 2015-11091
+SLAUGYTOJO IR AKUŠERIO TEISĖS, PAREIGOS IR ATSAKOMYBĖ
 
-11 straipsnis. Bendrosios praktikos slaugytojo teisės
+11 straipsnis. Bendrosios praktikos slaugytojo ir specialiosios praktikos slaugytojo teisės
 
-1. Bendrosios praktikos slaugytojas turi šias teises:
+Bendrosios praktikos slaugytojas ir specialiosios praktikos slaugytojas turi šias teises:
 
-1) verstis slaugos praktika;
+1) verstis atitinkamai bendrąja slaugos praktika arba specialiąja slaugos praktika;
 
-2) atsisakyti teikti slaugos paslaugas arba nutraukti šių paslaugų teikimą, jeigu šių paslaugų teikimas prieštarauja bendrosios praktikos slaugytojo profesinės etikos principams arba gali sukelti realų pavojų paciento, bendrosios praktikos slaugytojo sveikatai ar gyvybei, išskyrus atvejus, kai teikiama būtinoji medicinos pagalba, taip pat kitais Lietuvos Respublikos pacientų teisių ir žalos sveikatai atlyginimo įstatyme nustatytais atvejais;
-Straipsnio punkto pakeitimai:
-[Nr. XIV-2617](../../pakeitimai/2024/XIV-2617.md), 2024-05-09, paskelbta TAR 2024-05-15, i. k. 2024-08909
+2) atsisakyti teikti slaugos paslaugas arba nutraukti šių paslaugų teikimą, jeigu šių paslaugų teikimas prieštarauja slaugytojo profesinės etikos principams arba gali sukelti realų pavojų paciento, slaugytojo sveikatai ar gyvybei, išskyrus atvejus, kai teikiama būtinoji medicinos pagalba, taip pat kitais Lietuvos Respublikos pacientų teisių ir žalos sveikatai atlyginimo įstatyme nustatytais atvejais;
 
-3) dalyvauti bendrosios praktikos slaugytojų profesinio rengimo, tobulinimo, slaugos paslaugų kokybės gerinimo ir vertinimo procese;
+3) dalyvauti bendrosios praktikos slaugytojų arba specialiosios praktikos slaugytojų profesinio rengimo, profesinės kvalifikacijos tobulinimo, slaugos paslaugų kokybės gerinimo ir vertinimo procese;
 
 4) dalyvauti slaugos moksliniuose tyrimuose;
 
 5) skirti ir išrašyti vaistus (vaistinius preparatus) lėtinėms ligoms gydyti, medicinos pagalbos priemones sveikatos apsaugos ministro nustatyta tvarka;
-Papildyta straipsnio punktu:
-[Nr. XI-343](../../pakeitimai/2010/XI-343.md), 2009-07-14, Žin., 2009, Nr. 89-3801 (2009-07-28), i. k. 1091010ISTA00XI-343
-Straipsnio punkto pakeitimai:
-[Nr. XIV-2192](../../pakeitimai/2023/XIV-2192.md), 2023-10-10, paskelbta TAR 2023-10-25, i. k. 2023-20772
 
 6) pagal kompetenciją teikti medikamentinę pagalbą būtinosios medicinos pagalbos atvejais;
-Papildyta straipsnio punktu:
-[Nr. XIII-1334](../../pakeitimai/2018/XIII-1334.md), 2018-06-28, paskelbta TAR 2018-07-04, i. k. 2018-11322
 
-7) sveikatos apsaugos ministro nustatytais atvejais ir tvarka konsultuoti pacientus teikiant pirmines ambulatorines asmens sveikatos priežiūros paslaugas;
-Papildyta straipsnio punktu:
-[Nr. XIV-2192](../../pakeitimai/2023/XIV-2192.md), 2023-10-10, paskelbta TAR 2023-10-25, i. k. 2023-20772
+7) sveikatos apsaugos ministro nustatytais atvejais ir tvarka konsultuoti pacientus teikdamas pirmines ambulatorines asmens sveikatos priežiūros paslaugas;
 
-8) sveikatos apsaugos ministro nustatyta tvarka išduoti siuntimą asmens sveikatos priežiūros paslaugoms, nurodytoms sveikatos apsaugos ministro patvirtintame sąraše, gauti.
-Papildyta straipsnio punktu:
-[Nr. XIV-2192](../../pakeitimai/2023/XIV-2192.md), 2023-10-10, paskelbta TAR 2023-10-25, i. k. 2023-20772
+8) sveikatos apsaugos ministro nustatyta tvarka išduoti siuntimą gauti sveikatos apsaugos ministro nustatytas asmens sveikatos priežiūros paslaugas.
 
-2. Bendrosios praktikos slaugytojas turi ir kitų teisių, nustatytų kituose Lietuvos Respublikos teisės aktuose.
+12 straipsnis. Išplėstinės praktikos slaugytojo teisės
 
-111 straipsnis. Išplėstinės praktikos slaugytojo teisės
+Išplėstinės praktikos slaugytojas turi šio įstatymo 11 straipsnyje nurodytas teises, taip pat šias teises:
 
-1. Išplėstinės praktikos slaugytojas turi šio įstatymo 11 straipsnyje nurodytas teises, taip pat šias teises:
-Straipsnio dalies pakeitimai:
-[Nr. XIV-2192](../../pakeitimai/2023/XIV-2192.md), 2023-10-10, paskelbta TAR 2023-10-25, i. k. 2023-20772
+1) verstis išplėstine slaugos praktika;
 
-1) skirti ir išrašyti šio įstatymo 11 straipsnio 1 dalies 5 punkte nenurodytus kitus vaistus (vaistinius preparatus), kurių sąrašą, skyrimo sąlygas ir tvarką nustato sveikatos apsaugos ministras;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-1334](../../pakeitimai/2018/XIII-1334.md), 2018-06-28, paskelbta TAR 2018-07-04, i. k. 2018-11322
-[Nr. XIV-2192](../../pakeitimai/2023/XIV-2192.md), 2023-10-10, paskelbta TAR 2023-10-25, i. k. 2023-20772
+2) skirti ir išrašyti šio įstatymo 11 straipsnio 5 punkte nenurodytus kitus vaistus (vaistinius preparatus), nustatytus sveikatos apsaugos ministro. Šių vaistų (vaistinių preparatų) skyrimo sąlygas ir tvarką nustato sveikatos apsaugos ministras;
 
-2) išduoti asmens sveikatos pažymėjimus (pažymas) sveikatos apsaugos ministro nustatyta tvarka;
+3) išduoti asmens sveikatos pažymėjimus (pažymas) sveikatos apsaugos ministro nustatyta tvarka;
 
-3) atlikti asmens sveikatos būklės tikrinimą, ligų profilaktiką sveikatos apsaugos ministro nustatyta tvarka.
+4) atlikti asmens sveikatos būklės tikrinimą, ligų profilaktiką sveikatos apsaugos ministro nustatyta tvarka.
 
-2. Išplėstinės praktikos slaugytojas turi ir kitų teisių, nustatytų kituose Lietuvos Respublikos teisės aktuose.
+13 straipsnis. Akušerio teisės
 
-Papildyta straipsniu:
-[Nr. XI-343](../../pakeitimai/2010/XI-343.md), 2009-07-14, Žin., 2009, Nr. 89-3801 (2009-07-28), i. k. 1091010ISTA00XI-343
-
-12 straipsnis. Akušerio teisės
-
-1. Akušeris turi šias teises:
+Akušeris turi šias teises:
 
 1) verstis akušerijos praktika;
 
 2) atsisakyti teikti akušerijos paslaugas arba nutraukti šių paslaugų teikimą, jeigu šių paslaugų teikimas prieštarauja akušerio profesinės etikos principams arba gali sukelti realų pavojų paciento arba akušerio sveikatai ar gyvybei, išskyrus atvejus, kai teikiama būtinoji medicinos pagalba, taip pat kitais Pacientų teisių ir žalos sveikatai atlyginimo įstatyme nustatytais atvejais;
-Straipsnio punkto pakeitimai:
-[Nr. XIV-2617](../../pakeitimai/2024/XIV-2617.md), 2024-05-09, paskelbta TAR 2024-05-15, i. k. 2024-08909
 
-3) dalyvauti akušerių profesinio rengimo, tobulinimo, akušerijos paslaugų kokybės gerinimo ir vertinimo procese;
+3) dalyvauti akušerių profesinio rengimo, profesinės kvalifikacijos tobulinimo, akušerijos paslaugų kokybės gerinimo ir vertinimo procese;
 
 4) dalyvauti akušerijos moksliniuose tyrimuose;
 
-5) skirti ir išrašyti medicinos pagalbos priemones sveikatos apsaugos ministro nustatyta tvarka, vaistus (vaistinius preparatus), kurių sąrašą, skyrimo sąlygas ir tvarką nustato sveikatos apsaugos ministras;
-Papildyta straipsnio punktu:
-[Nr. XI-343](../../pakeitimai/2010/XI-343.md), 2009-07-14, Žin., 2009, Nr. 89-3801 (2009-07-28), i. k. 1091010ISTA00XI-343
-Straipsnio punkto pakeitimai:
-[Nr. XIII-1334](../../pakeitimai/2018/XIII-1334.md), 2018-06-28, paskelbta TAR 2018-07-04, i. k. 2018-11322
-[Nr. XIV-2192](../../pakeitimai/2023/XIV-2192.md), 2023-10-10, paskelbta TAR 2023-10-25, i. k. 2023-20772
+5) skirti ir išrašyti medicinos pagalbos priemones sveikatos apsaugos ministro nustatyta tvarka, vaistus (vaistinius preparatus), nustatytus sveikatos apsaugos ministro. Šių vaistų (vaistinių preparatų) skyrimo sąlygas ir tvarką nustato sveikatos apsaugos ministras;
 
 6) sveikatos apsaugos ministro nustatyta tvarka teikti gimdyvei gimdymo priežiūros paslaugas namuose, kai nėra didelės rizikos nėštumo veiksnių, kurių sąrašą nustato sveikatos apsaugos ministras;
-Papildyta straipsnio punktu:
-[Nr. XIII-1334](../../pakeitimai/2018/XIII-1334.md), 2018-06-28, paskelbta TAR 2018-07-04, i. k. 2018-11322
 
-7) sveikatos apsaugos ministro nustatytais atvejais ir tvarka konsultuoti pacientus teikiant pirmines ambulatorines asmens sveikatos priežiūros paslaugas;
-Papildyta straipsnio punktu:
-[Nr. XIV-2192](../../pakeitimai/2023/XIV-2192.md), 2023-10-10, paskelbta TAR 2023-10-25, i. k. 2023-20772
+7) sveikatos apsaugos ministro nustatytais atvejais ir tvarka konsultuoti pacientus teikdamas pirmines ambulatorines asmens sveikatos priežiūros paslaugas;
 
-8) sveikatos apsaugos ministro nustatyta tvarka išduoti siuntimą asmens sveikatos priežiūros paslaugoms, nurodytoms sveikatos apsaugos ministro patvirtintame sąraše, gauti.
+8) sveikatos apsaugos ministro nustatyta tvarka išduoti siuntimą gauti sveikatos apsaugos ministro nustatytas asmens sveikatos priežiūros paslaugas.
 
-Papildyta straipsnio punktu:
-[Nr. XIV-2192](../../pakeitimai/2023/XIV-2192.md), 2023-10-10, paskelbta TAR 2023-10-25, i. k. 2023-20772
+14 straipsnis. Slaugytojo pareigos
 
-2. Akušeris turi ir kitų teisių, nustatytų kituose Lietuvos Respublikos teisės aktuose.
+Slaugytojas privalo:
 
-13 straipsnis. Bendrosios praktikos slaugytojo ir išplėstinės praktikos slaugytojo pareigos
+1) per 22 darbo dienas nuo deklaracijos pateikimo Licencijavimo institucijai dienos pateikti licencijai gauti reikalingus dokumentus, jeigu jie nėra pateikti kartu su deklaracija;
 
-Bendrosios praktikos slaugytojas ir išplėstinės praktikos slaugytojas privalo:
-
-1) per 30 dienų nuo deklaracijos pateikimo Licencijavimo institucijai dienos pateikti dokumentus, jeigu jie nebuvo pateikti kartu su deklaracija;
-Papildyta straipsnio punktu:
-[Nr. XII-1956](../../pakeitimai/2015/XII-1956.md), 2015-10-15, paskelbta TAR 2015-10-27, i. k. 2015-16897
-
-2) versdamasis slaugos praktika laikytis šiame įstatyme ir kituose teisės aktuose nustatytų reikalavimų;
-Straipsnio punkto numeracijos pakeitimas:
-[Nr. XII-1956](../../pakeitimai/2015/XII-1956.md), 2015-10-15, paskelbta TAR 2015-10-27, i. k. 2015-16897
+2) versdamasis slaugos praktika, laikytis šiame įstatyme ir kituose teisės aktuose, reguliuojančiuose asmens sveikatos priežiūros paslaugų teikimą, nustatytų reikalavimų;
 
 3) pagal kompetenciją pacientams teikti asmens sveikatos priežiūros paslaugas;
-Straipsnio punkto numeracijos pakeitimas:
-[Nr. XII-1956](../../pakeitimai/2015/XII-1956.md), 2015-10-15, paskelbta TAR 2015-10-27, i. k. 2015-16897
 
-4) tobulinti profesinę kvalifikaciją sveikatos apsaugos ministro nustatyta tvarka ir kas 5 metus Taisyklėse nustatyta tvarka pranešti Licencijavimo institucijai apie profesinės kvalifikacijos tobulinimą ir slaugos praktiką;
-Straipsnio punkto pakeitimai:
-[Nr. XII-1956](../../pakeitimai/2015/XII-1956.md), 2015-10-15, paskelbta TAR 2015-10-27, i. k. 2015-16897
+4) tobulinti profesinę kvalifikaciją sveikatos apsaugos ministro nustatyta apimtimi ir tvarka, taip pat papildomai tobulinti profesinę kvalifikaciją šio įstatymo 16 straipsnio 4 dalyje nurodytu atveju;
 
-5) Licencijavimo institucijai teikti šio įstatymo 5 straipsnio 1 dalyje nurodytus duomenis;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-2560](../../pakeitimai/2019/XIII-2380.md), 2019-11-28, paskelbta TAR 2019-12-10, i. k. 2019-19868
-Straipsnio punkto numeracijos pakeitimas:
-[Nr. XII-1956](../../pakeitimai/2015/XII-1956.md), 2015-10-15, paskelbta TAR 2015-10-27, i. k. 2015-16897
+5) Licencijavimo institucijai jos prašymu teikti duomenis apie slaugytojo atitiktį šio įstatymo 5 straipsnio 4 dalyje nurodytoms sąlygoms, šiame straipsnyje nurodytų pareigų vykdymą, juridinių faktų, nurodytų šio įstatymo 6 straipsnyje, 7 straipsnio 1 dalies 2–7 punktuose ir 8 straipsnio 1 dalies 2–5, 7 ir 8 punktuose, buvimą;
 
 6) gerbti pacientų teises ir jų nepažeisti;
-Straipsnio punkto numeracijos pakeitimas:
-[Nr. XII-1956](../../pakeitimai/2015/XII-1956.md), 2015-10-15, paskelbta TAR 2015-10-27, i. k. 2015-16897
 
-7) teikti informaciją apie paciento sveikatą Lietuvos Respublikos teisės aktų nustatyta tvarka;
-Straipsnio punkto numeracijos pakeitimas:
-[Nr. XII-1956](../../pakeitimai/2015/XII-1956.md), 2015-10-15, paskelbta TAR 2015-10-27, i. k. 2015-16897
+7) teikti informaciją apie paciento sveikatą Reglamento (ES) 2016/679, Pacientų teisių ir žalos sveikatai atlyginimo įstatymo ir kitų Lietuvos Respublikos teisės aktų, reguliuojančių pacientų asmens duomenų tvarkymą, nustatyta tvarka;
 
-8) teikdamas slaugos paslaugas bendradarbiauti su sveikatos priežiūros ir kitais specialistais;
-Straipsnio punkto numeracijos pakeitimas:
-[Nr. XII-1956](../../pakeitimai/2015/XII-1956.md), 2015-10-15, paskelbta TAR 2015-10-27, i. k. 2015-16897
+8) teikdamas slaugos paslaugas, koordinuoti kitos sveikatinimo veiklos specialistų veiklą ir bendradarbiauti su sveikatos priežiūros ir kitais specialistais;
 
-9) Lietuvos Respublikos teisės aktų nustatyta tvarka pranešti teisėsaugos ir kitoms valstybės institucijoms apie sužalotus ar smurtą patyrusius asmenis, kuriems dėl nusikalstamos veikos galėjo būti padaryta žala;
-Straipsnio punkto numeracijos pakeitimas:
-[Nr. XII-1956](../../pakeitimai/2015/XII-1956.md), 2015-10-15, paskelbta TAR 2015-10-27, i. k. 2015-16897
+9) savo profesinėje veikloje, bendraudamas su pacientais ir jų artimaisiais, laikytis profesinės etikos;
 
-10) nepriimti kyšių ir elgtis taip, kad savo veiksmais neprovokuotų paciento, jo artimųjų giminaičių ar kitų paciento atstovų duoti kyšį;
-Straipsnio punkto numeracijos pakeitimas:
-[Nr. XII-1956](../../pakeitimai/2015/XII-1956.md), 2015-10-15, paskelbta TAR 2015-10-27, i. k. 2015-16897
+10) atlikti kitas Lietuvos Respublikos teisės aktų, reguliuojančių slaugos praktiką ir asmens sveikatos priežiūros paslaugų teikimą, nustatytas pareigas.
 
-11) atlikti kitas Lietuvos Respublikos teisės aktų nustatytas pareigas.
-Straipsnio punkto numeracijos pakeitimas:
-[Nr. XII-1956](../../pakeitimai/2015/XII-1956.md), 2015-10-15, paskelbta TAR 2015-10-27, i. k. 2015-16897
-
-Straipsnio pakeitimai:
-[Nr. XII-1913](../../pakeitimai/2010/XI-343.md), 2015-06-30, paskelbta TAR 2015-07-07, i. k. 2015-11091
-
-14 straipsnis. Akušerio pareigos
+15 straipsnis. Akušerio pareigos
 
 Akušeris privalo:
 
-1) per 30 dienų nuo deklaracijos pateikimo Licencijavimo institucijai dienos pateikti dokumentus, jeigu jie nebuvo pateikti kartu su deklaracija;
-Papildyta straipsnio punktu:
-[Nr. XII-1956](../../pakeitimai/2015/XII-1956.md), 2015-10-15, paskelbta TAR 2015-10-27, i. k. 2015-16897
+1) per 22 darbo dienas nuo deklaracijos pateikimo Licencijavimo institucijai dienos pateikti licencijai gauti reikalingus dokumentus, jeigu jie nėra pateikti kartu su deklaracija;
 
-2) versdamasis akušerijos praktika laikytis šiame įstatyme ir kituose teisės aktuose nustatytų reikalavimų;
-Straipsnio punkto numeracijos pakeitimas:
-[Nr. XII-1956](../../pakeitimai/2015/XII-1956.md), 2015-10-15, paskelbta TAR 2015-10-27, i. k. 2015-16897
+2) versdamasis akušerijos praktika laikytis šiame įstatyme ir kituose teisės aktuose, reguliuojančiuose asmens sveikatos priežiūros paslaugų teikimą, nustatytų reikalavimų;
 
 3) pagal kompetenciją teikti akušerinę priežiūrą ir pagalbą moterims, vykdyti sveikatos profilaktiką ir naujagimių priežiūrą, konsultuoti šeimas ir moteris;
-Straipsnio punkto numeracijos pakeitimas:
-[Nr. XII-1956](../../pakeitimai/2015/XII-1956.md), 2015-10-15, paskelbta TAR 2015-10-27, i. k. 2015-16897
 
-4) tobulinti profesinę kvalifikaciją sveikatos apsaugos ministro nustatyta tvarka ir kas 5 metus Taisyklėse nustatyta tvarka pranešti Licencijavimo institucijai apie profesinės kvalifikacijos tobulinimą ir akušerijos praktiką;
-Straipsnio punkto pakeitimai:
-[Nr. XII-1956](../../pakeitimai/2015/XII-1956.md), 2015-10-15, paskelbta TAR 2015-10-27, i. k. 2015-16897
+4) tobulinti profesinę kvalifikaciją sveikatos apsaugos ministro nustatyta apimtimi ir tvarka, taip pat papildomai tobulinti profesinę kvalifikaciją šio įstatymo 16 straipsnio 4 dalyje nurodytu atveju;
 
-5) Licencijavimo institucijai teikti šio įstatymo 5 straipsnio 1 dalyje nurodytus duomenis;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-2560](../../pakeitimai/2019/XIII-2380.md), 2019-11-28, paskelbta TAR 2019-12-10, i. k. 2019-19868
-Straipsnio punkto numeracijos pakeitimas:
-[Nr. XII-1956](../../pakeitimai/2015/XII-1956.md), 2015-10-15, paskelbta TAR 2015-10-27, i. k. 2015-16897
+5) Licencijavimo institucijai jos prašymu teikti duomenis apie akušerio atitiktį šio įstatymo 5 straipsnio 4 dalyje nurodytoms sąlygoms, šiame straipsnyje nurodytų pareigų vykdymą, juridinių faktų, nurodytų šio įstatymo 6 straipsnyje, 7 straipsnio 1 dalies 2–7 punktuose ir 8 straipsnio 1 dalies 2–5, 7 ir 8 punktuose, buvimą;
 
 6) gerbti pacientų teises ir jų nepažeisti;
-Straipsnio punkto numeracijos pakeitimas:
-[Nr. XII-1956](../../pakeitimai/2015/XII-1956.md), 2015-10-15, paskelbta TAR 2015-10-27, i. k. 2015-16897
 
-7) teikti informaciją apie paciento sveikatą Lietuvos Respublikos teisės aktų nustatyta tvarka;
-Straipsnio punkto numeracijos pakeitimas:
-[Nr. XII-1956](../../pakeitimai/2015/XII-1956.md), 2015-10-15, paskelbta TAR 2015-10-27, i. k. 2015-16897
+7) teikti informaciją apie paciento sveikatą Reglamento (ES) 2016/679, Pacientų teisių ir žalos sveikatai atlyginimo įstatymo ir kitų Lietuvos Respublikos teisės aktų, reguliuojančių pacientų asmens duomenų tvarkymą, nustatyta tvarka;
 
-8) teikdamas akušerijos paslaugas bendradarbiauti su sveikatos priežiūros ir kitais specialistais;
-Straipsnio punkto numeracijos pakeitimas:
-[Nr. XII-1956](../../pakeitimai/2015/XII-1956.md), 2015-10-15, paskelbta TAR 2015-10-27, i. k. 2015-16897
+8) teikdamas akušerijos paslaugas, bendradarbiauti su sveikatos priežiūros ir kitais specialistais;
 
-9) Lietuvos Respublikos teisės aktų nustatyta tvarka pranešti teisėsaugos ir kitoms valstybės institucijoms apie sužalotus ar smurtą patyrusius asmenis, kuriems dėl nusikalstamos veikos galėjo būti padaryta žala;
-Straipsnio punkto numeracijos pakeitimas:
-[Nr. XII-1956](../../pakeitimai/2015/XII-1956.md), 2015-10-15, paskelbta TAR 2015-10-27, i. k. 2015-16897
+9) savo profesinėje veikloje, bendraudamas su pacientais ir jų artimaisiais, laikytis profesinės etikos;
 
-10) nepriimti kyšių ir elgtis taip, kad savo veiksmais neprovokuotų paciento, jo artimųjų giminaičių ar kitų paciento atstovų duoti kyšį;
-Straipsnio punkto numeracijos pakeitimas:
-[Nr. XII-1956](../../pakeitimai/2015/XII-1956.md), 2015-10-15, paskelbta TAR 2015-10-27, i. k. 2015-16897
+10) atlikti kitas Lietuvos Respublikos teisės aktų, reguliuojančių akušerijos praktiką ir asmens sveikatos priežiūros paslaugų teikimą, nustatytas pareigas.
 
-11) atlikti kitas Lietuvos Respublikos teisės aktų nustatytas pareigas.
-Straipsnio punkto numeracijos pakeitimas:
-[Nr. XII-1956](../../pakeitimai/2015/XII-1956.md), 2015-10-15, paskelbta TAR 2015-10-27, i. k. 2015-16897
+16 straipsnis. Slaugytojo ir akušerio profesinės kompetencijos vertinimas ir atsakomybė
 
-15 straipsnis. Bendrosios praktikos slaugytojo, išplėstinės praktikos slaugytojo ir akušerio profesinės kompetencijos vertinimas ir atsakomybė
+1. Jeigu teismas, teisėsaugos institucijos, kitos valstybės ir savivaldybių institucijos, Licencijavimo institucija ar darbdavys nustato slaugytojo ar akušerio veiklos trūkumų ir (ar) veiksmų, galėjusių lemti ar lėmusių žalą ar pavojų pacientų sveikatai, šiuos veiklos trūkumus ir (ar) veiksmus, vadovaudamasi sveikatos apsaugos ministro tvirtinamu Sveikatos priežiūros specialistų profesinės kompetencijos patikrinimo tvarkos aprašu, vertina Profesinės kompetencijos vertinimo komisija. Profesinės kompetencijos vertinimo komisija sudaroma iš 5 narių, iš jų 1 yra Sveikatos apsaugos ministerijos atstovas, 1 – slaugos ar akušerijos studijų krypties studijas vykdančios aukštosios mokyklos atstovas ir 3 – slaugytojus ar akušerius vienijančių asociacijų atstovai, turintys galiojančias bendrosios slaugos praktikos ar akušerijos praktikos licencijas. Profesinės kompetencijos vertinimo komisiją kiekvienam konkrečiam atvejui nagrinėti sudaro sveikatos apsaugos ministras.
 
-1. Bendrosios praktikos slaugytojo, išplėstinės praktikos slaugytojo ar akušerio profesinę kompetenciją vertina ir slaugos ar akušerijos praktikos klaidas nustato Profesinės kompetencijos vertinimo komisija, vadovaudamasi sveikatos apsaugos ministro patvirtintu Sveikatos priežiūros specialistų profesinės kompetencijos patikrinimo tvarkos aprašu.
+2. Profesinės kompetencijos vertinimo komisija, įvertinusi slaugytojo ar akušerio veiklos trūkumus ar veiksmus, galėjusius lemti ar lėmusius žalą ar pavojų pacientų sveikatai, priima vieną iš šių sprendimų:
 
-2. Bendrosios praktikos slaugytojas, išplėstinės praktikos slaugytojas ar akušeris už profesinių pareigų nevykdymą arba netinkamą vykdymą atsako Lietuvos Respublikos įstatymų nustatyta tvarka.
+1) slaugytojo ar akušerio veiklos trūkumai ar veiksmai, galėję lemti ar lėmę žalą ar pavojų pacientų sveikatai, yra:
 
-Straipsnio pakeitimai:
-[Nr. XIII-1334](../../pakeitimai/2018/XIII-1334.md), 2018-06-28, paskelbta TAR 2018-07-04, i. k. 2018-11322
+a) slaugos praktikos ar akušerijos praktikos klaida;
 
-16 straipsnis. Slaugos praktikos ir akušerijos praktikos valdymas asmens sveikatos priežiūros įstaigoje
+b) šiurkšti slaugos praktikos ar akušerijos praktikos klaida;
 
-1. Asmens sveikatos priežiūros įstaigoje, teikiančioje slaugos ir (ar) akušerijos paslaugas, privalo būti slaugos administratorius, atliekantis slaugos praktikos ir (ar) akušerijos praktikos valdymo funkcijas.
+2) slaugytojo ar akušerio veiklos trūkumai ar veiksmai, galėję lemti ar lėmę žalą ar pavojų pacientų sveikatai, nėra slaugos praktikos ar akušerijos praktikos klaida, šiurkšti slaugos praktikos ar akušerijos praktikos klaida.
 
-2. Slaugos administratoriumi gali būti asmuo, šio įstatymo nustatyta tvarka įgijęs bendrosios praktikos slaugytojo arba išplėstinės praktikos slaugytojo ar akušerio profesinę kvalifikaciją ir turintis galiojančią bendrosios slaugos praktikos ar akušerijos praktikos licenciją.
+3. Profesinės kompetencijos vertinimo komisija, priėmusi šio straipsnio 2 dalies 1 punkte nurodytą sprendimą, papildomai priima vieną iš šių sprendimų:
 
-3. Slaugos administratoriaus atliekamas slaugos praktikos ir (ar) akušerijos praktikos valdymo funkcijas nustato sveikatos apsaugos ministras, o jų įgyvendinimo asmens sveikatos priežiūros įstaigoje tvarką nustato sveikatos priežiūros įstaigos vadovas.
+1) slaugytojo ar akušerio profesinė kompetencija atitinka sveikatos apsaugos ministro nustatytus reikalavimus;
 
-Papildyta straipsniu:
-[Nr. XIII-1334](../../pakeitimai/2018/XIII-1334.md), 2018-06-28, paskelbta TAR 2018-07-04, i. k. 2018-11322
+2) slaugytojo ar akušerio profesinė kompetencija neatitinka sveikatos apsaugos ministro nustatytų reikalavimų.
+
+4. Profesinės kompetencijos vertinimo komisija, priėmusi šio straipsnio 3 dalies 2 punkte nurodytą sprendimą, šiame sprendime nurodo ir papildomas slaugytojo ar akušerio profesinės kvalifikacijos tobulinimo sąlygas.
+
+17 straipsnis. Slaugos praktikos ir akušerijos praktikos asmens sveikatos priežiūros įstaigoje valdymas
+
+1. Asmens sveikatos priežiūros įstaigoje, teikiančioje slaugos ir (arba) akušerijos paslaugas, privalo būti slaugos administratorius, atliekantis slaugos praktikos ir (arba) akušerijos praktikos valdymo funkcijas.
+
+2. Slaugos administratorius gali būti asmuo, šio įstatymo nustatyta tvarka įgijęs bendrosios praktikos slaugytojo ar akušerio profesinę kvalifikaciją ir turintis galiojančią bendrosios slaugos praktikos ar akušerijos praktikos licenciją.
+
+3. Slaugos administratoriaus atliekamas slaugos praktikos ir (arba) akušerijos praktikos valdymo funkcijas nustato sveikatos apsaugos ministras, o jų įgyvendinimo asmens sveikatos priežiūros įstaigoje tvarką nustato sveikatos priežiūros įstaigos vadovas.
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
@@ -603,3 +445,8 @@ Lietuvos Respublikos slaugos praktikos ir akušerijos praktikos įstatymo Nr. IX
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2617](../../pakeitimai/2024/XIV-2617.md), 2024-05-09, paskelbta TAR 2024-05-15, i. k. 2024-08909
 Lietuvos Respublikos slaugos praktikos ir akušerijos praktikos įstatymo Nr. IX-413 11 ir 12 straipsnių pakeitimo įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-697](../../pakeitimai/2025/XV-697.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22990
+Lietuvos Respublikos slaugos praktikos ir akušerijos praktikos įstatymo Nr. IX-413 pakeitimo įstatymas
