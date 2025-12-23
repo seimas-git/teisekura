@@ -1112,9 +1112,12 @@ Straipsnio dalies pakeitimai:
 
 1. Vežėjas, atsakingas už keleivių ir transporto priemonių perkėlimą keltais per Klaipėdos valstybinio jūrų uosto akvatoriją į Kuršių neriją ir iš jos, į keltą pirmumo tvarka įleidžia transporto priemones ir asmenis, nurodytus:
 
-1) Lietuvos Respublikos kelių priežiūros ir plėtros programos finansavimo įstatymo 9 straipsnio 7 dalies 3, 5 ir 6 punktuose, nuo pirmadienio 00 val. 00 min. iki penktadienio 18 val. 00 min.;
+1) Lietuvos Respublikos kelių priežiūros ir plėtros programos finansavimo įstatymo 9 straipsnio 9 dalies 3, 5 ir 6 punktuose, nuo pirmadienio 00 val. 00 min. iki penktadienio 18 val. 00 min.;
 
-2) Kelių priežiūros ir plėtros programos finansavimo įstatymo 9 straipsnio 7 dalies 1, 2, 4, 7 ir 8 punktuose, 24 valandas per parą, 7 dienas per savaitę.
+2) Kelių priežiūros ir plėtros programos finansavimo įstatymo 9 straipsnio 9 dalies 1, 2, 4, 7 ir 8 punktuose, 24 valandas per parą, 7 dienas per savaitę.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-738](../pakeitimai/2025/XV-738.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23029
 
 2. Keleivių ir transporto priemonių patekimo į keltą pirmumo tvarką nustato vežėjas.
 
@@ -1697,3 +1700,8 @@ Lietuvos Respublikos vidaus vandenų transporto kodekso 16-1 straipsnio pakeitim
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-122](../pakeitimai/2025/XV-122.md), 2025-03-13, paskelbta TAR 2025-03-18, i. k. 2025-04416
 Lietuvos Respublikos vidaus vandenų transporto kodekso 30 ir 34 straipsnių pakeitimo įstatymas
+
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-738](../pakeitimai/2025/XV-738.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23029
+Lietuvos Respublikos vidaus vandenų transporto kodekso 31 straipsnio pakeitimo įstatymas
