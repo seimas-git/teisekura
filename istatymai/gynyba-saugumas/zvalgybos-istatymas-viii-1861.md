@@ -12,7 +12,10 @@ BENDROSIOS NUOSTATOS
 
 1 straipsnis. Įstatymo paskirtis
 
-Šis įstatymas nustato žvalgybos institucijų veiklos teisinius pagrindus, uždavinius, veiklos sritis ir principus, teises ir pareigas, struktūrą, veiklos kontrolės pagrindus ir būdus, taip pat žvalgybos pareigūnų statusą, tarnybos eigą, tarnybinę atsakomybę, tarnybinį atlyginimą, socialines ir kitas garantijas.
+Šis įstatymas nustato žvalgybos institucijų veiklos teisinius pagrindus, uždavinius, veiklos sritis ir principus, teises ir pareigas, struktūrą, veiklos kontrolės pagrindus ir būdus, žvalgybos pareigūnų statusą, tarnybos eigą, tarnybinę atsakomybę, tarnybinį atlyginimą, socialines ir kitas garantijas, taip pat darbuotojų, dirbančių pagal darbo sutartis, (toliau – darbuotojai) priėmimo į darbą ir darbo žvalgybos institucijoje ypatumus.
+
+Straipsnio pakeitimai:
+[Nr. XV-740](../../pakeitimai/2025/XV-740.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00071
 
 2 straipsnis. Pagrindinės šio įstatymo sąvokos
 
@@ -22,7 +25,9 @@ BENDROSIOS NUOSTATOS
 
 3. Prievarta – poveikio būdas, kuriuo siekiama įgyvendinti žvalgybos institucijoms pavestus uždavinius ir kuris taikomas, kai nevykdomi žvalgybos pareigūno teisėti reikalavimai ar nurodymai arba siekiama išvengti pavojaus. Prievarta gali būti psichinė ir fizinė.
 
-4. Psichinė prievarta – įspėjimas apie ketinimą naudoti fizinę prievartą, tarnybinį šaunamąjį ginklą. Psichinei prievartai prilyginamos specialiosios priemonės ar tarnybinio šaunamojo ginklo parengimas prireikus naudoti.
+4. Psichinė prievarta – įspėjimas apie ketinimą naudoti fizinę prievartą, tarnybinį šaunamąjį ginklą, sprogmenis ar sprogstamąsias medžiagas. Psichinei prievartai prilyginamos specialiosios priemonės, tarnybinio šaunamojo ginklo, sprogmenų ar sprogstamųjų medžiagų parengimas prireikus naudoti.
+Straipsnio dalies pakeitimai:
+[Nr. XV-740](../../pakeitimai/2025/XV-740.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00071
 
 5. Specialiosios priemonės – tiesioginio pavojaus asmens gyvybei nekeliančios priemonės, kuriomis siekiama atgrasyti, sutramdyti ar sulaikyti ir atitinkamai įstaigai perduoti galimus teisės pažeidėjus ir (ar) laikinai paimti teisės pažeidimo įrankius ar priemones.
 
@@ -32,7 +37,9 @@ BENDROSIOS NUOSTATOS
 Papildyta straipsnio dalimi:
 [Nr. XIV-2392](../../pakeitimai/2023/XIV-2392.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25906
 
-8. Žvalgyba – šiuo įstatymu įgaliotų institucijų veikla, apimanti informacijos apie išorės rizikos veiksnius, pavojus ir grėsmes Lietuvos Respublikos nacionaliniam saugumui ir valstybės interesams rinkimą, apdorojimą, vertinimą ir šios informacijos pateikimą nacionalinį saugumą užtikrinančioms institucijoms.
+8. Žvalgyba – šiuo įstatymu įgaliotų institucijų veikla, apimanti informacijos apie išorės rizikos veiksnius, pavojus ir grėsmes Lietuvos Respublikos nacionaliniam saugumui ir valstybės interesams rinkimą, apdorojimą, vertinimą ir šios informacijos pateikimą nacionalinį saugumą užtikrinančioms institucijoms, taip pat veikla, kuria siekiama šiuos rizikos veiksnius, pavojus ir grėsmes šalinti.
+Straipsnio dalies pakeitimai:
+[Nr. XV-740](../../pakeitimai/2025/XV-740.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00071
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-2392](../../pakeitimai/2023/XIV-2392.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25906
 
@@ -43,6 +50,10 @@ Straipsnio dalies numeracijos pakeitimas:
 10. Žvalgybos institucija – valstybės institucija, kuriai šio įstatymo nustatyta tvarka pavesta vykdyti žvalgybą ir kontržvalgybą.
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-2392](../../pakeitimai/2023/XIV-2392.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25906
+
+101. Žvalgybos institucijos užduotis – užduotis, kurią vykdydama žvalgybos institucija renka žvalgybos informaciją atlikdama veiksmus, formaliai turinčius teisės pažeidimo požymių, siekdama apginti valstybę nuo rizikos veiksnių, pavojų ir grėsmių, galinčių turėti reikšmės valstybės suverenitetui, teritorijos neliečiamybei ir vientisumui, konstitucinei santvarkai, valstybės interesams, gynybinei ir ekonominei galiai.
+Papildyta straipsnio dalimi:
+[Nr. XV-740](../../pakeitimai/2025/XV-740.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00071
 
 11. Žvalgybos institucijos veikla – žvalgybos institucijos vykdoma žvalgyba, kontržvalgyba ir vidaus administravimas.
 Straipsnio dalies numeracijos pakeitimas:
@@ -68,9 +79,11 @@ Straipsnio dalies numeracijos pakeitimas:
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-2392](../../pakeitimai/2023/XIV-2392.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25906
 
-17. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatyme.
+17. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatyme ir Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatyme.
 Papildyta straipsnio dalimi:
 [Nr. XIV-3143](../../pakeitimai/2024/XIV-3143.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20385
+Straipsnio dalies pakeitimai:
+[Nr. XV-740](../../pakeitimai/2025/XV-740.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00071
 
 Straipsnio pakeitimai:
 [Nr. XIII-674](../../pakeitimai/2017/XIII-674.md), 2017-10-12, paskelbta TAR 2017-10-23, i. k. 2017-16704
@@ -109,7 +122,9 @@ Straipsnio pakeitimai:
 
 1. Žvalgybos užduotys, žvalgybos informacija, žvalgybos metodai, informacija apie žvalgybos institucijų veiklą, žvalgybos slaptuosius bendradarbius, žvalgybos institucijų finansavimą, materialinį ir techninį aprūpinimą įslaptinama, išslaptinama ir tvarkoma Lietuvos Respublikos valstybės ir tarnybos paslapčių įstatymo nustatyta tvarka.
 
-2. Valstybės informacinėse sistemose, registruose ir (ar) duomenų bazėse tvarkomi duomenys, galintys atskleisti turto arba asmenų tarnybinę priklausomybę, žvalgybos institucijoms, tretiesiems asmenims neteikiami, jeigu žvalgybos institucija valstybės informacinės sistemos, registro ir (ar) duomenų bazės valdytoją ir tvarkytoją raštu informuoja, kad jų teikimas galėtų padaryti žalos žvalgybos institucijos veiklai ir taip pakenkti valstybės saugumo interesams.
+2. Informacinėse sistemose tvarkomi duomenys, galintys atskleisti turto arba asmenų tarnybinę priklausomybę žvalgybos institucijoms, neteikiami tretiesiems asmenims, jeigu žvalgybos institucija informacinės sistemos valdytoją ir tvarkytoją raštu informuoja, kad jų teikimas galėtų padaryti žalos žvalgybos institucijos veiklai ir taip pakenkti valstybės saugumo interesams.
+Straipsnio dalies pakeitimai:
+[Nr. XV-740](../../pakeitimai/2025/XV-740.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00071
 
 3. Žvalgybos institucijų valdomas ir naudojamas teritorijas, kurių sąrašą įsakymu tvirtina žvalgybos institucijos vadovas, ir teritorijas, patenkančias į karines teritorijas, kurių sąrašą įsakymu tvirtina krašto apsaugos ministras, įskaitant jose esančius statinius, filmuoti, fotografuoti ar kitu būdu vizualizuoti, taip pat vykdyti bepiločių orlaivių skrydžius virš šių teritorijų ir 200 metrų spinduliu aplink šias teritorijas, o patenkančias į karines teritorijas, kaip nurodyta karinių teritorijų apsaugą reglamentuojančiuose teisės aktuose, yra draudžiama, išskyrus įstatymų ar tarptautinių sutarčių numatytus atvejus arba turint žvalgybos institucijos vadovo ar jo įgalioto asmens leidimą.
 
@@ -125,7 +140,9 @@ Pagrindinis žvalgybos institucijų veiklos tikslas – stiprinti Lietuvos Respu
 
 7 straipsnis. Žvalgybos ir kontržvalgybos uždaviniai
 
-1. Žvalgybos uždavinys – prognozuoti ir nustatyti rizikos veiksnius, pavojus ir grėsmes, kylančius iš užsienio ir galinčius turėti reikšmės valstybės suverenitetui, teritorijos neliečiamybei ir vientisumui, konstitucinei santvarkai, valstybės interesams, gynybinei ir ekonominei galiai.
+1. Žvalgybos uždavinys – prognozuoti, nustatyti ir šalinti išorės rizikos veiksnius, pavojus ir grėsmes, kylančius iš užsienio ir galinčius turėti reikšmės valstybės suverenitetui, teritorijos neliečiamybei ir vientisumui, konstitucinei santvarkai, valstybės interesams, gynybinei ir ekonominei galiai.
+Straipsnio dalies pakeitimai:
+[Nr. XV-740](../../pakeitimai/2025/XV-740.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00071
 
 2. Kontržvalgybos uždaviniai:
 
@@ -170,11 +187,27 @@ TREČIASIS SKIRSNIS
 
 1) taikyti žvalgybos metodus;
 
+11) taikyti išorės rizikos veiksnių, pavojų ir grėsmių šalinimo priemones;
+Papildyta straipsnio punktu:
+[Nr. XV-740](../../pakeitimai/2025/XV-740.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00071
+
 2) šio įstatymo nustatyta tvarka atlikti teismo sankcionuojamus veiksmus;
 
 3) šio įstatymo nustatytais atvejais ir tikslais atlikti kriminalinės žvalgybos tyrimus;
 
+31) turint duomenų, kad asmuo gali kelti pavojų ar grėsmę Lietuvos Respublikos nacionaliniam saugumui ir valstybės interesams, bei siekiant užkardyti šiuos pavojus ar grėsmes, tikrinti asmenų, transporto priemonių, krovinių, ginklų ar kitų daiktų dokumentus, atlikti daiktų patikrą ir laikinai, kol būtina atlikti patikrinimo veiksmus, juos paimti;
+Papildyta straipsnio punktu:
+[Nr. XV-740](../../pakeitimai/2025/XV-740.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00071
+
 4) gauti iš fizinių asmenų žvalgybos institucijų veiklai reikalingą informaciją;
+
+41) slapta gauti asmens pirštų atspaudų, balso, kvapo ir kitus pavyzdžius;
+Papildyta straipsnio punktu:
+[Nr. XV-740](../../pakeitimai/2025/XV-740.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00071
+
+42) naudoti bet kokio pobūdžio medžiagas ar kitus žymėjimo būdus, kurie nesukelia pavojaus žmogaus gyvybei ar sveikatai ir kurie yra skirti įvairiems objektams žymėti siekiant juos išskirti iš rūšinių objektų visumos ir juos identifikuoti;
+Papildyta straipsnio punktu:
+[Nr. XV-740](../../pakeitimai/2025/XV-740.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00071
 
 5) gauti iš juridinių asmenų, Lietuvos Respublikoje įsteigtų užsienio valstybių juridinių asmenų filialų ir atstovybių, valstybės įgaliotų asmenų informaciją apie fizinių ir (ar) juridinių asmenų, taip pat Lietuvos Respublikoje įsteigtų užsienio valstybių juridinių asmenų filialų ir atstovybių atliktas ūkines, finansines operacijas, finansinių ir (ar) mokėjimo priemonių panaudojimą ir kitą žvalgybos institucijų veiklai reikalingą informaciją;
 
@@ -192,7 +225,9 @@ TREČIASIS SKIRSNIS
 
 12) įsigyti ir naudoti technines ir kitas priemones, medžiagas, reikalingas žvalgybos institucijų veiklai, žvalgybos pareigūnų, žvalgybos slaptųjų bendradarbių ir jų šeimos narių, žvalgybos institucijų patalpų ar kito turto apsaugai;
 
-13) lėšas, skirtas žvalgybos metodams taikyti ir teismo sankcionuojamiems veiksmams atlikti, kai būtina užtikrinti žvalgybos institucijos veiklos metodų neskelbtinumą, naudoti žvalgybos institucijos vadovo nustatyta tvarka, o jeigu žvalgybos institucijos vadovas nėra žvalgybos institucijai skirtų asignavimų valdytojas, – žvalgybos institucijos vadovo nustatyta ir su asignavimų valdytoju suderinta tvarka;
+13) lėšas, skirtas žvalgybos metodams taikyti, teismo sankcionuojamiems veiksmams atlikti ir rizikos veiksnių, pavojų ir grėsmių šalinimo priemonėms taikyti, kai būtina užtikrinti žvalgybos institucijos veiklos metodų neskelbtinumą, naudoti žvalgybos institucijos vadovo nustatyta tvarka, o jeigu žvalgybos institucija nėra asignavimų valdytoja, – žvalgybos institucijos vadovo nustatyta ir su asignavimų valdytojo vadovu suderinta tvarka;
+Straipsnio punkto pakeitimai:
+[Nr. XV-740](../../pakeitimai/2025/XV-740.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00071
 
 14) vykdyti žvalgybos institucijų veiklai reikalingą pagalbinę veiklą – organizuoti ir vykdyti patalpų, pastatų ir teritorijų priežiūros ir tvarkymo, techninių sistemų ir transporto priežiūros, maitinimo, kitą administracinę, materialinio ir techninio aprūpinimo veiklą, naudojant vidinius žmogiškuosius išteklius ir valstybės biudžeto lėšas;
 
@@ -200,7 +235,9 @@ TREČIASIS SKIRSNIS
 
 16) pasitelkti ekspertus, specialistus;
 
-17) įsigyti tarnybinius šaunamuosius ginklus ir specialiąsias priemones;
+17) įsigyti tarnybinius šaunamuosius ginklus, specialiąsias priemones, sprogmenis ir sprogstamąsias medžiagas;
+Straipsnio punkto pakeitimai:
+[Nr. XV-740](../../pakeitimai/2025/XV-740.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00071
 
 18) tirti asmenis poligrafu įstatymų nustatyta tvarka;
 
@@ -220,7 +257,9 @@ TREČIASIS SKIRSNIS
 
 2) raštu informuoti valstybės institucijas, kurioms žvalgybos institucijos yra atskaitingos, apie žvalgybos institucijų vykdomą veiklą ir bendradarbiavimą su užsienio žvalgybos, saugumo institucijomis, tarptautinėmis organizacijomis ir institucijomis;
 
-3) užtikrinti vidaus saugumą, rūpintis žvalgybos institucijos personalo, žvalgybos slaptųjų bendradarbių, rezervo žvalgybos pareigūnų ir jų šeimos narių saugumu;
+3) užtikrinti vidaus saugumą, rūpintis žvalgybos institucijos personalo, žvalgybos slaptųjų bendradarbių, rezervo žvalgybos pareigūnų ir jų sutuoktinių nepilnamečių vaikų (įvaikių), jeigu jie nėra emancipuoti ar sudarę santuokos, pilnamečių vaikų (įvaikių) iki 20 metų, jeigu jie su žvalgybos pareigūnu turi bendrą ūkį, nėra sudarę santuokos ir dar nėra įgiję vidurinio išsilavinimo, sutuoktinio nepilnamečių vaikų (įvaikių), jeigu jų gyvenamoji vieta yra nustatyta kartu su žvalgybos pareigūno sutuoktiniu ir jie nėra emancipuoti ar sudarę santuokos, pilnamečių vaikų (įvaikių) iki 20 metų, jeigu jų gyvenamoji vieta yra nustatyta kartu su žvalgybos pareigūno sutuoktiniu ir jie su žvalgybos pareigūnu turi bendrą ūkį, nėra sudarę santuokos ir dar nėra įgiję vidurinio išsilavinimo, nepilnamečių išlaikytinių, kurių globėju ar rūpintoju yra paskirtas žvalgybos pareigūnas ir (ar) jo sutuoktinis, kitų išlaikytinių asmenų, kurių globėju ar rūpintoju yra paskirtas žvalgybos pareigūnas ir (ar) jo sutuoktinis, (toliau kartu – šeimos nariai), taip pat partnerių (kai partnerystė įregistruota įstatymų nustatyta tvarka) (toliau – partneris) ir jų šeimos narių saugumu;
+Straipsnio punkto pakeitimai:
+[Nr. XV-740](../../pakeitimai/2025/XV-740.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00071
 
 4) valdyti žvalgybos informaciją;
 
@@ -242,19 +281,24 @@ Straipsnio dalies pakeitimai:
 
 2. Žvalgybos užduotis, vadovaudamiesi Valstybės gynimo tarybos patvirtintais žvalgybos informacijos poreikiais ir prioritetais, žvalgybos ir kontržvalgybos uždaviniams įgyvendinti sau pavaldžioms žvalgybos institucijoms nustato krašto apsaugos ministras ir Valstybės saugumo departamento direktorius.
 
-11 straipsnis. Žvalgybos informacijos rinkimo bendrosios nuostatos
+11 straipsnis. Žvalgybos informacijos rinkimo ir išorės rizikos veiksnių, pavojų ir grėsmių šalinimo bendrosios nuostatos
 
-Žvalgybos informacija renkama:
+1. Žvalgybos informacija renkama:
 
 1) taikant žvalgybos metodus;
 
 2) atliekant teismo sankcionuojamus veiksmus;
 
-3) gaunant duomenis iš valstybės ir žinybinių registrų, informacinių sistemų ir duomenų bazių;
+3) gaunant duomenis iš informacinių sistemų;
 
 4) gaunant duomenis iš juridinių asmenų, Lietuvos Respublikoje įsteigtų užsienio valstybių juridinių asmenų filialų ir atstovybių, valstybės įgaliotų asmenų ir (ar) fizinių asmenų.
-Straipsnio punkto pakeitimai:
-[Nr. XIV-2392](../../pakeitimai/2023/XIV-2392.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25906
+
+2. Išorės rizikos veiksniai, pavojai ir grėsmės šalinami taikant rizikos veiksnių, pavojų ir grėsmių šalinimo priemones. Rizikos veiksnių, pavojų ir grėsmių šalinimo priemonės apima aktyvius žvalgybos institucijų veiksmus, kuriais siekiama pašalinti rizikos veiksnių, pavojų ar grėsmių Lietuvos Respublikos nacionaliniam saugumui ir valstybės interesams priežastis ir sąlygas, nutraukti pavojų ar grėsmę Lietuvos Respublikos nacionaliniam saugumui ir valstybės interesams keliančią veiką ar sumažinti šios veikos padarinius, taip pat sukurti šiems rizikos veiksniams, pavojams ar grėsmėms atsparią aplinką.
+
+3. Šio straipsnio 1 dalyje nurodyti veiksmai gali būti atliekami ir šalinant išorės rizikos veiksnius, pavojus ir grėsmes Lietuvos Respublikos nacionaliniam saugumui ir valstybės interesams.
+
+Straipsnio pakeitimai:
+[Nr. XV-740](../../pakeitimai/2025/XV-740.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00071
 
 12 straipsnis. Žvalgybos informacijos rinkimas taikant žvalgybos metodus
 
@@ -281,15 +325,13 @@ Straipsnio pakeitimai:
 
 5) pinigų, piniginių srautų, vertybinių popierių, elektroninių ir kitų atsiskaitymo būdų, taip pat bet kokių finansinių operacijų stebėjimas ir fiksavimas;
 
-6) Neteko galios nuo 2024-01-01
-Straipsnio punkto naikinimas:
-[Nr. XIV-2392](../../pakeitimai/2023/XIV-2392.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25906
-Papildyta straipsnio punktu:
-[Nr. XII-1683](../../pakeitimai/2015/XII-1683.md), 2015-05-07, paskelbta TAR 2015-05-20, i. k. 2015-07664
+6) žvalgybos institucijos užduoties vykdymas.
 
 2. Šio straipsnio 1 dalyje nurodytų veiksmų atlikimą motyvuota nutartimi sankcionuoja apygardos teismo pirmininko įgaliotas šio teismo teisėjas pagal žvalgybos institucijų vadovų ar jų įgaliotų pavaduotojų motyvuotus teikimus.
 
-3. Žvalgybos institucijų vadovų ar jų įgaliotų pavaduotojų teikime apygardos teismui nurodoma:
+3. Išskirtiniais atvejais, siekiant įgyvendinti žvalgybos ir kontržvalgybos uždavinius, kai turima informacijos apie Lietuvos Respublikos nacionaliniam saugumui ir valstybės interesams galinčius padaryti žalos pavojus ir grėsmes ir kai, siekiant juos užkardyti, būtina imtis neatidėliotinų veiksmų, nes tokių veiksmų nesiėmus būtų prarasta galimybė juos užkardyti, įvertinus ketinamų imtis veiksmų proporcingumą, leidžiama atlikti šio straipsnio 1 dalyje nurodytus veiksmus (išskyrus žvalgybos institucijos užduotį, kai planuojama atlikti veiksmus, turinčius nusikalstamos veikos požymių) pagal žvalgybos institucijos vadovo ar jo įgalioto pavaduotojo nutarimus. Tokiais atvejais žvalgybos institucijos vadovas ar jo įgaliotas pavaduotojas per 24 valandas apygardos teismo pirmininko įgaliotam šio teismo teisėjui pateikia motyvuotą teikimą dėl nurodytų veiksmų teisėtumo, proporcingumo ir būtinumo patvirtinimo motyvuota nutartimi. Teisėjas sprendimą dėl veiksmų patvirtinimo priima nedelsdamas, bet ne vėliau kaip per 24 valandas nuo teikimo gavimo, įskaitant poilsio ir švenčių dienas. Jeigu teisėjas nepatvirtina nurodytų veiksmų teisėtumo, proporcingumo ir būtinumo motyvuota nutartimi, veiksmai turi būti nedelsiant nutraukti, žvalgybos institucija nedelsdama apie tai informuoja žvalgybos kontrolierių įstaigos vadovą ir pateikia jam žvalgybos institucijos vadovo ar jo įgalioto pavaduotojo teikimo dėl šių veiksmų teisėtumo, proporcingumo ir būtinumo patvirtinimo motyvuota nutartimi ir teisėjo nutarties kopijas, supažindina su gauta informacija, ją neatidėliodama sunaikina ir pateikia patvirtinimą, kad gauta informacija yra sunaikinta. Žvalgybos institucija žvalgybos kontrolieriaus prašymu teikia jam informaciją apie tai, kokie šio straipsnio 1 dalyje nurodyti veiksmai atlikti šioje dalyje nustatyta tvarka, ir pateikia jam žvalgybos institucijos vadovo ar jo įgalioto pavaduotojo teikimo dėl šių veiksmų teisėtumo, proporcingumo ir būtinumo patvirtinimo motyvuota nutartimi ir teisėjo nutarties kopijas ir motyvus, kodėl šiuos veiksmus buvo būtina neatidėliotinai vykdyti pagal žvalgybos institucijos vadovo ar jo įgalioto pavaduotojo nutarimus.
+
+4. Žvalgybos institucijų vadovų ar jų įgaliotų pavaduotojų teikime apygardos teismui nurodoma:
 
 1) duomenys apie fizinius asmenis (vardas ir pavardė, asmens kodas) arba juridinius asmenis (buveinė, kodas), arba objektus (jų apibūdinimas), kuriems bus taikomi veiksmai;
 
@@ -297,18 +339,17 @@ Papildyta straipsnio punktu:
 
 3) duomenys apie galinį įrenginį, kurį naudojant bus perduodama informacija (identifikacinis numeris, pavadinimas ir (arba) galinio įrenginio buvimo adresas), kai numatoma kontroliuoti elektroninių ryšių tinklais perduodamos informacijos turinį;
 
-4) veiksmai, kuriuos prašoma leisti atlikti;
+4) veiksmai, kuriuos prašoma leisti atlikti, taip pat veiksmų ribos pagal Lietuvos Respublikos baudžiamajame kodekse numatytas nusikalstamas veikas ir (ar) kitų teisės pažeidimų požymius, kai numatoma vykdyti žvalgybos institucijos užduotį;
 
 5) prašomų taikyti veiksmų trukmė;
-Straipsnio punkto pakeitimai:
-[Nr. XII-1683](../../pakeitimai/2015/XII-1683.md), 2015-05-07, paskelbta TAR 2015-05-20, i. k. 2015-07664
-[Nr. XIV-2392](../../pakeitimai/2023/XIV-2392.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25906
 
-6) siekiamas rezultatas.
+6) siekiamas rezultatas;
 
-4. Pasikeitus asmens naudojamam galiniam įrenginiui, kuriuo elektroninių ryšių tinklais perduodama informacija vadovaujantis motyvuota teismo nutartimi buvo slapta stebima ir fiksuojama, ar nustačius, kad asmuo informacijai perduoti naudoja ir kitus galinius įrenginius, tokios informacijos, kuri yra perduodama per kitus to paties asmens naudojamus galinius įrenginius, kontrolė ir jos fiksavimas pradedami ir vykdomi, kai žvalgybos institucijos vadovas informuoja apygardos teismą, sankcionavusį elektroninių ryšių tinklais perduodamos informacijos kontrolę. Apygardos teismas, gavęs žvalgybos institucijos informaciją, leidžia vykdyti galinių įrenginių kontrolę arba pareikalauja šiuos veiksmus nutraukti. Apygardos teismas sprendimą priima ir žvalgybos instituciją informuoja nedelsdamas.
+7) duomenys apie asmenis (vardas, pavardė ir (ar) tarnybinio pažymėjimo numeris), kurie atliks žvalgybos institucijos užduoties veiksmus, (jeigu žvalgybos institucijos užduotį vykdys žvalgybos slaptasis bendradarbis, vietoj vardo ir pavardės gali būti pateikiami kiti duomenys, leidžiantys identifikuoti asmenį).
 
-5. Nutartyje leisti atlikti šio straipsnio 1 dalyje nurodytus veiksmus turi būti nurodyta:
+5. Pasikeitus asmens naudojamam galiniam įrenginiui, kuriuo elektroninių ryšių tinklais perduodama informacija vadovaujantis motyvuota teismo nutartimi buvo slapta stebima ir fiksuojama, ar nustačius, kad asmuo informacijai perduoti naudoja ir kitus galinius įrenginius, tokios informacijos, kuri yra perduodama per kitus to paties asmens naudojamus galinius įrenginius, kontrolė ir jos fiksavimas pradedami ir vykdomi, kai žvalgybos institucijos vadovas ar jo įgaliotas pavaduotojas informuoja apygardos teismą, sankcionavusį elektroninių ryšių tinklais perduodamos informacijos kontrolę. Apygardos teismas, gavęs žvalgybos institucijos informaciją, leidžia vykdyti galinių įrenginių kontrolę arba pareikalauja šiuos veiksmus nutraukti. Apygardos teismas sprendimą priima ir žvalgybos instituciją informuoja nedelsdamas.
+
+6. Nutartyje leisti atlikti šio straipsnio 1 dalyje nurodytus veiksmus turi būti nurodyta:
 
 1) teikimą pateikusios žvalgybos institucijos vadovas ar jo įgaliotas pavaduotojas (vardas, pavardė, pareigos);
 
@@ -316,39 +357,39 @@ Straipsnio punkto pakeitimai:
 
 3) duomenys (motyvai), pagrindžiantys būtinumą taikyti sankcionuojamus veiksmus;
 
-4) veiksmai, kuriuos leidžiama atlikti;
+4) veiksmai, kuriuos leidžiama atlikti, taip pat veiksmų ribos pagal Lietuvos Respublikos baudžiamajame kodekse numatytas nusikalstamas veikas ir (ar) kitų teisės pažeidimų požymius, kai numatoma vykdyti žvalgybos institucijos užduotį;
 
 5) leidžiamų atlikti veiksmų trukmė;
-Straipsnio punkto pakeitimai:
-[Nr. XII-1683](../../pakeitimai/2015/XII-1683.md), 2015-05-07, paskelbta TAR 2015-05-20, i. k. 2015-07664
-[Nr. XIV-2392](../../pakeitimai/2023/XIV-2392.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25906
 
 6) siekiamas rezultatas.
 
-6. Šio straipsnio 1 dalyje nurodyti veiksmai negali trukti ilgiau kaip 6 mėnesius. Prireikus šių veiksmų atlikimas gali būti pratęsiamas dar iki 3 mėnesių. Pratęsimų skaičius neribojamas. Apygardos teismas, kaskart dar 3 mėnesiams pratęsdamas išduotą leidimą atlikti teismo sankcionuojamus veiksmus, įvertina pateikto teikimo pratęsti šių veiksmų atlikimą pagrįstumą.
-Straipsnio dalies pakeitimai:
-[Nr. XII-1683](../../pakeitimai/2015/XII-1683.md), 2015-05-07, paskelbta TAR 2015-05-20, i. k. 2015-07664
-[Nr. XIV-2392](../../pakeitimai/2023/XIV-2392.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25906
+7. Šio straipsnio 1 dalyje nurodyti veiksmai negali trukti ilgiau kaip 6 mėnesius. Prireikus šių veiksmų atlikimas gali būti pratęsiamas dar iki 3 mėnesių. Pratęsimų skaičius neribojamas. Apygardos teismas, kaskart dar 3 mėnesiams pratęsdamas išduotą leidimą atlikti teismo sankcionuojamus veiksmus, įvertina pateikto teikimo pratęsti šių veiksmų atlikimą pagrįstumą.
 
-7. Žvalgybos institucijos dėl šio straipsnio 1 dalyje nurodytų veiksmų sankcionavimo turi teisę kreiptis į bet kurį apygardos teismą. Teismui atsisakius sankcionuoti veiksmus, kreiptis į kitą apygardos teismą dėl tų pačių veiksmų sankcionavimo draudžiama.
+8. Žvalgybos institucijos dėl šio straipsnio 1 dalyje nurodytų veiksmų sankcionavimo turi teisę kreiptis į bet kurį apygardos teismą. Teismui atsisakius sankcionuoti veiksmus, kreiptis į kitą apygardos teismą dėl tų pačių veiksmų sankcionavimo draudžiama.
 
-8. Šio straipsnio 2 dalyje nurodyto teisėjo nutartis atsisakyti sankcionuoti šio straipsnio 1 dalyje nurodytus veiksmus arba atsisakyti pratęsti šių veiksmų atlikimo terminą per 7 dienas nuo nutarties gavimo gali būti skundžiama apygardos teismo pirmininkui. Skundą apygardos teismo pirmininkas privalo išnagrinėti ir nutartį priimti ne vėliau kaip per 7 dienas nuo skundo gavimo dienos. Apygardos teismo pirmininko sprendimas yra galutinis.
+9. Šio straipsnio 2 dalyje nurodyto teisėjo nutartis atsisakyti sankcionuoti šio straipsnio 1 dalyje nurodytus veiksmus arba atsisakyti pratęsti šių veiksmų atlikimo terminą per 7 dienas nuo nutarties gavimo dienos gali būti skundžiama apygardos teismo pirmininkui. Skundą apygardos teismo pirmininkas privalo išnagrinėti ir nutartį priimti ne vėliau kaip per 7 dienas nuo skundo gavimo dienos. Apygardos teismo pirmininko sprendimas yra galutinis.
 
-9. Ūkio subjektai, teikiantys elektroninių ryšių tinklus ir (ar) elektroninių ryšių paslaugas, elektroninės informacijos prieglobos paslaugas ir skaitmenines paslaugas, privalo sudaryti technines galimybes žvalgybos institucijoms elektroninių ryšių tinklais perduodamos informacijos turiniui, susirašinėjimui ir kitokiam asmens susižinojimui stebėti ir fiksuoti. Tam reikalinga įranga įsigyjama, įdiegiama ir išlaikoma valstybės lėšomis. Ūkio subjektams, teikiantiems elektroninių ryšių tinklus ir (ar) elektroninių ryšių paslaugas, elektroninės informacijos prieglobos paslaugas ir skaitmenines paslaugas, Vyriausybės nustatyta tvarka ir sąlygomis šiam tikslui skirtomis valstybės biudžeto lėšomis kompensuojamos išlaidos, pagrįstos šios įrangos išlaikymo sąnaudomis.
-Papildyta straipsnio dalimi:
-[Nr. XIV-2392](../../pakeitimai/2023/XIV-2392.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25906
+10. Žvalgybos institucijos užduoties vykdymo tvarką nustato žvalgybos institucijos vadovas. Žvalgybos pareigūnas ar žvalgybos slaptasis bendradarbis, prieš pradėdamas vykdyti žvalgybos institucijos užduotį, žvalgybos institucijos vadovo nustatyta tvarka supažindinamas su žvalgybos institucijos užduoties ribomis.
 
-14 straipsnis. Žvalgybos informacijos rinkimas iš valstybės ir žinybinių registrų, informacinių sistemų ir duomenų bazių
+11. Draudžiama veikti vykdant žvalgybos institucijos užduotį, jeigu tai kelia tiesioginį pavojų žmogaus gyvybei ar sveikatai, taip pat draudžiama vykdant žvalgybos institucijos užduotį provokuoti asmenis (daryti spaudimą, aktyviai skatinti, kurstyti padaryti nusikalstamą veiką, apriboti asmens veiksmų pasirinkimo laisvę, jeigu dėl to asmuo padaro ar kėsinasi padaryti nusikalstamą veiką, kurios prieš tai neketino padaryti).
 
-1. Žvalgybos institucijos, įgyvendindamos joms pavestus uždavinius, turi teisę jų veiklai reikalingus duomenis gauti iš valstybės ir žinybinių registrų, informacinių sistemų ir duomenų bazių.
+12. Ūkio subjektai, teikiantys elektroninių ryšių tinklus ir (ar) elektroninių ryšių paslaugas, elektroninės informacijos prieglobos paslaugas ir skaitmenines paslaugas, privalo sudaryti technines galimybes žvalgybos institucijoms stebėti ir fiksuoti elektroninių ryšių tinklais perduodamos informacijos turinį, susirašinėjimą ir kitokį asmens susižinojimą. Tam reikalinga įranga įsigyjama, įdiegiama ir išlaikoma valstybės lėšomis. Ūkio subjektams, teikiantiems elektroninių ryšių tinklus ir (ar) elektroninių ryšių paslaugas, elektroninės informacijos prieglobos paslaugas ir skaitmenines paslaugas, Vyriausybės nustatyta tvarka ir sąlygomis šiam tikslui skirtomis valstybės biudžeto lėšomis kompensuojamos išlaidos, pagrįstos šios įrangos išlaikymo sąnaudomis.
 
-2. Valstybės ir savivaldybių institucijos, įstaigos, įmonės ir organizacijos, kiti juridiniai asmenys, atliekantys valstybės perduotas funkcijas, pagal atskiras sutartis privalo sudaryti žvalgybos institucijoms sąlygas neatlygintinai naudotis jų tvarkomais valstybės ir žinybiniais registrais, informacinėmis sistemomis ir duomenų bazėmis, taip pat neatlygintinai pateikti žvalgybos institucijoms jų tvarkomuose valstybės ir žinybiniuose registruose informacinėse sistemose ar duomenų bazėse kaupiamą, saugomą ir (ar) tvarkomą informaciją, reikalingą žvalgybos institucijoms įgyvendinant joms pavestus uždavinius.
+Straipsnio pakeitimai:
+[Nr. XV-740](../../pakeitimai/2025/XV-740.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00071
 
-3. Duomenys iš valstybės ir savivaldybių institucijų, įstaigų, įmonių ir organizacijų, kitų juridinių asmenų, atliekančių valstybės perduotas funkcijas, tvarkomų valstybės ir žinybinių registrų, informacinių sistemų ir duomenų bazių žvalgybos institucijoms teikiami Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatyme nustatytais būdais arba teikiant žvalgybos institucijoms valstybės ir žinybinių registrų, informacinių sistemų ar duomenų bazių nuolat atnaujinamą išrašą, jeigu būtina užtikrinti žvalgybos institucijų veiklos saugumą.
+14 straipsnis. Žvalgybos informacijos rinkimas iš informacinių sistemų
 
-4. Informacija apie duomenų pateikimą žvalgybos institucijoms iš šiame straipsnyje nurodytų valstybės ir žinybinių registrų, informacinių sistemų ir duomenų bazių tretiesiems asmenims ir duomenų subjektams neteikiama.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-3254](../../pakeitimai/2020/XIII-3254.md), 2020-06-30, paskelbta TAR 2020-07-15, i. k. 2020-15769
+1. Žvalgybos institucijos, įgyvendindamos joms pavestus uždavinius, turi teisę savo veiklai reikalingus duomenis gauti iš informacinių sistemų.
+
+2. Valstybės ir savivaldybių institucijos, įstaigos, įmonės ir organizacijos, kiti juridiniai asmenys, atliekantys valstybės perduotas funkcijas, pagal atskiras sutartis privalo sudaryti žvalgybos institucijoms sąlygas neatlygintinai gauti duomenis iš jų tvarkomų informacinių sistemų, taip pat neatlygintinai pateikti žvalgybos institucijoms jų tvarkomose informacinėse sistemose tvarkomus duomenis, reikalingus žvalgybos institucijoms įgyvendinant joms pavestus uždavinius.
+
+3. Duomenys iš valstybės ir savivaldybių institucijų, įstaigų, įmonių ir organizacijų, kitų juridinių asmenų, atliekančių valstybės perduotas funkcijas, tvarkomų informacinių sistemų žvalgybos institucijoms teikiami Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatyme nustatytais būdais arba teikiant žvalgybos institucijoms informacinių sistemų nuolat atnaujinamą išrašą, jeigu būtina užtikrinti žvalgybos institucijų veiklos saugumą.
+
+4. Informacija apie duomenų pateikimą žvalgybos institucijoms iš šiame straipsnyje nurodytų informacinių sistemų tretiesiems asmenims ir duomenų subjektams neteikiama.
+
+Straipsnio pakeitimai:
+[Nr. XV-740](../../pakeitimai/2025/XV-740.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00071
 
 15 straipsnis. Duomenų gavimas iš asmenų
 
@@ -423,7 +464,9 @@ Papildyta straipsniu:
 
 18 straipsnis. Žvalgybos informacijos teikimas
 
-1. Žvalgybos informacija teikiama oficialiu dokumentu.
+1. Žvalgybos informacija šio straipsnio 2 ir 3 dalyse nurodytiems subjektams teikiama bendra žvalgybos institucijos vadovų nustatyta tvarka fiksuojant žvalgybos informacijos perdavimą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-740](../../pakeitimai/2025/XV-740.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00071
 
 2. Žvalgybos institucijos žvalgybos informaciją teikia:
 
@@ -441,7 +484,9 @@ Papildyta straipsnio punktu:
 
 3. Pagal atskirus prašymus žvalgybos institucijos turi teisę teikti žvalgybos informaciją:
 
-1) Lietuvos Respublikos nacionalinį saugumą užtikrinančioms ir kitoms valstybės institucijoms, jeigu prašoma informacija yra susijusi su jų tiesioginėmis funkcijomis ir gali būti reikšminga šių institucijų veiklai;
+1) Lietuvos Respublikos nacionalinį saugumą užtikrinančioms ir kitoms valstybės institucijoms, valstybės valdomoms įmonėms, valstybės remiamiems nacionalinį saugumą ir gyvybiškai svarbių valstybės funkcijų atlikimą padedantiems užtikrinti juridiniams asmenims, jeigu prašoma informacija yra susijusi su jų tiesioginėmis funkcijomis ir gali būti reikšminga šių subjektų veiklai;
+Straipsnio punkto pakeitimai:
+[Nr. XV-740](../../pakeitimai/2025/XV-740.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00071
 
 2) tarptautinėms organizacijoms ir institucijoms, užsienio valstybių kompetentingoms institucijoms, jeigu tokios informacijos pateikimas reikalingas tų institucijų funkcijoms atlikti ir tai atitinka Lietuvos Respublikos nacionalinio saugumo interesus;
 Straipsnio punkto pakeitimai:
@@ -471,6 +516,10 @@ PENKTASIS SKIRSNIS
 1. Žvalgybos institucijų veiklą koordinuoja Valstybės gynimo taryba. Ši taryba:
 
 1) tvirtina žvalgybos informacijos poreikius ir prioritetus;
+
+11) tvirtina išorės rizikos veiksnių, pavojų ir grėsmių šalinimo priemones vykdant žvalgybą ir jų taikymo gaires;
+Papildyta straipsnio punktu:
+[Nr. XV-740](../../pakeitimai/2025/XV-740.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00071
 
 2) tvirtina žvalgybos institucijų veiklos strategijas;
 
@@ -559,12 +608,13 @@ Straipsnio pakeitimai:
 
 1. Žvalgybos institucijos vadovas, siekdamas užtikrinti žvalgybos institucijos veiklos teisėtumą, ekonomiškumą, efektyvumą, rezultatyvumą ir skaidrumą, žmogaus teisių apsaugą ir organizuodamas žvalgybos institucijos vidaus kontrolę vadovaujamoje institucijoje:
 
-1) steigia sau tiesiogiai pavaldžius kontrolės padalinius ar paskiria atsakingus žvalgybos pareigūnus, kurie, tikrindami ir vertindami žvalgybos institucijos veiklą, atlieka veiklos, valdymo, atitikties, žmogaus teisių apsaugos, informacinių sistemų ir kitus vertinimus;
+1) steigia sau pavaldžius kontrolės padalinius ar paskiria atsakingus žvalgybos pareigūnus, kurie, tikrindami ir vertindami žvalgybos institucijos veiklą, atlieka veiklos, valdymo, atitikties, žmogaus teisių apsaugos, informacinių sistemų ir kitus įvertinimus;
 
-2) nustato lėšų, skirtų žvalgybos metodams taikyti ir teismo sankcionuojamiems veiksmams atlikti, kai būtina užtikrinti žvalgybos institucijos veiklos metodų neskelbtinumą, panaudojimo tvarką ir pagal savo kompetenciją leidžia kitus vidaus teisės aktus, reglamentuojančius vidaus kontrolę.
+2) nustato lėšų, skirtų žvalgybos metodams taikyti, teismo sankcionuojamiems veiksmams atlikti ir išorės rizikos veiksnių, pavojų ir grėsmių šalinimo priemonėms taikyti, kai būtina užtikrinti žvalgybos institucijos veiklos metodų neskelbtinumą, panaudojimo tvarką ir pagal savo kompetenciją leidžia kitus vidaus teisės aktus, reglamentuojančius vidaus kontrolę.
 
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2392](../../pakeitimai/2023/XIV-2392.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25906
+[Nr. XV-740](../../pakeitimai/2025/XV-740.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00071
 
 2. Žvalgybos institucijos Seimo komitetui du kartus per metus arba pagal atskirą šio komiteto reikalavimą teikia susistemintą statistinę informaciją apie vykdomos vidaus kontrolės rezultatus, taip pat atliekamus tarnybinius vidaus tyrimus, personalo administravimą, struktūrą ir kitą su vidaus kontrole susijusią informaciją.
 
@@ -622,7 +672,9 @@ Straipsnio pakeitimai:
 
 3. Antrajame operatyvinių tarnybų departamente prie Krašto apsaugos ministerijos tarnaujantys kariai turi Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatyme nustatytą kario statusą. Jiems be išlygų taikomos šio įstatymo 31 straipsnio 5 dalies, 32 ir 33 straipsnių, 34 straipsnio 4 dalies, 39, 40, 41, 42, 46, 48, 50 ir 51 straipsnių, 54 straipsnio 2 dalies, 57, 64, 641 ir 65 straipsnių nuostatos, o kitos šio įstatymo nuostatos profesinės karo tarnybos kariams (toliau – karys) taikomos tiek, kiek jų statuso nenustato profesinę karo tarnybą reglamentuojantys teisės aktai.
 
-4. Duomenys, atskleidžiantys asmens priklausomybę žvalgybos institucijai, į valstybės informacines sistemas ir (ar) registrus žvalgybos institucijos vadovo sprendimu gali būti neteikiami, jeigu tokių duomenų tvarkymas atitinkamoje informacinėje sistemoje ar registre galėtų padaryti žalos žvalgybos institucijos veiklai.
+4. Duomenys, atskleidžiantys asmens priklausomybę žvalgybos institucijai, į informacines sistemas žvalgybos institucijos vadovo sprendimu gali būti neteikiami, jeigu tokių duomenų tvarkymas informacinėje sistemoje galėtų padaryti žalos žvalgybos institucijos veiklai.
+Straipsnio dalies pakeitimai:
+[Nr. XV-740](../../pakeitimai/2025/XV-740.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00071
 
 Straipsnio pakeitimai:
 [Nr. XIV-2392](../../pakeitimai/2023/XIV-2392.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25906
@@ -796,13 +848,17 @@ Papildyta straipsnio dalimi:
 
 2) atsisakę prisiekti Lietuvos valstybei arba sulaužę Lietuvos valstybei duotą priesaiką;
 
-3) esantys politinių partijų, politinių organizacijų nariai ar rėmėjai;
+3) esantys politinių organizacijų nariai ar rėmėjai;
+Straipsnio punkto pakeitimai:
+[Nr. XV-740](../../pakeitimai/2025/XV-740.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00071
 
 4) esantys įstatymų nustatyta tvarka uždraustos organizacijos nariai;
 
 5) pateikę žinomai neteisingas žinias apie save, savo ryšius ir interesus;
 
-6) kurių sutuoktiniai, artimieji giminaičiai, svainystės ryšiais su jais susiję asmenys tarnauja (dirba) žvalgybos institucijoje ir su kuriais būtų tiesioginio pavaldumo ryšys;
+6) kurių sutuoktiniai, sugyventiniai, partneriai, taip pat tėvai (įtėviai), vaikai (įvaikiai), broliai (įbroliai), seserys (įseserės), seneliai, vaikaičiai (toliau – artimieji giminaičiai), svainystės ryšiais su jais susiję asmenys tarnauja (dirba) žvalgybos institucijoje ir su kuriais būtų tiesioginio pavaldumo ryšys;
+Straipsnio punkto pakeitimai:
+[Nr. XV-740](../../pakeitimai/2025/XV-740.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00071
 
 7) turintys sveikatos sutrikimų, dėl kurių negalės eiti pareigų.
 
@@ -875,9 +931,12 @@ Straipsnio dalies pakeitimai:
 
 1) pačių prašymu atleisti iš pareigų ir paskirti dirbti tarptautinėje institucijoje arba užsienio valstybės institucijoje;
 
-2) pačių prašymu atleisti iš pareigų ir išvykę kartu su sutuoktiniais, perkeltais, paskirtais arba išrinktais dirbti užsienyje.
+2) pačių prašymu atleisti iš pareigų ir išvykę kartu su sutuoktiniais arba partneriais, perkeltais, paskirtais arba išrinktais dirbti užsienyje.
 
-2. Žvalgybos pareigūno statusas gali būti atkuriamas per 3 mėnesius nuo darbo tarptautinėje institucijoje arba užsienio valstybės institucijoje pabaigos arba per 3 mėnesius po sutuoktinio perkėlimo laikotarpio pabaigos, arba per 3 mėnesius nuo prašymo atkurti žvalgybos pareigūno statusą pateikimo dienos, jeigu toks prašymas pateikiamas nepasibaigus sutuoktinio perkėlimo laikotarpiui.
+2. Žvalgybos pareigūno statusas gali būti atkuriamas per 3 mėnesius nuo darbo tarptautinėje institucijoje arba užsienio valstybės institucijoje pabaigos arba per 3 mėnesius po sutuoktinio arba partnerio perkėlimo laikotarpio pabaigos, arba per 3 mėnesius nuo prašymo atkurti žvalgybos pareigūno statusą pateikimo dienos, jeigu toks prašymas pateikiamas nepasibaigus sutuoktinio arba partnerio perkėlimo laikotarpiui.
+
+Straipsnio pakeitimai:
+[Nr. XV-740](../../pakeitimai/2025/XV-740.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00071
 
 39 straipsnis. Tarnybiniai pažymėjimai ir ženklai
 
@@ -886,31 +945,32 @@ Straipsnio dalies pakeitimai:
 2. Tarnybinio pažymėjimo ir ženklo formą, pažymėjimų ir ženklų išdavimo, saugojimo ir naudojimo tvarką nustato žvalgybos institucijos vadovas.
 
 AŠTUNTASIS SKIRSNIS
-TARNYBOS ŽVALGYBOS INSTITUCIJOJE SĄLYGOS
+TARNYBOS IR DARBO ŽVALGYBOS INSTITUCIJOJE SĄLYGOS
 
-40 straipsnis. Žvalgybos pareigūnams taikomi draudimai ir apribojimai
+Pakeistas skirsnio pavadinimas:
+[Nr. XV-740](../../pakeitimai/2025/XV-740.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00071
+
+40 straipsnis. Žvalgybos pareigūnams ir darbuotojams taikomi draudimai ir apribojimai
 
 1. Žvalgybos pareigūnui draudžiama:
 
-1) būti politinių partijų, politinių organizacijų nariu ar rėmėju;
+1) būti politinių organizacijų nariu ar rėmėju;
 
 2) būti įstatymų nustatyta tvarka uždraustos organizacijos nariu;
 
-3) dalyvauti politinių partijų ir politinių organizacijų susirinkimuose ar kitokiuose viešuose veiksmuose, kuriais reiškiamos politinės nuostatos ar politiniai reikalavimai arba kuriais tiesiogiai remiama politinė partija ar politinė organizacija;
+3) dalyvauti politinių organizacijų susirinkimuose ar kitokiuose viešuose veiksmuose, kuriais reiškiamos politinės nuostatos ar politiniai reikalavimai arba kuriais tiesiogiai remiama politinė organizacija;
 
 4) daryti politinius pareiškimus, sakyti kalbas, skelbti straipsnius, kuriuose viešai reiškiamas nesutikimas su demokratiškai išrinktos valstybės valdžios paskelbta ir vykdoma politika, viešai kelti politinius reikalavimus valstybės valdžiai;
 
-5) būti privataus ar viešojo juridinio asmens savininku, tikruoju nariu ar nariu komanditoriumi, skiriamu (renkamu) valdymo organų nariu, juridinio asmens steigėju ir dalyviu;
+5) būti įmonių, įstaigų ar organizacijų, išskyrus pelno nesiekiančius juridinius asmenis, valdymo organų nariu, jeigu šio straipsnio 4 dalyje nustatyta tvarka nebuvo gautas pritarimas, taip pat išskyrus atvejus, kai tai būtina žvalgybos institucijos vykdomai žvalgybinei veiklai;
 
-6) dirbti privačiuose ar viešuosiuose juridiniuose asmenyse pagal darbo ar civilinę sutartį, nesvarbu, ar už šį darbą mokamas atlygis, ar ne, taip pat gauti kitą atlyginimą, išskyrus atvejus, kai dirbama arba atlygis gaunamas žvalgybos institucijos interesais;
+6) dirbti samdomu darbuotoju, patarėju, ekspertu, konsultantu įmonėse, įstaigose, organizacijose ir kitose institucijose pagal darbo ar civilinę sutartį, taip pat gauti kitą, negu nustatyta šiame įstatyme, atlyginimą, išskyrus atvejus, kai dirbama arba atlygis gaunamas žvalgybos institucijos vykdomos žvalgybinės veiklos tikslu, taip pat išskyrus atlyginimą už pedagoginę ir kūrybinę, psichologo profesinę veiklą ar savanoriškos nenuolatinės karo tarnybos atlikimą, jeigu šio straipsnio 4 dalyje nustatyta tvarka buvo gautas pritarimas užsiimti atitinkama veikla;
 
 7) vykdyti ekonominę, ūkinę komercinę arba individualią veiklą;
 
-8) gauti pajamų iš nekilnojamojo ir kilnojamojo turto, piniginių lėšų, vertybinių popierių, pajų ir su jais susijusių sandorių, jeigu tai atliekama versliškai;
-Straipsnio punkto pakeitimai:
-[Nr. XIV-2392](../../pakeitimai/2023/XIV-2392.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25906
+8) valdyti pagal įgaliojimą kito asmens, išskyrus šeimos narį, partnerį ar jo šeimos narį, vertybinius popierius ar pajus (pagal įgaliojimą gali būti valdomi šeimos nario, partnerio ar jo šeimos nario vertybiniai popieriai ar pajai, jeigu šeimos nario, partnerio ar jo šeimos nario ir žvalgybos pareigūno vertybiniai popieriai ar pajai kartu nesuteikia 20 ar daugiau procentų balsų juridinio asmens dalyvių susirinkime), turėti vertybinių popierių, kurie suteikia 20 ar daugiau procentų balsų juridinio asmens dalyvių susirinkime;
 
-9) verstis žemės ūkio veikla ir miškininkyste;
+9) dalyvauti asociacijų ir kitų nepolitinių susivienijimų veikloje, jeigu šio straipsnio 4 dalyje nustatyta tvarka nebuvo gautas pritarimas;
 
 10) atstovauti kitų Lietuvos ir užsienio valstybių juridinių asmenų interesams;
 
@@ -924,15 +984,25 @@ Straipsnio punkto pakeitimai:
 
 15) priimti dovanas ar paslaugas arba jas teikti, jeigu tai gali sukelti viešųjų ir privačių interesų konfliktą.
 
-2. Žvalgybos pareigūnas ne tarnybos tikslais negali vykti į užsienio valstybes ar teritorijas, kuriose vyksta ginkluotas konfliktas, taip pat į kitas užsienio valstybes ar teritorijas, jeigu žvalgybos pareigūno buvimas jose galėtų pakenkti Lietuvos Respublikos nacionaliniam saugumui ar valstybės interesams. Žvalgybos pareigūnų vykimo į užsienio valstybes tvarką ir užsienio valstybių ar teritorijų, į kurias vykti žvalgybos pareigūnams negalima, sąrašus tvirtina žvalgybos institucijos vadovas.
+2. Žvalgybos pareigūnas ir darbuotojas ne tarnybos (darbo) tikslais negali vykti į užsienio valstybes ar teritorijas, kuriose vyksta ginkluotas konfliktas, taip pat į kitas užsienio valstybes ar teritorijas, jeigu žvalgybos pareigūno ar darbuotojo buvimas jose galėtų pakenkti Lietuvos Respublikos nacionaliniam saugumui ar valstybės interesams. Žvalgybos pareigūnų ir darbuotojų vykimo į užsienio valstybes ir teritorijas tvarką ir užsienio valstybių ar teritorijų, į kurias vykti žvalgybos pareigūnams ir darbuotojams negalima, sąrašus tvirtina žvalgybos institucijos vadovas.
 
-3. Žvalgybos pareigūnas žvalgybos institucijos vadovo pritarimu turi teisę:
+3. Darbuotojo padarytas šio straipsnio 2 dalyje nurodyto draudimo pažeidimas laikomas šiurkščiu darbuotojo darbo pareigų pažeidimu.
+
+4. Žvalgybos pareigūnas žvalgybos institucijos vadovo pritarimu, priimtu įvertinus grėsmę žvalgybos institucijos vidaus saugumui, dalykinei reputacijai ar pagrindą viešųjų ir privačių interesų konfliktui kilti, turi teisę:
 
 1) užsiimti kūrybine veikla, kurios rezultatams taikomas Lietuvos Respublikos autorių teisių ir gretutinių teisių įstatymas, taip pat pedagogine ar psichologo profesine veikla;
-Straipsnio punkto pakeitimai:
-[Nr. XIV-2392](../../pakeitimai/2023/XIV-2392.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25906
 
-2) dalyvauti asociacijų ir kitų nepolitinių susivienijimų veikloje.
+2) dalyvauti asociacijų ir kitų nepolitinių susivienijimų veikloje;
+
+3) būti pelno nesiekiančio juridinio asmens valdymo organo nariu;
+
+4) atlikti savanorišką nenuolatinę karo tarnybą;
+
+5) būti įmonių, įstaigų ar organizacijų valdymo organų nariu, dirbti samdomu darbuotoju, patarėju, ekspertu, konsultantu įmonėse, įstaigose, organizacijose ir kitose institucijose pagal darbo ar civilinę sutartį, taip pat gauti kitą, negu nustatyta šiame įstatyme, atlyginimą, kai tai būtina žvalgybos institucijos vykdomai žvalgybinei veiklai.
+TAR pastaba. 40 straipsnio 1 dalies 5, 6, 8 ir 9 punktuose, 2 ir 4 dalyse nurodyti draudimai ir apribojimai taikomi nuo 2026 m. vasario 1 d.
+
+Straipsnio pakeitimai:
+[Nr. XV-740](../../pakeitimai/2025/XV-740.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00071
 
 41 straipsnis. Žvalgybos pareigūnų ir darbuotojų veiklos ir saugumo garantijos
 Pakeistas straipsnio pavadinimas:
@@ -984,11 +1054,27 @@ Straipsnio dalies pakeitimai:
 
 3. Žvalgybos pareigūnams, pasiųstiems mokytis ar tobulinti kvalifikacijos, visą mokymosi ar kvalifikacijos tobulinimo laikotarpį garantuojamos einamos pareigos ir tarnybinis atlyginimas, paliekamos iki išsiuntimo turėtos aprūpinimo sąlygos.
 
-4. Pasiųstų mokytis ar tobulinti kvalifikacijos žvalgybos pareigūnų aprūpinimo sąlygas mokymosi ar kvalifikacijos tobulinimo laikotarpiu nustato Vyriausybė ar jos įgaliota institucija.
+4. Žvalgybos pareigūnams, pasiųstiems mokytis ar tobulinti kvalifikacijos, mokami Vyriausybės nustatyti dienpinigiai ir apmokamos kitos Vyriausybės nustatytos komandiruočių išlaidos, taip pat apmokamas mokymosi ar kvalifikacijos tobulinimo mokestis, užsienio kalbos mokėjimo lygio nustatymo, tarnybai būtinų sertifikatų išdavimo ar kvalifikacinių egzaminų, reikalingų jiems gauti, laikymo išlaidos.
 
-5. Jeigu žvalgybos pareigūnas pašalinamas iš mokslo, mokymo ar kitos įstaigos, į kurią buvo siųstas mokytis ar tobulinti kvalifikacijos arba atleidžiamas iš tarnybos šio įstatymo 53 straipsnio 1, 2, 3, 4, 5, 7, 8, 9, 10 ir 11 punktuose nustatytais pagrindais, jis privalo atlyginti su jo mokymu ar kvalifikacijos tobulinimu susijusias 3 paskutinių tarnybos metų išlaidas, jas lygiomis dalimis mažinant proporcingai kiekvieniems po mokymo ar kvalifikacijos tobulinimo ištarnautiems žvalgybos institucijoje metams. Su mokymu ir kvalifikacijos tobulinimu susijusios išlaidos neatlyginamos, jeigu žvalgybos pareigūnas negali tęsti tarnybos dėl ligos ar netekto dalyvumo (iki 2023 m. gruodžio 31 d. – darbingumo) arba dėl žvalgybos institucijos vadovo pripažintų svarbių ir nuo žvalgybos pareigūno valios nepriklausančių ir nepašalinamų priežasčių. Atlygintinų su mokymu ir kvalifikacijos tobulinimu susijusių išlaidų sudėtį ir jų apskaičiavimo tvarką nustato Valstybės saugumo departamento direktorius ir krašto apsaugos ministras bendru įsakymu.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-2392](../../pakeitimai/2023/XIV-2392.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25906
+5. Žvalgybos pareigūno prašymu mokymosi ar kvalifikacijos tobulinimo Lietuvos Respublikos teritorijoje laikotarpiu vietoj gyvenamojo ploto nuomos išlaidų žvalgybos institucijos vadovo sprendimu gali būti apmokamos kelionės iš faktinės gyvenamosios vietos į mokymosi vietą ir atgal kiekvieną mokymosi dieną išlaidos vykstant viešuoju ir ne viešuoju transportu, išskyrus lengvąjį automobilį taksi ir lengvąjį automobilį, kuriuo vykdoma keleivių vežimo už atlygį pagal užsakymą veikla.
+
+6. Kai mokymosi ar kvalifikacijos tobulinimo užsienio valstybėse laikotarpiu, atsižvelgiant į atstumą tarp apgyvendinimo ir mokymosi vietų ir nesant galimybės naudotis priimančiosios šalies transportavimo paslaugomis, būtina naudoti netarnybinį automobilį, žvalgybos institucijos vadovo ar jo įgalioto asmens sprendimu žvalgybos pareigūnui skiriama 0,39 Valstybės duomenų agentūros paskutinį kartą paskelbto šalies ūkio vidutinio mėnesinio bruto darbo užmokesčio per mėnesį dydžio mėnesinė išmoka, jeigu mokymosi laikotarpis ilgesnis kaip 30 kalendorinių dienų. Jeigu šis laikotarpis yra iki 30 kalendorinių dienų imtinai, apmokamos kelionės visų rūšių transporto priemonėmis vykstant viešuoju ir ne viešuoju transportu, išskyrus lengvąjį automobilį taksi ir lengvąjį automobilį, kuriuo vykdoma keleivių vežimo už atlygį pagal užsakymą veikla, išlaidos mokymosi reikmėms užsienio valstybių teritorijose, neviršijant vieno Valstybės duomenų agentūros paskutinį kartą paskelbto šalies ūkio vidutinio mėnesinio bruto darbo užmokesčio per mėnesį.
+
+7. Atsižvelgiant į žvalgybos pareigūno buvimo užsienio valstybėje trukmę ir nustatytą aprangos ir ekipuotės poreikį, žvalgybos pareigūnui apmokamos asmeninio krovinio gabenimo arba bagažo viršsvorio išlaidos.
+
+8. Užsienio valstybėse esančių mokymo institucijų mokymosi ar kvalifikacijos tobulinimo programoje numatytų ilgesnių kaip savaitės trukmės atostogų metu, taip pat žvalgybos pareigūnams jų prašymu suteikus atostogas, kai atsiranda svarbių šeiminių aplinkybių (tėvų (įtėvių), vaikų (įvaikių), brolių (įbrolių), seserų (įseserių), sutuoktinio (sugyventinio), išlaikytinių sunki liga ar mirtis, vaiko (vaikų) gimimas), apmokamos kelionės į Lietuvos Respubliką ir atgal bei kelionės draudimo išlaidos atostogų laikotarpiu. Už dienas, išbūtas Lietuvos Respublikoje, dienpinigiai nemokami.
+
+9. Jeigu žvalgybos pareigūnų mokymosi ar kvalifikacijos tobulinimo užsienio valstybėse laikotarpis ilgesnis negu 6 mėnesiai ir užsienio mokymo įstaigos rekomenduoja šeimos nariams vykti kartu, žvalgybos pareigūnų prašymu apmokamos jų šeimos narių kelionės ir kelionės draudimo išlaidos. Kartu su žvalgybos pareigūnu neišvykusiems šeimos nariams žvalgybos pareigūno prašymu apmokamos jų vienos kelionės pas žvalgybos pareigūną ir atgal į Lietuvos Respubliką ir kelionės draudimo išlaidos, jeigu žvalgybos pareigūnas mokosi ilgiau negu 6 mėnesius, bet ne ilgiau negu 18 mėnesių, taip pat apmokamos jų dviejų kelionių pas žvalgybos pareigūną ir atgal į Lietuvos Respubliką ir kelionės draudimo išlaidos, jeigu žvalgybos pareigūnas mokosi ilgiau negu 18 mėnesių.
+
+10. Su mokymusi ar kvalifikacijos tobulinimu susijusios išlaidos apmokamos iš žvalgybos institucijai numatytų valstybės biudžeto asignavimų. Žvalgybos institucijos asignavimų valdytojo vadovas, atsižvelgdamas į žvalgybos pareigūnų aprūpinimo mokymosi ar kvalifikacijos tobulinimo užsienio valstybėse laikotarpiu sąlygas, nustato dienpinigių ir gyvenamojo ploto nuomos išlaidų dydžius, neviršydamas Vyriausybės nustatytų maksimalių dienpinigių dydžių ir gyvenamojo ploto nuomos tose valstybėse išlaidų normų, taip pat kitų šiame straipsnyje nurodytų išlaidų apmokėjimo tvarką. Šiame straipsnyje nurodytos išlaidos neapmokamos, jeigu jas apmoka užsienio valstybė. Jeigu šiame straipsnyje nurodytas išlaidas užsienio valstybė apmoka iš dalies, apmokamos tos išlaidos, kurių neapmoka užsienio valstybė.
+
+11. Žvalgybos pareigūnas, kuriam iki atleidimo iš tarnybos žvalgybos institucijoje (kai įgyjama teisė į pareigūnų ir karių valstybinę pensiją už tarnybą ir sukanka šio įstatymo 45 straipsnio 1 dalyje nustatytas amžius) liko ne daugiau kaip 4 metai, jo prašymu ne ilgesniam kaip 12 mėnesių (nepertraukiamų ar dalimis) per 4 metus laikotarpiui žvalgybos institucijos vadovo nustatyta tvarka siunčiamas įgyti profesinį parengimą, tobulinti kvalifikacijos ar mokytis integracijos į darbo rinką tikslu. Šiuo laikotarpiu jam mokamas tarnybinis atlyginimas, paliekamos iki išsiuntimo turėtos aprūpinimo sąlygos, apmokamas profesinio parengimo, kvalifikacijos tobulinimo ar mokymosi (dalyvio) mokestis, registravimosi išlaidos, kelionės į profesinio parengimo, kvalifikacijos tobulinimo ar mokymosi vietą ir atgal viešuoju ir ne viešuoju transportu, išskyrus lengvąjį automobilį taksi ir lengvąjį automobilį, kuriuo vykdoma keleivių vežimo už atlygį pagal užsakymą veikla, išlaidos. Žvalgybos pareigūno prašymu apmokamos gyvenamojo ploto nuomos išlaidos – ne didesnės, negu Vyriausybės nustatyta gyvenamojo ploto nuomos išlaidų Lietuvos Respublikoje norma, arba kelionės iš faktinės gyvenamosios vietos į mokymosi vietą ir atgal kiekvieną mokymosi dieną išlaidos vykstant viešuoju ir ne viešuoju transportu, išskyrus lengvąjį automobilį taksi ir lengvąjį automobilį, kuriuo vykdoma keleivių vežimo už atlygį pagal užsakymą veikla. Apmokamos išlaidos negali viršyti Lietuvos Respublikos užimtumo įstatyme nustatytų kvalifikacijai įgyti, tobulinti ar kompetencijai įgyti dydžių. Jeigu žvalgybos pareigūnas siunčiamas mokytis ir kvalifikacijos įgyti, ir kvalifikacijos tobulinti, ir kompetencijos įgyti, įskaitant aukštą pridėtinę vertę kuriančios kvalifikacijos tobulinimą ar kompetencijos įgyjimą, bendra visų apmokamų išlaidų suma negali viršyti Užimtumo įstatyme nustatyto kvalifikacijai įgyti dydžio. Jeigu žvalgybos pareigūnas siunčiamas mokytis ir kvalifikacijos įgyti, ir kvalifikacijos tobulinti, ir kompetencijos įgyti, įskaitant aukštą pridėtinę vertę kuriančios kvalifikacijos tobulinimą ar kompetencijos įgyjimą, ir aukštą pridėtinę vertę kuriančios kvalifikacijos įgyti, bendra visų apmokamų išlaidų suma negali viršyti Užimtumo įstatyme nustatyto aukštą pridėtinę vertę kuriančiai kvalifikacijai įgyti dydžio. Šioje dalyje nurodytos išlaidos neapmokamos žvalgybos pareigūnui dalyvaujant užimtumo rėmimo priemonėse, jeigu jos apmokamos iš užimtumo rėmimo politiką įgyvendinančios įstaigos lėšų.
+
+12. Kelionės kiekvieną mokymosi dieną išlaidų apmokėjimo tvarką, taip pat mažiausią ir didžiausią atstumą, kuriuos nuvažiavus per dieną apmokamos kelionės išlaidos, ir kelionės ne viešuoju transportu vieno kilometro apmokamų išlaidų dydį nustato žvalgybos institucijos asignavimų valdytojo vadovas.
+TAR pastaba. 43 straipsnio 4–10 dalyse nurodytos garantijos taikomos ir pagal iki 2026 m. sausio 31 d. galiojusį teisinį reguliavimą pasiųstiems mokytis ar tobulinti kvalifikacijos žvalgybos pareigūnams.
+
+Straipsnio pakeitimai:
+[Nr. XV-740](../../pakeitimai/2025/XV-740.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00071
 
 44 straipsnis. Žvalgybos pareigūnų rezervas
 
@@ -1015,9 +1101,13 @@ Straipsnio pakeitimai:
 
 45 straipsnis. Tarnybos žvalgybos institucijose laikas ir trukmė
 
-1. Žvalgybos pareigūnai tarnauja žvalgybos institucijoje iki sulaukia 55 metų.
+1. Žvalgybos pareigūnai tarnauja žvalgybos institucijoje iki sulaukia 55 metų. Šis reikalavimas netaikomas žvalgybos institucijos direktoriui ir jo pavaduotojams.
+Straipsnio dalies pakeitimai:
+[Nr. XV-740](../../pakeitimai/2025/XV-740.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00071
 
-2. Atsižvelgdamas į žvalgybos institucijos poreikius ir žvalgybos pareigūno prašymą, žvalgybos institucijos vadovas gali pratęsti tarnybos laiką, iki žvalgybos pareigūnui sukaks senatvės pensijos amžius.
+2. Atsižvelgdamas į žvalgybos institucijos poreikius ir žvalgybos pareigūno prašymą, žvalgybos institucijos vadovas gali pratęsti tarnybos laiką, iki žvalgybos pareigūnui sukaks socialinio draudimo senatvės pensijos amžius.
+Straipsnio dalies pakeitimai:
+[Nr. XV-740](../../pakeitimai/2025/XV-740.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00071
 
 3. Žvalgybos pareigūnų paros ir suminė savaitės tarnybos trukmė nėra apribota ir priklauso nuo tarnybos poreikių, tačiau garantuojama 11 valandų kasdienio nepertraukiamojo poilsio tarp darbo dienų trukmė ir 35 valandų nepertraukiamojo poilsio per 7 paeiliui einančių dienų laikotarpį trukmė, o jeigu žvalgybos pareigūno darbo dienos (pamainos) trukmė yra 24 valandos, – 24 valandų nepertraukiamojo poilsio tarp darbo dienų (pamainų) trukmė. Esant tarnybiniam būtinumui, kai reikia užtikrinti tarnybinių užduočių įvykdymą, žvalgybos pareigūnui gali būti pavesta vykdyti užduotis jam priklausančio nepertraukiamojo poilsio metu, už šį laiką kompensuojant laisvu nuo tarnybos laiku žvalgybos institucijos vadovo nustatyta tvarka.
 Straipsnio dalies pakeitimai:
@@ -1044,10 +1134,11 @@ Straipsnio dalies naikinimas:
 3. Turto, pajamų ir privačių interesų deklaracijos pildomos, tikrinamos ir saugomos įstatymų ir kitų teisės aktų nustatyta tvarka.
 
 DEVINTASIS SKIRSNIS
-PRIEVARTOS IR TARNYBINIŲ ŠAUNAMŲJŲ GINKLŲ NAUDOJIMAS
+PRIEVARTOS IR TARNYBINIŲ ŠAUNAMŲJŲ GINKLŲ, SPROGMENŲ IR SPROGSTAMŲJŲ MEDŽIAGŲ NAUDOJIMAS
 
 Pakeistas skirsnio pavadinimas:
 [Nr. XIII-674](../../pakeitimai/2017/XIII-674.md), 2017-10-12, paskelbta TAR 2017-10-23, i. k. 2017-16704
+[Nr. XV-740](../../pakeitimai/2025/XV-740.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00071
 
 48 straipsnis. Prievartos priemonės ir jų naudojimo sąlygos
 
@@ -1091,7 +1182,9 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XIV-3143](../../pakeitimai/2024/XIV-3143.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20385
 
-6. Žvalgybos pareigūnas, panaudojęs psichinę ar fizinę prievartą ir taip sukėlęs pavojų asmens gyvybei ar sveikatai, turi suteikti asmeniui reikalingą neatidėliotiną medicinos ar kitą būtinąją pagalbą ir imtis kitų reikalingų priemonių pavojingiems savo veiksmų padariniams pašalinti. Apie žvalgybos pareigūno panaudotą fizinę ar psichinę prievartą, jeigu tai lėmė asmens mirtį arba sveikatos sutrikdymą, nedelsiant pranešama žvalgybos institucijos vadovui ir prokurorui.
+6. Žvalgybos pareigūnas, panaudojęs psichinę ar fizinę prievartą ir taip sukėlęs pavojų asmens gyvybei ar sveikatai, turi suteikti asmeniui reikalingą neatidėliotiną medicinos ar kitą būtinąją pagalbą ir imtis kitų reikalingų priemonių pavojingiems savo veiksmų padariniams pašalinti. Apie žvalgybos pareigūno panaudotą fizinę ar psichinę prievartą, jeigu tai lėmė asmens mirtį arba sveikatos sutrikimą, nedelsiant pranešama žvalgybos institucijos vadovui ir prokurorui.
+Straipsnio dalies pakeitimai:
+[Nr. XV-740](../../pakeitimai/2025/XV-740.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00071
 
 7. Žvalgybos pareigūnai turi būti specialiai parengti ir reguliariai tikrinami, ar jie geba veikti situacijomis, susijusiomis su psichinės ar fizinės prievartos naudojimu. Žvalgybos pareigūnų parengimo ir tikrinimo tvarką nustato Vyriausybė.
 
@@ -1100,11 +1193,9 @@ Straipsnio punkto pakeitimai:
 Straipsnio pakeitimai:
 [Nr. XIII-674](../../pakeitimai/2017/XIII-674.md), 2017-10-12, paskelbta TAR 2017-10-23, i. k. 2017-16704
 
-49 straipsnis. Tarnybinių šaunamųjų ginklų naudojimas
+49 straipsnis. Tarnybinių šaunamųjų ginklų, sprogmenų ir sprogstamųjų medžiagų naudojimas
 
-1. Tarnybinis šaunamasis ginklas gali būti panaudotas tik išimtiniais atvejais, kai tai neišvengiamai būtina ir tada, kai psichinė ar fizinė prievarta buvo neveiksminga arba kyla neišvengiamas pavojus asmens gyvybei, sveikatai arba aviacijos saugumui, Lietuvos Respublikos valstybės sienos apsaugai, Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbioms įmonėms, Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbiems įrenginiams ir turtui, kitiems žvalgybos pareigūno saugomiems objektams arba nusikalstamų veikų užkardymui.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-3143](../../pakeitimai/2024/XIV-3143.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20385
+1. Tarnybinis šaunamasis ginklas, sprogmenys ir sprogstamosios medžiagos gali būti panaudoti tik išimtiniais atvejais, kai tai neišvengiamai būtina, ir tada, kai psichinė ar fizinė prievarta buvo neveiksminga arba kyla neišvengiamas pavojus asmens gyvybei, sveikatai arba aviacijos saugumui, Lietuvos Respublikos valstybės sienos apsaugai, Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbioms įmonėms, Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbiems įrenginiams ir turtui, kitiems žvalgybos pareigūno saugomiems objektams, arba nusikalstamoms veikoms užkardyti.
 
 2. Žvalgybos pareigūnas turi teisę panaudoti tarnybinį šaunamąjį ginklą prieš asmenis šiais atvejais:
 
@@ -1116,7 +1207,15 @@ Straipsnio dalies pakeitimai:
 
 4) sulaikydamas transporto priemonę vairuojantį asmenį, jeigu jos vairuotojas savo veiksmais sudaro neišvengiamą pavojų žvalgybos pareigūno arba kito asmens gyvybei.
 
-3. Žvalgybos pareigūnas, nesukeldamas tiesioginio pavojaus asmens gyvybei, turi teisę panaudoti tarnybinį šaunamąjį ginklą prieš gyvūną, laivą arba transporto priemonę, kai kyla neišvengiamas pavojus žvalgybos pareigūno ar kitų asmenų gyvybei ar sveikatai. Žvalgybos pareigūnas, nesukeldamas tiesioginio pavojaus asmens gyvybei, taip pat turi teisę panaudoti tarnybinį šaunamąjį ginklą prieš orlaivį, autonomiškai arba nuotoliniu būdu valdomą objektą, judantį oru, žemės, vandens paviršiumi arba po vandeniu, šiais atvejais:
+3. Žvalgybos pareigūnas turi teisę panaudoti sprogmenis ir sprogstamąsias medžiagas:
+
+1) šio straipsnio 2 dalies 2 punkte nustatytu atveju;
+
+2) taikydamas išorės rizikos veiksnių, pavojų ir grėsmių šalinimo priemones;
+
+3) naikindamas žvalgybos institucijos disponuojamą įslaptintą informaciją ar žvalgybos institucijos valdomą ir naudojamą turtą, jeigu kyla reali grėsmė, kad įslaptinta informacija ar turtas gali būti perimti, prarasti ar atskleisti ir taip padaryta žala nacionalinio saugumo interesams.
+
+4. Žvalgybos pareigūnas, nesukeldamas tiesioginio pavojaus asmens gyvybei, turi teisę panaudoti tarnybinį šaunamąjį ginklą, sprogmenis ir sprogstamąsias medžiagas prieš gyvūną, laivą arba transporto priemonę, kai kyla neišvengiamas pavojus žvalgybos pareigūno ar kitų asmenų gyvybei ar sveikatai. Žvalgybos pareigūnas, nesukeldamas tiesioginio pavojaus asmens gyvybei, taip pat turi teisę panaudoti tarnybinį šaunamąjį ginklą, sprogmenis ir sprogstamąsias medžiagas prieš orlaivį, autonomiškai arba nuotoliniu būdu valdomą objektą, judantį oru, žemės, vandens paviršiumi arba po vandeniu, šiais atvejais:
 
 1) kai kyla neišvengiamas pavojus žvalgybos pareigūno ar kitų asmenų gyvybei ar sveikatai;
 
@@ -1124,26 +1223,25 @@ Straipsnio dalies pakeitimai:
 
 3) užkirsdamas kelią nusikalstamoms veikoms, taip pat kai būtina pašalinti orlaivio, autonomiškai arba nuotoliniu būdu valdomo objekto, judančio oru, žemės, vandens paviršiumi arba po vandeniu, keliamą pavojų aviacijos saugumui, Lietuvos Respublikos valstybės sienos apsaugai, Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbioms įmonėms, Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbiems įrenginiams ir turtui ar kitiems jo saugomiems objektams.
 
-Straipsnio dalies pakeitimai:
-[Nr. XIV-2392](../../pakeitimai/2023/XIV-2392.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25906
-[Nr. XIV-3143](../../pakeitimai/2024/XIV-3143.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20385
+5. Žvalgybos pareigūnas, ketindamas naudoti tarnybinį šaunamąjį ginklą, sprogmenis ir sprogstamąsias medžiagas, privalo įspėti apie tokį ketinimą, suteikdamas asmeniui galimybę įvykdyti teisėtus reikalavimus, išskyrus atvejus, kai delsimas kelia neišvengiamą pavojų žvalgybos pareigūno ar kito asmens gyvybei ar sveikatai arba toks įspėjimas yra neįmanomas.
 
-4. Žvalgybos pareigūnas, ketindamas naudoti tarnybinį šaunamąjį ginklą, privalo įspėti apie tokį ketinimą, suteikdamas asmeniui galimybę įvykdyti teisėtus reikalavimus, išskyrus atvejus, kai delsimas kelia neišvengiamą pavojų žvalgybos pareigūno ar kito asmens gyvybei ar sveikatai arba toks įspėjimas yra neįmanomas.
+6. Žvalgybos pareigūnas, nesukeldamas pavojaus įstatymų saugomoms vertybėms, turi teisę iššauti iš tarnybinio šaunamojo ginklo, kai būtina duoti pavojaus signalą, išsikviesti pagalbą.
 
-5. Žvalgybos pareigūnas, nesukeldamas pavojaus įstatymų saugomoms vertybėms, turi teisę iššauti iš tarnybinio šaunamojo ginklo, kai būtina duoti pavojaus signalą, išsikviesti pagalbą.
+7. Kai neišvengiamo pavojaus žvalgybos pareigūno ar kitų asmenų gyvybei ar sveikatai nėra, tarnybinį šaunamąjį ginklą, sprogmenis ir sprogstamąsias medžiagas panaudoti draudžiama:
 
-6. Kai neišvengiamo pavojaus žvalgybos pareigūno ar kitų asmenų gyvybei ar sveikatai nėra, tarnybinį šaunamąjį ginklą panaudoti draudžiama:
-
-1) žmonių susibūrimo vietose, jeigu dėl to gali nukentėti pašaliniai asmenys, išskyrus šio straipsnio 2 dalies 1 punkte nurodytą atvejį;
+1) žmonių susibūrimo vietose, jeigu dėl to gali nukentėti pašaliniai asmenys;
 
 2) statiniuose (įskaitant patalpas), kuriuose (kuriose) yra sprogstamųjų medžiagų, lengvai užsidegančių medžiagų, galinčių sukelti pavojų asmens gyvybei bei sveikatai ar visuomenės saugumui.
 
-7. Žvalgybos pareigūnas, panaudojęs tarnybinį šaunamąjį ginklą ir taip sukėlęs pavojų asmens gyvybei ar sveikatai, asmeniui turi suteikti reikalingą neatidėliotiną medicinos ar kitą būtinąją pagalbą ir imtis kitų reikalingų priemonių pavojingiems savo veiksmų padariniams pašalinti. Apie žvalgybos pareigūno panaudotą tarnybinį šaunamąjį ginklą, jeigu tai lėmė asmens mirtį arba sveikatos sutrikdymą, nedelsiant pranešama žvalgybos institucijos vadovui ir prokurorui.
+8. Žvalgybos pareigūnas, panaudojęs tarnybinį šaunamąjį ginklą, sprogmenis ar sprogstamąsias medžiagas ir taip sukėlęs pavojų asmens gyvybei ar sveikatai, asmeniui turi suteikti reikalingą neatidėliotiną medicinos ar kitą būtinąją pagalbą ir imtis kitų reikalingų priemonių pavojingiems savo veiksmų padariniams pašalinti. Apie žvalgybos pareigūno panaudotą tarnybinį šaunamąjį ginklą, sprogmenis ar sprogstamąsias medžiagas, jeigu tai lėmė asmens mirtį arba sveikatos sutrikimą, nedelsiant pranešama žvalgybos institucijos vadovui ir prokurorui.
 
-8. Žvalgybos pareigūnai turi būti specialiai parengti ir reguliariai tikrinami, ar jie geba veikti situacijomis, susijusiomis su šaunamojo ginklo naudojimu. Žvalgybos pareigūnų parengimo ir tikrinimo tvarką nustato Vyriausybė.
+9. Žvalgybos pareigūnai turi būti specialiai parengti ir reguliariai tikrinami, ar jie geba veikti situacijomis, susijusiomis su šaunamojo ginklo naudojimu. Žvalgybos pareigūnų parengimo ir tikrinimo tvarką nustato Vyriausybė.
+
+10. Žvalgybos pareigūnai, kurie vykdydami savo funkcijas turi teisę panaudoti sprogmenis ar sprogstamąsias medžiagas, turi būti išklausę mokymo kursus, kurių programas Lietuvos Respublikos sprogmenų apyvartos kontrolės įstatymo pagrindu tvirtina Lietuvos policijos generalinis komisaras, ir turėti tai patvirtinantį pažymėjimą.
 
 Straipsnio pakeitimai:
 [Nr. XIII-674](../../pakeitimai/2017/XIII-674.md), 2017-10-12, paskelbta TAR 2017-10-23, i. k. 2017-16704
+[Nr. XV-740](../../pakeitimai/2025/XV-740.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00071
 
 DEŠIMTASIS SKIRSNIS
 ŽVALGYBOS PAREIGŪNŲ PERKĖLIMAS Į KITAS PAREIGAS, NUŠALINIMAS NUO PAREIGŲ, ATLEIDIMAS IŠ TARNYBOS
@@ -1180,7 +1278,9 @@ DEŠIMTASIS SKIRSNIS
 
 7. Kai yra tarnybinė būtinybė ir kai valstybės ar savivaldybių institucijų ar įstaigų vadovai šį klausimą suderina, žvalgybos institucijos vadovo įsakymu žvalgybos pareigūnas jo rašytiniu sutikimu gali būti laikinai perkeltas iš žvalgybos institucijos į karjeros valstybės tarnautojo pareigas kitoje valstybės ar savivaldybės institucijoje ar įstaigoje, jeigu žvalgybos pareigūnas atitinka Lietuvos Respublikos valstybės tarnybos įstatyme nustatytus priėmimo į valstybės tarnautojo pareigas bendruosius reikalavimus ir pareigybės, į kurią jis perkeliamas, aprašyme nustatytus specialiuosius reikalavimus, laikotarpiui iki 3 metų. Kai yra tarnybinė būtinybė, šis terminas, valstybės ar savivaldybės institucijų ar įstaigų vadovams suderinus, gali būti pratęsiamas iki 2 metų. Perkėlimo laikotarpiu valstybės ar savivaldybės institucija ar įstaiga, į kurią žvalgybos pareigūnas perkeltas, moka žvalgybos pareigūnui ne mažesnį negu šiame įstatyme nustatytą tarnybinį atlyginimą, skaičiuojamą pagal iki perkėlimo eitoms žvalgybos pareigūno pareigoms nustatytą pareiginės algos koeficientą.
 
-8. Žvalgybos pareigūno laikino perkėlimo į šio straipsnio 5, 6 ir 7 dalyse nurodytas pareigas ar tarnybą laikas įskaitomas į žvalgybos pareigūno tarnybos stažą. Perkėlimo laikotarpiu jam paliekamas iki perkėlimo turėtas kario laipsnis ar tarnybinis rangas, taikomi visi šiame įstatyme žvalgybos pareigūnams nustatyti draudimai, apribojimai ir garantijos, o pasibaigus jo perkėlimo laikotarpiui, garantuojamos eitos arba kitos lygiavertės žvalgybos pareigūno pareigos, o jeigu tokios galimybės nėra, kitos žemesnės žvalgybos pareigūno pareigos.
+8. Žvalgybos pareigūno laikino perkėlimo į šio straipsnio 5, 6 ir 7 dalyse nurodytas pareigas ar tarnybą laikas įskaitomas į žvalgybos pareigūno tarnybos stažą. Perkėlimo laikotarpiu jam paliekamas iki perkėlimo turėtas kario laipsnis ar tarnybinis rangas, taikomi visi šiame įstatyme žvalgybos pareigūnams nustatyti draudimai, apribojimai, garantijos ir tarnybinės veiklos vertinimo tvarka. Žvalgybos pareigūnų, laikinai perkeltų į šio straipsnio 7 dalyje nurodytas pareigas, tarnybinės veiklos vertinimą taip pat atlieka valstybės ar savivaldybės institucija ar įstaiga, mutatis mutandis taikydama Valstybės tarnybos įstatymo nuostatas dėl tarnybinės veiklos vertinimo. Jeigu laikino perkėlimo laikotarpiu žvalgybos pareigūnui sueina šio įstatymo 3 priede nustatytas laikotarpis šio įstatymo 64 straipsnio 20 dalyje nustatytai išmokai gauti, šią išmoką moka žvalgybos institucija, pasibaigus žvalgybos pareigūno perkėlimo laikotarpiui. Pasibaigus žvalgybos pareigūno perkėlimo laikotarpiui, jam garantuojamos eitos arba kitos lygiavertės žvalgybos pareigūno pareigos, o jeigu tokios galimybės nėra, kitos žemesnės žvalgybos pareigūno pareigos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-740](../../pakeitimai/2025/XV-740.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00071
 
 Straipsnio pakeitimai:
 [Nr. XIV-2392](../../pakeitimai/2023/XIV-2392.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25906
@@ -1247,9 +1347,10 @@ Straipsnio dalies pakeitimai:
 
 12) kai paaiškėja, kad jis negali atlikti pareigų dėl sveikatos būklės esant medicinos išvadai, ir nėra galimybės perkelti jį į kitas jo sveikatos būklę atitinkančias pareigas;
 
-13) žvalgybos institucijos vadovo valia, kai jis yra laikinai nedarbingas daugiau kaip 120 kalendorinių dienų iš eilės arba daugiau kaip 140 kalendorinių dienų per paskutinius 12 mėnesių ir jeigu laikinasis nedarbingumas nesusijęs su sveikatos sutrikdymu, atsiradusiu einant tarnybines pareigas ar dėl tarnybos;
+13) žvalgybos institucijos vadovo valia, kai jis yra laikinai nedarbingas daugiau kaip 120 kalendorinių dienų iš eilės arba daugiau kaip 140 kalendorinių dienų per paskutinius 12 mėnesių ir jeigu laikinasis nedarbingumas nesusijęs su sveikatos sutrikimu, atsiradusiu einant tarnybines pareigas ar dėl tarnybos;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-2392](../../pakeitimai/2023/XIV-2392.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25906
+[Nr. XV-740](../../pakeitimai/2025/XV-740.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00071
 
 14) kai panaikinama pareigybė dėl žvalgybos institucijos likvidavimo;
 Straipsnio punkto pakeitimai:
@@ -1301,13 +1402,18 @@ Straipsnio dalies pakeitimai:
 
 55 straipsnis. Žvalgybos pareigūno atleidimas iš tarnybos paties prašymu
 
-1. Žvalgybos pareigūnas turi teisę nutraukti tarnybą savo noru, žvalgybos institucijos vadovui pateikęs prašymą ne vėliau kaip prieš 14 kalendorinių dienų. Žvalgybos pareigūnas atleidžiamas prašyme nurodytą dieną.
+1. Žvalgybos pareigūnas turi teisę nutraukti tarnybą savo noru, žvalgybos institucijos vadovui pateikęs prašymą ne vėliau kaip prieš 20 darbo dienų. Žvalgybos pareigūnas atleidžiamas prašyme nurodytą dieną.
 
-2. Jeigu žvalgybos institucijos vadovas sutinka, žvalgybos pareigūnas gali būti atleistas ir sutartis su juo nutraukta anksčiau, negu nustatyta šio straipsnio 1 dalyje.
+2. Vyriausybei nusprendus, kad būtina imtis krizės valdymo veiksmų dėl situacijos, keliančios grėsmę Lietuvos Respublikos nacionalinio saugumo interesams, arba įvedus nepaprastąją padėtį (nepriklausomai nuo to, ar nepaprastoji padėtis įvesta visoje valstybės teritorijoje, ar jos dalyje), arba paskelbus mobilizaciją (nepriklausomai nuo to, visuotinę ar dalinę) ir jeigu Lietuvos Respublikos mobilizacijos ir priimančiosios šalies paramos įstatyme nenustatyta kitaip, žvalgybos pareigūnas turi teisę nutraukti tarnybą savo noru, žvalgybos institucijos vadovui pateikęs prašymą ne vėliau kaip prieš 40 darbo dienų. Jeigu žvalgybos pareigūnas paskirtas vieninteliu neveiksnaus asmens globėju ar ribotai veiksnaus asmens rūpintoju arba turi slaugyti asmenį su sunkia negalia (artimą giminaitį) ir nėra kitų asmenų, galinčių pasirūpinti asmeniu su sunkia negalia, ar žvalgybos pareigūnas vienas augina vaiką (įvaikį) iki 14 metų arba vaiką (įvaikį) su negalia iki 18 metų, taikomas 20 darbo dienų prašymo nutraukti tarnybą savo noru pateikimo terminas.
 
-3. Žvalgybos pareigūnas turi teisę atšaukti prašymą nutraukti tarnybą savo noru ne vėliau kaip per 3 darbo dienas nuo prašymo pateikimo dienos.
+3. Jeigu žvalgybos institucijos vadovas sutinka, žvalgybos pareigūnas gali būti atleistas ir sutartis su juo nutraukta anksčiau, negu nustatyta šio straipsnio 1 dalyje.
 
-4. Jeigu yra atliekamas tarnybinio nusižengimo tyrimas, žvalgybos pareigūnas gali būti atleidžiamas tik baigus tyrimą, per 3 darbo dienas nuo tyrimo pabaigos.
+4. Žvalgybos pareigūnas turi teisę atšaukti prašymą nutraukti tarnybą savo noru ne vėliau kaip per 3 darbo dienas nuo prašymo pateikimo dienos.
+
+5. Jeigu yra atliekamas tarnybinio nusižengimo tyrimas, žvalgybos pareigūnas gali būti atleidžiamas tik baigus tyrimą, per 3 darbo dienas nuo tyrimo pabaigos.
+
+Straipsnio pakeitimai:
+[Nr. XV-740](../../pakeitimai/2025/XV-740.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00071
 
 56 straipsnis. Žvalgybos pareigūno atleidimas iš tarnybos šalių susitarimu
 
@@ -1330,7 +1436,11 @@ Straipsnio punkto pakeitimai:
 
 4) žvalgybos institucijos medaliu ar pasižymėjimo ženklu;
 
-5) krašto apsaugos sistemos medaliu.
+5) krašto apsaugos sistemos medaliu;
+
+6) vardiniu ginklu.
+Papildyta straipsnio punktu:
+[Nr. XV-740](../../pakeitimai/2025/XV-740.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00071
 
 2. Už ypatingus nuopelnus tarnyboje žvalgybos pareigūnai gali būti pristatomi valstybiniams apdovanojimams.
 
@@ -1461,7 +1571,10 @@ Straipsnio dalies pakeitimai:
 
 4. Tarnybinis patikrinimas negali būti vykdomas ilgiau kaip 3 mėnesius, neįskaitant laiko, kurį žvalgybos pareigūnas nebuvo tarnyboje dėl laikinojo nedarbingumo arba dėl atostogų.
 
-5. Kai paaiškėja, kad tarnybinis nusižengimas turi nusikalstamos veikos požymių, tarnybinis patikrinimas sustabdomas ir tarnybinio patikrinimo medžiaga perduodama institucijai, kompetentingai tirti atitinkamas nusikalstamas veikas. Jeigu atsisakoma pradėti baudžiamąjį procesą ar asmuo atleidžiamas nuo baudžiamosios atsakomybės, tarnybinis patikrinimas tęsiamas šiame straipsnyje nustatyta tvarka.
+5. Kai paaiškėja, kad tarnybinis nusižengimas turi nusikalstamos veikos ar administracinio nusižengimo požymių, tarnybinis patikrinimas sustabdomas ir tarnybinio patikrinimo medžiaga perduodama institucijai, kompetentingai tirti atitinkamas nusikalstamas veikas ar administracinius nusižengimus. Jeigu atsisakoma pradėti baudžiamąjį procesą ar administracinio nusižengimo teiseną ar pasibaigia baudžiamasis procesas ar administracinio nusižengimo teisena, tarnybinis patikrinimas tęsiamas šiame straipsnyje nustatyta tvarka. Kai žvalgybos pareigūno veika turi savarankiško tarnybinio nusižengimo ar pareigūno vardą žeminančios veikos požymių, pagal kuriuos galima šį tarnybinį nusižengimą ar pareigūno vardo pažeminimą atriboti nuo nusikalstamos veikos ar administracinio nusižengimo ir savarankiškai ištirti, tarnybinis patikrinimas tęsiamas neatsižvelgiant į baudžiamojo proceso ar administracinio nusižengimo teisenos eigą.
+TAR pastaba. 60 straipsnio 5 dalies nuostatos taikomos tarnybiniams patikrinimams, pradėtiems pagal iki 2026 m. sausio 31 d. galiojusį teisinį reguliavimą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-740](../../pakeitimai/2025/XV-740.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00071
 
 6. Tarnybinė nuobauda turi būti paskiriama ne vėliau kaip per vieną mėnesį nuo tarnybinio nusižengimo paaiškėjimo dienos, neįskaitant laiko, kurį žvalgybos pareigūnas nebuvo tarnyboje dėl laikinojo nedarbingumo arba dėl atostogų. Tarnybinė nuobauda neskiriama, jeigu nuo tarnybinio nusižengimo padarymo dienos praėjo 3 metai.
 Straipsnio dalies pakeitimai:
@@ -1598,7 +1711,9 @@ TRYLIKTASIS SKIRSNIS
 
 2. Žvalgybos institucijos vadovas patvirtina žvalgybos institucijos žvalgybos pareigūnų tarnybos apmokėjimo sistemą (toliau – tarnybos apmokėjimo sistema), kurioje detalizuojami žvalgybos institucijos pareigybių sąraše esančių pareigybių pareiginės algos koeficiento, viršijančio šio įstatymo 2 priede nustatytą pareiginės algos koeficientą, dydžio nustatymo kriterijai (suteiktas tarnybinis rangas ar kario laipsnis, išsilavinimas, profesinio darbo patirtis, veiklos sudėtingumas, darbo krūvis, atsakomybės lygis, papildomų įgūdžių ar žinių, svarbių einamoms pareigoms, turėjimas ir pan.) ir, atsižvelgiant į nurodytus kriterijus, nustatomi didžiausi pareiginės algos koeficientų dydžiai, konkrečiai pareigybei nustatyti pareiginės algos koeficientų intervalai, priemokų skyrimo tvarka ir dydžiai. Žvalgybos pareigūno pareiginės algos didžiausias koeficientas negali viršyti žvalgybos institucijos vadovo pareiginės algos koeficiento dydžio, nustatyto šio įstatymo 2 priede.
 
-3. Žvalgybos pareigūno pareiginė alga nustatoma iš tarnybos apmokėjimo sistemoje žvalgybos pareigūno pareigybei nustatyto pareiginės algos koeficientų intervalo parenkant konkretų pareiginės algos koeficientą. Pareiginės algos koeficiento vienetas yra Lietuvos Respublikos pareiginės algos (atlyginimo) bazinio dydžio nustatymo ir asignavimų darbo užmokesčiui perskaičiavimo įstatyme nustatytas pareiginės algos (atlyginimo) bazinis dydis (toliau – bazinis dydis).
+3. Žvalgybos pareigūno pareiginė alga nustatoma iš tarnybos apmokėjimo sistemoje žvalgybos pareigūno pareigybei nustatyto pareiginės algos koeficientų intervalo parenkant konkretų pareiginės algos koeficientą. Pareiginės algos koeficiento vienetas yra Lietuvos Respublikos pareiginės algos (atlyginimo) bazinio dydžio nustatymo įstatyme nustatytas pareiginės algos (atlyginimo) bazinis dydis (toliau – bazinis dydis).
+Straipsnio dalies pakeitimai:
+[Nr. XV-740](../../pakeitimai/2025/XV-740.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00071
 
 4. Žvalgybos pareigūnams mokamos šios priemokos:
 
@@ -1626,7 +1741,9 @@ TRYLIKTASIS SKIRSNIS
 
 13. Maksimalius gyvenamosios patalpos nuomos išlaidų dydžius, priklausančius nuo tarnybos vietovės, taip pat nuo kartu su žvalgybos pareigūnu gyvenančių šeimos narių skaičiaus, atsižvelgdama į gyvenamųjų patalpų nuomos rinkos kainas, tvirtina Vyriausybė. Gyvenamosios patalpos nuomos išlaidų kompensavimo tvarką pagal žvalgybos pareigūno ir nuomotojo rašytine sutartimi nustatytą nuomos mokesčio dydį, neviršydamas Vyriausybės patvirtintų maksimalių gyvenamosios patalpos nuomos išlaidų dydžių, nustato Valstybės saugumo departamento direktorius ir krašto apsaugos ministras bendru įsakymu.
 
-14. Žvalgybos pareigūnams kelionės iš gyvenamosios vietos į tarnybą ir atgal išlaidos bet kokios rūšies transportu, išskyrus šio straipsnio 15 dalyje nurodytus atvejus, atlyginamos, jeigu dėl tarnybinio būtinumo perkėlus į pareigas kitos savivaldybės teritorijoje arba pavedus laikinai atlikti kitas pareigas kitos savivaldybės teritorijoje, jie, jų šeimos nariai tarnybos vietos savivaldybėje neturi nuosavybės teise priklausančių, techninius ir higienos reikalavimus atitinkančių gyvenamųjų patalpų ar jų dalies.
+14. Žvalgybos pareigūnams kelionės iš gyvenamosios vietos į tarnybą ir atgal išlaidos bet kokios rūšies transportu, išskyrus šio straipsnio 15 dalyje nurodytus atvejus, atlyginamos, jeigu jie, jų šeimos nariai tarnybos vietos savivaldybėje neturi nuosavybės teise priklausančių, techninius ir higienos reikalavimus atitinkančių gyvenamųjų patalpų ar jų dalies.
+Straipsnio dalies pakeitimai:
+[Nr. XV-740](../../pakeitimai/2025/XV-740.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00071
 
 15. Kelionės iš gyvenamosios vietos į tarnybą ir atgal išlaidos neatlyginamos, jeigu žvalgybos pareigūnai į tarnybos vietą ir atgal vyksta tarnybiniu transportu arba jiems jų pasirinkimu taikoma šio straipsnio 10–13 dalyse numatytos garantijos.
 
@@ -1639,6 +1756,11 @@ TRYLIKTASIS SKIRSNIS
 19. Žvalgybos pareigūnams, kuriuos žvalgybos institucijos vadovas ar jo įgaliotas asmuo siunčia į tarnybinę komandiruotę, Vyriausybės nustatyta tvarka apmokamos komandiruotės išlaidos. Žvalgybos pareigūnai, siunčiami į užsienio komandiruotę, draudžiami draudimu nuo nelaimingų atsitikimų ir draudimu ligos atvejui.
 TAR pastaba: 64 straipsnio 10–19 dalyse numatytas išlaidų kompensavimas taikomas ir tiems žvalgybos pareigūnams, kurie iki šio įstatymo įsigaliojimo dienos, tačiau ne anksčiau kaip 2013 m. sausio 1 d., dėl tarnybinio būtinumo buvo perkelti į pareigas kitos savivaldybės teritorijoje arba laikinai atlieka kitas pareigas kitos savivaldybės teritorijoje, kai nurodytas pareigas buvo pavesta laikinai atlikti iki šio įstatymo įsigaliojimo dienos. Šio įstatymo 33 straipsnyje išdėstyto Žvalgybos įstatymo 64 straipsnio 10–19 dalyse numatytų išlaidų kompensacijos šioje dalyje nurodytiems žvalgybos pareigūnams už laikotarpius iki šio įstatymo įsigaliojimo dienos nėra išmokamos.
 
+20. Žvalgybos pareigūnams už kiekvieną 5 metų tarnybos laikotarpį mokama šio įstatymo 3 priede nustatyto dydžio išmoka, priklausanti nuo ištarnautų pagal profesinės karo tarnybos arba žvalgybos pareigūno tarnybos sutartį metų ir paskutinių 5 paeiliui einančių metų tarnybinės veiklos vertinimo aritmetinį vidurkį, išskyrus atvejus, kai jų tarnybinės veiklos vertinimo vidurkis yra patenkinamas arba nepatenkinamas. Tarnybinės veiklos vertinimo aritmetinis vidurkis apskaičiuojamas taikant penkių balų sistemą: kai žvalgybos pareigūnai buvo įvertinti labai gerai – 5 balai, gerai – 4 balai, patenkinamai – 3 balai, nepatenkinamai – 2 balai. Apskaičiuoto tarnybinės veiklos vertinimo vidurkio reikšmė apvalinama iki sveiko skaičiaus pagal aritmetinę skaičių apvalinimo taisyklę: jeigu po paskutinio skaitmens, iki kurio apvalinama, skaitmuo yra 5 arba didesnis negu 5, prie paskutinio skaitmens pridedamas vienetas, jeigu skaitmuo po paskutinio skaitmens, iki kurio apvalinama, yra mažesnis negu 5, paskutinis skaitmuo paliekamas nepakeistas. Išmokos dydis apskaičiuojamas pagal bazinį dydį, nustatytą tiems metams, kuriais žvalgybos pareigūnas įgyja teisę gauti šią išmoką.
+TAR pastaba. 64 straipsnio 20 dalyje nustatyta išmoka mokama žvalgybos pareigūnams, kai jiems po 2026 m. vasario 1 d. sueina Žvalgybos įstatymo 3 priede nustatytas laikotarpis išmokai gauti, tai yra 5, 10, 15 ir t. t. metų (į šį laikotarpį įskaitomas visas tarnybos pagal profesinės karo tarnybos ir (arba) žvalgybos pareigūno tarnybos sutartį laikotarpis).
+Papildyta straipsnio dalimi:
+[Nr. XV-740](../../pakeitimai/2025/XV-740.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00071
+
 Straipsnio pakeitimai:
 [Nr. XIII-1102](../../pakeitimai/2018/XIII-1102.md), 2018-04-19, paskelbta TAR 2018-05-02, i. k. 2018-06969
 [Nr. XIV-2017](../../pakeitimai/2023/XIV-2017.md), 2023-05-25, paskelbta TAR 2023-06-09, i. k. 2023-11596
@@ -1646,9 +1768,7 @@ Straipsnio pakeitimai:
 
 641 straipsnis. Žvalgybos pareigūnų aprūpinimas tarnybos užsienyje laikotarpiu
 
-1. Tarnybos užsienyje laikotarpiu žvalgybos pareigūnui mokami šiame įstatyme nustatyta pareiginė alga ir priedas už žvalgybos pareigūnų tarnybos stažą, išskyrus atvejus, kai darbo užmokestį jiems moka priimančioji institucija.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-2017](../../pakeitimai/2023/XIV-2017.md), 2023-05-25, paskelbta TAR 2023-06-09, i. k. 2023-11596
+1. Tarnybos užsienyje laikotarpiu žvalgybos pareigūnui mokamas šiame įstatyme nustatytas tarnybinis atlyginimas, išskyrus atvejus, kai darbo užmokestį jam moka priimančioji institucija.
 
 2. Žvalgybos pareigūnai, laikinai perkelti tarnauti į tarptautines ir Europos Sąjungos institucijas ar užsienio valstybių institucijas, aprūpinami asmenų delegavimą į tarptautines ir Europos Sąjungos institucijas ar užsienio valstybių institucijas reglamentuojančių teisės aktų nustatytomis sąlygomis ir tvarka.
 
@@ -1657,10 +1777,8 @@ Straipsnio dalies pakeitimai:
 4. Žvalgybos pareigūnai, laikinai perkelti tarnauti į užsienio valstybių ar tarptautines karines ar gynybos institucijas, aprūpinami šio straipsnio 5–28 dalyse nustatytomis sąlygomis ir tvarka.
 
 5. Žvalgybos pareigūnams, laikinai perkeltiems tarnauti į užsienio valstybių ar tarptautines karines ar gynybos institucijas, su tarnybiniu atlyginimu mokama su tarnyba užsienyje susijusių išlaidų kompensacija, taikant Vyriausybės nustatyto dydžio su tarnyba užsienyje susijusių išlaidų kompensacijos koeficientą, priklausantį nuo žvalgybos pareigūno pareigybės, ir gyvenimo lygio vietos koeficientą, susidedantį iš bazinio koeficiento ir motyvacinio koeficiento, kurių dydžius nustato Vyriausybė. Užsienio valstybėse, kurių gyvenimo lygio vietos koeficiento dydžiai nėra nustatyti Vyriausybės, taikomas gyvenimo lygio vietos koeficientas 1,2. Su tarnyba užsienyje susijusių išlaidų kompensacijos koeficiento vieneto vertė eurais lygi baziniam dydžiui.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-2017](../../pakeitimai/2023/XIV-2017.md), 2023-05-25, paskelbta TAR 2023-06-09, i. k. 2023-11596
 
-6. Žvalgybos pareigūnui už sutuoktinį, nepilnamečius vaikus (įvaikius), jeigu jie nėra emancipuoti ar sudarę santuokos, pilnamečius vaikus (įvaikius) iki 20 metų, jeigu jie su žvalgybos pareigūnu turi bendrą ūkį, nėra sudarę santuokos ir dar nėra įgiję vidurinio išsilavinimo, sutuoktinio nepilnamečius vaikus (įvaikius), jeigu jų gyvenamoji vieta yra nustatyta kartu su žvalgybos pareigūno sutuoktiniu ir jie nėra emancipuoti ar sudarę santuokos, pilnamečius vaikus (įvaikius) iki 20 metų, jeigu jų gyvenamoji vieta yra nustatyta kartu su žvalgybos pareigūno sutuoktiniu ir jie su žvalgybos pareigūnu turi bendrą ūkį, nėra sudarę santuokos ir dar nėra įgiję vidurinio išsilavinimo, nepilnamečius išlaikytinius, kurių globėju ar rūpintoju yra paskirtas žvalgybos pareigūnas ir (ar) jo sutuoktinis, kitus išlaikytinius asmenis, kurių globėju ar rūpintoju yra paskirtas žvalgybos pareigūnas ir (ar) jo sutuoktinis (toliau kartu šiame straipsnyje – šeimos nariai), kurie užsienyje gyvena kartu su žvalgybos pareigūnu, mokamos šio straipsnio 7–17, 26 ir 27 dalyse numatytos išmokos ir (ar) kompensacijos.
+6. Žvalgybos pareigūnui už šeimos narius, kurie užsienyje gyvena kartu su žvalgybos pareigūnu, mokamos šio straipsnio 7–17, 26 ir 27 dalyse numatytos išmokos ir (ar) kompensacijos.
 
 7. Kai su žvalgybos pareigūnu kartu gyvena sutuoktinis, žvalgybos pareigūnui kartu su tarnybiniu atlyginimu mokama kompensacija, kurią sudaro 0,5 per mėnesį žvalgybos pareigūno gaunamos su tarnyba užsienyje susijusių išlaidų kompensacijos. Žvalgybos pareigūno sutuoktiniui pateikus prašymą, ši kompensacija mokama sutuoktiniui. Ši kompensacija nemokama, jeigu sutuoktinis gauna su darbo santykiais arba jų esmę atitinkančiais santykiais susijusių pajamų.
 
@@ -1668,48 +1786,47 @@ Straipsnio dalies pakeitimai:
 
 9. Kai su žvalgybos pareigūnu kartu gyvena kiti, negu šio straipsnio 7 ir 8 dalyse nurodyti, išlaikytiniai asmenys, kurių globėju ar rūpintoju yra paskirtas žvalgybos pareigūnas ar jo sutuoktinis, žvalgybos pareigūnui kartu su tarnybiniu atlyginimu už kiekvieną išlaikytinį mokama kompensacija, kurią sudaro 0,25 per mėnesį žvalgybos pareigūno gaunamos su tarnyba užsienyje susijusių išlaidų kompensacijos.
 
-10. Kai su žvalgybos pareigūnu kartu gyvena jo ar jo sutuoktinio vaikai (įvaikiai), taip pat nepilnamečiai išlaikytiniai, kurių globėju ar rūpintoju yra paskirtas žvalgybos pareigūnas ar jo sutuoktinis, žvalgybos pareigūnui visiškai ar iš dalies apmokamos ar kompensuojamos jų ikimokyklinio ugdymo ir priešmokyklinio ugdymo išlaidos. Vyriausybė nustato ikimokyklinio ugdymo išlaidų ir priešmokyklinio ugdymo išlaidų apmokamas ar kompensuojamas dalis, o žvalgybos institucijos asignavimų valdytojas – apmokamas ar kompensuojamas ikimokyklinio ugdymo ir priešmokyklinio ugdymo išlaidas, jų apskaičiavimo, apmokėjimo ar kompensavimo tvarką.
+10. Kai su žvalgybos pareigūnu kartu gyvena jo ar jo sutuoktinio vaikai (įvaikiai), taip pat nepilnamečiai išlaikytiniai, kurių globėju ar rūpintoju yra paskirtas žvalgybos pareigūnas ar jo sutuoktinis, žvalgybos pareigūnui visiškai ar iš dalies apmokamos ar kompensuojamos jų ikimokyklinio ugdymo ir priešmokyklinio ugdymo išlaidos. Vyriausybė nustato ikimokyklinio ugdymo išlaidų ir priešmokyklinio ugdymo išlaidų apmokamas ar kompensuojamas dalis, o žvalgybos institucijos asignavimų valdytojo vadovas – apmokamas ar kompensuojamas ikimokyklinio ugdymo ir priešmokyklinio ugdymo išlaidas, jų apskaičiavimo, apmokėjimo ar kompensavimo tvarką.
 
-11. Kai su žvalgybos pareigūnu kartu gyvena ir mokosi pagal bendrojo ugdymo programas jo ar jo sutuoktinio vaikai (įvaikiai), taip pat nepilnamečiai išlaikytiniai ar kiti išlaikytiniai, kurių globėju ar rūpintoju yra paskirtas žvalgybos pareigūnas ar jo sutuoktinis, žvalgybos pareigūnui visiškai ar iš dalies apmokamos ar kompensuojamos jų mokymosi išlaidos, iki jie įgis vidurinį išsilavinimą. Šioje dalyje nurodytos išlaidos apmokamos ar kompensuojamos nuo tada, kai vaikams (įvaikiams), išlaikytiniams paprastai sueina 6 metai, bet ne ilgiau, iki jiems sueis 20 metų. Vyriausybė nustato mokymosi išlaidų apmokamą ar kompensuojamą dalį, o žvalgybos institucijos asignavimų valdytojas – apmokamas ar kompensuojamas mokymosi išlaidas, jų apskaičiavimo, apmokėjimo ar kompensavimo tvarką.
+11. Kai su žvalgybos pareigūnu kartu gyvena ir mokosi pagal bendrojo ugdymo programas jo ar jo sutuoktinio vaikai (įvaikiai), taip pat nepilnamečiai išlaikytiniai ar kiti išlaikytiniai, kurių globėju ar rūpintoju yra paskirtas žvalgybos pareigūnas ar jo sutuoktinis, žvalgybos pareigūnui visiškai ar iš dalies apmokamos ar kompensuojamos jų mokymosi išlaidos, iki jie įgis vidurinį išsilavinimą. Šioje dalyje nurodytos išlaidos apmokamos ar kompensuojamos nuo tada, kai vaikams (įvaikiams), išlaikytiniams paprastai sueina 6 metai, bet ne ilgiau, iki jiems sueina 20 metų. Vyriausybė nustato mokymosi išlaidų apmokamą ar kompensuojamą dalį, o žvalgybos institucijos asignavimų valdytojo vadovas – apmokamas ar kompensuojamas mokymosi išlaidas, jų apskaičiavimo, apmokėjimo ar kompensavimo tvarką.
 
 12. Kai į tą pačią ar skirtingas užsienio valstybių ar tarptautines karines ar gynybos institucijas laikinai perkeliami tarnauti kartu gyvenantys sutuoktiniai, šio straipsnio 8 ir 9 dalyse nurodytos kompensacijos mokamos tam sutuoktiniui, kuriam jos priklausytų didesnės, o šio straipsnio 10 ir 11 dalyse nurodytos išlaidos apmokamos ar kompensuojamos sutuoktinių pasirinkimu vienam iš jų.
 
-13. Žvalgybos pareigūnas, laikinai perkeltas tarnauti į užsienio valstybės ar tarptautinę karinę ar gynybos instituciją, ir jo šeimos nariai apdraudžiami sveikatos draudimu. Sveikatos draudimo išlaidos apmokamos iš žvalgybos pareigūną perkėlusiai žvalgybos institucijai skirtų valstybės biudžeto asignavimų. Valstybėse, kuriose nėra galimybių apdrausti sveikatos draudimu, išlaidos, susijusios su žvalgybos pareigūno arba jo šeimos narių asmens sveikatos priežiūra, apmokamos iš atitinkamai žvalgybos institucijai skirtų valstybės biudžeto asignavimų. Šioje dalyje nurodytos sveikatos draudimo ir su sveikatos priežiūra susijusios išlaidos apmokamos bendrai krašto apsaugos ministro ir Valstybės saugumo departamento direktoriaus nustatyta tvarka, neviršijant Vyriausybės nustatytų sveikatos draudimo ir sveikatos priežiūros išlaidų ribų taikant gyvenimo lygio vietos koeficientą. Už šeimos narius iš atitinkamai žvalgybos institucijai skirtų asignavimų taip pat mokamos privalomojo sveikatos draudimo įmokos, jeigu žvalgybos pareigūno šeimos nariai turi mokėti privalomojo sveikatos draudimo įmokas už save pagal Lietuvos Respublikos sveikatos draudimo įstatymo 17 straipsnio 6 ar 11 dalį.
-Straipsnio dalies pakeitimai:
-[Nr. XV-252](../../pakeitimai/2025/XV-252.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11023
+13. Žvalgybos pareigūnas, laikinai perkeltas tarnauti į užsienio valstybės ar tarptautinę karinę ar gynybos instituciją, ir jo šeimos nariai apdraudžiami sveikatos draudimu. Sveikatos draudimo išlaidos apmokamos iš žvalgybos pareigūną perkėlusiai žvalgybos institucijai skirtų valstybės biudžeto asignavimų. Valstybėse, kuriose nėra galimybių apdrausti sveikatos draudimu, išlaidos, susijusios su žvalgybos pareigūno arba jo šeimos narių asmens sveikatos priežiūra, apmokamos iš atitinkamai žvalgybos institucijai skirtų valstybės biudžeto asignavimų. Šioje dalyje nurodytos sveikatos draudimo ir su sveikatos priežiūra susijusios išlaidos apmokamos bendrai krašto apsaugos ministro ir Valstybės saugumo departamento direktoriaus nustatyta tvarka, neviršijant Vyriausybės nustatytų sveikatos draudimo ir sveikatos priežiūros išlaidų ribų, taikant gyvenimo lygio vietos koeficientą. Už šeimos narius iš atitinkamai žvalgybos institucijai skirtų asignavimų taip pat mokamos privalomojo sveikatos draudimo įmokos, jeigu žvalgybos pareigūno šeimos nariai turi mokėti privalomojo sveikatos draudimo įmokas už save pagal Lietuvos Respublikos sveikatos draudimo įstatymo 17 straipsnio 6 ar 11 dalį.
 
-14. Žvalgybos pareigūnui kas mėnesį skiriama išmoka apsirūpinti jo pareigybę ir šeimos narių skaičių atitinkančiomis gyvenamosiomis patalpomis ir komunalinėms, ryšių ir kitoms su gyvenamųjų patalpų išlaikymu susijusioms išlaidoms apmokėti, taip pat apmokamos arba kompensuojamos su gyvenamųjų patalpų nuomos sutarties sudarymu susijusios išlaidos. Be to, apmokamos arba kompensuojamos žvalgybos pareigūno ir jo šeimos narių persikėlimo iš Lietuvos Respublikos į užsienio valstybę, iš užsienio valstybės į Lietuvos Respubliką ar iš vienos užsienio valstybės į kitą užsienio valstybę išlaidos (įskaitant asmeninio krovinio nugabenimą neviršijant Vyriausybės nustatytų limitų), išmokama Vyriausybės nustatyto dydžio vienkartinė įsikūrimo užsienio valstybėje išmoka, kurią apskaičiuojant taikomas gyvenimo lygio vietos koeficientas. Persikėlimo (įskaitant asmeninio krovinio nugabenimą neviršijant Vyriausybės nustatytų limitų) iš užsienio valstybės į Lietuvos Respubliką išlaidos apmokamos arba kompensuojamos, jeigu žvalgybos pareigūnas pasibaigus šio įstatymo 50 straipsnio 5 dalyje nustatytų pareigų ar tarnybos terminui persikėlė į Lietuvos Respubliką per šio įstatymo 65 straipsnio 9 dalyje nustatytą terminą, o jo šeimos nariai – per 2 mėnesius nuo paskutinės žvalgybos pareigūno tarnybos (rezidavimo) užsienio valstybėje dienos. Išmokų apsirūpinti gyvenamosiomis patalpomis ir komunalinėms, ryšių ir kitoms su gyvenamųjų patalpų išlaikymu susijusioms išlaidoms apmokėti dydžius ir jų skyrimo tvarką, su gyvenamųjų patalpų nuomos sutarties sudarymu susijusias išlaidas ir jų apmokėjimo ar kompensavimo tvarką, persikėlimo (įskaitant asmeninio krovinio nugabenimą neviršijant Vyriausybės nustatytų limitų) išlaidų apmokėjimo ar kompensavimo sąlygas ir tvarką, vienkartinės įsikūrimo išmokos mokėjimo tvarką nustato žvalgybos institucijos asignavimų valdytojas. Išmoka apsirūpinti gyvenamosiomis patalpomis ir komunalinėms, ryšių ir kitoms su gyvenamųjų patalpų išlaikymu susijusioms išlaidoms apmokėti apskaičiuojama taikant Vyriausybės nustatyto dydžio gyvenamųjų patalpų nuomos lygio vietos koeficientą. Užsienio valstybėse, kurių gyvenamųjų patalpų nuomos lygio vietos koeficiento dydžiai nėra nustatyti Vyriausybės, taikomas gyvenamųjų patalpų nuomos lygio vietos koeficientas 1,2. Išmoka apsirūpinti gyvenamosiomis patalpomis ir komunalinėms, ryšių ir kitoms su gyvenamųjų patalpų išlaikymu susijusioms išlaidoms apmokėti nemokama, jeigu žvalgybos pareigūnas toje valstybėje yra aprūpintas tarnybine gyvenamąja patalpa. Šiuo atveju žvalgybos institucijos asignavimų valdytojo nustatyta tvarka apmokamos komunalinės, ryšių ir kitos su gyvenamųjų patalpų suteikimu ir išlaikymu susijusios išlaidos.
+14. Žvalgybos pareigūnui kas mėnesį skiriama išmoka apsirūpinti jo pareigybę ir šeimos narių skaičių atitinkančiomis gyvenamosiomis patalpomis ir komunalinėms, ryšių ir kitoms su gyvenamųjų patalpų išlaikymu susijusioms išlaidoms apmokėti, taip pat apmokamos arba kompensuojamos su gyvenamųjų patalpų nuomos sutarties sudarymu susijusios išlaidos. Be to, apmokamos arba kompensuojamos žvalgybos pareigūno ir jo šeimos narių persikėlimo iš Lietuvos Respublikos į užsienio valstybę, iš užsienio valstybės į Lietuvos Respubliką ar iš vienos užsienio valstybės į kitą užsienio valstybę išlaidos (įskaitant asmeninio krovinio nugabenimą neviršijant Vyriausybės nustatytų limitų), išmokama Vyriausybės nustatyto dydžio vienkartinė įsikūrimo užsienio valstybėje išmoka, kurią apskaičiuojant taikomas gyvenimo lygio vietos koeficientas. Persikėlimo (įskaitant asmeninio krovinio nugabenimą neviršijant Vyriausybės nustatytų limitų) iš užsienio valstybės į Lietuvos Respubliką išlaidos apmokamos arba kompensuojamos, jeigu žvalgybos pareigūnas pasibaigus šio įstatymo 50 straipsnio 5 dalyje nustatytų pareigų ar tarnybos terminui persikėlė į Lietuvos Respubliką per šio įstatymo 65 straipsnio 8 dalyje nustatytą terminą, o jo šeimos nariai – per 2 mėnesius nuo paskutinės žvalgybos pareigūno tarnybos (rezidavimo) užsienio valstybėje dienos. Išmokų apsirūpinti gyvenamosiomis patalpomis ir komunalinėms, ryšių ir kitoms su gyvenamųjų patalpų išlaikymu susijusioms išlaidoms apmokėti dydžius ir jų skyrimo tvarką, su gyvenamųjų patalpų nuomos sutarties sudarymu susijusias išlaidas ir jų apmokėjimo ar kompensavimo tvarką, persikėlimo (įskaitant asmeninio krovinio nugabenimą neviršijant Vyriausybės nustatytų limitų) išlaidų apmokėjimo ar kompensavimo sąlygas ir tvarką, vienkartinės įsikūrimo išmokos mokėjimo tvarką nustato žvalgybos institucijos asignavimų valdytojo vadovas. Išmoka apsirūpinti gyvenamosiomis patalpomis ir komunalinėms, ryšių ir kitoms su gyvenamųjų patalpų išlaikymu susijusioms išlaidoms apmokėti apskaičiuojama taikant Vyriausybės nustatyto dydžio gyvenamųjų patalpų nuomos lygio vietos koeficientą. Užsienio valstybėse, kurių gyvenamųjų patalpų nuomos lygio vietos koeficiento dydžiai nėra nustatyti Vyriausybės, taikomas gyvenamųjų patalpų nuomos lygio vietos koeficientas 1,2. Išmoka apsirūpinti gyvenamosiomis patalpomis ir komunalinėms, ryšių ir kitoms su gyvenamųjų patalpų išlaikymu susijusioms išlaidoms apmokėti nemokama, jeigu žvalgybos pareigūnas toje valstybėje yra aprūpintas tarnybine gyvenamąja patalpa. Šiuo atveju žvalgybos institucijos asignavimų valdytojo vadovo nustatyta tvarka apmokamos komunalinės, ryšių ir kitos su gyvenamųjų patalpų suteikimu ir išlaikymu susijusios išlaidos.
 
-15. Žvalgybos institucijos asignavimų valdytojo nustatyta tvarka apmokamos arba kompensuojamos buvusio žvalgybos pareigūno ir (ar) jo šeimos narių persikėlimo iš užsienio valstybės į Lietuvos Respubliką išlaidos (įskaitant asmeninio krovinio nugabenimą neviršijant Vyriausybės nustatytų limitų), kai tarnybos sutartis buvo nutraukta su užsienio valstybių ar tarptautinėse karinėse ar gynybos institucijose tarnavusiu žvalgybos pareigūnu ir buvęs žvalgybos pareigūnas ir (ar) jo šeimos nariai persikėlė iš užsienio valstybės į Lietuvos Respubliką per 2 mėnesius nuo sutarties nutraukimo.
+15. Žvalgybos institucijos asignavimų valdytojo vadovo nustatyta tvarka apmokamos arba kompensuojamos buvusio žvalgybos pareigūno ir (ar) jo šeimos narių persikėlimo iš užsienio valstybės į Lietuvos Respubliką išlaidos (įskaitant asmeninio krovinio nugabenimą neviršijant Vyriausybės nustatytų limitų), kai tarnybos sutartis buvo nutraukta su užsienio valstybių ar tarptautinėse karinėse ar gynybos institucijose tarnavusiu žvalgybos pareigūnu ir buvęs žvalgybos pareigūnas ir (ar) jo šeimos nariai persikėlė iš užsienio valstybės į Lietuvos Respubliką per 2 mėnesius nuo sutarties nutraukimo.
 
 16. Žvalgybos pareigūno mirties ar žūties atveju apmokamos arba kompensuojamos mirusio ar žuvusio asmens asmeninio krovinio nugabenimo į Lietuvos Respubliką išlaidos neviršijant Vyriausybės nustatytų limitų, taip pat jo šeimos narių persikėlimo iš užsienio valstybės į Lietuvos Respubliką išlaidos (įskaitant jo šeimos narių asmeninio krovinio nugabenimą neviršijant Vyriausybės nustatytų limitų), jeigu mirusio ar žuvusio žvalgybos pareigūno šeimos nariai persikelia iš užsienio valstybės į Lietuvos Respubliką per 3 mėnesius nuo žvalgybos pareigūno mirties ar žūties dienos. Be to, kartu su mirusiu ar žuvusiu žvalgybos pareigūnu gyvenusiems jo šeimos nariams iki jų persikėlimo į Lietuvos Respubliką dienos, ne ilgiau negu 3 mėnesius nuo žvalgybos pareigūno mirties ar žūties dienos, taikomos šio straipsnio 7–14 ir 26 dalyse, taip pat Lietuvos Respublikos valstybinio socialinio draudimo įstatymo 6 straipsnio 1 dalyje nustatytos garantijos.
 
-17. Žvalgybos institucijos asignavimų valdytojo sprendimu gali būti visiškai ar iš dalies apmokamos ar kompensuojamos kartu su žvalgybos pareigūnu užsienio valstybėje gyvenusių ir besimokiusių bei dėl žvalgybos pareigūno atšaukimo iš pareigų, atsižvelgiant į priimančiosios valstybės pranešimą, į Lietuvos Respubliką grįžusių šio straipsnio 11 dalyje nurodytų šeimos narių – vaikų (įvaikių), taip pat išlaikytinių, kurių globėju ar rūpintoju įstatymų nustatyta tvarka yra paskirtas žvalgybos pareigūnas ar jo sutuoktinis, mokymosi Lietuvos Respublikoje išlaidos iki einamųjų mokslo metų pabaigos, jeigu jie nėra priimami mokytis valstybinėje ar savivaldybės bendrojo ugdymo mokykloje, esančioje mokyklos savininko teises ir pareigas įgyvendinančios institucijos priskirtoje teritorijoje, kurioje jie gyvena, ir (arba) valstybinėje ar savivaldybės bendrojo ugdymo mokykloje nėra galimybės tęsti užsienio valstybėje pradėtos bendrojo ugdymo programos. Mokymosi išlaidų apmokama ar kompensuojama dalis, jos apskaičiavimo, apmokėjimo ar kompensavimo tvarka nustatoma šio straipsnio 11 dalyje nurodyta tvarka. Jeigu, atsižvelgiant į priimančiosios valstybės pranešimą, atšauktas iš pareigų žvalgybos pareigūnas yra perkeliamas į kitas pareigas užsienio valstybėje, šioje dalyje nustatytos garantijos netaikomos nuo jo paskyrimo į pareigas dienos.
+17. Žvalgybos institucijos asignavimų valdytojo vadovo sprendimu gali būti visiškai ar iš dalies apmokamos ar kompensuojamos kartu su žvalgybos pareigūnu užsienio valstybėje gyvenusių ir besimokiusių bei dėl žvalgybos pareigūno atšaukimo iš pareigų, atsižvelgiant į priimančiosios valstybės pranešimą, į Lietuvos Respubliką grįžusių šio straipsnio 11 dalyje nurodytų šeimos narių – vaikų (įvaikių), taip pat išlaikytinių, kurių globėju ar rūpintoju įstatymų nustatyta tvarka yra paskirtas žvalgybos pareigūnas ar jo sutuoktinis, mokymosi Lietuvos Respublikoje išlaidos iki einamųjų mokslo metų pabaigos, jeigu jie nėra priimami mokytis valstybinėje ar savivaldybės bendrojo ugdymo mokykloje, esančioje mokyklos savininko teises ir pareigas įgyvendinančios institucijos priskirtoje teritorijoje, kurioje jie gyvena, ir (arba) valstybinėje ar savivaldybės bendrojo ugdymo mokykloje nėra galimybės tęsti užsienio valstybėje pradėtos bendrojo ugdymo programos. Mokymosi išlaidų apmokama ar kompensuojama dalis, jos apskaičiavimo, apmokėjimo ar kompensavimo tvarka nustatoma šio straipsnio 11 dalyje nurodyta tvarka. Jeigu, atsižvelgiant į priimančiosios valstybės pranešimą, atšauktas iš pareigų žvalgybos pareigūnas yra perkeliamas į kitas pareigas užsienio valstybėje, šioje dalyje nustatytos garantijos netaikomos nuo jo paskyrimo į pareigas dienos.
 
-18. Žvalgybos pareigūnui, kuris užsienio valstybės ar tarptautinėje karinėje ar gynybos institucijoje neaprūpinamas biurui skirtomis patalpomis, apmokama biurui skirtų patalpų nuoma, sumokami mokesčiai už nuomojamų patalpų komunalines ir ryšių paslaugas ir kiti mokesčiai, susiję su nuomojamos patalpos išlaikymu. Patalpų nuomos, mokesčių už nuomojamų patalpų komunalines ir ryšių paslaugas ir kitų mokesčių, susijusių su nuomojamos patalpos išlaikymu, išlaidų metams dydžius nustato žvalgybos institucijos asignavimų valdytojas.
+18. Žvalgybos pareigūnui, kuris užsienio valstybės ar tarptautinėje karinėje ar gynybos institucijoje neaprūpinamas biurui skirtomis patalpomis, apmokama biurui skirtų patalpų nuoma, sumokami mokesčiai už nuomojamų patalpų komunalines ir ryšių paslaugas ir kiti mokesčiai, susiję su nuomojamos patalpos išlaikymu. Patalpų nuomos, mokesčių už nuomojamų patalpų komunalines ir ryšių paslaugas ir kitų mokesčių, susijusių su nuomojamos patalpos išlaikymu, išlaidų metams dydžius nustato žvalgybos institucijos asignavimų valdytojo vadovas.
 
-19. Žvalgybos pareigūnui, naudojančiam netarnybinį automobilį tarnybos reikmėms, kompensuojamos degalų įsigijimo ir automobilio amortizacijos išlaidos. Kompensuojamų išlaidų dydį ir kompensavimo atvejus, taip pat automobilio, naudojamo tarnybos reikmėms, nuomos ir veiklos nuomos išlaidų atlyginimo sąlygas, tvarką ir pareigų, kurias einantiems žvalgybos pareigūnams suteikiama teisė nuomotis automobilį, sąrašą nustato žvalgybos institucijos asignavimų valdytojas. Kompensuojamų išlaidų dydis negali viršyti 0,39 Lietuvos statistikos departamento paskutinį kartą paskelbto šalies ūkio vidutinio mėnesinio bruto darbo užmokesčio dydžio.
+19. Žvalgybos pareigūnui, naudojančiam netarnybinį automobilį tarnybos reikmėms, kompensuojamos degalų įsigijimo ir automobilio amortizacijos išlaidos. Kompensuojamų išlaidų dydį ir kompensavimo atvejus, taip pat automobilio, naudojamo tarnybos reikmėms, nuomos ir veiklos nuomos išlaidų atlyginimo sąlygas, tvarką ir pareigų, kurias einantiems žvalgybos pareigūnams suteikiama teisė nuomotis automobilį, sąrašą nustato žvalgybos institucijos asignavimų valdytojo vadovas. Kompensuojamų išlaidų dydis negali viršyti 0,39 Valstybės duomenų agentūros paskutinį kartą paskelbto šalies ūkio vidutinio mėnesinio bruto darbo užmokesčio dydžio.
 
-20. Žvalgybos pareigūnui žvalgybos institucijos asignavimų valdytojo nustatyta tvarka apmokamos ar kompensuojamos važiavimo tarnybos tikslais keleivių vežimą vietinio (miesto ir priemiestinio) reguliaraus susisiekimo maršrutais vykdančiomis transporto priemonėmis išlaidos tais atvejais, kai toks važiavimas nėra laikomas komandiruote. Šioje dalyje nurodytos išlaidos neapmokamos ir nekompensuojamos, jeigu žvalgybos pareigūnas gauna šio straipsnio 19 dalyje nurodytą kompensaciją.
+20. Žvalgybos pareigūnui žvalgybos institucijos asignavimų valdytojo vadovo nustatyta tvarka apmokamos ar kompensuojamos važiavimo tarnybos tikslais keleivių vežimą vietinio (miesto ir priemiestinio) reguliaraus susisiekimo maršrutais vykdančiomis transporto priemonėmis išlaidos tais atvejais, kai toks važiavimas nėra laikomas komandiruote. Šioje dalyje nurodytos išlaidos neapmokamos ir nekompensuojamos, jeigu žvalgybos pareigūnas gauna šio straipsnio 19 dalyje nurodytą kompensaciją.
 
 21. Žvalgybos pareigūnams, kuriems užsienio valstybių ar tarptautinės karinės ar gynybos institucijos moka užmokestį už einamas pareigas ir (ar) skiria dienpinigius, šio straipsnio 5 dalyje nustatytos kompensacijos nemokamos.
 
 22. Žvalgybos pareigūnui mokamų šio straipsnio 7, 8 ir 9 dalyse nustatytų kompensacijų dydžiai apskaičiuojami taikant šio straipsnio 5 dalyje nurodytą su tarnyba užsienyje susijusių išlaidų kompensacijos koeficientą, priklausantį nuo žvalgybos pareigūno pareigybės, ir gyvenimo lygio vietos koeficientą.
 
-23. Žvalgybos pareigūnams, perkeltiems tarnauti į užsienio valstybių ar tarptautines karines ar gynybos institucijas, esančias valstybėse, kuriose vyksta ginkluotas konfliktas, per visą tarnybos užsienio valstybių ar tarptautinėse karinėse ar gynybos institucijose, esančiose valstybėse, kuriose vyksta ginkluotas konfliktas, laikotarpį vietoj šio straipsnio 5 dalyje nustatytos kompensacijos taikomas Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo 612 straipsnyje nustatytas tarnybos apmokėjimas. Žvalgybos pareigūnui mokamų šio straipsnio 7, 8 ir 9 dalyse nustatytų kompensacijų dydžiai apskaičiuojami taikant šio straipsnio 5 dalyje nurodytą su tarnyba užsienyje susijusių išlaidų kompensacijos koeficientą, priklausantį nuo žvalgybos pareigūno pareigybės, ir gyvenimo lygio vietos koeficientą.
+23. Žvalgybos pareigūnams, perkeltiems tarnauti į užsienio valstybių ar tarptautines karines ar gynybos institucijas, esančias valstybėse, kuriose vyksta ginkluotas konfliktas, per visą tarnybos užsienio valstybių ar tarptautinėse karinėse ar gynybos institucijose, esančiose valstybėse, kuriose vyksta ginkluotas konfliktas, laikotarpį vietoj šio straipsnio 5 dalyje nustatytos kompensacijos taikoma Krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo 612 straipsnyje nustatyta tarnybos apmokėjimo tvarka. Žvalgybos pareigūnui mokamų šio straipsnio 7, 8 ir 9 dalyse nustatytų kompensacijų dydžiai apskaičiuojami taikant šio straipsnio 5 dalyje nurodytą su tarnyba užsienyje susijusių išlaidų kompensacijos koeficientą, priklausantį nuo žvalgybos pareigūno pareigybės, ir gyvenimo lygio vietos koeficientą.
 
-24. Užsienio valstybių miestams, kurių gyvenimo lygio vietos ir (ar) gyvenamųjų patalpų nuomos lygio vietos koeficientai nėra nustatyti Vyriausybės, žvalgybos institucijos asignavimų valdytojas, atsižvelgdamas į miesto, kuriame žvalgybos pareigūnas yra laikinai perkeltas tarnauti, ypatumus, gyvenimo lygio pokyčius ir nekilnojamojo turto nuomos rinkos kainų pasikeitimus, turi teisę nustatyti iki 50 procentų mažesnius gyvenimo lygio vietos ir (ar) gyvenamųjų patalpų nuomos lygio vietos koeficientus, negu tai užsienio valstybei nustatytas gyvenimo lygio vietos ir (ar) gyvenamųjų patalpų nuomos lygio vietos koeficientas (jeigu toje užsienio valstybėje koeficientai nustatyti keliems vienos valstybės miestams, – iki 50 procentų mažesni koeficientai nustatomi atsižvelgiant į didžiausią tos užsienio valstybės miestui nustatytą gyvenimo lygio vietos ir (ar) gyvenamųjų patalpų nuomos lygio vietos koeficientą).
+24. Užsienio valstybių miestams, kurių gyvenimo lygio vietos ir (ar) gyvenamųjų patalpų nuomos lygio vietos koeficientai nėra nustatyti Vyriausybės, žvalgybos institucijos asignavimų valdytojo vadovas, atsižvelgdamas į miesto, kuriame žvalgybos pareigūnas yra laikinai perkeltas tarnauti, ypatumus, gyvenimo lygio pokyčius ir nekilnojamojo turto nuomos rinkos kainų pasikeitimus, turi teisę nustatyti iki 50 procentų mažesnius gyvenimo lygio vietos ir (ar) gyvenamųjų patalpų nuomos lygio vietos koeficientus, negu tai užsienio valstybei nustatytas gyvenimo lygio vietos ir (ar) gyvenamųjų patalpų nuomos lygio vietos koeficientas (jeigu toje užsienio valstybėje koeficientai nustatyti keliems vienos valstybės miestams, – iki 50 procentų mažesni koeficientai nustatomi atsižvelgiant į didžiausią tos užsienio valstybės miestui nustatytą gyvenimo lygio vietos ir (ar) gyvenamųjų patalpų nuomos lygio vietos koeficientą).
 
-25. Žvalgybos institucijos asignavimų valdytojas, atsižvelgdamas į Lietuvos Respublikos ekonominę padėtį, valiutų kursų svyravimus, užsienio valstybės ar miesto, kuriame atliekama tarnyba, ypatumus, gyvenimo lygio pokyčius, nekilnojamojo turto nuomos rinkos kainų pasikeitimus, turi teisę laikinai, ne dažniau kaip kartą per ketvirtį, iki 30 procentų padidinti (sumažinti) sveikatos draudimo išlaidų ribą, gyvenamųjų patalpų nuomos lygio vietos ir gyvenimo lygio vietos koeficientus.
+25. Žvalgybos institucijos asignavimų valdytojo vadovas, atsižvelgdamas į Lietuvos Respublikos ekonominę padėtį, valiutų kursų svyravimus, užsienio valstybės ar miesto, kuriame atliekama tarnyba, ypatumus, gyvenimo lygio pokyčius, nekilnojamojo turto nuomos rinkos kainų pasikeitimus, turi teisę laikinai, ne dažniau kaip kartą per ketvirtį, iki 30 procentų padidinti (sumažinti) sveikatos draudimo išlaidų ribą, gyvenamųjų patalpų nuomos lygio vietos ir gyvenimo lygio vietos koeficientus.
 
-26. Kartą per metus, skaičiuojant nuo perkėlimo tarnauti į užsienio valstybės ar tarptautinę karinę ar gynybos instituciją dienos, žvalgybos pareigūnui ir kartu su juo gyvenantiems jo šeimos nariams žvalgybos institucijos asignavimų valdytojo nustatyta tvarka apmokamos ar kompensuojamos kelionės į Lietuvos Respubliką ir atgal išlaidos, o kartu su juo negyvenantiems šeimos nariams – kelionės pas žvalgybos pareigūną ir atgal į Lietuvos Respubliką išlaidos. Jeigu sutuoktiniai yra laikinai perkelti tarnauti į skirtingas užsienio valstybes arba skirtingus tos pačios užsienio valstybės miestus, vieno iš jų pasirinkimu vietoj šioje dalyje nurodytos kelionės į Lietuvos Respubliką ir atgal apmokamos ar kompensuojamos jo ir kartu su juo gyvenančių šeimos narių kelionės į kitą užsienio valstybę ar kitą tos pačios užsienio valstybės miestą, kuriame paskirtas atlikti tarnybos kitas sutuoktinis, ir atgal išlaidos. Jeigu dėl nenumatytų objektyvių aplinkybių žvalgybos pareigūnas ir (ar) jo šeimos nariai negalėjo įgyvendinti šioje dalyje nustatytos teisės per nurodytą terminą, esant motyvuotam žvalgybos pareigūno prašymui, žvalgybos institucijos asignavimų valdytojo ar jo įgalioto asmens sprendimu šios teisės įgyvendinimo terminas pratęsiamas 6 mėnesiams. Šios garantijos taikomos ir tais atvejais, kai žvalgybos pareigūno sutuoktinis yra diplomatas, kitas valstybės tarnautojas ar profesinės karo tarnybos karys, įstatymų nustatyta tvarka atliekantis tarnybą užsienyje, arba asmuo, deleguotas į pareigas tarptautinėje ir Europos Sąjungos institucijoje ar užsienio valstybės institucijoje Lietuvos Respublikos asmenų delegavimo į tarptautines ir Europos Sąjungos institucijas ar užsienio valstybių institucijas įstatymo nustatyta tvarka. Ypatingais atvejais Užsienio reikalų ministerijai rekomendavus kartu su žvalgybos pareigūnu užsienio valstybėje gyvenantiems šeimos nariams laikinai grįžti į Lietuvos Respubliką apmokamos arba kompensuojamos šeimos narių kelionės į Lietuvos Respubliką ir atgal išlaidos ir ne ilgiau kaip 6 mėnesius nuo šeimos nario grįžimo į Lietuvos Respubliką dienos toliau taikomos šioje dalyje, šio straipsnio 7, 8, 9, 10, 11, 13, 14, 15, 16 ir 27 dalyse ir Valstybinio socialinio draudimo įstatymo 6 straipsnio 1 dalyje nustatytos garantijos.
+26. Kartą per metus, skaičiuojant nuo perkėlimo tarnauti į užsienio valstybės ar tarptautinę karinę ar gynybos instituciją dienos, žvalgybos pareigūnui ir kartu su juo gyvenantiems jo šeimos nariams žvalgybos institucijos asignavimų valdytojo vadovo nustatyta tvarka apmokamos ar kompensuojamos kelionės į Lietuvos Respubliką ir atgal išlaidos, o kartu su juo negyvenantiems šeimos nariams – kelionės pas žvalgybos pareigūną ir atgal į Lietuvos Respubliką išlaidos. Jeigu sutuoktiniai yra laikinai perkelti tarnauti į skirtingas užsienio valstybes arba skirtingus tos pačios užsienio valstybės miestus, vieno iš jų pasirinkimu vietoj šioje dalyje nurodytos kelionės į Lietuvos Respubliką ir atgal apmokamos ar kompensuojamos jo ir kartu su juo gyvenančių šeimos narių kelionės į kitą užsienio valstybę ar kitą tos pačios užsienio valstybės miestą, kuriame paskirtas atlikti tarnybos kitas sutuoktinis, ir atgal išlaidos. Jeigu dėl nenumatytų objektyvių aplinkybių žvalgybos pareigūnas ir (ar) jo šeimos nariai negalėjo įgyvendinti šioje dalyje nustatytos teisės per nurodytą terminą, esant motyvuotam žvalgybos pareigūno prašymui, žvalgybos institucijos asignavimų valdytojo vadovo ar jo įgalioto asmens sprendimu šios teisės įgyvendinimo terminas pratęsiamas 6 mėnesiams. Šios garantijos taikomos ir tais atvejais, kai žvalgybos pareigūno sutuoktinis yra diplomatas, kitas valstybės tarnautojas ar profesinės karo tarnybos karys, įstatymų nustatyta tvarka atliekantis tarnybą užsienyje, arba asmuo, deleguotas į pareigas tarptautinėje ir Europos Sąjungos institucijoje ar užsienio valstybės institucijoje Lietuvos Respublikos asmenų delegavimo į tarptautines ir Europos Sąjungos institucijas ar užsienio valstybių institucijas įstatymo nustatyta tvarka. Ypatingais atvejais Lietuvos Respublikos užsienio reikalų ministerijai rekomendavus kartu su žvalgybos pareigūnu užsienio valstybėje gyvenantiems šeimos nariams laikinai grįžti į Lietuvos Respubliką apmokamos arba kompensuojamos šeimos narių kelionės į Lietuvos Respubliką ir atgal išlaidos ir ne ilgiau kaip 6 mėnesius nuo šeimos nario grįžimo į Lietuvos Respubliką dienos toliau taikomos šioje dalyje, šio straipsnio 7–11, 13–16 ir 27 dalyse ir Valstybinio socialinio draudimo įstatymo 6 straipsnio 1 dalyje nustatytos garantijos.
 
-27. Žvalgybos pareigūnui ir kartu su juo vyksiančiam ir (ar) išvykusiam sutuoktiniui žvalgybos institucijos asignavimų valdytojo nustatyta tvarka gali būti apmokamos arba kompensuojamos vienos iš oficialių valstybės, kurioje žvalgybos pareigūnas atlieka tarnybą (reziduoja), kalbų ar kitos pagal poreikį užsienio kalbos mokymosi išlaidos.
+27. Žvalgybos pareigūnui ir kartu su juo vyksiančiam ir (ar) išvykusiam sutuoktiniui žvalgybos institucijos asignavimų valdytojo vadovo nustatyta tvarka gali būti apmokamos arba kompensuojamos vienos iš oficialių valstybės, kurioje žvalgybos pareigūnas atlieka tarnybą (reziduoja), kalbų ar kitos pagal poreikį užsienio kalbos mokymosi išlaidos.
 
-28. Užsienio valstybės ar tarptautinėje karinėje arba gynybos institucijoje tarnybą atliekantiems žvalgybos pareigūnams, pasiųstiems į komandiruotę į Lietuvos Respubliką, ir jų šeimos nariams ne ilgiau kaip 6 mėnesius nuo žvalgybos pareigūno komandiruotės į Lietuvos Respubliką dienos toliau taikomos šio straipsnio 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 26 ir 27 dalyse ir Valstybinio socialinio draudimo įstatymo 6 straipsnio 1 dalyje nustatytos garantijos, taip pat šio straipsnio 19 dalyje nustatyta automobilio, naudojamo tarnybos reikmėms, nuomos ir veiklos nuomos išlaidų atlyginimo garantija.
+28. Užsienio valstybės ar tarptautinėje karinėje arba gynybos institucijoje tarnybą atliekantiems žvalgybos pareigūnams, pasiųstiems į komandiruotę į Lietuvos Respubliką, ir jų šeimos nariams ne ilgiau kaip 6 mėnesius nuo žvalgybos pareigūno komandiruotės į Lietuvos Respubliką dienos toliau taikomos šio straipsnio 5–16, 18, 26 ir 27 dalyse ir Valstybinio socialinio draudimo įstatymo 6 straipsnio 1 dalyje nustatytos garantijos, taip pat šio straipsnio 19 dalyje nustatyta automobilio, naudojamo tarnybos reikmėms, nuomos ir veiklos nuomos išlaidų atlyginimo garantija.
 
 Straipsnio pakeitimai:
 [Nr. XIV-1123](../../pakeitimai/2022/XIV-1123.md), 2022-05-24, paskelbta TAR 2022-06-10, i. k. 2022-12615
+[Nr. XV-740](../../pakeitimai/2025/XV-740.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00071
 
 65 straipsnis. Žvalgybos pareigūnų atostogos
 
@@ -1789,18 +1906,13 @@ Straipsnio dalies pakeitimai:
 
 2. Šio straipsnio 1 dalyje nustatyto dydžio kompensacija žvalgybos pareigūnams, turintiems daugiau kaip 5 metus žvalgybos pareigūno tarnybos stažo, didinama pusantro karto, daugiau kaip 10 metų – du kartus, daugiau kaip 20 metų – tris kartus.
 
-69 straipsnis. Kompensacijos žvalgybos pareigūno žūties (mirties) ar sveikatos sutrikdymo atveju
+69 straipsnis. Kompensacijos žvalgybos pareigūno žūties (mirties) ar sveikatos sutrikimo atveju
 
-1. Žvalgybos pareigūnui žuvus (mirus) dėl tarnybos žvalgybos institucijoje, jo šeimai, nepilnamečiams vaikams (įvaikiams), taip pat besimokantiems nustatyta tvarka įregistruotų mokymo įstaigų nuolatinėse studijose vaikams (įvaikiams), iki jiems sukaks 24 metai, sutuoktiniui, žuvusiojo (mirusiojo) vaikams, gimusiems po jo žūties (mirties), tėvui ar motinai ir nedarbingiems asmenims, kurie buvo žuvusiojo (mirusiojo) išlaikomi arba jo žūties (mirties) dieną turėjo teisę gauti jo išlaikymą, per vienus metus nuo žvalgybos pareigūno žūties (mirties) lygiomis dalimis išmokama 93,1 mėnesinių tarnybinių atlyginimų dydžio vienkartinė kompensacija, sumažinta priklausančios išmokėti Lietuvos Respublikos nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatyme nustatytos vienkartinės socialinio draudimo išmokos apdraustajam mirus dydžiu.
-Straipsnio dalies pakeitimai:
-[Nr. XII-1645](../../pakeitimai/2015/XII-1645.md), 2015-04-23, paskelbta TAR 2015-04-30, i. k. 2015-06587
-[Nr. XIII-1808](../../pakeitimai/2018/XIII-1808.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21821
+1. Žvalgybos pareigūnui žuvus (mirus) dėl tarnybos žvalgybos institucijoje, jo nepilnamečiams vaikams (įvaikiams), taip pat besimokantiems bendrojo ugdymo mokyklose, profesinio mokymo įstaigose, aukštosiose mokyklose pagal nuolatinės ar ištęstinės studijų formų programas vaikams (įvaikiams), iki jiems sukaks 24 metai, sutuoktiniui, žuvusiojo (mirusiojo) vaikams, gimusiems po jo žūties (mirties), tėvui ar motinai ir nedarbingiems asmenims, kurie buvo žuvusiojo (mirusiojo) išlaikomi arba jo žūties (mirties) dieną turėjo teisę gauti jo išlaikymą, per vienus metus nuo žvalgybos pareigūno žūties (mirties) lygiomis dalimis išmokama 93,1 mėnesinių tarnybinių atlyginimų dydžio vienkartinė kompensacija, sumažinta priklausančios išmokėti Lietuvos Respublikos nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatyme nustatytos vienkartinės draudimo išmokos apdraustajam mirus dydžiu.
 
-2. Žvalgybos pareigūną pripažinus nežinia kur esančiu ar paskelbus mirusiu, laikoma, kad jis yra pripažintas nežinia kur esančiu ar paskelbtas mirusiu dėl tarnybos, jeigu neįrodyta kitaip, jo šeimos nariams, nurodytiems šio straipsnio 1 dalyje, ir nedarbingiems asmenims, kurie buvo jo išlaikomi arba pripažinimo nežinia kur esančiu ar paskelbimo mirusiu dieną turėjo teisę gauti jo išlaikymą, nuo pareigūno pripažinimo nežinia kur esančiu ar paskelbimo mirusiu dienos kas mėnesį lygiomis dalimis mokama jo vidutinio tarnybinio atlyginimo dydžio kompensacija, neviršijant 93,1 mėnesinių tarnybinių atlyginimų dydžio sumos.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-1808](../../pakeitimai/2018/XIII-1808.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21821
+2. Žvalgybos pareigūną pripažinus nežinia kur esančiu ar paskelbus mirusiu, laikoma, kad jis yra pripažintas nežinia kur esančiu ar paskelbtas mirusiu dėl tarnybos, jeigu neįrodyta kitaip, asmenims, nurodytiems šio straipsnio 1 dalyje, ir nedarbingiems asmenims, kurie buvo jo išlaikomi arba pripažinimo nežinia kur esančiu ar paskelbimo mirusiu dieną turėjo teisę gauti jo išlaikymą, nuo pareigūno pripažinimo nežinia kur esančiu ar paskelbimo mirusiu dienos kas mėnesį lygiomis dalimis mokama jo vidutinio tarnybinio atlyginimo dydžio kompensacija, neviršijant 93,1 mėnesinių tarnybinių atlyginimų dydžio sumos.
 
-3. Žvalgybos pareigūnui, kurio sveikata sutriko atliekant tarnybines pareigas arba kurio sveikata sutriko dėl tarnybinių pareigų atlikimo ar žvalgybos pareigūno statuso, išmokama tokio dydžio jo vidutinio tarnybinio atlyginimo dydžio kompensacija, sumažinta priklausančios išmokėti Lietuvos Respublikos nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatyme nustatytos netekto dalyvumo (iki 2023 m. gruodžio 31 d. – darbingumo) vienkartinės kompensacijos ar netekto dalyvumo (iki 2023 m. gruodžio 31 d. – darbingumo) periodinės kompensacijos, mokėtinos ne daugiau kaip 12 mėnesių, dydžiu:
+3. Žvalgybos pareigūnui, kurio sveikata sutriko atliekant tarnybines pareigas arba kurio sveikata sutriko dėl tarnybinių pareigų atlikimo ar žvalgybos pareigūno statuso, išmokama tokio dydžio jo vidutinio tarnybinio atlyginimo dydžio kompensacija, sumažinta priklausančios išmokėti Nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatyme nustatytos netekto dalyvumo (iki 2023 m. gruodžio 31 d. – darbingumo) vienkartinės kompensacijos ar netekto dalyvumo (iki 2023 m. gruodžio 31 d. – darbingumo) periodinės kompensacijos, mokėtinos ne daugiau kaip 12 mėnesių, dydžiu ir vienkartinės kompensacijos, išmokėtos vadovaujantis šio straipsnio 4 dalimi, dydžiu:
 
 1) netekusiems 75–100 procentų dalyvumo (iki 2023 m. gruodžio 31 d. – darbingumo) – 46,55 mėnesinių vidutinių tarnybinių atlyginimų dydžio;
 
@@ -1808,58 +1920,53 @@ Straipsnio dalies pakeitimai:
 
 3) netekusiems 45–55 procentų dalyvumo (iki 2023 m. gruodžio 31 d. – darbingumo) – 27,93 mėnesinių vidutinių tarnybinių atlyginimų dydžio;
 
-4) netekusiems iki 40 procentų dalyvumo (iki 2023 m. gruodžio 31 d. – darbingumo) – 23,28 mėnesinių vidutinių tarnybinių atlyginimų dydžio;
+4) sunkaus sveikatos sutrikimo atveju, likus liekamųjų reiškinių ir dėl to sumažėjus jo tinkamumui tarnybai pagal sveikatos būklę, kuris nustatomas praėjus 12 mėnesių nuo laikinojo nedarbingumo termino pabaigos, – 18,62 mėnesinių vidutinių tarnybinių atlyginimų dydžio;
+TAR pastaba. Žvalgybos pareigūnams, kurie pagal iki 2026 m. sausio 31 d. galiojusį teisinį reguliavimą įgijo teisę į iki 2026 m. sausio 31 d. galiojusiame Žvalgybos įstatymo 69 straipsnio 3 dalies 4 punkte nurodyto dydžio kompensaciją ir dėl jos skyrimo kreipiasi po 2026 m. sausio 31 d., kompensacija skiriama ir išmokama vadovaujantis iki 2026 m. sausio 31 d. galiojusio teisinio reguliavimo nuostatomis.
 
-5) sunkaus sveikatos sutrikdymo atveju, likus liekamųjų reiškinių ir pasikeitus jo tinkamumo tarnybai laipsniui, kuris nustatomas praėjus 12 mėnesių nuo išgydymo, – 18,62 mėnesinių vidutinių tarnybinių atlyginimų dydžio;
+5) apysunkio sveikatos sutrikimo atveju, likus liekamųjų reiškinių ir dėl to sumažėjus jo tinkamumui tarnybai pagal sveikatos būklę, kuris nustatomas praėjus 6 mėnesiams nuo laikinojo nedarbingumo termino pabaigos, – 13,97 mėnesinių vidutinių tarnybinių atlyginimų dydžio;
 
-6) apysunkio sveikatos sutrikdymo atveju, likus liekamųjų reiškinių ir pasikeitus jo tinkamumo tarnybai laipsniui, kuris nustatomas praėjus 6 mėnesiams nuo išgydymo, – 13,97 mėnesinių vidutinių tarnybinių atlyginimų dydžio;
+6) lengvo sveikatos sutrikimo atveju, likus liekamųjų reiškinių ir dėl to sumažėjus jo tinkamumui tarnybai pagal sveikatos būklę, kuris nustatomas praėjus 3 mėnesiams nuo laikinojo nedarbingumo termino pabaigos, – 9,31 mėnesinių vidutinių tarnybinių atlyginimų dydžio.
 
-7) lengvo sveikatos sutrikdymo atveju, likus liekamųjų reiškinių ir pasikeitus jo tinkamumo tarnybai laipsniui, kuris nustatomas praėjus 3 mėnesiams nuo išgydymo, – 9,31 mėnesinių vidutinių tarnybinių atlyginimų dydžio.
+4. Žvalgybos pareigūno sveikatos sutrikimo sunkumo laipsnį nustato Lietuvos kariuomenės Karinės medicinos ekspertizės komisija, sudaroma ir veikianti Vyriausybės nustatyta tvarka. Jeigu sunkaus, apysunkio ar lengvo sveikatos sutrikimo atveju žvalgybos pareigūnui po gydymo ir laikinojo nedarbingumo termino pabaigos neliko liekamųjų reiškinių (nėra motorinių ir (ar) sensorinių, ir (ar) psichinių, ir (ar) organų funkcijų sutrikimų) arba liko liekamųjų reiškinių, tačiau dėl to nesumažėjo žvalgybos pareigūno tinkamumas tarnybai pagal sveikatos būklę, arba liko liekamųjų reiškinių ir dėl to sumažėjo žvalgybos pareigūno tinkamumas tarnybai pagal sveikatos būklę, tačiau žvalgybos pareigūnas neįgijo teisės į šio straipsnio 3 dalyje nustatytą vienkartinę kompensaciją, ir įvykis, sukėlęs sveikatos sutrikimą, įvyko tarnybos metu, įskaitant vykimą į tarnybos vietą ir grįžimą iš jos, ir nelaimingo atsitikimo tyrimo išvadoje nurodyta, kad įvykis pripažintas nelaimingu atsitikimu tarnyboje arba nelaimingu atsitikimu pakeliui į tarnybą ar iš tarnybos, žvalgybos pareigūnui mokama atitinkamai 1,87, 1,09 arba 0,32 vidutinio tarnybinio atlyginimo dydžio vienkartinė kompensacija, neviršijanti Nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatyme numatyto maksimalaus netekto dalyvumo vienkartinės kompensacijos, mokamos terminuotai netekus iki 20 procentų dalyvumo, dydžio. Vienkartinė kompensacija išmokama per 5 darbo dienas nuo žvalgybos institucijos vadovo sprendimo dėl vienkartinės kompensacijos išmokėjimo priėmimo dienos. Kompensacija nemokama, jeigu žvalgybos pareigūnas įgijo teisę į kompensaciją pagal Nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatymą.
 
-Straipsnio dalies pakeitimai:
-[Nr. XII-1645](../../pakeitimai/2015/XII-1645.md), 2015-04-23, paskelbta TAR 2015-04-30, i. k. 2015-06587
-[Nr. XIII-1808](../../pakeitimai/2018/XIII-1808.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21821
-[Nr. XIV-2392](../../pakeitimai/2023/XIV-2392.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25906
+5. Žvalgybos pareigūno dalyvumo lygis nustatomas Lietuvos Respublikos asmens su negalia teisių apsaugos pagrindų įstatymo nustatyta tvarka.
 
-4. Žvalgybos pareigūno sveikatos sutrikdymo sunkumo laipsnį, dalyvumo (iki 2023 m. gruodžio 31 d. – darbingumo) lygį teisės aktų nustatyta tvarka nustato Vyriausybė ar jos įgaliota institucija.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-2392](../../pakeitimai/2023/XIV-2392.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25906
+6. Ar žvalgybos pareigūno žūtis (mirtis) ar sveikatos sutrikimas yra susiję su tarnyba, nustatoma žvalgybos institucijos vadovo nustatyta tvarka.
 
-5. Ar žvalgybos pareigūno žūtis (mirtis) ar sveikatos sutrikdymas yra susijęs su tarnyba, nustatoma žvalgybos institucijos vadovo nustatyta tvarka.
-
-6. Šiame straipsnyje nustatytos kompensacijos nemokamos, jeigu:
+7. Šiame straipsnyje nustatytos kompensacijos nemokamos, jeigu:
 
 1) žvalgybos pareigūnas žuvo (mirė), sveikata sutriko jam darant nusikalstamą veiką;
 
-2) žvalgybos pareigūno žuvimo (mirties), sveikatos sutrikdymo priežastis buvo su tarnybinių pareigų atlikimu nesusijęs apsvaigimas nuo alkoholio, narkotinių, psichotropinių ar kitų psichiką veikiančių medžiagų;
+2) žvalgybos pareigūno žuvimo (mirties), sveikatos sutrikimo priežastis buvo su tarnybinių pareigų atlikimu nesusijęs apsvaigimas nuo alkoholio, narkotinių, psichotropinių ar kitų psichiką veikiančių medžiagų;
 
-3) žvalgybos pareigūnas nusižudė, kėsinosi nusižudyti ar tyčia sutrikdė sau sveikatą;
+3) žvalgybos pareigūnas nusižudė, kėsinosi nusižudyti ar tyčia susižalojo;
 
 4) žvalgybos pareigūnas žuvo (mirė), sveikata sutriko eismo įvykio metu, jeigu vairavo transporto priemonę neturėdamas teisės jos vairuoti ir tai nesusiję su tarnybinių pareigų atlikimu arba perdavė ją vairuoti asmeniui, apsvaigusiam nuo alkoholio, narkotinių, psichotropinių ar kitų psichiką veikiančių medžiagų arba neturinčiam teisės jos vairuoti;
 
 5) žvalgybos pareigūnas žuvo (mirė) ar jo sveikata sutriko dėl ligos ir tai nesusiję su tarnybinių pareigų atlikimu;
 
-6) žvalgybos pareigūno žūties (mirties), sveikatos sutrikdymo priežastis buvo saugos taisyklių pažeidimas.
+6) žvalgybos pareigūno žūties (mirties), sveikatos sutrikimo priežastis buvo saugumo technikos ar pareiginių nuostatų reikalavimų nesilaikymas.
 
-7. Žvalgybos pareigūnui, kuriam buvo išmokėta kompensacija pagal šio straipsnio 3 dalies 5, 6 arba 7 punktą ir kuriam vėliau dėl to paties sveikatos sutrikdymo nustatomas ir dalyvumo (iki 2023 m. gruodžio 31 d. – darbingumo) lygis, papildomai išmokamas pagal šio straipsnio 3 dalies 5, 6 arba 7 punktą išmokėtos kompensacijos ir šio straipsnio 3 dalies 1, 2, 3 arba 4 punkte nurodytos kompensacijos, atsižvelgiant į nustatytą dalyvumo (iki 2023 m. gruodžio 31 d.– darbingumo) lygį, skirtumas.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-2392](../../pakeitimai/2023/XIV-2392.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25906
+8. Žvalgybos pareigūnui, kuriam buvo išmokėta kompensacija pagal šio straipsnio 3 dalies 4, 5 arba 6 punktą ir kuriam vėliau dėl to paties sveikatos sutrikimo nustatomas ir dalyvumo (iki 2023 m. gruodžio 31 d. – darbingumo) lygis, papildomai išmokamas pagal šio straipsnio 3 dalies 4, 5 arba 6 punktą išmokėtos kompensacijos ir šio straipsnio 3 dalies 1, 2 arba 3 punkte nurodytos kompensacijos, atsižvelgiant į nustatytą dalyvumo (iki 2023 m. gruodžio 31 d.– darbingumo) lygį, skirtumas.
 
-8. Mokėtinos kompensacijos dydis apskaičiuojamas pagal vidutinį žuvusio ar nukentėjusio žvalgybos pareigūno tarnybinį atlyginimą.
+9. Mokėtinos kompensacijos dydis apskaičiuojamas pagal vidutinį žuvusio ar nukentėjusio žvalgybos pareigūno tarnybinį atlyginimą.
 
-9. Žvalgybos pareigūnai, žuvę (mirę) dėl tarnybos žvalgybos institucijoje, laidojami valstybės lėšomis. Valstybės finansuojamų laidojimo išlaidų dydį nustato ir Žvalgybos pareigūnų, žuvusių (mirusių) dėl tarnybos žvalgybos institucijoje, valstybės finansuojamų laidojimo išlaidų aprašą tvirtina Vyriausybė.
-Papildyta straipsnio dalimi:
-[Nr. XII-2621](../../pakeitimai/2016/XII-2382.md), 2016-09-20, paskelbta TAR 2016-09-28, i. k. 2016-24162
+10. Žvalgybos pareigūnai, žuvę (mirę) dėl tarnybos žvalgybos institucijoje, laidojami valstybės lėšomis. Valstybės finansuojamų laidojimo išlaidų dydį nustato ir žvalgybos pareigūnų, žuvusių (mirusių) dėl tarnybos žvalgybos institucijoje, valstybės finansuojamų laidojimo išlaidų aprašą tvirtina Vyriausybė.
 
-10. Žvalgybos pareigūno, kuris žuvo (mirė) užsienyje dėl tarnybos žvalgybos institucijoje, taip pat užsienyje žuvusių (mirusių) kartu su žvalgybos pareigūnu užsienyje gyvenusių asmenų: sutuoktinio, nepilnamečių vaikų (įvaikių), kurie nėra emancipuoti ar sudarę santuokos, pilnamečių vaikų (įvaikių) iki 20 metų, kurie su žvalgybos pareigūnu turi bendrą ūkį, nėra sudarę santuokos ir dar nėra įgiję vidurinio išsilavinimo, sutuoktinio nepilnamečių vaikų (įvaikių), kurių gyvenamoji vieta yra nustatyta kartu su žvalgybos pareigūno sutuoktiniu ir kurie nėra emancipuoti ar sudarę santuokos, pilnamečių vaikų (įvaikių) iki 20 metų, kurių gyvenamoji vieta yra nustatyta kartu su žvalgybos pareigūno sutuoktiniu ir kurie su žvalgybos pareigūnu turi bendrą ūkį, nėra sudarę santuokos ir dar nėra įgiję vidurinio išsilavinimo, išlaikytinių, kurių globėju ar rūpintoju yra paskirtas žvalgybos pareigūnas ir (ar) jo sutuoktinis, palaikų parvežimo į Lietuvos Respubliką išlaidos apmokamos valstybės lėšomis Vyriausybės nustatytomis sąlygomis ir tvarka.
-Papildyta straipsnio dalimi:
-[Nr. XIII-675](../../pakeitimai/2017/XIII-675.md), 2017-10-12, paskelbta TAR 2017-10-23, i. k. 2017-16705
+11. Žvalgybos pareigūno, kuris žuvo (mirė) užsienyje dėl tarnybos žvalgybos institucijoje, taip pat užsienyje žuvusių (mirusių) kartu su žvalgybos pareigūnu užsienyje gyvenusių šeimos narių palaikų parvežimo į Lietuvos Respubliką išlaidos apmokamos valstybės lėšomis Vyriausybės nustatytomis sąlygomis ir tvarka.
+
+Straipsnio pakeitimai:
+[Nr. XV-740](../../pakeitimai/2025/XV-740.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00071
 
 70 straipsnis. Kitos žvalgybos pareigūnų garantijos
 
-1. Žvalgybos pareigūnams, kurių materialinė būklė tapo sunki dėl ligos, šeimos nario ligos ar mirties, stichinės nelaimės, turto netekimo, taip pat kitais ypatingais atvejais gali būti skiriama iki 5 minimaliųjų mėnesinių algų dydžio pašalpa.
+1. Žvalgybos pareigūnams, kurių materialinė padėtis tapo sunki dėl jų pačių ligos, artimųjų giminaičių, taip pat sutuoktinio, partnerio, sugyventinio tėvų (įtėvių), vaikų (įvaikių), brolių (įbrolių), seserų (įseserių) bei išlaikytinių, kurių globėju ar rūpintoju yra paskirtas žvalgybos pareigūnas, ligos ar mirties, ekstremaliosios situacijos, turto netekimo, gali būti skiriama iki 5 minimaliųjų mėnesinių algų dydžio pašalpa.
+Straipsnio dalies pakeitimai:
+[Nr. XV-740](../../pakeitimai/2025/XV-740.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00071
 
-2. Mirusio, išskyrus žuvusį dėl tarnybos žvalgybos institucijoje, žvalgybos pareigūno šeimos nariams išmokama vieno mėnesio jo gauto vidutinio tarnybinio atlyginimo dydžio pašalpa.
+2. Mirusio, išskyrus žuvusį dėl tarnybos žvalgybos institucijoje, žvalgybos pareigūno vienam iš asmenų, nurodytų šio įstatymo 69 straipsnio 1 dalyje, išmokama vieno mėnesio jo gauto vidutinio tarnybinio atlyginimo dydžio pašalpa.
+Straipsnio dalies pakeitimai:
+[Nr. XV-740](../../pakeitimai/2025/XV-740.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00071
 
 3. Asmuo gali būti priimamas į tarnybą žvalgybos institucijoje arba jam leidžiama toliau tęsti tarnybą ir esant neigiamiems sveikatos patikrinimo rezultatams, jeigu dėl žvalgybos institucijos vadovo pripažintų svarbių priežasčių to reikia tarnybos interesams užtikrinti.
 
@@ -1871,7 +1978,9 @@ Papildyta straipsnio dalimi:
 
 1) kai žvalgybos pareigūnas pagal kvietimą ar šaukimą yra išvykęs į teismą arba į teisėsaugos ar kontrolės (priežiūros) funkcijas atliekančias institucijas;
 
-2) artimųjų giminaičių (tėvų (įtėvių), vaikų (įvaikių), brolių (įbrolių), seserų (įseserių), senelių, vaikaičių), sutuoktinio, jo tėvų (įtėvių), vaikų (įvaikių), brolių (įbrolių), seserų (įseserių), partnerio, sugyventinio, jo tėvų (įtėvių), vaikų (įvaikių), brolių (įbrolių) ir seserų (įseserių) mirties atveju – iki 3 darbo dienų;
+2) artimųjų giminaičių, taip pat sutuoktinio, partnerio, sugyventinio tėvų (įtėvių), vaikų (įvaikių), brolių (įbrolių), seserų (įseserių) bei išlaikytinių, kurių globėju ar rūpintoju yra paskirtas žvalgybos pareigūnas, mirties atveju – iki 3 darbo dienų;
+Straipsnio punkto pakeitimai:
+[Nr. XV-740](../../pakeitimai/2025/XV-740.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00071
 
 3) donorams – darbo dienomis, kuriomis jie teisės aktų nustatyta tvarka turi būti atleidžiami nuo tarnybos.
 
@@ -1884,9 +1993,12 @@ Papildyta straipsnio dalimi:
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-2392](../../pakeitimai/2023/XIV-2392.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25906
 
-71 straipsnis. Specialiosios žvalgybos pareigūnų ir slaptųjų bendradarbių socialinės garantijos
+71 straipsnis. Žvalgybos pareigūnų, rezervo žvalgybos pareigūnų ir slaptųjų bendradarbių specialiosios socialinės garantijos
 
-Žvalgybos pareigūnams ir slaptiesiems bendradarbiams specialiąsias socialines garantijas nustato Vyriausybė.
+Žvalgybos pareigūnų, rezervo žvalgybos pareigūnų ir slaptųjų bendradarbių specialiąsias socialines garantijas nustato Vyriausybė.
+
+Straipsnio pakeitimai:
+[Nr. XV-740](../../pakeitimai/2025/XV-740.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00071
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
@@ -2008,9 +2120,68 @@ Lietuvos Respublikos žvalgybos įstatymo
  nuo 1,11
 
 ___________________
-
 Papildyta priedu:
 [Nr. XIV-2017](../../pakeitimai/2023/XIV-2017.md), 2023-05-25, paskelbta TAR 2023-06-09, i. k. 2023-11596
+
+Lietuvos Respublikos
+žvalgybos įstatymo
+3 priedas
+
+žvalgybos pareigūnų KIEKVIENŲ 5 METŲ TARNYBOS IŠMOKŲ DYDŽIAI
+
+ Eil. Nr.
+ Ištarnauta metų pagal profesinės karo tarnybos arba žvalgybos pareigūno tarnybos  sutartį
+ Paskutinių 5 metų žvalgybos pareigūnų išmokų koeficientai (pareiginės algos (atlyginimo) baziniais dydžiais), priklausantys nuo tarnybinės veiklos vertinimo vidurkio
+
+ išmokų dydžiai
+
+ labai gerai
+ gerai
+
+ 1.
+ 5 metai
+ 3,13
+ 2,09
+
+ 2.
+ 10 metų
+ 3,34
+ 2,30
+
+ 3.
+ 15 metų
+ 3,55
+ 2,51
+
+ 4.
+ 20 metų
+ 3,76
+ 2,71
+
+ 5.
+ 25 metai
+ 3,96
+ 2,92
+
+ 6.
+ 30 metų
+ 4,17
+ 3,13
+
+ 7.
+ 35 metai
+ 4,38
+ 3,34
+
+ 8.
+ 40 metų
+ 4,59
+ 3,55
+
+____________________
+
+Papildyta priedu:
+[Nr. XV-740](../../pakeitimai/2025/XV-740.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00071
 
 Pakeitimai:
 
@@ -2138,3 +2309,8 @@ Lietuvos Respublikos žvalgybos įstatymo Nr. VIII-1861 2, 48 ir 49 straipsnių 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-252](../../pakeitimai/2025/XV-252.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11023
 Lietuvos Respublikos žvalgybos įstatymo Nr. VIII-1861 64-1 straipsnio pakeitimo įstatymas
+
+26.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-740](../../pakeitimai/2025/XV-740.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00071
+Lietuvos Respublikos žvalgybos įstatymo Nr. VIII-1861 pakeitimo įstatymas
