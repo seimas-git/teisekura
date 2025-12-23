@@ -2180,6 +2180,10 @@ f) teisės aktų nustatytose vietose ir laiku vykdant verslinę žvejybą;
 
 g) nepertraukiamai, bet ne ilgiau kaip 30 darbo dienų, rangos būdu nuo spalio 1 d. iki kovo 15 d. vykdant pagrindinius miško kirtimus ir turint leidimą kirsti mišką;
 
+h) užtikrinti Vadovybės apsaugos tarnybos saugomų asmenų ir objektų, kaip jie apibrėžiami Vadovybės apsaugos įstatyme, saugumą;
+Papildyta papunkčiu:
+[Nr. XV-721](../../pakeitimai/2025/XV-202--2026-01-01.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23013
+
 16) statyti statinius, išskyrus statinius, kurių statyba atitinka savivaldybės ir (ar) vietovės lygmens kompleksinio teritorijų planavimo dokumentų ir saugomų teritorijų specialiojo teritorijų planavimo dokumentų sprendinius ir atvejus, kai Saugomų teritorijų įstatyme nustatytomis sąlygomis:
 
 a) statomi statiniai, susiję su valstybinio parko steigimo tikslais;
@@ -2193,7 +2197,9 @@ Papunkčio pakeitimai:
 
 d) atkuriami kultūros paveldo objektai pagal Nekilnojamojo kultūros paveldo apsaugos įstatymą;
 
-e) statomi statiniai, siekiant užtikrinti valstybės sienos apsaugą, valstybinio jūrų uosto veiklą;
+e) statomi statiniai, siekiant užtikrinti valstybės sienos apsaugą, Vadovybės apsaugos tarnybos saugomų asmenų ir objektų, kaip jie apibrėžiami Vadovybės apsaugos įstatyme, saugumą, valstybinio jūrų uosto veiklą;
+Papunkčio pakeitimai:
+[Nr. XV-721](../../pakeitimai/2025/XV-202--2026-01-01.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23013
 
 f) statomi sodybos pastatai ir inžineriniai statiniai sodybose;
 
@@ -2561,9 +2567,10 @@ MIŠKO ŽEMĖJE TAIKOMOS SPECIALIOSIOS ŽEMĖS NAUDOJIMO SĄLYGOS
 
 Miško žemėje draudžiama:
 
-1) statyti statinius ir (ar) įrenginius, tiesti inžinerinius tinklus, išskyrus inžinerinius tinklus (įskaitant laikomus kilnojamaisiais daiktais), dviračių ir pėsčiųjų takus siaurose – iki 10 metrų pločio (įskaitant inžinerinių tinklų apsaugos zonų plotį) – žemės juostose ir miško infrastruktūrai priskiriamus inžinerinius statinius ir (ar) įrenginius;
+1) statyti statinius ir (ar) įrenginius, tiesti inžinerinius tinklus, išskyrus inžinerinius tinklus, įskaitant laikomus kilnojamaisiais daiktais, dviračių ir pėsčiųjų takus siaurose – iki 10 metrų pločio, įskaitant inžinerinių tinklų apsaugos zonų plotį, – žemės juostose ir miško infrastruktūrai priskiriamus statinius ir (ar) įrenginius;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-2380](../../pakeitimai/2023/XIV-2323.md), 2023-12-14, paskelbta TAR 2023-12-23, i. k. 2023-25331
+[Nr. XV-722](../../pakeitimai/2025/XV-202--2026-01-01.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23014
 
 2) paversti miško žemę kitomis žemės naudmenomis, išskyrus Miškų įstatyme nustatytus atvejus;
 
@@ -3447,13 +3454,24 @@ Straipsnio punkto pakeitimai:
 2. Krašto apsaugos ministerija nepritaria projektui ar numatomai veiklai, jeigu šio straipsnio 1 dalyje nurodyti darbai trukdys krašto apsaugos veiklai ir jos apsaugai ir (ar) dėl krašto apsaugos vykdomos veiklos kils grėsmė šiuos darbus vykdančių asmenų ar jų turto saugumui.
 
 ANTRASIS SKIRSNIS
-TERITORIJOSE, KURIOSE, ATSIŽVELGIANT Į NACIONALINIO SAUGUMO REIKALAVIMUS, TAIKOMI STATYBOS APRIBOJIMAI, TAIKOMOS SPECIALIOSIOS ŽEMĖS NAUDOJIMO SĄLYGOS
+TERITORIJOSE, KURIOSE, ATSIŽVELGIANT Į NACIONALINIO SAUGUMO REIKALAVIMUS, TAIKOMI ŪKINĖS IR (AR) KITOKIOS VEIKLOS APRIBOJIMAI, TAIKOMOS SPECIALIOSIOS ŽEMĖS NAUDOJIMO SĄLYGOS
 
-135 straipsnis. Specialiosios žemės naudojimo sąlygos teritorijose, kuriose, atsižvelgiant į nacionalinio saugumo reikalavimus, taikomi statybos apribojimai
+135 straipsnis. Specialiosios žemės naudojimo sąlygos teritorijose, kuriose, atsižvelgiant į nacionalinio saugumo reikalavimus, taikomi ūkinės ir (ar) kitokios veiklos apribojimai
 
-1. Teritorijose, kuriose, atsižvelgiant į nacionalinio saugumo reikalavimus, taikomi statybos apribojimai, Vyriausybės nustatyta tvarka negavus Lietuvos kariuomenės vado ir kitų nacionalinį saugumą užtikrinančių institucijų pritarimo (derinimo) projektui, draudžiama statyti, rekonstruoti ar įrengti vėjo elektrines.
+1. Teritorijose, kuriose, atsižvelgiant į nacionalinio saugumo reikalavimus, taikomi ūkinės ir (ar) kitokios veiklos apribojimai, draudžiama:
 
-2. Lietuvos kariuomenės vadas nepritaria projektui, jeigu planuojamos statyti vėjo elektrinės nurodytose statybos vietose kliudys stebėti, kontroliuoti ir ginti oro erdvę, kitos nacionalinį saugumą užtikrinančios institucijos – jeigu planuojamos statyti vėjo elektrinės nurodytose statybos vietose kliudys atlikti tiesiogines jų funkcijas, susijusias su nacionalinio saugumo užtikrinimu. Vėjo elektrinių statybos vietų su Lietuvos kariuomenės vadu ir kitomis nacionalinį saugumą užtikrinančiomis institucijomis derinimo sąlygos nustatytos Atsinaujinančių išteklių energetikos įstatyme.
+1) 100 m atstumu į abi puses nuo kelio briaunų prie valstybinės reikšmės magistralinių ir krašto kelių kirsti želdinius ne miško žemėje, išskyrus žuvusius, ligų ir kenkėjų pažeistus, pavojų eismo saugumui ir elektros linijoms keliančius medžius, ir vykdyti plynuosius pagrindinius miško kirtimus. Vykdant atrankinius ir atvejinius pagrindinius miško kirtimus, paskutinis kirtimų atvejis vykdomas, kai kertamoje biržėje atkurto miško medžių vidutinis aukštis yra ne mažesnis kaip 2,5 m;
+
+2) 20 km atstumu į Lietuvos Respublikos teritorijos gilumą nuo valstybės sienos su Rusijos Federacija ir su Baltarusijos Respublika vykdyti plynuosius pagrindinius miško kirtimus didesnėse kaip 1,5 ha biržėse. Nauja plynųjų pagrindinių miško kirtimų biržė šalia anksčiau plynaisiais kirtimais (plynaisiais pagrindiniais, plynaisiais sanitariniais ir specialiaisiais miško kirtimais) iškirstos biržės turi būti šliejama laikantis aplinkos ministro tvirtinamų miško kirtimų taisyklių reikalavimų, kai anksčiau iškirstoje biržėje atkurto miško medžių vidutinis aukštis yra ne mažesnis kaip 2,5 m;
+
+3) 100 m atstumu nuo miestų ir miestelių teritorijų ribų vykdyti plynuosius pagrindinius miško kirtimus. Vykdant atrankinius ir atvejinius pagrindinius miško kirtimus, paskutinis kirtimų atvejis vykdomas, kai kertamoje biržėje atkurto miško medžių vidutinis aukštis yra ne mažesnis kaip 2,5 m.
+
+2. Teritorijose, kuriose, atsižvelgiant į nacionalinio saugumo reikalavimus, taikomi ūkinės ir (ar) kitokios veiklos apribojimai, Vyriausybės nustatyta tvarka negavus Lietuvos kariuomenės vado ir kitų nacionalinį saugumą užtikrinančių institucijų pritarimo (derinimo) projektui, draudžiama statyti, rekonstruoti ar įrengti vėjo elektrines.
+
+3. Lietuvos kariuomenės vadas nepritaria projektui, jeigu planuojamos statyti vėjo elektrinės nurodytose statybos vietose kliudys stebėti, kontroliuoti ir ginti oro erdvę, kitos nacionalinį saugumą užtikrinančios institucijos – jeigu planuojamos statyti vėjo elektrinės nurodytose statybos vietose kliudys atlikti tiesiogines jų funkcijas, susijusias su nacionalinio saugumo užtikrinimu. Vėjo elektrinių statybos vietų su Lietuvos kariuomenės vadu ir kitomis nacionalinį saugumą užtikrinančiomis institucijomis derinimo sąlygos nustatomos Atsinaujinančių išteklių energetikos įstatyme.
+
+Skirsnio pakeitimai:
+[Nr. XV-202](../../pakeitimai/2025/XV-202.md), 2025-05-15, paskelbta TAR 2025-05-22, i. k. 2025-09085
 
 TREČIASIS SKIRSNIS
 VALSTYBĖS SIENOS APSAUGOS OBJEKTŲ IR ĮRENGINIŲ APSAUGOS ZONOS IR JOSE TAIKOMOS SPECIALIOSIOS ŽEMĖS NAUDOJIMO SĄLYGOS
@@ -4317,3 +4335,13 @@ Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatymo Nr. XIII
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-394](../../pakeitimai/2025/XV-202.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12147
 Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatymo Nr. XIII-2166 108 straipsnio pakeitimo įstatymas
+
+19.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-721](../../pakeitimai/2025/XV-202--2026-01-01.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23013
+Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatymo Nr. XIII-2166 84 straipsnio pakeitimo įstatymas
+
+20.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-722](../../pakeitimai/2025/XV-202--2026-01-01.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23014
+Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatymo Nr. XIII-2166 59, 60, 95 ir 99 straipsnių pakeitimo įstatymas
