@@ -1841,3 +1841,8 @@ Lietuvos Respublikos kelių transporto kodekso 21 straipsnio pakeitimo įstatyma
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-289](../pakeitimai/2025/XV-289.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11226
 Lietuvos Respublikos kelių transporto kodekso 9 straipsnio ir priedo pakeitimo įstatymas
+
+27.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-659](../pakeitimai/2025/XV-659.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22530
+Lietuvos Respublikos kelių transporto kodekso 8-1, 11, 16, 17-1, 18, 18-2 straipsnių pakeitimo ir Kodekso papildymo 18-2 straipsniu įstatymo Nr. XIV-1827 pavadinimo, 8 straipsnio pakeitimo ir 7 straipsnio pripažinimo netekusiu galios įstatymas
