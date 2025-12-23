@@ -30,7 +30,9 @@ Straipsnio dalies pakeitimai:
 
 4. Biudžetinių įstaigų pajamos – biudžetinių įstaigų gautos pajamos už trumpalaikio ir ilgalaikio materialiojo turto nuomą, teikiamas paslaugas (išskyrus paslaugas, už kurias mokama valstybės rinkliava ir žyminis mokestis), kitos gautos pajamos, kurių panaudojimo paskirtis nustatyta Europos Sąjungos teisės aktuose, tarptautinėse sutartyse, įstatymuose arba Lietuvos Respublikos Vyriausybės nutarimuose, kurios įmokamos į valstybės biudžetą ar savivaldybių biudžetus ir naudojamos vadovaujantis įstatymais arba Vyriausybės nutarimais, savivaldybės tarybos sprendimais šių įstaigų vykdomoms programoms finansuoti.
 
-5. Ekonominės raidos scenarijus – finansų ministerijos pasirinktų ir įvardytų prielaidų nulemtas, esamais statistiniais duomenimis pagrįstas, nacionalinių sąskaitų duomenims ir ekonomikos dėsningumams neprieštaraujantis ekonominės raidos apibūdinimas, pagal kurį rengiamas Lietuvos Respublikos tam tikrų metų biudžeto patvirtinimo įstatymo, kuriuo tvirtinami Lietuvos Respublikos tam tikrų metų valstybės biudžeto, savivaldybių biudžetų rodikliai ir vidutinės trukmės konsoliduotojo biudžeto rodikliai, projektas.
+5. Neteko galios nuo 2026-01-01
+Straipsnio dalies naikinimas:
+[Nr. XV-757](../../pakeitimai/2025/XV-757.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23072
 
 6. Finansavimas – lėšų pervedimas į asignavimų valdytojų ir valstybės ir savivaldybių biudžetinių įstaigų sąskaitas programoms vykdyti ir kitų subjektų sąskaitas atitinkamo asignavimų valdytojo programoms vykdyti arba tiesioginis biudžetinių įstaigų ir kitų subjektų programų išlaidų apmokėjimas iš valstybės iždo ir savivaldybių iždų sąskaitų.
 
@@ -44,7 +46,9 @@ Straipsnio dalies pakeitimai:
 
 11. Savivaldybės biudžetas – savivaldybės tarybos tvirtinamas savivaldybės biudžeto pajamų ir asignavimų planas biudžetiniams metams.
 
-12. Struktūrinis valdžios sektoriaus balanso rodiklis – pagal ekonominį ciklą patikslintas valdžios sektoriaus balanso rodiklis, kuriuo rodoma, koks būtų valdžios sektoriaus pajamų ir išlaidų skirtumas, jei faktinis bendrasis vidaus produktas būtų lygus potencialiam, kai netaikytos laikinojo poveikio priemonės, apimančios su ekonomikos cikliniais svyravimais nesusijusius veiksnius, kurie paveikia biudžeto rodiklius tik nurodytu laikotarpiu, sumažindami (ar padidindami) valdžios sektoriaus balanso rodiklį arba valstybės skolą (vienkartinis poveikis) arba pagerindami (ar pablogindami) biudžeto būklę biudžeto būklės ateityje sąskaita. Struktūrinis valdžios sektoriaus balanso rodiklis vertinamas remiantis 1997 m. liepos 7 d. Tarybos reglamento (EB) Nr. 1466/97 dėl biudžeto būklės priežiūros stiprinimo ir ekonominės politikos priežiūros bei koordinavimo su visais pakeitimais nuostatomis.
+12. Neteko galios nuo 2026-01-01
+Straipsnio dalies naikinimas:
+[Nr. XV-757](../../pakeitimai/2025/XV-757.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23072
 
 13. Valstybės biudžetas – Lietuvos Respublikos Seimo tvirtinamas valstybės biudžeto pajamų ir asignavimų planas biudžetiniams metams.
 
@@ -52,7 +56,9 @@ Straipsnio dalies pakeitimai:
 
 15. Vidutinės trukmės konsoliduotojo biudžeto asignavimai – vidutinės trukmės konsoliduotojo biudžeto lėšų suma, kurią sudaro valstybės biudžeto ir savivaldybių biudžetų asignavimai ir valstybės socialinių fondų biudžetų ir Privalomojo sveikatos draudimo fondo biudžeto išlaidos.
 
-16. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžiamos Lietuvos Respublikos Fiskalinės sutarties įgyvendinimo konstituciniame įstatyme, Lietuvos Respublikos strateginio valdymo įstatyme, Lietuvos Respublikos fiskalinės drausmės įstatyme, Lietuvos Respublikos viešojo sektoriaus atskaitomybės įstatyme, Lietuvos Respublikos biudžetinių įstaigų įstatyme, Lietuvos Respublikos valstybės socialinių fondų biudžetų sandaros įstatyme, Lietuvos Respublikos sveikatos draudimo įstatyme, Lietuvos Respublikos valstybės skolos įstatyme, Lietuvos Respublikos valstybės iždo įstatyme, Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatyme, Lietuvos Respublikos tarptautinių operacijų, pratybų ir kitų karinio bendradarbiavimo renginių įstatyme, Lietuvos Respublikos krizių valdymo ir civilinės saugos įstatyme, Lietuvos Respublikos nepaprastosios padėties įstatyme ir Lietuvos Respublikos asmenų perkėlimo į Lietuvos Respubliką įstatyme.
+16. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos arba vartojamos 2024 m. balandžio 29 d. Europos Parlamento ir Tarybos reglamente (ES) 2024/1263 dėl veiksmingo ekonominės politikos koordinavimo ir daugiašalės biudžeto priežiūros, kuriuo panaikinamas Tarybos reglamentas (EB) Nr. 1466/97, Lietuvos Respublikos asmenų perkėlimo į Lietuvos Respubliką įstatyme, Lietuvos Respublikos biudžetinių įstaigų įstatyme, Lietuvos Respublikos Fiskalinės sutarties įgyvendinimo konstituciniame įstatyme, Lietuvos Respublikos fiskalinės valdysenos įstatyme, Lietuvos Respublikos krizių valdymo ir civilinės saugos įstatyme, Lietuvos Respublikos nepaprastosios padėties įstatyme, Lietuvos Respublikos strateginio valdymo įstatyme, Lietuvos Respublikos sveikatos draudimo įstatyme, Lietuvos Respublikos tarptautinių operacijų, pratybų ir kitų karinio bendradarbiavimo renginių įstatyme, Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatyme, Lietuvos Respublikos valstybės iždo įstatyme, Lietuvos Respublikos valstybės skolos įstatyme, Lietuvos Respublikos valstybės socialinių fondų biudžetų sandaros įstatyme, Lietuvos Respublikos viešojo sektoriaus atskaitomybės įstatyme.
+Straipsnio dalies pakeitimai:
+[Nr. XV-757](../../pakeitimai/2025/XV-757.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23072
 
 3 straipsnis. Asignavimų valdytojai
 
@@ -148,7 +154,9 @@ Straipsnio pakeitimai:
 
 6 straipsnis. Biudžeto sudarymo ir vykdymo bendrosios nuostatos
 
-1. Biudžeto sudarymo ir vykdymo teisinis pagrindas yra Lietuvos Respublikos Konstitucija, Fiskalinės sutarties įgyvendinimo konstitucinis įstatymas, šis įstatymas, Fiskalinės drausmės įstatymas, Lietuvos Respublikos Seimo statutas, Lietuvos Respublikos savivaldybių biudžetų pajamų nustatymo metodikos įstatymas, Strateginio valdymo įstatymas, tam tikrų metų biudžeto patvirtinimo įstatymas, savivaldybių tarybų priimti sprendimai dėl tam tikrų biudžetinių metų savivaldybių biudžetų patvirtinimo, Vyriausybės tvirtinamos biudžetų sudarymo ir vykdymo taisyklės, ekonominė ir funkcinė klasifikacijos ir kiti biudžeto pajamų gavimą ir programų finansavimą reglamentuojantys teisės aktai.
+1. Biudžeto sudarymo ir vykdymo teisinis pagrindas yra Lietuvos Respublikos Konstitucija, Fiskalinės sutarties įgyvendinimo konstitucinis įstatymas, šis įstatymas, Fiskalinės valdysenos įstatymas, Lietuvos Respublikos Seimo statutas, Lietuvos Respublikos savivaldybių biudžetų pajamų nustatymo metodikos įstatymas, Strateginio valdymo įstatymas, tam tikrų metų biudžeto patvirtinimo įstatymas, savivaldybių tarybų priimti sprendimai dėl tam tikrų biudžetinių metų savivaldybių biudžetų patvirtinimo, Vyriausybės tvirtinamos biudžetų sudarymo ir vykdymo taisyklės, ekonominė ir funkcinė klasifikacijos ir kiti biudžeto pajamų gavimą ir programų finansavimą reglamentuojantys teisės aktai.
+Straipsnio dalies pakeitimai:
+[Nr. XV-757](../../pakeitimai/2025/XV-757.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23072
 
 2. Valstybės biudžeto ir savivaldybių biudžetų sudarymo ir vykdymo metodiką tiek, kiek jos nenustato įstatymai ir Vyriausybės nutarimai, nustato finansų ministras.
 
@@ -240,11 +248,14 @@ Savivaldybių biudžetų asignavimai naudojami savarankiškosioms savivaldybių 
 
 2. Mero rezervo lėšos naudojamos savivaldybės tarybos nustatyta tvarka:
 
-1) ekstremaliosioms situacijoms ir (arba) ekstremaliesiems įvykiams likviduoti, jų padariniams šalinti ir padarytiems nuostoliams iš dalies kompensuoti;
+1) krizėms ar ekstremaliosioms situacijoms ir (arba) ekstremaliesiems įvykiams likviduoti, jų padariniams šalinti ir padarytiems nuostoliams iš dalies kompensuoti;
 
-2) gaisrų, stichinių nelaimių ir kitų įvykių padariniams likviduoti ir jų padarytiems nuostoliams iš dalies kompensuoti;
+2) gaisrų ar įvykių padariniams likviduoti ir jų padarytiems nuostoliams iš dalies kompensuoti;
 
 3) dėl nepaprastosios padėties atsiradusioms išlaidoms iš dalies apmokėti ir (arba) jos padariniams šalinti.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-757](../../pakeitimai/2025/XV-757.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23072
 
 16 straipsnis. Savivaldybių biudžetų sudarymas
 
@@ -297,16 +308,22 @@ VIDUTINĖS TRUKMĖS KONSOLIDUOTASIS BIUDŽETAS
 
 1. Vidutinės trukmės konsoliduotasis biudžetas tvirtinamas pamečiui kiekvieniems 3 biudžetiniams metams: pagal šiame straipsnyje nustatytas taisykles peržiūrint ankstesniais metais patvirtintų antrųjų ir trečiųjų biudžetinių metų, kai jie tampa pirmaisiais ir antraisiais biudžetiniais metais, rodiklius ir papildomai suplanuojant trečiųjų biudžetinių metų rodiklius. Vidutinės trukmės konsoliduotąjį biudžetą tvirtina Seimas priimdamas tam tikrų metų biudžeto patvirtinimo įstatymą, kuriame kiekvieniems iš 3 biudžetinių metų (pirmiesiems, antriesiems ir tretiesiems biudžetiniams metams) nustatomi rodikliai – agreguotos konsoliduotojo biudžeto pajamos (nurodoma bendra pajamų suma ir kiekvieno konsoliduotąjį biudžetą sudarančio biudžeto pajamų suma), agreguotas asignavimų limitas, kiekvienam konsoliduotąjį biudžetą sudarančiam biudžetui paskirstytos agreguoto asignavimų limito dalys ir nepaskirstyta agreguoto asignavimų limito dalis.
 
-2. Agreguotas asignavimų limitas nustatomas atsižvelgiant į valdžios sektoriaus finansų projekcijas (tikslinius rodiklius), parengtas įvertinus naujausio ekonominės raidos scenarijaus duomenis ir Europos Sąjungos bei Lietuvos Respublikos teisės aktuose nustatytas fiskalinės drausmės taisykles (toliau – fiskalinės drausmės taisyklės), atsižvelgiant į fiskalines rizikas ir valdžios sektoriaus finansų tvarumo vertinimą.
+2. Agreguotas asignavimų limitas nustatomas atsižvelgiant į grynųjų išlaidų augimo ribas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-757](../../pakeitimai/2025/XV-757.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23072
 
 3. Tam tikrų metų patvirtinti valstybės biudžeto asignavimai, valstybės socialinių fondų biudžetų išlaidos ir Privalomojo sveikatos draudimo fondo biudžeto išlaidos turi neviršyti atitinkamiems konsoliduotąjį biudžetą sudarantiems biudžetams tam tikrų metų biudžeto patvirtinimo įstatyme nustatytų paskirstytų agreguoto asignavimų limito dalių.
 
 4. Nepaskirstyta agreguoto asignavimų limito dalis pirmaisiais biudžetiniais metais sudaro ne mažiau kaip 0,5 procento ir ne daugiau kaip 1 procentą tais metais nustatyto agreguoto asignavimų limito ir naudojama šio įstatymo 28 straipsnio 1 dalyje nustatytų atvejų poveikiui amortizuoti, antraisiais biudžetiniais metais sudaro ne mažiau kaip 2 procentus, o trečiaisiais biudžetiniais metais – ne mažiau kaip 3 procentus tais metais nustatytų agreguotų asignavimų limitų. Rengiant tam tikrų metų biudžeto patvirtinimo įstatymo projektą ir peržiūrint ankstesnių metų biudžeto patvirtinimo įstatymu nustatytų antrųjų ir trečiųjų biudžetinių metų konsoliduotąjį biudžetą sudarantiems biudžetams paskirstytas agreguotų asignavimų limitų dalis, nepaskirstyta agreguoto asignavimų limito dalis gali būti paskirstoma konsoliduotąjį biudžetą sudarantiems biudžetams šio straipsnio 6 dalyje nustatytais atvejais. Kai tam tikrais metais kyla rizika dėl fiskalinės drausmės taisyklių nesilaikymo, tais metais nepaskirstyta agreguoto asignavimų limito dalis gali būti nenaudojama.
 TAR pastaba. 18 straipsnio 4 dalies redakcija taikoma rengiant Lietuvos Respublikos 2026–2028 ir vėlesnių metų biudžeto patvirtinimo įstatymų projektus.
 
-5. Rengiant tam tikrų metų biudžeto patvirtinimo įstatymo projektą, ankstesnių metų biudžeto patvirtinimo įstatyme nustatyti antrųjų ir trečiųjų metų agreguoti asignavimų limitai ir konsoliduotąjį biudžetą sudarantiems biudžetams paskirstytos agreguotų asignavimų limitų dalys gali būti tikslinami šiais atvejais:
+5. Rengiant tam tikrų metų biudžeto patvirtinimo įstatymo projektą, ankstesnių metų biudžeto patvirtinimo įstatyme nustatyti antrųjų ir trečiųjų metų agreguoti asignavimų limitai ir konsoliduotąjį biudžetą sudarantiems biudžetams paskirstytos agreguotų asignavimų limitų dalys gali būti tikslinami, jeigu neviršijamos grynųjų išlaidų augimo ribos, šiais atvejais:
+Straipsnio dalies pakeitimai:
+[Nr. XV-757](../../pakeitimai/2025/XV-757.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23072
 
-1) susidarius išskirtinėms aplinkybėms ir (arba) paskelbus valstybės lygio ekstremaliąją situaciją;
+1) paskelbus valstybės lygio ekstremaliąją situaciją;
+Straipsnio punkto pakeitimai:
+[Nr. XV-757](../../pakeitimai/2025/XV-757.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23072
 
 2) Seimui priėmus įstatymą, kuriuo didinamos arba mažinamos konsoliduotųjų biudžetų pajamos;
 
@@ -347,7 +364,9 @@ d) savivaldybių biudžetams skiriamų specialių tikslinių dotacijų sumos;
 
 e) gyventojų pajamų mokesčio dalis (procentais), tenkanti visų savivaldybių biudžetams nuo įplaukų į konsoliduotuosius valstybės biudžetą ir savivaldybių biudžetus, išskyrus fiksuoto dydžio gyventojų pajamų mokestį, mokamą už pajamas, gautas iš veiklos, kuria verčiamasi turint verslo liudijimą;
 
-f) valdžios sektoriaus balanso rodiklio arba valdžios sektoriaus balanso rodiklio postūmio vidutinio laikotarpio užduotys;
+f) Neteko galios nuo 2026-01-01
+Papunkčio naikinimas:
+[Nr. XV-757](../../pakeitimai/2025/XV-757.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23072
 
 2) vidutinės trukmės konsoliduotojo biudžeto rodikliai atskirai pirmiesiems, antriesiems ir tretiesiems biudžetiniams metams:
 
@@ -365,6 +384,15 @@ iii) valstybės socialinių fondų biudžetams tenkanti agreguoto asignavimų li
 
 iv) Privalomojo sveikatos draudimo fondo biudžetui tenkanti agreguoto asignavimų limito dalis (nurodoma bendra suma).
 
+3) vidutinės trukmės valdžios sektoriaus rodikliai atskirai pirmiesiems, antriesiems ir tretiesiems biudžetiniams metams vienos dešimtosios tikslumu:
+
+a) valdžios sektoriaus balanso rodiklis (nurodomas procentais BVP);
+
+b) grynųjų išlaidų augimas (nurodomas procentais).
+
+Papildyta straipsnio punktu:
+[Nr. XV-757](../../pakeitimai/2025/XV-757.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23072
+
 3. Tam tikrų metų biudžeto patvirtinimo įstatyme gali būti tvirtinami ir kiti šio straipsnio 2 dalyje nenumatyti rodikliai.
 
 4. Tam tikrų metų biudžeto patvirtinimo įstatyme gali būti nustatomos nuostatos dėl valstybės biudžeto lėšų naudojimo ribojimo ir (ar) įsipareigojimų, kuriems vykdyti reikia valstybės biudžeto lėšų, prisiėmimo ribojimo.
@@ -379,39 +407,56 @@ a) mokesčių išlaidų poveikį pajamoms;
 
 b) antrųjų ir trečiųjų biudžetinių metų valstybės biudžeto pajamas;
 
-c) vidutinio laikotarpio valdžios sektoriaus balanso rodiklių projekcijas, valdžios sektoriaus išlaidų ir pajamų projekcijas;
+c) pajamų ir išlaidų diskrecines priemones, nurodydama šių priemonių poveikio biudžeto pajamoms ir išlaidoms kiekybinį įvertinimą;
 
-d) numatytą vidutinio laikotarpio fiskalinę politiką, nurodydama, kaip užtikrinamas struktūrinio valdžios sektoriaus balanso rodiklio koregavimas siekiant vidutinio laikotarpio tikslo arba perteklinio valdžios sektoriaus;
+d) vidutiniu laikotarpiu planuojamą metinį grynųjų išlaidų pokytį ir jo palyginimą su metinėje pažangos ataskaitoje, rengiamoje pagal Reglamentą (ES) 2024/1263, (toliau – metinė pažangos ataskaita) pateiktomis atitinkamų metų grynųjų išlaidų augimo ribomis;
 
-e) vidutinio laikotarpio struktūrinius valdžios sektoriaus balanso rodiklius, apskaičiuotus remiantis tam tikrų metų biudžeto patvirtinimo įstatymo projekto rengimo metu Finansų ministerijos viešai paskelbtais naujausiais duomenimis apie Lietuvos Respublikos produkcijos atotrūkį nuo potencialo ir biudžeto balanso cikliškumo dedamąją (komponentę) (piniginiais vienetais išreiškiamą rodiklį, kuriuo rodomas produkcijos atotrūkio nuo potencialo poveikis valdžios sektoriaus balanso rodikliui per ataskaitinį laikotarpį);
+e) bet kokio nuokrypio nuo grynųjų išlaidų augimo ribų priežastis, jeigu iš Seimo tvirtinamų biudžetų projektų visumos matyti, kad planuojamas grynųjų išlaidų augimas bus didesnis negu metinėje pažangos ataskaitoje pateiktos grynųjų išlaidų augimo ribos;
 
-f) vidutiniu laikotarpiu numatomas fiskalines rizikas ir jų įvertinimą;
+f) tai, kaip tam tikrų metų biudžeto patvirtinimo įstatymo projektu siekiama valdyti planuojamą grynųjų išlaidų augimą, kad jis atitiktų metinėje pažangos ataskaitoje pateiktas grynųjų išlaidų augimo ribas;
 
-g) valstybės biudžeto ir savivaldybių biudžetų rodiklių perklasifikavimą, kuris atsirastų valdžios sektoriaus balanso rodiklį skaičiuojant pagal Europos sąskaitų sistemą (ESS’2010) ir kurio vertė viršija 0,1 procento BVP to meto kainomis;
+g) vidutiniu laikotarpiu numatomas fiskalines rizikas ir jų įvertinimą;
 
-h) valdžios sektoriaus ilgalaikio tvarumo perspektyvų pokytį, kuris įvertinamas remiantis tam tikrų metų biudžeto patvirtinimo įstatymo projekto rengimo metu Europos Komisijos paskelbtais naujausiais duomenimis;
+h) valstybės biudžeto ir savivaldybių biudžetų rodiklių perklasifikavimą, kuris atsirastų valdžios sektoriaus balanso rodiklį skaičiuojant pagal Europos sąskaitų sistemą (ESS’2010) ir kurio vertė viršija 0,1 procento BVP to meto kainomis;
 
-i) naujausių Europos Komisijos parengtų Lietuvos Respublikos makroekonominių ir fiskalinių rodiklių prognozių ir Finansų ministerijos parengto ekonominės raidos scenarijaus bei vidutinio laikotarpio fiskalinių rodiklių projekcijų palyginimą, paaiškindama šių projekcijų ir Europos Komisijos parengtų Lietuvos Respublikos makroekonominių ir fiskalinių rodiklių prognozių skirtumų, jeigu jų yra, priežastis;
+i) valdžios sektoriaus ilgalaikio tvarumo perspektyvų pokytį, įvertinamą remiantis rengiant tam tikrų metų biudžeto patvirtinimo įstatymo projektą Europos Komisijos paskelbtais naujausiais duomenimis;
 
-j) Finansų ministerijos parengtų vidutinio laikotarpio fiskalinių rodiklių projekcijų pasikeitimą, įvertinus prielaidą, kad BVP ir skolinimosi palūkanų norma nukrypsta nuo ekonominės raidos scenarijaus ir vidutinio laikotarpio fiskalinių rodiklių projekcijų;
+j) naujausių Europos Komisijos parengtų Lietuvos Respublikos makroekonominių ir fiskalinių rodiklių prognozių ir Finansų ministerijos parengto ekonominės raidos scenarijaus bei vidutinio laikotarpio fiskalinių rodiklių projekcijų palyginimą, paaiškindama šių projekcijų skirtumų, jeigu jų yra, priežastis;
 
-k) asignavimų valdytojų kiekvieniems 3 biudžetiniams metams planuojamas asignavimų darbo užmokesčiui sumas;
+k) Finansų ministerijos parengtų vidutinio laikotarpio fiskalinių rodiklių projekcijų pasikeitimą, įvertinus prielaidą, kad BVP ir skolinimosi palūkanų norma nukrypsta nuo ekonominės raidos scenarijaus ir vidutinio laikotarpio fiskalinių rodiklių projekcijų;
 
-l) savivaldybių biudžetams skiriamų specialių tikslinių dotacijų antriesiems ir tretiesiems biudžetiniams metams sumas ir dotacijas (išskyrus specialias tikslines dotacijas, nurodytas šio įstatymo 19 straipsnio 2 dalies 1 punkto d papunktyje) savivaldybių biudžetams kiekvieniems 3 biudžetiniams metams;
+l) planuojamą valdžios sektoriaus balanso dalį, apskaičiuotą kaip valdžios sektoriaus balanso ir valstybės, savivaldybių, valstybės socialinių fondų, privalomojo sveikatos draudimo fondo biudžetų balansų skirtumas;
 
-m) vidutinės trukmės konsoliduotojo biudžeto pirmųjų, antrųjų ir trečiųjų biudžetinių metų nepaskirstytas agreguoto asignavimų limito dalis;
+m) asignavimų valdytojų kiekvieniems 3 biudžetiniams metams planuojamas asignavimų darbo užmokesčiui sumas;
 
-2) duomenis apie planuojamą bendrą Vyriausybės skolinimosi valstybės vardu vidaus ir užsienio rinkose poreikį;
+n) savivaldybių biudžetams skiriamų specialių tikslinių dotacijų antriesiems ir tretiesiems biudžetiniams metams sumas ir dotacijas (išskyrus specialias tikslines dotacijas, nurodytas šio įstatymo 19 straipsnio 2 dalies 1 punkto d papunktyje) savivaldybių biudžetams kiekvieniems 3 biudžetiniams metams;
 
-3) išaiškinimą (apimtis ir priežastis) apie ankstesniais biudžetiniais metais nustatyto agreguoto asignavimų limito ir konsoliduotąjį biudžetą sudarantiems biudžetams paskirstytos agreguoto asignavimų limito dalies pokyčius bei nepaskirstytos agreguoto asignavimų limito dalies paskirstymą konsoliduotąjį biudžetą sudarantiems biudžetams paskirstytos agreguoto asignavimų limito dalies pokyčiams finansuoti šio įstatymo 18 straipsnio 4, 5 ir 6 dalyse nustatytais atvejais.
+o) vidutinės trukmės konsoliduotojo biudžeto pirmųjų, antrųjų ir trečiųjų biudžetinių metų nepaskirstytas agreguoto asignavimų limito dalis;
 
-2. Lietuvos bankas ne vėliau kaip per 15 darbo dienų nuo tam tikrų metų biudžeto patvirtinimo įstatymo projekto pateikimo Seimui dienos teikia Seimui išvadas dėl valdžios sektoriaus balanso rodiklio arba valdžios sektoriaus balanso rodiklio postūmio užduočių įvykdymo poveikio pasitikėjimui finansų sistemos stabilumu ir kainų stabilumui.
+p) tai, kaip atsižvelgiama į ilgalaikio viešųjų finansų tvarumo vertinimo rezultatus;
+
+2) valdžios sektoriaus finansų projekciją, parengtą pagal Fiskalinės valdysenos įstatymo 4 straipsnio 1 dalies 2 punktą;
+
+3) vidutinio laikotarpio valdžios sektoriaus balanso rodiklių projekciją, išskirdama centrinės, vietos valdžios ir socialinės apsaugos fondų subsektorių dalis, visų pagrindinių valdžios sektoriaus išlaidų ir pajamų straipsnių projekciją, grindžiamą prielaida, kad fiskalinė politika nesikeis;
+
+4) informaciją apie planuojamą Vyriausybės skolinimosi valstybės vardu vidaus ir užsienio rinkose poreikį, valdžios sektoriaus skolos projekciją, išskirdama subjektų, kurie priskiriami valdžios sektoriui, tačiau kurių biudžetai nėra vidutinės trukmės konsoliduotojo biudžeto dalis, skolinimosi įsipareigojimų poveikį valdžios sektoriaus skolos dydžiui;
+
+5) išaiškinimą (apimtis ir priežastis) apie ankstesniais biudžetiniais metais nustatyto agreguoto asignavimų limito ir konsoliduotąjį biudžetą sudarantiems biudžetams paskirstytos agreguoto asignavimų limito dalies pokyčius bei nepaskirstytos agreguoto asignavimų limito dalies paskirstymą konsoliduotąjį biudžetą sudarantiems biudžetams paskirstytos agreguoto asignavimų limito dalies pokyčiams finansuoti šio įstatymo 18 straipsnio 4, 5 ir 6 dalyse nustatytais atvejais;
+
+6) informaciją, parengtą pagal 2013 m. gegužės 21 d. Europos Parlamento ir Tarybos reglamente (ES) Nr. 473/2013 dėl euro zonos valstybių narių biudžeto planų projektų stebėsenos bei vertinimo ir perviršinio deficito padėties ištaisymo užtikrinimo bendrųjų nuostatų nurodytus ir Europos Komisijos viešai paskelbtus dokumentus, kuriuose aiškinamas šio reglamento taikymas.
+
+2. Lietuvos bankas ne vėliau kaip per 15 darbo dienų nuo tam tikrų metų biudžeto patvirtinimo įstatymo projekto pateikimo Seimui dienos teikia Seimui išvadas dėl valdžios sektoriaus balanso rodiklio poveikio pasitikėjimui finansų sistemos stabilumu ir kainų stabilumui.
+
+Straipsnio pakeitimai:
+[Nr. XV-757](../../pakeitimai/2025/XV-757.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23072
 
 21 straipsnis. Tam tikrų metų biudžeto patvirtinimo įstatymo projekto pateikimas, svarstymas ir priėmimas Seime
 
 1. Vyriausybė Seimui pateikia, Seimas svarsto ir priima tam tikrų metų biudžeto patvirtinimo įstatymą Seimo statute nustatyta tvarka ir terminais.
 
-2. Seimas, priimdamas tam tikrų metų biudžeto patvirtinimo įstatymą arba tam tikrų metų biudžeto patvirtinimo įstatymo pakeitimo įstatymą, įvertina paskutines galiojančias Europos Sąjungos Tarybos rekomendacijas ir nuomonę dėl Lietuvos stabilumo programos, Europos Komisijos nuomonę dėl tam tikrų metų biudžeto patvirtinimo įstatymo projekto.
+2. Neteko galios nuo 2026-01-01
+Straipsnio dalies naikinimas:
+[Nr. XV-757](../../pakeitimai/2025/XV-757.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23072
 
 3. Jeigu tam tikrų metų biudžeto patvirtinimo įstatymas nepriimamas iki biudžetinių metų pradžios, biudžetas vykdomas šio įstatymo 24 straipsnyje nustatyta tvarka.
 
@@ -462,7 +507,9 @@ Jeigu biudžetas laiku nepatvirtinamas, asignavimai metų pradžioje iki biudže
 
 1. Europos Sąjungos ir kitos tarptautinės finansinės paramos ir bendrojo finansavimo lėšos gali būti panaudotos tik Europos Sąjungos ir kitos tarptautinės finansinės paramos programoms ir projektams bei Europos Sąjungos tiesioginėms išmokoms ir Europos Sąjungos teisės aktais numatytai ir (ar) su Europos Komisija suderintai paramai žemės ūkio subjektams teikti.
 
-2. Pažangos lėšos gali būti naudojamos tik pažangos priemonėms finansuoti, išskyrus Europos Sąjungos ir kitos tarptautinės finansinės paramos ir bendrojo finansavimo lėšas ir atvejus, kai nustatomos išskirtinės aplinkybės.
+2. Pažangos lėšos gali būti naudojamos tik pažangos priemonėms finansuoti, išskyrus Europos Sąjungos ir kitos tarptautinės finansinės paramos ir bendrojo finansavimo lėšas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-757](../../pakeitimai/2025/XV-757.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23072
 
 3. Ministerijoms, išskyrus Lietuvos Respublikos užsienio reikalų ministeriją ir Lietuvos Respublikos krašto apsaugos ministeriją, ir kitoms valstybės institucijoms ar įstaigoms paliekami mėnesio išlaidų dydžio, o Užsienio reikalų ministerijai ir Krašto apsaugos ministerijai – 3 mėnesių išlaidų dydžio pereinamieji lėšų likučiai, esantys Lietuvos Respublikos diplomatinių ir kitų atstovybių, konsulinių įstaigų, specialiųjų bei gynybos atašė ir Lietuvos atstovų, perkeltų į tarptautines ir užsienio institucijas, tarptautinių operacijų karinio vieneto, dislokuoto užsienio valstybėje, sąskaitose užsienio kredito įstaigose ar pas Krašto apsaugos ministerijai ir Užsienio reikalų ministerijai atskaitingus asmenis.
 
@@ -523,36 +570,20 @@ Jeigu biudžetas laiku nepatvirtinamas, asignavimai metų pradžioje iki biudže
 2. Savivaldybės biudžeto vykdymo ataskaitų rinkinį tvirtina savivaldybės taryba pagal rodiklius, nurodytus šio įstatymo 16 straipsnio 1 dalies 1 punkte, ir atsižvelgdama į tam tikrų metų biudžeto patvirtinimo įstatymu patvirtintus rodiklius.
 
 VII SKYRIUS
-BIUDŽETO KONTROLĖ, BIUDŽETO VYKDYMO IR EKONOMINĖS RAIDOS SCENARIJAUS MODELIAVIMO VERTINIMAS
+BIUDŽETO VYKDYMO VERTINIMAS
 
-32 straipsnis. Biudžeto kontrolė
+32 straipsnis. Biudžeto vykdymo vertinimas
 
 1. Asignavimų valdytojų, biudžetinių įstaigų, kurių savininko teises ir pareigas įgyvendina valstybės biudžeto asignavimų valdytojai arba savivaldybių merai, išskyrus tas biudžetinės įstaigos savininko teises ir pareigas, kurios yra priskirtos savivaldybės tarybos išimtinei ir paprastajai kompetencijai (jeigu savivaldybės tarybos paprastosios kompetencijos įgyvendinimo savivaldybės taryba nėra perdavusi savivaldybės merui), ir (arba) kurios yra atskaitingos valstybės biudžeto asignavimų valdytojams, ministrų valdymo sričių įstaigų, vykdančių atitinkamo asignavimų valdytojo programas, biudžetinių įstaigų, kurių savininko teises ir pareigas įgyvendina ministrų valdymo sričių įstaigos, ir kitų subjektų programų vykdymą vertina vidaus audito tarnybos, vadovaudamosi Lietuvos Respublikos vidaus kontrolės ir vidaus audito įstatymu ir kitais vidaus auditą reglamentuojančiais teisės aktais.
 
-2. Ekonominės raidos scenarijaus, biudžeto pajamų ir išlaidų projekcijų vertinimą, remdamasi objektyviais kriterijais, atlieka Finansų ministerija. Šio vertinimo rezultatai skelbiami viešai ir į juos atsižvelgiama rengiant kitus ekonominės raidos scenarijus, biudžeto pajamų ir išlaidų planus. Jeigu vertinimo metu nustatomas didelis šališkumas, kuris suprantamas kaip mažiausiai 4 metus iš eilės pasikartojančios paklaidos, darančios įtaką ekonominės raidos scenarijui ir susidarančios ne dėl prielaidų pasikeitimo ar modeliavimo metodų, Finansų ministerija imasi veiksmų šališkumui panaikinti ir apie juos viešai paskelbia.
+2. Vyriausybės nustatyta tvarka savivaldybės kiekvienam metų ketvirčiui pasibaigus teikia Finansų ministerijai biudžeto vykdymo prognozes likusiems metų ketvirčiams.
 
-3. Vyriausybės nustatyta tvarka savivaldybės kiekvienam metų ketvirčiui pasibaigus teikia Finansų ministerijai biudžeto vykdymo prognozes likusiems metų ketvirčiams.
+Skyriaus pakeitimai:
+[Nr. XV-757](../../pakeitimai/2025/XV-757.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23072
 
-VIII SKYRIUS
-FISKALINĖS DRAUSMĖS TAISYKLIŲ NESILAIKYMO PAAIŠKINIMAS
-
-33 straipsnis. Procedūros dėl nepagrįsto tam tikrų metų valdžios sektoriaus balanso rodiklio arba valdžios sektoriaus balanso rodiklio postūmio užduoties neįvykdymo arba išlaidų augimo ribojimo taisyklės nesilaikymo
-
-1. Kiekvienais metais Vyriausybė ar jos įgaliota institucija kartu su Fiskalinės sutarties įgyvendinimo konstitucinio įstatymo 3 straipsnio 2 dalyje nurodyta ataskaita Seimui pateikia informaciją apie tam tikrų metų valdžios sektoriaus balanso rodiklio arba valdžios sektoriaus balanso rodiklio postūmio užduoties vykdymą ir apie tai, ar pasibaigusiais biudžetiniais metais buvo laikomasi Fiskalinės sutarties įgyvendinimo konstitucinio įstatymo 3 straipsnio 3 dalyje nustatytos valdžios sektoriaus išlaidų augimo ribojimo taisyklės (toliau – išlaidų augimo ribojimo taisyklė). Neįvykdžius tam tikrų metų valdžios sektoriaus balanso rodiklio arba valdžios sektoriaus balanso rodiklio postūmio užduoties, nurodomos užduoties neįvykdymo priežastys. Laikoma, kad užduotis neįvykdyta arba išlaidų augimo ribojimo taisyklės buvo nesilaikyta, jeigu valdžios sektoriaus balanso rodiklis arba valdžios sektoriaus balanso rodiklio postūmis nukrypsta nuo užduoties arba išlaidų dydis viršija numatytą dydį daugiau negu 0,2 procento BVP to meto kainomis.
-
-2. Jeigu kartu su Fiskalinės sutarties įgyvendinimo konstitucinio įstatymo 3 straipsnio 2 dalyje nurodyta ataskaita Seimui pateiktoje informacijoje nurodoma, kad buvo neįvykdyta valdžios sektoriaus balanso rodiklio arba valdžios sektoriaus balanso rodiklio postūmio užduotis arba buvo nesilaikoma išlaidų augimo ribojimo taisyklės, Ministras Pirmininkas turi Seime žodžiu pateikti šios užduoties neįvykdymo arba išlaidų augimo ribojimo taisyklės nesilaikymo pateisinimo priežastis. Jeigu nėra šio įstatymo 34 straipsnyje nurodytų pateisinamų priežasčių, Ministras Pirmininkas pateikia kitokius paaiškinimus, kodėl nebuvo įvykdyta valdžios sektoriaus balanso rodiklio arba valdžios sektoriaus balanso rodiklio postūmio užduotis arba nebuvo laikomasi išlaidų augimo ribojimo taisyklės, ir pasiūlo priemones, kurių galėtų būti imamasi siekiant išvengti užduočių neįvykdymo arba išlaidų augimo ribojimo taisyklės nesilaikymo dėl tokių pačių priežasčių ateityje.
-
-3. Vertinant, ar laikomasi išlaidų augimo ribojimo taisyklės, valdžios sektoriui priskiriamų biudžetų, kurių kiekvieno atskirai planuojami asignavimai viršija 3 procentus BVP to meto kainomis, šių biudžetų asignavimų (išskyrus Europos Sąjungos ir kitos tarptautinės finansinės paramos lėšas) visuma koreguojama tiems biudžetams priskiriamomis palūkanomis už skolą, diskrecinėmis pajamų priemonėmis, vienkartinėmis išlaidų priemonėmis, ciklinėmis nedarbo išmokomis ir investicijomis, remiantis Reglamento (EB) Nr. 1466/97 nuostatomis.
-
-34 straipsnis. Tam tikrų metų valdžios sektoriaus balanso rodiklio arba valdžios sektoriaus balanso rodiklio postūmio užduoties neįvykdymo arba išlaidų augimo ribojimo taisyklės nesilaikymo pateisinimo priežastys
-
-Tam tikrų metų valdžios sektoriaus balanso rodiklio arba valdžios sektoriaus balanso rodiklio postūmio užduoties neįvykdymo arba išlaidų augimo ribojimo taisyklės nesilaikymo pateisinamos priežastys:
-
-1) rengiant tam tikrų metų biudžeto patvirtinimo įstatymo projektą naudoti Valstybės duomenų agentūros arba Europos Komisijos prognozuoti duomenys, kurie vėliau buvo pakeisti;
-
-2) tam tikrų metų valstybės biudžeto ir savivaldybių biudžetų vykdymo biudžetiniais metais priimtas Seimo nutarimas dėl valdžios sektoriaus balanso rodiklio arba valdžios sektoriaus balanso rodiklio postūmio užduoties;
-
-3) nuo Vyriausybės nepriklausantys įvykiai, kurie paveikia valdžios sektoriaus finansų rodiklius
+8 skyrius. Neteko galios nuo 2026-01-01
+Skyriaus naikinimas:
+[Nr. XV-757](../../pakeitimai/2025/XV-757.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23072
 
 LIETUVOS RESPUBLIKOS
 AUKŠČIAUSIOSIOS TARYBOS
@@ -567,10 +598,13 @@ priedas
 
 ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
-2011 m. lapkričio 8 d. Tarybos direktyva 2011/85/ES dėl reikalavimų valstybių narių biudžeto sistemoms.
-____________________
+2011 m. lapkričio 8 d. Tarybos direktyva 2011/85/ES dėl reikalavimų valstybių narių biudžeto sistemoms su pakeitimais, padarytais 2024 m. balandžio 29 d. Tarybos direktyva (ES) 2024/1265.
+
+__________________
+
 Priedo pakeitimai:
 [Nr. XIV-2325](../../pakeitimai/2023/XIV-2325.md), 2023-12-14, paskelbta TAR 2023-12-23, i. k. 2023-25312
+[Nr. XV-757](../../pakeitimai/2025/XV-757.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23072
 
 Pakeitimai:
 
@@ -992,3 +1026,8 @@ Lietuvos Respublikos biudžeto sandaros įstatymo Nr. I-430 11 straipsnio pakeit
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-29](../../pakeitimai/2024/XIV-3074.md), 2024-12-05, paskelbta TAR 2024-12-12, i. k. 2024-22080
 Lietuvos Respublikos biudžeto sandaros įstatymo Nr. I-430 1, 4, 5 ir 11 straipsnių pakeitimo įstatymas
+
+35.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-757](../../pakeitimai/2025/XV-757.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23072
+Lietuvos Respublikos biudžeto sandaros įstatymo Nr. I-430 2, 6, 15, 18, 19, 20, 21, 27 straipsnių, VII skyriaus, priedo pakeitimo ir VIII skyriaus pripažinimo netekusiu galios įstatymas
