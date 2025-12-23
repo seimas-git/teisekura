@@ -5446,6 +5446,9 @@ Straipsnio punkto pakeitimai:
 4) kai nedelsiamas bausmės atlikimas nuteistajam ar jo šeimai gali lemti itin sunkias pasekmes dėl gaivalinės nelaimės, vienintelio darbingo šeimos nario sunkios ligos ar mirties arba kitokių nepaprastų aplinkybių, – teismo nustatomam, bet ne ilgesniam kaip trijų mėnesių laikotarpiui.
 
 2. Nuosprendžio vykdymas negali būti atidėtas asmenims, nuteistiems už sunkius ir labai sunkius nusikaltimus, nurodytus Lietuvos Respublikos baudžiamojo kodekso 11 straipsnyje, taip pat asmenims, pagal Lietuvos Respublikos baudžiamojo kodekso 27 straipsnį pripažintiems pavojingais recidyvistais.
+TAR pastaba. Pripažinti, kad Lietuvos Respublikos baudžiamojo proceso kodekso (Žin., 2002‑04‑09, Nr. 37‑1341) 338 straipsnio 2 dalis tiek, kiek pagal ją teismas jokiais atvejais negali atidėti nuosprendžio vykdymo laisvės atėmimu už sunkius ir labai sunkius nusikaltimus, nurodytus Lietuvos Respublikos baudžiamojo kodekso 11 straipsnyje, nuteistai nėščiajai ar turinčiam mažamečių vaikų iki trejų metų asmeniui, kuriam tėvų valdžia neapribota, prieštarauja Lietuvos Respublikos Konstitucijos 38 straipsnio 2 daliai, 39 straipsnio 3 daliai, 109 straipsnio 1 daliai, konstituciniams teisinės valstybės, teisingumo principams.
+Straipsnio dalies pakeitimai:
+Nr.  KT69-(A)-N15/2025, 2025-12-23, paskelbta TAR 2025-12-23, i. k. 2025-22612
 
 3. Nuosprendžio vykdymas atidedamas nuosprendžiui įsiteisėjus. Nuosprendžio vykdymo atidėjimo klausimą nuteistojo, jo gynėjo, šeimos narių arba artimųjų giminaičių prašymu išsprendžia nuosprendį priėmęs teismas motyvuota nutartimi.
 
@@ -8065,3 +8068,8 @@ Lietuvos Respublikos baudžiamojo proceso kodekso 163, 307, 342 ir 352 straipsni
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-3061](../pakeitimai/2024/XIV-2808.md), 2024-11-07, paskelbta TAR 2024-11-12, i. k. 2024-19687
 Lietuvos Respublikos baudžiamojo proceso kodekso 362-1 straipsnio pakeitimo įstatymas
+
+79.
+Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
+Nr.  KT69-(A)-N15/2025, 2025-12-23, paskelbta TAR 2025-12-23, i. k. 2025-22612
+Dėl Lietuvos Respublikos baudžiamojo proceso kodekso 338 straipsnio 2 dalies atitikties Lietuvos Respublikos Konstitucijai
