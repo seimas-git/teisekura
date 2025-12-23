@@ -1,5 +1,10 @@
 Įstatymas paskelbtas: Žin. 2000, Nr. 92-2883, i. k. 1001010ISTAIII-2043
 
+TAR pastaba. Iki 2025-12-23  įstatymo Nr. XV-715 įsigaliojimo (2026-11-01) pradėtos teisės vairuoti AM kategorijos transporto priemones įgijimo procedūros baigiamos vykdyti pagal šios procedūros vykdymo pradžios (išlaikyto teorijos egzamino dienos) metu galiojusius teisės aktus.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-715](../../pakeitimai/2025/XV-715.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00065
+Lietuvos Respublikos saugaus eismo automobilių keliais įstatymo Nr. VIII-2043 22 ir 23 straipsnių pakeitimo įstatymas
+
 Nauja įstatymo redakcija nuo 2008-07-01 (25 straipsnio 6 dalis įsigaliojo nuo 2009-07-01):
 [Nr. X-1337](../../pakeitimai/2007/X-1337.md), 2007-11-22, Žin., 2007, Nr. 128-5213 (2007-12-07)
 
@@ -1595,9 +1600,10 @@ Straipsnio pakeitimai:
 
 22 straipsnis. Teisės vairuoti motorines transporto priemones, traktorius, savaeiges mašinas suteikimas
 
-1. Teisė vairuoti motorines transporto priemones ar jų junginius su priekabomis, traktorius, savaeiges mašinas, išskyrus šio straipsnio 11 dalyje nustatytą atvejį, suteikiama Lietuvos Respublikoje gyvenantiems ne jaunesniems kaip šiame įstatyme nustatyto amžiaus asmenims, kurių sveikatos būklė yra tinkama vairuoti tam tikros kategorijos motorinę transporto priemonę, traktorių, savaeigę mašiną, mokantiems KET, išmanantiems kitus teisės aktus, reglamentuojančius kelių eismą, mokantiems vairuoti, nustatyta tvarka išlaikiusiems egzaminus ir turintiems vairuotojo pažymėjimą.
+1. Teisė vairuoti motorines transporto priemones ar jų junginius su priekabomis, traktorius, savaeiges mašinas, išskyrus šio straipsnio 11 dalyje nustatytą atvejį, suteikiama Lietuvos Respublikoje gyvenantiems ne jaunesniems kaip šiame įstatyme nustatyto amžiaus asmenims, kurių sveikatos būklė yra tinkama vairuoti tam tikros kategorijos motorinę transporto priemonę, traktorių, savaeigę mašiną, mokantiems KET, išmanantiems kitus teisės aktus, reglamentuojančius kelių eismą, nustatyta tvarka įgijusiems eismo dalyviams reikalingų teorinių žinių ir praktinių motorinių transporto priemonių ir jų junginių su priekabomis valdymo įgūdžių bei gebėjimų, taip pat išlaikiusiems egzaminą ir turintiems vairuotojo pažymėjimą.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2289](../../pakeitimai/2023/XIV-2049.md), 2023-11-23, paskelbta TAR 2023-11-30, i. k. 2023-23067
+[Nr. XV-715](../../pakeitimai/2025/XV-715.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00065
 
 11. Teisė vairuoti karinei įrangai priskiriamas taktines ir logistines transporto priemones ar jų junginius su priekabomis suteikiama kariams, turintiems teisę vairuoti reikiamos kategorijos transporto priemones ar jų junginius su priekabomis, arba kariams, turintiems teisę vairuoti B kategorijos motorines transporto priemones ir dokumentą, patvirtinantį teisę vairuoti karinei įrangai priskiriamas taktines ir logistines transporto priemones ar jų junginius su priekabomis. Kariams, turintiems teisę vairuoti B kategorijos motorines transporto priemones ir dokumentą, patvirtinantį teisę vairuoti karinei įrangai priskiriamas taktines ir logistines transporto priemones ar jų junginius su priekabomis, teisė vairuoti reikiamas karinei įrangai priskiriamas taktines ir logistines transporto priemones ar jų junginius su priekabomis suteikiama neatsižvelgiant į šių transporto priemonių ar jų junginių su priekabomis kategoriją. Kiti šiame įstatyme nustatyti reikalavimai suteikti teisę vairuoti motorines transporto priemones ar jų junginius su priekabomis šioje dalyje nustatytu atveju netaikomi.
 Papildyta straipsnio dalimi:
@@ -1742,7 +1748,9 @@ Straipsnio punkto pakeitimai:
 
 2. Asmenų, išskyrus šio straipsnio 3 dalyje nurodytus asmenis, minimalus amžius, nuo kurio leidžiama įgyti teisę vairuoti motorines transporto priemones, jų junginius su priekabomis ir galima išduoti vairuotojo pažymėjimą:
 
-1) AM kategorija – 15 metų;
+1) AM kategorija – 16 metų;
+Straipsnio punkto pakeitimai:
+[Nr. XV-715](../../pakeitimai/2025/XV-715.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00065
 
 2) A1 kategorija – 16 metų;
 
@@ -2702,6 +2710,11 @@ Lietuvos Respublikos saugaus eismo automobilių keliais įstatymo Nr. VIII-2043 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-190](../../pakeitimai/2025/XV-139.md), 2025-05-08, paskelbta TAR 2025-05-14, i. k. 2025-08558
 Lietuvos Respublikos saugaus eismo automobilių keliais įstatymo Nr. VIII-2043 2 straipsnio pakeitimo ir Įstatymo papildymo 11-4 straipsniu įstatymas
+
+49.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-715](../../pakeitimai/2025/XV-715.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00065
+Lietuvos Respublikos saugaus eismo automobilių keliais įstatymo Nr. VIII-2043 22 ir 23 straipsnių pakeitimo įstatymas
 
 Priedo pakeitimai:
 [Nr. XI-261](../../pakeitimai/2009/XI-261.md), 2009-05-14, Žin., 2009, Nr. 61-2405 (2009-05-26)
