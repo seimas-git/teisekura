@@ -86,7 +86,9 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIII-3198](../../pakeitimai/2020/XIII-3198.md), 2020-06-26, paskelbta TAR 2020-07-09, i. k. 2020-15391
 
-14. Miško medelynas – iš vieno ar daugiau žemės sklypų sudarytas plotas, kuriame atvirame grunte ir (ar) šiltnamiuose auginami miško sodmenys ir įrengta jiems auginti reikalinga infrastruktūra – komposto ruošimo vieta, laistymo sistema ir (ar) vandens telkinys, keliai, miško sodmenų rūšiavimo ir laikymo patalpos.
+14. Miško medelynas – iš vieno ar daugiau žemės sklypų sudarytas plotas, kuriame atvirame grunte ir (ar) šiltnamiuose auginami miško sodmenys ir įrengta jiems auginti reikalinga infrastruktūra – komposto ruošimo vieta, laistymo sistema ir (ar) vandens telkinys, inžineriniai statiniai ir administracinių, augalams auginti, garažų ir sandėliavimo paskirčių pastatai.
+Straipsnio dalies pakeitimai:
+[Nr. XV-733](../../pakeitimai/2025/XV-733.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00066
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XII-2584](../../pakeitimai/2016/XII-2584.md), 2016-06-30, paskelbta TAR 2016-07-13, i. k. 2016-20338
 [Nr. XIII-628](../../pakeitimai/2017/XIII-628.md), 2017-07-11, paskelbta TAR 2017-07-14, i. k. 2017-12233
@@ -292,17 +294,20 @@ Straipsnio dalies pakeitimai:
 
 8. Valstybinė miško žemė Vyriausybės nustatyta tvarka gali būti nuomojama poilsiui ar kitiems tikslams, išskyrus miškų ūkio veiklai organizuoti.
 
-9. Privati miško valda arba privačiame ne miškų ūkio paskirties žemės sklype esanti miško žemė į dalis neskaidoma, jeigu privati miško valda arba privačiame ne miškų ūkio paskirties žemės sklype esančios miško žemės plotas yra arba tampa mažesnis kaip 5 ha, išskyrus atvejus, kai:
+9. Privati miško valda arba privačiame ne miškų ūkio paskirties žemės sklype esanti miško žemė į dalis neskaidoma, jeigu privati miško valda arba privačiame ne miškų ūkio paskirties žemės sklype esantis vientisas miško žemės plotas yra arba tampa mažesnis kaip 5 hektarai, išskyrus atvejus, kai:
 
-1) atidalijama bendraturčių valdoma privati miško valda arba privačiame ne miškų ūkio paskirties žemės sklype esanti miško žemė, jeigu šie sklypai buvo suformuoti atkuriant nuosavybės teises asmenims bendrosios nuosavybės teise pagal įstatymus, reglamentuojančius piliečių nuosavybės teisių į išlikusį nekilnojamąjį turtą atkūrimą. Šiuo atveju privati miško valda arba privačiame ne miškų ūkio paskirties žemės sklype esanti miško žemė gali būti padalyta į ne daugiau dalių, negu sprendime nurodytas bendraturčių skaičius dėl nuosavybės teisių atkūrimo šiame sklype;
+1) atidalijama bendraturčių valdoma privati miško valda arba privačiame ne miškų ūkio paskirties žemės sklype esanti miško žemė, jeigu šie sklypai suformuoti atkuriant nuosavybės teises asmenims bendrosios nuosavybės teise pagal įstatymus, reglamentuojančius piliečių nuosavybės teisių į išlikusį nekilnojamąjį turtą atkūrimą. Šiuo atveju privati miško valda arba privačiame ne miškų ūkio paskirties žemės sklype esanti miško žemė gali būti padalyta į ne daugiau dalių, negu sprendime dėl nuosavybės teisių į šį sklypą atkūrimo nurodytas bendraturčių skaičius;
 
-2) atidalijama privati miško valda, kurioje yra žemės ūkio naudmenos, atidalijant šias žemės ūkio naudmenas. Šiuo atveju formuojami du – miškų ūkio paskirties ir žemės ūkio paskirties – žemės sklypai, o suformuoto miškų ūkio paskirties žemės sklypo plotas negali būti mažesnis negu iki atidalijimo buvusios miško žemės plotas;
+2) padalijama privati miško valda, kurioje yra žemės ūkio naudmenos, atskiriant šias žemės ūkio naudmenas. Šiuo atveju formuojami du ar daugiau – miškų ūkio paskirties ir žemės ūkio paskirties – žemės sklypai; suformuoto miškų ūkio paskirties žemės sklypo ar sklypų plotas negali būti mažesnis už iki padalijimo buvusį miško žemės plotą;
 
-3) atidalijama privati miško valda arba privačiame ne miškų ūkio paskirties žemės sklype esanti miško žemė, kurioje yra teisėtai pastatytas pastatas arba pastatas kartu su jo priklausiniais, Nekilnojamojo turto registre įregistruotas atskiru nekilnojamojo turto objektu (pagrindiniu daiktu), formuojant atskirus žemės sklypus – miškų ūkio paskirties žemės sklypą ir kitos paskirties žemės sklypą, kuris formuojamas pastatui arba pastatui kartu su jo priklausiniais, Nekilnojamojo turto registre įregistruotam atskiru nekilnojamojo turto objektu (pagrindiniu daiktu), eksploatuoti;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-2527](../../pakeitimai/2019/XIII-2181.md), 2019-11-14, paskelbta TAR 2019-11-29, i. k. 2019-19115
+3) padalijama privati miško valda arba privačiame ne miškų ūkio paskirties žemės sklype esanti miško žemė, kurioje yra teisėtai pastatytas pastatas arba pastatas su jo priklausiniais, Nekilnojamojo turto registre įregistruotas kaip atskiras nekilnojamojo turto objektas (pagrindinis daiktas), formuojant atskirus žemės sklypus – miškų ūkio paskirties žemės sklypą ir kitos paskirties žemės sklypą, kuris formuojamas pastatui arba pastatui su jo priklausiniais, Nekilnojamojo turto registre įregistruotam kaip atskiras nekilnojamojo turto objektas (pagrindinis daiktas), eksploatuoti;
 
-4) atidalijama privati miško valda buvusiai sodybai atstatyti.
+4) privati miško valda arba privačiame ne miškų ūkio paskirties žemės sklype esanti miško žemė padalijama į atskirus žemės sklypus, kai juos skiria valstybinės reikšmės, vietinės reikšmės viešieji keliai, geležinkeliai ir neprivatizuojami vandens telkiniai, taip pat kelių užimti plotai, neįskaityti į žemės sklypo bendrą plotą;
+
+5) perdalijamos privačių miškų valdos keičiant gretimų privačių miško valdų ribas, kai privačios miško valdos dalys atidalijamos ir sujungiamos su gretimomis privačiomis miško valdomis nesuformuojant atskirų miško valdų.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-733](../../pakeitimai/2025/XV-733.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00066
 
 10. Lietuvos Respublikai išimtine nuosavybės teise priklauso valstybinės reikšmės miškai. Valstybinės reikšmės miškai – tai:
 
@@ -322,7 +327,9 @@ Straipsnio punkto pakeitimai:
 
 11. Vyriausybė ar jos įgaliota Aplinkos ministerija įgyvendina valstybinių miškų savininko teises ir pareigas.
 
-12. Valstybinę miško žemę patikėjimo teise valdo miškų urėdija, valstybinių rezervatų direkcijos, nacionalinių parkų direkcijos, savivaldybės ir kiti juridiniai asmenys. Valstybinės miško žemės sklypai patikėjimo teise perduodami šiems subjektams Vyriausybės nutarimais valstybinėms funkcijoms įgyvendinti Lietuvos Respublikos žemės įstatymo nustatyta tvarka.
+12. Valstybinės žemės sklypus, skirtus miškui veisti ir (ar) kuriuose yra miško žemė, patikėjimo teise valdo miškų urėdija, saugomų teritorijų direkcijos, savivaldybės, Nacionalinė žemės tarnyba prie Aplinkos ministerijos ir kiti juridiniai asmenys. Šiems subjektams (išskyrus Nacionalinę žemės tarnybą) valstybinės žemės sklypai, kurie skirti miškui įveisti ir (ar) kuriuose yra miško žemė, patikėjimo teise perduodami Vyriausybės nutarimais valstybinėms funkcijoms įgyvendinti Žemės įstatyme nustatyta tvarka arba miškų urėdija veikia valstybės vardu valstybei įsigyjant nuosavybėn privačius žemės sklypus, kurie skirti miškui įveisti ir (ar) kuriuose yra miško žemė, šiame įstatyme nustatytoms valstybinėms funkcijoms atlikti.
+Straipsnio dalies pakeitimai:
+[Nr. XV-733](../../pakeitimai/2025/XV-733.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00066
 
 13. Laisvos valstybinės žemės fonde esantys ir nepanaudoti nuosavybės teisėms atkurti valstybinių miškų sklypai, kurie yra įsiterpę į valstybinės reikšmės miškus arba su jais ribojasi, arba yra 5 ha ir didesni ir turi privažiavimo kelius, Vyriausybės nutarimais perduodami patikėjimo teise valdyti miškų urėdijai. Kiti nuosavybės teisėms atkurti nepanaudoti valstybinių miškų sklypai parduodami aukcionuose, jeigu kituose įstatymuose nenustatyta kitaip.
 
@@ -462,7 +469,9 @@ Papildyta straipsnio dalimi:
 
 5. Miškų urėdija atlieka šias valstybines funkcijas:
 
-1) patikėjimo teise valdo, naudoja valstybinius miškus ir jais disponuoja įstatymų nustatyta tvarka, taip pat vykdo juose kompleksinę miškų ūkio veiklą;
+1) patikėjimo teise valdo, naudoja valstybinės žemės sklypus, kurie skirti miškui įveisti ir (ar) kuriuose yra miško žemė, ir jais disponuoja įstatymų nustatyta tvarka, taip pat vykdo juose kompleksinę miškų ūkio veiklą;
+Straipsnio punkto pakeitimai:
+[Nr. XV-733](../../pakeitimai/2025/XV-733.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00066
 
 2) miškuose, nesvarbu, kokia yra jų nuosavybės forma, įgyvendina bendrą valstybinę miško priešgaisrinės apsaugos sistemą;
 
@@ -1293,3 +1302,8 @@ Lietuvos Respublikos miškų įstatymo Nr. I-671 2, 3, 7, 10-1, 12 straipsnių p
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-628](../../pakeitimai/2025/XV-628.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20829
 Lietuvos Respublikos miškų įstatymo Nr. I-671 2 ir 11 straipsnių pakeitimo įstatymas
+
+27.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-733](../../pakeitimai/2025/XV-733.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00066
+Lietuvos Respublikos miškų įstatymo Nr. I-671 2, 4 ir 5 straipsnių pakeitimo įstatymas
