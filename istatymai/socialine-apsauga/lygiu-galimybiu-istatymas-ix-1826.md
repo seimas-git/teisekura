@@ -147,6 +147,10 @@ LYGIŲ GALIMYBIŲ ĮGYVENDINIMAS
 
 3. Valstybės institucijos priemones lygioms galimybėms užtikrinti numato strateginio planavimo dokumentuose. Savivaldybių institucijos priemones lygioms galimybėms užtikrinti numato savivaldybės strateginiame plėtros plane ir (ar) savivaldybės strateginiame veiklos plane.
 
+4. Lietuvos Respublikos Vyriausybės įgaliotos įstaigos įgyvendina lygių galimybių priemones pagal Vyriausybės nutarime nustatytą kompetenciją.
+Papildyta straipsnio dalimi:
+[Nr. XV-728](../../pakeitimai/2025/XV-728.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23022
+
 Straipsnio pakeitimai:
 [Nr. XV-355](../../pakeitimai/2025/XV-355.md), 2025-06-26, paskelbta TAR 2025-06-30, i. k. 2025-12016
 
@@ -715,3 +719,8 @@ Lietuvos Respublikos lygių galimybių įstatymo Nr. IX-1826 16, 18, 20, 21 ir 2
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-355](../../pakeitimai/2025/XV-355.md), 2025-06-26, paskelbta TAR 2025-06-30, i. k. 2025-12016
 Lietuvos Respublikos lygių galimybių įstatymo Nr. IX-1826 2, 5, 6, 7, 8, 9 ir 15-1 straipsnių pakeitimo įstatymas
+
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-728](../../pakeitimai/2025/XV-728.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23022
+Lietuvos Respublikos lygių galimybių įstatymo Nr. IX-1826 5 straipsnio pakeitimo įstatymas
