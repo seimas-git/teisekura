@@ -1,5 +1,10 @@
 Įstatymas paskelbtas: Lietuvos aidas 1991, Nr. 153-0; Žin. 1991, Nr.23-593, i. k. 0911010ISTA00I-1489
 
+TAR pastaba. Centralizuotas priėmimo į valstybines ir savivaldybių mokyklas procesas, nurodytas šio įstatymo 29 straipsnio 21 dalyje, įgyvendinamas šiais etapais: 1) nuo 2026 m. sausio 1 d. – savivaldybių, kurių bendrojo ugdymo ir ikimokyklinio ugdymo mokyklose 2025 m. rugsėjo 1 d. mokėsi nuo 1 700 iki 3 900 mokinių, bendrojo ugdymo ir ikimokyklinio ugdymo mokyklose; 2) nuo 2027 m. sausio 1 d. – savivaldybių, kurių bendrojo ugdymo ir ikimokyklinio ugdymo mokyklose 2026 m. rugsėjo 1 d. mokėsi ne daugiau kaip 9 000 mokinių, bendrojo ugdymo ir ikimokyklinio ugdymo mokyklose; 3) nuo 2028 m. sausio 1 d. – visose valstybinėse ir savivaldybių bendrojo ugdymo ir ikimokyklinio ugdymo mokyklose.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-723](../../pakeitimai/2025/XIV-2666.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23018
+Lietuvos Respublikos švietimo įstatymo Nr. I-1489 29 straipsnio pakeitimo įstatymo Nr. XIII-2894 2 straipsnio pakeitimo įstatymas
+
 Nauja įstatymo redakcija nuo 2011-07-01:
 [Nr. XI-1281](../../pakeitimai/2011/XI-1281.md), 2011-03-17, Žin., 2011, Nr. 38-1804 (2011-03-31)
 
@@ -750,9 +755,11 @@ Straipsnio dalies pakeitimai:
 
 5. Vyriausybės nustatyta tvarka remiami ir skatinami asmenys, vykdantys ar vykstantys vykdyti lituanistinį švietimą užsienyje. Asmenų pedagoginės veiklos laikotarpis lituanistinio švietimo srityje užsienyje įskaitomas į pedagoginio darbo stažą švietimo, mokslo ir sporto ministro nustatyta tvarka.
 
-6. Įstaigoms, įmonėms, organizacijoms užsienyje, kuriose mokoma lietuvių kalbos ar lietuvių kalba (toliau – lituanistinio švietimo įstaiga), skiriamos lėšos lituanistinio švietimo programoms vykdyti iš Lietuvos Respublikos valstybės biudžeto asignavimų, skirtų Švietimo, mokslo ir sporto ministerijai. Lituanistinio švietimo įstaigos turi būti registruotos Švietimo ir mokslo institucijų registre. Bendruosius iš valstybės biudžeto finansuojamų lituanistinio švietimo programų kriterijus nustato švietimo, mokslo ir sporto ministras. Valstybės biudžeto lėšos lituanistinio švietimo įstaigoms skiriamos atsižvelgiant į mokinių skaičių ir valstybės finansines galimybes. Lėšos apskaičiuojamos, skiriamos ir naudojamos Vyriausybės nustatyta tvarka.
+6. Įstaigoms, įmonėms, organizacijoms užsienyje, kuriose mokoma lietuvių kalbos ar lietuvių kalba, (toliau – lituanistinio švietimo įstaiga) skiriamos lėšos lituanistinio švietimo programoms vykdyti iš Lietuvos Respublikos valstybės biudžeto asignavimų, skirtų Švietimo, mokslo ir sporto ministerijai. Lituanistinio švietimo įstaigos turi būti registruotos Švietimo ir mokslo institucijų registro informacinėje sistemoje. Bendruosius iš valstybės biudžeto finansuojamų lituanistinio švietimo programų kriterijus nustato švietimo, mokslo ir sporto ministras. Valstybės biudžeto lėšos lituanistinio švietimo įstaigoms skiriamos atsižvelgiant į mokinių skaičių ir valstybės finansines galimybes. Lėšos apskaičiuojamos, skiriamos ir naudojamos Vyriausybės nustatyta tvarka.
 Papildyta straipsnio dalimi:
 [Nr. XIV-796](../../pakeitimai/2021/XIII-2894.md), 2021-12-16, paskelbta TAR 2021-12-28, i. k. 2021-27373
+Straipsnio dalies pakeitimai:
+[Nr. XV-606](../../pakeitimai/2025/XIV-2666.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20818
 
 7. Lituanistinio švietimo įstaigoms užsienyje valstybės turtas gali būti perduodamas panaudos pagrindais.
 Straipsnio dalies numeracijos pakeitimas:
@@ -848,8 +855,7 @@ Papildyta straipsnio dalimi:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1726](../../pakeitimai/2022/XIV-1726.md), 2022-12-22, paskelbta TAR 2023-01-04, i. k. 2023-00140
 
-61. Priėmimas mokytis pagal neformaliojo vaikų švietimo ir formalųjį švietimą papildančio ugdymo programas gali būti vykdomas centralizuotai.
-TAR pastaba. Straipsnio papildymas 61  dalimi įsigalioja 2024-01-01.
+61. Priėmimas mokytis pagal neformaliojo vaikų švietimo ir formalųjį švietimą papildančio ugdymo programas gali būti vykdomas centralizuotai..
 Papildyta straipsnio dalimi:
 [Nr. XIV-2096](../../pakeitimai/2023/XIV-1726--2023-09-01.md), 2023-06-27, paskelbta TAR 2023-07-05, i. k. 2023-13993
 
@@ -861,7 +867,6 @@ Straipsnio dalies pakeitimai:
 [Nr. XIV-1726](../../pakeitimai/2022/XIV-1726.md), 2022-12-22, paskelbta TAR 2023-01-04, i. k. 2023-00140
 
 81. Priėmimą mokytis pagal švietimo programas (išskyrus aukštojo mokslo studijų programas), vykdomą centralizuotai, administruoja, o priėmimą į trumposios pakopos, pirmosios pakopos, vientisąsias ir profesines studijas centralizuotai koordinuoja viešoji įstaiga „Mokausi Lietuvoje“, naudodama šiai funkcijai atlikti skirtą valstybės informacinę sistemą. Šios įstaigos savininkė yra valstybė, o savininko teises ir pareigas įgyvendina Vyriausybė arba jos įgaliota institucija. Viešosios įstaigos „Mokausi Lietuvoje“ veikla finansuojama iš Švietimo, mokslo ir sporto ministerijai skirtų valstybės biudžeto asignavimų ir kitų lėšų.
-TAR pastaba. Straipsnio papildymas 81  dalimi įsigalioja 2024-01-01.
 Papildyta straipsnio dalimi:
 [Nr. XIV-2096](../../pakeitimai/2023/XIV-1726--2023-09-01.md), 2023-06-27, paskelbta TAR 2023-07-05, i. k. 2023-13993
 
@@ -944,7 +949,9 @@ Papildyta straipsniu:
 
 2. Tikslines socialines ir švietimo programas vykdo Vyriausybė ir savivaldybės tiesiogiai arba per mokyklas. Šias programas gali rengti ir vykdyti nevyriausybinės organizacijos bei kiti juridiniai ir fiziniai asmenys.
 
-3. Valstybės ir savivaldybių institucijos ir įstaigos, remdamosi gyventojus registruojančių ir kitų valstybės ir žinybinių registrų duomenimis, nustato mokyklų nelankančių vaikų skaičių ir jų ugdymosi poreikius, kartu su mokyklomis vykdo tikslines šių vaikų įtraukimo į švietimo veiklą programas.
+3. Valstybės ir savivaldybių institucijos ir įstaigos, remdamosi gyventojus registruojančių ir kitų registrų informacinių sistemų duomenimis, nustato mokyklų nelankančių vaikų skaičių ir jų ugdymosi poreikius, kartu su mokyklomis vykdo tikslines šių vaikų įtraukimo į švietimo veiklą programas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-606](../../pakeitimai/2025/XIV-2666.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20818
 
 34 straipsnis. Švietimo prieinamumas mokiniams, turintiems specialiųjų ugdymosi poreikių
 
@@ -1075,7 +1082,9 @@ Straipsnio punkto pakeitimai:
 
 4. Mokymosi pasiekimus įteisinančių dokumentų, patvirtinančių aukštojo mokslo studijų programų baigimą, aukštojo išsilavinimo, aukštojo mokslo kvalifikacijos suteikimą, išdavimą nustato Mokslo ir studijų įstatymas.
 
-5. Asmeniui, baigusiam neformaliojo švietimo programą, išskyrus formalųjį švietimą papildančio ugdymo programą, gali būti išduotas pažymėjimas. Formalųjį švietimą papildančio ugdymo programą baigusiam asmeniui išduodamas pažymėjimas.
+5. Asmeniui, baigusiam neformaliojo švietimo programą, išskyrus formalųjį švietimą papildančio ugdymo programą, gali būti išduotas pažymėjimas. Formalųjį švietimą papildančio ugdymo programą baigusiam asmeniui išduodamas pažymėjimas. Asmens baigta formalųjį švietimą papildančio ugdymo programa švietimo, mokslo ir sporto ministro nustatyta tvarka įrašoma brandos atestate, jeigu ji atitinka švietimo, mokslo ir sporto ministro nustatytus formalųjį švietimą papildančio ugdymo programų kriterijus.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2666](../../pakeitimai/2024/XIV-2619.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09707
 
 6. Išsilavinimas ir kvalifikacija, įgyti pagal užsienio valstybių ir tarptautinių organizacijų švietimo programas, pripažįstami Lietuvos Respublikos tarptautinių sutarčių, įstatymų ir Vyriausybės nustatyta tvarka. Sprendimai dėl išsilavinimo ir kvalifikacijos pripažinimo gali būti skundžiami Vyriausybės įgaliotų institucijų sudarytoms apeliacinėms komisijoms.
 
@@ -1216,9 +1225,10 @@ Straipsnio dalies numeracijos pakeitimas:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-889](../../pakeitimai/2017/XIII-889.md), 2017-12-14, paskelbta TAR 2017-12-27, i. k. 2017-21312
 
-2. Mokykla savo veiklą pradeda įregistravus mokyklą Juridinių asmenų registre Lietuvos Respublikos civiliniame kodekse ir Juridinių asmenų registro nuostatuose nustatyta tvarka.
+2. Mokykla savo veiklą pradeda įregistravus mokyklą Juridinių asmenų registro informacinėje sistemoje Lietuvos Respublikos civiliniame kodekse ir Juridinių asmenų registro informacinės sistemos nuostatuose nustatyta tvarka.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1726](../../pakeitimai/2022/XIV-1726.md), 2022-12-22, paskelbta TAR 2023-01-04, i. k. 2023-00140
+[Nr. XV-606](../../pakeitimai/2025/XIV-2666.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20818
 
 3. Mokykla veikia pagal nuostatus, įstatus, statutą (toliau – įstatai), mokyklos steigimo sandorį. Mokykla nusistato mokyklos bendruomenės narių elgesio normas, atsižvelgdama į Pedagogų etikos kodekso reikalavimus.
 Straipsnio dalies pakeitimai:
@@ -1236,10 +1246,11 @@ Straipsnio dalies pakeitimai:
 [Nr. XIII-889](../../pakeitimai/2017/XIII-889.md), 2017-12-14, paskelbta TAR 2017-12-27, i. k. 2017-21312
 [Nr. XIV-1726](../../pakeitimai/2022/XIV-1726.md), 2022-12-22, paskelbta TAR 2023-01-04, i. k. 2023-00140
 
-7. Mokykloje gali būti vykdomos tik Studijų, mokymo programų ir kvalifikacijų registre įregistruotos formaliojo švietimo programos.
+7. Mokykloje gali būti vykdomos tik Studijų, mokymo programų ir kvalifikacijų registro informacinėje sistemoje įregistruotos formaliojo švietimo programos.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1726](../../pakeitimai/2022/XIV-1726.md), 2022-12-22, paskelbta TAR 2023-01-04, i. k. 2023-00140
 [Nr. XIV-2180](../../pakeitimai/2023/XIV-485.md), 2023-09-26, paskelbta TAR 2023-10-03, i. k. 2023-19449
+[Nr. XV-606](../../pakeitimai/2025/XIV-2666.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20818
 
 8. Mokykla bendrojo ugdymo programas gali vykdyti, jeigu atitinka visus šiuos bendruosius kriterijus:
 
@@ -1777,7 +1788,9 @@ Straipsnio dalies pakeitimai:
 
 3. Švietimo, mokslo ir sporto ministro įgaliota institucija kiekvienais metais paskelbia pranešimą apie ikimokyklinio, priešmokyklinio ir bendrojo ugdymo būklę šalyje ir regionuose.
 
-4. Asmens duomenys Švietimo valdymo informacinėje sistemoje tvarkomi Vyriausybės tvirtinamuose Švietimo valdymo informacinės sistemos nuostatuose nustatyta tvarka.
+4. Neteko galios nuo 2026-01-01
+Straipsnio dalies naikinimas:
+[Nr. XV-606](../../pakeitimai/2025/XIV-2666.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20818
 
 5. Švietimo, mokslo ir sporto ministro įgaliotai institucijai nustačius, kad mokykloje nesudarytos sąlygos užtikrinti švietimo kokybę laiduojantį valdymą, švietimo, mokslo ir sporto ministro įgaliota institucija gali kreiptis į savininko teises ir pareigas įgyvendinančią instituciją (dalyvių susirinkimą) dėl kokybiško valdymo užtikrinimo.
 
@@ -1834,7 +1847,9 @@ Straipsnio punkto pakeitimai:
 
 5) teikia Vyriausybei siūlymus ir nutarimų projektus: dėl įstatymų ir kitų teisės aktų rengimo bei tobulinimo; dėl švietimo finansavimo, mokyklų materialinės bazės, disponavimo mokyklų turtu;
 
-6) valdo Studijų, mokymo programų ir kvalifikacijų registrą, steigia ir valdo žinybinius registrus ir valstybės informacines sistemas ir valdo valstybės informacinėse sistemose tvarkomus asmens duomenis;
+6) steigia ir valdo Studijų, mokymo programų ir kvalifikacijų registro, Mokinių registro, Studentų registro, Pedagogų registro, Švietimo ir mokslo institucijų registro, Išsilavinimo pažymėjimų blankų registro, Diplomų, atestatų ir kvalifikacijos pažymėjimų registro, Neformaliojo švietimo programų registro, Licencijų registro, Sporto registro informacines sistemas ir kitas valstybės informacines sistemas ir yra šių informacinių sistemų duomenų, įskaitant asmens duomenis, valdytoja;
+Straipsnio punkto pakeitimai:
+[Nr. XV-606](../../pakeitimai/2025/XIV-2666.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20818
 
 7) bendradarbiauja su savivaldybių administracijų švietimo padaliniais dėl valstybės švietimo politikos formavimo ir įgyvendinimo, teikia Vyriausybei tvirtinti bendruosius jų nuostatus;
 
@@ -1877,33 +1892,13 @@ Straipsnio punkto numeracijos pakeitimas:
 Straipsnio pakeitimai:
 [Nr. XIV-1726](../../pakeitimai/2022/XIV-1726.md), 2022-12-22, paskelbta TAR 2023-01-04, i. k. 2023-00140
 
-561 straipsnis. Studijų, mokymo programų ir kvalifikacijų registras
+561 straipsnis. Neteko galios nuo 2026-01-01
+Straipsnio naikinimas:
+[Nr. XV-606](../../pakeitimai/2025/XIV-2666.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20818
 
-1. Studijų, mokymo programų ir kvalifikacijų registras yra valstybės registras.
-
-2. Studijų, mokymo programų ir kvalifikacijų registre registruojamos formaliojo švietimo programos, kvalifikacijos, neformaliojo profesinio mokymo programos ar jų moduliai, profesiniai standartai.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-889](../../pakeitimai/2017/XIII-889.md), 2017-12-14, paskelbta TAR 2017-12-27, i. k. 2017-21312
-
-3. Studijų, mokymo programų ir kvalifikacijų registro valdytoja yra Švietimo ir mokslo ministerija.
-
-4. Studijų, mokymo programų ir kvalifikacijų registro tvarkytojas (tvarkytojai) skiriamas (skiriami) Vyriausybės priimtu teisės aktu, kuriuo tvirtinami Studijų, mokymo programų ir kvalifikacijų registro nuostatai. Studijų, mokymo programų ir kvalifikacijų registro nuostatuose nurodomos konkrečios registro tvarkytojo (tvarkytojų) funkcijos.
-
-5. Studijų, mokymo programų ir kvalifikacijų registro duomenys tvarkomi ir saugomi vadovaujantis šiuo įstatymu, šio registro nuostatais ir kitais teisės aktais.
-
-Papildyta straipsniu:
-[Nr. XII-1613](../../pakeitimai/2015/XII-1613.md), 2015-04-16, paskelbta TAR 2015-04-27, i. k. 2015-06357
-
-562 straipsnis. Švietimo valdymo informacinė sistema
-
-1. Švietimo valdymo informacinė sistema yra valstybės informacinė sistema, skirta teikti duomenis ir informaciją, reikalingą švietimo subjektams analizuoti ir vertinti švietimo būklę įvairiais aspektais, prognozuoti švietimo kaitą, priimti duomenimis pagrįstus sprendimus ir vykdyti švietimo kokybę laiduojantį valdymą.
-
-2. Švietimo valdymo informacinės sistemos valdytoja yra Švietimo ir mokslo ministerija.
-
-3. Švietimo valdymo informacinės sistemos tvarkytojas (tvarkytojai) skiriamas (skiriami) teisės aktu, kuriuo tvirtinami Švietimo valdymo informacinės sistemos nuostatai. Švietimo valdymo informacinės sistemos nuostatuose nurodomos konkrečios Švietimo valdymo informacinės sistemos tvarkytojo (tvarkytojų) funkcijos.
-
-Papildyta straipsniu:
-[Nr. XII-1613](../../pakeitimai/2015/XII-1613.md), 2015-04-16, paskelbta TAR 2015-04-27, i. k. 2015-06357
+562 straipsnis. Neteko galios nuo 2026-01-01
+Straipsnio naikinimas:
+[Nr. XV-606](../../pakeitimai/2025/XIV-2666.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20818
 
 563 straipsnis. Švietimo įstaigų vadovų rezervas
 
@@ -2386,6 +2381,98 @@ TARPTAUTINIS BENDRADARBIAVIMAS
 2. Užsienio valstybių aukštųjų mokyklų studijų programos Lietuvoje vykdomos Mokslo ir studijų įstatymo nustatyta tvarka.
 
 3. Užsienio valstybių ir tarptautinių organizacijų švietimo programos Lietuvos Respublikos mokyklose gali būti vykdomos ne lietuvių kalba. Asmenims, Lietuvoje baigusiems užsienio valstybių ir tarptautinių organizacijų švietimo programas, išduodami atitinkamų užsienio valstybių arba organizacijų pažymėjimai.
+
+DEVINTASIS SKIRSNIS
+INFORMACINĖS SISTEMOS IR REGISTRAI
+
+73 straipsnis. Švietimo valdymo informacinė sistema
+
+1. Švietimo valdymo informacinė sistema yra valstybės informacinė sistema, skirta teikti duomenis ir informaciją, reikalingą švietimo subjektams analizuoti ir vertinti švietimo būklę įvairiais aspektais, prognozuoti švietimo kaitą, priimti duomenimis pagrįstus sprendimus ir vykdyti švietimo kokybę laiduojantį valdymą.
+
+2. Švietimo valdymo informacinės sistemos ir šioje informacinėje sistemoje tvarkomų duomenų, įskaitant asmens duomenis, valdytoja yra Švietimo, mokslo ir sporto ministerija.
+
+74 straipsnis. Bendrosios informacinių sistemų duomenų tvarkymo sąlygos
+
+1. Studijų, mokymo programų ir kvalifikacijų registro, Mokinių registro, Studentų registro, Pedagogų registro, Švietimo ir mokslo institucijų registro, Išsilavinimo pažymėjimų blankų registro, Diplomų, atestatų ir kvalifikacijos pažymėjimų registro, Neformaliojo švietimo programų registro, Licencijų registro, Sporto registro informacinių sistemų ir Švietimo valdymo informacinės sistemos duomenys, išskyrus asmens duomenis, yra vieši. Šių informacinių sistemų duomenys teikiami laikantis Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatymo 28 straipsnio 11 dalyje nurodytų apribojimų, 2016 m. balandžio 27 d. Europos Parlamento ir Tarybos reglamento (ES) 2016/679 dėl fizinių asmenų apsaugos tvarkant asmens duomenis ir dėl laisvo tokių duomenų judėjimo ir kuriuo panaikinama Direktyva 95/46/EB (Bendrojo duomenų apsaugos reglamento) 5 straipsnyje apibrėžtų asmens duomenų tvarkymo principų ir 6 straipsnyje nustatytų asmens duomenų teisėto tvarkymo sąlygų, atsižvelgiant į Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatymo 3 straipsnyje nustatytus asmens kodo tvarkymo ypatumus.
+
+2. Studijų, mokymo programų ir kvalifikacijų registro, Mokinių registro, Studentų registro, Pedagogų registro, Švietimo ir mokslo institucijų registro, Išsilavinimo pažymėjimų blankų registro, Diplomų, atestatų ir kvalifikacijos pažymėjimų registro, Neformaliojo švietimo programų registro, Licencijų registro, Sporto registro informacinių sistemų ir Švietimo valdymo informacinės sistemos duomenys, išskyrus asmens duomenis, įskaitant specialiųjų kategorijų asmens duomenis, duomenis, susijusius su valstybės ar tarnybos paslaptimi, galimybe identifikuoti asmenis, taip pat duomenis, sudarančius juridinio asmens konfidencialią informaciją ar galinčius atskleisti jo komercinę (verslo) paslaptį, yra atveriami pakartotinai naudoti.
+
+3. Studijų, mokymo programų ir kvalifikacijų registro, Mokinių registro, Studentų registro, Pedagogų registro, Švietimo ir mokslo institucijų registro, Išsilavinimo pažymėjimų blankų registro, Diplomų, atestatų ir kvalifikacijos pažymėjimų registro, Neformaliojo švietimo programų registro, Licencijų registro ir Sporto registro informacinių sistemų objektai registruojami neatlygintinai.
+
+75 straipsnis. Studijų, mokymo programų ir kvalifikacijų registras, Studijų, mokymo programų ir kvalifikacijų registro duomenų rinkiniai
+
+1. Studijų, mokymo programų ir kvalifikacijų registro objektai yra formaliojo švietimo programos, kvalifikacijos, profesiniai standartai, neformaliojo profesinio mokymo programos, formaliojo ir neformaliojo profesinio mokymo programų moduliai. Studijų, mokymo programų ir kvalifikacijų registro informacinėje sistemoje jos objektai registruojami pagal registravimo sąlygas, nustatytas šios informacinės sistemos nuostatuose.
+
+2. Studijų, mokymo programų ir kvalifikacijų registro informacinėje sistemoje tvarkomi šių duomenų rinkiniai: duomenų apie formaliojo švietimo ir neformaliojo profesinio mokymo programų vertinimą, šių programų registravimą, reikalavimus stojančiajam mokytis pagal atitinkamą programą, baigus programą įgyjamą išsilavinimą ir (arba) suteikiamą kvalifikaciją, kvalifikacijos registravimą, vertinimą, reikalavimus kvalifikacijai, kvalifikacijos aprašymą, profesinių standartų registravimą, aprašymą, formaliojo ir neformaliojo profesinio mokymo programų modulių registravimą ir šių modulių turinį.
+
+3.  Studijų, mokymo programų ir kvalifikacijų registrą sudarantys duomenų rinkiniai, nurodyti šio straipsnio 2 dalyje, detalizuojami šios informacinės sistemos nuostatuose.
+
+76 straipsnis. Mokinių registras, Mokinių registro duomenų rinkiniai
+
+1.  Mokinių registro objektai yra mokiniai, kurie mokosi pagal pradinio, pagrindinio, vidurinio ugdymo ir (ar) formaliojo profesinio mokymo, neformaliojo vaikų švietimo ir formalųjį švietimą papildančio ugdymo, ikimokyklinio ir priešmokyklinio ugdymo programas, neformaliojo suaugusiųjų švietimo programas, neformaliojo profesinio mokymo programas, lituanistinio švietimo programas, formaliojo profesinio mokymo programų modulius. Mokinių registro informacinėje sistemoje jos objektai registruojami pagal registravimo sąlygas, nustatytas šios informacinės sistemos nuostatuose.
+
+2. Mokinių registro informacinėje sistemoje tvarkomi šių duomenų rinkiniai: duomenų apie mokinius, jų įgytą išsilavinimą ir (ar) jiems suteiktą kvalifikaciją prieš pradedant ugdymo ar mokymo procesą, ugdymo ar mokymosi programą, mokyklą, kurioje ugdomas ar mokosi mokinys, ugdymo ar mokymo organizavimą, mokinių pasiekimus, baigus programą arba modulį įgytą išsilavinimą ar suteiktą kvalifikaciją arba įgytas kompetencijas, baigtą programos dalį ir tai patvirtinančius dokumentus.
+
+3. Mokinių registrą sudarantys duomenų rinkiniai, nurodyti šio straipsnio 2 dalyje, detalizuojami šios informacinės sistemos nuostatuose.
+
+77 straipsnis. Studentų registras, Studentų registro duomenų rinkiniai
+
+1. Studentų registro objektai yra aukštųjų mokyklų studentai. Studentų registro informacinėje sistemoje jos objektai registruojami pagal registravimo sąlygas, nustatytas šios informacinės sistemos nuostatuose.
+
+2. Studentų registro informacinėje sistemoje tvarkomi šių duomenų rinkiniai: duomenų apie studentus, jų įgytą išsilavinimą ar jiems suteiktą kvalifikaciją prieš pradedant studijuoti, studijų programas, mokyklą, kurioje studijuoja, studijų organizavimą, pasiekimus, baigus studijų programą įgyjamą išsilavinimą ir (ar) suteikiamą kvalifikaciją ir tai patvirtinančius dokumentus.
+
+3. Studentų registrą sudarantys duomenų rinkiniai, nurodyti šio straipsnio 2 dalyje, detalizuojami šios informacinės sistemos nuostatuose.
+
+78 straipsnis. Pedagogų registras, Pedagogų registro duomenų rinkiniai
+
+1. Pedagogų registro objektai yra bendrojo ugdymo mokyklų, ikimokyklinio ugdymo mokyklų, profesinio mokymo įstaigų, neformaliojo vaikų švietimo mokyklų ir formalųjį švietimą papildančio ugdymo mokyklų, mokslo ir studijų institucijų, švietimo pagalbos įstaigų, kitų švietimo teikėjų, vykdančių formaliojo ir (ar) neformaliojo švietimo programas, mokslinius tyrimus, švietimo įstaigų ir lituanistinio švietimo įstaigų pedagoginiai darbuotojai, švietimo pagalbą teikiantys asmenys ir tyrėjai bei asmenys, pageidaujantys būti rezerve. Pedagogų registro informacinėje sistemoje jos objektai registruojami pagal registravimo sąlygas, nustatytas šios informacinės sistemos nuostatuose.
+
+2. Pedagogų registro informacinėje sistemoje tvarkomi šių duomenų rinkiniai: duomenų apie pedagoginius darbuotojus, švietimo pagalbą teikiančius asmenis ir tyrėjus bei asmenis, pageidaujančius būti rezerve, jų teisę dirbti su vaikais, įgytą išsilavinimą ir (ar) kvalifikaciją, juos patvirtinančius dokumentus, darbovietę, kurioje dirba, einamas pareigas ir darbo laiko normą.
+
+3. Pedagogų registrą sudarantys duomenų rinkiniai, nurodyti šio straipsnio 2 dalyje, detalizuojami šios informacinės sistemos nuostatuose.
+
+79 straipsnis. Švietimo ir mokslo institucijų registras, Švietimo ir mokslo institucijų registro duomenų rinkiniai
+
+1. Švietimo ir mokslo institucijų registro objektai yra švietimo įstaigos (aukštosios, bendrojo ugdymo, neformaliojo švietimo mokyklos, profesinio mokymo, švietimo pagalbos įstaigos), laisvieji mokytojai, kiti švietimo teikėjai ir mokslinių tyrimų institutai, jų filialai, Lietuvos Respublikoje įsteigti užsienio aukštųjų mokyklų filialai, Lietuvos Respublikoje įsteigtos užsienio aukštųjų mokyklų atstovybės, lituanistinio švietimo įstaigos. Švietimo ir mokslo institucijų registro informacinėje sistemoje jos objektai registruojami pagal registravimo sąlygas, nustatytas šios informacinės sistemos nuostatuose.
+
+2. Švietimo ir mokslo institucijų registro informacinėje sistemoje tvarkomi šių duomenų rinkiniai: duomenų apie šio straipsnio 1 dalyje išvardytus registro objektus (išskyrus laisvuosius mokytojus), jų paskirtį, savininką (-us) ir kitus dalyvius, registro objekto veiklos vertinimą, laisvuosius mokytojus, jų teisę dirbti su vaikais, įgytą išsilavinimą ir (ar) kvalifikaciją, tai patvirtinančius dokumentus, teikiamas švietimo paslaugas.
+
+3. Švietimo ir mokslo institucijų registrą sudarantys duomenų rinkiniai, nurodyti šio straipsnio 2 dalyje, detalizuojami šios informacinės sistemos nuostatuose.
+
+80 straipsnis. Išsilavinimo pažymėjimų blankų registras, Išsilavinimo pažymėjimų blankų registro duomenų rinkiniai
+
+1. Išsilavinimo pažymėjimų blankų registro objektai yra formaliojo švietimo programų baigimą liudijantys išsilavinimo pažymėjimų blankai. Išsilavinimo pažymėjimų blankų registro informacinėje sistemoje jos objektai registruojami pagal registravimo sąlygas, nustatytas šios informacinės sistemos nuostatuose.
+
+2. Išsilavinimo pažymėjimų blankų registro informacinėje sistemoje tvarkomi šių duomenų rinkiniai: duomenų apie blankų registravimą, įteisinimą, gamybą, technologines apsaugos priemones.
+
+3. Išsilavinimo pažymėjimų blankų registro duomenų rinkiniai, nurodyti šio straipsnio 2 dalyje, detalizuojami šios informacinės sistemos nuostatuose.
+
+81 straipsnis. Diplomų, atestatų ir kvalifikacijos pažymėjimų registras, Diplomų, atestatų ir kvalifikacijos pažymėjimų registro duomenų rinkiniai
+
+1. Diplomų, atestatų ir kvalifikacijos pažymėjimų registro objektai yra asmenims, baigusiems formaliojo švietimo programas ar jų modulius ir šio registro informacinės sistemos nuostatuose nustatytas neformaliojo švietimo programas ar jų modulius, išduoti išsilavinimą ir  (ar) įgytą kvalifikaciją ar įgytas kompetencijas patvirtinantys pažymėjimai ar jų dublikatai, asmenims, išlaikiusiems valstybinės kalbos ir Lietuvos Respublikos Konstitucijos pagrindų egzaminus, išduotus valstybinės kalbos egzamino išlaikymą patvirtinantys pažymėjimai ir Lietuvos Respublikos Konstitucijos pagrindų egzamino išlaikymą patvirtinantys pažymėjimai. Diplomų, atestatų ir kvalifikacijos pažymėjimų registro informacinėje sistemoje jos objektai registruojami pagal registravimo sąlygas, nustatytas šios informacinės sistemos nuostatuose.
+
+2. Diplomų, atestatų ir kvalifikacijos pažymėjimų registro informacinėje sistemoje tvarkomi šių duomenų rinkiniai: duomenų apie asmenis, kuriems išduotas pažymėjimas, pažymėjimo blankus, pažymėjimų išdavimą, institucijas, išdavusias pažymėjimus, baigtas programas ar jų modulius, išlaikytą valstybinės kalbos ir Lietuvos Respublikos Konstitucijos pagrindų egzaminą, įgytą išsilavinimą ir (arba) suteiktą kvalifikaciją, įgytas kompetencijas.
+
+3. Diplomų, atestatų ir kvalifikacijos pažymėjimų registro duomenų rinkiniai, nurodyti šio straipsnio 2 dalyje, detalizuojami šios informacinės sistemos nuostatuose.
+
+82 straipsnis. Neformaliojo švietimo programų registras, Neformaliojo švietimo programų registro duomenų rinkiniai
+
+1. Neformaliojo švietimo programų registro objektai yra neformaliojo vaikų švietimo ir neformaliojo suaugusiųjų švietimo programos. Neformaliojo švietimo programų registro informacinėje sistemoje jos objektai registruojami pagal registravimo sąlygas, nustatytas šios informacinės sistemos nuostatuose.
+
+2. Neformaliojo švietimo programų registro informacinėje sistemoje tvarkomi šių duomenų rinkiniai: duomenų apie neformaliojo vaikų švietimo ir neformaliojo suaugusiųjų švietimo programas, programos turinį, registravimą, paskirtį, institucijas, vykdančias programą, reikalavimus programos dalyviams, programos vertinimą.
+
+3. Neformaliojo švietimo programų registro duomenų rinkiniai, nurodyti šio straipsnio 2 dalyje, detalizuojami šios informacinės sistemos nuostatuose.
+
+83 straipsnis. Licencijų registras, Licencijų registro duomenų rinkiniai
+
+1. Licencijų registro objektai yra licencijos vykdyti formalųjį profesinį mokymą, leidimai vykdyti studijas ir (ar) leidimai vykdyti su studijomis susijusią veiklą. Licencijų registro informacinėje sistemoje jos objektai registruojami pagal registravimo sąlygas, nustatytas šios informacinės sistemos nuostatuose.
+
+2. Licencijų registro informacinėje sistemoje tvarkomi šių duomenų rinkiniai: duomenų apie licencijas vykdyti formalųjį profesinį mokymą, leidimus vykdyti studijas ir (ar) leidimus vykdyti su studijomis susijusią veiklą, licencijos ar leidimo registravimą ir išdavimą, licencijos ar leidimo turėtoją, vykdomas programas ar veiklą.
+
+3. Licencijų registro duomenų rinkiniai, nurodyti šio straipsnio 2 dalyje, detalizuojami šios informacinės sistemos nuostatuose.
+
+Papildyta skirsniu:
+[Nr. XV-606](../../pakeitimai/2025/XIV-2666.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20818
 
 LIETUVOS RESPUBLIKOS
 AUKŠČIAUSIOSIOS TARYBOS
@@ -2877,3 +2964,13 @@ Lietuvos Respublikos švietimo įstatymo Nr. I-1489 5, 14, 21, 29, 30, 34 ir 36 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2965](../../pakeitimai/2024/XII-2536--2024-09-01.md), 2024-08-13, paskelbta TAR 2024-08-23, i. k. 2024-14758
 Lietuvos Respublikos švietimo įstatymo Nr. I-1489 43 straipsnio pakeitimo įstatymas
+
+66.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-606](../../pakeitimai/2025/XIV-2666.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20818
+Lietuvos Respublikos švietimo įstatymo Nr. I-1489 25, 33, 43, 53, 56 straipsnių pakeitimo, 56-1 ir 56-2 straipsnių pripažinimo netekusiais galios ir Įstatymo papildymo devintuoju skirsniu įstatymas
+
+67.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-723](../../pakeitimai/2025/XIV-2666.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23018
+Lietuvos Respublikos švietimo įstatymo Nr. I-1489 29 straipsnio pakeitimo įstatymo Nr. XIII-2894 2 straipsnio pakeitimo įstatymas
