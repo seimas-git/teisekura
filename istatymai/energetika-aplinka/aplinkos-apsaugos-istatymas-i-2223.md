@@ -1556,7 +1556,7 @@ Straipsnio dalies pakeitimai:
 
 Juridinių asmenų padarytus pažeidimus tiria, juridinių asmenų padarytų pažeidimų protokolus surašo ir bylas dėl ekonominių sankcijų skyrimo nagrinėja:
 
-1) vyriausieji valstybiniai aplinkos apsaugos inspektoriai – dėl šio įstatymo 55–58 straipsniuose, 581 straipsnyje (dėl dažų, lakų, transporto priemonių pakartotinės apdailos produktų naudojimo Lietuvos Respublikos teritorijoje), 59–1101 straipsniuose, 1103 straipsnio pirmojoje dalyje, 1104–128 straipsniuose numatytų pažeidimų;
+1) vyriausieji valstybiniai aplinkos apsaugos inspektoriai – dėl šio įstatymo 55–58 straipsniuose, 581 straipsnyje (dėl dažų, lakų, transporto priemonių pakartotinės apdailos produktų naudojimo Lietuvos Respublikos teritorijoje), 59–109 straipsniuose, 1091 straipsnio pirmojoje, antrojoje, trečiojoje, ketvirtojoje, penktojoje, šeštojoje, septintojoje, devintojoje dalyse, 110, 1101 straipsniuose, 1103 straipsnio pirmojoje dalyje, 1104–128 straipsniuose numatytų pažeidimų;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-1369](../../pakeitimai/2022/XIV-1369.md), 2022-06-30, paskelbta TAR 2022-07-11, i. k. 2022-15199
 [Nr. XV-731](../../pakeitimai/2025/XV-731.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23025
@@ -1601,6 +1601,10 @@ Straipsnio punkto pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XV-731](../../pakeitimai/2025/XV-731.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23025
 
+10) NVS centras – dėl šio įstatymo 1091 straipsnio aštuntojoje dalyje numatytų pažeidimų.
+Papildyta straipsnio punktu:
+[Nr. XV-731](../../pakeitimai/2025/XV-731.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23025
+
 Teisę tirti juridinių asmenų padarytus pažeidimus, surašyti juridinių asmenų padarytų pažeidimų protokolus ir perduoti bylą dėl ekonominės sankcijos skyrimo nagrinėti šio straipsnio 1 dalies 1 punkte nurodytiems pareigūnams turi:
 
 1) neteko galios nuo 2021-07-01;
@@ -1629,7 +1633,7 @@ Straipsnio punkto pakeitimai:
 [Nr. XIII-756](../../pakeitimai/2017/XIII-704.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18807
 [Nr. XIII-1109](../../pakeitimai/2018/XIII-1109.md), 2018-04-19, paskelbta TAR 2018-04-27, i. k. 2018-06746
 
-7) vyresnieji valstybiniai aplinkos apsaugos inspektoriai ir valstybiniai aplinkos apsaugos inspektoriai – dėl šio įstatymo 55–58 straipsniuose, 581 straipsnyje (dėl dažų, lakų, transporto priemonių pakartotinės apdailos produktų naudojimo Lietuvos Respublikos teritorijoje), 59–1101 straipsniuose, 1103 straipsnio pirmojoje dalyje, 1104–128 straipsniuose numatytų pažeidimų;
+7) vyresnieji valstybiniai aplinkos apsaugos inspektoriai ir valstybiniai aplinkos apsaugos inspektoriai – dėl šio Įstatymo 55–58 straipsniuose, 581 straipsnyje (dėl dažų, lakų, transporto priemonių pakartotinės apdailos produktų naudojimo Lietuvos Respublikos teritorijoje), 59–109 straipsniuose, 1091 straipsnio pirmojoje, antrojoje, trečiojoje, ketvirtojoje, penktojoje, šeštojoje, septintojoje, devintojoje dalyse, 110, 1101 straipsniuose, 1103 straipsnio pirmojoje dalyje, 1104–128 straipsniuose numatytų pažeidimų;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-1369](../../pakeitimai/2022/XIV-1369.md), 2022-06-30, paskelbta TAR 2022-07-11, i. k. 2022-15199
 [Nr. XV-731](../../pakeitimai/2025/XV-731.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23025
