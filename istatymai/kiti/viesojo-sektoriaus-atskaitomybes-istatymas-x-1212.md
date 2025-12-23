@@ -1,5 +1,10 @@
 Įstatymas paskelbtas: Žin. 2007, Nr. 77-3046, i. k. 1071010ISTA00X-1212
 
+TAR pastaba. 2025-12-23  įstatymas Nr. XV-734 taikomas 2025 metų, taip pat vėlesnių ataskaitinių laikotarpių nacionaliniams metinių ataskaitų rinkiniams. Pirmoji Valstybės pažangos strategijos ataskaita, vadovaujantis šio įstatymo nuostatomis, teikiama 2024–2028 m. kadencijos Lietuvos Respublikos Seimo priešpaskutinėje sesijoje. Kituose teisės aktuose vartojamos sąvokos „Vyriausybės veiklos metinė ataskaita“ ir „valstybės pažangos ataskaita“ atitinka šiame įstatyme vartojamą sąvoką „pagrindinių rezultatų valstybės veiklos srityse ataskaita“.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-734](../../pakeitimai/2025/XV-734.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00068
+Lietuvos Respublikos viešojo sektoriaus atskaitomybės įstatymo Nr. X-1212 1, 6, 10, 11, 14, 15, 16 ir 17 straipsnių, IV skyriaus pavadinimo, priedo pakeitimo ir Įstatymo papildymo VI skyriumi įstatymas
+
 Nauja redakcija nuo 2023-01-01:
 [Nr. XIII-3308](../../pakeitimai/2021/XIII-3308.md), 2020-10-01, paskelbta TAR 2020-10-13, i. k. 2020-21245
 
@@ -17,7 +22,9 @@ BENDROSIOS NUOSTATOS
 
 1. Šio įstatymo tikslas ‒ reglamentuoti viešojo sektoriaus subjektų, jų grupių, tarp jų valstybės ir savivaldybių, atskaitomybės procesą, kuris užtikrintų tinkamą sprendimų priėmimą ir visuomenės informavimą apie viešojo sektoriaus subjektų, jų grupių, tarp jų valstybės ir savivaldybių, veiklą ir veiklos rezultatus, finansinę būklę, išteklių naudojimą ir paskirstymą.
 
-2. Šis įstatymas nustato visuomenei skelbiamų viešojo sektoriaus subjektų ataskaitų rinkinių sudėčiai, finansinėse, biudžeto vykdymo ir veiklos ataskaitose teikiamai informacijai, ataskaitų rinkinių rengimui keliamus reikalavimus ir atsakomybę už jų parengimą, pateikimą ir paskelbimą.
+2. Šis įstatymas nustato visuomenei skelbiamų viešojo sektoriaus subjektų ataskaitų rinkinių sudėties, finansinėse, biudžeto vykdymo, veiklos ataskaitose teikiamos informacijos, ataskaitų rinkinių, tarp jų ir pagrindinių rezultatų valstybės veiklos srityse ataskaitos, bei Valstybės pažangos strategijos ataskaitos rengimo reikalavimus ir atsakomybę už jų parengimą, pateikimą ir paskelbimą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-734](../../pakeitimai/2025/XV-734.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00068
 
 3. Šis įstatymas taikomas viešojo sektoriaus subjektams, jų grupėms, tarp jų valstybei ir savivaldybėms.
 
@@ -259,7 +266,9 @@ ATASKAITŲ RINKINIO SUDĖTIS
 
 1. Viešojo sektoriaus subjekto, išskyrus fondus, ir viešojo sektoriaus subjektų grupės metinių ataskaitų rinkinį sudaro:
 
-1) metinė veiklos ataskaita, kurioje pateikiama informacija apie veiklos tikslų pasiekimą, arba, kai rengiamas valstybės metinių ataskaitų rinkinys, ‒ valstybės pažangos ataskaita;
+1) metinė veiklos ataskaita, kurioje pateikiama informacija apie veiklos tikslų pasiekimą;
+Straipsnio punkto pakeitimai:
+[Nr. XV-734](../../pakeitimai/2025/XV-734.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00068
 
 2) metinių finansinių ataskaitų rinkinys, kuriame pateikiami finansiniai duomenys apie viešojo sektoriaus subjekto ar viešojo sektoriaus subjektų grupės finansinę būklę, veiklos rezultatus, pinigų srautus;
 
@@ -321,7 +330,9 @@ Lietuvos Respublikos Seimas tvirtina šiuos metinių ataskaitų rinkinius:
 
 1) valstybės metinių ataskaitų rinkinį, kurį sudaro:
 
-a) valstybės pažangos ataskaita;
+a) Neteko galios nuo 2026-02-01
+Papunkčio naikinimas:
+[Nr. XV-734](../../pakeitimai/2025/XV-734.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00068
 
 b) valstybės metinių finansinių ataskaitų rinkinys;
 
@@ -339,12 +350,23 @@ c) Ilgalaikio darbo išmokų fondo metinių ataskaitų rinkinys;
 
 4) Pensijų anuitetų fondo metinių ataskaitų rinkinį;
 
-5) nacionalinį metinių ataskaitų rinkinį, kurį sudaro valstybės viešojo sektoriaus subjektų, visų savivaldybių viešojo sektoriaus subjektų, valstybės socialinių fondų, Privalomojo sveikatos draudimo fondo ir Pensijų anuitetų fondo į vieną viešojo sektoriaus subjekto ataskaitų rinkinį konsoliduoti duomenys apie finansinę būklę, veiklos rezultatus, pinigų srautus ir savivaldybių biudžetų vykdymo duomenys. Nacionalinio metinių ataskaitų rinkinio aiškinamajame rašte teikiama ir informacija apie valstybės skolą.
+5) nacionalinį metinių ataskaitų rinkinį, kurį sudaro:
+
+a) pagrindinių rezultatų valstybės veiklos srityse ataskaita;
+
+b) nacionalinis finansinių ataskaitų rinkinys, apimantis valstybės viešojo sektoriaus subjektų, visų savivaldybių viešojo sektoriaus subjektų, valstybės socialinių fondų, Privalomojo sveikatos draudimo fondo ir Pensijų anuitetų fondo į vieną viešojo sektoriaus subjekto ataskaitų rinkinį konsoliduotus duomenis apie finansinę būklę, veiklos rezultatus, pinigų srautus;
+
+c) savivaldybių biudžetų vykdymo duomenys;
+
+d) informacija apie valstybės skolą.
+
+Straipsnio punkto pakeitimai:
+[Nr. XV-734](../../pakeitimai/2025/XV-734.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00068
 
 III SKYRIUS
 PAPILDOMI ATASKAITOMS KELIAMI REIKALAVIMAI
 
-11 straipsnis. Papildomi veiklos ataskaitai keliami reikalavimai
+11 straipsnis. Papildomi veiklos ataskaitos reikalavimai
 
 1. Veiklos ataskaitoje pateikiama:
 
@@ -354,13 +376,11 @@ PAPILDOMI ATASKAITOMS KELIAMI REIKALAVIMAI
 
 3) finansinių ir nefinansinių veiklos rezultatų analizė, leidžianti veiklos rezultatus susieti su atliktais darbais ar įgyvendintomis priemonėmis ir jiems sunaudotais ištekliais, kai reikia, – nuorodos į kitose ataskaitose pateiktus duomenis ir papildomi šių duomenų paaiškinimai;
 
-4) kita informacija, reikalinga valstybės pažangos ataskaitai parengti. Šią informaciją veiklos ataskaitoje teikia viešojo sektoriaus subjektai, kuriems taikomas Lietuvos Respublikos strateginio valdymo įstatymas.
+4) informacija apie Vyriausybės programos nuostatų įgyvendinimą, prisidėjimą įgyvendinant Valstybės pažangos strategiją, taip pat kita informacija, reikalinga atitinkamoje valstybės veiklos srityje įgyvendinant atskaitomybės principą. Šią informaciją veiklos ataskaitoje teikia viešojo sektoriaus subjektai, kuriems taikomas Lietuvos Respublikos strateginio valdymo įstatymas.
 
-11. Teikiant šio straipsnio 1 dalyje nurodytą veiklos ataskaitų, išskyrus savivaldybių viešojo sektoriaus subjektų veiklos ataskaitas, informaciją, atsiskaitoma už pažangos ir tęstinę veiklą, kuri įgyvendinta atitinkamoje valstybės veiklos srityje.
-Papildyta straipsnio dalimi:
-[Nr. XIV-840](../../pakeitimai/2021/XIII-3308.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27732
+2. Teikiant šio straipsnio 1 dalyje nurodytą veiklos ataskaitų, išskyrus savivaldybių viešojo sektoriaus subjektų veiklos ataskaitas, informaciją, atsiskaitoma už pažangos ir tęstinę veiklą, kuri įgyvendinta atitinkamoje valstybės veiklos srityje.
 
-2. Siekiant skaidrumo, viešojo sektoriaus subjekto, kurio teisinė forma yra viešoji įstaiga arba regiono plėtros taryba ir kurio finansinės ataskaitos turi būti audituotos pagal Lietuvos Respublikos viešųjų įstaigų įstatymą arba pagal Lietuvos Respublikos regioninės plėtros įstatymą, veiklos ataskaitoje turi būti pateikta informacija apie:
+3. Siekiant skaidrumo, viešojo sektoriaus subjekto, kurio teisinė forma yra viešoji įstaiga arba regiono plėtros taryba ir kurio finansinės ataskaitos turi būti audituotos pagal Lietuvos Respublikos viešųjų įstaigų įstatymą arba pagal Lietuvos Respublikos regioninės plėtros įstatymą, veiklos ataskaitoje turi būti pateikta informacija apie:
 
 1) kiekvieno vadovaujamas pareigas einančio asmens atlyginimą per ataskaitinius metus (atskirai nurodant premijas, priemokas ir kitokias išmokas);
 
@@ -368,13 +388,7 @@ Papildyta straipsnio dalimi:
 
 3) per ataskaitinius metus sudarytus sandorius su susijusiomis šalimis, nurodant sandorio šalis (juridinio asmens teisinė forma, pavadinimas, kodas, buveinė (adresas); fizinio asmens vardas, pavardė, adresas korespondencijai), objektą ir vertę.
 
-3. Valstybės pažangos ataskaita apima Lietuvos Respublikos Ministro Pirmininko pranešimą, informaciją apie artimiausio laikotarpio Vyriausybės veiklos prioritetus, Valstybės pažangos strategijoje nustatytų valstybės vystymosi krypčių ir jų vertinimo rodiklių reikšmių, Lietuvos Respublikos atitinkamų metų valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatyme patvirtintų valstybės veiklos srityse siekiamų pagrindinių pažangos uždavinių ir jų vertinimo rodiklių, kurie nustatyti Nacionaliniame pažangos plane, reikšmių, Vyriausybės programoje nustatytų valstybės veiklos gairių ir jų vertinimo rodiklių reikšmių pasiekimą atitinkamais finansiniais metais ir kitą susijusią informaciją pagal valstybės veiklos sritis.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-840](../../pakeitimai/2021/XIII-3308.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27732
-
-4. Veiklos ataskaitos, grupės veiklos ataskaitos ir valstybės pažangos ataskaitos parengimo tvarką, formą, už grupės veiklos ataskaitų parengimą atsakingus viešojo sektoriaus subjektus nustato ir šio straipsnio 1, 2 ir 3 dalyse nurodytą informaciją detalizuoja Vyriausybė ar jos įgaliota institucija.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-840](../../pakeitimai/2021/XIII-3308.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27732
+4. Veiklos ataskaitos ir grupės veiklos ataskaitos parengimo tvarką, formą, už grupės veiklos ataskaitų parengimą atsakingus viešojo sektoriaus subjektus nustato ir šio straipsnio 1 ir 3 dalyse nurodytą informaciją detalizuoja Vyriausybė ar jos įgaliota institucija.
 
 5. Savivaldybės veiklos ataskaita apima:
 
@@ -385,6 +399,9 @@ Straipsnio dalies pakeitimai:
 3) šio straipsnio 1 dalies 1, 2 ir 3 punktuose nurodytą informaciją;
 
 4) papildomą informaciją, jeigu savivaldybės taryba nurodo tokią informaciją pateikti.
+
+Straipsnio pakeitimai:
+[Nr. XV-734](../../pakeitimai/2025/XV-734.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00068
 
 12 straipsnis. Papildomi finansinėms ir biudžeto vykdymo ataskaitoms keliami reikalavimai
 
@@ -416,11 +433,16 @@ Straipsnio pakeitimai:
 [Nr. XIV-2384](../../pakeitimai/2023/XIV-2384.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25630
 
 IV SKYRIUS
-ATASKAITŲ RINKINIŲ RENGIMAS, PASIRAŠYMAS, AUDITAS, TEIKIMAS, SKELBIMAS
+ATASKAITŲ RINKINIŲ IR ATASKAITŲ RENGIMAS, PASIRAŠYMAS, TEIKIMAS, SKELBIMAS, SAUGOJIMAS, ATASKAITŲ RINKINIŲ AUDITAS
+
+Pakeistas skyriaus pavadinimas:
+[Nr. XV-734](../../pakeitimai/2025/XV-734.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00068
 
 14 straipsnis. Ataskaitų rinkinių rengimas
 
-1. Valstybės metinių ataskaitų rinkinį, išskyrus valstybės pažangos ataskaitą, ir nacionalinį metinių ataskaitų rinkinį rengia Finansų ministerija. Valstybės pažangos ataskaitą rengia Vyriausybės kanceliarija kartu su Finansų ministerija.
+1. Valstybės metinių ataskaitų rinkinį ir nacionalinį metinių ataskaitų rinkinį, išskyrus pagrindinių rezultatų valstybės veiklos srityse ataskaitą, rengia Finansų ministerija. Pagrindinių rezultatų valstybės veiklos srityse ataskaitą rengia Vyriausybės kanceliarija.
+Straipsnio dalies pakeitimai:
+[Nr. XV-734](../../pakeitimai/2025/XV-734.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00068
 
 2. Savivaldybės metinių ataskaitų rinkinį rengia savivaldybės administracija ir (arba) kitas savivaldybės tarybos įgaliotas viešojo sektoriaus subjektas.
 
@@ -455,7 +477,9 @@ Straipsnio dalies pakeitimai:
 
 5. Valstybės metinių ataskaitų rinkinio ataskaitas pasirašo Ministras Pirmininkas ir finansų ministras.
 
-6. Nacionalinį metinių ataskaitų rinkinį sudarančias ataskaitas pasirašo Ministras  Pirmininkas ir finansų ministras.
+6. Nacionalinį metinių ataskaitų rinkinį pasirašo Ministras Pirmininkas ir finansų ministras.
+Straipsnio dalies pakeitimai:
+[Nr. XV-734](../../pakeitimai/2025/XV-734.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00068
 
 16 straipsnis. Ataskaitų rinkinių auditas
 
@@ -477,7 +501,9 @@ Straipsnio dalies pakeitimai:
 
 3. Savivaldybės kontrolės ir audito tarnyba atlieka savivaldybės metinių ataskaitų rinkinio ir savivaldybės viešojo sektoriaus subjektų ir jų grupių ataskaitų rinkinių auditą.
 
-4. Valstybės kontrolė, savivaldybės kontrolės ir audito tarnyba, auditorius arba audito įmonė nustato ir valstybinio audito išvadoje ar auditoriaus išvadoje nurodo, ar veiklos ataskaitoje, jeigu pagal teisės aktų reikalavimus ji rengiama, valstybės pažangos ataskaitoje, pateikti finansiniai duomenys atitinka metinių finansinių ataskaitų rinkinių ir biudžeto vykdymo ataskaitų rinkinių duomenis.
+4. Valstybės kontrolė, savivaldybės kontrolės ir audito tarnyba, auditorius arba audito įmonė nustato ir valstybinio audito išvadoje ar auditoriaus išvadoje nurodo, ar veiklos ataskaitoje, jeigu pagal teisės aktų reikalavimus ji rengiama, pagrindinių rezultatų valstybės veiklos srityse ataskaitoje pateikti finansiniai duomenys atitinka metinių finansinių ataskaitų rinkinių ir biudžeto vykdymo ataskaitų rinkinių duomenis.
+Straipsnio dalies pakeitimai:
+[Nr. XV-734](../../pakeitimai/2025/XV-734.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00068
 
 5. Viešųjų įstaigų ir jų grupių, regionų plėtros tarybų metinių ataskaitų rinkinių auditą, jeigu pagal Viešųjų įstaigų įstatymą arba Regioninės plėtros įstatymą jį atlikti privaloma arba visuotinis dalininkų arba dalyvių susirinkimas priima tokį sprendimą, atlieka audito įmonės arba auditoriai pagal Finansinių ataskaitų audito įstatymą. Viešųjų įstaigų grupe laikoma viešojo sektoriaus subjektų grupė, jeigu šios grupės kontroliuojantysis subjektas yra viešoji įstaiga.
 
@@ -495,7 +521,9 @@ Straipsnio dalies pakeitimai:
 
 5. Pasibaigus finansiniams metams valstybės metinių ataskaitų rinkinio ir nacionalinio metinių ataskaitų rinkinio parengimo tikslu Finansų ministerijai teikia:
 
-1) viešojo sektoriaus subjektai ir už viešojo sektoriaus subjektų grupių, kurių veiklos ataskaitų informacija naudojama valstybės pažangos ataskaitai parengti, veiklos ataskaitų parengimą atsakingi viešojo sektoriaus subjektai – veiklos ataskaitų ir grupės veiklos ataskaitų informaciją;
+1) Neteko galios nuo 2026-02-01
+Straipsnio punkto naikinimas:
+[Nr. XV-734](../../pakeitimai/2025/XV-734.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00068
 Straipsnio punkto pakeitimai:
 [Nr. XIV-840](../../pakeitimai/2021/XIII-3308.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27732
 
@@ -517,11 +545,16 @@ Straipsnio punkto pakeitimai:
 
 a) valstybės metinių ataskaitų rinkinį;
 
-b) nacionalinį metinių ataskaitų rinkinį;
+b) nacionalinį metinių ataskaitų rinkinį, išskyrus pagrindinių rezultatų valstybės veiklos srityse ataskaitą;
 
 2) Socialinės apsaugos ir darbo ministerija – valstybės socialinių fondų metinių ataskaitų rinkinį ir Pensijų anuitetų fondo metinių ataskaitų rinkinį;
 
-3) Sveikatos apsaugos ministerija – Privalomojo sveikatos draudimo fondo metinių ataskaitų rinkinį.
+3) Sveikatos apsaugos ministerija – Privalomojo sveikatos draudimo fondo metinių ataskaitų rinkinį;
+
+4) Vyriausybė kanceliarija – pagrindinių rezultatų valstybės veiklos srityse ataskaitą.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-734](../../pakeitimai/2025/XV-734.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00068
 
 9. Vyriausybė, pritarusi šio straipsnio 8 dalyje nurodytų ataskaitų rinkiniams, teikia juos Seimui.
 
@@ -573,51 +606,86 @@ ATSAKOMYBĖ UŽ ATASKAITŲ RINKINIŲ PARENGIMĄ, PATEIKIMĄ IR PASKELBIMĄ
 Straipsnio pakeitimai:
 [Nr. XV-379](../../pakeitimai/2025/XV-379.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12034
 
+VI SKYRIUS
+ATSKAITOMYBĖ UŽ PASIEKTUS REZULTATUS VALSTYBĖS LYGMENIU
+
+21 straipsnis. Atsiskaitymas už valstybės veiklos rezultatus
+
+1. Atsiskaitymas už valstybės veiklos rezultatus, kuris užtikrina tinkamą sprendimų priėmimą ir visuomenės informavimą apie valstybės veiklą ir veiklos rezultatus, įgyvendinamas kasmet rengiant sudedamąją nacionalinio metinių ataskaitų rinkinio dalį – pagrindinių rezultatų valstybės veiklos srityse ataskaitą – ir kas ketverius metus rengiant Valstybės pažangos strategijos ataskaitą.
+
+2. Pagrindinių rezultatų valstybės veiklos srityse ataskaita apima Ministro Pirmininko pranešimą, pagrindinių rezultatų valstybės veiklos srityse rodiklių analizę, su šiais rodikliais susijusią valstybės veiklos sritims skirtų finansinių išteklių informaciją, taip pat Vyriausybės programos nuostatų įgyvendinimo informaciją. Pagrindiniai rezultatai valstybės veiklos srityse – tai per ataskaitinius metus pasiekti, rengiant pagrindinių rezultatų valstybės veiklos srityse ataskaitą turimais duomenimis įvertinami ir ataskaitiniais metais reikšmingą poveikį atitinkamos valstybės veiklos sričiai turintys pokyčiai arba pasiekimai. Pagrindinių rezultatų valstybės veiklos srityse rodikliai nustatomi Vyriausybės nustatyta tvarka.
+
+3. Valstybės pažangos strategijos ataskaita apima Ministro Pirmininko pranešimą, pasiektų rezultatų įgyvendinant Valstybės pažangos strategiją analizę, rodiklių reikšmių tendencijų apžvalgą ir prognozes, Valstybės pažangos strategijos pritaikymo prie besikeičiančios realybės poreikio nustatymą, atliktą ateities įžvalgų metodais.
+
+22 straipsnis. Pagrindinių rezultatų valstybės veiklos srityse ataskaitos ir Valstybės pažangos strategijos ataskaitos rengimas, teikimas, tvirtinimas, skelbimas ir atsakomybė
+
+1. Pagrindinių rezultatų valstybės veiklos srityse ataskaita rengiama remiantis viešojo sektoriaus subjektų, kuriems taikomas Strateginio valdymo įstatymas, ir viešojo sektoriaus subjektų grupių metinių ataskaitų rinkiniuose pateikta informacija, taip pat kita aktualia informacija, kuri užtikrina tinkamą sprendimų priėmimą ir visuomenės informavimą apie viešojo sektoriaus subjektų, jų grupių, tarp jų valstybės, veiklą ir veiklos rezultatus.
+
+2. Valstybės pažangos strategijos ataskaita rengiama remiantis strateginio valdymo sistemos dalyvių, kurie yra viešojo sektoriaus subjektai, ir viešojo sektoriaus subjektų grupių metinių ataskaitų rinkiniuose pateikta informacija, Valstybės pažangos strategijos valstybės vystymosi krypčių ar jų atskirų dalių atliktų vertinimų rezultatais, parengtų ateities įžvalgų atskirose valstybės veiklos srityse rezultatais, taip pat kita aktualia informacija. Valstybės pažangos strategijos ataskaitą rengia Vyriausybės kanceliarija kartu su Vyriausybės strateginės analizės centru.
+
+3. Valstybės pažangos strategijos ataskaitos ir pagrindinių rezultatų valstybės veiklos srityse ataskaitos rengimo tvarką ir formą nustato Vyriausybė ar jos įgaliota institucija.
+
+4. Valstybės pažangos strategijos ataskaita ir pagrindinių rezultatų valstybės veiklos srityse ataskaita Vyriausybei pritarus paskelbiamos Vyriausybės interneto svetainėje per 5 dienas.
+
+5. Kiti Valstybės pažangos strategijos ataskaitos rengimo, teikimo, tvirtinimo, skelbimo ir atsakomybės principai yra šie:
+
+1) Vyriausybės kanceliarija teikia Vyriausybei Valstybės pažangos strategijos ataskaitą. Vyriausybė, pritarusi Valstybės pažangos strategijos ataskaitai, teikia ją Seimui paprastai priešpaskutinėje Seimo kadencijos sesijoje.
+
+2) Valstybės pažangos strategijos ataskaita teikiama šio įstatymo priede nustatytais terminais.
+
+3) Valstybės pažangos strategijos ataskaitą tvirtina Seimas.
+
+4) Viešojo sektoriaus subjekto vadovas ar jo įgaliotas asmuo užtikrina Valstybės pažangos strategijos ataskaitos pateikimą ir paskelbimą šio straipsnio 4 dalyje ir šios dalies 1 ir 2 punktuose nustatyta tvarka.
+
+5) Valstybės pažangos strategijos ataskaitai mutatis mutandis taikomos šio įstatymo 3 straipsnio 4 ir 6 dalių, 15 straipsnio 5 dalies, 19 straipsnio ir 20 straipsnio 1 dalies, 2 dalies 1 ir 2 punkto bei 3 dalies nuostatos.
+
+Papildyta skyriumi:
+[Nr. XV-734](../../pakeitimai/2025/XV-734.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00068
+
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                            VALDAS ADAMKUS
 
-Lietuvos Respublikos viešojo sektoriaus atskaitomybės įstatymo
+Lietuvos Respublikos viešojo sektoriaus
+atskaitomybės įstatymo
 priedas
 
-METINIŲ ATASKAITŲ RINKINIŲ PARENGIMO, TEIKIMO IR VALSTYBINIO AUDITO ATLIKIMO TERMINAI
+METINIŲ ATASKAITŲ RINKINIŲ IR ATASKAITŲ TEIKIMO IR AUDITO ATLIKIMO TERMINAI
 
  Eil. Nr.
- Metinių ataskaitų rinkiniai
- Ataskaitų parengimo ir pateikimo Valstybės kontrolei arba savivaldybės kontrolės ir audito tarnybai data
- Įstaiga ar institucija, kuriai teikiami metinių ataskaitų rinkiniai
-
- Ataskaitų pateikimo Vyriausybei data
- Audito ataskaitų ir metinių ataskaitų rinkinių pateikimo Seimui arba savivaldybės tarybai data
+ Metinių ataskaitų rinkiniai ir ataskaitos
+ Pateikimo Vyriausybei data
+ Pateikimo Valstybės kontrolei arba savivaldybės kontrolės ir audito tarnybai data
+ Audito ataskaitų, audito išvadų, metinių ataskaitų rinkinių ir ataskaitų pateikimo Seimui arba savivaldybės tarybai data
 
  1.
  Viešojo sektoriaus subjekto metinių ataskaitų rinkinys
- Iki kovo 1 d.
  –
+ Iki kovo 1 d.
  –
 
  2.
  Viešojo sektoriaus subjektų grupės metinių ataskaitų rinkinys
- Iki kovo 20 d.
  –
+ Iki kovo 20 d.
  –
 
  3.
  Valstybės socialinių fondų metinių ataskaitų rinkinys
- Iki balandžio 1 d.
  Iki gegužės 5 d.
+ Iki balandžio 1 d.
  Iki gegužės 15 d.
 
  4.
  Privalomojo sveikatos draudimo fondo metinių ataskaitų rinkinys
- Iki balandžio 1 d.
  Iki gegužės 5 d.
+ Iki balandžio 1 d.
  Iki gegužės 15 d.
 
  5.
  Pensijų anuitetų fondo metinių ataskaitų rinkinys
- Iki balandžio 1 d.
  Iki gegužės 5 d.
+ Iki balandžio 1 d.
  Iki gegužės 15 d.
 
  6.
@@ -625,14 +693,14 @@ METINIŲ ATASKAITŲ RINKINIŲ PARENGIMO, TEIKIMO IR VALSTYBINIO AUDITO ATLIKIMO 
 
  6.1.
  Savivaldybės veiklos ataskaita
- Iki balandžio 20 d.
  –
+ Iki balandžio 20 d.
  Iki gegužės 15 d.
 
  6.2.
  Finansinių ataskaitų rinkinys
- Iki balandžio 20 d.
  –
+ Iki balandžio 20 d.
 
  6.3.
  Biudžeto vykdymo ataskaitų rinkinys
@@ -643,31 +711,41 @@ METINIŲ ATASKAITŲ RINKINIŲ PARENGIMO, TEIKIMO IR VALSTYBINIO AUDITO ATLIKIMO 
  Valstybės:
 
  7.1.
- Valstybės pažangos ataskaita
- Iki balandžio 20 d.
+ Finansinių ataskaitų rinkinys
  Iki gegužės 5 d.
+ Iki balandžio 20 d.
  Iki gegužės 15 d.
 
  7.2.
- Finansinių ataskaitų rinkinys
- Iki balandžio 20 d.
- Iki gegužės 5 d.
-
- 7.3.
  Biudžeto vykdymo ataskaitų rinkinys
  Iki kovo 15 d.
  Iki kovo 15 d.
 
  8.
- Nacionalinis metinių ataskaitų rinkinys
- Iki gegužės 15 d.
- Iki gegužės 25 d.
+ Nacionalinis metinių ataskaitų rinkinys:
+
+ 8.1.
+ Pagrindinių rezultatų valstybės veiklos srityse ataskaita
+ Iki gegužės 5 d.
+ Iki gegužės 11 d.
  Iki birželio 5 d.
 
- TAR pastaba. 8 punktas taikomas 2025 metų ir vėlesnių ataskaitinių laikotarpių nacionaliniams metinių ataskaitų rinkiniams
+ 8.2.
+ Nacionalinio metinių ataskaitų rinkinio dalys, už kurių rengimą atsakinga Lietuvos Respublikos finansų ministerija
+ Iki gegužės 25 d.
+ Iki gegužės 15 d.
+
+ 9.
+ Valstybės pažangos strategijos ataskaita
+ Iki gegužės 5 d. (kas ketverius metus)
+   –
+ Iki birželio 5 d. (kas ketverius metus)
+
+____________________
 
 Priedo pakeitimai:
 [Nr. XIV-840](../../pakeitimai/2021/XIII-3308.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27732
+[Nr. XV-734](../../pakeitimai/2025/XV-734.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00068
 
 Pakeitimai:
 
@@ -780,3 +858,8 @@ Lietuvos Respublikos viešojo sektoriaus atskaitomybės įstatymo Nr. X-1212 2 s
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-379](../../pakeitimai/2025/XV-379.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12034
 Lietuvos Respublikos viešojo sektoriaus atskaitomybės įstatymo Nr. X-1212 1, 2, 13, 14, 15, 18 ir 20 straipsnių pakeitimo įstatymas
+
+17.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-734](../../pakeitimai/2025/XV-734.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00068
+Lietuvos Respublikos viešojo sektoriaus atskaitomybės įstatymo Nr. X-1212 1, 6, 10, 11, 14, 15, 16 ir 17 straipsnių, IV skyriaus pavadinimo, priedo pakeitimo ir Įstatymo papildymo VI skyriumi įstatymas
