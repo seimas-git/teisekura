@@ -4065,14 +4065,9 @@ užtraukia baudą nuo trijų šimtų iki aštuonių šimtų šešiasdešimt eur�
 Straipsnio pakeitimai:
 [Nr. XII-2254](../pakeitimai/2016/XII-2254.md), 2016-03-17, paskelbta TAR 2016-03-25, i. k. 2016-06343
 
-2431 straipsnis. Reglamente (ES) 2023/956 nustatytų pasienio anglies dioksido korekcinio mechanizmo pereinamojo laikotarpio reikalavimų pažeidimas
-
-1. Reglamento (ES) 2023/956 32 straipsnyje nustatytos pasienio anglies dioksido korekcinio mechanizmo (toliau – PADKM) ataskaitos nepateikimas laiku arba neteisingos ar neišsamios ataskaitos pateikimas
-užtraukia baudą nuo dešimt iki penkiasdešimt eurų už kiekvieną nepraneštą išmetamo šiltnamio efektą sukeliančių dujų ekvivalento toną pagal Įgyvendinimo reglamento (ES) 2023/1773 16 straipsnio 2 dalį, bet ne didesnę kaip šeši tūkstančiai eurų.
-
-2. Reglamento (ES) 2023/956 32 straipsnyje nustatytos PADKM ataskaitos nepateikimas ilgiau kaip 6 mėnesius arba daugiau kaip dviejų iš eilės einančių neteisingų ar neišsamių PADKM ataskaitų pateikimas
-užtraukia baudą nuo penkiasdešimt iki devyniasdešimt eurų už kiekvieną nepraneštą išmetamo šiltnamio efektą sukeliančių dujų ekvivalento toną pagal Įgyvendinimo reglamento (ES) 2023/1773 16 straipsnio 4 dalį, bet ne didesnę kaip šeši tūkstančiai eurų.
-
+2431 straipsnis. Neteko galios nuo 2026-08-01
+Straipsnio naikinimas:
+[Nr. XV-732](../pakeitimai/2025/XV-732.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23026
 Straipsnio pakeitimai:
 [Nr. XV-732](../pakeitimai/2025/XV-732.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23026
 
@@ -11516,7 +11511,7 @@ Straipsnio punkto pakeitimai:
 [Nr. XIV-3131](../pakeitimai/2024/XIV-2815.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20370
 [Nr. XV-732](../pakeitimai/2025/XV-732.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23026
 
-31) aplinkos apsaugos valstybinės priežiūros pareigūnai – dėl šio kodekso 48 straipsnio 1, 2 dalyse, 92 straipsnio 1 dalyje, 114 straipsnyje,  235, 236, 2361, 237, 238, 239, 241 straipsniuose, 242 straipsnio 1, 2, 3 dalyse, 243, 2431, 2432 straipsnio 1 dalyje, 244, 246, 247 straipsniuose, 2471 straipsnio 3, 4 dalyse, 248, 2481, 2482, 2483, 249, 250, 251, 2511, 252, 253, 255, 2551, 256, 257, 258, 259, 260, 262, 264, 265, 266, 267 straipsniuose, 268 straipsnio 1, 2, 3, 4, 5, 6 dalyse, 269, 270, 2701, 2702 straipsniuose, 271 straipsnio 1, 2, 3, 4, 6, 7, 8 dalyse, 272, 273, 274, 275, 276, 277, 278, 279, 280 straipsniuose, 281 straipsnio 1, 2, 3, 4, 5, 61, 7, 8, 9 dalyse, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293 straipsniuose, 294 straipsnio 2 dalyje, 295 straipsnio 1, 2, 3 dalyse, 296 straipsnio 2 dalyje, 299 straipsnio 3 dalyje, 303, 3041, 3042, 305, 307, 308, 3081, 309, 310, 311, 312, 313, 315, 316, 317, 318 straipsniuose, 346 straipsnio 1, 2, 3, 4, 5, 51, 52, 16, 17, 18, 19 dalyse, 364 straipsnyje, 369 straipsnio 13, 14, 17, 18, 19, 20, 21, 22 dalyse, 426 straipsnio 4 dalyje, 431 straipsnio 1, 2, 3, 4 dalyse, 491, 505, 507, 5211, 546 straipsniuose numatytų administracinių nusižengimų;
+31) aplinkos apsaugos valstybinės priežiūros pareigūnai – dėl šio kodekso 48 straipsnio 1, 2 dalyse, 92 straipsnio 1 dalyje, 114 straipsnyje,  235, 236, 2361, 237, 238, 239, 241 straipsniuose, 242 straipsnio 1, 2, 3 dalyse, 243 straipsnyje, 2432 straipsnio 1 dalyje, 244, 246, 247 straipsniuose, 2471 straipsnio 3, 4 dalyse, 248, 2481, 2482, 2483, 249, 250, 251, 2511, 252, 253, 255, 2551, 256, 257, 258, 259, 260, 262, 264, 265, 266, 267 straipsniuose, 268 straipsnio 1, 2, 3, 4, 5, 6 dalyse, 269, 270, 2701, 2702 straipsniuose, 271 straipsnio 1, 2, 3, 4, 6, 7, 8 dalyse, 272, 273, 274, 275, 276, 277, 278, 279, 280 straipsniuose, 281 straipsnio 1, 2, 3, 4, 5, 61, 7, 8, 9 dalyse, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293 straipsniuose, 294 straipsnio 2 dalyje, 295 straipsnio 1, 2 dalyse, 296 straipsnio 2 dalyje, 299 straipsnio 3 dalyje, 303, 3041, 3042, 305, 307, 308, 3081, 309, 310, 311, 312, 313, 315, 316, 317, 318 straipsniuose, 346 straipsnio 1, 2, 3, 4, 5, 51, 52, 16, 17, 18, 19 dalyse, 364 straipsnyje, 369 straipsnio 13, 14, 17, 18, 19, 20, 21, 22 dalyse, 426 straipsnio 4 dalyje, 431 straipsnio 1, 2, 3, 4 dalyse, 491, 505, 507, 546 straipsniuose numatytų administracinių nusižengimų;
 Straipsnio punkto pakeitimai:
 [Nr. XII-2533](../pakeitimai/2016/XII-2533.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20655
 [Nr. XIII-551](../pakeitimai/2017/XIII-383--2017-09-01.md), 2017-06-29, paskelbta TAR 2017-07-11, i. k. 2017-11948
