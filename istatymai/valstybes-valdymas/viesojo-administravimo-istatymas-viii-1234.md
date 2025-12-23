@@ -164,7 +164,9 @@ a) įstatymu, tiesiogiai taikomu Europos Sąjungos teisės aktu, ratifikuota Lie
 
 b) Vyriausybės nutarimu, priimamu įgyvendinant įstatymų, tiesiogiai taikomų Europos Sąjungos teisės aktų ar ratifikuotų Lietuvos Respublikos tarptautinių sutarčių nuostatas, kai tame Vyriausybės nutarime nurodoma veikianti ar numatoma steigti viešoji įstaiga ir jai nustatomi konkretūs viešojo administravimo įgaliojimai;
 
-3) viešosioms įstaigoms, kurių savininkė ar dalininkė yra savivaldybė, viešojo administravimo įgaliojimai gali būti suteikti įstatymu, tiesiogiai taikomu Europos Sąjungos teisės aktu, ratifikuota Lietuvos Respublikos tarptautine sutartimi, kai tame teisės akte nurodomi šioms įstaigoms nustatomi konkretūs viešojo administravimo įgaliojimai. Sprendimą dėl konkrečios viešosios įstaigos, kuriai suteikiami viešojo administravimo įgaliojimai, priima savivaldybės taryba;
+3) viešosioms įstaigoms, kurių savininkė ar dalininkė yra savivaldybė, viešojo administravimo įgaliojimai gali būti suteikti įstatymu, tiesiogiai taikomu Europos Sąjungos teisės aktu, ratifikuota Lietuvos Respublikos tarptautine sutartimi, kai tame teisės akte nurodomi šioms įstaigoms nustatomi konkretūs viešojo administravimo įgaliojimai. Sprendimą dėl konkrečios viešosios įstaigos, kuriai suteikiami viešojo administravimo įgaliojimai, priima savivaldybės, kuri yra viešosios įstaigos savininkė ar dalininkė, taryba, o dėl viešosios įstaigos, kurios dalininkės yra dvi ar daugiau savivaldybių, – šių savivaldybių tarybos;
+Straipsnio punkto pakeitimai:
+[Nr. XV-661](../../pakeitimai/2025/XV-661.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22533
 
 4) įstatymų nustatytą specialų statusą turintiems fiziniams asmenims, asociacijoms, valstybės ar savivaldybių valdomoms įmonėms viešojo administravimo įgaliojimai gali būti suteikti įstatymu, tiesiogiai taikomu Europos Sąjungos teisės aktu, ratifikuota Lietuvos Respublikos tarptautine sutartimi, kai tame teisės akte nurodomas veikiančio ar numatomo steigti viešojo administravimo subjekto pavadinimas arba pavadinimas ir teisinė forma, arba paskirtis ir šiam subjektui nustatomi konkretūs viešojo administravimo įgaliojimai.
 
@@ -172,7 +174,9 @@ b) Vyriausybės nutarimu, priimamu įgyvendinant įstatymų, tiesiogiai taikomų
 
 1) kolegialioms ar vienasmenėms valstybės ar savivaldybių institucijoms, biudžetinėms įstaigoms, turinčioms ministerijų, Vyriausybės įstaigų, kitų Vyriausybei atskaitingų biudžetinių įstaigų, įstaigų prie ministerijų, Lietuvos Respublikos Seimui atskaitingų biudžetinių įstaigų organizacinę formą, Lietuvos bankui, Lietuvos kariuomenei ir savivaldybių biudžetinėms įstaigoms gali būti suteikiami įgaliojimai atlikti funkcijas visose šio įstatymo 6 straipsnyje nustatytose viešojo administravimo srityse;
 
-2) viešosioms įstaigoms, kurių savininkė ar dalininkė yra valstybė ar savivaldybė, ir asociacijoms, išskyrus šios dalies 3 punkte nurodytas asociacijas, gali būti suteikiami įgaliojimai atlikti funkcijas tik šio įstatymo 6 straipsnio 2, 3 ir 4 punktuose nustatytose viešojo administravimo srityse, kai tokie įgaliojimai yra tiesiogiai susiję su viešosios įstaigos ar asociacijos veiklos tikslais ir kai nėra valstybės ar savivaldybių institucijų ar įstaigų, kurioms šie įgaliojimai gali būti suteikti;
+2) viešosioms įstaigoms, kurių savininkė ar dalininkė yra valstybė ar savivaldybė, ir asociacijoms, išskyrus šios dalies 3 punkte nurodytas asociacijas, gali būti suteikiami įgaliojimai atlikti funkcijas šio įstatymo 6 straipsnio 2, 3 ir 4 punktuose nustatytose viešojo administravimo srityse, kai tokie įgaliojimai yra tiesiogiai susiję su viešosios įstaigos ar asociacijos veiklos tikslais ir kai nėra valstybės ar savivaldybių institucijų ar įstaigų, kurioms šie įgaliojimai gali būti suteikti; viešosioms įstaigoms, kurių savininkė yra savivaldybė ir kurios atliks tai savivaldybei Lietuvos Respublikos vietos savivaldos įstatymo 5 straipsnio 4 dalyje nurodytu atveju perduotas funkcijas, ir viešosioms įstaigoms, kurių dalininkės yra dvi ar daugiau savivaldybių, gali būti suteikiami įgaliojimai atlikti funkcijas ir šio įstatymo 6 straipsnio 5 punkte nustatytoje viešojo administravimo srityje;
+Straipsnio punkto pakeitimai:
+[Nr. XV-661](../../pakeitimai/2025/XV-661.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22533
 
 3) asociacijoms, kurios veikia pagal atskirus jų veiklą reglamentuojančius įstatymus, gali būti suteikiami įgaliojimai atlikti funkcijas šio įstatymo 6 straipsnyje nustatytose viešojo administravimo srityse, kai tokie įgaliojimai yra tiesiogiai susiję su tokių asociacijų veiklos tikslais;
 
@@ -975,3 +979,8 @@ Lietuvos Respublikos viešojo administravimo įstatymo Nr. VIII-1234 1, 2, 3, 4,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-441](../../pakeitimai/2025/XV-441.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16787
 Lietuvos Respublikos viešojo administravimo įstatymo Nr. VIII-1234 1, 2, 5, 9, 10, 11, 12, 19, 23, 24, 29, 30, 31, 33, 35, 37, 40 straipsnių ir IV skyriaus pavadinimo pakeitimo, Įstatymo papildymo III-1 skyriumi, 33-1 straipsniu ir priedu bei 29 straipsnio pripažinimo netekusiu galios įstatymas
+
+18.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-661](../../pakeitimai/2025/XV-661.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22533
+Lietuvos Respublikos viešojo administravimo įstatymo Nr. VIII-1234 5 straipsnio pakeitimo įstatymas
