@@ -126,7 +126,9 @@ Straipsnio dalies pakeitimai:
 
 22. Papildoma kredito teikimo paslauga – paslauga, kuri papildomai siūloma kredito gavėjui kartu su kredito sutartimi.
 
-23. Paskolos davėjas – fizinis asmuo, kuris per tarpusavio skolinimo platformą teikia arba įsipareigoja suteikti kreditą kredito gavėjui.
+23. Paskolos davėjas – fizinis arba juridinis asmuo, kuris per tarpusavio skolinimo platformą teikia arba įsipareigoja suteikti kreditą kredito gavėjui.
+Straipsnio dalies pakeitimai:
+[Nr. XV-724](../../pakeitimai/2025/XV-724.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23019
 
 24. Patvarioji laikmena – laikmena (kompiuterio diskelis, vienkartinio įrašymo kompaktinis diskas (CD), universalusis skaitmeninis (optinis) diskas (DVD), kredito gavėjo kompiuterio standusis diskas, kuriame įrašytas elektroninis paštas ir kita, išskyrus interneto svetaines, jeigu jos neatitinka šioje dalyje nurodytų patvariosios laikmenos požymių), kuri suteikia galimybę kredito gavėjui ateityje pasinaudoti nepakitusia joje laikoma informacija ir galimybę jam skirtą informaciją laikyti tiek laiko, kiek reikia pagal informacijos paskirtį, ir taip, kad ja būtų galima pasinaudoti ateityje ir kad būtų galima laikomą informaciją atkurti jos nepakeičiant.
 
@@ -1126,7 +1128,9 @@ Straipsnio dalies pakeitimai:
 
 39 straipsnis. Tarpusavio skolinimo reikalavimai
 
-1. Paskolos davėjas vienam kredito gavėjui gali suteikti ne didesnį kaip 1 000 eurų kreditą per 12 mėnesių laikotarpį nuo pirmojo kredito suteikimo dienos vienoje tarpusavio skolinimo platformoje.
+1. Kai paskolos davėjas yra fizinis asmuo, jis vienam kredito gavėjui gali suteikti ne didesnį kaip 1 000 eurų kreditą per 12 mėnesių laikotarpį nuo pirmojo kredito suteikimo dienos vienoje tarpusavio skolinimo platformoje.
+Straipsnio dalies pakeitimai:
+[Nr. XV-724](../../pakeitimai/2025/XV-724.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23019
 
 2. Šiame straipsnyje nustatyto reikalavimo laikymąsi tarpusavio platformoje privalo užtikrinti tos platformos operatorius.
 
@@ -1498,3 +1502,8 @@ Lietuvos Respublikos su nekilnojamuoju turtu susijusio kredito įstatymo Nr. XII
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-3046](../../pakeitimai/2024/XIV-2934.md), 2024-10-17, paskelbta TAR 2024-10-24, i. k. 2024-18438
 Lietuvos Respublikos su nekilnojamuoju turtu susijusio kredito įstatymo Nr. XII-2769 3, 24-2, 37 straipsnių pakeitimo ir Įstatymo papildymo IV-1 skyriumi įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-724](../../pakeitimai/2025/XV-724.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23019
+Lietuvos Respublikos su nekilnojamuoju turtu susijusio kredito įstatymo Nr. XII-2769 3 ir 39 straipsnių pakeitimo įstatymas
