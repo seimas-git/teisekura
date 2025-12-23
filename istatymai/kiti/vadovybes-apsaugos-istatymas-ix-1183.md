@@ -1849,3 +1849,8 @@ Lietuvos Respublikos vadovybės apsaugos įstatymo Nr. IX-1183 2, 17, 18, 20, 23
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-3142](../../pakeitimai/2024/XIV-3142.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20380
 Lietuvos Respublikos vadovybės apsaugos įstatymo Nr. IX-1183 2, 70 ir 71 straipsnių pakeitimo įstatymas
+
+20.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-719](../../pakeitimai/2025/XV-719.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23011
+Lietuvos Respublikos vadovybės apsaugos įstatymo Nr. IX-1183 pakeitimo įstatymo Nr. XIII-2901 2 straipsnio pakeitimo įstatymas
