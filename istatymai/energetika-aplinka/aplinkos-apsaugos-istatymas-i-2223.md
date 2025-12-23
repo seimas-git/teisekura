@@ -2675,11 +2675,24 @@ Pavojingųjų atliekų pakavimo reikalavimų pažeidimas, padarytas pakartotinai
 
 Pavojingųjų atliekų pakavimo reikalavimų pažeidimas, padarytas pakartotinai, kai pažeidžiant nustatytus reikalavimus supakuota 25 tonų ir didesnis pavojingųjų atliekų kiekis, užtraukia baudą nuo keturiolikos tūkstančių iki trisdešimt tūkstančių eurų.
 
-87 straipsnis. Juridinių asmenų atsakomybė už informacijos apie atliekų įvežimą, importą ir (ar) dokumentų, patvirtinančių įvežtų, importuotų atliekų gavimą, panaudojimą ir (ar) šalinimą, nepateikimą kompetentingoms institucijoms ir klaidingų duomenų pranešimo formoje ar vežimo kontrolės formoje, ar atliekų vežimo metu privalomame turėti informaciniame dokumente pateikimą
+87 straipsnis. Juridinių asmenų atsakomybė už su atliekų įvežimu, importu, išvežimu, eksportu susijusių reikalavimų pažeidimą
 
-Informacijos apie atliekų įvežimą, importą ir (ar) dokumentų, patvirtinančių įvežtų, importuotų atliekų gavimą, panaudojimą ir (ar) šalinimą, nepateikimas kompetentingoms institucijoms teisės aktų nustatyta tvarka ir (ar) terminais ir (ar) klaidingų duomenų pranešimo formoje ar vežimo kontrolės formoje, ar atliekų vežimo metu privalomame turėti informaciniame dokumente pateikimas užtraukia baudą nuo šešių šimtų iki vieno tūkstančio dviejų šimtų eurų.
+Reglamento (ES) 2024/1157 IB priede nustatytos formos dokumento (toliau – judėjimo dokumentas) ar Reglamento (ES) 2024/1157 VII priede nustatytos formos dokumento (toliau – VII priedo dokumentas), patvirtinančio įvežtų, importuotų atliekų gavimą, panaudojimą ir (ar) šalinimą, ir (ar) Reglamento (ES) 2024/1157 IA priede nustatytos formos dokumento (toliau – pranešimo dokumentas) nepateikimas kompetentingoms institucijoms, vežimą organizuojančiam asmeniui ir (ar) atliekų gavėjui Reglamento (ES) 2024/1157 16 straipsnyje nustatyta tvarka ir (ar) terminais ir (ar) klaidingų duomenų pranešimo dokumente, judėjimo dokumente ar VII priedo dokumente pateikimas užtraukia rašytinį įspėjimą arba baudą nuo 0,0002 iki 0,001 procento juridinio asmens praėjusiais paskutiniais kalendoriniais metais gautų pajamų, susijusių su tarpvalstybiniais atliekų vežimais, arba nuo 0,0002 iki 0,001 procento juridinio asmens einamaisiais kalendoriniais metais gautų pajamų, susijusių su tarpvalstybiniais atliekų vežimais, jeigu juridinis asmuo nevykdė veiklos praėjusiais paskutiniais kalendoriniais metais.
 
-Šio straipsnio 1 dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo vieno tūkstančio keturių šimtų iki trijų tūkstančių eurų.
+Neteisėtas atliekų vežimas, kaip numatyta Reglamento (ES) 2024/1157 3 straipsnio 1 dalies 26 punkto d ar g papunktyje, užtraukia rašytinį įspėjimą arba baudą nuo 0,0002 iki 0,001 procento juridinio asmens praėjusiais paskutiniais kalendoriniais metais gautų pajamų, susijusių su tarpvalstybiniais atliekų vežimais, arba nuo 0,0002 iki 0,001 procento juridinio asmens einamaisiais kalendoriniais metais gautų pajamų, susijusių su tarpvalstybiniais atliekų vežimais, jeigu juridinis asmuo nevykdė veiklos praėjusiais paskutiniais kalendoriniais metais.
+
+Šio straipsnio antrojoje dalyje numatytas Reglamento (ES) 2024/1157 3 straipsnio 1 dalies 26 punkto d ar g papunktyje pažeidimas, padarytas pakartotinai, užtraukia baudą nuo 0,004 iki 0,02 procento juridinio asmens praėjusiais paskutiniais kalendoriniais metais gautų pajamų, susijusių su tarpvalstybiniais atliekų vežimais, arba nuo 0,004 iki 0,02 procento juridinio asmens einamaisiais kalendoriniais metais gautų pajamų, susijusių su tarpvalstybiniais atliekų vežimais, jeigu juridinis asmuo nevykdė veiklos praėjusiais paskutiniais kalendoriniais metais.
+
+Neteisėtas atliekų vežimas, kaip numatyta Reglamento (ES) 2024/1157 3 straipsnio 1 dalies 26 punkto a, b ar c papunktyje, užtraukia baudą nuo 0,5 iki 1 procento juridinio asmens praėjusiais paskutiniais kalendoriniais metais gautų pajamų, susijusių su tarpvalstybiniais atliekų vežimais, arba nuo 0,5 iki 1 procento juridinio asmens einamaisiais kalendoriniais metais gautų pajamų, susijusių su tarpvalstybiniais atliekų vežimais, jeigu juridinis asmuo nevykdė veiklos praėjusiais paskutiniais kalendoriniais metais.
+
+Šio straipsnio ketvirtojoje dalyje numatytas Reglamento (ES) 2024/1157 3 straipsnio 1 dalies a, b ar c papunktyje pažeidimas, padarytas pakartotinai, užtraukia baudą nuo 1,1 iki 1,5 procento juridinio asmens praėjusiais paskutiniais kalendoriniais metais gautų pajamų, susijusių su tarpvalstybiniais atliekų vežimais, arba nuo 1,1 iki 1,5 procento juridinio asmens einamaisiais kalendoriniais metais gautų pajamų, susijusių su tarpvalstybiniais atliekų vežimais, jeigu juridinis asmuo nevykdė veiklos praėjusiais paskutiniais kalendoriniais metais.
+
+Neteisėtas atliekų vežimas, kaip numatyta Reglamento (ES) 2024/1157 3 straipsnio 1 dalies 26 punkto e ar f papunktyje, užtraukia baudą nuo 0,1 iki 0,4 procento juridinio asmens praėjusiais paskutiniais kalendoriniais metais gautų pajamų, susijusių su tarpvalstybiniais atliekų vežimais, arba nuo 0,1 iki 0,4 procento juridinio asmens einamaisiais kalendoriniais metais gautų pajamų, susijusių su tarpvalstybiniais atliekų vežimais, jeigu juridinis asmuo nevykdė veiklos praėjusiais paskutiniais kalendoriniais metais.
+
+Šio straipsnio šeštojoje dalyje numatytas Reglamento (ES) 2024/1157 3 straipsnio 1 dalies 26 punkto e ar f papunktyje pažeidimas, padarytas pakartotinai, užtraukia baudą nuo 0,5 iki 1 procento juridinio asmens praėjusiais paskutiniais kalendoriniais metais gautų pajamų, susijusių su tarpvalstybiniais atliekų vežimais, arba nuo 0,5 iki 1 procento juridinio asmens einamaisiais kalendoriniais metais gautų pajamų, susijusių su tarpvalstybiniais atliekų vežimais, jeigu juridinis asmuo nevykdė veiklos praėjusiais paskutiniais kalendoriniais metais.
+
+Straipsnio pakeitimai:
+[Nr. XV-731](../../pakeitimai/2025/XV-731.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23025
 
 871 straipsnis. Juridinių asmenų atsakomybė už Reglamento (ES) Nr. 1257/2013 reikalavimų, susijusių su laivo perdirbimu, pažeidimą
 
@@ -4108,6 +4121,14 @@ Papildyta punktu:
 [Nr. XIV-2788](../../pakeitimai/2024/XIV-2788.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11787
 
 18. 2024 m. vasario 7 d. Europos Parlamento ir Tarybos reglamentas (ES) 2024/590 dėl ozono sluoksnį ardančių medžiagų, kuriuo panaikinamas Reglamentas (EB) Nr. 1005/2009.
+Papildyta straipsnio dalimi:
+[Nr. XV-731](../../pakeitimai/2025/XV-731.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23025
+
+181. 2024 m. balandžio 11 d. Europos Parlamento ir Tarybos reglamentas (ES) 2024/1157 dėl atliekų vežimo, kuriuo iš dalies keičiami reglamentai (ES) Nr. 1257/2013 ir (ES) 2020/1056 ir panaikinamas Reglamentas (EB) Nr. 1013/2006.
+Papildyta straipsnio dalimi:
+[Nr. XV-731](../../pakeitimai/2025/XV-731.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23025
+
+182. 2024 m. balandžio 11 d. Europos Parlamento ir Tarybos direktyva (ES) 2024/1203 dėl aplinkos apsaugos baudžiamosios teisės priemonėmis, kuria pakeičiamos direktyvos 2008/99/EB ir 2009/123/EB.
 Papildyta straipsnio dalimi:
 [Nr. XV-731](../../pakeitimai/2025/XV-731.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23025
 
