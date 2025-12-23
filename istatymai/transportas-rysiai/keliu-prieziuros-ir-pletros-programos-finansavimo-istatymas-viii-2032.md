@@ -300,9 +300,10 @@ TAR pastaba. 9 straipsnio 8 dalis įsigalioja 2022-03-01.
 
 3) Klaipėdos miesto savivaldybės tarnybinių transporto priemonių, valstybės tarnautojų ir darbuotojų, atliekančių tarnybines funkcijas ir dirbančių darbus Klaipėdos miesto dalyje Smiltynėje;
 
-4) tolimojo, vietinio (miesto) reguliaraus susisiekimo autobusų, dviračių, autocisternų, kuriomis vežami degalai į Kuršių neriją, ir transporto priemonių, kuriomis gabenamas biokuras į Kuršių neriją;
+4) autobusų, skirtų keleiviams vežti reguliariaisiais reisais tolimojo ar vietinio susisiekimo maršrutais, dviračių, autocisternų, kuriomis vežami degalai į Kuršių neriją, ir transporto priemonių, kuriomis gabenamas biokuras į Kuršių neriją;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-1702](../../pakeitimai/2022/XIV-1702.md), 2022-12-20, paskelbta TAR 2022-12-29, i. k. 2022-27285
+[Nr. XV-663](../../pakeitimai/2025/XV-663.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22535
 
 5) juridinių asmenų, turinčių Kuršių nerijoje registruotą buveinę, transporto priemonių ir darbuotojų;
 
@@ -1137,3 +1138,8 @@ Lietuvos Respublikos kelių priežiūros ir plėtros programos finansavimo įsta
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-636](../../pakeitimai/2025/XV-634.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21470
 Lietuvos Respublikos kelių priežiūros ir plėtros programos finansavimo įstatymo Nr. VIII-2032 9 straipsnio pakeitimo įstatymas
+
+29.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-663](../../pakeitimai/2025/XV-663.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22535
+Lietuvos Respublikos kelių priežiūros ir plėtros programos finansavimo įstatymo Nr. VIII-2032 2, 6, 9 straipsnių ir 2, 5 priedų pakeitimo ir Įstatymo papildymo 6-1 straipsniu įstatymo Nr. XIII-3420 2 ir 4 straipsnių pakeitimo įstatymas
