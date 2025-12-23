@@ -15,21 +15,31 @@ BENDROSIOS NUOSTATOS
 
 1 straipsnis. Įstatymo paskirtis
 
-Šis įstatymas nustato Lietuvos Respublikos valstybės kontrolės, kaip aukščiausiosios audito institucijos, statusą, veiklos teisinius pagrindus ir principus, kompetenciją, darbuotojų darbo sąlygas.
+1. Šis įstatymas nustato Lietuvos Respublikos valstybės kontrolės, kaip aukščiausiosios audito institucijos ir nepriklausomos fiskalinės institucijos, statusą, veiklos teisinius pagrindus ir principus, kompetenciją, darbuotojų darbo sąlygas.
+
+2. Šio įstatymo nuostatos suderintos su Europos Sąjungos teisės aktais, nurodytais šio įstatymo priede.
+
+Straipsnio pakeitimai:
+[Nr. XV-758](../../pakeitimai/2025/XV-758.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23073
 
 2 straipsnis. Pagrindinės šio įstatymo sąvokos
 
 1. Atitikties auditas – valstybinio audito tipas, kai vertinama audituojamo subjekto veiklos atitiktis teisės aktų ir (ar) kitiems reikalavimams ir gali būti pareiškiama nepriklausoma auditoriaus nuomonė.
 
-2. Biudžeto politikos kontrolė – Lietuvos Respublikos fiskalinės sutarties įgyvendinimo konstituciniame įstatyme nustatytų taisyklių laikymosi ir užduočių vykdymo stebėsena, išvadų rengimas, teikimas Lietuvos Respublikos Seimui ir viešas šių išvadų skelbimas.
+2. Finansinis auditas – valstybinio audito tipas, kai vertinami audituojamo subjekto metinių ataskaitų rinkinių duomenys ir pareiškiama nepriklausoma auditoriaus nuomonė.
+Straipsnio dalies pakeitimai:
+[Nr. XV-758](../../pakeitimai/2025/XV-758.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23073
 
-3. Finansinis auditas – valstybinio audito tipas, kai vertinami audituojamo subjekto metinių ataskaitų rinkinių duomenys ir pareiškiama nepriklausoma auditoriaus nuomonė.
+3. Fiskalinės valdysenos stebėsena – stebėsena, kurią atlieka nepriklausoma fiskalinė institucija.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-841](../../pakeitimai/2022/XIV-841.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27737
+[Nr. XV-758](../../pakeitimai/2025/XV-758.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23073
 
 4. Metinis veiklos planas – tam tikrų vienų biudžetinių metų Valstybės kontrolės veiklos planavimo dokumentas, kuriame nustatoma veiklos apimtis.
 
-5. Subjektas – viešojo sektoriaus subjektas arba kitas juridinis asmuo, kuriam suteiktas ar perduotas valstybės turtas ir (ar) kuriam viešojo sektoriaus subjektas daro lemiamą poveikį, kuriuose Valstybės kontrolė atlieka valstybinį auditą, biudžeto politikos kontrolę ir kitą veiklą, įgyvendindama šiame įstatyme nustatytus uždavinius.
+5. Subjektas – viešojo sektoriaus subjektas arba kitas juridinis asmuo, kuriam suteiktas ar perduotas valstybės turtas ir (ar) kuriam viešojo sektoriaus subjektas daro lemiamą poveikį, kuriuose Valstybės kontrolė atlieka valstybinį auditą, fiskalinės valdysenos stebėseną ir vykdo kitą veiklą, įgyvendindama šiame įstatyme nustatytus uždavinius.
+Straipsnio dalies pakeitimai:
+[Nr. XV-758](../../pakeitimai/2025/XV-758.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23073
 
 6. Valstybės kontrolės darbuotojas – Lietuvos Respublikos valstybės kontrolierius, valstybės kontrolieriaus pavaduotojai, administracijos vadovas, valstybiniai auditoriai, darbuotojai, atliekantys kitus vertinimus, taip pat darbuotojai, padedantys įgyvendinti Valstybės kontrolės uždavinius ir (ar) vykdantys vidaus administravimą, įskaitant ūkinio ir (ar) techninio pobūdžio funkcijas.
 
@@ -45,14 +55,18 @@ Straipsnio dalies pakeitimai:
 
 12. Veiklos auditas – valstybinio audito tipas, kai vertinama audituojamo subjekto veikla ekonomiškumo, efektyvumo ir rezultatyvumo požiūriu.
 
-13. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos arba vartojamos Lietuvos Respublikos fiskalinės sutarties įgyvendinimo konstituciniame įstatyme, Lietuvos Respublikos fiskalinės drausmės įstatyme, Lietuvos Respublikos biudžeto sandaros įstatyme, Lietuvos Respublikos viešojo sektoriaus atskaitomybės įstatyme, Lietuvos Respublikos finansinių ataskaitų audito įstatyme ir Lietuvos Respublikos darbo kodekse.
+13. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos arba vartojamos Lietuvos Respublikos biudžeto sandaros įstatyme, Lietuvos Respublikos darbo kodekse, Lietuvos Respublikos finansinių ataskaitų audito ir kitų užtikrinimo paslaugų įstatyme, Lietuvos Respublikos Fiskalinės sutarties įgyvendinimo konstituciniame įstatyme, Lietuvos Respublikos fiskalinės valdysenos įstatyme ir Lietuvos Respublikos viešojo sektoriaus atskaitomybės įstatyme.
+Straipsnio dalies pakeitimai:
+[Nr. XV-758](../../pakeitimai/2025/XV-758.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23073
 
 II SKYRIUS
 VALSTYBĖS KONTROLĖS STATUSAS
 
 3 straipsnis. Valstybės kontrolės teisinis statusas
 
-1. Valstybės kontrolė yra Lietuvos Respublikos Seimui atskaitinga aukščiausioji audito institucija.
+1. Valstybės kontrolė yra Lietuvos Respublikos Seimui atskaitinga aukščiausioji audito institucija ir nepriklausoma fiskalinė institucija.
+Straipsnio dalies pakeitimai:
+[Nr. XV-758](../../pakeitimai/2025/XV-758.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23073
 
 2. Valstybės kontrolė yra biudžetinė įstaiga, turinti sąskaitą banke, antspaudą su Lietuvos valstybės herbu ir pavadinimu „Lietuvos Respublika. Valstybės kontrolė“, simboliką ir atributiką.
 
@@ -76,7 +90,9 @@ VALSTYBĖS KONTROLĖS STATUSAS
 
 6 straipsnis. Finansavimo tvarka, auditas ir veiklos vertinimas
 
-1. Valstybės kontrolei skiriamų valstybės biudžeto asignavimų dydį tvirtina Seimas Lietuvos Respublikos tam tikrų metų valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatyme. Valstybės kontrolė, įsivertinusi valstybės biudžeto asignavimų poreikį ateinančiais biudžetiniais metais, teikia siūlymus Lietuvos Respublikos Vyriausybei biudžetų rengimą reglamentuojančių teisės aktų nustatyta tvarka. Seimo Audito komitetas vertina Vyriausybės Seimui pateiktame valstybės biudžeto projekte Valstybės kontrolei siūlomų valstybės biudžeto asignavimų atitiktį Valstybės kontrolės poreikiams pateikdamas išvadą ir prireikus šią išvadą pristato Seimo posėdžiuose svarstant ir priimant Lietuvos Respublikos tam tikrų metų valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatymo projektą.
+1. Valstybės kontrolei skiriamų valstybės biudžeto asignavimų dydį tvirtina Seimas Lietuvos Respublikos tam tikrų metų biudžeto patvirtinimo įstatyme (toliau – biudžeto patvirtinimo įstatymas). Valstybės kontrolė, įsivertinusi valstybės biudžeto asignavimų poreikį ateinančiais biudžetiniais metais, teikia siūlymus Lietuvos Respublikos Vyriausybei biudžetų rengimą reglamentuojančių teisės aktų nustatyta tvarka. Seimo Audito bei Biudžeto ir finansų komitetai vertina Vyriausybės Seimui pateiktame biudžeto patvirtinimo įstatymo projekte Valstybės kontrolei siūlomų valstybės biudžeto asignavimų atitiktį Valstybės kontrolės poreikiams pateikdami išvadą ir prireikus šią išvadą pristato Seimo posėdžiuose svarstant ir priimant biudžeto patvirtinimo įstatymo projektą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-758](../../pakeitimai/2025/XV-758.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23073
 
 2. Valstybės kontrolieriui atstovavimo Lietuvos Respublikoje ir užsienyje išlaidoms finansuoti atsiskaitytinai kas mėnesį skiriama paskutinio paskelbto šalies ūkio vidutinio mėnesinio darbo užmokesčio dydžio suma. Šių lėšų naudojimo tvarką nustato valstybės kontrolierius.
 
@@ -84,7 +100,9 @@ VALSTYBĖS KONTROLĖS STATUSAS
 
 4. Valstybės kontrolės vidaus auditą atlieka šioje institucijoje įsteigta vidaus audito tarnyba.
 
-5. Valstybės kontrolės veiklos išorinį vertinimą ne rečiau kaip kartą per 5 metus atlieka nepriklausomi išorės vertintojai tarptautinių organizacijų nustatyta tvarka. Išorinio vertinimo rezultatai pateikiami Seimui.
+5. Valstybės kontrolės, atskirai kaip aukščiausiosios audito institucijos ir nepriklausomos fiskalinės institucijos, veiklos išorinius vertinimus ne rečiau kaip kartą per 5 metus atlieka nepriklausomi išorės vertintojai tarptautinių organizacijų nustatyta tvarka. Išorinių vertinimų rezultatai pateikiami Seimui.
+Straipsnio dalies pakeitimai:
+[Nr. XV-758](../../pakeitimai/2025/XV-758.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23073
 
 III SKYRIUS
 VALSTYBĖS KONTROLĖS UŽDAVINIAI IR KOMPETENCIJA
@@ -97,11 +115,15 @@ Valstybės kontrolės uždaviniai yra:
 
 2) skatinti teigiamą ir veiksmingą valstybinio audito poveikį valstybės finansų valdymo ir kontrolės sistemai bei į rezultatus ir visuomenės poreikius orientuotam viešajam valdymui;
 
-3) stebėti, kaip laikomasi Fiskalinės sutarties įgyvendinimo konstituciniame įstatyme nustatytų taisyklių ir kaip vykdomos užduotys, užtikrinti viešųjų finansų skaidrumą ir atskaitomybę.
+3) stebėti, kaip laikomasi Fiskalinės sutarties įgyvendinimo konstituciniame įstatyme nustatytų fiskalinės drausmės taisyklių ir kaip įgyvendinama fiskalinė valdysena.
+Straipsnio punkto pakeitimai:
+[Nr. XV-758](../../pakeitimai/2025/XV-758.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23073
 
 8 straipsnis. Valstybės kontrolės kompetencija
 
-1. Valstybės kontrolė atlieka valstybinį auditą, biudžeto politikos kontrolę ir kitą veiklą įgyvendinant šiame įstatyme nustatytus uždavinius.
+1. Valstybės kontrolė atlieka valstybinį auditą, fiskalinės valdysenos stebėseną ir vykdo kitą veiklą įgyvendindama šiame įstatyme nustatytus uždavinius.
+Straipsnio dalies pakeitimai:
+[Nr. XV-758](../../pakeitimai/2025/XV-758.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23073
 
 2. Valstybės kontrolė, kaip aukščiausioji audito institucija, kiekvienais metais atlieka šioje dalyje nurodytų metinių ataskaitų rinkinių auditus ir teikia Seimui ir šiuos ataskaitų rinkinius parengusiems viešojo sektoriaus subjektams valstybinio audito išvadas ir valstybinio audito ataskaitas, t. y. dėl:
 
@@ -126,23 +148,26 @@ Straipsnio dalies pakeitimai:
 
 6. Valstybės kontrolė, kaip aukščiausioji audito institucija, valstybės kontrolieriaus nustatyta tvarka atlieka savivaldybių kontrolės ir audito tarnybų atlikto audito išorinę peržiūrą.
 
-7. Valstybės kontrolė, atlikdama Fiskalinės sutarties įgyvendinimo konstituciniame įstatyme nustatytas biudžeto politikos kontrolės institucijos funkcijas, teikia Seimui:
+7. Valstybės kontrolė, kaip nepriklausoma fiskalinė institucija, vadovaudamasi Ekonominio bendradarbiavimo ir plėtros organizacijos principais, nustatytais nepriklausomoms fiskalinėms institucijoms, ir Europos Sąjungos nepriklausomų fiskalinių institucijų tinklo minimaliaisiais standartais, teikia Seimui šias išvadas:
 
-1) per 30 darbo dienų po to, kai Vyriausybė ar jos įgaliota institucija Seimui pateikia praėjusių metų struktūrinio postūmio užduoties įvykdymo ir struktūrinio valdžios sektoriaus balanso rodiklio ataskaitą, išvadą dėl praėjusių metų struktūrinio postūmio užduoties neįvykdymo priežasčių pagrįstumo ir priemonių šiai užduočiai įvykdyti tinkamumo;
+1) per 7 darbo dienas nuo ekonominės raidos scenarijaus paskelbimo Lietuvos Respublikos finansų ministerijos interneto svetainėje dienos Fiskalinės valdysenos įstatymo 3 straipsnio 2 dalyje nurodytą išvadą dėl ekonominės raidos scenarijaus;
 
-2) per 15 darbo dienų kiekvieną kartą po to, kai Vyriausybė pateikia Lietuvos Respublikos tam tikrų metų valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatymo (jo pakeitimo įstatymo) projektą Seimui, išvadą dėl struktūrinio postūmio užduoties, nustatomos Lietuvos Respublikos tam tikrų metų valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatymo projekte, ir šiai užduočiai įvykdyti reikalingų papildomų priemonių (pinigine išraiška) poreikio;
+2) per 15 darbo dienų nuo biudžeto patvirtinimo įstatymo arba jo pakeitimo įstatymo projekto pateikimo Seimui dienos Fiskalinės valdysenos įstatymo 7 straipsnio 5 dalyje nurodytą išvadą dėl biudžeto patvirtinimo įstatymo arba jo pakeitimo įstatymo projekto atitikties valdžios sektoriaus fiskalinės drausmės taisyklei;
 
-3) per 7 darbo dienas nuo Vyriausybės ar jos įgaliotos institucijos ekonominės raidos scenarijaus viešo paskelbimo išvadą dėl ekonominės raidos scenarijaus tvirtinimo;
+3) per 15 darbo dienų nuo biudžeto patvirtinimo įstatymo arba jo pakeitimo įstatymo projekto pateikimo Seimui dienos Fiskalinės valdysenos įstatymo 7 straipsnio 7 dalyje nurodytą išvadą dėl biudžeto patvirtinimo įstatymo arba jo pakeitimo įstatymo projekto atitikties taisomajam grynųjų išlaidų planui ir Europos Sąjungos Tarybos rekomendacijos įgyvendinimo priemonių pakankamumo, jeigu tam tikrais metais Lietuvai taikoma perviršinio deficito procedūra;
 
-4) per 7 darbo dienas nuo Vyriausybės ar jos įgaliotos institucijos ekonominės raidos scenarijaus viešo paskelbimo išvadą dėl susidariusios arba numatomos padėties atitikties išskirtinių aplinkybių sąvokai pagal 1997 m. liepos 7 d. Tarybos reglamento (EB) Nr. 1466/97 dėl biudžeto būklės priežiūros stiprinimo ir ekonominės politikos priežiūros bei koordinavimo su paskutiniais pakeitimais, padarytais 2011 m. lapkričio 16 d. Europos Parlamento ir Tarybos reglamentu (ES) Nr. 1175/2011, nuostatas;
+4) per 10 darbo dienų nuo Vyriausybės nutarimo dėl metinės pažangos ataskaitos patvirtinimo įsigaliojimo dienos Fiskalinės valdysenos įstatymo 9 straipsnio 3 dalyje nurodytą išvadą dėl pastarųjų pasibaigusių metų faktinių valdžios sektoriaus finansų duomenų;
 
-5) per 15 darbo dienų po to, kai Vyriausybė pateikia Seimui struktūrinio postūmio užduočių ir priemonių šioms užduotims įvykdyti gairių pasiūlymą, išvadą dėl Vyriausybės pasiūlytų tvirtinti Seimui struktūrinio postūmio užduočių ir priemonių šioms užduotims įvykdyti gairių atitikties Fiskalinės sutarties įgyvendinimo konstituciniame įstatyme nustatytiems reikalavimams dėl vidutinio laikotarpio tikslo pasiekimo laiko;
+5) iki kiekvienų metų birželio 20 dienos Fiskalinės valdysenos įstatymo 10 straipsnyje nurodytą išvadą dėl savivaldybių biudžetų rodiklių atitikties savivaldybės biudžeto fiskalinės drausmės taisyklei;
 
-6) per 7 darbo dienas nuo Lietuvos stabilumo tam tikrų metų programos viešo paskelbimo Lietuvos stabilumo programos vertinimo ataskaitą;
+6) ne rečiau kaip vieną kartą per 6 metus Fiskalinės valdysenos įstatymo 13 straipsnyje nurodytą išvadą dėl fiskalinės valdysenos nuoseklumo, darnos ir veiksmingumo;
 
-7) iki kiekvienų metų birželio 30 dienos savivaldybių biudžetų atitikties Fiskalinės sutarties įgyvendinimo konstitucinio įstatymo 4 straipsnio 2, 4–7 dalyse nustatytoms taisyklėms ir neatitikties šioms taisyklėms ištaisymo vertinimo ataskaitą.
-Papildyta straipsnio punktu:
-[Nr. XIV-1765](../../pakeitimai/2022/XIV-841.md), 2022-12-23, paskelbta TAR 2022-12-30, i. k. 2022-27580
+7) kartą per metus Fiskalinės valdysenos įstatymo 5 straipsnio 1 dalyje nurodytą vertinimo išvadą dėl ekonominės raidos scenarijaus ir valdžios sektoriaus finansų projekcijų paklaidų;
+
+8) per 8 darbo dienas nuo vidutinės trukmės laikotarpio Lietuvos fiskalinio struktūrinio plano projekto pateikimo suinteresuotiesiems subjektams jų išvadoms (pastaboms ir pasiūlymams) gauti dienos Fiskalinės valdysenos įstatymo 6 straipsnio 7 dalyje nurodytą vertinimo išvadą dėl vidutinės trukmės laikotarpio Lietuvos fiskalinio struktūrinio plano projekte pateiktų makroekonominių projekcijų ir prielaidų, naudojamų grynųjų išlaidų augimo riboms apskaičiuoti, tinkamumo.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-758](../../pakeitimai/2025/XV-758.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23073
 
 IV SKYRIUS
 VALSTYBĖS KONTROLIERIAUS, VALSTYBĖS KONTROLIERIAUS PAVADUOTOJŲ, ADMINISTRACIJOS VADOVO IR DARBUOTOJŲ KOMPETENCIJA
@@ -297,6 +322,10 @@ BENDRADARBIAVIMAS SU SEIMU, VYRIAUSYBE, TEISĖSAUGOS IR KITOMIS INSTITUCIJOMIS. 
 
 2. Valstybės kontrolė, kaip aukščiausioji audito institucija, dalyvauja Tarptautinės aukščiausiųjų audito institucijų organizacijos (INTOSAI), jos padalinio EUROSAI, Europos Sąjungos aukščiausiųjų audito institucijų ryšių palaikymo komiteto veikloje ir kitoje tarptautinėje veikloje.
 
+3. Valstybės kontrolė, kaip nepriklausoma fiskalinė institucija, dalyvauja Europos Sąjungos nepriklausomų fiskalinių institucijų tinklo ir kitoje tarptautinėje veikloje.
+Papildyta straipsnio dalimi:
+[Nr. XV-758](../../pakeitimai/2025/XV-758.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23073
+
 VII SKYRIUS
 VALSTYBĖS KONTROLĖS DARBUOTOJAI, JŲ SKYRIMAS (PRIĖMIMAS) Į PAREIGAS IR ATLEIDIMAS
 
@@ -396,7 +425,9 @@ VALSTYBĖS KONTROLĖS DARBUOTOJAI, JŲ SKYRIMAS (PRIĖMIMAS) Į PAREIGAS IR ATLE
 
 1. Į administracijos vadovo pareigas gali būti priimamas nepriekaištingos reputacijos Lietuvos Respublikos pilietis, turintis aukštąjį universitetinį (magistro kvalifikacinį laipsnį) ar jam prilygintą išsilavinimą, mokantis valstybinę lietuvių kalbą, turintis ne mažesnę kaip 3 metų vadovaujamojo darbo patirtį ir ne mažesnį kaip 3 metų audito, teisinio, ekonominio, viešojo administravimo, vadybos ir (ar) finansinio ar šių sričių pedagoginio darbo stažą. Administracijos vadovui valstybės kontrolieriaus sprendimu gali būti nustatytas specialusis reikalavimas turėti įstatymų nustatytas specialiąsias teises arba atitikti teisės aktuose nustatytus reikalavimus, būtinus išduodant leidimą dirbti ar susipažinti su įslaptinta informacija arba suteikiant kitas specialiąsias teises.
 
-2. Asmuo, priimamas į Valstybės kontrolės darbuotojo pareigas, turi atitikti valstybės kontrolieriaus nustatytus reikalavimus. Negali būti nustatyti tokie reikalavimai, kurie nebūtini nustatytoms funkcijoms atlikti.
+2. Asmuo, priimamas į Valstybės kontrolės darbuotojo pareigas, turi atitikti valstybės kontrolieriaus nustatytus reikalavimus. Priimant asmenis į Valstybės kontrolės darbuotojo pareigas, susijusias su fiskalinės valdysenos stebėsena, vertinama jų patirtis ir kompetencija viešųjų finansų, makroekonomikos ar biudžeto valdymo srityse. Negali būti nustatyti tokie reikalavimai, kurie nebūtini nustatytoms funkcijoms atlikti.
+Straipsnio dalies pakeitimai:
+[Nr. XV-758](../../pakeitimai/2025/XV-758.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23073
 
 3. Asmenys, priimami į Valstybės kontrolės darbuotojų, išskyrus atliekančius ūkinio ir (ar) techninio pobūdžio funkcijas, pareigas, turi būti nepriekaištingos reputacijos ir teisės aktų nustatyta tvarka deklaravę privačius interesus. Asmuo nelaikomas nepriekaištingos reputacijos, jeigu jis:
 
@@ -590,7 +621,10 @@ Baigiamosios nuostatos
 
 30 straipsnis. Visuomenės informavimas
 
-Valstybinio audito ataskaitos ir išvados, valstybinio audito rekomendacijų įgyvendinimo ataskaitos, šio įstatymo 6 straipsnio 3 dalyje nurodyti dokumentai, 8 straipsnio 7 dalyje nurodytos išvados ir kita informacija apie Valstybės kontrolės veiklą teisės aktų nustatyta tvarka skelbiama Valstybės kontrolės interneto svetainėje ir per kitas visuomenės informavimo priemones.
+Valstybinio audito ataskaitos ir išvados, valstybinio audito rekomendacijų įgyvendinimo ataskaitos, šio įstatymo 6 straipsnio 3 ir 5 dalyse nurodyti dokumentai, 8 straipsnio 7 dalyje nurodytos išvados ir kita informacija apie Valstybės kontrolės veiklą teisės aktų nustatyta tvarka skelbiami Valstybės kontrolės interneto svetainėje ir per kitas visuomenės informavimo priemones.
+
+Straipsnio pakeitimai:
+[Nr. XV-758](../../pakeitimai/2025/XV-758.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23073
 
 31 straipsnis. Asmenų prašymų ir skundų nagrinėjimas
 
@@ -603,6 +637,19 @@ Valstybinio audito ataskaitos ir išvados, valstybinio audito rekomendacijų įg
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                        ALGIRDAS BRAZAUSKAS
+
+Lietuvos Respublikos
+valstybės kontrolės įstatymo
+priedas
+
+ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
+
+2024 m. balandžio 29 d. Tarybos direktyva (ES) 2024/1265, kuria iš dalies keičiama Direktyva 2011/85/ES dėl reikalavimų valstybių narių biudžeto sistemoms.
+
+____________________
+
+Papildyta priedu:
+[Nr. XV-758](../../pakeitimai/2025/XV-758.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23073
 
 Pakeitimai:
 
@@ -770,3 +817,8 @@ Lietuvos Respublikos valstybės kontrolės įstatymo Nr. I-907 8 straipsnio pake
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2001](../../pakeitimai/2023/XIV-2001.md), 2023-05-25, paskelbta TAR 2023-06-09, i. k. 2023-11575
 Lietuvos Respublikos valstybės kontrolės įstatymo Nr. I-907 22, 23, 26, 28 ir 29 straipsnių pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-758](../../pakeitimai/2025/XV-758.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23073
+Lietuvos Respublikos valstybės kontrolės įstatymo Nr. I-907 1, 2, 3, 6, 7, 8, 18, 22, 30 straipsnių pakeitimo ir Įstatymo papildymo priedu įstatymas
