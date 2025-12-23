@@ -148,6 +148,10 @@ Papildyta straipsnio dalimi:
 Papildyta straipsnio dalimi:
 [Nr. XIV-1857](../../pakeitimai/2023/XIV-934.md), 2023-03-28, paskelbta TAR 2023-03-30, i. k. 2023-05764
 
+15. Lietuvos Respublikos Vyriausybės įgaliotos institucijos arba įstaigos įgyvendina valstybės apsaugos nuo smurto artimoje aplinkoje ir pagalbos smurto artimoje aplinkoje pavojų patiriantiems asmenims ar smurtą patyrusiems asmenims politiką pagal Vyriausybės nutarime nustatytą kompetenciją.
+Papildyta straipsnio dalimi:
+[Nr. XV-730](../../pakeitimai/2025/XV-730.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23024
+
 5 straipsnis. Smurto artimoje aplinkoje prevencijos ir specializuotos kompleksinės pagalbos smurto artimoje aplinkoje pavojų patiriantiems asmenims ar smurtą patyrusiems asmenims valdymas ir finansavimas
 
 1. Smurto artimoje aplinkoje prevencijos ir specializuotos kompleksinės pagalbos smurto artimoje aplinkoje pavojų patiriantiems asmenims ar smurtą patyrusiems asmenims priemonės planuojamos Vyriausybės tvirtinamose nacionalinėse plėtros programose ir valstybės biudžeto asignavimų valdytojų strateginiuose veiklos planuose. Šios priemonės ir projektai turi būti numatyti savivaldybės strateginiame plėtros plane ir (ar) strateginiame veiklos plane. Prevencijos priemonės ir projektai finansuojami iš valstybės ir savivaldybių biudžetų bei tarptautinių programų.
@@ -496,3 +500,8 @@ Lietuvos Respublikos apsaugos nuo smurto artimoje aplinkoje įstatymo Nr. XI-142
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1857](../../pakeitimai/2023/XIV-934.md), 2023-03-28, paskelbta TAR 2023-03-30, i. k. 2023-05764
 Lietuvos Respublikos apsaugos nuo smurto artimoje aplinkoje įstatymo Nr. XI-1425 pakeitimo įstatymo Nr. XIV-934 1 ir 3 straipsnių pakeitimo įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-730](../../pakeitimai/2025/XV-730.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23024
+Lietuvos Respublikos apsaugos nuo smurto artimoje aplinkoje įstatymo Nr. XI-1425 4 straipsnio pakeitimo įstatymas
