@@ -138,6 +138,10 @@ TREČIASIS SKIRSNIS
 
 6) savivaldybių šeimos tarybos.
 
+7) kitos Vyriausybės įgaliotos įstaigos.
+Papildyta straipsnio punktu:
+[Nr. XV-727](../../pakeitimai/2025/XV-727.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23021
+
 2. Šio straipsnio 1 dalyje nurodytos institucijos, užtikrindamos šeimos politikos įgyvendinimą, privalo tarpusavyje bendradarbiauti.
 
 3. Nevyriausybinės organizacijos dalyvauja įgyvendinant šeimos politiką – atstovauja šeimoms, teikia joms paslaugas ar dalyvauja kuriant šeimai palankią aplinką.
@@ -265,7 +269,9 @@ Vyriausybė:
 
 4) kaupia, sistemina, analizuoja, vertina ir skelbia informaciją šeimos politikos klausimais.
 
-13 straipsnis. Bendroji ministerijų, kitų valstybės institucijų kompetencija šeimos politikos srityje
+13 straipsnis. Bendroji ministerijų, valstybės institucijų ir Vyriausybės įgaliotų įstaigų kompetencija šeimos politikos srityje
+Pakeistas straipsnio pavadinimas:
+[Nr. XV-727](../../pakeitimai/2025/XV-727.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23021
 
 1. Kitos ministerijos:
 
@@ -276,6 +282,10 @@ Vyriausybė:
 3) kaupia, sistemina, analizuoja ir skelbia informaciją šeimos politikos įgyvendinimo savo srityje klausimais.
 
 2. Kitos valstybės institucijos dalyvauja formuojant šeimos politiką, pagal kuruojamas sritis įgyvendindamos bendrąsias šeimos stiprinimo nuostatas.
+
+3. Vyriausybės įgaliotos įstaigos įgyvendina šeimos politiką pagal Vyriausybės nutarime nustatytą kompetenciją.
+Papildyta straipsnio dalimi:
+[Nr. XV-727](../../pakeitimai/2025/XV-727.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23021
 
 14 straipsnis. Savivaldybių kompetencija šeimos politikos srityje
 
@@ -332,3 +342,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2597](../../pakeitimai/2019/XIII-2597.md), 2019-12-03, paskelbta TAR 2019-12-12, i. k. 2019-20030
 Lietuvos Respublikos šeimos stiprinimo įstatymo Nr. XIII-700 9 straipsnio pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-727](../../pakeitimai/2025/XV-727.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23021
+Lietuvos Respublikos šeimos stiprinimo įstatymo Nr. XIII-700 7 ir 13 straipsnių pakeitimo įstatymas
