@@ -201,7 +201,11 @@ SOCIALINIŲ PASLAUGŲ VALDYMAS
 
 2) savivaldybės institucijos ir savivaldybės administracija;
 
-3) Socialinių paslaugų priežiūros departamentas prie Socialinės apsaugos ir darbo ministerijos (toliau – Socialinių paslaugų priežiūros departamentas).
+3) Socialinių paslaugų priežiūros departamentas prie Socialinės apsaugos ir darbo ministerijos (toliau – Socialinių paslaugų priežiūros departamentas);
+
+3. Socialinių paslaugų valdymo institucijos yra ir kitos Vyriausybės įgaliotos institucijos arba įstaigos.
+Papildyta straipsnio dalimi:
+[Nr. XV-726](../../pakeitimai/2025/XV-521.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23020
 
 13 straipsnis. Socialinės apsaugos ir darbo ministerijos kompetencija
 
@@ -229,7 +233,7 @@ Straipsnio punkto pakeitimai:
 
 3) steigia, pertvarko, reorganizuoja, likviduoja socialinių paslaugų įstaigas ir skiria joms finansavimą;
 
-4) steigia naujas socialinių paslaugų įstaigas, jeigu veikiančios socialinių paslaugų įstaigos teikia nepakankamai savivaldybės teritorijos gyventojų poreikius atitinkančių paslaugų arba nėra socialines paslaugas teikiančių įstaigų.
+4) steigia naujas socialinių paslaugų įstaigas, jeigu veikiančios socialinių paslaugų įstaigos teikia nepakankamai savivaldybės teritorijos gyventojų poreikius atitinkančių paslaugų arba nėra socialines paslaugas teikiančių įstaigų;
 
 3. Savivaldybės meras:
 
@@ -292,6 +296,13 @@ Socialinių paslaugų priežiūros departamentas:
 10) kartu su kitais subjektais, nurodytais šio įstatymo 28 straipsnyje, vykdo socialinių paslaugų srities darbuotojų reguliaciją;
 
 11) atlieka įstatymų ir kitų teisės aktų nustatytas funkcijas.
+
+151 straipsnis. Vyriausybės įgaliotų institucijų arba įstaigų kompetencija
+
+Vyriausybės įgaliotos institucijos arba įstaigos įgyvendina socialinių paslaugų valdymo politiką pagal Vyriausybės nutarime nustatytą kompetenciją.
+
+Papildyta straipsniu:
+[Nr. XV-726](../../pakeitimai/2025/XV-521.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23020
 
 16 straipsnis. Valstybės duomenų agentūros kompetencija
 
@@ -1261,3 +1272,18 @@ Lietuvos Respublikos socialinių paslaugų įstatymo Nr. X-493 pakeitimo įstaty
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-215](../../pakeitimai/2025/XV-215.md), 2025-05-15, paskelbta TAR 2025-05-22, i. k. 2025-09086
 Lietuvos Respublikos socialinių paslaugų įstatymo Nr. X-493 pakeitimo įstatymo Nr. XIV-2357 6 straipsnio pakeitimo įstatymas
+
+27.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-521](../../pakeitimai/2025/XV-521.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19756
+Lietuvos Respublikos socialinių paslaugų įstatymo Nr. X-493 14, 39 ir 40 straipsnių pakeitimo įstatymas
+
+28.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-644](../../pakeitimai/2025/XV-521.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21474
+Lietuvos Respublikos socialinių paslaugų įstatymo Nr. X-493 39 straipsnio pakeitimo įstatymas
+
+29.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-726](../../pakeitimai/2025/XV-521.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23020
+Lietuvos Respublikos socialinių paslaugų įstatymo Nr. X-493 12 straipsnio pakeitimo ir Įstatymo papildymo 15-1 straipsniu įstatymas
