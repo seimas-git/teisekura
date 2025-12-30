@@ -56,7 +56,9 @@ Teismuose ar kitose kompetentingose institucijose nagrinėjant fizinių asmenų 
 II SKYRIUS
 MOTERŲ IR VYRŲ LYGIŲ TEISIŲ ĮGYVENDINIMAS
 
-4 straipsnis. Valstybės ir savivaldybių institucijų ir įstaigų pareiga įgyvendinti moterų ir vyrų lygias teises
+4 straipsnis. Valstybės ir savivaldybių institucijų ir įstaigų ir Lietuvos Respublikos Vyriausybės įgaliotų įstaigų pareiga įgyvendinti moterų ir vyrų lygias teises
+Pakeistas straipsnio pavadinimas:
+[Nr. XV-729](../../pakeitimai/2025/XV-729.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23023
 
 1. Valstybės ir savivaldybių institucijos ir įstaigos pagal kompetenciją privalo:
 
@@ -69,6 +71,10 @@ MOTERŲ IR VYRŲ LYGIŲ TEISIŲ ĮGYVENDINIMAS
 4) teikiant administracines ar viešąsias paslaugas nepažeisti moterų ir vyrų lygių teisių.
 
 2. Valstybės institucijos priemones, skirtas moterų ir vyrų lygioms galimybėms užtikrinti, numato strateginio planavimo dokumentuose. Savivaldybių institucijos priemones, skirtas moterų ir vyrų lygioms galimybėms užtikrinti, numato savivaldybės strateginiame plėtros plane ir (ar) savivaldybės strateginiame veiklos plane.
+
+3. Lietuvos Respublikos Vyriausybės įgaliotos įstaigos įgyvendina moterų ir vyrų lygių galimybių priemones pagal Vyriausybės nutarime nustatytą kompetenciją.
+Papildyta straipsnio dalimi:
+[Nr. XV-729](../../pakeitimai/2025/XV-729.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23023
 
 5 straipsnis. Švietimo įstaigų, mokslo ir studijų institucijų pareiga įgyvendinti moterų ir vyrų lygias teises
 
@@ -426,3 +432,8 @@ Lietuvos Respublikos moterų ir vyrų lygių galimybių įstatymo Nr. VIII-947 5
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-3011](../../pakeitimai/2024/XIV-3011.md), 2024-10-03, paskelbta TAR 2024-10-10, i. k. 2024-17776
 Lietuvos Respublikos moterų ir vyrų lygių galimybių įstatymo Nr. VIII-947 1, 2, 9 straipsnių, priedo pakeitimo ir Įstatymo papildymo 6-1, 11-1 ir 20 straipsniais įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-729](../../pakeitimai/2025/XV-729.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23023
+Lietuvos Respublikos moterų ir vyrų lygių galimybių įstatymo Nr. VIII-947 4 straipsnio pakeitimo įstatymas
