@@ -266,9 +266,13 @@ Papildyta straipsnio punktu:
 Papildyta straipsnio punktu:
 [Nr. XIII-2698](../../pakeitimai/2019/XIII-2625.md), 2019-12-17, paskelbta TAR 2019-12-30, i. k. 2019-21416
 
-23) šio straipsnio 1 dalies 7 punkte nurodyti asmenys.
+23) šio straipsnio 1 dalies 7 punkte nurodyti asmenys;
 Papildyta straipsnio punktu:
 [Nr. XIV-1636](../../pakeitimai/2022/XIV-1636.md), 2022-12-08, paskelbta TAR 2022-12-13, i. k. 2022-25403
+
+24) Lietuvos Respublikos privalomosios pradinės karo tarnybos kariai ir privalomosios karo tarnybos kariai, paskelbus mobilizaciją pašaukti į karinius mokymus įgyti pagrindinio karinio parengtumo.
+Papildyta straipsnio punktu:
+[Nr. XV-354](../../pakeitimai/2025/XV-354.md), 2025-06-26, paskelbta TAR 2025-06-30, i. k. 2025-12015
 
 Straipsnio dalies pakeitimai:
 [Nr. XIII-612](../../pakeitimai/2017/XIII-612.md), 2017-07-11, paskelbta TAR 2017-07-17, i. k. 2017-12334
@@ -741,11 +745,12 @@ biudžetą
 
 1. Seimas, kiekvienais metais tvirtindamas valstybės biudžetą, Vyriausybės teikimu tvirtina į Privalomojo sveikatos draudimo fondo biudžetą pervedamos  įmokos vienam apdraustajam, draudžiamam valstybės lėšomis, dydį.
 
-2. Šio straipsnio 1 dalyje nustatytos įmokos dydis vienam apdraustajam, draudžiamam valstybės lėšomis, 2018 metais sudaro 41 procentą, 2019 metais – 44 procentus, 2020 metais – 47 procentus Valstybinės duomenų agentūros paskelbto užpraeitų metų keturių ketvirčių šalies ūkio darbuotojų vidutinio mėnesinio bruto darbo užmokesčio (neįtraukiant individualių įmonių darbo užmokesčio duomenų) vidurkio, o nuo 2021 metų – 6,98 procento užpraeitų metų 12 minimaliųjų mėnesinių algų dydžio.
+2. Šio straipsnio 1 dalyje nustatytos įmokos už vieną apdraustąjį, draudžiamą valstybės lėšomis, dydis nuo 2026 metų sudaro ne mažiau kaip 6,98 procento užpraeitų metų 12 minimaliųjų mėnesinių algų dydžio.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2187](../../pakeitimai/2015/XII-2187.md), 2015-12-15, paskelbta TAR 2015-12-29, i. k. 2015-20891
 [Nr. XIII-1341](../../pakeitimai/2018/XIII-1341.md), 2018-06-28, paskelbta TAR 2018-06-30, i. k. 2018-10979
 [Nr. XIV-2789](../../pakeitimai/2024/XIV-2789.md), 2024-06-25, paskelbta TAR 2024-07-08, i. k. 2024-12732
+[Nr. XV-653](../../pakeitimai/2025/XV-354.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22527
 
 3. Valstybės biudžeto bendros pinigų sumos į Privalomojo sveikatos draudimo fondo biudžetą už apdraustuosius valstybės lėšomis pervedamos teisės aktų nustatyta tvarka.
 
@@ -2032,3 +2037,13 @@ Lietuvos Respublikos sveikatos draudimo įstatymo Nr. I-1343 1 ir 6 straipsnių 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2789](../../pakeitimai/2024/XIV-2789.md), 2024-06-25, paskelbta TAR 2024-07-08, i. k. 2024-12732
 Lietuvos Respublikos sveikatos draudimo įstatymo Nr. I-1343 4, 6, 7, 8, 9, 9-1, 9-2, 11, 12-1, 14, 16, 18, 20, 23, 26, 26-1, 26-2, 27, 28, 30, 31 straipsnių, V ir VI skyrių pakeitimo, Įstatymo papildymo 31-1 straipsniu ir 32, 33, 34, 35, 36 straipsnių pripažinimo netekusiais galios įstatymas
+
+59.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-354](../../pakeitimai/2025/XV-354.md), 2025-06-26, paskelbta TAR 2025-06-30, i. k. 2025-12015
+Lietuvos Respublikos sveikatos draudimo įstatymo Nr. I-1343 6 straipsnio pakeitimo įstatymas
+
+60.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-653](../../pakeitimai/2025/XV-354.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22527
+Lietuvos Respublikos sveikatos draudimo įstatymo Nr. I-1343 16 straipsnio pakeitimo įstatymas
