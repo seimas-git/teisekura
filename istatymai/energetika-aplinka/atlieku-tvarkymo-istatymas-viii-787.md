@@ -1529,14 +1529,16 @@ Straipsnio dalies pakeitimai:
 [Nr. XIII-615](../../pakeitimai/2018/XIII-615.md), 2017-07-11, paskelbta TAR 2017-07-17, i. k. 2017-12339
 [Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
-16. Siekdamos užtikrinti geros kokybės ir prieinamų komunalinių atliekų tvarkymo paslaugų teikimą visiems savivaldybės teritorijos gyventojams, organizuodamos komunalinių atliekų sraute susidarančių elektros ir elektroninės įrangos ir pakuočių atliekų tvarkymą, savivaldybės (arba savivaldybių pavedimu – komunalinių atliekų tvarkymo sistemos administratoriai) privalo su gamintojais ir importuotojais, jų įsteigtomis organizacijomis sudaryti šias sutartis:
+16. Organizuodamos komunalinių atliekų sraute susidarančių elektros ir elektroninės įrangos, motociklų ir lengvųjų automobilių padangų ir pakuočių atliekų tvarkymą, savivaldybės (arba savivaldybių pavedimu – komunalinių atliekų tvarkymo sistemos administratoriai, arba savivaldybių įsteigtas juridinis asmuo, kuriam savivaldybės paveda valdyti komunalinių atliekų tvarkymo sistemai priklausančias didelių gabaritų atliekų surinkimo aikšteles) privalo su gamintojais ir importuotojais, jų įsteigtomis organizacijomis sudaryti šias sutartis:
 
-1) šio Įstatymo 342 ir 343 straipsniuose nurodytas gaminių atliekų tvarkymo organizavimo finansavimo sutartis;
+1) šio Įstatymo 342 ir 343 straipsniuose nurodytas gaminių atliekų vežimo iš komunalinių atliekų tvarkymo sistemai priklausančių didelių gabaritų atliekų surinkimo aikštelių, jų panaudojimo organizavimo ir šių aikštelių eksploatavimo išlaidų, susijusių su šio Įstatymo 342 ir 343 straipsniuose nurodytų gaminių atliekų neimant papildomo mokesčio surinkimu, finansavimo proporcingai gamintojo ir (ar) importuotojo ar jų organizacijos buitinės elektros ir elektroninės įrangos užimamai rinkos daliai sutartis;
 
-2) Pakuočių ir pakuočių atliekų tvarkymo įstatymo 10 straipsnyje nurodytas bendradarbiavimo sutartis ir pakuočių atliekų tvarkymo organizavimo ir finansavimo sutartis, kaip numatyta šio straipsnio 162 dalyje.
+2) Pakuočių ir pakuočių atliekų tvarkymo įstatymo 10 straipsnyje nurodytas bendradarbiavimo sutartis ir pakuočių atliekų tvarkymo organizavimo ir finansavimo sutartis, kaip numatyta šio straipsnio 162 dalyje;
+
+3) šio Įstatymo 3419 straipsnio 3 dalies 2 punkte nurodytas gaminių atliekų vežimo iš komunalinių atliekų tvarkymo sistemai priklausančių didelių gabaritų atliekų surinkimo aikštelių, jų panaudojimo organizavimo ir šių aikštelių eksploatavimo išlaidų, susijusių su šio Įstatymo 3419 straipsnio 3 dalies 2 punkte nurodytų gaminių atliekų neimant papildomo mokesčio surinkimu, finansavimo proporcingai gamintojų ir (ar) importuotojų organizacijos užimamai motociklų ir lengvųjų automobilių padangų rinkos daliai sutartis.
 
 Straipsnio dalies pakeitimai:
-[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
 161. Komunalinių atliekų sraute susidarančių elektros ir elektroninės įrangos ir pakuočių atliekų tvarkytojus savivaldybės ar savivaldybės pavedimu komunalinių atliekų tvarkymo sistemos administratoriai turi parinkti Lietuvos Respublikos įstatymų ir kitų teisės aktų nustatyta tvarka (netaikoma, kai elektros ir elektroninės įrangos ir pakuočių atliekas atliekų tvarkytojai surenka papildančiose atliekų surinkimo sistemose).
 Papildyta straipsnio dalimi:
@@ -2087,7 +2089,7 @@ Straipsnio pakeitimai:
 
 1. Atliekų prevencijos ir tvarkymo programa (toliau – Programa) sudaroma atliekų prevencijos ir tvarkymo sistemos finansavimo galimybėms padidinti.
 
-2. Programos lėšas sudaro Mokesčio už aplinkos teršimą įstatyme nustatytas mokestis už aplinkos teršimą gaminių ir pakuočių atliekomis ir mokestis už aplinkos teršimą sąvartyne šalinamomis atliekomis, taip pat lėšos, gaunamos pagal šio Įstatymo 341 straipsnio 7 dalyje, 342 straipsnio 3 dalyje, 345 straipsnio 2 dalyje, 3412 straipsnio 2 dalyje, 3416 straipsnio 2 dalyje nurodytus dokumentus, kuriais užtikrinamas atliekų tvarkymo finansavimas.
+2. Programos lėšas sudaro Mokesčio už aplinkos teršimą įstatyme nustatytas mokestis už aplinkos teršimą gaminių ir pakuočių atliekomis ir mokestis už aplinkos teršimą sąvartyne šalinamomis atliekomis, taip pat lėšos, gaunamos pagal šio Įstatymo 341 straipsnio 7 dalyje, 342 straipsnio 3 dalyje, 345 straipsnio 3 dalyje, 3412 straipsnio 2 dalyje, 3416 straipsnio 2 dalyje nurodytus dokumentus, kuriais užtikrinamas atliekų tvarkymo finansavimas.
 Straipsnio dalies pakeitimai:
 [Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
@@ -2261,9 +2263,10 @@ Straipsnio dalies pakeitimai:
 
 4. Siekdama įvykdyti šio Įstatymo 341 straipsnyje elektros ir elektroninės įrangos gamintojams ir importuotojams nustatytas pareigas, Organizacija privalo sudaryti:
 
-1) gaminių atliekų tvarkymo organizavimo finansavimo sutartis su visomis savivaldybėmis (arba savivaldybių įsteigtais juridiniais asmenimis, kuriems pavesta administruoti komunalinių atliekų tvarkymo sistemą) dėl buitinių elektros ir elektroninės įrangos atliekų surinkimo savivaldybių įrengtose didelių gabaritų atliekų surinkimo aikštelėse finansavimo ir šių aikštelių eksploatavimo dalinio finansavimo. Šiose sutartyse turi būti numatyta elektros ir elektroninės įrangos atliekų surinkimo savivaldybių įrengtose didelių gabaritų atliekų aikštelėse finansavimo ir šių aikštelių eksploatavimo išlaidų dalinio finansavimo tvarka, sutarčių sudarymo, įsigaliojimo ir nutraukimo tvarka, savivaldybių įrengtų didelių gabaritų atliekų aikštelių infrastruktūros plėtros ir naudojimo sąlygos, paslaugų teikimo tvarka ir sąlygos, atsiskaitymo tvarka, šalių teisės, pareigos ir atsakomybė už įsipareigojimų nevykdymą, pretenzijų pateikimo, nagrinėjimo ir ginčų sprendimo tvarka, sutarties galiojimo terminas, jos keitimo ar nutraukimo sąlygos ir tvarka;
+1) sutartis su visomis savivaldybėmis arba komunalinių atliekų tvarkymo sistemų administratoriais, arba savivaldybių įsteigtais juridiniais asmenimis, kuriems savivaldybės pavedusios valdyti komunalinių atliekų tvarkymo sistemai priklausančias didelių gabaritų atliekų surinkimo aikšteles, dėl komunalinių atliekų tvarkymo sistemai priklausančių didelių gabaritų atliekų surinkimo aikštelėse neimant papildomo mokesčio surinktų buitinės elektros ir elektroninės įrangos atliekų vežimo iš komunalinių atliekų tvarkymo sistemai priklausančių didelių gabaritų atliekų surinkimo aikštelių, jų panaudojimo organizavimo ir šių aikštelių eksploatavimo išlaidų, susijusių su buitinės elektros ir elektroninės įrangos atliekų neimant papildomo mokesčio surinkimu, finansavimo proporcingai Organizacijos užimamai buitinės elektros ir elektroninės įrangos rinkos daliai, kuri aplinkos ministro nustatyta tvarka apskaičiuojama pagal elektros ir elektroninės įrangos gamintojų ir importuotojų, pavedusių Organizacijai vykdyti šio straipsnio 1 dalyje nustatytas pareigas, deklaruotą ataskaitiniu laikotarpiu tiektą Lietuvos Respublikos vidaus rinkai verslo tikslais buitinės elektros ir elektroninės įrangos kiekį. Sutartyse turi būti numatyta buitinės elektros ir elektroninės įrangos atliekų vežimo iš komunalinių atliekų tvarkymo sistemai priklausančių didelių gabaritų atliekų surinkimo aikštelių ir jų panaudojimo organizavimo tvarka, šių aikštelių eksploatavimo išlaidų dalinio finansavimo tvarka, šalių teisės, pareigos ir atsakomybė už sutartinių įsipareigojimų, tai yra Organizacijai proporcingai jos užimamai buitinės elektros ir elektroninės įrangos rinkos daliai organizuoti buitinės elektros ir elektroninės įrangos atliekų vežimą ir panaudojimą, finansuoti komunalinių atliekų tvarkymo sistemai priklausančių didelių gabaritų atliekų surinkimo aikštelių eksploatavimo išlaidas, susijusias su buitinės elektros ir elektroninės įrangos atliekų neimant papildomo mokesčio surinkimu, ir savivaldybei arba savivaldybės pavedimu komunalinių atliekų tvarkymo sistemos administratoriui, arba savivaldybių įsteigtam juridiniam asmeniui, kuriam savivaldybės pavedusios valdyti komunalinių atliekų tvarkymo sistemai priklausančias didelių gabaritų atliekų surinkimo aikšteles, sudaryti sąlygas vežti buitinės elektros ir elektroninės įrangos atliekas, nevykdymą, sutartinių įsipareigojimų vykdymo kontrolės tvarka, pretenzijų pateikimo, nagrinėjimo ir ginčų sprendimo tvarka, sutarties galiojimo terminas, jos keitimo ar nutraukimo sąlygos ir tvarka;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
 2) sutartis su Organizacijos aplinkos ministro nustatyta tvarka išrinktais elektros ir elektroninės įrangos atliekų surinkėjais dėl buitinių elektros ir elektroninės įrangos atliekų surinkimo iš komunalinių atliekų tvarkymo sistemai priklausančių didelių gabaritų atliekų surinkimo aikštelių, surinktų atliekų vežimo, paruošimo naudoti ir Organizacijos aplinkos ministro nustatyta tvarka išrinktais elektros ir elektroninės įrangos atliekų naudotojais (perdirbėjais) ir (ar) eksportuotojais dėl surinktų elektros ir elektroninės įrangos atliekų panaudojimo;
 Straipsnio punkto pakeitimai:
@@ -2273,7 +2276,13 @@ Straipsnio punkto pakeitimai:
 
 4) sutartis su pagal aplinkos ministro nustatytą tvarką Organizacijos išrinktais elektros ir elektroninės įrangos atliekų surinkėjais dėl ne buitinių elektros ir elektroninės įrangos atliekų surinkimo, vežimo, paruošimo naudoti ir pagal aplinkos ministro nustatytą tvarką Organizacijos išrinktais elektros ir elektroninės įrangos atliekų naudotojais (perdirbėjais) ir (ar) eksportuotojais dėl surinktų elektros ir elektroninės įrangos atliekų panaudojimo. Šiose sutartyse turi būti numatyta apmokėjimo už ne komunalinių atliekų sraute susidarančių elektros ir elektroninės įrangos atliekų surinkimą, vežimą, paruošimą naudoti, naudojimą (perdirbimą) tvarka ir sutartinių įsipareigojimų vykdymo kontrolės tvarka.
 
-5. Organizacija šio straipsnio 4 dalies 1 punkte nurodytas išlaidas turi finansuoti proporcingai jos dalyvių ir jai organizuoti elektros ir elektroninės įrangos atliekų tvarkymą sutartiniais pagrindais pavedusių gamintojų ir importuotojų užimamai rinkos daliai, kuri Vyriausybės įgaliotos institucijos nustatyta tvarka apskaičiuojama pagal šių gamintojų ir importuotojų bei dalyvių deklaruotą ataskaitiniu laikotarpiu Lietuvos Respublikos vidaus rinkai verslo tikslais tiektos elektros ir elektroninės įrangos kiekį.
+5. Neteko galios nuo 2026-01-01
+Straipsnio dalies naikinimas:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
+
+6. Organizacija šio straipsnio 4 dalies 2–4 punktuose nurodytas sutartis dėl elektros ir elektroninės įrangos atliekų tvarkymo sudaro su atliekų tvarkytojais, kurie pagal šio Įstatymo 3431 straipsnio 1 dalį turi teisę išrašyti elektros ir elektroninės įrangos atliekų sutvarkymą įrodančius dokumentus.
+Papildyta straipsnio dalimi:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
 Straipsnio pakeitimai:
 [Nr. XII-832](../../pakeitimai/2014/XII-832.md), 2014-04-17, paskelbta TAR 2014-04-29, i. k. 2014-04870
@@ -2282,9 +2291,7 @@ Straipsnio pakeitimai:
 
 1. Vykdydami šio Įstatymo 341 straipsnyje nustatytas pareigas, aplinkos ministro nustatyta tvarka užsiregistravę individualiai buitinių elektros ir elektroninės įrangos atliekų tvarkymą organizuojantys gamintojai ir (ar) importuotojai privalo:
 
-1) sudaryti gaminių atliekų tvarkymo organizavimo finansavimo sutartis su visomis savivaldybėmis (arba savivaldybių įsteigtais juridiniais asmenimis, kuriems pavesta administruoti komunalinių atliekų tvarkymo sistemą) dėl buitinių elektros ir elektroninės įrangos atliekų surinkimo savivaldybių įrengtose didelių gabaritų atliekų surinkimo aikštelėse finansavimo ir šių aikštelių eksploatavimo dalinio finansavimo. Šiose sutartyse turi būti numatyta elektros ir elektroninės įrangos atliekų surinkimo savivaldybių įrengtose didelių gabaritų atliekų aikštelėse finansavimo ir šių aikštelių eksploatavimo išlaidų dalinio finansavimo tvarka, sutarčių sudarymo, įsigaliojimo ir nutraukimo tvarka, savivaldybių įrengtų didelių gabaritų atliekų aikštelių infrastruktūros plėtros ir naudojimo sąlygos, paslaugų teikimo tvarka ir sąlygos, atsiskaitymo tvarka, šalių teisės, pareigos ir atsakomybė už įsipareigojimų nevykdymą, pretenzijų pateikimo, nagrinėjimo ir ginčų sprendimo tvarka, sutarties galiojimo terminas, jos keitimo ar nutraukimo sąlygos ir tvarka;
-Straipsnio punkto pakeitimai:
-[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
+1) sudaryti sutartis su visomis savivaldybėmis arba komunalinių atliekų tvarkymo sistemų administratoriais, arba savivaldybių įsteigtais juridiniais asmenimis, kuriems savivaldybės pavedusios valdyti komunalinių atliekų tvarkymo sistemai priklausančias didelių gabaritų atliekų surinkimo aikšteles, dėl komunalinių atliekų tvarkymo sistemai priklausančių didelių gabaritų atliekų surinkimo aikštelėse neimant papildomo mokesčio surinktų buitinės elektros ir elektroninės įrangos atliekų vežimo iš komunalinių atliekų tvarkymo sistemai priklausančių didelių gabaritų atliekų surinkimo aikštelių, jų panaudojimo organizavimo ir šių aikštelių eksploatavimo išlaidų, susijusių su buitinės elektros ir elektroninės įrangos atliekų neimant papildomo mokesčio surinkimu, finansavimo proporcingai elektros ir elektroninės įrangos gamintojo ir (ar) importuotojo užimamai buitinės elektros ir elektroninės įrangos rinkos daliai, kuri aplinkos ministro nustatyta tvarka apskaičiuojama pagal elektros ir elektroninės įrangos gamintojo ir (ar) importuotojo deklaruotą ataskaitiniu laikotarpiu tiektą Lietuvos Respublikos vidaus rinkai verslo tikslais buitinės elektros ir elektroninės įrangos kiekį. Sutartyse turi būti numatyta buitinės elektros ir elektroninės įrangos atliekų vežimo iš komunalinių atliekų tvarkymo sistemai priklausančių didelių gabaritų atliekų surinkimo aikštelių ir jų panaudojimo organizavimo tvarka, šių aikštelių eksploatavimo išlaidų dalinio finansavimo tvarka, šalių teisės, pareigos ir atsakomybė už sutartinių įsipareigojimų, tai yra elektros ir elektroninės įrangos gamintojo ir (ar) importuotojo proporcingai jo užimamai buitinės elektros ir elektroninės įrangos rinkos daliai organizuoti buitinės elektros ir elektroninės įrangos atliekų vežimą ir panaudojimą, finansuoti komunalinių atliekų tvarkymo sistemai priklausančių didelių gabaritų atliekų surinkimo aikštelių eksploatavimo išlaidas, susijusias su buitinės elektros ir elektroninės įrangos atliekų neimant papildomo mokesčio surinkimu, ir savivaldybei arba savivaldybės pavedimu komunalinių atliekų tvarkymo sistemos administratoriui, arba savivaldybių įsteigtam juridiniam asmeniui, kuriam savivaldybės pavedusios valdyti komunalinių atliekų tvarkymo sistemai priklausančias didelių gabaritų atliekų surinkimo aikšteles, sudaryti buitinės elektros ir elektroninės įrangos atliekų vežimo sąlygas, nevykdymą, sutartinių įsipareigojimų vykdymo kontrolės tvarka, pretenzijų pateikimo, nagrinėjimo ir ginčų sprendimo tvarka, sutarties galiojimo terminas, jos keitimo ar nutraukimo sąlygos ir tvarka;
 
 2) sudaryti sutartis su elektros ir elektroninės įrangos atliekų surinkėjais dėl buitinių elektros ir elektroninės įrangos atliekų surinkimo iš savivaldybių įrengtų didelių gabaritų atliekų surinkimo aikštelių, surinktų atliekų vežimo, paruošimo naudoti ir sutartis su elektros ir elektroninės įrangos atliekų naudotojais (perdirbėjais) ir (ar) eksportuotojais dėl surinktų elektros ir elektroninės įrangos atliekų panaudojimo;
 
@@ -2292,23 +2299,18 @@ Straipsnio punkto pakeitimai:
 
 4) aplinkos ministro nustatyta tvarka kiekvienais metais pateikti elektros ir elektroninės įrangos atliekų tvarkymo organizavimo veiklos ataskaitą.
 
-2. Individualiai elektros ir elektroninės įrangos atliekų tvarkymą organizuojantys gamintojai ir (ar) importuotojai šio straipsnio 1 dalies 1 punkte nurodytas išlaidas turi finansuoti proporcingai jo užimamai rinkos daliai, kuri Vyriausybės įgaliotos institucijos nustatyta tvarka apskaičiuojama pagal gamintojo ir (ar) importuotojo deklaruotą ataskaitiniu laikotarpiu Lietuvos Respublikos vidaus rinkai verslo tikslais tiektų gaminių kiekį.
-
-3. Vykdydami šio Įstatymo 341 straipsnyje nustatytas pareigas, aplinkos ministro nustatyta tvarka užsiregistravę individualiai ne buitinių elektros ir elektroninės įrangos atliekų tvarkymą organizuojantys gamintojai ir (ar) importuotojai privalo:
+2. Vykdydami šio Įstatymo 341 straipsnyje nustatytas pareigas, aplinkos ministro nustatyta tvarka užsiregistravę individualiai ne buitinių elektros ir elektroninės įrangos atliekų tvarkymą organizuojantys gamintojai ir (ar) importuotojai privalo:
 
 1) sudaryti sutartis su elektros ir elektroninės įrangos atliekų surinkėjais dėl ne buitinių elektros ir elektroninės įrangos atliekų surinkimo, vežimo, paruošimo naudoti ir sutartis su elektros ir elektroninės įrangos atliekų naudotojais (perdirbėjais) ir (ar) eksportuotojais dėl surinktų elektros ir elektroninės įrangos atliekų panaudojimo. Šiose sutartyse turi būti numatyta apmokėjimo už elektros ir elektroninės įrangos atliekų surinkimą iš elektros ir elektroninės įrangos platintojų, tokių surinktų atliekų vežimą, paruošimą naudoti, naudojimą (perdirbimą) tvarka ir sutartinių įsipareigojimų vykdymo kontrolės tvarka;
 
 2) aplinkos ministro nustatyta tvarka kiekvienais metais pateikti elektros ir elektroninės įrangos atliekų tvarkymo organizavimo veiklos ataskaitą.
 
-4. Šio straipsnio 1, 2 ir 3 dalių nuostatos netaikomos elektros ir elektroninę įrangą savoms reikmėms naudojantiems gamintojams ir (ar) importuotojams. Tokie gamintojai ir (ar) importuotojai šio Įstatymo ir kitų teisės aktų nustatyta tvarka privalo savoms reikmėms naudotos elektros ir elektroninės įrangos atliekas tvarkyti patys arba perduoti šias atliekas tokių atliekų tvarkytojui.
+3. Šio straipsnio 1 ir 2 dalių nuostatos netaikomos elektros ir elektroninę įrangą savoms reikmėms naudojantiems gamintojams ir (ar) importuotojams. Tokie gamintojai ir (ar) importuotojai šio Įstatymo ir kitų teisės aktų nustatyta tvarka privalo savoms reikmėms naudotos elektros ir elektroninės įrangos atliekas tvarkyti patys arba perduoti šias atliekas tokių atliekų tvarkytojui.
+
+4. Individualiai elektros ir elektroninės įrangos atliekų tvarkymą organizuojantys gamintojai ir (ar) importuotojai šio straipsnio 1 dalies 2 ir 3 punktuose, 2 dalies 1 punkte nurodytas sutartis dėl elektros ir elektroninės įrangos atliekų tvarkymo sudaro su atliekų tvarkytojais, kurie pagal šio Įstatymo 3431 straipsnio 1 dalį turi teisę išrašyti elektros ir elektroninės įrangos atliekų sutvarkymą įrodančius dokumentus.
 
 Straipsnio pakeitimai:
-[Nr. XII-832](../../pakeitimai/2014/XII-832.md), 2014-04-17, paskelbta TAR 2014-04-29, i. k. 2014-04870
-Įstatymas papildytas aštuntuoju(1) skirsniu:
-[Nr. IX-2214](../../pakeitimai/2004/IX-2214.md), 2004-04-29, Žin., 2004, Nr. 73-2544 (2004-04-30)
-Skirsnio pakeitimai:
-[Nr. X-279](../../pakeitimai/2005/X-279.md), 2005-06-28, Žin., 2005, Nr. 84-3111 (2005-07-12)
-[Nr. XI-1892](../../pakeitimai/2011/XI-1889.md), 2011-12-22, Žin., 2012, Nr. 6-190 (2012-01-10)
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
 AŠTUNTASIS2 SKIRSNIS
 EKSPLOATUOTI NETINKAMŲ TRANSPORTO PRIEMONIŲ TVARKYMO YPATUMAI
@@ -2334,14 +2336,14 @@ Straipsnio punkto pakeitimai:
 [Nr. XIII-1018](../../pakeitimai/2018/XIII-1018.md), 2018-01-12, paskelbta TAR 2018-01-23, i. k. 2018-01031
 [Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
-2. Šiame straipsnyje nustatytas pareigas transporto priemonių gamintojai ir importuotojai turi teisę vykdyti:
+7) įvykdyti Vyriausybės ar jos įgaliotos institucijos nustatytas eksploatuoti netinkamų transporto priemonių tvarkymo užduotis organizuojant ir finansuojant iš eksploatuoti netinkamų transporto priemonių išmontuotų neigiamą rinkos vertę turinčių atliekų ir (ar) rinkos vertės neturinčių atliekų tvarkymą, įskaitant ir atvejus, kai eksploatuoti netinkamos transporto priemonės ir (ar) iš jų išmontuotos neigiamą rinkos vertę turinčios atliekos ir (ar) rinkos vertės neturinčios atliekos yra eksportuojamos.
+Papildyta straipsnio punktu:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
-1) individualiai – organizuodami po jų Lietuvos Respublikos vidaus rinkai verslo tikslais tiektų transporto priemonių naudojimo susidariusių eksploatuoti netinkamų transporto priemonių tvarkymą;
-
-2) kolektyviai – steigdami šio Įstatymo 345 straipsnyje nurodytą Organizaciją ir (ar) tapdami tokios Organizacijos dalyviais ir, kaip numatyta šio Įstatymo 345 straipsnio 1 dalyje, jai pavesdami vykdyti šiame straipsnyje nustatytas pareigas arba, kaip numatyta šio Įstatymo 345 straipsnio 1 dalyje, Organizacijai sutartiniais pagrindais pavesdami vykdyti šiame straipsnyje nustatytas pareigas netapdami Organizacijos dalyviais.
-
+2. Šiame straipsnyje nustatytas pareigas transporto priemonių gamintojai ir (ar) importuotojai turi vykdyti kolektyviai – steigdami Organizaciją ir (ar) tapdami tokios Organizacijos dalyviais ir jai pavesdami vykdyti šiame straipsnyje nustatytas pareigas arba sutartiniais pagrindais jai pavesdami vykdyti šiame straipsnyje nustatytas pareigas netapdami Organizacijos dalyviais.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1018](../../pakeitimai/2018/XIII-1018.md), 2018-01-12, paskelbta TAR 2018-01-23, i. k. 2018-01031
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
 3. Vykdydami šio straipsnio 1 dalies 2 ir 3 punktuose nustatytas pareigas, transporto priemonių gamintojai ir (ar) importuotojai turi užtikrinti ne mažiau kaip vienos eksploatuoti netinkamų transporto priemonių priėmimo vietos kiekvienoje apskrityje buvimą ir organizuoti tokiose vietose priimtų eksploatuoti netinkamų transporto priemonių perdavimą tokias atliekas turinčiam teisę tvarkyti atliekų tvarkytojui.
 
@@ -2372,9 +2374,24 @@ Straipsnio dalies pakeitimai:
 
 8. Eksploatuoti netinkamų transporto priemonių tvarkytojai privalo tvarkyti eksploatuoti netinkamas transporto priemones pagal atliekų tvarkymo prioritetus aplinkai ir visuomenės sveikatai saugiu būdu, taikydami eksploatuoti netinkamų transporto priemonių tvarkymo geriausiai prieinamus gamybos būdus.
 
-9. Šio straipsnio 1 dalies 4 punkto nuostatos netaikomos transporto priemones Lietuvos Respublikos teritorijoje pagaminantiems ar įvežantiems į Lietuvos Respublikos teritoriją ir savoms reikmėms sunaudojantiems gamintojams ir (ar) importuotojams.
+9. Eksploatuoti netinkamų transporto priemonių tvarkytojų, vykdančių eksploatuoti netinkamų transporto priemonių išardymą, sulaužymą, sukarpymą ar kitokį susmulkinimą, smulkinimo atliekų paruošimą naudoti ir (ar) šalinti, išardytų dalių paruošimą pakartotinai naudoti, pareigos:
 
-10. Transporto priemonė (išskyrus istorines transporto priemones, apibrėžtas Lietuvos Respublikos saugaus eismo automobilių keliais įstatymo 2 straipsnio 23 dalyje) pripažįstama eksploatuoti netinkama transporto priemone, tai yra gaminio atlieka, ir turi būti tvarkoma šio Įstatymo 4 straipsnyje nustatyta tvarka, jeigu ji atitinka bent vieną iš šių sąlygų:
+1) įvykdyti Vyriausybės ar jos įgaliotos institucijos nustatytas eksploatuoti netinkamų transporto priemonių tvarkymo užduotis, kiek tai susiję su išmontuotų iš eksploatuoti netinkamų transporto priemonių teigiamą rinkos vertę turinčių atliekų tvarkymo organizavimu ir dalių ir (ar) medžiagų pakartotiniu naudojimu;
+
+2) sudaryti sutartis dėl išmontuotų iš eksploatuoti netinkamų transporto priemonių teigiamą rinkos vertę turinčių atliekų naudojimo su tokių atliekų tvarkytojais ir (ar) atliekų eksportuotojais, kurie gali patvirtinti, kad iš tų atliekų pagamintas produktas, kaip nustatyta šio Įstatymo 3431 straipsnio 4 dalies 2 punkte;
+
+3) sudaryti šio Įstatymo 345 straipsnio 4 dalies 2 punkte nurodytas sutartis su Organizacijomis.
+
+Papildyta straipsnio dalimi:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
+
+10. Šio straipsnio 1 dalies 4 punkto nuostatos netaikomos transporto priemones Lietuvos Respublikos teritorijoje pagaminantiems ar įvežantiems į Lietuvos Respublikos teritoriją ir savoms reikmėms sunaudojantiems gamintojams ir (ar) importuotojams.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
+
+11. Transporto priemonė (išskyrus istorines transporto priemones, apibrėžtas Lietuvos Respublikos saugaus eismo automobilių keliais įstatymo 2 straipsnio 23 dalyje) pripažįstama eksploatuoti netinkama transporto priemone, tai yra gaminio atlieka, ir turi būti tvarkoma šio Įstatymo 4 straipsnyje nustatyta tvarka, jeigu ji atitinka bent vieną iš šių sąlygų:
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
 1) transporto priemonės savininkui išduotas eksploatuoti netinkamos transporto priemonės sunaikinimo pažymėjimas;
 
@@ -2383,18 +2400,20 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XIV-286](../../pakeitimai/2021/XIV-286.md), 2021-04-29, paskelbta TAR 2021-05-04, i. k. 2021-09688
 
-11. Transporto priemonių pripažinimo eksploatuoti netinkamomis transporto priemonėmis kontrolės tvarką nustato Vyriausybė.
+12. Transporto priemonių pripažinimo eksploatuoti netinkamomis transporto priemonėmis kontrolės tvarką nustato Vyriausybė.
 Papildyta straipsnio dalimi:
 [Nr. XIV-286](../../pakeitimai/2021/XIV-286.md), 2021-04-29, paskelbta TAR 2021-05-04, i. k. 2021-09688
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
 Straipsnio pakeitimai:
 [Nr. XII-832](../../pakeitimai/2014/XII-832.md), 2014-04-17, paskelbta TAR 2014-04-29, i. k. 2014-04870
 
 345 straipsnis. Papildomi kolektyvaus eksploatuoti netinkamų transporto priemonių tvarkymo organizavimo reikalavimai
 
-1. Siekdami kolektyviai organizuoti eksploatuoti netinkamų transporto priemonių tvarkymą, gamintojai ir (ar) importuotojai gali steigti Organizaciją ir (ar) tapti įsteigtos Organizacijos dalyviais, jai pavesti organizuoti eksploatuoti netinkamų transporto priemonių tvarkymą ir vykdyti šio Įstatymo 344 straipsnio 1 dalies 2, 3, 4, 5 punktuose ir 3 dalyje nustatytas pareigas arba Organizacijai sutartiniais pagrindais pavesti organizuoti eksploatuoti netinkamų transporto priemonių tvarkymą ir vykdyti šio Įstatymo 344 straipsnio 1 dalies 2, 3, 4, 5 punktuose ir 3 dalyje nustatytas pareigas netapdami Organizacijos dalyviais. Pavedant pareigas vykdyti Organizacijai, privaloma laikytis šių reikalavimų:
+1. Siekdami kolektyviai organizuoti eksploatuoti netinkamų transporto priemonių tvarkymą, gamintojai ir (ar) importuotojai gali steigti Organizaciją ir (ar) tapti įsteigtos Organizacijos dalyviais, jai pavesti organizuoti eksploatuoti netinkamų transporto priemonių tvarkymą ir vykdyti šio Įstatymo 344 straipsnio 1 dalies 2, 3, 4, 5, 7 punktuose ir 3 dalyje nustatytas pareigas arba Organizacijai sutartiniais pagrindais pavesti organizuoti eksploatuoti netinkamų transporto priemonių tvarkymą ir vykdyti šio Įstatymo 344 straipsnio 1 dalies 2, 3, 4, 5, 7 punktuose ir 3 dalyje nustatytas pareigas netapdami Organizacijos dalyviais. Pavedant pareigas vykdyti Organizacijai, privaloma laikytis šių reikalavimų:
 
-1) Norėdami kolektyviai organizuoti eksploatuoti netinkamų transporto priemonių tvarkymą ir vykdyti šio Įstatymo 344 straipsnio 1 dalies 2, 3, 4, 5 punktuose ir 3 dalyje nustatytas pareigas, gamintojai ir (ar) importuotojai pirmą kartą pavesti Organizacijai vykdyti šias pareigas arba pakeisti Organizaciją, kuri jų pavedimu ateinančiais kalendoriniais metais vykdys nurodytas pareigas, gali ne vėliau kaip iki einamųjų metų gruodžio 1 dienos, išskyrus atvejus, kai gamintojai ir (ar) importuotojai transporto priemonių tiekimą Lietuvos Respublikos vidaus rinkai verslo tikslais pradeda po gruodžio 1 dienos.
+1) Norėdami kolektyviai organizuoti eksploatuoti netinkamų transporto priemonių tvarkymą ir vykdyti šio Įstatymo 344 straipsnio 1 dalies 2, 3, 4, 5, 7 punktuose ir 3 dalyje nustatytas pareigas, gamintojai ir (ar) importuotojai pirmą kartą pavesti Organizacijai vykdyti šias pareigas arba pakeisti Organizaciją, kuri jų pavedimu ateinančiais kalendoriniais metais vykdys nurodytas pareigas, gali ne vėliau kaip iki einamųjų metų gruodžio 1 dienos, išskyrus atvejus, kai gamintojai ir (ar) importuotojai transporto priemonių tiekimą Lietuvos Respublikos vidaus rinkai verslo tikslais pradeda po gruodžio 1 dienos.
 
 2) Gamintojai ir (ar) importuotojai, kurie transporto priemonių tiekimą Lietuvos Respublikos vidaus rinkai verslo tikslais pradeda po gruodžio 1 dienos, vykdyti šios dalies 1 punkte nurodytas pareigas Organizacijai gali pavesti per vieną mėnesį nuo užsiregistravimo aplinkos ministro nustatyta tvarka Vieningoje gaminių, pakuočių ir atliekų apskaitos informacinėje sistemoje dienos.
 
@@ -2402,33 +2421,30 @@ Straipsnio pakeitimai:
 
 4) Sustabdžius ar panaikinus Organizacijai licencijos galiojimą, per vieną mėnesį gamintojai ir (ar) importuotojai gali kitai Organizacijai pavesti einamaisiais metais vykdyti gamintojams ir (ar) importuotojams nustatytas pareigas.
 
-5) Visiems gamintojams ir (ar) importuotojams, kurie šios dalies 2 ir 4 punktuose nurodytais atvejais Organizacijai vykdyti pareigas einamaisiais metais paveda po einamųjų kalendorinių metų I ketvirčio pabaigos, turi būti taikomos vienodos pareigų vykdymo sąlygos, tai yra vienodi eksploatuoti netinkamų transporto priemonių tvarkymo įkainiai, bet šiuo likusiu einamųjų metų laikotarpiu jos gali skirtis nuo pareigų vykdymo sąlygų, kurios nuo šių einamųjų metų pradžios taikomos anksčiau pareigų vykdymą Organizacijai pavedusiems gamintojams ir (ar) importuotojams.
+5) Visiems gamintojams ir (ar) importuotojams, kurie šios dalies 2 ir 4 punktuose nurodytais atvejais Organizacijai vykdyti pareigas einamaisiais metais paveda po einamųjų kalendorinių metų I ketvirčio pabaigos, turi būti taikomos vienodos pareigų vykdymo sąlygos, tai yra vienodi eksploatuoti netinkamų transporto priemonių tvarkymo įkainiai, įsipareigojimas dėl Vyriausybės ar jos įgaliotos institucijos nustatytų eksploatuoti netinkamų transporto priemonių tvarkymo užduočių įvykdymo lygio, bet šiuo likusiu einamųjų metų laikotarpiu jos gali skirtis nuo pareigų vykdymo sąlygų, kurios nuo šių einamųjų metų pradžios taikomos anksčiau pareigų vykdymą Organizacijai pavedusiems gamintojams ir (ar) importuotojams.
 
-Straipsnio dalies pakeitimai:
-[Nr. XIII-1018](../../pakeitimai/2018/XIII-1018.md), 2018-01-12, paskelbta TAR 2018-01-23, i. k. 2018-01031
-[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
+2. Eksploatuoti netinkamų transporto priemonių tvarkymo organizavimo licencija gali būti išduodama Organizacijai, kuriai organizuoti eksploatuoti netinkamų transporto priemonių tvarkymą kaip jos dalyviai ar sutartiniais pagrindais pavedė Lietuvos Respublikos vidaus rinkai verslo tikslais tiekiantys transporto priemones gamintojai ir (ar) importuotojai, kurių bendra užimama transporto priemonių rinkos dalis, aplinkos ministro nustatyta tvarka apskaičiuojama pagal transporto priemonių gamintojų ir importuotojų, pavedusių Organizacijai vykdyti šio straipsnio 1 dalyje nustatytas pareigas, deklaruotą ataskaitiniu laikotarpiu Lietuvos Respublikos vidaus rinkai verslo tikslais tiektų transporto priemonių skaičių, yra ne mažesnė kaip 10 procentų.
 
-2. Siekdama gauti eksploatuoti netinkamų transporto priemonių tvarkymo organizavimo licenciją ir vykdydama veiklą išduotos licencijos pagrindu, Organizacija, be šio Įstatymo 3426 straipsnyje ir 3425 straipsnio 1 dalyje nurodytų dokumentų, turi turėti banko garantiją ar laidavimo draudimo sutartį, įrodančią, kad visų eksploatuoti netinkamų transporto priemonių, kurios gali susidaryti per 3 mėnesius naudojant jos dalyvių ir jai organizuoti eksploatuoti netinkamų transporto priemonių tvarkymą pavedusių gamintojų ir importuotojų tiektas Lietuvos Respublikos vidaus rinkai verslo tikslais transporto priemones, tvarkymas bus finansuojamas. Tokio dokumento sudarymo, pateikimo ir jo reikalavimų vykdymo tvarką, lėšų, gautų pagal šiuos dokumentus, kaupimo, naudojimo ir grąžinimo tvarką nustato Vyriausybė ar jos įgaliota institucija.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-615](../../pakeitimai/2018/XIII-615.md), 2017-07-11, paskelbta TAR 2017-07-17, i. k. 2017-12339
+3. Siekdama gauti eksploatuoti netinkamų transporto priemonių tvarkymo organizavimo licenciją ir vykdydama veiklą pagal išduotą licenciją, Organizacija su šio Įstatymo 3425 straipsnio 1 dalyje ir 3426 straipsnyje nurodytais dokumentais turi turėti banko garantiją ir (ar) laidavimo draudimo sutartį, įrodančią, kad visų eksploatuoti netinkamų transporto priemonių, kurios gali susikaupti per 3 mėnesius naudojant jos dalyvių ir jai organizuoti eksploatuoti netinkamų transporto priemonių tvarkymą pavedusių gamintojų ir (ar) importuotojų tiektas Lietuvos Respublikos vidaus rinkai verslo tikslais transporto priemones, tvarkymas bus finansuojamas. Tokių dokumentų sudarymo, pateikimo ir jų reikalavimų vykdymo tvarką, banko garantijos ir (ar) laidavimo draudimo sutarties sumos apskaičiavimo atsižvelgiant į eksploatuoti netinkamų transporto priemonių kiekį (vienetais) ir aplinkos ministro nustatyta tvarka apskaičiuotas eksploatuoti netinkamos transporto priemonės neigiamą rinkos vertę turinčių atliekų ir (ar) rinkos vertės neturinčių atliekų paruošimo naudoti ir (ar) šalinti, vežimo ir naudojimo vidutines sąnaudas tvarką, lėšų, gautų pagal šiuos dokumentus, kaupimo, naudojimo ir grąžinimo tvarką nustato aplinkos ministras.
 
-3. Siekdama įvykdyti šio Įstatymo 344 straipsnio 1 dalies 2 ir 3 punktuose transporto priemonių gamintojams ir importuotojams nustatytas pareigas, Organizacija privalo sudaryti sutartis su pagal aplinkos ministro nustatytą tvarką Organizacijos išrinktais eksploatuoti netinkamų transporto priemonių surinkėjais dėl eksploatuoti netinkamų transporto priemonių surinkimo, vežimo, paruošimo naudoti ir su eksploatuoti netinkamų transporto priemonių naudotojais (perdirbėjais) ir (ar) eksportuotojais dėl surinktų eksploatuoti netinkamų transporto priemonių panaudojimo. Šiose sutartyse turi būti numatyta apmokėjimo už eksploatuoti netinkamų transporto priemonių surinkimą, vežimą, paruošimą naudoti, naudojimą (perdirbimą) tvarka ir sutartinių įsipareigojimų vykdymo kontrolės tvarka.
+4. Siekdama įvykdyti šio Įstatymo 344 straipsnio 1 dalies 2, 3 ir 7 punktuose transporto priemonių gamintojams ir (ar) importuotojams nustatytas pareigas, Organizacija:
+
+1) privalo sudaryti sutartis su Organizacijos aplinkos ministro nustatyta tvarka išrinktais eksploatuoti netinkamų transporto priemonių surinkėjais dėl eksploatuoti netinkamų transporto priemonių surinkimo ir vežimo. Sutartyse turi būti numatyta apmokėjimo už eksploatuoti netinkamų transporto priemonių surinkimą ir vežimą tvarka, šalių teisės, pareigos ir atsakomybė už sutartinių įsipareigojimų nevykdymą, sutartinių įsipareigojimų vykdymo kontrolės tvarka, pretenzijų pateikimo, nagrinėjimo ir ginčų sprendimo tvarka, sutarties galiojimo terminas, jos keitimo ar nutraukimo sąlygos ir tvarka;
+
+2) privalo sudaryti sutartis su visais eksploatuoti netinkamų transporto priemonių tvarkytojais, vykdančiais eksploatuoti netinkamų transporto priemonių išardymą, sulaužymą, sukarpymą ar kitokį susmulkinimą, smulkinimo atliekų paruošimą naudoti ir (ar) šalinti, išardytų dalių paruošimą pakartotinai naudoti, dėl išmontuotų iš eksploatuoti netinkamų transporto priemonių neigiamą rinkos vertę turinčių atliekų ir (ar) rinkos vertės neturinčių atliekų tvarkymo organizavimo proporcingai Organizacijos užimamai rinkos daliai, kuri aplinkos ministro nustatyta tvarka apskaičiuojama pagal transporto priemonių gamintojų ir importuotojų, pavedusių Organizacijai vykdyti šio straipsnio 1 dalyje nustatytas pareigas, deklaruotą ataskaitiniu laikotarpiu tiektą Lietuvos Respublikos vidaus rinkai verslo tikslais transporto priemonių kiekį. Sutartyse turi būti numatyta išmontuotų iš eksploatuoti netinkamų transporto priemonių neigiamą rinkos vertę turinčių ir (ar) rinkos vertės neturinčių atliekų tvarkymo organizavimo tvarka, šalių teisės, pareigos ir atsakomybė už sutartinių įsipareigojimų, tai yra Organizacijai proporcingai jos užimamai rinkos daliai organizuoti išmontuotų iš eksploatuoti netinkamų transporto priemonių neigiamą rinkos vertę turinčių ir (ar) rinkos vertės neturinčių atliekų tvarkymą ir eksploatuoti netinkamų transporto priemonių tvarkytojui, vykdančiam eksploatuoti netinkamų transporto priemonių išardymą, sulaužymą, sukarpymą ar kitokį susmulkinimą ir smulkinimo atliekų paruošimą naudoti ir (ar) šalinti, ir išardytų dalių paruošimą pakartotinai naudoti, sudaryti išmontuotų iš eksploatuoti netinkamų transporto priemonių neigiamą rinkos vertę turinčių ir (ar) rinkos vertės neturinčių atliekų vežimo sąlygas, teikti Organizacijai informaciją apie išmontuotų iš eksploatuoti netinkamų transporto priemonių teigiamą rinkos vertę turinčių, neigiamą rinkos vertę turinčių ir rinkos vertės neturinčių atliekų sutvarkymą ir paruoštas pakartotinai naudoti dalis ir (ar) medžiagas, nevykdymą, sutartinių įsipareigojimų vykdymo kontrolės tvarka, pretenzijų pateikimo, nagrinėjimo ir ginčų sprendimo tvarka, sutarties galiojimo terminas, jos keitimo ar nutraukimo sąlygos ir tvarka;
+
+3) privalo sudaryti sutartis dėl išmontuotų iš eksploatuoti netinkamų transporto priemonių neigiamą rinkos vertę turinčių ir (ar) rinkos vertės neturinčių atliekų vežimo ir apdorojimo su Organizacijos aplinkos ministro nustatyta tvarka išrinktais tokių atliekų tvarkytojais ir (ar) eksportuotojais, kurie gali patvirtinti, kad iš tų atliekų pagamintas produktas, kaip nustatyta šio Įstatymo 3431 straipsnio 4 dalies 2 punkte. Sutartyse turi būti numatyta apmokėjimo už išmontuotų iš eksploatuoti netinkamų transporto priemonių neigiamą rinkos vertę turinčių ir (ar) rinkos vertės neturinčių atliekų vežimą ir apdorojimą tvarka, šių atliekų sutvarkymą patvirtinančios informacijos teikimo eksploatuoti netinkamų transporto priemonių tvarkytojams, vykdantiems eksploatuoti netinkamų transporto priemonių išardymą, sulaužymą, sukarpymą ar kitokį susmulkinimą, smulkinimo atliekų paruošimą naudoti ir (ar) šalinti, išardytų dalių paruošimą pakartotinai naudoti, tvarka, šalių teisės, pareigos ir atsakomybė už sutartinių įsipareigojimų nevykdymą, sutartinių įsipareigojimų vykdymo kontrolės tvarka, pretenzijų pateikimo, nagrinėjimo ir ginčų sprendimo tvarka, sutarties galiojimo terminas, jos keitimo ar nutraukimo sąlygos ir tvarka;
+
+4) gali sudaryti sutartis su Organizacijos aplinkos ministro nustatyta tvarka išrinktais eksploatuoti netinkamų transporto priemonių eksportuotojais dėl surinktų eksploatuoti netinkamų transporto priemonių tvarkymo. Sutartyse turi būti numatyta apmokėjimo už eksploatuoti netinkamų transporto priemonių surinkimą, vežimą, apdorojimą tvarka, šalių teisės, pareigos ir atsakomybė už sutartinių įsipareigojimų nevykdymą, sutartinių įsipareigojimų vykdymo kontrolės tvarka, pretenzijų pateikimo, nagrinėjimo ir ginčų sprendimo tvarka, sutarties galiojimo terminas, jos keitimo ar nutraukimo sąlygos ir tvarka.
+
+5. Organizacija šio straipsnio 4 dalies 1, 2 ir 4 punktuose nurodytas sutartis dėl eksploatuoti netinkamų transporto priemonių tvarkymo sudaro su atliekų tvarkytojais, kurie pagal šio Įstatymo 3431 straipsnio 1 dalį turi teisę išrašyti eksploatuoti netinkamų transporto priemonių sutvarkymą įrodančius dokumentus.
 
 Straipsnio pakeitimai:
-[Nr. XII-832](../../pakeitimai/2014/XII-832.md), 2014-04-17, paskelbta TAR 2014-04-29, i. k. 2014-04870
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
-346 straipsnis. Individualus eksploatuoti netinkamų transporto priemonių tvarkymo organizavimas
-
-1. Vykdydami šio Įstatymo 344 straipsnio 1 dalies 2 ir 3 punktuose nustatytas pareigas, aplinkos ministro nustatyta tvarka užsiregistravę individualiai eksploatuoti netinkamų transporto priemonių tvarkymą organizuojantys gamintojai ir (ar) importuotojai privalo:
-
-1) sudaryti sutartis su eksploatuoti netinkamų transporto priemonių surinkėjais dėl eksploatuoti netinkamų transporto priemonių surinkimo, vežimo, paruošimo naudoti ir su eksploatuoti netinkamų transporto priemonių naudotojais (perdirbėjais) ir (ar) eksportuotojais dėl surinktų eksploatuoti netinkamų transporto priemonių panaudojimo. Šiose sutartyse turi būti numatyta apmokėjimo už eksploatuoti netinkamų transporto priemonių surinkimą, vežimą, paruošimą naudoti, naudojimą (perdirbimą) tvarka ir sutartinių įsipareigojimų vykdymo kontrolės tvarka;
-
-2) aplinkos ministro nustatyta tvarka kiekvienais metais pateikti eksploatuoti netinkamų transporto priemonių tvarkymo organizavimo veiklos ataskaitą.
-
-2. Šio straipsnio 1 dalies nuostatos netaikomos transporto priemones savoms reikmėms naudojantiems gamintojams ir (ar) importuotojams. Tokie gamintojai ir (ar) importuotojai šio Įstatymo ir kitų teisės aktų nustatyta tvarka privalo savoms reikmėms naudotas eksploatuoti netinkamas transporto priemones tvarkyti patys arba perduoti jas tokių atliekų tvarkytojui.
-
-Įstatymas papildytas aštuntuoju(2) skirsniu:
-[Nr. XI-1892](../../pakeitimai/2011/XI-1889.md), 2011-12-22, Žin., 2012, Nr. 6-190 (2012-01-10)
+346 straipsnis. Neteko galios nuo 2026-01-01
+Straipsnio naikinimas:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
 AŠTUNTASIS3 SKIRSNIS
 ALYVOS ATLIEKŲ TVARKYMO YPATUMAI
@@ -2546,6 +2562,10 @@ Straipsnio dalies pakeitimai:
 
 3. Vykdydama šio Įstatymo 347 straipsnio 1 dalies 4 punkte alyvos gamintojams ir importuotojams nustatytą pareigą, Organizacija privalo sudaryti sutartį (sutartis) dėl alyvos atliekų surinkimo iš transporto priemonių techninės priežiūros ir remonto paslaugas teikiančių įmonių ir vežimo išlaidų kompensavimo su alyvos atliekų surinkėju (surinkėjais), kuris (kurie) į ją dėl to kreipėsi (jeigu alyvos atliekos neturi vertės rinkoje arba jų vertė yra neigiama ir minėtas išlaidas patiria ir dėl jų kompensavimo į Organizaciją kreipėsi alyvos atliekų surinkėjas). Šioje sutartyje turi būti numatyta tokių išlaidų kompensavimo tvarka ir sutartinių įsipareigojimų vykdymo kontrolės tvarka.
 
+4. Organizacija šio straipsnio 3 dalyje nurodytas sutartis dėl alyvos atliekų tvarkymo sudaro su atliekų tvarkytojais, kurie pagal šio Įstatymo 3431 straipsnio 1 dalį turi teisę išrašyti alyvos atliekų sutvarkymą įrodančius dokumentus.
+Papildyta straipsnio dalimi:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
+
 Straipsnio pakeitimai:
 [Nr. XII-832](../../pakeitimai/2014/XII-832.md), 2014-04-17, paskelbta TAR 2014-04-29, i. k. 2014-04870
 
@@ -2556,6 +2576,10 @@ Straipsnio pakeitimai:
 2. Individualiai alyvos atliekų tvarkymą organizuojantys alyvos gamintojas ir (ar) importuotojas privalo aplinkos ministro nustatyta tvarka kiekvienais metais pateikti alyvos atliekų tvarkymo organizavimo veiklos ataskaitą dėl šio Įstatymo 347 straipsnio 1 dalies 3 ir 4 punktuose nustatytų pareigų vykdymo.
 
 3. Šio straipsnio 1 ir 2 dalių nuostatos netaikomos alyvas savoms reikmėms naudojantiems alyvos gamintojams ir importuotojams. Tokie alyvos gamintojai ir importuotojai šio Įstatymo ir kitų teisės aktų nustatyta tvarka privalo savoms reikmėms naudotos alyvos atliekas tvarkyti patys arba perduoti šias atliekas tokių atliekų tvarkytojui.
+
+4. Individualiai alyvos atliekų tvarkymą organizuojantys gamintojai ir (ar) importuotojai šio straipsnio 1 dalyje nurodytas sutartis dėl alyvos atliekų tvarkymo sudaro su atliekų tvarkytojais, kurie pagal šio Įstatymo 3431 straipsnio 1 dalį turi teisę išrašyti alyvos atliekų sutvarkymą įrodančius dokumentus.
+Papildyta straipsnio dalimi:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
 3414 straipsnis. Šio Įstatymo 347 straipsnio 1 dalies 3, 4 punktų ir 348–3413 straipsnių nuostatų taikymo išimtys
 
@@ -2698,14 +2722,10 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XIII-1018](../../pakeitimai/2018/XIII-1018.md), 2018-01-12, paskelbta TAR 2018-01-23, i. k. 2018-01031
 
-2. Šiame straipsnyje nustatytas pareigas apmokestinamųjų gaminių gamintojai ir importuotojai turi teisę vykdyti:
-
-1) individualiai – organizuodami po jų Lietuvos Respublikos vidaus rinkai tiektų apmokestinamųjų gaminių naudojimo susidariusių atliekų tvarkymą;
-
-2) kolektyviai – steigdami šio Įstatymo 3419 straipsnyje nurodytą Organizaciją ir (ar) tapdami tokios Organizacijos dalyviais ir, kaip numatyta šio Įstatymo 3419 straipsnio 1 dalyje, jai pavesdami vykdyti šiame straipsnyje nustatytas pareigas arba, kaip numatyta šio Įstatymo 3419 straipsnio 1 dalyje, Organizacijai sutartiniais pagrindais pavesdami vykdyti šiame straipsnyje nustatytas pareigas netapdami Organizacijos dalyviais.
-
+2. Šiame straipsnyje nustatytas pareigas apmokestinamųjų gaminių gamintojai ir (ar) importuotojai turi vykdyti kolektyviai – steigdami Organizaciją ir (ar) tapdami tokios Organizacijos dalyviais ir, kaip numatyta šio Įstatymo 3419 straipsnio 1 dalyje, jai pavesdami vykdyti šiame straipsnyje nustatytas pareigas arba Organizacijai sutartiniais pagrindais pavesdami vykdyti šiame straipsnyje nustatytas pareigas netapdami Organizacijos dalyviais.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1018](../../pakeitimai/2018/XIII-1018.md), 2018-01-12, paskelbta TAR 2018-01-23, i. k. 2018-01031
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
 3. Siekdami įvykdyti šio straipsnio 1 dalies 2 punkte nustatytą pareigą, apmokestinamųjų gaminių gamintojai ir importuotojai gali diegti savivaldybės organizuojamą komunalinių atliekų tvarkymo sistemą papildančias apmokestinamųjų gaminių atliekų surinkimo sistemas.
 
@@ -2760,6 +2780,27 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
+13. Šio straipsnio ir šio Įstatymo 3419 straipsnio nuostatos netaikomos tiektoms Lietuvos Respublikos vidaus rinkai verslo tikslais restauruotoms padangoms, kurios prieš restauravimą jau buvo tiektos Lietuvos Respublikos vidaus rinkai verslo tikslais ir už kurias neišrašyti padangų atliekų sutvarkymą įrodantys dokumentai.
+Papildyta straipsnio dalimi:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
+
+14. Apmokestinamųjų gaminių importuotojas, įregistravęs savo veiklą trečiojoje šalyje, privalo paskirti Lietuvos Respublikoje savo veiklą įregistravusį juridinį ar fizinį asmenį įgaliotu atstovu, atsakingu už šio straipsnio 1, 5–7 dalyse nustatytų pareigų vykdymą Lietuvos Respublikoje. Apmokestinamųjų gaminių importuotojas ir įgaliotas atstovas sudaro pavedimo sutartį.
+Papildyta straipsnio dalimi:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
+
+15. Savivaldybė arba savivaldybės pavedimu komunalinių atliekų tvarkymo sistemos administratorius, arba savivaldybių įsteigtas juridinis asmuo, kuriam savivaldybės pavedusios valdyti komunalinių atliekų tvarkymo sistemai priklausančias didelių gabaritų atliekų surinkimo aikšteles, privalo:
+
+1) užtikrinti, kad komunalinių atliekų tvarkymo sistemai priklausančiose didelių gabaritų atliekų surinkimo aikštelėse, neimant papildomo mokesčio, išskyrus rinkliavą ar įmoką, būtų priimamos iš gyventojų buityje susidarančios apmokestinamiesiems gaminiams nepriskiriamos padangų atliekos ir jos sutvarkytos;
+
+2) užtikrinti, kad komunalinių atliekų tvarkymo sistemai priklausančiose didelių gabaritų atliekų surinkimo aikštelėse, neimant papildomo mokesčio, būtų priimamos iš gyventojų buityje susidarančios motociklų ir lengvųjų automobilių padangų atliekos. Per vienus kalendorinius metus iš gyventojo neimant papildomo mokesčio priimamų padangų atliekų vienetų skaičių savivaldybės teritorijoje esančiose komunalinių atliekų tvarkymo sistemai priklausančiose didelių gabaritų atliekų surinkimo aikštelėse nustato savivaldybės taryba arba savivaldybės tarybos pavedimu komunalinių atliekų tvarkymo sistemos administratorius;
+
+3) aplinkos ministro įgaliotų institucijų nustatyta tvarka tvarkyti padangų atliekų apskaitą, kad būtų užtikrinta išsami šios dalies 2 punkte numatyta padangų atliekų (vienetais ir svoriu) surinkimo apskaita, būtų galima identifikuoti surinktų, neimant papildomo mokesčio, padangų atliekų kiekį (vienetais ir svoriu);
+
+4) sudaryti šio Įstatymo 3419 straipsnio 3 dalies 2 punkte numatytas sutartis.
+
+Papildyta straipsnio dalimi:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
+
 3419 straipsnis. Papildomi kolektyvaus apmokestinamųjų gaminių atliekų tvarkymo organizavimo reikalavimai
 
 1. Siekdami kolektyviai organizuoti apmokestinamųjų gaminių atliekų tvarkymą, gamintojai ir (ar) importuotojai gali steigti Organizaciją ir (ar) tapti įsteigtos Organizacijos dalyviais, jai pavesti organizuoti apmokestinamųjų gaminių atliekų tvarkymą ir vykdyti šio Įstatymo 3418 straipsnio 1 dalies 2, 3, 4 punktuose ir 5, 6 dalyse nustatytas pareigas arba Organizacijai sutartiniais pagrindais pavesti organizuoti apmokestinamųjų gaminių atliekų tvarkymą ir vykdyti šio Įstatymo 3418 straipsnio 1 dalies 2, 3, 4 punktuose ir 5, 6 dalyse nustatytas pareigas netapdami Organizacijos dalyviais. Pavedant pareigas vykdyti Organizacijai, privaloma laikytis šių reikalavimų:
@@ -2774,41 +2815,22 @@ Papildyta straipsnio dalimi:
 
 5) Visiems gamintojams ir (ar) importuotojams, kurie šios dalies 2 ir 4 punktuose nurodytais atvejais Organizacijai vykdyti pareigas einamaisiais metais paveda po einamųjų kalendorinių metų I ketvirčio pabaigos, turi būti taikomos vienodos pareigų vykdymo sąlygos, tai yra vienodi apmokestinamųjų gaminių atliekų tvarkymo įkainiai, įsipareigojimas dėl Vyriausybės ar jos įgaliotos institucijos nustatytų apmokestinamųjų gaminių atliekų tvarkymo užduočių įvykdymo lygio, nuostolių kompensavimo tvarka, jei, Organizacijai neįvykdžius įsipareigojimo įvykdyti Vyriausybės ar jos įgaliotos institucijos nustatytas apmokestinamųjų gaminių atliekų tvarkymo užduotis, gamintojams ir (ar) importuotojams reikėtų sumokėti mokestį už aplinkos teršimą gaminių atliekomis, bet šiuo likusiu einamųjų metų laikotarpiu jos gali skirtis nuo pareigų vykdymo sąlygų, kurios nuo šių einamųjų metų pradžios taikomos anksčiau pareigų vykdymą Organizacijai pavedusiems gamintojams ir (ar) importuotojams.
 
-Straipsnio dalies pakeitimai:
-[Nr. XIII-1018](../../pakeitimai/2018/XIII-1018.md), 2018-01-12, paskelbta TAR 2018-01-23, i. k. 2018-01031
+2. Apmokestinamųjų gaminių (visų arba dalies) atliekų tvarkymo organizavimo licencija gali būti išduodama Organizacijai, kuriai organizuoti apmokestinamųjų gaminių (visų arba dalies) atliekų tvarkymą kaip jos dalyviai ar sutartiniais pagrindais pavedė tiekiantys Lietuvos Respublikos vidaus rinkai verslo tikslais atitinkamus apmokestinamuosius gaminius gamintojai ir (ar) importuotojai, kurių bendra užimama rinkos dalis, kuri aplinkos ministro nustatyta tvarka apskaičiuojama pagal šių gamintojų, importuotojų ir dalyvių deklaruotą ataskaitiniu laikotarpiu tiektų Lietuvos Respublikos vidaus rinkai verslo tikslais padangų kiekį, yra ne mažesnė kaip 10 procentų.
+
+3. Siekdama įvykdyti šio Įstatymo 3418 straipsnio 1 dalies 2 ir 4 punktuose apmokestinamųjų gaminių gamintojams ir (ar) importuotojams nustatytas pareigas, Organizacija privalo:
+
+1) sudaryti sutartis su Organizacijos aplinkos ministro nustatyta tvarka išrinktais apmokestinamųjų gaminių atliekų surinkėjais dėl apmokestinamųjų gaminių atliekų surinkimo, vežimo, paruošimo naudoti ir Organizacijos aplinkos ministro nustatyta tvarka išrinktais apmokestinamųjų gaminių atliekų naudotojais (perdirbėjais) ir (ar) eksportuotojais dėl surinktų apmokestinamųjų gaminių atliekų panaudojimo. Šiose sutartyse turi būti numatyta apmokėjimo už apmokestinamųjų gaminių atliekų surinkimą, vežimą, paruošimą naudoti, naudojimą (perdirbimą) tvarka ir sutartinių įsipareigojimų vykdymo kontrolės tvarka;
+
+2) sudaryti sutartis su visomis savivaldybėmis arba komunalinių atliekų tvarkymo sistemų administratoriais, arba savivaldybių įsteigtais juridiniais asmenimis, kuriems savivaldybės pavedusios valdyti komunalinių atliekų tvarkymo sistemai priklausančias didelių gabaritų atliekų surinkimo aikšteles, dėl komunalinių atliekų tvarkymo sistemai priklausančių didelių gabaritų atliekų surinkimo aikštelėse neimant papildomo mokesčio surinktų motociklų ir lengvųjų automobilių padangų atliekų vežimo iš komunalinių atliekų tvarkymo sistemai priklausančių didelių gabaritų atliekų surinkimo aikštelių, jų panaudojimo organizavimo ir šių aikštelių eksploatavimo išlaidų, susijusių su motociklų ir lengvųjų automobilių padangų atliekų neimant papildomo mokesčio surinkimu, finansavimo proporcingai Organizacijos užimamai motociklų ir lengvųjų automobilių padangų rinkos daliai, kuri aplinkos ministro nustatyta tvarka apskaičiuojama pagal padangų gamintojų ir importuotojų, pavedusių Organizacijai vykdyti šio straipsnio 1 dalyje nustatytas pareigas, deklaruotą ataskaitiniu laikotarpiu tiektą Lietuvos Respublikos vidaus rinkai verslo tikslais motociklų ir lengvųjų automobilių padangų kiekį. Sutartyse turi būti numatyta motociklų ir lengvųjų automobilių padangų atliekų vežimo iš komunalinių atliekų tvarkymo sistemai priklausančių didelių gabaritų atliekų surinkimo aikštelių ir jų panaudojimo organizavimo tvarka, šių aikštelių eksploatavimo išlaidų dalinio finansavimo tvarka, šalių teisės, pareigos ir atsakomybė už sutartinių įsipareigojimų, tai yra Organizacijai proporcingai jos užimamai motociklų ir lengvųjų automobilių padangų rinkos daliai organizuoti motociklų ir lengvųjų automobilių padangų atliekų vežimą ir panaudojimą, finansuoti komunalinių atliekų tvarkymo sistemai priklausančių didelių gabaritų atliekų surinkimo aikštelių eksploatavimo išlaidas, susijusias su motociklų ir lengvųjų automobilių padangų atliekų neimant papildomo mokesčio surinkimu, ir savivaldybei arba savivaldybės pavedimu komunalinių atliekų tvarkymo sistemos administratoriui, arba savivaldybių įsteigtam juridiniam asmeniui, kuriam savivaldybės pavedusios valdyti komunalinių atliekų tvarkymo sistemai priklausančias didelių gabaritų atliekų surinkimo aikšteles, sudaryti sąlygas vežti motociklų ir lengvųjų automobilių padangų atliekas, nevykdymą, sutartinių įsipareigojimų vykdymo kontrolės tvarka, pretenzijų pateikimo, nagrinėjimo ir ginčų sprendimo tvarka, sutarties galiojimo terminas, jos keitimo ar nutraukimo sąlygos ir tvarka.
+
+4. Organizacija šio straipsnio 3 dalies 1 punkte nurodytas sutartis dėl apmokestinamųjų gaminių atliekų tvarkymo sudaro su atliekų tvarkytojais, kurie pagal šio Įstatymo 3431 straipsnio 1 dalį turi teisę išrašyti apmokestinamųjų gaminių atliekų sutvarkymą įrodančius dokumentus.
+
+Straipsnio pakeitimai:
 [Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
-2. Siekdama įvykdyti šio Įstatymo 3418 straipsnio 1 dalies 2 punkte apmokestinamųjų gaminių gamintojams ir importuotojams nustatytą pareigą, Organizacija privalo sudaryti sutartis su pagal aplinkos ministro nustatytą tvarką Organizacijos išrinktais apmokestinamųjų gaminių atliekų surinkėjais dėl apmokestinamųjų gaminių atliekų surinkimo, vežimo, paruošimo naudoti ir su apmokestinamųjų gaminių atliekų naudotojais (perdirbėjais) ir (ar) eksportuotojais dėl surinktų apmokestinamųjų gaminių atliekų panaudojimo. Šiose sutartyse turi būti numatyta apmokėjimo už apmokestinamųjų gaminių atliekų surinkimą, vežimą, paruošimą naudoti, naudojimą (perdirbimą) tvarka ir sutartinių įsipareigojimų vykdymo kontrolės tvarka.
-
-3. Vykdydama šio Įstatymo 3418 straipsnio 1 dalies 4 punkte apmokestinamųjų gaminių gamintojams ir importuotojams nustatytas pareigas, Organizacija:
-
-1) privalo sudaryti sutartis su visomis savivaldybėmis (arba komunalinių atliekų tvarkymo sistemos administratoriumi, kuriam pavesta administruoti komunalinių atliekų tvarkymo sistemą) dėl padangų atliekų surinkimo savivaldybių įrengtose didelių gabaritų atliekų surinkimo aikštelėse ir šių aikštelių eksploatavimo dalinio finansavimo. Šiose sutartyse turi būti numatyta padangų atliekų surinkimo savivaldybių įrengtose didelių gabaritų atliekų surinkimo aikštelėse ir šių aikštelių eksploatavimo išlaidų dalinio finansavimo tvarka, proporcinga jų užimamai rinkos daliai, sutarčių sudarymo, įsigaliojimo ir nutraukimo tvarka, savivaldybių įrengtų didelių gabaritų atliekų surinkimo aikštelių infrastruktūros plėtros ir naudojimo sąlygos, paslaugų teikimo tvarka ir sąlygos, atsiskaitymo tvarka, šalių teisės, pareigos ir atsakomybė už įsipareigojimų nevykdymą, pretenzijų pateikimo, nagrinėjimo ir ginčų sprendimo tvarka, sutarties galiojimo terminas, jos keitimo ar nutraukimo sąlygos ir tvarka;
-
-2) šios dalies 1 punkte nurodytas išlaidas turi finansuoti proporcingai jos dalyvių ir jai organizuoti padangų atliekų tvarkymą sutartiniais pagrindais pavedusių gamintojų ir importuotojų užimamai rinkos daliai, kuri Vyriausybės įgaliotos institucijos nustatyta tvarka apskaičiuojama pagal šių gamintojų ir importuotojų, ir dalyvių deklaruotą ataskaitiniu laikotarpiu Lietuvos Respublikos vidaus rinkai verslo tikslais tiektų padangų kiekį.
-
-Papildyta straipsnio dalimi:
-[Nr. XIII-1794](../../pakeitimai/2018/XIII-1794.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21123
-
-3420 straipsnis. Individualus apmokestinamųjų gaminių atliekų tvarkymo organizavimas
-
-1. Vykdydami šio Įstatymo 3418 straipsnio 1 dalies 2 punkte nustatytą pareigą, aplinkos ministro nustatyta tvarka užsiregistravę individualiai apmokestinamųjų gaminių atliekų tvarkymą organizuojantys gamintojai ir (ar) importuotojai privalo:
-
-1) sudaryti sutartis su apmokestinamųjų gaminių atliekų surinkėjais dėl apmokestinamųjų gaminių atliekų surinkimo, vežimo, paruošimo naudoti ir sutartis su apmokestinamųjų gaminių atliekų naudotojais (perdirbėjais) ir (ar) eksportuotojais dėl surinktų apmokestinamųjų gaminių atliekų panaudojimo. Šiose sutartyse turi būti numatyta apmokėjimo už apmokestinamųjų gaminių atliekų surinkimą, vežimą, paruošimą naudoti, naudojimą (perdirbimą) tvarka ir sutartinių įsipareigojimų vykdymo kontrolės tvarka;
-
-2) aplinkos ministro nustatyta tvarka kiekvienais metais pateikti apmokestinamųjų gaminių atliekų tvarkymo organizavimo veiklos ataskaitą.
-
-2. Vykdydami šio Įstatymo 3418 straipsnio 1 dalies 4 punkte nustatytas pareigas, aplinkos ministro nustatyta tvarka užsiregistravę individualiai apmokestinamųjų gaminių atliekų tvarkymą organizuojantys gamintojai ir (ar) importuotojai:
-
-1) privalo sudaryti sutartis su visomis savivaldybėmis (arba komunalinių atliekų tvarkymo sistemos administratoriumi, kuriam pavesta administruoti komunalinių atliekų tvarkymo sistemą) dėl padangų atliekų surinkimo savivaldybių įrengtose didelių gabaritų atliekų surinkimo aikštelėse ir šių aikštelių eksploatavimo dalinio finansavimo. Šiose sutartyse turi būti numatyta padangų atliekų surinkimo savivaldybių įrengtose didelių gabaritų atliekų surinkimo aikštelėse ir šių aikštelių eksploatavimo išlaidų dalinio finansavimo tvarka, sutarčių sudarymo, įsigaliojimo ir nutraukimo tvarka, savivaldybių įrengtų didelių gabaritų atliekų aikštelių infrastruktūros plėtros ir naudojimo sąlygos, paslaugų teikimo tvarka ir sąlygos, atsiskaitymo tvarka, šalių teisės, pareigos ir atsakomybė už įsipareigojimų nevykdymą, pretenzijų pateikimo, nagrinėjimo ir ginčų sprendimo tvarka, sutarties galiojimo terminas, jos keitimo ar nutraukimo sąlygos ir tvarka;
-
-2) šios dalies 1 punkte nurodytas išlaidas turi finansuoti proporcingai jo užimamai rinkos daliai, kuri Vyriausybės įgaliotos institucijos nustatyta tvarka apskaičiuojama pagal gamintojo ir (ar) importuotojo deklaruotą ataskaitiniu laikotarpiu Lietuvos Respublikos vidaus rinkai verslo tikslais tiektų padangų kiekį.
-
-Papildyta straipsnio dalimi:
-[Nr. XIII-1794](../../pakeitimai/2018/XIII-1794.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21123
-
-3. Šio straipsnio 1 dalies nuostatos netaikomos apmokestinamuosius gaminius savoms reikmėms naudojantiems gamintojams ir (ar) importuotojams. Tokie gamintojai ir (ar) importuotojai šio Įstatymo ir kitų teisės aktų nustatyta tvarka privalo savoms reikmėms naudotų apmokestinamųjų gaminių atliekas tvarkyti patys arba perduoti šias atliekas tokių atliekų tvarkytojui.
-Straipsnio dalies numeracijos pakeitimas:
-[Nr. XIII-1794](../../pakeitimai/2018/XIII-1794.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21123
+3420 straipsnis. Neteko galios nuo 2026-01-01
+Straipsnio naikinimas:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
 Įstatymas papildytas aštuntuoju(5) skirsniu:
 [Nr. XI-1892](../../pakeitimai/2011/XI-1889.md), 2011-12-22, Žin., 2012, Nr. 6-190 (2012-01-10)
@@ -2857,7 +2879,7 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
-8. Gamintojas ir (ar) importuotojas tų pačių gaminių, įskaitant pakuotes, ir tos pačios rūšies apmokestinamųjų gaminių atliekų tvarkymo organizavimą tų pačių kalendorinių metų laikotarpiu gali pavesti tik vienai Organizacijai.
+8. Gamintojas ir (ar) importuotojas tų pačių gaminių, įskaitant pakuotes, tos pačios rūšies apmokestinamųjų gaminių atliekų tvarkymo organizavimą tų pačių kalendorinių metų laikotarpiu gali pavesti tik vienai Organizacijai. Šis apribojimas netaikomas pakuočių atliekų tvarkymą pavedant organizuoti Organizacijoms, kurios įdiegia atskiro surinkimo sistemas, kuriose surenkamos tik šioms Organizacijoms pareigas pavedusių gamintojų ir importuotojų konkrečių gaminių pakuočių atliekos.
 Straipsnio dalies pakeitimai:
 [Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
@@ -2873,7 +2895,9 @@ Straipsnio dalies pakeitimai:
 
 11. Organizacija neturi teisės trečiajam asmeniui ar kitam Organizacijos nariui ar pavedimo davėjui atskleisti informacijos apie Organizacijos nario ir (ar) pavedimo davėjo Lietuvos Respublikos vidaus rinkai verslo tikslais tiektų gaminių, jiems pakuoti panaudotų pakuočių kiekį, išskyrus teisės aktuose nustatytus atvejus.
 
-12. Organizacijos nariai ir pavedimo davėjai negali veikti atliekų tvarkytojų ar su jais susijusių subjektų naudai ar interesams.
+12. Šio straipsnio 7 dalyje nurodytoje sutartyje Organizacija turi numatyti įsipareigojimą kompensuoti Organizacijos nariams ir pavedimo davėjams nuostolius, jei jiems reikėtų sumokėti mokestį už aplinkos teršimą gaminių ar pakuočių atliekomis Organizacijai neįvykdžius šioje sutartyje numatyto sutartinio įsipareigojimo įvykdyti Vyriausybės ar jos įgaliotos institucijos nustatytas gaminių ar pakuočių atliekų tvarkymo užduotis.
+Straipsnio dalies pakeitimai:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
 13. Organizacijos nariai ir pavedimo davėjai turi leisti Organizacijai atlikti patikrinimą dokumentų, patvirtinančių informaciją apie Lietuvos Respublikos vidaus rinkai verslo tikslais tiektų gaminių, jiems pakuoti panaudotų pakuočių kiekį.
 
@@ -2915,11 +2939,17 @@ Nustatomos šios gaminių ir pakuočių atliekų tvarkymo organizavimo licencij�
 
 5) elektros ir elektroninės įrangos atliekų tvarkymo organizavimo licencija (ši licencija išduodama visų kategorijų elektros ir elektroninės įrangos atliekų tvarkymui organizuoti);
 
-6) elektros ir elektroninės įrangos (apšvietimo įrangos) atliekų tvarkymo organizavimo licencija;
+6) elektros ir elektroninės įrangos (lempų) atliekų tvarkymo organizavimo licencija;
+Straipsnio punkto pakeitimai:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
-7) elektros ir elektroninės įrangos (stambių namų apyvokos prietaisų su šaldymo įranga) atliekų tvarkymo organizavimo licencija;
+7) elektros ir elektroninės įrangos (temperatūros keitimo įrangos) atliekų tvarkymo organizavimo licencija;
+Straipsnio punkto pakeitimai:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
-8) elektros ir elektroninės įrangos (televizorių ir monitorių įrangos) atliekų tvarkymo organizavimo licencija;
+8) elektros ir elektroninės įrangos (ekranų, monitorių ir įrangos, kurioje yra ekranų, kurių paviršiaus plotas didesnis kaip 100 cm2) atliekų tvarkymo organizavimo licencija;
+Straipsnio punkto pakeitimai:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
 9) eksploatuoti netinkamų transporto priemonių tvarkymo organizavimo licencija;
 
@@ -2940,6 +2970,10 @@ Straipsnio punkto naikinimas:
 [Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 Papildyta straipsnio punktu:
 [Nr. XIV-595](../../pakeitimai/2021/XIV-595.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23515
+
+14) konkrečių gaminių pakuočių atliekų tvarkymo organizavimo licencija. Tokia licencija išduodama organizuoti konkrečių gaminių pakuočių atliekų atskiro surinkimo sistemą.
+Papildyta straipsnio punktu:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
 3425 straipsnis. Gaminių ir pakuočių atliekų tvarkymo organizavimo licencijų išdavimo sąlygos
 
@@ -3019,11 +3053,15 @@ Straipsnio punkto pakeitimai:
 
 5) kartu su šios dalies 3 punkte nurodyta ataskaita licencijuojamos veiklos priežiūrą atliekančiai institucijai pateikti metinių finansinių ataskaitų rinkinį kartu su auditoriaus išvada;
 
-6) licencijuojamos veiklos priežiūrą atliekančiai institucijai Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka kas ketvirtį teikti informaciją apie praėjusį ketvirtį vykdytas atliekų tvarkymo veiklos organizavimo plane, atliekų tvarkymo finansavimo schemoje, visuomenės švietimo ir informavimo atliekų prevencijos ir tvarkymo klausimais programoje numatytas priemones;
+6) Neteko galios nuo 2026-01-01
+Straipsnio punkto naikinimas:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
 7) Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka ir terminais licencijas išduodančiai institucijai kiekvienais metais pateikti dokumentą, įrodantį, kad elektros ir elektroninės įrangos, alyvos, baterijų ir akumuliatorių, pakuočių atliekų ar eksploatuoti netinkamų transporto priemonių tvarkymas bus finansuojamas (taikoma elektros ir elektroninės įrangos, alyvos, baterijų ir akumuliatorių, pakuočių atliekų ar eksploatuoti netinkamų transporto priemonių tvarkymo organizavimo licencijų turėtojams);
 
-8) sudaryti šio Įstatymo 30 straipsnio 16 dalyje nurodytas gaminių atliekų tvarkymo organizavimo finansavimo sutartis ir (ar) pakuočių atliekų tvarkymo organizavimo ir finansavimo sutartis bei šiose sutartyse ir šio Įstatymo 342 straipsnio 5 dalyje ir Pakuočių ir pakuočių atliekų tvarkymo įstatymo 10 straipsnio 5 dalyje nustatyta tvarka finansuoti komunalinių atliekų sraute susidarančių gaminių ar pakuočių atliekų tvarkymą savivaldybių organizuojamose komunalinių atliekų tvarkymo sistemose ir komunalinių atliekų sraute susidarančių pakuočių atliekų rūšiuojamojo surinkimo sistemos infrastruktūros priežiūrą, atnaujinimą ir plėtrą pagal Pakuočių ir pakuočių atliekų tvarkymo įstatymo 10 straipsnio 4 dalies 2 punkte nurodytus būtinuosius reikalavimus komunalinių atliekų sraute susidarančių pakuočių atliekų rūšiuojamojo surinkimo ir vežimo paslaugos teikimui;
+8) sudaryti šio Įstatymo 30 straipsnio 16 dalyje nurodytas gaminių atliekų tvarkymo organizavimo finansavimo sutartis ir (ar) pakuočių atliekų tvarkymo organizavimo ir finansavimo sutartis bei šiose sutartyse ir Pakuočių ir pakuočių atliekų tvarkymo įstatymo 10 straipsnio 5 dalyje nustatyta tvarka finansuoti komunalinių atliekų sraute susidarančių gaminių ar pakuočių atliekų tvarkymą savivaldybių organizuojamose komunalinių atliekų tvarkymo sistemose ir komunalinių atliekų sraute susidarančių pakuočių atliekų rūšiuojamojo surinkimo sistemos infrastruktūros priežiūrą, atnaujinimą ir plėtrą pagal Pakuočių ir pakuočių atliekų tvarkymo įstatymo 10 straipsnio 4 dalies 2 punkte nurodytus būtinuosius komunalinių atliekų sraute susidarančių pakuočių atliekų rūšiuojamojo surinkimo ir vežimo paslaugos teikimo reikalavimus;
+Straipsnio punkto pakeitimai:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
 9) sudaryti šio Įstatymo 30 straipsnio 16 dalyje nurodytas bendradarbiavimo sutartis bei šiose sutartyse ir Pakuočių ir pakuočių atliekų tvarkymo įstatymo 10 straipsnio 5 dalyje nustatyta tvarka finansuoti komunalinių atliekų sraute susidarančių pakuočių atliekų rūšiuojamojo surinkimo sistemos infrastruktūros priežiūrą, atnaujinimą ir plėtrą, jeigu planuojama Pakuočių ir pakuočių atliekų tvarkymo įstatymo 10 straipsnio 4 dalies 2 punkte nurodytus aplinkos ministro nustatytus būtinuosius reikalavimus viršijanti komunalinių atliekų sraute susidarančių pakuočių atliekų rūšiuojamojo surinkimo sistemos infrastruktūros plėtra (taikoma Organizacijoms, kurioms išduota pakuočių atliekų tvarkymo organizavimo licencija);
 
@@ -3031,7 +3069,7 @@ Straipsnio punkto pakeitimai:
 
 11) praėjusių finansinių metų turto, nuosavo kapitalo, finansavimo sumų ir įsipareigojimų balansas turi būti teigiamas;
 
-12) sudaryti šio Įstatymo 345 straipsnio 3 dalyje, 3416 straipsnio 3 dalyje, 3419 straipsnio 2 ir 3 dalyse nurodytas sutartis ir šiose sutartyse nustatyta tvarka finansuoti eksploatuoti netinkamų transporto priemonių, baterijų ir akumuliatorių, apmokestinamųjų gaminių (išskyrus baterijas ir akumuliatorius) atliekų tvarkymą;
+12) sudaryti šio Įstatymo 345 straipsnio 4 ir 5 dalyse, 3416 straipsnio 3 ir 4 dalyse, 3419 straipsnio 3 ir 4 dalyse nurodytas sutartis ir šiose sutartyse nustatyta tvarka finansuoti eksploatuoti netinkamų transporto priemonių, baterijų ir akumuliatorių, apmokestinamųjų gaminių (išskyrus baterijas ir akumuliatorius) atliekų tvarkymą;
 Papildyta straipsnio punktu:
 [Nr. XIV-595](../../pakeitimai/2021/XIV-595.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23515
 Straipsnio punkto pakeitimai:
@@ -3090,7 +3128,7 @@ Papildyta straipsnio dalimi:
 
 2) paaiškėja, kad licencijos turėtojas licencijuojamos veiklos priežiūrą atliekančiai institucijai pateikė klaidingus duomenis ir (ar) informaciją. Šiuo atveju duomenys laikomi klaidingais, jeigu licencijos turėtojas per klaidą pateikė licencijuojamos veiklos priežiūrą atliekančiai institucijai tikrovės neatitinkančius duomenis ir (ar) informaciją;
 
-3) paaiškėja, kad licencijos turėtojas neatitinka bent vieno iš kolektyviai gaminių ar pakuočių atliekų tvarkymą organizuojančioms gamintojų ir importuotojų organizacijoms nustatytų reikalavimų, nurodytų šio Įstatymo 342 straipsnio 2 dalyje ar Pakuočių ir pakuočių atliekų tvarkymo įstatymo 10 straipsnio 3 dalyje.
+3) paaiškėja, kad licencijos turėtojas neatitinka bent vieno iš kolektyviai gaminių ar pakuočių atliekų tvarkymą organizuojančioms gamintojų ir importuotojų organizacijoms nustatytų reikalavimų, nurodytų šio Įstatymo 342 straipsnio 2 dalyje, 345 straipsnio 2 dalyje, 3419 straipsnio 2 dalyje ar Pakuočių ir pakuočių atliekų tvarkymo įstatymo 10 straipsnio 3 dalyje.
 Straipsnio punkto pakeitimai:
 [Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
 [Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
@@ -3099,7 +3137,9 @@ Straipsnio punkto pakeitimai:
 
 3. Šio straipsnio 2 dalyje nurodytas terminas turi būti:
 
-1) ne trumpesnis kaip 5 darbo dienos ir ne ilgesnis kaip 20 darbo dienų nuo licencijas išduodančios institucijos pranešimo apie įspėjimą apie galimą licencijos galiojimo sustabdymą (toliau – įspėjimas) gavimo dienos, nustačius, kad licencijos turėtojas nesilaiko šio Įstatymo 3426 straipsnio 1 dalies 3 punkte ir (ar) 4 punkte, ir (ar) 5 punkte, ir (ar) 6 punkte, ir (ar) 7 punkte nurodytų licencijuojamos veiklos sąlygų, arba nustačius šio straipsnio 1 dalies 2 punkte nurodytą pažeidimą;
+1) ne trumpesnis kaip 5 darbo dienos ir ne ilgesnis kaip 20 darbo dienų nuo licencijas išduodančios institucijos pranešimo apie įspėjimą apie galimą licencijos galiojimo sustabdymą (toliau – įspėjimas) gavimo dienos, nustačius, kad licencijos turėtojas nesilaiko šio Įstatymo 3426 straipsnio 1 dalies 3 punkte ir (ar) 4 punkte, ir (ar) 5 punkte, ir (ar) 7 punkte nurodytų licencijuojamos veiklos sąlygų, arba nustačius šio straipsnio 1 dalies 2 punkte nurodytą pažeidimą;
+Straipsnio punkto pakeitimai:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
 2) ne trumpesnis kaip vienas mėnuo ir ne ilgesnis kaip 3 mėnesiai nuo licencijas išduodančios institucijos pranešimo apie įspėjimą gavimo dienos, nustačius, kad licencijos turėtojas nesilaiko šio Įstatymo 3426 straipsnio 1 dalies 1 punkte ir (ar) 8 punkte, ir (ar) 9 punkte, ir (ar) 10 punkte, ir (ar) 12 punkte, ir (ar) 13 punkte, ir (ar) 14 punkte, ir (ar) 15 punkte nurodytų licencijuojamos veiklos sąlygų, arba nustačius šio straipsnio 1 dalies 3 punkte nurodytą pažeidimą;
 
@@ -3489,7 +3529,7 @@ INFORMACINĖ SISTEMA
 
 351 straipsnis. Naudojimasis informacine sistema
 
-1. Šio Įstatymo 7, 341, 342, 343, 344, 345, 346, 347, 348, 349, 3412, 3413, 3415, 3416, 3417, 3418, 3419, 3420, 3423, 3425, 3427, 3428, 3429, 3431, 3432, 3435, 3438, 3439 ir 3440 straipsniuose nurodytos procedūros, susijusios su registravimusi, apskaitos vykdymu, ataskaitų teikimu, gaminių ir (ar) pakuočių atliekų sutvarkymą įrodančių dokumentų išrašymu, banko garantijos ir (ar) laidavimo draudimo sutarties pateikimu, gaminių ir (ar) pakuočių atliekų tvarkymo organizavimo licencijavimu, vykdomos naudojantis Vieninga gaminių, pakuočių ir atliekų apskaitos informacine sistema.
+1. Šio Įstatymo 7, 341, 342, 343, 344, 345, 347, 348, 349, 3412, 3413, 3415, 3416, 3417, 3418, 3419, 3423, 3425, 3427, 3428, 3429, 3431, 3432, 3435, 3438, 3439 ir 3440 straipsniuose nurodytos procedūros, susijusios su registravimusi, apskaitos vykdymu, ataskaitų teikimu, gaminių ir (ar) pakuočių atliekų sutvarkymą įrodančių dokumentų išrašymu, banko garantijos ir (ar) laidavimo draudimo sutarties pateikimu, gaminių ir (ar) pakuočių atliekų tvarkymo organizavimo licencijavimu, vykdomos naudojantis Vieninga gaminių, pakuočių ir atliekų apskaitos informacine sistema.
 Straipsnio dalies pakeitimai:
 [Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
