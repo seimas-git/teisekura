@@ -20,7 +20,10 @@ priima šį įstatymą.
 
 2 straipsnis. Pagrindinės šio įstatymo sąvokos
 
-Šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžiamos arba suprantamos Lietuvos Respublikos valstybės iždo įstatyme, Lietuvos Respublikos mokėjimų įstatyme, Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatyme, Lietuvos Respublikos mobilizacijos ir priimančiosios šalies paramos įstatyme, Lietuvos Respublikos krizių valdymo ir civilinės saugos įstatyme, Lietuvos Respublikos gyventojų pajamų mokesčio įstatyme, Lietuvos Respublikos pelno mokesčio įstatyme, Lietuvos Respublikos laikinojo solidarumo įnašo įstatyme ir Lietuvos Respublikos akcizų įstatyme.
+Šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos arba suprantamos Lietuvos Respublikos akcizų įstatyme, Lietuvos Respublikos gyventojų pajamų mokesčio įstatyme, Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatyme, Lietuvos Respublikos krizių valdymo ir civilinės saugos įstatyme, Lietuvos Respublikos laikinojo solidarumo įnašo įstatyme, Lietuvos Respublikos mobilizacijos ir priimančiosios šalies paramos įstatyme, Lietuvos Respublikos mokėjimų įstatyme, Lietuvos Respublikos nekilnojamojo turto mokesčio įstatyme, Lietuvos Respublikos pelno mokesčio įstatyme, Lietuvos Respublikos saugumo įnašo įstatyme ir Lietuvos Respublikos valstybės iždo įstatyme.
+
+Straipsnio pakeitimai:
+[Nr. XV-346](../../pakeitimai/2025/XV-346.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11760
 
 3 straipsnis. Valstybės gynybos fondo statusas ir paskirtis
 
@@ -48,24 +51,31 @@ priima šį įstatymą.
 
 2) fizinių ir juridinių asmenų, kitų organizacijų ir jų padalinių savanoriškos įmokos;
 
-3) 1,9 procento valstybės biudžeto pajamų, gautų iš surinkto pelno mokesčio 2025 metais, 6 procentai – 2026 metais ir vėlesniais metais;
+3) 1,9 procento valstybės biudžeto pajamų, gautų iš surinkto pelno mokesčio 2025 metais, 8 procentai – 2026 metais, 11,2 procento – 2027 metais ir vėlesniais metais;
 
-4) 4,1 procento valstybės biudžeto pajamų, gautų iš akcizų 2025 metais, 7,1 procento – 2026 metais, 7,4 procento – 2027 metais ir vėlesniais metais;
+4) 4,1 procento valstybės biudžeto pajamų, gautų iš akcizų 2025 metais, 8 procentai – 2026 metais, 8,4 procento – 2027 metais ir vėlesniais metais;
 
 5) šio straipsnio 7 dalyje nurodytos pajamos ir kitos teisėtai gautos lėšos;
 
-6) 25 milijonai eurų iš valstybės biudžeto pajamų, gautų iš gyventojų pajamų mokesčio, ta pačia suma sumažinus savivaldybių biudžetams tenkančią pastoviąją gyventojų pajamų mokesčio dalį (procentais) vadovaujantis Lietuvos Respublikos savivaldybių biudžetų pajamų nustatymo metodikos įstatymo nuostatomis. Šios dalies sumažinimas apskaičiuojamas rengiant Lietuvos Respublikos 2025–2027 metų biudžeto patvirtinimo įstatymo projektą ir perskaičiuojamas kiekvienais vėlesniais metais rengiant Lietuvos Respublikos tam tikrų metų biudžeto patvirtinimo įstatymo projektą;
+6) 2 procentai (neatsižvelgiant į šios dalies 8 punkte nurodytas Valstybės gynybos fondo lėšas) valstybės biudžeto ir savivaldybių biudžetų pajamų, gautų iš gyventojų pajamų mokesčio, atėmus pajamas, gautas iš fiksuoto dydžio gyventojų pajamų mokesčio už veiklą, kuria verčiamasi turint verslo liudijimą;
 
-7) valstybės biudžeto pajamų, gautų iš Lietuvos banko pelno įmokos, dalis, viršijanti 14 milijonų eurų.
-TAR pastaba. Įstatymo 4 straipsnio 1 dalies 7 punkte nurodytos Valstybės gynybos fondo lėšos 2025 metais naudojamos vadovaujantis Valstybės gynybos fondo įstatymo 5 straipsnio 3 dalimi.
-Papildyta straipsnio punktu:
-[Nr. XV-154](../../pakeitimai/2025/XV-154.md), 2025-04-10, paskelbta TAR 2025-04-11, i. k. 2025-06428
+7) valstybės biudžeto pajamų, gautų iš Lietuvos banko pelno įmokos, dalis, viršijanti 14 milijonų eurų;
+
+8) 25 milijonai eurų iš valstybės biudžeto pajamų, gautų iš gyventojų pajamų mokesčio, ta pačia suma sumažinus savivaldybių biudžetams tenkančią pastoviąją gyventojų pajamų mokesčio dalį (procentais) vadovaujantis Lietuvos Respublikos savivaldybių biudžetų pajamų nustatymo metodikos įstatymo nuostatomis. Šios dalies sumažinimas apskaičiuojamas rengiant Lietuvos Respublikos 2025–2027 metų biudžeto patvirtinimo įstatymo projektą ir perskaičiuojamas kiekvienais vėlesniais metais rengiant Lietuvos Respublikos tam tikrų metų biudžeto patvirtinimo įstatymo projektą;
+
+9) valstybės biudžeto pajamos, gautos iš saugumo įnašo;
+
+10) valstybės biudžeto pajamos, gautos iš nekilnojamojo turto mokesčio pagal Nekilnojamojo turto mokesčio įstatymo 13 straipsnio 3 dalį.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-346](../../pakeitimai/2025/XV-346.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11760
 
 2. Valstybės gynybos fondo lėšos kaupiamos ir laikomos Krašto apsaugos ministerijos tvarkomoje Valstybės gynybos fondo sąskaitoje, kurią valstybės ižde finansų ministro nustatyta tvarka atidaro ir kurioje esančiomis lėšomis disponuoja Krašto apsaugos ministerija.
 
-3. Šio straipsnio 1 dalies 1, 3, 4–7 punktuose nurodytas lėšas į Valstybės gynybos fondo sąskaitą perveda Lietuvos Respublikos finansų ministerija finansų ministro nustatyta tvarka.
+3. Šio straipsnio 1 dalies 1, 3, 4, 6–10 punktuose nurodytas lėšas į Valstybės gynybos fondo sąskaitą perveda Lietuvos Respublikos finansų ministerija finansų ministro nustatyta tvarka.
 Straipsnio dalies pakeitimai:
 [Nr. XV-154](../../pakeitimai/2025/XV-154.md), 2025-04-10, paskelbta TAR 2025-04-11, i. k. 2025-06428
+[Nr. XV-346](../../pakeitimai/2025/XV-346.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11760
 
 4. Šio straipsnio 1 dalies 2 ir 5 punktuose nurodytos įmokos mokamos ir kitos teisėtai gautos lėšos pervedamos į Valstybės gynybos fondo sąskaitą.
 
@@ -85,11 +95,15 @@ Straipsnio dalies pakeitimai:
 
 4. Valstybės gynybos fondo lėšų kaupimo, skyrimo ir naudojimo tvarka nustatoma Valstybės gynybos fondo nuostatuose.
 
-5. Šio įstatymo 3 straipsnio 1 dalies 4 punkte nurodytų tikslų įgyvendinimas Valstybės gynybos fondo lėšomis finansuojamas iki Laikinojo solidarumo įnašo įstatymo galiojimo pabaigos.
+5. Neteko galios nuo 2026-01-01
+Straipsnio dalies naikinimas:
+[Nr. XV-631](../../pakeitimai/2025/XV-346.md), 2025-12-09, paskelbta TAR 2025-12-11, i. k. 2025-21240
 
 6. Krašto apsaugos ministerija turi teisę disponuojamas Valstybės gynybos fondo lėšas paskirstyti krašto apsaugos sistemos ir kitoms institucijoms, kurios pagal savo veiklos sritį bus atsakingos už šio įstatymo 3 straipsnio 1 dalyje nurodytų tikslų įgyvendinimą.
 
-7. Šio įstatymo 4 straipsnio 1 dalies 6 punkte nurodyta lėšų suma skiriama šio įstatymo 3 straipsnio 1 dalies 5 punkte nurodytai programai įgyvendinti savivaldybėse.
+7. Šio įstatymo 4 straipsnio 1 dalies 8 punkte nurodyta lėšų suma skiriama šio įstatymo 3 straipsnio 1 dalies 5 punkte nurodytai programai įgyvendinti savivaldybėse.
+Straipsnio dalies pakeitimai:
+[Nr. XV-346](../../pakeitimai/2025/XV-346.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11760
 
 6 straipsnis. Valstybės gynybos fondo atskaitomybė
 
@@ -99,7 +113,9 @@ Straipsnio dalies pakeitimai:
 
 7 straipsnis. Valstybės gynybos fondo pabaiga
 
-1. Valstybės gynybos fondas veikia, kol bus įgyvendinti šio įstatymo 3 straipsnio 1 dalyje nurodyti tikslai, išskyrus šio įstatymo 5 straipsnio 5 dalyje nurodytą išimtį.
+1. Valstybės gynybos fondas veikia, kol bus įgyvendinti šio įstatymo 3 straipsnio 1 dalyje nurodyti tikslai.
+Straipsnio dalies pakeitimai:
+[Nr. XV-631](../../pakeitimai/2025/XV-346.md), 2025-12-09, paskelbta TAR 2025-12-11, i. k. 2025-21240
 
 2. Seimas, konstatavęs, kad šio įstatymo 3 straipsnio 1 dalyje nurodyti tikslai yra įgyvendinti, priima sprendimą dėl Valstybės gynybos fondo pabaigos.
 
@@ -117,9 +133,14 @@ Straipsnio dalies pakeitimai:
 
 5. Šis įstatymas taikomas rengiant Lietuvos Respublikos 2025–2027 metų ir vėlesnių metų biudžeto patvirtinimo įstatymų projektus.
 
-6. Šio įstatymo 4 straipsnio 1 dalies 6 punkte nurodyta Valstybės gynybos fondo pajamų suma neįskaičiuojama atliekant pastoviosios gyventojų pajamų mokesčio dalies (procentais) koregavimą dėl Seimo ir (ar) Vyriausybės sprendimų nulemtų savivaldybių pajamų iš gyventojų pajamų mokesčio pokyčių, vadovaujantis Savivaldybių biudžetų pajamų nustatymo metodikos įstatymo nuostatomis.
+6. Šio įstatymo 4 straipsnio 1 dalies 8 punkte nurodyta Valstybės gynybos fondo pajamų suma neįskaičiuojama atliekant pastoviosios gyventojų pajamų mokesčio dalies (procentais) koregavimą dėl Seimo ir (ar) Vyriausybės sprendimų nulemtų savivaldybių pajamų iš gyventojų pajamų mokesčio pokyčių, vadovaujantis Savivaldybių biudžetų pajamų nustatymo metodikos įstatymo nuostatomis.
+Straipsnio dalies pakeitimai:
+[Nr. XV-346](../../pakeitimai/2025/XV-346.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11760
 
-7. Šio įstatymo 4 straipsnio 1 dalies 6 punktas galioja iki 2030 m. gruodžio 31 d.
+7. Šio įstatymo 4 straipsnio 1 dalies 6, 8 ir 10 punktai galioja iki 2030 m. gruodžio 31 d.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-346](../../pakeitimai/2025/XV-346.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11760
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
@@ -131,3 +152,13 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-154](../../pakeitimai/2025/XV-154.md), 2025-04-10, paskelbta TAR 2025-04-11, i. k. 2025-06428
 Lietuvos Respublikos valstybės gynybos fondo įstatymo Nr. XIV-2775 4 straipsnio pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-346](../../pakeitimai/2025/XV-346.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11760
+Lietuvos Respublikos valstybės gynybos fondo įstatymo Nr. XIV-2775 2, 4, 5 ir 8 straipsnių pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-631](../../pakeitimai/2025/XV-346.md), 2025-12-09, paskelbta TAR 2025-12-11, i. k. 2025-21240
+Lietuvos Respublikos valstybės gynybos fondo įstatymo Nr. XIV-2775 5 ir 7 straipsnių pakeitimo įstatymas
