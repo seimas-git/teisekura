@@ -15,7 +15,10 @@ BENDROSIOS NUOSTATOS
 
 1 straipsnis. Įstatymo paskirtis ir taikymas
 
-1. Šis įstatymas nustato saugomų asmenų ir saugomų objektų saugumo užtikrinimo sąlygas ir pagrindus, saugomo asmens statuso įgijimą, saugomų asmenų teises ir pareigas, Lietuvos Respublikos vadovybės apsaugą užtikrinančios valstybės įstaigos – Lietuvos Respublikos vadovybės apsaugos tarnybos – veiklos organizavimo teisinius pagrindus, tikslus ir funkcijas, finansavimą, taip pat asmenų priėmimo į tarnybą Vadovybės apsaugos tarnyboje ir atleidimo iš tarnybos tvarką, Vadovybės apsaugos tarnybos pareigūnų statusą, darbo apmokėjimą, skatinimą, nuobaudas ir atsakomybę, socialines garantijas, kitus tarnybos Vadovybės apsaugos tarnyboje ypatumus ir prievartos naudojimo sąlygas.
+1. Šis įstatymas nustato saugomų asmenų ir saugomų objektų saugumo užtikrinimo sąlygas ir pagrindus, saugomo asmens statuso įgijimą, saugomų asmenų teises ir pareigas, Lietuvos Respublikos vadovybės apsaugą užtikrinančios valstybės įstaigos – Lietuvos Respublikos vadovybės apsaugos tarnybos – veiklos organizavimo teisinius pagrindus, tikslus ir funkcijas, finansavimą, taip pat asmenų priėmimo į tarnybą Vadovybės apsaugos tarnyboje ir atleidimo iš tarnybos tvarką, Vadovybės apsaugos tarnybos pareigūnų statusą, darbo apmokėjimą, skatinimą, nuobaudas ir atsakomybę, socialines garantijas, kitus tarnybos Vadovybės apsaugos tarnyboje ypatumus ir prievartos naudojimo sąlygas, valstybės tarnautojų ir darbuotojų, dirbančių pagal darbo sutartį, priėmimo į pareigas Vadovybės apsaugos tarnyboje ypatumus.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
 2. Lietuvos Respublikos karo policijos įstatyme nustatytais atvejais Karo policijai vykdant saugomų asmenų apsaugą, mutatis mutandis taikomi šio įstatymo 7, 8 straipsniai, 30 straipsnio 6 dalis ir 32 straipsnis.
 
@@ -52,7 +55,9 @@ Straipsnio pakeitimai:
 
 14. Tarnybinis nusižengimas – šiame įstatyme ir kituose teisės aktuose nustatytos Vadovybės apsaugos tarnybos vidaus tvarkos pažeidimas ar pareigūno pareigų neatlikimas dėl paties pareigūno kaltės.
 
-15. Tarnybos pakopa – atsižvelgiant į pareigūno tarnybinės veiklos vertinimą, pagal jo kvalifikaciją, tarnybos patirtį ir tarnybinės veiklos rezultatus nustatoma pareigūno kvalifikacijos pakopa, kuriai priskiriamas konkretus pareiginės algos koeficientas iš atitinkamai pareigybei taikomo pareiginės algos koeficientų intervalo, nustatyto Vadovybės apsaugos tarnybos direktoriaus tvirtinamoje Vadovybės apsaugos tarnybos pareigūnų darbo apmokėjimo sistemoje.
+15. Neteko galios nuo 2026-01-01
+Straipsnio dalies naikinimas:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2412](../../pakeitimai/2023/XIV-1921.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25930
 
@@ -68,9 +73,10 @@ Papildyta straipsnio dalimi:
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-1921](../../pakeitimai/2023/XIV-1921.md), 2023-04-27, paskelbta TAR 2023-05-04, i. k. 2023-08472
 
-20. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos administracinių nusižengimų kodekse, Lietuvos Respublikos baudžiamajame kodekse, Lietuvos Respublikos ginklų ir šaudmenų kontrolės įstatyme, Lietuvos Respublikos sprogmenų apyvartos kontrolės įstatyme, Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatyme ir Lietuvos Respublikos diplomatinės tarnybos įstatyme.
+20. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos administracinių nusižengimų kodekse, Lietuvos Respublikos baudžiamajame kodekse, Lietuvos Respublikos civiliniame kodekse, Lietuvos Respublikos ginklų ir šaudmenų kontrolės įstatyme, Lietuvos Respublikos policijos įstatyme, Lietuvos Respublikos vidaus tarnybos statute, Lietuvos Respublikos sprogmenų apyvartos kontrolės įstatyme, Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatyme ir Lietuvos Respublikos diplomatinės tarnybos įstatyme.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-3142](../../pakeitimai/2024/XIV-3142.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20380
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-1921](../../pakeitimai/2023/XIV-1921.md), 2023-04-27, paskelbta TAR 2023-05-04, i. k. 2023-08472
 
@@ -94,7 +100,9 @@ Saugomų asmenų apsauga vykdoma vadovaujantis Konstitucija, Lietuvos Respubliko
 
 5) skaidrumo – bet kokia pareigūno veikla einant pareigas turi būti vieša, išskyrus įstatymuose nustatytus atvejus;
 
-6) teisingumo – pareigūnas privalo vienodai tarnauti visiems žmonėms, nepaisydamas tautybės, rasės, lyties, kalbos, kilmės, socialinės padėties, religinių įsitikinimų ir politinių pažiūrų; būti teisingas nagrinėdamas prašymus, skundus, pareiškimus, nepiktnaudžiauti jam suteiktomis galiomis; naudoti savo tarnybos laiką efektyviai ir tik tarnybos tikslams;
+6) teisingumo – pareigūnas privalo vienodai tarnauti visiems žmonėms, nepaisydamas tautybės, rasės, lyties, kalbos, kilmės, socialinės padėties, religinių įsitikinimų ir politinių pažiūrų; būti teisingas nagrinėdamas prašymus, skundus, nepiktnaudžiauti jam suteiktomis galiomis; naudoti savo tarnybos laiką efektyviai ir tik tarnybos tikslams;
+Straipsnio punkto pakeitimai:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
 7) teisėtų lūkesčių – preziumuojama, kad asmenys, pasirinkdami tarnybą Vadovybės apsaugos tarnyboje, yra įsitikinę, kad valstybė užtikrins jos pačios nustatytas pareigūnų teises ir socialines garantijas, dėl to pagal šį ir kitus įstatymus pareigūnų teisėtai įgyta teisė į tam tikras socialines garantijas turi būti užtikrinama visą jų tarnybos laiką.
 
@@ -108,7 +116,9 @@ Saugomų asmenų apsauga vykdoma vadovaujantis Konstitucija, Lietuvos Respubliko
 
 5 straipsnis. Lojalumas Lietuvos valstybei
 
-1. Pretenduojantys į tarnybą Vadovybės apsaugos tarnyboje asmenys turi būti lojalūs Lietuvos valstybei.
+1. Pareigūnai ir pretenduojantys į tarnybą Vadovybės apsaugos tarnyboje asmenys turi būti lojalūs Lietuvos valstybei.
+Straipsnio dalies pakeitimai:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
 2. Asmuo nelaikomas lojaliu Lietuvos valstybei, jeigu jis:
 
@@ -191,9 +201,14 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1181](../../pakeitimai/2022/XIV-1181.md), 2022-06-28, paskelbta TAR 2022-07-07, i. k. 2022-14911
 
-3. Vadovybės apsaugos tarnyba, užtikrindama saugomų asmenų ir saugomų objektų saugumą, saugomuose objektuose, išskyrus oro uostus, nustato specialų režimą. Apie saugomame objekte nustatytą specialų režimą Vadovybės apsaugos tarnyba praneša saugomo objekto administracijai. Oro uostuose specialus režimas nustatomas suderinus su oro uosto administracija, atstovybėse – suderinus su Lietuvos Respublikos užsienio reikalų ministerija.
+3. Vadovybės apsaugos tarnyba, užtikrindama saugomų asmenų ir saugomų objektų saugumą, saugomuose objektuose, išskyrus oro uostus, nustato specialųjį apsaugos režimą. Apie saugomame objekte nustatytą specialųjį apsaugos režimą Vadovybės apsaugos tarnyba praneša saugomo objekto administracijai. Oro uostuose specialusis apsaugos režimas nustatomas suderinus su oro uosto administracija, atstovybėse – suderinus su Lietuvos Respublikos užsienio reikalų ministerija.
+Straipsnio dalies pakeitimai:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
-4. Specialus režimas užtikrinamas šiomis priemonėmis:
+4. Specialusis apsaugos režimas užtikrinamas šiomis priemonėmis:
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
 1) fizine apsauga;
 
@@ -219,7 +234,9 @@ Straipsnio dalies pakeitimai:
 
 2) Vadovybės apsaugos tarnybos direktoriaus sprendimu saugomų objektų apsaugos zonose gali būti įrengta atitvarų, užtvarų ir kitų konstrukcijų, skirtų transporto priemonėms sustabdyti ir (ar) transporto priemonių privažiavimui prie saugomų objektų apriboti;
 
-3) Vadovybės apsaugos tarnybos pasiūlymu Lietuvos Respublikos aviacijos įstatymo nustatyta tvarka oro erdvės dalys virš saugomų objektų apsaugos zonų gali būti paskelbtos draudžiamomis, ribojamomis arba pavojingomis civilinei aviacijai zonomis, kuriose taikomos specialios procedūros.
+3) Vadovybės apsaugos tarnybos pasiūlymu Lietuvos Respublikos aviacijos įstatymo nustatyta tvarka oro erdvės dalys virš saugomų objektų apsaugos zonų gali būti paskelbtos draudžiamosiomis, ribojamosiomis arba pavojingosiomis zonomis, kuriose taikomos specialios procedūros.
+Straipsnio punkto pakeitimai:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
 3. Valstybinė žemė, esanti Respublikos Prezidento ir Ministro Pirmininko rezidencijų pastatų su jiems priskirtais žemės sklypais ir priklausiniais apsaugai užtikrinti nustatytose šių saugomų objektų apsaugos zonose, perduodama neatlygintinai naudotis Vadovybės apsaugos tarnybai Lietuvos Respublikos žemės įstatymo nustatyta tvarka, išskyrus žemės sklypus ar jų dalis, kurie reikalingi kitiems asmenims priklausantiems statiniams ar įrenginiams eksploatuoti.
 
@@ -230,7 +247,9 @@ VADOVYBĖS APSAUGOS TARNYBOS VEIKLOS ORGANIZAVIMAS
 
 1. Vadovybės apsaugos tarnyba yra iš valstybės biudžeto asignavimų išlaikoma biudžetinė įstaiga, veikianti pagal šį įstatymą ir kitus Lietuvos Respublikos įstatymus, savo nuostatus.
 
-2. Vadovybės apsaugos tarnyba turi sąskaitą banke ir antspaudą su Lietuvos valstybės herbu ir savo pavadinimu.
+2. Vadovybės apsaugos tarnyba turi sąskaitą valstybės ižde ir antspaudą su Lietuvos valstybės herbu ir savo pavadinimu.
+Straipsnio dalies pakeitimai:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
 3. Vadovybės apsaugos tarnybos nuostatus tvirtina Vyriausybė.
 
@@ -254,13 +273,19 @@ Vadovybės apsaugos tarnyba, įgyvendindama jai pavestus uždavinius, atlieka š
 
 4) saugo vadovybę nuo neteisėto informacijos rinkimo techninėmis priemonėmis;
 
-5) nustato ir užtikrina specialų režimą saugomuose objektuose;
+5) nustato ir užtikrina specialųjį apsaugos režimą saugomuose objektuose;
+Straipsnio punkto pakeitimai:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
-6) už Lietuvos Respublikos ribų vykdo vadovybės fizinę apsaugą. Vadovybės apsaugos už Lietuvos Respublikos ribų pagrindus nustato tarptautinės teisės aktai;
+6) už Lietuvos Respublikos ribų vykdo saugomų asmenų fizinę apsaugą. Saugomų asmenų apsaugos už Lietuvos Respublikos ribų pagrindus nustato tarptautinės teisės aktai;
+Straipsnio punkto pakeitimai:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
 7) Lietuvos Respublikos kriminalinės žvalgybos įstatymo nustatyta tvarka ir Vyriausybės nustatytu mastu vykdo kriminalinę žvalgybą;
 
-8) kontroliuodama asmenų, kurie turi su savimi ginklų, šaunamųjų ginklų dalių ir (ar) šaudmenų, patekimą į saugomus objektus, sudaro sąlygas ginklus, šaunamųjų ginklų dalis ir (ar) šaudmenis Vadovybės apsaugos tarnybos direktoriaus nustatyta tvarka palikti laikinai saugoti asmens buvimo saugomame objekte laikotarpiu;
+8) kontroliuoja asmenų, kurie turi su savimi ginklų, šaunamųjų ginklų dalių ir (ar) šaudmenų, patekimą į saugomus objektus. Ginklų, šaunamųjų ginklų dalių ir (ar) šaudmenų, kuriuos su savimi turi asmenys, patenkantys į saugomus objektus, palikimo laikinai saugoti asmens buvimo saugomame objekte laikotarpiu sąlygas ir tvarką nustato Vadovybės apsaugos tarnybos direktorius;
+Straipsnio punkto pakeitimai:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
 9) įvedus karo padėtį ar ginkluotos gynybos nuo agresijos (karo) metu, būdama priskirta ginkluotosioms pajėgoms, gina valstybę;
 
@@ -268,7 +293,13 @@ Vadovybės apsaugos tarnyba, įgyvendindama jai pavestus uždavinius, atlieka š
 
 11) saugo atstovybių patalpas arba pastatus ir pastatų teritoriją bei jose esantį turtą;
 
-12) kitas teisės aktuose nustatytas funkcijas.
+12) Vadovybės apsaugos tarnybos direktoriaus nustatyta tvarka atlieka grėsmių saugomiems asmenims ir renginiams, kuriuose saugomi asmenys planuoja dalyvauti, vertinimą, taip pat asmenų destruktyvaus elgesio rizikos vertinimą ir valdymą. Informaciją apie nustatytus rizikos veiksnius perduoda suinteresuotoms institucijoms;
+Papildyta straipsnio punktu:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
+
+13) kitas teisės aktuose nustatytas funkcijas.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
 14 straipsnis. Vadovybės apsaugos tarnybos teisės
 
@@ -282,7 +313,9 @@ Vadovybės apsaugos tarnyba turi teisę:
 
 4) nustatyta tvarka rengti ir teikti Vyriausybei įstatymų ir kitų teisės aktų projektus;
 
-5) vykdyti saugomų asmenų ir saugomų objektų saugumui užtikrinti reikalingą pagalbinę veiklą – organizuoti ir atlikti patalpų, pastatų ir teritorijos priežiūrą ir tvarkymą, techninių sistemų ir transporto priežiūrą, maitinimą, kitą administracinę, materialinio ir techninio aprūpinimo veiklą, tam naudodama vidinius žmogiškuosius išteklius ir valstybės biudžeto lėšas;
+5) vykdyti saugomų asmenų ir saugomų objektų saugumui užtikrinti reikalingą pagalbinę veiklą – nuomotis patalpas ir (ar) žemės sklypus, organizuoti ir atlikti patalpų, pastatų ir teritorijos priežiūrą ir tvarkymą, techninių sistemų ir transporto priežiūrą, maitinimą, kitą administracinę, materialinio ir techninio aprūpinimo veiklą, tam naudodama vidinius žmogiškuosius išteklius ir valstybės biudžeto lėšas;
+Straipsnio punkto pakeitimai:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
 6) įsigyti šaunamųjų ginklų, sprogstamųjų medžiagų ir užtaisų;
 
@@ -296,11 +329,16 @@ Vadovybės apsaugos tarnyba turi teisę:
 
 11) prireikus pasitelkti Lietuvos Respublikos vidaus reikalų ministro valdymo srities statutines įstaigas, kitas tarnybas ir institucijas savo tikslams įgyvendinti, kai tam nepakanka ar nėra tinkamų Vadovybės apsaugos tarnybos pajėgų. Vadovybės apsaugos tarnyba vadovauja pasitelktoms pajėgoms ir koordinuoja jų darbą. Vidaus reikalų ministro valdymo srities statutinių įstaigų pareigūnų pasitelkimo tvarką nustato Vyriausybė ar jos įgaliota institucija;
 
-12) siųsti pareigūnus jų rašytiniu sutikimu saugoti atstovybių.
+12) siųsti pareigūnus šio įstatymo 57 straipsnyje nurodyta tvarka saugoti atstovybių.
+Straipsnio punkto pakeitimai:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
 15 straipsnis. Informacijos teikimas Vadovybės apsaugos tarnybai
 
-1. Valstybės ir savivaldybių institucijos, įstaigos ir įmonės, kiti juridiniai asmenys privalo Vadovybės apsaugos tarnybos prašymu arba pagal duomenų teikimo ar bendradarbiavimo sutartis Vadovybės apsaugos tarnybai teikti šio įstatymo 13 straipsnyje nurodytoms funkcijoms atlikti reikalingus tvarkomų valstybės registrų (kadastrų) ir žinybinių registrų, klasifikatorių, informacinių sistemų ir duomenų rinkmenų duomenis, dokumentus ar dokumentų nuorašus. Privatiesiems juridiniams asmenims dokumentų kopijų darymo išlaidas apmoka Vadovybės apsaugos tarnyba.
+1. Valstybės ir savivaldybių institucijos, įstaigos ir įmonės, kiti juridiniai asmenys privalo Vadovybės apsaugos tarnybos prašymu arba pagal duomenų teikimo ar bendradarbiavimo sutartis Vadovybės apsaugos tarnybai teikti šio įstatymo 13 straipsnyje nurodytoms funkcijoms atlikti reikalingus tvarkomų klasifikatorių, informacinių sistemų duomenis, dokumentus ar dokumentų nuorašus. Privatiesiems juridiniams asmenims dokumentų kopijų darymo išlaidas apmoka Vadovybės apsaugos tarnyba.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
 2. Lietuvos Respublikos teisėsaugos ir žvalgybos institucijos, kitos valstybės ir savivaldybių institucijos ir įstaigos, gavusios informacijos apie grėsmę saugomų asmenų ir saugomų objektų saugumui, privalo nedelsdamos apie tai pranešti Vadovybės apsaugos tarnybai.
 
@@ -308,11 +346,15 @@ Vadovybės apsaugos tarnyba turi teisę:
 
 16 straipsnis. Duomenų tvarkymas Vadovybės apsaugos tarnyboje
 
-1. Šio įstatymo 13 straipsnyje nurodytoms Vadovybės apsaugos tarnybos funkcijoms atlikti reikalingi duomenys tvarkomi Vadovybės apsaugos tarnybos žinybiniuose registruose ir valstybės informacinėse sistemose, o įstatymų nustatytais atvejais – valstybės registruose.
+1. Šio įstatymo 13 straipsnyje nurodytoms Vadovybės apsaugos tarnybos funkcijoms atlikti reikalingi duomenys tvarkomi Vadovybės apsaugos tarnybos tvarkomose informacinėse sistemose.
+Straipsnio dalies pakeitimai:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
 2. Europos Sąjungos teisės aktų, Lietuvos Respublikos tarptautinių sutarčių, Lietuvos Respublikos įstatymų ir kitų teisės aktų nustatyta tvarka Vadovybės apsaugos tarnyba teikia tvarkomus duomenis užsienio valstybių teisėsaugos institucijoms, Europos Sąjungos institucijoms ir tarptautinėms organizacijoms nusikalstamų veikų atskleidimo, tyrimo ir prevencijos, viešosios tvarkos užtikrinimo tikslais.
 
-3. Asmens prašymu Vadovybės apsaugos tarnyba privalo įstatymų nustatyta tvarka pateikti tvarkomuose žinybiniuose registruose ir valstybės informacinėse sistemose turimus duomenis apie šį asmenį. Apie pradėtus tvarkyti duomenis ar duomenų teikimą tretiesiems asmenims Vadovybės apsaugos tarnybos iniciatyva duomenų subjektai neinformuojami, išskyrus Vadovybės apsaugos tarnybos veiklą reglamentuojančiuose teisės aktuose nustatytus atvejus. Draudžiama iš Vadovybės apsaugos tarnybos tvarkomų žinybinių registrų, informacinių sistemų ir duomenų rinkmenų teikti asmenims informaciją apie kitus asmenis, jeigu įstatymuose nenustatyta kitaip.
+3. Asmens prašymu Vadovybės apsaugos tarnyba privalo įstatymų nustatyta tvarka pateikti informacinėse sistemose turimus duomenis apie šį asmenį. Apie pradėtus tvarkyti duomenis ar duomenų teikimą tretiesiems asmenims Vadovybės apsaugos tarnybos iniciatyva duomenų subjektai neinformuojami, išskyrus Vadovybės apsaugos tarnybos veiklą reglamentuojančiuose teisės aktuose nustatytus atvejus. Draudžiama iš Vadovybės apsaugos tarnybos tvarkomų informacinių sistemų teikti asmenims informaciją apie kitus asmenis, jeigu įstatymuose nenustatyta kitaip.
+Straipsnio dalies pakeitimai:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
 17 straipsnis. Vadovybės apsaugos tarnybos struktūra ir personalas
 
@@ -337,9 +379,10 @@ Straipsnio pakeitimai:
 
 6. Vadovybės apsaugos tarnybos direktoriaus pavaduotojų įgaliojimų trukmė yra susieta su Vadovybės apsaugos tarnybos direktoriaus įgaliojimų trukme. Nutrūkus Vadovybės apsaugos tarnybos direktoriaus įgaliojimams, Vadovybės apsaugos tarnybos direktoriaus pavaduotojai pareigas eina tol, kol Vadovybės apsaugos tarnybos direktoriaus pavaduotojai bus paskirti šio įstatymo nustatyta tvarka.
 
-7. Asmenys, kurie iki paskyrimo į Vadovybės apsaugos tarnybos direktoriaus ar Vadovybės apsaugos tarnybos direktoriaus pavaduotojo pareigas ėjo pareigūno pareigas, pasibaigus Vadovybės apsaugos tarnybos direktoriaus kadencijai ar Vadovybės apsaugos tarnybos direktoriaus pavaduotojų tarnybos einant šias pareigas laikotarpiui, jų rašytiniu sutikimu be atrankos gali būti paskirti į laisvas pareigūno pareigas, kurias ėjo iki paskyrimo į Vadovybės apsaugos tarnybos direktoriaus ar Vadovybės apsaugos tarnybos direktoriaus pavaduotojo pareigas ir kurioms netaikoma kadencija, o kai šių pareigų nėra, – į kitas lygiavertes ar žemesnes pareigūno pareigas Vadovybės apsaugos tarnyboje, kurioms netaikoma kadencija. Pareigūnui, paskirtam į laisvas pareigūno pareigas, kurias jis ėjo iki paskyrimo į Vadovybės apsaugos tarnybos direktoriaus ar Vadovybės apsaugos tarnybos direktoriaus pavaduotojo pareigas, o kai tokių pareigų nėra, paskirtam į kitas lygiavertes ar žemesnes pareigūno pareigas, nustatoma pareiginė alga pagal Vadovybės apsaugos tarnybos direktoriaus tvirtinamoje Vadovybės apsaugos tarnybos pareigūnų darbo apmokėjimo sistemoje (toliau – pareigūnų darbo apmokėjimo sistema) šiai pareigybei nustatytą aukščiausios tarnybos pakopos pareiginės algos koeficientą. Jeigu šioje dalyje nurodyti asmenys nesutinka būti paskirti į kitas pareigūno pareigas, jie atleidžiami iš tarnybos vadovaujantis šio įstatymo 60 straipsnio 17 punktu.
+7. Asmenys, kurie iki paskyrimo į Vadovybės apsaugos tarnybos direktoriaus ar Vadovybės apsaugos tarnybos direktoriaus pavaduotojo pareigas ėjo pareigūno pareigas, pasibaigus Vadovybės apsaugos tarnybos direktoriaus kadencijai ar Vadovybės apsaugos tarnybos direktoriaus pavaduotojų tarnybos einant šias pareigas laikotarpiui, jų rašytiniu sutikimu be atrankos gali būti paskirti į laisvas pareigūno pareigas, kurias ėjo iki paskyrimo į Vadovybės apsaugos tarnybos direktoriaus ar Vadovybės apsaugos tarnybos direktoriaus pavaduotojo pareigas ir kurioms netaikoma kadencija, o kai šių pareigų nėra, – į kitas lygiavertes ar žemesnes pareigūno pareigas Vadovybės apsaugos tarnyboje, kurioms netaikoma kadencija. Pareigūnui, paskirtam į laisvas pareigūno pareigas, kurias jis ėjo iki paskyrimo į Vadovybės apsaugos tarnybos direktoriaus ar Vadovybės apsaugos tarnybos direktoriaus pavaduotojo pareigas, o kai tokių pareigų nėra, paskirtam į kitas lygiavertes ar žemesnes pareigūno pareigas, nustatomas didžiausias pareiginės algos koeficientas iš Vadovybės apsaugos tarnybos direktoriaus tvirtinamoje Vadovybės apsaugos tarnybos pareigūnų darbo apmokėjimo sistemoje (toliau – pareigūnų darbo apmokėjimo sistema) tai pareigybei nustatyto pareiginės algos koeficientų intervalo. Jeigu šioje dalyje nurodyti asmenys nesutinka būti paskirti į kitas pareigūno pareigas, jie atleidžiami iš tarnybos vadovaujantis šio įstatymo 60 straipsnio 17 punktu.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2412](../../pakeitimai/2023/XIV-1921.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25930
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
 8. Visais šiame įstatyme nustatytais atvejais sprendimus dėl Vadovybės apsaugos tarnybos direktoriaus tarnybos santykių (išskyrus sprendimus dėl skyrimo į pareigas ir atleidimo iš pareigų) priima Ministras Pirmininkas.
 
@@ -358,7 +401,9 @@ PRIĖMIMAS Į TARNYBĄ VADOVYBĖS APSAUGOS TARNYBOJE
 
 2) būti nepriekaištingos reputacijos;
 
-3) būti ne jaunesnis kaip 18 metų ir ne vyresnis kaip 50 metų;
+3) būti ne jaunesnis kaip 18 metų ir ne vyresnis kaip 60 metų;
+Straipsnio punkto pakeitimai:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
 4) turėti siekiamoms pareigoms eiti nustatytą išsilavinimą;
 
@@ -366,7 +411,9 @@ PRIĖMIMAS Į TARNYBĄ VADOVYBĖS APSAUGOS TARNYBOJE
 
 6) atitikti Vadovybės apsaugos tarnybos direktoriaus nustatytus fizinio pasirengimo ir kitus specialiuosius reikalavimus;
 
-7) atitikti teisės aktuose nustatytus reikalavimus, būtinus išduodant leidimą dirbti ar susipažinti su įslaptinta informacija, kai pareigos susijusios su įslaptintos informacijos naudojimu;
+7) atitikti teisės aktuose nustatytus reikalavimus, būtinus išduodant leidimą dirbti ar susipažinti su įslaptinta informacija arba suteikiant teisę dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, kai pareigos susijusios su įslaptintos informacijos naudojimu ir kai pareigybės aprašyme nustatytas toks reikalavimas;
+Straipsnio punkto pakeitimai:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
 8) būti lojalus Lietuvos valstybei.
 
@@ -380,17 +427,20 @@ PRIĖMIMAS Į TARNYBĄ VADOVYBĖS APSAUGOS TARNYBOJE
 Straipsnio punkto pakeitimai:
 [Nr. XIII-3404](../../pakeitimai/2020/XIII-3404.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24563
 
-31) šio įstatymo 66 straipsnio 1 dalyje arba Lietuvos Respublikos vidaus tarnybos statute nustatytais atvejais buvo pripažintas padariusiu tarnybinį nusižengimą, už kurį turėtų būti skirta tarnybinė nuobauda – atleidimas iš pareigų (tarnybos), arba buvo pripažintas pažeminusiu pareigūno vardą, arba Lietuvos Respublikos valstybės tarnybos įstatyme nustatytu atveju buvo pripažintas padariusiu tarnybinį nusižengimą, už kurį turėtų būti skirta tarnybinė nuobauda – atleidimas iš pareigų, ir nuo šio pripažinimo dienos nepraėjo 5 metai;
+31) šio įstatymo 66 straipsnio 1 dalyje arba Vidaus tarnybos statute nustatytais atvejais buvo pripažintas padariusiu tarnybinį nusižengimą, už kurį turėtų būti skirta tarnybinė nuobauda – atleidimas iš pareigų (tarnybos), arba buvo pripažintas pažeminusiu pareigūno vardą, arba Lietuvos Respublikos valstybės tarnybos įstatyme nustatytu atveju buvo pripažintas padariusiu tarnybinį nusižengimą, už kurį turėtų būti skirta tarnybinė nuobauda – atleidimas iš pareigų, ir nuo šio pripažinimo dienos nepraėjo 5 metai;
 Papildyta straipsnio punktu:
 [Nr. XIII-3404](../../pakeitimai/2020/XIII-3404.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24563
+Straipsnio punkto pakeitimai:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
 4) yra ar buvo įstatymų nustatyta tvarka uždraustos organizacijos narys ir nuo šios narystės pabaigos nepraėjo 3 metai;
 
 5) jo elgesys ar veikla nesuderinama su Vadovybės apsaugos tarnybos pareigūnų etikos kodekso reikalavimais.
 
-4. Siekiant nustatyti, ar nėra šio straipsnio 3 dalyje nurodytų aplinkybių, pretendentas į pareigūno pareigas arba Vadovybės apsaugos tarnybos rezervą tikrinamas valstybės informacinėse sistemose ir registruose (prireikus – ir kriminalinės žvalgybos subjektų informacinėse sistemose).
+4. Siekiant nustatyti, ar nėra šio straipsnio 3 dalyje nurodytų aplinkybių, pretendentas į pareigūno pareigas arba Vadovybės apsaugos tarnybos rezervą tikrinamas, o pareigūnas, siekiantis būti perkeltas į kitas pareigas, gali būti tikrinamas informacinėse sistemose (prireikus – ir kriminalinės žvalgybos subjektų informacinėse sistemose).
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1921](../../pakeitimai/2023/XIV-1921.md), 2023-04-27, paskelbta TAR 2023-05-04, i. k. 2023-08472
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
 5. Pretendentams į pareigūnų pareigas keliami šie išsilavinimo reikalavimai:
 
@@ -421,9 +471,17 @@ Straipsnio punkto pakeitimai:
 
 5) kurių sutuoktiniai, sugyventiniai (partneriai), artimieji giminaičiai (artimaisiais giminaičiais laikomi tiesiosios linijos giminaičiai iki antrojo laipsnio imtinai (tėvai (įtėviai) ir vaikai (įvaikiai), seneliai ir vaikaičiai) ir šoninės linijos antrojo laipsnio giminaičiai (broliai (įbroliai) ir seserys (įseserės), svainystės ryšiais (svainystė yra santykis tarp vieno sutuoktinio ir antro sutuoktinio giminaičių (posūnio, podukros, patėvio, pamotės, uošvės, uošvio, žento, marčios) bei tarp abiejų sutuoktinių giminaičių (vyro brolio (įbrolio) ar sesers (įseserės) ir žmonos brolio (įbrolio) ar sesers (įseserės), vyro tėvo (įtėvio) ar motinos (įmotės) ir žmonos tėvo (įtėvio) ar motinos (įmotės) su jais susiję asmenys tarnauja Vadovybės apsaugos tarnyboje ir su kuriais būtų tiesioginio pavaldumo ryšys;
 
-6) nelojalūs Lietuvos valstybei.
+6) nelojalūs Lietuvos valstybei;
+
+7) kurie yra įtariami arba kaltinami nusikalstamos veikos padarymu.
+Papildyta straipsnio punktu:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
 2. Pareigūnams taikomi ir kiti apribojimai, nustatyti Lietuvos Respublikos valstybės ir tarnybos paslapčių įstatyme.
+
+3. Siekiant nustatyti, ar nėra šiame straipsnyje nurodytų aplinkybių, pretendentas į pareigūno pareigas gali būti tikrinamas informacinėse sistemose (prireikus – ir kriminalinės žvalgybos subjektų informacinėse sistemose).
+Papildyta straipsnio dalimi:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
 21 straipsnis. Atrankos į pareigūnų pareigas Vadovybės apsaugos tarnyboje tvarka
 
@@ -470,12 +528,18 @@ Tepadeda man Dievas.“
 
 5. Išbandymo laikotarpiu Vadovybės apsaugos tarnybos direktorius, pripažinęs, kad pareigūno išbandymo rezultatai yra nepatenkinami, iki išbandymo termino pabaigos turi teisę nutraukti su pareigūnu sudarytą pareigūno tarnybos sutartį ir atleisti jį iš tarnybos, apie tai raštu įspėjęs pareigūną prieš 3 darbo dienas, ir nemokėti išeitinės išmokos. Pareigūnas išbandymo laikotarpiu turi teisę nutraukti tarnybą savo noru, Vadovybės apsaugos tarnybos direktoriui pateikęs rašytinį prašymą ne vėliau kaip prieš 3 darbo dienas. Šis prašymas gali būti atšauktas ne vėliau kaip kitą darbo dieną po pateikimo.
 
-6. Karjeros valstybės tarnautojai ir laikinieji valstybės tarnautojai į pareigas Vadovybės apsaugos tarnyboje skiriami Valstybės tarnybos įstatymo nustatyta tvarka. Karjeros valstybės tarnautojams ir laikiniesiems valstybės tarnautojams, siekiantiems tarnauti ir tarnaujantiems Vadovybės apsaugos tarnyboje, taikomos šio įstatymo 19 straipsnio 3 dalies 5 punkto ir 4 dalies ir 20 straipsnio 1 dalies 5 punkto nuostatos.
+6. Karjeros valstybės tarnautojai ir laikinieji valstybės tarnautojai į pareigas Vadovybės apsaugos tarnyboje priimami Valstybės tarnybos įstatymo nustatyta tvarka. Karjeros valstybės tarnautojams ir laikiniesiems valstybės tarnautojams, siekiantiems tarnauti ir tarnaujantiems Vadovybės apsaugos tarnyboje, taikomos šio įstatymo 5 straipsnio ir 20 straipsnio 1 dalies 5 punkto nuostatos.
+TAR pastaba. Karjeros valstybės tarnautojams ir laikiniesiems valstybės tarnautojams, kurie priimti į pareigas Vadovybės apsaugos tarnyboje iki 2025 m. gruodžio 31 d., šio įstatymo 23 straipsnio 6 dalies nuostatos (dėl Vadovybės apsaugos įstatymo 5 straipsnio nuostatų) taikomos tik tada, kai esama faktų ar aplinkybių, atsiradusių įsigaliojus 2025-12-23 įstatymui XV-718 (2026-01-01).
 Straipsnio dalies pakeitimai:
 [Nr. XIII-3404](../../pakeitimai/2020/XIII-3404.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24563
 [Nr. XIV-2412](../../pakeitimai/2023/XIV-1921.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25930
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
-7. Darbo sutartys su darbuotojais sudaromos Darbo kodekso nustatyta tvarka.
+7. Darbo sutartys su darbuotojais sudaromos Lietuvos Respublikos darbo kodekso nustatyta tvarka. Darbuotojams, siekiantiems dirbti ar dirbantiems pagal darbo sutartį Vadovybės apsaugos tarnyboje, taikomos šio įstatymo 5 straipsnio, 19 straipsnio 3 dalies 1 punkto ir 4 dalies, 20 straipsnio 1 dalies 5 punkto nuostatos – jų neatitinkantys darbuotojai atleidžiami.
+TAR pastaba.
+Pagal darbo sutartį dirbantiems darbuotojams, Vadovybės apsaugos tarnyboje pradėjusiems dirbti iki 2025 m. gruodžio 31 d., šio įstatymo 23 straipsnio 7 dalies nuostatos (dėl Vadovybės apsaugos įstatymo 5 straipsnio, 19 straipsnio 3 dalies 1 punkto ir 4 dalies, 20 straipsnio 1 dalies 5 punkto nuostatų) taikomos tik tada, kai esama faktų ar aplinkybių, atsiradusių įsigaliojus 2025-12-23 įstatymui XV-718 (2026-01-01).
+Straipsnio dalies pakeitimai:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
 24 straipsnis. Tarnybiniai pažymėjimai ir tarnybiniai ženklai
 
@@ -519,7 +583,9 @@ PAREIGŪNŲ TEISĖS IR PAREIGOS
 
 3) naudotis fiziniams ar juridiniams asmenims priklausančiomis ryšių priemonėmis, kai būtina užtikrinti svarbios informacijos perdavimą. Ryšių priemonės savininko reikalavimu Vadovybės apsaugos tarnyba teisės aktų nustatyta tvarka turi atlyginti išlaidas ir (ar) padarytus nuostolius;
 
-4) kreiptis į policiją, kad būtų apribotas arba uždraustas transporto ar pėsčiųjų eismas, siekiant užtikrinti saugomų asmenų ir (ar) saugomų objektų saugumą;
+4) apriboti transporto ar (ir) pėsčiųjų eismą arba kreiptis į policiją, kad būtų apribotas arba uždraustas transporto ar pėsčiųjų eismas, siekiant užtikrinti saugomų asmenų ir (ar) saugomų objektų saugumą;
+Straipsnio punkto pakeitimai:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
 5) teisės aktų nustatyta tvarka gauti iš valstybės ar savivaldybių institucijų, įstaigų, įmonių, kitų juridinių ir fizinių asmenų informaciją, būtiną Vadovybės apsaugos tarnybos funkcijoms atlikti;
 
@@ -531,7 +597,9 @@ PAREIGŪNŲ TEISĖS IR PAREIGOS
 
 9) persekiodami asmenis, įtariamus neteisėtos veikos prieš saugomus asmenis ir (ar) saugomus objektus padarymu, veždami saugomą ar kitą asmenį, kuriam būtina neatidėliotina medicinos pagalba, į sveikatos priežiūros įstaigą ar kitais neatidėliotinais atvejais, nekliudomai naudotis transporto priemonėmis, priklausančiomis fiziniams ar juridiniams asmenims. Transporto priemonės savininko reikalavimu Vadovybės apsaugos tarnyba teisės aktų nustatyta tvarka turi atlyginti išlaidas ir (ar) padarytus nuostolius;
 
-10) užtikrindami specialų režimą saugomuose objektuose, iš fizinių ar juridinių asmenų teisės aktų nustatyta tvarka paimti ir perduoti policijai šaunamuosius ginklus, šaudmenis, sprogmenis, sprogstamąsias, narkotines ir kitas medžiagas, priemones ar daiktus, kuriems reikalingas leidimas arba kurių laikymą ar naudojimą draudžia įstatymai, jeigu yra pažeistos jų laikymo ar naudojimo taisyklės;
+10) užtikrindami specialųjį apsaugos režimą saugomuose objektuose, iš fizinių ar juridinių asmenų teisės aktų nustatyta tvarka paimti ir perduoti policijai šaunamuosius ginklus, šaudmenis, sprogmenis, sprogstamąsias, narkotines ir kitas medžiagas, priemones ar daiktus, kuriems reikalingas leidimas arba kurių laikymą ar naudojimą draudžia įstatymai, jeigu yra pažeistos jų laikymo ar naudojimo taisyklės;
+Straipsnio punkto pakeitimai:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
 11) apriboti asmenų, kurie turi su savimi ginklų, šaunamųjų ginklų dalių ir (ar) šaudmenų, ar kitų asmenų, kurie gali kelti grėsmę, patekimą į saugomus objektus;
 
@@ -551,11 +619,21 @@ PAREIGŪNŲ TEISĖS IR PAREIGOS
 
 19) užtikrindami saugomo asmens saugumą, reikalauti iš asmenų nesiartinti prie saugomo asmens nurodytu atstumu;
 
-20) pagal kompetenciją vykdyti kriminalinę žvalgybą;
+20) kai yra pakankamas pagrindas manyti, kad gali kilti grėsmė saugomo asmens ir (ar) saugomo objekto saugumui, tikrinti ir apžiūrėti asmenis ir jų turimus daiktus, bagažą;
+Papildyta straipsnio punktu:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
-21) būti profesinių sąjungų nariais;
+21) pagal kompetenciją vykdyti kriminalinę žvalgybą;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
-22) kitas įstatymų suteiktas teises.
+22) būti profesinių sąjungų nariais;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
+
+23) kitas įstatymų suteiktas teises.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
 28 straipsnis. Oficialaus įspėjimo taikymas
 
@@ -686,25 +764,13 @@ Pareigūnų tarnybiniai rangai (nuo aukščiausiojo iki žemiausiojo) yra šie:
 
 9) devintasis tarnybinis rangas.
 
-35 straipsnis. Tarnybos pakopos
+35 straipsnis. Neteko galios nuo 2026-01-01
+Straipsnio naikinimas:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
-Tarnybos pakopos (nuo aukščiausiosios iki žemiausiosios) yra šios:
+36 straipsnis. Pareigūnų pareigybių ir tarnybinių rangų derinimas
 
-1) šeštoji;
-
-2) penktoji;
-
-3) ketvirtoji;
-
-4) trečioji;
-
-5) antroji;
-
-6) pirmoji.
-
-36 straipsnis. Pareigūnų pareigybių, tarnybinių rangų ir tarnybos pakopų derinimas
-
-1. Į pareigas skiriantis subjektas, išskyrus šio įstatymo 18 straipsnio 8 ir 9 dalyse numatytus atvejus, pareigūnui suteikia jo pareigybę atitinkantį tarnybinį rangą:
+Į pareigas skiriantis subjektas, išskyrus šio įstatymo 18 straipsnio 8 ir 9 dalyse numatytus atvejus, pareigūnui suteikia jo pareigybę atitinkantį tarnybinį rangą:
 
 1) Vadovybės apsaugos tarnybos direktoriui – pirmąjį tarnybinį rangą;
 
@@ -724,26 +790,8 @@ Tarnybos pakopos (nuo aukščiausiosios iki žemiausiosios) yra šios:
 
 9) jaunesniesiems agentams – devintąjį tarnybinį rangą.
 
-Straipsnio dalies pakeitimai:
-[Nr. XIII-3404](../../pakeitimai/2020/XIII-3404.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24563
-
-2. Pareigūnui, skiriamam į pareigas Vadovybės apsaugos tarnyboje, nustatoma pirmoji tarnybos pakopa. Atsižvelgiant į pareigūno kvalifikaciją, profesinio pasirengimo lygį ir ankstesnės tarnybinės ar profesinės veiklos rezultatus, Vadovybės apsaugos tarnybos direktoriaus nustatyta tvarka pirmą kartą į pareigas Vadovybės apsaugos tarnyboje skiriamam pareigūnui Atrankos komisijos pasiūlymu gali būti nustatoma aukštesnė negu pirmoji, tačiau ne aukštesnė negu trečioji tarnybos pakopa. Kriterijus, kuriais vadovaudamasi Atrankos komisija gali siūlyti pirmą kartą į pareigas Vadovybės apsaugos tarnyboje skiriamam pareigūnui nustatyti aukštesnę negu pirmąją tarnybos pakopą, nustato Vadovybės apsaugos tarnybos direktorius.
-
-3. Nuosekliai aukštesnė tarnybos pakopa nustatoma tarnybinės veiklos vertinimo metu pareigūno tarnybinę veiklą įvertinus kaip viršijančią lūkesčius. Nuosekliai aukštesnė tarnybos pakopa taip pat gali būti nustatoma pareigūno tarnybinę veiklą 3 kartus iš eilės įvertinus kaip atitinkančią lūkesčius. Nuosekliai žemesnė tarnybos pakopa nustatoma pareigūno tarnybinę veiklą įvertinus kaip neatitinkančią lūkesčių.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-2412](../../pakeitimai/2023/XIV-1921.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25930
-
-4. Perkeltam į aukštesnes pareigas pareigūnui nustatoma pirmoji tarnybos pakopa. Jeigu perkeltam į aukštesnes pareigas pareigūnui nustačius pirmąją tarnybos pakopą, jo pareiginė alga sumažėtų, jam nustatoma tokia tarnybos pakopa, kad jo pareiginė alga būtų artimiausia iki perkėlimo į aukštesnes pareigas buvusiai pareiginei algai, bet už ją ne mažesnė.
-
-5. Perkeltam į lygiavertes pareigas pareigūnui nustatoma tokia pat tarnybos pakopa kaip iki perkėlimo nustatytoji.
-
-6. Perkeltam į žemesnes pareigas šio įstatymo 39 straipsnio 4 dalies 1, 2, 3, 4, 5, 7 arba 8 punkte nustatytais pagrindais pareigūnui nustatoma tokia tarnybos pakopa, kad jo pareiginė alga būtų artimiausia iki perkeliant į žemesnes pareigas buvusiai pareiginei algai, bet už ją ne didesnė. Perkeltam į žemesnes pareigas šio įstatymo 39 straipsnio 4 dalies 6 punkte nustatytu pagrindu pareigūnui suteikiama aukščiausioji tarnybos pakopa.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-2412](../../pakeitimai/2023/XIV-1921.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25930
-
-7. Tarnybos pakopos nustatomos Vadovybės apsaugos tarnybos direktoriaus sprendimu.
-
-8. Vadovybės apsaugos tarnybos vadovams tarnybos pakopos nenustatomos.
+Straipsnio pakeitimai:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
 37 straipsnis. Pareigūnų tarnybinės veiklos vertinimas
 
@@ -762,38 +810,41 @@ Straipsnio dalies pakeitimai:
 [Nr. XIV-2412](../../pakeitimai/2023/XIV-1921.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25930
 
 6. Veiklos vertinimo komisija, įvertinusi pareigūno tarnybinę veiklą kaip viršijančią lūkesčius, Vadovybės apsaugos tarnybos direktoriui siūlo:
+
+1) pareigūnui, atsižvelgiant į pareigūnų darbo apmokėjimo sistemos nuostatas, nustatyti didesnį pareiginės algos koeficientą, taikant ne mažiau kaip 0,06 didesnį pareiginės algos koeficientą, tačiau ne didesnį, negu pareigūnų darbo apmokėjimo sistemoje tai pareigybei nustatytas didžiausias pareiginės algos koeficientas, arba
+
+2) perkelti pareigūną į aukštesnes pareigas, arba
+
+3) skatinti pareigūną šio įstatymo 64 straipsnio 1 dalies 1 ir 2 punktuose numatytomis skatinimo priemonėmis.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
+
+7. Pareigūno tiesioginis vadovas ar veiklos vertinimo komisija, įvertinę pareigūno tarnybinę veiklą kaip atitinkančią lūkesčius, Vadovybės apsaugos tarnybos direktoriui pasiūlymų neteikia ir pareigūno iki tarnybinės veiklos vertinimo buvusi teisinė padėtis nesikeičia. Kai pareigūno tarnybinė veikla įvertinama kaip atitinkanti lūkesčius 3 kartus iš eilės, veiklos vertinimo komisija gali pasiūlyti Vadovybės apsaugos tarnybos direktoriui šiam pareigūnui, atsižvelgiant į pareigūnų darbo apmokėjimo sistemos nuostatas, nustatyti didesnį pareiginės algos koeficientą, taikant ne mažiau kaip 0,06 didesnį pareiginės algos koeficientą, tačiau ne didesnį, negu pareigūnų darbo apmokėjimo sistemoje tai pareigybei nustatytas didžiausias pareiginės algos koeficientas.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2412](../../pakeitimai/2023/XIV-1921.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25930
-
-1) nustatyti pareigūnui nuosekliai aukštesnę tarnybos pakopą;
-
-2) perkelti pareigūną į aukštesnes pareigas;
-
-3) palikti pareigūnui tą pačią tarnybos pakopą, kai nėra galimybės nustatyti aukštesnę tarnybos pakopą ar pasiūlyti aukštesnių pareigų;
-
-4) skatinti pareigūną šio įstatymo 64 straipsnio 1 dalies 1 ir 2 punktuose numatytomis skatinimo priemonėmis.
-
-7. Pareigūno tiesioginis vadovas ar veiklos vertinimo komisija, įvertinę pareigūno tarnybinę veiklą kaip atitinkančią lūkesčius, Vadovybės apsaugos tarnybos direktoriui pasiūlymų neteikia ir pareigūno iki tarnybinės veiklos vertinimo buvusi teisinė padėtis nesikeičia. Kai pareigūno tarnybinė veikla įvertinama kaip atitinkanti lūkesčius 3 kartus iš eilės, veiklos vertinimo komisija gali pasiūlyti Vadovybės apsaugos tarnybos direktoriui nustatyti šiam pareigūnui nuosekliai aukštesnę tarnybos pakopą.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-2412](../../pakeitimai/2023/XIV-1921.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25930
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
 8. Veiklos vertinimo komisija, įvertinusi pareigūno tarnybinę veiklą kaip neatitinkančią lūkesčių, Vadovybės apsaugos tarnybos direktoriui siūlo:
-Straipsnio dalies pakeitimai:
-[Nr. XIV-2412](../../pakeitimai/2023/XIV-1921.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25930
 
-1) tobulinti pareigūno kvalifikaciją;
+1) tobulinti pareigūno kvalifikaciją arba
 
-2) nustatyti pareigūnui nuosekliai žemesnę tarnybos pakopą;
+2) pareigūnui, atsižvelgiant į pareigūnų darbo apmokėjimo sistemos nuostatas, nustatyti mažesnį pareiginės algos koeficientą, taikant 0,06–0,18 mažesnį pareiginės algos koeficientą, tačiau ne mažesnį, negu pareigūnų darbo apmokėjimo sistemoje tai pareigybei nustatytas mažiausias pareiginės algos koeficientas, arba
 
-3) perkelti pareigūną į žemesnes pareigas;
+3) perkelti pareigūną į žemesnes pareigas, arba
 
 4) atleisti pareigūną iš pareigų.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
 9. Vadovybės apsaugos tarnybos direktoriaus sprendimu gali būti atliekamas neeilinis pareigūno tarnybinės veiklos vertinimas, kai yra:
 
 1) abejonių dėl pareigūno gebėjimų atlikti pareigybės aprašyme nustatytas funkcijas;
 
-2) pareigūno tiesioginio vadovo rašytinis motyvuotas pasiūlymas perkelti pareigūną į aukštesnes pareigas arba nustatyti pareigūnui nuosekliai aukštesnę tarnybos pakopą.
+2) pareigūno tiesioginio vadovo rašytinis motyvuotas pasiūlymas perkelti pareigūną į aukštesnes pareigas arba nustatyti pareigūnui didesnį pareiginės algos koeficientą.
+Straipsnio punkto pakeitimai:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
 10. Veiklos vertinimo komisija sudaroma 2 metams iš ne mažiau kaip 5 Vadovybės apsaugos tarnybos personalo narių. Jeigu Vadovybės apsaugos tarnyboje yra įsteigta profesinė sąjunga ir vertinamas pareigūnas yra šios profesinės sąjungos narys, veiklos vertinimo komisijoje stebėtojo teisėmis turi teisę dalyvauti šios profesinės sąjungos atstovas. Vadovybės apsaugos tarnybos direktoriaus motyvuotu sprendimu arba veiklos vertinimo komisijos nario motyvuotu prašymu veiklos vertinimo komisijos sudėtis gali būti keičiama nepraėjus 2 metams nuo jos sudarymo dienos. Pareigūnų tarnybinės veiklos vertinimo kriterijus ir tvarką, veiklos vertinimo komisijos veiklos tvarką nustato Vadovybės apsaugos tarnybos direktorius.
 
@@ -809,9 +860,10 @@ Straipsnio dalies pakeitimai:
 
 4. Vadovybės apsaugos tarnyba gali Vadovybės apsaugos tarnybos direktoriaus nustatytais atvejais ir tvarka sudaryti su pareigūnu sutartį dėl apmokėjimo už jo mokslą, mokymą ar kvalifikacijos tobulinimą.
 
-5. Pareigūnas, nutraukęs tarnybos sutartį prieš įsipareigotą tarnauti terminą arba atleidžiamas iš tarnybos šio įstatymo 60 straipsnio 1–6 ir 8–12 punktuose nustatytais pagrindais, privalo atlyginti su jo mokymu ar kvalifikacijos tobulinimu susijusias 2 paskutinių tarnybos metų išlaidas, jeigu jos nebuvo atlygintos pagal šio straipsnio 4 dalyje nurodytas sutartis. Nuo šių išlaidų atlyginimo atleidžiamas pareigūnas, kuris negali tęsti tarnybos dėl ligos, netekto dalyvumo (iki 2023 m. gruodžio 31 d. – darbingumo) arba dėl svarbių ir nuo jo valios nepriklausančių bei nepašalinamų priežasčių.
+5. Pareigūnas, atleidžiamas iš tarnybos šio įstatymo 60 straipsnio 1–6 ir 8–12 punktuose nustatytais pagrindais, privalo atlyginti su jo mokymu ar kvalifikacijos tobulinimu susijusias išlaidas pagal su juo sudarytas šio straipsnio 4 dalyje nurodytas sutartis už laikotarpį, proporcingą jo neištarnautam laikui. Nuo šių išlaidų atlyginimo atleidžiamas pareigūnas, kuris negali tęsti tarnybos dėl ligos, netekto dalyvumo (iki 2023 m. gruodžio 31 d. – darbingumo) arba dėl svarbių ir nuo jo valios nepriklausančių, ir nepašalinamų priežasčių.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2412](../../pakeitimai/2023/XIV-1921.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25930
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
 39 straipsnis. Pareigūnų perkėlimas į kitas pareigas
 
@@ -865,19 +917,22 @@ Straipsnio punkto pakeitimai:
 
 6. Pareigūnas į kitas pareigas taip pat gali būti perkeliamas kitų įstatymų nustatytais atvejais ir tvarka.
 
-40 straipsnis. Laikinas pavedimas eiti kitas pareigas tarnybinio būtinumo atvejais ir perkėlimas į kitas pareigas Vadovybės apsaugos tarnyboje
+40 straipsnis. Laikinas pavedimas eiti kitas pareigas tarnybinio būtinumo atvejais ir laikinas perkėlimas į kitas pareigas Vadovybės apsaugos tarnyboje
 
 1. Tarnybinio būtinumo atvejais Vadovybės apsaugos tarnybos direktorius pareigūnams, neperkeldamas jų į kitas pareigas, be jų sutikimo gali laikinai pavesti eiti kitas jų kvalifikaciją, fizinį pasirengimą ir sveikatos būklę atitinkančias aukštesnes, lygiavertes arba žemesnes pareigūno pareigas. Šiuo laikotarpiu pareigūnas neina pareigų, kurias ėjo iki laikino pavedimo eiti kitas pareigas.
 
 2. Šio straipsnio 1 dalyje nustatytas laikinas pavedimas pareigūnui eiti kitas pareigas negali trukti ilgiau kaip vienus metus nepertraukiamai.
 
-3. Pareigūnui, kuriam šio straipsnio 1 dalyje nustatyta tvarka pavesta eiti aukštesnes pareigas, mokamas darbo užmokestis apskaičiuojamas pagal pareigoms, kurias pavesta laikinai eiti, nustatytą pareiginę algą ir pareigūnui iki pavedimo laikinai eiti kitas pareigas nustatytą tarnybos pakopą. Pareigūnui, kuriam pavesta laikinai eiti žemesnes ar lygiavertes pareigas, mokamas darbo užmokestis, gautas iki šio pavedimo.
+3. Pareigūnui, kuriam šio straipsnio 1 dalyje nustatyta tvarka pavesta eiti aukštesnes pareigas, pareiginė alga nustatoma, taikant ne mažiau kaip 0,12 didesnį pareiginės algos koeficientą, negu buvo jam iki pavedimo eiti aukštesnes pareigas nustatytas pareiginės algos koeficientas, tačiau ne mažesnį negu mažiausias, bet ne didesnį negu didžiausias pareigūnų darbo apmokėjimo sistemoje tai pareigybei, kurią pavesta eiti, nustatytas pareiginės algos koeficientas. Pareigūnui, kuriam pavesta laikinai eiti žemesnes ar lygiavertes pareigas, nustatomas tokio pat dydžio kaip iki pavedimo laikinai eiti kitas pareigas buvęs jo pareiginės algos koeficientas.
 
-4. Pareigūnas jo sutikimu gali būti perkeltas į aukštesnes, lygiavertes ar žemesnes laikinai negalinčio eiti pareigų pareigūno pareigas Vadovybės apsaugos tarnyboje tol, kol grįš negalintis eiti pareigų pareigūnas.
+4. Pareigūnas jo sutikimu gali būti laikinai perkeltas į aukštesnes, lygiavertes ar žemesnes laikinai negalinčio eiti pareigų pareigūno pareigas Vadovybės apsaugos tarnyboje tol, kol grįš negalintis eiti pareigų pareigūnas.
 
-5. Šio straipsnio 4 dalyje nustatyta tvarka perkeltam į aukštesnes pareigas pareigūnui mokamas darbo užmokestis, apskaičiuojamas pagal pareigoms, į kurias jis perkeltas, nustatytą pareiginę algą ir tokią tarnybos pakopą, kad jo pareiginė alga būtų artimiausia iki perkėlimo į aukštesnes pareigas buvusiai pareiginei algai, bet už ją ne mažesnė. Perkeltam į žemesnes ar lygiavertes pareigas pareigūnui mokamas darbo užmokestis, gautas iki laikino perkėlimo.
+5. Šio straipsnio 4 dalyje nustatyta tvarka perkeltam į aukštesnes pareigas pareigūnui pareiginė alga nustatoma, taikant ne mažiau kaip 0,12 didesnį pareiginės algos koeficientą, negu buvo jam iki perkėlimo į aukštesnes pareigas nustatytas pareiginės algos koeficientas, tačiau ne mažesnį negu mažiausias, bet ne didesnį negu didžiausias pareigūnų darbo apmokėjimo sistemoje tai pareigybei, kurią pavesta eiti, nustatytas pareiginės algos koeficientas. Perkeltam į žemesnes ar lygiavertes pareigas pareigūnui nustatomas tokio pat dydžio kaip buvęs iki perkėlimo į žemesnes ar lygiavertes pareigas pareiginės algos koeficientas.
 
 6. Pareigūnas Vadovybės apsaugos tarnybos direktoriaus nustatyta tvarka gali būti perkeliamas į kitas pareigas Vadovybės apsaugos tarnyboje Vadovybės apsaugos tarnybos direktoriaus sprendimu.
+
+Straipsnio pakeitimai:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
 41 straipsnis. Tarnybos trukmė
 
@@ -950,7 +1005,9 @@ Straipsnio pakeitimai:
 
 45 straipsnis. Pareiginė alga
 
-1. Pareigūno pareiginė alga nustatoma pagal pareigūno pareigybei nustatytą pareiginės algos koeficientą, nustatomą atsižvelgiant į šio įstatymo priedą ir pareigūnų darbo apmokėjimo sistemą.
+1. Pareigūno pareiginė alga nustatoma iš pareigūnų darbo apmokėjimo sistemoje pareigybei nustatyto pareiginės algos koeficientų intervalo. Vadovybės apsaugos tarnybos direktoriaus pareiginė alga nustatoma pagal pareigybei šio įstatymo priede nustatytą pareiginės algos koeficientą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
 2. Pareigūno pareiginės algos koeficiento vienetas yra Lietuvos Respublikos pareiginės algos (atlyginimo) bazinio dydžio nustatymo ir asignavimų darbo užmokesčiui perskaičiavimo įstatyme nustatytas pareiginės algos (atlyginimo) bazinis dydis (toliau – bazinis dydis).
 
@@ -959,6 +1016,23 @@ Straipsnio pakeitimai:
 4. Pareigūnų, dirbusių ne visas mėnesio darbo dienas ar dirbančių ne visą darbo dieną, pareiginė alga apskaičiuojama taip: pareiginės algos dydis padalijamas iš nustatytų to mėnesio darbo valandų ar dienų skaičiaus ir gautas darbo valandos ar darbo dienos atlygis padauginamas iš pareigūno dirbtų valandų ar dienų skaičiaus.
 
 5. Kasmetinių atostogų laikotarpiu pareigūnams mokamas vidutinis darbo užmokestis, apskaičiuotas Vyriausybės nustatyta tvarka.
+
+6. Prieš skelbiant atranką į pareigūno pareigas, pareiginės algos koeficientas ar pareiginės algos koeficientų intervalas nustatomas iš pareigūnų darbo apmokėjimo sistemoje pareigūno pareigybei nustatyto pareiginės algos koeficientų intervalo. Pareigūno pareigybei nustatytas pareiginės algos koeficientas ar koeficientų intervalas nurodomas skelbime apie atranką.
+Papildyta straipsnio dalimi:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
+
+7. Kitais, negu nurodyta šio straipsnio 6 dalyje, atvejais pareigūno pareiginė alga nustatoma taip:
+
+1) perkeliamam į aukštesnes pareigas pareigūnui pareiginė alga nustatoma, taikant ne mažiau kaip 0,12 didesnį pareiginės algos koeficientą, negu buvo jam iki perkėlimo į aukštesnes pareigas nustatytas pareiginės algos koeficientas, tačiau ne mažesnį negu mažiausias, bet ne didesnį negu didžiausias pareigūnų darbo apmokėjimo sistemoje tai pareigybei nustatytas pareiginės algos koeficientas;
+
+2) perkeliamam į lygiavertes pareigas pareigūnui nustatoma tokio pat dydžio kaip buvusi iki perkėlimo į lygiavertes pareigas pareiginė alga;
+
+3) atkuriančiam statusą pareigūnui nustatoma ne mažesnė pareiginė alga, negu buvo jam nustatyta iki atleidimo iš tarnybos šio įstatymo 26 straipsnyje numatytais atvejais, tačiau nustatant pareiginės algos koeficientą, ne mažesnį negu mažiausias, bet ne didesnį negu didžiausias pareigūnų darbo apmokėjimo sistemoje tai pareigybei, kurią eiti skiriamas atkuriantis statusą pareigūnas, nustatytas pareiginės algos koeficientas;
+
+4) perkeliamam į žemesnes pareigas pareigūnui pareiginė alga nustatoma, taikant 0,06–0,18 mažesnį pareiginės algos koeficientą, negu iki perkėlimo jam buvo nustatytas pareiginės algos koeficientas, tačiau ne mažesnį negu mažiausias, bet ne didesnį negu didžiausias pareigūnų darbo apmokėjimo sistemoje tai pareigybei nustatytas pareiginės algos koeficientas.
+
+Papildyta straipsnio dalimi:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
 Straipsnio pakeitimai:
 [Nr. XIV-2412](../../pakeitimai/2023/XIV-1921.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25930
@@ -1082,7 +1156,9 @@ Straipsnio dalies pakeitimai:
 
 9. Atostogos vaikui prižiūrėti pareigūnams suteikiamos Darbo kodekso nustatyta tvarka, tačiau šios atostogos gali trukti tik tol, kol pareigūnui sukaks šio įstatymo 41 straipsnyje nustatytas amžius. Nesibaigus atostogoms vaikui prižiūrėti pareigūnas gali grįžti į tarnybą, apie tai ne vėliau kaip prieš 14 kalendorinių dienų pranešęs Vadovybės apsaugos tarnybos direktoriui.
 
-10. Paskatinimo tvarka arba dėl svarbių aplinkybių pareigūnams gali būti suteikiama papildomų mokamų atostogų. Kiekvienu iš šių atvejų Vadovybės apsaugos tarnybos direktorius per kalendorinius metus gali suteikti ne daugiau kaip po 10 darbo dienų papildomų mokamų atostogų. Papildomų mokamų atostogų laiku pareigūnui mokamas jo vidutinis darbo užmokestis, apskaičiuotas Vyriausybės nustatyta tvarka. Papildomos mokamos atostogos dėl svarbių aplinkybių pareigūnams suteikiamos Vadovybės apsaugos tarnybos direktoriaus nustatyta tvarka ir turi būti panaudotos per 12 mėnesių nuo jų suteikimo datos, išskyrus atvejus, kai pareigūnas suteiktų atostogų per šį laikotarpį negali panaudoti dėl tarnybos užsienyje arba dėl nuo jo nepriklausančių aplinkybių. Pareigūnas per šioje dalyje nustatytą laiką nepanaudotas paskatinimo tvarka suteiktas atostogas praranda.
+10. Paskatinimo tvarka arba dėl svarbių aplinkybių pareigūnams gali būti suteikiama papildomų mokamų atostogų. Kiekvienu iš šių atvejų Vadovybės apsaugos tarnybos direktorius per kalendorinius metus gali suteikti ne daugiau kaip po 10 darbo dienų papildomų mokamų atostogų. Papildomų mokamų atostogų laiku pareigūnui mokamas jo vidutinis darbo užmokestis, apskaičiuotas Vyriausybės nustatyta tvarka. Papildomos mokamos atostogos dėl svarbių aplinkybių pareigūnams suteikiamos Vadovybės apsaugos tarnybos direktoriaus nustatyta tvarka. Paskatinimo tvarka suteiktos mokamos atostogos turi būti panaudotos per 12 mėnesių nuo jų suteikimo datos, išskyrus atvejus, kai pareigūnas suteiktų atostogų per šį laikotarpį negali panaudoti dėl tarnybos užsienyje arba dėl nuo jo nepriklausančių aplinkybių. Pareigūnas per šioje dalyje nustatytą laiką nepanaudotas paskatinimo tvarka suteiktas atostogas praranda.
+Straipsnio dalies pakeitimai:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
 11. Pareigūnams dėl ypatingų asmeninių ar šeiminių aplinkybių gali būti suteikiamos nemokamos iki 3 mėnesių per metus atostogos.
 
@@ -1139,7 +1215,9 @@ Straipsnio pakeitimai:
 
 55 straipsnis. Kompensacijos pareigūno žūties (mirties) ar sveikatos sutrikdymo atvejais
 
-1. Pareigūno, kuris žuvo (mirė) dėl tarnybos, šeimos nariams – sutuoktiniui ar sugyventiniui (partneriui), vaikams (įvaikiams) iki 18 metų, taip pat vyresniems vaikams (įvaikiams), kurie mokosi nustatyta tvarka Švietimo ir mokslo institucijų registre įregistruotose bendrojo ugdymo mokyklose ir profesinio mokymo įstaigose pagal bendrojo ugdymo ir profesinio mokymo programas grupinio mokymosi forma kasdieniu, neakivaizdiniu ir nuotoliniu mokymo proceso organizavimo būdais arba pavienio mokymosi forma savarankišku ir nuotoliniu mokymo proceso organizavimo būdais ar studijuoja nustatyta tvarka Švietimo ir mokslo institucijų registre įregistruotoje aukštojoje mokykloje pagal nuolatinės ar ištęstinės studijų formos programas, kol jiems sukaks 24 metai, žuvusiojo (mirusiojo) vaikams, gimusiems po jo mirties, tėvui (įtėviui) ar motinai (įmotei) – ir nedarbingiems asmenims, kurie buvo žuvusiojo (mirusiojo) išlaikomi arba jo mirties dieną turėjo teisę gauti jo išlaikymą, per vienus metus nuo pareigūno mirties lygiomis dalimis išmokama 93,1 mėnesio jo vidutinio darbo užmokesčio dydžio vienkartinė kompensacija, sumažinta priklausančios išmokėti Lietuvos Respublikos nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatyme nustatytos vienkartinės socialinio draudimo išmokos apdraustajam mirus dydžiu. Pareigūnas, žuvęs (miręs) dėl tarnybos, laidojamas valstybės lėšomis arba jo artimiesiems giminaičiams išmokama 40 bazinių socialinių išmokų dydžio piniginė kompensacija laidotuvių išlaidoms padengti. Pareigūno, kuris žuvo užsienyje atlikdamas tarnybines pareigas ar profesinio mokymo metu, palaikų pervežimo į Lietuvą išlaidas Vyriausybės nustatyta tvarka apmoka valstybė. Valstybės apmokamų laidojimo išlaidų aprašą tvirtina Vyriausybė ar jos įgaliota institucija.
+1. Pareigūno, kuris žuvo (mirė) dėl tarnybos, šeimos nariams – sutuoktiniui ar sugyventiniui (partneriui), vaikams (įvaikiams) iki 18 metų, taip pat vyresniems vaikams (įvaikiams), kurie mokosi nustatyta tvarka įregistruotose bendrojo ugdymo mokyklose ir profesinio mokymo įstaigose pagal bendrojo ugdymo ir profesinio mokymo programas grupinio mokymosi forma kasdieniu, neakivaizdiniu ir nuotoliniu mokymo proceso organizavimo būdais arba pavienio mokymosi forma savarankišku ir nuotoliniu mokymo proceso organizavimo būdais ar studijuoja aukštojoje mokykloje pagal nuolatinės ar ištęstinės studijų formos programas, kol jiems sukaks 24 metai, žuvusiojo (mirusiojo) vaikams, gimusiems po jo mirties, tėvui (įtėviui) ar motinai (įmotei) – ir nedarbingiems asmenims, kurie buvo žuvusiojo (mirusiojo) išlaikomi arba jo mirties dieną turėjo teisę gauti jo išlaikymą, per vienus metus nuo pareigūno mirties lygiomis dalimis išmokama 93,1 mėnesio jo vidutinio darbo užmokesčio dydžio vienkartinė kompensacija, sumažinta priklausančios išmokėti Lietuvos Respublikos nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatyme nustatytos vienkartinės socialinio draudimo išmokos apdraustajam mirus dydžiu. Pareigūnas, žuvęs (miręs) dėl tarnybos, laidojamas valstybės lėšomis arba jo artimiesiems giminaičiams išmokama 40 bazinių socialinių išmokų dydžio piniginė kompensacija laidotuvių išlaidoms padengti. Pareigūno, kuris žuvo užsienyje atlikdamas tarnybines pareigas ar profesinio mokymo metu, palaikų pervežimo į Lietuvą išlaidas Vyriausybės nustatyta tvarka apmoka valstybė. Valstybės apmokamų laidojimo išlaidų aprašą tvirtina Vyriausybė ar jos įgaliota institucija.
+Straipsnio dalies pakeitimai:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
 2. Pareigūną pripažinus nežinia kur esančiu ar paskelbus žuvusiu, laikoma, kad jis yra pripažintas nežinia kur esančiu ar paskelbtas žuvusiu dėl tarnybos, jeigu neįrodyta kitaip, ir jo šeimos nariams bei nedarbingiems asmenims, kurie buvo jo išlaikomi arba pareigūno pripažinimo nežinia kur esančiu ar paskelbimo mirusiu dieną turėjo teisę gauti jo išlaikymą, nuo pareigūno pripažinimo nežinia kur esančiu ar jo paskelbimo žuvusiu dienos kas mėnesį lygiomis dalimis mokama jo vidutinio darbo užmokesčio pašalpa, neviršijant 93,1 mėnesio jo vidutinio darbo užmokesčio dydžio sumos.
 
@@ -1194,11 +1272,16 @@ Straipsnio dalies pakeitimai:
 
 57 straipsnis. Pareigūnų siuntimas saugoti atstovybių
 
-1. Su Lietuvos Respublikos užsienio reikalų ministru suderinta ir Vadovybės apsaugos tarnybos direktoriaus nustatyta tvarka pareigūnai jų rašytiniu sutikimu ne ilgesniam kaip 2 metų laikotarpiui gali būti siunčiami saugoti atstovybių. Ši pareigūno tarnyba užsienyje nelaikoma tarnybine komandiruote.
+1. Su Lietuvos Respublikos užsienio reikalų ministru suderinta ir Vadovybės apsaugos tarnybos direktoriaus nustatyta tvarka pareigūnai jų rašytiniu sutikimu ne ilgesniam kaip 2 metų laikotarpiui gali būti siunčiami saugoti atstovybių. Su pareigūnų sutikimu siuntimo laikotarpis gali būti vieną kartą pratęstas ne ilgesniam kaip 1 metų laikotarpiui. Išimtiniais atvejais, kai nė vienas pareigūnas nepareiškia noro vykti saugoti atstovybių arba tokį norą pareiškę pareigūnai neatitinka Vadovybės apsaugos tarnybos direktoriaus nustatytų reikalavimų, bet būtina atlikti nurodytas funkcijas, pareigūnai be jų sutikimo gali būti siunčiami saugoti atstovybių ne ilgesniam kaip 1 metų laikotarpiui. Ši pareigūno tarnyba užsienyje nelaikoma tarnybine komandiruote.
 
-2. Nusiųstiems saugoti atstovybių pareigūnams visą jų tarnybos užsienyje laikotarpį mokama su tarnyba užsienyje susijusių išlaidų kompensacija, taip pat apmokamos įsikūrimo, kelionės, sveikatos draudimo ir gyvenamųjų patalpų nuomos išlaidos. Šių išlaidų ir kompensacijos dydį ir mokėjimo tvarką nustato Vyriausybė.
+2. Nėščios, neseniai pagimdžiusios ir krūtimi maitinančios pareigūnės, pareigūnai, auginantys vaiką (įvaikį) iki 3 metų, pareigūnai, vieni auginantys vaiką (įvaikį) iki 18 metų arba vaiką (įvaikį) su negalia iki 18 metų, asmenį su negalia slaugantys ar prižiūrintys pareigūnai, paskirti šio asmens su negalia globėju, rūpintoju ar aprūpintoju, gali būti siunčiami saugoti atstovybių tik su jų rašytiniu sutikimu.
 
-3. Nusiųstiems saugoti atstovybių pareigūnams šiame įstatyme nustatytos jų teisės ir pareigos garantuojamos tiek, kiek to neriboja tarptautinė ar užsienio valstybės nacionalinė teisė.
+3. Nusiųstiems saugoti atstovybių pareigūnams visą jų tarnybos užsienyje laikotarpį mokama su tarnyba užsienyje susijusių išlaidų kompensacija, taip pat apmokamos įsikūrimo, kelionės, sveikatos draudimo ir gyvenamųjų patalpų nuomos išlaidos. Šių išlaidų ir kompensacijos dydį ir mokėjimo tvarką nustato Vyriausybė.
+
+4. Nusiųstiems saugoti atstovybių pareigūnams šiame įstatyme nustatytos jų teisės ir pareigos garantuojamos tiek, kiek to neriboja tarptautinė ar užsienio valstybės nacionalinė teisė.
+
+Straipsnio pakeitimai:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
 58 straipsnis. Kitos pareigūnų garantijos
 
@@ -1232,6 +1315,10 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XIV-1193](../../pakeitimai/2022/XIV-1193.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15184
 
+9. Pareigūnas turi teisę Vyriausybės nustatyta tvarka gauti dienpinigius ir kitas išmokas už komandiruotės išlaidas.
+Papildyta straipsnio dalimi:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
+
 PENKTASIS SKIRSNIS
 PAREIGŪNŲ NUŠALINIMAS NUO PAREIGŲ IR ATLEIDIMAS IŠ TARNYBOS
 
@@ -1247,9 +1334,20 @@ PAREIGŪNŲ NUŠALINIMAS NUO PAREIGŲ IR ATLEIDIMAS IŠ TARNYBOS
 
 2. Pareigūnas gali būti nušalintas nuo pareigų, kai:
 
-1) atliekamas tarnybinis patikrinimas dėl jo galimai padaryto tarnybinio nusižengimo ir, atlikdamas pareigas, pareigūnas gali trukdyti atlikti tarnybinį patikrinimą ar daryti naujus pažeidimus;
+1) atliekamas tarnybinis patikrinimas dėl jo galimai padaryto tarnybinio nusižengimo ir, atlikdamas pareigas, pareigūnas gali trukdyti atlikti tarnybinį patikrinimą ar daryti naujus pažeidimus; šiuo atveju pareigūnas nuo pareigų nušalinamas tarnybinio patikrinimo laikotarpiui; į šį terminą neįskaitomas pareigūno laikinojo nedarbingumo ar atostogų laikotarpis;
 
-2) jis įtariamas nusikalstamos veikos ar administracinio nusižengimo, dėl kurių jam negalima leisti eiti pareigų, padarymu.
+2) jis įtariamas nusikalstamos veikos, dėl kurios jam negalima leisti eiti pareigų, padarymu ir dar nėra nušalintas nuo pareigų Lietuvos Respublikos baudžiamojo proceso kodekso nustatyta tvarka; šiuo atveju, įvertinus pareigūno einamų pareigų pobūdį, atliekamas funkcijas ir kitas svarbias aplinkybes, dėl kurių tolesnis jo pareigų vykdymas nesuderinamas su pareikštais įtarimais ar kaltinimais, pareigūnas gali būti nušalinamas nuo pareigų iki 3 mėnesių laikotarpiui; prireikus šios priemonės taikymą pareigūną į pareigas skiriantis asmuo gali pratęsti vienam mėnesiui; pratęsimų skaičius neribojamas, tačiau visais atvejais nušalinimas nuo pareigų negali trukti ilgiau kaip iki baudžiamojo proceso pabaigos; nušalinimas nuo pareigų panaikinamas iš karto, kai tampa nebereikalingas;
+
+3) jis įtariamas administracinio nusižengimo, dėl kurio jam negalima leisti eiti pareigų, padarymu; šiuo atveju, įvertinus pareigūno einamų pareigų pobūdį, atliekamas funkcijas ir kitas svarbias aplinkybes, dėl kurių tolesnis jo pareigų vykdymas nesuderinamas su įtarimu dėl administracinio nusižengimo padarymo, pareigūnas gali būti nušalinamas nuo pareigų iki administracinio nusižengimo teisenos pabaigos; nušalinimas nuo pareigų panaikinamas iš karto, kai tampa nebereikalingas;
+
+4) atliekant tarnybinį patikrinimą paaiškėja, kad tikrinamo pareigūno veika gali turėti nusikalstamos veikos ar administracinio nusižengimo požymių arba kad pareigūno veikoje gali būti įžvelgiama pareigūno vardo pažeminimo ar tarnybinio nusižengimo, už kurį pareigūnas gali būti atleidžiamas iš pareigų, požymių; šiuo atveju, įvertinus pareigūno einamų pareigų pobūdį, atliekamas funkcijas ir kitas svarbias aplinkybes, dėl kurių tolesnis jo pareigų vykdymas nesuderinamas su galimais pareikšti įtarimais, pareigūnas nuo pareigų nušalinamas tarnybinio patikrinimo laikotarpiui; į šį terminą neįskaitomas pareigūno laikinojo nedarbingumo ar atostogų laikotarpis;
+
+5) jis ilgiau kaip 60 kalendorinių dienų nuo pareigūno darbo grafike numatytos patikrinimo dienos dėl sveikatos būklės (išskyrus laikinojo nedarbingumo laikotarpius) nedalyvavo Vadovybės apsaugos tarnybos direktoriaus nustatytų fizinio pasirengimo, fizinės prievartos veiksmų atlikimo ar šaudymo, jei šie gebėjimai neišvengiamai būtini jo tarnybinėms funkcijoms atlikti, reikalavimų patikrinimuose ir jo negalima laikinai perkelti į kitas pareigas. Šiuo atveju pareigūnas nuo pareigų nušalinamas iki tol, kol išnyksta aplinkybės, dėl kurių jis buvo nušalintas.
+TAR pastaba. 1. Jeigu iki 2025 m. gruodžio 31 d. pareigūnas nušalinamas nuo pareigų dėl to, kad buvo įtariamas nusikalstamos veikos ar administracinio nusižengimo padarymu, ir 2026 m. sausio 1 d. jo nušalinimo terminas nėra pasibaigęs, per vieną mėnesį nuo 2026 m. sausio 1 d. dėl tokio nušalinimo poreikio ir termino turi būti sprendžiama vadovaujantis šio įstatymo 59 straipsnio 2 dalies 2 ir 3 punktų nuostatomis, išskyrus atvejus, kai pareigūnas jau nušalintas nuo pareigų Lietuvos Respublikos baudžiamojo proceso kodekso nustatyta tvarka. Nustačius, kad pratęsti pareigūno nušalinimo nuo pareigų nėra tikslinga ir pagrįsta, nuo pareigų nušalintas pareigūnas grąžinamas į eitas pareigas ir per 20 darbo dienų nuo dienos, kurią pareigūnas vėl pradėjo eiti pareigas, jam išmokamas darbo užmokestis už jo nušalinimo nuo pareigų laikotarpį, bet ne ilgesnį kaip nuo Lietuvos Respublikos Konstitucinio Teismo 2021 m. gruodžio 22 d. nutarimo Nr. KT201-A-N15/2021 paskelbimo dienos iki 2025 m. gruodžio 31 d., taip pat išmokami delspinigiai, kurių dydį tvirtina socialinės apsaugos ir darbo ministras.
+2. Įstatymo 59 straipsnio 2 dalies 5 punkte nustatyti terminai pradedami skaičiuoti nuo 2026 m. sausio 1 d.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
 3. Nušalintas nuo pareigų pareigūnas nuo nušalinimo momento grąžina tarnybinį pažymėjimą, tarnybinį ženklą, tarnybinį šaunamąjį ginklą, specialiąsias priemones ir sprogmenis, patikėtus tarnybinius dokumentus, inventorių, kitas darbo priemones, kuriuos jis gavo eidamas pareigas.
 
@@ -1257,7 +1355,9 @@ PAREIGŪNŲ NUŠALINIMAS NUO PAREIGŲ IR ATLEIDIMAS IŠ TARNYBOS
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2412](../../pakeitimai/2023/XIV-1921.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25930
 
-5. Pareigūnas gali būti nušalintas nuo pareigų ne ilgiau kaip 3 mėnesius. Į šį terminą neįskaitomas pareigūno laikinojo nedarbingumo ir atostogų laikas.
+5. Neteko galios nuo 2026-01-01
+Straipsnio dalies naikinimas:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
 6. Nušalinimo nuo pareigų terminui pasibaigus, pareigūnas grąžinamas į eitas pareigas, jeigu po nušalinimo nėra pagrindo atleisti jį iš pareigų.
 
@@ -1273,7 +1373,9 @@ Pareigūnas iš tarnybos atleidžiamas ir su juo sudaryta tarnybos sutartis nutr
 
 3) įsiteisėjus teismo nuosprendžiui, kuriuo pareigūnas nuteisiamas už padarytą tyčinę nusikalstamą veiką ar nusikalstamą veiką valstybės tarnybai ir viešiesiems interesams arba jam paskiriama bausmė, dėl kurios jis negali eiti savo pareigų;
 
-4) kai jis buvo pripažintas kaltu dėl nusikaltimo (išskyrus šio straipsnio 3 punkte nurodytas veikas) padarymo ir teistumas nėra išnykęs ar panaikintas;
+4) kai jis įsiteisėjusiu teismo nuosprendžiu buvo pripažintas kaltu dėl nusikaltimo (išskyrus šio straipsnio 3 punkte nurodytas veikas) padarymo ir teistumas nėra išnykęs ar panaikintas;
+Straipsnio punkto pakeitimai:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
 5) kai jis netenka Lietuvos Respublikos pilietybės;
 
@@ -1305,9 +1407,14 @@ Pareigūnas iš tarnybos atleidžiamas ir su juo sudaryta tarnybos sutartis nutr
 
 19) kai jis nesutinka eiti jam pasiūlytų kitų pareigų, teismo sprendimu į jo einamas pareigas grąžinus anksčiau šias pareigas ėjusį pareigūną;
 
-20) pasibaigus šio įstatymo 74 straipsnio 2 dalyje nurodytam laikinam paskyrimo į pareigas laikotarpiui.
+20) pasibaigus šio įstatymo 74 straipsnio 2 dalyje nurodytam laikinam paskyrimo į pareigas laikotarpiui;
 Papildyta straipsnio punktu:
 [Nr. XIV-1921](../../pakeitimai/2023/XIV-1921.md), 2023-04-27, paskelbta TAR 2023-05-04, i. k. 2023-08472
+
+21) kai jis ilgiau kaip 120 kalendorinių dienų per paskutinius 12 mėnesių dėl sveikatos būklės (išskyrus laikinojo nedarbingumo laikotarpius) nedalyvavo Vadovybės apsaugos tarnybos direktoriaus nustatytų fizinio pasirengimo, fizinės prievartos veiksmų atlikimo ar šaudymo, jei šie gebėjimai neišvengiamai būtini jo tarnybinėms funkcijoms atlikti, reikalavimų patikrinimuose ir jo negalima laikinai perkelti į kitas pareigas.
+TAR pastaba. įstatymo 60 straipsnio 21 punkte nustatyti terminai pradedami skaičiuoti nuo 2026 m. sausio 1 d.
+Papildyta straipsnio punktu:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
 61 straipsnis. Pareigūnų atleidimo iš tarnybos tvarka ir sąlygos
 
@@ -1319,11 +1426,15 @@ Straipsnio dalies pakeitimai:
 
 3. Atleidžiamas iš tarnybos pareigūnas ne vėliau kaip jo atleidimo dieną privalo grąžinti pareigūno tarnybinį pažymėjimą, tarnybinį ženklą, tarnybinį šaunamąjį ginklą, specialiąsias priemones ir sprogmenis vadovui, turinčiam teisę šį pareigūną skirti į pareigas, arba jo įgaliotam pareigūnui, taip pat perduoti jam patikėtus tarnybinius dokumentus, inventorių, kitas darbo priemones, kuriuos jis gavo tarnaudamas Vadovybės apsaugos tarnyboje.
 
-4. Pareigūnas šio įstatymo 60 straipsnio 14 punkte nustatytu pagrindu iš tarnybos atleidžiamas ir su juo sudaryta tarnybos sutartis nutraukiama, apie tai įspėjus ne vėliau kaip prieš 2 mėnesius iki atleidimo. Nėščiai pareigūnei (kai Vadovybės apsaugos tarnyba likviduojama), pareigūnui, vienam auginančiam vaiką (vaikus) iki 14 metų ar auginančiam vaiką (įvaikį) su negalia iki 18 metų, pareigūnui, kuriam iki teisės gauti pareigūnų ir karių valstybinę pensiją liko ne daugiau kaip 5 metai, apie numatomą atleidimą iš tarnybos turi būti pranešama raštu prieš 4 mėnesius iki atleidimo.
+4. Pareigūnas šio įstatymo 60 straipsnio 14 punkte nustatytu pagrindu iš tarnybos atleidžiamas ir su juo sudaryta tarnybos sutartis nutraukiama, apie tai įspėjus ne vėliau kaip prieš 2 mėnesius iki atleidimo. Nėščiai pareigūnei, pareigūnui, vienam auginančiam vaiką (vaikus) iki 14 metų ar auginančiam vaiką (įvaikį) su negalia iki 18 metų, pareigūnui, kuriam iki teisės gauti pareigūnų ir karių valstybinę pensiją liko ne daugiau kaip 5 metai, apie numatomą atleidimą iš tarnybos turi būti pranešama raštu prieš 4 mėnesius iki atleidimo.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2412](../../pakeitimai/2023/XIV-1921.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25930
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
-5. Negalima atleisti iš tarnybos nėščių pareigūnių, taip pat pareigūnų, auginančių vaiką iki 3 metų, jeigu nėra jų kaltės (išskyrus atvejus, kai Vadovybės apsaugos tarnybos struktūrinis padalinys likviduojamas ir nėra galimybės perkelti į kitas lygiavertes ar žemesnes pareigas Vadovybės apsaugos tarnyboje).
+5. Negalima atleisti iš tarnybos nėščių pareigūnių, jeigu nėra jų kaltės, išskyrus šio įstatymo 60 straipsnio 1, 5, 7, 10, 11, 14 (kai likviduojama Vadovybės apsaugos tarnyba), 15–17, 19, 20 punktuose nustatytus atvejus, taip pat negalima atleisti iš tarnybos pareigūnų, auginančių vaiką iki 3 metų, jeigu nėra jų kaltės, išskyrus šio įstatymo 60 straipsnio 1, 5, 7, 10, 11, 13, 14 (kai likviduojama Vadovybės apsaugos tarnyba), 15–21 punktuose nustatytus atvejus.
+TAR pastaba. . Nėščioms pareigūnėms ir pareigūnams, auginantiems vaiką iki 3 metų, kuriems iki 2025 m. gruodžio 31 d. buvo taikomos Vadovybės apsaugos įstatymo 61 straipsnio 5 dalies nuostatos, įsigaliojus 2025-12-23 įstatymui XV-718(2026-01-01) taikoma Vadovybės apsaugos įstatymo 61 straipsnio 5 dalies redakcija, galiojusi iki 2025 m. gruodžio 31 d.
+Straipsnio dalies pakeitimai:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
 6. Šio įstatymo 60 straipsnyje nustatytais pagrindais pareigūnai gali būti atleidžiami iš tarnybos jų atostogų ar laikinojo nedarbingumo laikotarpiu.
 
@@ -1346,6 +1457,15 @@ Straipsnio dalies pakeitimai:
 63 straipsnis. Pareigūnų atleidimas iš tarnybos šalių susitarimu
 
 Pareigūnas gali pateikti Vadovybės apsaugos tarnybos direktoriui, o Vadovybės apsaugos tarnybos direktorius – pareigūnui rašytinį pasiūlymą dėl atleidimo iš tarnybos šalių susitarimu. Jeigu šį pasiūlymą gavusi šalis su juo sutinka, ji turi per 7 dienas apie tai pranešti pasiūlymą pateikusiai šaliai. Jeigu pasiūlymą gavusi šalis per 7 dienas nepraneša, kad sutinka su gautu pasiūlymu, laikoma, kad pasiūlymas dėl atleidimo iš tarnybos šalių susitarimu atmestas. Šalims susitarus dėl pareigūno atleidimo iš tarnybos šalių susitarimu, sudaromas rašytinis susitarimas, kuriame aptariamos atleidimo iš tarnybos laiko, nepanaudotų kasmetinių atostogų suteikimo ar kompensavimo, išeitinės išmokos (jos dydis negali viršyti šio įstatymo 54 straipsnyje nustatyto dydžio) mokėjimo, mokymo, kvalifikacijos tobulinimo išlaidų atlyginimo ir kitos sąlygos.
+
+631 straipsnis. Neteisėtai atleistų pareigūnų grąžinimas į pareigas
+
+1. Neteisėtai atleistam ir į eitas pareigas teismo sprendimu grąžintam pareigūnui išmokamas jo vidutinis darbo užmokestis už visą priverstinės pravaikštos laiką nuo atleidimo iš tarnybos dienos iki teismo sprendimo įvykdymo dienos.
+
+2. Neteisėtai atleisto ir į eitas pareigas teismo sprendimu grąžinto pareigūno grąžinimas į pareigas įforminamas pareigūną į pareigas skiriančio asmens įsakymu. Jeigu nėra galimybės grąžinti pareigūną į eitas pareigas, pareigūnas skiriamas į lygiavertes pareigas arba su jo sutikimu skiriamas į žemesnes pareigas. Jeigu lygiaverčių pareigų nėra arba pareigūnas atsisako eiti pasiūlytas lygiavertes ar žemesnes pareigas, jis atleidžiamas iš tarnybos pagal šio įstatymo 60 straipsnio 14 punktą, netaikant šio įstatymo 61 straipsnio 4 dalyje numatyto įspėjimo termino, tačiau perkeliant atleidimo iš tarnybos datą iki to laiko, kada turi baigtis pareigūnui taikomas šio įstatymo 61 straipsnio 4 dalyje numatytas įspėjimo terminas.
+
+Papildyta straipsniu:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
 ŠEŠTASIS SKIRSNIS
 PAREIGŪNŲ SKATINIMAS IR ATSAKOMYBĖ
@@ -1384,7 +1504,9 @@ PAREIGŪNŲ SKATINIMAS IR ATSAKOMYBĖ
 
 3) griežtas papeikimas;
 
-4) nuosekliai žemesnė tarnybinė pakopa;
+4) Neteko galios nuo 2026-01-01
+Straipsnio punkto naikinimas:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
 5) perkėlimas į žemesnes pareigas;
 Straipsnio punkto pakeitimai:
@@ -1422,15 +1544,21 @@ Straipsnio dalies pakeitimai:
 
 3. Tarnybinio patikrinimo metu turi būti visapusiškai, nuodugniai ir objektyviai ištirtas tarnybinis nusižengimas, nustatytos jo padarymo priežastys ir sąlygos, nustatyti kalti asmenys, tarnybiniu patikrinimu turi būti užtikrinama, kad už tarnybinius nusižengimus atsakytų tik juos padarę asmenys. Jeigu įmanoma, turi būti nustatytos drausmės stiprinimo ir tarnybinių nusižengimų prevencijos priemonės.
 
-4. Tarnybinis patikrinimas negali būti atliekamas ilgiau kaip 3 mėnesius, neįskaitant laiko, kurį pareigūnas nebuvo tarnyboje dėl laikinojo nedarbingumo, buvimo komandiruotėje arba dėl atostogų.
+4. Tarnybinis patikrinimas negali būti atliekamas ilgiau kaip 3 mėnesius, neįskaitant laiko, kurį pareigūnas, dėl kurio atliekamas tarnybinis patikrinimas, nebuvo tarnyboje dėl laikinojo nedarbingumo, buvimo komandiruotėje arba dėl atostogų.
+Straipsnio dalies pakeitimai:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
 5. Kai paaiškėja, kad tarnybinis nusižengimas ar pareigūno vardo pažeminimas turi nusikalstamos veikos ar administracinio nusižengimo požymių, tarnybinis patikrinimas sustabdomas ir tarnybinio patikrinimo medžiaga perduodama tirti kompetentingai institucijai. Tarnybinio nusižengimo ar pareigūno vardo pažeminimo tyrimas sustabdomas ir tuo atveju, kai paaiškėja, kad dėl šios pareigūno veikos yra pradėtas ikiteisminis tyrimas arba bylos dėl administracinio nusižengimo teisena. Jeigu atsisakoma pradėti ikiteisminį tyrimą, bylos dėl administracinio nusižengimo teiseną arba pasibaigia baudžiamasis procesas ar bylos dėl administracinio nusižengimo teisena, tarnybinis patikrinimas tęsiamas ir tarnybinė nuobauda turi būti paskirta ar sprendimas dėl pareigūno atleidimo iš tarnybos už pareigūno vardo pažeminimą turi būti priimtas ne vėliau kaip per 2 mėnesius nuo šių sąlygų atsiradimo. Kai pareigūno veika turi savarankiško tarnybinio nusižengimo ar pareigūno vardą žeminančios veikos požymių, pagal kuriuos akivaizdžiai galima šį tarnybinį nusižengimą ar pareigūno vardo pažeminimą atriboti nuo nusikalstamos veikos ar administracinio nusižengimo, tarnybinio nusižengimo ar pareigūno vardo pažeminimo veikos tyrimas tęsiamas neatsižvelgiant į baudžiamojo proceso ar bylos dėl administracinio nusižengimo teisenos eigą.
 
-6. Pradėjus tarnybinio nusižengimo tyrimą, reikalaujama, kad pareigūnas raštu pateiktų paaiškinimą. Tarnybinio nusižengimo tyrimo procedūra tęsiama ir pareigūnui atsisakius pateikti paaiškinimą.
+6. Pradėjus tarnybinio nusižengimo tyrimą, siūloma, kad pareigūnas pateiktų rašytinį paaiškinimą. Tarnybinio nusižengimo tyrimo procedūra tęsiama ir pareigūnui atsisakius pateikti paaiškinimą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
 7. Pareigūnas ir iš Vadovybės apsaugos tarnybos atleistas pareigūnas, dėl kurių pradėtas tarnybinis patikrinimas, turi teisę: turėti atstovą, turintį tokias pačias teises kaip ir jo atstovaujamasis tarnybinio patikrinimo metu, kuriam jis atstovauja, būti raštu informuotas apie pradėtą tarnybinį patikrinimą dėl jo galimai padaryto tarnybinio nusižengimo ir jo prašymu susipažinti su Vadovybės apsaugos tarnybos turimais neįslaptintais duomenimis apie galimai jo padarytą tarnybinį nusižengimą arba gauti šiuos duomenis; teikti paaiškinimus, prašymus ir įrodymus ar kitą informaciją dėl jo galimai padaryto tarnybinio nusižengimo; dalyvauti vietoje tikrinant su galimai jo padarytu tarnybiniu nusižengimu susijusius faktinius duomenis; pareikšti motyvuotą nušalinimą tarnybinį nusižengimą tirti įgaliotiems pareigūnams dėl jų galimo šališkumo ir apskųsti šių asmenų veikimą ar neveikimą; gauti baigus tarnybinį patikrinimą priimtą sprendimą, jo prašymu susipažinti su neįslaptinta tarnybinio patikrinimo metu surinkta medžiaga ir gauti šių dokumentų kopijas; skųsti sprendimus, priimtus baigus tarnybinį patikrinimą.
 
-8. Tarnybinė nuobauda turi būti paskirta ne vėliau kaip per vieną mėnesį nuo tarnybinio nusižengimo paaiškėjimo dienos. Į šį terminą neįskaitomas laikas, kurį pareigūnas nebuvo tarnyboje dėl laikinojo nedarbingumo, komandiruotės arba atostogų, taip pat laikas, per kurį įstatymų nustatyta tvarka turi būti išnagrinėtas skundas dėl profesinės sąjungos renkamojo organo nesutikimo dėl tarnybinės nuobaudos skyrimo pareigūnui. Tarnybinio nusižengimo paaiškėjimo diena laikoma Vadovybės apsaugos tarnybos direktoriaus tarnybinio patikrinimo išvados patvirtinimo diena. Negalima skirti tarnybinės nuobaudos, jeigu nuo tarnybinio nusižengimo padarymo dienos praėjo vieni metai, išskyrus atvejus, kai tarnybinis patikrinimas buvo sustabdytas šio straipsnio 5 dalyje nustatytais atvejais arba kai tarnybinis nusižengimas nustatytas atliekant auditą, piniginių ar kitokių vertybių inventorizaciją ar kompetentingos institucijos atliekamo tyrimo, patikrinimo metu, arba kai yra pažeidžiamos Viešųjų ir privačių interesų derinimo įstatymo nuostatos. Šiais atvejais tarnybinė nuobauda turi būti paskirta ne vėliau kaip per 3 metus nuo tarnybinio nusižengimo padarymo dienos. Tarnybinės atsakomybės už pareigūno vardo pažeminimą senaties terminas – taip pat 3 metai. Šis terminas skaičiuojamas nuo veikos padarymo dienos.
+8. Tarnybinė nuobauda turi būti paskirta ne vėliau kaip per vieną mėnesį nuo tarnybinio nusižengimo paaiškėjimo dienos. Į šį terminą neįskaitomas laikas, kurį pareigūnas, dėl kurio atliekamas tarnybinis patikrinimas, nebuvo tarnyboje dėl laikinojo nedarbingumo, komandiruotės arba atostogų, taip pat laikas, per kurį įstatymų nustatyta tvarka turi būti išnagrinėtas skundas dėl profesinės sąjungos renkamojo organo nesutikimo dėl tarnybinės nuobaudos skyrimo pareigūnui. Tarnybinio nusižengimo paaiškėjimo diena laikoma Vadovybės apsaugos tarnybos direktoriaus tarnybinio patikrinimo išvados patvirtinimo diena. Negalima skirti tarnybinės nuobaudos, jeigu nuo tarnybinio nusižengimo padarymo dienos praėjo 1 metai, išskyrus atvejus, kai tarnybinis patikrinimas buvo sustabdytas šio straipsnio 5 dalyje nustatytais atvejais arba kai tarnybinis nusižengimas nustatytas atliekant auditą, piniginių ar kitokių vertybių inventorizaciją ar kompetentingos institucijos atliekamo tyrimo, patikrinimo metu, arba kai yra pažeidžiamos Viešųjų ir privačių interesų derinimo įstatymo nuostatos. Šiais atvejais tarnybinė nuobauda turi būti paskirta ne vėliau kaip per 3 metus nuo tarnybinio nusižengimo padarymo dienos. Tarnybinės atsakomybės už pareigūno vardo pažeminimą senaties terminas – 3 metai. Šis terminas skaičiuojamas nuo veikos padarymo dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
 9. Tarnybinės nuobaudos skiriamos Vadovybės apsaugos tarnybos direktoriaus sprendimu.
 
@@ -1470,7 +1598,9 @@ Straipsnio dalies pakeitimai:
 
 2) tarnybinis nusižengimas buvo tęsiamas nepaisant reikalavimo jį nutraukti;
 
-3) tarnybinis nusižengimas per metus padarytas pakartotinai;
+3) tarnybinis nusižengimas padarytas turint galiojančią tarnybinę nuobaudą;
+Straipsnio punkto pakeitimai:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
 4) tarnybinį nusižengimą padarė asmenų grupė;
 
@@ -1656,7 +1786,9 @@ VADOVYBĖS APSAUGOS TARNYBOS REZERVAS
 
 1. Vadovybės apsaugos tarnybos rezervas formuojamas ir asmenys į šį rezervą įtraukiami Vadovybės apsaugos tarnybos direktoriaus nustatyta tvarka.
 
-2. Vadovybės apsaugos tarnybos rezervo nariais gali būti buvę Vadovybės apsaugos tarnybos pareigūnai, atitinkantys šio įstatymo 19 straipsnio 2 dalies 1, 2, 8 punktuose, 3 dalyje, 20 straipsnio 1 dalies 1, 2, 4, 6 punktuose nustatytus reikalavimus, ne vyresni kaip 65 metų amžiaus, savanoriškais pagrindais jų rašytiniu prašymu Vadovybės apsaugos tarnybos direktoriaus nustatyta tvarka įtraukti į Vadovybės apsaugos tarnybos rezervą.
+2. Vadovybės apsaugos tarnybos rezervo nariais gali būti buvę Vadovybės apsaugos tarnybos pareigūnai, atitinkantys šio įstatymo 19 straipsnio 2 dalies 1, 2, 8 punktuose, 3 dalyje, 20 straipsnio 1 dalies 1, 2, 4, 6, 7 punktuose nustatytus reikalavimus, ne vyresni kaip 65 metų amžiaus, savanoriškais pagrindais jų rašytiniu prašymu Vadovybės apsaugos tarnybos direktoriaus nustatyta tvarka įtraukti į Vadovybės apsaugos tarnybos rezervą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
 73 straipsnis. Buvimo Vadovybės apsaugos tarnybos rezerve ypatumai
 
@@ -1664,7 +1796,9 @@ VADOVYBĖS APSAUGOS TARNYBOS REZERVAS
 
 2. Vadovybės apsaugos tarnybos rezervo nario žūties (mirties), sužalojimo, susižalojimo arba sveikatos sutrikdymo Vadovybės apsaugos tarnybos organizuojamų kvalifikacijos palaikymo ir tobulinimo pratybų ar mokymų metu atvejais kompensacijos mokamos šio įstatymo 55 straipsnio 1 ir 3 dalyse nustatytomis sąlygomis ir tvarka, išskyrus tai, kad kompensacijų dydis apskaičiuojamas pagal įvykio metu buvusią Vyriausybės nustatytą minimaliąją mėnesinę algą.
 
-3. Buvusį Vadovybės apsaugos tarnybos pareigūną įtraukus į Vadovybės apsaugos tarnybos rezervą, jo atleidimo iš Vadovybės apsaugos tarnybos dieną turėtas tarnybinis rangas tampa garbės atsargos tarnybiniu rangu nuo šio asmens įtraukimo į Vadovybės apsaugos tarnybos rezervą dienos.
+3. Buvusį Vadovybės apsaugos tarnybos pareigūną įtraukus į Vadovybės apsaugos tarnybos rezervą, jo atleidimo iš Vadovybės apsaugos tarnybos dieną turėtas tarnybinis rangas tampa atsargos tarnybiniu rangu nuo šio asmens įtraukimo į Vadovybės apsaugos tarnybos rezervą dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
 74 straipsnis. Vadovybės apsaugos tarnybos rezervo narių pasitelkimas
 
@@ -1672,7 +1806,9 @@ VADOVYBĖS APSAUGOS TARNYBOS REZERVAS
 
 2. Vadovybės apsaugos tarnybos rezervo nariai, pasitelkiami Vadovybės apsaugos tarnybos funkcijoms atlikti, Vadovybės apsaugos tarnybos direktoriaus nustatyta tvarka gali būti laikinai skiriami į pareigūno pareigas, sudarant su jais terminuotas pareigūnų tarnybos sutartis, arba su jais gali būti sudaromos terminuotos darbo sutartys.
 
-3. Vadovybės apsaugos tarnybos rezervo nariai, laikinai skiriami į pareigūno pareigas, turi atitikti šio įstatymo 19 straipsnio 2 dalies 6 ir 7 punktuose, 21 straipsnio 4 dalyje nustatytus reikalavimus. Jų sveikatos būklė tikrinama atliekant specializuotą medicininę ekspertizę. Jiems taip pat yra taikomi šio įstatymo 31 straipsnyje numatyti apribojimai.
+3. Vadovybės apsaugos tarnybos rezervo nariai, laikinai skiriami į pareigūno pareigas, turi atitikti šio įstatymo 19 straipsnio 2 dalies 6 ir 7 punktuose, 20 straipsnio 1 dalies 7 punkte, 21 straipsnio 4 dalyje nustatytus reikalavimus. Jų sveikatos būklė tikrinama atliekant specializuotą medicininę ekspertizę. Jiems taip pat yra taikomi šio įstatymo 20 straipsnio 1 dalies 5 punkte ir 31 straipsnyje numatyti apribojimai.
+Straipsnio dalies pakeitimai:
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
 75 straipsnis. Išbraukimas iš Vadovybės apsaugos tarnybos rezervo
 
@@ -1707,51 +1843,52 @@ LIETUVOS RESPUBLIKOS VADOVYBĖS APSAUGOS TARNYBOS PAREIGŪNŲ PAREIGINIŲ ALGŲ 
  1.
  Pirmasis tarnybinis rangas
  Direktorius
- 3,8
+ 4,0
 
  2.
  Antrasis tarnybinis rangas
  Direktoriaus pirmasis pavaduotojas, direktoriaus pavaduotojas
- nuo 2,29
+ nuo 2,3
 
  3.
  Trečiasis tarnybinis rangas
  Valdybos viršininkas
- nuo 1,80
+ nuo 2,0
 
  4.
  Ketvirtasis tarnybinis rangas
  Valdybos viršininko pavaduotojas; skyriaus, kuris nėra kito struktūrinio padalinio sudedamoji dalis, viršininkas
- nuo 1,72
+ nuo 1,8
 
  5.
  Penktasis tarnybinis rangas
  Skyriaus, kuris yra kito struktūrinio padalinio sudedamoji dalis, viršininkas
- nuo 1,41
+ nuo 1,7
 
  6.
  Šeštasis tarnybinis rangas
  Vyriausiasis agentas
- nuo 1,12
+ nuo 1,4
 
  7.
  Septintasis tarnybinis rangas
  Vyresnysis agentas
- nuo 0,97
+ nuo 1,3
 
  8.
  Aštuntasis tarnybinis rangas
  Agentas
- nuo 0,94
+ nuo 1,2
 
  9.
  Devintasis tarnybinis rangas
  Jaunesnysis agentas
- nuo 0,77
+ nuo 1,1
 
-–––––––––––––––––––
+__________________
 Priedo pakeitimai:
 [Nr. XIV-2412](../../pakeitimai/2023/XIV-1921.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25930
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
 
 Pakeitimai:
 
@@ -1854,3 +1991,8 @@ Lietuvos Respublikos vadovybės apsaugos įstatymo Nr. IX-1183 2, 70 ir 71 strai
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-719](../../pakeitimai/2025/XV-719.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23011
 Lietuvos Respublikos vadovybės apsaugos įstatymo Nr. IX-1183 pakeitimo įstatymo Nr. XIII-2901 2 straipsnio pakeitimo įstatymas
+
+21.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-718](../../pakeitimai/2025/XV-718.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23010
+Lietuvos Respublikos vadovybės apsaugos įstatymo Nr. IX-1183 1, 2, 4, 5, 9, 10, 11, 13, 14, 15, 16, 18, 19, 20, 23, 27, 36, 37, 38, 40, 45, 50, 55, 57, 58, 59, 60, 61, 65, 66, 72, 73, 74 straipsnių ir priedo pakeitimo, Įstatymo papildymo 63-1 straipsniu bei 35 straipsnio pripažinimo netekusiu galios įstatymas
