@@ -1,5 +1,10 @@
 Įstatymas paskelbtas: Žin. 2001, Nr. 110-3992, i. k. 1011010ISTA00IX-675
 
+TAR pastaba. Lietuvos Respublikos pelno mokesčio įstatymo 58 straipsnio 16-2 ir 16-3 dalių nuostatos dėl lengvatos taikymo 20 mokestinių laikotarpių, pradedant tuo mokestiniu laikotarpiu, kurį buvo pasiekta 20 milijonų eurų investicijų suma, o kai investuojama Vilniuje, – 30 milijonų eurų investicijų suma ir juridinis asmuo tenkina visus kitus reikalavimus, nurodytus Lietuvos Respublikos investicijų įstatymo 2 straipsnio 25 dalies 1 arba 2 punkte, arba 20 mokestinių laikotarpių, pradedant tuo mokestiniu laikotarpiu, kurį buvo pasiekta 110 milijonų eurų investicijų suma ir juridinis asmuo tenkina visus kitus reikalavimus, nurodytus Investicijų įstatymo 2 straipsnio 25 dalies 1 arba 2 punkte, taikomos po 2025 m. lapkričio 1 d. pasirašytoms stambaus projekto investicijų sutartims.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-383](../../pakeitimai/2025/XV-285.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12038
+Lietuvos Respublikos pelno mokesčio įstatymo Nr. IX-675 58 straipsnio pakeitimo įstatymas
+
 LIETUVOS RESPUBLIKOS
 PELNO MOKESČIO
 ĮSTATYMAS
@@ -419,25 +424,29 @@ Straipsnio pakeitimai:
 
 1. Taikomi šie pelno mokesčio tarifai:
 
-1) Lietuvos vieneto, nuolatinių buveinių apmokestinamasis pelnas apmokestinamas taikant 16 procentų mokesčio tarifą, jeigu šis Įstatymas nenustato ko kita;
+1) Lietuvos vieneto, nuolatinių buveinių apmokestinamasis pelnas apmokestinamas taikant 17 procentų mokesčio tarifą, jeigu šis Įstatymas nenustato ko kita;
 
-2) užsienio vienetų pajamos, kurių šaltinis yra Lietuvos Respublikoje, gautos ne per jų nuolatines buveines Lietuvos Respublikoje, išvardytos šio Įstatymo 4 straipsnio 4 dalies 3 ir 5 punktuose, apmokestinamos be atskaitymų taikant 10 procentų mokesčio tarifą, o išvardytos šio Įstatymo 4 straipsnio 4 dalies 4, 6 ir 7 punktuose, – taikant 16 procentų mokesčio tarifą, jeigu šis Įstatymas nenustato ko kita. Užsienio vienetų, kurie yra įregistruoti ar kitaip organizuoti Europos ekonominės erdvės valstybėje arba valstybėje, su kuria sudaryta ir taikoma dvigubo apmokestinimo išvengimo sutartis, pajamos, kurių šaltinis yra Lietuvos Respublikoje, gautos ne per jų nuolatines buveines Lietuvos Respublikoje, išvardytos šio Įstatymo 4 straipsnio 4 dalies 1 punkte, neapmokestinamos. Užsienio vienetų, kurie nėra įregistruoti ar kitaip organizuoti Europos ekonominės erdvės valstybėje arba valstybėje, su kuria sudaryta ir taikoma dvigubo apmokestinimo išvengimo sutartis, pajamos, kurių šaltinis yra Lietuvos Respublikoje, gautos ne per jų nuolatines buveines Lietuvos Respublikoje, išvardytos šio Įstatymo 4 straipsnio 4 dalies 1 punkte, apmokestinamos be atskaitymų taikant 10 procentų mokesčio tarifą;
+2) užsienio vienetų pajamos, kurių šaltinis yra Lietuvos Respublikoje, gautos ne per jų nuolatines buveines Lietuvos Respublikoje, išvardytos šio Įstatymo 4 straipsnio 4 dalies 3 ir 5 punktuose, apmokestinamos be atskaitymų taikant 10 procentų mokesčio tarifą, o išvardytos šio Įstatymo 4 straipsnio 4 dalies 4, 6 ir 7 punktuose, – taikant 17 procentų mokesčio tarifą, jeigu šis Įstatymas nenustato ko kita. Užsienio vienetų, kurie yra įregistruoti ar kitaip organizuoti Europos ekonominės erdvės valstybėje arba valstybėje, su kuria sudaryta ir taikoma dvigubo apmokestinimo išvengimo sutartis, pajamos, kurių šaltinis yra Lietuvos Respublikoje, gautos ne per jų nuolatines buveines Lietuvos Respublikoje, išvardytos šio Įstatymo 4 straipsnio 4 dalies 1 punkte, neapmokestinamos. Užsienio vienetų, kurie nėra įregistruoti ar kitaip organizuoti Europos ekonominės erdvės valstybėje arba valstybėje, su kuria sudaryta ir taikoma dvigubo apmokestinimo išvengimo sutartis, pajamos, kurių šaltinis yra Lietuvos Respublikoje, gautos ne per jų nuolatines buveines Lietuvos Respublikoje, išvardytos šio Įstatymo 4 straipsnio 4 dalies 1 punkte, apmokestinamos be atskaitymų taikant 10 procentų mokesčio tarifą;
 
-3) pajamos iš paskirstytojo pelno apmokestinamos taikant 16 procentų mokesčio tarifą;
+3) pajamos iš paskirstytojo pelno apmokestinamos taikant 17 procentų mokesčio tarifą;
 
-4) gauta parama, panaudota ne pagal Lietuvos Respublikos labdaros ir paramos įstatyme nustatytą paramos paskirtį, taip pat iš vieno paramos teikėjo per mokestinį laikotarpį grynais pinigais gautos paramos dalis, viršijanti 250 MGL dydžio sumą, apmokestinama be atskaitymų, taikant 16 procentų mokesčio tarifą.
+4) gauta parama, panaudota ne pagal Lietuvos Respublikos labdaros ir paramos įstatyme nustatytą paramos paskirtį, taip pat iš vieno paramos teikėjo per mokestinį laikotarpį grynais pinigais gautos paramos dalis, viršijanti 250 MGL dydžio sumą, apmokestinama be atskaitymų, taikant 17 procentų mokesčio tarifą.
 
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2774](../../pakeitimai/2024/XIV-2443.md), 2024-06-20, paskelbta TAR 2024-06-28, i. k. 2024-12078
+[Nr. XV-285](../../pakeitimai/2025/XV-285.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11281
 
-2. Vienetų, kuriuose vidutinis sąrašuose esančių darbuotojų skaičius neviršija 10 žmonių ir mokestinio laikotarpio pajamos neviršija 300 000 eurų, pirmojo mokestinio laikotarpio apmokestinamasis pelnas apmokestinamas taikant 0 procentų mokesčio tarifą, kitų mokestinių laikotarpių apmokestinamasis pelnas – taikant 6 procentų mokesčio tarifą, išskyrus šio straipsnio 3 dalyje nustatytus atvejus. Šioje dalyje nustatytas 0 procentų mokesčio tarifas taikomas tik tokiam vienetui, kurio dalyvis (dalyviai) yra fizinis asmuo (fiziniai asmenys), ir tik tuo atveju, kai per tris vienas po kito einančius mokestinius laikotarpius, įskaitant pirmąjį mokestinį laikotarpį, vieneto veikla nėra sustabdoma, vienetas nėra likviduojamas, reorganizuojamas ir vieneto akcijos (dalys, pajai) nėra perleidžiamos naujiems dalyviams.
+2. Vienetų, kuriuose mokestinio laikotarpio pajamos neviršija 300 000 eurų, pirmojo ir antrojo mokestinių laikotarpių apmokestinamasis pelnas apmokestinamas taikant 0 procentų mokesčio tarifą, kitų mokestinių laikotarpių apmokestinamasis pelnas – taikant 7 procentų mokesčio tarifą, išskyrus šio straipsnio 3 dalyje nustatytus atvejus. Šioje dalyje nustatytas 0 procentų mokesčio tarifas taikomas tik tokiam vienetui, kurio dalyvis (dalyviai) yra fizinis asmuo (fiziniai asmenys), ir tik tuo atveju, kai per tris vienas po kito einančius mokestinius laikotarpius, įskaitant pirmąjį ir antrąjį mokestinius laikotarpius, vieneto veikla nėra sustabdoma, vienetas nėra likviduojamas, reorganizuojamas ir vieneto akcijos (dalys, pajai) nėra perleidžiamos naujiems dalyviams.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1131](../../pakeitimai/2014/XII-1131.md), 2014-09-23, paskelbta TAR 2014-10-03, i. k. 2014-13610
 [Nr. XIII-842](../../pakeitimai/2017/XIII-842.md), 2017-12-07, paskelbta TAR 2017-12-22, i. k. 2017-20681
 [Nr. XIII-1333](../../pakeitimai/2018/XIII-1187.md), 2018-06-28, paskelbta TAR 2018-06-30, i. k. 2018-10976
 [Nr. XIV-2774](../../pakeitimai/2024/XIV-2443.md), 2024-06-20, paskelbta TAR 2024-06-28, i. k. 2024-12078
+[Nr. XV-285](../../pakeitimai/2025/XV-285.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11281
 
-3. Šio straipsnio 2 dalies nuostatos netaikomos, kai šioje dalyje nurodytų susijusių vienetų bendras vidutinis sąrašuose esančių darbuotojų skaičius viršija 10 žmonių ir (arba) mokestinio laikotarpio bendros pajamos viršija 300 000 eurų:
+3. Šio straipsnio 2 dalies nuostatos netaikomos, kai šioje dalyje nurodytų susijusių vienetų mokestinio laikotarpio bendros pajamos viršija 300 000 eurų:
+Straipsnio dalies pakeitimai:
+[Nr. XV-285](../../pakeitimai/2025/XV-285.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11281
 
 1) vienetams (individualioms (personalinėms) įmonėms), kurių dalyvis ar jo šeimos nariai yra ir kitų vienetų (individualių (personalinių) įmonių) dalyviai;
 
@@ -462,14 +471,16 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies naikinimas:
 [Nr. XIII-842](../../pakeitimai/2017/XIII-842.md), 2017-12-07, paskelbta TAR 2017-12-22, i. k. 2017-20681
 
-6. Kooperatinių bendrovių (kooperatyvų), kurių per mokestinį laikotarpį daugiau kaip 50 procentų pajamų sudaro pajamos iš žemės ūkio veiklos, įskaitant kooperatinių bendrovių (kooperatyvų) pajamas už parduotus įsigytus iš savo narių šių narių pagamintus žemės ūkio produktus, apmokestinamasis pelnas apmokestinamas taikant 6 procentų mokesčio tarifą.
+6. Kooperatinių bendrovių (kooperatyvų), kurių per mokestinį laikotarpį daugiau kaip 50 procentų pajamų sudaro pajamos iš žemės ūkio veiklos, įskaitant kooperatinių bendrovių (kooperatyvų) pajamas už parduotus įsigytus iš savo narių šių narių pagamintus žemės ūkio produktus, apmokestinamasis pelnas apmokestinamas taikant 7 procentų mokesčio tarifą.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-842](../../pakeitimai/2017/XIII-842.md), 2017-12-07, paskelbta TAR 2017-12-22, i. k. 2017-20681
 [Nr. XIV-2774](../../pakeitimai/2024/XIV-2443.md), 2024-06-20, paskelbta TAR 2024-06-28, i. k. 2024-12078
+[Nr. XV-285](../../pakeitimai/2025/XV-285.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11281
 
-7. Lietuvos vieneto, nuolatinių buveinių pagal šio straipsnio 9 dalyje nustatytą formulę apskaičiuota apmokestinamojo pelno iš turto naudojimo, pardavimo ar kitokio perleidimo nuosavybėn dalis apmokestinama taikant 6 procentų mokesčio tarifą, jeigu:
+7. Lietuvos vieneto, nuolatinių buveinių pagal šio straipsnio 9 dalyje nustatytą formulę apskaičiuota apmokestinamojo pelno iš turto naudojimo, pardavimo ar kitokio perleidimo nuosavybėn dalis apmokestinama taikant 7 procentų mokesčio tarifą, jeigu:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2774](../../pakeitimai/2024/XIV-2443.md), 2024-06-20, paskelbta TAR 2024-06-28, i. k. 2024-12078
+[Nr. XV-285](../../pakeitimai/2025/XV-285.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11281
 
 1) pajamas iš minėto turto naudojimo, pardavimo ar kitokio perleidimo nuosavybėn gauna tik jį sukūręs Lietuvos vienetas ar nuolatinė buveinė ir tik jie dėl minėtų pajamų uždirbimo patiria visas išlaidas ir
 
@@ -808,10 +819,14 @@ TAR pastaba. 13 punkto nuostatos taikomos apskaičiuojant ir deklaruojant 2019 m
 Papildyta straipsnio punktu:
 [Nr. XIII-1697](../../pakeitimai/2018/XIII-1187.md), 2018-12-06, paskelbta TAR 2018-12-20, i. k. 2018-20938
 
-14) lengvųjų automobilių įsigijimo ir nuomos išlaidos, išskyrus atvejus, kai šie automobiliai naudojami tik nuomos veiklai vykdyti, vairavimo mokymo paslaugoms ar transporto paslaugoms teikti.
+14) lengvųjų automobilių įsigijimo ir nuomos išlaidos, išskyrus atvejus, kai šie automobiliai naudojami tik nuomos veiklai vykdyti, vairavimo mokymo paslaugoms ar transporto paslaugoms teikti;
 TAR pastaba: nuostatos taikomos apskaičiuojant pelno mokestį, kai apmokestinamojo vieneto pajamoms uždirbti naudojami lengvieji automobiliai, įsigyti ar išsinuomoti nuo 2025 m. sausio 1 d.
 Papildyta straipsnio punktu:
 [Nr. XIV-2774](../../pakeitimai/2024/XIV-2443.md), 2024-06-20, paskelbta TAR 2024-06-28, i. k. 2024-12078
+
+15) stipendijos.
+Papildyta straipsnio punktu:
+[Nr. XV-285](../../pakeitimai/2025/XV-285.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11281
 
 Straipsnio pakeitimai:
 [Nr. X-1484](../../pakeitimai/2008/X-1484.md), 2008-04-10, Žin., 2008, Nr. 47-1749 (2008-04-24)
@@ -907,7 +922,13 @@ Straipsnio dalies pakeitimai:
 
 11. Vienetas gali pasirinkti viso ilgalaikio turto nusidėvėjimą arba amortizaciją skaičiuoti nuo kito mėnesio pirmosios dienos po ilgalaikio turto naudojimo pradžios pagal šio Įstatymo 1 priedėlyje nustatytus normatyvus tiesiniu metodu.
 
-12. Vienetai, atlikę ilgalaikio turto rekonstravimą ar remontą, kuris pailgino turto naudingo tarnavimo laiką arba pagerino jo naudingąsias savybes, pakeitę jo naudojimo paskirtį, įsigiję kitą to paties ilgalaikio turto dalį, arba vietos mokesčio administratoriaus sutikimu dėl objektyvių aplinkybių gali tikslinti ilgalaikio turto nusidėvėjimo arba amortizacijos normatyvus.
+12. Vienetai, atlikę ilgalaikio turto rekonstravimą ar remontą, kuris pailgino turto naudingo tarnavimo laiką arba pagerino jo naudingąsias savybes, pakeitę jo naudojimo paskirtį, įsigiję kitą to paties ilgalaikio turto dalį arba dėl kitų objektyvių aplinkybių gali tikslinti ilgalaikio turto nusidėvėjimo arba amortizacijos normatyvus.
+Straipsnio dalies pakeitimai:
+[Nr. XV-285](../../pakeitimai/2025/XV-285.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11281
+
+13. Neatsižvelgiant į šio straipsnio nuostatas, visa ilgalaikio turto, priskirto šio Įstatymo 1 priedėlyje nurodytoms ilgalaikio turto grupėms „mašinos ir įrengimai“, „įrenginiai (statiniai, gręžiniai ir kt.)“, „kompiuterinė technika ir ryšių priemonės (kompiuteriai, jų tinklai ir įranga)“, „programinė įranga“, „įsigytos teisės“ ir ilgalaikio turto grupės „krovininiai automobiliai, priekabos ir puspriekabės, autobusai – ne senesni kaip 5 metų“ turtui – krovininiams automobiliams, priekaboms ir puspriekabėms, įsigijimo kaina gali būti atskaitoma iš pajamų tą mokestinį laikotarpį, kurį ilgalaikis turtas pradėtas naudoti. Jeigu ilgalaikis turtas, kurio įsigijimo kaina atskaityta pagal šios dalies nuostatas, naudojamas vieneto veikloje trumpiau negu 3 metus, išskyrus vieneto pabaigą ir atvejus, kai ilgalaikis turtas nebenaudojamas ar perleidžiamas dėl teisės aktų reikalavimų, prarandamas dėl nenugalimos jėgos (force majeure) aplinkybių ar nusikalstamos trečiųjų asmenų veiklos, taip pat kai šio Įstatymo 41 straipsnyje nustatytais reorganizavimo ir perleidimo atvejais vienetas perleidžia ilgalaikį turtą kitam vienetui ir įsigyjantysis vienetas, kaip jis suprantamas pagal šio Įstatymo 41 straipsnio 2 dalį, perimtą ilgalaikį turtą naudoja iki tol, kol sueis ne mažiau kaip 3 metai nuo ilgalaikio turto naudojimo jį perleidžiančiajame vienete, kaip jis suprantamas pagal šio Įstatymo 41 straipsnio 2 dalį, pradžios, apskaičiuotas praėjusių mokestinių laikotarpių pelno mokestis perskaičiuojamas taikant šio Įstatymo 1 priedėlyje nustatytus nusidėvėjimo arba amortizacijos normatyvus. Šios dalies nuostatos netaikomos ilgalaikiam turtui, kurio įsigijimo išlaidomis mažinamas apmokestinamasis pelnas pagal šio Įstatymo 461 straipsnio nuostatas.
+Papildyta straipsnio dalimi:
+[Nr. XV-285](../../pakeitimai/2025/XV-285.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11281
 
 Straipsnio pakeitimai:
 [Nr. IX-1659](../../pakeitimai/2003/IX-1659.md), 2003-07-01, Žin., 2003, Nr. 74-3417 (2003-07-25)
@@ -1082,10 +1103,11 @@ Papildyta straipsnio dalimi:
 
 3. Jeigu mokesčio mokėtojas gauna mokestinius nuostolius ilgiau negu vienerius mokestinius metus, pirmiausia perkeliami ankstesnių metų mokestinio laikotarpio nuostoliai. Vėliau patirti nuostoliai perkeliami tik padengus ankstesnių mokestinių laikotarpių nuostolius.
 
-4. Mokestinio laikotarpio nuostolius, išskyrus nuostolius dėl vertybinių popierių ir (arba) išvestinių finansinių priemonių perleidimo (ne finansų įstaigų) ir nuostolius dėl turto naudojimo, pardavimo ar kitokio perleidimo nuosavybėn, apskaičiuotus pagal šio Įstatymo 5 straipsnio 9 dalyje nustatytą formulę, galima perkėlinėti neribotą laikotarpį, tačiau toks perkėlimas nutraukiamas, jeigu vienetas nebetęsia veiklos, dėl kurios šie nuostoliai susidarė, išskyrus atvejus, kai vienetas veiklos nebetęsia dėl nuo jo nepriklausančių priežasčių. Šioje dalyje nurodytų perkeliamų atskaitomų mokestinių nuostolių, išskyrus mokestinius nuostolius vienetų, kurių apmokestinamasis pelnas pagal šio Įstatymo 5 straipsnio 2 dalies nuostatas apmokestinamas taikant 6 procentų mokesčio tarifą, suma negali būti didesnė kaip 70 procentų mokesčio mokėtojo mokestinio laikotarpio pajamų, apskaičiuotų iš pajamų atėmus neapmokestinamąsias pajamas, leidžiamus atskaitymus ir ribojamų dydžių leidžiamus atskaitymus, išskyrus ankstesnių metų mokestinių laikotarpių nuostolius.
+4. Mokestinio laikotarpio nuostolius, išskyrus nuostolius dėl vertybinių popierių ir (arba) išvestinių finansinių priemonių perleidimo (ne finansų įstaigų) ir nuostolius dėl turto naudojimo, pardavimo ar kitokio perleidimo nuosavybėn, apskaičiuotus pagal šio Įstatymo 5 straipsnio 9 dalyje nustatytą formulę, galima perkelti neribotą laikotarpį, tačiau toks perkėlimas nutraukiamas, jeigu vienetas nebetęsia veiklos, dėl kurios šie nuostoliai susidarė, išskyrus atvejus, kai vienetas veiklos nebetęsia dėl nuo jo nepriklausančių priežasčių. Šioje dalyje nurodytų perkeliamų atskaitomų mokestinių nuostolių, išskyrus mokestinius nuostolius vienetų, kurių apmokestinamasis pelnas pagal šio Įstatymo 5 straipsnio 2 dalies nuostatas apmokestinamas taikant 7 procentų mokesčio tarifą, suma negali būti didesnė kaip 70 procentų mokesčio mokėtojo mokestinio laikotarpio pajamų, apskaičiuotų iš pajamų atėmus neapmokestinamąsias pajamas, leidžiamus atskaitymus ir ribojamų dydžių leidžiamus atskaitymus, išskyrus ankstesnių metų mokestinių laikotarpių nuostolius.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2694](../../pakeitimai/2019/XIII-2694.md), 2019-12-17, paskelbta TAR 2019-12-30, i. k. 2019-21550
 [Nr. XIV-2774](../../pakeitimai/2024/XIV-2443.md), 2024-06-20, paskelbta TAR 2024-06-28, i. k. 2024-12078
+[Nr. XV-285](../../pakeitimai/2025/XV-285.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11281
 
 5. Nuostoliai dėl vertybinių popierių ir (arba) išvestinių finansinių priemonių perleidimo (ne finansų įstaigų) perkeliami ne ilgiau kaip penkis vienas po kito einančius mokestinius laikotarpius, pradedant tuo mokestiniu laikotarpiu, kuris eina po to mokestinio laikotarpio, kurį šie nuostoliai susidarė.
 
@@ -1173,6 +1195,25 @@ TAR pastaba:  straipsnio nuostatos taikomos apskaičiuojant pelno mokestį, kai 
 
 Papildyta straipsniu:
 [Nr. XIV-2774](../../pakeitimai/2024/XIV-2443.md), 2024-06-20, paskelbta TAR 2024-06-28, i. k. 2024-12078
+
+303 straipsnis. Stipendijos
+
+Mokestiniu laikotarpiu iš pajamų gali būti atskaitomos vieneto tiesiogiai mokamos stipendijos:
+
+1) Europos ekonominės erdvės valstybių ar valstybių, su kuriomis Lietuvos Respublika yra sudariusi ir taiko dvigubo apmokestinimo išvengimo sutartis, aukštųjų mokyklų studentams, kurie studijuoja pagal matematikos, gyvybės, inžinerijos ar technologijų mokslų studijų krypčių grupės studijų programas ir baigus šias studijų programas įgyjama aukštojo mokslo kvalifikacija, susijusi su vieneto vykdoma veikla, ir jeigu:
+
+a) stipendijos mokamos pagal vieneto, aukštosios mokyklos ir studento pasirašytas trišales sutartis ir
+
+b) stipendijos mokėjimo laikotarpiu stipendijos gavėjas nevaldo daugiau kaip 10 procentų stipendiją mokančio vieneto akcijų (dalių, pajų), nėra šio vieneto darbuotojas arba stipendiją mokančio vieneto dalyvio, valdančio daugiau kaip 10 procentų akcijų (dalių, pajų), arba darbuotojo šeimos narys (sutuoktinis, vaikas (įvaikis), ir
+
+c) tokia stipendija nėra susijusi su stipendijos gavėjo šiam vienetui atliktais arba atliekamais darbais, suteiktomis arba teikiamomis paslaugomis, ir
+
+d) metinė stipendijos suma neviršija 2 500 eurų per mokestinį laikotarpį;
+
+2) tyrėjams, kaip jie apibrėžiami Lietuvos Respublikos mokslo ir studijų įstatyme, vykdantiems mokslinių tyrimų ir eksperimentinės plėtros projektą, kai yra pasirašyta trišalė sutartis tarp vieneto, Europos ekonominės erdvės valstybių ar valstybių, su kuriomis Lietuvos Respublika yra sudariusi ir taiko dvigubo apmokestinimo išvengimo sutartis, aukštosios mokyklos ar mokslinių tyrimų instituto ir tyrėjo.
+
+Papildyta straipsniu:
+[Nr. XV-285](../../pakeitimai/2025/XV-285.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11281
 
 VI SKYRIUS
 NELEIDŽIAMI ATSKAITYMAI
@@ -1297,10 +1338,11 @@ Straipsnio pakeitimai:
 
 33 straipsnis. Dividendų, išmokamų Lietuvos vienetams, apmokestinimo tvarka
 
-1. Lietuvos vieneto gaunami dividendai už turimas Lietuvos vienetų akcijas, kapitalo dalį ar kitų teisių turėjimą apmokestinami taikant 16 procentų pelno mokesčio tarifą. Mokestį apskaičiuoja, išskaito ir sumoka į biudžetą dividendus išmokantis Lietuvos vienetas ne vėliau kaip iki mėnesio, einančio po mėnesio, kurį dividendai buvo išmokėti, penkioliktos dienos.
+1. Lietuvos vieneto gaunami dividendai už turimas Lietuvos vienetų akcijas, kapitalo dalį ar kitų teisių turėjimą apmokestinami taikant 17 procentų pelno mokesčio tarifą. Mokestį apskaičiuoja, išskaito ir sumoka į biudžetą dividendus išmokantis Lietuvos vienetas ne vėliau kaip iki mėnesio, einančio po mėnesio, kurį dividendai buvo išmokėti, penkioliktos dienos.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2262](../../pakeitimai/2016/XII-2262.md), 2016-03-22, paskelbta TAR 2016-03-25, i. k. 2016-06346
 [Nr. XIV-2774](../../pakeitimai/2024/XIV-2443.md), 2024-06-20, paskelbta TAR 2024-06-28, i. k. 2024-12078
+[Nr. XV-285](../../pakeitimai/2025/XV-285.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11281
 
 2. Lietuvos vieneto gaunami dividendai iš Lietuvos vienetų, kuriuose dividendus gaunantis Lietuvos vienetas ne trumpiau kaip 12 mėnesių be pertraukų, įskaitant dividendų paskirstymo momentą, valdo ne mažiau kaip 10 procentų balsus suteikiančių akcijų (dalių, pajų), pelno mokesčiu neapmokestinami ir neįtraukiami į juos gaunančio vieneto pajamas.
 
@@ -1320,10 +1362,11 @@ Straipsnio pakeitimai:
 
 34 straipsnis. Dividendai, išmokami užsienio vienetams
 
-1. Užsienio vienetų gaunami už turimas Lietuvos vieneto akcijas, kapitalo dalį ar kitų teisių turėjimą dividendai apmokestinami taikant 16 procentų pelno mokesčio tarifą. Mokestį apskaičiuoja, išskaito ir sumoka į biudžetą dividendus išmokantis Lietuvos vienetas ne vėliau kaip iki mėnesio, einančio po mėnesio, kurį dividendai buvo išmokėti, penkioliktos dienos.
+1. Užsienio vienetų gaunami už turimas Lietuvos vieneto akcijas, kapitalo dalį ar kitų teisių turėjimą dividendai apmokestinami taikant 17 procentų pelno mokesčio tarifą. Mokestį apskaičiuoja, išskaito ir sumoka į biudžetą dividendus išmokantis Lietuvos vienetas ne vėliau kaip iki mėnesio, einančio po mėnesio, kurį dividendai buvo išmokėti, penkioliktos dienos.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2262](../../pakeitimai/2016/XII-2262.md), 2016-03-22, paskelbta TAR 2016-03-25, i. k. 2016-06346
 [Nr. XIV-2774](../../pakeitimai/2024/XIV-2443.md), 2024-06-20, paskelbta TAR 2024-06-28, i. k. 2024-12078
+[Nr. XV-285](../../pakeitimai/2025/XV-285.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11281
 
 2. Lietuvos vieneto, kuriame dividendus gaunantis užsienio vienetas ne trumpiau kaip 12 mėnesių be pertraukų, įskaitant dividendų paskirstymo momentą, valdo ne mažiau kaip 10 procentų balsus suteikiančių akcijų (dalių, pajų), tam užsienio vienetui išmokami dividendai neapmokestinami, išskyrus atvejus, kai dividendus gaunantis užsienio vienetas įregistruotas ar kitaip organizuotas tikslinėse teritorijose.
 
@@ -1338,10 +1381,11 @@ Straipsnio pakeitimai:
 
 35 straipsnis. Užsienio vienetų dividendai
 
-1. Lietuvos vieneto už turimas ar nuolatinės buveinės už jai priskirtas užsienio vienetų akcijas, kapitalo dalį ar kitų teisių turėjimą gaunami dividendai apmokestinami taikant 16 procentų pelno mokesčio tarifą, išskyrus šio straipsnio 2 ir 3 dalyse nustatytus atvejus. Mokestį apskaičiuoja ir sumoka į biudžetą dividendus gaunantis Lietuvos vienetas ar nuolatinė buveinė ne vėliau kaip iki mėnesio, einančio po mėnesio, kurį dividendai buvo gauti, penkioliktos dienos.
+1. Lietuvos vieneto už turimas ar nuolatinės buveinės už jai priskirtas užsienio vienetų akcijas, kapitalo dalį ar kitų teisių turėjimą gaunami dividendai apmokestinami taikant 17 procentų pelno mokesčio tarifą, išskyrus šio straipsnio 2 ir 3 dalyse nustatytus atvejus. Mokestį apskaičiuoja ir sumoka į biudžetą dividendus gaunantis Lietuvos vienetas ar nuolatinė buveinė ne vėliau kaip iki mėnesio, einančio po mėnesio, kurį dividendai buvo gauti, penkioliktos dienos.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2262](../../pakeitimai/2016/XII-2262.md), 2016-03-22, paskelbta TAR 2016-03-25, i. k. 2016-06346
 [Nr. XIV-2774](../../pakeitimai/2024/XIV-2443.md), 2024-06-20, paskelbta TAR 2024-06-28, i. k. 2024-12078
+[Nr. XV-285](../../pakeitimai/2025/XV-285.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11281
 
 2. Lietuvos vieneto už turimas ar nuolatinės buveinės už jai priskirtas užsienio vienetų, kurie įregistruoti ar kitaip organizuoti Europos ekonominės erdvės valstybėje ir kurių pelnas yra apmokestinamas pelno mokesčiu arba jam tapačiu mokesčiu, akcijas, kapitalo dalį ar kitų teisių turėjimą gaunami dividendai neapmokestinami.
 
@@ -1482,9 +1526,10 @@ Straipsnio pakeitimai:
 
 4) kiekvienam 100 jūrų laivo NT vienetų nuo 25 001 jūrų laivo NT vieneto – 0,27 euro per dieną.
 
-2. Fiksuoto pelno mokesčio bazei be jokių atskaitymų taikomas 16 procentų tarifas.
+2. Fiksuoto pelno mokesčio bazei be jokių atskaitymų taikomas 17 procentų tarifas.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2774](../../pakeitimai/2024/XIV-2443.md), 2024-06-20, paskelbta TAR 2024-06-28, i. k. 2024-12078
+[Nr. XV-285](../../pakeitimai/2025/XV-285.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11281
 
 3. Nusidėvėjimo ar amortizacijos skaičiavimo apribojimai:
 
@@ -1657,14 +1702,15 @@ REORGANIZAVIMO, PERLEIDIMO, LIKVIDAVIMO PASKIRŲ ATVEJŲ APMOKESTINIMAS, TURTO V
 
 1. Vienetų, jų dalyvių pajamos bei nuostoliai kituose šio skyriaus straipsniuose nustatyta tvarka pripažįstami šiame straipsnyje nustatytais reorganizavimo ar perleidimo atvejais, kai:
 
-1) vienetų turtas, teisės ir pareigos perleidžiamos tarp Lietuvos vienetų, kurių apmokestinamasis pelnas yra apmokestinamas taikant šio Įstatymo 5 straipsnyje nustatytus 16 arba 6 procentų mokesčio tarifus, arba tarp užsienio vienetų – Europos Sąjungos valstybių narių rezidentų mokesčių tikslais, Europos Sąjungos valstybėse narėse turinčių verslo organizavimo formą, nurodytą 1990 m. liepos 23 d. Tarybos direktyvos 90/434/EB dėl bendros mokesčių sistemos, taikomos įvairių valstybių narių įmonių jungimui, skaidymui, turto perleidimui ir keitimuisi akcijomis, (toliau – Direktyva 90/434/EB) priede, ir esančių Direktyvos 90/434/EB 3 straipsnio c punkte nustatytų mokesčių mokėtojais, arba
+1) vienetų turtas, teisės ir pareigos perleidžiamos tarp Lietuvos vienetų, kurių apmokestinamasis pelnas yra apmokestinamas taikant šio Įstatymo 5 straipsnyje nustatytus 17 arba 7 procentų mokesčio tarifus, arba tarp užsienio vienetų – Europos Sąjungos valstybių narių rezidentų mokesčių tikslais, Europos Sąjungos valstybėse narėse turinčių verslo organizavimo formą, nurodytą 1990 m. liepos 23 d. Tarybos direktyvos 90/434/EB dėl bendros mokesčių sistemos, taikomos įvairių valstybių narių įmonių jungimui, skaidymui, turto perleidimui ir keitimuisi akcijomis, (toliau – Direktyva 90/434/EB) priede, ir esančių Direktyvos 90/434/EB 3 straipsnio c punkte nustatytų mokesčių mokėtojais, arba
 
-2) vienetų turtas, teisės ir pareigos perleidžiamos tarp Lietuvos vienetų, kurių apmokestinamasis pelnas yra apmokestinamas taikant šio Įstatymo 5 straipsnyje nustatytus 16 arba 6 procentų mokesčio tarifus, ir užsienio vienetų – Europos Sąjungos valstybių narių rezidentų mokesčių tikslais, Europos Sąjungos valstybėse narėse turinčių verslo organizavimo formą, nurodytą Direktyvos 90/434/EB priede, ir esančių Direktyvos 90/434/EB 3 straipsnio c punkte nustatytų mokesčių mokėtojais, arba
+2) vienetų turtas, teisės ir pareigos perleidžiamos tarp Lietuvos vienetų, kurių apmokestinamasis pelnas yra apmokestinamas taikant šio Įstatymo 5 straipsnyje nustatytus 17 arba 7 procentų mokesčio tarifus, ir užsienio vienetų – Europos Sąjungos valstybių narių rezidentų mokesčių tikslais, Europos Sąjungos valstybėse narėse turinčių verslo organizavimo formą, nurodytą Direktyvos 90/434/EB priede, ir esančių Direktyvos 90/434/EB 3 straipsnio c punkte nustatytų mokesčių mokėtojais, arba
 
 3) perkeliama vieneto (Europos bendrovės ar Europos kooperatinės bendrovės) registruota buveinė.
 
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2774](../../pakeitimai/2024/XIV-2443.md), 2024-06-20, paskelbta TAR 2024-06-28, i. k. 2024-12078
+[Nr. XV-285](../../pakeitimai/2025/XV-285.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11281
 
 2. Reorganizavimo ar perleidimo atvejai:
 
@@ -1738,9 +1784,10 @@ Straipsnio pakeitimai:
 
 6. Kai šio Įstatymo 41 straipsnio 2 dalies 9 punkte nustatytu atveju Lietuvos vienetas perkelia registruotą buveinę, šio Lietuvos vieneto mokestinio laikotarpio nuostolius, susidariusius iki registruotos buveinės perkėlimo ir šio Įstatymo nustatyta tvarka neperkeltus į kitus metus, tęsdamas šių nuostolių perkėlimą, gali perkelti vienetas, toliau vykdantis veiklą Lietuvos Respublikoje per nuolatinę buveinę.
 
-7. Šio straipsnio 4, 5 ir 6 dalyse nurodytas mokestinių nuostolių perkėlimas tęsiamas šio Įstatymo 30 straipsnyje nustatyta tvarka. Šio straipsnio 1 ir 2 dalyse nurodytas mokestinių nuostolių perkėlimas tęsiamas taip, kad tiek šiame straipsnyje nustatyta tvarka, tiek šio Įstatymo 30 straipsnyje nustatyta tvarka atskaitomų mokestinių nuostolių, išskyrus mokestinius nuostolius vienetų, kurių apmokestinamasis pelnas pagal šio Įstatymo 5 straipsnio 2 dalies nuostatas apmokestinamas taikant 6 procentų mokesčio tarifą, suma negali būti didesnė kaip 70 procentų mokesčio mokėtojo mokestinio laikotarpio pajamų, apskaičiuotų iš pajamų atėmus neapmokestinamąsias pajamas, leidžiamus atskaitymus ir ribojamų dydžių leidžiamus atskaitymus, išskyrus ankstesnių metų mokestinių laikotarpių nuostolius.
+7. Šio straipsnio 4, 5 ir 6 dalyse nurodytas mokestinių nuostolių perkėlimas tęsiamas šio Įstatymo 30 straipsnyje nustatyta tvarka. Šio straipsnio 1 ir 2 dalyse nurodytas mokestinių nuostolių perkėlimas tęsiamas taip, kad tiek šiame straipsnyje nustatyta tvarka, tiek šio Įstatymo 30 straipsnyje nustatyta tvarka atskaitomų mokestinių nuostolių, išskyrus mokestinius nuostolius vienetų, kurių apmokestinamasis pelnas pagal šio Įstatymo 5 straipsnio 2 dalies nuostatas apmokestinamas taikant 7 procentų mokesčio tarifą, suma negali būti didesnė kaip 70 procentų mokesčio mokėtojo mokestinio laikotarpio pajamų, apskaičiuotų iš pajamų atėmus neapmokestinamąsias pajamas, leidžiamus atskaitymus ir ribojamų dydžių leidžiamus atskaitymus, išskyrus ankstesnių metų mokestinių laikotarpių nuostolius.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2774](../../pakeitimai/2024/XIV-2443.md), 2024-06-20, paskelbta TAR 2024-06-28, i. k. 2024-12078
+[Nr. XV-285](../../pakeitimai/2025/XV-285.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11281
 
 Straipsnio pakeitimai:
 [Nr. X-456](../../pakeitimai/2005/X-456.md), 2005-12-20, Žin., 2005, Nr. 153-5635 (2005-12-31)
@@ -2027,11 +2074,14 @@ MOKESTINIŲ NUOSTOLIŲ PERDAVIMAS
 
 1. Vienetas šiame straipsnyje nustatyta tvarka gali perduoti už mokestinį laikotarpį apskaičiuotus mokestinius nuostolius (ar jų dalį) kitam vienetų grupės vienetui, kuris jam perduotais nuostoliais turi teisę sumažinti apmokestinamojo pelno sumą, apskaičiuotą už tą mokestinį laikotarpį, už kurį buvo apskaičiuoti jam kito vieneto perduodami nuostoliai (ar jų dalis), jeigu:
 
-1) vienetų grupėje patronuojantis vienetas mokestinių nuostolių perdavimo dieną tiesiogiai arba netiesiogiai valdo ne mažiau kaip 2/3 kiekvieno mokestinių nuostolių perdavime dalyvaujančio dukterinio vieneto akcijų (dalių, pajų) ar kitų teisių į paskirstytinojo pelno dalį, ir
+1) vienetų grupėje patronuojantis vienetas mokestinio laikotarpio, už kurį apskaičiuoti mokestiniai nuostoliai perduodami, paskutinę dieną ir mokestinių nuostolių perdavimo dieną tiesiogiai arba netiesiogiai valdo ne mažiau kaip 2/3 kiekvieno mokestinių nuostolių perdavime dalyvaujančio dukterinio vieneto akcijų (dalių, pajų) ar kitų teisių į paskirstytinojo pelno dalį ir
 
-2) mokestiniai nuostoliai perduodami tarp vienetų grupės vienetų, kurie toje grupėje be pertraukų yra ne trumpiau kaip dvejus metus skaičiuojant iki mokestinių nuostolių perdavimo dienos, arba
+2) mokestiniai nuostoliai perduodami tarp vienetų grupės vienetų, kurie toje grupėje be pertraukų yra ne trumpiau kaip dvejus metus skaičiuojant iki mokestinio laikotarpio, už kurį apskaičiuoti mokestiniai nuostoliai perduodami, paskutinės dienos, arba
 
 3) mokestinius nuostolius perduoda ar perima vienetų grupės vienetas (vienetai), kuris (kurie) toje grupėje yra nuo jo (jų) įregistravimo dienos ir bus vienetų grupėje be pertraukų ne trumpiau kaip dvejus metus skaičiuojant nuo jo (jų) įregistravimo dienos.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-285](../../pakeitimai/2025/XV-285.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11281
 
 2. Šiame straipsnyje nustatyta tvarka perduotais mokestiniais nuostoliais, patirtais dėl vertybinių popierių ir (arba) išvestinių finansinių priemonių perleidimo, gali būti sumažinta tik iš vertybinių popierių ir (arba) išvestinių finansinių priemonių perleidimo veiklos apskaičiuota apmokestinamojo pelno suma.
 
@@ -2057,6 +2107,10 @@ Papildyta straipsnio dalimi:
 7. Vienetas, turintis mokestinę nepriemoką, negali šiame straipsnyje nustatyta tvarka perduoti mokestinių nuostolių kitam vienetui.
 
 8. Vienetas šiame straipsnyje nustatyta tvarka už mokestinį laikotarpį apskaičiuotų mokestinių nuostolių perduoti negali, jeigu apmokestinamojo pelno apskaičiavimo už tą mokestinį laikotarpį atveju vienetas pelno arba jam tapataus mokesčio nemokėtų dėl vienetui taikytinų lengvatų (apmokestinamasis pelnas būtų buvęs apmokestintas taikant 0 procentų mokesčio tarifą arba vienetas būtų buvęs atleistas nuo mokesčio mokėjimo).
+
+9. Bendra pagal šį straipsnį ir šio Įstatymo 30 ir 43 straipsnius atskaitoma mokestinių nuostolių, išskyrus mokestinius nuostolius dėl vertybinių popierių ir (arba) išvestinių finansinių priemonių perleidimo (ne finansų įstaigų), mokestinius nuostolius, patirtus dėl turto naudojimo, pardavimo ar kitokio perleidimo nuosavybėn ir apskaičiuotus pagal šio Įstatymo 5 straipsnio 9 dalyje nustatytą formulę, taip pat mokestinius nuostolius vienetų, kurių apmokestinamasis pelnas pagal šio Įstatymo 5 straipsnio 2 dalies nuostatas apmokestinamas taikant 7 procentų mokesčio tarifą, suma negali būti didesnė kaip 70 procentų vieneto mokestinio laikotarpio pajamų, apskaičiuotų iš pajamų atėmus neapmokestinamąsias pajamas, leidžiamus atskaitymus ir ribojamų dydžių leidžiamus atskaitymus, išskyrus ankstesnių mokestinių laikotarpių mokestinius nuostolius.
+Papildyta straipsnio dalimi:
+[Nr. XV-285](../../pakeitimai/2025/XV-285.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11281
 
 562 straipsnis. Nuolatinės buveinės mokestinių nuostolių perdavimas
 
@@ -2177,21 +2231,23 @@ TAR pastaba. 161 dalies nuostatos taikomos apskaičiuojant 2018 metų ir vėlesn
 Papildyta straipsnio dalimi:
 [Nr. XIII-517](../../pakeitimai/2017/XIII-517.md), 2017-06-27, paskelbta TAR 2017-06-30, i. k. 2017-11226
 
-162. Juridinis asmuo, kuris įgyvendina stambų projektą pagal galiojančią iki 2025 m. gruodžio 31 d. sudarytą stambaus projekto investicijų sutartį ir kuris mokestiniais metais pradeda tenkinti reikalavimus, nustatytus Investicijų įstatymo 2 straipsnio 25 dalies 1 arba 2 punkte, ir kuris nesinaudoja šio straipsnio 16 dalies 1 ir 2 punktuose arba 163 dalyje nustatyta pelno mokesčio lengvata, nemoka pelno mokesčio, pradedant tuo mokestiniu laikotarpiu, kurį šis juridinis asmuo pradėjo tenkinti  Investicijų įstatymo 2 straipsnio 25 dalies 1 arba 2 punkte nustatytus reikalavimus. Šioje dalyje nustatyta lengvata taikoma tik tuo atveju, kai ne mažiau kaip 75 procentai atitinkamo mokestinio laikotarpio juridinio asmens pajamų sudaro pajamos iš duomenų apdorojimo, interneto serverių paslaugų (prieglobos) ir susijusios veiklos arba pajamos iš apdirbamosios gamybos, ir tik toms juridinio asmens pajamoms, kurios gautos įgyvendinant stambų projektą. Šioje dalyje nustatyta lengvata pajamoms iš intelektinės nuosavybės turto naudojimo netaikoma, išskyrus atvejus, kai šios pajamos atitinka šio Įstatymo 5 straipsnio 7–10 dalyse ir 30 straipsnio 1 ir 21 dalyse nustatytas sąlygas (išskyrus šio Įstatymo 5 straipsnio 7 dalyje nustatytą taikytiną pelno mokesčio tarifo dydį). Šioje dalyje nustatyta lengvata taikoma tik tuo atveju, kai juridinis asmuo turi auditoriaus išvadą, patvirtinančią reikalaujamą juridinio asmens privačių kapitalo investicijų dydį. Jeigu juridinio asmens privačių kapitalo investicijų suma į stambų projektą sumažėja ir nebesiekia 20 milijonų eurų sumos, o kai investuojama Vilniuje, nebesiekia 30 milijonų eurų sumos, išskyrus ilgalaikio turto nusidėvėjimo arba amortizacijos sąnaudas, ir (arba) tais mokestiniais metais juridinis asmuo nebetenkina nors vieno kito reikalavimo, nurodyto Investicijų įstatymo 2 straipsnio 25 dalies 1 arba 2 punkte, lengvata tą mokestinį laikotarpį netaikoma ir lengvatos taikymas atnaujinamas tą mokestinį laikotarpį, kurį juridinio asmens privačios kapitalo investicijos į stambų projektą vėl pasiekia 20 milijonų eurų sumą, o kai investuojama Vilniuje, – 30 milijonų eurų sumą ir (arba) pradedami tenkinti visi kiti Investicijų įstatymo 2 straipsnio 25 dalies 1 arba 2 punktų reikalavimai. Šioje dalyje nustatyta lengvata juridiniam asmeniui, įgyvendinančiam stambų projektą, taikoma ne ilgiau negu 20 metų nuo stambaus projekto investicijų sutarties įsigaliojimo dienos. Šioje dalyje nustatyta lengvata taikoma tiek, kiek ji suderinama su Europos Sąjungos teisės aktais, kuriais reguliuojamas valstybės pagalbos teikimas, ir Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos nustatyta valstybės pagalbos teikimo ir priežiūros tvarka.
-TAR pastaba. 162 dalis taikoma apskaičiuojant ir deklaruojant 2025 metų ir vėlesnių mokestinių laikotarpių pelno mokestį.
+162. Juridinis asmuo, kuris įgyvendina stambų projektą pagal galiojančią iki 2035 m. gruodžio 31 d. sudarytą stambaus projekto investicijų sutartį ir kuris mokestiniais metais pradeda tenkinti reikalavimus, nustatytus Investicijų įstatymo 2 straipsnio 25 dalies 1 arba 2 punkte, ir kuris nesinaudoja šio straipsnio 16 dalies 1 ir 2 punktuose arba 163 dalyje nustatyta pelno mokesčio lengvata, nemoka pelno mokesčio, pradedant tuo mokestiniu laikotarpiu, kurį šis juridinis asmuo pradėjo tenkinti Investicijų įstatymo 2 straipsnio 25 dalies 1 arba 2 punkte nustatytus reikalavimus. Šioje dalyje nustatyta lengvata taikoma tik tuo atveju, kai ne mažiau kaip 75 procentus atitinkamo mokestinio laikotarpio juridinio asmens pajamų sudaro pajamos iš duomenų apdorojimo, interneto serverių paslaugų (prieglobos) ir susijusios veiklos arba pajamos iš apdirbamosios gamybos, ir tik toms juridinio asmens pajamoms, kurios gautos įgyvendinant stambų projektą. Šioje dalyje nustatyta lengvata pajamoms iš intelektinės nuosavybės turto naudojimo netaikoma, išskyrus atvejus, kai šios pajamos atitinka šio Įstatymo 5 straipsnio 7–10 dalyse ir 30 straipsnio 1 ir 21 dalyse nustatytas sąlygas (išskyrus šio Įstatymo 5 straipsnio 7 dalyje nustatytą taikytiną pelno mokesčio tarifo dydį). Šioje dalyje nustatyta lengvata taikoma tik tuo atveju, kai juridinis asmuo turi auditoriaus išvadą, patvirtinančią reikalaujamą juridinio asmens privačių kapitalo investicijų dydį. Jeigu juridinio asmens privačių kapitalo investicijų suma į stambų projektą sumažėja ir nebesiekia 20 milijonų eurų sumos, o kai investuojama Vilniuje, nebesiekia 30 milijonų eurų sumos, išskyrus ilgalaikio turto nusidėvėjimo arba amortizacijos sąnaudas, ir (arba) tais mokestiniais metais juridinis asmuo nebetenkina nors vieno kito reikalavimo, nurodyto Investicijų įstatymo 2 straipsnio 25 dalies 1 arba 2 punkte, lengvata tą mokestinį laikotarpį netaikoma ir lengvatos taikymas atnaujinamas tą mokestinį laikotarpį, kurį juridinio asmens privačios kapitalo investicijos į stambų projektą vėl pasiekia 20 milijonų eurų sumą, o kai investuojama Vilniuje, – 30 milijonų eurų sumą ir (arba) pradedami tenkinti visi kiti Investicijų įstatymo 2 straipsnio 25 dalies 1 arba 2 punktų reikalavimai. Šioje dalyje nustatyta lengvata juridiniam asmeniui, įgyvendinančiam stambų projektą, taikoma 20 mokestinių laikotarpių, pradedant tuo mokestiniu laikotarpiu, kurį buvo pasiekta 20 milijonų eurų investicijų suma, o kai investuojama Vilniuje, – 30 milijonų eurų investicijų suma ir juridinis asmuo tenkina visus kitus reikalavimus, nurodytus Investicijų įstatymo 2 straipsnio 25 dalies 1 arba 2 punkte. Į šiuos 20 mokestinių laikotarpių yra įskaičiuojami visi mokestiniai laikotarpiai nuo teisės į lengvatą įgijimo, nepriklausomai nuo to, ar per tam tikrus mokestinius laikotarpius lengvata faktiškai buvo taikyta. Šioje dalyje nustatyta lengvata taikoma tiek, kiek ji suderinama su Europos Sąjungos teisės aktais, kuriais reguliuojamas valstybės pagalbos teikimas, ir Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos nustatyta valstybės pagalbos teikimo ir priežiūros tvarka.
+TAR pastaba. 162 dalis taikoma apskaičiuojant ir deklaruojant 2026 metų ir vėlesnių mokestinių laikotarpių pelno mokestį.
 Papildyta straipsnio dalimi:
 [Nr. XIII-3213](../../pakeitimai/2020/XIII-3213.md), 2020-06-30, paskelbta TAR 2020-07-03, i. k. 2020-15010
 Straipsnio dalies pakeitimai:
 [Nr. XIV-726](../../pakeitimai/2021/XIV-726.md), 2021-12-07, paskelbta TAR 2021-12-15, i. k. 2021-25844
 [Nr. XIV-2443](../../pakeitimai/2024/XIV-2443.md), 2023-12-21, paskelbta TAR 2023-12-29, i. k. 2023-25936
+[Nr. XV-383](../../pakeitimai/2025/XV-285.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12038
 
-163. Juridinis asmuo, kuris įgyvendina stambų projektą pagal galiojančią iki 2025 m. gruodžio 31 d. stambaus projekto investicijų sutartį ir kuris mokestiniais metais pradeda tenkinti reikalavimus, nustatytus Investicijų įstatymo 2 straipsnio 25 dalies 1 arba 2 punkte, o jo privačios kapitalo investicijos į stambų projektą Lietuvos Respublikoje pasiekė ne mažesnę kaip 100 milijonų eurų sumą, ir kuris nesinaudoja šio straipsnio 16 dalies 1 ir 2 punktuose arba 162 dalyje nustatyta pelno mokesčio lengvata, nemoka pelno mokesčio pradedant tuo mokestiniu laikotarpiu, kurį ši investicijų suma buvo pasiekta ir šis juridinis asmuo pradėjo tenkinti visus kitus Investicijų įstatymo 2 straipsnio 25 dalies 1 arba 2 punkte nustatytus reikalavimus. Šioje dalyje nustatyta lengvata taikoma tik tuo atveju, kai ne mažiau kaip 75 procentus atitinkamo mokestinio laikotarpio juridinio asmens pajamų sudaro pajamos iš duomenų apdorojimo, interneto serverių paslaugų (prieglobos) ir susijusios veiklos arba pajamos iš apdirbamosios gamybos, ir tik toms juridinio asmens pajamoms, kurios gautos įgyvendinant stambų projektą. Šioje dalyje nustatyta lengvata pajamoms iš intelektinės nuosavybės turto naudojimo netaikoma, išskyrus atvejus, kai šios pajamos atitinka šio Įstatymo 5 straipsnio 7–10 dalyse ir 30 straipsnio 1 ir 21 dalyse nustatytas sąlygas (išskyrus šio Įstatymo 5 straipsnio 7 dalyje nustatytą taikytiną pelno mokesčio tarifo dydį). Šioje dalyje nustatyta lengvata taikoma tik tuo atveju, kai juridinis asmuo turi auditoriaus išvadą, patvirtinančią reikalaujamą juridinio asmens privačių kapitalo investicijų į stambų projektą dydį. Jeigu juridinio asmens privačių kapitalo investicijų į stambų projektą suma sumažėja ir nebesiekia 100 milijonų eurų, išskyrus ilgalaikio turto nusidėvėjimo arba amortizacijos sąnaudas, ir (arba) tais mokestiniais metais juridinis asmuo nebetenkina nors vieno kito reikalavimo, nurodyto Investicijų įstatymo 2 straipsnio 25 dalies 1 arba 2 punkte, lengvata tą mokestinį laikotarpį netaikoma ir lengvatos taikymas atnaujinamas tą mokestinį laikotarpį, kurį juridinio asmens privačios kapitalo investicijos į stambų projektą vėl pasiekia 100 milijonų eurų ir (arba) pradedami tenkinti visi kiti Investicijų įstatymo 2 straipsnio 25 dalies 1 arba 2 punktų reikalavimai. Šioje dalyje nustatyta lengvata juridiniam asmeniui, įgyvendinančiam stambų projektą, taikoma ne ilgiau negu 20 metų nuo stambaus projekto investicijų sutarties įsigaliojimo dienos. Šioje dalyje nustatyta lengvata taikoma tiek, kiek ji suderinama su Europos Sąjungos teisės aktais, reglamentuojančiais valstybės pagalbos teikimą, Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos nustatyta valstybės pagalbos teikimo ir priežiūros tvarka ir Europos Komisijos išduoto leidimo teikti valstybės pagalbą sąlygomis.
-TAR pastaba. 163 dalis taikoma apskaičiuojant ir deklaruojant 2025 metų ir vėlesnių mokestinių laikotarpių pelno mokestį.
+163. Juridinis asmuo, kuris įgyvendina stambų projektą pagal galiojančią iki 2035 m. gruodžio 31 d. sudarytą stambaus projekto investicijų sutartį ir kuris mokestiniais metais pradeda tenkinti reikalavimus, nustatytus Investicijų įstatymo 2 straipsnio 25 dalies 1 arba 2 punkte, o jo privačios kapitalo investicijos į stambų projektą Lietuvos Respublikoje pasiekė ne mažesnę kaip 110 milijonų eurų sumą, ir kuris nesinaudoja šio straipsnio 16 dalies 1 ir 2 punktuose arba 162 dalyje nustatyta pelno mokesčio lengvata, nemoka pelno mokesčio pradedant tuo mokestiniu laikotarpiu, kurį ši investicijų suma buvo pasiekta ir šis juridinis asmuo pradėjo tenkinti visus kitus Investicijų įstatymo 2 straipsnio 25 dalies 1 arba 2 punkte nustatytus reikalavimus. Šioje dalyje nustatyta lengvata taikoma tik tuo atveju, kai ne mažiau kaip 75 procentus atitinkamo mokestinio laikotarpio juridinio asmens pajamų sudaro pajamos iš duomenų apdorojimo, interneto serverių paslaugų (prieglobos) ir susijusios veiklos arba pajamos iš apdirbamosios gamybos, ir tik toms juridinio asmens pajamoms, kurios gautos įgyvendinant stambų projektą. Šioje dalyje nustatyta lengvata pajamoms iš intelektinės nuosavybės turto naudojimo netaikoma, išskyrus atvejus, kai šios pajamos atitinka šio Įstatymo 5 straipsnio 7–10 dalyse ir 30 straipsnio 1 ir 21 dalyse nustatytas sąlygas (išskyrus šio Įstatymo 5 straipsnio 7 dalyje nustatytą taikytiną pelno mokesčio tarifo dydį). Šioje dalyje nustatyta lengvata taikoma tik tuo atveju, kai juridinis asmuo turi auditoriaus išvadą, patvirtinančią reikalaujamą juridinio asmens privačių kapitalo investicijų į stambų projektą dydį. Jeigu juridinio asmens privačių kapitalo investicijų į stambų projektą suma sumažėja ir nebesiekia 110 milijonų eurų, išskyrus ilgalaikio turto nusidėvėjimo arba amortizacijos sąnaudas, ir (arba) tais mokestiniais metais juridinis asmuo nebetenkina nors vieno kito reikalavimo, nurodyto Investicijų įstatymo 2 straipsnio 25 dalies 1 arba 2 punkte, lengvata tą mokestinį laikotarpį netaikoma ir lengvatos taikymas atnaujinamas tą mokestinį laikotarpį, kurį juridinio asmens privačios kapitalo investicijos į stambų projektą vėl pasiekia 110 milijonų eurų ir (arba) pradedami tenkinti visi kiti Investicijų įstatymo 2 straipsnio 25 dalies 1 arba 2 punktų reikalavimai. Šioje dalyje nustatyta lengvata juridiniam asmeniui, įgyvendinančiam stambų projektą, taikoma 20 mokestinių laikotarpių, pradedant tuo mokestiniu laikotarpiu, kurį buvo pasiekta 110 milijonų eurų investicijų suma ir juridinis asmuo tenkina visus kitus reikalavimus, nurodytus Investicijų įstatymo 2 straipsnio 25 dalies 1 arba 2 punkte. Į šiuos 20 mokestinių laikotarpių yra įskaičiuojami visi mokestiniai laikotarpiai nuo teisės į lengvatą įgijimo, nepriklausomai nuo to, ar per tam tikrus mokestinius laikotarpius lengvata faktiškai buvo taikyta. Šioje dalyje nustatyta lengvata taikoma tiek, kiek ji suderinama su Europos Sąjungos teisės aktais, reglamentuojančiais valstybės pagalbos teikimą, Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos nustatyta valstybės pagalbos teikimo ir priežiūros tvarka ir Europos Komisijos išduoto leidimo teikti valstybės pagalbą sąlygomis.
+TAR pastaba. 163 dalis taikoma apskaičiuojant ir deklaruojant 2026 metų ir vėlesnių mokestinių laikotarpių pelno mokestį
 Papildyta straipsnio dalimi:
 [Nr. XIII-3213](../../pakeitimai/2020/XIII-3213.md), 2020-06-30, paskelbta TAR 2020-07-03, i. k. 2020-15010
 Straipsnio dalies pakeitimai:
 [Nr. XIV-726](../../pakeitimai/2021/XIV-726.md), 2021-12-07, paskelbta TAR 2021-12-15, i. k. 2021-25844
 [Nr. XIV-2443](../../pakeitimai/2024/XIV-2443.md), 2023-12-21, paskelbta TAR 2023-12-29, i. k. 2023-25936
+[Nr. XV-383](../../pakeitimai/2025/XV-285.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12038
 
 17. Vieneto turto arba turtinio komplekso perdavimas pagal nuomos sandorį šio Įstatymo 38 straipsnio numatytais atvejais apskaičiuojant pelno mokestį apmokestinamas kaip pardavimas, jei turtas arba turtinis kompleksas perduotas po 2002 m. sausio 1 d.
 
@@ -2940,3 +2996,13 @@ Lietuvos Respublikos pelno mokesčio įstatymo Nr. IX-675 5, 12, 17, 30, 33, 34,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-630](../../pakeitimai/2025/XV-630.md), 2025-12-09, paskelbta TAR 2025-12-11, i. k. 2025-21239
 Lietuvos Respublikos pelno mokesčio įstatymo Nr. IX-675 3 straipsnio pakeitimo įstatymas
+
+31.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-285](../../pakeitimai/2025/XV-285.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11281
+Lietuvos Respublikos pelno mokesčio įstatymo Nr. IX-675 5, 17, 18, 30, 33, 34, 35, 38-2, 41, 43, 56-1 straipsnių pakeitimo ir Įstatymo papildymo 30-3 straipsniu įstatymas
+
+32.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-383](../../pakeitimai/2025/XV-285.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12038
+Lietuvos Respublikos pelno mokesčio įstatymo Nr. IX-675 58 straipsnio pakeitimo įstatymas
