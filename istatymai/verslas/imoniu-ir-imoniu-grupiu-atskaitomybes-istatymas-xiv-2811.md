@@ -834,6 +834,10 @@ XI SKYRIUS
 
 8. Juridinių asmenų registro duomenų tvarkytojui pateiktų (konsoliduotųjų) finansinių ataskaitų ir (konsoliduotosios) vadovybės ataskaitos formos ir tekstai turi būti tokie, pagal kuriuos buvo parengta auditoriaus išvada ir, kai vadovybės ataskaitoje pateikta informacija tvarumo klausimais, tvarumo atskaitomybės užtikrinimo išvada.
 
+9. Juridinių asmenų registro tvarkytojas nepriima įmonės (įmonių grupės) pateikto metinių (konsoliduotųjų) finansinių ataskaitų rinkinio be auditoriaus išvados, jeigu auditas privalomas pagal įstatymus.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2811](../../pakeitimai/2024/XIV-2811.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12134
+
 Straipsnio pakeitimai:
 [Nr. XV-335](../../pakeitimai/2025/XV-335.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11995
 
