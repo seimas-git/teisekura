@@ -62,7 +62,9 @@ Programos lėšos naudojamos:
 
 2) žuvų ištekliams atkurti ir saugoti;
 
-3) medžiojamųjų gyvūnų išteklių apsaugos ir gausinimo priemonėms; medžioklėtvarkos projektams rengti; medžiojamųjų gyvūnų ir medžioklės moksliniams tyrimams; medžiojamųjų gyvūnų, saugomų pagal Europos Sąjungos teisės aktų reikalavimus, monitoringui; brakonieriavimo stabdymo priemonėms; medžioklės plėtros, saugaus elgesio medžioklėje skatinimo, medžioklės kultūros, tradicijų puoselėjimo priemonėms; griežtai saugomų rūšių laukinių gyvūnų ir medžiojamųjų gyvūnų, kurių medžioklė uždrausta visus metus, padarytai žalai žemės, miško ir vandens telkinių sklypų, kuriuose nėra uždrausta medžioti, savininkams, valdytojams ir naudotojams kompensuoti, šių gyvūnų daromos žalos prevencijos priemonėms; vilkų ūkiniams gyvūnams padarytai žalai atlyginti; valstybės įgyvendinamoms laukinių gyvūnų globos ir užkrečiamųjų ligų prevencijos priemonėms; Lietuvos Respublikos medžioklės įstatymo 22 straipsnyje nustatytoms kompensacijoms medžioklės plotų naudotojams ir privačių žemės sklypų savininkams mokėti;
+3) medžiojamųjų gyvūnų išteklių apsaugos ir gausinimo priemonėms; medžioklėtvarkos projektams rengti; medžiojamųjų gyvūnų ir medžioklės moksliniams tyrimams; medžiojamųjų gyvūnų, saugomų pagal Europos Sąjungos teisės aktų reikalavimus, monitoringui; brakonieriavimo stabdymo priemonėms; medžioklės plėtros, saugaus elgesio medžioklėje skatinimo, medžioklės kultūros, tradicijų puoselėjimo priemonėms; griežtai saugomų rūšių laukinių gyvūnų ir medžiojamųjų gyvūnų, kurių medžioklė uždrausta ištisus metus, padarytai žalai, kurią šie gyvūnai padaro pasėliams, pievoms, sumedėjusiems sodo augalams, miškui, hidrotechniniams ir melioracijos statiniams, bitynams, atlyginti žemės, miško ir vandens telkinių sklypų savininkams, valdytojams ir naudotojams, šių gyvūnų daromos žalos prevencijos priemonėms; vilkų, rudųjų lokių ar lūšių ūkiniams gyvūnams padarytai žalai atlyginti ūkinių gyvūnų savininkams ir laikytojams; valstybės įgyvendinamoms laukinių gyvūnų globos ir užkrečiamųjų ligų prevencijos priemonėms;
+Straipsnio punkto pakeitimai:
+[Nr. XV-416](../../pakeitimai/2025/XV-416.md), 2025-09-11, paskelbta TAR 2025-09-16, i. k. 2025-15496
 
 4) aplinkos apsaugos, gamtos išteklių naudojimo ir jų gausinimo programoms, schemoms, planams, įstatymų ir kitų teisės aktų projektams rengti;
 
@@ -174,3 +176,8 @@ Lietuvos Respublikos aplinkos apsaugos rėmimo programos įstatymo Nr. VIII-2025
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2787](../../pakeitimai/2024/XIV-2787.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11786
 Lietuvos Respublikos aplinkos apsaugos rėmimo programos įstatymo Nr. VIII-2025 3 straipsnio pakeitimo įstatymas
+
+18.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-416](../../pakeitimai/2025/XV-416.md), 2025-09-11, paskelbta TAR 2025-09-16, i. k. 2025-15496
+Lietuvos Respublikos aplinkos apsaugos rėmimo programos įstatymo Nr. VIII-2025 4 straipsnio pakeitimo įstatymas
