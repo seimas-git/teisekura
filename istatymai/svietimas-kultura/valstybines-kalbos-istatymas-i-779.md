@@ -43,6 +43,13 @@ Valstybės ir savivaldos institucijų, įstaigų, tarnybų vadovai, taip pat tar
 
 Valstybės ir savivaldos institucijų, įstaigų ir organizacijų, ryšių, transporto, sveikatos ir socialinės apsaugos, policijos ir teisėsaugos tarnybų, prekybos ir kitų gyventojų aptarnavimo įstaigų vadovai turi užtikrinti, kad gyventojai būtų aptarnaujami valstybine kalba.
 
+71 straipsnis.
+
+Lietuvos Respublikoje parduodantys prekes ir (ar) paslaugas teikiantys juridiniai ir fiziniai asmenys, kitos organizacijos ir jų padaliniai, išskyrus Lietuvos Respublikoje laikinai prekes parduodančius fizinius asmenis ir fizinius asmenis, kurie prekių pardavimo veikla nesiverčia nuolat, užtikrina tiesioginį gyventojų aptarnavimą valstybine kalba Vyriausybės nustatytu lietuvių kalbos mokėjimo lygiu. Išimtys gali būti taikomos Lietuvos Respublikos mokslo ir studijų įstatyme numatytais atvejais, kai reikalavimas mokėti valstybinę kalbą laikomas nepagrįstu teisės dirbti ribojimu.
+
+Papildyta straipsniu:
+[Nr. XIV-3007](../../pakeitimai/2024/XIV-3007.md), 2024-10-03, paskelbta TAR 2024-10-10, i. k. 2024-17771
+
 III. TEISMAI
 
 8 straipsnis.
@@ -112,6 +119,11 @@ Lietuvos Respublikoje viešieji užrašai yra valstybine kalba.
 
 Valstybinė kalba privaloma visų Lietuvos Respublikos įmonių, įstaigų ir organizacijų antspauduose, spauduose, dokumentų blankuose, iškabose, tarnybinių patalpų ir kituose užrašuose, Lietuvos gaminių ir paslaugų pavadinimuose bei aprašuose.
 
+Informacija apie parduodamas prekes ir teikiamas paslaugas teikiama ir prekės ženklinamos valstybine kalba.
+
+Straipsnio pakeitimai:
+[Nr. XIV-3007](../../pakeitimai/2024/XIV-3007.md), 2024-10-03, paskelbta TAR 2024-10-10, i. k. 2024-17771
+
 18 straipsnis.
 
 Tautinių bendrijų organizacijų pavadinimai, jų informaciniai užrašai greta valstybinės kalbos gali būti pateikiami ir kitomis kalbomis.
@@ -146,9 +158,12 @@ X. ATSAKOMYBĖ IR KONTROLĖ
 
 Bet kokie veiksmai prieš Lietuvos Respublikos Konstitucijos nustatytą valstybinės kalbos statusą neleistini.
 
-Už šio įstatymo nuostatų tiesioginį vykdymą atsakingi institucijų, įstaigų, įmonių, tarnybų bei organizacijų vadovai.
+Už šio įstatymo nuostatų tiesioginį vykdymą atsakingi institucijų, įstaigų, įmonių, tarnybų, organizacijų vadovai ir fiziniai asmenys.
 
 Asmenys, pažeidę šį įstatymą, atsako įstatymų nustatyta tvarka.
+
+Straipsnio pakeitimai:
+[Nr. XIV-3007](../../pakeitimai/2024/XIV-3007.md), 2024-10-03, paskelbta TAR 2024-10-10, i. k. 2024-17771
 
 25 straipsnis.
 
@@ -177,3 +192,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. IX-954](../../pakeitimai/2002/IX-954.md), 2002-06-13, Žin., 2002, Nr. 68-2760 (2002-07-03), i. k. 1021010ISTA00IX-954
 Lietuvos Respublikos valstybinės kalbos įstatymo 16 ir 25 straipsnių pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-3007](../../pakeitimai/2024/XIV-3007.md), 2024-10-03, paskelbta TAR 2024-10-10, i. k. 2024-17771
+Lietuvos Respublikos valstybinės kalbos įstatymo Nr. I-779 17 ir 24 straipsnių pakeitimo ir Įstatymo papildymo 7-1 straipsniu įstatymas
