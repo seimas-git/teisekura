@@ -73,11 +73,23 @@ Straipsnio punkto pakeitimai:
 Papildyta straipsnio punktu:
 [Nr. XIV-1192](../../pakeitimai/2022/XIV-1192.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15183
 
-10. Nurodymas diskriminuoti asmenį lyties, rasės, tautybės, pilietybės, kalbos, kilmės, socialinės padėties, tikėjimo, įsitikinimų ar pažiūrų, amžiaus, lytinės orientacijos, negalios, etninės priklausomybės, religijos pagrindu laikomas diskriminacija, apibrėžtas šio straipsnio 5 ir 9 dalyse.
+10. Tinkamas sąlygų pritaikymas – aplinkybių pakeitimas ir (ar) kliūčių pašalinimas, kurio reikia konkrečiu atveju siekiant užtikrinti galimybę asmenims su negalia naudotis žmogaus teisėmis ir laisvėmis ir dėl kurio keičiantis aplinkybes ir (ar) šalinantis kliūtis subjektas nepatiria neproporcingos ar nepagrįstos naštos.
+Papildyta straipsnio dalimi:
+[Nr. XV-355](../../pakeitimai/2025/XV-355.md), 2025-06-26, paskelbta TAR 2025-06-30, i. k. 2025-12016
 
-11. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos ar vartojamos Lietuvos Respublikos darbo kodekse.
+11. Nurodymas diskriminuoti asmenį lyties, rasės, tautybės, pilietybės, kalbos, kilmės, socialinės padėties, tikėjimo, įsitikinimų ar pažiūrų, amžiaus, lytinės orientacijos, negalios, etninės priklausomybės, religijos pagrindu laikomas diskriminacija, apibrėžtas šio straipsnio 5 ir 9 dalyse.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-355](../../pakeitimai/2025/XV-355.md), 2025-06-26, paskelbta TAR 2025-06-30, i. k. 2025-12016
+
+12. Tinkamo sąlygų pritaikymo neužtikrinimas yra laikomas šio straipsnio 5 ir 9 dalyse apibrėžta diskriminacija negalios pagrindu.
+Papildyta straipsnio dalimi:
+[Nr. XV-355](../../pakeitimai/2025/XV-355.md), 2025-06-26, paskelbta TAR 2025-06-30, i. k. 2025-12016
+
+13. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos ar vartojamos Lietuvos Respublikos darbo kodekse.
 Papildyta straipsnio dalimi:
 [Nr. XIV-1192](../../pakeitimai/2022/XIV-1192.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15183
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-355](../../pakeitimai/2025/XV-355.md), 2025-06-26, paskelbta TAR 2025-06-30, i. k. 2025-12016
 
 Straipsnio pakeitimai:
 [Nr. XIII-618](../../pakeitimai/2017/XIII-618.md), 2017-07-11, paskelbta TAR 2017-07-24, i. k. 2017-12573
@@ -115,7 +127,7 @@ Straipsnio pakeitimai:
 II SKYRIUS
 LYGIŲ GALIMYBIŲ ĮGYVENDINIMAS
 
-5 straipsnis. Valstybės ir savivaldybių institucijų ir įstaigų pareiga įgyvendinti lygias galimybes
+5 straipsnis. Valstybės ir savivaldybių institucijų ir įstaigų, viešojo administravimo subjektų, teikiančių administracines paslaugas arba administruojančių viešųjų paslaugų teikimą, taip pat asmenų, teikiančių viešąsias paslaugas, pareiga įgyvendinti lygias galimybes
 
 1. Valstybės ir savivaldybių institucijos ir įstaigos pagal kompetenciją privalo:
 
@@ -123,16 +135,20 @@ LYGIŲ GALIMYBIŲ ĮGYVENDINIMAS
 
 2) rengti, tvirtinti ir įgyvendinti priemones, skirtas lygioms galimybėms užtikrinti nepaisant lyties, rasės, tautybės, pilietybės, kalbos, kilmės, socialinės padėties, tikėjimo, įsitikinimų ar pažiūrų, amžiaus, lytinės orientacijos, negalios, etninės priklausomybės, religijos;
 
-3) įstatymų nustatyta tvarka remti religinių bendruomenių ir bendrijų, viešųjų įstaigų, asociacijų ir labdaros bei paramos fondų programas, kurios padeda įgyvendinti lygias asmenų galimybes lyties, rasės, tautybės, pilietybės, kalbos, kilmės, socialinės padėties, tikėjimo, įsitikinimų ar pažiūrų, amžiaus, lytinės orientacijos, negalios, etninės priklausomybės, religijos pagrindu;
+3) įstatymų nustatyta tvarka remti religinių bendruomenių ir bendrijų, viešųjų įstaigų, asociacijų ir labdaros bei paramos fondų programas, kurios padeda įgyvendinti lygias asmenų galimybes lyties, rasės, tautybės, pilietybės, kalbos, kilmės, socialinės padėties, tikėjimo, įsitikinimų ar pažiūrų, amžiaus, lytinės orientacijos, negalios, etninės priklausomybės, religijos pagrindu.
 
-4) užtikrinti lygias galimybes, nepaisant lyties, rasės, tautybės, pilietybės, kalbos, kilmės, socialinės padėties, tikėjimo, įsitikinimų ar pažiūrų, amžiaus, lytinės orientacijos, negalios, etninės priklausomybės, religijos, teikiant administracines ir (ar) viešąsias paslaugas.
-Papildyta straipsnio punktu:
-[Nr. XIV-1725](../../pakeitimai/2022/XIV-1725.md), 2022-12-20, paskelbta TAR 2023-01-04, i. k. 2023-00138
+2. Lietuvos Respublikos viešojo administravimo įstatyme nustatyti viešojo administravimo subjektai, teikiantys administracines paslaugas arba administruojantys viešųjų paslaugų teikimą, taip pat asmenys, teikiantys viešąsias paslaugas, pagal kompetenciją privalo:
 
-Straipsnio dalies pakeitimai:
-[Nr. XIII-618](../../pakeitimai/2017/XIII-618.md), 2017-07-11, paskelbta TAR 2017-07-24, i. k. 2017-12573
+1) teikdami administracines ir (ar) viešąsias paslaugas užtikrinti lygias galimybes, nepaisydami lyties, rasės, tautybės, pilietybės, kalbos, kilmės, socialinės padėties, tikėjimo, įsitikinimų ar pažiūrų, amžiaus, lytinės orientacijos, negalios, etninės priklausomybės, religijos;
 
-2. Valstybės institucijos priemones lygioms galimybėms užtikrinti numato strateginio planavimo dokumentuose. Savivaldybių institucijos priemones lygioms galimybėms užtikrinti numato savivaldybės strateginiame plėtros plane ir (ar) savivaldybės strateginiame veiklos plane.
+2) vadovautis prieinamumo principais, laikytis prieinamumo reikalavimų ir standartų, juos taikyti praktikoje ir užtikrinti prieinamumą, kad asmenys su negalia galėtų įsigyti prekes ir gauti viešąsias ir administracines paslaugas;
+
+3) imtis priemonių, kad asmenims su negalia būtų užtikrintas tinkamas sąlygų pritaikymas, kurio reikia konkrečiu atveju asmenims su negalia siekiant gauti administracines ir (ar) viešąsias paslaugas, kai šios dalies 1 ir 2 punktuose nurodytų sąlygų nepakanka.
+
+3. Valstybės institucijos priemones lygioms galimybėms užtikrinti numato strateginio planavimo dokumentuose. Savivaldybių institucijos priemones lygioms galimybėms užtikrinti numato savivaldybės strateginiame plėtros plane ir (ar) savivaldybės strateginiame veiklos plane.
+
+Straipsnio pakeitimai:
+[Nr. XV-355](../../pakeitimai/2025/XV-355.md), 2025-06-26, paskelbta TAR 2025-06-30, i. k. 2025-12016
 
 6 straipsnis. Švietimo įstaigų, kitų švietimo teikėjų bei mokslo ir studijų institucijų pareiga įgyvendinti lygias galimybes
 
@@ -152,9 +168,15 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1109](../../pakeitimai/2022/XIV-1109.md), 2022-05-19, paskelbta TAR 2022-06-01, i. k. 2022-11867
 
-4. Švietimo įstaigos, kiti švietimo teikėjai bei mokslo ir studijų institucijos privalo imtis priemonių, kad mokiniai, studentai ar darbuotojai, pateikę skundą dėl diskriminacijos, dalyvaujantys byloje dėl diskriminacijos ar pranešę apie diskriminaciją, jų atstovai ar asmenys, liudijantys ar teikiantys paaiškinimus dėl diskriminacijos, nebūtų persekiojami ir būtų apsaugoti nuo priešiško elgesio ar neigiamų padarinių.
+4. Švietimo įstaigos, kiti švietimo teikėjai bei mokslo ir studijų institucijos privalo imtis priemonių, kad asmenims su negalia būtų užtikrintas tinkamas sąlygų pritaikymas, kurio reikia konkrečiu atveju siekiant užtikrinti asmens su negalia ugdymosi poreikius ir galimybę dalyvauti švietimo procese ir įgyvendinti teisę į švietimą laikantis įtraukties principo.
+Papildyta straipsnio dalimi:
+[Nr. XV-355](../../pakeitimai/2025/XV-355.md), 2025-06-26, paskelbta TAR 2025-06-30, i. k. 2025-12016
+
+5. Švietimo įstaigos, kiti švietimo teikėjai bei mokslo ir studijų institucijos privalo imtis priemonių, kad mokiniai, studentai ar darbuotojai, pateikę skundą dėl diskriminacijos, dalyvaujantys byloje dėl diskriminacijos ar pranešę apie diskriminaciją, jų atstovai ar asmenys, liudijantys ar teikiantys paaiškinimus dėl diskriminacijos, nebūtų persekiojami ir būtų apsaugoti nuo priešiško elgesio ar neigiamų padarinių.
 Papildyta straipsnio dalimi:
 [Nr. XIV-1109](../../pakeitimai/2022/XIV-1109.md), 2022-05-19, paskelbta TAR 2022-06-01, i. k. 2022-11867
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-355](../../pakeitimai/2025/XV-355.md), 2025-06-26, paskelbta TAR 2025-06-30, i. k. 2025-12016
 
 Straipsnio pakeitimai:
 [Nr. XIII-618](../../pakeitimai/2017/XIII-618.md), 2017-07-11, paskelbta TAR 2017-07-24, i. k. 2017-12573
@@ -177,10 +199,11 @@ Straipsnio pakeitimai:
 
 7) imtis priemonių, kad darbuotojai, valstybės tarnautojai, pateikę skundą dėl diskriminacijos, dalyvaujantys byloje dėl diskriminacijos ar pranešę apie diskriminaciją, jų atstovai ar asmenys, liudijantys ir teikiantys paaiškinimus dėl diskriminacijos, nebūtų persekiojami ir būtų apsaugoti nuo priešiško elgesio ar neigiamų padarinių;
 
-8) imtis tinkamų priemonių, kad asmenims su negalia būtų sudarytos sąlygos gauti darbą, dirbti, siekti karjeros arba mokytis, įskaitant tinkamų darbo sąlygų sudarymą, jeigu dėl tokių priemonių nebus neproporcingai apsunkinamos darbdavio pareigos;
+8) imtis tinkamų priemonių, kad asmenims su negalia būtų užtikrintas tinkamas sąlygų pritaikymas, kurio reikia konkrečiu atveju asmenims su negalia siekiant gauti darbą, dirbti, siekti karjeros arba mokytis;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-1192](../../pakeitimai/2022/XIV-1192.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15183
 [Nr. XIV-1725](../../pakeitimai/2022/XIV-1725.md), 2022-12-20, paskelbta TAR 2023-01-04, i. k. 2023-00138
+[Nr. XV-355](../../pakeitimai/2025/XV-355.md), 2025-06-26, paskelbta TAR 2025-06-30, i. k. 2025-12016
 
 9) imtis priemonių, kad darbuotojas ar valstybės tarnautojas darbo vietoje nebūtų diskriminuojamas dėl tėvystės atostogų, atostogų vaikui prižiūrėti, nemokamų atostogų, skirtų sergančiam šeimos nariui ar kartu su darbuotoju ar valstybės tarnautoju gyvenančiam asmeniui slaugyti (prižiūrėti), suteikimo ir lankstaus darbo grafiko nustatymo.
 Papildyta straipsnio punktu:
@@ -200,7 +223,17 @@ Straipsnio pakeitimai:
 
 2. Prekių pardavėjai, gamintojai ar paslaugų teikėjai privalo užtikrinti, kad šio straipsnio 1 dalyje nustatytais atvejais nebūtų priekabiaujama, seksualiai priekabiaujama ir nebūtų duodami nurodymai diskriminuoti lyties, rasės, tautybės, pilietybės, kalbos, kilmės, socialinės padėties, tikėjimo, įsitikinimų ar pažiūrų, amžiaus, lytinės orientacijos, negalios, etninės priklausomybės, religijos pagrindu.
 
-3. Prekių pardavėjai, gamintojai ar paslaugų teikėjai privalo užtikrinti, kad asmenys, kurie pateikė skundą dėl diskriminacijos, dalyvauja byloje dėl diskriminacijos arba pranešė apie diskriminaciją, nebūtų persekiojami ir būtų apsaugoti nuo priešiško elgesio ar neigiamų padarinių.
+3. Gaminių ir prekių pardavėjai, gamintojai ar paslaugų teikėjai privalo vadovautis prieinamumo principais, laikytis prieinamumo reikalavimų ir standartų, juos taikyti praktikoje ir užtikrinti prieinamumą, kad asmenys su negalia galėtų įsigyti prekes ir naudotis paslaugomis.
+Papildyta straipsnio dalimi:
+[Nr. XV-355](../../pakeitimai/2025/XV-355.md), 2025-06-26, paskelbta TAR 2025-06-30, i. k. 2025-12016
+
+4. Gaminių ir prekių pardavėjai, gamintojai ar paslaugų teikėjai privalo imtis priemonių, kad asmenims su negalia būtų užtikrintas tinkamas sąlygų pritaikymas, kurio reikia konkrečiu atveju asmenims su negalia siekiant gauti tokius pačius gaminius, prekes ir paslaugas ir už juos atsiskaityti, kai šio straipsnio 1 dalies 1 punkte ir 3 dalyje nurodytų sąlygų nepakanka.
+Papildyta straipsnio dalimi:
+[Nr. XV-355](../../pakeitimai/2025/XV-355.md), 2025-06-26, paskelbta TAR 2025-06-30, i. k. 2025-12016
+
+5. Prekių pardavėjai, gamintojai ar paslaugų teikėjai privalo užtikrinti, kad asmenys, kurie pateikė skundą dėl diskriminacijos, dalyvauja byloje dėl diskriminacijos arba pranešė apie diskriminaciją, nebūtų persekiojami ir būtų apsaugoti nuo priešiško elgesio ar neigiamų padarinių.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-355](../../pakeitimai/2025/XV-355.md), 2025-06-26, paskelbta TAR 2025-06-30, i. k. 2025-12016
 
 Straipsnio pakeitimai:
 [Nr. XIII-618](../../pakeitimai/2017/XIII-618.md), 2017-07-11, paskelbta TAR 2017-07-24, i. k. 2017-12573
@@ -210,9 +243,17 @@ Straipsnio pakeitimai:
 
 1. Draudžiama diskriminacija lyties, rasės, tautybės, pilietybės, kalbos, kilmės, socialinės padėties, tikėjimo, įsitikinimų ar pažiūrų, amžiaus, lytinės orientacijos, negalios, etninės priklausomybės, religijos pagrindu priimant į darbuotojų ir darbdavių organizacijas ar kitas organizacijas (asociacijas), kurių nariai turi tam tikrą profesiją, dalyvaujant organizacijų (asociacijų) veikloje, įskaitant tokių organizacijų (asociacijų) teikiamą naudą.
 
-2. Organizacijos ir asociacijos privalo užtikrinti, kad šio straipsnio 1 dalyje nustatytais atvejais nebūtų priekabiaujama, seksualiai priekabiaujama ir nebūtų duodami nurodymai diskriminuoti lyties, rasės, tautybės, pilietybės, kalbos, kilmės, socialinės padėties, tikėjimo, įsitikinimų ar pažiūrų, amžiaus, lytinės orientacijos, negalios, etninės priklausomybės, religijos pagrindu.
+2. Organizacijos ir asociacijos privalo imtis priemonių, kad asmenims su negalia būtų užtikrintas tinkamas sąlygų pritaikymas, kurio reikia konkrečiu atveju asmenims su negalia siekiant dalyvauti šių organizacijų (asociacijų) veikloje ir gauti jų teikiamą naudą.
+Papildyta straipsnio dalimi:
+[Nr. XV-355](../../pakeitimai/2025/XV-355.md), 2025-06-26, paskelbta TAR 2025-06-30, i. k. 2025-12016
 
-3. Organizacijos ir asociacijos privalo užtikrinti, kad asmenys, kurie pateikė skundą dėl diskriminacijos, dalyvauja byloje dėl diskriminacijos arba pranešė apie diskriminaciją, nebūtų persekiojami ir būtų apsaugoti nuo priešiško elgesio ar neigiamų padarinių.
+3. Organizacijos ir asociacijos privalo užtikrinti, kad šio straipsnio 1 dalyje nustatytais atvejais nebūtų priekabiaujama, seksualiai priekabiaujama ir nebūtų duodami nurodymai diskriminuoti lyties, rasės, tautybės, pilietybės, kalbos, kilmės, socialinės padėties, tikėjimo, įsitikinimų ar pažiūrų, amžiaus, lytinės orientacijos, negalios, etninės priklausomybės, religijos pagrindu.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-355](../../pakeitimai/2025/XV-355.md), 2025-06-26, paskelbta TAR 2025-06-30, i. k. 2025-12016
+
+4. Organizacijos ir asociacijos privalo užtikrinti, kad asmenys, kurie pateikė skundą dėl diskriminacijos, dalyvauja byloje dėl diskriminacijos arba pranešė apie diskriminaciją, nebūtų persekiojami ir būtų apsaugoti nuo priešiško elgesio ar neigiamų padarinių.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-355](../../pakeitimai/2025/XV-355.md), 2025-06-26, paskelbta TAR 2025-06-30, i. k. 2025-12016
 
 Straipsnio pakeitimai:
 [Nr. XIII-618](../../pakeitimai/2017/XIII-618.md), 2017-07-11, paskelbta TAR 2017-07-24, i. k. 2017-12573
@@ -274,7 +315,9 @@ Straipsnio dalies pakeitimai:
 
 3. Komisijos personalinę sudėtį tvirtina lygių galimybių kontrolierius. Komisija sudaroma 4 metų kadencijai. Tas pats asmuo Komisijos nariu gali būti ne daugiau kaip dvi kadencijas iš eilės.
 
-4. Komisijos narių darbas apmokamas Lietuvos Respublikos valstybės ir savivaldybių įstaigų darbuotojų ir komisijų narių darbo apmokėjimo įstatymo nustatyta tvarka.
+4. Komisijos narių darbas apmokamas Lietuvos Respublikos biudžetinių įstaigų darbuotojų darbo apmokėjimo ir komisijų narių atlygio už darbą įstatymo nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-355](../../pakeitimai/2025/XV-355.md), 2025-06-26, paskelbta TAR 2025-06-30, i. k. 2025-12016
 
 5. Komisijos nario įgaliojimai nutrūksta, kai pasibaigia jo kadencija, jis atsistatydina, jį atšaukia lygių galimybių kontrolierius jo kandidatūrą pasiūliusio subjekto teikimu arba jis miršta. Tokiais atvejais, kai Komisijos nario įgaliojimai nutrūksta nepasibaigus jo kadencijai, iki jos pabaigos siūloma nauja Komisijos nario kandidatūra, kuri tvirtinama šio įstatymo nustatyta tvarka.
 
@@ -667,3 +710,8 @@ Lietuvos Respublikos lygių galimybių įstatymo Nr. IX-1826 2, 5, 7 ir 15-1 str
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1992](../../pakeitimai/2022/XIV-1725.md), 2023-05-25, paskelbta TAR 2023-06-09, i. k. 2023-11562
 Lietuvos Respublikos lygių galimybių įstatymo Nr. IX-1826 16, 18, 20, 21 ir 29 straipsnių pakeitimo įstatymas
+
+14.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-355](../../pakeitimai/2025/XV-355.md), 2025-06-26, paskelbta TAR 2025-06-30, i. k. 2025-12016
+Lietuvos Respublikos lygių galimybių įstatymo Nr. IX-1826 2, 5, 6, 7, 8, 9 ir 15-1 straipsnių pakeitimo įstatymas
