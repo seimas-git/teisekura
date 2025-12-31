@@ -3122,6 +3122,34 @@ užtraukia baudą juridinių asmenų vadovams ar kitiems atsakingiems asmenims n
 Papildyta straipsniu:
 [Nr. XIV-2681](../pakeitimai/2024/XIV-2681.md), 2024-06-06, paskelbta TAR 2024-06-19, i. k. 2024-11164
 
+1886 straipsnis. Duomenis teikiantiems kriptoturto paslaugų teikėjams nustatytų reikalavimų nesilaikymas
+
+1. Duomenis teikiantiems kriptoturto paslaugų teikėjams Lietuvos Respublikos mokesčių administravimo įstatyme ir jo įgyvendinamuosiuose teisės aktuose nustatytų reikalavimų nesilaikymas
+užtraukia baudą nuo vieno tūkstančio aštuonių šimtų iki trijų tūkstančių aštuonių šimtų eurų.
+
+2. Šio straipsnio 1 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
+užtraukia baudą nuo trijų tūkstančių aštuonių šimtų iki šešių tūkstančių eurų.
+
+Papildyta straipsniu:
+[Nr. XV-415](../pakeitimai/2025/XV-415.md), 2025-09-11, paskelbta TAR 2025-09-16, i. k. 2025-15495
+
+1887 straipsnis. Vengimas teikti informaciją Valstybinei mokesčių inspekcijai
+
+1. Trečiųjų asmenų pareigos saugoti įrodymus, kurių pagrindu jie priėmė sprendimą Valstybinei mokesčių inspekcijai teikti Lietuvos Respublikos mokesčių administravimo įstatyme ir jo įgyvendinamuosiuose teisės aktuose nurodytą informaciją ar jos neteikti, nevykdymas
+užtraukia baudą asmenims nuo vieno šimto iki vieno tūkstančio eurų arba juridinių asmenų vadovams ar kitiems atsakingiems asmenims nuo dviejų šimtų iki vieno tūkstančio penkių šimtų eurų.
+
+2. Šio straipsnio 1 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
+užtraukia baudą asmenims nuo dviejų šimtų iki dviejų tūkstančių eurų arba juridinių asmenų vadovams ar kitiems atsakingiems asmenims nuo keturių šimtų iki trijų tūkstančių eurų.
+
+3. Aplinkybių, su kuriomis siejama Mokesčių administravimo įstatyme ir jo įgyvendinamuosiuose teisės aktuose nustatyta trečiųjų asmenų pareiga teikti informaciją Valstybinei mokesčių inspekcijai, sukūrimas, pakeitimas ir (ar) panaikinimas siekiant išvengti teisingos ir išsamios informacijos teikimo Valstybinei mokesčių inspekcijai
+užtraukia baudą asmenims nuo dviejų šimtų iki trijų tūkstančių eurų arba juridinių asmenų vadovams ar kitiems atsakingiems asmenims nuo trijų šimtų iki keturių tūkstančių eurų.
+
+4. Šio straipsnio 3 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
+užtraukia baudą asmenims nuo keturių šimtų iki penkių tūkstančių eurų arba juridinių asmenų vadovams ar kitiems atsakingiems asmenims nuo šešių šimtų iki šešių tūkstančių eurų.
+
+Papildyta straipsniu:
+[Nr. XV-415](../pakeitimai/2025/XV-415.md), 2025-09-11, paskelbta TAR 2025-09-16, i. k. 2025-15495
+
 189 straipsnis. Registravimosi mokesčių mokėtoju tvarkos pažeidimas
 
 1. Mokesčių mokėtojo registravimo duomenų nepateikimas ar pavėluotas pateikimas mokesčių mokėtojus registruojančiai įstaigai, neteisingų duomenų pateikimas, taip pat pakeistų arba papildomų mokesčių mokėtojo registravimo duomenų nepateikimas ar pavėluotas pateikimas
@@ -3287,19 +3315,41 @@ Skolintų lėšų įmonėse kaupimas pažeidžiant įstatymų nustatytą tvarką
 
 užtraukia baudą juridinių asmenų vadovams ar kitiems atsakingiems asmenims nuo dviejų šimtų iki trijų tūkstančių eurų.
 
-207 straipsnis. Atsiskaitymų tvarkos pažeidimas
+207 straipsnis. Atsiskaitymų, informacijos teikimo tvarkos pažeidimas
 
-1. Informacijos apie atidarytas ar uždarytas visų rūšių sąskaitas pavėluotas pateikimas arba klaidingos informacijos apie atidarytas ar uždarytas visų rūšių sąskaitas pateikimas
-užtraukia baudą nuo trijų šimtų devyniasdešimt iki septynių šimtų trisdešimt eurų.
+1. Vengimas kaupti duomenis ir juos teikti Valstybinei mokesčių inspekcijai, vykdančiai informacijos mainus plėtojant tarptautinį bendradarbiavimą,
+užtraukia baudą nuo penkių šimtų iki vieno tūkstančio trijų šimtų eurų.
 
-2. Informacijos apie atidarytas ar uždarytas visų rūšių sąskaitas nepateikimas
-užtraukia baudą nuo septynių šimtų aštuoniasdešimt iki vieno tūkstančio devynių šimtų penkiasdešimt eurų.
+2. Šio straipsnio 1 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
+užtraukia baudą nuo vieno tūkstančio trijų šimtų iki keturių tūkstančių eurų.
 
-3. Pinigų nurašymo ir išdavimo iš mokėtojų sąskaitų tvarkos pažeidimas
+3. Informacijos apie atidarytas ar uždarytas visų rūšių sąskaitas pavėluotas pateikimas, neišsamios arba klaidingos informacijos apie atidarytas ar uždarytas visų rūšių sąskaitas pateikimas
+užtraukia baudą nuo šešių šimtų iki vieno tūkstančio penkių šimtų eurų.
+
+4. Šio straipsnio 3 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
+užtraukia baudą nuo vieno tūkstančio dviejų šimtų iki trijų tūkstančių eurų.
+
+5. Informacijos apie atidarytas ar uždarytas visų rūšių sąskaitas nepateikimas
+užtraukia baudą nuo vieno tūkstančio aštuonių šimtų iki trijų tūkstančių šešių šimtų eurų.
+
+6. Šio straipsnio 5 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
+užtraukia baudą nuo trijų tūkstančių šešių šimtų iki šešių tūkstančių eurų.
+
+7. Vengimas atlikti išsamaus patikrinimo procedūras, kaupti duomenis apie sąskaitas ir juos teikti Valstybinei mokesčių inspekcijai, vykdančiai informacijos mainus plėtojant tarptautinį bendradarbiavimą, šių duomenų teikimo tvarkos nesilaikymas
+užtraukia baudą nuo vieno tūkstančio aštuonių šimtų iki trijų tūkstančių šešių šimtų eurų.
+
+8. Šio straipsnio 7 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
+užtraukia baudą nuo trijų tūkstančių šešių šimtų iki šešių tūkstančių eurų.
+
+9. Pinigų nurašymo ir išdavimo iš mokėtojų sąskaitų tvarkos pažeidimas
 užtraukia baudą nuo vieno tūkstančio aštuonių šimtų dvidešimt iki trijų tūkstančių devynių šimtų eurų.
+
+10. Šio straipsnio 9 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
+užtraukia baudą nuo trijų tūkstančių iki penkių tūkstančių eurų.
 
 Straipsnio pakeitimai:
 [Nr. XIII-1835](../pakeitimai/2018/XIII-1184.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21857
+[Nr. XV-415](../pakeitimai/2025/XV-415.md), 2025-09-11, paskelbta TAR 2025-09-16, i. k. 2025-15495
 
 2071 straipsnis. Atsiskaitymų ar bet kokių kitų mokėjimų pagal sandorius grynaisiais pinigais tvarkos pažeidimas
 
@@ -4482,6 +4532,16 @@ užtraukia baudą juridinių asmenų vadovams ar kitiems atsakingiems asmenims n
 
 101. Elektros ir elektroninės įrangos apskaitos netvarkymas
 užtraukia baudą nuo devynių šimtų iki vieno tūkstančio šešių šimtų eurų.
+Papildyta straipsnio dalimi:
+[Nr. XV-448](../pakeitimai/2025/XV-448.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16801
+
+102. Penkiasdešimt ar mažiau procentų privalomo sutvarkyti elektros ir elektroninės įrangos atliekų kiekio, numatyto pagal Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos nustatytą elektros ir elektroninės įrangos atliekų tvarkymo užduotį, nesutvarkymas
+užtraukia baudą juridinių asmenų vadovams ar kitiems atsakingiems asmenims nuo devynių šimtų iki vieno tūkstančio aštuonių šimtų eurų.
+Papildyta straipsnio dalimi:
+[Nr. XV-448](../pakeitimai/2025/XV-448.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16801
+
+103. Didesnio kaip penkiasdešimt procentų privalomo sutvarkyti elektros ir elektroninės įrangos atliekų kiekio, numatyto pagal Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos nustatytą elektros ir elektroninės įrangos atliekų tvarkymo užduotį, nesutvarkymas
+užtraukia baudą juridinių asmenų vadovams ar kitiems atsakingiems asmenims nuo vieno tūkstančio aštuonių šimtų iki keturių tūkstančių penkių šimtų eurų.
 Papildyta straipsnio dalimi:
 [Nr. XV-448](../pakeitimai/2025/XV-448.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16801
 
@@ -10326,16 +10386,22 @@ užtraukia baudą valstybės tarnautojui ar darbuotojui nuo šešių šimtų iki
 Papildyta straipsniu:
 [Nr. XIII-3230](../pakeitimai/2020/XIII-3172.md), 2020-06-30, paskelbta TAR 2020-07-16, i. k. 2020-15864
 
-5174 straipsnis. Asmens, įrašyto į civilinio mobilizacinio personalo rezervą, funkcijų neatlikimas ar netinkamas atlikimas mobilizacijos ar karo padėties metu
+5174 straipsnis. Asmens, įrašyto į civilinio mobilizacinio personalo rezervą, funkcijų neatlikimas ar netinkamas atlikimas, judėjimo laisvės apribojimų pažeidimas mobilizacijos ar karo padėties metu
 
-1. Asmens, įrašyto į civilinio mobilizacinio personalo rezervą, jam nustatytų funkcijų neatlikimas ar netinkamas atlikimas mobilizacijos ar karo padėties metu, jeigu dėl to neatsirado sunkių padarinių,
-užtraukia baudą asmenims nuo dviejų šimtų iki vieno tūkstančio dviejų šimtų eurų.
+1. Asmens, įrašyto į civilinio mobilizacinio personalo rezervą, jam nustatytų išvykimo iš Lietuvos Respublikos mobilizacijos ar karo padėties metu reikalavimų nesilaikymas
+užtraukia baudą nuo vieno šimto penkiasdešimt iki keturių šimtų eurų.
 
 2. Šio straipsnio 1 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
+užtraukia baudą nuo trijų šimtų iki šešių šimtų eurų.
+
+3. Asmens, įrašyto į civilinio mobilizacinio personalo rezervą, jam nustatytų funkcijų neatlikimas ar netinkamas atlikimas mobilizacijos ar karo padėties metu, jeigu dėl to neatsirado sunkių padarinių,
+užtraukia baudą asmenims nuo dviejų šimtų iki vieno tūkstančio dviejų šimtų eurų.
+
+4. Šio straipsnio 3 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
 užtraukia baudą asmenims nuo šešių šimtų iki dviejų tūkstančių šešių šimtų eurų.
 
-Papildyta straipsniu:
-[Nr. XIII-3230](../pakeitimai/2020/XIII-3172.md), 2020-06-30, paskelbta TAR 2020-07-16, i. k. 2020-15864
+Straipsnio pakeitimai:
+[Nr. XIV-2734](../pakeitimai/2025/XIV-2734.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11571
 
 518 straipsnis. Savavaldžiavimas
 
@@ -10774,9 +10840,9 @@ užtraukia baudą nuo vieno šimto keturiasdešimt iki trijų šimtų eurų.
 4. Šio straipsnio 2, 3 dalyse numatyti administraciniai nusižengimai, padaryti pakartotinai,
 užtraukia baudą nuo dviejų šimtų penkiasdešimt iki vieno tūkstančio penkių šimtų eurų.
 
-560 straipsnis. Karo prievolininkų pareigų nevykdymas
+560 straipsnis. Karo prievolininkų ir alternatyviosios krašto apsaugos tarnybos prievolininkų pareigų nevykdymas
 
-1. Lietuvos Respublikos karo prievolės įstatyme nustatytų karo prievolininkų pareigų, išskyrus šio kodekso 558 straipsnyje numatytus atvejus, nevykdymas, paskirtų atlikti alternatyviąją krašto apsaugos tarnybą karo prievolininkų pareigų nevykdymas
+1. Lietuvos Respublikos karo prievolės ir alternatyviosios krašto apsaugos tarnybos įstatyme nustatytų karo prievolininkų pareigų, išskyrus šio kodekso 558 ir 559 straipsniuose numatytus atvejus, nevykdymas, alternatyviosios krašto apsaugos tarnybos prievolininkų pareigų, išskyrus šio kodekso 558 straipsnyje numatytus atvejus, nevykdymas
 užtraukia baudą nuo šešiasdešimt iki devyniasdešimt eurų.
 
 2. Šio straipsnio 1 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
@@ -10784,17 +10850,18 @@ užtraukia baudą nuo devyniasdešimt iki dviejų šimtų dešimt eurų.
 
 Straipsnio pakeitimai:
 [Nr. XIV-785](../pakeitimai/2021/XIII-3318.md), 2021-12-16, paskelbta TAR 2021-12-28, i. k. 2021-27362
+[Nr. XIV-2734](../pakeitimai/2025/XIV-2734.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11571
 
-5601 straipsnis. Karo prievolininkams mobilizacijos ar karo padėties metu taikomų judėjimo laisvės apribojimų pažeidimas
+5601 straipsnis. Karo prievolininkams ir alternatyviosios krašto apsaugos tarnybos prievolininkams mobilizacijos ar karo padėties metu taikomų judėjimo laisvės apribojimų pažeidimas
 
-1. Karo prievolininkams nustatytų išvykimo iš Lietuvos Respublikos mobilizacijos ar karo padėties metu reikalavimų nesilaikymas
+1. Karo prievolininkams ir alternatyviosios krašto apsaugos tarnybos prievolininkams nustatytų išvykimo iš Lietuvos Respublikos mobilizacijos ar karo padėties metu reikalavimų nesilaikymas
 užtraukia baudą nuo vieno šimto penkiasdešimt iki keturių šimtų eurų.
 
 2. Šio straipsnio 1 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
 užtraukia baudą nuo trijų šimtų iki šešių šimtų eurų.
 
-Papildyta straipsniu:
-[Nr. XIII-3230](../pakeitimai/2020/XIII-3172.md), 2020-06-30, paskelbta TAR 2020-07-16, i. k. 2020-15864
+Straipsnio pakeitimai:
+[Nr. XIV-2734](../pakeitimai/2025/XIV-2734.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11571
 
 561 straipsnis. Tyčinis kario liudijimo sugadinimas ar praradimas dėl nerūpestingumo
 
@@ -11341,7 +11408,7 @@ Straipsnio punkto pakeitimai:
 [Nr. XIV-2786](../pakeitimai/2024/XIV-2681.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11783
 [Nr. XV-214](../pakeitimai/2025/XV-214.md), 2025-05-15, paskelbta TAR 2025-05-20, i. k. 2025-08910
 
-32) Finansinių nusikaltimų tyrimo tarnybos prie Vidaus reikalų ministerijos – dėl šio kodekso 95, 99, 127, 143, 150, 155, 158, 160, 161, 162, 163, 164, 165, 166, 168, 171, 172, 173, 174, 176, 185, 186, 187, 1871, 188, 193, 198, 205 straipsniuose, 207 straipsnio 1, 2 dalyse, 2071 straipsnyje, 209 straipsnio 1, 2, 3, 4, 5, 6, 7, 8 dalyse, 214, 224 straipsniuose, 3422 straipsnio 1, 2 dalyse, 3423 straipsnio 1, 2 dalyse, 3424 straipsnio 1, 2 dalyse, 505 straipsnyje, 506 straipsnio 4, 41 dalyse, 507, 508, 515 straipsniuose numatytų administracinių nusižengimų;
+32) Finansinių nusikaltimų tyrimo tarnybos prie Vidaus reikalų ministerijos – dėl šio kodekso 95, 99, 127, 143, 150, 155, 158, 160, 161, 162, 163, 164, 165, 166, 168, 171, 172, 173, 174, 176, 185, 186, 187, 1871, 188, 193, 198, 205 straipsniuose, 207 straipsnio 3, 4, 5, 6 dalyse, 2071 straipsnyje, 209 straipsnio 1, 2, 3, 4, 5, 6, 7, 8 dalyse, 214, 224 straipsniuose, 3422 straipsnio 1, 2 dalyse, 3423 straipsnio 1, 2 dalyse, 3424 straipsnio 1, 2 dalyse, 505 straipsnyje, 506 straipsnio 4, 41 dalyse, 507, 508, 515 straipsniuose numatytų administracinių nusižengimų;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2665](../pakeitimai/2019/XIII-2027--2020-01-01.md), 2019-12-12, paskelbta TAR 2019-12-20, i. k. 2019-20856
 [Nr. XIII-2830](../pakeitimai/2020/XIII-2830.md), 2020-03-31, paskelbta TAR 2020-04-02, i. k. 2020-06899
@@ -11350,6 +11417,7 @@ Straipsnio punkto pakeitimai:
 [Nr. XIV-1400](../pakeitimai/2022/XIV-852.md), 2022-07-19, paskelbta TAR 2022-07-25, i. k. 2022-16126
 [Nr. XIV-1773](../pakeitimai/2022/XIV-530.md), 2022-12-23, paskelbta TAR 2022-12-30, i. k. 2022-27651
 [Nr. XIV-1926](../pakeitimai/2023/XIV-1926.md), 2023-04-27, paskelbta TAR 2023-05-04, i. k. 2023-08476
+[Nr. XV-415](../pakeitimai/2025/XV-415.md), 2025-09-11, paskelbta TAR 2025-09-16, i. k. 2025-15495
 
 33) Valstybės skaitmeninių sprendimų agentūros – dėl šio kodekso 478, 505, 507, 552 straipsniuose numatytų administracinių nusižengimų;
 Straipsnio punkto pakeitimai:
@@ -11613,7 +11681,7 @@ Straipsnio punkto pakeitimai:
 [Nr. XIV-1490](../pakeitimai/2022/XIV-1448.md), 2022-11-03, paskelbta TAR 2022-11-15, i. k. 2022-22952
 [Nr. XIV-2793](../pakeitimai/2024/XIV-2793.md), 2024-06-25, paskelbta TAR 2024-07-08, i. k. 2024-12736
 
-66) Valstybinės mokesčių inspekcijos – dėl šio kodekso 93, 95, 99, 127, 132, 137, 143, 150, 151, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 170, 172, 173, 174, 176, 187, 1871, 188, 1881, 1883, 1884, 1885, 189, 190, 191, 192, 194, 1981, 205, 207, 2071, 2072 straipsniuose, 209 straipsnio 1, 2, 3, 4, 5, 6, 7, 8 dalyse, 214 straipsnyje, 223 straipsnio 4, 5 dalyse, 224, 3621, 431, 449, 4491 straipsniuose, 450 straipsnio 1, 2, 17, 18 dalyse, 505, 507, 546 straipsniuose numatytų administracinių nusižengimų;
+66) Valstybinės mokesčių inspekcijos – dėl šio kodekso 93, 95, 99, 127, 132, 137, 143, 150, 151, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 170, 172, 173, 174, 176, 187, 1871, 188, 1881, 1883, 1884, 1885, 1886, 1887, 189, 190, 191, 192, 194, 1981, 205, 207, 2071, 2072 straipsniuose, 209 straipsnio 1, 2, 3, 4, 5, 6, 7, 8 dalyse, 214 straipsnyje, 223 straipsnio 4, 5 dalyse, 224, 3621, 431, 449, 4491 straipsniuose, 450 straipsnio 1, 2, 17, 18 dalyse, 505, 507, 546 straipsniuose numatytų administracinių nusižengimų;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-1835](../pakeitimai/2018/XIII-1184.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21857
 [Nr. XIII-2445](../pakeitimai/2019/XIII-2027.md), 2019-09-26, paskelbta TAR 2019-10-14, i. k. 2019-16284
@@ -11633,6 +11701,7 @@ Straipsnio punkto pakeitimai:
 [Nr. XIV-2681](../pakeitimai/2024/XIV-2681.md), 2024-06-06, paskelbta TAR 2024-06-19, i. k. 2024-11164
 [Nr. XIV-2922](../pakeitimai/2024/XIV-2551.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13555
 [Nr. XIV-3021](../pakeitimai/2025/XIV-2518--2025-05-01.md), 2024-10-15, paskelbta TAR 2024-10-23, i. k. 2024-18352
+[Nr. XV-415](../pakeitimai/2025/XV-415.md), 2025-09-11, paskelbta TAR 2025-09-16, i. k. 2025-15495
 
 67) Valstybinės teritorijų planavimo ir statybos inspekcijos prie Aplinkos ministerijos – dėl šio kodekso 110, 112, 113, 1131, 261 straipsniuose, 333 straipsnio 1, 2, 3, 4, 5, 6 dalyse, 350, 351, 352, 353, 354, 355, 356, 3561, 3562, 357, 3571, 358, 361, 362, 363, 364, 3641, 505, 507 straipsniuose numatytų administracinių nusižengimų;
 Straipsnio punkto pakeitimai:
@@ -11727,6 +11796,10 @@ Straipsnio punkto numeracijos pakeitimas:
 [Nr. XII-2747](../pakeitimai/2016/XII-2746.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26867
 [Nr. XIII-753](../pakeitimai/2017/XIII-753.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18803
 [Nr. XIII-1293](../pakeitimai/2018/XIII-610.md), 2018-06-26, paskelbta TAR 2018-06-27, i. k. 2018-10600
+
+791) alternatyviąją krašto apsaugos tarnybą administruojančios institucijos – dėl alternatyviosios krašto apsaugos tarnybos prievolininkų padarytų šio kodekso 558, 560, 5601 straipsniuose numatytų administracinių nusižengimų;
+Papildyta straipsnio punktu:
+[Nr. XIV-2734](../pakeitimai/2025/XIV-2734.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11571
 
 80) Lietuvos Respublikos akademinės etikos ir procedūrų kontrolieriaus tarnybos – dėl šio kodekso 123, 505, 507 straipsniuose numatytų administracinių nusižengimų;
 Straipsnio punkto pakeitimai:
@@ -13602,9 +13675,11 @@ Papildyta punktu:
 
 57. 2010 m. lapkričio 24 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 1177/2010 dėl jūrų ir vidaus vandenų keliais vykstančių keleivių teisių, kuriuo iš dalies keičiamas Reglamentas (EB) Nr. 2006/2004.
 
-571. 2011 m. vasario 15 d. Tarybos direktyva 2011/16/ES dėl administracinio bendradarbiavimo apmokestinimo srityje ir panaikinanti Direktyvą 77/799/EEB su paskutiniais pakeitimais, padarytais 2021 m. kovo 22 d. Tarybos direktyva (ES) 2021/514.
+571. 2011 m. vasario 15 d. Tarybos direktyva 2011/16/ES dėl administracinio bendradarbiavimo apmokestinimo srityje ir panaikinanti Direktyvą 77/799/EEB su paskutiniais pakeitimais, padarytais 2023 m. spalio 17 d. Tarybos direktyva (ES) 2023/2226.
 Papildyta punktu:
 [Nr. XIV-1660](../pakeitimai/2022/XIII-3318--2023-01-01.md), 2022-12-13, paskelbta TAR 2022-12-22, i. k. 2022-26364
+Punkto pakeitimai:
+[Nr. XV-415](../pakeitimai/2025/XV-415.md), 2025-09-11, paskelbta TAR 2025-09-16, i. k. 2025-15495
 
 58. 2011 m. vasario 16 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 181/2011 dėl miesto ir tolimojo susisiekimo autobusų transporto keleivių teisių, kuriuo iš dalies keičiamas Reglamentas (EB) Nr. 2006/2004.
 
