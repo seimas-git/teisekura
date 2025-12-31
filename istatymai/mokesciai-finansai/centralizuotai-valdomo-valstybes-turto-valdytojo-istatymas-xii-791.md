@@ -48,6 +48,10 @@ Papildyta straipsnio punktu:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-558](../../pakeitimai/2017/XIII-558.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12061
 
+11. Be šiame įstatyme nustatytų funkcijų, centralizuotai valdomo valstybės turto valdytojas gali vykdyti kitą su jo pagrindinėmis funkcijomis susijusią veiklą, įskaitant dalyvavimą įgyvendinant civilinės ir karinės infrastruktūros sukūrimo ir vystymo projektus, sietinus su valstybės gynybinių pajėgumų ir civilinės saugos stiprinimu, pagal Vyriausybės nustatyta tvarka sudaromas atlygintinas sutartis su ministerijomis pagal ministrams pavestas valdymo sritis, prireikus – su valstybės ir (arba) savivaldybių įstaigomis arba viešosiomis įstaigomis, kurių savininkė ar dalininkė, turinti pusę ar daugiau kaip pusę balsų viešosios įstaigos visuotiniame dalininkų susirinkime, yra valstybė ar savivaldybė.
+Papildyta straipsnio dalimi:
+[Nr. XV-526](../../pakeitimai/2025/XV-526.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19758
+
 2. Įmonė, įgyvendindama centralizuotą valstybės nekilnojamojo turto valdymą:
 
 1) valdo, naudoja jai Lietuvos Respublikos Vyriausybės (toliau – Vyriausybė) nustatyta tvarka patikėjimo teise perduotą valstybės nekilnojamąjį turtą ir jam priskirtus valstybinės žemės sklypus ir jais disponuoja;
@@ -285,3 +289,8 @@ Lietuvos Respublikos centralizuotai valdomo valstybės turto valdytojo įstatymo
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2098](../../pakeitimai/2023/XIV-2098.md), 2023-06-27, paskelbta TAR 2023-07-05, i. k. 2023-14028
 Lietuvos Respublikos centralizuotai valdomo valstybės turto valdytojo įstatymo Nr. XII-791 4 ir 6 straipsnių pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-526](../../pakeitimai/2025/XV-526.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19758
+Lietuvos Respublikos centralizuotai valdomo valstybės turto valdytojo įstatymo Nr. XII-791 4 straipsnio pakeitimo ir Centralizuotai valdomo valstybės turto valdytojo įstatymo Nr. XII-791 pakeitimo įstatymas
