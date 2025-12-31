@@ -176,7 +176,7 @@ Papildyta straipsnio dalimi:
 Papildyta straipsnio dalimi:
 [Nr. XIV-2951](../../pakeitimai/2024/XIV-2951.md), 2024-07-18, paskelbta TAR 2024-07-25, i. k. 2024-13618
 
-30. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos atliekų tvarkymo įstatyme, Lietuvos Respublikos mokesčio už aplinkos teršimą įstatyme.
+30. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos atliekų tvarkymo įstatyme, Lietuvos Respublikos augalų apsaugos įstatyme, Lietuvos Respublikos mokesčio už aplinkos teršimą įstatyme.
 Straipsnio dalies pakeitimai:
 [Nr. XV-445](../../pakeitimai/2025/XV-445.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16797
 
@@ -313,9 +313,10 @@ Straipsnio punkto pakeitimai:
 
 2. Be šio straipsnio 1 dalyje nustatytų pareigų, pakuotes ir supakuotus gaminius Lietuvos Respublikos vidaus rinkai tiekiantys gamintojai ir importuotojai privalo imtis visų priemonių, kad tuščios prekinės, grupinės, transporto pakuotės ir šių pakuočių atliekos būtų tvarkomos vadovaujantis šio įstatymo 3 straipsnyje nustatytais prioritetais.
 
-3. Gamintojai ir importuotojai Lietuvos Respublikos mokesčio už aplinkos teršimą įstatymo nustatyta tvarka moka mokestį už aplinkos teršimą pakuočių atliekomis.
+3. Gamintojai ir importuotojai privalo Mokesčio už aplinkos teršimą įstatyme nustatyta tvarka mokėti mokestį už aplinkos teršimą pakuočių atliekomis. Mokesčio už aplinkos teršimą pakuočių atliekomis sumokėjimas ir (ar) Vyriausybės ar jos įgaliotos institucijos nustatytų pakuočių ir pakuočių atliekų tvarkymo užduočių įvykdymas neatleidžia gamintojų ir importuotojų nuo šio straipsnio 1 dalyje nurodytų pareigų.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2176](../../pakeitimai/2023/XIV-2176.md), 2023-09-21, paskelbta TAR 2023-10-03, i. k. 2023-19351
+[Nr. XV-445](../../pakeitimai/2025/XV-445.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16797
 
 4. Siekdami įvykdyti šio straipsnio 1 dalies 2 punkte nustatytą pareigą, gamintojai ir importuotojai gali diegti savivaldybės organizuojamą komunalinių atliekų tvarkymo sistemą papildančias pakuočių atliekų surinkimo sistemas.
 
@@ -332,7 +333,9 @@ Straipsnio dalies pakeitimai:
 
 6. Gamintojai ir importuotojai, pakuotes naudojantys savoms reikmėms ir už atlygį ar nemokamai perleidžiantys pakuotes kitam asmeniui, privalo pakuočių, perleidžiamų kitam asmeniui, atliekų tvarkymo organizavimą pavesti šio įstatymo 10 straipsnyje nurodytai gamintojų ir importuotojų organizacijai arba Mokesčio už aplinkos teršimą įstatymo nustatyta tvarka mokėti mokestį už aplinkos teršimą tokių pakuočių atliekomis.
 
-7. Pakuočių atliekų sutvarkymas įrodomas dokumentais, patvirtinančiais pakuočių atliekų surinkimą iš komunalinių atliekų tvarkymo sistemos ir ją papildančių atliekų surinkimo sistemų, ne komunalinių atliekų sraute susidarančių pakuočių atliekų surinkimą, vienkartinių pakuočių, už kurias pagal šio įstatymo 11 straipsnio 2 dalį nustatytas užstatas, atliekų surinkimą per užstato už vienkartines pakuotes sistemą ir surinktų pakuočių atliekų naudojimą.
+7. Gamintojai ir importuotojai, organizuodami savo reikmėms sunaudotų pakuočių atliekų tvarkymą, tokių atliekų sutvarkymo sutartis sudaro su atliekų tvarkytojais, kurie pagal Atliekų tvarkymo įstatymo 3431 straipsnio 1 dalį turi teisę išrašyti pakuočių atliekų sutvarkymą įrodančius dokumentus.
+Straipsnio dalies pakeitimai:
+[Nr. XV-445](../../pakeitimai/2025/XV-445.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16797
 
 8. Gamintojai ir importuotojai Vyriausybės nustatyta tvarka privalo Aplinkos ministerijos įgaliotai institucijai teikti duomenis apie Lietuvos Respublikos vidaus rinkai tiekiamas pakuotes.
 
@@ -570,9 +573,14 @@ Straipsnio dalies numeracijos pakeitimas:
 Papildyta straipsnio dalimi:
 [Nr. XIV-596](../../pakeitimai/2021/XIV-596.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23516
 
-6. Siekdama vykdyti šio straipsnio 4 dalyje nurodytų sutartinių įsipareigojimų vykdymo kontrolę, organizacija privalo inicijuoti sudaryti kontrolės tarybą, kurioje turi dalyvauti vienodas organizacijos, pakuočių atliekų surinkėjų ir pakuočių atliekų naudotojų (ir eksportuotojų) asociacijų atstovų skaičius. Be to, į kontrolės tarybą įeina vienas Lietuvos savivaldybių asociacijos atstovas ir vienas Aplinkos ministerijos atstovas.
+6. Siekdama vykdyti šio straipsnio 4 dalyje nurodytų sutartinių įsipareigojimų vykdymo kontrolę, organizacija gali sudaryti kontrolės tarybą. Jeigu sudaroma kontrolės taryba, jos nariais turi būti paskiriama tiek organizacijos atstovų, kiek ir pakuočių atliekų surinkėjų ir pakuočių atliekų naudotojų (ir eksportuotojų) asociacijų atstovų; Lietuvos savivaldybių asociacija turi teisę skirti savo atstovą dalyvauti kontrolės tarybos veikloje stebėtojo teisėmis, nebūnant kontrolės tarybos nariu.
+Straipsnio dalies pakeitimai:
+[Nr. XV-445](../../pakeitimai/2025/XV-445.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16797
 
-7. Kontrolės taryba sudaroma pasirašant daugiašalę sutartį, kurioje turi būti nustatyta:
+7. Kontrolės taryba sudaroma su šio straipsnio 6 dalyje nurodytais subjektais, kurie paskyrė savo atstovus būti kontrolės tarybos nariais, pasirašant daugiašalę sutartį, kurioje turi būti nustatyta:
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-445](../../pakeitimai/2025/XV-445.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16797
 
 1) organizacijos ir pakuočių atliekų surinkėjų, pakuočių atliekų naudotojų ir eksportuotojų sutartinių įsipareigojimų vykdymo kontrolės tvarka;
 
@@ -581,6 +589,14 @@ Papildyta straipsnio dalimi:
 3) kontrolės tarybos narių pareiga trečiajam asmeniui neatskleisti kontrolės tarybos veiklos vykdymo metu gautos informacijos, išskyrus teisės aktuose nustatytus atvejus;
 
 4) kontrolės tarybos narių skyrimo tvarka.
+
+5) kontrolės tarybos darbo organizavimo tvarka.
+Papildyta straipsnio punktu:
+[Nr. XV-445](../../pakeitimai/2025/XV-445.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16797
+
+6) dokumentai ir informacija, kuriuos kontrolės taryba turi teisę gauti iš šios dalies 1 ir 2 punktuose nurodytų subjektų atlikdama sutartinių įsipareigojimų vykdymo kontrolę.
+Papildyta straipsnio punktu:
+[Nr. XV-445](../../pakeitimai/2025/XV-445.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16797
 
 8. Atstovus į kontrolės tarybą skiria tos pakuočių atliekų surinkėjų ir pakuočių atliekų naudotojų ir eksportuotojų asociacijos, kurių nariai per paskutinius ataskaitinius metus Lietuvos Respublikos teritorijoje surinko ir panaudojo, išvežė panaudoti ne mažiau kaip 25 procentus visų Lietuvos Respublikos teritorijoje surinktų ir panaudotų, išvežtų panaudoti pakuočių atliekų.
 
@@ -608,6 +624,10 @@ Papildyta straipsnio dalimi:
 [Nr. XV-445](../../pakeitimai/2025/XV-445.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16797
 
 14. Kontrolės taryba privalo kiekvienais metais iki balandžio 1 dienos ją sudariusiai organizacijai pateikti apibendrintą informaciją apie kontrolės rezultatus, tai yra kiek organizuota subjektų patikrinimų, nustatyta sutartinių įsipareigojimų pažeidimų, pastebėta atvejų, kad subjektai galimai pažeidė pakuočių atliekų tvarkymą reglamentuojančių teisės aktų reikalavimus, ar apie šiuos atvejus informuota licencijuojamos veiklos priežiūrą vykdanti institucija, licencijas išduodanti institucija ir (ar) aplinkos apsaugos valstybinę kontrolę vykdanti institucija, kaip numatyta šio straipsnio 13 dalyje. Organizacija šią informaciją ne vėliau kaip per 5 darbo dienas nuo jos gavimo dienos paskelbia savo interneto svetainėje. Ši informacija turi būti nuolat viešai prieinama organizacijos interneto svetainėje.
+Papildyta straipsnio dalimi:
+[Nr. XV-445](../../pakeitimai/2025/XV-445.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16797
+
+15. Organizacija šio straipsnio 4 dalies 3 ir 4 punktuose nurodytas sutartis sudaro su atliekų tvarkytojais, kurie pagal Atliekų tvarkymo įstatymo 3431 straipsnio 1 dalį turi teisę išrašyti pakuočių atliekų sutvarkymą įrodančius dokumentus.
 Papildyta straipsnio dalimi:
 [Nr. XV-445](../../pakeitimai/2025/XV-445.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16797
 
@@ -744,6 +764,10 @@ Papildyta straipsnio dalimi:
 12. Institucija, kurią aplinkos ministras įgaliojo vykdyti užstato už vienkartines pakuotes sistemos administratorių veiklos priežiūrą, konsultuodamasi su Lietuvos auditorių rūmais, turi kiekvienais metais iki vasario 15 dienos patvirtinti veiklos patikrinimo techninę užduotį.
 Papildyta straipsnio dalimi:
 [Nr. XIV-408](../../pakeitimai/2021/XIV-408.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14791
+
+13. Užstato už vienkartines pakuotes sistemos administratorius šio straipsnio 2 dalies 2 punkte nustatyta tvarka parenka užstato už vienkartines pakuotes sistemoje surinktas vienkartinių pakuočių atliekas perdirbančius atliekų tvarkytojus, kurie pagal Atliekų tvarkymo įstatymo 3431 straipsnio 1 dalį turi teisę išrašyti pakuočių atliekų sutvarkymą įrodančius dokumentus, ir sudaro su jais sutartis.
+Papildyta straipsnio dalimi:
+[Nr. XV-445](../../pakeitimai/2025/XV-445.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16797
 
 Papildyta straipsniu:
 [Nr. XII-864](../../pakeitimai/2014/XII-864.md), 2014-05-08, paskelbta TAR 2014-01-21, i. k. 2014-05579
