@@ -421,7 +421,9 @@ Straipsnio pakeitimai:
 
 7. Lietuvos mokslo taryba turi teisę:
 
-1) gauti iš valstybės ir savivaldybės institucijų bei įstaigų ir organizacijų, valstybės registrų, kitų asmenų, kurių veikla susijusi su valstybės reguliuojama mokslo ir studijų veikla, informaciją, būtiną nustatytoms funkcijoms atlikti;
+1) gauti iš valstybės ir savivaldybės institucijų bei įstaigų ir organizacijų, registro informacinių sistemų, kitų valstybės informacinių sistemų, kitų asmenų, kurių veikla susijusi su valstybės reguliuojama mokslo ir studijų veikla, informaciją, būtiną nustatytoms funkcijoms atlikti;
+Straipsnio punkto pakeitimai:
+[Nr. XV-608](../../pakeitimai/2025/XV-608.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20821
 
 2) sudaryti komisijas, darbo grupes, nustatyti jų narių skaičių, asmeninę sudėtį ir užduotis;
 
@@ -525,7 +527,9 @@ Straipsnio pakeitimai:
 
 18. Kontrolieriaus veiklą užtikrina Tarnyba. Tarnyba yra biudžetinė įstaiga. Tarnybos vadovas yra kontrolierius. Tarnybos nuostatus tvirtina Seimas.
 
-19. Kontrolierius turi teisę gauti iš valstybės ir savivaldybės institucijų bei įstaigų ir organizacijų, valstybės registrų, kitų asmenų informaciją, būtiną nustatytoms funkcijoms atlikti.
+19. Kontrolierius turi teisę gauti iš valstybės ir savivaldybės institucijų bei įstaigų ir organizacijų, registro informacinių sistemų, kitų valstybės informacinių sistemų, kitų asmenų informaciją, būtiną nustatytoms funkcijoms atlikti.
+Straipsnio dalies pakeitimai:
+[Nr. XV-608](../../pakeitimai/2025/XV-608.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20821
 
 20. Kontrolierius kartą per metus, iki kovo 1 dienos, atsiskaito Seimui už praėjusius kalendorinius metus ir teikia Tarnybos veiklos ataskaitą.
 
@@ -997,9 +1001,13 @@ Straipsnio pakeitimai:
 
 5. Gavusi leidimą vykdyti studijas ir su studijomis susijusią veiklą, aukštoji mokykla ar užsienio valstybės aukštosios mokyklos filialas Švietimo, mokslo ir sporto ministerijai šio įstatymo ir kitų teisės aktų nustatyta tvarka privalo teikti ir leisti tikrinti informaciją, susijusią su išduotu leidimu vykdyti studijas ir su studijomis susijusią veiklą.
 
-6. Pasikeitus leidime vykdyti studijas ir su studijomis susijusią veiklą nurodytiems duomenims, išskyrus duomenis, esančius Juridinių asmenų registre, aukštoji mokykla ar užsienio valstybės aukštosios mokyklos filialas per 5 darbo dienas nuo duomenų pasikeitimo dienos informuoja Švietimo, mokslo ir sporto ministeriją, kuri per 5 darbo dienas nuo kreipimosi arba informacijos iš Juridinių asmenų registro gavimo dienos išduoda patikslintą leidimą.
+6. Pasikeitus leidime vykdyti studijas ir su studijomis susijusią veiklą nurodytiems duomenims, išskyrus duomenis, esančius Juridinių asmenų registro informacinėje sistemoje, aukštoji mokykla ar užsienio valstybės aukštosios mokyklos filialas per 5 darbo dienas nuo duomenų pasikeitimo dienos informuoja Švietimo, mokslo ir sporto ministeriją, kuri per 5 darbo dienas nuo kreipimosi arba informacijos iš Juridinių asmenų registro informacinės sistemos gavimo dienos išduoda patikslintą leidimą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-608](../../pakeitimai/2025/XV-608.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20821
 
-7. Leidimą gavusi institucija Lietuvos Respublikoje įgyja teisę vykdyti studijas ir su studijomis susijusią veiklą nuo sprendimo dėl leidimo vykdyti studijas ir su studijomis susijusią veiklą išdavimo paskelbimo Teisės aktų registre dienos.
+7. Leidimą gavusi institucija Lietuvos Respublikoje įgyja teisę vykdyti studijas ir su studijomis susijusią veiklą nuo sprendimo dėl leidimo vykdyti studijas ir su studijomis susijusią veiklą išdavimo paskelbimo Teisės aktų registro informacinėje sistemoje dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-608](../../pakeitimai/2025/XV-608.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20821
 
 Straipsnio pakeitimai:
 [Nr. XIV-2585](../../pakeitimai/2024/XIV-2585.md), 2024-04-25, paskelbta TAR 2024-05-03, i. k. 2024-08305
@@ -1024,13 +1032,16 @@ Straipsnio punkto pakeitimai:
 
 6) aukštoji mokykla tapo nemoki ir (arba) jos veikla kelia grėsmę studentų interesams;
 
-7) aukštoji mokykla arba užsienio valstybės aukštosios mokyklos filialas išregistruotas iš Juridinių asmenų registro;
+7) aukštoji mokykla arba užsienio valstybės aukštosios mokyklos filialas išregistruotas iš Juridinių asmenų registro informacinės sistemos;
+Straipsnio punkto pakeitimai:
+[Nr. XV-608](../../pakeitimai/2025/XV-608.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20821
 
 8) aukštoji mokykla yra likviduojama.
 
-2. Švietimo, mokslo ir sporto ministras per 20 darbo dienų nuo šio straipsnio 1 dalyje nurodytų aplinkybių paaiškėjimo dienos priima sprendimą panaikinti leidimą vykdyti studijas ir su studijomis susijusią veiklą. Sprendimas dėl leidimo vykdyti studijas ir su studijomis susijusią veiklą panaikinimo įsigalioja nuo jo paskelbimo Teisės aktų registre dienos, jeigu pačiame įsakyme dėl leidimo vykdyti studijas ir su studijomis susijusią veiklą panaikinimo nenumatyta vėlesnė jo įsigaliojimo data.
+2. Švietimo, mokslo ir sporto ministras per 20 darbo dienų nuo šio straipsnio 1 dalyje nurodytų aplinkybių paaiškėjimo dienos priima sprendimą panaikinti leidimą vykdyti studijas ir su studijomis susijusią veiklą. Sprendimas dėl leidimo vykdyti studijas ir su studijomis susijusią veiklą panaikinimo įsigalioja nuo jo paskelbimo Teisės aktų registro informacinėje sistemoje dienos, jeigu pačiame įsakyme dėl leidimo vykdyti studijas ir su studijomis susijusią veiklą panaikinimo nenumatyta vėlesnė jo įsigaliojimo data.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2585](../../pakeitimai/2024/XIV-2585.md), 2024-04-25, paskelbta TAR 2024-05-03, i. k. 2024-08305
+[Nr. XV-608](../../pakeitimai/2025/XV-608.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20821
 
 3. Panaikinus leidimą vykdyti studijas ir su studijomis susijusią veiklą, leidimą gavusi aukštoji mokykla arba užsienio valstybės aukštosios mokyklos filialas praranda teisę vykdyti studijas ir su studijomis susijusią veiklą nuo sprendimo dėl leidimo vykdyti studijas ir su studijomis susijusią veiklą panaikinimo įsigaliojimo dienos.
 
@@ -1066,13 +1077,21 @@ Straipsnio dalies pakeitimai:
 
 2) leidimą gavęs subjektas verčiasi įstatymų draudžiama veikla arba nevykdo su studijomis susijusios veiklos daugiau kaip 12 mėnesių;
 
-3) šio įstatymo 41 straipsnio 2 dalyje nurodyti subjektai yra likviduojami arba yra išregistruoti iš Juridinių asmenų registro.
+3) šio įstatymo 41 straipsnio 2 dalyje nurodyti subjektai yra likviduojami arba yra išregistruoti iš Juridinių asmenų registro informacinės sistemos.
+Straipsnio punkto pakeitimai:
+[Nr. XV-608](../../pakeitimai/2025/XV-608.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20821
 
-7. Švietimo, mokslo ir sporto ministras per 20 darbo dienų nuo šio straipsnio 6 dalyje nurodytų aplinkybių paaiškėjimo dienos priima sprendimą panaikinti leidimą vykdyti su studijomis susijusią veiklą. Sprendimas dėl leidimo vykdyti su studijomis susijusią veiklą panaikinimo įsigalioja nuo jo paskelbimo Teisės aktų registre dienos, jeigu pačiame įsakyme nenumatyta vėlesnė įsigaliojimo data.
+7. Švietimo, mokslo ir sporto ministras per 20 darbo dienų nuo šio straipsnio 6 dalyje nurodytų aplinkybių paaiškėjimo dienos priima sprendimą panaikinti leidimą vykdyti su studijomis susijusią veiklą. Sprendimas dėl leidimo vykdyti su studijomis susijusią veiklą panaikinimo įsigalioja nuo jo paskelbimo Teisės aktų registro informacinėje sistemoje dienos, jeigu pačiame įsakyme nenumatyta vėlesnė įsigaliojimo data.
+Straipsnio dalies pakeitimai:
+[Nr. XV-608](../../pakeitimai/2025/XV-608.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20821
 
-8. Šio įstatymo 41 straipsnio 2 dalyje nurodytas subjektas įgyja teisę vykdyti su studijomis susijusią veiklą nuo sprendimo dėl leidimo vykdyti su studijomis susijusią veiklą išdavimo paskelbimo Teisės aktų registre dienos. Panaikinus leidimą vykdyti su studijomis susijusią veiklą, leidimą gavęs subjektas Lietuvos Respublikoje praranda teisę vykdyti su studijomis susijusią veiklą nuo sprendimo dėl leidimo vykdyti su studijomis susijusią veiklą panaikinimo įsigaliojimo dienos.
+8. Šio įstatymo 41 straipsnio 2 dalyje nurodytas subjektas įgyja teisę vykdyti su studijomis susijusią veiklą nuo sprendimo dėl leidimo vykdyti su studijomis susijusią veiklą išdavimo paskelbimo Teisės aktų registro informacinėje sistemoje dienos. Panaikinus leidimą vykdyti su studijomis susijusią veiklą, leidimą gavęs subjektas Lietuvos Respublikoje praranda teisę vykdyti su studijomis susijusią veiklą nuo sprendimo dėl leidimo vykdyti su studijomis susijusią veiklą panaikinimo įsigaliojimo dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-608](../../pakeitimai/2025/XV-608.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20821
 
-9. Pasikeitus leidime vykdyti su studijomis susijusią veiklą nurodytiems duomenims, išskyrus duomenis, esančius Juridinių asmenų registre, šio įstatymo 41 straipsnio 2 dalyje nurodyti subjektai per 5 darbo dienas nuo duomenų pasikeitimo dienos informuoja Švietimo, mokslo ir sporto ministeriją, o Švietimo, mokslo ir sporto ministerija per 5 darbo dienas nuo kreipimosi arba informacijos iš Juridinių asmenų registro gavimo dienos išduoda patikslintą leidimą šio įstatymo 41 straipsnio 2 dalyje nurodytam subjektui.
+9. Pasikeitus leidime vykdyti su studijomis susijusią veiklą nurodytiems duomenims, išskyrus duomenis, esančius Juridinių asmenų registro informacinėje sistemoje, šio įstatymo 41 straipsnio 2 dalyje nurodyti subjektai per 5 darbo dienas nuo duomenų pasikeitimo dienos informuoja Švietimo, mokslo ir sporto ministeriją, o Švietimo, mokslo ir sporto ministerija per 5 darbo dienas nuo kreipimosi arba informacijos iš Juridinių asmenų registro informacinės sistemos gavimo dienos išduoda patikslintą leidimą šio įstatymo 41 straipsnio 2 dalyje nurodytam subjektui.
+Straipsnio dalies pakeitimai:
+[Nr. XV-608](../../pakeitimai/2025/XV-608.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20821
 
 Straipsnio pakeitimai:
 [Nr. XIV-2585](../../pakeitimai/2024/XIV-2585.md), 2024-04-25, paskelbta TAR 2024-05-03, i. k. 2024-08305
@@ -1134,7 +1153,9 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-989](../../pakeitimai/2018/XIII-891.md), 2018-01-12, paskelbta TAR 2018-01-23, i. k. 2018-01003
 
-6. Aukštųjų mokyklų studijų programos registruojamos Studijų, mokymo programų ir kvalifikacijų registre Vyriausybės nustatyta tvarka.
+6. Aukštųjų mokyklų studijų programos registruojamos Studijų, mokymo programų ir kvalifikacijų registro informacinėje sistemoje.
+Straipsnio dalies pakeitimai:
+[Nr. XV-608](../../pakeitimai/2025/XV-608.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20821
 
 7. Užsienio valstybių aukštųjų mokyklų filialai gali vykdyti tik tas studijų programas, kurios yra įvertintos aukštojo mokslo kokybės vertinimo agentūros, įtrauktos į Europos aukštojo mokslo kokybės užtikrinimo agentūrų registrą, arba agentūros, kuri yra tikroji Europos aukštojo mokslo kokybės užtikrinimo agentūrų asociacijos narė, pagal kilmės šalies studijų programų vertinimo tvarką ir (arba) akredituotos pagal tos šalies akreditavimo tvarką. Prieš pradedant įgyvendinti studijų programą užsienio valstybės aukštosios mokyklos filiale turi būti įvertintas to filialo pasirengimas įgyvendinti studijų programą Lietuvos Respublikoje. Pasirengimo įgyvendinti studijų programos išorinį vertinimą gali atlikti Studijų kokybės vertinimo centras arba kita aukštojo mokslo kokybės vertinimo agentūra, įtraukta į Europos aukštojo mokslo kokybės užtikrinimo agentūrų registrą, bendradarbiaudama su Studijų kokybės vertinimo centru. Užsienio valstybės aukštosios mokyklos filialas arba jo vykdomos studijų programos privalo būti periodiškai vertinamos aukštojo mokslo kokybės užtikrinimo agentūros pagal užsienio valstybės aukštosios mokyklos filialo kilmės šalyje nustatytą tvarką, o atlikto vertinimo rezultatai turi būti pateikti Studijų kokybės vertinimo centrui ir Švietimo ir mokslo ministerijai.
 
@@ -1475,8 +1496,6 @@ Straipsnio punkto pakeitimai:
 
 5. Valstybė sudaro studentui, kuris mokosi kitoje vietoje negu jo nuolatinė gyvenamoji vieta, sąlygas pasirinkti asmens sveikatos priežiūros įstaigą ir gydytojus Lietuvos Respublikos sveikatos sistemos įstatymo nustatyta tvarka.
 
-6. Lietuvos Respublikos piliečiams, kurie mokosi aukštosiose mokyklose, sudaromos sąlygos atlikti privalomąją pradinę karo tarnybą Lietuvos Respublikos karo prievolės įstatymo nustatyta tvarka.
-TAR pastaba: 62 straipsnio 6 dalies redakcija nuo 2026-01-01:
 6. Lietuvos Respublikos piliečiams, kurie mokosi aukštosiose mokyklose, sudaromos sąlygos derinti studijas ir privalomosios pradinės karo tarnybos atlikimą arba išeiti akademinių atostogų bet kuriuo studijų laikotarpiu ir atlikti privalomąją pradinę karo tarnybą Lietuvos Respublikos karo prievolės ir alternatyviosios krašto apsaugos tarnybos įstatymo nustatyta tvarka.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2844](../../pakeitimai/2024/XIV-2844.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12154
@@ -1702,17 +1721,17 @@ Straipsnio dalies pakeitimai:
 
 5. Pareiginės algos koeficientai yra šie:
 
-1) instituto direktoriaus – 1,92–3,42;
+1) instituto direktoriaus – 2,07–3,68;
 
-2) instituto mokslinio sekretoriaus – 1,45–2,75;
+2) instituto mokslinio sekretoriaus – 1,56–2,96;
 
-3) vyriausiojo mokslo darbuotojo – 1,65–2,97;
+3) vyriausiojo mokslo darbuotojo – 1,78–3,20;
 
-4) vyresniojo mokslo darbuotojo – 1,45–2,31;
+4) vyresniojo mokslo darbuotojo – 1,56–2,49;
 
-5) mokslo darbuotojo, mokslininko stažuotojo – 1,45–1,76;
+5) mokslo darbuotojo, mokslininko stažuotojo – 1,56–1,89;
 
-6) jaunesniojo mokslo darbuotojo – 1,37–1,63.
+6) jaunesniojo mokslo darbuotojo – 1,47–1,75.
 
 Straipsnio dalies pakeitimai:
 [Nr. XIII-969](../../pakeitimai/2017/XIII-969.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21727
@@ -1722,6 +1741,7 @@ Straipsnio dalies pakeitimai:
 [Nr. XIV-1542](../../pakeitimai/2022/XIV-654--2023-01-01.md), 2022-11-17, paskelbta TAR 2022-11-29, i. k. 2022-24192
 [Nr. XIV-2275](../../pakeitimai/2023/XIV-654--2024-01-01.md), 2023-11-21, paskelbta TAR 2023-11-30, i. k. 2023-23060
 [Nr. XV-84](../../pakeitimai/2024/XV-84.md), 2024-12-19, paskelbta TAR 2024-12-23, i. k. 2024-23079
+[Nr. XV-610](../../pakeitimai/2025/XV-608.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20822
 
 6. Instituto direktoriaus pavaduotojų pareiginės algos koeficientai nustatomi 10–20 procentų mažesni už jų instituto direktoriui nustatytą pareiginės algos koeficientą.
 
@@ -2008,8 +2028,6 @@ Straipsnio dalies pakeitimai:
 
 1) stojantieji į pirmosios pakopos universitetines ir vientisąsias studijas ir pirmosios pakopos kolegines studijas yra baigę trumposios pakopos studijas;
 
-2) stojantieji į universitetines pirmosios pakopos ir vientisąsias studijas ir pirmosios pakopos kolegines studijas atitinka aukštosios mokyklos nustatytas specialiųjų gebėjimų ir kompetencijų sąlygas ir turi ne trumpesnę kaip 12 mėnesių praktinės veiklos patirtį; stojantieji į universitetines pirmosios pakopos ir vientisąsias studijas ir pirmosios pakopos kolegines studijas – ne trumpesnę kaip 24 mėnesių praktinės veiklos patirtį; stojantieji į trumposios pakopos studijas – ne trumpesnę kaip 12 mėnesių praktinės veiklos patirtį. Į praktinės veiklos patirties trukmę įskaitomas darbas pagal darbo sutartį, savanoriška veikla pagal savanoriškos veiklos sutartį, nuolatinė privalomoji pradinė karo tarnyba, profesinė karo tarnyba ir savanoriška nenuolatinė karo tarnyba. Reikalavimus praktinės veiklos patirčiai ir praktinės veiklos patirties trukmės skaičiavimo tvarką nustato švietimo, mokslo ir sporto ministras;
-TAR pastaba: 77 straipsnio 11 dalies 2 punkto redakcija nuo 2026-01-01:
 2) stojantieji į universitetines pirmosios pakopos ir vientisąsias studijas ir pirmosios pakopos kolegines studijas atitinka aukštosios mokyklos nustatytas specialiųjų gebėjimų ir kompetencijų sąlygas ir turi ne trumpesnę kaip 12 mėnesių praktinės veiklos patirtį; stojantieji į universitetines pirmosios pakopos ir vientisąsias studijas ir pirmosios pakopos kolegines studijas – ne trumpesnę kaip 24 mėnesių praktinės veiklos patirtį; stojantieji į trumposios pakopos studijas – ne trumpesnę kaip 12 mėnesių praktinės veiklos patirtį. Į praktinės veiklos patirties trukmę įskaitoma darbo pagal darbo sutartį, savanoriškos veiklos pagal savanoriškos veiklos sutartį, privalomosios pradinės karo tarnybos, profesinės karo tarnybos ir savanoriškos nenuolatinės karo tarnybos trukmė. Reikalavimus praktinės veiklos patirčiai ir praktinės veiklos patirties trukmės skaičiavimo tvarką nustato švietimo, mokslo ir sporto ministras;
 TAR pastaba: 77 straipsnio 11 dalies 2 punkto redakcija nuo 2027-07-01:
 2) stojantieji į universitetines pirmosios pakopos ir vientisąsias studijas ir pirmosios pakopos kolegines studijas atitinka aukštosios mokyklos nustatytas specialiųjų gebėjimų ir kompetencijų sąlygas ir turi ne trumpesnę kaip 12 mėnesių praktinės veiklos patirtį; stojantieji į universitetines pirmosios pakopos ir vientisąsias studijas ir pirmosios pakopos kolegines studijas – ne trumpesnę kaip 24 mėnesių praktinės veiklos patirtį; stojantieji į trumposios pakopos studijas – ne trumpesnę kaip 12 mėnesių praktinės veiklos patirtį. Į praktinės veiklos patirties trukmę įskaitoma darbo pagal darbo sutartį, savanoriškos veiklos pagal savanoriškos veiklos sutartį, privalomosios pradinės karo tarnybos, išskyrus atliktą 9 mėnesių privalomąją pradinę karo tarnybą, profesinės karo tarnybos ir savanoriškos nenuolatinės karo tarnybos trukmė. Atlikta 9 mėnesių privalomoji pradinė karo tarnyba prilyginama 12 mėnesių praktinės veiklos patirčiai. Reikalavimus praktinės veiklos patirčiai ir praktinės veiklos patirties trukmės skaičiavimo tvarką nustato švietimo, mokslo ir sporto ministras;
@@ -2894,4 +2912,19 @@ Lietuvos Respublikos mokslo ir studijų įstatymo Nr. XI-242 72-1 straipsnio pak
 73.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-85](../../pakeitimai/2024/XV-84.md), 2024-12-19, paskelbta TAR 2024-12-23, i. k. 2024-23080
+Lietuvos Respublikos mokslo ir studijų įstatymo Nr. XI-242 4, 10, 11, 15, 27, 28, 35, 38, 39, 48, 52, 53, 56, 58, 60, 65, 66, 67, 69, 71, 72, 72-1, 73, 75-3, 77, 85 straipsnių pakeitimo ir Įstatymo papildymo 64-1 straipsniu įstatymo Nr. XIV-1257 29 straipsnio pakeitimo įstatymas
+
+74.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-608](../../pakeitimai/2025/XV-608.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20821
+Lietuvos Respublikos mokslo ir studijų įstatymo Nr. XI-242 15, 17, 42, 43, 44 ir 48 straipsnių pakeitimo įstatymas
+
+75.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-610](../../pakeitimai/2025/XV-608.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20822
+Lietuvos Respublikos mokslo ir studijų įstatymo Nr. XI-242 72-1 straipsnio pakeitimo įstatymas
+
+76.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-611](../../pakeitimai/2025/XV-608.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20823
 Lietuvos Respublikos mokslo ir studijų įstatymo Nr. XI-242 4, 10, 11, 15, 27, 28, 35, 38, 39, 48, 52, 53, 56, 58, 60, 65, 66, 67, 69, 71, 72, 72-1, 73, 75-3, 77, 85 straipsnių pakeitimo ir Įstatymo papildymo 64-1 straipsniu įstatymo Nr. XIV-1257 29 straipsnio pakeitimo įstatymas
