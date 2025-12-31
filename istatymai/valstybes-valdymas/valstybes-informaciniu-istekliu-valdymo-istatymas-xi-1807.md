@@ -170,7 +170,9 @@ Straipsnio punkto pakeitimai:
 
 10) saugojimo laikotarpio apribojimo principu – informacinėje sistemoje tvarkomi duomenys turi būti saugomi ne ilgiau, negu būtina subjektui atliekant teisės aktų nustatytas funkcijas. Duomenis galima saugoti ilgesnį laikotarpį, jeigu jie tvarkomi siekiant juos archyvuoti dėl viešojo intereso, istorinių, statistinių ir kitų tyrimų bei reikšmingo valstybės dokumentinio paveldo išsaugojimo tikslais.
 
-3. Duomenų paiešką, mainus, tvarkymą, įskaitant ir jų pakartotinį naudojimą, užtikrina metaduomenys. Metaduomenys rengiami ir tvarkomi pagal ekonomikos ir inovacijų ministro (toliau – ministras) tvirtinamą valstybės informacinių išteklių valdymo ir tvarkymo metodiką, taikant bendrą duomenų architektūros valdymo modelį. Tvarkant metaduomenis, turi būti integruojami vienodi Europos Sąjungos pagrindiniai žodynai, tezaurai, duomenų erdvių ir sričių ontologijos, siekiant užtikrinti duomenų suderinamumą ne tik su Lietuvos Respublikos, bet ir su kitų Europos Sąjungos valstybių narių ir (ar) Europos ekonominės erdvės valstybių, ir (ar) Europos Sąjungos institucijų informacinėmis sistemomis.
+3. Duomenų paiešką, mainus, tvarkymą, įskaitant ir jų pakartotinį naudojimą, užtikrina metaduomenys. Metaduomenys rengiami ir tvarkomi pagal Vyriausybės nustatytą valstybės informacinių išteklių valdymo ir tvarkymo tvarką, taikant bendrą duomenų architektūros valdymo modelį. Tvarkant metaduomenis, turi būti integruojami vienodi Europos Sąjungos pagrindiniai žodynai, tezaurai, duomenų erdvių ir sričių ontologijos, siekiant užtikrinti duomenų suderinamumą ne tik su Lietuvos Respublikos, bet ir su kitų Europos Sąjungos valstybių narių ir (ar) Europos ekonominės erdvės valstybių, ir (ar) Europos Sąjungos institucijų informacinėmis sistemomis.
+Straipsnio dalies pakeitimai:
+[Nr. XV-565](../../pakeitimai/2025/XV-565.md), 2025-11-20, paskelbta TAR 2025-11-28, i. k. 2025-20153
 
 4. Rengiant ir tvarkant metaduomenis, turi būti integruojami vienodi Europos Sąjungos nustatomi duomenų valdymo ir tvarkymo principai, struktūra, standartai, formatai, pagrindiniai žodynai, tezaurai, duomenų erdvių ir sričių ontologijos, kad būtų užtikrintas duomenų sąveikumas, vientisumas, kokybė, autentiškumas ir suderinamumas ne tik su Lietuvos Respublikos, bet ir su kitų Europos Sąjungos valstybių narių ir (ar) Europos ekonominės erdvės valstybių, ir (ar) Europos Sąjungos institucijų informacinėmis sistemomis.
 
@@ -230,7 +232,9 @@ Straipsnio punkto pakeitimai:
 
 7. Informacinėse sistemose turi būti naudojami tarptautiniai ar nacionaliniai klasifikatoriai. Jeigu nėra informacinės sistemos veikimui reikalingų pripažintų klasifikatorių, kuriami specialiai tai informacinei sistemai reikalingi klasifikatoriai. Sukurti klasifikatoriai yra informacinės sistemos tvarkomų duomenų sudedamoji dalis ir yra teikiami kitoms informacinėms sistemoms ir duomenų gavėjams kartu su toje informacinėje sistemoje tvarkomais duomenimis.
 
-8. Duomenų mainai vykdomi vadovaujantis ministro įgaliotos institucijos nustatytais duomenų teikimo formatais ir standartais.
+8. Duomenų mainai vykdomi vadovaujantis ekonomikos ir inovacijų ministro (toliau – ministras) įgaliotos institucijos nustatytais duomenų teikimo formatais ir standartais.
+Straipsnio dalies pakeitimai:
+[Nr. XV-565](../../pakeitimai/2025/XV-565.md), 2025-11-20, paskelbta TAR 2025-11-28, i. k. 2025-20153
 
 7 straipsnis. Valstybės informacinių išteklių rūšys
 
@@ -292,7 +296,9 @@ Vyriausybė:
 
 7) tvirtina šio įstatymo 45 straipsnio 2 ir 3 dalyse nurodytų informacinių sistemų ir jose tvarkomų duomenų kopijų laikymo tvarkos aprašą;
 
-8) tvirtina informacinių sistemų steigimo, kūrimo, atnaujinimo, pertvarkymo ir likvidavimo tvarkos aprašą;
+8) tvirtina valstybės informacinių išteklių valdymo ir tvarkymo tvarkos aprašą;
+Straipsnio punkto pakeitimai:
+[Nr. XV-565](../../pakeitimai/2025/XV-565.md), 2025-11-20, paskelbta TAR 2025-11-28, i. k. 2025-20153
 
 9) tvirtina atlyginimo už objektų registravimą registrų informacinėse sistemose ir (ar) informacinėse sistemose tvarkomų duomenų teikimą ir (ar) kitus su duomenų tvarkymu susijusius veiksmus (toliau kartu – atlyginimas) apskaičiavimo ir mokėjimo tvarkos aprašą (toliau – Atlyginimo apskaičiavimo tvarkos aprašas);
 
@@ -314,7 +320,9 @@ Vyriausybė:
 
 5) atlieka stebėseną, analizuoja ir koordinuoja valstybės IT paslaugų teikėjo ar teikėjų veiklą ir teikia jam ar jiems rekomendacijas dėl IT paslaugų valdymo ir teikimo tobulinimo;
 
-6) teikia informacinių sistemų valdytojams pasiūlymus dėl informacinių sistemų steigimo, atnaujinimo, pertvarkymo ir likvidavimo tikslingumo;
+6) Neteko galios nuo 2026-01-01
+Straipsnio punkto naikinimas:
+[Nr. XV-565](../../pakeitimai/2025/XV-565.md), 2025-11-20, paskelbta TAR 2025-11-28, i. k. 2025-20153
 
 7) teikia konsultacijas instituciniams skaitmeninimo įgaliotiniams, duomenų valdymo įgaliotiniams, duomenų valdytojams ir tvarkytojams, informacinių sistemų valdytojams ir tvarkytojams, kitiems subjektams valstybės informacinių išteklių politikos formavimo klausimais;
 
@@ -328,11 +336,15 @@ Vyriausybė:
 
 1) teikia Vyriausybei tvirtinti šio įstatymo 10 straipsnyje nurodytus teisės aktus;
 
-2) tvirtina valstybės informacinių išteklių valdymo ir tvarkymo metodiką;
+2) Neteko galios nuo 2026-01-01
+Straipsnio punkto naikinimas:
+[Nr. XV-565](../../pakeitimai/2025/XV-565.md), 2025-11-20, paskelbta TAR 2025-11-28, i. k. 2025-20153
 
 3) tvirtina valstybės informacinių išteklių svarbos nustatymo metodiką;
 
-4) tvirtina IT architektūros formavimo ir valdymo metodiką;
+4) Neteko galios nuo 2026-01-01
+Straipsnio punkto naikinimas:
+[Nr. XV-565](../../pakeitimai/2025/XV-565.md), 2025-11-20, paskelbta TAR 2025-11-28, i. k. 2025-20153
 
 5) nustato siektinus valstybės informacinių išteklių kūrimo, tobulinimo ir plėtros rezultatus ir jų pasiekimo būdus;
 
@@ -378,7 +390,9 @@ Vyriausybė:
 
 4) atlieka vykdomų valstybės informacinių išteklių kūrimo, tobulinimo ir plėtros projektų įgyvendinimo stebėseną ir teikia išvadas Ministerijai ir Finansų ministerijai dėl racionalaus valstybės biudžeto lėšų naudojimo, siekiant projektų rezultatų ir užtikrinant jų atitiktį šio įstatymo bei jo įgyvendinamųjų teisės aktų nustatytiems duomenų ir informacinių sistemų valdymo ir tvarkymo principams ir reikalavimams, teikia subjektams privalomus nurodymus dėl pastebėtų valstybės informacinių išteklių kūrimo, tobulinimo ir plėtros projektų įgyvendinimo neatitikčių ir trūkumų šalinimo;
 
-5) rengia ir teikia ministrui tvirtinti IT architektūros formavimo ir valdymo metodiką;
+5) rengia ir tvirtina IT architektūros formavimo ir valdymo metodiką;
+Straipsnio punkto pakeitimai:
+[Nr. XV-565](../../pakeitimai/2025/XV-565.md), 2025-11-20, paskelbta TAR 2025-11-28, i. k. 2025-20153
 
 6) atlieka esamos IT architektūros įgyvendinimo būklės stebėseną, koordinuoja IT architektūros formavimo įgyvendinimą ir teikia pasiūlymus Ministerijai ir Tarybai dėl IT architektūros formavimo strateginių krypčių ir jų įgyvendinimo būdų, teikia subjektams privalomus nurodymus dėl pastebėtų IT architektūros įgyvendinimo neatitikčių ir trūkumų šalinimo;
 
@@ -392,9 +406,13 @@ Vyriausybė:
 
 11) kuria bendrojo naudojimo valstybės informacinius išteklius, nurodytus šio įstatymo 9 straipsnio 2 punkte, 36 ir 37 straipsniuose;
 
-12) rengia ir teikia ministrui informacinių sistemų steigimo, kūrimo, atnaujinimo, pertvarkymo ir likvidavimo tvarkos aprašą;
+12) rengia ir teikia ministrui valstybės informacinių išteklių valdymo ir tvarkymo tvarkos aprašą;
+Straipsnio punkto pakeitimai:
+[Nr. XV-565](../../pakeitimai/2025/XV-565.md), 2025-11-20, paskelbta TAR 2025-11-28, i. k. 2025-20153
 
-13) rengia ir teikia ministrui tvirtinti valstybės informacinių išteklių valdymo ir tvarkymo metodiką;
+13) Neteko galios nuo 2026-01-01
+Straipsnio punkto naikinimas:
+[Nr. XV-565](../../pakeitimai/2025/XV-565.md), 2025-11-20, paskelbta TAR 2025-11-28, i. k. 2025-20153
 
 14) atlieka informacinių sistemų kūrimo ir atnaujinimo procesų priežiūrą ir stebėseną, teikia subjektams išvadas dėl jų atitikties informacinių sistemų valdysenos tikslams, valdymo ir tvarkymo principams, prireikus teikia subjektams privalomus nurodymus dėl pastebėtų neatitikčių ir trūkumų šalinimo;
 
@@ -406,7 +424,11 @@ Vyriausybė:
 
 18) konsultuoja institucinius skaitmeninimo įgaliotinius, duomenų valdymo įgaliotinius, duomenų valdytojus ir tvarkytojus, informacinių sistemų valdytojus ir tvarkytojus ir kitus subjektus valstybės informacinių išteklių politikos įgyvendinimo klausimais;
 
-19) atlieka kitų teisės aktų, reglamentuojančių valstybės informacinius išteklius ir (ar) su jais susijusią veiklą, nustatytas funkcijas.
+19) atlieka kitų teisės aktų, reglamentuojančių valstybės informacinius išteklius ir (ar) su jais susijusią veiklą, nustatytas funkcijas;
+
+20) teikia informacinių sistemų valdytojams išvadas dėl informacinių sistemų steigimo, atnaujinimo, pertvarkymo ir likvidavimo tikslingumo.
+Papildyta straipsnio punktu:
+[Nr. XV-565](../../pakeitimai/2025/XV-565.md), 2025-11-20, paskelbta TAR 2025-11-28, i. k. 2025-20153
 
 3. Reglamento (ES) 2016/679 taikymo priežiūrą atliekanti institucija atlieka asmens duomenų apsaugos reikalavimų laikymosi priežiūrą ir pagal kompetenciją:
 
@@ -556,7 +578,9 @@ Straipsnio dalies pakeitimai:
 
 6) kitų su duomenų valdymu, tvarkymu ir naudojimu susijusių klausimų.
 
-3. Komitetą sudaro Oficialiosios statistikos ir valstybės duomenų valdysenos įstatyme nurodytos Valstybės duomenų valdymo kolegijos nariai, Reglamento (ES) 2016/679 taikymo priežiūrą atliekančios institucijos vadovas arba jo pavaduotojas ir duomenų valdymo įgaliotiniai.
+3. Komitetą sudaro Vyriausybės kanclerio sprendimu skiriamas Vyriausybės kanceliarijos atstovas, ministro sprendimu skiriamas Ministerijos atstovas, Reglamento (EB) Nr. 223/2009 įgyvendinimą atliekančios institucijos vadovas arba jo pavaduotojas, Reglamento (ES) 2016/679 taikymo priežiūrą atliekančios institucijos vadovas arba jo pavaduotojas ir archyvų ir dokumentų srities valstybinį administravimą įgyvendinančios institucijos vadovas arba jo pavaduotojas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-565](../../pakeitimai/2025/XV-565.md), 2025-11-20, paskelbta TAR 2025-11-28, i. k. 2025-20153
 
 4. Komiteto personalinę sudėtį ir jo darbo reglamentą tvirtina ministras.
 
@@ -675,17 +699,20 @@ DUOMENŲ ir informacinių sistemų VALDYMAS IR TVARKYMAS
 
 4) siekiant užtikrinti sąveiką ir keitimąsi duomenimis su kitų Europos Sąjungos valstybių narių ar Europos ekonominės erdvės valstybių informacinėmis sistemomis.
 
-2. Informacinės sistemos steigiamos ir kuriamos Vyriausybės nustatyta informacinių sistemų steigimo, kūrimo, atnaujinimo, pertvarkymo ir likvidavimo tvarka.
+2. Informacinės sistemos steigiamos ir kuriamos Vyriausybės nustatyta valstybės informacinių išteklių valdymo ir tvarkymo tvarka.
 
-3. Informacinės sistemos steigimas apima jos poreikio įvertinimą, nuostatų projekto parengimą ir patvirtinimą. Informacinė sistema laikoma įsteigta nuo informacinės sistemos nuostatų patvirtinimo dienos ir pradedama kurti Vyriausybės nustatyta informacinių sistemų steigimo, kūrimo, atnaujinimo, pertvarkymo ir likvidavimo tvarka.
+3. Informacinės sistemos steigimas apima jos poreikio įvertinimą, nuostatų projekto parengimą ir patvirtinimą. Informacinė sistema laikoma įsteigta nuo informacinės sistemos nuostatų patvirtinimo dienos ir pradedama kurti Vyriausybės nustatyta valstybės informacinių išteklių valdymo ir tvarkymo tvarka.
 
-4. Informacinės sistemos kūrimas apima reikalavimų jai sukurti nustatymą, projektavimą, programavimą, konfigūravimą, testavimą, diegimą ir su tuo susijusių dokumentų rengimą.
+4. Informacinės sistemos kūrimas apima reikalavimų jai sukurti nustatymą, jos projektavimą, programavimą, konfigūravimą, testavimą, diegimą ir su tuo susijusių dokumentų rengimą.
 
-5. Sukūrus informacinę sistemą, ji turi būti įteisinta (pasirašytas jos perdavimo eksploatacijai aktas) iki nustatytos informacinės sistemos veikimo pradžios pagal Vyriausybės nustatytą informacinių sistemų steigimo, kūrimo, atnaujinimo, pertvarkymo ir likvidavimo tvarką.
+5. Sukūrus informacinę sistemą, ji turi būti įteisinta (pasirašytas jos perdavimo eksploatacijai aktas) iki nustatytos informacinės sistemos veikimo pradžios pagal Vyriausybės nustatytą valstybės informacinių išteklių valdymo ir tvarkymo tvarką.
 
 6. Informacinė sistema gali būti kuriama ir įteisinama dalimis (posistemiais). Kai informacinė sistema kuriama dalimis (posistemiais), šių dalių (posistemių) kūrimui ir įteisinimui taikomos šio straipsnio 4, 5 ir 7 dalių nuostatos.
 
-7. Naudojama tik įteisinta ir Vyriausybės nustatyta informacinių sistemų steigimo, kūrimo, atnaujinimo, pertvarkymo ir likvidavimo tvarka akredituota informacinė sistema arba jos dalis (posistemis).
+7. Naudojama tik įteisinta ir Vyriausybės nustatyta valstybės informacinių išteklių valdymo ir tvarkymo tvarka akredituota informacinė sistema arba jos dalis (posistemis).
+
+Straipsnio pakeitimai:
+[Nr. XV-565](../../pakeitimai/2025/XV-565.md), 2025-11-20, paskelbta TAR 2025-11-28, i. k. 2025-20153
 
 24 straipsnis. Informacinių sistemų atnaujinimas, pertvarkymas ar likvidavimas
 
@@ -711,7 +738,19 @@ DUOMENŲ ir informacinių sistemų VALDYMAS IR TVARKYMAS
 
 2) keičiant duomenų ir (ar) informacinės sistemos valdytoją ar tvarkytoją;
 
-3) pasikeitus registro informacinės sistemos objektui.
+3) pasikeitus registro informacinės sistemos objektui;
+
+4) nelikus registro informacinės sistemos objekto ar objektų – pertvarkant registro informacinę sistemą į valstybės informacinę sistemą arba vidaus administravimo informacinę sistemą;
+Papildyta straipsnio punktu:
+[Nr. XV-565](../../pakeitimai/2025/XV-565.md), 2025-11-20, paskelbta TAR 2025-11-28, i. k. 2025-20153
+
+5) atsiradus poreikiui registruoti registro informacinės sistemos objektą ar objektus – pertvarkant valstybės informacinę sistemą arba vidaus administravimo informacinę sistemą į registro informacinę sistemą;
+Papildyta straipsnio punktu:
+[Nr. XV-565](../../pakeitimai/2025/XV-565.md), 2025-11-20, paskelbta TAR 2025-11-28, i. k. 2025-20153
+
+6) siaurinant ar plečiant informacinės sistemos funkcionalumus ir joje tvarkomų duomenų apimtį – pertvarkant valstybės informacinę sistemą į vidaus administravimo informacinę sistemą arba vidaus administravimo informacinę sistemą į valstybės informacinę sistemą.
+Papildyta straipsnio punktu:
+[Nr. XV-565](../../pakeitimai/2025/XV-565.md), 2025-11-20, paskelbta TAR 2025-11-28, i. k. 2025-20153
 
 3. Informacinė sistema likviduojama, jeigu:
 
@@ -723,13 +762,17 @@ DUOMENŲ ir informacinių sistemų VALDYMAS IR TVARKYMAS
 
 4) informacinės sistemos netikslinga atnaujinti arba pertvarkyti dėl pasenusios ir nebepalaikomos programinės įrangos, užtikrinančios jos veikimą.
 
-4. Informacinė sistema atnaujinama, pertvarkoma ar likviduojama Vyriausybės nustatyta informacinių sistemų steigimo, kūrimo, atnaujinimo, pertvarkymo ir likvidavimo tvarka.
+4. Informacinė sistema atnaujinama, pertvarkoma ar likviduojama Vyriausybės nustatyta valstybės informacinių išteklių valdymo ir tvarkymo tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-565](../../pakeitimai/2025/XV-565.md), 2025-11-20, paskelbta TAR 2025-11-28, i. k. 2025-20153
 
 25 straipsnis. Duomenų valdytojo ir tvarkytojo, informacinių sistemų valdytojo ir tvarkytojo skyrimas
 
 1. Duomenų valdytojas ar valdytojai ir informacinės sistemos valdytojas skiriami teisės aktu, kuriuo inicijuojamas informacinės sistemos steigimas, išskyrus atvejus, kai pirmiausia turi būti priimamas sprendimas dėl paties duomenų valdytojo ar valdytojų ir informacinės sistemos valdytojo skyrimo informacinei sistemai steigti. Be to, duomenų valdytojas ar valdytojai ir informacinės sistemos valdytojas bei duomenų tvarkytojas ar tvarkytojai ir informacinės sistemos tvarkytojas nurodomi ir informacinės sistemos nuostatuose.
 
-2. Informacinė sistema gali turėti tik vieną informacinės sistemos valdytoją, kuris skiriamas Vyriausybės nustatyta informacinių sistemų steigimo, kūrimo, atnaujinimo, pertvarkymo ir likvidavimo tvarka. Informacinės sistemos valdytojas skiria ir informacinės sistemos tvarkytoją ar tvarkytojus, ir duomenų tvarkytoją ar tvarkytojus, kurį (-iuos) pasirenka ir jam pasiūlo skirti duomenų valdytojas, išskyrus atvejus, kai duomenų valdytojas ir informacinės sistemos valdytojas yra tas pats subjektas.
+2. Informacinė sistema gali turėti tik vieną informacinės sistemos valdytoją, kuris skiriamas Vyriausybės nustatyta valstybės informacinių išteklių valdymo ir tvarkymo tvarka. Informacinės sistemos valdytojas skiria ir informacinės sistemos tvarkytoją ar tvarkytojus, ir duomenų tvarkytoją ar tvarkytojus, kurį (-iuos) pasirenka ir jam pasiūlo skirti duomenų valdytojas, išskyrus atvejus, kai duomenų valdytojas ir informacinės sistemos valdytojas yra tas pats subjektas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-565](../../pakeitimai/2025/XV-565.md), 2025-11-20, paskelbta TAR 2025-11-28, i. k. 2025-20153
 
 3. Duomenų valdytojas gali būti skiriamas ir duomenų tvarkytoju. Informacinės sistemos valdytojas gali būti skiriamas ir informacinės sistemos tvarkytoju, ir duomenų valdytoju, ir duomenų tvarkytoju. Duomenų tvarkytojas gali būti skiriamas ir informacinės sistemos tvarkytoju.
 
@@ -795,11 +838,15 @@ Straipsnio punkto pakeitimai:
 
 5) numatyti ir įgyvendinti teisines ir organizacines priemones, užtikrinančias prarastų duomenų atkūrimą ir duomenų apsaugą nuo klastojimo;
 
-6) kai informacinėje sistemoje tvarkomi duomenys yra teikiami pagal sutartis, suderinus su informacinės sistemos tvarkytoju, sudaryti jų teikimo sutartis su duomenų gavėjais;
+6) Neteko galios nuo 2026-01-01
+Straipsnio punkto naikinimas:
+[Nr. XV-565](../../pakeitimai/2025/XV-565.md), 2025-11-20, paskelbta TAR 2025-11-28, i. k. 2025-20153
 
 7) vykdydamas komercinę veiklą, kuriai vykdyti naudojami informacinėje sistemoje tvarkomi duomenys, juos gauti tokiomis pačiomis sąlygomis kaip ir kiti duomenų gavėjai;
 
-8) bendradarbiauti su informacinės sistemos tvarkytoju, tvarkant metaduomenis pagal ministro tvirtinamą valstybės informacinių išteklių valdymo ir tvarkymo metodiką;
+8) bendradarbiauti su informacinės sistemos tvarkytoju, tvarkant metaduomenis pagal Vyriausybės nustatytą valstybės informacinių išteklių valdymo ir tvarkymo tvarką;
+Straipsnio punkto pakeitimai:
+[Nr. XV-565](../../pakeitimai/2025/XV-565.md), 2025-11-20, paskelbta TAR 2025-11-28, i. k. 2025-20153
 
 9) atlikti kitas informacinės sistemos nuostatuose nustatytas funkcijas.
 
@@ -883,13 +930,25 @@ Straipsnio punkto pakeitimai:
 
 7) atlikti informacinės sistemos kūrimo, atnaujinimo ir pertvarkymo darbus arba juos įsigyti Viešųjų pirkimų įstatymo nustatyta tvarka;
 
-8) derinti su duomenų tvarkytoju informacinėje sistemoje tvarkomų duomenų teikimo sutarčių su duomenų gavėjais technines sąlygas;
+8) derinti su duomenų gavėjais informacinėje sistemoje tvarkomų duomenų teikimo sutarčių technines sąlygas;
+Straipsnio punkto pakeitimai:
+[Nr. XV-565](../../pakeitimai/2025/XV-565.md), 2025-11-20, paskelbta TAR 2025-11-28, i. k. 2025-20153
 
-9) tvarkyti metaduomenis pagal ministro tvirtinamą valstybės informacinių išteklių valdymo ir tvarkymo metodiką;
+9) tvarkyti metaduomenis pagal Vyriausybės nustatytą valstybės informacinių išteklių valdymo ir tvarkymo tvarką;
+Straipsnio punkto pakeitimai:
+[Nr. XV-565](../../pakeitimai/2025/XV-565.md), 2025-11-20, paskelbta TAR 2025-11-28, i. k. 2025-20153
 
-10) užtikrinti, kad būtų tinkamai įgyvendinami sąveikos reikalavimai;
+10) kai informacinėje sistemoje tvarkomi duomenys yra teikiami pagal sutartis, suderinęs su duomenų valdytoju, sudaryti jų teikimo sutartis su duomenų gavėjais;
+Papildyta straipsnio punktu:
+[Nr. XV-565](../../pakeitimai/2025/XV-565.md), 2025-11-20, paskelbta TAR 2025-11-28, i. k. 2025-20153
 
-11) atlikti kitas informacinės sistemos nuostatuose nustatytas funkcijas.
+11) užtikrinti, kad būtų tinkamai įgyvendinami sąveikos reikalavimai;
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XV-565](../../pakeitimai/2025/XV-565.md), 2025-11-20, paskelbta TAR 2025-11-28, i. k. 2025-20153
+
+12) atlikti kitas informacinės sistemos nuostatuose nustatytas funkcijas.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XV-565](../../pakeitimai/2025/XV-565.md), 2025-11-20, paskelbta TAR 2025-11-28, i. k. 2025-20153
 
 5. Informacinės sistemos valdytojas ir tvarkytojas pagal kompetenciją užtikrina tinkamą informacinės sistemos administravimo asmens duomenų apsaugos reikalavimų ir kibernetinio saugumo reikalavimų įgyvendinimą ir atsako už šių reikalavimų pažeidimus.
 Straipsnio dalies pakeitimai:
@@ -923,9 +982,13 @@ Straipsnio dalies pakeitimai:
 
 1) pagal duomenų gavėjų prašymus;
 
-2) pagal duomenų tvarkytojų ir duomenų gavėjų sudarytas duomenų teikimo sutartis;
+2) pagal informacinės sistemos tvarkytojų ir duomenų gavėjų sudarytas duomenų teikimo sutartis;
+Straipsnio punkto pakeitimai:
+[Nr. XV-565](../../pakeitimai/2025/XV-565.md), 2025-11-20, paskelbta TAR 2025-11-28, i. k. 2025-20153
 
-3) pagal duomenų tvarkytojų ir duomenų gavėjų sudarytas automatizuotas duomenų teikimo sutartis;
+3) pagal informacinės sistemos tvarkytojų ir duomenų gavėjų sudarytas automatizuotas duomenų teikimo sutartis;
+Straipsnio punkto pakeitimai:
+[Nr. XV-565](../../pakeitimai/2025/XV-565.md), 2025-11-20, paskelbta TAR 2025-11-28, i. k. 2025-20153
 
 4) pagal duomenų valdytojų tvirtinamus standartizuotus duomenų teikimo sąlygų aprašus, su kuriais duomenų gavėjai susipažįsta prisijungę prie informacinės sistemos tvarkytojo sukurtų automatizuotų prieigų arba kitu automatizuotu būdu.
 
@@ -935,7 +998,9 @@ Straipsnio dalies pakeitimai:
 
 7. Jeigu informacinėje sistemoje tvarkomų duomenų formatas, turinys ar apimtis neatitinka duomenų gavėjo poreikių dėl duomenų formato, turinio ar apimties arba duomenų gavėjas neturi techninių galimybių tinkamai apdoroti gautų duomenų, informacinės sistemos tvarkytojas gali sukurti programinę įrangą, reikalingą prašomam duomenų formatui, turiniui ar apimčiai parengti ir (ar) apdoroti. Duomenų gavėjas už sukurtą programinę įrangą moka informacinės sistemos tvarkytojui atlyginimą, kuris atlygina jo patirtas sąnaudas programinei įrangai sukurti ir palaikyti, nepaisant to, ar jis turi teisę gauti informacinėje sistemoje tvarkomus duomenis neatlygintinai šio įstatymo 31 straipsnio 4 dalies 3 punkte nurodytu atveju.
 
-8. Duomenų tvarkytojas, gavęs susijusioje informacinėje sistemoje tvarkomus duomenis, šiuos duomenis gali teikti duomenų gavėjams tik kartu su savo informacinėje sistemoje tvarkomais duomenimis.
+8. Informacinės sistemos tvarkytojas, gavęs susijusioje informacinėje sistemoje tvarkomus duomenis, šiuos duomenis gali teikti duomenų gavėjams tik kartu su savo informacinėje sistemoje tvarkomais duomenimis.
+Straipsnio dalies pakeitimai:
+[Nr. XV-565](../../pakeitimai/2025/XV-565.md), 2025-11-20, paskelbta TAR 2025-11-28, i. k. 2025-20153
 
 9. Iš informacinės sistemos gauti duomenys tretiesiems asmenims, kurie nėra duomenų gavėjai, gali būti teikiami ir tvarkomi tik tokiu tikslu, apimtimi ir būdu, kokie buvo numatyti juos gaunant.
 
@@ -965,13 +1030,22 @@ Straipsnio dalies pakeitimai:
 
 29 straipsnis. Informacinių sistemų registravimas
 
-1. Informacinės sistemos turi būti registruojamos joms registruoti skirtoje informacinėje sistemoje šios sistemos nuostatuose nustatyta tvarka.
+1. Informacinės sistemos turi būti registruojamos joms registruoti skirtoje Informacinių sistemų registro informacinėje sistemoje šios sistemos nuostatuose nustatyta tvarka.
 
-2. Informacines sistemas registruojančios informacinės sistemos paskirtis – registruoti informacines sistemas ir tvarkyti duomenis apie informacines sistemas per visą jų gyvavimo ciklą, įskaitant ir jų programinių kodų saugojimą.
+2. Informacinių sistemų registras – tai Informacinių sistemų registro informacinėje sistemoje tvarkomi duomenų apie šio įstatymo 9 straipsnyje apibrėžtas informacines sistemas (objektus) rinkiniai.
 
-3. Informacines sistemas registruojančios informacinės sistemos duomenys yra vieši, išskyrus informacinių sistemų techninius aprašymus (specifikacijas), projektavimo ir svarbos vertinimo dokumentus, administravimo instrukcijas ir programinius kodus, kurie teikiami tik informacines sistemas registruojančios informacinės sistemos nuostatuose nustatyta tvarka.
+3. Informacinių sistemų registro informacinės sistemos paskirtis – registruoti informacines sistemas ir užtikrinti jų valdyseną ir valdymą per visą informacinių sistemų gyvavimo ciklą.
 
-4. Informacines sistemas registruojančios informacinės sistemos valdytoja ir duomenų valdytoja yra Ministerija.
+4. Informacinių sistemų registro informacinėje sistemoje tvarkomi informacinių sistemų duomenų apie informacines sistemas, informacinių sistemų gyvavimo ciklą, atliktus informacinių sistemų auditus, informacinių sistemų programinius kodus rinkiniai. Šiuos informacinių sistemų duomenų rinkinius sudarantys duomenys detalizuojami Informacinių sistemų registro informacinės sistemos nuostatuose.
+
+5. Informacinių sistemų registro informacinės sistemos duomenys yra vieši, išskyrus šioje informacinėje sistemoje tvarkomus asmens duomenis, informacinių sistemų techninius aprašymus (specifikacijas), projektavimo ir svarbos vertinimo dokumentus, administravimo instrukcijas, atliktų informacinių sistemų auditų ataskaitas ir programinius kodus, kurie teikiami tik Informacinių sistemų registro informacinės sistemos nuostatuose nustatyta tvarka.
+
+6. Informacinių sistemų registro informacinės sistemos valdytoja ir duomenų valdytoja yra Ministerija.
+
+7. Informacinių sistemų registro informacinėje sistemoje objektai yra registruojami ir joje tvarkomi duomenys yra teikiami neatlygintinai.
+
+Straipsnio pakeitimai:
+[Nr. XV-565](../../pakeitimai/2025/XV-565.md), 2025-11-20, paskelbta TAR 2025-11-28, i. k. 2025-20153
 
 TREČIASIS SKIRSNIS
 ATLYGINIMAS UŽ OBJEKTŲ REGISTRAVIMĄ REGISTRŲ INFORMACINĖSE SISTEMOSE IR (AR) INFORMACINĖSE SISTEMOSE TVARKOMŲ DUOMENŲ TEIKIMĄ IR (AR) KITUS SU DUOMENŲ TVARKYMU SUSIJUSIUS VEIKSMUS
@@ -1022,7 +1096,9 @@ Kiti su duomenų tvarkymu informacinėje sistemoje susiję veiksmai atliekami at
 
 34 straipsnis. Neatlygintino objektų registravimo registrų informacinėse sistemose, informacinėse sistemose tvarkomų duomenų teikimo ir (ar) kitų su duomenų tvarkymu susijusių veiksmų finansavimo tvarka
 
-1. Informacinės sistemos tvarkytojo sąnaudos kartu su duomenų tvarkytojo ar tvarkytojų sąnaudomis, kurias jie patyrė dėl šio įstatymo 30 straipsnio 2 dalyje, 31 straipsnio 1, 3 ir 4 dalyse ir 32 straipsnyje ar kituose Lietuvos Respublikos įstatymuose, tiesiogiai taikomuose Europos Sąjungos teisės aktuose ar Lietuvos Respublikos tarptautinėse sutartyse nurodyto neatlygintino objektų registravimo registrų informacinėse sistemose, registrų informacinėse sistemose tvarkomų duomenų teikimo, įskaitant ir pakartotinai naudojamus duomenis, naudojantis Valstybės duomenų valdysenos informacinės sistemos funkcionalumu ar Lietuvos atvirų duomenų portalo priemonėmis, ir (ar) kitų su duomenų tvarkymu susijusių veiksmų atlikimo, taip pat lengvatų taikymo Lietuvos Respublikos įstatymuose nurodytoms tikslinėms asmenų grupėms, atlyginamos iš valstybės biudžeto, Valstybinio socialinio draudimo fondo biudžeto ar Privalomojo sveikatos draudimo fondo biudžeto lėšų, kitų valstybės pinigų fondų ir (ar) Lietuvos Respublikos teisės aktuose nustatytų finansavimo šaltinių ir (ar) sumažinant šias sąnaudas mokėtina jų pelno įmokos suma, kai informacinės sistemos tvarkytojas ar duomenų tvarkytojas ar tvarkytojai pagal savo teisinę formą gali siekti pelno, Vyriausybės nustatyta atlyginimo apskaičiavimo tvarka.
+1. Informacinės sistemos tvarkytojo sąnaudos kartu su duomenų tvarkytojo ar tvarkytojų sąnaudomis, kurias jie patyrė dėl šio įstatymo 30 straipsnio 2 dalyje, 31 straipsnio 1, 3 ir 4 dalyse ir 32 straipsnyje ar kituose Lietuvos Respublikos įstatymuose, tiesiogiai taikomuose Europos Sąjungos teisės aktuose ar Lietuvos Respublikos tarptautinėse sutartyse nurodyto neatlygintino objektų registravimo registrų informacinėse sistemose, informacinėse sistemose tvarkomų duomenų, įskaitant ir pakartotinai naudojamus duomenis, teikimo naudojantis Valstybės duomenų valdysenos informacinės sistemos funkcionalumu ar Lietuvos atvirų duomenų portalo priemonėmis, ir (ar) kitų su duomenų tvarkymu susijusių veiksmų atlikimo, taip pat lengvatų taikymo Lietuvos Respublikos įstatymuose nurodytoms tikslinėms asmenų grupėms, atlyginamos iš valstybės biudžeto, Valstybinio socialinio draudimo fondo biudžeto ar Privalomojo sveikatos draudimo fondo biudžeto lėšų, kitų valstybės pinigų fondų ir (ar) Lietuvos Respublikos teisės aktuose nustatytų finansavimo šaltinių ir (ar) sumažinant šias sąnaudas mokėtina jų pelno įmokos suma, kai informacinės sistemos tvarkytojas ar duomenų tvarkytojas ar tvarkytojai pagal savo teisinę formą gali siekti pelno, Vyriausybės nustatyta atlyginimo apskaičiavimo tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-565](../../pakeitimai/2025/XV-565.md), 2025-11-20, paskelbta TAR 2025-11-28, i. k. 2025-20153
 
 2. Jeigu informacinės sistemos tvarkytojas ir duomenų tvarkytojas ar tvarkytojai yra skirtingi subjektai, surinktas atlyginimas jiems yra paskirstomas proporcingai ir patirtos sąnaudos atlyginamos proporcingai Vyriausybės nustatyta atlyginimo apskaičiavimo tvarka, įvertinus kiekvieno iš jų patirtas sąnaudas.
 
@@ -1174,7 +1250,17 @@ Straipsnio punkto pakeitimai:
 
 5) atlikti kitus informacinių sistemų nuostatuose ir IT paslaugų teikimo sutartyse nustatytus veiksmus.
 
-9. Valstybės IT paslaugų teikėjo ar teikėjų veikla, kuria IT paslaugų gavėjams centralizuotai teikiamos Vyriausybės nustatytų grupių IT paslaugos, priklausomai nuo jo ar jų teisinės formos, finansuojama arba valstybės biudžeto lėšomis, arba imant Vyriausybės nustatyta tvarka apskaičiuotą atlyginimą, jeigu jis ar jie pagal savo veiklos pobūdį laikytini pelno siekiančiais subjektais.
+9. Valstybės IT paslaugų teikėjo ar teikėjų veikla, kuria IT paslaugų gavėjams centralizuotai teikiamos Vyriausybės nustatytų grupių IT paslaugos, finansuojama arba valstybės biudžeto lėšomis, arba imant Vyriausybės nustatyta tvarka apskaičiuotą atlyginimą, jeigu jis ar jie pagal savo veiklos pobūdį laikytini pelno siekiančiais subjektais.
+Straipsnio dalies pakeitimai:
+[Nr. XV-565](../../pakeitimai/2025/XV-565.md), 2025-11-20, paskelbta TAR 2025-11-28, i. k. 2025-20153
+
+10. Valstybės IT paslaugų teikėjas Vyriausybės nustatyta tvarka turi teisę teikti IT paslaugas, kurios yra įtrauktos į centralizuotai teikiamų IT paslaugų katalogą, bet jų parametrai skiriasi nuo centralizuotai teikiamų IT paslaugų kataloge nustatytų standartinių IT paslaugų parametrų, (toliau – nestandartinių parametrų IT paslaugos) už atlyginimą, kuris negali viršyti šių paslaugų teikimo sąnaudų. Jeigu valstybės IT paslaugų teikėjas pagal savo teisinę formą gali siekti pelno, atlyginimas už nestandartinių parametrų IT paslaugas negali viršyti šio įstatymo 33 straipsnio 2 dalyje nustatyta tvarka apskaičiuoto leistino pelno;
+Papildyta straipsnio dalimi:
+[Nr. XV-565](../../pakeitimai/2025/XV-565.md), 2025-11-20, paskelbta TAR 2025-11-28, i. k. 2025-20153
+
+11. Atlyginimas už nestandartinių parametrų IT paslaugas yra apskaičiuojamas Vyriausybės nustatyta tvarka.
+Papildyta straipsnio dalimi:
+[Nr. XV-565](../../pakeitimai/2025/XV-565.md), 2025-11-20, paskelbta TAR 2025-11-28, i. k. 2025-20153
 
 44 straipsnis. Duomenų centrai
 
@@ -1190,7 +1276,9 @@ Straipsnio punkto pakeitimai:
 
 2. Subjektai savo valdomus vidutinės svarbos ir mažos svarbos valstybės informacinius išteklius laiko valstybiniuose duomenų centruose arba Lietuvos Respublikoje ar kitose Europos Sąjungos valstybėse narėse, Europos ekonominės erdvės valstybėse ir (ar) Šiaurės Atlanto sutarties organizacijos (NATO) valstybėse narėse esančiuose privačiuose duomenų centruose. Kai vidutinės svarbos ir mažos svarbos valstybės informaciniai ištekliai laikomi Lietuvos Respublikoje ar kitose Europos Sąjungos valstybėse narėse, Europos ekonominės erdvės valstybėse ir (ar) Šiaurės Atlanto sutarties organizacijos (NATO) valstybėse narėse esančiuose privačiuose duomenų centruose, šių duomenų ir informacinių sistemų, kuriose šie duomenys tvarkomi, kopijos (toliau šiame straipsnyje – valstybės informacinių išteklių kopijos) Vyriausybės nustatyta tvarka laikomos valstybiniuose duomenų centruose.
 
-3. Vyriausybė, atsižvelgdama į atskiro subjekto pateiktą valstybės informacinių išteklių įgyvendinimo alternatyvų analizę, atliktą vadovaujantis šio įstatymo 4 straipsnio 2 dalyje nustatytais duomenų valdymo ir tvarkymo principais bei 5 straipsnio 2 dalyje nustatytais informacinių sistemų valdymo ir tvarkymo principais, valstybės informacinių išteklių rizikos įvertinimo ataskaitą ir rizikos valdymo priemonių planą bei nacionalinio saugumo interesus, gali atskiru nutarimu atskiram subjektui suteikti teisę laikyti jų valdomus ypatingos svarbos ir svarbius valstybės informacinius išteklius Europos Sąjungos valstybėse narėse, Europos ekonominės erdvės valstybėse ir (ar) Šiaurės Atlanto sutarties organizacijos (NATO) valstybėse narėse esančiuose privačiuose duomenų centruose, šių valstybės informacinių išteklių kopijas Vyriausybės nustatyta tvarka kartu laikant ir valstybiniuose duomenų centruose. Vyriausybė priimamu nutarimu subjektus įpareigoja periodiškai, ne rečiau kaip kartą per 2 metus, atlikti valstybės informacinių išteklių įgyvendinimo alternatyvų analizę, parengti rizikų įvertinimo ataskaitą ir rizikų valdymo priemonių planą bei pateikti juos vertinti Vyriausybei. Pasikeitus ar nelikus aplinkybių, kurios suteikia teisę ypatingos svarbos ir svarbius valstybės informacinius išteklius ir jų kopijas laikyti ne valstybiniuose duomenų centruose, arba atsiradus force majeure aplinkybėms, Vyriausybė pripažįsta netekusiu galios anksčiau priimtą nutarimą.
+3. Vyriausybė, atsižvelgdama į atskiro subjekto pateiktą valstybės informacinių išteklių įgyvendinimo alternatyvų analizę ir rizikos valdymo priemonių planą bei nacionalinio saugumo interesus, gali atskiru nutarimu atskiram subjektui suteikti teisę laikyti jų valdomus ypatingos svarbos ir svarbius valstybės informacinius išteklius Europos Sąjungos valstybėse narėse, Europos ekonominės erdvės valstybėse ir (ar) Šiaurės Atlanto sutarties organizacijos (NATO) valstybėse narėse esančiuose privačiuose duomenų centruose, šių valstybės informacinių išteklių kopijas Vyriausybės nustatyta tvarka kartu laikant ir valstybiniuose duomenų centruose. Pasikeitus aplinkybėms, kurios suteikia teisę ypatingos svarbos ir svarbius valstybės informacinius išteklius ir jų kopijas laikyti ne valstybiniuose duomenų centruose, nelikus šių aplinkybių arba atsiradus force majeure aplinkybėms, Vyriausybė pripažįsta netekusiu galios anksčiau priimtą nutarimą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-565](../../pakeitimai/2025/XV-565.md), 2025-11-20, paskelbta TAR 2025-11-28, i. k. 2025-20153
 
 4. Subjektai, nepaisant to, ar jiems taikoma šio straipsnio 3 dalis, privalo Vyriausybės nutarimu patvirtintų valstybės informacinių išteklių, kurie turi būti prieinami karo padėties, nepaprastosios padėties, ekstremaliųjų situacijų ar kitais krizių atvejais, kopijas Vyriausybės nustatyta tvarka laikyti ne Lietuvos Respublikoje esančiuose duomenų centruose, bet kitose Europos Sąjungos valstybėse narėse, Europos ekonominės erdvės valstybėse ir (ar) Šiaurės Atlanto sutarties organizacijos (NATO) valstybėse narėse esančiuose privačiuose duomenų centruose. Karo padėties, nepaprastosios padėties, ekstremaliųjų situacijų ar kitais krizių atvejais Lietuvos Respublikos teritorijoje praradus prieigą prie šioje dalyje nurodytų Vyriausybės nutarimu patvirtintų valstybės informacinių išteklių ar sutrikus jų veiklai, šių informacinių išteklių veikla pagal valstybės informacinių išteklių veiklos tęstinumo valdymo planus turi būti atkurta iš valstybės informacinių išteklių kopijų, laikomų šioje dalyje nurodytuose kitose valstybėse esančiuose privačiuose duomenų centruose.
 
@@ -1203,9 +1291,10 @@ VALSTYBĖS INFORMACINIŲ IŠTEKLIŲ FINANSAVIMAS
 
 46 straipsnis. Finansavimo šaltiniai
 
-1. Valstybės informacinių išteklių valdysena, valdymas ir tvarkymas (įskaitant pasirengimą steigti ir kurti informacines sistemas) bei kibernetinio saugumo reikalavimų įgyvendinimas yra finansuojami iš subjekto veiklai užtikrinti skirtų valstybės biudžeto (įskaitant Europos Sąjungos lėšas), Valstybinio socialinio draudimo fondo biudžeto, Privalomojo sveikatos draudimo fondo biudžeto ir kitų valstybės pinigų fondų lėšų, taip pat lėšų, gautų už objektų registravimą, duomenų teikimą ir kitus su duomenų tvarkymu susijusius veiksmus, bei kitų Lietuvos Respublikos teisės aktuose nustatytų finansavimo šaltinių.
+1. Valstybės informacinių išteklių valdysena, valdymas ir tvarkymas (įskaitant pasirengimą steigti ir kurti informacines sistemas) bei kibernetinio saugumo reikalavimų įgyvendinimas yra finansuojami iš subjekto veiklai užtikrinti skirtų valstybės biudžeto (įskaitant Europos Sąjungos lėšas) ar savivaldybių biudžetų, Valstybinio socialinio draudimo fondo biudžeto, Privalomojo sveikatos draudimo fondo biudžeto ir kitų valstybės pinigų fondų lėšų, taip pat lėšų, gautų už objektų registravimą, duomenų teikimą ir kitus su duomenų tvarkymu susijusius veiksmus, bei kitų Lietuvos Respublikos teisės aktuose nustatytų finansavimo šaltinių.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2908](../../pakeitimai/2024/XIV-2908.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13543
+[Nr. XV-565](../../pakeitimai/2025/XV-565.md), 2025-11-20, paskelbta TAR 2025-11-28, i. k. 2025-20153
 
 2. Kai valstybės informacinių išteklių valdysena, valdymas ir tvarkymas (įskaitant pasirengimą steigti ir kurti informacines sistemas) yra finansuojami iš kitų atitinkamas veiklas reglamentuojančiuose teisės aktuose nustatytų finansavimo šaltinių, subjektas apie tokių lėšų panaudojimą nedelsdamas informuoja ministro įgaliotą instituciją.
 
@@ -1306,3 +1395,8 @@ Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatymo Nr. X
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2908](../../pakeitimai/2024/XIV-2908.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13543
 Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatymo Nr. XI-1807 1, 3, 4, 5, 7, 14, 15, 26, 27, 39, 41, 42, 43 ir 46 straipsnių pakeitimo įstatymas
+
+18.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-565](../../pakeitimai/2025/XV-565.md), 2025-11-20, paskelbta TAR 2025-11-28, i. k. 2025-20153
+Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatymo Nr. XI-1807 4, 6, 10, 11, 12, 17, 23, 24, 25, 26, 27, 28, 29, 34, 43, 45 ir 46 straipsnių pakeitimo įstatymas
