@@ -61,7 +61,9 @@ Straipsnio dalies pakeitimai:
 
 2) duomenims, į kuriuos trečiosios šalys turi pramoninės nuosavybės, autorių, gretutines ar duomenų bazių gamintojų (sui generis) teises (toliau – intelektinės nuosavybės teisės);
 
-3) duomenims, kuriuos teikti draudžia įstatymai ar jais vadovaujantis priimti kiti norminiai teisės aktai, įskaitant duomenis, kurie nėra prieinami dėl nacionalinio ar visuomenės saugumo, šalies gynybos interesų, statistinių duomenų konfidencialumo, komercinio konfidencialumo arba kurie sudaro valstybės, tarnybos, banko, komercinę, profesinę paslaptį;
+3) duomenims, kuriuos teikti draudžia įstatymai, įskaitant duomenis, kurie nėra prieinami dėl nacionalinio ar visuomenės saugumo, šalies gynybos interesų, statistinių duomenų konfidencialumo, komercinio konfidencialumo arba kurie sudaro valstybės, tarnybos, banko, komercinę, profesinę paslaptį;
+Straipsnio punkto pakeitimai:
+[Nr. XV-564](../../pakeitimai/2025/XV-564.md), 2025-11-20, paskelbta TAR 2025-11-28, i. k. 2025-20152
 
 4) duomenims, kurių teikimą riboja įstatymai ar jais vadovaujantis priimti kiti norminiai teisės aktai, taip pat kai pareiškėjai turi pagrįsti prašomų duomenų panaudojimo tikslą;
 
@@ -75,7 +77,11 @@ Straipsnio dalies pakeitimai:
 
 9) duomenims, kuriais disponuoja teatrai, koncertinės įstaigos, kitos įstaigos, veikiančios pagal kultūros įstaigų veiklą reglamentuojančius įstatymus, išskyrus bibliotekas ir muziejus;
 
-10) duomenims, kuriais disponuoja valstybės valdomi subjektai, kai jie rengiami kitais tikslais negu viešųjų paslaugų teikimas arba kai šie duomenys susiję su konkurencijos tiesiogiai veikiama veikla, kuriai netaikomas Lietuvos Respublikos pirkimų, atliekamų vandentvarkos, energetikos, transporto ar pašto paslaugų srities perkančiųjų subjektų, įstatymas.
+10) duomenims, kuriais disponuoja valstybės valdomi subjektai, kai jie rengiami kitais tikslais negu viešųjų paslaugų teikimas arba kai šie duomenys susiję su konkurencijos tiesiogiai veikiama veikla, kuriai netaikomas Lietuvos Respublikos pirkimų, atliekamų vandentvarkos, energetikos, transporto ar pašto paslaugų srities perkančiųjų subjektų, įstatymas;
+
+11) duomenims, kurių pakartotinį naudojimą nustato Lietuvos Respublikos apsaugotų duomenų pakartotinio naudojimo, duomenų tarpininkavimo ir duomenų altruizmo veiklos priežiūros įstatymas ir Lietuvos Respublikos pakartotinio sveikatos duomenų naudojimo įstatymas.
+Papildyta straipsnio punktu:
+[Nr. XV-564](../../pakeitimai/2025/XV-564.md), 2025-11-20, paskelbta TAR 2025-11-28, i. k. 2025-20152
 
 3. Jeigu duomenų tvarkymą, teikimą ir skelbimą reglamentuoja kiti įstatymai ar tarptautiniai susitarimai, reglamentuojantys intelektinės nuosavybės teisių apsaugą, šis įstatymas taikomas tiek, kiek kiti įstatymai ar tarptautiniai susitarimai nenustato kitaip. Jeigu kituose įstatymuose, reglamentuojančiuose duomenų bazių gamintojų teises, būtų nustatytas leidimas drausti pakartotinai naudoti duomenis arba duomenų pakartotinis naudojimas būtų ribojamas labiau, negu tai nustatyta šiame įstatyme, kitų įstatymų nuostatos taikomos tiek, kiek jos neprieštarauja šiam įstatymui.
 
@@ -87,7 +93,9 @@ Straipsnio dalies pakeitimai:
 
 2. Didelės vertės duomenų rinkiniai – duomenys, kurių pakartotinis naudojimas siejamas su reikšminga nauda visuomenei, aplinkai ir ekonomikai dėl jų tinkamumo naujoms paslaugoms, taikomosioms programoms, produktams ir naujoms darbo vietoms kurti ir kurie suteikia naudą dideliam vartotojų skaičiui.
 
-3. Duomenys – užfiksuota informacija apie institucijos ar valstybės valdomo subjekto veiklą ar jos dalis, neatsižvelgiant į jos pateikimo būdą, formą (raštu arba elektronine forma ar kaip garso, vaizdo ar garso ir vaizdo įrašas) ir laikmeną, įskaitant registro duomenis, registro informaciją, registrui pateiktus duomenis ir (arba) jų kopijas, valstybės informacinės sistemos duomenis.
+3. Duomenys – užfiksuota informacija apie institucijos ar valstybės valdomo subjekto veiklą ar jos dalis, neatsižvelgiant į jos pateikimo būdą, formą (raštu arba elektronine forma ar kaip garso, vaizdo ar garso ir vaizdo įrašas) ir laikmeną, įskaitant informacinės sistemos duomenis.
+Straipsnio dalies pakeitimai:
+[Nr. XV-564](../../pakeitimai/2025/XV-564.md), 2025-11-20, paskelbta TAR 2025-11-28, i. k. 2025-20152
 
 4. Duomenų pakartotinis naudojimas – pareiškėjų ir (arba) jų atstovų naudojimasis duomenimis komerciniais arba nekomerciniais tikslais, kurie skiriasi nuo pirminio duomenų parengimo tikslo, atliekant viešąją funkciją. Keitimasis duomenimis tarp institucijų ar tarp institucijų ir valstybės valdomų subjektų atliekant viešąsias funkcijas nelaikomas duomenų pakartotiniu naudojimu.
 
@@ -278,7 +286,9 @@ DUOMENŲ TEIKIMAS
 
 5. Šio straipsnio 3 dalies 3 punkte nurodytų subjektų bendros pajamos, gautos iš duomenų teikimo pakartotinai naudoti, neturi viršyti dokumentų rinkimo, rengimo, atgaminimo, platinimo, saugojimo, atsiskaitymo už intelektinės nuosavybės teises, taip pat, kai taikytina, nuasmeninimo ir konfidencialios verslo informacijos apsaugojimo sąnaudų kartu su pagrįstąja investicijų grąža.
 
-6. Šio straipsnio 2 ir 3 dalyse nurodytais atvejais atlyginimo už duomenų teikimą pakartotinai naudoti dydis apskaičiuojamas vadovaujantis Vyriausybės nustatyta tvarka, pagal kurią taip pat nustatomos išlaidų kategorijos, priskiriamos sąnaudoms, kurias galima įtraukti apskaičiuojant atlyginimo dydį (registro, informacinės sistemos amortizacijos, priežiūros, administravimo, darbo užmokesčio ir kitos Vyriausybės nustatytos išlaidos).
+6. Šio straipsnio 2 ir 3 dalyse nurodytais atvejais atlyginimo už duomenų teikimą pakartotinai naudoti dydis apskaičiuojamas vadovaujantis Vyriausybės nustatyta tvarka, pagal kurią taip pat nustatomos išlaidų kategorijos, priskiriamos sąnaudoms, kurias galima įtraukti apskaičiuojant atlyginimo dydį (informacinės sistemos amortizacijos, priežiūros, administravimo, darbo užmokesčio ir kitos Vyriausybės nustatytos išlaidos).
+Straipsnio dalies pakeitimai:
+[Nr. XV-564](../../pakeitimai/2025/XV-564.md), 2025-11-20, paskelbta TAR 2025-11-28, i. k. 2025-20152
 
 7. Atlyginimo už duomenų, parengtų pagal individualius pareiškėjo poreikius pakartotinai naudoti, teikimą dydis neturi viršyti sąnaudų, patiriamų juos sisteminant, adaptuojant, apdorojant ar kitaip perdirbant, perduodant ir teikiant pareiškėjui.
 
@@ -328,7 +338,9 @@ DUOMENŲ TEIKIMAS
 
 14 straipsnis. Duomenų ir duomenų rinkinių parengimo ir teikimo reikalavimai
 
-1. Duomenys pareiškėjui teikiami tokio turinio ir tokiu formatu, kuris naudojamas institucijoje ar valstybės valdomame subjekte ir kurio nereikia papildomai adaptuoti, apdoroti ar kitaip koreguoti. Jeigu parengtinis duomenų, išskyrus registro duomenis, registro informaciją, registrui pateiktus duomenis ir (arba) jų kopijas, valstybės informacinės sistemos duomenis, ar duomenų rinkinių turinys ar formatas nebeatitinka pareiškėjų poreikių, institucija ar valstybės valdomas subjektas pritaiko jų turinį ir (arba) formatą pareiškėjų poreikiams. Rekomenduojamus duomenų formatus ir standartus nustato ekonomikos ir inovacijų ministro įgaliota institucija.
+1. Duomenys pareiškėjui teikiami tokio turinio ir tokiu formatu, kuris naudojamas institucijoje ar valstybės valdomame subjekte ir kurio nereikia papildomai adaptuoti, apdoroti ar kitaip koreguoti. Jeigu parengtinis duomenų, išskyrus informacinės sistemos duomenis, ar duomenų rinkinių turinys ar formatas nebeatitinka pareiškėjų poreikių, institucija ar valstybės valdomas subjektas pritaiko jų turinį ir (arba) formatą pareiškėjų poreikiams. Rekomenduojamus duomenų formatus ir standartus nustato ekonomikos ir inovacijų ministro įgaliota institucija.
+Straipsnio dalies pakeitimai:
+[Nr. XV-564](../../pakeitimai/2025/XV-564.md), 2025-11-20, paskelbta TAR 2025-11-28, i. k. 2025-20152
 
 2. Iš institucijos ir valstybės valdomo subjekto negali būti reikalaujama tvarkyti duomenis vien dėl to, kad pareiškėjas galėtų juos pakartotinai naudoti, arba pritaikyti duomenų turinį ir (arba) formatą pareiškėjų poreikiams, jeigu tai būtų susiję su institucijos ir valstybės valdomo subjekto neproporcingai didelėmis darbo ir laiko sąnaudomis.
 
@@ -499,3 +511,8 @@ Lietuvos Respublikos teisės gauti informaciją ir duomenų pakartotinio naudoji
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2568](../../pakeitimai/2024/XIV-2568.md), 2024-04-23, paskelbta TAR 2024-04-26, i. k. 2024-07721
 Lietuvos Respublikos teisės gauti informaciją ir duomenų pakartotinio naudojimo įstatymo Nr. VIII-1524 2 ir 16 straipsnių pakeitimo įstatymas
+
+19.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-564](../../pakeitimai/2025/XV-564.md), 2025-11-20, paskelbta TAR 2025-11-28, i. k. 2025-20152
+Lietuvos Respublikos teisės gauti informaciją ir duomenų pakartotinio naudojimo įstatymo Nr. VIII-1524 2, 3, 10, 14 ir 17 straipsnių pakeitimo įstatymas
