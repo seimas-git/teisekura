@@ -1950,7 +1950,9 @@ KELEIVIŲ, BAGAŽO IR KROVINIŲ VEŽIMAS
 
 3. Geležinkelio įmonė (vežėjas), teikianti keleivių ir bagažo vežimo geležinkelių transportu paslaugas, privalo sudaryti nenumatytų atvejų planus ir užtikrinti, kad šie planai būtų tinkamai koordinuojami su keleivių geležinkelio stoties operatoriumi ir viešosios geležinkelių infrastruktūros valdytoju tam, kad įvykus esminiam keleivių ir bagažo vežimo geležinkelių transportu paslaugų teikimo sutrikimui keleiviams būtų suteikta pagalba, kaip nustatyta Reglamento (ES) 2021/782 20 straipsnyje.
 
-4. Geležinkelio įmonė (vežėjas), veždama keleivius tarptautiniais maršrutais, turi teisę įlaipinti ir išlaipinti keleivius bet kurioje Lietuvos Respublikos teritorijoje esančioje traukinio važiavimo maršruto geležinkelio stotyje, stotelėje.
+4. Geležinkelio įmonė (vežėjas), veždama keleivius tarptautiniais maršrutais, turi teisę įlaipinti ir išlaipinti keleivius bet kurioje Lietuvos Respublikos teritorijoje esančioje traukinio važiavimo maršruto geležinkelio stotyje, stotelėje, išskyrus atvejį, kai rinkos reguliuotojas Įgyvendinimo reglamente (ES) 2018/1795 nustatyta tvarka priima sprendimą, kad dėl naudojimosi šia teise iškiltų pavojus sudarytos (sudarytų) viešųjų paslaugų teikimo sutarties (sutarčių) ekonominei pusiausvyrai. Prašymo atlikti ekonominės pusiausvyros įvertinimą pateikimo ir nagrinėjimo tvarką, kiek ji nenustatyta Įgyvendinimo reglamente (ES) 2018/1795, nustato susisiekimo ministras.
+Straipsnio dalies pakeitimai:
+[Nr. XV-390](../pakeitimai/2025/XV-389.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12144
 
 5. Keleivių skundus dėl jų teisių, nurodytų Reglamente (ES) 2021/782, galimo pažeidimo nagrinėja Valstybinė vartotojų teisių apsaugos tarnyba.
 
