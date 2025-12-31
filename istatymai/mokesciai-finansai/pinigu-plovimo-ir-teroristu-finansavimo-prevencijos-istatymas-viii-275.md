@@ -29,11 +29,15 @@ BENDROSIOS NUOSTATOS
 
 3. Dalykiniai santykiai – verslo, profesiniai arba komerciniai kliento ir finansų įstaigų ar kitų įpareigotųjų subjektų santykiai, susiję su jų profesine veikla, kuriuos ryšių užmezgimo momentu buvo numatyta tęsti tam tikrą laikotarpį.
 
-31. Depozitinė virtualiųjų valiutų piniginė – viešuoju raktu sugeneruojami virtualiųjų valiutų adresai, skirti kitų fizinių ar juridinių asmenų (trečiųjų šalių) patikėtoms, tačiau jų nuosavybe liekančioms virtualiosioms valiutoms saugoti ir tvarkyti.
+31. Neteko galios nuo 2026-01-01
+Straipsnio dalies naikinimas:
+[Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
 Papildyta straipsnio dalimi:
 [Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
 
-32. Depozitinių virtualiųjų valiutų piniginių operatorius – depozitinių virtualiųjų valiutų piniginių valdymo klientų vardu paslaugas teikiantis Lietuvos Respublikoje įsteigtas juridinis asmuo arba Lietuvos Respublikoje įsteigtas Europos Sąjungos valstybės narės ar užsienio valstybės juridinio asmens filialas.
+32. Neteko galios nuo 2026-01-01
+Straipsnio dalies naikinimas:
+[Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
 Papildyta straipsnio dalimi:
 [Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
 
@@ -91,9 +95,13 @@ Straipsnio punkto pakeitimai:
 
 9) nekilnojamojo turto agentai (brokeriai), tiek veikiantys kliento vardu ir jo naudai, tiek ir padedantys klientui atlikti nekilnojamojo turto pirkimo ar pardavimo sandorius ir (ar) su jais susijusius sandorius, taip pat teikiantys tarpininkavimo paslaugas išnuomojant nekilnojamąjį turtą, tačiau tik sandoriams, kurių mėnesinis nuomos mokestis yra lygus arba viršija 10 000 eurų ar jį atitinkančią sumą užsienio valiuta;
 
-10) virtualiųjų valiutų keityklų operatoriai;
+10) Neteko galios nuo 2026-01-01
+Straipsnio punkto naikinimas:
+[Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
 
-11) depozitinių virtualiųjų valiutų piniginių operatoriai;
+11) Neteko galios nuo 2026-01-01
+Straipsnio punkto naikinimas:
+[Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
 
 12) asmenys, kurie verčiasi ūkine komercine veikla, apimančia prekybą meno kūriniais ir (ar) tarpininkavimo veiklą prekybos meno kūriniais srityje (įskaitant galerijas ir aukcionų namus), jeigu sandorio vertė lygi arba viršija 10 000 eurų ar ją atitinkančią sumą užsienio valiuta, nesvarbu, ar sandoris atliekamas vienos ar kelių susijusių operacijų metu;
 
@@ -238,21 +246,29 @@ Straipsnio punkto pakeitimai:
 
 22. Turtas – daiktai, pinigai, vertybiniai popieriai, kitos finansinės priemonės, kitas turtas bei turtinės teisės, intelektinės veiklos rezultatai, informacija, veiksmai ir veiksmų rezultatai, kitos turtinės ir neturtinės vertybės, taip pat bet koks kitas fizinis arba ne fizinis, kilnojamasis arba nekilnojamasis, materialus arba nematerialus turtas ir bet kokios formos, įskaitant elektroninę ar skaitmeninę, teisiniai dokumentai arba priemonės, įrodančios nuosavybės teisę į šį turtą arba su juo susijusias teises.
 
-221. Viešasis raktas – raidžių, skaitmenų ir (ar) simbolių kodas, skirtas klientui identifikuoti ir kliento virtualiosios valiutos adresui sugeneruoti.
+221. Neteko galios nuo 2026-01-01
+Straipsnio dalies naikinimas:
+[Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
 Papildyta straipsnio dalimi:
 [Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
 
-222. Virtualioji valiuta – skaitmeninė vertę turinti, bet teisinio valiutos ar pinigų statuso neturinti priemonė, kurios neleidžia ar už kurią nelaiduoja centrinis bankas ar kita valstybės institucija ir kuri nėra būtinai susieta su valiuta, tačiau kurią fiziniai ar juridiniai asmenys pripažįsta kaip mainų priemonę ir kuri gali būti elektroninėmis priemonėmis pervedama, saugoma, parduodama, keičiama, investuojama ir naudojama atsiskaitymams.
+222. Neteko galios nuo 2026-01-01
+Straipsnio dalies naikinimas:
+[Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
 Papildyta straipsnio dalimi:
 [Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1374](../../pakeitimai/2022/XIV-1374.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15464
 
-223. Virtualiosios valiutos adresas – viešuoju raktu iš raidžių, skaitmenų ir (ar) simbolių blokų grandinėje sugeneruojamas adresas (sąskaita), pagal kurį blokų grandinė priskiria virtualiąją valiutą savininkui ar gavėjui.
+223. Neteko galios nuo 2026-01-01
+Straipsnio dalies naikinimas:
+[Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
 Papildyta straipsnio dalimi:
 [Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
 
-224. Virtualiųjų valiutų keityklos operatorius – už atlygį virtualiosios valiutos keitimo, pirkimo ir (arba) pardavimo paslaugas teikiantis Lietuvos Respublikoje įsteigtas juridinis asmuo ar Lietuvos Respublikoje įsteigtas Europos Sąjungos valstybės narės ar užsienio valstybės juridinio asmens filialas.
+224. Neteko galios nuo 2026-01-01
+Straipsnio dalies naikinimas:
+[Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
 Papildyta straipsnio dalimi:
 [Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
 
@@ -302,9 +318,10 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
 
-9. Finansinių nusikaltimų tyrimo tarnyba patvirtina kitiems subjektams, nenurodytiems šio straipsnio 1–8 dalyse, skirtus nurodymus, kuriais siekiama užkirsti kelią pinigų plovimui ir (ar) teroristų finansavimui, prižiūri finansų įstaigų ir kitų įpareigotųjų subjektų veiklą, susijusią su pinigų plovimo ir (ar) teroristų finansavimo prevencija, teikia jiems metodinę pagalbą. Virtualiųjų valiutų keityklų operatoriams ir depozitinių virtualiųjų piniginių operatoriams skirti nurodymai, kuriais siekiama užkirsti kelią pinigų plovimui ir (ar) teroristų finansavimui, tvirtinami suderinus su Lietuvos banku ir Lietuvos Respublikos finansų ministerija.
+9. Finansinių nusikaltimų tyrimo tarnyba nustato kitiems subjektams, nenurodytiems šio straipsnio 1–8 dalyse, skirtus nurodymus, kuriais siekiama užkirsti kelią pinigų plovimui ir (ar) teroristų finansavimui, prižiūri finansų įstaigų ir kitų įpareigotųjų subjektų veiklą, susijusią su pinigų plovimo ir (ar) teroristų finansavimo prevencija, teikia jiems metodinę pagalbą.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
+[Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
 
 10. Šio straipsnio 1–8 dalyse nurodytos institucijos, išskyrus Kovos su pinigų plovimu ir teroristų finansavimu instituciją, privalo paskirti vadovaujančius darbuotojus, kurie organizuotų šiame įstatyme nustatytų pinigų plovimo ir (ar) teroristų finansavimo prevencijos priemonių įgyvendinimą ir palaikytų ryšius su Finansinių nusikaltimų tyrimo tarnyba.
 Straipsnio dalies pakeitimai:
@@ -531,7 +548,9 @@ PINIGŲ PLOVIMO IR (AR) TERORISTŲ FINANSAVIMO PREVENCIJOS PRIEMONĖS
 Straipsnio punkto pakeitimai:
 [Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
 
-6) prieš atlikdami virtualiosios valiutos keitimo operacijas ar sandorius virtualiąja valiuta lėšomis, kurių suma lygi arba viršija 700 eurų ar ją atitinkančią sumą užsienio ar virtualiąja valiuta, arba prieš įnešdami į depozitinę virtualiųjų valiutų piniginę arba iš jos išimdami virtualiąją valiutą, kurios suma lygi arba viršija 700 eurų arba ją atitinkančią sumą užsienio ar virtualiąja valiuta, nesvarbu, ar sandoris sudaromas atliekant vieną ar kelias tarpusavyje susijusias operacijas (virtualiosios valiutos vertė nustatoma piniginės operacijos atlikimo ar sandorio sudarymo momentu), išskyrus atvejus, kai kliento ir naudos gavėjo tapatybė jau yra nustatyta;
+6) Neteko galios nuo 2026-01-01
+Straipsnio punkto naikinimas:
+[Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
 Papildyta straipsnio punktu:
 [Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
 Straipsnio punkto pakeitimai:
@@ -612,7 +631,9 @@ Straipsnio punkto pakeitimai:
 
 8) šio straipsnio 10 dalyje nurodytais atvejais vienu metu atsiima kelis laimėjimus, kurių suma viršija 1 000 eurų arba ją atitinkančią sumą užsienio valiuta;
 
-9) per parą atlieka kelias virtualiosios valiutos keitimo operacijas ar sandorius virtualiąja valiuta lėšomis, kurių suma lygi arba viršija 700 eurų arba ją atitinkančią sumą užsienio ar virtualiąja valiuta, arba per parą atlieka kelias virtualiosios valiutos įnešimo į depozitinę virtualiųjų valiutų piniginę arba išėmimo iš jos operacijas, kurių suma lygi arba viršija 700 eurų arba ją atitinkančią sumą užsienio ar virtualiąja valiuta;
+9) Neteko galios nuo 2026-01-01
+Straipsnio punkto naikinimas:
+[Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
 Papildyta straipsnio punktu:
 [Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
 Straipsnio punkto pakeitimai:
@@ -671,7 +692,7 @@ Straipsnio dalies naikinimas:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
 
-211. Virtualiųjų valiutų keityklos operatoriui, depozitinių virtualiųjų valiutų piniginių operatoriui ir kriptoturto paslaugų teikėjui draudžiama atidaryti anonimines sąskaitas ar sąskaitas akivaizdžiai fiktyviais vardais, taip pat atidaryti sąskaitas ar kitaip pradėti dalykinius santykius nepareikalavus kliento tapatybę patvirtinančių duomenų arba kilus pagrįstam įtarimui, kad kliento tapatybę patvirtinančiuose dokumentuose įrašyti duomenys yra netikri ar suklastoti.
+211. Kriptoturto paslaugų teikėjui draudžiama atidaryti anonimines sąskaitas ar sąskaitas akivaizdžiai fiktyviais vardais, taip pat atidaryti sąskaitas ar kitaip pradėti dalykinius santykius nepareikalavus kliento tapatybę patvirtinančių duomenų arba kilus pagrįstam įtarimui, kad kliento tapatybę patvirtinančiuose dokumentuose įrašyti duomenys yra netikri ar suklastoti.
 Papildyta straipsnio dalimi:
 [Nr. XIV-1374](../../pakeitimai/2022/XIV-1374.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15464
 Straipsnio dalies pakeitimai:
@@ -1246,7 +1267,9 @@ Jeigu klientas vengia arba atsisako finansų įstaigai ar kitam įpareigotajam s
 
 6. Lietuvos advokatūra privalo pildyti advokatų ar advokatų padėjėjų praneštų jų klientų įtartinų sandorių registracijos žurnalą.
 
-7. Virtualiųjų valiutų keityklų operatoriai, depozitinių virtualiųjų valiutų piniginių operatoriai ir kriptoturto paslaugų teikėjai privalo pildyti šio įstatymo 9 straipsnio 1 dalies 2–5 punktuose nurodytų kliento atliktų piniginių operacijų registracijos žurnalą.
+7. Kriptoturto paslaugų teikėjai privalo pildyti šio įstatymo 9 straipsnio 1 dalies 2–6 punktuose nurodytų kliento atliktų piniginių operacijų registracijos žurnalą.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
 
 8. Finansų įstaigos ir kiti įpareigotieji subjektai, išskyrus šio straipsnio 3, 4, 5 ir 6 dalyse nurodytus subjektus, taip pat privalo pildyti šio įstatymo 20 straipsnio 1, 2 ir 3 dalyse nurodytų piniginių ir kriptoturto operacijų registracijos žurnalą.
 
@@ -1262,7 +1285,9 @@ Jeigu klientas vengia arba atsisako finansų įstaigai ar kitam įpareigotajam s
 
 14. Raštai, kuriais įforminami šio įstatymo 17 straipsnyje nurodyti tyrimo rezultatai, saugomi 5 metus popierine forma arba elektroninėje laikmenoje.
 
-15. Virtualiųjų valiutų keityklų operatoriai, depozitinių virtualiųjų valiutų piniginių operatoriai ir kriptoturto paslaugų teikėjai informaciją, pagal kurią virtualiosios valiutos ar kriptoturto adresą galima susieti su virtualiosios valiutos ar kriptoturto savininko tapatybe, privalo saugoti šio straipsnio 11 dalyje nustatytą terminą.
+15. Kriptoturto paslaugų teikėjai informaciją, pagal kurią kriptoturto adresą galima susieti su kriptoturto savininko tapatybe, privalo saugoti šio straipsnio 10 dalyje nustatytą terminą.
+Straipsnio dalies pakeitimai:
+[Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
 
 16. Saugojimo terminai gali būti papildomai pratęsti ne ilgiau kaip 2 metams, kai yra motyvuotas kompetentingos institucijos nurodymas.
 
@@ -1279,15 +1304,18 @@ Straipsnio dalies pakeitimai:
 
 3. Kiti įpareigotieji subjektai, išskyrus advokatus, advokatų padėjėjus, notarus, notaro atstovus ar asmenis, turinčius teisę atlikti notarinius veiksmus, ir antstolius ar antstolio atstovus, praneša Finansinių nusikaltimų tyrimo tarnybai, o advokatai ar advokatų padėjėjai – Lietuvos advokatūrai kliento tapatybę patvirtinančius duomenis ir informaciją apie vienkartinį atsiskaitymą su jais grynaisiais pinigais, jeigu gaunamų grynųjų pinigų suma lygi arba viršija 15 000 eurų ar ją atitinkančią sumą užsienio valiuta.
 
-31. Virtualiųjų valiutų keityklų operatoriai praneša Finansinių nusikaltimų tyrimo tarnybai kliento tapatybę patvirtinančius duomenis ir informaciją apie atliktas virtualiosios valiutos keitimo operacijas ar sandorius virtualiąja valiuta, jeigu tokios piniginės operacijos ar sandorio vertė lygi arba viršija 15 000 eurų ar ją atitinkančią sumą užsienio ar virtualiąja valiuta, nesvarbu, ar sandoris sudaromas atliekant vieną ar kelias tarpusavyje susijusias pinigines operacijas. Keliomis tarpusavyje susijusiomis piniginėmis operacijomis šio straipsnio tikslais laikomos per parą atliekamos kelios virtualiosios valiutos keitimo operacijos ar sandoriai virtualiąja valiuta lėšomis, kai operacijų ir sandorių bendra suma lėšomis lygi arba viršija 15 000 eurų arba ją atitinkančią sumą užsienio ar virtualiąja valiuta.
+31. Neteko galios nuo 2026-01-01
+Straipsnio dalies naikinimas:
+[Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
 Papildyta straipsnio dalimi:
 [Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
 
 4. Finansinių nusikaltimų tyrimo tarnybai pateikiamoje informacijoje nurodomi kliento tapatybę patvirtinantys duomenys, o jeigu piniginė operacija atliekama per atstovą, – ir atstovo tapatybę patvirtinantys duomenys, piniginės operacijos suma, valiuta, kuria atlikta piniginė operacija, piniginės operacijos atlikimo data, piniginės operacijos atlikimo būdas, subjektas, kurio naudai atlikta piniginė operacija.
 
-5. Šio straipsnio 1, 2, 3 ir 31 dalyse nurodyta informacija Finansinių nusikaltimų tyrimo tarnybai pateikiama nedelsiant, ne vėliau kaip per 7 darbo dienas nuo piniginės operacijos atlikimo ar sandorio sudarymo dienos. Advokatai ir advokatų padėjėjai šio straipsnio 3 dalyje nurodytą informaciją Lietuvos advokatūrai pateikia nedelsdami, ne vėliau kaip per 7 darbo dienas nuo piniginės operacijos atlikimo ar sandorio sudarymo dienos. Lietuvos advokatūra ne vėliau kaip per 2 darbo dienas nuo šio straipsnio 3 dalyje nurodytos informacijos gavimo perduoda ją Finansinių nusikaltimų tyrimo tarnybai.
+5. Šio straipsnio 1, 2 ir 3 dalyse nurodyta informacija Finansinių nusikaltimų tyrimo tarnybai pateikiama nedelsiant, ne vėliau kaip per 7 darbo dienas nuo piniginės operacijos atlikimo ar sandorio sudarymo dienos. Advokatai ir advokatų padėjėjai šio straipsnio 3 dalyje nurodytą informaciją Lietuvos advokatūrai pateikia nedelsdami, ne vėliau kaip per 7 darbo dienas nuo piniginės operacijos atlikimo ar sandorio sudarymo dienos. Lietuvos advokatūra ne vėliau kaip per 2 darbo dienas nuo šio straipsnio 3 dalyje nurodytos informacijos gavimo perduoda ją Finansinių nusikaltimų tyrimo tarnybai.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
+[Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
 
 6. Šio straipsnio 1 dalyje nurodyta informacija Finansinių nusikaltimų tyrimo tarnybai neteikiama, jeigu finansų įstaigos klientas yra kita finansų įstaiga arba kitos Europos Sąjungos valstybės narės finansų įstaiga.
 
@@ -1319,9 +1347,10 @@ Straipsnio dalies pakeitimai:
 
 12) farmacine veikla.
 
-9. Šio straipsnio 1, 2, 3 ir 31 dalyse nurodytų duomenų ir informacijos pateikimo Finansinių nusikaltimų tyrimo tarnybai tvarką nustato vidaus reikalų ministras.
+9. Šio straipsnio 1, 2 ir 3 dalyse nurodytų duomenų ir informacijos pateikimo Finansinių nusikaltimų tyrimo tarnybai tvarką nustato vidaus reikalų ministras.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
+[Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
 
 21 straipsnis. Grynųjų pinigų deklaravimas ir muitinės įstaigų veikla
 
@@ -1449,24 +1478,15 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
 
-25 straipsnis. Reikalavimai juridiniams asmenims ir asmenims, susijusiems su patikos, virtualiųjų valiutų keityklų, depozitinių virtualiųjų valiutų piniginių operatorių ar bendrovių, mokesčių konsultavimo paslaugų teikėjais ir nekilnojamojo turto agentais (brokeriais)
-Pakeistas straipsnio pavadinimas:
-[Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
-[Nr. XIV-2543](../../pakeitimai/2024/XIV-2543.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07537
+25 straipsnis. Reikalavimai juridiniams asmenims ir asmenims, susijusiems su patikos ar bendrovių, mokesčių konsultavimo paslaugų teikėjais ir nekilnojamojo turto agentais (brokeriais)
 
-1. Visi Lietuvos Respublikoje įsteigti juridiniai asmenys, išskyrus juridinius asmenis, kurių vienintelis dalyvis yra valstybė ar savivaldybė, privalo gauti, atnaujinti ir saugoti tikslią informaciją apie savo naudos gavėjus – naudos gavėjo vardą, pavardę, gimimo datą, asmens kodą, valstybę, kuri išdavė asmens tapatybę patvirtinantį dokumentą, gyvenamąją vietą, jo turimas nuosavybės teises ir apimtį (akcijų skaičių procentais, balsavimo teisių skaičių procentais) arba kitokios kontrolės teises (valdybos pirmininkas, valdybos narys, vadovas, vyresnysis vadovas, kitos pareigos, perleistų balsavimo teisių skaičius procentais), ir šią informaciją ne vėliau kaip per 10 dienų nuo duomenų pasikeitimo pateikti Juridinių asmenų dalyvių informacinės sistemos (JADIS) tvarkytojui šios informacinės sistemos nuostatuose nustatyta tvarka. Jeigu valstybė ar savivaldybė yra vienas iš juridinio asmens dalyvių, šioje dalyje nurodyta informacija Juridinių asmenų dalyvių informacinės sistemos (JADIS) tvarkytojui teikiama tik apie kitus to juridinio asmens naudos gavėjus. Ši nuostata taikoma patikos paslaugų teikėjams tais atvejais, kai vienintelis patikėtinis ar asmuo, einantis lygiavertes pareigas, yra įsteigtas ar gyvena Lietuvos Respublikoje arba patikos tikslais turi verslo santykių ar nekilnojamojo turto tik Lietuvos Respublikoje. Jeigu patikėtiniai ar asmenys, einantys lygiavertes pareigas, yra įsteigti ar gyvena keliose Europos Sąjungos valstybėse narėse arba patikos tikslais turi verslo santykių ar nekilnojamojo turto keliose Europos Sąjungos valstybėse narėse, patikos paslaugų teikėjas šioje dalyje nustatytą informaciją privalo pateikti Juridinių asmenų dalyvių informacinės sistemos (JADIS) tvarkytojui, išskyrus atvejus, kai informaciją apie savo naudos gavėjus jis pateikė kitos Europos Sąjungos valstybės narės informacijos apie tikruosius savininkus registrui.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
+1. Visi Lietuvos Respublikoje įsteigti juridiniai asmenys, išskyrus juridinius asmenis, kurių vienintelė dalyvė yra valstybė ar savivaldybė, privalo gauti, atnaujinti ir saugoti tikslią informaciją apie savo naudos gavėjus – naudos gavėjo vardą, pavardę, gimimo datą, asmens kodą, valstybę, kuri išdavė asmens tapatybę patvirtinantį dokumentą, gyvenamąją vietą, jo turimas nuosavybės teises ir apimtį (akcijų skaičių procentais, balsavimo teisių skaičių procentais) arba kitokios kontrolės teises (valdybos pirmininkas, valdybos narys, vadovas, vyresnysis vadovas, kitos pareigos, perleistų balsavimo teisių skaičius procentais) – ir šią informaciją ne vėliau kaip per 10 dienų nuo duomenų pasikeitimo pateikti Juridinių asmenų dalyvių informacinės sistemos (JADIS) tvarkytojui šios informacinės sistemos nuostatuose nustatyta tvarka. Jeigu valstybė ar savivaldybė yra vienas iš juridinio asmens dalyvių, šioje dalyje nurodyta informacija Juridinių asmenų dalyvių informacinės sistemos (JADIS) tvarkytojui teikiama tik apie kitus to juridinio asmens naudos gavėjus. Ši nuostata taikoma patikos paslaugų teikėjams tais atvejais, kai vienintelis patikėtinis ar asmuo, einantis lygiavertes pareigas, yra įsteigtas ar gyvena Lietuvos Respublikoje arba patikos tikslais turi verslo santykių ar nekilnojamojo turto tik Lietuvos Respublikoje. Jeigu patikėtiniai ar asmenys, einantys lygiavertes pareigas, yra įsteigti ar gyvena keliose Europos Sąjungos valstybėse narėse arba patikos tikslais turi verslo santykių ar nekilnojamojo turto keliose Europos Sąjungos valstybėse narėse, patikos paslaugų teikėjas šioje dalyje nustatytą informaciją privalo pateikti Juridinių asmenų dalyvių informacinės sistemos (JADIS) tvarkytojui, išskyrus atvejus, kai informaciją apie savo naudos gavėjus jis pateikė kitos Europos Sąjungos valstybės narės informacijos apie tikruosius savininkus registrui.
 
-11. Naudos gavėjai privalo atskleisti šio straipsnio 1 dalyje nustatytą informaciją apie save juridinio asmens atstovui, vykdančiam šio straipsnio 1 dalyje nustatytą įpareigojimą.
-Papildyta straipsnio dalimi:
-[Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
+2. Naudos gavėjai privalo atskleisti šio straipsnio 1 dalyje nustatytą informaciją apie save juridinio asmens atstovui, vykdančiam šio straipsnio 1 dalyje nustatytą įpareigojimą.
 
-2. Juridinis asmuo, pradėjęs vykdyti patikos ar bendrovių steigimo, administravimo, nekilnojamojo turto agento (brokerio), mokesčių konsultavimo paslaugų teikėjo veiklą ar ją nutraukęs, ne vėliau kaip per 5 darbo dienas nuo veiklos pradžios ar pabaigos privalo informuoti Juridinių asmenų registro tvarkytoją apie patikos ar bendrovių steigimo, administravimo, nekilnojamojo turto agento (brokerio), mokesčių konsultavimo paslaugų teikėjo veiklos vykdymą ar tokios veiklos vykdymo pabaigą. Fizinis asmuo, pradėjęs vykdyti patikos ar bendrovių steigimo, administravimo, nekilnojamojo turto agento (brokerio), mokesčių konsultavimo paslaugų teikėjo veiklą ar ją nutraukęs, ne vėliau kaip per 5 darbo dienas nuo veiklos pradžios ar pabaigos Valstybinės mokesčių inspekcijos viršininko nustatyta tvarka privalo informuoti Valstybinę mokesčių inspekciją apie patikos ar bendrovių steigimo, administravimo, nekilnojamojo turto agento (brokerio), mokesčių konsultavimo paslaugų teikėjo veiklos vykdymą ar tokios veiklos vykdymo pabaigą. Pateikdamas šią informaciją, patikos ar bendrovių steigimo, administravimo, nekilnojamojo turto agento (brokerio), mokesčių konsultavimo paslaugų teikėjas patvirtina, kad jis pats ar jo valdymo ar priežiūros organų nariai ir naudos gavėjai yra susipažinę su pinigų plovimo ir teroristų finansavimo prevenciją reglamentuojančiais teisės aktais ir atitinka jų reikalavimus.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-2543](../../pakeitimai/2024/XIV-2543.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07537
+3. Juridinis asmuo, pradėjęs vykdyti patikos ar bendrovių steigimo, administravimo, nekilnojamojo turto agento (brokerio), mokesčių konsultavimo paslaugų teikėjo veiklą ar ją nutraukęs, ne vėliau kaip per 5 darbo dienas nuo veiklos pradžios ar pabaigos privalo informuoti Juridinių asmenų registro tvarkytoją apie patikos ar bendrovių steigimo, administravimo, nekilnojamojo turto agento (brokerio), mokesčių konsultavimo paslaugų teikėjo veiklos vykdymą ar tokios veiklos vykdymo pabaigą. Fizinis asmuo, pradėjęs vykdyti patikos ar bendrovių steigimo, administravimo, nekilnojamojo turto agento (brokerio), mokesčių konsultavimo paslaugų teikėjo veiklą ar ją nutraukęs, ne vėliau kaip per 5 darbo dienas nuo veiklos pradžios ar pabaigos Valstybinės mokesčių inspekcijos viršininko nustatyta tvarka privalo informuoti Valstybinę mokesčių inspekciją apie patikos ar bendrovių steigimo, administravimo, nekilnojamojo turto agento (brokerio), mokesčių konsultavimo paslaugų teikėjo veiklos vykdymą ar tokios veiklos vykdymo pabaigą. Pateikdamas šią informaciją, patikos ar bendrovių steigimo, administravimo nekilnojamojo turto agento (brokerio), mokesčių konsultavimo paslaugų teikėjas patvirtina, kad jis pats ar jo valdymo ar priežiūros organų nariai ir naudos gavėjai yra susipažinę su pinigų plovimą ir teroristų finansavimo prevenciją reglamentuojančiais teisės aktais ir atitinka jų reikalavimus.
 
-3. Patikos ar bendrovių steigimo, administravimo, mokesčių konsultavimo paslaugų teikėju, nekilnojamojo turto agentu (brokeriu), juridinio asmens, kuris vykdo patikos ar bendrovių steigimo, administravimo, mokesčių konsultavimo paslaugų teikėjo, nekilnojamojo turto agento (brokerio) veiklą, valdymo ar priežiūros organų nariu arba tokių asmenų naudos gavėju negali būti fizinis asmuo, kuris yra:
+4. Patikos ar bendrovių steigimo, administravimo, mokesčių konsultavimo paslaugų teikėju, nekilnojamojo turto agentu (brokeriu), juridinio asmens, kuris vykdo patikos ar bendrovių steigimo, administravimo, mokesčių konsultavimo paslaugų teikėjo, nekilnojamojo turto agento (brokerio) veiklą, valdymo ar priežiūros organų nariu arba tokių asmenų naudos gavėju negali būti fizinis asmuo, kuris yra:
 
 1) pripažintas kaltu padaręs Lietuvos Respublikos baudžiamajame kodekse numatytą sunkų arba labai sunkų nusikaltimą ar bet kurį iš šių nusikaltimų atitinkančią nusikalstamą veiką pagal kitų valstybių baudžiamuosius įstatymus ir po asmens teistumo išnykimo arba panaikinimo nepraėjo 8 metai;
 
@@ -1474,61 +1494,9 @@ Straipsnio dalies pakeitimai:
 
 3) pripažintas kaltu padaręs kitą, negu nurodyta šios dalies 1 ir 2 punktuose, Baudžiamajame kodekse arba kitų valstybių baudžiamuosiuose įstatymuose numatytą nusikalstamą veiką ir nuo bausmės atlikimo, bausmės vykdymo atidėjimo ar atleidimo nuo bausmės atlikimo dienos nepraėjo 3 metai.
 
-Straipsnio dalies pakeitimai:
-[Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
-[Nr. XIV-1374](../../pakeitimai/2022/XIV-1374.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15464
-[Nr. XIV-2543](../../pakeitimai/2024/XIV-2543.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07537
-
-31. Virtualiųjų valiutų keityklos operatoriaus ir depozitinių virtualiųjų valiutų piniginių operatoriaus valdymo, priežiūros organų nariu, naudos gavėju negali būti fizinis asmuo, kuris yra:
-
-1) pripažintas kaltu padaręs Baudžiamajame kodekse numatytą sunkų arba labai sunkų nusikaltimą ar bet kurį iš šių nusikaltimų atitinkančią nusikalstamą veiką pagal kitų valstybių baudžiamuosius įstatymus ir po asmens teistumo išnykimo arba panaikinimo nepraėjo 8 metai;
-Straipsnio punkto pakeitimai:
-[Nr. XIV-2543](../../pakeitimai/2024/XIV-2543.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07537
-
-2) pripažintas kaltu padaręs Baudžiamajame kodekse numatytą nesunkų arba apysunkį nusikaltimą nuosavybei, turtinėms teisėms ir turtiniams interesams, ekonomikai ir verslo tvarkai, finansų sistemai, valstybės tarnybai ir viešiesiems interesams, visuomenės saugumui ar bet kurį iš šių nusikaltimų atitinkančią nusikalstamą veiką pagal kitų valstybių baudžiamuosius įstatymus ir po asmens teistumo išnykimo arba panaikinimo nepraėjo 5 metai;
-
-3) pripažintas kaltu padaręs kitą, negu nurodyta šios dalies 1 ir 2 punktuose, Baudžiamajame kodekse arba kitų valstybių baudžiamuosiuose įstatymuose numatytą nusikalstamą veiką ir nuo bausmės atlikimo, bausmės vykdymo atidėjimo ar atleidimo nuo bausmės atlikimo dienos nepraėjo 3 metai.
-
-Papildyta straipsnio dalimi:
-[Nr. XIV-1374](../../pakeitimai/2022/XIV-1374.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15464
-
-4. Juridinis asmuo ir Lietuvos Respublikoje įsteigtas Europos Sąjungos valstybės narės ar užsienio valstybės juridinio asmens filialas, pradėjęs vykdyti virtualiųjų valiutų keityklos operatoriaus ar depozitinių virtualiųjų valiutų piniginių operatoriaus veiklą ar ją nutraukęs, ne vėliau kaip per 5 darbo dienas nuo veiklos pradžios ar pabaigos privalo informuoti Juridinių asmenų registro tvarkytoją apie virtualiųjų valiutų keityklos operatoriaus ar depozitinių virtualiųjų valiutų piniginių operatoriaus paslaugų teikėjo veiklos vykdymą ar tokios veiklos vykdymo pabaigą. Pateikdamas šią informaciją, virtualiųjų valiutų keityklos operatorius ar depozitinių virtualiųjų valiutų piniginių operatorius patvirtina, kad jis pats ar jo valdymo ar priežiūros organų nariai ir naudos gavėjai yra susipažinę su pinigų plovimo ir teroristų finansavimo prevenciją reglamentuojančiais teisės aktais ir atitinka jų reikalavimus.
-Papildyta straipsnio dalimi:
-[Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
-Straipsnio dalies pakeitimai:
-[Nr. XIV-2543](../../pakeitimai/2024/XIV-2543.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07537
-
-5. Juridinis asmuo arba Lietuvos Respublikoje įsteigtas Europos Sąjungos valstybės narės ar užsienio valstybės juridinio asmens filialas, pradėjęs vykdyti virtualiųjų valiutų keityklos operatoriaus ir (ar) depozitinių virtualiųjų valiutų piniginių operatoriaus veiklą, privalo turėti vyresnįjį vadovą, kuris būtų nuolatinis Lietuvos gyventojas, kaip jis suprantamas pagal Lietuvos Respublikos gyventojų pajamų mokesčio įstatymą.
-Papildyta straipsnio dalimi:
-[Nr. XIV-1374](../../pakeitimai/2022/XIV-1374.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15464
-Straipsnio dalies pakeitimai:
-[Nr. XIV-2543](../../pakeitimai/2024/XIV-2543.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07537
-
-6. Lietuvos Respublikoje įsteigtas juridinis asmuo, ketinantis vykdyti ar vykdantis virtualiųjų valiutų keityklos operatoriaus ir (ar) depozitinių virtualiųjų valiutų piniginių operatoriaus veiklą, privalo:
-
-1) akcinė bendrovė arba uždaroji akcinė bendrovė:
-
-a) turėti įregistruotą ir apmokėtą ne mažesnį kaip 125 000 eurų įstatinį kapitalą ir nuolat palaikyti ne mažesnį kaip 125 000 eurų dydžio nuosavą kapitalą;
-
-b) steigimo ir įstatinio kapitalo didinimo metu įstatinį kapitalą formuojančias lėšas turi įnešti į sąskaitą Lietuvos Respublikos kredito įstaigoje arba Europos Sąjungos valstybės narės kredito įstaigoje, turinčioje filialą Lietuvos Respublikoje;
-
-2) kitos teisinės formos Lietuvos Respublikoje įsteigtas juridinis asmuo arba Europos Sąjungos valstybės narės ar užsienio valstybės juridinio asmens filialas – visą veiklos laikotarpį turėti draudimo įmonės išduotą prievolių įvykdymo laidavimo draudimo arba finansų įstaigos laidavimo ar garantijos dokumentą dėl ne mažesnės kaip 100 000 eurų sumos vienai kliento pretenzijai dėl nuostolių atlyginimo ir 500 000 eurų sumos visoms klientų pretenzijoms dėl nuostolių atlyginimo per metus.
-
-Papildyta straipsnio dalimi:
-[Nr. XIV-1374](../../pakeitimai/2022/XIV-1374.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15464
-Straipsnio dalies pakeitimai:
-[Nr. XIV-2543](../../pakeitimai/2024/XIV-2543.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07537
-
-7. Pagal šio įstatymo 22 straipsnio 1 dalį paskirti virtualiųjų valiutų keityklos operatoriaus ir (ar) depozitinių virtualiųjų valiutų piniginių operatoriaus vadovaujantieji darbuotojai negali tuo pačiu metu atstovauti daugiau kaip vienam virtualiųjų valiutų keityklos operatoriui ir (ar) depozitinių virtualiųjų valiutų piniginių operatoriui, išskyrus atvejus, kai tie operatoriai priklauso vienai įmonių grupei.
-Papildyta straipsnio dalimi:
-[Nr. XIV-1374](../../pakeitimai/2022/XIV-1374.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15464
-
-8. Virtualiųjų valiutų keityklos operatorius ir (ar) depozitinių virtualiųjų valiutų piniginių operatorius privalo nevykdyti veiklos ir neteikti paslaugų kitoje valstybėje tokiu mastu, kad Lietuvos Respublikoje liktų tik neesminės pagal jų veiklos pobūdį funkcijos ar paslaugos ir jos būtų atliekamos ar teikiamos išimtinai tik kitos valstybės klientams ar iš esmės veiklos Lietuvos Respublikoje jie nebevykdytų.
-Papildyta straipsnio dalimi:
-[Nr. XIV-1374](../../pakeitimai/2022/XIV-1374.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15464
-
 Straipsnio pakeitimai:
 [Nr. XIII-1440](../../pakeitimai/2018/XIII-1440.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11752
+[Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
 
 251 straipsnis. Neteko galios nuo 2024-07-25
 Straipsnio naikinimas:
@@ -1562,26 +1530,9 @@ Straipsnio dalies pakeitimai:
 Straipsnio pakeitimai:
 [Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
 
-253 straipsnis. Virtualiųjų valiutų keityklos operatoriaus ir depozitinių virtualiųjų valiutų piniginių operatoriaus sąrašai
-
-1. Juridinių asmenų registro tvarkytojas tvarko virtualiųjų valiutų keityklos operatoriaus ir depozitinių virtualiųjų valiutų piniginių operatoriaus veiklą vykdančių Lietuvos Respublikoje įsteigtų juridinių asmenų ir Europos Sąjungos valstybės narės ar užsienio valstybės juridinio asmens filialų sąrašus ir juos skelbia savo interneto svetainėje.
-
-2. Virtualiųjų valiutų keityklos operatorių ir depozitinių virtualiųjų valiutų piniginių operatorių sąrašuose nurodomi šie duomenys:
-
-1) juridinio asmens ar filialo pavadinimas;
-
-2) juridinio asmens ar filialo kodas;
-
-3) buveinės adresas;
-
-4) veiklos pradžios data;
-
-5) elektroninio pašto adresas (jeigu jis nurodytas Juridinių asmenų registre);
-
-6) interneto svetainės adresas (jeigu jis nurodytas Juridinių asmenų registre).
-
-Papildyta straipsniu:
-[Nr. XIV-1374](../../pakeitimai/2022/XIV-1374.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15464
+253 straipsnis. Neteko galios nuo 2026-01-01
+Straipsnio naikinimas:
+[Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
 
 KETVIRTASIS SKIRSNIS
 RIZIKOS VERTINIMAS
@@ -1908,7 +1859,9 @@ Papildyta straipsnio punktu:
 Papildyta straipsnio punktu:
 [Nr. XIV-2543](../../pakeitimai/2024/XIV-2543.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07537
 
-10) kai virtualiųjų valiutų keityklos operatorius ir (ar) depozitinių virtualiųjų valiutų piniginių operatorius priežiūros institucijai sistemingai neteikia informacijos ar teikia neteisingą informaciją, sistemingai pažeidžia šį įstatymą arba padaro šiurkštų šio įstatymo pažeidimą, arba šį įstatymą pažeidžia pakartotinai per vienus metus nuo poveikio priemonės už šio įstatymo pažeidimą paskyrimo, – laikinas ar visam laikui virtualiųjų valiutų keityklos operatoriaus ir (ar) depozitinių virtualiųjų valiutų piniginių operatoriaus veiklos uždraudimas (apribojimas).
+10) Neteko galios nuo 2026-01-01
+Straipsnio punkto naikinimas:
+[Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
 Papildyta straipsnio punktu:
 [Nr. XIV-2543](../../pakeitimai/2024/XIV-2543.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07537
 
@@ -2181,11 +2134,12 @@ Papildyta straipsnio dalimi:
 
 49 straipsnis. Penktojo skirsnio nuostatų taikymas
 
-Grynųjų pinigų deklaravimui, muitinės įstaigų veiklai ir šio įstatymo 25 straipsnio 1, 11, 2, 4 ir 6 dalyse, 252 straipsniuose nustatytų reikalavimų priežiūrai šio įstatymo penktojo skirsnio nuostatos netaikomos.
+Grynųjų pinigų deklaravimui, muitinės įstaigų veiklai ir šio įstatymo 25 straipsnio 1, 2 ir 3 dalyse, 252 straipsnyje nustatytų reikalavimų priežiūrai šio įstatymo penktojo skirsnio nuostatos netaikomos.
 
 Straipsnio pakeitimai:
 [Nr. XIII-2584](../../pakeitimai/2019/XIII-2584.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20552
 [Nr. XIV-2543](../../pakeitimai/2024/XIV-2543.md), 2024-04-18, paskelbta TAR 2024-04-25, i. k. 2024-07537
+[Nr. XIV-2883](../../pakeitimai/2024/XIV-2883.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13492
 
 ŠEŠTASIS SKIRSNIS
 BAIGIAMOSIOS NUOSTATOS
