@@ -532,8 +532,10 @@ Papildyta straipsnio dalimi:
 Papildyta straipsnio dalimi:
 [Nr. XIV-809](../../pakeitimai/2021/XIV-809.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27387
 
-13. Asmenų ir šeimų, įrašytų į Asmenų ir šeimų, turinčių teisę į socialinio būsto nuomą, sąrašą, socialinio būsto nuomos laukimo (buvimo šiame sąraše) laikotarpis negali būti ilgesnis nei 5 metai.
+13. Asmenų ir šeimų, įrašytų į Asmenų ir šeimų, turinčių teisę į socialinio būsto nuomą, sąrašą, socialinio būsto nuomos laukimo (buvimo šiame sąraše) laikotarpis negali būti ilgesnis nei 3 metai.
 Papildyta straipsnio dalimi:
+[Nr. XIV-810](../../pakeitimai/2021/XIII-2885--2024-01-01.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27388
+Straipsnio dalies pakeitimai:
 [Nr. XIV-810](../../pakeitimai/2021/XIII-2885--2024-01-01.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27388
 
 17 straipsnis. Būsto nuomos ar išperkamosios būsto nuomos mokesčio dalies kompensavimo tvarka
