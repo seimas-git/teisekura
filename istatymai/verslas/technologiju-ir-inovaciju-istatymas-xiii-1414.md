@@ -290,6 +290,10 @@ Papildyta straipsnio punktu:
 Papildyta straipsnio punktu:
 [Nr. XV-105](../../pakeitimai/2025/XV-105.md), 2025-01-14, paskelbta TAR 2025-01-22, i. k. 2025-00715
 
+123) pagal Reglamento (ES) 2024/1689 57 straipsnio 1 dalį sukuria apribotą bandomąją dirbtinio intelekto reglamentavimo aplinką ir kontroliuoja šios aplinkos veikimą  ekonomikos ir inovacijų ministro nustatyta tvarka;
+Papildyta straipsnio punktu:
+[Nr. XV-105](../../pakeitimai/2025/XV-105.md), 2025-01-14, paskelbta TAR 2025-01-22, i. k. 2025-00715
+
 13) atlieka kitas šiame įstatyme nustatytas funkcijas.
 
 3. Valstybės technologijų ir inovacijų politiką įgyvendinanti institucija turi teisę gauti iš valstybės ir savivaldybės institucijų bei įstaigų ir organizacijų, valstybės registrų, kitų asmenų, kurių veikla susijusi su valstybės reguliuojamomis technologijų ir inovacijų sritimis, informaciją, būtiną nustatytoms funkcijoms atlikti.
