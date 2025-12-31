@@ -474,7 +474,9 @@ TURTO VERTĖS NORMATYVO PINIGINEI SOCIALINEI PARAMAI GAUTI NUSTATYMAS
 
 7) meno kūriniai, brangakmeniai, juvelyriniai dirbiniai, taurieji metalai, kurių vieneto vertė viršija 580 eurų;
 
-8) piniginės lėšos, turimos bankuose, kitose kredito įstaigose ir ne bankuose bei ne kitose kredito įstaigose, jeigu jų bendra suma viršija 580 eurų, išskyrus gautą vaikui (įvaikiui) išlaikyti priteistą konkrečią pinigų sumą;
+8) piniginės lėšos, turimos bankuose, kitose kredito įstaigose ir ne bankuose bei ne kitose kredito įstaigose, jeigu jų bendra suma viršija 580 eurų, išskyrus gautą vaikui (įvaikiui) išlaikyti priteistą konkrečią pinigų sumą, taip pat Lietuvos Respublikos pensijų kaupimo įstatymo 4 straipsnio 8 dalies 5 punkte nustatytais pagrindais išmokėtą pensijų fonde sukauptą pensijų turtą;
+Straipsnio punkto pakeitimai:
+[Nr. XV-351](../../pakeitimai/2025/XV-351.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11770
 
 9) gautos (negrąžintos) paskolos ar jų dalis, jeigu jų bendra suma viršija 580 eurų, išskyrus aukštųjų mokyklų studentams teikiamas valstybės paskolas arba valstybės remiamas paskolas, kreditus būstui atnaujinti (modernizuoti), jeigu daugiabučio namo butų savininkai įgyvendino ar įgyvendina valstybės ir (ar) savivaldybės remiamą daugiabučio namo atnaujinimo (modernizavimo) projektą, ir gautas (negrąžintas) paskolas nekilnojamajam turtui pirkti (statyti);
 
@@ -538,12 +540,13 @@ Straipsnio punkto pakeitimai:
 
 2) autorinis atlyginimas, pajamos, gautos iš sporto veiklos, atlikėjo veiklos;
 
-3) pensijos, išskyrus socialinio draudimo našlių pensijas, socialinio draudimo senatvės arba netekto darbingumo (invalidumo) pensijų priemokos (toliau – pensijos priemoka) ir (ar) pensijų išmokos (išskyrus senatvės ir netekto darbingumo (invalidumo) pensijų kompensuojamąją sumą, mokamą pagal Lietuvos Respublikos valstybinių socialinio draudimo senatvės ir netekto darbingumo (invalidumo) pensijų kompensavimo įstatymą, taip pat senatvės ir valstybinių pensijų kompensuojamąją sumą, mokamą pagal Lietuvos Respublikos valstybinių socialinio draudimo senatvės pensijų ir valstybinių pensijų, sumažintų dėl draudžiamųjų pajamų turėjimo, kompensavimo įstatymą), šalpos išmokos;
+3) pensijos, išskyrus socialinio draudimo našlių pensijas, socialinio draudimo senatvės, negalios, netekto darbingumo arba invalidumo pensijų priemokos (toliau – pensijos priemoka) ir (ar) pensijų išmokos, išskyrus Pensijų kaupimo įstatymo 4 straipsnio 8 dalies 5 punkte nustatytais pagrindais išmokėtą pensijų fonde sukauptą pensijų turtą, šalpos išmokos;
 Straipsnio punkto pakeitimai:
 [Nr. XII-1853](../../pakeitimai/2015/XII-1853.md), 2015-06-23, paskelbta TAR 2015-07-01, i. k. 2015-10599
 [Nr. XII-2519](../../pakeitimai/2016/XII-2124.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20653
 [Nr. XIII-1403](../../pakeitimai/2018/XIII-1403.md), 2018-06-29, paskelbta TAR 2018-07-05, i. k. 2018-11464
 [Nr. XIV-358](../../pakeitimai/2021/XIV-358.md), 2021-05-27, paskelbta TAR 2021-06-09, i. k. 2021-13161
+[Nr. XV-351](../../pakeitimai/2025/XV-351.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11770
 
 4) dividendai;
 
@@ -1408,3 +1411,8 @@ Lietuvos Respublikos piniginės socialinės paramos nepasiturintiems gyventojams
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2900](../../pakeitimai/2024/XIV-2900.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13508
 Lietuvos Respublikos piniginės socialinės paramos nepasiturintiems gyventojams įstatymo Nr. IX-1675 17 straipsnio pakeitimo įstatymas
+
+35.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-351](../../pakeitimai/2025/XV-351.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11770
+Lietuvos Respublikos piniginės socialinės paramos nepasiturintiems gyventojams įstatymo Nr. IX-1675 14 ir 17 straipsnių pakeitimo įstatymas
