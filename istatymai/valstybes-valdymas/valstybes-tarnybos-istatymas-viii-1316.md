@@ -959,57 +959,60 @@ LIETUVOS RESPUBLIKOS VALSTYBĖS TARNAUTOJŲ PAREIGYBIŲ GRUPĖS IR minimalūs PA
  Eil. Nr.
  Karjeros valstybės tarnautojų pareigybių grupė arba pareigybės
  Politinio (asmeninio) pasitikėjimo valstybės tarnautojų pareigybių grupė arba pareigybės
- Minimalus pareiginės algos koeficientas (baziniais dydžiais)
+ Minimalus pareiginės algos koeficientas (pareiginės algos (atlyginimo) baziniais dydžiais)
 
  1.
  teismo kancleris
  viceministras, Vyriausybės kanclerio pirmasis pavaduotojas, Seimo Pirmininko sekretoriato vadovas, Ministro Pirmininko biuro vadovas, ministerijos kancleris, Respublikos Prezidento vyriausiasis patarėjas
- 1,76
+ 1,94
 
  2.
  Vyriausybės kanclerio pavaduotojas, Nacionalinio krizių valdymo centro vadovas
  Respublikos Prezidento patarėjas, Seimo Pirmininko patarėjas, Ministro Pirmininko patarėjas
- 1,68
+ 1,85
 
  3.
  direktoriaus, viršininko pavaduotojas (taikoma įstaigos vadovo pavaduotojui), savivaldybės administracijos direktoriaus pavaduotojas, prokuratūros kancleris
  Vyriausybės įgaliotinis, vicemeras
- 1,50
+ 1,65
 
  4.
  departamento direktorius, valdybos viršininkas, grupės vadovas, komisijos administracijos direktorius, tarybos administracijos direktorius, įstaigos prie ministerijos kancleris, savivaldybės kontrolieriaus pavaduotojas, ministerijos gynybos politikos direktorius, generalinis inspektorius, vyriausiasis patarėjas, teismo pirmininko patarėjas, gynybos patarėjas
  Vyriausybės įgaliotinio pavaduotojas, Seimo Pirmininko pavaduotojo patarėjas, opozicijos lyderio patarėjas
- 0,98
+ 1,08
 
  5.
  skyriaus, kuris nėra kitame struktūriniame padalinyje, vedėjas, komiteto biuro vedėjas (Seimo kanceliarijoje), komisijos sekretoriato vadovas, tarybos sekretoriato vadovas, seniūnas, vyresnysis patarėjas, Seimo nuolatinis atstovas, teismo skyriaus pirmininko patarėjas
  ministro patarėjas
- 0,84
+ 0,92
 
  6.
  skyriaus, kuris yra kitame struktūriniame padalinyje, vedėjas, biuro vedėjas, poskyrio vedėjas (savivaldybių viešojo administravimo įstaigose), skyriaus, kuris nėra kitame struktūriniame padalinyje, vedėjo pavaduotojas (savivaldybių viešojo administravimo įstaigose), seniūno pavaduotojas, patarėjas, vyriausiojo prokuroro padėjėjas, teismo pirmininko padėjėjas, teisėjo vyresnysis padėjėjas, gynybos patarėjo pavaduotojas, Seimo nuolatinio atstovo pavaduotojas, specialusis atašė, prekybos atstovas
  Respublikos Prezidento atstovas spaudai, Seimo Pirmininko atstovas spaudai, Ministro Pirmininko atstovas spaudai, ministro atstovas spaudai
- 0,77
+ 0,85
 
  7.
  vyriausiasis specialistas, specialiojo atašė pavaduotojas, prokuroro padėjėjas, teisėjo padėjėjas, teismo konsultantas, padėjėjas (Seimo kanceliarijoje)
  savivaldybės tarybos posėdžių sekretorius, savivaldybės mero patarėjas, Respublikos Prezidento referentas, Seimo Pirmininko padėjėjas, Ministro Pirmininko padėjėjas, Seimo frakcijos referentas
- 0,7
+ 0,77
 
  8.
  vyresnysis specialistas
  Seimo nario patarėjas, Seimo nario padėjėjas, ministro padėjėjas, savivaldybės mero padėjėjas
- 0,67
+ 0,74
 
  9.
  specialistas, teismo administracijos sekretorius, teismo posėdžių sekretorius
 
- 0,64
+ 0,71
 
 Pastaba. Jeigu savivaldybės teritorijoje yra kurortinė teritorija, vicemerui šio įstatymo 1 priedo 3 punkte nustatytas minimalus pareiginės algos koeficientas didinamas 4 procentais, o jeigu savivaldybės teritorijoje yra kurortas, – 5 procentais.
+
 ____________________
+
 Priedo pakeitimai:
 [Nr. XV-35](../../pakeitimai/2024/XIV-1985--2025-01-01.md), 2024-12-05, paskelbta TAR 2024-12-12, i. k. 2024-22107
+[Nr. XV-690](../../pakeitimai/2025/XV-690.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22980
 
 Lietuvos Respublikos
 valstybės tarnybos įstatymo
@@ -1020,24 +1023,27 @@ LIETUVOS RESPUBLIKOS Įstaigų vadovų (VALSTYBĖS TARNAUTOJŲ) PAREIGYBIŲ GRUP
  Eil. Nr.
  Įstaigų vadovų pareigybių grupė arba pareigybės
  Politinio (asmeninio) pasitikėjimo įstaigų vadovų pareigybių grupė arba pareigybės
- Pareiginės algos koeficientas (baziniais dydžiais)
+ Pareiginės algos koeficientas (pareiginės algos (atlyginimo) baziniais dydžiais)
 
  1.
  Seimo kancleris
  Vyriausybės kancleris, Respublikos Prezidento kanceliarijos kancleris
- 3,98
+ 4
 
  2.
  Vyriausybės įstaigos vadovas, Nacionalinės teismų administracijos vadovas, direktorius, viršininkas (įstaigos vadovas)
 
- 1,59–3,98
+ 1,85–4
 
  3.
  savivaldybės kontrolierius
  savivaldybės administracijos direktorius
- 1,50–3
+ 1,65–3
 
 ____________________
+
+Priedo pakeitimai:
+[Nr. XV-690](../../pakeitimai/2025/XV-690.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22980
 
 Pakeitimai:
 
@@ -1877,3 +1883,8 @@ Lietuvos Respublikos valstybės tarnybos įstatymo Nr. VIII-1316 pakeitimo įsta
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-35](../../pakeitimai/2024/XIV-1985--2025-01-01.md), 2024-12-05, paskelbta TAR 2024-12-12, i. k. 2024-22107
 Lietuvos Respublikos valstybės tarnybos įstatymo Nr. VIII-1316 1 priedo pakeitimo įstatymas
+
+51.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-690](../../pakeitimai/2025/XV-690.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22980
+Lietuvos Respublikos valstybės tarnybos įstatymo Nr. VIII-1316 1 ir 2 priedų pakeitimo įstatymas
