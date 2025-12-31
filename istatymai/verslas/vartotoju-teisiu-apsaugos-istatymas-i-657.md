@@ -37,6 +37,10 @@ Straipsnio pakeitimas:
 Papildyta straipsnio dalimi:
 [Nr. XIV-886](../../pakeitimai/2021/XIV-886.md), 2021-12-23, paskelbta TAR 2022-01-04, i. k. 2022-00067
 
+11. Būtiniausios prekės ir paslaugos – minimaliems namų ūkio maisto ir ne maisto prekių bei paslaugų vartojimo poreikiams tenkinti skirtos prekės ir paslaugos.
+Papildyta straipsnio dalimi:
+[Nr. XV-317](../../pakeitimai/2025/XV-317.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11981
+
 2. Gamintojas – teisės aktų nustatyta tvarka Lietuvos Respublikoje ar kitoje Europos ekonominės erdvės valstybėje veikiantis (įsteigtas) asmuo, kuris:
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-886](../../pakeitimai/2021/XIV-886.md), 2021-12-23, paskelbta TAR 2022-01-04, i. k. 2022-00067
@@ -363,6 +367,17 @@ Straipsnio dalies pakeitimai:
 
 Straipsnio pakeitimai:
 [Nr. XI-1765](../../pakeitimai/2011/XI-1765.md), 2011-12-01, Žin., 2011, Nr. 153-7202 (2011-12-15)
+
+101 straipsnis. Būtiniausių prekių ir paslaugų kainų tendencijų stebėsenos sistema
+
+1. Ekonomikos ir inovacijų ministras, suderinęs su Valstybės duomenų agentūra, tvirtina būtiniausių prekių ir paslaugų kainų stebėsenos tvarkos aprašą ir būtiniausių prekių ir paslaugų sąrašą.
+
+2. Valstybės duomenų agentūra savo generalinio direktoriaus nustatyta tvarka pagal vartotojų kainų statistinį tyrimą kas mėnesį rengia ir Oficialiosios statistikos portale skelbia statistinę informaciją apie būtiniausių prekių ir paslaugų kainų pokyčius.
+
+3. Lietuvos Respublikos Vyriausybės įgaliota institucija ar įstaiga analizuoja būtiniausių prekių ir paslaugų kainų pokyčių priežastis, remdamasi Valstybės duomenų agentūros rengiama ir Oficialiosios statistikos portale skelbiama statistine informacija, ir teikia išvadas Vyriausybei dėl kainų stabilumo užtikrinimo.
+
+Papildyta straipsniu:
+[Nr. XV-317](../../pakeitimai/2025/XV-317.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11981
 
 11 straipsnis. Valstybinė vartotojų teisių apsaugos tarnyba
 
@@ -1942,3 +1957,8 @@ Lietuvos Respublikos vartotojų teisių apsaugos įstatymo Nr. I-657 22 straipsn
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-3113](../../pakeitimai/2024/XIV-3113.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20361
 Lietuvos Respublikos vartotojų teisių apsaugos įstatymo Nr. I-657 12 ir 49-1 straipsnių bei priedo pakeitimo įstatymas
+
+29.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-317](../../pakeitimai/2025/XV-317.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11981
+Lietuvos Respublikos vartotojų teisių apsaugos įstatymo Nr. I-657 2 straipsnio pakeitimo ir Įstatymo papildymo 10-1 straipsniu įstatymas
