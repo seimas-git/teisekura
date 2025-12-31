@@ -111,7 +111,9 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XIII-3346](../../pakeitimai/2020/XIII-2487.md), 2020-11-05, paskelbta TAR 2020-11-13, i. k. 2020-23933
 
-20. Pastato (statinio) esminis pagerinimas – statybos darbai, kurie pailgina pastato ar statinio naudingo tarnavimo laiką arba pagerina jo naudingąsias savybes.
+20. Pastato (statinio) esminis pagerinimas – statinio kapitalinis remontas ar statinio rekonstravimas, kaip jie apibrėžiami Lietuvos Respublikos statybos įstatyme.
+Straipsnio dalies pakeitimai:
+[Nr. XV-366](../../pakeitimai/2025/XV-287.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11774
 
 21. Pelno nesiekiantis juridinis asmuo – juridinis asmuo, kurio veiklos tikslas nėra pelno siekimas ir kuris gauto pelno pagal jo veiklą reglamentuojančius teisės aktus neturi teisės skirstyti savo steigėjams ir (arba) dalyviams, išskyrus tuos juridinius asmenis, kurių veiklos reikšmingą dalį sudaro veikla, iš kurios gaunama pelno, nors tų juridinių asmenų veiklos tikslas nėra pelno siekimas.
 
@@ -907,10 +909,11 @@ Straipsnio dalies pakeitimai:
 [Nr. XII-1122](../../pakeitimai/2014/XII-1122.md), 2014-09-23, paskelbta TAR 2014-10-03, i. k. 2014-13630
 [Nr. XII-2697](../../pakeitimai/2016/XII-2697.md), 2016-11-03, paskelbta TAR 2016-11-16, i. k. 2016-26861
 
-21. Kitais, negu nurodyta šio straipsnio 20 dalyje, atvejais, kai apmokestinamoji vertė yra nurodyta ne eurais, apmokestinamoji vertė perskaičiuojama į eurus taikant euro ir užsienio valiutos santykį, nustatytą pagal Lietuvos Respublikos finansinės apskaitos įstatymą apmokestinimo momentu, o jeigu dėl šio Įstatymo 83 straipsnyje nurodytų aplinkybių keičiasi pirkėjo mokėtinas atlygis, – tų aplinkybių įforminimo dieną.
+21. Kitais, negu nurodyta šio straipsnio 20 dalyje, atvejais, kai apmokestinamoji vertė yra nurodyta ne eurais, apmokestinamoji vertė perskaičiuojama į eurus taikant euro ir užsienio valiutos santykį, nustatytą pagal Lietuvos Respublikos finansinės apskaitos įstatymą apmokestinimo momentu, o jeigu dėl šio Įstatymo 83 straipsnyje nurodytų aplinkybių keičiasi pirkėjo mokėtinas atlygis ir neįmanoma nustatyti, kurio apskaitos dokumento duomenys tikslinami, – tų aplinkybių įforminimo dieną.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1122](../../pakeitimai/2014/XII-1122.md), 2014-09-23, paskelbta TAR 2014-10-03, i. k. 2014-13630
 [Nr. XV-155](../../pakeitimai/2025/XIV-2517.md), 2025-04-10, paskelbta TAR 2025-04-18, i. k. 2025-06915
+[Nr. XV-366](../../pakeitimai/2025/XV-287.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11774
 
 22. Atsiradus prievolei skaičiuoti PVM pagal šio Įstatymo 53 straipsnį, PVM turi būti skaičiuojamas nuo apmokestinamosios vertės, apskaičiuotos laikantis tame straipsnyje nustatytų taisyklių.
 
@@ -964,28 +967,17 @@ Straipsnio pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-113](../../pakeitimai/2020/XIII-2487.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28971
 
-3. Lengvatinis 9 procentų PVM tarifas taikomas:
+3. Lengvatinis 12 procentų PVM tarifas taikomas:
 
-1) šilumos energijai, tiekiamai gyvenamosioms patalpoms šildyti (įskaitant šilumos energiją, perduodamą per karšto vandens tiekimo sistemą), į gyvenamąsias patalpas tiekiamam karštam vandeniui arba šaltam vandeniui karštam vandeniui paruošti ir šilumos energijai, sunaudotai šiam vandeniui pašildyti;
+1) turizmo veiklą reglamentuojančių teisės aktų nustatyta tvarka teikiamoms apgyvendinimo paslaugoms;
 
-2) spausdintoms ir elektroninėms knygoms bei spausdintiems ir elektroniniams neperiodiniams informaciniams leidiniams (įskaitant vadovėlius, pratybų sąsiuvinius, enciklopedijas, žodynus, žinynus, informacines brošiūras, nuotraukų ir reprodukcijų albumus, vaikiškas knygeles su paveikslėliais, piešimo ir spalvinimo knygeles, spausdintas ar rankraštines natas, žemėlapius, schemas ir brėžinius, tačiau išskyrus kalendorius, užrašų knygeles ir kitus panašaus pobūdžio spaudinius). Šio punkto nuostatos netaikomos leidiniams, kuriuose reklama sudaro daugiau kaip 4/5 viso leidinio arba kurių visą ar didžiąją dalį sudaro muzikos ar vaizdo turinys;
+2) keleivių vežimo Lietuvos Respublikos susisiekimo ministerijos ar jos įgaliotos institucijos arba savivaldybių nustatytais reguliaraus susisiekimo maršrutais paslaugoms, taip pat šiame punkte nurodytų keleivių bagažo vežimo paslaugoms;
 
-3) turizmo veiklą reglamentuojančių teisės aktų nustatyta tvarka teikiamoms apgyvendinimo paslaugoms;
-
-4) keleivių vežimo Susisiekimo ministerijos ar jos įgaliotos institucijos arba savivaldybių nustatytais reguliaraus susisiekimo maršrutais paslaugoms, taip pat šiame punkte nurodytų keleivių bagažo vežimo paslaugoms;
-
-5) buitiniams energijos vartotojams, kaip jie apibrėžti Lietuvos Respublikos energetikos įstatyme, tiekiamoms malkoms ir medienos produktams, skirtiems kūrenimui;
-
-6) iki 2023 m. gruodžio 31 d. restoranų, kavinių ir panašių maitinimo įstaigų teikiamoms maitinimo paslaugoms ir išsinešti tiekiamam maistui, išskyrus alkoholinius gėrimus ir paslaugas ar paslaugų dalis, kurios susijusios su alkoholiniais gėrimais;
-
-7) visų rūšių meno ir kultūros įstaigų, meno ir kultūros renginių lankymui, kai netaikomos šio Įstatymo 23 straipsnio nuostatos;
-
-8) iki 2023 m. birželio 30 d. atlikėjų (aktoriaus, dainininko, muzikanto, dirigento, šokėjo ar kito asmens, vaidinančio, dainuojančio, skaitančio, deklamuojančio arba kitaip atliekančio literatūros, meno, folkloro kūrinius ar cirko numerius) teikiamoms atlikimo paslaugoms;
-
-9) iki 2023 m. birželio 30 d. sporto renginių, sporto klubų lankymui ir kitų asmenų, teikiančių panašias į sporto klubų teikiamas paslaugas, lankymui, kai netaikomos šio Įstatymo 23 straipsnio nuostatos.
+3) visų rūšių meno ir kultūros įstaigų, meno ir kultūros renginių lankymui, kai netaikomos šio Įstatymo 23 straipsnio nuostatos.
 
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1551](../../pakeitimai/2022/XIV-1484.md), 2022-11-22, paskelbta TAR 2022-12-02, i. k. 2022-24640
+[Nr. XV-287](../../pakeitimai/2025/XV-287.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11283
 
 4. Lengvatinis 5 procentų PVM tarifas taikomas:
 
@@ -994,11 +986,17 @@ Straipsnio punkto pakeitimai:
 [Nr. XIV-113](../../pakeitimai/2020/XIII-2487.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28971
 [Nr. XIV-1551](../../pakeitimai/2022/XIV-1484.md), 2022-11-22, paskelbta TAR 2022-12-02, i. k. 2022-24640
 
-2) neįgaliųjų techninės pagalbos priemonėms ir jų remontui;
+2) asmenų su negalia techninės pagalbos priemonėms ir jų remontui;
+Straipsnio punkto pakeitimai:
+[Nr. XV-366](../../pakeitimai/2025/XV-287.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11774
 
 3) spausdintiems ir (arba) elektroniniams laikraščiams, žurnalams ir kitiems periodiniams leidiniams (net jei jie skelbiami elektroniniais ryšiais), įskaitant viešosios informacijos skleidėjų redakcijų periodiškai atnaujinamus elektroninius informacinius dokumentus ir (arba) jų rinkinius, kurių turinys iš esmės būtų sudaromas analogiškai kaip spausdintų periodinių leidinių turinys (neatsižvelgiant į tai, ar yra leidžiamos šių elektroninių dokumentų ir (arba) jų rinkinių spausdintinės versijos, ar ne). Šio punkto nuostatos netaikomos techninėms, bibliografinėms ir panašaus pobūdžio duomenų bazėms, erotinio ir (ar) smurtinio pobūdžio arba profesinės etikos nesilaikantiems leidiniams, kuriuos tokiais pripažino teisės aktų įgaliota institucija, ir leidiniams, kuriuose mokama reklama sudaro daugiau kaip 4/5 viso leidinio arba kurių visą ar didžiąją dalį sudaro muzikos ar vaizdo turinys.
 Straipsnio punkto pakeitimai:
 [Nr. XIV-113](../../pakeitimai/2020/XIII-2487.md), 2020-12-22, paskelbta TAR 2020-12-29, i. k. 2020-28971
+
+4) spausdintoms ir elektroninėms knygoms bei spausdintiems ir elektroniniams neperiodiniams informaciniams leidiniams (įskaitant vadovėlius, pratybų sąsiuvinius, enciklopedijas, žodynus, žinynus, informacines brošiūras, nuotraukų ir reprodukcijų albumus, vaikiškas knygeles su paveikslėliais, piešimo ir spalvinimo knygeles, spausdintas ar rankraštines natas, žemėlapius, schemas ir brėžinius, tačiau išskyrus kalendorius, užrašų knygeles ir kitus panašaus pobūdžio spaudinius). Šio punkto nuostatos netaikomos leidiniams, kuriuose reklama sudaro daugiau kaip 4/5 viso leidinio arba kurių visą ar didžiąją dalį sudaro muzikos ar vaizdo turinys.
+Papildyta straipsnio punktu:
+[Nr. XV-287](../../pakeitimai/2025/XV-287.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11283
 
 5. 0 procentų PVM tarifas taikomas:
 
@@ -1040,7 +1038,7 @@ Straipsnio pakeitimai:
 
 21 straipsnis. Socialinės paslaugos ir susijusios prekės
 
-1. PVM neapmokestinamos socialinės paslaugos, jeigu jas teikia vaikų ir jaunimo globos institucijos, senelių ir (arba) neįgaliųjų globos (rūpybos) institucijos ar kiti pelno nesiekiantys juridiniai asmenys.
+1. PVM neapmokestinamos pagal Lietuvos Respublikos socialinių paslaugų įstatymą socialinių paslaugų teikėjų teikiamos socialinės paslaugos.
 
 2. PVM neapmokestinamos šio straipsnio 1 dalyje nurodytų asmenų tiekiamos prekės ir teikiamos kitos, negu nurodyta šio straipsnio 1 dalyje, paslaugos, kai tenkinamos visos šios sąlygos:
 
@@ -1048,7 +1046,8 @@ Straipsnio pakeitimai:
 
 2) šių prekių tiekimas ir paslaugų teikimas yra susiję su šio straipsnio 1 dalyje nurodytų paslaugų teikimu.
 
-3. Lietuvos Respublikos Vyriausybė turi teisę nustatyti šio straipsnio 2 dalies nuostatų taikymo sąlygas ir apribojimus.
+Straipsnio pakeitimai:
+[Nr. XV-324](../../pakeitimai/2025/XV-287--2026-01-01.md), 2025-06-25, paskelbta TAR 2025-06-27, i. k. 2025-11756
 
 22 straipsnis. Švietimo ir mokymo paslaugos
 
@@ -1174,7 +1173,13 @@ Straipsnio pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XV-155](../../pakeitimai/2025/XIV-2517.md), 2025-04-10, paskelbta TAR 2025-04-18, i. k. 2025-06915
 
-8. Detalų šio straipsnio 1–4 dalyse nurodytų paslaugų sąrašą nustato Lietuvos Respublikos Vyriausybės įgaliota institucija.
+8. Neteko galios nuo 2026-01-01
+Straipsnio dalies naikinimas:
+[Nr. XV-366](../../pakeitimai/2025/XV-287.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11774
+
+9. Vien administracinio, fizinio, techninio ar panašaus pobūdžio paslaugų teikimas, nesukeliantis su šiame straipsnyje nurodytomis finansinėmis paslaugomis susijusio sandorio šalių teisinės ir finansinės padėties pokyčio, nelaikomas šiame straipsnyje nurodytų finansinių paslaugų, kurioms taikomos šio straipsnio 3–5 dalių nuostatos dėl neapmokestinimo PVM, teikimu.
+Papildyta straipsnio dalimi:
+[Nr. XV-366](../../pakeitimai/2025/XV-287.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11774
 
 Straipsnio pakeitimai:
 [Nr. IX-1209](../../pakeitimai/2002/IX-1209.md), 2002-11-28, Žin., 2002, Nr. 117-5243 (2002-12-11)
@@ -1626,15 +1631,16 @@ Straipsnio pakeitimai:
 [Nr. IX-1960](../../pakeitimai/2004/IX-1960.md), 2004-01-15, Žin., 2004, Nr. 17-505 (2004-01-31)
 [Nr. XI-1817](../../pakeitimai/2011/XI-1817.md), 2011-12-20, Žin., 2011, Nr. 161-7616 (2011-12-29)
 
-50 straipsnis. Prekės, tiekiamos paramos gavėjams
+50 straipsnis. Prekės, skirtos paramai ir humanitarinei pagalbai
 
-1. Taikant 0 procentų PVM tarifą apmokestinamos prekės, tiekiamos Lietuvos Respublikos labdaros ir paramos įstatyme nurodytiems Lietuvos Respublikoje įregistruotiems paramos gavėjams, jeigu šios prekės minėtų paramos gavėjų kaip parama išgabenamos už Europos Sąjungos teritorijos ribų veikiantiems juridiniams asmenims ir kitoms organizacijoms, pagal Lietuvos Respublikos labdaros ir paramos įstatymą galintiems būti paramos gavėjais.
+1. Taikant 0 procentų PVM tarifą apmokestinamos prekės, tiekiamos Labdaros ir paramos įstatyme nurodytiems Lietuvos Respublikoje įregistruotiems paramos gavėjams, jeigu šios prekės minėtų paramos gavėjų kaip parama išgabenamos už Europos Sąjungos teritorijos ribų veikiantiems juridiniams asmenims ir kitoms organizacijoms, pagal Labdaros ir paramos įstatymą galintiems būti paramos gavėjais.
 
-2. Šio straipsnio 1 dalyje nurodytos nuostatos įgyvendinamos grąžinant Lietuvos Respublikoje įregistruotiems paramos gavėjams PVM sumą, kurią jie sumokėjo už įsigytas ir išgabentas iš Europos Sąjungos teritorijos prekes. Šių nuostatų taikymo tvarką nustato Lietuvos Respublikos Vyriausybė ar jos įgaliota institucija.
+2. Taikant 0 procentų PVM tarifą apmokestinamos humanitarinei pagalbai skirtos prekės, tiekiamos Lietuvos Respublikos vystomojo bendradarbiavimo ir humanitarinės pagalbos įstatyme nurodytoms valstybės ir savivaldybių institucijoms ir įstaigoms, taip pat bendrovėms, gavusioms pritarimą dėl humanitarinės pagalbos teikimo tikslingumo, kaip nustatyta Vystomojo bendradarbiavimo ir humanitarinės pagalbos įstatymo 11 straipsnio 21 dalyje, ir (arba) kitiems asmenims, sudariusiems susitarimus dėl humanitarinės pagalbos teikimo su Vystomojo bendradarbiavimo ir humanitarinės pagalbos įstatymo 11 straipsnio 1 ar 21 dalyje nurodytomis institucijomis (įstaigomis), įskaitant prekių tiekimą, nurodytą šio Įstatymo 5 straipsnyje, jeigu šios humanitarinei pagalbai skirtos prekės minėtų gavėjų išgabenamos už Europos Sąjungos teritorijos ribų ir perduodamos kaip humanitarinė pagalba.
+
+3. Šio straipsnio nuostatos įgyvendinamos leidžiant atskaityti pirkimo ir (arba) importo PVM ir (arba) grąžinant PVM sumas, sumokėtas už įsigytas ir išgabentas iš Europos Sąjungos teritorijos prekes. Šių nuostatų taikymo tvarką nustato finansų ministras.
 
 Straipsnio pakeitimai:
-[Nr. IX-1960](../../pakeitimai/2004/IX-1960.md), 2004-01-15, Žin., 2004, Nr. 17-505 (2004-01-31)
-[Nr. XI-1187](../../pakeitimai/2010/XI-1187.md), 2010-11-30, Žin., 2010, Nr. 148-7562 (2010-12-18)
+[Nr. XV-366](../../pakeitimai/2025/XV-287.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11774
 
 501 straipsnis. Nelaimių aukoms skirtos prekės ir paslaugos
 
@@ -2299,11 +2305,14 @@ Papildyta straipsnio dalimi:
 
 6. Centrinis mokesčio administratorius turi teisę nustatyti ir kitus reikalavimus dėl PVM apskaičiavimui naudojamų apskaitos registrų, jų pildymo bei tvarkymo.
 
-7. Apmokestinamieji asmenys privalo užtikrinti, kad jų (ar jų vardu pirkėjų arba trečiosios šalies) išrašytos PVM sąskaitos faktūros, taip pat jų gautos PVM sąskaitos faktūros būtų saugomos šiame straipsnyje nustatyta tvarka. PVM sąskaitos faktūros, kuriomis įformintas prekių tiekimas ar paslaugų teikimas šalies teritorijoje, taip pat Lietuvos Respublikoje įsikūrusių apmokestinamųjų asmenų gautos PVM sąskaitos faktūros privalo būti saugomos 10 metų nuo jų išrašymo. Apmokestinamieji asmenys privalo užtikrinti, kad per visą dokumentų saugojimo laikotarpį būtų išlaikytas PVM sąskaitų faktūrų kilmės autentiškumas ir turinio vientisumas, taip pat kad dokumentai išliktų įskaitomi. Jeigu PVM sąskaitos faktūros yra elektroninės formos ir (arba) saugomos elektronine forma, kartu naudojant elektronines priemones turi būti saugomi ir duomenys, užtikrinantys šių PVM sąskaitų faktūrų kilmės autentiškumą ir turinio vientisumą. Lietuvos Respublikos apmokestinamieji asmenys privalo šiuos dokumentus saugoti šalies teritorijoje, jeigu dokumentai nėra saugomi naudojant elektronines priemones. Jeigu Lietuvos Respublikos apmokestinamieji asmenys saugo dokumentus naudodami elektronines priemones ir užtikrina visišką prieigą prie juose esančių duomenų (t. y. galimybę gauti šiuos dokumentus elektroninėmis priemonėmis, juos skaityti ir kitaip naudoti Mokesčių administravimo įstatymo nustatytais pagrindais), dokumentai gali būti saugomi ir ne šalies teritorijoje. Lietuvos Respublikos apmokestinamieji asmenys privalo informuoti vietos mokesčio administratorių apie dokumentų saugojimo vietą, jeigu dokumentai saugomi ne šalies teritorijoje. PVM sąskaitos faktūros, kuriomis įformintas prekių tiekimas ar paslaugų teikimas šalies teritorijoje, taip pat Lietuvos Respublikoje įsikūrusių apmokestinamųjų asmenų gautos PVM sąskaitos faktūros ir kiti su šiais dokumentais susiję duomenys bet kokiu atveju negali būti saugomi teritorijose, kuriose netaikoma Direktyva 2010/24/ES ir Reglamentas (ES) Nr. 904/2010 ar jiems iš esmės savo taikymo sritimi tolygūs savitarpio pagalbos taikymo dokumentai. Apmokestinamieji asmenys, kurie šalies teritorijoje saugo savo (ar jų vardu pirkėjų arba trečiosios šalies) išrašytas PVM sąskaitas faktūras, taip pat gautas PVM sąskaitas faktūras, naudodami elektronines priemones, kurios užtikrina visišką prieigą prie jose esančių duomenų, privalo sudaryti valstybių narių, kuriose šie apmokestinamieji asmenys yra įsikūrę arba kuriose tiekiamos prekės ar teikiamos paslaugos, kompetentingoms institucijoms galimybę gauti šiuos dokumentus elektroninėmis priemonėmis, juos skaityti ir kitaip naudoti priežiūros tikslais.
+7. Apmokestinamieji asmenys privalo užtikrinti, kad jų (ar jų vardu pirkėjų arba trečiosios šalies) išrašytos PVM sąskaitos faktūros, taip pat jų gautos PVM sąskaitos faktūros būtų saugomos šiame straipsnyje nustatyta tvarka. PVM sąskaitos faktūros, kuriomis įformintas prekių tiekimas ar paslaugų teikimas šalies teritorijoje, taip pat Lietuvos Respublikoje įsikūrusių apmokestinamųjų asmenų gautos PVM sąskaitos faktūros privalo būti saugomos 10 metų nuo jų išrašymo dienos. Apmokestinamieji asmenys privalo užtikrinti, kad per visą dokumentų saugojimo laikotarpį būtų išlaikytas PVM sąskaitų faktūrų kilmės autentiškumas ir turinio vientisumas, taip pat kad dokumentai išliktų įskaitomi. Jeigu PVM sąskaitos faktūros yra elektroninės formos ir (arba) saugomos elektronine forma, kartu naudojant elektronines priemones turi būti saugomi ir duomenys, užtikrinantys šių PVM sąskaitų faktūrų kilmės autentiškumą ir turinio vientisumą. Lietuvos Respublikos apmokestinamieji asmenys privalo šiuos dokumentus saugoti šalies teritorijoje, jeigu dokumentai nėra saugomi naudojant elektronines priemones. Jeigu Lietuvos Respublikos apmokestinamieji asmenys saugo dokumentus naudodami elektronines priemones ir užtikrina visišką prieigą prie juose esančių duomenų (t. y. galimybę gauti šiuos dokumentus elektroninėmis priemonėmis, juos skaityti ir kitaip naudoti Mokesčių administravimo įstatymo nustatytais pagrindais), dokumentai gali būti saugomi ir ne šalies teritorijoje. PVM sąskaitos faktūros, kuriomis įformintas prekių tiekimas ar paslaugų teikimas šalies teritorijoje, taip pat Lietuvos Respublikoje įsikūrusių apmokestinamųjų asmenų gautos PVM sąskaitos faktūros ir kiti su šiais dokumentais susiję duomenys bet kokiu atveju negali būti saugomi teritorijose, kuriose netaikoma Direktyva 2010/24/ES ir Reglamentas (ES) Nr. 904/2010 ar jiems iš esmės savo taikymo sritimi tolygūs savitarpio pagalbos taikymo dokumentai. Apmokestinamieji asmenys, kurie šalies teritorijoje saugo savo (ar jų vardu pirkėjų arba trečiosios šalies) išrašytas PVM sąskaitas faktūras, taip pat gautas PVM sąskaitas faktūras, naudodami elektronines priemones, kurios užtikrina visišką prieigą prie jose esančių duomenų, privalo sudaryti valstybių narių, kuriose šie apmokestinamieji asmenys yra įsikūrę arba kuriose tiekiamos prekės ar teikiamos paslaugos, kompetentingoms institucijoms galimybę gauti šiuos dokumentus elektroninėmis priemonėmis, juos skaityti ir kitaip naudoti priežiūros tikslais.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-3346](../../pakeitimai/2020/XIII-2487.md), 2020-11-05, paskelbta TAR 2020-11-13, i. k. 2020-23933
+[Nr. XV-366](../../pakeitimai/2025/XV-287.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11774
 
-8. Juridiniai asmenys, kurie nėra apmokestinamieji asmenys, įsigyjantys prekes iš kitų valstybių narių, fiziniai asmenys, kurie nėra apmokestinamieji asmenys, įsigyjantys naujas transporto priemones iš kitų valstybių narių, taip pat juridiniai ir fiziniai asmenys, kurie nėra apmokestinamieji asmenys, į kitas valstybes nares tiekiantys naujas transporto priemones, privalo saugoti su tuo susijusias PVM sąskaitas-faktūras 10 metų nuo jų išrašymo.
+8. Juridiniai asmenys, kurie nėra apmokestinamieji asmenys, įsigyjantys prekes ar paslaugas iš kitų valstybių narių, fiziniai asmenys, kurie nėra apmokestinamieji asmenys, įsigyjantys naujas transporto priemones iš kitų valstybių narių, taip pat juridiniai ir fiziniai asmenys, kurie nėra apmokestinamieji asmenys, į kitas valstybes nares tiekiantys naujas transporto priemones, privalo saugoti su tuo susijusias PVM sąskaitas faktūras 10 metų nuo jų išrašymo dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-366](../../pakeitimai/2025/XV-287.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11774
 
 Straipsnio pakeitimai:
 [Nr. IX-1960](../../pakeitimai/2004/IX-1960.md), 2004-01-15, Žin., 2004, Nr. 17-505 (2004-01-31)
@@ -2754,7 +2763,9 @@ Straipsnio pakeitimai:
 
 3. Šio straipsnio 1 ir 2 dalyse nurodyti asmenys, taip pat kiti PVM mokėtojais neįsiregistravę užsienio apmokestinamieji asmenys, kurie šalies teritorijoje tiekia (teikia) PVM apmokestinamas prekes (paslaugas), išskyrus nurodytąsias šio Įstatymo 117 straipsnio 2 dalyje, už konkretų kalendorinį mėnesį mokėtiną į biudžetą (grąžintiną iš biudžeto) PVM sumą apskaičiuoja laikydamiesi šio Įstatymo 89 straipsnyje nustatytos tvarkos, iki kito mėnesio 25 dienos pateikdami centrinio mokesčio administratoriaus nustatytos formos PVM mokėtoju neįregistruoto asmens PVM apyskaitą. Už konkretų kalendorinį mėnesį apskaičiuota mokėtina į biudžetą PVM suma į biudžetą turi būti sumokėta iki kito mėnesio 25 dienos.
 
-4. Už šio straipsnio 1 dalyje nurodytų apmokestinamųjų asmenų tiekiamas prekes ir (arba) teikiamas paslaugas šio straipsnio 1 dalyje nustatyta tvarka apskaičiuota PVM suma negali būti išskiriama apskaitos dokumentuose, kuriais įforminamas šių prekių tiekimas ir (arba) paslaugų teikimas.
+4. Už šio straipsnio 1 dalyje nurodytų apmokestinamųjų asmenų tiekiamas prekes ir (arba) teikiamas paslaugas šio straipsnio 1 dalyje nustatyta tvarka apskaičiuota PVM suma turi būti išskiriama apskaitos dokumentuose, kuriais įforminamas šių prekių tiekimas ir (arba) paslaugų teikimas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-366](../../pakeitimai/2025/XV-287.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11774
 
 5. Asmuo, kuris nėra PVM mokėtojas, bet privalo sumokėti PVM į biudžetą pagal šio Įstatymo 53 straipsnio nuostatas, privalo jį sumokėti ne vėliau kaip per 10 dienų nuo aplinkybių, dėl kurių atsirado prievolė apskaičiuoti PVM, susidarymo, o asmuo, privalantis sumokėti PVM į biudžetą pagal 71 straipsnio 6 dalies nuostatas, privalo jį sumokėti ne vėliau kaip per 10 dienų nuo dokumento, kuriame nepagrįstai išskirtas PVM, išrašymo.
 
@@ -2852,9 +2863,10 @@ Straipsnio pakeitimai:
 
 2) šio Įstatymo 9 straipsnio 4 dalyje nustatyto prekių tiekimo atveju apskaičiuotą PVM už perduodamą pastato (statinio) esminį pagerinimą, t. y. PVM mokėtojas – pagerinto pastato (statinio) daikto savininkas;
 
-3) PVM, apskaičiuotą už šio Įstatymo 7 straipsnio 4 punkte numatytus statybos darbus, kaip jie apibrėžti Lietuvos Respublikos statybos įstatymo 2 straipsnio 90 dalyje, t. y. apmokestinamasis asmuo PVM mokėtojas, kurio užsakymu atliekami statybos darbai;
+3) PVM, apskaičiuotą už šio Įstatymo 7 straipsnio 4 punkte numatytus statybos darbus, kaip jie apibrėžiami Statybos įstatymo 2 straipsnio 90 dalyje, t. y. apmokestinamasis asmuo PVM mokėtojas, kurio užsakymu atliekami statybos darbai;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-817](../../pakeitimai/2017/XIII-817.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20011
+[Nr. XV-366](../../pakeitimai/2025/XV-287.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11774
 
 4) kitais Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos nustatytais atvejais apskaičiuotą PVM, kai PVM už tiekiamas prekes ir (arba) teikiamas paslaugas išskaito ir sumoka į biudžetą šių prekių ir (arba) paslaugų pirkėjas (klientas), jeigu jis yra PVM mokėtojas.
 
@@ -4257,3 +4269,8 @@ Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo Nr. IX-751 19 stra
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-366](../../pakeitimai/2025/XV-287.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11774
 Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo Nr. IX-751 2, 15, 19, 28, 50, 78, 92, 96 ir 121 straipsnių pakeitimo įstatymas
+
+37.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-324](../../pakeitimai/2025/XV-287--2026-01-01.md), 2025-06-25, paskelbta TAR 2025-06-27, i. k. 2025-11756
+Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo Nr. IX-751 21 straipsnio pakeitimo įstatymas
