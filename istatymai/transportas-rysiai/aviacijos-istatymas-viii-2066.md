@@ -63,7 +63,9 @@ Papildyta straipsnio dalimi:
 
 16. Karinis aerodromas – aerodromas, kurio tinkamumas naudoti karinei aviacijai patvirtinamas kariuomenės vado išduodamu pažymėjimu.
 
-17. Karinis orlaivis – orlaivis, įregistruotas Lietuvos Respublikos karinių orlaivių registre.
+17. Karinis orlaivis – orlaivis, įregistruotas Lietuvos Respublikos karinių orlaivių registro informacinėje sistemoje.
+Straipsnio dalies pakeitimai:
+[Nr. XV-567](../../pakeitimai/2025/XV-567.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20651
 
 18. Kliūtys – statiniai ir įrenginiai, kurių aukštis virš žemės paviršiaus yra 100 m ir daugiau, o pasienio ruože ir 500 m atstumu abipus geležinkelio kelio, kuriuo vyksta Lietuvos Respublikos ir Rusijos Federacijos tarpvyriausybiniuose susitarimuose nurodytų tranzitinių traukinių eismas, ašies – 30 m ir daugiau, taip pat visi aerodromo apsaugos zonoje esantys nejudantys (laikini arba nuolatiniai) ir judantys objektai ir jų dalys, kurie yra numatytame orlaiviams judėti paviršiuje arba iškilę virš nustatytų ribojančių paviršių (plokštumų), skirtų skrendančių orlaivių saugai užtikrinti.
 
@@ -400,13 +402,29 @@ Pakeistas straipsnio pavadinimas:
 [Nr. XIV-1911](../../pakeitimai/2023/XIV-1911.md), 2023-04-27, paskelbta TAR 2023-05-05, i. k. 2023-08615
 [Nr. XIV-2984](../../pakeitimai/2024/XIV-2984.md), 2024-09-26, paskelbta TAR 2024-10-03, i. k. 2024-17423
 
-1. Kariniai valstybės orlaiviai registruojami Lietuvos Respublikos karinių orlaivių registre.
+1. Kariniai orlaiviai registruojami Lietuvos Respublikos karinių orlaivių registro informacinėje sistemoje. Lietuvos Respublikos karinių orlaivių registro objektai yra kariniai orlaiviai. Lietuvos Respublikos karinių orlaivių registro informacinėje sistemoje tvarkomi duomenų apie karinius orlaivius, Lietuvos kariuomenės padalinius, kuriems yra priskirti kariniai orlaiviai, ir karinių orlaivių registraciją rinkiniai. Konkretūs Lietuvos Respublikos karinių orlaivių registro informacinėje sistemoje tvarkomų duomenų rinkinius sudarantys duomenys yra nustatomi Lietuvos Respublikos karinių orlaivių registro informacinės sistemos nuostatuose (toliau šiame straipsnyje – Nuostatai). Lietuvos Respublikos karinių orlaivių registro informacinėje sistemoje Lietuvos Respublikos karinių orlaivių registro objektai registruojami pagal specialias registravimo sąlygas, nustatytas Nuostatuose.
+Straipsnio dalies pakeitimai:
+[Nr. XV-567](../../pakeitimai/2025/XV-567.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20651
 
-2. Lietuvos Respublikos karinių orlaivių registro valdytoja yra Krašto apsaugos ministerija.
+2. Lietuvos Respublikos karinių orlaivių registro informacinės sistemos valdytoja ir duomenų, įskaitant asmens duomenis, valdytoja yra Krašto apsaugos ministerija.
+Straipsnio dalies pakeitimai:
+[Nr. XV-567](../../pakeitimai/2025/XV-567.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20651
 
-3. Lietuvos Respublikos karinių orlaivių registro tvarkytoją skiria Vyriausybė.
+3. Neteko galios nuo 2026-01-01
+Straipsnio dalies naikinimas:
+[Nr. XV-567](../../pakeitimai/2025/XV-567.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20651
 
-4. Karinių orlaivių duomenys tvarkomi Lietuvos Respublikos karinių orlaivių registro nuostatuose nustatyta tvarka.
+4. Karinių orlaivių duomenys tvarkomi Nuostatuose nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-567](../../pakeitimai/2025/XV-567.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20651
+
+41. Lietuvos Respublikos karinių orlaivių registro informacinės sistemos duomenys teikiami neatlygintinai, laikantis Lietuvos Respublikos valstybės ir tarnybos paslapčių įstatymo 3 straipsnio 6 dalyje, Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatymo 28 straipsnio 11 dalyje ir Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo 102 straipsnyje nurodytų apribojimų, 2016 m. balandžio 27 d. Europos Parlamento ir Tarybos reglamento (ES) 2016/679 dėl fizinių asmenų apsaugos tvarkant asmens duomenis ir dėl laisvo tokių duomenų judėjimo ir kuriuo panaikinama Direktyva 95/46/EB (Bendrojo duomenų apsaugos reglamento) 5 straipsnyje apibrėžtų asmens duomenų tvarkymo principų ir 6 straipsnyje nustatytų asmens duomenų teisėto tvarkymo sąlygų.
+Papildyta straipsnio dalimi:
+[Nr. XV-567](../../pakeitimai/2025/XV-567.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20651
+
+42. Lietuvos Respublikos karinių orlaivių registro informacinės sistemos duomenys pakartotinai gali būti naudojami tik Nuostatuose nustatyta tvarka gavus atskirą Lietuvos Respublikos karinių orlaivių registro informacinės sistemos duomenų valdytojo sutikimą, kuris išduodamas laikantis tokių pat apribojimų ir sąlygų, kokios taikomos teikiant šiuos duomenis.
+Papildyta straipsnio dalimi:
+[Nr. XV-567](../../pakeitimai/2025/XV-567.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20651
 
 5. Karinių orlaivių skrydžių reikalavimus tvirtina kariuomenės vadas, suderinęs su Agentūra. Šie reikalavimai turi nekelti grėsmės civilinių orlaivių saugai. Karinių orlaivių eksploatavimo priežiūrą atlieka kariuomenės vadas.
 
@@ -521,6 +539,17 @@ Straipsnio pakeitimai:
 Papildyta straipsniu:
 [Nr. XIV-1911](../../pakeitimai/2023/XIV-1911.md), 2023-04-27, paskelbta TAR 2023-05-05, i. k. 2023-08615
 
+193 straipsnis. Skrydžio procedūrų planavimo paslaugos ir oro erdvės struktūrų projektavimas
+
+1. Skrydžio procedūrų planavimo paslaugas teikia fizinis ar juridinis asmuo, turintis pagal Reglamentą (ES) 2017/373 išduotą atitinkamą paslaugų teikėjo pažymėjimą.
+
+2. Oro erdvės struktūrų projektavimą, taikydamas Reglamento (ES) 2017/373 XI priedo (FPD dalies) 1 priedėlyje nustatytus reikalavimus, vykdo Agentūros teikimu LTSA savo nustatyta tvarka paskirtas fizinis ar juridinis asmuo.
+
+3. Skrydžių procedūrų periodines peržiūras vykdo Agentūros teikimu LTSA savo nustatyta tvarka paskirtas fizinis ar juridinis asmuo, atitinkantis Reglamento (ES) 2017/373 3 straipsnio 9 dalies reikalavimus.
+
+Papildyta straipsniu:
+[Nr. XV-567](../../pakeitimai/2025/XV-567.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20651
+
 20 straipsnis. Ryšių, navigacijos ir stebėjimo paslaugos
 
 Ryšių, navigacijos ir stebėjimo paslaugų teikimo tvarką nustato LTSA.
@@ -596,6 +625,10 @@ ORLAIVIŲ REGISTRAVIMAS IR ŽENKLINIMAS
 13. Lietuvos Respublikos civilinių orlaivių registro informacinės sistemos duomenys, išskyrus asmens duomenis, yra vieši. Šio registro informacinės sistemos duomenys teikiami laikantis Valstybės informacinių išteklių valdymo įstatymo 28 straipsnio 11 dalyje nurodytų apribojimų, Reglamento (ES) 2016/679 5 straipsnyje apibrėžtų asmens duomenų tvarkymo principų bei 6 straipsnyje nustatytų asmens duomenų teisėto tvarkymo sąlygų, atsižvelgiant į Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatymo 3 straipsnyje nustatytus asmens kodo tvarkymo ypatumus.
 
 14. Lietuvos Respublikos civilinių orlaivių registro informacinės sistemos duomenys, išskyrus asmens duomenis, yra atveriami pakartotinai naudoti.
+
+15. Civiliniai orlaiviai, kuriems nustatyta privaloma teisinė registracija Lietuvos Respublikos civilinių orlaivių registro informacinėje sistemoje, nėra prilyginami nekilnojamiesiems daiktams.
+Papildyta straipsnio dalimi:
+[Nr. XV-692](../../pakeitimai/2025/XV-567--2026-01-01.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22983
 
 Straipsnio pakeitimai:
 [Nr. XV-567](../../pakeitimai/2025/XV-567.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20651
@@ -805,7 +838,9 @@ Straipsnio dalies pakeitimai:
 
 8) skrydžiams į vandens telkinius, kuriuose aplinkos ministro nustatyta tvarka leidžiama vykdyti skrydžius, arba iš jų;
 
-9) asmeniniais tikslais vykdomiems skrydžiams iš nuosavybės teise valdomo žemės sklypo arba į nuosavybės teise valdomą žemės sklypą arba turint žemės sklypo savininko ar naudotojo sutikimą ir kai tokie skrydžiai vykdomi ne dažniau kaip 21 dieną per kalendorinius metus;
+9) asmeniniais tikslais vykdomiems skrydžiams iš nuosavybės teise valdomo žemės sklypo arba į nuosavybės teise valdomą žemės sklypą arba turint žemės sklypo savininko ar naudotojo sutikimą, kai tokius skrydžius vykdo žemės sklypo savininkas ar naudotojas ar jų šeimos nariai (artimieji giminaičiai, sutuoktinis ar sugyventinis, su kuriuo įstatymų nustatyta tvarka žemės sklypo savininkas ar naudotojas yra įregistravęs partnerystę) ir kai tokie skrydžiai vykdomi ne daugiau kaip 21 dieną per kalendorinius metus;
+Straipsnio punkto pakeitimai:
+[Nr. XV-567](../../pakeitimai/2025/XV-567.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20651
 
 10) valstybės orlaiviams.
 
@@ -823,6 +858,10 @@ Papildyta straipsnio dalimi:
 [Nr. XIV-439](../../pakeitimai/2021/XIV-439.md), 2021-06-22, paskelbta TAR 2021-06-29, i. k. 2021-14596
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1911](../../pakeitimai/2023/XIV-1911.md), 2023-04-27, paskelbta TAR 2023-05-05, i. k. 2023-08615
+
+11. Šio straipsnio 8 dalies 9 punkte nurodytu atveju prieš pradėdamas naudoti žemės sklypą skrydžiams sklypo savininkas arba naudotojas privalo apie žemės sklypo naudojimo skrydžiams pradžią informuoti Agentūrą ir pateikti Agentūros patvirtintos formos deklaraciją Agentūros nustatyta tvarka. Žemės sklypo savininkas arba naudotojas užtikrina, kad nebūtų viršytas skrydžių dienų per kalendorinius metus skaičius.
+Papildyta straipsnio dalimi:
+[Nr. XV-567](../../pakeitimai/2025/XV-567.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20651
 
 36 straipsnis. Draudimas vežti pavojinguosius krovinius
 
@@ -905,12 +944,36 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-439](../../pakeitimai/2021/XIV-439.md), 2021-06-22, paskelbta TAR 2021-06-29, i. k. 2021-14596
 
-8. Vadovaudamasi Reglamente (ES) 2015/1998 nustatytomis sąlygomis ir LTSA nustatyta tvarka, Agentūra suteikia reguliuojamo subjekto, žinomo siuntėjo, Europos Sąjungos aviacijos saugumo tikrintojo, vežėjo, vežančio krovinius arba paštą iš trečiosios šalies oro uosto į Europos Sąjungą (ACC3 vežėjo), reguliuojamo orlaivio atsargų tiekėjo statusą, galiojantį 5 metus, trečiosios šalies reguliuojamo subjekto (RA3) ir trečiosios šalies žinomo siuntėjo (KC3) statusą, galiojantį 3 metus, jį panaikina ir informaciją apie šiems subjektams suteiktą statusą ar jo panaikinimą įrašo į Sąjungos tiekimo grandinės saugumo duomenų bazę.
+8. Vadovaudamasi Reglamente (ES) 2015/1998 nustatytomis sąlygomis ir LTSA nustatyta tvarka, Agentūra suteikia reguliuojamo subjekto, žinomo siuntėjo, Europos Sąjungos aviacijos saugumo tikrintojo, vežėjo, vežančio krovinius arba paštą iš trečiosios šalies oro uosto į Europos Sąjungą (ACC3 vežėjo), patvirtinto vežėjo statusą, galiojantį 5 metus, reguliuojamo orlaivio atsargų tiekėjo statusą, galiojantį 5 metus, trečiosios šalies reguliuojamo subjekto (RA3) ir trečiosios šalies žinomo siuntėjo (KC3) statusą, galiojantį 3 metus, jį panaikina ir informaciją apie šiems subjektams suteiktą statusą ar jo panaikinimą įrašo į Sąjungos tiekimo grandinės saugumo duomenų bazę.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-439](../../pakeitimai/2021/XIV-439.md), 2021-06-22, paskelbta TAR 2021-06-29, i. k. 2021-14596
 [Nr. XIV-1911](../../pakeitimai/2023/XIV-1911.md), 2023-04-27, paskelbta TAR 2023-05-05, i. k. 2023-08615
+[Nr. XV-567](../../pakeitimai/2025/XV-567.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20651
 
 9. Nacionalinę civilinės aviacijos saugumo kokybės kontrolės programą tvirtina LTSA.
+
+91. Agentūros darbuotojai, Agentūros direktoriaus įgalioti vykdyti atitikties civilinės aviacijos saugumo reikalavimams stebėsenos (toliau – stebėsena) veiklą, (toliau šiame straipsnyje – aviacijos saugumo auditoriai) aviacijos saugumą reglamentuojančiuose teisės aktuose nustatyta tvarka ir sąlygomis turi teisę:
+
+1) stebėsenos tikslais patekti į visas zonas, nustatytas pagal šio straipsnio 6 dalies nuostatas, ir tikrinti oro uostą valdančios įmonės, oro navigacijos paslaugas teikiančios įmonės, vežėjų ir aviacijos saugumo priemones taikančių subjektų patalpas, teritorijas ir civilinius orlaivius, kuriuose yra taikomos saugumo priemonės;
+
+2) tikrinti taikomas saugumo priemones ir procedūras, nurodytas tarptautiniuose ir nacionaliniuose aviacijos saugumą reglamentuojančiuose teisės aktuose, ir praktiškai bandyti jų veiksmingumą;
+
+3) nustatę aviacijos saugumo reikalavimų nesilaikymo atvejus, kurie yra įvertinti kaip didelis ar pasikartojantis trūkumas, galintis kelti ar keliantis pavojų žmonių gyvybėms ar turtui, duoti privalomus nurodymus oro uostą valdančios įmonės, oro navigacijos paslaugas teikiančios įmonės, vežėjų ir aviacijos saugumo priemones taikančių subjektų asmenims, atsakingiems už aviacijos saugumo programų įgyvendinimą, nedelsiant imtis priemonių šiems reikalavimams užtikrinti; asmenys, atsakingi už aviacijos saugumo programų įgyvendinimą, privalomą aviacijos saugumo auditoriaus nurodymą turi vykdyti arba perduoti informaciją apie gautą nurodymą atsakingiems įmonės darbuotojams, kurių kompetencija tiesiogiai susijusi su privalomo nurodymo įvykdymu;
+
+4) reikalauti, kad oro uostą valdanti įmonė, oro navigacijos paslaugas teikianti įmonė, vežėjas ir aviacijos saugumo priemones taikantis subjektas pateiktų visą reikalingą informaciją (dokumentus, vaizdo, garso įrašus ir kt.), susijusią su saugumo auditais, įgyvendinimo patikrinimais, bandymais ir tyrimais;
+
+5) uždrausti civiliniam orlaiviui išskristi, jeigu įtariama, kad kilo grėsmė orlaivio saugumui;
+
+6) įsinešti į oro uostą valdančios įmonės, oro navigacijos paslaugas teikiančios įmonės, vežėjų ir aviacijos saugumo priemones taikančių subjektų kontroliuojamą teritoriją ar patalpas visą vykdyti pareigas būtiną įrangą ir (arba) priemones ir jas naudoti;
+
+7) raštu, vaizdo fiksavimo, elektronine arba kita forma fiksuoti bet kokią oro uostą valdančios įmonės, oro navigacijos paslaugas teikiančios įmonės, vežėjų ir aviacijos saugumo priemones taikančių subjektų veiklą, taikomas procedūras, dokumentus arba įrangą;
+
+8) apklausti oro uostą valdančios įmonės, oro navigacijos paslaugas teikiančios įmonės, vežėjų ir aviacijos saugumo priemones taikančių subjektų darbuotojus, siekdami įvertinti saugumo procedūrų įgyvendinimą;
+
+9) atlikti kitus veiksmus, numatytus Nacionalinėje civilinės aviacijos saugumo kokybės kontrolės programoje.
+
+Papildyta straipsnio dalimi:
+[Nr. XV-567](../../pakeitimai/2025/XV-567.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20651
 
 10. Reglamento (ES) 2015/1998 priedo 1.0.6 ir 1.7 punktuose numatytos civilinės aviacijos ypatingos svarbos informacinių ir ryšių technologijų sistemos ir duomenys nustatomi identifikuojant kibernetinio saugumo subjektų tinklų ir informacines sistemas ir jų apsauga nuo kibernetinių grėsmių vykdoma vadovaujantis Lietuvos Respublikos kibernetinio saugumo įstatymu ir jo įgyvendinamųjų teisės aktų nuostatomis. Reglamento (ES) 2015/1998 priedo 1.7 punkte numatytos ypatingos svarbos informacinių ir ryšių technologijų sistemos ir duomenys, nepatenkantys į Kibernetinio saugumo įstatymo reguliavimo sritį, nustatomi ir jų apsauga nuo kibernetinių grėsmių vykdoma vadovaujantis Reglamento (ES) 2015/1998 priedo 1.7 punkto ir Nacionalinės civilinės aviacijos saugumo programos nuostatomis.
 Straipsnio dalies pakeitimai:
@@ -920,7 +983,9 @@ Straipsnio dalies pakeitimai:
 
 411 straipsnis. Asmens reputacijos patikrinimas
 
-1. Standartinio asmens reputacijos patikrinimo išvada negali būti teigiama, jeigu yra nustatyta bent viena iš aplinkybių, nurodytų šio straipsnio 2 dalies 1–4 ir 9 punktuose.
+1. Standartinio asmens reputacijos patikrinimo išvada negali būti teigiama, jeigu yra nustatyta bent viena iš aplinkybių, nurodytų šio straipsnio 2 dalies 1–4 ir 10 punktuose.
+Straipsnio dalies pakeitimai:
+[Nr. XV-567](../../pakeitimai/2025/XV-567.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20651
 
 2. Išsamaus asmens reputacijos patikrinimo išvada negali būti teigiama, jeigu yra nustatyta bent viena iš šių aplinkybių:
 
@@ -938,37 +1003,58 @@ Straipsnio dalies pakeitimai:
 
 7) asmuo dalyvauja ar per pastaruosius 5 metus dalyvavo neregistruoto judėjimo veikloje, jeigu toks dalyvavimas kelia grėsmę civilinės aviacijos saugumui;
 
-8) šio straipsnio 3 dalies 2 punkte nurodytos institucijos neturi galimybės gauti ar negauna iš atitinkamų užsienio valstybių institucijų patikimos informacijos apie užsienio valstybės pilietį arba asmenį be pilietybės, taip pat Lietuvos Respublikos pilietį, kurio nuolatinė gyvenamoji vieta yra ne Lietuvos Respublikoje, dėl šios dalies 5, 6 ir 7 punktuose nurodytų aplinkybių arba iš atitinkamų institucijų gauta informacija kelia pagrįstų abejonių dėl šios informacijos patikimumo; informacija apie šiame punkte nurodytus asmenis gaunama iš valstybių, kuriose asmuo nuolat gyveno pastaruosius 5 metus;
+8) šio straipsnio 3 dalies 2 punkte nurodyta institucija neturi galimybės gauti ar negauna iš atitinkamų užsienio valstybių institucijų patikimos informacijos apie užsienio valstybės pilietį arba asmenį be pilietybės, taip pat Lietuvos Respublikos pilietį, kurio nuolatinė gyvenamoji vieta yra ne Lietuvos Respublikoje, dėl šios dalies 5, 6 ir 7 punktuose nurodytų aplinkybių arba iš atitinkamų institucijų gauta informacija kelia pagrįstų abejonių dėl šios informacijos patikimumo; informacija apie šiame punkte nurodytus asmenis gaunama iš valstybių, kuriose asmuo nuolat gyveno pastaruosius 5 metus;
+Straipsnio punkto pakeitimai:
+[Nr. XV-567](../../pakeitimai/2025/XV-567.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20651
 
-9) asmuo atsisako pateikti šio straipsnio 7 ir 9 dalyse nurodytus dokumentus ir duomenis ar negali jų pateikti arba nesutinka būti tikrinamas, arba tikrinimo metu sąmoningai pateikia neteisingus duomenis.
+9) kitais atvejais, kai asmuo gali kelti grėsmę valstybės saugumui;
+Papildyta straipsnio punktu:
+[Nr. XV-567](../../pakeitimai/2025/XV-567.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20651
 
-3. Informaciją dėl su asmeniu susijusių šio straipsnio 2 dalies 1–8 punktuose nurodytų aplinkybių teikia:
+10) asmuo atsisako pateikti šio straipsnio 7 ir 9 dalyse nurodytus dokumentus ir duomenis ar negali jų pateikti arba nesutinka būti tikrinamas, arba tikrinimo metu sąmoningai pateikia neteisingus duomenis.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XV-567](../../pakeitimai/2025/XV-567.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20651
 
-1) Vyriausybės įgaliota institucija – dėl aplinkybių, nurodytų šio straipsnio 2 dalies  1–4 punktuose;
+3. Informaciją dėl su asmeniu susijusių šio straipsnio 2 dalies 1–9 punktuose nurodytų aplinkybių teikia:
 
-2) Lietuvos Respublikos valstybės saugumo departamentas ir Vyriausybės įgaliota institucija – dėl aplinkybių, nurodytų šio straipsnio 2 dalies 5–8 punktuose.
+1) Vyriausybės įgaliota institucija – dėl aplinkybių, nurodytų šio straipsnio 2 dalies 1–4 punktuose;
+
+2) Lietuvos Respublikos valstybės saugumo departamentas – dėl aplinkybių, nurodytų šio straipsnio 2 dalies 5–9 punktuose.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-567](../../pakeitimai/2025/XV-567.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20651
 
 4. Šio straipsnio 3 dalies 1 punkte nurodyta institucija informaciją dėl šio straipsnio 2 dalies 1–4 punktuose nurodytų aplinkybių buvimo pateikia oro uostą valdančiai įmonei, vežėjui, aviacijos saugumo priemones taikančiam subjektui, Agentūrai arba tikrinamam asmeniui pagal jų prašymus ne vėliau kaip per 10 darbo dienų nuo rašytinio prašymo pateikti nurodytą informaciją gavimo dienos. Šio straipsnio 3 dalies 1 punkte nurodytos institucijos informacija turi būti pateikta ne anksčiau kaip prieš 60 kalendorinių dienų iki sprendimo dėl asmens reputacijos patikrinimo priėmimo dienos.
 
-5. Vežėjai ir aviacijos saugumo priemones taikantys subjektai, atlikdami išsamų asmens reputacijos patikrinimą pagal šio įstatymo 41 straipsnio 3 dalį, taip pat oro navigacijos paslaugas teikiančios įmonės ir Agentūra, atlikdamos išsamų asmens reputacijos patikrinimą pagal šio įstatymo 41 straipsnio 7 dalį, kreipiasi į LTSA su prašymu pateikti pažymą, ar yra su vertinamu asmeniu susijusių aplinkybių, nurodytų šio straipsnio 2 dalies 5–8 punktuose. Gavusi prašymą LTSA per 3 darbo dienas nuo prašymo gavimo dienos kreipiasi atitinkamai į šio straipsnio 3 dalies 2 punkte nurodytas institucijas su prašymu informuoti, ar yra su asmeniu susijusių šio straipsnio 2 dalies 5–8 punktuose nurodytų aplinkybių. Šio straipsnio 3 dalies 2 punkte nurodytos institucijos informuoja apie šio straipsnio 2 dalies 5–8 punktuose nurodytų aplinkybių buvimą (nebuvimą) ne vėliau kaip per 20 darbo dienų nuo LTSA rašytinio kreipimosi pateikti informaciją apie tikrinamą asmenį gavimo dienos. Šis terminas šio straipsnio 3 dalies 2 punkte nurodytų institucijų sprendimu gali būti pratęstas ne ilgiau kaip iki 30 darbo dienų. Gavusi iš šio straipsnio 3 dalies 2 punkte nurodytų institucijų informaciją, LTSA per 3 darbo dienas nuo paskutinės informacijos iš šio straipsnio 3 dalies 2 punkte nurodytų institucijų gavimo dienos pateikia pažymą, kurioje nurodoma, ar yra su tikrinamu asmeniu susijusių šio straipsnio 2 dalies 5–8 punktuose nurodytų aplinkybių, ar jų nėra. Šioje dalyje nurodyta LTSA pažyma turi būti išduota ne anksčiau kaip prieš 60 kalendorinių dienų iki sprendimo dėl asmens reputacijos patikrinimo priėmimo dienos.
+5. Vežėjai ir aviacijos saugumo priemones taikantys subjektai, atlikdami išsamų asmens reputacijos patikrinimą pagal šio įstatymo 41 straipsnio 3 dalį, taip pat oro navigacijos paslaugas teikiančios įmonės ir Agentūra, atlikdamos išsamų asmens reputacijos patikrinimą pagal šio įstatymo 41 straipsnio 7 dalį, kreipiasi į LTSA su prašymu pateikti pažymą, ar yra su tikrinamu asmeniu susijusių aplinkybių, nurodytų šio straipsnio 2 dalies 5–9 punktuose. Gavusi prašymą LTSA per 3 darbo dienas nuo prašymo gavimo dienos kreipiasi į šio straipsnio 3 dalies 2 punkte nurodytą instituciją, prašydama informuoti, ar yra su tikrinamu asmeniu susijusių šio straipsnio 2 dalies 5–9 punktuose nurodytų aplinkybių. Šio straipsnio 3 dalies 2 punkte nurodyta institucija informuoja apie šio straipsnio 2 dalies 5–9 punktuose nurodytų aplinkybių buvimą ne vėliau kaip per 15 darbo dienų nuo LTSA rašytinio kreipimosi pateikti informaciją apie tikrinamą asmenį gavimo dienos. Šis terminas šio straipsnio 3 dalies 2 punkte nurodytos institucijos sprendimu gali būti pratęstas ne ilgiau kaip iki 30 darbo dienų, apie tai raštu informuojant LTSA ne vėliau kaip likus 2 darbo dienoms iki LTSA kreipimosi nagrinėjimo termino pabaigos. Jeigu šio straipsnio 3 dalies 2 punkte nurodyta institucija per 15 darbo dienų, o esant sprendimui dėl šio termino pratęsimo – per 30 darbo dienų nepateikia informacijos, kad yra su asmeniu susijusių šio straipsnio 2 dalies 5–9 punktuose nurodytų aplinkybių, laikoma, kad tokių aplinkybių nėra. Gavusi iš šio straipsnio 3 dalies 2 punkte nurodytos institucijos informaciją arba pasibaigus šios informacijos pateikimo terminui, LTSA per 3 darbo dienas nuo paskutinės informacijos iš šio straipsnio 3 dalies 2 punkte nurodytos institucijos gavimo arba termino pateikti informaciją pasibaigimo dienos pateikia pažymą, kurioje nurodoma, ar yra su tikrinamu asmeniu susijusių šio straipsnio 2 dalies 5–9 punktuose nurodytų aplinkybių, ar jų nėra. Šioje dalyje nurodyta LTSA pažyma turi būti išduota ne anksčiau kaip prieš 60 kalendorinių dienų iki sprendimo dėl asmens reputacijos patikrinimo priėmimo dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-567](../../pakeitimai/2025/XV-567.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20651
 
-6. Oro uostą valdanti įmonė, atlikdama išsamų asmens reputacijos patikrinimą pagal šio įstatymo 41 straipsnio 3 ir 7 dalis, kreipiasi į šio straipsnio 3 dalies 2 punkte nurodytas institucijas su prašymu informuoti, ar yra su vertinamu asmeniu susijusių aplinkybių, nurodytų šio straipsnio 2 dalies 5–8 punktuose. Šio straipsnio 3 dalies 2 punkte nurodytos institucijos informuoja apie šio straipsnio 2 dalies 5–8 punktuose nurodytų aplinkybių buvimą (nebuvimą) ne vėliau kaip per 20 darbo dienų nuo oro uostą valdančios įmonės rašytinio prašymo pateikti informaciją apie tikrinamą asmenį gavimo dienos. Šis terminas institucijos sprendimu gali būti pratęstas ne ilgiau kaip iki 30 darbo dienų. Šio straipsnio 3 dalies 2 punkte nurodytų institucijų informacija turi būti pateikta ne ankščiau kaip prieš 60 kalendorinių dienų iki sprendimo dėl asmens reputacijos patikrinimo priėmimo dienos.
+6. Oro uostą valdanti įmonė, atlikdama išsamų asmens reputacijos patikrinimą pagal šio įstatymo 41 straipsnio 3 ir 7 dalis, kreipiasi į šio straipsnio 3 dalies 2 punkte nurodytą instituciją (išskyrus atvejus, kai dėl to paties asmens jau yra išduota LTSA pažyma) su prašymu informuoti, ar yra su tikrinamu asmeniu susijusių aplinkybių, nurodytų šio straipsnio 2 dalies 5–9 punktuose. Šio straipsnio 3 dalies 2 punkte nurodyta institucija informuoja apie šio straipsnio 2 dalies 5–9 punktuose nurodytų aplinkybių buvimą ne vėliau kaip per 15 darbo dienų nuo oro uostą valdančios įmonės rašytinio prašymo pateikti informaciją apie tikrinamą asmenį gavimo dienos. Šis terminas institucijos sprendimu gali būti pratęstas ne ilgiau kaip iki 30 darbo dienų, apie tai raštu informuojant oro uostą valdančią įmonę ne vėliau kaip likus 2 darbo dienoms iki kreipimosi nagrinėjimo termino pabaigos. Jeigu šio straipsnio 3 dalies 2 punkte nurodyta institucija per 15 darbo dienų, o esant sprendimui dėl šio termino pratęsimo – per 30 darbo dienų nepateikia informacijos, kad yra su asmeniu susijusių šio straipsnio 2 dalies 5–9 punktuose nurodytų aplinkybių, laikoma, kad tokių aplinkybių nėra. Šio straipsnio 3 dalies 2 punkte nurodytos institucijos informacija turi būti pateikta ne anksčiau kaip prieš 60 kalendorinių dienų iki sprendimo dėl asmens reputacijos patikrinimo priėmimo dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-567](../../pakeitimai/2025/XV-567.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20651
 
 7. Šio straipsnio 4, 5 ir 6 dalyse minimuose prašymuose turi būti nurodytas asmens vardas, pavardė ir asmens kodas arba kitokie asmens identifikavimo duomenys (gimimo data, asmens tapatybės dokumento identifikacinis numeris), jeigu asmuo neturi asmens kodo, asmens pilietybė bei valstybės, kuriose asmuo gavo leidimą gyventi, jeigu asmuo tokį leidimą turi, ir gyvenamųjų vietų ne Lietuvos Respublikoje, kuriose asmuo per pastaruosius 5 metus nuolat gyveno 6 mėnesius ar ilgiau, adresai, taip pat dėl kurių šio straipsnio 2 dalyje nurodytų aplinkybių buvimo ar nebuvimo prašoma pateikti pažymą.
 
 8. Kai išsamus asmens reputacijos patikrinimas buvo atliktas pagal šio įstatymo 41 straipsnio 7 dalį asmeniui išduodant oro uosto pažymėjimą, kuriuo suteikiama teisė asmeniui nelydimam patekti į Lietuvos Respublikos oro uosto riboto patekimo zoną, vežėjai ir aviacijos saugumo priemones taikantys subjektai gali neatlikti išsamaus asmens reputacijos patikrinimo pagal šio įstatymo 41 straipsnio 3 dalį, o oro navigacijos paslaugas teikiančios įmonės ir Agentūra – pagal šio įstatymo 41 straipsnio 7 dalį, jeigu vežėjai, aviacijos saugumo priemones taikantys subjektai, oro navigacijos paslaugas teikiančios įmonės ar Agentūra turi dokumentus ir duomenis, kurių pagrindu buvo atliktas išsamus asmens reputacijos patikrinimas pagal šio įstatymo 41 straipsnio 7 dalį asmeniui išduodant oro uosto pažymėjimą, arba jie yra automatizuotos sistemos, kurią naudojant atliekamas išsamus asmens reputacijos patikrinimas, naudotojai ir turi galimybę įsitikinti, kad jau yra atliktas išsamus asmens reputacijos patikrinimas ir jis atitinka šio patikrinimo reikalavimus.
 
-9. Kai tikrinami asmenys yra užsienio valstybės piliečiai arba asmenys be pilietybės, taip pat Lietuvos Respublikos piliečiai, kurių nuolatinė gyvenamoji vieta yra ne Lietuvos Respublikoje arba kurie per pastaruosius 5 metus ilgiau kaip 6 mėnesius gyveno užsienyje, informaciją dėl šio straipsnio 2 dalies 1, 2 ir 3 punktuose nurodytų aplinkybių ir ją patvirtinančius dokumentus, išduotus asmens pilietybės šalies arba asmens be pilietybės, taip pat Lietuvos Respublikos piliečio, kurio nuolatinė gyvenamoji vieta yra ne Lietuvos Respublikoje, atveju – asmens gyvenamosios šalies kompetentingų institucijų, pateikia patys tikrinami asmenys juos į pareigas skiriančiam subjektui. Šioje dalyje nurodyti dokumentai turi būti išduoti ne anksčiau kaip prieš 90 kalendorinių dienų iki sprendimo dėl asmens reputacijos patikrinimo priėmimo dienos. Ši dalis netaikoma Lietuvos Respublikos piliečiams, kurių nuolatinė gyvenamoji vieta yra Europos Sąjungos valstybėje narėje ar Jungtinėje Karalystėje arba kurie per pastaruosius 5 metus ilgiau kaip 6 mėnesius gyveno Europos Sąjungos valstybėje narėje ar Jungtinėje Karalystėje.
+9. Kai tikrinami asmenys yra užsienio valstybės piliečiai arba asmenys be pilietybės, taip pat Lietuvos Respublikos piliečiai, kurių nuolatinė gyvenamoji vieta yra ne Lietuvos Respublikoje, informaciją dėl šio straipsnio 2 dalies 1, 2 ir 3 punktuose nurodytų aplinkybių ir ją patvirtinančius dokumentus, išduotus asmens pilietybės šalies arba asmens be pilietybės, taip pat Lietuvos Respublikos piliečio, kurio nuolatinė gyvenamoji vieta yra ne Lietuvos Respublikoje, atveju – asmens gyvenamosios šalies kompetentingų institucijų, pateikia patys tikrinami asmenys juos į pareigas skiriančiam subjektui iš visų valstybių, kuriose asmuo nuolat gyveno ilgiau kaip 6 mėnesius per pastaruosius 5 metus. Šioje dalyje nurodyti dokumentai turi būti išduoti ne anksčiau kaip prieš 90 kalendorinių dienų iki sprendimo dėl asmens reputacijos patikrinimo priėmimo dienos. Ši dalis netaikoma Lietuvos Respublikos piliečiams, kurių nuolatinė gyvenamoji vieta yra Europos Sąjungos valstybėje narėje ar Jungtinėje Karalystėje arba kurie per pastaruosius 5 metus ilgiau kaip 6 mėnesius gyveno Europos Sąjungos valstybėje narėje ar Jungtinėje Karalystėje.
+Straipsnio dalies pakeitimai:
+[Nr. XV-567](../../pakeitimai/2025/XV-567.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20651
 
 10. Vežėjai ir aviacijos saugumo priemones taikantys subjektai turi teisę rašytinio susitarimo pagrindu pavesti atlikti jų vardu vieni kitų išsamų asmens reputacijos patikrinimą. Išsamų asmens reputacijos patikrinimą vykdyti savo vardu pavedę vežėjai ir aviacijos saugumo priemones taikantys subjektai lieka atsakingi už tinkamą išsamų asmens reputacijos patikrinimą ir privalo tikrinti šio pavedimo įgyvendinimą saugumo programoje numatytos vidaus kokybės kontrolės metu.
 
-11. Oro uostą valdanti įmonė išsamų asmens reputacijos patikrinimą atlieka pakartotinai ne vėliau kaip po 12 mėnesių nuo paskutinės šio straipsnio 3 dalyje nurodytų institucijų informacijos dėl šio straipsnio 2 dalyje nurodytų aplinkybių gavimo dienos. Vežėjai, aviacijos saugumo priemones taikantys subjektai, taip pat oro navigacijos paslaugas teikiančios įmonės ir Agentūra išsamų asmens reputacijos patikrinimą atlieka pakartotinai ne vėliau kaip po 12 mėnesių nuo informacijos dėl šio straipsnio 2 dalies 1–4 punktuose nurodytų aplinkybių iš šio straipsnio 3 dalies 1 punkte nurodytos institucijos gavimo dienos ar nuo šio straipsnio 5 dalyje nurodytos LTSA pažymos dėl asmens reputacijos pateikimo dienos, priklausomai nuo to, kuri informacija pateikta vėliau. Asmuo gali būti papildomai tikrinamas ir nepasibaigus 12 mėnesių terminui, jeigu oro uostą valdanti įmonė, oro navigacijos paslaugas teikiančios įmonės, vežėjai, aviacijos saugumo priemones taikantys subjektai ar Agentūra gauna duomenų, kad galėjo atsirasti šio straipsnio 2 dalies 1–9 punktuose nurodytų aplinkybių.
+11. Oro uostą valdanti įmonė išsamų asmens reputacijos patikrinimą atlieka pakartotinai ne vėliau kaip po 12 mėnesių nuo paskutinės šio straipsnio 3 dalyje nurodytų institucijų informacijos dėl šio straipsnio 2 dalyje nurodytų aplinkybių gavimo dienos. Vežėjai, aviacijos saugumo priemones taikantys subjektai, taip pat oro navigacijos paslaugas teikiančios įmonės ir Agentūra išsamų asmens reputacijos patikrinimą atlieka pakartotinai ne vėliau kaip po 12 mėnesių nuo informacijos dėl šio straipsnio 2 dalies 1–4 punktuose nurodytų aplinkybių iš šio straipsnio 3 dalies 1 punkte nurodytos institucijos gavimo dienos ar nuo šio straipsnio 5 dalyje nurodytos LTSA pažymos dėl asmens reputacijos pateikimo dienos, priklausomai nuo to, kuri informacija pateikiama vėliau. Asmuo gali būti papildomai tikrinamas ir nepasibaigus 12 mėnesių terminui, jeigu oro uostą valdanti įmonė, oro navigacijos paslaugas teikiančios įmonės, vežėjai, aviacijos saugumo priemones taikantys subjektai ar Agentūra gauna duomenų, kad galėjo atsirasti šio straipsnio 2 dalies 1–10 punktuose nurodytų aplinkybių.
+Straipsnio dalies pakeitimai:
+[Nr. XV-567](../../pakeitimai/2025/XV-567.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20651
 
 12. Standartinis asmens reputacijos patikrinimas atliekamas pakartotinai ne vėliau kaip po 3 metų nuo informacijos dėl šio straipsnio 2 dalies 1–4 punktuose nurodytų aplinkybių gavimo iš šio straipsnio 3 dalies 1 punkte nurodytos institucijos dienos. Asmuo gali būti papildomai tikrinamas ir nepasibaigus 3 metų terminui, jeigu oro uostą valdanti įmonė, vežėjas ar aviacijos saugumo priemones taikantis subjektas gauna duomenų, kad galėjo atsirasti šio straipsnio 2 dalies 1–4 punktuose nurodytų aplinkybių.
 
 13. Oro uostą valdanti įmonė, oro navigacijos paslaugas teikiančios įmonės, vežėjai, aviacijos saugumo priemones taikantys subjektai ir Agentūra šiame straipsnyje nustatyta tvarka pateiktą informaciją gali naudoti tik priimdami sprendimą dėl asmens, pretenduojančio eiti ar einančio pareigas arba norinčio gauti pažymėjimą, tinkamumo ir šiame straipsnyje nustatyta tvarka gautos informacijos apie asmenį negali perduoti ar kitaip atskleisti tretiesiems asmenims, išskyrus teisės aktuose nustatytus atvejus.
 
-14. Oro uostą valdanti įmonė, oro navigacijos paslaugas teikiančios įmonės, vežėjai, aviacijos saugumo priemones taikantys subjektai, Agentūra ir institucijos bei įstaigos privalo užtikrinti, kad tikrinamo asmens duomenys, gauti šiame straipsnyje nustatyta tvarka, būtų tvarkomi vadovaujantis 2016 m. balandžio 27 d. Europos Parlamento ir Tarybos reglamentu (ES) 2016/679 dėl fizinių asmenų apsaugos tvarkant asmens duomenis ir dėl laisvo tokių duomenų judėjimo ir kuriuo panaikinama Direktyva 95/46/EB (Bendrasis duomenų apsaugos reglamentas) ir Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatymu.
+14. Oro uostą valdanti įmonė, oro navigacijos paslaugas teikiančios įmonės, vežėjai, aviacijos saugumo priemones taikantys subjektai, Agentūra ir institucijos bei įstaigos privalo užtikrinti, kad tikrinamo asmens duomenys, gauti šiame straipsnyje nustatyta tvarka, būtų tvarkomi vadovaujantis Reglamentu (ES) 2016/679 ir Asmens duomenų teisinės apsaugos įstatymu.
+Straipsnio dalies pakeitimai:
+[Nr. XV-567](../../pakeitimai/2025/XV-567.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20651
 
 15. Šiame straipsnyje nurodyti dokumentai saugomi Lietuvos Respublikos dokumentų ir archyvų įstatymo ir Lietuvos vyriausiojo archyvaro nustatyta tvarka.
 
@@ -1248,9 +1334,11 @@ Straipsnio dalies pakeitimai:
 
 5. Teikiant oro navigacijos paslaugas, išlaidomis pripažįstamos ir išlaidos, patirtos dėl tarptautinių susitarimų civilinės aviacijos srityje.
 
-6. Rinkliavų už bendras informacijos paslaugas dydžius nustato vienintelis bendros informacijos paslaugos teikėjas. Šios rinkliavos turi būti ekonomiškai pagrįstos – padengti paslaugos sąnaudas ir užtikrinti reikiamą paslaugos kokybę ir saugą, į paslaugos savikainą negali būti įtraukiamos su paslaugos teikimu nesusijusios sąnaudos. Rinkliavų už bendras informacijos paslaugas dydžių nustatymo tvarką nustato LTSA. Vienintelio bendrų informacijos paslaugų teikėjo nustatomų rinkliavų dydžių atitikties ekonominiam pagrįstumui, paslaugos kokybei ir saugai priežiūrą atlieka Agentūra.
+6. Rinkliavų už bendras informacijos paslaugas įkainius nustato vienintelis bendrų informacijos paslaugų teikėjas, vadovaudamasis Reglamento (ES) 2024/2803 12 straipsnio 3 dalies ir LTSA nustatytos rinkliavų už bendras informacijos paslaugas įkainių ir dydžių nustatymo tvarkos nuostatomis po to, kai Agentūra atlieka šių įkainių atitikties ekonominiam pagrįstumui, paslaugos kokybei ir saugai vertinimą ir jiems pritaria. Vienintelis bendrų informacijos paslaugų teikėjas savo interneto svetainėje paskelbia rinkliavų už bendras informacijos paslaugas įkainius. Taikydamas nustatytus įkainius, vienintelis bendrų informacijos paslaugų teikėjas apskaičiuoja rinkliavų už bendras informacijos paslaugas dydžius sistemos  „U-space“ paslaugų teikėjams.
 Papildyta straipsnio dalimi:
 [Nr. XIV-1911](../../pakeitimai/2023/XIV-1911.md), 2023-04-27, paskelbta TAR 2023-05-05, i. k. 2023-08615
+Straipsnio dalies pakeitimai:
+[Nr. XV-567](../../pakeitimai/2025/XV-567.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20651
 
 51 straipsnis. Draudimas
 
@@ -1717,3 +1805,8 @@ Lietuvos Respublikos aviacijos įstatymo Nr. VIII-2066 2, 18 ir 35 straipsnių p
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-567](../../pakeitimai/2025/XV-567.md), 2025-11-20, paskelbta TAR 2025-12-04, i. k. 2025-20651
 Lietuvos Respublikos aviacijos įstatymo Nr. VIII-2066 2, 6, 16, 17, 19, 24, 27, 35, 41, 41-1, 50 straipsnių, III skyriaus dešimtojo skirsnio pavadinimo ir 3 priedo pakeitimo ir Įstatymo papildymo 19-2, 19-3, 31-2, 53-1, 53-2 straipsniais įstatymas
+
+36.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-692](../../pakeitimai/2025/XV-567--2026-01-01.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22983
+Lietuvos Respublikos aviacijos įstatymo Nr. VIII-2066 24 straipsnio pakeitimo įstatymas
