@@ -220,7 +220,7 @@ VALSTYBĖS PAREIGŪNŲ PAREIGINĖS ALGOS KOEFICIENTAI
 
  20.
  Lietuvos kultūros tarybos pirmininkas
- 2,4
+ 3,1
 
  201.
  Lietuvos gyventojų genocido ir rezistencijos tyrimo centro generalinis direktorius
@@ -244,6 +244,7 @@ Priedo pakeitimai:
 [Nr. XIV-2345](../../pakeitimai/2023/XIV-2012.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25600
 [Nr. XIV-2411](../../pakeitimai/2023/XIV-2012.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25929
 [Nr. XIV-3040](../../pakeitimai/2024/XIV-3040.md), 2024-10-17, paskelbta TAR 2024-10-24, i. k. 2024-18437
+[Nr. XV-592](../../pakeitimai/2025/XV-592.md), 2025-11-27, paskelbta TAR 2025-12-02, i. k. 2025-20535
 
 Pakeitimai:
 
@@ -651,3 +652,8 @@ Lietuvos Respublikos valstybės politikų ir valstybės pareigūnų darbo apmok�
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-3040](../../pakeitimai/2024/XIV-3040.md), 2024-10-17, paskelbta TAR 2024-10-24, i. k. 2024-18437
 Lietuvos Respublikos valstybės pareigūnų darbo užmokesčio įstatymo Nr. VIII-1904 2 straipsnio ir priedo pakeitimo įstatymas
+
+24.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-592](../../pakeitimai/2025/XV-592.md), 2025-11-27, paskelbta TAR 2025-12-02, i. k. 2025-20535
+Lietuvos Respublikos valstybės pareigūnų darbo užmokesčio įstatymo Nr. VIII-1904 priedo pakeitimo įstatymas
