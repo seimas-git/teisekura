@@ -50,7 +50,9 @@ NEDARBO DRAUDIMO IŠMOKA
 
 1) iki bedarbio statuso įgijimo dienos turi ne mažesnį kaip 12 mėnesių nedarbo draudimo stažą per paskutinius 30 mėnesių;
 
-2) baigė privalomąją pradinę karo tarnybą ar alternatyviąją krašto apsaugos tarnybą arba buvo paleisti iš nuolatinės privalomosios pradinės karo tarnybos, kurios metu įgijo pagrindinį karinį parengtumą.
+2) baigė privalomąją pradinę karo tarnybą ar alternatyviąją krašto apsaugos tarnybą arba buvo paleisti iš privalomosios pradinės karo tarnybos, kurios metu įgijo pagrindinį karinį parengtumą.
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2739](../../pakeitimai/2024/XIV-2739.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11576
 
 2. Šio straipsnio 1 dalies 2 punkte nurodyti bedarbiai turi teisę gauti nedarbo draudimo išmoką, kai jie įgyja bedarbio statusą ne vėliau kaip per 6 kalendorinius mėnesius po paleidimo iš privalomosios pradinės karo tarnybos ar alternatyviosios krašto apsaugos tarnybos.
 
@@ -487,3 +489,8 @@ Lietuvos Respublikos nedarbo socialinio draudimo įstatymo Nr. IX-1904 19 straip
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2659](../../pakeitimai/2024/XIV-2659.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09700
 Lietuvos Respublikos nedarbo socialinio draudimo įstatymo Nr. IX-1904 7 ir 15 straipsnių pakeitimo įstatymas
+
+19.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2739](../../pakeitimai/2024/XIV-2739.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11576
+Lietuvos Respublikos nedarbo socialinio draudimo įstatymo Nr. IX-1904 5 straipsnio pakeitimo įstatymas
