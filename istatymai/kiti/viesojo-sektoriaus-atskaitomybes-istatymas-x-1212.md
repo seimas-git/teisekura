@@ -21,11 +21,10 @@ BENDROSIOS NUOSTATOS
 
 3. Šis įstatymas taikomas viešojo sektoriaus subjektams, jų grupėms, tarp jų valstybei ir savivaldybėms.
 
-4. Šio įstatymo 4 straipsnio 5 dalis ir 17 straipsnio 2 dalis taikomos valstybės valdomoms įmonėms, savivaldybių valdomoms įmonėms ir kitiems juridiniams asmenims, kurių dalyviai yra viešojo sektoriaus subjektai.
-1 straipsnio 4 dalies redakcija nuo 2026-01-01:
-4. Šio įstatymo 4 straipsnio 5 dalis ir 17 straipsnio 2 dalis taikomos valstybės valdomoms įmonėms, savivaldybių valdomoms įmonėms ir kitiems juridiniams asmenims, kurių dalyviai yra viešojo sektoriaus subjektai. Šio įstatymo 17 straipsnio 5 dalies 3 punktas taikomas valstybės kontroliuojamiems pelno siekiantiems subjektams ir savivaldybės kontroliuojamiems pelno siekiantiems subjektams.
+4. Šio įstatymo 4 straipsnio 5 dalis ir 17 straipsnio 2 dalis taikomos valstybės valdomoms įmonėms, savivaldybių valdomoms įmonėms ir kitiems juridiniams asmenims, kurių dalyviai yra viešojo sektoriaus subjektai. Šio įstatymo 2 straipsnio 15 dalis, 13 straipsnio 2 dalis, 14 straipsnio 5 dalis, 15 straipsnio 2 dalis, 18 straipsnio 2 dalis ir 20 straipsnis taikomi valstybės valdomoms įmonėms, jeigu jos kitais įstatymais, kuriais įsteigti fondai, paskirtos fondų valdytojais. Šio įstatymo 17 straipsnio 5 dalies 3 punktas taikomas valstybės kontroliuojamiems pelno siekiantiems subjektams ir savivaldybės kontroliuojamiems pelno siekiantiems subjektams.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-840](../../pakeitimai/2021/XIII-3308.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27732
+[Nr. XV-379](../../pakeitimai/2025/XV-379.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12034
 
 5. Išteklių fondų tvarkytojai, Lietuvos Respublikos investicijų įstatyme nurodytų fondų fondų arba finansinių priemonių, kai fondų fondas nesteigiamas, (toliau – fondų fondai) valdytojai, kurie nėra viešojo sektoriaus subjektai, tvarkydami išteklių fondo, fondų fondo apskaitą, turi tokias pačias pareigas pagal šį įstatymą kaip išteklių fondų tvarkytojai, fondų fondų valdytojai, kurie yra viešojo sektoriaus subjektai. Jeigu fondų fondų valdytojos yra tarptautinės finansų institucijos, fondų fondų valdytojų pareigas pagal šį įstatymą turi viešojo sektoriaus subjektai, iš kurių asignavimų pervedami piniginiai įnašai į fondų fondą.
 
@@ -47,9 +46,11 @@ Papildyta straipsnio dalimi:
 
 5. Išlaidų sąmata – dokumentas, kuriame pagal ekonominę ir funkcinę klasifikacijas nurodomos tam tikrai viešojo sektoriaus subjekto funkcijai atlikti planuojamos išlaidos.
 
-6. Išteklių fondas – valstybės iždas, savivaldybės iždas, valstybės socialiniai fondai, Privalomojo sveikatos draudimo fondas, Rezervinis (stabilizavimo) fondas, Pensijų anuitetų fondas, Valstybės gynybos fondas, taip pat pagal atskirą įstatymą arba savivaldybės tarybos sprendimu įsteigtas fondas ar atidaryta mokėjimo sąskaita, jeigu jis (ji) atitinka visus šiuos kriterijus:
+6. Išteklių fondas – valstybės iždas, savivaldybės iždas, valstybės socialiniai fondai, Privalomojo sveikatos draudimo fondas, Rezervinis (stabilizavimo) fondas, Pensijų anuitetų fondas, Valstybės gynybos fondas, Valstybinis kelių fondas, taip pat pagal atskirą įstatymą arba savivaldybės tarybos sprendimu įsteigtas fondas ar atidaryta mokėjimo sąskaita, jeigu jis (ji) atitinka visus šiuos kriterijus:
+
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2771](../../pakeitimai/2024/XIV-2771.md), 2024-06-20, paskelbta TAR 2024-06-28, i. k. 2024-12071
+[Nr. XV-379](../../pakeitimai/2025/XV-379.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12034
 
 1) įsteigtas (atidaryta) tam tikroms valstybės arba savivaldybės funkcijoms atlikti ir įsipareigojimams vykdyti;
 
@@ -95,7 +96,9 @@ Straipsnio dalies pakeitimai:
 
 6) juridinis asmuo, kurio savininkai arba dalyviai yra šios dalies 1–5 punktuose nurodyti asmenys.
 
-15. Už ataskaitų parengimą atsakingas asmuo – viešojo sektoriaus subjekto darbuotojas, kuriam pavesta parengti ataskaitas, arba centralizuotos apskaitos įstaigos vadovas ar jo pavedimu kitas vadovaujamas pareigas einantis asmuo, jeigu už ataskaitų parengimą atsakingu viešojo sektoriaus subjektu yra paskirta centralizuotos apskaitos įstaiga.
+15. Už ataskaitų parengimą atsakingas asmuo – viešojo sektoriaus subjekto arba kituose įstatymuose, kuriais įsteigti fondai, nurodyto subjekto darbuotojas, kuriam pavesta parengti ataskaitas, arba centralizuotos apskaitos įstaigos vadovas ar jo pavedimu kitas vadovaujamas pareigas einantis asmuo, jeigu už ataskaitų parengimą atsakingu viešojo sektoriaus subjektu yra paskirta centralizuotos apskaitos įstaiga.
+Straipsnio dalies pakeitimai:
+[Nr. XV-379](../../pakeitimai/2025/XV-379.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12034
 
 16. Valstybės kontroliuojami pelno siekiantys subjektai – valstybės valdomos įmonės, pagal Reglamento (ES) Nr. 549/2013 nuostatas priskiriamos prie centrinės valdžios sektoriaus ir Oficialiosios statistikos įstatyme nustatytame oficialiosios statistikos portale nurodytos kaip priklausančios valdžios instituciniam sektoriui.
 
@@ -143,8 +146,6 @@ Straipsnio punkto pakeitimai:
 
 3) už viešojo sektoriaus subjektų grupės finansinių ataskaitų rinkinių parengimą ir pasirašymą atsakingas subjektas (subjektai).
 
-29. Viešojo sektoriaus subjektų grupės ataskaitų rinkinys – viešojo sektoriaus subjektų grupę sudarančių subjektų ataskaitų rinkiniai, kurių duomenys konsoliduojami į vieną ataskaitų rinkinį ir teikiami kaip vieno viešojo sektoriaus subjekto ataskaitų rinkinys.
-2 straipsnio 29 dalies redakcija nuo 2026-01-01:
 29. Viešojo sektoriaus subjektų grupės ataskaitų rinkinys – viešojo sektoriaus subjektų grupę sudarančių viešojo sektoriaus subjektų ir valstybės kontroliuojamų pelno siekiančių subjektų arba savivaldybės kontroliuojamų pelno siekiančių subjektų ataskaitų rinkiniai, kurių duomenys konsoliduoti į vieną ataskaitų rinkinį ir teikiami kaip vieno viešojo sektoriaus subjekto ataskaitų rinkinys.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-840](../../pakeitimai/2021/XIII-3308.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27732
@@ -232,31 +233,20 @@ Straipsnio dalies pakeitimai:
 
 1. Kiekviena viešojo sektoriaus subjektų grupė atsiskaito už savo veiklą teikdama ataskaitas.
 
-2. Viešojo sektoriaus subjektų grupę, kai rengiamas valstybės metinių ataskaitų rinkinys, sudaro visi valstybės viešojo sektoriaus subjektai.
-
-3. Viešojo sektoriaus subjektų grupę, kurios ataskaitų rinkinio duomenys įtraukiami į valstybės metinių ataskaitų rinkinį, sudaro:
-
-1) ministerijos su ministrams pavestose valdymo srityse veikiančiais viešojo sektoriaus subjektais, išskyrus ministrams neatskaitingus viešojo sektoriaus subjektus, taip pat kiti valstybės viešojo sektoriaus subjektai su jiems atskaitingais viešojo sektoriaus subjektais, kai rengiamas viešojo sektoriaus subjektų grupės finansinių ataskaitų rinkinys ir viešojo sektoriaus subjektų grupės veiklos ataskaita (toliau – grupės veiklos ataskaita);
-
-2) valstybės viešojo sektoriaus subjektas, kurio vadovas yra asignavimų valdytojas, ir viešojo sektoriaus subjektai, kuriems tas asignavimų valdytojas paskirsto asignavimus, kai rengiamas viešojo sektoriaus subjektų grupės biudžeto vykdymo ataskaitų rinkinys.
-
-4. Viešojo sektoriaus subjektų grupę, kai rengiamas savivaldybės metinių ataskaitų rinkinys, sudaro visi savivaldybės viešojo sektoriaus subjektai.
-
-5. Viešojo sektoriaus subjektų grupę Valstybinio socialinio draudimo fondo metinių ataskaitų rinkiniui parengti sudaro Valstybinio socialinio draudimo fondo administravimo įstaigos, Valstybinio socialinio draudimo fondas, Valstybinio socialinio draudimo fondo administravimo įstaigų kontroliuojami viešojo sektoriaus subjektai.
-
-6. Viešojo sektoriaus subjektų grupę Privalomojo sveikatos draudimo fondo metinių ataskaitų rinkiniui parengti sudaro Privalomojo sveikatos draudimo fondo administravimo įstaigos, Privalomojo sveikatos draudimo fondas, Privalomojo sveikatos draudimo fondo administravimo įstaigų kontroliuojami viešojo sektoriaus subjektai.
-
-7. Lietuvos Respublikos Vyriausybė arba jos įgaliota institucija, atsižvelgdama į šio straipsnio 2–6 dalių nuostatas, iki kiekvienų metų gruodžio 31 dienos patvirtina tų finansinių metų viešojo sektoriaus subjektų finansinių ataskaitų konsolidavimo schemą.
-5 straipsnio redakcija nuo 2026-01-01:
-5 straipsnis. Viešojo sektoriaus subjektų grupės
-1. Kiekviena viešojo sektoriaus subjektų grupė atsiskaito už savo veiklą teikdama ataskaitas.
 2. Viešojo sektoriaus subjektų grupę, kai rengiamas valstybės metinių ataskaitų rinkinys, sudaro valstybės viešojo sektoriaus subjektai ir valstybės kontroliuojami pelno siekiantys subjektai.
+
 3. Viešojo sektoriaus subjektų grupę, kurios ataskaitų rinkinių duomenys įtraukiami į valstybės metinių ataskaitų rinkinį, sudaro:
+
 1) ministerijos su ministrams pavestose valdymo srityse veikiančiais viešojo sektoriaus subjektais, išskyrus ministrams neatskaitingus viešojo sektoriaus subjektus, ir ministrams pavestose valdymo srityse veikiančiais valstybės kontroliuojamais pelno siekiančiais subjektais, taip pat kiti valstybės viešojo sektoriaus subjektai su jiems atskaitingais viešojo sektoriaus subjektais, kai rengiamas viešojo sektoriaus subjektų grupės finansinių ataskaitų rinkinys ir viešojo sektoriaus subjektų grupės veiklos ataskaita (toliau – grupės veiklos ataskaita);
+
 2) valstybės viešojo sektoriaus subjektas, kurio vadovas yra asignavimų valdytojas, ir viešojo sektoriaus subjektai, kuriems tas asignavimų valdytojas paskirsto asignavimus, kai rengiamas viešojo sektoriaus subjektų grupės biudžeto vykdymo ataskaitų rinkinys.
+
 4. Viešojo sektoriaus subjektų grupę, kai rengiamas savivaldybės metinių ataskaitų rinkinys, sudaro savivaldybės viešojo sektoriaus subjektai ir savivaldybės kontroliuojami pelno siekiantys subjektai.
+
 5. Viešojo sektoriaus subjektų grupę Valstybinio socialinio draudimo fondo metinių ataskaitų rinkiniui parengti sudaro Valstybinio socialinio draudimo fondo administravimo įstaigos, Valstybinio socialinio draudimo fondas, Valstybinio socialinio draudimo fondo administravimo įstaigų kontroliuojami viešojo sektoriaus subjektai.
+
 6. Viešojo sektoriaus subjektų grupę Privalomojo sveikatos draudimo fondo metinių ataskaitų rinkiniui parengti sudaro Privalomojo sveikatos draudimo fondo administravimo įstaigos, Privalomojo sveikatos draudimo fondas, Privalomojo sveikatos draudimo fondo administravimo įstaigų kontroliuojami viešojo sektoriaus subjektai.
+
 7. Lietuvos Respublikos Vyriausybė arba jos įgaliota institucija, atsižvelgdama į šio straipsnio 2–6 dalių nuostatas, iki kiekvienų metų gruodžio 31 dienos patvirtina tų finansinių metų viešojo sektoriaus subjektų finansinių ataskaitų konsolidavimo schemą.
 
 Straipsnio pakeitimai:
@@ -416,7 +406,9 @@ Straipsnio dalies pakeitimai:
 
 1. Jeigu yra priimtas sprendimas reorganizuoti viešojo sektoriaus subjektą, tas viešojo sektoriaus subjektas turi parengti reorganizavimo pabaigos finansinę ataskaitą pagal paskutinės viešojo sektoriaus subjekto veiklos dienos iki reorganizavimo pabaigos dienos duomenis. Pagal paskutinės viešojo sektoriaus subjekto veiklos dienos duomenis viešojo sektoriaus subjektas turi pateikti finansinius duomenis į VSAKI sistemą.
 
-2. Jeigu yra priimtas sprendimas likviduoti viešojo sektoriaus subjektą, tas viešojo sektoriaus subjektas turi parengti likvidavimo pabaigos finansinę ataskaitą pagal paskutinės viešojo sektoriaus subjekto veiklos dienos iki likvidavimo pabaigos dienos duomenis. Pagal paskutinės viešojo sektoriaus subjekto veiklos dienos duomenis viešojo sektoriaus subjektas turi pateikti finansinius duomenis į VSAKI sistemą.
+2. Jeigu yra priimtas sprendimas likviduoti viešojo sektoriaus subjektą, tas viešojo sektoriaus subjektas arba kituose įstatymuose, kuriais įsteigti fondai, nurodytas subjektas turi parengti likvidavimo pabaigos finansinę ataskaitą pagal paskutinės viešojo sektoriaus subjekto veiklos dienos iki likvidavimo pabaigos dienos duomenis. Pagal paskutinės viešojo sektoriaus subjekto veiklos dienos duomenis viešojo sektoriaus subjektas arba kituose įstatymuose, kuriais įsteigti fondai, nurodytas subjektas turi pateikti finansinius duomenis į VSAKI sistemą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-379](../../pakeitimai/2025/XV-379.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12034
 
 3. Reorganizavimo pabaigos finansinei ataskaitai ir likvidavimo pabaigos finansinei ataskaitai ir jose teikiamai finansinei informacijai taikomi šio įstatymo 3 straipsnyje nustatyti reikalavimai. Šių ataskaitų turinys detalizuojamas VSAFAS.
 
@@ -436,7 +428,9 @@ ATASKAITŲ RINKINIŲ RENGIMAS, PASIRAŠYMAS, AUDITAS, TEIKIMAS, SKELBIMAS
 
 4. Valstybinė ligonių kasa prie Sveikatos apsaugos ministerijos rengia Privalomojo sveikatos draudimo fondo metinių ataskaitų rinkinį.
 
-5. Kito, negu nurodytas šio straipsnio 3 ir 4 dalyse, išteklių fondo metinių ataskaitų rinkinį rengia išteklių fondą administruojantis viešojo sektoriaus subjektas, mokesčių fondo – mokesčių administratorius, o fondų fondo – fondų fondo valdytojas arba, jeigu fondų fondo valdytoja yra tarptautinė finansų institucija, ‒ viešojo sektoriaus subjektas, iš kurių asignavimų pervedami piniginiai įnašai į fondų fondą.
+5. Kito, negu nurodytas šio straipsnio 3 ir 4 dalyse, išteklių fondo metinių ataskaitų rinkinį rengia išteklių fondą administruojantis viešojo sektoriaus subjektas arba kituose įstatymuose, kuriais įsteigti fondai, nurodytas subjektas, mokesčių fondo – mokesčių administratorius, o fondų fondo – fondų fondo valdytojas arba, jeigu fondų fondo valdytoja yra tarptautinė finansų institucija, ‒ viešojo sektoriaus subjektas, iš kurių asignavimų pervedami piniginiai įnašai į fondų fondą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-379](../../pakeitimai/2025/XV-379.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12034
 
 6. Viešojo sektoriaus subjekto ataskaitas rengia už ataskaitų parengimą atsakingas asmuo. Kai viešojo sektoriaus subjekto apskaita tvarkoma centralizuotai, ataskaitų rengimo organizavimo tvarką nustato Vyriausybė.
 
@@ -446,7 +440,9 @@ ATASKAITŲ RINKINIŲ RENGIMAS, PASIRAŠYMAS, AUDITAS, TEIKIMAS, SKELBIMAS
 
 1. Ataskaitų rinkinį sudarančių ataskaitų pasirašymas reiškia jose esančios finansinės ir nefinansinės informacijos patvirtinimą.
 
-2. Viešojo sektoriaus subjektų ataskaitų rinkinio ataskaitas pasirašo viešojo sektoriaus subjekto vadovas arba jo įgaliotas asmuo, fondų ataskaitas – viešojo sektoriaus subjekto, rengiančio fondo metinių ataskaitų rinkinį, vadovas arba jo įgaliotas asmuo. Šioje dalyje nurodytas ataskaitas taip pat pasirašo už ataskaitų parengimą atsakingas asmuo.
+2. Viešojo sektoriaus subjektų ataskaitų rinkinio ataskaitas pasirašo viešojo sektoriaus subjekto vadovas arba jo įgaliotas asmuo, fondų ataskaitas – viešojo sektoriaus subjekto arba kituose įstatymuose, kuriais įsteigti fondai, nurodyto subjekto, rengiančio fondo metinių ataskaitų rinkinį, vadovas arba jo įgaliotas asmuo. Šioje dalyje nurodytas ataskaitas taip pat pasirašo už ataskaitų parengimą atsakingas asmuo.
+Straipsnio dalies pakeitimai:
+[Nr. XV-379](../../pakeitimai/2025/XV-379.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12034
 
 3. Viešojo sektoriaus subjektų grupės ataskaitų rinkinių ataskaitas pasirašo kontroliuojančiojo viešojo sektoriaus subjekto vadovas arba jo įgaliotas asmuo ir už ataskaitų parengimą atsakingas asmuo.
 Straipsnio dalies pakeitimai:
@@ -505,10 +501,7 @@ Straipsnio punkto pakeitimai:
 
 2) valstybės viešojo sektoriaus subjektai – biudžeto vykdymo ataskaitas, savivaldybių administracijos – savivaldybių konsoliduotąsias biudžeto vykdymo ataskaitas;
 
-3) už ataskaitų parengimą atsakingas asmuo – viešojo sektoriaus subjektų, jų grupių metinių finansinių ataskaitų, fondų metinių ataskaitų rinkinių duomenis. Šie duomenys teikiami į VSAKI sistemą ir atliekami grupės ataskaitų rinkiniui parengti reikalingi veiksmai;
-17 straipsnio 5 dalies 3 punkto redakcija nuo 2026-01-01:
 3) už ataskaitų parengimą atsakingas asmuo – viešojo sektoriaus subjektų metinių finansinių ataskaitų, fondų metinių ataskaitų rinkinių duomenis. Šie duomenys teikiami į VSAKI sistemą ir atliekami grupės ataskaitų rinkiniui parengti reikalingi veiksmai. Į VSAKI sistemą savo metinių finansinių ataskaitų duomenis teikia valstybės kontroliuojami pelno siekiantys subjektai, savivaldybės kontroliuojami pelno siekiantys subjektai;
-TAR pastaba. 17 straipsnio 5 dalies 3 punktas taikomas 2026 metų ir vėlesnių ataskaitinių laikotarpių ataskaitų rinkiniams.
 Straipsnio punkto pakeitimai:
 [Nr. XIV-840](../../pakeitimai/2021/XIII-3308.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27732
 
@@ -540,7 +533,9 @@ b) nacionalinį metinių ataskaitų rinkinį;
 
 1. Viešojo sektoriaus subjektas savo metinių ataskaitų rinkinius skelbia savo interneto svetainėje, o jeigu jos neturi, – kontroliuojančiojo viešojo sektoriaus subjekto interneto svetainėje. Tais atvejais, kai atliktas metinių ataskaitų auditas, kartu su audituotomis metinėmis ataskaitomis turi būti skelbiama ir valstybinio audito arba auditoriaus išvada.
 
-2. Fondų metinių ataskaitų rinkinius skelbia juos administruojantys viešojo sektoriaus subjektai savo interneto svetainėse.
+2. Fondų metinių ataskaitų rinkinius skelbia juos administruojantys viešojo sektoriaus subjektai arba kituose įstatymuose, kuriais įsteigti fondai, nurodyti subjektai savo interneto svetainėse.
+Straipsnio dalies pakeitimai:
+[Nr. XV-379](../../pakeitimai/2025/XV-379.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12034
 
 3. Metinių ataskaitų rinkiniai skelbiami ne vėliau kaip per 10 dienų nuo jų pasirašymo, išskyrus šio straipsnio 4 ir 5 dalyse nurodytus atvejus.
 
@@ -563,7 +558,7 @@ ATSAKOMYBĖ UŽ ATASKAITŲ RINKINIŲ PARENGIMĄ, PATEIKIMĄ IR PASKELBIMĄ
 
 1. Asmenys, pažeidę šio įstatymo reikalavimus, atsako Lietuvos Respublikos administracinių nusižengimų kodekso nustatyta tvarka. Valstybės tarnautojai, pažeidę šio įstatymo reikalavimus, atsako ir Lietuvos Respublikos valstybės tarnybos įstatymo, o statutiniai valstybės tarnautojai – ir jų veiklą reglamentuojančių įstatymų nustatyta tvarka.
 
-2. Viešojo sektoriaus subjekto vadovas arba atitinkamai kontroliuojančiojo viešojo sektoriaus subjekto vadovas ar jo įgaliotas asmuo užtikrina:
+2. Viešojo sektoriaus subjekto vadovas arba atitinkamai kontroliuojančiojo viešojo sektoriaus subjekto vadovas ar jo įgaliotas asmuo, arba kituose įstatymuose, kuriais įsteigti fondai, nurodyto subjekto vadovas užtikrina:
 
 1) už ataskaitų parengimą atsakingų asmenų paskyrimą, išskyrus atvejus, kai ataskaitos rengiamos centralizuotai;
 
@@ -573,7 +568,10 @@ ATSAKOMYBĖ UŽ ATASKAITŲ RINKINIŲ PARENGIMĄ, PATEIKIMĄ IR PASKELBIMĄ
 
 4) šiame įstatyme nurodytų ataskaitų rinkinių paskelbimą, kaip nurodyta šio įstatymo 18 straipsnyje.
 
-3. Už ataskaitų parengimą atsakingas asmuo užtikrina finansinių duomenų ir jų paaiškinimų pateikimą į VSAKI sistemą laiku, ataskaitų parengimą ir pateikimą laiku viešojo sektoriaus subjekto arba kontroliuojančiojo viešojo sektoriaus subjekto vadovui.
+3. Už ataskaitų parengimą atsakingas asmuo užtikrina finansinių duomenų ir jų paaiškinimų pateikimą į VSAKI sistemą laiku, ataskaitų parengimą ir pateikimą laiku viešojo sektoriaus subjekto arba kontroliuojančiojo viešojo sektoriaus subjekto vadovui, arba kituose įstatymuose, kuriais įsteigti fondai, nurodyto subjekto vadovui.
+
+Straipsnio pakeitimai:
+[Nr. XV-379](../../pakeitimai/2025/XV-379.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12034
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
@@ -659,14 +657,6 @@ METINIŲ ATASKAITŲ RINKINIŲ PARENGIMO, TEIKIMO IR VALSTYBINIO AUDITO ATLIKIMO 
  Biudžeto vykdymo ataskaitų rinkinys
  Iki kovo 15 d.
  Iki kovo 15 d.
-
- 8.
- Nacionalinis metinių ataskaitų rinkinys
- Iki liepos 31 d.
- Iki spalio 1 d.
- Iki spalio 10 d.
-
- Priedo 8 punkto redakcija  nuo 2026-01-01:
 
  8.
  Nacionalinis metinių ataskaitų rinkinys
@@ -785,3 +775,8 @@ Lietuvos Respublikos viešojo sektoriaus atskaitomybės įstatymo Nr. X-1212 2, 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2771](../../pakeitimai/2024/XIV-2771.md), 2024-06-20, paskelbta TAR 2024-06-28, i. k. 2024-12071
 Lietuvos Respublikos viešojo sektoriaus atskaitomybės įstatymo Nr. X-1212 2 straipsnio pakeitimo įstatymas
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-379](../../pakeitimai/2025/XV-379.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12034
+Lietuvos Respublikos viešojo sektoriaus atskaitomybės įstatymo Nr. X-1212 1, 2, 13, 14, 15, 18 ir 20 straipsnių pakeitimo įstatymas
