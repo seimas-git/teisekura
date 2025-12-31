@@ -31,7 +31,9 @@ Straipsnio pakeitimai:
 
 2 straipsnis. Pagrindinės šio įstatymo sąvokos
 
-1. Depozitoriumas – bankas, turintis teisę Lietuvos Respublikoje ar kitoje Europos ekonominės erdvės valstybėje teikti investicines paslaugas ir turintis buveinę arba padalinį Lietuvos Respublikoje.
+1. Civilinė ir karinė infrastruktūra (toliau – infrastruktūra) – kaip apibrėžiama Lietuvos Respublikos mobilizacijos ir priimančiosios šalies paramos įstatymo 2 straipsnio 2 ir 11 dalyse.
+Straipsnio dalies pakeitimai:
+[Nr. XV-486](../../pakeitimai/2025/XV-486.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17644
 
 2. Dukterinė įmonė – kaip ši sąvoka apibrėžta Lietuvos Respublikos įmonių grupių konsoliduotosios finansinės atskaitomybės įstatyme (toliau – Įmonių grupių konsoliduotosios finansinės atskaitomybės įstatymas).
 
@@ -57,15 +59,30 @@ Straipsnio dalies pakeitimai:
 
 6. Grynieji aktyvai – atitinkamo pensijų fondo pensijų turto vertės ir ilgalaikių bei trumpalaikių finansinių įsipareigojimų (išskyrus įsipareigojimus pensijų fondo dalyviams) skirtumas.
 
-7. Išvestinės finansinės priemonės – Finansinių priemonių rinkų įstatymo 3 straipsnio 15 dalies 1, 2, 3 ir 4 punktuose nurodytos finansinės priemonės, kurių vertė keičiasi priklausomai nuo palūkanų normos, perleidžiamųjų vertybinių popierių kainos, valiutos keitimo kurso arba finansinio indekso.
+61. Investicinė priemonė – finansinė priemonė ar kitas turtas, į kurį gali būti investuojamas pensijų fondų turtas.
+Papildyta straipsnio dalimi:
+[Nr. XV-486](../../pakeitimai/2025/XV-486.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17644
+
+62. Investicinių priemonių portfelis – pensijų fondą sudarančių investicinių priemonių rinkinys.
+Papildyta straipsnio dalimi:
+[Nr. XV-486](../../pakeitimai/2025/XV-486.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17644
+
+7. Išvestinės finansinės priemonės – Finansinių priemonių rinkų įstatymo 3 straipsnio 15 dalies 4–10 punktuose nurodytos finansinės priemonės.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1237](../../pakeitimai/2018/XIII-1237.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09844
+[Nr. XV-486](../../pakeitimai/2025/XV-486.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17644
 
 8. Kontrolė – tiesioginis ir (arba) netiesioginis lemiamas poveikis įmonei, kaip tai apibrėžta Įmonių grupių konsoliduotosios finansinės atskaitomybės įstatyme.
 
+81. Kriptoturtas – kaip apibrėžiama 2023 m. gegužės 31 d. Europos Parlamento ir Tarybos reglamento (ES) 2023/1114 dėl kriptoturto rinkų, kuriuo iš dalies keičiami reglamentai (ES) Nr. 1093/2010 bei (ES) Nr. 1095/2010 ir direktyvos 2013/36/ES bei (ES) 2019/1937, 3 straipsnio 1 dalies 5 punkte.
+Papildyta straipsnio dalimi:
+[Nr. XV-486](../../pakeitimai/2025/XV-486.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17644
+
 9. Nepriekaištingos reputacijos asmenys – kaip ši sąvoka apibrėžta Finansinių priemonių rinkų įstatyme.
 
-10. Papildomo savanoriško pensijų kaupimo veikla (toliau – pensijų kaupimo veikla) – finansinė veikla, kurią sudaro piniginių lėšų pagal pensijų kaupimo sutartis rinkimas, jų investavimas ar reinvestavimas į diversifikuotą finansinių priemonių portfelį ir pensijų išmokų mokėjimas šiame įstatyme ir pensijų fondo taisyklėse nustatytomis sąlygomis kaupime dalyvaujantiems asmenims ir kita su tuo susijusi veikla.
+10. Papildomo savanoriško pensijų kaupimo veikla (toliau – pensijų kaupimo veikla) – finansinė veikla, kurią sudaro lėšų pagal pensijų kaupimo sutartis rinkimas, jų investavimas ar reinvestavimas į diversifikuotą investicinių priemonių portfelį ir pensijų išmokų mokėjimas šiame įstatyme ir pensijų fondo taisyklėse nustatytomis sąlygomis pensijų fondo dalyviams ir kita su tuo susijusi veikla.
+Straipsnio dalies pakeitimai:
+[Nr. XV-486](../../pakeitimai/2025/XV-486.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17644
 
 11. Pensijų anuitetas (toliau – anuitetas) – buvusiam pensijų fondo dalyviui iki gyvos galvos mokama periodinė pensijų išmoka, kurios visa išmokėjimo rizika tenka išmokų mokėtojui – gyvybės draudimo įmonei.
 
@@ -100,8 +117,11 @@ Straipsnio dalies pakeitimai:
 23. Pinigų rinkos priemonės – Finansinių priemonių rinkų įstatyme apibrėžtos pinigų rinkos priemonės, kurių vertę visada galima tiksliai nustatyti.
 
 24. Priežiūros institucija – Lietuvos bankas, šio ir kitų įstatymų nustatyta tvarka atliekantis valdymo įmonių licencijavimo ir veiklos priežiūros funkcijas.
+TAR pastaba. Papildymas 241 dalimi nurodytas įstatyme Nr. XV-486.
 
-241. Rizikos kapitalo, privataus kapitalo ir kitų alternatyvių turto klasių rinka (toliau – alternatyvių turto klasių rinka) – rinka, kurioje investuojama į subjektus, įskaitant kolektyvinio investavimo subjektus, atitinkančius bent vieną iš šių sąlygų:
+242. Rizikos kapitalo, privataus kapitalo ir kitų alternatyvių turto klasių rinka (toliau – alternatyvių turto klasių rinka) – rinka, kurioje investuojama į subjektus, įskaitant kolektyvinio investavimo subjektus, atitinkančius bent vieną iš šių sąlygų:
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-486](../../pakeitimai/2025/XV-486.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17644
 
 1) per juos yra investuota dalis verslo plėtrai skatinti skirtų Europos Sąjungos ir (arba) Lietuvos Respublikos lėšų, kurių panaudojimas administruojamas Europos Sąjungos ir (arba) Lietuvos Respublikos teisės aktų nustatyta tvarka;
 
@@ -116,11 +136,12 @@ Papildyta straipsnio dalimi:
 
 26. Valstybė narė – Europos Sąjungos valstybė narė ar Europos ekonominės erdvės valstybė.
 
-27. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos kolektyvinio investavimo subjektų įstatyme ir Lietuvos Respublikos pensijų kaupimo įstatyme.
+27. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos draudimo įstatyme, Lietuvos Respublikos kolektyvinio investavimo subjektų įstatyme ir Lietuvos Respublikos pensijų kaupimo įstatyme.
 Papildyta straipsnio dalimi:
 [Nr. XIII-1237](../../pakeitimai/2018/XIII-1237.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09844
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2855](../../pakeitimai/2020/XIII-2855.md), 2020-04-21, paskelbta TAR 2020-04-29, i. k. 2020-08969
+[Nr. XV-486](../../pakeitimai/2025/XV-486.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17644
 
 ANTRASIS SKIRSNIS
 VALDYMO ĮMONĖS LICENCIJAVIMAS IR VEIKLA
@@ -151,6 +172,27 @@ Straipsnio dalies pakeitimai:
 
 Be Akcinių bendrovių įstatyme nustatytų bendrovėje privalomų sudaryti valdymo organų, valdymo įmonėje turi būti sudaroma valdyba. Valdymo įmonės vadovų sąvoka ir jų kandidatūrų derinimo su priežiūros institucija tvarka yra nustatyta Kolektyvinio investavimo subjektų įstatyme.
 
+51 straipsnis. Valdymo įmonės pradinis kapitalas ir nuosavos lėšos
+
+1. Valdymo įmonės pradinis kapitalas turi būti ne mažesnis kaip 150 000 eurų, išskyrus šio straipsnio 2 dalyje nurodytą atvejį.
+
+2. Jeigu valdymo įmonė turi teisę valdyti tikslinių pensijų fondų dalyvių grupių pensijų fondus ir pensijų turto išsaugojimo pensijų fondus, jos pradinis kapitalas turi būti ne mažesnis kaip 300 000 eurų.
+
+3. Šio straipsnio 1 ir (arba) 2 dalyse nurodytos valdymo įmonės pradinį kapitalą sudaro Kolektyvinio investavimo subjektų įstatymo 5 straipsnio 3 dalyje nurodytų nuosavų lėšų, kaip jos apibrėžiamos 2013 m. birželio 26 d. Europos Parlamento ir Tarybos reglamento (ES) Nr. 575/2013 dėl prudencinių reikalavimų kredito įstaigoms ir investicinėms įmonėms ir kuriuo iš dalies keičiamas Reglamentas (ES) Nr. 648/2012 4 straipsnio 1 dalies 118 punkte, dalių suma.
+
+4. Šio straipsnio 1 ir (arba) 2 dalyse nurodytų valdymo įmonės nuosavų lėšų suma nuolat turi būti ne mažesnė už didesnį iš šių dydžių:
+
+1) minimalų valdymo įmonės pradinį kapitalą;
+
+2) 1/4 valdymo įmonės praėjusių metų pridėtinių išlaidų sumos. Pridėtinės išlaidos apskaičiuojamos 2019 m. lapkričio 27 d. Europos Parlamento ir Tarybos reglamento (ES) 2019/2033 dėl riziką ribojančių reikalavimų investicinėms įmonėms, kuriuo iš dalies keičiami reglamentai (ES) Nr. 1093/2010, (ES) Nr. 575/2013, (ES) Nr. 600/2014 ir (ES) Nr. 806/2014, 13 straipsnyje nustatyta tvarka.
+
+5. Skaičiuojant valdymo įmonės nuosavų lėšų dydį pagal šio straipsnio 4 dalies 2 punktą, nuosavas lėšas sudarantis 2 lygio kapitalas negali būti didesnis kaip 1/3 1 lygio kapitalo. 1 lygio kapitalas ir 2 lygio kapitalas suprantami taip, kaip apibrėžiami atitinkamai Reglamento (ES) Nr. 575/2013 25 ir 71 straipsniuose.
+
+6. Jeigu šio straipsnio 1 ir (arba) 2 dalyse nurodytos valdymo įmonės valdomų visų pensijų fondų bendra turto vertė viršija 250 000 000 eurų, valdymo įmonė privalo turėti papildomą nuosavų lėšų sumą, kaip tai nurodyta Kolektyvinio investavimo subjektų įstatymo 5 straipsnio  6–8 dalyse.
+
+Papildyta straipsniu:
+[Nr. XV-486](../../pakeitimai/2025/XV-486.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17644
+
 6 straipsnis. Valdymo įmonės veiklos reikalavimai
 
 1. Valdymo įmonė privalo:
@@ -167,18 +209,20 @@ Be Akcinių bendrovių įstatyme nustatytų bendrovėje privalomų sudaryti vald
 
 6) užtikrinti, kad jos valdymo procedūros ir buhalterinių įrašų bei apskaitos sistemos būtų patikimos ir kad iš jų būtų galima sužinoti visų sandorių šalis, turinį, laiką ir vietą, nustatyti, ar turtas investuojamas laikantis numatytų sąlygų ir teisės aktų;
 
-7) atlikti vidaus kontrolę, kontroliuoti savo vadovų ir darbuotojų sudaromus finansinių priemonių sandorius laikantis priežiūros institucijos nustatytos vidaus kontrolės vykdymo tvarkos;
+7) atlikti vidaus kontrolę, kontroliuoti savo vadovų ir darbuotojų sudaromus investicinių priemonių sandorius laikantis priežiūros institucijos nustatytos vidaus kontrolės vykdymo tvarkos;
+Straipsnio punkto pakeitimai:
+[Nr. XV-486](../../pakeitimai/2025/XV-486.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17644
 
 8) užtikrinti, kad priimtų investicinių sprendimų, sudarytų sandorių ar kitų atliktų operacijų duomenys, dokumentai ir informacija būtų saugomi ne trumpiau kaip 10 metų nuo atitinkamo investicinio sprendimo priėmimo, sandorio sudarymo ar operacijos atlikimo dienos, jeigu kiti teisės aktai nenustato ilgesnio dokumentų saugojimo termino;
 
 9) turėti tokią organizacinę struktūrą, kad būtų išvengta interesų konfliktų tarp valdymo įmonės ir dalyvių, dalyvių tarpusavio interesų konflikto;
 
-10) užtikrinti, kad sprendimus dėl turto valdymo priimantys asmenys turėtų tinkamą kvalifikaciją, darbo patirtį ir būtų nepriekaištingos reputacijos. Sprendimus priimančių asmenų kvalifikacija ir darbo patirtis vertinama atsižvelgiant į asmens išsilavinimo lygį ir pobūdį, kvalifikacijos tobulinimą, profesinės veiklos ar darbo patirties pobūdį ir trukmę bei į kitus veiksnius, kurie gali turėti įtakos asmens kvalifikacijai ir darbo patirčiai;
-TAR pastaba. Jeigu valdymo įmonė, rengdama pagrindinės informacijos investuotojams dokumentą, vietoj Reglamento (ES) Nr. 1286/2014 nustatytų reikalavimų pasirenka vadovautis Lietuvos Respublikos kolektyvinio investavimo subjektų įstatyme ir jo įgyvendinamuosiuose teisės aktuose pagrindinės informacijos investuotojams dokumento rengimui ir teikimui nustatytais reikalavimais, šio įstatymo 3 straipsnyje nustatytas reikalavimas ir kiti Reglamente (ES) Nr. 1286/2014 nustatyti reikalavimai jai taikomi nuo 2023 m. sausio 1 d. Tokiu atveju valdymo įmonė iki 2022 m. gruodžio 31 d. privalo vadovautis Lietuvos Respublikos kolektyvinio investavimo subjektų įstatyme ir Lietuvos Respublikos Lietuvos banko įstatymo 437 straipsnio 2, 3 ir 4 punktuose nustatytais reikalavimais dėl priemonių, leidžiančių jos darbuotojams specialiu, nepriklausomu ir autonomišku kanalu valdymo įmonėje atsakingam asmeniui pranešti apie padarytą ar galimą šio įstatymo ir kitų kolektyvinio investavimo subjektų veiklą reglamentuojančių teisės aktų pažeidimą. Valdymo įmonė apie tokį savo pasirinkimą informuoja priežiūros instituciją nedelsdama po  įstatymo Nr. XIV-1036 įsigaliojimo .
+10) užtikrinti, kad sprendimus dėl turto valdymo priimantys asmenys turėtų tinkamą kvalifikaciją, darbo patirties investavimo strategijų, kurias įgyvendina valdymo įmonės valdomas pensijų fondas, srityje ir būtų nepriekaištingos reputacijos. Sprendimus dėl turto valdymo priimančių asmenų kvalifikacija ir darbo patirtis vertinama atsižvelgiant į asmens išsilavinimo lygį ir pobūdį, kvalifikacijos tobulinimą, profesinės veiklos ar darbo patirties pobūdį ir trukmę bei į kitus veiksnius, kurie gali turėti įtakos asmens kvalifikacijai ir darbo patirčiai. Sprendimus dėl turto valdymo priimančių asmenų atitiktis nepriekaištingos reputacijos, kvalifikacijos ir darbo patirties reikalavimams vertinama priežiūros institucijos nustatyta tvarka;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-1237](../../pakeitimai/2018/XIII-1237.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09844
 [Nr. XIII-2657](../../pakeitimai/2019/XIII-2657.md), 2019-12-12, paskelbta TAR 2019-12-20, i. k. 2019-20831
 [Nr. XIV-1036](../../pakeitimai/2022/XIV-1036.md), 2022-04-21, paskelbta TAR 2022-04-28, i. k. 2022-08783
+[Nr. XV-486](../../pakeitimai/2025/XV-486.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17644
 
 11) laikytis įstatymuose ir priežiūros institucijos nustatytų kapitalo, riziką ribojančių ir kitų reikalavimų veiklai;
 
@@ -192,13 +236,19 @@ Papildyta straipsnio punktu:
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIII-1875](../../pakeitimai/2018/XIII-1875.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00225
 
-15) užtikrinti, kad nuolat būtų skaičiuojama ir valdoma rizika, su kuria susiduria ar gali susidurti valdymo įmonės valdomas pensijų fondas.
+15) užtikrinti, kad nuolat būtų skaičiuojama ir valdoma rizika, su kuria susiduria ar gali susidurti valdymo įmonės valdomas pensijų fondas;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIII-1875](../../pakeitimai/2018/XIII-1875.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00225
 
+16) kai planuojama investuoti ar investuojama į išvestines finansines priemones, nusistatyti išvestinių finansinių priemonių naudojimo ir susijusių rizikų vertinimo tvarką ir ja vadovautis.
+Papildyta straipsnio punktu:
+[Nr. XV-486](../../pakeitimai/2025/XV-486.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17644
+
 2. Vykdydama šio straipsnio 1 dalies 5 punkte nustatytą pareigą, valdymo įmonė privalo įgyvendinti ir taikyti veiksmingas organizacines ir administracines priemones, skirtas užkirsti kelią interesų konfliktams, kurie galėtų neigiamai paveikti dalyvių interesus.
 
-3. Vykdydama šio straipsnio 1 dalies 14 punkte nustatytą pareigą, valdymo įmonė privalo:
+3. Vykdydama šio straipsnio 1 dalies 15 punkte nustatytą pareigą, valdymo įmonė privalo:
+Straipsnio dalies pakeitimai:
+[Nr. XV-486](../../pakeitimai/2025/XV-486.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17644
 
 1) įgyvendinti ir taikyti veiksmingas priemones, procesus ir metodus rizikai skaičiuoti ir valdyti;
 
@@ -219,7 +269,9 @@ Papildyta straipsniu:
 
 1. Tuo atveju, kai valdymo įmonė prisiima įsipareigojimus garantuoti dalyviams tam tikrą pajamingumą, turi būti sudaromas garantijų rezervas. Šio rezervo sudarymo, investavimo ir naudojimo tvarka turi būti suderinta su priežiūros institucija. Priežiūros institucija turi teisę duoti nurodymus pakeisti ir (ar) papildyti garantijų rezervo sudarymo, investavimo ir naudojimo tvarką.
 
-2. Garantijų rezervas investuojamas į diversifikuotą finansinių priemonių portfelį, kuriam taikomi šio įstatymo 45, 47 ir 49 straipsniuose nustatyti reikalavimai.
+2. Garantijų rezervas investuojamas į diversifikuotą investicinių priemonių portfelį, kuriam taikomi šio įstatymo 45, 47 ir 49 straipsniuose nustatyti reikalavimai.
+Straipsnio dalies pakeitimai:
+[Nr. XV-486](../../pakeitimai/2025/XV-486.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17644
 
 8 straipsnis. Priežiūros institucijos teisė priimti šio įstatymo įgyvendinamuosius teisės aktus
 Pakeistas straipsnio pavadinimas:
@@ -343,7 +395,9 @@ Valdymo įmonės akcijų paketo įsigijimui ir perleidimui mutatis mutandis taik
 
 2. Pensijų turtas negali būti skolinamas, įkeičiamas, juo negalima garantuoti, laiduoti ar kitu būdu užtikrinti kitų asmenų įsipareigojimų. Tai nereiškia, kad draudžiama įsigyti nevisiškai apmokėtų perleidžiamųjų vertybinių popierių, pinigų rinkos priemonių ar kitų šio įstatymo 45 straipsnyje nurodytų investavimo objektų.
 
-3. Pensijų fondo lėšomis negali būti sudaromi sandoriai dėl perleidžiamųjų vertybinių popierių, pinigų rinkos priemonių ar kitų finansinių priemonių, kurių jis neturi, pardavimo.
+3. Pensijų fondo lėšomis negali būti sudaromi sandoriai dėl perleidžiamųjų vertybinių popierių, pinigų rinkos priemonių ar kitų finansinių priemonių, nekilnojamojo turto, infrastruktūros ar į prekybą reguliuojamoje rinkoje neįtrauktų vertybinių popierių, kurių jis neturi, pardavimo.
+Straipsnio dalies pakeitimai:
+[Nr. XV-486](../../pakeitimai/2025/XV-486.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17644
 
 4. Valdymo įmonė pensijų fondo sąskaita negali skolintis, išskyrus paskolas iki 10 procentų grynųjų aktyvų vertės iki 3 mėnesių terminui, kurios būtinos likvidumui palaikyti. Tai nereiškia draudimo skolintis užsienio valiutą, už kurią perkami perleidžiamieji vertybiniai popieriai ar pinigų rinkos priemonės, jeigu paskolos grąžinimui užtikrinti paskolos davėjui duodama ne mažesnė suma kita valiuta.
 
@@ -443,7 +497,9 @@ Straipsnio naikinimas:
 
 4. Jeigu valdymo įmonė likviduojama kito negu šio straipsnio 1 dalyje nurodyto subjekto sprendimu, likviduojamos valdymo įmonės likvidatorius yra atsakingas už neperduotų kitoms valdymo įmonėms valdyti teisių ir pareigų, atsirandančių iš pensijų kaupimo sutarčių, perdavimą kitai valdymo įmonei priežiūros institucijos nustatyta tvarka. Dalyviai turi teisę iki teisių ir pareigų, atsirandančių iš pensijų kaupimo sutarčių, perdavimo patys pereiti į kitos valdymo įmonės valdomą pensijų fondą nedarant jokių atskaitymų.
 
-5. Likviduota valdymo įmonė gali būti išregistruota iš Juridinių asmenų registro tik baigus jos teisių ir pareigų, atsirandančių iš pensijų kaupimo sutarčių, perdavimą kitai valdymo įmonei arba tik baigus valdytų pensijų fondų pensijų turto padalijimą šio įstatymo 33 straipsnio 6 dalyje nustatyta tvarka.
+5. Likviduota valdymo įmonė gali būti išregistruota iš Juridinių asmenų registro informacinės sistemos tik baigus jos teisių ir pareigų, atsirandančių iš pensijų kaupimo sutarčių, perdavimą kitai valdymo įmonei arba tik baigus valdytų pensijų fondų pensijų turto padalijimą šio įstatymo 33 straipsnio 6 dalyje nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-486](../../pakeitimai/2025/XV-486.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17644
 
 TREČIASIS SKIRSNIS
 pensijų fondas ir jo dalyviai
@@ -492,7 +548,13 @@ pensijų fondas ir jo dalyviai
 
 18) pensijų fondų jungimo tvarka;
 
-19) kitos priežiūros institucijos nustatytos sąlygos ir duomenys.
+19) jeigu pensijų fondo turtas investuojamas į nekilnojamąjį turtą ir (ar) infrastruktūrą, – turto vertintojo (-ų) kandidatūros (-ų) atrankos kriterijai, turto vertintojo (-ų) kandidatūros (-ų) keitimo principai;
+Papildyta straipsnio punktu:
+[Nr. XV-486](../../pakeitimai/2025/XV-486.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17644
+
+20) kitos priežiūros institucijos nustatytos sąlygos ir duomenys.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XV-486](../../pakeitimai/2025/XV-486.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17644
 
 4. Pensijų fondo taisyklėse gali būti ir kitų nuostatų, neprieštaraujančių šiam įstatymui ir priežiūros institucijos nustatytiems reikalavimams.
 
@@ -658,7 +720,9 @@ Dalyviu tampama įsigaliojus pensijų kaupimo sutarčiai.
 
 4. Valdymo įmonė, iš kurios valdomo pensijų fondo dalyvis pereina į kitos valdymo įmonės valdomą pensijų fondą, perveda priimančiajai valdymo įmonei sumą, gautą dalyvio pensijų sąskaitoje įrašytus pensijų fondo vienetus konvertavus į pinigus ir išskaičius pensijų fondo taisyklėse numatytą mokestį už perėjimą į kitą pensijų fondą. Gauta suma, išskaičius iš jos atitinkamus to pensijų fondo, į kurį dalyvis pereina, taisyklėse numatytus mokesčius, konvertuojama į to pensijų fondo vienetus. Pinigai į pensijų fondo vienetus konvertuojami ne vėliau kaip kitą darbo dieną po pinigų gavimo į priimančiosios valdymo įmonės pensijų fondo sąskaitą dienos. Šiuo atveju pinigai į pensijų fondo vienetus konvertuojami jų gavimo priimančiojoje valdymo įmonėje dieną esančia pensijų fondo, į kurį dalyvis pereina, vienetų verte. Pensijų fondo, iš kurio dalyvis pereina į kitos valdymo įmonės valdomą pensijų fondą, valdymo įmonė tam dalyviui priklausančias lėšas priimančiajai valdymo įmonei perveda tik po to, kai dalyvis pensijų kaupimo sutartį, sudarytą su priimančiąja valdymo įmone, pateikia pensijų fondo, iš kurio jis pereina, valdymo įmonei.
 
-5. Jeigu dalyvis pereina į kitą tos pačios valdymo įmonės valdomą pensijų fondą, jam priklausančios lėšos pervedamos į tą pensijų fondą, į kurį jis pereina šio straipsnio 2 dalyje nustatyta tvarka. Jeigu dalyvis pereina į kitą tos pačios valdymo įmonės valdomą pensijų fondą, sudaroma nauja pensijų kaupimo sutartis. Lėšos, pervestos į pensijų fondą, į kurį pereina dalyvis, turi būti konvertuojamos šio įstatymo 34 straipsnyje nustatyta tvarka.
+5. Jeigu dalyvis pereina į kitą tos pačios ar kitos valdymo įmonės valdomą pensijų fondą, jam priklausančios lėšos pervedamos į tą pensijų fondą, į kurį jis pereina šio straipsnio 2 dalyje nustatyta tvarka. Jeigu dalyvis pereina į kitą tos pačios ar kitos valdymo įmonės valdomą pensijų fondą, sudaroma nauja pensijų kaupimo sutartis. Jeigu pensijų fonde, į kurį pereinama, dalyvis jau turi galiojančią pensijų kaupimo sutartį, nauja sutartis gali būti nesudaroma. Lėšos, pervestos į pensijų fondą, į kurį pereina dalyvis, turi būti konvertuojamos šio įstatymo 34 straipsnyje nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-486](../../pakeitimai/2025/XV-486.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17644
 
 32 straipsnis. Pensijų fondų jungimas
 
@@ -694,7 +758,9 @@ Straipsnio dalies pakeitimai:
 
 7. Apie leidimo jungti pensijų fondus išdavimą ar atsisakymą išduoti leidimą jungti pensijų fondus priežiūros institucija turi pranešti valdymo įmonei per 20 darbo dienų nuo visų šio straipsnio 3 dalyje nurodytų dokumentų ir informacijos gavimo dienos.
 
-8. Po jungimo veiksiančio pensijų fondo finansinių priemonių portfeliui mutatis mutandis taikomos šio įstatymo 50 straipsnio 2 dalyje įtvirtintos laikino investavimo taisyklių nesilaikymo nuostatos. Laikino investavimo taisyklių nesilaikymo terminas pradedamas skaičiuoti nuo pensijų fondų jungimo užbaigimo dienos.
+8. Po jungimo veiksiančio pensijų fondo investicinių priemonių portfeliui mutatis mutandis taikomos šio įstatymo 50 straipsnio 2 dalyje įtvirtintos laikino investavimo taisyklių nesilaikymo nuostatos. Laikino investavimo taisyklių nesilaikymo terminas pradedamas skaičiuoti nuo pensijų fondų jungimo užbaigimo dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-486](../../pakeitimai/2025/XV-486.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17644
 
 9. Detalius valdymo įmonių rengiamo jungiamų pensijų fondų bendrųjų jungimo sąlygų projekto turinio reikalavimus nustato priežiūros institucija.
 
@@ -792,7 +858,9 @@ Straipsnio dalies pakeitimai:
 
 1. Teisė į pensijų išmokas įgyjama, kai dalyvis sukanka pensijų fondo taisyklėse nurodytą pensinį amžių. Pensinis amžius negali būti daugiau kaip 5 metais mažesnis už pensinį amžių, nustatytą valstybinei socialinio draudimo senatvės pensijai gauti.
 
-2. Dalyvis, Neįgalumo ir darbingumo nustatymo tarnybos prie Socialinės apsaugos ir darbo ministerijos pripažintas nedarbingu ar iš dalies darbingu (iki 2005 m. liepos 1 d. – Valstybinės medicininės socialinės ekspertizės komisijos pripažintas I arba II grupės invalidu), įgyja teisę į pensijų išmokas nuo darbingumo lygio nustatymo (invalidumo pripažinimo) dienos.
+2. Dalyvis, kuriam nustatytas 55 procentų ar mažesnis dalyvumo lygis (iki 2023 m. gruodžio 31 d. nustatytas 55 procentų ar mažesnis darbingumo lygis; kuris iki 2005 m. liepos 1 d. pripažintas I arba II grupės invalidu), įgyja teisę į pensijų išmokas nuo dalyvumo (darbingumo) lygio nustatymo (invalidumo pripažinimo) dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-486](../../pakeitimai/2025/XV-486.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17644
 
 3. Dalyvis, įgijęs teisę į pensijų išmoką, turi teisę nukelti pensijų išmokos mokėjimo pradžią. Šio termino nukėlimo laikotarpiu toks asmuo lieka pensijų kaupimo dalyviu. Jeigu dalyvis raštu nesikreipia į valdymo įmonę dėl pensijų išmokos mokėjimo, laikoma, kad dalyvis pasinaudojo teise nukelti išmokos mokėjimo pradžią.
 
@@ -852,9 +920,18 @@ Papildyta straipsniu:
 KETVIRTASIS SKIRSNIS
 DepozitoriumaS
 
-40 straipsnis. Pareiga pensijų turtą perduoti depozitoriumui
+40 straipsnis. Pareiga pensijų turtą perduoti depozitoriumui ir depozitoriumo veiklos reikalavimai
 
-Pensijų turtas privalo būti saugomas viename depozitoriume.
+1. Pensijų turtas privalo būti saugomas viename depozitoriume.
+
+2. Pensijų fondo depozitoriumu gali būti:
+
+1) licencijuota kredito įstaiga, kuri turi teisę Lietuvos Respublikoje ar kitoje valstybėje narėje teikti investicines paslaugas, arba šios įstaigos filialas, įsteigtas Lietuvos Respublikoje;
+
+2) Lietuvos Respublikoje įsteigta ar turinti registruotą buveinę ar padalinį licencijuota finansų maklerio įmonė, kuri turi teisę Lietuvos Respublikoje ar kitoje valstybėje narėje teikti papildomas finansinių priemonių saugojimo ir administravimo klientų sąskaita paslaugas ir kurios tiek nuosavų lėšų suma, tiek pradinis kapitalas yra ne mažesni kaip 750 000 eurų.
+
+Straipsnio pakeitimai:
+[Nr. XV-486](../../pakeitimai/2025/XV-486.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17644
 
 41 straipsnis. Depozitoriumo teisės ir pareigos
 
@@ -898,35 +975,37 @@ INVESTAVIMO TAISYKLĖS
 
 2) perleidžiamieji vertybiniai popieriai ir pinigų rinkos priemonės, įtraukti į prekybą kitoje valstybėje (išskyrus valstybes nares) pagal nustatytas taisykles veikiančioje, pripažintoje, prižiūrimoje ir visuomenei prieinamoje rinkoje, jeigu ši rinka yra nurodyta pensijų fondo taisyklėse, ir (arba)
 
-3) išleidžiami nauji perleidžiamieji vertybiniai popieriai, jeigu emisijos sąlygose yra numatytas įsipareigojimas įtraukti šiuos vertybinius popierius į prekybą reguliuojamoje rinkoje ir jeigu bus įtraukta į prekybą ne vėliau kaip per vienus metus nuo išleidimo (jeigu tokia rinka yra šios dalies 2 punkte nurodytoje valstybėje, ji turi būti nurodyta pensijų fondo taisyklėse), ir (arba)
+3) išleidžiami nauji perleidžiamieji vertybiniai popieriai, jeigu emisijos sąlygose yra numatytas įsipareigojimas įtraukti šiuos vertybinius popierius į prekybą reguliuojamoje rinkoje ir jeigu bus įtraukti į prekybą ne vėliau kaip per vienus metus nuo jų išleidimo (jeigu tokia rinka yra šios dalies 2 punkte nurodytoje valstybėje, ji turi būti nurodyta pensijų fondo taisyklėse), ir (arba)
 
-4) ne ilgesniam kaip 12 mėnesių terminui padėti indėliai, kuriuos galima atsiimti pareikalavus, esantys kredito įstaigoje, kurios buveinė yra valstybėje narėje arba kitoje valstybėje, kurioje riziką ribojanti priežiūra yra ne mažiau griežta negu Europos Sąjungoje, ir (arba)
+4) ne ilgesniam kaip 12 mėnesių terminui padėti indėliai, galimi atsiimti pareikalavus ir esantys kredito įstaigoje, kurios buveinė yra valstybėje narėje arba kitoje valstybėje, kurioje riziką ribojanti priežiūra yra ne mažiau griežta negu Europos Sąjungoje, ir (arba)
 
 5) šio straipsnio 2 dalyje nurodytos pinigų rinkos priemonės, ir (arba)
 
-6) šio įstatymo 49 straipsnio 1 dalyje nurodytų kolektyvinio investavimo subjektų investiciniai vienetai ar akcijos.
+6) šio įstatymo 49 straipsnio 1 dalyje nurodytų kolektyvinio investavimo subjektų investiciniai vienetai ar akcijos, ir (arba)
 
-2. Į pinigų rinkos priemones, kurios nėra įtrauktos į prekybą reguliuojamoje rinkoje, leidžiama investuoti tik tuo atveju, jeigu tų priemonių emisija ar emitentas yra reguliuojami siekiant apsaugoti investuotojus ir jų santaupas ir jeigu tos priemonės:
+7) šio įstatymo 491 straipsnio 1 dalyje nurodytos išvestinės finansinės priemonės, ir (arba)
 
-1) išleistos arba garantuotos valstybės narės vyriausybės, regioninės valdžios, savivaldybės ar centrinio banko, Europos centrinio banko, Europos Sąjungos ar Europos investicijų banko, ne valstybės narės ar vieno iš federacinę valstybę sudarančių subjektų arba tarptautinės organizacijos, kuriai priklauso bent viena valstybė narė, arba
+8) investicijos alternatyvių turto klasių rinkose per šio straipsnio 4 dalyje nurodytas sąlygas atitinkančius subjektus, ir (arba)
+
+9) nekilnojamasis turtas, išskyrus gyvenamosios paskirties nekilnojamąjį turtą, ir (arba)
+
+10) infrastruktūra, ir (arba)
+
+11) vertybiniai popieriai, kurie nėra įtraukti į prekybą reguliuojamoje rinkoje.
+
+2. Į pinigų rinkos priemones, kurios nėra įtrauktos į prekybą reguliuojamoje rinkoje, leidžiama investuoti tik jeigu tų priemonių emisija ar emitentas yra reguliuojami siekiant apsaugoti investuotojus ir jų santaupas ir jeigu tos priemonės:
+
+1) išleistos arba garantuotos valstybės narės vyriausybės, regioninės valdžios, savivaldybės ar centrinio banko, Europos Centrinio Banko, Europos Sąjungos ar Europos investicijų banko, ne valstybės narės ar vieno iš federacinę valstybę sudarančių subjektų arba tarptautinės organizacijos, kuriai priklauso bent viena valstybė narė, arba
 
 2) išleistos subjekto, kurio vertybiniai popieriai įtraukti į prekybą šio straipsnio 1 dalies 1 ir 2 punktuose nurodytose reguliuojamose rinkose, arba
 
 3) išleistos ar garantuotos subjekto, kurio veiklos rizika yra prižiūrima pagal Europos Sąjungos teisės reikalavimus ar tokius reikalavimus, kurie yra ne mažiau griežti už nustatytus Europos Sąjungoje, arba
 
 4) išleistos priežiūros institucijos patvirtintus kriterijus atitinkančios įmonės, kurios kapitalas ir rezervai sudaro mažiausiai 10 000 000 eurų ir kuri rengia ir skelbia konsoliduotąsias finansines ataskaitas ir atlieka įmonių grupės finansavimo funkciją, kai bent vienos iš jos grupei priklausančių įmonių perleidžiamieji vertybiniai popieriai yra įtraukti į prekybą reguliuojamoje rinkoje, ar kuri naudojama banko paskolomis finansuojamiems vertybiniams popieriams išleisti, o investicijos į tokias pinigų rinkos priemones apsaugotos ne mažiau, kaip nurodyta šios dalies 1, 2 ir 3 punktuose.
-Straipsnio punkto pakeitimai:
-[Nr. XIII-1237](../../pakeitimai/2018/XIII-1237.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09844
 
-3. Pensijų turtas negali būti investuotas į tauriuosius metalus arba į suteikiančius į juos teises vertybinius popierius ir nekilnojamąjį turtą.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-1237](../../pakeitimai/2018/XIII-1237.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09844
+3. Pensijų turtas negali būti investuotas į tauriuosius metalus arba į suteikiančius į juos teises vertybinius popierius, kriptoturtą ir į suteikiančius į jį teises vertybinius popierius.
 
-4. Pensijų turtas gali būti investuotas į išvestines finansines priemones tik rizikai valdyti. Valdymo įmonė išvestines finansines priemones turi teisę naudoti tik tuo atveju, kai pensijų fondo taisyklėse yra nurodyta, kokiomis išvestinėmis finansinėmis priemonėmis ir kokiais tikslais valdymo įmonė ketina naudotis. Kiekviena išvestinė finansinė priemonė turi būti pagrįsta konkrečiu investiciniu sandoriu (investicine pozicija). Toks sandoris ir jo rizikos valdymui naudojama išvestinė finansinė priemonė turi būti nurodyti valdymo įmonės periodinėse ataskaitose.
-
-5. Priežiūros institucija nustato tvarką, kuria vadovaudamasi valdymo įmonė, siekdama veiksmingai valdyti finansinių priemonių portfelį, turi teisę naudoti būdus ir finansines priemones, susijusias su perleidžiamaisiais vertybiniais popieriais ar pinigų rinkos priemonėmis. Tokių būdų ar finansinių priemonių naudojimas nereiškia, kad leidžiama nukrypti nuo pensijų fondo taisyklėse nustatytų investavimo tikslų.
-
-6. Pensijų turtas gali būti investuojamas alternatyvių turto klasių rinkose, jeigu subjektas, įskaitant kolektyvinio investavimo subjektus, per kurį investuojama, atitinka šias sąlygas:
+4. Pensijų turtas gali būti investuojamas alternatyvių turto klasių rinkose, jeigu subjektas, įskaitant kolektyvinio investavimo subjektus, per kurį investuojama, atitinka šias sąlygas:
 
 1) vykdoma subjekto ir (ar) jo valdytojo priežiūra, įskaitant ir kitą negu valdymo įmonių licencijavimo ir veiklos priežiūrą, arba yra nustatytos kitos priežiūros institucijai priimtinos subjekto kontrolės užtikrinimo priemonės;
 
@@ -934,8 +1013,10 @@ Straipsnio dalies pakeitimai:
 
 3) jeigu užsienio subjektas yra prižiūrimas užsienio priežiūros institucijos, priežiūros institucija dvišalio ar daugiašalio susitarimo, paskelbto priežiūros institucijos interneto svetainėje, pagrindu bendradarbiauja su atitinkama užsienio valstybės priežiūros institucija, kai ši valstybė nėra valstybė narė arba Ekonominio bendradarbiavimo ir plėtros organizacijos narė.
 
-Straipsnio dalies pakeitimai:
-[Nr. XIII-1875](../../pakeitimai/2018/XIII-1875.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00225
+5. Pensijų turtą investuojant į nekilnojamąjį turtą, infrastruktūrą ar vertybinius popierius, kurie nėra įtraukti į prekybą reguliuojamoje rinkoje, mutatis mutandis taikomas Kolektyvinio investavimo subjektų įstatymo 138 straipsnis, 139 straipsnio 4 dalis, 140 straipsnio 2 dalis ir 142 straipsnio 2 dalis.
+
+Straipsnio pakeitimai:
+[Nr. XV-486](../../pakeitimai/2025/XV-486.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17644
 
 46 straipsnis. Valdymo įmonės pareiga investicinius sprendimus vykdyti geriausiomis pensijų fondui sąlygomis
 
@@ -943,7 +1024,9 @@ Straipsnio dalies pakeitimai:
 
 2. Valdymo įmonė privalo nuolat užtikrinti, kad:
 
-1) pensijų turtas būtų investuojamas siekiant užtikrinti viso pensijų fondo finansinių priemonių portfelio saugumą, pelningumą ir likvidumą;
+1) pensijų turtas būtų investuojamas siekiant užtikrinti viso pensijų fondo investicinių priemonių portfelio saugumą, pelningumą ir likvidumą;
+Straipsnio punkto pakeitimai:
+[Nr. XV-486](../../pakeitimai/2025/XV-486.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17644
 
 2) vykdant investicinį sprendimą ar perduodant jį vykdyti kitam subjektui, būtų pasiektas geriausias įmanomas rezultatas pensijų fondui, atsižvelgiant į investavimo objektų kainą, investicinio sprendimo įvykdymo išlaidas, greitį, investicinio sprendimo įvykdymo ir atsiskaitymo tikimybę, investicinio sprendimo dydį, turinį ir kitas svarbias aplinkybes;
 
@@ -953,7 +1036,9 @@ Straipsnio dalies pakeitimai:
 
 4. Valdymo įmonė turi patvirtinti ir įgyvendinti veiksmingas priemones, įskaitant investicinių sprendimų vykdymo politiką, leidžiančią pasiekti geriausią įmanomą rezultatą pensijų fondui vykdant investicinį sprendimą šio fondo sąskaita, taip pat turėti ir naudoti veiksmingas priemones, skirtas investicinių sprendimų vykdymo politikai įgyvendinti.
 
-5. Investicinių sprendimų vykdymo politikoje prie kiekvienos finansinių priemonių klasės turi būti nurodyti subjektai, kuriems gali būti perduodami vykdyti investiciniai sprendimai dėl atitinkamų finansinių priemonių. Valdymo įmonė gali perduoti vykdyti investicinius sprendimus tik laikydamasi visų šiame straipsnyje nustatytų reikalavimų.
+5. Investicinių sprendimų vykdymo politikoje prie kiekvienos investicinių priemonių klasės turi būti nurodyti subjektai, kuriems gali būti perduodami vykdyti investiciniai sprendimai dėl atitinkamų investicinių priemonių. Valdymo įmonė gali perduoti vykdyti investicinius sprendimus tik laikydamasi visų šiame straipsnyje nustatytų reikalavimų.
+Straipsnio dalies pakeitimai:
+[Nr. XV-486](../../pakeitimai/2025/XV-486.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17644
 
 6. Vykdydama šio straipsnio 4 dalyje nustatytas pareigas, valdymo įmonė privalo:
 
@@ -965,35 +1050,38 @@ Straipsnio dalies pakeitimai:
 
 4) veikti taip, kad bet kuriuo metu galėtų įrodyti, kad investicinis sprendimas pensijų fondo sąskaita buvo įvykdytas ar perduotas kitam subjektui vykdyti laikantis investicinių sprendimų vykdymo politikos.
 
-47 straipsnis. Finansinių priemonių portfelio diversifikavimas
+47 straipsnis. Investicinių priemonių portfelio diversifikavimas
 
-1. Į vieno emitento perleidžiamuosius vertybinius popierius ar pinigų rinkos priemones gali būti investuota ne daugiau kaip 5 procentai pensijų turtą sudarančių grynųjų aktyvų, išskyrus šio straipsnio 2, 5 ir 6 dalyse numatytus atvejus.
+1. Į vieno emitento perleidžiamuosius vertybinius popierius ar pinigų rinkos priemones gali būti investuota ne daugiau kaip 5 procentai pensijų fondo grynųjų aktyvų, išskyrus šio straipsnio 2, 5 ir 6 dalyse numatytus atvejus.
 
-2. Į vieno emitento perleidžiamuosius vertybinius popierius ar pinigų rinkos priemones gali būti investuota daugiau kaip 5 procentai, bet ne daugiau kaip 10 procentų grynųjų aktyvų su sąlyga, kad tokių investicijų bendra suma nebus didesnė kaip 40 procentų grynųjų aktyvų (šis apribojimas indėliams netaikomas).
+2. Į vieno emitento perleidžiamuosius vertybinius popierius ar pinigų rinkos priemones gali būti investuota daugiau kaip 5 procentai, bet ne daugiau kaip 10 procentų pensijų fondo grynųjų aktyvų su sąlyga, kad tokių investicijų bendra suma nebus didesnė kaip 40 procentų pensijų fondo grynųjų aktyvų (šis apribojimas netaikomas indėliams ir išvestinėms finansinėms priemonėms, kuriomis prekiaujama už šio įstatymo 45 straipsnio 1 dalies 1 ir 2 punktuose nurodytų rinkų ribų, jeigu jų emitentui taikoma riziką ribojanti priežiūra).
 
-3. Investicijos į indėlius vienoje kredito įstaigoje negali sudaryti daugiau kaip 20 procentų pensijų turtą sudarančių grynųjų aktyvų.
+3. Investicijos į indėlius vienoje kredito įstaigoje negali sudaryti daugiau kaip 20 procentų pensijų fondo grynųjų aktyvų.
 
-4. Bendra investicijų į vieno asmens išleistus perleidžiamuosius vertybinius popierius, pinigų rinkos priemones ar indėlius suma negali būti didesnė kaip 20 procentų pensijų turtą sudarančių grynųjų aktyvų.
+4. Bendra investicijų į vieno asmens išleistus perleidžiamuosius vertybinius popierius, pinigų rinkos priemones ar indėlius ir įsipareigojimų, atsirandančių iš sandorių su tuo asmeniu dėl išvestinių finansinių priemonių, sudarytų už šio įstatymo 45 straipsnio 1 dalies 1 ir 2 punktuose nurodytų rinkų ribų, suma negali būti didesnė kaip 20 procentų pensijų fondo grynųjų aktyvų.
 
-5. Investicijos į valstybės, kurios kredito reitingas ne mažesnis negu Lietuvos Respublikos, išleistus arba garantuotus perleidžiamuosius vertybinius popierius ar pinigų rinkos priemones negali būti didesnės kaip 35 procentai pensijų turtą sudarančių grynųjų aktyvų vertės. Priežiūros institucija į šioje dalyje numatytus perleidžiamuosius vertybinius popierius ar pinigų rinkos priemones gali leisti investuoti ir didesnę dalį grynųjų aktyvų, jeigu tokiu atveju dalyvių interesai būtų pakankamai apsaugoti, investuota į ne mažiau kaip 6 emisijų perleidžiamuosius vertybinius popierius ar pinigų rinkos priemones, o į vienos emisijos perleidžiamuosius vertybinius popierius ar pinigų rinkos priemones investuota ne daugiau kaip 30 procentų grynųjų aktyvų. Šioje dalyje numatytų reikalavimų netenkinančioms finansinėms priemonėms taikomi šio straipsnio 1 ir 2 dalyse nustatyti ribojimai.
+5. Investicijos į valstybės, kurios kredito reitingas ne mažesnis negu Lietuvos Respublikos, išleistus arba garantuotus perleidžiamuosius vertybinius popierius ar pinigų rinkos priemones negali būti didesnės kaip 35 procentai pensijų fondo grynųjų aktyvų vertės. Priežiūros institucija į šioje dalyje numatytus perleidžiamuosius vertybinius popierius ar pinigų rinkos priemones gali leisti investuoti ir didesnę dalį pensijų fondo grynųjų aktyvų, jeigu tokiu atveju dalyvių interesai būtų pakankamai apsaugoti, investuota į ne mažiau kaip 6 emisijų perleidžiamuosius vertybinius popierius ar pinigų rinkos priemones, o į vienos emisijos perleidžiamuosius vertybinius popierius ar pinigų rinkos priemones investuota ne daugiau kaip 30 procentų pensijų fondo grynųjų aktyvų. Šioje dalyje numatytų reikalavimų netenkinančioms finansinėms priemonėms taikomi šio straipsnio 1 ir 2 dalyse nustatyti ribojimai.
 
-6. Investicijos į obligacijas, išleistas tokios valstybėje narėje registruotą buveinę turinčios kredito įstaigos, kuri, siekiant apsaugoti obligacijų savininkų interesus, yra tos valstybės specialiai prižiūrima pagal teisės aktus, o iš obligacijų leidimo gauta suma visam obligacijų galiojimo laikui investuojama į tokį turtą, kurio pakaktų patenkinti obligacijų savininkų reikalavimus ir iš kurio – emitento nemokumo atveju – obligacijų savininkų reikalavimai išmokėti pagrindinę sumą ir palūkanas būtų patenkinti pirmumo teise, negali būti didesnės kaip 25 procentai grynųjų aktyvų. Kai į tokias vieno emitento obligacijas investuojama daugiau kaip 5 procentai grynųjų aktyvų, bet ne daugiau kaip 25 procentai grynųjų aktyvų, bendra tokių investicijų suma negali būti didesnė kaip 80 procentų grynųjų aktyvų.
+6. Investicijos į obligacijas, išleistas tokios valstybėje narėje registruotą buveinę turinčios kredito įstaigos, kuri, siekiant apsaugoti obligacijų savininkų interesus, yra tos valstybės specialiai prižiūrima pagal teisės aktus, o iš obligacijų leidimo gauta suma visam obligacijų galiojimo laikui investuojama į tokį turtą, kurio pakaktų patenkinti obligacijų savininkų reikalavimams ir iš kurio emitento nemokumo atveju obligacijų savininkų reikalavimai išmokėti pagrindinę sumą ir palūkanas būtų patenkinti pirmumo teise, negali būti didesnės kaip 25 procentai pensijų fondo grynųjų aktyvų. Kai į tokias vieno emitento obligacijas investuojama daugiau kaip 5 procentai pensijų fondo grynųjų aktyvų, bet ne daugiau kaip 25 procentai pensijų fondo grynųjų aktyvų, bendra tokių investicijų suma negali būti didesnė kaip 80 procentų pensijų fondo grynųjų aktyvų.
 
-7. Bendra investicijų į bendrovių, kurioms nėra suteiktas kredito reitingas, arba į bendrovių su žemesniu negu investiciniu reitingu obligacijas ar kitų formų ne nuosavybės vertybinius popierius vertė negali viršyti 20 procentų pensijų fondo grynųjų aktyvų.
+7. Bendra investicijų į bendrovių, kurioms nėra suteiktas kredito reitingas, arba į bendrovių su žemesniu reitingu negu investicinis reitingas obligacijas ar kitų formų ne nuosavybės vertybinius popierius vertė negali viršyti 20 procentų pensijų fondo grynųjų aktyvų.
 
-8. Šio straipsnio 5 ir 6 dalyse numatyti perleidžiamieji vertybiniai popieriai ir pinigų rinkos priemonės nėra įskaitomi skaičiuojant investicijas, kurioms pagal šio straipsnio 2 dalį taikoma maksimali leistina 40 procentų riba. Šio straipsnio 1–7 dalyse numatytos ribos negali būti sudedamos, todėl investicijų į vieno asmens išleistus perleidžiamuosius vertybinius popierius, pinigų rinkos priemones, indėlius suma negali būti didesnė kaip 35 procentai pensijų turtą sudarančių grynųjų aktyvų.
+8. Šio straipsnio 5 ir 6 dalyse numatyti perleidžiamieji vertybiniai popieriai ir pinigų rinkos priemonės nėra įskaitomi skaičiuojant investicijas, kurioms pagal šio straipsnio 2 dalį taikoma maksimali leistina 40 procentų riba. Šio straipsnio 1–7 dalyse ir šio įstatymo 491 straipsnio 4 dalyje nustatytos ribos negali būti sudedamos, todėl investicijų į vieno asmens išleistus perleidžiamuosius vertybinius popierius, pinigų rinkos priemones, indėlius ar įsipareigojimus, atsirandančius iš sandorių su tuo asmeniu dėl išvestinių finansinių priemonių, sudarytų už šio įstatymo 45 straipsnio 1 dalies 1 ir 2 punktuose nurodytų rinkų ribų, suma negali būti didesnė kaip 35 procentai pensijų fondo grynųjų aktyvų.
 
-9. Į įmonių, priklausančių grupei, kuri turi sudaryti konsoliduotąsias finansines ataskaitas, išleistus perleidžiamuosius vertybinius popierius ir pinigų rinkos priemones gali būti investuota ne daugiau kaip 20 procentų grynųjų aktyvų.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-1237](../../pakeitimai/2018/XIII-1237.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09844
+9. Į įmonių, priklausančių grupei, kuri turi sudaryti konsoliduotąsias finansines ataskaitas, išleistus perleidžiamuosius vertybinius popierius ir pinigų rinkos priemones gali būti investuota ne daugiau kaip 20 procentų pensijų fondo grynųjų aktyvų.
 
-10. Alternatyvių turto klasių rinkose per šio įstatymo 45 straipsnio 6 dalyje numatytus subjektus gali būti investuota ne daugiau kaip 30 procentų pensijų fondo grynųjų aktyvų. Subjektai, per kuriuos pensijų turtas investuojamas į alternatyvių turto klasių rinkas ir kurie nėra laikomi kolektyvinio investavimo subjektais, laikytini emitentais finansinių priemonių portfelio diversifikavimui taikomų reikalavimų prasme.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-1875](../../pakeitimai/2018/XIII-1875.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00225
+10. Alternatyvių turto klasių rinkose per šio įstatymo 45 straipsnio 4 dalyje numatytus subjektus gali būti investuota ne daugiau kaip 30 procentų pensijų fondo grynųjų aktyvų. Subjektai, per kuriuos pensijų turtas investuojamas į alternatyvių turto klasių rinkas ir kurie nėra laikomi kolektyvinio investavimo subjektais, laikytini emitentais investicinių priemonių portfelio diversifikavimui taikomų reikalavimų prasme.
 
-11. Iš viso alternatyvių turto klasių rinkose per šio įstatymo 45 straipsnio 6 dalyje numatytus subjektus ir 49 straipsnio 3 dalyje numatytus kolektyvinio investavimo subjektus gali būti investuota ne daugiau kaip 30 procentų pensijų fondo grynųjų aktyvų.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-1875](../../pakeitimai/2018/XIII-1875.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00225
+11. Iš viso alternatyvių turto klasių rinkose per šio įstatymo 45 straipsnio 4 dalyje numatytus subjektus ir 49 straipsnio 3 dalyje numatytus kolektyvinio investavimo subjektus gali būti investuota ne daugiau kaip 30 procentų pensijų fondo grynųjų aktyvų.
+
+12. Į nekilnojamąjį turtą ir infrastruktūrą gali būti investuojama iki 30 procentų pensijų fondo grynųjų aktyvų, bet ne daugiau kaip 5 procentai pensijų fondo grynųjų aktyvų į vieną objektą.
+
+13. Į vertybinius popierius, kurie nėra įtraukti į prekybą reguliuojamoje rinkoje, gali būti investuojama iki 20 procentų pensijų fondo grynųjų aktyvų, bet ne daugiau kaip 5 procentai pensijų fondo grynųjų aktyvų į vieną objektą.
+
+14. Bendra investicijų į išvestines finansines priemones, nekilnojamąjį turtą ir infrastruktūrą, vertybinius popierius, kurie nėra įtraukti į prekybą reguliuojamoje rinkoje, ir investicijų alternatyviose turto klasių rinkose suma negali būti didesnė kaip 40 procentų pensijų fondo grynųjų aktyvų.
+
+Straipsnio pakeitimai:
+[Nr. XV-486](../../pakeitimai/2025/XV-486.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17644
 
 48 straipsnis. Draudimas įgyti esminį poveikį vertybinius popierius ar pinigų rinkos priemones išleidžiančiam asmeniui
 
@@ -1055,15 +1143,48 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1875](../../pakeitimai/2018/XIII-1875.md), 2018-12-20, paskelbta TAR 2019-01-08, i. k. 2019-00225
 
+491 straipsnis. Investavimas į išvestines finansines priemones
+
+1. Pensijų turtą leidžiama investuoti tik į tas išvestines finansines priemones (įskaitant tas, kurios suteikia teisę tik gauti pinigų), kurios atitinka šias sąlygas:
+
+1) yra įtrauktos į prekybą šio įstatymo 45 straipsnio 1 dalies 1 ir 2 punktuose nurodytose rinkose arba jomis prekiaujama už tokių rinkų ribų;
+
+2) yra susietos su šio įstatymo 45 straipsnio 1 dalyje nurodytomis finansinėmis priemonėmis, finansiniais indeksais, palūkanų normomis, valiutomis ar valiutos kursais, į kuriuos, kaip nurodyta pensijų fondo taisyklėse, pensijų fondas turi teisę investuoti;
+
+3) kita sandorių dėl išvestinių finansinių priemonių, sudarytų už šio įstatymo 45 straipsnio 1 dalies 1 ir 2 punktuose nurodytų rinkų ribų, šalis atitinka priežiūros institucijos nustatytus kriterijus ir jai taikoma riziką ribojanti priežiūra;
+
+4) išvestines finansines priemones, kuriomis prekiaujama už šio įstatymo 45 straipsnio 1 dalies 1 ir 2 punktuose nurodytų rinkų ribų, kiekvieną dieną galima patikrinti, patikimai ir tiksliai įvertinti ir bet kuriuo metu parduoti ar kitaip atlyginamai realizuoti jų tikrąja verte.
+
+2. Valdymo įmonė privalo:
+
+1) riziką valdyti taip, kad galėtų bet kuriuo metu stebėti ir skaičiuoti investicinių sandorių (investicinių pozicijų) riziką ir jos poveikį bendrai investicinių priemonių portfelio rizikai;
+
+2) tiksliai ir nepriklausomai vertinti išvestinių finansinių priemonių, kuriomis prekiaujama už šio įstatymo 45 straipsnio 1 dalies 1 ir 2 punktuose nurodytų rinkų ribų, vertę;
+
+3) priežiūros institucijos nustatyta tvarka pateikti jai informaciją apie išvestinių finansinių priemonių rūšis, dėl jų kylančią riziką, kiekybines ribas ir metodus, kuriais vertinama su išvestinių finansinių priemonių sandoriais susijusi kiekvieno pensijų fondo rizika.
+
+3. Pagal sandorius dėl išvestinių finansinių priemonių prisiimtos rizikos apimtis negali būti didesnė už pensijų fondo grynųjų aktyvų vertę. Skaičiuojant rizikos apimtį, turi būti atsižvelgiama į išvestinės finansinės priemonės vertę skaičiavimo metu, sandorio šalies riziką, būsimus rinkos pasikeitimus ir laiką, kurio reikia įsipareigojimams pagal sandorius įvykdyti, taip pat į tai, kad išvestinė finansinė priemonė įeina į perleidžiamojo vertybinio popieriaus ar pinigų rinkos priemonės sudėtį. Į išvestines finansines priemones gali būti investuojama iki 35 procentų pensijų fondo grynųjų aktyvų vertės, bet tik tuo atveju, jeigu nebus viršytos šio įstatymo 47 straipsnyje nustatytos ribos. Nustatant, ar neviršytos šio įstatymo 47 straipsnyje nustatytos ribos, investicijos į su finansinių priemonių indeksu susietas išvestines finansines priemones skaičiuojamos atskirai.
+
+4. Pagal sandorius dėl išvestinių finansinių priemonių, sudarytų už šio įstatymo 45 straipsnio 1 dalies 1 ir 2 punktuose nurodytų rinkų ribų, prisiimtos rizikos apimtis negali būti didesnė kaip 5 procentai pensijų fondo grynųjų aktyvų vertės, o jeigu kita sandorio šalis yra šio įstatymo 45 straipsnio 1 dalies 4 punkte nurodyta kredito įstaiga – negali būti didesnė kaip 10 procentų pensijų fondo grynųjų aktyvų vertės.
+
+5. Kai pensijų turtas investuojamas į išvestines finansines priemones tik rizikai valdyti, šio straipsnio 2–4 dalys netaikomos, tačiau kiekviena išvestinė finansinė priemonė turi būti pagrįsta konkrečiu investiciniu sandoriu (investicine pozicija). Toks sandoris ir jo rizikai valdyti naudojama išvestinė finansinė priemonė turi būti nurodyti valdymo įmonės periodinėse ataskaitose.
+
+Papildyta straipsniu:
+[Nr. XV-486](../../pakeitimai/2025/XV-486.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17644
+
 50 straipsnis. Laikinas investavimo taisyklių nesilaikymas
 
 1. Pensijų fondas gali nesilaikyti šiame skirsnyje nustatytų investavimo apribojimų, jeigu jis pasinaudoja turimų perleidžiamųjų vertybinių popierių ar pinigų rinkos priemonių suteikiama pirmumo teise. Tokiu atveju, taip pat tada, kai investavimo taisyklių reikalavimai pažeidžiami dėl priežasčių, nepriklausančių nuo valdymo įmonės, neatitikimas turi būti pašalintas kuo greičiau, bet ne vėliau kaip per 6 mėnesius.
 
-2. Naujai sukurto pensijų fondo finansinių priemonių portfelis 6 mėnesius nuo pensijų fondo taisyklių patvirtinimo gali neatitikti šio įstatymo 47, 48 ir 49 straipsniuose nustatytų diversifikavimo reikalavimų.
+2. Naujai sukurto pensijų fondo investicinių priemonių portfelis 6 mėnesius nuo pensijų fondo taisyklių patvirtinimo gali neatitikti šio įstatymo 47, 48 ir 49 straipsniuose nustatytų diversifikavimo reikalavimų.
+Straipsnio dalies pakeitimai:
+[Nr. XV-486](../../pakeitimai/2025/XV-486.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17644
 
 3. Šiame skirsnyje nustatytus reikalavimus pažeidusi valdymo įmonė privalo nedelsdama apie pažeidimą raštu informuoti priežiūros instituciją, nurodydama pažeidimo priežastis, priemones, kurių ji ketina imtis padėčiai ištaisyti, ir numatomą pažeidimo ištaisymo terminą.
 
-4. Šio straipsnio 1 dalyje nustatyto termino, per kurį turi būti pašalintas neatitikimas, atsiradęs dėl priežasčių, nepriklausančių nuo valdymo įmonės, gali būti nesilaikoma, kai yra visos šios sąlygos:
+4. Šio straipsnio 1 dalyje nustatyto termino, per kurį turi būti pašalintas neatitikimas, atsiradęs dėl priežasčių, nepriklausančių nuo valdymo įmonės, gali būti nesilaikoma, kai investuojama į nekilnojamąjį turtą ir (ar) infrastruktūrą, taip pat kai yra visos šios sąlygos:
+Straipsnio dalies pakeitimai:
+[Nr. XV-486](../../pakeitimai/2025/XV-486.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17644
 
 1) investuojama alternatyvių turto klasių rinkoje;
 
@@ -1097,7 +1218,9 @@ INFORMACIJOS ATSKLEIDIMAS
 
 1. Valdymo įmonė privalo ne rečiau kaip kartą per kalendorinius metus pensijų fondo taisyklėse nustatyta tvarka raštu ar kitokia forma (jeigu to pageidauja dalyvis) pranešti kiekvienam jos valdomo pensijų fondo dalyviui apie sumokėtų pensijų įmokų dydį (nurodydama įmokų mokėtoją ar mokėtojus), jo asmeninėje pensijų sąskaitoje apskaičiuoto pensijų turto dydį (į pensijų sąskaitą įrašytų pensijų fondo vienetų skaičių, jų vertę), metinę pensijų fondo investicijų grąžą, išskaitytų mokesčių dydį. Valdymo įmonė dalyviui skirtame metiniame pranešime privalo nurodyti vietas, kuriose dalyvis gali susipažinti su pensijų fondo, kuriame jis kaupia pensijų įmokas, ir valdymo įmonės periodinėmis ataskaitomis.
 
-2. Valdymo įmonė turi užtikrinti, kad dalyviui jo pageidavimu būtų visada prieinamos periodinės ataskaitos, pensijų fondo taisyklės (jo prašymu valdymo įmonė turi padaryti ataskaitų ir taisyklių kopijas, o mokestis už jas negali viršyti pagaminimo sąnaudų), taip pat suteikta teisinga ir išsami informacija apie dalyvio asmeninėje pensijų sąskaitoje sukaupto turto dydį ir įmokų mokėjimą, valdymo įmonės ir pensijų fondo auditoriaus išvadas, investavimo galimybių pasirinkimą, dabartinį finansinių priemonių portfelį, su investicijomis susijusias rizikas ir išlaidas bei kitą šio straipsnio 1 dalyje nurodytą informaciją.
+2. Valdymo įmonė turi užtikrinti, kad dalyviui jo pageidavimu būtų visada prieinamos periodinės ataskaitos, pensijų fondo taisyklės (jo prašymu valdymo įmonė turi padaryti ataskaitų ir taisyklių kopijas, o mokestis už jas negali viršyti pagaminimo sąnaudų), taip pat suteikta teisinga ir išsami informacija apie dalyvio asmeninėje pensijų sąskaitoje sukaupto turto dydį ir įmokų mokėjimą, valdymo įmonės ir pensijų fondo auditoriaus išvadas, investavimo galimybių pasirinkimą, dabartinį investicinių priemonių portfelį, su investicijomis susijusias rizikas ir išlaidas bei kitą šio straipsnio 1 dalyje nurodytą informaciją.
+Straipsnio dalies pakeitimai:
+[Nr. XV-486](../../pakeitimai/2025/XV-486.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17644
 
 3. Kai dalyvis sulaukia pensinio amžiaus ar įgyja teisę į išmokas kitais Lietuvos Respublikos įstatymų numatytais atvejais, valdymo įmonė privalo suteikti jam išsamią informaciją apie išmokų pasirinkimo galimybes.
 
@@ -1194,7 +1317,9 @@ Papildyta straipsniu:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1454](../../pakeitimai/2022/XIV-1454.md), 2022-10-27, paskelbta TAR 2022-11-07, i. k. 2022-22565
 
-1) apriboti teisę pensijų fondo sąskaita sudaryti sandorius dėl finansinių priemonių įsigijimo;
+1) apriboti teisę pensijų fondo sąskaita sudaryti sandorius dėl investicinių priemonių įsigijimo;
+Straipsnio punkto pakeitimai:
+[Nr. XV-486](../../pakeitimai/2025/XV-486.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17644
 
 2) per priežiūros institucijos nustatytą terminą pašalinti teisės aktų pažeidimus arba veiklos trūkumus;
 
@@ -1277,7 +1402,13 @@ Straipsnio punkto pakeitimai:
 
 9) trukdoma priežiūros institucijai arba jos įgaliotiems asmenims atlikti patikrinimus;
 
-10) padaromi kiti šio įstatymo arba kitų teisės aktų, kurių laikymosi priežiūra priskirta priežiūros institucijos kompetencijai, pažeidimai.
+10) valdymo įmonės sprendimus dėl turto valdymo priimančių asmenų pareigas eina vienas ar keli asmenys, neatitinkantys pagal šio įstatymo 6 straipsnio 1 dalies 10 punktą nustatytų kvalifikacijos, darbo patirties ir nepriekaištingos reputacijos reikalavimų;
+Papildyta straipsnio punktu:
+[Nr. XV-486](../../pakeitimai/2025/XV-486.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17644
+
+11) padaromi kiti šio įstatymo arba kitų teisės aktų, kurių laikymosi priežiūra priskirta priežiūros institucijos kompetencijai, pažeidimai.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XV-486](../../pakeitimai/2025/XV-486.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17644
 
 2. Poveikio priemonių taikymo tvarką nustato Lietuvos banko įstatymas.
 
@@ -1294,7 +1425,9 @@ Papildyta straipsniu:
 
 4. Atstovas veiklos priežiūrai nesutinka su valdymo įmonės vadovų sprendimais, jeigu jie, jo nuomone, prieštarauja saugią ir patikimą valdymo įmonės ar investicinės bendrovės veiklą reglamentuojantiems teisės aktams ar dėl kitų priežasčių kelia grėsmę valdymo įmonės veiklos stabilumui ir patikimumui. Atstovui veiklos priežiūrai, atliekančiam savo funkcijas, mutatis mutandis taikomos Lietuvos banko įstatymo 421 straipsnio 5 dalies 1, 3, 11 ir 12 punktų nuostatos. Atstovas veiklos priežiūrai privalo teikti priežiūros institucijai jos nustatytą informaciją.
 
-5. Apie priimtą sprendimą paskirti atstovą veiklos priežiūrai ar jį atšaukti ne vėliau kaip kitą darbo dieną po sprendimo priėmimo dienos pranešama valdymo įmonei ar investicinei bendrovei ir Juridinių asmenų registrui, taip pat paskelbiama priežiūros institucijos interneto svetainėje.
+5. Apie priimtą sprendimą paskirti atstovą veiklos priežiūrai ar jį atšaukti ne vėliau kaip kitą darbo dieną po sprendimo priėmimo dienos pranešama valdymo įmonei ar investicinei bendrovei ir Juridinių asmenų registro duomenų tvarkytojui, taip pat paskelbiama priežiūros institucijos interneto svetainėje.
+Straipsnio dalies pakeitimai:
+[Nr. XV-486](../../pakeitimai/2025/XV-486.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17644
 
 6. Atstovas veiklos priežiūrai atšaukiamas, kai:
 
@@ -1498,3 +1631,8 @@ Lietuvos Respublikos papildomo savanoriško pensijų kaupimo įstatymo Nr. VIII-
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1601](../../pakeitimai/2022/XIV-1601.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25179
 Lietuvos Respublikos papildomo savanoriško pensijų kaupimo įstatymo Nr. VIII-1212 58 straipsnio pakeitimo įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-486](../../pakeitimai/2025/XV-486.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17644
+Lietuvos Respublikos papildomo savanoriško pensijų kaupimo įstatymo Nr. VIII-1212 2, 6, 7, 13, 20, 21, 31, 32, 35, 40, 45, 46, 47, 50, 52, 58, 58-2 ir 58-3 straipsnių pakeitimo ir Įstatymo papildymo 5-1, 7-1 ir 49-1 straipsniais įstatymas
