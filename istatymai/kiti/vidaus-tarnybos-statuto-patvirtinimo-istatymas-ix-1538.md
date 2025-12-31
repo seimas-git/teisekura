@@ -159,7 +159,9 @@ Lietuvos Respublikos vidaus tarnybos statutas (toliau – Statutas) nustato vida
 
 2. Pareigūnų pareigybių grupės, joms priskirtos pareigūnų pareigybės, centrinių statutinių įstaigų vadovų pareiginės algos koeficientų intervalas ir mažiausi pareigūnų pareiginių algų koeficientai nustatyti Statuto priede.
 
-3. Statuto priede nurodytų 8, 9 ir 10 pareigybių grupių pareigybėms būtinas ne žemesnis kaip vidurinis išsilavinimas ir įgyta profesinė kvalifikacija, 6 ir 7 pareigybių grupių pareigybėms – ne žemesnis kaip aukštasis koleginis arba jam lygiavertis išsilavinimas, iki 2009 metų įgytas aukštesnysis išsilavinimas arba iki 1995 metų įgytas specialusis vidurinis išsilavinimas, 1, 2, 3, 4, 5 pareigybių grupių pareigybėms – aukštasis universitetinis arba jam lygiavertis išsilavinimas. Kitus papildomus reikalavimus, taikomus pretenduojant eiti centrinės statutinės įstaigos vadovo pareigas, nustato ministras, o papildomus reikalavimus, taikomus pretenduojant eiti kitas pareigūnų pareigas, nustato centrinių statutinių įstaigų vadovai ar jų įgalioti asmenys.
+3. Statuto priede nurodytų 8, 9 ir 10 pareigybių grupių pareigybėms būtinas ne žemesnis kaip vidurinis išsilavinimas ir įgyta kvalifikacija, 6 ir 7 pareigybių grupių pareigybėms – ne žemesnis kaip aukštasis koleginis arba jam lygiavertis išsilavinimas, iki 2009 metų įgytas aukštesnysis išsilavinimas arba iki 1995 metų įgytas specialusis vidurinis išsilavinimas, 1, 2, 3, 4, 5 pareigybių grupių pareigybėms – aukštasis universitetinis arba jam lygiavertis išsilavinimas. Kitus papildomus reikalavimus, taikomus pretenduojant eiti centrinės statutinės įstaigos vadovo pareigas, nustato ministras, o papildomus reikalavimus, taikomus pretenduojant eiti kitas pareigūnų pareigas, nustato centrinių statutinių įstaigų vadovai ar jų įgalioti asmenys.
+Straipsnio dalies pakeitimai:
+[Nr. XV-689](../../pakeitimai/2025/XV-689.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22979
 
 4. Pareigūnų pareigybės aprašomos ir vertinamos vadovaujantis vidaus reikalų ministro tvirtinama pareigūnų pareigybių aprašymo ir vertinimo metodika, suderinta su teisingumo ir finansų ministrais.
 
@@ -177,11 +179,17 @@ Lietuvos Respublikos vidaus tarnybos statutas (toliau – Statutas) nustato vida
 
 3. Darbo santykius ir socialines garantijas reglamentuojantys įstatymai, kiti įstatymai pareigūnams taikomi tiek, kiek jų tarnybos santykiai ir socialinės garantijos nereglamentuoti Statute, kituose statutinių įstaigų veiklą reglamentuojančiuose įstatymuose.
 
-4. Kai pareigūnai atlieka statutinių įstaigų veiklą reglamentuojančiuose įstatymuose nustatytas funkcijas, kurios susijusios su didesniu pavojumi ar didesne rizika šių pareigūnų gyvybei ir sveikatai ir kuriomis užtikrinamas statutinei įstaigai nustatytų uždavinių ir funkcijų įgyvendinimas (toliau – specifinė veikla), šiems pareigūnams taikomos pareigūnų saugos ir sveikatos užtikrinimo nuostatos, įtvirtintos kenksmingų ir pavojingų veiksnių valdymo vidaus tarnybos sistemoje tvarkos apraše, kurį, suderinęs su teisingumo ir finansų ministrais, tvirtina vidaus reikalų ministras. Kai pareigūnai vykdo veiklą, nepriskiriamą specifinei veiklai, jiems taikomos Lietuvos Respublikos darbuotojų saugos ir sveikatos įstatyme ir kituose darbuotojų saugos ir sveikatos norminiuose teisės aktuose nustatyti darbuotojų saugos ir sveikatos reikalavimai. Kenksmingųjų ir pavojingųjų veiksnių valdymo vidaus tarnybos sistemoje tvarką, suderinęs su teisingumo ir finansų ministrais, nustato vidaus reikalų ministras.
+4. Kai pareigūnai atlieka statutinių įstaigų veiklą reglamentuojančiuose įstatymuose nustatytas funkcijas, kurios susijusios su didesniu pavojumi ar didesne rizika šių pareigūnų gyvybei ir sveikatai ir kuriomis užtikrinamas statutinei įstaigai nustatytų uždavinių ir funkcijų įgyvendinimas (toliau – specifinė veikla), šiems pareigūnams taikomos pareigūnų saugos ir sveikatos užtikrinimo nuostatos, įtvirtintos kenksmingų ir pavojingų veiksnių valdymo vidaus tarnybos sistemoje tvarkos apraše, kurį, suderinęs su teisingumo ir finansų ministrais, tvirtina vidaus reikalų ministras. Kai pareigūnai vykdo veiklą, nepriskiriamą specifinei veiklai, jiems taikomi Lietuvos Respublikos darbuotojų saugos ir sveikatos įstatyme ir kituose darbuotojų saugos ir sveikatos norminiuose teisės aktuose nustatyti darbuotojų saugos ir sveikatos reikalavimai.
+Straipsnio dalies pakeitimai:
+[Nr. XV-689](../../pakeitimai/2025/XV-689.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22979
 
-5. Karjeros valstybės tarnautojams, tarnaujantiems ar siekiantiems tarnauti statutinėse įstaigose, taikomos Statuto 10 straipsnio 2 dalies 2 punkto, 15 straipsnio 1 dalies 5 ir 7 punktų ir 23 straipsnio 3 dalies (ši dalis netaikoma asmenims, siekiantiems tarnauti statutinėse įstaigose) nuostatos. Muitinės departamento, Policijos departamento ir jiems pavaldžių statutinių įstaigų, Valstybės sienos apsaugos tarnybos, Finansinių nusikaltimų tyrimo tarnybos karjeros valstybės tarnautojams, be minėtųjų, taikomos ir Statuto 8 straipsnio 2 dalies 1 punkto, taip pat 15 straipsnio 1 dalies 2 punkto nuostatos, o teisingumo ministro valdymo srities statutinių įstaigų karjeros valstybės tarnautojams – ir Statuto 8 straipsnio 2 dalies 1, 2 ir 3 punktų, 15 straipsnio 1 dalies 2 punkto ir 23 straipsnio 1 dalies 10 punkto nuostatos.
+5. Karjeros valstybės tarnautojams, tarnaujantiems ar siekiantiems tarnauti statutinėse įstaigose, taikomos Statuto 10 straipsnio 2 dalies 2 punkto, 15 straipsnio 1 dalies 5 ir 7 punktų ir 23 straipsnio 3 dalies (ši dalis netaikoma asmenims, siekiantiems tarnauti statutinėse įstaigose) nuostatos. Muitinės departamento, Policijos departamento ir jiems pavaldžių statutinių įstaigų, Valstybės sienos apsaugos tarnybos, Finansinių nusikaltimų tyrimo tarnybos karjeros valstybės tarnautojams, be minėtųjų, taikomos ir Statuto 8 straipsnio 2 dalies 1 punkto, taip pat 15 straipsnio 1 dalies 2 punkto nuostatos, o teisingumo ministro valdymo srities statutinių įstaigų karjeros valstybės tarnautojams – ir Statuto 8 straipsnio 2 dalies 1, 2 ir 3 punktų, 15 straipsnio 1 dalies 2 punkto ir 23 straipsnio 2 dalies nuostatos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-689](../../pakeitimai/2025/XV-689.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22979
 
-6. Darbuotojams, dirbantiems pagal darbo sutartis statutinėse įstaigose, taikomos Statuto 23 straipsnio 3 dalies nuostatos. Muitinės departamento, Policijos departamento ir jiems pavaldžių statutinių įstaigų, Valstybės sienos apsaugos tarnybos, Finansinių nusikaltimų tyrimo tarnybos darbuotojams, dirbantiems ar siekiantiems dirbti pagal darbo sutartis, taip pat taikomos ir Statuto 8 straipsnio 2 dalies 1 punkto, 10 straipsnio 2 dalies 2 punkto ir 15 straipsnio 1 dalies 2 ir 5 punktų nuostatos, o teisingumo ministro valdymo srities statutinių įstaigų darbuotojams, dirbantiems ar siekiantiems dirbti pagal darbo sutartis, ir nuteistųjų užimtumą darbine veikla organizuojančios įstaigos administracijos darbuotojams – Statuto 8 straipsnio 2 dalies 1, 2 ir 3 punktų, 10 straipsnio 2 dalies 2 punkto, 15 straipsnio 1 dalies 2 ir 5 punktų ir 23 straipsnio 1 dalies 10 punkto nuostatos.
+6. Darbuotojams, dirbantiems pagal darbo sutartis statutinėse įstaigose, taikomos Statuto 23 straipsnio 3 dalies nuostatos. Muitinės departamento, Policijos departamento ir jiems pavaldžių statutinių įstaigų, Valstybės sienos apsaugos tarnybos, Finansinių nusikaltimų tyrimo tarnybos darbuotojams, dirbantiems ar siekiantiems dirbti pagal darbo sutartis, taip pat taikomos ir Statuto 8 straipsnio 2 dalies 1 punkto, 10 straipsnio 2 dalies 2 punkto ir 15 straipsnio 1 dalies 2 ir 5 punktų nuostatos, o teisingumo ministro valdymo srities statutinių įstaigų darbuotojams, dirbantiems ar siekiantiems dirbti pagal darbo sutartis, ir nuteistųjų užimtumą darbine veikla organizuojančios įstaigos administracijos darbuotojams – Statuto 8 straipsnio 2 dalies 1, 2 ir 3 punktų, 10 straipsnio 2 dalies 2 punkto, 15 straipsnio 1 dalies 2 ir 5 punktų ir 23 straipsnio 2 dalies nuostatos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-689](../../pakeitimai/2025/XV-689.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22979
 
 II SKYRIUS
 VIDAUS TARNYBA
@@ -315,7 +323,9 @@ e) už kitų nei šio punkto d papunktyje nurodytų neatsargių nusikalstamų ve
 
 5. Šio straipsnio 3 dalies 1 punkte nurodytas su mokymu susijusias išlaidas sudaro Statuto 17 straipsnio 5 dalyje nurodyta studijų kaina ir Statuto 17 straipsnio 7 dalyje nurodytos paramos lėšos.
 
-6. Šio straipsnio 3 dalies 2 ir 3 punktuose nurodytos su mokymu susijusios išlaidos apskaičiuojamos vadovaujantis Lietuvos Respublikos Vyriausybės tvirtinama statutinių profesinio mokymo įstaigų profesinio mokymo lėšų skaičiavimo vienam mokiniui metodika.
+6. Šio straipsnio 3 dalies 2 ir 3 punktuose nurodytos su mokymu susijusios išlaidos apskaičiuojamos vadovaujantis Lietuvos Respublikos Vyriausybės tvirtinama statutinių profesinio mokymo įstaigų profesinio mokymo lėšų skaičiavimo vienam kursantui metodika.
+Straipsnio dalies pakeitimai:
+[Nr. XV-689](../../pakeitimai/2025/XV-689.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22979
 
 13 straipsnis. Baigusių statutines profesinio mokymo įstaigas, statutinių profesinių mokymo įstaigų įvadinio mokymo kursus ar aukštąsias mokyklas asmenų priėmimas į vidaus tarnybą
 
@@ -599,7 +609,9 @@ Pareigūnai į aukštesnes pareigas gali būti perkeliami tarnybinės veiklos ve
 
 4. Asmenys, kurie iki paskyrimo centrinių statutinių įstaigų vadovais ar centrinės statutinės įstaigos vadovo pavaduotojais ėjo pareigūno pareigas, pasibaigus centrinės statutinės įstaigos vadovo kadencijai ar centrinės statutinės įstaigos vadovo pavaduotojo tarnybos einant šias pareigas laikotarpiui, taip pat nutrūkus centrinės statutinės įstaigos vadovo ar šios įstaigos vadovo pavaduotojo įgaliojimams kitais pagrindais, išskyrus atvejus, kai įgaliojimai nutrūksta dėl priežasčių, susijusių su netinkamu pareigų atlikimu, savo rašytiniu sutikimu gali būti paskirti į laisvas pareigūno pareigas, kurias ėjo iki paskyrimo į centrinės statutinės įstaigos vadovo ar centrinės statutinės įstaigos vadovo pavaduotojo pareigas, o kai šių pareigų nėra, – į kitas lygiavertes ar žemesnes pareigūno pareigas toje pačioje arba kitoje statutinėje įstaigoje.
 
-5. Pasibaigus centrinės statutinės įstaigos vadovo kadencijai ar šios įstaigos vadovo pavaduotojo tarnybos einant šias pareigas laikotarpiui, jeigu jie nesutinka šio straipsnio 4 dalyje nustatyta tvarka būti paskirti į kitas pareigūno pareigas, šie pareigūnai atleidžiami iš vidaus tarnybos Statuto 74 straipsnio 1 dalies 16 punkte nustatytu pagrindu.
+5. Neteko galios nuo 2026-01-01
+Straipsnio dalies naikinimas:
+[Nr. XV-689](../../pakeitimai/2025/XV-689.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22979
 
 6. Visais Statute nustatytais atvejais sprendimus dėl centrinių statutinių įstaigų vadovų tarnybos santykių (išskyrus sprendimus dėl skyrimo į pareigas, laipsnio suteikimo, atleidimo iš pareigų ir tarnybinių nuobaudų skyrimo), neatsižvelgiant į tai, kas juos paskyrė į šias pareigas, priima ministras.
 
@@ -769,7 +781,9 @@ c) gali perkelti šį pareigūną į kitas lygiavertes pareigas, kurioms netaiko
 
 2) perkelti pareigūną į aukštesnes pareigas, išskyrus Statuto 27 straipsnio 5 dalyje nurodytas pareigas;
 
-3) taikyti pareigūnui Statuto 39 straipsnio 2 dalies 2, 3, 4 ir 5 punktuose nustatytas skatinimo priemones.
+3) skatinti pareigūną Statuto 39 straipsnio 2 dalies 2, 3, 4 ir 5 punktuose ir 10 dalyje nustatytais skatinimo būdais.
+Straipsnio punkto pakeitimai:
+[Nr. XV-689](../../pakeitimai/2025/XV-689.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22979
 
 16. Vertinimo komisijai įvertinus pareigūno tarnybinę veiklą kaip atitinkančią lūkesčius, iki tarnybinės veiklos vertinimo buvusi pareigūno teisinė padėtis nesikeičia. Šiuo atveju vertinimo komisija pareigūną į pareigas skiriančiam asmeniui gali siūlyti pareigūnui skirti padėką.
 
@@ -1040,11 +1054,15 @@ PAREIGŪNŲ SKATINIMAS IR ATSAKOMYBĖ
 
 3. Pareigūną nuo pareigų nušalina pareigūną į pareigas skiriantis asmuo įsakymu savo iniciatyva arba gavęs įgalioto atlikti tarnybinį patikrinimą asmens motyvuotą teikimą. Šio straipsnio 1 dalies 1 punkte nustatytu atveju ne darbo dieną ar statutinės įstaigos ne darbo valandomis pareigūną nuo pareigų žodiniu sprendimu nušalina pareigūną į pareigas skiriantis asmuo arba jo įgaliotas asmuo; šiuo atveju sprendimas nušalinti pareigūną nuo pareigų įforminamas artimiausią statutinės įstaigos darbo dieną. Sprendime nušalinti pareigūną nuo pareigų turi būti nurodomas laikotarpis, kuriam pareigūnas nušalinamas nuo pareigų, nušalinimo nuo pareigų priežastys, teisinis pagrindas, šio sprendimo apskundimo tvarka ir terminai.
 
-4. Nušalintam nuo pareigų pareigūnui, įskaitant nušalintąjį Baudžiamojo proceso kodekse nustatyta tvarka, nušalinimo nuo pareigų laikotarpiu darbo užmokestis ir Statuto 65 straipsnio 4 dalyje nurodyti butpinigiai nemokami.
+4. Nušalintam nuo pareigų pareigūnui, įskaitant nušalintąjį Baudžiamojo proceso kodekse nustatyta tvarka, nušalinimo nuo pareigų laikotarpiu darbo užmokestis, Statuto 65 straipsnio 4 dalyje nurodyti butpinigiai ir Statuto 70 straipsnio 9 dalyje nurodyta kompensacija už ilgalaikę tarnybą nemokami.
+Straipsnio dalies pakeitimai:
+[Nr. XV-689](../../pakeitimai/2025/XV-689.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22979
 
 5. Nušalintas nuo pareigų pareigūnas, išskyrus šio straipsnio 1 dalies 1 punkte nustatytu atveju nušalintą nuo pareigų pareigūną, iš karto po nušalinimo nuo pareigų grąžina pareigūno tarnybinį pažymėjimą, specialų ženklą, tarnybinį šaunamąjį ginklą, specialiąsias priemones ir sprogmenis pareigūną į pareigas skiriančiam asmeniui arba jo įgaliotam asmeniui, taip pat atiduoda jam patikėtus tarnybinius dokumentus, inventorių, kitas darbo priemones. Šio straipsnio 1 dalies 1 punkte nustatytu atveju nušalintas nuo pareigų pareigūnas iš karto po nušalinimo nuo pareigų grąžina pareigūno tarnybinį pažymėjimą, specialų ženklą, tarnybinį šaunamąjį ginklą, specialiąsias priemones ir sprogmenis savo tiesioginiam vadovui arba neblaivumą (girtumą) ar apsvaigimą statutinėje įstaigoje įgaliotam patikrinti asmeniui.
 
-6. Kai šio straipsnio 2 dalies 2 ir 3 punktuose nustatytais pagrindais nušalintam nuo pareigų pareigūnui, pasibaigus baudžiamajam procesui, nėra priimamas apkaltinamasis nuosprendis arba atliekant tarnybinį patikrinimą nustatoma, kad pareigūnas nėra padaręs tarnybinio nusižengimo, dėl kurio buvo pradėtas tarnybinis patikrinimas ir pareigūnas buvo nušalintas nuo pareigų, kad pareigūnas nėra pripažintas kaltu dėl administracinio nusižengimo ar nusikalstamos veikos padarymo, taip pat tais atvejais, kai pasibaigus pareigūno, kuris nušalintas nuo pareigų šio straipsnio 1 dalies 2 punkte nustatyta tvarka, nušalinimo terminui nėra atsiradęs pagrindas atleisti jį iš pareigų, šis pareigūnas toliau eina pareigas ir per 10 darbo dienų nuo tos dienos, kurią vėl pradėjo jas eiti, jam sumokamas darbo užmokestis ir nesumokėti Statuto 65 straipsnio 4 dalyje nurodyti butpinigiai už laikotarpį, kurį jis buvo nušalintas nuo pareigų, taip pat delspinigiai, kurių dydį tvirtina socialinės apsaugos ir darbo ministras. Delspinigiai nemokami, jeigu pareigūnui žala atlyginta kituose įstatymuose nustatyta tvarka.
+6. Kai šio straipsnio 2 dalies 2 ir 3 punktuose nustatytais pagrindais nušalintam nuo pareigų pareigūnui, pasibaigus baudžiamajam procesui, nėra priimamas apkaltinamasis nuosprendis arba atliekant tarnybinį patikrinimą nustatoma, kad pareigūnas nėra padaręs tarnybinio nusižengimo, dėl kurio buvo pradėtas tarnybinis patikrinimas ir pareigūnas buvo nušalintas nuo pareigų, kad pareigūnas nėra pripažintas kaltu dėl administracinio nusižengimo ar nusikalstamos veikos padarymo, taip pat tais atvejais, kai pasibaigus pareigūno, kuris nušalintas nuo pareigų šio straipsnio 1 dalies 2 punkte nustatyta tvarka, nušalinimo terminui nėra atsiradęs pagrindas atleisti jį iš pareigų, šis pareigūnas toliau eina pareigas ir per 10 darbo dienų nuo tos dienos, kurią vėl pradėjo jas eiti, jam sumokami nesumokėti: darbo užmokestis, Statuto 65 straipsnio 4 dalyje nurodyti butpinigiai ir Statuto 70 straipsnio 9 dalyje nurodyta kompensacija už ilgalaikę tarnybą už laikotarpį, kurį jis buvo nušalintas nuo pareigų, taip pat delspinigiai, kurių dydį tvirtina socialinės apsaugos ir darbo ministras. Delspinigiai nemokami, jeigu pareigūnui žala atlyginta kituose įstatymuose nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-689](../../pakeitimai/2025/XV-689.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22979
 
 7. Laikotarpis, kurį pareigūnas buvo nušalintas nuo pareigų, į vidaus tarnybos stažą neįskaitomas, išskyrus atvejus, kai atliekant tarnybinį patikrinimą nustatoma, kad pareigūnas nėra padaręs tarnybinio nusižengimo, dėl kurio buvo pradėtas tarnybinis patikrinimas ir pareigūnas buvo nušalintas nuo pareigų, kai jis nėra pripažintas kaltu dėl administracinio nusižengimo ar dėl nusikalstamos veikos padarymo, taip pat tuos atvejus, kai pasibaigus pareigūno, kuris buvo nušalintas nuo pareigų šio straipsnio 1 dalies 2 punkte nustatyta tvarka, nušalinimo terminui nėra atsiradęs pagrindas atleisti pareigūną iš pareigų arba pareigūnas Statuto 31 straipsnio 4 dalyje nustatyta tvarka buvo perkeltas į kitas pareigas.
 
@@ -1163,7 +1181,9 @@ PAREIGŪNŲ DARBO LAIKAS IR ATOSTOGOS
 
 6. Pareigūnams gali būti suteikiamos Darbo kodekse numatytos nėštumo ir gimdymo atostogos, tėvystės atostogos, atostogos vaikui prižiūrėti, kūrybinės ir mokymosi atostogos, nemokamos atostogos.
 
-7. Mokymosi atostogų suteikimo pareigūnams ir jų apmokėjimo sąlygas ir tvarką nustato ministras.
+7. Mokymosi atostogų suteikimo pareigūnams ir jų apmokėjimo sąlygas ir tvarką nustato ministras. Šakos kolektyvinėje sutartyje gali būti susitarta dėl šioje dalyje nurodytų mokymosi atostogų suteikimo, apmokėjimo kitokių sąlygų ir tvarkos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-689](../../pakeitimai/2025/XV-689.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22979
 
 8. Šakos kolektyvinėje sutartyje gali būti susitarta ir dėl kitų papildomų atostogų trukmės, sąlygų ir suteikimo tvarkos.
 
@@ -1274,7 +1294,9 @@ Straipsnio dalies pakeitimai:
 
 2) už tarnybos specifiką, nustatytą pareigūnų darbo apmokėjimo sistemoje;
 
-3) už darbą nustačius pareigūną veikiančius kenksminguosius ir (ar) pavojinguosius veiksnius;
+3) už darbą nustačius pareigūną veikiančius kenksmingus ir (ar) pavojingus veiksnius;
+Straipsnio punkto pakeitimai:
+[Nr. XV-689](../../pakeitimai/2025/XV-689.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22979
 
 4) trūkstant darbo rinkoje tam tikrų profesijų, atsižvelgiant į Vyriausybės ar jos įgaliotos institucijos nustatytą atskirų profesijų, kurių darbuotojų trūksta Lietuvos Respublikoje, sąrašą.
 
@@ -1473,9 +1495,18 @@ Pareigūnų, jų šeimos narių, nurodytų Statuto 33 straipsnio 7 dalyje, ir j�
 
 7. Šio straipsnio 5 dalyje nurodytos garantijos taikomos, jeigu pareigūno tarnybos vietovėje pareigūnas ar jo sutuoktinis, sugyventinis (partneris), nepilnamečiai vaikai (įvaikiai) ar kiti kartu su pareigūnu gyvenantys jo šeimos nariai, nurodyti Statuto 33 straipsnio 7 dalyje, neturi nuosavybės teise priklausančios tinkamos gyventi vienam asmeniui ar šeimai ir atitinkančios statybos bei specialiųjų normų (higienos, gaisrinės saugos ir kitų) reikalavimus gyvenamosios patalpos.
 
-8. Asmeniui, priimamam į vidaus tarnybą Statuto 13 ar 14 straipsnyje nustatytais atvejais ir skiriamam į pareigas tam tikroje tarnybos vietovėje, taip pat pareigūnui, Statuto 27 ir 30 straipsniuose nustatytais atvejais perkeliamam į pareigas kitoje tarnybos vietovėje, su statutine įstaiga sudariusiems papildomą susitarimą, pagal kurį paskirtasis ar perkeltasis į pareigas įsipareigoja susitarime nustatytą laiką, bet ne trumpiau kaip 3 metus, išdirbti susitarime nurodytoje statutinėje įstaigoje ar šios įstaigos padalinyje, gali būti skiriama iki 7 minimaliųjų mėnesinių algų dydžio vienkartinė skatinamoji išmoka. Vienkartinių skatinamųjų išmokų dydžius, skyrimo sąlygas ir tvarką, tarnybos vietoves ir atvejus, kai neišdirbus susitarime nustatyto laiko pareigūnai privalo grąžinti skirtą vienkartinę skatinamąją išmoką ar jos dalį proporcingai neištarnautam laikui, nustato centrinių statutinių įstaigų vadovai. Vienkartinės skatinamosios išmokos mokamos iš centrinei statutinei įstaigai skirtų valstybės biudžeto asignavimų ar kitų teisėtai gautų lėšų.
+8. Asmeniui, priimamam į vidaus tarnybą Statuto 13 ar 14 straipsnyje nustatytais atvejais ir skiriamam į pareigūno pareigas tam tikroje tarnybos vietovėje, taip pat pareigūnui, Statuto 27 ir 30 straipsniuose nustatytais atvejais perkeliamam į pareigas kitoje tarnybos vietovėje, su statutine įstaiga sudariusiems papildomą susitarimą, pagal kurį paskirtasis ar perkeltasis į pareigas įsipareigoja susitarime nustatytą laiką, bet ne trumpiau kaip 3 metus išdirbti susitarime nurodytoje statutinėje įstaigoje ar šios įstaigos padalinyje, gali būti skiriama vienkartinė skatinamoji išmoka. Vienkartinių skatinamųjų išmokų dydžius, skyrimo sąlygas ir tvarką, tarnybos vietoves ir atvejus, kai neišdirbus susitarime nustatyto laiko pareigūnai privalo grąžinti skirtą vienkartinę skatinamąją išmoką ar jos dalį proporcingai neištarnautam laikui, nustato centrinių statutinių įstaigų vadovai. Vienkartinės skatinamosios išmokos mokamos iš centrinei statutinei įstaigai skirtų valstybės biudžeto asignavimų ar kitų teisėtai gautų lėšų. Iš centrinei statutinei įstaigai skirtų valstybės biudžeto asignavimų mokamos vienkartinės skatinamosios išmokos dydis negali viršyti 7 minimaliųjų mėnesinių algų dydžio.
+Straipsnio dalies pakeitimai:
+[Nr. XV-689](../../pakeitimai/2025/XV-689.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22979
 
-9. Šakos kolektyvinėje sutartyje gali būti susitarta dėl šiame straipsnyje nurodytų pašalpų, išmokų ar kompensacijų kitokių mokėjimo sąlygų ir tvarkos.
+9. Pareigūnams, kurių Statuto 56 straipsnio 1 dalyje nurodytas vidaus tarnybos stažas sudaro 25 ar daugiau metų, taip pat pareigūnams, kurie yra ištarnavę Lietuvos Respublikos pareigūnų ir karių valstybinių pensijų įstatymo 6 ir 16 straipsniuose nustatytą tarnybos laiką, jeigu jis atitinka Pareigūnų ir karių valstybinių pensijų įstatymo 3 straipsnio 3 dalyje nustatytą tarnybos trukmę, iš centrinei statutinei įstaigai skirtų valstybės biudžeto asignavimų kas mėnesį, kol pareigūnas eina pareigas, mokama 0,167 bazinio dydžio kompensacija už ilgalaikę tarnybą.
+Papildyta straipsnio dalimi:
+[Nr. XV-689](../../pakeitimai/2025/XV-689.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22979
+
+10. Šakos kolektyvinėje sutartyje gali būti susitarta dėl šiame straipsnyje nurodytų pašalpų, išmokų ar kompensacijų kitokių mokėjimo sąlygų ir tvarkos.
+
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-689](../../pakeitimai/2025/XV-689.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22979
 
 71 straipsnis. Kitos garantijos
 
@@ -1567,11 +1598,17 @@ ATLEIDIMAS IŠ VIDAUS TARNYBOS IR GRĄŽINIMAS Į VIDAUS TARNYBĄ
 
 15) kai iš jo atimamos specialiosios teisės, susijusios su jo tiesioginių pareigų atlikimu;
 
-16) pasibaigus įstatymų nustatytam tarnybos einant tam tikras pareigas laikotarpiui, kai jis nesutinka eiti jam pasiūlytų kitų pareigų;
+16) pasibaigia centrinės statutinės įstaigos vadovo kadencija;
+Straipsnio punkto pakeitimai:
+[Nr. XV-689](../../pakeitimai/2025/XV-689.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22979
 
 17) šalių susitarimu;
 
-18) kai pasibaigia Statuto 49 straipsnio 1 dalies 1–10 punktuose nurodytos aplinkybės, dėl kurių pareigūnas iš centrinės statutinės įstaigos personalo rezervo buvo laikinai pasitelktas pareigūno tarnybinėms pareigoms atlikti grąžinant jį į vidaus tarnybą.
+18) kai pasibaigia Statuto 49 straipsnio 1 dalies 1–10 punktuose nurodytos aplinkybės, dėl kurių pareigūnas iš centrinės statutinės įstaigos personalo rezervo buvo laikinai pasitelktas pareigūno tarnybinėms pareigoms atlikti grąžinant jį į vidaus tarnybą;
+
+19) pasibaigus įstatymų nustatytam tarnybos einant tam tikras pareigas laikotarpiui, kai pareigūnas nėra paskiriamas į kitas pareigūno pareigas.
+Papildyta straipsnio punktu:
+[Nr. XV-689](../../pakeitimai/2025/XV-689.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22979
 
 2. Atleisti pareigūną iš vidaus tarnybos gali pareigūną į pareigas skiriantis asmuo.
 
@@ -1605,15 +1642,21 @@ Pareigūnas gali pateikti jį į pareigas skiriančiam asmeniui, o pareigūną �
 
 2. Statuto 74 straipsnio 1 dalies 11 punkte nurodytu pagrindu pareigūnas atleidžiamas iš vidaus tarnybos, apie galimą atleidimą jį įspėjus raštu ne vėliau kaip prieš vieną mėnesį iki atleidimo dienos. Pareigūnui, kuriam iki Lietuvos Respublikos socialinio draudimo pensijų įstatymo nustatyto socialinio draudimo senatvės pensijos amžiaus (toliau – senatvės pensijos amžius) yra likę ne daugiau kaip 5 metai, šis įspėjimo apie galimą atleidimą iš vidaus tarnybos terminas dvigubinamas, o pareigūnui, auginančiam vaiką (įvaikį) iki 14 metų ar auginančiam vaiką (įvaikį) su negalia iki 18 metų, taip pat pareigūnui, kuriam iki senatvės pensijos amžiaus yra likę mažiau kaip 2 metai, trigubinamas. Nėščia pareigūnė (kai statutinė įstaiga likviduojama) apie galimą atleidimą iš vidaus tarnybos turi būti įspėjama raštu ne vėliau kaip prieš 4 mėnesius iki atleidimo dienos. Įspėjimas apie galimą atleidimą iš vidaus tarnybos netenka galios, jei nuo jo termino pabaigos praeina daugiau kaip vienas mėnuo, neįskaitant pareigūno laikinojo nedarbingumo ir atostogų laiko.
 
-3. Pareigūnas Statuto 74 straipsnio 1 dalies 16 ir 18 punktuose nurodytais pagrindais atleidžiamas iš vidaus tarnybos kitą dieną po to, kai pasibaigia įstatymų nustatytas tarnybos einant tas pareigūno pareigas laikotarpis arba Statuto 49 straipsnio 1 dalies 1–10 punktuose nurodytos aplinkybės, dėl kurių pareigūnas iš centrinės statutinės įstaigos personalo rezervo buvo laikinai pasitelktas pareigūno tarnybinėms pareigoms atlikti grąžinant jį į vidaus tarnybą.
+3. Pareigūnas Statuto 74 straipsnio 1 dalies 18 punkte nurodytu pagrindu atleidžiamas iš vidaus tarnybos kitą dieną po to, kai pasibaigia Statuto 49 straipsnio 1 dalies 1–10 punktuose nurodytos aplinkybės, dėl kurių pareigūnas iš centrinės statutinės įstaigos personalo rezervo buvo laikinai pasitelktas pareigūno tarnybinėms pareigoms atlikti grąžinant jį į vidaus tarnybą. Pareigūnas Statuto 74 straipsnio 1 dalies 16 ir 19 punktuose nurodytais pagrindais atleidžiamas iš vidaus tarnybos paskutinę centrinės statutinės įstaigos vadovo kadencijos ar įstatymų nustatyto tarnybos einant tam tikras pareigūno pareigas laikotarpio dieną, o jeigu ši diena yra ne darbo arba švenčių diena, šis pareigūnas atleidžiamas iš vidaus tarnybos po jos einančią darbo dieną. Ši (Šios) papildoma (-os) ne darbo arba švenčių diena (-os) neįskaičiuojama (-os) į Statuto 79 straipsnio 1 dalyje nurodytą nepertraukiamą tarnybos laiką, skirtą išeitinei išmokai padidinti.
+Straipsnio dalies pakeitimai:
+[Nr. XV-689](../../pakeitimai/2025/XV-689.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22979
 
 4. Negalima atleisti iš vidaus tarnybos nėščios pareigūnės, taip pat motinos arba tėvo, auginančių vaiką (įvaikį) iki 3 metų, jeigu nėra šių pareigūnų kaltės (išskyrus atvejus, kai statutinė įstaiga likviduojama).
 
-5. Atleisti pareigūną iš vidaus tarnybos Statuto 74 straipsnio 1 dalies 4, 11, 14, 15 ir 16 punktuose nurodytais pagrindais galima tik tuo atveju, kai nėra galimybės jį perkelti į lygiavertes pareigas arba pareigūno rašytiniu sutikimu – į žemesnes pareigas.
+5. Atleisti pareigūną iš vidaus tarnybos Statuto 74 straipsnio 1 dalies 4, 11, 14 ir 15 punktuose nurodytais pagrindais galima tik tuo atveju, kai nėra galimybės jį perkelti į lygiavertes pareigūno pareigas arba pareigūno rašytiniu sutikimu – į žemesnes pareigūno pareigas. Pareigūną, kuris iki paskiriamas centrinės statutinės įstaigos vadovu ar centrinės statutinės įstaigos vadovo pavaduotoju ėjo pareigūno pareigas, atleisti iš vidaus tarnybos Statuto 74 straipsnio 1 dalies 16 ir 19 punktuose nurodytais pagrindais galima tik tuo atveju, kai nėra galimybės jį paskirti į Statuto 28 straipsnio 4 dalyje nurodytas pareigūno pareigas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-689](../../pakeitimai/2025/XV-689.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22979
 
 79 straipsnis. Išeitinės išmokos atleidžiant pareigūnus iš vidaus tarnybos
 
-1. Statuto 74 straipsnio 1 dalies 4, 11, 14 ir 16 punktuose nurodytais pagrindais atleidžiamam iš vidaus tarnybos pareigūnui išmokama 2 mėnesių jo vidutinio darbo užmokesčio dydžio išeitinė išmoka. Ši išmoka pareigūnams, nepertraukiamai ištarnavusiems ilgiau kaip 5 metus, didinama pusantro karto, nepertraukiamai ištarnavusiems ilgiau kaip 10 metų, – du kartus, nepertraukiamai ištarnavusiems ilgiau kaip 20 metų, – tris kartus.
+1. Statuto 74 straipsnio 1 dalies 4, 11, 14, 16 ir 19 punktuose nurodytais pagrindais atleidžiamam iš vidaus tarnybos pareigūnui išmokama 2 mėnesių jo vidutinio darbo užmokesčio dydžio išeitinė išmoka. Ši išmoka pareigūnams, nepertraukiamai ištarnavusiems ilgiau kaip 5 metus, didinama pusantro karto, nepertraukiamai ištarnavusiems ilgiau kaip 10 metų, – du kartus, nepertraukiamai ištarnavusiems ilgiau kaip 20 metų, – tris kartus.
+Straipsnio dalies pakeitimai:
+[Nr. XV-689](../../pakeitimai/2025/XV-689.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22979
 
 2. Šio straipsnio 1 dalyje nurodyta išeitinė išmoka pradedama mokėti praėjus vienam mėnesiui nuo pareigūno atleidimo iš vidaus tarnybos dienos ir mokama kas mėnesį lygiomis dalimis. Išeitinės išmokos mokėjimas nutraukiamas, jeigu asmuo grąžinamas į vidaus tarnybą.
 
@@ -1707,55 +1750,57 @@ VIDAUS TARNYBOS SISTEMOS PAREIGŪNŲ PAREIGINIŲ ALGŲ KOEFICIENTAI IR NEKARINIA
 
  1
  Centrinės statutinės įstaigos vadovas
- 2,35–4,00
+ 2,37–4,00
  Vidaus tarnybos generolas, generalinis komisaras
 
  2
  Centrinės statutinės įstaigos vadovo pavaduotojas
- Nuo 1,71
+ Nuo 1,76
  Vidaus tarnybos pulkininkas, vyriausiasis komisaras
 
  3
  Statutinės įstaigos vadovas, pasienio rinktinės vadas, mokyklos viršininkas, centrinės statutinės įstaigos valdybos viršininkas, centrinės statutinės įstaigos štabo viršininkas, biuro viršininkas, vyriausiojo policijos komisariato viršininkas
- Nuo 1,55
+ Nuo 1,63
  Vidaus tarnybos pulkininkas, vyriausiasis komisaras
 
  4
- Statutinės įstaigos vadovo pavaduotojas, pasienio rinktinės vado pavaduotojas, mokyklos viršininko pavaduotojas, centrinės statutinės įstaigos valdybos viršininko pavaduotojas, biuro viršininko pavaduotojas, vyriausiojo policijos komisariato viršininko pavaduotojas, dalinio vadas, valdybos viršininkas, rinktinės vadas, komisariato viršininkas, kalėjimo viršininkas, posto viršininkas, pasienio užkardos vadas, specialusis atašė, statutinės įstaigos patarėjas
- Nuo 1,39
+ Statutinės įstaigos vadovo pavaduotojas, pasienio rinktinės vado pavaduotojas, mokyklos viršininko pavaduotojas, centrinės statutinės įstaigos valdybos viršininko pavaduotojas, biuro viršininko pavaduotojas, vyriausiojo policijos komisariato viršininko pavaduotojas, dalinio vadas, valdybos viršininkas, rinktinės vadas, komisariato viršininkas, kalėjimo viršininkas, posto viršininkas, pasienio užkardos vadas, specialusis atašė, statutinės įstaigos patarėjas, priešgaisrinės gelbėjimo tarnybos viršininkas
+ Nuo 1,49
  Vidaus tarnybos pulkininkas leitenantas, vyresnysis komisaras
 
  5
- Dalinio vado pavaduotojas, valdybos viršininko pavaduotojas, tarnybos viršininkas,  skyriaus viršininkas, posto viršininko pavaduotojas, pasienio užkardos vado pavaduotojas, centro viršininkas, posto pamainos viršininkas, eskadrilės vadas, orlaivio vadas, patarėjas
- Nuo 1,22
+ Dalinio vado pavaduotojas, valdybos viršininko pavaduotojas, tarnybos viršininkas, skyriaus viršininkas, posto viršininko pavaduotojas, pasienio užkardos vado pavaduotojas, priešgaisrinės gelbėjimo tarnybos viršininko pavaduotojas, centro viršininkas, posto pamainos viršininkas, eskadrilės vadas, orlaivio vadas, patarėjas, komandos viršininkas
+ Nuo 1,31
  Vidaus tarnybos majoras, komisaras
 
  6
- Komandos viršininkas, kuopos vadas, skyriaus viršininko pavaduotojas, tarnybos viršininko pavaduotojas, poskyrio viršininkas, laivo vadas, vyriausiasis tyrėjas, vyriausiasis specialistas, vyriausiasis inspektorius, vyriausiasis lakūnas, vyresnysis lakūnas
- Nuo 1,10
+ Kuopos vadas, skyriaus viršininko pavaduotojas, tarnybos viršininko pavaduotojas, poskyrio viršininkas, laivo vadas, vyriausiasis tyrėjas, vyriausiasis specialistas, vyriausiasis inspektorius, vyriausiasis lakūnas, vyresnysis lakūnas
+ Nuo 1,18
  Vidaus tarnybos kapitonas, komisaras inspektorius
 
  7
  Vyriausiasis laivavedys, vyresnysis laivavedys, vyresnysis tyrėjas, vyresnysis specialistas, vyresnysis inspektorius, lakūnas
- Nuo 0,99
+ Nuo 1,06
  Vidaus tarnybos vyresnysis leitenantas, vyresnysis inspektorius
 
  8
  Pamainos vadas, būrio vadas, tyrėjas, specialistas, inspektorius, vyriausiasis kovotojas, laivavedys
- Nuo 0,88
+ Nuo 0,94
  Vidaus tarnybos leitenantas, inspektorius
 
  9
  Skyrininkas, kovotojas, jaunesnysis specialistas, jaunesnysis tyrėjas, vyriausiasis ugniagesys gelbėtojas, vyriausiasis patrulis, vyriausiasis postinis
- Nuo 0,76
+ Nuo 0,81
  Vidaus tarnybos vyresnysis puskarininkis, jaunesnysis inspektorius
 
  10
- Vyresnysis ugniagesys gelbėtojas, ugniagesys gelbėtojas, vyresnysis pasienietis, pasienietis
- Nuo 0,65
+ Vyresnysis ugniagesys gelbėtojas, ugniagesys gelbėtojas, vyresnysis pasienietis, pasienietis, postinis
+ Nuo 0,72
  Vidaus tarnybos puskarininkis
 
-–––––––––––––––––––
+________________
+Priedo pakeitimai:
+[Nr. XV-689](../../pakeitimai/2025/XV-689.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22979
 
 Pakeitimai:
 
@@ -2071,3 +2116,8 @@ Lietuvos Respublikos vidaus tarnybos statuto 4, 7, 16, 18, 25, 28, 30, 31, 32, 4
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2404](../../pakeitimai/2023/XIV-2404.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25916
 Lietuvos Respublikos vidaus tarnybos statuto pakeitimo įstatymas
+
+27.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-689](../../pakeitimai/2025/XV-689.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22979
+Lietuvos Respublikos vidaus tarnybos statuto 5, 6, 12, 28, 36, 47, 53, 57, 66, 70, 74, 78 ir 79 straipsnių ir priedo pakeitimo įstatymas
