@@ -13,7 +13,10 @@ BENDROSIOS NUOSTATOS
 
 1 straipsnis. Įstatymo paskirtis
 
-Šis įstatymas nustato dalyvio lėšomis mokamos pensijų įmokos ir iš valstybės biudžeto lėšų už dalyvį mokamos pensijų įmokos kaupimo (toliau – pensijų kaupimas) ir pensijų išmokų mokėjimo organizavimo sąlygas bei tvarką Lietuvos Respublikoje.
+Šis įstatymas nustato pensijų fondo dalyvio lėšomis mokamos pensijų įmokos ir iš valstybės biudžeto lėšų už pensijų fondo dalyvį mokamos pensijų įmokos kaupimo (toliau – pensijų kaupimas) ir pensijų išmokų bei išmokų iš pensijų fondo dalyvio vardu pensijų fonde sukaupto pensijų turto mokėjimo organizavimo sąlygas ir tvarką Lietuvos Respublikoje.
+
+Straipsnio pakeitimai:
+[Nr. XV-348](../../pakeitimai/2025/XV-348.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11763
 
 2 straipsnis. Kitų įstatymų taikymas
 
@@ -51,16 +54,22 @@ Straipsnio dalies pakeitimai:
 
 13. Valstybė narė – Europos Sąjungos valstybė narė, Europos ekonominės erdvės valstybė arba Šveicarijos Konfederacija.
 
-14. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos valstybinio socialinio draudimo įstatyme, Papildomo savanoriško pensijų kaupimo įstatyme, Kolektyvinio investavimo subjektų įstatyme, Lietuvos Respublikos socialinio draudimo pensijų įstatyme.
+14. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos valstybinio socialinio draudimo įstatyme, Papildomo savanoriško pensijų kaupimo įstatyme, Kolektyvinio investavimo subjektų įstatyme, Lietuvos Respublikos socialinio draudimo pensijų įstatyme ir Lietuvos Respublikos medicinos praktikos įstatyme.
+Straipsnio dalies pakeitimai:
+[Nr. XV-348](../../pakeitimai/2025/XV-348.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11763
 
 II SKYRIUS
 DALYVAVIMAS PENSIJŲ KAUPIME
 
 4 straipsnis. Pensijų kaupimas
 
-1. Teisę tapti dalyviu turi asmenys, kurie turi draudžiamųjų pajamų, nuo kurių privalomai skaičiuojamos pensijų socialinio draudimo įmokos, taip pat asmenys, pagal Lietuvos Respublikos Europos Sąjungos institucijų darbuotojų ir Europos Parlamento narių pensinių teisių išsaugojimo ir perkėlimo įstatymą turintys teisę pervesti lėšas iš Europos Sąjungos institucijų pensijų sistemos, išskyrus asmenis, kurie jau yra sukakę Socialinio draudimo pensijų įstatyme nustatytą senatvės pensijos amžių (toliau – senatvės pensijos amžius).
+1. Teisę tapti dalyviu turi asmenys, kurie turi draudžiamųjų pajamų, nuo kurių privalomai skaičiuojamos pensijų socialinio draudimo įmokos, taip pat asmenys, pagal Lietuvos Respublikos Europos Sąjungos institucijų darbuotojų ir Europos Parlamento narių pensinių teisių išsaugojimo ir perkėlimo įstatymą turintys teisę pervesti lėšas iš Europos Sąjungos institucijų pensijų sistemos, išskyrus asmenis, kurie jau yra sukakę Socialinio draudimo pensijų įstatyme nustatytą socialinio draudimo senatvės pensijos amžių (toliau – senatvės pensijos amžius).
+Straipsnio dalies pakeitimai:
+[Nr. XV-348](../../pakeitimai/2025/XV-348.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11763
 
-2. Pensijų kaupimas prasideda asmenį įtraukus į pensijų kaupimą šio įstatymo 6 straipsnyje nustatyta tvarka ir jam nepareiškus atsisakymo arba asmenį jo sudarytos pensijų kaupimo sutarties pagrindu įregistravus Dalyvių ir sutarčių registre. Pensijų kaupimo bendrovė neturi teisės atsisakyti sudaryti pensijų kaupimo sutarties su asmeniu, kuris pagal šio straipsnio 1 dalį turi teisę dalyvauti pensijų kaupime.
+2. Pensijų kaupimas prasideda asmenį jo sudarytos pensijų kaupimo sutarties pagrindu įregistravus Dalyvių ir sutarčių registre. Pensijų kaupimo bendrovė neturi teisės atsisakyti sudaryti pensijų kaupimo sutarties su asmeniu, kuris pagal šio straipsnio 1 dalį turi teisę dalyvauti pensijų kaupime.
+Straipsnio dalies pakeitimai:
+[Nr. XV-348](../../pakeitimai/2025/XV-348.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11763
 
 3. Pensijų kaupimo bendrovė sutartį sudarančiam asmeniui privalo pasiūlyti kaupti pensijų įmokas dalyvio amžių atitinkančiame tikslinės grupės pensijų fonde.
 Straipsnio dalies pakeitimai:
@@ -85,6 +94,21 @@ Straipsnio dalies pakeitimai:
 4) Europos Sąjungos institucijų darbuotojų ir Europos Parlamento narių pensinių teisių išsaugojimo ir perkėlimo įstatymo nustatyta tvarka dalyvio vardu sukauptos piniginės lėšos pervedamos į Europos Sąjungos institucijų pensijų sistemą.
 TAR pastaba. Pripažinti, Lietuvos Respublikos pensijų kaupimo įstatymo (2018 m. birželio 28 d. redakcija; TAR, 2018-07-05, Nr. 11459) 4 straipsnio 8 dalis tiek, kiek joje nenustatyta, kad pensijų kaupimas baigiasi, kai jis nutraukiamas pensijų fondo dalyvio iniciatyva dėl svarbių priežasčių, prieštarauja Lietuvos Respublikos Konstitucijos 23 straipsniui, konstituciniam teisinės valstybės principui.
 
+5) dalyviui šio įstatymo 291 straipsnio 1 ir 2 dalyse nustatyta tvarka išmokamas jo vardu pensijų fonde sukauptas pensijų turtas, jeigu yra bent vienas iš šių pagrindų:
+
+a) dalyviui išduotas siuntimas paliatyviosios pagalbos asmens sveikatos priežiūros paslaugoms gauti;
+
+b) dalyvis serga sunkia liga, dėl kurios jo dalyvavimas pensijų kaupime tampa itin sunkus ar betikslis ir kuri įtraukta į sveikatos apsaugos ministro ir socialinės apsaugos ir darbo ministro patvirtintą ligų sąrašą;
+
+c) dalyviui nustatytas 70 procentų ir didesnis netektas dalyvumas (iki 2023 m. gruodžio 31 d. – 70 procentų ir didesnis netektas darbingumas; iki 2005 m. birželio 30 d. – I invalidumo grupė);
+
+Papildyta straipsnio punktu:
+[Nr. XV-348](../../pakeitimai/2025/XV-348.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11763
+
+6) dalyviui, kuriam iki senatvės pensijos amžiaus sukakties dienos liko 5 ar mažiau metų, jo vardu pensijų fonde sukauptas pensijų turtas, lygus 50 procentų šio įstatymo 29 straipsnio 4 dalyje nustatyta tvarka apskaičiuoto pensijų turto dydžio, nuo kurio priklauso dalyviui mokėtinos pensijų išmokos rūšis, ar už jį mažesnis, išmokamas šio įstatymo 291 straipsnio 5 dalyje nustatyta tvarka (toliau – turto išmokėjimas priešpensinio amžiaus asmeniui).
+Papildyta straipsnio punktu:
+[Nr. XV-348](../../pakeitimai/2025/XV-348.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11763
+
 Straipsnio dalies pakeitimai:
 [Nr. KT21-N3/2024](../../pakeitimai/2024/KT21-N3_2024.md), 2024-03-07, paskelbta TAR 2024-03-07, i. k. 2024-04342
 
@@ -94,48 +118,32 @@ Straipsnio dalies pakeitimai:
 
 1) rinktis kitą negu jo gimimo datą atitinkantį tikslinės grupės pensijų fondą ar kitą pensijų kaupimo bendrovę;
 
-2) gauti iš pensijų kaupimo bendrovės informaciją apie jo pensijos sąskaitoje įrašytus pensijų fondo vienetus ir jų vertę, lėšų investavimo strategiją ir pagal ją gautą investicinę grąžą, pensijų kaupimo bendrovės ir pensijų fondo audito išvadą ir kitą šio įstatymo nustatytą informaciją;
+2) gauti iš pensijų kaupimo bendrovės informaciją apie jo pensijos sąskaitoje įrašytus pensijų fondo vienetus ir jų vertę, lėšų investavimo strategiją ir pagal ją gautą investicinę grąžą, pensijų kaupimo bendrovės ir pensijų fondo audito išvadą ir kitą šiame įstatyme nustatytą informaciją;
 
-3) ne ilgiau kaip 12 mėnesių (iš karto ar dalimis) per visą dalyvavimo pensijų kaupime laikotarpį sustabdyti pensijų įmokų pervedimus į pensijos sąskaitą šio įstatymo 13 straipsnyje nustatyta tvarka;
+3) sustabdyti pensijų įmokų pervedimus į pensijos sąskaitą šio įstatymo 13 straipsnyje nustatyta tvarka;
 
-4) gauti šiame įstatyme nustatytas pensijų išmokas pagal savo vardu sukaupto pensijų turto dydį;
+4) gauti šiame įstatyme nustatytas pensijų išmokas pagal savo vardu pensijų fonde sukaupto pensijų turto dydį;
 
-5) šio įstatymo nustatyta tvarka nukelti pensijų išmokos mokėjimo pradžią;
+5) gauti savo vardu pensijų fonde sukauptą pensijų turtą šio įstatymo 4 straipsnio 8 dalies 5 punkte nustatytu pagrindu;
 
-6) testamentu palikti jam priklausančią pensijų turto dalį;
+6) vieną kartą per visą dalyvavimo pensijų kaupime laikotarpį gauti 25 procentų dydžio savo vardu pensijų fonde sukaupto pensijų turto dalį, bet ne didesnę kaip paties dalyvio lėšomis įmokėtų šio įstatymo 8 straipsnio 1 dalyje nustatyto dydžio pensijų įmokų sumą, šio įstatymo 291 straipsnio 4 dalyje nustatyta tvarka (toliau – turto dalies išmokėjimas);
 
-7) kitas šiame ir kituose įstatymuose, standartinėse pensijų fondų taisyklėse ir pensijų kaupimo sutartyje nustatytas teises.
-TAR pastaba. Pripažinti, kad Lietuvos Respublikos pensijų kaupimo įstatymo (2018 m. birželio 28 d. redakcija; TAR, 2018-07-05, Nr. 11459) 5 straipsnio 1 dalis tiek, kiek joje nenustatyta pensijų fondo dalyvio teisė nutraukti dalyvavimą pensijų kaupime dėl svarbių priežasčių, prieštarauja Lietuvos Respublikos Konstitucijos 23 straipsniui, konstituciniam teisinės valstybės principui.
+7) iki senatvės pensijos amžiaus sukakties dienos likus 5 ar mažiau metų, kreiptis dėl turto išmokėjimo priešpensinio amžiaus asmeniui ir gauti išmoką iš savo vardu pensijų fonde sukaupto pensijų turto šio įstatymo 291 straipsnio 5 dalyje nustatyta tvarka;
+
+8) šio įstatymo nustatyta tvarka nukelti pensijų išmokos mokėjimo pradžią;
+
+9) testamentu palikti jam priklausančią pensijų turto dalį;
+
+10) kitas šiame ir kituose įstatymuose, standartinėse pensijų fondų taisyklėse ir pensijų kaupimo sutartyje nustatytas teises.
 
 Straipsnio dalies pakeitimai:
 [Nr. KT21-N3/2024](../../pakeitimai/2024/KT21-N3_2024.md), 2024-03-07, paskelbta TAR 2024-03-07, i. k. 2024-04342
+[Nr. XV-348](../../pakeitimai/2025/XV-348.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11763
 
 2. Šio straipsnio 1 dalyje nustatytas teises dalyvis turi ir tuo atveju, kai jo vardu nemokamos pensijų įmokos.
 
-6 straipsnis. Dalyvių įtraukimas į pensijų kaupimą
-
-1. Nuo 2019 m. sausio 1 d. kas trejus metus pilnamečiai asmenys, kurie įtraukimo į pensijų kaupimą metų sausio 1 dieną yra jaunesni kaip 40 metų amžiaus ir Lietuvos Respublikos apdraustųjų valstybiniu socialiniu draudimu ir socialinio draudimo išmokų gavėjų registre yra duomenys apie jų draustumą įtraukimo į pensijų kaupimą metų sausio 2 dieną, įtraukiami į pensijų kaupimą. Pensijų įmokos už įtrauktus į pensijų kaupimą asmenis pradedamos skaičiuoti nuo įtraukimo į pensijų kaupimą metų liepos 1 dienos.
-
-2. VSDF valdyba ne vėliau kaip iki įtraukimo į pensijų kaupimą metų sausio 31 dienos Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka informuoja asmenį apie jo įtraukimo į pensijų kaupimą faktą bei asmens teisę ne vėliau kaip iki įtraukimo į pensijų kaupimą metų birželio 30 dienos sudaryti pensijų kaupimo sutartį su jo paties pasirinkta pensijų kaupimo bendrove. Pranešime turi būti nurodyta:
-
-1) informacija apie asmens teisę ne vėliau kaip iki birželio 30 dienos atsisakyti dalyvauti pensijų kaupime, apie tai raštu, asmeniškai ar per Valstybinio socialinio draudimo fondo (toliau – VSDF) elektroninę gyventojų aptarnavimo sistemą informuojant VSDF administravimo įstaigą;
-
-2) informacija apie dalyvavimo pensijų kaupime pradžios datą ir sąlygas;
-
-3) informacija apie tai, kad nesudaręs pensijų kaupimo sutarties ir nepateikęs atsisakymo dalyvauti pensijų kaupime asmuo taps dalyviu tos pensijų kaupimo bendrovės, kuriai jis atsitiktine tvarka bus priskirtas, ir kaups pensijų įmokas jo gimimo datą atitinkančiame tikslinės grupės pensijų fonde. Asmuo informuojamas, kad, per nustatytą terminą nesudarius pensijų kaupimo sutarties ar nepateikus atsisakymo dalyvauti pensijų kaupime, bus laikoma, kad asmuo sutinka dalyvauti pensijų kaupime;
-
-4) pensijų kaupimo bendrovė, kuriai asmuo bus priskirtas. Kartu pateikiamos standartinės tikslinės grupės pensijų fondo, kuriam asmuo bus priskirtas, taisyklės;
-
-5) informacija apie asmens teisę pasirinkti kitą negu priskirtoji pensijų kaupimo bendrovę ir kitą negu jo gimimo datą atitinkantį tikslinės grupės pensijų fondą.
-
-3. VSDF valdyba įtraukiamus į pensijų kaupimą dalyvius atsitiktine tvarka paskirsto po lygiai visoms įtraukimo į pensijų kaupimą metu veikiančioms pensijų kaupimo bendrovėms. Kiekvienas asmuo, kuris per šio straipsnio 2 dalyje nustatytą terminą nesudaro sutarties su savo pasirinkta pensijų kaupimo bendrove, tampa tos kaupimo bendrovės, kuriai jis priskirtas, valdomo jo gimimo datą atitinkančio tikslinės grupės pensijų fondo dalyviu. Dalyviai priskiriami tik toms pensijų kaupimo bendrovėms, kurioms per praėjusius 3 metus nebuvo taikytos poveikio priemonės už šio įstatymo ir kitų teisės aktų, reglamentuojančių pensijų kaupimo bendrovių veiklą, pažeidimus. Informaciją apie pensijų kaupimo bendroves, kurioms gali būti priskiriami dalyviai, priežiūros institucija pateikia VSDF valdybai ne vėliau kaip metų, einančių prieš įtraukimo į pensijų kaupimą metus, spalio 31 dieną. VSDF valdyba Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka informuoja draudėją apie asmenis, tapusius dalyviais, per 3 darbo dienas nuo asmens įtraukimo į pensijų kaupimą ir jo įregistravimo dalyviu Dalyvių ir sutarčių registre.
-
-4. VSDF valdyba, gavusi asmens atsisakymą dalyvauti pensijų kaupime, ne vėliau kaip per 3 darbo dienas nuo šios informacijos gavimo dienos įregistruoja atsisakymą dalyvauti pensijų kaupime Dalyvių ir sutarčių registre. Nuo atsisakymo įregistravimo Dalyvių ir sutarčių registre dienos asmenys, atsisakę dalyvauti pensijų kaupime, nėra dalyviai, iki jie sudarys pensijų kaupimo sutartį arba bus šiame straipsnyje nustatyta tvarka įtraukti į pensijų kaupimą ir nepasinaudos teise atsisakyti kaupti pensijų įmokas. Nepareiškę noro atsisakyti dalyvauti pensijų kaupime asmenys yra dalyviai ir kaupia pensijų įmokas šiame įstatyme ir standartinėse tikslinės grupės pensijų fondų, kuriems dalyviai yra priskirti, taisyklėse nustatyta tvarka iki tol, kol jų pensijų kaupimas pasibaigia šio įstatymo 4 straipsnio 8 dalyje nustatytais pagrindais. Pensijų kaupimo bendrovė, kurios valdomam pensijų fondui dalyvis yra priskirtas, atidaro dalyvio pensijos sąskaitą, kaip tai numatyta šio įstatymo 4 straipsnio 5 dalyje.
-
-5. Tarp šio straipsnio 1 dalyje nurodytų įtraukimo į pensijų kaupimą laikotarpių atsisakę dalyvauti pensijų kaupime ir vyresni kaip 40 metų asmenys gali tapti dalyviais, sudarydami pensijų kaupimo sutartis su pasirinkta pensijų kaupimo bendrove savo iniciatyva.
-
-6. Asmenys, išskyrus asmenis, įtrauktus į pensijų kaupimą 2025 metais, dėl svarbių priežasčių negalėję per šio straipsnio 2 dalies 1 punkte nustatytą terminą atsisakyti dalyvauti pensijų kaupime, turi teisę atsisakyti dalyvauti pensijų kaupime ir šiam terminui pasibaigus, jeigu pateikiami svarbias priežastis įrodantys dokumentai. VSDF administravimo įstaigos įgaliotas tarnautojas, įvertinęs pateiktus dokumentus, nustato, ar priežastys yra svarbios. Tokiu atveju dalyvio lėšomis sumokėtos pensijų įmokos (kartu su teigiama ar neigiama investicine grąža) grąžinamos asmeniui ne vėliau kaip per 30 kalendorinių dienų nuo atsisakymo dalyvauti pensijų kaupime įregistravimo Dalyvių ir sutarčių registre dienos. Valstybės biudžeto lėšomis sumokėtos pensijų įmokos (kartu su teigiama ar neigiama investicine grąža) pervedamos VSDF valdybai ne vėliau kaip per 30 kalendorinių dienų nuo atsisakymo dalyvauti pensijų kaupime įregistravimo Dalyvių ir sutarčių registre dienos. Asmenys, įtraukti į pensijų kaupimą 2025 metais, per šio straipsnio 2 dalies 1 punkte nustatytą terminą neatsisakę dalyvauti pensijų kaupime, turi teisę atsisakyti dalyvauti pensijų kaupime ir šiam terminui pasibaigus, jeigu pateikia VSDF administravimo įstaigai prašymą dėl atsisakymo dalyvauti pensijų kaupime iki 2025 m. gruodžio 31 d. Jeigu asmuo, įtrauktas į pensijų kaupimą 2025 metais, atsisako dalyvauti pensijų kaupime iki 2025 m. gruodžio 31 d, 2025 metais sumokėtos pensijų įmokos (kartu su teigiama ar neigiama investicine grąža) grąžinamos šioje dalyje nustatyta tvarka.
-Straipsnio dalies pakeitimai:
+6 straipsnis. Neteko galios nuo 2026-01-01
+Straipsnio naikinimas:
 [Nr. XV-348](../../pakeitimai/2025/XV-348.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11763
 
 7 straipsnis. Pensijų kaupimo sutartis
@@ -158,17 +166,20 @@ Straipsnio dalies pakeitimai:
 
 9. VSDF valdyba Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka informuoja draudėją apie asmenis, tapusius dalyviais, per 3 darbo dienas nuo pensijų kaupimo sutarties įregistravimo Dalyvių ir sutarčių registre.
 
+10. VSDF valdyba kiekvienais kalendoriniais metais iki sausio 31 dienos per Valstybinio socialinio draudimo fondo (toliau – VSDF) elektroninę gyventojų aptarnavimo sistemą informuoja pilnamečius asmenis, kurie tų metų sausio 1 dieną yra jaunesni kaip 40 metų ir apie kurių draustumą tų metų sausio 2 dieną duomenys yra Lietuvos Respublikos apdraustųjų valstybiniu socialiniu draudimu ir valstybinio socialinio draudimo išmokų gavėjų registre, apie galimybę sudaryti pensijų kaupimo sutartį, kartu jiems pateikdama visų asmens informavimo metu pagal šį įstatymą veikiančių pensijų kaupimo bendrovių sąrašą, nuorodas į jų interneto svetaines ir jų kontaktinius duomenis (telefono ryšio numerius, elektroninio pašto adresus).
+Papildyta straipsnio dalimi:
+[Nr. XV-348](../../pakeitimai/2025/XV-348.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11763
+
 8 straipsnis. Pensijų įmoka
 
-1. Pensijų įmoka mokama dalyvio ir valstybės biudžeto lėšomis. Pensijų įmokos dydis yra 3 procentai dalyvio pajamų, nuo kurių skaičiuojamos valstybinio socialinio draudimo įmokos, netaikant Valstybinio socialinio draudimo įstatymo 10 straipsnio 1 dalies nuostatų dėl socialinio draudimo įmokų skaičiavimo nuo ne mažesnės kaip Vyriausybės patvirtintos minimaliosios mėnesinės algos, perskaičiuotos proporcingai išdirbtam laikui, iš valstybės biudžeto už dalyvį mokamos pensijų įmokos dydis yra 1,5 procento Lietuvos statistikos departamento paskelbto užpraeitų metų keturių ketvirčių šalies ūkio darbuotojų vidutinio mėnesinio bruto darbo užmokesčio vidurkio. Pensijų įmokų apskaičiavimo ir pervedimo tvarką nustato Vyriausybė ar jos įgaliota institucija.
+1. Pensijų įmoka mokama dalyvio ir valstybės biudžeto lėšomis. Pensijų įmokos dydis yra 3 procentai dalyvio pajamų, nuo kurių skaičiuojamos valstybinio socialinio draudimo įmokos, netaikant Valstybinio socialinio draudimo įstatymo 10 straipsnio 1 dalies nuostatų dėl socialinio draudimo įmokų skaičiavimo nuo ne mažesnės kaip Vyriausybės patvirtintos minimaliosios mėnesinės algos, perskaičiuotos proporcingai išdirbtam laikui; iš valstybės biudžeto už dalyvį mokamos pensijų įmokos dydis yra 1,5 procento Valstybės duomenų agentūros paskelbto užpraeitų metų keturių ketvirčių šalies ūkio darbuotojų vidutinio mėnesinio bruto darbo užmokesčio vidurkio. Pensijų įmokų apskaičiavimo ir pervedimo tvarką nustato Vyriausybė ar jos įgaliota institucija.
 
-2. Asmenims, tapusiems dalyviais nuo 2019 m. sausio 1 d. iki 2022 m. gruodžio 31 d., pensijų įmoka atitinkamais metais yra šio įstatymo priede nustatyto dydžio. 2019 m. dalyvio lėšomis mokama pensijų įmoka yra 1,8 procento jo pajamų, nuo kurių skaičiuojamos valstybinio socialinio draudimo įmokos, iš valstybės biudžeto už dalyvį mokamos pensijų įmokos dydis – 0,3 procento Lietuvos statistikos departamento paskelbto užpraeitų metų keturių ketvirčių šalies ūkio darbuotojų vidutinio mėnesinio bruto darbo užmokesčio vidurkio. Dalyvio pageidavimu į jo pensijos sąskaitą gali būti mokama šio straipsnio 1 dalyje nurodyto dydžio pensijų įmoka, netaikant šios dalies nuostatų dėl laipsniško pensijų įmokų didinimo. Apie savo pasirinkimą mokėti šio straipsnio 1 dalyje nurodyto dydžio pensijų įmoką įtraukiamas asmuo informuoja pensijų kaupimo bendrovę ne vėliau kaip iki įtraukimo į pensijų kaupimą metų liepos 31 dienos, o pensijų kaupimo sutartį sudarantis asmuo – sudarydamas pensijų kaupimo sutartį. Jeigu dalyvis pateikia prašymą mokėti didesnę pensijų įmoką vėliau negu įtraukimo į pensijų kaupimą metų liepos 31 dieną arba pensijų kaupimo sutarties pasirašymo dieną, didesnė pensijų įmoka skaičiuojama nuo kito mėnesio, einančio po prašymo mokėti didesnę pensijų įmoką įregistravimo Dalyvių ir sutarčių registre, pirmosios dienos, bet ne anksčiau, negu įsigalioja pensijų kaupimo sutartis.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-2851](../../pakeitimai/2020/XIII-2851.md), 2020-04-21, paskelbta TAR 2020-04-29, i. k. 2020-08965
+2. Už vieną iš tėvų, auginantį vaiką iki 3 metų ir gaunantį vaiko priežiūros išmoką arba draudžiamą pensijų socialiniu draudimu valstybės lėšomis, į pensijų fondą pervedama 1,5 procento Valstybės duomenų agentūros paskelbto užpraeitų metų keturių ketvirčių šalies ūkio darbuotojų vidutinio mėnesinio bruto darbo užmokesčio vidurkio dydžio pensijų įmoka iš valstybės biudžeto lėšų. Vienam iš tėvų, auginančiam daugiau negu vieną vaiką iki 3 metų, pensijų įmoka pervedama už kiekvieną vaiką.
 
-3. Už vieną iš tėvų, auginantį vaiką iki 3 metų ir gaunantį vaiko priežiūros išmoką arba draudžiamą pensijų socialiniu draudimu valstybės lėšomis, į pensijų fondą pervedama 1,5 procento Lietuvos statistikos departamento paskelbto užpraeitų metų keturių ketvirčių šalies ūkio darbuotojų vidutinio mėnesinio bruto darbo užmokesčio vidurkio dydžio pensijų įmoka iš valstybės biudžeto lėšų. Vienam iš tėvų, auginančiam daugiau negu vieną vaiką iki 3 metų, pensijų įmoka pervedama už kiekvieną vaiką.
+3. Dalyvis, mokantis šio straipsnio 1 dalyje nurodytą 3 procentų dalyvio pajamų, nuo kurių skaičiuojamos valstybinio socialinio draudimo įmokos, pensijų įmoką, į pensijos sąskaitą turi teisę mokėti savo pasirinkto dydžio papildomą pensijų įmoką. Mokėti pensijų įmokas dalyvio naudai turi teisę ir dalyvio darbdavys (darbdaviai). Papildomų pensijų įmokų mokėjimo tvarką nustato Vyriausybė ar jos įgaliota institucija.
 
-4. Kartu su šio straipsnio 1 dalyje nurodyta 3 procentų dalyvio pajamų, nuo kurių skaičiuojamos valstybinio socialinio draudimo įmokos, pensijų įmoka dalyvis į pensijos sąskaitą gali mokėti savo pasirinkto dydžio papildomą pensijų įmoką. Mokėti pensijų įmokas dalyvio naudai gali ir dalyvio darbdavys (darbdaviai). Papildomų pensijų įmokų mokėjimo tvarką nustato Vyriausybė ar jos įgaliota institucija.
+Straipsnio pakeitimai:
+[Nr. XV-348](../../pakeitimai/2025/XV-348.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11763
 
 9 straipsnis. Dalyvio perėjimas į tos pačios pensijų kaupimo bendrovės valdomą kitą pensijų fondą
 
@@ -182,7 +193,14 @@ Straipsnio dalies pakeitimai:
 
 10 straipsnis. Dalyvio perėjimas į kitos pensijų kaupimo bendrovės valdomą pensijų fondą
 
-1. Dalyvis turi teisę pereiti į kitos pensijų kaupimo bendrovės valdomą pensijų fondą, kai jo vardu į pensijų fondą yra pervesta bent viena pensijų įmoka arba į pensijų fondą buvo pervestos lėšos iš Europos Sąjungos institucijų pensijų sistemos.
+1. Dalyvis turi teisę pereiti į kitos pensijų kaupimo bendrovės valdomą pensijų fondą, kai:
+
+1) jo vardu į pensijų fondą yra pervesta bent viena pensijų įmoka arba į pensijų fondą buvo pervestos lėšos iš Europos Sąjungos institucijų pensijų sistemos;
+
+2) pensijų kaupimo bendrovė yra įvykdžiusi dalyvio pateiktą prašymą dėl turto dalies išmokėjimo.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-348](../../pakeitimai/2025/XV-348.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11763
 
 2. Dalyvis, norintis pereiti į kitos pensijų kaupimo bendrovės valdomą pensijų fondą, turi pateikti prašymą kitai pensijų kaupimo bendrovei.
 
@@ -241,13 +259,22 @@ Straipsnio dalies pakeitimai:
 
 8. VSDF valdyba, sudarydama duomenų teikimo ir pensijų įmokų sutartyje tarp pensijų kaupimo bendrovės ir VSDF valdybos nustatyto formato elektroninę dalyvių, kurių vardu apskaičiuojamos pensijų įmokos, bylą, turi teisę likus ne daugiau kaip 4 darbo dienoms iki planuojamo pensijų įmokų pervedimo pensijų kaupimo bendrovėms sustabdyti šio įstatymo 9 straipsnio 3 dalyje ir 10 straipsnio 4 dalyje nurodytų prašymų bei 30 straipsnyje numatytų pensijų išmokų sutarčių įregistravimą, iki VSDF valdyba iš pensijų kaupimo bendrovių tarpusavyje suderinta tvarka gaus informaciją apie pensijų įmokų įskaitymą į dalyvio pensijos sąskaitą. Prašymų ir pensijų išmokų sutarčių, kurios pagal šios dalies nuostatas negalėjo būti įregistruotos arba išregistruotos, įregistravimo ar išregistravimo terminai gali būti pratęsiami tiek darbo dienų, kiek buvo sustabdytas prašymų ir pensijų išmokų sutarčių įregistravimas, bet ne ilgiau kaip 4 darbo dienoms.
 
-13 straipsnis. Laikinas įmokų sustabdymas
+13 straipsnis. Laikinas pensijų įmokų pervedimo sustabdymas
 
-1. Dalyvis turi teisę laikinai, ne daugiau kaip 12 mėnesių ir ne trumpesniam kaip vieno mėnesio laikotarpiui per visą dalyvavimo pensijų kaupime laikotarpį, sustabdyti pensijų įmokų pervedimą. Apie numatomą pensijų įmokų sustabdymo pradžią ir sustabdymo trukmę (kalendoriniais mėnesiais) dalyvis privalo informuoti pensijų kaupimo bendrovę likus ne mažiau kaip 30 kalendorinių dienų iki numatomo pensijų įmokų sustabdymo pradžios. Pensijų įmokos sustabdomos nuo kalendorinio mėnesio, einančio pasibaigus šioje dalyje nurodytam 30 kalendorinių dienų terminui, pirmos dienos.
+1. Dalyvis turi teisę pensijų kaupimo laikotarpiu neribotą kartų skaičių laikinai, 12 mėnesių laikotarpiui, sustabdyti pensijų įmokų pervedimą, taip pat, nepasibaigus 12 mėnesių pensijų įmokų pervedimo sustabdymo laikotarpiui, atnaujinti pensijų įmokų pervedimą (toliau šiame straipsnyje – pensijų įmokų pervedimo atnaujinimas nepasibaigus terminui). Apie pageidaujamą pensijų įmokų sustabdymą ar pensijų įmokų pervedimo atnaujinimą nepasibaigus terminui dalyvis privalo informuoti pensijų kaupimo bendrovę pateikdamas prašymą.
 
-2. Gavusi dalyvio prašymą sustabdyti pensijų įmokų pervedimą, pensijų kaupimo bendrovė elektroniniu būdu ne vėliau kaip per 3 darbo dienas nuo prašymo gavimo dienos pateikia VSDF valdybai informaciją apie dalyvio prašymą laikinai sustabdyti pensijų įmokų pervedimą. VSDF valdyba ne vėliau kaip per 3 darbo dienas įregistruoja duomenis apie dalyvio laikiną pensijų įmokų sustabdymą ir ne vėliau kaip per 3 darbo dienas nuo šių duomenų įregistravimo informuoja dalyvio draudėją ar patį dalyvį, jeigu jis yra savarankiškai dirbantis asmuo, apie pensijų įmokų sustabdymo faktą, laikotarpį ir datą, nuo kurios įmokų skaičiavimas turi būti atnaujintas.
+2. Gavusi dalyvio prašymą sustabdyti pensijų įmokų pervedimą arba prašymą atnaujinti pensijų įmokų pervedimą nepasibaigus terminui, pensijų kaupimo bendrovė elektroniniu būdu ne vėliau kaip per 3 darbo dienas nuo prašymo gavimo dienos pateikia VSDF valdybai informaciją apie gautą dalyvio prašymą. VSDF valdyba ne vėliau kaip per 3 darbo dienas Dalyvių ir sutarčių registre įregistruoja duomenis apie dalyvio laikiną pensijų įmokų sustabdymą arba pensijų įmokų pervedimo atnaujinimą nepasibaigus terminui ir ne vėliau kaip per 3 darbo dienas nuo šių duomenų įregistravimo informuoja dalyvio draudėją ar patį dalyvį, jeigu jis yra savarankiškai dirbantis asmuo, apie pensijų įmokų pervedimo sustabdymo ar atnaujinimo nepasibaigus terminui faktą ir datą, nuo kurios pensijų įmokų skaičiavimas turi būti atnaujintas.
 
-3. Pasibaigus šio straipsnio 1 dalyje nurodytam laikino pensijų įmokų sustabdymo laikotarpiui, pensijų įmokų pervedimas atnaujinamas automatiškai, be papildomo dalyvio prašymo.
+3. Pensijų įmokų pervedimas sustabdomas nuo kito kalendorinio mėnesio, einančio po to mėnesio, kurį VSDF valdyba Dalyvių ir sutarčių registre įregistravo duomenis apie laikiną pensijų įmokų pervedimo sustabdymą.
+
+4. Pensijų įmokų pervedimas atnaujinamas:
+
+1) automatiškai, be papildomo dalyvio prašymo, nuo kito kalendorinio mėnesio, einančio po to mėnesio, kurį pasibaigė šio straipsnio 1 dalyje nurodytas laikinas pensijų įmokų pervedimo sustabdymo laikotarpis;
+
+2) nuo kito kalendorinio mėnesio, einančio po to mėnesio, kurį VSDF valdyba Dalyvių ir sutarčių registre įregistravo duomenis apie pensijų įmokų pervedimo atnaujinimą nepasibaigus terminui.
+
+Straipsnio pakeitimai:
+[Nr. XV-348](../../pakeitimai/2025/XV-348.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11763
 
 III SKYRIUS
 PENSIJŲ FONDŲ STEIGIMAS IR VALDYMAS
@@ -277,7 +304,9 @@ Straipsnio pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XV-522](../../pakeitimai/2025/XV-487.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19757
 
-5. Įsteigto naujo tikslinės grupės pensijų fondo finansinių priemonių portfeliui 24 mėnesius nuo pirmosios pensijų įmokos į pensijų fondą gavimo dienos netaikomi šio įstatymo ir priežiūros institucijos nustatyti turto diversifikavimo reikalavimai, išskyrus atvejus, kai įsteigto naujo tikslinės grupės pensijų fondo turtas viršija 100 000 eurų.
+5. Įsteigto naujo tikslinės grupės pensijų fondo finansinių priemonių portfeliui 12 mėnesių nuo pirmosios pensijų įmokos į pensijų fondą gavimo dienos netaikomi šio įstatymo ir priežiūros institucijos nustatyti turto diversifikavimo reikalavimai, išskyrus atvejus, kai įsteigto naujo tikslinės grupės pensijų fondo turtas viršija 1 000 000 eurų.
+Straipsnio dalies pakeitimai:
+[Nr. XV-348](../../pakeitimai/2025/XV-348.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11763
 
 16 straipsnis. Tikslinės grupės pensijų fondų investavimo strategija
 
@@ -344,15 +373,21 @@ Straipsnio pakeitimai:
 
 3) ne ilgesniam kaip 12 mėnesių terminui padėtus indėlius, kuriuos galima atsiimti pareikalavus ir kurie yra kredito įstaigose, kurių registruota buveinė yra valstybėje narėje arba kitoje valstybėje, kurioje riziką ribojanti priežiūra yra ne mažiau griežta negu Europos Sąjungoje;
 
-4) išvestines finansines priemones, naudojamas šio įstatymo 21 straipsnio 5 dalyje nustatyta tvarka.
+4) išvestines finansines priemones, naudojamas šio straipsnio 3 dalyje nustatyta tvarka.
+Straipsnio punkto pakeitimai:
+[Nr. XV-487](../../pakeitimai/2025/XV-487.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17645
 
 2. Ne daugiau kaip 20 procentų turto išsaugojimo pensijų fondo grynųjų aktyvų vertės gali būti investuojama į nuosavybės vertybinius popierius ir kolektyvinio investavimo subjektus, investuojančius į nuosavybės vertybinius popierius. Ne daugiau kaip 30 procentų turto išsaugojimo pensijų fondo grynųjų aktyvų vertės gali būti investuojama į kitas negu šio straipsnio 1 dalyje nurodytas obligacijas ir kitų formų ne nuosavybės vertybinius popierius bei į šias priemones lėšas investuojančius kolektyvinio investavimo subjektus.
 
+3. Turto išsaugojimo pensijų fondo lėšos gali būti investuojamos į išvestines finansines priemones tik rizikai valdyti. Kiekviena išvestinė finansinė priemonė turi būti pagrįsta konkrečiu investiciniu sandoriu (investicine pozicija). Toks sandoris ir jo rizikai valdyti naudojama išvestinė finansinė priemonė turi būti nurodyti pensijų kaupimo bendrovės periodinėse ataskaitose.
+Papildyta straipsnio dalimi:
+[Nr. XV-487](../../pakeitimai/2025/XV-487.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17645
+
 21 straipsnis. Pensijų turto investavimo ypatumai
 
-1. Pensijų turtą gali sudaryti tik tokie perleidžiamieji vertybiniai popieriai ir pinigų rinkos priemonės, kurie nustatyti Papildomo savanoriško pensijų kaupimo įstatyme ir kurie įtraukti į prekybą rinkose, pagal Finansinių priemonių rinkų įstatymą laikomose reguliuojamomis ir veikiančiose valstybėje narėje, ar kurie yra įtraukti į prekybą Ekonominio bendradarbiavimo ir plėtros organizacijos valstybėje narėje esančioje reguliuojamoje rinkoje, veikiančioje pagal nustatytas taisykles, pripažintoje ir visuomenei prieinamoje, jeigu ši rinka yra nurodyta pensijų fondo taisyklėse. Pensijų turtą taip pat gali sudaryti išleidžiami nauji perleidžiamieji vertybiniai popieriai, jeigu emisijos sąlygose yra nustatytas įsipareigojimas įtraukti šiuos perleidžiamuosius vertybinius popierius į prekybą reguliuojamoje rinkoje ne vėliau kaip per vienus metus nuo jų išleidimo (jeigu tokia rinka yra ne valstybėje narėje, ji turi būti nurodyta pensijų fondo taisyklėse).
+1. Pensijų turtą gali sudaryti tik tokie perleidžiamieji vertybiniai popieriai ir pinigų rinkos priemonės, kurie nustatyti Papildomo savanoriško pensijų kaupimo įstatyme ir kurie įtraukti į prekybą rinkose, pagal Finansinių priemonių rinkų įstatymą laikomose reguliuojamomis ir veikiančiose valstybėje narėje, ar kurie yra įtraukti į prekybą Ekonominio bendradarbiavimo ir plėtros organizacijos valstybėje narėje esančioje reguliuojamoje rinkoje, veikiančioje pagal nustatytas taisykles, pripažintoje ir visuomenei prieinamoje, jeigu ši rinka yra nurodyta pensijų fondo taisyklėse. Pensijų turtą taip pat gali sudaryti išleidžiami nauji perleidžiamieji vertybiniai popieriai, jeigu emisijos sąlygose yra nustatytas įsipareigojimas įtraukti šiuos perleidžiamuosius vertybinius popierius į prekybą reguliuojamoje rinkoje ne vėliau kaip per vienus metus nuo jų išleidimo (jeigu tokia rinka yra ne valstybėje narėje, ji turi būti nurodyta pensijų fondo taisyklėse). Pensijų turtą gali sudaryti Papildomo savanoriško pensijų kaupimo įstatymo 491 straipsnio 1 dalyje nurodytos išvestinės finansinės priemonės, laikantis Papildomo savanoriško pensijų kaupimo įstatymo 47 straipsnyje nustatytų investicinių priemonių portfelio diversifikavimo reikalavimų ir 491 straipsnyje nustatytų investavimo į išvestines finansines priemones reikalavimų.
 
-2. Į kitą turtą, įskaitant investicijas rizikos kapitalo rinkose, pensijų turtas investuojamas Papildomo savanoriško pensijų kaupimo įstatymo nustatyta tvarka.
+2. Į kitą turtą pensijų turtas investuojamas Papildomo savanoriško pensijų kaupimo įstatymo nustatyta tvarka.
 
 3. Iki 20 procentų pensijų fondo grynųjų aktyvų gali būti investuojama į Papildomo savanoriško pensijų kaupimo įstatymo 49 straipsnio 1 dalyje nurodytų sąlygų neatitinkančių kolektyvinio investavimo subjektų investicinius vienetus ar akcijas, jeigu tokie kolektyvinio investavimo subjektai atitinka šias sąlygas:
 
@@ -362,7 +397,12 @@ Straipsnio pakeitimai:
 
 4. Į kiekvieną iš šio straipsnio 3 dalyje nustatytas sąlygas atitinkančių kolektyvinio investavimo subjektų gali būti investuota ne daugiau kaip 5 procentai pensijų fondo grynųjų aktyvų.
 
-5. Pensijų turtas gali būti investuotas į išvestines finansines priemones tik rizikai valdyti. Pensijų kaupimo bendrovė išvestines finansines priemones turi teisę naudoti tik tuo atveju, kai pensijų fondo taisyklėse yra nurodyta, kokiomis išvestinėmis finansinėmis priemonėmis ir kokiais tikslais pensijų kaupimo bendrovė ketina naudotis. Kiekviena išvestinė finansinė priemonė turi būti pagrįsta konkrečiu investiciniu sandoriu (investicine pozicija). Toks sandoris ir jo rizikai valdyti naudojama išvestinė finansinė priemonė turi būti nurodyti pensijų kaupimo bendrovės veiklos ir finansinės būklės ataskaitose.
+5. Likus mažiau kaip 10 metų iki planuojamo tikslinės grupės pensijų fondo likvidavimo pagal šio įstatymo 18 straipsnį dienos, nauji sandoriai dėl tikslinės grupės pensijų fondo turto investavimo į Papildomo savanoriško pensijų kaupimo įstatymo 45 straipsnio 1 dalies 9–11 punktuose nustatytus investavimo objektus negali būti sudaromi.
+
+6. Pensijų fondo turtą investuojant pagal Papildomo savanoriško pensijų kaupimo įstatyme nustatytus reikalavimus ir tvarką, pensijų kaupimo bendrovėms taikomos Papildomo savanoriško pensijų kaupimo įstatymo 71 straipsnyje nustatytos profesinės civilinės atsakomybės rizikos valdymo priemonės.
+
+Straipsnio pakeitimai:
+[Nr. XV-487](../../pakeitimai/2025/XV-487.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17645
 
 22 straipsnis. Atskaitymai iš pensijų turto
 
@@ -392,6 +432,10 @@ Straipsnio dalies pakeitimai:
 [Nr. XIII-2851](../../pakeitimai/2020/XIII-2851.md), 2020-04-21, paskelbta TAR 2020-04-29, i. k. 2020-08965
 
 5. Dalyvio perėjimo į kitos ar tos pačios pensijų kaupimo bendrovės valdomą pensijų fondą išlaidas sudaro tik pensijų kaupimo bendrovės patiriamos pensijų sąskaitos uždarymo ir lėšų pervedimo išlaidos. Šios išlaidos negali viršyti 0,05 procento dalyvio vardu pervedamų piniginių lėšų. Pensijų kaupimo sutarties sudarymo su šiuo dalyviu išlaidos ir kitos pensijų kaupimo bendrovės rinkodaros išlaidos neįtraukiamos į perėjimo į kitos ar tos pačios pensijų kaupimo bendrovės valdomą pensijų fondą išlaidas.
+
+6. Kai senatvės pensijos amžiaus nesukakęs dalyvis kreipiasi į pensijų kaupimo bendrovę dėl turto dalies išmokėjimo arba turto išmokėjimo priešpensinio amžiaus asmeniui, iš dalyviui išmokamo pensijų turto ar jo dalies daromas 3 procentų atskaitymas, kurį ne vėliau kaip turto dalies išmokėjimo arba turto išmokėjimo priešpensinio amžiaus asmeniui dieną pensijų kaupimo bendrovė perveda į pensijų anuitetų mokėtojo valdomą Pensijų anuitetų fondą. Šiuos pensijų kaupimo bendrovių pervestus atskaitymus pensijų anuitetų mokėtojas naudoja šio įstatymo 356 straipsnio 4 dalyje nurodytais tikslais.
+Papildyta straipsnio dalimi:
+[Nr. XV-348](../../pakeitimai/2025/XV-348.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11763
 
 23 straipsnis. Paslaugų siūlymas ir reklama
 
@@ -470,6 +514,29 @@ Straipsnio dalies pakeitimai:
 
 3. Pensijų kaupimo bendrovė gali pradėti pensijų kaupimo veiklą tik gavusi licenciją, suteikiančią teisę užsiimti pensijų kaupimo veikla, ir kai priežiūros institucija šio įstatymo 15 straipsnyje nustatyta tvarka priima sprendimą pritarti pensijų fondo steigimui ir apie tai informuoja pensijų kaupimo bendrovę.
 
+261 straipsnis. Pensijų kaupimo bendrovės pradinis kapitalas ir nuosavos lėšos
+
+1. Pensijų kaupimo bendrovės pradinis kapitalas turi būti ne mažesnis kaip 300 000 eurų.
+
+2. Pensijų kaupimo bendrovės pradinį kapitalą sudaro Kolektyvinio investavimo subjektų įstatymo 5 straipsnio 3 dalyje nurodytų nuosavų lėšų, kaip jos apibrėžiamos 2013 m. birželio 26 d. Europos Parlamento ir Tarybos reglamento (ES) Nr. 575/2013 dėl prudencinių reikalavimų kredito įstaigoms ir investicinėms įmonėms ir kuriuo iš dalies keičiamas Reglamentas (ES) Nr. 648/2012 4 straipsnio 1 dalies 118 punkte, dalių suma.
+
+3. Pensijų kaupimo bendrovės nuosavų lėšų suma nuolat turi būti ne mažesnė už didesnį iš šių dydžių:
+
+1) minimalų pradinį pensijų kaupimo bendrovės kapitalą;
+
+2) 1/4 pensijų kaupimo bendrovės praėjusių metų pridėtinių išlaidų sumos. Pridėtinės išlaidos apskaičiuojamos 2019 m. lapkričio 27 d. Europos Parlamento ir Tarybos reglamento (ES) 2019/2033 dėl riziką ribojančių reikalavimų investicinėms įmonėms, kuriuo iš dalies keičiami reglamentai (ES) Nr. 1093/2010, (ES) Nr. 575/2013, (ES) Nr. 600/2014 ir (ES) Nr. 806/2014, 13 straipsnyje nustatyta tvarka.
+
+4. Skaičiuojant pensijų kaupimo bendrovės nuosavų lėšų dydį pagal šio straipsnio 3 dalies 2 punktą, nuosavas lėšas sudarantis 2 lygio kapitalas negali būti didesnis kaip 1/3 1 lygio kapitalo. 1 lygio kapitalas ir 2 lygio kapitalas suprantami taip, kaip apibrėžiami atitinkamai Reglamento (ES) Nr. 575/2013 25 ir 71 straipsniuose.
+
+5. Jeigu pensijų kaupimo bendrovės valdomų visų pensijų fondų bendra turto vertė viršija 250 milijonų eurų, pensijų kaupimo bendrovės privalo turėti papildomą nuosavų lėšų sumą, kaip tai nurodyta Kolektyvinio investavimo subjektų įstatymo 5 straipsnio 6–8 dalyse.
+
+6. Jeigu pensijų kaupimo bendrovė turi teisę valdyti papildomo savanoriško pensijų kaupimo fondus, šis straipsnis jai netaikomas. Tokiai pensijų kaupimo bendrovei mutatis mutandis taikomos Papildomo savanoriško pensijų kaupimo įstatymo nuostatos dėl pradinio kapitalo ir nuosavų lėšų.
+
+7. Pensijų kaupimo veiklą vykdančioms draudimo įmonėms šis straipsnis netaikomas. Tokioms draudimo įmonėms taikomi Draudimo įstatyme ir jo įgyvendinamuosiuose teisės aktuose nustatyti kapitalo reikalavimai.
+
+Papildyta straipsniu:
+[Nr. XV-487](../../pakeitimai/2025/XV-487.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17645
+
 27 straipsnis. Pensijų fondų valdymo perdavimas
 
 1. Pensijų kaupimo bendrovė turi teisę perduoti pensijų fondų valdymą kitai pensijų kaupimo bendrovei tik gavusi priežiūros institucijos leidimą.
@@ -499,7 +566,10 @@ Straipsnio dalies pakeitimai:
 6. Perduodant pensijų fondų valdymą kitai pensijų kaupimo bendrovei, taikomos ir šio įstatymo 10 straipsnio 8 dalyje nustatytos taisyklės.
 
 V SKYRIUS
-PENSIJŲ IŠMOKOS
+PENSIJŲ IŠMOKOS, IŠMOKOS IŠ DALYVIO VARDU PENSIJŲ FONDE SUKAUPTO PENSIJŲ TURTO
+
+Pakeistas skyriaus pavadinimas:
+[Nr. XV-348](../../pakeitimai/2025/XV-348.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11763
 
 28 straipsnis. Teisė į pensijų išmokas
 
@@ -507,9 +577,13 @@ PENSIJŲ IŠMOKOS
 
 2. Asmuo, įgijęs teisę į pensijų išmoką, turi teisę nukelti išmokos mokėjimo pradžią. Šio termino nukėlimo laikotarpiu toks asmuo lieka dalyviu. Jeigu dalyvis raštu nesikreipia į pensijų kaupimo bendrovę dėl pensijų išmokos sutarties sudarymo, laikoma, kad dalyvis pasinaudojo teise nukelti išmokos mokėjimo pradžią.
 
-3. Teisę gauti pensijų išmoką iš pensijų fondo šio įstatymo nustatyta tvarka įgyja ir dalyviai, kuriems iki 2017 m. gruodžio 31 d. buvo paskirta išankstinė valstybinė socialinio draudimo senatvės pensija pagal Lietuvos Respublikos valstybinių socialinio draudimo senatvės pensijų išankstinio mokėjimo įstatymą ar nuo 2018 m. sausio 1 d. yra paskirta išankstinė socialinio draudimo senatvės pensija pagal Socialinio draudimo pensijų įstatymą.
+3. Teisę gauti pensijų išmoką iš pensijų fondo šio įstatymo nustatyta tvarka įgyja ir dalyviai, kuriems yra paskirta išankstinė socialinio draudimo senatvės pensija pagal Socialinio draudimo pensijų įstatymą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-348](../../pakeitimai/2025/XV-348.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11763
 
-4. Pensijų kaupimo bendrovė privalo priežiūros institucijos nustatyta tvarka informuoti dalyvį, kuriam iki senatvės pensijos amžiaus yra likę ne mažiau negu 3 mėnesiai, apie:
+4. Pensijų kaupimo bendrovė privalo priežiūros institucijos nustatyta tvarka periodiškai, ne rečiau kaip vieną kartą per kalendorinius metus, informuoti dalyvį, kuriam iki senatvės pensijos amžiaus yra likę ne mažiau negu 3 metai, apie:
+Straipsnio dalies pakeitimai:
+[Nr. XV-348](../../pakeitimai/2025/XV-348.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11763
 
 1) dalyvio perkėlimą į turto išsaugojimo pensijų fondą, jam sukakus senatvės pensijos amžių;
 
@@ -520,7 +594,7 @@ Straipsnio dalies pakeitimai:
 
 29 straipsnis. Pensijų išmokos
 
-1. Pensijų išmokų rūšys, mokėtinos dalyviams atsižvelgiant į jų vardu pensijų fonde sukauptą pensijų turtą, yra šios:
+1. Pensijų išmokų rūšys yra šios:
 
 1) pensijų anuitetas;
 
@@ -530,50 +604,111 @@ Straipsnio dalies pakeitimai:
 
 2. Pensijų anuitetų rūšys yra šios:
 
-1) atidėtasis pensijų anuitetas. Pensijų anuitetų mokėtojas pensijų anuiteto gavėjui, sukakusiam 85 metų amžių, pradeda mokėti ir iki gyvos galvos periodiškai moka pensijų anuitetą. Jo mokėjimas nutrūksta pensijų anuiteto gavėjui mirus. Atidėtasis pensijų anuitetas nepaveldimas;
+1) atidėtasis pensijų anuitetas. Pensijų anuitetų mokėtojas pensijų anuiteto gavėjui, sukakusiam 85 metų amžių, nuo kalendorinio mėnesio, kurį pensijų anuiteto gavėjas šį amžių sukanka, pirmos dienos pradeda mokėti ir iki gyvos galvos periodiškai moka pensijų anuitetą. Jo mokėjimas nutrūksta pensijų anuiteto gavėjui mirus. Atidėtasis pensijų anuitetas nepaveldimas;
 
-2) standartinis pensijų anuitetas. Pensijų anuitetų mokėtojas pensijų anuiteto gavėjui iki gyvos galvos periodiškai moka pensijų anuitetą. Jo mokėjimas nutrūksta pensijų anuiteto gavėjui mirus. Pensijų anuitetų mokėtojas gali siūlyti standartinį pensijų anuitetą su garantuojamu mokėjimo laikotarpiu. Standartinis pensijų anuitetas nepaveldimas, išskyrus atvejus, kai standartinį pensijų anuitetą su garantuojamu mokėjimo laikotarpiu pasirinkęs pensijų anuiteto gavėjas miršta nesibaigus sprendime dėl standartinio pensijų anuiteto mokėjimo numatytam garantuojamam mokėjimo laikotarpiui. Už standartinio pensijų anuiteto su garantuojamu mokėjimo laikotarpiu gavėjui dėl mirties neišmokėtų pensijų anuitetų už likusį garantuojamą mokėjimo laikotarpį sumą priklausanti vienkartinė pensijų anuiteto išmoka paveldima Civilinio kodekso nustatyta tvarka. Vienkartinė išmoka apskaičiuojama pensijų anuitetų mokėtojo nustatyta tvarka.
+2) standartinis pensijų anuitetas. Pensijų anuitetų mokėtojas pensijų anuiteto gavėjui iki gyvos galvos periodiškai moka pensijų anuitetą. Jo mokėjimas nutrūksta pensijų anuiteto gavėjui mirus. Pensijų anuitetų mokėtojas gali siūlyti standartinį pensijų anuitetą su garantuojamu mokėjimo laikotarpiu. Standartinis pensijų anuitetas nepaveldimas, išskyrus atvejus, kai standartinį pensijų anuitetą su garantuojamu mokėjimo laikotarpiu pasirinkęs pensijų anuiteto gavėjas miršta nesibaigus sprendime dėl standartinio pensijų anuiteto skyrimo numatytam garantuojamam mokėjimo laikotarpiui. Standartinio pensijų anuiteto su garantuojamu mokėjimo laikotarpiu gavėjui dėl mirties neišmokėta pensijų anuiteto išmokų už likusį garantuojamą mokėjimo laikotarpį priklausanti suma paveldima Civilinio kodekso nustatyta tvarka. Šiame punkte nurodyta paveldima suma apskaičiuojama pensijų anuitetų mokėtojo nustatyta tvarka.
 
-3. Dalyviui, kurio vardu pensijų fonde sukauptas pensijų turtas yra mažesnis arba lygus 5 000 eurų, taip pat šio straipsnio 6 dalyje nustatytu atveju šio įstatymo 31 straipsnyje nustatyta tvarka mokama vienkartinė pensijų išmoka.
+3. Pensijų anuitetų mokėtojas turi teisę dalyviui siūlyti standartinius pensijų anuitetus su skirtingomis savybėmis. Pensijų anuiteto pavadinime turi būti nurodyta pensijų anuiteto rūšis – standartinis arba atidėtasis. Viešinimo tikslais pensijų anuitetų mokėtojas turi teisę vartoti sutrumpintus, taip pat konkrečias pensijų anuitetų savybes atskleidžiančius pensijų anuitetų pavadinimus.
 
-4. Dalyviui, kurio vardu pensijų fonde sukauptas pensijų turtas yra didesnis kaip 5 000 eurų, bet mažesnis kaip 10 000 eurų, šio įstatymo 32 straipsnyje nustatyta tvarka mokamos periodinės pensijų išmokos.
+4. Pensijų fonde sukaupto pensijų turto dydį, nuo kurio priklauso dalyviui mokėtinos pensijų išmokos rūšis, (toliau – pensijų anuiteto riba) pensijų anuitetų mokėtojas nustato kiekvieniems kalendoriniams metams, apskaičiuodamas pagal formulę: , kur:
 
-5. Dalyviui, kurio vardu pensijų fonde sukauptas pensijų turtas yra lygus arba didesnis kaip 10 000 eurų, pensijų fonde sukauptas pensijų turtas išmokamas tik jam įsigijus pensijų anuitetą iš pensijų anuitetų mokėtojo. Standartinis pensijų anuitetas įsigyjamas už visą dalyvio vardu pensijų fonde sukauptą pensijų turtą, išskyrus šio straipsnio 6 dalyje nurodytą atvejį. Atidėtasis pensijų anuitetas įsigyjamas už dalį dalyvio vardu pensijų fonde sukauptų lėšų, jų dydį nustato pensijų anuitetų mokėtojas. Likusi pensijų turto dalis išmokama periodinėmis pensijų išmokomis šio įstatymo 32 straipsnyje nustatyta tvarka.
+1)  – suma, eurais;
 
-6. Dalyvis, kurio vardu pensijų fonde sukauptas pensijų turtas yra didesnis kaip 60 000 eurų, turi teisę sukauptą pensijų turto dalį, viršijančią 60 000 eurų, gauti iš pensijų kaupimo bendrovės vienkartine pensijų išmoka.
+2)  – Valstybės duomenų agentūros paskelbtas metų, einančių prieš pensijų anuiteto ribos taikymo metus, pirmo ketvirčio vidutinės socialinio draudimo senatvės pensijos dydis, eurais;
 
-7. Asmuo, įgijęs teisę į vienkartinę pensijų išmoką ar periodines pensijų išmokas pagal šio straipsnio 3 ir 4 dalis, gali vietoj vienkartinės pensijų išmokos ar periodinių pensijų išmokų šio įstatymo nustatyta tvarka įsigyti pensijų anuitetą.
+3)  – pensijų anuiteto mokėjimo veiklos valdymui ir administravimui finansuoti skirtas atskaitymas, nustatytas pensijų anuiteto ribos taikymo metų Lietuvos Respublikos Pensijų anuitetų fondo biudžeto atitinkamų metų rodiklių patvirtinimo įstatyme, procentais. Jeigu iki pensijų anuiteto ribos, taikomos ateinantiems metams, apskaičiavimo metų gruodžio 31 dienos nepriimamas anuiteto ribos taikymo metų Pensijų anuitetų fondo biudžeto atitinkamų metų rodiklių patvirtinimo įstatymas, Adm reikšmė yra lygi pensijų anuiteto ribos apskaičiavimo metų Pensijų anuitetų fondo biudžeto atitinkamų metų rodiklių patvirtinimo įstatyme nustatytam pensijų anuiteto mokėjimo veiklos valdymui ir administravimui finansuoti skirtam atskaitymui, procentais;
 
-8. Neteko galios nuo 2025-06-28
-Straipsnio dalies naikinimas:
-[Nr. XV-348](../../pakeitimai/2025/XV-348.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11763
-Straipsnio dalies pakeitimai:
-[Nr. XIV-1251](../../pakeitimai/2022/XIV-1251.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15193
+4)  – diskontuota vidutinė tikėtina gyvenimo trukmė nuo senatvės pensijos amžiaus, pensijų anuiteto mokėtojo apskaičiuojama pagal mirtingumo ir diskonto duomenis pagal jo patvirtintą pensijų anuitetų dydžių apskaičiavimo metodiką, mėnesiais.
 
-9. Pensijų anuitetų mokėtojas yra VSDF valdyba. Vienkartines ir periodines išmokas jų gavėjams moka pensijų kaupimo bendrovės.
-TAR pastaba. 29 straipsnis įsigalioja 2020 m. liepos 1 d.
+5. Dalyviui, kurio vardu pensijų fonde sukauptas pensijų turtas yra lygus šio straipsnio 4 dalyje nustatyta tvarka apskaičiuotai pensijų anuiteto ribai arba už ją didesnis, pensijų fonde sukauptas pensijų turtas išmokamas tik jam įsigijus pensijų anuitetą iš pensijų anuitetų mokėtojo. Standartinis pensijų anuitetas įsigyjamas už visą dalyvio vardu pensijų fonde sukauptą pensijų turtą, išskyrus šio straipsnio 8 dalyje nurodytą atvejį. Atidėtasis pensijų anuitetas įsigyjamas už dalį dalyvio vardu pensijų fonde sukauptų lėšų, kurių dydį, vadovaudamasis pensijų anuitetų dydžių apskaičiavimo metodika, nustato pensijų anuitetų mokėtojas. Likusi pensijų turto dalis išmokama periodinėmis pensijų išmokomis šio įstatymo 32 straipsnyje nustatyta tvarka.
+
+6. Nustatant mokėtinos pagal šio straipsnio 5 dalį pensijų išmokos rūšį dalyviui, kuriam buvo atliktas turto dalies išmokėjimas, su pensijų anuiteto riba lyginamas kreipimosi į pensijų kaupimo bendrovę dėl pensijų išmokos sutarties sudarymo dieną dalyvio vardu sukauptas pensijų turtas, padalytas iš koeficiento K, apskaičiuoto pagal formulę: K = , kur  – dalyviui turto dalies išmokėjimo metu išmokėta jo pensijų turto dalis, procentais.
+
+7. Kai dalyvio vardu pensijų fonde sukauptas pensijų turtas yra mažesnis už šio straipsnio 4 dalyje nustatyta tvarka apskaičiuotą pensijų anuiteto ribą, pensijų kaupimo bendrovė ne vėliau kaip per 3 darbo dienas nuo dalyvio prašymo dėl pensijos išmokos sutarties sudarymo gavimo dienos pateikia VSDF valdybai prašymą pateikti informaciją, ar dalyvis nėra pasinaudojęs teise gauti turto dalies išmokėjimą, o jeigu šia teise jis buvo pasinaudojęs, – kokia pensijų turto dalis procentais jam buvo išmokėta. VSDF valdybai pateikus pensijų kaupimo bendrovei informaciją, kad dalyviui atliktas turto dalies išmokėjimas, taip pat informaciją apie dalyviui išmokėtą pensijų turto dalį, pensijų kaupimo bendrovė, nustatydama dalyviui mokėtinos pensijų išmokos rūšį, vadovaujasi šio straipsnio 6 dalimi. Jeigu pagal šio straipsnio 6 dalį apskaičiuotas pensijų turtas yra mažesnis už šio straipsnio 4 dalyje nustatyta tvarka apskaičiuotą pensijų anuiteto ribą arba teise gauti turto dalies išmokėjimą dalyvis nėra pasinaudojęs, pensijų išmokos rūšį dalyvis pasirenka savo nuožiūra.
+
+8. Pensijų anuitetą turintis įsigyti dalyvis, kurio vardu pensijų fonde sukauptas pensijų turtas yra didesnis už šio straipsnio 9 dalyje nustatyta tvarka apskaičiuotą pensijų turto dydį, turi teisę pensijų turto dalį, viršijančią šį dydį, gauti iš pensijų kaupimo bendrovės vienkartine pensijų išmoka. Vienkartinė pensijų išmoka išmokama po to, kai gaunamas pensijų anuitetų mokėtojo pranešimas apie dalyvio neatsisakymą įsigyti pensijų anuitetą (šio įstatymo 33 straipsnio 8 dalis).
+
+9. Pensijų turto dydį, kurį viršijantis dalyvio vardu sukauptas pensijų turtas pensijų anuitetą įsigyjančiam dalyviui gali būti išmokamas vienkartine pensijų išmoka, (toliau šiame straipsnyje – pensijų turto dydžio riba) pensijų anuitetų mokėtojas nustato kiekvieniems kalendoriniams metams, apskaičiuodamas pagal formulę: , kur:
+
+1)  – suma, eurais;
+
+2)  – Valstybės duomenų agentūros paskelbtas metų, einančių prieš pensijų turto dydžio ribos taikymo metus, pirmo ketvirčio vidutinės socialinio draudimo senatvės pensijos dydis, eurais;
+
+3)  – pensijų anuiteto mokėjimo veiklos valdymui ir administravimui finansuoti skirtas atskaitymas, nustatytas pensijų anuitetų ribos taikymo metų Pensijų anuitetų fondo biudžeto atitinkamų metų rodiklių patvirtinimo įstatyme, procentais. Jeigu iki pensijų turto dydžio ribos, taikomos ateinantiems metams, apskaičiavimo metų gruodžio 31 dienos nepriimamas pensijų turto dydžio ribos taikymo metų Pensijų anuitetų fondo biudžeto atitinkamų metų rodiklių patvirtinimo įstatymas, Adm reikšmė yra lygi pensijų turto dydžio ribos apskaičiavimo metų Pensijų anuitetų fondo biudžeto atitinkamų metų rodiklių patvirtinimo įstatyme nustatytam pensijų anuiteto mokėjimo veiklos valdymui ir administravimui finansuoti skirtam atskaitymui, procentais;
+
+4)  – diskontuota vidutinė tikėtina gyvenimo trukmė nuo senatvės pensijos amžiaus, pensijų anuiteto mokėtojo apskaičiuojama pagal mirtingumo ir diskonto duomenis pagal jo patvirtintą pensijų anuitetų dydžių apskaičiavimo metodiką, mėnesiais.
+
+10. Šio straipsnio 4 dalyje nustatyta tvarka apskaičiuotą pensijų anuiteto ribą ir šio straipsnio 9 dalyje nustatyta tvarka apskaičiuotą pensijų turto dydžio riba, suapvalinta euro tikslumu, ne vėliau kaip metų, einančių prieš taikymo metus, gruodžio 31 dieną savo interneto svetainėse paskelbia Socialinės apsaugos ir darbo ministerija ir pensijų anuitetų mokėtojas.
+
+11. Pensijų anuitetų mokėtojas yra VSDF valdyba. Vienkartines ir periodines pensijų išmokas jų gavėjams moka pensijų kaupimo bendrovės.
 
 Straipsnio pakeitimai:
 [Nr. XIII-2750](../../pakeitimai/2019/XIII-2750.md), 2019-12-20, paskelbta TAR 2019-12-30, i. k. 2019-21421
 [Nr. XIII-2850](../../pakeitimai/2020/XIII-2850.md), 2020-04-21, paskelbta TAR 2020-04-29, i. k. 2020-08964
+[Nr. XV-348](../../pakeitimai/2025/XV-348.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11763
+
+291 straipsnis. Išmokos iš dalyvio vardu pensijų fonde sukaupto pensijų turto
+
+1. Dalyvis, norintis baigti dalyvavimą pensijų kaupime šio įstatymo 4 straipsnio 8 dalies 5 punkte nustatytu pagrindu, kreipiasi į pensijų kaupimo bendrovę pateikdamas prašymą baigti dalyvavimą pensijų kaupime ir išmokėti jo vardu pensijų fonde sukauptą pensijų turtą (toliau šiame straipsnyje – prašymas baigti pensijų kaupimą), kuriame turi būti nurodytas bent vienas iš šio įstatymo 4 straipsnio 8 dalies 5 punkte nurodytų dalyvavimo pensijų kaupime baigimo pagrindų. Pensijų kaupimo bendrovė ne vėliau kaip per 3 darbo dienas nuo dalyvio prašymo baigti pensijų kaupimą gavimo pensijų kaupimo bendrovėje dienos kreipiasi į VSDF valdybą prašydama pateikti informaciją, ar yra duomenų, kad dalyvis atitinka sąlygas baigti dalyvavimą pensijų kaupime jo prašyme baigti pensijų kaupimą nurodytu pagrindu. VSDF valdyba, vadovaudamasi šio įstatymo 40 straipsnio 3 dalyje nustatyta tvarka gautais duomenimis, pensijų kaupimo bendrovei pateikia informaciją ne vėliau kaip per 3 darbo dienas nuo užklausos gavimo dienos su pensijų kaupimo bendrove suderinta informacijos pateikimo tvarka. Gavusi iš VSDF valdybos informaciją apie tai, kad yra duomenų, jog dalyvis atitinka sąlygas baigti dalyvavimą pensijų kaupime jo prašyme baigti pensijų kaupimą nurodytu pagrindu, pensijų kaupimo bendrovė ne vėliau kaip per 3 darbo dienas priima sprendimą dėl dalyvio dalyvavimo pensijų kaupime baigimo ir jo vardu pensijų fonde sukaupto pensijų turto išmokėjimo.
+
+2. Pensijų kaupimo bendrovė, priėmusi sprendimą baigti dalyvio dalyvavimą pensijų kaupime ir išmokėti jo vardu pensijų fonde sukauptą pensijų turtą šio įstatymo 4 straipsnio 8 dalies 5 punkte nustatytu pagrindu:
+
+1) ne vėliau kaip per 5 darbo dienas nuo pensijų kaupimo bendrovės sprendimo baigti dalyvio dalyvavimą pensijų kaupime ir išmokėti jo vardu pensijų fonde sukauptą pensijų turtą priėmimo dienos dalyvio pensijos sąskaitoje esančius pensijų fondo vienetus sprendimo priėmimo dienos verte konvertuoja į pinigines lėšas;
+
+2) konvertavusi pensijų fondo vienetus į pinigines lėšas, piniginių lėšų sumą perveda į dalyvio prašyme baigti pensijų kaupimą nurodytą asmeninę dalyvio sąskaitą kredito ar mokėjimo įstaigoje ne vėliau kaip per 30 kalendorinių dienų nuo pensijų kaupimo bendrovės sprendimo baigti dalyvio dalyvavimą pensijų kaupime ir išmokėti jo vardu pensijų fonde sukauptą pensijų turtą priėmimo dienos. Jeigu dalyvio pageidavimu jo pensijos sąskaitoje sukauptas pensijų turtas, konvertuotas į pinigines lėšas, pervedamas į sąskaitą kredito ar mokėjimo įstaigoje, esančioje ne Lietuvos Respublikos teritorijoje, mokėjimo pavedimo išlaidas padengia dalyvis;
+
+3) ne vėliau kaip per 3 darbo dienas nuo sprendimo baigti dalyvio dalyvavimą pensijų kaupime ir išmokėti jo vardu pensijų fonde sukauptą pensijų turtą šio įstatymo 4 straipsnio 8 dalies 5 punkte nustatytu pagrindu priėmimo dienos apie tai informuoja VSDF valdybą su ja suderinta informacijos pateikimo tvarka. VSDF valdyba ne vėliau kaip kitą darbo dieną nuo informacijos apie pensijos kaupimo bendrovės priimtą sprendimą baigti dalyvio dalyvavimą pensijų kaupime ir išmokėti jo vardu pensijų fonde sukauptą pensijų turtą gavimo dienos įregistruoja nurodytą pensijų kaupimo bendrovės sprendimą Dalyvių ir sutarčių registre. Dalyvio dalyvavimo pensijų kaupime pabaigos diena laikoma pensijų fonde sukaupto pensijų turto išmokėjimo pagal pensijų kaupimo bendrovės sprendimą baigti dalyvio dalyvavimą pensijų kaupime ir išmokėti jo vardu pensijų fonde sukauptą pensijų turtą diena.
+
+3. Pensijų kaupimo bendrovė priima sprendimą nebaigti dalyvio dalyvavimo pensijų kaupime ir neišmokėti jam jo vardu pensijų fonde sukaupto pensijų turto, kai šio straipsnio 1 dalyje nustatyta tvarka gauna duomenis, kad prašymo baigti pensijų kaupimą pateikimo pensijų kaupimo bendrovei dieną dalyvis neatitiko šiame prašyme nurodyto pagrindo baigti dalyvavimą pensijų kaupime pagal šio įstatymo 4 straipsnio 8 dalies 5 punktą.
+
+4. Dalyvis, norintis pasinaudoti šio įstatymo 5 straipsnio 1 dalies 6 punkte nustatyta turto dalies išmokėjimo teise, kreipiasi į pensijų kaupimo bendrovę ir pateikia prašymą dėl turto dalies išmokėjimo. Gavusi nurodytą dalyvio prašymą, pensijų kaupimo bendrovė ne vėliau kaip per 3 darbo dienas nuo dalyvio prašymo dėl turto dalies išmokėjimo gavimo pensijų kaupimo bendrovėje dienos pateikia VSDF valdybai prašymą pateikti informaciją, ar dalyvis nėra šia teise pasinaudojęs jo dalyvavimo pensijų kaupime laikotarpiu ir kokia pensijų įmokų suma įmokėta dalyvio lėšomis. VSDF valdyba pateikia pensijų kaupimo bendrovei jos prašyme nurodytą informaciją ne vėliau kaip per 3 darbo dienas nuo pensijų kaupimo bendrovės prašymo gavimo dienos su pensijų kaupimo bendrove suderinta informacijos pateikimo tvarka. VSDF valdybai pateikus informaciją, kad dalyvis jo dalyvavimo pensijų kaupime laikotarpiu yra pasinaudojęs šio įstatymo 5 straipsnio 1 dalies 6 punkte nustatyta turto dalies išmokėjimo teise, pensijų kaupimo bendrovė šio straipsnio 6 dalyje nustatyta tvarka priima sprendimą neišmokėti turto dalies ir apie šį sprendimą informuoja dalyvį. Kai VSDF valdyba pateikia informaciją, kad dalyvis jo dalyvavimo pensijų kaupime laikotarpiu nebuvo pasinaudojęs šio įstatymo 5 straipsnio 1 dalies 6 punkte nustatyta turto dalies išmokėjimo teise ir jo prašymo dėl turto dalies išmokėjimo pateikimo dieną 25 procentus dalyvio vardu pensijų fonde sukaupto pensijų turto atitinkanti suma yra:
+
+1) didesnė už paties dalyvio lėšomis įmokėtą pensijų įmokų sumą, pensijų kaupimo bendrovė šio straipsnio 6 dalyje nustatyta tvarka priima sprendimą dalyviui atlikti turto dalies, lygios dalyvio lėšomis įmokėtai pensijų įmokų sumai, išmokėjimą;
+
+2) mažesnė už paties dalyvio lėšomis įmokėtą pensijų įmokų sumą arba jai lygi, pensijų kaupimo bendrovė šio straipsnio 6 dalyje nustatyta tvarka priima sprendimą dalyviui atlikti turto dalies, lygios 25 procentams dalyvio vardu pensijų fonde sukaupto pensijų turto, išmokėjimą.
+
+5. Dalyvis, norintis pasinaudoti šio įstatymo 5 straipsnio 1 dalies 7 punkte nustatyta turto išmokėjimo priešpensinio amžiaus asmeniui teise, kreipiasi į pensijų kaupimo bendrovę ir pateikia prašymą dėl turto išmokėjimo priešpensinio amžiaus asmeniui. Pensijų kaupimo bendrovė šio straipsnio 6 dalyje nustatyta tvarka priima sprendimą atlikti turto išmokėjimą priešpensinio amžiaus asmeniui, jeigu prašymo pateikimo dieną dalyvio vardu pensijų fonde sukauptas pensijų turtas yra lygus 50 procentų pagal šio įstatymo 29 straipsnio 4 dalį nustatytos pensijų anuiteto ribos ar už ją mažesnis, o jeigu prašymo dėl turto išmokėjimo priešpensinio amžiaus asmeniui pateikimo dieną dalyvio vardu pensijų fonde sukauptas pensijų turtas yra didesnis už 50 procentų pagal šio įstatymo 29 straipsnio 4 dalį nustatytos pensijų anuiteto ribos, pensijų kaupimo bendrovė priima sprendimą neišmokėti turto priešpensinio amžiaus asmeniui ir apie šį sprendimą informuoja dalyvį.
+
+6. Sprendimą dėl turto dalies išmokėjimo arba turto išmokėjimo priešpensinio amžiaus asmeniui pensijų kaupimo bendrovė priima ne vėliau kaip per 10 darbo dienų nuo dienos, kurią gautas dalyvio prašymas dėl atitinkamai turto dalies išmokėjimo pagal šio įstatymo 5 straipsnio 1 dalies 6 punktą arba turto išmokėjimo priešpensinio amžiaus asmeniui pagal šio įstatymo 5 straipsnio 1 dalies 7 punktą. Pensijų kaupimo bendrovei priėmus sprendimą dalyviui atlikti turto dalies išmokėjimą ar sprendimą atlikti turto išmokėjimą priešpensinio amžiaus asmeniui:
+
+1) dalyvio pensijos sąskaitoje esantys pensijų fondo vienetai ar jų dalis pensijų kaupimo bendrovės sprendimo priėmimo darbo dienos verte konvertuojami į pinigines lėšas ne vėliau kaip per 5 darbo dienas nuo pensijų kaupimo bendrovės sprendimo dalyviui atlikti turto dalies išmokėjimą arba sprendimo atlikti turto išmokėjimą priešpensinio amžiaus asmeniui priėmimo dienos;
+
+2) lėšos ne vėliau kaip per 30 kalendorinių dienų nuo pensijų kaupimo bendrovės sprendimo priėmimo dienos pervedamos į dalyvio nurodytą asmeninę sąskaitą kredito ar mokėjimo įstaigoje. Jeigu dalyvio pageidavimu lėšos pervedamos į sąskaitą kredito ar mokėjimo įstaigoje, esančioje ne Lietuvos Respublikos teritorijoje, mokėjimo pavedimo išlaidas padengia dalyvis;
+
+3) ne vėliau kaip per 3 darbo dienas nuo sprendimo dalyviui atlikti turto dalies išmokėjimą ar sprendimo atlikti turto išmokėjimą priešpensinio amžiaus asmeniui priėmimo dienos pensijų kaupimo bendrovė apie tai praneša VSDF valdybai su ja suderinta informacijos pateikimo tvarka. VSDF valdyba ne vėliau kaip kitą darbo dieną nuo informacijos apie atitinkamai pensijų kaupimo bendrovės priimtą sprendimą dalyviui atlikti turto dalies išmokėjimą ar sprendimą atlikti turto išmokėjimą priešpensinio amžiaus asmeniui gavimo dienos įregistruoja pensijų kaupimo bendrovės priimtą sprendimą Dalyvių ir sutarčių registre.
+
+7. Dalyvio, dėl kurio pensijų kaupimo bendrovė priėmė šio straipsnio 2 dalyje nurodytą sprendimą ar sprendimą atlikti turto išmokėjimą priešpensinio amžiaus asmeniui, vardu negali būti mokamos pensijų įmokos, išskyrus atvejį, kai po šio straipsnio 2 dalyje nurodyto pensijų kaupimo bendrovės sprendimo ar sprendimo atlikti turto išmokėjimą priešpensinio amžiaus asmeniui priėmimo dienos dalyvio vardu pervedamos pensijų įmokos už laikotarpius, buvusius iki šio straipsnio 2 dalyje nurodyto pensijų kaupimo bendrovės sprendimo ar sprendimo atlikti turto išmokėjimą priešpensinio amžiaus asmeniui priėmimo dienos. Paskutinis mėnuo, už kurį apskaičiuojamos ir į pensijų fondo, kuriame dalyvis kaupė pensijų įmokas iki šio straipsnio 2 dalyje nurodyto pensijų kaupimo bendrovės sprendimo ar sprendimo atlikti turto išmokėjimą priešpensinio amžiaus asmeniui priėmimo dienos, sąskaitą pervedamos pensijų įmokos, yra kalendorinis mėnuo prieš kalendorinį mėnesį, kurį priimtas šio straipsnio 2 dalyje nurodytas pensijų kaupimo bendrovės sprendimas ar sprendimas atlikti turto išmokėjimą priešpensinio amžiaus asmeniui. Pensijų turtas, susidaręs iš lėšų, dalyvio vardu pervestų pensijų fondui po šio straipsnio 2 dalyje nurodyto pensijų kaupimo bendrovės sprendimo arba sprendimo atlikti turto išmokėjimą priešpensinio amžiaus asmeniui priėmimo dienos, turi būti išmokamas dalyviui ne vėliau kaip per 5 darbo dienas nuo tų lėšų gavimo dienos.
+
+Straipsnio pakeitimai:
+[Nr. XV-571](../../pakeitimai/2025/XV-348--2026-01-01.md), 2025-11-20, paskelbta TAR 2025-11-28, i. k. 2025-20158
 
 30 straipsnis. Pensijų išmokos sutartis
 
 1. Šiame straipsnyje nustatyta tvarka dalyvis ir pensijų kaupimo bendrovė sudaro pensijų išmokos sutartį dėl šio įstatymo 29 straipsnio 1 dalyje nurodytų pensijų išmokų mokėjimo.
 
-2. Dalyvis, įgijęs teisę gauti pensijų išmoką, pensijų kaupimo bendrovei pateikia rašytinį prašymą dėl pensijų išmokos sutarties sudarymo. Pensijų kaupimo bendrovė dalyviui informaciją apie jo vardu sukauptą pensijų turtą ir mokėtinos pensijų išmokos rūšį pateikia remdamasi paskutine paskelbta pensijų fondo vieneto verte. Dalyviui mokėtina pensijų išmokų rūšis nustatoma vadovaujantis šio įstatymo 29 straipsnio 3–7 dalimis. Dalyviui pasirinkus mokėtinos pensijų išmokos rūšį (įsigyjančiam pensijų anuitetą – pensijų anuiteto rūšį) ir nurodžius ją prašyme dėl pensijų išmokos sutarties sudarymo, dalyviui mokėtinos pensijų išmokos rūšis nebegali būti keičiama, išskyrus atvejį, kai dalyvis vienašališkai atsisako pensijų išmokos sutarties.
+2. Dalyvis, įgijęs teisę gauti pensijų išmoką, pensijų kaupimo bendrovei pateikia rašytinį prašymą dėl pensijų išmokos sutarties sudarymo. Pensijų kaupimo bendrovė dalyviui informaciją apie jo vardu sukauptą pensijų turtą ir mokėtinos pensijų išmokos rūšį pateikia remdamasi paskutine paskelbta pensijų fondo vieneto verte. Dalyviui mokėtina pensijų išmokų rūšis nustatoma vadovaujantis šio įstatymo 29 straipsnio 4–9 dalimis. Dalyviui pasirinkus mokėtinos pensijų išmokos rūšį (įsigyjančiam pensijų anuitetą – pensijų anuiteto rūšį) ir nurodžius ją prašyme dėl pensijų išmokos sutarties sudarymo, dalyviui mokėtinos pensijų išmokos rūšis nebegali būti keičiama, išskyrus atvejį, kai dalyvis vienašališkai atsisako pensijų išmokos sutarties.
+Straipsnio dalies pakeitimai:
+[Nr. XV-348](../../pakeitimai/2025/XV-348.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11763
 
 3. Pensijų išmokos sutartis sudaroma dalyvio prašymo dėl pensijų išmokos sutarties sudarymo pagrindu. Pensijų kaupimo bendrovė pateikia dalyviui jos atstovo pasirašytą pensijų išmokos sutartį. Jeigu dalyvis įsigyja pensijų anuitetą, prašymas dėl pensijų išmokos sutarties sudarymo pateikiamas ir pensijų išmokos sutartis sudaroma tik tuo atveju, kai yra pateiktas ir prašymas dėl pensijų anuiteto įsigijimo.
 
-4. Pensijų išmokos sutartis įsigalioja nuo jos sudarymo. Pensijų išmokos sutartis laikoma sudaryta, kai dalyvis pasirašo prašymą dėl pensijų išmokos sutarties sudarymo, o pensijų kaupimo bendrovės atstovas pasirašo pensijų išmokos sutartį arba uždeda parašo faksimilę. Pensijų kaupimo bendrovė apie pensijų išmokos sutarties sudarymo faktą privalo per 3 darbo dienas pranešti VSDF valdybai su ja suderinta informacijos pateikimo tvarka. Šis terminas gali būti pratęstas tiek dienų, kiek šio įstatymo 12 straipsnio 8 dalyje nurodytu atveju VSDF valdyba yra sustabdžiusi pensijų kaupimo sutarčių įregistravimą ar išregistravimą, bet ne ilgiau kaip 4 darbo dienoms.
+4. Pensijų išmokos sutartis įsigalioja nuo jos sudarymo. Pensijų išmokos sutartis laikoma sudaryta, kai dalyvis pasirašo prašymą dėl pensijų išmokos sutarties sudarymo, o pensijų kaupimo bendrovės atstovas pasirašo pensijų išmokos sutartį arba uždeda parašo faksimilę. Pensijų kaupimo bendrovė apie pensijų išmokos sutarties sudarymo faktą privalo per 3 darbo dienas pranešti VSDF valdybai su ja suderinta informacijos pateikimo tvarka. Šis terminas gali būti pratęstas tiek dienų, kiek šio įstatymo 12 straipsnio 8 dalyje nurodytu atveju VSDF valdyba yra sustabdžiusi pensijų išmokos sutarčių įregistravimą ar išregistravimą, bet ne ilgiau kaip 4 darbo dienoms. Pranešimą apie pensijų išmokos sutarties įregistravimą ar neįregistravimą, nurodžiusi neįregistravimo priežastis, VSDF valdyba pateikia pensijų kaupimo bendrovei per 3 darbo dienas nuo duomenų apie pensijų išmokos sutarties sudarymo faktą gavimo VSDF valdyboje dienos. Pensijų kaupimo bendrovė per 3 darbo dienas nuo dienos, kurią gauna VSDF valdybos pranešimą apie pensijų išmokos sutarties neįregistravimą, privalo informuoti dalyvius, su kuriais sudarytos pensijų išmokos sutartys nebuvo įregistruotos, nurodydama jų neįregistravimo priežastis.
+Straipsnio dalies pakeitimai:
+[Nr. XV-348](../../pakeitimai/2025/XV-348.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11763
 
 5. Dalyvio su pensijų kaupimo bendrove sudarytą pensijų išmokos sutartį registruoja VSDF valdyba Dalyvių ir sutarčių registre. Pensijų kaupimo bendrovės atsako už VSDF valdybai pateiktų duomenų teisingumą. VSDF valdyba, sužinojusi apie dalyvio mirtį, su pensijų kaupimo bendrovėmis suderinta informacijos pateikimo tvarka ne vėliau kaip per 30 kalendorinių dienų nuo informacijos apie dalyvio mirtį gavimo apie tai praneša pensijų kaupimo bendrovei, su kuria miręs dalyvis buvo sudaręs pensijų išmokos sutartį.
 
-6. Pensijų išmokos sutartį sudariusio dalyvio vardu negali būti mokamos pensijų įmokos, išskyrus atvejį, kai po pensijų išmokos sutarties sudarymo dalyvio vardu pervedamos pensijų įmokos už laikotarpius, buvusius iki pensijų išmokos sutarties sudarymo. Paskutinis mėnuo, už kurį apskaičiuojamos ir į pensijų fondo, kuriame dalyvis kaupė pensijų įmokas iki pensijų išmokos sutarties sudarymo, sąskaitą pervedamos pensijų įmokos, yra kalendorinis mėnuo prieš kalendorinį mėnesį, kurį sudaryta pensijų išmokos sutartis. Pensijų turtas, susidaręs iš lėšų, dalyvio vardu pervestų pensijų fondui po pensijų išmokos sutarties su dalyviu sudarymo, pensijų išmokos sutartyje nustatyta tvarka turi būti išmokamas dalyviui (jeigu vienkartinė pensijų išmoka jau išmokėta) ne vėliau kaip per 5 darbo dienas nuo tų lėšų gavimo dienos arba pridedamas prie mokėtinų pensijų išmokų (jeigu jos dar neišmokėtos). Tokiais atvejais pensijų išmokų rūšis nekeičiama.
+6. Pensijų išmokos sutartį sudariusio dalyvio vardu negali būti mokamos pensijų įmokos, išskyrus atvejį, kai po pensijų išmokos sutarties sudarymo dalyvio vardu pervedamos pensijų įmokos už laikotarpius, buvusius iki pensijų išmokos sutarties sudarymo. Paskutinis mėnuo, už kurį apskaičiuojamos ir į pensijų fondo, kuriame dalyvis kaupė pensijų įmokas iki pensijų išmokos sutarties sudarymo, sąskaitą pervedamos pensijų įmokos, yra kalendorinis mėnuo prieš kalendorinį mėnesį, kurį sudaryta pensijų išmokos sutartis. Pensijų turtas, susidaręs iš lėšų, dalyvio vardu pervestų pensijų fondui po pensijų išmokos sutarties su dalyviu sudarymo, pensijų išmokos sutartyje nustatyta tvarka turi būti išmokamas dalyviui (jeigu vienkartinė pensijų išmoka jau išmokėta) ne vėliau kaip per 5 darbo dienas nuo tų lėšų gavimo dienos arba pridedamas prie mokėtinų periodinių pensijų išmokų (jeigu jos dar neišmokėtos), arba, dalyviui įsigijus pensijų anuitetą, išmokamas per 5 darbo dienas nuo tų lėšų gavimo, bet ne anksčiau kaip pensijų kaupimo bendrovei gavus pensijų anuitetų mokėtojo pranešimą apie dalyvio neatsisakymą įsigyti pensijų anuitetą (šio įstatymo 33 straipsnio 8 dalis), – tokiais atvejais pensijų išmokų rūšis nekeičiama.
+Straipsnio dalies pakeitimai:
+[Nr. XV-348](../../pakeitimai/2025/XV-348.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11763
 
-7. Pensijų kaupimo bendrovė, su kuria dalyvis ketina sudaryti pensijų išmokos sutartį, turi teisę VSDF valdybos nustatyta tvarka VSDF valdybai pateikti užklausą, ar šio dalyvio vardu bus apskaičiuojamos pensijų įmokos. VSDF valdyba, gavusi tokią užklausą, atsako raštu arba, suderinusi informacijos pateikimo tvarką su pensijų kaupimo bendrove, elektroniniu būdu ne vėliau kaip per vieną darbo dieną nuo užklausos gavimo dienos.
+7. Pensijų kaupimo bendrovė, su kuria dalyvis ketina sudaryti pensijų išmokos sutartį, VSDF valdybos direktoriaus nustatyta tvarka VSDF valdybai pateikia užklausą, ar yra priimtas sprendimas skirti šiam dalyviui išankstinę socialinio draudimo senatvės pensiją. VSDF valdyba, gavusi tokią užklausą, atsako raštu arba, suderinusi informacijos pateikimo tvarką su pensijų kaupimo bendrove, elektroniniu būdu ne vėliau kaip per vieną darbo dieną nuo užklausos gavimo dienos. Šioje dalyje nustatyta tvarka pensijų kaupimo bendrovei iš VSDF valdybos gavus informaciją, kad dalyviui yra paskirta išankstinė socialinio draudimo senatvės pensija, pensijų išmokos sutartis su dalyviu gali būti sudaryta ne anksčiau kaip nuo kito mėnesio, einančio po mėnesio, kurį priimtas sprendimas skirti dalyviui išankstinę socialinio draudimo senatvės pensiją, pirmos dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-348](../../pakeitimai/2025/XV-348.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11763
 
-8. Dalyvis, sudaręs pensijų išmokos sutartį, per 10 darbo dienų nuo pensijų išmokos sutarties įsigaliojimo turi teisę vienašališkai jos atsisakyti, apie tai raštu pranešęs pensijų kaupimo bendrovei. Dalyviui vienašališkai atsisakius pensijų išmokos sutarties, jam ir pensijų kaupimo bendrovei neatsiranda pareigų, susijusių su pensijų išmokos sutarties vykdymu. Pensijų kaupimo bendrovė apie vienašališko pensijų išmokos sutarties atsisakymo faktą privalo per 3 darbo dienas pranešti VSDF valdybai su ja suderinta informacijos pateikimo tvarka. Jeigu pensijų išmokos sutarties su pensijų kaupimo bendrove atsisakyti prašo dalyvis, pasirinkęs gauti pensijų anuitetą, jos jis turi teisę vienašališkai atsisakyti šio įstatymo 33 straipsnio 8 dalyje nustatyta tvarka. Jeigu pensijų išmokos sutartį sudaręs dalyvis miršta per 10 darbo dienų nuo pensijų išmokos sutarties sudarymo, o pensijų anuitetą įsigijęs dalyvis miršta per 10 darbo dienų nuo dienos, kai pensijų anuitetų mokėtojas pateikia (išsiunčia) jam sprendimą dėl pensijų anuiteto mokėjimo, jo sukauptas pensijų turtas paveldimas Civilinio kodekso nustatyta tvarka.
+8. Dalyvis, sudaręs pensijų išmokos sutartį, per 10 darbo dienų nuo pensijų išmokos sutarties įsigaliojimo dienos turi teisę vienašališkai jos atsisakyti, apie tai raštu pranešęs pensijų kaupimo bendrovei. Dalyviui vienašališkai atsisakius pensijų išmokos sutarties, jam ir pensijų kaupimo bendrovei neatsiranda pareigų, susijusių su pensijų išmokos sutarties vykdymu. Pensijų kaupimo bendrovė apie vienašališko pensijų išmokos sutarties atsisakymo faktą privalo per 3 darbo dienas pranešti VSDF valdybai su ja suderinta informacijos pateikimo tvarka. Jeigu pensijų išmokos sutarties su pensijų kaupimo bendrove atsisakyti prašo dalyvis, pasirinkęs gauti pensijų anuitetą, jos jis turi teisę vienašališkai atsisakyti šio įstatymo 33 straipsnio 8 dalyje nustatyta tvarka. Jeigu pensijų išmokos sutartį sudaręs dalyvis miršta per 10 darbo dienų nuo pensijų išmokos sutarties sudarymo, o pensijų anuitetą įsigijęs dalyvis miršta per 10 darbo dienų nuo dienos, kurią pensijų anuitetų mokėtojas pateikia (išsiunčia) jam sprendimą dėl pensijų anuiteto skyrimo, jo sukauptas pensijų turtas paveldimas Civilinio kodekso nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-348](../../pakeitimai/2025/XV-348.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11763
 
 9. Pensijų kaupimo bendrovė atsako už teisingą pensijų išmokų mokėjimą laiku, laikantis pensijų išmokos sutartyje nustatytų sąlygų. Pensijų išmokų sutarčių vykdymą prižiūri priežiūros institucija.
 
@@ -620,36 +755,34 @@ Straipsnio pakeitimai:
 
 1. Pensijų anuitetų mokėtojo nustatytos formos prašymą dėl pensijų anuiteto įsigijimo dalyvis gali pateikti tiesiogiai pensijų anuitetų mokėtojui arba per pensijų kaupimo bendrovę. Jeigu prašymas dėl pensijų anuiteto įsigijimo pateikiamas per pensijų kaupimo bendrovę, ji informaciją apie gautą dalyvio prašymą dėl pensijų anuiteto įsigijimo per 3 darbo dienas pateikia pensijų anuitetų mokėtojui jo nustatyta informacijos pateikimo tvarka ir saugo gautą dalyvio prašymo dėl pensijų anuiteto įsigijimo originalą arba perduoda jį saugoti pensijų anuitetų mokėtojui su juo suderinta tvarka. Pensijų anuitetų mokėtojas apie jo tiesiogiai gautą dalyvio prašymą dėl pensijų anuiteto įsigijimo per 3 darbo dienas praneša pensijų kaupimo bendrovei su ja suderinta informacijos pateikimo tvarka.
 
-2. Pensijų anuitetas mokamas pensijų anuitetų mokėtojo sprendimo dėl pensijų anuiteto mokėjimo pagrindu. Pensijų anuitetas apmokamas vienkartine įmoka iš dalyvio vardu pensijų fonde sukaupto pensijų turto. Šią įmoką į pensijų anuitetų mokėtojo valdomą Pensijų anuitetų fondą perveda pensijų kaupimo bendrovė su dalyviu sudarytos pensijų išmokos sutarties pagrindu, jeigu dalyvis nepasinaudoja šio straipsnio 8 dalyje numatyta teise vienašališkai atsisakyti įsigyti pensijų anuitetą.
+2. Pensijų anuitetas mokamas pensijų anuitetų mokėtojo sprendimo dėl pensijų anuiteto skyrimo pagrindu. Pensijų anuitetas apmokamas vienkartine įmoka iš dalyvio vardu pensijų fonde sukaupto pensijų turto. Šią įmoką į pensijų anuitetų mokėtojo valdomą Pensijų anuitetų fondą perveda pensijų kaupimo bendrovė su dalyviu sudarytos pensijų išmokos sutarties pagrindu, jeigu dalyvis nepasinaudoja šio straipsnio 8 dalyje numatyta teise vienašališkai atsisakyti įsigyti pensijų anuitetą.
 
 3. Pensijų anuitetą įsigyjančio dalyvio pensijos sąskaitoje esantys pensijų fondo vienetai jo prašymo dėl pensijų išmokos sutarties sudarymo gavimo pensijų kaupimo bendrovėje darbo dienos verte konvertuojami į pinigines lėšas kitą darbo dieną, einančią po jo prašymo dėl pensijų išmokos sutarties sudarymo gavimo pensijų kaupimo bendrovėje dienos.
 
-4. Dalyviui mokėtino pensijų anuiteto dydis apskaičiuojamas ir pensijų anuitetų mokėtojo sprendime dėl pensijų anuiteto mokėjimo nurodomas vadovaujantis pensijų anuitetų mokėtojo patvirtintais pensijų anuitetų skyrimo ir mokėjimo tvarkos aprašu ir pensijų anuiteto dydžio apskaičiavimo metodika. Pensijų anuitetas negali būti mažėjantis.
+4. Dalyviui mokėtino pensijų anuiteto dydis apskaičiuojamas ir pensijų anuitetų mokėtojo sprendime dėl pensijų anuiteto skyrimo nurodomas vadovaujantis pensijų anuitetų mokėtojo patvirtintais pensijų anuitetų skyrimo ir mokėjimo tvarkos aprašu ir pensijų anuitetų dydžių apskaičiavimo metodika. Pensijų anuitetas negali būti mažėjantis.
 
-5. Pensijų anuitetų mokėtojo sprendimas dėl pensijų anuiteto mokėjimo šio straipsnio 1 dalyje nurodyto dalyvio prašymo dėl pensijų anuiteto įsigijimo pagrindu priimamas ir pensijų anuiteto gavėjui jo prašyme dėl pensijų anuiteto įsigijimo pasirinktu vienu iš pensijų anuitetų mokėtojo nustatytų būdų pateikiamas (išsiunčiamas) per 3 darbo dienas nuo tos dienos, kurią šio įstatymo 30 straipsnio 4 dalyje nustatyta tvarka gaunama informacija apie dalyvio sudarytą pensijų išmokos sutartį. Pensijų anuitetų mokėtojo sprendimas dėl pensijų anuiteto mokėjimo registruojamas Dalyvių ir sutarčių registre.
+5. Pensijų anuitetų mokėtojo sprendimas dėl pensijų anuiteto skyrimo šio straipsnio 1 dalyje nurodyto dalyvio prašymo dėl pensijų anuiteto įsigijimo pagrindu priimamas ir pensijų anuiteto gavėjui jo prašyme dėl pensijų anuiteto įsigijimo pasirinktu vienu iš pensijų anuitetų mokėtojo nustatytų būdų pateikiamas (išsiunčiamas) per 3 darbo dienas nuo dienos, kurią šio įstatymo 30 straipsnio 4 dalyje nustatyta tvarka gaunama informacija apie dalyvio sudarytą pensijų išmokos sutartį. Pensijų anuitetų mokėtojo sprendimas dėl pensijų anuiteto skyrimo registruojamas Dalyvių ir sutarčių registre.
 
-6. Pensijų anuitetų mokėtojui priimant sprendimą dėl pensijų anuiteto mokėjimo, draudžiama bet kokia forma reikalauti dalyvio sveikatos patikrinimo duomenų ir juos naudoti. Apskaičiuojant pensijų anuiteto dydį, draudžiama atsižvelgti į pensijų anuiteto gavėjo lytį.
+6. Pensijų anuitetų mokėtojui priimant sprendimą dėl pensijų anuiteto skyrimo, draudžiama bet kokia forma reikalauti dalyvio sveikatos patikrinimo duomenų ir juos naudoti. Apskaičiuojant pensijų anuiteto dydį, draudžiama atsižvelgti į pensijų anuiteto gavėjo lytį.
 
-7. Pensijų anuitetų mokėtojas sprendimą dėl pensijų anuiteto mokėjimo priima ir pensijų anuitetą moka vadovaudamasis šiuo įstatymu ir laikydamasis šio straipsnio 4 dalyje nurodytos tvarkos.
+7. Pensijų anuitetų mokėtojas sprendimą dėl pensijų anuiteto skyrimo priima ir pensijų anuitetą moka vadovaudamasis šiuo įstatymu ir laikydamasis šio straipsnio 4 dalyje nurodytos tvarkos.
 
-8. Asmuo turi teisę vienašališkai atsisakyti įsigyti pensijų anuitetą, apie tai raštu pranešęs pensijų anuitetų mokėtojui per 10 darbo dienų nuo dienos, kai pensijų anuitetų mokėtojas šio straipsnio 5 dalyje nustatyta tvarka pateikia (išsiunčia) jam sprendimą dėl pensijų anuiteto mokėjimo. Jeigu pensijų anuitetų mokėtojas per 10 darbo dienų nuo dienos, kai asmeniui šio straipsnio 5 dalyje nustatyta tvarka pateikiamas (išsiunčiamas) sprendimas dėl pensijų anuiteto mokėjimo, negauna asmens atsisakymo įsigyti pensijų anuitetą, laikoma, kad asmuo nepasinaudojo teise vienašališkai atsisakyti įsigyti pensijų anuitetą. Asmeniui vienašališkai atsisakius įsigyti pensijų anuitetą, pensijų anuitetų mokėtojui neatsiranda pareigų, susijusių su jo priimto sprendimo dėl pensijų anuiteto mokėjimo vykdymu. Jeigu asmuo atsisako įsigyti pensijų anuitetą, jis kartu vienašališkai atsisako ir pensijų išmokos sutarties su pensijų kaupimo bendrove. Vienašališkai atsisakęs pensijų anuiteto, asmuo tęsia dalyvavimą pensijų kaupime tol, kol jo dalyvavimas baigsis šio įstatymo 4 straipsnio 8 dalyje nurodytais pagrindais. Pensijų anuitetų mokėtojas per 3 darbo dienas nuo šioje dalyje nustatyto vienašališko atsisakymo įsigyti pensijų anuitetą termino pabaigos praneša pensijų kaupimo bendrovei su ja suderinta informacijos pateikimo tvarka apie dalyvio vienašališką atsisakymą arba neatsisakymą įsigyti pensijų anuitetą.
+8. Asmuo turi teisę vienašališkai atsisakyti įsigyti pensijų anuitetą, apie tai raštu pranešęs pensijų anuitetų mokėtojui per 10 darbo dienų nuo dienos, kurią pensijų anuitetų mokėtojas šio straipsnio 5 dalyje nustatyta tvarka pateikia (išsiunčia) jam sprendimą dėl pensijų anuiteto skyrimo. Jeigu pensijų anuitetų mokėtojas per 10 darbo dienų nuo dienos, kurią asmeniui šio straipsnio 5 dalyje nustatyta tvarka pateikiamas (išsiunčiamas) sprendimas dėl pensijų anuiteto skyrimo, negauna asmens atsisakymo įsigyti pensijų anuitetą, laikoma, kad asmuo nepasinaudojo teise vienašališkai atsisakyti įsigyti pensijų anuitetą. Asmeniui vienašališkai atsisakius įsigyti pensijų anuitetą, pensijų anuitetų mokėtojui neatsiranda pareigų, susijusių su jo priimto sprendimo dėl pensijų anuiteto skyrimo vykdymu. Jeigu asmuo atsisako įsigyti pensijų anuitetą, jis kartu vienašališkai atsisako ir pensijų išmokos sutarties su pensijų kaupimo bendrove. Vienašališkai atsisakęs pensijų anuiteto, asmuo tęsia dalyvavimą pensijų kaupime tol, kol jo dalyvavimas baigiasi šio įstatymo 4 straipsnio 8 dalyje nurodytais pagrindais. Pensijų anuitetų mokėtojas per 3 darbo dienas nuo šioje dalyje nustatyto vienašališko atsisakymo įsigyti pensijų anuitetą termino pabaigos praneša pensijų kaupimo bendrovei su ja suderinta informacijos pateikimo tvarka apie dalyvio vienašališką atsisakymą arba neatsisakymą įsigyti pensijų anuitetą.
 
-9. Pensijų anuitetas mokamas kas mėnesį. Pensijų anuitetas pervedamas į prašyme dėl pensijų anuiteto įsigijimo nurodytą asmeninę pensijų išmokos gavėjo sąskaitą kredito ar mokėjimo įstaigoje arba pensijų anuiteto gavėjo pasirinkimu jis gali būti pristatomas kitu VSDF valdybos nustatytu būdu. Pensijų anuitetas į pensijų anuitetų gavėjo sąskaitą kredito ar mokėjimo įstaigoje, esančioje Lietuvos Respublikos teritorijoje, pervedamas nemokamai. Jeigu pensijų anuiteto gavėjas pasirenka gauti pensijų anuitetą į sąskaitą kredito ar mokėjimo įstaigoje, esančioje ne Lietuvos Respublikos teritorijoje, arba kitu VSDF valdybos nustatytu būdu, jis padengia su pensijų anuiteto mokėjimu susijusias išlaidas.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-659](../../pakeitimai/2021/XIV-659.md), 2021-11-18, paskelbta TAR 2021-11-25, i. k. 2021-24261
+9. Pensijų anuitetas mokamas kas mėnesį. Pensijų anuiteto gavėjo pasirinkimu, jam pateikus prašymą pensijų anuiteto mokėtojui, šio straipsnio 4 dalyje nustatyta tvarka apskaičiuoto dydžio pensijų anuitetas gali būti mokamas kas ketvirtį arba kas pusmetį. Prašymą dėl pensijų anuiteto mokėjimo periodiškumo keitimo pensijų anuitetų gavėjai pensijų anuiteto mokėtojui turi teisę pateikti ne dažniau kaip vieną kartą per kalendorinius metus. Pensijų anuitetas pervedamas į prašyme dėl pensijų anuiteto įsigijimo nurodytą asmeninę pensijų anuiteto gavėjo sąskaitą kredito ar mokėjimo įstaigoje arba pensijų anuiteto gavėjo pasirinkimu jis gali būti pristatomas kitu VSDF valdybos nustatytu būdu. Pensijų anuitetas į pensijų anuiteto gavėjo sąskaitą kredito ar mokėjimo įstaigoje, esančioje Lietuvos Respublikos teritorijoje, pervedamas nemokamai. Jeigu pensijų anuiteto gavėjas pasirenka gauti pensijų anuitetą į sąskaitą kredito ar mokėjimo įstaigoje, esančioje ne Lietuvos Respublikos teritorijoje, arba kitu VSDF valdybos nustatytu būdu, jis padengia su pensijų anuiteto mokėjimu susijusias išlaidas.
 
-10. Standartinis pensijų anuitetas pradedamas mokėti nuo sprendime dėl pensijų anuiteto mokėjimo nurodytos dienos, kurią gautas dalyvio prašymas dėl pensijų išmokos sutarties sudarymo.
+10. Pensijų anuitetas, išskyrus atidėtąjį, pradedamas mokėti nuo mėnesio, kurį gautas dalyvio prašymas dėl pensijų išmokos sutarties sudarymo, pirmos dienos.
 
 11. Pensijų anuitetų mokėjimą prižiūri priežiūros institucija.
 
 12. Pensijų anuitetų mokėjimas stabdomas ir pensijų anuitetai nemokami, jeigu pensijų anuiteto gavėjas įsiteisėjusiu teismo sprendimu yra pripažintas nežinia kur esančiu arba gaunami duomenys apie aplinkybes, sudarančias pagrindą nuspręsti, kad pensijų anuiteto gavėjas prarado teisę gauti pensijų anuiteto išmokas. Pensijų anuiteto mokėjimas sustabdomas nuo mėnesio, einančio po to mėnesio, kurį atsirado šioje dalyje nurodytos aplinkybės, pirmos dienos. Išnykus šioje dalyje nurodytoms aplinkybėms, pensijų anuiteto mokėjimas pratęsiamas nuo jo mokėjimo sustabdymo dienos, jeigu pensijų anuiteto gavėjo teisė gauti pensijų anuitetą buvo išlikusi. Jeigu paaiškėja, kad pensijų anuiteto gavėjas, kuriam pensijų anuiteto mokėjimas buvo sustabdytas, yra miręs (paskelbtas mirusiu), mirusiam (paskelbtam mirusiu) pensijų anuiteto gavėjui iki mirties priklausiusios neišmokėtos pensijų anuiteto išmokos paveldimos Civilinio kodekso nustatyta tvarka.
 
-13. Pensijų anuiteto gavėjas, Lietuvos Respublikos gyvenamosios vietos deklaravimo įstatymo nustatyta tvarka deklaravęs išvykimą iš Lietuvos Respublikos, kiekvienų metų pabaigoje VSDF administravimo įstaigai privalo pateikti dokumentą, patvirtinantį, kad jis gyvena užsienio valstybėje arba kad yra gyvas ir yra tam tikroje vietovėje. Nepateikus šio dokumento iki kiekvienų metų gruodžio 31 dienos, pensijų anuiteto mokėjimas sustabdomas nuo kitų metų sausio 1 dienos, o šį dokumentą pateikus, pensijų anuiteto mokėjimas atnaujinamas nuo mokėjimo sustabdymo dienos, jeigu teisė gauti pensijų anuitetą yra išlikusi. Jeigu VSDF administravimo įstaiga duomenis apie tai, kad asmuo gyvena užsienio valstybėje arba kad yra gyvas ir yra tam tikroje vietovėje, iš kitos valstybės kompetentingos įstaigos gauna tiesiogiai (arba asmuo atvyksta į VSDF administravimo įstaigą ir pateikia galiojantį asmens tapatybę patvirtinantį dokumentą), ji privalo informuoti pensijų anuiteto gavėją, kad jam nereikia pateikti dokumento, jog jis gyvena užsienio valstybėje arba kad yra gyvas ir yra tam tikroje vietovėje.
-TAR pastaba. 33 straipsnis įsigalioja 2020 m. liepos 1 d.
+13. Pensijų anuiteto gavėjas, Lietuvos Respublikos gyvenamosios vietos deklaravimo įstatymo nustatyta tvarka deklaravęs išvykimą iš Lietuvos Respublikos, kiekvienų metų pabaigoje VSDF administravimo įstaigai privalo pateikti dokumentą, patvirtinantį, kad jis gyvena užsienio valstybėje arba kad yra gyvas ir yra tam tikroje vietovėje, arba elektroninių ryšių priemonėmis identifikuotis ir patvirtinti savo tapatybę VSDF valdybos direktoriaus nustatytomis techninėmis sąlygomis ir tvarka (toliau – tapatybės patvirtinimas). Nepateikus šio dokumento iki kiekvienų metų gruodžio 31 dienos arba neatlikus tapatybės patvirtinimo, pensijų anuiteto mokėjimas sustabdomas nuo kitų metų sausio 1 dienos, o šį dokumentą pateikus arba atlikus tapatybės patvirtinimą, pensijų anuiteto mokėjimas atnaujinamas nuo mokėjimo sustabdymo dienos, jeigu teisė gauti pensijų anuitetą yra išlikusi. Jeigu VSDF administravimo įstaiga duomenis apie tai, kad asmuo gyvena užsienio valstybėje arba kad yra gyvas ir yra tam tikroje vietovėje, iš kitos valstybės kompetentingos įstaigos gauna tiesiogiai arba asmuo atvyksta į VSDF administravimo įstaigą ir pateikia galiojantį asmens tapatybę patvirtinantį dokumentą, ji privalo informuoti pensijų anuiteto gavėją, kad jam nereikia pateikti dokumento, jog jis gyvena užsienio valstybėje arba kad yra gyvas ir yra tam tikroje vietovėje, arba atlikti tapatybės patvirtinimo.
 
 Straipsnio pakeitimai:
 [Nr. XIII-2750](../../pakeitimai/2019/XIII-2750.md), 2019-12-20, paskelbta TAR 2019-12-30, i. k. 2019-21421
 [Nr. XIII-2850](../../pakeitimai/2020/XIII-2850.md), 2020-04-21, paskelbta TAR 2020-04-29, i. k. 2020-08964
+[Nr. XV-348](../../pakeitimai/2025/XV-348.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11763
 
 34 straipsnis. Neteko galios nuo 2020-04-30
 Straipsnio naikinimas:
@@ -676,9 +809,13 @@ PENSIJŲ ANUITETŲ MOKĖTOJO VEIKLOS YPATUMAI
 
 3) rengia Pensijų anuitetų fondo biudžeto projektą;
 
-4) tvirtina veiklos planą, apimantį bent septynerių ateinančių metų veiklos rezultatų ir pensijų anuitetų techninių atidėjinių (toliau – techniniai atidėjiniai) padengimo turtu prognozę bei techninių atidėjinių neapibrėžtumo vertinimą;
+4) tvirtina veiklos planą, apimantį bent septynerių ateinančių metų veiklos rezultatų ir Pensijų anuitetų fondo techninių atidėjinių (toliau – techniniai atidėjiniai) padengimo turtu prognozę bei techninių atidėjinių neapibrėžtumo vertinimą;
+Straipsnio punkto pakeitimai:
+[Nr. XV-348](../../pakeitimai/2025/XV-348.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11763
 
-5) tvirtina pensijų anuiteto dydžio apskaičiavimo metodiką pagal kiekvieną pensijų anuitetų rūšį;
+5) tvirtina pensijų anuitetų dydžių apskaičiavimo metodiką;
+Straipsnio punkto pakeitimai:
+[Nr. XV-348](../../pakeitimai/2025/XV-348.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11763
 
 6) tvirtina pensijų anuitetų skyrimo ir mokėjimo tvarkos aprašą;
 
@@ -712,8 +849,9 @@ PENSIJŲ ANUITETŲ MOKĖTOJO VEIKLOS YPATUMAI
 
 3. Pensijų anuitetų mokėtojas turi teisę pensijų anuitetų mokėjimo funkcijas, susijusias su pensijų anuitetų mokėjimo veikla, išskyrus funkcijas, nurodytas šio straipsnio 2 dalies 1–15, 18 punktuose, pavesti vykdyti kitoms VSDF administravimo įstaigoms.
 
-4. Pensijų anuitetų mokėtojas taip pat turi teisę sudaryti sutartis su kitais juridiniais ir fiziniais asmenimis dėl funkcijų, susijusių su pensijų anuitetų mokėjimo veikla, vykdymo. Įgyvendindama šioje dalyje numatytą teisę sudaryti sutartis su kitais juridiniais ir fiziniais asmenimis, VSDF valdyba privalo funkcijų perdavimą organizuoti konkurencingos procedūros būdu. Kitiems juridiniams ir fiziniams asmenims negali būti perduotas pensijų anuitetų mokėtojo sprendimų dėl pensijų anuitetų skyrimo ir mokėjimo, norminių ir kitų teisės aktų priėmimas, kitos funkcijos, nurodytos šio straipsnio 2 dalies 1–15, 18, 19 punktuose.
-TAR pastaba. 351 straipsnis įsigalioja 2020 m. liepos 1 d.
+4. Pensijų anuitetų mokėtojas taip pat turi teisę sudaryti sutartis su kitais juridiniais ir fiziniais asmenimis dėl funkcijų, susijusių su pensijų anuitetų mokėjimo veikla, vykdymo. Įgyvendindama šioje dalyje numatytą teisę sudaryti sutartis su kitais juridiniais ir fiziniais asmenimis, VSDF valdyba privalo funkcijų perdavimą organizuoti konkurencingos procedūros būdu. Kitiems juridiniams ir fiziniams asmenims negali būti perduotas pensijų anuitetų mokėtojo sprendimų dėl pensijų anuitetų skyrimo, norminių ir kitų teisės aktų priėmimas, kitos funkcijos, nurodytos šio straipsnio 2 dalies 1–15, 18, 19 punktuose.
+Straipsnio dalies pakeitimai:
+[Nr. XV-348](../../pakeitimai/2025/XV-348.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11763
 
 352 straipsnis. Pensijų anuitetų taryba
 
@@ -874,7 +1012,9 @@ TAR pastaba. 356 straipsnis įsigalioja 2020 m. liepos 1 d.
 
 357 straipsnis. Pensijų anuitetų fondo techninių atidėjinių skaičiavimas
 
-1. Pensijų anuitetų mokėtojas privalo sudaryti pakankamus techninius atidėjinius, atsižvelgdamas į visus įsipareigojimus pagal priimtus sprendimus dėl pensijų anuitetų mokėjimo, ir užtikrinti, kad pensijų anuitetų mokėtojo valdomas Pensijų anuitetų fondo turtas, skirtas techniniams atidėjiniams padengti, nebūtų mažesnės vertės negu suformuotų techninių atidėjinių suma.
+1. Pensijų anuitetų mokėtojas privalo sudaryti pakankamus techninius atidėjinius, atsižvelgdamas į visus įsipareigojimus pagal priimtus sprendimus dėl pensijų anuitetų skyrimo, ir užtikrinti, kad pensijų anuitetų mokėtojo valdomas Pensijų anuitetų fondo turtas, skirtas techniniams atidėjiniams padengti, nebūtų mažesnės vertės negu suformuotų techninių atidėjinių suma.
+Straipsnio dalies pakeitimai:
+[Nr. XV-348](../../pakeitimai/2025/XV-348.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11763
 
 2. Techniniai atidėjiniai privalo būti skaičiuojami vadovaujantis priežiūros institucijos nustatytais reikalavimais, laikantis apdairumo, patikimumo ir objektyvumo principų, vertinant informaciją ir duomenis apie prisiimamą riziką pagal priimtus sprendimus dėl pensijų anuitetų mokėjimo.
 
@@ -917,8 +1057,9 @@ TAR pastaba. 357 straipsnis įsigalioja 2020 m. liepos 1 d.
 
 6. Pensijų anuitetų mokėtojas turi užtikrinti, kad investicijos ir Pensijų anuitetų fondo turtas, kuriuo neprekiaujama reguliuojamose finansų rinkose, neviršytų apdairaus lygio.
 
-7. Pensijų anuitetų mokėtojas turi diversifikuoti Pensijų anuitetų fondo turtą, kad išvengtų per didelės priklausomybės nuo bet kurios turto rūšies, emitento ar įmonių grupės, sandorio šalies arba geografinės teritorijos ir pernelyg didelės viso investicinių priemonių portfelio rizikos. Pensijų anuitetų fondo turto diversifikacija užtikrinama atsižvelgiant į investicinių priemonių portfelio dydį ir riziką.
-TAR pastaba. 358 straipsnis įsigalioja 2020 m. liepos 1 d.
+7. Pensijų anuitetų mokėtojas turi diversifikuoti Pensijų anuitetų fondo turtą, kad išvengtų per didelės priklausomybės nuo bet kurio konkretaus investavimo objekto ar jo emitento, įmonių grupės, sandorio šalies arba geografinės teritorijos ir pernelyg didelės viso investicinių priemonių portfelio rizikos. Pensijų anuitetų fondo turto diversifikacija užtikrinama atsižvelgiant į investicinių priemonių portfelio dydį ir riziką.
+Straipsnio dalies pakeitimai:
+[Nr. XV-348](../../pakeitimai/2025/XV-348.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11763
 
 359 straipsnis. Techninių atidėjinių padengimo turtu reikalavimai
 
@@ -975,7 +1116,10 @@ VALSTYBINĖ PRIEŽIŪRA IR ATSAKOMYBĖ UŽ ĮSTATYMO PAŽEIDIMUS
 
 36 straipsnis. Išieškojimas iš pensijų išmokų
 
-Išieškojimas iš periodinių pensijų išmokų ir pensijų anuiteto vykdomas Lietuvos Respublikos civilinio proceso kodekso nuostatų, reglamentuojančių išieškojimą iš skolininko pensijos, nustatyta tvarka. Išieškojimas iš vienkartinės pensijų išmokos vykdomas Civilinio proceso kodekso nuostatų, reglamentuojančių išieškojimą iš skolininko piniginių lėšų, nustatyta tvarka.
+Išieškojimas iš periodinių pensijų išmokų ir pensijų anuiteto vykdomas Lietuvos Respublikos civilinio proceso kodekso nuostatų, reglamentuojančių išieškojimą iš skolininko pensijos, nustatyta tvarka. Išieškojimas iš vienkartinės pensijų išmokos, taip pat iš pagal šio įstatymo 5 straipsnio 1 dalies 6 punktą išmokėtos turto dalies ar pagal šio įstatymo 5 straipsnio 1 dalies 7 punktą išmokėto turto priešpensinio amžiaus asmeniui vykdomas Civilinio proceso kodekso nuostatų, reglamentuojančių išieškojimą iš skolininko piniginių lėšų, nustatyta tvarka.
+
+Straipsnio pakeitimai:
+[Nr. XV-348](../../pakeitimai/2025/XV-348.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11763
 
 37 straipsnis. Apskaita ir atskaitomybė
 
@@ -1059,44 +1203,39 @@ Papildyta straipsniu:
 
 40 straipsnis. Keitimasis informacija ir asmens duomenų apsauga
 
-VSDF valdyba ir pensijų kaupimo bendrovės asmens duomenis vienos kitoms teikia tik šio įstatymo įgyvendinimo tikslais. Asmens duomenys tvarkomi vadovaujantis 2016 m. balandžio 27 d. Europos Parlamento ir Tarybos reglamentu (ES) 2016/679 dėl fizinių asmenų apsaugos tvarkant asmens duomenis ir dėl laisvo tokių duomenų judėjimo ir kuriuo panaikinama Direktyva 95/46/EB (Bendrasis duomenų apsaugos reglamentas) ir Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatymu.
+1. Pensijų kaupimo bendrovės ir pensijų anuiteto mokėtojas, priimdami šio įstatymo 9 straipsnio 2 dalyje, 10 straipsnio 2 dalyje, 13 straipsnio 1 dalyje, 291 straipsnio 1, 4 ir 5 dalyse, 30 straipsnio 2 dalyje, 33 straipsnio 1 dalyje nurodytus prašymus, turi teisę prašyti dalyvių pateikti tik asmens duomenis, būtinus asmeniui identifikuoti, (asmens vardą, pavardę ir asmens kodą, o jeigu asmens kodas nesuteiktas, – asmens socialinio draudimo numerį), taip pat pensijų kaupimo bendrovės, priimdamos šio įstatymo 291 straipsnio 1 dalyje nurodytus dalyvių prašymus, turi teisę prašyti dalyvių kartu pateikti ir duomenis apie savo sveikatos būklę, nurodytus šio įstatymo 4 straipsnio 8 dalies 5 punkte.
+
+2. VSDF valdyba ir pensijų kaupimo bendrovės asmens duomenis tvarko pensijų kaupimo ir pensijų išmokų bei išmokų iš dalyvio vardu pensijų fonde sukaupto pensijų turto mokėjimo organizavimo tikslais.
+
+3. VSDF valdybai duomenis apie dalyvio sveikatos būklę, įskaitant duomenis apie ligą (ligas) ir (arba) negalią, būtinus atsakyti į šio įstatymo 291 straipsnio 1 dalyje nurodytą pensijų kaupimo bendrovės prašymą VSDF valdybai, pagal duomenų teikimo sutartis neatlygintinai teikia ir už jų teisingumą atsako:
+
+1) Lietuvos Respublikos sveikatos apsaugos ministerija ir Elektroninės sveikatos paslaugų ir bendradarbiavimo infrastruktūros informacinės sistemos tvarkytoja valstybės įmonė Registrų centras (šio įstatymo 4 straipsnio 8 dalies 5 punkto a ir b papunkčiai);
+
+2) Asmens su negalia teisių apsaugos agentūra prie Lietuvos Respublikos socialinės apsaugos ir darbo ministerijos (šio įstatymo 4 straipsnio 8 dalies 5 punkto c papunktis).
+
+4. Asmens duomenys tvarkomi vadovaujantis 2016 m. balandžio 27 d. Europos Parlamento ir Tarybos reglamentu (ES) 2016/679 dėl fizinių asmenų apsaugos tvarkant asmens duomenis ir dėl laisvo tokių duomenų judėjimo ir kuriuo panaikinama Direktyva 95/46/EB (Bendruoju duomenų apsaugos reglamentu) ir Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatymu, šiuo įstatymu ir kitais teisės aktais, reglamentuojančiais asmens duomenų apsaugą ir tvarkymą.
+
+5. Įgyvendinant šį įstatymą, tvarkant specialių kategorijų asmens duomenis nustatomos šios duomenų subjekto pagrindinių teisių ir interesų apsaugos priemonės:
+
+1) duomenų valdytojai nustato procedūrines šių duomenų tvarkymo taisykles, kuriomis užtikrinamas teisėtas apibrėžtos apimties duomenų tvarkymas, šių duomenų tvarkymo saugumas;
+
+2) duomenų valdytojai ne rečiau kaip kartą per kalendorinius metus atlieka periodinį šių duomenų tvarkymo teisėtumo auditą.
+
+6. Dokumentai saugomi Lietuvos Respublikos dokumentų ir archyvų įstatymo nustatyta tvarka.
+
+7. Duomenų subjekto teisės įgyvendinamos duomenų valdytojo, į kurį kreipiamasi dėl duomenų subjekto teisių įgyvendinimo, nustatyta tvarka, vadovaujantis Reglamentu (ES) 2016/679.
 
 Straipsnio pakeitimai:
 [Nr. XIII-2851](../../pakeitimai/2020/XIII-2851.md), 2020-04-21, paskelbta TAR 2020-04-29, i. k. 2020-08965
+[Nr. XV-348](../../pakeitimai/2025/XV-348.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11763
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                            ROLANDAS PAKSAS
 
-Lietuvos Respublikos
-pensijų kaupimo įstatymo
-priedas
-
-PENSIJŲ KAUPIMO ĮMOKOS DYDŽIAI
-
- Metai
- Pensijų įmokos nuo pensijų fondo dalyvio pajamų, nuo kurių skaičiuojamos valstybinio socialinio draudimo įmokos, dydis, procentais
- Iš valstybės biudžeto už pensijų fondo dalyvį mokamos pensijų įmokos dydis, procentais nuo Lietuvos statistikos departamento paskelbto užpraeitų metų keturių ketvirčių šalies ūkio darbuotojų vidutinio mėnesinio bruto darbo užmokesčio vidurkio
-
- 2019
- 1,8
- 0,3
-
- 2020
- 2,1
- 0,6
-
- 2021
- 2,4
- 0,9
-
- 2022
- 2,7
- 1,2
-
- 2023 ir vėlesni
- 3
- 1,5
+Priedas. Neteko galios nuo 2026-01-01
+Priedo naikinimas:
+[Nr. XV-348](../../pakeitimai/2025/XV-348.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11763
 
 Pakeitimai:
 
@@ -1256,3 +1395,8 @@ Lietuvos Respublikos pensijų kaupimo įstatymo Nr. IX-1691 20 ir 21 straipsnių
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-522](../../pakeitimai/2025/XV-487.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19757
 Lietuvos Respublikos pensijų kaupimo įstatymo Nr. IX-1691 10, 14, 15, 17 ir 18 straipsnių pakeitimo įstatymas
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-571](../../pakeitimai/2025/XV-348--2026-01-01.md), 2025-11-20, paskelbta TAR 2025-11-28, i. k. 2025-20158
+Lietuvos Respublikos pensijų kaupimo įstatymo Nr. IX-1691 1, 3, 4, 5, 6, 7, 8, 10, 12, 13, 15, 22, 24, 28, 29, 30, 33, 35-1, 35-2, 35-7, 35-8, 35-9, 35-10, 36, 37, 40 straipsnių, V skyriaus pavadinimo pakeitimo, Įstatymo papildymo 29-1 straipsniu ir 6 straipsnio bei Įstatymo priedo pripažinimo netekusiais galios įstatymo Nr. XV-348 19 straipsnio pakeitimo įstatymas
