@@ -145,7 +145,9 @@ Straipsnio dalies pakeitimai:
 
 1. Nuolatiniai Lietuvos gyventojai, kurie nėra nurodyti šio įstatymo 4 straipsnio 1 dalyje ir gauna pajamas pagal autorines sutartis iš draudėjo – Lietuvos vieneto, draudžiami pensijų, ligos ir motinystės socialiniu draudimu, išskyrus atvejus, kai tokios pajamos gaunamos verčiantis individualia veikla. Nuolatiniai Lietuvos gyventojai, gaunantys pajamas iš sporto veiklos ar atlikėjo veiklos, kaip šios sąvokos apibrėžtos Gyventojų pajamų mokesčio įstatyme, iš draudėjo – Lietuvos vieneto, su kuriuo jie nesusiję darbo santykiais arba jų esmę atitinkančiais santykiais taip, kaip šie santykiai apibrėžti Gyventojų pajamų mokesčio įstatyme, draudžiami pensijų, ligos ir motinystės socialiniu draudimu, išskyrus atvejus, kai tokios pajamos gaunamos verčiantis individualia veikla. Nuolatiniams Lietuvos gyventojams, kurie verčiasi atitinkama (kūrybine, atlikėjo ar sporto) individualia veikla, taikomos šio straipsnio 2 dalies nuostatos. Šio straipsnio nuostatos taikomos ir asmenims, kuriems, vadovaujantis Lietuvos Respublikos tarptautinėmis sutartimis arba Europos Sąjungos socialinės apsaugos sistemų koordinavimo reglamentais, taikomi Lietuvos Respublikos teisės aktai socialinio draudimo srityje.
 
-2. Ūkininkai ir jų partneriai, šeimynos dalyviai ir asmenys, kurie verčiasi individualia veikla, kaip ji apibrėžta Gyventojų pajamų mokesčio įstatyme, išskyrus tuos, kurie nurodyti šio straipsnio 3 dalyje, draudžiami pensijų, ligos ir motinystės socialiniu draudimu. Individualių įmonių savininkai, mažųjų bendrijų nariai ir ūkinių bendrijų tikrieji nariai draudžiami pensijų, ligos, motinystės, nedarbo socialiniu draudimu, gavę šio įstatymo 10 straipsnio 3 dalyje numatytas pajamas.
+2. Fiziniai asmenys, kurie verčiasi individualia žemės ūkio veikla, kai žemės ūkio valdos ar ūkio ekonominis dydis pagal žemės ūkio ministro nustatyta tvarka atliktus skaičiavimus už praėjusių metų mokestinį laikotarpį nuo sausio 1 d. iki gruodžio 31 d. yra lygus 4 ekonominio dydžio vienetams arba didesnis, (toliau – ūkininkai), šeimynos dalyviai ir asmenys, kurie verčiasi individualia veikla, kaip ji apibrėžiama Gyventojų pajamų mokesčio įstatyme, išskyrus tuos, kurie nurodyti šio straipsnio 3 dalyje, draudžiami pensijų, ligos ir motinystės socialiniu draudimu. Individualių įmonių savininkai, mažųjų bendrijų nariai, tikrųjų ūkinių bendrijų ir komanditinių ūkinių bendrijų tikrieji nariai draudžiami pensijų, ligos, motinystės, nedarbo socialiniu draudimu, gavę šio įstatymo 10 straipsnio 3 dalyje numatytas pajamas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-633](../../pakeitimai/2025/XV-350--2026-01-01.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21466
 
 3. Asmenys, kurie verčiasi individualia veikla turėdami verslo liudijimą, draudžiami pensijų socialiniu draudimu.
 
@@ -331,13 +333,14 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1336](../../pakeitimai/2018/XIII-947.md), 2018-06-28, paskelbta TAR 2018-06-30, i. k. 2018-10978
 
-9. Pagal šio įstatymo 4 straipsnį draudžiamų asmenų apdraustųjų socialinio draudimo įmokos, išskyrus privalomojo sveikatos draudimo įmokas, pagal atitinkamų metų valstybės socialinių fondų biudžetų rodiklių patvirtinimo įstatymu patvirtintus tarifus skaičiuojamos nuo sumos, ne didesnės kaip 60 VDU, o šią sumą viršijančiai pajamų daliai taikomas 0 procentų įmokų tarifas. Apskaičiavus pagal atitinkamų metų valstybės socialinių fondų biudžetų rodiklių patvirtinimo įstatymu patvirtintus tarifus vienos iš socialinio draudimo rūšies socialinio draudimo įmokas nuo šioje dalyje nurodytos maksimalios sumos, toliau pagal tuos tarifus skaičiuojamos tik kitų socialinio draudimo rūšių socialinio draudimo įmokos, iki bus pasiekta maksimali atitinkamų kalendorinių metų atitinkamos socialinio draudimo rūšies įmokų suma.
+9. Apdraustųjų asmenų, nurodytų šio įstatymo 4 straipsnyje, socialinio draudimo įmokos, išskyrus privalomojo sveikatos draudimo įmokas, taip pat draudėjų už kiekvieną jų apdraustąjį asmenį, nurodytą šio įstatymo 4 straipsnyje, mokamos socialinio draudimo įmokos pagal Lietuvos Respublikos atitinkamų metų valstybės socialinių fondų biudžetų rodiklių patvirtinimo įstatymu patvirtintus tarifus skaičiuojamos nuo sumos, ne didesnės kaip 60 VDU, o šią sumą viršijančiai pajamų daliai taikomas 0 procentų įmokų tarifas. Apskaičiavus pagal Lietuvos Respublikos atitinkamų metų valstybės socialinių fondų biudžetų rodiklių patvirtinimo įstatymu patvirtintus tarifus vienos iš socialinio draudimo rūšies socialinio draudimo įmokas nuo šioje dalyje nurodytos maksimalios sumos, toliau pagal tuos tarifus skaičiuojamos tik kitų socialinio draudimo rūšių socialinio draudimo įmokos, iki bus pasiekta maksimali atitinkamų kalendorinių metų atitinkamos socialinio draudimo rūšies įmokų suma.
 Papildyta straipsnio dalimi:
 [Nr. XIII-1336](../../pakeitimai/2018/XIII-947.md), 2018-06-28, paskelbta TAR 2018-06-30, i. k. 2018-10978
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1720](../../pakeitimai/2018/XIII-823--2019-01-01.md), 2018-12-11, paskelbta TAR 2018-12-20, i. k. 2018-20974
 [Nr. XIV-123](../../pakeitimai/2020/XIII-3011.md), 2020-12-23, paskelbta TAR 2020-12-29, i. k. 2020-28979
 [Nr. XIV-1967](../../pakeitimai/2023/XIV-1967.md), 2023-05-23, paskelbta TAR 2023-05-30, i. k. 2023-10360
+[Nr. XV-633](../../pakeitimai/2025/XV-350--2026-01-01.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21466
 
 10. Apdraustųjų socialinio draudimo įmokos, išskyrus privalomojo sveikatos draudimo įmokas, kurios per kalendorinius metus sumokėtos didesnės, negu šio straipsnio 9 dalyje nustatyta atitinkamų kalendorinių metų socialinio draudimo įmokų bazė, grąžinamos apdraustiesiems asmenims iki kitų metų gegužės 31 dienos į apdraustojo asmens sąskaitą kredito, mokėjimo ir (ar) elektroninių pinigų įstaigoje, į kurią buvo pervesta paskutinė išmoka, kurios mokėjimas pavestas Fondo valdybai ar jos teritoriniams skyriams (toliau kartu – išmoka, kurios mokėjimas pavestas Fondo valdybos teritoriniams skyriams), jeigu nuo nurodytos išmokos pervedimo į apdraustojo asmens sąskaitą kredito, mokėjimo ir (ar) elektroninių pinigų įstaigoje nepraėjo daugiau kaip 36 mėnesiai. Jeigu nurodytos sąskaitos nėra arba apdraustasis asmuo pageidauja, kad susidariusi socialinio draudimo įmokų permoka būtų pervesta į kitą jo sąskaitą kredito, mokėjimo ir (ar) elektroninių pinigų įstaigoje, ji pervedama į apdraustojo asmens nurodytą sąskaitą Fondo valdybos direktoriaus nustatyta tvarka. Apie socialinio draudimo įmokų permokos pervedimą apdraustasis asmuo informuojamas Fondo valdybos Elektroninės gyventojų aptarnavimo sistemos priemonėmis ne vėliau kaip per 3 darbo dienas nuo socialinio draudimo įmokų permokos pervedimo.
 Papildyta straipsnio dalimi:
@@ -393,7 +396,9 @@ Straipsnio punkto pakeitimai:
 
 16) darbo užmokesčio, gauto iš tarptautinės ar Europos Sąjungos institucijos arba užsienio valstybių institucijos, jeigu nuo jo skaičiuojamos socialinio draudimo įmokos pagal teisės aktus, kuriais vadovaudamosi institucijos moka darbo užmokestį;
 
-17) darbuotojų naudai draudėjo mokamų draudimo įmokų už papildomąjį (savanoriškąjį) sveikatos draudimą, kai draudimo objektas yra apdraustojo asmens sveikatos priežiūros paslaugų apmokėjimas, kai jos per mokestinį laikotarpį neviršija 25 procentų per mokestinį laikotarpį darbuotojui apskaičiuotų su darbo santykiais susijusių pajamų;
+17) darbuotojų naudai draudėjo mokamų draudimo įmokų už papildomąjį (savanoriškąjį) sveikatos draudimą, kai draudimo objektas yra apdraustojo asmens sveikatos priežiūros paslaugų apmokėjimas, sumos, neapmokestinamos gyventojų pajamų mokesčiu pagal Gyventojų pajamų mokesčio įstatymą;
+Straipsnio punkto pakeitimai:
+[Nr. XV-633](../../pakeitimai/2025/XV-350--2026-01-01.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21466
 
 18) draudimo įmokų, darbdavio mokamų draudimo įmonei už darbuotojų gyvybės, nelaimingų atsitikimų ar civilinės atsakomybės draudimą, kai draudimo sutartyje yra numatyta, kad įvykus draudžiamajam įvykiui draudimo suma bus išmokėta darbdaviui, o civilinės atsakomybės draudimo atveju – darbdaviui ar trečiajam asmeniui;
 
@@ -451,9 +456,10 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XIV-123](../../pakeitimai/2020/XIII-3011.md), 2020-12-23, paskelbta TAR 2020-12-29, i. k. 2020-28979
 
-3. Individualių įmonių savininkai, mažųjų bendrijų nariai, ūkinių bendrijų tikrieji nariai, ūkininkai bei jų partneriai ir asmenys, vykdantys individualią veiklą, kaip ji apibrėžta Gyventojų pajamų mokesčio įstatyme, vienus metus nuo pirmosios veiklos pradžios socialinio draudimo įmokų gali nemokėti. Pirmosios veiklos pradžia laikoma diena, kurią po 2018 m. sausio 1 d. asmuo pirmą kartą tampa savarankiškai dirbančiu asmeniu. Šios dalies nuostata taikoma ir asmenims, kurie po 2018 m. sausio 1 d. per ne mažesnį kaip dešimties metų laikotarpį nebuvo savarankiškai dirbančiais asmenimis.
+3. Individualių įmonių savininkai, mažųjų bendrijų nariai, tikrųjų ūkinių bendrijų ir komanditinių ūkinių bendrijų tikrieji nariai, ūkininkai ir asmenys, vykdantys individualią veiklą, kaip ji apibrėžiama Gyventojų pajamų mokesčio įstatyme, vienus metus nuo pirmosios veiklos pradžios socialinio draudimo įmokų gali nemokėti. Pirmosios veiklos pradžia laikoma diena, kurią po 2018 m. sausio 1 d. asmuo pirmą kartą tampa savarankiškai dirbančiu asmeniu. Šios dalies nuostata taikoma ir asmenims, kurie po 2018 m. sausio 1 d. per ne trumpesnį kaip dešimties metų laikotarpį nebuvo savarankiškai dirbančiais asmenimis.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-823](../../pakeitimai/2017/XIII-823.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20047
+[Nr. XV-633](../../pakeitimai/2025/XV-350--2026-01-01.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21466
 
 12 straipsnis. Socialinio draudimo įmokų mokėjimas
 
@@ -477,9 +483,10 @@ Straipsnio dalies pakeitimai:
 [Nr. XIV-123](../../pakeitimai/2020/XIII-3011.md), 2020-12-23, paskelbta TAR 2020-12-29, i. k. 2020-28979
 [Nr. XIV-750](../../pakeitimai/2021/XIII-2737.md), 2021-12-14, paskelbta TAR 2021-12-22, i. k. 2021-26582
 
-5. Individualių įmonių savininkų, mažųjų bendrijų narių, ūkinių bendrijų tikrųjų narių ir šeimynos dalyvių socialinio draudimo įmokos mokamos kartą per mėnesį ne vėliau kaip iki einamojo mėnesio paskutinės dienos. Kiti šio įstatymo 5 straipsnio 2 dalyje nurodyti asmenys turi teisę skaičiuoti ir mokėti socialinio draudimo įmokas avansu ir mokėti jas kartą per mėnesį ne vėliau kaip iki einamojo mėnesio paskutinės dienos. Ūkininkų ir jų partnerių, kurių pajamos mokestiniu laikotarpiu nėra apmokestinamos gyventojų pajamų mokesčiu pagal Gyventojų pajamų mokesčio įstatymo nuostatas ir kurie nedeklaruoja individualios žemės ūkio veiklos pajamų, mėnesio socialinio draudimo įmokos apskaičiuojamos ir sumokamos nuo Vyriausybės patvirtintos minimaliosios mėnesinės algos. Socialinio draudimo įmokos (sumokėtų įmokų ir mokėtinų įmokų sumų skirtumas), kai jų bazė priklauso nuo asmens pajamų, gautų praėjusiais metais, turi būti sumokėtos iki metinės pajamų mokesčio deklaracijos pateikimo Valstybinei mokesčių inspekcijai termino paskutinės dienos.
+5. Individualių įmonių savininkų, mažųjų bendrijų narių, tikrųjų ūkinių bendrijų ir komanditinių ūkinių bendrijų tikrųjų narių ir šeimynos dalyvių socialinio draudimo įmokos mokamos kartą per mėnesį ne vėliau kaip iki einamojo mėnesio paskutinės dienos. Kiti šio įstatymo 5 straipsnio 2 dalyje nurodyti asmenys turi teisę skaičiuoti ir mokėti socialinio draudimo įmokas avansu ir mokėti jas kartą per mėnesį ne vėliau kaip iki einamojo mėnesio paskutinės dienos. Ūkininkų, kurių pajamos mokestiniu laikotarpiu nėra apmokestinamos gyventojų pajamų mokesčiu pagal Gyventojų pajamų mokesčio įstatymą ir kurie nedeklaruoja individualios žemės ūkio veiklos pajamų, mėnesio socialinio draudimo įmokos apskaičiuojamos ir sumokamos nuo Vyriausybės patvirtintos minimaliosios mėnesinės algos. Socialinio draudimo įmokos (sumokėtų įmokų ir mokėtinų įmokų sumų skirtumas), kai jų bazė priklauso nuo asmens pajamų, gautų praėjusiais metais, turi būti sumokėtos iki metinės pajamų mokesčio deklaracijos pateikimo Valstybinei mokesčių inspekcijai termino paskutinės dienos.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-823](../../pakeitimai/2017/XIII-823.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20047
+[Nr. XV-633](../../pakeitimai/2025/XV-350--2026-01-01.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21466
 
 6. Asmenys, ketinantys įsigyti verslo liudijimus trumpesniam negu 3 mėnesių laikotarpiui, privalo iš anksto sumokėti socialinio draudimo įmokas už visą verslo liudijimo galiojimo laikotarpį. Asmenys, įsigiję verslo liudijimus 3 mėnesių ar ilgesniam laikotarpiui, socialinio draudimo įmokas moka kartą per ketvirtį ne vėliau kaip iki kito ketvirčio pirmo mėnesio 15 dienos. Jeigu asmeniui, sumokėjusiam socialinio draudimo įmokas, verslo liudijimas neišduodamas arba už išduotą verslo liudijimą grąžinama susidariusi pajamų mokesčio permoka, socialinio draudimo įmokų suma administruojama šio straipsnio 10 dalyje nustatyta tvarka.
 Straipsnio dalies pakeitimai:
@@ -556,11 +563,13 @@ DRAUDĖJŲ, APDRAUSTŲJŲ ASMENŲ, SOCIALINIO DRAUDIMO IŠMOKŲ IR KITŲ IŠMOK�
 
 15 straipsnis. Teisė gauti informaciją
 
-1. Draudėjai, apdraustieji asmenys, socialinio draudimo išmokų ir kitų išmokų, kurių mokėjimas pavestas Fondo valdybos teritoriniams skyriams, gavėjai turi teisę gauti apie juos Fondo valdybos informacinėje sistemoje sukauptą informaciją. Fondo valdyba savo iniciatyva Fondo valdybos nustatyta tvarka ir periodiškumu teikia informaciją asmeniui apie jo socialinį draudimą.
+1. Draudėjai, apdraustieji asmenys, socialinio draudimo išmokų ir kitų išmokų, kurių mokėjimas pavestas Fondo valdybos teritoriniams skyriams, gavėjai turi teisę gauti apie save Fondo valdybos informacinėje sistemoje sukauptą informaciją. Fondo valdyba savo iniciatyva Fondo valdybos direktoriaus nustatyta tvarka ir periodiškumu teikia informaciją asmeniui apie jo socialinį draudimą, kaupiamąsias pensijų įmokas ir pensijų išmokas. Informaciją apie pensijų kaupimo bendrovių valdomuose pensijų fonduose kiekvieno pensijų kaupimo dalyvio vardu sukauptą pensijų turtą ir būsimos socialinio draudimo senatvės pensijos bei kaupiamosios pensijų išmokos dydžius Fondo valdybos direktoriaus nustatyta tvarka apdraustiesiems asmenims teikia Fondo valdyba.
+
 TAR pastaba. 15 straipsnio 1 dalies redakcija nuo 2028-01-01:
 1. Draudėjai, apdraustieji asmenys, socialinio draudimo išmokų ir kitų išmokų, kurių mokėjimas pavestas Fondo valdybos teritoriniams skyriams, gavėjai turi teisę gauti apie save Fondo valdybos informacinėje sistemoje sukauptą informaciją. Fondo valdyba savo iniciatyva Fondo valdybos direktoriaus nustatyta tvarka ir periodiškumu teikia informaciją asmeniui apie jo socialinį draudimą, kaupiamąsias pensijų įmokas ir pensijų išmokas. Informaciją apie asmenų pensijų socialinio draudimo laikotarpius, pagal Socialinio draudimo pensijų įstatymą įgytų socialinio draudimo pensijų apskaitos vienetų skaičių, pensijų kaupimo bendrovių valdomuose pensijų fonduose kiekvieno pensijų kaupimo dalyvio vardu sukauptą pensijų turtą ir būsimos socialinio draudimo senatvės pensijos bei kaupiamosios pensijų išmokos dydžius Fondo valdybos direktoriaus nustatyta tvarka apdraustiesiems asmenims teikia Fondo valdyba.
 Straipsnio dalies pakeitimai:
 [Nr. XV-350](../../pakeitimai/2025/XV-350.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11765
+[Nr. XV-569](../../pakeitimai/2025/XV-350--2026-01-01.md), 2025-11-20, paskelbta TAR 2025-11-28, i. k. 2025-20156
 
 2. Informacija apie draudėją, apdraustąjį asmenį, socialinio draudimo išmokos arba kitos išmokos, kurios mokėjimas pavestas Fondo valdybos teritoriniams skyriams, gavėją gali būti pateikta kitiems asmenims tik esant rašytiniam ar jam prilyginamam draudėjo, apdraustojo asmens arba išmokos gavėjo sutikimui arba jo prašymui, išskyrus šio straipsnio 3 dalyje ir kituose įstatymuose nustatytus atvejus, kai draudėjo, apdraustojo asmens arba išmokų gavėjo sutikimo nereikia. Informacijos pateikimo tvarką nustato Fondo valdybos direktorius.
 
@@ -1274,6 +1283,10 @@ Pensijų kaupimo bendrovės:
 2) įstatymų nustatyta tvarka sudaro pensijų kaupimo sutartis su asmenimis, pareiškusiais norą ir turinčiais teisę tapti pensijų kaupimo dalyviais, ir apie sudarytas bei nutrauktas pensijų kaupimo sutartis praneša Fondo administravimo įstaigoms;
 
 3) ne rečiau kaip kartą per kalendorinius metus praneša kiekvienam pensijų kaupimo dalyviui apie jo asmeninėje sąskaitoje apskaičiuoto pensijų turto dydį;
+
+4) teikia Fondo valdybai duomenis apie pensijų kaupimo bendrovių valdomuose pensijų fonduose kiekvieno pensijų kaupimo dalyvio vardu sukauptą pensijų turtą šio įstatymo 15 straipsnio 1 dalyje nurodyto apdraustųjų asmenų informavimo tikslais.
+Papildyta straipsnio punktu:
+[Nr. XV-350](../../pakeitimai/2025/XV-350.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11765
 
 VI SKYRIUS
 FONDO ADMINISTRAVIMO ĮSTAIGŲ TEISĖS, SPRENDIMŲ IR VEIKSMŲ APSKUNDIMAS
@@ -2235,3 +2248,13 @@ Lietuvos Respublikos valstybinio socialinio draudimo įstatymo Nr. I-1336 32, 41
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-570](../../pakeitimai/2025/XV-570.md), 2025-11-20, paskelbta TAR 2025-11-28, i. k. 2025-20157
 Lietuvos Respublikos valstybinio socialinio draudimo įstatymo Nr. I-1336 7, 15 ir 39 straipsnių pakeitimo įstatymo Nr. XV-350 4 straipsnio pakeitimo įstatymas
+
+59.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-569](../../pakeitimai/2025/XV-350--2026-01-01.md), 2025-11-20, paskelbta TAR 2025-11-28, i. k. 2025-20156
+Lietuvos Respublikos valstybinio socialinio draudimo įstatymo Nr. I-1336 15 straipsnio pakeitimo įstatymas
+
+60.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-633](../../pakeitimai/2025/XV-350--2026-01-01.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21466
+Lietuvos Respublikos valstybinio socialinio draudimo įstatymo Nr. I-1336 5, 10, 11 ir 12 straipsnių pakeitimo įstatymas
