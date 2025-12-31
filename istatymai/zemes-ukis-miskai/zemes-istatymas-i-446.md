@@ -248,7 +248,9 @@ Straipsnio punkto naikinimas:
 Straipsnio dalies pakeitimai:
 [Nr. XV-211](../../pakeitimai/2025/XIV-2993.md), 2025-05-15, paskelbta TAR 2025-05-28, i. k. 2025-09423
 
-5. Vyriausybės nutarimais valstybinės miško žemės sklypai perduodami patikėjimo teise Miškų įstatymo nustatytiems subjektams valstybinėms funkcijoms atlikti. Valstybinės žemės sklypai Vyriausybės nutarimais gali būti perduodami patikėjimo teise ir kitiems Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatyme nurodytiems subjektams, kai įstatymais jiems priskiriamos valstybinės funkcijos.
+5. Vyriausybės nutarimais valstybinės žemės sklypai miškui veisti ir (ar) kuriuose yra miško žemė perduodami patikėjimo teise Miškų įstatymo nustatytiems subjektams valstybinėms funkcijoms atlikti. Valstybinės žemės sklypai Vyriausybės nutarimais gali būti perduodami patikėjimo teise ir kitiems Valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatyme nurodytiems subjektams, kai įstatymais jiems priskiriamos valstybinės funkcijos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-704](../../pakeitimai/2025/XV-675.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23003
 
 6. Valstybinės žemės sklypai, reikalingi viešosios transporto infrastruktūros valdytojo veiklą reglamentuojančiuose įstatymuose nustatytoms valstybinėms funkcijoms atlikti, perduodami patikėjimo teise viešosios transporto infrastruktūros valdytojui Vyriausybės nustatyta tvarka Nacionalinės žemės tarnybos vadovo sprendimu, jeigu tai nustatyta viešosios transporto infrastruktūros valdytojo veiklą reglamentuojančiuose įstatymuose.
 
@@ -634,7 +636,9 @@ Straipsnio pakeitimai:
 
 5) jeigu jie yra su įrengtais akvakultūros tvenkiniais (įskaitant užtvankos įrenginių užimtą žemę), – tvenkiniuose akvakultūrai naudojamų statinių ar įrenginių savininkams. Iš valstybės įsigyto žemės sklypo pagrindinė žemės naudojimo paskirtis ir veiklos žemės sklype pobūdis (žuvų veisimas, auginimas ir žvejyba akvakultūros tvenkiniuose) keičiami ne anksčiau kaip po 5 metų nuo šio žemės sklypo įsigijimo dienos;
 
-6) jeigu žemės sklypas valstybei priklauso bendrosios dalinės nuosavybės teise su kitais bendraturčiais – privačiais asmenimis, – šiems bendraturčiams, kai nėra galimybės atidalyti valstybei nuosavybės teise priklausančios žemės sklypo dalies ir suformuoti atskiro žemės sklypo ir išskyrus atvejus, kai sklypas užstatytas statiniais ir (ar) įrenginiais;
+6) jeigu žemės sklypas valstybei priklauso bendrosios dalinės nuosavybės teise su kitais bendraturčiais – privačiais asmenimis, – šiems bendraturčiams, kai nėra galimybės atidalyti valstybei nuosavybės teise priklausančios žemės sklypo dalies ir suformuoti atskiro žemės sklypo ir išskyrus atvejus, kai sklypas užstatytas statiniais ir (ar) įrenginiais. Valstybinės žemės ūkio paskirties žemės sklypai bendraturčiams parduodami Žemės ūkio paskirties žemės įsigijimo įstatyme numatytais atvejais ir tvarka;
+Straipsnio punkto pakeitimai:
+[Nr. XV-675](../../pakeitimai/2025/XV-675.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22565
 
 7) kitais valstybinės žemės sklypų (jų dalių) nuosavybės teisės perleidimą reglamentuojančių įstatymų nustatytais atvejais.
 
@@ -1314,9 +1318,10 @@ Straipsnio punkto pakeitimai:
 
 4) perduoda neatlygintinai naudotis arba išnuomoja valstybinės žemės sklypus, išskyrus žemės sklypus, kuriuos šio ir kitų įstatymų nustatytais atvejais ir tvarka turi teisę išnuomoti ir perduoti neatlygintinai naudotis kiti valstybinės žemės patikėtiniai;
 
-5) veikia valstybės vardu valstybei paveldint ir įsigyjant privačią žemę valstybės nuosavybėn, išskyrus atvejus, kai centralizuotai valdomo valstybės turto valdytojas veikia valstybės vardu įsigyjant privačią žemę valstybės nuosavybėn Valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatyme nustatyto administracinės paskirties valstybės nekilnojamojo turto atnaujinimo projektams įgyvendinti;
+5) veikia valstybės vardu valstybei paveldint ir įsigyjant privačią žemę valstybės nuosavybėn, išskyrus atvejus, kai centralizuotai valdomo valstybės turto valdytojas veikia valstybės vardu įsigyjant privačią žemę valstybės nuosavybėn Valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatyme nustatyto administracinės paskirties valstybės nekilnojamojo turto atnaujinimo projektams įgyvendinti arba kai valstybės įmonė Valstybinių miškų urėdija veikia valstybės vardu įsigyjant privačius žemės sklypus, kurie skirti miškui įveisti ir (ar) kuriuose yra miško žemė, valstybės nuosavybėn Miškų įstatyme nustatytoms funkcijoms atlikti;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-3116](../../pakeitimai/2025/XIV-2993.md), 2024-11-12, paskelbta TAR 2024-11-20, i. k. 2024-20200
+[Nr. XV-704](../../pakeitimai/2025/XV-675.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23003
 
 6) organizuoja žemės reformos žemėtvarkos projektų rengimą, kontroliuoja planuojamų darbų, susijusių su žemės naudmenų būklės ir žemės naudojimo sąlygų pakeitimu, derinimą su žemėtvarkos planavimo dokumentų sprendiniais;
 
@@ -1778,7 +1783,9 @@ Straipsnio punkto pakeitimai:
 
 6) įsiterpęs valstybinės žemės plotas Vyriausybės nustatyta tvarka ir atvejais sujungiamas su besiribojančiu žemės sklypu, jeigu laisvoje valstybinėje žemėje negalima suformuoti racionalaus dydžio ir ribų žemės sklypo;
 
-7) suformuojami nauji valstybinės žemės sklypai, išskyrus atvejus, kai sklypai formuojami Žemės reformos įstatymo nustatyta tvarka;
+7) suformuojami nauji valstybinės žemės sklypai, išskyrus atvejus, kai sklypai formuojami Žemės reformos įstatymo nustatyta tvarka rengiant žemės reformos žemėtvarkos projektus;
+Straipsnio punkto pakeitimai:
+[Nr. XV-675](../../pakeitimai/2025/XV-675.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22565
 
 8) keičiant ar nustatant papildomus žemės sklypo formavimo ir pertvarkymo projekto sprendinius, nustatomi servitutai, jeigu jie nebuvo nustatyti šio įstatymo 22 straipsnio 2 dalies 8 punkte nurodytais atvejais; ar teritorijos, kuriose taikomos specialiosios žemės naudojimo sąlygos, kai šiame projekte jos nebuvo nustatytos. Nustatant servitutus šiame punkte nurodytais atvejais, žemės sklypo, kuriame nustatomas servitutas, savininko ar valstybinės ar savivaldybės žemės patikėtinio sutikimas dėl žemės sklypo formavimo ir pertvarkymo projekto rengimo neprivalomas.
 Papildyta straipsnio punktu:
@@ -2904,3 +2911,13 @@ Lietuvos Respublikos žemės įstatymo Nr. I-446 2, 7, 8, 13-1, 23, 37, 42 ir 45
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-481](../../pakeitimai/2025/XV-481.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17640
 Lietuvos Respublikos žemės įstatymo Nr. I-446 2, 7, 9, 13-1, 23, 37, 42 ir 45 straipsnių pakeitimo įstatymas
+
+51.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-675](../../pakeitimai/2025/XV-675.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22565
+Lietuvos Respublikos žemės įstatymo Nr. I-446 11 ir 40 straipsnių pakeitimo įstatymas
+
+52.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-704](../../pakeitimai/2025/XV-675.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23003
+Lietuvos Respublikos žemės įstatymo Nr. I-446 2, 7, 8, 9, 10, 11, 13, 13-1, 15, 22, 23, 29, 30-1, 31, 32, 34, 35, 36-1, 36-2, 37, 39, 40, 45, 46, 47, 49, 50, 51, 52 straipsnių pakeitimo ir 55 straipsnio pripažinimo netekusiu galios įstatymas
