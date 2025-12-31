@@ -57,15 +57,18 @@ b) Krašto apsaugos savanorių pajėgos – Dainavos apygardos 1-oji rinktinė, 
 
 10) Karo komendantūrų valdyba.
 
-2. Bendras ribinis karių skaičius nustatomas nuo 21 070 iki 32 430. Iš šio skaičiaus:
+2. Bendras ribinis karių skaičius nustatomas nuo 21 520 iki 34 440. Iš šio skaičiaus:
 
-1) ribinis profesinės karo tarnybos karių skaičius – nuo 12 000 iki 20 000, iš jų: generolų (admirolų) – iki 22, pulkininkų (jūrų kapitonų) – iki 90;
+1) ribinis profesinės karo tarnybos karių skaičius – nuo 12 000 iki 20 000, iš jų: generolų  (admirolų) – iki 22, pulkininkų (jūrų kapitonų) – iki 90;
 
-2) ribinis privalomosios pradinės karo tarnybos karių skaičius – nuo 3 790 iki 5 030 per metus, iš šio skaičiaus: pašaukiamų į nuolatinę privalomąją pradinę karo tarnybą – nuo 3 400 iki 4 400, dalyvaujančių jaunesniųjų karininkų vadų mokymuose – nuo 390 iki 630;
+2) ribinis privalomosios pradinės karo tarnybos karių skaičius – nuo 4 240 iki 7 040 per metus, iš šio skaičiaus: 9 mėnesių privalomosios pradinės karo tarnybos karių skaičius – nuo 3 400 iki 4 400, 3 mėnesių privalomosios pradinės karo tarnybos karių, įgijusių Lietuvos kariuomenėje trūkstamas profesijas (kvalifikacijas), skaičius – nuo 50 iki 100, nuo 160 iki 200 dienų privalomosios pradinės karo tarnybos karių skaičius pagal Lietuvos kariuomenės vado patvirtintą jaunesniųjų karininkų vadų mokymo programą – nuo 390 iki 1 000, nuo 90 iki 120 dienų privalomosios pradinės karo tarnybos skaičius pagal Lietuvos kariuomenės vado patvirtintas kitas mokymo programas, skirtas pagrindiniam kariniam parengtumui ir (ar) karinei specialybei įgyti, – nuo 400 iki 1 440, neatitinkančių sveikatos būklės reikalavimų, tačiau savanoriškai pareiškusių norą atlikti karo tarnybą skaičius – iki 100;
 
 3) ribinis karių savanorių ir kitų savanoriškos nenuolatinės karo tarnybos karių skaičius – nuo 5 000 iki 6 800;
 
 4) ribinis kariūnų skaičius – nuo 280 iki 600.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-338](../../pakeitimai/2025/XV-338.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11998
 
 3. Ribinis kiekvienais metais į pratybas ir mokymus pašaukiamų aktyviojo kariuomenės personalo rezervo karių ir rezervo karių skaičius – nuo 2 500 iki 8 000. Iš šio skaičiaus:
 
