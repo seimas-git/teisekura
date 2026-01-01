@@ -169,7 +169,7 @@ Papildyta straipsnio dalimi:
 
 21) viešosios įstaigos Centrinės projektų valdymo agentūros (toliau – CPVA) veiklai, susijusiai su Programos lėšų, skiriamų valstybinės reikšmės kelių tinklui plėsti ir užtikrinti, kad šis tinklas veiktų, priežiūra, užtikrinti;
 
-22) Lietuvos transporto saugos administracijos veiklai, apimančiai eismo dalyvių švietimą eismo saugumo srityje, viešojo transporto informacijai apdoroti, viešojo transporto kelionių duomenų ir transporto įvykių informacinėms sistemoms palaikyti ir tobulinti;
+22) Lietuvos transporto saugos administracijos veiklai, apimančiai eismo dalyvių švietimą eismo saugumo srityje, administracinių nusižengimų teisenai užtikrinti, kelių naudotojo mokesčio (nuo 2027 metų – kelių rinkliavos) sumokėjimo kontrolei vykdyti, viešojo transporto informacijai apdoroti, viešojo transporto kelionių duomenų ir transporto įvykių informacinėms sistemoms palaikyti ir tobulinti;
 
 23) Policijos departamentui prie Lietuvos Respublikos vidaus reikalų ministerijos gaunamai informacijai apdoroti, organizacinėms ir eksploatacinėms išlaidoms padengti, saugaus eismo programoms ir jų priemonėms įgyvendinti;
 
@@ -185,6 +185,7 @@ Papildyta straipsnio dalimi:
 
 Straipsnio dalies pakeitimai:
 [Nr. XV-373](../../pakeitimai/2025/XV-373.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12028
+[Nr. XV-737](../../pakeitimai/2025/XV-737.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23028
 
 2. Programos finansavimo lėšos naudojamos savivaldybių ar viešųjų įstaigų, kurių dalininkė yra savivaldybė, savivaldybių įmonių valdomam vietinės reikšmės kelių tinklui plėsti ir užtikrinti, kad šis tinklas veiktų, tai yra:
 
@@ -255,13 +256,14 @@ Straipsnio dalies pakeitimai:
 [Nr. XV-111](../../pakeitimai/2025/XV-111.md), 2025-01-14, paskelbta TAR 2025-01-21, i. k. 2025-00692
 
 8. Savivaldybių institucijos Programos finansavimo lėšas paskirsto vadovaudamosi savivaldybių tarybų nustatyta tvarka, pagal kurią turi būti sudaromos viešai skelbiamos savivaldybės interneto svetainėje ir nuolat atnaujinamos vietinės reikšmės kelių objektų prioritetinės eilės. Vietinės reikšmės kelių objektų prioritetinės eilės sudaromos ne trumpesniam kaip trejų metų laikotarpiui.
-TAR pastaba. 9 straipsnio 8 dalis įsigalioja 2022-03-01.
 
 9. Vyriausybės nustatyta tvarka Programos finansavimo lėšos taip pat naudojamos perkėlimo keltais per Klaipėdos valstybinio jūrų uosto akvatoriją į Kuršių neriją ir iš Kuršių nerijos bilieto kainai kompensuoti:
 
 1) neįgaliųjų ir jų nuosavybės ar kitokiu teisėtu pagrindu valdomų automobilių, kuriuos jie vairuoja arba kuriais jie važiuoja;
 
-2) tarnybos reikalais vykstančių greitosios medicinos pagalbos ir reanimacijos, priešgaisrinių gelbėjimo tarnybų, policijos, valstybės sienos apsaugos, civilinės saugos, kelių priežiūros, uosto saugos tarnybų, prokuratūros, muitinės pareigūnų, Lietuvos kariuomenėje tarnaujančių karių, valstybės tarnautojų ir pagal darbo sutartis dirbančių darbuotojų ir šiame punkte nurodytų institucijų ir tarnybų transporto priemonių;
+2) tarnybos reikalais vykstančių greitosios medicinos pagalbos ir reanimacijos, priešgaisrinių gelbėjimo tarnybų, policijos, valstybės sienos apsaugos, Vadovybės apsaugos tarnybos, Viešojo saugumo tarnybos prie Lietuvos Respublikos vidaus reikalų ministerijos, civilinės saugos, kelių priežiūros, uosto saugos tarnybų, prokuratūros, muitinės pareigūnų, Lietuvos kariuomenėje tarnaujančių karių, valstybės tarnautojų ir pagal darbo sutartis dirbančių darbuotojų ir šiame punkte nurodytų institucijų ir tarnybų transporto priemonių;
+Straipsnio punkto pakeitimai:
+[Nr. XV-737](../../pakeitimai/2025/XV-737.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23028
 
 3) Klaipėdos miesto savivaldybės tarnybinių transporto priemonių, valstybės tarnautojų ir darbuotojų, atliekančių tarnybines funkcijas ir dirbančių darbus Klaipėdos miesto dalyje Smiltynėje;
 
@@ -736,3 +738,8 @@ Lietuvos Respublikos kelių priežiūros ir plėtros programos finansavimo įsta
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-663](../../pakeitimai/2025/XV-663.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22535
 Lietuvos Respublikos kelių priežiūros ir plėtros programos finansavimo įstatymo Nr. VIII-2032 2, 6, 9 straipsnių ir 2, 5 priedų pakeitimo ir Įstatymo papildymo 6-1 straipsniu įstatymo Nr. XIII-3420 2 ir 4 straipsnių pakeitimo įstatymas
+
+30.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-737](../../pakeitimai/2025/XV-737.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23028
+Lietuvos Respublikos Kelių priežiūros ir plėtros programos finansavimo įstatymo Nr. VIII-2032 9 straipsnio pakeitimo įstatymas
