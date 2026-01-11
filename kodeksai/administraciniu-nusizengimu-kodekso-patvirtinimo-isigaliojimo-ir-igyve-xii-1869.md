@@ -4654,8 +4654,10 @@ užtraukia baudą nuo aštuonių šimtų iki trijų tūkstančių eurų.
 
 2511 straipsnis. Reglamente (ES) Nr. 1257/2013 nustatytų su laivo perdirbimu susijusių reikalavimų laivų perdirbimo bendrovėms pažeidimas
 
-1. Laivo perdirbimo plano ir (ar) kitų su laivo perdirbimu susijusių dokumentų nepateikimas aplinkos apsaugos valstybinės kontrolės pareigūnams
+1. Laivo perdirbimo plano ir (ar) kitų su laivo perdirbimu susijusių dokumentų nepateikimas aplinkos apsaugos valstybinės priežiūros pareigūnams
 užtraukia baudą laivų perdirbimo bendrovių vadovams ar kitiems atsakingiems asmenims nuo penkiasdešimt iki vieno šimto eurų.
+Straipsnio dalies pakeitimai:
+[Nr. XV-491](../pakeitimai/2025/XV-491.md), 2025-10-16, paskelbta TAR 2025-10-28, i. k. 2025-17894
 
 2. Šio straipsnio 1 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
 užtraukia baudą laivų perdirbimo bendrovių vadovams ar kitiems atsakingiems asmenims nuo vieno šimto iki dviejų šimtų eurų.
@@ -6432,19 +6434,25 @@ Teisės aktuose nustatytų gamtos išteklių naudojimo ar aplinkos apsaugos reik
 
 užtraukia baudą juridinių asmenų vadovams ar kitiems atsakingiems asmenims nuo vieno šimto keturiasdešimt iki šešių šimtų eurų.
 
-317 straipsnis. Aplinkos apsaugos valstybinės kontrolės pareigūno duotame privalomajame nurodyme nustatytų reikalavimų neįvykdymas
+317 straipsnis. Aplinkos apsaugos valstybinės priežiūros pareigūno duotame privalomajame nurodyme nustatytų reikalavimų neįvykdymas
 
-1. Aplinkos apsaugos valstybinės kontrolės pareigūno duotame privalomajame nurodyme nustatytų reikalavimų neįvykdymas laiku
-užtraukia baudą asmenims nuo vieno šimto penkiasdešimt iki trijų šimtų eurų ir juridinių asmenų vadovams ar kitiems atsakingiems asmenims – nuo trijų šimtų iki penkių šimtų aštuoniasdešimt eurų.
+1. Aplinkos apsaugos valstybinės priežiūros pareigūno duotame privalomajame nurodyme nustatytų reikalavimų neįvykdymas laiku
+užtraukia baudą asmenims nuo trijų šimtų penkiasdešimt iki aštuonių šimtų eurų ir juridinių asmenų vadovams ar kitiems atsakingiems asmenims – nuo penkių šimtų iki devynių šimtų aštuoniasdešimt eurų.
 
-2. Aplinkos apsaugos valstybinės kontrolės pareigūno pakartotinai duotame privalomajame nurodyme nustatytų reikalavimų neįvykdymas laiku
-užtraukia baudą asmenims nuo trijų šimtų iki penkių šimtų šešiasdešimt eurų ir juridinių asmenų vadovams ar kitiems atsakingiems asmenims – nuo šešių šimtų iki dviejų tūkstančių eurų.
+2. Šio straipsnio 1 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
+užtraukia baudą asmenims nuo septynių šimtų iki vieno tūkstančio penkių šimtų šešiasdešimt eurų ir juridinių asmenų vadovams ar kitiems atsakingiems asmenims – nuo devynių šimtų iki trijų tūkstančių eurų.
 
-318 straipsnis. Nutarimo sustabdyti aplinkai kenksmingą veiklą nevykdymas
+Straipsnio pakeitimai:
+[Nr. XV-491](../pakeitimai/2025/XV-491.md), 2025-10-16, paskelbta TAR 2025-10-28, i. k. 2025-17894
 
-Aplinkos apsaugos valstybinės kontrolės pareigūno nutarimo sustabdyti aplinkai kenksmingą veiklą nevykdymas
+318 straipsnis. Privalomojo nurodymo sustabdyti aplinkai kenksmingą veiklą nevykdymas
 
-užtraukia baudą asmenims nuo trijų šimtų iki vieno tūkstančio keturių šimtų penkiasdešimt eurų ir juridinių asmenų vadovams ar kitiems atsakingiems asmenims – nuo penkių šimtų iki trijų tūkstančių eurų.
+Aplinkos apsaugos valstybinės priežiūros pareigūno duotame privalomajame nurodyme sustabdyti aplinkai kenksmingą veiklą nevykdymas
+
+užtraukia baudą asmenims nuo penkių šimtų iki dviejų tūkstančių keturių šimtų penkiasdešimt eurų ir juridinių asmenų vadovams ar kitiems atsakingiems asmenims – nuo devynių šimtų iki keturių tūkstančių eurų.
+
+Straipsnio pakeitimai:
+[Nr. XV-491](../pakeitimai/2025/XV-491.md), 2025-10-16, paskelbta TAR 2025-10-28, i. k. 2025-17894
 
 319 straipsnis. Savivaldybės administracijos direktoriaus sprendimo laikinai apriboti arba uždrausti transporto priemonių eismą nevykdymas
 
@@ -8775,24 +8783,26 @@ Straipsnio dalies pakeitimai:
 3. Kitų eismo dalyvių, išskyrus vairuotoją, pasitraukimas iš eismo įvykio, su kuriuo jie yra susiję, vietos pažeidžiant Kelių eismo taisykles
 užtraukia baudą nuo vieno šimto penkiasdešimt iki dviejų šimtų trisdešimt eurų.
 
-4. Nepaklusimas uniformuoto aplinkos apsaugos valstybinės kontrolės pareigūno, valstybinių miškų apsaugos pareigūno, Lietuvos Respublikos muitinės (toliau šiame straipsnyje – muitinė) pareigūno, Valstybės sienos apsaugos tarnybos prie Lietuvos Respublikos vidaus reikalų ministerijos pareigūno, savivaldybių institucijų arba jų įgaliotų įstaigų kelių transporto priežiūros tarnybų ar Lietuvos transporto saugos administracijos pareigūno teisėtam, aiškiai išreikštam ir šio straipsnio 6 dalyje nustatytą tvarką atitinkančiam reikalavimui sustabdyti transporto priemonę
+4. Nepaklusimas uniformuoto aplinkos apsaugos valstybinės priežiūros pareigūno, valstybinių miškų apsaugos pareigūno, Lietuvos Respublikos muitinės (toliau šiame straipsnyje – muitinė) pareigūno, Valstybės sienos apsaugos tarnybos prie Lietuvos Respublikos vidaus reikalų ministerijos pareigūno, savivaldybių institucijų arba jų įgaliotų įstaigų kelių transporto priežiūros tarnybų ar Lietuvos transporto saugos administracijos pareigūno teisėtam, aiškiai išreikštam ir šio straipsnio 6 dalyje nustatytą tvarką atitinkančiam reikalavimui sustabdyti transporto priemonę
 užtraukia baudą nuo aštuonių šimtų penkiasdešimt iki vieno tūkstančio dviejų šimtų eurų.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-753](../pakeitimai/2017/XIII-753.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18803
 [Nr. XIII-2445](../pakeitimai/2019/XIII-2027.md), 2019-09-26, paskelbta TAR 2019-10-14, i. k. 2019-16284
 [Nr. XIII-3197](../pakeitimai/2021/XIII-3197.md), 2020-06-26, paskelbta TAR 2020-07-09, i. k. 2020-15390
+[Nr. XV-491](../pakeitimai/2025/XV-491.md), 2025-10-16, paskelbta TAR 2025-10-28, i. k. 2025-17894
 
 5. Nepaklusimas uniformuoto policijos ar Karo policijos pareigūno teisėtam, aiškiai išreikštam ir šio straipsnio 6 dalyje nustatytą tvarką atitinkančiam reikalavimui sustabdyti transporto priemonę
 užtraukia baudą vairuotojams nuo aštuonių šimtų penkiasdešimt iki vieno tūkstančio dviejų šimtų eurų ir neturintiems teisės vairuoti transporto priemones asmenims – nuo vieno tūkstančio vieno šimto penkiasdešimt iki vieno tūkstančio keturių šimtų penkiasdešimt eurų.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-3442](../pakeitimai/2020/XIII-3172.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24621
 
-6. Uniformuoto policijos, Valstybės sienos apsaugos tarnybos prie Lietuvos Respublikos vidaus reikalų ministerijos, Lietuvos transporto saugos administracijos, aplinkos apsaugos valstybinės kontrolės pareigūno, valstybinių miškų apsaugos pareigūno, muitinės, savivaldybių institucijų arba jų įgaliotų įstaigų kelių transporto priežiūros tarnybų pareigūno reikalavimas sustabdyti transporto priemonę išreiškiamas duodant signalą lazdele arba mojant skrituliu su raudonu atšvaitu skersai judėjimo krypties, arba per garsiakalbį liepiant sustoti. Uniformuoto policijos, Valstybės sienos apsaugos tarnybos prie Lietuvos Respublikos vidaus reikalų ministerijos, Lietuvos transporto saugos administracijos, muitinės pareigūno reikalavimas sustabdyti transporto priemonę taip pat gali būti išreiškiamas įjungus specialiomis spalvomis nudažyto ir policijos, Valstybės sienos apsaugos tarnybos prie Lietuvos Respublikos vidaus reikalų ministerijos, Lietuvos transporto saugos administracijos arba muitinės ženklu pažymėto automobilio švieslentę su užrašu „STOP POLICIJA“ arba „STOP“. Neturintis tarnybinio ženklo muitinės pareigūnas bet kokiu atveju parodo transporto priemonės vairuotojui tarnybinį pažymėjimą. Tamsiuoju paros metu policijos, Valstybės sienos apsaugos tarnybos prie Lietuvos Respublikos vidaus reikalų ministerijos, Lietuvos transporto saugos administracijos, savivaldybių institucijų arba jų įgaliotų įstaigų kelių transporto priežiūros tarnybų, aplinkos apsaugos valstybinės kontrolės, valstybinių miškų apsaugos pareigūnas arba muitinės pareigūnas, stabdydamas transporto priemonę, turi vilkėti uniformą su šviesą atspindinčiais elementais (vilkėti specialiąsias liemenes, mūvėti rankogalius ar turėti kitų šviesą atspindinčių elementų). Patrulis turi būti sudarytas ne mažiau kaip iš dviejų policijos, Valstybės sienos apsaugos tarnybos prie Lietuvos Respublikos vidaus reikalų ministerijos, Lietuvos transporto saugos administracijos, savivaldybių institucijų arba jų įgaliotų įstaigų kelių transporto priežiūros tarnybų, aplinkos apsaugos valstybinės kontrolės, valstybinių miškų apsaugos pareigūnų arba muitinės pareigūnų, turinčių specialiomis spalvomis nudažytą ir policijos, Valstybės sienos apsaugos tarnybos prie Lietuvos Respublikos vidaus reikalų ministerijos, Lietuvos transporto saugos administracijos, savivaldybių institucijų arba jų įgaliotų įstaigų kelių transporto priežiūros tarnybos, Aplinkos apsaugos departamento prie Aplinkos ministerijos, miškų urėdijos skiriamaisiais ženklais arba muitinės ženklu pažymėtą motorinę transporto priemonę, ir stabdyti transporto priemonę šviečiančia reguliuotojo lazdele arba šviesą atspindinčiu skrituliu, įjungęs patrulinės motorinės transporto priemonės mėlynos ir (arba) raudonos spalvos švyturėlius.
+6. Uniformuoto policijos, Valstybės sienos apsaugos tarnybos prie Lietuvos Respublikos vidaus reikalų ministerijos, Lietuvos transporto saugos administracijos, aplinkos apsaugos valstybinės priežiūros pareigūno, valstybinių miškų apsaugos pareigūno, muitinės, savivaldybių institucijų arba jų įgaliotų įstaigų kelių transporto priežiūros tarnybų pareigūno reikalavimas sustabdyti transporto priemonę išreiškiamas duodant signalą lazdele arba mojant skrituliu su raudonu atšvaitu skersai judėjimo krypties, arba per garsiakalbį liepiant sustoti. Uniformuoto policijos, Valstybės sienos apsaugos tarnybos prie Lietuvos Respublikos vidaus reikalų ministerijos, Lietuvos transporto saugos administracijos, muitinės pareigūno reikalavimas sustabdyti transporto priemonę taip pat gali būti išreiškiamas įjungus specialiomis spalvomis nudažyto ir policijos, Valstybės sienos apsaugos tarnybos prie Lietuvos Respublikos vidaus reikalų ministerijos, Lietuvos transporto saugos administracijos arba muitinės ženklu pažymėto automobilio švieslentę su užrašu „STOP POLICIJA“ arba „STOP“. Neturintis tarnybinio ženklo muitinės pareigūnas bet kokiu atveju parodo transporto priemonės vairuotojui tarnybinį pažymėjimą. Tamsiuoju paros metu policijos, Valstybės sienos apsaugos tarnybos prie Lietuvos Respublikos vidaus reikalų ministerijos, Lietuvos transporto saugos administracijos, savivaldybių institucijų arba jų įgaliotų įstaigų kelių transporto priežiūros tarnybų, aplinkos apsaugos valstybinės priežiūros, valstybinių miškų apsaugos pareigūnas arba muitinės pareigūnas, stabdydamas transporto priemonę, turi vilkėti uniformą su šviesą atspindinčiais elementais (vilkėti specialiąsias liemenes, mūvėti rankogalius ar turėti kitų šviesą atspindinčių elementų). Patrulis turi būti sudarytas ne mažiau kaip iš dviejų policijos, Valstybės sienos apsaugos tarnybos prie Lietuvos Respublikos vidaus reikalų ministerijos, Lietuvos transporto saugos administracijos, savivaldybių institucijų arba jų įgaliotų įstaigų kelių transporto priežiūros tarnybų, aplinkos apsaugos valstybinės priežiūros, valstybinių miškų apsaugos pareigūnų arba muitinės pareigūnų, turinčių specialiomis spalvomis nudažytą ir policijos, Valstybės sienos apsaugos tarnybos prie Lietuvos Respublikos vidaus reikalų ministerijos, Lietuvos transporto saugos administracijos, savivaldybių institucijų arba jų įgaliotų įstaigų kelių transporto priežiūros tarnybos, Aplinkos apsaugos departamento prie Aplinkos ministerijos, miškų urėdijos skiriamaisiais ženklais arba muitinės ženklu pažymėtą motorinę transporto priemonę, ir stabdyti transporto priemonę šviečiančia reguliuotojo lazdele arba šviesą atspindinčiu skrituliu, įjungęs patrulinės motorinės transporto priemonės mėlynos ir (arba) raudonos spalvos švyturėlius.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-753](../pakeitimai/2017/XIII-753.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18803
 [Nr. XIII-2445](../pakeitimai/2019/XIII-2027.md), 2019-09-26, paskelbta TAR 2019-10-14, i. k. 2019-16284
 [Nr. XIII-3442](../pakeitimai/2020/XIII-3172.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24621
 [Nr. XIII-3197](../pakeitimai/2021/XIII-3197.md), 2020-06-26, paskelbta TAR 2020-07-09, i. k. 2020-15390
+[Nr. XV-491](../pakeitimai/2025/XV-491.md), 2025-10-16, paskelbta TAR 2025-10-28, i. k. 2025-17894
 
 7. Už šio straipsnio 5 dalyje numatytą administracinį nusižengimą privaloma skirti teisės vairuoti transporto priemones atėmimą nuo trejų iki penkerių metų. Už šio straipsnio 4 dalyje numatytą administracinį nusižengimą gali būti skiriamas teisės vairuoti transporto priemones atėmimas nuo trejų iki penkerių metų. Už šio straipsnio 1, 2 dalyse numatytus administracinius nusižengimus vairuotojams gali būti skiriamas teisės vairuoti transporto priemones atėmimas nuo vienų iki trejų metų, o neturintiems teisės vairuoti transporto priemones asmenims privaloma skirti teisės vairuoti transporto priemones atėmimą nuo vienų iki trejų metų.
 Straipsnio dalies pakeitimai:
@@ -10171,11 +10181,12 @@ užtraukia baudą asmenims nuo vieno šimto penkiasdešimt iki trijų šimtų eu
 
 505 straipsnis. Kliudymas įstatymų įgaliotiems pareigūnams įgyvendinti jiems suteiktas teises ar atlikti pavestas pareigas, jų teisėtų reikalavimų ar nurodymų ir kolegialių institucijų ar valstybės pareigūnų sprendimų nevykdymas
 
-1. Kliudymas įstatymų įgaliotiems pareigūnams ir visuomeniniais pagrindais veikiantiems aplinkos apsaugos valstybinės kontrolės pareigūnų pagalbininkams – neetatiniams aplinkos apsaugos inspektoriams – įgyvendinti jų veiklą reglamentuojančiuose įstatymuose jiems nustatytas teises ar atlikti jiems pavestas pareigas, šių pareigūnų ir neetatinių aplinkos apsaugos inspektorių teisėtų nurodymų ir reikalavimų, taip pat valstybės pareigūnų ar kolegialių institucijų sprendimų (nutarimų) nevykdymas ar netinkamas vykdymas, išskyrus šio kodekso 224 straipsnio 1 dalyje, 317, 318, 322, 5051, 506 straipsniuose nurodytus atvejus,
+1. Kliudymas įstatymų įgaliotiems pareigūnams ir visuomeniniais pagrindais veikiantiems aplinkos apsaugos valstybinės priežiūros pareigūnų pagalbininkams – neetatiniams aplinkos apsaugos inspektoriams – įgyvendinti jų veiklą reglamentuojančiuose įstatymuose jiems nustatytas teises ar atlikti jiems pavestas pareigas, šių pareigūnų ir neetatinių aplinkos apsaugos inspektorių teisėtų nurodymų ir reikalavimų, taip pat valstybės pareigūnų ar kolegialių institucijų sprendimų (nutarimų) nevykdymas ar netinkamas vykdymas, išskyrus šio kodekso 224 straipsnio 1 dalyje, 317, 318, 322, 5051, 506 straipsniuose nurodytus atvejus,
 užtraukia baudą asmenims nuo aštuoniasdešimt iki septynių šimtų aštuoniasdešimt eurų ir juridinių asmenų vadovams ar kitiems atsakingiems asmenims – nuo trijų šimtų devyniasdešimt iki vieno tūkstančio devynių šimtų penkiasdešimt eurų.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-3230](../pakeitimai/2020/XIII-3172.md), 2020-06-30, paskelbta TAR 2020-07-16, i. k. 2020-15864
 [Nr. XIV-2786](../pakeitimai/2024/XIV-2681.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11783
+[Nr. XV-491](../pakeitimai/2025/XV-491.md), 2025-10-16, paskelbta TAR 2025-10-28, i. k. 2025-17894
 
 2. Šio straipsnio 1 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
 užtraukia baudą asmenims nuo septynių šimtų dvidešimt iki vieno tūkstančio vieno šimto septyniasdešimt eurų ir juridinių asmenų vadovams ar kitiems atsakingiems asmenims – nuo vieno tūkstančio vieno šimto iki šešių tūkstančių eurų.
@@ -10463,6 +10474,15 @@ užtraukia baudą nuo dešimt iki keturiolikos eurų.
 Neteisėtas vidaus tarnybos sistemos pareigūno tarnybinės uniformos dėvėjimas
 
 užtraukia baudą nuo trisdešimt iki penkiasdešimt eurų.
+
+5211 straipsnis. Neteisėtas aplinkos apsaugos valstybinės priežiūros pareigūno tarnybinės uniformos su skiriamaisiais ženklais, atskirų jos dalių ar jos skiriamųjų ženklų dėvėjimas ir (arba) tarnybinio pažymėjimo ir (ar) tarnybinio ženklo naudojimas
+
+Neteisėtas aplinkos apsaugos valstybinės priežiūros pareigūno tarnybinės uniformos su aplinkos apsaugos valstybinės priežiūros pareigūnų skiriamaisiais ženklais, atskirų jos dalių ar aplinkos apsaugos valstybinės priežiūros pareigūnų skiriamųjų ženklų dėvėjimas ir (arba) tarnybinio pažymėjimo ir (ar) tarnybinio ženklo naudojimas
+
+užtraukia baudą nuo trisdešimt iki šešiasdešimt eurų.
+
+Papildyta straipsniu:
+[Nr. XV-491](../pakeitimai/2025/XV-491.md), 2025-10-16, paskelbta TAR 2025-10-28, i. k. 2025-17894
 
 522 straipsnis. Nacionalinio dokumentų fondo dokumentų valdymą ir (ar) naudojimą reglamentuojančių norminių teisės aktų pažeidimas arba nevykdymas
 
@@ -11431,7 +11451,7 @@ Straipsnio punkto pakeitimai:
 [Nr. XIV-2786](../pakeitimai/2024/XIV-2681.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11783
 [Nr. XIV-3131](../pakeitimai/2024/XIV-2815.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20370
 
-31) aplinkos apsaugos valstybinės kontrolės pareigūnai – dėl šio kodekso 48 straipsnio 1, 2 dalyse, 92 straipsnio 1 dalyje, 114 straipsnyje, 144 straipsnio 1, 4, 5 dalyse, 235, 236, 2361, 237, 238, 239, 241, 242, 243, 2431, 244, 246, 247 straipsniuose, 2471 straipsnio 3, 4 dalyse, 248, 2481, 2482, 2483, 249, 250, 251, 2511, 252, 253, 255, 2551, 256, 257, 258, 259, 260, 262, 264, 265, 266, 267, 268, 269, 270, 2701 straipsniuose, 271 straipsnio 1, 2, 3, 4, 6, 7, 8 dalyse, 272, 273, 274, 275, 276, 277, 278, 279, 280 straipsniuose, 281 straipsnio 1, 2, 3, 4, 5, 61, 7, 8, 9 dalyse, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293 straipsniuose, 294 straipsnio 2 dalyje, 295 straipsnio 1, 2, 3 dalyse, 296 straipsnio 2 dalyje, 299 straipsnio 3 dalyje, 303, 3041, 3042, 305, 307, 308, 3081, 309, 310, 311, 312, 313, 315, 316, 317, 318 straipsniuose, 346 straipsnio 1, 2, 3, 4, 5, 51, 52, 16, 17, 18, 19 dalyse, 364 straipsnyje, 369 straipsnio 13, 14, 17, 18, 19, 20, 21, 22 dalyse, 426 straipsnio 4 dalyje, 431 straipsnio 1, 2, 3, 4 dalyse, 491, 505, 507, 546 straipsniuose numatytų administracinių nusižengimų;
+31) aplinkos apsaugos valstybinės priežiūros pareigūnai – dėl šio kodekso 48 straipsnio 1, 2 dalyse, 92 straipsnio 1 dalyje, 114 straipsnyje, 144 straipsnio 1, 4, 5 dalyse, 235, 236, 2361, 237, 238, 239, 241, 242, 243, 2431, 244, 246, 247 straipsniuose, 2471 straipsnio 3, 4 dalyse, 248, 2481, 2482, 2483, 249, 250, 251, 2511, 252, 253, 255, 2551, 256, 257, 258, 259, 260, 262, 264, 265, 266, 267, 268, 269, 270, 2701 straipsniuose, 271 straipsnio 1, 2, 3, 4, 6, 7, 8 dalyse, 272, 273, 274, 275, 276, 277, 278, 279, 280 straipsniuose, 281 straipsnio 1, 2, 3, 4, 5, 61, 7, 8, 9 dalyse, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293 straipsniuose, 294 straipsnio 2 dalyje, 295 straipsnio 1, 2, 3 dalyse, 296 straipsnio 2 dalyje, 299 straipsnio 3 dalyje, 303, 3041, 3042, 305, 307, 308, 3081, 309, 310, 311, 312, 313, 315, 316, 317, 318 straipsniuose, 346 straipsnio 1, 2, 3, 4, 5, 51, 52, 16, 17, 18, 19 dalyse, 364 straipsnyje, 369 straipsnio 13, 14, 17, 18, 19, 20, 21, 22 dalyse, 426 straipsnio 4 dalyje, 431 straipsnio 1, 2, 3, 4 dalyse, 491, 505, 507, 5211, 546 straipsniuose numatytų administracinių nusižengimų;
 Straipsnio punkto pakeitimai:
 [Nr. XII-2533](../pakeitimai/2016/XII-2533.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20655
 [Nr. XIII-551](../pakeitimai/2017/XIII-383--2017-09-01.md), 2017-06-29, paskelbta TAR 2017-07-11, i. k. 2017-11948
@@ -11453,6 +11473,7 @@ Straipsnio punkto pakeitimai:
 [Nr. XIV-2786](../pakeitimai/2024/XIV-2681.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11783
 [Nr. XV-214](../pakeitimai/2025/XV-214.md), 2025-05-15, paskelbta TAR 2025-05-20, i. k. 2025-08910
 [Nr. XV-275](../pakeitimai/2025/XV-214.md), 2025-06-12, paskelbta TAR 2025-06-20, i. k. 2025-11220
+[Nr. XV-491](../pakeitimai/2025/XV-491.md), 2025-10-16, paskelbta TAR 2025-10-28, i. k. 2025-17894
 
 32) Finansinių nusikaltimų tyrimo tarnybos prie Vidaus reikalų ministerijos – dėl šio kodekso 95, 99, 127, 143, 150, 155, 158, 160, 161, 162, 163, 164, 165, 166, 168, 171, 172, 173, 174, 176, 185, 186, 187, 1871, 188, 193, 198, 205 straipsniuose, 207 straipsnio 3, 4, 5, 6 dalyse, 2071 straipsnyje, 209 straipsnio 1, 2, 3, 4, 5, 6, 7, 8 dalyse, 214, 224 straipsniuose, 3422 straipsnio 1, 2 dalyse, 3423 straipsnio 1, 2 dalyse, 3424 straipsnio 1, 2 dalyse, 505 straipsnyje, 506 straipsnio 4, 41 dalyse, 507, 508, 515 straipsniuose numatytų administracinių nusižengimų;
 Straipsnio punkto pakeitimai:
@@ -12323,10 +12344,11 @@ Straipsnio pakeitimai:
 
 604 straipsnis. Neteisėtai pastatytų, laikomų ar apgyvendinimui, nakvynei, maitinimui ar kitiems tikslams naudojamų vagonėlių, kitų kilnojamųjų objektų arba įrenginių priverstinis nuvežimas
 
-Padarius šio kodekso 305 straipsnio 10, 11 dalyse numatytus administracinius nusižengimus, aplinkos apsaugos valstybinės kontrolės pareigūnai turi teisę Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka priverstinai nuvežti neteisėtai pastatytus, laikomus ar apgyvendinimui, nakvynei, maitinimui ar kitiems tikslams naudojamus vagonėlius, kitus kilnojamuosius objektus arba įrenginius.
+Padarius šio kodekso 305 straipsnio 10, 11 dalyse numatytus administracinius nusižengimus, aplinkos apsaugos valstybinės priežiūros pareigūnai turi teisę Lietuvos Respublikos Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka priverstinai nuvežti neteisėtai pastatytus, laikomus ar apgyvendinimui, nakvynei, maitinimui ar kitiems tikslams naudojamus vagonėlius, kitus kilnojamuosius objektus arba įrenginius.
 
 Straipsnio pakeitimai:
 [Nr. XIII-3197](../pakeitimai/2021/XIII-3197.md), 2020-06-26, paskelbta TAR 2020-07-09, i. k. 2020-15390
+[Nr. XV-491](../pakeitimai/2025/XV-491.md), 2025-10-16, paskelbta TAR 2025-10-28, i. k. 2025-17894
 
 605 straipsnis. Nušalinimas nuo transporto priemonių vairavimo, patikrinimas dėl neblaivumo ar apsvaigimo nuo narkotinių, psichotropinių ar kitų psichiką veikiančių medžiagų
 
