@@ -85,7 +85,9 @@ Papildyta straipsnio punktu:
 Papildyta straipsnio punktu:
 [Nr. XII-2296](../../pakeitimai/2016/XII-2296.md), 2016-04-14, paskelbta TAR 2016-04-26, i. k. 2016-10400
 
-29) ozono sluoksnį ardančios medžiagos – suprantama, kaip apibrėžtos sąvokos „kontroliuojamos medžiagos“ ir „naujos medžiagos“ 2009 m. rugsėjo 16 d. Europos Parlamento ir Tarybos reglamente (EB) Nr. 1005/2009 dėl ozono sluoksnį ardančių medžiagų (OL 2009 L 286, p. 1) su paskutiniais pakeitimais, padarytais 2013 m. lapkričio 4 d. Komisijos reglamentu (ES) Nr. 1088/2013 (OL 2013 L 293, p. 29);
+29) Neteko galios nuo 2026-01-13
+Straipsnio punkto naikinimas:
+[Nr. XV-731](../../pakeitimai/2025/XV-731.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23025
 Papildyta straipsnio punktu:
 [Nr. XII-2296](../../pakeitimai/2016/XII-2296.md), 2016-04-14, paskelbta TAR 2016-04-26, i. k. 2016-10400
 
@@ -121,13 +123,14 @@ Papildyta straipsnio punktu:
 Papildyta straipsnio punktu:
 [Nr. XIV-2660](../../pakeitimai/2024/XIV-2660.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09701
 
-38) kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžiamos Lietuvos Respublikos aplinkos apsaugos valstybinės kontrolės įstatyme, Lietuvos Respublikos krizių valdymo ir civilinės saugos įstatyme, Lietuvos Respublikos energetikos įstatyme, Lietuvos Respublikos planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatyme, Lietuvos Respublikos teritorijų planavimo įstatyme, Lietuvos Respublikos statybos įstatyme, Lietuvos Respublikos vietos savivaldos įstatyme ir Lietuvos Respublikos želdynų įstatyme.
+38) kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos aplinkos apsaugos valstybinės priežiūros įstatyme, Lietuvos Respublikos atliekų tvarkymo įstatyme, Lietuvos Respublikos energetikos įstatyme, Lietuvos Respublikos krizių valdymo ir civilinės saugos įstatyme, Lietuvos Respublikos planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatyme, Lietuvos Respublikos teritorijų planavimo įstatyme, Lietuvos Respublikos statybos įstatyme, Lietuvos Respublikos vietos savivaldos įstatyme, Lietuvos Respublikos želdynų įstatyme, Reglamente (ES) 2023/956, Reglamente (ES) 2023/1115, Reglamente (ES) 2023/1805, Reglamente (ES) 2024/590, Reglamente (ES) 2024/1157.
 Papildyta straipsnio punktu:
 [Nr. XIV-1433](../../pakeitimai/2022/XIV-1267.md), 2022-09-29, paskelbta TAR 2022-10-04, i. k. 2022-20225
 Straipsnio punkto pakeitimai:
 [Nr. XIV-2351](../../pakeitimai/2023/XIV-2351.md), 2023-12-14, paskelbta TAR 2023-12-23, i. k. 2023-25322
 [Nr. XIV-2788](../../pakeitimai/2024/XIV-2788.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11787
 [Nr. XIV-2660](../../pakeitimai/2024/XIV-2660.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09701
+[Nr. XV-731](../../pakeitimai/2025/XV-731.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23025
 
 Straipsnio pakeitimai:
 Nr. I-1352, 96.05.28, Žin., 1996, Nr.57-1335 (96.06.19)
@@ -1552,9 +1555,10 @@ Straipsnio dalies pakeitimai:
 
 Juridinių asmenų padarytus pažeidimus tiria, juridinių asmenų padarytų pažeidimų protokolus surašo ir bylas dėl ekonominių sankcijų skyrimo nagrinėja:
 
-1) vyriausieji valstybiniai aplinkos apsaugos inspektoriai – dėl šio įstatymo 55–58, 581 (dėl dažų, lakų, transporto priemonių pakartotinės apdailos produktų naudojimo Lietuvos Respublikos teritorijoje), 59–128 straipsniuose numatytų pažeidimų;
+1) vyriausieji valstybiniai aplinkos apsaugos inspektoriai – dėl šio įstatymo 55–58 straipsniuose, 581 straipsnyje (dėl dažų, lakų, transporto priemonių pakartotinės apdailos produktų naudojimo Lietuvos Respublikos teritorijoje), 59–1102 straipsniuose, 1103 straipsnio pirmojoje dalyje, 1104–128 straipsniuose numatytų pažeidimų;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-1369](../../pakeitimai/2022/XIV-1369.md), 2022-06-30, paskelbta TAR 2022-07-11, i. k. 2022-15199
+[Nr. XV-731](../../pakeitimai/2025/XV-731.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23025
 
 2) neteko galios nuo 2021-07-01;
 Straipsnio punkto pakeitimai:
@@ -1572,23 +1576,29 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XIII-756](../../pakeitimai/2017/XIII-704.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18807
 
-6) Muitinės departamento prie Lietuvos Respublikos finansų ministerijos įgalioti muitinės pareigūnai – dėl šio įstatymo 581 straipsnio (dėl dažų, lakų, transporto priemonių pakartotinės apdailos produktų tiekimo Lietuvos Respublikos rinkai), 78 straipsnio pirmojoje, antrojoje, trečiojoje, ketvirtojoje, penktojoje, šeštojoje, septintojoje, aštuntojoje, devintojoje dalyse (dėl atliekų įvežimo, importo į Lietuvos Respublikos teritoriją, išvežimo ar eksporto iš Lietuvos Respublikos teritorijos ar vežimo tranzitu per Lietuvos Respublikos teritoriją), 79 straipsnio pirmojoje, antrojoje, trečiojoje, ketvirtojoje, šeštojoje, septintojoje, aštuntojoje dalyse (dėl atliekų įvežimo, importo į Lietuvos Respublikos teritoriją, išvežimo ar eksporto iš Lietuvos Respublikos teritorijos ar vežimo tranzitu per Lietuvos Respublikos teritoriją), 87 straipsnyje, 95 straipsnyje (dėl įvežimo į Lietuvos Respublikos teritoriją), 98 straipsnyje (dėl įvežimo į Lietuvos Respublikos teritoriją), 100 straipsnyje (dėl įvežimo į Lietuvos Respublikos teritoriją), 101 straipsnyje (dėl įvežimo į Lietuvos Respublikos teritoriją), 109 straipsnio aštuntojoje dalyje, 1091 straipsnio pirmojoje, antrojoje dalyse, 110 straipsnio aštuntojoje, devintojoje dalyse, 1101 straipsnio septintojoje, vienuoliktojoje, dvyliktojoje dalyse, 1221 straipsnio pirmojoje, antrojoje dalyse, 1222 straipsnio pirmojoje, antrojoje dalyse, 1223 straipsnio pirmojoje, antrojoje dalyse, 1224 straipsnio trečiojoje, ketvirtojoje dalyse, 1226 straipsnio pirmojoje, antrojoje dalyse numatytų pažeidimų;
+6) Muitinės departamento prie Lietuvos Respublikos finansų ministerijos įgalioti muitinės pareigūnai – dėl šio įstatymo 581 straipsnyje (dėl dažų, lakų, transporto priemonių pakartotinės apdailos produktų tiekimo Lietuvos Respublikos rinkai), 78 straipsnio pirmojoje, antrojoje, trečiojoje, ketvirtojoje, penktojoje, šeštojoje, septintojoje, aštuntojoje, devintojoje dalyse (dėl atliekų įvežimo, importo į Lietuvos Respublikos teritoriją, išvežimo ar eksporto iš Lietuvos Respublikos teritorijos ar vežimo tranzitu per Lietuvos Respublikos teritoriją), 79 straipsnio pirmojoje, antrojoje, trečiojoje, ketvirtojoje, šeštojoje, septintojoje, aštuntojoje dalyse (dėl atliekų įvežimo, importo į Lietuvos Respublikos teritoriją, išvežimo ar eksporto iš Lietuvos Respublikos teritorijos ar vežimo tranzitu per Lietuvos Respublikos teritoriją), 87 straipsnyje, 95 straipsnyje (dėl įvežimo į Lietuvos Respublikos teritoriją), 98 straipsnyje (dėl įvežimo į Lietuvos Respublikos teritoriją), 100 straipsnyje (dėl įvežimo į Lietuvos Respublikos teritoriją), 101 straipsnyje (dėl įvežimo į Lietuvos Respublikos teritoriją), 109 straipsnio aštuntojoje dalyje, 1091 straipsnio pirmojoje, antrojoje, devintojoje dalyse, 110 straipsnio ketvirtojoje, aštuntojoje, devintojoje dalyse, 1101 straipsnio septintojoje, vienuoliktojoje, dvyliktojoje dalyse, 1103 straipsnio antrojoje dalyje, 1221 straipsnio pirmojoje, antrojoje dalyse, 1222 straipsnio pirmojoje, antrojoje dalyse, 1223 straipsnio pirmojoje, antrojoje dalyse, 1224 straipsnio trečiojoje, ketvirtojoje dalyse, 1226 straipsnio pirmojoje, antrojoje dalyse numatytų pažeidimų;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-1109](../../pakeitimai/2018/XIII-1109.md), 2018-04-19, paskelbta TAR 2018-04-27, i. k. 2018-06746
 [Nr. XIV-1369](../../pakeitimai/2022/XIV-1369.md), 2022-06-30, paskelbta TAR 2022-07-11, i. k. 2022-15199
 [Nr. XIV-2788](../../pakeitimai/2024/XIV-2788.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11787
+[Nr. XV-731](../../pakeitimai/2025/XV-731.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23025
 
-7) Valstybinės vartotojų teisių apsaugos tarnybos įgalioti pareigūnai – dėl šio įstatymo 581, 97, 98, 100 straipsniuose, 109 straipsnio pirmojoje, vienuoliktojoje, dvyliktojoje, keturioliktojoje, septynioliktojoje, dvidešimt pirmojoje dalyse, 110 straipsnio aštuntojoje, devintojoje dalyse, 1101 straipsnio septintojoje ir devintojoje dalyse, 1281 straipsnyje numatytų pažeidimų;
+7) Valstybinės vartotojų teisių apsaugos tarnybos įgalioti pareigūnai – dėl šio įstatymo 581, 97, 98, 100 straipsniuose, 109 straipsnio pirmojoje, vienuoliktojoje, dvyliktojoje, keturioliktojoje, septynioliktojoje, dvidešimt pirmojoje dalyse, 110 straipsnio ketvirtojoje, aštuntojoje, devintojoje dalyse, 1101 straipsnio septintojoje ir devintojoje dalyse, 1182 straipsnyje, 1281 straipsnyje numatytų pažeidimų;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-756](../../pakeitimai/2017/XIII-704.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18807
 [Nr. XIII-1109](../../pakeitimai/2018/XIII-1109.md), 2018-04-19, paskelbta TAR 2018-04-27, i. k. 2018-06746
 [Nr. XIV-597](../../pakeitimai/2021/XIV-597.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23518
 [Nr. XIV-1369](../../pakeitimai/2022/XIV-1369.md), 2022-06-30, paskelbta TAR 2022-07-11, i. k. 2022-15199
 [Nr. XIV-2788](../../pakeitimai/2024/XIV-2788.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11787
+[Nr. XV-731](../../pakeitimai/2025/XV-731.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23025
 
 8) Valstybinės darbo inspekcijos prie Socialinės apsaugos ir darbo ministerijos įgalioti pareigūnai – dėl šio įstatymo 109 straipsnio 1, 13, 19 dalyse numatytų pažeidimų.
 Straipsnio punkto pakeitimai:
 [Nr. XIII-1109](../../pakeitimai/2018/XIII-1109.md), 2018-04-19, paskelbta TAR 2018-04-27, i. k. 2018-06746
+
+9. Valstybinės maisto ir veterinarijos tarnybos įgalioti pareigūnai – dėl šio Įstatymo 1182 straipsnyje numatytų pažeidimų;
+Papildyta straipsnio dalimi:
+[Nr. XV-731](../../pakeitimai/2025/XV-731.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23025
 
 Teisę tirti juridinių asmenų padarytus pažeidimus, surašyti juridinių asmenų padarytų pažeidimų protokolus ir perduoti bylą dėl ekonominės sankcijos skyrimo nagrinėti šio straipsnio 1 dalies 1 punkte nurodytiems pareigūnams turi:
 
@@ -1618,9 +1628,10 @@ Straipsnio punkto pakeitimai:
 [Nr. XIII-756](../../pakeitimai/2017/XIII-704.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18807
 [Nr. XIII-1109](../../pakeitimai/2018/XIII-1109.md), 2018-04-19, paskelbta TAR 2018-04-27, i. k. 2018-06746
 
-7) vyresnieji valstybiniai aplinkos apsaugos inspektoriai ir valstybiniai aplinkos apsaugos inspektoriai – dėl šio įstatymo 55–58, 581 (dėl dažų, lakų, transporto priemonių pakartotinės apdailos produktų naudojimo Lietuvos Respublikos teritorijoje), 59–128 straipsniuose numatytų pažeidimų;
+7) vyresnieji valstybiniai aplinkos apsaugos inspektoriai ir valstybiniai aplinkos apsaugos inspektoriai – dėl šio Įstatymo 55–58 straipsniuose, 581 straipsnyje (dėl dažų, lakų, transporto priemonių pakartotinės apdailos produktų naudojimo Lietuvos Respublikos teritorijoje), 59–1102 straipsniuose, 1103 straipsnio pirmojoje dalyje, 1104–128 straipsniuose numatytų pažeidimų;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-1369](../../pakeitimai/2022/XIV-1369.md), 2022-06-30, paskelbta TAR 2022-07-11, i. k. 2022-15199
+[Nr. XV-731](../../pakeitimai/2025/XV-731.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23025
 
 8) Valstybinės augalininkystės tarnybos prie Žemės ūkio ministerijos pareigūnai – dėl šio įstatymo 1091 straipsnio 4 dalyje (dėl augalų apsaugos produktų importo į Lietuvos Respublikos teritoriją) ir 7 dalyje (dėl augalų apsaugos produktų tiekimo rinkai) numatytų pažeidimų;
 Papildyta straipsnio punktu:
@@ -1658,7 +1669,9 @@ Konfiskuotas gali būti tik turtas, kuris yra pažeidėjo nuosavybė, išskyrus 
 
 Konfiskuojamas tik tas turtas, kuris buvo pažeidimo įrankis, priemonė, dalykas ar įstatymų uždraustos veikos rezultatas. Šio įstatymo uždraustos veikos rezultatu pripažįstamas tiesiogiai ar netiesiogiai iš jos gautas bet kokio pavidalo turtas. Daiktai, kurių apyvarta uždrausta, konfiskuojami visais atvejais.
 
-Už šio įstatymo 72 straipsnio ketvirtojoje ir devintojoje dalyse, 73 straipsnio ketvirtojoje ir devintojoje dalyse, 78 straipsnio antrojoje, trečiojoje, ketvirtojoje, penktojoje, septintojoje, aštuntojoje, devintojoje, dešimtojoje dalyse, 79 straipsnio antrojoje, trečiojoje, ketvirtojoje, penktojoje, šeštojoje, septintojoje, aštuntojoje, devintojoje, dešimtojoje dalyse, 90 straipsnio antrojoje, trečiojoje, penktojoje, šeštojoje dalyse, 91 straipsnio antrojoje, trečiojoje, ketvirtojoje, šeštojoje, septintojoje, aštuntojoje, devintojoje dalyse, 1101 straipsnio dešimtojoje, vienuoliktojoje, dvyliktojoje dalyse, 117 straipsnio pirmojoje, antrojoje, trečiojoje, ketvirtojoje, penktojoje, šeštojoje, septintojoje, aštuntojoje dalyse, 118 straipsnio pirmojoje, antrojoje, trečiojoje, ketvirtojoje, penktojoje, šeštojoje, septintojoje, aštuntojoje dalyse, 1181 straipsnio šeštojoje dalyje, 1221 straipsnio pirmojoje, antrojoje, trečiojoje, ketvirtojoje, penktojoje, šeštojoje, septintojoje, aštuntojoje, devintojoje, dešimtojoje, vienuoliktojoje, dvyliktojoje dalyse, 1222 straipsnio pirmojoje, antrojoje, trečiojoje, ketvirtojoje, penktojoje, šeštojoje, septintojoje, aštuntojoje, devintojoje, dešimtojoje, vienuoliktojoje, dvyliktojoje, tryliktojoje, keturioliktojoje, penkioliktojoje, šešioliktojoje, septynioliktojoje, aštuonioliktojoje, devynioliktojoje, dvidešimtojoje, dvidešimt trečiojoje, dvidešimt ketvirtojoje, dvidešimt penktojoje, dvidešimt šeštojoje dalyse, 1223 straipsnio pirmojoje, antrojoje, trečiojoje, ketvirtojoje, penktojoje, šeštojoje, septintojoje, aštuntojoje, devintojoje, dešimtojoje, vienuoliktojoje, dvyliktojoje, tryliktojoje, keturioliktojoje, penkioliktojoje, šešioliktojoje, septynioliktojoje, aštuonioliktojoje, devynioliktojoje, dvidešimtojoje dalyse, 1224 straipsnio trečiojoje, ketvirtojoje, penktojoje, šeštojoje dalyse numatytų administracinių nusižengimų padarymą gali būti konfiskuojamas ir ne pažeidėjui nuosavybės teise priklausantis šio straipsnio trečiojoje dalyje nurodytas turtas, kai yra bent viena iš šių sąlygų:
+Už šio įstatymo 72 straipsnio ketvirtojoje ir devintojoje dalyse, 73 straipsnio ketvirtojoje ir devintojoje dalyse, 78 straipsnio antrojoje, trečiojoje, ketvirtojoje, penktojoje, septintojoje, aštuntojoje, devintojoje, dešimtojoje dalyse, 79 straipsnio antrojoje, trečiojoje, ketvirtojoje, penktojoje, šeštojoje, septintojoje, aštuntojoje, devintojoje, dešimtojoje dalyse, 90 straipsnio antrojoje, trečiojoje, penktojoje, šeštojoje dalyse, 91 straipsnio antrojoje, trečiojoje, ketvirtojoje, šeštojoje, septintojoje, aštuntojoje, devintojoje dalyse, 110 straipsnio ketvirtojoje, aštuntojoje, devintojoje dalyse, 1101 straipsnio dešimtojoje, vienuoliktojoje, dvyliktojoje dalyse, 117 straipsnio pirmojoje, antrojoje, trečiojoje, ketvirtojoje, penktojoje, šeštojoje, septintojoje, aštuntojoje dalyse, 118 straipsnio pirmojoje, antrojoje, trečiojoje, ketvirtojoje, penktojoje, šeštojoje, septintojoje, aštuntojoje dalyse, 1181 straipsnio šeštojoje dalyje, 1182 straipsnio penktojoje, šeštojoje dalyse, 1221 straipsnio pirmojoje, antrojoje, trečiojoje, ketvirtojoje, penktojoje, šeštojoje, septintojoje, aštuntojoje, devintojoje, dešimtojoje, vienuoliktojoje, dvyliktojoje dalyse, 1222 straipsnio pirmojoje, antrojoje, trečiojoje, ketvirtojoje, penktojoje, šeštojoje, septintojoje, aštuntojoje, devintojoje, dešimtojoje, vienuoliktojoje, dvyliktojoje, tryliktojoje, keturioliktojoje, penkioliktojoje, šešioliktojoje, septynioliktojoje, aštuonioliktojoje, devynioliktojoje, dvidešimtojoje, dvidešimt trečiojoje, dvidešimt ketvirtojoje, dvidešimt penktojoje, dvidešimt šeštojoje dalyse, 1223 straipsnio pirmojoje, antrojoje, trečiojoje, ketvirtojoje, penktojoje, šeštojoje, septintojoje, aštuntojoje, devintojoje, dešimtojoje, vienuoliktojoje, dvyliktojoje, tryliktojoje, keturioliktojoje, penkioliktojoje, šešioliktojoje, septynioliktojoje, aštuonioliktojoje, devynioliktojoje, dvidešimtojoje dalyse, 1224 straipsnio trečiojoje, ketvirtojoje, penktojoje, šeštojoje dalyse numatytų administracinių nusižengimų padarymą gali būti konfiskuojamas ir ne pažeidėjui nuosavybės teise priklausantis šio straipsnio trečiojoje dalyje nurodytas turtas, kai yra bent viena iš šių sąlygų:
+Straipsnio dalies pakeitimai:
+[Nr. XV-731](../../pakeitimai/2025/XV-731.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23025
 
 1) perleisdamas turtą pažeidėjui ar kitiems asmenims, turto savininkas žinojo arba turėjo ir galėjo žinoti, kad šis turtas bus naudojamas pažeidimui daryti;
 
@@ -1736,18 +1749,14 @@ Nagrinėjant bylas dėl ekonominių sankcijų skyrimo dalyvauja:
 
 47 straipsnis. Rašytinis įspėjimas
 
-Nustačius šio įstatymo 55 straipsnio 7 dalyje, 57 straipsnio 1, 3, 5 dalyse, 581 straipsnio 3 dalyje, 76 straipsnio 1 dalyje, 93 straipsnio 1, 4 dalyse, 931 straipsnio 1 dalyje, 94 straipsnio 1, 2 dalyse, 941 straipsnio 1, 4 dalyse, 107 straipsnio 1, 2 dalyse, 109 straipsnio 3, 4, 6, 9, 10, 11, 12, 13, 15, 19, 20 dalyse, 112 straipsnio 1 dalyje numatytus pažeidimus, juridinis asmuo įspėjamas raštu ir jam nustatomas terminas nustatytiems pažeidimams pašalinti, kuris negali būti trumpesnis kaip 7 kalendorinės dienos ir ilgesnis kaip 30 kalendorinių dienų. Išimtiniais atvejais pagal motyvuotą juridinio asmens prašymą, atsižvelgiant į objektyvias aplinkybes, terminas nustatytam pažeidimui pašalinti gali būti vieną kartą pratęstas, tačiau ne daugiau kaip 15 kalendorinių dienų.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-2795](../../pakeitimai/2020/XIII-2795.md), 2020-01-28, paskelbta TAR 2020-02-07, i. k. 2020-02846
-[Nr. XIV-597](../../pakeitimai/2021/XIV-597.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23518
-[Nr. XIV-1369](../../pakeitimai/2022/XIV-1369.md), 2022-06-30, paskelbta TAR 2022-07-11, i. k. 2022-15199
-[Nr. XIV-2788](../../pakeitimai/2024/XIV-2788.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11787
-[Nr. XIV-2507](../../pakeitimai/2024/XIV-2507.md), 2024-03-21, paskelbta TAR 2024-03-27, i. k. 2024-05468
-[Nr. XV-447](../../pakeitimai/2025/XV-447.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16800
+Nustačius šio įstatymo 55 straipsnio septintojoje dalyje, 57 straipsnio pirmojoje, trečiojoje, penktojoje dalyse, 581 straipsnio trečiojoje dalyje, 76 straipsnio pirmojoje dalyje, 93 straipsnio pirmojoje, ketvirtojoje dalyse, 931 straipsnio pirmojoje dalyje, 94 straipsnio pirmojoje, antrojoje dalyse, 941 straipsnio pirmojoje, ketvirtojoje dalyse, 107 straipsnio pirmojoje, antrojoje dalyse, 109 straipsnio trečiojoje, ketvirtojoje, šeštojoje, devintojoje, dešimtojoje, vienuoliktojoje, dvyliktojoje, tryliktojoje, penkioliktojoje, devynioliktojoje, dvidešimtojoje dalyse, 112 straipsnio pirmojoje dalyje, 1182 straipsnio pirmojoje, trečiojoje dalyse numatytus pažeidimus, juridinis asmuo įspėjamas raštu ir jam nustatomas terminas nustatytiems pažeidimams pašalinti, kuris negali būti trumpesnis kaip 7 kalendorinės dienos ir ilgesnis kaip 30 kalendorinių dienų. Išimtiniais atvejais pagal motyvuotą juridinio asmens prašymą, atsižvelgiant į objektyvias aplinkybes, terminas nustatytam pažeidimui pašalinti gali būti vieną kartą pratęstas, tačiau ne daugiau kaip 15 kalendorinių dienų.
 
-Kai šio straipsnio 1 dalyje nurodytuose straipsniuose numatyti pažeidimai nustatomi juridinio asmens įgalioto atstovo akivaizdoje, šio straipsnio 1 dalyje nurodytas įspėjimas įteikiamas jam pasirašytinai, kitais atvejais – siunčiamas registruotu laišku Juridinių asmenų registre nurodytu buveinės adresu, išskyrus atvejus, kai juridinis asmuo nurodo kitą korespondencijos įteikimo adresą, arba elektroniniu paštu Juridinių asmenų registre nurodytu elektroninių siuntų pristatymo adresu.
+Kai šio straipsnio pirmojoje dalyje nurodytuose straipsniuose numatyti pažeidimai nustatomi juridinio asmens įgalioto atstovo akivaizdoje, šio straipsnio pirmojoje dalyje nurodytas įspėjimas įteikiamas jam pasirašytinai, kitais atvejais – siunčiamas registruotu laišku Juridinių asmenų registre nurodytu buveinės adresu, išskyrus atvejus, kai juridinis asmuo nurodo kitą korespondencijos įteikimo adresą, arba elektroniniu paštu Juridinių asmenų registre nurodytu elektroninių siuntų pristatymo adresu.
 
-Jeigu per šio straipsnio 1 dalyje nustatytą terminą pažeidimas nepašalinamas, pradedama bylos dėl ekonominės sankcijos skyrimo teisena.
+Jeigu per šio straipsnio pirmojoje dalyje nustatytą terminą pažeidimas nepašalinamas, pradedama bylos dėl ekonominės sankcijos skyrimo teisena.
+
+Straipsnio pakeitimai:
+[Nr. XV-731](../../pakeitimai/2025/XV-731.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23025
 
 48 straipsnis. Bylos dėl ekonominės sankcijos skyrimo nagrinėjimas
 
@@ -1821,7 +1830,9 @@ Pareigūnas priima nutarimą dėl ekonominės sankcijos peržiūrėjimo per 20 k
 
 51 straipsnis. Ekonominės sankcijos skyrimas juridiniam asmeniui
 
-Skiriant juridiniam asmeniui ekonominę sankciją, atsižvelgiama į padaryto teisės pažeidimo pobūdį, juridinio asmens atsakomybę lengvinančias ar sunkinančias aplinkybes.
+Skiriant juridiniam asmeniui ekonominę sankciją atsižvelgiama į padaryto teisės pažeidimo pobūdį, juridinio asmens atsakomybę lengvinančias ar sunkinančias aplinkybes. Skiriant juridiniam asmeniui ekonominę sankciją taip pat atsižvelgiama į kitas reikšmingas aplinkybes, nurodytas Europos Sąjungos teisės aktuose, reglamentuojančiuose aplinkos apsaugą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-731](../../pakeitimai/2025/XV-731.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23025
 
 Atsakomybę lengvinančiomis aplinkybėmis laikoma tai, kad padaręs pažeidimą juridinis asmuo savo noru ėmėsi visų būtinų veiksmų, siekdamas užkirsti kelią žalingiems pažeidimo padariniams arba juos sumažinti ir likviduoti, atlygino padarytą žalą (nuostolius) aplinkai ir kitiems asmenims, padėjo tyrimo metu.
 
@@ -2905,7 +2916,9 @@ Straipsnio pakeitimai:
 
 952 straipsnis. Juridinių asmenų atsakomybė už transporto priemonių techninės priežiūros, remonto, techninės pagalbos ir perdirbimo reikalavimų nevykdymą
 
-Transporto priemonių techninės priežiūros, remonto, techninės pagalbos ir perdirbimo reikalavimų pažeidimai, nenumatyti šio įstatymo 59, 60, 61, 62, 63, 78, 79, 84, 85, 90, 91, 93 straipsniuose, 94 straipsnio pirmojoje, antrojoje, ketvirtojoje dalyse ir 110 straipsnio pirmojoje, antrojoje, penktojoje, aštuntojoje, devintojoje dalyse, užtraukia baudą nuo devynių šimtų iki vieno tūkstančio devynių šimtų eurų.
+Transporto priemonių techninės priežiūros, remonto, techninės pagalbos ir perdirbimo reikalavimų pažeidimai, nenumatyti šio įstatymo 59, 60, 61, 62, 63, 78, 79, 84, 85, 90, 91, 93 straipsniuose, 94 straipsnio pirmojoje, antrojoje, ketvirtojoje dalyse ir 1101 straipsnio pirmojoje, antrojoje, penktojoje, aštuntojoje, devintojoje dalyse, užtraukia baudą nuo devynių šimtų iki vieno tūkstančio devynių šimtų eurų.
+Straipsnio dalies pakeitimai:
+[Nr. XV-731](../../pakeitimai/2025/XV-731.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23025
 
 Šio straipsnio pirmojoje dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo vieno tūkstančio devynių šimtų iki trijų tūkstančių aštuonių šimtų eurų.
 
@@ -3215,7 +3228,9 @@ Straipsnio pakeitimai:
 
 1091 straipsnis. Juridinių asmenų atsakomybė už Reglamente (ES) 2017/852 nustatytų reikalavimų pažeidimą
 
-Reglamente (ES) 2017/852 nustatyto draudimo eksportuoti gyvsidabrį, gyvsidabrio junginius ir mišinius, nurodytus šio reglamento I priede, nesilaikymas užtraukia baudą nuo šešių tūkstančių iki dešimt tūkstančių eurų.
+Reglamente (ES) 2017/852 nustatytų dantų amalgamos gamybos, importo, eksporto draudimo reikalavimų pažeidimas užtraukia baudą nuo šešių šimtų iki vieno tūkstančio dviejų šimtų eurų.
+Straipsnio dalies pakeitimai:
+[Nr. XV-731](../../pakeitimai/2025/XV-731.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23025
 
 Gyvsidabrio ir gyvsidabrio mišinių, nurodytų Reglamento (ES) 2017/852 I priede, importas pažeidžiant nustatytus reikalavimus užtraukia baudą nuo šešių šimtų iki vieno tūkstančio dviejų šimtų eurų.
 
@@ -3234,33 +3249,32 @@ Reglamente (ES) 2017/852 nustatyto reikalavimo odontologinės priežiūros (paga
 Papildyta straipsniu:
 [Nr. XIII-1109](../../pakeitimai/2018/XIII-1109.md), 2018-04-19, paskelbta TAR 2018-04-27, i. k. 2018-06746
 
-110 straipsnis. Juridinių asmenų atsakomybė už ozono sluoksnį ardančių medžiagų, įrangos ir produktų, kuriuose yra šių medžiagų arba kurių veikla nuo jų priklauso, tvarkymo reikalavimų pažeidimą
+110 straipsnis. Juridinių asmenų atsakomybė už ozono sluoksnį ardančių medžiagų ir (arba) produktų ir įrangos, kuriuose yra šių medžiagų arba kurių veikimas nuo jų priklauso, įtrauktų į Reglamento (ES) 2024/590 taikymo sritį, tvarkymo reikalavimų pažeidimą
 
-Reikalavimo, kad įrangos ir produktų, kuriuose yra ozono sluoksnį ardančių medžiagų, montavimo, techninės priežiūros, remonto, tikrinimo dėl ozono sluoksnį ardančių medžiagų nuotėkio ir (ar) išmontavimo darbus atliktų teisės aktų nustatytą kvalifikaciją turintis asmuo, neužtikrinimas užtraukia baudą nuo šešių šimtų iki vieno tūkstančio dviejų šimtų eurų.
+Reglamento (ES) 2024/590 8 straipsnio 5 dalyje, 15 straipsnio 3, 4 ir 6 dalyse, 20 straipsnio 3, 4 dalyse ir 21 straipsnio 5 dalyje nustatytų informacijos, duomenų, dokumentų saugojimo mažiausiai penkerius metus ir pateikimo Europos Komisijai ar Vyriausybės įgaliotoms institucijoms, joms paprašius, pažeidimas užtraukia baudą nuo vieno tūkstančio iki dviejų tūkstančių eurų.
 
-Reikalavimų nustatyta tvarka tikrinti dėl galimo nuotėkio įrangą, kurioje yra ozono sluoksnį ardančių medžiagų, pažeidimas arba šios įrangos, turinčios gedimų, dėl kurių ozono sluoksnį ardančios medžiagos patenka arba gali patekti į aplinką, eksploatavimas užtraukia baudą nuo šešių šimtų iki vieno tūkstančio dviejų šimtų eurų.
+Duomenų apie gaminamas, importuojamas, eksportuojamas, sunaikinamas, naudojamas ozono sluoksnį ardančias medžiagas, būtiniausius halonų naudojimo atvejus, ozono sluoksnį ardančių medžiagų turinčią įrangą nepateikimas Europos Komisijai ar aplinkos ministro įgaliotai institucijai, šių duomenų nuslėpimas ir (arba) iškraipymas užtraukia baudą nuo vieno tūkstančio iki dviejų tūkstančių eurų.
 
-Teisės aktų nustatytų įrangos, kurioje yra ozono sluoksnį ardančių medžiagų, ženklinimo reikalavimų, duomenų apie ozono sluoksnį ardančių medžiagų iš įrangos surinkimą, naudojimą įrangai papildyti, kitos nustatytos informacijos apie įrangos eksploatavimą tvarkymo ir saugojimo reikalavimų ir (arba) reikalavimo užtikrinti, kad prie įrangos būtų saugaus eksploatavimo ir priežiūros instrukcija ir (arba) kad būtų laikomasi šios instrukcijos, pažeidimas užtraukia baudą nuo trijų šimtų iki šešių šimtų eurų.
+Talpyklų, kuriose yra ozono sluoksnį ardančių medžiagų, skirtų naudoti Reglamento (ES) 2024/590 6, 7, 8 ir 12 straipsniuose nurodytoms reikmėms, ženklinimo reikalavimų pažeidimas užtraukia baudą nuo vieno tūkstančio iki dviejų tūkstančių eurų.
 
-Reikalavimų nustatyta tvarka surinkti ozono sluoksnį ardančias medžiagas iš įrangos, kurioje yra šių medžiagų, techninės priežiūros, remonto metu arba prieš įrangą išmontuojant ir pašalinant pažeidimas užtraukia baudą nuo aštuonių šimtų penkiasdešimt iki vieno tūkstančio septynių šimtų eurų.
+Pakartotinai neužpildomų ozono sluoksnį ardančių medžiagų talpyklų, kurios yra tuščios arba visiškai ar iš dalies užpildytos, importas, pateikimas rinkai, vėlesnis tiekimas ar teikimas kitam asmeniui Europos Sąjungoje už atlygį arba neatlygintinai, naudojimas ar eksportas užtraukia baudą nuo dviejų tūkstančių iki aštuonių tūkstančių eurų.
 
-Ozono sluoksnį ardančių medžiagų arba įrangos ir produktų, kuriuose yra šių medžiagų, naikinimo reikalavimų pažeidimas užtraukia baudą nuo vieno tūkstančio dviejų šimtų iki dviejų tūkstančių trijų šimtų eurų.
+Reglamento (ES) 2024/590 8 straipsnio 1 ir 6 dalyse nurodytų ozono sluoksnį ardančių medžiagų, skirtų svarbiausioms laboratorijų ir analizės reikmėms, gamybos, pateikimo rinkai ir vėlesnio tiekimo arba teikimo kitam asmeniui Europos Sąjungoje už atlygį arba neatlygintinai ar naudojimo sąlygų pažeidimas užtraukia baudą nuo dviejų tūkstančių iki aštuonių tūkstančių eurų.
 
-Reikalavimų imtis teisės aktų nustatytų priemonių išvengti ozono sluoksnį ardančių medžiagų nuotėkio iš nenaudojamos įrangos pažeidimas ir (arba) nusidėvėjusios, netinkamos naudoti ir (arba) nereikalingos įrangos išmontavimas arba tokios įrangos atliekų apdorojimas pažeidžiant ozono sluoksnį ardančių medžiagų išmetimo į aplinką prevencijos ir mažinimo reikalavimus užtraukia baudą nuo šešių šimtų iki vieno tūkstančio dviejų šimtų eurų.
+Reglamento (ES) 2024/590 9 straipsnio 1 ir 2 dalyse nustatytų halonų, naudojamų būtiniausioms reikmėms, saugojimo reikalavimų pažeidimas, priešgaisrinių sistemų ir gesintuvų, kuriuose yra halonų, naudojamų būtiniausioms reikmėms arba kurių veikimas nuo jų priklauso, eksploatacijos nutraukimo ar halonų surinkimo reikalavimų pažeidimas užtraukia baudą nuo dviejų tūkstančių iki aštuonių tūkstančių eurų.
 
-Šio straipsnio 6 dalyje numatytas pažeidimas, jeigu dėl to į aplinką buvo išmesta ozono sluoksnį ardančių medžiagų, užtraukia baudą nuo aštuonių šimtų penkiasdešimt iki vieno tūkstančio septynių šimtų eurų.
+Ozono sluoksnį ardančių medžiagų išleidimas į atmosferą, ozono sluoksnį ardančių medžiagų nuotėkio prevencijos reikalavimų pažeidimas, reikalavimų tikrinti ozono sluoksnį ardančių medžiagų turinčią įrangą dėl galimo nuotėkio pažeidimas arba įrangos, turinčios gedimų, dėl kurių ozono sluoksnį ardančios medžiagos patenka ar gali patekti į atmosferą, eksploatavimas, ozono sluoksnį ardančių medžiagų surinkimo iš jų turinčių produktų ir įrangos reikalavimų pažeidimas, produktų ir įrangos, kuriuose yra ozono sluoksnį ardančių medžiagų arba kurių veikimas nuo jų priklauso, eksploatacijos nutraukimo reikalavimų pažeidimas, reikalavimų surinkti ozono sluoksnį ardančias medžiagas iš statybinių medžiagų putų pažeidimas, ozono sluoksnį ardančių medžiagų ir (arba) produktų ir įrangos, kuriuose yra šių medžiagų, naikinimo reikalavimų pažeidimas užtraukia baudą nuo dviejų tūkstančių iki aštuonių tūkstančių eurų.
 
-Įrangos ir produktų, kuriuose yra chlorfluorangliavandenilių, halonų, tetrachlormetano, 1,1,1-trichloretano, hidrobromfluorangliavandenilių, bromchlormetano, metilbromido ar šių medžiagų turinčių mišinių, arba įrangos ir produktų, kurių veikimas priklauso nuo šių medžiagų, importas, tiekimas rinkai, eksportas ir (arba) eksploatavimas (išskyrus šio straipsnio 1, 2, 3, 4, 6 ir 7 dalyse nurodytas veikas) pažeidžiant teisės aktuose nustatytus reikalavimus užtraukia baudą nuo vieno tūkstančio keturių šimtų iki trijų tūkstančių eurų.
+Ozono sluoksnį ardančių medžiagų ir (arba) produktų ir įrangos, kuriuose yra šių medžiagų arba kurių veikimas nuo jų priklauso, įtrauktų į Reglamento (ES) 2024/590 taikymo sritį, gamybos, importo, eksporto, pateikimo rinkai, vėlesnio tiekimo ar teikimo kitam asmeniui Europos Sąjungoje už atlygį arba neatlygintinai ar naudojimo reikalavimų pažeidimas užtraukia baudą, nuo penkių iki aštuonių kartų didesnę už ozono sluoksnį ardančių medžiagų ir (arba) produktų ir įrangos, kuriuose yra šių medžiagų arba kurių veikimas nuo jų priklauso, rinkos vertę, apskaičiuotą pagal jų piniginę vertę pažeidimo padarymo metu.
 
-Įrangos ir produktų, kuriuose yra hidrochlorfluorangliavandenilių ar šių medžiagų turinčių mišinių, arba įrangos ir produktų, kurių veikimas priklauso nuo šių medžiagų, importas, tiekimas rinkai, eksportas ir (arba) eksploatavimas (išskyrus šio straipsnio 1, 2, 3, 4, 6 ir 7 dalyse nurodytas veikas) pažeidžiant teisės aktuose nustatytus reikalavimus užtraukia baudą nuo aštuonių šimtų penkiasdešimt iki vieno tūkstančio septynių šimtų eurų.
+Šio straipsnio aštuntojoje dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą, nuo aštuonių iki dešimties kartų didesnę už ozono sluoksnį ardančių medžiagų ir (arba) produktų ir įrangos, kuriuose yra šių medžiagų arba kurių veikimas nuo jų priklauso, rinkos vertę, apskaičiuotą pagal jų piniginę vertę pažeidimo padarymo metu.
 
-Informacijos apie ozono sluoksnį ardančių medžiagų, įrangos ir produktų, kuriuose yra šių medžiagų arba kurių veikimas priklauso nuo šių medžiagų, importą, eksportą, įvežimą į Lietuvos Respublikos teritoriją, išvežimą iš Lietuvos Respublikos teritorijos, sunaikinimą, apie ozono sluoksnį ardančių medžiagų naudojimą, surinkimą iš įrangos ar produktų, recirkuliaciją, regeneraciją, apie eksploatuojamą ar disponuojamą įrangą, įrangos pirkimą, pardavimą, kitokį perleidimą kitai įmonei, ozono sluoksnį ardančių medžiagų įrangoje keitimą kitomis medžiagomis, įrangos išmontavimą nepateikimas Europos Sąjungos ir (arba) Lietuvos Respublikos institucijoms teisės aktų nustatyta tvarka, šios informacijos nuslėpimas ir (arba) iškraipymas užtraukia baudą nuo trijų šimtų iki vieno tūkstančio dviejų šimtų eurų.
+Už šio straipsnio aštuntojoje ir devintojoje dalyse numatytus pažeidimus skiriamas laikinas (iki vienų metų) draudimas naudoti, gaminti, importuoti, eksportuoti arba pateikti rinkai ozono sluoksnį ardančias medžiagas ir (arba) produktus ir įrangą, kuriuose yra šių medžiagų arba kurių veikimas nuo jų priklauso.
 
-Ozono sluoksnį ardančių medžiagų etiketėje teisės aktų nustatytų papildomos informacijos pateikimo reikalavimų pažeidimas užtraukia baudą nuo trijų šimtų iki aštuonių šimtų penkiasdešimt eurų.
+Už šio straipsnio ketvirtojoje, aštuntojoje ir devintojoje dalyse numatytus pažeidimus skiriamas pažeidimo padarymo įrankių ir priemonių, ozono sluoksnį ardančių medžiagų ir (arba) produktų ir įrangos, kuriuose yra šių medžiagų arba kurių veikimas nuo jų priklauso, pakartotinai neužpildomų ozono sluoksnį ardančių medžiagų talpyklų, kurios yra tuščios arba visiškai ar iš dalies užpildytos, ir už neteisėtą veiklą gautų pajamų konfiskavimas.
 
-Halonų saugojimas, kai įmonė neatitinka halonus saugojančiai įmonei teisės aktų nustatytų reikalavimų, užtraukia baudą nuo aštuonių šimtų penkiasdešimt iki vieno tūkstančio septynių šimtų eurų.
-
-Ozono sluoksnį ardančių medžiagų naudojimas laboratorijos ir analizės reikmėms neužsiregistravus teisės aktų nustatyta tvarka užtraukia baudą nuo šešių šimtų iki vieno tūkstančio dviejų šimtų eurų.
+Straipsnio pakeitimai:
+[Nr. XV-731](../../pakeitimai/2025/XV-731.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23025
 
 1101 straipsnis. Juridinių asmenų atsakomybė už fluorintų šiltnamio efektą sukeliančių dujų ir jų mišinių, jų turinčių gaminių ir įrangos tvarkymo reikalavimų pažeidimą
 
@@ -3292,6 +3306,33 @@ Už šio straipsnio dešimtojoje, vienuoliktojoje ir dvyliktojoje dalyse numatyt
 
 Papildyta straipsniu:
 [Nr. XIV-2788](../../pakeitimai/2024/XIV-2788.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11787
+
+1102 straipsnis. Juridinių asmenų atsakomybė už Reglamente (ES) 2023/956 nustatytų pasienio anglies dioksido korekcinio mechanizmo pereinamojo laikotarpio reikalavimų pažeidimą
+
+Reglamento (ES) 2023/956 32 straipsnyje nustatytos pasienio anglies dioksido korekcinio mechanizmo (toliau – PADKM) ataskaitos nepateikimas laiku arba neteisingos ar neišsamios ataskaitos pateikimas užtraukia baudą nuo dešimt iki penkiasdešimt eurų už kiekvieną nepraneštą išmetamo šiltnamio efektą sukeliančių dujų ekvivalento toną pagal Įgyvendinimo reglamento (ES) 2023/1773 16 straipsnio 2 dalį.
+
+Reglamento (ES) 2023/956 32 straipsnyje nustatytos PADKM ataskaitos nepateikimas ilgiau kaip 6 mėnesius arba daugiau kaip dviejų iš eilės einančių neteisingų ar neišsamių PADKM ataskaitų pateikimas užtraukia baudą nuo penkiasdešimt iki devyniasdešimt eurų už kiekvieną nepraneštą išmetamo šiltnamio efektą sukeliančių dujų ekvivalento toną pagal Įgyvendinimo reglamento (ES) 2023/1773 16 straipsnio 4 dalį.
+
+Papildyta straipsniu:
+[Nr. XV-731](../../pakeitimai/2025/XV-731.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23025
+
+1103 straipsnis. Juridinių asmenų atsakomybė už Reglamente (ES) 2023/956 nustatytų pasienio anglies dioksido korekcinio mechanizmo reikalavimų pažeidimą
+
+Įgaliotojo PADKM deklaranto PADKM sertifikatų, atitinkančių per praėjusius kalendorinius metus importuotų prekių būdingą išmestą  šiltnamio efektą sukeliančių dujų kiekį, neatsisakymas laiku užtraukia vieno šimto eurų baudą už kiekvieną neatsisakytą PADKM sertifikatą.
+
+Prekių įvežimas į Europos Sąjungos muitų teritoriją asmens, kuris nėra įgaliotasis PADKM deklarantas, nesilaikant Reglamento (ES) 2023/956 reikalavimų užtraukia baudą nuo trijų šimtų iki penkių šimtų eurų baudą, taikomą už kiekvieną neatsisakytą šio straipsnio pirmojoje dalyje nurodytą PADKM sertifikatą.
+
+Papildyta straipsniu:
+[Nr. XV-731](../../pakeitimai/2025/XV-731.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23025
+
+1104 straipsnis. Juridinių asmenų atsakomybė už Reglamente (ES) 2023/1805  nustatytų laive sunaudojamai energijai tenkančios taršos šiltnamio efektą sukeliančiomis dujomis kiekio reikalavimų pažeidimą
+
+Reglamento (ES) 2023/1805 24 straipsnyje nustatyto reikalavimo laivybos bendrovei priklausančiame laive turėti galiojantį „FuelEU“ atitikties patvirtinimo dokumentą nevykdymas užtraukia baudą nuo trijų šimtų iki penkių šimtų šešiasdešimt eurų.
+
+Reglamento (ES) 2023/1805 23 straipsnio 2 ir 3 dalyse nustatyto reikalavimo laivybos bendrovei sumokėti „FuelEU“ baudą nevykdymas užtraukia baudą nuo vieno tūkstančio iki trijų tūkstančių eurų.
+
+Papildyta straipsniu:
+[Nr. XV-731](../../pakeitimai/2025/XV-731.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23025
 
 111 straipsnis. Juridinių asmenų atsakomybė už žemės gelmių išteklių, ertmių ir (arba) grunto naudojimo reikalavimų pažeidimus
 
@@ -3681,7 +3722,9 @@ Papildyta straipsniu:
 
 1224 straipsnis. Juridinių asmenų atsakomybė už neteisėtą invazinių rūšių naudojimą ir valdymo priemonių nevykdymą
 
-Invazinių rūšių naikinimo, izoliavimo ar gausos reguliavimo priemonių naudojimas pažeidžiant invazinių rūšių naudojimą, valdymą, gausos reguliavimą ir plitimo prevenciją reglamentuojančius teisės aktus ar Reglamentą (ES) 1143/2014 po rašytinio įspėjimo užtraukia baudą nuo dviejų šimtų iki dviejų tūkstančių penkių šimtų eurų.
+Invazinių rūšių naikinimo, plitimo prevencijos, valdymo priemonių neįgyvendinimas arba įgyvendinimas pažeidžiant invazinių rūšių naudojimą, valdymą, gausos reguliavimą ir plitimo prevenciją reglamentuojančius teisės aktus ar Reglamentą (ES) 1143/2014 po rašytinio įspėjimo, užtraukia baudą nuo dviejų šimtų iki dviejų tūkstančių penkių šimtų eurų.
+Straipsnio dalies pakeitimai:
+[Nr. XV-731](../../pakeitimai/2025/XV-731.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23025
 
 Šio straipsnio pirmojoje dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo penkių šimtų iki penkių tūkstančių penkių šimtų eurų.
 
@@ -3850,6 +3893,19 @@ Tvenkinio ar patvenkto ežero naudojimas neturint teisės aktų nustatyta tvarka
 Straipsnio pakeitimai:
 [Nr. XIII-3194](../../pakeitimai/2020/XIII-3194.md), 2020-06-26, paskelbta TAR 2020-07-09, i. k. 2020-15387
 
+1251 straipsnis. Juridinių asmenų atsakomybė už aplinkosauginių reikalavimų paviršinių vandens telkinių dugno valymo ir gilinimo darbams vykdyti vidaus vandenų keliuose, uostuose ir prieplaukose pažeidimus
+
+Aplinkosauginių reikalavimų paviršinių vandens telkinių dugno valymo ir gilinimo darbams vykdyti vidaus vandenų keliuose, uostuose ir prieplaukose pažeidimai užtraukia baudą nuo penkių tūkstančių iki dešimt tūkstančių eurų.
+
+Šio straipsnio pirmojoje dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo dešimt tūkstančių iki penkiolikos tūkstančių eurų.
+
+Valymo ir (ar) gilinimo darbų vykdymas vidaus vandenų keliuose, uostuose ir prieplaukose neatlikus planuojamos ūkinės veiklos atrankos dėl poveikio aplinkai vertinimo ir (ar) poveikio aplinkai vertinimo procedūrų, kai pagal Lietuvos Respublikos planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymo nuostatas tokios procedūros yra privalomos, užtraukia baudą nuo keturių tūkstančių iki šešių tūkstančių eurų.
+
+Šio straipsnio trečiojoje dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo septynių tūkstančių iki dešimt tūkstančių eurų.
+
+Papildyta straipsniu:
+[Nr. XV-731](../../pakeitimai/2025/XV-731.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23025
+
 126 straipsnis. Juridinių asmenų atsakomybė už privalomojo nurodymo neįvykdymą
 
 Neįvykdymas laiku reikalavimų, nustatytų aplinkos apsaugos valstybinės kontrolės pareigūno duotame privalomajame nurodyme, kuris buvo duotas iškilus grėsmei, kad bus padarytas aplinkos apsaugą ir gamtos išteklių naudojimą reglamentuojančių įstatymų ar kitų teisės aktų reikalavimų pažeidimas, arba neįvykdymas laiku reikalavimų, nustatytų aplinkos apsaugos valstybinės kontrolės pareigūno duotame privalomajame nurodyme, kuris buvo duotas, kai dėl padaryto teisės aktų pažeidimo gali kilti žala aplinkai ir siekiama tokio pažeidimo ir (arba) žalos aplinkai išvengti ar ją sumažinti, užtraukia baudą nuo šešių šimtų iki vieno tūkstančio keturių šimtų eurų.
@@ -4013,7 +4069,9 @@ Punkto numeracijos pakeitimas:
 Punkto numeracijos pakeitimas:
 [Nr. XIV-2788](../../pakeitimai/2024/XIV-2788.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11787
 
-13. 2017 m. gegužės 17 d. Europos Parlamento ir Tarybos reglamentas (ES) 2017/852 dėl gyvsidabrio, kuriuo panaikinamas Reglamentas (EB) Nr. 1102/2008.
+13. 2017 m. gegužės 17 d. Europos Parlamento ir Tarybos reglamentas (ES) 2017/852 dėl gyvsidabrio, kuriuo panaikinamas Reglamentas (EB) Nr. 1102/2008, su paskutiniais pakeitimais, padarytais 2024 m. birželio 13 d. Europos Parlamento ir Tarybos reglamentu (ES) 2024/1849.
+Punkto pakeitimai:
+[Nr. XV-731](../../pakeitimai/2025/XV-731.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23025
 Punkto numeracijos pakeitimas:
 [Nr. XIV-2788](../../pakeitimai/2024/XIV-2788.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11787
 
@@ -4029,9 +4087,33 @@ Punkto numeracijos pakeitimas:
 Punkto numeracijos pakeitimas:
 [Nr. XIV-2788](../../pakeitimai/2024/XIV-2788.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11787
 
+161. 2023 m. gegužės 10 d. Europos Parlamento ir Tarybos reglamentas (ES) 2023/956, kuriuo nustatomas pasienio anglies dioksido korekcinis mechanizmas.
+Papildyta straipsnio dalimi:
+[Nr. XV-731](../../pakeitimai/2025/XV-731.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23025
+
+162. 2023 m. gegužės 31 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 2023/1115 dėl tam tikrų su miškų naikinimu ir alinimu siejamų biržos prekių ir produktų tiekimo Sąjungos rinkai ir jų eksporto iš Sąjungos, kuriuo panaikinimas Reglamentas (ES) Nr. 995/2010, su paskutiniais pakeitimais, padarytais 2024 m. gruodžio 19 d. Europos Parlamento ir Tarybos reglamentu (ES) 2024/3234.
+Papildyta straipsnio dalimi:
+[Nr. XV-731](../../pakeitimai/2025/XV-731.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23025
+
+163. 2023 m. rugpjūčio 17 d. Komisijos įgyvendinimo reglamentas (ES) 2023/1773, kuriuo nustatomos Europos Parlamento ir Tarybos reglamento (ES) 2023/956 taikymo taisyklės, pagal kurias pereinamuoju laikotarpiu vykdoma pareiga teikti pasienio anglies dioksido korekcinio mechanizmo ataskaitas.“
+Papildyta straipsnio dalimi:
+[Nr. XV-731](../../pakeitimai/2025/XV-731.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23025
+
+164. 2023 m. rugsėjo 13 d.  Europos Parlamento ir Tarybos reglamentas (ES) 2023/1805 dėl atsinaujinančiųjų energijos išteklių ir mažo anglies dioksido pėdsako kuro naudojimo jūrų transporto sektoriuje, kuriuo iš dalies keičiama Direktyva 2009/16/EB.
+Papildyta straipsnio dalimi:
+[Nr. XV-731](../../pakeitimai/2025/XV-731.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23025
+
 17. 2024 m. vasario 7 d. Europos Parlamento ir Tarybos reglamentas (ES) 2024/573 dėl fluorintų šiltnamio efektą sukeliančių dujų, kuriuo iš dalies keičiama Direktyva (ES) 2019/1937 ir panaikinamas Reglamentas (ES) Nr. 517/2014.
 Papildyta punktu:
 [Nr. XIV-2788](../../pakeitimai/2024/XIV-2788.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11787
+
+18. 2024 m. vasario 7 d. Europos Parlamento ir Tarybos reglamentas (ES) 2024/590 dėl ozono sluoksnį ardančių medžiagų, kuriuo panaikinamas Reglamentas (EB) Nr. 1005/2009.
+Papildyta straipsnio dalimi:
+[Nr. XV-731](../../pakeitimai/2025/XV-731.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23025
+
+19. 2024 m. gruodžio 19 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 2024/3234,  kuriuo iš dalies keičiamas Reglamentas (ES) 2023/1115, kiek tai susiję su nuostatomis dėl taikymo pradžios datos.
+Papildyta straipsnio dalimi:
+[Nr. XV-731](../../pakeitimai/2025/XV-731.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23025
 
 Įstatymas papildytas priedu:
 [Nr. X-147](../../pakeitimai/2005/X-147.md), 2005-03-24, Žin., 2005, Nr. 47-1558 (2005-04-12)
@@ -4308,3 +4390,8 @@ Lietuvos Respublikos aplinkos apsaugos įstatymo Nr. I-2223 15, 19, 19-1, 19-2, 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-447](../../pakeitimai/2025/XV-447.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16800
 Lietuvos Respublikos aplinkos apsaugos įstatymo Nr. I-2223 47, 84, 85, 94, 95, 98, 99, 100, 101, 102, 105 ir 107 straipsnių pakeitimo ir Įstatymo papildymo 102-2 ir 102-3 straipsniais įstatymas
+
+38.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-731](../../pakeitimai/2025/XV-731.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23025
+Lietuvos Respublikos aplinkos apsaugos įstatymo Nr. I-2223 1, 37, 40-1, 47, 51, 87, 95-2, 109-1, 110, 122-4 straipsnių ir priedo pakeitimo, Įstatymo papildymo 110-2, 110-3, 110-4, 118-2, 125-1 straipsniais  ir 110-2 straipsnio pripažinimo netekusiu galios įstatymas
