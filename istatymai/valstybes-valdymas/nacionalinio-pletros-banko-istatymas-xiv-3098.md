@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: TAR 2024-11-19, i. k. 2024-20118
+
 LIETUVOS RESPUBLIKOS
 NACIONALINIO PLĖTROS BANKO
 ĮSTATYMAS
@@ -8,11 +10,12 @@ Vilnius
 I SKYRIUS
 bendrosios nuostatos
 
-1 straipsnis. Įstatymo tikslas ir paskirtis
+1 straipsnis. Įstatymo paskirtis
 
-1. Šio įstatymo tikslas – užtikrinti efektyvų investavimą srityse, kuriose finansavimas rinkos sąlygomis yra nepakankamas ir (ar) neoptimalus, ir skatinti finansiškai gyvybingas investicijas.
+Šis įstatymas nustato nacionalinio plėtros banko (toliau – NPB) statusą, valdymą, veiklą, priežiūrą ir atsakomybę už veiklos reikalavimų pažeidimus.
 
-2. Šis įstatymas reglamentuoja Lietuvos Respublikos nacionalinio plėtros banko (toliau – NPB) paskyrimą, veiklą, valdymą, finansavimą ir priežiūrą bei atsakomybę už veiklos reikalavimų pažeidimus.
+Straipsnio pakeitimai:
+[Nr. XV-485](../../pakeitimai/2025/XV-485.md), 2025-10-16, paskelbta TAR 2025-10-21, i. k. 2025-17505
 
 2 straipsnis. Pagrindinės šio įstatymo sąvokos
 
@@ -24,9 +27,13 @@ bendrosios nuostatos
 
 4. Priežiūros institucija – Lietuvos bankas, šio ir kitų įstatymų nustatyta tvarka atliekantis nacionalinių plėtros bankų, įrašytų į Nacionalinių plėtros bankų sąrašą, priežiūrą.
 
-5. Skatinamoji finansinė priemonė – valstybės ir savivaldybių biudžetų, Europos Sąjungos, tarptautinių finansų institucijų ir (ar) kitomis lėšomis įgyvendinama paskolų, garantijų, rizikos kapitalo investicijų arba kita finansinė priemonė, kuriai finansuoti ir (ar) įgyvendinti skirtos lėšos (ar jų dalis) grįžta ir pakartotinai naudojamos tiems patiems šios priemonės kūrimo metu nustatytiems tikslams pasiekti arba skatinamojo finansavimo veiklai kitose srityse vykdyti.
+5. Skatinamoji finansinė priemonė – valstybės ir savivaldybių biudžetų, Europos Sąjungos, tarptautinių finansų institucijų ir (ar) kitomis lėšomis įgyvendinama paskolų, garantijų, rizikos kapitalo investicijų arba kita finansinė priemonė, kuriai finansuoti ir (ar) įgyvendinti skirtos lėšos (ar jų dalis) grįžta ir pakartotinai naudojamos tiems patiems šios priemonės kūrimo metu nustatytiems tikslams pasiekti arba skatinamojo finansavimo veiklai kitose valstybės veiklos srityse vykdyti.
+Straipsnio dalies pakeitimai:
+[Nr. XV-485](../../pakeitimai/2025/XV-485.md), 2025-10-16, paskelbta TAR 2025-10-21, i. k. 2025-17505
 
-6. Skatinamojo finansavimo veikla – finansinių paslaugų teikimas srityse, kurių plėtrą Lietuvos Respublikos Vyriausybės sprendimu būtina skatinti, tačiau kurių finansavimas rinkos sąlygomis yra nepakankamas ir (ar) neoptimalus.
+6. Skatinamojo finansavimo veikla – finansinių paslaugų teikimas valstybės veiklos srityse, kuriose būtina skatinti plėtrą, tačiau kurių finansavimas rinkos sąlygomis yra nepakankamas ir (ar) neoptimalus.
+Straipsnio dalies pakeitimai:
+[Nr. XV-485](../../pakeitimai/2025/XV-485.md), 2025-10-16, paskelbta TAR 2025-10-21, i. k. 2025-17505
 
 7. Vadovas – nacionalinio plėtros banko vadovas, valdybos narys ir stebėtojų tarybos narys.
 
@@ -34,43 +41,50 @@ bendrosios nuostatos
 
 1. NPB teisinė forma gali būti tik akcinė bendrovė arba uždaroji akcinė bendrovė, kurios buveinė yra Lietuvos Respublikoje. Visos NPB akcijos nuosavybės teise priklauso Lietuvos valstybei.
 
-2. Nacionaliniam plėtros bankui netaikomas Lietuvos Respublikos bankų įstatymas.
+2. NPB netaikomas Lietuvos Respublikos bankų įstatymas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-485](../../pakeitimai/2025/XV-485.md), 2025-10-16, paskelbta TAR 2025-10-21, i. k. 2025-17505
 
 II SKYRIUS
-PAVEDIMAS vykdyti NPB veiklą
+PAVEDIMAS VYKDYTI SKATINAMOJO FINANSAVIMO VEIKLĄ IR JO PANAIKINIMAS
 
-4 straipsnis. Pavedimas vykdyti NPB veiklą ir pavedimo panaikinimas
+4 straipsnis. Pavedimas vykdyti skatinamojo finansavimo veiklą ir jo panaikinimas
 
-1. Finansų įstaigai vykdyti NPB veiklą, kuri apima skatinamojo finansavimo veiklą, Vyriausybės įgaliotos institucijos teikimu paveda Vyriausybė (toliau – pavedimas vykdyti NPB veiklą).
+1. Finansų įstaigai vykdyti skatinamojo finansavimo veiklą Lietuvos Respublikos finansų ministerijos teikimu paveda Lietuvos Respublikos Vyriausybė (toliau – pavedimas vykdyti skatinamojo finansavimo veiklą).
 
-2. Pavesti vykdyti NPB veiklą galima finansų įstaigai, kuri atitinka šio įstatymo 3 straipsnio 1 dalyje ir V skyriuje nustatytus reikalavimus. NPB skatinamojo finansavimo veikla vykdoma atlikus šio įstatymo 7 straipsnyje nurodytą vertinimą ir finansų įstaigos veiklos srityse, nustatytose Vyriausybės sprendimu.
+2. Pavesti vykdyti skatinamojo finansavimo veiklą galima finansų įstaigai, kuri atitinka šio įstatymo 3 straipsnio 1 dalyje ir V skyriuje nustatytus reikalavimus. Skatinamojo finansavimo veikla vykdoma atlikus šio įstatymo 7 straipsnyje nurodytą vertinimą ar jo peržiūrą.
 
-3. Finansų įstaiga, kuriai pavesta vykdyti NPB veiklą, gali ją pradėti tik tada, kai priežiūros institucija įrašo ją į NPB sąrašą šio įstatymo 8 straipsnyje nustatyta tvarka. NPB licencinių finansinių paslaugų teikimu turi teisę verstis tik gavęs atitinkamą licenciją.
+3. Pavedimą vykdyti skatinamojo finansavimo veiklą gavusi finansų įstaiga šią veiklą gali pradėti vykdyti tik tada, kai priežiūros institucija įrašo ją į NPB sąrašą šio įstatymo 8 straipsnyje nustatyta tvarka. NPB licencinių finansinių paslaugų teikimu turi teisę verstis tik gavęs atitinkamą licenciją.
 
-4. Vyriausybė savo įgaliotos institucijos teikimu panaikina pavedimą vykdyti NPB veiklą, jeigu:
+4. Vyriausybė Finansų ministerijos teikimu panaikina pavedimą vykdyti skatinamojo finansavimo veiklą, jeigu:
 
-1) atlikus šio įstatymo 7 straipsnyje nurodytą vertinimą nustatoma, kad visose srityse, kuriose NPB vykdė skatinamojo finansavimo veiklą, finansavimas rinkos sąlygomis pakankamas ir (ar) optimalus;
+1) atlikus šio įstatymo 7 straipsnyje nurodytą vertinimą ar jo peržiūrą nustatoma, kad visose valstybės veiklos srityse, kuriose buvo vykdoma skatinamojo finansavimo veikla, finansavimas rinkos sąlygomis pakankamas ir (ar) optimalus;
 
-2) NPB nevykdo skatinamojo finansavimo veiklos;
+2) finansų įstaiga per vienus metus nuo pavedimo vykdyti skatinamojo finansavimo veiklą davimo dienos nepradėjo vykdyti šios veiklos;
 
 3) priežiūros institucija NPB išbraukia iš NPB sąrašo šio įstatymo 9 straipsnyje nustatyta tvarka;
 
 4) yra priimtas sprendimas reorganizuoti ar likviduoti NPB;
 
-5) NPB neatitinka šio įstatymo 3 straipsnio 1 dalies ir V skyriaus reikalavimų;
+5) NPB nebeatitinka šio įstatymo 3 straipsnio 1 dalyje ir V skyriuje nustatytų reikalavimų;
 
-6) NPB Vyriausybės įgaliotai institucijai pateikia prašymą panaikinti pavedimą vykdyti NPB veiklą.
+6) NPB Finansų ministerijai pateikia prašymą panaikinti pavedimą vykdyti skatinamojo finansavimo veiklą.
 
-5. Vyriausybės įgaliota institucija apie Vyriausybės sprendimą panaikinti pavedimą vykdyti NPB veiklą ne vėliau kaip per 3 darbo dienas nuo sprendimo priėmimo dienos praneša priežiūros institucijai, o ši šio įstatymo 9 straipsnio 1 dalyje nustatytais pagrindais išbraukia NPB iš NPB sąrašo.
+5. Finansų ministerija apie Vyriausybės sprendimą panaikinti pavedimą vykdyti skatinamojo finansavimo veiklą ne vėliau kaip per 3 darbo dienas nuo sprendimo priėmimo dienos praneša priežiūros institucijai, o ši šio įstatymo 9 straipsnio 1 dalyje nustatytais pagrindais išbraukia NPB iš NPB sąrašo.
 
-6. Panaikinus pavedimą vykdyti NPB veiklą, esamų sutartinių ar kitų įsipareigojimų, susijusių su skatinamojo finansavimo veikla, vykdymas perleidžiamas kitam šio įstatymo reikalavimus atitinkančiam NPB.
+6. Panaikinus pavedimą vykdyti skatinamojo finansavimo veiklą, esamų sutartinių ar kitų įsipareigojimų, susijusių su skatinamojo finansavimo veikla, vykdymas perleidžiamas kitam šio įstatymo reikalavimus atitinkančiam NPB.
+
+Skyriaus pakeitimai:
+[Nr. XV-485](../../pakeitimai/2025/XV-485.md), 2025-10-16, paskelbta TAR 2025-10-21, i. k. 2025-17505
 
 III SKYRIUS
 NPB TIKSLAI, UŽDAVINIAI IR FUNKCIJOS
 
 5 straipsnis. NPB tikslai ir uždaviniai
 
-1. NPB tikslai yra vykdyti skatinamojo finansavimo veiklą Vyriausybės nustatytose srityse, siekti užtikrinti finansiškai gyvybingas ir efektyvias investicijas ir prisidėti prie valstybės ekonominės, socialinės ir regionų plėtros.
+1. NPB tikslai yra vykdant skatinamojo finansavimo veiklą siekti užtikrinti finansiškai gyvybingas ir efektyvias investicijas ir prisidėti prie valstybės ekonominės, socialinės ir regionų plėtros.
+Straipsnio dalies pakeitimai:
+[Nr. XV-485](../../pakeitimai/2025/XV-485.md), 2025-10-16, paskelbta TAR 2025-10-21, i. k. 2025-17505
 
 2. NPB uždaviniai:
 
@@ -86,43 +100,57 @@ NPB TIKSLAI, UŽDAVINIAI IR FUNKCIJOS
 
 1. NPB atlieka šias funkcijas:
 
-1) įgyvendina skatinamąsias finansines priemones (garantijas, kurios prilyginamos valstybės garantijai, teikia tik tuo atveju, jeigu NPB yra valstybės garantuojama garantijų institucija, kuri suprantama taip, kaip apibrėžiama Lietuvos Respublikos valstybės skolos įstatyme) ir (ar) dalyvauja jas įgyvendinant veikdamas kaip fondų fondo valdytojas. Kai kartu su skatinamąja finansine priemone teikiama dotacija ir (ar) subsidija, ji negali būti didesnė negu pusė skatinamajai finansinei priemonei skirtų lėšų sumos;
+1) veikdamas kaip finansų įstaiga pagal Lietuvos Respublikos finansų įstaigų įstatymą, įgyvendina skatinamąsias finansines priemones tiesiogiai arba per NPB atrinktus finansų tarpininkus ir (ar) valdo fondų fondus. Kai kartu su skatinamąja finansine priemone teikiama dotacija ir (ar) subsidija, ji laikoma skatinamosios finansinės priemonės dalimi. Šioms dotacijoms ir (ar) subsidijoms skirta suma negali būti didesnė negu pusė skatinamajai finansinei priemonei skirtų lėšų sumos;
 
-2) teikia dotacijas ir (ar) subsidijas, kuriomis prisidedama prie NPB įgyvendinamų skatinamųjų finansinių priemonių;
+2) veikdamas pagal Lietuvos Respublikos viešojo administravimo įstatymą, teikia dotacijas ir (ar) subsidijas, kuriomis prisidedama prie NPB įgyvendinamų skatinamųjų finansinių priemonių;
 
-3) dalyvauja investavimo platformose, kurios suprantamos taip, kaip apibrėžiamos 2015 m. birželio 25 d. Europos Parlamento ir Tarybos reglamento (ES) Nr. 2015/1017 dėl Europos strateginių investicijų fondo, Europos investavimo konsultacijų centro ir Europos investicinių projektų portalo, kuriuo iš dalies keičiamos reglamentų (ES) Nr. 1291/2013 ir (ES) Nr. 1316/2013 nuostatos dėl Europos strateginių investicijų fondo, (su visais pakeitimais) 2 straipsnio 4 punkte, ir (ar) jas kuria;
+3) investuoja per investavimo platformas, kurios suprantamos taip, kaip apibrėžiamos 2015 m. birželio 25 d. Europos Parlamento ir Tarybos reglamento (ES) Nr. 2015/1017 dėl Europos strateginių investicijų fondo, Europos investavimo konsultacijų centro ir Europos investicinių projektų portalo, kuriuo iš dalies keičiamos reglamentų (ES) Nr. 1291/2013 ir (ES) Nr. 1316/2013 nuostatos dėl Europos strateginių investicijų fondo, (su visais pakeitimais) 2 straipsnio 4 punkte, ir (ar) jas kuria;
 
 4) pritraukia privačių lėšų finansiškai gyvybingiems projektams bei regionų ir (ar) vietos plėtrai;
 
-5) užtikrina finansiškai gyvybingų projektų srautą;
+5) atlieka skatinamojo finansavimo veiklos rizikų ir ekonominio pagrįstumo vertinimą savo nustatyta tvarka;
 
-6) dalyvauja rengiant skatinamųjų finansinių priemonių investavimo strategijas ir vykdant investicijų rezultatyvumo bei poveikio stebėseną;
+6) vykdo informacijos apie įgyvendinamas skatinamąsias finansines priemones sklaidą ir konsultavimą;
 
-7) teikia pasiūlymus ir ekspertinę (techninę ir metodinę) pagalbą valstybės ir savivaldybių institucijoms ir įstaigoms tvariųjų (žaliųjų) finansų srityje ir dėl būtinų sprendimų siekiant pagerinti investicinę aplinką ir finansavimo prieinamumą projektus įgyvendinantiems subjektams;
+7) rengia skatinamųjų finansinių priemonių investavimo strategijas ir vykdo investicijų rezultatyvumo bei poveikio stebėseną;
 
-8) plėtoja tvaraus ženklinimo ekosistemą;
+8) teikia pasiūlymus ir ekspertinę (techninę ir metodinę) pagalbą valstybės ir savivaldybių institucijoms ir įstaigoms tvariųjų (žaliųjų) finansų srityje ir dėl būtinų sprendimų siekiant pagerinti investicinę aplinką ir finansavimo prieinamumą projektus įgyvendinantiems subjektams;
 
-9) inicijuoja ir teikia siūlymus dėl su tvariaisiais (žaliaisiais) finansais susijusių mokslinių tyrimų, vykdo švietimo ir informavimo veiklas;
+9) plėtoja tvaraus ženklinimo ekosistemą;
 
-10) koordinuoja viešojo ir privataus sektorių bendradarbiavimą tvariųjų (žaliųjų) finansų srityje;
+10) inicijuoja ir teikia siūlymus dėl su tvariaisiais (žaliaisiais) finansais susijusių mokslinių tyrimų, vykdo švietimo ir informavimo veiklas;
 
-11) garsina Lietuvos vardą tvariųjų (žaliųjų) finansų srityje;
+11) koordinuoja viešojo ir privataus sektorių bendradarbiavimą tvariųjų (žaliųjų) finansų srityje;
 
-12) įgyvendina skatinamąsias finansines priemones, projektus ir programas vystomojo bendradarbiavimo srityje;
+12) garsina Lietuvos vardą tvariųjų (žaliųjų) finansų srityje;
 
-13) kitas funkcijas, kurios reikalingos šio įstatymo 5 straipsnyje nurodytiems NPB tikslams pasiekti.
+13) įgyvendina skatinamąsias finansines priemones, projektus ir programas vystomojo bendradarbiavimo srityje;
 
-2. NPB, siekdamas valdyti riziką, skatinamajai finansinei priemonei įgyvendinti gali steigti NPB patronuojamąją (dukterinę) įmonę, kuri suprantama taip, kaip nurodyta Lietuvos Respublikos akcinių bendrovių įstatymo 5 straipsnyje, kai tai numatyta skatinamosios finansinės priemonės investavimo strategijoje. NPB gali būti ir kitų juridinių asmenų steigėjas ir (ar) dalyvis, gali veikti kaip komanditinės ūkinės bendrijos tikrasis narys ir (ar) veiklai vykdyti pasitelkti finansų tarpininkus.
+14) kitas funkcijas, kurios reikalingos šio įstatymo 5 straipsnyje nurodytiems NPB tikslams pasiekti.
 
-3. NPB, siekdamas užtikrinti tinkamą skatinamųjų finansinių priemonių, dotacijų ir (ar) subsidijų, kuriomis prisidedama prie NPB įgyvendinamų skatinamųjų finansinių priemonių, įgyvendinimą, turi teisę gauti iš valstybės registrų ir informacinių sistemų duomenis bei informaciją, kurie reikalingi nurodytų priemonių pareiškėjų, jų atstovų ir dalyvių (toliau – pareiškėjai) tapatybei nustatyti, pareiškėjų finansinei padėčiai ir kreditingumui įvertinti, pareiškėjų atitikčiai nurodytų priemonių įgyvendinimą reglamentuojančiuose teisės aktuose nustatytiems pareiškėjų tinkamumo reikalavimams įvertinti, pareiškėjų NPB pateiktų duomenų teisingumui patikrinti.
+2. NPB, siekdamas valdyti riziką, skatinamajai finansinei priemonei įgyvendinti gali steigti NPB patronuojamąsias (dukterines) įmones, kurios suprantamos taip, kaip nurodyta Lietuvos Respublikos akcinių bendrovių įstatymo 5 straipsnyje, kai tai numatyta skatinamosios finansinės priemonės investavimo strategijoje. NPB gali būti ir kitų juridinių asmenų steigėjas ir (ar) dalyvis, gali veikti kaip komanditinės ūkinės bendrijos tikrasis narys.
 
-4. NPB gali turėti sąskaitų Lietuvos banke.
+3. NPB, siekdamas užtikrinti tinkamą skatinamųjų finansinių priemonių įgyvendinimą, dotacijų ir (ar) subsidijų, kuriomis prisidedama prie NPB įgyvendinamų skatinamųjų finansinių priemonių, teikimą, turi teisę gauti iš informacinių sistemų, kaip jos apibrėžiamos Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatyme:
 
-7 straipsnis. NPB skatinamojo finansavimo poreikio vertinimas
+1) duomenis bei informaciją, kurie reikalingi nurodytų priemonių pareiškėjų, jų atstovų ir dalyvių (toliau – pareiškėjai) tapatybei nustatyti, pareiškėjų finansinei padėčiai ir kreditingumui įvertinti, pareiškėjų atitikčiai nurodytų priemonių įgyvendinimą reglamentuojančiuose teisės aktuose nustatytiems pareiškėjų tinkamumo reikalavimams įvertinti, pareiškėjų NPB pateiktų duomenų teisingumui patikrinti;
 
-1. NPB skatinamojo finansavimo veikla turi būti pagrįsta vertinimu, kuriuo nustatomas finansavimo rinkos sąlygomis nepakankamumas ir (ar) neoptimalumas, apskaičiuojamas investicijų poreikis. Vertinimas atliekamas Vyriausybės nustatyta tvarka ir atvejais.
+2) duomenis apie pareiškėjų apkaltinamuosius nuosprendžius ir nusikalstamas veikas.
 
-2. Atsižvelgdamas į šio straipsnio 1 dalyje nurodyto vertinimo rezultatus, NPB srityse, kuriose finansavimas rinkos sąlygomis pakankamas ir (ar) optimalus, veiklą toliau vykdo tik tiek, kiek tai yra būtina pradėtai veiklai užbaigti.
+4. NPB gali turėti sąskaitų Lietuvos banke, taip pat depozitinių sąskaitų kredito įstaigose.
+
+Straipsnio pakeitimai:
+[Nr. XV-485](../../pakeitimai/2025/XV-485.md), 2025-10-16, paskelbta TAR 2025-10-21, i. k. 2025-17505
+
+7 straipsnis. Skatinamojo finansavimo poreikio vertinimas
+
+1. Skatinamojo finansavimo veikla turi būti pagrįsta vertinimu, kuriuo nustatomas finansavimo rinkos sąlygomis nepakankamumas ir (ar) neoptimalumas, apskaičiuojamas investicijų poreikis, (toliau – skatinamojo finansavimo poreikio vertinimas). Skatinamojo finansavimo poreikio vertinimas ir jo peržiūra atliekami Vyriausybės nustatyta tvarka.
+
+2. Skatinamojo finansavimo poreikio vertinimas neatliekamas, kai yra atliktas išankstinis (ex ante) finansinių priemonių vertinimas arba kiti vertinimai, įskaitant tarptautinių organizacijų atliktus vertinimus, kuriuos atliekant nustatytas finansavimo rinkos sąlygomis nepakankamumas ir (ar) neoptimalumas ir apskaičiuotas investicijų poreikis.
+
+3. Vyriausybės nustatyta tvarka atlikus skatinamojo finansavimo poreikio vertinimo peržiūrą ir nustačius, kad finansavimas rinkos sąlygomis yra pakankamas ir (ar) optimalus, skatinamojo finansavimo veikla toliau vykdoma tik tiek, kiek tai yra būtina pradėtai veiklai užbaigti.
+
+Straipsnio pakeitimai:
+[Nr. XV-485](../../pakeitimai/2025/XV-485.md), 2025-10-16, paskelbta TAR 2025-10-21, i. k. 2025-17505
 
 IV SKYRIUS
 NPB VEIKLOS REIKALAVIMAI
@@ -131,7 +159,9 @@ NPB VEIKLOS REIKALAVIMAI
 
 1. NPB gali būti įrašytas į NPB sąrašą tik tada, kai jis priežiūros institucijai pateikia priežiūros institucijos nustatytus reikalavimus atitinkančius dokumentus ir informaciją:
 
-1) prašymą įrašyti jį į NPB sąrašą, kuriame nurodoma Vyriausybės nutarimo, kuriuo jam pavesta vykdyti NPB veiklą, data ir numeris;
+1) prašymą įrašyti jį į NPB sąrašą, kuriame nurodoma Vyriausybės nutarimo, kuriuo jam pavesta vykdyti skatinamojo finansavimo veiklą, data ir numeris;
+Straipsnio punkto pakeitimai:
+[Nr. XV-485](../../pakeitimai/2025/XV-485.md), 2025-10-16, paskelbta TAR 2025-10-21, i. k. 2025-17505
 
 2) priežiūros institucijos nustatytus dokumentus ir informaciją, kuriais patvirtinama, kad NPB vadovai atitinka šio įstatymo 10 straipsnyje nustatytus reikalavimus, o vidaus kontrolė užtikrinama vadovaujantis šio įstatymo 11 straipsnyje nustatytais reikalavimais.
 
@@ -143,7 +173,9 @@ NPB VEIKLOS REIKALAVIMAI
 
 2) priežiūros institucijai paprašius pateikti trūkstamus ar patikslintus dokumentus ir informaciją, reikalingus sprendimui priimti, per nurodytą terminą nepateikia šio straipsnio 1 dalyje nurodytų dokumentų ir informacijos.
 
-4. NPB ne vėliau kaip per 10 darbo dienų privalo informuoti priežiūros instituciją apie dokumentų ir informacijos, pateiktų pagal šio straipsnio 1 dalį, pasikeitimus, kai tik šie pasikeitimai paaiškėja. Priežiūros institucija neprivalo būti informuota apie Vyriausybės nutarimo, kuriuo į NPB sąrašą įrašomai įstaigai pavesta vykdyti NPB veiklą, pakeitimus, išskyrus atvejus, kai pagal šio įstatymo 4 straipsnio 5 dalies nuostatas pateikiama informacija apie pavedimo vykdyti NPB veiklą panaikinimą.
+4. NPB ne vėliau kaip per 10 darbo dienų privalo informuoti priežiūros instituciją apie dokumentų ir informacijos, pateiktų pagal šio straipsnio 1 dalį, pasikeitimus, kai tik šie pasikeitimai paaiškėja. Priežiūros institucija neprivalo būti informuota apie Vyriausybės nutarimo, kuriuo į NPB sąrašą įrašomai įstaigai pavesta vykdyti skatinamojo finansavimo veiklą, pakeitimus, išskyrus atvejus, kai pagal šio įstatymo 4 straipsnio 5 dalies nuostatas pateikiama informacija apie pavedimo vykdyti skatinamojo finansavimo veiklą panaikinimą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-485](../../pakeitimai/2025/XV-485.md), 2025-10-16, paskelbta TAR 2025-10-21, i. k. 2025-17505
 
 5. NPB sąrašą priežiūros institucija skelbia savo interneto svetainėje.
 
@@ -151,7 +183,9 @@ NPB VEIKLOS REIKALAVIMAI
 
 1. NPB išbraukiamas iš NPB sąrašo, kai:
 
-1) šio įstatymo 4 straipsnio 4 dalyje nustatytais pagrindais panaikinamas pavedimas vykdyti NPB veiklą;
+1) šio įstatymo 4 straipsnio 4 dalyje nustatytais pagrindais panaikinamas pavedimas vykdyti skatinamojo finansavimo veiklą;
+Straipsnio punkto pakeitimai:
+[Nr. XV-485](../../pakeitimai/2025/XV-485.md), 2025-10-16, paskelbta TAR 2025-10-21, i. k. 2025-17505
 
 2) yra priimtas priežiūros institucijos sprendimas NPB taikyti šio įstatymo 19 straipsnio 1 dalies 4 punkte nustatytą poveikio priemonę.
 
@@ -159,7 +193,9 @@ NPB VEIKLOS REIKALAVIMAI
 
 3. Priežiūros institucijos sprendimas NPB išbraukti iš NPB sąrašo per 3 darbo dienas nuo jo priėmimo dienos paštu ar elektroninių ryšių priemonėmis išsiunčiamas arba įteikiamas pasirašytinai NPB.
 
-4. Priežiūros institucija apie priimtą sprendimą NPB išbraukti iš NPB sąrašo nedelsdama, ne vėliau kaip per 3 darbo dienas nuo jo priėmimo dienos, praneša Vyriausybei. Jeigu sprendimas išbraukti NPB iš NPB sąrašo priimamas šio straipsnio 1 dalies 2 punkte nurodytu atveju, Vyriausybė šio įstatymo 4 straipsnyje nustatyta tvarka panaikina pavedimą vykdyti NPB veiklą.
+4. Priežiūros institucija apie priimtą sprendimą NPB išbraukti iš NPB sąrašo nedelsdama, ne vėliau kaip per 3 darbo dienas nuo jo priėmimo dienos, praneša Vyriausybei. Jeigu sprendimas išbraukti NPB iš NPB sąrašo priimamas šio straipsnio 1 dalies 2 punkte nurodytu atveju, Vyriausybė šio įstatymo 4 straipsnyje nustatyta tvarka panaikina pavedimą vykdyti skatinamojo finansavimo veiklą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-485](../../pakeitimai/2025/XV-485.md), 2025-10-16, paskelbta TAR 2025-10-21, i. k. 2025-17505
 
 10 straipsnis. Reikalavimai NPB vadovams
 
@@ -182,11 +218,18 @@ NPB VEIKLOS ORGANIZAVIMAS IR VALDYMAS
 
 4. NPB stebėtojų taryba užtikrina, kad NPB vidaus kontrolės sistema atitiktų šio įstatymo 11 straipsnyje nustatytus reikalavimus.
 
-13 straipsnis. Finansavimo šaltiniai
+13 straipsnis. Finansavimo šaltiniai ir laikinai laisvų lėšų naudojimas
 
 1. Šio įstatymo 6 straipsnyje nurodytų NPB funkcijų įgyvendinimas gali būti finansuojamas iš valstybės ir savivaldybių biudžetų, Europos Sąjungos, tarptautinių finansų institucijų ir (ar) kitų lėšų.
 
-2. NPB, atsižvelgdamas į šio ir kitų įstatymų reikalavimus, turi teisę šiame įstatyme nurodytiems NPB tikslams pasiekti, uždaviniams įgyvendinti ir funkcijoms atlikti naudoti nuosavo kapitalo, valdomų skatinamųjų finansinių priemonių ir fondų fondų lėšas.
+2. NPB, atsižvelgdamas į šio ir kitų įstatymų reikalavimus, turi teisę šiame įstatyme nurodytiems NPB tikslams pasiekti, uždaviniams įgyvendinti ir funkcijoms atlikti naudoti nuosavas, pasiskolintas, įgyvendinamų skatinamųjų finansinių priemonių ir valdomų fondų fondų lėšas.
+
+3. NPB įgyvendinamų skatinamųjų finansinių priemonių ir (ar) valdomų fondų fondų laikinai laisvos lėšos finansų ministro nustatyta tvarka investuojamos ir (ar) Vyriausybės nustatyta tvarka naudojamos kitoms NPB įgyvendinamoms skatinamosioms finansinėms priemonėms įgyvendinti ir (ar) fondų fondams valdyti, užtikrinant lėšų grąžinimą į atitinkamą skatinamosios finansinės priemonės ir (ar) fondų fondo sąskaitą.
+
+4. NPB įgyvendinamų skatinamųjų finansinių priemonių ir (ar) valdomų fondų fondų lėšos Vyriausybės sprendimu Vyriausybės nustatyta tvarka gali būti skiriamos NPB įstatiniam kapitalui didinti, jeigu tai neprieštarauja Lietuvos Respublikos ir Europos Sąjungos teisės aktams.
+
+Straipsnio pakeitimai:
+[Nr. XV-485](../../pakeitimai/2025/XV-485.md), 2025-10-16, paskelbta TAR 2025-10-21, i. k. 2025-17505
 
 14 straipsnis. NPB minimalus nuosavas kapitalas
 
@@ -200,7 +243,9 @@ NPB VEIKLOS ORGANIZAVIMAS IR VALDYMAS
 
 2. Specialusis kapitalo rezervas formuojamas kaupimo principu, kiekvienais metais tokiam rezervui formuoti skiriant ne mažiau kaip 10 procentų tų metų paskirstytojo pelno, iki bus pasiektas nustatytas rezervo lygis. Specialusis kapitalo rezervas NPB visuotinio akcininkų susirinkimo sprendimu gali būti naudojamas NPB nuostoliams dengti.
 
-3. NPB pelnas naudojamas šiame įstatyme, Akcinių bendrovių įstatyme, Finansų įstaigų įstatyme ir NPB įstatuose numatytiems rezervams sukaupti ir (ar) didinti, NPB veiklai užtikrinti, dividendams Akcinių bendrovių įstatyme nustatyta tvarka išmokėti.
+3. NPB pelnas naudojamas šiame įstatyme, Akcinių bendrovių įstatyme, Finansų įstaigų įstatyme ir NPB įstatuose numatytiems rezervams sukaupti ir (ar) didinti, NPB veiklai užtikrinti. NPB pelnas nenaudojamas dividendams išmokėti.
+Straipsnio dalies pakeitimai:
+[Nr. XV-485](../../pakeitimai/2025/XV-485.md), 2025-10-16, paskelbta TAR 2025-10-21, i. k. 2025-17505
 
 VI SKYRIUS
 NPB PRIEŽIŪRA IR ATSAKOMYBĖ UŽ REIKALAVIMŲ PAŽEIDIMUS
@@ -289,3 +334,10 @@ BAIGIAMOSIOS NUOSTATOS
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 Respublikos Prezidentas                                                                                          Gitanas Nausėda
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-485](../../pakeitimai/2025/XV-485.md), 2025-10-16, paskelbta TAR 2025-10-21, i. k. 2025-17505
+Lietuvos Respublikos nacionalinio plėtros banko įstatymo Nr. XIV-3098 1, 2, 3, 5, 6, 7, 8, 9, 13, 15 straipsnių ir II skyriaus pakeitimo įstatymas
