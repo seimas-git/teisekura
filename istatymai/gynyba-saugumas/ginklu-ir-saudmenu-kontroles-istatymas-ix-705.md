@@ -1739,13 +1739,16 @@ Straipsnio dalies pakeitimai:
 [Nr. XIII-2618](../../pakeitimai/2020/XIII-2618.md), 2019-12-05, paskelbta TAR 2019-12-19, i. k. 2019-20648
 [Nr. XIV-1740](../../pakeitimai/2022/XIV-1740.md), 2022-12-22, paskelbta TAR 2023-01-04, i. k. 2023-00152
 
-7. Respublikos Prezidentas, Seimo Pirmininkas, Ministras Pirmininkas, krašto apsaugos ministras, Lietuvos kariuomenės vadas ir vidaus reikalų ministras turi teisę apdovanoti asmenis B ir C kategorijų trumpaisiais šaunamaisiais ginklais (pistoletais, revolveriais) bei kardais, durklais, kalavijais ir kitais šaltaisiais ginklais už pasižymėjimą kovos aplinkybėmis, už nuopelnus ar pasiaukojimą ir narsą užtikrinant asmens, visuomenės ir (ar) valstybės saugumą, kovojant su nusikalstamumu, už asmeninę drąsą atliekant tarnybines užduotis. Šioje dalyje nurodyti ginklai turi būti pažymimi nurodant apdovanotojo asmens vardą, pavardę, nuopelnus, apdovanojusio asmens pareigas ir apdovanojimo datą.
+7. Respublikos Prezidentas, Seimo Pirmininkas, Ministras Pirmininkas, krašto apsaugos ministras, Lietuvos kariuomenės vadas, vidaus reikalų ministras ir žvalgybos institucijos vadovas turi teisę apdovanoti asmenis B ir C kategorijų trumpaisiais šaunamaisiais ginklais (pistoletais, revolveriais) bei kardais, durklais, kalavijais ir kitais šaltaisiais ginklais už pasižymėjimą kovos aplinkybėmis, už nuopelnus ar pasiaukojimą ir narsą užtikrinant asmens, visuomenės ir (ar) valstybės saugumą, kovojant su nusikalstamumu, už asmeninę drąsą atliekant tarnybines užduotis. Šioje dalyje nurodyti ginklai turi būti pažymimi nurodant apdovanoto asmens vardą, pavardę, nuopelnus, apdovanojusio asmens pareigas ir apdovanojimo datą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-742](../../pakeitimai/2025/XV-742.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00073
 
 8. Apdovanoti nuolatinius Lietuvos Respublikos gyventojus ginklais gali ir užsienio valstybių, vyriausybių vadovai, kiti užsienio valstybių įgalioti asmenys.
 
-9. Tvarką, reglamentuojančią apdovanojimą ginklais, nustato Vyriausybė. Krašto apsaugos ministras nustato apdovanojimo ginklais tvarką krašto apsaugos sistemoje. Vidaus reikalų ministras, suderinęs su teisingumo ministru ir finansų ministru, nustato asmenų, einančių pareigas vidaus tarnybos sistemos statutinėse įstaigose, apdovanojimo ginklais tvarką.
+9. Tvarką, reglamentuojančią apdovanojimą ginklais, nustato Vyriausybė. Krašto apsaugos ministras nustato apdovanojimo ginklais tvarką krašto apsaugos sistemoje. Vidaus reikalų ministras, suderinęs su teisingumo ministru ir finansų ministru, nustato vidaus tarnybos sistemos pareigūnų apdovanojimo ginklais tvarką. Valstybės saugumo departamento direktorius ir krašto apsaugos ministras nustato žvalgybos pareigūnų apdovanojimo ginklais tvarką.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2569](../../pakeitimai/2024/XIV-2535.md), 2024-04-23, paskelbta TAR 2024-04-26, i. k. 2024-07722
+[Nr. XV-742](../../pakeitimai/2025/XV-742.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00073
 
 10. Šio straipsnio 7 dalyje nurodyti asmenys panaikina apdovanojimą ginklu, jeigu paaiškėja aplinkybės, dėl kurių asmuo negalėjo būti apdovanotas ginklu šio straipsnio 7 dalyje nustatytais pagrindais, arba asmuo negalėjo įsigyti ir turėti ginklų, jų šaudmenų dėl šio įstatymo 17 straipsnio 1 dalyje nustatytų priežasčių, arba asmens veika žemina apdovanojimą ginklu gavusio asmens vardą.
 Papildyta straipsnio dalimi:
@@ -2084,3 +2087,8 @@ Lietuvos Respublikos ginklų ir šaudmenų kontrolės įstatymo Nr. IX-705 3, 7,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-483](../../pakeitimai/2025/XV-483.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17642
 Lietuvos Respublikos ginklų ir šaudmenų kontrolės įstatymo Nr. IX-705 1, 2, 7, 19, 20, 21, 22, 23, 25 ir 26 straipsnių pakeitimo įstatymas
+
+29.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-742](../../pakeitimai/2025/XV-742.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00073
+Lietuvos Respublikos ginklų ir šaudmenų kontrolės įstatymo Nr. IX-705 42 straipsnio pakeitimo įstatymas
