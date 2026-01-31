@@ -69,9 +69,13 @@ Papildyta straipsnio punktu:
 Papildyta straipsnio punktu:
 [Nr. XI-2290](../../pakeitimai/2012/XI-2290.md), 2012-10-17, Žin., 2012, Nr. 129-6464 (2012-11-08), i. k. 1121010ISTA0XI-2290
 
-15) nustato žvalgybos institucijų tarptautinio bendradarbiavimo su užsienio valstybių žvalgybos ir saugumo tarnybomis bei tarptautinėmis organizacijomis ir institucijomis gaires.
+15) nustato žvalgybos institucijų tarptautinio bendradarbiavimo su užsienio valstybių žvalgybos ir saugumo tarnybomis bei tarptautinėmis organizacijomis ir institucijomis gaires;
 Papildyta straipsnio punktu:
 [Nr. XI-2290](../../pakeitimai/2012/XI-2290.md), 2012-10-17, Žin., 2012, Nr. 129-6464 (2012-11-08), i. k. 1121010ISTA0XI-2290
+
+16) tvirtina išorės rizikos veiksnių, pavojų ir grėsmių šalinimo priemones vykdant žvalgybą ir jų taikymo gaires.
+Papildyta straipsnio punktu:
+[Nr. XV-741](../../pakeitimai/2025/XV-741.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00072
 
 Straipsnio dalies pakeitimai:
 [Nr. VIII-1779](../../pakeitimai/2000/VIII-1779.md), 2000-06-29, Žin., 2000, Nr. 58-1711 (2000-07-19), i. k. 1001010ISTAIII-1779
@@ -98,7 +102,9 @@ Straipsnio dalies pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XIII-3256](../../pakeitimai/2020/XIII-3256.md), 2020-06-30, paskelbta TAR 2020-07-15, i. k. 2020-15771
 
-2) Valstybės saugumo departamento generalinis direktorius;
+2) Lietuvos Respublikos valstybės saugumo departamento direktorius;
+Straipsnio punkto pakeitimai:
+[Nr. XV-741](../../pakeitimai/2025/XV-741.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00072
 
 3) vidaus reikalų ministras.
 
@@ -191,3 +197,8 @@ Lietuvos Respublikos valstybės gynimo tarybos įstatymo 4 straipsnio papildymo 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3256](../../pakeitimai/2020/XIII-3256.md), 2020-06-30, paskelbta TAR 2020-07-15, i. k. 2020-15771
 Lietuvos Respublikos valstybės gynimo tarybos įstatymo Nr. VIII-209 5 straipsnio pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-741](../../pakeitimai/2025/XV-741.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00072
+Lietuvos Respublikos valstybės gynimo tarybos įstatymo Nr. VIII-209 4 ir 5 straipsnių pakeitimo įstatymas
