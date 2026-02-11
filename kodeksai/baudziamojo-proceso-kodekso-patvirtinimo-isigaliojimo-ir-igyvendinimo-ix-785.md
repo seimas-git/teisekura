@@ -7100,6 +7100,9 @@ Straipsnio punkto pakeitimai:
 452 straipsnis. Teisė paduoti pareiškimą dėl baudžiamosios bylos atnaujinimo
 
 1. Paduoti pareiškimą Lietuvos Aukščiausiajam Teismui dėl baudžiamosios bylos atnaujinimo šio Kodekso 451 straipsnyje nustatytais pagrindais turi teisę nuteistasis, jo atstovas pagal įstatymą ir gynėjas, taip pat Lietuvos Respublikos generalinis prokuroras. Lietuvos Aukščiausiojo Teismo pirmininkas šiuo klausimu teisėjų kolegijai turi teisę paduoti teikimą. Pareiškimą ar teikimą dėl baudžiamosios bylos atnaujinimo galima paduoti tik tol, kol nuteistasis baigs atlikti paskirtą bausmę arba kol baigsis laikas, kuriam atidėtas bausmės vykdymas.
+TAR pastaba. Pripažinti, kad Lietuvos Respublikos baudžiamojo proceso kodekso 452 straipsnio 1 dalis (2011 m. gruodžio 22 d. redakcija) (Žin., 2012-01-06, Nr. 4-109) tiek, kiek joje, nustatant terminą pareiškimui dėl baudžiamosios bylos atnaujinimo paduoti, neatsižvelgta į baudos bausmės vykdymo ypatumus, prieštarauja Lietuvos Respublikos Konstitucijos 29 straipsniui, konstituciniam teisinės valstybės principui.
+Straipsnio dalies pakeitimai:
+[Nr. KT11-A-N2/2026](../pakeitimai/2026/KT11-A-N2_2026.md), 2026-02-12, paskelbta TAR 2026-02-12, i. k. 2026-02185
 
 2. Pakartotiniai pareiškimai bei teikimai dėl baudžiamosios bylos atnaujinimo nepriimami ir nenagrinėjami.
 
@@ -8073,3 +8076,8 @@ Lietuvos Respublikos baudžiamojo proceso kodekso 362-1 straipsnio pakeitimo įs
 Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
 Nr.  KT69-(A)-N15/2025, 2025-12-23, paskelbta TAR 2025-12-23, i. k. 2025-22612
 Dėl Lietuvos Respublikos baudžiamojo proceso kodekso 338 straipsnio 2 dalies atitikties Lietuvos Respublikos Konstitucijai
+
+80.
+Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
+[Nr. KT11-A-N2/2026](../pakeitimai/2026/KT11-A-N2_2026.md), 2026-02-12, paskelbta TAR 2026-02-12, i. k. 2026-02185
+Dėl Lietuvos Respublikos baudžiamojo proceso kodekso 452 straipsnio 1 dalies (2011 m. gruodžio 22 d. redakcija) atitikties Lietuvos Respublikos Konstitucijai
