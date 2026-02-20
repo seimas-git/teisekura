@@ -309,6 +309,10 @@ POVEIKIO APLINKAI VERTINIMAS
 
 2) planuojama ūkinė veikla, pripažinta strateginiu projektu pagal 2024 m. balandžio 11 d. Europos Parlamento ir Tarybos reglamentą (ES) 2024/1252, kuriuo nustatoma saugaus ir tvaraus ypatingos svarbos žaliavų tiekimo užtikrinimo sistema ir kuriuo iš dalies keičiami reglamentai (ES) Nr. 168/2013, (ES) 2018/858, (ES) 2018/1724 ir (ES) 2019/1020.
 
+3) planuojamos ūkinės veiklos poveikio aplinkai vertinimas atliekamas dėl atsinaujinančius išteklius naudojančių objektų statybos.
+Papildyta straipsnio punktu:
+[Nr. XV-334](../../pakeitimai/2025/XV-334.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11994
+
 2. Programoje nustatomas ataskaitos turinys ir klausimai, kuriuos privaloma išnagrinėti.
 
 3. Poveikio aplinkai vertinimo dokumentų rengėjas aplinkos ministro nustatyta tvarka parengtą programą teikia atsakingajai institucijai.
@@ -603,7 +607,7 @@ Papildyta straipsnio dalimi:
 
 3.10.1. Lietuvos Respublikos teritorinėje jūroje ir (ar) Lietuvos Respublikos išskirtinėje ekonominėje zonoje Baltijos jūroje;
 
-3.10.2. sausumoje, kai planuojama statyti 7 ar daugiau vėjo elektrinių, kurių aukštis – ne mažesnis kaip 50 m (matuojant iki aukščiausio konstrukcijų taško, įskaitant ir sparnuotės aukštį), ir atstumas nuo planuojamų statyti vėjo elektrinių iki pastatytų, statomų ar planuojamų statyti vėjo elektrinių yra 5 km ar mažesnis (matuojant tarp stiebų centrų) arba kai šie skaičiai ir atstumo dydžiai pasiekiami, įskaitant jau pastatytas, statomas ar planuojamas statyti vėjo elektrines, kurių aukštis ne mažesnis kaip 50 m (matuojant iki aukščiausio konstrukcijų taško, įskaitant ir sparnuotės aukštį).
+3.10.2. sausumoje, kai planuojama statyti 7 ar daugiau vėjo elektrinių, kurių aukštis ne mažesnis kaip 50 m, ir atstumas nuo planuojamų statyti vėjo elektrinių iki pastatytų, statomų ar planuojamų statyti vėjo elektrinių yra 5 km ar mažesnis (matuojant tarp stiebų centrų) arba kai šie skaičiai ir atstumo dydžiai pasiekiami, įskaitant jau pastatytas, statomas ar planuojamas statyti vėjo elektrines, kurių aukštis ne mažesnis kaip 50 m (matuojant iki aukščiausio konstrukcijų taško, įskaitant ir sparnuotės aukštį), išskyrus Lietuvos Respublikos planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymo 2 priedo 3.8.3 papunktyje nurodytą veiklą.
 Papunkčio pakeitimai:
 [Nr. XV-334](../../pakeitimai/2025/XV-334.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11994
 
@@ -667,7 +671,9 @@ Papunkčio pakeitimai:
 
 8.7. dujų, naftos ar cheminių medžiagų tiekimo vamzdynų tiesimas (kai vamzdžio skersmuo – 800 ir daugiau mm, ilgis – 40 ir daugiau km);
 
-8.8. antžeminių elektros perdavimo linijų tiesimas (kai įtampa – 220 kV ar aukštesnė, o linijos ilgis – 15 ir daugiau km);
+8.8. antžeminių elektros perdavimo linijų tiesimas (kai įtampa – 220 kV ar aukštesnė, o linijos ilgis – 15 km ar daugiau), išskyrus atvejus, kai antžeminių elektros energijos perdavimo linijų tiesimas (kai įtampa – 220 kV ar aukštesnė, o linijos ilgis – 15 km ar daugiau) planuojamas teritorijose, numatytose paspartintos atsinaujinančių išteklių energijos plėtros zonų plane (-uose), patvirtintame (-uose) Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymo nustatyta tvarka, ir kai veikla atitinka šiame (-uose) plane (-uose) nustatytas plėtros taisykles ir poveikio mažinimo priemones;
+Papunkčio pakeitimai:
+[Nr. XV-334](../../pakeitimai/2025/XV-334.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11994
 
 8.9. geologiniam saugojimui skirto anglies dioksido (CO2) tiekimo vamzdynų tiesimas (kai vamzdžio skersmuo – 800 ir daugiau mm, ilgis – 40 ir daugiau km), įskaitant funkciškai susijusių slėginių įrenginių įrengimą.
 
@@ -832,7 +838,9 @@ Papunkčio pakeitimai:
 
 3.8.1. planuojama statyti 3 ar daugiau vėjo elektrinių, kurių bent vienos aukštis – 50 m ar daugiau (matuojant iki aukščiausio konstrukcijų taško, įskaitant ir sparnuotės aukštį) ir bendra įrengtoji galia – 150 kW ar didesnė, išskyrus Planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymo 1 priedo 3.10 papunktyje nurodytą veiklą;
 
-3.8.2. vėjo elektrinę planuojama statyti arčiau kaip 1 km atstumu nuo saugomos teritorijos ar nekilnojamosios kultūros vertybės, kuriai vadovaujantis Lietuvos Respublikos nekilnojamojo kultūros paveldo apsaugos įstatymu, yra nustatytas ir Kultūros vertybių registro informacinėje sistemoje registruotas kraštovaizdžio vertingųjų savybių pobūdis, išskyrus atvejus, kai įrengiama ne daugiau kaip viena ir ne aukštesnė kaip 25 m (matuojant iki aukščiausio konstrukcijų taško) vėjo elektrinė sodyboje ar prie ūkinių pastatų;
+3.8.2. vėjo elektrinę planuojama statyti arčiau kaip 1 km atstumu nuo saugomos teritorijos ar nekilnojamosios kultūros vertybės, kuriai, vadovaujantis Lietuvos Respublikos nekilnojamojo kultūros paveldo apsaugos įstatymu, yra nustatytas ir Kultūros vertybių registro informacinėje sistemoje registruotas kraštovaizdžio vertingųjų savybių pobūdis, išskyrus atvejus, kai įrengiama ne daugiau kaip viena ir ne aukštesnė kaip 25 m (matuojant iki aukščiausio konstrukcijų taško) vėjo elektrinė sodyboje ar prie ūkinių pastatų;
+
+3.8.3. planuojama statyti 7 ar daugiau vėjo elektrinių, kurių aukštis – ne mažesnis kaip 50 m (matuojant iki aukščiausio konstrukcijų taško, įskaitant ir sparnuotės aukštį), ir atstumas nuo planuojamų statyti vėjo elektrinių iki pastatytų, statomų ar planuojamų statyti vėjo elektrinių yra 5 km ar mažesnis (matuojant tarp stiebų centrų) arba kai šie skaičiai ir atstumo dydžiai pasiekiami, įskaitant jau pastatytas, statomas ar planuojamas statyti vėjo elektrines, kurių aukštis – ne mažesnis kaip 50 m (matuojant iki aukščiausio konstrukcijų taško, įskaitant ir sparnuotės aukštį), kurias planuojama statyti teritorijoje, nurodytoje paspartintos atsinaujinančių išteklių energijos plėtros zonų plane (-uose), patvirtintame (-uose) Atsinaujinančių išteklių energetikos įstatyme nustatyta tvarka, ir veikla atitinka paspartintos atsinaujinančių išteklių energijos plėtros zonos plane (-uose) nustatytas plėtros taisykles ir poveikio mažinimo priemones;
 
 Papunkčio pakeitimai:
 [Nr. XV-334](../../pakeitimai/2025/XV-334.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11994
