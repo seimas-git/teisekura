@@ -792,6 +792,10 @@ Papildyta straipsnio punktu:
 Papildyta straipsnio punktu:
 [Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
 
+514) tvirtina kompensavimo dėl elektros energijos paklausos telkimo aktyvavimo tvarkos aprašą;
+Papildyta straipsnio punktu:
+[Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
+
 52) šio įstatymo ir kitų Lietuvos Respublikos teisės aktų bei tiesiogiai taikomų Europos Sąjungos teisės aktų, reglamentuojančių šio įstatymo reguliavimo dalyką, pagrindu priima teisės aktus, atlieka kitas Lietuvos Respublikos įstatymų, tiesiogiai taikomu Europos Sąjungos teisės aktu ir ratifikuota Lietuvos Respublikos tarptautine sutartimi pavestas funkcijas.
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2868](../../pakeitimai/2020/XIII-2868.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09587
@@ -3070,9 +3074,18 @@ Papildyta straipsniu:
 
 4) žalos, kurią buitinis vartotojas patyrė dėl nepriklausomo tiekėjo nesuteiktų į elektros energijos pirkimo–pardavimo ir persiuntimo paslaugos teikimo sutartį neįtrauktų paslaugų, kurios nėra nepriklausomas elektros energijos tiekimas.
 
-9. Taryba Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka skelbia informaciją apie buitinių vartotojų prašymų dėl nuostolių kompensavimo pateikimą ir nagrinėjimą. Buitinis vartotojas ne vėliau kaip per 3 mėnesius nuo Tarybos informacijos apie prašymų dėl nuostolių kompensavimo pateikimą ir nagrinėjimą paskelbimo dienos turi kreiptis į Tarybą. Prašymai dėl nuostolių kompensavimo nagrinėjami Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka.
+9. Tarybai Vyriausybės nustatyta tvarka paskelbus informaciją apie buitinių vartotojų prašymų dėl nuostolių kompensavimo pateikimą ir nagrinėjimą:
 
-10. Prievolių įvykdymo užtikrinimo suma Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka proporcingai pagal elektros energijos suvartojimą padalijama visiems į Tarybą besikreipusiems buitiniams vartotojams ir Tarybos išmokama besikreipusiems buitiniams vartotojams ne vėliau kaip per 5 darbo dienas nuo šio straipsnio 11 dalyje nustatyta tvarka išmokos gavimo dienos Taryboje.
+1) buitinis vartotojas ne vėliau kaip per vieną mėnesį nuo Tarybos informacijos apie prašymų dėl nuostolių kompensavimo pateikimą ir nagrinėjimą paskelbimo dienos turi kreiptis į Tarybą ir pateikti prašymą dėl nuostolių kompensavimo. Prašymai dėl nuostolių kompensavimo nagrinėjami Vyriausybės nustatyta tvarka;
+
+2) nepriklausomas tiekėjas per 10 darbo dienų nuo Tarybos paskelbto pranešimo apie buitinių vartotojų prašymų dėl nuostolių kompensavimo priėmimą paskelbimo dienos Vyriausybės nustatyta tvarka turi pateikti Tarybai buitinių vartotojų, kurie dėl šio straipsnio 7 dalyje nurodytų aplinkybių atsiradimo patyrė nuostolių, sąrašą, nurodydamas buitinio vartotojo vardą, pavardę, buitinio vartotojo kodą, objekto numerį ir adresą.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
+
+10. Taryba apskaičiuoja buitinių vartotojų patirtą nuostolių sumą proporcingai prievolių įvykdymo užtikrinimo sumos ir visų buitinių vartotojų pateiktų reikalavimų santykiui Vyriausybės nustatyta tvarka. Apskaičiuota nuostolio suma visiems į Tarybą besikreipusiems buitiniams vartotojams išmokama ne vėliau kaip per 5 darbo dienas nuo išmokos gavimo šio straipsnio 11 dalyje nustatyta tvarka Taryboje dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
 
 11. Taryba, nedelsdama, ne vėliau kaip per 5 darbo dienas nuo visų buitinių vartotojų prašymų išnagrinėjimo, finansų įstaigai pateikia rašytinį reikalavimą ir jį patvirtinančius dokumentus dėl prievolių įvykdymo užtikrinime nurodytos sumos. Finansų įstaiga prievolių įvykdymo užtikrinime nurodytą sumą, skirtą buitinio vartotojo nuostoliams kompensuoti, turi išmokėti Tarybai ne vėliau kaip per 10 darbo dienų nuo Tarybos rašytinio reikalavimo ir jį patvirtinančių dokumentų gavimo dienos.
 
@@ -4089,6 +4102,10 @@ Straipsnio pakeitimai:
 9. Perdavimo sistemos operatorius ir skirstomųjų tinklų operatorius keičiasi informacija apie paklausos telkėjų telkiamus vartotojų objektus ir (ar) elektros energijos gamybos įrenginius naudojimosi centralizuota energijos duomenų platforma tvarkos apraše nustatyta tvarka.
 
 10. Perdavimo sistemos operatorius ir skirstomųjų tinklų operatorius turi teisę gauti duomenis iš skirtųjų matuoklių. Duomenų mainų sąlygos nustatomos perdavimo sistemos operatoriaus rengiamame telkiant perdavimo sistemos operatoriui suteiktų paslaugų apimties nustatymo tvarkos apraše ir skirstomųjų tinklų operatoriaus rengiamame prekybos lankstumo paslaugomis tvarkos apraše.
+
+11. Kai dėl paklausos telkėjo tinklų operatoriui suteiktos paklausos telkimo paslaugos kitas rinkos dalyvis ar to rinkos dalyvio už disbalansą atsakinga šalis patiria sąnaudų, šios sąnaudos kompensuojamos Tarybos nustatyta tvarka. Tokios finansinės kompensacijos dydis turi būti pagrįstas sąnaudų, kurias patiria telkiant paklausą dalyvaujančių vartotojų tiekėjai arba tiekėjų už disbalansą atsakingos šalys ir kurios patiriamos tuo metu, kai buvo aktyvuotas paklausos telkėjo pasiūlymas, dydžiu ir negali jų viršyti. Dėl tokios finansinės kompensacijos neturi būti sudaromos kliūtys patekti į rinką paklausos telkimu užsiimantiems rinkos dalyviams arba kliūtys tinklų operatoriams užsitikrinti reikalingas lankstumo paslaugas. Nustatant kompensacijos apskaičiavimo metodą, įvertinama nepriklausomų telkėjų kitiems rinkos dalyviams teikiama nauda. Tarybos tvirtinamame kompensavimo dėl elektros energijos paklausos telkimo aktyvavimo tvarkos apraše nustatoma kompensacijos apskaičiavimo tvarka, subjektai, atsakingi už kompensacijos apskaičiavimą, duomenų, reikalingų kompensacijai apskaičiuoti, pateikimo ir (ar) apsikeitimo tvarka, kompensacijų mokėjimo ar įskaitymo tvarka.
+Papildyta straipsnio dalimi:
+[Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
 
 Papildyta straipsniu:
 [Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
