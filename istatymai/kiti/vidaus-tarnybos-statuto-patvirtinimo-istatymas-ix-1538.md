@@ -601,7 +601,9 @@ Pareigūnai į aukštesnes pareigas gali būti perkeliami tarnybinės veiklos ve
 
 28 straipsnis. Centrinių statutinių įstaigų vadovų ir vadovų pavaduotojų skyrimo tvarka
 
-1. Centrinių statutinių įstaigų vadovus 5 metams į pareigas skiria ir iš jų atleidžia Vyriausybė ministro teikimu, jeigu kituose šių įstaigų veiklą reglamentuojančiuose įstatymuose nenustatyta kitaip. Centrinių statutinių įstaigų vadovai šias pareigas gali eiti ne daugiau kaip dvi kadencijas iš eilės. Centrinės statutinės įstaigos vadovas, kurio veiklą, pasibaigus jo pirmajai kadencijai, ministro sudaryta tarnybinės veiklos vertinimo komisija įvertina kaip viršijančią lūkesčius arba atitinkančią lūkesčius (iki 2023 m. gruodžio 31 d. įvertinta gerai ir (ar) labai gerai), gali būti teikiamas skirti į šias pareigas antrai kadencijai. Centrinių statutinių įstaigų vadovai yra tiesiogiai pavaldūs ir atskaitingi ministrui, jeigu kituose šių įstaigų veiklą reglamentuojančiuose įstatymuose nenustatyta kitaip.
+1. Centrinių statutinių įstaigų vadovus 5 metams į pareigas skiria ir iš jų atleidžia Vyriausybė ministro teikimu, jeigu kituose šių įstaigų veiklą reglamentuojančiuose įstatymuose nenustatyta kitaip. Centrinių statutinių įstaigų vadovai šias pareigas gali eiti ne daugiau kaip dvi kadencijas iš eilės. Centrinės statutinės įstaigos vadovas, kurio tarnybinę veiklą ministro sudaryta tarnybinės veiklos vertinimo komisija Statuto 36 straipsnio 2 dalyje nustatyta tvarka įvertina kaip viršijančią lūkesčius arba atitinkančią lūkesčius, gali būti teikiamas skirti į šias pareigas antrai kadencijai. Centrinių statutinių įstaigų vadovai yra tiesiogiai pavaldūs ir atskaitingi ministrui, jeigu kituose šių įstaigų veiklą reglamentuojančiuose įstatymuose nenustatyta kitaip.
+Straipsnio dalies pakeitimai:
+[Nr. XV-689](../../pakeitimai/2025/XV-689.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22979
 
 2. Centrinių statutinių įstaigų vadovai turi turėti ne žemesnį kaip magistro kvalifikacinį laipsnį arba jam lygiavertę aukštojo mokslo kvalifikaciją ir ne trumpesnę kaip 3 metų darbo einant vadovaujančias pareigas vidaus tarnybos sistemoje patirtį, jeigu įstatymuose, reglamentuojančiuose centrinių statutinių įstaigų veiklą, nenustatyta kitaip.
 
@@ -1455,7 +1457,12 @@ PAREIGŪNŲ MATERIALINIS APRŪPINIMAS, PENSIJOS IR KITOS SOCIALINĖS GARANTIJOS
 
 66 straipsnis. Pareigūnų ir kursantų aprūpinimas maistu
 
-Pareigūnai ir kursantai jų pasitelkimo statutinių įstaigų veiklą reglamentuojančiuose įstatymuose nustatytoms funkcijoms atlikti specialių tarnybinių užduočių, susijusių su apribojimu palikti specialios tarnybinės užduoties vietą, vykdymo laikotarpiu, taip pat atliekantys tarnybą lauko sąlygomis (lauke arba nešildomose patalpose) pareigūnai ir kursantai aprūpinami maistu pagal Vyriausybės ar jos įgaliotos institucijos nustatytas fiziologines mitybos normas arba jiems mokama Vyriausybės ar jos įgaliotos institucijos nustatyto dydžio maitinimosi išlaidų piniginė kompensacija. Pareigūnų ir kursantų jų pasitelkimo laikotarpiu aprūpinimo maistu tvarką ir maitinimosi išlaidų piniginės kompensacijos mokėjimo tvarką nustato centrinių statutinių įstaigų vadovai.
+1. Pareigūnai ir kursantai jų pasitelkimo statutinių įstaigų veiklą reglamentuojančiuose įstatymuose nustatytoms funkcijoms atlikti specialių tarnybinių užduočių, susijusių su apribojimu palikti specialios tarnybinės užduoties vietą, vykdymo laikotarpiu, taip pat atliekantys tarnybą lauko sąlygomis (lauke arba nešildomose patalpose) pareigūnai ir kursantai aprūpinami maistu pagal Vyriausybės ar jos įgaliotos institucijos nustatytas fiziologines mitybos normas arba jiems mokama Vyriausybės ar jos įgaliotos institucijos nustatyto dydžio maitinimosi išlaidų piniginė kompensacija. Pareigūnų ir kursantų jų pasitelkimo laikotarpiu aprūpinimo maistu tvarką ir maitinimosi išlaidų piniginės kompensacijos mokėjimo tvarką nustato centrinių statutinių įstaigų vadovai.
+
+2. Iš centrinei statutinei įstaigai skirtų valstybės biudžeto asignavimų ir kitų teisėtai gautų lėšų centrinės statutinės įstaigos vadovo nustatyta tvarka kursantai gali būti aprūpinami maistu pagal Vyriausybės ar jos įgaliotos institucijos nustatytas fiziologines mitybos normas arba jiems profesinio ir įvadinio mokymo statutinėje profesinio mokymo įstaigoje metu gali būti mokama Vyriausybės ar jos įgaliotos institucijos nustatyto dydžio maitinimosi išlaidų piniginė kompensacija.
+
+Straipsnio pakeitimai:
+[Nr. XV-689](../../pakeitimai/2025/XV-689.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22979
 
 67 straipsnis. Pareigūnų ir kursantų draudimas ir pareigūnų pensijos
 
