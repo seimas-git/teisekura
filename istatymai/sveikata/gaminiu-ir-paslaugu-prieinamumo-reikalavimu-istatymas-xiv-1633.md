@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: TAR 2022-12-22, i. k. 2022-26360
+
 LIETUVOS RESPUBLIKOS
 GAMINIŲ IR PASLAUGŲ PRIEINAMUMO REIKALAVIMŲ
 ĮSTATYMAS
@@ -14,7 +16,9 @@ BENDROSIOS NUOSTATOS
 
 2. Šio įstatymo tikslas – užtikrinti, kad Lietuvos Respublikos rinkai (toliau – rinka) būtų pateikiami tik prieinamumo reikalavimus atitinkantys gaminiai ir paslaugos, jeigu šiems gaminiams ir paslaugoms taikomi prieinamumo reikalavimai.
 
-3. Šiuo įstatymu įgyvendinamas Europos Sąjungos (toliau – ES) teisės aktas, nurodytas šio įstatymo 3 priede.
+3. Šio įstatymo nuostatos suderintos su Europos Sąjungos teisės aktais, nurodytais šio įstatymo 3 priede.
+Straipsnio dalies pakeitimai:
+[Nr. XV-760](../../pakeitimai/2026/XV-760.md), 2026-03-10, paskelbta TAR 2026-03-13, i. k. 2026-04023
 
 2 straipsnis. Įstatymo taikymas
 
@@ -34,13 +38,18 @@ BENDROSIOS NUOSTATOS
 
 3. Šio straipsnio 2 dalyje nurodyti gaminiai, kurie yra geležinkelių sistemos sąveikaujančios dalys, turi atitikti šiame įstatyme nustatytus reikalavimus, taip pat reikalavimus, nustatytus geležinkelių techninio sąveikumo specifikacijose ir (ar) ES specifikacijose. Gaminių, kurie yra taip pat ir geležinkelių sistemos sąveikaujančios dalys, atitiktis įvertinama šio įstatymo ir Lietuvos Respublikos geležinkelių transporto eismo saugos įstatymo ir jo įgyvendinamųjų teisės aktų nustatyta tvarka.
 
-4. Šis įstatymas taikomas šioms paslaugoms:
+4. Šis įstatymas taikomas šioms paslaugoms, teikiamoms vartotojams:
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-760](../../pakeitimai/2026/XV-760.md), 2026-03-10, paskelbta TAR 2026-03-13, i. k. 2026-04023
 
 1) elektroninių ryšių paslaugoms, išskyrus perdavimo (siuntimo) paslaugas, naudojamas įrenginių tarpusavio sąveikos paslaugoms teikti;
 
 2) audiovizualinės žiniasklaidos paslaugų prieigos paslaugoms;
 
-3) šiems keleivinio oro, autobusų ir vandens transporto paslaugų, išskyrus mieste ir priemiesčiuose teikiamas transporto paslaugas, keleivių vežimo geležinkelių transportu paslaugų elementams: interneto svetainėms, nešiojamaisiais prietaisais teikiamoms paslaugoms (įskaitant mobiliąsias programas), elektroniniams bilietams ir elektroninių bilietų pardavimo paslaugoms, informacijos apie transporto paslaugas, įskaitant kelionių informaciją realiuoju laiku, teikimo paslaugoms, informaciniams ekranams ir interaktyviesiems savitarnos terminalams. Paslaugų prieinamumo reikalavimai informaciniams ekranams taikomi tik Lietuvos Respublikos teritorijoje esantiems interaktyviesiems ekranams, taip pat Lietuvos Respublikos teritorijoje esantiems interaktyviesiems savitarnos terminalams, išskyrus ekranus ir terminalus, kurie yra įmontuotos transporto priemonių, orlaivių, laivų arba geležinkelių riedmenų sudedamosios dalys;
+3) šiems keleivinio oro, autobusų ir vandens transporto paslaugų, keleivių vežimo geležinkelių transportu paslaugų elementams: interneto svetainėms, nešiojamaisiais prietaisais teikiamoms paslaugoms (įskaitant mobiliąsias programas), elektroniniams bilietams ir elektroninių transporto bilietų pardavimo paslaugoms, informacijos apie transporto paslaugas, įskaitant kelionių informaciją realiuoju laiku, teikimo paslaugoms, informaciniams ekranams ir interaktyviesiems savitarnos terminalams. Mieste ir priemiesčiuose teikiamų transporto paslaugų prieinamumo reikalavimai taikomi tik tiems interaktyviesiems savitarnos terminalams, kurie nėra transporto priemonių, orlaivių, laivų ir riedmenų, naudojamų bet kuriai keleivinio transporto paslaugų daliai teikti, įmontuotos sudedamosios dalys. Paslaugų prieinamumo reikalavimai informaciniams ekranams taikomi tik Lietuvos Respublikos teritorijoje esantiems interaktyviesiems ekranams, išskyrus ekranus, kurie yra įmontuotos transporto priemonių, orlaivių, laivų arba geležinkelių riedmenų sudedamosios dalys;
+Straipsnio punkto pakeitimai:
+[Nr. XV-760](../../pakeitimai/2026/XV-760.md), 2026-03-10, paskelbta TAR 2026-03-13, i. k. 2026-04023
 
 4) banko paslaugoms vartotojams;
 
@@ -48,7 +57,9 @@ BENDROSIOS NUOSTATOS
 
 6) elektroninės prekybos paslaugoms.
 
-5. Šis įstatymas taip pat taikomas atsakymams į pagalbos prašymus, kurie gaunami skubiosios pagalbos tarnybų ryšio numeriu 112.
+5. Neteko galios nuo 2026-04-01
+Straipsnio dalies naikinimas:
+[Nr. XV-760](../../pakeitimai/2026/XV-760.md), 2026-03-10, paskelbta TAR 2026-03-13, i. k. 2026-04023
 
 6. Šis įstatymas netaikomas šiam interneto svetainių ir mobiliųjų programų turiniui:
 
@@ -64,11 +75,22 @@ BENDROSIOS NUOSTATOS
 
 7. Paslaugos, kurios atitinka prieinamos informacijos ir informacijos apie prieinamumą teikimo reikalavimus, nustatytus 2004 m. vasario 11 d. Europos Parlamento ir Tarybos reglamente (EB) Nr. 261/2004, nustatančiame bendras kompensavimo ir pagalbos keleiviams taisykles atsisakymo vežti ir skrydžių atšaukimo arba atidėjimo ilgam laikui atveju, panaikinančiame Reglamentą (EEB) Nr. 295/91, 2006 m. liepos 5 d. Europos Parlamento ir Tarybos reglamente (EB) Nr. 1107/2006 dėl neįgalių asmenų ir ribotos judėsenos asmenų teisių keliaujant oru, 2010 m. lapkričio 24 d. Europos Parlamento ir Tarybos reglamente (ES) Nr. 1177/2010 dėl jūrų ir vidaus vandenų keliais vykstančių keleivių teisių, kuriuo iš dalies keičiamas Reglamentas (EB) Nr. 2006/2004, 2011 m. vasario 16 d. Europos Parlamento ir Tarybos reglamente (ES) Nr. 181/2011 dėl miesto ir tolimojo susisiekimo autobusų transporto keleivių teisių, kuriuo iš dalies keičiamas Reglamentas (EB) Nr. 2006/2004, 2011 m. gegužės 5 d. Komisijos reglamente (ES) Nr. 454/2011 dėl transeuropinės geležinkelių sistemos telematikos priemonių keleivių vežimo paslaugoms posistemio techninės sąveikos specifikacijos su visais pakeitimais, 2014 m. lapkričio 18 d. Komisijos reglamente (ES) Nr. 1300/2014 dėl Sąjungos geležinkelių sistemos prieinamumo neįgaliesiems ir riboto judumo asmenims techninių sąveikos specifikacijų su visais pakeitimais, 2021 m. balandžio 29 d. Europos Parlamento ir Tarybos reglamente (ES) 2021/782 dėl geležinkelių keleivių teisių ir pareigų, laikomos atitinkančiomis šio įstatymo reikalavimus. Jeigu šiame įstatyme ir jo įgyvendinamuosiuose teisės aktuose numatomi reikalavimai, kuriais papildomi šioje dalyje nurodytų teisės aktų nustatyti reikalavimai, turi būti taikomi ir šie papildomi reikalavimai.
 
+8. Šis įstatymas netaikomas teisiniams santykiams, kuriuos reglamentuoja Lietuvos Respublikos autorių teisių ir gretutinių teisių įstatymo 25 straipsnis ir 2017 m. rugsėjo 13 d. Europos Parlamento ir Tarybos reglamentas (ES) 2017/1563 dėl Sąjungos ir trečiųjų šalių tarpvalstybinio keitimosi autorių ir gretutinių teisių saugomų tam tikrų kūrinių ir kitų objektų prieinamos formos kopijomis aklų, regos sutrikimų ar kitą spausdinto teksto skaitymo negalią turinčių asmenų labui.
+Papildyta straipsnio dalimi:
+[Nr. XV-760](../../pakeitimai/2026/XV-760.md), 2026-03-10, paskelbta TAR 2026-03-13, i. k. 2026-04023
+
+9. Šio įstatymo VII skyriaus nuostatos netaikomos ekonominės veiklos vykdytojams, dalyvaujantiems viešųjų pirkimų procedūrose, kurios reglamentuojamos Lietuvos Respublikos viešųjų pirkimų įstatyme ar Lietuvos Respublikos pirkimų, atliekamų vandentvarkos, energetikos, transporto ar pašto paslaugų srities perkančiųjų subjektų, įstatyme.
+Papildyta straipsnio dalimi:
+[Nr. XV-760](../../pakeitimai/2026/XV-760.md), 2026-03-10, paskelbta TAR 2026-03-13, i. k. 2026-04023
+
 3 straipsnis. Pagrindinės šio įstatymo sąvokos
 
 1. Audiovizualinės žiniasklaidos paslaugų prieigos paslaugos – paslaugos, kurios teikiamos elektroninių ryšių tinklais ir kuriomis naudojamasi siekiant identifikuoti, pasirinkti, peržiūrėti audiovizualinės žiniasklaidos paslaugas ir naudotis visomis teikiamomis funkcijomis, kaip antai subtitrais kurtiesiems ir klausos sutrikimų turintiems asmenims, garsiniu vaizdavimu, įgarsintais subtitrais ir vertimu į gestų kalbą, sukuriamais įgyvendinant priemones, kuriomis siekiama užtikrinti paslaugų prieinamumą, kaip tai numatyta Lietuvos Respublikos visuomenės informavimo įstatymo 34 straipsnyje, ir gauti apie jas informaciją, įskaitant ir elektroninius programų vadovus.
 
-2. Banko paslaugos vartotojams – šios vartotojams teikiamos bankų ir kitų finansų įstaigų teikiamos finansinės paslaugos:
+2. Banko paslaugos vartotojams – šios vartotojams teikiamos finansinės paslaugos:
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-760](../../pakeitimai/2026/XV-760.md), 2026-03-10, paskelbta TAR 2026-03-13, i. k. 2026-04023
 
 1) su nekilnojamuoju turtu susijusio kredito, kuriam taikomas Lietuvos Respublikos su nekilnojamuoju turtu susijusio kredito įstatymas, teikimas;
 
@@ -88,33 +110,65 @@ BENDROSIOS NUOSTATOS
 
 6. Elektroninės prekybos paslaugos – paslaugos, teikiamos nuotoliniu būdu, naudojant interneto svetaines ir nešiojamuosius prietaisus, elektroninėmis priemonėmis ir individualiu vartotojo prašymu siekiant sudaryti vartojimo sutartį.
 
-7. Gaminys – gamybos proceso metu pagaminta medžiaga, preparatas ar prekė, išskyrus maistą, pašarus, gyvus augalus ir gyvūnus, žmogaus kilmės gaminius bei augalinės ir gyvūninės kilmės gaminius, tiesiogiai susijusius su jų būsima reprodukcija.
+7. Elektroninių transporto bilietų pardavimo paslaugos – transporto bilietų pardavimo paslaugos, teikiamos naudojant sistemas, kuriose perkami keleivinio transporto bilietai, be kita ko, internetu, naudojantis įrenginiu su interaktyviaisiais kompiuteriniais pajėgumais, ir pateikiami pirkėjui elektronine forma, kad juos būtų galima išspausdinti arba keliaujant parodyti nešiojamojo įrenginio su interaktyviaisiais kompiuteriniais pajėgumais ekrane.
+Papildyta straipsnio dalimi:
+[Nr. XV-760](../../pakeitimai/2026/XV-760.md), 2026-03-10, paskelbta TAR 2026-03-13, i. k. 2026-04023
 
-8. Interaktyvieji kompiuteriniai pajėgumai – funkcinės galimybės palaikyti žmogaus ir įrenginio sąveiką, sudarant galimybes tvarkyti ir perduoti duomenis, balsą ar vaizdo medžiagą arba bet kokį jų derinį.
+8. Gaminys – gamybos proceso metu pagaminta medžiaga, preparatas ar prekė, išskyrus maistą, pašarus, gyvus augalus ir gyvūnus, žmogaus kilmės gaminius bei augalinės ir gyvūninės kilmės gaminius, tiesiogiai susijusius su jų būsima reprodukcija.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-760](../../pakeitimai/2026/XV-760.md), 2026-03-10, paskelbta TAR 2026-03-13, i. k. 2026-04023
 
-9. Labai maža įmonė – suprantama taip, kaip apibrėžiama Lietuvos Respublikos smulkiojo ir vidutinio verslo plėtros įstatyme.
+9. Interaktyvieji kompiuteriniai pajėgumai – funkcinės galimybės palaikyti žmogaus ir įrenginio sąveiką, sudarant galimybes tvarkyti ir perduoti duomenis, balsą ar vaizdo medžiagą arba bet kokį jų derinį.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-760](../../pakeitimai/2026/XV-760.md), 2026-03-10, paskelbta TAR 2026-03-13, i. k. 2026-04023
 
-10. Maža įmonė – suprantama taip, kaip apibrėžiama Smulkiojo ir vidutinio verslo plėtros įstatyme.
+10. Labai maža įmonė – suprantama taip, kaip apibrėžiama Lietuvos Respublikos smulkiojo ir vidutinio verslo plėtros įstatyme.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-760](../../pakeitimai/2026/XV-760.md), 2026-03-10, paskelbta TAR 2026-03-13, i. k. 2026-04023
 
-11. Mokėjimo terminalas – prietaisas, kurio pagrindinė paskirtis yra sudaryti galimybę atlikti mokėjimus fizinėje pardavimo vietoje, naudojant mokėjimo priemones, apibrėžtas Mokėjimų įstatymo 2 straipsnio 32 dalyje.
+11. Maža įmonė – suprantama taip, kaip apibrėžiama Smulkiojo ir vidutinio verslo plėtros įstatyme.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-760](../../pakeitimai/2026/XV-760.md), 2026-03-10, paskelbta TAR 2026-03-13, i. k. 2026-04023
 
-12. Operacinė sistema – programinė įranga, kuria, be kita ko, valdoma sąsaja su išorine aparatine įranga, numatomos užduotys, priskiriama atmintinės talpa ir vartotojui pateikiama numatytoji sąsaja, kai nėra paleista jokia taikomoji programa, įskaitant grafinę vartotojo sąsają, nepriklausomai nuo to, ar tokia programinė įranga yra integruota į vartotojų bendrosios paskirties kompiuterių aparatinę įrangą, ar ji yra savarankiška programinė įranga, skirta naudoti bendrosios paskirties vartotojų kompiuterių aparatinėje įrangoje, bet neįskaitant operacinės sistemos paleidyklės, BIOS sistemos ar kitos programinės aparatinės įrangos, reikalingos paleidžiant arba diegiant operacinę sistemą.
+12. Mokėjimo terminalas – prietaisas, kurio pagrindinė paskirtis yra sudaryti galimybę atlikti mokėjimus fizinėje pardavimo vietoje, naudojant mokėjimo priemones, apibrėžtas Mokėjimų įstatymo 2 straipsnio 32 dalyje.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-760](../../pakeitimai/2026/XV-760.md), 2026-03-10, paskelbta TAR 2026-03-13, i. k. 2026-04023
 
-13. Pašalinimas iš rinkos – priemonė, kuria siekiama užkirsti kelią tiekimo grandinėje esančio gaminio tiekimui rinkai.
+13. Operacinė sistema – programinė įranga, kuria, be kita ko, valdoma sąsaja su išorine aparatine įranga, numatomos užduotys, priskiriama atmintinės talpa ir vartotojui pateikiama numatytoji sąsaja, kai nėra paleista jokia taikomoji programa, įskaitant grafinę vartotojo sąsają, nepriklausomai nuo to, ar tokia programinė įranga yra integruota į vartotojų bendrosios paskirties kompiuterių aparatinę įrangą, ar ji yra savarankiška programinė įranga, skirta naudoti bendrosios paskirties vartotojų kompiuterių aparatinėje įrangoje, bet neįskaitant operacinės sistemos paleidyklės, BIOS sistemos ar kitos programinės aparatinės įrangos, reikalingos paleidžiant arba diegiant operacinę sistemą.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-760](../../pakeitimai/2026/XV-760.md), 2026-03-10, paskelbta TAR 2026-03-13, i. k. 2026-04023
 
-14. Prieinamumo reikalavimai – šio įstatymo 1 priede nustatyti reikalavimai gaminių ir (ar) paslaugų savybėms, elementams ir (ar) funkcijoms, siekiant, kad gaminiai ir (ar) paslaugos atitiktų universalaus dizaino principus ir kad atitinkamais gaminiais ir (ar) paslaugomis pagal numatytą paskirtį galėtų naudotis kuo daugiau asmenų su negalia.
+14. Pašalinimas iš rinkos – priemonė, kuria siekiama užkirsti kelią tiekimo grandinėje esančio gaminio tiekimui rinkai.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-760](../../pakeitimai/2026/XV-760.md), 2026-03-10, paskelbta TAR 2026-03-13, i. k. 2026-04023
 
-15. Realiuoju laiku perduodamas tekstas – tekstinis dviejų ar daugiau asmenų pokalbis, kai įvedamo teksto ženklai siunčiami taip, kad pokalbis suvokiamas kaip nenutrūkstamas.
+15. Prieinamumo reikalavimai – šio įstatymo 1 priede nustatyti reikalavimai gaminių ir (ar) paslaugų savybėms, elementams ir (ar) funkcijoms, siekiant, kad gaminiai ir (ar) paslaugos atitiktų universalaus dizaino principus ir kad atitinkamais gaminiais ir (ar) paslaugomis pagal numatytą paskirtį galėtų naudotis kuo daugiau asmenų su negalia.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-760](../../pakeitimai/2026/XV-760.md), 2026-03-10, paskelbta TAR 2026-03-13, i. k. 2026-04023
 
-16. Rinkos priežiūros institucija – viena iš šio įstatymo 6 straipsnyje nurodytų institucijų, vykdančių gaminių ir paslaugų prieinamumo reikalavimų laikymosi priežiūrą.
+16. Realiuoju laiku perduodamas tekstas – tekstinis dviejų ar daugiau asmenų pokalbis, kai įvedamo teksto ženklai siunčiami taip, kad pokalbis suvokiamas kaip nenutrūkstamas.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-760](../../pakeitimai/2026/XV-760.md), 2026-03-10, paskelbta TAR 2026-03-13, i. k. 2026-04023
 
-17. Vartotojų bendrosios paskirties kompiuterių aparatinės įrangos sistema – vartotojams naudoti skirtas įvairios paskirties aparatinės įrangos derinys – sukomplektuotas kompiuteris (įskaitant asmeninius, stalinius, knyginius ir planšetinius kompiuterius bei išmaniuosius telefonus), kuris kartu su atitinkama programine įranga yra pajėgus atlikti bendriausias kompiuterines užduotis.
+17. Rinkos priežiūros institucija – viena iš šio įstatymo 6 straipsnyje nurodytų institucijų, vykdančių gaminių ir paslaugų prieinamumo reikalavimų laikymosi priežiūrą.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-760](../../pakeitimai/2026/XV-760.md), 2026-03-10, paskelbta TAR 2026-03-13, i. k. 2026-04023
 
-18. Vartotojų prieigos prie audiovizualinės žiniasklaidos paslaugų interaktyvusis įrenginys – įrenginys, kurio pagrindinė paskirtis yra suteikti vartotojui prieigą prie audiovizualinės žiniasklaidos paslaugų.
+18. Vartotojų bendrosios paskirties kompiuterių aparatinės įrangos sistema – vartotojams naudoti skirtas įvairios paskirties aparatinės įrangos derinys – sukomplektuotas kompiuteris (įskaitant asmeninius, stalinius, knyginius ir planšetinius kompiuterius bei išmaniuosius telefonus), kuris kartu su atitinkama programine įranga yra pajėgus atlikti bendriausias kompiuterines užduotis.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-760](../../pakeitimai/2026/XV-760.md), 2026-03-10, paskelbta TAR 2026-03-13, i. k. 2026-04023
 
-19. Vidutinė įmonė – suprantama taip, kaip apibrėžiama Smulkiojo ir vidutinio verslo plėtros įstatyme.
+19. Vartotojų prieigos prie audiovizualinės žiniasklaidos paslaugų interaktyvusis įrenginys – įrenginys, kurio pagrindinė paskirtis yra suteikti vartotojui prieigą prie audiovizualinės žiniasklaidos paslaugų.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-760](../../pakeitimai/2026/XV-760.md), 2026-03-10, paskelbta TAR 2026-03-13, i. k. 2026-04023
 
-20. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Reglamente (EB) Nr. 1107/2006, 2008 m. liepos 9 d. Europos Parlamento ir Tarybos reglamente (EB) Nr. 765/2008, nustatančiame akreditavimo reikalavimus ir panaikinančiame Reglamentą (EEB) Nr. 339/93, su visais pakeitimais, 2019 m. birželio 20 d. Europos Parlamento ir Tarybos reglamente (ES) Nr. 2019/1020 dėl rinkos priežiūros ir gaminių atitikties, kuriuo iš dalies keičiama Direktyva 2004/42/EB ir reglamentai (EB) Nr. 765/2008 ir (ES) Nr. 305/2011, Reglamente (ES) Nr. 1177/2010, Reglamente (ES) Nr. 181/2011, 2012 m. spalio 25 d. Europos Parlamento ir Tarybos reglamente (ES) Nr. 1025/2012 dėl Europos standartizacijos, kuriuo iš dalies keičiamos Tarybos direktyvos 89/686/EEB ir 93/15/EEB ir Europos Parlamento ir Tarybos direktyvos 94/9/EB, 94/25/EB, 95/16/EB, 97/23/EB, 98/34/EB, 2004/22/EB, 2007/23/EB, 2009/23/EB ir 2009/105/EB ir panaikinamas Tarybos sprendimas 87/95/EEB ir Europos Parlamento ir Tarybos sprendimas Nr. 1673/2006/EB, Reglamente (ES) 2021/782, Lietuvos Respublikos civiliniame kodekse, Lietuvos Respublikos geležinkelių transporto kodekse, Lietuvos Respublikos kelių transporto kodekse, Lietuvos Respublikos bendrojo pagalbos centro įstatyme, Lietuvos Respublikos neįgaliųjų socialinės integracijos įstatyme, Lietuvos Respublikos paslaugų įstatyme, Visuomenės informavimo įstatyme, Lietuvos Respublikos elektroninių ryšių įstatyme, Lietuvos Respublikos vartotojų teisių apsaugos įstatyme, Smulkiojo ir vidutinio verslo plėtros įstatyme, Mokėjimų įstatyme, Lietuvos Respublikos transporto veiklos pagrindų įstatyme, Geležinkelių transporto eismo saugos įstatyme, Lietuvos Respublikos viešojo administravimo įstatyme.
+20. Vidutinė įmonė – suprantama taip, kaip apibrėžiama Smulkiojo ir vidutinio verslo plėtros įstatyme.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-760](../../pakeitimai/2026/XV-760.md), 2026-03-10, paskelbta TAR 2026-03-13, i. k. 2026-04023
+
+21. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Reglamente (EB) Nr. 1107/2006, 2008 m. liepos 9 d. Europos Parlamento ir Tarybos reglamente (EB) Nr. 765/2008, nustatančiame akreditavimo reikalavimus ir panaikinančiame Reglamentą (EEB) Nr. 339/93, su visais pakeitimais, 2019 m. birželio 20 d. Europos Parlamento ir Tarybos reglamente (ES) Nr. 2019/1020 dėl rinkos priežiūros ir gaminių atitikties, kuriuo iš dalies keičiama Direktyva 2004/42/EB ir reglamentai (EB) Nr. 765/2008 ir (ES) Nr. 305/2011, su visais pakeitimais, Reglamente (ES) Nr. 1177/2010, Reglamente (ES) Nr. 181/2011, 2012 m. spalio 25 d. Europos Parlamento ir Tarybos reglamente (ES) Nr. 1025/2012 dėl Europos standartizacijos, kuriuo iš dalies keičiamos Tarybos direktyvos 89/686/EEB ir 93/15/EEB ir Europos Parlamento ir Tarybos direktyvos 94/9/EB, 94/25/EB, 95/16/EB, 97/23/EB, 98/34/EB, 2004/22/EB, 2007/23/EB, 2009/23/EB ir 2009/105/EB ir panaikinamas Tarybos sprendimas 87/95/EEB ir Europos Parlamento ir Tarybos sprendimas Nr. 1673/2006/EB, su visais pakeitimais, Reglamente (ES) 2021/782, Lietuvos Respublikos civiliniame kodekse, Lietuvos Respublikos geležinkelių transporto kodekse, Lietuvos Respublikos kelių transporto kodekse, Lietuvos Respublikos bendrojo pagalbos centro įstatyme, Lietuvos Respublikos asmens su negalia teisių apsaugos pagrindų įstatyme, Lietuvos Respublikos paslaugų įstatyme, Visuomenės informavimo įstatyme, Lietuvos Respublikos elektroninių ryšių įstatyme, Lietuvos Respublikos vartotojų teisių apsaugos įstatyme, Smulkiojo ir vidutinio verslo plėtros įstatyme, Mokėjimų įstatyme, Lietuvos Respublikos transporto veiklos pagrindų įstatyme, Geležinkelių transporto eismo saugos įstatyme, Lietuvos Respublikos viešojo administravimo įstatyme.
+Straipsnio dalies pakeitimai:
+[Nr. XV-760](../../pakeitimai/2026/XV-760.md), 2026-03-10, paskelbta TAR 2026-03-13, i. k. 2026-04023
 
 II SKYRIUS
 GAMINIŲ IR PASLAUGŲ PRIEINAMUMO INSTITUCINĖ SISTEMA
@@ -181,7 +235,9 @@ GAMINIŲ IR PASLAUGŲ PRIEINAMUMO INSTITUCINĖ SISTEMA
 
 4. Valstybinė vartotojų teisių apsaugos tarnyba vykdo rinkos priežiūros funkcijas šio įstatymo:
 
-1) 2 straipsnio 2 dalies 1–3 ir 5 punktuose nurodytų gaminių atžvilgiu;
+1) 2 straipsnio 2 dalyje nurodytų gaminių atžvilgiu;
+Straipsnio punkto pakeitimai:
+[Nr. XV-760](../../pakeitimai/2026/XV-760.md), 2026-03-10, paskelbta TAR 2026-03-13, i. k. 2026-04023
 
 2) 2 straipsnio 4 dalies 4–6 punktuose nurodytų paslaugų atžvilgiu.
 
@@ -193,11 +249,9 @@ GAMINIŲ IR PASLAUGŲ PRIEINAMUMO INSTITUCINĖ SISTEMA
 
 6. Lietuvos Respublikos ryšių reguliavimo tarnyba prižiūri, kaip elektroninių ryšių paslaugų teikėjai laikosi šio įstatymo 2 straipsnio 4 dalies 1 punkte nurodytoms paslaugoms taikomų prieinamumo reikalavimų.
 
-7. Lietuvos radijo ir televizijos komisija vykdo rinkos priežiūros funkcijas šio įstatymo:
-
-1) 2 straipsnio 2 dalies 4 punkte nurodytų gaminių atžvilgiu;
-
-2) 2 straipsnio 4 dalies 2 punkte nurodytų paslaugų atžvilgiu.
+7. Lietuvos radijo ir televizijos komisija vykdo rinkos priežiūros funkcijas šio įstatymo 2 straipsnio 4 dalies 2 punkte nurodytų paslaugų atžvilgiu.
+Straipsnio dalies pakeitimai:
+[Nr. XV-760](../../pakeitimai/2026/XV-760.md), 2026-03-10, paskelbta TAR 2026-03-13, i. k. 2026-04023
 
 III SKYRIUS
 PRIEINAMUMO REIKALAVIMAI
@@ -206,7 +260,13 @@ PRIEINAMUMO REIKALAVIMAI
 
 1. Ekonominės veiklos vykdytojai privalo užtikrinti, kad rinkai pateikiami šio įstatymo 2 straipsnio 2 dalyje nurodyti gaminiai, taip pat šio įstatymo 2 straipsnio 4 dalyje nurodytos teikiamos paslaugos atitiktų šio įstatymo 1 priede nustatytus gaminių ir paslaugų prieinamumo reikalavimus. Paslaugas teikiančios labai mažos įmonės atleidžiamos nuo prieinamumo reikalavimų laikymosi ir pareigų, susijusių su prieinamumo reikalavimų laikymusi.
 
-2. Prieinamumo reikalavimai taip pat taikomi Bendrojo pagalbos centro atsakymui į pagalbos prašymus, gaunamus skubiosios pagalbos tarnybų ryšio numeriu 112.
+2. Neteko galios nuo 2026-04-01
+Straipsnio dalies naikinimas:
+[Nr. XV-760](../../pakeitimai/2026/XV-760.md), 2026-03-10, paskelbta TAR 2026-03-13, i. k. 2026-04023
+
+21. Gaminių ar paslaugų, atitinkančių šio įstatymo 1 priede nustatytus prieinamumo reikalavimus, tiekimas rinkai ar teikimas Lietuvos Respublikos teritorijoje negali būti ribojamas neatitikties prieinamumo reikalavimams pagrindu.
+Papildyta straipsnio dalimi:
+[Nr. XV-760](../../pakeitimai/2026/XV-760.md), 2026-03-10, paskelbta TAR 2026-03-13, i. k. 2026-04023
 
 IV SKYRIUS
 EKONOMINĖS VEIKLOS VYKDYTOJŲ PAREIGOS
@@ -321,11 +381,11 @@ EKONOMINĖS VEIKLOS VYKDYTOJŲ PAREIGOS
 
 2) nebūtų sukelta neproporcinga našta atitinkamiems ekonominės veiklos vykdytojams.
 
-2. Ekonominės veiklos vykdytojai atlieka vertinimą, ar dėl taikytinų prieinamumo reikalavimų laikymosi būtų padaryti esminiai gaminio ar paslaugos pagrindinio pobūdžio keitimai, ar, remiantis šio įstatymo 2 priede nurodytais kriterijais, būtų nustatyta, kad organizacinė ar finansinė našta būtų didesnė už tikėtiną gauti naudą ir galėtų sukelti neproporcingą naštą ekonominės veiklos vykdytojui (toliau – neproporcingos naštos vertinimas).
+2. Ekonominės veiklos vykdytojai atlieka vertinimą, ar dėl taikytinų prieinamumo reikalavimų laikymosi būtų padaryti esminiai gaminio ar paslaugos pagrindinio pobūdžio keitimai, ar, remiantis šio įstatymo 2 priede nurodytais kriterijais, būtų nustatyta, kad organizacinė ar finansinė našta būtų didesnė už tikėtiną gauti naudą ir galėtų sukelti neproporcingą naštą ekonominės veiklos vykdytojui, (toliau – vertinimas).
 
-3. Ekonominės veiklos vykdytojai dokumentuoja neproporcingos naštos vertinimą. Neproporcingos naštos vertinimo ataskaitą jie saugo 5 metus po to, kai gaminys rinkai buvo patiektas paskutinį kartą, arba po to, kai paslauga buvo suteikta paskutinį kartą. Gavę rinkos priežiūros institucijos prašymą, ekonominės veiklos vykdytojai jai raštu pateikia neproporcingos naštos vertinimo ataskaitos kopiją per šios institucijos nurodytą terminą, kuris turi būti ne trumpesnis kaip 3 darbo dienos.
+3. Ekonominės veiklos vykdytojai dokumentuoja vertinimą, nurodytą šio straipsnio 2 dalyje. Vertinimo ataskaitą jie saugo 5 metus po to, kai gaminys rinkai buvo patiektas paskutinį kartą, arba po to, kai paslauga buvo suteikta paskutinį kartą. Gavę rinkos priežiūros institucijos prašymą, ekonominės veiklos vykdytojai jai raštu pateikia vertinimo ataskaitos kopiją per šios institucijos nurodytą terminą, kuris turi būti ne trumpesnis kaip 3 darbo dienos.
 
-4. Gamyba užsiimančioms labai mažoms įmonėms šio straipsnio 3 dalyje įtvirtintas reikalavimas parengti neproporcingos naštos vertinimo ataskaitą netaikomas, tačiau rinkos priežiūros institucijos prašymu tokios įmonės, nusprendusios nesilaikyti vieno ar kelių prieinamumo reikalavimų, pagal šio straipsnio 1 dalį rinkos priežiūros institucijai raštu pateikia faktus, susijusius su neproporcingos naštos vertinimu, per šios institucijos nurodytą terminą, kuris turi būti ne trumpesnis kaip 3 darbo dienos.
+4. Gamyba užsiimančioms labai mažoms įmonėms šio straipsnio 3 dalyje nustatytas reikalavimas parengti vertinimo ataskaitą netaikomas, tačiau rinkos priežiūros institucijos prašymu tokios įmonės, nusprendusios nesilaikyti vieno ar kelių prieinamumo reikalavimų, pagal šio straipsnio 1 dalį rinkos priežiūros institucijai raštu pateikia faktus, susijusius su vertinimu, per šios institucijos nurodytą terminą, kuris turi būti ne trumpesnis kaip 3 darbo dienos.
 
 5. Paslaugų teikėjai, kurie, atsižvelgdami į šio straipsnio 1 dalies 2 punkte nustatytą išlygą, nesilaiko vieno ar kelių prieinamumo reikalavimų, atnaujina neproporcingos naštos vertinimą kiekvienai paslaugų kategorijai ar rūšiai, esant bet kuriai iš šių sąlygų:
 
@@ -335,9 +395,12 @@ EKONOMINĖS VEIKLOS VYKDYTOJŲ PAREIGOS
 
 3) bent kas 5 metus.
 
-6. Jeigu ekonominės veiklos vykdytojai gauna finansavimą, kuris teikiamas siekiant pagerinti prieinamumą, iš kitų finansavimo šaltinių (viešų ar privačių, o ne naudoja nuosavus išteklius), pagal šio straipsnio 1 dalies 2 punktą jie neturi teisės nesilaikyti prieinamumo reikalavimų.
+6. Jeigu ekonominės veiklos vykdytojai gauna finansavimą, kuris teikiamas siekiant pagerinti prieinamumą, iš kitų finansavimo šaltinių (viešųjų ar privačių, o ne naudoja nuosavus išteklius), jiems šio straipsnio 1 dalies 2 punkto nuostata netaikoma.
 
-7. Jeigu ekonominės veiklos vykdytojai dėl kurio nors gaminio ar paslaugos remiasi šio straipsnio 1 dalimi, jie raštu perduoda informaciją, nurodytą šio straipsnio 3 dalyje, atitinkamai rinkos priežiūros institucijai jos nustatyta tvarka nedelsdami, bet ne vėliau kaip per 3 darbo dienas nuo šio straipsnio 2 dalyje nurodyto neproporcingos naštos vertinimo atlikimo dienos. Ši pareiga netaikoma labai mažoms įmonėms.
+7. Jeigu ekonominės veiklos vykdytojai dėl kurio nors gaminio ar paslaugos remiasi šio straipsnio 1 dalimi, jie raštu perduoda informaciją, nurodytą šio straipsnio 3 dalyje, atitinkamai rinkos priežiūros institucijai jos nustatyta tvarka nedelsdami, bet ne vėliau kaip per 3 darbo dienas nuo šio straipsnio 2 dalyje nurodyto vertinimo atlikimo dienos. Ši pareiga netaikoma labai mažoms įmonėms.
+
+Straipsnio pakeitimai:
+[Nr. XV-760](../../pakeitimai/2026/XV-760.md), 2026-03-10, paskelbta TAR 2026-03-13, i. k. 2026-04023
 
 V SKYRIUS
 GAMINIŲ IR PASLAUGŲ ATITIKTIS PRIEINAMUMO REIKALAVIMAMS, JŲ ŽYMĖJIMAS CE ŽENKLU
@@ -374,9 +437,15 @@ GAMINIŲ IR PASLAUGŲ ATITIKTIS PRIEINAMUMO REIKALAVIMAMS, JŲ ŽYMĖJIMAS CE Ž
 
 7. Gamintojas vykdo gamybos vidaus kontrolę, kurią taikydamas jis įvykdo šio straipsnio 5, 6 dalyse ir šio įstatymo 17 straipsnio 1 dalyje nustatytas pareigas ir, prisiimdamas visą atsakomybę, užtikrina ir patvirtina, kad atitinkamas gaminys atitinka atitinkamus prieinamumo reikalavimus.
 
+8. Rinkos priežiūros institucijos reikalavimai dėl techninių dokumentų neturi tapti pertekline administracine našta labai mažoms, mažoms ir vidutinėms įmonėms.
+Papildyta straipsnio dalimi:
+[Nr. XV-760](../../pakeitimai/2026/XV-760.md), 2026-03-10, paskelbta TAR 2026-03-13, i. k. 2026-04023
+
 17 straipsnis. Žymėjimo CE ženklu taisyklės ir sąlygos
 
-1. Kiekvieną atskirą prieinamumo reikalavimus atitinkantį gaminį gamintojas, prieš jį pateikdamas rinkai, pažymi CE ženklu. Gaminys arba jo duomenų lentelė CE ženklu žymimi taip, kad šis ženklas būtų matomas, lengvai įskaitomas ir negalimas ištrinti. Jeigu matomai, įskaitomai ir neištrinamai gaminio arba jo duomenų lentelės pažymėti neįmanoma arba toks žymėjimas negalimas dėl gaminio pobūdžio, CE ženklu pažymima pakuotė ir prie jo pridėti dokumentai.
+1. Kiekvieną atskirą prieinamumo reikalavimus atitinkantį gaminį gamintojas, prieš jį pateikdamas rinkai, pažymi CE ženklu. Atliekant žymėjimą CE ženklu taikomi bendrieji principai, nurodyti Reglamento (EB) Nr. 765/2008 30 straipsnyje. Gaminys arba jo duomenų lentelė CE ženklu žymimi taip, kad šis ženklas būtų matomas, lengvai įskaitomas ir negalimas ištrinti. Jeigu matomai, įskaitomai ir neištrinamai gaminio arba jo duomenų lentelės pažymėti neįmanoma arba toks žymėjimas negalimas dėl gaminio pobūdžio, CE ženklu pažymima pakuotė ir prie jo pridėti dokumentai.
+Straipsnio dalies pakeitimai:
+[Nr. XV-760](../../pakeitimai/2026/XV-760.md), 2026-03-10, paskelbta TAR 2026-03-13, i. k. 2026-04023
 
 2. Šio straipsnio 1 dalyje gamintojo pareigas savo vardu ir atsakomybe gali vykdyti jo įgaliotas atstovas, nurodytas šio įstatymo 9 straipsnyje, jeigu gamintojo pareigos nurodytos įgaliojime.
 
@@ -391,7 +460,9 @@ RINKOS PRIEŽIŪRA PRIEINAMUMO REIKALAVIMŲ ATŽVILGIU
 
 2. Jeigu ekonominės veiklos vykdytojas pasirinko taikyti šio įstatymo 14 straipsnio 1 dalį, atitinkama rinkos priežiūros institucija, vykdydama gaminių rinkos priežiūrą:
 
-1) patikrina, ar ekonominės veiklos vykdytojas atliko neproporcingos naštos vertinimą, ir įvertina šį vertinimą, peržiūrėdama ar, remiantis šio įstatymo 2 priede įtvirtintais kriterijais, dėl to būtų sukelta neproporcinga našta ekonominės veiklos vykdytojui ir būtų padaryti esminiai gaminio ar paslaugos pobūdžio keitimai;
+1) patikrina, ar ekonominės veiklos vykdytojas atliko vertinimą, ir įvertina šį vertinimą, peržiūrėdama, ar, remiantis šio įstatymo 2 priede nustatytais kriterijais, dėl to būtų sukelta neproporcinga našta ekonominės veiklos vykdytojui, ar būtų padaryti esminiai gaminio ar paslaugos pobūdžio keitimai;
+Straipsnio punkto pakeitimai:
+[Nr. XV-760](../../pakeitimai/2026/XV-760.md), 2026-03-10, paskelbta TAR 2026-03-13, i. k. 2026-04023
 
 2) patikrina, kaip laikomasi gaminiams taikytinų prieinamumo reikalavimų.
 
@@ -399,9 +470,14 @@ RINKOS PRIEŽIŪRA PRIEINAMUMO REIKALAVIMŲ ATŽVILGIU
 
 19 straipsnis. Gaminiai, neatitinkantys prieinamumo reikalavimų
 
-1. Jeigu rinkos priežiūros institucija turi pagrįstą pagrindą manyti, kad gaminys neatitinka taikytinų prieinamumo reikalavimų, ji atlieka šio įstatymo pažeidimų nagrinėjimo procedūrą, susijusią su šiuo gaminiu ir apimančią visus gaminiui taikytinus prieinamumo reikalavimus. Atliekant šio įstatymo pažeidimų nagrinėjimo procedūrą, ekonominės veiklos vykdytojai visapusiškai bendradarbiauja su rinkos priežiūros institucija.
+1. Jeigu rinkos priežiūros institucija turi pagrįstą pagrindą manyti, kad gaminys neatitinka taikytinų prieinamumo reikalavimų, ji atlieka įvertinimą, susijusį su šiuo gaminiu ir apimantį visus gaminiui taikytinus prieinamumo reikalavimus. Atliekant įvertinimą, ekonominės veiklos vykdytojai visapusiškai bendradarbiauja su rinkos priežiūros institucija.
+Straipsnio dalies pakeitimai:
+[Nr. XV-760](../../pakeitimai/2026/XV-760.md), 2026-03-10, paskelbta TAR 2026-03-13, i. k. 2026-04023
 
-2. Jeigu atlikusi šio straipsnio 1 dalyje nurodytą šio įstatymo pažeidimų nagrinėjimo procedūrą rinkos priežiūros institucija nustato, kad gaminys neatitinka taikytinų prieinamumo reikalavimų, ji nedelsdama pareikalauja, kad, siekiant užtikrinti gaminio atitiktį tiems reikalavimams, atitinkamas ekonominės veiklos vykdytojas imtųsi visų reikiamų taisomųjų veiksmų per jos nustatytą pagrįstą neatitikties pobūdį atitinkantį laikotarpį, kuris negali būti trumpesnis kaip 3 darbo dienos.
+2. Jeigu, atlikusi šio straipsnio 1 dalyje nurodytą įvertinimą, rinkos priežiūros institucija nustato, kad gaminys neatitinka taikytinų prieinamumo reikalavimų, ji nedelsdama pareikalauja, kad, siekiant užtikrinti gaminio atitiktį tiems reikalavimams, atitinkamas ekonominės veiklos vykdytojas imtųsi visų reikiamų taisomųjų veiksmų per jos nustatytą pagrįstą neatitikties pobūdį atitinkantį laikotarpį, kuris negali būti trumpesnis kaip 3 darbo dienos.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-760](../../pakeitimai/2026/XV-760.md), 2026-03-10, paskelbta TAR 2026-03-13, i. k. 2026-04023
 
 3. Rinkos priežiūros institucija reikalauja, kad atitinkamas ekonominės veiklos vykdytojas pašalintų iš rinkos gaminį per papildomą pagrįstą laikotarpį tik tuo atveju, jeigu šis ekonominės veiklos vykdytojas per šio straipsnio 2 dalyje nurodytą laikotarpį nesiėmė visų reikiamų taisomųjų veiksmų, kad būtų užtikrinta gaminio atitiktis taikytiniems prieinamumo reikalavimams.
 
@@ -449,7 +525,9 @@ RINKOS PRIEŽIŪRA PRIEINAMUMO REIKALAVIMŲ ATŽVILGIU
 
 1. Šio įstatymo 6 straipsnyje nurodytos rinkos priežiūros institucijos atsako už prieinamumo reikalavimų, kurių turi laikytis paslaugų teikėjai, laikymosi priežiūrą, įskaitant šio įstatymo 14 straipsnyje numatyto vertinimo, kuriam mutatis mutandis taikoma šio įstatymo 18 straipsnio 2 dalis, priežiūrą ir tikrinimą, ar ekonominės veiklos vykdytojas ėmėsi būtinų veiksmų trūkumams pašalinti.
 
-2. Rinkos priežiūros institucija, atlikusi šio įstatymo pažeidimų nagrinėjimo procedūrą ir nustačiusi, kad paslaugų teikėjas nesilaiko taikytinų paslaugų prieinamumo reikalavimų, nurodo ekonominės veiklos vykdytojui per jos nustatytą pagrįstą, neatitikties pobūdį atitinkantį laikotarpį, kuris negali būti trumpesnis kaip 3 darbo dienos, imtis veiksmų, siekiant užtikrinti paslaugos atitiktį tiems reikalavimams. Ekonominės veiklos vykdytojui neįvykdžius ir neužtikrinus atitikties reikalavimų per nustatytą laikotarpį, rinkos priežiūros institucija jam nurodo nebeteikti paslaugos.
+2. Rinkos priežiūros institucija, atlikusi įvertinimą, susijusį su paslauga ir apimantį visus paslaugai taikytinus prieinamumo reikalavimus, ir nustačiusi, kad paslaugų teikėjas nesilaiko taikytinų paslaugų prieinamumo reikalavimų, nurodo ekonominės veiklos vykdytojui per jos nustatytą pagrįstą, neatitikties pobūdį atitinkantį laikotarpį, kuris negali būti trumpesnis kaip 3 darbo dienos, imtis veiksmų, siekiant užtikrinti paslaugos atitiktį tiems reikalavimams. Ekonominės veiklos vykdytojui neįvykdžius ir neužtikrinus atitikties reikalavimų per nustatytą laikotarpį, rinkos priežiūros institucija jam nurodo nebeteikti paslaugos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-760](../../pakeitimai/2026/XV-760.md), 2026-03-10, paskelbta TAR 2026-03-13, i. k. 2026-04023
 
 21 straipsnis. Rinkos priežiūros institucijų ir ekonominės veiklos vykdytojų teisės ir pareigos atliekant rinkos priežiūrą
 
@@ -550,7 +628,9 @@ Ekonominės veiklos vykdytojai, pažeidę šio įstatymo reikalavimus, atsako š
 
 2) rinkos priežiūros institucijos iniciatyva priėmus sprendimą, jeigu ji nustato pakankamai duomenų apie galimą vartotojų teisių pažeidimą.
 
-3. Rinkos priežiūros institucijos sprendimas dėl rinkos ribojimo priemonės, nurodytos šio įstatymo 19 straipsnio 2 ar 3 dalyje ir 20 straipsnio 2 dalyje, taikymo priimamas po to, kai šio įstatymo pažeidimo protokolo (toliau – protokolas) pagrindu išnagrinėjamas ir patvirtinamas sprendimas dėl šio įstatymo pažeidimo. Protokolą surašo ekonominės veiklos vykdytojo veiklos patikrinimą atlikęs rinkos priežiūros institucijos pareigūnas. Protokolas nedelsiant, bet ne vėliau kaip per vieną darbo dieną registruotu laišku ar elektroninių ryšių priemonėmis susipažinti perduodamas ekonominės veiklos vykdytojui.
+3. Rinkos priežiūros institucijos sprendimas dėl rinkos ribojimo priemonės, nurodytos šio įstatymo 19 straipsnio 2 ar 3 dalyje ir 20 straipsnio 2 dalyje, taikymo priimamas neatsižvelgiant, ar sprendimas dėl šio įstatymo pažeidimo surašyto protokolo pagrindu yra išnagrinėtas ir patvirtintas. Protokolą surašo ekonominės veiklos vykdytojo veiklos patikrinimą atlikęs rinkos priežiūros institucijos pareigūnas. Protokolas nedelsiant, bet ne vėliau kaip per 1 darbo dieną registruotu laišku ar elektroninių ryšių priemonėmis susipažinti perduodamas ekonominės veiklos vykdytojui.
+Straipsnio dalies pakeitimai:
+[Nr. XV-760](../../pakeitimai/2026/XV-760.md), 2026-03-10, paskelbta TAR 2026-03-13, i. k. 2026-04023
 
 4. Ne vėliau kaip prieš 14 kalendorinių dienų iki šio įstatymo pažeidimo nagrinėjimo posėdžio datos rinkos priežiūros institucija registruotu laišku ar elektroninių ryšių priemonėmis praneša dėl šio įstatymo pažeidimo atsakomybėn traukiamam ekonominės veiklos vykdytojui apie galimą šio įstatymo pažeidimą, šio pažeidimo nagrinėjimo posėdžio datą, laiką ir vietą, pareigą iki šio posėdžio pateikti turimus su nagrinėjamu pažeidimu susijusius įrodymus, galimybę susipažinti su rinkos priežiūros institucijai pateikta tyrimo medžiaga, išskyrus medžiagą, kuri sudaro valstybės, tarnybos, komercinę, profesinę ar kitą įstatymų saugomą paslaptį sudarančią informaciją, raštu pateikti su ja susijusius paaiškinimus ir tai, kad ekonominės veiklos vykdytojo ir (arba) jo atstovo, tinkamai informuoto apie pažeidimo nagrinėjimo vietą ir laiką, neatvykimas į pažeidimo nagrinėjimą nekliudo jį nagrinėti.
 
@@ -568,7 +648,9 @@ Ekonominės veiklos vykdytojai, pažeidę šio įstatymo reikalavimus, atsako š
 
 2) sprendimą skirti šiame įstatyme nustatytą baudą ar įspėjimą ir iš ekonominės veiklos vykdytojo išieškoti rinkos priežiūros institucijos patirtas šio įstatymo 19 straipsnio 8 dalyje nurodytas išlaidas;
 
-3) sprendimą dėl gaminio tiekimo rinkai draudimo arba ribojimo;
+3) sprendimą skirti šiame įstatyme nustatytą baudą ir sprendimą dėl gaminio tiekimo rinkai draudimo arba ribojimo;
+Straipsnio punkto pakeitimai:
+[Nr. XV-760](../../pakeitimai/2026/XV-760.md), 2026-03-10, paskelbta TAR 2026-03-13, i. k. 2026-04023
 
 4) sprendimą atsisakyti skirti šiame įstatyme nustatytą baudą ar įspėjimą.
 
@@ -597,7 +679,9 @@ BAIGIAMOSIOS NUOSTATOS
 
 2. Dokumentai saugomi Lietuvos Respublikos dokumentų ir archyvų įstatyme nustatyta tvarka.
 
-3. Duomenų subjektų teisės įgyvendinamos Reglamento (ES) 2016/679 ir duomenų valdytojo, į kurį kreipiamasi dėl duomenų subjekto teisių įgyvendinimo, nustatyta tvarka.
+3. Duomenų subjektų teisės įgyvendinamos duomenų valdytojo, į kurį kreipiamasi dėl duomenų subjekto teisių įgyvendinimo, nustatyta tvarka, vadovaujantis Reglamentu (ES) 2016/679.
+Straipsnio dalies pakeitimai:
+[Nr. XV-760](../../pakeitimai/2026/XV-760.md), 2026-03-10, paskelbta TAR 2026-03-13, i. k. 2026-04023
 
 30 straipsnis. Įstatymo įsigaliojimas, įgyvendinimas ir taikymas
 
@@ -838,7 +922,9 @@ GAMINIŲ IR PASLAUGŲ SAVYBIŲ, ELEMENTŲ ARBA FUNKCIJŲ PRIEINAMUMO REIKALAVIMA
 
 13.1. informacijos, susijusios su gaminių veikimu ir jų prieinamumo savybėmis, prieinamumas atitinka atitinkamus šio priedo 2 punkte nurodytus elementus, būtent informaciją apie gaminio naudojimą, pateikiamą ant paties gaminio, ir gaminio naudojimo instrukcijas, pateikiamas ne ant paties gaminio, o naudojant gaminį arba per kitas priemones, pavyzdžiui, interneto svetainę;
 
-13.2. naudotojo sąsajos savybių, elementų ir funkcijų bei gaminių funkcionalumo projektavimo prieinamumas atitinka atitinkamus tokios naudotojo sąsajos arba funkcionalumo projektavimo prieinamumo reikalavimus, išdėstytus šio priedo 6–9 punktuose;
+13.2. naudotojo sąsajos savybių, elementų ir funkcijų bei gaminių funkcionalumo projektavimo prieinamumas atitinka atitinkamus tokios naudotojo sąsajos arba funkcionalumo projektavimo prieinamumo reikalavimus, išdėstytus šio priedo 3 ir 6–9 punktuose.
+Papunkčio pakeitimai:
+[Nr. XV-760](../../pakeitimai/2026/XV-760.md), 2026-03-10, paskelbta TAR 2026-03-13, i. k. 2026-04023
 
 13.3. pakuotės, įskaitant joje pateikiamą informaciją, ir gaminio montavimo, priežiūros, saugojimo ir šalinimo instrukcijų, pateikiamų ne ant paties gaminio, bet naudojant kitas priemones, pavyzdžiui, interneto svetainę (išskyrus savitarnos terminalus), prieinamumas atitinka atitinkamus prieinamumo reikalavimus, išdėstytus šio priedo 4 punkte.
 
@@ -847,7 +933,9 @@ GAMINIŲ IR PASLAUGŲ SAVYBIŲ, ELEMENTŲ ARBA FUNKCIJŲ PRIEINAMUMO REIKALAVIMA
 VI SKYRIUS
 GAMINIŲ IR PASLAUGŲ FUNKCINIO VEIKSMINGUMO KRITERIJAI
 
-15. Jeigu šio priedo 2–14 ir 17, 18 punktuose nustatyti prieinamumo reikalavimai neapima vienos ar daugiau gaminių projektavimo ir gamybos funkcijų arba paslaugų teikimo, tos funkcijos arba priemonės turi būti prieinamos laikantis susijusių funkcinio veiksmingumo kriterijų, kad kuo daugiau asmenų su negalia galėtų jais naudotis.
+15. Jeigu šio priedo I–V skyriuose nustatyti prieinamumo reikalavimai neapima vienos ar daugiau gaminių projektavimo ir gamybos funkcijų arba paslaugų teikimo, tos funkcijos arba priemonės turi būti prieinamos laikantis susijusių funkcinio veiksmingumo kriterijų, kad kuo daugiau asmenų su negalia galėtų jais naudotis.
+Punkto pakeitimai:
+[Nr. XV-760](../../pakeitimai/2026/XV-760.md), 2026-03-10, paskelbta TAR 2026-03-13, i. k. 2026-04023
 
 16. Funkcinio veiksmingumo kriterijai gali būti naudojami tik kaip alternatyva vienam ar keliems konkretiems techniniams reikalavimams, kai prieinamumo reikalavimuose daroma nuoroda į juos, tik tuo atveju, jeigu atitinkamų funkcinio veiksmingumo kriterijų taikymas atitinka prieinamumo reikalavimus ir nustatyta, kad gaminių projektavimas ir gamyba bei paslaugų teikimas suteikia lygiavertį ar didesnį prieinamumą numatomam asmenų su negalia naudojimuisi jais.
 
@@ -875,12 +963,9 @@ GAMINIŲ IR PASLAUGŲ FUNKCINIO VEIKSMINGUMO KRITERIJAI
 
 17.11. naudojimasis išsaugant privatumą – kai gaminys arba paslauga pasižymi savybėmis, kuriomis suteikiamas prieinamumas, užtikrinamas bent vienas veikimo režimas, kuriuo išlaikomas privatumas tuo metu, kai naudojamasi tomis savybėmis, kuriomis suteikiamas prieinamumas.
 
-VII SKYRIUS
-TAM TIKRI PRIEINAMUMO REIKALAVIMAI, SUSIJĘ SU BENDROJO PAGALBOS CENTRO ATSAKYMŲ Į PAGALBOS PRANEŠIMUS, KURIE GAUNAMI SKUBIOSIOS PAGALBOS TARNYBŲ RYŠIO NUMERIU 112
-
-18. Siekiant užtikrinti, kad skubiosios pagalbos tarnybų ryšio numeriu 112 pagal numatytą jo paskirtį galėtų naudotis kuo daugiau asmenų su negalia, Bendrojo pagalbos centro atsakymai į pagalbos prašymus užtikrinami įtraukiant funkcijas, praktiką, politiką ir procedūras bei pakeitimus, skirtus tam, kad būtų atsižvelgiama į asmenų su negalia poreikius.
-
-19. Į pagalbos prašymus skubiosios pagalbos tarnybų ryšio numeriu 112 Bendrasis pagalbos centras turi tinkamai atsakyti tokiu būdu, kuris yra tinkamiausias nacionaliniam skubiosios pagalbos sistemų organizavimui, naudojant tas pačias ryšio priemones, kuriomis gautas pranešimas, t. y. naudojant sinchronizuotą balso ir teksto ryšį (įskaitant realiuoju laiku perduodamą tekstą) arba, kai teikiama vaizdo medžiaga, balsą, tekstą (įskaitant realiuoju laiku perduodamą tekstą) ir vaizdo medžiagą, sinchronizuotus kaip įvairiapusį ryšį.
+7 skyrius. Neteko galios nuo 2026-04-01
+Skyriaus naikinimas:
+[Nr. XV-760](../../pakeitimai/2026/XV-760.md), 2026-03-10, paskelbta TAR 2026-03-13, i. k. 2026-04023
 
 ________________
 
@@ -953,3 +1038,10 @@ gaminių ir paslaugų prieinamumo reikalavimų įstatymo
 2019 m. balandžio 17 d. Europos Parlamento ir Tarybos direktyva (ES) 2019/882 dėl gaminių ir paslaugų prieinamumo reikalavimų.
 
 ____________________
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-760](../../pakeitimai/2026/XV-760.md), 2026-03-10, paskelbta TAR 2026-03-13, i. k. 2026-04023
+Lietuvos Respublikos gaminių ir paslaugų prieinamumo reikalavimų įstatymo Nr. XIV-1633 1, 2, 3, 6, 7, 14, 16, 17, 18, 19, 20, 26, 29 straipsnių ir 1 priedo pakeitimo įstatymas
