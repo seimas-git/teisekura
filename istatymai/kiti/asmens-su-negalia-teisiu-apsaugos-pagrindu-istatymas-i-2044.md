@@ -769,7 +769,13 @@ priedas
 
 4. 2014 m. balandžio 16 d. Europos Parlamento ir Tarybos direktyva 2014/54/ES dėl priemonių, kad darbuotojai galėtų lengviau naudotis laisvo darbuotojų judėjimo teisėmis.
 
-5. 2021 m. spalio 20 d. Europos Parlamento ir Tarybos direktyva (ES) 2021/1883 dėl trečiųjų šalių piliečių atvykimo ir apsigyvenimo siekiant dirbti aukštos kvalifikacijos darbą sąlygų, kuria panaikinama Tarybos direktyva 2009/50/EB.
+5. 2019 m. balandžio 17 d. Europos Parlamento ir Tarybos direktyva (ES) 2019/882 dėl gaminių ir paslaugų prieinamumo reikalavimų.
+Papildyta straipsnio dalimi:
+[Nr. XV-761](../../pakeitimai/2026/XV-587.md), 2026-03-10, paskelbta TAR 2026-03-13, i. k. 2026-04024
+
+6. 2021 m. spalio 20 d. Europos Parlamento ir Tarybos direktyva (ES) 2021/1883 dėl trečiųjų šalių piliečių atvykimo ir apsigyvenimo siekiant dirbti aukštos kvalifikacijos darbą sąlygų, kuria panaikinama Tarybos direktyva 2009/50/EB.
+Punkto numeracijos pakeitimas:
+[Nr. XV-761](../../pakeitimai/2026/XV-587.md), 2026-03-10, paskelbta TAR 2026-03-13, i. k. 2026-04024
 
 ________________
 
@@ -974,3 +980,18 @@ Lietuvos Respublikos neįgaliųjų socialinės integracijos įstatymo Nr. I-2044
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-695](../../pakeitimai/2025/XV-695.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22988
 Lietuvos Respublikos asmens su negalia teisių apsaugos pagrindų įstatymo Nr. I-2044 10 ir 17 straipsnių pakeitimo įstatymas
+
+41.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-587](../../pakeitimai/2026/XV-587.md), 2025-11-27, paskelbta TAR 2025-12-04, i. k. 2025-20656
+Lietuvos Respublikos asmens su negalia teisių apsaugos pagrindų įstatymo Nr. I-2044 1, 2, 15, 24, 26, 30 ir 32 straipsnių pakeitimo įstatymas
+
+42.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-694](../../pakeitimai/2026/XV-587.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22987
+Lietuvos Respublikos neįgaliųjų socialinės integracijos įstatymo Nr. I-2044 pakeitimo įstatymo Nr. XIV-1722 3 straipsnio pakeitimo įstatymas
+
+43.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-761](../../pakeitimai/2026/XV-587.md), 2026-03-10, paskelbta TAR 2026-03-13, i. k. 2026-04024
+Lietuvos Respublikos asmens su negalia teisių apsaugos pagrindų įstatymo Nr. I-2044 priedo pakeitimo įstatymas
