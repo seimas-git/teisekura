@@ -164,9 +164,11 @@ Straipsnio dalies numeracijos pakeitimas:
 Papildyta straipsnio dalimi:
 [Nr. XIV-2035](../../pakeitimai/2023/XIV-1596.md), 2023-06-08, paskelbta TAR 2023-06-22, i. k. 2023-12397
 
-29. Šiame įstatyme vartojama sąvoka „valstybės pagalba“ suprantama taip, kaip apibrėžiama Sutarties dėl Europos Sąjungos veikimo 107 straipsnio 1 dalyje. Šiame įstatyme vartojama sąvoka „nereikšminga (de minimis) pagalba“ suprantama taip, kaip apibrėžiama 2013 m. gruodžio 18 d. Komisijos reglamente (ES) Nr. 1407/2013 dėl Sutarties dėl Europos Sąjungos veikimo 107 ir 108 straipsnių taikymo de minimis pagalbai su visais pakeitimais, 2013 m. gruodžio 18 d. Komisijos reglamente (ES) Nr. 1408/2013 dėl Sutarties dėl Europos Sąjungos veikimo 107 ir 108 straipsnių taikymo de minimis pagalbai žemės ūkio sektoriuje su visais pakeitimais, 2014 m. birželio 27 d. Komisijos reglamente (ES) Nr. 717/2014 dėl Sutarties dėl Europos Sąjungos veikimo 107 ir 108 straipsnių taikymo de minimis pagalbai žuvininkystės ir akvakultūros sektoriuje su visais pakeitimais ir 2012 m. balandžio 25 d. Komisijos reglamente (ES) Nr. 360/2012 dėl Sutarties dėl Europos Sąjungos veikimo 107 ir 108 straipsnių taikymo de minimis pagalbai, skiriamai visuotinės ekonominės svarbos paslaugas teikiančioms įmonėms, su visais pakeitimais.
+29. Šiame įstatyme vartojama sąvoka „valstybės pagalba“ suprantama taip, kaip apibrėžiama Sutarties dėl Europos Sąjungos veikimo 107 straipsnio 1 dalyje. Šiame įstatyme vartojama sąvoka „nereikšminga (de minimis) pagalba“ suprantama taip, kaip apibrėžiama 2023 m. gruodžio 13 d. Komisijos reglamente (ES) 2023/2831 dėl Sutarties dėl Europos Sąjungos veikimo 107 ir 108 straipsnių taikymo de minimis pagalbai su visais pakeitimais, 2013 m. gruodžio 18 d. Komisijos reglamente (ES) Nr. 1408/2013 dėl Sutarties dėl Europos Sąjungos veikimo 107 ir 108 straipsnių taikymo de minimis pagalbai žemės ūkio sektoriuje su visais pakeitimais, 2014 m. birželio 27 d. Komisijos reglamente (ES) Nr. 717/2014 dėl Sutarties dėl Europos Sąjungos veikimo 107 ir 108 straipsnių taikymo de minimis pagalbai žuvininkystės ir akvakultūros sektoriuje su visais pakeitimais ir 2023 m. gruodžio 13 d. Komisijos reglamente (ES) 2023/2832 dėl Sutarties dėl Europos Sąjungos veikimo 107 ir 108 straipsnių taikymo de minimis pagalbai, skiriamai visuotinės ekonominės svarbos paslaugas teikiančioms įmonėms, su visais pakeitimais.
 Papildyta straipsnio dalimi:
 [Nr. XIV-2035](../../pakeitimai/2023/XIV-1596.md), 2023-06-08, paskelbta TAR 2023-06-22, i. k. 2023-12397
+Straipsnio dalies pakeitimai:
+[Nr. XV-773](../../pakeitimai/2026/XV-773.md), 2026-03-19, paskelbta TAR 2026-03-25, i. k. 2026-04633
 
 4 straipsnis. Viešojo administravimo subjektų pareiga užtikrinti sąžiningos konkurencijos laisvę
 
@@ -1356,9 +1358,10 @@ Straipsnio dalies pakeitimai:
 
 5) kitas reikšmingas aplinkybes.
 
-6. Teismas ne vėliau kaip kitą darbo dieną nuo sprendimo taikyti šio įstatymo 40 straipsnio 1 dalyje nustatytas sankcijas įsiteisėjimo dienos pateikia Juridinių asmenų registro tvarkytojui šio sprendimo kopiją. Asmenų, kuriems įsiteisėjusiu teismo sprendimu apribota teisė eiti viešojo ir (arba) privataus juridinio asmens vadovo pareigas ar būti kolegialaus organo nariu, sąrašas skelbiamas Juridinių asmenų registro tvarkytojo interneto svetainėje, mutatis mutandis vadovaujantis Lietuvos Respublikos juridinių asmenų nemokumo įstatymo 14 straipsnio nuostatomis.
+6. Teismas ne vėliau kaip kitą darbo dieną nuo sprendimo taikyti šio įstatymo 40 straipsnio 1 dalyje nustatytas sankcijas įsiteisėjimo dienos pateikia Juridinių asmenų registro duomenų tvarkytojui šio sprendimo kopiją. Asmenų, kuriems įsiteisėjusiu teismo sprendimu apribota teisė eiti viešojo ir (arba) privataus juridinio asmens vadovo pareigas ar būti kolegialaus organo nariu, sąrašas skelbiamas Juridinių asmenų registro duomenų tvarkytojo interneto svetainėje, mutatis mutandis vadovaujantis Lietuvos Respublikos juridinių asmenų nemokumo įstatymo 14 straipsnio nuostatomis.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-279](../../pakeitimai/2021/XIV-279.md), 2021-04-29, paskelbta TAR 2021-05-04, i. k. 2021-09681
+[Nr. XV-773](../../pakeitimai/2026/XV-773.md), 2026-03-19, paskelbta TAR 2026-03-25, i. k. 2026-04633
 
 7. Konkurencijos taryba, nustačiusi, kad nevykdomas įsiteisėjęs teismo sprendimas, kuriuo paskirtos šio įstatymo 40 straipsnio 1 dalyje nustatytos sankcijos, pateikia teismo sprendimą vykdyti antstoliui Civilinio proceso kodekso nustatyta tvarka.
 
@@ -1867,3 +1870,8 @@ Lietuvos Respublikos konkurencijos įstatymo Nr. VIII-1099 38-1 straipsnio pakei
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-216](../../pakeitimai/2025/XV-216.md), 2025-05-15, paskelbta TAR 2025-05-22, i. k. 2025-09087
 Lietuvos Respublikos konkurencijos įstatymo Nr. VIII-1099 18 ir 33 straipsnių pakeitimo įstatymas
+
+26.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-773](../../pakeitimai/2026/XV-773.md), 2026-03-19, paskelbta TAR 2026-03-25, i. k. 2026-04633
+Lietuvos Respublikos konkurencijos įstatymo Nr. VIII-1099 3, 41 ir 55 straipsnių pakeitimo įstatymas
