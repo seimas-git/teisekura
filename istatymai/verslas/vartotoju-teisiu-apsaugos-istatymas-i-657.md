@@ -38,9 +38,15 @@ Straipsnio pakeitimas:
 Papildyta straipsnio dalimi:
 [Nr. XIV-886](../../pakeitimai/2021/XIV-886.md), 2021-12-23, paskelbta TAR 2022-01-04, i. k. 2022-00067
 
-11. Būtiniausios prekės ir paslaugos – minimaliems namų ūkio maisto ir ne maisto prekių bei paslaugų vartojimo poreikiams tenkinti skirtos prekės ir paslaugos.
+11. Atnaujinimas – kaip apibrėžta 2024 m. birželio 13 d. Europos Parlamento ir Tarybos reglamento (ES) 2024/1781, kuriuo nustatoma tvarių gaminių ekologinio projektavimo reikalavimų nustatymo sistema, iš dalies keičiami Direktyva (ES) 2020/1828 bei Reglamentas (ES) 2023/1542 ir panaikinama Direktyva 2009/125/EB, 2 straipsnio 18 punkte.
+Papildyta straipsnio dalimi:
+[Nr. XV-780](../../pakeitimai/2026/XV-780.md), 2026-03-26, paskelbta TAR 2026-03-30, i. k. 2026-05182
+
+12. Būtiniausios prekės ir paslaugos – minimaliems namų ūkio maisto ir ne maisto prekių bei paslaugų vartojimo poreikiams tenkinti skirtos prekės ir paslaugos.
 Papildyta straipsnio dalimi:
 [Nr. XV-317](../../pakeitimai/2025/XV-317.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11981
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-780](../../pakeitimai/2026/XV-780.md), 2026-03-26, paskelbta TAR 2026-03-30, i. k. 2026-05182
 
 2. Gamintojas – teisės aktų nustatyta tvarka Lietuvos Respublikoje ar kitoje Europos ekonominės erdvės valstybėje veikiantis (įsteigtas) asmuo, kuris:
 Straipsnio dalies numeracijos pakeitimas:
@@ -55,6 +61,14 @@ Straipsnio dalies numeracijos pakeitimas:
 3. Finansinė paslauga – draudimo ir pensijų kaupimo paslaugos ir Finansų įstaigų įstatyme nurodytos finansinės paslaugos.
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-886](../../pakeitimai/2021/XIV-886.md), 2021-12-23, paskelbta TAR 2022-01-04, i. k. 2022-00067
+
+31. Įgaliotasis atstovas – kaip apibrėžta Reglamento (ES) 2024/1781 2 straipsnio 43 punkte.
+Papildyta straipsnio dalimi:
+[Nr. XV-780](../../pakeitimai/2026/XV-780.md), 2026-03-26, paskelbta TAR 2026-03-30, i. k. 2026-05182
+
+32. Importuotojas – kaip apibrėžta Reglamento (ES) 2024/1781 2 straipsnio 44 punkte.
+Papildyta straipsnio dalimi:
+[Nr. XV-780](../../pakeitimai/2026/XV-780.md), 2026-03-26, paskelbta TAR 2026-03-30, i. k. 2026-05182
 
 4. Nuotolinė finansinių paslaugų sutartis (toliau – nuotolinė sutartis) – vartotojo ir finansinių paslaugų teikėjo finansinių paslaugų sutartis, sudaroma naudojant tik ryšio priemones (vieną ar kelias).
 Straipsnio dalies pakeitimai:
@@ -88,6 +102,10 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-886](../../pakeitimai/2021/XIV-886.md), 2021-12-23, paskelbta TAR 2022-01-04, i. k. 2022-00067
 
+101. Platintojas – kaip apibrėžta Reglamento (ES) 2024/1781 2 straipsnio 45 punkte.
+Papildyta straipsnio dalimi:
+[Nr. XV-780](../../pakeitimai/2026/XV-780.md), 2026-03-26, paskelbta TAR 2026-03-30, i. k. 2026-05182
+
 11. Pradinė nuotolinė finansinių paslaugų sutartis (toliau – pradinė nuotolinė sutartis) – nuotolinė finansinių paslaugų sutartis, neapimanti ateityje atliksimų to paties pobūdžio viena po kitos einančių arba atskirų operacijų.
 Straipsnio dalies pakeitimai:
 [Nr. XV-268](../../pakeitimai/2025/XV-268.md), 2025-06-12, paskelbta TAR 2025-06-19, i. k. 2025-11116
@@ -108,6 +126,18 @@ Straipsnio dalies pakeitimai:
 13. Ryšio priemonės – priemonės, kurios fiziškai tuo pačiu metu nedalyvaujant pardavėjui ar paslaugų teikėjui ir vartotojui gali būti naudojamos pardavėjo ar paslaugų teikėjo ir vartotojo sutarčiai sudaryti.
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-886](../../pakeitimai/2021/XIV-886.md), 2021-12-23, paskelbta TAR 2022-01-04, i. k. 2022-00067
+
+131. Taisymas – kaip apibrėžta Reglamento (ES) 2024/1781 2 straipsnio 20 punkte.
+Papildyta straipsnio dalimi:
+[Nr. XV-780](../../pakeitimai/2026/XV-780.md), 2026-03-26, paskelbta TAR 2026-03-30, i. k. 2026-05182
+
+132. Taisytojas – fizinis ar juridinis asmuo, kuris teikia su savo prekyba, verslu, amatu ar profesija susijusias prekių taisymo paslaugas, įskaitant jas teikiančius gamintojus, pardavėjus ir su jais susijusius arba nepriklausomus taisymo paslaugų teikėjus.
+Papildyta straipsnio dalimi:
+[Nr. XV-780](../../pakeitimai/2026/XV-780.md), 2026-03-26, paskelbta TAR 2026-03-30, i. k. 2026-05182
+
+133. Taisomumo reikalavimai – prekių taisymo reikalavimai, įskaitant išardymo supaprastinimo reikalavimus ir reikalavimus dėl prieigos prie atsarginių dalių, prie su taisymu susijusios informacijos ir prie prekėms ar specifiniams prekių komponentams taikomų įrankių.
+Papildyta straipsnio dalimi:
+[Nr. XV-780](../../pakeitimai/2026/XV-780.md), 2026-03-26, paskelbta TAR 2026-03-30, i. k. 2026-05182
 
 14. Tarptautinis vartojimo ginčas – vartojimo ginčas, kai vartotojas prekių ar paslaugų užsakymo metu gyvena ne toje valstybėje narėje, kurioje yra įsisteigęs pardavėjas ar paslaugų teikėjas.
 Papildyta straipsnio dalimi:
@@ -436,7 +466,13 @@ Straipsnio punkto pakeitimai:
 
 14) organizuoja vartotojų nuomonių, elgsenos, prekių ir paslaugų kainų bei kitus tyrimus;
 
-15) atlieka kitas įstatymų ir kitų teisės aktų nustatytas funkcijas.
+15) atlieka nacionalinio kontaktinio punkto, atsakingo už nacionalinės skilties administravimą Europos internetinėje taisymo platformoje, įsteigtoje pagal Direktyvą (ES) 2024/1799, funkcijas ir nustato nacionalinės skilties administravimo tvarką;
+Papildyta straipsnio punktu:
+[Nr. XV-780](../../pakeitimai/2026/XV-780.md), 2026-03-26, paskelbta TAR 2026-03-30, i. k. 2026-05182
+
+16) atlieka kitas įstatymų ir kitų teisės aktų nustatytas funkcijas.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XV-780](../../pakeitimai/2026/XV-780.md), 2026-03-26, paskelbta TAR 2026-03-30, i. k. 2026-05182
 
 2. Valstybinė vartotojų teisių apsaugos tarnyba turi teisę:
 
@@ -1442,6 +1478,94 @@ Draudžiama finansinių paslaugų teikėjams kurti ir naudoti elektronines sąsa
 Skirsnio pakeitimai:
 [Nr. XV-268](../../pakeitimai/2025/XV-268.md), 2025-06-12, paskelbta TAR 2025-06-19, i. k. 2025-11116
 
+AŠTUNTASIS1 SKIRSNIS
+PREKIŲ TAISYMAS
+
+392 straipsnis. Šio skirsnio nuostatų taikymo ypatumai
+
+1. Šio skirsnio nuostatos taikomos taisant vartotojų įsigytas prekes, kai jų trūkumai atsiranda arba paaiškėja pasibaigus pardavėjo atsakomybės terminui, nustatytam Civilinio kodekso 6.364 straipsnyje. Vartotojai negali atsisakyti šiame skirsnyje jiems nustatytų teisių. Vartojimo sutarčių sąlygos, kurios tiesiogiai ar netiesiogiai panaikina ar apriboja šiame skirsnyje nustatytas vartotojų teises, negalioja.
+
+2. Šio skirsnio nuostatos netaikomos šio įstatymo 2 straipsnio 12 dalies 2 punkte nurodytoms prekėms.
+
+3. Šio įstatymo 394 ir 395 straipsniai taikomi tik toms prekėms, kurioms Direktyvos (ES) 2024/1799 II priede (su visais pakeitimais) nurodytuose Europos Sąjungos teisės aktuose nustatyti taisomumo reikalavimai, ir tik tokiu mastu, kokiu jie nustatyti. Šių Europos Sąjungos teisės aktų sąrašas skelbiamas viešai Valstybinės vartotojų teisių apsaugos tarnybos interneto svetainėje.
+
+4. Šiame skirsnyje vartojama sąvoka „gamintojas“ suprantama taip, kaip apibrėžiama Reglamento (ES) 2024/1781 2 straipsnio 42 punkte.
+
+393 straipsnis. Europos taisymo informacijos forma
+
+1. Taisytojas gali pateikti vartotojui Europos taisymo informacijos formą (toliau – Forma). Jei, prieš sudarant taisymo paslaugų sutartį, vartotojas pateikia prašymą išduoti Formą, taisytojas turi ją pateikti per pagrįstą laikotarpį nuo prašymo gavimo dienos. Forma turi būti pateikiama patvariojoje laikmenoje. Formą tvirtina teisingumo ministras.
+
+2. Forma vartotojui turi būti pateikiama nemokamai. Jei prekės trūkumo pobūdžiui, taisymo rūšiai nustatyti ir taisymo kainai apskaičiuoti reikalinga diagnostikos paslauga, įskaitant prekės apžiūrą jos buvimo vietoje ar nuotolinę jos apžiūrą, taisytojas gali prašyti vartotojo apmokėti būtinas šios paslaugos išlaidas. Taisytojas apie diagnostikos paslaugos išlaidas vartotoją privalo informuoti iš anksto.
+
+3. Formoje aiškiai ir suprantamai turi būti nurodytos šios taisymo sąlygos:
+
+1) taisytojo tapatybė (vardas, pavardė ar pavadinimas);
+
+2) taisytojo buveinės adresas, telefono ryšio numeris, elektroninio pašto adresas ir, jei yra, kitos internetinės komunikacijos priemonės, kuriomis vartotojas gali greitai, prieinamu būdu susisiekti ir efektyviai bendrauti su taisytoju;
+
+3) prekė, kurią reikia pataisyti;
+
+4) prekės trūkumo pobūdis ir siūlomo taisymo rūšis;
+
+5) prekės taisymo kaina arba, jei jos pagrįstai negalima apskaičiuoti iš anksto, kainos apskaičiavimo būdas ir didžiausia taisymo kaina;
+
+6) laikas, reikalingas prekei taisyti;
+
+7) galimybė, kol prekė taisoma, laikinai gauti pakaitinę prekę ir laikino pakeitimo išlaidos (jei tokių yra), tenkančios vartotojui;
+
+8) vieta, kurioje prekės perduodamos taisyti;
+
+9) kai taikoma, galimybė naudotis taisytojo siūlomomis papildomomis paslaugomis, pavyzdžiui, išvežimo, įrengimo ir transportavimo, ir išsamios tų paslaugų išlaidos (jei tokių yra), tenkančios vartotojui;
+
+10) Formos galiojimo laikotarpis;
+
+11) kai taikoma, papildoma informacija.
+
+4. Formoje nurodytų taisymo sąlygų taisytojas negali keisti 30 dienų nuo jos pateikimo vartotojui dienos. Taisytojas ir vartotojas gali susitarti dėl ilgesnio Formos galiojimo laiko. Jei vartotojas per Formos galiojimo laiką sutinka su joje nurodytomis sąlygomis, taisytojas privalo pagal tas sąlygas suteikti taisymo paslaugą.
+
+5. Jei taisytojas vartotojui pateikia išsamią ir tikslią Formą, laikoma, kad jis įvykdė šiuos reikalavimus:
+
+1) su pagrindinėmis taisymo paslaugos savybėmis susijusius informacijos pateikimo reikalavimus, nustatytus Civilinio kodekso 6.2286 straipsnio 1 dalies 1 punkte ir 6.2287 straipsnio 1 dalies 1 punkte, Lietuvos Respublikos paslaugų įstatymo 13 straipsnio 1 dalies 10 punkte;
+
+2) su taisytojo tapatybe ir kontaktine informacija susijusius informacijos pateikimo reikalavimus, nustatytus Civilinio kodekso 6.2286 straipsnio 1 dalies 2 punkte ir 6.2287 straipsnio 1 dalies 2 ir 3 punktuose, Paslaugų įstatymo 13 straipsnio 1 dalies 1 punkte, Lietuvos Respublikos informacinės visuomenės paslaugų įstatymo 6 straipsnio 1 dalies 1, 2 ir 3 punktuose;
+
+3) su kaina susijusius informacijos pateikimo reikalavimus, nustatytus Civilinio kodekso 6.2286 straipsnio 1 dalies 3 punkte ir 6.2287 straipsnio 1 dalies 4 punkte, Paslaugų įstatymo 13 straipsnio 1 dalies 9 punkte ir 3 dalies 1 punkte;
+
+4) su taisymo paslaugos atlikimo tvarka ir laiku susijusius informacijos pateikimo reikalavimus, nustatytus Civilinio kodekso 6.2286 straipsnio 1 dalies 4 punkte ir 6.2287 straipsnio 1 dalies 6 punkte.
+
+394 straipsnis. Gamintojo pareiga taisyti prekes
+
+1. Vartotojo prašymu gamintojas privalo taisyti prekes, kurioms taikomi taisomumo reikalavimai, tokiu mastu, koks nustatytas šio įstatymo 392 straipsnio 3 dalyje nurodytuose Europos Sąjungos teisės aktuose. Gamintojas neprivalo taisyti prekių, kurių pataisyti neįmanoma. Jeigu gamintojas atsisako taisyti prekes, jo atsisakymas turi būti motyvuotas ir pateikiamas vartotojui raštu patvariojoje laikmenoje. Gamintojas prekei taisyti gali pasitelkti kitus asmenis.
+
+2. Prekė taisoma laikantis šių sąlygų:
+
+1) nemokamai arba už pagrįstą kainą;
+
+2) per pagrįstą laikotarpį nuo momento, kai gamintojui perleidžiamas prekės valdymas, gamintojas gauna prekę ar vartotojas suteikia jam galimybę naudotis preke;
+
+3) gamintojas, kol prekė taisoma, gali nemokamai arba už pagrįstą mokestį suteikti vartotojui pakaitinę prekę;
+
+4) jei prekės pataisyti neįmanoma, gamintojas gali pasiūlyti vartotojui atnaujintą prekę.
+
+3. Jei gamintojas, kuriam pagal šio straipsnio 1 dalį taikoma pareiga taisyti prekes, yra įsisteigęs ne Europos Sąjungos valstybėje narėje, šią gamintojo pareigą privalo įvykdyti jo įgaliotasis atstovas. Jei gamintojas neturi įgaliotojo atstovo, gamintojo pareigą privalo įvykdyti prekės importuotojas, o jei šio nėra – prekės platintojas. Įgaliotasis atstovas, importuotojas ar platintojas prekei taisyti gali pasitelkti kitus asmenis.
+
+4. Gamintojas, tiekiantis atsargines dalis ir įrankius prekėms, kurioms taikomi taisomumo reikalavimai, taisyti, tas atsargines dalis ir įrankius turi pasiūlyti už pagrįstą kainą, kuri neatgrasytų vartotojo nuo taisymo.
+
+5. Gamintojas, įgaliotasis atstovas, importuotojas ar platintojas privalo užtikrinti, kad vartotojas galėtų laisvai prieinamoje interneto svetainėje gauti informaciją apie orientacines kainas už tipinį prekių, kurioms taikomi taisomumo reikalavimai, taisymą.
+
+6. Gamintojas negali taikyti sutarčių sąlygų, naudoti aparatinės ar programinės įrangos metodų, kurie trukdytų pataisyti prekes, kurioms taikomi taisomumo reikalavimai, išskyrus atvejus, kai tai pagrįsta teisėtomis ir objektyviomis priežastimis, įskaitant intelektinės nuosavybės teisių apsaugą pagal Europos Sąjungos teisės aktus ir (ar) Lietuvos Respublikos įstatymus. Gamintojas negali trukdyti nepriklausomam taisytojui naudoti originalių ar naudotų atsarginių dalių, prekės modeliui tinkamų atsarginių dalių ir naudojant 3D spausdinimo techniką pagamintų atsarginių dalių, jei tos atsarginės dalys atitinka teisės aktų reikalavimus, įskaitant gaminių saugos ir intelektinės nuosavybės teisių apsaugos reikalavimus.
+
+7. Gamintojas negali atsisakyti taisyti prekės, kuriai taikomi taisomumo reikalavimai, vien dėl to, kad anksčiau tą prekę taisė kitas taisytojas arba kitas fizinis ar juridinis asmuo.
+
+8. Vartotojas turi teisę pasirinkti bet kurį taisytoją.
+
+395 straipsnis. Informacija apie pareigą taisyti prekes
+
+Gamintojas, šio įstatymo 394 straipsnio 3 dalyje nurodytais atvejais įgaliotasis atstovas, importuotojas ar platintojas informaciją apie savo teikiamas taisymo paslaugas privalo teikti nemokamai, lengvai prieinamu, aiškiu ir suprantamu būdu visą gamintojo pareigos taisyti prekę taikymo laikotarpį, nurodytą šio įstatymo 394 straipsnio 1 dalyje. Ši informacija gali būti teikiama ir pasibaigus šiam laikotarpiui.
+
+Papildyta skirsniu:
+[Nr. XV-780](../../pakeitimai/2026/XV-780.md), 2026-03-26, paskelbta TAR 2026-03-30, i. k. 2026-05182
+
 DEVINTASIS SKIRSNIS
 PARDAVĖJŲ IR PASLAUGŲ TEIKĖJŲ ATSAKOMYBĖ
 Skirsnio pavadinimas keistas:
@@ -1449,11 +1573,12 @@ Skirsnio pavadinimas keistas:
 
 40 straipsnis. Atsakomybė už teisės aktų, reglamentuojančių vartotojų teisių apsaugą, pažeidimus
 
-1. Valstybinė vartotojų teisių apsaugos tarnyba už Reglamento (ES) 2018/302 3, 4 straipsniuose ir 5 straipsnio 1 ir 2 dalyse, 2017 m. birželio 14 d. Europos Parlamento ir Tarybos reglamento (ES) 2017/1128 dėl internetinių turinio paslaugų tarpvalstybinio perkeliamumo vidaus rinkoje 3 straipsnyje, Civilinio kodekso 6.2285 straipsnio 3 ir 5 dalyse, 6.2286 straipsnio 1 dalyje, 6.2287 straipsnio 1 ir 6 dalyse, 6.2288 straipsnio 2–6 dalyse, 6.2289 straipsnio 4 ir 5 dalyse, 6.22810 straipsnio 1, 9–14 dalyse, 6.22811 straipsnio 2, 6–12 dalyse, 6.22812 straipsnio 4 ir 7 dalyse, 6.22816 straipsnio 1 dalyje, 6.22820 straipsnio 2 ir 3 dalyse, 6.22823 straipsnio 11, 12 ir 13 dalyse, 6.353 straipsnio 8 dalyje, 6.359, 6.3591 straipsniuose, 6.364 straipsnio 1 ir 2 dalyse, 6.369 straipsnio 3, 7–13 dalyse, 6.370 straipsnio 4–9 dalyse, taip pat šio įstatymo 61 ir 441 straipsniuose nurodytų reikalavimų (draudimų) nesilaikymą verslininkui gali skirti nuo penkių šimtų iki penkių tūkstančių eurų baudą. Valstybinė vartotojų teisių apsaugos tarnyba už Reglamento (ES) Nr. 524/2013 14 straipsnyje, šio įstatymo 5 straipsnio 3, 4 ir 5 dalyse, 21 straipsnio 2 ir 3 dalyse nurodytų reikalavimų nesilaikymą verslininkui gali skirti nuo dviejų šimtų penkiasdešimt iki dviejų tūkstančių penkių šimtų eurų baudą.
+1. Valstybinė vartotojų teisių apsaugos tarnyba už Reglamento (ES) 2018/302 3, 4 straipsniuose ir 5 straipsnio 1 ir 2 dalyse, 2017 m. birželio 14 d. Europos Parlamento ir Tarybos reglamento (ES) 2017/1128 dėl internetinių turinio paslaugų tarpvalstybinio perkeliamumo vidaus rinkoje 3 straipsnyje, Civilinio kodekso 6.2285 straipsnio 3 ir 5 dalyse, 6.2286 straipsnio 1 dalyje, 6.2287 straipsnio 1 ir 6 dalyse, 6.2288 straipsnio 2–6 dalyse, 6.2289 straipsnio 4 ir 5 dalyse, 6.22810 straipsnio 1, 9–14 dalyse, 6.22811 straipsnio 2, 6–12 dalyse, 6.22812 straipsnio 4 ir 7 dalyse, 6.22816 straipsnio 1 dalyje, 6.22820 straipsnio 2 ir 3 dalyse, 6.22823 straipsnio 11, 12 ir 13 dalyse, 6.353 straipsnio 8 dalyje, 6.359, 6.3591 straipsniuose, 6.364 straipsnio 1 ir 2 dalyse, 6.369 straipsnio 3, 7–13 dalyse, 6.370 straipsnio 4–9 dalyse, taip pat šio įstatymo 61 straipsnyje, 393 straipsnio 1–4 dalyse, 394, 395 ir 441 straipsniuose nurodytų reikalavimų (draudimų) nesilaikymą verslininkui gali skirti nuo penkių šimtų iki penkių tūkstančių eurų baudą. Valstybinė vartotojų teisių apsaugos tarnyba už šio įstatymo 5 straipsnio 3, 4 ir 5 dalyse, 21 straipsnio 2 ir 3 dalyse nurodytų reikalavimų nesilaikymą verslininkui gali skirti nuo dviejų šimtų penkiasdešimt iki dviejų tūkstančių penkių šimtų eurų baudą.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-550](../../pakeitimai/2021/XIV-550.md), 2021-09-30, paskelbta TAR 2021-10-08, i. k. 2021-21217
 [Nr. XIV-2749](../../pakeitimai/2024/XIV-2749.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11255
 [Nr. XV-268](../../pakeitimai/2025/XV-268.md), 2025-06-12, paskelbta TAR 2025-06-19, i. k. 2025-11116
+[Nr. XV-780](../../pakeitimai/2026/XV-780.md), 2026-03-26, paskelbta TAR 2026-03-30, i. k. 2026-05182
 
 2. Valstybinė vartotojų teisių apsaugos tarnyba už vartojimo sutarčių sąlygų, kurios įsiteisėjusiu teismo sprendimu arba Valstybinės vartotojų teisių apsaugos tarnybos nutarimu buvo pripažintos nesąžiningomis, tolesnį taikymą po atitinkamo teismo sprendimo įsiteisėjimo arba Valstybinės vartotojų teisių apsaugos tarnybos nutarimo paskelbimo, taip pat už Valstybinės vartotojų teisių apsaugos tarnybos patvirtintų verslininko rašytinių įsipareigojimų, nurodytų šio įstatymo 351 straipsnio 8 dalyje, nesilaikymą verslininkui gali skirti baudą iki 3 procentų jo metinių pajamų praėjusiais finansiniais metais, bet ne didesnę negu vienas šimtas tūkstančių eurų. Verslininkui, kuris veikia trumpiau negu vienus metus, skiriama bauda iki 3 procentų jo pajamų einamaisiais finansiniais metais, bet ne didesnė negu vienas šimtas tūkstančių eurų. Verslininkui, pakartotinai per vienus metus padariusiam šioje dalyje nurodytą pažeidimą, už kurį buvo paskirta bauda ar įspėjimas, gali būti skiriama bauda iki 6 procentų jo metinių pajamų praėjusiais finansiniais metais, bet ne didesnė negu du šimtai tūkstančių eurų, o verslininkui, veikiančiam trumpiau negu vienus metus, – iki 6 procentų jo pajamų einamaisiais finansiniais metais, bet ne didesnė negu du šimtai tūkstančių eurų. Verslininkui, kuris nepateikia informacijos apie savo metines pajamas, už šioje dalyje nurodytą pažeidimą skiriama bauda iki vieno šimto tūkstančių eurų, o kai pažeidimas padarytas pakartotinai per vienus metus nuo baudos ar įspėjimo už šiame įstatyme nurodytą pažeidimą paskyrimo, – iki dviejų šimtų tūkstančių eurų.
 Papildyta straipsnio dalimi:
@@ -1793,6 +1918,10 @@ Papildyta punktu:
 13. 2023 m. gegužės 10 d. Europos Parlamento ir Tarybos reglamentas (ES) 2023/988 dėl bendros gaminių saugos, kuriuo iš dalies keičiami Europos Parlamento ir Tarybos reglamentas (ES) Nr. 1025/2012 bei Europos Parlamento ir Tarybos direktyva (ES) 2020/1828 ir panaikinamos Europos Parlamento ir Tarybos direktyva 2001/95/EB bei Tarybos direktyva 87/357/EEB.
 Papildyta straipsnio dalimi:
 [Nr. XIV-3113](../../pakeitimai/2024/XIV-3113.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20361
+
+14. 2024 m. birželio 13 d. Europos Parlamento ir Tarybos direktyva (ES) 2024/1799 dėl bendrųjų taisyklių, kuriomis skatinamas prekių taisymas, kuria iš dalies keičiami Reglamentas (ES) 2017/2394 bei direktyvos (ES) 2019/771 ir (ES) 2020/1828.
+Papildyta straipsnio dalimi:
+[Nr. XV-780](../../pakeitimai/2026/XV-780.md), 2026-03-26, paskelbta TAR 2026-03-30, i. k. 2026-05182
 
 Priedo pakeitimai:
 [Nr. XIII-1096](../../pakeitimai/2018/XIII-1096.md), 2018-04-17, paskelbta TAR 2018-04-27, i. k. 2018-06735
