@@ -76,7 +76,9 @@ Papildyta straipsnio dalimi:
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIII-3294](../../pakeitimai/2020/XIII-3294.md), 2020-09-24, paskelbta TAR 2020-10-07, i. k. 2020-20889
 
-12. Riboženklis – žemės sklypo ribas vietovėje žymintis ženklas, atitinkantis Vyriausybės įgaliotos institucijos nustatytą standartą ir teisiškai saugomas įstatymų nustatyta tvarka.
+12. Riboženklis – žemės sklypo ribas vietovėje žymintis standartizuotas ženklas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-781](../../pakeitimai/2026/XV-781.md), 2026-03-26, paskelbta TAR 2026-03-30, i. k. 2026-05184
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIII-3294](../../pakeitimai/2020/XIII-3294.md), 2020-09-24, paskelbta TAR 2020-10-07, i. k. 2020-20889
 
@@ -317,9 +319,10 @@ Straipsnio pakeitimai:
 
 3. Nekilnojamojo daikto kadastro duomenų nustatymo metu:
 
-1) nustatomos ir riboženkliais paženklinamos (jeigu anksčiau tai nebuvo atlikta) žemės sklypo ribos arba atstatomi sunaikinti anksčiau paženklintų žemės sklypo ribų riboženkliai, kurių standartus ir ženklinimo taisykles nustato Nacionalinė žemės tarnyba prie Aplinkos ministerijos (toliau – Nacionalinė žemės tarnyba). Paženklinus žemės sklypo ribas, surašomas žemės sklypo ribų paženklinimo–parodymo aktas, kuris yra neatsiejama Nekilnojamojo daikto kadastro duomenų bylos dalis;
+1) nustatomos ir aplinkos ministro nustatyta tvarka parodomos ir (ar) riboženkliais paženklinamos (jeigu anksčiau tai nebuvo atlikta) žemės sklypo ribos arba atstatomi ankstesni sunaikinti žemės sklypo riboženkliai. Riboženklių standartus nustato aplinkos ministras. Žemės sklypo savininkas arba valstybinės ar savivaldybės žemės sklypo patikėtinis gali atsisakyti žemės sklypo ribų ženklinimo riboženkliais nurodydamas tai žemės sklypo ribų paženklinimo–parodymo akte. Nustačius ir parodžius ir (ar) riboženkliais paženklinus žemės sklypo ribas arba atstačius ankstesnius sunaikintus žemės sklypo riboženklius, surašomas aplinkos ministro nustatytos formos žemės sklypo ribų paženklinimo–parodymo aktas, kuris yra neatsiejama nekilnojamojo daikto kadastro duomenų bylos dalis;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-2128](../../pakeitimai/2023/XIV-2128.md), 2023-06-29, paskelbta TAR 2023-07-11, i. k. 2023-14317
+[Nr. XV-781](../../pakeitimai/2026/XV-781.md), 2026-03-26, paskelbta TAR 2026-03-30, i. k. 2026-05184
 
 2) kadastriniais matavimais nustatomos žemės sklypo ribų posūkio taškų ir riboženklių bei statinių kontūrų koordinatės valstybinėje koordinačių sistemoje;
 
@@ -1057,3 +1060,8 @@ Lietuvos Respublikos nekilnojamojo turto kadastro įstatymo Nr. VIII-1764 2, 4, 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2578](../../pakeitimai/2024/XIV-2578.md), 2024-04-25, paskelbta TAR 2024-05-02, i. k. 2024-08219
 Lietuvos Respublikos nekilnojamojo turto kadastro įstatymo Nr. VIII-1764 1 ir 2 straipsnių pakeitimo ir Įstatymo papildymo 17-1 straipsniu įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-781](../../pakeitimai/2026/XV-781.md), 2026-03-26, paskelbta TAR 2026-03-30, i. k. 2026-05184
+Lietuvos Respublikos nekilnojamojo turto kadastro įstatymo Nr. VIII-1764 2 ir 8 straipsnių pakeitimo įstatymas
