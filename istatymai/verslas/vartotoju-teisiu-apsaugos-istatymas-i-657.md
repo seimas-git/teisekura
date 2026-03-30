@@ -419,7 +419,9 @@ Straipsnio dalies pakeitimai:
 
 11) keičiasi informacija apie pavojingus gaminius ir rinkos priežiūrą Reglamento (ES) 2023/988 nustatyta tvarka, taip pat savo interneto svetainėje skelbia apie pavojingus ne maisto produktus ir rinkos ribojimo priemonių taikymą;
 
-12) įgyvendina Reglamentą (ES) 2017/2394 ir Reglamentą (ES) Nr. 524/2013;
+12) įgyvendina Reglamentą (ES) 2017/2394;
+Straipsnio punkto pakeitimai:
+[Nr. XV-780](../../pakeitimai/2026/XV-780.md), 2026-03-26, paskelbta TAR 2026-03-30, i. k. 2026-05182
 
 13) atstovauja Lietuvos Respublikai tarptautinėse organizacijose vartotojų teisių gynimo srityje;
 
@@ -669,7 +671,9 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2779](../../pakeitimai/2020/XIII-2779.md), 2020-01-14, paskelbta TAR 2020-01-29, i. k. 2020-02014
 
-4. Vartojimo ginčus nagrinėjančios institucijos vartojimo ginčus nagrinėja neatlygintinai.
+4) spręsti tarptautinius vartojimo ginčus;
+Straipsnio dalies pakeitimai:
+[Nr. XV-780](../../pakeitimai/2026/XV-780.md), 2026-03-26, paskelbta TAR 2026-03-30, i. k. 2026-05182
 
 5. Šio įstatymo 23–29 straipsniai taikomi tik vartojimo ginčus nagrinėjančioms institucijoms.
 
@@ -1723,7 +1727,9 @@ Punkto pakeitimai:
 
 5. 2013 m. gegužės 21 d. Europos Parlamento ir Tarybos direktyva 2013/11/ES dėl alternatyvaus vartotojų ginčų sprendimo, kuria iš dalies keičiami Reglamentas (EB) Nr. 2006/2004 ir Direktyva 2009/22/EB.
 
-6. 2013 m. gegužės 21 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 524/2013 dėl elektroninio vartotojų ginčų sprendimo, kuriuo iš dalies keičiami Reglamentas (EB) Nr. 2006/2004 ir Direktyva 2009/22/EB.
+6. Neteko galios nuo 2026-03-31
+Punkto naikinimas:
+[Nr. XV-780](../../pakeitimai/2026/XV-780.md), 2026-03-26, paskelbta TAR 2026-03-30, i. k. 2026-05182
 
 7. 2015 m. lapkričio 25 d. Europos Parlamento ir Tarybos direktyva (ES) 2015/2366 dėl mokėjimo paslaugų vidaus rinkoje, kuria iš dalies keičiamos direktyvos 2002/65/EB, 2009/110/EB ir 2013/36/ES bei Reglamentas (ES) Nr. 1093/2010 ir panaikinama Direktyva 2007/64/EB.
 
@@ -1962,3 +1968,8 @@ Lietuvos Respublikos vartotojų teisių apsaugos įstatymo Nr. I-657 12 ir 49-1 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-317](../../pakeitimai/2025/XV-317.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11981
 Lietuvos Respublikos vartotojų teisių apsaugos įstatymo Nr. I-657 2 straipsnio pakeitimo ir Įstatymo papildymo 10-1 straipsniu įstatymas
+
+30.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-780](../../pakeitimai/2026/XV-780.md), 2026-03-26, paskelbta TAR 2026-03-30, i. k. 2026-05182
+Lietuvos Respublikos vartotojų teisių apsaugos įstatymo Nr. I-657 2, 12, 22 ir 40 straipsnių, priedo pakeitimo ir Įstatymo papildymo aštuntuoju-1 skirsniu įstatymas
