@@ -253,9 +253,11 @@ Papildyta straipsnio dalimi:
 Papildyta straipsnio dalimi:
 [Nr. XIV-627](../../pakeitimai/2020/XIII-2900.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24219
 
-821. Leistina generuoti galia – didžiausia aktyvioji galia, kuri gali būti patiekiama iš tinklų naudotojų elektros įrenginių į perdavimo sistemos operatoriaus ar skirstomųjų tinklų operatoriaus elektros tinklus prijungimo taške ir nurodyta perdavimo sistemos operatoriaus ar skirstomųjų tinklų operatoriaus ir tinklų naudotojo sudarytoje elektros įrenginių prijungimo sutartyje, nuosavybės ribų akte ir (ar) kituose su tinklų naudotojo elektros įrenginiais susijusiuose dokumentuose.
+823. Leistina generuoti galia – didžiausia aktyvioji galia, kuri gali būti patiekiama iš tinklų naudotojų elektros įrenginių į perdavimo sistemos operatoriaus ar skirstomųjų tinklų operatoriaus elektros tinklus prijungimo taške ir nurodyta perdavimo sistemos operatoriaus ar skirstomųjų tinklų operatoriaus ir tinklų naudotojo sudarytoje elektros įrenginių prijungimo sutartyje, nuosavybės ribų akte ir (ar) kituose su tinklų naudotojo elektros įrenginiais susijusiuose dokumentuose.
 Papildyta straipsnio dalimi:
 [Nr. XIV-627](../../pakeitimai/2020/XIII-2900.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24219
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
 
 83. Leistina naudoti galia – didžiausia galia, kuri nurodyta elektros energijos perdavimo sistemos operatoriaus ar skirstomųjų tinklų operatoriaus ir elektros tinklų naudotojo sudarytoje elektros įrenginių prijungimo sutartyje, nuosavybės ribų akte ir (ar) kituose su tinklų naudotojo elektros įrenginiais susijusiuose dokumentuose ir kurią tinklų naudotojas gali vartoti iš elektros tinklų.
 Straipsnio dalies pakeitimai:
@@ -522,9 +524,10 @@ Straipsnio punkto naikinimas:
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2900](../../pakeitimai/2020/XIII-2900.md), 2020-05-07, paskelbta TAR 2020-05-14, i. k. 2020-10395
 
-8) nustato tinklų naudotojų elektros įrenginių prijungimo prie elektros tinklų ir (ar) tiesioginės linijos tvarką ir sąlygas;
+8) nustato tinklų naudotojų elektros įrenginių prijungimo prie elektros tinklų, įskaitant lankstųjį prijungimą, ir (ar) tiesioginės linijos tvarką ir sąlygas;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-232](../../pakeitimai/2020/XIII-2900.md), 2021-04-01, paskelbta TAR 2021-04-08, i. k. 2021-07423
+[Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
 
 9) nustato tinklų naudotojų įrenginių prijungimo prie elektros tinklų trukmę;
 Straipsnio punkto pakeitimai:
@@ -714,9 +717,11 @@ Papildyta straipsnio punktu:
 Papildyta straipsnio punktu:
 [Nr. XIV-483](../../pakeitimai/2020/XIII-2900.md), 2021-06-30, paskelbta TAR 2021-07-13, i. k. 2021-15833
 
-36) nustato pasinaudojimo elektros tinklais tvarkos rengimo sąlygas ir tvirtina tinklų operatorių parengtus pasinaudojimo elektros tinklais tvarkos aprašus;
+36) nustato pasinaudojimo elektros tinklais, įskaitant lanksčiojo prijungimo, tvarkos rengimo sąlygas ir tvirtina tinklų operatorių parengtus pasinaudojimo elektros tinklais tvarkos aprašus;
 Papildyta straipsnio punktu:
 [Nr. XIV-627](../../pakeitimai/2020/XIII-2900.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24219
+Straipsnio punkto pakeitimai:
+[Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
 
 37) nustato prašymų dėl piliečių energetikos bendrijos statuso suteikimo pateikimo ir šio statuso suteikimo tvarką ir sąlygas, taip pat skirstomųjų tinklų operatoriaus Tarybai teikiamos informacijos apie piliečių energetikos bendrijas ir aktyviuosius vartotojus apimtį ir šios informacijos teikimo tvarką;
 Papildyta straipsnio punktu:
@@ -2267,7 +2272,9 @@ Straipsnio punkto numeracijos pakeitimas:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2839](../../pakeitimai/2020/XIII-2900.md), 2024-06-25, paskelbta TAR 2024-07-05, i. k. 2024-12634
 
-21. Tarybos nustatytais principais ir kriterijais Pasinaudojimo elektros tinklais tvarkos apraše nustatoma elektros tinklų pralaidumų rezervavimo tvarka. Prijungimo pajėgumų arba eksploatavimo apribojimų nustatymo principai ir (ar) kriterijai turi užtikrinti efektyvaus tinklo panaudojimo principų laikymąsi. Pasinaudojimo elektros tinklais tvarkos apraše turi būti užtikrinamos sąlygos įgyvendinti Atsinaujinančių išteklių energetikos įstatyme nustatytus tikslus ir uždavinius, taip pat Nacionaliniame pažangos plane ir kituose strateginio lygmens planavimo dokumentuose nustatytus energetikos politikos strateginius tikslus ir (ar) pažangos uždavinius ir (ar) Nacionaliniame energetikos ir klimato srities veiksmų plane numatytas įgyvendinimo priemones. Prie perdavimo elektros tinklų pralaidumai rezervuojami prioriteto tvarka:
+21. Pasinaudojimo elektros tinklais tvarkos apraše nustatoma lanksčiojo prijungimo tvarka ir, vadovaujantis Tarybos nustatytais principais ir kriterijais, elektros tinklų pralaidumų rezervavimo tvarka. Prijungimo ir (ar) lanksčiojo prijungimo pajėgumų arba eksploatavimo apribojimų nustatymo principai ir (ar) kriterijai turi užtikrinti efektyvaus tinklo panaudojimo principų laikymąsi. Pasinaudojimo elektros tinklais tvarkos apraše turi būti užtikrinamos sąlygos įgyvendinti Atsinaujinančių išteklių energetikos įstatyme nustatytus tikslus ir uždavinius, taip pat strateginio lygmens planavimo dokumentuose nustatytus energetikos politikos strateginius tikslus ir (ar) pažangos uždavinius ir (ar) Nacionaliniame energetikos ir klimato srities veiksmų plane numatytas įgyvendinimo priemones. Prie perdavimo elektros tinklų pralaidumai rezervuojami prioriteto tvarka:
+Straipsnio dalies pakeitimai:
+[Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
 
 1) teisės aktuose ir (ar) programavimo lygmens planavimo dokumentuose (atitinkamų metų nacionalinėje energetikos plėtros programoje, Vyriausybės programoje ir (ar) Vyriausybės programos nuostatų įgyvendinimo plane) nustatytiems atsinaujinančius išteklius naudojantiems objektams Lietuvos Respublikos teritorinėje jūroje ir (ar) Lietuvos Respublikos išskirtinėje ekonominėje zonoje Baltijos jūroje, įskaitant Atsinaujinančių išteklių energetikos įstatymo 22 ir (ar) 221 straipsniuose nurodytus objektus, prijungti numatytu laiku, taip pat šiuose dokumentuose nurodytiems energetikos objektams, prisidedantiems prie elektros energetikos sistemos darbo stabilumo, patikimumo ir (ar) saugumo, prijungti numatytu laiku ir atsinaujinančius energijos išteklius naudojančių elektrinių projektams, kuriems suteiktas valstybei svarbaus projekto statusas, prijungti numatytu laiku;
 Straipsnio punkto pakeitimai:
@@ -2290,7 +2297,18 @@ Straipsnio dalies pakeitimai:
 
 23. Vyriausybės sprendimu Tarybos nustatytomis sąlygomis Pasinaudojimo elektros tinklais tvarkos apraše gali būti nustatyta pralaidumų rezervavimo aukcionų organizavimo tvarka įrenginiams prijungti. Vyriausybė nustato pralaidumų paskirstymo proporcijas šio straipsnio 21 dalies 1–5 punktuose nustatytiems prioritetams ir pralaidumų dalį, skirtą aukciono būdu šio straipsnio 21 dalies 6 punkte nurodytiems įrenginiams paskirstyti. Aukciono metu tinklų operatoriaus gautos lėšos įvertinamos nustatant perdavimo paslaugų kainų viršutines ribas. Šios lėšos turi būti skirtos elektros tinklų plėtrai, kuri užtikrintų didesnes galimybes prijungti prie elektros tinklų atsinaujinančios energijos išteklius naudojančius elektros energijos gamybos įrenginius.
 
-24. Perdavimo sistemos operatorius, siekdamas užtikrinti informacijos apie galimybes pasinaudoti elektros tinklais, kai siekiama plėtoti elektros energijos gamybos ar energijos kaupimo pajėgumus, prieinamumą ir skaidrumą, savo interneto svetainėje skelbia ir per pagrįstą laiką pasikeitus skelbiamiems duomenims atnaujina prijungimo prie elektros tinklų galimybių žemėlapį ir duomenis, nurodydamas perdavimo elektros tinklų elementų (transformatorinių, tinklų linijų) esamą laisvą elektros tinklų pralaidumą pagal elektros tinklo vietas, įskaitant apriboto prijungimo sąlygas, jeigu jos taikomos konkrečioje vietoje, taip pat galimą elektros tinklų pralaidumų pokytį įgyvendinus planuojamą elektros tinklų plėtrą ir (ar) rekonstrukciją pagal perdavimo sistemos operatoriaus 10 metų perdavimo tinklų plėtros planą, informaciją apie prijungtus elektros energijos gamybos ir energijos kaupimo įrenginius, taip pat planuojamus prijungti tokius įrenginius: pagal ketinimų protokolus šiems įrenginiams rezervuotus pralaidumus ir ketinimų protokolų galiojimo terminą, laisvus pralaidumus, numatytus įrenginiams, kai yra išduotos tų įrenginių išankstinės prisijungimo sąlygos, nurodant asmenis, kuriems išduoti ketinimų protokolai ir (ar) išankstinės prisijungimo sąlygos.
+24. Perdavimo sistemos operatorius, siekdamas užtikrinti informacijos apie galimybes pasinaudoti elektros tinklais, kai siekiama plėtoti elektros energijos gamybos ar energijos kaupimo pajėgumus, prieinamumą ir skaidrumą, savo interneto svetainėje skelbia ir ne rečiau kaip kartą per mėnesį atnaujina prijungimo prie elektros tinklų galimybių žemėlapį ir duomenis, nurodydamas:
+
+1) perdavimo elektros tinklų elementų (transformatorių pastočių, skirstyklų, tinklų linijų), sudarančių perdavimo tinklų zonas, esamą laisvą elektros tinklų pralaidumą pagal elektros tinklo vietas, įskaitant apriboto ir (ar) lanksčiojo prijungimo sąlygas, jeigu jos taikomos konkrečioje vietoje;
+
+2) galimą elektros tinklų pralaidumų pokytį įgyvendinus planuojamą elektros tinklų plėtrą ir (ar) rekonstrukciją pagal perdavimo sistemos operatoriaus 10 metų perdavimo tinklų plėtros planą pagal sudarytas statybos rangos sutartis;
+
+3) informaciją apie prijungtus elektros energijos gamybos ir energijos kaupimo įrenginius, taip pat planuojamus prijungti tokius įrenginius: pagal ketinimų protokolus šiems įrenginiams rezervuotus pralaidumus ir ketinimų protokolų galiojimo terminą, laisvus pralaidumus, numatytus įrenginiams, nurodydamas asmenis, su kuriais sudaryti ketinimų protokolai, išskyrus asmenis, siekiančius dalyvauti pagal Atsinaujinančių išteklių energetikos įstatymo 22 ar 221 straipsnio nuostatas organizuojamame konkurse, kol nėra paskelbtas šio konkurso laimėtojas;
+
+4) informaciją apie išduotas elektros energijos gamybos ir energijos kaupimo įrenginių išankstines prijungimo sąlygas, išskyrus informaciją apie išankstines prijungimo sąlygas, išduotas asmenims, siekiantiems dalyvauti pagal Atsinaujinančių išteklių energetikos įstatymo 22 ar 221 straipsnio nuostatas organizuojamame konkurse, kol nėra paskelbtas šio konkurso laimėtojas.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
 
 25. Perdavimo sistemos operatorius stebi, ar gamintojas ir energijos kaupimo įrenginių savininkas vykdo leidime plėtoti elektros energijos gamybos pajėgumus ar leidime plėtoti energijos kaupimo pajėgumus leistą vykdyti veiklą (toliau šiame straipsnyje – leidime nurodyta veikla), atsako už ketinimų protokole numatytų įsipareigojimų įgyvendinimo laiku priežiūrą ir kontrolę. Vykdydamas šias pareigas, perdavimo sistemos operatorius numato ir vykdo veiksmus, kad įsitikintų, kad ketinimų protokolą pasirašęs asmuo leidime nurodytą veiklą vykdo nuolat. Asmuo, pasirašęs ketinimų protokolą, privalo teikti perdavimo sistemos operatoriaus nurodytais terminais nustatytą informaciją ir (ar) dokumentus, kuriais pagrįstai įrodoma, kad leidime nurodyta veikla yra vykdoma.
 
@@ -2526,7 +2544,7 @@ Straipsnio dalies pakeitimai:
 [Nr. XIV-2839](../../pakeitimai/2020/XIII-2900.md), 2024-06-25, paskelbta TAR 2024-07-05, i. k. 2024-12634
 [Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
 
-21. Tarybos nustatytais principais ir kriterijais Pasinaudojimo elektros tinklais tvarkos apraše nustatoma elektros tinklų pralaidumų rezervavimo tvarka. Prijungimo pajėgumų arba eksploatavimo apribojimų nustatymo principai ir (ar) kriterijai turi užtikrinti efektyvaus tinklo išnaudojimo principų laikymąsi. Siekiant užtikrinti efektyvų elektros tinklų išnaudojimą, tinklų naudotojų elektros įrenginiai taip pat gali būti Pasinaudojimo elektros tinklais tvarkos apraše nurodyta tvarka ir sąlygomis prijungti prie skirstomųjų elektros tinklų, nustatant jų elektros įrenginių eksploatavimo apribojimus pagal kintančią leistiną generuoti galią ir (ar) kintančią leistiną naudoti galią. Eksploatavimo apribojimų pagal kintančią leistiną generuoti galią ir (ar) kintančią leistiną naudoti galią taikymas negali riboti esamų tinklų naudotojų bei tinklų naudotojų, rezervavusių ar siekiančių rezervuoti leistiną generuoti galią ir (ar) leistiną naudoti galią, pasinaudojimo elektros tinklais galimybių, o tinklų naudotojas, sutikęs su šiais apribojimais, gali naudotis elektros tinklais tol, kol yra laisvos kintančios leistinos generuoti galios ir (ar) laisvos kintančios leistinos naudoti galios. Pasinaudojimo elektros tinklais tvarkos apraše turi būti užtikrinamos sąlygos įgyvendinti Atsinaujinančių išteklių energetikos įstatyme nustatytus tikslus ir uždavinius, taip pat strateginio lygmens planavimo dokumentuose nustatytus energetikos politikos strateginius tikslus ir (ar) pažangos uždavinius ir (ar) Nacionaliniame energetikos ir klimato srities veiksmų plane numatytas įgyvendinimo priemones. Prie skirstomųjų elektros tinklų pralaidumai rezervuojami prioriteto tvarka:
+21. Pasinaudojimo elektros tinklais tvarkos apraše nustatoma lanksčiojo prijungimo tvarka ir, vadovaujantis Tarybos nustatytais principais ir kriterijais, elektros tinklų pralaidumų rezervavimo tvarka. Prijungimo ir (ar) lanksčiojo prijungimo pajėgumų arba eksploatavimo apribojimų nustatymo principai ir (ar) kriterijai turi užtikrinti efektyvaus tinklo išnaudojimo principų laikymąsi. Siekiant užtikrinti efektyvų elektros tinklų išnaudojimą, tinklų naudotojų elektros įrenginiai taip pat gali būti Pasinaudojimo elektros tinklais tvarkos apraše nurodyta tvarka ir sąlygomis prijungti prie skirstomųjų elektros tinklų, nustatant jų elektros įrenginių eksploatavimo apribojimus pagal kintančią leistiną generuoti galią ir (ar) kintančią leistiną naudoti galią. Eksploatavimo apribojimų pagal kintančią leistiną generuoti galią ir (ar) kintančią leistiną naudoti galią taikymas negali riboti esamų tinklų naudotojų bei tinklų naudotojų, rezervavusių ar siekiančių rezervuoti leistiną generuoti galią ir (ar) leistiną naudoti galią, pasinaudojimo elektros tinklais galimybių, o tinklų naudotojas, sutikęs su šiais apribojimais, gali naudotis elektros tinklais tol, kol yra laisvos kintančios leistinos generuoti galios ir (ar) laisvos kintančios leistinos naudoti galios. Pasinaudojimo elektros tinklais tvarkos apraše turi būti užtikrinamos sąlygos įgyvendinti Atsinaujinančių išteklių energetikos įstatyme nustatytus tikslus ir uždavinius, taip pat strateginio lygmens planavimo dokumentuose nustatytus energetikos politikos strateginius tikslus ir (ar) pažangos uždavinius ir (ar) Nacionaliniame energetikos ir klimato srities veiksmų plane numatytas įgyvendinimo priemones. Prie skirstomųjų elektros tinklų pralaidumai rezervuojami prioriteto tvarka:
 Straipsnio dalies pakeitimai:
 [Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
 
@@ -2560,9 +2578,18 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XIV-627](../../pakeitimai/2020/XIII-2900.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24219
 
-24. Skirstomųjų tinklų operatorius, siekdamas užtikrinti informacijos apie galimybes pasinaudoti elektros tinklais, kai siekiama plėtoti elektros energijos gamybos ar energijos kaupimo pajėgumus, prieinamumą ir skaidrumą, savo interneto svetainėje skelbia ir per pagrįstą laiką pasikeitus skelbiamiems duomenims atnaujina prijungimo prie elektros tinklų galimybių žemėlapį ir duomenis, nurodydamas skirstomųjų elektros tinklų elementų (transformatorinių, tinklų linijų) esamą laisvą elektros tinklų pralaidumą pagal elektros tinklo vietas, įskaitant apriboto prijungimo sąlygas, jeigu jos taikomos konkrečioje vietoje, taip pat galimą elektros tinklų pralaidumų pokytį įgyvendinus planuojamą elektros tinklų plėtrą ir (ar) rekonstrukciją pagal 10 metų skirstomųjų tinklų plėtros, atnaujinimo, modernizavimo ir investicijų planą, informaciją apie prijungtus elektros energijos gamybos ir energijos kaupimo įrenginius, taip pat planuojamus prijungti tokius įrenginius: pagal ketinimų protokolus šiems įrenginiams rezervuotus pralaidumus ir ketinimų protokolų galiojimo terminą, laisvus pralaidumus numatytus įrenginiams, kai yra išduotos tų įrenginių išankstinės prisijungimo sąlygos, nurodant asmenis, kuriems išduoti ketinimų protokolai ir (ar) išankstinės prisijungimo sąlygos
+24. Skirstomųjų tinklų operatorius, siekdamas užtikrinti informacijos apie galimybes pasinaudoti elektros tinklais, kai siekiama plėtoti elektros energijos gamybos, vartojimo ar energijos kaupimo pajėgumus, prieinamumą ir skaidrumą, savo interneto svetainėje skelbia ir ne rečiau kaip kartą per 3 mėnesius atnaujina prijungimo prie elektros tinklų galimybių žemėlapį ir duomenis, nurodydamas:
+
+1) skirstomųjų elektros tinklų elementų (110/35/10 kV transformatorių pastočių) esamą laisvą elektros tinklų pralaidumą pagal elektros tinklo vietas, įskaitant apriboto ir (ar) lanksčiojo prijungimo sąlygas, jeigu jos taikomos konkrečioje vietoje;
+
+2) galimą elektros tinklų pralaidumų pokytį įgyvendinus planuojamą elektros tinklų plėtrą ir (ar) rekonstrukciją pagal 10 metų skirstomųjų tinklų plėtros, atnaujinimo, modernizavimo ir investicijų planą;
+
+3) informaciją apie prijungtus elektros energijos gamybos ir energijos kaupimo įrenginius, taip pat planuojamus prijungti tokius įrenginius: pagal ketinimų protokolus šiems įrenginiams rezervuotus pralaidumus ir ketinimų protokolų galiojimo terminą, laisvus pralaidumus, numatytus įrenginiams, kai yra išduotos tų įrenginių išankstinės prijungimo sąlygos, nurodant asmenis, kuriems išduoti ketinimų protokolai ir (ar) išankstinės prijungimo sąlygos.
+
 Papildyta straipsnio dalimi:
 [Nr. XIV-627](../../pakeitimai/2020/XIII-2900.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24219
+Straipsnio dalies pakeitimai:
+[Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
 
 25. Skirstomųjų tinklų operatorius stebi, ar gamintojas ir energijos kaupimo įrenginių savininkas vykdo leidime plėtoti elektros energijos gamybos pajėgumus ar leidime plėtoti energijos kaupimo pajėgumus leistą vykdyti veiklą (toliau šiame straipsnyje – leidime nurodyta veikla), atsako už ketinimų protokole numatytų įsipareigojimų įgyvendinimo laiku priežiūrą ir kontrolę. Vykdydamas šias pareigas, skirstomųjų tinklų operatorius numato ir vykdo veiksmus, kad įsitikintų, kad ketinimų protokolą pasirašęs asmuo leidime nurodytą veiklą vykdo nuolat. Asmuo, pasirašęs ketinimų protokolą, privalo teikti skirstomųjų tinklų operatoriaus nurodytais terminais nustatytą informaciją ir (ar) dokumentus, kuriais pagrįstai įrodoma, kad leidime nurodyta veikla yra vykdoma.
 Papildyta straipsnio dalimi:
