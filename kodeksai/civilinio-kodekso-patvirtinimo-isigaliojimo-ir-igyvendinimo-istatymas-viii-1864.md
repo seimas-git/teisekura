@@ -2672,7 +2672,9 @@ Straipsnio punkto pakeitimai:
 
 4) juridinis asmuo per penkerius metus neatnaujino savo duomenų juridinių asmenų registre ir yra pagrindas manyti, kad šis juridinis asmuo jokios veiklos nevykdo;
 
-5) politinė organizacija Politinių organizacijų įstatymo nustatyta tvarka vienerius metus nepateikė savo narių sąrašo;
+5) jeigu politinėje organizacijoje ilgiau kaip šešis mėnesius yra mažiau narių, negu jai įsteigti būtinas steigėjų skaičius, ir šios politinės organizacijos suvažiavimas (susirinkimas, konferencija) per 6 mėnesius nuo šių aplinkybių atsiradimo dienos nepriima sprendimo reorganizuoti, pertvarkyti ar likviduoti politinę organizaciją;
+Straipsnio punkto pakeitimai:
+[Nr. XIV-3146](../pakeitimai/2024/XIV-3146.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20389
 
 6) akcinės bendrovės ar uždarosios akcinės bendrovės įstatinis kapitalas yra mažesnis už įstatymuose nustatytą minimalų įstatinio kapitalo dydį;
 
