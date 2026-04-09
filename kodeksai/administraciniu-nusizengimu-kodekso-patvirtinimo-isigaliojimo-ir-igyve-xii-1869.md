@@ -3219,13 +3219,25 @@ užtraukia baudą nuo trijų šimtų iki penkių šimtų šešiasdešimt eurų.
 2. Veiksmų, kuriems pagal Lietuvos Respublikos valstybės skolos įstatymą reikalingas Lietuvos Respublikos finansų ministerijos arba centralizuotai valdomo valstybės turto valdytojo leidimas, atlikimas neturint šio leidimo
 užtraukia baudą nuo trijų šimtų iki vieno tūkstančio vieno šimto penkiasdešimt eurų.
 
-196 straipsnis. Neteisėtas su turto arba verslo vertinimu susijusios informacijos atskleidimas arba jos panaudojimas, taip pat neteisėtas banko paslapties atskleidimas
+196 straipsnis. Neteisėtas banko paslapties atskleidimas
 
-1. Neteisėtas Lietuvos Respublikos turto ir verslo vertinimo pagrindų įstatyme nustatytos su turto arba verslo vertinimu susijusios fizinių ar juridinių asmenų (tarp jų ir turto arba verslo vertintojų ar turto arba verslo vertinimo įmonių) informacijos atskleidimas arba jos panaudojimas
-užtraukia baudą Lietuvos Respublikos Vyriausybės įgaliotos atlikti turto arba verslo vertintojų ir turto arba verslo vertinimo įmonių valstybinę priežiūrą įstaigos darbuotojams ir Turto arba verslo vertintojų garbės teismo nariams nuo trijų šimtų iki vieno tūkstančio keturių šimtų penkiasdešimt eurų.
+Neteisėtas banko paslapties, Centrinės kredito unijos ar kredito unijos paslapties atskleidimas
 
-2. Neteisėtas banko paslapties, Centrinės kredito unijos ar kredito unijos paslapties atskleidimas
 užtraukia baudą nuo šešių šimtų iki penkių tūkstančių aštuonių šimtų eurų.
+
+Straipsnio pakeitimai:
+[Nr. XIV-2576](../pakeitimai/2024/XIV-2518.md), 2024-04-25, paskelbta TAR 2024-05-02, i. k. 2024-08217
+
+1961 straipsnis. Lietuvos Respublikos privalomojo turto ir verslo vertinimo įstatymo ir (arba) kitų teisės aktų, nustatančių reikalavimą atlikti privalomąjį turto arba verslo vertinimą, pažeidimas
+
+1. Lietuvos Respublikos privalomojo turto ir verslo vertinimo įstatymo ir (arba) kitų teisės aktų, nustatančių reikalavimą atlikti privalomąjį turto arba verslo vertinimą, pažeidimas
+užtraukia baudą privalomąjį turto ar verslo vertinimą atlikusiems asmenims arba juridinių asmenų vadovams ar kitiems atsakingiems asmenims nuo trijų šimtų iki trijų tūkstančių eurų.
+
+2. Šio straipsnio 1 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
+užtraukia baudą privalomąjį turto ar verslo vertinimą atlikusiems asmenims arba juridinių asmenų vadovams ar kitiems atsakingiems asmenims nuo dviejų tūkstančių iki šešių tūkstančių eurų.
+
+Papildyta straipsniu:
+[Nr. XIV-2576](../pakeitimai/2024/XIV-2518.md), 2024-04-25, paskelbta TAR 2024-05-02, i. k. 2024-08217
 
 197 straipsnis. Neteko galios nuo 2017-03-01
 Straipsnio naikinimas:
@@ -4010,7 +4022,7 @@ užtraukia baudą juridinių asmenų vadovams ar kitiems atsakingiems asmenims n
 Straipsnio pakeitimai:
 [Nr. XIII-3186](../pakeitimai/2020/XIII-3186.md), 2020-06-26, paskelbta TAR 2020-07-10, i. k. 2020-15508
 
-242 straipsnis. Teršalų išmetimą į aplinkos orą reglamentuojančių teisės aktų pažeidimas. Savivaldybės institucijų priimtų aplinkos apsaugos normatyvų ir (ar) savivaldybės tarybos priimtų sprendimų apriboti arba uždrausti naudoti vienos ar daugiau rūšių kurą, ir (ar) draudimo deginti atliekas buitiniuose aplinkos oro taršos šaltiniuose pažeidimas
+242 straipsnis. Teršalų išmetimą į aplinkos orą reglamentuojančių teisės aktų pažeidimas. Savivaldybės institucijų priimtų aplinkos apsaugos normatyvų ir (ar) savivaldybės tarybos priimtų sprendimų apriboti arba uždrausti naudoti vienos ar daugiau rūšių kurą, ir (ar) draudimo deginti kietąjį iškastinį kurą buitiniuose aplinkos oro taršos šaltiniuose, ir (ar) draudimo deginti atliekas buitiniuose aplinkos oro taršos šaltiniuose pažeidimas
 Pakeistas straipsnio pavadinimas:
 [Nr. XIV-2662](../pakeitimai/2024/XIV-2662.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09703
 
@@ -4023,7 +4035,7 @@ užtraukia baudą asmenims nuo dviejų šimtų septyniasdešimt iki vieno tūkst
 3. Išmetamų į aplinkos orą teršalų apskaitos ir ataskaitų teikimo reikalavimų nevykdymas, išskyrus šio kodekso 236 straipsnyje nurodytas veikas,
 užtraukia baudą asmenims nuo šešiasdešimt iki vieno šimto dvidešimt eurų ir juridinių asmenų vadovams ar kitiems atsakingiems asmenims – nuo vieno šimto dvidešimt iki trijų šimtų eurų.
 
-4. Savivaldybės institucijų priimtų aplinkos apsaugos normatyvų ir (ar) savivaldybės tarybos priimtų sprendimų savivaldybės teritorijoje apriboti arba uždrausti naudoti vienos ar daugiau rūšių kurą pažeidimas
+4. Savivaldybės institucijų priimtų aplinkos apsaugos normatyvų ir (ar) savivaldybės tarybos priimtų sprendimų savivaldybės teritorijoje apriboti arba uždrausti naudoti vienos ar daugiau rūšių kurą, ir (ar) draudimo deginti kietąjį iškastinį kurą buitiniuose aplinkos oro taršos šaltiniuose pažeidimas
 užtraukia įspėjimą arba baudą asmenims nuo šešiasdešimt iki trijų šimtų eurų ir baudą juridinių asmenų vadovams ar kitiems atsakingiems asmenims – nuo vieno šimto septyniasdešimt iki vieno tūkstančio vieno šimto septyniasdešimt eurų.
 Papildyta straipsnio dalimi:
 [Nr. XIV-2662](../pakeitimai/2024/XIV-2662.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09703
@@ -11382,13 +11394,14 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XIII-1843](../pakeitimai/2018/XIII-1184.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21872
 
-7) Lietuvos banko – dėl šio kodekso 196 straipsnio 2 dalyje, 198, 2072, 221, 222, 224, 505, 507 straipsniuose numatytų administracinių nusižengimų;
+7) Lietuvos banko – dėl šio kodekso 196, 198, 2072, 221, 222, 224, 505, 507 straipsniuose numatytų administracinių nusižengimų;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-569](../pakeitimai/2017/XIII-569.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12069
 [Nr. XIII-1129](../pakeitimai/2018/XIII-1129.md), 2018-04-26, paskelbta TAR 2018-05-08, i. k. 2018-07481
 [Nr. XIII-1253](../pakeitimai/2018/XIII-1253.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09921
 [Nr. XIV-1867](../pakeitimai/2023/XIV-1867.md), 2023-03-30, paskelbta TAR 2023-04-05, i. k. 2023-06474
 [Nr. XIV-2518](../pakeitimai/2024/XIV-2518.md), 2024-03-28, paskelbta TAR 2024-04-03, i. k. 2024-06307
+[Nr. XIV-2576](../pakeitimai/2024/XIV-2518.md), 2024-04-25, paskelbta TAR 2024-05-02, i. k. 2024-08217
 
 8) Lietuvos radijo ir televizijos komisijos – dėl šio kodekso 79 straipsnio 5, 6 dalyse, 122 straipsnyje (kai pažeidimai padaryti dėl autorių teisių ar gretutinių teisių objekto arba jų dalies, įskaitant padarymą viešai prieinamo kompiuterių tinklais (internete), 124 straipsnyje, 146, 2261, 477, 505, 507 straipsniuose, 515 straipsnio 1, 2 dalyse, 548 straipsnio 3, 4 dalyse numatytų administracinių nusižengimų;
 Straipsnio punkto pakeitimai:
@@ -11427,9 +11440,10 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XIII-610](../pakeitimai/2017/XIII-442.md), 2017-07-04, paskelbta TAR 2017-07-19, i. k. 2017-12431
 
-17) Lietuvos Respublikos finansų ministerijos – dėl šio kodekso 185, 195 straipsniuose, 196 straipsnio 1 dalyje, 205 straipsnio 7 dalyje, 505, 507 straipsniuose numatytų administracinių nusižengimų;
+17) Lietuvos Respublikos finansų ministerijos – dėl šio kodekso 185, 195 straipsniuose, 205 straipsnio 7 dalyje, 505, 507 straipsniuose numatytų administracinių nusižengimų;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-691](../pakeitimai/2022/XIII-3422.md), 2021-11-23, paskelbta TAR 2021-12-03, i. k. 2021-25118
+[Nr. XIV-2576](../pakeitimai/2024/XIV-2518.md), 2024-04-25, paskelbta TAR 2024-05-02, i. k. 2024-08217
 
 18) Lietuvos Respublikos kultūros ministerijos – dėl šio kodekso 135, 136 straipsniuose, 496 straipsnio 2 dalyje, 505, 507, 515 straipsniuose numatytų administracinių nusižengimų;
 Straipsnio punkto pakeitimai:
@@ -11934,7 +11948,7 @@ Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIII-753](../pakeitimai/2017/XIII-753.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18803
 [Nr. XIII-1293](../pakeitimai/2018/XIII-610.md), 2018-06-26, paskelbta TAR 2018-06-27, i. k. 2018-10600
 
-82) savivaldybių administracijų – dėl šio kodekso 45, 46, 48, 78, 114 straipsniuose, 144 straipsnio 1, 4, 5 dalyse, 148, 149, 150, 152, 153, 154, 155, 156, 166, 167, 168 straipsniuose, 205 straipsnio 7 dalyje, 223, 224 straipsniuose, 225 straipsnio 1 dalyje, 242 straipsnio 4, 5 dalyse, 268 straipsnio 7, 8 dalyse, 281, 286, 290, 291, 292, 294, 295, 296, 297, 298, 319, 332 straipsniuose, 333 straipsnio 7 dalyje, 335, 336, 344, 346, 347, 348, 349, 350, 359, 360, 365, 366, 367, 368 straipsniuose, 369 straipsnio 1, 2, 3, 4 dalyse, 371, 414 straipsniuose, 417 straipsnio 2, 21 dalyse, 418, 419, 4191 straipsniuose, 426 straipsnio 4 dalyje, 431 straipsnyje, 434 straipsnio 2 dalyje, 439, 446, 447 straipsniuose, 448 straipsnio 1, 2, 3, 4, 5, 6, 7, 8 dalyse, 449, 4491, 457, 459, 484, 4841, 485, 488, 491, 492, 497, 498, 499, 500, 501, 502, 503, 505, 5051, 507, 5071, 516, 5171, 5172, 5173, 5174, 518, 519, 526, 5261, 529, 530, 546, 549 straipsniuose numatytų administracinių nusižengimų;
+82) savivaldybių administracijų – dėl šio kodekso 45, 46, 48, 78, 114 straipsniuose, 144 straipsnio 1, 4, 5 dalyse, 148, 149, 150, 152, 153, 154, 155, 156, 166, 167, 168 straipsniuose, 205 straipsnio 7 dalyje, 223, 224 straipsniuose, 225 straipsnio 1 dalyje, 242 straipsnio 4, 5 dalyse, 268 straipsnio 7, 8 dalyse, 281, 286, 290, 291, 292, 294, 295, 296, 297, 298, 319, 332 straipsniuose, 333 straipsnio 7 dalyje, 335, 336, 344, 346, 347, 348, 349, 350, 359, 360, 365, 366, 367, 368 straipsniuose, 369 straipsnio 1, 2, 3, 4 dalyse, 371, 414 straipsniuose, 417 straipsnio 2, 21 dalyse, 418, 419, 4191 straipsniuose, 426 straipsnio 4 dalyje, 431 straipsnyje, 434 straipsnio 2 dalyje, 439, 445, 446, 447 straipsniuose, 448 straipsnio 1, 2, 3, 4, 5, 6, 7, 8 dalyse, 449, 4491, 457, 459, 484, 4841, 485, 488, 491, 492, 497, 498, 499, 500, 501, 502, 503, 505, 5051, 507, 5071, 516, 5171, 5172, 5173, 5174, 518, 519, 526, 5261, 529, 530, 546, 549 straipsniuose numatytų administracinių nusižengimų;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-927](../pakeitimai/2017/XII-2482--2018-01-01.md), 2017-12-19, paskelbta TAR 2017-12-29, i. k. 2017-21600
 [Nr. XIII-1293](../pakeitimai/2018/XIII-610.md), 2018-06-26, paskelbta TAR 2018-06-27, i. k. 2018-10600
@@ -11949,15 +11963,17 @@ Straipsnio punkto pakeitimai:
 [Nr. XIV-2151](../pakeitimai/2023/XIV-2151.md), 2023-07-04, paskelbta TAR 2023-07-11, i. k. 2023-14337
 [Nr. XIV-2662](../pakeitimai/2024/XIV-2662.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09703
 [Nr. XIV-2852](../pakeitimai/2024/XIV-2662--2024-10-01.md), 2024-06-27, paskelbta TAR 2024-07-05, i. k. 2024-12637
+[Nr. XV-798](../pakeitimai/2026/XIV-3147--2026-04-01.md), 2026-04-09, paskelbta TAR 2026-04-15, i. k. 2026-06071
 [Nr. XV-624](../pakeitimai/2025/XV-624.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20827
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XII-2747](../pakeitimai/2016/XII-2746.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26867
 [Nr. XIII-753](../pakeitimai/2017/XIII-753.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18803
 
-83) savivaldybių vykdomųjų institucijų įgaliotų įstaigų ar įmonių – dėl šio kodekso 224, 319 straipsniuose, 434 straipsnio 2 dalyje, 426 straipsnio 4 dalyje, 439, 446 straipsniuose, 448 straipsnio 1, 2, 3, 4, 5, 6, 7, 8 dalyse, 449, 4491, 457, 505 straipsniuose numatytų administracinių nusižengimų;
+83) savivaldybių vykdomųjų institucijų įgaliotų įstaigų ar įmonių – dėl šio kodekso 224, 319 straipsniuose, 434 straipsnio 2 dalyje, 426 straipsnio 4 dalyje, 439, 445, 446 straipsniuose, 448 straipsnio 1, 2, 3, 4, 5, 6, 7, 8 dalyse, 449, 4491, 457, 505 straipsniuose numatytų administracinių nusižengimų;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2445](../pakeitimai/2019/XIII-2027.md), 2019-09-26, paskelbta TAR 2019-10-14, i. k. 2019-16284
 [Nr. XIV-1358](../pakeitimai/2022/XIV-1083--2022-08-01.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15492
+[Nr. XV-798](../pakeitimai/2026/XIV-3147--2026-04-01.md), 2026-04-09, paskelbta TAR 2026-04-15, i. k. 2026-06071
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XII-2747](../pakeitimai/2016/XII-2746.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26867
 [Nr. XIII-753](../pakeitimai/2017/XIII-753.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18803
@@ -12077,10 +12093,11 @@ Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIII-753](../pakeitimai/2017/XIII-753.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18803
 [Nr. XIII-1293](../pakeitimai/2018/XIII-610.md), 2018-06-26, paskelbta TAR 2018-06-27, i. k. 2018-10600
 
-98) Audito, apskaitos, turto vertinimo ir nemokumo valdymo tarnybos prie Lietuvos Respublikos finansų ministerijos – dėl šio kodekso 127 straipsnyje, 223 straipsnio 3, 5 dalyse numatytų administracinių nusižengimų;
+98) Audito, apskaitos, turto vertinimo ir nemokumo valdymo tarnybos prie Lietuvos Respublikos finansų ministerijos – dėl šio kodekso 127, 1961 straipsniuose, 223 straipsnio 3, 5 dalyse numatytų administracinių nusižengimų;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-104](../pakeitimai/2016/XIII-104.md), 2016-12-15, paskelbta TAR 2016-12-23, i. k. 2016-29416
 [Nr. XIV-2021](../pakeitimai/2023/XIV-2021.md), 2023-06-01, paskelbta TAR 2023-06-14, i. k. 2023-11835
+[Nr. XIV-2576](../pakeitimai/2024/XIV-2518.md), 2024-04-25, paskelbta TAR 2024-05-02, i. k. 2024-08217
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XII-2747](../pakeitimai/2016/XII-2746.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26867
 [Nr. XIII-753](../pakeitimai/2017/XIII-753.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18803
@@ -15437,3 +15454,8 @@ Lietuvos Respublikos administracinių nusižengimų kodekso 195 straipsnio pakei
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-801](../pakeitimai/2026/XV-531.md), 2026-04-09, paskelbta TAR 2026-04-15, i. k. 2026-06072
 Lietuvos Respublikos administracinių nusižengimų kodekso 547 straipsnio pakeitimo įstatymas
+
+282.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-549](../pakeitimai/2026/XIV-2576.md), 2025-11-18, paskelbta TAR 2025-12-02, i. k. 2025-20533
+Lietuvos Respublikos administracinių nusižengimų kodekso 314 ir 589 straipsnių pakeitimo įstatymas
