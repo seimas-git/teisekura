@@ -156,6 +156,9 @@ Straipsnio dalies pakeitimai:
 2. Pagalbinis apvaisinimas yra draudžiamas, jeigu yra medicininių kontraindikacijų, kurių sąrašą tvirtina sveikatos apsaugos ministras.
 
 3. Pagalbinis apvaisinimas gali būti atliekamas tik įstatymų nustatyta tvarka santuoką ar registruotos partnerystės sutartį sudariusiems veiksniems asmenims pateikus: asmens tapatybę, amžių, santuokos ar partnerystės sudarymą patvirtinančius dokumentus, medicinos dokumentus, patvirtinančius šio straipsnio 1 dalyje nurodytų sąlygų egzistavimą, rašytinį prašymą atlikti pagalbinį apvaisinimą ir šio įstatymo 7 straipsnyje nustatyta tvarka pasirašytą nustatytos formos informuoto paciento sutikimą atlikti pagalbinį apvaisinimą.
+TAR pastaba. Pripažinti, kad Lietuvos Respublikos pagalbinio apvaisinimo įstatymo (TAR, 2016‑09‑19, Nr. 23713) 5 straipsnio 3 dalis tiek, kiek pagal ją teisę gauti pagalbinio apvaisinimo paslaugas turi tik santuoką ar registruotos partnerystės sutartį sudarę asmenys, prieštarauja Lietuvos Respublikos Konstitucijos 29 straipsniui, 53 straipsnio 1 daliai.
+Straipsnio dalies pakeitimai:
+[Nr. KT19-N4/2025](../../pakeitimai/2025/KT19-N4_2025.md), 2025-04-10, paskelbta TAR 2026-04-10, i. k. 2026-05838
 
 4. Rašytinio prašymo atlikti pagalbinį apvaisinimą ir informuoto paciento sutikimo atlikti pagalbinį apvaisinimą formų reikalavimus tvirtina sveikatos apsaugos ministras.
 
@@ -364,3 +367,8 @@ Lietuvos Respublikos pagalbinio apvaisinimo įstatymo Nr. XII-2608 14 ir 15 stra
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1116](../../pakeitimai/2022/XIV-1116.md), 2022-05-24, paskelbta TAR 2022-06-03, i. k. 2022-12215
 Lietuvos Respublikos pagalbinio apvaisinimo įstatymo Nr. XII-2608 1, 2, 3, 4, 5, 7, 8, 9, 10, 14, 15 straipsnių pakeitimo ir Įstatymo papildymo 15-1 straipsniu įstatymas
+
+4.
+Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
+[Nr. KT19-N4/2025](../../pakeitimai/2025/KT19-N4_2025.md), 2025-04-10, paskelbta TAR 2026-04-10, i. k. 2026-05838
+Dėl Lietuvos Respublikos pagalbinio apvaisinimo įstatymo 5 straipsnio 3 dalies atitikties Lietuvos Respublikos Konstitucijai
