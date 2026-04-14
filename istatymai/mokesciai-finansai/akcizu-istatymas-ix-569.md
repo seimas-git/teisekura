@@ -605,9 +605,10 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2581](../../pakeitimai/2019/XIII-2581.md), 2019-12-03, paskelbta TAR 2019-12-12, i. k. 2019-20017
 
-11. Šio straipsnio 1 dalies 10 punkte nurodytu atveju prievolė mokėti akcizų skirtumą (tarp šio įstatymo 37 straipsnio 1 dalyje arba 39 straipsnio 1 ar 3 dalyje nurodyto akcizų tarifo ir akcizais apmokestinamai prekei pritaikyto akcizų tarifo) tenka asmeniui, panaudojusiam akcizais apmokestinamas prekes kitaip, negu nustato akcizų lengvatų taikymo sąlygos.
+11. Šio straipsnio 1 dalies 10 punkte nurodytu atveju prievolė mokėti akcizų skirtumą (tarp šio įstatymo 37 straipsnio 1 dalyje, 371 straipsnio 1 dalyje arba 39 straipsnio 1 ar 3 dalyje nurodyto akcizų tarifo ir akcizais apmokestinamai prekei pritaikyto akcizų tarifo) tenka asmeniui, panaudojusiam akcizais apmokestinamas prekes kitaip, negu nustato akcizų lengvatų taikymo sąlygos.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2473](../../pakeitimai/2024/XIV-2473.md), 2024-02-15, paskelbta TAR 2024-02-20, i. k. 2024-03206
+[Nr. XV-811](../../pakeitimai/2026/XV-811.md), 2026-04-14, paskelbta TAR 2026-04-15, i. k. 2026-06082
 
 12. Šio straipsnio 1 dalies 11 punkte nurodytu atveju prievolė mokėti akcizus tenka asmeniui, laikančiam šio straipsnio 1 dalies 11 punkte nurodytas akcizais apmokestinamas prekes.
 Papildyta straipsnio dalimi:
@@ -1205,9 +1206,10 @@ Straipsnio pakeitimai:
 
 1. Gazoliams, jeigu šiame straipsnyje nenustatyta kitaip, taikomas akcizų tarifas, susidedantis iš:
 
-1) pastoviosios dalies – 500 eurų už 1 000 litrų produkto;
+1) pastoviosios dalies – 450 eurų už 1 000 litrų produkto;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-1933](../../pakeitimai/2023/XIV-1933.md), 2023-05-09, paskelbta TAR 2023-05-19, i. k. 2023-09520
+[Nr. XV-811](../../pakeitimai/2026/XV-811.md), 2026-04-14, paskelbta TAR 2026-04-15, i. k. 2026-06082
 
 2) kintamosios dalies – CO2 dedamosios, nurodytos šio įstatymo 3 priede.
 
@@ -1219,7 +1221,9 @@ Straipsnio punkto pakeitimai:
 
 3. Gazoliams, skirtiems naudoti žemės ūkio veiklos, įskaitant akvakultūros ar verslinės žvejybos vidaus vandenyse veiklą, subjektams žemės ūkio produktų gamybai, kaip tai apibrėžta Lietuvos Respublikos žemės ūkio, maisto ūkio ir kaimo plėtros įstatyme, taikomas akcizų tarifas, per vienus metus neviršijant Vyriausybės nustatytų gazolių kiekių, esant jų 15 ℃ temperatūrai, susidedantis iš:
 
-1) pastoviosios dalies – 60 eurų už 1 000 litrų produkto;
+1) pastoviosios dalies – 10 eurų už 1 000 litrų produkto;
+Straipsnio punkto pakeitimai:
+[Nr. XV-811](../../pakeitimai/2026/XV-811.md), 2026-04-14, paskelbta TAR 2026-04-15, i. k. 2026-06082
 
 2) kintamosios dalies – saugumo dedamosios – eurais išreiškiamos akcizų tarifo dalies, taikomos šioje dalyje nurodytiems gazoliams ir nurodytos šio įstatymo 3 priede.
 
@@ -1234,7 +1238,14 @@ Straipsnio pakeitimai:
 
 371 straipsnis. KN 2710 19 91‒2710 19 99 subpozicijose klasifikuojamiems energiniams produktams taikomi akcizų tarifai
 
-1. KN 2710 19 91‒2710 19 99 subpozicijose klasifikuojamiems energiniams produktams, išskyrus šio straipsnio 2 dalyje nurodytus energinius produktus, taikomas šio įstatymo 37 straipsnio 1 dalyje nurodytas akcizų tarifas.
+1. KN 2710 19 91‒2710 19 99 subpozicijose klasifikuojamiems energiniams produktams, išskyrus šio straipsnio 2 dalyje nurodytus energinius produktus, taikomas akcizų tarifas, susidedantis iš:
+
+1) pastoviosios dalies – 500 eurų už 1 000 litrų produkto;
+
+2) kintamosios dalies – CO2 dedamosios, nurodytos šio įstatymo 3 priede.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-811](../../pakeitimai/2026/XV-811.md), 2026-04-14, paskelbta TAR 2026-04-15, i. k. 2026-06082
 
 2. Šildymui skirtiems KN 2710 19 91‒2710 19 99 subpozicijose klasifikuojamiems energiniams produktams, pažymėtiems šio įstatymo 44 straipsnyje nustatyta tvarka, taikomas šio įstatymo 37 straipsnio 2 dalyje nustatytas akcizų tarifas.
 
@@ -1253,7 +1264,9 @@ Straipsnio dalies pakeitimai:
 [Nr. XII-1120](../../pakeitimai/2014/XII-1120.md), 2014-09-23, paskelbta TAR 2014-10-03, i. k. 2014-13632
 [Nr. XIV-1933](../../pakeitimai/2023/XIV-1933.md), 2023-05-09, paskelbta TAR 2023-05-19, i. k. 2023-09520
 
-2. Šio straipsnio 1 dalyje nenurodytam skystajam kurui (mazutams) taikomas šio įstatymo 37 straipsnio 1 dalyje nustatytas akcizų tarifas; jeigu šis kuras skirtas šildymui ir pažymėtas šio įstatymo 44 straipsnyje nustatyta tvarka, – šio įstatymo 37 straipsnio 2 dalyje nustatytas tarifas.
+2. Šio straipsnio 1 dalyje nenurodytam skystajam kurui (mazutams) taikomas šio įstatymo 371 straipsnio 1 dalyje nustatytas akcizų tarifas; jeigu šis kuras skirtas šildymui ir pažymėtas šio įstatymo 44 straipsnyje nustatyta tvarka, – šio įstatymo 37 straipsnio 2 dalyje nustatytas tarifas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-811](../../pakeitimai/2026/XV-811.md), 2026-04-14, paskelbta TAR 2026-04-15, i. k. 2026-06082
 
 39 straipsnis. Naftos dujoms ir dujiniams angliavandeniliams (išskyrus gamtines dujas) taikomi akcizų tarifai
 
@@ -2432,5 +2445,10 @@ Lietuvos Respublikos akcizų įstatymo Nr. IX-569 1, 2, 3 straipsnių pakeitimo 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-679](../../pakeitimai/2025/XIV-1933--2026-01-01.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22568
 Lietuvos Respublikos akcizų įstatymo Nr. IX-569 9 straipsnio ir 3 priedo pakeitimo įstatymas
+
+33.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-811](../../pakeitimai/2026/XV-811.md), 2026-04-14, paskelbta TAR 2026-04-15, i. k. 2026-06082
+Lietuvos Respublikos akcizų įstatymo Nr. IX-569 9, 37, 37-1 ir 38 straipsnių pakeitimo įstatymas
 
 * Jeigu yra centrinio mokesčių administratoriaus ir kitos valstybės narės kompetentingos institucijos susitarimas, visiems arba kai kuriems šiame priede nurodytiems tarp Lietuvos Respublikos ir kitos valstybės narės gabenamiems energiniams produktams gali būti netaikomi visi Lietuvos Respublikos akcizų įstatyme nustatyti akcizais apmokestinamų prekių gabenimo tarp valstybių narių reikalavimai arba jų dalis.
