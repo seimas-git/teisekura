@@ -968,7 +968,17 @@ Straipsnio dalies pakeitimai:
 
 10. Šio įstatymo nuostatos taikomos rengiant 2024 m. birželio 22 d. ar vėliau prasidedančių ataskaitinių laikotarpių pelno mokesčio informacijos ataskaitas.
 
-11. Finansinių ataskaitų audito ir kitų užtikrinimo paslaugų įstatymo 2 straipsnio 39 dalies 1–3 punktuose nurodytos didelės viešojo intereso įmonės, kurių vidutinis metinis darbuotojų skaičius per ataskaitinius finansinius metus paskutinę tų metų dieną viršija 500, ir Finansinių ataskaitų audito ir kitų užtikrinimo paslaugų įstatymo 2 straipsnio 39 dalies 1–3 punktuose nurodytos didelės įmonių grupės patronuojančiosios įmonės, kurių vidutinis metinis darbuotojų skaičius per ataskaitinius finansinius metus paskutinę tų metų dieną viršija 500, informaciją tvarumo klausimais (konsoliduotojoje) vadovybės ataskaitoje pateikia pradedant 2024 m. sausio 1 d. ar vėliau prasidedančiais ataskaitiniais laikotarpiais.
+11. Finansinių ataskaitų audito ir kitų užtikrinimo paslaugų įstatymo 2 straipsnio 39 dalies 1–3 punktuose nurodytos didelės viešojo intereso įmonės, kurių vidutinis metinis darbuotojų skaičius per ataskaitinius finansinius metus paskutinę tų metų dieną viršija 500, ir Finansinių ataskaitų audito ir kitų užtikrinimo paslaugų įstatymo 2 straipsnio 39 dalies 1–3 punktuose nurodytos didelės įmonių grupės patronuojančiosios įmonės, kurių vidutinis metinis darbuotojų skaičius per ataskaitinius finansinius metus paskutinę tų metų dieną viršija 500, informaciją tvarumo klausimais (konsoliduotojoje) vadovybės ataskaitoje pateikia pradedant 2024 m. sausio 1 d. ar vėliau prasidedančiais ataskaitiniais laikotarpiais, išskyrus šio straipsnio 111 dalyje nustatytus atvejus.
+Straipsnio dalies pakeitimai:
+[Nr. XV-792](../../pakeitimai/2026/XV-792.md), 2026-04-09, paskelbta TAR 2026-04-15, i. k. 2026-06068
+
+111. Šio straipsnio 11 dalyje nurodytos didelės viešojo intereso įmonės ir didelės įmonių grupės patronuojančiosios įmonės, kurių per ataskaitinius finansinius metus paskutinę tų metų dieną vidutinis metinis darbuotojų skaičius neviršija 1 000 arba pardavimo grynosios pajamos neviršija 450 000 000 eurų, informaciją tvarumo klausimais (konsoliduotojoje) vadovybės ataskaitoje gali, bet neprivalo pateikti už ataskaitinius finansinius metus 2025 m. sausio 1 d. – 2026 m. gruodžio 31 d. laikotarpiu.
+Papildyta straipsnio dalimi:
+[Nr. XV-792](../../pakeitimai/2026/XV-792.md), 2026-04-09, paskelbta TAR 2026-04-15, i. k. 2026-06068
+
+112. Šio straipsnio 111 dalyje numatyta galimybė šio straipsnio 111 dalyje nurodytoms įmonėms neteikti informacijos tvarumo klausimais (konsoliduotosiose) vadovybės ataskaitose neatleidžia jų nuo šio įstatymo 26 straipsnyje nustatytos pareigos užtikrinti savo pagrindinės patronuojančiosios įmonės, veikiančios trečiojoje valstybėje, (konsoliduotosios) tvarumo ataskaitos prieinamumą visuomenei.
+Papildyta straipsnio dalimi:
+[Nr. XV-792](../../pakeitimai/2026/XV-792.md), 2026-04-09, paskelbta TAR 2026-04-15, i. k. 2026-06068
 
 12. Kitos didelės įmonės, negu nurodyta šio straipsnio 11 dalyje, ir kitos didelės įmonių grupės, negu nurodyta šio straipsnio 11 dalyje, patronuojančiosios įmonės (konsoliduotąją) informaciją tvarumo klausimais (konsoliduotojoje) vadovybės ataskaitoje pateikia pradedant 2027 m. sausio 1 d. ar vėliau prasidedančiais ataskaitiniais laikotarpiais.
 Straipsnio dalies pakeitimai:
@@ -1037,6 +1047,10 @@ Papildyta straipsnio dalimi:
 Papildyta straipsnio dalimi:
 [Nr. XV-335](../../pakeitimai/2025/XV-335.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11995
 
+8. 2026 m. vasario 24 d. Europos Parlamento ir Tarybos direktyva (ES) 2026/470, kuria iš dalies keičiamos direktyvos 2006/43/EB, 2013/34/ES, (ES) 2022/2464 ir (ES) 2024/1760, kiek tai susiję su tam tikrais įmonių tvarumo atskaitomybės reikalavimais ir tam tikrais įmonių tvarumo išsamaus patikrinimo reikalavimais.
+Papildyta punktu:
+[Nr. XV-792](../../pakeitimai/2026/XV-792.md), 2026-04-09, paskelbta TAR 2026-04-15, i. k. 2026-06068
+
 _____________________
 
 Pakeitimai:
@@ -1050,3 +1064,8 @@ Lietuvos Respublikos įmonių ir įmonių grupių atskaitomybės įstatymo Nr. X
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-335](../../pakeitimai/2025/XV-335.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11995
 Lietuvos Respublikos įmonių ir įmonių grupių atskaitomybės įstatymo Nr. XIV-2811 1, 2, 3, 4, 16, 17, 19, 20, 23, 31, 32, 35, 36, 37, 40, 41 straipsnių ir priedo pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-792](../../pakeitimai/2026/XV-792.md), 2026-04-09, paskelbta TAR 2026-04-15, i. k. 2026-06068
+Lietuvos Respublikos įmonių ir įmonių grupių atskaitomybės įstatymo Nr. XIV-2811 41 straipsnio ir priedo pakeitimo įstatymas
