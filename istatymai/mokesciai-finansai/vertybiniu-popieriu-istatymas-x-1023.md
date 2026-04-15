@@ -216,7 +216,13 @@ PERIODINĖS IR EINAMOSIOS INFORMACIJOS ATSKLEIDIMAS
 
 3) šios dalies 1 ir 2 punktuose nenurodytiems emitentams – valstybė narė, kurioje emitentas turi buveinę arba kurioje emitento vertybiniai popieriai buvo įtraukti į prekybą reguliuojamoje rinkoje. Buveinės valstybė narė nustatoma emitento pasirinkimu. Emitentas gali pasirinkti tik vieną valstybę narę, kuri ne trumpiau kaip 3 metus iš eilės bus jo buveinės valstybe nare, išskyrus atvejus, kai emitento vertybiniais popieriais daugiau neprekiaujama valstybės narės reguliuojamoje rinkoje arba kai emitentas per šį 3 metų laikotarpį pradeda atitikti šios dalies 1 arba 2 punkte nustatytus reikalavimus. Emitento pasirinkimas nustoja galioti, jeigu pagal šio straipsnio 3 dalį pasirenkama nauja buveinės valstybė narė.
 
-3. Šio straipsnio 2 dalies 2 ir 3 punktuose nurodytas emitentas, kai emitento vertybiniais popieriais nustojama prekiauti buveinės valstybės narės reguliuojamoje rinkoje, pasirenka naują buveinės valstybę narę iš valstybių narių, kuriose emitento vertybiniai popieriai įtraukti į prekybą reguliuojamoje rinkoje, ir valstybės narės, kurioje yra emitento buveinė.
+3. Emitentai, kurie pagal Lietuvos Respublikos įmonių ir įmonių grupių atskaitomybės įstatymą yra didelės įmonės (toliau – dideli emitentai) ir kurių vidutinis metinis darbuotojų skaičius per ataskaitinius finansinius metus paskutinę tų metų dieną viršija 500, ir emitentai, kurie yra didelės įmonių grupės, kaip jos suprantamos pagal Įmonių ir įmonių grupių atskaitomybės įstatymą, patronuojančiosios įmonės (toliau – patronuojančiosios įmonės), kai įmonių grupės vidutinis metinis darbuotojų skaičius per ataskaitinius finansinius metus paskutinę tų metų dieną viršija 500, vadovybės ataskaitoje ir (arba) konsoliduotojoje vadovybės ataskaitoje turi pateikti informaciją tvarumo klausimais pradedant 2024 m. sausio 1 d. ar vėliau prasidedančiais ataskaitiniais laikotarpiais, išskyrus šio straipsnio 31 dalyje nustatytus atvejus.
+Straipsnio dalies pakeitimai:
+[Nr. XV-794](../../pakeitimai/2026/XV-793.md), 2026-04-09, paskelbta TAR 2026-04-15, i. k. 2026-06070
+
+31. Šio straipsnio 3 dalyje nurodyti dideli emitentai ir patronuojančiosios įmonės, kurių per ataskaitinius finansinius metus paskutinę tų metų dieną vidutinis metinis darbuotojų skaičius neviršija 1 000 arba pardavimo grynosios pajamos neviršija 450 000 000 eurų, informaciją tvarumo klausimais vadovybės ataskaitoje ir (arba) konsoliduotojoje vadovybės ataskaitoje gali, bet neprivalo pateikti už ataskaitinius finansinius metus 2025 m. sausio 1 d. – 2026 m. gruodžio 31 d. laikotarpiu.
+Papildyta straipsnio dalimi:
+[Nr. XV-794](../../pakeitimai/2026/XV-793.md), 2026-04-09, paskelbta TAR 2026-04-15, i. k. 2026-06070
 
 4. Ne valstybėse narėse įsteigti emitentai, kurių buveinės valstybė narė yra ne Lietuvos Respublika, turi atskleisti periodinę ir einamąją informaciją šiame skyriuje nustatyta tvarka, jeigu jų vertybiniai popieriai yra viešai siūlomi arba įtraukti į prekybą reguliuojamoje rinkoje Lietuvos Respublikoje. Priežiūros institucija turi teisę netaikyti emitentui, kurio buveinė yra ne valstybėje narėje, šiame skyriuje nustatytų reikalavimų, jeigu periodinė ir einamoji informacija parengta ir atskleista pagal valstybės, kurioje yra emitento buveinė, teisės aktų reikalavimus, kurie priežiūros institucijos sprendimu laikomi lygiaverčiais šiame skyriuje nustatytiems reikalavimams. Tokiu atveju priežiūros institucija apie pritaikytą išimtį informuoja Europos vertybinių popierių ir rinkų instituciją.
 
@@ -959,6 +965,10 @@ Papildyta punktu:
 Papildyta punktu:
 [Nr. XV-336](../../pakeitimai/2025/XV-336.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11996
 
+12. 2026 m. vasario 24 d. Europos Parlamento ir Tarybos direktyva (ES) 2026/470, kuria iš dalies keičiamos direktyvos 2006/43/EB, 2013/34/ES, (ES) 2022/2464 ir (ES) 2024/1760, kiek tai susiję su tam tikrais įmonių tvarumo atskaitomybės reikalavimais ir tam tikrais įmonių tvarumo išsamaus patikrinimo reikalavimais.
+Papildyta punktu:
+[Nr. XV-793](../../pakeitimai/2026/XV-793.md), 2026-04-09, paskelbta TAR 2026-04-15, i. k. 2026-06069
+
 Priedo pakeitimai:
 [Nr. XIV-832](../../pakeitimai/2021/XIV-832.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27724
 
@@ -1086,3 +1096,13 @@ Lietuvos Respublikos vertybinių popierių įstatymo Nr. X-1023 2, 12, 13, 14, 2
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-336](../../pakeitimai/2025/XV-336.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11996
 Lietuvos Respublikos vertybinių popierių įstatymo Nr. X-1023 priedo pakeitimo įstatymas
+
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-793](../../pakeitimai/2026/XV-793.md), 2026-04-09, paskelbta TAR 2026-04-15, i. k. 2026-06069
+Lietuvos Respublikos vertybinių popierių įstatymo Nr. X-1023 priedo pakeitimo įstatymas
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-794](../../pakeitimai/2026/XV-793.md), 2026-04-09, paskelbta TAR 2026-04-15, i. k. 2026-06070
+Lietuvos Respublikos vertybinių popierių įstatymo Nr. X-1023 2, 12, 13, 14, 22, 27, 37 straipsnių, priedo pakeitimo ir Įstatymo papildymo 15-1 straipsniu įstatymo Nr. XIV-2813 10 straipsnio pakeitimo įstatymas
