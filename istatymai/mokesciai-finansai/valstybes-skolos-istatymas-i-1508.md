@@ -189,7 +189,9 @@ Straipsnio dalies pakeitimai:
 
 19. Valdžios sektoriui priskiriamų subjektų priskyrimą prie centrinės valdžios, vietos valdžios ir socialinės apsaugos fondų sektorių bei klasifikavimą pagal sektorius nustato Vyriausybė arba jos įgaliota institucija, atsižvelgdama į Europos Sąjungos teisės aktus, reglamentuojančius subjektų priskyrimą prie sektorių ir jų klasifikavimą.
 
-20. Vyriausybės skolinimosi valstybės vardu šio įstatymo 4 straipsnio 1 dalies 9 punkte nurodytam tikslui priemonių metinis pelningumas turi būti ne didesnis kaip 2 procentai.
+20. Neteko galios nuo 2026-04-22
+Straipsnio dalies naikinimas:
+[Nr. XV-814](../../pakeitimai/2026/XV-538.md), 2026-04-16, paskelbta TAR 2026-04-21, i. k. 2026-06391
 Papildyta straipsnio dalimi:
 [Nr. XIV-2773](../../pakeitimai/2024/XIV-2773.md), 2024-06-20, paskelbta TAR 2024-06-28, i. k. 2024-12077
 
@@ -572,3 +574,13 @@ Lietuvos Respublikos valstybės skolos įstatymo Nr. I-1508 2, 3, 4 ir 7 straips
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-267](../../pakeitimai/2025/XV-267.md), 2025-06-12, paskelbta TAR 2025-06-19, i. k. 2025-11114
 Lietuvos Respublikos valstybės skolos įstatymo Nr. I-1508 1, 2, 3, 4 ir 6 straipsnių pakeitimo įstatymas
+
+19.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-538](../../pakeitimai/2026/XV-538.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19769
+Lietuvos Respublikos valstybės skolos įstatymo Nr. I-1508 3, 8 ir 9 straipsnių pakeitimo įstatymas
+
+20.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-814](../../pakeitimai/2026/XV-538.md), 2026-04-16, paskelbta TAR 2026-04-21, i. k. 2026-06391
+Lietuvos Respublikos valstybės skolos įstatymo Nr. I-1508 3 straipsnio pakeitimo įstatymas
