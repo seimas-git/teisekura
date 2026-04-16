@@ -64,7 +64,9 @@ Straipsnio dalies pakeitimai:
 
 1) visų su kreditoriaus teisėmis pagal kredito sutartį ar su ja susijusių mokėtinų mokėjimų rinkimas arba susigrąžinimas iš skolininkų;
 
-2) derėjimasis iš naujo su skolininkais dėl visų nuostatų ir sąlygų, susijusių su kreditoriaus teisėmis pagal kredito sutartį arba kredito sutartimi, jeigu kredito administratorius nėra kredito tarpininkas, apibrėžtas Lietuvos Respublikos vartojimo kredito įstatymo 2 straipsnio 23 dalyje ar Lietuvos Respublikos su nekilnojamuoju turtu susijusio kredito įstatymo 3 straipsnio 19 dalyje, atsižvelgiant į kredito pirkėjo nurodymus;
+2) derėjimasis iš naujo su skolininkais dėl visų nuostatų ir sąlygų, susijusių su kreditoriaus teisėmis pagal kredito sutartį arba kredito sutartimi, jeigu kredito administratorius nėra kredito tarpininkas, apibrėžtas Lietuvos Respublikos vartojimo kredito įstatymo 2 straipsnio 32 dalyje ar Lietuvos Respublikos su nekilnojamuoju turtu susijusio kredito įstatymo 3 straipsnio 19 dalyje, atsižvelgiant į kredito pirkėjo nurodymus;
+Straipsnio punkto pakeitimai:
+[Nr. XV-823](../../pakeitimai/2026/XV-823.md), 2026-04-16, paskelbta TAR 2026-04-28, i. k. 2026-06937
 
 3) skolininko informavimas apie bet kokį su kreditoriaus teisėmis pagal kredito sutartį ar su ja susijusių mokėtinų palūkanų normų ar kitų mokėjimų pasikeitimą;
 
@@ -328,7 +330,9 @@ IŠ SKOLININKŲ GAUTŲ LĖŠŲ APSAUGA, FINANSINIŲ ATASKAITŲ RINKINIAI IR DUOM
 
 1. Kredito administratoriaus metiniai finansinių ataskaitų rinkiniai turi būti audituoti.
 
-2. Metinių finansinių ataskaitų rinkinio sudarymui taikomi Įmonių atskaitomybės įstatyme, Įmonių grupių konsoliduotosios atskaitomybės įstatyme, Akcinių bendrovių įstatyme ir Finansų įstaigų įstatyme nustatyti reikalavimai, o finansinių ataskaitų auditui ir jo atlikimo tvarkai – Lietuvos Respublikos finansinių ataskaitų audito įstatyme, Akcinių bendrovių įstatyme ir Finansų įstaigų įstatyme nustatyti reikalavimai.
+2. Metinių finansinių ataskaitų rinkinio sudarymui taikomi Įmonių ir įmonių grupių atskaitomybės įstatyme, Akcinių bendrovių įstatyme ir Finansų įstaigų įstatyme nustatyti reikalavimai, o finansinių ataskaitų auditui ir jo atlikimo tvarkai – Lietuvos Respublikos finansinių ataskaitų audito ir kitų užtikrinimo paslaugų įstatyme, Akcinių bendrovių įstatyme ir Finansų įstaigų įstatyme nustatyti reikalavimai.
+Straipsnio dalies pakeitimai:
+[Nr. XV-823](../../pakeitimai/2026/XV-823.md), 2026-04-16, paskelbta TAR 2026-04-28, i. k. 2026-06937
 
 14 straipsnis. Duomenų teikimas priežiūros institucijai ir tvarkymas
 
