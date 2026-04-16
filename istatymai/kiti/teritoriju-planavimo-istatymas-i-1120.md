@@ -724,9 +724,10 @@ Straipsnio dalies pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XIV-2420](../../pakeitimai/2024/XIV-2420.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25641
 
-2) kai, vadovaujantis įstatymais ir kitais teisės aktais, planuojamai statybai ir numatomai veiklai vykdyti privaloma pakeisti žemės sklypo pagrindinę žemės naudojimo paskirtį ir (ar) pakeisti ar nustatyti, jeigu jis nenustatytas, žemės sklypo naudojimo būdą, jie keičiami ar nustatomi žemės savininkų, valstybinės žemės patikėtinių ar įstatymų nustatytais atvejais kitų subjektų prašymu Vyriausybės nustatyta tvarka mero ar jo įgalioto savivaldybės administracijos direktoriaus sprendimu pagal savivaldybės lygmens bendrąjį planą ir (ar) vietovės lygmens bendrąjį planą, jeigu jis parengtas, įvertinus gautus visuomenės pasiūlymus ir atsižvelgus į gamtinį ir kultūrinį kraštovaizdį, viešąsias erdves ir jų poreikį, vykdomą ar suplanuotą vykdyti veiklą, esamą ar suplanuotą (suprojektuotą) inžinerinę ir (ar) socialinę infrastruktūrą. Prašymai pakeisti žemės sklypo pagrindinę žemės naudojimo paskirtį ir (ar) pakeisti ar nustatyti, jeigu jis nenustatytas, žemės sklypo naudojimo būdą paskelbiami be draudžiamų skelbti asmens duomenų Lietuvos Respublikos teritorijų planavimo dokumentų rengimo ir teritorijų planavimo proceso valstybinės priežiūros informacinėje sistemoje ir atitinkamos savivaldybės interneto svetainėje informuojant, kad 10 darbo dienų nuo prašymo paskelbimo dienos galima teikti pasiūlymus merui ar jo įgaliotam savivaldybės administracijos direktoriui raštu ir Lietuvos Respublikos teritorijų planavimo dokumentų rengimo ir teritorijų planavimo proceso valstybinės priežiūros informacinėje sistemoje dėl žemės sklypo pagrindinės žemės naudojimo paskirties pakeitimo ir (ar) žemės sklypo naudojimo būdo pakeitimo ar nustatymo. Sprendimas dėl žemės sklypo pagrindinės žemės naudojimo paskirties pakeitimo ir (ar) žemės sklypo naudojimo būdo pakeitimo ar nustatymo kitą darbo dieną po jo priėmimo dienos paskelbiamas Lietuvos Respublikos teritorijų planavimo dokumentų rengimo ir teritorijų planavimo proceso valstybinės priežiūros informacinėje sistemoje ir atitinkamos savivaldybės interneto svetainėje. Per 10 darbo dienų nuo šio sprendimo paskelbimo dienos žemės sklypo savininkas ar valstybinės žemės patikėtinis, taip pat įstatymų nustatytais atvejais kiti subjektai Nekilnojamojo turto kadastro ir Nekilnojamojo turto registro tvarkytojui Vyriausybės nustatyta tvarka pateikia prašymą įregistruoti žemės sklypo kadastro duomenų (pagrindinės žemės naudojimo paskirties ir (ar) žemės sklypo naudojimo būdo) pasikeitimą Nekilnojamojo turto registre – pasikeitusius žemės sklypo kadastro duomenis įrašyti į Nekilnojamojo turto kadastrą.
+2) kai, vadovaujantis įstatymais ir kitais teisės aktais, planuojamai statybai ir numatomai veiklai vykdyti privaloma pakeisti žemės sklypo pagrindinę žemės naudojimo paskirtį ir (ar) pakeisti ar nustatyti, jeigu jis nenustatytas, vieną žemės sklypo naudojimo būdą, jie keičiami ar nustatomi žemės savininkų, valstybinės žemės patikėtinių ar įstatymų nustatytais atvejais kitų subjektų prašymu Vyriausybės nustatyta tvarka mero ar jo įgalioto savivaldybės administracijos direktoriaus sprendimu pagal savivaldybės lygmens bendrąjį planą ir (ar) vietovės lygmens bendrąjį planą, jeigu jis parengtas, įvertinus gautus visuomenės pasiūlymus ir jeigu tai neprieštarauja įstatymams ir valstybei svarbių projektų teritorijų planavimo dokumentų sprendiniams. Prašymai pakeisti žemės sklypo pagrindinę žemės naudojimo paskirtį ir (ar) pakeisti ar nustatyti, jeigu jis nenustatytas, vieną žemės sklypo naudojimo būdą teikiami Lietuvos Respublikos teritorijų planavimo dokumentų rengimo ir teritorijų planavimo proceso valstybinės priežiūros informacinėje sistemoje ir paskelbiami joje ir atitinkamos savivaldybės interneto svetainėje be draudžiamų skelbti asmens duomenų informuojant, kad 10 darbo dienų nuo prašymo paskelbimo dienos galima teikti pasiūlymus merui ar jo įgaliotam savivaldybės administracijos direktoriui Lietuvos Respublikos teritorijų planavimo dokumentų rengimo ir teritorijų planavimo proceso valstybinės priežiūros informacinėje sistemoje dėl žemės sklypo pagrindinės žemės naudojimo paskirties pakeitimo ir (ar) žemės sklypo naudojimo būdo pakeitimo ar nustatymo. Motyvuotas sprendimas dėl žemės sklypo pagrindinės žemės naudojimo paskirties pakeitimo ir (ar) žemės sklypo naudojimo būdo pakeitimo ar nustatymo ne vėliau kaip kitą darbo dieną po jo priėmimo dienos paskelbiamas Lietuvos Respublikos teritorijų planavimo dokumentų rengimo ir teritorijų planavimo proceso valstybinės priežiūros informacinėje sistemoje ir atitinkamos savivaldybės interneto svetainėje. Per 10 darbo dienų nuo sprendimo pakeisti žemės sklypo pagrindinę žemės naudojimo paskirtį ir (ar) pakeisti ar nustatyti vieną žemės sklypo naudojimo būdą paskelbimo dienos žemės sklypo savininkas ar valstybinės žemės patikėtinis, taip pat įstatymų nustatytais atvejais kiti subjektai Nekilnojamojo turto kadastro ir Nekilnojamojo turto registro tvarkytojui Vyriausybės nustatyta tvarka pateikia prašymą įregistruoti žemės sklypo kadastro duomenų (pagrindinės žemės naudojimo paskirties ir (ar) žemės sklypo naudojimo būdo) pasikeitimą Nekilnojamojo turto registre – pasikeitusius žemės sklypo kadastro duomenis įrašyti į Nekilnojamojo turto kadastrą.
 Straipsnio punkto pakeitimai:
 [Nr. XIV-2334](../../pakeitimai/2023/XIV-2334.md), 2023-12-14, paskelbta TAR 2023-12-22, i. k. 2023-25088
+[Nr. XV-212](../../pakeitimai/2025/XV-212.md), 2025-05-15, paskelbta TAR 2025-05-28, i. k. 2025-09426
 
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1275](../../pakeitimai/2022/XIV-1275.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15623
@@ -1075,11 +1076,14 @@ Straipsnio pakeitimai:
 
 1. Kompleksinio teritorijų planavimo dokumentų sprendinių įgyvendinimo stebėsena atliekama valstybės teritorijos bendrajam planui, valstybės teritorijos dalių bendriesiems planams, savivaldybių ir jų dalių bendriesiems planams.
 
-2. Kompleksinio teritorijų planavimo dokumentų sprendinių įgyvendinimo stebėseną šio įstatymo 7 straipsnio 4 ir 5 dalyse nurodyti subjektai atlieka nuolat. Atitinkamo lygmens teritorijų planavimo dokumentų sprendinių įgyvendinimo stebėsenai atlikti valstybė ar savivaldybės naudoja Lietuvos Respublikos teritorijų planavimo stebėsenos informacinę sistemą, apimančią valstybės ir savivaldybių teritorijų planavimo lygmenis.
+2. Kompleksinio teritorijų planavimo dokumentų sprendinių įgyvendinimo stebėseną šio įstatymo 7 straipsnio 4 ir 5 dalyse nurodyti subjektai atlieka nuolat. Atitinkamo lygmens teritorijų planavimo dokumentų sprendinių įgyvendinimo stebėsenai atlikti valstybė ar savivaldybės naudoja TPS „Vartai“.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2420](../../pakeitimai/2024/XIV-2420.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25641
+[Nr. XV-825](../../pakeitimai/2026/XV-212--2026-07-01.md), 2026-04-16, paskelbta TAR 2026-04-21, i. k. 2026-06396
 
-3. Lietuvos Respublikos teritorijų planavimo stebėsenos informacinės sistemos valdytoja – Aplinkos ministerija. Lietuvos Respublikos teritorijų planavimo stebėsenos informacinės sistemos tvarkytojai privalo užtikrinti keitimąsi šioje informacinėje sistemoje kaupiama informacija ir duomenimis. Lietuvos Respublikos teritorijų planavimo stebėsenos informacinės sistemos priežiūra, tvarkymas ir vystymas finansuojami iš Aplinkos ministerijai tiems metams patvirtintų Lietuvos Respublikos valstybės biudžeto asignavimų ir (ar) kitų Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatyme numatytų finansavimo šaltinių.
+3. Neteko galios nuo 2026-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-825](../../pakeitimai/2026/XV-212--2026-07-01.md), 2026-04-16, paskelbta TAR 2026-04-21, i. k. 2026-06396
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2420](../../pakeitimai/2024/XIV-2420.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25641
 
@@ -1264,7 +1268,9 @@ Teritorijų planavimo viešinimo procedūros yra:
 Straipsnio punkto pakeitimai:
 [Nr. XIV-2420](../../pakeitimai/2024/XIV-2420.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25641
 
-4) registruotais laiškais – Vyriausybės nustatyta tvarka ir atvejais informuojama apie teritorijų planavimo dokumentų rengimo pradžią ir planavimo tikslus, apie pasiūlymų teikimo tvarką ir parengtų teritorijų planavimo dokumentų viešo svarstymo vietą ir laiką;
+4) registruotąja pašto siunta ar elektroninėmis ryšio priemonėmis – Vyriausybės nustatyta tvarka ir atvejais informuojama apie teritorijų planavimo dokumentų rengimo pradžią ir planavimo tikslus, apie pasiūlymų teikimo tvarką ir parengtų teritorijų planavimo dokumentų viešo svarstymo vietą ir laiką;
+Straipsnio punkto pakeitimai:
+[Nr. XV-212](../../pakeitimai/2025/XV-212.md), 2025-05-15, paskelbta TAR 2025-05-28, i. k. 2025-09426
 
 5) žodžiu ar raštu pagal suinteresuotų asmenų žodinius ir rašytinius prašymus;
 
@@ -1309,9 +1315,10 @@ Straipsnio dalies pakeitimai:
 
 4. Kai žemės sklypas numatomas valstybei svarbiam projektui įgyvendinti arba rengiamas valstybei svarbaus projekto teritorijų planavimo dokumentas, planavimo organizatorius apie parengtą teritorijų planavimo dokumentą informuoja šio įstatymo 23 straipsnyje nustatyta tvarka.
 
-5. Apie parengtą detaliojo plano projektą planavimo organizatorius privalo registruotais laiškais pranešti žemės sklypų valdytojams ir naudotojams, kurių teisės naudotis žemės sklypais suvaržomos nustačius specialiąsias žemės naudojimo sąlygas, taikomas detaliajame plane nustatytose Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatyme nurodytose teritorijose.
+5. Apie parengtą detaliojo plano projektą planavimo organizatorius privalo registruotąja pašto siunta ar elektroninėmis ryšio priemonėmis pranešti žemės sklypų valdytojams ir naudotojams, kurių teisės naudotis žemės sklypais suvaržomos nustačius specialiąsias žemės naudojimo sąlygas, taikomas detaliajame plane nustatytose Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatyme nurodytose teritorijose.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-158](../../pakeitimai/2021/XIV-158.md), 2021-01-12, paskelbta TAR 2021-01-22, i. k. 2021-01175
+[Nr. XV-212](../../pakeitimai/2025/XV-212.md), 2025-05-15, paskelbta TAR 2025-05-28, i. k. 2025-09426
 
 6. Fiziniai asmenys, juridiniai asmenys ar jų padaliniai, kitos organizacijos ar jų padaliniai, kuriems dėl visuomenės (viešojo) intereso numatoma nustatyti papildomus žemės ir kito nekilnojamojo turto naudojimo apribojimus, informuojami apie rengiamą teritorijų planavimo dokumentą Vyriausybės nustatyta tvarka. Fiziniams asmenims, juridiniams asmenims ar jų padaliniams, kitoms organizacijoms ar jų padaliniams papildomi žemės ir kito nekilnojamojo turto naudojimo apribojimai dėl kitų asmenų privataus intereso teritorijų planavimo dokumentu gali būti nustatyti Lietuvos Respublikos civilinio kodekso (toliau – Civilinis kodeksas) nustatytais pagrindais.
 
@@ -1901,3 +1908,8 @@ Lietuvos Respublikos teritorijų planavimo įstatymo Nr. I-1120 1, 2 ir 23 strai
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-480](../../pakeitimai/2025/XV-480.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17635
 Lietuvos Respublikos teritorijų planavimo įstatymo Nr. I-1120 1, 2 ir 4 straipsnių pakeitimo įstatymas
+
+33.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-825](../../pakeitimai/2026/XV-212--2026-07-01.md), 2026-04-16, paskelbta TAR 2026-04-21, i. k. 2026-06396
+Lietuvos Respublikos teritorijų planavimo įstatymo Nr. I-1120 6, 20, 23, 26, 27, 28, 29, 30, 31, 34, 35, 37, 39 ir 47 straipsnių pakeitimo įstatymas
