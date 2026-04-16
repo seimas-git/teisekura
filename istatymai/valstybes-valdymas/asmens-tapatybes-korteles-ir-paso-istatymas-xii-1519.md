@@ -50,7 +50,9 @@ Vilnius
 
 4) išduota piliečiui nuo 70 metų – 30 metų;
 
-5) išduota Reglamento (ES) Nr. 2019/1157 4 straipsnio 3 dalyje nustatytais atvejais – 12 mėnesių.
+5) išduota Reglamento (ES) Nr. 2025/1208 4 straipsnio 3 dalyje nustatytais atvejais – 12 mėnesių.
+Straipsnio punkto pakeitimai:
+[Nr. XV-797](../../pakeitimai/2026/XV-797.md), 2026-04-09, paskelbta TAR 2026-04-16, i. k. 2026-06196
 
 2. Pasas galioja:
 
@@ -100,7 +102,9 @@ Straipsnio dalies pakeitimai:
 
 7. Pasuose elektroniniu būdu fiksuojami šio straipsnio 1 dalyje ir 4 dalies 5 punkte nurodyti asmens duomenys, taip pat piliečio gimimo vieta ir biometriniai duomenys tapatybei patvirtinti – veido atvaizdas ir dviejų pirštų atspaudai.
 
-8. Pasas Reglamento (EB) Nr. 2252/2004 1 straipsnio 2a ir 2b dalyse nustatytais atvejais ir tvarka gali būti išduotas be jame elektroniniu būdu fiksuotų pirštų atspaudų. Asmens tapatybės kortelė be joje elektroniniu būdu fiksuotų pirštų atspaudų išduodama jaunesniems negu 12 metų piliečiams ir Reglamento (ES) Nr. 2019/1157 3 straipsnio 7 dalyje nustatytu atveju.
+8. Pasas Reglamento (EB) Nr. 2252/2004 1 straipsnio 2a ir 2b dalyse nustatytais atvejais ir tvarka gali būti išduotas be jame elektroniniu būdu fiksuotų pirštų atspaudų. Asmens tapatybės kortelė be joje elektroniniu būdu fiksuotų pirštų atspaudų išduodama jaunesniems negu 12 metų piliečiams ir Reglamento (ES) Nr. 2025/1208 3 straipsnio 7 dalyje nustatytu atveju.
+Straipsnio dalies pakeitimai:
+[Nr. XV-797](../../pakeitimai/2026/XV-797.md), 2026-04-09, paskelbta TAR 2026-04-16, i. k. 2026-06196
 
 6 straipsnis. Asmens tapatybės kortelės ir paso išdavimas ir keitimas
 
@@ -238,7 +242,9 @@ priedas
 
 1. 2004 m. gruodžio 13 d. Tarybos reglamentas (EB) Nr. 2252/2004 dėl valstybių narių išduodamų pasų ir kelionės dokumentų apsauginių savybių ir biometrikos standartų su paskutiniais pakeitimais, padarytais 2009 m. gegužės 28 d. Europos Parlamento ir Tarybos reglamentu (EB) Nr. 444/2009.
 
-2. 2019 m. birželio 20 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 2019/1157 dėl Sąjungos piliečių tapatybės kortelių ir Sąjungos piliečiams bei jų šeimos nariams, kurie naudojasi laisvo judėjimo teise, išduodamų teisę gyventi šalyje patvirtinančių dokumentų saugumo didinimo.
+2. 2025 m. birželio 12 d. Tarybos reglamentas (ES) Nr. 2025/1208 dėl Sąjungos piliečių tapatybės kortelių ir Sąjungos piliečiams bei jų šeimos nariams, kurie naudojasi laisvo judėjimo teise, išduodamų teisę gyventi šalyje patvirtinančių dokumentų saugumo didinimo.
+Punkto pakeitimai:
+[Nr. XV-797](../../pakeitimai/2026/XV-797.md), 2026-04-09, paskelbta TAR 2026-04-16, i. k. 2026-06196
 
 Pakeitimai:
 
@@ -281,3 +287,8 @@ Lietuvos Respublikos asmens tapatybės kortelės ir paso įstatymo Nr. XII-1519 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2932](../../pakeitimai/2024/XIV-2932.md), 2024-07-16, paskelbta TAR 2024-07-24, i. k. 2024-13519
 Lietuvos Respublikos asmens tapatybės kortelės ir paso įstatymo Nr. XII-1519 7 straipsnio pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-797](../../pakeitimai/2026/XV-797.md), 2026-04-09, paskelbta TAR 2026-04-16, i. k. 2026-06196
+Lietuvos Respublikos asmens tapatybės kortelės ir paso įstatymo Nr. XII-1519 4, 5 straipsnių ir priedo pakeitimo įstatymas
