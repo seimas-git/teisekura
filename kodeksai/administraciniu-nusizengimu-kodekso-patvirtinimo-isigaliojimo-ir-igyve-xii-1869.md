@@ -1945,14 +1945,9 @@ Straipsnio pakeitimai:
 Straipsnio naikinimas:
 [Nr. XIII-3186](../pakeitimai/2020/XIII-3186.md), 2020-06-26, paskelbta TAR 2020-07-10, i. k. 2020-15508
 
-112 straipsnis. Nesiėmimas priemonių, skirtų sunaikintiems ar sugadintiems riboženkliams atkurti
-
-1. Nesiėmimas priemonių, skirtų sunaikintiems ar sugadintiems riboženkliams atkurti,
-užtraukia įspėjimą arba baudą žemės savininkams ar kitiems žemės naudotojams nuo septyniasdešimt iki vieno šimto keturiasdešimt eurų.
-
-2. Šio straipsnio 1 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
-užtraukia baudą nuo vieno šimto keturiasdešimt iki dviejų šimtų aštuoniasdešimt eurų.
-
+112 straipsnis. Neteko galios nuo 2026-07-01
+Straipsnio naikinimas:
+[Nr. XV-782](../pakeitimai/2026/XV-782.md), 2026-03-26, paskelbta TAR 2026-03-30, i. k. 2026-05185
 Straipsnio pakeitimai:
 [Nr. XIV-415](../pakeitimai/2021/XIII-3197.md), 2021-06-17, paskelbta TAR 2021-06-29, i. k. 2021-14572
 [Nr. XV-214](../pakeitimai/2025/XV-214.md), 2025-05-15, paskelbta TAR 2025-05-20, i. k. 2025-08910
@@ -1968,12 +1963,9 @@ užtraukia baudą nuo dviejų šimtų iki šešių šimtų eurų.
 Straipsnio pakeitimai:
 [Nr. XV-214](../pakeitimai/2025/XV-214.md), 2025-05-15, paskelbta TAR 2025-05-20, i. k. 2025-08910
 
-1131 straipsnis. Riboženklio pakeitimas
-
-Neteisėtas riboženklio pastatymas, perdarymas, pašalinimas ar nukėlimas
-
-užtraukia baudą nuo vieno šimto iki trijų šimtų penkiasdešimt eurų.
-
+1131 straipsnis. Neteko galios nuo 2026-07-01
+Straipsnio naikinimas:
+[Nr. XV-782](../pakeitimai/2026/XV-782.md), 2026-03-26, paskelbta TAR 2026-03-30, i. k. 2026-05185
 Straipsnio pakeitimai:
 [Nr. XV-214](../pakeitimai/2025/XV-214.md), 2025-05-15, paskelbta TAR 2025-05-20, i. k. 2025-08910
 
@@ -5550,11 +5542,14 @@ užtraukia įspėjimą arba baudą nuo dvidešimt iki vieno šimto keturiasdeši
 2. Neteisėtas važiavimas per žolinę dangą, miško paklotę motorinėmis transporto priemonėmis, kai dėl to žolinė danga ar miško paklotė buvo sužalota ar sunaikinta,
 užtraukia baudą nuo vieno šimto keturiasdešimt iki trijų šimtų eurų.
 
-283 straipsnis. Miškų, žemės ir saugomų teritorijų riboženklių, kvartalinių stulpų ir ženklų, informacinių stendų, priešgaisrinių ir rekreacinių įrenginių gadinimas, naikinimas ar savavališkas perkėlimas
+283 straipsnis. Miškų, žemės ir saugomų teritorijų kvartalinių stulpų ir ženklų, informacinių stendų, priešgaisrinių ir rekreacinių įrenginių gadinimas, naikinimas ar savavališkas perkėlimas
 
-Miškų, žemės ir saugomų teritorijų riboženklių, kvartalinių stulpų ir ženklų, informacinių stendų, priešgaisrinių ir rekreacinių įrenginių gadinimas, naikinimas ar savavališkas perkėlimas
+Miškų, žemės ir saugomų teritorijų kvartalinių stulpų ir ženklų, informacinių stendų, priešgaisrinių ir rekreacinių įrenginių gadinimas, naikinimas ar savavališkas perkėlimas
 
 užtraukia baudą asmenims nuo trisdešimt iki vieno šimto penkiasdešimt eurų ir juridinių asmenų vadovams ar kitiems atsakingiems asmenims – nuo šešiasdešimt iki dviejų šimtų eurų.
+
+Straipsnio pakeitimai:
+[Nr. XV-782](../pakeitimai/2026/XV-782.md), 2026-03-26, paskelbta TAR 2026-03-30, i. k. 2026-05185
 
 284 straipsnis. Laukinių augalų ar grybų išteklių naudojimas pažeidžiant laukinių augalų ar grybų naudojimą reglamentuojančius teisės aktus
 
@@ -9786,13 +9781,22 @@ užtraukia baudą nuo penkių šimtų penkiasdešimt iki vieno tūkstančio dvie
 
 3. Už šio straipsnio 1, 2 dalyse numatytus administracinius nusižengimus privaloma skirti dekoderių, kitų dekoduojančių įrenginių ar programinės įrangos konfiskavimą.
 
-476 straipsnis. Elektroninių ryšių infrastruktūros įrengimo, žymėjimo, priežiūros ir naudojimo taisyklių pažeidimas
+476 straipsnis. Elektroninių ryšių infrastruktūros įrengimo, žymėjimo, priežiūros ir naudojimo taisyklių ir Reglamento (ES) 2024/1309 nuostatų pažeidimas
 
 1. Elektroninių ryšių infrastruktūros įrengimo, žymėjimo, priežiūros ir naudojimo taisyklių pažeidimas
 užtraukia baudą asmenims, kurie nesiverčia elektroninių ryšių veikla, arba juridinių asmenų, kurie nesiverčia elektroninių ryšių veikla, vadovams ar kitiems atsakingiems asmenims nuo vieno šimto penkiasdešimt iki trijų šimtų eurų.
 
 2. Šio straipsnio 1 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
 užtraukia baudą nuo septynių šimtų iki vieno tūkstančio penkių šimtų eurų.
+
+3. Reglamento (ES) 2024/1309 nuostatų pažeidimas
+užtraukia baudą asmenims, kurie nesiverčia elektroninių ryšių veikla, arba juridinių asmenų, kurie nesiverčia elektroninių ryšių veikla, vadovams ar kitiems atsakingiems asmenims nuo septynių šimtų penkiasdešimt iki vieno tūkstančio keturių šimtų penkiasdešimt eurų.
+
+4. Šio straipsnio 3 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
+užtraukia baudą nuo vieno tūkstančio keturių šimtų iki trijų tūkstančių eurų.
+
+Straipsnio pakeitimai:
+[Nr. XV-816](../pakeitimai/2026/XV-782.md), 2026-04-16, paskelbta TAR 2026-04-21, i. k. 2026-06394
 
 4761 straipsnis. Lietuvos Respublikos elektroninių ryšių įstatyme numatytos informacijos nepateikimas, neteisingos ar neišsamios informacijos pateikimas
 
@@ -11637,7 +11641,7 @@ Straipsnio punkto pakeitimai:
 [Nr. XIII-569](../pakeitimai/2017/XIII-569.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12069
 [Nr. XV-109](../pakeitimai/2025/XIV-2518--2025-05-01.md), 2025-01-14, paskelbta TAR 2025-01-21, i. k. 2025-00694
 
-43) valstybinių miškų apsaugos pareigūnai – dėl šio kodekso 110, 112 straipsniuose, 247 straipsnio 1, 2, 3, 4, 5, 6, 61, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16 dalyse, 256 straipsnio 1 dalyje, 261, 270, 272, 274, 275, 277, 278, 279, 280, 282, 283 straipsniuose, kai pažeidimai padaryti miškų urėdijos patikėjimo teise valdomuose valstybiniuose miškuose, 290 straipsnyje, 426 straipsnio 4 dalyje, 505, 507 straipsniuose numatytų administracinių nusižengimų;
+43) valstybinių miškų apsaugos pareigūnai – dėl šio kodekso 110 straipsnyje, 247 straipsnio 1, 2, 3, 4, 5, 6, 61, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16 dalyse, 256 straipsnio 1 dalyje, 261, 270, 272, 274, 275, 277, 278, 279, 280, 282, 283 straipsniuose, kai pažeidimai padaryti miškų urėdijos patikėjimo teise valdomuose valstybiniuose miškuose, 290 straipsnyje, 426 straipsnio 4 dalyje, 505, 507 straipsniuose numatytų administracinių nusižengimų;
 Straipsnio punkto pakeitimai:
 [Nr. XII-2747](../pakeitimai/2016/XII-2746.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26867
 [Nr. XIII-973](../pakeitimai/2017/XII-2482--2018-01-01.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21758
@@ -11645,6 +11649,7 @@ Straipsnio punkto pakeitimai:
 [Nr. XIII-3197](../pakeitimai/2021/XIII-3197.md), 2020-06-26, paskelbta TAR 2020-07-09, i. k. 2020-15390
 [Nr. XIV-1773](../pakeitimai/2022/XIV-530.md), 2022-12-23, paskelbta TAR 2022-12-30, i. k. 2022-27651
 [Nr. XV-448](../pakeitimai/2025/XV-448.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16801
+[Nr. XV-782](../pakeitimai/2026/XV-782.md), 2026-03-26, paskelbta TAR 2026-03-30, i. k. 2026-05185
 
 44) Mobilizacijos ir pilietinio pasipriešinimo departamento prie Krašto apsaugos ministerijos – dėl šio kodekso 505, 507, 516, 517, 5174 straipsniuose numatytų administracinių nusižengimų;
 Straipsnio punkto pakeitimai:
@@ -11834,13 +11839,14 @@ Straipsnio punkto pakeitimai:
 [Nr. XIV-3021](../pakeitimai/2025/XIV-2518--2025-05-01.md), 2024-10-15, paskelbta TAR 2024-10-23, i. k. 2024-18352
 [Nr. XV-415](../pakeitimai/2025/XV-415.md), 2025-09-11, paskelbta TAR 2025-09-16, i. k. 2025-15495
 
-67) Valstybinės teritorijų planavimo ir statybos inspekcijos prie Aplinkos ministerijos – dėl šio kodekso 110, 112, 113, 1131, 261 straipsniuose, 333 straipsnio 1, 2, 3, 4, 5, 6 dalyse, 350, 351, 352, 353, 354, 355, 356, 3561, 3562, 357, 3571, 358, 361, 362, 363, 364, 3641, 505, 507 straipsniuose numatytų administracinių nusižengimų;
+67) Valstybinės teritorijų planavimo ir statybos inspekcijos prie Aplinkos ministerijos – dėl šio kodekso 110, 113, 261 straipsniuose, 333 straipsnio 1, 2, 3, 4, 5, 6 dalyse, 350, 351, 352, 353, 354, 355, 356, 3561, 3562, 357, 3571, 358, 361, 362, 363, 364, 3641, 505, 507 straipsniuose numatytų administracinių nusižengimų;
 Straipsnio punkto pakeitimai:
 [Nr. XII-2581](../pakeitimai/2016/XII-2530.md), 2016-06-30, paskelbta TAR 2016-07-13, i. k. 2016-20334
 [Nr. XIV-1398](../pakeitimai/2022/XIV-852.md), 2022-07-19, paskelbta TAR 2022-07-25, i. k. 2022-16124
 [Nr. XIV-1926](../pakeitimai/2023/XIV-1926.md), 2023-04-27, paskelbta TAR 2023-05-04, i. k. 2023-08476
 [Nr. XIV-2133](../pakeitimai/2023/XIV-1953.md), 2023-06-29, paskelbta TAR 2023-07-11, i. k. 2023-14325
 [Nr. XV-214](../pakeitimai/2025/XV-214.md), 2025-05-15, paskelbta TAR 2025-05-20, i. k. 2025-08910
+[Nr. XV-782](../pakeitimai/2026/XV-782.md), 2026-03-26, paskelbta TAR 2026-03-30, i. k. 2026-05185
 
 68) Valstybinės vaistų kontrolės tarnybos prie Sveikatos apsaugos ministerijos – dėl šio kodekso 60 straipsnio 3 dalyje, 62, 63, 66, 661, 67, 68 straipsniuose, 224 straipsnio 1 dalyje, 505, 507 straipsniuose numatytų administracinių nusižengimų;
 Straipsnio punkto pakeitimai:
@@ -14069,6 +14075,10 @@ Papildyta straipsnio dalimi:
 1221. 2023 m. lapkričio 22 d. Europos Parlamento ir Tarybos reglamentas (ES) 2023/2842, kuriuo iš dalies keičiamas Tarybos reglamentas (EB) Nr. 1224/2009 ir, kiek tai susiję su žuvininkystės kontrole, iš dalies keičiami Tarybos reglamentai (EB) Nr. 1967/2006 bei (EB) Nr. 1005/2008 ir Europos Parlamento ir Tarybos reglamentai (ES) 2016/1139, (ES) 2017/2403 bei (ES) 2019/473.
 Papildyta straipsnio dalimi:
 [Nr. XV-275](../pakeitimai/2025/XV-214.md), 2025-06-12, paskelbta TAR 2025-06-20, i. k. 2025-11220
+
+123. 2024 m. balandžio 29 d. Europos Parlamento ir Tarybos reglamentas (ES) 2024/1309 dėl priemonių gigabitinių elektroninių ryšių tinklų diegimo sąnaudoms mažinti, kuriuo iš dalies keičiamas Reglamentas (ES) 2015/2120 ir panaikinama Direktyva 2014/61/ES (Gigabitinės infrastruktūros aktas).
+Papildyta straipsnio dalimi:
+[Nr. XV-816](../pakeitimai/2026/XV-782.md), 2026-04-16, paskelbta TAR 2026-04-21, i. k. 2026-06394
 
 Priedo pakeitimai:
 [Nr. XII-2747](../pakeitimai/2016/XII-2746.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26867
