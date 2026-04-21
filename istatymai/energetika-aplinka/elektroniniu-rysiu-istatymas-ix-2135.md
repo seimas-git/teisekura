@@ -2256,11 +2256,14 @@ Papildyta straipsnio dalimi:
 
 81 straipsnis. Tiesioginė rinkodara
 
-1. Naudoti elektroninių ryšių paslaugas, įskaitant elektroninio pašto pranešimų siuntimą, tiesioginės rinkodaros tikslu leidžiama tik gavus išankstinį abonento ar registruotojo viešųjų elektroninių ryšių paslaugų gavėjo sutikimą.
+1. Naudoti elektroninių ryšių paslaugas, įskaitant elektroninio pašto pranešimų siuntimą, tiesioginės rinkodaros tikslu leidžiama tik gavus išankstinį abonento ar registruotojo viešųjų elektroninių ryšių paslaugų gavėjo sutikimą. Tokio sutikimo nereikia, kai abonentas ar registruotasis viešųjų elektroninių ryšių paslaugų gavėjas yra juridinis asmuo, tačiau jam turi būti sudaryta aiški, nemokama ir lengvai įgyvendinama galimybė atsisakyti tolesnio elektroninių ryšių paslaugų, įskaitant elektroninio pašto pranešimų siuntimą, naudojimo tiesioginės rinkodaros tikslu.
 
-2. Asmuo, kuris, teikdamas paslaugas ar parduodamas prekes Reglamento (ES) 2016/679 nustatyta tvarka ir sąlygomis, gauna iš savo klientų elektroninio pašto kontaktinius duomenis, gali naudoti šiuos kontaktinius duomenis savo paties panašių prekių ar paslaugų rinkodarai, jeigu klientams yra suteikiama aiški, nemokama ir lengvai įgyvendinama galimybė nesutikti arba atsisakyti tokio kontaktinių duomenų naudojimo pirmiau nurodytais tikslais, kai šie duomenys yra renkami ir, jeigu klientas iš pradžių neprieštaravo dėl tokio duomenų naudojimo, siunčiant kiekvieną žinutę.
+2. Asmuo, kuris teikdamas paslaugas ar parduodamas prekes Reglamento (ES) 2016/679 nustatyta tvarka ir sąlygomis gauna iš savo kliento, kuris yra fizinis asmuo, elektroninio pašto kontaktinius duomenis, gali naudoti šiuos kontaktinius duomenis savo paties panašių prekių ar paslaugų rinkodarai, jeigu klientui yra suteikiama aiški, nemokama ir lengvai įgyvendinama galimybė nesutikti, kad jo kontaktiniai duomenys būtų naudojami pirmiau nurodytais tikslais, kai šie duomenys yra renkami ir, jeigu klientas iš pradžių neprieštaravo dėl tokio duomenų naudojimo, siunčiant kiekvieną žinutę.
 
 3. Draudžiama tiesioginės rinkodaros tikslu siųsti elektroninio pašto pranešimus slepiant siuntėjo, kurio vardu informacija siunčiama, tapatybę pažeidžiant Informacinės visuomenės paslaugų įstatyme nustatytus reikalavimus, nenurodant galiojančio adreso, kuriuo gavėjas galėtų pareikalauti nutraukti tokios informacijos siuntimą, arba pranešimus, kuriais gavėjai skatinami apsilankyti interneto svetainėse, neatitinkančiose Informacinės visuomenės paslaugų įstatyme nustatytų reikalavimų.
+
+Straipsnio pakeitimai:
+[Nr. XV-815](../../pakeitimai/2026/XV-815.md), 2026-04-16, paskelbta TAR 2026-04-21, i. k. 2026-06393
 
 X SKYRIUS
 INFORMACIJOS GAVIMAS IR ŠIO ĮSTATYMO LAIKYMOSI PRIEŽIŪRA
@@ -2996,3 +2999,8 @@ Lietuvos Respublikos elektroninių ryšių įstatymo Nr. IX-2135 3, 8, 23, 36, 4
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-477](../../pakeitimai/2025/XV-477.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17631
 Lietuvos Respublikos elektroninių ryšių įstatymo Nr. IX-2135 3 ir 54 straipsnių pakeitimo įstatymas
+
+27.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-815](../../pakeitimai/2026/XV-815.md), 2026-04-16, paskelbta TAR 2026-04-21, i. k. 2026-06393
+Lietuvos Respublikos elektroninių ryšių įstatymo Nr. IX-2135 3, 9, 12, 33, 34, 44, 45, 49, 81, 83, 90 straipsnių, 2 priedo pakeitimo ir Įstatymo papildymo 42-1 straipsniu įstatymas
