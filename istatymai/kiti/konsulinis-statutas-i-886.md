@@ -190,17 +190,18 @@ Straipsnio dalies pakeitimai:
 
 15 straipsnis. Pagalba mirties atveju
 
-1. Konsulinis pareigūnas arba diplomatinės atstovybės ar konsulinės įstaigos įgaliotas darbuotojas (toliau – įgaliotas darbuotojas), gavęs informaciją apie Lietuvos Respublikos piliečio mirtį buvimo valstybėje, perduoda šią informaciją Lietuvos Respublikos užsienio reikalų ministerijai ir Policijos departamentui prie Lietuvos Respublikos vidaus reikalų ministerijos, kad pastarasis praneštų mirusio Lietuvos Respublikos piliečio sutuoktiniui (sugyventiniui) ar artimiesiems giminaičiams. Kai sutuoktinio (sugyventinio) ar artimųjų giminaičių nėra, informacija apie piliečio mirties faktą gali būti teikiama kitiems asmenims.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-2058](../../pakeitimai/2019/XIII-2058.md), 2019-04-11, paskelbta TAR 2019-04-19, i. k. 2019-06501
+1. Konsulinis pareigūnas arba diplomatinės atstovybės ar konsulinės įstaigos įgaliotas darbuotojas (toliau – įgaliotas darbuotojas), gavęs informaciją apie Lietuvos Respublikos piliečio mirtį buvimo valstybėje, perduoda šią informaciją Policijos departamentui prie Lietuvos Respublikos vidaus reikalų ministerijos, kad pastarasis apie tai praneštų mirusio Lietuvos Respublikos piliečio sutuoktiniui (sugyventiniui) ar artimiesiems giminaičiams. Kai sutuoktinio (sugyventinio) ar artimųjų giminaičių nėra, informacija apie piliečio mirties faktą gali būti teikiama kitiems asmenims.
 
-2. Konsulinis pareigūnas, vadovaudamasis Lietuvos Respublikos sveikatos apsaugos ir Lietuvos Respublikos užsienio reikalų ministrų nustatyta tvarka, išduoda leidimą mirusiojo palaikus parvežti į Lietuvą, jei Lietuvos Respublikos tarptautinė sutartis nenumato kitaip.
+2. Konsulinis pareigūnas, vadovaudamasis Lietuvos Respublikos sveikatos apsaugos ministro ir Lietuvos Respublikos užsienio reikalų ministro nustatyta tvarka, išduoda leidimą mirusiojo palaikus parvežti į Lietuvą, jei Lietuvos Respublikos tarptautinė sutartis nenumato kitaip.
 
 3. Jeigu neatsiranda asmenų, kurie prisiima atsakomybę už mirusio Lietuvos Respublikos piliečio laidotuves ar kremavimą arba jo palaikų parvežimą į Lietuvą, konsulinis pareigūnas kreipiasi į kompetentingas buvimo valstybės institucijas dėl mirusio Lietuvos Respublikos piliečio laidotuvių arba kremavimo organizavimo pagal buvimo valstybės teisės aktus ir joje taikomą praktiką.
 
-4. Konsulinis pareigūnas arba įgaliotas darbuotojas, jei sutuoktinis (sugyventinis) ar artimasis giminaitis arba asmuo, kuris piliečiui gyvam esant buvo nurodytas kaip jo atstovas, prašo, padeda gauti informaciją apie mirusio Lietuvos Respublikos piliečio mirties priežastį, jei nėra kitų būdų gauti tokią informaciją pagal buvimo valstybėje galiojančius įstatymus.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-2058](../../pakeitimai/2019/XIII-2058.md), 2019-04-11, paskelbta TAR 2019-04-19, i. k. 2019-06501
+4. Konsulinis pareigūnas arba įgaliotas darbuotojas, jei to prašo sutuoktinis (sugyventinis) ar artimasis giminaitis arba asmuo, kuris Lietuvos Respublikos piliečiui gyvam esant buvo nurodytas kaip jo atstovas, padeda gauti informaciją apie mirusio Lietuvos Respublikos piliečio mirties priežastį, jei nėra kitų būdų gauti tokią informaciją pagal buvimo valstybėje galiojančius įstatymus.
+
+5. Konsulinis pareigūnas perduoda Lietuvos Respublikos civilinės metrikacijos įstaigoms užsienio valstybių kompetentingų institucijų pateiktus Lietuvos Respublikos piliečių mirties įregistravimą užsienio valstybėje patvirtinančius dokumentus vadovaudamasis Lietuvos Respublikos teisingumo ministro nustatyta tvarka.
+
+Straipsnio pakeitimai:
+[Nr. XV-830](../../pakeitimai/2026/XV-830.md), 2026-04-21, paskelbta TAR 2026-04-28, i. k. 2026-06945
 
 16 straipsnis. Pagalba nelaimingo atsitikimo ar ligos atveju
 
@@ -337,7 +338,9 @@ KITOS KONSULINĖS FUNKCIJOS
 
 1. Konsulinis pareigūnas arba įgaliotas darbuotojas priima prašymus išduoti Šengeno vizas ar joms prilyginamus dokumentus. Konsulinis pareigūnas teisės aktų nustatytomis sąlygomis ir tvarka prašymus nagrinėja ir priima sprendimus dėl jų.
 
-2. Konsulinis pareigūnas yra atsakingas už Šengeno vizų ar joms prilyginamų dokumentų išdavimo teisėtumą, o jo sprendimas atsisakyti išduoti Šengeno vizą ar jai prilyginamą dokumentą negali būti skundžiamas administracine tvarka.
+2. Neteko galios nuo 2026-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-830](../../pakeitimai/2026/XV-830.md), 2026-04-21, paskelbta TAR 2026-04-28, i. k. 2026-06945
 
 Straipsnio pakeitimai:
 [Nr. XIV-1290](../../pakeitimai/2022/XIV-1290.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15440
@@ -349,28 +352,28 @@ Straipsnio naikinimas:
 25 straipsnis. Pasų ir asmens tapatybės kortelių išdavimas, keitimas ir pilietybės klausimai
 
 1. Konsulinis pareigūnas arba įgaliotas darbuotojas Lietuvos Respublikos pilietybės įstatymo ir kitų teisės aktų nustatyta tvarka priima asmenų prašymus dėl Lietuvos Respublikos pilietybės ir dėl lietuvių kilmę ar teisę atkurti Lietuvos Respublikos pilietybę patvirtinančių dokumentų išdavimo ir perduoda juos bei susijusius dokumentus Lietuvos Respublikos vidaus reikalų ministrui ar Migracijos departamentui.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-2930](../../pakeitimai/2024/XIV-2930.md), 2024-07-16, paskelbta TAR 2024-07-24, i. k. 2024-13517
 
-2. Konsulinis pareigūnas arba įgaliotas darbuotojas Lietuvos Respublikos vidaus reikalų ministro ir Lietuvos Respublikos užsienio reikalų ministro nustatyta tvarka priima Lietuvos Respublikos piliečių prašymus ir kitus reikalingus dokumentus dėl paso ar asmens tapatybės kortelės išdavimo ar keitimo. Jeigu prašyme išduoti (pakeisti) pasą ar asmens tapatybės kortelę nurodyti Lietuvos Respublikos piliečio duomenys, kurie įrašomi į pasą ar asmens tapatybės kortelę, sutampa su duomenimis, esančiais Lietuvos Respublikos gyventojų registro duomenų bazėje, ir abejonių dėl Lietuvos Respublikos piliečio duomenų ir tapatybės nekyla, – konsulinis pareigūnas išduoda arba keičia pasą ar asmens tapatybės kortelę. Kitu atveju pasą ar asmens tapatybės kortelę konsulinis pareigūnas išduoda arba keičia tik po konsultacijų su Migracijos departamentu Lietuvos Respublikos vidaus reikalų ministro ir Lietuvos Respublikos užsienio reikalų ministro nustatyta tvarka.
+2. Konsulinis pareigūnas arba įgaliotas darbuotojas Lietuvos Respublikos vidaus reikalų ministro ir Lietuvos Respublikos užsienio reikalų ministro nustatyta tvarka priima užsienio valstybėje gyvenančių Lietuvos Respublikos piliečių prašymus ir kitus reikalingus dokumentus dėl paso ar asmens tapatybės kortelės išdavimo ar keitimo. Jeigu prašyme išduoti (pakeisti) pasą ar asmens tapatybės kortelę nurodyti Lietuvos Respublikos piliečio duomenys, kurie įrašomi į pasą ar asmens tapatybės kortelę, sutampa su Lietuvos Respublikos gyventojų registro duomenimis ir abejonių dėl Lietuvos Respublikos piliečio duomenų ir tapatybės nekyla, konsulinis pareigūnas arba įgaliotas darbuotojas išduoda arba keičia pasą ar asmens tapatybės kortelę. Kitu atveju pasą ar asmens tapatybės kortelę konsulinis pareigūnas išduoda arba keičia tik po konsultacijų su Migracijos departamentu Lietuvos Respublikos vidaus reikalų ministro ir Lietuvos Respublikos užsienio reikalų ministro nustatyta tvarka.
 
-3. Konsulinis pareigūnas arba įgaliotas darbuotojas, gavęs asmens tapatybę ir pilietybę patvirtinančius dokumentus ar lietuvių kilmę ar teisę atkurti Lietuvos Respublikos pilietybę patvirtinančius dokumentus, Lietuvos Respublikos teisės aktų nustatyta tvarka įteikia juos jų prašiusiam asmeniui ar jo įgaliotam atstovui.
+3. Konsulinis pareigūnas arba įgaliotas darbuotojas, gavęs išduotą teisę atkurti Lietuvos Respublikos pilietybę patvirtinantį dokumentą arba lietuvių kilmę patvirtinantį dokumentą, Lietuvos Respublikos Vyriausybės nustatyta tvarka įteikia juos jų prašiusiam asmeniui ar jo įgaliotam atstovui.
 
-4. Konsulinis pareigūnas arba įgaliotas darbuotojas Lietuvos Respublikos teisės aktų nustatyta tvarka priima iš Lietuvos Respublikos piliečių pranešimus apie prarastus asmens tapatybę ir pilietybę patvirtinančius dokumentus, šiuos dokumentus paskelbia negaliojančiais arba Lietuvos Respublikos piliečių pranešimus apie prarastus asmens tapatybę ir pilietybę patvirtinančius dokumentus perduoda apskrities vyriausiajam policijos komisariatui arba Migracijos departamentui.
+4. Konsulinis pareigūnas arba įgaliotas darbuotojas, gavęs asmens tapatybės kortelę ir (ar) pasą, Lietuvos Respublikos vidaus reikalų ministro ir Lietuvos Respublikos užsienio reikalų ministro nustatyta tvarka įteikia juos jų prašiusiam asmeniui ar jo įgaliotam asmeniui, kitam teisėtam atstovui arba piliečio prašyme nurodytam asmeniui.
 
-5. Konsulinis pareigūnas arba įgaliotas darbuotojas Lietuvos Respublikos įstatymų nustatytais atvejais paima iš Lietuvos Respublikos piliečių negaliojančius asmens tapatybę ir pilietybę patvirtinančius dokumentus ir Lietuvos Respublikos teisės aktų nustatyta tvarka perduoda juos Migracijos departamentui.
+5. Konsulinis pareigūnas arba įgaliotas darbuotojas Lietuvos Respublikos teisės aktų nustatyta tvarka priima iš Lietuvos Respublikos piliečių pranešimus apie prarastus asmens tapatybę ir pilietybę patvirtinančius dokumentus ir šiuos dokumentus paskelbia negaliojančiais Lietuvos Respublikos vidaus reikalų ministro ir Lietuvos Respublikos užsienio reikalų ministro nustatyta tvarka.
 
 Straipsnio pakeitimai:
 [Nr. XI-467](../../pakeitimai/2006/X-619.md), 2009-11-12, Žin., 2009, Nr. 141-6190 (2009-11-28), i. k. 1091010ISTA00XI-467
 [Nr. XIII-2058](../../pakeitimai/2019/XIII-2058.md), 2019-04-11, paskelbta TAR 2019-04-19, i. k. 2019-06501
 [Nr. XIII-2059](../../pakeitimai/2019/XIII-1869.md), 2019-04-11, paskelbta TAR 2019-04-19, i. k. 2019-06502
+[Nr. XV-830](../../pakeitimai/2026/XV-830.md), 2026-04-21, paskelbta TAR 2026-04-28, i. k. 2026-06945
 
-251 straipsnis. Laikino kelionės dokumento išdavimas
+251 straipsnis. Laikino paso išdavimas
 
-Konsulinis pareigūnas Lietuvos Respublikos asmens tapatybės kortelės ir paso įstatymo nustatytais atvejais Lietuvos Respublikos piliečio prašymu Lietuvos Respublikos užsienio reikalų ministro nustatyta ir su Lietuvos Respublikos vidaus reikalų ministru suderinta tvarka išduoda laikiną kelionės dokumentą – laikiną pasą, kuris galioja ne ilgiau kaip vienus metus. Laikino paso formą nustato Lietuvos Respublikos vidaus reikalų ministras ir Lietuvos Respublikos užsienio reikalų ministras.
+Konsulinis pareigūnas Lietuvos Respublikos asmens tapatybės kortelės ir paso įstatymo nustatytais atvejais Lietuvos Respublikos piliečio prašymu Lietuvos Respublikos užsienio reikalų ministro nustatyta ir su Lietuvos Respublikos vidaus reikalų ministru suderinta tvarka išduoda laikiną pasą, kuris galioja ne ilgiau kaip vienus metus. Laikino paso formą nustato Lietuvos Respublikos vidaus reikalų ministras ir Lietuvos Respublikos užsienio reikalų ministras.
 
 Straipsnio pakeitimai:
 [Nr. XIV-226](../../pakeitimai/2021/XIV-226.md), 2021-03-30, paskelbta TAR 2021-04-08, i. k. 2021-07287
+[Nr. XV-830](../../pakeitimai/2026/XV-830.md), 2026-04-21, paskelbta TAR 2026-04-28, i. k. 2026-06945
 
 26 straipsnis. Neteko galios nuo 2023-01-01
 Straipsnio naikinimas:
@@ -379,14 +382,9 @@ Straipsnio pakeitimai:
 [Nr. XIII-2058](../../pakeitimai/2019/XIII-2058.md), 2019-04-11, paskelbta TAR 2019-04-19, i. k. 2019-06501
 [Nr. XIII-2059](../../pakeitimai/2019/XIII-1869.md), 2019-04-11, paskelbta TAR 2019-04-19, i. k. 2019-06502
 
-27 straipsnis. Lietuvos Respublikos piliečių konsulinė registracija
-
-1. Konsulinis pareigūnas arba įgaliotas darbuotojas užsienio valstybėje gyvenančio Lietuvos Respublikos piliečio, kuris kreipiasi dėl konsulinių funkcijų atlikimo, duomenis įrašo į Konsulinių procedūrų valdymo informacinę sistemą. Į Konsulinių procedūrų valdymo informacinę sistemą duomenys įrašomi ir užsienio valstybėje gyvenančio Lietuvos Respublikos piliečio prašymu. Šie duomenys naudojami tik konsulinei pagalbai šio statuto 14 straipsnyje nurodytais atvejais teikti, o įrašant duomenis Lietuvos Respublikos piliečio prašymu, – jo nurodytais su konsulinių funkcijų vykdymu susijusiais tikslais.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-1116](../../pakeitimai/2018/XIII-1116.md), 2018-04-24, paskelbta TAR 2018-04-30, i. k. 2018-06901
-[Nr. XIII-2058](../../pakeitimai/2019/XIII-2058.md), 2019-04-11, paskelbta TAR 2019-04-19, i. k. 2019-06501
-
-2. Registracijos tvarką ir prašymų registruoti formas nustato Lietuvos Respublikos užsienio reikalų ministras.
+27 straipsnis. Neteko galios nuo 2026-07-01
+Straipsnio naikinimas:
+[Nr. XV-830](../../pakeitimai/2026/XV-830.md), 2026-04-21, paskelbta TAR 2026-04-28, i. k. 2026-06945
 
 28 straipsnis. Gyvenamosios vietos deklaracijų priėmimas ir gyvenamosios vietos deklaravimo duomenų tvarkymas
 
@@ -412,16 +410,17 @@ Straipsnio dalies pakeitimai:
 
 4. Dokumentų legalizavimo ir tvirtinimo pažyma (Apostille) tvarką nustato Lietuvos Respublikos Vyriausybė.
 
-31 straipsnis. Civilinės būklės aktų registravimas
+31 straipsnis. Civilinės būklės aktai
 
 1. Konsulinis pareigūnas turi teisę registruoti Lietuvos Respublikos piliečių gimimą, santuoką ir mirtį Lietuvos Respublikos civilinės būklės aktų registravimo įstatymo nustatyta tvarka.
 
-2. Konsulinis pareigūnas arba įgaliotas darbuotojas priima nuolat užsienio valstybėje gyvenančių Lietuvos Respublikos piliečių prašymus pakeisti vardą ir pavardę, ištaisyti, pakeisti, papildyti ar anuliuoti civilinės būklės aktų įrašus, atkurti neišlikusius civilinės būklės aktų įrašus ir perduoda juos Lietuvos Respublikos civilinės metrikacijos įstaigoms.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-2058](../../pakeitimai/2019/XIII-2058.md), 2019-04-11, paskelbta TAR 2019-04-19, i. k. 2019-06501
+2. Konsulinis pareigūnas arba įgaliotas darbuotojas priima Lietuvos Respublikos piliečių, kurių gyvenamoji vieta, Gyventojų registro duomenimis, yra užsienio valstybėje, prašymus pakeisti vardą ir (ar) pavardę, ištaisyti, pakeisti, papildyti ar anuliuoti civilinės būklės aktų įrašus, atkurti neišlikusius civilinės būklės aktų įrašus, įtraukti į apskaitą Lietuvos Respublikoje užsienio valstybėje įregistruotus ar patvirtintus civilinės būklės aktus ir kartu su susijusiais dokumentais perduoda juos Lietuvos Respublikos civilinės metrikacijos įstaigoms vadovaudamasis Lietuvos Respublikos teisingumo ministro nustatyta tvarka.
+
+3. Konsulinis pareigūnas išduoda Lietuvos Respublikoje įregistruotų civilinės būklės aktų įrašus liudijančius išrašus vadovaudamasis Lietuvos Respublikos teisingumo ministro nustatyta tvarka.
 
 Straipsnio pakeitimai:
 [Nr. XII-2117](../../pakeitimai/2015/XII-2117.md), 2015-12-03, paskelbta TAR 2015-12-14, i. k. 2015-19706
+[Nr. XV-830](../../pakeitimai/2026/XV-830.md), 2026-04-21, paskelbta TAR 2026-04-28, i. k. 2026-06945
 
 32 straipsnis. Konsulinių pareigūnų atliekami notariniai veiksmai
 
@@ -463,17 +462,21 @@ Straipsnio dalies naikinimas:
 
 33 straipsnis. Konsulinių pažymų išdavimas
 
-1. Konsulinis pareigūnas arba įgaliotas darbuotojas priima asmenų prašymus dėl konsulinių pažymų išdavimo. Konsulinis pareigūnas išduoda konsulines pažymas apie jam pateiktais faktais pagrįstas aplinkybes.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-2058](../../pakeitimai/2019/XIII-2058.md), 2019-04-11, paskelbta TAR 2019-04-19, i. k. 2019-06501
+1. Konsulinis pareigūnas arba įgaliotas darbuotojas priima Lietuvos Respublikos piliečių prašymus dėl konsulinių pažymų išdavimo.
 
 2. Konsulinio pareigūno išduodamų konsulinių pažymų sąrašą ir jų išdavimo tvarką nustato Lietuvos Respublikos užsienio reikalų ministras.
+
+Straipsnio pakeitimai:
+[Nr. XV-830](../../pakeitimai/2026/XV-830.md), 2026-04-21, paskelbta TAR 2026-04-28, i. k. 2026-06945
 
 34 straipsnis. Teisinės pagalbos prašymų vykdymas
 
 Konsulinis pareigūnas, gavęs Lietuvos Respublikos teismo prašymą dėl teisinės pagalbos, Lietuvos Respublikos teisės aktų nustatyta tvarka ir atsižvelgdamas į buvimo valstybės teisės aktus, priimančiojoje valstybėje gyvenančiam Lietuvos Respublikos piliečiui įteikia procesinius dokumentus ar jo atžvilgiu atlieka kitus proceso veiksmus, jei Lietuvos Respublikos tarptautinės sutartys ar Europos Sąjungos teisės aktai nenustato kitaip.
 
-35 straipsnis. Dokumentų perdavimas
+35 straipsnis. Dokumentų pareikalavimas, gavimas ir perdavimas
+
+Straipsnio pakeitimai:
+[Nr. XV-830](../../pakeitimai/2026/XV-830.md), 2026-04-21, paskelbta TAR 2026-04-28, i. k. 2026-06945
 
 1. Konsulinis pareigūnas arba įgaliotas darbuotojas Lietuvos Respublikos piliečio prašymu gali kreiptis į kompetentingas Lietuvos Respublikos ar buvimo valstybės institucijas dėl dokumentų gavimo, jeigu Lietuvos Respublikos tarptautinės sutartys arba kiti teisės aktai nenustato kitaip.
 Straipsnio dalies pakeitimai:
@@ -481,13 +484,9 @@ Straipsnio dalies pakeitimai:
 
 2. Dokumentų pareikalavimo, gavimo ir perdavimo Lietuvos Respublikos piliečiams tvarką ir prašymų formą nustato Lietuvos Respublikos užsienio reikalų ministras, jei Lietuvos Respublikos tarptautinės sutartys nenustato kitaip.
 
-36 straipsnis. Dokumentų dėl pensijos skyrimo ir (ar) mokėjimo priėmimas ir perdavimas
-
-1. Konsulinis pareigūnas arba įgaliotas darbuotojas Lietuvos Respublikos užsienio reikalų ministro ir Lietuvos Respublikos socialinės apsaugos ir darbo ministro nustatyta tvarka priima asmenų prašymus ir kitus dokumentus, būtinus pensijai skirti ir (ar) mokėti, ir perduoda juos kompetentingoms Lietuvos Respublikos valstybės ar savivaldybių institucijoms ar įstaigoms.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-2058](../../pakeitimai/2019/XIII-2058.md), 2019-04-11, paskelbta TAR 2019-04-19, i. k. 2019-06501
-
-2. Asmens prašymas ir kiti dokumentai, būtini pensijai skirti, yra nepriimami, jei pagal Lietuvos Respublikos tarptautines sutartis ar Europos Sąjungos teisės aktus dokumentai turi būti pateikiami per atitinkamų valstybių kompetentingas įstaigas.
+36 straipsnis. Neteko galios nuo 2026-07-01
+Straipsnio naikinimas:
+[Nr. XV-830](../../pakeitimai/2026/XV-830.md), 2026-04-21, paskelbta TAR 2026-04-28, i. k. 2026-06945
 
 37 straipsnis. Dokumentų dėl leidimo ginklui įvežti (išvežti) gavimo priėmimas ir perdavimas
 
@@ -504,11 +503,9 @@ Straipsnio dalies pakeitimai:
 
 2. Prireikus konsulinis pareigūnas gali padėti Lietuvos Respublikos piliečiams, paveldėjusiems turtą užsienio valstybėje, susirasti palikimo administratorių.
 
-39 straipsnis. Pinigų, brangenybių, vertybinių popierių ir dokumentų saugojimas
-
-1. Konsulinis pareigūnas gali priimti saugoti pinigus, brangenybes, vertybinius popierius ir dokumentus, priklausančius Lietuvos Respublikos piliečiams.
-
-2. Pinigų, brangenybių, vertybinių popierių ir dokumentų saugojimo tvarką nustato Lietuvos Respublikos užsienio reikalų ministras, suderinęs su Lietuvos Respublikos teisingumo ministru.
+39 straipsnis. Neteko galios nuo 2026-07-01
+Straipsnio naikinimas:
+[Nr. XV-830](../../pakeitimai/2026/XV-830.md), 2026-04-21, paskelbta TAR 2026-04-28, i. k. 2026-06945
 
 40 straipsnis. Informavimas apie pavojingus susirgimus
 
@@ -663,3 +660,8 @@ Lietuvos Respublikos konsulinio statuto 23 straipsnio pakeitimo ir 26 straipsnio
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2930](../../pakeitimai/2024/XIV-2930.md), 2024-07-16, paskelbta TAR 2024-07-24, i. k. 2024-13517
 Lietuvos Respublikos konsulinio statuto Nr. I-886 1, 2, 3, 8, 20, 22, 22-1, 25, 32, 41 straipsnių ir priedo pakeitimo įstatymas
+
+21.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-830](../../pakeitimai/2026/XV-830.md), 2026-04-21, paskelbta TAR 2026-04-28, i. k. 2026-06945
+Lietuvos Respublikos konsulinio statuto 15, 23, 25, 25-1, 31, 33, 35 straipsnių pakeitimo ir 27, 36, 39 straipsnių pripažinimo netekusiais galios įstatymas
