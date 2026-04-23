@@ -154,9 +154,11 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XIV-768](../../pakeitimai/2021/XIV-768.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26897
 
-31. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Finansų įstaigų įstatyme, Lietuvos Respublikos finansinio tvarumo įstatyme ir 2013 m. birželio 26 d. Europos Parlamento ir Tarybos reglamente (ES) Nr. 575/2013 dėl prudencinių reikalavimų kredito įstaigoms ir investicinėms įmonėms ir kuriuo iš dalies keičiamas Reglamentas (ES) Nr. 648/2012 (su visais pakeitimais).
+31. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos 2013 m. birželio 26 d. Europos Parlamento ir Tarybos reglamente (ES) Nr. 575/2013 dėl riziką ribojančių reikalavimų kredito įstaigoms, kuriuo iš dalies keičiamas Reglamentas (ES) Nr. 648/2012, su visais pakeitimais, Lietuvos Respublikos finansinio tvarumo įstatyme, Finansų įstaigų įstatyme ir Lietuvos Respublikos vertybinių popierių įstatyme.
 Papildyta straipsnio dalimi:
 [Nr. XIV-768](../../pakeitimai/2021/XIV-768.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26897
+Straipsnio dalies pakeitimai:
+[Nr. XV-851](../../pakeitimai/2026/XV-851.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06960
 
 3 straipsnis. Finansų konglomerato nustatymo kriterijai
 
@@ -321,7 +323,9 @@ PAPILDOMOS PRIEŽIŪROS OBJEKTAS IR PRIEMONĖS
 
 6. Lietuvos Respublikoje įsteigtos prižiūrimos įmonės finansų konglomerato lygiu reguliariai teikia Lietuvos Respublikos priežiūros institucijai išsamią informaciją apie jų teisinę formą, valdymo ir organizacinę struktūrą, įskaitant informaciją apie visas prižiūrimas įmones, neprižiūrimas patronuojamąsias įmones ir pagal Lietuvos Respublikos bankų įstatymą pripažintus svarbius filialus.
 
-7. Lietuvos Respublikoje įsteigtos prižiūrimos įmonės finansų konglomerato lygiu kiekvienais metais viešai skelbia išsamią informaciją arba nuorodas į lygiavertę informaciją apie jų teisinę formą, valdymo ir organizacinę struktūrą.
+7. Lietuvos Respublikoje įsteigtos prižiūrimos įmonės finansų konglomerato lygiu kiekvienais metais viešai skelbia ir priežiūros institucijos nustatyta tvarka pateikia jai išsamią informaciją arba nuorodas į lygiavertę informaciją apie savo teisinę formą, valdymo ir organizacinę struktūrą. Priežiūros institucija nustato informacijos reikalavimus ir užtikrina, kad ji būtų prieinama Europos bendrame prieigos punkte.
+Straipsnio dalies pakeitimai:
+[Nr. XV-851](../../pakeitimai/2026/XV-851.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06960
 
 8. Lietuvos Respublikos priežiūros institucija šiame straipsnyje numatytą vidaus kontrolės ir rizikos valdymo papildomą priežiūrą suderina su priežiūros procesais, taikomais pagal Lietuvos Respublikos draudimo įstatymą ir Lietuvos Respublikos priežiūros institucijos teisės aktus.
 
@@ -333,12 +337,13 @@ Lietuvos Respublikos priežiūros institucija, jeigu ji yra koordinatorė, priva
 
 2) pasikonsultavusi su kitomis kompetentingomis institucijomis ir finansų konglomeratu, nustatyti atitinkamus kriterijus dėl reikšmingų grupės vidaus operacijų ir rizikos koncentracijos nustatymo.
 
-12 straipsnis. Finansų kontroliuojančiųjų bendrovių arba mišrios veiklos finansų kontroliuojančiųjų įmonių vadovai
+12 straipsnis. Finansų kontroliuojančiųjų bendrovių, investicinių kontroliuojančiųjų bendrovių arba mišrios veiklos finansų kontroliuojančiųjų įmonių vadovai
 
-Finansų kontroliuojančiosios bendrovės arba mišrios veiklos finansų kontroliuojančiosios įmonės, nurodytos šio įstatymo 121 straipsnio 1 dalyje, vadovai privalo būti nepriekaištingos reputacijos, turėti pakankamai kvalifikacijos ir patirties eiti tokias pareigas, mutatis mutandis taikant Bankų įstatymo 34 straipsnio 12 ir 13 dalyse nustatytus reikalavimus. Finansų kontroliuojančiosios bendrovės arba mišrios veiklos finansų kontroliuojančiosios įmonės vadovų kvalifikacija ir patirtis vertinamos priežiūros institucijos nustatyta tvarka, atsižvelgiant į asmens išsilavinimo lygį ir pobūdį, kvalifikacijos tobulinimą, profesinės veiklos ar darbo patirties pobūdį, trukmę ir kitus veiksnius, kurie gali turėti įtakos asmens kvalifikacijai ir patirčiai, taip pat atsižvelgiant į finansų kontroliuojančiosios bendrovės arba mišrios veiklos finansų kontroliuojančiosios įmonės vaidmenį grupėje.
+Finansų kontroliuojančiosios bendrovės, investicinės kontroliuojančiosios bendrovės arba mišrios veiklos finansų kontroliuojančiosios įmonės, nurodytos šio įstatymo 121 straipsnio 1 dalyje, vadovai privalo būti nepriekaištingos reputacijos, turėti pakankamai kvalifikacijos ir patirties eiti tokias pareigas, mutatis mutandis taikant Bankų įstatymo 34 straipsnio 12 ir 13 dalyse nustatytus reikalavimus. Finansų kontroliuojančiosios bendrovės arba mišrios veiklos finansų kontroliuojančiosios įmonės vadovų kvalifikacija ir patirtis vertinamos priežiūros institucijos nustatyta tvarka, atsižvelgiant į asmens išsilavinimo lygį ir pobūdį, kvalifikacijos tobulinimą, profesinės veiklos ar darbo patirties pobūdį, trukmę ir kitus veiksnius, kurie gali turėti įtakos asmens kvalifikacijai ir patirčiai, taip pat atsižvelgiant į finansų kontroliuojančiosios bendrovės, investicinės kontroliuojančiosios bendrovės arba mišrios veiklos finansų kontroliuojančiosios įmonės vaidmenį grupėje.
 
 Straipsnio pakeitimai:
 [Nr. XIV-768](../../pakeitimai/2021/XIV-768.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26897
+[Nr. XV-851](../../pakeitimai/2026/XV-851.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06960
 
 ANTRASIS1 SKIRSNIS
 ĮMONIŲ, PRIKLAUSANČIŲ FINANSŲ KONGLOMERATUI, ĮTRAUKIMAS Į VIEŠĄJĮ SĄRAŠĄ
@@ -583,7 +588,9 @@ KOORDINATORIAUS SKYRIMAS, FUNKCIJOS IR PRIEŽIŪROS INSTITUCIJŲ BENDRADARBIAVIM
 
 2. Jeigu taikant šio straipsnio 1 dalį nustatoma, kad užsienio valstybės priežiūros institucijų vykdoma priežiūra nėra lygiavertė, tokiu atveju prižiūrimoms įmonėms analogiškai taikomos šio įstatymo 5 straipsnio 2 ir 3 dalių nuostatos dėl prižiūrimų įmonių papildomos priežiūros ar papildomos priežiūros klausimai sprendžiami pagal šio straipsnio 3 dalį.
 
-3. Lietuvos Respublikos priežiūros institucija turi teisę taikyti priemones, užtikrinančias tinkamą papildomą prižiūrimų finansų konglomerato įmonių priežiūrą, įskaitant teisę pareikalauti įsteigti finansų kontroliuojančiąją bendrovę, kaip ši sąvoka apibrėžta Lietuvos Respublikos finansų įstaigų įstatyme, arba mišrios veiklos finansų kontroliuojančiąją įmonę, kurios buveinė būtų valstybėje narėje, ir šį įstatymą taikyti tokios įmonės vadovaujamoms prižiūrimoms finansų konglomerato įmonėms. Šios priemonės gali būti taikomos, jeigu joms pritaria koordinatorius, pasikonsultavęs su kitomis kompetentingomis institucijomis.
+3. Lietuvos Respublikos priežiūros institucija turi teisę taikyti priemones, užtikrinančias tinkamą papildomą prižiūrimų finansų konglomerato įmonių priežiūrą, įskaitant teisę pareikalauti įsteigti finansų kontroliuojančiąją bendrovę, kaip ši sąvoka apibrėžiama Finansų įstaigų įstatyme, investicinę kontroliuojančiąją bendrovę arba mišrios veiklos finansų kontroliuojančiąją įmonę, kurios buveinė būtų valstybėje narėje, ir šį įstatymą taikyti tokios įmonės vadovaujamoms prižiūrimoms finansų konglomerato įmonėms. Šios priemonės gali būti taikomos, jeigu joms pritaria koordinatorius, pasikonsultavęs su kitomis kompetentingomis institucijomis.
+Straipsnio dalies pakeitimai:
+[Nr. XV-851](../../pakeitimai/2026/XV-851.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06960
 
 4. Lietuvos Respublikos priežiūros institucija užtikrina, kad šio straipsnio 3 dalyje nurodytos priemonės padės pasiekti papildomos priežiūros tikslus, ir apie šias priemones praneša kitoms priežiūros institucijoms, Europos bankininkystės institucijai ir Europos Komisijai.
 Straipsnio dalies pakeitimai:
@@ -600,9 +607,10 @@ priedas
 
 ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
-1. 2002 m. gruodžio 16 d. Europos Parlamento ir Tarybos direktyva 2002/87/EB dėl finansiniam konglomeratui priklausančių kredito įstaigų, draudimo įmonių ir investicinių firmų papildomos priežiūros ir iš dalies keičianti Tarybos direktyvas 73/239/EEB, 79/267/EEB, 92/49/EEB, 92/96/EEB, 93/6/EEB ir 93/22/EEB bei Europos Parlamento ir Tarybos direktyvas 98/78/EB bei 2000/12/EB, su paskutiniais pakeitimais, padarytais 2019 m. lapkričio 27 d. Europos Parlamento ir Tarybos direktyva (ES) 2019/2034.
+1. 2002 m. gruodžio 16 d. Europos Parlamento ir Tarybos direktyva 2002/87/EB dėl finansiniam konglomeratui priklausančių kredito įstaigų, draudimo įmonių ir investicinių firmų papildomos priežiūros ir iš dalies keičianti Tarybos direktyvas 73/239/EEB, 79/267/EEB, 92/49/EEB, 92/96/EEB, 93/6/EEB ir 93/22/EEB bei Europos Parlamento ir Tarybos direktyvas 98/78/EB bei 2000/12/EB su paskutiniais pakeitimais, padarytais 2023 m. gruodžio 13 d. Europos Parlamento ir Tarybos direktyva (ES) 2023/2864.
 Punkto pakeitimai:
 [Nr. XIV-830](../../pakeitimai/2021/XIV-830.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27722
+[Nr. XV-851](../../pakeitimai/2026/XV-851.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06960
 
 2. 2013 m. birželio 26 d. Europos Parlamento ir Tarybos direktyva 2013/36/ES dėl galimybės verstis kredito įstaigų veikla ir dėl riziką ribojančios kredito įstaigų ir investicinių įmonių priežiūros, kuria iš dalies keičiama Direktyva 2002/87/EB ir panaikinamos direktyvos 2006/48/EB bei 2006/49/EB, su paskutiniais pakeitimais, padarytais 2019 m. gegužės 20 d. Europos Parlamento ir Tarybos direktyva (ES) 2019/878.
 
@@ -650,3 +658,8 @@ Lietuvos Respublikos įmonių, priklausančių finansų konglomeratui, papildomo
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2716](../../pakeitimai/2024/XIV-2716.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11239
 Lietuvos Respublikos įmonių, priklausančių finansų konglomeratui, papildomos priežiūros įstatymo Nr. IX-2387 12-1 ir 12-2 straipsnių pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-851](../../pakeitimai/2026/XV-851.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06960
+Lietuvos Respublikos įmonių, priklausančių finansų konglomeratui, papildomos priežiūros įstatymo Nr. IX-2387 2, 10, 12, 19 straipsnių ir priedo pakeitimo įstatymas
