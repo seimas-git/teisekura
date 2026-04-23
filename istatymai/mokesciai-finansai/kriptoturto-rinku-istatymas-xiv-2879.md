@@ -451,6 +451,10 @@ priedas
 
 2. 2023 m. gegužės 31 d. Europos Parlamento ir Tarybos reglamentas (ES) 2023/1114 dėl kriptoturto rinkų, kuriuo iš dalies keičiami reglamentai (ES) Nr. 1093/2010 bei (ES) Nr. 1095/2010 ir direktyvos 2013/36/ES bei (ES) 2019/1937, su pakeitimais, padarytais 2023 m. gruodžio 13 d. Europos Parlamento ir Tarybos reglamentu (ES) 2023/2869.
 
+3. 2024 m. lapkričio 27 d. Europos Parlamento ir Tarybos reglamentas (ES) 2024/3005 dėl reitingavimo pagal aplinkos, socialinius ir valdymo (ASV) kriterijus veiklos skaidrumo ir sąžiningumo, kuriuo iš dalies keičiami reglamentai (ES) 2019/2088 ir (ES) 2023/2859.
+Papildyta punktu:
+[Nr. XV-856](../../pakeitimai/2026/XV-856.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06965
+
 ____________________
 
 Priedo pakeitimai:
@@ -467,3 +471,8 @@ Lietuvos Respublikos kriptoturto rinkų įstatymo Nr. XIV-2879 22 straipsnio pak
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-308](../../pakeitimai/2025/XV-308.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11977
 Lietuvos Respublikos kriptoturto rinkų įstatymo Nr. XIV-2879 3, 10, 12, 13, 14, 15 straipsnių ir priedo pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-856](../../pakeitimai/2026/XV-856.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06965
+Lietuvos Respublikos kriptoturto rinkų įstatymo Nr. XIV-2879 6, 13 straipsnių, IV skyriaus pavadinimo ir priedo pakeitimo įstatymas
