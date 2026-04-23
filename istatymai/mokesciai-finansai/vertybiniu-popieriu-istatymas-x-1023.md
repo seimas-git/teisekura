@@ -29,13 +29,19 @@ BENDROSIOS NUOSTATOS
 
 5. Bendrovė, dėl kurios akcijų teiktinas oficialus siūlymas, – bendrovė, kurios vertybiniai popieriai turi būti oficialaus siūlymo objektas.
 
-6. Centrinė reglamentuojamos informacijos bazė – duomenų bazė, kurioje kaupiama ir saugoma reglamentuojama informacija.
+6. Centrinė reglamentuojamos informacijos bazė – duomenų bazė, kurioje kaupiama ir saugoma reglamentuojama informacija ir informacija, kuri teikiama į šią duomenų bazę siekiant ją perduoti Europos bendram prieigos punktui.
+Straipsnio dalies pakeitimai:
+[Nr. XV-844](../../pakeitimai/2026/XV-844.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06953
 
 7. Daugiabalsiai vertybiniai popieriai – prie atskiros klasės priskiriami vertybiniai popieriai, kurių kiekvienas suteikia daugiau kaip vieną balsą.
 
 8. Depozitoriumo išduotas akcijų pakvitavimas – depozitoriumo išduotas vertybinis popierius, patvirtinantis jo turėtojo teisę iš vertybinių popierių emitento gauti pajamų, kurių dydis priklauso nuo šio emitento pajamų iš kito emitento akcijų, ir teisę pakeisti tą vertybinį popierių į emitento akcijas.
 
 9. Elektroninės priemonės – elektroninė įranga duomenims apdoroti (įskaitant skaitmeninį glaudinimą), jiems laikyti ir perduoti laidinėmis, radijo, optinėmis ar kitomis elektromagnetinėmis priemonėmis.
+
+91. Europos bendras prieigos punktas – 2023 m. gruodžio 13 d. Europos Parlamento ir Tarybos reglamentu (ES) 2023/2859, kuriuo sukuriamas Europos bendras prieigos punktas, užtikrinantis centralizuotą prieigą prie viešai skelbiamos informacijos, kuri yra aktuali finansinių paslaugų, kapitalo rinkų ir tvarumo srityse, sukurtas prieigos punktas, kurį diegia ir valdo Europos vertybinių popierių ir rinkų institucija.
+Papildyta straipsnio dalimi:
+[Nr. XV-844](../../pakeitimai/2026/XV-844.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06953
 
 10. Europos vertybinių popierių ir rinkų institucija – 2010 m. lapkričio 24 d. Europos Parlamento ir Tarybos reglamentu (ES) Nr. 1095/2010, kuriuo įsteigiama Europos priežiūros institucija (Europos vertybinių popierių ir rinkų institucija) ir iš dalies keičiamas Sprendimas Nr. 716/2009/EB bei panaikinamas Komisijos sprendimas 2009/77/EB, su visais pakeitimais įsteigta institucija.
 Straipsnio dalies pakeitimai:
@@ -103,9 +109,10 @@ Straipsnio dalies pakeitimai:
 
 30. Prospektas – Reglamente (ES) 2017/1129 nustatyto turinio dokumentas.
 
-31. Reglamentuojama informacija – informacija, kurią vertybinių popierių emitentas, siūlytojas ar asmuo, kuris kreipiasi dėl vertybinių popierių įtraukimo į prekybą reguliuojamoje rinkoje be emitento sutikimo, privalo teikti pagal šio įstatymo 11–15, 17, 18, 19 ir 22 straipsnius ir Reglamento (ES) 2023/2631 10 straipsnio 1 dalies a punktą, ir viešai neatskleista informacija, apibrėžta Reglamente (ES) Nr. 596/2014.
+31. Reglamentuojama informacija – informacija, kurią vertybinių popierių emitentas, siūlytojas ar asmuo, kuris kreipiasi dėl vertybinių popierių įtraukimo į prekybą reguliuojamoje rinkoje be emitento sutikimo, privalo teikti pagal šio įstatymo 11–15, 17, 18, 19 ir 22 straipsnius, Reglamento (ES) 2023/2631 10 straipsnio 1 dalies a punktą ir Reglamento (ES) Nr. 596/2014 17 straipsnio 1 dalį, 19 straipsnio 3 dalį.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-3078](../../pakeitimai/2024/XIV-3078.md), 2024-11-07, paskelbta TAR 2024-11-14, i. k. 2024-19833
+[Nr. XV-844](../../pakeitimai/2026/XV-844.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06953
 
 32. Savanoriškas oficialus siūlymas – asmens nuožiūra ir jo nustatytomis sąlygomis vertybinių popierių savininkams teikiamas viešas siūlymas supirkti visus balsavimo teisę suteikiančius bendrovės, dėl kurios akcijų teikiamas oficialus siūlymas, išleistus vertybinius popierius ar jų dalį ir (arba) vertybinius popierius, patvirtinančius teisę įsigyti balsavimo teisę suteikiančius vertybinius popierius.
 
@@ -486,19 +493,24 @@ Straipsnio pakeitimai:
 [Nr. XIV-832](../../pakeitimai/2021/XIV-832.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27724
 [Nr. XIV-2813](../../pakeitimai/2024/XIV-2813.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12136
 
-23 straipsnis. Reglamentuojamos informacijos skelbimas ir saugojimas
+23 straipsnis. Reglamentuojamos informacijos skelbimas, saugojimas ir perdavimas Europos bendram prieigos punktui
 
-1. Emitentas arba asmuo, kuris kreipėsi dėl vertybinių popierių įtraukimo į prekybą reguliuojamoje rinkoje be emitento sutikimo, privalo šio įstatymo nustatytais terminais ir priežiūros institucijos nustatyta tvarka paskelbti ir pateikti priežiūros institucijai reglamentuojamą informaciją. Viešai neatskleista informacija atskleidžiama nedelsiant Reglamento (ES) Nr. 596/2014, šio įstatymo ir priežiūros institucijos nustatyta tvarka.
+1. Emitentas arba asmuo, kuris kreipiasi dėl vertybinių popierių įtraukimo į prekybą reguliuojamoje rinkoje be emitento sutikimo, privalo šio įstatymo ir priežiūros institucijos nustatyta tvarka paskelbti ir pateikti priežiūros institucijai reglamentuojamą informaciją. Viešai neatskleista informacija atskleidžiama nedelsiant Reglamento (ES) Nr. 596/2014, šio įstatymo ir priežiūros institucijos nustatyta tvarka.
 
-2. Emitentas, kurio vertybiniais popieriais leista prekiauti reguliuojamoje rinkoje vienoje ar keliose valstybėse narėse, arba asmuo, kuris kreipėsi dėl vertybinių popierių įtraukimo į prekybą reguliuojamoje rinkoje be emitento sutikimo, reglamentuojamą informaciją privalo paskelbti pasirinkdamas tokias informacijos skleidimo priemones, kurios užtikrintų, kad informacija būtų prieinama investuotojams Lietuvos Respublikoje ir visose kitose valstybėse narėse.
+2. Emitentas, kurio vertybiniais popieriais leista prekiauti reguliuojamoje rinkoje vienoje ar keliose valstybėse narėse, arba asmuo, kuris kreipiasi dėl vertybinių popierių įtraukimo į prekybą reguliuojamoje rinkoje be emitento sutikimo, reglamentuojamą informaciją privalo paskelbti pasirinkdamas tokias informacijos skleidimo priemones, kurios užtikrina, kad informacija būtų prieinama investuotojams Lietuvos Respublikoje ir visose kitose valstybėse narėse.
 
-3. Laikydamasis informacijos skelbimo reikalavimų, emitentas arba asmuo, kuris kreipėsi dėl vertybinių popierių įtraukimo į prekybą reguliuojamoje rinkoje be emitento sutikimo, reglamentuojamą informaciją privalo paskelbti pats arba per viešosios informacijos skleidėją ar reguliuojamos rinkos operatorių.
+3. Laikydamasis šiame įstatyme ir priežiūros institucijos nustatytų informacijos atskleidimo reikalavimų, emitentas arba asmuo, kuris kreipiasi dėl vertybinių popierių įtraukimo į prekybą reguliuojamoje rinkoje be emitento sutikimo, reglamentuojamą informaciją privalo paskelbti pats arba per viešosios informacijos skleidėją ar reguliuojamos rinkos operatorių.
 
-4. Kai emitento vertybiniai popieriai įtraukti į prekybą Lietuvos Respublikos reguliuojamoje rinkoje, emitentas arba asmuo, kuris kreipėsi dėl vertybinių popierių įtraukimo į prekybą reguliuojamoje rinkoje be emitento sutikimo, paskelbęs reglamentuojamą informaciją, turi ją iš karto įdėti į Centrinę reglamentuojamos informacijos bazę. Šio įstatymo 11 straipsnio 1 dalyje, 14 straipsnio 1 dalyje ir 22 straipsnyje nustatyta reglamentuojama informacija turi būti saugoma Centrinėje reglamentuojamos informacijos bazėje ne trumpiau kaip 10 metų.
+4. Kai emitento vertybiniai popieriai įtraukti į prekybą Lietuvos Respublikos reguliuojamoje rinkoje, emitentas arba asmuo, kuris kreipiasi dėl vertybinių popierių įtraukimo į prekybą reguliuojamoje rinkoje be emitento sutikimo, paskelbęs reglamentuojamą informaciją, turi ją iš karto įkelti į Centrinę reglamentuojamos informacijos bazę.
 
-5. Reguliuojamos rinkos operatorius užtikrina, kad Centrinė reglamentuojamos informacijos bazė atitiktų saugos, informacijos šaltinio tikrumo, laiko įrašymo ir galutiniams vartotojams patogios prieigos kokybės standartus, nediskriminacinę, neatlygintiną ir greitą prieigą prie saugomos informacijos ir prieigą prie saugomos informacijos per Europos vertybinių popierių ir rinkų institucijos sukurtą Europos elektroninės prieigos punktą. Šiuo tikslu reguliuojamos rinkos operatorius, suderinęs su priežiūros institucija išsamią informacijos teikimo, saugojimo ir naudojimo tvarką, ją nustato ir užtikrina, kad šios tvarkos būtų laikomasi. Informacijos skelbimo ir saugojimo priežiūrą atlieka priežiūros institucija. Tvarka pripažįstama suderinta priežiūros institucijos sprendimu.
+5. Reguliuojamos rinkos operatorius užtikrina, kad Centrinė reglamentuojamos informacijos bazė atitiktų saugos, informacijos šaltinio tikrumo, laiko įrašymo ir galutiniams vartotojams patogios prieigos kokybės standartus, nediskriminacinę, neatlygintiną ir greitą prieigą prie saugomos informacijos. Šiuo tikslu reguliuojamos rinkos operatorius, suderinęs su priežiūros institucija, nustato informacijos teikimo, saugojimo ir naudojimo tvarką ir užtikrina, kad šios tvarkos būtų laikomasi. Informacijos skelbimo ir saugojimo priežiūrą atlieka priežiūros institucija.
 
-6. Priežiūros institucija išsamiai apibrėžia reglamentuojamos informacijos paskelbimo ir pateikimo priežiūros institucijai tvarką.
+6. Reguliuojamos rinkos operatorius užtikrina, kad emitentų arba asmenų, kurie kreipiasi dėl vertybinių popierių įtraukimo į prekybą reguliuojamoje rinkoje be emitento sutikimo, į Centrinę reglamentuojamos informacijos bazę pateikta reglamentuojama informacija būtų prieinama Europos bendrame prieigos punkte.
+
+7. Priežiūros institucija nustato Europos bendrame prieigos punkte prieinamai informacijai taikomus reikalavimus.
+
+Straipsnio pakeitimai:
+[Nr. XV-844](../../pakeitimai/2026/XV-844.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06953
 
 IV SKYRIUS
 OFICIALUS SIŪLYMAS
