@@ -174,7 +174,11 @@ II SKYRIUS
 
 16) kaupia, tvarko ir saugo gręžinių kerną;
 
-17) nustato gręžinių kerno teikimo, tvarkymo ir naudojimo tvarką.
+17) nustato gręžinių kerno teikimo, tvarkymo ir naudojimo tvarką;
+
+18) nustato Lietuvos geologijos tarnybos teikiamų mokamų paslaugų kainas.
+Papildyta straipsnio punktu:
+[Nr. XV-863](../../pakeitimai/2026/XV-863.md), 2026-04-23, paskelbta TAR 2026-05-05, i. k. 2026-07583
 
 5 straipsnis. Savivaldybės mero ar jo įgalioto savivaldybės administracijos direktoriaus kompetencija žemės gelmių naudojimo ir apsaugos srityje
 
@@ -868,3 +872,8 @@ Lietuvos Respublikos žemės gelmių įstatymo Nr. I-1034 23 straipsnio pakeitim
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2040](../../pakeitimai/2023/XIV-1955.md), 2023-06-08, paskelbta TAR 2023-06-22, i. k. 2023-12402
 Lietuvos Respublikos žemės gelmių įstatymo Nr. I-1034 5 ir 11 straipsnių pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-863](../../pakeitimai/2026/XV-863.md), 2026-04-23, paskelbta TAR 2026-05-05, i. k. 2026-07583
+Lietuvos Respublikos žemės gelmių įstatymo Nr. I-1034 4 straipsnio pakeitimo įstatymas
