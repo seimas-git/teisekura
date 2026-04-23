@@ -51,6 +51,10 @@ Straipsnio punkto pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XIII-2252](../../pakeitimai/2019/XIII-2252.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11172
 
+43. Nepažeidžiant šio straipsnio 42 dalies reikalavimų, šio įstatymo 411 straipsnis turto valdytojams, vykdantiems pensijų kaupimo veiklą, papildomai taikomas ta apimtimi, kuria jie valdo tikslinės pensijų fondų dalyvių grupės pensijų fondus, pensijų turto išsaugojimo pensijų fondus ir (arba) papildomo savanoriško pensijų kaupimo fondus, kaip jie suprantami pagal Lietuvos Respublikos papildomo savanoriško pensijų kaupimo įstatymą, ir šių pensijų fondų turtą investuoja į įmonių nuosavybės vertybinius popierius.
+Papildyta straipsnio dalimi:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
+
 5. Šis įstatymas, išskyrus IV skyriuje nustatytus reikalavimus, netaikomas:
 
 1) draudimo įmonėms, taip pat subjektams, turintiems teisę Lietuvos Respublikoje vykdyti perdraudimo ar pakartotinio perdraudimo (retrocesijos) veiklą, kaip numatyta Lietuvos Respublikos draudimo įstatyme;
@@ -539,7 +543,9 @@ Straipsnio dalies naikinimas:
 Straipsnio dalies naikinimas:
 [Nr. XV-298](../../pakeitimai/2025/XV-298.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11967
 
-65. Sisteminę prekybą vykdanti finansų maklerio įmonė – finansų maklerio įmonė, kuri, vykdydama klientų pavedimus už reguliuojamos rinkos, daugiašalės prekybos sistemos ar organizuotos prekybos sistemos ribų, organizuotai, dažnai, sistemingai ir dideliu mastu sudaro sandorius savo sąskaita, tačiau neveikia kaip daugiašalės sistemos operatorius. Dažnumas ir sistemingumas vertinami pagal nebiržinės prekybos sandorių, kuriuos savo sąskaita sudaro finansų maklerio įmonė vykdydama klientų pavedimus dėl finansinės priemonės, skaičių. Didelis mastas vertinamas arba pagal finansų maklerio įmonės vykdomos nebiržinės prekybos mastą, lyginant su visa finansų maklerio įmonės prekyba tam tikra finansine priemone, arba pagal finansų maklerio įmonės vykdomos nebiržinės prekybos mastą, lyginant su prekyba tam tikra finansine priemone visoje Europos Sąjungoje. Sisteminę prekybą vykdančios finansų maklerio įmonės apibrėžtis taikoma tik tada, kai tenkinami dažnumo, sistemingumo ir didelio masto kriterijai arba kai pati finansų maklerio įmonė pasirenka veikti pagal sisteminę prekybą vykdančioms finansų maklerio įmonėms taikomą tvarką.
+65. Sisteminę prekybą vykdanti finansų maklerio įmonė – finansų maklerio įmonė, kuri, vykdydama klientų pavedimus už reguliuojamos rinkos, daugiašalės prekybos sistemos ar organizuotos prekybos sistemos ribų, organizuotai, dažnai ir sistemingai sudaro sandorius savo sąskaita, tačiau neveikia kaip daugiašalės sistemos operatorius arba kuri nusprendžia veikti kaip sisteminę prekybą vykdanti finansų maklerio įmonė.
+Straipsnio dalies pakeitimai:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
 
 66. Sisteminė rizika – finansų sistemos sutrikimo rizika, kuri gali turėti didelių neigiamų pasekmių vienos ar kelių valstybių finansų sistemai ir ekonomikai.
 Straipsnio dalies pakeitimai:
@@ -639,11 +645,12 @@ Straipsnio dalies pakeitimai:
 [Nr. XIII-2974](../../pakeitimai/2020/XIII-2974.md), 2020-05-21, paskelbta TAR 2020-05-29, i. k. 2020-11674
 [Nr. XIV-821](../../pakeitimai/2021/XIV-821.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27710
 
-86. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos finansų įstaigų įstatyme, Lietuvos Respublikos finansinio tvarumo įstatyme, Kolektyvinio investavimo subjektų įstatyme, Alternatyviųjų kolektyvinio investavimo subjektų valdytojų įstatyme, Lietuvos Respublikos atsiskaitymų baigtinumo mokėjimo ir vertybinių popierių atsiskaitymo sistemose įstatyme, Įmonių ir įmonių grupių atskaitomybės įstatyme, Lietuvos Respublikos įmonių, priklausančių finansų konglomeratui, papildomos priežiūros įstatyme, Lietuvos Respublikos finansinės apskaitos įstatyme, 2011 m. spalio 25 d. Europos Parlamento ir Tarybos reglamente (ES) Nr. 1227/2011 dėl didmeninės energijos rinkos vientisumo ir skaidrumo, Reglamente (ES) Nr. 648/2012, Reglamente (ES) Nr. 575/2013, Reglamente (ES) Nr. 596/2014, Reglamente (ES) Nr. 909/2014, Reglamente (ES) Nr. 600/2014, Reglamente (ES) Nr. 2015/2365, Reglamente (ES) Nr. 2016/1011, Reglamente (ES) 2019/2033, Reglamente (ES) 2020/1503 ir Reglamente (ES) 2022/2554.
+86. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos 2011 m. spalio 25 d. Europos Parlamento ir Tarybos reglamente (ES) Nr. 1227/2011 dėl didmeninės energijos rinkos vientisumo ir skaidrumo, Reglamente (ES) Nr. 648/2012, Reglamente (ES) Nr. 575/2013, Reglamente (ES) Nr. 596/2014, Reglamente (ES) Nr. 909/2014, Reglamente (ES) Nr. 600/2014, Reglamente (ES) Nr. 2015/2365, Reglamente (ES) Nr. 2016/1011, Reglamente (ES) 2019/2033, Reglamente (ES) 2020/1503 ir Reglamente (ES) 2022/2554, Alternatyviųjų kolektyvinio investavimo subjektų valdytojų įstatyme, Lietuvos Respublikos atsiskaitymų baigtinumo mokėjimo ir vertybinių popierių atsiskaitymo sistemose įstatyme, Lietuvos Respublikos finansinės apskaitos įstatyme, Lietuvos Respublikos finansinio tvarumo įstatyme, Lietuvos Respublikos finansų įstaigų įstatyme, Įmonių ir įmonių grupių atskaitomybės įstatyme, Lietuvos Respublikos įmonių, priklausančių finansų konglomeratui, papildomos priežiūros įstatyme, Kolektyvinio investavimo subjektų įstatyme, Lietuvos Respublikos pensijų kaupimo įstatyme.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2252](../../pakeitimai/2019/XIII-2252.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11172
 [Nr. XIV-821](../../pakeitimai/2021/XIV-821.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27710
 [Nr. XV-298](../../pakeitimai/2025/XV-298.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11967
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
 
 II SKYRIUS
 INVESTICINIŲ PASLAUGŲ LICENCIJAVIMAS IR ASMENŲ, TEIKIANČIŲ INVESTICINES PASLAUGAS, VEIKLAI KELIAMI REIKALAVIMAI
@@ -1479,39 +1486,48 @@ Straipsnio dalies pakeitimai:
 
 25 straipsnis. Mažų ir vidutinių įmonių augimo rinkos
 
-1. Finansų maklerio įmonė arba rinkos operatorius, administruojantys daugiašalę prekybos sistemą, turi teisę kreiptis su prašymu į priežiūros instituciją, kad daugiašalei prekybos sistemai būtų suteiktas mažų ir vidutinių įmonių augimo rinkos statusas.
+1. Finansų maklerio įmonė arba rinkos operatorius, administruojantys daugiašalę prekybos sistemą, turi teisę kreiptis su prašymu į priežiūros instituciją, kad daugiašalei prekybos sistemai ar jos segmentui būtų suteiktas mažų ir vidutinių įmonių augimo rinkos statusas.
 
-2. Priežiūros institucija gali suteikti daugiašalei prekybos sistemai mažų ir vidutinių įmonių augimo rinkos statusą, jeigu priežiūros institucija gauna šio straipsnio 1 dalyje nurodytą prašymą ir yra įsitikinusi, kad daugiašalė prekybos sistema laikosi šio straipsnio 3 dalyje nustatytų reikalavimų.
+2. Priežiūros institucija gali suteikti daugiašalei prekybos sistemai ar jos segmentui mažų ir vidutinių įmonių augimo rinkos statusą, jeigu ši priežiūros institucija gauna šio straipsnio 1 dalyje nurodytą prašymą ir yra įsitikinusi, kad daugiašalė prekybos sistema arba jos segmentas atitinka šio straipsnio 3 ar 4 dalyje nustatytus reikalavimus.
 
-3. Daugiašalėje prekybos sistemoje turi būti patvirtintos ir taikomos veiksmingos taisyklės, sistemos ir procedūros, kuriomis užtikrinamas šių reikalavimų laikymasis:
+3. Daugiašalėje prekybos sistemoje turi būti patvirtintos ir taikomos veiksmingos taisyklės, sistemos ir procedūros, kuriomis užtikrinamas laikymasis šių reikalavimų:
 
-1) ne mažiau kaip 50 procentų emitentų, kurių finansinės priemonės yra įtrauktos į prekybą daugiašalėje prekybos sistemoje, yra mažos ir vidutinės įmonės tiek tuo metu, kai daugiašalei prekybos sistemai suteikiamas mažų ir vidutinių įmonių augimo rinkos statusas, tiek ir visais paskesniais kalendoriniais metais;
+1) ne mažiau kaip 50 procentų emitentų, kurių finansinės priemonės įtrauktos į prekybą daugiašalėje prekybos sistemoje, yra mažos ir vidutinės įmonės tiek tuo metu, kai daugiašalei prekybos sistemai suteikiamas mažų ir vidutinių įmonių augimo rinkos statusas, tiek ir visais paskesniais kalendoriniais metais;
 
-2) nustatyti atitinkami kriterijai, kuriais remiantis suteikiamas leidimas pirminiam ir paskesniam emitentų finansinių priemonių įtraukimui į prekybą šioje rinkoje;
+2) nustatyti atitinkami kriterijai, kuriais remiantis suteikiamas leidimas pirmą kartą ir vėliau įtraukti emitentų finansines priemones į prekybą daugiašalėje prekybos sistemoje;
 
-3) vykdant pirminį finansinių priemonių įtraukimą į prekybą rinkoje, apie šias finansines priemones paskelbiama pakankamai informacijos, kad investuotojai galėtų priimti pagrįstą investicinį sprendimą dėl investavimo į finansines priemones, – turi būti skelbiamas atitinkamas leidimo prekiauti dokumentas arba prospektas, jeigu taikomi Vertybinių popierių įstatymo ir (arba) Reglamento (ES) 2017/1129 nustatyti reikalavimai, keliami viešajam siūlymui, kai finansinė priemonė pirmą kartą įtraukiama į prekybą daugiašalėje prekybos sistemoje;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-2358](../../pakeitimai/2019/XIII-2358.md), 2019-07-16, paskelbta TAR 2019-07-19, i. k. 2019-11980
+3) pirmą kartą įtraukiant emitentų finansines priemones į prekybą rinkoje, apie šias finansines priemones paskelbiama pakankamai informacijos, kad investuotojai galėtų priimti pagrįstą investicinį sprendimą dėl investavimo į šias finansines priemones, – turi būti skelbiamas atitinkamas leidimo prekiauti dokumentas arba prospektas, jeigu taikomi Vertybinių popierių įstatymo ir (arba) Reglamento (ES) 2017/1129 nustatyti reikalavimai, keliami viešajam siūlymui, kai finansinė priemonė pirmą kartą įtraukiama į prekybą daugiašalėje prekybos sistemoje;
 
-4) emitentas periodiškai pats atskleidžia arba jo vardu tinkamai periodiškai atskleidžiama informacija, tokia kaip rengiamos audituotos metinės ataskaitos ir kita šio įstatymo numatyta viešai skelbti informacija;
+4) emitentas periodiškai pats atskleidžia informaciją, tokią kaip rengiamos audituotos metinės ataskaitos ir kita šio įstatymo numatyta viešai skelbti informacija, arba jo vardu tinkamai periodiškai tokia informacija atskleidžiama;
 
-5) rinkoje veikiantys emitentai, kaip jie apibrėžti Reglamento (ES) Nr. 596/2014 3 straipsnio 1 dalies 21 punkte, vadovaujamas pareigas emitento valdymo organuose einantys asmenys, kaip jie apibrėžti Reglamento (ES) Nr. 596/2014 3 straipsnio 1 dalies 25 punkte, ir su šiais asmenimis glaudžiai susiję asmenys, kaip jie apibrėžti Reglamento (ES) Nr. 596/2014 3 straipsnio 1 dalies 26 punkte, laikosi atitinkamų reikalavimų, kurie jiems taikomi pagal Reglamentą (ES) Nr. 596/2014;
+5) daugiašalėje prekybos sistemoje veikiantys emitentai, kaip jie apibrėžiami Reglamento (ES) Nr. 596/2014 3 straipsnio 1 dalies 21 punkte, vadovaujamas pareigas emitento valdymo organuose einantys asmenys, kaip jie apibrėžiami Reglamento (ES) Nr. 596/2014 3 straipsnio 1 dalies 25 punkte, ir su šiais asmenimis glaudžiai susiję asmenys, kaip jie apibrėžiami Reglamento (ES) Nr. 596/2014 3 straipsnio 1 dalies 26 punkte, atitinka reikalavimus, kurie jiems taikomi pagal Reglamentą (ES) Nr. 596/2014;
 
-6) priežiūrai reikalinga informacija apie rinkoje veikiančius emitentus yra saugoma ir viešai prieinama;
+6) priežiūrai reikalinga informacija apie daugiašalėje prekybos sistemoje veikiančius emitentus yra saugoma ir viešai prieinama;
 
-7) taikomos veiksmingos sistemos ir kontrolės priemonės, kuriomis siekiama nustatyti piktnaudžiavimo rinka atvejus ir užkirsti jiems kelią toje rinkoje, kaip to reikalaujama Reglamente (ES) Nr. 596/2014.
+7) taikomos veiksmingos sistemos ir kontrolės priemonės, kurios padėtų nustatyti piktnaudžiavimo rinka atvejus ir užkirsti jiems kelią toje rinkoje, kaip to reikalaujama Reglamente (ES) Nr. 596/2014.
 
-4. Šio straipsnio 3 dalyje nustatytų reikalavimų taikymas nedaro įtakos finansų maklerio įmonės ar rinkos operatoriaus, administruojančių daugiašalę prekybos sistemą, pareigai laikytis kitų šiame įstatyme nustatytų reikalavimų, susijusių su daugiašalės prekybos sistemos veikimu. Finansų maklerio įmonė arba rinkos operatorius, administruojantys daugiašalę prekybos sistemą, gali nustatyti papildomus reikalavimus, negu nurodyti šio straipsnio 3 dalyje.
+4. Daugiašalės prekybos sistemos segmente turi būti patvirtintos ir taikomos taisyklės, sistemos ir procedūros, kuriomis užtikrinamas laikymasis šių sąlygų:
 
-5. Priežiūros institucija gali panaikinti daugiašalei prekybos sistemai suteiktą mažų ir vidutinių įmonių augimo rinkos statusą bet kuriuo iš šių atvejų:
+1) daugiašalės prekybos sistemos segmentas yra atskirtas nuo kitų rinkos segmentų, kuriuos valdo finansų maklerio įmonė arba rinkos operatorius, administruojantys daugiašalę prekybos sistemą, ir toks atskyrimas matyti, inter alia, iš skirtingų pavadinimų, skirtingų taisyklių sąvadų, skirtingų rinkodaros strategijų ir skirtingo viešinimo, taip pat iš segmentui priskirto specialaus rinkos identifikavimo kodo;
+
+2) sudaryti sandoriai yra atskirti nuo kitos rinkos veiklos kituose daugiašalės prekybos sistemos segmentuose;
+
+3) priežiūros institucijos prašymu finansų maklerio įmonė arba rinkos operatorius, administruojantys daugiašalę prekybos sistemą, pateikia priemonių, įtrauktų į daugiašalės prekybos sistemos segmentą, sąrašą ir priežiūros institucijos prašomą informaciją apie šio segmento veikimą.
+
+5. Atitiktis šio straipsnio 3 ir 4 dalyse nustatytiems reikalavimams nedaro įtakos finansų maklerio įmonės ar rinkos operatoriaus, administruojančių daugiašalę prekybos sistemą, pareigai laikytis kitų šiame įstatyme nustatytų reikalavimų, susijusių su daugiašalės prekybos sistemos ar jos segmento veikimu. Finansų maklerio įmonė arba rinkos operatorius, administruojantys daugiašalę prekybos sistemą, gali nustatyti papildomų sąlygų, negu nurodyta šio straipsnio 8 dalyje.
+
+6. Priežiūros institucija panaikina daugiašalei prekybos sistemai ar jos segmentui suteiktą mažų ir vidutinių įmonių augimo rinkos statusą bet kuriuo iš šių atvejų:
 
 1) kai finansų maklerio įmonė arba rinkos operatorius, administruojantys mažų ir vidutinių įmonių augimo rinką, kreipiasi dėl šio statuso panaikinimo;
 
-2) kai daugiašalė prekybos sistema nebeatitinka šio straipsnio 3 dalyje nustatytų reikalavimų.
+2) kai daugiašalė prekybos sistema arba jos segmentas nebeatitinka šio straipsnio 3 ar 4 dalyje nustatytų reikalavimų.
 
-6. Priežiūros institucija, šiame straipsnyje nustatyta tvarka suteikusi daugiašalei prekybos sistemai mažų ir vidutinių įmonių augimo rinkos statusą arba šį statusą panaikinusi, apie atitinkamą sprendimą nedelsdama praneša Europos vertybinių popierių ir rinkų institucijai.
+7. Priežiūros institucija, šiame straipsnyje nustatyta tvarka suteikusi daugiašalei prekybos sistemai ar jos segmentui mažų ir vidutinių įmonių augimo rinkos statusą arba šį statusą panaikinusi, apie atitinkamą sprendimą nedelsdama praneša Europos vertybinių popierių ir rinkų institucijai.
 
-7. Jeigu emitento finansinė priemonė įtraukta į prekybą vienoje mažų ir vidutinių įmonių augimo rinkoje, šia finansine priemone galima prekiauti kitoje mažų ir vidutinių įmonių augimo rinkoje tik tada, kai apie tai informuojamas emitentas ir jis nepareiškia prieštaravimų. Šiuo atveju emitentui netaikomos toje kitoje mažų ir vidutinių įmonių augimo rinkoje taikomos pareigos, susijusios su įmonių valdymo reikalavimais arba su pirminiu, vėlesniu ar ad hoc informacijos apie emitentą ir jo išleistas finansines priemones atskleidimu.
+8. Jeigu emitento finansinė priemonė įtraukta į prekybą vienoje mažų ir vidutinių įmonių augimo rinkoje, šia finansine priemone galima prekiauti kitoje mažų ir vidutinių įmonių augimo rinkoje tik tada, kai apie tai informuojamas emitentas ir jis nepareiškia prieštaravimų. Jeigu kita prekybos vieta yra kita mažų ir vidutinių įmonių augimo rinka ar jos segmentas, emitentui netaikomos jokios pareigos, susijusios su įmonių valdymu arba su pirminiu, vėlesniu ar ad hoc informacijos apie tą kitą mažų ir vidutinių įmonių augimo rinką atskleidimu. Jeigu kita prekybos vieta nėra mažų ir vidutinių įmonių augimo rinka, emitentas informuojamas apie visas jam taikomas pareigas, susijusias su įmonių valdymu arba pirminiu, vėlesniu ar ad hoc informacijos apie kitą prekybos vietą atskleidimu.
+
+Straipsnio pakeitimai:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
 
 TREČIASIS SKIRSNIS
 FINANSŲ MAKLERIO ĮMONIŲ VEIKLAI KELIAMI REIKALAVIMAI
@@ -1637,22 +1653,48 @@ c) subjektai, su kuriais finansų maklerio įmonę sieja sutartiniai, teisiniai 
 
 14. Šio straipsnio 12 dalies nuostatos netaikomos mokėjimams arba naudai, kurie sudaro sąlygas arba yra būtini teikiant investicines paslaugas, įskaitant turto saugojimo, atsiskaitymo už sudarytus sandorius ir biržos mokesčius, su priežiūra susijusias rinkliavas ir teisines išlaidas, jeigu pagal savo pobūdį šie mokėjimai arba nauda negali kelti grėsmės finansų maklerio įmonei sąžiningai, teisingai ir profesionaliai veikti geriausiais kliento interesais.
 
-141. Trečiųjų šalių atliekamas tyrimas finansų maklerio įmonei, teikiančiai klientams portfelio valdymo arba kitas investicines ar papildomas paslaugas, laikomas šio straipsnio 12 dalyje nustatytų reikalavimų įvykdymu, jeigu:
+141. Finansų maklerio įmonės, teikiančios klientams portfelio valdymo arba kitas investicines ar papildomas paslaugas, užsakymu atliekamas tyrimas laikomas šio straipsnio 12 dalyje nustatytų reikalavimų įvykdymu, jeigu tenkinamos visos šios sąlygos:
 
-1) prieš teikiant tyrimo paslaugas finansų maklerio įmonė ir tyrimo paslaugų teikėjas susitaria, kuri bendrų mokesčių ar bendro mokėjimo už pavedimų vykdymo paslaugas ir tyrimus dalis mokama už tyrimus, ir
+1) finansų maklerio įmonė ir vykdymo paslaugas teikianti bei tyrimus atliekanti trečioji šalis yra sudariusios susitarimą, kuriuo nustatoma atlygio apskaičiavimo metodika, įskaitant tai, kaip nustatant bendrus mokėjimus už investicines paslaugas paprastai atsižvelgiama į bendras tyrimų išlaidas;
 
-2) finansų maklerio įmonė informuoja savo klientus apie tyrimų paslaugas teikiančioms trečiosioms šalims atliktus bendrus mokėjimus už pavedimų vykdymo paslaugas ir tyrimus, ir
+2) finansų maklerio įmonė savo klientus informuoja apie savo sprendimą, ar už vykdymo paslaugas ir tyrimus mokama bendrai, ar atskirai, pateikia jiems informaciją apie mokėjimus už vykdymo paslaugas ir tyrimus, įskaitant informaciją, kuri gali būti teikiama atsižvelgiant į įmonės pasirinktą mokėjimo metodą, ir, kai aktualu, informaciją apie tai, kaip finansų maklerio įmonė, taikydama bendro mokėjimo už vykdymo paslaugas ir tyrimus metodą, užkerta kelią interesų konfliktams arba juos valdo pagal šio įstatymo 28 straipsnį;
 
-3) tyrimai, už kuriuos mokami bendri mokesčiai ar atliekamas bendras mokėjimas, susiję tik su tais emitentais, kurių rinkos kapitalizacija, išreikšta kotiravimo verte, per pastaruosius 3 kalendorinius metus iki tyrimo atlikimo dienos metų pabaigoje, kai jie yra ar buvo įtraukti į biržos sąrašus, arba nuosavo kapitalo vertė tais finansiniais metais, kai jie nėra ar nebuvo įtraukti į biržos sąrašus, nesiekė 1 milijardo eurų.
-Straipsnio punkto pakeitimai:
-[Nr. XIV-2888](../../pakeitimai/2024/XIV-2715.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13497
+3) finansų maklerio įmonė kasmet įvertina naudojamų tyrimų kokybę, tinkamumą juos naudoti ir jų vertę, taip pat naudojamų tyrimų naudą siekdama priimti geresnius investavimo sprendimus;
 
+4) finansų maklerio įmonei nusprendus už vykdymo paslaugas ir tyrimus mokėti atskirai, trečiųjų šalių tyrimų paslaugos finansų maklerio įmonei teikiamos mainais arba už tiesioginius mokėjimus, kuriuos finansų maklerio įmonė atlieka iš savo nuosavų išteklių, arba už mokėjimus iš finansų maklerio įmonės kontroliuojamos atskiros mokėjimo už tyrimus sąskaitos.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
+
+142. Šio straipsnio 141 dalyje nurodytas tyrimas suprantamas kaip tyrimas, apimantis tyrimo medžiagos parengimą arba paslaugų, susijusių su viena ar keliomis finansinėmis priemonėmis ar kitu turtu arba finansinių priemonių emitentais ar galimais emitentais, teikimą arba apimantis tyrimo medžiagos parengimą arba paslaugų, glaudžiai susijusių su tam tikru sektoriumi ar rinka, teikimą ir padedantis susidaryti nuomonę apie to sektoriaus ar rinkos finansines priemones, turtą ar emitentus. Medžiagos parengimas arba paslaugų, kuriomis tiesiogiai arba netiesiogiai rekomenduojama arba siūloma investavimo strategija ir teikiama pagrįsta nuomonė apie esamą ar būsimą finansinių priemonių ar turto vertę ar kainą arba kitais būdais teikiama analizė bei pradinės įžvalgos ir daromos išvados, grindžiamos nauja ar esama informacija, kuri galėtų būti naudojama pasirenkant investavimo strategiją ir būti aktuali, taip pat galėtų padidinti finansų maklerio įmonės klientų, kurie už tą tyrimą moka mokestį, vardu priimamų sprendimų vertę, teikimas taip pat suprantamas kaip tyrimas. Su prekyba susiję komentarai ir pagal civilines sutartis suteiktos konsultacijos prekybos klausimais, glaudžiai susiję su finansinių priemonių sandorio vykdymu, nelaikomi tyrimais.
 Papildyta straipsnio dalimi:
 [Nr. XIV-821](../../pakeitimai/2021/XIV-821.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27710
+Straipsnio dalies pakeitimai:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
 
-142. Šio straipsnio 141 dalyje nurodytas tyrimas suprantamas kaip tyrimas, apimantis tyrimo medžiagos parengimą arba paslaugų, susijusių su viena ar keliomis finansinėmis priemonėmis ar kitu turtu arba finansinių priemonių emitentais ar galimais emitentais, teikimą arba apimantis tyrimo medžiagos parengimą arba paslaugų, glaudžiai susijusių su tam tikru sektoriumi ar rinka, teikimą ir padedantis susidaryti nuomonę apie to sektoriaus ar rinkos finansines priemones, turtą ar emitentus. Medžiagos parengimas arba paslaugų, kuriomis tiesiogiai arba netiesiogiai rekomenduojama arba siūloma investavimo strategija ir teikiama pagrįsta nuomonė apie esamą ar būsimą finansinių priemonių ar turto vertę ar kainą arba kitais būdais teikiama analizė bei pradinės įžvalgos ir daromos išvados, grindžiamos nauja ar esama informacija, kuri galėtų būti naudojama pasirenkant investavimo strategiją ir būti aktuali, taip pat galėtų padidinti finansų maklerio įmonės klientų, kurie už tą tyrimą moka mokestį, vardu priimamų sprendimų vertę, teikimas taip pat suprantamas kaip tyrimas.
+143. Kai finansų maklerio įmonė gauna tyrimus iš tyrimų paslaugų teikėjo, kuris neteikia vykdymo paslaugų ir nepriklauso finansinių paslaugų grupei, kuriai priklauso finansų maklerio įmonė, teikianti vykdymo ar tarpininkavimo paslaugas, tokių tyrimų finansų maklerio įmonės užsakymu atlikimas laikomas šio straipsnio 12 dalyje nustatytų reikalavimų įvykdymu. Tokiais atvejais finansų maklerio įmonė laikosi šio straipsnio 141 dalies 3 punkto reikalavimo. Finansų maklerio įmonės registruoja visas jų užsakymu trečiųjų šalių atliktiems tyrimams priskiriamas išlaidas, jeigu tos išlaidos joms yra žinomos. Klientų prašymu tokią informaciją finansų maklerio įmonės privalo teikti kasmet.
 Papildyta straipsnio dalimi:
-[Nr. XIV-821](../../pakeitimai/2021/XIV-821.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27710
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
+
+144. Finansų maklerio įmonės ar trečiųjų šalių atlikti tyrimai, kuriuos naudoja finansų maklerio įmonė, jos esami ar potencialūs klientai arba kurie jiems platinami, neturi būti klaidinantys ir turi būti žymimi kaip tyrimai arba panašaus pobūdžio medžiaga, jeigu tenkinamos visos tyrimams taikomos sąlygos, nustatytos Deleguotajame reglamente (ES) 2017/565.
+Papildyta straipsnio dalimi:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
+
+145. Finansų maklerio įmonė, teikianti portfelio valdymo arba kitas investicines paslaugas ar papildomas paslaugas, užtikrina, kad tyrimai, kuriuos ji platina esamiems ar potencialiems klientams ir kurių išlaidas visiškai ar iš dalies apmoka emitentai, būtų ženklinami kaip emitentų remiami tyrimai tik jeigu jie atliekami laikantis emitentų remiamiems tyrimams taikomo Europos Sąjungos elgesio kodekso, kurį nustato Europos vertybinių popierių ir rinkų institucija, (toliau – ES elgesio kodeksas).
+Papildyta straipsnio dalimi:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
+
+146. Tyrimų, kurie ženklinami kaip emitentų remiami tyrimai, medžiagos pirmame puslapyje aiškiai ir pastebimai nurodoma, kad jie atliekami pagal emitentų remiamiems tyrimams taikomą ES elgesio kodeksą. Bet kokia kita tyrimų medžiaga, kurios išlaidas visiškai ar iš dalies apmokėjo emitentas, bet kuri nebuvo parengta laikantis to emitento remiamiems tyrimams taikomo ES elgesio kodekso, ženklinama kaip rinkodaros pranešimas.
+Papildyta straipsnio dalimi:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
+
+147. Finansų maklerio įmonė, kuri atlieka ar platina emitentų remiamus tyrimus, privalo nustatyti organizacinę tvarką, kuria užtikrinama, kad tokie tyrimai atitiktų emitentų remiamiems tyrimams taikomo ES elgesio kodekso ir šio straipsnio 144, 145 ir 146 dalyse nustatytus reikalavimus.
+Papildyta straipsnio dalimi:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
+
+148. Emitento remiamų tyrimų medžiaga nelaikoma reglamentuojama informacija, kaip tai suprantama Vertybinių popierių įstatyme, o tyrimai nelaikomi investiciniais tyrimais, kaip jie suprantami pagal Deleguotąjį reglamentą (ES) 2017/565, todėl jiems netaikoma tokio pat lygio reglamentavimo patikra, kaip reglamentuojamai informacijai ar investiciniams tyrimams.
+Papildyta straipsnio dalimi:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
 
 15. Finansų maklerio įmonė neturi teisės mokėti atlygio darbuotojams arba vertinti darbuotojų veiklos rezultatų tokiu būdu, kuris trukdo finansų maklerio įmonei veikti geriausiais klientų interesais. Finansų maklerio įmonė neturi teisės nustatyti darbuotojų atlyginimo, siektinų pardavimo tikslų arba kitų priemonių, kurios skatintų įmonės darbuotojus rekomenduoti konkrečią finansinę priemonę neprofesionaliesiems klientams, kai finansų maklerio įmonė turi galimybę pasiūlyti klientui kitą finansinę priemonę, kuri geriau atitiktų kliento poreikius.
 
@@ -1963,6 +2005,10 @@ Straipsnio dalies pakeitimai:
 2. Šio straipsnio 1 dalyje nurodyta informacija turi būti nemokamai prieinama gyvybės draudimo ir profesinių pensijų institucinio investuotojo ar turto valdytojo interneto svetainėje. Jeigu turto valdytojas įgyvendina dalyvavimo politiką, įskaitant balsavimą, gyvybės draudimo ir profesinių pensijų institucinio investuotojo vardu, gyvybės draudimo ir profesinių pensijų institucinis investuotojas pateikia nuorodą, kur turto valdytojas paskelbė tokią balsavimo informaciją.
 
 3. Gyvybės draudimo ir profesinių pensijų instituciniams investuotojams ir turto valdytojams įgyvendinant dalyvavimo politiką, mutatis mutandis taikomos šio įstatymo 28 straipsnio nuostatos, taip pat Alternatyviųjų kolektyvinio investavimo subjektų valdytojų įstatymo 13 straipsnio 1 dalies 6 punkte ir Kolektyvinio investavimo subjektų įstatymo 11 straipsnio 1 dalies 7 punkte išdėstytos interesų konfliktų nustatymo, prevencijos, valdymo ir stebėsenos nuostatos.
+
+4. Turto valdytojai, vykdantys pensijų kaupimo veiklą, dalyvavimo politikos dokumentą rengia dėl įmonių, į kurių nuosavybės vertybinius popierius investuojamas jų valdomų pensijų fondų turtas, ta apimtimi, kuria jie valdo pensijų fondus.
+Papildyta straipsnio dalimi:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
 
 Straipsnio pakeitimai:
 [Nr. XIV-2888](../../pakeitimai/2024/XIV-2715.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13497
@@ -2579,6 +2625,29 @@ PREKYBA REGULIUOJAMOJE RINKOJE. SKAIDRUMO REIKALAVIMAI
 
 7. Perleidžiamieji vertybiniai popieriai, kurie buvo įtraukti į prekybą reguliuojamoje rinkoje, gali būti papildomai įtraukiami į prekybą kitose reguliuojamose rinkose, neatsižvelgiant į tai, ar yra šių vertybinių popierių emitento sutikimas dėl tokio įtraukimo, jeigu laikomasi teisės aktų, nustatančių perleidžiamųjų vertybinių popierių įtraukimo į prekybą reguliuojamoje rinkoje, reikalavimų. Vertybinių popierių emitentas turi būti informuojamas, kad jo išleistais vertybiniais popieriais prekiaujama šioje reguliuojamoje rinkoje. Emitentas neturi pareigos tiesiogiai pateikti reguliuojamai rinkai šio straipsnio 3 ir 4 dalyse nurodytos informacijos, jeigu vertybiniai popieriai buvo įtraukti į prekybą šioje reguliuojamoje rinkoje be jų emitento sutikimo.
 
+8. Rinkos operatorius privalo užtikrinti, kad numatoma bendrovės, kurios akcijas siekiama įtraukti į prekybą reguliuojamoje rinkoje, rinkos kapitalizacija arba, jeigu rinkos kapitalizacijos neįmanoma įvertinti, tos bendrovės paskutinių finansinių metų kapitalas ir rezervai, įskaitant pelną ir nuostolius, būtų ne mažesni kaip 1 milijonas eurų. Šis reikalavimas netaikomas į prekybą reguliuojamoje rinkoje įtraukiant papildomas tos pačios klasės, kurios akcijos jau įtrauktos į prekybą reguliuojamoje rinkoje, akcijas.
+Papildyta straipsnio dalimi:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
+
+9. Rinkos operatorius privalo užtikrinti, kad, įtraukiant akcijas į prekybą reguliuojamoje rinkoje, bent 10 procentų įstatinio kapitalo, kurį sudaro tos klasės akcijos, būtų išplatinta viešai. Kai prašoma įtraukti papildomas tos pačios klasės, kurios akcijos jau įtrauktos į prekybą reguliuojamoje rinkoje, akcijas, rinkos operatorius įvertina, ar pakankamai akcijų yra išplatinta viešai, atsižvelgiant į visas akcijas, o ne tik į papildomas akcijas, kurias siekiama įtraukti į prekybą reguliuojamoje rinkoje.
+Papildyta straipsnio dalimi:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
+
+10. Jei netenkinamas šio straipsnio 9 dalyje nustatytas reikalavimas, rinkos operatorius privalo užtikrinti, kad akcijų įtraukimo į prekybą reguliuojamoje rinkoje metu būtų tenkinama bent viena iš šių sąlygų:
+
+1) pakankamai akcijų išplatinta viešai;
+
+2) akcijų turi pakankamas akcininkų skaičius;
+
+3) viešai išplatintų akcijų rinkos vertė yra pakankama.
+
+Papildyta straipsnio dalimi:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
+
+11. Rinkos operatorius detalizuoja šio straipsnio 10 dalyje nustatytų sąlygų taikymo tvarką.
+Papildyta straipsnio dalimi:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
+
 65 straipsnis. Prekybos finansinėmis priemonėmis sustabdymas ir nutraukimas reguliuojamoje rinkoje
 
 1. Nepažeidžiant šiame įstatyme nustatytos priežiūros institucijos teisės duoti privalomą nurodymą sustabdyti arba nutraukti prekybą finansine priemone, rinkos operatorius turi teisę sustabdyti arba nutraukti prekybą finansine priemone savo administruojamoje reguliuojamoje rinkoje, jeigu finansinė priemonė nebetenkina reguliuojamos rinkos taisyklėse nustatytų reikalavimų, išskyrus atvejus, kai prekybos sustabdymas arba nutraukimas galėtų padaryti didelę žalą investuotojų interesams arba sklandžiam rinkos veikimui.
@@ -2791,28 +2860,28 @@ Straipsnio dalies pakeitimai:
 Straipsnio pakeitimai:
 [Nr. XIV-821](../../pakeitimai/2021/XIV-821.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27710
 
-73 straipsnis. Biržos prekių išvestinių finansinių priemonių pozicijų valdymo kontrolė
+73 straipsnis. Biržos prekių išvestinių finansinių priemonių ir apyvartinių taršos leidimų išvestinių finansinių priemonių pozicijų valdymo kontrolė
 
-1. Finansų maklerio įmonė arba rinkos operatorius, administruojantys prekybos vietą, kurioje prekiaujama biržos prekių išvestinėmis finansinėmis priemonėmis, privalo vykdyti šių biržos prekių išvestinių finansinių priemonių pozicijų valdymo kontrolę.
+1. Finansų maklerio įmonė arba rinkos operatorius, administruojantys prekybos vietą, kurioje prekiaujama biržos prekių išvestinėmis finansinėmis priemonėmis arba apyvartinių taršos leidimų išvestinėmis finansinėmis priemonėmis, privalo vykdyti šių biržos prekių išvestinių finansinių priemonių ir apyvartinių taršos leidimų išvestinių finansinių priemonių pozicijų valdymo kontrolę.
 
-2. Vykdydami šio straipsnio 1 dalyje nurodytą pozicijų valdymo kontrolę, finansų maklerio įmonė arba rinkos operatorius, administruojantys prekybos vietą, kurioje prekiaujama biržos prekių išvestinėmis finansinėmis priemonėmis, turi šias pareigas:
+2. Vykdydami šio straipsnio 1 dalyje nurodytą pozicijų valdymo kontrolę, finansų maklerio įmonė arba rinkos operatorius, administruojantys prekybos vietą, kurioje prekiaujama biržos prekių išvestinėmis finansinėmis priemonėmis arba apyvartinių taršos leidimų išvestinėmis finansinėmis priemonėmis, turi šias pareigas:
 
 1) vykdyti asmenų atvirųjų pozicijų stebėseną;
 
-2) susipažinti su asmenų pateikta informacija, įskaitant visą svarbią informaciją apie pozicijos arba prisiimtos rizikos dydį ir tikslą, informaciją apie naudos gavėjus arba pagrindinius savininkus, jungtinės veiklos susitarimus ir bet kokį turtą ar įsipareigojimus pagrindinėje rinkoje, įskaitant, jeigu tikslinga, biržos prekių išvestinių finansinių priemonių, kurios grindžiamos ta pačia biržos preke ir pasižymi tokiomis pat savybėmis, kitose prekybos vietose ir ekonomiškai lygiaverčių nebiržinės prekybos sandorių, sudarytų per jų narius ir dalyvius, pozicijas;
+2) susipažinti su asmenų pateikta informacija, įskaitant visą svarbią informaciją apie pozicijos arba prisiimtos rizikos dydį ir tikslą, informaciją apie naudos gavėjus arba pagrindinius savininkus, jungtinės veiklos susitarimus ir bet kokį turtą ar įsipareigojimus pagrindinėje rinkoje, įskaitant, jeigu tikslinga, biržos prekių išvestinių finansinių priemonių arba apyvartinių taršos leidimų išvestinių finansinių priemonių, kurios grindžiamos ta pačia biržos preke ir pasižymi tokiomis pat savybėmis, kitose prekybos vietose ir ekonomiškai lygiaverčių nebiržinės prekybos sandorių, sudarytų per jų narius ir dalyvius, pozicijas;
 
 3) reikalauti, kad asmuo laikinai ar visam laikui, atsižvelgdamas į konkretų atvejį, panaikintų arba sumažintų poziciją, o jeigu asmuo nesilaiko reikalavimų, – vienašališkai imtis tinkamų veiksmų, kad pozicija būtų panaikinta arba sumažinta;
 
-4) reikalauti, kad asmuo laikinai atkurtų rinkai likvidumą sutarta kaina ir mastu, aiškiai nurodydamas, kad siekiama sumažinti didelės ar dominuojančios pozicijos rinkoje poveikį.
+4) reikalauti, kad asmuo laikinai atkurtų rinkos likvidumą sutarta kaina ir mastu, aiškiai nurodydamas, kad siekiama sumažinti didelės ar dominuojančios pozicijos rinkoje poveikį.
 
-Straipsnio dalies pakeitimai:
-[Nr. XIV-821](../../pakeitimai/2021/XIV-821.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27710
+3. Biržos prekių išvestinių finansinių priemonių ir apyvartinių taršos leidimų išvestinių finansinių priemonių pozicijų apribojimai, taikomi pagal šio įstatymo 72 straipsnį, ir šiame straipsnyje nurodyta pozicijų valdymo kontrolė privalo būti skaidrūs ir nediskriminaciniai, atsižvelgiant į rinkos dalyvių pobūdį ir sudėtį ir į tai, kiek jie naudojasi galimybe sudaryti sandorius.
 
-3. Biržos prekių išvestinių finansinių priemonių pozicijų apribojimai, taikomi pagal šio įstatymo 72 straipsnį, ir šiame straipsnyje nurodyta pozicijų valdymo kontrolė privalo būti skaidrūs ir nediskriminaciniai, atsižvelgiant į rinkos dalyvių pobūdį ir sudėtį bei į tai, kiek jie naudojasi galimybe sudaryti sandorius.
-
-4. Finansų maklerio įmonė arba rinkos operatorius, valdantis prekybos vietą, pateikia priežiūros institucijai išsamią informaciją apie biržos prekių išvestinių finansinių priemonių pozicijų valdymo kontrolės priemones.
+4. Finansų maklerio įmonė arba rinkos operatorius, valdantis prekybos vietą, pateikia priežiūros institucijai išsamią informaciją apie biržos prekių išvestinių finansinių priemonių arba apyvartinių taršos leidimų išvestinių finansinių priemonių pozicijų valdymo kontrolės priemones.
 
 5. Priežiūros institucija šio straipsnio 4 dalyje nurodytą informaciją kartu su duomenimis apie nustatytus pozicijų apribojimus perduoda Europos vertybinių popierių ir rinkų institucijai.
+
+Straipsnio pakeitimai:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
 
 74 straipsnis. Griežtesni biržos prekių išvestinių finansinių priemonių pozicijų apribojimai
 
@@ -2836,36 +2905,33 @@ Priežiūros institucija taiko šiame įstatyme nustatytas poveikio priemones u�
 
 76 straipsnis. Biržos prekių išvestinių finansinių priemonių pozicijų ataskaitų teikimas pagal pozicijų turėtojų kategorijas
 
-1. Finansų maklerio įmonė arba rinkos operatorius, administruojantys prekybos vietą, kurioje prekiaujama biržos prekių išvestinėmis finansinėmis priemonėmis arba apyvartiniais taršos leidimais ar su apyvartiniais taršos leidimais susietomis išvestinėmis finansinėmis priemonėmis, privalo:
+1. Finansų maklerio įmonė arba rinkos operatorius, administruojantys prekybos vietą, kurioje prekiaujama biržos prekių išvestinėmis finansinėmis priemonėmis arba apyvartinių taršos leidimų išvestinėmis finansinėmis priemonėmis, privalo:
 
-1) kas savaitę viešai skelbti ataskaitą, kurioje nurodomos agreguotos pozicijos, tenkančios skirtingų kategorijų asmenims, jų prekybos vietoje prekiaujantiems įvairiomis biržos prekių išvestinėmis finansinėmis priemonėmis arba apyvartiniais taršos leidimais ar su apyvartiniais taršos leidimais susietomis išvestinėmis finansinėmis priemonėmis, taip pat nurodomas ilgųjų ir trumpųjų pozicijų skaičius pagal pozicijų turėtojų kategorijas, jų pokyčius po ankstesnės ataskaitos, kiekvienos pozicijų turėtojų kategorijos bendro atvirųjų pozicijų skaičiaus procentinė dalis ir kiekvienos kategorijos pozicijų turėtojų skaičius pagal kategorijas, nustatytas šio straipsnio 6 dalyje;
+1) kai prekybos vietose prekiaujama pasirinkimo sandoriais, viešai skelbti 2 savaitines ataskaitas, iš kurių viena neapimtų pasirinkimo sandorių, nurodydami skirtingų kategorijų asmenų turimas bendras atviras pozicijas, susijusias su skirtingomis biržos prekių išvestinėmis finansinėmis priemonėmis arba apyvartinių taršos leidimų išvestinėmis finansinėmis priemonėmis, kuriomis prekiaujama jų prekybos vietoje, taip pat nurodydami ilgųjų ir trumpųjų pozicijų skaičių pagal tokias kategorijas, jų pokyčius po ankstesnės ataskaitos paskelbimo dienos, kiekvienos kategorijos bendro atvirų pozicijų skaičiaus procentinę dalį ir kiekvienos kategorijos pozicijų turėtojų skaičių pagal šio straipsnio 6 dalį;
 
-2) šios dalies 1 punkte nurodytą ataskaitą pateikti priežiūros institucijai ir Europos vertybinių popierių ir rinkų institucijai;
+2) kai prekybos vietose neprekiaujama pasirinkimo sandoriais, viešai skelbti savaitinę ataskaitą, kurioje pateikiami šios dalies 1 punkte nustatyti duomenys;
 
-3) priežiūros institucijai bent vieną kartą per dieną pateikti išsamią visų asmenų, įskaitant jų narius arba dalyvius ir jų klientus, turimų pozicijų išklotinę toje prekybos vietoje.
+3) šios dalies 1 ir 2 punktuose nurodytas ataskaitas pateikti priežiūros institucijai ir Europos vertybinių popierių ir rinkų institucijai;
 
-2. Pareigos, nurodytos šio straipsnio 1 dalies 1 ir 2 punktuose, taikomos tik tada, kai ir asmenų skaičius, ir jų atvirosios biržos prekių išvestinių finansinių priemonių pozicijos viršija teisės aktuose nustatytas minimalias ribas. Pozicijų išklotinės teikimo reikalavimas netaikomas kitiems vertybiniams popieriams, kurie nurodyti šio įstatymo 3 straipsnio 52 dalies 3 punkte ir kurie yra susiję su biržos preke arba šio įstatymo 3 straipsnio 15 dalies 10 punkte nurodyta finansine priemone.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-821](../../pakeitimai/2021/XIV-821.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27710
+4) priežiūros institucijai bent vieną kartą per dieną pateikti išsamią visų asmenų, įskaitant jų narius arba dalyvius ir jų klientus, turimų pozicijų išklotinę toje prekybos vietoje.
 
-3. Ataskaitose, nurodytose šio straipsnio 1 dalies 1 punkte, ir išklotinėse, nurodytose šio straipsnio 1 dalies 3 punkte, biržos prekių išvestinių finansinių priemonių pozicijos skirstomos į:
+2. Pareigos, nurodytos šio straipsnio 1 dalies 1 ir 2 punktuose, taikomos tik tada, kai ir asmenų skaičius, ir jų atvirosios biržos prekių išvestinių finansinių priemonių pozicijos viršija teisės aktuose nustatytas minimalias ribas. Pozicijų išklotinės teikimo reikalavimas netaikomas kitiems vertybiniams popieriams, kurie nurodyti šio įstatymo 3 straipsnio 52 dalies 3 punkte ir yra susiję su biržos preke arba šio įstatymo 3 straipsnio 15 dalies 10 punkte nurodyta finansine priemone.
+
+3. Ataskaitose, nurodytose šio straipsnio 1 dalies 1 ir 2 punktuose, ir išklotinėse, nurodytose šio straipsnio 1 dalies 3 punkte, biržos prekių išvestinių finansinių priemonių ir apyvartinių taršos leidimų išvestinių finansinių priemonių pozicijos skirstomos į:
 
 1) pozicijas, kuriomis objektyviai įvertinus mažinama tiesiogiai su komercine veikla susijusi rizika;
 
 2) kitas pozicijas.
 
-4. Finansų maklerio įmonės, prekiaujančios biržos prekių išvestinėmis finansinėmis priemonėmis arba apyvartiniais taršos leidimais ar su apyvartiniais taršos leidimais susietomis išvestinėmis finansinėmis priemonėmis ne prekybos vietoje, šio įstatymo 72 straipsnio 10 dalyje nurodytai centrinei priežiūros institucijai arba, kai centrinės priežiūros institucijos nėra, priežiūros institucijai, kai ji prižiūri prekybos vietą, kurioje prekiaujama tomis biržos prekių išvestinėmis finansinėmis priemonėmis arba apyvartiniais taršos leidimais ar jų išvestinėmis finansinėmis priemonėmis, arba centrinei priežiūros institucijai, jeigu tomis biržos prekių išvestinėmis finansinėmis priemonėmis arba apyvartiniais taršos leidimais ar su apyvartiniais taršos leidimais susietomis išvestinėmis finansinėmis priemonėmis dideliu mastu prekiaujama prekybos vietose, esančiose ne vienoje valstybėje narėje, bent vieną kartą per dieną privalo pateikti:
+4. Finansų maklerio įmonės, prekiaujančios biržos prekių išvestinėmis finansinėmis priemonėmis arba apyvartinių taršos leidimų išvestinėmis finansinėmis priemonėmis ne prekybos vietoje, šio įstatymo 72 straipsnio 10 dalyje nurodytai centrinei priežiūros institucijai arba, kai centrinės priežiūros institucijos nėra, priežiūros institucijai, kai ji prižiūri prekybos vietą, kurioje prekiaujama tomis biržos prekių išvestinėmis finansinėmis priemonėmis arba apyvartinių taršos leidimų išvestinėmis finansinėmis priemonėmis, arba centrinei priežiūros institucijai, jeigu tomis biržos prekių išvestinėmis finansinėmis priemonėmis arba apyvartinių taršos leidimų išvestinėmis finansinėmis priemonėmis dideliu mastu prekiaujama prekybos vietose, esančiose ne vienoje valstybėje narėje, kasdien privalo pateikti:
 
-1) išsamią pozicijų išklotinę, nurodydamos pozicijas, įgytas prekiaujant biržos prekių išvestinėmis finansinėmis priemonėmis arba apyvartiniais taršos leidimais ar su apyvartiniais taršos leidimais susietomis išvestinėmis finansinėmis priemonėmis ir sudarant ekonomiškai lygiavertes nebiržinės prekybos sutartis;
+1) išsamią pozicijų išklotinę, nurodydamos pozicijas, įgytas sudarant ekonomiškai lygiavertes nebiržinės prekybos sutartis;
 
-2) duomenis apie savo klientus ir tų klientų klientus, kol bus pasiektas galutinis klientas, kaip nurodyta Reglamento (ES) Nr. 600/2014 26 straipsnyje, ir Reglamento (ES) Nr. 1227/2011 8 straipsnyje, kai tai susiję su didmeniniais energetikos produktais.
+2) duomenis apie savo klientus ir tų klientų klientus, kol pasiekiamas galutinis klientas, kaip nurodyta Reglamento (ES) Nr. 600/2014 26 straipsnyje ir Reglamento (ES) Nr. 1227/2011 8 straipsnyje, kai tai susiję su didmeniniais energetikos produktais.
 
-Straipsnio dalies pakeitimai:
-[Nr. XIV-821](../../pakeitimai/2021/XIV-821.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27710
+5. Kad būtų užtikrintas šio įstatymo 72 straipsnio 1 dalies nuostatų įgyvendinimas, reguliuojamos rinkos nariai ar dalyviai, daugiašalės prekybos sistemos ir organizuotos prekybos sistemos klientai finansų maklerio įmonei arba rinkos operatoriui, administruojantiems prekybos vietą, bent vieną kartą per dieną privalo pateikti išsamią informaciją apie savo biržos prekių išvestinių finansinių priemonių pozicijas, turimas pagal sandorius, kuriais prekiaujama toje prekybos vietoje, taip pat apie savo klientų turimas biržos prekių išvestinių finansinių priemonių pozicijas ir tų klientų pozicijas, kol pasiekiamas galutinis klientas.
 
-5. Kad būtų užtikrintas šio įstatymo 72 straipsnio 1 dalies nuostatų įgyvendinimas, reguliuojamos rinkos nariai ar dalyviai, daugiašalės prekybos sistemos ir organizuotos prekybos sistemos klientai finansų maklerio įmonei arba rinkos operatoriui, administruojantiems prekybos vietą, bent vieną kartą per dieną privalo pateikti išsamią informaciją apie savo biržos prekių išvestinių finansinių priemonių pozicijas, turimas pagal sandorius, kuriais prekiaujama toje prekybos vietoje, taip pat apie savo klientų turimas biržos prekių išvestinių finansinių priemonių pozicijas ir tų klientų pozicijas, kol bus pasiektas galutinis klientas.
-
-6. Asmenis, turinčius biržos prekių išvestinių finansinių priemonių arba apyvartinių taršos leidimų ar su apyvartiniais taršos leidimais susietų išvestinių finansinių priemonių pozicijų, finansų maklerio įmonė arba rinkos operatorius, administruojantys tą prekybos vietą, atsižvelgdami į kiekvieną taikomą veiklos leidimą, pagal pagrindinės veiklos pobūdį priskiria prie vienos iš šių kategorijų:
+6. Asmenis, turinčius biržos prekių išvestinių finansinių priemonių arba apyvartinių taršos leidimų išvestinių finansinių priemonių pozicijų, finansų maklerio įmonė arba rinkos operatorius, administruojantys tą prekybos vietą, atsižvelgdami į kiekvieną taikomą veiklos leidimą, pagal pagrindinės veiklos pobūdį priskiria prie vienos iš šių kategorijų:
 
 1) finansų maklerio įmonių arba kredito įstaigų;
 
@@ -2875,7 +2941,10 @@ Straipsnio dalies pakeitimai:
 
 4) komercinių įmonių;
 
-5) kai turima apyvartinių taršos leidimų ar su apyvartiniais taršos leidimais susietų išvestinių finansinių priemonių, – prie veiklos vykdytojų, veikiančių pagal Klimato kaitos valdymo finansinių instrumentų įstatymą.
+5) kai turima apyvartinių taršos leidimų išvestinių finansinių priemonių, – prie veiklos vykdytojų, veikiančių pagal Lietuvos Respublikos klimato kaitos valdymo įstatymą.
+
+Straipsnio pakeitimai:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
 
 5 skyrius. Neteko galios nuo 2022-01-02
 Skyriaus naikinimas:
@@ -3438,6 +3507,10 @@ Papildyta straipsnio punktu:
 224) sumažinti finansų maklerio įmonės tinklo ir informacinių sistemų saugumui kylančią riziką, kad būtų užtikrintas jų procesų, duomenų ir turto slaptumas, vientisumas ir prieinamumas;
 Papildyta straipsnio punktu:
 [Nr. XIV-821](../../pakeitimai/2021/XIV-821.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27710
+
+225) sustabdyti finansų maklerio įmonių vykdomą bet kokių emitentų remiamų tyrimų, kurie buvo rengiami nesilaikant emitentų remiamiems tyrimams taikomo ES elgesio kodekso, platinimą;
+Papildyta straipsnio punktu:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
 
 23) pateikti priežiūros institucijai reikalavimų laikymosi atkūrimo planą, parengtą pagal šio įstatymo ir Reglamento (ES) Nr. 575/2013 reikalavimus, ir nustatyti galutinį šio plano įgyvendinimo terminą, įskaitant to plano patobulinimus atsižvelgiant į jo taikymo sritį ir galutinį įgyvendinimo terminą;
 Papildyta straipsnio punktu:
