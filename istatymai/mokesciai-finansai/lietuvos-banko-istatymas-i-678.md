@@ -1205,6 +1205,10 @@ Straipsnio dalies pakeitimai:
 
 17. Medžiaga apie pažeidimus, turinčius nusikalstamos veikos požymių, perduodama ikiteisminio tyrimo institucijai ar prokurorui, kurie Lietuvos Respublikos baudžiamojo proceso kodekso nustatyta tvarka nusprendžia, ar pradėti ikiteisminį tyrimą. Iš ikiteisminio tyrimo institucijos ar prokuroro gavus pranešimą apie ikiteisminio tyrimo pradžią, klausimo dėl poveikio priemonės taikymo svarstymas sustabdomas. Jeigu ikiteisminio tyrimo institucija ar prokuroras atsisako pradėti ikiteisminį tyrimą arba ikiteisminis tyrimas yra nutraukiamas, surinkta medžiaga grąžinama priežiūros institucijai ir klausimo dėl poveikio priemonės taikymo svarstymas yra tęsiamas. Sustabdžius poveikio priemonės taikymo klausimo svarstymą, stabdomas šio straipsnio 16 dalyje nurodytas sprendimo priėmimo terminas. Pratęsus poveikio priemonės taikymo svarstymą, pratęsiamas šio straipsnio 16 dalyje nurodytas sprendimo priėmimo terminas. Iš ikiteisminio tyrimo institucijos ar prokuroro gavus pranešimą apie kaltinamojo akto surašymą, klausimo dėl poveikio priemonės taikymo svarstymas nutraukiamas.
 
+18. Lietuvos bankas užtikrina, kad pagal šio straipsnio 15 dalį paskelbta informacija apie pritaikytas poveikio priemones būtų prieinama Europos bendrame prieigos punkte, kaip jis apibrėžiamas Vertybinių popierių įstatyme.
+Papildyta straipsnio dalimi:
+[Nr. XV-845](../../pakeitimai/2026/XV-845.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06954
+
 Papildyta straipsniu:
 [Nr. XIII-1231](../../pakeitimai/2018/XIII-1231.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09837
 
