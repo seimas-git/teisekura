@@ -142,6 +142,10 @@ priedas
 
 2. 2017 m. birželio 14 d. Europos Parlamento ir Tarybos direktyva (ES) 2017/1132 dėl tam tikrų bendrovių teisės aspektų su paskutiniais pakeitimais, padarytais 2019 m. lapkričio 27 d. Europos Parlamento ir Tarybos direktyva (ES) 2019/2121.
 
+3. 2013 m. birželio 26 d. Europos Parlamento ir Tarybos direktyva 2013/34/ES dėl tam tikrų rūšių įmonių metinių finansinių ataskaitų, konsoliduotųjų finansinių ataskaitų ir susijusių pranešimų, kuria iš dalies keičiama Europos Parlamento ir Tarybos direktyva 2006/43/EB ir panaikinamos Tarybos direktyvos 78/660/EEB ir 83/349/EEB, su paskutiniais pakeitimais, padarytais 2023 m. spalio 17 d. Komisijos deleguotąja direktyva (ES) 2023/2775.
+Papildyta punktu:
+[Nr. XV-859](../../pakeitimai/2026/XV-859.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06968
+
 ____________________
 
 Priedo pakeitimai:
@@ -174,3 +178,8 @@ Lietuvos Respublikos juridinių asmenų registro įstatymo Nr. IX-368 4-1 straip
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1873](../../pakeitimai/2023/XIV-1873.md), 2023-04-06, paskelbta TAR 2023-04-19, i. k. 2023-07538
 Lietuvos Respublikos juridinių asmenų registro įstatymo Nr. IX-368 2, 4-1 straipsnių ir priedo pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-859](../../pakeitimai/2026/XV-859.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06968
+Lietuvos Respublikos juridinių asmenų registro įstatymo Nr. IX-368 priedo pakeitimo ir Įstatymo papildymo 4-3 straipsniu įstatymas
