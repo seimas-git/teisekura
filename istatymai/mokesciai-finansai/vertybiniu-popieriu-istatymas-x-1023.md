@@ -171,17 +171,23 @@ Papildyta straipsnio dalimi:
 
 1) viešai siūlomiems vertybiniams popieriams netaikoma pranešimo procedūra pagal Reglamento (ES) 2017/1129 25 straipsnį ir
 
-2) emitento visų viešai siūlomų vertybinių popierių bendra pardavimo vertė valstybėse narėse neviršija 8 000 000 eurų skaičiuojant per 12 mėnesių laikotarpį.
+2) emitento visų viešai siūlomų vertybinių popierių bendra pardavimo vertė valstybėse narėse nesiekia 12 000 000 eurų skaičiuojant per 12 mėnesių laikotarpį.
+Straipsnio punkto pakeitimai:
+[Nr. XV-844](../../pakeitimai/2026/XV-844.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06953
 
 6 straipsnis. Atsakomybė už prospekte pateiktą informaciją
 
 1. Už prospekte pateiktos informacijos teisingumą ir išsamumą yra atsakingas bent emitentas arba emitento administravimo, valdymo ar priežiūros organas, siūlytojas, asmuo, kuris kreipiasi dėl vertybinių popierių įtraukimo į prekybą reguliuojamoje rinkoje, arba garantas, priklausomai nuo konkretaus atvejo.
 
-2. Investuotojas, patyręs žalos dėl prospekte pateiktos neteisingos ar neišsamios informacijos, turi teisę Lietuvos Respublikos civilinio kodekso nustatyta tvarka iš atsakingų asmenų reikalauti žalos atlyginimo, tačiau šiems asmenims civilinė atsakomybė netaikoma, jeigu investicinis sprendimas buvo priimtas vadovaujantis vien tik prospekto santraukoje arba specialiojoje Europos Sąjungos augimo prospekto santraukoje (įskaitant ir prospekto santraukos, ir Europos Sąjungos augimo prospekto santraukos vertimą) pateikta informacija, išskyrus atvejus, kai prospekto santrauka arba specialioji Europos Sąjungos augimo prospekto santrauka, skaitoma kartu su kitomis prospekto dalimis, yra klaidinanti, netiksli arba nenuosekli arba joje, skaitant kartu su kitomis prospekto dalimis, nepateikiama prospekto santraukoje arba Europos Sąjungos augimo prospekto santraukoje pagal Reglamentą (ES) 2017/1129 pateiktina informacija.
+2. Investuotojas, patyręs žalos dėl prospekte pateiktos neteisingos ar neišsamios informacijos, turi teisę Lietuvos Respublikos civilinio kodekso nustatyta tvarka iš atsakingų asmenų reikalauti žalos atlyginimo, tačiau šiems asmenims civilinė atsakomybė netaikoma, jeigu investicinis sprendimas buvo priimtas vadovaujantis vien tik prospekto santraukoje (įskaitant ir prospekto santraukos vertimą) pateikta informacija, išskyrus atvejus, kai prospekto santrauka, skaitoma kartu su kitomis prospekto dalimis, yra klaidinanti, netiksli arba nenuosekli arba joje, skaitant kartu su kitomis prospekto dalimis, nepateikiama prospekto santraukoje pagal Reglamentą (ES) 2017/1129 pateiktina informacija.
+Straipsnio dalies pakeitimai:
+[Nr. XV-844](../../pakeitimai/2026/XV-844.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06953
 
 7 straipsnis. Pareiga paskelbti informacinį dokumentą
 
-1. Prieš viešą vertybinių popierių, kurių bendra pardavimo vertė yra 1–8 milijonai eurų per 12 mėnesių laikotarpį, siūlymą Lietuvos Respublikoje emitentas privalo parengti ir paskelbti informacinį dokumentą.
+1. Prieš viešą vertybinių popierių, kurių bendra pardavimo vertė yra 1 milijonas eurų ar didesnė, bet mažesnė negu 12 milijonų eurų per 12 mėnesių laikotarpį, siūlymą Lietuvos Respublikoje emitentas privalo parengti ir paskelbti informacinį dokumentą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-844](../../pakeitimai/2026/XV-844.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06953
 
 2. Informacinio dokumento parengti ir paskelbti nereikalaujama, kai tenkinama bent viena Reglamente (ES) 2017/1129 nustatyta sąlyga, kai vertybinius popierius siūlant viešai nereikalaujama paskelbti prospekto.
 
