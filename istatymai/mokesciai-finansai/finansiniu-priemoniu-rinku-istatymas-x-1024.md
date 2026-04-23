@@ -3915,6 +3915,10 @@ Papildyta straipsnio punktu:
 Papildyta straipsnio punktu:
 [Nr. XV-298](../../pakeitimai/2025/XV-298.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11967
 
+205) pažeisti Reglamento (ES) 2024/3005 2 straipsnio 2 dalies c punkto antroje pastraipoje nustatyti reikalavimai;
+Papildyta straipsnio punktu:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
+
 21) finansų maklerio įmonės ar reguliuojamos rinkos kvalifikuotoji įstatinio kapitalo ir (arba) balsavimo teisių dalis įsigyjama, padidinama, perleidžiama arba sumažinama nepranešus priežiūros institucijai pagal šio įstatymo 11 straipsnį arba esant priežiūros institucijos prieštaravimui siūlomajam įsigijimui ar padidinimui, taip pat tada, jeigu įsigyjantysis asmuo neatitinka šio įstatymo nustatytų reikalavimų arba yra pagrindas manyti, kad jis gali daryti neigiamą įtaką patikimam ir skaidriam finansų maklerio įmonės ar reguliuojamos rinkos valdymui;
 
 22) trukdoma priežiūros institucijai arba jos įgaliotiems asmenims atlikti patikrinimus;
