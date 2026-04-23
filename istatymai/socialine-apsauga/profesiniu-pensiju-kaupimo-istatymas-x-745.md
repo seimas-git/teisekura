@@ -190,7 +190,9 @@ PENSIJŲ ASOCIACIJOS VEIKLOS NUOSTATOS
 
 5) kitos šiam ir kitiems įstatymams neprieštaraujančios nuostatos.
 
-5. Pensijų asociacijos steigėjai iki jos įregistravimo Juridinių asmenų registre ir įtraukimo į Profesinių pensijų asociacijų, kurios turi teisę veikti Lietuvos Respublikoje, sąrašą (toliau – Pensijų asociacijų sąrašas) parengia įstatų projektą ir sušaukia steigiamąjį susirinkimą. Steigiamajame susirinkime priimami pensijų asociacijos įstatai ir sudaromi valdymo organai.
+5. Pensijų asociacijos steigėjai iki jos įregistravimo Juridinių asmenų registro informacinėje sistemoje ir įtraukimo į Profesinių pensijų asociacijų, kurios turi teisę veikti Lietuvos Respublikoje, sąrašą (toliau – Pensijų asociacijų sąrašas) parengia įstatų projektą ir sušaukia steigiamąjį susirinkimą. Steigiamajame susirinkime priimami pensijų asociacijos įstatai ir sudaromi valdymo organai.
+Straipsnio dalies pakeitimai:
+[Nr. XV-853](../../pakeitimai/2026/XV-853.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06962
 
 6. Pensijų asociacijos steigėjai, kurių vardu finansuojantis subjektas įsipareigoja mokėti ir (ar) kurie patys už save mokės profesinių pensijų įmokas, ir finansuojantys subjektai nuo steigimo sutarties sudarymo momento tampa pensijų asociacijos nariais. Pensijų asociacijos nariais gali būti finansuojantys subjektai ir 16 metų sukakę veiksnūs fiziniai asmenys, kuriuos vienija profesiniai ar ūkio šakos, kurioje jie vykdo profesinę veiklą, požymiai ir kurie yra šios pensijų asociacijos pensijų fondo (fondų) dalyviai. Pensijų asociacijos steigėjų fizinių asmenų narystė pensijų asociacijoje pasibaigia, jeigu jie per 12 mėnesių nuo narystės pradžios netampa pensijų asociacijos pensijų fondo (fondų) dalyviais.
 
@@ -214,7 +216,9 @@ PENSIJŲ ASOCIACIJOS VEIKLOS NUOSTATOS
 
 7. pensijų asociacija turi turėti bent vieną pensijų fondą.
 
-8. Kai į Pensijų asociacijų sąrašą įrašomas jau įsteigtas pensijų asociacijos veiklą pageidaujantis vykdyti subjektas, Juridinių asmenų registre atitinkami įstatų pakeitimai daromi po to, kai priežiūros institucija jį įrašo į Pensijų asociacijų sąrašą.
+8. Kai į Pensijų asociacijų sąrašą įrašomas jau įsteigtas pensijų asociacijos veiklą pageidaujantis vykdyti subjektas, Juridinių asmenų registro informacinėje sistemoje atitinkami įstatų pakeitimai daromi po to, kai priežiūros institucija jį įrašo į Pensijų asociacijų sąrašą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-853](../../pakeitimai/2026/XV-853.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06962
 
 5 straipsnis. Pensijų asociacijų sąrašas
 
@@ -352,7 +356,9 @@ Straipsnio punkto pakeitimai:
 
 2. Priežiūros institucija sprendimą dėl leidimo likviduoti pensijų asociaciją ir pritarimo likvidatoriaus kandidatūrai priima per 30 darbo dienų nuo visų reikiamų ir tinkamai įformintų dokumentų gavimo dienos. Priežiūros institucijai pateikiamas atitinkamas prašymas, dokumentai, kuriais patvirtinamas visų pensijų fondų ir pagal visų pensijų fondų taisykles atsirandančių pensijų asociacijos įsipareigojimų perdavimas kitoms pensijų asociacijoms arba visų pensijų fondų panaikinimas dėl ketinimo likviduoti pensijų asociaciją, numatomo likvidatoriaus duomenys ir kiti priežiūros institucijos nustatyti dokumentai.
 
-3. Ne vėliau kaip per 3 darbo dienas po visuotinio pensijų asociacijos narių susirinkimo sprendimo likviduoti pensijų asociaciją apie tai turi būti raštu pranešta priežiūros institucijai ir Juridinių asmenų registro tvarkytojui ir nurodomi paskirto likvidatoriaus duomenys.
+3. Ne vėliau kaip per 3 darbo dienas po visuotinio pensijų asociacijos narių susirinkimo sprendimo likviduoti pensijų asociaciją priėmimo dienos apie tai turi būti raštu pranešama priežiūros institucijai ir Juridinių asmenų registro duomenų tvarkytojui ir nurodomi paskirto likvidatoriaus duomenys.
+Straipsnio dalies pakeitimai:
+[Nr. XV-853](../../pakeitimai/2026/XV-853.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06962
 
 4. Apie likvidavimą pensijų asociacija privalo paskelbti priežiūros institucijos nustatyta tvarka. Informacija apie pensijų asociacijos likvidavimo eigą ir terminus turi būti pateikta kiekvienam to pareikalavusiam pensijų asociacijos nariui ir pensijų fondo dalyviui.
 
@@ -360,7 +366,9 @@ Straipsnio punkto pakeitimai:
 
 6. Likviduojamos pensijų asociacijos likvidatorius yra atsakingas už kitoms pensijų asociacijoms neperduotus pensijų fondus (kai pagal pensijų fondų taisykles atsirandantys pensijų asociacijos įsipareigojimai nebuvo perduoti kitoms pensijų asociacijoms) sudarančio turto padalijimą.
 
-7. Likviduota pensijų asociacija išbraukiama iš Pensijų asociacijų sąrašo ir išregistruojama iš Juridinių asmenų registro tik baigus profesinių pensijų turto padalijimą.
+7. Likviduota pensijų asociacija išbraukiama iš Pensijų asociacijų sąrašo ir išregistruojama iš Juridinių asmenų registro informacinės sistemos tik baigus profesinių pensijų turto padalijimą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-853](../../pakeitimai/2026/XV-853.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06962
 
 8. Priežiūros institucija turi teisę gauti visus duomenis ir paaiškinimus apie pensijų asociacijos likvidavimo eigą.
 
@@ -1708,3 +1716,8 @@ Lietuvos Respublikos profesinių pensijų kaupimo įstatymo Nr. X-745 61 straips
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-304](../../pakeitimai/2025/XV-304.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11973
 Lietuvos Respublikos profesinių pensijų kaupimo įstatymo Nr. X-745 2, 7, 15, 63 straipsnių ir priedo pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-853](../../pakeitimai/2026/XV-853.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06962
+Lietuvos Respublikos profesinių pensijų kaupimo įstatymo Nr. X-745 2, 3, 4, 10, 19, 51, 54, 63 straipsnių ir priedo pakeitimo įstatymas
