@@ -690,7 +690,9 @@ Straipsnio pakeitimai:
 
 1. Audito įmonė privalo apdrausti savo civilinę atsakomybę profesinės civilinės atsakomybės draudimu. Profesinės civilinės atsakomybės draudimo sutartis sudaroma Lietuvos Respublikos civilinio kodekso nustatyta tvarka ir vadovaujantis Audito įmonių profesinės civilinės atsakomybės draudimo tvarkos aprašu, kurį rengia ir, suderinęs su Įstaiga, tvirtina Lietuvos bankas. Audito įmonės profesinės civilinės atsakomybės draudimo draudėjas yra audito įmonė arba įmonė, siekianti gauti audito įmonės pažymėjimą.
 
-2. Jeigu audito įmonė atlieka ne viešojo intereso įmonių finansinių ataskaitų auditą, metinė profesinės civilinės atsakomybės draudimo suma turi būti ne mažesnė kaip 29 000 eurų vienam draudžiamajam įvykiui per metus. Profesinės civilinės atsakomybės draudimo objektas yra audito įmonės civilinė atsakomybė už žalą, kuri būtų padaryta užsakovui ir (arba) tretiesiems asmenims atliekant ne viešojo intereso įmonių finansinių ataskaitų auditą.
+2. Jeigu audito įmonė atlieka ne viešojo intereso įmonių finansinių ataskaitų auditą, metinė profesinės civilinės atsakomybės draudimo suma turi būti ne mažesnė kaip 29 000 eurų vienam draudžiamajam įvykiui ir 58 000 eurų visiems draudžiamiesiems įvykiams per metus. Profesinės civilinės atsakomybės draudimo objektas yra audito įmonės civilinė atsakomybė už žalą, kuri būtų padaryta užsakovui ir (arba) tretiesiems asmenims atliekant ne viešojo intereso įmonių finansinių ataskaitų auditą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-857](../../pakeitimai/2026/XV-857.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06966
 
 3. Jeigu audito įmonė atlieka viešojo intereso įmonių finansinių ataskaitų auditą, profesinės civilinės atsakomybės draudimo suma turi būti ne mažesnė kaip 58 000 eurų vienam draudžiamajam įvykiui ir 145 000 eurų visiems draudžiamiesiems įvykiams per metus. Profesinės civilinės atsakomybės draudimo objektas yra audito įmonės civilinė atsakomybė už žalą, kuri būtų padaryta užsakovui ir (arba) tretiesiems asmenims atliekant viešojo intereso įmonių finansinių ataskaitų auditą.
 
@@ -2084,13 +2086,16 @@ priedas
 
 ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
-2006 m. gegužės 17 d. Europos Parlamento ir Tarybos direktyva 2006/43/EB dėl teisės aktų nustatyto metinės finansinės atskaitomybės ir konsoliduotos finansinės atskaitomybės audito, iš dalies keičianti Tarybos direktyvas 78/660/EEB ir 83/349/EEB bei panaikinanti Tarybos direktyvą 84/253/EEB, su paskutiniais pakeitimais, padarytais 2022 m. gruodžio 14 d. Europos Parlamento ir Tarybos direktyva (ES) 2022/2464.
+1. 2006 m. gegužės 17 d. Europos Parlamento ir Tarybos direktyva 2006/43/EB dėl teisės aktų nustatyto metinės finansinės atskaitomybės ir konsoliduotos finansinės atskaitomybės audito, iš dalies keičianti Tarybos direktyvas 78/660/EEB ir 83/349/EEB bei panaikinanti Tarybos direktyvą 84/253/EEB, su paskutiniais pakeitimais, padarytais 2023 m. gruodžio 13 d. Europos Parlamento ir Tarybos direktyva (ES) 2023/2864.
 
-–––––––––––––––––––
+2. 2023 m. gruodžio 13 d. Europos Parlamento ir Tarybos reglamentas (ES) 2023/2869, kuriuo iš dalies keičiami tam tikri reglamentai, kiek tai susiję su Europos bendro prieigos punkto sukūrimu ir veikimu.
+
+–––––––––––––––––
 
 Priedo pakeitimai:
 [Nr. XIV-2024](../../pakeitimai/2023/XIV-1588.md), 2023-06-01, paskelbta TAR 2023-06-14, i. k. 2023-11843
 [Nr. XIV-2812](../../pakeitimai/2024/XIV-2812.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12135
+[Nr. XV-857](../../pakeitimai/2026/XV-857.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06966
 
 Pakeitimai:
 
@@ -2234,3 +2239,8 @@ Lietuvos Respublikos finansinių ataskaitų audito įstatymo Nr. VIII-1227 2, 12
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2812](../../pakeitimai/2024/XIV-2812.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12135
 Lietuvos Respublikos finansinių ataskaitų audito įstatymo Nr. VIII-1227 pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-857](../../pakeitimai/2026/XV-857.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06966
+Lietuvos Respublikos finansinių ataskaitų audito ir kitų užtikrinimo paslaugų įstatymo Nr. VIII-1227 29 straipsnio ir priedo pakeitimo ir Įstatymo papildymo 82-1 straipsniu įstatymas
