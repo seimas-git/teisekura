@@ -100,6 +100,10 @@ Papildyta straipsnio dalimi:
 Papildyta straipsnio dalimi:
 [Nr. XV-170](../../pakeitimai/2025/XV-170.md), 2025-04-17, paskelbta TAR 2025-04-25, i. k. 2025-07432
 
+11. Į Lietuvos Respubliką iš Rusijos Federacijos ar Baltarusijos Respublikos draudžiama importuoti degalus transporto priemonių standartiniuose, gamintojo prie visų to paties tipo transporto priemonių nuolatinai pritvirtinamuose, gamintojo techninėje dokumentacijoje numatytuose degalų bakuose, iš kurių degalai tiesiogiai patenka į transporto priemonės degalų tiekimo sistemas arba naudojami aušinimo ar kitose sistemose, kai degalų kiekis tuose bakuose viršija 200 litrų.
+Papildyta straipsnio dalimi:
+[Nr. XV-840](../../pakeitimai/2026/XV-840.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06950
+
 31 straipsnis. Lėšų ir ekonominių išteklių įšaldymas
 
 1. Įšaldomos Lietuvos Respublikoje esančios visos į šio straipsnio 4 dalyje nurodytą sąrašą įtrauktiems Rusijos Federacijos ar Baltarusijos Respublikos piliečiams, Rusijos Federacijoje ar Baltarusijos Respublikoje gyvenantiems asmenims, Rusijos Federacijoje ar Baltarusijos Respublikoje įsteigtiems juridiniams asmenims, juridinio asmens statuso neturinčioms organizacijoms ar jų padaliniams (toliau šiame straipsnyje – Rusijos Federacijos ir Baltarusijos Respublikos fiziniai ar juridiniai asmenys) arba su jais asmeniniais, organizaciniais, ekonominiais, politiniais ar finansiniais ryšiais susijusiems fiziniams ar juridiniams asmenims, juridinio asmens statuso neturinčioms organizacijoms ar jų padaliniams (toliau šiame straipsnyje – susiję asmenys) (toliau šiame straipsnyje kartu – į sąrašą įtrauktas asmuo) nuosavybės teise priklausančios, jų valdomos ar kontroliuojamos lėšos ir kilnojamasis ar nekilnojamasis, materialusis arba nematerialusis turtas, išskyrus lėšas, kuris gali būti panaudotas lėšoms įgyti, prekėms įsigyti ar paslaugoms gauti, (toliau – ekonominiai ištekliai) (toliau kartu – lėšos ir ekonominiai ištekliai). Lėšų įšaldymas ir ekonominių išteklių įšaldymas suprantami taip, kaip šios sąvokos apibrėžiamos Tarptautinių sankcijų įstatyme.
@@ -237,25 +241,25 @@ Papildyta straipsniu:
 
 4 straipsnis. Ribojamųjų priemonių trukmė ir peržiūra
 
-1. Šio įstatymo 3 straipsnyje nurodytos ribojamosios priemonės taikomos  nuo 2025 m. gegužės 3 d. iki 2026 m. gegužės 2 d.
+1. Šio įstatymo 3 straipsnyje nurodytos ribojamosios priemonės taikomos iki 2027 m. gruodžio 31 d.
 
-11. Šio įstatymo 31 ir 32 straipsniuose nurodytos ribojamosios priemonės ir šio įstatymo 33 straipsnyje nustatytos šių ribojamųjų priemonių kontrolės priemonės taikomos, jeigu netaikomos ar iš dalies netaikomos analogiškos Europos Sąjungos ribojamosios priemonės, iki 2026 m. gegužės 2 d.
-Papildyta straipsnio dalimi:
-[Nr. XV-323](../../pakeitimai/2025/XV-323.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11985
+2. Šio įstatymo 31 ir 32 straipsniuose nurodytos ribojamosios priemonės ir šio įstatymo 33 straipsnyje nustatytos šių ribojamųjų priemonių kontrolės priemonės taikomos, jeigu netaikomos ar iš dalies netaikomos analogiškos Europos Sąjungos ribojamosios priemonės, iki 2027 m. gruodžio 31 d.
 
-2. Nustačius poreikį pratęsti nustatytų ribojamųjų priemonių galiojimo terminą, Lietuvos Respublikos Vyriausybė likus ne mažiau kaip 3 mėnesiams iki šiuo įstatymu nustatytų ribojamųjų priemonių galiojimo termino pabaigos teikia Lietuvos Respublikos Seimui šio įstatymo pakeitimo įstatymo projektą.
+3. Nustačius poreikį pratęsti nustatytų ribojamųjų priemonių galiojimo terminą, Vyriausybė likus ne mažiau kaip 3 mėnesiams iki šiuo įstatymu nustatytų ribojamųjų priemonių galiojimo termino pabaigos teikia Lietuvos Respublikos Seimui šio įstatymo pakeitimo įstatymo projektą.
 
 Straipsnio pakeitimai:
 [Nr. XIV-2581](../../pakeitimai/2024/XIV-2581.md), 2024-04-25, paskelbta TAR 2024-05-02, i. k. 2024-08222
 [Nr. XV-170](../../pakeitimai/2025/XV-170.md), 2025-04-17, paskelbta TAR 2025-04-25, i. k. 2025-07432
+[Nr. XV-840](../../pakeitimai/2026/XV-840.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06950
 
 5 straipsnis. Įstatymo galiojimas
 
-Šis įstatymas galioja iki 2026 m. gegužės 2 d.
+Šis įstatymas galioja iki 2027 m. gruodžio 31 d.
 
 Straipsnio pakeitimai:
 [Nr. XIV-2581](../../pakeitimai/2024/XIV-2581.md), 2024-04-25, paskelbta TAR 2024-05-02, i. k. 2024-08222
 [Nr. XV-170](../../pakeitimai/2025/XV-170.md), 2025-04-17, paskelbta TAR 2025-04-25, i. k. 2025-07432
+[Nr. XV-840](../../pakeitimai/2026/XV-840.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06950
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
@@ -277,3 +281,8 @@ Lietuvos Respublikos ribojamųjų priemonių dėl karinės agresijos prieš Ukra
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-323](../../pakeitimai/2025/XV-323.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11985
 Lietuvos Respublikos ribojamųjų priemonių dėl karinės agresijos prieš Ukrainą nustatymo įstatymo Nr. XIV-1888 2, 4 straipsnių pakeitimo ir Įstatymo papildymo 3-1, 3-2, 3-3 straipsniais įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-840](../../pakeitimai/2026/XV-840.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06950
+Lietuvos Respublikos ribojamųjų priemonių dėl karinės agresijos prieš Ukrainą nustatymo įstatymo Nr. XIV-1888 3, 4 ir 5 straipsnių pakeitimo įstatymas
