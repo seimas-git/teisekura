@@ -201,7 +201,9 @@ Straipsnio dalies pakeitimai:
 2. Priežiūros institucijos atliekamiems patikrinimams taikomi reikalavimai nustatyti Lietuvos banko įstatymo 421 straipsnyje. Atlikdami patikrinimą, priežiūros institucijos tarnautojai turi Lietuvos banko įstatyme, šiame įstatyme ir jų įgyvendinamuosiuose teisės aktuose nustatytas teises.
 
 IV SKYRIUS
-ATSAKOMYBĖ UŽ REGLAMENTO (ES) 2023/1114 IR ŠIO ĮSTATYMO PAŽEIDIMUS
+ATSAKOMYBĖ UŽ ĮSTATYMO PAŽEIDIMUS
+Skyriaus pakeitimai:
+[Nr. XV-856](../../pakeitimai/2026/XV-856.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06965
 
 13 straipsnis. Poveikio priemonių taikymo pagrindai ir tvarka
 
@@ -226,6 +228,10 @@ ATSAKOMYBĖ UŽ REGLAMENTO (ES) 2023/1114 IR ŠIO ĮSTATYMO PAŽEIDIMUS
 81) pažeidžiami Reglamente (ES) 2022/2554 nustatyti reikalavimai;
 Papildyta straipsnio punktu:
 [Nr. XV-308](../../pakeitimai/2025/XV-308.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11977
+
+82) pažeidžiami Reglamento (ES) 2024/3005 2 straipsnio 2 dalies c punkto antroje pastraipoje nustatyti reikalavimai;
+Papildyta straipsnio punktu:
+[Nr. XV-856](../../pakeitimai/2026/XV-856.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06965
 
 9) padaroma kitų šio įstatymo pažeidimų arba yra grėsmė, kad dėl asmens, viešai siūlančio ar prašančio įtraukti į prekybą kriptoturtą, kuris nėra su turtu susieti žetonai ar elektroninių pinigų žetonai, su turtu susietų žetonų emitento, elektroninių pinigų žetonų emitento, kriptoturto paslaugų teikėjo veiklos arba dėl jo finansinės būklės gali būti pažeisti viešieji interesai, klientų ir (arba) žetonų turėtojų interesai arba sutriktų kriptoturto sektoriaus veikimas ar sumažėtų jo patikimumas.
 
