@@ -305,6 +305,10 @@ Straipsnio pakeitimai:
 
 1. Asmuo, pasiekęs arba viršijęs  5, 10, 15, 20, 25, 30, 50, 75 ir 95 procentų balsų ribą, privalo nedelsdamas, ne vėliau kaip per 4 prekybos dienas, pateikti pranešimą priežiūros institucijai ir emitentui apie turimų balsų kiekį. Šią pareigą asmuo turi ir tuo atveju, kai šioje dalyje nurodytos balsų ribos peržengiamos mažėjimo tvarka, perleidžiant balsus.
 
+11. Šio straipsnio 1 dalyje nustatytą pareigą turi asmuo, įsigijęs balso teises suteikiančių akcijų, kuriomis leista prekiauti reguliuojamoje rinkoje.
+Papildyta straipsnio dalimi:
+[Nr. XV-844](../../pakeitimai/2026/XV-844.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06953
+
 2. Šio straipsnio 1 dalyje nustatyta pareiga atsiranda tą dieną, kurią asmuo sužino apie nustatyto kiekio balsų įgijimą ar perleidimą arba pagal aplinkybes turi apie tai sužinoti. Laikoma, kad asmuo sužino apie nustatyto kiekio balsų įsigijimą ar perleidimą ne vėliau kaip po 2 prekybos dienų nuo sandorio sudarymo dienos.
 
 3. Šio straipsnio 1 dalyje nustatytos pareigos neturi įmonė, kuri priklauso įmonių grupei, privalančiai sudaryti metines konsoliduotąsias finansines ataskaitas, jeigu apie tai priežiūros institucijai praneša įmonės patronuojančioji įmonė ar pastarosios patronuojančioji įmonė.
@@ -935,42 +939,33 @@ priedas
 
 ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
-1. 2001 m. gegužės 28 d. Europos Parlamento ir Tarybos direktyva 2001/34/EB dėl vertybinių popierių įtraukimo į biržos oficialųjį prekybos sąrašą ir dėl informacijos, kuri turi būti skelbiama apie tuos vertybinius popierius, su paskutiniais pakeitimais, padarytais 2005 m. kovo 9 d. Europos Parlamento ir Tarybos direktyva 2005/1/EB.
+1. 2004 m. balandžio 21 d. Europos Parlamento ir Tarybos direktyva 2004/25/EB dėl įmonių perėmimo pasiūlymų su paskutiniais pakeitimais, padarytais 2023 m. gruodžio 13 d. Europos Parlamento ir Tarybos direktyva (ES) 2023/2864.
 
-2. 2004 m. balandžio 21 d. Europos Parlamento ir Tarybos direktyva 2004/25/EB dėl įmonių perėmimo pasiūlymų su paskutiniais pakeitimais, padarytais 2020 m. gruodžio 16 d. Europos Parlamento ir Tarybos reglamentu (ES) 2021/23.
-Punkto pakeitimai:
-[Nr. XIV-1456](../../pakeitimai/2022/XIV-1456.md), 2022-10-27, paskelbta TAR 2022-11-07, i. k. 2022-22567
+2. 2004 m. gruodžio 15 d. Europos Parlamento ir Tarybos direktyva 2004/109/EB dėl informacijos apie emitentus, kurių vertybiniais popieriais leista prekiauti reguliuojamoje rinkoje, skaidrumo reikalavimų suderinimo, iš dalies keičianti Direktyvą 2001/34/EB, su paskutiniais pakeitimais, padarytais 2023 m. gruodžio 13 d. Europos Parlamento ir Tarybos direktyva (ES) 2023/2864.
 
-3. 2004 m. gruodžio 15 d. Europos Parlamento ir Tarybos direktyva 2004/109/EB dėl informacijos apie emitentus, kurių vertybiniais popieriais leista prekiauti reguliuojamoje rinkoje, skaidrumo reikalavimų suderinimo, iš dalies keičianti Direktyvą 2001/34/EB, su paskutiniais pakeitimais, padarytais 2021 m. vasario 16 d. Europos Parlamento ir Tarybos reglamentu (ES) 2021/337.
+3. 2009 m. rugsėjo 16 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 1060/2009 dėl kredito reitingų agentūrų su paskutiniais pakeitimais, padarytais 2023 m. gruodžio 13 d. Europos Parlamento ir Tarybos direktyva (ES) 2023/2869.
 
-4. 2009 m. rugsėjo 16 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 1060/2009 dėl kredito reitingų agentūrų su paskutiniais pakeitimais, padarytais 2017 m. gruodžio 12 d. Europos Parlamento ir Tarybos reglamentu (ES) 2017/2402.
+4. 2010 m. lapkričio 24 d. Europos Parlamento ir Tarybos direktyva 2010/73/ES, kuria iš dalies keičiama Direktyva 2003/71/EB dėl prospekto, kuris turi būti skelbiamas, kai vertybiniai popieriai siūlomi visuomenei ar įtraukiami į prekybos sąrašą, ir Direktyva 2004/109/EB dėl informacijos apie emitentus, kurių vertybiniais popieriais leista prekiauti reguliuojamoje rinkoje, skaidrumo reikalavimų suderinimo.
 
-5. 2010 m. lapkričio 24 d. Europos Parlamento ir Tarybos direktyva 2010/73/ES, kuria iš dalies keičiama Direktyva 2003/71/EB dėl prospekto, kuris turi būti skelbiamas, kai vertybiniai popieriai siūlomi visuomenei ar įtraukiami į prekybos sąrašą, ir Direktyva 2004/109/EB dėl informacijos apie emitentus, kurių vertybiniais popieriais leista prekiauti reguliuojamoje rinkoje, skaidrumo reikalavimų suderinimo.
+5. 2013 m. spalio 22 d. Europos Parlamento ir Tarybos direktyva 2013/50/ES, kuria iš dalies keičiama Europos Parlamento ir Tarybos direktyva 2004/109/EB dėl informacijos apie emitentus, kurių vertybiniais popieriais leista prekiauti reguliuojamoje rinkoje, skaidrumo reikalavimų suderinimo, Europos Parlamento ir Tarybos direktyva 2003/71/EB dėl prospekto, kuris turi būti skelbiamas, kai vertybiniai popieriai siūlomi visuomenei ar įtraukiami į prekybos sąrašą, ir Komisijos direktyva 2007/14/EB, nustatanti išsamias tam tikrų Direktyvos 2004/109/EB nuostatų įgyvendinimo taisykles.
 
-6. 2013 m. spalio 22 d. Europos Parlamento ir Tarybos direktyva 2013/50/ES, kuria iš dalies keičiama Europos Parlamento ir Tarybos direktyva 2004/109/EB dėl informacijos apie emitentus, kurių vertybiniais popieriais leista prekiauti reguliuojamoje rinkoje, skaidrumo reikalavimų suderinimo, Europos Parlamento ir Tarybos direktyva 2003/71/EB dėl prospekto, kuris turi būti skelbiamas, kai vertybiniai popieriai siūlomi visuomenei ar įtraukiami į prekybos sąrašą, ir Komisijos direktyva 2007/14/EB, nustatanti išsamias tam tikrų Direktyvos 2004/109/EB nuostatų įgyvendinimo taisykles.
+6. 2014 m. balandžio 16 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 596/2014 dėl piktnaudžiavimo rinka (Piktnaudžiavimo rinka reglamentas) ir kuriuo panaikinama Europos Parlamento ir Tarybos direktyva 2003/6/EB ir Komisijos direktyvos 2003/124/EB, 2003/125/EB ir 2004/72/EB su paskutiniais pakeitimais, padarytais 2024 m. spalio 23 d. Europos Parlamento ir Tarybos reglamentu (ES) 2024/2809.
 
-7. 2014 m. balandžio 16 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 596/2014 dėl piktnaudžiavimo rinka (Piktnaudžiavimo rinka reglamentas) ir kuriuo panaikinama Europos Parlamento ir Tarybos direktyva 2003/6/EB ir Komisijos direktyvos 2003/124/EB, 2003/125/EB ir 2004/72/EB su paskutiniais pakeitimais, padarytais 2019 m. lapkričio 27 d. Europos Parlamento ir Tarybos reglamentu (ES) 2019/2115.
+7. 2017 m. birželio 14 d. Europos Parlamento ir Tarybos reglamentas (ES) 2017/1129 dėl prospekto, kuris turi būti skelbiamas, kai vertybiniai popieriai siūlomi viešai arba įtraukiami į prekybos reguliuojamoje rinkoje sąrašą, ir kuriuo panaikinama Direktyva 2003/71/EB su paskutiniais pakeitimais, padarytais 2024 m. spalio 23 d. Europos Parlamento ir Tarybos reglamentu (ES) 2024/2809.
 
-8. 2017 m. birželio 14 d. Europos Parlamento ir Tarybos reglamentas (ES) 2017/1129 dėl prospekto, kuris turi būti skelbiamas, kai vertybiniai popieriai siūlomi viešai arba įtraukiami į prekybos reguliuojamoje rinkoje sąrašą, ir kuriuo panaikinama Direktyva 2003/71/EB su paskutiniais pakeitimais, padarytais 2021 m. vasario 16 d. Europos Parlamento ir Tarybos reglamentu (ES) 2017/1129.
+8. 2022 m. gruodžio 14 d. Europos Parlamento ir Tarybos direktyva (ES) 2022/2464, kuria iš dalies keičiamas Reglamentas (ES) Nr. 537/2014, Direktyva 2004/109/EB, Direktyva 2006/43/EB ir Direktyva 2013/34/ES dėl įmonių informacijos apie tvarumą teikimo.
 
-9. 2022 m. gruodžio 14 d. Europos Parlamento ir Tarybos direktyva (ES) 2022/2464, kuria iš dalies keičiamas Reglamentas (ES) Nr. 537/2014, Direktyva 2004/109/EB, Direktyva 2006/43/EB ir Direktyva 2013/34/ES dėl įmonių informacijos apie tvarumą teikimo.
-Papildyta straipsnio dalimi:
-[Nr. XIV-2813](../../pakeitimai/2024/XIV-2813.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12136
+9. 2023 m. lapkričio 22 d. Europos Parlamento ir Tarybos reglamentas (ES) 2023/2631 dėl Europos žaliųjų obligacijų ir neprivalomo informacijos apie obligacijas, kurios platinamos kaip aplinkos atžvilgiu tvarios, atskleidimo bei neprivalomo informacijos apie su tvarumu susietas obligacijas atskleidimo su paskutiniais pakeitimais, padarytais 2023 m. gruodžio 13 d. Europos Parlamento ir Tarybos reglamentu (ES) 2023/2869.
 
-10. 2023 m. lapkričio 22 d. Europos Parlamento ir Tarybos reglamentas (ES) 2023/2631 dėl Europos žaliųjų obligacijų ir neprivalomo informacijos apie obligacijas, kurios platinamos kaip aplinkos atžvilgiu tvarios, atskleidimo bei neprivalomo informacijos apie su tvarumu susietas obligacijas atskleidimo.
-Papildyta punktu:
-[Nr. XIV-3078](../../pakeitimai/2024/XIV-3078.md), 2024-11-07, paskelbta TAR 2024-11-14, i. k. 2024-19833
+10. 2025 m. balandžio 14 d. Europos Parlamento ir Tarybos direktyva (ES) 2025/794, kuria iš dalies keičiamos direktyvos (ES) 2022/2464 ir (ES) 2024/1760, kiek tai susiję su datomis, nuo kurių valstybės narės turi taikyti tam tikrus įmonių informacijos apie tvarumą teikimo ir įmonių tvarumo išsamaus patikrinimo reikalavimus.
 
-11. 2025 m. balandžio 14 d. Europos Parlamento ir Tarybos direktyva (ES) 2025/794, kuria iš dalies keičiamos direktyvos (ES) 2022/2464 ir (ES) 2024/1760, kiek tai susiję su datomis, nuo kurių valstybės narės turi taikyti tam tikrus įmonių informacijos apie tvarumą teikimo ir įmonių tvarumo išsamaus patikrinimo reikalavimus.
-Papildyta punktu:
-[Nr. XV-336](../../pakeitimai/2025/XV-336.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11996
+11. 2026 m. vasario 24 d. Europos Parlamento ir Tarybos direktyva (ES) 2026/470, kuria iš dalies keičiamos direktyvos 2006/43/EB, 2013/34/ES, (ES) 2022/2464 ir (ES) 2024/1760, kiek tai susiję su tam tikrais įmonių tvarumo atskaitomybės reikalavimais ir tam tikrais įmonių tvarumo išsamaus patikrinimo reikalavimais.
 
-12. 2026 m. vasario 24 d. Europos Parlamento ir Tarybos direktyva (ES) 2026/470, kuria iš dalies keičiamos direktyvos 2006/43/EB, 2013/34/ES, (ES) 2022/2464 ir (ES) 2024/1760, kiek tai susiję su tam tikrais įmonių tvarumo atskaitomybės reikalavimais ir tam tikrais įmonių tvarumo išsamaus patikrinimo reikalavimais.
-Papildyta punktu:
-[Nr. XV-793](../../pakeitimai/2026/XV-793.md), 2026-04-09, paskelbta TAR 2026-04-15, i. k. 2026-06069
+___________________
 
 Priedo pakeitimai:
 [Nr. XIV-832](../../pakeitimai/2021/XIV-832.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27724
+[Nr. XV-844](../../pakeitimai/2026/XV-844.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06953
 
 Pakeitimai:
 
@@ -1106,3 +1101,8 @@ Lietuvos Respublikos vertybinių popierių įstatymo Nr. X-1023 priedo pakeitimo
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-794](../../pakeitimai/2026/XV-793.md), 2026-04-09, paskelbta TAR 2026-04-15, i. k. 2026-06070
 Lietuvos Respublikos vertybinių popierių įstatymo Nr. X-1023 2, 12, 13, 14, 22, 27, 37 straipsnių, priedo pakeitimo ir Įstatymo papildymo 15-1 straipsniu įstatymo Nr. XIV-2813 10 straipsnio pakeitimo įstatymas
+
+17.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-844](../../pakeitimai/2026/XV-844.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06953
+Lietuvos Respublikos vertybinių popierių įstatymo Nr. X-1023 2, 5, 6, 7, 15, 23, 26, 29, 30 straipsnių ir priedo pakeitimo įstatymas
