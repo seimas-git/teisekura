@@ -61,7 +61,9 @@ Papildyta straipsnio dalimi:
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2974](../../pakeitimai/2020/XIII-2974.md), 2020-05-21, paskelbta TAR 2020-05-29, i. k. 2020-11674
 
-4) asmenims, savo sąskaita sudarantiems sandorius dėl finansinių priemonių ir neteikiantiems kitų investicinių paslaugų, taip pat ne finansų įstaigoms, prekybos vietoje vykdančioms sandorius, kuriuos galima objektyviai įvertinti ir nustatyti, kad jie mažina tiesiogiai su tų ne finansų įstaigų ar jų grupių komercine ar iždo finansavimo veikla susijusią riziką. Išimtis netaikoma asmenims, sudarantiems sandorius ar teikiantiems investicines paslaugas dėl biržos prekių išvestinių finansinių priemonių, šiltnamio efektą sukeliančių dujų apyvartinių taršos leidimų (toliau – apyvartinis taršos leidimas) arba su apyvartiniais taršos leidimais susietų išvestinių finansinių priemonių, rinkos formuotojams, reguliuojamos rinkos ar daugiašalės prekybos sistemos nariams ir dalyviams, tiesioginę elektroninę prieigą prie prekybos vietos turintiems asmenims, didelio dažnio algoritminės prekybos metodą taikantiems asmenims ir asmenims, kurie, vykdydami klientų pavedimus, sudaro sandorius savo sąskaita;
+4) asmenims, savo sąskaita sudarantiems sandorius dėl finansinių priemonių ir neteikiantiems kitų investicinių paslaugų. Išimtis netaikoma asmenims, sudarantiems sandorius ar teikiantiems investicines paslaugas dėl biržos prekių išvestinių finansinių priemonių, šiltnamio efektą sukeliančių dujų apyvartinių taršos leidimų (toliau – apyvartinis taršos leidimas) arba su apyvartiniais taršos leidimais susietų išvestinių finansinių priemonių, rinkos formuotojams, reguliuojamos rinkos ar daugiašalės prekybos sistemos nariams ir dalyviams, išskyrus ne finansų įstaigas, vykdančias sandorius prekybos vietoje, kai tokie sandoriai yra likvidumo valdymo veiklos dalis arba kai juos galima objektyviai įvertinti kaip mažinančius tiesiogiai su tų ne finansų įstaigų ar jų grupių komercine ar iždo finansavimo veikla susijusią riziką, tiesioginę elektroninę prieigą prie prekybos vietos turintiems asmenims, didelio dažnio algoritminės prekybos metodą taikantiems asmenims ir asmenims, kurie, vykdydami klientų pavedimus, sudaro sandorius savo sąskaita;
+Straipsnio punkto pakeitimai:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
 
 5) veiklos vykdytojams, kuriems taikomi Lietuvos Respublikos klimato kaitos valdymo finansinių instrumentų įstatymo reikalavimai ir kurie sudarydami sandorius dėl apyvartinių taršos leidimų nevykdo savo klientų pavedimų, neteikia kitų investicinių paslaugų ir nevykdo investicinės veiklos, išskyrus sandorių sudarymą savo sąskaita, o sudarydami sandorius savo sąskaita netaiko didelio dažnio algoritminės prekybos metodo;
 
@@ -97,9 +99,11 @@ Straipsnio punkto pakeitimai:
 
 6. Šio įstatymo nuostatos netaikomos asmenims, nurodytiems šio straipsnio 5 dalies 1, 9 ir 10 punktuose, nesvarbu, ar jie atitinka šio straipsnio 5 dalies 4 punkto antrajame sakinyje nustatytas sąlygas.
 
-61. Šio įstatymo 9 straipsnio 8–10 dalys, 13, 14, 141, 142, 15, 151, 152, 153, 154, 155, 156, 441 straipsniai, 50 straipsnio 3 ir 4 dalys ir 97 straipsnio 7–12 dalys netaikomi Reglamento (ES) 2019/2033 1 straipsnio 2 ir 5 dalyse nurodytoms finansų maklerio įmonėms. Tokioms finansų maklerio įmonėms mutatis mutandis taikomi riziką ribojantys reikalavimai, kurie nurodomi Reglamento (ES) 2019/2033 1 straipsnio 5 dalies šeštojoje pastraipoje ir taikomi kredito įstaigoms.
+61. Šio įstatymo 9 straipsnio 8–10 dalys, 13, 14, 141, 142, 15, 151, 152, 153, 154 straipsniai, išskyrus 154 straipsnio 1 dalies 1, 3 ir 4 punktus, 155, 156, 441 straipsniai, 50 straipsnio 3 ir 4 dalys ir 97 straipsnio 7–12 dalys netaikomi Reglamento (ES) 2019/2033 1 straipsnio 2 ir 5 dalyse nurodytoms finansų maklerio įmonėms. Tokioms finansų maklerio įmonėms mutatis mutandis taikomi riziką ribojantys reikalavimai, kurie nurodomi Reglamento (ES) 2019/2033 1 straipsnio 5 dalies šeštojoje pastraipoje ir taikomi kredito įstaigoms.
 Papildyta straipsnio dalimi:
 [Nr. XIV-821](../../pakeitimai/2021/XIV-821.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27710
+Straipsnio dalies pakeitimai:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
 
 62. Šio įstatymo 9 straipsnio 8–10 dalys, 441, 154 straipsnio 7–10 dalys, 155 ir 156 straipsniai netaikomi mažoms ir tarpusavio sąsajų neturinčioms finansų maklerio įmonėms.
 Papildyta straipsnio dalimi:
@@ -107,11 +111,17 @@ Papildyta straipsnio dalimi:
 
 7. Šis įstatymas nesuteikia teisės teikti investicinių paslaugų sandorio šalies teisėmis, kai sandorius sudaro viešieji juridiniai asmenys, atliekantys valstybės skolos valdymo funkcijas, taip pat Europos centrinių bankų sistemos nariai, atliekantys Sutartyje dėl Europos Sąjungos veikimo ir Protokole (Nr. 4) dėl Europos centrinių bankų sistemos ir Europos Centrinio Banko statuto nustatytas funkcijas ar atliekantys analogiškas funkcijas pagal valstybių narių nacionalinę teisę.
 
-8. Visos daugiašalės sistemos privalo veikti arba pagal šio įstatymo II skyriaus nuostatas, reglamentuojančias daugiašalių prekybos sistemų ar organizuotos prekybos sistemų veiklą, arba pagal šio įstatymo III skyriaus nuostatas, reglamentuojančias reguliuojamos rinkos veiklą.
+8. Neteko galios nuo 2026-04-29
+Straipsnio dalies naikinimas:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
 
-9. Finansų maklerio įmonės ir kredito įstaigos, kurios organizuotai, dažnai, sistemingai ir dideliu mastu, vykdydamos klientų pavedimus, sudaro sandorius savo sąskaita už reguliuojamos rinkos, daugiašalės prekybos sistemos arba organizuotos prekybos sistemos ribų, turi laikytis Reglamento (ES) Nr. 600/2014 III antraštinėje dalyje nustatytų reikalavimų.
+9. Neteko galios nuo 2026-04-29
+Straipsnio dalies naikinimas:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
 
-10. Nepažeidžiant Reglamento (ES) Nr. 600/2014 23 ir 28 straipsniuose nustatytų reikalavimų, visiems finansinių priemonių sandoriams, kurie sudaromi ne daugiašalėse sistemose arba ne sisteminę prekybą vykdančių finansų maklerio įmonių, kaip nurodyta šio straipsnio 8 ir 9 dalyse, taikomi Reglamento (ES) Nr. 600/2014 III antraštinėje dalyje nustatyti reikalavimai.
+10. Neteko galios nuo 2026-04-29
+Straipsnio dalies naikinimas:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
 
 101. Patvirtinti informacijos apie sandorius skelbimo subjektai ir patvirtinti pranešimų apie sandorius teikimo subjektai, kuriems, vadovaujantis Reglamento (ES) Nr. 600/2014 2 straipsnio 3 dalies nuostata, taikoma Europos vertybinių popierių ir rinkų institucijos priežiūros išimtis ir kurie turi priežiūros institucijos licenciją, kuria suteikiama teisė teikti informacijos apie sandorius paslaugas, privalo laikytis šiame įstatyme ir Reglamente (ES) Nr. 600/2014 nustatytų veiklos sąlygų.
 Papildyta straipsnio dalimi:
@@ -157,7 +167,9 @@ Straipsnio dalies naikinimas:
 
 6. Daugiašalė prekybos sistema – finansų maklerio įmonės arba reguliuojamos rinkos operatoriaus administruojama daugiašalė sistema, kurioje pagal neleidžiančias veikti savo nuožiūra taisykles suderinami trečiųjų asmenų ketinimai pirkti ir parduoti finansines priemones, lemiantys sandorių dėl finansinių priemonių sudarymą.
 
-7. Daugiašalė sistema – sistema, kurioje tarpusavyje derinami daugelio trečiųjų asmenų ketinimai dėl finansinių priemonių pirkimo ir pardavimo.
+7. Neteko galios nuo 2026-04-29
+Straipsnio dalies naikinimas:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
 
 8. Depozitoriumo pakvitavimas – kapitalo rinkoje cirkuliuojantis perleidžiamasis vertybinis popierius, kurio turėtojui priklauso nuosavybės teisės į kitoje valstybėje įsteigto emitento vertybinius popierius, kuris gali būti įtrauktas į prekybą reguliuojamoje rinkoje ir kuriuo prekiaujama, nepaisant prekybos kitoje valstybėje įsteigto emitento vertybiniais popieriais.
 
@@ -417,7 +429,9 @@ Papildyta straipsnio dalimi:
 
 39. Mažos ir vidutinės įmonės – įmonės, kurių vidutinė rinkos kapitalizacija per pastaruosius 3 kalendorinius metus kiekvienų metų pabaigoje nesiekė 200 milijonų eurų.
 
-40. Mažų ir vidutinių įmonių augimo rinka – daugiašalė prekybos sistema, kuriai suteiktas mažų ir vidutinių įmonių augimo rinkos statusas pagal šio įstatymo 25 straipsnyje nustatytus reikalavimus.
+40. Mažų ir vidutinių įmonių augimo rinka – daugiašalė prekybos sistema arba jos segmentas, kuriems suteiktas mažų ir vidutinių įmonių augimo rinkos statusas pagal šio įstatymo 25 straipsnyje nustatytus reikalavimus.
+Straipsnio dalies pakeitimai:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
 
 401. Mišrią veiklą vykdanti kontroliuojančioji bendrovė – patronuojančioji įmonė, kurios nors viena patronuojamoji įmonė yra finansų maklerio įmonė, išskyrus finansų kontroliuojančiąją (holdingo) bendrovę, investicinę kontroliuojančiąją bendrovę, kredito įstaigą, finansų maklerio įmonę ar mišrios veiklos finansų kontroliuojančiąją įmonę.
 Papildyta straipsnio dalimi:
@@ -569,11 +583,12 @@ Straipsnio dalies naikinimas:
 
 77. Trečiosios valstybės priežiūros institucija – institucija, atliekanti šiame įstatyme nurodytoms priežiūros institucijos funkcijoms analogiškas finansinių priemonių rinkų priežiūros funkcijas ne valstybėje narėje.
 
-771. Turto valdytojas – finansų maklerio įmonė ir kredito įstaiga, teikianti investuotojams finansinių priemonių portfelio valdymo paslaugas, kolektyvinio investavimo subjekto valdymo įmonė ar investicinė bendrovė, turinti licenciją pagal Lietuvos Respublikos kolektyvinio investavimo subjektų įstatymą ir (arba) Lietuvos Respublikos alternatyviųjų kolektyvinio investavimo subjektų valdytojų įstatymą.
+771. Turto valdytojas – finansų maklerio įmonė ir kredito įstaiga, teikianti investuotojams finansinių priemonių portfelio valdymo paslaugas, kolektyvinio investavimo subjekto valdymo įmonė ar investicinė bendrovė-valdytoja, turinti licenciją pagal Lietuvos Respublikos kolektyvinio investavimo subjektų įstatymą ir (arba) Lietuvos Respublikos alternatyviųjų kolektyvinio investavimo subjektų valdytojų įstatymą, kita įmonė, valdanti pensijų fondus.
 Papildyta straipsnio dalimi:
 [Nr. XIII-2252](../../pakeitimai/2019/XIII-2252.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11172
 Straipsnio dalies pakeitimai:
 [Nr. XV-298](../../pakeitimai/2025/XV-298.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11967
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
 
 78. Vadovai:
 
@@ -915,17 +930,27 @@ Papildyta straipsnio dalimi:
 
 5. Kai priežiūros institucija priima arba panaikina šio straipsnio 2 dalyje nurodytą sprendimą, ji nedelsdama apie tai praneša finansų maklerio įmonei ir Europos bankininkystės institucijai.
 
-6. Jeigu finansų maklerio įmonė nustato, kad ji nebeatitinka Reglamento (ES) 2019/2033 12 straipsnio 1 dalyje nurodytų sąlygų, nedelsdama apie tai praneša priežiūros institucijai ir privalo pradėti laikytis šio įstatymo 9 straipsnio 8–10 dalyse, 154, 155 ir 441 straipsniuose nurodytų reikalavimų ne vėliau kaip po 12 mėnesių nuo tos dienos, kai ji pati nustatė, kad neatitinka Reglamento (ES) 2019/2033 12 straipsnio 1 dalyje nurodytų sąlygų.
+6. Jeigu finansų maklerio įmonė nustato, kad ji nebeatitinka Reglamento (ES) 2019/2033 12 straipsnio 1 dalyje nurodytų sąlygų, nedelsdama apie tai praneša priežiūros institucijai ir privalo pradėti laikytis šio įstatymo 9 straipsnio 8–10 dalyse, 154, 155, 156 straipsniuose, 16 straipsnio 1 ir 11 dalyse ir 441 straipsnyje nurodytų reikalavimų ne vėliau kaip po 12 mėnesių nuo tos dienos, kai ji pati nustatė, kad neatitinka Reglamento (ES) 2019/2033 12 straipsnio 1 dalyje nurodytų sąlygų.
+Straipsnio dalies pakeitimai:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
 
-7. Šio įstatymo 9 straipsnio 8–10 dalys, 154, 155, 156 ir 441 straipsniai ir Reglamento (ES) 2019/2033 8 straipsnis finansų maklerio įmonei taikomi individualiai.
+7. Šio įstatymo 9 straipsnio 8–10 dalys, 154, 155, 156 straipsniai, 16 straipsnio 1 ir 11 dalys ir 441 straipsnis ir Reglamento (ES) 2019/2033 8 straipsnis finansų maklerio įmonei taikomi individualiai.
+Straipsnio dalies pakeitimai:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
 
-8. Jeigu finansų maklerio įmonei taikomos Reglamento (ES) 2019/2033 7 straipsnio nuostatos, šio įstatymo 9 straipsnio 8–10 dalyse, 154, 155, 156 ir 441 straipsniuose nurodyti reikalavimai jai taikomi individualiai ir konsoliduotai.
+8. Jeigu finansų maklerio įmonei taikomos Reglamento (ES) 2019/2033 7 straipsnio nuostatos, šio įstatymo 9 straipsnio 8–10 dalyse, 154, 155, 156 straipsniuose, 16 straipsnio 1 ir 11 dalyse ir 441 straipsnyje nurodyti reikalavimai jai taikomi individualiai ir konsoliduotai.
+Straipsnio dalies pakeitimai:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
 
-9. Šio įstatymo 9 straipsnio 8–10 dalyse, 10, 154, 155, 156 ir 441 straipsniuose nurodyti reikalavimai netaikomi konsoliduotos būklės patronuojamosioms įmonėms, kurios įsteigtos trečiosiose valstybėse, jeigu finansų maklerio įmonės patronuojančioji įmonė, veikianti ar įsteigta Europos Sąjungoje, priežiūros institucijai gali įrodyti, kad taikyti šiuos reikalavimus tai patronuojamajai įmonei yra neteisėta pagal trečiosios valstybės, kurioje ji yra, teisės aktus.
+9. Šio įstatymo 9 straipsnio 8–10 dalyse, 10, 154, 155, 156 straipsniuose, 16 straipsnio 1 ir 11 dalyse ir 441 straipsnyje nurodyti reikalavimai netaikomi konsoliduotos būklės patronuojamosioms įmonėms, kurios įsteigtos trečiosiose valstybėse, jeigu finansų maklerio įmonės patronuojančioji įmonė, veikianti ar įsteigta Europos Sąjungoje, priežiūros institucijai gali įrodyti, kad taikyti šiuos reikalavimus tai patronuojamajai įmonei yra neteisėta pagal trečiosios valstybės, kurioje ji yra, teisės aktus.
+Straipsnio dalies pakeitimai:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
 
 10. Šio straipsnio 2–5 dalys netaikomos prekiautojams biržos prekėmis ir apyvartiniais taršos leidimais.
 
-11. Jeigu finansų maklerio įmonė nustato, kad ji atitinka visas Reglamento (ES) 2019/2033 12 straipsnio 1 dalyje nurodytas sąlygas, nedelsdama apie tai praneša priežiūros institucijai ir, praėjus 6 mėnesių nepertraukiamam sąlygų atitikties laikotarpiui, jai nebetaikomi šio įstatymo 9 straipsnio 8–10 dalyse, 154, 155, 156 ir 441 straipsniuose nurodyti reikalavimai.
+11. Jeigu finansų maklerio įmonė nustato, kad ji atitinka visas Reglamento (ES) 2019/2033 12 straipsnio 1 dalyje nurodytas sąlygas, nedelsdama apie tai praneša priežiūros institucijai ir, praėjus 6 mėnesių nepertraukiamam sąlygų atitikties laikotarpiui, jai nebetaikomi šio įstatymo 9 straipsnio 8–10 dalyse, 154, 155, 156 straipsniuose, 16 straipsnio 1 ir 11 dalyse ir 441 straipsnyje nurodyti reikalavimai.
+Straipsnio dalies pakeitimai:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
 
 Straipsnio pakeitimai:
 [Nr. XIV-821](../../pakeitimai/2021/XIV-821.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27710
@@ -962,7 +987,10 @@ Papildyta straipsniu:
 
 142 straipsnis. Papildomas likvidumo reikalavimas
 
-1. Priežiūros institucija gali finansų maklerio įmonei taikyti papildomą likvidumo reikalavimą tik kai, atlikusi šio įstatymo 152 straipsnyje nurodytą priežiūrinį tikrinimą ir vertinimą ir (ar) šio įstatymo 153 straipsnyje nurodytą vertinimą dėl vidaus modelių taikymo, nustato, kad:
+1. Priežiūros institucija finansų maklerio įmonei turi taikyti papildomą likvidumo reikalavimą tik kai, atlikusi šio įstatymo 152 straipsnyje nurodytą priežiūrinį tikrinimą ir vertinimą ir (ar) šio įstatymo 153 straipsnyje nurodytą vertinimą dėl vidaus modelių taikymo, nustato, kad:
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
 
 1) finansų maklerio įmonei kyla likvidumo rizika ir ji nėra padengta, kaip tai nustatyta Reglamento (ES) 2019/2033 V antraštinėje dalyje;
 
@@ -1087,7 +1115,9 @@ Straipsnio dalies pakeitimai:
 
 10. Finansų maklerio įmonė užtikrina, kad priežiūros funkciją atliekantys vadovai ir rizikos komitetas būtų aprūpinti ištekliais, reikalingais pareigoms atlikti, taip pat gautų visą reikiamą informaciją ir galėtų kreiptis į išorės ekspertus savo kompetencijai priklausančiais klausimais.
 
-11. Šio straipsnio 7−10 dalyse nurodyti reikalavimai netaikomi mažoms ir tarpusavio sąsajų neturinčioms finansų maklerio įmonėms.
+11. Neteko galios nuo 2026-04-29
+Straipsnio dalies naikinimas:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
 
 Papildyta straipsniu:
 [Nr. XIV-821](../../pakeitimai/2021/XIV-821.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27710
@@ -1145,7 +1175,9 @@ Papildyta straipsniu:
 
 7. Nustatant veiklos rezultatų vertinimo priemones, kurios naudojamos kintamojo atlygio fondui apskaičiuoti, turi būti įvertinamos esamos ir būsimos rizikos ir su kapitalo ir likvidumo reikalavimais susijusios sąnaudos, kaip tai nurodyta Reglamente (ES) 2019/2033.
 
-8. Ne mažiau kaip 50 procentų kintamojo atlygio turi sudaryti finansų maklerio įmonės akcijos, kitos nuosavybės priemonės, su akcijomis susijusios priemonės arba kitos lygiavertės nepiniginės priemonės, nepiniginės priemonės, kurios nustatomos atsižvelgiant į valdomų portfelių sudėtį, papildomo 1 lygio arba 2 lygio kapitalo priemonės, kaip jos suprantamos pagal Reglamentą (ES) Nr. 575/2013, arba kitos priemonės, kurios gali būti konvertuojamos į 1 lygio kapitalą arba nurašomos ir kurios tinkamai parodo finansų maklerio įmonės kredito kokybę.
+8. Ne mažiau kaip 50 procentų kintamojo atlygio turi sudaryti finansų maklerio įmonės akcijos, kitos nuosavybės priemonės, su akcijomis susijusios priemonės arba kitos lygiavertės nepiniginės priemonės, nepiniginės priemonės, kurios nustatomos atsižvelgiant į valdomų portfelių sudėtį, papildomo 1 lygio arba 2 lygio kapitalo priemonės, kaip jos suprantamos pagal Reglamentą (ES) Nr. 575/2013, arba kitos priemonės, kurios gali būti konvertuojamos į bendrą 1 lygio nuosavą kapitalą arba nurašomos ir kurios tinkamai parodo veiklą tęsti besitikinčios finansų maklerio įmonės kredito kokybę.
+Straipsnio dalies pakeitimai:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
 
 9. Kintamajam atlygiui, mokamam šio straipsnio 8 dalyje nurodytomis priemonėmis, turi būti nustatytas šių priemonių perleidimo teisės terminas, siekiant, kad individualūs darbuotojo tikslai derėtų su finansų maklerio įmonės, jos kreditorių, klientų ilgalaikiais tikslais. Priežiūros institucijos leidimu kintamasis atlygis gali būti mokamas šio straipsnio 8 dalyje nenurodytomis priemonėmis, jeigu finansų maklerio įmonė neišleidžia šio straipsnio 8 dalyje nurodytų priemonių.
 
@@ -1253,7 +1285,9 @@ Straipsnio dalies pakeitimai:
 
 8. Finansų rinkos dalyvių asociacija ne rečiau kaip kartą per metus savo interneto svetainėje skelbia per metus įvykusių finansų maklerio egzaminų skaičių, juose dalyvavusių asmenų skaičių, atestuotų finansų maklerių skaičių, gautus skundus dėl egzaminavimo ir išvadas dėl skundų pagrįstumo, vidinio veiklos kokybės vertinimo rezultatus, nustatytus pažeidimus, suinteresuotų šalių nuomonę apie šios veiklos kokybę, taip pat kitus reikšmingus duomenis. Šioje dalyje nurodyti duomenys ir informacija skelbiami tik juos apibendrinus ar nuasmeninus.
 
-9. Finansų maklerio egzaminą išlaikiusių asmenų sąrašas, nurodant vardus ir pavardes, skelbiamas finansų rinkos dalyvių asociacijos interneto svetainėje.
+9. Finansų maklerio egzaminą išlaikiusių asmenų sąrašas, nurodant vardus ir pavardes, skelbiamas finansų rinkos dalyvių asociacijos interneto svetainėje. Sąrašas skelbiamas siekiant sudaryti galimybę klientams pasitikrinti, ar fizinis asmuo turi teisę vykdyti finansų maklerio veiklą. Sąraše esantys finansų maklerių duomenys skelbiami tol, kol finansų makleris turi teisę vykdyti finansų maklerio veiklą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
 
 10. Atestuotas finansų makleris privalo mokytis ir kelti savo kvalifikaciją ne mažiau kaip 15 valandų per metus. Finansų maklerio įmonė turi užtikrinti, o priežiūros institucijos reikalavimu – įrodyti, kad fiziniai asmenys, įmonės vardu teikiantys klientams informaciją apie finansines priemones, įmonės teikiamas investicines ar papildomas paslaugas, turi tinkamą kvalifikaciją šio įstatymo nustatytų reikalavimų laikymuisi užtikrinti ir nuolat tobulina savo kvalifikaciją.
 
@@ -1498,6 +1532,14 @@ FINANSŲ MAKLERIO ĮMONIŲ VEIKLAI KELIAMI REIKALAVIMAI
 
 4. Finansų maklerio įmonės privalo priežiūros institucijos nustatytais atvejais ir tvarka atskleisti visuomenei informaciją apie savo veiklą.
 
+5. Priežiūros institucija turi teisę reikalauti, kad finansų maklerio įmonės, kurios nėra mažos ir tarpusavio sąsajų neturinčios finansų maklerio įmonės, ir finansų maklerio įmonės, nurodytos Reglamento (ES) 2019/2033 46 straipsnio 2 dalyje, skelbtų šio reglamento 46 straipsnyje nurodytą informaciją dažniau nei kartą per metus. Priežiūros institucija taip pat turi teisę nustatyti tokios informacijos paskelbimo terminus ir reikalauti šią informaciją skelbti visuomenės informavimo priemonėse, visų pirma – finansų maklerio įmonių interneto svetainėse.
+Papildyta straipsnio dalimi:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
+
+6. Priežiūros institucija turi teisę reikalauti, kad patronuojančiosios įmonės kasmet skelbtų visą savo teisinės struktūros ir finansų maklerio įmonių grupės valdymo bei organizacinės struktūros aprašymą arba nuorodas į atitinkamą informaciją pagal šio įstatymo 7 straipsnio 1 dalies 4–6 ir 10 punktus, 11 straipsnio 22, 23 dalis ir 16 straipsnio 1, 11 dalis.
+Papildyta straipsnio dalimi:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
+
 28 straipsnis. Pareiga vengti interesų konfliktų
 
 1. Finansų maklerio įmonė privalo vengti interesų konfliktų ir imtis visų reikalingų priemonių, skirtų nustatyti ir valdyti interesų konfliktus, kylančius tarp įmonės, jos vadovų, darbuotojų, priklausomų tarpininkų, taip pat kitų su įmone tiesiogiai ar netiesiogiai kontrolės ryšiais susijusių asmenų ir įmonės klientų arba vien tik tarp įmonės klientų, kai interesų konfliktai kyla įmonei teikiant investicines paslaugas, papildomas paslaugas arba jų derinį, taip pat kai interesų konfliktai kyla dėl trečiojo asmens finansų maklerio įmonei mokamo bet kokio pobūdžio užmokesčio, komisinio atlyginimo arba dėl finansų maklerio įmonės atlyginimų politikos ir kitų skatinimo priemonių.
@@ -1630,14 +1672,19 @@ Straipsnio dalies pakeitimai:
 
 291 straipsnis. Subordinuotųjų tinkamų įsipareigojimų pardavimas neprofesionaliesiems klientams
 
-1. Pardavėjas ‒ finansų maklerio įmonė, kredito įstaiga, valdymo įmonė, kuri turi valdymo įmonės licenciją pagal Kolektyvinio investavimo subjektų įstatymą ir (arba) Alternatyviųjų kolektyvinio investavimo subjektų valdytojų įstatymą, kurioje numatyta šios valdymo įmonės teisė teikti investicines paslaugas, taip pat kitose valstybėse narėse įsteigtos valdymo įmonės, turinčios valdymo įmonės licenciją pagal tų valstybių teisės aktus, perkeliančius 2009 m. liepos 13 d. Europos Parlamento ir Tarybos direktyvą 2009/65/EB dėl įstatymų ir kitų teisės aktų, susijusių su kolektyvinio investavimo į perleidžiamus vertybinius popierius subjektais (KIPVPS), derinimo (su visais pakeitimais), arba pagal 2011 m. birželio 8 d. Europos Parlamento ir Tarybos direktyvą 2011/61/ES dėl alternatyvaus investavimo fondų valdytojų, kuria iš dalies keičiami direktyvos 2003/41/EB ir 2009/65/EB bei reglamentai (EB) Nr. 1060/2009 ir (ES) Nr. 1095/2010 (su visais pakeitimais), kurioje (valdymo įmonės licencijoje) numatyta teisė teikti investicines paslaugas (toliau kartu šiame straipsnyje – pardavėjas), turi teisę parduoti neprofesionaliajam klientui Lietuvos Respublikoje įsteigtų Finansinio tvarumo įstatymo 1 straipsnio 2 dalyje nurodytų įstaigų išleistus tinkamus įsipareigojimus, tenkinančius visas Reglamento (ES) Nr. 575/2013 72a straipsnyje, išskyrus 72a straipsnio 1 dalies b punktą, ir šio reglamento 72b straipsnio 3–5 dalyse nurodytas sąlygas, jeigu pardavėjas užtikrina, kad pirkimo metu neprofesionaliojo kliento pradinė minimali suma, investuojama į vieną ar kelias šioje dalyje nurodytas įsipareigojimų priemones, ne mažesnė kaip 10 000 eurų.
+1. Pardavėjas ‒ finansų maklerio įmonė, kredito įstaiga, valdymo įmonė, turinti valdymo įmonės licenciją pagal Kolektyvinio investavimo subjektų įstatymą ir (arba) Alternatyviųjų kolektyvinio investavimo subjektų valdytojų įstatymą, kurioje numatyta šios valdymo įmonės teisė teikti investicines paslaugas, taip pat kitose valstybėse narėse įsteigtos valdymo įmonės, turinčios valdymo įmonės licenciją pagal tų valstybių teisės aktus, perkeliančius 2009 m. liepos 13 d. Europos Parlamento ir Tarybos direktyvą 2009/65/EB dėl įstatymų ir kitų teisės aktų, susijusių su kolektyvinio investavimo į perleidžiamus vertybinius popierius subjektais (KIPVPS), derinimo (su visais pakeitimais), arba pagal 2011 m. birželio 8 d. Europos Parlamento ir Tarybos direktyvą 2011/61/ES dėl alternatyvaus investavimo fondų valdytojų, kuria iš dalies keičiami direktyvos 2003/41/EB ir 2009/65/EB bei reglamentai (EB) Nr. 1060/2009 ir (ES) Nr. 1095/2010, (su visais pakeitimais), kurioje (valdymo įmonės licencijoje) numatyta teisė teikti investicines paslaugas, (toliau kartu šiame straipsnyje – pardavėjas) – turi teisę parduoti neprofesionaliajam klientui Lietuvos Respublikoje įsteigtų Finansinio tvarumo įstatymo 1 straipsnio 2 dalyje nurodytų įstaigų išleistus tinkamus įsipareigojimus, tenkinančius visas Reglamento (ES) Nr. 575/2013 72a straipsnyje nurodytas sąlygas, išskyrus 72a straipsnio 1 dalies b punkte ir šio reglamento 72b straipsnio 3–5 dalyse nurodytas sąlygas, jeigu pardavėjas užtikrina, kad pirkimo metu neprofesionaliojo kliento pradinė minimali suma, investuojama į vieną ar kelias šioje dalyje nurodytas įsipareigojimų priemones, ne mažesnė kaip 10 000 eurų.
+Straipsnio dalies pakeitimai:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
 
 2. Pardavėjas turi teisę parduoti kitose valstybėse narėse įsteigtų Finansinio tvarumo įstatymo 1 straipsnio 2 dalyje nurodytų įstaigų išleistus šio straipsnio 1 dalyje nurodytus įsipareigojimus neprofesionaliajam klientui, jeigu tokių įsipareigojimų minimali nominalioji vertė ne mažesnė kaip 50 000 eurų.
-291 straipsnio redakcija, įsigaliojanti kitą darbo dieną po Lietuvos banko pranešimo Teisės aktų registro tvarkytojui, kad Lietuvos Respublikoje įsteigtų bankų ir centrinių kredito unijų, kurioms taikomas Lietuvos Respublikos finansinio tvarumo įstatymo 26 straipsnyje nurodytas reikalavimas, bendra turto vertė viršija 50 milijardų eurų, gavimo dienos:
+TAR pastaba. 291 straipsnio redakcija, įsigaliojanti kitą darbo dieną po Lietuvos banko pranešimo Teisės aktų registro tvarkytojui, kad Lietuvos Respublikoje įsteigtų bankų ir centrinių kredito unijų, kurioms taikomas Lietuvos Respublikos finansinio tvarumo įstatymo 26 straipsnyje nurodytas reikalavimas, bendra turto vertė viršija 50 milijardų eurų, gavimo dienos:
 
 291 straipsnis. Subordinuotųjų tinkamų įsipareigojimų pardavimas neprofesionaliesiems klientams
 
-Pardavėjas ‒ finansų maklerio įmonė, kredito įstaiga, valdymo įmonė, kuri turi valdymo įmonės licenciją pagal Kolektyvinio investavimo subjektų įstatymą ir (arba) Alternatyviųjų kolektyvinio investavimo subjektų valdytojų įstatymą, kurioje numatyta šios valdymo įmonės teisė teikti investicines paslaugas, taip pat kitose valstybėse narėse įsteigtos valdymo įmonės, turinčios valdymo įmonės licenciją pagal tų valstybių teisės aktus, perkeliančius 2009 m. liepos 13 d. Europos Parlamento ir Tarybos direktyvą 2009/65/EB dėl įstatymų ir kitų teisės aktų, susijusių (su kolektyvinio investavimo į perleidžiamus vertybinius popierius subjektais (KIPVPS), derinimo su visais pakeitimais), arba pagal 2011 m. birželio 8 d. Europos Parlamento ir Tarybos direktyvą 2011/61/ES dėl alternatyvaus investavimo fondų valdytojų, kuria iš dalies keičiami direktyvos 2003/41/EB ir 2009/65/EB bei reglamentai (EB) Nr. 1060/2009 ir (ES) Nr. 1095/2010 (su visais pakeitimais), kurioje (valdymo įmonės licencijoje) numatyta teisė teikti investicines paslaugas (toliau kartu šiame straipsnyje – pardavėjas), turi teisę parduoti neprofesionaliajam klientui Finansinio tvarumo įstatymo 1 straipsnio 2 dalyje nurodytų įstaigų išleistus tinkamus įsipareigojimus, tenkinančius visas Reglamento (ES) Nr. 575/2013 72a straipsnyje, išskyrus 72a straipsnio 1 dalies b punktą, ir šio reglamento 72b straipsnio 3–5 dalyse nurodytas sąlygas, jeigu tokių įsipareigojimų minimali nominalioji vertė ne mažesnė kaip 50 000 eurų.
+Pardavėjas ‒ finansų maklerio įmonė, kredito įstaiga, valdymo įmonė, kuri turi valdymo įmonės licenciją pagal Kolektyvinio investavimo subjektų įstatymą ir (arba) Alternatyviųjų kolektyvinio investavimo subjektų valdytojų įstatymą, kurioje numatyta šios valdymo įmonės teisė teikti investicines paslaugas, taip pat kitose valstybėse narėse įsteigtos valdymo įmonės, turinčios valdymo įmonės licenciją pagal tų valstybių teisės aktus, perkeliančius 2009 m. liepos 13 d. Europos Parlamento ir Tarybos direktyvą 2009/65/EB dėl įstatymų ir kitų teisės aktų, susijusių su kolektyvinio investavimo į perleidžiamus vertybinius popierius subjektais (KIPVPS), derinimo (su visais pakeitimais), arba pagal 2011 m. birželio 8 d. Europos Parlamento ir Tarybos direktyvą 2011/61/ES dėl alternatyvaus investavimo fondų valdytojų, kuria iš dalies keičiami direktyvos 2003/41/EB ir 2009/65/EB bei reglamentai (EB) Nr. 1060/2009 ir (ES) Nr. 1095/2010 (su visais pakeitimais), kurioje (valdymo įmonės licencijoje) numatyta teisė teikti investicines paslaugas, (toliau kartu šiame straipsnyje – pardavėjas) turi teisę parduoti neprofesionaliajam klientui Finansinio tvarumo įstatymo 1 straipsnio 2 dalyje nurodytų įstaigų išleistus tinkamus įsipareigojimus, tenkinančius visas Reglamento (ES) Nr. 575/2013 72a straipsnyje nurodytas sąlygas, išskyrus 72a straipsnio 1 dalies b punkte ir šio reglamento 72b straipsnio 3–5 dalyse nurodytas sąlygas, jeigu tokių įsipareigojimų minimali nominalioji vertė ne mažesnė kaip 50 000 eurų.
+
+Straipsnio pakeitimai:
+[Nr. XV-860](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06969
 
 Papildyta straipsniu:
 [Nr. XIV-767](../../pakeitimai/2021/XIV-767.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26896
@@ -1726,11 +1773,15 @@ Straipsnio dalies pakeitimai:
 
 3. Siekdama tinkamai įvykdyti šio straipsnio 1 dalyje nurodytą pareigą tais atvejais, kai yra dvi ar daugiau tarpusavyje konkuruojančių prekybos vietų, kuriose gali būti įvykdytas kliento pavedimas, finansų maklerio įmonė turi įvertinti ir palyginti rezultatus, kurie būtų pasiekti vykdant kliento pavedimą kiekvienoje iš šių pavedimų vykdymo vietų, įtrauktų į finansų maklerio įmonės pavedimų vykdymo politikos aprašą, atsižvelgdama į finansų maklerio įmonei sumokamą komisinį atlyginimą ir pavedimo vykdymo išlaidas, patiriamas vykdant pavedimą kiekvienoje iš tinkamų pavedimo vykdymo vietų.
 
-4. Finansų maklerio įmonė neturi teisės priimti jokio atlygio, nuolaidos ar nepiniginės naudos už tai, kad ji perduoda klientų pavedimus vykdyti į konkrečią prekybos vietą ar pavedimų vykdymo vietą, kai tai pažeistų šio straipsnio 1, 2 ir 3 dalyse, šio įstatymo 16 straipsnio 2–7 dalyse, 28 ir 29 straipsniuose nustatytus užmokesčio, komisinio atlyginimo arba kitokios nepiniginės naudos teikimo ar gavimo reikalavimus arba pareigą vengti interesų konfliktų.
+4. Neteko galios nuo 2026-04-29
+Straipsnio dalies naikinimas:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
 
-41. Dėl finansinių priemonių, kurioms taikoma prekybos pareiga pagal Reglamento (ES) Nr. 600/2014 23 ir 28 straipsnius, kiekviena prekybos vieta (įskaitant sisteminę prekybą vykdančias finansų maklerio įmones), o dėl kitų finansinių priemonių – kiekviena pavedimų vykdymo vieta turi ne rečiau kaip kartą per metus viešai skelbti, netaikydama jokių mokesčių ar rinkliavų, duomenis apie sandorių vykdymo kokybę toje prekybos ar sandorių sudarymo vietoje, o sandorį kliento naudai įvykdžiusi finansų maklerio įmonė turi informuoti klientą, kur pavedimas buvo įvykdytas. Periodinėse ataskaitose turi būti pateikiama informacija apie atskirų finansinių priemonių kainą, sandorių sudarymo išlaidas, greitį ir tikimybę.
+41. Dėl finansinių priemonių, kurioms taikoma prekybos pareiga pagal Reglamento (ES) Nr. 600/2014 23 ir 28 straipsnius, finansų maklerio įmonė, įvykdžiusi pavedimą kliento vardu, turi informuoti klientą, kurioje prekybos vietoje pavedimas buvo įvykdytas.
 Papildyta straipsnio dalimi:
 [Nr. XIV-821](../../pakeitimai/2021/XIV-821.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27710
+Straipsnio dalies pakeitimai:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
 
 5. Neteko galios nuo 2022-02-28.
 Straipsnio dalies pakeitimai:
@@ -1744,9 +1795,13 @@ Straipsnio dalies pakeitimai:
 
 9. Jeigu pavedimų vykdymo politikos apraše nustatyta, kad klientų pavedimai gali būti vykdomi už prekybos vietos ribų, finansų maklerio įmonė privalo apie šią galimybę pranešti klientui papildomai. Prieš pradėdama vykdyti kliento pavedimą už prekybos vietos ribų, finansų maklerio įmonė turi gauti aiškų išankstinį kliento sutikimą. Toks sutikimas gali būti bendro pobūdžio arba dėl kiekvieno sandorio atskirai.
 
-10. Finansų maklerio įmonės, vykdančios klientų pavedimus, pagal sudaromų sandorių mastą ir kiekvieną finansinių priemonių tipą turi viešai skelbti metinį apibendrintą pranešimą apie 5 pagrindines pavedimų vykdymo vietas, kuriose vykdė klientų pavedimus per praėjusius metus, ir informaciją apie pasiektą pavedimų vykdymo kokybę.
+10. Neteko galios nuo 2026-04-29
+Straipsnio dalies naikinimas:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
 
-11. Finansų maklerio įmonė, vykdanti klientų pavedimus, privalo periodiškai stebėti, ar pavedimams vykdyti naudojamos priemonės ir pavedimų vykdymo politika yra veiksmingos, o nustačiusi jų trūkumų, – nedelsdama, kai tai tampa įmanoma, juos ištaisyti. Finansų maklerio įmonė turi periodiškai stebėti ir analizuoti, ar pavedimų vykdymo vietos, numatytos pavedimų vykdymo politikos apraše, leidžia pasiekti geriausią rezultatą klientui ir ar pavedimams vykdyti naudojamos priemonės neturi būti tobulinamos, atsižvelgiant, inter alia, į pagal šio straipsnio 5 ir 9 dalyse paskelbtą informaciją. Finansų maklerio įmonė privalo pranešti klientams apie visus esminius pavedimams vykdyti naudojamų priemonių arba pavedimų vykdymo politikos pasikeitimus.
+11. Finansų maklerio įmonė, vykdanti klientų pavedimus, privalo periodiškai stebėti, ar pavedimams vykdyti naudojamos priemonės ir pavedimų vykdymo politika yra veiksmingos, o nustačiusi jų trūkumų, – nedelsdama, kai tai tampa įmanoma, juos ištaisyti. Finansų maklerio įmonė turi periodiškai stebėti ir analizuoti, ar pavedimų vykdymo vietos, numatytos pavedimų vykdymo politikos apraše, leidžia pasiekti geriausią rezultatą klientui ir ar pavedimams vykdyti naudojamos priemonės neturi būti tobulinamos. Finansų maklerio įmonė privalo pranešti klientams apie visus esminius pavedimams vykdyti naudojamų priemonių arba pavedimų vykdymo politikos pasikeitimus.
+Straipsnio dalies pakeitimai:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
 
 12. Finansų maklerio įmonė kliento pageidavimu privalo klientui įrodyti, kad jo pavedimas buvo įvykdytas laikantis pavedimų vykdymo politikos reikalavimų.
 
@@ -1871,7 +1926,9 @@ Pakeistas skirsnio pavadinimas:
 
 40 straipsnis. Daugiašalės prekybos sistemos veiklos taisyklių ir kitų nustatytų pareigų laikymosi priežiūra
 
-1. Finansų maklerio įmonės ir rinkos operatoriai, administruojantys daugiašalę prekybos sistemą arba organizuotos prekybos sistemą, privalo nustatyti priemones ir procedūras, skirtas prižiūrėti, kaip daugiašalės prekybos sistemos arba organizuotos prekybos sistemos nariai, dalyviai ar naudotojai laikosi jos veiklos taisyklių, ir užtikrinti veiksmingą tokių priemonių ir procedūrų taikymą. Finansų maklerio įmonės ir rinkos operatoriai, administruojantys daugiašalę prekybos sistemą arba organizuotos prekybos sistemą, privalo stebėti savo sistemose perduodamus pavedimus (įskaitant atšauktus pavedimus) ir sudaromus sandorius, nustatyti sistemos taisyklių pažeidimus, nesąžiningos prekybos sąlygas, elgesį, kuris draudžiamas pagal Reglamentą (ES) Nr. 596/2014, ir su finansine priemone susijusių sistemų trikdžius ir užkirsti jiems kelią, taip pat skirti išteklius, reikalingus tokios stebėsenos veiksmingumui užtikrinti.
+1. Finansų maklerio įmonės ir rinkos operatoriai, administruojantys daugiašalę prekybos sistemą arba organizuotos prekybos sistemą, privalo nustatyti priemones ir procedūras, skirtas prižiūrėti, kaip daugiašalės prekybos sistemos arba organizuotos prekybos sistemos nariai, dalyviai ar naudotojai laikosi jos veiklos taisyklių, ir užtikrinti veiksmingą tokių priemonių ir procedūrų taikymą, taip pat privalo taikyti priemones, kuriomis būtų užtikrinama duomenų kokybės standartų atitiktis pagal Reglamento (ES) Nr. 600/2014 22b straipsnį. Finansų maklerio įmonės ir rinkos operatoriai, administruojantys daugiašalę prekybos sistemą arba organizuotos prekybos sistemą, privalo stebėti savo sistemose perduodamus pavedimus (įskaitant atšauktus pavedimus) ir sudaromus sandorius, nustatyti sistemos taisyklių pažeidimus, nesąžiningos prekybos sąlygas, elgesį, kuris draudžiamas pagal Reglamentą (ES) Nr. 596/2014, ir su finansine priemone susijusių sistemų trikdžius ir užkirsti jiems kelią, taip pat skirti išteklius, reikalingus tokios stebėsenos veiksmingumui užtikrinti.
+Straipsnio dalies pakeitimai:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
 
 2. Finansų maklerio įmonės ir rinkos operatoriai, administruojantys daugiašalę prekybos sistemą arba organizuotos prekybos sistemą, privalo pranešti priežiūros institucijai apie nustatytus šiurkščius sistemos taisyklių pažeidimus, nesąžiningos prekybos sąlygas, elgesio, kuris draudžiamas pagal Reglamentą (ES) Nr. 596/2014, atvejus ir su finansine priemone susijusių sistemų trikdžių atvejus. Finansų maklerio įmonės ir rinkos operatoriai, administruojantys daugiašalę prekybos sistemą arba organizuotos prekybos sistemą, privalo nedelsdami pateikti priežiūros institucijai informaciją, susijusią su galimais pažeidimais, taip pat visapusiškai bendradarbiauti tiriant galimo piktnaudžiavimo rinka toje sistemoje atvejus.
 
@@ -2010,9 +2067,13 @@ FINANSŲ MAKLERIO ĮMONIŲ TEISĖS
 
 1. Kitoje valstybėje narėje įsteigta finansų maklerio įmonė arba kredito įstaiga turi teisę teikti investicines ir papildomas paslaugas Lietuvos Respublikoje nesteigdama filialo, jeigu teisę teikti konkrečias investicines ar papildomas paslaugas suteikia finansų maklerio įmonės arba kredito įstaigos priežiūros institucijos išduota licencija. Papildomos paslaugos gali būti teikiamos tik tuo atveju, jeigu teikiama bent viena investicinė paslauga.
 
-2. Kitoje valstybėje narėje įsteigta finansų maklerio įmonė turi teisę pradėti teikti investicines paslaugas Lietuvos Respublikoje nesteigdama filialo arba pakeisti Lietuvos Respublikoje teikiamų investicinių paslaugų apimtį po to, kai priežiūros institucija gauna finansų maklerio įmonės priežiūros institucijos pranešimą, kuriame nurodoma, kad finansų maklerio įmonė ketina Lietuvos Respublikoje teikti investicines paslaugas arba keisti jų apimtį, ir numatomos vykdyti veiklos programą, kurioje nurodomos planuojamos teikti investicinės ir papildomos paslaugos, informaciją, ar finansų maklerio įmonė ketina naudotis priklausomų tarpininkų paslaugomis, taip pat informaciją apie skiriamų priklausomų tarpininkų tapatybes (vardus ir pavardes). Šią informaciją priežiūros institucija paskelbia viešai ne vėliau kaip per 3 darbo dienas.
+2. Kitoje valstybėje narėje įsteigta finansų maklerio įmonė turi teisę pradėti teikti investicines paslaugas Lietuvos Respublikoje nesteigdama filialo arba pakeisti Lietuvos Respublikoje teikiamų investicinių paslaugų apimtį po to, kai priežiūros institucija gauna finansų maklerio įmonės priežiūros institucijos pranešimą, kuriame nurodoma, kad finansų maklerio įmonė ketina Lietuvos Respublikoje teikti investicines paslaugas arba keisti jų apimtį, ir numatomos vykdyti veiklos programą, kurioje nurodomos planuojamos teikti investicinės ir papildomos paslaugos, informaciją, ar finansų maklerio įmonė ketina naudotis priklausomų tarpininkų paslaugomis, taip pat informaciją apie skiriamų priklausomų tarpininkų tapatybes (vardus ir pavardes). Šią informaciją priežiūros institucija paskelbia viešai ne vėliau kaip per 3 darbo dienas. Priklausomų tarpininkų sąrašas skelbiamas siekiant sudaryti galimybę klientams pasitikrinti, ar priklausomas tarpininkas turi teisę vykdyti veiklą ir kokios finansų maklerio įmonės vardu jis veikia. Sąraše esantys priklausomo tarpininko duomenys skelbiami tol, kol priklausomas tarpininkas turi teisę vykdyti veiklą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
 
-3. Kitoje valstybėje narėje įsteigta licencijuota kredito įstaiga turi teisę pradėti teikti investicines ir papildomas paslaugas Lietuvos Respublikoje, pasinaudodama kitoje valstybėje narėje įsteigtų priklausomų tarpininkų paslaugomis, po to, kai priežiūros institucija gauna informaciją apie priklausomų tarpininkų tapatybę (vardus ir pavardes) iš kredito įstaigos priežiūros institucijos. Šią informaciją priežiūros institucija paskelbia viešai ne vėliau kaip per 3 darbo dienas.
+3. Kitoje valstybėje narėje įsteigta licencijuota kredito įstaiga turi teisę pradėti teikti investicines ir papildomas paslaugas Lietuvos Respublikoje, pasinaudodama kitoje valstybėje narėje įsteigtų priklausomų tarpininkų paslaugomis, po to, kai priežiūros institucija gauna informaciją apie priklausomų tarpininkų tapatybę (vardus ir pavardes) iš kredito įstaigos priežiūros institucijos. Šią informaciją priežiūros institucija paskelbia viešai ne vėliau kaip per 3 darbo dienas. Priklausomų tarpininkų sąrašas skelbiamas siekiant sudaryti galimybę klientams pasitikrinti, ar priklausomas tarpininkas turi teisę vykdyti veiklą ir kokios finansų maklerio įmonės vardu jis veikia. Sąraše esantys priklausomo tarpininko duomenys skelbiami tol, kol priklausomas tarpininkas turi teisę vykdyti veiklą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
 
 4. Jeigu šio straipsnio 2 ir 3 dalyse nurodyti duomenys ir informacija pasikeičia, finansų maklerio įmonė arba kredito įstaiga privalo apie numatomus pasikeitimus pranešti savo buveinės valstybės narės priežiūros institucijai. Priežiūros institucija turi teisę gauti tokios informacijos pasikeitimo patvirtinimo dokumentus.
 
@@ -2052,7 +2113,9 @@ FINANSŲ MAKLERIO ĮMONIŲ TEISĖS
 
 3. Šio straipsnio 2 dalyje nurodyta informacija turi būti audituojama ir, kai įmanoma, skelbiama kaip metinių finansinių ataskaitų priedas arba kaip konsoliduotųjų finansinių ataskaitų, kai rengiamos, priedas.
 
-4. Finansų maklerio įmonė, atitinkanti šio įstatymo 154 straipsnio 7 dalyje nurodytas sąlygas, privalo viešai paskelbti informaciją, nurodytą Reglamento (ES) 2019/2033 52 straipsnyje, tame straipsnyje nustatyta tvarka.
+4. Finansų maklerio įmonė, atitinkanti šio įstatymo 156 straipsnio 16 dalyje nurodytas sąlygas, privalo viešai paskelbti informaciją, nurodytą Reglamento (ES) 2019/2033 52 straipsnyje, tame straipsnyje nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
 
 Papildyta straipsniu:
 [Nr. XIV-821](../../pakeitimai/2021/XIV-821.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27710
@@ -2164,9 +2227,10 @@ Straipsnio punkto pakeitimai:
 
 15) kitą priežiūros institucijos nustatytą informaciją, reikalingą įvertinti, ar trečiosios valstybės įmonė ir jos filialas atitinka šiame skirsnyje nustatytus reikalavimus.
 
-9. Priežiūros institucija išduoda leidimą verstis trečiosios valstybės įmonės filialo veikla tik įsitikinusi, kad trečiosios valstybės įmonė ir jos filialas atitinka šio straipsnio 7 dalyje nustatytus reikalavimus. Priežiūros institucija kiekvienais metais Europos vertybinių popierių ir rinkų institucijai pateikia Lietuvos Respublikoje veikiančių trečiųjų valstybių įmonių filialų sąrašą.
+9. Priežiūros institucija išduoda leidimą verstis trečiosios valstybės įmonės filialo veikla tik įsitikinusi, kad trečiosios valstybės įmonė ir jos filialas atitinka šio straipsnio 7 dalyje ir 50 straipsnio 3 dalyje nustatytus reikalavimus. Priežiūros institucija kiekvienais metais Europos vertybinių popierių ir rinkų institucijai pateikia Lietuvos Respublikoje veikiančių trečiųjų valstybių įmonių filialų sąrašą.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-821](../../pakeitimai/2021/XIV-821.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27710
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
 
 10. Priežiūros institucija atsisako išduoti leidimą verstis trečiosios valstybės įmonės filialo veikla, jeigu trečiosios valstybės įmonė ir (arba) jos filialas neatitinka reikalavimų, nustatytų šio straipsnio 7 dalyje, ir (arba) nepateikia šio straipsnio 8 dalyje ir šio įstatymo 50 straipsnio 3 dalyje nurodytų dokumentų, taip pat kitais šio įstatymo 7 straipsnyje nurodytais pagrindais.
 Straipsnio dalies pakeitimai:
@@ -2209,7 +2273,9 @@ Papildyta straipsnio dalimi:
 
 2) duomenis apie filialo, kuriam išduotas veiklos leidimas, Lietuvos Respublikoje teikiamų paslaugų ir vykdomos veiklos mastą ir apimtį;
 
-3) duomenis apie apyvartą ir apibendrintą turto vertę, teikiant šio straipsnio 3 dalies 2 punkte nurodytas paslaugas ir vykdant veiklą;
+3) duomenis apie apyvartą ir apibendrintą turto vertę, teikiant šios dalies 2 punkte nurodytas paslaugas ir vykdant veiklą;
+Straipsnio punkto pakeitimai:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
 
 4) trečiosios valstybės grupės, kuriai priklauso veiklos leidimą turintis filialas, pavadinimą.
 
@@ -2447,9 +2513,17 @@ Straipsnio punkto naikinimas:
 
 6) turėti nuolat pakankamus finansinius išteklius, užtikrinančius tinkamą reguliuojamos rinkos veikimą, atsižvelgiant į šioje reguliuojamoje rinkoje sudaromų sandorių pobūdį ir apimtį, taip pat rizikos, kuri būdinga reguliuojamos rinkos veiklai, pobūdį ir laipsnį;
 
-7) turėti priemonių ir procedūrų, kurios užtikrintų, kad nuosavos lėšos būtų investuojamos laikantis saugumo, likvidumo ir diversifikavimo principų.
+7) turėti priemonių ir procedūrų, kurios užtikrintų, kad nuosavos lėšos būtų investuojamos laikantis saugumo, likvidumo ir diversifikavimo principų;
 Papildyta straipsnio punktu:
 [Nr. XIII-2358](../../pakeitimai/2019/XIII-2358.md), 2019-07-16, paskelbta TAR 2019-07-19, i. k. 2019-11980
+
+8) taikyti priemones, kuriomis būtų užtikrinama duomenų kokybės standartų atitiktis pagal Reglamento (ES) Nr. 600/2014 22b straipsnį;
+Papildyta straipsnio punktu:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
+
+9) turėti bent 3 aktyvius daugiašalės prekybos sistemos arba organizuotos prekybos sistemos narius ar naudotojus, kurie turėtų galimybę sąveikauti tarpusavyje ir su visais kitais daugiašalės prekybos sistemos arba organizuotos prekybos sistemos nariais ar naudotojais kainos formavimo srityje.
+Papildyta straipsnio punktu:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
 
 2. Rinkos operatorius neturi teisės vykdyti klientų pavedimų sudarydamas sandorius nuosavomis lėšomis, taip pat neturi teisės dalyvauti tarpininko suderintuose sandoriuose toje reguliuojamoje rinkoje, kurios operatorius jis yra.
 
@@ -2589,6 +2663,10 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2974](../../pakeitimai/2020/XIII-2974.md), 2020-05-21, paskelbta TAR 2020-05-29, i. k. 2020-11674
 
+5. Akcijoms, kurios turi ne Europos ekonominėje erdvėje išduotą finansinių priemonių tarptautinį identifikacinį numerį – ISIN kodą, arba akcijoms, kurios turi Europos ekonominėje erdvėje išduotą ISIN kodą ir kuriomis prekiaujama trečiosios valstybės prekybos vietoje vietos valiuta arba ne Europos ekonominės erdvės valiuta, kaip nurodyta Reglamento (ES) Nr. 600/2014 23 straipsnio 1 dalies a punkte, kurių pardavimo vieta, likvidumo požiūriu esanti tinkamiausia rinka, yra trečiojoje valstybėje, reguliuojamos rinkos operatorius gali taikyti tokį pat kainos kitimo žingsnio dydį, koks taikomas tai pardavimo vietai.
+Papildyta straipsnio dalimi:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
+
 68 straipsnis. Susitarimai su pagrindine sandorio šalimi, tarpuskaitos ir atsiskaitymo susitarimai
 
 1. Reguliuojamos rinkos turi teisę sudaryti atitinkamus susitarimus su kitos valstybės narės pagrindine sandorio šalimi arba tarpuskaitos namais ir atsiskaitymo sistema, siekiant, kad rinkos dalyviai galėtų pasinaudoti visų arba kai kurių sandorių tarpuskaitos ir (arba) atsiskaitymo paslaugomis.
@@ -2623,9 +2701,15 @@ Straipsnio dalies pakeitimai:
 
 5. Reguliuojamoje rinkoje turi būti taikomos veiksmingos sistemos, procedūros ir priemonės, kad būtų atmetami pavedimai, kurie viršija iš anksto nustatytą mastą ir kainų ribas arba yra akivaizdžiai klaidingi.
 
-6. Reguliuojamoje rinkoje turi būti nustatytos priemonės, leidžiančios laikinai sustabdyti arba apriboti prekybą, jeigu šioje ar susijusioje rinkoje per trumpąjį laikotarpį matyti, kad labai svyruoja finansinės priemonės kaina, o išimtiniais atvejais – atšaukti, pakeisti arba koreguoti bet kokį sandorį. Reguliuojamoje rinkoje turi būti užtikrinta, jog prekybos sustabdymo parametrai būtų nustatyti taip, kad būtų atsižvelgiama į skirtingų turto klasių ir poklasių likvidumą, rinkos modelio pobūdį ir naudotojų tipus ir kad jų pakaktų siekiant išvengti didelių prekybos tvarkos sutrikimų.
+6. Esant nepaprastajai padėčiai reguliuojamoje rinkoje, jeigu šioje ar susijusioje rinkoje per trumpąjį laikotarpį matyti, kad labai svyruoja finansinės priemonės kaina, turi būti nustatytos priemonės, leidžiančios laikinai sustabdyti arba apriboti prekybą, o išimtiniais atvejais – atšaukti, pakeisti arba koreguoti bet kokį sandorį. Reguliuojamoje rinkoje turi būti užtikrinta, jog prekybos sustabdymo arba apribojimo parametrai būtų nustatyti taip, kad būtų atsižvelgiama į skirtingų turto klasių ir poklasių likvidumą, rinkos modelio pobūdį ir naudotojų tipus ir kad jų pakaktų siekiant išvengti didelių prekybos tvarkos sutrikimų.
+Straipsnio dalies pakeitimai:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
 
 7. Reguliuojama rinka privalo pateikti nuoseklią ir palyginamą informaciją apie prekybos sustabdymo parametrus ir visus reikšmingus šių parametrų pokyčius priežiūros institucijai. Šią informaciją priežiūros institucija praneša Europos vertybinių popierių ir rinkų institucijai. Kai reguliuojama rinka ypač svarbi tos finansinės priemonės likvidumui, laikinai sustabdžius prekybą bet kurioje valstybėje narėje, toje prekybos vietoje turi būti įdiegtos būtinos sistemos ir procedūros, reikalingos priežiūros institucijoms informuoti, kad jos galėtų derinti atsakomuosius veiksmus visoje rinkoje ir nustatyti, ar derėtų laikinai sustabdyti prekybą kitose prekybos vietose, kuriose prekiaujama finansine priemone, kol prekyba bus atnaujinta pradinėje rinkoje.
+
+71. Rinkos operatoriaus valdomoje interneto svetainėje privaloma atskleisti prekybos sustabdymo arba apribojimo aplinkybes ir pagrindinių tuo tikslu naudotų techninių parametrų nustatymo principus. Kai reguliuojama rinka nesustabdo ir neapriboja prekybos, nepaisydama didelio kainų pokyčio, darančio poveikį finansinei priemonei ar susijusioms finansinėms priemonėms, dėl kurių vienoje ar keliose rinkose susidaro nustatytą tvarką pažeidžiančių prekybos sąlygų, priežiūros institucija gali imtis priemonių normaliam rinkų veikimui atkurti, įskaitant šio įstatymo 93 straipsnio 5 dalies 3 ir 6 punktuose ir 102 straipsnio 3 dalies 1 ir 19 punktuose nurodytų priežiūros įgaliojimų naudojimą.
+Papildyta straipsnio dalimi:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
 
 8. Reguliuojamoje rinkoje privaloma taikyti veiksmingas sistemas, procedūras ir priemones, taip pat reikalauti, kad jos nariai arba dalyviai atliktų tinkamus algoritmų testavimus, ir sudaryti palankias sąlygas šiems testavimams atlikti, kaip numatyta Reglamento (ES) 2022/2554 II ir IV skyriuose, siekiant:
 Straipsnio dalies pakeitimai:
@@ -2655,9 +2739,9 @@ Straipsnio dalies pakeitimai:
 
 18. Priežiūros institucijos reikalavimu reguliuojamoje rinkoje turi būti pateikti duomenys, susiję su pavedimų registracijos žurnalu, arba priežiūros institucijai suteikiama prieiga prie pavedimų registracijos žurnalo, kad būtų galima stebėti prekybą.
 
-71 straipsnis. Verslo laikrodžių sinchronizavimas
-
-Visos prekybos vietos ir dalyviai turi sinchronizuoti verslo laikrodžius, kuriuos naudoja visų praneštinų įvykių datai ir laikui fiksuoti.
+71 straipsnis. Neteko galios nuo 2026-04-29
+Straipsnio naikinimas:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
 
 IV SKYRIUS
 BIRŽOS PREKIŲ IŠVESTINIŲ FINANSINIŲ PRIEMONIŲ POZICIJŲ APRIBOJIMAI, VALDYMO KONTROLĖ IR ATSKAITOMYBĖ
@@ -2882,7 +2966,9 @@ Straipsnio dalies pakeitimai:
 
 11. Kolektyvinio investavimo subjekto investiciniai vienetai ar akcijos gali būti, o Kolektyvinio investavimo subjektų įstatyme nustatytais atvejais privalo būti traukiami į aukščiausiojo ir žemesniojo finansinių priemonių apskaitos lygių apskaitą. Kolektyvinio investavimo subjektų išleistų finansinių priemonių, įtrauktų į aukščiausiojo ir žemesniojo finansinių priemonių apskaitos lygių arba tik žemesniojo finansinių priemonių apskaitos lygio apskaitą, apskaitai mutatis mutandis taikomi šio įstatymo reikalavimai.
 
-12. Centrinių depozitoriumų ir sąskaitų tvarkytojų aukščiausiuoju ir žemesniuoju finansinių priemonių apskaitos lygiais tvarkomos finansinės priemonės privalo turėti finansinių priemonių tarptautinį identifikacinį numerį – ISIN kodą.
+12. Centrinių depozitoriumų ir sąskaitų tvarkytojų aukščiausiuoju ir žemesniuoju finansinių priemonių apskaitos lygiais tvarkomos finansinės priemonės privalo turėti ISIN kodą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
 
 89 straipsnis. Finansinių priemonių įvykiai ir su finansinėmis priemonėmis susijusios informacijos pateikimas
 
@@ -3321,7 +3407,9 @@ Straipsnio punkto pakeitimai:
 
 15) jai pateikti papildomą informaciją, reikalingą priežiūros funkcijoms atlikti, arba ją teikti dažniau;
 
-16) vykdyti specialius likvidumo reikalavimus;
+16) vykdyti papildomus likvidumo reikalavimus;
+Straipsnio punkto pakeitimai:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
 
 17) viešai atskleisti papildomą informaciją;
 
@@ -3367,10 +3455,11 @@ Straipsnio punkto numeracijos pakeitimas:
 
 3) kyla grėsmė finansų maklerio įmonės, finansų patarėjo įmonės, trečiosios valstybės įmonės filialo, rinkos operatoriaus, informacijos apie sandorius paslaugų teikėjo ar centrinio depozitoriumo veiklos stabilumui ir patikimumui arba siekiant išvengti esminės žalos ar nepataisomų pasekmių visuomenės ir (arba) investuotojų interesams.
 
-5. Pagal šio straipsnio 3 dalies 6 ir 16 punktus nustatant tinkamą individualaus nuosavų lėšų reikalavimo dydį, taip pat specialius likvidumo reikalavimus, atsižvelgiama į kiekybinius ir kokybinius priežiūros institucijos atlikto priežiūrinio tikrinimo ir vertinimo rezultatus, finansų maklerio įmonės valdymo struktūrą, rizikos nustatymo, valdymo, vidaus kontrolės procesus.
+5. Pagal šio straipsnio 3 dalies 6 ir 16 punktus nustatant tinkamą individualaus nuosavų lėšų reikalavimo dydį, taip pat papildomus likvidumo reikalavimus, atsižvelgiama į kiekybinius ir kokybinius priežiūros institucijos atlikto priežiūrinio tikrinimo ir vertinimo rezultatus, finansų maklerio įmonės valdymo struktūrą, rizikos nustatymo, valdymo, vidaus kontrolės procesus.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-767](../../pakeitimai/2021/XIV-767.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26896
 [Nr. XIV-821](../../pakeitimai/2021/XIV-821.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27710
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
 
 6. Šio straipsnio 4 dalies 1 ir 3 punktuose nurodytais atvejais priežiūros institucija, mutatis mutandis vadovaudamasi Lietuvos banko įstatymo 421 straipsnyje teismo leidimams nustatyta tvarka, turi teisę prašyti teismo nutartimi laikinai areštuoti šio straipsnio 3 dalyje nurodytų asmenų turtą. Priežiūros institucijos prašymus dėl turto areštavimo nagrinėja pirmosios instancijos administracinis teismas.
 Straipsnio dalies pakeitimai:
@@ -3664,9 +3753,11 @@ Straipsnio punkto pakeitimai:
 
 18) laikinai uždraudžia finansų maklerio įmonei būti reguliuojamos rinkos arba daugiašalės prekybos sistemos nare arba dalyve, organizuotos prekybos sistemos kliente.
 
-19) dėl Reglamento (ES) 2020/1503 pažeidimo laikinai uždraudžia šį Reglamentą pažeidusiam sutelktinio finansavimo paslaugų teikėjo valdymo organo nariui ar kitam fiziniam asmeniui, kuris laikomas atsakingu už pažeidimą, atlikti vadovaujamas funkcijas sutelktinio finansavimo paslaugų teikėjų įmonėse;
+19) dėl Reglamento (ES) 2020/1503 pažeidimo uždraudžia šį reglamentą pažeidusiam sutelktinio finansavimo paslaugų teikėjo valdymo organo nariui ar kitam fiziniam asmeniui, kuris laikomas atsakingu už pažeidimą, atlikti vadovaujamas funkcijas sutelktinio finansavimo paslaugų teikėjų įmonėse;
 Papildyta straipsnio punktu:
 [Nr. XIV-821](../../pakeitimai/2021/XIV-821.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27710
+Straipsnio punkto pakeitimai:
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
 
 20) pagrindinei sandorio šaliai paskiria, laikydamasi Reglamente (ES) 2021/23 nustatytų sąlygų, laikinąjį administratorių.
 Papildyta straipsnio punktu:
@@ -3830,104 +3921,61 @@ priedas
 
 1. 2001 m. gegužės 28 d. Europos Parlamento ir Tarybos direktyva 2001/34/EB dėl vertybinių popierių įtraukimo į biržos oficialųjį prekybos sąrašą ir dėl informacijos, kuri turi būti skelbiama apie tuos vertybinius popierius.
 
-2. 2009 m. rugsėjo 16 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 1060/2009 dėl kredito reitingų agentūrų su paskutiniais pakeitimais, padarytais 2013 m. gegužės 21 d. Europos Parlamento ir Tarybos reglamentu (ES) Nr. 462/2013.
+2. 2009 m. rugsėjo 16 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 1060/2009 dėl kredito reitingų agentūrų su paskutiniais pakeitimais, padarytais 2023 m. gruodžio 13 d. Europos Parlamento ir Tarybos reglamentu (ES) 2023/2869.
 
-3. 2012 m. kovo 14 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 236/2012 dėl skolintų vertybinių popierių pardavimo ir tam tikrų kredito įsipareigojimų neįvykdymo apsikeitimo sandorių aspektų su paskutiniais pakeitimais, padarytais 2014 m. liepos 23 d. Europos Parlamento ir Tarybos reglamentu (ES) Nr. 909/2014.
-Punkto pakeitimai:
-[Nr. XIV-2888](../../pakeitimai/2024/XIV-2715.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13497
+3. 2012 m. kovo 14 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 236/2012 dėl skolintų vertybinių popierių pardavimo ir tam tikrų kredito įsipareigojimų neįvykdymo apsikeitimo sandorių aspektų su paskutiniais pakeitimais, padarytais 2023 m. gruodžio 13 d. Europos Parlamento ir Tarybos reglamentu (ES) 2023/2845.
 
-4. 2012 m. liepos 4 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 648/2012 dėl ne biržos išvestinių finansinių priemonių, pagrindinių sandorio šalių ir sandorių duomenų saugyklų su paskutiniais pakeitimais, padarytais 2021 m. vasario 10 d. Europos Parlamento ir Tarybos reglamentu (ES) 2021/168.
-Punkto pakeitimai:
-[Nr. XIV-2888](../../pakeitimai/2024/XIV-2715.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13497
+4. 2012 m. liepos 4 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 648/2012 dėl ne biržos išvestinių finansinių priemonių, pagrindinių sandorio šalių ir sandorių duomenų saugyklų su paskutiniais pakeitimais, padarytais 2024 m. lapkričio 27 d. Europos Parlamento ir Tarybos reglamentu (ES) 2024/2987.
 
-5. 2013 m. birželio 26 d. Europos Parlamento ir Tarybos direktyva 2013/36/ES dėl galimybės verstis kredito įstaigų veikla ir dėl riziką ribojančios kredito įstaigų ir investicinių įmonių priežiūros, kuria iš dalies keičiama Direktyva 2002/87/EB ir panaikinamos direktyvos 2006/48/EB bei 2006/49/EB, su paskutiniais pakeitimais, padarytais 2021 m. vasario 16 d. Europos Parlamento ir Tarybos direktyva (ES) 2021/338.
-Punkto pakeitimai:
-[Nr. XIV-767](../../pakeitimai/2021/XIV-767.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26896
-[Nr. XIV-821](../../pakeitimai/2021/XIV-821.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27710
-[Nr. XIV-2888](../../pakeitimai/2024/XIV-2715.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13497
+5. 2013 m. birželio 26 d. Europos Parlamento ir Tarybos direktyva 2013/36/ES dėl galimybės verstis kredito įstaigų veikla ir dėl riziką ribojančios kredito įstaigų ir investicinių įmonių priežiūros, kuria iš dalies keičiama Direktyva 2002/87/EB ir panaikinamos direktyvos 2006/48/EB bei 2006/49/EB, su paskutiniais pakeitimais, padarytais 2024 m. lapkričio 27 d. Europos Parlamento ir Tarybos reglamentu (ES) 2024/2994.
 
-6. 2013 m. birželio 26 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 575/2013 dėl prudencinių reikalavimų kredito įstaigoms ir investicinėms įmonėms ir kuriuo iš dalies keičiamas Reglamentas (ES) Nr. 648/2012 su paskutiniais pakeitimais, padarytais 2020 m. birželio 24 d. Europos Parlamento ir Tarybos reglamentu (ES) 2020/873.
-Punkto pakeitimai:
-[Nr. XIV-767](../../pakeitimai/2021/XIV-767.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26896
+6. 2013 m. birželio 26 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 575/2013 dėl riziką ribojančių reikalavimų kredito įstaigoms, kuriuo iš dalies keičiamas Reglamentas (ES) Nr. 648/2012 su paskutiniais pakeitimais, padarytais 2025 m. birželio 17 d. Europos Parlamento ir Tarybos reglamentu (ES) 2025/1215.
 
-7. 2014 m. balandžio 16 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 596/2014 dėl piktnaudžiavimo rinka (Piktnaudžiavimo rinka reglamentas) ir kuriuo panaikinama Europos Parlamento ir Tarybos direktyva 2003/6/EB ir Komisijos direktyvos 2003/124/EB, 2003/125/EB ir 2004/72/EB su paskutiniais pakeitimais, padarytais 2016 m. birželio 23 d. Europos Parlamento ir Tarybos reglamentu (ES) Nr. 2016/1033.
+7. 2014 m. balandžio 16 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 596/2014 dėl piktnaudžiavimo rinka (Piktnaudžiavimo rinka reglamentas) ir kuriuo panaikinama Europos Parlamento ir Tarybos direktyva 2003/6/EB ir Komisijos direktyvos 2003/124/EB, 2003/125/EB ir 2004/72/EB su paskutiniais pakeitimais, padarytais 2024 m. spalio 23 d. Europos Parlamento ir Tarybos reglamentu (ES) 2024/2809.
 
-8. 2014 m. gegužės 14 d. Europos Parlamento ir Tarybos direktyva 2014/65/ES dėl finansinių priemonių rinkų, kuria iš dalies keičiamos Direktyva 2002/92/EB ir Direktyva 2011/61/ES, su paskutiniais pakeitimais, padarytais 2022 m. gegužės 30 d. Europos Parlamento ir Tarybos reglamentu (ES) 2022/858.
-Punkto pakeitimai:
-[Nr. XIV-821](../../pakeitimai/2021/XIV-821.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27710
-[Nr. XIV-1893](../../pakeitimai/2023/XIV-1589.md), 2023-04-25, paskelbta TAR 2023-05-05, i. k. 2023-08612
+8. 2014 m. gegužės 14 d. Europos Parlamento ir Tarybos direktyva 2014/65/ES dėl finansinių priemonių rinkų, kuria iš dalies keičiamos Direktyva 2002/92/EB ir Direktyva 2011/61/ES, su paskutiniais pakeitimais, padarytais 2024 m. spalio 23 d. Europos Parlamento ir Tarybos direktyva (ES) 2024/2811.
 
-9. 2014 m. gegužės 15 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 600/2014 dėl finansinių priemonių rinkų, kuriuo iš dalies keičiamas Reglamentas (ES) Nr. 648/2012, su paskutiniais pakeitimais, padarytais 2022 m. gegužės 30 d. Europos Parlamento ir Tarybos reglamentu (ES) 2022/858.
-Punkto pakeitimai:
-[Nr. XIV-2888](../../pakeitimai/2024/XIV-2715.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13497
+9. 2014 m. gegužės 15 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 600/2014 dėl finansinių priemonių rinkų, kuriuo iš dalies keičiamas Reglamentas (ES) Nr. 648/2012, su paskutiniais pakeitimais, padarytais 2024 m. spalio 23 d. Europos Parlamento ir Tarybos reglamentu (ES) 2024/2809.
 
-10. 2014 m. gegužės 15 d. Europos Parlamento ir Tarybos direktyva 2014/59/ES, kuria nustatoma kredito įstaigų ir investicinių įmonių gaivinimo ir pertvarkymo sistema ir iš dalies keičiamos Tarybos direktyva 82/891/EEB, direktyvos 2001/24/EB, 2002/47/EB, 2004/25/EB, 2005/56/EB, 2007/36/EB, 2011/35/ES, 2012/30/ES bei 2013/36/ES ir Europos Parlamento ir Tarybos reglamentai (ES) Nr. 1093/2010 bei (ES) Nr. 648/2012, su paskutiniais pakeitimais, padarytais 2020 m. gruodžio 16 d. Europos Parlamento ir Tarybos reglamentu (ES) 2021/23.
-Punkto pakeitimai:
-[Nr. XIV-767](../../pakeitimai/2021/XIV-767.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26896
-[Nr. XIV-821](../../pakeitimai/2021/XIV-821.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27710
-[Nr. XIV-2888](../../pakeitimai/2024/XIV-2715.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13497
+10. 2014 m. gegužės 15 d. Europos Parlamento ir Tarybos direktyva 2014/59/ES, kuria nustatoma kredito įstaigų ir investicinių įmonių gaivinimo ir pertvarkymo sistema ir iš dalies keičiamos Tarybos direktyva 82/891/EEB, direktyvos 2001/24/EB, 2002/47/EB, 2004/25/EB, 2005/56/EB, 2007/36/EB, 2011/35/ES, 2012/30/ES bei 2013/36/ES ir Europos Parlamento ir Tarybos reglamentai (ES) Nr. 1093/2010 bei (ES) Nr. 648/2012, su paskutiniais pakeitimais, padarytais 2024 m. balandžio 11 d. Europos Parlamento ir Tarybos reglamentu (ES) 2024/1174.
 
-11. 2014 m. liepos 23 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 909/2014 dėl atsiskaitymo už vertybinius popierius gerinimo Europos Sąjungoje ir centrinių vertybinių popierių depozitoriumų, kuriuo iš dalies keičiamos direktyvos 98/26/EB ir 2014/65/ES bei Reglamentas (ES) Nr. 236/2012, su paskutiniais pakeitimais, padarytais 2022 m. gegužės 30 d. Europos Parlamento ir Tarybos reglamentu (ES) 2022/858.
-Punkto pakeitimai:
-[Nr. XIV-2888](../../pakeitimai/2024/XIV-2715.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13497
+11. 2014 m. liepos 23 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 909/2014 dėl atsiskaitymo už vertybinius popierius gerinimo Europos Sąjungoje ir centrinių vertybinių popierių depozitoriumų, kuriuo iš dalies keičiamos direktyvos 98/26/EB ir 2014/65/ES bei Reglamentas (ES) Nr. 236/2012, su paskutiniais pakeitimais, padarytais 2023 m. gruodžio 13 d. Europos Parlamento ir Tarybos reglamentu (ES) 2023/2845.
 
-12. 2014 m. lapkričio 26 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 1286/2014 dėl mažmeninių investicinių produktų paketų ir draudimo principu pagrįstų investicinių produktų (MIPP ir DIP) pagrindinės informacijos dokumentų.
+12. 2014 m. lapkričio 26 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 1286/2014 dėl mažmeninių investicinių produktų paketų ir draudimo principu pagrįstų investicinių produktų (MIPP ir DIP) pagrindinės informacijos dokumentų su paskutiniais pakeitimais, padarytais 2023 m. gruodžio 13 d. Europos Parlamento ir Tarybos reglamentu (ES) 2023/2869.
 
-13. 2015 m. lapkričio 25 d. Europos Parlamento ir Tarybos reglamentas (ES) 2015/2365 dėl vertybinių popierių įsigijimo finansavimo sandorių ir pakartotinio naudojimo skaidrumo ir kuriuo iš dalies keičiamas Reglamentas (ES) Nr. 648/2012 su paskutiniais pakeitimais, padarytais 2020 m. gruodžio 16 d. Europos Parlamento ir Tarybos reglamentu (ES) 2021/23.
-Punkto pakeitimai:
-[Nr. XIV-2888](../../pakeitimai/2024/XIV-2715.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13497
+13. 2015 m. lapkričio 25 d. Europos Parlamento ir Tarybos reglamentas (ES) 2015/2365 dėl vertybinių popierių įsigijimo finansavimo sandorių ir pakartotinio naudojimo skaidrumo ir kuriuo iš dalies keičiamas Reglamentas (ES) Nr. 648/2012 su paskutiniais pakeitimais, padarytais 2023 m. gruodžio 13 d. Europos Parlamento ir Tarybos reglamentu (ES) 2023/2869.
 
-14. 2016 m. birželio 8 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 2016/1011 dėl indeksų, kurie kaip lyginamieji indeksai naudojami finansinėse priemonėse ir finansinėse sutartyse arba siekiant įvertinti investicinių fondų veiklos rezultatus, kuriuo iš dalies keičiami direktyvos 2008/48/EB ir 2014/17/ES bei Reglamentas (ES) Nr. 596/2014, su paskutiniais pakeitimais, padarytais 2021 m. vasario 10 d. Europos Parlamento ir Tarybos reglamentu (ES) 2021/168.
-Punkto pakeitimai:
-[Nr. XIV-821](../../pakeitimai/2021/XIV-821.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27710
+14. 2016 m. birželio 8 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 2016/1011 dėl indeksų, kurie kaip lyginamieji indeksai naudojami finansinėse priemonėse ir finansinėse sutartyse arba siekiant įvertinti investicinių fondų veiklos rezultatus, kuriuo iš dalies keičiami direktyvos 2008/48/EB ir 2014/17/ES bei Reglamentas (ES) Nr. 596/2014, su paskutiniais pakeitimais, padarytais 2025 m. gegužės 7 d. Europos Parlamento ir Tarybos reglamentu (ES) 2025/914.
 
-15. 2017 m. gegužės 17 d. Europos Parlamento ir Tarybos direktyva (ES) 2017/828, kuria iš dalies keičiamos Direktyvos 2007/36/EB nuostatos, susijusios su akcininkų ilgalaikio dalyvavimo skatinimu.
+15. 2017 m. gegužės 17 d. Europos Parlamento ir Tarybos direktyva (ES) 2017/828, kuria iš dalies keičiamos Direktyvos 2007/36/EB nuostatos, susijusios su akcininkų ilgalaikio dalyvavimo skatinimu, su paskutiniais pakeitimas, padarytais 2023 m. gruodžio 13 d. Europos Parlamento ir Tarybos direktyva (ES) 2023/2864.
 
-16. 2017 m. birželio 14 d. Europos Parlamento ir Tarybos reglamentas (ES) 2017/1129 dėl prospekto, kuris turi būti skelbiamas, kai vertybiniai popieriai siūlomi viešai arba įtraukiami į prekybos reguliuojamoje rinkoje sąrašą, ir kuriuo panaikinama Direktyva 2003/71/EB, su paskutiniais pakeitimais, padarytais 2020 m. spalio 7 d. Europos Parlamento ir Tarybos reglamentu (ES) 2020/1503.
-Punkto pakeitimai:
-[Nr. XIV-2888](../../pakeitimai/2024/XIV-2715.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13497
+16. 2017 m. birželio 14 d. Europos Parlamento ir Tarybos reglamentas (ES) 2017/1129 dėl prospekto, kuris turi būti skelbiamas, kai vertybiniai popieriai siūlomi viešai arba įtraukiami į prekybos reguliuojamoje rinkoje sąrašą, ir kuriuo panaikinama Direktyva 2003/71/EB, su paskutiniais pakeitimais, padarytais 2024 m. spalio 23 d. Europos Parlamento ir Tarybos reglamentu (ES) 2024/2809.
 
-17. 2019 m. lapkričio 27 d. Europos Parlamento ir Tarybos direktyva (ES) 2019/2034 dėl investicinių įmonių riziką ribojančios priežiūros, kuria iš dalies keičiamos direktyvos 2002/87/EB, 2009/65/EB, 2011/61/ES, 2013/36/ES, 2014/59/ES ir 2014/65/ES.
-Papildyta punktu:
-[Nr. XIV-821](../../pakeitimai/2021/XIV-821.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27710
+17. 2019 m. lapkričio 27 d. Europos Parlamento ir Tarybos direktyva (ES) 2019/2034 dėl investicinių įmonių riziką ribojančios priežiūros, kuria iš dalies keičiamos direktyvos 2002/87/EB, 2009/65/EB, 2011/61/ES, 2013/36/ES, 2014/59/ES ir 2014/65/ES, su paskutiniais pakeitimas, padarytais 2023 m. gruodžio 13 d. Europos Parlamento ir Tarybos direktyva (ES) 2023/2864.
 
-18. 2019 m. lapkričio 27 d. Europos Parlamento ir Tarybos Reglamentas (ES) 2019/2033 dėl riziką ribojančių reikalavimų investicinėms įmonėms, kuriuo iš dalies keičiami reglamentai (ES) Nr. 1093/2010, (ES) Nr. 575/2013, (ES) Nr. 600/2014 ir (ES) Nr. 806/2014.
-Papildyta punktu:
-[Nr. XIV-821](../../pakeitimai/2021/XIV-821.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27710
+18. 2019 m. lapkričio 27 d. Europos Parlamento ir Tarybos Reglamentas (ES) 2019/2033 dėl riziką ribojančių reikalavimų investicinėms įmonėms, kuriuo iš dalies keičiami reglamentai (ES) Nr. 1093/2010, (ES) Nr. 575/2013, (ES) Nr. 600/2014 ir (ES) Nr. 806/2014, su paskutiniais pakeitimas, padarytais 2023 m. gruodžio 13 d. Europos Parlamento ir Tarybos reglamentu (ES) 2023/2869.
 
-19. 2019 m. lapkričio 27 d. Europos Parlamento ir Tarybos reglamentas (ES) 2019/2088 dėl su tvarumu susijusios informacijos atskleidimo finansinių paslaugų sektoriuje su paskutiniais pakeitimais, padarytais 2020 m. birželio 18 d. Europos Parlamento ir Tarybos reglamentu (ES) 2020/852.
-Papildyta punktu:
-[Nr. XIV-821](../../pakeitimai/2021/XIV-821.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27710
+19. 2019 m. lapkričio 27 d. Europos Parlamento ir Tarybos reglamentas (ES) 2019/2088 dėl su tvarumu susijusios informacijos atskleidimo finansinių paslaugų sektoriuje su paskutiniais pakeitimas, padarytais 2023 m. gruodžio 13 d. Europos Parlamento ir Tarybos reglamentu (ES) 2023/2869.
 
 20. 2020 m. birželio 18 d. Europos Parlamento ir Tarybos reglamentas (ES) 2020/852 dėl sistemos tvariam investavimui palengvinti sukūrimo, kuriuo iš dalies keičiamas Reglamentas (ES) 2019/2088.
-Papildyta punktu:
-[Nr. XIV-821](../../pakeitimai/2021/XIV-821.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27710
 
 21. 2020 m. spalio 7 d. Europos Parlamento ir Tarybos reglamentas (ES) 2020/1503 dėl Europos sutelktinio finansavimo paslaugų verslui teikėjų, kuriuo iš dalies keičiamas Reglamentas (ES) 2017/1129 ir Direktyva (ES) 2019/1937, su paskutiniais pakeitimais, padarytais 2022 m. liepos 12 d. Komisijos deleguotuoju reglamentu (ES) 2022/1988.
-Papildyta punktu:
-[Nr. XIV-821](../../pakeitimai/2021/XIV-821.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27710
-Punkto pakeitimai:
-[Nr. XIV-1495](../../pakeitimai/2022/XIV-1495.md), 2022-11-08, paskelbta TAR 2022-11-09, i. k. 2022-22683
 
 22. 2020 m. gruodžio 16 d. Europos Parlamento ir Tarybos reglamentas (ES) 2021/23 dėl pagrindinių sandorio šalių gaivinimo ir pertvarkymo sistemos, kuriuo iš dalies keičiami reglamentai (ES) Nr. 1095/2010, (ES) Nr. 648/2012, (ES) Nr. 600/2014, (ES) Nr. 806/2014 ir (ES) 2015/2365 ir direktyvos 2002/47/EB, 2004/25/EB, 2007/36/EB, 2014/59/ES ir (ES) 2017/1132.
-Papildyta punktu:
-[Nr. XIV-1455](../../pakeitimai/2022/XIV-1455.md), 2022-10-27, paskelbta TAR 2022-11-07, i. k. 2022-22566
 
 23. 2022 m. gegužės 30 d. Europos Parlamento ir Tarybos reglamentas (ES) 2022/858 dėl paskirstytojo registro technologija grindžiamoms rinkos infrastruktūroms skirtos bandomosios tvarkos, kuriuo iš dalies keičiami reglamentai (ES) Nr. 600/2014 ir (ES) Nr. 909/2014 ir Direktyva 2014/65/ES.
-Papildyta punktu:
-[Nr. XIV-1893](../../pakeitimai/2023/XIV-1589.md), 2023-04-25, paskelbta TAR 2023-05-05, i. k. 2023-08612
 
 24. 2022 m. gruodžio 14 d. Europos Parlamento ir Tarybos direktyva (ES) 2022/2556, kuria iš dalies keičiamos direktyvos 2009/65/EB, 2009/138/EB, 2011/61/ES, 2013/36/ES, 2014/59/ES, 2014/65/ES, (ES) 2015/2366 ir (ES) 2016/2341 dėl finansų sektoriaus skaitmeninės veiklos atsparumo.
-Papildyta straipsnio dalimi:
-[Nr. XV-298](../../pakeitimai/2025/XV-298.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11967
 
 25. 2022 m. gruodžio 14 d. Europos Parlamento ir Tarybos reglamentas (ES) 2022/2554 dėl skaitmeninės veiklos atsparumo finansų sektoriuje, kuriuo iš dalies keičiami reglamentai (EB) Nr. 1060/2009, (ES) Nr. 648/2012, (ES) Nr. 600/2014, (ES) Nr. 909/2014 ir (ES) 2016/1011.
-Papildyta straipsnio dalimi:
-[Nr. XV-298](../../pakeitimai/2025/XV-298.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11967
+
+26. 2024 m. lapkričio 27 d. Europos Parlamento ir Tarybos reglamentas (ES) 2024/3005 dėl reitingavimo pagal aplinkos, socialinius ir valdymo (ASV) kriterijus veiklos skaidrumo ir sąžiningumo, kuriuo iš dalies keičiami reglamentai (ES) 2019/2088 ir (ES) 2023/2859.
+–––––––––––––––––
 
 Priedo pakeitimai:
 [Nr. XII-2057](../../pakeitimai/2015/XII-2057.md), 2015-11-24, paskelbta TAR 2015-12-02, i. k. 2015-19168
 [Nr. XIII-2974](../../pakeitimai/2020/XIII-2974.md), 2020-05-21, paskelbta TAR 2020-05-29, i. k. 2020-11674
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
 
 Pakeitimai:
 
@@ -4086,3 +4134,13 @@ Lietuvos Respublikos finansinių priemonių rinkų įstatymo Nr. X-1024 2, 3, 4,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-298](../../pakeitimai/2025/XV-298.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11967
 Lietuvos Respublikos finansinių priemonių rinkų įstatymo Nr. X-1024 3, 15-4, 16, 18, 21, 49, 62, 70, 93, 112 straipsnių ir priedo pakeitimo įstatymas
+
+24.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-860](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06969
+Lietuvos Respublikos finansinių priemonių rinkų įstatymo Nr. X-1024 15, 102, 107 straipsnių, priedo pakeitimo ir Įstatymo papildymo 29-1 ir 105-1 straipsniais įstatymo Nr. XIV-767 3 straipsnio pakeitimo įstatymas
+
+25.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-843](../../pakeitimai/2026/XV-843.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06952
+Lietuvos Respublikos finansinių priemonių rinkų įstatymo Nr. X-1024 2, 3, 13, 14-2, 15-4, 15-6, 17, 25, 27, 29, 29-1, 33, 36, 40, 41, 41-1, 41-2, 41-4, 43, 44-1, 49, 50, 60, 62, 64, 65, 67, 70, 73, 76, 88, 102, 111, 112 straipsnių, priedo pakeitimo ir 71 straipsnio pripažinimo netekusiu galios įstatymas
