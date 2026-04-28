@@ -1915,7 +1915,9 @@ Lietuvos banko įstatymo
 
 7. 2002 m. birželio 6 d. Europos Parlamento ir Tarybos direktyva 2002/47/EB dėl susitarimų dėl finansinio įkaito su paskutiniais pakeitimais, padarytais 2014 m. gegužės 15 d. Europos Parlamento ir Tarybos direktyva 2014/59/ES.
 
-8. 2009 m. rugsėjo 16 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 1060/2009 dėl kredito reitingų agentūrų su paskutiniais pakeitimais, padarytais 2017 m. gruodžio 12 d. Europos Parlamento ir Tarybos reglamentu (ES) 2017/2402.
+8. 2009 m. rugsėjo 16 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 1060/2009 dėl kredito reitingų agentūrų su paskutiniais pakeitimais, padarytais 2023 m. gruodžio 13 d. Europos Parlamento ir Tarybos direktyva (ES) 2023/2869.
+Punkto pakeitimai:
+[Nr. XV-845](../../pakeitimai/2026/XV-845.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06954
 
 9. 2010 m. rugsėjo 16 d. Europos Centrinio Banko sprendimas ECB/2010/14 dėl eurų banknotų autentiškumo ir tinkamumo apyvartai tikrinimo bei pakartotinio išleidimo į apyvartą su paskutiniais pakeitimais, padarytais 2019 m. gruodžio 5 d. Europos Centrinio Banko sprendimu (ES) 2019/2195.
 
@@ -1929,13 +1931,21 @@ Punkto pakeitimai:
 
 13. 2014 m. gegužės 15 d. Europos Parlamento ir Tarybos direktyva 2014/59/ES, kuria nustatoma kredito įstaigų ir investicinių įmonių gaivinimo ir pertvarkymo sistema ir iš dalies keičiamos Tarybos direktyva 82/891/EEB, direktyvos 2001/24/EB, 2002/47/EB, 2004/25/EB, 2005/56/EB, 2007/36/EB, 2011/35/ES, 2012/30/ES bei 2013/36/ES ir Europos Parlamento ir Tarybos reglamentai (ES) Nr. 1093/2010 bei (ES) Nr. 648/2012, su paskutiniais pakeitimais, padarytais 2019 m. gegužės 20 d. Europos Parlamento ir Tarybos direktyva (ES) 2019/879.
 
-14. 2014 m. lapkričio 26 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 1286/2014 dėl mažmeninių investicinių produktų paketų ir draudimo principu pagrįstų investicinių produktų (MIPP ir DIP) pagrindinės informacijos dokumentų su paskutiniais pakeitimais, padarytais 2019 m. birželio 20 d. Europos Parlamento ir Tarybos reglamentu (ES) 2019/1156.
+14. 2014 m. lapkričio 26 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 1286/2014 dėl mažmeninių investicinių produktų paketų ir draudimo principu pagrįstų investicinių produktų (MIPP ir DIP) pagrindinės informacijos dokumentų su paskutiniais pakeitimais, padarytais 2023 m. gruodžio 13 d. Europos Parlamento ir Tarybos reglamentu (ES) 2023/2869.
+Punkto pakeitimai:
+[Nr. XV-845](../../pakeitimai/2026/XV-845.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06954
 
-15. 2017 m. birželio 14 d. Europos Parlamento ir Tarybos reglamentas (ES) 2017/1129 dėl prospekto, kuris turi būti skelbiamas, kai vertybiniai popieriai siūlomi viešai arba įtraukiami į prekybos reguliuojamoje rinkoje sąrašą, ir kuriuo panaikinama Direktyva 2003/71/EB, su paskutiniais pakeitimais, padarytais 2021 m. vasario 16 d. Europos Parlamento ir Tarybos reglamentu (ES) 2021/337.
+15. 2017 m. birželio 14 d. Europos Parlamento ir Tarybos reglamentas (ES) 2017/1129 dėl prospekto, kuris turi būti skelbiamas, kai vertybiniai popieriai siūlomi viešai arba įtraukiami į prekybos reguliuojamoje rinkoje sąrašą, ir kuriuo panaikinama Direktyva 2003/71/EB, su paskutiniais pakeitimais, padarytais 2024 m. spalio 23 d. Europos Parlamento ir Tarybos reglamentu (ES) 2024/2809.
+Punkto pakeitimai:
+[Nr. XV-845](../../pakeitimai/2026/XV-845.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06954
 
-16. 2017 m. birželio 14 d. Europos Parlamento ir Tarybos reglamentas (ES) 2017/1131 dėl pinigų rinkos fondų.
+16. 2017 m. birželio 14 d. Europos Parlamento ir Tarybos reglamentas (ES) 2017/1131 dėl pinigų rinkos fondų su paskutiniais pakeitimais, padarytais 2024 m. lapkričio 27 d. Europos Parlamento ir Tarybos reglamentu (ES) 2024/2987.
+Punkto pakeitimai:
+[Nr. XV-845](../../pakeitimai/2026/XV-845.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06954
 
-17. 2017 m. gruodžio 12 d. Europos Parlamento ir Tarybos reglamentas (ES) 2017/2394 dėl nacionalinių institucijų, atsakingų už vartotojų apsaugos teisės aktų vykdymo užtikrinimą, bendradarbiavimo, kuriuo panaikinamas Reglamentas (EB) Nr. 2006/2004, su paskutiniais pakeitimais, padarytais 2019 m. gegužės 20 d. Europos Parlamento ir Tarybos direktyva (ES) 2019/771.
+17. 2017 m. gruodžio 12 d. Europos Parlamento ir Tarybos reglamentas (ES) 2017/2394 dėl nacionalinių institucijų, atsakingų už vartotojų apsaugos teisės aktų vykdymo užtikrinimą, bendradarbiavimo, kuriuo panaikinamas Reglamentas (EB) Nr. 2006/2004, su paskutiniais pakeitimais, padarytais 2024 m. gruodžio 19 d. Europos Parlamento ir Tarybos reglamentu (ES) 2024/3228.
+Punkto pakeitimai:
+[Nr. XV-845](../../pakeitimai/2026/XV-845.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06954
 
 18. 2017 m. gruodžio 12 d. Europos Parlamento ir Tarybos reglamentas (ES) 2017/2402, kuriuo nustatoma bendroji pakeitimo vertybiniais popieriais sistema ir sukuriama specialioji paprasto, skaidraus ir standartizuoto pakeitimo vertybiniais popieriais sistema ir iš dalies keičiamos direktyvos 2009/65/EB, 2009/138/EB ir 2011/61/ES bei reglamentai (EB) Nr. 1060/2009 ir (ES) Nr. 648/2012, su paskutiniais pakeitimais, padarytais 2021 m. kovo 21 d. Europos Parlamento ir Tarybos reglamentu (ES) 2021/557.
 Papildyta punktu:
@@ -1945,9 +1955,15 @@ Papildyta punktu:
 Punkto numeracijos pakeitimas:
 [Nr. XIV-1337](../../pakeitimai/2022/XIV-1337.md), 2022-06-30, paskelbta TAR 2022-07-13, i. k. 2022-15402
 
-20. 2019 m. birželio 20 d. Europos Parlamento ir Tarybos reglamentas (ES) 2019/1238 dėl visos Europos asmeninės pensijos produkto (PEPP).
+20. 2019 m. birželio 20 d. Europos Parlamento ir Tarybos reglamentas (ES) 2019/1238 dėl visos Europos asmeninės pensijos produkto (PEPP) su paskutiniais pakeitimais, padarytais 2023 m. gruodžio 13 d. Europos Parlamento ir Tarybos reglamentu (ES) 2023/2869.
 Papildyta punktu:
 [Nr. XIV-1452](../../pakeitimai/2022/XIV-1452.md), 2022-10-27, paskelbta TAR 2022-11-07, i. k. 2022-22563
+Punkto pakeitimai:
+[Nr. XV-845](../../pakeitimai/2026/XV-845.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06954
+
+201. 2019 m. lapkričio 27 d. Europos Parlamento ir Tarybos reglamentas (ES) 2019/2088 dėl su tvarumu susijusios informacijos atskleidimo finansinių paslaugų sektoriuje su paskutiniais pakeitimais, padarytais 2023 m. gruodžio 13 d. Europos Parlamento ir Tarybos reglamentu (ES) 2023/2869.
+Papildyta punktu:
+[Nr. XV-845](../../pakeitimai/2026/XV-845.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06954
 
 21. 2020 m. spalio 7 d. Europos Parlamento ir Tarybos reglamentas (ES) 2020/1503 dėl Europos sutelktinio finansavimo paslaugų verslui teikėjų, kuriuo iš dalies keičiamas Reglamentas (ES) 2017/1129 ir Direktyva (ES) 2019/1937, su paskutiniais pakeitimais, padarytais 2022 m. liepos 12 d. Komisijos deleguotuoju reglamentu (ES) 2022/1988.
 Papildyta punktu:
@@ -1979,6 +1995,10 @@ Straipsnio dalies numeracijos pakeitimas:
 25. 2024 m. gegužės 31 d. Europos Parlamento ir Tarybos reglamentas (ES) 2024/1620, kuriuo įsteigiama Kovos su pinigų plovimu ir teroristų finansavimu institucija ir iš dalies keičiami reglamentai (ES) Nr. 1093/2010, (ES) Nr. 1094/2010 ir (ES) Nr. 1095/2010.
 Papildyta punktu:
 [Nr. XV-327](../../pakeitimai/2025/XV-293.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11987
+
+25. 2023 m. gruodžio 13 d. Europos Parlamento ir Tarybos reglamentas (ES) 2023/2859, kuriuo sukuriamas Europos bendras prieigos punktas, užtikrinantis centralizuotą prieigą prie viešai skelbiamos informacijos, kuri yra aktuali finansinių paslaugų, kapitalo rinkų ir tvarumo srityse.
+Papildyta punktu:
+[Nr. XV-845](../../pakeitimai/2026/XV-845.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06954
 
 Priedo pakeitimai:
 [Nr. XII-2058](../../pakeitimai/2015/XII-2058.md), 2015-11-24, paskelbta TAR 2015-12-02, i. k. 2015-19169
@@ -2346,3 +2366,8 @@ Lietuvos Respublikos Lietuvos banko įstatymo Nr. I-678 42 straipsnio ir 3 pried
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-327](../../pakeitimai/2025/XV-293.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11987
 Lietuvos Respublikos Lietuvos banko įstatymo Nr. I-678 8, 11, 42, 43, 46 straipsnių ir 3 priedo pakeitimo įstatymas
+
+43.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-845](../../pakeitimai/2026/XV-845.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06954
+Lietuvos Respublikos Lietuvos banko įstatymo Nr. I-678 42, 43-3, 47-4 straipsnių ir 3 priedo pakeitimo įstatymas
