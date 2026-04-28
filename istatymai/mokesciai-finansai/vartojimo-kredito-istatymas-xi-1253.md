@@ -997,16 +997,15 @@ Papildyta straipsniu:
 PENKTASIS1 SKIRSNIS
 TARPUSAVIO SKOLINIMAS
 
-252 straipsnis. Reikalavimai tarpusavio skolinimui
+252 straipsnis. Tarpusavio skolinimo reikalavimai
 
-1. Paskolos davėjo vienam vartojimo kredito gavėjui vienoje tarpusavio skolinimo platformoje suteiktų ir negrąžintų vartojimo kreditų bendra suma negali viršyti 500 eurų.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-1241](../../pakeitimai/2018/XIII-1241.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09853
+1. Kai paskolos davėjas yra fizinis asmuo, jo vienam vartojimo kredito gavėjui vienoje tarpusavio skolinimo platformoje suteiktų ir negrąžintų vartojimo kreditų bendra suma negali viršyti 1 000 eurų.
 
-2. Šio straipsnio 1 dalyje nustatyto reikalavimo laikymąsi tarpusavio skolinimo platformoje privalo užtikrinti tos platformos operatorius.
+2. Šio straipsnio 1 dalyje nustatyto reikalavimo laikymąsi tarpusavio skolinimo platformoje privalo užtikrinti tos tarpusavio skolinimo platformos operatorius.
 
 Straipsnio pakeitimai:
 [Nr. XII-2770](../../pakeitimai/2016/XII-2770.md), 2016-11-10, paskelbta TAR 2016-11-17, i. k. 2016-26969
+[Nr. XV-822](../../pakeitimai/2026/XV-822.md), 2026-04-16, paskelbta TAR 2026-04-28, i. k. 2026-06936
 
 253 straipsnis. Reikalavimai tarpusavio skolinimo platformos operatoriui
 
@@ -1038,15 +1037,16 @@ TAR pastaba. 253 straipsnio 3 dalyje nurodyto įstatinio kapitalo reikalavimui n
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1241](../../pakeitimai/2018/XIII-1241.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09853
 
-6. Ne mažiau kaip 50 procentų tarpusavio skolinimo platformos operatoriui paskolos davėjo ir (arba) vartojimo kredito gavėjo mokamo atlygio turi būti skaičiuojama proporcingai nuo paskolos davėjui vartojimo kredito gavėjo grąžintų įmokų. Šios dalies nuostatos netaikomos šio straipsnio 61 dalyje nurodytu atveju.
-6 dalies redakcija nuo 2023-01-01:
-6. Ne mažiau kaip 75 procentai tarpusavio skolinimo platformos operatoriui paskolos davėjo ir (arba) vartojimo kredito gavėjo mokamo atlygio turi būti skaičiuojama proporcingai nuo paskolos davėjui vartojimo kredito gavėjo grąžintų įmokų. Šios dalies nuostatos netaikomos šio straipsnio 61 dalyje nurodytu atveju.
+6. Ne mažiau kaip 50 procentų tarpusavio skolinimo platformos operatoriui paskolos davėjo ir (arba) vartojimo kredito gavėjo mokamo atlygio turi būti mokama išdėstant šiuos mokėjimus proporcingai iki vartojimo kredito sutarties galiojimo laikotarpio pabaigos. Šios dalies nuostatos netaikomos šio straipsnio 61 dalyje nurodytu atveju.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1241](../../pakeitimai/2018/XIII-1241.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09853
+[Nr. XV-822](../../pakeitimai/2026/XV-822.md), 2026-04-16, paskelbta TAR 2026-04-28, i. k. 2026-06936
 
-61. Šio straipsnio 6 dalyje nustatyti reikalavimai netaikomi tuo atveju, kai tarpusavio skolinimo platformos operatorius kiekvienam vartojimo kredito gavėjui suteikia ne mažiau kaip 12 procentų bendros vartojimo kredito sumos ir užtikrina, kad visu vartojimo kredito sutarties galiojimo laikotarpiu tarpusavio skolinimo platformos operatoriaus pagal konkrečią vartojimo kredito sutartį vartojimo kredito gavėjui suteikta bendros vartojimo kredito sumos dalis sudarytų ne mažiau kaip 12 procentų negrąžintos bendros vartojimo kredito sumos. Vartojimo kredito gavėjo bankroto atveju tarpusavio skolinimo platformos operatoriaus, kaip kreditoriaus, reikalavimai vartojimo kredito gavėjui tenkinami po to, kai visiškai patenkinami paskolos davėjų reikalavimai.
+61. Šio straipsnio 6 dalyje nustatytas atlygio mokėjimo reikalavimas netaikomas tuo atveju, kai tarpusavio skolinimo platformos operatorius kiekvienam vartojimo kredito gavėjui suteikia ne mažiau kaip 12 procentų bendros vartojimo kredito sumos ir užtikrina, kad per visą vartojimo kredito sutarties galiojimo laikotarpį tarpusavio skolinimo platformos operatoriaus pagal konkrečią vartojimo kredito sutartį vartojimo kredito gavėjui suteikta bendros vartojimo kredito sumos dalis sudarys ne mažiau kaip 12 procentų negrąžintos bendros vartojimo kredito sumos. Vartojimo kredito gavėjo bankroto atveju tarpusavio skolinimo platformos operatoriaus, kaip kreditoriaus, reikalavimai vartojimo kredito gavėjui tenkinami po to, kai visiškai patenkinami paskolos davėjų reikalavimai.
 Papildyta straipsnio dalimi:
 [Nr. XIII-1241](../../pakeitimai/2018/XIII-1241.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09853
+Straipsnio dalies pakeitimai:
+[Nr. XV-822](../../pakeitimai/2026/XV-822.md), 2026-04-16, paskelbta TAR 2026-04-28, i. k. 2026-06936
 
 7. Tarpusavio skolinimo platformos operatorius savo interneto svetainėje privalo skelbti šią informaciją:
 
@@ -1618,3 +1618,8 @@ Lietuvos Respublikos vartojimo kredito įstatymo Nr. XI-1253 18-1 straipsnio pak
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2896](../../pakeitimai/2024/XIV-2896.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13505
 Lietuvos Respublikos vartojimo kredito įstatymo Nr. XI-1253 2, 19, 22-1 straipsnių, 3 priedo pakeitimo ir Įstatymo papildymo 12-1 straipsniu įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-822](../../pakeitimai/2026/XV-822.md), 2026-04-16, paskelbta TAR 2026-04-28, i. k. 2026-06936
+Lietuvos Respublikos vartojimo kredito įstatymo Nr. XI-1253 pakeitimo įstatymas
