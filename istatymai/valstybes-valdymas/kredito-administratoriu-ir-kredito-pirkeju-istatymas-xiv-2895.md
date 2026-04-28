@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: TAR 2024-07-24, i. k. 2024-13504
+
 LIETUVOS RESPUBLIKOS
 KREDITO ADMINISTRATORIŲ IR KREDITO PIRKĖJŲ
 ĮSTATYMAS
@@ -42,7 +44,9 @@ c) vartojimo kredito davėjas ar kredito davėjas, kurie nėra kredito įstaiga 
 
 4) kreditoriaus teisių pagal kredito sutartį arba kredito sutarties administravimui, kai jį vykdo notarai, antstoliai, advokatai arba nemokumo administratoriai kaip savo profesines paslaugas.
 
-3. Šio straipsnio 2 dalies 1 punkto a papunktyje nurodytiems subjektams taikomi reikalavimai nustatyti šio įstatymo 19 straipsnyje. Kai kredito pirkėjas pasitelkia šio straipsnio 2 dalies 1 punkto a ir c papunkčiuose nurodytus subjektus vykdyti kredito administravimą, taikomi reikalavimai ir poveikio priemonės, nustatyti šio įstatymo 10 straipsnio 1 ir 2 dalyse, 20 straipsnio 4 dalyje, 21 straipsnyje ir 30 straipsnio 1 dalies 12 punkte.
+3. Šio straipsnio 2 dalies 1 punkto a papunktyje nurodytiems subjektams taikomi reikalavimai nustatyti šio įstatymo 19 straipsnyje. Šio straipsnio 2 dalies 1 punkto c papunktyje nurodytiems subjektams taikomi reikalavimai nustatyti šio įstatymo 12 straipsnyje. Kai kredito pirkėjas pasitelkia šio straipsnio 2 dalies 1 punkto a ir c papunkčiuose nurodytus subjektus vykdyti kredito administravimą, taikomi reikalavimai ir poveikio priemonės, nustatyti šio įstatymo 10 straipsnio 1 ir 2 dalyse, 20 straipsnio 4 dalyje, 21 straipsnyje ir 30 straipsnio 1 dalies 12 punkte.
+Straipsnio dalies pakeitimai:
+[Nr. XV-823](../../pakeitimai/2026/XV-823.md), 2026-04-16, paskelbta TAR 2026-04-28, i. k. 2026-06937
 
 4. Šio įstatymo nuostatos, susijusios su teisių pagal kredito sutartis, vartotojų ar skolininkų apsauga, taikomos tiek, kiek to nereglamentuoja Lietuvos Respublikos civilinis kodeksas, Lietuvos Respublikos vartotojų teisių apsaugos įstatymas, Lietuvos Respublikos vartojimo kredito įstatymas, Su nekilnojamuoju turtu susijusio kredito įstatymas, 2008 m. birželio 17 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 593/2008 dėl sutartinėms prievolėms taikytinos teisės (Roma I) su visais pakeitimais, 2012 m. gruodžio 12 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 1215/2012 dėl jurisdikcijos ir teismo sprendimų civilinėse ir komercinėse bylose pripažinimo ir vykdymo su visais pakeitimais ir kiti Lietuvos Respublikos ir Europos Sąjungos teisės aktai, reglamentuojantys vartotojų apsaugą ir skolininkų teises.
 
@@ -70,7 +74,9 @@ c) vartojimo kredito davėjas ar kredito davėjas, kurie nėra kredito įstaiga 
 
 5. Kredito administravimo sutartis – rašytinė kredito pirkėjo ir kredito administratoriaus sutartis dėl kredito administravimo paslaugų, kurias kredito administratorius teiks kredito pirkėjo vardu.
 
-6. Kredito įstaiga – įstaiga, apibrėžta 2013 m. birželio 26 d. Europos Parlamento ir Tarybos reglamento (ES) Nr. 575/2013 dėl riziką ribojančių reikalavimų kredito įstaigoms, kuriuo iš dalies keičiamas Reglamentas (ES) Nr. 648/2012, su visais pakeitimais 4 straipsnio 1 dalies 1 punkte.
+6. Kredito įstaiga – įstaiga, apibrėžta 2013 m. birželio 26 d. Europos Parlamento ir Tarybos reglamento (ES) Nr. 575/2013 dėl riziką ribojančių reikalavimų kredito įstaigoms, kuriuo iš dalies keičiamas Reglamentas (ES) Nr. 648/2012, su visais pakeitimais 4 straipsnio 1 dalies 1 punkte, taip pat kredito unijos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-823](../../pakeitimai/2026/XV-823.md), 2026-04-16, paskelbta TAR 2026-04-28, i. k. 2026-06937
 
 7. Kredito pirkėjas – fizinis arba juridinis asmuo, išskyrus kredito įstaigą, kuris šio įstatymo nustatyta tvarka verslo ar profesiniais tikslais perka kreditoriaus teises pagal neveiksnią kredito sutartį.
 
@@ -80,7 +86,9 @@ c) vartojimo kredito davėjas ar kredito davėjas, kurie nėra kredito įstaiga 
 
 10. Neveiksni kredito sutartis – kredito sutartis, priskiriama prie neveiksnių pozicijų pagal Reglamento (ES) Nr. 575/2013 (su visais pakeitimais) 47a straipsnį.
 
-11. Patvarioji laikmena – priemonė, kuri leidžia skolininkui saugoti asmeniškai jam skirtą informaciją taip, kad informacija tam tikrą laiką būtų prieinama ir saugomą informaciją būtų galima atkurti nepakitusią (t. y. popieriuje surašytas (spausdintas) dokumentas, USB atmintinė, kompaktinių diskų įrenginys (CD-ROM), skaitmeninis vaizdo diskas (DVD), atminties kortelė arba standusis kompiuterio diskas, elektroninis laiškas ar kita priemonė).
+11. Patvarioji laikmena – priemonė, įskaitant popierines, taip pat sąveikiąsias, nešiojamąsias ir mašininio skaitymo skaitmenines dokumentų versijas, kuri leidžia skolininkui saugoti asmeniškai jam skirtą informaciją taip, kad informacija tam tikrą laiką būtų prieinama ir saugomą informaciją būtų galima atkurti nepakitusią.
+Straipsnio dalies pakeitimai:
+[Nr. XV-823](../../pakeitimai/2026/XV-823.md), 2026-04-16, paskelbta TAR 2026-04-28, i. k. 2026-06937
 
 12. Priežiūros institucija – Lietuvos bankas, šio ir kitų finansų rinkų veiklą reglamentuojančių įstatymų nustatyta tvarka atliekantis finansų rinkos priežiūrą.
 
@@ -211,7 +219,9 @@ KREDITO ADMINISTRATORIAUS VALDYMAS
 
 5. Šio straipsnio 4 dalyje nurodytais kartu veikiančiais asmenimis laikomi du arba daugiau asmenų, kurie, remdamiesi aiškiai sudarytu ar numanomu žodiniu arba rašytiniu susitarimu, įgyvendina arba siekia įgyvendinti savo teises, turimas pagal šioje dalyje nurodytą kredito administratoriaus įstatinio kapitalo ir (arba) balsavimo teisių dalį.
 
-6. Kredito administratorius privalo pranešti priežiūros institucijai apie būsimą kredito administratoriaus vadovo pasikeitimą ir pateikti informaciją, reikalingą įvertinti, ar naujai skiriamas arba planuojamas rinkti kredito administratoriaus vadovas atitinka šio straipsnio 1 ir 2 dalyse nustatytus reikalavimus. Kredito administratoriaus vadovas gali pradėti eiti pareigas, jeigu jis atitinka šio straipsnio 1 ir 2 dalyse nustatytus reikalavimus ir tik po to, kai priežiūros institucija pritaria jo kandidatūrai.
+6. Kredito administratorius privalo pranešti priežiūros institucijai apie būsimą kredito administratoriaus vadovo pasikeitimą, išskyrus šio straipsnio 10 dalyje nurodytus atvejus, kai pranešimas nėra reikalingas, ir pateikti informaciją, reikalingą įvertinti, ar naujai skiriamas arba planuojamas rinkti kredito administratoriaus vadovas atitinka šio straipsnio 1 ir 2 dalyse nustatytus reikalavimus. Naujai paskirtas arba išrinktas kredito administratoriaus vadovas gali pradėti eiti pareigas, jeigu jis atitinka šio straipsnio 1 ir 2 dalyse nustatytus reikalavimus ir tik po to, kai priežiūros institucija pritaria jo kandidatūrai.
+Straipsnio dalies pakeitimai:
+[Nr. XV-823](../../pakeitimai/2026/XV-823.md), 2026-04-16, paskelbta TAR 2026-04-28, i. k. 2026-06937
 
 7. Priežiūros institucija, išnagrinėjusi asmens prašymą pritarti vadovo kandidatūrai arba įsigijimo sandoriui, ne vėliau kaip per 30 darbo dienų nuo prašymo ir visų reikalingų dokumentų gavimo dienos priima sprendimą pritarti arba atsisakyti pritarti vadovo kandidatūrai arba įsigijimo sandoriui ir apie tai raštu praneša pareiškėjui.
 
@@ -222,6 +232,19 @@ KREDITO ADMINISTRATORIAUS VALDYMAS
 1) neatitinka šio straipsnio 1–3 dalyse nustatytų reikalavimų;
 
 2) priežiūros institucijai paprašius pateikti trūkstamus ar patikslintus dokumentus, duomenis ir (arba) informaciją, reikalingus sprendimui priimti, per priežiūros institucijos nurodytą terminą nepateikia prašomų dokumentų, duomenų ir (arba) informacijos.
+
+10. Laikoma, kad priežiūros institucija pritaria naujai skiriamo arba planuojamo rinkti kredito administratoriaus vadovo kandidatūrai, jeigu:
+
+1) asmuo skiriamas arba renkamas į naujas pareigas tame pačiame kredito administratoriuje, kuriame jo kandidatūra jau buvo įvertinta priežiūros institucijos ir jai pritarta, arba pakartotinai skiriamas arba renkamas į tas pačias pareigas tame pačiame kredito administratoriuje ir paskyrimo arba išrinkimo į naujas ar tas pačias pareigas metu atitinka šio straipsnio 1 ir 2 dalyse nustatytus reikalavimus;
+
+2) asmuo skiriamas arba renkamas tuo atveju, kai saugiai ir patikimai kredito administratoriaus veiklai užtikrinti būtina nedelsiant paskirti arba išrinkti jo vadovą ir dėl to kredito administratorius negali iš anksto pranešti priežiūros institucijai apie numatomą vadovo pasikeitimą.
+
+Papildyta straipsnio dalimi:
+[Nr. XV-823](../../pakeitimai/2026/XV-823.md), 2026-04-16, paskelbta TAR 2026-04-28, i. k. 2026-06937
+
+11. Kredito administratorius, šio straipsnio 10 dalyje nurodytais atvejais paskyręs arba išrinkęs vadovą, apie tai turi pranešti priežiūros institucijai jos nustatyta tvarka ir terminais.
+Papildyta straipsnio dalimi:
+[Nr. XV-823](../../pakeitimai/2026/XV-823.md), 2026-04-16, paskelbta TAR 2026-04-28, i. k. 2026-06937
 
 III SKYRIUS
 KREDITO ADMINISTRAVIMO REIKALAVIMAI
@@ -396,9 +419,13 @@ Kredito pirkėjas, kuris yra juridinis asmuo, pats gali vykdyti kredito administ
 
 1) kredito pirkėjo arba šio įstatymo 22 straipsnyje nustatyta tvarka paskirto kredito pirkėjo atstovo (toliau – kredito pirkėjo atstovas) juridinio asmens kodą arba, jeigu tokio kodo neturi, kredito pirkėjo arba kredito pirkėjo vadovo ir asmenų, turinčių juridinio asmens kvalifikuotąją įstatinio kapitalo ir (arba) balsavimo teisių dalį, tapatybės duomenis ir kredito pirkėjo arba kredito pirkėjo atstovo adresą;
 
-2) bendrą neapmokėtą perleistų kreditoriaus teisių pagal neveiksnias kredito sutartis sumą;
+2) kiekvienam konkrečiam kredito pirkėjui perleistų kreditoriaus teisių pagal neveiksnias kredito sutartis bendrą neapmokėtą sumą;
+Straipsnio punkto pakeitimai:
+[Nr. XV-823](../../pakeitimai/2026/XV-823.md), 2026-04-16, paskelbta TAR 2026-04-28, i. k. 2026-06937
 
-3) kreditoriaus teisių pagal neveiksnias kredito sutartis skaičių ir vertę;
+3) kiekvienam konkrečiam kredito pirkėjui perleistų kreditoriaus teisių pagal neveiksnias kredito sutartis skaičių ir vertę;
+Straipsnio punkto pakeitimai:
+[Nr. XV-823](../../pakeitimai/2026/XV-823.md), 2026-04-16, paskelbta TAR 2026-04-28, i. k. 2026-06937
 
 4) duomenis, ar perleidimas apima kreditoriaus teises pagal neveiksnias kredito sutartis, sudarytas su vartotojais, ir turto, kuriuo tos neveiksnios kredito sutartys užtikrinamos, rūšį, jeigu įsipareigojimų pagal kredito sutartį vykdymas užtikrintas užtikrinimo priemonėmis.
 
@@ -438,9 +465,14 @@ Kredito pirkėjas, kuris yra juridinis asmuo, pats gali vykdyti kredito administ
 
 23 straipsnis. Kreditoriaus teisių pagal neveiksnią kredito sutartį perleidimas kredito pirkėjui ir priežiūros institucijos informavimas
 
-1. Kredito pirkėjas arba kredito pirkėjo atstovas, perleidžiantis kreditoriaus teises pagal neveiksnią kredito sutartį kitam kredito pirkėjui, privalo ne rečiau kaip kas 2 metus priežiūros instituciją informuoti apie naujo kredito pirkėjo ir kredito pirkėjo atstovo, jeigu jis yra paskirtas, juridinio asmens kodą arba, jeigu tokio kodo nėra, turi informuoti apie naujo kredito pirkėjo ar paskirto kredito pirkėjo atstovo arba naujo kredito pirkėjo ar jo atstovo vadovo ir asmenų, turinčių juridinio asmens – kredito pirkėjo ar jo atstovo kvalifikuotąją įstatinio kapitalo ir (arba) balsavimo teisių dalį, tapatybės duomenis ir naujo kredito pirkėjo arba jo atstovo adresą.
+1. Kredito pirkėjas arba kredito pirkėjo atstovas, perleidžiantis kreditoriaus teises pagal neveiksnią kredito sutartį kitam kredito pirkėjui, privalo ne rečiau kaip kas 6 mėnesius (ataskaitinis laikotarpis) iki kito ataskaitinio laikotarpio antro mėnesio pirmos dienos priežiūros instituciją informuoti apie naujo kredito pirkėjo ir kredito pirkėjo atstovo, jeigu jis yra paskirtas, juridinio asmens kodą arba, jeigu tokio kodo nėra, turi informuoti apie naujo kredito pirkėjo ar paskirto kredito pirkėjo atstovo arba naujo kredito pirkėjo ar jo atstovo vadovo ir asmenų, turinčių juridinio asmens – kredito pirkėjo ar jo atstovo kvalifikuotąją įstatinio kapitalo ir (arba) balsavimo teisių dalį, tapatybės duomenis ir naujo kredito pirkėjo arba jo atstovo adresą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-823](../../pakeitimai/2026/XV-823.md), 2026-04-16, paskelbta TAR 2026-04-28, i. k. 2026-06937
 
-2. Kredito pirkėjas arba jo paskirtas kredito pirkėjo atstovas, perleidžiantis kreditoriaus teises pagal neveiksnią kredito sutartį, priežiūros institucijai ne rečiau kaip kas 2 metus turi pateikti šią informaciją:
+2. Kredito pirkėjas arba jo paskirtas kredito pirkėjo atstovas, perleidžiantis kreditoriaus teises pagal neveiksnią kredito sutartį, priežiūros institucijai ne rečiau kaip kas 6 mėnesius (ataskaitinis laikotarpis) iki kito ataskaitinio laikotarpio antro mėnesio pirmos dienos turi pateikti šią informaciją:
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-823](../../pakeitimai/2026/XV-823.md), 2026-04-16, paskelbta TAR 2026-04-28, i. k. 2026-06937
 
 1) bendrą neapmokėtą perleistų kreditoriaus teisių pagal neveiksnias kredito sutartis sumą;
 
@@ -683,3 +715,10 @@ priedas
 
 2021 m. lapkričio 24 d. Europos Parlamento ir Tarybos direktyva (ES) 2021/2167 dėl kredito administratorių ir kredito pirkėjų, kuria iš dalies keičiamos direktyvos 2008/48/EB ir 2014/17/ES.
 _______________________
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-823](../../pakeitimai/2026/XV-823.md), 2026-04-16, paskelbta TAR 2026-04-28, i. k. 2026-06937
+Lietuvos Respublikos kredito administratorių ir kredito pirkėjų įstatymo Nr. XIV-2895 2, 3, 8, 13, 19 ir 23 straipsnių pakeitimo įstatymas
