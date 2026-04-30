@@ -71,6 +71,10 @@ Papildyta straipsnio dalimi:
 
 10. Skubioji medicinos pagalba – institucinė (stacionarinė ar nestacionarinė) medicinos pagalba, kuri teikiama nedelsiant arba neatidėliotinai, kai dėl ūmių klinikinių būklių, nustatytų sveikatos apsaugos ministro įsakymu, gresia pavojus paciento ir (ar) aplinkinių gyvybei arba tokios pagalbos nesuteikimas laiku sukelia sunkių komplikacijų grėsmę pacientams.
 
+101. Slaugytojo padėjėjas – asmuo, šio įstatymo nustatyta tvarka įgijęs slaugytojo padėjėjo profesinę kvalifikaciją, taip pat asmuo, kuris šiame įstatyme nustatytomis sąlygomis laikomas įgijusiu slaugytojo padėjėjo profesinę kvalifikaciją.
+Papildyta straipsnio dalimi:
+[Nr. XV-698](../../pakeitimai/2025/XV-583.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22991
+
 11. Sveikata – asmens ir visuomenės fizinė, dvasinė ir socialinė gerovė.
 
 12. Sveikatinimo veikla – asmens sveikatos priežiūra, visuomenės sveikatos priežiūra, papildomoji ir alternatyvioji sveikatos priežiūra, medicinos priemonių rinkos subjektų veikla, farmacinė ir kita veikla, kurios rūšis ir reikalavimus ją vykdantiems subjektams nustato sveikatos apsaugos ministras.
@@ -356,7 +360,9 @@ Straipsnio punkto pakeitimai:
 
 4) farmacinė veikla;
 
-5) LNSS vykdomųjų subjektų teikiamos kitos (mokamos) paslaugos, nepriskiriamos sveikatos priežiūros ir farmacinėms paslaugoms, tačiau reikalingos jų teikimui užtikrinti. Paslaugų kainas nustato paslaugas teikiančios įstaigos vadovas.
+5) paciento, kuriam teikiamos valstybės laiduojamos (nemokamos) asmens sveikatos priežiūros paslaugos, pageidavimu ir lėšomis LNSS vykdomųjų subjektų teikiamos kitokios nemedicininės aptarnavimo paslaugos negu tos, kurios apmokamos iš Privalomojo sveikatos draudimo fondo ar valstybės biudžeto lėšų. Šiame punkte nurodytos paciento lėšomis apmokamos nemedicininės aptarnavimo paslaugos gali būti teikiamos tik tuo atveju, jeigu pacientui suteikiama galimybė tuo pačiu metu tame pačiame LNSS vykdomajame subjekte nemokamai gauti visos apimties asmens sveikatos priežiūros paslaugas, įskaitant nemokamą nemedicininį aptarnavimą. Pacientas, pageidaujantis gauti mokamas nemedicinines aptarnavimo paslaugas, turi raštu patvirtinti, kad atsisako iš Privalomojo sveikatos draudimo fondo ar valstybės biudžeto lėšų apmokamų nemedicininių aptarnavimo paslaugų, ir išreikšti pageidavimą gauti mokamas nemedicinines aptarnavimo paslaugas. Nemedicininių aptarnavimo paslaugų sąrašą ir Nemedicininių aptarnavimo paslaugų kainų apskaičiavimo metodiką tvirtina sveikatos apsaugos ministras. Mokamų Nemedicininių aptarnavimo paslaugų sąraše esančių paslaugų kainas, apskaičiuotas pagal Nemedicininių aptarnavimo paslaugų kainų apskaičiavimo metodiką, nustato nemedicinines aptarnavimo paslaugas teikiančio LNSS vykdomojo subjekto vadovas.
+Straipsnio punkto pakeitimai:
+[Nr. XV-583](../../pakeitimai/2025/XV-583.md), 2025-11-25, paskelbta TAR 2025-12-04, i. k. 2025-20654
 
 2. LNSS vykdomieji subjektai pagal kompetenciją teikia šių rūšių sveikatos priežiūros paslaugas:
 
@@ -642,12 +648,36 @@ Pacientų atrankos ir siuntimo į medicininės reabilitacijos ir sanatorinio gyd
 
 24 straipsnis. Slauga
 
-1. Slauga yra asmens sveikatos priežiūros dalis, apimanti sveikatos ugdymą, stiprinimą ir išsaugojimą, ligų ir rizikos veiksnių profilaktiką, sveikų ir sergančių asmenų fizinę, psichinę ir socialinę priežiūrą.
+1. Slauga yra asmens sveikatos priežiūros dalis, apimanti sveikatos stiprinimą, ligų prevenciją ir sergančių ir sveikų asmenų fizinės ir psichikos sveikatos priežiūrą.
 
-2. Slaugos paslaugos asmenims yra teikiamos sveikatos priežiūros, socialinės globos, kitose įstaigose (įmonėse) bei namuose, kur jie gyvena.
+2. Slaugos paslaugos asmenims yra teikiamos sveikatos priežiūros, socialinių paslaugų įstaigose, kitose įstaigose (įmonėse) ir namuose, kur jie gyvena.
+
+3. Slaugos paslaugas teikia slaugytojai, o jas teikiant dalyvauja slaugytojų padėjėjai.
+
+4. Slaugytojo padėjėjo profesinė kvalifikacija įgyjama vienu iš šių būdų:
+
+1) baigus slaugytojo padėjėjo profesinio mokymo modulinę programą, kurią įgyvendina profesinio mokymo teikėjas, turintis profesinio mokymo licenciją, suteikiančią teisę įgyvendinti slaugytojo padėjėjo profesinio mokymo modulinę programą;
+
+2) įgijus bendrosios praktikos slaugytojo profesinę kvalifikaciją ar bendrosios praktikos slaugytojo profesinei kvalifikacijai prilyginamą profesinę kvalifikaciją;
+
+3) įgijus akušerio profesinę kvalifikaciją ar akušerio profesinei kvalifikacijai prilyginamą profesinę kvalifikaciją.
+
+5. Įgijusiais slaugytojo padėjėjo profesinę kvalifikaciją laikomi asmenys, kurie atitinka bent vieną iš šių sąlygų:
+
+1) iki 2019 m. rugsėjo 3 d. yra išklausę įstaigos, kurios savininko teises ir pareigas įgyvendino Sveikatos apsaugos ministerija ir kuri organizavo ir vykdė slaugos ir akušerijos specialistų kvalifikacijos tobulinimą, (toliau – slaugytojų tobulinimo įstaiga) vykdytą ne trumpesnę kaip 360 valandų trukmės slaugos padėjėjo specializacijos programą;
+
+2) iki 2019 m. rugsėjo 3 d. yra išklausę slaugytojų tobulinimo įstaigos vykdytą ne trumpesnę kaip 360 valandų trukmės kvalifikacijos programą „Slaugė-padėjėja (slaugas-padėjėjas) gydymo įstaigoje“;
+
+3) iki 2019 m. rugpjūčio 31 d. buvo priimti mokytis ir yra išklausę slaugytojų tobulinimo įstaigos vykdytą ne trumpesnę kaip 360 valandų trukmės slaugytojo padėjėjo mokymo programą;
+
+4) universitete ar kolegijoje yra įgiję ne mažiau kaip 60 slaugos ir akušerijos studijų krypties arba medicinos studijų krypties studijų kreditų, iš kurių ne mažiau kaip 5 dalyko (modulio), suteikiančio slaugos įgūdžių, studijų kreditus.
+
+6. Užsienyje įgyta slaugytojo padėjėjo profesinė kvalifikacija pripažįstama Lietuvos Respublikos reglamentuojamų profesinių kvalifikacijų pripažinimo įstatymo ir kitų teisės aktų, reglamentuojančių profesinių kvalifikacijų pripažinimą, nustatyta tvarka.
+
+7. Slaugytojo padėjėjo profesinio mokymo modulinės programos apimtį, slaugytojų padėjėjų kvalifikacijos tobulinimo tvarką ir kompetenciją teikiant slaugos paslaugas, vadovaudamasis šio įstatymo 14 straipsnio 5 punktu ir 16 straipsnio 7 dalimi, nustato sveikatos apsaugos ministras.
 
 Straipsnio pakeitimai:
-[Nr. IX-414](../../pakeitimai/2001/IX-414.md), 2001-06-28, Žin., 2001, Nr. 62-2225 (2001-07-18)
+[Nr. XV-698](../../pakeitimai/2025/XV-583.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22991
 
 25 straipsnis. Socialinės paslaugos atliekant asmens sveikatos priežiūrą
 
@@ -1123,7 +1153,9 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2191](../../pakeitimai/2023/XIV-2191.md), 2023-10-10, paskelbta TAR 2023-10-25, i. k. 2023-20771
 
-5.Valstybės laiduojama (nemokama) asmens sveikatos priežiūra LNSS įstaigose teikiama nemokamai, už šios priežiūros paslaugas iš paciento negali būti reikalaujama papildomo mokesčio. Jei pacientai, turintys teisę į nemokamas asmens sveikatos priežiūros paslaugas, savo iniciatyva pasirenka brangiau kainuojančias paslaugas, medžiagas, procedūras, tai šių paslaugų, medžiagų, procedūrų faktinių kainų ir nemokamų paslaugų, medžiagų, procedūrų bazinių kainų skirtumą jie apmoka patys Sveikatos apsaugos ministerijos nustatyta tvarka. Jei pacientai, turintys teisę į nemokamas asmens sveikatos priežiūros paslaugas, savo iniciatyva pasirenka papildomas paslaugas ar procedūras, šių paslaugų ar procedūrų kainą jie apmoka patys.
+5. Valstybės laiduojama (nemokama) asmens sveikatos priežiūra LNSS vykdomuosiuose subjektuose teikiama nemokamai, už šios priežiūros paslaugas negali būti reikalaujama papildomo mokesčio. Jeigu paciento, kuriam teikiama valstybės laiduojama (nemokama) asmens sveikatos priežiūros paslauga, pageidavimu naudojama brangiau kainuojanti priemonė negu priemonė, kurios išlaidos teikiant šią paslaugą yra apmokamos iš Privalomojo sveikatos draudimo fondo ar valstybės biudžeto lėšų, jis turi sumokėti iš Privalomojo sveikatos draudimo fondo ar valstybės biudžeto lėšų apmokamos ir brangiau kainuojančios priemonės kainų skirtumą. Pacientas, pageidaujantis gauti brangiau kainuojančią priemonę, turi raštu patvirtinti, kad atsisako iš Privalomojo sveikatos draudimo fondo ar valstybės biudžeto lėšų apmokamos priemonės, ir išreikšti pageidavimą gauti brangiau kainuojančią priemonę. Priemonių, kurių kainų skirtumai gali būti apmokami paciento lėšomis, tipų sąrašą tvirtina ir kainų skirtumų apmokėjimo tvarką nustato Vyriausybė.
+Straipsnio dalies pakeitimai:
+[Nr. XV-583](../../pakeitimai/2025/XV-583.md), 2025-11-25, paskelbta TAR 2025-12-04, i. k. 2025-20654
 
 6. LNSS įstaigos privalo teikti informaciją gyventojams apie nemokamų asmens sveikatos priežiūros paslaugų rūšis, jų teikimo mastą ir kainas.
 
@@ -2947,3 +2979,13 @@ Lietuvos Respublikos sveikatos sistemos įstatymo Nr. I-552 59-2 ir 59-5 straips
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2790](../../pakeitimai/2024/XIV-2790.md), 2024-06-25, paskelbta TAR 2024-07-08, i. k. 2024-12733
 Lietuvos Respublikos sveikatos sistemos įstatymo Nr. I-552 8, 11, 13 ir 76 straipsnių pakeitimo įstatymas
+
+42.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-583](../../pakeitimai/2025/XV-583.md), 2025-11-25, paskelbta TAR 2025-12-04, i. k. 2025-20654
+Lietuvos Respublikos sveikatos sistemos įstatymo Nr. I-552 11 ir 49 straipsnių pakeitimo įstatymas
+
+43.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-698](../../pakeitimai/2025/XV-583.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22991
+Lietuvos Respublikos sveikatos sistemos įstatymo Nr. I-552 2 ir 24 straipsnių pakeitimo įstatymas
