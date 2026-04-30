@@ -1,5 +1,10 @@
 Įstatymas paskelbtas: Lietuvos aidas 1991, Nr. 151-0; Žin. 1991, Nr.24-635, i. k. 0911010ISTA00I-1607
 
+TAR pastaba. Prašymai dėl valstybinės žemės sklypo pirkimo išsimokėtinai, kurie pateikti, bet neišnagrinėti iki 2026 m. balandžio 30 d., nagrinėjami ir procedūros baigiamos iki 2026 m. balandžio 30 d. galiojusia tvarka ir sąlygomis.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-705](../../pakeitimai/2025/XV-705.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23004
+Lietuvos Respublikos žemės reformos įstatymo Nr. I-1607 4, 8, 10, 16, 18, 19, 20 ir 21 straipsnių pakeitimo įstatymas
+
 Nauja įstatymo redakcija:
 Nr. VIII-370, 97.07.02, Žin., 1997, Nr.69-1735 (97.07.23)
 
@@ -84,10 +89,11 @@ Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
 
 8 straipsnis. Valstybinės žemės pardavimas
 
-1. Asmenims žemės reformos metu žemė, miškas ir vandens telkiniai (suformuotais žemės sklypais) parduodami laikantis šio įstatymo 10 straipsnyje nurodytos eilės ir pagal žemės reformos žemėtvarkos projektus, kitus žemės valdos projektus ar teritorijų planavimo dokumentus. Asmenys, pirkdami iš valstybės žemę, išskyrus miškų ūkio paskirties žemę, gali įsigyti ją iš karto arba išsimokėtinai, bet ne per ilgesnį kaip 10 metų laikotarpį, jeigu Nacionalinė žemės tarnyba prie Aplinkos ministerijos (toliau – Nacionalinė žemės tarnyba) Vyriausybės nustatyta tvarka patikrinusi nustato, kad asmuo, siekiantis įsigyti valstybinės žemės sklypą ar jo dalį išsimokėtinai, nėra skolingas ir laikomas neskolingu valstybės biudžetui ir (ar) savivaldybių biudžetams, ir (ar) fondams, į kuriuos mokamus mokesčius administruoja Valstybinė mokesčių inspekcija. Asmenys, pirkdami iš valstybės miškų ūkio paskirties žemę, privalo iš karto sumokėti visą žemės kainą. Asmenims žemė, miškas ir vandens telkiniai, žemės reformos metu suformuoti žemės sklypais, parduodami Vyriausybės nustatyta tvarka.
+1. Asmenims žemės reformos metu žemė, miškas ir vandens telkiniai (suformuotais žemės sklypais) parduodami laikantis šio įstatymo 10 straipsnyje nurodytos eilės ir pagal žemės reformos žemėtvarkos projektus, kitus žemės valdos projektus ar teritorijų planavimo dokumentus. Asmenys, pirkdami iš valstybės žemę, išskyrus miškų ūkio paskirties žemę, gali įsigyti ją iš karto arba išsimokėtinai, bet per ne ilgesnį kaip 5 metų laikotarpį, jeigu Nacionalinė žemės tarnyba prie Aplinkos ministerijos (toliau – Nacionalinė žemės tarnyba) Vyriausybės nustatyta tvarka patikrinusi nustato, kad asmuo, siekiantis įsigyti valstybinės žemės sklypą ar jo dalį išsimokėtinai, nėra skolingas valstybės biudžetui ir (ar) savivaldybių biudžetams, ir (ar) fondams, į kuriuos mokamus mokesčius administruoja Valstybinė mokesčių inspekcija. Asmenys, pirkdami iš valstybės miškų ūkio paskirties žemę, privalo iš karto sumokėti visą žemės kainą. Asmenims žemė, miškas ir vandens telkiniai, žemės reformos metu suformuoti žemės sklypais, parduodami Vyriausybės nustatyta tvarka.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1810](../../pakeitimai/2015/XII-1810.md), 2015-06-18, paskelbta TAR 2015-07-01, i. k. 2015-10573
 [Nr. XV-213](../../pakeitimai/2025/XV-213.md), 2025-05-15, paskelbta TAR 2025-05-28, i. k. 2025-09428
+[Nr. XV-705](../../pakeitimai/2025/XV-705.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23004
 
 2. Ne žemės ūkio paskirčiai žemė miesto ir kaimo gyvenamosiose vietovėse parduodama Vyriausybės nustatyta tvarka.
 
@@ -777,3 +783,8 @@ Lietuvos Respublikos žemės reformos įstatymo Nr. I-1607 8, 9, 10, 13 ir 19 st
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-385](../../pakeitimai/2025/XV-385.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12040
 Lietuvos Respublikos žemės reformos įstatymo Nr. I-1607 13 straipsnio pakeitimo įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-705](../../pakeitimai/2025/XV-705.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23004
+Lietuvos Respublikos žemės reformos įstatymo Nr. I-1607 4, 8, 10, 16, 18, 19, 20 ir 21 straipsnių pakeitimo įstatymas
