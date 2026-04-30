@@ -576,7 +576,10 @@ Globos centras atlieka šias funkcijas, susijusias su vaikų globa (rūpyba):
 
 2) valstybinės vaiko teisių apsaugos institucijos direktoriaus nustatyta tvarka vykdo globėjų (rūpintojų), įtėvių, šeimynų dalyvių pasirengimo globoti (rūpinti), įvaikinti vaikus vertinimą bei socialinių paslaugų įstaigų, teikiančių paslaugas vaikams, darbuotojų pasirengimą dirbti šiose įstaigose;
 
-3) Vyriausybės nustatyta tvarka parenka vaikui globėją (rūpintoją) ir teikia rekomendaciją dėl globėjo (rūpintojo) paskyrimo savivaldybės merui, jeigu vaikui nustatoma laikinoji globa (rūpyba). Jeigu vaikui nustatoma nuolatinė globa (rūpyba), teikia informaciją apie parinktą globėją (rūpintoją) valstybinės vaiko teisių apsaugos institucijos įgaliotam teritoriniam skyriui;
+3) Vyriausybės nustatyta tvarka parenka vaikui globėją (rūpintoją) ir teikia rekomendaciją dėl globėjo (rūpintojo) paskyrimo valstybinės vaiko teisių apsaugos institucijos įgaliotam teritoriniam skyriui;
+TAR pastaba. Iki 2026 m. balandžio 30 d. pradėtos vaiko laikinosios globos (rūpybos) nustatymo procedūros baigiamos pagal Lietuvos Respublikos socialinių paslaugų įstatyme nustatytą teisinį reguliavimą, galiojusį iki 2026 m. balandžio 30 d.
+Straipsnio punkto pakeitimai:
+[Nr. XV-673](../../pakeitimai/2025/XV-673.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22563
 
 4) organizuoja ir pagal globos centro nustatytą poreikį teikia pagalbą globojamiems (rūpinamiems) vaikams;
 
@@ -1301,3 +1304,8 @@ Lietuvos Respublikos socialinių paslaugų įstatymo Nr. X-493 39 straipsnio pak
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-726](../../pakeitimai/2025/XV-521.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23020
 Lietuvos Respublikos socialinių paslaugų įstatymo Nr. X-493 12 straipsnio pakeitimo ir Įstatymo papildymo 15-1 straipsniu įstatymas
+
+30.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-673](../../pakeitimai/2025/XV-673.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22563
+Lietuvos Respublikos socialinių paslaugų įstatymo Nr. X-493 24 straipsnio pakeitimo įstatymas
