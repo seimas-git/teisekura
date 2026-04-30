@@ -840,10 +840,17 @@ TAR pastaba. 17 straipsnio 1 dalies 59 punkto nuostatos taikomos nuo 2022-07-01.
 Papildyta straipsnio punktu:
 [Nr. XIV-994](../../pakeitimai/2022/XIV-994.md), 2022-03-31, paskelbta TAR 2022-04-06, i. k. 2022-07159
 
-60) atlyginimas už visuomenės poreikiams paimamą žemę ir (ar) kitą turtą.
-TAR pastaba. 60 punkto nuostatos taikomos apskaičiuojant ir deklaruojant 2023 metų ir vėlesnių mokestinių laikotarpių pajamas.
+60) atlyginimas už visuomenės poreikiams paimamą žemę ir (ar) kitą turtą, įskaitant visas Lietuvos Respublikos įstatymuose numatytas atlygintinas sumas, susijusias su šio turto paėmimu visuomenės poreikiams;
+TAR pastaba. 60 punkto nuostatos taikomos pajamoms, gautoms 2026 m. gegužės 1 d. ar vėliau.
 Papildyta straipsnio punktu:
 [Nr. XIV-1051](../../pakeitimai/2022/XIV-994.md), 2022-04-26, paskelbta TAR 2022-05-06, i. k. 2022-09664
+Straipsnio punkto pakeitimai:
+[Nr. XV-838](../../pakeitimai/2026/XV-838.md), 2026-04-23, paskelbta TAR 2026-04-30, i. k. 2026-07190
+
+61) atlyginimas už valstybei parduodamą žemę ir (ar) kitą turtą, įskaitant Lietuvos Respublikos įstatymuose numatytas visas atlygintinas sumas, susijusias su šio turto pardavimu valstybės nuosavybėn, kai toks turto pardavimas vykdomas įgyvendinant ypatingos valstybinės svarbos krašto apsaugos srities projektus.
+TAR pastaba. 61 punkto nuostatos taikomos pajamoms, gautoms 2026 m. gegužės 1 d. ar vėliau
+Papildyta straipsnio punktu:
+[Nr. XV-838](../../pakeitimai/2026/XV-838.md), 2026-04-23, paskelbta TAR 2026-04-30, i. k. 2026-07190
 
 2. Šio straipsnio 1 dalies 7, 8, 9, 91, 10, 11, 12, 13, 14, 141, 15, 16, 161, 17, 18, 20, 201, 202, 23, 24, 27, 28, 30, 32, 33, 34, 36, 39, 40, 42, 46 ir 53 punktuose nustatytos lengvatos, taip pat 26 punkte nustatyta lengvata dovanojimo būdu iš kitų negu sutuoktinis, vaikai (įvaikiai), tėvai (įtėviai), broliai, seserys, vaikaičiai ir seneliai gautoms pajamoms netaikomos, jeigu gyventojo atitinkamos pajamos gautos iš užsienio vienetų, įregistruotų ar kitaip organizuotų tikslinėse teritorijose, ar gyventojų, kurių nuolatinė gyvenamoji vieta yra tikslinėje teritorijoje.
 Straipsnio dalies pakeitimai:
@@ -2228,3 +2235,8 @@ Lietuvos Respublikos gyventojų pajamų mokesčio įstatymo Nr. IX-1007 6, 13-1,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-681](../../pakeitimai/2025/XV-343.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22570
 Lietuvos Respublikos gyventojų pajamų mokesčio įstatymo Nr. IX-1007 18, 18-1 ir 18-2 straipsnių pakeitimo įstatymas
+
+48.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-838](../../pakeitimai/2026/XV-838.md), 2026-04-23, paskelbta TAR 2026-04-30, i. k. 2026-07190
+Lietuvos Respublikos gyventojų pajamų mokesčio įstatymo Nr. IX-1007 17 straipsnio pakeitimo įstatymas
