@@ -15,7 +15,9 @@ BENDROSIOS NUOSTATOS
 
 1 straipsnis. Įstatymo tikslas ir taikymas
 
-1. Šio įstatymo tikslas – reglamentuoti tikslines individualios pagalbos teikimo išlaidų ir lengvojo automobilio ar jo techninio pritaikymo išlaidų kompensacijas (toliau – tikslinės kompensacijos), padedančias užtikrinti asmenų su negalia individualiųjų poreikių tenkinimą ir (ar) kompensuoti išlaidas, patirtas tenkinant asmenų su negalia individualiuosius poreikius, nustatyti asmenis, turinčius teisę gauti tikslines kompensacijas, tikslinių kompensacijų dydžius, jų finansavimo šaltinį, skyrimo ir mokėjimo tvarką.
+1. Šio įstatymo tikslas – reglamentuoti tikslines individualios pagalbos teikimo išlaidų, lengvojo automobilio ar jo techninio pritaikymo išlaidų ir šuns pagalbininko parengimo išlaidų kompensacijas (toliau – tikslinės kompensacijos), padedančias užtikrinti asmenų su negalia individualiųjų poreikių tenkinimą ir (ar) kompensuoti išlaidas, patirtas tenkinant asmenų su negalia individualiuosius poreikius, nustatyti asmenis, turinčius teisę gauti tikslines kompensacijas, tikslinių kompensacijų dydžius, jų finansavimo šaltinį, skyrimo ir mokėjimo tvarką.
+Straipsnio dalies pakeitimai:
+[Nr. XV-588](../../pakeitimai/2025/XV-588.md), 2025-11-27, paskelbta TAR 2025-12-04, i. k. 2025-20657
 
 2. Šis įstatymas taikomas Lietuvos Respublikos gyvenamosios vietos deklaravimo įstatymo nustatyta tvarka deklaravusiems gyvenamąją vietą arba į gyvenamosios vietos neturinčių asmenų apskaitą įtrauktiems:
 
@@ -202,9 +204,34 @@ Straipsnio dalies pakeitimai:
 3. Lengvojo automobilio ir (ar) jo techninio pritaikymo išlaidų kompensacijos skyrimo ir mokėjimo tvarką nustato socialinės apsaugos ir darbo ministras.
 
 V SKYRIUS
+ŠUNS PAGALBININKO PARENGIMO IŠLAIDŲ KOMPENSACIJA
+
+13 straipsnis. Teisė į šuns pagalbininko parengimo išlaidų kompensaciją
+
+1. Asmenys su negalia, kuriems Asmens su negalia teisių apsaugos pagrindų įstatymo nustatyta tvarka nustatytas šuns pagalbininko parengimo išlaidų kompensacijos poreikis, turi teisę vieną kartą per 96 mėnesius, išskyrus atvejį, kai šuo pagalbininkas dėl sveikatos nebegali teikti pagalbos asmeniui su negalia arba miršta, į šuns pagalbininko parengimo išlaidų kompensaciją, kompensuojant jiems 90 procentų faktinių šuns pagalbininko parengimo išlaidų, bet ne didesnę kaip 300 BSI dydžio. Šuns pagalbininko parengimo išlaidos apima šuns įsigijimą, jo išlaikymą bei sveikatos ir gyvybės draudimą jo, kaip šuns pagalbininko, rengimo laikotarpiu, šuns pagalbininko parengimą, šuns pagalbininko statusą patvirtinančio dokumento bei šuns pagalbininko skiriamojo ženklo išdavimą.
+
+2. Jeigu šuo pagalbininkas dėl sveikatos nebegali teikti pagalbos asmeniui su negalia arba miršta, šunį parengęs ir šuns pagalbininko statusą patvirtinantį dokumentą bei šuns pagalbininko skiriamąjį ženklą išdavęs Lietuvos Respublikoje ar kitoje Europos Sąjungos valstybėje narėje, ar Europos ekonominei erdvei priklausančios Europos laisvosios prekybos asociacijos valstybėje narėje įsteigtas juridinis asmuo ar kita organizacija, jo (jos) padalinys, fizinis asmuo arba veterinarijos gydytojas, vadovaudamasis Agentūros direktoriaus patvirtinta šuns pagalbininko parengimo išlaidų kompensacijos skyrimo ir mokėjimo tvarka, pateikia Agentūrai ar jos įgaliotai įstaigai dokumentą (-us), patvirtinantį (-čius), kad šuo pagalbininkas dėl sveikatos negali teikti pagalbos asmeniui su negalia arba mirė, pakartotinai šuns pagalbininko parengimo išlaidų kompensacija gali būti skiriama ir mokama anksčiau, negu nurodyta šio straipsnio 1 dalyje.
+
+14 straipsnis. Šuns pagalbininko parengimo išlaidų kompensacijos skyrimas ir mokėjimas
+
+1. Šuns pagalbininko parengimo išlaidų kompensaciją skiria ir moka Agentūra ar jos įgaliota įstaiga.
+
+2. Šuns pagalbininko parengimo išlaidų kompensacija mokama iš valstybės biudžeto lėšų.
+
+3. Šuns pagalbininko parengimo išlaidų kompensacijos skyrimo ir mokėjimo tvarką nustato Agentūros direktorius.
+
+Papildyta skyriumi:
+[Nr. XV-588](../../pakeitimai/2025/XV-588.md), 2025-11-27, paskelbta TAR 2025-12-04, i. k. 2025-20657
+
+VI SKYRIUS
 BAIGIAMOSIOS NUOSTATOS
 
-13 straipsnis. Asmens duomenų apsauga, informacijos ir duomenų gavimas, teikimas ir metodinė pagalba
+Skyriaus numeracijos pakeitimas:
+[Nr. XV-588](../../pakeitimai/2025/XV-588.md), 2025-11-27, paskelbta TAR 2025-12-04, i. k. 2025-20657
+
+15 straipsnis. Asmens duomenų apsauga, informacijos ir duomenų gavimas, teikimas ir metodinė pagalba
+Straipsnio numeracijos pakeitimas:
+[Nr. XV-588](../../pakeitimai/2025/XV-588.md), 2025-11-27, paskelbta TAR 2025-12-04, i. k. 2025-20657
 
 1. Asmens duomenų tvarkymo pagal šį įstatymą tikslas – tikslinių kompensacijų skyrimas, mokėjimas ir lėšų joms mokėti apskaita. Šiame įstatyme nurodyti asmens duomenys tvarkomi laikantis 2016 m. balandžio 27 d. Europos Parlamento ir Tarybos reglamento (ES) 2016/679 dėl fizinių asmenų apsaugos tvarkant asmens duomenis ir dėl laisvo tokių duomenų judėjimo ir kuriuo panaikinama Direktyva 95/46/EB (Bendrasis duomenų apsaugos reglamentas), Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatymo ir kitų teisės aktų, reglamentuojančių asmens duomenų apsaugą ir tvarkymą.
 
@@ -212,11 +239,14 @@ BAIGIAMOSIOS NUOSTATOS
 
 3. Duomenų subjektų teisės įgyvendinamos Reglamento (ES) 2016/679 ir duomenų valdytojo, į kurį kreipiamasi dėl duomenų subjekto teisių įgyvendinimo, nustatyta tvarka.
 
-4. Savivaldybės administracija, vykdydama šio įstatymo 6 straipsnio 1 dalyje nustatytą pareigą skirti ir mokėti individualios pagalbos teikimo išlaidų tikslines kompensacijas, individualios pagalbos teikimo išlaidų kompensacijų skyrimo ir mokėjimo tikslais socialinės apsaugos ir darbo ministro nustatyta tvarka turi teisę neatlygintinai gauti iš valstybės ir savivaldybių institucijų ir įmonių, kitų įmonių ir organizacijų, valstybės ir žinybinių registrų, valstybės ir savivaldybių informacinių sistemų informaciją, duomenis, įskaitant ir duomenis, susijusius su individualios pagalbos teikimo išlaidų tikslinių kompensacijų gavėjų laisvės atėmimo bausmės atlikimo laiku ir vieta, bei specialių kategorijų asmens duomenis, susijusius su individualios pagalbos teikimo išlaidų kompensacijų gavėjų sveikata, jeigu šie duomenys būtini nurodytais tikslais.
+4. Savivaldybės administracija, vykdydama šio įstatymo 6 straipsnio 1 dalyje nustatytą pareigą skirti ir mokėti individualios pagalbos teikimo išlaidų tikslines kompensacijas, individualios pagalbos teikimo išlaidų kompensacijų skyrimo ir mokėjimo tikslais socialinės apsaugos ir darbo ministro nustatyta tvarka turi teisę neatlygintinai gauti iš valstybės ir savivaldybių institucijų ir įmonių, kitų įmonių ir organizacijų, registrų informacinių sistemų ir kitų informacinių sistemų informaciją, duomenis, įskaitant ir duomenis, susijusius su individualios pagalbos teikimo išlaidų tikslinių kompensacijų gavėjų laisvės atėmimo bausmės atlikimo laiku ir vieta, bei specialių kategorijų asmens duomenis, susijusius su individualios pagalbos teikimo išlaidų kompensacijų gavėjų sveikata, jeigu šie duomenys būtini nurodytais tikslais.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1855](../../pakeitimai/2023/XIV-1723.md), 2023-03-28, paskelbta TAR 2023-03-30, i. k. 2023-05761
+[Nr. XV-588](../../pakeitimai/2025/XV-588.md), 2025-11-27, paskelbta TAR 2025-12-04, i. k. 2025-20657
 
-5. Valstybinio socialinio draudimo fondo valdybos prie Socialinės apsaugos ir darbo ministerijos įgaliota (-os) Valstybinio socialinio draudimo fondo administravimo įstaiga (-os), vykdydama (-os) šio įstatymo 12 straipsnio 1 dalyje nustatytą pareigą skirti ir mokėti lengvojo automobilio ir (ar) jo techninio pritaikymo išlaidų kompensaciją, lengvojo automobilio ir (ar) jo techninio pritaikymo išlaidų kompensacijos skyrimo ir mokėjimo tikslais socialinės apsaugos ir darbo ministro nustatyta tvarka turi teisę neatlygintinai gauti iš valstybės ir savivaldybių institucijų ir įmonių, kitų įmonių ir organizacijų, valstybės ir žinybinių registrų, valstybės ir savivaldybių informacinių sistemų informaciją, duomenis, įskaitant ir duomenis, susijusius su lengvojo automobilio ir (ar) jo techninio pritaikymo išlaidų kompensacijos gavėjų laisvės atėmimo bausmės atlikimo laiku ir vieta, jeigu šie duomenys būtini nurodytais tikslais.
+5. Valstybinio socialinio draudimo fondo valdybos prie Socialinės apsaugos ir darbo ministerijos įgaliota (-os) Valstybinio socialinio draudimo fondo administravimo įstaiga (-os), vykdydama (-os) šio įstatymo 12 straipsnio 1 dalyje nustatytą pareigą skirti ir mokėti lengvojo automobilio ir (ar) jo techninio pritaikymo išlaidų kompensaciją, lengvojo automobilio ir (ar) jo techninio pritaikymo išlaidų kompensacijos skyrimo ir mokėjimo tikslais socialinės apsaugos ir darbo ministro nustatyta tvarka turi teisę neatlygintinai gauti iš valstybės ir savivaldybių institucijų ir įmonių, kitų įmonių ir organizacijų, registrų informacinių sistemų ir kitų informacinių sistemų informaciją, duomenis, įskaitant ir duomenis, susijusius su lengvojo automobilio ir (ar) jo techninio pritaikymo išlaidų kompensacijos gavėjų laisvės atėmimo bausmės atlikimo laiku ir vieta, jeigu šie duomenys būtini nurodytais tikslais.
+Straipsnio dalies pakeitimai:
+[Nr. XV-588](../../pakeitimai/2025/XV-588.md), 2025-11-27, paskelbta TAR 2025-12-04, i. k. 2025-20657
 
 6. Savivaldybių administracijos socialinės apsaugos ir darbo ministro nustatyta tvarka teikia Lietuvos Respublikos socialinės apsaugos ir darbo ministerijai informaciją apie individualios pagalbos teikimo išlaidų kompensacijų gavėjų skaičių, individualios pagalbos teikimo išlaidų kompensacijų dydžius, valstybės biudžeto lėšas, panaudotas šioms kompensacijoms mokėti, administruoti ir asmenų savarankiškumui kasdienėje veikloje vertinti.
 
@@ -313,3 +343,8 @@ Lietuvos Respublikos tikslinių kompensacijų įstatymo Nr. XII-2507 pakeitimo �
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-3161](../../pakeitimai/2024/XIV-3161.md), 2024-11-12, paskelbta TAR 2024-11-20, i. k. 2024-20217
 Lietuvos Respublikos tikslinių kompensacijų įstatymo Nr. XII-2507 11 straipsnio pakeitimo įstatymas
+
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-588](../../pakeitimai/2025/XV-588.md), 2025-11-27, paskelbta TAR 2025-12-04, i. k. 2025-20657
+Lietuvos Respublikos tikslinių kompensacijų įstatymo Nr. XII-2507 1 ir 15 straipsnių pakeitimo ir Įstatymo papildymo nauju V skyriumi įstatymas
