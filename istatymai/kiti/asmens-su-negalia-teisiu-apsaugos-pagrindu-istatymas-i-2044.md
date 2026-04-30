@@ -32,7 +32,9 @@ BENDROSIOS NUOSTATOS
 
 8) asmenims, kuriems suteiktas perkeliamojo asmens statusas.
 
-3. Šio įstatymo 18 ir 19 straipsniai taip pat taikomi Lietuvos Respublikoje gyvenantiems užsieniečiams, kuriems leidimas laikinai gyventi išduotas kaip ketinantiems dirbti Lietuvos Respublikoje aukštos profesinės kvalifikacijos reikalaujantį darbą.
+3. Šio įstatymo 19 ir 20 straipsniai taip pat taikomi Lietuvos Respublikoje gyvenantiems užsieniečiams, kuriems leidimas laikinai gyventi Lietuvos Respublikoje išduotas kaip ketinantiems dirbti Lietuvos Respublikoje aukštos profesinės kvalifikacijos reikalaujantį darbą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-587](../../pakeitimai/2026/XV-587.md), 2025-11-27, paskelbta TAR 2025-12-04, i. k. 2025-20656
 
 4. Šiuo įstatymu įgyvendinami Europos Sąjungos teisės aktai, nurodyti šio įstatymo priede.
 
@@ -74,9 +76,17 @@ BENDROSIOS NUOSTATOS
 
 18. Profesinė reabilitacija – asmens su negalia profesinės kompetencijos ir (ar) pajėgumo dalyvauti darbo rinkoje atkūrimas arba didinimas.
 
-19. Techninės pagalbos priemonė – asmeniui su negalia skirtas standartinis ar specialus gaminys (įskaitant įtaisus, įrangą, programinę įrangą), padedantis kompensuoti, sumažinti organizmo funkcijų sutrikimus, veiklos ar dalyvavimo visuomeniniame gyvenime galimybių apribojimus arba jų išvengti.
+19. Šuo pagalbininkas – šuo, kuris yra specialiai apmokytas vykdyti užduotis ir teikti pagalbą asmeniui su negalia pagal jo individualiuosius pagalbos poreikius, kad padidintų asmens su negalia savarankiškumą, saugumą ir (ar) mobilumą. Toks šuo žymimas šuns pagalbininko skiriamuoju ženklu, jo laikytojas ar savininkas turi turėti šuns pagalbininko statusą patvirtinantį dokumentą.
+Papildyta straipsnio dalimi:
+[Nr. XV-587](../../pakeitimai/2026/XV-587.md), 2025-11-27, paskelbta TAR 2025-12-04, i. k. 2025-20656
 
-20. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžiamos Lietuvos Respublikos civiliniame kodekse, Lietuvos Respublikos socialinių paslaugų įstatyme, Lietuvos Respublikos teritorijų planavimo įstatyme, Lietuvos Respublikos statybos įstatyme, Lietuvos Respublikos įstatyme „Dėl užsieniečių teisinės padėties“, Lietuvos Respublikos asmenų perkėlimo į Lietuvos Respubliką įstatyme, Lietuvos Respublikos transporto veiklos pagrindų įstatyme, Lietuvos Respublikos vaiko teisių apsaugos pagrindų įstatyme, Lietuvos Respublikos lygių galimybių įstatyme, Lietuvos Respublikos švietimo įstatyme, Lietuvos Respublikos visuomenės informavimo įstatyme, Lietuvos Respublikos užimtumo įstatyme, Lietuvos Respublikos sveikatos priežiūros įstaigų įstatyme.
+20. Techninės pagalbos priemonė – asmeniui su negalia skirtas standartinis ar specialus gaminys (įskaitant įtaisus, įrangą, programinę įrangą), padedantis kompensuoti, sumažinti organizmo funkcijų sutrikimus, veiklos ar dalyvavimo visuomeniniame gyvenime galimybių apribojimus arba jų išvengti.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-587](../../pakeitimai/2026/XV-587.md), 2025-11-27, paskelbta TAR 2025-12-04, i. k. 2025-20656
+
+21. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos civiliniame kodekse, Lietuvos Respublikos asmenų perkėlimo į Lietuvos Respubliką įstatyme, Lietuvos Respublikos gyvūnų gerovės ir apsaugos įstatyme, Lietuvos Respublikos įstatyme „Dėl užsieniečių teisinės padėties“, Lietuvos Respublikos lygių galimybių įstatyme, Lietuvos Respublikos socialinių paslaugų įstatyme, Lietuvos Respublikos statybos įstatyme, Lietuvos Respublikos sveikatos priežiūros įstaigų įstatyme, Lietuvos Respublikos švietimo įstatyme, Lietuvos Respublikos teritorijų planavimo įstatyme, Lietuvos Respublikos transporto veiklos pagrindų įstatyme, Lietuvos Respublikos užimtumo įstatyme, Lietuvos Respublikos vaiko teisių apsaugos pagrindų įstatyme, Lietuvos Respublikos visuomenės informavimo įstatyme.
+Straipsnio dalies pakeitimai:
+[Nr. XV-587](../../pakeitimai/2026/XV-587.md), 2025-11-27, paskelbta TAR 2025-12-04, i. k. 2025-20656
 
 3 straipsnis. Pagrindiniai asmens su negalia teisių apsaugos įgyvendinimo principai
 
@@ -305,37 +315,36 @@ b) dalyvumo lygio, jo priežasties, atsiradimo laiko, termino, netekto dalyvumo 
 
 c) profesinės reabilitacijos poreikio;
 
-d) darbo pobūdžio ir sąlygų;
+d) individualios pagalbos teikimo išlaidų kompensacijos poreikio, termino;
 
-e) individualios pagalbos teikimo išlaidų kompensacijos poreikio, termino;
+e) lengvojo automobilio ar jo techninio pritaikymo išlaidų kompensacijos poreikio, termino;
 
-f) lengvojo automobilio ar jo techninio pritaikymo išlaidų kompensacijos poreikio, termino;
+f) automobilio statymo kortelės poreikio, termino;
 
-g) techninės pagalbos priemonių poreikio;
+g) pagalbos koordinavimo poreikio;
 
-h) automobilio statymo kortelės poreikio, termino;
+h) aprūpintojo skyrimo;
 
-i) pagalbos koordinavimo poreikio;
+i) darbo asistento pagalbos poreikio, termino;
 
-j) aprūpintojo skyrimo;
-
-k) darbo asistento pagalbos poreikio, termino;
+j) šuns pagalbininko parengimo išlaidų kompensacijos poreikio;
 
 7) rengia ir tvirtina asmens su negalia pažymėjimo išdavimo ir keitimo tvarkos aprašą, pažymėjimo formą, organizuoja šio pažymėjimo pagaminimą ir išdavimą;
 
 8) rengia ir tvirtina asmens su negalia automobilio statymo kortelės formą, organizuoja šios kortelės pagaminimą ir išdavimą;
 
-9) organizuoja pagalbos plano, kuriame nustatomi asmens su negalia individualieji pagalbos poreikiai (toliau – pagalbos planas), sudarymą, įtraukiant asmenį su negalia bei individualiųjų pagalbos poreikių tenkinimą užtikrinančius teikėjus, ir pagalbos plano įgyvendinimo stebėseną;
+9) organizuoja pagalbos plano, kuriame nustatomi asmens su negalia individualieji pagalbos poreikiai, (toliau – pagalbos planas) sudarymą, įtraukdami asmenį su negalia bei individualiųjų pagalbos poreikių tenkinimą užtikrinančius teikėjus, ir pagalbos plano įgyvendinimo stebėseną;
 
-10) organizuoja asmens su negalia aprūpinimą techninės pagalbos priemonėmis;
+10) organizuoja ir vykdo visuomenės švietimą asmens su negalia teisių apsaugos klausimais;
 
-11) organizuoja ir vykdo visuomenės švietimą asmens su negalia teisių apsaugos klausimais;
+11) atlieka kitas šiame įstatyme ir Agentūros veiklą reglamentuojančiuose teisės aktuose nustatytas funkcijas.
 
-12) atlieka kitas šiame įstatyme ir Agentūros veiklą reglamentuojančiuose teisės aktuose nustatytas funkcijas.
+2. Agentūra asmens su negalia teisių apsaugos politikos įgyvendinimo tikslais turi teisę neatlygintinai gauti iš valstybės ir savivaldybių institucijų ir įmonių, kitų įmonių ir organizacijų, registrų informacinių sistemų ir kitų informacinių sistemų informaciją, duomenis, taip pat specialių kategorijų asmens duomenis, susijusius su šio straipsnio 1 dalies 6 punkte nurodytų sprendimų priėmimu.
 
-2. Agentūra asmens su negalia teisių apsaugos politikos įgyvendinimo tikslais turi teisę neatlygintinai gauti iš valstybės ir savivaldybių institucijų ir įmonių, kitų įmonių ir organizacijų, valstybės ir žinybinių registrų, valstybės ir savivaldybių informacinių sistemų informaciją, duomenis, taip pat specialių kategorijų asmens duomenis, susijusius su šio straipsnio 1 dalies 6 punkte nurodytų sprendimų priėmimu.
+3. Agentūros priimti sprendimai, nurodyti šio straipsnio 1 dalies 6 punkte, veiksmų (neveikimo) teisėtumas, taip pat Agentūros vilkinimas atlikti jos kompetencijai priskirtus veiksmus skundžiami privaloma ikiteismine tvarka Lietuvos Respublikos ikiteisminio administracinių ginčų nagrinėjimo tvarkos įstatymo nustatyta tvarka.
 
-3. Agentūros priimti sprendimai yra privalomi ir gali būti skundžiami privaloma ikiteismine tvarka Lietuvos Respublikos ikiteisminio administracinių ginčų nagrinėjimo tvarkos įstatymo nustatyta tvarka ir (ar) Lietuvos Respublikos administracinių bylų teisenos įstatymo nustatyta tvarka.
+Straipsnio pakeitimai:
+[Nr. XV-587](../../pakeitimai/2026/XV-587.md), 2025-11-27, paskelbta TAR 2025-12-04, i. k. 2025-20656
 
 16 straipsnis. Savivaldybių institucijų ir įstaigų kompetencija asmens su negalia teisių apsaugos politikos valdymo srityje
 
@@ -541,7 +550,9 @@ ASMENS SU NEGALIA INDIVIDUALIŲJŲ PAGALBOS POREIKIŲ RŪŠYS, JŲ NUSTATYMAS, T
 
 5) finansinės pagalbos priemonių;
 
-6) šuns pagalbininko;
+6) šuns pagalbininko pagalbos;
+Straipsnio punkto pakeitimai:
+[Nr. XV-587](../../pakeitimai/2026/XV-587.md), 2025-11-27, paskelbta TAR 2025-12-04, i. k. 2025-20656
 
 7) aprūpintojo;
 
@@ -587,13 +598,13 @@ Straipsnio dalies pakeitimai:
 
 1) asmeniui su negalia;
 
-2) asmeniui po ūmios traumos ir (ar) ligos ir (ar) turinčiam judesio raidos sutrikimų, iki neįgalumo ar dalyvumo lygis jam dar nenustatytas;
+2) asmeniui po ūmios traumos ir (ar) ligos ir (ar) turinčiam judesio raidos sutrikimų, iki jam dar nenustatytas neįgalumo ar dalyvumo lygis;
 
 3) pensinio amžiaus asmeniui.
 
-3. Šio straipsnio 2 dalies 1 punkte nurodytiems asmenims techninės pagalbos priemonių poreikį nustato Agentūra; šio straipsnio 2 dalies 2 ir 3 punktuose nurodytiems asmenims – sveikatos priežiūros įstaigos gydytojas, gydantis nurodytą asmenį.
+3. Šio straipsnio 2 dalyje nurodytiems asmenims techninės pagalbos priemonių poreikį, vadovaudamasis socialinės apsaugos ir darbo ministro tvirtinamais techninės pagalbos priemonių poreikio nustatymo kriterijais ir šių priemonių finansavimo tvarka, nustato Techninės pagalbos priemonių centras.
 
-4. Šio straipsnio 2 dalyje nurodytų asmenų aprūpinimą techninės pagalbos priemonėmis organizuoja Agentūra ar jos įgaliota įstaiga šiais būdais:
+4. Šio straipsnio 2 dalyje nurodytų asmenų aprūpinimą techninės pagalbos priemonėmis, vadovaudamasis Agentūros direktoriaus patvirtinta asmenų aprūpinimo techninės pagalbos priemonėmis tvarka, organizuoja Techninės pagalbos priemonių centras šiais būdais:
 
 1) perduoda jiems reikalingas techninės pagalbos priemones nuosavybėn ir (ar) panaudos pagrindais laikinai neatlygintinai valdyti ir naudotis;
 
@@ -601,7 +612,8 @@ Straipsnio dalies pakeitimai:
 
 3) perduoda techninės pagalbos priemones savivaldybių administracijoms, kurios šias priemones perduoda nuosavybėn ir (ar) panaudos pagrindais laikinai neatlygintinai valdyti ir naudotis šio straipsnio 2 dalyje nurodytiems asmenims.
 
-5. Techninės pagalbos priemonių poreikio nustatymo, aprūpinimo techninės pagalbos priemonėmis ir finansavimo tvarką nustato socialinės apsaugos ir darbo ministras.
+Straipsnio pakeitimai:
+[Nr. XV-587](../../pakeitimai/2026/XV-587.md), 2025-11-27, paskelbta TAR 2025-12-04, i. k. 2025-20656
 
 27 straipsnis. Asmeninės pagalbos poreikio nustatymas, teikimas, apmokėjimas ir finansavimas
 
@@ -645,19 +657,38 @@ Straipsnio dalies pakeitimai:
 
 30 straipsnis. Šuns pagalbininko pagalba
 
-1. Siekdamas sumažinti arba pašalinti sutrikusių funkcijų įtaką savo savarankiškumui ir mobilumui, asmuo su negalia gali naudotis šuns pagalbininko, kuriam išduotas šuns pagalbininko akreditaciją patvirtinantis dokumentas (toliau – šuo pagalbininkas), teikiama pagalba.
+1. Asmuo su negalia, naudodamasis šuns pagalbininko pagalba, turi teisę:
 
-2. Šuns pagalbininko akreditaciją patvirtinantį dokumentą išduoda Lietuvos Respublikoje ar kitoje valstybėje gyvenantys fiziniai asmenys arba Lietuvos Respublikoje ar kitoje valstybėje įsteigti juridiniai asmenys (jų filialai), kurie turi šunis pagalbininkus rengiančius fizinius ir (ar) juridinius asmenis vienijančių tarptautinių organizacijų akreditaciją ir kurie yra parengę šunį pagalbininką pagal specialią (-ias) šių organizacijų patvirtintą (-as) šunų pagalbininkų dresavimo programą (-as).
+1) laisvai patekti į viešąją erdvę, įskaitant visus statinius, nepriklausomai nuo jų paskirties, (toliau – statinys) ir joje (juose) būti;
 
-3. Asmuo su negalia, naudodamasis šuns pagalbininko pagalba, turi teisę:
+2) naudotis visų rūšių viešuoju transportu, taip pat keleivių vežimo už atlygį paslaugomis lengvaisiais automobiliais pagal užsakymą ir taksi.
 
-1) patekti į viešąją erdvę, visuomeninės ir kitos paskirties pastatus ar statinius ir būti juose;
+2. Šio straipsnio 1 dalyje nurodytų objektų valdytojai privalo užtikrinti asmens su negalia teises, nurodytas šio straipsnio 1 dalyje, išskyrus šio straipsnio 5 dalyje numatytus atvejus, kai šios asmens su negalia teisės gali būti apribotos.
 
-2) naudotis viešojo transporto objektais ir Lietuvos Respublikos transporto lengvatų įstatyme numatytomis lengvatomis.
+3. Asmuo su negalia, naudodamasis šio straipsnio 1 dalyje nustatytomis teisėmis, atsakingo įmonės, įstaigos, organizacijos darbuotojo arba renginio organizatoriaus ar jo paskirto atsakingo asmens prašymu privalo pateikti šuns pagalbininko statusą patvirtinantį dokumentą (ar jo kopiją).
 
-4. Jeigu, įgyvendinant šio straipsnio 3 dalies 1 punkte numatytą asmens su negalia teisę, šuns pagalbininko buvimas kartu su asmeniu su negalia gali sukelti pavojų kitų žmonių sveikatai ir (ar) gyvybei, taip pat grėsmę visuomeninės ir kitos paskirties pastatuose ar statiniuose laikomiems laukiniams gyvūnams arba sudaryti nepalankias sąlygas renginiams viešojoje erdvėje, visuomeninės ir kitos paskirties pastatuose ar statiniuose vykti, lankymosi visuomeninės ir kitos paskirties pastatuose ar statiniuose taisyklėse ir (ar) renginių organizavimo taisyklėse nustatomos pagalbos asmeniui su negalia priemonės taikomos, kai asmuo su negalia viešojoje erdvėje, visuomeninės ir kitos paskirties pastate ar statinyje ir (ar) vykstančiame renginyje negali naudotis šuns pagalbininko teikiama pagalba, taip pat priemonės, skirtos šuns pagalbininko saugumui ir gerovei užtikrinti, iki asmuo su negalia būna viešojoje erdvėje, visuomeninės ir kitos paskirties pastate ar statinyje ir (ar) vykstančiame renginyje.
+4. Šuns pagalbininko statusą patvirtinantį dokumentą ir šuns pagalbininko skiriamąjį ženklą išduoda Lietuvos Respublikoje ar kitoje Europos Sąjungos valstybėje narėje, ar Europos ekonominei erdvei priklausančios Europos laisvosios prekybos asociacijos valstybėje narėje įsteigtas juridinis asmuo ar kita organizacija, jo (jos) padalinys ar fizinis asmuo, kuris (-i) parengė šunį pagalbininką, (toliau – šuns pagalbininko rengėjas). Šuns pagalbininko skiriamasis ženklas ir šuns pagalbininko statusą patvirtinantis dokumentas išduodami asmeniui su negalia, kai šuns pagalbininko rengėjas parengia šunį pagalbininką ir jį perduoda asmeniui su negalia. Lietuvos Respublikoje išduodamų šuns pagalbininko skiriamojo ženklo aprašymą, šuns pagalbininko statusą patvirtinančio dokumento formą ir jų išdavimo tvarką nustato Agentūros direktorius.
 
-5. Asmuo su negalia, naudodamasis šio straipsnio 3 dalyje numatytomis teisėmis, atsakingo įmonės, įstaigos, organizacijos darbuotojo arba renginio organizatoriaus ar jo paskirto atsakingo asmens prašymu pateikia asmens su negalia pažymėjimą ir šuns pagalbininko akreditaciją patvirtinantį dokumentą (ar jų kopijas).
+5. Šio straipsnio 1 dalyje numatytos asmens su negalia teisės gali būti apribotos išimtiniais atvejais, kai šuo pagalbininkas:
+
+1) kelia realią ir tiesioginę grėsmę kitų asmenų sveikatai ir (ar) gyvybei;
+
+2) kelia realią grėsmę kitų statinyje laikomų gyvūnų sveikatai ir (ar) gerovei.
+
+6. Šio straipsnio 5 dalyje nurodytais atvejais objektų valdytojai, nurodyti šio straipsnio 1 dalyje, privalo nustatyti taisykles dėl:
+
+1) pagalbos asmeniui su negalia priemonių taikymo;
+
+2) priemonių, skirtų šuns pagalbininko gerovei ir saugumui užtikrinti vadovaujantis Gyvūnų gerovės ir apsaugos įstatymu, kai asmuo su negalia būna jų valdomame objekte, taikymo.
+
+7. Šio straipsnio 1 dalyje nurodytas teises, išskyrus šio straipsnio 5 dalyje numatytus išimtinius atvejus, turi ir šuns pagalbininko rengėjas būsimo šuns pagalbininko (toliau – šuo pagalbininkas (mokinys)) praktinio rengimo metu. Praktinio rengimo metu šuo pagalbininkas (mokinys) turi būti pažymėtas šuns pagalbininko rengėjo išduotu šuns pagalbininko (mokinio) skiriamuoju ženklu. Atsakingo įmonės, įstaigos, organizacijos darbuotojo arba renginio organizatoriaus ar jo paskirto atsakingo asmens prašymu šuns pagalbininko rengėjas privalo pateikti šuns pagalbininko (mokinio) statusą patvirtinantį dokumentą (ar jo kopiją). Šuns pagalbininko (mokinio) skiriamojo ženklo, šuns pagalbininko (mokinio) statusą patvirtinančio dokumento reikalavimus ir išdavimo tvarką nustato Agentūros direktorius.
+
+8. Asmuo su negalia, kuriam nustatytas šuns pagalbininko parengimo išlaidų kompensacijos poreikis, vadovaujantis Tikslinių kompensacijų įstatymu, turi teisę į šuns pagalbininko parengimo išlaidų kompensaciją.
+
+9. Šuns pagalbininko parengimo išlaidų kompensacijos poreikio nustatymo kriterijus, tvarką ir reikalavimus šuns pagalbininko rengėjui nustato socialinės apsaugos ir darbo ministras.
+
+Straipsnio pakeitimai:
+[Nr. XV-587](../../pakeitimai/2026/XV-587.md), 2025-11-27, paskelbta TAR 2025-12-04, i. k. 2025-20656
 
 31 straipsnis. Aprūpintojo skyrimas, jo teisės ir pareigos
 
@@ -736,7 +767,9 @@ PAGALBOS KOORDINAVIMO SKYRIMAS, ORGANIZAVIMAS IR VYKDYMAS
 
 2) Užimtumo tarnybai dėl profesinės reabilitacijos, užimtumo rėmimo priemonių ir (ar) darbo rinkos paslaugų teikimo asmeniui su negalia, ir (ar)
 
-3) Agentūros įgaliotai įstaigai dėl asmens su negalia aprūpinimo techninės pagalbos priemonėmis, ir (ar)
+3) Techninės pagalbos priemonių centrui dėl asmens su negalia aprūpinimo techninės pagalbos priemonėmis, ir (ar)
+Straipsnio punkto pakeitimai:
+[Nr. XV-587](../../pakeitimai/2026/XV-587.md), 2025-11-27, paskelbta TAR 2025-12-04, i. k. 2025-20656
 
 4) prireikus – kitoms įstaigoms pagal jų kompetenciją.
 
