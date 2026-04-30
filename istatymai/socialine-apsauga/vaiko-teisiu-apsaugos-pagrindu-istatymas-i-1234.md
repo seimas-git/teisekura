@@ -949,10 +949,11 @@ Straipsnio dalies pakeitimai:
 
 2. Prašymas dėl leidimo paimti vaiką iš jo tėvų ar kitų jo atstovų pagal įstatymą nagrinėjamas Civilinio proceso kodekso XXXIX skyriuje nustatyta tvarka.
 
-3. Per 3 darbo dienas nuo teismo leidimo paimti vaiką iš tėvų, kitų jo atstovų pagal įstatymą išdavimo dienos Valstybės vaiko teisių apsaugos ir įvaikinimo tarnyba ar jos įgaliotas teritorinis skyrius raštu teikia savivaldybės merui nurodymą nustatyti vaikui laikinąją globą (rūpybą) ir paskirti laikinąjį globėją (rūpintoją).
+3. Valstybės vaiko teisių apsaugos ir įvaikinimo tarnyba ar jos įgaliotas teritorinis skyrius ne vėliau kaip kitą darbo dieną nuo teismo leidimo paimti vaiką iš tėvų, kitų jo atstovų pagal įstatymą užregistravimo Valstybės vaiko teisių apsaugos ir įvaikinimo tarnyboje ar jos įgaliotame teritoriniame skyriuje dienos raštu teikia nurodymą globos centrui parinkti vaikui laikinąjį globėją (rūpintoją).
 Straipsnio dalies pakeitimai:
 [Nr. XIV-890](../../pakeitimai/2021/XIV-890.md), 2021-12-23, paskelbta TAR 2022-01-04, i. k. 2022-00072
 [Nr. XIV-1839](../../pakeitimai/2023/XIV-1839.md), 2023-03-28, paskelbta TAR 2023-03-30, i. k. 2023-05732
+[Nr. XV-670](../../pakeitimai/2025/XV-670.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22547
 
 4. Įsiteisėjus teismo nutarčiai atsisakyti išduoti leidimą paimti vaiką iš jo tėvų ar kitų jo atstovų pagal įstatymą, Valstybės vaiko teisių apsaugos ir įvaikinimo tarnyba ar jos įgaliotas teritorinis skyrius organizuoja vaiko grąžinimą vaiko tėvams ar kitiems jo atstovams pagal įstatymą ir, bendradarbiaudamas su atvejo vadybininku, organizuoja pagalbos plano peržiūrą, kurios metu patikslinamos įgyvendinamos pagalbos plane nustatytos priemonės ir vaikui bei jo atstovams pagal įstatymą teikiamos paslaugos.
 Straipsnio dalies pakeitimai:
@@ -1414,3 +1415,8 @@ Lietuvos Respublikos vaiko teisių apsaugos pagrindų įstatymo Nr. I-1234 2, 19
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-253](../../pakeitimai/2025/XV-253.md), 2025-06-05, paskelbta TAR 2025-06-16, i. k. 2025-10900
 Lietuvos Respublikos vaiko teisių apsaugos pagrindų įstatymo Nr. I-1234 30 ir 36-4 straipsnių pakeitimo įstatymas
+
+24.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-670](../../pakeitimai/2025/XV-670.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22547
+Lietuvos Respublikos vaiko teisių apsaugos pagrindų įstatymo Nr. I-1234 42 straipsnio pakeitimo įstatymas
