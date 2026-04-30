@@ -1,10 +1,5 @@
 Įstatymas paskelbtas: Lietuvos aidas 1991, Nr. 153-0; Žin. 1991, Nr.23-593, i. k. 0911010ISTA00I-1489
 
-TAR pastaba. Centralizuotas priėmimo į valstybines ir savivaldybių mokyklas procesas, nurodytas šio įstatymo 29 straipsnio 21 dalyje, įgyvendinamas šiais etapais: 1) nuo 2026 m. sausio 1 d. – savivaldybių, kurių bendrojo ugdymo ir ikimokyklinio ugdymo mokyklose 2025 m. rugsėjo 1 d. mokėsi nuo 1 700 iki 3 900 mokinių, bendrojo ugdymo ir ikimokyklinio ugdymo mokyklose; 2) nuo 2027 m. sausio 1 d. – savivaldybių, kurių bendrojo ugdymo ir ikimokyklinio ugdymo mokyklose 2026 m. rugsėjo 1 d. mokėsi ne daugiau kaip 9 000 mokinių, bendrojo ugdymo ir ikimokyklinio ugdymo mokyklose; 3) nuo 2028 m. sausio 1 d. – visose valstybinėse ir savivaldybių bendrojo ugdymo ir ikimokyklinio ugdymo mokyklose.
-Lietuvos Respublikos Seimas, Įstatymas
-[Nr. XV-723](../../pakeitimai/2025/XIV-2666.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23018
-Lietuvos Respublikos švietimo įstatymo Nr. I-1489 29 straipsnio pakeitimo įstatymo Nr. XIII-2894 2 straipsnio pakeitimo įstatymas
-
 Nauja įstatymo redakcija nuo 2011-07-01:
 [Nr. XI-1281](../../pakeitimai/2011/XI-1281.md), 2011-03-17, Žin., 2011, Nr. 38-1804 (2011-03-31)
 
@@ -155,6 +150,10 @@ Papildyta straipsnio dalimi:
 26. Specialieji ugdymosi poreikiai – pagalbos ir paslaugų ugdymo procese reikmė, atsirandanti dėl išskirtinių asmens gabumų, įgimtų ar įgytų sutrikimų, nepalankių aplinkos veiksnių.
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XII-2290](../../pakeitimai/2016/XII-2290.md), 2016-04-07, paskelbta TAR 2016-04-18, i. k. 2016-09857
+
+261. Sveikatinimo programa – visuma priemonių, skirtų mokinių fizinei ir psichikos sveikatai stiprinti, sveikos gyvensenos vertybinėms nuostatoms ir įgūdžiams ugdyti bei sveikatai palankiai aplinkai kurti.
+Papildyta straipsnio dalimi:
+[Nr. XV-842](../../pakeitimai/2026/XV-805.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06951
 
 27. Švietimas – ugdymas ir išsilavinimo teikimas, savišvieta; taip pat mokinių, jų tėvų (globėjų, rūpintojų), švietimo įstaigų, mokytojų ir kitų švietimo teikėjų, švietimo pagalbos specialistų veiklų visuma.
 Straipsnio dalies numeracijos pakeitimas:
@@ -383,13 +382,14 @@ Straipsnio dalies pakeitimai:
 
 2. Pagrindinis ugdymas teikiamas mokiniui, įgijusiam pradinį išsilavinimą.
 
-3. Pagrindinis ugdymas vykdomas pagal šešerių metų pagrindinio ugdymo programas. Pagrindinio ugdymo programų pirmoji dalis apima ketverių metų pagrindinio ugdymo tarpsnį, antroji dalis – dvejų metų pagrindinio ugdymo tarpsnį. Pagrindinio ugdymo programos įgyvendinamos vadovaujantis Pagrindinio ugdymo programos aprašu, Pagrindinio ugdymo bendrosiomis programomis, bendraisiais ugdymo planais, kuriuos tvirtina švietimo ir mokslo ministras. Į pagrindinio ugdymo programų antrąją dalį gali būti įtraukiami profesinio mokymo programų moduliai ir įskaitomi tęsiant mokymąsi pagal profesinio mokymo programas švietimo ir mokslo ministro nustatyta tvarka. Pagrindinis ugdymas gali būti vykdomas kartu su dailės, muzikiniu, meniniu, sportiniu ar kitu ugdymu.
+3. Pagrindinis ugdymas vykdomas pagal šešerių metų pagrindinio ugdymo programas. Pagrindinio ugdymo programų pirmoji dalis apima ketverių metų pagrindinio ugdymo tarpsnį, antroji dalis – dvejų metų pagrindinio ugdymo tarpsnį. Pagrindinio ugdymo programos įgyvendinamos vadovaujantis Pagrindinio ugdymo programos aprašu, Pagrindinio ugdymo bendrosiomis programomis, bendraisiais ugdymo planais, kuriuos tvirtina švietimo, mokslo ir sporto ministras. Į pagrindinio ugdymo programų antrąją dalį gali būti įtraukiami profesinio mokymo programų moduliai ir įskaitomi tęsiant mokymąsi pagal profesinio mokymo programas švietimo, mokslo ir sporto ministro nustatyta tvarka. Pagrindinis ugdymas gali būti vykdomas kartu su dailės, muzikiniu, meniniu, sportiniu ar kitu ugdymu.
 
-4. Pagrindinis išsilavinimas įgyjamas baigus pagrindinio ugdymo programą ir patikrinus mokymosi pasiekimus, išskyrus atvejus, kai asmuo švietimo ir mokslo ministro nustatytais atvejais yra atleidžiamas nuo mokymosi pasiekimų patikrinimo.
+4. Pagrindinis išsilavinimas įgyjamas baigus pagrindinio ugdymo programą ir patikrinus mokymosi pasiekimus, išskyrus atvejus, kai asmuo švietimo, mokslo ir sporto ministro nustatytais atvejais yra atleidžiamas nuo mokymosi pasiekimų patikrinimo.
 
-5. Pagal pagrindinio ugdymo programą ugdomam mokiniui ir jo tėvams (globėjams, rūpintojams) koordinuotai teikiamos švietimo pagalba, socialinės ir sveikatos priežiūros paslaugos švietimo ir mokslo ministro, socialinės apsaugos ir darbo ministro ir sveikatos apsaugos ministro nustatyta tvarka.
-Papildyta straipsnio dalimi:
-[Nr. XII-2536](../../pakeitimai/2016/XII-2536.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20657
+5. Pagal pagrindinio ugdymo programą ugdomam mokiniui ir jo tėvams (globėjams, rūpintojams) koordinuotai teikiamos švietimo pagalba, socialinės ir sveikatos priežiūros paslaugos švietimo, mokslo ir sporto ministro, socialinės apsaugos ir darbo ministro ir sveikatos apsaugos ministro nustatyta tvarka.
+
+Straipsnio pakeitimai:
+[Nr. XV-842](../../pakeitimai/2026/XV-805.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06951
 
 11 straipsnis. Vidurinis ugdymas
 
@@ -431,9 +431,11 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1733](../../pakeitimai/2023/XIV-1726--2023-09-01.md), 2022-12-22, paskelbta TAR 2023-01-04, i. k. 2023-00148
 
-7. Pagal pirminio profesinio mokymo programą mokomam mokiniui ir jo tėvams (globėjams, rūpintojams) koordinuotai teikiamos švietimo pagalba, socialinės ir sveikatos priežiūros paslaugos švietimo ir mokslo ministro, socialinės apsaugos ir darbo ministro ir sveikatos apsaugos ministro nustatyta tvarka.
+7. Pagal pirminio profesinio mokymo programą mokomam mokiniui ir jo tėvams (globėjams, rūpintojams) koordinuotai teikiamos švietimo pagalba, socialinės ir sveikatos priežiūros paslaugos švietimo, mokslo ir sporto ministro, socialinės apsaugos ir darbo ministro ir sveikatos apsaugos ministro nustatyta tvarka.
 Papildyta straipsnio dalimi:
 [Nr. XII-2536](../../pakeitimai/2016/XII-2536.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20657
+Straipsnio dalies pakeitimai:
+[Nr. XV-842](../../pakeitimai/2026/XV-805.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06951
 
 13 straipsnis. Aukštojo mokslo studijos
 
@@ -488,15 +490,20 @@ Straipsnio dalies pakeitimai:
 
 1. Neformaliojo vaikų švietimo paskirtis – tenkinti mokinių pažinimo, ugdymosi ir saviraiškos poreikius, padėti jiems tapti aktyviais visuomenės nariais; formalųjį švietimą papildančio ugdymo paskirtis – pagal ilgalaikes programas sistemiškai plėsti tam tikros srities žinias, stiprinti gebėjimus ir įgūdžius ir suteikti asmeniui papildomas dalykines kompetencijas.
 
-2. Neformaliojo vaikų švietimo programas vykdo neformaliojo vaikų švietimo ir kitos švietimo įstaigos, laisvieji mokytojai, kiti švietimo teikėjai. Neformaliajam vaikų švietimui priskiriamas taip pat ir formalųjį švietimą papildantis ugdymas, kurį vykdo muzikos, dailės, kitos menų, sporto mokyklos, Lietuvos aukštosios mokyklos, taip pat pagal švietimo, mokslo ir sporto ministro patvirtintą gamtamokslio, technologinio, inžinerinio, matematinio ugdymo atviros prieigos centro veiklos aprašą veiklą vykdančios švietimo įstaigos. Bendruosius iš valstybės ar savivaldybių biudžetų finansuojamų neformaliojo vaikų švietimo ir formalųjį švietimą papildančio ugdymo programų kriterijus nustato švietimo, mokslo ir sporto ministras.
+2. Neformaliojo vaikų švietimo programas vykdo neformaliojo vaikų švietimo ir kitos švietimo įstaigos, laisvieji mokytojai, kiti švietimo teikėjai. Neformaliajam vaikų švietimui priskiriamas taip pat ir formalųjį švietimą papildantis ugdymas, kurį vykdo muzikos, dailės, kitos menų, sporto mokyklos, Lietuvos aukštosios mokyklos, taip pat pagal švietimo, mokslo ir sporto ministro tvirtinamą gamtamokslio, technologinio, inžinerinio, matematinio ugdymo atviros prieigos centro veiklos aprašą veiklą vykdančios švietimo įstaigos. Bendruosius iš valstybės ar savivaldybių biudžetų finansuojamų neformaliojo vaikų švietimo ir formalųjį švietimą papildančio ugdymo programų kriterijus nustato švietimo, mokslo ir sporto ministras.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-339](../../pakeitimai/2021/XIII-2894.md), 2021-05-20, paskelbta TAR 2021-06-03, i. k. 2021-12790
+[Nr. XV-842](../../pakeitimai/2026/XV-805.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06951
 
-3. Neformaliojo vaikų švietimo ir formaliojo švietimo programas vykdančios mokyklos yra priskiriamos atitinkamos grupės ir (ar) tipo formaliojo švietimo mokykloms. Muzikos, dailės, meno, sporto krypčių aukštojo išsilavinimo siekiantys asmenys, jeigu tai nustatyta aukštosios mokyklos priėmimo tvarkos apraše, kartu su viduriniu išsilavinimu turi būti baigę švietimo ir mokslo ministro patvirtintą atitinkamą neformaliojo švietimo programą.
+3. Neformaliojo vaikų švietimo ir formaliojo švietimo programas vykdančios mokyklos yra priskiriamos atitinkamos grupės ir (ar) tipo formaliojo švietimo mokykloms. Muzikos, dailės, meno, sporto krypčių aukštojo išsilavinimo siekiantys asmenys, jeigu tai nustatyta aukštosios mokyklos priėmimo tvarkos apraše, kartu su viduriniu išsilavinimu turi būti baigę švietimo, mokslo ir sporto ministro tvirtinamą atitinkamą neformaliojo švietimo programą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-842](../../pakeitimai/2026/XV-805.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06951
 
 4. Neformaliojo vaikų švietimo programos mokinių atostogų metu vykdomos valstybinės ir savivaldybės mokyklos – biudžetinės ir viešosios įstaigos – savininko teises ir pareigas įgyvendinančios institucijos (dalyvių susirinkimo), kitų mokyklų – savininko (dalyvių susirinkimo) ar švietimo teikėjo nustatyta tvarka.
 
-5. Neformaliojo vaikų švietimo programa gali būti pripažįstama kaip formaliojo švietimo programos (išskyrus studijų programas) dalis švietimo ir mokslo ministro nustatyta tvarka arba kaip studijų programos dalis – aukštosios mokyklos nustatyta tvarka.
+5. Neformaliojo vaikų švietimo programa gali būti pripažįstama kaip formaliojo švietimo programos (išskyrus studijų programas) dalis švietimo, mokslo ir sporto ministro nustatyta tvarka arba kaip studijų programos dalis – aukštosios mokyklos nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-842](../../pakeitimai/2026/XV-805.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06951
 
 16 straipsnis. Neformalusis suaugusiųjų švietimas
 
@@ -517,7 +524,9 @@ Straipsnio pakeitimai:
 
 1. Savišvietos paskirtis – suteikti galimybes asmeniui nuolat savarankiškai mokytis remiantis supančia informacijos erdve (bibliotekomis, visuomenės informavimo priemonėmis, internetu, muziejais ir kita) ir iš kitų perimama gyvenimo patirtimi.
 
-2. Savišvietos būdu asmens įgyta kompetencija gali būti pripažįstama kaip baigta formaliojo švietimo programos (išskyrus studijų programas) dalis švietimo ir mokslo ministro nustatyta tvarka arba kaip studijų programos dalis – aukštosios mokyklos nustatyta tvarka.
+2. Savišvietos būdu asmens įgyta kompetencija gali būti pripažįstama kaip baigta formaliojo švietimo programos (išskyrus studijų programas) dalis švietimo, mokslo ir sporto ministro nustatyta tvarka arba kaip studijų programos dalis – aukštosios mokyklos nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-842](../../pakeitimai/2026/XV-805.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06951
 
 18 straipsnis. Profesinis orientavimas ir švietimo informacinė pagalba
 
@@ -535,9 +544,11 @@ Straipsnio dalies pakeitimai:
 
 5. Švietimo informacinę pagalbą valstybės, savivaldybės, mokyklos lygiais teikia švietimo, kultūros, mokslo ir kitos įstaigos bei asmenys.
 
-6. Karjeros specialistai teikia ugdymo karjerai, profesinio informavimo ir profesinio konsultavimo paslaugas bendrojo ugdymo mokyklose, profesinio mokymo ir kitose švietimo įstaigose, aukštosiose mokyklose, profesinio orientavimo centruose ir kitose institucijose, palaiko ryšius su darbdaviais, konsultuoja profesinio mokymo įstaigų mokinius ir aukštųjų mokyklų studentus dėl darbo galimybių pagal įgyjamą kvalifikaciją, dalyvauja vykdant baigusių profesinio mokymo ir studijų programas asmenų karjeros stebėseną. Karjeros specialistui keliamus išsilavinimo ir (ar) profesinių žinių reikalavimus nustato švietimo ir mokslo ministras, suderinęs su socialinės apsaugos ir darbo bei ūkio ministrais.
+6. Karjeros specialistai teikia ugdymo karjerai, profesinio informavimo ir profesinio konsultavimo paslaugas bendrojo ugdymo mokyklose, profesinio mokymo ir kitose švietimo įstaigose, aukštosiose mokyklose, profesinio orientavimo centruose ir kitose institucijose, palaiko ryšius su darbdaviais, konsultuoja profesinio mokymo įstaigų mokinius ir aukštųjų mokyklų studentus dėl darbo galimybių pagal įgyjamą kvalifikaciją, dalyvauja vykdant baigusių profesinio mokymo ir studijų programas asmenų karjeros stebėseną. Karjeros specialistui keliamus išsilavinimo ir (ar) profesinių žinių reikalavimus nustato švietimo, mokslo ir sporto ministras, suderinęs su socialinės apsaugos ir darbo ministru bei ekonomikos ir inovacijų ministru.
 Papildyta straipsnio dalimi:
 [Nr. XII-2290](../../pakeitimai/2016/XII-2290.md), 2016-04-07, paskelbta TAR 2016-04-18, i. k. 2016-09857
+Straipsnio dalies pakeitimai:
+[Nr. XV-842](../../pakeitimai/2026/XV-805.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06951
 
 7. Profesinis orientavimas teikiamas pradėjusiems mokytis pagal pradinio ugdymo programą ir vyresniems asmenims.
 Papildyta straipsnio dalimi:
@@ -597,7 +608,9 @@ Straipsnio pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XII-1614](../../pakeitimai/2015/XII-1614.md), 2015-04-16, paskelbta TAR 2015-04-27, i. k. 2015-06359
 
-3. Visuomenės sveikatos priežiūros organizavimo tvarką mokykloje (išskyrus aukštąsias mokyklas) nustato sveikatos apsaugos ministras kartu su švietimo ir mokslo ministru. Mokyklose gali būti vykdomos tik Švietimo ir mokslo ministerijos, kitų ministerijų ar savivaldybės institucijų patvirtintos mokinių sveikatinimo programos.
+3. Visuomenės sveikatos priežiūros organizavimo tvarką mokykloje (išskyrus aukštąsias mokyklas) nustato sveikatos apsaugos ministras kartu su švietimo, mokslo ir sporto ministru. Mokyklose gali būti vykdomos tik švietimo, mokslo ir sporto ministro, kitų ministrų ar savivaldybės institucijų tvirtinamos mokinių sveikatinimo programos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-842](../../pakeitimai/2026/XV-805.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06951
 
 4. Mokyklose, skirtose mokiniams, turintiems specialiųjų ugdymosi poreikių, asmens sveikatos priežiūra vykdoma teisės aktų nustatyta tvarka.
 
@@ -672,7 +685,9 @@ Straipsnio pakeitimai:
 
 4. Tais atvejais, kai smurtauja ar smurtą patiria mokytojai, kiti švietimo įstaigos darbuotojai, švietimo įstaigos vadovas apie įvykusį smurto faktą nedelsdamas, bet ne vėliau kaip kitą darbo dieną, praneša atitinkamoje savivaldybėje veikiančiai pedagoginei psichologinei tarnybai ar atitinkamam psichologinės pagalbos teikėjui, su kuriuo savivaldybės vykdomoji institucija yra sudariusi sutartį dėl psichologinės pagalbos teikimo, ir rekomenduoja smurtavusiam ar smurtą patyrusiam asmeniui kreiptis psichologinės pagalbos.
 
-5. Šio straipsnio 3 dalyje nurodytais atvejais smurtavęs (smurtavę) ir smurtą patyręs (patyrę) nepilnametis (nepilnamečiai) asmuo (asmenys) kartu su jį (juos) lydinčiais tėvais (globėjais, rūpintojais) privalo neatlygintinai nedelsdamas (nedelsdami), bet ne vėliau kaip per 5 darbo dienas nuo pranešimo apie smurto faktą momento gauti psichologinę pagalbą. Psichologinės pagalbos trukmę nustato psichologas, įvertinęs kiekvieno smurto epizodo aplinkybių visumą ir atsižvelgdamas į švietimo ir mokslo ministro nustatytą psichologinės pagalbos teikimo tvarką.
+5. Šio straipsnio 3 dalyje nurodytais atvejais smurtavęs (smurtavę) ir smurtą patyręs (patyrę) nepilnametis (nepilnamečiai) asmuo (asmenys) kartu su jį (juos) lydinčiais tėvais (globėjais, rūpintojais) privalo neatlygintinai nedelsdamas (nedelsdami), bet ne vėliau kaip per 5 darbo dienas nuo pranešimo apie smurto faktą momento gauti psichologinę pagalbą. Psichologinės pagalbos trukmę nustato psichologas, įvertinęs kiekvieno smurto epizodo aplinkybių visumą ir atsižvelgdamas į švietimo, mokslo ir sporto ministro tvirtinamą psichologinės pagalbos teikimo tvarkos aprašą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-842](../../pakeitimai/2026/XV-805.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06951
 
 6. Švietimo įstaigos vadovas imasi priemonių, kad jo vadovaujamos švietimo įstaigos mokiniai, jų tėvai (globėjai, rūpintojai) turėtų galimybę neatlygintinai gauti psichologinę pagalbą.
 
@@ -687,7 +702,9 @@ Papildyta straipsniu:
 
 2. Asmenys taip pat turi teisę pateikti pranešimą interneto svetainėje adresu www.draugiskasinternetas.lt, jeigu kibernetinėje erdvėje pastebi:
 
-1) viešąją informaciją, kuri pagal Nepilnamečių apsaugos nuo neigiamo viešosios informacijos poveikio įstatymą yra priskirtina draudžiamai skleisti informacijai, tai yra kuria iš vaikų ar kitų asmenų tyčiojamasi arba jie niekinami dėl tautybės, rasės, lyties, kilmės, neįgalumo, seksualinės orientacijos, socialinės padėties, kalbos, tikėjimo, įsitikinimų, pažiūrų ar kitais panašiais pagrindais arba kuri yra pornografinio turinio, skatina vaikų seksualinę prievartą, jų išnaudojimą, pateikia savitikslį smurtą ir (ar) yra kitais įstatymais draudžiama viešoji informacija;
+1) viešąją informaciją, kuri pagal Nepilnamečių apsaugos nuo neigiamo viešosios informacijos poveikio įstatymą yra priskirtina draudžiamai skleisti informacijai, tai yra kuria iš vaikų ar kitų asmenų tyčiojamasi arba jie niekinami dėl tautybės, rasės, lyties, kilmės, negalios, seksualinės orientacijos, socialinės padėties, kalbos, tikėjimo, įsitikinimų, pažiūrų ar kitais panašiais pagrindais, arba kuri yra pornografinio turinio, skatina vaikų seksualinę prievartą, jų išnaudojimą, pateikia savitikslį smurtą ir (ar) yra kitais įstatymais draudžiama viešoji informacija;
+Straipsnio punkto pakeitimai:
+[Nr. XV-842](../../pakeitimai/2026/XV-805.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06951
 
 2) kitą negu šios dalies 1 punkte nurodytą viešąją informaciją, kuri pagal Nepilnamečių apsaugos nuo neigiamo viešosios informacijos poveikio įstatymą priskirtina neigiamą poveikį nepilnamečiams darančiai informacijai.
 
@@ -737,9 +754,10 @@ Straipsnio punkto pakeitimai:
 
 4. Mokinys, nutraukęs mokymąsi ar studijas, teisės aktuose ar sutartyse nustatyta tvarka gali jas atnaujinti toje pačioje ar kitoje mokykloje.
 
-5. Asmeniui, įgijusiam pradinį ar pagrindinį išsilavinimą arba baigusiam pagrindinio ugdymo programos pirmąją dalį ir nepasiekusiam patenkinamo pasiekimų lygmens, sudaromas individualių mokymosi pasiekimų gerinimo planas ir skiriama reikalinga mokymosi pagalba švietimo, mokslo ir sporto ministro nustatyta tvarka. Asmeniui, įgijusiam pagrindinį ar vidurinį išsilavinimą ir pageidaujančiam geriau pasirengti toliau mokytis, sudaromos sąlygos mokytis pageidaujamų bendrojo ugdymo dalykų ir pasitikrinti mokymosi pasiekimus savo lėšomis švietimo, mokslo ir sporto ministro nustatyta tvarka.
+5. Asmeniui, nacionalinių mokinių pasiekimų patikrinimų ar pagrindinio ugdymo pasiekimų patikrinimo metu nepasiekusiam patenkinamo pasiekimų lygmens, sudaromas individualių mokymosi pasiekimų gerinimo planas ir skiriama reikalinga mokymosi pagalba švietimo, mokslo ir sporto ministro nustatyta tvarka. Asmeniui, įgijusiam pagrindinį ar vidurinį išsilavinimą ir pageidaujančiam geriau pasirengti toliau mokytis, sudaromos sąlygos mokytis pageidaujamų bendrojo ugdymo dalykų ir pasitikrinti mokymosi pasiekimus savo lėšomis švietimo, mokslo ir sporto ministro nustatyta tvarka.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1261](../../pakeitimai/2022/XIV-895.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15488
+[Nr. XV-842](../../pakeitimai/2026/XV-805.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06951
 
 6. Lietuvos gyventojai turi teisę mokytis kitose užsienio valstybėse. Ši teisė įgyvendinama asmens iniciatyva, jos garantijas nustato Lietuvos Respublikos įstatymai arba tarptautiniai susitarimai.
 
@@ -775,15 +793,18 @@ Straipsnio pakeitimai:
 
 2. Mokykla informaciją apie mokykloje vykdomas formaliojo ir neformaliojo švietimo programas, jų pasirinkimo galimybes, priėmimo sąlygas, mokamas paslaugas, mokytojų kvalifikaciją, svarbiausius mokyklos išorinio vertinimo rezultatus, mokyklos bendruomenės tradicijas ir pasiekimus skelbia viešai.
 
-3. Profesinio informavimo ir konsultavimo paslaugos – informacija apie mokymosi galimybes pagal profesinio mokymo ir aukštojo mokslo studijų programas, mokymosi galimybes kitų užsienio valstybių mokyklose, įsidarbinimo galimybes Lietuvos darbo rinkoje ir konsultavimas. Šios paslaugos teikiamos mokyklose, informavimo centruose, konsultavimo tarnybose, Užimtumo tarnyboje prie Lietuvos Respublikos socialinės apsaugos ir darbo ministerijos pagal švietimo ir mokslo ministro bei socialinės apsaugos ir darbo ministro nustatytus reikalavimus.
+3. Profesinio informavimo ir konsultavimo paslaugos – informacija apie mokymosi pagal profesinio mokymo ir aukštojo mokslo studijų programas galimybes, mokymosi kitų užsienio valstybių mokyklose galimybes, įsidarbinimo Lietuvos darbo rinkoje galimybes ir konsultavimas. Šios paslaugos teikiamos mokyklose, informavimo centruose, konsultavimo tarnybose, Užimtumo tarnyboje prie Lietuvos Respublikos socialinės apsaugos ir darbo ministerijos pagal švietimo, mokslo ir sporto ministro bei socialinės apsaugos ir darbo ministro nustatytus reikalavimus.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-955](../../pakeitimai/2017/XIII-955.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21668
+[Nr. XV-842](../../pakeitimai/2026/XV-805.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06951
 
 27 straipsnis. Galimybė pasirinkti švietimo programas
 
 1. Asmuo, rinkdamasis švietimo programas, laikosi šio įstatymo 7–13 straipsniuose nustatyto programų nuoseklumo.
 
-2. Mokiniui suteikiama galimybė pagal gebėjimus ir polinkius rinktis švietimo programas, skirtingus jų variantus, švietimo programų modulius, dalykų kursų programas. Mokinys taip pat renkasi švietimo programą vykdančią mokyklą, kitą švietimo teikėją, mokymosi formą. Mokymosi pagal formaliojo švietimo programas (išskyrus aukštojo mokslo studijų programas) formas ir mokymo organizavimo pagal mokymosi formas tvarkos aprašus tvirtina švietimo ir mokslo ministras.
+2. Mokiniui suteikiama galimybė pagal gebėjimus ir polinkius rinktis švietimo programas, skirtingus jų variantus, švietimo programų modulius, dalykų kursų programas. Mokinys taip pat renkasi švietimo programą vykdančią mokyklą, kitą švietimo teikėją, mokymosi formą. Mokymosi pagal formaliojo švietimo programas (išskyrus aukštojo mokslo studijų programas) formas ir mokymo organizavimo pagal mokymosi formas tvarkos aprašus tvirtina švietimo, mokslo ir sporto ministras.
+Straipsnio dalies pakeitimai:
+[Nr. XV-842](../../pakeitimai/2026/XV-805.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06951
 
 3. Mokinys, be privalomųjų mokomųjų dalykų, jų skirtingų programų (kursų), gali mokytis mokyklos siūlomų pasirenkamųjų dalykų.
 
@@ -894,7 +915,9 @@ Straipsnio punkto pakeitimai:
 
 3) tėvų (globėjų, rūpintojų) pageidavimu kitų pradinio, pagrindinio, vidurinio ugdymo programos dalykų mokoma lietuvių kalba.
 
-3. Ugdymo lietuvių kalba tvarką bendrojo ugdymo ir neformaliojo švietimo mokykloje nustato švietimo ir mokslo ministras.
+3. Ugdymo lietuvių kalba tvarką bendrojo ugdymo ir neformaliojo švietimo mokykloje nustato švietimo, mokslo ir sporto ministras.
+Straipsnio dalies pakeitimai:
+[Nr. XV-842](../../pakeitimai/2026/XV-805.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06951
 
 4. Tautinei mažumai priklausantis asmuo gimtosios kalbos gali mokytis neformaliojo švietimo programas vykdančioje mokykloje ar pas kitą švietimo teikėją.
 
@@ -904,7 +927,9 @@ Straipsnio punkto pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-3268](../../pakeitimai/2021/XIII-3268.md), 2020-06-30, paskelbta TAR 2020-07-10, i. k. 2020-15543
 
-7. Visos bendrąjį ugdymą teikiančios mokyklos turi užtikrinti valstybinės kalbos mokėjimą pagal švietimo ir mokslo ministro patvirtintas bendrąsias programas.
+7. Visos bendrąjį ugdymą teikiančios mokyklos turi užtikrinti valstybinės kalbos mokėjimą pagal švietimo, mokslo ir sporto ministro tvirtinamas bendrąsias programas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-842](../../pakeitimai/2026/XV-805.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06951
 
 8. Tradiciškai gausiai tautinių mažumų gyvenamuose rajonų centruose ir gyvenamosiose vietovėse, kuriose veikia kelios valstybine ir tautinių mažumų kalbomis mokymą vykdančios mokyklos arba viena valstybine ir tautinės mažumos kalba mokymą vykdanti mokykla, kuriose yra po vieną skirtingų mokymosi kalbų vienuoliktų klasių komplektą, jų savininko teises ir pareigas įgyvendinanti institucija, dalyvių susirinkimas (savininkas) turi užtikrinti, kad vidurinio ugdymo programa bent vienoje mokykloje (bent vienoje klasėje) būtų įgyvendinama valstybine kalba (išskyrus gimtąją kalbą).
 
@@ -916,7 +941,9 @@ Straipsnio dalies pakeitimai:
 
 3. Jaunesniam negu 14 metų mokiniui tradicinės religinės bendruomenės ar bendrijos tikybos arba etikos dalyką parenka tėvai (globėjai, rūpintojai), valstybės globojamam mokiniui jo šeimoje ar giminėje išpažįstamos tradicinės religinės bendruomenės ar bendrijos tikybą arba etiką parenka vaiką globojanti institucija.
 
-4. Tikybos mokymo formaliojo švietimo mokykloje (išskyrus aukštąją mokyklą) programą rengia atitinkama tradicinė religinė bendruomenė ar bendrija, pagal kompetenciją ją įvertina ir tvirtina jos vadovybė bei švietimo ir mokslo ministras.
+4. Tikybos mokymo formaliojo švietimo mokykloje (išskyrus aukštąją mokyklą) programą rengia atitinkama tradicinė religinė bendruomenė ar bendrija, pagal kompetenciją ją įvertina ir tvirtina jos vadovybė bei švietimo, mokslo ir sporto ministras.
+Straipsnio dalies pakeitimai:
+[Nr. XV-842](../../pakeitimai/2026/XV-805.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06951
 
 5. Tikybos mokyti pagal formaliojo švietimo programas (išskyrus aukštojo mokslo studijų programas) gali asmuo, įgijęs aukštąjį arba aukštesnįjį išsilavinimą ir pedagogo kvalifikaciją arba turintis tam reikalingą specialųjį pasirengimą. Toks asmuo privalo turėti tradicinės religinės bendruomenės ar bendrijos vadovybės nustatyta tvarka išduotą leidimą (siuntimą) mokyti tikybos.
 
@@ -964,9 +991,10 @@ Straipsnio pakeitimai:
 
 35 straipsnis. Švietimo prieinamumas riboto judumo asmenims
 
-1. Vaikui, dėl ligos ar patologinės būklės negalinčiam mokytis bendrojo ugdymo mokykloje, sudaromos sąlygos mokytis namuose, savarankiškai mokytis ir laikyti egzaminus, gydytojui leidus – mokytis stacionarinėje asmens sveikatos priežiūros įstaigoje nuo antros patekimo į šią įstaigą dienos. Mokinių mokymo stacionarinėje asmens sveikatos priežiūros įstaigoje ir namuose organizavimo tvarką nustato švietimo ir mokslo ministras, suderinęs su sveikatos apsaugos ministru.
+1. Vaikui, dėl ligos ar patologinės būklės negalinčiam mokytis bendrojo ugdymo mokykloje, sudaromos sąlygos mokytis namuose, savarankiškai mokytis ir laikyti egzaminus, gydytojui leidus – mokytis stacionarinėje asmens sveikatos priežiūros įstaigoje nuo antros patekimo į šią įstaigą dienos. Mokinių mokymo stacionarinėje asmens sveikatos priežiūros įstaigoje ir namuose organizavimo tvarką nustato švietimo, mokslo ir sporto ministras, suderinęs su sveikatos apsaugos ministru.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2537](../../pakeitimai/2016/XII-2290.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20659
+[Nr. XV-842](../../pakeitimai/2026/XV-805.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06951
 
 2. Asmeniui, kuriam atimta ar apribota laisvė, sudaromos sąlygos mokytis vaikų socializacijos centre ar bausmės atlikimo vietoje, kad šis asmuo galėtų įgyti pradinį, pagrindinį ir vidurinį išsilavinimą, kvalifikaciją, savarankiškai lavintis.
 Straipsnio dalies pakeitimai:
@@ -976,13 +1004,14 @@ Straipsnio dalies pakeitimai:
 
 36 straipsnis. Vežimas, apgyvendinimas, maitinimas
 
-1. Mokiniai į atitinkamą švietimo programą vykdančią mokyklą vežami keleiviniu transportu, mokykliniu autobusu arba kitu transportu. Mokinių važiavimo keleiviniu transportu lengvatas nustato Lietuvos Respublikos transporto lengvatų įstatymas. Siekiant užtikrinti švietimo prieinamumą, į mokyklą ir atgal privalo būti vežami kaimuose, miesteliuose toliau kaip 3 kilometrai nuo mokyklos gyvenantys mokiniai, kurie mokosi pagal priešmokyklinio ir bendrojo ugdymo programas, ir vaikai, kuriems paskirtas privalomas ikimokyklinis ugdymas. Vežimą į mokyklą ir atgal organizuoja valstybinės ir savivaldybės mokyklos savininko teises ir pareigas įgyvendinanti institucija (dalyvių susirinkimas), kitų mokyklų – savininkas (dalyvių susirinkimas) savo nustatyta tvarka.
+1. Mokiniai į atitinkamą švietimo programą vykdančią mokyklą vežami keleiviniu transportu, mokykliniu autobusu arba kitu transportu. Mokinių važiavimo keleiviniu transportu lengvatas nustato Lietuvos Respublikos viešojo keleivinio transporto lengvatų įstatymas. Siekiant užtikrinti švietimo prieinamumą, į mokyklą ir atgal privalo būti vežami kaimuose, miesteliuose toliau kaip 3 kilometrai nuo mokyklos gyvenantys mokiniai, kurie mokosi pagal priešmokyklinio ir bendrojo ugdymo programas, ir vaikai, kuriems paskirtas privalomas ikimokyklinis ugdymas. Vežimą į mokyklą ir atgal organizuoja valstybinės ir savivaldybės mokyklos savininko teises ir pareigas įgyvendinanti institucija (dalyvių susirinkimas), kitų mokyklų – savininkas (dalyvių susirinkimas) savo nustatyta tvarka.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2213](../../pakeitimai/2015/XII-2213.md), 2015-12-22, paskelbta TAR 2016-01-06, i. k. 2016-00366
 [Nr. XIII-3416](../../pakeitimai/2021/XIII-3268.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24587
 [Nr. XIV-1726](../../pakeitimai/2022/XIV-1726.md), 2022-12-22, paskelbta TAR 2023-01-04, i. k. 2023-00140
 [Nr. XIII-3268](../../pakeitimai/2021/XIII-3268.md), 2020-06-30, paskelbta TAR 2020-07-10, i. k. 2020-15543
 [Nr. XIV-1727](../../pakeitimai/2023/XIV-485.md), 2022-12-22, paskelbta TAR 2023-01-04, i. k. 2023-00141
+[Nr. XV-842](../../pakeitimai/2026/XV-805.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06951
 
 2. Mokinių, kurie turi specialiųjų ugdymosi poreikių ir nepajėgia patys atvykti į mokyklą mokytis pagal priešmokyklinio ugdymo ar bendrojo ugdymo programas (negali savarankiškai vaikščioti, dėl didelių sutrikimų yra nesaugūs gatvėje), vežimą į mokyklą ir atgal organizuoja valstybinės ir savivaldybės mokyklos savininko teises ir pareigas įgyvendinanti institucija (dalyvių susirinkimas), kitų mokyklų – savininkas (dalyvių susirinkimas) savo nustatyta tvarka ir atvejais.
 Straipsnio dalies pakeitimai:
@@ -1028,10 +1057,11 @@ Straipsnio dalies pakeitimai:
 [Nr. XIII-889](../../pakeitimai/2017/XIII-889.md), 2017-12-14, paskelbta TAR 2017-12-27, i. k. 2017-21312
 [Nr. XIII-3266](../../pakeitimai/2020/XIII-3266.md), 2020-06-30, paskelbta TAR 2020-07-10, i. k. 2020-15540
 
-6. Mokyklos (išskyrus aukštąsias mokyklas ir profesinio mokymo įstaigas) išorinis vertinimas atliekamas periodiškai, jį inicijuoja mokyklos savininko teises ir pareigas įgyvendinanti institucija (valstybinės mokyklos – biudžetinės įstaigos), savivaldybės vykdomoji institucija (savivaldybės mokyklos – biudžetinės įstaigos), savininko teises ir pareigas įgyvendinanti institucija (dalyvių susirinkimas) (valstybinės ir savivaldybės mokyklos – viešosios įstaigos), savininkas (dalyvių susirinkimas) (kitų mokyklų). Mokyklų, vykdančių ikimokyklinio, priešmokyklinio, bendrojo ugdymo ir formaliojo profesinio mokymo programas, veiklos išorinio vertinimo organizavimo ir vykdymo tvarką nustato švietimo ir mokslo ministras. Neformaliojo švietimo mokyklų (išskyrus mokyklas, vykdančias ikimokyklinio ir (ar) priešmokyklinio ugdymo programas) veiklos išorinio vertinimo tvarką nustato valstybinės ir savivaldybės mokyklos savininko teises ir pareigas įgyvendinanti institucija (dalyvių susirinkimas), kitų mokyklų – savininkas (dalyvių susirinkimas).
+6. Mokyklos (išskyrus aukštąsias mokyklas ir profesinio mokymo įstaigas) išorinis vertinimas atliekamas periodiškai, jį inicijuoja mokyklos savininko teises ir pareigas įgyvendinanti institucija (valstybinės mokyklos – biudžetinės įstaigos), savivaldybės vykdomoji institucija (savivaldybės mokyklos – biudžetinės įstaigos), savininko teises ir pareigas įgyvendinanti institucija (dalyvių susirinkimas) (valstybinės ir savivaldybės mokyklos – viešosios įstaigos), savininkas (dalyvių susirinkimas) (kitų mokyklų). Mokyklų, vykdančių ikimokyklinio, priešmokyklinio, bendrojo ugdymo ir formaliojo profesinio mokymo programas, veiklos išorinio vertinimo organizavimo ir vykdymo tvarką nustato švietimo, mokslo ir sporto ministras. Neformaliojo švietimo mokyklų (išskyrus mokyklas, vykdančias ikimokyklinio ir (ar) priešmokyklinio ugdymo programas) veiklos išorinio vertinimo tvarką nustato valstybinės ir savivaldybės mokyklos savininko teises ir pareigas įgyvendinanti institucija (dalyvių susirinkimas), kitų mokyklų – savininkas (dalyvių susirinkimas).
 Straipsnio dalies pakeitimai:
 [Nr. XII-2213](../../pakeitimai/2015/XII-2213.md), 2015-12-22, paskelbta TAR 2016-01-06, i. k. 2016-00366
 [Nr. XIII-889](../../pakeitimai/2017/XIII-889.md), 2017-12-14, paskelbta TAR 2017-12-27, i. k. 2017-21312
+[Nr. XV-842](../../pakeitimai/2026/XV-805.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06951
 
 7. Aukštosios mokyklos veiklos vertinimas atliekamas Mokslo ir studijų įstatymo nustatyta tvarka.
 
@@ -1046,13 +1076,16 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1726](../../pakeitimai/2022/XIV-1726.md), 2022-12-22, paskelbta TAR 2023-01-04, i. k. 2023-00140
 
-3. Bendrojo ugdymo programose dalyvaujančių mokinių mokymosi pasiekimų vertinimas ir vertinimo rezultatų panaudojimas reglamentuojamas švietimo ir mokslo ministro nustatyta tvarka. Mokymosi pasiekimų vertinimas mokiniams, turintiems specialiųjų ugdymosi poreikių, atitinkamai pritaikomas.
+3. Bendrojo ugdymo programose dalyvaujančių mokinių mokymosi pasiekimų vertinimas ir vertinimo rezultatų panaudojimas reglamentuojamas švietimo, mokslo ir sporto ministro nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-842](../../pakeitimai/2026/XV-805.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06951
 
-4. Švietimo, mokslo ir sporto ministro įgaliota institucija ir savivaldybės vykdomoji institucija organizuoja mokymosi pagal bendrojo ugdymo programas pasiekimų patikrinimus (brandos egzaminus, pasiekimų patikrinimus baigus pagrindinio ugdymo programą, nacionalinius mokinių pasiekimų patikrinimus ir kitus mokymosi pasiekimų patikrinimo būdus) pagal švietimo, mokslo ir sporto ministro patvirtintas bendrąsias programas ir mokymosi pasiekimų patikrinimų organizavimo ir vykdymo tvarkos aprašus, mokinių pasiekimų tyrimus. Šie mokymosi pasiekimų patikrinimai organizuojami vienodi visų mokomųjų kalbų mokyklų mokiniams, nepažeidžiant lygių galimybių principo, apibrėžto šio įstatymo 5 straipsnyje, o mokiniams, turintiems specialiųjų ugdymosi poreikių (išskyrus atsirandančius dėl išskirtinių asmens gabumų), pritaikomi švietimo, mokslo ir sporto ministro nustatyta tvarka. Nacionaliniai mokinių pasiekimų patikrinimai organizuojami švietimo, mokslo ir sporto ministro nustatyta tvarka. Visos bendrojo ugdymo mokyklos užtikrina lietuvių kalbos mokėjimą pagal švietimo, mokslo ir sporto ministro patvirtintą lietuvių kalbos ir literatūros bendrąją programą.
+4. Švietimo, mokslo ir sporto ministro įgaliota institucija ir savivaldybės vykdomoji institucija organizuoja mokymosi pagal bendrojo ugdymo programas pasiekimų patikrinimus (brandos egzaminus, pasiekimų patikrinimus baigus pagrindinio ugdymo programą, nacionalinius mokinių pasiekimų patikrinimus ir kitus mokymosi pasiekimų patikrinimo būdus) pagal švietimo, mokslo ir sporto ministro tvirtinamas bendrąsias programas ir mokymosi pasiekimų patikrinimų organizavimo ir vykdymo tvarkos aprašus, mokinių pasiekimų tyrimus. Šie mokymosi pasiekimų patikrinimai organizuojami vienodi visų mokomųjų kalbų mokyklų mokiniams, nepažeidžiant lygių galimybių principo, apibrėžto šio įstatymo 5 straipsnyje, o mokiniams, turintiems specialiųjų ugdymosi poreikių (išskyrus poreikius, atsirandančius dėl išskirtinių asmens gabumų), pritaikomi švietimo, mokslo ir sporto ministro nustatyta tvarka. Nacionaliniai mokinių pasiekimų patikrinimai organizuojami švietimo, mokslo ir sporto ministro nustatyta tvarka. Visos bendrojo ugdymo mokyklos užtikrina lietuvių kalbos mokėjimą pagal švietimo, mokslo ir sporto ministro tvirtinamą lietuvių kalbos ir literatūros bendrąją programą.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1261](../../pakeitimai/2022/XIV-895.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15488
 [Nr. XIV-1726](../../pakeitimai/2022/XIV-1726.md), 2022-12-22, paskelbta TAR 2023-01-04, i. k. 2023-00140
 [Nr. XIV-1728](../../pakeitimai/2023/XIV-485.md), 2022-12-22, paskelbta TAR 2023-01-04, i. k. 2023-00143
+[Nr. XV-842](../../pakeitimai/2026/XV-805.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06951
 
 5. Profesinio mokymo programose dalyvaujančių mokinių mokymosi pasiekimai vertinami Profesinio mokymo įstatymo nustatyta tvarka.
 
@@ -1096,7 +1129,9 @@ Straipsnio dalies pakeitimai:
 
 3. Kvalifikacijų sistema apima kvalifikacijų sudarymą ir tvarkymą, asmens įgytų kompetencijų vertinimą, pripažinimą ir kvalifikacijos suteikimą.
 
-4. Kvalifikacijų sistemą tvarko švietimo ir mokslo ministro įgaliota institucija (toliau – kvalifikacijų tvarkymo institucija).
+4. Kvalifikacijų sistemą tvarko švietimo, mokslo ir sporto ministro įgaliota institucija (toliau – kvalifikacijų tvarkymo institucija).
+Straipsnio dalies pakeitimai:
+[Nr. XV-842](../../pakeitimai/2026/XV-805.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06951
 
 5. Kvalifikacija yra grindžiama kompetencijomis. Kvalifikacijai įgyti reikalingas kompetencijas nustato profesinis standartas.
 
@@ -1104,15 +1139,21 @@ Straipsnio dalies pakeitimai:
 
 7. Kvalifikacijų tvarkymo institucija strateginiams kvalifikacijų sistemos formavimo klausimams koordinuoti iš valstybės, savivaldybių institucijų, įstaigų ir socialinių partnerių atstovų sudaro sektorinius profesinius komitetus.
 
-8. Reikalavimus kompetencijų vertinimo ir pripažinimo institucijoms ir jų akreditacijos tvarką nustato švietimo ir mokslo ministras, suderinęs su ūkio ministru.
+8. Reikalavimus kompetencijų vertinimo ir pripažinimo institucijoms ir jų akreditacijos tvarką nustato švietimo, mokslo ir sporto ministras, suderinęs su ekonomikos ir inovacijų ministru.
+Straipsnio dalies pakeitimai:
+[Nr. XV-842](../../pakeitimai/2026/XV-805.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06951
 
-9. Asmens įgytų kompetencijų įvertinimą ir pripažinimą organizuoja kvalifikacijų tvarkymo institucija, vadovaudamasi švietimo ir mokslo ministro nustatyta ir su ūkio ministru bei socialinės apsaugos ir darbo ministru suderinta asmens įgytų kompetencijų vertinimo tvarka.
+9. Asmens įgytų kompetencijų įvertinimą ir pripažinimą organizuoja kvalifikacijų tvarkymo institucija, vadovaudamasi švietimo, mokslo ir sporto ministro nustatyta ir su ekonomikos ir inovacijų ministru bei socialinės apsaugos ir darbo ministru suderinta asmens įgytų kompetencijų vertinimo tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-842](../../pakeitimai/2026/XV-805.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06951
 
 10. Kvalifikacija suteikiama asmeniui, įgijusiam visas kvalifikacijai įgyti reikalingas kompetencijas, nustatytas atitinkamo profesinio standarto apraše.
 
 11. Asmeniui kvalifikaciją (ar jos dalį) suteikia profesinio mokymo teikėjas arba aukštoji mokykla, gavę kompetencijų įvertinimo rezultatus.
 
-12. Kvalifikacijų įvertinimo ir suteikimo priežiūrą organizuoja kvalifikacijų tvarkymo institucija švietimo ir mokslo ministro nustatyta tvarka.
+12. Kvalifikacijų įvertinimo ir suteikimo priežiūrą organizuoja kvalifikacijų tvarkymo institucija švietimo, mokslo ir sporto ministro nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-842](../../pakeitimai/2026/XV-805.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06951
 
 Papildyta straipsniu:
 [Nr. XIII-889](../../pakeitimai/2017/XIII-889.md), 2017-12-14, paskelbta TAR 2017-12-27, i. k. 2017-21312
@@ -1121,7 +1162,9 @@ Papildyta straipsniu:
 
 1. Mokymosi aplinka mokykloje ir mokinių mokymosi krūvis turi atitikti higienos normas ir teisės aktų nustatytus mokinių saugos bei sveikatos reikalavimus ir laiduoti švietimo programų vykdymą.
 
-2. Ikimokyklinio ugdymo, priešmokyklinio ugdymo, bendrojo ugdymo programas teikiančios mokyklos materialioji aplinka kuriama vadovaujantis švietimo ir mokslo ministro patvirtintais švietimo aprūpinimo standartais.
+2. Ikimokyklinio ugdymo, priešmokyklinio ugdymo, bendrojo ugdymo programas teikiančios mokyklos materialioji aplinka kuriama vadovaujantis švietimo, mokslo ir sporto ministro tvirtinamais švietimo aprūpinimo standartais.
+Straipsnio dalies pakeitimai:
+[Nr. XV-842](../../pakeitimai/2026/XV-805.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06951
 
 3. Švietimo, mokslo ir sporto ministras tvirtina bendrojo ugdymo dalykų spausdintų ir įvairių interaktyvumo lygių virtualiųjų vadovėlių ir mokymo(si) priemonių atitikties teisės aktams įvertinimo ir aprūpinimo jais tvarkos aprašą, nustatyta tvarka derina sveikatos apsaugos ministro tvirtinamas mokyklų higienos normas.
 Straipsnio dalies pakeitimai:
@@ -1154,12 +1197,13 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XII-1909](../../pakeitimai/2015/XII-1909.md), 2015-06-30, paskelbta TAR 2015-07-09, i. k. 2015-11181
 
-7. Gimnazijos tipui priskiriamos mokyklos, vykdančios švietimo, mokslo ir sporto ministro nustatyta tvarka akredituotą vidurinio ugdymo programą ir pagrindinio ugdymo programos antrąją dalį. Atskiru atveju (mokykla gyvenamosiose vietovėse, kuriose nėra kitų vidurinio ugdymo programą lietuvių ar (ir) tautinės mažumos kalba vykdančių bendrojo ugdymo mokyklų, arba bendrojo ugdymo mokykla, Vyriausybės patvirtintose Mokyklų, vykdančių formaliojo švietimo programas, tinklo kūrimo taisyklėse nustatytais atvejais priskirta prie miesto pakraščio mokyklų; pasienio ruože esanti bendrojo ugdymo mokykla; nevalstybinė mokykla; mokykla, skirta šalies (regiono) mokiniams, turintiems specialiųjų ugdymosi poreikių; mokykla, vykdanti specializuoto ugdymo krypties (pradinio, pagrindinio, vidurinio ugdymo kartu su dailės, muzikiniu, meniniu, sportiniu ar kitu ugdymu) programas, kurioms reikalingas ugdymo nuoseklumas (toliau – specializuoto ugdymo krypties programos), ir atitinkanti šio įstatymo 43 straipsnio 8 ir 9 dalyse nustatytus kriterijus; mokykla, kurioje ne mažiau kaip 15 procentų visų mokinių yra didelių ir labai didelių specialiųjų ugdymosi poreikių ir (ar) vidutinį ar sunkų neįgalumą turintys mokiniai; savivaldybės ar valstybinė kadetų ugdymo mokykla, skirta šalies (regiono) mokiniams) gimnazija gali vykdyti akredituotą vidurinio ugdymo programą ir pagrindinio ugdymo programą ar akredituotą vidurinio ugdymo programą, pagrindinio ugdymo programą ir pradinio ugdymo programą, vadovaudamasi šio įstatymo 28 straipsnio nuostatomis ir Vyriausybės patvirtintomis Mokyklų, vykdančių formaliojo švietimo programas, tinklo kūrimo taisyklėmis.
+7. Gimnazijos tipui priskiriamos mokyklos, vykdančios vidurinio ugdymo programą ir pagrindinio ugdymo programos antrąją dalį. Atskiru atveju (mokykla gyvenamosiose vietovėse, kuriose nėra kitų vidurinio ugdymo programą lietuvių ar (ir) tautinės mažumos kalba vykdančių bendrojo ugdymo mokyklų, arba bendrojo ugdymo mokykla, Vyriausybės patvirtintose Mokyklų, vykdančių formaliojo švietimo programas, tinklo kūrimo taisyklėse nustatytais atvejais priskirta prie miesto pakraščio mokyklų; pasienio ruože esanti bendrojo ugdymo mokykla; nevalstybinė mokykla; mokykla, skirta šalies (regiono) mokiniams, turintiems specialiųjų ugdymosi poreikių; mokykla, vykdanti specializuoto ugdymo krypties (pradinio, pagrindinio, vidurinio ugdymo kartu su dailės, muzikiniu, meniniu, sportiniu ar kitu ugdymu) programas, kurioms reikalingas ugdymo nuoseklumas, (toliau – specializuoto ugdymo krypties programos); mokykla, kurioje ne mažiau kaip 15 procentų visų mokinių yra didelių ir labai didelių specialiųjų ugdymosi poreikių ir (ar) vidutinį ar sunkų neįgalumo lygį turintys mokiniai; savivaldybės ar valstybinė kadetų ugdymo mokykla, skirta šalies (regiono) mokiniams) gimnazija gali vykdyti vidurinio ugdymo programą ir pagrindinio ugdymo programą ar vidurinio ugdymo programą, pagrindinio ugdymo programą ir pradinio ugdymo programą, vadovaudamasi šio įstatymo 28 straipsnio nuostatomis ir Vyriausybės patvirtintomis Mokyklų, vykdančių formaliojo švietimo programas, tinklo kūrimo taisyklėmis.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2090](../../pakeitimai/2019/XIII-2090.md), 2019-04-26, paskelbta TAR 2019-05-06, i. k. 2019-07327
 [Nr. XIV-1726](../../pakeitimai/2022/XIV-1726.md), 2022-12-22, paskelbta TAR 2023-01-04, i. k. 2023-00140
 [Nr. XIV-2310](../../pakeitimai/2023/XIV-485.md), 2023-12-05, paskelbta TAR 2023-12-14, i. k. 2023-24178
 [Nr. XIV-2678](../../pakeitimai/2024/XIV-2619.md), 2024-06-06, paskelbta TAR 2024-06-07, i. k. 2024-10552
+[Nr. XV-842](../../pakeitimai/2026/XV-805.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06951
 
 8. Bendrojo ugdymo mokyklos šio įstatymo 43 straipsnyje nustatyta tvarka gali vykdyti profesinio mokymo programas.
 
@@ -1260,7 +1304,9 @@ Straipsnio dalies pakeitimai:
 
 3) mokinių ugdymo(si) apskaitai ir kitai informacijai tvarkyti švietimo, mokslo ir sporto ministro nustatyta tvarka dienynai sudaromi elektroninių dienynų pagrindu;
 
-4) jos vadovo, mokytojų ir švietimo pagalbos specialistų turimas išsilavinimas ir kvalifikacija atitinka šiame įstatyme ir švietimo, mokslo ir sporto ministro nustatytus reikalavimus, jos vadovo pavaduotojų ugdymui ir (ar) ugdymą organizuojančių skyrių vedėjų išsilavinimas atitinka Lietuvos Respublikos valstybės ir savivaldybių įstaigų darbuotojų darbo apmokėjimo ir komisijų narių atlygio už darbą įstatyme nustatytus reikalavimus;
+4) jos vadovo, mokytojų ir švietimo pagalbos specialistų turimas išsilavinimas ir kvalifikacija atitinka šiame įstatyme ir švietimo, mokslo ir sporto ministro nustatytus reikalavimus, jos vadovo pavaduotojų ugdymui ir (ar) ugdymą organizuojančių skyrių vedėjų išsilavinimas atitinka Lietuvos Respublikos biudžetinių įstaigų darbuotojų darbo apmokėjimo ir komisijų narių atlygio už darbą įstatyme nustatytus reikalavimus;
+Straipsnio punkto pakeitimai:
+[Nr. XV-842](../../pakeitimai/2026/XV-805.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06951
 
 5) joje vykdomų programų, išskyrus užsienio valstybių ir tarptautinių organizacijų bendrojo ugdymo programas, mokyklos ugdymo planas atitinka švietimo, mokslo ir sporto ministro patvirtintus bendruosius ugdymo planus;
 
@@ -1275,7 +1321,9 @@ Papildyta straipsnio dalimi:
 
 9. Specializuoto ugdymo krypties programas gali vykdyti dėl išskirtinių gabumų specialiųjų ugdymosi poreikių turintiems mokiniams skirta gimnazija, jeigu atitinka šio straipsnio 8 dalyje nustatytus bendruosius kriterijus ir šiuos specialiuosius kriterijus:
 
-1) atrankos būdu, vadovaujantis švietimo, mokslo ir sporto ministro patvirtintais priėmimo kriterijais ir mokyklos savininko teises ir pareigas įgyvendinančios institucijos (dalyvių susirinkimo) nustatyta tvarka, priimami gabūs mokyklos vykdomai specializuoto ugdymo krypties programai vaikai;
+1) atrankos būdu, vadovaujantis švietimo, mokslo ir sporto ministro tvirtinamais priėmimo kriterijais ir mokyklos savininko teises ir pareigas įgyvendinančios institucijos (dalyvių susirinkimo) nustatyta tvarka, priimami gabūs mokyklos vykdomai specializuoto ugdymo krypties programai vaikai;
+Straipsnio punkto pakeitimai:
+[Nr. XV-842](../../pakeitimai/2026/XV-805.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06951
 
 2) visų klasių mokiniai mokomi pagal specializuoto ugdymo krypties programas
 
@@ -1297,16 +1345,16 @@ Straipsnio punkto pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XIV-2180](../../pakeitimai/2023/XIV-485.md), 2023-09-26, paskelbta TAR 2023-10-03, i. k. 2023-19449
 
-11. Nevalstybinė mokykla ugdymą gali grįsti švietimo, mokslo ir sporto ministro patvirtinta savitos pedagoginės sistemos samprata, kuri suprantama kaip ugdymo priemonių ir metodų visuma, aprėpianti savitą ugdymo filosofiją, ugdymo tikslus, mokymosi aplinką, ugdymo proceso organizavimo būdus (toliau – savitos pedagoginės sistemos samprata), o valstybinė ar savivaldybės mokykla įgyvendinti jos elementus gali, jeigu atitinka šio straipsnio 8 dalyje nustatytus bendruosius kriterijus ir atitinkamai šiuos specialiuosius kriterijus:
+11. Nevalstybinė mokykla ugdymą gali grįsti švietimo, mokslo ir sporto ministro tvirtinama savitos pedagoginės sistemos samprata, kuri suprantama kaip ugdymo priemonių ir metodų visuma, aprėpianti savitą ugdymo filosofiją, ugdymo tikslus, mokymosi aplinką, ugdymo proceso organizavimo būdus, (toliau – savitos pedagoginės sistemos samprata), o valstybinė ar savivaldybės mokykla įgyvendinti jos elementus gali, jeigu atitinka šio straipsnio 8 dalyje nustatytus bendruosius kriterijus ir atitinkamai šiuos specialiuosius kriterijus:
 
 1) savitos pedagoginės sistemos samprata grindžiamas ugdymas nevalstybinėje mokykloje dera su bendrosiomis ugdymo programomis, bendraisiais ugdymo planais ir yra gautas tėvų (globėjų, rūpintojų) sutikimas;
 
 2) valstybinėje ar savivaldybės mokykloje įgyvendinami savitos pedagoginės sistemos sampratos elementai dera su bendrosiomis ugdymo programomis, bendraisiais ugdymo planais ir yra gautas tėvų (globėjų, rūpintojų) sutikimas;
 
-3) atrankos būdu, vadovaujantis švietimo, mokslo ir sporto ministro patvirtintais priėmimo kriterijais ir mokyklos savininko teises ir pareigas įgyvendinančios institucijos (dalyvių susirinkimo) nustatyta tvarka, priimami mokiniai iš visos savivaldybės teritorijos
+3) atrankos būdu, vadovaujantis švietimo, mokslo ir sporto ministro tvirtinamais priėmimo kriterijais ir mokyklos savininko teises ir pareigas įgyvendinančios institucijos (dalyvių susirinkimo) nustatyta tvarka, priimami mokiniai iš visos savivaldybės teritorijos.
 
-Papildyta straipsnio dalimi:
-[Nr. XIV-2180](../../pakeitimai/2023/XIV-485.md), 2023-09-26, paskelbta TAR 2023-10-03, i. k. 2023-19449
+Straipsnio dalies pakeitimai:
+[Nr. XV-842](../../pakeitimai/2026/XV-805.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06951
 
 12. Mokykla, skirta mokiniams, dėl įgimtų ar įgytų sutrikimų turintiems specialiųjų ugdymosi poreikių, bendrojo ugdymo programas gali vykdyti, jeigu atitinka šio straipsnio 8 dalyje nustatytus bendruosius kriterijus ir šiuos specialiuosius kriterijus:
 
@@ -1330,9 +1378,11 @@ Straipsnio punkto pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XIV-2180](../../pakeitimai/2023/XIV-485.md), 2023-09-26, paskelbta TAR 2023-10-03, i. k. 2023-19449
 
-14. Mokykla bendrojo ugdymo programas nevalstybine kalba gali vykdyti, jeigu atitinka papildomą valstybinės kalbos mokymo pagal švietimo, mokslo ir sporto ministro patvirtintas bendrąsias programas kriterijų
+14. Mokykla bendrojo ugdymo programas nevalstybine kalba gali vykdyti, jeigu atitinka papildomą valstybinės kalbos mokymo pagal švietimo, mokslo ir sporto ministro tvirtinamas bendrąsias programas kriterijų.
 Papildyta straipsnio dalimi:
 [Nr. XIV-2180](../../pakeitimai/2023/XIV-485.md), 2023-09-26, paskelbta TAR 2023-10-03, i. k. 2023-19449
+Straipsnio dalies pakeitimai:
+[Nr. XV-842](../../pakeitimai/2026/XV-805.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06951
 
 15. Šio straipsnio 8–14 dalyse nurodytų kriterijų kiekybinės ir kokybinės reikšmės nustatomos Vyriausybės patvirtintose Mokyklų, vykdančių formaliojo švietimo programas, tinklo kūrimo taisyklėse. Jeigu mokykla, vykdanti bendrojo ugdymo programas, neatitinka bent vieno šio straipsnio 8 dalies 1–6 punktuose ir 9–14 dalyse nustatytų kriterijų ir per švietimo, mokslo ir sporto ministro įgaliotos institucijos nustatytą, atsižvelgiant į pažeidimų pobūdį, terminą nepašalina neatitikties nustatytiems kriterijams, Vyriausybės nustatyta tvarka stabdomas bendrojo ugdymo programos ar jos dalies vykdymas šioje mokykloje. Jeigu mokykla, vykdanti bendrojo ugdymo programas, neatitinka bent vieno šio straipsnio 8 dalies 7 ir 8 punktuose nustatytų kriterijų, mokymo lėšos iš valstybės biudžeto jai neskiriamos arba mažinamos, vadovaujantis šio įstatymo 67 straipsnio 11 ir 12 dalimis.
 Papildyta straipsnio dalimi:
@@ -1364,7 +1414,7 @@ Straipsnio punkto pakeitimai:
 
 6) verstis mokyklos įstatuose leista ūkine komercine veikla, jeigu tai neprieštarauja įstatymams;
 
-7) turėti kitų šio įstatymo nenustatytų teisių ir pareigų, jeigu jos neprieštarauja įstatymams.
+7) turėti kitų šio įstatymo nenustatytų teisių ir pareigų, jeigu jos neprieštarauja įstatymams;
 
 19. Mokykla privalo:
 Straipsnio dalies numeracijos pakeitimas:
@@ -1589,19 +1639,32 @@ Straipsnio dalies pakeitimai:
 
 1) pedagogas – pagal bendrojo ugdymo, profesinio mokymo ir neformaliojo švietimo programas;
 
-2) asmuo, įgijęs aukštąjį (aukštesnįjį, įgytą iki 2009 metų, ar specialųjį vidurinį, įgytą iki 1995 metų) išsilavinimą, – pagal bendrojo ugdymo, profesinio mokymo ir neformaliojo švietimo programas; asmenys per 2 metus nuo darbo mokytoju pagal ikimokyklinio ugdymo, priešmokyklinio ugdymo ir bendrojo ugdymo programas pradžios privalo įgyti pedagogo kvalifikaciją; asmenys per vienus metus nuo darbo mokytoju pagal profesinio mokymo ir neformaliojo (išskyrus ikimokyklinio ugdymo ir priešmokyklinio ugdymo programas) švietimo programas pradžios privalo išklausyti švietimo ir mokslo ministro nustatyta tvarka pedagoginių ir psichologinių žinių kursą;
+2) asmuo, įgijęs aukštąjį (aukštesnįjį, įgytą iki 2009 metų, ar specialųjį vidurinį, įgytą iki 1995 metų) išsilavinimą, – pagal bendrojo ugdymo, profesinio mokymo ir neformaliojo švietimo programas; asmenys per 2 metus nuo darbo mokytoju pagal ikimokyklinio ugdymo, priešmokyklinio ugdymo ir bendrojo ugdymo programas pradžios privalo įgyti pedagogo kvalifikaciją; asmenys per vienus metus nuo darbo mokytoju pagal profesinio mokymo ir neformaliojo (išskyrus ikimokyklinio ugdymo ir priešmokyklinio ugdymo programas) švietimo programas pradžios privalo išklausyti švietimo, mokslo ir sporto ministro nustatyta tvarka pedagoginių ir psichologinių žinių kursą;
 
-3) asmuo, baigęs profesinio mokymo programą, įgijęs vidurinį išsilavinimą ir kvalifikaciją, turintis 3 metų atitinkamos srities darbo stažą ir išklausęs švietimo ir mokslo ministro nustatyta tvarka pedagoginių ir psichologinių žinių kursą, – pagal profesinio mokymo ir neformaliojo (išskyrus ikimokyklinio ugdymo ir priešmokyklinio ugdymo programas) švietimo programas;
+3) asmuo, baigęs profesinio mokymo programą, įgijęs vidurinį išsilavinimą ir kvalifikaciją, turintis 3 metų profesinės veiklos patirtį įgyvendinamos profesinio mokymo programos srityje ir išklausęs švietimo, mokslo ir sporto ministro nustatyta tvarka pedagoginių ir psichologinių žinių kursą, – pagal profesinio mokymo ir neformaliojo (išskyrus ikimokyklinio ugdymo ir priešmokyklinio ugdymo programas) švietimo programas;
+
+31) asmuo, įgijęs vidurinį išsilavinimą, baigęs profesinio mokymo programą ir įgijęs kvalifikaciją, turintis 3 metų profesinės veiklos patirtį įgyvendinamos neformaliojo švietimo programos srityje ir išklausęs švietimo, mokslo ir sporto ministro nustatyta tvarka pedagoginių ir psichologinių žinių kursą, – pagal neformaliojo švietimo programas (išskyrus ikimokyklinio ugdymo ir priešmokyklinio ugdymo programas);
+Papildyta straipsnio punktu:
+[Nr. XV-842](../../pakeitimai/2026/XV-805.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06951
+
+32) asmuo, įgijęs vidurinį išsilavinimą ir profesijos mokytojo kvalifikaciją, – pagal neformaliojo švietimo programas (išskyrus ikimokyklinio ugdymo, priešmokyklinio ugdymo ir formalųjį švietimą papildančio ugdymo programas);
+Papildyta straipsnio punktu:
+[Nr. XV-842](../../pakeitimai/2026/XV-805.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06951
 
 4) asmuo, nurodytas šio įstatymo 31 straipsnio 5 dalyje, – mokyti tikybos;
 
-5) asmuo, įgijęs vidurinį išsilavinimą ir išklausęs švietimo ir mokslo ministro nustatyta tvarka pedagoginių ir psichologinių žinių kursą, – pagal neformaliojo (išskyrus ikimokyklinio ugdymo ir priešmokyklinio ugdymo bei formalųjį švietimą papildančio ugdymo programas) švietimo programas;
+5) asmuo, įgijęs vidurinį išsilavinimą ir išklausęs švietimo, mokslo ir sporto ministro nustatyta tvarka pedagoginių ir psichologinių žinių kursą, – pagal neformaliojo (išskyrus ikimokyklinio ugdymo ir priešmokyklinio ugdymo bei formalųjį švietimą papildančio ugdymo programas) švietimo programas.
 
-6) neteko galios 2011-09-01.
+Straipsnio dalies pakeitimai:
+[Nr. XV-842](../../pakeitimai/2026/XV-805.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06951
 
-2. Kvalifikacijų, priskiriamų pedagogo kvalifikacijai, aprašą tvirtina švietimo ir mokslo ministras. Atvejus, kada asmenys laikomi turinčiais pedagogo kvalifikaciją, nustato švietimo ir mokslo ministras.
+2. Kvalifikacijų, priskiriamų pedagogo kvalifikacijai, aprašą tvirtina švietimo, mokslo ir sporto ministras. Atvejus, kada asmenys laikomi turinčiais pedagogo kvalifikaciją, nustato švietimo, mokslo ir sporto ministras.
+Straipsnio dalies pakeitimai:
+[Nr. XV-842](../../pakeitimai/2026/XV-805.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06951
 
-3. Šio straipsnio 1 dalyje nurodyti mokytojai privalo turėti švietimo ir mokslo ministro nustatytą kvalifikaciją.
+3. Šio straipsnio 1 dalyje nurodyti mokytojai privalo turėti švietimo, mokslo ir sporto ministro nustatytą kvalifikaciją.
+Straipsnio dalies pakeitimai:
+[Nr. XV-842](../../pakeitimai/2026/XV-805.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06951
 
 4. Asmuo, kuris yra įgijęs kvalifikaciją valstybėje narėje arba Šveicarijos Konfederacijoje, kuriam Lietuvos Respublikos reglamentuojamų profesinių kvalifikacijų pripažinimo įstatymo nustatyta tvarka pripažinta atitinkama kvalifikacija ir kuris atitinka šio straipsnio 1 ir 3 dalyse nustatytus reikalavimus, gali dirbti mokytoju Lietuvoje.
 
@@ -1629,7 +1692,9 @@ Straipsnio punkto pakeitimai:
 
 7) kitais teisės aktų nustatytais atvejais.
 
-9. Mokyklos vadovas mokytojus priima ir atleidžia iš darbo švietimo ir mokslo ministro nustatyta tvarka.
+9. Mokyklos vadovas mokytojus priima į darbą ir atleidžia iš jo švietimo, mokslo ir sporto ministro nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-842](../../pakeitimai/2026/XV-805.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06951
 
 49 straipsnis. Mokytojo teisės ir pareigos
 
@@ -1821,17 +1886,16 @@ Straipsnio dalies pakeitimai:
 
 Vyriausybė:
 
-1) vykdo švietimą reglamentuojančius įstatymus, Respublikos Prezidento dekretus ir Seimo nutarimus, tvirtina Nacionaliniame pažangos plane švietimo politikos strateginius tikslus ir pažangos uždavinius, šiuos uždavinius įgyvendinančias nacionalines plėtros programas;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-3101](../../pakeitimai/2020/XIII-3101.md), 2020-06-25, paskelbta TAR 2020-07-09, i. k. 2020-15306
+1) vykdo švietimą reglamentuojančius įstatymus, Respublikos Prezidento dekretus ir Seimo nutarimus, nustato Nacionaliniame pažangos plane švietimo politikos strateginius tikslus ir pažangos uždavinius, tvirtina šiuos uždavinius įgyvendinančias nacionalines plėtros programas;
 
-2) koordinuoja Švietimo ir mokslo ministerijos, kitų ministerijų ir Vyriausybės įstaigų veiklą švietimo klausimais;
+2) koordinuoja Švietimo, mokslo ir sporto ministerijos, kitų ministerijų ir Vyriausybės įstaigų veiklą švietimo klausimais;
 
-3) steigia, reorganizuoja, likviduoja ir pertvarko valstybines kolegijas, švietimo įstaigas, kurių teisinė forma – viešoji įstaiga, prireikus – švietimo valdymo subjektus – Vyriausybės įstaigas, steigia įstaigas prie Švietimo ir mokslo ministerijos ir paveda šiai ministerijai įgyvendinti įstaigos prie ministerijos savininko teises ir pareigas (išskyrus sprendimų dėl tokių įstaigų reorganizavimo ir likvidavimo priėmimą);
+3) steigia, reorganizuoja, likviduoja ir pertvarko valstybines kolegijas, švietimo įstaigas, kurių teisinė forma – viešoji įstaiga, prireikus – švietimo valdymo subjektus – Vyriausybės įstaigas, steigia įstaigas prie Švietimo, mokslo ir sporto ministerijos ir paveda šiai ministerijai įgyvendinti įstaigos prie ministerijos savininko teises ir pareigas (išskyrus sprendimų dėl tokių įstaigų reorganizavimo ir likvidavimo priėmimą);
 
-4) neteko galios nuo 2021-01-01.
-Straipsnio punkto pakeitimai:
-[Nr. XIII-3101](../../pakeitimai/2020/XIII-3101.md), 2020-06-25, paskelbta TAR 2020-07-09, i. k. 2020-15306
+4) įgalioja viešąsias įstaigas, kurių savininkė yra valstybė, (išskyrus mokslo ir studijų institucijas ir profesinio mokymo įstaigas) administruoti ir (ar) įgyvendinti tęstinės ir (ar) pažangos veiklas, priemones, projektus, skirtus švietimo politikos uždaviniams įgyvendinti.
+
+Straipsnio pakeitimai:
+[Nr. XV-842](../../pakeitimai/2026/XV-805.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06951
 
 56 straipsnis. Švietimo, mokslo ir sporto ministerijos ir švietimo, mokslo ir sporto ministro įgaliojimai
 
@@ -1867,7 +1931,9 @@ Straipsnio punkto pakeitimai:
 
 2. Švietimo, mokslo ir sporto ministras:
 
-1) tvirtina vidurinio ugdymo programų akreditacijos kriterijus ir jos vykdymo tvarkos aprašą; nustato prevencinių programų kriterijus ir atitikties jiems vertinimo tvarką; kas dveji metai atnaujina ir iki einamųjų metų kovo 1 dienos tvirtina bendruosius ugdymo planus;
+1) tvirtina tvarkos aprašą, kuriuo nustatoma mokyklų, siekiančių pradėti vykdyti vidurinio ugdymo programą, atitikties nustatymo šio įstatymo 43 straipsnio 8–14 dalyse nustatytiems kriterijams tvarka; nustato prevencinių programų kriterijus ir atitikties jiems vertinimo tvarką; kas dveji metai atnaujina ir iki einamųjų metų kovo 1 dienos tvirtina bendruosius ugdymo planus;
+Straipsnio punkto pakeitimai:
+[Nr. XV-842](../../pakeitimai/2026/XV-805.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06951
 
 2) tvirtina Nuosekliojo mokymosi pagal bendrojo ugdymo programas tvarkos aprašą;
 
@@ -1885,9 +1951,14 @@ Straipsnio punkto pakeitimai:
 Papildyta straipsnio punktu:
 [Nr. XIV-2096](../../pakeitimai/2023/XIV-1726--2023-09-01.md), 2023-06-27, paskelbta TAR 2023-07-05, i. k. 2023-13993
 
-9) atlieka kitas šio įstatymo ir kitų teisės aktų nustatytas funkcijas.
+9) kartu su sveikatos apsaugos ministru tvirtina mokinių asmeninių mobiliųjų telefonų ir kitų galinių įrenginių naudojimo ikimokyklinio ugdymo ar bendrojo ugdymo mokykloje rekomendacijas;
+Papildyta straipsnio punktu:
+[Nr. XV-842](../../pakeitimai/2026/XV-805.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06951
+
+10) atlieka kitas šio įstatymo ir kitų teisės aktų nustatytas funkcijas.
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-2096](../../pakeitimai/2023/XIV-1726--2023-09-01.md), 2023-06-27, paskelbta TAR 2023-07-05, i. k. 2023-13993
+[Nr. XV-842](../../pakeitimai/2026/XV-805.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06951
 
 Straipsnio pakeitimai:
 [Nr. XIV-1726](../../pakeitimai/2022/XIV-1726.md), 2022-12-22, paskelbta TAR 2023-01-04, i. k. 2023-00140
@@ -1927,7 +1998,9 @@ Straipsnio pakeitimai:
 
 4) atlieka valstybinę švietimo teikėjų (išskyrus aukštąsias mokyklas) veiklos priežiūrą;
 
-5) vykdo vidurinio ugdymo programų akreditavimą;
+5) vykdo mokyklų, siekiančių vykdyti vidurinio ugdymo programą, atitikties šio įstatymo 43 straipsnio 8–14 dalyse nustatytiems kriterijams nustatymą;
+Straipsnio punkto pakeitimai:
+[Nr. XV-842](../../pakeitimai/2026/XV-805.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06951
 
 6) vykdo bendrojo ugdymo dalykų vadovėlių ir mokymo priemonių kokybės priežiūrą;
 
@@ -2299,13 +2372,17 @@ Pakeistas straipsnio pavadinimas:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2864](../../pakeitimai/2024/XIV-2847.md), 2024-06-27, paskelbta TAR 2024-07-05, i. k. 2024-12649
 
-4. Mokytojų (išskyrus trenerius) ir pagalbos mokiniui specialistų kvalifikacinės kategorijos, atsižvelgiant į mokytojų (išskyrus trenerius) ir pagalbos mokiniui specialistų išsilavinimą ir jų turimų kompetencijų, reikalingų profesinei veiklai, visumą, nustatomos švietimo ir mokslo ministro nustatyta tvarka.
+4. Mokytojų (išskyrus trenerius) ir pagalbos mokiniui specialistų kvalifikacinės kategorijos, atsižvelgiant į mokytojų (išskyrus trenerius) ir pagalbos mokiniui specialistų išsilavinimą ir jų turimų kompetencijų, reikalingų profesinei veiklai, visumą, nustatomos švietimo, mokslo ir sporto ministro nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-842](../../pakeitimai/2026/XV-805.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06951
 
 5. Nevalstybinės mokyklos vadovo, mokytojo ir kito darbuotojo darbo užmokestis nustatomas įstatymų nustatyta tvarka.
 
 6. Valstybinės aukštosios mokyklos darbuotojams už darbą mokama Mokslo ir studijų įstatymo nustatyta tvarka.
 
-7. Pareigybių, kurias einant atliekamas darbas yra laikomas pedagoginiu ir įskaitomas į pedagoginio darbo stažą, sąrašą tvirtina švietimo ir mokslo ministras.
+7. Pareigybių, kurias einant atliekamas darbas yra laikomas pedagoginiu ir įskaitomas į pedagoginio darbo stažą, sąrašą tvirtina švietimo, mokslo ir sporto ministras.
+Straipsnio dalies pakeitimai:
+[Nr. XV-842](../../pakeitimai/2026/XV-805.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06951
 
 Straipsnio pakeitimai:
 [Nr. XIII-1396](../../pakeitimai/2018/XIII-1396.md), 2018-06-29, paskelbta TAR 2018-07-04, i. k. 2018-11324
@@ -2376,7 +2453,9 @@ TARPTAUTINIS BENDRADARBIAVIMAS
 
 72 straipsnis. Užsienio valstybių ir tarptautinių organizacijų švietimo programų vykdymas
 
-1. Užsienio valstybių ir tarptautinių organizacijų mokyklos (išskyrus aukštąsias mokyklas) Lietuvos Respublikoje steigiamos ir veikia šio įstatymo, Lietuvos Respublikos tarptautinių sutarčių ir kitų teisės aktų nustatytomis sąlygomis ir tvarka. Užsienio valstybių ir tarptautinių organizacijų švietimo programos (išskyrus aukštojo mokslo studijų programas) gali būti vykdomos (stabdomos) Vyriausybės nustatyta tvarka gavus švietimo ir mokslo ministro rašytinį sutikimą.
+1. Užsienio valstybių ir tarptautinių organizacijų mokyklos (išskyrus aukštąsias mokyklas) Lietuvos Respublikoje steigiamos ir veikia šio įstatymo, Lietuvos Respublikos tarptautinių sutarčių ir kitų teisės aktų nustatytomis sąlygomis ir tvarka. Užsienio valstybių ir tarptautinių organizacijų švietimo programos (išskyrus aukštojo mokslo studijų programas) gali būti vykdomos (stabdomos) Vyriausybės nustatyta tvarka gavus švietimo, mokslo ir sporto ministro rašytinį sutikimą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-842](../../pakeitimai/2026/XV-805.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06951
 
 2. Užsienio valstybių aukštųjų mokyklų studijų programos Lietuvoje vykdomos Mokslo ir studijų įstatymo nustatyta tvarka.
 
@@ -2974,3 +3053,23 @@ Lietuvos Respublikos švietimo įstatymo Nr. I-1489 25, 33, 43, 53, 56 straipsni
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-723](../../pakeitimai/2025/XIV-2666.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23018
 Lietuvos Respublikos švietimo įstatymo Nr. I-1489 29 straipsnio pakeitimo įstatymo Nr. XIII-2894 2 straipsnio pakeitimo įstatymas
+
+68.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-842](../../pakeitimai/2026/XV-805.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06951
+Lietuvos Respublikos švietimo įstatymo Nr. I-1489 2, 10, 12, 15, 17, 18, 22, 23-1, 23-2, 24, 26, 27, 30, 31, 35, 36, 37, 38, 39-1, 40, 41, 43, 48, 55, 56, 56-4, 68 ir 72 straipsnių pakeitimo įstatymas
+
+69.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-953](../../pakeitimai/2026/XV-805.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08454
+Lietuvos Respublikos švietimo įstatymo Nr. I-1489 2, 24, 28 ir 30 straipsnių pakeitimo įstatymas
+
+70.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-805](../../pakeitimai/2026/XV-805.md), 2026-04-09, paskelbta TAR 2026-04-15, i. k. 2026-06076
+Lietuvos Respublikos švietimo įstatymo Nr. I-1489 56 straipsnio pakeitimo įstatymas
+
+71.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1014](../../pakeitimai/2026/XV-805.md), 2026-06-11, paskelbta TAR 2026-06-16, i. k. 2026-10397
+Lietuvos Respublikos švietimo įstatymo Nr. I-1489 40, 43, 46 ir 48 straipsnių pakeitimo įstatymas
