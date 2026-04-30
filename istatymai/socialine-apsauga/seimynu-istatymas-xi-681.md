@@ -1,10 +1,5 @@
 Įstatymas paskelbtas: Žin. 2010, Nr. 25-1176, i. k. 1101010ISTA00XI-681
 
-TAR pastaba. Įstatymo Nr. XIV-1853 nuostatos pradedamos taikyti, kai 2023 m. naujai išrinktos savivaldybių tarybos susirenka į pirmuosius posėdžius. Iki pirmųjų 2023 m. naujai išrinktų savivaldybių tarybų posėdžių taikomos iki šio įstatymo įsigaliojimo dienos galiojusios Lietuvos Respublikos šeimynų įstatymo nuostatos. Iki šio įstatymo taikymo dienos pradėtos su šeimynos veikla susijusios procedūros baigiamos pagal Šeimynų įstatymo nuostatas, galiojusias iki šio įstatymo įsigaliojimo dienos. Šiuo įstatymu keičiamo Šeimynų įstatymo 4 straipsnio 1 dalies 2 punkto a papunktyje nurodytas ne trumpesnis kaip 3 metų vaiko globėjo (rūpintojo) pareigų vykdymas apima laikotarpį, kai asmuo vaiko globėju (rūpintoju) buvo paskirtas savivaldybės administracijos direktoriaus įsakymu.
-Lietuvos Respublikos Seimas, Įstatymas
-[Nr. XIV-1853](../../pakeitimai/2023/XIV-1853.md), 2023-03-28, paskelbta TAR 2023-03-30, i. k. 2023-05758
-Lietuvos Respublikos šeimynų įstatymo Nr. XI-681 3, 4, 5, 8, 15 ir 17 straipsnių pakeitimo įstatymas
-
 Nauja redakcija nuo 2023-01-01:
 [Nr. XIV-1511](../../pakeitimai/2022/XIV-1511.md), 2022-11-10, paskelbta TAR 2022-11-21, i. k. 2022-23361
 
@@ -49,9 +44,10 @@ II SKYRIUS
 
 2) atitinka bent vieną iš toliau nurodytų sąlygų:
 
-a) ne trumpiau kaip 3 metus iki įsteigdamas šeimyną vykdė vaiko globėjo (rūpintojo) pareigas, į kurias buvo paskirtas savivaldybės mero sprendimu ar teismo nutartimi;
+a) iki įsteigdamas šeimyną ne trumpiau kaip 3 metus vykdė vaiko globėjo (rūpintojo) pareigas;
 Papunkčio pakeitimai:
 [Nr. XIV-1853](../../pakeitimai/2023/XIV-1853.md), 2023-03-28, paskelbta TAR 2023-03-30, i. k. 2023-05758
+[Nr. XV-669](../../pakeitimai/2025/XV-669.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22545
 
 b) turi ne trumpesnę kaip 3 metų darbo su likusiais be tėvų globos vaikais, vaikais, turinčiais specialiųjų ugdymosi poreikių, vaikais su negalia ir (ar) šeimomis, patiriančiomis socialinę riziką, patirtį;
 
@@ -65,7 +61,9 @@ c) turi aukštąjį išsilavinimą ir ne trumpesnę kaip vienų metų tiesiogini
 
 1. Šeimynos steigėjas iki šeimynos įregistravimo Juridinių asmenų registre dienos turi:
 
-1) pateikti dokumentus, nurodomus Vyriausybės tvirtinamuose vaiko globos organizavimo nuostatuose (toliau – Vaiko globos organizavimo nuostatai), ir šių nuostatų nustatyta tvarka gauti Valstybės vaiko teisių apsaugos ir įvaikinimo tarnybos prie Socialinės apsaugos ir darbo ministerijos (toliau – Valstybės vaiko teisių apsaugos ir įvaikinimo tarnyba) atestuoto asmens parengtą išvadą, patvirtinančią šeimynos steigėjo atitiktį šio įstatymo 4 straipsnio 1 dalyje nustatytiems reikalavimams;
+1) pateikti dokumentus, nurodytus Vyriausybės tvirtinamuose vaiko globos organizavimo nuostatuose (toliau – Vaiko globos organizavimo nuostatai), ir šiuose nuostatuose nustatyta tvarka gauti Valstybės vaiko teisių apsaugos ir įvaikinimo tarnybos prie Socialinės apsaugos ir darbo ministerijos (toliau – Valstybės vaiko teisių apsaugos ir įvaikinimo tarnyba) atestuoto asmens parengtą išvadą dėl pasirengimo vykdyti šeimynos veiklą;
+Straipsnio punkto pakeitimai:
+[Nr. XV-669](../../pakeitimai/2025/XV-669.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22545
 
 2) Šeimynų nuostatuose nustatyta tvarka:
 
@@ -75,7 +73,9 @@ Papunkčio pakeitimai:
 
 b) gauti kartu su šeimynos steigėju gyvenančių vyresnių kaip 16 metų asmenų rašytinį sutikimą steigti šeimyną;
 
-c) gauti kartu su šeimynos steigėju gyvenančio vieno ne jaunesnio kaip 21 metų asmens rašytinį sutikimą tapti šeimynos dalyviu, jeigu šis asmuo ketina juo tapti ir turi dokumentus, patvirtinančius jo atitiktį šio įstatymo 4 straipsnio 1 dalies 1 punkte nustatytiems reikalavimams;
+c) gauti kartu su šeimynos steigėju gyvenančio vieno pilnamečio asmens rašytinį sutikimą tapti šeimynos dalyviu, jeigu šis asmuo ketina juo tapti ir Vaiko globos organizavimo nuostatuose nustatyta tvarka turi parengtą išvadą dėl pasirengimo vykdyti šeimynos veiklą;
+Papunkčio pakeitimai:
+[Nr. XV-669](../../pakeitimai/2025/XV-669.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22545
 
 3) patvirtinti šeimynos įstatus, kurie yra ir šeimynos steigimo sandoris.
 
@@ -89,9 +89,10 @@ c) gauti kartu su šeimynos steigėju gyvenančio vieno ne jaunesnio kaip 21 met
 
 6. Šeimyna tampa likusių be tėvų globos vaikų globėja (rūpintoja) nuo:
 
-1) savivaldybės mero sprendimo dėl vaikų laikinosios globos (rūpybos) nustatymo šeimynoje įsigaliojimo dienos;
+1) Valstybės vaiko teisių apsaugos ir įvaikinimo tarnybos sprendimo dėl vaikų laikinosios globos (rūpybos) nustatymo šeimynoje įsigaliojimo dienos;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-1853](../../pakeitimai/2023/XIV-1853.md), 2023-03-28, paskelbta TAR 2023-03-30, i. k. 2023-05758
+[Nr. XV-669](../../pakeitimai/2025/XV-669.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22545
 
 2) teismo nutarties dėl vaikų nuolatinės globos (rūpybos) nustatymo šeimynoje įsiteisėjimo dienos, išskyrus atvejus, kai teismo nutartis ar jos dalis dėl vaiko globos (rūpybos) vykdoma skubiai arba teismas nustato tam tikrą jos vykdymo terminą.
 
@@ -310,9 +311,10 @@ Straipsnio dalies pakeitimai:
 
 2. Šeimynos globojamų (rūpinamų) vaikų turtą administruoja šeimyna. Šeimynos globojamų (rūpinamų) vaikų turtas turi būti atskirtas nuo šeimynos turto. Jam taikomas nemokamas paprastasis administravimas.
 
-3. Šeimynos globojamų (rūpinamų) vaikų turto administratoriumi savivaldybės mero sprendimu ar teismo nutartimi gali būti skiriamas ir kitas asmuo, negu nurodyta šio straipsnio 2 dalyje.
+3. Šeimynos globojamų (rūpinamų) vaikų turto administratoriumi Valstybės vaiko teisių apsaugos ir įvaikinimo tarnybos sprendimu ar teismo nutartimi gali būti skiriamas ir kitas asmuo, negu nurodyta šio straipsnio 2 dalyje.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1853](../../pakeitimai/2023/XIV-1853.md), 2023-03-28, paskelbta TAR 2023-03-30, i. k. 2023-05758
+[Nr. XV-669](../../pakeitimai/2025/XV-669.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22545
 
 4. Šeimyna administruoja savo globojamų (rūpinamų) vaikų turtą socialinės apsaugos ir darbo ministro tvirtinamo šeimynos globojamų (rūpinamų) vaikų turto administravimo tvarkos aprašo nustatyta tvarka.
 
@@ -408,3 +410,8 @@ Lietuvos Respublikos šeimynų įstatymo Nr. XI-681 pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1853](../../pakeitimai/2023/XIV-1853.md), 2023-03-28, paskelbta TAR 2023-03-30, i. k. 2023-05758
 Lietuvos Respublikos šeimynų įstatymo Nr. XI-681 3, 4, 5, 8, 15 ir 17 straipsnių pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-669](../../pakeitimai/2025/XV-669.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22545
+Lietuvos Respublikos šeimynų įstatymo Nr. XI-681 4, 5 ir 17 straipsnių pakeitimo įstatymas
