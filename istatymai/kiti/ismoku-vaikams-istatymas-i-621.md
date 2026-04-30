@@ -1,5 +1,10 @@
 Įstatymas paskelbtas: Žin. 1994, Nr. 89-1706, i. k. 0941010ISTA000I-621
 
+TAR pastaba. Iki 2026 m. balandžio 30 d. pradėtos išmokų vaikams skyrimo, mokėjimo, sustabdymo ar nutraukimo procedūros baigiamos pagal Lietuvos Respublikos išmokų vaikams įstatyme nustatytą teisinį reguliavimą, galiojusį iki 2026 m. balandžio 30 d.  Jeigu teisė į išmokas vaikams įgyta arba šių išmokų mokėjimo sustabdymo ar nutraukimo pagrindai atsirado pagal Išmokų vaikams įstatyme nustatytą teisinį reguliavimą, galiojusį iki 2026 m. balandžio 30 d., tačiau išmokų vaikams skyrimo, mokėjimo, sustabdymo ar nutraukimo procedūros iki 2026 m. balandžio 30 d. nepradėtos, nuo 2026 m. gegužės 1 d. šios procedūros vykdomos pagal Išmokų vaikams įstatyme nustatytą teisinį reguliavimą, galiojusį iki 2026 m. balandžio 30 d.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-672](../../pakeitimai/2025/XV-645.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22562
+Lietuvos Respublikos išmokų vaikams įstatymo Nr. I-621 17 ir 21 straipsnių pakeitimo įstatymas
+
 Nauja redakcija nuo 2018-01-01:
 [Nr. XIII-822](../../pakeitimai/2017/XIII-822.md), 2017-12-05, paskelbta TAR 2017-12-18, i. k. 2017-20326
 
@@ -522,12 +527,13 @@ Straipsnio dalies pakeitimai:
 
 9. Asmeniui, kuriam paskirta ar mokama išmoka, išskyrus globos (rūpybos) išmoką ir vienkartinę išmoką įsikurti, mirus, iki mirties dienos neišmokėta priklausiusi išmokos suma išmokama kitam pilnamečiam mirusio asmens bendrai gyvenančiam asmeniui, jeigu jo nėra, – pervedama į vaiko (vaikų) vardu atidarytą sąskaitą banke. Mirus globėjui (rūpintojui), paskirta ar mokama globos (rūpybos) išmoka pervedama į globojamo vaiko (vaikų) vardu atidarytą sąskaitą banke. Nepanaudota vienkartinės išmokos įsikurti suma išmokama piniginėmis lėšomis kitam pilnamečiam mirusio asmens bendrai gyvenančiam asmeniui, jeigu jo nėra, – pervedama į jo vaiko (vaikų) vardu atidarytą sąskaitą banke. Mirus vienam gyvenančiam asmeniui, iki mirties dienos neišmokėta jam priklausiusi išmokos suma neišmokama.
 
-10. Jeigu Vaiko teisių apsaugos pagrindų įstatymo nustatyta tvarka pas fizinius ar juridinius asmenis laikinai apgyvendintas vaikas grąžinamas tėvams ar kitiems vaiko atstovams pagal įstatymą, neišmokėta priklausiusi pagal šį įstatymą vaiko tėvams ar kitiems vaiko atstovams pagal įstatymą arba vaikams paskirtų ir sustabdytų išmokų suma išmokama vaiko tėvams ar kitiems vaiko atstovams pagal įstatymą ir jų mokėjimas tęsiamas nuo vaiko grąžinimo tėvams ar kitiems vaiko atstovams pagal įstatymą dienos. Jeigu vaiko laikino apgyvendinimo metu įsiteisėja teismo nutartis, leidžianti paimti vaiką iš jo atstovų pagal įstatymą, arba įsiteisėja teismo nutartis ar priimamas savivaldybės mero sprendimas atleisti globėją (rūpintoją) iš globėjo (rūpintojo) pareigų arba nušalinti nuo jų, neišmokėta priklausiusi pagal šį įstatymą vaikams paskirtų ir sustabdytų šio įstatymo 6 ir 11 straipsniuose nustatytų išmokų suma už laikotarpį nuo vaiko laikino apgyvendinimo dienos iki vaiko globos (rūpybos) nustatymo arba kito globėjo (rūpintojo) paskyrimo dienos išmokama paskirtam vaiko globėjui (rūpintojui), kitų pagal šį įstatymą vaikams ar vaiko atstovams pagal įstatymą paskirtų ir sustabdytų išmokų mokėjimas nutraukiamas nuo vaiko laikino apgyvendinimo nustatymo pirmos dienos.
+10. Jeigu Vaiko teisių apsaugos pagrindų įstatymo nustatyta tvarka pas fizinius ar juridinius asmenis laikinai apgyvendintas vaikas grąžinamas tėvams ar kitiems vaiko atstovams pagal įstatymą, neišmokėta priklausiusi pagal šį įstatymą vaiko tėvams ar kitiems vaiko atstovams pagal įstatymą, ar vaikui paskirtų ir sustabdytų išmokų suma išmokama vaiko tėvams ar kitiems vaiko atstovams pagal įstatymą ir jų mokėjimas tęsiamas nuo vaiko grąžinimo tėvams ar kitiems vaiko atstovams pagal įstatymą dienos. Jeigu vaiko laikino apgyvendinimo metu įsiteisėja teismo nutartis, leidžianti paimti vaiką iš vaiko atstovų pagal įstatymą, arba įsiteisėja teismo nutartis ar priimamas Valstybės vaiko teisių apsaugos ir įvaikinimo tarnybos prie Socialinės apsaugos ir darbo ministerijos (toliau – Valstybės vaiko teisių apsaugos ir įvaikinimo tarnyba) sprendimas atleisti globėją (rūpintoją) iš globėjo (rūpintojo) pareigų arba nušalinti nuo jų, neišmokėta priklausiusi pagal šį įstatymą vaikui paskirtų ir sustabdytų šio įstatymo 6 ir 11 straipsniuose nustatytų išmokų suma už laikotarpį nuo vaiko laikino apgyvendinimo dienos iki vaiko globos (rūpybos) nustatymo arba kito globėjo (rūpintojo) paskyrimo dienos išmokama paskirtam vaiko globėjui (rūpintojui), kitų pagal šį įstatymą vaikui ar vaiko atstovams pagal įstatymą paskirtų ir sustabdytų išmokų mokėjimas nutraukiamas nuo vaiko laikino apgyvendinimo nustatymo pirmos dienos.
 Papildyta straipsnio dalimi:
 [Nr. XIII-2091](../../pakeitimai/2019/XIII-2091.md), 2019-04-26, paskelbta TAR 2019-05-07, i. k. 2019-07400
 Straipsnio dalies pakeitimai:
 [Nr. XIV-720](../../pakeitimai/2022/XIV-720.md), 2021-12-07, paskelbta TAR 2021-12-15, i. k. 2021-25838
 [Nr. XIV-1842](../../pakeitimai/2023/XIV-1842.md), 2023-03-28, paskelbta TAR 2023-03-30, i. k. 2023-05738
+[Nr. XV-672](../../pakeitimai/2025/XV-645.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22562
 
 11. Jeigu papildomai skiriama ir mokama išmoka vaikui, nustatyta šio įstatymo 6 straipsnio 2 dalies 1 punkte, bendrai gyvenančių asmenų pilnamečių vaikų (įvaikių) iki 24 metų pajamos nevertinamos. Jeigu papildomai skiriama ir mokama išmoka vaikui, nustatyta šio įstatymo 6 straipsnio 2 dalies 2 punkte, į bendrai gyvenančių asmenų sudėtį įskaitomi ir dirbantys (taip pat savarankiškai dirbantys) nesusituokę ir savo vaikų (įvaikių) neauginantys pilnamečiai vaikai (įvaikiai) iki 24 metų, kurie mokosi pagal bendrojo ugdymo programą ar pagal formaliojo profesinio mokymo programą arba studijuoja aukštojoje mokykloje (įskaitant asmenis akademinių atostogų, suteiktų dėl ligos arba nėštumo ir gimdymo, arba atlikti privalomąją pradinę karo tarnybą, taip pat dėl asmeninių priežasčių, neprarandant studento statuso, laikotarpiu), taip pat pilnamečiai vaikai (įvaikiai) nuo bendrojo ugdymo programos baigimo dienos iki tų pačių metų rugsėjo 1 dienos, nevertinant jų gaunamų pajamų. Kai švietimo įstaigose nustatoma vėlesnė mokslo ar studijų metų pradžia negu rugsėjo 1 diena, pilnamečiai vaikai (įvaikiai), tais pačiais kalendoriniais metais baigę bendrojo ugdymo programą ir įstoję mokytis pagal formaliojo profesinio mokymo programą ar studijuoti į aukštąją mokyklą, į bendrai gyvenančių asmenų sudėtį įskaitomi ir laikotarpiu nuo rugsėjo 1 dienos iki dienos, kurią švietimo įstaigose prasideda mokslo ar studijų metai.
 Papildyta straipsnio dalimi:
@@ -617,7 +623,9 @@ Straipsnio punkto pakeitimai:
 
 5) vaikas paimamas iš jo atstovų pagal įstatymą – nuo teismo nutarties leisti paimti vaiką iš jo atstovų pagal įstatymą įsiteisėjimo dienos arba nuo teismo nutartyje nurodytos datos;
 
-6) vaikui, auginamam šeimoje, nustatoma laikinoji arba nuolatinė globa (rūpyba) – nuo savivaldybės mero sprendime nurodytos datos arba teismo nutarties įsiteisėjimo dienos ar teismo nutartyje nurodytos datos;
+6) vaikui, auginamam šeimoje, nustatoma laikinoji arba nuolatinė globa (rūpyba) – nuo Valstybės vaiko teisių apsaugos ir įvaikinimo tarnybos sprendimo priėmimo dienos arba nuo teismo nutarties įsiteisėjimo dienos, arba nuo teismo nutartyje nurodytos datos;
+Straipsnio punkto pakeitimai:
+[Nr. XV-672](../../pakeitimai/2025/XV-645.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22562
 
 7) vaikas (asmuo), kuriam paskirtos šio įstatymo 8 ar 13 straipsnyje nustatytos išmokos, yra išlaikomas (nemokamai gauna nakvynę, maistą ir kitas paslaugas) valstybės ar savivaldybės finansuojamoje įstaigoje – nuo faktinių aplinkybių atsiradimo dienos;
 
@@ -633,9 +641,13 @@ Straipsnio punkto pakeitimai:
 
 11) asmuo, kurio buvusiam globėjui (rūpintojui) paskirta šio įstatymo 12 straipsnio 4 dalyje nustatyta išmoka, nutraukia mokymąsi ar negyvena pas buvusį globėją (rūpintoją) ir nėra jo išlaikomas (nemokamai negauna nakvynės, maisto ir kitų paslaugų) – nuo mokymosi nutraukimo dienos, o tais atvejais, kai asmuo negyvena pas buvusį globėją (rūpintoją) ir nėra jo išlaikomas, – nuo kito mėnesio, kurį asmuo negyvena pas buvusį globėją (rūpintoją) ir nėra jo išlaikomas, pirmos dienos;
 
-12) vaikas, kuriam nustatyta laikinoji globa (rūpyba), grąžinamas tėvams – nuo savivaldybės mero sprendime nurodytos datos;
+12) vaikas, kuriam nustatyta laikinoji globa (rūpyba), grąžinamas tėvams – nuo Valstybės vaiko teisių apsaugos ir įvaikinimo tarnybos sprendimo priėmimo dienos;
+Straipsnio punkto pakeitimai:
+[Nr. XV-672](../../pakeitimai/2025/XV-645.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22562
 
-13) asmeniui teismo sprendimu apribota tėvų valdžia ar globėjas (rūpintojas) teismo nutartimi ar savivaldybės mero sprendimu atleistas ar nušalintas nuo globėjo (rūpintojo) pareigų atlikimo – nuo teismo sprendimo ar teismo nutarties įsiteisėjimo dienos arba nuo teismo sprendime ar teismo nutartyje, ar savivaldybės mero sprendime nurodytos datos;
+13) asmeniui teismo sprendimu apribota tėvų valdžia arba globėjas (rūpintojas) teismo nutartimi ar Valstybės vaiko teisių apsaugos ir įvaikinimo tarnybos sprendimu atleistas arba nušalintas nuo globėjo (rūpintojo) pareigų – nuo teismo sprendimo ar teismo nutarties įsiteisėjimo dienos arba nuo teismo sprendime ar teismo nutartyje nurodytos datos, arba nuo Valstybės vaiko teisių apsaugos ir įvaikinimo tarnybos sprendimo priėmimo dienos;
+Straipsnio punkto pakeitimai:
+[Nr. XV-672](../../pakeitimai/2025/XV-645.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22562
 
 14) globojamas vaikas įvaikinamas – nuo teismo sprendimo įvaikinti įsiteisėjimo dienos arba teismo sprendime nurodytos datos;
 
@@ -671,7 +683,9 @@ Papildyta straipsnio punktu:
 
 1) išmokos gavėjas nevykdo šio įstatymo 22 straipsnyje nustatytų pareigų – nuo faktinių aplinkybių atsiradimo dienos iki pareigos bus įvykdytos;
 
-2) vaikas laikinai apgyvendinamas pas fizinius ar juridinius asmenis Vaiko teisių apsaugos pagrindų įstatymo nustatyta tvarka – nuo Valstybės vaiko teisių apsaugos ir įvaikinimo tarnybos ar jos įgalioto teritorinio skyriaus sprendime dėl vaiko laikino apgyvendinimo nurodytos dienos iki vaikas grąžinamas tėvams ar kitiems vaiko atstovams pagal įstatymą arba iki teismo nutarties leisti paimti vaiką iš jo atstovų pagal įstatymą įsiteisėjimo dienos, arba iki teismo nutarties atleisti globėją (rūpintoją) iš globėjo (rūpintojo) pareigų ar nušalinti nuo jų įsiteisėjimo dienos, arba iki teismo nutartyje ar savivaldybės mero sprendime atleisti globėją (rūpintoją) iš globėjo (rūpintojo) pareigų arba nušalinti nuo jų nurodytos datos;
+2) vaikas laikinai apgyvendinamas pas fizinius ar juridinius asmenis Vaiko teisių apsaugos pagrindų įstatymo nustatyta tvarka – nuo Valstybės vaiko teisių apsaugos ir įvaikinimo tarnybos ar jos įgalioto teritorinio skyriaus sprendime dėl vaiko laikino apgyvendinimo nurodytos dienos iki vaiko grąžinimo tėvams ar kitiems vaiko atstovams pagal įstatymą dienos arba iki teismo nutarties leisti paimti vaiką iš vaiko atstovų pagal įstatymą įsiteisėjimo dienos, arba iki teismo nutarties atleisti globėją (rūpintoją) iš globėjo (rūpintojo) pareigų ar nušalinti nuo jų įsiteisėjimo dienos, arba iki teismo nutartyje nurodytos datos, arba iki Valstybės vaiko teisių apsaugos ir įvaikinimo tarnybos sprendimo atleisti globėją (rūpintoją) iš globėjo (rūpintojo) pareigų ar nušalinti nuo jų priėmimo dienos.
+Straipsnio punkto pakeitimai:
+[Nr. XV-672](../../pakeitimai/2025/XV-645.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22562
 
 3) vaikas, už kurį paskirta šio įstatymo 91 straipsnyje nustatyta išmoka, laikinai neprižiūrimas pagal vaiko priežiūros sutartį vaiko priežiūrą vykdančio fizinio asmens, nenutraukiant šios sutarties – nuo asmens, kuriam paskirta šio įstatymo 91 straipsnyje nustatyta išmoka, raštu ar elektroninių ryšių priemonėmis pateikto pranešimo apie laikinai sustabdytą pagal vaiko priežiūros sutartį už atlyginimą vykdomą vaiko priežiūrą gavimo savivaldybės administracijoje dienos iki pranešimo apie tęsiamą pagal vaiko priežiūros sutartį už atlyginimą vykdomą vaiko priežiūrą gavimo savivaldybės administracijoje dienos.
 
@@ -1017,3 +1031,13 @@ Lietuvos Respublikos išmokų vaikams įstatymo Nr. I-621 3, 16, 17, 18, 21 stra
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-642](../../pakeitimai/2025/XV-642.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21497
 Lietuvos Respublikos išmokų vaikams įstatymo Nr. I-621 2, 3, 4, 6, 9, 11, 12, 14, 16, 17, 18, 21 straipsnių, II skyriaus pavadinimo ir priedo pakeitimo įstatymas
+
+26.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-645](../../pakeitimai/2025/XV-645.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21475
+Lietuvos Respublikos išmokų vaikams įstatymo Nr. I-621 5 straipsnio pakeitimo įstatymas
+
+27.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-672](../../pakeitimai/2025/XV-645.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22562
+Lietuvos Respublikos išmokų vaikams įstatymo Nr. I-621 17 ir 21 straipsnių pakeitimo įstatymas
