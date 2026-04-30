@@ -1,10 +1,5 @@
 Įstatymas paskelbtas: Žin. 2001, Nr. 110-3992, i. k. 1011010ISTA00IX-675
 
-TAR pastaba. Lietuvos Respublikos pelno mokesčio įstatymo 58 straipsnio 16-2 ir 16-3 dalių nuostatos dėl lengvatos taikymo 20 mokestinių laikotarpių, pradedant tuo mokestiniu laikotarpiu, kurį buvo pasiekta 20 milijonų eurų investicijų suma, o kai investuojama Vilniuje, – 30 milijonų eurų investicijų suma ir juridinis asmuo tenkina visus kitus reikalavimus, nurodytus Lietuvos Respublikos investicijų įstatymo 2 straipsnio 25 dalies 1 arba 2 punkte, arba 20 mokestinių laikotarpių, pradedant tuo mokestiniu laikotarpiu, kurį buvo pasiekta 110 milijonų eurų investicijų suma ir juridinis asmuo tenkina visus kitus reikalavimus, nurodytus Investicijų įstatymo 2 straipsnio 25 dalies 1 arba 2 punkte, taikomos po 2025 m. lapkričio 1 d. pasirašytoms stambaus projekto investicijų sutartims.
-Lietuvos Respublikos Seimas, Įstatymas
-[Nr. XV-383](../../pakeitimai/2025/XV-285.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12038
-Lietuvos Respublikos pelno mokesčio įstatymo Nr. IX-675 58 straipsnio pakeitimo įstatymas
-
 LIETUVOS RESPUBLIKOS
 PELNO MOKESČIO
 ĮSTATYMAS
@@ -683,10 +678,17 @@ Straipsnio punkto pakeitimai:
 Papildyta straipsnio punktu:
 [Nr. XIII-842](../../pakeitimai/2017/XIII-842.md), 2017-12-07, paskelbta TAR 2017-12-22, i. k. 2017-20681
 
-19) atlyginimas už visuomenės poreikiams paimtą žemę ir (ar) kitą turtą.
-TAR pastaba. 19 punkto nuostatos taikomos apskaičiuojant ir deklaruojant 2023 metų ir vėlesnių mokestinių laikotarpių pelno mokestį.
+19) atlyginimas už visuomenės poreikiams paimamą žemę ir (ar) kitą turtą, įskaitant visas Lietuvos Respublikos įstatymuose numatytas atlygintinas sumas, susijusias su šio turto paėmimu visuomenės poreikiams;
+TAR pastaba. 19 punkto nuostata dėl kitų atlygintinų sumų, susijusių su visuomenės poreikiams paimamu turtu, taikoma pajamoms, gautoms 2026 m. gegužės 1 d. ar vėliau.
 Papildyta straipsnio punktu:
 [Nr. XIV-1052](../../pakeitimai/2022/XIV-1052.md), 2022-04-26, paskelbta TAR 2022-05-06, i. k. 2022-09665
+Straipsnio punkto pakeitimai:
+[Nr. XV-839](../../pakeitimai/2026/XV-839.md), 2026-04-23, paskelbta TAR 2026-04-30, i. k. 2026-07191
+
+20) atlyginimas už valstybei parduodamą žemę ir (ar) kitą turtą, įskaitant Lietuvos Respublikos įstatymuose numatytas visas atlygintinas sumas, susijusias su šio turto pardavimu valstybės nuosavybėn, kai toks turto pardavimas vykdomas įgyvendinant ypatingos valstybinės svarbos krašto apsaugos srities projektus.
+TAR pastaba. 20 punkto nuostatos taikomos pajamoms, gautoms 2026 m. gegužės 1 d. ar vėliau.
+Papildyta straipsnio punktu:
+[Nr. XV-839](../../pakeitimai/2026/XV-839.md), 2026-04-23, paskelbta TAR 2026-04-30, i. k. 2026-07191
 
 Straipsnio pakeitimai:
 [Nr. IX-1659](../../pakeitimai/2003/IX-1659.md), 2003-07-01, Žin., 2003, Nr. 74-3417 (2003-07-25)
@@ -3006,3 +3008,8 @@ Lietuvos Respublikos pelno mokesčio įstatymo Nr. IX-675 5, 17, 18, 30, 33, 34,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-383](../../pakeitimai/2025/XV-285.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12038
 Lietuvos Respublikos pelno mokesčio įstatymo Nr. IX-675 58 straipsnio pakeitimo įstatymas
+
+33.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-839](../../pakeitimai/2026/XV-839.md), 2026-04-23, paskelbta TAR 2026-04-30, i. k. 2026-07191
+Lietuvos Respublikos pelno mokesčio įstatymo Nr. IX-675 12 straipsnio pakeitimo įstatymas
