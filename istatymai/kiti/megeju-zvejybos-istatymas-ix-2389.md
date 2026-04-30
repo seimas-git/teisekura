@@ -313,7 +313,9 @@ Straipsnio pakeitimai:
 
 3. Žuvų išteklių apsaugos ir atkūrimo valstybinę kontrolę organizuoja ir atlieka įstatymų įgaliotos institucijos ir pareigūnai.
 
-4. Žuvų išteklių atkūrimą valstybiniuose žuvininkystės vandens telkiniuose, į kuriuos neišduoti leidimai naudoti žvejybos plotą, organizuoja ir vykdo Vyriausybės įgaliotos institucijos. Šie darbai atliekami pagal Žemės ūkio ministerijos parengtas ir su Aplinkos ministerija suderintas programas.
+4. Žuvivaisa valstybiniuose žuvininkystės vandens telkiniuose, į kuriuos neišduoti leidimai naudoti žvejybos plotą, vykdoma pagal Žemės ūkio ministerijos parengtas ir su Aplinkos ministerija suderintas programas. Žuvivaisos valstybiniuose vandens telkiniuose programą įgyvendina Žemės ūkio ministerijos įgaliota institucija. Šiai programai įgyvendinti papildomai skiriama ne mažiau kaip 50 procentų iš Aplinkos apsaugos rėmimo programos žuvų ištekliams atkurti ir išsaugoti metams skirtų lėšų.
+Straipsnio dalies pakeitimai:
+[Nr. XV-626](../../pakeitimai/2025/XV-626.md), 2025-11-27, paskelbta TAR 2025-12-04, i. k. 2025-20666
 
 5. Valstybiniuose žuvininkystės vandens telkiniuose, į kuriuos išduoti leidimai naudoti žvejybos plotą, Aplinkos ministerijos nustatyta tvarka žuvų išteklius saugo ir atkuria žvejybos ploto naudotojai. Privačiuose žuvininkystės vandens telkiniuose žuvų išteklius saugo ir atkuria vandens telkinių savininkai.
 
@@ -384,3 +386,8 @@ Lietuvos Respublikos mėgėjų žvejybos įstatymo Nr. IX-2389 5 straipsnio pake
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2276](../../pakeitimai/2023/XIV-2276.md), 2023-11-21, paskelbta TAR 2023-11-29, i. k. 2023-22998
 Lietuvos Respublikos mėgėjų žvejybos įstatymo Nr. IX-2389 3, 6, 10 ir 11 straipsnių pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-626](../../pakeitimai/2025/XV-626.md), 2025-11-27, paskelbta TAR 2025-12-04, i. k. 2025-20666
+Lietuvos Respublikos mėgėjų žvejybos įstatymo Nr. IX-2389 12 straipsnio pakeitimo įstatymas
