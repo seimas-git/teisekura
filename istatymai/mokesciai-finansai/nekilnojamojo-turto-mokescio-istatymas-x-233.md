@@ -22,25 +22,37 @@ BENDROSIOS NUOSTATOS
 
 2. Fizinis asmuo – Lietuvos Respublikos pilietis, užsienio valstybės pilietis ar asmuo be pilietybės.
 
+21. Individualusis nekilnojamojo turto vertinimas (toliau – individualusis vertinimas) – nekilnojamojo turto vertinimas, atliekamas pagal šio įstatymo 8 straipsnio 2 dalį ir Lietuvos Respublikos privalomojo turto ir verslo vertinimo įstatymą.
+Papildyta straipsnio dalimi:
+[Nr. XV-345](../../pakeitimai/2025/XIV-2577.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11759
+
 3. Įsigyjamas nekilnojamasis turtas – pagal finansinės nuomos (lizingo) sutartį, kurioje numatytas nuosavybės teisės perėjimas, taip pat pagal pirkimo–pardavimo išsimokėtinai ar išperkamosios nuomos sutartį asmens valdomas nekilnojamasis turtas (ar jo dalis).
 
 4. Juridinis asmuo – Lietuvos Respublikos teisės aktų nustatyta tvarka įregistruotas juridinis asmuo, užsienio valstybės juridinis asmuo, taip pat bet kokia užsienio valstybės organizacija, pagal Lietuvos Respublikos ar šios užsienio valstybės įstatymus pripažįstama teisės subjektu.
 
-5. Masinis nekilnojamojo turto vertinimas – nekilnojamojo turto vertinimo būdas, kai per nustatytą laiką, taikant bendrą metodologiją ir automatizuotas Nekilnojamojo turto registro informacinės sistemos ir rinkos duomenų bazėse sukauptų duomenų analizės ir vertinimo technologijas, įvertinama panašių nekilnojamojo turto objektų grupė. Atlikus masinį nekilnojamojo turto vertinimą, parengiama bendra tam tikroje teritorijoje esančio nekilnojamojo turto vertinimo ataskaita, o kiekvieno nekilnojamojo turto vieneto ataskaita nerengiama.
+5. Neteko galios nuo 2026-05-01
+Straipsnio dalies naikinimas:
+[Nr. XV-345](../../pakeitimai/2025/XIV-2577.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11759
 
 6. Nekilnojamasis turtas – Nekilnojamojo turto registro informacinėje sistemoje registruojamos patalpos, pastatai ir inžineriniai statiniai.
 
-7. Nekilnojamojo turto vidutinė rinkos vertė – nekilnojamojo turto vertė, nustatyta šio įstatymo 9 straipsnio 2 dalyje nurodytais turto vertinimo metodais ir būdais.
+7. Neteko galios nuo 2026-05-01
+Straipsnio dalies naikinimas:
+[Nr. XV-345](../../pakeitimai/2025/XIV-2577.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11759
 
 8. Pagrindinis gyvenamasis būstas – gyvenamasis pastatas (patalpos), kuriame (kuriose) nekilnojamojo turto savininkas – fizinis asmuo Lietuvos Respublikos gyvenamosios vietos deklaravimo įstatymo nustatyta tvarka yra deklaravęs gyvenamąją vietą kalendorinio mėnesio paskutinę dieną, ir tuo pačiu adresu registruoti pagalbinio ūkio paskirties pastatai (patalpos), inžineriniai statiniai, susiję su gyvenamuoju pastatu (patalpomis) bendra ūkine paskirtimi ir skirti tik nuolatiniams gyvenamojo pastato (patalpų) poreikiams tenkinti. Kai fiziniam asmeniui savivaldybės teritorijoje, kurioje yra jo deklaruota gyvenamoji vieta, nuosavybės teise nepriklauso gyvenamasis pastatas (patalpos) ar toks gyvenamasis pastatas (patalpos) nėra įsigyjamas (-os), šio įstatymo taikymo tikslais pagrindiniu gyvenamuoju būstu gali būti laikomas mėgėjų sodų, garažų, pagalbinio ūkio, asmeninio poilsio, viešojo poilsio paskirties pastatas (patalpos), kuriame (-iose) šio nekilnojamojo turto savininkas – fizinis asmuo Gyvenamosios vietos deklaravimo įstatymo nustatyta tvarka yra deklaravęs gyvenamąją vietą kalendorinio mėnesio paskutinę dieną.
 
 9. Švietimo darbas – švietimo teikėjų vykdoma veikla, kaip tai suprantama pagal Lietuvos Respublikos švietimo įstatymą.
 
-10. Nekilnojamojo turto vertintojas – nekilnojamąjį turtą vertinanti įmonė, tvarkanti Nekilnojamojo turto kadastro informacinę sistemą ir Nekilnojamojo turto registro informacinę sistemą.
+10. Neteko galios nuo 2026-05-01
+Straipsnio dalies naikinimas:
+[Nr. XV-345](../../pakeitimai/2025/XIV-2577.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11759
 
 11. Žuvininkystės statiniai – tvenkiniai bei jiems aptarnauti skirti statiniai ir įrenginiai, skirti žuvims veisti ir auginti.
 
-12. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos (prioriteto tvarka) Lietuvos Respublikos mokesčių administravimo įstatyme, Lietuvos Respublikos civiliniame kodekse, Statybos įstatyme ir Lietuvos Respublikos pelno mokesčio įstatyme. Šiame įstatyme nurodyta nekilnojamojo turto paskirtis atitinka nekilnojamojo turto pagrindinę naudojimo paskirtį, nustatytą statybą reglamentuojančiuose teisės aktuose.
+12. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos (prioriteto tvarka) Lietuvos Respublikos mokesčių administravimo įstatyme, Lietuvos Respublikos civiliniame kodekse, Statybos įstatyme, Lietuvos Respublikos nekilnojamojo turto kadastro įstatyme ir Lietuvos Respublikos pelno mokesčio įstatyme. Šiame įstatyme nurodyta nekilnojamojo turto paskirtis atitinka nekilnojamojo turto pagrindinę naudojimo paskirtį, nustatytą statybą reglamentuojančiuose teisės aktuose.
+Straipsnio dalies pakeitimai:
+[Nr. XV-345](../../pakeitimai/2025/XIV-2577.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11759
 
 3 straipsnis. Mokesčio mokėtojai
 
@@ -74,7 +86,9 @@ Mokesčio mokestinis laikotarpis yra kalendoriniai metai.
 
 1. Mokesčio tarifas yra nuo 0,5 procento iki 3 procentų nekilnojamojo turto mokestinės vertės, išskyrus šio straipsnio 5–7 dalyse nustatytus atvejus.
 
-2. Savivaldybės taryba, siekdama, kad nustatytas naujas konkretus mokesčio tarifas galiotų šios savivaldybės teritorijoje nuo kito mokestinio laikotarpio pradžios, naują konkretų mokesčio tarifą turi nustatyti iki einamojo mokestinio laikotarpio liepos 1 dienos. Jeigu, vadovaujantis šio įstatymo 9 straipsnio 4 dalimi, nuo kito mokestinio laikotarpio mokestis už šio įstatymo 9 straipsnio 2 dalies 1 ir 2 punktuose nurodytą nekilnojamąjį turtą bus skaičiuojamas taikant naujai atlikto masinio nekilnojamojo turto vertinimo metu nustatytą vertę, kitą mokestinį laikotarpį galiosiantį naują konkretų mokesčio tarifą savivaldybės taryba gali nustatyti iki einamojo mokestinio laikotarpio gruodžio 1 dienos. Jeigu savivaldybės taryba per šioje dalyje nurodytus terminus nenustato naujų konkrečių mokesčio tarifų, kitą mokestinį laikotarpį galioja paskutiniai nustatyti konkretūs mokesčio tarifai, o jeigu savivaldybės taryba kito mokestinio laikotarpio konkrečius mokesčio tarifus nustato arba pakeičia po šioje dalyje nurodytų terminų, nustatyti arba pakeisti konkretūs mokesčio tarifai savivaldybės teritorijoje taikomi dar kitą mokestinį laikotarpį po ateinančio mokestinio laikotarpio.
+2. Savivaldybės taryba, siekdama, kad nustatytas naujas konkretus mokesčio tarifas galiotų šios savivaldybės teritorijoje nuo kito mokestinio laikotarpio pradžios, naują konkretų mokesčio tarifą turi nustatyti iki einamojo mokestinio laikotarpio liepos 1 dienos. Jeigu, vadovaujantis šio įstatymo 9 straipsnio 4 dalimi, nuo kito mokestinio laikotarpio mokestis už šio įstatymo 9 straipsnio 2 dalies 1 ir 2 punktuose nurodytą nekilnojamąjį turtą bus skaičiuojamas taikant naujai atlikto masinio nekilnojamojo turto vertinimo (toliau – masinis vertinimas) metu nustatytą vertę, kitą mokestinį laikotarpį galiosiantį naują konkretų mokesčio tarifą savivaldybės taryba gali nustatyti iki einamojo mokestinio laikotarpio gruodžio 1 dienos. Jeigu savivaldybės taryba per šioje dalyje nurodytus terminus nenustato naujų konkrečių mokesčio tarifų, kitą mokestinį laikotarpį galioja paskutiniai nustatyti konkretūs mokesčio tarifai, o jeigu savivaldybės taryba kito mokestinio laikotarpio konkrečius mokesčio tarifus nustato arba pakeičia po šioje dalyje nurodytų terminų, nustatyti arba pakeisti konkretūs mokesčio tarifai savivaldybės teritorijoje taikomi dar kitą mokestinį laikotarpį po ateinančio mokestinio laikotarpio.
+Straipsnio dalies pakeitimai:
+[Nr. XV-345](../../pakeitimai/2025/XIV-2577.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11759
 
 3. Savivaldybės taryba šio straipsnio 2 dalyje nustatyta tvarka turi teisę nustatyti ir kelis konkrečius mokesčio tarifus, kurie diferencijuojami atsižvelgiant į vieną arba kelis iš šių kriterijų:
 
@@ -193,29 +207,32 @@ NEKILNOJAMOJO TURTO MOKESTINĖ VERTĖ IR NEKILNOJAMOJO TURTO VERTINIMAS
 
 1. Nekilnojamojo turto mokestinė vertė yra nekilnojamojo turto vidutinė rinkos vertė:
 
-1) šio įstatymo 9 straipsnio 2 dalies 1 ir 2 punktuose nurodyto nekilnojamojo turto – nustatyta pagal vėliausius Vyriausybės nustatyta tvarka patvirtintus masinio nekilnojamojo turto vertinimo dokumentus;
+1) šio įstatymo 9 straipsnio 2 dalies 1 ir 2 punktuose nurodyto nekilnojamojo turto – nustatyta pagal vėliausius Vyriausybės nustatyta tvarka patvirtintus masinio vertinimo dokumentus;
 
 2) šio įstatymo 9 straipsnio 2 dalies 3, 4 ir 5 punktuose nurodyto nekilnojamojo turto – nustatyta ne anksčiau kaip prieš 3 metus.
 
-2. Nekilnojamojo turto mokestine verte gali būti laikoma nekilnojamojo turto vertė, nustatyta atlikus individualųjį nekilnojamojo turto vertinimą pagal Lietuvos Respublikos turto ir verslo vertinimo pagrindų įstatymą, jeigu:
+2. Nekilnojamojo turto mokestine verte gali būti laikoma nekilnojamojo turto vertė, nustatyta atlikus individualųjį vertinimą, jeigu:
 
-1) individualusis nekilnojamojo turto vertinimas buvo atliktas taikant šio įstatymo 9 straipsnio 2 dalyje nurodytus nekilnojamojo turto vertės nustatymo metodus;
+1) individualusis vertinimas buvo atliktas taikant šio įstatymo 9 straipsnio 2 dalyje nurodytus nekilnojamojo turto vertės nustatymo metodus;
 
-2) turto vertintojo nustatyta (patvirtinta) nekilnojamojo turto mokestinė vertė daugiau kaip 20 procentų skiriasi nuo šio nekilnojamojo turto vertės, nustatytos atlikus individualųjį nekilnojamojo turto vertinimą, ir
+2) masinio nekilnojamojo turto vertinimo įmonės (toliau – masinio vertinimo įmonė) nustatyta (patvirtinta) nekilnojamojo turto mokestinė vertė daugiau kaip 20 procentų skiriasi nuo šio nekilnojamojo turto vertės, nustatytos atlikus individualųjį vertinimą, ir
 
-3) individualiojo nekilnojamojo turto vertinimo ataskaita atitinka Vyriausybės nustatytus reikalavimus.
+3) individualusis vertinimas atitinka Vyriausybės nustatytus reikalavimus.
 
-3. Mokesčio mokėtojo (šio įstatymo 3 straipsnio 3 dalyje nurodytais atvejais – nekilnojamojo turto savininko) prašymas nekilnojamojo turto mokestine verte laikyti nekilnojamojo turto vertę, nustatytą atlikus individualųjį nekilnojamojo turto vertinimą, kartu su šio nekilnojamojo turto individualiojo vertinimo ataskaita (toliau – prašymas) pateikiamas turto vertintojui ir nagrinėjamas šio įstatymo 10 straipsnio 2 dalyje nustatyta tvarka. Jeigu prašymas tenkinamas, individualiojo nekilnojamojo turto vertinimo metu nustatyta vertė šio nekilnojamojo turto mokestine verte laikoma nuo to mokestinio laikotarpio, kurį pateiktas prašymas, pradžios tol, kol turto vertintojas šio įstatymo ir Vyriausybės nustatyta tvarka nustato (patvirtina) naują šio turto mokestinę vertę, o šio įstatymo 9 straipsnio 2 dalies 3, 4 ir 5 punktuose nurodyto turto atvejais – ne ilgiau negu šio įstatymo 9 straipsnio 4 dalyje nurodytą laikotarpį.
+3. Mokesčio mokėtojo (šio įstatymo 3 straipsnio 3 dalyje nurodytais atvejais – nekilnojamojo turto savininko) prašymas nekilnojamojo turto mokestine verte laikyti nekilnojamojo turto vertę, nustatytą atlikus individualųjį vertinimą, kartu su individualiojo vertinimo ataskaita (toliau – prašymas) pateikiamas masinio vertinimo įmonei ir nagrinėjamas šio įstatymo 10 straipsnio 2 dalyje nustatyta tvarka. Jeigu prašymas tenkinamas, individualiojo vertinimo metu nustatyta vertė šio nekilnojamojo turto mokestine verte laikoma nuo to mokestinio laikotarpio, kurį pateiktas prašymas, pradžios tol, kol masinio vertinimo įmonė šio įstatymo ir Lietuvos Respublikos Vyriausybės nustatyta tvarka nustato (patvirtina) naują šio turto mokestinę vertę, o šio įstatymo 9 straipsnio 2 dalies 3, 4 ir 5 punktuose nurodyto turto atvejais – ne ilgiau negu šio įstatymo 9 straipsnio 4 dalyje nurodytą laikotarpį.
 
-9 straipsnis. Nekilnojamojo turto vertinimas
+Straipsnio pakeitimai:
+[Nr. XV-345](../../pakeitimai/2025/XIV-2577.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11759
 
-1. Nekilnojamojo turto vertinimą atlieka turto vertintojas.
+9 straipsnis. Masinis nekilnojamojo turto vertinimas
+
+1. Masinį vertinimą atlieka masinio vertinimo įmonė.
 
 2. Nekilnojamasis turtas vertinamas:
 
-1) administracinių, maitinimo, paslaugų, specialiųjų paslaugų, prekybos, viešbučių, bendro gyvenimo namų, viešojo poilsio, asmeninio poilsio, gydymo, kultūros, mokslo, sporto paskirties pastatai (patalpos), išskyrus Lietuvos Respublikos jūrinėje teritorijoje esantį nekilnojamąjį turtą, – lyginamuoju arba pajamų metodu atliekant masinį nekilnojamojo turto vertinimą. Masinio nekilnojamojo turto vertinimo metodą, objektyviausiai atspindintį vertinamo nekilnojamojo turto vidutinę rinkos vertę, parenka turto vertintojas;
+1) administracinių, maitinimo, paslaugų, prekybos, viešbučių, bendro gyvenimo namų, viešojo poilsio, asmeninio poilsio, gydymo, kultūros, mokslo, sporto paskirties pastatai (patalpos), išskyrus Lietuvos Respublikos jūrinėje teritorijoje esantį nekilnojamąjį turtą, – lyginamuoju arba pajamų metodu atliekant masinį vertinimą. Masinio vertinimo metodą, objektyviausiai atspindintį vertinamo nekilnojamojo turto vidutinę rinkos vertę (toliau – vidutinė rinkos vertė), parenka masinio vertinimo įmonė;
 
-2) vienbučių, dvibučių, daugiabučių, įvairių socialinių grupių, gyvenamosios (butų), mėgėjų sodų, garažų (automobilių garažų, atvirų ar uždarų požeminių, antžeminių automobilių saugyklų, elingų) ir pagalbinio ūkio (namų ūkio pastatų, esančių privačiame namų valdos žemės sklype, ūkininko sodybos žemės ūkio paskirties žemės sklype, sodo sklype ir skirtų ten gyvenančių žmonių būtiniausioms nuolatinėms reikmėms) paskirties nekilnojamasis turtas, išskyrus Lietuvos Respublikos jūrinėje teritorijoje esantį nekilnojamąjį turtą, – lyginamuoju metodu atliekant masinį nekilnojamojo turto vertinimą;
+2) vienbučių, dvibučių, daugiabučių, įvairių socialinių grupių, gyvenamosios (butų), mėgėjų sodų, garažų (automobilių garažų, atvirų ar uždarų požeminių, antžeminių automobilių saugyklų, elingų) ir pagalbinio ūkio (namų ūkio pastatų, esančių privačiame namų valdos žemės sklype, ūkininko sodybos žemės ūkio paskirties žemės sklype, sodo sklype ir skirtų ten gyvenančių žmonių būtiniausioms nuolatinėms reikmėms) paskirties nekilnojamasis turtas, išskyrus Lietuvos Respublikos jūrinėje teritorijoje esantį nekilnojamąjį turtą, – lyginamuoju metodu atliekant masinį vertinimą;
 
 3) nekilnojamasis turtas, nurodytas šios dalies 1 ir 2 punktuose, kai trūksta kadastro duomenų vidutinei rinkos vertei apskaičiuoti masiniu vertinimo būdu, – išlaidų (kaštų) metodu (apskaičiuojant fizinio nusidėvėjimo procentą), taikant vietovės pataisos koeficientą, kuriuo įvertinama nekilnojamojo turto buvimo vietos įtaka, naudojant Nekilnojamojo turto kadastro informacinės sistemos ir Nekilnojamojo turto registro informacinės sistemos duomenis, nekilnojamojo turto atkūrimo kaštų (statybinės vertės) kainynus ir statinių vidutinės naudojimo trukmės normatyvus, atliekant paskesnį vertinimą, išlaidų (kaštų) metodu vertinamo nekilnojamojo turto statybos kaina indeksuojama Vyriausybės arba jos įgaliotos institucijos nustatyta tvarka;
 
@@ -223,32 +240,43 @@ NEKILNOJAMOJO TURTO MOKESTINĖ VERTĖ IR NEKILNOJAMOJO TURTO VERTINIMAS
 
 5) Lietuvos Respublikos sausumos teritorijoje esantys kitos paskirties pogrupio inžineriniai statiniai, kurie priskirti I grupės nesudėtingų inžinerinių statinių kategorijai, ir kitas šios dalies 1, 2 ir 3 punktuose nenurodytas nekilnojamasis turtas – išlaidų (kaštų) metodu (apskaičiuojant fizinio nusidėvėjimo procentą), taikant vietovės pataisos koeficientą, kuriuo įvertinama nekilnojamojo turto buvimo vietos įtaka, naudojant Nekilnojamojo turto kadastro informacinės sistemos ir Nekilnojamojo turto registro informacinės sistemos duomenis, nekilnojamojo turto atkūrimo kaštų (statybinės vertės) kainynus ir statinių vidutinės naudojimo trukmės normatyvus, atliekant paskesnį vertinimą, išlaidų (kaštų) metodu vertinamo nekilnojamojo turto statybos kaina indeksuojama Vyriausybės arba jos įgaliotos institucijos nustatyta tvarka.
 
-3. Turto vertintojas nustato, tvirtina ir Teisės aktų registro informacinėje sistemoje bei savo interneto svetainėje paskelbia vietovės pataisos koeficientus pagal nekilnojamojo turto paskirtį ir vietovę.
+3. Masinio vertinimo įmonė nustato, tvirtina ir Teisės aktų registro informacinėje sistemoje ir savo interneto svetainėje paskelbia vietovės pataisos koeficientus pagal nekilnojamojo turto paskirtį ir vietovę.
 
-4. Nekilnojamojo turto vertinimas atliekamas Vyriausybės nustatyta tvarka ne rečiau kaip kas 3 metai.
+4. Masinis vertinimas, kurio metu nustatoma vidutinė rinkos vertė, atliekamas vadovaujantis šiuo įstatymu, Nekilnojamojo turto kadastro įstatymu, Vyriausybės nustatyta tvarka ne rečiau kaip kas 3 metai.
+
+Straipsnio pakeitimai:
+[Nr. XV-345](../../pakeitimai/2025/XIV-2577.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11759
 
 10 straipsnis. Mokesčių mokėtojų skundai ir prašymai dėl nustatytos nekilnojamojo turto mokestinės vertės
 
-1. Mokesčio mokėtojų (šio įstatymo 3 straipsnio 3 dalyje nurodytu atveju – nekilnojamojo turto savininkų) skundai dėl turto vertintojo nustatytos nekilnojamojo turto mokestinės vertės – mokesčio mokėtojo rašytinis kreipimasis į turto vertintoją dėl neteisingų, netikslių, neišsamių Nekilnojamojo turto kadastro informacinėje sistemoje įrašytų nekilnojamojo turto kadastro informacinės sistemos duomenų, turinčių įtakos mokestinei vertei, siekiant šiuos duomenis ištaisyti, (toliau – skundas) pateikiami turto vertintojui per 3 mėnesius nuo nekilnojamojo turto mokestinės vertės nustatymo dienos. Šiuos skundus turto vertintojas išnagrinėja ir sprendimą dėl skundo priima per 2 mėnesius nuo skundo gavimo dienos. Turto vertintojo sprendimas dėl skundo gali būti skundžiamas Lietuvos Respublikos administracinių bylų teisenos įstatymo nustatyta tvarka.
+1. Mokesčio mokėtojų (šio įstatymo 3 straipsnio 3 dalyje nurodytu atveju – nekilnojamojo turto savininkų) skundai dėl masinio vertinimo įmonės nustatytos nekilnojamojo turto mokestinės vertės – mokesčio mokėtojo rašytinis kreipimasis į masinio vertinimo įmonę dėl neteisingų, netikslių, neišsamių Nekilnojamojo turto kadastro informacinėje sistemoje įrašytų Nekilnojamojo turto kadastro informacinės sistemos duomenų, turinčių įtakos mokestinei vertei, siekiant šiuos duomenis ištaisyti, (toliau – skundas) pateikiami masinio vertinimo įmonei per 3 mėnesius nuo nekilnojamojo turto mokestinės vertės nustatymo dienos. Šiuos skundus masinio vertinimo įmonė išnagrinėja ir sprendimą dėl skundo priima per 2 mėnesius nuo skundo gavimo dienos. Masinio vertinimo įmonės sprendimas dėl skundo gali būti skundžiamas Lietuvos Respublikos administracinių bylų teisenos įstatymo nustatyta tvarka.
 
-2. Mokesčio mokėtojai (šio įstatymo 3 straipsnio 3 dalyje nurodytais atvejais – nekilnojamojo turto savininkai) vieną kartą per mokestinį laikotarpį, per 3 mėnesius nuo mokestinio laikotarpio pradžios, turto vertintojui gali pateikti prašymą nekilnojamojo turto mokestine verte laikyti nekilnojamojo turto vertę, nustatytą atlikus individualųjį nekilnojamojo turto vertinimą apmokestinimo tikslu. Šiuos prašymus turto vertintojas išnagrinėja ir sprendimą dėl prašymo priima per 3 mėnesius (tuo mokestiniu laikotarpiu, kai įsigalioja nauji Vyriausybės nustatyta tvarka patvirtinti masinio nekilnojamojo turto vertinimo dokumentai, – per 4 mėnesius) nuo prašymo gavimo dienos. Turto vertintojo sprendimas dėl prašymo gali būti skundžiamas Administracinių bylų teisenos įstatymo nustatyta tvarka.
+2. Mokesčio mokėtojai (šio įstatymo 3 straipsnio 3 dalyje nurodytais atvejais – nekilnojamojo turto savininkai) vieną kartą per mokestinį laikotarpį, per 3 mėnesius nuo mokestinio laikotarpio pradžios, masinio vertinimo įmonei gali pateikti prašymą nekilnojamojo turto mokestine verte laikyti nekilnojamojo turto vertę, nustatytą atlikus individualųjį vertinimą apmokestinimo tikslu. Šį prašymą masinio vertinimo įmonė išnagrinėja ir sprendimą dėl prašymo priima per 3 mėnesius (tuo mokestiniu laikotarpiu, kai įsigalioja nauji Vyriausybės nustatyta tvarka patvirtinti masinio vertinimo dokumentai, – per 4 mėnesius) nuo prašymo gavimo dienos. Masinio vertinimo įmonės sprendimas dėl prašymo gali būti skundžiamas Administracinių bylų teisenos įstatymo nustatyta tvarka.
 
-3. Turto vertintojas apie mokesčio mokėtojo skundo ar prašymo gavimą ir priimtą sprendimą dėl skundo ar prašymo informuoja mokesčių administratorių ne vėliau kaip per 3 darbo dienas nuo atitinkamai skundo ar prašymo gavimo dienos arba sprendimo dėl skundo ar prašymo priėmimo dienos.
+3. Masinio vertinimo įmonė apie mokesčio mokėtojo skundo ar prašymo gavimą ir priimtą sprendimą dėl skundo ar prašymo informuoja mokesčių administratorių ne vėliau kaip per 3 darbo dienas nuo atitinkamai skundo ar prašymo gavimo dienos arba sprendimo dėl skundo ar prašymo priėmimo dienos.
 
-4. Mokesčio mokėtojo skundo ar prašymo pateikimas turto vertintojui mokesčio ir su juo susijusių sumų (išskyrus avansinį mokestį ir su juo susijusias sumas) išieškojimą sustabdo iki turto vertintojo sprendimo dėl skundo ar prašymo priėmimo arba teismo sprendimo (nutarties) įsiteisėjimo dienos, jeigu mokesčio mokėtojas turto vertintojo sprendimą dėl skundo ar prašymo apskundė Administracinių bylų teisenos įstatymo nustatyta tvarka, tačiau tai nėra kliūtis taikyti mokestinės prievolės įvykdymo užtikrinimo būdus, nurodytus Mokesčių administravimo įstatymo 95 straipsnyje, arba pagrindas juos naikinti.
+4. Mokesčio mokėtojo skundo ar prašymo pateikimas masinio vertinimo įmonei mokesčio ir su juo susijusių sumų (išskyrus avansinį mokestį ir su juo susijusias sumas) išieškojimą sustabdo iki masinio vertinimo įmonės sprendimo dėl skundo ar prašymo priėmimo arba teismo sprendimo (nutarties) įsiteisėjimo dienos, jeigu mokesčio mokėtojas masinio vertinimo įmonės sprendimą dėl skundo ar prašymo yra apskundęs Administracinių bylų teisenos įstatymo nustatyta tvarka, tačiau tai nėra kliūtis taikyti mokestinės prievolės įvykdymo užtikrinimo būdus, nurodytus Mokesčių administravimo įstatymo 95 straipsnyje, arba pagrindas juos naikinti.
+
+Straipsnio pakeitimai:
+[Nr. XV-345](../../pakeitimai/2025/XIV-2577.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11759
 
 III SKYRIUS
 MOKESČIO APSKAIČIAVIMAS, DEKLARAVIMAS IR MOKĖJIMAS
 
 11 straipsnis. Duomenų, reikalingų mokesčiui apskaičiuoti, pateikimas
 
-1. Nekilnojamojo turto registro informacinės sistemos ir Nekilnojamojo turto kadastro informacinės sistemos duomenis, reikalingus mokesčiui apskaičiuoti, turto vertintojas pateikia mokesčių administratoriui kiekvienais metais iki vasario 1 dienos.
+1. Nekilnojamojo turto registro informacinės sistemos ir Nekilnojamojo turto kadastro informacinės sistemos duomenis (įskaitant asmens duomenis), reikalingus mokesčiui apskaičiuoti, masinio vertinimo įmonė pateikia mokesčių administratoriui kiekvienais metais iki vasario 1 dienos.
 
-2. Šio straipsnio 1 dalyje nurodytų duomenų pateikimo tvarka nustatoma turto vertintojo ir centrinio mokesčių administratoriaus tarpusavio sutartyje nustatytais būdais ir terminais.
+2. Šio straipsnio 1 dalyje nurodytų duomenų pateikimo tvarka nustatoma masinio vertinimo įmonės ir centrinio mokesčių administratoriaus tarpusavio sutartyje nustatytais būdais ir terminais.
 
 3. Atsakingos savivaldybių institucijos savivaldybių tarybų sprendimus dėl mokesčio tarifų, neapmokestinamojo dydžio nustatymo, mokesčio lengvatų, priimtus šio įstatymo 6 straipsnio 2 dalyje nustatyta tvarka, ir duomenis, kurių reikia mokesčiui apskaičiuoti, pateikia centriniam mokesčių administratoriui per mėnesį nuo šių sprendimų priėmimo dienos.
 
-4. Mokesčio mokėtojo pageidavimu turto vertintojas parengia Nekilnojamojo turto registro informacinės sistemos išrašą, kuriame nurodoma nekilnojamojo turto mokestinė vertė. Fizinių asmenų pageidavimu šie išrašai vieną kartą per mokestinį laikotarpį parengiami ir įteikiami nemokamai.
+4. Mokesčio mokėtojo pageidavimu masinio vertinimo įmonė, kai nekilnojamasis turtas įvertintas išlaidų (kaštų) metodu, parengia Nekilnojamojo turto registro informacinės sistemos išrašą, kuriame nurodoma nekilnojamojo turto mokestinė vertė. Fizinių asmenų pageidavimu šie išrašai vieną kartą per mokestinį laikotarpį parengiami ir teikiami neatlygintinai.
+
+5. Masinio vertinimo įmonė sudaro galimybes savo interneto svetainėje mokesčių mokėtojams neatlygintinai sužinoti jų nekilnojamojo turto, įvertinto lyginamuoju arba pajamų metodais, mokestinę vertę.
+
+Straipsnio pakeitimai:
+[Nr. XV-345](../../pakeitimai/2025/XIV-2577.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11759
 
 12 straipsnis. Mokesčio apskaičiavimas, deklaravimas ir mokėjimas
 
@@ -404,3 +432,13 @@ Dėl Lietuvos Respublikos įstatymų nuostatų, susijusių su mokesčių teisini
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-344](../../pakeitimai/2025/XV-344.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11758
 Lietuvos Respublikos nekilnojamojo turto mokesčio įstatymo Nr. X-233 pakeitimo įstatymas
+
+23.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XIV-2577](../../pakeitimai/2025/XIV-2577.md), 2024-04-25, paskelbta TAR 2024-05-02, i. k. 2024-08218
+Lietuvos Respublikos nekilnojamojo turto mokesčio įstatymo Nr. X-233 2, 6, 8, 9, 10 ir 11 straipsnių pakeitimo įstatymas
+
+24.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-345](../../pakeitimai/2025/XIV-2577.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11759
+Lietuvos Respublikos nekilnojamojo turto mokesčio įstatymo Nr. X-233 2, 6, 7, 8, 9, 10 ir 11 straipsnių pakeitimo įstatymo Nr. XIV-2577 pakeitimo įstatymas
