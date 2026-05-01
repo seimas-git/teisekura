@@ -146,13 +146,13 @@ Papildyta straipsnio dalimi:
 
 26. Valstybė narė – Europos Sąjungos valstybė narė ar Europos ekonominės erdvės valstybė.
 
-27. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos kolektyvinio investavimo subjektų įstatyme, Lietuvos Respublikos pensijų kaupimo įstatyme, Lietuvos Respublikos finansinių priemonių rinkų įstatyme, Lietuvos Respublikos finansinės apskaitos įstatyme ir Reglamente (ES) 2022/2554.
+27. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos draudimo įstatyme, Lietuvos Respublikos finansinės apskaitos įstatyme, Lietuvos Respublikos finansinių priemonių rinkų įstatyme, Lietuvos Respublikos kolektyvinio investavimo subjektų įstatyme, Lietuvos Respublikos pensijų kaupimo įstatyme ir Reglamente (ES) 2022/2554.
 Papildyta straipsnio dalimi:
 [Nr. XIII-1237](../../pakeitimai/2018/XIII-1237.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09844
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2855](../../pakeitimai/2020/XIII-2855.md), 2020-04-21, paskelbta TAR 2020-04-29, i. k. 2020-08969
-[Nr. XV-486](../../pakeitimai/2025/XV-486.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17644
 [Nr. XV-306](../../pakeitimai/2025/XV-306.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11975
+[Nr. XV-486](../../pakeitimai/2025/XV-486.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17644
 
 ANTRASIS SKIRSNIS
 VALDYMO ĮMONĖS LICENCIJAVIMAS IR VEIKLA
