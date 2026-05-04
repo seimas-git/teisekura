@@ -2778,6 +2778,10 @@ Papildyta straipsniu:
 2) informacinius pranešimus, kurie siunčiami (paskelbiami) šio straipsnio 15 ir 17 dalyse nustatyta tvarka, išskyrus atvejus, kai juridiniai faktai yra įregistruoti arba tuo pačiu prašymu juos prašoma įregistruoti šios dalies 1 punkte nurodytų susitarimų pagrindu, ir (ar)
 
 3) informacinius pranešimus, kurie siunčiami šio straipsnio 16 dalyje nustatyta tvarka.
+TAR pastaba. Asmuo, suinteresuotas elektros energijos gamybos didesnės kaip 30 kW įrengtosios galios vėjo elektrinėje vykdymu, iki 2026-04-23 įstatymo Nr. XV-861 įsigaliojimo dienos (2026-05-05) susitarimų dėl veiklos žemės sklypuose sąlygų pagrindu neregistravęs juridinių faktų Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymo Nr. XI-1375 1, 2, 3, 5, 6, 7, 11, 12, 131, 14, 141, 151, 16, 19, 20, 201, 202, 22, 221, 23, 28, 29, 30, 31, 37, 38, 391, 393, 394, 395, 396, 45, 46, 48, 49, 51, 55, 57, 59, 60, 63, 64, 65 straipsnių, septintojo skirsnio pavadinimo, priedo pakeitimo ir Įstatymo papildymo 11, 397, 481, 482, 581 straipsniais įstatymo Nr. XV-330 40 straipsnyje išdėstyto Atsinaujinančių išteklių energetikos įstatymo 49 straipsnio 21 dalyje nustatyta tvarka, turi teisę tai padaryti per 180 kalendorinių dienų nuo šio įstatymo įsigaliojimo dienos.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-861](../../pakeitimai/2026/XV-861.md), 2026-04-23, paskelbta TAR 2026-05-04, i. k. 2026-07400
 
 22. Šio straipsnio 21 dalyje nurodyti juridiniai faktai gali būti išregistruojami Nekilnojamojo turto registro informacinės sistemos nuostatuose nustatytais pagrindais ir tvarka.
 
@@ -3469,3 +3473,8 @@ Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymo Nr. XI-1
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-560](../../pakeitimai/2025/XV-559.md), 2025-11-20, paskelbta TAR 2025-11-28, i. k. 2025-20140
 Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymo Nr. XI-1375 13-1 ir 22 straipsnių pakeitimo įstatymas
+
+36.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-861](../../pakeitimai/2026/XV-861.md), 2026-04-23, paskelbta TAR 2026-05-04, i. k. 2026-07400
+Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymo Nr. XI-1375 1, 2, 3, 5, 6, 7, 11, 12, 13-1, 14, 14-1, 15-1, 16, 19, 20, 20-1, 20-2, 22, 22-1, 23, 28, 29, 30, 31, 37, 38, 39-1, 39-3, 39-4, 39-5, 39-6, 45, 46, 48, 49, 51, 55, 57, 59, 60, 63, 64, 65 straipsnių, septintojo skirsnio pavadinimo, priedo pakeitimo ir Įstatymo papildymo 1-1, 39-7, 48-1, 48-2, 58-1 straipsniais įstatymo Nr. XV-330 51 straipsnio pakeitimo įstatymas
