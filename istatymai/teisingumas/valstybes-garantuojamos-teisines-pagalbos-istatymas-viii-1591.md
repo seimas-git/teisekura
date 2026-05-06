@@ -454,9 +454,10 @@ Straipsnio punkto pakeitimai:
 
 13) asmenys, kuriuos prašoma pripažinti neveiksniais tam tikroje srityje bylose dėl fizinio asmens pripažinimo neveiksniu tam tikroje srityje, taip pat neveiksniais tam tikroje srityje pripažinti asmenys bylose dėl globos, bylose dėl teismo sprendimo, kuriuo asmuo pripažintas neveiksniu tam tikroje srityje, peržiūrėjimo ir neveiksniu tam tikroje srityje pripažinto asmens pripažinimo veiksniu ar ribotai veiksniu, taip pat neveiksniais tam tikroje srityje pripažintų asmenų globėjai bylose dėl teismo sprendimo, kuriuo asmuo pripažintas neveiksniu tam tikroje srityje, peržiūrėjimo ir neveiksniu tam tikroje srityje pripažinto asmens pripažinimo veiksniu ar ribotai veiksniu;
 
-14) asmenys, siekiantys pateikti teismui prašymą taikyti procedūrą dėl nesąžiningai pareikšto nepagrįsto ieškinio, kuriuo siekiama pakenkti asmens vykdomai visuomenės informavimo ar kitokiai su viešojo intereso tenkinimu ar gynimu susijusiai veiklai ar atgrasyti nuo šios veiklos;
+14) asmenys, siekiantys pateikti teismui prašymą taikyti procedūrą dėl nesąžiningai pareikšto akivaizdžiai nepagrįsto ieškinio dėl asmens užsiėmimo visuomenės dalyvavimo viešojo intereso klausimais veikla;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-2103](../../pakeitimai/2023/XIV-2103.md), 2023-06-29, paskelbta TAR 2023-07-05, i. k. 2023-14031
+[Nr. XV-702](../../pakeitimai/2025/XV-702.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23001
 
 15) asmenys bylose dėl neteisėtai išvežto ar laikomo vaiko grąžinimo pagal 1980 m. spalio 25 d. Hagos konvenciją dėl tarptautinio vaikų grobimo civilinių aspektų (toliau – Hagos konvencija);
 
@@ -1145,6 +1146,10 @@ priedas
 
 6. 2022 m. balandžio 27 d. Komisijos rekomendacija (ES) 2022/758 dėl žurnalistų ir žmogaus teisių gynėjų, užsiimančių visuomenine veikla, apsaugos nuo akivaizdžiai nepagrįstų ar piktnaudžiaujamojo pobūdžio teismo procesų (strateginių ieškinių dėl visuomenės dalyvavimo).
 
+7. 2024 m. balandžio 11 d. Europos Parlamento ir Tarybos direktyva (ES) 2024/1069 dėl asmenų, užsiimančių visuomenės dalyvavimo veikla, apsaugos nuo akivaizdžiai nepagrįstų ieškinių ar piktnaudžiaujamojo pobūdžio teismo procesų (Strateginiai ieškiniai dėl visuomenės dalyvavimo).
+Papildyta straipsnio dalimi:
+[Nr. XV-702](../../pakeitimai/2025/XV-702.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23001
+
 Priedo pakeitimai:
 [Nr. XIV-2103](../../pakeitimai/2023/XIV-2103.md), 2023-06-29, paskelbta TAR 2023-07-05, i. k. 2023-14031
 
@@ -1315,3 +1320,8 @@ Lietuvos Respublikos valstybės garantuojamos teisinės pagalbos įstatymo Nr. V
 Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
 [Nr. KT62-N13/2025](../../pakeitimai/2025/KT62-N13_2025.md), 2025-11-26, paskelbta TAR 2025-11-26, i. k. 2025-19822
 Dėl Lietuvos Respublikos valstybės garantuojamos teisinės pagalbos įstatymo 11 straipsnio 10 dalies (2020 m. birželio 26 d., 2023 m. birželio 29 d. redakcijos), 11 dalies (2020 m. birželio 26 d. redakcija) atitikties Lietuvos Respublikos Konstitucijai
+
+21.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-702](../../pakeitimai/2025/XV-702.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23001
+Lietuvos Respublikos valstybės garantuojamos teisinės pagalbos įstatymo Nr. VIII-1591 12 straipsnio ir priedo pakeitimo įstatymas
