@@ -37,10 +37,12 @@ Vyriausybė savo veiklą grindžia kolegialumo, demokratijos, teisėtumo ir vie�
 
 5 straipsnis. Vyriausybės atsakomybė ir atskaitomybė
 
-1. Vyriausybė solidariai atsako Lietuvos Respublikos Seimui už bendrą savo veiklą. Vyriausybė ne rečiau kaip kartą per metus pateikia Seimui valstybės pažangos ataskaitą.
+1. Vyriausybė solidariai atsako Lietuvos Respublikos Seimui už bendrą savo veiklą. Vyriausybė ne rečiau kaip kartą per metus pateikia Seimui pagrindinių rezultatų valstybės veiklos srityse ataskaitą ir kas ketverius metus – Valstybės pažangos strategijos ataskaitą, kurioje įvertinama valstybės pažanga įgyvendinant Valstybės pažangos strategiją.
+TAR pastaba. 2026-05-07 įstatymo Nr. XV-877 nuostatos taikomos 2025 metų ir vėlesnių ataskaitinių laikotarpių pagrindinių rezultatų valstybės veiklos srityse ataskaitoms bei valstybės pažangos strategijos ataskaitoms, teikiamoms 2024–2028 m. kadencijos ir vėlesnių kadencijų Lietuvos Respublikos Seimui.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-788](../../pakeitimai/2021/XIV-788.md), 2021-12-16, paskelbta TAR 2021-12-28, i. k. 2021-27364
 [Nr. XIV-2244](../../pakeitimai/2023/XIV-2003.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22974
+[Nr. XV-877](../../pakeitimai/2026/XV-877.md), 2026-05-07, paskelbta TAR 2026-05-12, i. k. 2026-07970
 
 2. Seimo reikalavimu Seimo statuto nustatyta tvarka Vyriausybė arba atskiri ministrai atsiskaito Seime už savo veiklą.
 
@@ -312,9 +314,11 @@ Straipsnio punkto pakeitimai:
 [Nr. XIII-1371](../../pakeitimai/2018/XIII-1371.md), 2018-06-29, paskelbta TAR 2018-07-16, i. k. 2018-12038
 [Nr. XIV-2244](../../pakeitimai/2023/XIV-2003.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22974
 
-4) rengia ir teikia Seimui valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatymo projektą; organizuoja valstybės biudžeto vykdymą, teikia Seimui valstybės metinių ataskaitų rinkinį; taip pat teikia Seimui Valstybinio socialinio draudimo fondo, Privalomojo sveikatos draudimo fondo biudžetų rodiklių patvirtinimo įstatymų projektus bei valstybės socialinių fondų, Pensijų anuitetų fondo, Privalomojo sveikatos draudimo fondo metinių ataskaitų rinkinius ir nacionalinį metinių ataskaitų rinkinį;
+4) rengia ir teikia Seimui Lietuvos Respublikos tam tikrų metų biudžeto patvirtinimo įstatymo projektą; organizuoja valstybės biudžeto vykdymą, teikia Seimui valstybės metinių ataskaitų rinkinį; taip pat teikia Seimui Valstybės socialinių fondų biudžetų rodiklių patvirtinimo įstatymo projektą, Privalomojo sveikatos draudimo fondo biudžetų rodiklių patvirtinimo įstatymo projektą bei valstybės socialinių fondų, Pensijų anuitetų fondo, Privalomojo sveikatos draudimo fondo metinių ataskaitų rinkinius, nacionalinį metinių ataskaitų rinkinį, Valstybės pažangos strategijos ataskaitą.
+TAR pastaba. 2026-05-07 įstatymo Nr. XV-877 nuostatos taikomos 2025 metų ir vėlesnių ataskaitinių laikotarpių pagrindinių rezultatų valstybės veiklos srityse ataskaitoms bei valstybės pažangos strategijos ataskaitoms, teikiamoms 2024–2028 m. kadencijos ir vėlesnių kadencijų Lietuvos Respublikos Seimui.
 Straipsnio punkto pakeitimai:
 [Nr. XIV-549](../../pakeitimai/2021/XIV-549.md), 2021-09-30, paskelbta TAR 2021-10-15, i. k. 2021-21636
+[Nr. XV-877](../../pakeitimai/2026/XV-877.md), 2026-05-07, paskelbta TAR 2026-05-12, i. k. 2026-07970
 
 5) remdamasi įstatymais disponuoja valstybės turtu, nustato jo valdymo ir naudojimo tvarką;
 
@@ -1397,3 +1401,8 @@ Lietuvos Respublikos Vyriausybės įstatymo Nr. I-464 13, 22, 26, 27, 28 ir 45 s
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2244](../../pakeitimai/2023/XIV-2003.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22974
 Lietuvos Respublikos Vyriausybės įstatymo Nr. I-464 5, 13, 22, 26, 28-1, 29, 29-1, 30, 30-1, 30-2, 31, 31-1, 32 ir 45 straipsnių pakeitimo įstatymas
+
+20.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-877](../../pakeitimai/2026/XV-877.md), 2026-05-07, paskelbta TAR 2026-05-12, i. k. 2026-07970
+Lietuvos Respublikos Vyriausybės įstatymo Nr. I-464 5 ir 22 straipsnių pakeitimo įstatymas
