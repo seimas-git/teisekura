@@ -2013,9 +2013,10 @@ Straipsnio dalies pakeitimai:
 
 2. Jeigu yra motyvuotas asmens prašymas, priežiūros institucija turi teisę baudos ar jos dalies mokėjimą atidėti iki šešių mėnesių, jeigu asmuo negali laiku sumokėti baudos dėl objektyvių priežasčių.
 
-3. Priežiūros institucijos sprendimas skirti baudą yra vykdomasis dokumentas, vykdomas Civilinio proceso kodekso nustatyta tvarka. Priežiūros institucijos sprendimas gali būti pateikiamas vykdyti ne vėliau kaip per 3 metus nuo jo priėmimo dienos ar teismo sprendimo, kuriuo atmestas skundas, įsiteisėjimo dienos.
+3. Priežiūros institucijos sprendimas skirti baudą yra vykdomasis dokumentas, vykdomas Lietuvos Respublikos mokesčių administravimo įstatyme ir Lietuvos Respublikos civilinio proceso kodekse nustatyta tvarka.
 Straipsnio dalies pakeitimai:
 [Nr. XV-326](../../pakeitimai/2025/XV-326.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12014
+[Nr. XV-914](../../pakeitimai/2026/XV-914.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08246
 
 43 straipsnis. Finansų įstaigų ar kitų įpareigotųjų subjektų valdybos nario (narių), administracijos vadovo (vadovų), vyresniojo vadovo, užsienio finansų įstaigų ar kitų įpareigotųjų subjektų filialų vadovo (vadovų) nušalinimas nuo pareigų
 
@@ -2449,3 +2450,8 @@ Lietuvos Respublikos pinigų plovimo ir teroristų finansavimo prevencijos įsta
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-326](../../pakeitimai/2025/XV-326.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-12014
 Lietuvos Respublikos pinigų plovimo ir teroristų finansavimo prevencijos įstatymo Nr. VIII-275 2, 4, 5, 6, 7, 8, 9, 10, 15, 22, 23, 26, 27, 28, 29, 39, 40, 42 straipsnių ir priedo pakeitimo ir Įstatymo papildymo 32-1 straipsniu įstatymas
+
+22.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-914](../../pakeitimai/2026/XV-914.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08246
+Lietuvos Respublikos pinigų plovimo ir teroristų finansavimo prevencijos įstatymo Nr. VIII-275 42 straipsnio pakeitimo įstatymas
