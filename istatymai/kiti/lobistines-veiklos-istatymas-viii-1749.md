@@ -354,9 +354,12 @@ ATSAKOMYBĖ
 
 18 straipsnis. Vyriausiosios tarnybinės etikos komisijos nutarimų vykdymas
 
-1. Paskirtos baudos, nurodytos šio įstatymo 14 straipsnio 1 dalyje, į valstybės biudžetą sumokamos ne vėliau kaip per trisdešimt dienų nuo nutarimo skirti baudą įteikimo juridiniam asmeniui dienos, o kai toks nutarimas apskundžiamas ir teismas skundo nepatenkina, – ne vėliau kaip per dvidešimt darbo dienų nuo teismo sprendimo įsiteisėjimo. Nesumokėtos baudos išieškomos Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka.
+1. Paskirtos baudos, nurodytos šio įstatymo 14 straipsnio 1 dalyje, į valstybės biudžetą sumokamos ne vėliau kaip per trisdešimt dienų nuo nutarimo skirti baudą įteikimo juridiniam asmeniui dienos, o kai toks nutarimas apskundžiamas ir teismas skundo nepatenkina, – ne vėliau kaip per dvidešimt darbo dienų nuo teismo sprendimo įsiteisėjimo dienos.
 
-2. Vyriausiosios tarnybinės etikos komisijos nutarimas yra vykdomasis dokumentas, vykdomas Civilinio proceso kodekso nustatyta tvarka. Vyriausiosios tarnybinės etikos komisijos nutarimas gali būti pateikiamas vykdyti ne vėliau kaip per trejus metus nuo jo priėmimo dienos. Šis terminas pratęsiamas tiek, kokiam laikui teismo sprendimu buvo sustabdytas Vyriausiosios tarnybinės etikos komisijos nutarimo skirti baudą vykdymas.
+2. Vyriausiosios tarnybinės etikos komisijos nutarimas skirti baudą yra vykdomasis dokumentas, vykdomas Lietuvos Respublikos mokesčių administravimo įstatyme ir Civilinio proceso kodekse nustatyta tvarka.
+
+Straipsnio pakeitimai:
+[Nr. XV-913](../../pakeitimai/2026/XV-913.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08245
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
@@ -388,3 +391,8 @@ Lietuvos Respublikos lobistinės veiklos įstatymo Nr. VIII-1749 pakeitimo įsta
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3170](../../pakeitimai/2020/XIII-3170.md), 2020-06-26, paskelbta TAR 2020-07-10, i. k. 2020-15502
 Lietuvos Respublikos lobistinės veiklos įstatymo Nr. VIII-1749 pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-913](../../pakeitimai/2026/XV-913.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08245
+Lietuvos Respublikos lobistinės veiklos įstatymo Nr. VIII-1749 18 straipsnio pakeitimo įstatymas
