@@ -831,11 +831,14 @@ ATSAKOMYBĖ UŽ METROLOGIJOS SRITIES TEISĖS AKTŲ PAŽEIDIMUS
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1912](../../pakeitimai/2023/XIV-1912.md), 2023-04-27, paskelbta TAR 2023-05-05, i. k. 2023-08616
 
-2. Įvertinusi atsakomybėn traukiamo juridinio asmens finansinę padėtį ir kitas reikšmingas aplinkybes, jo rašytiniu prašymu, kai pateikiami atsakomybėn traukiamo juridinio asmens finansinę padėtį ar kitas reikšmingas aplinkybes pagrindžiantys įrodymai, Lietuvos Respublikos Vyriausybės įgaliota institucija turi teisę baudos ar jos dalies mokėjimą išdėstyti per laikotarpį iki vienų metų arba atidėti iki vienų metų, jeigu sumokėti baudos per šio straipsnio 1 dalyje nurodytą terminą juridinis asmuo negali dėl objektyvių priežasčių. Juridinio asmens prašymas baudos ar jos dalies mokėjimą išdėstyti per laikotarpį iki vienų metų arba atidėti iki vienų metų turi būti pateiktas likus ne mažiau kaip dešimt kalendorinių dienų iki jo prievolės sumokėti baudą įvykdymo paskutinės dienos. Lietuvos Respublikos Vyriausybės įgaliotos institucijos sprendimas dėl paskirtos baudos ar jos dalies mokėjimo išdėstymo per laikotarpį iki vienų metų ar atidėjimo iki vienų metų turi būti priimtas likus ne mažiau kaip penkioms kalendorinėms dienoms iki prievolės sumokėti baudą įvykdymo paskutinės dienos. Sprendimas įforminamas priimant nutarimą dėl juridiniam asmeniui paskirtos baudos ar jos dalies mokėjimo išdėstymo dalimis iki vienų metų pagal mokėjimo grafiką arba mokėjimo termino atidėjimo nustatytam laikotarpiui iki vienų metų.
+2. Įvertinusi atsakomybėn traukiamo juridinio asmens finansinę padėtį ir kitas reikšmingas aplinkybes, jo rašytiniu prašymu, kai pateikiami atsakomybėn traukiamo juridinio asmens finansinę padėtį ar kitas reikšmingas aplinkybes pagrindžiantys įrodymai, Lietuvos Respublikos Vyriausybės įgaliota institucija turi teisę baudos ar jos dalies mokėjimą išdėstyti per laikotarpį iki vienų metų arba atidėti iki vienų metų, jeigu sumokėti baudos per šio straipsnio 1 dalyje nurodytą terminą juridinis asmuo negali dėl objektyvių priežasčių. Juridinio asmens prašymas baudos ar jos dalies mokėjimą išdėstyti per laikotarpį iki vienų metų arba atidėti iki vienų metų turi būti pateiktas iki Lietuvos Respublikos Vyriausybės įgaliotos institucijos nutarimo skirti sankciją – baudą priėmimo dienos. Lietuvos Respublikos Vyriausybės įgaliotos institucijos sprendimas įforminamas priimant nutarimą dėl juridiniam asmeniui paskirtos baudos ar jos dalies mokėjimo išdėstymo dalimis iki vienų metų pagal mokėjimo grafiką arba mokėjimo termino atidėjimo nustatytam laikotarpiui iki vienų metų. Po Lietuvos Respublikos Vyriausybės įgaliotos institucijos nutarimo priėmimo dienos paskirtos baudos mokėjimo išdėstymo klausimai sprendžiami Lietuvos Respublikos mokesčių administravimo įstatymo nustatyta tvarka.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1912](../../pakeitimai/2023/XIV-1912.md), 2023-04-27, paskelbta TAR 2023-05-05, i. k. 2023-08616
+[Nr. XV-901](../../pakeitimai/2026/XV-901.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08231
 
-3. Nutarimas skirti sankciją, kuriuo skiriama bauda, yra vykdomasis dokumentas, vykdomas Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka. Šis nutarimas gali būti pateikiamas vykdyti ne vėliau kaip per vienus metus nuo jo priėmimo dienos. Šis terminas pratęsiamas tokiam laikui, kuriam buvo sustabdytas Lietuvos Respublikos Vyriausybės įgaliotos institucijos nutarimo vykdymas, arba laikotarpiui, kuriam, vadovaujantis šio straipsnio 2 dalimi, buvo atidėtas baudos ar jos dalies mokėjimas.
+3. Lietuvos Respublikos Vyriausybės įgaliotos institucijos nutarimas skirti sankciją – baudą yra vykdomasis dokumentas, vykdomas Mokesčių administravimo įstatymo ir Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-901](../../pakeitimai/2026/XV-901.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08231
 
 Skirsnio pakeitimai:
 [Nr. XIII-2521](../../pakeitimai/2019/XIII-2521.md), 2019-11-14, paskelbta TAR 2019-11-29, i. k. 2019-19122
@@ -909,3 +912,8 @@ Lietuvos Respublikos metrologijos įstatymo Nr. I-1452 1, 16, 26, 31 straipsnių
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1912](../../pakeitimai/2023/XIV-1912.md), 2023-04-27, paskelbta TAR 2023-05-05, i. k. 2023-08616
 Lietuvos Respublikos metrologijos įstatymo Nr. I-1452 2, 25, 26, 27, 28, 29, 30, 38 straipsnių ir priedo pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-901](../../pakeitimai/2026/XV-901.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08231
+Lietuvos Respublikos metrologijos įstatymo Nr. I-1452 38 straipsnio pakeitimo įstatymas
