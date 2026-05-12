@@ -682,11 +682,12 @@ Straipsnio pakeitimai:
 
 127 straipsnis. Baudų išieškojimas
 
-1. Paskirtos baudos, numatytos šio įstatymo 122 straipsnyje, į valstybės biudžetą sumokamos ne vėliau kaip per vieną mėnesį nuo tos dienos, kurią šio įstatymo pažeidėjas gavo nutarimą dėl baudos paskyrimo. Įvertinusi atsakomybėn traukiamo maisto tvarkymo subjekto ar su maistu besiliečiančių gaminių ir medžiagų gamintojo ir (ar) tiekėjo finansinę padėtį ir kitas reikšmingas aplinkybes, jo rašytiniu prašymu Valstybinė maisto ir veterinarijos tarnyba, kai maisto tvarkymo subjektas ar su maistu besiliečiančių gaminių ir medžiagų gamintojas ir (ar) tiekėjas pateikia finansinę padėtį ar kitas reikšmingas aplinkybes pagrindžiančius įrodymus, priimdama nutarimą byloje ir atsižvelgdama į gautą rašytinį prašymą dėl baudos mokėjimo dalimis ir skiriamos baudos dydį, gali leisti paskirtą baudą sumokėti dalimis per nustatytą ne ilgesnį negu dvejų metų laikotarpį. Po nutarimo priėmimo paskirtos baudos mokėjimo tvarkos klausimai sprendžiami Lietuvos Respublikos mokesčių administravimo įstatymo nustatyta tvarka. Maisto tvarkymo subjektams, gaminantiems ir (ar) pateikusiems į rinką suklastotą maistą, paskirtos baudos mokėjimas dalimis netaikomas.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-2204](../../pakeitimai/2019/XIII-2204.md), 2019-06-06, paskelbta TAR 2019-06-17, i. k. 2019-09728
+1. Paskirtos baudos, numatytos šio įstatymo 122 straipsnyje, į valstybės biudžetą sumokamos ne vėliau kaip per vieną mėnesį nuo tos dienos, kurią šio įstatymo pažeidėjas gavo nutarimą dėl baudos paskyrimo. Įvertinusi atsakomybėn traukiamo maisto tvarkymo subjekto ar su maistu besiliečiančių gaminių ir medžiagų gamintojo ir (ar) tiekėjo finansinę padėtį ir kitas reikšmingas aplinkybes, jo rašytiniu prašymu Valstybinė maisto ir veterinarijos tarnyba, kai maisto tvarkymo subjektas ar su maistu besiliečiančių gaminių ir medžiagų gamintojas ir (ar) tiekėjas pateikia finansinę padėtį ar kitas reikšmingas aplinkybes pagrindžiančius įrodymus, priimdama nutarimą byloje ir atsižvelgdama į gautą rašytinį prašymą dėl baudos mokėjimo dalimis ir skiriamos baudos dydį, gali leisti paskirtą baudą sumokėti dalimis per nustatytą ne ilgesnį negu dvejų metų laikotarpį. Maisto tvarkymo subjektams, gaminantiems ir (ar) pateikusiems į rinką suklastotą maistą, paskirtos baudos mokėjimas dalimis netaikomas.
 
-2. Nesumokėtos baudos išieškomos Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka.
+2. Valstybinės maisto ir veterinarijos tarnybos nutarimas skirti baudą yra vykdomasis dokumentas, vykdomas Lietuvos Respublikos mokesčių administravimo įstatyme ir Lietuvos Respublikos civilinio proceso kodekse nustatyta tvarka.
+
+Straipsnio pakeitimai:
+[Nr. XV-916](../../pakeitimai/2026/XV-916.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08249
 
 Papildyta skirsniu:
 [Nr. XII-1491](../../pakeitimai/2014/XII-1491.md), 2014-12-18, paskelbta TAR 2014-12-31, i. k. 2014-21250
@@ -784,3 +785,8 @@ Lietuvos Respublikos maisto įstatymo Nr. VIII-1608 1, 2, 4, 9, 12-2 straipsnių
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-3112](../../pakeitimai/2024/XIV-3112.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20360
 Lietuvos Respublikos maisto įstatymo Nr. VIII-1608 6 straipsnio pakeitimo įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-916](../../pakeitimai/2026/XV-916.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08249
+Lietuvos Respublikos maisto įstatymo Nr. VIII-1608 12-7 straipsnio pakeitimo įstatymas
