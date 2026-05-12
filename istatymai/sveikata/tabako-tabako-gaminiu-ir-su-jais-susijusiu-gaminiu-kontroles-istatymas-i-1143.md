@@ -1332,7 +1332,9 @@ Straipsnio pakeitimai:
 
 26 straipsnis. Ekonominės sankcijos
 
-1. Už šio Įstatymo 9 straipsnio 1, 2, 4, 10 dalyse nurodytų reikalavimų nustatyta tvarka pateikti pranešimus, techninį dokumentą ir ataskaitą, iš kokių tabako gaminių sudedamųjų dalių pagaminti parduoti Lietuvos Respublikoje skirti tabako gaminiai, už šio Įstatymo 910 ir 911 straipsniuose nurodytų reikalavimų nustatyta tvarka pateikti pranešimus apie rūkomųjų žolinių gaminių sudedamąsias dalis ar pranešimus apie naujoviškus tabako gaminius pažeidimą juridiniai asmenys ir užsienio juridinių asmenų filialai baudžiami nuo dviejų šimtų aštuoniasdešimt devynių eurų iki aštuonių šimtų šešiasdešimt aštuonių eurų bauda.
+1. Ekonominės sankcijos yra ekonominė piniginė sankcija (toliau – bauda) ir ekonominė nepiniginė sankcija (licencijos sustabdymas arba panaikinimas). Už šio Įstatymo 9 straipsnio 1, 2, 4, 10 dalyse nurodytų reikalavimų nustatyta tvarka pateikti pranešimus, techninį dokumentą ir ataskaitą, iš kokių tabako gaminių sudedamųjų dalių pagaminti parduoti Lietuvos Respublikoje skirti tabako gaminiai, už šio Įstatymo 910 ir 911 straipsniuose nurodytų reikalavimų nustatyta tvarka pateikti pranešimus apie rūkomųjų žolinių gaminių sudedamąsias dalis ar pranešimus apie naujoviškus tabako gaminius pažeidimą juridiniai asmenys ir užsienio juridinių asmenų filialai baudžiami nuo dviejų šimtų aštuoniasdešimt devynių eurų iki aštuonių šimtų šešiasdešimt aštuonių eurų bauda.
+Straipsnio dalies pakeitimai:
+[Nr. XV-903](../../pakeitimai/2026/XV-903.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08233
 
 11. Už šio Įstatymo 92 straipsnyje, 93 straipsnio 1 ir 2 dalyse, 94, 95 ir 97 straipsniuose nustatytų elektroninių cigarečių sudėties, kokybės ir ženklinimo reikalavimų pažeidimą juridiniai asmenys ir užsienio juridinių asmenų filialai baudžiami nuo vieno tūkstančio penkių šimtų eurų iki trijų tūkstančių eurų bauda. Už šių reikalavimų pažeidimą, padarytą pakartotinai per vienus metus nuo baudos paskyrimo, juridiniai asmenys ir užsienio juridinių asmenų filialai baudžiami nuo keturių tūkstančių eurų iki aštuonių tūkstančių eurų bauda.
 Straipsnio dalies pakeitimai:
@@ -1424,9 +1426,10 @@ Straipsnio pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-157](../../pakeitimai/2016/XIII-69.md), 2016-12-20, paskelbta TAR 2016-12-29, i. k. 2016-29850
 
-2. Šio Įstatymo 26 straipsnio 13 dalyje nurodytos institucijos bylas išnagrinėja ir ekonomines sankcijas paskiria ne vėliau kaip per du mėnesius nuo pažeidimo nustatymo dienos. Sankcijos už šio Įstatymo pažeidimus gali būti skiriamos ne vėliau kaip per trejus metus nuo pažeidimo padarymo dienos, o trunkamo pažeidimo atveju – per trejus metus nuo jo paaiškėjimo dienos.
+2. Šio Įstatymo 26 straipsnio 13 dalyje nurodytos institucijos bylas išnagrinėja ir ekonomines sankcijas paskiria ne vėliau kaip per du mėnesius nuo pažeidimo nustatymo dienos. Ekonominės sankcijos už šio Įstatymo pažeidimus gali būti skiriamos ne vėliau kaip per trejus metus nuo pažeidimo padarymo dienos, o trunkamo pažeidimo atveju – per trejus metus nuo jo paaiškėjimo dienos.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1526](../../pakeitimai/2014/XII-1188.md), 2014-12-23, paskelbta TAR 2014-12-31, i. k. 2014-21287
+[Nr. XV-903](../../pakeitimai/2026/XV-903.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08233
 
 28 straipsnis. Bylos nagrinėjimo proceso dalyviai
 
@@ -1526,7 +1529,9 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2105](../../pakeitimai/2023/XIV-2105.md), 2023-06-29, paskelbta TAR 2023-07-05, i. k. 2023-13998
 
-2. Nesumokėtas baudas išieško antstoliai vykdydami pateiktus šio Įstatymo 26 straipsnio 13 dalyje nurodytų institucijų nutarimus Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka. Nutarimas gali būti pateiktas vykdyti ne vėliau kaip per trejus metus nuo nutarimo priėmimo dienos.
+2. Nutarimas dėl baudos skyrimo yra vykdomasis dokumentas, vykdomas Lietuvos Respublikos mokesčių administravimo įstatyme ir Lietuvos Respublikos civilinio proceso kodekse nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-903](../../pakeitimai/2026/XV-903.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08233
 
 33 straipsnis. Nutarimų dėl ekonominių sankcijų taikymo apskundimas
 
@@ -1905,3 +1910,8 @@ Lietuvos Respublikos tabako, tabako gaminių ir su jais susijusių gaminių kont
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-578](../../pakeitimai/2025/XV-578.md), 2025-11-20, paskelbta TAR 2025-11-28, i. k. 2025-20159
 Lietuvos Respublikos tabako, tabako gaminių ir su jais susijusių gaminių kontrolės įstatymo Nr. I-1143 17-1 ir 18 straipsnių pakeitimo įstatymas
+
+34.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-903](../../pakeitimai/2026/XV-903.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08233
+Lietuvos Respublikos tabako, tabako gaminių ir su jais susijusių gaminių kontrolės įstatymo Nr. I-1143 26, 27 ir 32 straipsnių pakeitimo įstatymas
