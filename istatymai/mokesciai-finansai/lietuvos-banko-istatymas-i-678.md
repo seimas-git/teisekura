@@ -162,7 +162,9 @@ LIETUVOS BANKO VEIKLOS ORGANIZAVIMAS IR VALDYMAS
 
 1. Lietuvos bankui vadovauja Lietuvos banko valdyba. Valdybą sudaro Lietuvos banko valdybos pirmininkas, du jo pavaduotojai ir du valdybos nariai.
 
-2. Lietuvos banko valdybos pirmininku, jo pavaduotojais ir valdybos nariais gali būti tik Lietuvos Respublikos piliečiai, jeigu jiems iki paskyrimo dienos nesukakę 65 metai.
+2. Lietuvos banko valdybos pirmininku, jo pavaduotojais ir valdybos nariais gali būti nepriekaištingos reputacijos Lietuvos Respublikos piliečiai, jeigu jiems iki paskyrimo dienos nesukakę 65 metai, turintys aukštąjį universitetinį išsilavinimą (ne žemesnį kaip magistro kvalifikacinio laipsnio ar jam prilygintą) ir ne mažesnę kaip 5 metų ekonominio, finansinio, audito, teisinio, vadybos ar viešojo administravimo darbo patirtį. Asmuo laikomas nepriekaištingos reputacijos, jeigu atitinka Lietuvos Respublikos valstybės tarnybos įstatyme įstaigos vadovams nustatytus nepriekaištingos reputacijos reikalavimus.
+Straipsnio dalies pakeitimai:
+[Nr. XV-936](../../pakeitimai/2026/XV-909.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08784
 
 3. Lietuvos banko valdybos pirmininkas, jo pavaduotojai ir valdybos nariai gali dalyvauti valdant tarptautines finansų institucijas, kurių narė yra Lietuvos Respublika ar Lietuvos bankas.
 
@@ -284,6 +286,10 @@ Straipsnio pakeitimai:
 
 4. Lietuvos banko valdybos pirmininkas sprendimą dėl atleidimo prieš terminą turi teisę per du mėnesius nuo sprendimo paskelbimo dienos arba nuo pranešimo apie jį gavimo dienos, arba, jei to nebuvo padaryta, nuo tos dienos, kurią ieškovas apie jį sužinojo, apskųsti Europos Sąjungos Teisingumo Teismui, motyvuodamas Sutarties dėl Europos Sąjungos veikimo ar kitos teisės normos, susijusios su minėtos sutarties taikymu, pažeidimu. Lietuvos banko valdybos pirmininko pavaduotojai ir valdybos nariai sprendimą dėl atleidimo prieš terminą turi teisę apskųsti Vilniaus apygardos teismui.
 
+5. Lietuvos bankas apie Lietuvos banko tarnautojo atleidimo šio straipsnio 1 dalyje nurodytais pagrindais priežastis paskelbia savo interneto svetainėje per 5 darbo dienas nuo Lietuvos banko valdybos pirmininko, jo pavaduotojų ar valdybos narių atleidimo dienos, išskyrus atvejus, kai per šį laikotarpį gaunamas rašytinis motyvuotas atleisto asmens prašymas priežasčių neskelbti.
+Papildyta straipsnio dalimi:
+[Nr. XV-936](../../pakeitimai/2026/XV-909.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08784
+
 Straipsnio pakeitimai:
 [Nr. IX-1998](../../pakeitimai/2004/IX-1998.md), 2004-02-05, Žin., 2004, Nr. 28-869 (2004-02-21)
 [Nr. X-569](../../pakeitimai/2006/X-569.md), 2006-04-25, Žin., 2006, Nr. 48-1699 (2006-04-29)
@@ -334,8 +340,29 @@ Straipsnio pakeitimai:
 
 2. Lietuvos banko valdybos pirmininkas, jo pavaduotojai ir valdybos nariai vienerius metus po to, kai nustoja eiti savo pareigas, privalo vengti viešųjų ir privačių interesų konflikto, kuris kiltų dėl jų naujos veiklos. Ketindami imtis tokios veiklos, kuri, jų manymu, galėtų kelti viešųjų ir privačių interesų konfliktą, prieš įsipareigodami jos imtis, jie raštu apie tai informuoja Lietuvos banko valdybą ir prašo jos nuomonės.
 
-3. Lietuvos banko valdybos pirmininkui, jo pavaduotojams ir valdybos nariams nustojus eiti pareigas išmokama išeitinė kompensacija. Ši kompensacija išmokama tiek vidutinių mėnesinių atlyginimų dydžio, kiek metų nepertraukiamai truko jų kadencija Lietuvos banke, bet ne daugiau kaip penkių vidutinių mėnesinių atlyginimų. Išeitinė kompensacija nemokama nustojus eiti pareigas dėl pripažinimo kaltu padarius sunkų nusižengimą.
+3. Lietuvos banko valdybos pirmininkas, jo pavaduotojai ir valdybos nariai, nustoję eiti pareigas Lietuvos banke, vienų metų veiklos pertraukos laikotarpiu negali teikti profesinių paslaugų sudarę darbo ar civilinę sutartį subjektui:
+
+1) dėl kurio veiklos per paskutinius 12 darbo Lietuvos banke mėnesių tiesiogiai rengė, svarstė ar priėmė su jo veiklos priežiūra ar kontrole susijusius sprendimus, įskaitant to subjekto patronuojančiąsias įmones, patronuojamąsias įmones arba įmones, kuriose subjektas dalyvauja (patronuojančioji įmonė, patronuojamoji įmonė, dalyvavimas suprantami taip, kaip apibrėžiami Lietuvos Respublikos įmonių, priklausančių finansų konglomeratui, papildomos priežiūros įstatyme);
+
+2) kuris teikia paslaugas bet kuriam iš šios dalies 1 punkte nurodytų subjektų pagal veiklos funkcijų perdavimo sutartis (angl. outsourcing), nebent šie subjektai nedalyvauja teikiant šias paslaugas šioje dalyje nurodytų Lietuvos banko valdybos pirmininko, jo pavaduotojų ir valdybos narių veiklos pertraukos laikotarpiu;
+
+3) kuris vykdo lobistinę veiklą ar atstovauja kitų asmenų interesams, siekdamas daryti įtaką Lietuvos banko sprendimų priėmimui ar jų įgyvendinimui klausimais, už kuriuos šioje dalyje nurodyti Lietuvos banko valdybos pirmininkas, jo pavaduotojai ir valdybos nariai, eidami pareigas Lietuvos banke, buvo atsakingi.
+
+Papildyta straipsnio dalimi:
+[Nr. XV-936](../../pakeitimai/2026/XV-909.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08784
+
+4. Lietuvos bankas, nustatęs galimą šio straipsnio 3 dalies pažeidimą, apie tai raštu informuoja asmenį ir subjektą, kuriam teikiamos profesinės paslaugos sudarius darbo ar civilinę sutartį, ir nustato terminą pažeidimui nutraukti arba paaiškinimams pateikti. Jeigu per nustatytą terminą pažeidimas nenutraukiamas arba pateikti paaiškinimai nepaneigia pažeidimo, Lietuvos bankas informaciją apie nustatytą pažeidimą paskelbia savo interneto svetainėje.
+Papildyta straipsnio dalimi:
+[Nr. XV-936](../../pakeitimai/2026/XV-909.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08784
+
+5. Lietuvos banko valdybos pirmininkui, jo pavaduotojams ir valdybos nariams, ėjusiems narių, pakaitinių narių pareigas Europos Centrinio Banko valdančiojoje taryboje ir (ar) priežiūros valdyboje, taip pat taikomi Europos Centrinio Banko aukšto lygio tarnautojų elgesio kodekse išdėstyti veiklos apribojimai.
+Papildyta straipsnio dalimi:
+[Nr. XV-936](../../pakeitimai/2026/XV-909.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08784
+
+6. Lietuvos banko valdybos pirmininkui, jo pavaduotojams ir valdybos nariams nustojus eiti pareigas išmokama išeitinė kompensacija. Ši kompensacija išmokama tiek vidutinių mėnesinių atlyginimų dydžio, kiek metų nepertraukiamai truko jų kadencija Lietuvos banke, bet ne daugiau kaip penkių vidutinių mėnesinių atlyginimų. Išeitinė kompensacija nemokama nustojus eiti pareigas dėl pripažinimo kaltu padarius sunkų nusižengimą.
 Pastaba. 3 dalis taikoma įstatymo Nr. XI-1319 įsigaliojimo dieną ir po to pradedančiam eiti pareigas Lietuvos banko valdybos pirmininkui ir po šio įstatymo įsigaliojimo paskirtiems Lietuvos banko valdybos pirmininko pavaduotojams ir valdybos nariams.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-936](../../pakeitimai/2026/XV-909.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08784
 
 Straipsnio pakeitimai:
 [Nr. IX-1998](../../pakeitimai/2004/IX-1998.md), 2004-02-05, Žin., 2004, Nr. 28-869 (2004-02-21)
@@ -391,7 +418,9 @@ Papildyta straipsniu:
 
 2. Lietuvos banko tarnautojams taikomi darbo santykius reglamentuojantys įstatymai.
 
-3. Lietuvos banko tarnautojai gali dirbti tik šiame banke. Lietuvos banko valdybos sutikimu galima dirbti ir kitur.
+3. Lietuvos banko tarnautojai, Lietuvos banko valdybos nustatyta tvarka ir sąlygomis gavę leidimą, gali dirbti, eiti pareigas ne Lietuvos banke ir gauti už tai darbo užmokestį ar atlygį, užsiimti kita veikla ir gauti už ją pajamas, jeigu tai nesukelia viešųjų ir privačių interesų konflikto, nesudaro prielaidų tarnybą Lietuvos banke panaudoti privačiais interesais, nekenkia Lietuvos banko reputacijai ir (arba) Lietuvos banko tarnautojo reputacijai ir netrukdo Lietuvos banke atlikti pareigybės aprašyme nustatytų funkcijų, taip pat kai tai nėra darbas, pareigos, veikla tose įmonėse, įstaigose, organizacijose, dėl kurių Lietuvos banko tarnautojas turi valdinius įgaliojimus arba dalyvauja rengiant, svarstant ar priimant sprendimus.
+Straipsnio dalies pakeitimai:
+[Nr. XV-936](../../pakeitimai/2026/XV-909.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08784
 
 4. Lietuvos banko valdyba turi teisę Lietuvos banko tarnautojo prašymu ar savo iniciatyva Lietuvos banko tarnautojo sutikimu laikinai deleguoti tarnautoją darbui į Europos Sąjungos, tarptautines, kitos valstybės institucijas ir organus, nenutraukiant su juo darbo sutarties ir nesustabdant tarnybos Lietuvos banke stažo skaičiavimo, nekeičiant arba darbo sutarties šalims pakeičiant darbo sutartimi nustatytas darbo apmokėjimo sąlygas. Lietuvos banko tarnautojas paties prašymu ir Lietuvos banko valdybos sutikimu gali vykti tam tikram laikui dirbti į šioje dalyje išvardytas institucijas ir organus, suteikus nemokamų atostogų ir nesustabdžius tarnybos Lietuvos banke stažo skaičiavimo.
 
@@ -410,6 +439,49 @@ Straipsnio pakeitimai:
 
 Įstatymas papildytas straipsniu:
 [Nr. IX-1998](../../pakeitimai/2004/IX-1998.md), 2004-02-05, Žin., 2004, Nr. 28-869 (2004-02-21)
+
+182 straipsnis. Lietuvos banko tarnautojų veiklos apribojimai pasibaigus tarnybai Lietuvos banke
+
+1. Lietuvos banko tarnautojai, išskyrus nurodytus šio įstatymo 16 straipsnyje, kurie dirbdami, eidami pareigas Lietuvos banke dalyvavo Lietuvos bankui vykdant finansų rinkos dalyvių priežiūros ar kontrolės funkcijas, nustoję dirbti, eiti pareigas Lietuvos banke, veiklos pertraukos laikotarpiu, numatytu šio straipsnio 2 arba 3 dalyje, privalo Lietuvos bankui raštu pranešti apie savo ketinimą užsiimti bet kokia profesine veikla, kuri galėtų kelti viešųjų ir privačių interesų konfliktą, ir prašyti Lietuvos banko nuomonės. Lietuvos bankas nuomonę pateikia ne vėliau kaip per 20 darbo dienų nuo visos prašymui nagrinėti būtinos informacijos gavimo dienos.
+
+2. Lietuvos banko tarnautojai, išskyrus šio įstatymo 16 straipsnyje nurodytus Lietuvos banko tarnautojus, nustoję Lietuvos banke eiti kolegialaus Lietuvos banko valdybos sudaromo organo, atliekančio šio įstatymo 11 straipsnio 1 dalies 13 ir 18 punktuose nurodytas funkcijas, nario arba pakaitinio nario pareigas, vienų metų veiklos pertraukos laikotarpiu negali teikti profesinių paslaugų sudarę darbo ar civilinę sutartį subjektui:
+
+1) dėl kurio per paskutinius 12 darbo Lietuvos banke mėnesių tiesiogiai rengė, svarstė ar priėmė su jo veiklos priežiūra ar kontrole susijusius sprendimus, įskaitant to subjekto tiesiogines ar netiesiogines patronuojančiąsias įmones, patronuojamąsias įmones arba įmones, kuriose subjektas dalyvauja (dalyvavimas suprantamas taip, kaip apibrėžiamas Įmonių, priklausančių finansų konglomeratui, papildomos priežiūros įstatyme);
+
+2) kuris teikia paslaugas bet kuriam iš šios dalies 1 punkte nurodytų subjektų pagal veiklos funkcijų perdavimo sutartis, nebent šie subjektai nedalyvauja teikiant šias paslaugas šioje dalyje nurodytų Lietuvos banko tarnautojų veiklos pertraukos laikotarpiu;
+
+3) kuris vykdo lobistinę veiklą ar atstovauja kitų asmenų interesams, siekdamas daryti įtaką Lietuvos banko sprendimų priėmimui ar jų įgyvendinimui klausimais, už kuriuos šioje dalyje nurodyti Lietuvos banko tarnautojai, eidami savo pareigas Lietuvos banke, buvo atsakingi.
+
+3. Kiti, negu nurodyti šio straipsnio 2 dalyje ir šio įstatymo 16 straipsnyje, Lietuvos banko tarnautojai, kurie dirbdami Lietuvos banke dalyvavo rengiant, svarstant ar priimant su finansų rinkos dalyvių veiklos priežiūra ar kontrole susijusius sprendimus, nustoję dirbti Lietuvos banke, 6 mėnesių veiklos pertraukos laikotarpiu negali teikti profesinių paslaugų sudarę darbo ar civilinę sutartį subjektui:
+
+1) dėl kurio per paskutinius 6 darbo Lietuvos banke mėnesius tiesiogiai rengė, svarstė ar priėmė su jo veiklos priežiūra ar kontrole susijusius sprendimus, įskaitant tų subjektų tiesiogines ar netiesiogines patronuojančiąsias įmones, patronuojamąsias įmones arba įmones, kuriose subjektas dalyvauja (dalyvavimas apibrėžiamas Įmonių, priklausančių finansų konglomeratui, papildomos priežiūros įstatyme);
+
+2) kuris teikia paslaugas bet kuriam iš šios dalies 1 punkte nurodytų subjektų pagal veiklos funkcijų perdavimo sutartis, nebent šie subjektai nedalyvauja teikiant šias paslaugas šioje dalyje nurodytų Lietuvos banko tarnautojų veiklos pertraukos laikotarpiu;
+
+3) kuris vykdo lobistinę veiklą ar atstovauja kitų asmenų interesams, siekdamas daryti įtaką Lietuvos banko sprendimų priėmimui ar jų įgyvendinimui klausimais, už kuriuos šioje dalyje nurodyti Lietuvos banko tarnautojai, dirbdami Lietuvos banke, buvo atsakingi.
+
+4. Lietuvos bankas, nustatęs galimą šio straipsnio 2 ir 3 dalių pažeidimą, apie tai raštu informuoja asmenį ir subjektą, kuriam teikiamos profesinės paslaugos sudarius darbo ar civilinę sutartį, ir nustato terminą pažeidimui nutraukti arba paaiškinimams pateikti. Jeigu per nustatytą terminą pažeidimas nenutraukiamas arba pateikti paaiškinimai nepaneigia pažeidimo, Lietuvos bankas informaciją apie nustatytą pažeidimą paskelbia savo interneto svetainėje.
+
+5. Kitiems, negu nurodyti šio įstatymo 16 straipsnyje, Lietuvos banko tarnautojams, ėjusiems narių, pakaitinių narių pareigas Europos Centrinio Banko valdančiojoje taryboje ir (ar) priežiūros valdyboje, taip pat taikomi Europos Centrinio Banko aukšto lygio tarnautojų elgesio kodekse išdėstyti veiklos apribojimai.
+
+Papildyta straipsniu:
+[Nr. XV-936](../../pakeitimai/2026/XV-909.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08784
+
+183 straipsnis. Lietuvos banko tarnautojų veiklos apribojimų pasibaigus tarnybai Lietuvos banke išimtys
+
+Asmens, išskyrus šio įstatymo 16 straipsnyje nurodytus Lietuvos banko tarnautojus, nustojusio dirbti, eiti pareigas Lietuvos banke, prašymu Lietuvos banko valdybos nustatyta tvarka ir sąlygomis, atsižvelgiant į šio asmens prašyme nurodytas aplinkybes, Lietuvos banko surinktus dokumentus ir informaciją apie asmens Lietuvos banke vykdytas darbo funkcijas, eitų pareigų pobūdį, įskaitant atsakomybės priimant sprendimus mastą, tam asmeniui gali būti taikomas trumpesnis, negu nustatyta šio įstatymo 182 straipsnyje, veiklos pertraukos laikotarpis, bet ne trumpesnis negu 3 mėnesiai, jeigu šio įstatymo 182 straipsnyje nurodytais veiklos pertraukos laikotarpiais būtų neproporcingai ribojama asmens, buvusio Lietuvos banko tarnautoju, teisė dirbti, eiti pareigas pasibaigus tarnybai Lietuvos banke ir toks išimties taikymas neprieštarauja Lietuvos banko interesams.
+
+Papildyta straipsniu:
+[Nr. XV-936](../../pakeitimai/2026/XV-909.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08784
+
+184 straipsnis. Lietuvos banko tarnautojų teisė į kompensaciją pasibaigus tarnybai Lietuvos banke
+
+1. Kitiems, negu nurodyti šio įstatymo 16 straipsnyje, Lietuvos banko tarnautojams, nustojusiems dirbti Lietuvos banke, veiklos pertraukos laikotarpiu Lietuvos banko nustatyta tvarka ir sąlygomis mokama kompensacija, kurios mokėjimas atitinka teisingumo, sąžiningumo, proporcingumo ir minimalios garantijos principus.
+
+2. Kompensacija nemokama, jeigu darbo sutartis su Lietuvos banku nutraukiama Lietuvos banko tarnautojui padarius šiurkštų darbo pareigų pažeidimą arba per paskutinius 12 mėnesių padarius antrą tokį patį darbo pareigų pažeidimą, taip pat jeigu Lietuvos banko tarnautojas buvo atleistas iš Lietuvos banko dėl to, kad įsiteisėjo teismo sprendimas ar nuosprendis, kuriuo tarnautojui paskiriama bausmė, dėl kurios jis nebegali eiti savo pareigų.
+
+Papildyta straipsniu:
+[Nr. XV-936](../../pakeitimai/2026/XV-909.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08784
 
 19 straipsnis. Pareiga saugoti paslaptis
 
@@ -850,9 +922,15 @@ Straipsnio pakeitimai:
 
 5) kai patikrinimas atliekamas pagal šios dalies 3 ar 4 punkto nuostatas, susipažinti su juridinio asmens vadovų ir darbuotojų užrašais, kopijuoti juos bei kompiuteriuose ir bet kokiose laikmenose esančią informaciją;
 
-6) laikinai paimti tikrinamų juridinių asmenų dokumentus, kurie gali būti naudojami kaip pažeidimo įrodymai;
+6) laikinai paimti tikrinamų juridinių asmenų dokumentus, daiktus ir informacijos laikmenas, kurie gali būti naudojami kaip pažeidimo įrodymai;
+Straipsnio punkto pakeitimai:
+[Nr. XV-936](../../pakeitimai/2026/XV-909.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08784
 
 7) įtardami teisės akto pažeidimo padarymą, užantspauduoti juridinio asmens naudojamas patalpas, kuriose laikomi dokumentai (neatsižvelgdami į tai, kokioje laikmenoje jie saugomi), tokiam laikotarpiui ir tokiu mastu, koks būtinas patikrinimui atlikti, tačiau ne ilgiau negu 3 darbo dienoms;
+
+71) užantspauduoti dokumentus, juridinio asmens darbuotojų užrašus ir informacijos laikmenas tokiam laikotarpiui ir tokiu mastu, koks būtinas patikrinimui atlikti;
+Papildyta straipsnio punktu:
+[Nr. XV-936](../../pakeitimai/2026/XV-909.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08784
 
 8) patikrinimo metu naudoti technines priemones ir jomis fiksuoti faktines aplinkybes;
 
@@ -866,7 +944,9 @@ Straipsnio pakeitimai:
 
 6. Lietuvos bankas, pradėjęs patikrinimą ir turėdamas pagrindą įtarti finansų rinką reglamentuojančių teisės aktų pažeidimus arba finansų rinkos dalyvių veiklos trūkumus ir jeigu kyla grėsmė finansų sistemos stabilumui ar kitiems viešiesiems interesams, turi teisę įpareigoti nutraukti įtariamą neteisėtą veiklą, iki bus atliktas patikrinimas ir priimtas Lietuvos banko sprendimas dėl įtariamo pažeidimo.
 
-7. Veiksmai, nurodyti šio straipsnio 5 dalies 4, 5, 7 ir 9 punktuose ir 6 dalyje, gali būti atliekami tik turint teismo leidimą.
+7. Veiksmai, nurodyti šio straipsnio 5 dalies 4, 5, 6 (tik dėl daiktų ir informacijos laikmenų), 7, 9 punktuose ir 6 dalyje, gali būti atliekami tik turint teismo leidimą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-936](../../pakeitimai/2026/XV-909.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08784
 
 8. Jeigu Lietuvos bankas priima sprendimą dėl veiksmų, kuriems atlikti reikalingas teismo leidimas, prašymas leisti atlikti šiuos veiksmus pateikiamas pirmosios instancijos administraciniam teismui. Prašyme turi būti nurodyta juridinio asmens pavadinimas, įtariamų finansų rinką reglamentuojančių teisės aktų pažeidimų pobūdis ir numatomi patikrinimo veiksmai. Prie prašymo turi būti pridėti įrodymai, kuriais patvirtinami įtariami pažeidimai, finansų rinkos dalyvių veiklos trūkumai arba grėsmė finansų sistemos stabilumui ar kitiems viešiesiems interesams. Prašymą išduoti teismo leidimą rašytinio proceso tvarka nagrinėja pirmosios instancijos administracinis teismas. Prašymas turi būti išnagrinėtas ir nutartis priimta ne vėliau kaip per 72 valandas nuo prašymo pateikimo momento. Lietuvos bankas, nesutinkantis su pirmosios instancijos administracinio teismo teisėjo sprendimu atmesti prašymą, turi teisę per 7 dienas apskųsti teismo nutartį Lietuvos vyriausiajam administraciniam teismui. Lietuvos vyriausiasis administracinis teismas turi išnagrinėti skundą dėl pirmosios instancijos administracinio teismo teisėjo nutarties ne vėliau kaip per 7 dienas. Lietuvos banko atstovai turi teisę dalyvauti nagrinėjant skundą, kai skundas nagrinėjamas žodinio proceso tvarka. Teismai, nagrinėdami prašymus ir skundus dėl teismo leidimo išdavimo, privalo užtikrinti pateiktos informacijos ir planuojamų veiksmų slaptumą.
 Straipsnio dalies pakeitimai:
@@ -1203,9 +1283,10 @@ Straipsnio numeracijos pakeitimas:
 
 2. Jeigu yra motyvuotas asmens prašymas, Lietuvos bankas turi teisę baudos ar jos dalies mokėjimą išdėstyti per laikotarpį iki 2 metų, jeigu asmuo negali laiku sumokėti baudos dėl objektyvių priežasčių.
 
-3. Lietuvos banko sprendimas dėl baudos skyrimo ir (arba) kitų išieškotinų sumų yra vykdomasis dokumentas, vykdomas Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka. Lietuvos banko sprendimas gali būti pateikiamas vykdyti ne vėliau kaip per 3 metus nuo jo priėmimo dienos ar, jeigu Lietuvos banko sprendimas buvo apskųstas, teismo sprendimo įsiteisėjimo dienos. Kai baudos sumokėjimas buvo išdėstytas šio straipsnio 2 dalyje nustatyta tvarka, Lietuvos banko sprendimas gali būti pateikiamas vykdyti per 3 metus nuo išdėstymo termino pabaigos.
+3. Lietuvos banko sprendimas dėl baudos skyrimo yra vykdomasis dokumentas, vykdomas Lietuvos Respublikos mokesčių administravimo įstatyme ir Lietuvos Respublikos civilinio proceso kodekse nustatyta tvarka. Lietuvos banko sprendimas dėl kitų išieškotinų sumų yra vykdomasis dokumentas, vykdomas Civilinio proceso kodekse nustatyta tvarka. Lietuvos banko sprendimas dėl kitų išieškotinų sumų gali būti pateikiamas vykdyti ne vėliau kaip per 3 metus nuo jo priėmimo dienos.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2721](../../pakeitimai/2024/XIV-2717.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11244
+[Nr. XV-909](../../pakeitimai/2026/XV-909.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08240
 
 Papildyta straipsniu:
 [Nr. XIII-1231](../../pakeitimai/2018/XIII-1231.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09837
@@ -1474,12 +1555,11 @@ Straipsnio pakeitimai:
 
 51 straipsnis. Lietuvos banko metinė ataskaita
 
-Lietuvos bankas skelbia ir leidžia atskiru leidiniu metinę ataskaitą, kurioje pateikia informaciją apie pagrindinius pinigų politikos uždavinius ir jų vykdymą, pinigų politikos operacijas, veiklą vykdant finansų rinkos priežiūrą, makroprudencinę politiką ir kitas įstatymų numatytas funkcijas bei apie šalies makroekonominę padėtį – pokyčių šalies ekonomikoje ir finansų rinkose analizę, taip pat apie banko finansinę būklę ir veiklos rezultatus.
-Straipsnio pakeitimai:
-[Nr. XI-1666](../../pakeitimai/2011/XI-1666.md), 2011-11-17, Žin., 2011, Nr. 145-6812 (2011-12-01)
+Lietuvos bankas skelbia ir leidžia atskiru leidiniu metinę ataskaitą, kurioje pateikia informaciją apie pagrindinius pinigų politikos uždavinius ir jų vykdymą, pinigų politikos operacijas, tikslus ir veiklą vykdant finansų rinkos priežiūrą, makroprudencinę politiką ir kitas įstatymų numatytas funkcijas bei apie šalies makroekonominę padėtį – pokyčių šalies ekonomikoje ir finansų rinkose analizę, taip pat apie banko finansinę būklę ir veiklos rezultatus.
 
 Straipsnio pakeitimai:
 [Nr. XII-1097](../../pakeitimai/2014/XII-1046--2014-09-24.md), 2014-09-18, paskelbta TAR 2014-09-23, i. k. 2014-12712
+[Nr. XV-936](../../pakeitimai/2026/XV-909.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08784
 
 52 straipsnis. Lietuvos banko valdybos pirmininko pranešimai apie pagrindinio tikslo įgyvendinimą
 
@@ -1925,9 +2005,10 @@ Punkto pakeitimai:
 
 11. 2011 m. gruodžio 22 d. Europos sisteminės rizikos valdybos rekomendacija ESRV/2011/3 dėl nacionalinių institucijų įgaliojimų makrolygio rizikos ribojimo srityje.
 
-12. 2013 m. birželio 26 d. Europos Parlamento ir Tarybos direktyva 2013/36/ES dėl galimybės verstis kredito įstaigų veikla ir dėl riziką ribojančios kredito įstaigų ir investicinių įmonių priežiūros, kuria iš dalies keičiama Direktyva 2002/87/EB ir panaikinamos direktyvos 2006/48/EB bei 2006/49/EB, su paskutiniais pakeitimais, padarytais 2023 m. gegužės 31 d. Europos Parlamento ir Tarybos reglamentu (ES) 2023/1114.
+12. 2013 m. birželio 26 d. Europos Parlamento ir Tarybos direktyva 2013/36/ES dėl galimybės verstis kredito įstaigų veikla ir dėl riziką ribojančios kredito įstaigų priežiūros, kuria iš dalies keičiama Direktyva 2002/87/EB ir panaikinamos direktyvos 2006/48/EB bei 2006/49/EB, su paskutiniais pakeitimais, padarytais 2024 m. gegužės 31 d. Europos Parlamento ir Tarybos direktyva (ES) 2024/1619.
 Punkto pakeitimai:
 [Nr. XIV-2880](../../pakeitimai/2024/XIV-2880.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13490
+[Nr. XV-936](../../pakeitimai/2026/XV-909.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08784
 
 13. 2014 m. gegužės 15 d. Europos Parlamento ir Tarybos direktyva 2014/59/ES, kuria nustatoma kredito įstaigų ir investicinių įmonių gaivinimo ir pertvarkymo sistema ir iš dalies keičiamos Tarybos direktyva 82/891/EEB, direktyvos 2001/24/EB, 2002/47/EB, 2004/25/EB, 2005/56/EB, 2007/36/EB, 2011/35/ES, 2012/30/ES bei 2013/36/ES ir Europos Parlamento ir Tarybos reglamentai (ES) Nr. 1093/2010 bei (ES) Nr. 648/2012, su paskutiniais pakeitimais, padarytais 2019 m. gegužės 20 d. Europos Parlamento ir Tarybos direktyva (ES) 2019/879.
 
@@ -2371,3 +2452,13 @@ Lietuvos Respublikos Lietuvos banko įstatymo Nr. I-678 8, 11, 42, 43, 46 straip
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-845](../../pakeitimai/2026/XV-845.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06954
 Lietuvos Respublikos Lietuvos banko įstatymo Nr. I-678 42, 43-3, 47-4 straipsnių ir 3 priedo pakeitimo įstatymas
+
+44.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-909](../../pakeitimai/2026/XV-909.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08240
+Lietuvos Respublikos Lietuvos banko įstatymo Nr. I-678 43-7 straipsnio pakeitimo įstatymas
+
+45.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-936](../../pakeitimai/2026/XV-909.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08784
+Lietuvos Respublikos Lietuvos banko įstatymo Nr. I-678 10, 12, 16, 18, 42-1, 51 straipsnių, 3 priedo pakeitimo ir Įstatymo papildymo 18-2, 18-3, 18-4 straipsniais įstatymas
