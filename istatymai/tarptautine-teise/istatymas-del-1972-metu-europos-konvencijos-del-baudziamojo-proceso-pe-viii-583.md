@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: Žin. 1998, Nr. 10-238, i. k. 0971010ISTAVIII-583
+
 LIETUVOS RESPUBLIKOS
 ĮSTATYMAS DĖL 1972 METŲ EUROPOS KONVENCIJOS DĖL BAUDŽIAMOJO PROCESO PERDAVIMO RATIFIKAVIMO
 Į S T A T Y M A S
@@ -13,9 +15,22 @@ Lietuvos Respublikos Seimas, vadovaudamasis Lietuvos Respublikos Konstitucijos 6
 
 Lietuvos Respublikos Seimas pareiškia, kad:
 
-1) vadovaudamasi Konvencijos 18 straipsnio 2 dalimi, Lietuvos Respublika pasilieka teisę reikalauti, jog prie jai pateikiamų prašymų ir su jais susijusių dokumentų, kurie surašyti ne anglų, vokiečių, rusų arba lietuvių kalbomis, būtų pridedami jų vertimai bent į vieną iš šių kalbų;
+1) vadovaudamasi Konvencijos 13 straipsnio 3 dalimi, Lietuvos Respublika nustato šią prašymų perdavimo tvarką:
 
-2) vadovaujantis Konvencijos II priedo antrąja dalimi, Konvencijoje vartojamas terminas „išeivis“ turėtų būti suprantamas kaip asmuo, kuris yra procesą perduodančiosios arba procesą perimančiosios valstybės pilietis pagal tų valstybių įstatymus.
+a) kai Lietuvos Respublika yra prašymą pateikianti valstybė:
+
+i) ikiteisminio tyrimo stadijoje prašymus siunčia Lietuvos Respublikos generalinė prokuratūra;
+
+ii) teisminio nagrinėjimo stadijoje prašymus siunčia Lietuvos Respublikos teisingumo ministerija;
+
+b) kai Lietuvos Respublika yra valstybė, kuriai adresuojamas prašymas, visi prašymai pateikiami Generalinei prokuratūrai;
+
+2) vadovaudamasi Konvencijos 18 straipsnio 2 dalimi, Lietuvos Respublika pasilieka teisę reikalauti, jog prie jai pateikiamų prašymų ir su jais susijusių dokumentų, kurie surašyti ne anglų arba lietuvių kalbomis, būtų pridedami jų vertimai bent į vieną iš šių kalbų;
+
+3) vadovaujantis Konvencijos II priedo antrąja dalimi, Konvencijoje vartojamas terminas „išeivis“ turėtų būti suprantamas kaip asmuo, kuris yra procesą perduodančiosios arba procesą perimančiosios valstybės pilietis pagal tų valstybių įstatymus.
+
+Straipsnio pakeitimai:
+[Nr. XV-875](../../pakeitimai/2026/XV-875.md), 2026-05-07, paskelbta TAR 2026-05-12, i. k. 2026-07968
 
 3 straipsnis. Lietuvos Respublikos išlygos
 
@@ -31,3 +46,10 @@ Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTAS                                                         ALGIRDAS BRAZAUSKAS
 ______________
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-875](../../pakeitimai/2026/XV-875.md), 2026-05-07, paskelbta TAR 2026-05-12, i. k. 2026-07968
+Lietuvos Respublikos įstatymo „Dėl 1972 metų Europos konvencijos dėl baudžiamojo proceso perdavimo ratifikavimo“ Nr. VIII-583 2 straipsnio pakeitimo įstatymas
