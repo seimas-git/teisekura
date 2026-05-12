@@ -1206,7 +1206,9 @@ Papildyta straipsnio punktu:
 
 17. Valstybinės energetikos reguliavimo tarybos sprendimas dėl sankcijos skyrimo įsigalioja po 30 kalendorinių dienų nuo jo priėmimo dienos, jeigu per šį laiką Administracinių bylų teisenos įstatymo nustatyta tvarka sprendimas neapskundžiamas teismui. Jeigu Valstybinė energetikos reguliavimo taryba sprendimu ne tik skiria sankciją, bet ir nustato įpareigojimus, Valstybinės energetikos reguliavimo tarybos sprendimo dalis dėl įpareigojimų nustatymo įsigalioja sprendimo priėmimo dieną, jeigu sprendime nenustatyta vėlesnė jos įsigaliojimo data. Valstybinės energetikos reguliavimo tarybos sprendimo dėl įpareigojimų nustatymo apskundimas teismui įpareigojimų vykdymo nesustabdo, jeigu teismas nenusprendžia kitaip.
 
-18. Valstybinės energetikos reguliavimo tarybos sprendimas dėl baudos skyrimo yra vykdytinas ir vykdomasis dokumentas.
+18. Valstybinės energetikos reguliavimo tarybos sprendimas dėl baudos skyrimo yra vykdomasis dokumentas, vykdomas Lietuvos Respublikos mokesčių administravimo įstatyme ir Civilinio proceso kodekse nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-918](../../pakeitimai/2026/XV-918.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08252
 
 19. Valstybinės energetikos reguliavimo tarybos sprendimo dėl sankcijos skyrimo ir įpareigojimų nustatymo nuorašas asmeniui išsiunčiamas ne vėliau kaip per 3 darbo dienas nuo jo priėmimo.
 
@@ -1341,3 +1343,8 @@ Lietuvos Respublikos geriamojo vandens tiekimo ir nuotekų tvarkymo įstatymo Nr
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2872](../../pakeitimai/2024/XIV-2872.md), 2024-06-27, paskelbta TAR 2024-07-05, i. k. 2024-12658
 Lietuvos Respublikos geriamojo vandens tiekimo ir nuotekų tvarkymo įstatymo Nr. X-764 9, 15, 33 ir 39 straipsnių pakeitimo įstatymas
+
+17.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-918](../../pakeitimai/2026/XV-918.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08252
+Lietuvos Respublikos geriamojo vandens tiekimo ir nuotekų tvarkymo įstatymo Nr. X-764 39 straipsnio pakeitimo įstatymas
