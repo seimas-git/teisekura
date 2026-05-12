@@ -312,7 +312,9 @@ STRATEGINIO VALDYMO SISTEMOS VALDYSENA
 
 4. Pažangos stebėseną įgyvendinant Valstybės pažangos strategiją koordinuoja Lietuvos Respublikos Vyriausybės kanceliarija, konsultuodamasi su atitinkamu Seimo komitetu. Pažangos stebėsena ir vertinimas atliekami Valstybės pažangos strategijoje nustatyta tvarka.
 
-5. Atsiskaitymas už pasiektą pažangą atliekamas Valstybės pažangos strategijoje nustatyta tvarka. Pasiekta pažanga kartą per metus svarstoma Valstybės pažangos taryboje kartu su pažanga, pasiekta įgyvendinant Nacionalinį pažangos planą.
+5. Atsiskaitymas už pasiektą pažangą atliekamas Valstybės pažangos strategijoje nustatyta tvarka. Pasiekta pažanga kiekvienais metais svarstoma Lietuvos Respublikos Seimui teikiant pagrindinių rezultatų valstybės veiklos srityse ataskaitą, o kas ketverius metus – Lietuvos Respublikos Seime svarstant Valstybės pažangos strategijos ataskaitą kartu su pažanga, pasiekta įgyvendinant Nacionalinį pažangos planą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-878](../../pakeitimai/2026/XV-878.md), 2026-05-07, paskelbta TAR 2026-05-12, i. k. 2026-07971
 
 6. Valstybės pažangos strategiją sudaro:
 
@@ -483,3 +485,8 @@ Lietuvos Respublikos strateginio valdymo įstatymo Nr. XIII-3096 22 straipsnio p
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2255](../../pakeitimai/2023/XIV-2255.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22986
 Lietuvos Respublikos strateginio valdymo įstatymo Nr. XIII-3096 3 straipsnio pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-878](../../pakeitimai/2026/XV-878.md), 2026-05-07, paskelbta TAR 2026-05-12, i. k. 2026-07971
+Lietuvos Respublikos strateginio valdymo įstatymo Nr. XIII-3096 14 straipsnio pakeitimo įstatymas
