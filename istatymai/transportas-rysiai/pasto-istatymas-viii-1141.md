@@ -580,13 +580,16 @@ Pažeidimo nagrinėjimo procesas inicijuojamas, apie pažeidimo nagrinėjimą pa
 
 25 straipsnis. Ekonominės sankcijos ir įspėjimas
 
-1. Pašto paslaugos teikėjui, kuris nesilaikė ar nesilaiko Reglamento (ES) 2018/644, šio įstatymo, Ryšių reguliavimo tarnybos tarybos tvirtinamų pašto paslaugos teikimo taisyklių ar kitų šio įstatymo įgyvendinamųjų teisės aktų reikalavimų, Ryšių reguliavimo tarnyba skiria, išskyrus šio straipsnio 4 dalyje nurodytą atvejį, baudą iki 3 procentų bendrųjų metinių pajamų iš pašto paslaugos teikimo veiklos, o jeigu tokios veiklos mastą apskaičiuoti sunku arba neįmanoma, – iki 100 000 eurų.
+1. Pašto paslaugos teikėjui, kuris nesilaikė ar nesilaiko Reglamento (ES) 2018/644, šio įstatymo, Ryšių reguliavimo tarnybos tarybos tvirtinamų pašto paslaugos teikimo taisyklių ar kitų šio įstatymo įgyvendinamųjų teisės aktų reikalavimų, Ryšių reguliavimo tarnyba skiria, išskyrus šio straipsnio 4 dalyje nurodytą atvejį, ekonominę piniginę sankciją iki 3 procentų bendrųjų metinių pajamų iš pašto paslaugos teikimo veiklos, o jeigu tokios veiklos mastą apskaičiuoti sunku arba neįmanoma, – iki 100 000 eurų.
 
-2. Pašto paslaugos teikėjui, per metus nuo ekonominės sankcijos paskyrimo dienos padariusiam tą patį šio straipsnio 1 dalyje numatytą pažeidimą, Ryšių reguliavimo tarnyba skiria, išskyrus šio straipsnio 4 dalyje nurodytą atvejį, baudą iki 5 procentų bendrųjų metinių pajamų iš pašto paslaugos teikimo veiklos, o jeigu tokios veiklos mastą apskaičiuoti sunku arba neįmanoma, – iki 150 000 eurų.
+2. Pašto paslaugos teikėjui, per metus nuo ekonominės piniginės sankcijos paskyrimo dienos padariusiam tą patį šio straipsnio 1 dalyje numatytą pažeidimą, Ryšių reguliavimo tarnyba skiria, išskyrus šio straipsnio 4 dalyje nurodytą atvejį, ekonominę piniginę sankciją iki 5 procentų bendrųjų metinių pajamų iš pašto paslaugos teikimo veiklos, o jeigu tokios veiklos mastą apskaičiuoti sunku arba neįmanoma, – iki 150 000 eurų.
 
 3. Už šiurkštų ar sistemingą šio straipsnio 1 dalyje numatytą pažeidimą Ryšių reguliavimo tarnyba taip pat turi teisę uždrausti teikti pašto paslaugą iki vienų metų. Šiurkščiu pažeidimu laikomas šio straipsnio 1 dalyje numatytas pažeidimas, dėl kurio kiti pašto paslaugos teikėjai patyrė didelių finansinių nuostolių ar pašto paslaugos teikimo apribojimų. Sistemingu pažeidimu laikomas šio straipsnio 1 dalyje numatytas tas pats pažeidimas, padarytas tris ar daugiau kartų per vienus metus.
 
-4. Jeigu pažeidimo nagrinėjimo metu Ryšių reguliavimo tarnyba nustato, kad pašto paslaugos teikėjo padarytas šio straipsnio 1 dalyje numatytas pažeidimas yra mažareikšmis, tai yra pašto paslaugos teikėjas nepadarė esminės žalos naudotojų ar kitų pašto paslaugos teikėjų interesams, nutraukė pažeidimą, pašalino pažeidimo padarinius, o teisės aktų reikalavimų laikymasis, atsižvelgiant į pažeidimo faktines aplinkybes ir vadovaujantis teisingumo bei protingumo principais, gali būti užtikrintas ne skiriant ekonominę sankciją, o kitais būdais ir (ar) priemonėmis, Ryšių reguliavimo tarnyba skiria pašto paslaugos teikėjui įspėjimą.
+4. Jeigu pažeidimo nagrinėjimo metu Ryšių reguliavimo tarnyba nustato, kad pašto paslaugos teikėjo padarytas šio straipsnio 1 dalyje numatytas pažeidimas yra mažareikšmis, tai yra pašto paslaugos teikėjas nepadarė esminės žalos naudotojų ar kitų pašto paslaugos teikėjų interesams, nutraukė pažeidimą, pašalino pažeidimo padarinius, o teisės aktų reikalavimų laikymasis, atsižvelgiant į pažeidimo faktines aplinkybes ir vadovaujantis teisingumo bei protingumo principais, gali būti užtikrintas ne skiriant ekonominę piniginę sankciją, o kitais būdais ir (ar) priemonėmis, Ryšių reguliavimo tarnyba skiria pašto paslaugos teikėjui įspėjimą.
+
+Straipsnio pakeitimai:
+[Nr. XV-911](../../pakeitimai/2026/XV-911.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08243
 
 26 straipsnis. Ekonominių sankcijų dydžio nustatymas
 
@@ -604,9 +607,13 @@ Pažeidimo nagrinėjimo procesas inicijuojamas, apie pažeidimo nagrinėjimą pa
 
 6) kiekvieno pašto paslaugos teikėjo įtaką pažeidimo padarymui, kai pažeidimą padaro keli pašto paslaugos teikėjai.
 
-2. Konkretus ekonominės sankcijos dydis nustatomas pagal šio įstatymo 25 straipsnio 1 ir 2 dalyse nustatytus ekonominės sankcijos dydžius, įvertinus aplinkybes, nurodytas šio straipsnio 1 dalyje. Kai taikoma poveikio priemonė yra bauda, konkretus skiriamos baudos dydis nustatomas pirmiausia apskaičiuojant bazinį baudos dydį, kuris lygus 50 procentų šio įstatymo 25 straipsnyje nurodytos maksimalios už pažeidimą galimos skirti baudos dydžio. Jeigu yra nustatoma vien tik atsakomybę lengvinančių aplinkybių, bazinis baudos dydis mažinamas, o jeigu yra nustatoma vien tik atsakomybę sunkinančių aplinkybių, bazinis baudos dydis didinamas. Jeigu yra nustatoma ir atsakomybę lengvinančių, ir atsakomybę sunkinančių aplinkybių, ekonominės sankcijos dydis nustatomas atsižvelgiant į jų kiekį ir reikšmingumą.
+2. Konkretus ekonominės piniginės sankcijos dydis nustatomas pagal šio įstatymo 25 straipsnio 1 ir 2 dalyse nustatytus ekonominės piniginės sankcijos dydžius, įvertinus aplinkybes, nurodytas šio straipsnio 1 dalyje. Kai taikoma poveikio priemonė yra ekonominė piniginė sankcija, konkretus skiriamos ekonominės piniginės sankcijos dydis nustatomas pirmiausia apskaičiuojant bazinį ekonominės piniginės sankcijos dydį, kuris lygus 50 procentų šio įstatymo 25 straipsnyje nurodytos maksimalios už pažeidimą galimos skirti ekonominės piniginės sankcijos dydžio. Jeigu yra nustatoma vien tik atsakomybę lengvinančių aplinkybių, bazinis ekonominės piniginės sankcijos dydis mažinamas, o jeigu yra nustatoma vien tik atsakomybę sunkinančių aplinkybių, bazinis ekonominės piniginės sankcijos dydis didinamas. Jeigu yra nustatoma ir atsakomybę lengvinančių, ir atsakomybę sunkinančių aplinkybių, ekonominės piniginės sankcijos dydis nustatomas atsižvelgiant į jų kiekį ir reikšmingumą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-911](../../pakeitimai/2026/XV-911.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08243
 
-3. Bendrosios metinės pajamos, nurodytos šio įstatymo 25 straipsnio 1 ir 2 dalyse, nustatomos pagal pašto paslaugos teikėjo, kuriam skiriama ekonominė sankcija, bendrąsias metines pajamas, gautas per praėjusius ataskaitinius metus iš pašto paslaugos teikimo veiklos. Jeigu nėra galimybės apskaičiuoti bendrųjų metinių pajamų, gautų praėjusiais ataskaitiniais metais (pašto paslaugos teikėjas neteikė pašto paslaugos praėjusiais ataskaitiniais metais ir panašiai), skaičiuojamos einamaisiais metais iš pašto paslaugos teikimo veiklos gautos pajamos. Skaičiuojant einamaisiais metais iš pašto paslaugos teikimo veiklos gautas pajamas, skaičiuojamos visos pašto paslaugos teikėjo, kuriam skiriama ekonominė sankcija, einamaisiais metais iš pašto paslaugos teikimo veiklos iki sprendimo dėl ekonominės sankcijos skyrimo šiam pašto paslaugos teikėjui priėmimo dienos gautos pajamos.
+3. Bendrosios metinės pajamos, nurodytos šio įstatymo 25 straipsnio 1 ir 2 dalyse, nustatomos pagal pašto paslaugos teikėjo, kuriam skiriama ekonominė piniginė sankcija, bendrąsias metines pajamas, gautas per praėjusius ataskaitinius metus iš pašto paslaugos teikimo veiklos. Jeigu nėra galimybės apskaičiuoti bendrųjų metinių pajamų, gautų praėjusiais ataskaitiniais metais (pašto paslaugos teikėjas neteikė pašto paslaugos praėjusiais ataskaitiniais metais ir panašiai), skaičiuojamos einamaisiais metais iš pašto paslaugos teikimo veiklos gautos pajamos. Skaičiuojant einamaisiais metais iš pašto paslaugos teikimo veiklos gautas pajamas, skaičiuojamos visos pašto paslaugos teikėjo, kuriam skiriama ekonominė piniginė sankcija, einamaisiais metais iš pašto paslaugos teikimo veiklos iki sprendimo dėl ekonominės piniginės sankcijos skyrimo šiam pašto paslaugos teikėjui priėmimo dienos gautos pajamos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-911](../../pakeitimai/2026/XV-911.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08243
 
 4. Nustatant pažeidimu pašto paslaugos teikėjams, naudotojams ir (ar) kitiems asmenims padarytos žalos dydį, atsižvelgiama į pažeidimo sukeltas pasekmes (kai tai įmanoma nustatyti), turto netekimą arba sugadinimą, patirtas išlaidas (tiesioginius nuostolius), taip pat negautas pajamas, kurios galėjo būti gautos, jeigu nebūtų buvę pažeidimo, ir išlaidas, skirtas žalos prevencijai ar žalai sumažinti.
 
@@ -624,11 +631,12 @@ Informacija apie uždraudimą pašto paslaugos teikėjui teikti pašto paslaugą
 
 28 straipsnis. Ekonominių sankcijų vykdymas
 
-1. Pašto paslaugos teikėjas privalo įvykdyti Ryšių reguliavimo tarnybos paskirtą ekonominę sankciją – sumokėti paskirtą baudą į valstybės biudžetą ne vėliau kaip per 20 darbo dienų nuo sprendimo gavimo dienos arba nutraukti pašto paslaugos teikimą kitą dieną nuo sprendimo gavimo dienos.
+1. Pašto paslaugos teikėjas privalo įvykdyti Ryšių reguliavimo tarnybos paskirtą ekonominę sankciją – sumokėti paskirtą ekonominę piniginę sankciją į valstybės biudžetą ne vėliau kaip per 20 darbo dienų nuo sprendimo gavimo dienos arba nutraukti pašto paslaugos teikimą kitą dieną nuo sprendimo gavimo dienos.
 
-2. Kai yra motyvuotas pašto paslaugos teikėjo prašymas, Ryšių reguliavimo tarnyba, atsižvelgusi į pašto paslaugos teikėjo turtinę padėtį, kitas reikšmingas aplinkybes, turi teisę baudos ar jos dalies mokėjimą atidėti iki 6 mėnesių.
+2. Ryšių reguliavimo tarnybos sprendimas dėl ekonominės piniginės sankcijos skyrimo yra vykdomasis dokumentas, vykdomas Lietuvos Respublikos mokesčių administravimo įstatyme ir Lietuvos Respublikos civilinio proceso kodekse nustatyta tvarka. Po Ryšių reguliavimo tarnybos sprendimo priėmimo dienos paskirtos ekonominės piniginės sankcijos mokėjimo išdėstymo klausimai sprendžiami Mokesčių administravimo įstatyme nustatyta tvarka.
 
-3. Ryšių reguliavimo tarnybos sprendimas dėl ekonominės sankcijos skyrimo yra vykdomasis dokumentas. Jeigu šis sprendimas neįvykdomas per nustatytą terminą, jis pateikiamas vykdyti antstoliams Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka. Sprendimas turi būti pateikiamas vykdyti ne vėliau kaip per 9 mėnesius nuo šio straipsnio 1 ar 2 dalyje nustatyto termino pabaigos
+Straipsnio pakeitimai:
+[Nr. XV-911](../../pakeitimai/2026/XV-911.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08243
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
@@ -735,3 +743,8 @@ Lietuvos Respublikos pašto įstatymo Nr. VIII-1141 3, 5, 6 ir 17 straipsnių pa
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-3077](../../pakeitimai/2024/XIV-3077.md), 2024-11-07, paskelbta TAR 2024-11-18, i. k. 2024-20021
 Lietuvos Respublikos pašto įstatymo Nr. VIII-1141 pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-911](../../pakeitimai/2026/XV-911.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08243
+Lietuvos Respublikos pašto įstatymo Nr. VIII-1141 25, 26 ir 28 straipsnių pakeitimo įstatymas
