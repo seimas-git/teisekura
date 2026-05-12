@@ -535,9 +535,13 @@ Atlikus transporto priemonių oro kondicionierių pildymo F-dujomis paslaugą, t
 SEPTINTASIS SKIRSNIS
 ATSAKOMYBĖ
 
-23 straipsnis. Veikos, už kurias skiriamos ekonominės sankcijos
+23 straipsnis. Veikos, už kurias skiriamos ekonominės piniginės sankcijos
+Pakeistas straipsnio pavadinimas:
+[Nr. XV-919](../../pakeitimai/2026/XV-919.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08253
 
-Skiriama vieno šimto eurų atitinkamai pagal Europos vartotojų kainų indeksą indeksuojama ekonominė sankcija:
+Skiriama vieno šimto eurų atitinkamai pagal Europos vartotojų kainų indeksą indeksuojama ekonominė piniginė sankcija:
+Straipsnio dalies pakeitimai:
+[Nr. XV-919](../../pakeitimai/2026/XV-919.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08253
 
 1) veiklos vykdytojams, kurie pagal šio įstatymo 6 straipsnio 3 dalį privalo atsidaryti sąskaitą Sąjungos šiltnamio efektą sukeliančių dujų registre, – už kiekvieną į atmosferą išmestą anglies dioksido ekvivalentą neatsidarius sąskaitos Sąjungos šiltnamio efektą sukeliančių dujų registre;
 
@@ -545,31 +549,44 @@ Skiriama vieno šimto eurų atitinkamai pagal Europos vartotojų kainų indeksą
 
 3) veiklos vykdytojams už kiekvieną išmestą į atmosferą anglies dioksido ekvivalentą, dėl kurio iki aplinkos ministro, vadovaujantis šio įstatymo 6 straipsnio 3 dalimi, nustatyto termino jie neatsisako apyvartinių taršos leidimų.
 
-24 straipsnis. Ekonomines sankcijas skiriantys pareigūnai
+24 straipsnis. Ekonomines pinigines sankcijas skiriantys pareigūnai
 
-Ekonomines sankcijas už šio įstatymo 23 straipsnyje numatytas veikas skiria Aplinkos apsaugos departamento aplinkos apsaugos valstybinės kontrolės pareigūnai (toliau – aplinkos apsaugos valstybinės kontrolės pareigūnai).
+Ekonomines pinigines sankcijas už šio įstatymo 23 straipsnyje numatytas veikas skiria Aplinkos apsaugos departamento aplinkos apsaugos valstybinės kontrolės pareigūnai (toliau – aplinkos apsaugos valstybinės kontrolės pareigūnai).
 
-25 straipsnis. Bylų dėl ekonominių sankcijų skyrimo iškėlimo tvarka
+Straipsnio pakeitimai:
+[Nr. XV-919](../../pakeitimai/2026/XV-919.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08253
 
-1. Aplinkos apsaugos valstybinės kontrolės pareigūnas, nustatęs šio įstatymo 23 straipsnyje nurodytą (-us) pažeidimą (-us), ne vėliau kaip per 5 darbo dienas iškelia bylą dėl ekonominės sankcijos skyrimo ir surašo aplinkos ministro patvirtintos formos neteisėto ŠESD išmetimo į atmosferą aktą (toliau – aktas). Akte nurodoma:
+25 straipsnis. Bylų dėl ekonominių piniginių sankcijų skyrimo iškėlimo tvarka
+Pakeistas straipsnio pavadinimas:
+[Nr. XV-919](../../pakeitimai/2026/XV-919.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08253
+
+1. Aplinkos apsaugos valstybinės kontrolės pareigūnas, nustatęs šio įstatymo 23 straipsnyje nurodytą (-us) pažeidimą (-us), ne vėliau kaip per 5 darbo dienas iškelia bylą dėl ekonominės piniginės sankcijos skyrimo ir surašo aplinkos ministro patvirtintos formos neteisėto ŠESD išmetimo į atmosferą aktą (toliau – aktas). Akte nurodoma:
 
 1) įtariamas padaręs pažeidimą asmuo (juridinio asmens pavadinimas, teisinė forma, buveinė, kodas arba fizinio asmens (jeigu pažeidėjas fizinis asmuo) vardas, pavardė, asmens kodas, nuolatinė gyvenamoji vieta);
 
 2) pažeidimo esmė ir pažeidimą nustatantis šio įstatymo 23 straipsnio punktas;
 
-3) skirtinos įtariamam padariusiam pažeidimą asmeniui ekonominės sankcijos dydis ir jį pagrindžiantys skaičiavimai ir motyvai;
+3) skirtinos įtariamam padariusiam pažeidimą asmeniui ekonominės piniginės sankcijos dydis ir jį pagrindžiantys skaičiavimai ir motyvai;
 
-4) bylos dėl ekonominės sankcijos skyrimo nagrinėjimo vieta, data ir laikas;
+4) bylos dėl ekonominės piniginės sankcijos skyrimo nagrinėjimo vieta, data ir laikas;
 
 5) aktą surašęs aplinkos apsaugos valstybinės kontrolės pareigūnas (vardas, pavardė, tarnybos vieta, pareigos, parašas).
 
+Straipsnio dalies pakeitimai:
+[Nr. XV-919](../../pakeitimai/2026/XV-919.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08253
+
 2. Ne vėliau kaip per 3 darbo dienas nuo akto surašymo dienos jį surašęs aplinkos apsaugos valstybinės kontrolės pareigūnas jo kopiją įteikia arba  registruotąja pašto siunta išsiunčia įtariamam padariusiam pažeidimą asmeniui. Kartu su aktu šiam asmeniui įteikiamas (išsiunčiamas) pasiūlymas pasiaiškinti raštu dėl įtariamo pažeidimo padarymo, pateikti įrodymus ir prašymus per 10 darbo dienų.
 
-26 straipsnis. Ekonominių sankcijų skyrimo terminai
+26 straipsnis. Ekonominių piniginių sankcijų skyrimo terminai
 
-Ekonominės sankcijos už veikas, numatytas šio įstatymo 23 straipsnyje, skiriamos per vienus metus nuo pažeidimo nustatymo dienos, bet ne vėliau kaip per 3 metus nuo pažeidimo padarymo dienos.
+Ekonominės piniginės sankcijos už veikas, numatytas šio įstatymo 23 straipsnyje, skiriamos per vienus metus nuo pažeidimo nustatymo dienos, bet ne vėliau kaip per 3 metus nuo pažeidimo padarymo dienos.
 
-27 straipsnis. Ekonominių sankcijų skyrimo bylų proceso dalyviai
+Straipsnio pakeitimai:
+[Nr. XV-919](../../pakeitimai/2026/XV-919.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08253
+
+27 straipsnis. Ekonominių piniginių sankcijų skyrimo bylų proceso dalyviai
+Pakeistas straipsnio pavadinimas:
+[Nr. XV-919](../../pakeitimai/2026/XV-919.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08253
 
 1. Nagrinėjant šio įstatymo 23 straipsnyje nurodytų pažeidimų bylas, dalyvauja:
 
@@ -581,37 +598,49 @@ Ekonominės sankcijos už veikas, numatytas šio įstatymo 23 straipsnyje, skiri
 
 2. Šio straipsnio 1 dalies 2 ir 3 punktuose nurodyti asmenys yra laikomi proceso dalyviais.
 
-3. Įtariamas padaręs pažeidimą asmuo ir proceso dalyviai apie ekonominės sankcijos skyrimo bylos nagrinėjimo vietą, datą ir laiką informuojami raštu.
+3. Įtariamas padaręs pažeidimą asmuo ir proceso dalyviai apie ekonominės piniginės sankcijos skyrimo bylos nagrinėjimo vietą, datą ir laiką informuojami raštu.
+Straipsnio dalies pakeitimai:
+[Nr. XV-919](../../pakeitimai/2026/XV-919.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08253
 
-28 straipsnis. Bylos dėl ekonominės sankcijos skyrimo nagrinėjimas ir ekonominės sankcijos skyrimo bylos nagrinėjimo atidėjimas
+28 straipsnis. Bylos dėl ekonominės piniginės sankcijos skyrimo nagrinėjimas ir ekonominės piniginės sankcijos skyrimo bylos nagrinėjimo atidėjimas
 
-1. Byla dėl ekonominės sankcijos skyrimo nagrinėjama dalyvaujant įtariamam padariusiam pažeidimą asmeniui ir proceso dalyviams.
+1. Byla dėl ekonominės piniginės sankcijos skyrimo nagrinėjama dalyvaujant įtariamam padariusiam pažeidimą asmeniui ir proceso dalyviams.
 
-2. Ekonominės sankcijos skyrimo bylos nagrinėjimo metu įtariamas padaręs pažeidimą asmuo turi teisę susipažinti su surinkta bylos medžiaga, duoti paaiškinimus žodžiu ir raštu, pateikti įrodymus, teikti prašymus.
+2. Ekonominės piniginės sankcijos skyrimo bylos nagrinėjimo metu įtariamas padaręs pažeidimą asmuo turi teisę susipažinti su surinkta bylos medžiaga, duoti paaiškinimus žodžiu ir raštu, pateikti įrodymus, teikti prašymus.
 
-3. Ekonominės sankcijos skyrimo byla nagrinėjama ir neatvykus įtariamam padariusiam pažeidimą asmeniui ir (ar) proceso dalyviams, jeigu žinoma, kad apie bylos dėl ekonominės sankcijos skyrimo nagrinėjimą jie informuoti ir raštu nepateikė motyvuoto prašymo atidėti bylos nagrinėjimą.
+3. Ekonominės piniginės sankcijos skyrimo byla nagrinėjama ir neatvykus įtariamam padariusiam pažeidimą asmeniui ir (ar) proceso dalyviams, jeigu žinoma, kad apie bylos dėl ekonominės piniginės sankcijos skyrimo nagrinėjimą jie informuoti ir raštu nepateikė motyvuoto prašymo atidėti bylos nagrinėjimą.
 
-4. Sprendimą atidėti bylos dėl ekonominės sankcijos skyrimo nagrinėjimą Aplinkos apsaugos įstatymo 48 straipsnyje nustatyta tvarka priima šią bylą nagrinėjantis aplinkos apsaugos valstybinės kontrolės pareigūnas, priimdamas motyvuotą aplinkos ministro nustatytos formos nutarimą. Šiuo nutarimu aplinkos apsaugos valstybinės kontrolės pareigūnas, nagrinėjantis ekonominės sankcijos skyrimo bylą, nustato naują ekonominės sankcijos skyrimo bylos nagrinėjimo vietą, datą ir laiką.
+4. Sprendimą atidėti bylos dėl ekonominės piniginės sankcijos skyrimo nagrinėjimą Aplinkos apsaugos įstatymo 48 straipsnyje nustatyta tvarka priima šią bylą nagrinėjantis aplinkos apsaugos valstybinės kontrolės pareigūnas, priimdamas motyvuotą aplinkos ministro nustatytos formos nutarimą. Šiuo nutarimu aplinkos apsaugos valstybinės kontrolės pareigūnas, nagrinėjantis ekonominės piniginės sankcijos skyrimo bylą, nustato naują ekonominės piniginės sankcijos skyrimo bylos nagrinėjimo vietą, datą ir laiką.
 
 5. Šio straipsnio 4 dalyje nurodytas nutarimas įtariamam padariusiam pažeidimą asmeniui ir proceso dalyviams įteikiamas registruotąja pašto siunta.
 
-29 straipsnis. Nutarimai, priimami išnagrinėjus bylą dėl ekonominės sankcijos skyrimo, ir jų apskundimas
+Straipsnio pakeitimai:
+[Nr. XV-919](../../pakeitimai/2026/XV-919.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08253
 
-1. Aplinkos apsaugos valstybinės kontrolės pareigūnas, išnagrinėjęs ekonominės sankcijos skyrimo bylą, priima atitinkamą nutarimą:
+29 straipsnis. Nutarimai, priimami išnagrinėjus bylą dėl ekonominės piniginės sankcijos skyrimo, ir jų apskundimas
+Pakeistas straipsnio pavadinimas:
+[Nr. XV-919](../../pakeitimai/2026/XV-919.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08253
 
-1) skirti ekonominę sankciją;
+1. Aplinkos apsaugos valstybinės kontrolės pareigūnas, išnagrinėjęs ekonominės piniginės sankcijos skyrimo bylą, priima atitinkamą nutarimą:
 
-2) nutraukti ekonominės sankcijos skyrimo bylą, jeigu nėra pažeidimų, numatytų šio įstatymo 23 straipsnyje, sudėties;
+1) skirti ekonominę piniginę sankciją;
+
+2) nutraukti ekonominės piniginės sankcijos skyrimo bylą, jeigu nėra pažeidimų, numatytų šio įstatymo 23 straipsnyje, sudėties;
 
 3) nutraukti bylą suėjus šio įstatymo 23 straipsnyje nustatytiems terminams;
 
-4) ekonominės sankcijos skyrimo byloje atlikti papildomą tyrimą.
+4) ekonominės piniginės sankcijos skyrimo byloje atlikti papildomą tyrimą.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-919](../../pakeitimai/2026/XV-919.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08253
 
 2. Šio straipsnio 1 dalyje nurodytame nutarime įrašoma:
 
 1) nutarimą priėmęs aplinkos apsaugos valstybinės kontrolės pareigūnas (vardas, pavardė, tarnybos vieta);
 
-2) bylos dėl ekonominės sankcijos skyrimo nagrinėjimo vieta, data, laikas;
+2) bylos dėl ekonominės piniginės sankcijos skyrimo nagrinėjimo vieta, data, laikas;
+Straipsnio punkto pakeitimai:
+[Nr. XV-919](../../pakeitimai/2026/XV-919.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08253
 
 3) šio įstatymo 23 straipsnio 1 dalies 1 punkte nurodyti pažeidėjo duomenys;
 
@@ -623,7 +652,9 @@ Ekonominės sankcijos už veikas, numatytas šio įstatymo 23 straipsnyje, skiri
 
 7) šio įstatymo 23 straipsnio punktas, kuriame numatoma atsakomybė už pažeidėjo padarytą veiką;
 
-8) aplinkos apsaugos valstybinės kontrolės pareigūno priimtas nutarimas (skiriamos ekonominės sankcijos dydis, jeigu ji skiriama), nutarimo apskundimo terminai ir tvarka.
+8) aplinkos apsaugos valstybinės kontrolės pareigūno priimtas nutarimas (skiriamos ekonominės piniginės sankcijos dydis, jeigu ji skiriama), nutarimo apskundimo terminai ir tvarka.
+Straipsnio punkto pakeitimai:
+[Nr. XV-919](../../pakeitimai/2026/XV-919.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08253
 
 3. Šio straipsnio 1 dalyje nurodyto nutarimo formą tvirtina aplinkos ministras.
 
@@ -633,19 +664,25 @@ Ekonominės sankcijos už veikas, numatytas šio įstatymo 23 straipsnyje, skiri
 
 6. Šio straipsnio 1 dalies 4 punkte nurodytas nutarimas įsigalioja nuo jo priėmimo dienos.
 
-30 straipsnis. Papildomo tyrimo atlikimas byloje dėl ekonominės sankcijos skyrimo
+30 straipsnis. Papildomo tyrimo atlikimas byloje dėl ekonominės piniginės sankcijos skyrimo
 
 1. Jeigu aplinkos apsaugos valstybinės kontrolės pareigūnas priima šio įstatymo 29 straipsnio 1 dalies 4 punkte nurodytą nutarimą, papildomas tyrimas turi būti atliktas ne vėliau kaip per 2 mėnesius nuo nutarimo priėmimo dienos.
 
-2. Atlikus papildomą tyrimą, ekonominės sankcijos skyrimo byla nagrinėjama šio įstatymo 25–29 straipsniuose nustatyta tvarka.
+2. Atlikus papildomą tyrimą, ekonominės piniginės sankcijos skyrimo byla nagrinėjama šio įstatymo 25–29 straipsniuose nustatyta tvarka.
 
-31 straipsnis. Ekonominių sankcijų sumokėjimas ir išieškojimas
+Straipsnio pakeitimai:
+[Nr. XV-919](../../pakeitimai/2026/XV-919.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08253
 
-1. Asmenys paskirtas baudas sumoka į šio įstatymo 14 straipsnio 1 dalyje nurodytą valstybės iždo sąskaitą ne vėliau kaip per 3 mėnesius nuo nutarimo skirti ekonominę sankciją įsigaliojimo dienos.
+31 straipsnis. Ekonominių piniginių sankcijų sumokėjimas ir išieškojimas
 
-2. Nutarimas skirti ekonominę sankciją gali būti perduotas vykdyti Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka ne vėliau kaip per 3 metus nuo jo įsigaliojimo dienos. Jeigu bauda nesumokama per šio straipsnio 1 dalyje nustatytą terminą, ne vėliau kaip per vieną mėnesį nuo termino pabaigos perduodama antstoliams vykdyti baudos išieškojimą Civilinio proceso kodekso nustatyta tvarka.
+1. Asmenys paskirtas baudas sumoka į šio įstatymo 14 straipsnio 1 dalyje nurodytą valstybės iždo sąskaitą ne vėliau kaip per 3 mėnesius nuo nutarimo skirti ekonominę piniginę sankciją įsigaliojimo dienos.
 
-3. Asmenys, kuriems paskirta ekonominė sankcija už šio įstatymo 23 straipsnio 3 punkte nurodytas veikas, neatleidžiami nuo įsipareigojimo atsisakyti apyvartinių taršos leidimų, atitinkančių tą perteklinį išmetamų ŠESD kiekį, kuris susidarytų, jeigu būtų atsisakoma kitų kalendorinių metų apyvartinių taršos leidimų
+2. Nutarimas skirti ekonominę piniginę sankciją yra vykdomasis dokumentas. Jeigu bauda nesumokama per šio straipsnio 1 dalyje nustatytą terminą, nutarimas skirti ekonominę piniginę sankciją vykdomas Lietuvos Respublikos mokesčių administravimo įstatyme ir Lietuvos Respublikos civilinio proceso kodekse nustatyta tvarka.
+
+3. Asmenys, kuriems paskirta ekonominė piniginė sankcija už šio įstatymo 23 straipsnio 3 punkte nurodytas veikas, neatleidžiami nuo įsipareigojimo atsisakyti apyvartinių taršos leidimų, atitinkančių tą perteklinį išmetamų ŠESD kiekį, kuris susidarytų, jeigu būtų atsisakoma kitų kalendorinių metų apyvartinių taršos leidimų.
+
+Straipsnio pakeitimai:
+[Nr. XV-919](../../pakeitimai/2026/XV-919.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08253
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
@@ -968,3 +1005,8 @@ Lietuvos Respublikos klimato kaitos valdymo įstatymo Nr. XI-329 pakeitimo įsta
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-625](../../pakeitimai/2025/XV-625.md), 2025-11-27, paskelbta TAR 2025-12-04, i. k. 2025-20664
 Lietuvos Respublikos klimato kaitos valdymo įstatymo Nr. XI-329 10, 12, 14, 18, 19, 20 straipsnių ir 1, 3 priedų pakeitimo įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-919](../../pakeitimai/2026/XV-919.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08253
+Lietuvos Respublikos klimato kaitos valdymo įstatymo Nr. XI-329 23, 24, 25, 26, 27, 28, 29, 30 ir 31 straipsnių pakeitimo įstatymas
