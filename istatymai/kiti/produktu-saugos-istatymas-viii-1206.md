@@ -405,7 +405,9 @@ Ekonominės veiklos vykdytojai, paslaugų teikėjai ir elektroninių prekyvieči
 
 1. Tarnybos nutarimu paskirtos baudos į valstybės biudžetą sumokamos ne vėliau kaip per vieną mėnesį nuo dienos, kurią šio įstatymo pažeidėjas gavo Tarnybos nutarimą dėl baudos paskyrimo.
 
-2. Tarnybos nutarimas yra vykdomasis dokumentas, vykdomas Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka
+2. Tarnybos nutarimas dėl baudos skyrimo yra vykdomasis dokumentas, vykdomas Lietuvos Respublikos mokesčių administravimo įstatyme ir Lietuvos Respublikos civilinio proceso kodekse nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-915](../../pakeitimai/2026/XV-915.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08248
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
@@ -462,3 +464,8 @@ Lietuvos Respublikos produktų saugos įstatymo Nr. VIII-1206 pakeitimo įstatym
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-3111](../../pakeitimai/2024/XIV-3111.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20359
 Lietuvos Respublikos produktų saugos įstatymo Nr. VIII-1206 pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-915](../../pakeitimai/2026/XV-915.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08248
+Lietuvos Respublikos produktų saugos įstatymo Nr. VIII-1206 24 straipsnio pakeitimo įstatymas
