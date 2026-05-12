@@ -1699,7 +1699,9 @@ Aplinkos apsaugos valstybinės kontrolės pareigūnas, atlikdamas šiame įstaty
 
 43 straipsnis. Bylų dėl ekonominių sankcijų skyrimo teisenos užtikrinimo priemonių apskundimas
 
-Asmuo, kuriam taikomos bylų dėl ekonominių sankcijų skyrimo teisenos užtikrinimo priemonės, turi teisę pateikti skundą dėl sprendimo taikyti bylų dėl ekonominių sankcijų skyrimo teisenos užtikrinimo priemones ne vėliau kaip per 10 dienų nuo sužinojimo apie skundžiamus veiksmus dienos apygardos administraciniam teismui Lietuvos Respublikos administracinių bylų teisenos įstatymo nustatyta tvarka, išskyrus šio straipsnio 2 dalyje nurodytus atvejus. Apygardos administracinis teismas išnagrinėja skundą dėl sprendimo taikyti bylų dėl ekonominių sankcijų skyrimo teisenos užtikrinimo priemones per 15 dienų nuo skundo gavimo. Šis apygardos administracinio teismo sprendimas yra neskundžiamas.
+Asmuo, kuriam taikomos bylų dėl ekonominių sankcijų skyrimo teisenos užtikrinimo priemonės, turi teisę pateikti skundą dėl sprendimo taikyti bylų dėl ekonominių sankcijų skyrimo teisenos užtikrinimo priemones ne vėliau kaip per 10 dienų nuo sužinojimo apie skundžiamus veiksmus dienos Regionų administraciniam teismui Lietuvos Respublikos administracinių bylų teisenos įstatymo nustatyta tvarka, išskyrus šio straipsnio 2 dalyje nurodytus atvejus. Regionų administracinis teismas išnagrinėja skundą dėl sprendimo taikyti bylų dėl ekonominių sankcijų skyrimo teisenos užtikrinimo priemones per 15 dienų nuo skundo gavimo. Šis Regionų administracinio teismo sprendimas yra neskundžiamas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-917](../../pakeitimai/2026/XV-917.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08250
 
 Asmuo, kuriam taikomas laivo sulaikymas, turi teisę pateikti skundą dėl sprendimo sulaikyti laivą Lietuvos Respublikos aplinkos apsaugos valstybinės kontrolės įstatymo nustatyta tvarka.
 
@@ -1816,7 +1818,9 @@ Pareigūnas, išnagrinėjęs bylą dėl ekonominės sankcijos skyrimo, priima nu
 
 Nutarimas ne vėliau kaip per 5 darbo dienas nuo jo priėmimo dienos įteikiamas arba išsiunčiamas juridiniam asmeniui, dėl kurio jis priimtas, registruotu laišku Juridinių asmenų registre nurodytu buveinės adresu, išskyrus atvejus, kai juridinis asmuo nurodo kitą korespondencijos įteikimo adresą, arba elektroniniu paštu Juridinių asmenų registre nurodytu elektroninių siuntų pristatymo adresu.
 
-Šio straipsnio 1 dalies 1 ir 2 punktuose nurodyti nutarimai įsigalioja per 30 dienų nuo jų priėmimo dienos, jeigu jie neskundžiami Lietuvos Respublikos administracinių bylų teisenos įstatymo nustatyta tvarka apygardos administraciniam teismui. Šio straipsnio 1 dalies 1 ir 2 punktuose nurodytus nutarimus per 30 dienų nuo jų priėmimo dienos gali skųsti juridinis asmuo, dėl kurio atitinkamas nutarimas priimtas, ir suinteresuoti asmenys, kurių interesai tiesiogiai susiję su nagrinėjama byla. Kreipimasis į teismą sustabdo nutarimo skirti ekonominę sankciją vykdymą.
+Šio straipsnio 1 dalies 1 ir 2 punktuose nurodyti nutarimai įsigalioja per 30 dienų nuo jų priėmimo dienos, jeigu jie neskundžiami Lietuvos Respublikos administracinių bylų teisenos įstatymo nustatyta tvarka Regionų administraciniam teismui. Šio straipsnio 1 dalies 1 ir 2 punktuose nurodytus nutarimus per 30 dienų nuo jų priėmimo dienos gali skųsti juridinis asmuo, dėl kurio atitinkamas nutarimas priimtas, ir suinteresuoti asmenys, kurių interesai tiesiogiai susiję su nagrinėjama byla. Kreipimasis į teismą sustabdo nutarimo skirti ekonominę sankciją vykdymą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-917](../../pakeitimai/2026/XV-917.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08250
 
 Šio straipsnio 1 dalies 3 punkte nurodytas nutarimas įsigalioja jo priėmimo dieną.
 
@@ -1856,15 +1860,13 @@ Vykdydamas nutarimą dėl ekonominės sankcijos skyrimo, juridinis asmuo jame nu
 
 Jeigu yra pažeidimą padariusio juridinio asmens prašymas, nutarimą skirti ekonominę sankciją priėmęs pareigūnas gali priimti nutarimą pratęsti nutarimo skirti ekonominę sankciją įvykdymo terminą iki vienų metų arba išdėstyti paskirtos baudos mokėjimą vienų metų laikotarpiui, jeigu juridinis asmuo dėl sunkios ekonominės padėties ar kitų svarbių aplinkybių paskirtos baudos negali sumokėti per šio straipsnio 1 dalyje nustatytą terminą.
 
-Jeigu juridinis asmuo, kuriam paskirta ekonominė sankcija, nesumoka baudos per šio straipsnio 1 ar 2 dalyje nustatytus terminus, nutarimas skirti ekonominę sankciją perduodamas antstoliams ir vykdomas Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka. Nutarimas skirti ekonominę sankciją turi būti perduotas vykdyti ne vėliau kaip per 3 mėnesius nuo šio straipsnio 1 ar 2 dalyje nurodyto termino baudai sumokėti pabaigos.
+Nutarimas skirti ekonominę sankciją yra vykdomasis dokumentas. Jeigu juridinis asmuo, kuriam paskirta ekonominė sankcija, nesumoka baudos per šio straipsnio 1 ar 2 dalyje nustatytus terminus, nutarimas skirti ekonominę sankciją vykdomas Lietuvos Respublikos mokesčių administravimo įstatymo ir Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-917](../../pakeitimai/2026/XV-917.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08250
 
-Pareigūnas priima nutarimą nutraukti nutarimo skirti ekonominę sankciją vykdymą ir perduoda šį nutarimą antstoliams, jeigu nutarimas skirti ekonominę sankciją buvo perduotas antstoliams vykdyti, šiais atvejais, kai:
-
-1) panaikinamas juridinio asmens atsakomybę nustatantis teisės aktas;
-
-2) priimama šio įstatymo nuostata, panaikinanti arba švelninanti atsakomybę už juridinio asmens padarytą pažeidimą arba kitaip lengvinanti atsakomybėn traukiamo juridinio asmens ar juridinio asmens, kuriam paskirta, bet dar nebaigta vykdyti ekonominė sankcija, teisinę padėtį;
-
-3) juridinis asmuo, dėl kurio priimtas nutarimas, yra likviduotas.
+4. Neteko galios nuo 2026-06-30
+Straipsnio dalies naikinimas:
+[Nr. XV-917](../../pakeitimai/2026/XV-917.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08250
 
 531 straipsnis. Nutarimo skirti turto konfiskavimą vykdymas
 
@@ -4416,3 +4418,8 @@ Lietuvos Respublikos aplinkos apsaugos įstatymo Nr. I-2223 47, 84, 85, 94, 95, 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-731](../../pakeitimai/2025/XV-731.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23025
 Lietuvos Respublikos aplinkos apsaugos įstatymo Nr. I-2223 1, 37, 40-1, 47, 51, 87, 95-2, 109-1, 110, 122-4 straipsnių ir priedo pakeitimo, Įstatymo papildymo 110-2, 110-3, 110-4, 118-2, 125-1 straipsniais  ir 110-2 straipsnio pripažinimo netekusiu galios įstatymas
+
+39.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-917](../../pakeitimai/2026/XV-917.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08250
+Lietuvos Respublikos aplinkos apsaugos įstatymo Nr. I-2223 43, 50 ir 53 straipsnių pakeitimo įstatymas
