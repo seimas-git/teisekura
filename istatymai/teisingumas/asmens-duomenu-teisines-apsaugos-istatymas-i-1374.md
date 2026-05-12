@@ -669,7 +669,9 @@ Straipsnio dalies pakeitimai:
 
 1. Priežiūros institucijos sprendimas dėl administracinės baudos skyrimo turi būti įvykdytas ne vėliau kaip per 3 mėnesius nuo dienos, kurią jis buvo išsiųstas ar įteiktas asmeniui, kuriam administracinė bauda paskirta. Apskundus priežiūros institucijos sprendimą dėl administracinės baudos skyrimo, jis turi būti įvykdytas ne vėliau kaip per 3 mėnesius nuo teismo sprendimo įsiteisėjimo dienos. Administracinė bauda turi būti sumokėta į valstybės biudžetą.
 
-2. Priežiūros institucijos sprendimas dėl administracinės baudos skyrimo yra vykdomasis dokumentas, vykdomas Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka. Jis gali būti pateiktas vykdyti ne vėliau kaip per 3 metus nuo jo priėmimo dienos.
+2. Priežiūros institucijos sprendimas dėl administracinės baudos skyrimo yra vykdomasis dokumentas, vykdomas Lietuvos Respublikos mokesčių administravimo įstatyme ir Lietuvos Respublikos civilinio proceso kodekse nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-904](../../pakeitimai/2026/XV-904.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08235
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
@@ -780,3 +782,8 @@ Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatymo Nr. I-1374 18 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2626](../../pakeitimai/2024/XIV-2626.md), 2024-05-14, paskelbta TAR 2024-05-21, i. k. 2024-09142
 Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatymo Nr. I-1374 pakeitimo įstatymas
+
+19.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-904](../../pakeitimai/2026/XV-904.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08235
+Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatymo Nr. I-1374 35 straipsnio pakeitimo įstatymas
