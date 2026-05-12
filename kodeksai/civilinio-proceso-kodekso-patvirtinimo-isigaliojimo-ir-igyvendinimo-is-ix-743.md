@@ -1375,41 +1375,43 @@ Straipsnio dalies numeracijos pakeitimas:
 
 87 straipsnis. Žyminio mokesčio grąžinimas
 
-1. Sumokėtas žyminis mokestis arba jo dalis suinteresuoto asmens pareiškimu grąžinami šiais atvejais:
+1. Sumokėtas žyminis mokestis arba jo dalis suinteresuoto asmens pateiktu pareiškimu grąžinami šiais atvejais:
 
-1) kai sumokėta daugiau žyminio mokesčio, negu numato įstatymai;
+1) kai suma, sumokėta kaip žyminis mokestis, yra didesnė negu priklausantis mokėti žyminis mokestis;
 
-2) kai ieškinys atsiimamas, išskyrus šio straipsnio 2 dalyje numatytą atvejį, kai grąžinama tik dalis žyminio mokesčio;
+2) kai grąžinama suma sumokėto žyminio mokesčio, kaip nustatyta šio straipsnio 2 dalyje;
 
 3) kai atsisakoma priimti ieškinį, prašymą ir skundą arba kai šie grąžinami be sprendimo;
 
 4) kai byla nutraukiama, jei ji nenagrinėtina teisme, arba kai ieškovas nesilaikė tos kategorijos byloms nustatytos išankstinio ginčų sprendimo ne teisme tvarkos ir negalima šia tvarka pasinaudoti;
 
-5) ieškinį palikus nenagrinėtą, kai ieškovas nesilaikė tos kategorijos byloms nustatytos išankstinio ginčų sprendimo ne teisme tvarkos ir galima pasinaudoti šia tvarka, kai ieškinį pareiškė neveiksnus tam tikroje srityje asmuo, kai šalis neprimokėjo žyminio mokesčio, taip pat palikus pareiškimą nenagrinėtą šio Kodekso 431 straipsnio 3 dalyje numatytu atveju;
-Straipsnio punkto pakeitimai:
-[Nr. XII-1567](../pakeitimai/2015/XII-1567.md), 2015-03-26, paskelbta TAR 2015-04-10, i. k. 2015-05574
+5) ieškinį palikus nenagrinėtą, kai ieškovas nesilaikė tos kategorijos byloms nustatytos išankstinio ginčų sprendimo ne teisme tvarkos ir galima pasinaudoti šia tvarka, kai ieškinį pareiškė neveiksnus tam tikroje srityje asmuo, kai šalis neprimokėjo žyminio mokesčio, taip pat šio Kodekso 431 straipsnio 3 dalyje nustatytu atveju;
 
 6) sustabdžius bylos nagrinėjimą, kai yra įsiteisėjusi nutartis iškelti atsakovui bankroto ar restruktūrizavimo bylą;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-2223](../pakeitimai/2019/XIII-2223.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10337
 
-9) panaikinus sprendimą dėl absoliučių jo negaliojimo pagrindų. Šiuo atveju yra grąžinamas žyminis mokestis, sumokėtas už atitinkamą apeliacinį ar kasacinį skundą;
-Straipsnio punkto numeracijos pakeitimas:
-[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
-[Nr. XIII-2223](../pakeitimai/2019/XIII-2223.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10337
+7) įsiteisėjus teismo nutarčiai iškelti juridinio asmens bankroto ar restruktūrizavimo bylą, grąžinamas už pareiškimą dėl juridinio asmens bankroto ar restruktūrizavimo bylos iškėlimo sumokėtas žyminis mokestis;
 
-10) kitais atvejais, kai byla baigiama nepriimant teismo sprendimo dėl ginčo esmės ne dėl ieškovo kaltės.
-Straipsnio punkto numeracijos pakeitimas:
-[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
-[Nr. XIII-2223](../pakeitimai/2019/XIII-2223.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10337
+8) įsiteisėjus teismo nutarčiai tenkinti atskirąjį skundą bankroto ar restruktūrizavimo bylose;
+
+9) panaikinus sprendimą dėl absoliučių jo negaliojimo pagrindų, yra grąžinamas žyminis mokestis, sumokėtas už atitinkamą apeliacinį ar kasacinį skundą;
+
+10) kai byla baigiama nepriimant teismo sprendimo dėl ginčo esmės ne dėl ieškovo kaltės;
+
+11) kai žyminis mokestis sumokėtas neinicijavus teismo proceso ar procesinio veiksmo ar sumokėtas suklydus (nesant teisinio pagrindo mokėti žyminį mokestį).
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-922](../pakeitimai/2026/XV-922.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08257
 
 2. Jeigu ieškinys atsiimamas pradėjus bylą nagrinėti iš esmės arba ieškovas atsisako pareikšto ieškinio, arba šalys sudaro taikos sutartį, šalims grąžinama 75 procentai pirmosios instancijos teismui sumokėto žyminio mokesčio sumos. Šioje dalyje nurodyto dydžio žyminio mokesčio dalis grąžinama ir tuo atveju, jeigu ieškovas atsisako pareikšto ieškinio dėl to, kad, pareiškus ieškinį, atsakovas ieškovo reikalavimus patenkino iki bylos nagrinėjimo iš esmės pabaigos. Jeigu byla šioje dalyje nurodytais būdais užbaigiama ją nagrinėjant apeliacine ar kasacine tvarka, grąžinama 100 procentų žyminio mokesčio, sumokėto už apeliacinį ar kasacinį skundą, kai byla užbaigiama iki bylos nagrinėjimo iš esmės pradžios, arba 75 procentai žyminio mokesčio, sumokėto už apeliacinį ar kasacinį skundą, kai byla užbaigiama vėliau.
 
-3. Žyminį mokestį grąžina Valstybinė mokesčių inspekcija prie Lietuvos Respublikos finansų ministerijos (toliau – Valstybinė mokesčių inspekcija) remdamasi teismo nutartimi.
+3. Šio straipsnio 1 dalies 1–10 punktuose nustatytais atvejais žyminį mokestį šio Kodekso nustatyta tvarka grąžina Valstybinė mokesčių inspekcija prie Lietuvos Respublikos finansų ministerijos (toliau – Valstybinė mokesčių inspekcija) pagal žyminio mokesčio mokėtojo pareiškimą teismui dėl žyminio mokesčio grąžinimo, remdamasi teismo nutartimi, o šio straipsnio 1 dalies 11 punkte nustatytu atveju žyminį mokestį Valstybinė mokesčių inspekcija grąžina Lietuvos Respublikos mokesčių administravimo įstatyme nustatyta tvarka pagal žyminio mokesčio mokėtojo Valstybinei mokesčių inspekcijai pateiktą prašymą.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2719](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26505
+[Nr. XV-922](../pakeitimai/2026/XV-922.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08257
 
-4. Pareiškimas dėl žyminio mokesčio grąžinimo gali būti paduotas teismui ne vėliau kaip per dvejus metus nuo tos dienos, kurią yra atliktas atitinkamas procesinis veiksmas, kurio pagrindu prašoma grąžinti žyminį mokestį. Jeigu grąžinamas permokėtas žyminis mokestis, šis terminas skaičiuojamas nuo teismo sprendimo, nutarties ar nutarimo įsiteisėjimo dienos. Žyminio mokesčio grąžinimo klausimą teismas išsprendžia nutartimi rašytinio proceso tvarka.
+4. Šio straipsnio 1 dalies 1–10 punktuose nustatytais atvejais pareiškimas dėl žyminio mokesčio grąžinimo gali būti paduotas teismui ne vėliau kaip per dvejus metus nuo tos dienos, kurią yra atliktas atitinkamas procesinis veiksmas, kurio pagrindu prašoma grąžinti žyminį mokestį. Jeigu grąžinamas permokėtas žyminis mokestis, šis terminas skaičiuojamas nuo teismo sprendimo, nutarties ar nutarimo įsiteisėjimo dienos. Žyminio mokesčio grąžinimo klausimą teismas išsprendžia nutartimi rašytinio proceso tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-922](../pakeitimai/2026/XV-922.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08257
 
 5. Nustatęs šiame straipsnyje nurodytus žyminio mokesčio grąžinimo pagrindus, teismas nutartį dėl žyminio mokesčio grąžinimo gali priimti ir savo iniciatyva.
 
@@ -8266,6 +8268,13 @@ BENDROSIOS NUOSTATOS
 Straipsnio pakeitimai:
 [Nr. XI-1480](../pakeitimai/2011/XI-1480.md), 2011-06-21, Žin., 2011, Nr. 85-4126 (2011-07-13)
 
+5831 straipsnis. Išieškojimas į valstybės biudžetą
+
+Kai pagal vykdomąjį dokumentą priverstinai išieškoma suma į valstybės biudžetą, išieškojimą vykdo Valstybinė mokesčių inspekcija Lietuvos Respublikos mokesčių administravimo įstatyme nustatyta tvarka ir antstolis šiame Kodekse nustatyta tvarka.
+
+Papildyta straipsniu:
+[Nr. XIV-2806](../pakeitimai/2025/XIV-2806.md), 2024-06-25, paskelbta TAR 2024-07-05, i. k. 2024-12623
+
 584 straipsnis. Vykdytini dokumentai
 
 1. Pagal šio Kodekso VI dalyje išdėstytas taisykles vykdytini:
@@ -9248,9 +9257,10 @@ VYKDOMŲJŲ RAŠTŲ IŠDAVIMO TVARKA
 
 646 straipsnis. Vykdomojo rašto išdavimo tvarka
 
-1. Vykdytinam sprendimui įsiteisėjus, išieškotojui pagal rašytinį pareiškimą pirmosios instancijos teismas išduoda vykdomąjį raštą. Jeigu teismas, šio Kodekso numatytais atvejais išduodantis vykdomąjį raštą, sudarytas iš teismo rūmų, pareiškimas dėl vykdomojo rašto išdavimo paduodamas teismo rūmams, į kuriuos paskirti teisėjas ar teisėjai išnagrinėjo bylą ar priėmė sprendimą. Tais atvejais, kai konfiskuojamas turtas arba kai išieškomos pinigų sumos į valstybės biudžetą, kai išieškoma nusikalstama veika padaryta žala, kai išieškomas išlaikymas, žalos, padarytos suluošinant ar kitaip sužalojant sveikatą, atlyginimas, taip pat atimant maitintojo gyvybę, teismas vykdomąjį raštą išduoda išieškotojui ir be jo prašymo.
+1. Vykdytinam sprendimui įsiteisėjus, išieškotojui pagal rašytinį pareiškimą pirmosios instancijos teismas išduoda vykdomąjį raštą. Jeigu teismas, šio Kodekso numatytais atvejais išduodantis vykdomąjį raštą, sudarytas iš teismo rūmų, pareiškimas dėl vykdomojo rašto išdavimo paduodamas teismo rūmams, į kuriuos paskirti teisėjas ar teisėjai išnagrinėjo bylą ar priėmė sprendimą. Tais atvejais, kai konfiskuojamas turtas arba kai išieškomos pinigų sumos į valstybės biudžetą, kai išieškoma nusikalstama veika padaryta žala, kai išieškomas išlaikymas, žalos, padarytos suluošinant ar kitaip sužalojant sveikatą, atlyginimas, taip pat atimant maitintojo gyvybę, teismas vykdomąjį raštą išduoda išieškotojui ir be jo prašymo. Kai išieškomos pinigų sumos į valstybės biudžetą, vykdomojo dokumento duomenys Valstybinei mokesčių inspekcijai pateikiami iš Lietuvos teismų informacinės sistemos (LITEKO) ar kitų valstybės informacinių sistemų.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2479](../pakeitimai/2016/XII-2479.md), 2016-06-23, paskelbta TAR 2016-06-30, i. k. 2016-17983
+[Nr. XIV-2806](../pakeitimai/2025/XIV-2806.md), 2024-06-25, paskelbta TAR 2024-07-05, i. k. 2024-12623
 
 2. Skubaus vykdymo atvejais pagal išieškotojo rašytinį pareiškimą vykdomąjį raštą ne vėliau kaip kitą darbo dieną po sprendimo priėmimo išieškotojui išduoda skubiai vykdytiną sprendimą priėmęs pirmosios, apeliacinės instancijos ar kasacinis teismas.
 
@@ -9339,10 +9349,11 @@ XLV SKYRIUS VYKDOMŲJŲ DOKUMENTŲ PATEIKIMO IR  PRIĖMIMO VYKDYTI TVARKA
 
 1. Vykdomąjį dokumentą antstoliui vykdyti gali pateikti išieškotojas ar jo atstovas, vykdomąjį dokumentą išdavusi institucija ar pareigūnas.
 
-2. Pateikdami išieškojimui vykdyti vykdomąjį dokumentą, Valstybinė mokesčių inspekcija administracinių nusižengimų bylose tiek, kiek jos susijusios su turtinio pobūdžio išieškojimais, kitos institucijos ir pareigūnai, kurių sprendimų vykdymas civilinio proceso tvarka nustatytas įstatymuose, kartu pateikia antstoliui duomenis, patvirtinančius, kad pateikiamas vykdomasis dokumentas nėra įvykdytas ir turi būti vykdomas priverstine tvarka, taip pat atsako už šių duomenų teisingumą.
+2. Pateikdami išieškojimui vykdyti vykdomąjį dokumentą, Valstybinė mokesčių inspekcija dėl turtinio pobūdžio išieškojimų, kitos institucijos ir pareigūnai, kurių sprendimų vykdymas civilinio proceso tvarka nustatytas įstatymuose, kartu pateikia antstoliui duomenis, patvirtinančius, kad pateikiamas vykdomasis dokumentas nėra įvykdytas ir turi būti vykdomas priverstine tvarka, taip pat atsako už šių duomenų teisingumą.
 TAR pastaba. 650 straipsnio 2 dalies nuostatos taikomos ir administracinių teisės pažeidimų, numatytų Administracinių teisės pažeidimų kodekse, byloms.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2719](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26505
+[Nr. XIV-2806](../pakeitimai/2025/XIV-2806.md), 2024-06-25, paskelbta TAR 2024-07-05, i. k. 2024-12623
 
 3. Vykdomuosius dokumentus antstoliams paskirsto Antstolių informacinė sistema Sprendimų vykdymo instrukcijoje nustatyta tvarka: proporcingai visiems toje veiklos teritorijoje veikiantiems antstoliams atsižvelgiant į Sprendimų vykdymo instrukcijoje nustatytas vykdomųjų dokumentų kategorijas ir išieškotinų sumų dydžius, taip pat užtikrinant, kad naujas vykdomasis dokumentas dėl išieškojimo iš to paties skolininko būtų paskirtas vykdyti antstoliui, jau vykdančiam išieškojimą iš šio skolininko.
 Papildyta straipsnio dalimi:
@@ -9375,10 +9386,11 @@ Straipsnio pakeitimai:
 Papildyta straipsnio punktu:
 [Nr. XIV-2317](../pakeitimai/2023/XIV-2317.md), 2023-12-12, paskelbta TAR 2023-12-22, i. k. 2023-25069
 
-8) ar Valstybinė mokesčių inspekcija administracinių nusižengimų bylose tiek, kiek jos susijusios su turtinio pobūdžio išieškojimais, kitos institucijos ir pareigūnai, kurių sprendimų vykdymą civilinio proceso tvarka nustato įstatymai, patikrino, kad pateikiamas vykdomasis dokumentas nėra įvykdytas ir turi būti vykdomas priverstine tvarka;
+8) ar Valstybinė mokesčių inspekcija dėl turtinio pobūdžio išieškojimų, kitos institucijos ir pareigūnai, kurių sprendimų vykdymą civilinio proceso tvarka nustato įstatymai, patikrino, kad pateikiamas vykdomasis dokumentas nėra įvykdytas ir turi būti vykdomas priverstine tvarka;
 TAR pastaba. 651 straipsnio 2 dalies 7 punkto nuostatos taikomos ir administracinių teisės pažeidimų, numatytų Administracinių teisės pažeidimų kodekse, byloms.
 Straipsnio punkto pakeitimai:
 [Nr. XII-2719](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26505
+[Nr. XIV-2806](../pakeitimai/2025/XIV-2806.md), 2024-06-25, paskelbta TAR 2024-07-05, i. k. 2024-12623
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-2317](../pakeitimai/2023/XIV-2317.md), 2023-12-12, paskelbta TAR 2023-12-22, i. k. 2023-25069
 
