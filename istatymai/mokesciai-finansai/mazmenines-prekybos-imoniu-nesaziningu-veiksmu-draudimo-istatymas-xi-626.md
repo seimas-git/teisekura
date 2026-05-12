@@ -286,24 +286,34 @@ Papildyta straipsniu:
 
 4. Konkurencijos tarybos nutarimu laikinosios priemonės gali būti taikomos ne ilgesnį kaip 12 mėnesių laikotarpį; Konkurencijos tarybos nutarimu šis laikotarpis dar gali būti pratęstas. Jeigu yra būtina, laikinosios priemonės taikomos tol, kol Konkurencijos taryba priims galutinį nutarimą dėl pažeidimo.
 
-5. Konkurencijos tarybos nutarimas taikyti laikinąsias priemones gali būti skundžiamas Vilniaus apygardos administraciniam teismui per 10 kalendorinių dienų nuo jo įteikimo dienos. Skundo padavimas laikinųjų priemonių taikymo nesustabdo. Skundas turi būti išnagrinėtas ir sprendimas dėl jo priimtas per 45 kalendorines dienas nuo skundo gavimo dienos. Vilniaus apygardos administracinio teismo sprendimas gali būti skundžiamas Lietuvos vyriausiajam administraciniam teismui per 7 kalendorines dienas nuo sprendimo paskelbimo Lietuvos Respublikos administracinių bylų teisenos įstatymo nustatyta tvarka. Lietuvos vyriausiasis administracinis teismas apeliacinį skundą dėl Vilniaus apygardos administracinio teismo sprendimo turi išnagrinėti ir sprendimą dėl jo priimti per 45 kalendorines dienas nuo bylos gavimo teisme dienos.
+5. Konkurencijos tarybos nutarimas taikyti laikinąsias priemones gali būti skundžiamas Regionų administraciniam teismui per 10 kalendorinių dienų nuo jo įteikimo dienos. Skundo padavimas laikinųjų priemonių taikymo nesustabdo. Skundas turi būti išnagrinėtas ir sprendimas dėl jo priimtas per 45 kalendorines dienas nuo skundo gavimo dienos. Regionų administracinio teismo sprendimas gali būti skundžiamas Lietuvos vyriausiajam administraciniam teismui per 7 kalendorines dienas nuo sprendimo paskelbimo Lietuvos Respublikos administracinių bylų teisenos įstatymo nustatyta tvarka. Lietuvos vyriausiasis administracinis teismas apeliacinį skundą dėl Regionų administracinio teismo sprendimo turi išnagrinėti ir sprendimą dėl jo priimti per 45 kalendorines dienas nuo bylos gavimo teisme dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-900](../../pakeitimai/2026/XV-900.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08230
 
 Papildyta straipsniu:
 [Nr. XIV-410](../../pakeitimai/2021/XIV-410.md), 2021-06-17, paskelbta TAR 2021-07-02, i. k. 2021-15164
 
 94 straipsnis. Teismo leidimų įeiti į tikrinamos mažmeninės prekybos įmonės patalpas, teritoriją gavimo tvarka
 
-1. Konkurencijos tarybai priėmus nutarimą dėl tyrimo veiksmų, numatytų šio įstatymo 9 straipsnio 1 dalies 9 punkte, Konkurencijos tarybos įgaliotas pareigūnas pateikia Vilniaus apygardos administraciniam teismui prašymą dėl teismo leidimo įeiti į tikrinamos mažmeninės prekybos įmonės patalpas, teritoriją.
+1. Konkurencijos tarybai priėmus nutarimą dėl tyrimo veiksmų, numatytų šio įstatymo 9 straipsnio 1 dalies 9 punkte, Konkurencijos tarybos įgaliotas pareigūnas pateikia Regionų administraciniam teismui prašymą dėl teismo leidimo įeiti į tikrinamos mažmeninės prekybos įmonės patalpas, teritoriją.
+Straipsnio dalies pakeitimai:
+[Nr. XV-900](../../pakeitimai/2026/XV-900.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08230
 
 2. Prašyme dėl teismo leidimo įeiti į tikrinamos mažmeninės prekybos įmonės patalpas, teritoriją turi būti nurodytas mažmeninės prekybos įmonės pavadinimas, įtariamų pažeidimų pobūdis ir numatomi tyrimo veiksmai.
 
-3. Prašymą dėl teismo leidimo įeiti į tikrinamos mažmeninės prekybos įmonės patalpas, teritoriją išdavimo išnagrinėja Vilniaus apygardos administracinis teismas ir priima motyvuotą nutartį prašymą dėl teismo leidimo įeiti į tikrinamos mažmeninės prekybos įmonės patalpas, teritoriją patenkinti visiškai, patenkinti iš dalies arba atmesti.
+3. Prašymą dėl teismo leidimo įeiti į tikrinamos mažmeninės prekybos įmonės patalpas, teritoriją išdavimo išnagrinėja Regionų administracinis teismas ir priima motyvuotą nutartį prašymą dėl teismo leidimo įeiti į tikrinamos mažmeninės prekybos įmonės patalpas, teritoriją patenkinti visiškai, patenkinti iš dalies arba atmesti.
+Straipsnio dalies pakeitimai:
+[Nr. XV-900](../../pakeitimai/2026/XV-900.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08230
 
 4. Prašymas dėl teismo leidimo įeiti į tikrinamos mažmeninės prekybos įmonės patalpas, teritoriją turi būti išnagrinėtas ir nutartis priimta ne vėliau kaip per 72 valandas nuo prašymo dėl teismo leidimo įeiti į tikrinamos mažmeninės prekybos įmonės patalpas, teritoriją pateikimo momento.
 
-5. Konkurencijos taryba turi teisę Vilniaus apygardos administracinio teismo nutartį, kuria prašymas dėl teismo leidimo įeiti į tikrinamos mažmeninės prekybos įmonės patalpas, teritoriją atmestas arba patenkintas iš dalies, per 7 dienas nuo teismo nutarties paskelbimo dienos apskųsti Lietuvos vyriausiajam administraciniam teismui.
+5. Konkurencijos taryba turi teisę Regionų administracinio teismo nutartį, kuria prašymas dėl teismo leidimo įeiti į tikrinamos mažmeninės prekybos įmonės patalpas, teritoriją atmestas arba patenkintas iš dalies, per 7 dienas nuo teismo nutarties paskelbimo dienos apskųsti Lietuvos vyriausiajam administraciniam teismui.
+Straipsnio dalies pakeitimai:
+[Nr. XV-900](../../pakeitimai/2026/XV-900.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08230
 
-6. Lietuvos vyriausiasis administracinis teismas turi išnagrinėti skundą dėl Vilniaus apygardos administracinio teismo nutarties ne vėliau kaip per 7 dienas nuo šio skundo gavimo dienos. Konkurencijos tarybos atstovas turi teisę dalyvauti nagrinėjant skundą žodinio proceso tvarka.
+6. Lietuvos vyriausiasis administracinis teismas turi išnagrinėti skundą dėl Regionų administracinio teismo nutarties ne vėliau kaip per 7 dienas nuo šio skundo gavimo dienos. Konkurencijos tarybos atstovas turi teisę dalyvauti nagrinėjant skundą žodinio proceso tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-900](../../pakeitimai/2026/XV-900.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08230
 
 7. Lietuvos vyriausiojo administracinio teismo priimta nutartis yra galutinė ir neskundžiama.
 
@@ -478,3 +488,8 @@ Lietuvos Respublikos mažmeninės prekybos įmonių nesąžiningų veiksmų drau
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2921](../../pakeitimai/2024/XIV-2921.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13515
 Lietuvos Respublikos mažmeninės prekybos įmonių nesąžiningų veiksmų draudimo įstatymo Nr. XI-626 12 straipsnio pakeitimo įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-900](../../pakeitimai/2026/XV-900.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08230
+Lietuvos Respublikos mažmeninės prekybos įmonių nesąžiningų veiksmų draudimo įstatymo Nr. XI-626 9-3, 9-4 ir 12 straipsnių pakeitimo įstatymas
