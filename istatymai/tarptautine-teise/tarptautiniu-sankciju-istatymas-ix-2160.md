@@ -367,7 +367,9 @@ Jeigu poveikio priemones taikanti institucija, nustačiusi, kad pažeidimas vert
 
 1. Juridinis asmuo poveikio priemones taikančios institucijos sprendimu paskirtą baudą privalo sumokėti į valstybės biudžetą ne vėliau kaip per 3 mėnesius nuo sprendimo skirti baudą priėmimo dienos, o jeigu sprendimas skirti baudą buvo apskųstas, – ne vėliau kaip per 3 mėnesius nuo teismo sprendimo, kuriuo skundas buvo atmestas ar patenkintas iš dalies, įsiteisėjimo dienos.
 
-2. Poveikio priemones taikančios institucijos sprendimas skirti baudą yra vykdomasis dokumentas, vykdomas Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka. Jeigu poveikio priemones taikanti institucija, priėmusi sprendimą skirti baudą, yra mokesčių administratorius, baudos išieškojimui mutatis mutandis taikoma Lietuvos Respublikos mokesčių administravimo įstatymo nustatyta mokesčių priverstinio išieškojimo tvarka.
+2. Poveikio priemones taikančios institucijos sprendimas skirti baudą yra vykdomasis dokumentas, vykdomas Lietuvos Respublikos mokesčių administravimo įstatyme ir Lietuvos Respublikos civilinio proceso kodekse nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-912](../../pakeitimai/2026/XV-912.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08244
 
 19 straipsnis. Sprendimų apskundimas
 
@@ -498,3 +500,8 @@ Lietuvos Respublikos tarptautinių sankcijų įstatymo Nr. IX-2160 8 straipsnio 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-203](../../pakeitimai/2025/XV-203.md), 2025-05-15, paskelbta TAR 2025-05-20, i. k. 2025-08905
 Lietuvos Respublikos tarptautinių sankcijų įstatymo Nr. IX-2160 2 ir 13 straipsnių bei priedo pakeitimo ir Įstatymo papildymo 13-1 straipsniu įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-912](../../pakeitimai/2026/XV-912.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08244
+Lietuvos Respublikos tarptautinių sankcijų įstatymo Nr. IX-2160 18 straipsnio pakeitimo įstatymas
