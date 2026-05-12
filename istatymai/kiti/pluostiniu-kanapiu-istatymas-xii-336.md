@@ -598,7 +598,9 @@ Straipsnio punkto pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XV-125](../../pakeitimai/2025/XV-125.md), 2025-03-13, paskelbta TAR 2025-03-20, i. k. 2025-04579
 
-2. Nesumokėtas baudas išieško antstoliai, vykdydami pateiktus šio įstatymo 12 straipsnio 1 dalyje nurodytų institucijų nutarimus Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka. Nutarimas gali būti pateiktas vykdyti ne vėliau kaip per trejus metus nuo jo priėmimo dienos.
+2. Nutarimas dėl baudos skyrimo yra vykdomasis dokumentas, vykdomas Lietuvos Respublikos mokesčių administravimo įstatyme ir Lietuvos Respublikos civilinio proceso kodekse nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-887](../../pakeitimai/2026/XV-887.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08214
 
 20 straipsnis. Nutarimų dėl baudų skyrimo apskundimas
 
@@ -696,3 +698,8 @@ Lietuvos Respublikos pluoštinių kanapių įstatymo Nr. XII-336 2, 4 ir 8 strai
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-125](../../pakeitimai/2025/XV-125.md), 2025-03-13, paskelbta TAR 2025-03-20, i. k. 2025-04579
 Lietuvos Respublikos pluoštinių kanapių įstatymo Nr. XII-336 2, 3, 4, 12, 13, 14, 15, 16, 17, 18 ir 19 straipsnių pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-887](../../pakeitimai/2026/XV-887.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08214
+Lietuvos Respublikos pluoštinių kanapių įstatymo Nr. XII-336 19 straipsnio pakeitimo įstatymas
