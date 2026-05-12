@@ -588,7 +588,9 @@ Straipsnio dalies pakeitimai:
 
 2. Motyvuotu reklaminės veiklos subjekto prašymu priežiūros institucija turi teisę baudos arba jos dalies sumokėjimą atidėti iki trijų mėnesių, jeigu reklaminės veiklos subjektas sumokėti baudos laiku negali dėl objektyvių priežasčių.
 
-3. Priežiūros institucijos nutarimas dėl baudos skyrimo yra vykdomasis dokumentas, vykdomas Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka.
+3. Priežiūros institucijos nutarimas dėl baudos skyrimo yra vykdomasis dokumentas, vykdomas Lietuvos Respublikos mokesčių administravimo įstatyme ir Lietuvos Respublikos civilinio proceso kodekse nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-902](../../pakeitimai/2026/XV-902.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08232
 
 27 straipsnis. Priežiūros institucijos nutarimų ir jos įgaliotų pareigūnų sprendimų apskundimas
 
@@ -728,3 +730,8 @@ Lietuvos Respublikos reklamos įstatymo Nr. VIII-1871 12 ir 19 straipsnių pakei
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-3152](../../pakeitimai/2024/XIV-3152.md), 2024-11-12, paskelbta TAR 2024-11-20, i. k. 2024-20210
 Lietuvos Respublikos reklamos įstatymo Nr. VIII-1871 2 ir 12 straipsnių pakeitimo įstatymas
+
+19.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-902](../../pakeitimai/2026/XV-902.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08232
+Lietuvos Respublikos reklamos įstatymo Nr. VIII-1871 26 straipsnio pakeitimo įstatymas
