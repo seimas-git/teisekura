@@ -395,7 +395,9 @@ Straipsnio dalies pakeitimai:
 
 1. Prie skundo (prašymo, pareiškimo) pridedami šie priedai: skundžiamas aktas; jeigu skundas (prašymas, pareiškimas) buvo nagrinėtas administracinių ginčų komisijoje ar kitoje išankstinio ginčų nagrinėjimo ne teismo tvarka institucijoje, – tos administracinių ginčų komisijos ar institucijos sprendimas; jeigu būtina, – dokumentas, patvirtinantis reikalavimų ar prieštaravimų skundžiamai institucijai, įstaigai įteikimo datą; dokumentai ir kiti įrodymai, kuriais pareiškėjas grindžia savo reikalavimus. Kai skundas (prašymas, pareiškimas) paduodamas elektroninių ryšių priemonėmis, prie jo turi būti pridedamos ir priedų skaitmeninės kopijos. Elektroninės formos skundai (prašymai, pareiškimai) ir prie jų pridedamų priedų skaitmeninės kopijos pateikiami teisingumo ministro nustatyta tvarka.
 
-2. Išskyrus šio įstatymo 36 straipsnyje nustatytus atvejus, prie skundo (prašymo, pareiškimo) turi būti pridedamas žyminio mokesčio kvitas arba motyvuotas prašymas atleisti nuo žyminio mokesčio.
+2. Išskyrus šio įstatymo 36 straipsnyje nustatytus atvejus, teikiant skundą (prašymą, pareiškimą), turi būti pateikiami duomenys apie tai, kad žyminis mokestis yra sumokėtas, arba motyvuotas prašymas atleisti nuo žyminio mokesčio.
+Straipsnio dalies pakeitimai:
+[Nr. XV-923](../../pakeitimai/2026/XV-923.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08258
 
 3. Skundo (prašymo, pareiškimo) su priedais egzempliorių (kopijų) turi būti tiek, kad juos būtų galima įteikti kiekvienai proceso šaliai ir dar liktų egzempliorius teisme, išskyrus atvejus, kai skundas (prašymas, pareiškimas) paduodamas elektroninių ryšių priemonėmis arba kai dėl didelės apimties teismas leidžia nepateikti skundo (prašymo, pareiškimo) priedų proceso šalims. Tuo atveju, kai skundo (prašymo, pareiškimo) priedų egzempliorių (kopijų) pateikiama mažiau, negu yra proceso šalių, siunčiant skundo (prašymo, pareiškimo) kopiją proceso šalims, joms pranešama, kaip galima susipažinti su skundo (prašymo, pareiškimo) priedais.
 Straipsnio dalies pakeitimai:
@@ -511,7 +513,12 @@ BYLOS NAGRINĖJIMO IŠLAIDOS
 
 34 straipsnis. Žyminis mokestis
 
-Skundai (prašymai, pareiškimai) administraciniuose teismuose priimami ir nagrinėjami tik po to, kai sumokamas įstatymo nustatytas žyminis mokestis, išskyrus šio įstatymo nustatytus atvejus.
+1. Skundai (prašymai, pareiškimai) administraciniuose teismuose priimami ir nagrinėjami tik po to, kai sumokamas įstatymo nustatytas žyminis mokestis, išskyrus šio įstatymo nustatytus atvejus.
+
+2. Žyminio mokesčio mokėjimo, įskaitymo ir grąžinimo taisykles nustato Vyriausybė arba jos įgaliota institucija.
+
+Straipsnio pakeitimai:
+[Nr. XV-923](../../pakeitimai/2026/XV-923.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08258
 
 35 straipsnis. Žyminio mokesčio dydis
 
@@ -592,13 +599,22 @@ Administracinis teismas, atsižvelgdamas į turtinę fizinio asmens ar fizinių 
 
 8) kai žyminis mokestis sumokėtas už skundą (prašymą, pareiškimą), kuris žyminiu mokesčiu neapmokestinamas;
 
-9) skundą (prašymą, pareiškimą) palikus nenagrinėtą, kai pareiškėjas neprimoka trūkstamos žyminio mokesčio dalies.
-Papildyta straipsnio punktu:
-[Nr. XIV-1350](../../pakeitimai/2022/XIV-1350.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15445
+9) skundą (prašymą, pareiškimą) palikus nenagrinėtą, kai pareiškėjas neprimoka trūkstamos žyminio mokesčio dalies;
+
+10) kai žyminis mokestis sumokėtas neinicijavus teismo proceso ar procesinio veiksmo arba sumokėtas suklydus (nesant teisinio pagrindo mokėti žyminį mokestį).
 
 2. Jeigu teismas nutartimi patvirtina ginčo šalių sudarytą taikos sutartį, grąžinama 50 procentų sumokėto žyminio mokesčio.
 
-3. Žyminį mokestį grąžina Valstybinė mokesčių inspekcija prie Lietuvos Respublikos finansų ministerijos, remdamasi teismo ar teisėjo nutartimi, jeigu pareiškimas dėl žyminio mokesčio grąžinimo paduotas teismui ne vėliau kaip per dvejus metus nuo tos dienos, kurią priimta teisėjo nutartis atsisakyti priimti skundą (prašymą, pareiškimą) ar jį grąžinti, taip pat teismo nutartis nutraukti bylą ar skundą (prašymą, pareiškimą) palikti nenagrinėtą. Jeigu grąžinamas permokėtas žyminis mokestis arba žyminis mokestis, sumokėtas už skundą (prašymą, pareiškimą), kuris žyminiu mokesčiu neapmokestinamas, šis terminas skaičiuojamas nuo teismo sprendimo ar nutarties įsiteisėjimo dienos.
+3. Šio straipsnio 1 dalies 1–9 punktuose nustatytais atvejais žyminį mokestį šio įstatymo nustatyta tvarka grąžina Valstybinė mokesčių inspekcija prie Lietuvos Respublikos finansų ministerijos (toliau – Valstybinė mokesčių inspekcija) pagal žyminio mokesčio mokėtojo pareiškimą teismui dėl žyminio mokesčio grąžinimo, remdamasi teismo ar teisėjo nutartimi, o šio straipsnio 1 dalies 10 punkte nustatytu atveju žyminį mokestį Valstybinė mokesčių inspekcija grąžina Lietuvos Respublikos mokesčių administravimo įstatyme nustatyta tvarka pagal žyminio mokesčio mokėtojo Valstybinei mokesčių inspekcijai pateiktą prašymą.
+
+4. Žyminis mokestis grąžinamas pagal teismo ar teisėjo nutartį, jeigu pareiškimas dėl žyminio mokesčio grąžinimo paduotas teismui ne vėliau kaip per 2 metus nuo tos dienos, kurią priimta teisėjo nutartis atsisakyti priimti skundą (prašymą, pareiškimą) ar jį grąžinti, taip pat teismo nutartis nutraukti bylą ar skundą (prašymą, pareiškimą) palikti nenagrinėtą. Jeigu grąžinamas permokėtas žyminis mokestis arba žyminis mokestis, sumokėtas už skundą (prašymą, pareiškimą), kuris žyminiu mokesčiu neapmokestinamas, šis terminas skaičiuojamas nuo teismo sprendimo ar nutarties įsiteisėjimo dienos.
+
+5. Nustatęs šiame straipsnyje nurodytus žyminio mokesčio grąžinimo pagrindus, teismas nutartį dėl žyminio mokesčio grąžinimo gali priimti ir savo iniciatyva.
+
+6. Šiame straipsnyje nurodytais žyminio mokesčio grąžinimo pagrindais teismas gali suinteresuoto asmens prašymu faktiškai negrąžintą žyminio mokesčio sumą įskaityti kaip žyminio mokesčio įmoką už naują procesinį dokumentą.
+
+Straipsnio pakeitimai:
+[Nr. XV-923](../../pakeitimai/2026/XV-923.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08258
 
 39 straipsnis. Kitos bylos nagrinėjimo išlaidos
 
@@ -3208,3 +3224,8 @@ Dėl Lietuvos Respublikos administracinių bylų teisenos įstatymo 156 straipsn
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-292](../../pakeitimai/2025/XV-292.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11227
 Lietuvos Respublikos administracinių bylų teisenos įstatymo Nr. VIII-1029 156 straipsnio pakeitimo įstatymas
+
+39.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-923](../../pakeitimai/2026/XV-923.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08258
+Lietuvos Respublikos administracinių bylų teisenos įstatymo Nr. VIII-1029 25, 34 ir 38 straipsnių pakeitimo įstatymas
