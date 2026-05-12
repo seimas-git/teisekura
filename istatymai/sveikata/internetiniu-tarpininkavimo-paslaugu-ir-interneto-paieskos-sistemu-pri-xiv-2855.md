@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: TAR 2024-07-05, i. k. 2024-12641
+
 LIETUVOS RESPUBLIKOS
 INTERNETINIŲ TARPININKAVIMO PASLAUGŲ IR INTERNETO PAIEŠKOS SISTEMŲ PRIEŽIŪROS
 ĮSTATYMAS
@@ -264,7 +266,9 @@ Komercinių ir profesinių paslapčių apsaugą atliekant Reglamento (ES) 2019/1
 
 11. Motyvuotu teisės pažeidėjo prašymu Konkurencijos taryba turi teisę jam paskirtos baudos ar jos dalies sumokėjimą atidėti iki šešių mėnesių, jeigu teisės pažeidėjas sumokėti baudos laiku negali dėl priežasčių, kurias Konkurencijos taryba pripažįsta pateisinamomis dėl jų objektyvaus pobūdžio.
 
-12. Konkurencijos tarybos nutarimas dėl baudos skyrimo yra vykdomasis dokumentas, vykdomas Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka.
+12. Konkurencijos tarybos nutarimas dėl baudos skyrimo yra vykdomasis dokumentas, vykdomas Lietuvos Respublikos mokesčių administravimo įstatyme ir Lietuvos Respublikos civilinio proceso kodekse nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-898](../../pakeitimai/2026/XV-898.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08228
 
 IV SKYRIUS
 BAIGIAMOSIOS NUOSTATOS
@@ -296,3 +300,10 @@ priedas
 
 2019 m. birželio 20 d. Europos Parlamento ir Tarybos reglamentas (ES) 2019/1150 dėl verslo klientams teikiamų internetinių tarpininkavimo paslaugų sąžiningumo ir skaidrumo didinimo.
 _____________________
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-898](../../pakeitimai/2026/XV-898.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08228
+Lietuvos Respublikos internetinių tarpininkavimo paslaugų ir interneto paieškos sistemų priežiūros įstatymo Nr. XIV-2855 13 straipsnio pakeitimo įstatymas
