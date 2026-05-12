@@ -2518,7 +2518,9 @@ Straipsnio dalies naikinimas:
 
 1. Viešosios informacijos rengėjo ir (ar) skleidėjo, išskyrus radijo ir (ar) televizijos programų transliuotojus, retransliuotojus, televizijos programų ir (ar) atskirų programų platinimo internete paslaugų teikėjus ir (ar) užsakomųjų audiovizualinės žiniasklaidos paslaugų teikėjus, veikla gali būti laikinai sustabdoma arba nutraukiama šiame straipsnyje nustatytais atvejais.
 
-2. Inspektoriaus prašymu Vilniaus apygardos administracinis teismas gali sustabdyti viešosios informacijos rengėjo ir (ar) skleidėjo veiklą ne ilgiau kaip 3 mėnesiams, jeigu viešosios informacijos rengėjas ir (ar) skleidėjas akivaizdžiai, rimtai ir sunkiai pažeidžia šio įstatymo 19 straipsnio 1 dalies reikalavimus po to, kai buvo nustatytos visos šios sąlygos:
+2. Inspektoriaus prašymu Regionų administracinis teismas gali sustabdyti viešosios informacijos rengėjo ir (ar) skleidėjo veiklą ne ilgiau kaip 3 mėnesiams, jeigu viešosios informacijos rengėjas ir (ar) skleidėjas akivaizdžiai, rimtai ir sunkiai pažeidžia šio įstatymo 19 straipsnio 1 dalies reikalavimus po to, kai buvo nustatytos visos šios sąlygos:
+Straipsnio dalies pakeitimai:
+[Nr. XV-893](../../pakeitimai/2026/XV-893.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08223
 
 1) toks pažeidimas per paskutinius 12 mėnesių jau buvo padarytas ir už šį pažeidimą buvo taikytas įspėjimas ar kitos šiame įstatyme nustatytos poveikio priemonės;
 
@@ -2526,9 +2528,13 @@ Straipsnio dalies naikinimas:
 
 3) inspektorius viešosios informacijos rengėjui ir (ar) skleidėjui suteikė teisę duoti paaiškinimus ir būti išklausytam dėl įtariamo pažeidimo ir priemonių, kurių ketina imtis, jeigu toks pažeidimas pasikartos.
 
-3. Kai inspektorius savo iniciatyva ar gavęs iš nacionalinį saugumą užtikrinančios ar kitos kompetentingos institucijos informaciją nustato, kad viešosios informacijos rengėjas ir (ar) skleidėjas skleidžia šio įstatymo 19 straipsnio 1 dalies 1, 2 ar 3 punkte nurodytą neskelbtiną informaciją, kuri kenkia ar kelia pavojų visuomenės saugumui, įskaitant nacionalinio saugumo ir gynybos užtikrinimą, inspektorius turi teisę kreiptis į Vilniaus apygardos administracinį teismą dėl viešosios informacijos rengėjo ir (ar) skleidėjo veiklos sustabdymo nesilaikydamas šio straipsnio 2 dalyje nurodytų sąlygų.
+3. Kai inspektorius savo iniciatyva ar gavęs iš nacionalinį saugumą užtikrinančios ar kitos kompetentingos institucijos informacijos nustato, kad viešosios informacijos rengėjas ir (ar) skleidėjas skleidžia šio įstatymo 19 straipsnio 1 dalies 1, 2 ar 3 punkte nurodytą neskelbtiną informaciją, kuri kenkia ar kelia pavojų visuomenės saugumui, įskaitant nacionalinio saugumo ir gynybos užtikrinimą, inspektorius turi teisę kreiptis į Regionų administracinį teismą dėl viešosios informacijos rengėjo ir (ar) skleidėjo veiklos sustabdymo nesilaikydamas šio straipsnio 2 dalyje nurodytų sąlygų.
+Straipsnio dalies pakeitimai:
+[Nr. XV-893](../../pakeitimai/2026/XV-893.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08223
 
-4. Šio straipsnio 2 ir 3 dalyse numatytais atvejais kreipdamasis į Vilniaus apygardos administracinį teismą, inspektorius pateikia teismui objektyviais duomenimis (faktais) ir teisės aktų normomis pagrįstą prašymą dėl viešosios informacijos rengėjo ir (ar) skleidėjo veiklos sustabdymo, prašymo faktinį ir juridinį pagrindą patvirtinančių dokumentų kopijas ir kitą būtiną medžiagą. Vilniaus apygardos administracinis teismas turi priimti sprendimą laikinai sustabdyti viešosios informacijos rengėjo ir (ar) skleidėjo veiklą arba atmesti prašymą ne vėliau kaip per 30 dienų nuo prašymo priėmimo dienos. Vilniaus apygardos administracinio teismo sprendimas per 14 dienų nuo jo paskelbimo dienos gali būti apeliacine tvarka skundžiamas Lietuvos vyriausiajam administraciniam teismui. Lietuvos vyriausiasis administracinis teismas apeliacinį skundą turi išnagrinėti ne vėliau kaip per 30 dienų nuo jo priėmimo dienos. Teismo sprendime gali būti duodami privalomi nurodymai elektroninės informacijos prieglobos paslaugų teikėjams ir viešųjų elektroninių ryšių tinklų ir (ar) viešųjų elektroninių ryšių paslaugų teikėjams panaikinti galimybę pasiekti visuomenės informavimo priemones, o leidinių pardavėjams, leidinių pristatymo ar kitokių platinimo paslaugų teikėjams – privalomi nurodymai sustabdyti leidinių pardavimą, pristatymą ar platinimą.
+4. Šio straipsnio 2 ir 3 dalyse numatytais atvejais kreipdamasis į Regionų administracinį teismą, inspektorius pateikia teismui objektyviais duomenimis (faktais) ir teisės aktų normomis pagrįstą prašymą dėl viešosios informacijos rengėjo ir (ar) skleidėjo veiklos sustabdymo, prašymo faktinį ir juridinį pagrindą patvirtinančių dokumentų kopijas ir kitą būtiną medžiagą. Regionų administracinis teismas turi priimti sprendimą laikinai sustabdyti viešosios informacijos rengėjo ir (ar) skleidėjo veiklą arba atmesti prašymą ne vėliau kaip per 30 dienų nuo prašymo priėmimo dienos. Regionų administracinio teismo sprendimas per 14 dienų nuo jo paskelbimo dienos gali būti apeliacine tvarka skundžiamas Lietuvos vyriausiajam administraciniam teismui. Lietuvos vyriausiasis administracinis teismas apeliacinį skundą turi išnagrinėti ne vėliau kaip per 30 dienų nuo jo priėmimo dienos. Teismo sprendime gali būti duodami privalomi nurodymai elektroninės informacijos prieglobos paslaugų teikėjams ir viešųjų elektroninių ryšių tinklų ir (ar) viešųjų elektroninių ryšių paslaugų teikėjams panaikinti galimybę pasiekti visuomenės informavimo priemones, o leidinių pardavėjams, leidinių pristatymo ar kitokių platinimo paslaugų teikėjams – privalomi nurodymai sustabdyti leidinių pardavimą, pristatymą ar platinimą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-893](../../pakeitimai/2026/XV-893.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08223
 
 5. Viešosios informacijos rengėjo ir (ar) skleidėjo veikla gali būti nutraukiama tuo atveju, jeigu per paskutinius 12 mėnesių teismas jau buvo bent kartą sustabdęs jo veiklą šio straipsnio 4 dalyje nustatyta tvarka ir viešosios informacijos rengėjas ir (ar) skleidėjas pakartotinai padaro šio įstatymo 19 straipsnio 1 dalies pažeidimą. Sprendimas dėl viešosios informacijos rengėjo ir (ar) skleidėjo veiklos nutraukimo priimamas mutatis mutandis šio straipsnio 4 dalyje nustatyta tvarka.
 
@@ -3012,3 +3018,8 @@ Lietuvos Respublikos visuomenės informavimo įstatymo Nr. I-1418 47 ir 49 strai
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-319](../../pakeitimai/2025/XV-319.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11983
 Lietuvos Respublikos visuomenės informavimo įstatymo Nr. I-1418 50 straipsnio pakeitimo įstatymas
+
+41.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-893](../../pakeitimai/2026/XV-893.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08223
+Lietuvos Respublikos visuomenės informavimo įstatymo Nr. I-1418 2, 19-1, 19-2, 48 ir 52 straipsnių pakeitimo įstatymas
