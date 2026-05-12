@@ -607,7 +607,9 @@ Papildyta straipsniu:
 
 1. Tarnybos nutarimu paskirtos baudos į valstybės biudžetą sumokamos ne vėliau kaip per vieną mėnesį nuo tos dienos, kurią juridinis asmuo arba jo įgaliotas atstovas gavo Tarnybos nutarimą dėl baudos už šio įstatymo 25 straipsnio 1, 2, 3 dalyse nurodytus pažeidimus paskyrimo, apskundus tokį nutarimą, – ne vėliau kaip per vieną mėnesį nuo teismo sprendimo, kuriuo skundas nepatenkintas, įsiteisėjimo.
 
-2. Tarnybos nutarimas dėl baudos už šio įstatymo 25 straipsnio 1, 2, 3 dalyse nurodytus pažeidimus skyrimo yra vykdomasis dokumentas, vykdomas Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka, pasibaigus šiame įstatyme nustatytam baudų sumokėjimo į valstybės biudžetą terminui. Tarnybos nutarimas gali būti pateikiamas vykdyti ne vėliau kaip per trejus metus nuo jo priėmimo dienos. Šis terminas pratęsiamas tokiam laikui, kokiam teismo sprendimu buvo sustabdytas Tarnybos nutarimo skirti baudą vykdymas.
+2. Tarnybos nutarimas dėl baudos už šio įstatymo 25 straipsnio 1, 2, 3 dalyse nurodytus pažeidimus skyrimo yra vykdomasis dokumentas, vykdomas Lietuvos Respublikos mokesčių administravimo įstatyme ir Lietuvos Respublikos civilinio proceso kodekse nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-888](../../pakeitimai/2026/XV-888.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08216
 
 Papildyta straipsniu:
 [Nr. XIV-296](../../pakeitimai/2021/XIV-296.md), 2021-05-13, paskelbta TAR 2021-05-27, i. k. 2021-11765
@@ -694,3 +696,8 @@ Lietuvos Respublikos augalų apsaugos įstatymo Nr. I-1069 24 straipsnio ir prie
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1578](../../pakeitimai/2022/XIV-1578.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25128
 Lietuvos Respublikos augalų apsaugos įstatymo Nr. I-1069 22 straipsnio pakeitimo įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-888](../../pakeitimai/2026/XV-888.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08216
+Lietuvos Respublikos augalų apsaugos įstatymo Nr. I-1069 29 straipsnio pakeitimo įstatymas
