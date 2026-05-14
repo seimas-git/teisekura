@@ -100,9 +100,13 @@ Straipsnio dalies pakeitimai:
 
 23. Branduolinių medžiagų saugykla – statinių, konstrukcijų, sistemų ir komponentų, skirtų branduolinėms medžiagoms saugoti, visuma.
 
-24. Fizinis asmuo – valstybės narės pilietis ar kitas fizinis asmuo, kuris naudojasi Europos Sąjungos teisės aktuose jam suteiktomis judėjimo teisėmis.
+24. Fizinis asmuo – Europos Sąjungos valstybės narės ar Europos ekonominės erdvės valstybės pilietis ar kitas fizinis asmuo, kuris naudojasi Europos Sąjungos teisės aktuose jam suteiktomis judėjimo valstybėse narėse teisėmis.
+Straipsnio dalies pakeitimai:
+[Nr. XV-930](../../pakeitimai/2026/XV-930.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08537
 
-25. Juridinis asmuo – valstybėje narėje įsteigtas juridinis asmuo ar kita organizacija arba jų padalinys, teisės aktų nustatyta tvarka vykdantys ekonominę ir (ar) ūkinę komercinę veiklą Lietuvos Respublikoje, kitoje Europos Sąjungos valstybėje narėje ar Europos ekonominės erdvės valstybėje.
+25. Juridinis asmuo – Europos Sąjungos valstybėje narėje ar Europos ekonominės erdvės valstybėje įsteigtas juridinis asmuo ar kita organizacija arba jų padalinys, vykdantys ekonominę ir (ar) ūkinę komercinę veiklą Europos Sąjungos valstybėje narėje ar Europos ekonominės erdvės valstybėje.
+Straipsnio dalies pakeitimai:
+[Nr. XV-930](../../pakeitimai/2026/XV-930.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08537
 
 26. Leidimas – įgaliotosios institucijos išduodamas dokumentas, kuriuo suteikiama teisė vykdyti šiame dokumente nurodytą veiklą ir (ar) darbus, kuriems vadovaujantis Branduolinės saugos įstatymo 22 straipsnio 2 dalimi yra reikalingas leidimas, laikantis leidimais reguliuojamą veiklą reglamentuojančių teisės aktų reikalavimų.
 Straipsnio dalies pakeitimai:
@@ -158,7 +162,9 @@ Papildyta straipsnio dalimi:
 Papildyta straipsnio dalimi:
 [Nr. XIV-573](../../pakeitimai/2021/XIV-573.md), 2021-10-14, paskelbta TAR 2021-10-20, i. k. 2021-21913
 
-41. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos branduolinės saugos įstatyme (toliau – Branduolinės saugos įstatymas), Lietuvos Respublikos radiacinės saugos įstatyme (toliau – Radiacinės saugos įstatymas) ir Lietuvos Respublikos radioaktyviųjų atliekų tvarkymo įstatyme (toliau – Radioaktyviųjų atliekų tvarkymo įstatymas).
+41. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos aviacijos įstatyme, Lietuvos Respublikos branduolinės saugos įstatyme, Lietuvos Respublikos radiacinės saugos įstatyme, Lietuvos Respublikos radioaktyviųjų atliekų tvarkymo įstatyme, Lietuvos Respublikos valstybės tarnybos įstatyme ir Lietuvos Respublikos vietos savivaldos įstatyme.
+Straipsnio dalies pakeitimai:
+[Nr. XV-930](../../pakeitimai/2026/XV-930.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08537
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XII-842](../../pakeitimai/2014/XII-842.md), 2014-04-17, paskelbta TAR 2014-04-29, i. k. 2014-04865
 [Nr. XIII-287](../../pakeitimai/2017/XIII-287.md), 2017-04-20, paskelbta TAR 2017-05-02, i. k. 2017-07277
@@ -227,7 +233,9 @@ Lietuvos Respublikos Seimas (toliau – Seimas):
 
 2) įvertinusi branduolinės energetikos objekto statybos ekonominius ir visuomeninius poreikius, rengia ir teikia Seimui įstatymą dėl naujos branduolinės (atominės) elektrinės ar atskiro branduolinės (atominės) elektrinės energijos bloko, ar neenergetinio branduolinio reaktoriaus statybos, taip pat dėl branduolinės (atominės) elektrinės ar atskiro branduolinės (atominės) elektrinės energijos bloko, ar neenergetinio branduolinio reaktoriaus eksploatavimo nutraukimo;
 
-3) Lietuvos Respublikos įstatymų nustatyta tvarka priima nutarimą dėl naujos branduolinės (atominės) elektrinės ar atskiro branduolinės (atominės) elektrinės energijos bloko, ar neenergetinio branduolinio reaktoriaus statybos pradžios, taip pat priima nutarimą dėl kitų branduolinės energetikos objektų statybos;
+3) priima nutarimą dėl naujos branduolinės (atominės) elektrinės ar atskiro branduolinės (atominės) elektrinės energijos bloko, ar neenergetinio branduolinio reaktoriaus statybos pradžios, taip pat priima nutarimą dėl kitų branduolinės energetikos objektų statybos;
+Straipsnio punkto pakeitimai:
+[Nr. XV-930](../../pakeitimai/2026/XV-930.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08537
 
 4) tvirtina branduolinės energetikos srities veiklos licencijų ir leidimų išdavimo taisykles arba paveda šias taisykles tvirtinti įgaliotai institucijai;
 
@@ -241,11 +249,15 @@ Straipsnio punkto pakeitimai:
 Papildyta straipsnio punktu:
 [Nr. XIII-287](../../pakeitimai/2017/XIII-287.md), 2017-04-20, paskelbta TAR 2017-05-02, i. k. 2017-07277
 
-8) tvirtina fizinių asmenų tikrinimo, ar yra šio įstatymo 50 straipsnio 3 dalyje nurodytų aplinkybių, informacijos apie patikrintus fizinius asmenis nuolatinio stebėjimo ir tokios informacijos teikimo tvarkos aprašą. Šiame apraše nustatoma fizinių asmenų, kurie dėl jiems priskirtų funkcijų ar pavesto darbo turi įgyti teisę be palydos patekti į branduolinės energetikos objektų apsaugos zonas ir (ar) branduolinės energetikos objekto aikštelę, teisę be palydos dalyvauti vežant (vairuoti transporto priemonę, krovinį pakuoti, krauti, iškrauti, perkrauti, lydėti ar laikinai sandėliuoti (toliau – dalyvauti vežant) Branduolinės saugos įstatymo 1 priede nurodytas branduolines medžiagas nustatytais kiekiais ir (ar) branduolinio kuro ciklo medžiagas, tikrinimo tvarka,  nuolatinio informacijos apie patikrintus fizinius asmenis stebėjimo tvarka ir tokios informacijos teikimo pareiškėjams ar licencijų turėtojams, taip pat pareiškėjų ar licencijų turėtojų veiklos priežiūrą vykdančioms institucijoms ar įstaigoms (toliau – priežiūrą vykdančios institucijos ar įstaigos) tvarka;
+8) tvirtina fizinių asmenų tikrinimo, ar yra šio įstatymo 50 straipsnio 3 dalyje nurodytų aplinkybių, informacijos apie patikrintus fizinius asmenis nuolatinio stebėjimo ir tokios informacijos teikimo tvarkos aprašą. Šiame apraše nustatoma fizinių asmenų, kurie dėl jiems priskirtų funkcijų ar pavesto darbo turi įgyti teisę be palydos patekti į branduolinės energetikos objektų apsaugos zonas, išskyrus riboto patekimo zoną, ar branduolinės energetikos objekto aikštelę, teisę be palydos dalyvauti vežant (vairuoti transporto priemonę, krovinį pakuoti, krauti, iškrauti, perkrauti, lydėti ar laikinai sandėliuoti (toliau – dalyvauti vežant) Branduolinės saugos įstatymo 1 priede nurodytas branduolines medžiagas nustatytais kiekiais ir (ar) branduolinio kuro ciklo medžiagas, tikrinimo tvarka, nuolatinio informacijos apie patikrintus fizinius asmenis stebėjimo tvarka ir tokios informacijos teikimo pareiškėjams ar licencijų turėtojams, taip pat pareiškėjų ar licencijų turėtojų veiklos priežiūrą vykdančioms institucijoms ar įstaigoms (toliau – priežiūrą vykdančios institucijos ar įstaigos) tvarka;
 Papildyta straipsnio punktu:
 [Nr. XIII-287](../../pakeitimai/2017/XIII-287.md), 2017-04-20, paskelbta TAR 2017-05-02, i. k. 2017-07277
+Straipsnio punkto pakeitimai:
+[Nr. XV-930](../../pakeitimai/2026/XV-930.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08537
 
-9) atlieka kitas šio įstatymo, kitų įstatymų ir teisės aktų nustatytas funkcijas.
+9) atlieka kitas šio įstatymo, kitų įstatymų ir teisės aktų jai nustatytas funkcijas, susijusias su branduolinės energetikos srities veikla.
+Straipsnio punkto pakeitimai:
+[Nr. XV-930](../../pakeitimai/2026/XV-930.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08537
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIII-287](../../pakeitimai/2017/XIII-287.md), 2017-04-20, paskelbta TAR 2017-05-02, i. k. 2017-07277
 
@@ -285,57 +297,63 @@ Lietuvos Respublikos energetikos ministerija (toliau – Energetikos ministerija
 
 7) atlieka kitas šio įstatymo, kitų įstatymų ir teisės aktų nustatytas funkcijas.
 
-10 straipsnis. Lietuvos Respublikos sveikatos apsaugos ministerijos ar jos įgaliotų institucijų kompetencija
+10 straipsnis. Lietuvos Respublikos sveikatos apsaugos ministerijos ar sveikatos apsaugos ministro įgaliotų institucijų kompetencija
 
-Lietuvos Respublikos sveikatos apsaugos ministerija (toliau – Sveikatos apsaugos ministerija) ar jos įgaliota institucija:
+Sveikatos apsaugos ministerija ar sveikatos apsaugos ministro įgaliota institucija:
 
 1) nustato branduolinės energetikos objektuose dirbančiųjų sveikatos tikrinimo reikalavimus bei prižiūri ir kontroliuoja, kaip jų laikomasi;
 
-2) pagal kompetenciją Lietuvos Respublikos planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymo (toliau – Planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymas) nustatyta tvarka dalyvauja branduolinės energetikos objektų poveikio aplinkai vertinimo procese, vertinant branduolinės energetikos objektų galimą įtaką visuomenės sveikatai;
+2) Lietuvos Respublikos planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatymo nustatyta tvarka dalyvauja branduolinės energetikos objektų poveikio aplinkai vertinimo procese, vertinant branduolinės energetikos objektų galimą įtaką visuomenės sveikatai;
 
-3) atlieka kitas šio įstatymo, kitų įstatymų ir teisės aktų nustatytas funkcijas.
+3) atlieka kitas šio įstatymo, kitų įstatymų ir teisės aktų Sveikatos apsaugos ministerijai ar sveikatos apsaugos ministro įgaliotai institucijai nustatytas funkcijas, susijusias su branduolinės energetikos srities veikla.
 
-11 straipsnis. Lietuvos Respublikos aplinkos ministerijos ar jos įgaliotų institucijų kompetencija
+Straipsnio pakeitimai:
+[Nr. XV-930](../../pakeitimai/2026/XV-930.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08537
 
-Lietuvos Respublikos aplinkos ministerija (toliau – Aplinkos ministerija) ar jos įgaliota institucija:
+11 straipsnis. Lietuvos Respublikos aplinkos ministerijos ar aplinkos ministro įgaliotų institucijų kompetencija
 
-1) teisės aktų nustatyta tvarka atlieka branduolinės energetikos objektų statinių valstybinę statybos priežiūrą;
+Aplinkos ministerija ar aplinkos ministro įgaliota institucija:
 
-2) Neteko galios nuo 2021-01-01
-Straipsnio punkto naikinimas:
-[Nr. XIII-3366](../../pakeitimai/2020/XIII-3366.md), 2020-11-05, paskelbta TAR 2020-11-20, i. k. 2020-24522
+1) atlieka branduolinės energetikos objektų statinių valstybinę statybos priežiūrą;
 
-3) Neteko galios nuo 2021-01-01
-Straipsnio punkto naikinimas:
-[Nr. XIII-3366](../../pakeitimai/2020/XIII-3366.md), 2020-11-05, paskelbta TAR 2020-11-20, i. k. 2020-24522
+2) atlieka kitas šio įstatymo, kitų įstatymų ir teisės aktų Aplinkos ministerijai ar aplinkos ministro įgaliotai institucijai nustatytas funkcijas, susijusias su branduolinės energetikos srities veikla.
 
-4) atlieka kitas šio įstatymo, kitų įstatymų ir teisės aktų nustatytas funkcijas.
+Straipsnio pakeitimai:
+[Nr. XV-930](../../pakeitimai/2026/XV-930.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08537
 
-12 straipsnis. Lietuvos Respublikos socialinės apsaugos ir darbo ministerijos ir jos įgaliotų institucijų kompetencija
+12 straipsnis. Neteko galios nuo 2026-06-02
+Straipsnio naikinimas:
+[Nr. XV-930](../../pakeitimai/2026/XV-930.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08537
 
-1. Lietuvos Respublikos socialinės apsaugos ir darbo ministerija (toliau – Socialinės apsaugos ir darbo ministerija) koordinuoja potencialiai pavojingų įrenginių priežiūrą, kurią atlieka įgaliotosios įrenginių techninės būklės tikrinimo įstaigos Lietuvos Respublikos potencialiai pavojingų įrenginių priežiūros įstatymo nustatyta tvarka.
+13 straipsnis. Lietuvos Respublikos švietimo, mokslo ir sporto ministerijos kompetencija
 
-2. Lietuvos Respublikos valstybinė darbo inspekcija kontroliuoja, kaip laikomasi darbo, darbų saugos ir su jais susijusių teisės aktų reikalavimų.
+Švietimo, mokslo ir sporto ministerija kartu su Energetikos ministerija, atsižvelgdamos į Lietuvos Respublikoje vykdomų ir (ar) planuojamų vykdyti branduolinės energetikos srities veiklų pobūdį ir mastą, organizuoja branduolinės energetikos srities specialistų, įskaitant specialistus, turinčius su branduolinės energetikos objekto sauga susijusių pareigų, parengimą.
 
-13 straipsnis. Lietuvos Respublikos švietimo ir mokslo ministerijos kompetencija
-
-Lietuvos Respublikos švietimo ir mokslo ministerija organizuoja branduolinės energetikos srities specialistų, įskaitant specialistus, turinčius su branduolinės energetikos objekto sauga susijusių pareigų, švietimo, mokslo ir mokymo programų, taip pat kitų priemonių rengimą ir įgyvendinimą, be kita ko, siekiant palaikyti ir toliau plėtoti kompetenciją ir žinias branduolinės saugos srityje.
+Straipsnio pakeitimai:
+[Nr. XV-930](../../pakeitimai/2026/XV-930.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08537
 
 14 straipsnis. Lietuvos Respublikos krašto apsaugos ministerijos kompetencija
 
-Lietuvos Respublikos krašto apsaugos ministerija (toliau – Krašto apsaugos ministerija):
+Krašto apsaugos ministerija:
 
-1) dalyvauja sudarant ir vykdant branduolinės (atominės) elektrinės ir kitų branduolinės energetikos objektų antiteroristinės ir antiintervencinės tarpžinybinės sąveikos planus;
+1) dalyvauja sudarant ir vykdant branduolinės (atominės) elektrinės ir kitų branduolinės energetikos objektų antiteroristinės tarpžinybinės sąveikos planą;
 
-2) teisės aktų nustatyta tvarka dalyvauja užtikrinant branduolinės energetikos objektų fizinę saugą;
+2) dalyvauja užtikrinant branduolinės energetikos objektų fizinę saugą;
 
-3) teisės aktų nustatyta tvarka padeda likviduoti branduolinių ir (ar) radiologinių avarijų padarinius;
+3) padeda likviduoti branduolinių ir (ar) radiologinių avarijų padarinius;
 
-4) atlieka kitas šio įstatymo, kitų įstatymų ir teisės aktų nustatytas funkcijas.
+4) atlieka kitas šio įstatymo, kitų įstatymų ir teisės aktų jai nustatytas funkcijas, susijusias su branduolinės energetikos srities veikla.
 
-15 straipsnis. Lietuvos Respublikos vidaus reikalų ministerijos ar jos įgaliotų institucijų kompetencija
+Straipsnio pakeitimai:
+[Nr. XV-930](../../pakeitimai/2026/XV-930.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08537
+
+15 straipsnis. Lietuvos Respublikos vidaus reikalų ministerijos ar vidaus reikalų ministro įgaliotų institucijų kompetencija
+Pakeistas straipsnio pavadinimas:
+[Nr. XV-930](../../pakeitimai/2026/XV-930.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08537
 
 Lietuvos Respublikos vidaus reikalų ministerija (toliau – Vidaus reikalų ministerija) ar jos įgaliotos institucijos:
+Straipsnio dalies pakeitimai:
+[Nr. XV-930](../../pakeitimai/2026/XV-930.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08537
 
 1) užtikrina branduolinės energetikos objektų priešgaisrinę saugą, atlieka gaisrų gesinimo, žmonių ir turto gelbėjimo, gaisrų padarinių mažinimo darbus ir jiems vadovauja;
 
@@ -343,7 +361,9 @@ Lietuvos Respublikos vidaus reikalų ministerija (toliau – Vidaus reikalų min
 
 3) derina Valstybinės atominės energetikos saugos inspekcijos rengiamus branduolinės energetikos objektų saugai svarbių konstrukcijų, sistemų ir komponentų priešgaisrinės saugos reikalavimus;
 
-4) derina branduolinės energetikos objektų darbuotojų priešgaisrinės saugos mokymo programas ir dalyvauja šių objektų vadovaujančių darbuotojų žinių patikrinimuose;
+4) derina branduolinės energetikos objektų darbuotojų priešgaisrinės saugos mokymo programas;
+Straipsnio punkto pakeitimai:
+[Nr. XV-930](../../pakeitimai/2026/XV-930.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08537
 
 5) vykdo ir užtikrina branduolinės energetikos objektų, išskyrus Maišiagalos radioaktyviųjų atliekų saugyklą, fizinę apsaugą, įskaitant riboto patekimo ir saugomų zonų kontrolę, ir per Lietuvos Respublikos teritoriją vežamų Branduolinės saugos įstatymo 1 priede nurodytų branduolinių medžiagų nustatytais kiekiais krovinių fizinę apsaugą pagal Valstybinės atominės energetikos saugos inspekcijos viršininko nustatytus reikalavimus;
 Straipsnio punkto pakeitimai:
@@ -354,9 +374,13 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XIV-573](../../pakeitimai/2021/XIV-573.md), 2021-10-14, paskelbta TAR 2021-10-20, i. k. 2021-21913
 
-7) sudaro, koordinuoja ir vykdo branduolinės (atominės) elektrinės ir kitų branduolinės energetikos objektų antiteroristinės ir antiintervencinės tarpžinybinės sąveikos planus;
+7) sudaro, koordinuoja ir vykdo branduolinės (atominės) elektrinės ir kitų branduolinės energetikos objektų antiteroristinės tarpžinybinės sąveikos planą;
+Straipsnio punkto pakeitimai:
+[Nr. XV-930](../../pakeitimai/2026/XV-930.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08537
 
-8) tiria ir kontroliuoja kriminogeninę padėtį branduolinės energetikos objektų ir branduolinės energetikos objektų aikštelių regionuose;
+8) Neteko galios nuo 2026-06-02
+Straipsnio punkto naikinimas:
+[Nr. XV-930](../../pakeitimai/2026/XV-930.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08537
 Straipsnio punkto pakeitimai:
 [Nr. XIII-287](../../pakeitimai/2017/XIII-287.md), 2017-04-20, paskelbta TAR 2017-05-02, i. k. 2017-07277
 
@@ -370,44 +394,49 @@ Straipsnio punkto pakeitimai:
 
 12) kartu su kitomis valstybės institucijomis organizuoja gyventojų apsaugos branduolinių ir radiologinių avarijų atveju pratybas;
 
-13) priežiūrą vykdančioms institucijoms ar įstaigoms, pareiškėjams ar licencijų turėtojams teikia informaciją apie tai, ar yra šio įstatymo 50 straipsnio 3 dalies 2, 3, 4, 5, 10, 11, 12 punktuose nurodytų aplinkybių;
+13) priežiūrą vykdančioms institucijoms ar įstaigoms, pareiškėjams ar licencijų turėtojams teikia informaciją apie tai, ar yra šio įstatymo 50 straipsnio 3 dalies 2, 3, 4, 5, 6, 7, 8, 13 ir 14 punktuose nurodytų aplinkybių;
 Papildyta straipsnio punktu:
 [Nr. XIII-287](../../pakeitimai/2017/XIII-287.md), 2017-04-20, paskelbta TAR 2017-05-02, i. k. 2017-07277
 Straipsnio punkto pakeitimai:
 [Nr. XIII-1913](../../pakeitimai/2017/XIII-654.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00846
+[Nr. XV-930](../../pakeitimai/2026/XV-930.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08537
 
-14) atlieka kitas šio įstatymo, kitų įstatymų ir teisės aktų nustatytas funkcijas.
+14) atlieka kitas šio įstatymo, kitų įstatymų ir teisės aktų Vidaus reikalų ministerijai ar vidaus reikalų ministro įgaliotoms institucijoms nustatytas funkcijas, susijusias su branduolinės energetikos srities veikla.
+Straipsnio punkto pakeitimai:
+[Nr. XV-930](../../pakeitimai/2026/XV-930.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08537
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIII-287](../../pakeitimai/2017/XIII-287.md), 2017-04-20, paskelbta TAR 2017-05-02, i. k. 2017-07277
 
 16 straipsnis. Lietuvos Respublikos valstybės saugumo departamento kompetencija
 
-Lietuvos Respublikos valstybės saugumo departamentas (toliau – Valstybės saugumo departamentas):
+Valstybės saugumo departamentas:
 
-1) siekiant apsaugoti valstybės saugumo interesus, pagal kompetenciją renka, analizuoja ir teikia informaciją apie grėsmes branduolinės energetikos objektams;
+1) siekdamas apsaugoti valstybės saugumo interesus, šio įstatymo 35 straipsnio 6 dalyje nurodyta tvarka renka, analizuoja ir teikia informaciją apie grėsmes branduolinės energetikos objektams ir branduolinėms medžiagoms;
 
-2) priežiūrą vykdančioms institucijoms ar įstaigoms, pareiškėjams ar licencijų turėtojams teikia informaciją apie tai, ar yra šio įstatymo 50 straipsnio 3 dalies 6, 7, 8, 15 punktuose nurodytų aplinkybių;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-1913](../../pakeitimai/2017/XIII-654.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00846
+2) priežiūrą vykdančioms institucijoms ar įstaigoms, pareiškėjams ar licencijų turėtojams teikia informaciją apie tai, ar yra šio įstatymo 50 straipsnio 3 dalies 9, 10, 11 ir 17 punktuose nurodytų aplinkybių;
 
-3) dalyvauja kuriant ir vykdant branduolinės (atominės) elektrinės ir kitų branduolinės energetikos objektų antiteroristinės ir antiintervencinės tarpžinybinės sąveikos planus.
+3) dalyvauja kuriant ir vykdant branduolinės (atominės) elektrinės ir kitų branduolinės energetikos objektų antiteroristinės tarpžinybinės sąveikos planą.
 
 Straipsnio pakeitimai:
 [Nr. XIII-287](../../pakeitimai/2017/XIII-287.md), 2017-04-20, paskelbta TAR 2017-05-02, i. k. 2017-07277
+[Nr. XV-930](../../pakeitimai/2026/XV-930.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08537
 
-17 straipsnis. Savivaldybių institucijų kompetencija
+17 straipsnis. Savivaldybės tarybos ir savivaldybės mero kompetencija
 
-Savivaldybių institucijos pagal kompetenciją:
+1. Savivaldybės taryba:
 
-1) Lietuvos Respublikos įstatymuose ir kituose teisės aktuose nustatyta tvarka gauna informaciją apie branduolinės energetikos objektų, esančių savivaldybės teritorijoje, veiklą ar eksploatavimo nutraukimą, įgaliotoms valstybės institucijoms teikia pasiūlymus dėl tokių branduolinės energetikos objektų statybos, veiklos, jos priežiūros ir kontrolės;
+1) įgaliotoms valstybės institucijoms teikia pasiūlymus dėl planuojamų ir (ar) esančių savivaldybės teritorijoje branduolinės energetikos objektų statybos, veiklos, jos priežiūros ir kontrolės;
 
-2) vadovaudamosi Vyriausybės patvirtintu valstybiniu gyventojų apsaugos planu branduolinės ar radiologinės avarijos atveju, parengties branduolinėms ir (ar) radiologinėms avarijoms pagrindimą ir numatomas prevencines priemones išdėsto savivaldybės ekstremaliųjų situacijų valdymo plane;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-654](../../pakeitimai/2017/XIII-287.md), 2017-09-28, paskelbta TAR 2017-10-09, i. k. 2017-16004
+2) atlieka kitas šio įstatymo, kitų įstatymų ir teisės aktų jai nustatytas funkcijas, susijusias su branduolinės energetikos srities veikla.
 
-3) branduolinės ir radiologinės avarijos atveju informuoja gyventojus apie radiacinę padėtį branduolinės energetikos objektų buvimo vietose ir apie įgyvendinamas civilinės saugos priemones;
+2. Savivaldybės meras:
 
-4) atlieka kitas šio įstatymo, kitų įstatymų ir teisės aktų nustatytas funkcijas.
+1) vadovaudamasis šio įstatymo 7 straipsnio 1 dalies 5 punkte nurodytu planu, parengties branduolinėms ir (ar) radiologinėms avarijoms pagrindimą išdėsto ir numatomas prevencines priemones nustato savivaldybės ekstremaliųjų situacijų valdymo plane;
+
+2) atlieka kitas šio įstatymo, kitų įstatymų ir teisės aktų jam nustatytas funkcijas, susijusias su branduolinės energetikos srities veikla.
+
+Straipsnio pakeitimai:
+[Nr. XV-930](../../pakeitimai/2026/XV-930.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08537
 
 TREČIASIS SKIRSNIS
 BRANDUOLINĖS SAUGOS, RADIACINĖS SAUGOS, FIZINĖS SAUGOS, VEIKLOS SU BRANDUOLINĖMIS MEDŽIAGOMIS IR KITOS BRANDUOLINĖS ENERGETIKOS SRITIES VEIKLOS SU JONIZUOJANČIOSIOS SPINDULIUOTĖS ŠALTINIAIS VALSTYBINIS REGLAMENTAVIMAS
@@ -418,9 +447,12 @@ Branduolinės saugos, radiacinės saugos, fizinės saugos, veiklos su branduolin
 
 1) nustatyti branduolinės saugos, radiacinės saugos, fizinės saugos, veiklos su branduolinėmis medžiagomis, kitos branduolinės energetikos srities veiklos su jonizuojančiosios spinduliuotės šaltiniais sąlygas ir reikalavimus, jų vykdymo kontrolės ir priežiūros teisinius pagrindus;
 
-2) kontroliuoti ir prižiūrėti, kaip laikomasi vadovaujantis šio straipsnio 1 dalies 1 punktu nustatytų sąlygų ir reikalavimų;
+2) kontroliuoti ir prižiūrėti, kaip laikomasi vadovaujantis šio straipsnio 1 punktu nustatytų sąlygų ir reikalavimų;
 
-3) nustatyti ir taikyti poveikio priemones asmenims, pažeidusiems sąlygas ir reikalavimus, nustatytus vadovaujantis šio straipsnio 1 dalies 1 punktu.
+3) nustatyti ir taikyti poveikio priemones asmenims, pažeidusiems sąlygas ir reikalavimus, nustatytus vadovaujantis šio straipsnio 1 punktu.
+
+Straipsnio pakeitimai:
+[Nr. XV-930](../../pakeitimai/2026/XV-930.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08537
 
 19 straipsnis. Branduolinės saugos, radiacinės saugos, fizinės saugos, veiklos su branduolinėmis medžiagomis ir kitos branduolinės energetikos srities veiklos su jonizuojančiosios spinduliuotės šaltiniais valstybinio reglamentavimo teisiniai pagrindai
 
@@ -448,11 +480,14 @@ Papildyta straipsnio dalimi:
 
 21 straipsnis. Valstybinė atominės energetikos saugos inspekcija
 
-1. Valstybinė atominės energetikos saugos inspekcija – branduolinės energetikos srities veiklos, veiklos su branduolinėmis medžiagomis ir kitos branduolinės energetikos srities veiklos su jonizuojančiosios spinduliuotės šaltiniais valstybinį reglamentavimą ir priežiūrą vykdanti savarankiška valstybės įstaiga, veikianti pagal šį ir kitus įstatymus ir savo nuostatus. Valstybinės atominės energetikos saugos inspekcijos savininkė – valstybė, jos teises ir pareigas įgyvendina Vyriausybė. Valstybinės atominės energetikos saugos inspekcijos nuostatus tvirtina Vyriausybė. Valstybinė atominės energetikos saugos inspekcija veikia pagal Valstybinės atominės energetikos saugos inspekcijos viršininko patvirtintus strateginį ir metinį veiklos planus.
+1. Valstybinė atominės energetikos saugos inspekcija – branduolinės energetikos srities veiklos, veiklos su branduolinėmis medžiagomis ir kitos branduolinės energetikos srities veiklos su jonizuojančiosios spinduliuotės šaltiniais saugos (šių veiklų branduolinės saugos, radiacinės saugos, fizinės saugos, branduolinių medžiagų apskaitos ir kontrolės, taip pat kitų tarptautinių Lietuvos Respublikos įsipareigojimų dėl branduolinio ginklo neplatinimo vykdymo) valstybinį reglamentavimą ir priežiūrą vykdanti savarankiška valstybės įstaiga.
 Straipsnio dalies pakeitimai:
 [Nr. XII-216](../../pakeitimai/2013/XII-216.md), 2013-03-28, Žin., 2013, Nr. 36-1727 (2013-04-06), i. k. 1131010ISTA0XII-216
+[Nr. XV-930](../../pakeitimai/2026/XV-930.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08537
 
-2. Valstybinė atominės energetikos saugos inspekcija yra iš valstybės biudžeto išlaikoma biudžetinė įstaiga, turinti sąskaitą banke, antspaudą su Lietuvos Respublikos valstybės herbu ir savo pavadinimu. Valstybinės atominės energetikos saugos inspekcijos lėšų šaltiniai yra valstybės biudžeto asignavimai ir kitos teisėtai gaunamos pajamos.
+2. Valstybinė atominės energetikos saugos inspekcija yra iš valstybės biudžeto išlaikoma valstybės biudžetinė įstaiga, turinti sąskaitą valstybės ižde, antspaudą su Lietuvos Respublikos valstybės herbu ir savo pavadinimu. Valstybinės atominės energetikos saugos inspekcijos lėšų šaltiniai yra valstybės biudžeto asignavimai ir kitos teisėtai gaunamos pajamos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-930](../../pakeitimai/2026/XV-930.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08537
 
 3. Atlikdama įstatymų nustatytas funkcijas, Valstybinė atominės energetikos saugos inspekcija sprendimus priima savarankiškai. Valstybinės atominės energetikos saugos inspekcijos funkcijos yra atskirtos nuo kitų institucijų, įstaigų ar organizacijų, užsiimančių branduolinės energetikos plėtra ar branduolinės energijos panaudojimu, įskaitant elektros energijos gamybą, funkcijų. Valstybinės atominės energetikos saugos inspekcijos struktūra, kompetencija ir aprūpinimas ištekliais turi atitikti Lietuvos Respublikoje vykdomos ir planuojamos vykdyti branduolinės energetikos srities veiklos, veiklos su branduolinėmis medžiagomis ir kitos branduolinės energetikos srities veiklos su jonizuojančiosios spinduliuotės šaltiniais pobūdį ir mastą ir būti tokie, kad ši inspekcija galėtų vykdyti šio įstatymo, Branduolinės saugos įstatymo, Radioaktyviųjų atliekų tvarkymo įstatymo ir Radiacinės saugos įstatymo jai pavestas vykdyti funkcijas.
 Straipsnio dalies pakeitimai:
@@ -466,137 +501,120 @@ Straipsnio dalies pakeitimai:
 
 1. Valstybinė atominės energetikos saugos inspekcija:
 
-1) įstatymų nustatyta tvarka ir sąlygomis atlieka branduolinės saugos, branduolinės energetikos objektų, branduolinės energetikos objektų aikštelių, Branduolinės saugos įstatymo 1 priede nurodytų branduolinių medžiagų nustatytų kiekių, branduolinio kuro ciklo medžiagų fizinės saugos, branduolinių medžiagų apskaitos ir kontrolės, taip pat radiacinės saugos vykdant veiklą branduolinės energetikos objektuose valstybinio reglamentavimo ir priežiūros funkcijas;
+1) prižiūri, kaip laikomasi teisės aktų nustatytų reikalavimų branduolinės energetikos srities veiklai, kuriai išduodama licencija, leidimas ar sertifikatas, ir kaip vykdomos licencijos, leidimo arba sertifikato turėtojų teisės ir pareigos;
 
-2) prižiūri, kaip laikomasi teisės aktų nustatytų reikalavimų branduolinės energetikos srities veiklai, kuriai išduodama licencija, leidimas ar sertifikatas, ir kaip vykdomos licencijos, leidimo arba sertifikato turėtojų teisės ir pareigos;
+2) prižiūri, kaip laikomasi branduolinę saugą, radiacinę saugą branduolinės energetikos srityje, fizinę saugą, branduolinių medžiagų apskaitą ir kontrolę reglamentuojančių teisės aktų reikalavimų;
 
-3) rengia ir Valstybinės atominės energetikos saugos inspekcijos viršininko įsakymu tvirtina branduolinės saugos, radiacinės saugos branduolinės energetikos srityje, branduolinių medžiagų apskaitos ir kontrolės, branduolinės energetikos objektų, branduolinės energetikos objektų aikštelių, Branduolinės saugos įstatymo 1 priede nurodytų branduolinių medžiagų nustatytų kiekių, branduolinio kuro ciklo medžiagų fizinės saugos reikalavimus ir taisykles, privalomus visoms valstybės ir savivaldybių institucijoms ar įstaigoms, taip pat visiems asmenims, vykdantiems tokią veiklą;
+3) prižiūri, kaip laikomasi radionuklidų išmetimo į aplinką iš branduolinės energetikos objektų normų;
 
-4) pagal kompetenciją prižiūri, kaip laikomasi branduolinę saugą, radiacinę saugą branduolinės energetikos srityje, fizinę saugą, branduolinių medžiagų apskaitą ir kontrolę reglamentuojančių teisės aktų reikalavimų;
+4) bendradarbiauja su užsienio šalių branduolinės energetikos sektoriaus valstybinio reglamentavimo ir priežiūros institucijomis, dalyvauja tarptautinių organizacijų ir Europos Sąjungos institucijų, komitetų ir grupių veikloje;
 
-5) nagrinėja ir vertina pareiškėjų dokumentus, teikiamus gauti licenciją, leidimą ar sertifikatą, taip pat licencijų, leidimų ar sertifikatų turėtojų, pareiškėjų ar kitų asmenų teikiamus dokumentus, priima atitinkamus sprendimus dėl šių dokumentų, atlieka branduolinės saugos peržiūrą ir įvertinimą;
+5) rengia ir (ar) teikia Vyriausybei Lietuvos Respublikos įstatymų ir Vyriausybės nutarimų branduolinės saugos, fizinės saugos, branduolinių medžiagų apskaitos ir kontrolės, taip pat radiacinės saugos vykdant branduolinės energetikos srities veiklą su jonizuojančiosios spinduliuotės šaltiniais klausimais ir su Valstybinės atominės energetikos saugos inspekcijos veiklos administravimu susijusiais klausimais projektus;
 
-6) prižiūri licencijų ir leidimų turėtojus ar jiems su branduoline ar radiacine sauga susijusias paslaugas teikiančius, prekes tiekiančius ar darbus atliekančius asmenis ar kitus su branduolinėmis ir (ar) branduolinio kuro ciklo medžiagomis susijusią veiklą vykdančius asmenis;
+6) teikia Vyriausybei ar jos įgaliotoms institucijoms ar įstaigoms pasiūlymus dėl branduolinės saugos, radiacinės saugos, fizinės saugos užtikrinimo bei įsipareigojimų dėl branduolinio ginklo neplatinimo vykdymo formuojant ir (ar) įgyvendinant valstybės politikos strategines kryptis branduolinės energetikos sektoriuje;
 
-7) įstatymų ir kitų teisės aktų nustatytais atvejais, tvarka ir sąlygomis Valstybinės atominės energetikos saugos inspekcijos viršininko sprendimu išduoda licencijas, leidimus ar sertifikatus, įspėja dėl jų galiojimo sustabdymo, sustabdo jų galiojimą, panaikina jų galiojimo sustabdymą arba galiojimą;
+7) branduolinės ir (ar) radiologinės avarijos atveju suinteresuotoms valstybės institucijoms ar įstaigoms teikia skubią informaciją apie radiologinę padėtį branduolinės energetikos objekte, branduolinės ir (ar) radiologinės avarijos grėsmės prognozes ir kitą susijusią informaciją;
 
-8) suderinusi su Sveikatos apsaugos ministerija, nustato radionuklidų išmetimo į aplinką iš branduolinės energetikos objektų normas, prižiūri, kaip laikomasi radionuklidų išmetimo į aplinką normų;
+8) vykdo pareiškėjo juridinio asmens, pateikusio paraišką gauti Branduolinės saugos įstatymo 22 straipsnio 1 dalies 1, 2, 3, 4 ir 5 punktuose nurodytas licencijas, ir licencijų, nurodytų Branduolinės saugos įstatymo 22 straipsnio 1 dalies 1, 2, 3, 4 ir 5 punktuose, turėtojo juridinio asmens vadovaujančių darbuotojų (organizacijos vadovo, laikinai organizacijos vadovą pavaduojančių darbuotojų, organizacijos vadovui tiesiogiai pavaldžių darbuotojų, laikinai organizacijos vadovui tiesiogiai pavaldžius darbuotojus pavaduojančių darbuotojų, laikinai einančių organizacijos vadovo ir laikinai einančių organizacijos vadovui tiesiogiai pavaldžių darbuotojų pareigas darbuotojų), atsakingų už branduolinės saugos, radiacinės saugos, fizinės saugos, taip pat už branduolinio ginklo neplatinimo įsipareigojimų vykdymo užtikrinimą ir už nepriklausomą šių procesų vykdymo priežiūrą, (toliau – branduolinės energetikos objekto vadovaujantys darbuotojai) atestavimo egzaminą, kuriuo yra tikrinamos branduolinės energetikos objekto vadovaujančių darbuotojų žinios branduolinės saugos, radiacinės saugos, fizinės saugos ir branduolinio ginklo neplatinimo įsipareigojimų vykdymo srityje;
 
-9) nustato branduolinės energetikos objekto modifikacijų kategorijas ir modifikacijų atlikimo tvarką;
+9) atlieka kitas šio įstatymo, kitų įstatymų ir teisės aktų jai nustatytas funkcijas, susijusias su branduolinės energetikos srities veikla.
 
-10) bendradarbiauja su užsienio šalių branduolinės energetikos sektoriaus valstybinio reglamentavimo ir priežiūros institucijomis, dalyvauja tarptautinių organizacijų ir Europos Sąjungos institucijų, komitetų ir grupių veikloje;
+2. Valstybinės atominės energetikos saugos inspekcijos viršininkas:
 
-11) pagal kompetenciją rengia ir (ar) teikia Vyriausybei Lietuvos Respublikos įstatymų ir kitų teisės aktų branduolinės saugos, fizinės saugos, branduolinių medžiagų apskaitos ir kontrolės, taip pat radiacinės saugos vykdant branduolinės energetikos srities veiklą su jonizuojančiosios spinduliuotės šaltiniais klausimais ir su Valstybinės atominės energetikos saugos inspekcijos veiklos administravimu susijusiais klausimais projektus;
+1) nustato branduolinės saugos, radiacinės saugos branduolinės energetikos srityje, branduolinių medžiagų apskaitos ir kontrolės, branduolinės energetikos objektų, branduolinės energetikos objektų aikštelių, Branduolinės saugos įstatymo 1 priede nurodytų branduolinių medžiagų nustatytų kiekių, branduolinio kuro ciklo medžiagų fizinės saugos reikalavimus ir taisykles, privalomus visoms valstybės ir savivaldybių institucijoms ar įstaigoms, taip pat visiems asmenims, vykdantiems šio įstatymo 21 straipsnio 1 dalyje nurodytas veiklas;
 
-12) teikia Vyriausybei ar jos įgaliotoms institucijoms ar įstaigoms pasiūlymus dėl branduolinės saugos, radiacinės saugos, fizinės saugos užtikrinimo bei įsipareigojimų dėl branduolinio ginklo neplatinimo vykdymo, formuojant ir (ar) įgyvendinant valstybės politiką ir strategiją branduolinės energetikos sektoriuje;
+2) Branduolinės saugos ir Radiacinės saugos įstatymų nustatytais atvejais ir jų įgyvendinamųjų teisės aktų nustatyta tvarka ir sąlygomis išduoda, keičia licencijas, leidimus ar sertifikatus, įspėja dėl jų galiojimo sustabdymo, sustabdo jų galiojimą, panaikina jų galiojimo sustabdymą arba galiojimą;
 
-13) branduolinės ir (ar) radiologinės avarijos atveju suinteresuotoms valstybės institucijoms ar įstaigoms teikia skubią informaciją apie radiologinę padėtį branduolinės energetikos objekte, branduolinės ir (ar) radiologinės avarijos grėsmės prognozes ir kitą susijusią informaciją;
+3) suderinęs su Sveikatos apsaugos ministerija, nustato radionuklidų išmetimo į aplinką iš branduolinės energetikos objektų normas;
 
-14) vykdo pareiškėjo, pateikusio paraišką gauti Branduolinės saugos įstatymo 22 straipsnio 1 dalies 1, 2, 3, 4 ir 5 punktuose nurodytas licencijas, ir licencijų, nurodytų Branduolinės saugos įstatymo 22 straipsnio 1 dalies 1, 2, 3, 4 ir 5 punktuose, turėtojo, už branduolinės saugos, radiacinės saugos, fizinės saugos, taip pat už branduolinio ginklo neplatinimo įsipareigojimų vykdymo užtikrinimą ir už nepriklausomą šių procesų vykdymo priežiūrą atsakingų vadovaujančių darbuotojų (organizacijos vadovo, organizacijos vadovo pavaduotojų, organizacijos vadovui arba jo pavaduotojams tiesiogiai pavaldžių padalinių vadovų) (toliau – branduolinės energetikos objekto vadovaujantys darbuotojai) atestavimo egzaminą, kurio metu yra tikrinamos branduolinės energetikos objekto vadovaujančių darbuotojų žinios branduolinės saugos, radiacinės saugos, fizinės saugos ir branduolinio ginklo neplatinimo įsipareigojimų vykdymo srityje;
+4) nustato branduolinės energetikos objekto modifikacijų kategorijas ir modifikacijų atlikimo tvarką;
 
-15) siekdama įgyvendinti šio įstatymo 35 straipsnio 1 dalies nuostatas, nustato branduolinių medžiagų kategorijas;
+5) siekdamas įgyvendinti šio įstatymo 35 straipsnio 1 dalies nuostatas, nustato branduolinių medžiagų kategorijas;
 
-16) atlieka kitas šio įstatymo, kitų įstatymų ir teisės aktų nustatytas funkcijas.
+6) atlieka kitas šio įstatymo, kitų įstatymų ir teisės aktų jam nustatytas funkcijas, susijusias su branduolinės energetikos srities veikla.
 
-Straipsnio dalies pakeitimai:
-[Nr. XIII-287](../../pakeitimai/2017/XIII-287.md), 2017-04-20, paskelbta TAR 2017-05-02, i. k. 2017-07277
-[Nr. XIII-658](../../pakeitimai/2017/XIII-287--2017-11-01.md), 2017-09-28, paskelbta TAR 2017-10-09, i. k. 2017-16017
+Straipsnio pakeitimai:
+[Nr. XV-930](../../pakeitimai/2026/XV-930.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08537
 
-2. Valstybinės atominės energetikos saugos inspekcijos, jos viršininko ir viršininko pavaduotojų, taip pat Valstybinės atominės energetikos saugos inspekcijos viršininko įgaliotų Valstybinės atominės energetikos saugos inspekcijos pareigūnų teisės, pareigos, funkcijos, įgaliojimai ir atsakomybė vykdant branduolinės energetikos srities veiklos, kitos veiklos su branduolinėmis ir branduolinio kuro ciklo medžiagomis valstybinio reglamentavimo ir priežiūros funkcijas nustatomi šiame įstatyme, Branduolinės saugos įstatyme, Radiacinės saugos įstatyme, Radioaktyviųjų atliekų tvarkymo įstatyme, taip pat kituose įstatymuose ir detalizuojami Valstybinės atominės energetikos saugos inspekcijos nuostatuose.
+23 straipsnis. Valstybinės atominės energetikos saugos inspekcijos viršininkas ir jo pavaduotojai
 
-23 straipsnis. Valstybinės atominės energetikos saugos inspekcijos valdymas
+1. Valstybinei atominės energetikos saugos inspekcijai vadovauja viršininkas. Valstybinės atominės energetikos saugos inspekcijos viršininką šešeriems metams skiria ir iš pareigų atleidžia Prezidentas Ministro Pirmininko teikimu. Tas pats asmuo Valstybinės atominės energetikos saugos inspekcijos viršininku gali būti paskirtas ne daugiau kaip dviem kadencijoms iš eilės. Valstybinės atominės energetikos saugos inspekcijos viršininkas už Valstybinės atominės energetikos saugos inspekcijos veiklą yra atsakingas ir atskaitingas Prezidentui ir Vyriausybei.
 
-1. Valstybinei atominės energetikos saugos inspekcijai vadovauja viršininkas. Valstybinės atominės energetikos saugos inspekcijos viršininką šešeriems metams skiria Prezidentas Ministro Pirmininko teikimu. Pasibaigus Valstybinės atominės energetikos saugos inspekcijos viršininko kadencijai, iki bus paskirtas naujas Valstybinės atominės energetikos saugos inspekcijos viršininkas, bet ne ilgiau negu 3 mėnesius, viršininko pareigas eina kadenciją baigęs Valstybinės atominės energetikos saugos inspekcijos viršininkas. Valstybinės atominės energetikos saugos inspekcijos viršininkas už Valstybinės atominės energetikos saugos inspekcijos veiklą yra atsakingas ir atskaitingas Prezidentui ir Vyriausybei.
+2. Kai Valstybinės atominės energetikos saugos inspekcijos viršininkas nepaskirtas arba kai jis laikinai (dėl laikinojo nedarbingumo, tarnybinės komandiruotės, atostogų ar kitais atvejais) negali eiti savo pareigų, Valstybinės atominės energetikos saugos inspekcijos viršininko pareigas laikinai eina Valstybinės atominės energetikos saugos inspekcijos viršininko pirmasis pavaduotojas, o kai ir šis nepaskirtas arba laikinai (dėl laikinojo nedarbingumo, tarnybinės komandiruotės, atostogų ar kitais atvejais) negali eiti savo pareigų, – kiti viršininko pavaduotojai pagal Valstybinės atominės energetikos saugos inspekcijos viršininko nustatytą eiliškumą. Valstybinės atominės energetikos saugos inspekcijos viršininkas ir viršininko pavaduotojai, kurių negali būti daugiau negu trys, yra valstybės pareigūnai. Valstybinės atominės energetikos saugos inspekcijos viršininko pavaduotojus skiria ir iš pareigų atleidžia Ministras Pirmininkas Valstybinės atominės energetikos saugos inspekcijos viršininko teikimu. Valstybinės atominės energetikos saugos inspekcijos viršininko teikimu vieną iš Valstybinės atominės energetikos saugos inspekcijos viršininko pavaduotojų Ministras Pirmininkas paskiria Valstybinės atominės energetikos saugos inspekcijos viršininko pirmuoju pavaduotoju.
 
-2. Valstybinės atominės energetikos saugos inspekcijos viršininko nesant, viršininko funkcijas laikinai atlieka Valstybinės atominės energetikos saugos inspekcijos viršininko pirmasis pavaduotojas, o jeigu šio nėra, viršininko funkcijas atlieka kiti viršininko pavaduotojai, vadovaudamiesi Valstybinės atominės energetikos saugos inspekcijos nuostatuose nustatyta tvarka. Valstybinės atominės energetikos saugos inspekcijos viršininkas ir viršininko pavaduotojai, kurių negali būti daugiau negu trys, yra valstybės pareigūnai. Valstybinės atominės energetikos saugos inspekcijos viršininko pavaduotojus šešeriems metams skiria Ministras Pirmininkas Valstybinės atominės energetikos saugos inspekcijos viršininko teikimu. Valstybinės atominės energetikos saugos inspekcijos viršininko teikimu vieną iš Valstybinės atominės energetikos saugos inspekcijos viršininko pavaduotojų Ministras Pirmininkas paskiria Valstybinės atominės energetikos saugos inspekcijos viršininko pirmuoju pavaduotoju. Pasibaigus Valstybinės atominės energetikos saugos inspekcijos viršininko pavaduotojo kadencijai, iki bus paskirtas naujas Valstybinės atominės energetikos saugos inspekcijos viršininko pavaduotojas, bet ne ilgiau negu 3 mėnesius, viršininko pavaduotojo pareigas eina kadenciją baigęs Valstybinės atominės energetikos saugos inspekcijos viršininko pavaduotojas.
+3. Valstybinės atominės energetikos saugos inspekcijos viršininko pavaduotojų įgaliojimų trukmė yra susieta su Valstybinės atominės energetikos saugos inspekcijos viršininko įgaliojimų trukme. Nutrūkus ar pasibaigus Valstybinės atominės energetikos saugos inspekcijos viršininko įgaliojimams, Valstybinės atominės energetikos saugos inspekcijos viršininko pavaduotojai pareigas eina, kol šio įstatymo nustatyta tvarka paskiriami Valstybinės atominės energetikos saugos inspekcijos viršininko pavaduotojai.
 
-3. Į Valstybinės atominės energetikos saugos inspekcijos viršininko ar viršininko pavaduotojų pareigas skiriami asmenys turi atitikti bendruosius reikalavimus, keliamus asmeniui, priimamam į valstybės tarnautojo pareigas. Valstybinės atominės energetikos saugos inspekcijos viršininku ar viršininko pavaduotojais negali būti skiriami asmenys, jeigu yra nustatomos šio įstatymo 50 straipsnio 3 dalyje nurodytos aplinkybės. Dėl šio įstatymo 50 straipsnio 3 dalyje nurodytos informacijos pateikimo dėl asmens, kurio kandidatūra teikiama Valstybinės atominės energetikos saugos inspekcijos viršininko pareigoms, šio įstatymo nustatyta tvarka į šio įstatymo 50 straipsnio 5 dalyje nurodytas institucijas ar įstaigas kreipiasi Lietuvos Respublikos Vyriausybės kanceliarija. Dėl šio įstatymo 50 straipsnio 3 dalyje nurodytos informacijos pateikimo dėl asmens, kurio kandidatūra teikiama Valstybinės atominės energetikos saugos inspekcijos viršininko pavaduotojo pareigoms, šio įstatymo nustatyta tvarka į šio įstatymo 50 straipsnio 5 dalyje nurodytas institucijas ar įstaigas kreipiasi Valstybinės atominės energetikos saugos inspekcijos viršininkas. Į Valstybinės atominės energetikos saugos inspekcijos viršininko ar viršininko pavaduotojų pareigas skiriami asmenys taip pat turi atitikti Lietuvos Respublikos valstybės ir tarnybos paslapčių įstatyme nustatytus reikalavimus, būtinus išduodant leidimą ar suteikiant teisę dirbti ar susipažinti su įslaptinta informacija.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-287](../../pakeitimai/2017/XIII-287.md), 2017-04-20, paskelbta TAR 2017-05-02, i. k. 2017-07277
+4. Į Valstybinės atominės energetikos saugos inspekcijos viršininko ar viršininko pavaduotojų pareigas skiriami asmenys turi būti Lietuvos Respublikos piliečiai, turėti aukštąjį universitetinį išsilavinimą ar jam prilygintą išsilavinimą ir ne mažesnę kaip 5 metų darbo patirtį branduolinės, radiacinės, fizinės saugos užtikrinimo arba branduolinio ginklo neplatinimo įsipareigojimų vykdymo srityje ar branduolinės, radiacinės, fizinės saugos arba branduolinio ginklo neplatinimo įsipareigojimų vykdymo valstybinės priežiūros srityje, būti nebausti už baudžiamąjį nusižengimą nuosavybei, turtinėms teisėms ir turtiniams interesams, ekonomikai ir verslo tvarkai ar finansų sistemai ir būti nepriekaištingos reputacijos. Asmuo negali būti laikomas nepriekaištingos reputacijos, jeigu jis neatitinka mutatis mutandis Valstybės tarnybos įstatyme nustatytų nepriekaištingos reputacijos kriterijų. Valstybinės atominės energetikos saugos inspekcijos viršininku ar viršininko pavaduotojais negali būti skiriami asmenys, jeigu yra nustatomos šio įstatymo 50 straipsnio 3 dalyje nurodytos aplinkybės. Į Valstybinės atominės energetikos saugos inspekcijos viršininko ar viršininko pavaduotojų pareigas skiriami asmenys taip pat turi atitikti Lietuvos Respublikos valstybės ir tarnybos paslapčių įstatyme nustatytus reikalavimus, būtinus išduodant leidimą ar suteikiant teisę dirbti ar susipažinti su įslaptinta informacija.
 
-4. Valstybinės atominės energetikos saugos inspekcijos viršininko atlyginimas lygus keturiems, o viršininko pavaduotojų – trims ūkio subjektų, įstatymų nustatyta tvarka ir sąlygomis vykdančių branduolinės energetikos objekto (objektų) eksploatavimo, eksploatavimo nutraukimo ir (ar) uždarytų radioaktyviųjų atliekų saugyklų ar atliekynų priežiūros veiklą, darbuotojų praėjusių kalendorinių metų vidutinių mėnesinių bruto darbo užmokesčių, kuriuos teisės aktų nustatyta tvarka apskaičiuoja ir skelbia Lietuvos statistikos departamentas, vidurkio dydžiams.
-TAR pastaba. 2019 metais Valstybinės atominės energetikos saugos inspekcijos viršininko atlyginimas ir viršininko pavaduotojų atlyginimai, nustatyti 23 straipsnio 4 dalyje, turi būti dauginami iš koeficiento 1,289.
-Straipsnio dalies pakeitimai:
-[Nr. XII-216](../../pakeitimai/2013/XII-216.md), 2013-03-28, Žin., 2013, Nr. 36-1727 (2013-04-06), i. k. 1131010ISTA0XII-216
-[Nr. XIII-1594](../../pakeitimai/2018/XIII-1594.md), 2018-10-25, paskelbta TAR 2018-11-12, i. k. 2018-18208
+5. Valstybinės atominės energetikos saugos inspekcijos viršininko atlyginimas lygus keturiems, o viršininko pavaduotojų – trims ūkio subjektų, vykdančių branduolinės energetikos objekto eksploatavimo, eksploatavimo nutraukimo ir (ar) uždaryto radioaktyviųjų atliekų atliekyno priežiūros veiklą, darbuotojų praėjusių kalendorinių metų vidutinių mėnesinių bruto darbo užmokesčių, kuriuos Valstybinei atominės energetikos saugos inspekcijai teikia Valstybės duomenų agentūra, vidurkio dydžiams.
 
-5. Sprendimus dėl Valstybinės atominės energetikos saugos inspekcijos viršininko ir viršininko pavaduotojų atostogų ir komandiruočių priima Valstybinės atominės energetikos saugos inspekcijos viršininkas, ne vėliau kaip per tris darbo dienas nuo sprendimo dėl Valstybinės atominės energetikos saugos inspekcijos viršininko atostogų ar komandiruotės priėmimo apie priimtą sprendimą informuodamas Prezidentą ir Ministrą Pirmininką.
+6. Valstybinės atominės energetikos saugos inspekcijos viršininkui ir jo pavaduotojams tarnybinės nuobaudos skiriamos, jie skatinami, kasmetinės atostogos suteikiamos mutatis mutandis Valstybės tarnybos įstatyme nustatyta tvarka.
 
-6. Valstybinės atominės energetikos saugos inspekcijos viršininkui drausminės nuobaudos (išskyrus drausminę nuobaudą – atleidimą iš pareigų) gali būti skiriamos Ministro Pirmininko sprendimu įstatymuose nustatyta tvarka ir sąlygomis. Valstybinės atominės energetikos saugos inspekcijos viršininko pavaduotojams drausminės nuobaudos (išskyrus drausminę nuobaudą – atleidimą iš pareigų) gali būti skiriamos Valstybinės atominės energetikos saugos inspekcijos viršininko sprendimu įstatymuose nustatyta tvarka ir sąlygomis. Drausminę nuobaudą – atleidimą iš pareigų Valstybinės atominės energetikos saugos inspekcijos viršininkui gali skirti Prezidentas Ministro Pirmininko teikimu, o Valstybinės atominės energetikos saugos inspekcijos viršininko pavaduotojui – Ministras Pirmininkas Valstybinės atominės energetikos saugos inspekcijos viršininko teikimu.
+7. Valstybinės atominės energetikos saugos inspekcijos viršininkas Ministro Pirmininko sprendimu, o viršininko pavaduotojai Valstybinės atominės energetikos saugos inspekcijos viršininko sprendimu už nepriekaištingą pareigų atlikimą gali būti skatinami vardine dovana.
 
-7. Valstybinės atominės energetikos saugos inspekcijos viršininkas Ministro Pirmininko sprendimu, o viršininko pavaduotojai Valstybinės atominės energetikos saugos inspekcijos viršininko sprendimu už nepriekaištingą pareigų atlikimą gali būti skatinami padėka ir vardine dovana.
+8. Valstybinės atominės energetikos saugos inspekcijos viršininkas ir viršininko pavaduotojai, eidami pareigas, privalo veikti nepriklausomai nuo branduolinės energetikos sektoriuje veikiančių asmenų, taip pat kitų institucijų, įstaigų ar organizacijų, užsiimančių branduolinės energetikos plėtra ar branduolinės energijos panaudojimu, įskaitant elektros energijos gamybą. Veiklos nepriklausomumas reiškia draudimą eiti juridinio asmens organo nario pareigas, eiti kitas apmokamas ar visuomenines pareigas, teikti paslaugas ar konsultacijas, išskyrus atliekant tiesiogines savo pareigas Valstybinėje atominės energetikos saugos inspekcijoje, ar vykdyti kitą veiklą, dėl kurios atitinkamas branduolinės energetikos sektoriuje veikiantis asmuo, kita institucija, įstaiga ar organizacija įgytų ar galėtų įgyti nepagrįstą konkurencinį pranašumą prieš kitus atitinkamą veiklą vykdančius asmenis. Šio reikalavimo pažeidimas laikomas šiurkščiu tarnybiniu nusižengimu.
 
-8. Valstybinės atominės energetikos saugos inspekcijos viršininkas teisės aktų nustatyta tvarka atsako už Valstybinės atominės energetikos saugos inspekcijos veiklos teisėtumą, nepertraukiamą funkcijų atlikimą ir finansinį skaidrumą. Valstybinės atominės energetikos saugos inspekcijos viršininkas sprendžia visus Valstybinės atominės energetikos saugos inspekcijos kompetencijos klausimus. Valstybinės atominės energetikos saugos inspekcijos viršininkas:
+9. Valstybinės atominės energetikos saugos inspekcijos viršininko įgaliojimai nutrūksta be atskiro Prezidento sprendimo, kai:
 
-1) atstovauja ir (ar) įgalioja atstovauti Valstybinei atominės energetikos saugos inspekcijai Lietuvos Respublikoje ir užsienyje;
+1) pasibaigia jo kadencija ir jis neskiriamas kitai kadencijai;
 
-2) tvirtina Valstybinės atominės energetikos saugos inspekcijos struktūrą, valstybės tarnautojų ir darbuotojų, dirbančių pagal darbo sutartis, (toliau kartu vadinami darbuotojais) skaičių, padalinių nuostatus, pareigybių sąrašus ir aprašymus;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-654](../../pakeitimai/2017/XIII-287.md), 2017-09-28, paskelbta TAR 2017-10-09, i. k. 2017-16004
+2) jis išrenkamas ar Seimo, Prezidento, Vyriausybės ar jų pritarimu paskiriamas į kitas pareigas;
 
-3) tvirtina Valstybinės atominės energetikos saugos inspekcijos pareigybių, į kurias priimami (perkeliami) fiziniai asmenys privalo būti patikrinti dėl atitikties šio įstatymo 50 straipsnio 3 dalyje nurodytoms aplinkybėms, sąrašą, į kurį turi būti įtrauktos pareigybės, kurių viena iš funkcijų yra ūkio subjektų patikrinimų vykdymas;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-287](../../pakeitimai/2017/XIII-287.md), 2017-04-20, paskelbta TAR 2017-05-02, i. k. 2017-07277
+3) jis miršta.
 
-4) priima į pareigas ir atleidžia iš pareigų Valstybinės atominės energetikos saugos inspekcijos darbuotojus, juos skatina ir skiria jiems nuobaudas;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-654](../../pakeitimai/2017/XIII-287.md), 2017-09-28, paskelbta TAR 2017-10-09, i. k. 2017-16004
+10. Valstybinės atominės energetikos saugos inspekcijos viršininką iš einamų pareigų Prezidentas Ministro Pirmininko teikimu atleidžia, kai:
 
-5) tvirtina Valstybinės atominės energetikos saugos inspekcijos strateginį ir metinį veiklos planus;
-Straipsnio punkto pakeitimai:
-[Nr. XII-216](../../pakeitimai/2013/XII-216.md), 2013-03-28, Žin., 2013, Nr. 36-1727 (2013-04-06), i. k. 1131010ISTA0XII-216
+1) jis atsistatydina;
 
-6) tvirtina metinę Valstybinės atominės energetikos saugos inspekcijos veiklos ataskaitą ir finansinių ataskaitų rinkinį ir ne vėliau kaip iki kiekvienų metų gegužės 1 dienos teikia juos Prezidentui ir Vyriausybei ir paskelbia viešai;
+2) jis netenka Lietuvos Respublikos pilietybės;
 
-7) leidžia įsakymus ir tikrina, kaip jie vykdomi;
+3) Vyriausybė nepritaria metinei Valstybinės atominės energetikos saugos inspekcijos veiklos ataskaitai;
 
-8) užtikrina, kad Valstybinės atominės energetikos saugos inspekcijos veikla vyktų pagal įstatymus ir kitus teisės aktus;
+4) jam įsiteisėja apkaltinamasis teismo nuosprendis ir paskiriama bausmė už baudžiamąjį nusižengimą nuosavybei, turtinėms teisėms ir turtiniams interesams, ekonomikai ir verslo tvarkai ar finansų sistemai arba bausmė, dėl kurios jis negali eiti savo pareigų;
 
-9) vykdo kitus šio įstatymo ir kitų teisės aktų jam suteiktus įgaliojimus.
+5) paaiškėja, kad skiriant į pareigas jis pateikė suklastotus dokumentus arba nuslėpė ar pateikė tikrovės neatitinkančius duomenis, dėl kurių negalėjo būti skiriamas į pareigas;
 
-9. Valstybinės atominės energetikos saugos inspekcijos viršininko ir viršininko pavaduotojų statusą reglamentuoja šis įstatymas. Lietuvos Respublikos valstybės tarnybos įstatymo (toliau – Valstybės tarnybos įstatymas) nuostatos taikomos reglamentuoti su valstybės tarnautojo pareigomis nesuderinamą veiklą, materialinę atsakomybę, kasmetines atostogas ir šiurkštaus pažeidimo sąvoką. Kitus Valstybinės atominės energetikos saugos inspekcijos viršininko ir viršininko pavaduotojų darbo santykius ir socialines garantijas, kurių nenustato šis įstatymas ir Valstybės tarnybos įstatymas, nustato Lietuvos Respublikos darbo kodeksas.
+6) jis padarė šiurkštų tarnybinį nusižengimą, nustatytą Valstybės tarnybos įstatyme ar šio straipsnio 8 dalyje;
 
-10. Valstybinės atominės energetikos saugos inspekcijos viršininkas ir viršininko pavaduotojai, eidami pareigas, privalo veikti nepriklausomai nuo branduolinės energetikos sektoriuje veikiančių asmenų, taip pat kitų institucijų, įstaigų ar organizacijų, užsiimančių branduolinės energetikos plėtra ar branduolinės energijos panaudojimu, įskaitant elektros energijos gamybą. Veiklos nepriklausomumas reiškia draudimą eiti juridinio asmens organo nario pareigas, eiti kitas apmokamas ar visuomenines pareigas, teikti paslaugas ar konsultacijas, išskyrus atliekant tiesiogines savo pareigas Valstybinėje atominės energetikos saugos inspekcijoje, ar kitą veiklą, dėl kurios atitinkamas branduolinės energetikos sektoriuje veikiantis asmuo, kita institucija, įstaiga ar organizacija įgytų ar galėtų įgyti nepagrįstą konkurencinį pranašumą prieš kitus atitinkamą veiklą vykdančius asmenis. Šio reikalavimo pažeidimas laikomas šiurkščiu pareigų pažeidimu.
+7) jis nebeatitinka nepriekaištingos reputacijos reikalavimų;
 
-11. Prezidentas Ministro Pirmininko teikimu Valstybinės atominės energetikos saugos inspekcijos viršininką atleidžia iš pareigų šiais atvejais:
+8) paaiškėja bent viena iš aplinkybių, nurodytų šio įstatymo 50 straipsnio 3 dalyje;
 
-1) atsistatydinus savo noru;
+9) jam panaikinamas leidimas dirbti ar susipažinti su įslaptinta informacija Valstybės ir tarnybos paslapčių įstatymo nustatyta tvarka;
 
-2) netekus Lietuvos Respublikos pilietybės;
+10) jis dėl sveikatos būklės nebegali eiti savo pareigų.
 
-3) pasibaigus kadencijai ir šio straipsnio 1 dalyje nustatyta tvarka paskyrus į pareigas naują Valstybinės atominės energetikos saugos inspekcijos viršininką arba pasibaigus kadencijai ir nepaskyrus į pareigas naujo Valstybinės atominės energetikos saugos inspekcijos viršininko per šio straipsnio 1 dalyje nustatytą terminą;
+11. Valstybinės atominės energetikos saugos inspekcijos viršininko pavaduotojo įgaliojimai nutrūksta be atskiro Ministro Pirmininko sprendimo, kai:
 
-4) dalyvaujant su jo pareigomis nesuderinamoje veikloje, kaip tai nustatyta Valstybės tarnybos įstatyme;
+1) jis paskiriamas į kitas pareigas;
 
-5) jeigu Vyriausybė nepritaria metinei Valstybinės atominės energetikos saugos inspekcijos veiklos ataskaitai;
+2) jis miršta.
 
-6) įsiteisėjus teismo nuosprendžiui, kuriuo jam paskirta bausmė už sunkų ar labai sunkų nusikaltimą, nusikalstamą veiką valstybės tarnybai ir viešiesiems interesams ar korupcinio pobūdžio nusikalstamą veiką, nusikalstamą veiką nuosavybei, turtinėms teisėms ir turtiniams interesams, ekonomikai ir verslo tvarkai ar finansų sistemai arba bausmė, dėl kurios jis negali eiti savo pareigų;
+12. Ministras Pirmininkas Valstybinės atominės energetikos saugos inspekcijos viršininko teikimu Valstybinės atominės energetikos saugos inspekcijos viršininko pavaduotojus atleidžia iš pareigų mutatis mutandis šio straipsnio 10 dalyje, išskyrus jos 3 punktą, nurodytais atvejais, taip pat pasikeitus Valstybinės atominės energetikos saugos inspekcijos viršininkui.
 
-7) paaiškėjus, kad skiriant į pareigas jis pateikė suklastotus dokumentus arba nuslėpė ar pateikė tikrovės neatitinkančius duomenis, dėl kurių negalėjo būti skiriamas į pareigas;
+13. Šio straipsnio 10 dalies 10 punkte numatytu atveju klausimą dėl Valstybinės atominės energetikos saugos inspekcijos viršininko ar jo pavaduotojo atleidimo iš pareigų Respublikos Prezidentas ar Ministras Pirmininkas sprendžia tik tada, kai yra sveikatos apsaugos ministro sudarytos gydytojų komisijos išvada.
 
-8) jeigu jis šiurkščiai pažeidžia savo pareigas. Šiurkščiu pažeidimu laikomas toks Valstybinės atominės energetikos saugos inspekcijos viršininko ar viršininko pavaduotojų pareigų pažeidimas, kaip nustatyta Valstybės tarnybos įstatyme ir šio straipsnio 10 dalyje;
+14. Valstybinės atominės energetikos saugos inspekcijos viršininko įgaliojimams nutrūkus šio straipsnio 9 dalies 1 punkte nustatytais pagrindais, o Valstybinės atominės energetikos saugos inspekcijos viršininko pavaduotoją atleidžiant pasikeitus Valstybinės atominės energetikos saugos inspekcijos viršininkui, Valstybinės atominės energetikos saugos inspekcijos viršininko įgaliojimų nutrūkimo dieną, o Valstybinės atominės energetikos saugos inspekcijos viršininko pavaduotojo atleidimo dieną jiems išmokama 2 mėnesių jų vidutinio darbo užmokesčio dydžio išeitinė išmoka.
 
-9) įstatymų nustatyta tvarka atėmus specialiąją teisę ar teises, susijusias su jo tiesioginėmis pareigomis.
-
-12. Prezidentas Ministro Pirmininko teikimu gali atleisti Valstybinės atominės energetikos saugos inspekcijos viršininką iš pareigų, jeigu dėl laikinojo nedarbingumo jis nedirba ilgiau kaip 120 dienų iš eilės arba ilgiau kaip 140 dienų per paskutinius 12 mėnesių. Į šiuos laikotarpius neįskaitomas laikas, per kurį jis gavo ligos socialinio draudimo pašalpą sergantiems šeimos nariams slaugyti ir ligos pašalpą dėl užkrečiamųjų ligų protrūkių arba dėl epidemijų nušalintiems nuo darbo.
-
-13. Ministras Pirmininkas Valstybinės atominės energetikos saugos inspekcijos viršininko teikimu Valstybinės atominės energetikos saugos inspekcijos viršininko pavaduotojus atleidžia iš pareigų šio straipsnio 11 dalies 1, 2, 4, 6, 7, 8 ir 9 punktuose nurodytais atvejais, pasibaigus kadencijai ir į šias pareigas paskyrus naują Valstybinės atominės energetikos saugos inspekcijos viršininko pavaduotoją arba pasibaigus kadencijai ir nepaskyrus į pareigas naujo Valstybinės atominės energetikos saugos inspekcijos viršininko pavaduotojo per šio straipsnio 2 dalyje nustatytą terminą, taip pat gali atleisti iš pareigų šio straipsnio 12 dalyje nurodytu atveju ir pagrindais.
-
-14. Valstybinės atominės energetikos saugos inspekcijos vidaus darbo tvarką nustato Valstybinės atominės energetikos saugos inspekcijos viršininko tvirtinami Valstybinės atominės energetikos saugos inspekcijos vidaus darbo reglamentas ir kiti vidaus administravimo teisės aktai.
+Straipsnio pakeitimai:
+[Nr. XV-930](../../pakeitimai/2026/XV-930.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08537
 
 24 straipsnis. Valstybinės atominės energetikos saugos inspekcijos darbuotojai
 
 1. Valstybinėje atominės energetikos saugos inspekcijoje turi dirbti kvalifikuoti darbuotojai, turintys patirties ir specialiųjų žinių, būtinų šios institucijos funkcijoms atlikti, pagal atitinkamoms pareigybėms nustatytus kvalifikacijos, išsilavinimo ir kitus reikalavimus. Valstybinėje atominės energetikos saugos inspekcijoje turi būti sukurtos ir toliau plėtojamos tokios Valstybinės atominės energetikos saugos inspekcijos darbuotojų kompetencijos, kurios leistų daryti išvadas apie branduolinės energetikos objektų eksploatavimo ir kitos veiklos su branduolinėmis, branduolinio kuro ciklo medžiagomis ir (ar) kitos branduolinės energetikos srities veiklos su jonizuojančiosios spinduliuotės šaltiniais susijusios veiklos saugos lygį ir jo atitiktį teisės aktų ir normatyvinių techninių dokumentų nustatytiems reikalavimams ir priimti reikiamus sprendimus reguliavimo srityje.
 
-2. Valstybinės atominės energetikos saugos inspekcijos viršininkas, viršininko pavaduotojai ir kiti asmenys į pareigas, nurodytas Valstybinės atominės energetikos saugos inspekcijos viršininko patvirtintame šio įstatymo 23 straipsnio 8 dalies 3 punkte nurodytame pareigybių sąraše, priimami (perkeliami, išskyrus asmenis, perkeliamus iš pareigų, buvusių ar esančių šiame sąraše, jeigu nuo paskutinio patikrinimo nepraėjo šio įstatymo 50 straipsnio 8 dalyje nustatytas terminas ir negauta duomenų, kad atsirado šio įstatymo 50 straipsnio 3 dalyje nurodytų aplinkybių) tik šio įstatymo nustatyta tvarka nustačius, kad nėra šio įstatymo 50 straipsnio 3 dalyje nurodytų aplinkybių. Šie asmenys, nesutinkantys šio įstatymo nustatyta tvarka būti tikrinami, negali būti priimami (perkeliami) į pareigas Valstybinėje atominės energetikos saugos inspekcijoje.
+2. Valstybinės atominės energetikos saugos inspekcijos viršininkas, viršininko pavaduotojai ir kiti asmenys į pareigas, nurodytas Valstybinės atominės energetikos saugos inspekcijos viršininko tvirtinamame Valstybinės atominės energetikos saugos inspekcijos pareigybių, į kurias priimami (perkeliami) fiziniai asmenys privalo būti patikrinti dėl atitikties šio įstatymo 50 straipsnio 3 dalyje nurodytoms aplinkybėms, sąraše, priimami (perkeliami, išskyrus asmenis, perkeliamus iš pareigų, buvusių ar esančių šiame sąraše, jeigu nuo paskutinio patikrinimo nepraėjo šio įstatymo 50 straipsnio 9 dalyje nustatytas terminas ir negauta duomenų, kad atsirado šio įstatymo 50 straipsnio 3 dalyje nurodytų aplinkybių) tik šio įstatymo nustatyta tvarka nustačius, kad nėra šio įstatymo 50 straipsnio 3 dalyje nurodytų aplinkybių. Šie asmenys, nesutinkantys šio įstatymo nustatyta tvarka būti tikrinami, negali būti priimami (perkeliami) į pareigas Valstybinėje atominės energetikos saugos inspekcijoje.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-287](../../pakeitimai/2017/XIII-287.md), 2017-04-20, paskelbta TAR 2017-05-02, i. k. 2017-07277
+[Nr. XV-930](../../pakeitimai/2026/XV-930.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08537
 
 3. Valstybinės atominės energetikos saugos inspekcijos viršininko įgaliotų Valstybinės atominės energetikos saugos inspekcijos darbuotojų įgaliojimai, vykdant veiklos branduolinės energetikos srityje, veiklos su branduolinėmis medžiagomis ir kitos branduolinės energetikos srities veiklos su jonizuojančiosios spinduliuotės šaltiniais valstybinį reglamentavimą ir priežiūrą, yra nustatyti šiame įstatyme, Branduolinės saugos įstatyme, kituose įstatymuose ir teisės aktuose.
 
-4. Valstybinėje atominės energetikos saugos inspekcijoje ūkio subjektų patikrinimų funkcijoms vykdyti steigiamos inspektorių, vyresniųjų inspektorių ir vyriausiųjų inspektorių (valstybės tarnautojų) pareigybės. Įsteigiant šias pareigybes, jų lygis ir kategorija nustatomi analogiški tiems, kurie nurodyti Valstybės tarnybos įstatyme nurodytame valstybės tarnautojų suvienodintų pareigybių sąraše specialistų, vyresniųjų specialistų ir vyriausiųjų specialistų pareigybėms.
+4. Valstybinėje atominės energetikos saugos inspekcijoje ūkio subjektų patikrinimų funkcijoms vykdyti steigiamos inspektorių, vyresniųjų inspektorių ir vyriausiųjų inspektorių (valstybės tarnautojų) pareigybės. Šios pareigybės atitinka Valstybės tarnybos įstatymo 1 priede nurodytas specialistų, vyresniųjų specialistų ir vyriausiųjų specialistų pareigybes.
 Papildyta straipsnio dalimi:
 [Nr. XIII-654](../../pakeitimai/2017/XIII-287.md), 2017-09-28, paskelbta TAR 2017-10-09, i. k. 2017-16004
+Straipsnio dalies pakeitimai:
+[Nr. XV-930](../../pakeitimai/2026/XV-930.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08537
 
 KETVIRTASIS SKIRSNIS
 BRANDUOLINĖS ENERGETIKOS OBJEKTŲ PROJEKTAVIMO IR STATYBOS SPECIALIOSIOS SĄLYGOS
@@ -744,7 +762,9 @@ BRANDUOLINĖS ENERGETIKOS OBJEKTŲ, BRANDUOLINIŲ MEDŽIAGŲ IR BRANDUOLINIO KUR
 
 2. Fizinės saugos tikslų siekiama:
 
-1) užtikrinant neteisėto branduolinės energetikos objekto, branduolinės energetikos objekto aikštelės, branduolinių ir (ar) branduolinio kuro ciklo medžiagų užvaldymo, neteisėto branduolinių ir (ar) branduolinio kuro ciklo medžiagų pagrobimo, nesankcionuoto pašalinių asmenų patekimo į branduolinės energetikos objekto apsaugos zonas ir (ar) branduolinės energetikos objekto aikštelę, taip pat veiksmų, kurie tiesiogiai arba netiesiogiai keltų riziką žmonių sveikatai ir saugumui dėl jonizuojančiosios spinduliuotės, ir branduolinės energetikos objektų normalios veiklos sutrikdymo prevenciją;
+1) užtikrinant neteisėto branduolinės energetikos objekto, branduolinės energetikos objekto aikštelės, branduolinių ir (ar) branduolinio kuro ciklo medžiagų užvaldymo, neteisėto branduolinių ir (ar) branduolinio kuro ciklo medžiagų pagrobimo, nesankcionuoto pašalinių asmenų patekimo į branduolinės energetikos objekto apsaugos zonas, išskyrus riboto patekimo zoną, ar branduolinės energetikos objekto aikštelę, taip pat veiksmų, kurie tiesiogiai arba netiesiogiai keltų riziką žmonių sveikatai ir saugumui dėl jonizuojančiosios spinduliuotės, ir branduolinės energetikos objektų normalios veiklos sutrikdymo prevenciją;
+Straipsnio punkto pakeitimai:
+[Nr. XV-930](../../pakeitimai/2026/XV-930.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08537
 
 2) sukuriant, įdiegiant ir valdant apsaugos priemones, skirtas aptikti ir reaguoti į neteisėtą veiką bei užlaikyti pažeidėją (pavyzdžiui, techninėmis ar organizacinėmis priemonės sudaryti kliūtis pažeidėjui, jam neleidžiant greitai įgyvendinti neteisėtos veikos).
 
@@ -753,14 +773,13 @@ Straipsnio pakeitimai:
 
 34 straipsnis. Branduolinės energetikos objekto apsaugos zonos
 
-1. Riboto patekimo zonos ribas konkrečiam branduolinės energetikos objektui, atsižvelgdama į branduolinės energetikos objekto charakteristikas, nustato Valstybinė atominės energetikos saugos inspekcija. Branduolinės energetikos objekto riboto patekimo zonos išorinės ribos negali būti nutolusios nuo branduolinės energetikos objekto daugiau kaip 3 kilometrus, o zonos išorinės ribos turi būti branduolinės energetikos objektą eksploatuojančios organizacijos pažymėtos informaciniais ženklais. Tuo atveju, kai vieno branduolinės energetikos objekto riboto patekimo zona patenka į kito branduolinės energetikos objekto riboto patekimo zoną, o zonų išorinės ribos skiriasi, informaciniais ženklais turi būti pažymėtos tik tos riboto patekimo zonos išorinės ribos, kurios apima didesnę teritoriją.
+1. Riboto patekimo zonos ribas konkrečiam branduolinės energetikos objektui, atsižvelgdamas į branduolinės energetikos objekto charakteristikas, nustato Valstybinės atominės energetikos saugos inspekcijos viršininkas. Branduolinės energetikos objekto riboto patekimo zonos išorinės ribos negali būti nutolusios nuo branduolinės energetikos objekto daugiau kaip 3 kilometrus, o zonos išorinės ribos turi būti branduolinės energetikos objektą eksploatuojančios organizacijos pažymėtos informaciniais ženklais. Kai vieno branduolinės energetikos objekto riboto patekimo zona patenka į kito branduolinės energetikos objekto riboto patekimo zoną, o zonų išorinės ribos skiriasi, informaciniais ženklais turi būti pažymėtos tik tos riboto patekimo zonos išorinės ribos, kurios apima didesnę teritoriją.
 
-2. Branduolinės energetikos objekto fizinės saugos tikslams pasiekti Valstybinė atominės energetikos saugos inspekcija, įgyvendindama šio įstatymo 22 straipsnio 1 dalies 3 punktą, nustato papildomas branduolinės energetikos objekto apsaugos zonų rūšis, esančias saugomos zonos viduje. Licencijos turėtojas privalo nusistatyti branduolinės energetikos objekto saugomos ir papildomų branduolinės energetikos objekto apsaugos zonų, esančių saugomos zonos viduje, ribas ir vykdyti papildomų branduolinės energetikos objekto apsaugos zonų kontrolę.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-573](../../pakeitimai/2021/XIV-573.md), 2021-10-14, paskelbta TAR 2021-10-20, i. k. 2021-21913
+2. Branduolinės energetikos objekto fizinės saugos tikslams pasiekti Valstybinės atominės energetikos saugos inspekcijos viršininkas, įgyvendinamas šio įstatymo 22 straipsnio 2 dalies 1 punktą, nustato papildomas branduolinės energetikos objekto apsaugos zonų rūšis, esančias saugomos zonos viduje. Licencijos turėtojas juridinis asmuo privalo nusistatyti branduolinės energetikos objekto saugomos ir papildomų branduolinės energetikos objekto apsaugos zonų, esančių saugomos zonos viduje, ribas ir vykdyti papildomų branduolinės energetikos objekto apsaugos zonų kontrolę.
 
 Straipsnio pakeitimai:
 [Nr. XIII-287](../../pakeitimai/2017/XIII-287.md), 2017-04-20, paskelbta TAR 2017-05-02, i. k. 2017-07277
+[Nr. XV-930](../../pakeitimai/2026/XV-930.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08537
 
 35 straipsnis. Fizinės saugos užtikrinimo pagrindai
 
@@ -780,41 +799,37 @@ Straipsnio pakeitimai:
 [Nr. XIII-287](../../pakeitimai/2017/XIII-287.md), 2017-04-20, paskelbta TAR 2017-05-02, i. k. 2017-07277
 [Nr. XIV-74](../../pakeitimai/2020/XIII-3366.md), 2020-12-15, paskelbta TAR 2020-12-23, i. k. 2020-28360
 
-36 straipsnis. Teisė patekti į branduolinės energetikos objekto apsaugos zonas ir (ar) branduolinės energetikos objekto aikštelę, dalyvauti vežant branduolines ir (ar) branduolinio kuro ciklo medžiagas ir kitos su branduolinės energetikos objektais ir branduolinėmis ir (ar) branduolinio kuro ciklo medžiagomis susijusios saugumo priemonės
+36 straipsnis. Teisė patekti į branduolinės energetikos objekto apsaugos zonas, išskyrus riboto patekimo zoną, ar branduolinės energetikos objekto aikštelę, dalyvauti vežant branduolines ir (ar) branduolinio kuro ciklo medžiagas ir kitos su branduolinės energetikos objektais ir branduolinėmis ir (ar) branduolinio kuro ciklo medžiagomis susijusios saugumo priemonės
 
-1. Kad būtų užtikrinta fizinė sauga, asmenys ir transporto priemonės patekti į branduolinės energetikos objekto apsaugos zonas ir (ar) branduolinės energetikos objekto aikštelę, dalyvauti vežant Branduolinės saugos įstatymo 1 priede nurodytas branduolines medžiagas nustatytais kiekiais ir (ar) branduolinio kuro ciklo medžiagas, fotografuoti ir filmuoti branduolinės energetikos objekto aikštelėje esančius įrenginius ir įrangą gali tik kai tokia teisė yra suteikta šio straipsnio 3, 4 ir 5 dalyse nustatyta tvarka.
+1. Kad būtų užtikrinta fizinė sauga, fiziniai asmenys ir transporto priemonės patekti į branduolinės energetikos objekto apsaugos zonas, išskyrus riboto patekimo zoną, ar branduolinės energetikos objekto aikštelę, dalyvauti vežant Branduolinės saugos įstatymo 1 priede nurodytas branduolines medžiagas nustatytais kiekiais ir (ar) branduolinio kuro ciklo medžiagas, fotografuoti ir filmuoti branduolinės energetikos objekto apsaugos zonose, išskyrus riboto patekimo zoną, ar branduolinės energetikos objekto aikštelėje esančius įrenginius ir įrangą gali tik kai tokia teisė yra suteikta šio straipsnio 2, 3 ir 4 dalyse nustatyta tvarka.
 
-2. Šiame straipsnyje nustatytas teisės patekti į branduolinės energetikos objektų apsaugos zonas ribojimo režimas netaikomas riboto patekimo zonai.
+2. Teisė patekti į branduolinės energetikos objekto apsaugos zonas, išskyrus riboto patekimo zoną, ar branduolinės energetikos objekto aikštelę su palyda, teisė dalyvauti vežant Branduolinės saugos įstatymo 1 priede nurodytas branduolines medžiagas nustatytais kiekiais ir (ar) branduolinio kuro ciklo medžiagas su palyda ir teisė filmuoti ir fotografuoti branduolinės energetikos objekto apsaugos zonose, išskyrus riboto patekimo zoną, ar branduolinės energetikos objekto aikštelėje esančius įrenginius ir įrangą suteikiama fiziniams asmenims pareiškėjo ar licencijos turėtojo juridinio asmens sprendimu ir jų nustatyta tvarka, atsižvelgiant į šio įstatymo 22 straipsnio 2 dalies 1 punkte nurodytus Valstybinės atominės energetikos saugos inspekcijos viršininko tvirtinamus teisės aktus.
 
-3. Teisė be palydos patekti į branduolinės energetikos objekto apsaugos zonas ir (ar) branduolinės energetikos objekto aikštelę, teisė be palydos dalyvauti vežant Branduolinės saugos įstatymo 1 priede nurodytas branduolines medžiagas nustatytais kiekiais ir (ar) branduolinio kuro ciklo medžiagas suteikiama fiziniams asmenims vadovaujantis šio straipsnio nuostatomis. Teisė patekti į branduolinės energetikos objekto apsaugos zonas ir (ar) branduolinės energetikos objekto aikštelę, teisė dalyvauti vežant Branduolinės saugos įstatymo 1 priede nurodytas branduolines medžiagas nustatytais kiekiais ir (ar) branduolinio kuro ciklo medžiagas su palyda ir teisė filmuoti ir fotografuoti branduolinės energetikos objekto aikštelėje esančius įrenginius ir įrangą suteikiama fiziniams asmenims pareiškėjo ar licencijos turėtojo sprendimu ir jų nustatyta tvarka, atsižvelgiant į šio įstatymo 22 straipsnio 1 dalies 3 punkte nurodytas sritis reglamentuojančius Valstybinės atominės energetikos saugos inspekcijos teisės aktus.
+3. Pareiškėjo ar licencijos turėtojo juridinio asmens darbuotojams, kolegialių organų nariams, šiam pareiškėjui ar licencijos turėtojui paslaugas teikiantiems, prekes tiekiantiems, darbus atliekantiems ar kitą su branduolinėmis ir (arba) branduolinio kuro ciklo medžiagomis susijusią veiklą vykdantiems fiziniams asmenims arba šiam pareiškėjui ar licencijos turėtojui paslaugas teikiančių, prekes tiekiančių, darbus atliekančių ar kitą su branduolinėmis ir (arba) branduolinio kuro ciklo medžiagomis susijusią veiklą vykdančių juridinių asmenų darbuotojams, kuriems jų funkcijoms ar pavestam darbui atlikti būtina įgyti teisę be palydos patekti į branduolinės energetikos objekto apsaugos zonas, išskyrus riboto patekimo zoną, ar branduolinės energetikos objekto aikštelę, taip pat teisę be palydos dalyvauti vežant Branduolinės saugos įstatymo 1 priede nurodytas branduolines medžiagas nustatytais kiekiais ir (ar) branduolinio kuro ciklo medžiagas, tokia teisė suteikiama tik atlikus fizinio asmens patikrinimą šio įstatymo nustatyta tvarka ir nenustačius šio įstatymo 50 straipsnio 3 dalyje nurodytų aplinkybių. Atlikus fizinio asmens patikrinimą šio įstatymo nustatyta tvarka ir nenustačius šio įstatymo 50 straipsnio 3 dalyje nurodytų aplinkybių, pareiškėjo ar licencijos turėtojo juridinio asmens sprendimas dėl teisės be palydos patekti į branduolinės energetikos objekto apsaugos zonas, išskyrus riboto patekimo zoną, ar branduolinės energetikos objekto aikštelę, dėl teisės be palydos dalyvauti vežant Branduolinės saugos įstatymo 1 priede nurodytas branduolines medžiagas nustatytais kiekiais ir (ar) branduolinio kuro ciklo medžiagas suteikimo šioje dalyje nurodytiems fiziniams asmenims turi būti priimamas ne vėliau kaip per 20 darbo dienų, skaičiuojant nuo informacijos iš Valstybės saugumo departamento ir Vidaus reikalų ministerijos ar vidaus reikalų ministro įgaliotų institucijų (paskutinės iš šių institucijų) gavimo dienos.
 
-4. Pareiškėjo ar licencijos turėtojo darbuotojams ir kitiems fiziniams asmenims, susijusiems su pareiškėju ar licencijos turėtoju darbo santykių esmę atitinkančiais santykiais, kuriems jų funkcijoms ar pavestam darbui atlikti būtina įgyti teisę be palydos patekti į branduolinės energetikos objekto apsaugos zonas ir (ar) branduolinės energetikos objekto aikštelę, teisę be palydos dalyvauti vežant Branduolinės saugos įstatymo 1 priede nurodytas branduolines medžiagas nustatytais kiekiais ir (ar) branduolinio kuro ciklo medžiagas, išskyrus asmenis, nurodytus šio straipsnio 5 dalyje, tokia teisė suteikiama tik atlikus fizinio asmens patikrinimą šio įstatymo nustatyta tvarka ir nenustačius šio įstatymo 50 straipsnio 3 dalyje nurodytų aplinkybių. Atlikus fizinio asmens patikrinimą šio įstatymo nustatyta tvarka ir nenustačius šio įstatymo 50 straipsnio 3 dalyje nurodytų aplinkybių, pareiškėjo ar licencijos turėtojo sprendimas dėl teisės be palydos patekti į branduolinės energetikos objekto apsaugos zonas ir (ar) branduolinės energetikos objekto aikštelę, teisės be palydos dalyvauti vežant Branduolinės saugos įstatymo 1 priede nurodytas branduolines medžiagas nustatytais kiekiais ir (ar) branduolinio kuro ciklo medžiagas, suteikimo šioje dalyje nurodytiems fiziniams asmenims turi būti priimamas ne vėliau kaip per 20 darbo dienų, skaičiuojant nuo informacijos iš Valstybės saugumo departamento ir Vidaus reikalų ministerijos ar jos įgaliotų institucijų (paskutiniosios iš šių institucijų) gavimo dienos.
+4. Priežiūrą vykdančios institucijos ar įstaigos darbuotojams, kuriems jų funkcijoms atlikti būtina įgyti teisę be palydos patekti į branduolinės energetikos objekto apsaugos zonas, išskyrus riboto patekimo zoną, ar branduolinės energetikos objekto aikštelę, teisę be palydos dalyvauti vežant Branduolinės saugos įstatymo 1 priede nurodytas branduolines medžiagas nustatytais kiekiais ir (ar) branduolinio kuro ciklo medžiagas, tokia teisė suteikiama tik atlikus šio asmens patikrinimą šio įstatymo nustatyta tvarka ir nenustačius šio įstatymo 50 straipsnio 3 dalyje nurodytų aplinkybių. Atlikus darbuotojo patikrinimą šio įstatymo nustatyta tvarka ir nenustačius šio įstatymo 50 straipsnio 3 dalyje nurodytų aplinkybių, priežiūrą vykdančios institucijos ar įstaigos sprendimas dėl teisės be palydos patekti į branduolinės energetikos objekto apsaugos zonas, išskyrus riboto patekimo zoną, ar branduolinės energetikos objekto aikštelę, dėl teisės be palydos dalyvauti vežant Branduolinės saugos įstatymo 1 priede nurodytas branduolines medžiagas nustatytais kiekiais ir (ar) branduolinio kuro ciklo medžiagas suteikimo šioje dalyje nurodytiems darbuotojams turi būti priimamas ne vėliau kaip per 20 darbo dienų, skaičiuojant nuo informacijos iš Valstybės saugumo departamento ir Vidaus reikalų ministerijos ar vidaus reikalų ministro įgaliotų institucijų (paskutinės iš šių institucijų) gavimo dienos. Pareiškėjas ar licencijos turėtojas juridinis asmuo privalo sudaryti sąlygas priežiūrą vykdančios institucijos ar įstaigos darbuotojams be palydos patekti į branduolinės energetikos objekto apsaugos zonas, išskyrus riboto patekimo zoną, ar branduolinės energetikos objekto aikštelę, be palydos dalyvauti vežant Branduolinės saugos įstatymo 1 priede nurodytas branduolines medžiagas nustatytais kiekiais ir (ar) branduolinio kuro ciklo medžiagas tik gavę informaciją iš priežiūrą vykdančios institucijos ar įstaigos apie tai, kad darbuotojui buvo suteikta teisė be palydos patekti į branduolinės energetikos objekto apsaugos zonas, išskyrus riboto patekimo zoną, ar branduolinės energetikos objekto aikštelę, teisė be palydos dalyvauti vežant Branduolinės saugos įstatymo 1 priede nurodytas branduolines medžiagas nustatytais kiekiais ir (ar) branduolinio kuro ciklo medžiagas.
 
-5. Priežiūrą vykdančios institucijos ar įstaigos darbuotojams, kuriems jų funkcijoms atlikti būtina įgyti teisę be palydos patekti į branduolinės energetikos objekto apsaugos zonas ir (ar) branduolinės energetikos objekto aikštelę, teisę be palydos dalyvauti vežant Branduolinės saugos įstatymo 1 priede nurodytas branduolines medžiagas nustatytais kiekiais ir (ar) branduolinio kuro ciklo medžiagas, tokia teisė suteikiama tik atlikus šio asmens patikrinimą šio įstatymo nustatyta tvarka ir nenustačius šio įstatymo 50 straipsnio 3 dalyje nurodytų aplinkybių. Atlikus darbuotojo patikrinimą šio įstatymo nustatyta tvarka ir nenustačius šio įstatymo 50 straipsnio 3 dalyje nurodytų aplinkybių, priežiūrą vykdančios institucijos ar įstaigos sprendimas dėl teisės be palydos patekti į branduolinės energetikos objekto apsaugos zonas ir (ar) branduolinės energetikos objekto aikštelę, teisės be palydos dalyvauti vežant Branduolinės saugos įstatymo 1 priede nurodytas branduolines medžiagas nustatytais kiekiais ir (ar) branduolinio kuro ciklo medžiagas suteikimo šioje dalyje nurodytiems darbuotojams turi būti priimamas ne vėliau kaip per 20 darbo dienų, skaičiuojant nuo informacijos iš Valstybės saugumo departamento ir Vidaus reikalų ministerijos ar jos įgaliotų institucijų (paskutiniosios iš šių institucijų) gavimo dienos. Pareiškėjas ar licencijos turėtojas privalo sudaryti sąlygas priežiūrą vykdančios institucijos ar įstaigos darbuotojams be palydos patekti į branduolinės energetikos objekto apsaugos zonas ir (ar) branduolinės energetikos objekto aikštelę, be palydos dalyvauti vežant Branduolinės saugos įstatymo 1 priede nurodytas branduolines medžiagas nustatytais kiekiais ir (ar) branduolinio kuro ciklo medžiagas, tik gavę informaciją iš priežiūrą vykdančios institucijos ar įstaigos apie tai, kad darbuotojui buvo suteikta teisė be palydos patekti į branduolinės energetikos objekto apsaugos zonas ir (ar) branduolinės energetikos objekto aikštelę, teisė be palydos dalyvauti vežant Branduolinės saugos įstatymo 1 priede nurodytas branduolines medžiagas nustatytais kiekiais ir (ar) branduolinio kuro ciklo medžiagas.
-
-6. Fiziniam asmeniui turi būti panaikinama teisė be palydos patekti į branduolinės energetikos objekto apsaugos zonas ir (ar) branduolinės energetikos objekto aikštelę, teisė be palydos dalyvauti vežant Branduolinės saugos įstatymo 1 priede nurodytas branduolines medžiagas nustatytais kiekiais ir (ar) branduolinio kuro ciklo medžiagas, kai:
+5. Fiziniam asmeniui turi būti panaikinama teisė be palydos patekti į branduolinės energetikos objekto apsaugos zonas, išskyrus riboto patekimo zoną, ar branduolinės energetikos objekto aikštelę, teisė be palydos dalyvauti vežant Branduolinės saugos įstatymo 1 priede nurodytas branduolines medžiagas nustatytais kiekiais ir (ar) branduolinio kuro ciklo medžiagas, kai:
 
 1) paaiškėja bent viena iš aplinkybių, nurodytų šio įstatymo 50 straipsnio 3 dalyje;
 
-2) su fiziniu asmeniu nutraukiami darbo santykiai ar tokių santykių esmę atitinkantys santykiai arba pasikeitus fizinių asmenų funkcijoms, kai funkcijoms ar pavestam darbui atlikti nebūtina turėti teisę be palydos patekti į branduolinės energetikos objekto apsaugos zonas ir (ar) branduolinės energetikos objekto aikštelę, teisę be palydos dalyvauti vežant Branduolinės saugos įstatymo 1 priede nurodytas branduolines medžiagas nustatytais kiekiais ir (ar) branduolinio kuro ciklo medžiagas;
+2) su fiziniu asmeniu nutraukiami darbo santykiai, su kolegialaus organo nariu nutraukiama veiklos sutartis, fizinis asmuo nustoja pareiškėjui ar licencijos turėtojui juridiniam asmeniui teikti paslaugas, tiekti prekes, atlikti darbus ir (ar) vykdyti kitas su branduolinėmis ir (arba) branduolinio kuro ciklo medžiagomis susijusias veiklas, įskaitant atvejus, kai fizinis asmuo yra juridinio asmens, nustojusio nurodytam pareiškėjui ar licencijos turėtojui teikti paslaugas, tiekti prekes, atlikti darbus ir (ar) vykdyti kitas su branduolinėmis ir (arba) branduolinio kuro ciklo medžiagomis susijusias veiklas, darbuotojas, arba pasikeitus fizinių asmenų funkcijoms, kai funkcijoms ar pavestam darbui atlikti nebūtina turėti teisę be palydos patekti į branduolinės energetikos objekto apsaugos zonas, išskyrus riboto patekimo zoną, ar branduolinės energetikos objekto aikštelę, teisę be palydos dalyvauti vežant Branduolinės saugos įstatymo 1 priede nurodytas branduolines medžiagas nustatytais kiekiais ir (ar) branduolinio kuro ciklo medžiagas;
 
-3) nustatoma, kad fizinis asmuo, būdamas branduolinės energetikos objekto aikštelėje ir (ar) branduolinės energetikos objekto apsaugos zonose ar dalyvaudamas vežant Branduolinės saugos įstatymo 1 priede nurodytas branduolines medžiagas nustatytais kiekiais ar branduolinio kuro ciklo medžiagas, savo elgesiu kelia realų pavojų branduolinės energetikos objekto arba branduolinių ar branduolinio kuro ciklo medžiagų saugai.
+3) nustatoma, kad fizinis asmuo, būdamas branduolinės energetikos objekto aikštelėje ar branduolinės energetikos objekto apsaugos zonose, išskyrus riboto patekimo zoną, ar dalyvaudamas vežant Branduolinės saugos įstatymo 1 priede nurodytas branduolines medžiagas nustatytais kiekiais ar branduolinio kuro ciklo medžiagas, savo elgesiu kelia realų pavojų branduolinės energetikos objekto arba branduolinių ar branduolinio kuro ciklo medžiagų saugai.
 
-7. Pareiškėjas ar licencijos turėtojas panaikina šio straipsnio 4 dalyje nurodytiems asmenims teisę be palydos patekti į branduolinės energetikos objekto apsaugos zonas ir (ar) branduolinės energetikos objekto aikštelę, teisę be palydos dalyvauti vežant Branduolinės saugos įstatymo 1 priede nurodytas branduolines medžiagas nustatytais kiekiais ir (ar) branduolinio kuro ciklo medžiagas, kai paaiškėja bent viena iš aplinkybių, nurodytų šio straipsnio 6 dalyje.
+6. Pareiškėjas ar licencijos turėtojas juridinis asmuo panaikina šio straipsnio 3 dalyje nurodytiems asmenims teisę be palydos patekti į branduolinės energetikos objekto apsaugos zonas, išskyrus riboto patekimo zoną, ar branduolinės energetikos objekto aikštelę, teisę be palydos dalyvauti vežant Branduolinės saugos įstatymo 1 priede nurodytas branduolines medžiagas nustatytais kiekiais ir (ar) branduolinio kuro ciklo medžiagas, kai paaiškėja bent viena iš aplinkybių, nurodytų šio straipsnio 5 dalyje.
 
-8. Priežiūrą vykdanti institucija ar įstaiga panaikina šio straipsnio 5 dalyje nurodytiems asmenims teisę be palydos patekti į branduolinės energetikos objekto apsaugos zonas ir (ar) branduolinės energetikos objekto aikštelę, teisę be palydos dalyvauti vežant Branduolinės saugos įstatymo 1 priede nurodytas branduolines medžiagas nustatytais kiekiais ir (ar) branduolinio kuro ciklo medžiagas, kai paaiškėja bent viena iš aplinkybių, nurodytų šio straipsnio 6 dalyje, ir apie tai informuoja pareiškėją ar licencijos turėtoją. Pareiškėjas ar licencijos turėtojas, gavęs informaciją iš priežiūrą vykdančios institucijos ar įstaigos apie teisės be palydos patekti į branduolinės energetikos objekto apsaugos zonas ir (ar) branduolinės energetikos objekto aikštelę, teisės be palydos dalyvauti vežant Branduolinės saugos įstatymo 1 priede nurodytas branduolines medžiagas nustatytais kiekiais ir (ar) branduolinio kuro ciklo medžiagas panaikinimą arba tiesiogiai gavęs informaciją iš Vidaus reikalų ministerijos ar jos įgaliotų institucijų arba Valstybės saugumo departamento, kad atsirado ar paaiškėjo aplinkybės, nurodytos šio straipsnio 6 dalies 1 ir 3 punktuose, privalo neįleisti be palydos šio straipsnio 5 dalyje nurodytų asmenų į branduolinės energetikos objekto apsaugos zonas ir (ar) branduolinės energetikos objekto aikštelę, neleisti be palydos dalyvauti vežant Branduolinės saugos įstatymo 1 priede nurodytas branduolines medžiagas nustatytais kiekiais ir (ar) branduolinio kuro ciklo medžiagas.
+7. Priežiūrą vykdanti institucija ar įstaiga panaikina šio straipsnio 4 dalyje nurodytiems asmenims teisę be palydos patekti į branduolinės energetikos objekto apsaugos zonas, išskyrus riboto patekimo zoną, ar branduolinės energetikos objekto aikštelę, teisę be palydos dalyvauti vežant Branduolinės saugos įstatymo 1 priede nurodytas branduolines medžiagas nustatytais kiekiais ir (ar) branduolinio kuro ciklo medžiagas, kai paaiškėja bent viena iš aplinkybių, nurodytų šio straipsnio 5 dalyje, ir apie tai informuoja pareiškėją ar licencijos turėtoją juridinį asmenį. Pareiškėjas ar licencijos turėtojas juridinis asmuo, gavęs informaciją iš priežiūrą vykdančios institucijos ar įstaigos apie teisės be palydos patekti į branduolinės energetikos objekto apsaugos zonas, išskyrus riboto patekimo zoną, ar branduolinės energetikos objekto aikštelę, teisės be palydos dalyvauti vežant Branduolinės saugos įstatymo 1 priede nurodytas branduolines medžiagas nustatytais kiekiais ir (ar) branduolinio kuro ciklo medžiagas panaikinimą arba tiesiogiai gavęs informaciją iš Vidaus reikalų ministerijos ar vidaus reikalų ministro įgaliotų institucijų arba Valstybės saugumo departamento, kad atsirado ar paaiškėjo aplinkybių, nurodytų šio straipsnio 5 dalies 1 ir 3 punktuose, privalo neįleisti be palydos šio straipsnio 4 dalyje nurodytų asmenų į branduolinės energetikos objekto apsaugos zonas, išskyrus riboto patekimo zoną, ar branduolinės energetikos objekto aikštelę, neleisti be palydos dalyvauti vežant Branduolinės saugos įstatymo 1 priede nurodytas branduolines medžiagas nustatytais kiekiais ir (ar) branduolinio kuro ciklo medžiagas.
 
-9. Pareiškėjas ar licencijos turėtojas užtikrina, kad TATENA, Euratomo inspektoriai ir Valstybinės atominės energetikos saugos inspekcijos ir kitų priežiūrą vykdančių institucijų ar įstaigų darbuotojai, turintys įgaliojimus lankytis branduolinės energetikos objekto aikštelėje ir (ar) branduolinės energetikos apsaugos zonose, įgaliojimus dalyvauti vežant Branduolinės saugos įstatymo 1 priede nurodytas branduolines medžiagas nustatytais kiekiais ir (ar) branduolinio kuro ciklo medžiagas, netrukdomi galėtų patekti į branduolinės energetikos objekto apsaugos zonas ir (ar) branduolinės energetikos objekto aikštelę, netrukdomi galėtų dalyvauti vežant Branduolinės saugos įstatymo 1 priede nurodytas branduolines medžiagas nustatytais kiekiais ir (ar) branduolinio kuro ciklo medžiagas, taip pat sudaro jiems sąlygas pareigoms atlikti.
+8. Pareiškėjas ar licencijos turėtojas juridinis asmuo užtikrina, kad TATENA, Euratomo inspektoriai ir Valstybinės atominės energetikos saugos inspekcijos ir kitų priežiūrą vykdančių institucijų ar įstaigų darbuotojai, turintys įgaliojimus lankytis branduolinės energetikos objekto aikštelėje ar branduolinės energetikos apsaugos zonose, įgaliojimus dalyvauti vežant Branduolinės saugos įstatymo 1 priede nurodytas branduolines medžiagas nustatytais kiekiais ir (ar) branduolinio kuro ciklo medžiagas, netrukdomi galėtų patekti į branduolinės energetikos objekto apsaugos zonas ar branduolinės energetikos objekto aikštelę, netrukdomi galėtų dalyvauti vežant Branduolinės saugos įstatymo 1 priede nurodytas branduolines medžiagas nustatytais kiekiais ir (ar) branduolinio kuro ciklo medžiagas, taip pat sudaro jiems sąlygas atlikti pareigas.
 
-10. Užtikrinant nusikalstamų veikų, galinčių sutrikdyti branduolinės energetikos objekto eksploatavimą, prevenciją, branduolinės energetikos objekto riboto patekimo zonos kontrolę vykdo Vidaus reikalų ministerijos įgaliotos institucijos pareigūnai, vadovaudamiesi jų teises ir pareigas reglamentuojančiais įstatymais. Asmenys, esantys branduolinės energetikos objekto riboto patekimo zonoje, Vidaus reikalų ministerijos įgaliotos institucijos pareigūnų reikalavimu privalo sustabdyti transporto priemones, pateikti asmens, transporto priemonės, gabenamų daiktų dokumentus, sudaryti galimybes apžiūrėti transporto priemones, gabenamus daiktus, vykdyti kitus pareigūnų reikalavimus, susijusius su branduolinės energetikos objektų fizinės apsaugos vykdymu.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-2156](../../pakeitimai/2019/XIII-2156.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09408
-[Nr. XIV-573](../../pakeitimai/2021/XIV-573.md), 2021-10-14, paskelbta TAR 2021-10-20, i. k. 2021-21913
+9. Užtikrinant nusikalstamų veikų, galinčių sutrikdyti branduolinės energetikos objekto eksploatavimą ir eksploatavimo nutraukimą, prevenciją, branduolinės energetikos objekto riboto patekimo zonos kontrolę vykdo vidaus reikalų ministro įgaliotos institucijos pareigūnai, vadovaudamiesi jų teises ir pareigas reglamentuojančiais įstatymais. Asmenys, esantys branduolinės energetikos objekto riboto patekimo zonoje, vidaus reikalų ministro įgaliotos institucijos pareigūnų reikalavimu privalo sustabdyti transporto priemones, pateikti asmens, transporto priemonės, gabenamų daiktų dokumentus, sudaryti galimybes apžiūrėti transporto priemones, gabenamus daiktus, vykdyti kitus pareigūnų reikalavimus, susijusius su branduolinės energetikos objektų fizinės apsaugos vykdymu.
 
-11. Visų rūšių orlaiviams ir kitiems skraidymo aparatams draudžiama skraidyti virš branduolinės (atominės) elektrinės ir Vyriausybės ar jos įgaliotos institucijos ar įstaigos nustatytos neskraidymo zonos, išskyrus atvejus, kai skraidyti būtina dėl branduolinės (atominės) elektrinės ar atskiro branduolinės (atominės) elektrinės energijos bloko statybos, eksploatavimo, eksploatavimo nutraukimo arba branduolinei ar radiologinei avarijai likviduoti.
+10. Visų rūšių orlaiviams, išskyrus valstybės orlaivius ir valstybės bepiločius orlaivius, galima skristi draudžiamojoje zonoje, nustatytoje dėl Nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatymo 4 priede nurodytos nacionaliniam saugumui užtikrinti strateginę reikšmę turinčios infrastruktūros – branduolinės energetikos objekto, tik leidus licencijos turėtojui juridiniam asmeniui ir tik branduolinės energetikos objekto statybos, eksploatavimo, eksploatavimo nutraukimo arba branduolinės ar radiologinės avarijos likvidavimo tikslais.
 
 Straipsnio pakeitimai:
 [Nr. XIII-287](../../pakeitimai/2017/XIII-287.md), 2017-04-20, paskelbta TAR 2017-05-02, i. k. 2017-07277
+[Nr. XV-930](../../pakeitimai/2026/XV-930.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08537
 
 SEPTINTASIS SKIRSNIS
 BRANDUOLINIŲ IR RADIOLOGINIŲ AVARIJŲ IR JŲ PADARINIŲ LIKVIDAVIMAS
@@ -948,63 +963,71 @@ Darbo santykius branduolinės energetikos objektuose reglamentuoja Lietuvos Resp
 
 50 straipsnis. Darbo santykių apribojimai
 
-1. Licencijos turėtojo vadovaujančiais darbuotojais (organizacijos vadovais, administracijos vadovais, padalinių vadovais ir jų pavaduotojais) gali dirbti Europos Sąjungos valstybių narių, kitų Europos laisvosios prekybos asociacijos susitarimą pasirašiusių, taip pat Šiaurės Atlanto Sutarties Organizacijos valstybių narių ir (ar) kitų Lietuvos Respublikos nacionaliniam saugumui stiprinti svarbių valstybių, plėtojančių saugumo ryšius su Europos Sąjungos ir Šiaurės Atlanto Sutarties Organizacijos valstybėmis narėmis, piliečiai ir kiti fiziniai asmenys, kurie naudojasi Europos Sąjungos teisės aktuose jiems suteiktomis judėjimo teisėmis.
+1. Pareiškėjo ar licencijos turėtojo juridinio asmens vadovaujančiais darbuotojais gali dirbti Europos Sąjungos valstybių narių, kitų Europos laisvosios prekybos asociacijos susitarimą pasirašiusių, taip pat Šiaurės Atlanto sutarties organizacijos valstybių narių ir (ar) kitų Lietuvos Respublikos nacionaliniam saugumui stiprinti svarbių valstybių, plėtojančių saugumo ryšius su Europos Sąjungos ir Šiaurės Atlanto sutarties organizacijos valstybėmis narėmis, piliečiai ir kiti fiziniai asmenys, kurie naudojasi Europos Sąjungos teisės aktuose jiems suteiktomis judėjimo valstybėse narėse teisėmis.
 
-2. Padalinio, branduolinės energetikos objekto statybos aikštelėje ir (ar) branduolinės energetikos objekte atsakingo už fizinę saugą, vadovą ir jo pavaduotoją (ar pavaduotojus) skiria ir atleidžia pareiškėjo ar licencijos turėtojo vadovas, suderinęs su Valstybės saugumo departamentu.
+2. Padalinio, branduolinės energetikos objekto statybos aikštelėje ir (ar) branduolinės energetikos objekte atsakingo už fizinę saugą, vadovą, laikinai jį pavaduojantį darbuotoją ir laikinai einantį šio padalinio vadovo pareigas darbuotoją skiria ir atleidžia pareiškėjo ar licencijos turėtojo juridinio asmens vadovas, suderinęs su Valstybės saugumo departamentu.
 
-3. Pareigų, kurias einant, arba darbo, kurį atliekant būtina įgyti teisę be palydos patekti į branduolinės energetikos objektų apsaugos zonas ir (ar) branduolinės energetikos objekto aikštelę, teisę be palydos dalyvauti vežant Branduolinės saugos įstatymo 1 priede nurodytas branduolines medžiagas nustatytais kiekiais ir (ar) branduolinio kuro ciklo medžiagas, negali eiti ar dirbti fiziniai asmenys, jeigu dėl šių fizinių asmenų yra nustatyta bent viena iš šių aplinkybių:
+3. Pareigų arba darbo, kuriuos atitinkamai einant ar atliekant būtina įgyti teisę be palydos patekti į branduolinės energetikos objekto apsaugos zonas, išskyrus riboto patekimo zoną, ar branduolinės energetikos objekto aikštelę, teisę be palydos dalyvauti vežant Branduolinės saugos įstatymo 1 priede nurodytas branduolines medžiagas nustatytais kiekiais ir (ar) branduolinio kuro ciklo medžiagas, negali eiti ar dirbti fiziniai asmenys, jeigu dėl šių fizinių asmenų yra nustatyta bent viena iš šių aplinkybių:
 
 1) fizinis asmuo yra jaunesnis kaip 18 metų;
 
-2) fizinis asmuo įsiteisėjusiu apkaltinamuoju teismo nuosprendžiu yra pripažintas kaltu dėl apysunkio, sunkaus ar labai sunkaus nusikaltimo, nepaisant, ar teistumas išnykęs ar panaikintas;
+2) fizinis asmuo įsiteisėjusiu apkaltinamuoju teismo nuosprendžiu yra pripažintas kaltu dėl labai sunkaus nusikaltimo padarymo ir nuo bausmės atlikimo nėra praėję 15 metų arba pripažintas kaltu dėl sunkaus nusikaltimo padarymo ir nuo bausmės atlikimo nėra praėję 12 metų, arba pripažintas kaltu dėl apysunkio nusikaltimo padarymo ir nuo bausmės atlikimo nėra praėję 8 metai;
 
-3) fizinis asmuo įsiteisėjusiu apkaltinamuoju teismo nuosprendžiu yra pripažintas kaltu dėl nesunkaus nusikaltimo ar baudžiamojo nusižengimo, susijusio su disponavimu narkotinėmis ar psichotropinėmis, nuodingomis ar stipriai veikiančiomis medžiagomis, ir turi neišnykusį ar nepanaikintą teistumą;
+3) fizinis asmuo įsiteisėjusiu apkaltinamuoju teismo nuosprendžiu yra pripažintas kaltu dėl nesunkaus nusikaltimo, susijusio su disponavimu narkotinėmis ar psichotropinėmis, nuodingomis ar stipriai veikiančiomis medžiagomis, ir turi neišnykusį ar nepanaikintą teistumą;
 
-4) fizinis asmuo įsiteisėjusiu apkaltinamuoju teismo nuosprendžiu yra pripažintas kaltu dėl nesunkaus nusikaltimo ar baudžiamojo nusižengimo, susijusio su disponavimu ginklais, šaudmenimis, sprogmenimis, sprogstamosiomis ar radioaktyviosiomis medžiagomis arba karine įranga, ir turi neišnykusį ar nepanaikintą teistumą;
+4) fizinis asmuo įsiteisėjusiu apkaltinamuoju teismo nuosprendžiu yra pripažintas kaltu dėl baudžiamojo nusižengimo, susijusio su disponavimu narkotinėmis ar psichotropinėmis medžiagomis, ir nuo bausmės atlikimo nėra praėję 3 metai;
 
-5) fizinis asmuo įstatymų nustatyta tvarka yra pripažintas neveiksniu tam tikroje srityje ar ribotai veiksniu tam tikroje srityje arba jam taikomos priverčiamosios medicinos priemonės;
+5) fizinis asmuo įsiteisėjusiu apkaltinamuoju teismo nuosprendžiu yra pripažintas kaltu dėl nesunkaus nusikaltimo, susijusio su disponavimu ginklais, šaudmenimis, sprogmenimis, sprogstamosiomis ar radioaktyviosiomis medžiagomis arba karine įranga, ir turi neišnykusį ar nepanaikintą teistumą;
 
-6) fizinis asmuo dėl Lietuvos Respublikai priešiškų interesų bendradarbiauja ar yra bendradarbiavęs, palaiko ar palaikė ryšius su užsienio valstybės žvalgybos ar saugumo tarnyba arba su asmeniu, bendradarbiaujančiu ar palaikančiu ryšius su užsienio valstybės žvalgybos ar saugumo tarnyba;
+6) fizinis asmuo įsiteisėjusiu apkaltinamuoju teismo nuosprendžiu yra pripažintas kaltu dėl baudžiamojo nusižengimo, susijusio su disponavimu ginklais, šaudmenimis, sprogmenimis, sprogstamosiomis ar radioaktyviosiomis medžiagomis arba karine įranga, ir nuo bausmės atlikimo nėra praėję 3 metai;
 
-7) fizinis asmuo dalyvauja ar dalyvavo teroristinės organizacijos ar teroristinės grupės veikloje arba žinodamas palaiko ar palaikė ryšius su asmeniu, priklausančiu teroristinei organizacijai ar grupei;
+7) fizinis asmuo atleistas nuo baudžiamosios atsakomybės:
 
-8) fizinis asmuo dalyvauja ar per pastaruosius penkerius metus dalyvavo neregistruoto judėjimo veikloje, jeigu toks dalyvavimas gali kelti grėsmę pareiškėjui ar licencijos turėtojui;
+a) už labai sunkaus nusikaltimo padarymą ir nuo atleidimo nuo baudžiamosios atsakomybės dienos nėra praėję 4 metai arba asmuo nėra įvykdęs paskirtos baudžiamojo poveikio priemonės, jei jos vykdymo trukmė ilgesnė nei 4 metai nuo atleidimo nuo baudžiamosios atsakomybės dienos;
 
-9) Valstybės saugumo departamentas iš atitinkamų užsienio valstybių institucijų neturi galimybės gauti ar negauna patikimos informacijos apie užsienio valstybės pilietį arba asmenį be pilietybės, taip pat Lietuvos Respublikos pilietį, kurio nuolatinė gyvenamoji vieta yra ne Lietuvos Respublikoje, dėl šios dalies 6, 7 ir 8 punktuose nurodytų aplinkybių arba iš atitinkamų institucijų gauta informacija kelia pagrįstų abejonių dėl šios informacijos patikimumo;
+b) už sunkaus nusikaltimo padarymą (išskyrus atleidimą nuo baudžiamosios atsakomybės, kai asmuo ar nusikalstama veika yra praradę pavojingumą) ir nuo atleidimo nuo baudžiamosios atsakomybės dienos nėra praėję 3 metai arba asmuo nėra įvykdęs paskirtos baudžiamojo poveikio priemonės, jei jos vykdymo trukmė ilgesnė nei 3 metai nuo atleidimo nuo baudžiamosios atsakomybės dienos;
 
-10) fiziniam asmeniui taikomos prevencinės poveikio priemonės pagal Lietuvos Respublikos organizuoto nusikalstamumo užkardymo įstatymą;
+c) už apysunkio nusikaltimo padarymą (išskyrus atleidimą nuo baudžiamosios atsakomybės, kai asmuo ar nusikalstama veika yra praradę pavojingumą arba dėl nusikaltimo mažareikšmiškumo) ir nuo atleidimo nuo baudžiamosios atsakomybės dienos nėra praėję 2 metai arba asmuo nėra įvykdęs paskirtos baudžiamojo poveikio priemonės, jei jos vykdymo trukmė ilgesnė nei 2 metai nuo atleidimo nuo baudžiamosios atsakomybės dienos, arba nėra pasibaigęs laidavimo terminas, jei jo trukmė ilgesnė nei 2 metai nuo atleidimo nuo baudžiamosios atsakomybės dienos;
 
-11) fizinis asmuo daugiau negu vieną kartą per pastaruosius trejus metus buvo baustas už administracinį nusižengimą, susijusį su narkotinių ar psichotropinių medžiagų vartojimu be gydytojo paskyrimo, ar kitą administracinį nusižengimą, padarytą jam buvus neblaiviam arba apsvaigusiam nuo alkoholio, narkotinių, psichotropinių ar kitų psichiką veikiančių medžiagų;
+d) už nesunkaus nusikaltimo ar baudžiamojo nusižengimo, susijusių su disponavimu narkotinėmis ar psichotropinėmis, nuodingomis ar stipriai veikiančiomis medžiagomis ar su disponavimu ginklais, šaudmenimis, sprogmenimis, sprogstamosiomis ar radioaktyviosiomis medžiagomis arba karine įranga, padarymą (išskyrus atleidimą nuo baudžiamosios atsakomybės, kai asmuo ar nusikalstama veika yra praradę pavojingumą arba dėl nusikaltimo mažareikšmiškumo) ir nuo atleidimo nuo baudžiamosios atsakomybės dienos nėra praėję vieni metai arba asmuo nėra įvykdęs paskirtos baudžiamojo poveikio priemonės, jei jos vykdymo trukmė ilgesnė nei vieni metai nuo atleidimo nuo baudžiamosios atsakomybės dienos, arba nėra pasibaigęs laidavimo terminas, jei jo trukmė ilgesnė nei vieni metai nuo atleidimo nuo baudžiamosios atsakomybės dienos;
 
-12) fizinis asmuo yra užsienio valstybės pilietis arba yra be pilietybės, neturintis Lietuvos Respublikos įstatyme „Dėl užsieniečių teisinės padėties“ nustatyta tvarka išduoto galiojančio dokumento, suteikiančio ar patvirtinančio teisę būti ar gyventi Lietuvos Respublikoje, ir (ar) leidimo dirbti Lietuvos Respublikoje, kai jį būtina turėti;
+8) fizinis asmuo yra pripažintas neveiksniu ar ribotai veiksniu darbo teisinių santykių arba darbo santykiams prilygintų teisinių santykių srityje arba jam taikomos priverčiamosios medicinos priemonės;
 
-13) fizinis asmuo serga sveikatos apsaugos ministro tvirtinamame sąraše nurodytomis ligomis arba turi šiame sąraše nurodytų sveikatos sutrikimų, dėl kurių kyla grėsmė, kad galėtų būti sutrikdyta branduolinės energetikos objekto normali veikla;
+9) fizinis asmuo dėl Lietuvos Respublikai priešiškų interesų bendradarbiauja ar yra bendradarbiavęs, palaiko ar palaikė ryšius su užsienio valstybės žvalgybos ar saugumo tarnyba arba su asmeniu, bendradarbiaujančiu ar palaikančiu ryšius su užsienio valstybės žvalgybos ar saugumo tarnyba;
 
-14) fizinis asmuo atsisako pateikti šio straipsnio 5, 6 dalyse nurodytus dokumentus arba nesutinka būti tikrinamas, arba tikrinimo metu sąmoningai pateikia neteisingus duomenis;
+10) fizinis asmuo dalyvauja ar dalyvavo teroristinės organizacijos ar teroristinės grupės veikloje arba žinodamas palaiko ar palaikė ryšius su asmeniu, priklausančiu teroristinei organizacijai ar grupei;
 
-15) kitais atvejais, kai fizinis asmuo, dalyvaudamas pareiškėjo ar licencijos turėtojo veikloje, gali kelti grėsmę valstybės saugumui.
+11) fizinis asmuo dalyvauja ar per pastaruosius 5 metus dalyvavo neregistruoto judėjimo veikloje, jeigu toks dalyvavimas gali kelti grėsmę pareiškėjui ar licencijos turėtojui juridiniam asmeniui;
 
-Straipsnio dalies pakeitimai:
-[Nr. XIII-1913](../../pakeitimai/2017/XIII-654.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00846
+12) Valstybės saugumo departamentas iš atitinkamų užsienio valstybių institucijų neturi galimybės gauti ar negauna patikimos informacijos apie užsienio valstybės pilietį arba asmenį be pilietybės, taip pat Lietuvos Respublikos pilietį, kurio nuolatinė gyvenamoji vieta yra ne Lietuvos Respublikoje, dėl šios dalies 9–11 punktuose nurodytų aplinkybių arba iš atitinkamų institucijų gauta informacija kelia pagrįstų abejonių dėl šios informacijos patikimumo;
 
-4. Fiziniai asmenys, kurių darbas susijęs su įslaptintos informacijos naudojimu ar apsauga, negali dirbti branduolinės energetikos objektų aikštelėse, branduolinės energetikos objektuose ir (ar) dalyvauti vežant Branduolinės saugos įstatymo 1 priede nurodytas branduolines medžiagas nustatytais kiekiais ir (ar) branduolinio kuro ciklo medžiagas, jeigu neatitinka Lietuvos Respublikos valstybės ir tarnybos paslapčių įstatyme nustatytų reikalavimų, būtinų išduodant leidimą ar suteikiant teisę dirbti ar susipažinti su įslaptinta informacija. Fizinių asmenų atitiktį nustatytiems reikalavimams Valstybės ir tarnybos paslapčių įstatymo nustatyta tvarka nustato Valstybės saugumo departamentas.
+13) fiziniam asmeniui taikomos prevencinės poveikio priemonės pagal Lietuvos Respublikos organizuoto nusikalstamumo prevencijos įstatymą;
 
-5. Priežiūrą vykdančių institucijų ar įstaigų, pareiškėjų ar licencijos turėtojų prašymu (kai fizinis asmuo turi įgyti teisę be palydos patekti į branduolinės energetikos objekto apsaugos zonas ir (ar) branduolinės energetikos objekto aikštelę, teisę be palydos dalyvauti vežant Branduolinės saugos įstatymo 1 priede nurodytas branduolines medžiagas nustatytais kiekiais ir (ar) branduolinio kuro ciklo medžiagas arba šio straipsnio 8 dalyje nurodytu periodiškumu – pakartotinai) informaciją, nurodytą šio įstatymo 15 straipsnio 13 punkte, teikia Vidaus reikalų ministerija ar jos įgaliotos institucijos, o informaciją, nurodytą šio įstatymo 16 straipsnio 2 punkte, – Valstybės saugumo departamentas. Šio straipsnio 3 dalies 1 ir 13 punktuose nurodytą informaciją ir ją patvirtinančius dokumentus, išduotus kompetentingų institucijų, pateikia patys tikrinami fiziniai asmenys.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-1913](../../pakeitimai/2017/XIII-654.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00846
+14) fizinis asmuo daugiau negu vieną kartą per pastaruosius 3 metus buvo baustas už administracinį nusižengimą, susijusį su narkotinių ar psichotropinių medžiagų vartojimu be gydytojo paskyrimo, ar kitą administracinį nusižengimą, padarytą jam buvus neblaiviam arba apsvaigusiam nuo alkoholio, narkotinių, psichotropinių ar kitų psichiką veikiančių medžiagų;
 
-6. Tais atvejais, kai tikrinami fiziniai asmenys yra užsienio valstybės piliečiai arba asmenys be pilietybės, taip pat Lietuvos Respublikos piliečiai, kurių nuolatinė gyvenamoji vieta yra ne Lietuvos Respublikoje, informaciją dėl šio straipsnio 3 dalies 1–5 ir 11 punktuose nurodytų aplinkybių ir ją patvirtinančius dokumentus, išduotus fizinio asmens pilietybės šalies arba asmens be pilietybės, taip pat Lietuvos Respublikos piliečio, kurio nuolatinė gyvenamoji vieta yra ne Lietuvos Respublikoje, atveju – asmens gyvenamosios šalies kompetentingų institucijų, pateikia patys tikrinami fiziniai asmenys.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-1913](../../pakeitimai/2017/XIII-654.md), 2019-01-11, paskelbta TAR 2019-01-21, i. k. 2019-00846
+15) fizinis asmuo serga sveikatos apsaugos ministro tvirtinamame sąraše nurodytomis ligomis arba turi šiame sąraše nurodytų sveikatos sutrikimų, dėl kurių kyla grėsmė, kad galėtų būti sutrikdyta branduolinės energetikos objekto normali veikla;
 
-7. Šio straipsnio 5 dalyje nurodytą informaciją dėl tikrinamo fizinio asmens Vidaus reikalų ministerija ar jos įgaliotos institucijos ir Valstybės saugumo departamentas pateikia ne vėliau kaip per 20 darbo dienų nuo rašytinio prašymo pateikti informaciją apie tikrinamą fizinį asmenį gavimo dienos. Šis terminas Vidaus reikalų ministerijos ar jos įgaliotų institucijų ar Valstybės saugumo departamento motyvuotu raštu gali būti pratęstas ne ilgiau kaip 40 darbo dienų, jeigu tikrinamas fizinis asmuo yra užsienio valstybės pilietis arba asmuo be pilietybės, taip pat Lietuvos Respublikos pilietis, kurio nuolatinė gyvenamoji vieta yra ne Lietuvos Respublikoje.
+16) fizinis asmuo atsisako pateikti šio straipsnio 6 ir 7 dalyse nurodytus dokumentus arba nesutinka būti tikrinamas, arba tikrinimo metu sąmoningai pateikia neteisingus duomenis;
 
-8. Fiziniai asmenys, kurie įgijo teisę be palydos patekti į branduolinės energetikos objekto apsaugos zonas ir (ar) branduolinės energetikos objekto aikštelę, teisę be palydos dalyvauti vežant Branduolinės saugos įstatymo 1 priede nurodytas branduolines medžiagas nustatytais kiekiais ir (ar) branduolinio kuro ciklo medžiagas, pakartotinai tikrinami kas penkeri metai, skaičiuojant nuo informacijos iš Valstybės saugumo departamento ir Vidaus reikalų ministerijos ar jos įgaliotų institucijų (paskutiniosios iš šių institucijų) gavimo dienos. Fizinis asmuo gali būti papildomai tikrinamas ir nepasibaigus šioje dalyje nustatytam terminui, jeigu gauta duomenų, kad galėjo atsirasti šio straipsnio 3 dalyje numatytos aplinkybės.
+17) kitais atvejais, kai fizinis asmuo eidamas pareigas arba atlikdamas darbą, kai pareigoms eiti arba darbui atlikti būtina įgyti teisę be palydos patekti į branduolinės energetikos objekto apsaugos zonas, išskyrus riboto patekimo zoną, ar branduolinės energetikos objekto aikštelę, teisę be palydos dalyvauti vežant Branduolinės saugos įstatymo 1 priede nurodytas branduolines medžiagas nustatytais kiekiais ir (ar) branduolinio kuro ciklo medžiagas, gali kelti grėsmę branduolinės energetikos objektui ir (ar) nacionaliniam saugumui.
 
-9. Vidaus reikalų ministerija ar jos įgaliotos institucijos, Valstybės saugumo departamentas, kitos priežiūrą vykdančios institucijos ar įstaigos, pareiškėjas ar licencijos turėtojas privalo užtikrinti, kad tikrinamo fizinio asmens duomenys, gauti šiame straipsnyje nustatyta tvarka, būtų tvarkomi ir saugomi Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatymo nustatyta tvarka.
+4. Šio straipsnio 3 dalies 14 ir 15 punktuose nustatyti reikalavimai netaikomi asmenims, kurie turi įgyti teisę be palydos patekti į branduolinės energetikos objekto aikštelę, kurioje vykdomi branduolinės energetikos objekto statybos darbai, iki pasirašomas branduolinės energetikos objekto statybos užbaigimo aktas.
+
+5. Fiziniai asmenys, kurių darbas susijęs su įslaptintos informacijos naudojimu ar apsauga, negali dirbti branduolinės energetikos objektų aikštelėse, branduolinės energetikos objektuose ir (ar) dalyvauti vežant Branduolinės saugos įstatymo 1 priede nurodytas branduolines medžiagas nustatytais kiekiais ir (ar) branduolinio kuro ciklo medžiagas, jeigu neatitinka Valstybės ir tarnybos paslapčių įstatyme nustatytų reikalavimų, būtinų išduodant leidimą ar suteikiant teisę dirbti ar susipažinti su įslaptinta informacija. Fizinių asmenų atitiktį nustatytiems reikalavimams Valstybės ir tarnybos paslapčių įstatymo nustatyta tvarka nustato Valstybės saugumo departamentas.
+
+6. Priežiūrą vykdančių institucijų ar įstaigų, pareiškėjų ar licencijos turėtojų juridinių asmenų prašymu (kai fizinis asmuo turi įgyti teisę be palydos patekti į branduolinės energetikos objekto apsaugos zonas, išskyrus riboto patekimo zoną, ar branduolinės energetikos objekto aikštelę, teisę be palydos dalyvauti vežant Branduolinės saugos įstatymo 1 priede nurodytas branduolines medžiagas nustatytais kiekiais ir (ar) branduolinio kuro ciklo medžiagas arba šio straipsnio 9 dalyje nurodytu periodiškumu – pakartotinai) informaciją, nurodytą šio įstatymo 15 straipsnio 13 punkte, teikia Vidaus reikalų ministerija ar vidaus reikalų ministro įgaliotos institucijos, o informaciją, nurodytą šio įstatymo 16 straipsnio 2 punkte, – Valstybės saugumo departamentas. Šio straipsnio 3 dalies 1 ir 15 punktuose nurodytą informaciją ir ją patvirtinančius dokumentus, išduotus kompetentingų institucijų, pateikia patys tikrinami fiziniai asmenys.
+
+7. Kai tikrinami fiziniai asmenys yra užsienio valstybės piliečiai arba asmenys be pilietybės, taip pat Lietuvos Respublikos piliečiai, kurių nuolatinė gyvenamoji vieta yra ne Lietuvos Respublikoje, informaciją dėl šio straipsnio 3 dalies 1–8 ir 14 punktuose nurodytų aplinkybių ir ją patvirtinančius dokumentus, išduotus fizinio asmens pilietybės šalies arba asmens be pilietybės, taip pat Lietuvos Respublikos piliečio, kurio nuolatinė gyvenamoji vieta yra ne Lietuvos Respublikoje, atveju – asmens gyvenamosios šalies kompetentingų institucijų, pateikia patys tikrinami fiziniai asmenys.
+
+8. Šio straipsnio 6 dalyje nurodytą informaciją dėl tikrinamo fizinio asmens Vidaus reikalų ministerija ar vidaus reikalų ministro įgaliotos institucijos ir Valstybės saugumo departamentas pateikia ne vėliau kaip per 20 darbo dienų nuo rašytinio prašymo pateikti informaciją apie tikrinamą fizinį asmenį gavimo dienos. Šis terminas Vidaus reikalų ministerijos ar vidaus reikalų ministro įgaliotų institucijų ar Valstybės saugumo departamento motyvuotu raštu gali būti pratęstas ne ilgiau kaip 40 darbo dienų, jeigu tikrinamas fizinis asmuo yra užsienio valstybės pilietis arba asmuo be pilietybės, taip pat Lietuvos Respublikos pilietis, kurio nuolatinė gyvenamoji vieta yra ne Lietuvos Respublikoje. Jei per 20 darbo dienų nuo rašytinio prašymo pateikti informaciją apie tikrinamą fizinį asmenį gavimo dienos Valstybės saugumo departamentas nepateikia šio straipsnio 6 dalyje nurodytos informacijos ir neprašo pratęsti informacijos pateikimo termino, laikoma, kad Valstybės saugumo departamentas šios informacijos neturi.
+
+9. Fiziniai asmenys, kurie įgijo teisę be palydos patekti į branduolinės energetikos objekto apsaugos zonas, išskyrus riboto patekimo zoną, ar branduolinės energetikos objekto aikštelę, teisę be palydos dalyvauti vežant Branduolinės saugos įstatymo 1 priede nurodytas branduolines medžiagas nustatytais kiekiais ir (ar) branduolinio kuro ciklo medžiagas, pakartotinai tikrinami kas penkerius metus, skaičiuojant nuo informacijos iš Valstybės saugumo departamento ir Vidaus reikalų ministerijos ar vidaus reikalų ministro įgaliotų institucijų (paskutinės iš šių institucijų) gavimo dienos. Fizinis asmuo gali būti papildomai tikrinamas ir nepasibaigus šioje dalyje nustatytam terminui, jeigu gauta duomenų, kad galėjo atsirasti šio straipsnio 3 dalyje numatytų aplinkybių.
+
+10. Vidaus reikalų ministerija ar vidaus reikalų ministro įgaliotos institucijos, Valstybės saugumo departamentas, kitos priežiūrą vykdančios institucijos ar įstaigos, pareiškėjas ar licencijos turėtojas juridinis asmuo privalo užtikrinti, kad tikrinamo fizinio asmens duomenys, gauti šiame straipsnyje nustatyta tvarka, būtų tvarkomi vadovaujantis Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatymu ir 2016 m. balandžio 27 d. Europos Parlamento ir Tarybos reglamentu (ES) 2016/679 dėl fizinių asmenų apsaugos tvarkant asmens duomenis ir dėl laisvo tokių duomenų judėjimo ir kuriuo panaikinama Direktyva 95/46/EB (Bendruoju duomenų apsaugos reglamentu) ir naudojami fiziniams asmenims patikrinti, ar yra šio straipsnio 3 dalyje numatytų aplinkybių, informacijai apie patikrintus fizinius asmenis nuolat stebėti ir tokiai informacijai teikti pareiškėjui ar licencijos turėtojui juridiniam asmeniui, taip pat priežiūrą vykdančioms institucijoms ar įstaigoms.
 
 Straipsnio pakeitimai:
 [Nr. XIII-287](../../pakeitimai/2017/XIII-287.md), 2017-04-20, paskelbta TAR 2017-05-02, i. k. 2017-07277
+[Nr. XV-930](../../pakeitimai/2026/XV-930.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08537
 
 501 straipsnis. Branduolinės energetikos objekto darbuotojų kompetencijos užtikrinimas
 
@@ -1022,13 +1045,16 @@ Straipsnio pakeitimai:
 
 1) turėti aukštąjį universitetinį ar jam prilygintą išsilavinimą;
 
-2) turėti techninių žinių branduolinės energetikos srityje, kurios yra reikalingos tinkamai vykdyti einamas arba siekiamas eiti pareigas;
+2) turėti techninių žinių branduolinės energetikos srities veikloje su jonizuojančiosios spinduliuotės šaltiniais, kurios yra reikalingos einamoms arba siekiamoms eiti pareigoms tinkamai vykdyti;
 
-3) išmanyti pagal einamas arba siekiamas pareigas branduolinės saugos normatyvinių techninių dokumentų ir licencijų, nurodytų Branduolinės saugos įstatymo 22 straipsnio 1 dalies 1, 2, 3, 4 ir 5 punktuose, turėtojo vykdomai veiklai taikomų teisės aktų reikalavimus, branduolinės, radiacinės ir fizinės saugos, taip pat branduolinio ginklo neplatinimo įsipareigojimų vykdymo užtikrinimo principus;
+3) išmanyti pagal einamas arba siekiamas eiti pareigas branduolinės saugos normatyvinių techninių dokumentų ir licencijų, nurodytų Branduolinės saugos įstatymo 22 straipsnio 1 dalies 1, 2, 3, 4 ir 5 punktuose, turėtojo vykdomai veiklai taikomų teisės aktų reikalavimus, branduolinės, radiacinės ir fizinės saugos, taip pat branduolinio ginklo neplatinimo įsipareigojimų vykdymo užtikrinimo principus;
 
-4) už branduolinės energetikos objekto eksploatavimą (technologinio proceso valdymą) atsakingas vadovas privalo turėti ne mažesnę kaip penkerių metų darbo patirtį branduolinės energetikos srityje ir ne mažesnę kaip trejų metų vadovavimo patirtį;
+4) už branduolinės (atominės) elektrinės eksploatavimą (technologinio proceso valdymą) atsakingas vadovas privalo turėti ne mažesnę kaip penkerių metų darbo patirtį branduolinės energetikos srities veikloje su jonizuojančiosios spinduliuotės šaltiniais, už branduolinės (atominės) elektrinės eksploatavimo nutraukimą ir kitų branduolinės energetikos objektų eksploatavimą ar eksploatavimo nutraukimą (technologinio proceso valdymą) atsakingas vadovas privalo turėti ne mažesnę kaip dvejų metų darbo patirtį branduolinės energetikos srities veikloje su jonizuojančiosios spinduliuotės šaltiniais;
 
-5) už radiacinės saugos branduolinės energetikos objekte užtikrinimą atsakingas vadovas turi turėti ne mažesnę kaip penkerių metų darbo patirtį radiacinės saugos srityje ir vadovavimo šios srities specialistams patirtį.
+5) už radiacinės saugos branduolinės energetikos objekte užtikrinimą atsakingas vadovas turi turėti ne mažesnę kaip dvejų metų darbo patirtį radiacinės saugos srityje.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-930](../../pakeitimai/2026/XV-930.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08537
 
 7. Siekiant įsitikinti, ar šio straipsnio 4 dalyje nurodyti fiziniai asmenys (toliau – atestuojamieji) atitinka šio straipsnio 6 dalies 2 ir 3 punktuose nurodytus reikalavimus, vykdomas atestavimo egzaminas.
 
@@ -1084,13 +1110,14 @@ priedas
 
 ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
-1. 2009 m. birželio 25 d. Tarybos direktyva 2009/71/Euratomas, kuria nustatoma Bendrijos branduolinių įrenginių branduolinės saugos sistema (OL 2009 L 172, p. 18), su paskutiniais pakeitimais, padarytais 2014 m. liepos 8 d. Tarybos direktyva 2014/87/Euratomas, kuria iš dalies keičiama Direktyva 2009/71/Euratomas, kuria nustatoma Bendrijos branduolinių įrenginių branduolinės saugos sistema (OL 2014 L 219, p. 42).
-Punkto pakeitimai:
-[Nr. XIII-654](../../pakeitimai/2017/XIII-287.md), 2017-09-28, paskelbta TAR 2017-10-09, i. k. 2017-16004
+1. 2009 m. birželio 25 d. Tarybos direktyva 2009/71/Euratomas, kuria nustatoma Bendrijos branduolinių įrenginių branduolinės saugos sistema, su paskutiniais pakeitimais, padarytais 2014 m. liepos 8 d. Tarybos direktyva 2014/87/Euratomas.
 
-2. 2011 m. liepos 19 d. Tarybos direktyva 2011/70/Euratomas, kuria nustatoma panaudoto branduolinio kuro ir radioaktyviųjų atliekų atsakingo ir saugaus tvarkymo Bendrijos sistema (OL 2011 L 199, p. 48).
-Papildyta punktu:
-[Nr. XII-842](../../pakeitimai/2014/XII-842.md), 2014-04-17, paskelbta TAR 2014-04-29, i. k. 2014-04865
+2. 2011 m. liepos 19 d. Tarybos direktyva 2011/70/Euratomas, kuria nustatoma panaudoto branduolinio kuro ir radioaktyviųjų atliekų atsakingo ir saugaus tvarkymo Bendrijos sistema.
+
+––––––––––––––––––––
+
+Priedo pakeitimai:
+[Nr. XV-930](../../pakeitimai/2026/XV-930.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08537
 
 Pakeitimai:
 
@@ -1258,3 +1285,8 @@ Lietuvos Respublikos branduolinės energijos įstatymo Nr. I-1613 2, 15, 34 ir 3
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1642](../../pakeitimai/2022/XIV-1642.md), 2022-12-08, paskelbta TAR 2022-12-23, i. k. 2022-26586
 Lietuvos Respublikos branduolinės energijos įstatymo Nr. I-1613 38, 39 straipsnių pakeitimo ir 8 straipsnio pripažinimo netekusiu galios įstatymas
+
+34.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-930](../../pakeitimai/2026/XV-930.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08537
+Lietuvos Respublikos branduolinės energijos įstatymo Nr. I-1613 2, 7, 10, 11, 13, 14, 15, 16, 17, 18, 21, 22, 23, 24, 33, 34, 36, 50, 50-1 straipsnių, priedo pakeitimo ir 12 straipsnio pripažinimo netekusiu galios įstatymas
