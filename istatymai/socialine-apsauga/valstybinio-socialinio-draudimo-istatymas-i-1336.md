@@ -428,6 +428,11 @@ Papildyta straipsnio punktu:
 Papildyta straipsnio punktu:
 [Nr. XIV-123](../../pakeitimai/2020/XIII-3011.md), 2020-12-23, paskelbta TAR 2020-12-29, i. k. 2020-28979
 
+28) kompensacijų, mokamų vidaus tarnybos sistemos pareigūnams už ilgalaikę tarnybą.
+TAR pastaba. 11 straipsnio 1 dalies 28 punkto nuostata taikoma apskaičiuojant ir mokant valstybinio socialinio draudimo įmokas už laikotarpius nuo 2026 m. sausio 1 d
+Papildyta straipsnio punktu:
+[Nr. XV-959](../../pakeitimai/2026/XV-959.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08551
+
 2. Savarankiškai dirbantys asmenys, išskyrus šeimynų dalyvius ir asmenis, gaunančius pajamas pagal autorines sutartis arba pajamas iš sporto ar atlikėjo veiklos, socialinio draudimo įmokų gali nemokėti (tas laikotarpis neįskaitomas į socialinio draudimo stažą ir tuo laikotarpiu jie nėra laikomi apdraustais socialiniu draudimu), jeigu šie asmenys:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-823](../../pakeitimai/2017/XIII-823.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20047
@@ -2258,3 +2263,8 @@ Lietuvos Respublikos valstybinio socialinio draudimo įstatymo Nr. I-1336 15 str
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-633](../../pakeitimai/2025/XV-350--2026-01-01.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21466
 Lietuvos Respublikos valstybinio socialinio draudimo įstatymo Nr. I-1336 5, 10, 11 ir 12 straipsnių pakeitimo įstatymas
+
+61.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-959](../../pakeitimai/2026/XV-959.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08551
+Lietuvos Respublikos valstybinio socialinio draudimo įstatymo Nr. I-1336 11 straipsnio pakeitimo įstatymas
