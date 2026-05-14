@@ -2163,7 +2163,9 @@ Straipsnio pakeitimai:
 
 4) asmenys, pakartotinai studijuojantys pagal trumposios pakopos studijų programą, jeigu daugiau kaip pusę tos studijų programos kreditų jie įgijo valstybės biudžeto lėšomis;
 
-5) užsieniečiai, išskyrus šio įstatymo 82 straipsnio 7 ir 8 dalyse nurodytus asmenis, taip pat Europos Sąjungos valstybių narių, Europos laisvosios prekybos asociacijos valstybių piliečius, dirbančius ir (arba) turinčius teisę nuolat arba laikinai gyventi Lietuvos Respublikoje, ir jų šeimos narius, kitų užsienio valstybių piliečius ir asmenis be pilietybės, turinčius teisę nuolat gyventi Lietuvos Respublikoje, taip pat išskyrus kitus užsieniečius ir asmenis be pilietybės, turinčius teisę nuolat ar laikinai gyventi Lietuvos Respublikoje, įgijusius vidurinį išsilavinimą pagal Lietuvos vidurinio ugdymo programą, studijuojančius pagal trumposios, pirmosios pakopų ar vientisųjų studijų programą, jeigu Lietuvos Respublikos tarptautinėse sutartyse ar kituose įstatymuose nenustatyta kitaip.
+5) užsieniečiai, išskyrus šio įstatymo 82 straipsnio 7 ir 8 dalyse nurodytus asmenis, taip pat Europos Sąjungos valstybių narių, Europos laisvosios prekybos asociacijos valstybių piliečius, dirbančius ir (arba) turinčius teisę nuolat arba laikinai gyventi Lietuvos Respublikoje, ir jų šeimos narius, kitų užsienio valstybių piliečius ir asmenis be pilietybės, turinčius teisę nuolat gyventi Lietuvos Respublikoje, taip pat išskyrus kitus užsieniečius ir asmenis be pilietybės, turinčius teisę nuolat ar laikinai gyventi Lietuvos Respublikoje arba turinčius teisę likti Lietuvos Respublikos teritorijoje Lietuvos Respublikos įstatymo „Dėl užsieniečių teisinės padėties“ 221 straipsnio 1 dalies 5 punkte nurodytu atveju, įgijusius vidurinį išsilavinimą pagal Lietuvos vidurinio ugdymo programą, studijuojančius pagal trumposios, pirmosios pakopų ar vientisųjų studijų programą, jeigu Lietuvos Respublikos tarptautinėse sutartyse ar kituose įstatymuose nenustatyta kitaip.
+Straipsnio punkto pakeitimai:
+[Nr. XV-949](../../pakeitimai/2026/XV-949.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08450
 
 3. Už studijas kainą, proporcingą dalyko (modulio) apimčiai, moka:
 
@@ -2928,3 +2930,8 @@ Lietuvos Respublikos mokslo ir studijų įstatymo Nr. XI-242 72-1 straipsnio pak
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-611](../../pakeitimai/2025/XV-608.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20823
 Lietuvos Respublikos mokslo ir studijų įstatymo Nr. XI-242 4, 10, 11, 15, 27, 28, 35, 38, 39, 48, 52, 53, 56, 58, 60, 65, 66, 67, 69, 71, 72, 72-1, 73, 75-3, 77, 85 straipsnių pakeitimo ir Įstatymo papildymo 64-1 straipsniu įstatymo Nr. XIV-1257 29 straipsnio pakeitimo įstatymas
+
+77.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-949](../../pakeitimai/2026/XV-949.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08450
+Lietuvos Respublikos mokslo ir studijų įstatymo Nr. XI-242 80 straipsnio pakeitimo įstatymas
