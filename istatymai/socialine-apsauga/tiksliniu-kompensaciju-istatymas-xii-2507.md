@@ -31,13 +31,19 @@ Straipsnio dalies pakeitimai:
 
 5) užsieniečiams, kuriems suteiktas prieglobstis arba laikinoji apsauga Lietuvos Respublikoje;
 
-6) Australijos, Japonijos, Jungtinių Amerikos Valstijų, Kanados, Naujosios Zelandijos, Pietų Korėjos piliečiams, kuriems išduoti leidimai laikinai gyventi Lietuvos Respublikoje, ir jų šeimos nariams, kaip jie apibrėžiami Lietuvos Respublikos įstatyme „Dėl užsieniečių teisinės padėties“, kuriems išduoti leidimai laikinai gyventi Lietuvos Respublikoje;
+6) Australijos, Japonijos, Jungtinių Amerikos Valstijų, Kanados, Naujosios Zelandijos, Pietų Korėjos piliečiams, kuriems išduoti leidimai laikinai gyventi Lietuvos Respublikoje, ir jų šeimos nariams, kaip jie apibrėžiami Lietuvos Respublikos įstatyme „Dėl užsieniečių teisinės padėties“, kuriems išduoti leidimai laikinai gyventi Lietuvos Respublikoje arba kurie įgijo teisę likti Lietuvos Respublikos teritorijoje Lietuvos Respublikos įstatymo „Dėl užsieniečių teisinės padėties“ 221 straipsnio 1 dalies 5 punkte nurodytu atveju;
+Straipsnio punkto pakeitimai:
+[Nr. XV-954](../../pakeitimai/2026/XV-954.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08455
 
-7) Jungtinės Didžiosios Britanijos ir Šiaurės Airijos Karalystės piliečiams, kuriems išduoti leidimai laikinai gyventi Lietuvos Respublikoje, ir jų šeimos nariams, kaip jie apibrėžiami Lietuvos Respublikos įstatyme „Dėl užsieniečių teisinės padėties“, kuriems išduoti dokumentai, suteikiantys teisę gyventi Lietuvos Respublikoje;
+7) Jungtinės Didžiosios Britanijos ir Šiaurės Airijos Karalystės piliečiams, kuriems išduoti leidimai laikinai gyventi Lietuvos Respublikoje, ir jų šeimos nariams, kaip jie apibrėžiami Lietuvos Respublikos įstatyme „Dėl užsieniečių teisinės padėties“, kuriems išduoti dokumentai, suteikiantys teisę gyventi Lietuvos Respublikoje, arba kurie įgijo teisę likti Lietuvos Respublikos teritorijoje Lietuvos Respublikos įstatymo „Dėl užsieniečių teisinės padėties“ 221 straipsnio 1 dalies 5 punkte nurodytu atveju;
+Straipsnio punkto pakeitimai:
+[Nr. XV-954](../../pakeitimai/2026/XV-954.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08455
 
 8) asmenims, kuriems suteiktas perkeliamojo asmens statusas;
 
-9) užsieniečiams, kuriems leidimas laikinai gyventi Lietuvos Respublikoje išduotas kaip ketinantiems dirbti Lietuvos Respublikoje aukštos profesinės kvalifikacijos reikalaujantį darbą.
+9) užsieniečiams, kuriems leidimas laikinai gyventi Lietuvos Respublikoje išduotas kaip ketinantiems dirbti Lietuvos Respublikoje aukštos profesinės kvalifikacijos reikalaujantį darbą, taip pat teisę likti Lietuvos Respublikos teritorijoje Lietuvos Respublikos įstatymo „Dėl užsieniečių teisinės padėties“ 221 straipsnio 1 dalies 5 punkte nurodytu atveju įgijusiems užsieniečiams, kai ši teisė buvo įgyta pateikus prašymą pakeisti leidimą laikinai gyventi Lietuvos Respublikoje kaip ketinantiems dirbti Lietuvos Respublikoje aukštos profesinės kvalifikacijos reikalaujantį darbą.
+Straipsnio punkto pakeitimai:
+[Nr. XV-954](../../pakeitimai/2026/XV-954.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08455
 
 3. Šiuo įstatymu įgyvendinami Europos Sąjungos teisės aktai, nurodyti šio įstatymo priede.
 
@@ -348,3 +354,8 @@ Lietuvos Respublikos tikslinių kompensacijų įstatymo Nr. XII-2507 11 straipsn
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-588](../../pakeitimai/2025/XV-588.md), 2025-11-27, paskelbta TAR 2025-12-04, i. k. 2025-20657
 Lietuvos Respublikos tikslinių kompensacijų įstatymo Nr. XII-2507 1 ir 15 straipsnių pakeitimo ir Įstatymo papildymo nauju V skyriumi įstatymas
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-954](../../pakeitimai/2026/XV-954.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08455
+Lietuvos Respublikos tikslinių kompensacijų įstatymo Nr. XII-2507 1 straipsnio pakeitimo įstatymas
