@@ -1077,6 +1077,10 @@ e) gyvenančių užsienio šalyje, kurioje vyksta ginkluotas konfliktas, dėl ku
 
 f) turinčių teisę gauti laikinąją apsaugą, iki sprendimo dėl laikinosios apsaugos suteikimo (nesuteikimo) priėmimo, tačiau ne ilgiau kaip laikinosios apsaugos laikotarpiu būtinoji medicinos pagalba ir būtinosios paslaugos;
 
+g) kurie įgijo teisę likti Lietuvos Respublikos teritorijoje Lietuvos Respublikos įstatymo „Dėl užsieniečių teisinės padėties“ 221 straipsnio 1 dalies 3–5 punktuose nurodytais atvejais, būtinoji medicinos pagalba ir būtinosios paslaugos;
+Papildyta papunkčiu:
+[Nr. XV-957](../../pakeitimai/2026/XV-957.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08459
+
 Straipsnio punkto pakeitimai:
 [Nr. XIV-1637](../../pakeitimai/2022/XIV-1113.md), 2022-12-08, paskelbta TAR 2022-12-13, i. k. 2022-25404
 
@@ -2989,3 +2993,8 @@ Lietuvos Respublikos sveikatos sistemos įstatymo Nr. I-552 11 ir 49 straipsnių
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-698](../../pakeitimai/2025/XV-583.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22991
 Lietuvos Respublikos sveikatos sistemos įstatymo Nr. I-552 2 ir 24 straipsnių pakeitimo įstatymas
+
+44.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-957](../../pakeitimai/2026/XV-957.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08459
+Lietuvos Respublikos sveikatos sistemos įstatymo Nr. I-552 47 straipsnio pakeitimo įstatymas
