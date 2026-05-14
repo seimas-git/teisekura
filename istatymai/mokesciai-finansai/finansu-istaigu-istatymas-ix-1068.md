@@ -518,27 +518,28 @@ Straipsnio dalies pakeitimai:
 
 2) verčiasi įstatymų draudžiama veikla.
 
-2. Priežiūros institucija turi teisę atšaukti finansų įstaigai išduotą licenciją teikti licencines finansines paslaugas, jeigu finansų įstaiga:
+2. Priežiūros institucija turi teisę atšaukti finansų įstaigai išduotą licenciją teikti licencines finansines paslaugas:
 
-1) nepasinaudojo licencija per 12 mėnesių nuo licencijos teikti finansines paslaugas išdavimo dienos;
+1) jeigu finansų įstaiga nepasinaudojo licencija per 12 mėnesių nuo licencijos teikti finansines paslaugas išdavimo dienos;
 
-2) verčiasi kita veikla, kuri nenumatyta šio Įstatymo 3 straipsnio 1 dalyje;
+2) jeigu finansų įstaiga verčiasi kita veikla, kuri nenumatyta šio Įstatymo 3 straipsnio 1 dalyje;
 
-3) neatitinka šio Įstatymo ir kitų Lietuvos Respublikos teisės aktų reikalavimų dėl saugios ir patikimos atitinkamų finansų įstaigų veiklos;
+3) jeigu finansų įstaiga neatitinka šio Įstatymo ir kitų Lietuvos Respublikos teisės aktų reikalavimų dėl saugios ir patikimos atitinkamų finansų įstaigų veiklos;
 
-4) pažeidė Lietuvos Respublikos teisės aktuose nustatytus finansinės apskaitos, valdymo ir kontrolės reikalavimus, šio Įstatymo bei kitų teisės aktų nuostatas ar priežiūros institucijos nurodymus dėl finansų įstaigos saugios ir patikimos veiklos;
+4) jeigu finansų įstaiga pažeidė Lietuvos Respublikos teisės aktuose nustatytus finansinės apskaitos, valdymo ir kontrolės reikalavimus, šio Įstatymo bei kitų teisės aktų nuostatas ar priežiūros institucijos nurodymus dėl finansų įstaigos saugios ir patikimos veiklos;
 
-5) tapo nemoki ir (arba) savo veikla kelia grėsmę savo klientų interesams arba juos pažeidžia, trikdo arba gali sutrikdyti atsiskaitymus arba operacijas pinigų ir kapitalo rinkose;
+5) jeigu finansų įstaiga tapo nemoki ir (arba) savo veikla kelia grėsmę savo klientų interesams arba juos pažeidžia, trikdo arba gali sutrikdyti atsiskaitymus arba operacijas pinigų ir kapitalo rinkose;
 
-6) nebesiverčia licencine veikla daugiau kaip 6 mėnesius;
+6) jeigu finansų įstaiga nebesiverčia licencine veikla ilgiau kaip 6 mėnesius;
 
-7) nesugeba įvykdyti prievolių pagal įsipareigojimus arba yra duomenų, kad negalės to padaryti ateityje;
+7) jeigu finansų įstaiga nesugeba įvykdyti prievolių pagal įsipareigojimus arba yra duomenų, kad negalės to padaryti ateityje;
 
-8) jos dalyviai priima sprendimą grąžinti licenciją teikti licencines finansines paslaugas;
+8) jeigu finansų įstaigos dalyviai priima sprendimą grąžinti licenciją teikti licencines finansines paslaugas;
 
 9) kitais Lietuvos Respublikos įstatymų arba Europos Sąjungos teisės aktų nustatytais atvejais.
-Straipsnio punkto pakeitimai:
-[Nr. XIV-828](../../pakeitimai/2021/XIV-828.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27720
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-940](../../pakeitimai/2026/XV-940.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08787
 
 3. Priežiūros institucija, atsižvelgdama į pažeidimo turinį, šio pažeidimo ir poveikio priemonės taikymo pasekmes finansų įstaigų sistemos saugumui, stabilumui ir patikimumui, priėmusi sprendimą atšaukti finansų įstaigai išduotą licenciją teikti finansines paslaugas, gali pasiūlyti jos dalyviams likviduoti finansų įstaigą ar inicijuoti jos bankroto procedūrą, taip pat pati inicijuoti finansų įstaigos bankroto procedūrą.
 
@@ -706,14 +707,9 @@ Nr. IX-1481, 2003-04-03, Žin., 2003, Nr. 38-1726 (2003-04-24), i. k. 1031010IST
 Straipsnio punkto pakeitimai:
 [Nr. XIV-828](../../pakeitimai/2021/XIV-828.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27720
 
-4. Finansų kontroliuojančiosios (holdingo) bendrovės valdymo organų nariai privalo būti nepriekaištingos reputacijos, turėti reikiamą kvalifikaciją ir pakankamai patirties eiti tokias pareigas. Asmuo nėra nepriekaištingos reputacijos, jei:
-
-1) yra nuteistas už labai sunkų ar sunkų nusikaltimą arba nusikaltimą ar baudžiamąjį nusižengimą finansų sistemai, ekonomikai ir verslo tvarkai, nuosavybei, turtinėms teisėms bei turtiniams interesams ir teistumas nėra išnykęs ar panaikintas;
-
-2) piktnaudžiauja narkotinėmis, toksinėmis, psichotropinėmis medžiagomis arba alkoholiu.
-
-Papildyta straipsnio dalimi:
-[Nr. X-1037](../../pakeitimai/2007/X-1037.md), 2007-01-18, Žin., 2007, Nr. 12-498 (2007-01-30), i. k. 1071010ISTA00X-1037
+4. Finansų kontroliuojančiosios bendrovės ir mišrios veiklos finansų kontroliuojančiosios įmonės užtikrina, kad jų vadovai visada būtų nepriekaištingos reputacijos, veiktų sąžiningai, dorai, savarankiškai, turėtų kvalifikaciją ir patirtį, leidžiančią tinkamai eiti pareigas. Finansų kontroliuojančiosios bendrovės ir mišrios veiklos finansų kontroliuojančiosios įmonės vadovų reputacija, kvalifikacija ir patirtis mutatis mutandis turi atitikti Lietuvos Respublikos bankų įstatymo 34 straipsnyje, Įmonių, priklausančių finansų konglomeratui, papildomos priežiūros įstatymo 12 straipsnyje, taip pat Europos bankininkystės institucijos gairėse, priimamose pagal Direktyvos 2013/36/ES 91 straipsnio 11 dalį, nustatytus kriterijus ir reikalavimus.
+Straipsnio dalies pakeitimai:
+[Nr. XV-940](../../pakeitimai/2026/XV-940.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08787
 
 21 straipsnis. Finansų įstaigos stebėtojų tarybos ir valdybos narių atsakomybė
 
@@ -1072,7 +1068,9 @@ FINANSŲ ĮSTAIGOS APSKAITA IR AUDITAS
 
 43 straipsnis. Apskaita
 
-1. Finansų įstaiga privalo tvarkyti buhalterinę apskaitą vadovaudamasi Lietuvos Respublikos įstatymais ir kitais teisės aktais, taip pat finansų įstaigos organų pasirinkta apskaitos politika, įgyvendinama atsižvelgiant į konkrečias sąlygas, verslo pobūdį ir vadovaujantis tarptautiniais ar verslo apskaitos standartais.
+1. Finansų įstaiga privalo tvarkyti finansinę apskaitą vadovaudamasi Lietuvos Respublikos įstatymais ir kitais teisės aktais, taip pat finansų įstaigos organų pasirinkta apskaitos politika, įgyvendinama atsižvelgiant į konkrečias sąlygas, verslo pobūdį ir vadovaujantis tarptautiniais ar verslo apskaitos standartais.
+Straipsnio dalies pakeitimai:
+[Nr. XV-940](../../pakeitimai/2026/XV-940.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08787
 
 2. Finansų įstaigos veiklos apskaitos sistema privalo būti organizuota taip, kad:
 
@@ -1264,7 +1262,9 @@ Finansų įstaiga gali būti likviduojama jos dalyvių iniciatyva arba priversti
 
 57 straipsnis. Finansų įstaigos bankrotas
 
-1. Finansų įstaigų bankroto procedūras reglamentuoja Lietuvos Respublikos įmonių bankroto įstatymas, jeigu šis ir kiti finansinių paslaugų teikimą ir finansų įstaigų veiklą reglamentuojantys įstatymai nenustato ko kita.
+1. Finansų įstaigų bankroto procedūras reglamentuoja Lietuvos Respublikos juridinių asmenų nemokumo įstatymas, jeigu šis ir kiti finansinių paslaugų teikimą ir finansų įstaigų veiklą reglamentuojantys įstatymai nenustato ko kita.
+Straipsnio dalies pakeitimai:
+[Nr. XV-940](../../pakeitimai/2026/XV-940.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08787
 
 2. Finansų įstaigos bankroto procedūra gali būti atliekama tik teismo tvarka.
 
@@ -1317,10 +1317,11 @@ priedas
 
 1. 2009 m. rugsėjo 16 d. Europos Parlamento ir Tarybos direktyva 2009/110/EB dėl elektroninių pinigų įstaigų steigimosi, veiklos ir riziką ribojančios priežiūros, iš dalies keičianti Direktyvas 2005/60/EB ir 2006/48/EB ir panaikinanti Direktyvą 2000/46/EB, su paskutiniais pakeitimais, padarytais 2015 m. lapkričio 25 d. Europos Parlamento ir Tarybos direktyva (ES) 2015/2366.
 
-2. 2013 m. birželio 26 d. Europos Parlamento ir Tarybos direktyva 2013/36/ES dėl galimybės verstis kredito įstaigų veikla ir dėl riziką ribojančios kredito įstaigų ir investicinių įmonių priežiūros, kuria iš dalies keičiama Direktyva 2002/87/EB ir panaikinamos direktyvos 2006/48/EB bei 2006/49/EB, su paskutiniais pakeitimais, padarytais 2023 m. gegužės 31 d. Europos Parlamento ir Tarybos reglamentu (ES) 2023/1114.
+2. 2013 m. birželio 26 d. Europos Parlamento ir Tarybos direktyva 2013/36/ES dėl galimybės verstis kredito įstaigų veikla ir dėl riziką ribojančios kredito įstaigų priežiūros, kuria iš dalies keičiama Direktyva 2002/87/EB ir panaikinamos direktyvos 2006/48/EB bei 2006/49/EB, su paskutiniais pakeitimais, padarytais 2024 m. gegužės 31 d. Europos Parlamento ir Tarybos direktyva (ES) 2024/1619.
 Punkto pakeitimai:
 [Nr. XIV-828](../../pakeitimai/2021/XIV-828.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27720
 [Nr. XIV-2882](../../pakeitimai/2024/XIV-2882.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13488
+[Nr. XV-940](../../pakeitimai/2026/XV-940.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08787
 
 3. 2015 m. lapkričio 25 d. Europos Parlamento ir Tarybos direktyva (ES) 2015/2366 dėl mokėjimo paslaugų vidaus rinkoje, kuria iš dalies keičiamos direktyvos 2002/65/EB, 2009/110/EB ir 2013/36/ES bei Reglamentas (ES) Nr. 1093/2010 ir panaikinama Direktyva 2007/64/EB.
 
@@ -1496,3 +1497,8 @@ Lietuvos Respublikos finansų įstaigų įstatymo Nr. IX-1068 48 straipsnio pake
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2882](../../pakeitimai/2024/XIV-2882.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13488
 Lietuvos Respublikos finansų įstaigų įstatymo Nr. IX-1068 3 straipsnio ir priedo pakeitimo įstatymas
+
+34.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-940](../../pakeitimai/2026/XV-940.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08787
+Lietuvos Respublikos finansų įstaigų įstatymo Nr. IX-1068 10, 20, 43, 57 straipsnių ir priedo pakeitimo įstatymas
