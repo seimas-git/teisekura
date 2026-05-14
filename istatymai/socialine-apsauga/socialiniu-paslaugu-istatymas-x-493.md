@@ -127,7 +127,9 @@ Gauti socialines paslaugas turi teisę:
 
 1) Lietuvos Respublikos piliečiai;
 
-2) užsieniečiai, tarp jų ir asmenys be pilietybės, turintys leidimą nuolat ar laikinai gyventi Lietuvos Respublikoje;
+2) užsieniečiai, tarp jų ir asmenys be pilietybės, turintys leidimą nuolat ar laikinai gyventi Lietuvos Respublikoje, taip pat užsieniečiai, įgiję teisę likti Lietuvos Respublikos teritorijoje Lietuvos Respublikos įstatymo „Dėl užsieniečių teisinės padėties“ 221 straipsnio 1 dalies 3 punkte nurodytu atveju;
+Straipsnio punkto pakeitimai:
+[Nr. XV-958](../../pakeitimai/2026/XV-958.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08461
 
 3) kiti asmenys Lietuvos Respublikos tarptautinėse sutartyse numatytais atvejais.
 
@@ -1149,7 +1151,9 @@ priedas
 
 5. 2010 m. liepos 7 d. Europos Parlamento ir Tarybos direktyva 2010/41/ES dėl vienodo požiūrio į savarankiškai dirbančius vyrus ir moteris principo taikymo, kuria panaikinama Tarybos direktyva 86/613/EEB.
 
-6. 2011 m. balandžio 5 d. Europos Parlamento ir Tarybos direktyva 2011/36/ES dėl prekybos žmonėmis prevencijos, kovos su ja ir aukų apsaugos, pakeičianti Tarybos pamatinį sprendimą 2002/629/TVR.
+6. 2011 m. balandžio 5 d. Europos Parlamento ir Tarybos direktyva 2011/36/ES dėl prekybos žmonėmis prevencijos, kovos su ja ir aukų apsaugos, pakeičianti Tarybos pamatinį sprendimą 2002/629/TVR, su pakeitimais, padarytais 2024 m. birželio 13 d. Europos Parlamento ir Tarybos direktyva (ES) 2024/1712.
+Punkto pakeitimai:
+[Nr. XV-958](../../pakeitimai/2026/XV-958.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08461
 
 7. 2011 m. gruodžio 13 d. Europos Parlamento ir Tarybos direktyva 2011/93/ES dėl kovos su seksualine prievarta prieš vaikus, jų seksualiniu išnaudojimu ir vaikų pornografija, kuria pakeičiamas Tarybos pamatinis sprendimas 2004/68/TVR.
 
@@ -1309,3 +1313,8 @@ Lietuvos Respublikos socialinių paslaugų įstatymo Nr. X-493 12 straipsnio pak
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-673](../../pakeitimai/2025/XV-673.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22563
 Lietuvos Respublikos socialinių paslaugų įstatymo Nr. X-493 24 straipsnio pakeitimo įstatymas
+
+31.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-958](../../pakeitimai/2026/XV-958.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08461
+Lietuvos Respublikos socialinių paslaugų įstatymo Nr. X-493 5 straipsnio ir priedo pakeitimo įstatymas
