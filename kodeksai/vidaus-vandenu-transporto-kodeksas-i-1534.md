@@ -558,21 +558,27 @@ Straipsnio pakeitimai:
 
 161 straipsnis. Vidaus vandenų transporto priemonių techninė apžiūra, techninis patikrinimas, Europos Sąjungos vidaus vandenų laivybos sertifikato ir laikinojo Europos Sąjungos vidaus vandenų laivybos sertifikato išdavimas
 
-1. Vidaus vandenų transporto priemonių techninę apžiūrą Transporto saugos administracijos nustatyta tvarka atlieka ir techninės apžiūros dokumentus išduoda juridiniai asmenys, organizacijos ir juridinių asmenų ar organizacijų filialai, kuriuos šio kodekso 162 straipsnyje nustatyta tvarka ir vadovaudamasi susisiekimo ministro tvirtinamais asmenų, siekiančių atlikti vidaus vandenų transporto priemonių technines apžiūras, atestacijos reikalavimais (toliau – atestacijos reikalavimai) atestuoja ir prižiūri Transporto saugos administracija. Atliekant techninę apžiūrą tikrinama Vidaus vandenų laivų registre įregistruotos vidaus vandenų transporto priemonės techninė būklė, identifikuojama vidaus vandenų transporto priemonė, įvertinama vidaus vandenų transporto priemonės atitiktis susisiekimo ministro ar jo įgaliotos institucijos nustatytiems techniniams reikalavimams (toliau – techniniai reikalavimai) ir aprūpinimo įranga pagal plaukiojimo rajoną reikalavimams ir nustatomas plaukiojimo rajonas.
+1. Vidaus vandenų transporto priemonių techninę apžiūrą ir neeilinę techninę apžiūrą (toliau – techninė apžiūra) Transporto saugos administracijos nustatyta tvarka atlieka ir techninės apžiūros dokumentus išduoda juridiniai asmenys, organizacijos ir juridinių asmenų ar organizacijų padaliniai, kuriems šio kodekso 162 straipsnyje nustatyta tvarka ir vadovaujantis susisiekimo ministro tvirtinamais asmenų, siekiančių atlikti vidaus vandenų transporto priemonių technines apžiūras, atestacijos reikalavimais (toliau – atestacijos reikalavimai) suteikta teisė atlikti technines apžiūras, (toliau šiame skirsnyje – atestuoti asmenys). Kai teisė atlikti technines apžiūras nėra niekam suteikta, technines apžiūras susisiekimo ministro ar jo įgaliotos institucijos nustatyta tvarka atlieka Transporto saugos administracija. Atliekant techninę apžiūrą tikrinama Vidaus vandenų laivų registre įregistruotos vidaus vandenų transporto priemonės techninė būklė, identifikuojama vidaus vandenų transporto priemonė, įvertinama ir techninės apžiūros dokumentuose nurodoma vidaus vandenų transporto priemonės atitiktis susisiekimo ministro ar jo įgaliotos institucijos nustatytiems techniniams reikalavimams (toliau – techniniai reikalavimai) ir aprūpinimo įranga pagal plaukiojimo rajoną reikalavimams ir nustatomi plaukiojimo rajonas bei vidaus vandenų transporto priemonės saugaus eksploatavimo sąlygos.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-913](../pakeitimai/2022/XIV-913.md), 2022-01-20, paskelbta TAR 2022-01-28, i. k. 2022-01357
+[Nr. XV-932](../pakeitimai/2026/XV-932.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08540
 
 2. Pramoginių ir asmeninių laivų, eksploatuojamų tik vidaus vandenų plaukiojimo rajone nevykdant komercinės veiklos, ir tarnybinių laivų, pastatytų kaip pramoginiai laivai, techninė apžiūra neatliekama. Vidaus vandenų transporto priemonių, eksploatuojamų tik užsienio šalyse, techninė apžiūra atliekama tokios vidaus vandenų transporto priemonės savininko prašymu.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-913](../pakeitimai/2022/XIV-913.md), 2022-01-20, paskelbta TAR 2022-01-28, i. k. 2022-01357
 
-3. Vidaus vandenų transporto priemonės savininkas užtikrina, kad vidaus vandenų transporto priemonė eksploatacijos metu atitiktų techninius ir aprūpinimo įranga pagal plaukiojimo rajoną reikalavimus ir, jeigu techninė apžiūra privaloma, vidaus vandenų transporto priemonėje būtų techninės apžiūros atlikimą patvirtinantys dokumentai.
+3. Vidaus vandenų transporto priemonės savininkas (valdytojas) užtikrina, kad vidaus vandenų transporto priemonė eksploatacijos metu atitiktų techninius ir aprūpinimo įranga pagal plaukiojimo rajoną reikalavimus ir, jeigu techninė apžiūra privaloma, vidaus vandenų transporto priemonėje būtų techninės apžiūros dokumentai, kurie patvirtina, kad vidaus vandenų transporto priemonės techninė apžiūra yra galiojanti.
+Straipsnio dalies pakeitimai:
+[Nr. XV-932](../pakeitimai/2026/XV-932.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08540
 
-4. Vidaus vandenų laivų registre įregistruoto pramoginio ar asmeninio laivo, eksploatuojamo ne tik vidaus vandenų plaukiojimo rajone arba vykdant komercinę veiklą, techninė apžiūra pirmą kartą atliekama po trejų metų nuo įregistravimo Lietuvos Respublikoje dienos, jeigu buvo registruojamas ne anksčiau kaip prieš vienus metus pastatytas laivas. Jeigu Lietuvos Respublikoje registruojamas prieš vienus ar daugiau metų pastatytas toks laivas, jo techninė apžiūra pirmą kartą atliekama jį įregistravus prieš pradedant eksploatuoti ir galioja dvejus metus. Kitos techninės apžiūros atliekamos kas dvejus metus. Pramoginio laivo, naudojamo keleiviams vežti, kaip nurodoma šio kodekso 30 straipsnio 3 dalies 2 ir 3 punktuose, techninė apžiūra atliekama kas vienus metus, taip pat papildomai patikrinama jo atitiktis mažųjų laivų reikalavimams.
+4. Vidaus vandenų laivų registre įregistruoto pramoginio ar asmeninio laivo, eksploatuojamo ne tik vidaus vandenų plaukiojimo rajone arba vykdant komercinę veiklą, techninė apžiūra pirmą kartą atliekama po trejų metų nuo įregistravimo Lietuvos Respublikoje dienos, jeigu buvo registruojamas ne anksčiau kaip prieš vienus metus pastatytas laivas. Jeigu Lietuvos Respublikoje registruojamas prieš vienus ar daugiau metų pastatytas toks laivas, jo techninė apžiūra pirmą kartą atliekama jį įregistravus prieš pradedant eksploatuoti ir galioja dvejus metus. Kitos techninės apžiūros atliekamos kas dvejus metus. Pramoginio laivo, naudojamo keleiviams vežti, kaip nurodoma šio kodekso 30 straipsnio 3 dalies 2 ir 3 punktuose, techninė apžiūra atliekama kas dvejus metus, taip pat papildomai patikrinama jo atitiktis mažųjų laivų reikalavimams.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-913](../pakeitimai/2022/XIV-913.md), 2022-01-20, paskelbta TAR 2022-01-28, i. k. 2022-01357
+[Nr. XV-932](../pakeitimai/2026/XV-932.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08540
 
-5. Vidaus vandenų laivų registre įregistruoto vidaus vandenų laivo, žvejybos laivo, plūduriuojančio įrenginio ar plūduriuojančios priemonės techninė apžiūra pirmą kartą atliekama prieš pradedant juos eksploatuoti. Pirmosios techninės apžiūros metu vidaus vandenų laivo, žvejybos laivo, plūduriuojančio įrenginio ar plūduriuojančios priemonės savininkui išduodamas vidaus vandenų transporto priemonės tinkamumo plaukioti liudijimas, kuris galioja dešimt metų. Vidaus vandenų laivo, žvejybos laivo, plūduriuojančio įrenginio ar plūduriuojančios priemonės tinkamumo plaukioti liudijimo galiojimas yra patvirtinamas kiekvienos techninės apžiūros metu, kuri atliekama ne rečiau kaip vieną kartą per metus, ir išduodamas tai patvirtinantis dokumentas.
+5. Vidaus vandenų laivų registre įregistruoto vidaus vandenų laivo, žvejybos laivo, plūduriuojančiojo įrenginio ar plūduriuojančiosios priemonės techninė apžiūra pirmą kartą atliekama prieš pradedant juos eksploatuoti. Pirmosios techninės apžiūros metu vidaus vandenų laivo, žvejybos laivo, plūduriuojančiojo įrenginio ar plūduriuojančiosios priemonės savininkui išduodamas vidaus vandenų transporto priemonės tinkamumo plaukioti liudijimas, kuris galioja dešimt metų. Vidaus vandenų laivo, žvejybos laivo, plūduriuojančiojo įrenginio ar plūduriuojančiosios priemonės tinkamumo plaukioti liudijimo galiojimas yra patvirtinamas kiekvienos techninės apžiūros metu, kuri atliekama ne rečiau kaip vieną kartą per dvejus metus, ir išduodamas tai patvirtinantis dokumentas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-932](../pakeitimai/2026/XV-932.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08540
 
 6. Siekiant įvertinti vidaus vandenų laivo, žvejybos laivo, plūduriuojančio įrenginio, plūduriuojančios priemonės, nuo kurių pastatymo praėjo daugiau kaip vieni metai, korpuso povandeninės dalies apkalos nusidėvėjimo lygį, iriamojo vairavimo sistemų techninę būklę, už borto esančios armatūros hermetiškumą, matavimo prietaisų daviklių, antikorozinės dangos būklę, techninė apžiūra atliekama vidaus vandenų transporto priemonę iškėlus į doką, slipą arba kitokiu būdu ant kranto arba vandenyje pasitelkus narus. Kitas korpuso povandeninės dalies vertinimas atliekamas techninės apžiūros metu ne rečiau kaip kas penkeri metai nuo paskutinio korpuso povandeninės dalies vertinimo šioje dalyje nurodytomis sąlygomis. Korpuso povandeninės dalies vertinimas neatliekamas, jeigu:
 
@@ -580,9 +586,19 @@ Straipsnio dalies pakeitimai:
 
 2) pateikiami su Transporto saugos administracija sutartis sudariusios laivų klasifikavimo bendrovės išduoti dokumentai, kuriais patvirtinama, kad vidaus vandenų transporto priemonės korpuso povandeninė dalis buvo patikrinta, atitinka techninius reikalavimus ir nuo šio patikrinimo nepraėjo penkeri metai.
 
-61. Įvykus vidaus vandenų laivo, plūduriuojančiojo įrenginio ar plūduriuojančiosios priemonės (toliau šioje dalyje – vidaus vandenų transporto priemonė) avarijai, pašalinus gedimus, dėl kurių vidaus vandenų transporto priemonę buvo draudžiama eksploatuoti, prireikus vidaus vandenų transporto priemone atlikti vienkartinį reisą iki kito uosto ar laivų remonto įmonės arba tam tikrai veiklai atlikti, kai šiuo tikslu keičiamas plaukiojimo rajonas, vidaus vandenų transporto priemonės paskirtis ar kiti saugiai eksploatacijai įtakos turintys parametrai (toliau – vienkartinis reisas), pakeitus vidaus vandenų transporto priemonės paskirtį ir (ar) pertvarkius šią transporto priemonę, jeigu pertvarkant pakeičiami jos matmenys, didžiausias leidžiamas vežti vidaus vandenų transporto priemone keleivių skaičius ar krovinio kiekis, modernizuojama joje esanti techninė įranga, sistemos ar priemonės, pakeičiamas variklis arba atliekami variklio modernizavimo darbai, susisiekimo ministro nustatyta tvarka privaloma atlikti vidaus vandenų transporto priemonės neeilinę techninę apžiūrą. Dokumentas, kuriuo patvirtinama atlikta neeilinė techninė apžiūra, turi būti vidaus vandenų transporto priemonėje viso vienkartinio reiso metu.
+61. Įvykus vidaus vandenų laivo, plūduriuojančiojo įrenginio ar plūduriuojančiosios priemonės (toliau šioje dalyje – vidaus vandenų transporto priemonė) avarijai, pašalinus gedimus, dėl kurių vidaus vandenų transporto priemonę buvo draudžiama eksploatuoti, prireikus vidaus vandenų transporto priemone atlikti vienkartinį reisą iki kito uosto ar laivų remonto įmonės arba tam tikrai veiklai atlikti, kai šiuo tikslu keičiamas plaukiojimo rajonas, vidaus vandenų transporto priemonės paskirtis ar kiti saugiai eksploatacijai įtakos turintys parametrai (toliau – vienkartinis reisas), pakeitus vidaus vandenų transporto priemonės paskirtį ir (ar) pertvarkius šią transporto priemonę, jeigu pertvarkant pakeičiami jos matmenys, didžiausias leidžiamas vežti vidaus vandenų transporto priemone keleivių skaičius ar krovinio kiekis, modernizuojama joje esanti techninė įranga, sistemos ar priemonės, pakeičiamas variklis arba atliekami variklio modernizavimo darbai, Transporto saugos administracijos nustatyta tvarka privaloma atlikti vidaus vandenų transporto priemonės neeilinę techninę apžiūrą. Dokumentas, kuriuo patvirtinama atlikta neeilinė techninė apžiūra, turi būti vidaus vandenų transporto priemonėje viso vienkartinio reiso metu.
 Papildyta straipsnio dalimi:
 [Nr. XIV-913](../pakeitimai/2022/XIV-913.md), 2022-01-20, paskelbta TAR 2022-01-28, i. k. 2022-01357
+Straipsnio dalies pakeitimai:
+[Nr. XV-932](../pakeitimai/2026/XV-932.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08540
+
+62. Vidaus vandenų transporto priemonės savininkas (valdytojas), nesutinkantis su techninės apžiūros, atliktos atestuoto  asmens, rezultatais, nedelsdamas, bet ne vėliau kaip per vieną darbo dieną po techninės apžiūros atlikimo, gali pateikti techninę apžiūrą atlikusiam atestuotam asmeniui skundą, kuris nagrinėjamas atestuoto asmens vadovo nustatyta tvarka. Jeigu vidaus vandenų transporto priemonės savininkas (valdytojas) nesutinka su techninę apžiūrą atlikusio atestuoto asmens skundo nagrinėjimo rezultatais, jis per 3 darbo dienas nuo skundo nagrinėjimo rezultatų gavimo dienos gali pateikti Transporto saugos administracijai skundą dėl techninę apžiūrą atlikusio atestuoto asmens sprendimo, kuris nagrinėjamas Transporto saugos administracijos nustatyta tvarka. Transporto saugos administracijos skundo nagrinėjimo metu priimti sprendimai yra privalomi atestuotiems asmenims ir vidaus vandenų transporto priemonės savininkams (valdytojams). Jeigu vidaus vandenų transporto priemonės savininkas (valdytojas) nesutinka su skundo nagrinėjimo Transporto saugos administracijoje rezultatais, skundas dėl Transporto saugos administracijos sprendimo teikiamas Lietuvos administracinių ginčų komisijai arba Regionų administraciniam teismui ir nagrinėjamas Lietuvos Respublikos ikiteisminio administracinių ginčų nagrinėjimo tvarkos įstatymo ir Lietuvos Respublikos administracinių bylų teisenos įstatymo nustatyta tvarka.
+Papildyta straipsnio dalimi:
+[Nr. XV-932](../pakeitimai/2026/XV-932.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08540
+
+63. Vidaus vandenų transporto priemonės savininkas (valdytojas), nesutinkantis su techninės apžiūros, atliktos Transporto saugos administracijos, rezultatais, nedelsdamas, bet ne vėliau kaip per vieną darbo dieną po techninės apžiūros atlikimo gali pateikti Transporto saugos administracijai skundą, kuris nagrinėjamas Transporto saugos administracijos nustatyta tvarka. Jeigu vidaus vandenų transporto priemonės savininkas (valdytojas) nesutinka su skundo nagrinėjimo Transporto saugos administracijoje rezultatais, skundas dėl Transporto saugos administracijos sprendimo teikiamas Lietuvos administracinių ginčų komisijai arba Regionų administraciniam teismui ir nagrinėjamas Ikiteisminio administracinių ginčų nagrinėjimo tvarkos įstatymo ir Administracinių bylų teisenos įstatymo nustatyta tvarka.
+Papildyta straipsnio dalimi:
+[Nr. XV-932](../pakeitimai/2026/XV-932.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08540
 
 7. Techninė apžiūra laikoma negaliojančia:
 
@@ -615,6 +631,10 @@ Papildyta straipsnio punktu:
 5) įvykus vidaus vandenų transporto priemonės avarijai;
 
 6) nustatytas vienas (ar daugiau) esminis, turintis tiesioginę įtaką vidaus vandenų transporto priemonės valdymui ir (ar) saugiam plaukiojimui, vidaus vandenų transporto priemonės techninių reikalavimų neatitikimas.
+
+81. Maksimalias techninės apžiūros, atliekamos atestuoto asmens, kainas apskaičiuoja, indeksuoja, perskaičiuoja ir tvirtina  Transporto saugos administracija, vadovaudamasi susisiekimo ministro ar jo įgaliotos institucijos patvirtinta vidaus vandenų transporto priemonių techninės apžiūros maksimalių kainų nustatymo metodika. Šios kainos turi būti ekonomiškai pagrįstos, padengti paslaugų sąnaudas ir užtikrinti reikiamą paslaugų kokybę, atsižvelgiant į paslaugų poreikį ir vidaus vandenų transporto priemonės, kurios techninė apžiūra atliekama, tipą.
+Papildyta straipsnio dalimi:
+[Nr. XV-932](../pakeitimai/2026/XV-932.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08540
 
 9. Techninis patikrinimas atliekamas ne trumpesnių kaip 20 metrų ilgio vidaus vandenų transporto priemonių arba tų vidaus vandenų transporto priemonių, kurių ilgio, pločio ir grimzlės matmenų sandauga yra 100 ar daugiau kubinių metrų, taip pat vidaus vandenų transporto priemonių, skirtų keleiviams vežti, plūduriuojančių įrenginių, plūduriuojančių priemonių arba kitų plūduriuojančių mechanizmų ir vidaus vandenų transporto priemonių, specialiai pastatytų vilkimo ar stūmimo darbams atlikti, kuriuos siekiama eksploatuoti ar kurie yra eksploatuojami kitų Europos Sąjungos valstybių narių vidaus vandenų keliuose (toliau – techninis patikrinimas). Techninio patikrinimo metu tikrinama šioje dalyje nurodytų vidaus vandenų transporto priemonių atitiktis Europos standarte, kuriuo nustatomi techniniai reikalavimai vidaus vandenų laivams (ES-TRIN), nustatytiems techniniams reikalavimams.
 
@@ -663,39 +683,29 @@ Papildyta straipsnio dalimi:
 Papildyta straipsniu:
 [Nr. XIII-2295](../pakeitimai/2019/XIII-2295.md), 2019-07-09, paskelbta TAR 2019-07-23, i. k. 2019-12123
 
-162 straipsnis. Vidaus vandenų transporto priemonių technines apžiūras atliekančių juridinių asmenų, organizacijų ir juridinių asmenų ar organizacijų filialų pareigos, atestacija, atestacijos galiojimo sustabdymas ir atestacijos galiojimo panaikinimas
+162 straipsnis. Vidaus vandenų transporto priemonių technines apžiūras atliekančių juridinių asmenų, organizacijų ir juridinių asmenų ar organizacijų padalinių pareigos, atestacija, atestacijos galiojimo sustabdymas ir atestacijos galiojimo panaikinimas
 
-1. Juridiniai asmenys, organizacijos ir juridinių asmenų ar organizacijų filialai, siekiantys būti atestuoti atlikti visų vidaus vandenų transporto priemonių ar dalies jų technines apžiūras (toliau šiame straipsnyje – asmenys), turi atitikti visus šiuos reikalavimus:
+1. Juridiniai asmenys, organizacijos ir juridinių asmenų ar organizacijų padaliniai, siekiantys būti atestuoti atlikti visų vidaus vandenų transporto priemonių ar dalies jų technines apžiūras, (toliau šiame straipsnyje – asmenys) turi atitikti visus šiuos reikalavimus:
 
-1) Neteko galios nuo 2026-05-22
-Straipsnio punkto naikinimas:
-[Nr. XV-932](../pakeitimai/2026/XV-932.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08540
+1) turėti įrangą ir prietaisus, įtrauktus į susisiekimo ministro tvirtinamą įrangos ir prietaisų, kurių reikia atitinkamų vidaus vandenų transporto priemonių techninei apžiūrai atlikti, sąrašą;
 
-2) turėti įrangą ir prietaisus, įtrauktus į susisiekimo ministro tvirtinamą įrangos ir prietaisų, kurių reikia atitinkamų vidaus vandenų transporto priemonių techninei apžiūrai atlikti, sąrašą;
+2) turėti ne mažiau kaip du technines apžiūras atliekančius specialistus, su kuriais sudarytos galiojančios darbo sutartys arba jie veikia atitinkamos teisinės formos juridinius asmenis reglamentuojančiuose įstatymuose nustatytais pagrindais;
 
-3) turėti ne mažiau kaip du technines apžiūras atliekančius specialistus;
-Straipsnio punkto pakeitimai:
-[Nr. XIV-2536](../pakeitimai/2024/XIV-2536.md), 2024-04-11, paskelbta TAR 2024-04-19, i. k. 2024-07269
+3) jeigu siekia būti atestuoti atlikti vidaus vandenų transporto priemonių, išskyrus burines jachtas, techninę apžiūrą, – turi būti akredituoti kaip A, B arba C tipo kontrolės įstaigos vidaus vandenų transporto priemonių, išskyrus burines jachtas, techninių apžiūrų atlikimo srityje pagal tarptautinį standartą LST EN ISO/IEC 17020 „Atitikties įvertinimas. Reikalavimai, keliami įvairių tipų kontrolės įstaigų veiklai (ISO/IEC 17020)“.
 
-4) jeigu siekia būti atestuoti atlikti vidaus vandenų transporto priemonių, išskyrus burines jachtas, techninę apžiūrą, – turi būti akredituoti kaip C tipo kontrolės įstaigos pagal tarptautinį standartą LST EN ISO/IEC 17020 „Atitikties įvertinimas. Reikalavimai, keliami įvairių tipų kontrolės įstaigų veiklai (ISO/IEC 17020)“.
-Straipsnio punkto pakeitimai:
-[Nr. XIV-2536](../pakeitimai/2024/XIV-2536.md), 2024-04-11, paskelbta TAR 2024-04-19, i. k. 2024-07269
+2. Jeigu asmuo siekia būti atestuotas atlikti vidaus vandenų transporto priemonių, išskyrus burines jachtas, techninę apžiūrą, šio straipsnio 1 dalies 2 punkte nurodyti specialistai privalo atitikti šiuos reikalavimus:
 
-2. Jeigu asmuo siekia būti atestuotas atlikti vidaus vandenų transporto priemonių, išskyrus burines jachtas, techninę apžiūrą, šio straipsnio 1 dalies 3 punkte nurodyti specialistai privalo atitikti šiuos reikalavimus:
-
-1) turėti aukštąjį (arba jam prilygintą) išsilavinimą pagal technologijos mokslų studijų krypčių grupės studijų kryptį;
+1) turėti aukštąjį (arba jam prilygintą) technologijos mokslų studijų krypčių grupės studijų krypties išsilavinimą;
 
 2) turėti vidaus vandenų transporto specialisto diplomą ar kvalifikacijos liudijimą;
 
 3) turėti ne trumpesnę kaip trejų metų darbo patirtį laivų techninės būklės priežiūros ir (ar) vertinimo srityje.
 
-3. Jeigu asmuo siekia būti atestuotas atlikti burinių jachtų techninę apžiūrą, šio straipsnio 1 dalies 3 punkte nurodyti specialistai privalo atitikti šiuos reikalavimus:
+3. Jeigu asmuo siekia būti atestuotas atlikti burinių jachtų techninę apžiūrą, šio straipsnio 1 dalies 2 punkte nurodyti specialistai privalo atitikti šiuos reikalavimus:
 
-1) turėti išsilavinimą pagal technologijos mokslų studijų krypčių grupės studijų kryptį ir ne trumpesnę kaip trejų metų darbo patirtį laivų techninės būklės priežiūros ir (ar) vertinimo srityje;
+1) turėti technologijos mokslų studijų krypčių grupės studijų krypties išsilavinimą ir ne trumpesnę kaip trejų metų darbo patirtį laivų techninės būklės priežiūros ir (ar) vertinimo srityje;
 
 2) ne mažiau kaip vienas specialistas privalo būti burinės jachtos laivavedys, turintis ne žemesnį kaip atviros jūros burinės jachtos vado kvalifikacijos laipsnį ir ne trumpesnį kaip penkerių metų buriavimo stažą, ir ne mažiau kaip vienas specialistas privalo būti burinės jachtos laivavedys, turintis ne žemesnį kaip vandenynų burinės jachtos vado kvalifikacijos laipsnį ir ne trumpesnį kaip penkerių metų buriavimo stažą.
-Straipsnio punkto pakeitimai:
-[Nr. XIV-2536](../pakeitimai/2024/XIV-2536.md), 2024-04-11, paskelbta TAR 2024-04-19, i. k. 2024-07269
 
 4. Asmenys turi pateikti Transporto saugos administracijai jos nustatytos formos prašymą ir pagal atestacijos reikalavimus reikalingus dokumentus, kuriais patvirtinama atitiktis šio straipsnio 1–3 dalyse nurodytiems reikalavimams.
 
@@ -709,44 +719,53 @@ Straipsnio punkto pakeitimai:
 
 9. Transporto saugos administracija savo interneto svetainėje viešai skelbia atestuoto asmens teisinę formą, pavadinimą, kodą, sprendimo dėl atestacijos numerį, išdavimo datą, atestacijos galiojimo sustabdymo, šio sustabdymo panaikinimo ir atestacijos galiojimo panaikinimo datą, kad būtų galima įsitikinti, jog asmuo yra atestuotas ir atestacija galioja, informaciją apie vidaus vandenų transporto priemones, kurių technines apžiūras asmuo atestuotas atlikti. Duomenys apie atestuotą asmenį paskelbiami ne vėliau kaip kitą darbo dieną po sprendimo atestuoti priėmimo dienos ir skelbiami iki dienos, kai atestacijos galiojimas panaikinamas šio straipsnio 14 dalyje nustatytais atvejais.
 
-10. Atestuoti asmenys privalo:
+10. Atestuoti asmenys:
 
-1) užtikrinti savo atitiktį šio straipsnio 1–3 dalių reikalavimams;
+1) privalo užtikrinti savo atitiktį šio straipsnio 1–3 dalyse nurodytiems reikalavimams;
 
-2) vykdyti tik vidaus vandenų transporto priemonių, įrašytų į šio straipsnio 6 dalyje nurodytą sprendimą dėl atestacijos, technines apžiūras;
+2) privalo vykdyti tik vidaus vandenų transporto priemonių, įrašytų į šio straipsnio 6 dalyje nurodytą sprendimą dėl atestacijos, technines apžiūras;
 
-3) informaciją apie atliktą techninę apžiūrą pateikti Vidaus vandenų laivų registro tvarkytojui;
+3) privalo informaciją apie atliktą techninę apžiūrą pateikti Vidaus vandenų laivų registro tvarkytojui;
 
-4) naudoti įrangą ir prietaisus, įtrauktus į susisiekimo ministro tvirtinamą įrangos ir prietaisų, kurių reikia techninei apžiūrai atlikti, sąrašą;
+4) privalo naudoti įrangą ir prietaisus, įtrauktus į susisiekimo ministro tvirtinamą įrangos ir prietaisų, kurių reikia techninei apžiūrai atlikti, sąrašą;
 
-5) užtikrinti, kad techninę apžiūrą atliktų tik technines apžiūras atliekantys specialistai, atitinkantys šio straipsnio 2 ir (ar) 3 dalies reikalavimus;
+5) privalo užtikrinti, kad techninę apžiūrą atliktų tik technines apžiūras atliekantys specialistai, atitinkantys šio straipsnio 2 ir (ar) 3 dalyse nurodytus reikalavimus;
 
-6) užtikrinti, kad technines apžiūras atliekančių specialistų atlygis nebūtų tiesiogiai susijęs su jų atliktų techninių apžiūrų rezultatais;
+6) privalo užtikrinti, kad technines apžiūras atliekančių specialistų atlygis nebūtų tiesiogiai susijęs su jų atliktų techninių apžiūrų rezultatais;
 
-7) sudaryti sąlygas Transporto saugos administracijos darbuotojams be išankstinio pranešimo dalyvauti atliekant techninę apžiūrą.
+7) privalo sudaryti sąlygas Transporto saugos administracijos darbuotojams atlikti atestuoto asmens veiklos priežiūrą ir dalyvauti atliekant techninę apžiūrą;
 
-11. Nustačiusi šio straipsnio 10 dalyje nustatytų reikalavimų pažeidimą, Transporto saugos administracija ne vėliau kaip per 3 darbo dienas nuo pažeidimo nustatymo dienos raštu įspėja asmenį apie galimą atestacijos galiojimo sustabdymą ir nustato ne trumpesnį kaip 20 darbo dienų terminą nustatytiems pažeidimams pašalinti. Šis terminas, asmeniui pateikus motyvuotą prašymą Transporto saugos administracijai, gali būti pratęsiamas 20 darbo dienų Transporto saugos administracijos sprendimu.
+8) privalo užtikrinti, kad būtų laikomasi Transporto saugos administracijos nustatytos techninės apžiūros atlikimo tvarkos;
 
-12. Jeigu per Transporto saugos administracijos nustatytą terminą nepašalinami pažeidimai, dėl kurių asmuo yra įspėtas, Transporto saugos administracija sustabdo atestacijos galiojimą ne vėliau kaip per 3 darbo dienas nuo termino, per kurį asmuo turėjo pašalinti pažeidimus, pabaigos ir nustato 20 darbo dienų terminą nustatytiems pažeidimams pašalinti. Šis terminas, asmeniui pateikus motyvuotą prašymą, gali būti pratęsiamas 20 darbo dienų Transporto saugos administracijos sprendimu.
+9) negali perleisti įgytos teisės arba įgalioti kitų asmenų vykdyti technines apžiūras atestuoto asmens vardu.
 
-13. Atestacijos galiojimo sustabdymas panaikinamas ne vėliau kaip per 3 darbo dienas nuo dienos, kai per Transporto saugos administracijos nustatytą terminą pašalinami šio straipsnio 10 dalyje nurodyti pažeidimai, dėl kurių atestacijos galiojimas buvo sustabdytas, ir asmuo apie tai raštu informuoja Transporto saugos administraciją.
+11. Nustačiusi šio straipsnio 10 dalyje nustatytų reikalavimų pažeidimą, Transporto saugos administracija ne vėliau kaip per 3 darbo dienas nuo pažeidimo nustatymo dienos raštu įspėja atestuotą asmenį apie galimą atestacijos galiojimo sustabdymą ir nustato ne trumpesnį kaip 10 darbo dienų terminą nustatytiems pažeidimams pašalinti. Šis terminas, atestuotam asmeniui pateikus motyvuotą prašymą Transporto saugos administracijai, gali būti pratęsiamas 10 darbo dienų Transporto saugos administracijos sprendimu.
 
-14. Atestacijos galiojimas panaikinamas ne vėliau kaip per 3 darbo dienas nuo termino, per kurį asmuo privalėjo pašalinti nustatytus pažeidimus, dėl kurių atestacijos galiojimas buvo sustabdytas, pabaigos. Taip pat atestacijos galiojimas panaikinamas ne vėliau kaip per 3 darbo dienas nuo šioje dalyje nurodytos informacijos gavimo ar aplinkybių paaiškėjimo dienos, jeigu:
+12. Jeigu per Transporto saugos administracijos nustatytą terminą nepašalinami pažeidimai, dėl kurių atestuotas asmuo yra įspėtas, Transporto saugos administracija sustabdo atestacijos galiojimą ne vėliau kaip per 3 darbo dienas nuo termino, per kurį atestuotas asmuo turėjo pašalinti pažeidimus, pabaigos ir nustato 20 darbo dienų terminą nustatytiems pažeidimams pašalinti. Šis terminas, atestuotam asmeniui pateikus motyvuotą prašymą, gali būti pratęsiamas 20 darbo dienų Transporto saugos administracijos sprendimu. Atestacijos galiojimo sustabdymo metu atestuotam asmeniui draudžiama vykdyti technines apžiūras.
 
-1) asmuo pateikia prašymą panaikinti atestacijos galiojimą;
+13. Atestacijos galiojimo sustabdymas panaikinamas ne vėliau kaip per 3 darbo dienas nuo dienos, kai per Transporto saugos administracijos nustatytą terminą pašalinami šio straipsnio 10 dalyje nurodytų reikalavimų pažeidimai, dėl kurių atestacijos galiojimas buvo sustabdytas, ir atestuotas asmuo apie tai raštu informuoja Transporto saugos administraciją.
+
+14. Atestacijos galiojimas panaikinamas ne vėliau kaip per 3 darbo dienas nuo termino, per kurį atestuotas asmuo privalėjo pašalinti nustatytus pažeidimus, dėl kurių atestacijos galiojimas buvo sustabdytas, pabaigos. Taip pat atestacijos galiojimas panaikinamas ne vėliau kaip per 3 darbo dienas nuo šioje dalyje nurodytos informacijos gavimo ar aplinkybių paaiškėjimo dienos, jeigu:
+
+1) atestuotas asmuo pateikia prašymą panaikinti atestacijos galiojimą;
 
 2) paaiškėja, kad siekiant atestacijos buvo pateikti melagingi (klaidingi) duomenys;
 
-3) asmuo likviduojamas ar reorganizuojamas ir baigia savo veiklą kaip savarankiškas ūkio subjektas;
+3) atestuotas asmuo likviduojamas ar reorganizuojamas ir baigia savo veiklą kaip savarankiškas ūkio subjektas;
 
-4) asmuo pakartotinai per vienus metus 3 kartus buvo įspėtas dėl šio straipsnio 10 dalyje nustatytų reikalavimų pažeidimų, išskyrus pažeidimus, kurie, vadovaujantis Lietuvos Respublikos viešojo administravimo įstatymu, laikytini mažareikšmiais.
+4) atestuotas asmuo pakartotinai per vienus metus 3 kartus buvo įspėtas dėl šio straipsnio 10 dalyje nustatytų reikalavimų pažeidimų, išskyrus pažeidimus, kurie, vadovaujantis Lietuvos Respublikos viešojo administravimo įstatymu, laikytini mažareikšmiais;
 
-15. Asmenų veiklos priežiūrą vykdo Transporto saugos administracija. Vykdant asmenų priežiūrą yra tikrinama atestuotų asmenų atitiktis šio straipsnio 1 ir 10 dalyse nustatytiems reikalavimams. Asmenys turi teisę dalyvauti atliekant jų veiklos patikrinimus ir teikti Transporto saugos administracijai paaiškinimus. Asmenys, kurių veiklos patikrinimas yra atliekamas, privalo sudaryti Transporto saugos administracijai ir jos įgaliotiems darbuotojams, dirbantiems pagal darbo sutartis, ir (ar) valstybės tarnautojams patikrinimui reikiamas sąlygas ir pateikti patikrinimui reikalingą informaciją ir dokumentus Transporto saugos administracijos nustatyta tvarka.
+5) atestuotas asmuo vykdė vidaus vandenų transporto priemonių technines apžiūras atestacijos galiojimo sustabdymo metu;
 
-16. Asmuo, kurio atestacijos galiojimas buvo panaikintas pagal šio straipsnio 14 dalies 2 ar 4 punktą arba kuriam vadovauja fizinis asmuo, vadovavęs asmeniui, kurio atestacijos galiojimas buvo panaikintas pagal šio straipsnio 14 dalies 2 ar 4 punktą, negali būti atestuojamas anksčiau negu po 12 mėnesių nuo atestacijos galiojimo panaikinimo įsigaliojimo dienos.
+6) atestuotas asmuo išdavė techninės apžiūros atlikimą patvirtinančius dokumentus, patvirtinančius, kad vidaus vandenų transporto priemonė atitinka techninius reikalavimus, tačiau paaiškėja, kad techninė apžiūra nebuvo atlikta arba kad techninės apžiūros atlikimą patvirtinančių dokumentų išdavimo metu dėl ne mažiau kaip dviejų trūkumų pramoginio laivo ar asmeninio laivo atveju ir dėl vieno esminio trūkumo ar ne mažiau kaip dviejų neesminių trūkumų vidaus vandenų laivo, žvejybos laivo, plūduriuojančiojo įrenginio ir plūduriuojančiosios priemonės atveju vidaus vandenų transporto priemonė neatitiko techninių reikalavimų.
+
+15. Atestuotų asmenų veiklos priežiūrą Viešojo administravimo įstatymo nustatyta tvarka vykdo Transporto saugos administracija. Vykdant atestuotų asmenų veiklos priežiūrą yra tikrinama atestuotų asmenų atitiktis šio straipsnio 1 ir 10 dalyse nustatytiems reikalavimams. Atestuoti asmenys turi teisę dalyvauti atliekant jų veiklos priežiūrą ir teikti Transporto saugos administracijai paaiškinimus.
+
+16. Asmuo, kurio atestacijos galiojimas buvo panaikintas pagal šio straipsnio 14 dalies 2, 4–6 punktą (-us) arba kuriam vadovauja fizinis asmuo, vadovavęs asmeniui, kurio atestacijos galiojimas buvo panaikintas pagal šio straipsnio 14 dalies 2, 4–6 punktą (-us), negali būti atestuojamas anksčiau negu po 12 mėnesių nuo atestacijos galiojimo panaikinimo įsigaliojimo dienos.
 
 Straipsnio pakeitimai:
 [Nr. XIV-913](../pakeitimai/2022/XIV-913.md), 2022-01-20, paskelbta TAR 2022-01-28, i. k. 2022-01357
+[Nr. XV-932](../pakeitimai/2026/XV-932.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08540
 
 17 straipsnis. Laivų valdytojai
 
@@ -761,7 +780,9 @@ Nr. VIII-1964, 00.09.26, Žin., 2000, Nr.85-2585 (00.10.11)
 KETVIRTASIS SKIRSNIS
 VIDAUS VANDENŲ TRANSPORTO PERSONALAS
 
-18 straipsnis. Vidaus vandenų transporto specialistai ir motorinių pramoginių laivų laivavedžiai, Lietuvos Respublikos vidaus vandenyse galiojantys dokumentai, reikalavimai juridiniams asmenims, organizacijoms ir juridinių asmenų ar organizacijų filialams, siekiantiems rengti vidaus vandenų transporto specialistus ir (ar) motorinių pramoginių laivų laivavedžius, jų atestacija, atsisakymas atestuoti, atestacijos galiojimo sustabdymas ir atestacijos galiojimo panaikinimas, reikalavimai atestuotiems juridiniams asmenims, organizacijoms ir juridinių asmenų ar organizacijų filialams ir jų pareigos
+ 18 straipsnis. Vidaus vandenų transporto specialistai ir motorinių pramoginių laivų laivavedžiai, Lietuvos Respublikos vidaus vandenyse galiojantys dokumentai, reikalavimai juridiniams asmenims, organizacijoms ir juridinių asmenų ar organizacijų padaliniams, siekiantiems rengti vidaus vandenų transporto specialistus ir (ar) motorinių pramoginių laivų laivavedžius, jų atestacija, atsisakymas atestuoti, atestacijos galiojimo sustabdymas ir atestacijos galiojimo panaikinimas, reikalavimai atestuotiems juridiniams asmenims, organizacijoms ir juridinių asmenų ar organizacijų padaliniams ir jų pareigos
+Pakeistas straipsnio pavadinimas:
+[Nr. XV-932](../pakeitimai/2026/XV-932.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08540
 
 1. Vidaus vandenų transporto specialistas – specialų pasirengimą darbui vidaus vandenų laivuose ir plūduriuojančiuosiuose įrenginiuose bei reikiamus dokumentus, kuriais patvirtinama kvalifikacija, turintis tokio laivo ar įrenginio įgulos narys.
 
@@ -777,7 +798,9 @@ VIDAUS VANDENŲ TRANSPORTO PERSONALAS
 
 5) vyresni negu 18 metų asmenys, vidaus vandenų plaukiojimo rajone ir pakrančių plaukiojimo rajone valdantys išsinuomotus iš asmenų, vykdančių asmeninių laivų nuomos veiklą, asmeninius laivus. Asmenys, vykdantys asmeninių laivų nuomos veiklą, atsako už šios veiklos vykdymą ir privalo užtikrinti, kad asmuo, ketinantis išsinuomoti jų asmeninį laivą, būtų pasirašytinai supažindintas su to asmeninio laivo valdymu (asmeninio laivo įsibėgėjimo, stabdymo, posūkio darymo, variklio išjungimo pagrindais) ir teritorijos, kurioje plaukiojama išsinuomotais asmeniniais laivais, ribomis. Plaukiojimas išsinuomotais asmeniniais laivais gali būti organizuojamas tik pažymėtose ir kitiems vandenyje esantiems asmenims matomose vandens telkinių teritorijose saugiu atstumu nuo pakrantės ar maudyklų. Asmenys, vykdantys asmeninių laivų nuomos veiklą, iki šios veiklos pradžios apie tam tikros vandens telkinio teritorijos, kurioje plaukiojama išnuomotais asmeniniais laivais, ribas raštu (asmeniškai, registruotąja pašto siunta arba elektroninių ryšių priemonėmis) informuoja Transporto saugos administraciją.
 
-3. Vidaus vandenų transporto specialistus ir motorinių pramoginių laivų laivavedžius rengia atestuoti juridiniai asmenys, organizacijos ir juridinių asmenų ar organizacijų filialai (toliau – mokymo įstaigos).
+3. Vidaus vandenų transporto specialistus ir motorinių pramoginių laivų laivavedžius rengia atestuoti juridiniai asmenys, organizacijos ir juridinių asmenų ar organizacijų padaliniai (toliau – mokymo įstaigos).
+Straipsnio dalies pakeitimai:
+[Nr. XV-932](../pakeitimai/2026/XV-932.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08540
 
 4. Lietuvos Respublikos vidaus vandenyse galioja:
 
@@ -789,7 +812,9 @@ VIDAUS VANDENŲ TRANSPORTO PERSONALAS
 
 4) Europos Sąjungos valstybių narių ar kitų Europos ekonominės erdvės valstybių ir šalių, taikančių Jungtinių Tautų Europos ekonomikos komisijos Vidaus transporto komiteto 1998 m. spalio 16 d. rezoliuciją Nr. 40, kompetentingų institucijų išduodami tarptautiniai dokumentai, kuriais patvirtinama pramoginių laivų laivavedžių kvalifikacija.
 
-5. Juridinius asmenis, organizacijas ir juridinių asmenų ar organizacijų filialus, siekiančius rengti vidaus vandenų transporto specialistus ir (ar) motorinių pramoginių laivų laivavedžius (toliau šiame straipsnyje – juridinis asmuo), atestuoja arba atsisako atestuoti, atestacijos galiojimą sustabdo, atestacijos galiojimo sustabdymą panaikina Transporto saugos administracija susisiekimo ministro nustatyta tvarka.
+5. Juridinius asmenis, organizacijas ir juridinių asmenų ar organizacijų padalinius, siekiančius rengti vidaus vandenų transporto specialistus ir (ar) motorinių pramoginių laivų laivavedžius, (toliau šiame straipsnyje – juridinis asmuo) atestuoja arba atsisako atestuoti, atestacijos galiojimą sustabdo, atestacijos galiojimo sustabdymą panaikina Transporto saugos administracija susisiekimo ministro nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-932](../pakeitimai/2026/XV-932.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08540
 
 6. Asmenys, siekiantys gauti vidaus vandenų transporto specialisto diplomus, diplomų patvirtinimo dokumentus, vidaus vandenų transporto specialisto kvalifikacijos liudijimus, motorinio pramoginio laivo laivavedžio kvalifikacijos liudijimus ar motorinio pramoginio laivo laivavedžio tarptautinius kvalifikacijos liudijimus, egzaminuojami susisiekimo ministro ar jo įgaliotos institucijos nustatyta tvarka. Šiuos asmenis egzaminuoja (tikrina teorines žinias) Transporto saugos administracija, o praktinius gebėjimus tikrina mokymo įstaigos. Šioje dalyje nurodytus dokumentus susisiekimo ministro nustatyta tvarka išduoda Transporto saugos administracija.
 
