@@ -1,5 +1,10 @@
 Įstatymas paskelbtas: Žin. 2004, Nr. 54-1832, i. k. 1041010ISTA0IX-2085
 
+TAR pastaba. Iki 2026 m. birželio 29 d. pradėtoms, bet nebaigtoms licencijų išdavimo ir atšaukimo procedūroms taikomos iki 2026 m. birželio 29 d. galiojusio teisinio reguliavimo nuostatos. Iki 2026 m. birželio 29 d. pradėtoms, bet nebaigtoms juridinių asmenų kvalifikuotosios įstatinio kapitalo ir (arba) balsavimo teisių dalies įsigijimo, reikšmingos įstatinio kapitalo ir (arba) balsavimo teisių dalies įsigijimo, perleidimo, reikšmingo turto ir (arba) įsipareigojimų perleidimo, įmonių jungimo ir skaidymo procedūroms taikomos iki 2026 m. birželio 29 d. galiojusio teisinio reguliavimo nuostatos. Iki 2026 m. birželio 29 d. pradėtoms, bet nebaigtoms poveikio priemonių taikymo procedūroms taikomos iki 2026 m. birželio 29 d. galiojusio teisinio reguliavimo nuostatos.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
+Lietuvos Respublikos bankų įstatymo Nr. IX-2085 2, 9, 10, 16, 19, 25, 34, 48, 52, 53, 57, 58, 59, 61, 62, 67, 69, 72, 73, 74, 81 straipsnių, priedo pakeitimo ir Įstatymo papildymo septintuoju-1–septintuoju-3 ir dešimtuoju-2 skirsniais įstatymas
+
 LIETUVOS RESPUBLIKOS
 BANKŲ
 ĮSTATYMAS
@@ -41,7 +46,9 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies naikinimas:
 [Nr. XII-1545](../../pakeitimai/2007/X-1038--2015-05-01.md), 2015-03-19, paskelbta TAR 2015-03-31, i. k. 2015-04828
 
-6. Finansinės paslaugos – paslaugos, nurodytos Finansų įstaigų įstatymo 3 straipsnio 1 dalyje.
+6. Finansinės paslaugos – paslaugos, nurodytos Lietuvos Respublikos finansų įstaigų įstatymo 3 straipsnio 1 dalyje.
+Straipsnio dalies pakeitimai:
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
 
 7. Juridinio asmens vadovai – juridinio asmens organų, išskyrus dalyvių susirinkimą, nariai.
 
@@ -61,6 +68,10 @@ Straipsnio dalies naikinimas:
 Papildyta straipsnio dalimi:
 [Nr. XIII-1232](../../pakeitimai/2018/XIII-1232.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09840
 
+93. Periodinė bauda – piniginė poveikio priemonė, skiriama fiziniam ar juridiniam asmeniui už šio Įstatymo, 2013 m. birželio 26 d. Europos Parlamento ir Tarybos reglamento (ES) Nr. 575/2013 dėl riziką ribojančių reikalavimų kredito įstaigoms, kuriuo iš dalies keičiamas Reglamentas (ES) Nr. 648/2012, su visais pakeitimais, jų įgyvendinamųjų teisės aktų, kitų susijusių Europos Sąjungos teisės aktų, nustatančių riziką ribojančius reikalavimus kredito įstaigoms, nuostatų pažeidimus ir (arba) priežiūros institucijos pagal tas nuostatas duotų privalomų nurodymų nevykdymą, kurią taikant pakartotinai per tam tikrus laikotarpius siekiama nutraukti tuos pažeidimus ir (arba) tų nurodymų nevykdymą ir priversti fizinį arba juridinį asmenį vėl laikytis tų nuostatų ir (arba) nurodymų, kuriuos jis buvo pažeidęs ir (arba) kurių nevykdė.
+Papildyta straipsnio dalimi:
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
+
 10. Neteko galios nuo 2015-05-01
 Straipsnio dalies naikinimas:
 [Nr. XII-1545](../../pakeitimai/2007/X-1038--2015-05-01.md), 2015-03-19, paskelbta TAR 2015-03-31, i. k. 2015-04828
@@ -71,13 +82,29 @@ Papildyta straipsnio dalimi:
 
 11. Užsienio bankas – užsienio valstybėje įsteigta kredito įstaiga, kuri turi užsienio valstybės priežiūros institucijos išduotą leidimą ar licenciją verstis ir verčiasi indėlių ar kitų grąžintinų lėšų priėmimu iš neprofesionaliųjų rinkos dalyvių ir jų skolinimu.
 
-12. Kitos šiame Įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Finansų įstaigų įstatyme, Lietuvos Respublikos finansinės apskaitos įstatyme, Lietuvos Respublikos finansinio tvarumo įstatyme, Lietuvos Respublikos vertybinių popierių įstatyme, 2013 m. birželio 26 d. Europos Parlamento ir Tarybos reglamente (ES) Nr. 575/2013 dėl prudencinių reikalavimų kredito įstaigoms ir investicinėms įmonėms ir kuriuo iš dalies keičiamas Reglamentas (ES) Nr. 648/2012 (su visais pakeitimais), 2012 m. liepos 4 d. Europos Parlamento ir Tarybos reglamente (ES) Nr. 648/2012 dėl ne biržos išvestinių finansinių priemonių, pagrindinių sandorio šalių ir sandorių duomenų saugyklų (su visais pakeitimais) ir Reglamente (ES) 2022/2554.
+111. Vyresnioji vadovybė – už kasdienį banko valdymą atsakingi fiziniai asmenys, kurie banke atlieka vykdomąsias funkcijas, yra tiesiogiai atskaitingi valdymo organui, bet patys nėra jo nariai.
+Papildyta straipsnio dalimi:
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
+
+12. Kitos šiame Įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos arba vartojamos 2012 m. liepos 4 d. Europos Parlamento ir Tarybos reglamente (ES) Nr. 648/2012 dėl ne biržos išvestinių finansinių priemonių, pagrindinių sandorio šalių ir sandorių duomenų saugyklų su visais pakeitimais, Reglamente (ES) Nr. 575/2013, Reglamente (ES) Nr. 2022/2554, Lietuvos Respublikos finansinės apskaitos įstatyme, Lietuvos Respublikos finansinio tvarumo įstatyme, Lietuvos Respublikos finansinių priemonių rinkų įstatyme, Finansų įstaigų įstatyme, Lietuvos Respublikos įmonių, priklausančių finansų konglomeratui, papildomos priežiūros įstatyme, Lietuvos Respublikos pinigų plovimo ir teroristų finansavimo prevencijos įstatyme, Lietuvos Respublikos vertybinių popierių įstatyme.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1545](../../pakeitimai/2007/X-1038--2015-05-01.md), 2015-03-19, paskelbta TAR 2015-03-31, i. k. 2015-04828
 [Nr. XII-2055](../../pakeitimai/2015/XII-2055.md), 2015-11-19, paskelbta TAR 2015-12-02, i. k. 2015-19165
 [Nr. XIII-2022](../../pakeitimai/2019/XIII-2022.md), 2019-03-26, paskelbta TAR 2019-04-03, i. k. 2019-05392
 [Nr. XIV-763](../../pakeitimai/2021/XIV-763.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26892
 [Nr. XV-295](../../pakeitimai/2025/XV-295.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11964
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
+
+13. Siekiant užtikrinti, kad šiame Įstatyme, Reglamente (ES) Nr. 575/2013, jų įgyvendinamuosiuose teisės aktuose, kituose susijusiuose Europos Sąjungos teisės aktuose, nustatančiuose riziką ribojančius reikalavimus kredito įstaigoms, nustatyti reikalavimai būtų taikomi arba priežiūros įgaliojimais būtų naudojamasi konsoliduotai arba iš dalies konsoliduotai, sąvokos „bankas“, „įstaiga“, „patronuojančioji įstaiga valstybėje narėje“, „Europos Sąjungos patronuojančioji įstaiga“ ir „patronuojančioji įmonė“ mutatis mutandis apima:
+
+1) finansų kontroliuojančiąsias bendroves ir mišrios veiklos finansų kontroliuojančiąsias įmones, kurios įrašytos į Finansų kontroliuojančiųjų bendrovių ir mišrios veiklos finansų kontroliuojančiųjų įmonių viešąjį sąrašą, nurodytą Įmonių, priklausančių finansų konglomeratui, papildomos priežiūros įstatymo 121 straipsnio 1 dalyje;
+
+2) subjektus, paskirtus atsakingus už finansinei grupei taikomų riziką ribojančių reikalavimų konsoliduoto laikymosi užtikrinimą ir turinčius visas būtinas priemones ir įgaliojimus, kad reikalavimų būtų laikomasi, nurodytus Įmonių, priklausančių finansų konglomeratui, papildomos priežiūros įstatymo 121 straipsnio 1 dalyje, kontroliuojamus Europos Sąjungos patronuojančiosios finansų kontroliuojančiosios bendrovės, Europos Sąjungos patronuojančiosios mišrios veiklos finansų kontroliuojančiosios įmonės, patronuojančiosios finansų kontroliuojančiosios bendrovės Europos Sąjungos valstybėje narėje arba patronuojančiosios mišrios veiklos finansų kontroliuojančiosios įmonės Europos Sąjungos valstybėje narėje, tais atvejais, kai atitinkamam šiame punkte nurodytam patronuojančiajam subjektui netaikomas įrašymo į Finansų kontroliuojančiųjų bendrovių ir mišrios veiklos finansų kontroliuojančiųjų įmonių viešąjį sąrašą, nurodytą Įmonių, priklausančių finansų konglomeratui, papildomos priežiūros įstatymo 121 straipsnio 1 dalyje, reikalavimas, atsižvelgiant į Įmonių, priklausančių finansų konglomeratui, papildomos priežiūros įstatymo 121 straipsnio 8 dalyje nurodytas sąlygas;
+
+3) finansų kontroliuojančiąsias bendroves, mišrios veiklos finansų kontroliuojančiąsias įmones arba kredito įstaigas, paskirtas pagal Įmonių, priklausančių finansų konglomeratui, papildomos priežiūros įstatymo 121 straipsnio 13 dalies 4 punktą.
+
+Papildyta straipsnio dalimi:
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
 
 Straipsnio pakeitimai:
 [Nr. X-273](../../pakeitimai/2005/X-273.md), 2005-06-23, Žin., 2005, Nr. 84-3110 (2005-07-12)
@@ -228,18 +255,43 @@ Straipsnio naikinimas:
 Papildyta straipsnio dalimi:
 [Nr. XII-2568](../../pakeitimai/2016/XII-1692--2017-01-01.md), 2016-06-30, paskelbta TAR 2016-07-13, i. k. 2016-20322
 
-22. Reglamento (ES) Nr. 575/2013 4 straipsnio 1 dalies 1 punkto b papunktyje nurodyti bankai, gavę licenciją Lietuvos Respublikos finansinių priemonių rinkų įstatymo nustatyta tvarka, prašymą jiems išduoti banko licenciją pagal šį straipsnį pateikia ne vėliau kaip tą dieną, kai atsiranda viena iš šių aplinkybių:
+22. Reglamento (ES) Nr. 575/2013 4 straipsnio 1 dalies 1 punkto b papunktyje nurodytos įmonės, gavusios licenciją Finansinių priemonių rinkų įstatymo nustatyta tvarka, prašymą joms išduoti banko licenciją pagal šį straipsnį pateikia ne vėliau kaip tą dieną, kai atsiranda viena iš šių aplinkybių:
 
-1) vidutinė mėnesio viso turto vertė, apskaičiuojama per 12 iš eilės einančių mėnesių laikotarpį, yra lygi arba viršija 30 milijardų eurų arba
+1) vidutinė mėnesio viso turto vertė, apskaičiuojama per 12 iš eilės einančių mėnesių laikotarpį, yra lygi 30 milijardų eurų arba viršija šį vertės dydį arba
 
-2) vidutinė mėnesio viso turto vertė, apskaičiuojama per 12 iš eilės einančių mėnesių laikotarpį, yra mažesnė negu 30 milijardų eurų, o bankas, kurio viso turto vertė individualiai yra mažesnė negu 30 milijardų eurų ir kuris vykdo Finansinių priemonių rinkų įstatymo 3 straipsnio 26 dalies 3 ir 6 punktuose nurodytą veiklą ir priklauso bankų grupei, kurios bendra konsoliduoto turto vertė lygi arba viršija 30 milijardų eurų, abu šiuos vertės dydžius apskaičiuoja kaip 12 iš eilės einančių mėnesių laikotarpio turto vertės vidurkį.
+2) vidutinė mėnesio viso turto vertė, apskaičiuojama per 12 iš eilės einančių mėnesių laikotarpį, yra mažesnė negu 30 milijardų eurų, o įmonė priklauso finansinei grupei, kurios visų finansinės grupės įmonių, įsteigtų Europos Sąjungos valstybėse narėse, įskaitant užsienio valstybėse, ne Europos Sąjungos valstybėse narėse, įsteigtus filialus ir patronuojamąsias įmones, viso turto vertė individualiai yra mažesnė negu 30 milijardų eurų ir šios įmonės vykdo bet kurią iš Finansinių priemonių rinkų įstatymo 3 straipsnio 26 dalies 3 ir 6 punktuose nurodytų veiklų, viso konsoliduoto turto vertė lygi 30 milijardų eurų arba viršija šį vertės dydį, abu šiuos vertės dydžius apskaičiuojant kaip 12 iš eilės einančių mėnesių laikotarpio turto vertės vidurkį.
 
+Straipsnio dalies pakeitimai:
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
+
+23. Šio straipsnio 22 dalyje nurodytos įmonės ir toliau gali vykdyti veiklą, nurodytą Finansinių priemonių rinkų įstatymo 3 straipsnio 26 dalies 3 ir 6 punktuose, kol gauna banko licenciją pagal šį straipsnį. Priežiūros institucija pakartotinės licencijos išdavimo atveju užtikrina, kad būtų atsižvelgta į informaciją, kuri buvo pateikta esamai licencijai gauti.
 Papildyta straipsnio dalimi:
 [Nr. XIV-824](../../pakeitimai/2021/XIV-824.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27715
+Straipsnio dalies pakeitimai:
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
 
-23. Šio straipsnio 22 dalyje nurodyti bankai ir toliau gali vykdyti veiklą, nurodytą Finansinių priemonių rinkų įstatymo 3 straipsnio 26 dalies 3 ir 6 punktuose, kol gaus banko licenciją pagal šį straipsnį. Priežiūros institucija pakartotinės licencijos išdavimo atveju užtikrina, kad būtų atsižvelgta į informaciją, kuri buvo pateikta esamai licencijai gauti.
+24. Priežiūros institucija, gavusi šio straipsnio 22 dalyje nurodytos įmonės prašymą netaikyti jai reikalavimo gauti banko licenciją, turi teisę nereikalauti, kad įmonė gautų banko licenciją. Priežiūros institucija apie gautą įmonės prašymą netaikyti jai reikalavimo gauti banko licenciją praneša Europos bankininkystės institucijai. Priežiūros institucija sprendžia dėl reikalavimo įmonei gauti banko licenciją netaikymo gavusi Europos bankininkystės institucijos nuomonę ir įvertinusi bent šias aplinkybes:
+
+1) jeigu įmonė priklauso finansinei grupei, – finansinės grupės organizacinę struktūrą, finansinėje grupėje vyraujančią apskaitos praktiką ir turto paskirstymą finansinės grupės subjektams;
+
+2) įmonės vykdomos veiklos Lietuvos Respublikoje ir kitose Europos Sąjungos valstybėse narėse pobūdį, dydį ir sudėtingumą;
+
+3) veiklos, kurią įmonė vykdo Lietuvos Respublikoje ir Europos Sąjungoje, svarbą ir keliamą sisteminę riziką.
+
 Papildyta straipsnio dalimi:
-[Nr. XIV-824](../../pakeitimai/2021/XIV-824.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27715
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
+
+25. Šio straipsnio 24 dalyje nurodytos aplinkybės vertinamos Komisijos deleguotojo reglamento, priimamo pagal Direktyvos 2013/36/ES 8a straipsnio 7 dalį, nustatyta tvarka;
+Papildyta straipsnio dalimi:
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
+
+26. Jeigu priežiūros institucijos sprendimu neatsižvelgiama į šio straipsnio 24 dalyje nurodytą Europos bankininkystės institucijos nuomonę, priežiūros institucija šiame sprendime nurodo tokio neatsižvelgimo priežastis.
+Papildyta straipsnio dalimi:
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
+
+27. Priežiūros institucija apie savo sprendimą dėl įmonės prašymo netaikyti jai reikalavimo išduoti banko licenciją praneša įmonei ir Europos bankininkystės institucijai. Priežiūros institucija kas 3 metus peržiūri savo sprendimą dėl šio prašymo.
+Papildyta straipsnio dalimi:
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
 
 3. Licencija išduodama neterminuotam laikui.
 
@@ -269,9 +321,10 @@ Papildyta straipsnio dalimi:
 
 10) banko veiklos pirmųjų trejų metų planas;
 
-11) valdymo ir organizacinės struktūros aprašymas, kuriame nurodoma banko patronuojančioji įmonė, finansų kontroliuojančioji bendrovė ir mišrios veiklos finansų kontroliuojančioji įmonė, kaip ji apibrėžta Lietuvos Respublikos įmonių, priklausančių finansų konglomeratui, papildomos priežiūros įstatyme, jeigu bankas priklauso finansinei grupei;
+11) valdymo ir organizacinės struktūros aprašymas, kuriame nurodoma banko patronuojančioji įmonė, finansų kontroliuojančioji bendrovė ir mišrios veiklos finansų kontroliuojančioji įmonė, jeigu bankas priklauso finansinei grupei;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-763](../../pakeitimai/2021/XIV-763.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26892
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
 
 12) apskaitos politikos projektas ir detalus apskaitos sistemos aprašymas;
 
@@ -341,9 +394,20 @@ Straipsnio punkto pakeitimai:
 
 3) bankas neįmoka pirmosios (avansinės) draudimo įmokos pagal Indėlių ir įsipareigojimų investuotojams draudimo įstatymą, jei jis privalo ją mokėti ar jeigu draudimas nutraukiamas;
 
-4) bankas savo licenciją naudoja tik Finansinių priemonių rinkų įstatymo 3 straipsnio 26 dalies 3 ir 6 punktuose nurodytai veiklai vykdyti ir 5 metus iš eilės jo turto vertė nesiekė šio įstatymo 9 straipsnio 22 dalyje nustatytų dydžių.
+4) bankas savo licenciją naudoja tik Finansinių priemonių rinkų įstatymo 3 straipsnio 26 dalies 3 ir 6 punktuose nurodytai veiklai vykdyti ir 5 metus iš eilės jo turto vertė nesiekė šio įstatymo 9 straipsnio 22 dalyje nustatytų dydžių;
 Papildyta straipsnio punktu:
 [Nr. XIV-824](../../pakeitimai/2021/XIV-824.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27715
+
+5) bankas atitinka visas šias sąlygas:
+
+a) nustatyta, kad jis žlunga arba galėtų žlugti pagal Finansinio tvarumo įstatymo 42 straipsnio 2 dalies 1 punkte arba 2014 m. liepos 15 d. Europos Parlamento ir Tarybos reglamento (ES) Nr. 806/2014, kuriuo nustatomos kredito įstaigų ir tam tikrų investicinių įmonių pertvarkymo vienodos taisyklės ir vienoda procedūra, kiek tai susiję su bendru pertvarkymo mechanizmu ir Bendru pertvarkymo fondu, ir iš dalies keičiamas Reglamentas (ES) Nr. 1093/2010, su visais pakeitimais 18 straipsnio 1 dalies a punkte išdėstytas sąlygas;
+
+b) pertvarkymo institucijos argumentuota nuomone, bankas atitinka Finansinio tvarumo įstatymo 42 straipsnio 2 dalies 2 punkte arba Reglamento (ES) Nr. 806/2014 18 straipsnio 1 dalies b punkte išdėstytas sąlygas;
+
+c) pertvarkymo institucijos argumentuota nuomone, bankas neatitinka Finansinio tvarumo įstatymo 42 straipsnio 2 dalies 3 punkte arba Reglamento (ES) Nr. 806/2014 18 straipsnio 1 dalies c punkte išdėstytų sąlygų.
+
+Papildyta straipsnio punktu:
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
 
 2. Apie licencijos atšaukimą ar jos galiojimo sustabdymą pranešama bankui, suinteresuotų Europos Sąjungos valstybių narių priežiūros institucijoms ir paskelbiama priežiūros institucijos interneto svetainėje.
 Straipsnio dalies pakeitimai:
@@ -724,7 +788,9 @@ Straipsnio pakeitimai:
 
 2. Priežiūros institucija nustato kartu su pranešimu apie siūlomą įsigijimą pateikiamų dokumentų ir duomenų, būtinų įsigyjančio asmens ir siūlomo įsigijimo vertinimui atlikti, sąrašą. Šiame sąraše nurodyti dokumentai ir duomenys turi būti proporcingi ir pritaikyti įsigyjančiam asmeniui ir siūlomam įsigijimui. Sąraše neturi būti nurodyta dokumentų ir duomenų, kurie nėra reikalingi įsigyjančio asmens ir siūlomo įsigijimo vertinimui pagal šio straipsnio 8 dalyje nustatytus kriterijus atlikti.
 
-3. Priežiūros institucija, gavusi pranešimą apie siūlomą įsigijimą, dokumentus ir duomenis, būtinus įsigyjančio asmens ir siūlomo įsigijimo vertinimui atlikti, taip pat vėliau pagal šio straipsnio 6 dalį gavusi papildomų dokumentų ir duomenų, nedelsdama, per 2 darbo dienas, raštu patvirtina jų gavimą įsigyjančiam asmeniui.
+3. Priežiūros institucija, gavusi pranešimą apie siūlomą įsigijimą, dokumentus ir duomenis, būtinus įsigyjančio asmens ir siūlomo įsigijimo vertinimui atlikti, taip pat vėliau pagal šio straipsnio 6 dalį gavusi papildomų dokumentų ir duomenų, nedelsdama, per 10 darbo dienų nuo pranešimo arba dokumentų ir duomenų gavimo dienos raštu patvirtina jų gavimą įsigyjančiam asmeniui.
+Straipsnio dalies pakeitimai:
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
 
 4. Priežiūros institucija įsigyjančio asmens ir siūlomo įsigijimo vertinimą atlieka ne vėliau kaip per 60 darbo dienų nuo rašytinio patvirtinimo, kad gautas pranešimas apie siūlomą įsigijimą ir visi dokumentai ir duomenys, būtini įsigyjančio asmens ir siūlomo įsigijimo vertinimui atlikti (toliau – vertinimo laikotarpis). Patvirtindama pranešimo apie siūlomą įsigijimą ir visų dokumentų bei duomenų, būtinų įsigyjančio asmens ir siūlomo įsigijimo vertinimui atlikti, gavimą ar pagal šio straipsnio 6 dalį pateikiamų papildomų dokumentų ir duomenų gavimą, priežiūros institucija įsigyjančiam asmeniui praneša datą, kada baigiasi vertinimo laikotarpis.
 
@@ -748,9 +814,13 @@ Straipsnio pakeitimai:
 
 4) ar bankas įgyvendinus siūlomą įsigijimą galės nuolat laikytis šio Įstatymo ir kitų teisės aktų nustatytų riziką ribojančių reikalavimų, visų pirma, ar grupės, kurios dalimi bankas taps, struktūra sudaro sąlygas atlikti veiksmingą priežiūrą, priežiūros institucijoms veiksmingai keistis informacija ir apibrėžti priežiūros institucijų atsakomybės pasiskirstymą;
 
-5) ar yra tinkamas pagrindas įtarti, kad siekiant įgyvendinti siūlomą įsigijimą vykdoma ar įvykdyta arba buvo bandyta įvykdyti pinigų plovimo ar teroristų finansavimo veikla, kaip tai apibrėžta Pinigų plovimo ir teroristų finansavimo prevencijos įstatyme, ar kad siūlomas įsigijimas gali padidinti tokių veiksmų pavojų.
+5) ar yra pagrįstų įtarimų, kad vykdomas, įvykdytas arba buvo bandytas įvykdyti su siūlomu įsigijimu susijęs pinigų plovimas ar teroristų finansavimas ar kad dėl siūlomo įsigijimo galėtų padidėti tokia rizika.
+Straipsnio punkto pakeitimai:
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
 
-9. Priežiūros institucija turi teisę prieštarauti siūlomam įsigijimui tik tuo atveju, kai, remiantis šio straipsnio 8 dalyje nustatytais kriterijais, tam yra tinkamas pagrindas arba kai įsigyjančio asmens pateikta informacija yra neišsami.
+9. Priežiūros institucija turi teisę prieštarauti siūlomam įsigijimui, jeigu įsigyjantis asmuo yra įsisteigęs arba jo veikla reglamentuojama ne Europos Sąjungos valstybėje narėje, kuri įtraukta į Europos Komisijos nustatytų didelės rizikos trečiųjų valstybių sąrašą arba kuriai taikomos Europos Sąjungos ribojamosios priemonės, ir priežiūros institucija įvertina, kad tai daro poveikį įsigyjančio asmens gebėjimui taikyti reikiamą praktiką ir procesus, kad būtų laikomasi teisės aktų, skirtų pinigų plovimo ir teroristų finansavimo prevencijai, reikalavimų. Priežiūros institucija turi teisę prieštarauti siūlomam įsigijimui, kai, remiantis šio straipsnio 8 dalyje nustatytais kriterijais, tam yra tinkamas pagrindas arba kai įsigyjančio asmens pateikta informacija yra neišsami, vadovaujantis Komisijos deleguotuoju reglamentu, priimamu pagal Direktyvos 2013/36/ES 23 straipsnio 6 dalį. Vertindama siūlomą įsigijimą pagal šio straipsnio 8 dalies 5 punkte nustatytą kriterijų priežiūros institucija turi teisę institucijų, atsakingų už kredito įstaigų priežiūrą pagal Pinigų plovimo ir teroristų finansavimo prevencijos įstatymą, pagal šio straipsnio 17 dalį gautą neigiamą išvadą laikyti pagrįsta priežastimi priimti sprendimą prieštarauti siūlomam įsigijimui.
+Straipsnio dalies pakeitimai:
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
 
 10. Priežiūros institucija negali nustatyti jokių išankstinių sąlygų dėl privalomos įsigyti banko kvalifikuotosios įstatinio kapitalo ir (arba) balsavimo teisių dalies dydžio ir nagrinėti siūlomo įsigijimo pagal rinkos ekonominius poreikius.
 
@@ -772,10 +842,11 @@ Straipsnio pakeitimai:
 
 16. Priežiūros institucija, konsultuodamasi pagal šio straipsnio 15 dalį, kitų atitinkamų priežiūros institucijų prašo pateikti visą įsigyjančio asmens tinkamumo ir siūlomo įsigijimo finansinio patikimumo vertinimui svarbią informaciją ir pati nedelsdama kitoms priežiūros institucijoms teikia jų prašomą atliekamam vertinimui svarbią informaciją, o visą atliekamam vertinimui esminę informaciją teikia savo iniciatyva.
 
-17. Kilus įtarimui, kad siūlomo įsigijimo metu gali būti vykdoma ar yra įvykdyta arba buvo bandyta įvykdyti pinigų plovimo ar teroristų finansavimo veikla, ar kad siūlomas įsigijimas gali padidinti to pavojų, priežiūros institucija kreipiasi į valstybės institucijas, atsakingas už pinigų plovimo ir (ar) teroristų finansavimo prevenciją, prašydama jas pateikti turimus duomenis ir išvadas. Už pinigų plovimą ir (ar) teroristų finansavimo prevenciją atsakingos valstybės institucijos, kitos valstybės ir savivaldybių institucijos, taip pat kiti asmenys priežiūros institucijos prašymu privalo nedelsdami jai pateikti turimą informaciją apie įsigyjantį asmenį, jo dalyvius, vadovus, finansinę būklę, veiklą, nustatytus įstatymų ir kitų teisės aktų pažeidimus, atliktų patikrinimų ir revizijų išvadas, kitą informaciją, kuri priežiūros institucijai reikalinga įsigyjančio asmens ir siūlomo įsigijimo vertinimui atlikti.
+17. Priežiūros institucija, atlikdama šio straipsnio 8 dalies 5 punkte nurodytą vertinimą, konsultuojasi su institucijomis, atsakingomis už kredito įstaigų priežiūrą pagal Pinigų plovimo ir teroristų finansavimo prevencijos įstatymą. Kilus įtarimui, kad siūlomo įsigijimo metu gali būti vykdomas, įvykdytas arba buvo bandytas įvykdyti pinigų plovimas ar teroristų finansavimas ar kad siūlomas įsigijimas gali padidinti to pavojų, priežiūros institucija kreipiasi į institucijas, atsakingas už kredito įstaigų priežiūrą pagal Pinigų plovimo ir teroristų finansavimo prevencijos įstatymą, prašydama jas pateikti turimus duomenis ir išvadas. Institucijos, atsakingos už kredito įstaigų priežiūrą pagal Pinigų plovimo ir teroristų finansavimo prevencijos įstatymą, kitos valstybės ir savivaldybių institucijos, taip pat kiti asmenys priežiūros institucijos prašymu privalo nedelsdami jai pateikti turimą informaciją apie įsigyjantį asmenį, jo dalyvius, vadovus, finansinę būklę, veiklą, nustatytus įstatymų ir kitų teisės aktų pažeidimus, atliktų patikrinimų ir revizijų išvadas, kitą informaciją, kuri priežiūros institucijai reikalinga įsigyjančio asmens ir siūlomo įsigijimo vertinimui atlikti. Institucijos, atsakingos už kredito įstaigų priežiūrą pagal Pinigų plovimo ir teroristų finansavimo prevencijos įstatymą, per 30 darbo dienų nuo pradinio prašymo gavimo dienos priežiūros institucijai turi pateikti išvadą dėl siūlomo įsigijimo. Priežiūros institucija sprendimą pritarti arba prieštarauti siūlomam įsigijimui priima įvertinusi gautas institucijų, atsakingų už kredito įstaigų priežiūrą pagal Pinigų plovimo ir teroristų finansavimo prevencijos įstatymą, išvadas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
 
-Pastaba: kai valstybė įsigyja banko akcijas ar jas paima visuomenės poreikiams, Bankų įstatymo 5 straipsnio 2–8 dalių, 23 straipsnio 1 dalies, 24, 25 straipsnių ir 41 straipsnio 4 ir 8 dalių nuostatos netaikomos.
-[Nr. XI-393](../../pakeitimai/2009/XI-393--banku-istatymas-ix-2085.md), 2009-07-22, Žin., 2009, Nr. 93-3985 (2009-08-04) (įstatymo 25 straipsnio taikymas)
+[Nr. XI-393](../../pakeitimai/2009/XI-393--banku-istatymas-ix-2085.md), 2009-07-22, Žin., 2009, Nr. 93-3985 (2009-08-04)
 Straipsnio pakeitimai:
 [Nr. XI-201](../../pakeitimai/2009/XI-201.md), 2009-03-19, Žin., 2009, Nr. 38-1440 (2009-04-04)
 [Nr. XI-1668](../../pakeitimai/2011/XI-1668.md), 2011-11-17, Žin., 2011, Nr. 145-6814 (2011-12-01)
@@ -886,10 +957,11 @@ BANKO VALDYMAS
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1232](../../pakeitimai/2018/XIII-1232.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09840
 
-2. Banko vadovai turi būti nepriekaištingos reputacijos (šio straipsnio 12 ir 13 dalys) ir turėti kvalifikaciją ir patirtį, leidžiančią tinkamai eiti pareigas. Banko vadovų kvalifikacija ir patirtis vertinamos atsižvelgiant į asmens išsilavinimo lygį ir pobūdį, kvalifikacijos tobulinimą, profesinės veiklos ar darbo patirties pobūdį ir trukmę bei į kitus veiksnius, kurie gali turėti įtakos asmens kvalifikacijai ir patirčiai. Banko vadovų reputacijos, kvalifikacijos ir patirties reikalavimai vertinami priežiūros institucijos teisės aktų nustatyta tvarka. Banko vadovais negali būti asmenys, nesutinkantys, kad priežiūros institucija įstatymų ir kitų teisės aktų nustatytais atvejais ir tvarka tvarkytų šiame Įstatyme numatytoms licencijoms, leidimams ir sutikimams išduoti reikalingus jų duomenis, tarp jų asmens duomenis ir informaciją apie asmens teistumą, sveikatą. Bankas, siekdamas patikrinti, ar jo vadovai yra nepriekaištingos reputacijos, turi teisę kreiptis į Įtariamųjų, kaltinamųjų ir nuteistųjų registrą ir asmens duomenų teisinę apsaugą reglamentuojančių teisės aktų nustatyta tvarka tvarkyti šių asmenų asmens duomenis, įskaitant duomenis apie asmens teistumą.
+2. Banko vadovai turi būti nepriekaištingos reputacijos, veikti sąžiningai, dorai, savarankiškai ir turėti kvalifikaciją ir patirtį, leidžiančią tinkamai eiti pareigas. Banko vadovų kvalifikacija ir patirtis vertinamos atsižvelgiant į asmens išsilavinimo lygį ir pobūdį, kvalifikacijos tobulinimą, profesinės veiklos ar darbo patirties pobūdį ir trukmę bei į kitus veiksnius, kurie gali turėti įtakos asmens kvalifikacijai ir patirčiai. Banko vadovų reputacija, kvalifikacija ir patirtis vertinami priežiūros institucijos teisės aktų nustatyta tvarka ir turi atitikti šio straipsnio 12 ir 13 dalyse, taip pat Europos bankininkystės institucijos gairėse, priimamose pagal Direktyvos 2013/36/ES 91 straipsnio 11 dalį, nustatytus kriterijus ir reikalavimus. Banko vadovais negali būti asmenys, nesutinkantys, kad priežiūros institucija įstatymų ir kitų teisės aktų nustatytais atvejais ir tvarka tvarkytų šiame Įstatyme numatytoms licencijoms, leidimams ir sutikimams išduoti reikalingus duomenis apie juos, tarp jų asmens duomenis ir informaciją apie asmens teistumą, sveikatą. Bankas, siekdamas patikrinti, ar jo vadovai yra nepriekaištingos reputacijos, turi teisę kreiptis į Įtariamųjų, kaltinamųjų ir nuteistųjų registro informacinės sistemos duomenų tvarkytoją ir asmens duomenų teisinę apsaugą reglamentuojančių teisės aktų nustatyta tvarka tvarkyti šių asmenų asmens duomenis, įskaitant duomenis apie asmens teistumą.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1232](../../pakeitimai/2018/XIII-1232.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09840
 [Nr. XIV-1695](../../pakeitimai/2022/XIV-1695.md), 2022-12-20, paskelbta TAR 2022-12-30, i. k. 2022-27552
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
 
 3. Bent vienas banko administracijos vadovas turi mokėti lietuvių kalbą.
 Straipsnio dalies pakeitimai:
@@ -927,9 +999,10 @@ Straipsnio dalies pakeitimai:
 
 9. Apie priimtą sprendimą panaikinti leidimą pranešama bankui. Priežiūros institucijai priėmus sprendimą leidimą panaikinti, bankas priežiūros institucijos reikalavimu privalo įstatymų nustatyta tvarka nedelsdamas atšaukti vadovą iš pareigų ir (ar) nutraukti su juo sudarytą sutartį.
 
-10. Bankai, užsienio banko filialai ir atstovybės užtikrina, kad jų darbuotojai, kurių funkcijos banke susijusios su finansinių paslaugų teikimu, iš sandorių kylančios rizikos vertinimu ir (ar) valdymu, banko prievolių pinigų plovimo ir teroristų finansavimo prevencijos srityje vykdymu ir (ar) kuriems jas atliekant būtina prieiga prie banko paslaptį sudarančios informacijos, yra nepriekaištingos reputacijos. Banko darbuotojas nėra nepriekaištingos reputacijos, jeigu atitinka šio straipsnio 14 dalyje nustatytas sąlygas. Bankas, siekdamas patikrinti, ar jo darbuotojai yra nepriekaištingos reputacijos, turi teisę kreiptis į Įtariamųjų, kaltinamųjų ir nuteistųjų registrą ir asmens duomenų teisinę apsaugą reglamentuojančių teisės aktų nustatyta tvarka tvarkyti šių asmenų asmens duomenis, įskaitant duomenis apie asmens teistumą. Kiti banko darbuotojams taikomi reikalavimai gali būti nustatyti priežiūros institucijos teisės aktuose.
+10. Bankai, užsienio banko filialai ir atstovybės užtikrina, kad jų darbuotojai, kurių funkcijos banke susijusios su finansinių paslaugų teikimu, iš sandorių kylančios rizikos vertinimu ir (ar) valdymu, banko prievolių pinigų plovimo ir teroristų finansavimo prevencijos srityje vykdymu ir (ar) kuriems jas atliekant būtina prieiga prie banko paslaptį sudarančios informacijos, yra nepriekaištingos reputacijos. Banko darbuotojas nėra nepriekaištingos reputacijos, jeigu atitinka šio straipsnio 14 dalyje nustatytas sąlygas. Bankas, siekdamas patikrinti, ar jo darbuotojai yra nepriekaištingos reputacijos, turi teisę kreiptis į Įtariamųjų, kaltinamųjų ir nuteistųjų registro informacinės sistemos duomenų tvarkytoją ir asmens duomenų teisinę apsaugą reglamentuojančių teisės aktų nustatyta tvarka tvarkyti šių asmenų asmens duomenis, įskaitant duomenis apie asmens teistumą. Kiti banko darbuotojams taikomi reikalavimai gali būti nustatyti priežiūros institucijos teisės aktuose.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1695](../../pakeitimai/2022/XIV-1695.md), 2022-12-20, paskelbta TAR 2022-12-30, i. k. 2022-27552
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
 
 11. Šio straipsnio nuostatos taip pat taikomos užsienio banko filialui ir atstovybei. Užsienio banko filialo ir atstovybės vadovai turi atitikti šio Įstatymo ir priežiūros institucijos teisės aktų nustatytus reikalavimus banko administracijos vadovams. Šio straipsnio 4–9 dalių nuostatos netaikomos Europos Sąjungos valstybėje narėje licencijuoto užsienio banko Lietuvos Respublikoje įsteigto filialo ir atstovybės vadovams.
 
@@ -973,13 +1046,19 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XIV-1695](../../pakeitimai/2022/XIV-1695.md), 2022-12-20, paskelbta TAR 2022-12-30, i. k. 2022-27552
 
-15. Įtariamųjų, kaltinamųjų ir nuteistųjų registro valdytojas bankui pateikia pažymą dėl Įtariamųjų, kaltinamųjų ir nuteistųjų registro duomenų apie šio straipsnio 1 ar 10 dalyje nurodytus asmenis.
+15. Įtariamųjų, kaltinamųjų ir nuteistųjų registro informacinės sistemos duomenų tvarkytojas bankui pateikia pažymą dėl Įtariamųjų, kaltinamųjų ir nuteistųjų registro informacinės sistemos duomenų apie šio straipsnio 1 ar 10 dalyje nurodytus asmenis.
 Papildyta straipsnio dalimi:
 [Nr. XIV-1695](../../pakeitimai/2022/XIV-1695.md), 2022-12-20, paskelbta TAR 2022-12-30, i. k. 2022-27552
+Straipsnio dalies pakeitimai:
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
 
 16. Į šio straipsnio 2 ir 10 dalyse nurodytų banko vadovų ir darbuotojų pareigas asmenį skiriantis ar paskyręs bankas, užsienio banko filialas ar atstovybė šio straipsnio 2 ar 10 dalyje nustatyta tvarka gautos informacijos apie asmenį negali perduoti tretiesiems asmenims, išskyrus Lietuvos Respublikos įstatymų nustatytus atvejus.
 Papildyta straipsnio dalimi:
 [Nr. XIV-1695](../../pakeitimai/2022/XIV-1695.md), 2022-12-20, paskelbta TAR 2022-12-30, i. k. 2022-27552
+
+17. Banko darbuotojams, atsakingiems už veiksmingą banko vidaus kontrolės funkcijų – rizikos valdymo, atitikties užtikrinimo ir vidaus audito – kasdienio vykdymo valdymą ir banko finansinių išteklių valdymą, finansų planavimą ir finansinę atskaitomybę (angl. key function holders), jei jie nėra valdymo organo nariai, mutatis mutandis taikomi šio straipsnio 2, 4–9, 12, 13, 15 ir 16 dalių reikalavimai ir Europos bankininkystės institucijos gairių, priimamų pagal Direktyvos 2013/36/ES 91a straipsnio 8 dalį, nuostatos.
+Papildyta straipsnio dalimi:
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
 
 Straipsnio pakeitimai:
 [Nr. XI-201](../../pakeitimai/2009/XI-201.md), 2009-03-19, Žin., 2009, Nr. 38-1440 (2009-04-04)
@@ -1131,7 +1210,9 @@ BANKO VEIKLOS RIZIKA IR JOS APRIBOJIMAS, BANKO KLIENTŲ INTERESŲ APSAUGA
 
 48 straipsnis. Bankų veiklos riziką ribojantys reikalavimai ir kapitalo rezervai
 
-1. Bankų veiklos riziką ribojantys reikalavimai nustatomi Reglamente (ES) Nr. 575/2013.
+1. Bankų veiklos riziką ribojantys reikalavimai nustatomi Reglamente (ES) Nr. 575/2013 ir kituose susijusiuose Europos Sąjungos teisės aktuose, nustatančiuose riziką ribojančius reikalavimus kredito įstaigoms.
+Straipsnio dalies pakeitimai:
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
 
 2. Bankai apskaičiuoja ir sudaro šiuos kapitalo rezervus:
 
@@ -1180,11 +1261,12 @@ Straipsnio naikinimas:
 
 52 straipsnis. Vidinio skolinimo apribojimai
 
-1. Skolinimas banko vadovams, su jais artimos giminystės, svainystės ryšiais susijusiems asmenims ir juridiniams asmenims, kurių kvalifikuotąją įstatinio kapitalo ir (arba) balsavimo teisių dalį turi banko vadovai, su jais artimos giminystės, svainystės ryšiais susiję asmenys arba kuriuose šie asmenys yra vyresnioji vadovybė ar vadovai, negali viršyti banko stebėtojų tarybos nustatytų dydžių. Tokio skolinimo sąlygas ir tvarką nustato banko stebėtojų taryba.
+1. Skolinimas banko vadovams, su jais artimos giminystės, svainystės ryšiais susijusiems, partnerystę sudariusiems fiziniams asmenims ir juridiniams asmenims, kurių kvalifikuotąją įstatinio kapitalo ir (arba) balsavimo teisių dalį turi banko vadovai, su jais artimos giminystės, svainystės ryšiais susiję, partnerystę sudarę asmenys arba kuriems šie asmenys gali daryti reikšmingą įtaką, kaip ji apibrėžta 2023 m. rugsėjo 13 d. Komisijos reglamento (ES) 2023/1803, kuriuo pagal Europos Parlamento ir Tarybos reglamentą (EB) Nr. 1606/2002 priimami tam tikri tarptautiniai apskaitos standartai, su visais pakeitimais priedo „28-asis Tarptautinis apskaitos standartas. Investicijos į asocijuotąsias įmones ir bendrąsias įmones“ 3 dalyje, arba kuriuose šie asmenys yra vyresnioji vadovybė ar vadovai, negali viršyti banko stebėtojų tarybos nustatytų dydžių. Tokio skolinimo sąlygas ir tvarką nustato banko stebėtojų taryba.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1545](../../pakeitimai/2007/X-1038--2015-05-01.md), 2015-03-19, paskelbta TAR 2015-03-31, i. k. 2015-04828
 [Nr. XIV-763](../../pakeitimai/2021/XIV-763.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26892
 [Nr. XIV-2712](../../pakeitimai/2024/XIV-2712.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11235
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
 
 2. Skolinimo sąlygos šio straipsnio 1 dalyje nurodytiems asmenims negali būti palankesnės, negu kitiems banko klientams nustatytos skolinimo sąlygos.
 
@@ -1196,9 +1278,13 @@ Straipsnio dalies pakeitimai:
 
 2) juridiniai asmenys, kurių kvalifikuotąją įstatinio kapitalo ir (arba) balsavimo teisių dalį turi bankas;
 
-3) šio straipsnio 1 dalies 1 ir 2 punktuose nurodytų juridinių asmenų vadovai ir su jais artimos giminystės, taip pat svainystės ryšiais susiję asmenys;
+3) šio straipsnio 1 dalies 1 ir 2 punktuose nurodytų juridinių asmenų vadovai ir su jais artimos giminystės, svainystės ryšiais susiję, partnerystę sudarę asmenys;
+Straipsnio punkto pakeitimai:
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
 
-4) fiziniai asmenys, artimos giminystės, taip pat svainystės ryšiais susiję su šio straipsnio 1 dalies 1 punkte nurodytais fiziniais asmenimis;
+4) fiziniai asmenys, artimos giminystės, svainystės ryšiais susiję, partnerystę sudarę su šio straipsnio 1 dalies 1 punkte nurodytais fiziniais asmenimis;
+Straipsnio punkto pakeitimai:
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
 
 5) šio straipsnio 1 dalies 1 punkte nurodytų asmenų kontroliuojamos įmonės.
 
@@ -1294,33 +1380,244 @@ Straipsnio pakeitimai:
 Straipsnio naikinimas:
 [Nr. XIII-1429](../../pakeitimai/2018/XIII-1429.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11735
 
+SEPTINTASIS1 SKIRSNIS
+reikšmingos įstatinio kapitalo ir (arba) balsavimo teisių dalies įsigijimas arba perleidimas
+
+562 straipsnis. Pranešimas apie reikšmingos įstatinio kapitalo ir (arba) balsavimo teisių dalies įsigijimą
+
+1. Asmuo – bankas, finansų kontroliuojančioji bendrovė ar mišrios veiklos finansų kontroliuojančioji įmonė, kurioms taikomas Įmonių, priklausančių finansų konglomeratui, papildomos priežiūros įstatymo 121 straipsnio 1 dalyje nustatytas reikalavimas dėl įrašymo į Finansų kontroliuojančiųjų bendrovių ir mišrios veiklos finansų kontroliuojančiųjų įmonių viešąjį sąrašą, – kuris ketina tiesiogiai arba netiesiogiai įsigyti kito finansų arba ne finansų sektoriaus subjekto reikšmingą įstatinio kapitalo ir (arba) balsavimo teisių dalį, (toliau šiame skirsnyje – ketinantis įsigyti asmuo) privalo iš anksto apie ketinamą įsigyti kito finansų arba ne finansų sektoriaus subjekto reikšmingą įstatinio kapitalo ir (arba) balsavimo teisių dalį (toliau šiame skirsnyje – ketinamas įsigijimas) raštu pranešti priežiūros institucijai.
+
+2. Įstatinio kapitalo ir (arba) balsavimo teisių dalis laikoma reikšminga, kai jos vertė yra 15 procentų arba daugiau ketinančio įsigyti asmens reikalavimus atitinkančio kapitalo.
+
+3. Ketinantis įsigyti asmuo pranešimą apie ketinamą įsigijimą, kuriame nurodomas ketinamo įsigijimo dydis, šio Įstatymo 563 straipsnio 6 dalyje nurodytus dokumentus ir (ar) duomenis, būtinus ketinamo įsigijimo vertinimui atlikti, pateikia vadovaudamasis Komisijos deleguotojo reglamento, priimamo pagal Direktyvos 2013/36/ES 27b straipsnio 7 dalies a ir c punktus, nustatyta tvarka.
+
+4. Jeigu ketinantis įsigyti asmuo yra bankas, šio straipsnio 2 dalyje nurodyta riba taikoma tiek individualiai, tiek konsoliduotai. Jeigu šio straipsnio 2 dalyje nurodyta riba viršijama tik individualiai, ketinantis įsigyti asmuo apie tai turi pranešti priežiūros institucijai, o ši įvertina ketinamą įsigijimą. Jeigu ši riba viršijama tiek individualiai, tiek konsoliduotai, ketinantis įsigyti asmuo apie tai taip pat praneša priežiūros institucijai, atsakingai už jungtinę (konsoliduotą) priežiūrą, ir ši taip pat įvertina ketinamą įsigijimą.
+
+5. Jeigu ketinantis įsigyti asmuo yra finansų kontroliuojančioji bendrovė arba mišrios veiklos finansų kontroliuojančioji įmonė ir jai taikomas Įmonių, priklausančių finansų konglomeratui, papildomos priežiūros įstatymo 121 straipsnio 1 dalyje nustatytas reikalavimas dėl įrašymo į Finansų kontroliuojančiųjų bendrovių ir mišrios veiklos finansų kontroliuojančiųjų įmonių viešąjį sąrašą, šio straipsnio 2 dalyje nurodyta riba taikoma konsoliduotai, o atliekant šio straipsnio 1 dalyje nurodytus veiksmus, priežiūros institucija yra priežiūros institucija, atsakinga už jungtinę (konsoliduotą) priežiūrą.
+
+6. Priežiūros institucija raštu patvirtina šio straipsnio 1 dalyje nurodyto pranešimo arba jau pateiktus dokumentus ir (ar) duomenis, būtinus ketinamo įsigijimo vertinimui atlikti, patikslinančių papildomų dokumentų ir (ar) duomenų, pateiktų vadovaujantis šio straipsnio 9 dalimi, gavimą nedelsdama, ne vėliau kaip per 10 darbo dienų nuo pranešimo arba papildomos informacijos gavimo dienos. Patvirtindama pranešimo gavimą, priežiūros institucija ketinantį įsigyti asmenį informuoja apie datą, kada baigiasi ketinamo įsigijimo vertinimo laikotarpis (toliau šiame skirsnyje – vertinimo laikotarpis).
+
+7. Priežiūros institucija per 60 darbo dienų nuo rašytinio patvirtinimo, kad pranešimas apie ketinamą įsigijimą gautas, ir nuo visų šio Įstatymo 563 straipsnio 6 dalyje nurodytų dokumentų ir (ar) duomenų, būtinų ketinamo įsigijimo vertinimui atlikti, gavimo dienos atlieka ketinamo įsigijimo vertinimą. Jeigu ketinamas įsigijimas susijęs su banko kvalifikuotosios įstatinio kapitalo ir (arba) balsavimo teisių dalies įsigijimu, kaip nurodyta šio Įstatymo 24 straipsnio 1 dalyje, ketinančiam įsigyti asmeniui taip pat taikomas reikalavimas pranešti apie kvalifikuotosios įstatinio kapitalo ir (arba) balsavimo teisių dalies įsigijimą ir vertinimas atliekamas šio Įstatymo 25 straipsnio nustatyta tvarka. Tokiu atveju laikotarpis, per kurį priežiūros institucija turi atlikti šio Įstatymo 25 straipsnyje nurodytą vertinimą ir šio Įstatymo 563 straipsnyje nurodytą vertinimą, baigiasi tik pasibaigus vėlesniam iš šių dviejų vertinimų laikotarpių.
+
+8. Jeigu ketinamas įsigijimas vykdomas tarp tos pačios finansinės grupės subjektų, kaip nurodyta Reglamento (ES) Nr. 575/2013 113 straipsnio 6 dalyje, arba tarp tos pačios institucinės užtikrinimo sistemos subjektų, kaip nurodyta Reglamento (ES) Nr. 575/2013 113 straipsnio 7 dalyje, nereikalaujama, kad priežiūros institucija atliktų ketinamo įsigijimo vertinimą.
+
+9. Vertinimo laikotarpiu priežiūros institucija prireikus ne vėliau kaip 50-ą vertinimo laikotarpio darbo dieną turi teisę ketinantį įsigyti asmenį raštu prašyti pateikti jau pateiktus dokumentus ir (ar) duomenis, būtinus ketinamo įsigijimo vertinimui atlikti, patikslinančius papildomus dokumentus ir (ar) duomenis. Šiame prašyme nurodoma, kokius papildomus dokumentus ir (ar) duomenis reikia pateikti ketinamo įsigijimo vertinimui užbaigti.
+
+10. Vertinimo laikotarpio trukmės skaičiavimas sustabdomas tą dieną, kurią priežiūros institucija pateikia prašymą dėl patikslinančių papildomų dokumentų ir (ar) duomenų pateikimo, ir atnaujinamas tą dieną, kurią ketinantis įsigyti asmuo pateikia arba raštu atsisako pateikti priežiūros institucijai prašomus pateikti patikslinančius papildomus dokumentus ir (ar) duomenis. Sustabdyti vertinimo laikotarpio trukmės skaičiavimą galima ne ilgiau kaip 20 darbo dienų. Po šio termino priežiūros institucija savo nuožiūra turi teisę vėl pakartotinai prašyti pateikti patikslinančius papildomus dokumentus ir (ar) duomenis ar juos patikslinti, tačiau dėl to vertinimo laikotarpio trukmės skaičiavimas negali būti stabdomas.
+
+11. Priežiūros institucija turi teisę pratęsti šio straipsnio 10 dalyje nurodytą vertinimo laikotarpio trukmės skaičiavimo sustabdymą ne ilgiau kaip iki 30 darbo dienų, jeigu tenkinamos abi šios sąlygos:
+
+1) įsigyjamas subjektas įsteigtas ne Europos Sąjungos valstybėje narėje arba jo veikla reglamentuojama ne Europos Sąjungos valstybės narės teisės;
+
+2) norint atlikti vertinimą, būtina apsikeisti informacija su institucijomis, atsakingomis už ketinančio įsigyti asmens priežiūrą pagal Pinigų plovimo ir teroristų finansavimo prevencijos įstatymą.
+
+563 straipsnis. Ketinamo įsigijimo vertinimas
+
+1. Nagrinėdama pateiktą pranešimą apie ketinamą įsigijimą ir (ar) dokumentus bei duomenis, būtinus ketinamo įsigijimo vertinimui atlikti, taip pat gautus papildomus dokumentus ir (ar) duomenis, priežiūros institucija vertina ketinančio įsigyti asmens galimybes užtikrinti patikimą ir apdairų valdymą ir ypač rizikas, kurios kyla ar gali kilti ketinančiam įsigyti asmeniui įvykdžius ketinamą įsigijimą, atsižvelgdama į šiuos kriterijus:
+
+1) ar ketinantis įsigyti asmuo, įvykdęs ketinamą įsigijimą, galės nuolat laikytis šio Įstatymo, Reglamento (ES) Nr. 575/2013, jų įgyvendinamųjų teisės aktų ir kitų susijusių Europos Sąjungos teisės aktų, nustatančių riziką ribojančius reikalavimus kredito įstaigoms, nustatytų reikalavimų;
+
+2) ar yra pagrįstų įtarimų, kad siekiant įvykdyti ketinamą įsigijimą vykdomas ar įvykdytas arba buvo bandytas įvykdyti pinigų plovimas ar teroristų finansavimas ar kad ketinamas įsigijimas gali padidinti tokios veiklos riziką.
+
+2. Šio straipsnio 1 dalyje nurodyto vertinimo metodika pagal toje dalyje nurodytus vertinimo kriterijus nustatoma Komisijos deleguotuoju reglamentu, priimamu pagal Direktyvos 2013/36/ES 27b straipsnio 7 dalies b punktą. Priežiūros institucija, vertindama šio straipsnio 1 dalies 2 punkte nurodytą kriterijų, konsultuojasi su institucijomis, atsakingomis už ketinančio įsigyti asmens priežiūrą pagal Pinigų plovimo ir teroristų finansavimo prevencijos įstatymą.
+
+3. Priežiūros institucija turi teisę prieštarauti ketinamam įsigijimui tik tuo atveju, kai pagal šio straipsnio 1 dalyje nustatytus kriterijus tam yra tinkamas pagrindas arba kai ketinančio įsigyti asmens pateikta informacija yra neišsami, nors, vadovaujantis šio Įstatymo 562 straipsnio 9 dalimi, ketinančio įsigyti asmens buvo paprašyta pateikti papildomus dokumentus ir (ar) duomenis, būtinus ketinamo įsigijimo vertinimui baigti.
+
+4. Priežiūros institucija, vertindama ketinamą įsigijimą pagal šio straipsnio 1 dalies 2 punkte nustatytą kriterijų, atsižvelgia į institucijų, atsakingų už ketinančio įsigyti asmens priežiūrą pagal Pinigų plovimo ir teroristų finansavimo prevencijos įstatymą, išvadas dėl ketinamo įsigijimo. Institucijos, atsakingos už ketinančio įsigyti asmens priežiūrą pagal Pinigų plovimo ir teroristų finansavimo prevencijos įstatymą, per 30 darbo dienų nuo pradinio prašymo gavimo dienos priežiūros institucijai turi pateikti išvadą dėl ketinamo įsigijimo. Priežiūros institucija, gavusi institucijų, atsakingų už ketinančio įsigyti asmens priežiūrą pagal Pinigų plovimo ir teroristų finansavimo prevencijos įstatymą, neigiamą išvadą, turi teisę laikyti ją pagrįsta priežastimi priimti sprendimą prieštarauti ketinamam įsigijimui.
+
+5. Priežiūros institucija pagal rinkos ekonominius poreikius negali nustatyti jokių išankstinių sąlygų dėl ketinamo įsigijimo dydžio ir negali nagrinėti šio Įstatymo 562 straipsnio 3 dalyje nurodytų dokumentų ir (ar) duomenų, būtinų ketinamo įsigijimo vertinimui atlikti.
+
+6. Priežiūros institucija, vadovaudamasi šio straipsnio 1 dalyje nustatytais kriterijais, nustato kartu su pranešimu apie ketinamą įsigijimą pateikiamų dokumentų ir (ar) duomenų, būtinų ketinamo įsigijimo vertinimui atlikti, sąrašą. Šiame sąraše nurodyti dokumentai ir duomenys turi būti proporcingi ir reikalingi ketinamam įsigijimui įvertinti.
+
+7. Priežiūros institucija, gavusi daugiau kaip vieną pranešimą apie ketinamą įsigijimą tame pačiame subjekte, visus gautus pranešimus nagrinėja tokia pat tvarka, nediskriminuodama ketinančių įsigyti asmenų.
+
+8. Kai finansų kontroliuojančioji bendrovė arba mišrios veiklos finansų kontroliuojančioji įmonė Įmonių, priklausančių finansų konglomeratui, papildomos priežiūros įstatymo 121 straipsnio 1 dalyje nustatyta tvarka kreipiasi į priežiūros instituciją dėl įrašymo į toje dalyje nurodytą Finansų kontroliuojančiųjų bendrovių ir mišrios veiklos finansų kontroliuojančiųjų įmonių viešąjį sąrašą ir tai vykdoma tuo pačiu metu kaip ketinamo įsigijimo vertinimas, priežiūros institucija koordinuoja veiksmus su priežiūros institucija, atsakinga už jungtinę (konsoliduotą) priežiūrą, ir, kai tai nėra ta pati institucija, su Europos Sąjungos valstybės narės, kurioje finansų kontroliuojančioji bendrovė arba mišrios veiklos finansų kontroliuojančioji įmonė yra įsteigta, priežiūros institucija. Tokiu atveju vertinimo laikotarpis sustabdomas, kol baigiama Įmonių, priklausančių finansų konglomeratui, papildomos priežiūros įstatymo 121 straipsnio 1 dalyje nustatyta procedūra.
+
+9. Jeigu ketinamas įsigijimas laikomas sandoriu, galinčiu daryti įtaką sisteminei rizikai, kaip nurodyta šio Įstatymo 771 straipsnyje, ketinančiam įsigyti asmeniui taip pat taikomas reikalavimas gauti priežiūros institucijos sutikimą sudaryti sandorį, galintį daryti įtaką sisteminei rizikai. Tokiu atveju laikotarpis, per kurį priežiūros institucija turi atlikti šio Įstatymo 771 straipsnyje nurodytą vertinimą ir šio Įstatymo 563 straipsnyje nurodytą vertinimą, baigiasi tik pasibaigus vėlesniam iš šių dviejų vertinimų laikotarpių.
+
+10. Jeigu priežiūros institucija priima motyvuotą sprendimą prieštarauti ketinamam įsigijimui, ji apie tai per 2 darbo dienas nuo šio sprendimo priėmimo dienos ir neviršydama vertinimo laikotarpio raštu praneša ketinančiam įsigyti asmeniui, nurodydama šio sprendimo motyvus. Priežiūros institucija ketinančio įsigyti asmens prašymu ar savo iniciatyva informaciją apie sprendimo prieštarauti ketinamam įsigijimui priėmimo motyvus turi teisę paskelbti savo interneto svetainėje.
+
+11. Jeigu priežiūros institucija per vertinimo laikotarpį raštu nepareiškia prieštaravimo ketinamam įsigijimui, laikoma, kad priežiūros institucija šiam įsigijimui pritaria.
+
+12. Priežiūros institucija turi teisę nustatyti terminą, per kurį turi būti įvykdytas ketinamas įsigijimas. Prireikus šis terminas gali būti pratęstas. Šios dalies nuostatų įgyvendinimui taikomas Komisijos deleguotasis reglamentas, priimamas pagal Direktyvos 2013/36/ES 27b straipsnio 7 dalies c punktą.
+
+13. Jeigu ketinantis įsigyti asmuo įsigijo reikšmingą įstatinio kapitalo ir (arba) balsavimo teisių dalį, nepaisydamas priežiūros institucijos sprendimo prieštarauti ketinamam įsigijimui, ta įsigyta įstatinio kapitalo ir (arba) balsavimo teisių dalis, nedarant poveikio galimam poveikio priemonių taikymui, visuotiniame akcininkų susirinkime praranda balsavimo teisę arba anuliuojami balsavimo rezultatai.
+
+564 straipsnis. Priežiūros institucijų bendradarbiavimas dėl ketinamo įsigijimo vertinimo
+
+1. Priežiūros institucija, atlikdama ketinamo įsigijimo vertinimą, konsultuojasi su institucijomis, kurios atlieka kitų atitinkamų finansų sektoriaus subjektų priežiūrą, jeigu ketinamo įsigijimo objektas yra:
+
+1) bankas, draudimo įmonė, perdraudimo įmonė, finansų maklerio įmonė, suderintųjų kolektyvinio investavimo subjektų valdymo įmonė ar alternatyviojo kolektyvinio investavimo subjekto valdymo įmonė, gavusios licenciją kitoje Europos Sąjungos valstybėje narėje arba kitame sektoriuje negu ketinantis įsigyti asmuo;
+
+2) banko, draudimo įmonės, perdraudimo įmonės, finansų maklerio įmonės, suderintųjų kolektyvinio investavimo subjektų valdymo įmonės ar alternatyviojo kolektyvinio investavimo subjekto valdymo įmonės patronuojančioji įmonė, gavusios licenciją kitoje Europos Sąjungos valstybėje narėje arba kitame sektoriuje negu ketinantis įsigyti asmuo;
+
+3) juridinis asmuo, kontroliuojantis banką, draudimo įmonę, perdraudimo įmonę, finansų maklerio įmonę, suderintųjų kolektyvinio investavimo subjektų valdymo įmonę ar alternatyviojo kolektyvinio investavimo subjekto valdymo įmonę, gavusias licenciją kitoje Europos Sąjungos valstybėje narėje arba kitame sektoriuje negu tas sektorius, kuriame numatoma įvykdyti ketinamą įsigijimą.
+
+2. Jeigu ketinantis įsigyti asmuo yra bankas, o šio Įstatymo 562 straipsnio 2 dalyje nurodyta įstatinio kapitalo ir (arba) balsavimo teisių dalies vertės riba viršijama tik individualiai, priežiūros institucija, vertinanti ketinamą įsigijimą, per 10 darbo dienų nuo ketinančio įsigyti asmens pranešimo gavimo dienos priežiūros institucijai, atsakingai už jungtinę (konsoliduotą) priežiūrą, praneša apie ketinamą įsigijimą, jeigu ketinantis įsigyti asmuo priklauso finansinei grupei, o priežiūros institucija yra kita institucija nei priežiūros institucija, atsakinga už jungtinę (konsoliduotą) priežiūrą. Priežiūros institucija ketinamo įsigijimo vertinimo išvadą taip pat perduoda priežiūros institucijai, atsakingai už jungtinę (konsoliduotą) priežiūrą.
+
+3. Jeigu ketinantis įsigyti asmuo yra finansų kontroliuojančioji bendrovė arba mišrios veiklos finansų kontroliuojančioji įmonė, kurioms taikomas Įmonių, priklausančių finansų konglomeratui, papildomos priežiūros įstatymo 121 straipsnio 1 dalyje nustatytas reikalavimas dėl įrašymo į Finansų kontroliuojančiųjų bendrovių ir mišrios veiklos finansų kontroliuojančiųjų įmonių viešąjį sąrašą, ketinamą įsigijimą vertinanti priežiūros institucija, atsakinga už jungtinę (konsoliduotą) priežiūrą, per 10 darbo dienų nuo ketinančio įsigyti asmens pranešimo gavimo dienos praneša apie jį priežiūros institucijai Europos Sąjungos valstybėje narėje, kurioje įsteigtas ketinantis įsigyti asmuo, jeigu ta priežiūros institucija yra kita institucija nei priežiūros institucija, atsakinga už jungtinę (konsoliduotą) priežiūrą. Priežiūros institucija, atsakinga už jungtinę (konsoliduotą) priežiūrą, ketinamo įsigijimo vertinimo išvadą taip pat perduoda tai priežiūros institucijai.
+
+4. Jeigu ketinantis įsigyti asmuo yra bankas, o šio Įstatymo 562 straipsnio 2 dalyje nurodyta įstatinio kapitalo ir (arba) balsavimo teisių dalies vertės riba viršijama tiek individualiai, tiek konsoliduotai, priežiūros institucija ir priežiūros institucija, atsakinga už jungtinę (konsoliduotą) priežiūrą, vertinančios ketinamą įsigijimą, siekia koordinuoti savo vertinimus, ypač kiek tai susiję su konsultavimusi su šio straipsnio 1 dalyje nurodytomis atitinkamomis institucijomis.
+
+5. Jeigu ketinamo įsigijimo vertinimą turi atlikti priežiūros institucija, atsakinga už jungtinę (konsoliduotą) priežiūrą, o ji yra kita institucija nei priežiūros institucija Europos Sąjungos valstybėje narėje, kurioje yra įsisteigęs ketinantis įsigyti asmuo, abi institucijos bendradarbiauja visapusiškai konsultuodamosi. Priežiūros institucija, atsakinga už jungtinę (konsoliduotą) priežiūrą, parengia ketinamo įsigijimo vertinimo išvadą ir perduoda ją priežiūros institucijai Europos Sąjungos valstybėje narėje, kurioje yra įsisteigęs ketinantis įsigyti asmuo. Abi institucijos turi per 2 mėnesius nuo tos vertinimo išvados gavimo dienos priimti bendrą motyvuotą sprendimą raštu. Priežiūros institucija, atsakinga už jungtinę (konsoliduotą) priežiūrą, šį sprendimą perduoda ketinančiam įsigyti asmeniui.
+
+6. Jeigu šio straipsnio 5 dalyje nurodytas bendras sprendimas per 2 mėnesius nuo ketinamo įsigijimo vertinimo išvados gavimo dienos nepriimamas, priežiūros institucija, atsakinga už jungtinę (konsoliduotą) priežiūrą, arba priežiūros institucija Europos Sąjungos valstybėje narėje, kurioje yra įsisteigęs ketinantis įsigyti asmuo, susilaiko nuo sprendimo priėmimo ir pagal Reglamento (ES) Nr. 1093/2010 19 straipsnį perduoda klausimą nagrinėti Europos bankininkystės institucijai. Gavusios Europos bankininkystės institucijos sprendimą, šio straipsnio 5 dalyje nurodytos institucijos priima bendrą sprendimą, kuris atitinka Europos bankininkystės institucijos sprendimą.
+
+7. Priežiūros institucija, gavusi prašymą arba savo iniciatyva, nedelsdama perduoda kitoms šiame straipsnyje nurodytoms priežiūros institucijoms ketinamo įsigijimo vertinimui atlikti svarbią informaciją.
+
+8. Priežiūros institucija siekia ketinamo įsigijimo vertinimą koordinuoti su kitomis šiame straipsnyje nurodytomis priežiūros institucijomis ir užtikrinti savo sprendimų nuoseklumą. Kai priežiūros institucija atsakinga už ketinamo įsigijimo vertinimą, jos sprendime nurodomos visos kitų susijusių priežiūros institucijų pateiktos nuomonės ar nurodytos išlygos.
+
+565 straipsnis. Pranešimas apie reikšmingos įstatinio kapitalo ir (arba) balsavimo teisių dalies perleidimą
+
+Bankas, finansų kontroliuojančioji bendrovė ar mišrios veiklos finansų kontroliuojančioji įmonė, kurioms taikomas Įmonių, priklausančių finansų konglomeratui, papildomos priežiūros įstatymo 121 straipsnio 1 dalyje nustatytas reikalavimas dėl įrašymo į Finansų kontroliuojančiųjų bendrovių ir mišrios veiklos finansų kontroliuojančiųjų įmonių viešąjį sąrašą, ketinantys tiesiogiai arba netiesiogiai perleisti reikšmingą įstatinio kapitalo ir (arba) balsavimo teisių dalį, kaip ji apibrėžiama pagal šio Įstatymo 562 straipsnio 2 dalį, privalo apie tai raštu iš anksto pranešti priežiūros institucijai ir nurodyti ketinamos perleisti reikšmingos įstatinio kapitalo ir (arba) balsavimo teisių dalies dydį.
+
+Papildyta skirsniu:
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
+
+SEPTINTASIS2 SKIRSNIS
+REIKŠMINGAS TURTO IR (ARBA) ĮSIPAREIGOJIMŲ PERLEIDIMAS
+
+566 straipsnis. Pranešimas apie reikšmingą turto ir (arba) įsipareigojimų perleidimą
+
+1. Bankas, finansų kontroliuojančioji bendrovė ar mišrios veiklos finansų kontroliuojančioji įmonė, kurioms taikomas Įmonių, priklausančių finansų konglomeratui, papildomos priežiūros įstatymo 121 straipsnio 1 dalyje nustatytas reikalavimas dėl įrašymo į Finansų kontroliuojančiųjų bendrovių ir mišrios veiklos finansų kontroliuojančiųjų įmonių viešąjį sąrašą, turi pareigą iš anksto priežiūros institucijai raštu pranešti apie reikšmingą turto ir (arba) įsipareigojimų perleidimą, kurį jie ketina atlikti sudarydami pardavimo arba bet kokį kitą sandorį (toliau šiame skirsnyje – sandoris). Pareiga pranešti taip pat taikoma atskirai kiekvienam šioje dalyje nurodytam subjektui, kai sandoris sudaromas tos pačios finansinės grupės viduje. Pareiga pranešti taikoma atskirai kiekvienam šioje dalyje nurodytam subjektui, dalyvaujančiam tame pačiame sandoryje. Priežiūros institucija nedelsdama, ne vėliau kaip per 10 darbo dienų nuo pranešimo gavimo dienos raštu patvirtina pranešimo gavimą.
+
+2. Sandoris laikomas reikšmingu, jeigu sandorio vertė lygi bent 10 procentų subjekto, nurodyto šio straipsnio 1 dalyje, viso turto arba įsipareigojimų vertės. Jeigu sandoris vykdomas tarp tos pačios finansinės grupės subjektų, nurodytų šio straipsnio 1 dalyje, jis laikomas reikšmingu, jeigu sandorio vertė lygi bent 15 procentų subjekto, nurodyto šio straipsnio 1 dalyje, viso turto arba įsipareigojimų vertės.
+
+3. Patronuojančiajai finansų kontroliuojančiajai bendrovei ir patronuojančiajai mišrios veiklos finansų kontroliuojančiajai įmonei sandorio vertės procentinė dalis taikoma konsoliduotai.
+
+4. Apskaičiuojant šio straipsnio 2 dalyje nurodytą procentinį dydį neatsižvelgiama į:
+
+1) neveiksnių pozicijų perleidimą;
+
+2) turto, skirto įtraukti į užtikrinamojo turto grupę, kaip ji apibrėžta Lietuvos Respublikos pakeitimo vertybiniais popieriais ir padengtųjų obligacijų įstatymo 3 straipsnio 19 dalyje, perleidimą;
+
+3) turto, kuris turi būti pakeistas vertybiniais popieriais, perleidimą;
+
+4) turto ir (arba) įsipareigojimų perleidimą, kai jis atliekamas taikant pertvarkymo priemones, įgaliojimus ir mechanizmus, numatytus pagal Finansinio tvarumo įstatymą.
+
+Papildyta skirsniu:
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
+
+SEPTINTASIS3 SKIRSNIS
+ĮMONIŲ JUNGIMAS IR SKAIDYMAS
+
+567 straipsnis. Taikymo sritis
+
+1. Šiame skirsnyje nustatytos pareigos netaikomos pagal įstaigų gaivinimo ir pertvarkymo režimą reglamentuojančius teisės aktus vykdant įmonių jungimą ar skaidymą ir nedaro poveikio 2004 m. sausio 20 d. Tarybos reglamento (EB) Nr. 139/2004 dėl koncentracijų tarp įmonių kontrolės ir Lietuvos Respublikos informuotiesiems investuotojams skirtų kolektyvinio investavimo subjektų įstatymo taikymui.
+
+2. Šio skirsnio nuostatos taikomos, kai bankas, finansų kontroliuojančioji bendrovė ar mišrios veiklos finansų kontroliuojančioji įmonė, kurioms taikomas Įmonių, priklausančių finansų konglomeratui, papildomos priežiūros įstatymo 121 straipsnio 1 dalyje nustatytas reikalavimas dėl įrašymo į Finansų kontroliuojančiųjų bendrovių ir mišrios veiklos finansų kontroliuojančiųjų įmonių viešąjį sąrašą, reorganizuojami jungimo būdu (toliau šiame skirsnyje – jungimas), kuris numato bet kurį iš šių veiksmų:
+
+1) viena ar daugiau įmonių, pasibaigiančių be likvidavimo procedūros, visą savo turtą ir įsipareigojimus arba jų dalį perduoda kitai veikiančiai įmonei – įsigyjančiajai įmonei – mainais už jų dalyviams išleistus vertybinius popierius ar akcijas, sudarančius tos įsigyjančiosios įmonės kapitalą, ir, kai taikytina, piniginę išmoką, neviršijančią 10 procentų tų vertybinių popierių ar akcijų nominaliosios vertės arba, jeigu nominaliosios vertės nėra, – jų finansinėse ataskaitose nurodytos vertės;
+
+2) viena ar daugiau įmonių, pasibaigiančių be likvidavimo procedūros, visą savo turtą ir įsipareigojimus arba jų dalį perduoda kitai veikiančiai įmonei – įsigyjančiajai įmonei, kuri neišleidžia naujų akcijų, jeigu visos jungiamų įmonių akcijos tiesiogiai ar netiesiogiai priklauso vienam asmeniui arba jungiamų įmonių dalyviai turi vertybinių popierių ir akcijų tokiu pat santykiu visose jungiamose įmonėse;
+
+3) dvi ar daugiau įmonių, pasibaigiančių be likvidavimo procedūros, visą savo turtą ir įsipareigojimus arba jų dalį perduoda naujai savo sukurtai įmonei mainais už jų dalyviams išleistus vertybinius popierius ar akcijas, sudarančius tos naujos įmonės kapitalą, ir, kai taikytina, piniginę išmoką, neviršijančią 10 procentų tų vertybinių popierių ar akcijų nominaliosios vertės arba, jeigu nominaliosios vertės nėra, – jų finansinėse ataskaitose nurodytos vertės;
+
+4) įmonė, pasibaigianti be likvidavimo procedūros, visą savo turtą ir įsipareigojimus arba jų dalį perduoda įmonei, kuri turi visus vertybinius popierius ar akcijas, sudarančius jos kapitalą.
+
+3. Šio skirsnio nuostatos taip pat taikomos, kai bankas, finansų kontroliuojančioji bendrovė ar mišrios veiklos finansų kontroliuojančioji įmonė, kurioms taikomas Įmonių, priklausančių finansų konglomeratui, papildomos priežiūros įstatymo 121 straipsnio 1 dalyje nustatytas reikalavimas dėl įrašymo į Finansų kontroliuojančiųjų bendrovių ir mišrios veiklos finansų kontroliuojančiųjų įmonių viešąjį sąrašą, reorganizuojami skaidymo būdu (toliau šiame skirsnyje – skaidymas), kuris numato bet kurį iš šių veiksmų:
+
+1) skaidoma įmonė, pasibaigianti be likvidavimo procedūros, visą savo turtą ir įsipareigojimus perduoda daugiau kaip vienai įmonei mainais už įsigyjančiųjų įmonių vertybinių popierių ir akcijų paskirstymą skaidomos įmonės dalyviams ir, kai taikytina, piniginę išmoką, neviršijančią 10 procentų tų vertybinių popierių ar akcijų nominaliosios vertės arba, jeigu nominaliosios vertės nėra, – jų finansinėse ataskaitose nurodytos vertės;
+
+2) skaidoma įmonė, pasibaigianti be likvidavimo procedūros, visą savo turtą ir įsipareigojimus perduoda daugiau kaip vienai naujai įsteigtai įmonei mainais už įsigyjančiųjų įmonių vertybinių popierių ar akcijų paskirstymą skaidomos įmonės dalyviams ir, kai taikytina, piniginę išmoką, neviršijančią 10 procentų tų vertybinių popierių ar akcijų nominaliosios vertės arba, jeigu nominaliosios vertės nėra, – jų finansinėse ataskaitose nurodytos vertės;
+
+3) atliekamas šios dalies 1 ir 2 punktuose nurodytų veiksmų derinys;
+
+4) skaidoma įmonė dalį savo turto ir (arba) įsipareigojimų perduoda vienai ar daugiau įsigyjančiųjų įmonių mainais už skaidomos įmonės dalyviams išleidžiamus įsigyjančiųjų įmonių, skaidomos įmonės arba ir įsigyjančiųjų įmonių, ir skaidomos įmonės vertybinius popierius ar akcijas ir, kai taikytina, piniginę išmoką, neviršijančią 10 procentų tų vertybinių popierių ar akcijų nominaliosios vertės, arba, jei nominaliosios vertės nėra, – jų finansinėse ataskaitose nurodytos vertės;
+
+5) skaidoma įmonė dalį savo turto ir (arba) įsipareigojimų perduoda vienai ar daugiau įsigyjančiųjų įmonių mainais už skaidomai įmonei išleidžiamus įsigyjančiųjų įmonių vertybinius popierius ar akcijas.
+
+568 straipsnis. Pranešimas apie jungimą ar skaidymą ir jungimo ar skaidymo vertinimas
+
+1. Jungimą ar skaidymą vykdantys bankas, finansų kontroliuojančioji bendrovė ar mišrios veiklos finansų kontroliuojančioji įmonė, kurioms taikomas Įmonių, priklausančių finansų konglomeratui, papildomos priežiūros įstatymo 121 straipsnio 1 dalyje nustatytas reikalavimas dėl įrašymo į Finansų kontroliuojančiųjų bendrovių ir mišrios veiklos finansų kontroliuojančiųjų įmonių viešąjį sąrašą, vadovaudamiesi Komisijos deleguotojo reglamento, priimamo pagal Direktyvos 2013/36/ES 27b straipsnio 7 dalies c punktą, nustatyta tvarka, privalo apie tai pranešti priežiūros institucijai, kuri bus atsakinga už subjektų, įsteigtų įvykdžius tokį jungimą ar skaidymą, priežiūrą, patvirtinę reorganizavimo sąlygų projektą ir prieš užbaigdami jungimą ar skaidymą.
+
+2. Šio straipsnio 1 dalyje nurodyti subjektai kartu su pranešimu apie jungimą ar skaidymą priežiūros institucijai, nurodytai šio straipsnio 1 dalyje, pateikia jungimo ar skaidymo vertinimui atlikti būtinus dokumentus ir (ar) duomenis, kurių sąrašą nustato ir paskelbia ši priežiūros institucija, vadovaudamasi Komisijos deleguotojo reglamento, priimamo pagal Direktyvos 2013/36/ES 27b straipsnio 7 dalies a punktą, nustatyta tvarka. Šiame sąraše reikalaujami pateikti dokumentai ir (ar) duomenys turi būti proporcingi ir reikalingi jungimo ar skaidymo vertinimui atlikti.
+
+3. Jeigu ketinama atlikti šio straipsnio 1 dalyje nurodytų subjektų skaidymą, priežiūros institucija, kuriai turi būti pranešama apie skaidymą ir kuri yra atsakinga už skaidymo vertinimą, yra priežiūros institucija, atsakinga už šio straipsnio 1 dalyje nurodytų skaidymą atliekančių subjektų priežiūrą.
+
+4. Jeigu ketinama atlikti jungimą, kuriame dalyvauja tik tos pačios finansinės grupės subjektai, nurodyti šio straipsnio 1 dalyje, įskaitant kredito įstaigų grupę, kurią nuolat kontroliuoja centrinė įstaiga, kaip ji apibrėžta Reglamento (ES) Nr. 575/2013 10 straipsnio 1 dalyje, ir kuri prižiūrima kaip finansinė grupė, priežiūros institucija turi teisę neatlikti šio Įstatymo 569 straipsnyje numatyto vertinimo.
+
+5. Vertinimas pagal šio Įstatymo 569 straipsnį neatliekamas, kai jungimui ar skaidymui atlikti reikia gauti licenciją pagal šio Įstatymo 9 straipsnį arba reikalingas įrašymas į Finansų kontroliuojančiųjų bendrovių ir mišrios veiklos finansų kontroliuojančiųjų įmonių viešąjį sąrašą, nurodytą Įmonių, priklausančių finansų konglomeratui, papildomos priežiūros įstatymo 121 straipsnio 1 dalyje.
+
+6. Priežiūros institucija raštu patvirtina šio straipsnio 1 dalyje nurodyto pranešimo arba jau pateiktų dokumentų ir (ar) duomenų, būtinų jungimo ar skaidymo vertinimui atlikti, patikslinančių papildomų dokumentų ir (ar) duomenų, pateiktų vadovaujantis šio straipsnio 7 dalimi, gavimą nedelsdama, ne vėliau kaip per 10 darbo dienų nuo pranešimo arba papildomos informacijos gavimo dienos. Patvirtindama pranešimo gavimą, priežiūros institucija šio straipsnio 1 dalyje nurodytus subjektus informuoja apie datą, kada baigiasi vertinimo laikotarpis. Priežiūros institucija vertinimą atlieka per 60 darbo dienų nuo rašytinio patvirtinimo, kad pranešimas yra gautas, ir visų šio straipsnio 2 dalyje nurodytų dokumentų ir (ar) duomenų, būtinų jungimo ar skaidymo vertinimui atlikti, gavimo dienos.
+
+7. Priežiūros institucija turi teisę raštu prašyti pateikti jau pateiktus dokumentus ir (ar) duomenis, būtinus jungimo ar skaidymo vertinimui atlikti, patikslinančius papildomus dokumentus ir (ar) duomenis. Šiame prašyme nurodoma, kokių papildomų dokumentų ir (ar) duomenų reikia jungimo ar skaidymo vertinimui baigti. Priežiūros institucija jau pateiktus dokumentus ir (ar) duomenis, reikalingus jungimo ar skaidymo vertinimui baigti, patikslinančius papildomus dokumentus ir (ar) duomenis turi teisę raštu prašyti pateikti ne vėliau kaip 50-ą vertinimo laikotarpio darbo dieną.
+
+8. Vertinimo laikotarpio trukmės skaičiavimas sustabdomas tą dieną, kurią priežiūros institucija pateikia prašymą dėl patikslinančių papildomų dokumentų ir (ar) duomenų pateikimo, ir atnaujinamas tą dieną, kurią šio straipsnio 1 dalyje nurodyti subjektai pateikia arba raštu atsisako pateikti priežiūros institucijai prašomus pateikti patikslinančius papildomus dokumentus ir (ar) duomenis. Sustabdyti vertinimo laikotarpio trukmės skaičiavimą galima ne ilgiau kaip 20 darbo dienų. Po šio termino priežiūros institucija savo nuožiūra turi teisę vėl pakartotinai prašyti pateikti patikslinančius papildomus dokumentus ir (ar) duomenis ar juos patikslinti, tačiau dėl to vertinimo laikotarpio trukmės skaičiavimas negali būti stabdomas.
+
+9. Priežiūros institucija gali pratęsti šio straipsnio 8 dalyje nurodytą vertinimo laikotarpio trukmės skaičiavimo sustabdymą ne ilgiau kaip iki 30 darbo dienų, jeigu:
+
+1) bent vienas iš šio straipsnio 1 dalyje nurodytų subjektų yra įsisteigęs ne Europos Sąjungos valstybėje narėje arba jo veikla reglamentuojama ne Europos Sąjungos valstybės narės teisės aktais arba
+
+2) norint atlikti vertinimą, būtina apsikeisti informacija su institucijomis, atsakingomis už šio straipsnio 1 dalyje nurodytų subjektų priežiūrą pagal Pinigų plovimo ir teroristų finansavimo prevencijos įstatymą.
+
+10. Jeigu jungimas ar skaidymas laikomas sandoriu, galinčiu daryti įtaką sisteminei rizikai, kaip nurodyta šio Įstatymo 771 straipsnyje, šio straipsnio 1 dalyje nurodytiems subjektams taip pat taikomas reikalavimas gauti priežiūros institucijos sutikimą sudaryti sandorį, galintį daryti įtaką sisteminei rizikai. Tokiu atveju laikotarpis, per kurį priežiūros institucija turi atlikti šio Įstatymo 771 straipsnyje nurodytą vertinimą ir šio Įstatymo 569 straipsnyje nurodytą vertinimą, baigiasi tik pasibaigus vėlesniam iš šių dviejų vertinimų laikotarpių.
+
+11. Priežiūros institucija per 2 darbo dienas nuo vertinimo pabaigos dienos apie tai raštu informuoja šio straipsnio 1 dalyje nurodytus subjektus, pateikdama sprendimą pritarti arba motyvuotai prieštarauti jungimui ar skaidymui. Jungimas ar skaidymas negali būti baigiamas anksčiau, negu priežiūros institucija priima sprendimą pritarti jungimui ar skaidymui. Šio straipsnio 1 dalyje nurodyti subjektai perduoda priežiūros institucijos sprendimą pritarti arba prieštarauti jungimui ar skaidymui institucijoms, kurios atsakingos už jungimo ar skaidymo tikrinimą. Priežiūros institucija šio straipsnio 1 dalyje nurodytų subjektų prašymu ar savo iniciatyva informaciją apie sprendimo prieštarauti jungimui ar skaidymui priėmimo motyvus turi teisę paskelbti savo interneto svetainėje.
+
+12. Jeigu atliekant jungimą ar skaidymą dalyvauja tik tos pačios finansinės grupės subjektai, nurodyti šio straipsnio 1 dalyje, o priežiūros institucija per šio straipsnio 11 dalyje nustatytą terminą raštu nepateikia motyvuoto sprendimo prieštarauti jungimui ar skaidymui, laikoma, kad priežiūros institucija pritaria jungimui ar skaidymui.
+
+13. Priežiūros institucija sprendime pritarti jungimui ar skaidymui turi teisę nustatyti terminą, per kurį turi būti atliktas jungimas ar skaidymas. Įgyvendinant šios dalies nuostatas, taikomas Komisijos deleguotasis reglamentas, priimamas pagal Direktyvos 2013/36/ES 27b straipsnio 7 dalies c punktą.
+
+569 straipsnis. Pranešimo apie jungimą ar skaidymą vertinimo kriterijai
+
+1. Priežiūros institucija, nagrinėdama pateiktą pranešimą apie jungimą ar skaidymą ir atlikdama jungimo ar skaidymo vertinimą, vertina šio Įstatymo 568 straipsnio 1 dalyje nurodytų subjektų galimybes užtikrinti riziką ribojančios padėties patikimumą, baigus jungimą ar skaidymą, ir ypač rizikas, kurios, atliekant jungimą ar skaidymą, kyla ar gali kilti šiems subjektams, taip pat kurios gali kilti atlikus jungimą ar skaidymą įsteigtam subjektui, atsižvelgdama į šiuos kriterijus:
+
+1) atliekant jungimą ar skaidymą dalyvaujančių subjektų, nurodytų šio Įstatymo 568 straipsnio 1 dalyje, reputaciją;
+
+2) atliekant jungimą ar skaidymą dalyvaujančių subjektų, nurodytų šio Įstatymo 568 straipsnio 1 dalyje, finansinį patikimumą, ypač atsižvelgiant į veiklos, kurią vykdo ir numato vykdyti atlikus jungimą ar skaidymą įsteigtas subjektas, rūšį;
+
+3) ar atlikus jungimą ar skaidymą įsteigtas subjektas galės nuolat laikytis šio Įstatymo, Reglamento (ES) Nr. 575/2013, jų įgyvendinamųjų teisės aktų ir kitų susijusių Europos Sąjungos teisės aktų, nustatančių riziką ribojančius reikalavimus kredito įstaigoms, nustatytų reikalavimų ir, kai taikytina, kitų teisės aktų, ypač reglamentuojančių finansų konglomeratų ir elektroninių pinigų įstaigų veiklą, nustatytų reikalavimų;
+
+4) ar jungimo ar skaidymo įgyvendinimo planas yra realistiškas ir patikimas riziką ribojančiu požiūriu;
+
+5) ar yra pagrįstų įtarimų, kad siekiant atlikti jungimą ar skaidymą vykdomas, įvykdytas arba buvo bandytas įvykdyti pinigų plovimas ar teroristų finansavimas arba kad jungimas ar skaidymas gali padidinti tokios veiklos riziką.
+
+2. Priežiūros institucija stebi jungimo ar skaidymo įgyvendinimo planą, kol jungimas ar skaidymas baigiami.
+
+3. Šio straipsnio 1 dalyje nurodyto jungimo ar skaidymo vertinimo metodika pagal toje dalyje nurodytus vertinimo kriterijus nustatoma Komisijos deleguotuoju reglamentu, priimamu pagal Direktyvos 2013/36/ES 27b straipsnio 7 dalies b punktą. Priežiūros institucija, siekdama įvertinti šio straipsnio 1 dalies 5 punkte nurodytą kriterijų, konsultuojasi su institucijomis, atsakingomis už šio Įstatymo 568 straipsnio 1 dalyje nurodytų subjektų priežiūrą pinigų plovimo ar teroristų finansavimo prevencijos srityje.
+
+4. Priežiūros institucija turi teisę prieštarauti jungimui ar skaidymui tik tuo atveju, kai pagal šio straipsnio 1 dalyje nurodytus kriterijus nustatoma, kad tam yra tinkamas pagrindas, arba kai šio Įstatymo 568 straipsnio 1 dalyje nurodytų subjektų pateikta informacija yra neišsami, nepaisant prašymo, pateikto pagal šio Įstatymo 568 straipsnio 7 dalį.
+
+5. Vertindama jungimą ar skaidymą pagal šio straipsnio 1 dalies 5 punkte nurodytą kriterijų, priežiūros institucija atsižvelgia į per 30 darbo dienų nuo pirminio prašymo pateikimo dienos savo gautą neigiamą institucijos, atsakingos už šio Įstatymo 568 straipsnio 1 dalyje nurodytų subjektų priežiūrą pinigų plovimo ar teroristų finansavimo prevencijos srityje, nuomonę. Tokia nuomonė gali būti pagrįsta priežastis priimti motyvuotą sprendimą prieštarauti jungimui ar skaidymui.
+
+6. Priežiūros institucija negali nagrinėti šio straipsnio 1 dalyje nurodytų dokumentų ir duomenų, reikalingų jungimo ar skaidymo vertinimui atlikti, pagal rinkos ekonominius poreikius.
+
+5610 straipsnis. Priežiūros institucijų bendradarbiavimas
+
+1. Priežiūros institucija, atlikdama jungimo ar skaidymo vertinimą, konsultuojasi su institucijomis, kurios atlieka kitų atitinkamų finansų sektoriaus subjektų priežiūrą, jeigu atliekant jungimą ar skaidymą, be šio Įstatymo 568 straipsnio 1 dalyje nurodytų subjektų, dalyvauja šie subjektai:
+
+1) bankas, draudimo įmonė, perdraudimo įmonė, finansų maklerio įmonė, suderintųjų kolektyvinio investavimo subjektų valdymo įmonė ar alternatyviojo kolektyvinio investavimo subjekto valdymo įmonė, gavusios licenciją kitoje Europos Sąjungos valstybėje narėje arba kitame sektoriuje negu tas sektorius, kuriame atliekamas jungimas ar skaidymas;
+
+2) banko, draudimo įmonės, perdraudimo įmonės, finansų maklerio įmonės, suderintųjų kolektyvinio investavimo subjektų valdymo įmonės ar alternatyviojo kolektyvinio investavimo subjekto valdymo įmonės patronuojančioji įmonė, gavusi licenciją kitoje Europos Sąjungos valstybėje narėje arba kitame sektoriuje negu tas sektorius, kuriame atliekamas jungimas ar skaidymas;
+
+3) juridinis asmuo, kontroliuojantis banką, draudimo įmonę, perdraudimo įmonę, finansų maklerio įmonę, suderintųjų kolektyvinio investavimo subjektų valdymo įmonę ar alternatyviojo kolektyvinio investavimo subjekto valdymo įmonę, gavusias licenciją kitoje Europos Sąjungos valstybėje narėje arba kitame sektoriuje negu tas sektorius, kuriame atliekamas jungimas ar skaidymas.
+
+2. Priežiūros institucija savo iniciatyva ar vienos iš šio straipsnio 1 dalyje nurodytų institucijų prašymu nedelsdama teikia visą svarbią informaciją, reikalingą jungimo ar skaidymo vertinimui atlikti, kitoms šio straipsnio 1 dalyje nurodytoms institucijoms. Priežiūros institucijos sprendime nurodomos visų šio straipsnio 1 dalyje nurodytų institucijų, prižiūrinčių vieną ar daugiau šio straipsnio 1 dalyje nurodytų subjektų, pateiktos nuomonės ar nurodytos išlygos. Priežiūros institucija siekia koordinuoti savo vertinimą su kitomis šio straipsnio 1 dalyje nurodytomis institucijomis ir užtikrinti sprendimų nuoseklumą.
+
+Papildyta skirsniu:
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
+
 AŠTUNTASIS SKIRSNIS
 FINANSINIŲ GRUPIŲ JUNGTINĖ (KONSOLIDUOTA) PRIEŽIŪRA
 
 57 straipsnis. Jungtinės (konsoliduotos) priežiūros objektas
 
-1. Jungtinė (konsoliduota) priežiūra taikoma finansinei grupei, kurią sudaro globojantis (patronuojantis) bankas ar globojanti (patronuojanti) finansų kontroliuojančioji (holdingo) bendrovė (toliau šiame skirsnyje – globojanti grupės įstaiga) ir finansų įstaigos, kurias kontroliuoja globojanti grupės įstaiga arba kuriose globojanti grupės įstaiga dalyvauja valdant kapitalą.
+1. Jungtinė (konsoliduota) priežiūra taikoma finansinei grupei, kurią sudaro globojantis (patronuojantis) bankas ar globojanti (patronuojanti) finansų kontroliuojančioji bendrovė (toliau šiame skirsnyje – globojanti grupės įstaiga) ir finansų įstaigos, kurias kontroliuoja globojanti grupės įstaiga arba kuriose globojanti grupės įstaiga dalyvauja valdant kapitalą.
 
-2. Priežiūros institucijos teisės aktai nustato detalią jungtinės (konsoliduotos) priežiūros tvarką ir sąlygas, mišrios veiklos finansų kontroliuojančiosios įmonės, kaip ji apibrėžta Įmonių, priklausančių finansų konglomeratui, papildomos priežiūros įstatyme, įtraukimo į jungtinę (konsoliduotą) priežiūrą atvejus, taip pat atvejus, kada finansinei grupei priklausančioms finansų įstaigoms jungtinė (konsoliduota) priežiūra netaikoma, ir atvejus, kada į finansinės grupės jungtinę (konsoliduotą) priežiūrą įtraukiamos ir finansinei grupei nepriklausančios įmonės.
-Straipsnio dalies pakeitimai:
-[Nr. XII-1545](../../pakeitimai/2007/X-1038--2015-05-01.md), 2015-03-19, paskelbta TAR 2015-03-31, i. k. 2015-04828
-[Nr. XIV-763](../../pakeitimai/2021/XIV-763.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26892
+2. Priežiūros institucijos teisės aktai nustato detalią jungtinės (konsoliduotos) priežiūros tvarką ir sąlygas, mišrios veiklos finansų kontroliuojančiosios įmonės įtraukimo į jungtinę (konsoliduotą) priežiūrą atvejus, taip pat atvejus, kada finansinei grupei priklausančioms finansų įstaigoms jungtinė (konsoliduota) priežiūra netaikoma, ir atvejus, kada į finansinės grupės jungtinę (konsoliduotą) priežiūrą įtraukiamos ir finansinei grupei nepriklausančios įmonės.
 
 Straipsnio pakeitimai:
-[Nr. X-1038](../../pakeitimai/2007/X-1038.md), 2007-01-18, Žin., 2007, Nr. 12-499 (2007-01-30)
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
 
-58 straipsnis. Konsoliduotųjų finansinių ataskaitų rinkinių sudarymas priežiūros
-tikslais
+58 straipsnis. Konsoliduotųjų finansinių ataskaitų rinkinių sudarymas priežiūros tikslais
 
-1. Bankas, kuris yra globojanti grupės įstaiga, ar finansinei grupei priklausantis bankas (jei globojanti grupės įstaiga yra finansų kontroliuojančioji (holdingo) bendrovė arba mišrios veiklos finansų kontroliuojančioji įmonė, kurios neįrašytos į Įmonių, priklausančių finansų konglomeratui, viešąjį sąrašą pagal Įmonių, priklausančių finansų konglomeratui, papildomos priežiūros įstatymo 121 straipsnio 5 dalį) privalo parengti ir priežiūros institucijai pateikti visos finansinės grupės konsoliduotąsias finansines ir priežiūrai skirtas ataskaitas. Šios ataskaitos turi būti pateikiamos kas ketvirtį priežiūros institucijos nustatytais terminais.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-2712](../../pakeitimai/2024/XIV-2712.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11235
+1. Bankas, kuris yra globojanti grupės įstaiga, ar finansinei grupei priklausantis bankas (jei globojanti grupės įstaiga yra finansų kontroliuojančioji bendrovė arba mišrios veiklos finansų kontroliuojančioji įmonė, kurioms netaikomas įrašymo į Finansų kontroliuojančiųjų bendrovių ir mišrios veiklos finansų kontroliuojančiųjų įmonių viešąjį sąrašą reikalavimas pagal Įmonių, priklausančių finansų konglomeratui, papildomos priežiūros įstatymo 121 straipsnio 8 dalį) privalo parengti ir priežiūros institucijai pateikti visos finansinės grupės konsoliduotąsias finansines ir priežiūrai skirtas ataskaitas, vadovaudamasis 2024 m. lapkričio 29 d. Komisijos įgyvendinimo reglamentu (ES) 2024/3117, kuriuo nustatomi Europos Parlamento ir Tarybos reglamento (ES) Nr. 575/2013 taikymo įstaigų priežiūros ataskaitų teikimo srityje techniniai įgyvendinimo standartai ir panaikinamas Komisijos įgyvendinimo reglamentas (ES) 2021/451. Šios ataskaitos turi būti pateikiamos kas ketvirtį priežiūros institucijos nustatytais terminais.
 
-2. Įmonės, kurioms taikoma jungtinė (konsoliduota) priežiūra, mišrią veiklą vykdančios kontroliuojančiosios (holdingo) bendrovės ir jos kontroliuojamos įmonės, taip pat globojančios grupės įstaigos kontroliuojamos įmonės, kurioms netaikoma jungtinė (konsoliduota) priežiūra, privalo pateikti šio straipsnio 1 dalyje nurodytam bankui ataskaitas, duomenis ir informaciją, būtiną sudarant konsoliduotųjų finansinių ataskaitų rinkinius ir atliekant jungtinę (konsoliduotą) priežiūrą.
+2. Įmonės, kurioms taikoma jungtinė (konsoliduota) priežiūra, mišrią veiklą vykdančios kontroliuojančiosios bendrovės ir jos kontroliuojamos įmonės, taip pat globojančios grupės įstaigos kontroliuojamos įmonės, kurioms netaikoma jungtinė (konsoliduota) priežiūra, privalo pateikti šio straipsnio 1 dalyje nurodytam bankui ataskaitas, duomenis ir informaciją, būtiną sudarant konsoliduotųjų finansinių ataskaitų rinkinius ir atliekant jungtinę (konsoliduotą) priežiūrą.
 
 Straipsnio pakeitimai:
-[Nr. X-1038](../../pakeitimai/2007/X-1038.md), 2007-01-18, Žin., 2007, Nr. 12-499 (2007-01-30)
-[Nr. XI-1337](../../pakeitimai/2011/XI-1337.md), 2011-04-21, Žin., 2011, Nr. 52-2512 (2011-05-03)
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
 
 59 straipsnis. Jungtinė (konsoliduota) priežiūra
 
@@ -1334,7 +1631,9 @@ Straipsnio pakeitimai:
 
 5. Jeigu finansinei grupei priklauso daugiau negu vienas Europos Sąjungos valstybėse narėse licencijuotas bankas, jungtinės (konsoliduotos) priežiūros institucija yra ta Europos Sąjungos valstybės narės priežiūros institucija, kuri individualiai prižiūri vieną arba daugiau finansinės grupės bankų, kurių bendras balansas yra didesnis už bankų, kuriuos individualiai prižiūri kita priežiūros institucija, bendrą balansą.
 
-6. Finansinės grupės jungtinę (konsoliduotą) priežiūrą atliekanti priežiūros institucija jungtinės (konsoliduotos) priežiūros tikslu gali iš asmenų, nurodytų šio Įstatymo 58 straipsnio 2 dalyje, kreipdamasi tiesiogiai ar per prižiūrimą banką, reikalauti priežiūros institucijai reikalingų ataskaitų, duomenų arba informacijos, o šie privalo juos pateikti. Priežiūros institucijos reikalavimu pateikiamos finansinės ataskaitos privalo būti patvirtintos auditoriaus. Tokią pačią teisę gauti informaciją priežiūros institucija turi ir tuo atveju, jeigu ji pati neatlieka finansinės grupės jungtinės (konsoliduotos) priežiūros, tačiau informacijos prašo finansinės grupės jungtinę (konsoliduotą) priežiūrą atliekanti kitos Europos Sąjungos valstybės narės priežiūros institucija. Šioje dalyje nustatyta teisė gauti informaciją nereiškia, kad priežiūros institucija atlieka šio Įstatymo 58 straipsnio 2 dalyje nurodytų asmenų, kurie nėra bankai, veiklos priežiūrą.
+6. Finansinės grupės jungtinę (konsoliduotą) priežiūrą atliekanti priežiūros institucija jungtinės (konsoliduotos) priežiūros tikslu gali iš šio Įstatymo 58 straipsnio 2 dalyje nurodytų asmenų, kreipdamasi tiesiogiai ar per prižiūrimą banką, reikalauti priežiūros institucijai reikalingų ataskaitų, duomenų arba informacijos, o šie privalo juos pateikti. Priežiūros institucijos reikalavimu pateikiamos finansinės ataskaitos privalo būti patvirtintos audito įmonės arba auditoriaus. Tokią pat teisę gauti informaciją priežiūros institucija turi ir tuo atveju, kai ji pati neatlieka finansinės grupės jungtinės (konsoliduotos) priežiūros, tačiau informacijos prašo finansinės grupės jungtinę (konsoliduotą) priežiūrą atliekanti kitos Europos Sąjungos valstybės narės priežiūros institucija. Šioje dalyje nustatyta teisė gauti informaciją nereiškia, kad priežiūros institucija atlieka šio Įstatymo 58 straipsnio 2 dalyje nurodytų asmenų, kurie nėra bankai, veiklos priežiūrą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
 
 7. Bankui pagal šio Įstatymo 48 straipsnį ir Reglamentą (ES) Nr. 575/2013 nustatyti rizikos apribojimai jungtiniu (konsoliduotu) pagrindu taikomi visai finansinei grupei.
 
@@ -1344,7 +1643,9 @@ Straipsnio pakeitimai:
 
 10. Jeigu priežiūros institucijos išduotą licenciją turintis bankas priklauso finansinei grupei, kuriai taikoma jungtinė (konsoliduota) priežiūra, priežiūros institucija turi glaudžiai bendradarbiauti ir keistis priežiūros funkcijai atlikti reikalinga informacija su kitų Europos Sąjungos valstybių narių priežiūros institucijomis, atliekančiomis įmonių, kurioms taikoma jungtinė (konsoliduota) priežiūra, veiklos priežiūrą. Jeigu priežiūros institucija yra atsakinga už finansinės grupės, kuriai priklauso ir kitose Europos Sąjungos valstybėse narėse licencijuoti užsienio bankai, jungtinę (konsoliduotą) priežiūrą, ji sudaro priežiūros institucijų kolegiją, kurios paskirtis – užtikrinti bendradarbiavimą ir keitimąsi informacija tarp Lietuvos Respublikos ir kitų Europos Sąjungos valstybių narių priežiūros institucijų ir Europos bankininkystės institucijos, o prireikus ir tarp kitų užsienio valstybių priežiūros institucijų. Be to, Lietuvos Respublikoje susidarius kritinei situacijai, įskaitant Reglamento (ES) Nr. 1093/2010 18 straipsnyje nurodytą atvejį arba neigiamus pokyčius finansų rinkose, kuri kelia galimą grėsmę rinkos likvidumui ir finansų sistemos stabilumui bet kurioje kitoje Europos Sąjungos valstybėje narėje, kurioje yra licencijuoti finansinei grupei priklausantys subjektai arba kurioje yra įsteigti pagal šio Įstatymo 701 straipsnį svarbiais paskelbti filialai, priežiūros institucija, jeigu ji atlieka finansinės grupės jungtinę (konsoliduotą) priežiūrą, iš karto, kai tik praktiškai įmanoma tai padaryti, atsižvelgdama į Lietuvos Respublikos Lietuvos banko įstatymo 43 straipsnio nuostatas, įspėja Europos bankininkystės instituciją, Europos sisteminės rizikos valdybą, Europos centrinių bankų sistemos centrinius bankus, Lietuvos Respublikos finansų ministeriją ir kitos Europos Sąjungos valstybės narės centrinės valdžios institucijas, dalyvaujančias rengiant teisės aktus, susijusius su kredito įstaigų, finansų įstaigų, investicines ir draudimo paslaugas teikiančių bendrovių priežiūra, ir pateikia visą informaciją, kuri yra esminė jų funkcijoms atlikti. Bendradarbiavimą su kitų Europos Sąjungos valstybių narių priežiūros institucijomis, priežiūros institucijų kolegijų sudarymą ir veiklą bei kitas papildomas užduotis nustato priežiūros institucijos teisės aktai.
 
-11. Jeigu priežiūros institucija yra atsakinga už kitoje Europos Sąjungos valstybėje narėje licencijuotos banko patronuojančiosios įmonės, finansų kontroliuojančiosios bendrovės patronuojančiąją įmonę arba mišrios veiklos finansų kontroliuojančiąją įmonę, kaip ji apibrėžta Įmonių, priklausančių finansų konglomeratui, papildomos priežiūros įstatyme, patronuojančiosios įmonės jungtinę (konsoliduotą) priežiūrą, kai visų tarpvalstybinių patronuojamųjų įmonių pagrindinės buveinės yra užsienio valstybėse ir užsienio valstybių jungtinės (konsoliduotos) priežiūros institucijoms taikomi reikalavimai saugoti informaciją yra ne mažesni, negu nustatyta šiame Įstatyme, ji sudaro priežiūros institucijų kolegiją, kurios paskirtis – užtikrinti Lietuvos Respublikos ir kitų užsienio valstybių priežiūros institucijų bendradarbiavimą ir keitimąsi informacija.
+11. Jeigu priežiūros institucija yra atsakinga už kitoje Europos Sąjungos valstybėje narėje licencijuotos banko patronuojančiosios įmonės, finansų kontroliuojančiosios bendrovės patronuojančiąją įmonę arba mišrios veiklos finansų kontroliuojančiąją įmonę, patronuojančiosios įmonės jungtinę (konsoliduotą) priežiūrą, kai visų tarpvalstybinių patronuojamųjų įmonių pagrindinės buveinės yra užsienio valstybėse ir užsienio valstybių jungtinės (konsoliduotos) priežiūros institucijoms taikomi reikalavimai saugoti informaciją yra ne mažesni, negu nustatyta šiame Įstatyme, ji sudaro priežiūros institucijų kolegiją, kurios paskirtis – užtikrinti Lietuvos Respublikos ir kitų užsienio valstybių priežiūros institucijų bendradarbiavimą ir keitimąsi informacija.
+Straipsnio dalies pakeitimai:
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
 
 12. Valstybėje, kuri nėra Europos Sąjungos valstybė narė, įsteigta patronuojamoji įmonė gali būti atleista nuo šiame Įstatyme ir priežiūros institucijos teisės aktuose nustatytų jungtiniu (konsoliduotu) pagrindu atsirandančių riziką ribojančių reikalavimų laikymosi, jeigu patronuojančioji įmonė priežiūros institucijai įrodo, kad šių reikalavimų laikymasis pažeistų tos valstybės, kurioje įsteigta patronuojamoji įmonė, teisinį reguliavimą arba šių reikalavimų laikytis neįmanoma dėl kitų priežasčių.
 
@@ -1406,9 +1707,10 @@ Straipsnio dalies pakeitimai:
 
 4. Pasibaigus finansiniams metams, bankas privalo:
 
-1) ne vėliau kaip prieš 10 dienų iki eilinio visuotinio akcininkų susirinkimo sudaryti sąlygas banko akcininkams ir priežiūros institucijai susipažinti su audito įmonės audituotu metinių finansinių ataskaitų rinkiniu, sprendimo dėl pelno paskirstymo projektu ir auditoriaus išvada;
+1) ne vėliau kaip prieš 10 dienų iki eilinio visuotinio akcininkų susirinkimo sudaryti sąlygas banko akcininkams ir priežiūros institucijai susipažinti su audito įmonės arba auditoriaus audituotu metinių finansinių ataskaitų rinkiniu, sprendimo dėl pelno paskirstymo projektu ir auditoriaus išvada;
 Straipsnio punkto pakeitimai:
 [Nr. XII-2055](../../pakeitimai/2015/XII-2055.md), 2015-11-19, paskelbta TAR 2015-12-02, i. k. 2015-19165
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
 
 2) ne vėliau kaip per 4 mėnesius nuo finansinių metų pabaigos banko visuotinio akcininkų susirinkimo sprendimu patvirtinti metinių finansinių ataskaitų rinkinį ir priimti sprendimą dėl pelno paskirstymo;
 
@@ -1440,7 +1742,7 @@ Straipsnio pakeitimai:
 
 62 straipsnis. Auditas
 
-1. Audito įmonė turi atlikti banko metinių finansinių ataskaitų, taip pat konsoliduotųjų finansinių ataskaitų auditą (jei jos privalo būti sudarytos) ir tuo remdamasi pateikti auditoriaus išvadą dėl šių ataskaitų ir audito ataskaitą. Audito ataskaitoje auditorius turi pateikti informaciją apie tai, ar bankas ir finansinė grupė:
+1. Audito įmonė arba auditorius turi atlikti banko metinių finansinių ataskaitų, taip pat konsoliduotųjų finansinių ataskaitų (jei jos privalo būti sudarytos) auditą ir tuo remdamiesi pateikti auditoriaus išvadą dėl šių ataskaitų ir audito ataskaitą. Audito ataskaitoje auditorius turi pateikti informaciją apie tai, ar bankas ir finansinė grupė:
 
 1) tiksliai ir kvalifikuotai įvertino turtą;
 
@@ -1448,24 +1750,18 @@ Straipsnio pakeitimai:
 
 3) sudarė privalomus ir būtinus kapitalus, rezervus ir atidėjinius (atidėjimus) veiklos rizikai sumažinti;
 
-4) laikosi šio Įstatymo ir priežiūros institucijos teisės aktų nustatytų kapitalo reikalavimų;
+4) laikosi šio Įstatymo, Reglamento (ES) Nr. 575/2013, jų įgyvendinamųjų teisės aktų, kitų susijusių Europos Sąjungos teisės aktų, nustatančių riziką ribojančius reikalavimus kredito įstaigoms, nustatytų reikalavimų;
 
 5) veiksmingai ir patikimai valdo nuosavybę ir užtikrina saugią ir patikimą banko veiklą;
 
 6) turi tinkamas vidaus kontrolės ir informacines sistemas.
 
-2. Banko visuotinis akcininkų susirinkimas renka audito įmonę metinių finansinių ataskaitų auditui atlikti.
-Straipsnio dalies pakeitimai:
-[Nr. XII-2055](../../pakeitimai/2015/XII-2055.md), 2015-11-19, paskelbta TAR 2015-12-02, i. k. 2015-19165
-[Nr. XIII-97](../../pakeitimai/2016/XIII-97.md), 2016-12-15, paskelbta TAR 2016-12-23, i. k. 2016-29409
+2. Banko visuotinis akcininkų susirinkimas renka audito įmonę arba auditorių metinių finansinių ataskaitų auditui atlikti.
 
-3. Bankas iki einamųjų finansinių metų pirmojo pusmečio pabaigos privalo su banko visuotinio akcininkų susirinkimo išrinkta audito įmone sudaryti sutartį dėl metinių finansinių ataskaitų audito.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-1232](../../pakeitimai/2018/XIII-1232.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09840
+3. Bankas iki einamųjų finansinių metų pirmojo pusmečio pabaigos privalo su banko visuotinio akcininkų susirinkimo išrinkta audito įmone arba auditoriumi sudaryti sutartį dėl metinių finansinių ataskaitų audito.
 
 Straipsnio pakeitimai:
-[Nr. X-1678](../../pakeitimai/2008/X-1678.md), 2008-07-03, Žin., 2008, Nr. 82-3235 (2008-07-19)
-[Nr. XI-1337](../../pakeitimai/2011/XI-1337.md), 2011-04-21, Žin., 2011, Nr. 52-2512 (2011-05-03)
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
 
 63 straipsnis. Reikalavimai auditoriui ir audito įmonei, jų pareigos ir atsakomybė
 
@@ -1548,9 +1844,13 @@ Straipsnio dalies pakeitimai:
 
 1) jeigu banko organų priimti sprendimai kelia pavojų banko veiklos stabilumui ir patikimumui, kreiptis į teismą, kad jie, kai yra įstatymuose nustatyti pagrindai, būtų pripažinti negaliojančiais;
 
-2) sudaryti sutartis su audito įmonėmis, turto vertintojais ar kitais tinkamą kvalifikaciją turinčiais asmenimis dėl banko patikrinimo, kad būtų nustatyta banko turto vertė, banko finansinė būklė, įvertintos prisiimtos rizikos ar patikrintos kitos banko veiklos sritys. Šių asmenų darbą ir kitas su tuo susijusias jų išlaidas apmoka bankas. Pagal sutartis su priežiūros institucija veikiantys šiame punkte nurodyti asmenys turi teises, nustatytas priežiūros institucijai šio Įstatymo 69 straipsnio 1 dalyje, ir teises, nustatytas priežiūros institucijos tarnautojams Lietuvos banko įstatymo 421 straipsnio 5 dalies 1, 3, 11 ir 12 punktuose;
+2) sudaryti sutartis su audito įmonėmis arba auditoriais, turto vertintojais ar kitais tinkamą kvalifikaciją turinčiais asmenimis dėl banko patikrinimo, kad būtų nustatyta banko turto vertė, banko finansinė būklė, įvertintos prisiimtos rizikos ar patikrintos kitos banko veiklos sritys. Šių asmenų darbą ir kitas su tuo susijusias jų išlaidas apmoka bankas. Pagal sutartis su priežiūros institucija veikiantys šiame punkte nurodyti asmenys turi teises, nustatytas priežiūros institucijai šio Įstatymo 69 straipsnio 1 dalyje, ir teises, nustatytas priežiūros institucijos tarnautojams Lietuvos banko įstatymo 421 straipsnio 5 dalies 1, 3, 11 ir 12 punktuose;
+Straipsnio punkto pakeitimai:
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
 
-3) reikalauti, kad būtų pakeista banko finansinių ataskaitų rinkinius tikrinanti audito įmonė, jeigu ji ar auditorius neatitinka (nevykdo) įstatymų, reglamentuojančių įmonių finansinę atskaitomybę ir auditą, nustatytų reikalavimų;
+3) reikalauti, kad būtų pakeista banko finansinių ataskaitų rinkinius tikrinanti audito įmonė arba auditorius, jeigu audito įmonė ar auditorius neatitinka (nevykdo) įstatymų, reglamentuojančių įmonių finansinę atskaitomybę ir auditą, nustatytų reikalavimų;
+Straipsnio punkto pakeitimai:
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
 
 4) paskirti nuolatinį priežiūros institucijos atstovą banko veiklai prižiūrėti. Nuolatinis priežiūros institucijos atstovas mutatis mutandis turi teises, nustatytas priežiūros institucijai šio Įstatymo 69 straipsnio 1 dalyje, ir teises, nustatytas priežiūros institucijos tarnautojams Lietuvos banko įstatymo 421 straipsnio 5 dalies 1, 3, 11 ir 12 punktuose. Nuolatinis priežiūros institucijos atstovas stebi banko veiklą ir teikia informaciją priežiūros institucijai.
 
@@ -1564,7 +1864,9 @@ Straipsnio dalies pakeitimai:
 
 4) tinkamai įvertinti paskolų vertės sumažėjimą ir suformuoti papildomus specialiuosius atidėjinius ar pagerinti turto valdymo tvarką;
 
-5) nevykdyti tam tikros veiklos, nesudaryti tam tikrų sandorių arba sumažinti tokios veiklos arba sandorių apimtis, įskaitant sandorius dėl banko veiklą papildančių paslaugų pirkimo, dėl kitų juridinių asmenų įstatinio kapitalo ir (arba) balsavimo teisių dalių ar nekilnojamojo turto įsigijimo, arba sumažinti investicijas į veiklą, kuri kelia pernelyg didelę riziką banko patikimumui;
+5) nevykdyti tam tikros veiklos, be kita ko, susijusios su indėlių priėmimo ir kitomis operacijomis, nesudaryti tam tikrų sandorių arba sumažinti apimtį tokios veiklos arba sandorių, įskaitant sandorius dėl banko veiklą papildančių paslaugų pirkimo, dėl kitų juridinių asmenų įstatinio kapitalo ir (arba) balsavimo teisių dalių ar nekilnojamojo turto įsigijimo, arba sumažinti investicijas į veiklą, kuri kelia pernelyg didelę riziką banko patikimumui;
+Straipsnio punkto pakeitimai:
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
 
 6) sumažinti su banko veikla, produktais ir sistemomis, įskaitant tretiesiems asmenims perduotą veiklą, susijusias rizikas;
 Straipsnio punkto pakeitimai:
@@ -1602,9 +1904,17 @@ Straipsnio punkto pakeitimai:
 
 21) vykdyti papildomus reikalavimus dėl banko veiklos rizikos ribojimo arba atlikti kitus veiksmus ar neatlikti tam tikrų veiksmų, kad būtų pašalinti teisės aktų pažeidimai ar banko veiklos trūkumai arba kad banko veikla būtų stabili ir patikima;
 
-22) pateikti priežiūros reikalavimų laikymosi atkūrimo planą, parengtą pagal šio Įstatymo ir Reglamento (ES) Nr. 575/2013 reikalavimus, ir nustatyti galutinį šio plano įgyvendinimo terminą, įskaitant to plano patobulinimus atsižvelgiant į jo taikymo sritį ir galutinį įgyvendinimo terminą.
+22) pateikti priežiūros reikalavimų laikymosi atkūrimo planą, parengtą pagal šio Įstatymo ir Reglamento (ES) Nr. 575/2013 reikalavimus, ir nustatyti galutinį šio plano įgyvendinimo terminą, įskaitant to plano patobulinimus atsižvelgiant į jo taikymo sritį ir galutinį įgyvendinimo terminą;
 Papildyta straipsnio punktu:
 [Nr. XIV-763](../../pakeitimai/2021/XIV-763.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26892
+
+23) reikalauti, kad bankas sumažintų riziką, kylančią trumpuoju, vidutinės trukmės ir ilguoju laikotarpiais dėl aplinkosaugos, socialinės ir valdymo rizikos veiksnių, įskaitant riziką, kylančią dėl korekcijos proceso ir pertvarkos tendencijų, kaip ji apibrėžiama 2025 m. sausio 8 d. Europos bankininkystės institucijos Aplinkos, socialinės ir valdymo (ASV) rizikos valdymo gairėse (EBA/GL/2025/01), siekiant atitinkamų Europos Sąjungos, Europos Sąjungos valstybių narių ar užsienio valstybių teisinių ir riziką ribojančio reguliavimo tikslų, pritaikydamas savo verslo strategijas, valdymą ir rizikos valdymą, dėl ko galėtų būti paprašyta priežiūros institucijos nustatyta tvarka patikslinti banko planuose nustatytus tikslus, priemones ir veiksmus taip, kad jie atitiktų priežiūros institucijos reikalavimus, keliamus aplinkosaugos, socialinei ir valdymo rizikai valdyti;
+Papildyta straipsnio punktu:
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
+
+24) reikalauti, kad bankas atliktų testavimą nepalankiausiomis sąlygomis arba atsparumo rizikai vertinimo scenarijų analizę, kaip jie apibrėžiami 2018 m. liepos 19 d. Europos bankininkystės institucijos Gairėse dėl įstaigų testavimo nepalankiausiomis sąlygomis (EBA/GL/2018/04), rizikai, kylančiai dėl kriptoturto pozicijų ir kriptoturto paslaugų teikimo, įvertinti.
+Papildyta straipsnio punktu:
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
 
 3. Šio straipsnio 2 dalyje nustatyti privalomi nurodymai gali būti duodami, kai yra bent vienas iš šių pagrindų:
 
@@ -1700,7 +2010,9 @@ Straipsnio naikinimas:
 
 2) Lietuvos Respublikoje įsteigtos finansų kontroliuojančiosios bendrovės;
 
-3) Lietuvos Respublikoje įsteigtos mišrios veiklos finansų kontroliuojančiosios bendrovės;
+3) Lietuvos Respublikoje įsteigtos mišrios veiklos finansų kontroliuojančiosios įmonės;
+Straipsnio punkto pakeitimai:
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
 
 4) Lietuvos Respublikoje įsteigtos mišrią veiklą vykdančios kontroliuojančiosios bendrovės;
 
@@ -1720,11 +2032,14 @@ Straipsnio punkto pakeitimai:
 
 6. Šiame straipsnyje ir savo teisės aktuose nustatyta tvarka priežiūros institucija turi teisę patikrinti ir užsienio bankų padalinius, įsteigtus Lietuvos Respublikoje, taip pat šio straipsnio 1 dalies 2–6 punktuose nurodytus asmenis, o jungtinės (konsoliduotos) priežiūros tikslais – ir šio Įstatymo 58 straipsnio 2 dalyje nurodytus asmenis. Jeigu jungtinės (konsoliduotos) priežiūros tikslais reikia patikrinti šio Įstatymo 58 straipsnio 2 dalyje nurodytus asmenis, kurie priklauso kitos Europos Sąjungos valstybės narės jurisdikcijai, priežiūros institucija prašo, kad patikrinimą atliktų šios Europos Sąjungos valstybės narės priežiūros institucija, arba, jeigu ši priežiūros institucija leidžia, patikrinimą atlieka pati Lietuvos priežiūros institucija ar tuo tikslu jos pasitelkti asmenys, vadovaudamiesi tos Europos Sąjungos valstybės narės teise.
 
-7. Užsienio valstybės, kuri yra Europos Sąjungos valstybė narė, priežiūros institucija pati arba jos nurodyti auditoriai ar ekspertai, prieš tai informavę Lietuvos priežiūros instituciją, turi teisę patikrinti tos valstybės jurisdikcijai priklausančio užsienio banko padalinį Lietuvos Respublikoje. Jeigu jungtinės (konsoliduotos) priežiūros tikslais kitos Europos Sąjungos valstybės narės priežiūros institucijai reikia patikrinti šio Įstatymo 58 straipsnio 2 dalyje nurodytus asmenis, taip pat mišrią veiklą vykdančią kontroliuojančiąją (holdingo) bendrovę ir jos kontroliuojamas įmones, kurie priklauso Lietuvos Respublikos jurisdikcijai, jos prašymu tokį patikrinimą atlieka Lietuvos priežiūros institucija arba Lietuvos priežiūros institucijos leidimu pati prašančioji kitos Europos Sąjungos valstybės narės priežiūros institucija arba jos nurodyti auditoriai ar ekspertai. Jeigu kitos Europos Sąjungos valstybės narės priežiūros institucijos prašymu patikrinimą atlieka Lietuvos priežiūros institucija, prašančioji kitos Europos Sąjungos valstybės narės priežiūros institucija turi teisę dalyvauti atliekant tokį patikrinimą.
+7. Užsienio valstybės, kuri yra Europos Sąjungos valstybė narė, priežiūros institucija pati arba jos nurodyti auditoriai, audito įmonės ar ekspertai, prieš tai informavę Lietuvos priežiūros instituciją, turi teisę patikrinti tos valstybės jurisdikcijai priklausančio užsienio banko padalinį Lietuvos Respublikoje. Jeigu jungtinės (konsoliduotos) priežiūros tikslais kitos Europos Sąjungos valstybės narės priežiūros institucijai reikia patikrinti šio Įstatymo 58 straipsnio 2 dalyje nurodytus asmenis, taip pat mišrią veiklą vykdančią kontroliuojančiąją bendrovę ir jos kontroliuojamas įmones, kurie priklauso Lietuvos Respublikos jurisdikcijai, jos prašymu tokį patikrinimą atlieka Lietuvos priežiūros institucija arba Lietuvos priežiūros institucijos leidimu pati prašančioji kitos Europos Sąjungos valstybės narės priežiūros institucija arba jos nurodyti auditoriai, audito įmonės ar ekspertai. Jeigu kitos Europos Sąjungos valstybės narės priežiūros institucijos prašymu patikrinimą atlieka Lietuvos priežiūros institucija, prašančioji kitos Europos Sąjungos valstybės narės priežiūros institucija turi teisę dalyvauti atliekant tokį patikrinimą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
 
-8. Užsienio valstybės, kuri nėra Europos Sąjungos valstybė narė, priežiūros institucija turi teisę patikrinti užsienio banko padalinius Lietuvos Respublikoje ir šio Įstatymo 58 straipsnio 2 dalyje nurodytus asmenis, taip pat mišrią veiklą vykdančią kontroliuojančiąją (holdingo) bendrovę ir jos kontroliuojamas įmones, kurie priklauso Lietuvos Respublikos jurisdikcijai, jeigu tarp jos ir Lietuvos priežiūros institucijos yra sudaryta sutartis, numatanti tokią teisę ir reglamentuojanti patikrinimo organizavimo tvarką.
-Straipsnio pakeitimai:
-[Nr. X-273](../../pakeitimai/2005/X-273.md), 2005-06-23, Žin., 2005, Nr. 84-3110 (2005-07-12)
+8. Užsienio valstybės, kuri nėra Europos Sąjungos valstybė narė, priežiūros institucija turi teisę patikrinti užsienio banko padalinius Lietuvos Respublikoje ir šio Įstatymo 58 straipsnio 2 dalyje nurodytus asmenis, taip pat mišrią veiklą vykdančią kontroliuojančiąją bendrovę ir jos kontroliuojamas įmones, kurie priklauso Lietuvos Respublikos jurisdikcijai, jeigu tarp jos ir Lietuvos priežiūros institucijos yra sudaryta sutartis, numatanti tokią teisę ir reglamentuojanti patikrinimo organizavimo tvarką.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
 
 Straipsnio pakeitimai:
 [Nr. XIII-1232](../../pakeitimai/2018/XIII-1232.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09840
@@ -1823,9 +2138,15 @@ Straipsnio pakeitimai:
 
 1) viešai paskelbia apie šio Įstatymo ir kitų teisės aktų, kurių laikymosi priežiūra priskirta priežiūros institucijos kompetencijai, pažeidimą ir jį padariusį asmenį;
 
-2) įspėja dėl šio Įstatymo ir kitų teisės aktų, kurių laikymosi priežiūra priskirta priežiūros institucijos kompetencijai, pažeidimo ir nurodo per nustatytą terminą nutraukti teisės akto pažeidimą;
+2) įspėja dėl šio Įstatymo ir kitų teisės aktų, kurių laikymosi priežiūra priskirta priežiūros institucijos kompetencijai, pažeidimo ir nurodo per nustatytą terminą nutraukti teisės akto pažeidimą ir nekartoti veiksmų, dėl kurių padaromas teisės akto pažeidimas;
+Straipsnio punkto pakeitimai:
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
 
 3) skiria šio Įstatymo nustatytas baudas;
+
+31) skiria šio Įstatymo nustatytas periodines baudas. Periodinių baudų taikymas neriboja priežiūros institucijos teisės už tą patį pažeidimą ir (arba) privalomų nurodymų nevykdymą skirti kitas poveikio priemones, nurodytas šiame straipsnyje;
+Papildyta straipsnio punktu:
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
 
 4) laikinai nušalina banko stebėtojų tarybos narį (narius), banko valdybos narį (narius), banko administracijos vadovą (vadovus), užsienio banko filialo vadovą (vadovus) nuo pareigų arba nušalina banko stebėtojų tarybos narį (narius), banko valdybos narį (narius), banko administracijos vadovą (vadovus), užsienio banko filialo vadovą (vadovus) nuo pareigų ir reikalauja, kad jie būtų atšaukti iš pareigų ir (ar) su jais būtų nutraukta sutartis ar būtų panaikinti jų įgaliojimai;
 
@@ -1861,11 +2182,25 @@ Straipsnio punkto pakeitimai:
 
 3) laikinai ar visam laikui uždraudžia teikti finansines paslaugas Lietuvos Respublikoje;
 
-4) skiria šio Įstatymo nustatytas baudas.
+4) skiria šio Įstatymo nustatytas baudas;
+
+5) skiria šio Įstatymo nustatytas periodines baudas. Periodinių baudų taikymas neriboja priežiūros institucijos teisės už tą patį pažeidimą ir (arba) privalomų nurodymų nevykdymą skirti kitas poveikio priemones, nurodytas šiame straipsnyje.
+Papildyta straipsnio punktu:
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
 
 4. Priežiūros institucija turi priimti sprendimą taikyti šio straipsnio 3 dalies 2, 3 punktuose nurodytas poveikio priemones Europos Sąjungos valstybėje narėje licencijuotam užsienio bankui, teikiančiam finansines paslaugas Lietuvos Respublikoje neįsteigus filialo, per Lietuvos Respublikoje įsteigtą filialą, savo iniciatyva ir jeigu to prašo tos Europos Sąjungos valstybės narės priežiūros institucija.
 
-5. Priežiūros institucija finansų kontroliuojančiosioms bendrovėms, mišrios veiklos finansų kontroliuojančiosioms bendrovėms ir mišrią veiklą vykdančioms kontroliuojančiosioms bendrovėms ir (arba) jų vadovams už šio Įstatymo aštuntojo ir dešimtojo skirsnių ir kitų finansinių grupių jungtinę (konsoliduotą) priežiūrą reglamentuojančių teisės aktų pažeidimą turi teisę taikyti šio straipsnio 1 dalies 1–4 punktuose nurodytas poveikio priemones.
+41. Poveikio priemonės turi būti veiksmingos, proporcingos ir atgrasančios.
+Papildyta straipsnio dalimi:
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
+
+42. Kai bankui taikomos šio straipsnio 1 dalyje nurodytos poveikio priemonės, priežiūros institucija turi teisę už šio Įstatymo, Reglamento (ES) Nr. 575/2013, jų įgyvendinamųjų teisės aktų, kitų susijusių Europos Sąjungos teisės aktų, nustatančių riziką ribojančius reikalavimus kredito įstaigoms, nuostatų pažeidimą ir (arba) priežiūros institucijos pagal tas nuostatas duotų privalomų nurodymų nevykdymą taikyti poveikio priemones banko valdymo organo nariams, vyresniajai vadovybei, darbuotojams, atsakingiems už veiksmingą banko vidaus kontrolės funkcijų – rizikos valdymo, atitikties užtikrinimo ir vidaus audito – kasdienio vykdymo valdymą ir banko finansinių išteklių valdymą, finansų planavimą ir finansinę atskaitomybę (angl. key function holders), kitiems darbuotojams, kurių profesinė veikla turi reikšmingą poveikį banko rizikos pobūdžiui, priežiūros institucijos įgyvendinamųjų teisės aktų nustatyta tvarka ir kitiems fiziniams asmenims, jeigu jie yra atsakingi už šioje dalyje nurodytų pažeidimų padarymą ir (arba) privalomų nurodymų nevykdymą.
+Papildyta straipsnio dalimi:
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
+
+5. Priežiūros institucija finansų kontroliuojančiosioms bendrovėms, mišrios veiklos finansų kontroliuojančiosioms įmonėms ir mišrią veiklą vykdančioms kontroliuojančiosioms bendrovėms ir (arba) jų vadovams už šio Įstatymo aštuntojo ir dešimtojo skirsnių ir kitų finansinių grupių jungtinę (konsoliduotą) priežiūrą reglamentuojančių teisės aktų nuostatų pažeidimą ir (arba) priežiūros institucijos pagal tas nuostatas duotų privalomų nurodymų nevykdymą turi teisę taikyti šio straipsnio 1 dalies 1–4 punktuose nurodytas poveikio priemones. Kai finansų kontroliuojančiosioms bendrovėms, mišrios veiklos finansų kontroliuojančiosioms įmonėms taikomos šioje dalyje nurodytos poveikio priemonės, priežiūros institucija turi teisę už šioje dalyje nurodytus pažeidimus ir (arba) privalomų nurodymų nevykdymą taikyti poveikio priemones finansų kontroliuojančiosios bendrovės, mišrios veiklos finansų kontroliuojančiosios įmonės valdymo organo nariams, vyresniajai vadovybei, darbuotojams, atsakingiems už veiksmingą finansų kontroliuojančiosios bendrovės, mišrios veiklos finansų kontroliuojančiosios įmonės vidaus kontrolės funkcijų – rizikos valdymo, atitikties užtikrinimo ir vidaus audito – kasdienio vykdymo valdymą ir finansų kontroliuojančiosios bendrovės, mišrios veiklos finansų kontroliuojančiosios įmonės finansinių išteklių valdymą, finansų planavimą ir finansinę atskaitomybę (angl. key function holders), kitiems darbuotojams, kurių profesinė veikla turi reikšmingą poveikį finansų kontroliuojančiosios bendrovės, mišrios veiklos finansų kontroliuojančiosios įmonės rizikos pobūdžiui, priežiūros institucijos įgyvendinamųjų teisės aktų nustatyta tvarka ir kitiems fiziniams asmenims, jeigu jie yra atsakingi už šioje dalyje nurodytų pažeidimų padarymą ir (arba) privalomų nurodymų nevykdymą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
 
 6. Bylose, kuriose nagrinėjami skundai (prašymai) dėl Lietuvos banko sprendimo taikyti šio straipsnio 1 dalies 8–11 punktuose ir 3 dalies 2 ir 3 punktuose nustatytas poveikio priemones, negali būti taikomos reikalavimo užtikrinimo priemonės, numatytos Lietuvos Respublikos administracinių bylų teisenos įstatymo 70 straipsnio 3 dalies 1 ir 3 punktuose.
 Straipsnio dalies pakeitimai:
@@ -1889,9 +2224,33 @@ Straipsnio pakeitimai:
 
 2) bankas ar užsienio banko filialas licenciją, kitą šiame Įstatyme nurodytą leidimą gavo pateikęs klaidingą informaciją arba pasinaudodamas kitomis neteisėtomis priemonėmis;
 
-3) kvalifikuotoji įstatinio kapitalo ir (arba) balsavimo teisių dalis įsigyjama ar padidinama apie tai nepranešus priežiūros institucijai pagal šio Įstatymo 24 straipsnio 1 dalį arba nepasibaigus šio Įstatymo 25 straipsnio 4 dalyje nustatytam terminui (išskyrus atvejį, kai nepasibaigus šio Įstatymo 25 straipsnio 4 dalyje nustatytam terminui gautas priežiūros institucijos sprendimas neprieštarauti siūlomam įsigijimui), arba kai yra priežiūros institucijos prieštaravimas siūlomam įsigijimui, taip pat kai įsigyjantis asmuo neatitinka šio Įstatymo nustatytų reikalavimų arba yra pagrindas manyti, kad jis gali daryti neigiamą įtaką riziką ribojančiam ir patikimam banko valdymui;
+3) kvalifikuotoji įstatinio kapitalo ir (arba) balsavimo teisių dalis įsigyjama ar padidinama tiek, kad turima kvalifikuotoji įstatinio kapitalo ir (arba) balsavimo teisių dalis pasiektų arba viršytų šio Įstatymo 24 straipsnio 1 dalyje nurodytas ribines vertes, arba tiek, kad bankas taptų kontroliuojamas, apie tai nepranešus priežiūros institucijai pagal šio Įstatymo 24 straipsnio 1 dalį arba nepasibaigus šio Įstatymo 25 straipsnio 4 dalyje nustatytam terminui (išskyrus atvejį, kai nepasibaigus šio Įstatymo 25 straipsnio 4 dalyje nustatytam terminui gautas priežiūros institucijos sprendimas neprieštarauti siūlomam įsigijimui), arba kai yra priežiūros institucijos prieštaravimas siūlomam įsigijimui, taip pat kai įsigyjantis asmuo neatitinka šio Įstatymo nustatytų reikalavimų arba yra pagrindas manyti, kad jis gali daryti neigiamą įtaką riziką ribojančiam ir patikimam banko valdymui;
+Straipsnio punkto pakeitimai:
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
 
-4) perleidžiama ar sumažinama kvalifikuotoji įstatinio kapitalo ir (arba) balsavimo teisių dalis apie tai nepranešus priežiūros institucijai pagal šio Įstatymo 24 straipsnio 2 dalį;
+4) kvalifikuotoji įstatinio kapitalo ir (arba) balsavimo teisių dalis perleidžiama ar sumažinama tiek, kad turima banko įstatinio kapitalo ir (arba) balsavimo teisių dalis sudarytų mažiau šio Įstatymo 24 straipsnio 2 dalyje nurodytų ribinių verčių, arba tiek, kad bankas nustotų būti kontroliuojamas šio Įstatymo 24 straipsnio 2 dalyje nurodyto asmens, apie tai nepranešus priežiūros institucijai pagal šio Įstatymo 24 straipsnio 2 dalį;
+Straipsnio punkto pakeitimai:
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
+
+41) reikšminga įstatinio kapitalo ir (arba) balsavimo teisių dalis įsigyjama iš anksto nepranešus priežiūros institucijai pagal šio Įstatymo 562 straipsnio 1 dalį arba nepasibaigus šio Įstatymo 562 straipsnio 7 dalyje nustatytam terminui, arba kai priežiūros institucija motyvuotai prieštarauja reikšmingos įstatinio kapitalo ir (arba) balsavimo teisių dalies ketinamam įsigijimui pagal šio Įstatymo 563 straipsnio 3 dalį;
+Papildyta straipsnio punktu:
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
+
+42) reikšminga įstatinio kapitalo ir (arba) balsavimo teisių dalis perleidžiama iš anksto nepranešus priežiūros institucijai pagal šio Įstatymo 565 straipsnį;
+Papildyta straipsnio punktu:
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
+
+43) reikšmingas turto ir (arba) įsipareigojimų perleidimas vykdomas iš anksto nepranešus priežiūros institucijai pagal šio Įstatymo 566 straipsnio 1 dalį;
+Papildyta straipsnio punktu:
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
+
+44) jungimas ar skaidymas atliekamas nepranešus priežiūros institucijai pagal šio Įstatymo 568 straipsnio 1 ir 3 dalis arba negavus priežiūros institucijos sprendimo pritarti jungimui ar skaidymui pagal šio Įstatymo 568 straipsnio 10 dalį;
+Papildyta straipsnio punktu:
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
+
+45) nevykdomi arba netinkamai vykdomi priežiūros institucijos įgyvendinamųjų teisės aktų, reglamentuojančių banko atlygio politikos nuostatas, reikalavimai, įskaitant reikalavimus dėl atlygio politikos neutralumo lyčių atžvilgiu;
+Papildyta straipsnio punktu:
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
 
 5) nevykdomi arba netinkamai vykdomi bankui ar užsienio banko filialui šiame Įstatyme ir kituose teisės aktuose nustatyti valdymo reikalavimai;
 
@@ -1909,7 +2268,9 @@ Straipsnio pakeitimai:
 
 12) pažeidžiami Reglamente (ES) Nr. 1286/2014 nustatyti reikalavimai;
 
-13) pažeidžiami Reglamente (ES) Nr. 575/2013 nustatyti reikalavimai;
+13) pažeidžiami Reglamente (ES) Nr. 575/2013 ir kituose susijusiuose Europos Sąjungos teisės aktuose, nustatančiuose riziką ribojančius reikalavimus kredito įstaigoms, nustatyti reikalavimai;
+Straipsnio punkto pakeitimai:
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
 
 131) pažeidžiami Reglamente (ES) 2022/2554 nustatyti reikalavimai;
 Papildyta straipsnio punktu:
@@ -1917,9 +2278,15 @@ Papildyta straipsnio punktu:
 
 14) trukdoma priežiūros institucijai ar jos įgaliotiems asmenims atlikti patikrinimus;
 
-15) vykdant bent vieną iš Finansinių priemonių rinkų įstatymo 3 straipsnio 26 dalies 3 ir 6 punktuose nurodytų veiklų, pasiekiama šio įstatymo 9 straipsnio 22 dalyje nurodyta ribinė vertė ir neturima banko licencijos;
+15) vykdant bent vieną iš Finansinių priemonių rinkų įstatymo 3 straipsnio 26 dalies 3 ir 6 punktuose nurodytų veiklų, pasiekiama šio Įstatymo 9 straipsnio 22 dalyje nurodyta ribinė vertė ir neturima banko licencijos, išskyrus atvejus, kai banko licencijos neturima, nes šio Įstatymo 9 straipsnio 22 dalyje nurodytos įmonės priežiūros institucijai šio Įstatymo 9 straipsnio 24 dalyje nustatyta tvarka buvo pateikusios prašymą netaikyti joms reikalavimo gauti banko licenciją ir gavo priežiūros institucijos sprendimą pritarti šiam prašymui, vadovaujantis šio Įstatymo 9 straipsnio 24–27 dalyse nustatyta tvarka;
 Papildyta straipsnio punktu:
 [Nr. XIV-824](../../pakeitimai/2021/XIV-824.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27715
+Straipsnio punkto pakeitimai:
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
+
+151) finansų kontroliuojančioji bendrovė arba mišrios veiklos finansų kontroliuojančioji įmonė, kurioms taikomas Įmonių, priklausančių finansų konglomeratui, papildomos priežiūros įstatymo 121 straipsnio 1 dalyje nustatytas reikalavimas dėl įrašymo į Finansų kontroliuojančiųjų bendrovių ir mišrios veiklos finansų kontroliuojančiųjų įmonių viešąjį sąrašą, nepateikia prašymo įrašyti ją į toje dalyje nurodytą Finansų kontroliuojančiųjų bendrovių ir mišrios veiklos finansų kontroliuojančiųjų įmonių viešąjį sąrašą arba pažeidžia kurį nors kitą tame straipsnyje nustatytą reikalavimą;
+Papildyta straipsnio punktu:
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
 
 16) padaromi kiti šio Įstatymo ar kitų teisės aktų, kurių laikymosi priežiūra priskirta priežiūros institucijos kompetencijai, pažeidimai arba yra grėsmė, kad dėl banko ar užsienio banko filialo veiklos arba finansinės būklės būtų pažeisti visuomenės ir (arba) klientų interesai arba sutriktų Lietuvos Respublikos bankų sistemos funkcionavimas.
 Straipsnio punkto numeracijos pakeitimas:
@@ -1940,27 +2307,66 @@ Straipsnio pakeitimai:
 
 1. Priežiūros institucija skiria baudas:
 
-1) juridiniams asmenims – iki 10 procentų bendrųjų metinių pajamų;
+1) juridiniams asmenims – iki 10 procentų bendrųjų metinių pajamų, apskaičiuojamų pagal šio straipsnio 6 ir 8 dalis;
 
 2) juridinio asmens vadovams ir kitiems fiziniams asmenims – iki 5 milijonų eurų.
 
-2. Už Reglamento (ES) Nr. 1286/2014 pažeidimus priežiūros institucija skiria baudas, kurių maksimalus dydis yra toks, kaip nurodyta Reglamento (ES) Nr. 1286/2014 24 straipsnyje.
+2. Priežiūros institucija skiria periodines baudas:
 
-3. Juridinio asmens bendrosios metinės pajamos, pagal kurias nustatomas skiriamos baudos dydis, nustatomos pagal paskutinių sudarytų (pasirašytų) metinių finansinių ataskaitų duomenis. Jeigu juridinis asmuo priklauso patronuojančiajai įmonei, bendrosios metinės pajamos, pagal kurias nustatomas skiriamos baudos dydis, yra pajamos, nurodytos pagrindinės patronuojančiosios įmonės paskutinėse sudarytose (pasirašytose) metinėse konsoliduotosiose finansinėse ataskaitose.
+1) juridiniams asmenims – iki 5 procentų vidutinių dienos pajamų, apskaičiuojamų pagal šio straipsnio 7 dalį. Šias baudas juridinis asmuo, jeigu pažeidimas tęsiamas, privalo mokėti už kiekvieną pažeidimo dieną, jeigu priežiūros institucijos nenustatyta kitaip pagal šio straipsnio 4 dalį, kol pareiga vėl bus vykdoma, tačiau ne ilgiau negu šio straipsnio 3 dalyje nustatytu laikotarpiu;
 
-4. Jeigu dėl šio Įstatymo 73 straipsnio 1 dalyje nurodytų pažeidimų padarymo buvo neteisėtai gauta pajamų, kitokios turtinės naudos, išvengta nuostolių ar padaryta žalos ir tokių pajamų, kitokios turtinės naudos, išvengtų nuostolių ar padarytos žalos dydis, jeigu jį įmanoma nustatyti, viršijo šio straipsnio 1, 2, 5 arba 6 dalyje nurodytą baudos dydį, priežiūros institucija skiria baudą iki dvigubo neteisėtai gautų pajamų, kitokios turtinės naudos, išvengtų nuostolių ar padarytos žalos dydžio.
+2) fiziniams asmenims – iki 50 000 eurų. Šias baudas fizinis asmuo, jeigu pažeidimas tęsiamas, privalo mokėti už kiekvieną pažeidimo dieną, jeigu priežiūros institucijos nenustatyta kitaip pagal šio straipsnio 4 dalį, kol pareiga vėl bus vykdoma, tačiau ne ilgiau negu šio straipsnio 3 dalyje nustatytu laikotarpiu.
 
-5. Tais atvejais, kai sunku ar neįmanoma nustatyti juridinio asmens bendrųjų metinių pajamų, priežiūros institucija vietoj šio straipsnio 1 dalies 1 punkte nurodytos baudos skiria juridiniam asmeniui baudą iki 5 milijonų eurų.
+3. Priežiūros institucija turi teisę skirti periodinę baudą ne ilgesniam kaip 6 mėnesių laikotarpiui nuo priežiūros institucijos sprendime, kuriuo reikalaujama nutraukti pažeidimą ir skiriama periodinė bauda, nustatytos dienos.
 
-6. Kai juridinio asmens bendrosios metinės pajamos yra mažesnės negu vienas milijonas eurų, priežiūros institucija vietoj šio straipsnio 1 dalies 1 punkte nurodytos baudos skiria juridiniam asmeniui baudą iki 100 000 eurų.
+4. Priežiūros institucija turi teisę taikyti periodines baudas už kiekvieną savaitę arba mėnesį. Didžiausia periodinių baudų, taikytinų už atitinkamą savaitės ar mėnesio laikotarpį, kai daromas pažeidimas, suma negali viršyti didžiausios periodinių baudų, kurios būtų taikomos už kiekvieną dieną atitinkamu laikotarpiu, sumos.
 
-7. Šio Įstatymo 73 straipsnio 1 dalies 7 punkte nurodytais atvejais priežiūros institucija už kiekvieną privalomo nurodymo nevykdymo ar netinkamo vykdymo dieną skiria baudą iki vieno procento bendrųjų metinių pajamų, o tais atvejais, kai sunku ar neįmanoma nustatyti bendrųjų metinių pajamų, – iki 1 500 eurų.
+5. Už Reglamento (ES) Nr. 1286/2014 pažeidimus priežiūros institucija skiria baudas, kurių maksimalus dydis yra toks, kaip nurodyta Reglamento (ES) Nr. 1286/2014 24 straipsnyje.
 
-8. Baudos apskaičiuojamos vadovaujantis Lietuvos banko įstatymo 433 straipsnyje nustatyta tvarka.
+6. Juridinio asmens bendrosios metinės pajamos, pagal kurias nustatomas skiriamos baudos dydis, yra toliau nurodytų punktų, nustatytų pagal Reglamento (ES) 2024/3117 I priedą, dydžių suma:
+
+1) palūkanų pajamų;
+
+2) palūkanų išlaidų;
+
+3) išlaidų akciniam kapitalui, apmokamam pagal pareikalavimą;
+
+4) dividendų pajamų;
+
+5) mokesčių ir komisinių pajamų;
+
+6) mokesčių ir komisinių išlaidų;
+
+7) pelno arba nuostolių dėl prekybai laikomo finansinio turto ir įsipareigojimų grynosios sumos;
+
+8) pelno arba nuostolių dėl finansinio turto ir įsipareigojimų, priskiriamų prie vertinamų tikrąja verte, kurios pokyčiai pripažįstami pelno (nuostolių) ataskaitoje, grynosios sumos;
+
+9) pelno arba nuostolių dėl apsidraudimo apskaitos grynosios sumos;
+
+10) valiutų keitimo kursų skirtumo (pelno arba nuostolių) grynosios sumos;
+
+11) kitos veiklos pajamų;
+
+12) kitos veiklos išlaidų.
+
+7. Juridinio asmens vidutinės dienos pajamos yra šio straipsnio 6 dalyje nurodyta bendrųjų metinių pajamų suma, padalyta iš 365.
+
+8. Juridinio asmens bendrosios metinės pajamos, pagal kurias nustatomas skiriamos baudos dydis, nustatomos pagal paskutinių sudarytų (pasirašytų) metinių finansinių ataskaitų duomenis, pagal kuriuos šis rodiklis yra didesnis už nulį. Jeigu juridiniam asmeniui netaikomas Reglamentas (ES) 2024/3117, atitinkamos bendrosios metinės pajamos, pagal kurias nustatomas skiriamos baudos dydis, yra bendrosios metinės pajamos pagal šiam juridiniam asmeniui taikomus apskaitos reikalavimus. Jeigu juridinis asmuo yra patronuojančioji įmonė arba priklauso patronuojančiajai įmonei, bendrosios metinės pajamos, pagal kurias nustatomas skiriamos baudos dydis, yra pajamos, nurodytos pagrindinės patronuojančiosios įmonės paskutinėse sudarytose (pasirašytose) metinėse konsoliduotosiose finansinėse ataskaitose.
+
+9. Jeigu dėl šio Įstatymo 73 straipsnio 1 dalyje nurodytų pažeidimų padarymo buvo neteisėtai gauta pajamų, kitokios turtinės naudos, išvengta nuostolių ar padaryta žalos ir tokių pajamų, kitokios turtinės naudos, išvengtų nuostolių ar padarytos žalos dydis, jeigu jį įmanoma nustatyti, viršijo šio straipsnio 1, 5, 10 arba 11 dalyje nurodytą baudos dydį, priežiūros institucija skiria baudą iki dvigubo neteisėtai gautų pajamų, kitokios turtinės naudos, išvengtų nuostolių ar padarytos žalos dydžio.
+
+10. Kai sunku ar neįmanoma nustatyti juridinio asmens bendrųjų metinių pajamų, priežiūros institucija vietoj šio straipsnio 1 dalies 1 punkte nurodytos baudos skiria juridiniam asmeniui baudą iki 5 milijonų eurų.
+
+11. Kai juridinio asmens bendrosios metinės pajamos yra mažesnės negu vienas milijonas eurų, priežiūros institucija vietoj šio straipsnio 1 dalies 1 punkte nurodytos baudos skiria juridiniam asmeniui baudą iki 100 000 eurų.
+
+12. Kai sunku ar neįmanoma nustatyti bendrųjų metinių pajamų, priežiūros institucija vietoj šio straipsnio 2 dalies 1 punkte nurodytos periodinės baudos sumos skiria juridiniam asmeniui periodinę baudą iki 1 500 eurų.
+
+13. Baudos apskaičiuojamos vadovaujantis Lietuvos banko įstatymo 433 straipsnyje nustatyta tvarka.
 
 Straipsnio pakeitimai:
 [Nr. XII-1545](../../pakeitimai/2007/X-1038--2015-05-01.md), 2015-03-19, paskelbta TAR 2015-03-31, i. k. 2015-04828
 [Nr. XIII-1232](../../pakeitimai/2018/XIII-1232.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09840
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
 
 75 straipsnis. Banko stebėtojų tarybos nario (narių), banko valdybos nario (narių), banko administracijos vadovo (vadovų), užsienio banko filialo vadovo (vadovų) ar asmenų, priklausančių banko vyresniajai vadovybei, nušalinimas nuo pareigų
 
@@ -2205,13 +2611,17 @@ Straipsnio punkto pakeitimai:
 
 6) dokumentus ir duomenis, patvirtinančius, kad bankas atitinka reikalavimus, nustatytus licencijai gauti, jei bankas tęs veiklą po reorganizavimo.
 
-4. Priežiūros institucija privalo išnagrinėti pateiktus dokumentus ir priimti sprendimą dėl leidimo reorganizuoti banką išdavimo ne vėliau kaip per 3 mėnesius nuo prašymo gavimo dienos.
+4. Išduodant leidimą reorganizuoti banką mutatis mutandis taikomos šio Įstatymo septintojo3 skirsnio nuostatos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
 
 5. Priežiūros institucija atsisako išduoti leidimą reorganizuoti banką, jei:
 
 1) pateikti dokumentai neatitinka įstatymų ir priežiūros institucijos teisės aktų nustatytų reikalavimų, pateikti ne visi teisės aktų nustatyti ar papildomai pareikalauti duomenys ar šie duomenys yra neteisingi;
 
-2) yra šio Įstatymo 9 straipsnio 13 dalyje nustatyti pagrindai.
+2) vykdant ar įvykdžius reorganizavimą būtų pažeisti kiti, negu vertinama pagal šio Įstatymo septintojo3 skirsnio nuostatas, saugiai ir patikimai bankų veiklai užtikrinti skirtų teisės aktų reikalavimai.
+Straipsnio punkto pakeitimai:
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
 
 Straipsnio dalies pakeitimai:
 [Nr. XII-1545](../../pakeitimai/2007/X-1038--2015-05-01.md), 2015-03-19, paskelbta TAR 2015-03-31, i. k. 2015-04828
@@ -2530,9 +2940,10 @@ Punkto pakeitimai:
 
 4. 2009 m. rugsėjo 16 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 1060/2009 dėl kredito reitingų agentūrų su paskutiniais pakeitimais, padarytais 2013 m. gegužės 21 d. Europos Parlamento ir Tarybos reglamentu (ES) 462/2013.
 
-5. 2013 m. birželio 26 d. Europos Parlamento ir Tarybos direktyva 2013/36/ES dėl galimybės verstis kredito įstaigų veikla ir dėl riziką ribojančios kredito įstaigų ir investicinių įmonių priežiūros, kuria iš dalies keičiama Direktyva 2002/87/EB ir panaikinamos direktyvos 2006/48/EB bei 2006/49/EB, su paskutiniais pakeitimais, padarytais 2023 m. gegužės 31 d. Europos Parlamento ir Tarybos reglamentu (ES) 2023/1114.
+5. 2013 m. birželio 26 d. Europos Parlamento ir Tarybos direktyva 2013/36/ES dėl galimybės verstis kredito įstaigų veikla ir dėl riziką ribojančios kredito įstaigų priežiūros, kuria iš dalies keičiama Direktyva 2002/87/EB ir panaikinamos direktyvos 2006/48/EB bei 2006/49/EB, su paskutiniais pakeitimais, padarytais 2024 m. gegužės 31 d. Europos Parlamento ir Tarybos direktyva (ES) 2024/1619.
 Punkto pakeitimai:
 [Nr. XIV-2881](../../pakeitimai/2024/XIV-2712.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13489
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
 
 6. 2014 m. balandžio 16 d. Europos Parlamento ir Tarybos direktyva 2014/49/ES dėl indėlių garantijų sistemų.
 
@@ -2804,3 +3215,8 @@ Lietuvos Respublikos bankų įstatymo Nr. IX-2085 4 straipsnio ir priedo pakeiti
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-295](../../pakeitimai/2025/XV-295.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11964
 Lietuvos Respublikos bankų įstatymo Nr. IX-2085 2, 60, 63, 69, 73 straipsnių ir priedo pakeitimo įstatymas
+
+30.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
+Lietuvos Respublikos bankų įstatymo Nr. IX-2085 2, 9, 10, 16, 19, 25, 34, 48, 52, 53, 57, 58, 59, 61, 62, 67, 69, 72, 73, 74, 81 straipsnių, priedo pakeitimo ir Įstatymo papildymo septintuoju-1–septintuoju-3 ir dešimtuoju-2 skirsniais įstatymas
