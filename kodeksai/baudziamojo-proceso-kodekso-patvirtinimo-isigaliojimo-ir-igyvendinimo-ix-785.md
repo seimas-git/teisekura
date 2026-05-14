@@ -4972,6 +4972,10 @@ Straipsnio pakeitimai:
 
 3. Kitiems asmenims, dalyvavusiems bylą nagrinėjant teisme, nuosprendžio nuorašai jų prašymu įteikiami tuojau po nuosprendžio paskelbimo ar išsiunčiami per penkias dienas nuo tokio prašymo gavimo.
 
+4. Kai nuosprendis priimtas byloje dėl nusikalstamos veikos, padarytos tėvų, įtėvių, globėjų, rūpintojų prieš jo (jų) vaiką, ar dėl nusikalstamos veikos, padarytos kartu su vaiku gyvenančio asmens prieš šį vaiką, ar dėl nusikalstamos veikos, turinčios smurto artimoje aplinkoje, kurioje gyvena vaikas, požymių, įsiteisėjusio nuosprendžio nuorašas ne vėliau kaip per penkias dienas nuo nuosprendžio įsiteisėjimo dienos išsiunčiamas valstybinei vaiko teisių apsaugos institucijai.
+Papildyta straipsnio dalimi:
+[Nr. XV-962](../pakeitimai/2026/XV-962.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08554
+
 Straipsnio pakeitimai:
 [Nr. X-1236](../pakeitimai/2007/X-1236.md), 2007-06-28, Žin., 2007, Nr. 81-3312 (2007-07-21)
 
@@ -5209,7 +5213,9 @@ Straipsnio dalies pakeitimai:
 
 10. Apeliacinės instancijos teismo nuosprendžio ar nutarties priėmimo, surašymo ir paskelbimo tvarką nustato šio Kodekso nuostatos, reglamentuojančios nuosprendžio priėmimo, surašymo ir paskelbimo tvarką pirmosios instancijos teisme.
 
-11. Apeliacinės instancijos teismo nutarties ar nuosprendžio nuorašai tuojau po paskelbimo įteikiami apeliantui, taip pat išteisintajam, nuteistajam ar asmeniui, kuriam byla nutraukta, su kurių interesais susijęs apeliacinės instancijos teismo nuosprendis ar nutartis. Jeigu šie asmenys nedalyvavo skelbiant nuosprendį ar nutartį arba nuosprendžio ar nutarties nuorašo nepriėmė tuoj po paskelbimo, nuosprendžio ar nutarties nuorašai jiems turi būti įteikti ar išsiųsti ne vėliau kaip per penkias dienas nuo nuosprendžio ar nutarties paskelbimo. Kitiems asmenims, dalyvavusiems teismo posėdyje nagrinėjant apeliacinę bylą ar su kurių interesais susijęs apeliacinis skundas, nuosprendžio ar nutarties nuorašai įteikiami ar išsiunčiami jų prašymu per penkias dienas nuo prašymo gavimo dienos.
+11. Apeliacinės instancijos teismo nutarties ar nuosprendžio nuorašai tuojau po paskelbimo įteikiami apeliantui, taip pat išteisintajam, nuteistajam ar asmeniui, kuriam byla nutraukta, su kurių interesais susijęs apeliacinės instancijos teismo nuosprendis ar nutartis. Jeigu šie asmenys nedalyvavo skelbiant nuosprendį ar nutartį arba nuosprendžio ar nutarties nuorašo nepriėmė tuoj po paskelbimo, nuosprendžio ar nutarties nuorašai jiems turi būti įteikti ar išsiųsti ne vėliau kaip per penkias dienas nuo nuosprendžio ar nutarties paskelbimo. Kai teismo nutartis ar nuosprendis priimti byloje dėl nusikalstamos veikos, padarytos tėvų, įtėvių, globėjų, rūpintojų prieš jo (jų) vaiką, ar dėl nusikalstamos veikos, padarytos kartu su vaiku gyvenančio asmens prieš šį vaiką, ar dėl nusikalstamos veikos, turinčios smurto artimoje aplinkoje, kurioje gyvena vaikas, požymių, nutarties ar nuosprendžio nuorašai ne vėliau kaip per penkias dienas nuo teismo nuosprendžio ar nutarties paskelbimo išsiunčiami valstybinei vaiko teisių apsaugos institucijai. Kitiems asmenims, kurie dalyvavo teismo posėdyje nagrinėjant apeliacinę bylą ar su kurių interesais susijęs apeliacinis skundas, nuosprendžio ar nutarties nuorašai įteikiami ar išsiunčiami jų prašymu per penkias dienas nuo prašymo gavimo dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-962](../pakeitimai/2026/XV-962.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08554
 
 12. Lietuvių kalbos nemokančiam nuteistajam, išteisintajam ar asmeniui, kuriam byla nutraukta, per penkiolika dienų išsiunčiamas arba įteikiamas rašytinis nuosprendžio ar nutarties vertimas į jo gimtąją kalbą arba į kalbą, kurią jis moka.
 
@@ -6380,6 +6386,10 @@ Straipsnio pakeitimai:
 1. Kasacinės instancijos teismo nutarties nuorašai tuojau po paskelbimo įteikiami kasatoriui, taip pat išteisintajam, nuteistajam ar asmeniui, kuriam byla nutraukta, su kurių interesais susijusi kasacinės instancijos teismo nutartis. Jeigu šie asmenys nedalyvavo skelbiant nutartį arba jos nuorašo nepriėmė tuojau po paskelbimo, nutarties nuorašai jiems turi būti įteikti ar išsiųsti ne vėliau kaip per penkias dienas nuo nutarties paskelbimo. Kitiems asmenims, dalyvaujantiems teismo posėdyje nagrinėjant kasacinę bylą ar su kurių interesais susijęs kasacinis skundas, nutarties nuorašai įteikiami ar išsiunčiami jų prašymu per penkias dienas nuo prašymo gavimo dienos.
 
 2. Kasacinės instancijos teismas šio Kodekso 257 straipsnyje nurodytais atvejais prokuratūrai išsiunčia nutarties, kuria baigta kasacinė byla, ar atskirosios nutarties nuorašą.
+
+3. Kai nutartis priimta byloje dėl nusikalstamos veikos, padarytos tėvų, įtėvių, globėjų, rūpintojų prieš jo (jų) vaiką, ar dėl nusikalstamos veikos, padarytos kartu su vaiku gyvenančio asmens prieš šį vaiką, ar dėl nusikalstamos veikos, turinčios smurto artimoje aplinkoje, kurioje gyvena vaikas, požymių, nutarties nuorašas ne vėliau kaip per penkias dienas nuo nutarties paskelbimo išsiunčiamas valstybinei vaiko teisių apsaugos institucijai.
+Papildyta straipsnio dalimi:
+[Nr. XV-962](../pakeitimai/2026/XV-962.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08554
 
 Straipsnio pakeitimai:
 [Nr. X-1236](../pakeitimai/2007/X-1236.md), 2007-06-28, Žin., 2007, Nr. 81-3312 (2007-07-21)
@@ -8081,3 +8091,8 @@ Dėl Lietuvos Respublikos baudžiamojo proceso kodekso 338 straipsnio 2 dalies a
 Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
 [Nr. KT11-A-N2/2026](../pakeitimai/2026/KT11-A-N2_2026.md), 2026-02-12, paskelbta TAR 2026-02-12, i. k. 2026-02185
 Dėl Lietuvos Respublikos baudžiamojo proceso kodekso 452 straipsnio 1 dalies (2011 m. gruodžio 22 d. redakcija) atitikties Lietuvos Respublikos Konstitucijai
+
+81.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-962](../pakeitimai/2026/XV-962.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08554
+Lietuvos Respublikos baudžiamojo proceso kodekso 310, 324 ir 385 straipsnių pakeitimo įstatymas
