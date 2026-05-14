@@ -154,11 +154,12 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XIV-768](../../pakeitimai/2021/XIV-768.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26897
 
-31. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos 2013 m. birželio 26 d. Europos Parlamento ir Tarybos reglamente (ES) Nr. 575/2013 dėl riziką ribojančių reikalavimų kredito įstaigoms, kuriuo iš dalies keičiamas Reglamentas (ES) Nr. 648/2012, su visais pakeitimais, Lietuvos Respublikos finansinio tvarumo įstatyme, Finansų įstaigų įstatyme ir Lietuvos Respublikos vertybinių popierių įstatyme.
+31. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos 2013 m. birželio 26 d. Europos Parlamento ir Tarybos reglamente (ES) Nr. 575/2013 dėl riziką ribojančių reikalavimų kredito įstaigoms, kuriuo iš dalies keičiamas Reglamentas (ES) Nr. 648/2012, su visais pakeitimais, Lietuvos Respublikos bankų įstatyme, Lietuvos Respublikos finansinio tvarumo įstatyme, Finansų įstaigų įstatyme, Lietuvos Respublikos pinigų plovimo ir teroristų finansavimo prevencijos įstatyme ir Lietuvos Respublikos vertybinių popierių įstatyme.
 Papildyta straipsnio dalimi:
 [Nr. XIV-768](../../pakeitimai/2021/XIV-768.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26897
 Straipsnio dalies pakeitimai:
 [Nr. XV-851](../../pakeitimai/2026/XV-851.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06960
+[Nr. XV-937](../../pakeitimai/2026/XV-937.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08783
 
 3 straipsnis. Finansų konglomerato nustatymo kriterijai
 
@@ -337,128 +338,159 @@ Lietuvos Respublikos priežiūros institucija, jeigu ji yra koordinatorė, priva
 
 2) pasikonsultavusi su kitomis kompetentingomis institucijomis ir finansų konglomeratu, nustatyti atitinkamus kriterijus dėl reikšmingų grupės vidaus operacijų ir rizikos koncentracijos nustatymo.
 
-12 straipsnis. Finansų kontroliuojančiųjų bendrovių, investicinių kontroliuojančiųjų bendrovių arba mišrios veiklos finansų kontroliuojančiųjų įmonių vadovai
+12 straipsnis. Finansų kontroliuojančiųjų bendrovių, mišrios veiklos finansų kontroliuojančiųjų įmonių, investicinių kontroliuojančiųjų bendrovių vadovai ir darbuotojai
 
-Finansų kontroliuojančiosios bendrovės, investicinės kontroliuojančiosios bendrovės arba mišrios veiklos finansų kontroliuojančiosios įmonės, nurodytos šio įstatymo 121 straipsnio 1 dalyje, vadovai privalo būti nepriekaištingos reputacijos, turėti pakankamai kvalifikacijos ir patirties eiti tokias pareigas, mutatis mutandis taikant Bankų įstatymo 34 straipsnio 12 ir 13 dalyse nustatytus reikalavimus. Finansų kontroliuojančiosios bendrovės arba mišrios veiklos finansų kontroliuojančiosios įmonės vadovų kvalifikacija ir patirtis vertinamos priežiūros institucijos nustatyta tvarka, atsižvelgiant į asmens išsilavinimo lygį ir pobūdį, kvalifikacijos tobulinimą, profesinės veiklos ar darbo patirties pobūdį, trukmę ir kitus veiksnius, kurie gali turėti įtakos asmens kvalifikacijai ir patirčiai, taip pat atsižvelgiant į finansų kontroliuojančiosios bendrovės, investicinės kontroliuojančiosios bendrovės arba mišrios veiklos finansų kontroliuojančiosios įmonės vaidmenį grupėje.
+1. Finansų kontroliuojančiosios bendrovės, mišrios veiklos finansų kontroliuojančiosios įmonės, kurioms netaikomas šio įstatymo 121 straipsnio 1 dalyje nustatytas reikalavimas dėl įrašymo į Finansų kontroliuojančiųjų bendrovių ir mišrios veiklos finansų kontroliuojančiųjų įmonių viešąjį sąrašą, investicinės kontroliuojančiosios bendrovės užtikrina, kad jų vadovai visada būtų nepriekaištingos reputacijos, veiktų sąžiningai, dorai, savarankiškai, turėtų kvalifikaciją ir patirtį, leidžiančią eiti pareigas, mutatis mutandis taikant Bankų įstatymo 34 straipsnyje nustatytus kriterijus ir reikalavimus, atsižvelgiant į finansų kontroliuojančiosios bendrovės, mišrios veiklos finansų kontroliuojančiosios įmonės, investicinės kontroliuojančiosios bendrovės vaidmenį finansinėje grupėje.
+
+2. Finansų kontroliuojančiosios bendrovės, mišrios veiklos finansų kontroliuojančiosios įmonės, kurioms taikomas šio įstatymo 121 straipsnio 1 dalyje nustatytas reikalavimas dėl įrašymo į Finansų kontroliuojančiųjų bendrovių ir mišrios veiklos finansų kontroliuojančiųjų įmonių viešąjį sąrašą, užtikrina, kad jų vadovai ir darbuotojai, atsakingi už veiksmingą finansų kontroliuojančiosios bendrovės ir mišrios veiklos finansų kontroliuojančiosios įmonės vidaus kontrolės funkcijų – rizikos valdymo, atitikties užtikrinimo ir vidaus audito – kasdienio vykdymo valdymą ir finansinių išteklių valdymą, finansų planavimą ir finansinę atskaitomybę (angl. key function holders), jeigu jie nėra valdymo organo nariai, visada būtų nepriekaištingos reputacijos, veiktų sąžiningai, dorai, savarankiškai, turėtų kvalifikaciją ir patirtį, leidžiančią eiti pareigas, mutatis mutandis taikant Bankų įstatymo 34 straipsnio 1, 2, 4–9, 12, 13, 15–17 dalių reikalavimus.
 
 Straipsnio pakeitimai:
 [Nr. XIV-768](../../pakeitimai/2021/XIV-768.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26897
 [Nr. XV-851](../../pakeitimai/2026/XV-851.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06960
+[Nr. XV-937](../../pakeitimai/2026/XV-937.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08783
 
 ANTRASIS1 SKIRSNIS
-ĮMONIŲ, PRIKLAUSANČIŲ FINANSŲ KONGLOMERATUI, ĮTRAUKIMAS Į VIEŠĄJĮ SĄRAŠĄ
+FINANSŲ KONTROLIUOJANČIŲJŲ BENDROVIŲ IR MIŠRIOS VEIKLOS FINANSŲ KONTROLIUOJANČIŲJŲ ĮMONIŲ ĮRAŠYMAS Į VIEŠĄJĮ SĄRAŠĄ
+Pakeistas skirsnio pavadinimas:
+[Nr. XV-937](../../pakeitimai/2026/XV-937.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08783
 
-121 straipsnis. Įmonių, priklausančių finansų konglomeratui, viešasis sąrašas
+121 straipsnis. Finansų kontroliuojančiųjų bendrovių ir mišrios veiklos finansų kontroliuojančiųjų įmonių viešasis sąrašas
 
-1. Finansų kontroliuojančioji bendrovė, veikianti kaip patronuojančioji įmonė Lietuvos Respublikoje arba kitoje valstybėje narėje, arba mišrios veiklos finansų kontroliuojančioji įmonė, veikianti kaip patronuojančioji įmonė Lietuvos Respublikoje arba kitoje valstybėje narėje, kreipiasi į Lietuvos Respublikos priežiūros instituciją dėl įrašymo į Įmonių, priklausančių finansų konglomeratui, viešąjį sąrašą (toliau – Sąrašas). Kitos finansų kontroliuojančiosios bendrovės arba mišrios veiklos finansų kontroliuojančiosios įmonės kreipiasi į Lietuvos Respublikos priežiūros instituciją dėl įrašymo į Sąrašą, kai savo veikloje privalo laikytis Bankų įstatymo ir kai reikalaujama, kad jos iš dalies konsoliduotai laikytųsi Reglamento (ES) Nr. 575/2013 reikalavimų.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-2716](../../pakeitimai/2024/XIV-2716.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11239
+1. Patronuojančioji finansų kontroliuojančioji bendrovė Lietuvos Respublikoje, Europos Sąjungos patronuojančioji finansų kontroliuojančioji bendrovė, patronuojančioji mišrios veiklos finansų kontroliuojančioji įmonė Lietuvos Respublikoje, Europos Sąjungos patronuojančioji mišrios veiklos finansų kontroliuojančioji įmonė kreipiasi į Lietuvos Respublikos priežiūros instituciją dėl įrašymo į Finansų kontroliuojančiųjų bendrovių ir mišrios veiklos finansų kontroliuojančiųjų įmonių viešąjį sąrašą (toliau – Sąrašas) Lietuvos Respublikos priežiūros institucijos nustatyta tvarka. Kitos finansų kontroliuojančiosios bendrovės arba mišrios veiklos finansų kontroliuojančiosios įmonės kreipiasi į Lietuvos Respublikos priežiūros instituciją dėl įrašymo į Sąrašą Lietuvos Respublikos priežiūros institucijos nustatyta tvarka, kai reikalaujama, kad jos iš dalies konsoliduotai laikytųsi šio įstatymo, Bankų įstatymo, Reglamento (ES) Nr. 575/2013, jų įgyvendinamųjų teisės aktų, kitų susijusių Europos Sąjungos teisės aktų, nustatančių riziką ribojančius reikalavimus kredito įstaigoms, reikalavimų, arba kai jos yra paskirtos subjektais, atsakingais už finansinei grupei taikomų riziką ribojančių reikalavimų konsoliduoto laikymosi užtikrinimą ir turinčiais visas būtinas priemones ir įgaliojimus, kad reikalavimų būtų laikomasi, (toliau šiame straipsnyje – paskirtasis subjektas).
 
-2. Šio straipsnio 1 dalyje nurodyta tarpinė patronuojančioji įmonė, veikianti Lietuvos Respublikoje arba kitoje valstybėje narėje, turi gauti kredito įstaigos licenciją arba turi būti įrašyta į Sąrašą šio įstatymo 121 straipsnyje nustatyta tvarka. Ši nuostata netaikoma šio straipsnio 4 dalyje nustatytais atvejais.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-2716](../../pakeitimai/2024/XIV-2716.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11239
+2. Lietuvos Respublikos priežiūros institucija reguliariai, bet ne rečiau kaip kartą per metus, peržiūri prižiūrimos įstaigos, subjekto, prašančio išduoti licenciją pagal Bankų įstatymo 9 straipsnį, arba paskirtojo subjekto patronuojančiąsias įmones, kad įsitikintų, ar ši įstaiga arba nurodyti subjektai teisingai nustatė įmonę, kuri atitinka kriterijus, pagal kuriuos ją galima laikyti patronuojančiąja finansų kontroliuojančiąja bendrove Lietuvos Respublikoje arba Europos Sąjungos patronuojančiąja finansų kontroliuojančiąja bendrove, arba patronuojančiąja mišrios veiklos finansų kontroliuojančiąja įmone Lietuvos Respublikoje, arba Europos Sąjungos patronuojančiąja mišrios veiklos finansų kontroliuojančiąja įmone.
 
-3. Kai kartu su prašymu dėl įrašymo į Sąrašą kreipiamasi dėl kvalifikuotosios įstatinio kapitalo ir (arba) balsavimo teisių dalies įsigijimo Bankų įstatymo 24 straipsnyje nustatyta tvarka, Bankų įstatymo 25 straipsnio 4 dalyje nustatyto vertinimo laikotarpio trukmės skaičiavimas sustabdomas ilgesniam negu 20 darbo dienų laikotarpiui, iki nagrinėjamas prašymas dėl įrašymo į Sąrašą. Priėmus sprendimą įrašyti arba atsisakyti įrašyti įstaigą į Sąrašą, Bankų įstatymo 25 straipsnio 4 dalyje nustatyto vertinimo laikotarpio trukmės skaičiavimas atnaujinamas. Priežiūros institucija, atsakinga už Bankų įstatymo 24 straipsnyje nustatytą vertinimą, koordinuoja veiksmus kartu su priežiūros institucija, atliekančia jungtinę (konsoliduotą) priežiūrą, jeigu ji nėra Lietuvos Respublikos priežiūros institucija, ir su kitos valstybės narės, kurioje įsisteigė finansų kontroliuojančioji bendrovė arba mišrios veiklos finansų kontroliuojančioji įmonė, priežiūros institucija.
+3. Kai šio straipsnio 2 dalyje nurodyti subjektai – įstaiga, subjektas, prašantis išduoti licenciją pagal Bankų įstatymo 9 straipsnį, paskirtasis subjektas – įsteigti Lietuvos Respublikoje, o šių subjektų patronuojančiosios įmonės įsteigtos kitose valstybėse narėse, Lietuvos Respublikos priežiūros institucija, atlikdama šio straipsnio 2 dalyje nurodytą peržiūrą, bendradarbiauja su tų kitų valstybių narių priežiūros institucijomis.
 
-4. Lietuvos Respublikos priežiūros institucija atsisako įrašyti įstaigą į Sąrašą, jeigu:
+4. Lietuvos Respublikos priežiūros institucija savo interneto svetainėje skelbia ir kiekvienais metais atnaujina Sąrašą, taip pat finansų kontroliuojančiųjų bendrovių ir mišrios veiklos finansų kontroliuojančiųjų įmonių, kurioms netaikomas įrašymo į Sąrašą reikalavimas, sąrašą. Jeigu įrašymo į Sąrašą reikalavimas netaikomas, skelbiamame sąraše taip pat nurodomas paskirtasis subjektas.
+
+5. Kreipiantis dėl įrašymo į Sąrašą, Lietuvos Respublikos priežiūros institucijai ir priežiūros institucijai, atsakingai už jungtinę (konsoliduotą) priežiūrą, jeigu ji nėra Lietuvos Respublikos priežiūros institucija, atitinkamos priežiūros institucijos nustatyta tvarka turi būti pateiktas prašymas ir priežiūros institucijos nustatytus reikalavimus atitinkantys dokumentai ir (arba) duomenys apie:
+
+1) finansinės grupės, kuriai priklauso finansų kontroliuojančioji bendrovė arba mišrios veiklos finansų kontroliuojančioji įmonė, organizacinę struktūrą, patronuojančiąsias įmones (jeigu tokių ji turi), patronuojamąsias įmones, taip pat kiekvieno iš finansinės grupės subjektų vykdomos veiklos vietą ir rūšį;
+
+2) finansų kontroliuojančiosios bendrovės arba mišrios veiklos finansų kontroliuojančiosios įmonės vadovus (bent du vadovus) ir apie jų atitiktį Bankų įstatymo 34 straipsnio 2 dalyje nustatytiems reikalavimams;
+
+3) kvalifikuotąją įstatinio kapitalo ir (arba) balsavimo teisių dalį turinčius asmenis arba, jeigu tokių asmenų nėra, 20 didžiausią įstatinio kapitalo ir (arba) balsavimo teisių dalį turinčių asmenų (pateikiama, kai viena iš finansų kontroliuojančiosios bendrovės arba mišrios veiklos finansų kontroliuojančiosios įmonės patronuojamųjų įmonių yra kredito įstaiga). Nustatant kvalifikuotąją įstatinio kapitalo ir (arba) balsavimo teisių dalį, atsižvelgiama į Lietuvos Respublikos vertybinių popierių įstatymo 15 straipsnyje nustatytą asmens turimų balsų skaičiavimo tvarką;
+
+4) finansinės grupės organizacinę vidaus struktūrą ir pareigų paskirstymą finansinėje grupėje;
+
+5) bet kokią kitą informaciją, kuri gali būti reikalinga šio straipsnio 7 ir 8 dalyse nurodytiems veiksmams atlikti.
+
+6. Kai kartu su prašymu dėl įrašymo į Sąrašą arba prašymu, kad nebūtų taikomas įrašymo į Sąrašą reikalavimas pagal šio straipsnio 8 dalį, kreipiamasi dėl licencijos išdavimo Bankų įstatymo 9 straipsnyje nustatyta tvarka, dėl kvalifikuotosios įstatinio kapitalo ir (arba) balsavimo teisių dalies įsigijimo Bankų įstatymo 24 ir 25 straipsniuose nustatyta tvarka arba reikšmingos įstatinio kapitalo ir (arba) balsavimo teisių dalies įsigijimo Bankų įstatymo 562 straipsnio 1 dalyje nustatyta tvarka, Bankų įstatymo 25 straipsnio 4 dalyje arba 562 straipsnio 7 dalyje nustatyto vertinimo laikotarpio trukmės skaičiavimas sustabdomas, kol užbaigiamos šio straipsnio 1 arba 8 dalyje nustatytos procedūros. Lietuvos Respublikos priežiūros institucija, atsakinga už Bankų įstatymo 25 straipsnio 4 dalyje arba 562 straipsnio 7 dalyje nurodytus vertinimus, koordinuoja veiksmus kartu su priežiūros institucija, atsakinga už jungtinę (konsoliduotą) priežiūrą, jeigu ji nėra Lietuvos Respublikos priežiūros institucija, ir, kai tai nėra ta pati priežiūros institucija, – su kitos valstybės narės, kurioje įsisteigė finansų kontroliuojančioji bendrovė arba mišrios veiklos finansų kontroliuojančioji įmonė, priežiūros institucija.
+
+7. Lietuvos Respublikos priežiūros institucija atsisako įrašyti šio straipsnio 1 dalyje nurodytus subjektus į Sąrašą, jeigu:
 
 1) pateikti ne visi dokumentai ir duomenys arba pateikti dokumentai ar duomenys turi trūkumų, kurie nebuvo ištaisyti per Lietuvos Respublikos priežiūros institucijos nustatytą terminą trūkumams pašalinti;
 
-2) grupės organizacinė vidaus struktūra ir pareigų paskirstymas grupėje neužtikrina, kad konsoliduotai arba iš dalies konsoliduotai būtų laikomasi šiame įstatyme ir Reglamente (ES) Nr. 575/2013 nustatytų reikalavimų, todėl nesudaromos sąlygos veiksmingai koordinuoti visų finansų kontroliuojančiųjų bendrovių arba mišrios veiklos finansų kontroliuojančiųjų įmonių patronuojamųjų įmonių veiklą, be kita ko, prireikus tinkamai paskirstant užduotis patronuojamosioms įmonėms, neleisti kilti konfliktams grupėje arba juos valdyti ir užtikrinti, kad visoje grupėje būtų laikomasi patronuojančiosios finansų kontroliuojančiosios bendrovės arba patronuojančiosios mišrios veiklos finansų kontroliuojančiosios įmonės grupės mastu nustatytos grupės organizacinės vidaus struktūros ir pareigų paskirstymo grupėje politikos;
+2) finansinės grupės organizacinė vidaus struktūra ir pareigų paskirstymas finansinėje grupėje neužtikrina, kad konsoliduotai arba iš dalies konsoliduotai būtų laikomasi šiame įstatyme, Bankų įstatyme, Reglamente (ES) Nr. 575/2013, jų įgyvendinamuosiuose teisės aktuose, kituose susijusiuose Europos Sąjungos teisės aktuose, nustatančiuose riziką ribojančius reikalavimus kredito įstaigoms, nustatytų reikalavimų, todėl nesudaromos sąlygos veiksmingai koordinuoti visų finansų kontroliuojančiosios bendrovės arba mišrios veiklos finansų kontroliuojančiosios įmonės patronuojamųjų įmonių veiklą, be kita ko, prireikus tinkamai paskirstant užduotis patronuojamosioms įmonėms, neleisti kilti konfliktams finansinėje grupėje arba juos valdyti ir užtikrinti, kad visoje finansinėje grupėje būtų laikomasi patronuojančiosios finansų kontroliuojančiosios bendrovės Lietuvos Respublikoje arba Europos Sąjungos patronuojančiosios finansų kontroliuojančiosios bendrovės, arba patronuojančiosios mišrios veiklos finansų kontroliuojančiosios įmonės Lietuvos Respublikoje, arba Europos Sąjungos patronuojančiosios mišrios veiklos finansų kontroliuojančiosios įmonės finansinės grupės mastu nustatytos politikos;
 
-3) grupės, kuriai priklauso finansų kontroliuojančioji bendrovė arba mišrios veiklos finansų kontroliuojančioji įmonė, organizacinė vidaus struktūra gali trukdyti Lietuvos Respublikos priežiūros institucijai atlikti patronuojamųjų įmonių arba patronuojančiųjų įmonių priežiūrą, įvertinus finansų kontroliuojančiosios bendrovės arba mišrios veiklos finansų kontroliuojančiosios įmonės poziciją daugiapakopėje grupėje, vaidmenį grupėje ir akcijų paketo struktūrą;
+3) finansinės grupės, kuriai priklauso finansų kontroliuojančioji bendrovė arba mišrios veiklos finansų kontroliuojančioji įmonė, organizacinė struktūra gali trukdyti Lietuvos Respublikos priežiūros institucijai atlikti patronuojamųjų įmonių arba patronuojančiųjų įmonių individualią, jungtinę (konsoliduotą) ir, kai taikoma, iš dalies konsoliduotą priežiūrą, visų pirma įvertinus finansų kontroliuojančiosios bendrovės arba mišrios veiklos finansų kontroliuojančiosios įmonės poziciją daugiapakopėje finansinėje grupėje, vaidmenį joje ir balsavimo teisių struktūrą;
 
-4) mišrios veiklos finansų kontroliuojančioji įmonė glaudžiu ryšiu susijusi su asmeniu iš tokios valstybės (ne valstybės narės), kurios teisės aktai, reglamentuojantys šio asmens veiklą, ar tų teisės aktų laikymosi užtikrinimo sunkumai gali trukdyti Lietuvos Respublikos priežiūros institucijai atlikti grupės priežiūrą;
+4) finansų kontroliuojančioji bendrovė arba mišrios veiklos finansų kontroliuojančioji įmonė glaudžiu ryšiu susijusi su asmeniu iš tokios valstybės (ne valstybės narės), kurios teisės aktai, reglamentuojantys šio asmens veiklą, ar tų teisės aktų laikymosi užtikrinimo sunkumai gali trukdyti Lietuvos Respublikos priežiūros institucijai atlikti finansinės grupės priežiūrą;
 
 5) vadovai neatitinka šio įstatymo 12 straipsnyje nustatytų reikalavimų;
 
-6) įstaigos kvalifikuotąją įstatinio kapitalo ir (arba) balsavimo teisių dalį turintys asmenys neatitinka Bankų įstatymo 9 ir 24 straipsniuose nustatytų reikalavimų.
+6) šio straipsnio 1 dalyje nurodytų subjektų kvalifikuotąją įstatinio kapitalo ir (arba) balsavimo teisių dalį turintys asmenys neatitinka Bankų įstatymo 9 ir 24 straipsniuose nustatytų reikalavimų.
 
-5. Šio straipsnio nuostatos netaikomos, kai:
+8. Finansų kontroliuojančioji bendrovė arba mišrios veiklos finansų kontroliuojančioji įmonė turi teisę prašyti Lietuvos Respublikos priežiūros institucijos, kai ji atsakinga už jungtinę (konsoliduotą) priežiūrą, kad joms nebūtų taikomas įrašymo į Sąrašą reikalavimas, Lietuvos Respublikos priežiūros institucijos nustatyta tvarka. Lietuvos Respublikos priežiūros institucija netaiko įrašymo į Sąrašą reikalavimo, kai tenkinamos visos šios sąlygos:
 
 1) finansų kontroliuojančiosios bendrovės pagrindinė veikla yra patronuojamųjų įmonių akcijų įsigijimas arba mišrios veiklos finansų kontroliuojančiosios įmonės pagrindinė veikla, susijusi su įstaigomis arba finansų įstaigomis, yra patronuojamųjų įmonių akcijų įsigijimas;
 
-2) finansų kontroliuojančioji bendrovė arba mišrios veiklos finansų kontroliuojančioji įmonė nėra įvardyta kaip pertvarkytinas subjektas kurioje nors iš grupės pertvarkytinų grupių, vadovaujantis atitinkamos pertvarkymo institucijos pagal Finansinio tvarumo įstatymą nustatyta pertvarkymo strategija;
+2) finansų kontroliuojančioji bendrovė arba mišrios veiklos finansų kontroliuojančioji įmonė nėra įvardyta kaip pertvarkytinas finansų sektoriaus subjektas kurioje nors iš finansinės grupės pertvarkytinų grupių, vadovaujantis atitinkamos pertvarkymo institucijos pagal Finansinio tvarumo įstatymą arba kitus finansų sektoriaus subjektų pertvarkymą reglamentuojančius teisės aktus nustatyta pertvarkymo strategija;
 
-3) patronuojamoji kredito įstaiga paskirta įstaiga, atsakinga už grupei taikomų riziką ribojančių reikalavimų konsoliduoto laikymosi užtikrinimą, ir jai suteiktos visos būtinos priemonės ir įgaliojimai toms pareigoms atlikti;
+3) patronuojamoji kredito įstaiga arba patronuojamoji finansų kontroliuojančioji bendrovė, įrašyta į Sąrašą, ar patronuojamoji mišrios veiklos finansų kontroliuojančioji įmonė, įrašyta į Sąrašą, paskiriama paskirtuoju subjektu;
 
-4) finansų kontroliuojančioji bendrovė arba mišrios veiklos finansų kontroliuojančioji įmonė nedalyvauja priimant valdymo, veiklos ar finansinius sprendimus, darančius poveikį grupei arba jos patronuojamosioms įmonėms, kurios yra įstaigos arba finansų įstaigos;
+4) finansų kontroliuojančioji bendrovė arba mišrios veiklos finansų kontroliuojančioji įmonė nedalyvauja priimant valdymo, veiklos ar finansinius sprendimus, darančius poveikį finansinei grupei arba jos patronuojamosioms įmonėms, kurios yra įstaigos arba finansų įstaigos;
 
-5) nėra kliūčių atlikti grupės jungtinę (konsoliduotą) priežiūrą.
+5) nėra kliūčių atlikti finansinės grupės jungtinę (konsoliduotą) priežiūrą.
 
-6. Finansų kontroliuojančiosios bendrovės arba mišrios veiklos finansų kontroliuojančiosios įmonės, kurioms pagal šio straipsnio 5 dalį netaikomos šio straipsnio nuostatos, turi Lietuvos Respublikos priežiūros institucijai pateikti tai pagrindžiančius dokumentus ir informaciją, taip pat jos turi būti įtraukiamos į konsolidavimo pagal šį įstatymą ir Reglamentą (ES) Nr. 575/2013 taikymo sritį.
+9. Finansų kontroliuojančiosios bendrovės arba mišrios veiklos finansų kontroliuojančiosios įmonės, kurioms netaikomas įrašymo į Sąrašą reikalavimas, turi būti įtraukiamos į konsolidavimo pagal šį įstatymą, Bankų įstatymą ir Reglamentą (ES) Nr. 575/2013 taikymo sritį Lietuvos Respublikos priežiūros institucijos nustatyta tvarka.
 
-7. Lietuvos Respublikos priežiūros institucija nuolat stebi, kaip laikomasi šio straipsnio 4 dalyje arba, kai taikytina, 5 dalyje nurodytų sąlygų, ir prireikus taiko priežiūros priemones jungtinės (konsoliduotos) priežiūros tęstinumui ir vientisumui užtikrinti arba atkurti, atsižvelgdama į konkretų atvejį, ir šiame įstatyme bei Reglamente (ES) Nr. 575/2013 nustatytų reikalavimų konsoliduotam laikymuisi užtikrinti. Mišrios veiklos finansų kontroliuojančiajai įmonei priežiūros priemonės taikomos atsižvelgiant į poveikį finansų konglomeratui.
+10. Lietuvos Respublikos priežiūros institucija, atsakinga už jungtinę (konsoliduotą) priežiūrą, kiekvienu konkrečiu atveju gali leisti, kad finansų kontroliuojančiosios bendrovės arba mišrios veiklos finansų kontroliuojančiosios įmonės, kurioms netaikomas įrašymo į Sąrašą reikalavimas, nebūtų įtrauktos į konsolidavimo taikymo sritį, jeigu tenkinamos visos šios sąlygos:
 
-8. Šio straipsnio 7 dalyje nurodytos priežiūros priemonės yra:
+1) ši išimtis nedaro poveikio patronuojamosios kredito įstaigos arba finansinės grupės priežiūros veiksmingumui;
 
-1) laikinai, iki yra pagrindas, sustabdyti (apriboti) finansų kontroliuojančiosios bendrovės arba mišrios veiklos finansų kontroliuojančiosios įmonės naudojimąsi turimomis patronuojamųjų įmonių akcijų suteikiamomis (balsavimo) teisėmis;
+2) finansų kontroliuojančioji bendrovė arba mišrios veiklos finansų kontroliuojančioji įmonė neturi kitų nuosavybės vertybinių popierių pozicijų, išskyrus patronuojamosios kredito įstaigos, tarpinės patronuojančiosios finansų kontroliuojančiosios bendrovės ar mišrios veiklos finansų kontroliuojančiosios įmonės, kontroliuojančių patronuojamąją kredito įstaigą, nuosavybės vertybinių popierių pozicijas;
 
-2) taikyti finansų kontroliuojančiajai bendrovei, mišrios veiklos finansų kontroliuojančiajai įmonei arba vadovui Bankų įstatyme nustatytas poveikio priemones Bankų įstatymo nustatyta tvarka;
+3) finansų kontroliuojančioji bendrovė arba mišrios veiklos finansų kontroliuojančioji įmonė iš esmės nesinaudoja svertu ir neturi pozicijų, nesusijusių su jos nuosavybės teise patronuojamojoje kredito įstaigoje, tarpinėje patronuojančiojoje finansų kontroliuojančiojoje bendrovėje ar mišrios veiklos finansų kontroliuojančiojoje įmonėje, kontroliuojančiose patronuojamąją kredito įstaigą.
+
+11. Lietuvos Respublikos priežiūros institucija, kai ji atsakinga už jungtinę (konsoliduotą) priežiūrą, nuolat stebi, kaip laikomasi šio straipsnio 7 dalyje arba, kai taikytina, šio straipsnio 8 dalyje nurodytų sąlygų. Finansų kontroliuojančiosios bendrovės ir mišrios veiklos finansų kontroliuojančiosios įmonės Lietuvos Respublikos priežiūros institucijai, kai ji atsakinga už jungtinę (konsoliduotą) priežiūrą, Lietuvos Respublikos priežiūros institucijos nustatyta tvarka pateikia informaciją, kurios reikia norint nuolat stebėti finansinės grupės organizacinę struktūrą ir šio straipsnio 7 dalyje arba, kai taikytina, šio straipsnio 8 dalyje nurodytų sąlygų laikymąsi. Lietuvos Respublikos priežiūros institucija, kai ji atsakinga už jungtinę (konsoliduotą) priežiūrą, šia informacija dalijasi su valstybės narės, kurioje finansų kontroliuojančioji bendrovė arba mišrios veiklos finansų kontroliuojančioji įmonė yra įsteigta, priežiūros institucija.
+
+12. Jeigu Lietuvos Respublikos priežiūros institucija, atsakinga už jungtinę (konsoliduotą) priežiūrą, nustato, kad yra netenkinamos arba nustojo būti tenkinamos šio straipsnio 7 dalyje nustatytos sąlygos, finansų kontroliuojančiajai bendrovei arba mišrios veiklos finansų kontroliuojančiajai įmonei taiko priežiūros priemones jungtinės (konsoliduotos) priežiūros tęstinumui ir vientisumui užtikrinti arba atkurti, atsižvelgdama į konkretų atvejį, ir šiame įstatyme, Bankų įstatyme, Reglamente (ES) Nr. 575/2013, jų įgyvendinamuosiuose teisės aktuose, kituose susijusiuose Europos Sąjungos teisės aktuose, nustatančiuose riziką ribojančius reikalavimus kredito įstaigoms, nustatytų reikalavimų konsoliduotam laikymuisi užtikrinti. Mišrios veiklos finansų kontroliuojančiajai įmonei priežiūros priemonės taikomos atsižvelgiant į jų poveikį finansų konglomeratui.
+
+13. Gali būti taikomos tokios šio straipsnio 12 dalyje nurodytos priežiūros priemonės:
+
+1) sustabdyti (apriboti) finansų kontroliuojančiosios bendrovės arba mišrios veiklos finansų kontroliuojančiosios įmonės naudojimąsi turimomis patronuojamųjų įmonių akcijų suteikiamomis (balsavimo) teisėmis;
+
+2) taikyti finansų kontroliuojančiajai bendrovei, mišrios veiklos finansų kontroliuojančiajai įmonei arba jų vadovams Bankų įstatyme nustatytas poveikio priemones Bankų įstatymo nustatyta tvarka;
 
 3) duoti privalomus nurodymus finansų kontroliuojančiajai bendrovei arba mišrios veiklos finansų kontroliuojančiajai įmonei perduoti savo akcininkams dalyvavimo valdant patronuojamųjų įmonių kapitalą teises;
 
-4) laikinai paskirti kitą finansų kontroliuojančiąją bendrovę, mišrios veiklos finansų kontroliuojančiąją įmonę arba įmonę, priklausančią tai grupei, atsakingą už šiame įstatyme ir Reglamente (ES) Nr. 575/2013 nustatytų reikalavimų konsoliduotam laikymuisi užtikrinimą;
+4) laikinai paskirti kitą paskirtąjį subjektą;
 
-5) apriboti arba uždrausti dividendų mokėjimą finansų kontroliuojančiosios bendrovės arba mišrios veiklos finansų kontroliuojančiosios įmonės akcininkams;
+5) apriboti arba uždrausti dividendų ar palūkanų mokėjimą finansų kontroliuojančiosios bendrovės arba mišrios veiklos finansų kontroliuojančiosios įmonės akcininkams;
 
 6) reikalauti, kad finansų kontroliuojančioji bendrovė arba mišrios veiklos finansų kontroliuojančioji įmonė atsisakytų įstaigų arba kitų finansų sektoriaus subjektų kapitalo dalies arba ją sumažintų;
 
-7) reikalauti, kad finansų kontroliuojančiosios bendrovės arba mišrios veiklos finansų kontroliuojančiosios įmonės nedelsdamos pateiktų taikomų reikalavimų atitikties atkūrimo planą.
+7) reikalauti, kad finansų kontroliuojančiosios bendrovės arba mišrios veiklos finansų kontroliuojančiosios įmonės pateiktų taikomų reikalavimų atitikties atkūrimo nedelsiant planą.
 
-9. Jeigu Lietuvos Respublikos priežiūros institucija nustato, kad nebėra šio straipsnio 5 dalyje nustatytų sąlygų, ji informuoja apie tai finansų kontroliuojančiąją bendrovę arba mišrios veiklos finansų kontroliuojančiąją įmonę, o ši privalo kreiptis į Lietuvos Respublikos priežiūros instituciją dėl įrašymo į Sąrašą.
+14. Jeigu Lietuvos Respublikos priežiūros institucija nustato, kad nebėra šio straipsnio 8 dalyje nustatytų sąlygų, ji informuoja apie tai finansų kontroliuojančiąją bendrovę arba mišrios veiklos finansų kontroliuojančiąją įmonę, o ši privalo kreiptis į Lietuvos Respublikos priežiūros instituciją dėl įrašymo į Sąrašą Lietuvos Respublikos priežiūros institucijos nustatyta tvarka.
 
-10. Lietuvos Respublikos priežiūros institucija, vertindama pagal šio straipsnio 4 ir 5 dalis pateiktus dokumentus bei duomenis ir priimdama sprendimą dėl priežiūros priemonių taikymo, konsultuojasi su priežiūros institucija, atliekančia jungtinę (konsoliduotą) priežiūrą, jeigu ji nėra Lietuvos Respublikos priežiūros institucija. Jeigu Lietuvos Respublikos priežiūros institucija atlieka tik jungtinę (konsoliduotą) priežiūrą, ji atlieka vertinimą šio straipsnio 4, 5, 7, 8, 9 dalyse nurodytais klausimais ir šio vertinimo ataskaitą persiunčia kitos valstybės narės, kurioje įsisteigė finansų kontroliuojančioji bendrovė arba mišrios veiklos finansų kontroliuojančioji įmonė, priežiūros institucijai. Priežiūros institucija ir priežiūros institucija, atliekanti jungtinę (konsoliduotą) priežiūrą, per 2 mėnesius nuo vertinimo ataskaitos gavimo dienos priima bendrą sprendimą.
+15. Lietuvos Respublikos priežiūros institucija, vertindama pagal šio straipsnio 7, 8 ir 10 dalis pateiktus dokumentus bei duomenis ir priimdama sprendimus dėl subjektų įrašymo į Sąrašą, subjektų įrašymo į Sąrašą reikalavimų netaikymo ir subjektų neįtraukimo į konsolidavimo taikymo sritį bei dėl šio straipsnio 12 ir 13 dalyse nurodytų priežiūros priemonių taikymo, konsultuojasi su priežiūros institucija, atsakinga už jungtinę (konsoliduotą) priežiūrą, jeigu ji nėra Lietuvos Respublikos priežiūros institucija. Jeigu Lietuvos Respublikos priežiūros institucija atlieka jungtinę (konsoliduotą) priežiūrą, ji atlieka vertinimą šio straipsnio 7, 8, 10, 12, 13 dalyse nurodytais klausimais ir šio vertinimo ataskaitą persiunčia kitos valstybės narės, kurioje įsisteigė finansų kontroliuojančioji bendrovė arba mišrios veiklos finansų kontroliuojančioji įmonė, priežiūros institucijai. Priežiūros institucija ir priežiūros institucija, atsakinga už jungtinę (konsoliduotą) priežiūrą, deda pastangas per 2 mėnesius nuo vertinimo ataskaitos gavimo dienos priimti bendrą sprendimą. Kai bendras sprendimas yra priimtas, jis įgyvendinamas arba tiesiogiai taikomas valstybėje narėje, kurioje įsteigta finansų kontroliuojančioji bendrovė arba mišrios veiklos finansų kontroliuojančioji įmonė.
 
-11. Priežiūros institucija, atliekanti jungtinę (konsoliduotą) priežiūrą, pateikia bendrą sprendimą finansų kontroliuojančiajai bendrovei arba mišrios veiklos finansų kontroliuojančiajai įmonei.
+16. Lietuvos Respublikos priežiūros institucija, atsakinga už jungtinę (konsoliduotą) priežiūrą, pateikia bendrą motyvuotą sprendimą finansų kontroliuojančiajai bendrovei arba mišrios veiklos finansų kontroliuojančiajai įmonei, įsteigtai Lietuvos Respublikoje arba kitoje valstybėje narėje.
 
-12. Jeigu priežiūros institucija ir priežiūros institucija, atliekanti jungtinę (konsoliduotą) priežiūrą, per šio straipsnio 10 dalyje nurodytą terminą nepriima bendro sprendimo, priežiūros institucija ir priežiūros institucija, atliekanti jungtinę (konsoliduotą) priežiūrą, vadovaudamosi Reglamento (ES) Nr. 1093/2010 19 straipsniu, klausimą perduoda Europos bankininkystės institucijai. Šioje dalyje nurodytos priežiūros institucijos priima bendrą sprendimą, vadovaudamosi Europos bankininkystės institucijos sprendimu. Pasibaigus šio straipsnio 10 dalyje nurodytam terminui ar priėmus bendrą sprendimą, klausimas Europos bankininkystės institucijai neperduodamas.
+17. Jeigu priežiūros institucija ir priežiūros institucija, atsakinga už jungtinę (konsoliduotą) priežiūrą, per šio straipsnio 15 dalyje nurodytą terminą nepriima bendro sprendimo, priežiūros institucija ir priežiūros institucija, atsakinga už jungtinę (konsoliduotą) priežiūrą, vadovaudamosi Reglamento (ES) Nr. 1093/2010 19 straipsniu, klausimą perduoda Europos bankininkystės institucijai. Šioje dalyje nurodytos priežiūros institucijos priima bendrą sprendimą, vadovaudamosi Europos bankininkystės institucijos sprendimu. Pasibaigus šio straipsnio 15 dalyje nurodytam terminui, klausimas Europos bankininkystės institucijai neperduodamas.
 
-13. Jeigu mišrios veiklos finansų kontroliuojančiosios įmonės, įsteigtos Lietuvos Respublikoje, priežiūros institucija, atliekanti jungtinę (konsoliduotą) priežiūrą, jeigu ji nėra Lietuvos Respublikos priežiūros institucija, arba Lietuvos Respublikos priežiūros institucija pačios nėra koordinatorės, šio straipsnio 10 dalyje nurodytam bendram sprendimui priimti reikia gauti koordinatoriaus sutikimą. Kai reikia koordinatoriaus sutikimo, dėl nesutarimų kreipiamasi į Europos priežiūros instituciją – Europos bankininkystės instituciją arba Europos Parlamento ir Tarybos reglamentu (ES) Nr. 1094/2010 įsteigtą Europos draudimo ir profesinių pensijų instituciją. Europos priežiūros institucijos sprendimas nedaro poveikio įsipareigojimams pagal priežiūros institucijų veiklą reglamentuojančius teisės aktus.
+18. Jeigu finansų kontroliuojančiosios bendrovės arba mišrios veiklos finansų kontroliuojančiosios įmonės, įsteigtos Lietuvos Respublikoje, priežiūros institucija, atsakinga už jungtinę (konsoliduotą) priežiūrą, jeigu ji nėra Lietuvos Respublikos priežiūros institucija, arba Lietuvos Respublikos priežiūros institucija pačios nėra koordinatorės, nustatytos pagal šio įstatymo 13 straipsnį, sprendimams arba bendriems sprendimams šio straipsnio 7, 8, 10, 12, 13 dalyse nurodytais klausimais priimti reikia gauti koordinatoriaus sutikimą. Kai reikia koordinatoriaus sutikimo, dėl nesutarimų kreipiamasi į Europos priežiūros instituciją – Europos bankininkystės instituciją arba Reglamentu (ES) Nr. 1094/2010 įsteigtą Europos draudimo ir profesinių pensijų instituciją. Europos priežiūros institucijos sprendimas nedaro poveikio įsipareigojimams pagal priežiūros institucijų veiklą reglamentuojančius teisės aktus.
 
-14. Priežiūros institucija, atsakinga už jungtinę (konsoliduotą) priežiūrą, apie motyvuotą sprendimą atsisakyti įtraukti finansų kontroliuojančiąją bendrovę arba mišrios veiklos finansų kontroliuojančiąją įmonę į Sąrašą praneša atitinkamai finansų kontroliuojančiajai bendrovei arba mišrios veiklos finansų kontroliuojančiajai įmonei per 4 mėnesius nuo prašymo gavimo dienos. Jeigu priežiūros institucija pareikalauja papildomų dokumentų ar duomenų, sprendimas turi būti priimamas per 4 mėnesius nuo papildomų dokumentų ar duomenų gavimo dienos.
+19. Lietuvos Respublikos priežiūros institucija, atsakinga už jungtinę (konsoliduotą) priežiūrą, apie motyvuotą sprendimą atsisakyti įrašyti finansų kontroliuojančiąją bendrovę arba mišrios veiklos finansų kontroliuojančiąją įmonę į Sąrašą arba motyvuotą sprendimą atsisakyti netaikyti joms įrašymo į Sąrašą reikalavimų praneša atitinkamai finansų kontroliuojančiajai bendrovei arba mišrios veiklos finansų kontroliuojančiajai įmonei per 4 mėnesius nuo prašymo gavimo dienos arba, jeigu priežiūros institucija pareikalauja papildomų dokumentų ar duomenų, – per 4 mėnesius nuo papildomų dokumentų ar duomenų gavimo dienos, bet ne vėliau kaip per 6 mėnesius nuo prašymo gavimo dienos. Sprendime atsisakyti įrašyti finansų kontroliuojančiąją bendrovę arba mišrios veiklos finansų kontroliuojančiąją įmonę į Sąrašą gali būti nurodytos ir šio straipsnio 12 ir 13 dalyse nurodytos priežiūros priemonės.
 
-15. Sprendimas įrašyti finansų kontroliuojančiąją bendrovę arba mišrios veiklos finansų kontroliuojančiąją įmonę į Sąrašą priimamas per 6 mėnesius nuo prašymo gavimo dienos. Sprendime atsisakyti įrašyti įstaigą į Sąrašą gali būti nurodytos ir priežiūros priemonės.
+20. Sprendimas įrašyti finansų kontroliuojančiąją bendrovę arba mišrios veiklos finansų kontroliuojančiąją įmonę į Sąrašą arba sprendimas netaikyti joms įrašymo į Sąrašą reikalavimų priimamas per 6 mėnesius nuo prašymo gavimo dienos.
 
-16. Finansų kontroliuojančiosios bendrovės ir mišrios veiklos finansų kontroliuojančiosios įmonės, įsteigtos Lietuvos Respublikoje ir turinčios kredito įstaigos veiklos licenciją, kreipiasi į Lietuvos Respublikos priežiūros instituciją dėl įrašymo į Sąrašą ir per 5 darbo dienas nuo šio kreipimosi dienos įrašomos į Sąrašą netaikant šio straipsnio 2 dalies nuostatų.
+Straipsnio pakeitimai:
+[Nr. XV-937](../../pakeitimai/2026/XV-937.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08783
 
-122 straipsnis. Tarpinės patronuojančiosios įmonės Lietuvos Respublikoje
+122 straipsnis. Tarpinės Europos Sąjungos patronuojančiosios įmonės
 
-1. Dvi ar daugiau tai pačiai užsienio valstybės grupei priklausančių įmonių, iš kurių bent viena turi buveinę Lietuvos Respublikoje ir kurioms taikomos šiame įstatyme ir Reglamente (ES) Nr. 575/2013 nustatytos jungtinės (konsoliduotos) priežiūros nuostatos, turi turėti vieną valstybėje narėje įsteigtą tarpinę patronuojančiąją įmonę, išskyrus šio straipsnio 3 ir 4 dalyse nustatytus atvejus.
+1. Dvi ar daugiau valstybėse narėse įsteigtų tai pačiai užsienio valstybės grupei priklausančių įstaigų, iš kurių bent viena įsteigta Lietuvos Respublikoje, turi turėti vieną valstybėje narėje įsteigtą tarpinę Europos Sąjungos patronuojančiąją įmonę, išskyrus šio straipsnio 3 ir 4 dalyse nustatytus atvejus.
 
-2. Šio straipsnio 1 dalyje nurodyta tarpinė patronuojančioji įmonė, kai ji turi buveinę Lietuvos Respublikoje, turi gauti kredito įstaigos licenciją arba turi būti įrašyta į Sąrašą šio įstatymo 121 straipsnyje nustatyta tvarka. Ši nuostata netaikoma šio straipsnio 4 dalyje nustatytais atvejais.
+2. Šio straipsnio 1 dalyje nurodyta tarpinė Europos Sąjungos patronuojančioji įmonė, kai ji įsteigta Lietuvos Respublikoje, turi gauti kredito įstaigos licenciją arba turi būti įrašyta į Sąrašą šio įstatymo 121 straipsnyje nustatyta tvarka. Ši nuostata netaikoma šio straipsnio 5 dalyje nustatytais atvejais.
 
-3. Lietuvos Respublikos priežiūros institucija gali leisti šio straipsnio 1 dalyje nurodytoms įmonėms turėti dvi tarpines patronuojančiąsias įmones, kai iš jai pateiktos informacijos darytina išvada, kad vienos tarpinės patronuojančiosios įmonės įsteigimas būtų nesuderinamas su privalomu veiklos atskyrimo reikalavimu, kuris nustatytas pagal užsienio valstybės, kurioje yra užsienio valstybės grupės pagrindinės patronuojančiosios įmonės pagrindinė buveinė, taisykles arba kurį nustato tos užsienio valstybės priežiūros institucijos.
+3. Lietuvos Respublikos priežiūros institucija turi teisę leisti šio straipsnio 1 dalyje nurodytoms įstaigoms turėti dvi tarpines Europos Sąjungos patronuojančiąsias įmones, kai iš jai pateiktos informacijos darytina išvada, kad vienos tarpinės Europos Sąjungos patronuojančiosios įmonės įsteigimas būtų nesuderinamas su privalomu veiklos atskyrimo reikalavimu, kuris nustatytas pagal užsienio valstybės, kurioje yra užsienio valstybės grupės pagrindinės patronuojančiosios įstaigos pagrindinė buveinė, taisykles arba kurį nustato tos užsienio valstybės priežiūros institucijos.
 
-4. Šio straipsnio 1 dalyje nurodytos įmonės turi turėti dvi tarpines patronuojančiąsias įmones, kai, už tarpinės patronuojančiosios įmonės pertvarkymą atsakingos institucijos vertinimu, sėkmingo pertvarkymo galimybė būtų mažiau veiksminga už dviejų tarpinių Europos Sąjungos patronuojančiųjų įmonių pertvarkymą.
+4. Šio straipsnio 1 dalyje nurodytos įstaigos turi teisę turėti dvi tarpines Europos Sąjungos patronuojančiąsias įmones, kai, už tarpinės Europos Sąjungos patronuojančiosios įmonės pertvarkymą atsakingos institucijos vertinimu, sėkmingo pertvarkymo galimybė būtų mažiau veiksminga už dviejų tarpinių Europos Sąjungos patronuojančiųjų įmonių pertvarkymą.
 
-5. Kai nė viena iš šio straipsnio 1 dalyje nurodytų įmonių nėra kredito įstaiga arba kai turi būti įsteigta antra tarpinė patronuojančioji įmonė vykdant investicinę veiklą, tarpinė patronuojančioji įmonė arba antra tarpinė patronuojančioji įmonė gali būti finansų maklerio įmonė, turinti Finansinių priemonių rinkų įstatymo 6 straipsnyje nurodytą finansų maklerio įmonės licenciją.
+5. Kai nė viena iš šio straipsnio 1 dalyje nurodytų įstaigų nėra kredito įstaiga arba kai turi būti įsteigta antra tarpinė Europos Sąjungos patronuojančioji įmonė vykdant investicinę veiklą, tarpinė Europos Sąjungos patronuojančioji įmonė arba antra tarpinė Europos Sąjungos patronuojančioji įmonė gali būti finansų maklerio įmonė, turinti Finansinių priemonių rinkų įstatymo 6 straipsnyje nurodytą finansų maklerio įmonės licenciją arba, jeigu tarpinė Europos Sąjungos patronuojančioji įmonė įsteigta kitoje valstybėje narėje, licenciją pagal analogiškas kitos valstybės narės teisės aktų nuostatas.
 
-6. Šio straipsnio 1–5 dalys netaikomos, jeigu bendra užsienio valstybės grupės, nurodytos šio straipsnio 7 dalyje, turto valstybėse narėse vertė, apskaičiuota šio straipsnio 8 dalyje nustatyta tvarka, yra mažesnė negu 40 milijardų eurų.
+6. Šio straipsnio 1–5 dalys netaikomos, jeigu bendra užsienio valstybės grupės turto valstybėse narėse vertė, apskaičiuota šio straipsnio 8 dalyje nustatyta tvarka, yra mažesnė negu 40 milijardų eurų.
 
-7. Užsienio valstybės grupei priklausanti įmonė – įmonė, turinti buveinę Lietuvos Respublikoje, kuri atitinka bent vieną iš šių kriterijų:
+7. Užsienio valstybės grupei priklausanti įstaiga, įsteigta Lietuvos Respublikoje, turi atitikti bent vieną iš šių kriterijų:
 
-1) įmonė turi tarpinę Europos Sąjungos patronuojančiąją įmonę;
+1) įstaiga turi tarpinę Europos Sąjungos patronuojančiąją įmonę;
 
-2) įmonė yra tarpinė Europos Sąjungos patronuojančioji įmonė;
+2) įstaiga yra tarpinė Europos Sąjungos patronuojančioji įmonė;
 
-3) įmonė yra vienintelė užsienio valstybės grupės įmonė Europos Sąjungoje;
+3) įstaiga yra vienintelė užsienio valstybės grupės įmonė Europos Sąjungoje;
 
-4) įmonė priklauso užsienio valstybės grupei, kurios bendra turto valstybėse narėse vertė yra mažesnė negu 40 milijardų eurų.
+4) įstaiga priklauso užsienio valstybės grupei, kurios bendra turto valstybėse narėse vertė yra mažesnė negu 40 milijardų eurų.
 
 8. Bendra užsienio valstybės grupės turto valstybėse narėse vertė ‒ nurodyto turto suma:
 
-1) kiekvienos valstybėse narėse esančios užsienio valstybės grupei priklausančios įmonės turto pagal jos konsoliduotą balansą arba pagal jos atskirą balansą, kai įstaigos balansas nėra konsoliduotas, bendra vertė;
+1) kiekvienos valstybėse narėse esančios užsienio valstybės grupei priklausančios įstaigos turto pagal jos konsoliduotą balansą arba pagal jos atskirą balansą, kai įstaigos balansas nėra konsoliduotas, bendra vertė;
 
-2) kiekvieno užsienio valstybės grupės filialo, gavusio leidimą vykdyti veiklą Europos Sąjungoje pagal šį įstatymą, Bankų įstatymą, Centrinių kredito unijų įstatymą arba 2014 m. gegužės 15 d. Europos Parlamento ir Tarybos reglamentą (ES) Nr. 600/2014 dėl finansinių priemonių rinkų, kuriuo iš dalies keičiamas Reglamentas (ES) Nr. 648/2012 (su visais pakeitimais), turto bendra vertė.
+2) kiekvieno užsienio valstybės grupės filialo, gavusio leidimą vykdyti veiklą Lietuvos Respublikoje arba kitoje valstybėje narėje pagal 2014 m. gegužės 15 d. Europos Parlamento ir Tarybos reglamentą (ES) Nr. 600/2014 dėl finansinių priemonių rinkų, kuriuo iš dalies keičiamas Reglamentas (ES) Nr. 648/2012, su visais pakeitimais, Bankų įstatymą, Finansinių priemonių rinkų įstatymą arba analogiškus kitų valstybių narių teisės aktus, turto bendra vertė.
 
-9. Lietuvos Respublikos priežiūros institucija teikia Europos bankininkystės institucijai informaciją apie Lietuvos Respublikoje veikiančias užsienio valstybės grupes:
+9. Lietuvos Respublikos priežiūros institucija teikia Europos bankininkystės institucijai informaciją apie Lietuvos Respublikoje veikiančias užsienio valstybių grupes:
 
 1) užsienio valstybės grupei priklausančių prižiūrimų įstaigų pavadinimus ir turto bendrą vertę;
 
-2) Lietuvos Respublikoje veikiančių filialų, licencijuotų pagal Bankų įstatymą, Finansinių priemonių rinkų įstatymą arba Reglamentą (ES) Nr. 600/2014, pavadinimus, šių filialų turto bendrą vertę ir finansines paslaugas, kurias jie gali teikti pagal gautą licenciją;
+2) Lietuvos Respublikoje veikiančių filialų, licencijuotų pagal Reglamentą (ES) Nr. 600/2014, Bankų įstatymą arba Finansinių priemonių rinkų įstatymą, pavadinimus, šių filialų turto bendrą vertę ir finansines paslaugas, kurias jie gali teikti pagal gautą licenciją;
 
-3) Lietuvos Respublikoje veikiančios tarpinės patronuojančiosios įmonės pavadinimą ir rūšį, nustatytą šio straipsnio 2 dalyje, taip pat užsienio valstybės grupės, kuriai priklauso tarpinė patronuojančioji įmonė, pavadinimą.
+3) Lietuvos Respublikoje įsteigtos tarpinės Europos Sąjungos patronuojančiosios įmonės pavadinimą ir rūšį, nustatytą šio straipsnio 2 ir 5 dalyse, taip pat užsienio valstybės grupės, kuriai priklauso tarpinė Europos Sąjungos patronuojančioji įmonė, pavadinimą.
+
+Straipsnio pakeitimai:
+[Nr. XV-937](../../pakeitimai/2026/XV-937.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08783
 
 Papildyta skirsniu:
 [Nr. XIV-768](../../pakeitimai/2021/XIV-768.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26897
@@ -612,7 +644,9 @@ Punkto pakeitimai:
 [Nr. XIV-830](../../pakeitimai/2021/XIV-830.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27722
 [Nr. XV-851](../../pakeitimai/2026/XV-851.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06960
 
-2. 2013 m. birželio 26 d. Europos Parlamento ir Tarybos direktyva 2013/36/ES dėl galimybės verstis kredito įstaigų veikla ir dėl riziką ribojančios kredito įstaigų ir investicinių įmonių priežiūros, kuria iš dalies keičiama Direktyva 2002/87/EB ir panaikinamos direktyvos 2006/48/EB bei 2006/49/EB, su paskutiniais pakeitimais, padarytais 2019 m. gegužės 20 d. Europos Parlamento ir Tarybos direktyva (ES) 2019/878.
+2. 2013 m. birželio 26 d. Europos Parlamento ir Tarybos direktyva 2013/36/ES dėl galimybės verstis kredito įstaigų veikla ir dėl riziką ribojančios kredito įstaigų priežiūros, kuria iš dalies keičiama Direktyva 2002/87/EB ir panaikinamos direktyvos 2006/48/EB bei 2006/49/EB, su paskutiniais pakeitimais, padarytais 2024 m. gegužės 31 d. Europos Parlamento ir Tarybos direktyva (ES) 2024/1619.
+Punkto pakeitimai:
+[Nr. XV-937](../../pakeitimai/2026/XV-937.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08783
 
 Priedo pakeitimai:
 [Nr. XIV-768](../../pakeitimai/2021/XIV-768.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26897
@@ -663,3 +697,8 @@ Lietuvos Respublikos įmonių, priklausančių finansų konglomeratui, papildomo
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-851](../../pakeitimai/2026/XV-851.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06960
 Lietuvos Respublikos įmonių, priklausančių finansų konglomeratui, papildomos priežiūros įstatymo Nr. IX-2387 2, 10, 12, 19 straipsnių ir priedo pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-937](../../pakeitimai/2026/XV-937.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08783
+Lietuvos Respublikos įmonių, priklausančių finansų konglomeratui, papildomos priežiūros įstatymo Nr. IX-2387 2, 12, 12-1, 12-2 straipsnių, antrojo-1 skirsnio pavadinimo ir priedo pakeitimo įstatymas
