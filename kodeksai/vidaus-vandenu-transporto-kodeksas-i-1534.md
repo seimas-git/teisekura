@@ -667,7 +667,9 @@ Papildyta straipsniu:
 
 1. Juridiniai asmenys, organizacijos ir juridinių asmenų ar organizacijų filialai, siekiantys būti atestuoti atlikti visų vidaus vandenų transporto priemonių ar dalies jų technines apžiūras (toliau šiame straipsnyje – asmenys), turi atitikti visus šiuos reikalavimus:
 
-1) turėti nuosavybės, nuomos, panaudos ar kitu teisėtu pagrindu valdomas patalpas, reikalingas vidaus vandenų transporto priemonių techninei apžiūrai atlikti;
+1) Neteko galios nuo 2026-05-22
+Straipsnio punkto naikinimas:
+[Nr. XV-932](../pakeitimai/2026/XV-932.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08540
 
 2) turėti įrangą ir prietaisus, įtrauktus į susisiekimo ministro tvirtinamą įrangos ir prietaisų, kurių reikia atitinkamų vidaus vandenų transporto priemonių techninei apžiūrai atlikti, sąrašą;
 
@@ -1717,3 +1719,8 @@ Lietuvos Respublikos vidaus vandenų transporto kodekso 31 straipsnio pakeitimo 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-711](../pakeitimai/2025/XV-711.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23009
 Lietuvos Respublikos vidaus vandenų transporto kodekso 4 ir 26 straipsnių pakeitimo įstatymas
+
+17.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-932](../pakeitimai/2026/XV-932.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08540
+Lietuvos Respublikos vidaus vandenų transporto kodekso 16-1, 16-2 ir 18 straipsnių pakeitimo įstatymas
