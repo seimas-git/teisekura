@@ -2111,7 +2111,9 @@ Straipsnio dalies pakeitimai:
 
 5. Baudos skyrimas gali būti ginčijamas teisme Lietuvos Respublikos administracinių bylų teisenos įstatymo nustatyta tvarka. Skundą nagrinėjantis teismas, atsižvelgdamas į padaryto pažeidimo pobūdį, mastą, atsakomybę lengvinančias ir kitas reikšmingas aplinkybes (dėl kurių atitinkama piniginė bauda pažeidėjui būtų akivaizdžiai per didelė bei neproporcinga (neadekvati) padarytam teisės pažeidimui ir dėl to neteisinga), vadovaudamasis teisingumo ir protingumo principais, turi teisę skirti mažesnę piniginę baudą negu šio įstatymo IV skyriuje nustatytos minimalios baudos.
 
-6. Jeigu pažeidėjas dėl objektyvių priežasčių negali laiku sumokėti baudos ir jeigu yra motyvuotas jo prašymas, šio įstatymo 55 straipsnyje nurodytos institucijos, atsižvelgdamos į jo finansinę padėtį, paskirtos baudos dydį ir kitas reikšmingas aplinkybes, turi teisę paskirtos baudos mokėjimą išdėstyti per laikotarpį iki vienų metų. Prašymas gali būti pateiktas bylos nagrinėjimo metu arba per vieną mėnesį nuo nutarimo įsiteisėjimo dienos.
+6. Jeigu pažeidėjas dėl objektyvių priežasčių negali laiku sumokėti baudos ir jeigu yra motyvuotas jo prašymas, šio įstatymo 55 straipsnyje nurodytos institucijos, atsižvelgdamos į jo finansinę padėtį, paskirtos baudos dydį ir kitas reikšmingas aplinkybes, turi teisę paskirtos baudos mokėjimą išdėstyti per laikotarpį iki vienų metų. Prašymas gali būti pateiktas bylos nagrinėjimo metu iki nutarimo dėl baudos skyrimo priėmimo dienos. Po šio nutarimo priėmimo dienos paskirtos baudos mokėjimo išdėstymo klausimai sprendžiami Mokesčių administravimo įstatyme nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-891](../../pakeitimai/2026/XV-891.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08221
 
 7. Šio įstatymo 56, 561, 57, 58 ir 591 straipsniuose numatytos baudos gali būti skiriamos ne vėliau kaip per 2 metus nuo pažeidimo padarymo dienos, o trunkamojo pažeidimo atveju – per 2 metus nuo jo paaiškėjimo dienos.
 
@@ -2391,3 +2393,8 @@ Lietuvos Respublikos užimtumo įstatymo Nr. XII-2470 30-1 straipsnio pakeitimo 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-219](../../pakeitimai/2025/XV-219.md), 2025-05-22, paskelbta TAR 2025-05-28, i. k. 2025-09419
 Lietuvos Respublikos užimtumo įstatymo Nr. XII-2470 1, 12, 16, 20, 22, 24, 28, 29, 30, 31, 36, 37, 38, 39-1, 40, 44, 46, 47, 48, 48-1 straipsnių ir priedo pakeitimo ir Įstatymo papildymo 39-2, 39-3 ir 48-2 straipsniais įstatymo Nr. XIV-1106 25 straipsnio pakeitimo įstatymas
+
+44.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-891](../../pakeitimai/2026/XV-891.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08221
+Lietuvos Respublikos užimtumo įstatymo Nr. XII-2470 60 straipsnio pakeitimo įstatymas
