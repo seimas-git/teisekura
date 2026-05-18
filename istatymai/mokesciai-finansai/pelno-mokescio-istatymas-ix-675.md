@@ -334,6 +334,12 @@ Straipsnio punkto pakeitimai:
 
 6) Europos ekonominių interesų grupės;
 
+7) nacionalinis plėtros bankas.
+TAR pastaba. 3 straipsnio 2 dalies 7 punktas įsigalioja 2026-05-19 (po 10 darbo dienų nuo Europos Komisijos pritarimo (2026-05-05) pagal Sutarties dėl Europos Sąjungos veikimo 108 straipsnio 3 dalies nuostatas gavimo dienos).
+Įstatymo 3 straipsnio 2 dalies 7 punkto nuostata taikoma 2026 metų ir vėlesniems mokestiniams laikotarpiams, kol sukaupiami Lietuvos Respublikos akcinių bendrovių įstatyme, Lietuvos Respublikos finansų įstaigų įstatyme ir Lietuvos Respublikos nacionalinio plėtros banko įstatyme nustatyto dydžio rezervai.
+Papildyta straipsnio punktu:
+[Nr. XV-630](../../pakeitimai/2025/XV-630.md), 2025-12-09, paskelbta TAR 2025-12-11, i. k. 2025-21239
+
 Straipsnio pakeitimai:
 Nr. IX-976, 2002-06-20, Žin., 2002, Nr. 65-2636 (2002-06-28)
 [Nr. IX-2102](../../pakeitimai/2004/IX-2102.md), 2004-04-08, Žin., 2004, Nr. 60-2117 (2004-04-24)
