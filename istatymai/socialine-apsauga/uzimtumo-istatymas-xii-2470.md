@@ -22,12 +22,13 @@ BENDROSIOS NUOSTATOS
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2878](../../pakeitimai/2020/XIII-2877.md), 2020-04-30, paskelbta TAR 2020-05-07, i. k. 2020-09848
 
-3) asmenims, kurie nėra Europos Sąjungos piliečiai, kaip nustatyta Sutarties dėl Europos Sąjungos veikimo 20 straipsnio 1 dalyje, ir nėra asmenys, kurie pagal Europos Sąjungos teisės aktus naudojasi laisvo asmenų judėjimo teise (toliau – trečiųjų šalių piliečiai), turintiems leidimą gyventi Lietuvos Respublikoje, asmenims, kuriems suteiktas perkeliamojo asmens statusas, ir asmenims, turintiems teisę gauti laikinąją apsaugą, iki sprendimo dėl laikinosios apsaugos suteikimo (nesuteikimo) priėmimo, tačiau ne ilgiau kaip laikinosios apsaugos laikotarpiu;
+3) asmenims, kurie nėra Europos Sąjungos piliečiai, kaip nustatyta Sutarties dėl Europos Sąjungos veikimo 20 straipsnio 1 dalyje, ir nėra asmenys, kurie pagal Europos Sąjungos teisės aktus naudojasi laisvo asmenų judėjimo teise, (toliau – trečiųjų šalių piliečiai), turintiems leidimą gyventi Lietuvos Respublikoje, trečiųjų šalių piliečiams, kurie turi teisę likti Lietuvos Respublikos teritorijoje Lietuvos Respublikos įstatymo „Dėl užsieniečių teisinės padėties“ 221 straipsnio 1 dalies 5 punkte nurodytu atveju, asmenims, kuriems suteiktas perkeliamojo asmens statusas, ir asmenims, turintiems teisę gauti laikinąją apsaugą, iki sprendimo dėl laikinosios apsaugos suteikimo (nesuteikimo) priėmimo, tačiau ne ilgiau kaip laikinosios apsaugos laikotarpiu;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2082](../../pakeitimai/2019/XIII-2082.md), 2019-04-26, paskelbta TAR 2019-05-06, i. k. 2019-07321
 [Nr. XIII-2341](../../pakeitimai/2019/XIII-2341.md), 2019-07-16, paskelbta TAR 2019-07-26, i. k. 2019-12405
 [Nr. XIV-1106](../../pakeitimai/2022/XIV-1106.md), 2022-05-19, paskelbta TAR 2022-06-01, i. k. 2022-11864
 [Nr. XIV-1287](../../pakeitimai/2022/XIV-1287.md), 2022-06-30, paskelbta TAR 2022-07-14, i. k. 2022-15436
+[Nr. XV-955](../../pakeitimai/2026/XV-955.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08457
 
 4) darbdaviams, registruotiems Lietuvos Respublikos juridinių asmenų registre, ir darbdaviams fiziniams asmenims, deklaravusiems gyvenamąją vietą pagal Lietuvos Respublikos gyvenamosios vietos deklaravimo įstatymą.
 Straipsnio punkto pakeitimai:
@@ -730,7 +731,9 @@ Straipsnio punkto pakeitimai:
 [Nr. XIV-1106](../../pakeitimai/2022/XIV-1106.md), 2022-05-19, paskelbta TAR 2022-06-01, i. k. 2022-11864
 [Nr. XIV-2651](../../pakeitimai/2024/XIV-2651.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09689
 
-10) pasibaigia bedarbio leidimo gyventi Lietuvos Respublikoje galiojimas;
+10) pasibaigia bedarbio leidimo gyventi Lietuvos Respublikoje galiojimas, išskyrus Lietuvos Respublikos įstatymo „Dėl užsieniečių teisinės padėties“ 221 straipsnio 1 dalies 5 punkte nurodytus atvejus, kai bedarbis įgyja teisę likti Lietuvos Respublikos teritorijoje;
+Straipsnio punkto pakeitimai:
+[Nr. XV-955](../../pakeitimai/2026/XV-955.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08457
 
 11) įsiteisėja teismo sprendimas, nutartis arba teismo nuosprendis, kuriuo bedarbiui paskiriama bausmė, administracinė nuobauda arba jam pritaikomos poveikio, procesinės prievartos ar priverčiamosios medicinos priemonės, dėl kurių pobūdžio jis negali dirbti ir (ar) Užimtumo tarnyboje tęsti darbo paieškos;
 Straipsnio punkto pakeitimai:
@@ -1966,11 +1969,17 @@ Valstybinė darbo inspekcija, Valstybinė mokesčių inspekcija, Finansinių nus
 Straipsnio punkto pakeitimai:
 [Nr. XIV-3036](../../pakeitimai/2024/XIV-2651--2024-12-01.md), 2024-10-17, paskelbta TAR 2024-10-24, i. k. 2024-18433
 
-2) dirba trečiosios šalies pilietis, kuris neturi teisės būti ar gyventi ir (arba) dirbti Lietuvos Respublikoje ir (arba) kuris neturi suformuoto galiojančio skaidriai dirbančio asmens identifikavimo kodo, jeigu privalu jį turėti, arba skaidriai dirbančio asmens identifikavimo kode užšifruojamus duomenis, nurodytus Valstybinio socialinio draudimo įstatymo 151 straipsnio 8 dalyje, pagrindžiančių dokumentų (toliau – skaidriai dirbančio asmens identifikavimo kode užšifruojamus duomenis pagrindžiantys dokumentai) tais atvejais, kai skaidriai dirbančio asmens identifikavimo kodas negali būti suformuojamas, arba nustatomos šios dalies 1 punkte nurodytos aplinkybės.
+2) dirba trečiosios šalies pilietis, kuris neturi teisės likti Lietuvos Respublikos teritorijoje, būti ar gyventi ir (arba) dirbti Lietuvos Respublikoje ir (arba) kuris neturi suformuoto galiojančio skaidriai dirbančio asmens identifikavimo kodo, jeigu privalu jį turėti, arba skaidriai dirbančio asmens identifikavimo kode užšifruojamus duomenis, nurodytus Valstybinio socialinio draudimo įstatymo 151 straipsnio 8 dalyje, pagrindžiančių dokumentų (toliau – skaidriai dirbančio asmens identifikavimo kode užšifruojamus duomenis pagrindžiantys dokumentai) tais atvejais, kai skaidriai dirbančio asmens identifikavimo kodas negali būti suformuojamas, arba nustatomos šios dalies 1 punkte nurodytos aplinkybės.
+Straipsnio punkto pakeitimai:
+[Nr. XV-955](../../pakeitimai/2026/XV-955.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08457
 
-2. Darbdavys nelaikomas pažeidusiu šio straipsnio 1 dalies 2 punktą, kai dirba trečiosios šalies pilietis, kuris neturi teisės būti ar gyventi ir (arba) dirbti Lietuvos Respublikoje, jeigu įdarbindamas trečiosios šalies pilietį ir visu jo darbo Lietuvos Respublikoje laikotarpiu saugo jo teisę būti ar gyventi ir (arba) dirbti Lietuvos Respublikoje patvirtinančių dokumentų kopijas ir pateikia jas Migracijos departamentui prie Lietuvos Respublikos vidaus reikalų ministerijos (toliau – Migracijos departamentas) ar šio įstatymo 55 straipsnyje nurodytai institucijai jų reikalavimu.
+2. Darbdavys nelaikomas pažeidusiu šio straipsnio 1 dalies 2 punktą, kai dirba trečiosios šalies pilietis, kuris neturi teisės likti Lietuvos Respublikos teritorijoje, būti ar gyventi ir (arba) dirbti Lietuvos Respublikoje, jeigu įdarbindamas trečiosios šalies pilietį ir visu jo darbo Lietuvos Respublikoje laikotarpiu saugo jo teisę likti Lietuvos Respublikos teritorijoje, būti ar gyventi ir (arba) dirbti Lietuvos Respublikoje patvirtinančių dokumentų kopijas ir pateikia jas Migracijos departamentui prie Lietuvos Respublikos vidaus reikalų ministerijos (toliau – Migracijos departamentas) ar šio įstatymo 55 straipsnyje nurodytai institucijai jų reikalavimu.
+Straipsnio dalies pakeitimai:
+[Nr. XV-955](../../pakeitimai/2026/XV-955.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08457
 
-3. Šio straipsnio 2 dalies nuostatos netaikomos, jeigu darbdavys žinojo, kad dokumentas, suteikiantis teisę būti ar gyventi Lietuvos Respublikoje, ir leidimas dirbti Lietuvos Respublikoje buvo suklastoti.
+3. Šio straipsnio 2 dalies nuostatos netaikomos, jeigu darbdavys žinojo, kad dokumentas, suteikiantis teisę likti Lietuvos Respublikos teritorijoje, būti ar gyventi Lietuvos Respublikoje, ir (arba) leidimas dirbti Lietuvos Respublikoje buvo suklastoti.
+Straipsnio dalies pakeitimai:
+[Nr. XV-955](../../pakeitimai/2026/XV-955.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08457
 
 4. Padarius šio straipsnio 1 dalyje nurodytą pažeidimą, neatsižvelgiant į formalią nelegaliai dirbančio ir (ar) nelegalų darbą leidusio dirbti asmens veiklos išraišką:
 
@@ -2033,15 +2042,18 @@ Straipsnio punkto pakeitimai:
 [Nr. XIV-2785](../../pakeitimai/2024/XIV-2785.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11779
 [Nr. XV-955](../../pakeitimai/2026/XV-955.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08457
 
-2) trečiosios šalies piliečio darbo Lietuvos Respublikoje laikotarpiu nesaugo jo teisę būti ar gyventi ir (arba) dirbti Lietuvos Respublikoje suteikiančių dokumentų kopijų ir (ar) nepateikia jų Migracijos departamentui ar šio įstatymo 55 straipsnyje nurodytoms institucijoms jų reikalavimu;
+2) trečiosios šalies piliečio darbo Lietuvos Respublikoje laikotarpiu nesaugo jo teisę likti Lietuvos Respublikos teritorijoje, būti ar gyventi ir (arba) dirbti Lietuvos Respublikoje suteikiančių dokumentų kopijų ir (ar) nepateikia jų Migracijos departamentui ar šio įstatymo 55 straipsnyje nurodytoms institucijoms jų reikalavimu;
+Straipsnio punkto pakeitimai:
+[Nr. XV-955](../../pakeitimai/2026/XV-955.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08457
 
 3) įdarbina trečiosios šalies pilietį pagal laikinojo darbo sutartį, nors jis nėra įrašytas į Valstybinės darbo inspekcijos sudaromą ir jos interneto svetainėje skelbiamą laikinojo įdarbinimo įmonių sąrašą, laikinojo darbo sutartis sudaryta trumpesniam negu 6 mėnesių laikotarpiui, nėra nustatyta visa darbo laiko norma, darbo Lietuvos Respublikoje metu mokamas mėnesinis darbo užmokestis, mažesnis negu paskutinis paskelbtas kalendorinių metų vidutinis mėnesinis BDU dydis, o laikotarpiais tarp siuntimų dirbti – mažesnis negu Lietuvos Respublikos Vyriausybės patvirtinta minimalioji mėnesinė alga arba leidimas laikinai gyventi Lietuvos Respublikoje trečiosios šalies piliečiui nesuteikia teisės dirbti pagal laikinojo darbo sutartį;
 
 4) įdarbina trečiosios šalies pilietį ar pakeičia jo darbo funkciją, kai jis neturi leidimo pakeisti darbdavį ar darbo funkciją, nors privalu jį gauti;
 
-5) nemoka įstatymo „Dėl užsieniečių teisinės padėties“ 44 straipsnio 1 dalies 2 punkte, 22 dalyje, 441 straipsnio 1 dalies 1 punkte ar 62 straipsnio 5 dalyje nurodyto dydžio darbo užmokesčio.
+5) nemoka Lietuvos Respublikos įstatymo „Dėl užsieniečių teisinės padėties“ 44 straipsnio 1 dalies 2 punkte, 5 dalyje, 441 straipsnio 1 dalies 1 punkte ar 62 straipsnio 5 dalyje nurodyto dydžio darbo užmokesčio.
 Straipsnio punkto pakeitimai:
 [Nr. XIV-2785](../../pakeitimai/2024/XIV-2785.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11779
+[Nr. XV-955](../../pakeitimai/2026/XV-955.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08457
 
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2785](../../pakeitimai/2024/XIV-2785.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11779
@@ -2169,13 +2181,19 @@ priedas
 
 3. 2009 m. birželio 18 d. Europos Parlamento ir Tarybos direktyva 2009/52/EB, kuria numatomi sankcijų ir priemonių nelegaliai esančių trečiųjų šalių piliečių darbdaviams būtiniausi standartai.
 
-4. 2011 m. gruodžio 13 d. Europos Parlamento ir Tarybos direktyva 2011/98/EB dėl vienos prašymų išduoti vieną leidimą trečiųjų šalių piliečiams gyventi ir dirbti valstybės narės teritorijoje pateikimo procedūros ir dėl valstybėje narėje teisėtai gyvenančių trečiųjų šalių darbuotojų bendrų teisių.
+4. Neteko galios nuo 2026-05-22
+Punkto naikinimas:
+[Nr. XV-955](../../pakeitimai/2026/XV-955.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08457
 
 5. 2013 m. birželio 26 d. Europos Parlamento ir Tarybos direktyva 2013/33/ES, kuria nustatomos normos dėl tarptautinės apsaugos prašytojų priėmimo (nauja redakcija).
 
 6. 2014 m. vasario 26 d. Europos Parlamento ir Tarybos direktyva 2014/36/ES dėl trečiųjų šalių piliečių atvykimo ir buvimo tikslu dirbti sezoniniais darbuotojais sąlygų.
 
 7. 2014 m. balandžio 16 d. Europos Parlamento ir Tarybos direktyva 2014/54/ES dėl priemonių, kad darbuotojai galėtų lengviau naudotis laisvo darbuotojų judėjimo teisėmis.
+
+8. 2024 m. balandžio 24 d. Europos Parlamento ir Tarybos direktyva (ES) 2024/1233 dėl vienos prašymų išduoti vieną leidimą trečiųjų valstybių piliečiams gyventi ir dirbti valstybės narės teritorijoje teikimo procedūros ir dėl valstybėje narėje teisėtai gyvenančių trečiųjų valstybių darbuotojų bendrų teisių.
+Papildyta punktu:
+[Nr. XV-955](../../pakeitimai/2026/XV-955.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08457
 
 Priedo pakeitimai:
 [Nr. XIV-1106](../../pakeitimai/2022/XIV-1106.md), 2022-05-19, paskelbta TAR 2022-06-01, i. k. 2022-11864
