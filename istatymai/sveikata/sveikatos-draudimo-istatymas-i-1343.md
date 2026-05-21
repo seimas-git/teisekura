@@ -1,10 +1,5 @@
 Įstatymas paskelbtas: Žin. 1996, Nr. 55-1287; Žin. 1996, Nr.99-0, i. k. 0961010ISTA00I-1343
 
-TAR pastaba. Asmens sveikatos priežiūros paslaugos, pradėtos teikti iki 2026 m. balandžio 30 d., nuo 2026 m. gegužės 1 d. baigiamos teikti pagal iki 2026 m. balandžio 30 d. galiojusio teisinio reguliavimo, išdėstyto Lietuvos Respublikos sveikatos draudimo įstatymo 10 straipsnio 5 dalyje, nuostatas.
-Lietuvos Respublikos Seimas, Įstatymas
-[Nr. XV-584](../../pakeitimai/2025/XV-584.md), 2025-11-25, paskelbta TAR 2025-12-04, i. k. 2025-20655
-Lietuvos Respublikos sveikatos draudimo įstatymo Nr. I-1343 9, 10 ir 26 straipsnių pakeitimo įstatymas
-
 Nauja įstatymo redakcija nuo 2003-01-01:
 Nr. IX-1219, 2002-12-03, Žin., 2002, Nr. 123-5512 (2002-12-24)
 
@@ -154,11 +149,12 @@ Straipsnio pakeitimai:
 
 1) Lietuvos Respublikos piliečiai ir užsieniečiai, nuolat gyvenantys Lietuvos Respublikoje;
 
-2) leidimą laikinai gyventi Lietuvos Respublikoje turintys užsieniečiai (išskyrus šios dalies 5 punkte nurodytus asmenis), kurie dirba Lietuvos Respublikoje arba kurie dirbo Lietuvos Respublikoje ne trumpiau kaip 6 mėnesius ir yra įsiregistravę Užimtumo tarnyboje prie Lietuvos Respublikos socialinės apsaugos ir darbo ministerijos (toliau – Užimtumo tarnyba) kaip bedarbiai.
+2) leidimą laikinai gyventi Lietuvos Respublikoje turintys užsieniečiai (išskyrus šios dalies 5 punkte nurodytus asmenis), kurie dirba Lietuvos Respublikoje arba kurie dirbo Lietuvos Respublikoje ne trumpiau kaip 6 mėnesius ir yra įsiregistravę Užimtumo tarnyboje prie Lietuvos Respublikos socialinės apsaugos ir darbo ministerijos (toliau – Užimtumo tarnyba) kaip bedarbiai, taip pat teisę likti Lietuvos Respublikos teritorijoje Lietuvos Respublikos įstatymo „Dėl užsieniečių teisinės padėties“ 221 straipsnio 1 dalies 5 punkte nurodytu atveju įgiję Lietuvos Respublikoje dirbantys užsieniečiai.
 Straipsnio punkto pakeitimai:
 [Nr. XII-1602](../../pakeitimai/2015/XII-1602.md), 2015-04-09, paskelbta TAR 2015-04-17, i. k. 2015-05896
 [Nr. XIII-953](../../pakeitimai/2017/XIII-612.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21664
 [Nr. XIV-2335](../../pakeitimai/2023/XIV-2194.md), 2023-12-14, paskelbta TAR 2023-12-22, i. k. 2023-25089
+[Nr. XV-956](../../pakeitimai/2026/XV-956.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08458
 
 21) Jungtinės Didžiosios Britanijos ir Šiaurės Airijos Karalystės piliečiai ir jų šeimos nariai, kurie iki pereinamojo laikotarpio, nustatyto 2020 m. sausio 24 d. Briuselyje ir Londone pasirašyto Susitarimo dėl Jungtinės Didžiosios Britanijos ir Šiaurės Airijos Karalystės išstojimo iš Europos Sąjungos ir Europos atominės energijos bendrijos 126 straipsnyje (toliau – pereinamasis laikotarpis), pabaigos buvo įgiję teisę gyventi Lietuvos Respublikoje ir teisėtai gyvena Lietuvos Respublikoje. Šeimos nariai suprantami taip, kaip jie apibrėžti Lietuvos Respublikos įstatyme „Dėl užsieniečių teisinės padėties“;
 Papildyta straipsnio punktu:
@@ -298,7 +294,15 @@ Straipsnio punkto pakeitimai:
 
 6) užsieniečių, gyvenančių užsienio šalyje, kurioje vyksta ginkluotas konfliktas, dėl kurio Lietuvos Respublikoje paskelbta nepaprastoji padėtis ar ekstremalioji situacija, ir pasitraukusių iš šios užsienio šalies į Lietuvos Respubliką, būtinoji medicinos pagalba ir būtinosios paslaugos;
 
-7) šios dalies 3–6 punktuose nurodytų užsieniečių vaikų iki 18 metų būtinoji medicinos pagalba, būtinosios paslaugos, skiepijimas pagal Nacionalinę imunoprofilaktikos programą ir profilaktiniai sveikatos tikrinimai.
+7) užsieniečių, kurie įgijo teisę likti Lietuvos Respublikos teritorijoje Lietuvos Respublikos įstatymo „Dėl užsieniečių teisinės padėties“ 221 straipsnio 1 dalies 3–5 punktuose nurodytais atvejais, būtinoji medicinos pagalba ir būtinosios paslaugos;
+Papildyta straipsnio punktu:
+[Nr. XV-956](../../pakeitimai/2026/XV-956.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08458
+
+8) šios dalies 3–7 punktuose nurodytų užsieniečių vaikų iki 18 metų būtinoji medicinos pagalba, būtinosios paslaugos, skiepijimas pagal Nacionalinę imunoprofilaktikos programą ir profilaktiniai sveikatos tikrinimai.
+Straipsnio punkto pakeitimai:
+[Nr. XV-956](../../pakeitimai/2026/XV-956.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08458
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XV-956](../../pakeitimai/2026/XV-956.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08458
 
 Straipsnio dalies pakeitimai:
 [Nr. XII-1643](../../pakeitimai/2015/XII-1643.md), 2015-04-23, paskelbta TAR 2015-04-30, i. k. 2015-06584
@@ -1427,9 +1431,11 @@ priedas
 
 3. 2011 m. gruodžio 13 d. Europos Parlamento ir Tarybos direktyva 2011/95/ES dėl trečiųjų šalių piliečių ar asmenų be pilietybės priskyrimo prie tarptautinės apsaugos gavėjų, vienodo statuso pabėgėliams arba papildomą apsaugą galintiems gauti asmenims ir suteikiamos apsaugos pobūdžio reikalavimų (OL 2011 L 337, p. 9).
 
-4. 2011 m. gruodžio 13 d. Europos Parlamento ir Tarybos direktyva 2011/98/ES dėl vienos prašymų išduoti vieną leidimą trečiųjų šalių piliečiams gyventi ir dirbti valstybės narės teritorijoje pateikimo procedūros ir dėl valstybėje narėje teisėtai gyvenančių trečiųjų šalių darbuotojų bendrų teisių (OL 2011 L 343, p. 1).
+4. 2024 m. balandžio 24 d. Europos Parlamento ir Tarybos direktyva (ES) 2024/1233 dėl vienos prašymų išduoti vieną leidimą trečiųjų valstybių piliečiams gyventi ir dirbti valstybės narės teritorijoje teikimo procedūros ir dėl valstybėje narėje teisėtai gyvenančių trečiųjų valstybių darbuotojų bendrų teisių.
 Papildyta punktu:
 [Nr. XII-1602](../../pakeitimai/2015/XII-1602.md), 2015-04-09, paskelbta TAR 2015-04-17, i. k. 2015-05896
+Punkto pakeitimai:
+[Nr. XV-956](../../pakeitimai/2026/XV-956.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08458
 
 Pakeitimai:
 1.
@@ -2067,3 +2073,8 @@ Lietuvos Respublikos sveikatos draudimo įstatymo Nr. I-1343 16 straipsnio pakei
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-584](../../pakeitimai/2025/XV-584.md), 2025-11-25, paskelbta TAR 2025-12-04, i. k. 2025-20655
 Lietuvos Respublikos sveikatos draudimo įstatymo Nr. I-1343 9, 10 ir 26 straipsnių pakeitimo įstatymas
+
+62.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-956](../../pakeitimai/2026/XV-956.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08458
+Lietuvos Respublikos sveikatos draudimo įstatymo Nr. I-1343 6 straipsnio ir priedo pakeitimo įstatymas
