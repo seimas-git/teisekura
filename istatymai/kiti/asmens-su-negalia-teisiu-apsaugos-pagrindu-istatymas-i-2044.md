@@ -26,15 +26,20 @@ BENDROSIOS NUOSTATOS
 
 5) užsieniečiams, kuriems suteiktas prieglobstis arba laikinoji apsauga Lietuvos Respublikoje;
 
-6) Australijos, Japonijos, Jungtinių Amerikos Valstijų, Kanados, Naujosios Zelandijos, Pietų Korėjos piliečiams, kuriems išduoti leidimai laikinai gyventi Lietuvos Respublikoje, ir jų šeimos nariams, kaip jie apibrėžiami Lietuvos Respublikos įstatyme „Dėl užsieniečių teisinės padėties“, kuriems išduoti leidimai laikinai gyventi Lietuvos Respublikoje;
+6) Australijos, Japonijos, Jungtinių Amerikos Valstijų, Kanados, Naujosios Zelandijos, Pietų Korėjos piliečiams, kuriems išduoti leidimai laikinai gyventi Lietuvos Respublikoje (toliau – leidimas laikinai gyventi), ir jų šeimos nariams, kaip jie apibrėžiami Lietuvos Respublikos įstatyme „Dėl užsieniečių teisinės padėties“, kuriems išduoti leidimai laikinai gyventi arba kurie įgijo teisę likti Lietuvos Respublikos teritorijoje Lietuvos Respublikos įstatymo „Dėl užsieniečių teisinės padėties“ 221 straipsnio 1 dalies 5 punkte nurodytu atveju;
+Straipsnio punkto pakeitimai:
+[Nr. XV-947](../../pakeitimai/2026/XV-947.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08448
 
-7) Jungtinės Didžiosios Britanijos ir Šiaurės Airijos Karalystės piliečiams, kuriems išduoti leidimai laikinai gyventi Lietuvos Respublikoje, ir jų šeimos nariams, kaip jie apibrėžiami Lietuvos Respublikos įstatyme „Dėl užsieniečių teisinės padėties“, kuriems išduoti dokumentai, suteikiantys teisę gyventi Lietuvos Respublikoje;
+7) Jungtinės Didžiosios Britanijos ir Šiaurės Airijos Karalystės piliečiams, kuriems išduoti leidimai laikinai gyventi, ir jų šeimos nariams, kaip jie apibrėžiami Lietuvos Respublikos įstatyme „Dėl užsieniečių teisinės padėties“, kuriems išduoti dokumentai, suteikiantys teisę gyventi Lietuvos Respublikoje, arba kurie įgijo teisę likti Lietuvos Respublikos teritorijoje Lietuvos Respublikos įstatymo „Dėl užsieniečių teisinės padėties“ 221 straipsnio 1 dalies 5 punkte nurodytu atveju;
+Straipsnio punkto pakeitimai:
+[Nr. XV-947](../../pakeitimai/2026/XV-947.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08448
 
 8) asmenims, kuriems suteiktas perkeliamojo asmens statusas.
 
-3. Šio įstatymo 19 ir 20 straipsniai taip pat taikomi Lietuvos Respublikoje gyvenantiems užsieniečiams, kuriems leidimas laikinai gyventi Lietuvos Respublikoje išduotas kaip ketinantiems dirbti Lietuvos Respublikoje aukštos profesinės kvalifikacijos reikalaujantį darbą.
+3. Šio įstatymo 19 ir 20 straipsniai taip pat taikomi Lietuvos Respublikoje gyvenantiems užsieniečiams, kuriems leidimas laikinai gyventi išduotas kaip ketinantiems dirbti Lietuvos Respublikoje aukštos profesinės kvalifikacijos reikalaujantį darbą, taip pat teisę likti Lietuvos Respublikos teritorijoje Lietuvos Respublikos įstatymo „Dėl užsieniečių teisinės padėties“ 221 straipsnio 1 dalies 5 punkte nurodytu atveju įgijusiems užsieniečiams, kai ši teisė buvo įgyta pateikus prašymą pakeisti leidimą laikinai gyventi kaip ketinantiems dirbti Lietuvos Respublikoje aukštos profesinės kvalifikacijos reikalaujantį darbą, ir užsieniečiams, kuriems išduotas leidimas laikinai gyventi ar kurie įgijo teisę likti Lietuvos Respublikos teritorijoje Lietuvos Respublikos įstatymo „Dėl užsieniečių teisinės padėties“ 221 straipsnio 1 dalies 5 punkte nurodytu atveju, jeigu jie dirba Lietuvos Respublikoje arba dirbo ne trumpesnį kaip 6 mėnesių laikotarpį ir yra įsiregistravę Užimtumo tarnyboje prie Lietuvos Respublikos socialinės apsaugos ir darbo ministerijos kaip bedarbiai, išskyrus užsieniečius, kuriems leista atvykti studijuoti.
 Straipsnio dalies pakeitimai:
 [Nr. XV-587](../../pakeitimai/2026/XV-587.md), 2025-11-27, paskelbta TAR 2025-12-04, i. k. 2025-20656
+[Nr. XV-947](../../pakeitimai/2026/XV-947.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08448
 
 4. Šiuo įstatymu įgyvendinami Europos Sąjungos teisės aktai, nurodyti šio įstatymo priede.
 
@@ -798,7 +803,9 @@ priedas
 
 2. 2001 m. liepos 20 d. Tarybos direktyva 2001/55/EB dėl minimalių normų, suteikiant perkeltiesiems asmenims laikiną apsaugą esant masiniam srautui, ir dėl priemonių, skatinančių valstybių narių tarpusavio pastangų priimant tokius asmenis ir atsakant už tokio veiksmo padarinius pusiausvyrą.
 
-3. 2011 m. gruodžio 13 d. Europos Parlamento ir Tarybos direktyva 2011/98/ES dėl vienos prašymų išduoti vieną leidimą trečiųjų šalių piliečiams gyventi ir dirbti valstybės narės teritorijoje pateikimo procedūros ir dėl valstybėje narėje teisėtai gyvenančių trečiųjų šalių darbuotojų bendrų teisių.
+3. Neteko galios nuo 2026-05-22
+Punkto naikinimas:
+[Nr. XV-947](../../pakeitimai/2026/XV-947.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08448
 
 4. 2014 m. balandžio 16 d. Europos Parlamento ir Tarybos direktyva 2014/54/ES dėl priemonių, kad darbuotojai galėtų lengviau naudotis laisvo darbuotojų judėjimo teisėmis.
 
@@ -809,6 +816,10 @@ Papildyta straipsnio dalimi:
 6. 2021 m. spalio 20 d. Europos Parlamento ir Tarybos direktyva (ES) 2021/1883 dėl trečiųjų šalių piliečių atvykimo ir apsigyvenimo siekiant dirbti aukštos kvalifikacijos darbą sąlygų, kuria panaikinama Tarybos direktyva 2009/50/EB.
 Punkto numeracijos pakeitimas:
 [Nr. XV-761](../../pakeitimai/2026/XV-587.md), 2026-03-10, paskelbta TAR 2026-03-13, i. k. 2026-04024
+
+7. 2024 m. balandžio 24 d. Europos Parlamento ir Tarybos direktyva (ES) 2024/1233 dėl vienos prašymų išduoti vieną leidimą trečiųjų valstybių piliečiams gyventi ir dirbti valstybės narės teritorijoje teikimo procedūros ir dėl valstybėje narėje teisėtai gyvenančių trečiųjų valstybių darbuotojų bendrų teisių.
+Papildyta punktu:
+[Nr. XV-947](../../pakeitimai/2026/XV-947.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08448
 
 ________________
 
@@ -1028,3 +1039,8 @@ Lietuvos Respublikos neįgaliųjų socialinės integracijos įstatymo Nr. I-2044
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-761](../../pakeitimai/2026/XV-587.md), 2026-03-10, paskelbta TAR 2026-03-13, i. k. 2026-04024
 Lietuvos Respublikos asmens su negalia teisių apsaugos pagrindų įstatymo Nr. I-2044 priedo pakeitimo įstatymas
+
+44.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-947](../../pakeitimai/2026/XV-947.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08448
+Lietuvos Respublikos asmens su negalia teisių apsaugos pagrindų įstatymo Nr. I-2044 1 straipsnio ir priedo pakeitimo įstatymas
