@@ -400,7 +400,9 @@ Straipsnio dalies pakeitimai:
 
 6. Lietuvos Respublikos teritorijoje esančiose degalinėse turi būti prekiaujama benzinu, kurio kiekviename litre yra ne mažiau kaip 6,6 procento biodegalų (leistinas 0,5 procentinio punkto biodegalų trūkumas), ir dyzelinu, kurio kiekviename litre yra ne mažiau kaip 6,2 procento biodegalų (leistinas 0,5 procentinio punkto biodegalų trūkumas), skaičiuojant pagal bendrą degalų ir biodegalų mišinio energinę vertę, išskyrus šio straipsnio 10 dalyje nurodytą išimtį.
 
-7. Mažmeninės ir didmeninės prekybos degalais vietose gali būti prekiaujama degalų ir biodegalų mišiniais, kuriuose biodegalų, įmaišytų į naftos produktus, energinė vertė viršija šio straipsnio 2 ir 6 dalyse nurodytas energines vertes ir kurie atitinka Lietuvos arba Europos standartuose nustatytus reikalavimus.
+7. Mažmeninės ir didmeninės prekybos degalais vietose gali būti prekiaujama degalų ir biodegalų mišiniais, kuriuose biodegalų, įmaišytų į naftos produktus, energinė vertė viršija šio straipsnio 2 ir 6 dalyse nurodytas energines vertes ir kurie atitinka nacionaliniuose arba Europos standartuose nustatytus reikalavimus.
+Straipsnio dalies pakeitimai:
+[Nr. XV-935](../../pakeitimai/2026/XV-935.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08545
 
 8. Šio straipsnio 1 ir 3 dalyse nustatyti įpareigojimai netaikomi degalų tiekėjams, kurie degalus tiekia išskirtinai tik aviacijos sektoriui. Šio straipsnio 2 dalyje numatyti reikalavimai netaikomi benzino ir dyzelino atsargoms, kurias subjektas, nurodytas Energetikos įstatymo 131 straipsnyje, kaupia ar sumažinus kaupimo apimtį realizuoja Lietuvos Respublikos naftos produktų ir naftos valstybės atsargų įstatyme nustatytomis sąlygomis. Įgyvendinant šio straipsnio 1 ir 3 dalyse nustatytus įpareigojimus, turi būti atsižvelgiama į benzino ir dyzelino atsargas, patiektas į vidaus rinką po kaupimo laikotarpio pabaigos.
 
@@ -601,9 +603,13 @@ Straipsnio dalies pakeitimai:
 
 4. Taikant finansinę paramą už biodegalų naudojimą ar įmaišant biodegalus į degalus, biodegalai turi atitikti Atsinaujinančių išteklių energetikos įstatymo 38 straipsnyje nustatytus tvarumo ir išmetamųjų šiltnamio efektą sukeliančių dujų kiekio sumažėjimo kriterijus. Tarnyba prižiūri ir tikrina, kad mažmeninės prekybos nefasuotais naftos produktais veiklą vykdantys asmenys laikytųsi šioje dalyje nurodytų reikalavimų.
 
-5. Lietuvos Respublikos vidaus rinkoje turi būti prekiaujama tik Lietuvos ir (ar) Europos standartų reikalavimus ir privalomuosius naftos produktų, biodegalų ir skystojo kuro kokybės rodiklius atitinkančiais degalų ir biodegalų mišiniais.
+5. Lietuvos Respublikos vidaus rinkoje turi būti prekiaujama tik nacionalinius ir (ar) Europos standartų reikalavimus ir privalomuosius naftos produktų, biodegalų ir skystojo kuro kokybės rodiklius atitinkančiais degalų ir biodegalų mišiniais.
+Straipsnio dalies pakeitimai:
+[Nr. XV-935](../../pakeitimai/2026/XV-935.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08545
 
-6. Lietuvos standartizacijos departamentas rengia standartus dėl biodegalų ir degalų mišinių ir užtikrina naujausių Europoje taikomų degalų kokybės standartų pritaikymą Lietuvos standartams.
+6. Nacionalinė standartizacijos institucija rengia nacionalinius standartus ir perima Europos standartus, taikomus biodegalų ir degalų mišiniams.
+Straipsnio dalies pakeitimai:
+[Nr. XV-935](../../pakeitimai/2026/XV-935.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08545
 
 7. Šio straipsnio 6 dalyje nurodytų standartų taikymo ir kitų reikalavimų įgyvendinimo tvarką ir sąlygas nustato Lietuvos Respublikos susisiekimo ministras kartu su Lietuvos Respublikos aplinkos ministru ir energetikos ministru.
 
@@ -1299,3 +1305,8 @@ Lietuvos Respublikos alternatyviųjų degalų įstatymo Nr. XIV-196 1, 2, 5, 11,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-622](../../pakeitimai/2025/XV-622.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20825
 Lietuvos Respublikos alternatyviųjų degalų įstatymo Nr. XIV-196 2, 3, 9, 12, 23, 33, 35 straipsnių, aštuntojo skirsnio pavadinimo, priedo pakeitimo ir Įstatymo papildymo 14-1, 33-1, 33-2, 33-3, 33-4, 33-5, 33-6 straipsniais įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-935](../../pakeitimai/2026/XV-935.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08545
+Lietuvos Respublikos alternatyviųjų degalų įstatymo Nr. XIV-196 16 ir 20 straipsnių pakeitimo įstatymas
