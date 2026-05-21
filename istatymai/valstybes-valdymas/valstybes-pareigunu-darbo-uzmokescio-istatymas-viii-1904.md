@@ -1,7 +1,7 @@
 Įstatymas paskelbtas: Žin. 2000, Nr. 75-2271, i. k. 1001010ISTAIII-1904
 
-Nauja redakcija nuo 2024-01-01:
-[Nr. XIV-2012](../../pakeitimai/2023/XIV-2012.md), 2023-05-25, paskelbta TAR 2023-06-09, i. k. 2023-11591
+Nauja redakcija nuo 2026-05-22:
+[Nr. XV-931](../../pakeitimai/2026/XV-931.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08538
 
 LIETUVOS RESPUBLIKOS
 VALSTYBĖS PAREIGŪNŲ DARBO UŽMOKESČIO
@@ -49,22 +49,16 @@ Vilnius
 15) Lietuvos radijo ir televizijos komisijos pirmininkui, pirmininko pavaduotojui, nariams;
 
 16) Lietuvos mokslo tarybos pirmininkui;
-Straipsnio punkto pakeitimai:
-[Nr. XIV-2345](../../pakeitimai/2023/XIV-2012.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25600
 
 17) Lietuvos kultūros tarybos pirmininkui;
 
-171) Lietuvos gyventojų genocido ir rezistencijos tyrimo centro generaliniam direktoriui;
-Papildyta straipsnio punktu:
-[Nr. XIV-3040](../../pakeitimai/2024/XIV-3040.md), 2024-10-17, paskelbta TAR 2024-10-24, i. k. 2024-18437
+18) Lietuvos gyventojų genocido ir rezistencijos tyrimo centro generaliniam direktoriui;
 
-18) kitiems Lietuvos Respublikos Seimo, Lietuvos Respublikos Prezidento, Lietuvos Respublikos Vyriausybės paskirtiems institucijų ir įstaigų, finansuojamų iš valstybės biudžeto, vadovams, jų pavaduotojams (išskyrus centrinių statutinių įstaigų vadovus, Lietuvos Respublikos vadovybės apsaugos tarnybos direktorių ir jo pavaduotojus, Lietuvos Respublikos valstybės saugumo departamento direktorių ir jo pavaduotojus ir Lietuvos Respublikos specialiųjų tyrimų tarnybos direktorių ir jo pavaduotojus) ir Seimo, Respublikos Prezidento, kitiems pagal specialius įstatymus paskirtiems valstybinių (nuolatinių) komisijų ir tarybų pirmininkams, jų pavaduotojams, nariams (išskyrus Valstybinės energetikos reguliavimo tarybos pirmininką, jo pavaduotoją ir narius, Lietuvos Respublikos ryšių reguliavimo tarnybos tarybos pirmininką, jo pavaduotoją ir narius).
-Straipsnio punkto pakeitimai:
-[Nr. XIV-2411](../../pakeitimai/2023/XIV-2012.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25929
+19) kitiems Lietuvos Respublikos Seimo, Lietuvos Respublikos Prezidento, Lietuvos Respublikos Vyriausybės paskirtiems institucijų ir įstaigų, finansuojamų iš valstybės biudžeto, vadovams, jų pavaduotojams (išskyrus centrinių statutinių įstaigų vadovus, Lietuvos Respublikos vadovybės apsaugos tarnybos direktorių ir jo pavaduotojus, Lietuvos Respublikos valstybės saugumo departamento direktorių ir jo pavaduotojus, Lietuvos Respublikos specialiųjų tyrimų tarnybos direktorių ir jo pavaduotojus ir Valstybinės atominės energetikos saugos inspekcijos viršininką ir jo pavaduotojus) ir Seimo, Respublikos Prezidento, kitiems pagal specialius įstatymus paskirtiems valstybinių (nuolatinių) komisijų ir tarybų pirmininkams, jų pavaduotojams, nariams (išskyrus Valstybinės energetikos reguliavimo tarybos pirmininką, jo pavaduotoją ir narius, Lietuvos Respublikos ryšių reguliavimo tarnybos tarybos pirmininką, jo pavaduotoją ir narius).
 
 3 straipsnis. Valstybės pareigūnų darbo užmokestis
 
-1. Valstybės pareigūnų, nurodytų šio įstatymo priede, darbo užmokestis (pareiginė alga) apskaičiuojamas šio įstatymo priede atitinkamą valstybės pareigūnui nustatytą pareiginės algos koeficientą padauginus iš Lietuvos Respublikos pareiginės algos (atlyginimo) bazinio dydžio nustatymo ir asignavimų darbo užmokesčiui perskaičiavimo įstatyme nustatyto pareiginės algos (atlyginimo) bazinio dydžio.
+1. Šio įstatymo priede nurodytų valstybės pareigūnų darbo užmokestis (pareiginė alga) apskaičiuojamas šio įstatymo priede atitinkamą valstybės pareigūnui nustatytą pareiginės algos koeficientą padauginus iš Lietuvos Respublikos pareiginės algos (atlyginimo) bazinio dydžio nustatymo įstatyme nustatyto pareiginės algos (atlyginimo) bazinio dydžio.
 
 2. Duomenys apie valstybės pareigūnų darbo užmokestį yra vieši. Šie duomenys teikiami vadovaujantis Lietuvos Respublikos teisės gauti informaciją ir duomenų pakartotinio naudojimo įstatymo nustatyta tvarka.
 
@@ -215,36 +209,27 @@ VALSTYBĖS PAREIGŪNŲ PAREIGINĖS ALGOS KOEFICIENTAI
  Lietuvos mokslo tarybos pirmininkas
  3,4
 
- 19.1.
- Neteko galios
-
  20.
  Lietuvos kultūros tarybos pirmininkas
  3,1
 
- 201.
+ 21.
  Lietuvos gyventojų genocido ir rezistencijos tyrimo centro generalinis direktorius
  3,5
 
- 21.
- Kiti Lietuvos Respublikos Seimo, Lietuvos Respublikos Prezidento, Lietuvos Respublikos Vyriausybės paskirti institucijų ir įstaigų, finansuojamų iš valstybės biudžeto, vadovai (išskyrus centrinių statutinių įstaigų vadovus, Lietuvos Respublikos vadovybės apsaugos tarnybos direktorių, Lietuvos Respublikos valstybės saugumo departamento direktorių ir Lietuvos Respublikos specialiųjų tyrimų tarnybos direktorių) ir Seimo, Respublikos Prezidento, kiti pagal specialius įstatymus paskirti valstybinių (nuolatinių) komisijų ir tarybų pirmininkai (išskyrus Valstybinės energetikos reguliavimo tarybos pirmininką, Lietuvos Respublikos ryšių reguliavimo tarnybos tarybos pirmininką)
+ 22.
+ Kiti Lietuvos Respublikos Seimo, Lietuvos Respublikos Prezidento, Lietuvos Respublikos Vyriausybės paskirti institucijų ir įstaigų, finansuojamų iš valstybės biudžeto, vadovai (išskyrus centrinių statutinių įstaigų vadovus, Lietuvos Respublikos vadovybės apsaugos tarnybos direktorių, Lietuvos Respublikos valstybės saugumo departamento direktorių, Lietuvos Respublikos specialiųjų tyrimų tarnybos direktorių ir Valstybinės atominės energetikos saugos inspekcijos viršininką) ir Seimo, Respublikos Prezidento, kiti pagal specialius įstatymus paskirti valstybinių (nuolatinių) komisijų ir tarybų pirmininkai (išskyrus Valstybinės energetikos reguliavimo tarybos pirmininką, Lietuvos Respublikos ryšių reguliavimo tarnybos tarybos pirmininką)
  2,0
 
- 21.1.
- Kiti Lietuvos Respublikos Seimo, Lietuvos Respublikos Prezidento, Lietuvos Respublikos Vyriausybės paskirti institucijų ir įstaigų, finansuojamų iš valstybės biudžeto, vadovų pavaduotojai (išskyrus Lietuvos Respublikos vadovybės apsaugos tarnybos direktoriaus pavaduotojus, Lietuvos Respublikos valstybės saugumo departamento direktoriaus pavaduotojus ir Lietuvos Respublikos specialiųjų tyrimų tarnybos direktoriaus pavaduotojus) ir Seimo, Respublikos Prezidento, kiti pagal specialius įstatymus paskirti valstybinių (nuolatinių) komisijų ir tarybų pirmininkų pavaduotojai (išskyrus Valstybinės energetikos reguliavimo tarybos pirmininko pavaduotojus, Lietuvos Respublikos ryšių reguliavimo tarnybos tarybos pirmininko pavaduotojus)
+ 22.1.
+ Kiti Lietuvos Respublikos Seimo, Lietuvos Respublikos Prezidento, Lietuvos Respublikos Vyriausybės paskirti institucijų ir įstaigų, finansuojamų iš valstybės biudžeto, vadovų pavaduotojai (išskyrus Lietuvos Respublikos vadovybės apsaugos tarnybos direktoriaus pavaduotojus, Lietuvos Respublikos valstybės saugumo departamento direktoriaus pavaduotojus, Lietuvos Respublikos specialiųjų tyrimų tarnybos direktoriaus pavaduotojus ir Valstybinės atominės energetikos saugos inspekcijos viršininko pavaduotojus) ir Seimo, Respublikos Prezidento, kiti pagal specialius įstatymus paskirti valstybinių (nuolatinių) komisijų ir tarybų pirmininkų pavaduotojai (išskyrus Valstybinės energetikos reguliavimo tarybos pirmininko pavaduotojus, Lietuvos Respublikos ryšių reguliavimo tarnybos tarybos pirmininko pavaduotojus)
  1,9
 
- 21.2.
+ 22.2.
  Kiti Lietuvos Respublikos Seimo, Lietuvos Respublikos Prezidento, Lietuvos Respublikos Vyriausybės paskirti institucijų ir įstaigų, finansuojamų iš valstybės biudžeto, nariai (valstybės pareigūnai) ir Seimo, Respublikos Prezidento, kiti pagal specialius įstatymus paskirti valstybinių (nuolatinių) komisijų ir tarybų nariai (išskyrus Valstybinės energetikos reguliavimo tarybos narius, Lietuvos Respublikos ryšių reguliavimo tarnybos tarybos narius)
  1,8
 
-______________________
-
-Priedo pakeitimai:
-[Nr. XIV-2345](../../pakeitimai/2023/XIV-2012.md), 2023-12-14, paskelbta TAR 2023-12-28, i. k. 2023-25600
-[Nr. XIV-2411](../../pakeitimai/2023/XIV-2012.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25929
-[Nr. XIV-3040](../../pakeitimai/2024/XIV-3040.md), 2024-10-17, paskelbta TAR 2024-10-24, i. k. 2024-18437
-[Nr. XV-592](../../pakeitimai/2025/XV-592.md), 2025-11-27, paskelbta TAR 2025-12-02, i. k. 2025-20535
+________________
 
 Pakeitimai:
 
@@ -657,3 +642,8 @@ Lietuvos Respublikos valstybės pareigūnų darbo užmokesčio įstatymo Nr. VII
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-592](../../pakeitimai/2025/XV-592.md), 2025-11-27, paskelbta TAR 2025-12-02, i. k. 2025-20535
 Lietuvos Respublikos valstybės pareigūnų darbo užmokesčio įstatymo Nr. VIII-1904 priedo pakeitimo įstatymas
+
+25.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-931](../../pakeitimai/2026/XV-931.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08538
+Lietuvos Respublikos valstybės pareigūnų darbo užmokesčio įstatymo Nr. VIII-1904 pakeitimo įstatymas
