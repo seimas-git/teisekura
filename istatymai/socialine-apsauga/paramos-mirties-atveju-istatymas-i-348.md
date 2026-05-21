@@ -56,7 +56,9 @@ LAIDOJIMO PAŠALPA
 
 2) Lietuvos Respublikoje gyvenusiems užsieniečiams, turėjusiems Lietuvos Respublikos ilgalaikio gyventojo leidimą gyventi Europos Sąjungoje;
 
-3) Lietuvos Respublikoje gyvenusiems užsieniečiams, kuriems leidimas laikinai gyventi Lietuvos Respublikoje buvo išduotas kaip ketinantiems dirbti Lietuvos Respublikoje aukštos profesinės kvalifikacijos reikalaujantį darbą;
+3) Lietuvos Respublikoje gyvenusiems užsieniečiams, kuriems leidimas laikinai gyventi Lietuvos Respublikoje buvo išduotas kaip ketinantiems dirbti Lietuvos Respublikoje aukštos profesinės kvalifikacijos reikalaujantį darbą, taip pat teisę likti Lietuvos Respublikos teritorijoje Lietuvos Respublikos įstatymo „Dėl užsieniečių teisinės padėties“ 221 straipsnio 1 dalies 5 punkte nurodytu atveju įgijusiems užsieniečiams, kai ši teisė buvo įgyta pateikus prašymą pakeisti leidimą laikinai gyventi Lietuvos Respublikoje kaip ketinantiems dirbti Lietuvos Respublikoje aukštos profesinės kvalifikacijos reikalaujantį darbą;
+Straipsnio punkto pakeitimai:
+[Nr. XV-950](../../pakeitimai/2026/XV-950.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08451
 
 4) Lietuvos Respublikoje gyvenusiems užsieniečiams, kuriems buvo suteiktas prieglobstis arba laikinoji apsauga Lietuvos Respublikoje;
 Straipsnio punkto pakeitimai:
@@ -65,9 +67,10 @@ Straipsnio punkto pakeitimai:
 
 5) asmenims, kuriems vadovaujantis Europos Sąjungos socialinės apsaugos sistemų koordinavimo reglamentais turi būti taikomas šis įstatymas;
 
-6) Lietuvos Respublikoje gyvenusiems užsieniečiams, kuriems buvo išduotas leidimas laikinai gyventi ir leista dirbti Lietuvos Respublikoje ir kurie iki mirties dirbo Lietuvos Respublikoje arba anksčiau dirbo ne trumpesnį kaip 6 mėnesių laikotarpį ir buvo įsiregistravę Užimtumo tarnyboje prie Lietuvos Respublikos socialinės apsaugos ir darbo ministerijos kaip bedarbiai;
+6) Lietuvos Respublikoje gyvenusiems užsieniečiams, kuriems buvo išduotas leidimas laikinai gyventi Lietuvos Respublikoje ar kurie įgijo teisę likti Lietuvos Respublikos teritorijoje Lietuvos Respublikos įstatymo „Dėl užsieniečių teisinės padėties“ 221 straipsnio 1 dalies 5 punkte nurodytu atveju, jeigu jie iki mirties dirbo Lietuvos Respublikoje arba anksčiau dirbo ne trumpesnį kaip 6 mėnesių laikotarpį ir buvo įsiregistravę Užimtumo tarnyboje prie Lietuvos Respublikos socialinės apsaugos ir darbo ministerijos kaip bedarbiai;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-950](../../pakeitimai/2017/XIII-950.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21661
+[Nr. XV-950](../../pakeitimai/2026/XV-950.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08451
 
 7) Europos Sąjungos valstybės narės ar Europos ekonominei erdvei priklausančios Europos laisvosios prekybos asociacijos valstybės narės piliečiams ir jų šeimos nariams, kuriems buvo išduoti dokumentai, patvirtinantys ar suteikiantys teisę gyventi Lietuvos Respublikoje;
 Straipsnio punkto pakeitimai:
@@ -75,11 +78,15 @@ Straipsnio punkto pakeitimai:
 
 8) Lietuvos Respublikoje gyvenusiems užsieniečiams, kuriems buvo išduotas leidimas dirbti sezoninį darbą Lietuvos Respublikoje;
 
-9) Lietuvos Respublikoje gyvenusiems užsieniečiams, kuriems buvo išduotas leidimas laikinai gyventi Lietuvos Respublikoje kaip perkeltiems įmonės viduje.
+9) Lietuvos Respublikoje gyvenusiems užsieniečiams, kuriems buvo išduotas leidimas laikinai gyventi Lietuvos Respublikoje kaip perkeltiems įmonės viduje, taip pat teisę likti Lietuvos Respublikos teritorijoje Lietuvos Respublikos įstatymo „Dėl užsieniečių teisinės padėties“ 221 straipsnio 1 dalies 5 punkte nurodytu atveju įgijusiems užsieniečiams, kai ši teisė buvo įgyta pateikus prašymą pakeisti leidimą laikinai gyventi Lietuvos Respublikoje kaip perkeltiems įmonės viduje;
+Straipsnio punkto pakeitimai:
+[Nr. XV-950](../../pakeitimai/2026/XV-950.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08451
 
-10) Lietuvos Respublikoje gyvenusiems Australijos, Japonijos, Jungtinės Didžiosios Britanijos ir Šiaurės Airijos Karalystės, Jungtinių Amerikos Valstijų, Kanados, Naujosios Zelandijos, Pietų Korėjos piliečiams ir jų šeimos nariams, kuriems buvo išduoti leidimai laikinai gyventi Lietuvos Respublikoje.
+10) Lietuvos Respublikoje gyvenusiems Australijos, Japonijos, Jungtinės Didžiosios Britanijos ir Šiaurės Airijos Karalystės, Jungtinių Amerikos Valstijų, Kanados, Naujosios Zelandijos, Pietų Korėjos piliečiams ir jų šeimos nariams, kuriems buvo išduoti leidimai laikinai gyventi Lietuvos Respublikoje arba kurie įgijo teisę likti Lietuvos Respublikos teritorijoje Lietuvos Respublikos įstatymo „Dėl užsieniečių teisinės padėties“ 221 straipsnio 1 dalies 5 punkte nurodytu atveju.
 Papildyta straipsnio punktu:
 [Nr. XIII-2344](../../pakeitimai/2019/XIII-2344.md), 2019-07-16, paskelbta TAR 2019-07-29, i. k. 2019-12435
+Straipsnio punkto pakeitimai:
+[Nr. XV-950](../../pakeitimai/2026/XV-950.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08451
 
 Straipsnio dalies pakeitimai:
 [Nr. XIII-302](../../pakeitimai/2017/XIII-302.md), 2017-04-20, paskelbta TAR 2017-04-26, i. k. 2017-06978
@@ -221,19 +228,22 @@ priedas
 
 1. 2001 m. liepos 20 d. Tarybos direktyva 2001/55/EB dėl minimalių normų suteikiant perkeltiesiems asmenims laikiną apsaugą esant masiniam jų srautui ir dėl priemonių, skatinančių valstybių narių tarpusavio pastangų priimant tokius asmenis ir atsakant už tokio veiksmo padarinius pusiausvyrą.
 
-2. 2009 m. gegužės 25 d. Tarybos direktyva 2009/50/EB dėl trečiųjų šalių piliečių atvykimo ir apsigyvenimo sąlygų siekiant dirbti aukštos kvalifikacijos darbą.
+2. 2014 m. vasario 26 d. Europos Parlamento ir Tarybos direktyva 2014/36/ES dėl trečiųjų šalių piliečių atvykimo ir buvimo tikslu dirbti sezoniniais darbuotojais sąlygų.
 
-3. 2011 m. gruodžio 13 d. Europos Parlamento ir Tarybos direktyva 2011/98/ES dėl vienos prašymų išduoti vieną leidimą trečiųjų šalių piliečiams gyventi ir dirbti valstybės narės teritorijoje pateikimo procedūros ir dėl valstybėje narėje teisėtai gyvenančių trečiųjų šalių darbuotojų bendrų teisių.
+3. 2014 m. balandžio 16 d. Europos Parlamento ir Tarybos direktyva 2014/54/ES dėl priemonių, kad darbuotojai galėtų lengviau naudotis laisvo darbuotojų judėjimo teisėmis.
 
-4. 2014 m. vasario 26 d. Europos Parlamento ir Tarybos direktyva 2014/36/ES dėl trečiųjų šalių piliečių atvykimo ir buvimo tikslu dirbti sezoniniais darbuotojais sąlygų.
+4. 2014 m. gegužės 15 d. Europos Parlamento ir Tarybos direktyva 2014/66/ES dėl bendrovės viduje perkeliamų trečiųjų šalių piliečių atvykimo ir apsigyvenimo sąlygų.
 
-5. 2014 m. balandžio 16 d. Europos Parlamento ir Tarybos direktyva 2014/54/ES dėl priemonių, kad darbuotojai galėtų lengviau naudotis laisvo darbuotojų judėjimo teisėmis.
+5. 2021 m. spalio 20 d. Europos Parlamento ir Tarybos direktyva (ES) 2021/1883 dėl trečiųjų šalių piliečių atvykimo ir apsigyvenimo siekiant dirbti aukštos kvalifikacijos darbą sąlygų, kuria panaikinama Tarybos direktyva 2009/50/EB.
 
-6. 2014 m. gegužės 15 d. Europos Parlamento ir Tarybos direktyva 2014/66/ES dėl bendrovės viduje perkeliamų trečiųjų šalių piliečių atvykimo ir apsigyvenimo sąlygų.
+6. 2024 m. balandžio 24 d. Europos Parlamento ir Tarybos direktyva (ES) 2024/1233 dėl vienos prašymų išduoti vieną leidimą trečiųjų valstybių piliečiams gyventi ir dirbti valstybės narės teritorijoje teikimo procedūros ir dėl valstybėje narėje teisėtai gyvenančių trečiųjų valstybių darbuotojų bendrų teisių.
+
+–––––––––––––––––––––
 
 Priedo pakeitimai:
 [Nr. XIII-302](../../pakeitimai/2017/XIII-302.md), 2017-04-20, paskelbta TAR 2017-04-26, i. k. 2017-06978
 [Nr. XIV-948](../../pakeitimai/2022/XIV-948.md), 2022-03-17, paskelbta TAR 2022-03-22, i. k. 2022-05126
+[Nr. XV-950](../../pakeitimai/2026/XV-950.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08451
 
 Pakeitimai:
 
@@ -311,3 +321,8 @@ Lietuvos Respublikos paramos mirties atveju įstatymo Nr. I-348 5 straipsnio ir 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1845](../../pakeitimai/2023/XIV-1845.md), 2023-03-28, paskelbta TAR 2023-03-30, i. k. 2023-05745
 Lietuvos Respublikos paramos mirties atveju įstatymo Nr. I-348 10 straipsnio pakeitimo įstatymas
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-950](../../pakeitimai/2026/XV-950.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08451
+Lietuvos Respublikos paramos mirties atveju įstatymo Nr. I-348 5 straipsnio ir priedo pakeitimo įstatymas
