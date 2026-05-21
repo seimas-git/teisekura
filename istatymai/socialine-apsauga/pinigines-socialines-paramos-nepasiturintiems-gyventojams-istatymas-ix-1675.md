@@ -31,9 +31,11 @@ Straipsnio punkto pakeitimai:
 
 4) užsieniečiams, kuriems suteiktas prieglobstis Lietuvos Respublikoje arba laikinoji apsauga;
 
-5) Australijos, Japonijos, Jungtinės Didžiosios Britanijos ir Šiaurės Airijos Karalystės, Jungtinių Amerikos Valstijų, Kanados, Naujosios Zelandijos, Pietų Korėjos piliečiams ir jų šeimos nariams, kuriems išduoti leidimai laikinai gyventi Lietuvos Respublikoje ir kurie ne mažiau kaip 3 mėnesius gyvena Lietuvos Respublikoje. Šių valstybių piliečiams darbuotojams (taip pat savarankiškai dirbantiems asmenims) ir jų šeimos nariams reikalavimas ne mažiau kaip 3 mėnesius gyventi Lietuvos Respublikoje netaikomas.
+5) Australijos, Japonijos, Jungtinės Didžiosios Britanijos ir Šiaurės Airijos Karalystės, Jungtinių Amerikos Valstijų, Kanados, Naujosios Zelandijos, Pietų Korėjos piliečiams ir jų šeimos nariams, kuriems išduoti leidimai laikinai gyventi Lietuvos Respublikoje ir kurie ne mažiau kaip 3 mėnesius gyvena Lietuvos Respublikoje arba kurie įgijo teisę likti Lietuvos Respublikos teritorijoje Lietuvos Respublikos įstatymo „Dėl užsieniečių teisinės padėties“ 221 straipsnio 1 dalies 5 punkte nurodytu atveju. Šių valstybių piliečiams darbuotojams (taip pat savarankiškai dirbantiems asmenims) ir jų šeimos nariams reikalavimas ne mažiau kaip 3 mėnesius gyventi Lietuvos Respublikoje netaikomas.
 Papildyta straipsnio punktu:
 [Nr. XIII-2345](../../pakeitimai/2018/XIII-1403.md), 2019-07-16, paskelbta TAR 2019-07-29, i. k. 2019-12436
+Straipsnio punkto pakeitimai:
+[Nr. XV-951](../../pakeitimai/2026/XV-951.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08452
 
 Straipsnio dalies pakeitimai:
 [Nr. XIII-821](../../pakeitimai/2017/XIII-651.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20024
@@ -1416,3 +1418,8 @@ Lietuvos Respublikos piniginės socialinės paramos nepasiturintiems gyventojams
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-351](../../pakeitimai/2025/XV-351.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11770
 Lietuvos Respublikos piniginės socialinės paramos nepasiturintiems gyventojams įstatymo Nr. IX-1675 14 ir 17 straipsnių pakeitimo įstatymas
+
+36.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-951](../../pakeitimai/2026/XV-951.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08452
+Lietuvos Respublikos piniginės socialinės paramos nepasiturintiems gyventojams įstatymo Nr. IX-1675 1 straipsnio pakeitimo įstatymas
