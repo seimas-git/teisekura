@@ -1,10 +1,5 @@
 Įstatymas paskelbtas: Žin. 1994, Nr. 89-1706, i. k. 0941010ISTA000I-621
 
-TAR pastaba. Iki 2026 m. balandžio 30 d. pradėtos išmokų vaikams skyrimo, mokėjimo, sustabdymo ar nutraukimo procedūros baigiamos pagal Lietuvos Respublikos išmokų vaikams įstatyme nustatytą teisinį reguliavimą, galiojusį iki 2026 m. balandžio 30 d.  Jeigu teisė į išmokas vaikams įgyta arba šių išmokų mokėjimo sustabdymo ar nutraukimo pagrindai atsirado pagal Išmokų vaikams įstatyme nustatytą teisinį reguliavimą, galiojusį iki 2026 m. balandžio 30 d., tačiau išmokų vaikams skyrimo, mokėjimo, sustabdymo ar nutraukimo procedūros iki 2026 m. balandžio 30 d. nepradėtos, nuo 2026 m. gegužės 1 d. šios procedūros vykdomos pagal Išmokų vaikams įstatyme nustatytą teisinį reguliavimą, galiojusį iki 2026 m. balandžio 30 d.
-Lietuvos Respublikos Seimas, Įstatymas
-[Nr. XV-672](../../pakeitimai/2025/XV-645.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22562
-Lietuvos Respublikos išmokų vaikams įstatymo Nr. I-621 17 ir 21 straipsnių pakeitimo įstatymas
-
 Nauja redakcija nuo 2018-01-01:
 [Nr. XIII-822](../../pakeitimai/2017/XIII-822.md), 2017-12-05, paskelbta TAR 2017-12-18, i. k. 2017-20326
 
@@ -32,11 +27,14 @@ BENDROSIOS NUOSTATOS
 Straipsnio punkto pakeitimai:
 [Nr. XIV-947](../../pakeitimai/2022/XIV-720.md), 2022-03-17, paskelbta TAR 2022-03-22, i. k. 2022-05125
 
-4) užsieniečiams, kuriems leidimas laikinai gyventi Lietuvos Respublikoje (toliau – leidimas laikinai gyventi) išduotas kaip ketinantiems dirbti Lietuvos Respublikoje aukštos profesinės kvalifikacijos reikalaujantį darbą;
+4) užsieniečiams, kuriems leidimas laikinai gyventi Lietuvos Respublikoje (toliau – leidimas laikinai gyventi) išduotas kaip ketinantiems dirbti Lietuvos Respublikoje aukštos profesinės kvalifikacijos reikalaujantį darbą, taip pat teisę likti Lietuvos Respublikos teritorijoje Lietuvos Respublikos įstatymo „Dėl užsieniečių teisinės padėties“ 221 straipsnio 1 dalies 5 punkte nurodytu atveju įgijusiems užsieniečiams, kai ši teisė buvo įgyta pateikus prašymą pakeisti leidimą laikinai gyventi kaip ketinantiems dirbti Lietuvos Respublikoje aukštos profesinės kvalifikacijos reikalaujantį darbą;
+Straipsnio punkto pakeitimai:
+[Nr. XV-946](../../pakeitimai/2026/XV-642--2026-05-22.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08447
 
-5) užsieniečiams, kuriems išduotas leidimas laikinai gyventi ir leista dirbti Lietuvos Respublikoje ir kurie dirba Lietuvos Respublikoje arba dirbo ne trumpesnį kaip 6 mėnesių laikotarpį ir yra įsiregistravę Užimtumo tarnyboje prie Lietuvos Respublikos socialinės apsaugos ir darbo ministerijos kaip bedarbiai, išskyrus užsieniečius, kuriems leista atvykti studijuoti;
+5) užsieniečiams, kuriems išduotas leidimas laikinai gyventi ar kurie įgijo teisę likti Lietuvos Respublikos teritorijoje Lietuvos Respublikos įstatymo „Dėl užsieniečių teisinės padėties“ 221 straipsnio 1 dalies 5 punkte nurodytu atveju, jeigu jie dirba Lietuvos Respublikoje arba dirbo ne trumpesnį kaip 6 mėnesių laikotarpį ir yra įsiregistravę Užimtumo tarnyboje prie Lietuvos Respublikos socialinės apsaugos ir darbo ministerijos kaip bedarbiai, išskyrus užsieniečius, kuriems leista atvykti studijuoti;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-951](../../pakeitimai/2017/XIII-951.md), 2017-12-21, paskelbta TAR 2017-12-29, i. k. 2017-21662
+[Nr. XV-946](../../pakeitimai/2026/XV-642--2026-05-22.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08447
 
 6) asmenims, kuriems, vadovaujantis Europos Sąjungos socialinės apsaugos sistemų koordinavimo reglamentais, turi būti taikomas šis įstatymas;
 
@@ -44,17 +42,20 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2342](../../pakeitimai/2019/XIII-2342.md), 2019-07-16, paskelbta TAR 2019-07-26, i. k. 2019-12407
 
-8) užsieniečiams, kuriems leidimas laikinai gyventi išduotas kaip perkeltiems įmonės viduje ne trumpesniam kaip 9 mėnesių laikotarpiui;
+8) užsieniečiams, kuriems leidimas laikinai gyventi išduotas kaip perkeltiems įmonės viduje ne trumpesniam kaip 9 mėnesių laikotarpiui, taip pat teisę likti Lietuvos Respublikos teritorijoje Lietuvos Respublikos įstatymo „Dėl užsieniečių teisinės padėties“ 221 straipsnio 1 dalies 5 punkte nurodytu atveju įgijusiems užsieniečiams, kai ši teisė buvo įgyta pateikus prašymą pakeisti leidimą laikinai gyventi kaip perkeltiems įmonės viduje;
+Straipsnio punkto pakeitimai:
+[Nr. XV-946](../../pakeitimai/2026/XV-642--2026-05-22.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08447
 
 9) užsieniečiams, kuriems suteiktas prieglobstis arba laikinoji apsauga Lietuvos Respublikoje;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-947](../../pakeitimai/2022/XIV-720.md), 2022-03-17, paskelbta TAR 2022-03-22, i. k. 2022-05125
 
-10) Australijos, Japonijos, Jungtinės Didžiosios Britanijos ir Šiaurės Airijos Karalystės (toliau – Jungtinė Karalystė), Jungtinių Amerikos Valstijų, Kanados, Naujosios Zelandijos, Pietų Korėjos piliečiams ir jų šeimos nariams, kuriems išduoti leidimai laikinai gyventi Lietuvos Respublikoje ir kurie ne mažiau kaip 3 mėnesius gyvena Lietuvos Respublikoje. Šių valstybių piliečiams darbuotojams (taip pat savarankiškai dirbantiems asmenims) ir jų šeimos nariams reikalavimas ne mažiau kaip 3 mėnesius gyventi Lietuvos Respublikoje netaikomas.
+10) Australijos, Japonijos, Jungtinės Didžiosios Britanijos ir Šiaurės Airijos Karalystės (toliau – Jungtinė Karalystė), Jungtinių Amerikos Valstijų, Kanados, Naujosios Zelandijos, Pietų Korėjos piliečiams ir jų šeimos nariams, kuriems išduoti leidimai laikinai gyventi Lietuvos Respublikoje ir kurie ne mažiau kaip 3 mėnesius gyvena Lietuvos Respublikoje arba kurie įgijo teisę likti Lietuvos Respublikos teritorijoje Lietuvos Respublikos įstatymo „Dėl užsieniečių teisinės padėties“ 221 straipsnio 1 dalies 5 punkte nurodytu atveju. Šių valstybių piliečiams darbuotojams (taip pat savarankiškai dirbantiems asmenims) ir jų šeimos nariams reikalavimas ne mažiau kaip 3 mėnesius gyventi Lietuvos Respublikoje netaikomas.
 Papildyta straipsnio punktu:
 [Nr. XIII-2342](../../pakeitimai/2019/XIII-2342.md), 2019-07-16, paskelbta TAR 2019-07-26, i. k. 2019-12407
 Straipsnio punkto pakeitimai:
 [Nr. XIII-3381](../../pakeitimai/2020/XIII-3381.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24526
+[Nr. XV-946](../../pakeitimai/2026/XV-642--2026-05-22.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08447
 
 3. Šio straipsnio 2 dalyje nustatytas reikalavimas gyventi Lietuvos Respublikoje netaikomas vaikams (asmenims), skiriant šio įstatymo 6 straipsnyje ir 11 straipsnio 2 dalyje nustatytas išmokas jų mokymosi užsienio valstybių mokymo įstaigose laikotarpiu.
 Papildyta straipsnio dalimi:
@@ -751,7 +752,9 @@ priedas
 
 1. 2001 m. liepos 20 d. Tarybos direktyva 2001/55/EB dėl minimalių normų, suteikiant perkeltiesiems asmenims laikiną apsaugą esant masiniam jų srautui, ir dėl priemonių, skatinančių valstybių narių tarpusavio pastangų priimant tokius asmenis ir atsakant už tokio veiksmo padarinius pusiausvyrą.
 
-2. 2011 m. gruodžio 13 d. Europos Parlamento ir Tarybos direktyva 2011/98/ES dėl vienos prašymų išduoti vieną leidimą trečiųjų šalių piliečiams gyventi ir dirbti valstybės narės teritorijoje pateikimo procedūros ir dėl valstybėje narėje teisėtai gyvenančių trečiųjų šalių darbuotojų bendrų teisių.
+2. Neteko galios nuo 2026-05-22
+Punkto naikinimas:
+[Nr. XV-642](../../pakeitimai/2025/XV-642.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21497
 
 3. 2014 m. balandžio 16 d. Europos Parlamento ir Tarybos direktyva 2014/54/ES dėl priemonių, kad darbuotojai galėtų lengviau naudotis laisvo darbuotojų judėjimo teisėmis.
 
@@ -1041,3 +1044,8 @@ Lietuvos Respublikos išmokų vaikams įstatymo Nr. I-621 5 straipsnio pakeitimo
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-672](../../pakeitimai/2025/XV-645.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22562
 Lietuvos Respublikos išmokų vaikams įstatymo Nr. I-621 17 ir 21 straipsnių pakeitimo įstatymas
+
+28.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-946](../../pakeitimai/2026/XV-642--2026-05-22.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08447
+Lietuvos Respublikos išmokų vaikams įstatymo Nr. I-621 1 straipsnio pakeitimo įstatymas
