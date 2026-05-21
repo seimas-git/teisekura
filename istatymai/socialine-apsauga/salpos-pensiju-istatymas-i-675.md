@@ -28,11 +28,15 @@ Straipsnio punkto pakeitimai:
 
 4) užsieniečiams, kuriems suteiktas prieglobstis arba laikinoji apsauga Lietuvos Respublikoje;
 
-5) Australijos, Japonijos, Jungtinių Amerikos Valstijų, Kanados, Naujosios Zelandijos, Pietų Korėjos piliečiams ir jų šeimos nariams, kuriems išduoti leidimai laikinai gyventi Lietuvos Respublikoje, ir Jungtinės Didžiosios Britanijos ir Šiaurės Airijos Karalystės piliečiams ir jų šeimos nariams, kuriems išduoti dokumentai, suteikiantys teisę gyventi Lietuvos Respublikoje. Šeimos nariai suprantami taip, kaip jie apibrėžiami Lietuvos Respublikos įstatyme „Dėl užsieniečių teisinės padėties“;
+5) Australijos, Japonijos, Jungtinių Amerikos Valstijų, Kanados, Naujosios Zelandijos, Pietų Korėjos piliečiams ir jų šeimos nariams, kuriems išduoti leidimai laikinai gyventi Lietuvos Respublikoje arba kurie įgijo teisę likti Lietuvos Respublikos teritorijoje Lietuvos Respublikos įstatymo „Dėl užsieniečių teisinės padėties“ 221 straipsnio 1 dalies 5 punkte nurodytu atveju, ir Jungtinės Didžiosios Britanijos ir Šiaurės Airijos Karalystės piliečiams ir jų šeimos nariams, kuriems išduoti dokumentai, suteikiantys teisę gyventi Lietuvos Respublikoje arba kurie įgijo teisę likti Lietuvos Respublikos teritorijoje Lietuvos Respublikos įstatymo „Dėl užsieniečių teisinės padėties“ 221 straipsnio 1 dalies 5 punkte nurodytu atveju. Šeimos nariai suprantami taip, kaip jie apibrėžiami Lietuvos Respublikos įstatyme „Dėl užsieniečių teisinės padėties“;
+Straipsnio punkto pakeitimai:
+[Nr. XV-952](../../pakeitimai/2026/XV-952.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08453
 
 6) asmenims, kuriems taikomos Lietuvos Respublikos tarptautinės sutartys dėl socialinio draudimo pensijų mokėjimo;
 
-7) užsieniečiams, kuriems leidimas laikinai gyventi Lietuvos Respublikoje išduotas kaip ketinantiems dirbti Lietuvos Respublikoje aukštos profesinės kvalifikacijos reikalaujantį darbą.
+7) užsieniečiams, kuriems leidimas laikinai gyventi Lietuvos Respublikoje išduotas kaip ketinantiems dirbti Lietuvos Respublikoje aukštos profesinės kvalifikacijos reikalaujantį darbą, taip pat teisę likti Lietuvos Respublikos teritorijoje Lietuvos Respublikos įstatymo „Dėl užsieniečių teisinės padėties“ 221 straipsnio 1 dalies 5 punkte nurodytu atveju įgijusiems užsieniečiams, kai ši teisė buvo įgyta pateikus prašymą pakeisti leidimą laikinai gyventi Lietuvos Respublikoje kaip ketinantiems dirbti Lietuvos Respublikoje aukštos profesinės kvalifikacijos reikalaujantį darbą.
+Straipsnio punkto pakeitimai:
+[Nr. XV-952](../../pakeitimai/2026/XV-952.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08453
 
 4. Šis įstatymas taip pat taikomas asmenims, kuriems taikomi Europos Sąjungos socialinės apsaugos sistemų koordinavimo reglamentai.
 
@@ -587,3 +591,8 @@ Lietuvos Respublikos šalpos pensijų įstatymo Nr. I-675 pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2949](../../pakeitimai/2024/XIV-2760.md), 2024-07-18, paskelbta TAR 2024-07-25, i. k. 2024-13615
 Lietuvos Respublikos šalpos pensijų įstatymo Nr. I-675 pakeitimo įstatymo Nr. XIV-2760 1, 2 ir 3 straipsnių pakeitimo įstatymas
+
+37.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-952](../../pakeitimai/2026/XV-952.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08453
+Lietuvos Respublikos šalpos pensijų įstatymo Nr. I-675 1 straipsnio pakeitimo įstatymas
