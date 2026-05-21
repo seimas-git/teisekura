@@ -122,9 +122,10 @@ Straipsnio dalies numeracijos pakeitimas:
 Papildyta straipsnio dalimi:
 [Nr. XII-2685](../../pakeitimai/2016/XII-2536.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25852
 
-23. Privalomasis švietimas – Lietuvos Respublikos piliečiams, gyvenantiems Lietuvos Respublikoje, ir užsieniečiams, turintiems teisę nuolat ar laikinai gyventi Lietuvos Respublikoje, privalomas ir valstybės garantuojamas ugdymas iki 16 metų pagal priešmokyklinio, pradinio, pagrindinio ugdymo programas.
+23. Privalomasis švietimas – Lietuvos Respublikos piliečiams, gyvenantiems Lietuvos Respublikoje, užsieniečiams, turintiems teisę nuolat ar laikinai gyventi Lietuvos Respublikoje, ir užsieniečiams, turintiems teisę likti Lietuvos Respublikos teritorijoje, privalomas ir valstybės garantuojamas ugdymas iki 16 metų pagal priešmokyklinio, pradinio, pagrindinio ugdymo programas.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2213](../../pakeitimai/2015/XII-2213.md), 2015-12-22, paskelbta TAR 2016-01-06, i. k. 2016-00366
+[Nr. XV-953](../../pakeitimai/2026/XV-805.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08454
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XII-2290](../../pakeitimai/2016/XII-2290.md), 2016-04-07, paskelbta TAR 2016-04-18, i. k. 2016-09857
 
@@ -211,7 +212,9 @@ Papildyta straipsnio dalimi:
 Papildyta straipsnio dalimi:
 [Nr. XIV-2462](../../pakeitimai/2023/XIV-2428.md), 2023-12-23, paskelbta TAR 2023-12-29, i. k. 2023-26033
 
-38. Visuotinis švietimas – visiems Lietuvos Respublikos piliečiams ir užsieniečiams, turintiems teisę nuolat ar laikinai gyventi Lietuvos Respublikoje, valstybės laiduojamas švietimas.
+38. Visuotinis švietimas – visiems Lietuvos Respublikos piliečiams, užsieniečiams, turintiems teisę nuolat ar laikinai gyventi Lietuvos Respublikoje, ir užsieniečiams, turintiems teisę likti Lietuvos Respublikos teritorijoje, valstybės laiduojamas švietimas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-953](../../pakeitimai/2026/XV-805.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08454
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XII-2290](../../pakeitimai/2016/XII-2290.md), 2016-04-07, paskelbta TAR 2016-04-18, i. k. 2016-09857
 
@@ -734,7 +737,9 @@ TREČIASIS SKIRSNIS
 
 24 straipsnis. Lietuvos gyventojų teisė ir pareiga mokytis
 
-1. Kiekvienas Lietuvos Respublikos pilietis, užsienietis, turintis teisę nuolat ar laikinai gyventi Lietuvos Respublikoje, turi teisę mokytis, įgyti išsilavinimą ir kvalifikaciją.
+1. Kiekvienas Lietuvos Respublikos pilietis, užsienietis, turintis teisę nuolat ar laikinai gyventi Lietuvos Respublikoje, ir užsienietis, turintis teisę likti Lietuvos Respublikos teritorijoje, turi teisę mokytis, įgyti išsilavinimą ir kvalifikaciją.
+Straipsnio dalies pakeitimai:
+[Nr. XV-953](../../pakeitimai/2026/XV-805.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08454
 
 2. Valstybė imasi priemonių, kad kiekvienas vaikas Lietuvoje mokytųsi pagal priešmokyklinio, pradinio, pagrindinio, vidurinio ugdymo programas.
 Straipsnio dalies pakeitimai:
@@ -744,7 +749,9 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XIII-3416](../../pakeitimai/2021/XIII-3268.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24587
 
-3. Kiekvienam Lietuvos Respublikos piliečiui, užsieniečiui, turinčiam teisę nuolat ar laikinai gyventi Lietuvos Respublikoje, valstybė garantuoja:
+3. Kiekvienam Lietuvos Respublikos piliečiui, užsieniečiui, turinčiam teisę nuolat ar laikinai gyventi Lietuvos Respublikoje, ir užsieniečiui, turinčiam teisę likti Lietuvos Respublikos teritorijoje, valstybė garantuoja:
+Straipsnio dalies pakeitimai:
+[Nr. XV-953](../../pakeitimai/2026/XV-805.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08454
 
 1) priešmokyklinį, pradinį, pagrindinį ir vidurinį ugdymą;
 Straipsnio punkto pakeitimai:
@@ -814,7 +821,9 @@ Straipsnio dalies pakeitimai:
 
 28 straipsnis. Švietimo teikėjų tinklas
 
-1. Švietimo teikėjų tinklo paskirtis – užtikrinti visiems Lietuvos Respublikos piliečiams ir užsieniečiams, turintiems teisę nuolat ar laikinai gyventi Lietuvos Respublikoje, privalomojo ir visuotinio švietimo prieinamumą, jo įvairovę, galimybes mokytis visą gyvenimą.
+1. Švietimo teikėjų tinklo paskirtis – užtikrinti visiems Lietuvos Respublikos piliečiams, užsieniečiams, turintiems teisę nuolat ar laikinai gyventi Lietuvos Respublikoje, ir užsieniečiams, turintiems teisę likti Lietuvos Respublikos teritorijoje, privalomojo ir visuotinio švietimo prieinamumą, jo įvairovę, galimybes mokytis visą gyvenimą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-953](../../pakeitimai/2026/XV-805.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08454
 
 2. Švietimo teikėjų tinklą sudaro valstybinės, savivaldybių ir nevalstybinės bendrojo ugdymo mokyklos, profesinio mokymo įstaigos, aukštosios mokyklos, neformaliojo švietimo mokyklos, laisvieji mokytojai, kiti švietimo teikėjai.
 
@@ -903,7 +912,9 @@ Straipsnio dalies pakeitimai:
 
 30 straipsnis. Teisė mokytis valstybine ir gimtąja kalba
 
-1. Kiekvienam Lietuvos Respublikos piliečiui ir užsieniečiui, turinčiam teisę nuolat ar laikinai gyventi Lietuvos Respublikoje, garantuojamas mokymas valstybine kalba ir valstybinės kalbos mokymasis.
+1. Kiekvienam Lietuvos Respublikos piliečiui, užsieniečiui, turinčiam teisę nuolat ar laikinai gyventi Lietuvos Respublikoje, ir užsieniečiui, turinčiam teisę likti Lietuvos Respublikos teritorijoje, garantuojamas mokymas valstybine kalba ir valstybinės kalbos mokymasis.
+Straipsnio dalies pakeitimai:
+[Nr. XV-953](../../pakeitimai/2026/XV-805.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08454
 
 2. Bendrojo ugdymo ir neformaliojo švietimo mokyklos tautinėms mažumoms priklausantiems mokiniams sudaro sąlygas puoselėti tautinį, etninį ir kalbinį identitetą, mokytis gimtosios kalbos, istorijos ir kultūros. Bendrojo ugdymo ir neformaliojo švietimo mokykloje, kurios nuostatuose (įstatuose), atsižvelgiant į tėvų (globėjų, rūpintojų) ir mokinių pageidavimą, įteisintas mokymas tautinės mažumos kalbos arba mokymas tautinės mažumos kalba, ugdymo procesas gali būti vykdomas arba kai kurie dalykai mokomi tautinės mažumos kalba. Šiose mokyklose lietuvių kalbos dalykas yra sudėtinė ugdymo programos dalis ir jos mokymui skiriama ne mažiau laiko kaip gimtosios kalbos mokymui. Tokiose mokyklose:
 
@@ -921,7 +932,9 @@ Straipsnio dalies pakeitimai:
 
 4. Tautinei mažumai priklausantis asmuo gimtosios kalbos gali mokytis neformaliojo švietimo programas vykdančioje mokykloje ar pas kitą švietimo teikėją.
 
-5. Asmens, turinčio teisę nuolat ar laikinai gyventi Lietuvos Respublikoje, vaikams sudaromos sąlygos mokytis valstybinės kalbos, valstybine kalba ir esant galimybei mokytis jų gimtosios kalbos.
+5. Asmens, turinčio teisę nuolat ar laikinai gyventi Lietuvos Respublikoje ar turinčio teisę likti Lietuvos Respublikos teritorijoje, vaikams sudaromos sąlygos mokytis valstybinės kalbos, valstybine kalba ir esant galimybei mokytis jų gimtosios kalbos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-953](../../pakeitimai/2026/XV-805.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08454
 
 6. Kurčiajam sudaromos ir užtikrinamos sąlygos mokytis gimtosios (gestų) kalbos ikimokyklinio ir bendrojo ugdymo mokyklose.
 Straipsnio dalies pakeitimai:
