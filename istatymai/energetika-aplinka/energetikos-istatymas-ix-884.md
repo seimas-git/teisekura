@@ -1292,6 +1292,10 @@ Straipsnio pakeitimai:
 
 7) naftos ir naftos produktų įrenginių eksploatavimo;
 
+8) vandenilio įrenginių eksploatavimo.
+Papildyta straipsnio punktu:
+[Nr. XV-688](../../pakeitimai/2025/XV-513.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22578
+
 2. Energetikos įrenginių įrengimo ir eksploatavimo veiklos atestatai, nurodyti šio straipsnio 1 dalyje, išduodami ne ilgesniam kaip penkerių metų laikotarpiui. Konkretūs atestatų galiojimo terminai ir jų nustatymo kriterijai, taip pat atestatuose įrašytų duomenų keitimo atvejai ir tvarka nustatomi šiame įstatyme ir Tarybos tvirtinamose asmenų, turinčių teisę įrengti ir eksploatuoti energetikos įrenginius, atestavimo taisyklėse.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2840](../../pakeitimai/2024/XIV-2840.md), 2024-06-25, paskelbta TAR 2024-07-05, i. k. 2024-12635
