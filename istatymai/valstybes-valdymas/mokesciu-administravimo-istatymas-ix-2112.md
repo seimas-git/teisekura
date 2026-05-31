@@ -660,7 +660,9 @@ Straipsnio punkto naikinimas:
 
 15) taikyti mokestinės prievolės įvykdymo užtikrinimo būdus;
 
-16) finansų ministro nustatyta tvarka perduoti atstovavimo pagrindais arba perleidžiant reikalavimo teisę mokesčių mokėtojo mokestinių nepriemokų išieškojimą centralizuotai valdomo valstybės turto valdytojui;
+16) Neteko galios nuo 2026-06-01
+Straipsnio punkto naikinimas:
+[Nr. XV-532](../../pakeitimai/2025/XV-284.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19764
 
 17) pagal savo kompetenciją pareikšti ieškinį teismui dėl sandorio ar jo dalies pripažinimo negaliojančiu; būti ieškovu ar atsakovu teisme kitose bylose;
 
@@ -881,11 +883,15 @@ Straipsnio pakeitimai:
 
 7) oficialiąją statistiką tvarkančioms valstybės įstaigoms jų funkcijoms atlikti;
 
-8) centralizuotai valdomo valstybės turto valdytojui, kiek tai susiję su šiam valdytojui perduotu mokestinių nepriemokų išieškojimu;
+8) Neteko galios nuo 2026-06-01
+Straipsnio punkto naikinimas:
+[Nr. XV-532](../../pakeitimai/2025/XV-284.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19764
 
 9) kitiems asmenims, kai mokesčių mokėtojas raštu prašo arba sutinka (neprieštarauja), kad informacija būtų paskleista.
 
-2. Asmuo, gaunantis informaciją pagal šio straipsnio 1 dalies 1, 4–8 punktus, taip pat kai minėta informacija asmeniui tampa žinoma vykdant šio Įstatymo 31 straipsnyje nurodytos sutarties nuostatas, privalo ją saugoti paslaptyje.
+2. Asmuo, gaunantis informaciją pagal šio straipsnio 1 dalies 1, 4–7 punktus, taip pat kai minėta informacija asmeniui tampa žinoma vykdant šio Įstatymo 31 straipsnyje nurodytos sutarties nuostatas, privalo ją saugoti paslaptyje.
+Straipsnio dalies pakeitimai:
+[Nr. XV-532](../../pakeitimai/2025/XV-284.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19764
 
 3. Mokesčių administratorius šio straipsnio 1 dalies 2 punkte nurodytoms institucijoms gali pateikti informaciją apmokestinimo, taip pat teisės pažeidimų mokesčių srityje tyrimo tikslams. Mokesčių administratorius gali duoti rašytinį sutikimą užsienio valstybių mokesčių administracijoms (kompetentingoms institucijoms) perduoti jo pateiktą informaciją tų užsienio valstybių teismams ar kitiems subjektams, taip pat trečiųjų valstybių mokesčių administracijoms (kompetentingoms institucijoms), jeigu tokia galimybė numatyta Lietuvos Respublikos tarptautinėse sutartyse, susitarimuose ar Europos Sąjungos teisės aktuose ir jeigu tokia informacija reikalinga šių subjektų funkcijoms atlikti.
 Straipsnio dalies pakeitimai:
@@ -903,7 +909,9 @@ Papildyta straipsnio dalimi:
 
 4. Informacija apie mokesčių mokėtoją teikiama teisės aktuose, taip pat tarptautinėse sutartyse (susitarimuose) nustatytais būdais.
 
-5. Juridiniai asmenys, gaunantys informaciją pagal šio straipsnio 1 dalies 1, 4–8 punktus, privalo užtikrinti, kad gaunama informacija būtų prieinama tik tiems juridinio asmens darbuotojams, kurie tiesiogiai atlieka funkcijas, kurioms informacija yra gaunama. Nurodyti juridiniai asmenys taip pat privalo užtikrinti, kad būtų fiksuojamas kiekvienas gaunamos informacijos naudojimo atvejis.
+5. Juridiniai asmenys, gaunantys informaciją pagal šio straipsnio 1 dalies 1, 4–7 punktus, privalo užtikrinti, kad gaunama informacija būtų prieinama tik tiems juridinio asmens darbuotojams, kurie tiesiogiai atlieka funkcijas, kurioms atlikti informacija yra gaunama. Nurodyti juridiniai asmenys taip pat privalo užtikrinti, kad būtų fiksuojamas kiekvienas gaunamos informacijos naudojimo atvejis.
+Straipsnio dalies pakeitimai:
+[Nr. XV-532](../../pakeitimai/2025/XV-284.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19764
 
 6. Jeigu mokesčių administratorius šio straipsnio 1 dalyje nurodytais atvejais pateikė neteisingą informaciją apie mokesčių mokėtoją, privalo ištaisyti klaidą tuojau pat, kai tik buvo apie ją sužinota.
 
@@ -1847,7 +1855,9 @@ Mirusio fizinio asmens mokestinę nepriemoką privalo padengti šio asmens turto
 Straipsnio dalies naikinimas:
 [Nr. XII-2695](../../pakeitimai/2016/XII-2312.md), 2016-11-03, paskelbta TAR 2016-11-16, i. k. 2016-26858
 
-3. Mokesčių administratoriui perleidus reikalavimo teisę centralizuotai valdomo valstybės turto valdytojui, mokestinė nepriemoka nurašoma iš biudžeto pajamų apskaitos dokumentų.
+3. Neteko galios nuo 2026-06-01
+Straipsnio dalies naikinimas:
+[Nr. XV-532](../../pakeitimai/2025/XV-284.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19764
 
 Straipsnio pakeitimai:
 [Nr. X-1249](../../pakeitimai/2007/X-1249.md), 2007-07-03, Žin., 2007, Nr. 80-3220 (2007-07-19)
