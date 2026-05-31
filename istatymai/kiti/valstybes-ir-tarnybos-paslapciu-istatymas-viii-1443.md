@@ -84,9 +84,11 @@ Straipsnio dalies pakeitimai:
 
 28. Žinybinė saugumo priežiūros tarnyba – paslapčių subjekto vadovo ar jo įgalioto asmens sprendimu paskirtas arba įsteigtas paslapčių subjekto padalinys, institucija ar įstaiga, vykdantys ĮIRIS apsaugos priežiūrą ir išduodantys leidimus naudoti ĮIRIS.
 
-29. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžiamos Lietuvos Respublikos karo prievolės įstatyme, Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatyme.
+29. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos karo prievolės ir alternatyviosios krašto apsaugos tarnybos įstatyme, Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatyme, Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatyme, Lietuvos Respublikos Lietuvos šaulių sąjungos įstatyme.
 Papildyta straipsnio dalimi:
 [Nr. XIV-3006](../../pakeitimai/2024/XIV-2911.md), 2024-10-03, paskelbta TAR 2024-10-10, i. k. 2024-17770
+Straipsnio dalies pakeitimai:
+[Nr. XV-703](../../pakeitimai/2025/XV-703.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23002
 
 3 straipsnis. Pagrindiniai įslaptintos informacijos apsaugos organizavimo principai
 
@@ -114,12 +116,12 @@ Papildyta straipsnio dalimi:
 
 4. Tarnybos paslaptį sudaranti informacija užsienio valstybėms, Europos Sąjungai ar tarptautinėms organizacijoms perduodama paslapčių subjekto vadovo ar jo įgalioto asmens sprendimu, kai tai būtina paslapčių subjekto funkcijoms atlikti.
 
-5. Nacionaliniam saugumui užtikrinti svarbioms įmonėms, aviacijos saugumo srityje veikiantiems subjektams, kuriems atliekant įstatymuose ar kituose norminiuose teisės aktuose nustatytas funkcijas būtina susipažinti su įslaptinta informacija, tokią informaciją naudoti, įslaptinta informacija perduodama nesudarant įslaptinto sandorio, tačiau šio įstatymo septintajame skirsnyje nustatyta tvarka įvertinus jų patikimumą ar atitiktį įslaptintos informacijos, žymimos slaptumo žyma „Riboto naudojimo“, apsaugos reikalavimams ir išdavus tiekėjo patikimumo pažymėjimą ar įslaptintos informacijos, žymimos slaptumo žyma „Riboto naudojimo“, apsaugos reikalavimų atitiktį patvirtinančią pažymą. Šioje dalyje nurodytiems subjektams taikomi šio įstatymo 33 straipsnio 9 dalies 1, 2, 3, 4, 7, 8 ir 9 punktuose nustatyti reikalavimai.
-
+5. Nacionaliniam saugumui užtikrinti svarbioms įmonėms, aviacijos saugumo srityje veikiantiems subjektams, kuriems atliekant įstatymuose ar kituose norminiuose teisės aktuose nustatytas funkcijas būtina susipažinti su įslaptinta informacija, tokią informaciją naudoti, įslaptinta informacija perduodama nesudarant įslaptinto sandorio, tačiau šio įstatymo septintajame skirsnyje nustatyta tvarka įvertinus jų patikimumą ir išdavus tiekėjo patikimumo pažymėjimą ar įvertinus jų atitiktį įslaptintos informacijos, žymimos slaptumo žyma „Riboto naudojimo“, apsaugos reikalavimams. Šioje dalyje nurodytiems subjektams taikomi šio įstatymo 33 straipsnio 9 dalies 1, 2, 3, 4, 7, 8 ir 9 punktuose nustatyti reikalavimai.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1013](../../pakeitimai/2018/XIII-1013.md), 2018-01-12, paskelbta TAR 2018-01-23, i. k. 2018-01026
 [Nr. XIV-282](../../pakeitimai/2021/XIV-282.md), 2021-04-29, paskelbta TAR 2021-05-04, i. k. 2021-09684
 [Nr. XIV-2911](../../pakeitimai/2024/XIV-2911.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13546
+[Nr. XV-703](../../pakeitimai/2025/XV-703.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23002
 
 ANTRASIS SKIRSNIS
 ĮSLAPTINTOS INFORMACIJOS ŽYMĖJIMAS, ĮSLAPTINIMAS, IŠSLAPTINIMAS
@@ -212,7 +214,9 @@ Straipsnio punkto pakeitimai:
 
 23) kovos su terorizmu ir diversijomis operacijų planai;
 
-24) informacija, susijusi su įslaptintais žvalgybos pareigūnais ir žvalgybos slaptaisiais bendradarbiais, apie jiems taikomas specialiąsias garantijas;
+24) su įslaptintais žvalgybos pareigūnais, rezervo žvalgybos pareigūnais ir žvalgybos slaptaisiais bendradarbiais susijusi informacija apie jiems taikomas specialiąsias garantijas;
+Straipsnio punkto pakeitimai:
+[Nr. XV-703](../../pakeitimai/2025/XV-703.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23002
 
 25) informacija, susijusi su kriminalinės žvalgybos subjektų ir žvalgybos institucijų veiklą užtikrinančiais ir jai palankias sąlygas sudarančiais juridiniais asmenimis;
 
@@ -240,7 +244,9 @@ Straipsnio punkto pakeitimai:
 
 6) informacija apie kriminalinės žvalgybos subjektų ir žvalgybos institucijų sąveiką su savivaldybių institucijomis, įstaigomis, įmonėmis ir organizacijomis kriminalinės žvalgybos ir žvalgybos tikslais;
 
-7) detalūs duomenys apie Lietuvos kariuomenės materialinį ir techninį aprūpinimą, kiekybinę ir personalinę sudėtį, taip pat Lietuvos kariuomenės specialiosios paskirties padalinių struktūrą ir veiklos metodus;
+7) detalūs duomenys apie Lietuvos kariuomenės materialinį ir techninį aprūpinimą, kiekybinę ir personalinę sudėtį, taip pat Lietuvos kariuomenės specialiosios paskirties padalinių struktūrą ir atrankos, mokymo bei veiklos metodus;
+Straipsnio punkto pakeitimai:
+[Nr. XV-703](../../pakeitimai/2025/XV-703.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23002
 
 8) detalūs duomenys apie valstybės materialinių išteklių rezervą;
 
@@ -350,7 +356,9 @@ Vyriausybė atlieka šias funkcijas:
 
 2) nustato Saugumo priežiūros tarnybos, Nacionalinės komunikacijų apsaugos tarnybos, Nacionalinės šifrų paskirstymo tarnybos, apsaugos nuo elektromagnetinės spinduliuotės tarnybų kompetenciją ir funkcijas užtikrinant Lietuvos Respublikos įslaptintos informacijos, užsienio valstybių, Europos Sąjungos ar tarptautinių organizacijų Lietuvos Respublikai perduotos įslaptintos informacijos apsaugą;
 
-3) nustato asmenų, pretenduojančių gauti leidimą dirbti ar susipažinti su įslaptinta informacija, tikrinimo ar teisės dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, suteikimo tvarką;
+3) nustato asmenų, pretenduojančių gauti leidimą dirbti ar susipažinti su įslaptinta informacija, tikrinimo ir asmenų, turinčių leidimą dirbti ar susipažinti su įslaptinta informacija, pakartotinio, papildomo bei šio įstatymo 17 straipsnio 81 dalyje nurodyto tikrinimo ar teisės dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, suteikimo tvarką;
+Straipsnio punkto pakeitimai:
+[Nr. XV-703](../../pakeitimai/2025/XV-703.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23002
 
 4) nustato įslaptintos informacijos administravimo, išslaptinimo tvarką;
 
@@ -366,7 +374,11 @@ Vyriausybė atlieka šias funkcijas:
 
 10) nustato kriptografinių priemonių administravimo tvarką;
 
-11) nustato įslaptintai informacijai įrašyti skirtų laikmenų administravimo tvarką.
+11) nustato įslaptintai informacijai įrašyti skirtų laikmenų administravimo tvarką;
+
+12) nustato detalių įslaptinamos informacijos sąrašų rengimo tvarką ir pareigybių, susijusių su didelėmis grėsmėmis įslaptintos informacijos saugumui, sąrašų sudarymo kriterijus.
+Papildyta straipsnio punktu:
+[Nr. XV-703](../../pakeitimai/2025/XV-703.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23002
 
 12 straipsnis. Paslapčių apsaugos koordinavimo komisija
 
@@ -392,7 +404,9 @@ Vyriausybė atlieka šias funkcijas:
 Straipsnio punkto pakeitimai:
 [Nr. XIV-3006](../../pakeitimai/2024/XIV-2911.md), 2024-10-03, paskelbta TAR 2024-10-10, i. k. 2024-17770
 
-8) tvirtina detalių įslaptinamos informacijos sąrašų rengimo rekomendacijas;
+8) Neteko galios nuo 2026-06-01
+Straipsnio punkto naikinimas:
+[Nr. XV-703](../../pakeitimai/2025/XV-703.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23002
 
 9) paslapčių subjektams tarpininkaujant, sprendžia klausimus dėl galimybės išduoti leidimus dirbti ar susipažinti su įslaptinta informacija asmenims, turintiems dvigubą pilietybę, arba asmenims, neturintiems šio įstatymo 17 straipsnio 2 dalies 1 punkte nustatyto nuolatinio gyvenimo Lietuvos Respublikoje, Europos Sąjungos ar NATO valstybėse narėse cenzo, išskyrus asmenis, kurie yra (ar pretenduoja tapti) kriminalinės žvalgybos subjekto darbuotojai (darbuotojais), o jų tarnybinė priklausomybė kriminalinės žvalgybos subjektui yra įslaptinta ir užšifruota, ar įslaptinti (įslaptintais) žvalgybos pareigūnai (pareigūnais), taip pat asmenis, įtrauktus į žvalgybos pareigūnų rezervą;
 Straipsnio punkto pakeitimai:
@@ -406,13 +420,18 @@ Straipsnio punkto pakeitimai:
 
 13) paslapčių subjektų teikimu sprendžia klausimus dėl galimybės valstybės paslaptį sudarančią informaciją perduoti užsienio valstybėms, Europos Sąjungai ar tarptautinėms organizacijoms, su kuriomis nėra sudaryta tarptautinių sutarčių dėl įslaptintos informacijos abipusės apsaugos;
 
-14) paslapčių subjektų teikimu tvirtina papildomų žymų, nurodančių įslaptintos informacijos naudojimo apribojimus, sąrašą;
+14) Neteko galios nuo 2026-06-01
+Straipsnio punkto naikinimas:
+[Nr. XV-703](../../pakeitimai/2025/XV-703.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23002
 
-15) paslapčių subjektų teikimu priima sprendimus dėl galimybės baigti įslaptinto sandorio, susijusio su įslaptinta informacija, žymima slaptumo žymomis „Visiškai slaptai“, „Slaptai“ ir „Konfidencialiai“, vykdymą, kai yra panaikintas tiekėjo patikimumo pažymėjimas ar sustabdytas jo galiojimas;
+15) paslapčių subjektų teikimu priima sprendimus dėl galimybės baigti įslaptinto sandorio vykdymą šio įstatymo septintajame skirsnyje nurodytais atvejais.
 Straipsnio punkto pakeitimai:
 [Nr. XIV-282](../../pakeitimai/2021/XIV-282.md), 2021-04-29, paskelbta TAR 2021-05-04, i. k. 2021-09684
+[Nr. XV-703](../../pakeitimai/2025/XV-703.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23002
 
-16) nustato pareigybių, susijusių su didelėmis grėsmėmis įslaptintos informacijos saugumui, sąrašų sudarymo kriterijus.
+16) Neteko galios nuo 2026-06-01
+Straipsnio punkto naikinimas:
+[Nr. XV-703](../../pakeitimai/2025/XV-703.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23002
 
 4. Paslapčių apsaugos koordinavimo komisijos pirmininkas, nešaukdamas Paslapčių apsaugos koordinavimo komisijos posėdžio, pritaria arba nepritaria paslapčių subjektų parengtiems ar keičiamiems detaliems įslaptinamos informacijos, susijusios su jų vykdoma veikla, sąrašams, užsienio valstybių, Europos Sąjungos ar tarptautinių organizacijų atitinkamų institucijų ar paslapčių subjektų prašymu teikia pažymas, patvirtinančias, kad asmenys turi teisę dirbti ar susipažinti su įslaptinta informacija arba kad tiekėjas turi tiekėjo patikimumo pažymėjimą ar tiekėjo leidimą dirbti ar susipažinti su įslaptinta informacija. Teikti šioje dalyje nurodytas pažymas Paslapčių apsaugos koordinavimo komisijos pirmininkas gali įgalioti kitą Paslapčių apsaugos koordinavimo komisijos narį ar Paslapčių apsaugos koordinavimo komisijos sekretoriato vadovą.
 Straipsnio dalies pakeitimai:
@@ -444,13 +463,32 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-282](../../pakeitimai/2021/XIV-282.md), 2021-04-29, paskelbta TAR 2021-05-04, i. k. 2021-09684
 
-4. Paslapčių subjektai sudaro pareigybių, kurias užimantiems asmenims reikia leidimų dirbti ar susipažinti su įslaptinta informacija, sąrašą. Jame nurodomas paslapčių subjekto, paslapčių subjektui pavaldžios ar jo reguliavimo sričiai priskirtos įstaigos, įmonės, taip pat jos padalinio, kurio struktūroje yra pareigybė, pavadinimas ir aukščiausia įslaptintos informacijos, su kuria asmenys, einantys sąraše nurodytas pareigas, gali dirbti ar susipažinti, slaptumo žyma.
+4. Paslapčių subjektai sudaro pareigybių, kurias užimantys asmenys turi turėti leidimą dirbti ar susipažinti su įslaptinta informacija ar turėti teisę dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, sąrašą. Jame nurodomas paslapčių subjekto, paslapčių subjektui pavaldžios ar jo reguliavimo sričiai priskirtos įstaigos, įmonės, taip pat jos padalinio, kurio struktūroje yra pareigybė, pavadinimas, pareigybės pavadinimas ir aukščiausia įslaptintos informacijos, su kuria asmenys, einantys sąraše nurodytas pareigas, gali dirbti ar susipažinti, slaptumo žyma.
+Straipsnio dalies pakeitimai:
+[Nr. XV-703](../../pakeitimai/2025/XV-703.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23002
 
-5. Paslapčių subjektuose, paslapčių subjektui pavaldžiose ar jo reguliavimo sričiai priskirtose įstaigose, įmonėse, disponuojančiose Lietuvos Respublikos, užsienio valstybių, Europos Sąjungos ar tarptautinių organizacijų įslaptinta informacija, turi būti sudarytas sąrašas asmenų, kuriems yra išduoti leidimai dirbti ar susipažinti su įslaptinta informacija. Šiame sąraše turi būti nurodoma aukščiausia įslaptintos informacijos, su kuria asmeniui yra leidžiama dirbti ar susipažinti, slaptumo žyma, leidimo dirbti ar susipažinti su įslaptinta informacija registracijos numeris, išdavimo data ir galiojimo terminas.
+5. Paslapčių subjektuose, paslapčių subjektui pavaldžiose ar jo reguliavimo sričiai priskirtose įstaigose, įmonėse, disponuojančiose Lietuvos Respublikos, užsienio valstybių, Europos Sąjungos ar tarptautinių organizacijų įslaptinta informacija, turi būti sudarytas sąrašas asmenų, kuriems yra išduoti leidimai dirbti ar susipažinti su įslaptinta informacija ar suteikta teisė dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“. Šiame sąraše turi būti nurodoma aukščiausia įslaptintos informacijos, su kuria asmeniui yra leidžiama dirbti ar susipažinti, slaptumo žyma, leidimo dirbti ar susipažinti su įslaptinta informacija registracijos numeris, išdavimo data ir galiojimo terminas arba sprendimo suteikti teisę dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, data ir numeris.
+Straipsnio dalies pakeitimai:
+[Nr. XV-703](../../pakeitimai/2025/XV-703.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23002
 
-6. Krašto apsaugos ministras ar jo įgaliotas asmuo sudaro sąrašą nuolatinės šaulio tarnybos ir šaulio tarnybos Lietuvos šaulių sąjungos koviniuose būriuose pareigybių, kurioms nustatomas reikalavimas turėti leidimą dirbti ar susipažinti su įslaptinta informacija arba teisę dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“.
+6. Neteko galios nuo 2026-06-01
+Straipsnio dalies naikinimas:
+[Nr. XV-703](../../pakeitimai/2025/XV-703.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23002
 Papildyta straipsnio dalimi:
 [Nr. XIII-437](../../pakeitimai/2017/XIII-437.md), 2017-06-13, paskelbta TAR 2017-06-19, i. k. 2017-10253
+
+131 straipsnis. Įslaptintos informacijos apsaugos įgyvendinimas Lietuvos šaulių sąjungoje
+
+1. Krašto apsaugos ministras įtraukia Lietuvos šaulių sąjungą į pagal šio įstatymo 13 straipsnio 3 dalį savo tvirtinamą Lietuvos Respublikos krašto apsaugos ministerijai pavaldžių ar jos reguliavimo sričiai priskirtų įstaigų, įmonių, kuriose dirbama su įslaptinta informacija ar saugoma įslaptinta informacija, sąrašą.
+
+2. Už bendrą įslaptintos informacijos, kuria disponuoja Lietuvos šaulių sąjunga, apsaugos organizavimą ir būklę atsako krašto apsaugos ministras, o už įslaptintos informacijos apsaugos reikalavimų vykdymą – Lietuvos šaulių sąjungos vadas. Krašto apsaugos ministro ar jo įgalioto asmens sprendimu paskiriamas už įslaptintos informacijos apsaugą Lietuvos šaulių sąjungoje atsakingas asmuo. Krašto apsaugos ministras ar jo įgaliotas asmuo sudaro Lietuvos šaulių sąjungos pareigybių, kurias užimantys asmenys turi turėti leidimą dirbti ar susipažinti su įslaptinta informacija ar turėti teisę dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, sąrašą. Jame nurodomas padalinio, kurio struktūroje yra pareigybė, pavadinimas, pareigybės pavadinimas ir aukščiausia įslaptintos informacijos, su kuria asmenys, einantys sąraše nurodytas pareigas, gali dirbti ar susipažinti, slaptumo žyma. Už patikėtos įslaptintos informacijos praradimą ar neteisėtą atskleidimą atsako šaulys, kuriam tokia informacija patikėta.
+
+3. Krašto apsaugos ministras ar jo įgaliotas asmuo sudaro sąrašą Lietuvos šaulių sąjungos narių, kuriems yra išduoti leidimai dirbti ar susipažinti su įslaptinta informacija ar suteikta teisė dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“. Šiame sąraše turi būti nurodoma aukščiausia įslaptintos informacijos, su kuria asmeniui leidžiama dirbti ar susipažinti, slaptumo žyma, leidimo dirbti ar susipažinti su įslaptinta informacija registracijos numeris, išdavimo data ir galiojimo terminas arba sprendimo suteikti teisę dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, data ir numeris.
+
+4. Lietuvos šaulių sąjungai mutatis mutandis taikomos šio įstatymo nuostatos, reguliuojančios įslaptintos informacijos žymėjimą, įslaptinimą, saugojimą, naudojimą, išslaptinimą, administravimą ir apsaugos įgyvendinimą Krašto apsaugos ministerijai pavaldžiose ar jos reguliavimo sričiai priskirtose įstaigose, įmonėse, kuriose dirbama su įslaptinta informacija.
+
+Papildyta straipsniu:
+[Nr. XV-703](../../pakeitimai/2025/XV-703.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23002
 
 14 straipsnis. Specialioji ekspertų komisija
 
@@ -488,7 +526,9 @@ PERSONALO PATIKIMUMO UŽTIKRINIMAS
 
 8. Išimtiniais atvejais, nustatytais NATO norminiuose dokumentuose, reglamentuojančiuose įslaptintos informacijos apsaugą, asmeniui, neturinčiam leidimo dirbti ar susipažinti su įslaptinta informacija, paslapčių subjekto vadovas gali išduoti rašytinį laikiną leidimą susipažinti su Lietuvos Respublikos perduota NATO įslaptinta informacija. Šiame leidime privalo būti nurodyta, su kokia įslaptinta informacija asmeniui suteikiama teisė susipažinti.
 
-81. Su įslaptinta informacija gali susipažinti ar ją naudoti krašto apsaugos ministro ar jo įgalioto asmens sudarytame sąraše nurodyti Lietuvos šaulių sąjungos nariai, atliekantys nuolatinę šaulio tarnybą Lietuvos šaulių sąjungoje, tarnaujantys Lietuvos šaulių sąjungos koviniuose būriuose ar kiti Lietuvos šaulių sąjungos nariai, dėl kurių yra priimamas krašto apsaugos ministro ar jo įgalioto asmens sprendimas, kad jiems vykdant tarnybą reikia susipažinti su įslaptinta informacija. Tokiems Lietuvos šaulių sąjungos nariams leidimai dirbti ar susipažinti su įslaptinta informacija išduodami arba teisė dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, suteikiama šiame skirsnyje nustatyta tvarka.
+81. Neteko galios nuo 2026-06-01
+Straipsnio dalies naikinimas:
+[Nr. XV-703](../../pakeitimai/2025/XV-703.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23002
 Papildyta straipsnio dalimi:
 [Nr. XIII-437](../../pakeitimai/2017/XIII-437.md), 2017-06-13, paskelbta TAR 2017-06-19, i. k. 2017-10253
 
@@ -502,10 +542,11 @@ Straipsnio dalies pakeitimai:
 
 16 straipsnis. Teisė dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“
 
-1. Paslapčių subjekto darbuotojams teisę dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, suteikia paslapčių subjekto vadovas ar jo įgaliotas asmuo, šauliams – krašto apsaugos ministras ar jo įgaliotas asmuo. Paslapčių subjekto vadovui teisę dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, suteikia paslapčių subjekto vadovą į pareigas skiriantis asmuo ar jo įgaliotas asmuo, kai vadovą į pareigas skiria kolegialus subjektas, teisę dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, suteikia kolegialaus subjekto vadovas ar jo įgaliotas asmuo. Ši teisė suteikiama iki darbo (tarnybos) santykių nutraukimo arba iki renkamų ar skiriamų į pareigas asmenų įgaliojimų laiko pasibaigimo. Išleistam į atsargą ir į tarnybą aktyviajame kariuomenės personalo rezerve paskirtam kariui iki jo išleidimo į atsargą ir paskyrimo į tarnybą aktyviajame kariuomenės personalo rezerve suteikta teisė dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, lieka galioti iki jo atleidimo iš tarnybos aktyviajame kariuomenės personalo rezerve dienos.
+1. Paslapčių subjekto darbuotojams teisę dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, suteikia paslapčių subjekto vadovas ar jo įgaliotas asmuo, šauliams – krašto apsaugos ministras ar jo įgaliotas asmuo. Paslapčių subjekto vadovui teisę dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, suteikia paslapčių subjekto vadovą į pareigas skiriantis asmuo ar jo įgaliotas asmuo, kai vadovą į pareigas skiria kolegialus subjektas, teisę dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, suteikia kolegialaus subjekto vadovas ar jo įgaliotas asmuo. Ši teisė suteikiama iki darbo (tarnybos) santykių nutraukimo arba iki renkamų ar skiriamų į pareigas asmenų įgaliojimų laiko pabaigos. Išleistam į atsargą ir į tarnybą aktyviajame kariuomenės personalo rezerve paskirtam kariui iki jo išleidimo į atsargą ir paskyrimo į tarnybą aktyviajame kariuomenės personalo rezerve suteikta teisė dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, lieka galioti iki jo atleidimo iš tarnybos aktyviajame kariuomenės personalo rezerve dienos. Paslapčių subjekto nuolatinių ar laikinų kolegialių struktūrinių darinių (pavyzdžiui, komisijų, darbo grupių, tarybų, komitetų, kolegijų ir pan.), įsteigtų (sudarytų) patariamojo pobūdžio sprendimams priimti, nariams ar paslapčių subjekto pakviestiems ekspertams (toliau kartu – kolegialaus darinio narys ar pakviestas ekspertas), kurie nėra paslapčių subjekto darbuotojai ir kuriems nėra suteikta teisė dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, teisę dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, suteikia šį kolegialų darinį įsteigusio (sudariusio) ar ekspertą pakvietusio paslapčių subjekto vadovas ar jo įgaliotas asmuo. Ši teisė suteikiama iki kolegialaus darinio nario ar pakviesto eksperto įgaliojimų laiko ar ekspertinių paslaugų teikimo pabaigos.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-437](../../pakeitimai/2017/XIII-437.md), 2017-06-13, paskelbta TAR 2017-06-19, i. k. 2017-10253
 [Nr. XIV-3006](../../pakeitimai/2024/XIV-2911.md), 2024-10-03, paskelbta TAR 2024-10-10, i. k. 2024-17770
+[Nr. XV-703](../../pakeitimai/2025/XV-703.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23002
 
 2. Teisė dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, nesuteikiama arba panaikinama, jeigu asmuo:
 
@@ -545,11 +586,16 @@ Straipsnio dalies pakeitimai:
 
 5. Asmenys, kuriems yra išduotas leidimas dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žymomis „Visiškai slaptai“, „Slaptai“ arba „Konfidencialiai“, nėra tikrinami dėl teisės dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, suteikimo.
 
-6. Jeigu leidimas dirbti ar susipažinti su įslaptinta informacija arba teisė dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, neteko galios nutraukus asmens darbo (tarnybos) santykius, atleidus iš tarnybos aktyviajame kariuomenės personalo rezerve arba pasibaigus renkamų ar skiriamų į pareigas asmenų įgaliojimų laikui, arba šio įstatymo 35 straipsnio 7 dalyje nustatytu atveju, teisė dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, asmeniui iš naujo suteikiama be tikrinimo, jeigu nuo dienos, kurią leidimas dirbti ar susipažinti su įslaptinta informacija arba teisė dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, neteko galios, nepraėjo 12 mėnesių ir nuo paskutinio asmens tikrinimo dėl leidimo dirbti ar susipažinti su įslaptinta informacija išdavimo arba teisės dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, suteikimo nepraėjo 10 metų.
+6. Jeigu leidimas dirbti ar susipažinti su įslaptinta informacija arba teisė dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, neteko galios nutraukus asmens darbo (tarnybos) santykius, asmenį atleidus iš tarnybos aktyviajame kariuomenės personalo rezerve arba pasibaigus renkamų ar skiriamų į pareigas asmenų įgaliojimų laikui, arba šio įstatymo 35 straipsnio 6 dalyje nustatytu atveju, teisė dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, asmeniui iš naujo suteikiama neatliekant jo tikrinimo, jeigu nuo dienos, kurią leidimas dirbti ar susipažinti su įslaptinta informacija arba teisė dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, neteko galios, nėra praėję 12 mėnesių ir nuo paskutinio asmens tikrinimo dėl leidimo dirbti ar susipažinti su įslaptinta informacija išdavimo arba teisės dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, suteikimo nėra praėję 10 metų.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-437](../../pakeitimai/2017/XIII-437.md), 2017-06-13, paskelbta TAR 2017-06-19, i. k. 2017-10253
 [Nr. XIV-282](../../pakeitimai/2021/XIV-282.md), 2021-04-29, paskelbta TAR 2021-05-04, i. k. 2021-09684
 [Nr. XIV-3006](../../pakeitimai/2024/XIV-2911.md), 2024-10-03, paskelbta TAR 2024-10-10, i. k. 2024-17770
+[Nr. XV-703](../../pakeitimai/2025/XV-703.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23002
+
+7. Sprendimai dėl teisės dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, nesuteikimo ar panaikinimo gali būti skundžiami Lietuvos Respublikos administracinių bylų teisenos įstatymo nustatyta tvarka.
+Papildyta straipsnio dalimi:
+[Nr. XV-703](../../pakeitimai/2025/XV-703.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23002
 
 17 straipsnis. Leidimo dirbti ar susipažinti su įslaptinta informacija išdavimo sąlygos, galiojimas ir sprendimų apskundimas
 
@@ -619,7 +665,9 @@ Papildyta straipsnio punktu:
 
 6. Likus 6 mėnesiams iki leidimo dirbti ar susipažinti su įslaptinta informacija galiojimo termino pabaigos, asmuo pradedamas tikrinti pakartotinai.
 
-7. Jeigu leidimas dirbti ar susipažinti su įslaptinta informacija neteko galios vadovaujantis šio įstatymo 20 straipsnio 11 dalimi arba šio įstatymo 35 straipsnio 7 dalimi, naujas leidimas dirbti ar susipažinti su įslaptinta informacija asmeniui išduodamas neatliekant patikrinimo, jeigu nuo dienos, kurią leidimas dirbti ar susipažinti su įslaptinta informacija neteko galios, nepraėjo 12 mėnesių ir iki šio straipsnio 5 dalyje nustatyto termino pabaigos liko ne mažiau kaip 6 mėnesiai. Asmeniui išduodamo naujo leidimo dirbti ar susipažinti su įslaptinta informacija galiojimo terminas negali būti ilgesnis už anksčiau išduoto leidimo dirbti ar susipažinti su įslaptinta informacija galiojimo terminą, o slaptumo žyma negali būti aukštesnė, negu buvo išduoto leidimo dirbti ar susipažinti su įslaptinta informacija.
+7. Jeigu leidimas dirbti ar susipažinti su įslaptinta informacija neteko galios vadovaujantis šio įstatymo 20 straipsnio 11 dalimi arba šio įstatymo 35 straipsnio 6 dalimi, naujas leidimas dirbti ar susipažinti su įslaptinta informacija asmeniui išduodamas neatliekant jo tikrinimo, jeigu nuo dienos, kurią leidimas dirbti ar susipažinti su įslaptinta informacija neteko galios, nėra praėję 12 mėnesių ir iki šio straipsnio 5 dalyje nustatyto termino pabaigos yra likę ne mažiau kaip 6 mėnesiai. Asmeniui išduodamo naujo leidimo dirbti ar susipažinti su įslaptinta informacija galiojimo terminas negali būti ilgesnis už anksčiau išduoto leidimo dirbti ar susipažinti su įslaptinta informacija galiojimo terminą, o slaptumo žyma negali būti aukštesnė, negu buvo išduoto leidimo dirbti ar susipažinti su įslaptinta informacija.
+Straipsnio dalies pakeitimai:
+[Nr. XV-703](../../pakeitimai/2025/XV-703.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23002
 
 8. Asmuo papildomai tikrinamas nesibaigus šio straipsnio 5 dalyje nustatytiems terminams, jeigu gauta duomenų, kad galėjo atsirasti šio straipsnio 2 dalyje ir šio įstatymo 20 straipsnio 1 dalies 5 punkte numatytų aplinkybių. Tokiu atveju patikrinimo metu paslapčių subjekto vadovo ar jo įgalioto asmens arba kolegialaus subjekto vadovo ar jo įgalioto asmens, jeigu tikrinamas kolegialaus subjekto į pareigas skiriamas paslapčių subjekto vadovas, sprendimu asmeniui uždraudžiama dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Konfidencialiai“ ar aukštesne slaptumo žyma ar jos atitikmenimis. Patikrinimas negali trukti ilgiau, negu nustatyta šio įstatymo 18 straipsnio 8 dalyje. Jeigu paslapčių subjekto vadovas ar jo įgaliotas asmuo arba kolegialaus subjekto vadovas ar jo įgaliotas asmuo, jeigu tikrinamas kolegialaus subjekto į pareigas skiriamas paslapčių subjekto vadovas, nusprendžia, kad asmuo, kuriam uždrausta dirbti ar susipažinti su įslaptinta informacija, negali atlikti pavestų funkcijų nesinaudodamas įslaptinta informacija, toks asmuo perkeliamas į kitas pareigas, kurioms nenustatytas leidimo dirbti ar susipažinti su įslaptinta informacija reikalavimas, o jeigu nėra pareigų, į kurias šis asmuo galėtų būti perkeltas, jis nušalinamas nuo pareigų. Asmuo į kitas pareigas perkeliamas arba nušalinamas nuo pareigų ne ilgesniam kaip šio įstatymo 18 straipsnio 8 dalyje nustatytam asmens tikrinimo terminui.
 Straipsnio dalies pakeitimai:
@@ -688,10 +736,11 @@ Straipsnio dalies pakeitimai:
 
 19 straipsnis. Leidimo dirbti ar susipažinti su įslaptinta informacija išdavimas ir saugumo instruktažas
 
-1. Leidimą dirbti ar susipažinti su įslaptinta informacija, įvertinęs asmens tikrinimą atlikusios institucijos išvadą, išduoda paslapčių subjekto vadovas ar jo įgaliotas asmuo. Paslapčių subjekto vadovui leidimą dirbti ar susipažinti su įslaptinta informacija išduoda paslapčių subjekto vadovą į pareigas skiriantis asmuo ar jo įgaliotas asmuo (kai vadovą į pareigas skiria kolegialus subjektas, leidimą dirbti ar susipažinti su įslaptinta informacija išduoda kolegialaus subjekto vadovas ar jo įgaliotas asmuo). Savivaldybių merams leidimus dirbti ar susipažinti su įslaptinta informacija išduoda asmens tikrinimą atliekanti institucija. Šauliams leidimus dirbti ar susipažinti su įslaptinta informacija išduoda krašto apsaugos ministras ar jo įgaliotas asmuo.
+1. Leidimą dirbti ar susipažinti su įslaptinta informacija, įvertinęs asmens tikrinimą atlikusios institucijos išvadą, išduoda paslapčių subjekto vadovas ar jo įgaliotas asmuo. Paslapčių subjekto vadovui leidimą dirbti ar susipažinti su įslaptinta informacija išduoda paslapčių subjekto vadovą į pareigas skiriantis asmuo ar jo įgaliotas asmuo (kai vadovą į pareigas skiria kolegialus subjektas, leidimą dirbti ar susipažinti su įslaptinta informacija išduoda kolegialaus subjekto vadovas ar jo įgaliotas asmuo). Savivaldybių merams leidimus dirbti ar susipažinti su įslaptinta informacija išduoda asmens tikrinimą atliekanti institucija. Šauliams leidimus dirbti ar susipažinti su įslaptinta informacija išduoda krašto apsaugos ministras ar jo įgaliotas asmuo. Kolegialaus darinio nariams ar pakviestiems ekspertams, kurie nėra paslapčių subjekto darbuotojai ir kuriems nėra išduoti leidimai dirbti ar susipažinti su įslaptinta informacija, leidimus dirbti ar susipažinti su įslaptinta informacija išduoda šį kolegialų darinį įsteigusio (sudariusio) ar ekspertą pakvietusio paslapčių subjekto vadovas ar jo įgaliotas asmuo. Reikalavimas turėti leidimą dirbti ar susipažinti su įslaptinta informacija ir aukščiausia įslaptintos informacijos, su kuria dirbs ar susipažins kolegialaus darinio narys ar pakviestas ekspertas, žyma nurodoma paslapčių subjekto sprendime įsteigti (sudaryti) kolegialų darinį ar pakviesti ekspertą.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-437](../../pakeitimai/2017/XIII-437.md), 2017-06-13, paskelbta TAR 2017-06-19, i. k. 2017-10253
 [Nr. XIV-282](../../pakeitimai/2021/XIV-282.md), 2021-04-29, paskelbta TAR 2021-05-04, i. k. 2021-09684
+[Nr. XV-703](../../pakeitimai/2025/XV-703.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23002
 
 2. Sprendimas dėl leidimo dirbti ar susipažinti su įslaptinta informacija išdavimo gali būti skundžiamas Lietuvos Respublikos administracinių bylų teisenos įstatymo nustatyta tvarka. Skundo dėl sprendimo išduoti leidimą dirbti ar susipažinti su įslaptinta informacija nustatytu laiku padavimas ir jo priėmimas sustabdo išduoto leidimo dirbti ar susipažinti su įslaptinta informacija galiojimą iki bylos dėl skundo išnagrinėjimo.
 
@@ -699,7 +748,9 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-3255](../../pakeitimai/2020/XIII-3255.md), 2020-06-30, paskelbta TAR 2020-07-15, i. k. 2020-15770
 
-4. Asmeniui išdavus leidimą dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Visiškai slaptai“, atliekamas saugumo instruktažas. Saugumo instruktažą atlieka asmens patikrinimą atlikusi institucija. Saugumo instruktažas taip pat atliekamas išdavus leidimą dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žymomis „Slaptai“ ir „Konfidencialiai“, jeigu asmens einamos ar pretenduojamos eiti pareigos yra susijusios su didelėmis grėsmėmis įslaptintos informacijos saugumui.
+4. Asmeniui išdavus leidimą dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Visiškai slaptai“, atliekamas saugumo instruktažas. Saugumo instruktažas taip pat atliekamas išdavus leidimą dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žymomis „Slaptai“ ir „Konfidencialiai“, jeigu asmens einamos ar pretenduojamos eiti pareigos yra susijusios su didelėmis grėsmėmis įslaptintos informacijos saugumui. Saugumo instruktažą atlieka už įslaptintos informacijos apsaugą atsakingas asmuo, kurį asmens patikrinimą atliekanti institucija instruktuoja apie grėsmes įslaptintos informacijos saugumui.
+Straipsnio dalies pakeitimai:
+[Nr. XV-703](../../pakeitimai/2025/XV-703.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23002
 
 20 straipsnis. Leidimo dirbti ar susipažinti su įslaptinta informacija panaikinimas
 
@@ -707,7 +758,9 @@ Straipsnio dalies pakeitimai:
 
 1) asmuo atsisako arba netenka Lietuvos Respublikos pilietybės;
 
-2) dėl asmens padaryto šiurkštaus darbo su įslaptinta informacija tvarkos pažeidimo kilo grėsmė, kad įslaptinta informacija gali būti prarasta ar neteisėtai atskleista;
+2) dėl asmens padaryto darbo su įslaptinta informacija tvarkos pažeidimo kilo grėsmė, kad įslaptinta informacija gali būti prarasta ar neteisėtai atskleista;
+Straipsnio punkto pakeitimai:
+[Nr. XV-703](../../pakeitimai/2025/XV-703.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23002
 
 3) Neteko galios nuo 2021-10-01
 Straipsnio punkto naikinimas:
@@ -723,11 +776,12 @@ Straipsnio punkto pakeitimai:
 Papildyta straipsnio punktu:
 [Nr. XIV-3006](../../pakeitimai/2024/XIV-2911.md), 2024-10-03, paskelbta TAR 2024-10-10, i. k. 2024-17770
 
-11. Jeigu su paslapčių subjektu ar tiekėju nutraukiami darbo (tarnybos) santykiai, pasibaigia renkamų arba skiriamų į pareigas asmenų įgaliojimų laikas arba asmuo išbraukiamas iš žvalgybos pareigūnų rezervo, sprendimas panaikinti asmeniui išduotą leidimą dirbti ar susipažinti su įslaptinta informacija nepriimamas – leidimas dirbti ar susipažinti su įslaptinta informacija netenka galios nuo darbo (tarnybos) santykių su paslapčių subjektu ar tiekėju nutraukimo, renkamų arba skiriamų į pareigas asmenų įgaliojimų laiko pabaigos arba asmens išbraukimo iš žvalgybos pareigūnų rezervo dienos. Išleistam į atsargą ir į tarnybą aktyviajame kariuomenės personalo rezerve paskirtam kariui išduotas leidimas dirbti ar susipažinti su įslaptinta informacija netenka galios nuo kario atleidimo iš tarnybos aktyviajame kariuomenės personalo rezerve dienos.
+11. Jeigu su paslapčių subjektu ar tiekėju nutraukiami darbo (tarnybos) santykiai, pasibaigia renkamų arba skiriamų į pareigas asmenų įgaliojimų laikas arba asmuo išbraukiamas iš žvalgybos pareigūnų rezervo, leidimas dirbti ar susipažinti su įslaptinta informacija netenka galios nuo darbo (tarnybos) santykių su paslapčių subjektu ar tiekėju nutraukimo, renkamų arba skiriamų į pareigas asmenų įgaliojimų laiko pabaigos arba asmens išbraukimo iš žvalgybos pareigūnų rezervo dienos. Išleistam į atsargą ir į tarnybą aktyviajame kariuomenės personalo rezerve paskirtam kariui išduotas leidimas dirbti ar susipažinti su įslaptinta informacija netenka galios nuo kario atleidimo iš tarnybos aktyviajame kariuomenės personalo rezerve dienos. Šauliui išduotas leidimas dirbti ar susipažinti su įslaptinta informacija netenka galios nuo šaulio išstojimo ar pašalinimo iš Lietuvos šaulių sąjungos dienos. Kolegialaus darinio nariui ar pakviestam ekspertui išduotas leidimas dirbti ar susipažinti su įslaptinta informacija netenka galios nuo kolegialaus darinio nario ar pakviesto eksperto įgaliojimų laiko ar ekspertinių paslaugų teikimo pabaigos. Visais šioje dalyje numatytais atvejais sprendimas panaikinti asmeniui išduotą leidimą dirbti ar susipažinti su įslaptinta informacija nepriimamas.
 Papildyta straipsnio dalimi:
 [Nr. XIV-282](../../pakeitimai/2021/XIV-282.md), 2021-04-29, paskelbta TAR 2021-05-04, i. k. 2021-09684
 Straipsnio dalies pakeitimai:
 [Nr. XIV-3006](../../pakeitimai/2024/XIV-2911.md), 2024-10-03, paskelbta TAR 2024-10-10, i. k. 2024-17770
+[Nr. XV-703](../../pakeitimai/2025/XV-703.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23002
 
 2. Apie šio straipsnio 1 dalies 4 punkte numatytų aplinkybių atsiradimą asmens tikrinimą atlikusi institucija ne vėliau kaip per 5 darbo dienas nuo patikrinimo išvados priėmimo dienos privalo pranešti leidimą dirbti ar susipažinti su įslaptinta informacija išdavusiai institucijai.
 
@@ -735,9 +789,10 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-282](../../pakeitimai/2021/XIV-282.md), 2021-04-29, paskelbta TAR 2021-05-04, i. k. 2021-09684
 
-4. Leidimą dirbti ar susipažinti su įslaptinta informacija išdavęs subjektas ne vėliau kaip per 3 darbo dienas nuo šio leidimo panaikinimo dienos apie tai informuoja Valstybės saugumo departamentą, asmens tikrinimą atlikusią instituciją ir asmenį, kurio leidimas panaikintas. Šio straipsnio 11 dalyje nurodytu atveju apie netekusius galios leidimus dirbti ar susipažinti su įslaptinta informacija ne vėliau kaip per 5 darbo dienas nuo darbo (tarnybos) santykių su paslapčių subjektu ar tiekėju nutraukimo, renkamų arba skiriamų į pareigas asmenų įgaliojimų laiko pabaigos dienos paslapčių subjektas ar tiekėjas informuoja Valstybės saugumo departamentą ir asmens tikrinimą atlikusią instituciją.
+4. Leidimą dirbti ar susipažinti su įslaptinta informacija išdavęs subjektas ne vėliau kaip per 3 darbo dienas nuo šio leidimo panaikinimo dienos apie tai informuoja Valstybės saugumo departamentą, asmens tikrinimą atlikusią instituciją ir asmenį, kurio leidimas panaikintas. Paslapčių subjektas ar tiekėjas iki kiekvieno mėnesio pabaigos informuoja Valstybės saugumo departamentą ir asmens tikrinimą atlikusią instituciją apie šio straipsnio 11 dalyje nurodytais atvejais netekusius galios leidimus dirbti ar susipažinti su įslaptinta informacija.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-282](../../pakeitimai/2021/XIV-282.md), 2021-04-29, paskelbta TAR 2021-05-04, i. k. 2021-09684
+[Nr. XV-703](../../pakeitimai/2025/XV-703.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23002
 
 5. Sprendimas dėl leidimo dirbti ar susipažinti su įslaptinta informacija panaikinimo gali būti skundžiamas Lietuvos Respublikos administracinių bylų teisenos įstatymo nustatyta tvarka.
 
@@ -795,9 +850,13 @@ Straipsnio punkto pakeitimai:
 
 6) prireikus pasirašytinai supažindina asmenis, kuriems išduoti leidimai dirbti ar susipažinti su įslaptinta informacija arba suteikta teisė dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, su detaliu įslaptintos informacijos, susijusios su paslapčių subjekto veikla, sąrašu;
 
-7) kartą per metus informuoja asmenis, kuriems patikėta įslaptinta informacija, apie atsakomybę už neteisėtą disponavimą įslaptinta informacija, įslaptintos informacijos atskleidimą, praradimą, pagrobimą ar kitokį neteisėtą įgijimą;
+7) atlieka saugumo instruktažus (pasirašytinai supažindina su įslaptintos informacijos apsaugą reglamentuojančių teisės aktų reikalavimais, informuoja apie atsakomybę už neteisėtą disponavimą įslaptinta informacija, įslaptintos informacijos atskleidimą, praradimą, pagrobimą ar kitokį neteisėtą įgijimą bei apie grėsmes įslaptintos informacijos saugumui) asmeniui išdavus leidimą dirbti ar susipažinti su įslaptinta informacija arba suteikus teisę dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, ir vėliau ne rečiau kaip kartą per metus.
+Straipsnio punkto pakeitimai:
+[Nr. XV-703](../../pakeitimai/2025/XV-703.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23002
 
-8) kartą per metus asmenis, kurių darbas susijęs su įslaptintos informacijos naudojimu ar apsauga, pasirašytinai supažindina su įslaptintos informacijos apsaugą reglamentuojančių teisės aktų reikalavimais.
+8) Neteko galios nuo 2026-06-01
+Straipsnio punkto naikinimas:
+[Nr. XV-703](../../pakeitimai/2025/XV-703.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23002
 
 PENKTASIS SKIRSNIS
 ĮSLAPTINTOS INFORMACIJOS ADMINISTRAVIMAS
@@ -967,7 +1026,13 @@ Straipsnio dalies pakeitimai:
 
 4. Patalpų, teritorijų ir kitų vietų įvertinimą atlieka ir jas pripažįsta tinkamomis saugoti įslaptintą informaciją ar su ja dirbti:
 
-1) Antrasis operatyvinių tarnybų departamentas prie Krašto apsaugos ministerijos, jeigu vertinamos krašto apsaugos sistemos institucijų ir jų tiekėjų patalpos ir teritorijos;
+1) Antrasis operatyvinių tarnybų departamentas prie Krašto apsaugos ministerijos, jeigu vertinamos krašto apsaugos sistemos institucijų ir jų tiekėjų, Lietuvos šaulių sąjungos patalpos ir teritorijos, išskyrus šios dalies 11 punkte nurodytus atvejus;
+Straipsnio punkto pakeitimai:
+[Nr. XV-703](../../pakeitimai/2025/XV-703.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23002
+
+11) krašto apsaugos ministro įgalioti krašto apsaugos sistemos institucijų ar Lietuvos šaulių sąjungos padaliniai, jeigu vertinamos krašto apsaugos sistemos institucijų, jų tiekėjų ar Lietuvos šaulių sąjungos patalpos ir teritorijos, kuriose bus dirbama su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“;
+Papildyta straipsnio punktu:
+[Nr. XV-703](../../pakeitimai/2025/XV-703.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23002
 
 2) vidaus reikalų ministro įgalioti padaliniai, jeigu vertinamos vidaus reikalų sistemos institucijų ir jų tiekėjų patalpos ir teritorijos;
 
@@ -1041,9 +1106,17 @@ SEPTINTASIS SKIRSNIS
 
 33 straipsnis. Įslaptinti sandoriai
 
-1. Paslapčių subjektai, atlikdami jiems pavestas funkcijas, turi teisę sudaryti įslaptintus sandorius. Paslapčių subjektai gali pavesti sudaryti įslaptintus sandorius savo padaliniams, paslapčių subjektui pavaldžioms ar jo reguliavimo sričiai priskirtoms įstaigoms, įmonėms, kuriems yra suteiktos perkančiosios organizacijos teisės.
+1. Paslapčių subjektai, atlikdami jiems pavestas funkcijas, turi teisę sudaryti įslaptintus sandorius. Paslapčių subjektai gali pavesti sudaryti įslaptintus sandorius savo padaliniams, paslapčių subjektui pavaldžioms ar jo reguliavimo sričiai priskirtoms įstaigoms, įmonėms.
+Straipsnio dalies pakeitimai:
+[Nr. XV-703](../../pakeitimai/2025/XV-703.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23002
 
-2. Įslaptintas sandoris gali būti sudarytas tik su tiekėju, kuriam šio įstatymo nustatyta tvarka yra išduotas tiekėjo patikimumo pažymėjimas, įslaptintos informacijos, žymimos slaptumo žyma „Riboto naudojimo“, apsaugos reikalavimų atitiktį patvirtinanti pažyma arba tiekėjo leidimas dirbti ar susipažinti su įslaptinta informacija.
+2. Įslaptintas sandoris gali būti sudarytas tik su tiekėju, kuriam šio įstatymo nustatyta tvarka yra išduotas tiekėjo patikimumo pažymėjimas, tiekėjo leidimas dirbti ar susipažinti su įslaptinta informacija, arba su tiekėju, kuris atitinka įslaptintos informacijos, žymimos slaptumo žyma „Riboto naudojimo“, apsaugos reikalavimus, išskyrus šio straipsnio 21 dalyje nurodytus atvejus.
+Straipsnio dalies pakeitimai:
+[Nr. XV-703](../../pakeitimai/2025/XV-703.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23002
+
+21. Lietuvos Respublikoje paskelbus mobilizaciją ar įvedus karo padėtį, paslapčių subjekto vadovo ar jo įgalioto asmens sprendimu įslaptintas sandoris gali būti sudarytas su tiekėju, kuriam nėra išduotas tiekėjo patikimumo pažymėjimas, tiekėjo leidimas dirbti ar susipažinti su įslaptinta informacija, išskyrus įslaptintą informaciją, žymimą slaptumo žyma „Visiškai slaptai“, arba su tiekėju, kurio darbuotojams nėra išduotas leidimas dirbti ar susipažinti su įslaptinta informacija, išskyrus informaciją, žymimą slaptumo žyma „Visiškai slaptai“, arba kuris neatitinka įslaptintos informacijos, žymimos slaptumo žyma „Riboto naudojimo“, apsaugos reikalavimų. Paslapčių subjektas turi užtikrinti, kad tiekėjo darbuotojams prieš pradedant dirbti ar susipažinti su įslaptinta informacija būtų atliktas saugumo instruktažas, o užtikrinant įslaptintos informacijos apsaugą būtų mutatis mutandis taikomos šio straipsnio ir šio įstatymo 31 straipsnio 6 dalies nuostatos.
+Papildyta straipsnio dalimi:
+[Nr. XV-703](../../pakeitimai/2025/XV-703.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23002
 
 3. Tiekėjas, gavęs įslaptintą sandorį vykdančios perkančiosios organizacijos sutikimą, turi teisę įslaptinto sandorio dalies vykdymui pasitelkti prekių subtiekėją, paslaugų subteikėją, subrangovą, kuriems mutatis mutandis taikomos šio įstatymo nuostatos tiekėjams. Reikalavimas gauti įslaptintą sandorį vykdančios perkančiosios organizacijos sutikimą netaikomas pasitelkiant prekių subtiekėją, paslaugų subteikėją, subrangovą įslaptinto sandorio dalims, kurias vykdant nebus susipažįstama su įslaptinta informacija, tokia informacija nebus patikėta, naudojama ar sukuriama.
 
@@ -1071,9 +1144,10 @@ Straipsnio punkto pakeitimai:
 
 6) apie tiekėjo padarytus įslaptintos informacijos apsaugos reikalavimų pažeidimus, dėl kurių įslaptinta informacija buvo ar galėjo būti neteisėtai atskleista ar prarasta, nedelsdamas, bet ne vėliau kaip per 5 darbo dienas nuo minėtų aplinkybių nustatymo dienos, pranešti Valstybės saugumo departamentui ir įslaptintų sandorių saugumą užtikrinančiai institucijai;
 
-7) per 5 darbo dienas nuo įslaptinto sandorio sudarymo pranešti įslaptintų sandorių saugumą užtikrinančiai institucijai apie tokio sandorio sudarymą ir sandorio pabaigos datą, taip pat nurodyti įslaptintos informacijos, kuri sandorio vykdymo metu bus perduodama ar sukuriama, aukščiausią slaptumo žymą ir tai, ar sandorio vykdymo metu tiekėjas savo patalpose saugos įslaptintą informaciją.
+7) per 5 darbo dienas nuo įslaptinto sandorio sudarymo pranešti įslaptintų sandorių saugumą užtikrinančiai institucijai apie tokio sandorio sudarymą ir sandorio pabaigos datą, taip pat nurodyti įslaptintos informacijos, kuri sandorio vykdymo metu bus perduodama ar sukuriama, aukščiausią slaptumo žymą ir tai, ar sandorio vykdymo metu tiekėjas savo patalpose saugos įslaptintą informaciją ir ar tokią informaciją rengs savo ĮIRIS.
 Straipsnio punkto pakeitimai:
 [Nr. XIV-282](../../pakeitimai/2021/XIV-282.md), 2021-04-29, paskelbta TAR 2021-05-04, i. k. 2021-09684
+[Nr. XV-703](../../pakeitimai/2025/XV-703.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23002
 
 9. Tiekėjas, ketinantis sudaryti įslaptintą sandorį ar sudaręs įslaptintą sandorį, privalo:
 
@@ -1111,33 +1185,25 @@ Straipsnio punkto pakeitimai:
 
 3. Įslaptintų sandorių saugumą užtikrinanti institucija privalo užtikrinti komercinių paslapčių, kurias ji sužinojo vykdydama tiekėjo patikimumo įvertinimą ar įslaptintos informacijos apsaugos priežiūrą įslaptintų sandorių metu, saugumą.
 
-35 straipsnis. Tiekėjo patikimumo pažymėjimo ar įslaptintos informacijos, žymimos slaptumo žyma „Riboto naudojimo“, apsaugos reikalavimų atitiktį patvirtinančios pažymos išdavimas
+35 straipsnis. Tiekėjo patikimumo pažymėjimo išdavimas
 
 1. Tiekėjai, siekiantys gauti tiekėjo patikimumo pažymėjimą, kreipdamiesi į įslaptintų sandorių saugumą užtikrinančią instituciją, privalo pateikti:
 
 1) prašymą inicijuoti tiekėjo tikrinimo procedūrą;
 
 2) tiekėjo užpildytą Vyriausybės nustatytos formos įslaptintų sandorių saugumo klausimyną;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-3255](../../pakeitimai/2020/XIII-3255.md), 2020-06-30, paskelbta TAR 2020-07-15, i. k. 2020-15770
-[Nr. XIV-3006](../../pakeitimai/2024/XIV-2911.md), 2024-10-03, paskelbta TAR 2024-10-10, i. k. 2024-17770
 
-3) tiekėjo administracijos vadovo, vyriausiojo buhalterio arba buhalterinę apskaitą tvarkančio padalinio vadovo ar tikrinamo tiekėjo buhalterinę apskaitą tvarkančio kito asmens, už įslaptintos informacijos apsaugą atsakingų asmenų, juos pavaduojančių asmenų ir darbuotojų ar įgaliotų asmenų, kurie dalyvaus rengiant ir teikiant komercinius pasiūlymus paslapčių subjektams dėl įslaptintų sandorių sudarymo, užpildytus Vyriausybės nustatytos formos klausimynus;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-3255](../../pakeitimai/2020/XIII-3255.md), 2020-06-30, paskelbta TAR 2020-07-15, i. k. 2020-15770
-[Nr. XIV-3006](../../pakeitimai/2024/XIV-2911.md), 2024-10-03, paskelbta TAR 2024-10-10, i. k. 2024-17770
+3) tiekėjo administracijos vadovo, finansinę apskaitą tvarkančio asmens ir finansinę apskaitą tvarkančio padalinio vadovo (jeigu tiekėjas turi finansinę apskaitą tvarkantį padalinį) ar tikrinamo tiekėjo finansinę apskaitą tvarkančio kito asmens, už įslaptintos informacijos apsaugą atsakingų asmenų, juos pavaduojančių asmenų ir darbuotojų ar įgaliotų asmenų, kurie dalyvaus rengiant ir teikiant paslapčių subjektams komercinius pasiūlymus dėl įslaptintų sandorių sudarymo, ir tiekėjo darbuotojų, kurie įslaptinto sandorio metu dirbs ar susipažins su įslaptinta informacija, užpildytus Vyriausybės nustatytos formos klausimynus;
 
 4) informaciją, reikalingą patalpoms, kuriose numatoma dirbti su įslaptinta informacija ar tokią informaciją saugoti, įvertinti dėl jų pripažinimo tinkamomis dirbti su įslaptinta informacija ar tokią informaciją saugoti;
 
 5) informaciją, reikalingą įteisinti ĮIRIS.
 
-2. Tiekėjai, siekiantys gauti įslaptintos informacijos, žymimos slaptumo žyma „Riboto naudojimo“, apsaugos reikalavimų atitiktį patvirtinančią pažymą, kreipdamiesi į įslaptintų sandorių saugumą užtikrinančią instituciją, privalo pateikti šio straipsnio 1 dalies 1, 4 ir 5 punktuose nurodytą informaciją, taip pat informaciją, reikalingą šio straipsnio 1 dalies 3 punkte nurodytų asmenų patikrinimui dėl teisės dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, suteikimo.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-282](../../pakeitimai/2021/XIV-282.md), 2021-04-29, paskelbta TAR 2021-05-04, i. k. 2021-09684
+2. Informacija, nurodyta šio straipsnio 1 dalies 4 punkte, neteikiama ir tiekėjo patalpos nėra tikrinamos, jeigu įslaptintas sandoris bus vykdomas paslapčių subjekto patalpose. Informacija, nurodyta šio straipsnio 1 dalies 5 punkte, neteikiama ir tiekėjo naudojamos ĮIRIS nėra tikrinamos, jeigu vykdant įslaptintą sandorį bus naudojamos paslapčių subjektui priklausančios ĮIRIS arba ĮIRIS iš viso nebus naudojamos.
 
-3. Informacija, nurodyta šio straipsnio 1 dalies 4 punkte, neteikiama ir tiekėjo patalpos nėra tikrinamos, jeigu įslaptintas sandoris bus vykdomas paslapčių subjekto patalpose. Informacija, nurodyta šio straipsnio 1 dalies 5 punkte, neteikiama ir tiekėjo naudojamos ĮIRIS nėra tikrinamos, jeigu vykdant įslaptintą sandorį bus naudojamos paslapčių subjektui priklausančios ĮIRIS arba ĮIRIS iš viso nebus naudojamos.
+3. Sprendimas dėl tiekėjo patikimumo pažymėjimo išdavimo turi būti priimtas ne vėliau kaip per 6 mėnesius nuo prašymo inicijuoti tiekėjo tikrinimo procedūrą dienos. Jeigu iš institucijų ar specialistų tikrinimui atlikti reikalingos informacijos ar išvadų negauta, šis terminas pratęsiamas Valstybės saugumo departamento vadovo ar jo įgalioto asmens sprendimu, bet ne ilgiau kaip vienam mėnesiui. Jeigu nėra priimtas sprendimas dėl leidimo naudoti ĮIRIS išdavimo, tiekėjo tikrinimo terminas gali būti pratęsiamas iki šio sprendimo priėmimo dienos.
 
-4. Tiekėjo patikimumo pažymėjimus ir įslaptintos informacijos, žymimos slaptumo žyma „Riboto naudojimo“, apsaugos reikalavimų atitiktį patvirtinančias pažymas, įvertinęs įslaptintų sandorių saugumą užtikrinančios institucijos išvadą, išduoda Valstybės saugumo departamentas.
+4. Tiekėjo patikimumo pažymėjimus, įvertinęs įslaptintų sandorių saugumą užtikrinančios institucijos išvadą, išduoda Valstybės saugumo departamentas.
 
 5. Tiekėjo patikimumo pažymėjimai išduodami terminuotam laikotarpiui:
 
@@ -1145,13 +1211,12 @@ Straipsnio dalies pakeitimai:
 
 2) 5 metams – patikimumo pažymėjimas, suteikiantis teisę sudaryti įslaptintus sandorius, kurių metu bus susipažįstama su įslaptinta informacija, žymima slaptumo žyma „Slaptai“ ar „Konfidencialiai“, tokia informacija bus patikėta, naudojama ar sukuriama.
 
-6. Įslaptintos informacijos, žymimos slaptumo žyma „Riboto naudojimo“, apsaugos reikalavimų atitiktį patvirtinančios pažymos išduodamos 5 metams.
+6. Jeigu panaikinamas tiekėjui išduotas tiekėjo patikimumo pažymėjimas arba pasibaigia šio dokumento galiojimo terminas, išskyrus atvejus, kai iki šio dokumento galiojimo termino pabaigos tiekėjui yra išduotas naujas tiekėjo patikimumo pažymėjimas, šio straipsnio 1 dalies 3 punkte nurodytiems asmenims išduoti leidimai dirbti ar susipažinti su įslaptinta informacija netenka galios.
 
-7. Jeigu panaikinamas tiekėjui išduotas tiekėjo patikimumo pažymėjimas ar įslaptintos informacijos, žymimos slaptumo žyma „Riboto naudojimo“, apsaugos reikalavimų atitiktį patvirtinanti pažyma arba pasibaigia šių dokumentų galiojimo terminas, išskyrus atvejus, kai iki šių dokumentų galiojimo termino pabaigos tiekėjui yra išduotas naujas tiekėjo patikimumo pažymėjimas ar nauja įslaptintos informacijos, žymimos slaptumo žyma „Riboto naudojimo“, apsaugos reikalavimų atitiktį patvirtinanti pažyma, tiekėjo darbuotojams išduoti leidimai dirbti ar susipažinti su įslaptinta informacija ar suteikta teisė dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, netenka galios.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-282](../../pakeitimai/2021/XIV-282.md), 2021-04-29, paskelbta TAR 2021-05-04, i. k. 2021-09684
+Straipsnio pakeitimai:
+[Nr. XV-703](../../pakeitimai/2025/XV-703.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23002
 
-36 straipsnis. Tiekėjo patikimumo ar atitikties įslaptintos informacijos, žymimos slaptumo žyma „Riboto naudojimo“, apsaugos reikalavimams įvertinimas
+36 straipsnis. Tiekėjo patikimumo įvertinimas
 
 1. Vertinant tiekėjo, pretenduojančio gauti tiekėjo patikimumo pažymėjimą, patikimumą, yra tikrinama:
 
@@ -1159,41 +1224,28 @@ Straipsnio dalies pakeitimai:
 
 2) tiekėjo darbuotojų, savininkų ar valdymo organų narių padarytos nusikalstamos veikos;
 
-3) tiekėjo verslo ryšiai, tiekėjo – juridinio asmens patronuojamosios įmonės, tiekėjo – juridinio asmens dalyvių, turinčių ne mažiau kaip 1/3 balsų dalyvių susirinkime, tiekėjo vadovo, tiekėjo valdymo organo narių, vyriausiojo buhalterio arba buhalterinę apskaitą tvarkančio padalinio vadovo ar buhalterinę apskaitą tvarkančio subjekto (asmens) (toliau – tiekėjas ar su juo susiję asmenys) ryšiai su asmenimis, turinčiais teistumą už nusikalstamas veikas, padarytas organizuotos grupės ar nusikalstamo susivienijimo, arba asmenimis, kuriems taikomos organizuoto nusikalstamumo prevencijos priemonės pagal Lietuvos Respublikos organizuoto nusikalstamumo prevencijos įstatymą, ryšiai su užsienio valstybių saugumo ir (ar) žvalgybos tarnybomis, kurių veikla yra priešiška Lietuvos valstybės interesams;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-3073](../../pakeitimai/2019/XIII-2622.md), 2020-06-23, paskelbta TAR 2020-06-29, i. k. 2020-14348
+3) tiekėjo verslo ryšiai, tiekėjo – juridinio asmens patronuojamosios įmonės, tiekėjo – juridinio asmens dalyvių, turinčių ne mažiau kaip 1/3 balsų dalyvių susirinkime, tiekėjo vadovo, tiekėjo valdymo organo narių, finansinę apskaitą tvarkančio asmens ir finansinę apskaitą tvarkančio padalinio vadovo (jeigu tiekėjas turi finansinę apskaitą tvarkantį padalinį) ar finansinę apskaitą tvarkančio kito asmens (toliau kartu – tiekėjas ar su juo susiję asmenys) ryšiai su asmenimis, turinčiais teistumą už nusikalstamas veikas, padarytas organizuotos grupės ar nusikalstamo susivienijimo, arba asmenimis, kuriems taikomos organizuoto nusikalstamumo prevencijos priemonės pagal Lietuvos Respublikos organizuoto nusikalstamumo prevencijos įstatymą, ryšiai su užsienio valstybių saugumo ir (ar) žvalgybos tarnybomis, kurių veikla yra priešiška Lietuvos valstybės interesams;
 
-4) įslaptintos informacijos apsaugos reikalavimų įgyvendinimas;
+4) šio įstatymo 31 ir 42 straipsniuose nustatytų įslaptintos informacijos apsaugos reikalavimų įgyvendinimas;
 
-5) tiekėjo darbuotojų, kurie pretenduoja gauti leidimą dirbti arba susipažinti su įslaptinta informacija ar teisę dirbti arba susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, patikimumas.
+5) šio įstatymo 35 straipsnio 1 dalies 3 punkte nurodytų asmenų atitiktis šio įstatymo 17 straipsnio 1 dalyje nustatytoms leidimo dirbti ar susipažinti su įslaptinta informacija išdavimo sąlygoms.
 
-2. Vertinant tiekėjo atitiktį reikalavimams, keliamiems įslaptintos informacijos, žymimos slaptumo žyma „Riboto naudojimo“, apsaugai, yra tikrinama:
+2. Šio įstatymo 35 straipsnio 1 dalies 3 punkte nurodytus asmenis dėl leidimo dirbti ar susipažinti su įslaptinta informacija išdavimo tikrina ir jiems tokius leidimus išduoda Valstybės saugumo departamentas, išskyrus šio straipsnio 3 dalyje nurodytus atvejus.
 
-1) įslaptintos informacijos apsaugos reikalavimų įgyvendinimas;
-
-2) tiekėjo darbuotojų, kurie pretenduoja gauti teisę dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, patikimumas.
-
-3. Tiekėjo darbuotojus, išskyrus šio straipsnio 31 dalyje nurodytus atvejus, dėl leidimo dirbti ar susipažinti su įslaptinta informacija išdavimo arba dėl teisės dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, suteikimo tikrina ir jiems tokius leidimus išduoda arba teisę suteikia Valstybės saugumo departamentas.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-437](../../pakeitimai/2017/XIII-437.md), 2017-06-13, paskelbta TAR 2017-06-19, i. k. 2017-10253
-
-31. Kai krašto apsaugos sistemos institucijos sudaro įslaptintus sandorius su Lietuvos šaulių sąjunga, šaulius dėl leidimo dirbti ar susipažinti su įslaptinta informacija išdavimo tikrina Antrasis operatyvinių tarnybų departamentas prie Krašto apsaugos ministerijos, o leidimus išduoda krašto apsaugos ministras ar jo įgaliotas asmuo. Jeigu sudarant įslaptintus sandorius su Lietuvos šaulių sąjunga šauliams yra reikalinga teisė dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, juos tikrina ir šią teisę suteikia krašto apsaugos ministras ar jo įgaliotas asmuo.
-Papildyta straipsnio dalimi:
-[Nr. XIII-437](../../pakeitimai/2017/XIII-437.md), 2017-06-13, paskelbta TAR 2017-06-19, i. k. 2017-10253
+3. Kai krašto apsaugos sistemos institucijos sudaro įslaptintus sandorius su Lietuvos šaulių sąjunga, šaulius dėl leidimo dirbti ar susipažinti su įslaptinta informacija išdavimo tikrina Antrasis operatyvinių tarnybų departamentas prie Krašto apsaugos ministerijos, o leidimus išduoda krašto apsaugos ministras ar jo įgaliotas asmuo.
 
 4. Tiekėjo patalpas, kuriose numatoma dirbti su įslaptinta informacija ar tokią informaciją saugoti, vertina ir leidimą tokiose patalpose dirbti su įslaptinta informacija ar tokią informaciją saugoti išduoda šio įstatymo 34 straipsnio 1 dalyje nurodytos institucijos.
 
 5. Tiekėjo ĮIRIS, kuriose numatoma apdoroti įslaptintą informaciją ar kuriomis numatoma tokią informaciją perduoti, įslaptintų sandorių saugumą užtikrinančios institucijos prašymu vertina ir leidimus naudoti ĮIRIS išduoda Saugumo priežiūros tarnybos funkcijas vykdanti institucija arba žinybinė saugumo priežiūros tarnyba.
 
-6. Sprendimas dėl tiekėjo patikimumo pažymėjimo išdavimo turi būti priimtas ne vėliau kaip per 6 mėnesius nuo prašymo inicijuoti tiekėjo tikrinimo procedūrą dienos. Jeigu iš institucijų ar specialistų tikrinimui reikalingos informacijos ar išvadų negauta, šis terminas pratęsiamas Valstybės saugumo departamento vadovo ar jo įgalioto asmens sprendimu, bet ne ilgiau kaip vienam mėnesiui. Tiekėjo atitiktis reikalavimams, keliamiems įslaptintos informacijos, žymimos slaptumo žyma „Riboto naudojimo“, apsaugai, privalo būti patikrinta ir sprendimas dėl pažymos išdavimo turi būti priimtas ne vėliau kaip per 20 darbo dienų nuo prašymo inicijuoti tiekėjo tikrinimo procedūrą dienos. Jeigu iš institucijų ar specialistų tikrinimui reikalingos informacijos ar išvadų negauta, šis terminas pratęsiamas Valstybės saugumo departamento vadovo ar jo įgalioto asmens sprendimu, bet ne ilgiau kaip 10 darbo dienų. Jeigu nėra priimtas sprendimas dėl leidimo naudoti ĮIRIS išdavimo, tiekėjo tikrinimo terminas gali būti pratęsiamas iki šio sprendimo priėmimo dienos.
+6. Įslaptintų sandorių saugumą užtikrinanti institucija, atlikdama tiekėjo patikimumo vertinimą, turi teisę neatlygintinai gauti visą informaciją, susijusią su tiekėjo, šio įstatymo 35 straipsnio 1 dalies 3 punkte nurodytų asmenų patikimumo įvertinimu, iš valstybės informacinių išteklių, valstybės, savivaldybės institucijų, kitų įmonių, įstaigų, organizacijų, juridinių ir fizinių asmenų.
 
-7. Įslaptintų sandorių saugumą užtikrinanti institucija, atlikdama tiekėjo patikimumo ar atitikties įslaptintos informacijos, žymimos slaptumo žyma „Riboto naudojimo“, apsaugos reikalavimams vertinimą, turi teisę neatlygintinai gauti visą informaciją, susijusią su tiekėjo ir jo darbuotojų patikimumo įvertinimu, iš valstybės informacinių išteklių, valstybės, savivaldybės institucijų, kitų įmonių, įstaigų, organizacijų, juridinių ir fizinių asmenų.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-3006](../../pakeitimai/2024/XIV-2911.md), 2024-10-03, paskelbta TAR 2024-10-10, i. k. 2024-17770
+Straipsnio pakeitimai:
+[Nr. XV-703](../../pakeitimai/2025/XV-703.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23002
 
-37 straipsnis. Tiekėjo patikimumo pažymėjimo ar įslaptintos informacijos, žymimos slaptumo žyma „Riboto naudojimo“, apsaugos reikalavimų atitiktį patvirtinančios pažymos neišdavimo sąlygos
+37 straipsnis. Tiekėjo patikimumo pažymėjimo neišdavimo sąlygos
 
-1. Tiekėjo patikimumo pažymėjimas neišduodamas, jeigu patikrinimo metu nustatoma, kad:
+1. Tiekėjo patikimumo pažymėjimas neišduodamas, jeigu atliekant tikrinimą nustatoma, kad:
 
 1) tiekėjas yra registruotas ne Lietuvos Respublikoje;
 
@@ -1208,79 +1260,137 @@ Straipsnio dalies pakeitimai:
 6) turima duomenų, patvirtinančių, kad tiekėjas ar su juo susiję asmenys yra susiję su teroristų finansavimu;
 
 7) turima duomenų, patvirtinančių, kad tiekėjas ar su juo susiję asmenys yra bendradarbiavę, bendradarbiauja ar palaiko ryšius su užsienio valstybės žvalgybos ir (ar) saugumo tarnyba arba su asmenimis, bendradarbiaujančiais ar palaikančiais ryšius su užsienio valstybės žvalgybos ir (ar) saugumo tarnyba, jeigu toks bendradarbiavimas ar ryšių palaikymas kelia grėsmę patikėtos įslaptintos informacijos saugumui;
-Straipsnio punkto pakeitimai:
-[Nr. XIV-282](../../pakeitimai/2021/XIV-282.md), 2021-04-29, paskelbta TAR 2021-05-04, i. k. 2021-09684
 
 8) turima duomenų, patvirtinančių, kad tiekėjas ar su juo susiję asmenys atliko veiksmus, kurie prieštarauja Lietuvos Respublikos tarptautinėms sutartims, tarptautinėms sankcijoms, įgyvendinamoms pagal Lietuvos Respublikos ekonominių ir kitų tarptautinių sankcijų įgyvendinimo įstatymą;
 
 9) turima duomenų, patvirtinančių, kad tiekėjas, tiekėjo – juridinio asmens patronuojamoji įmonė, tiekėjo – juridinio asmens dalyvis, turintis ne mažiau kaip 1/3 balsų dalyvių susirinkime, per pastaruosius 3 metus buvo pažeidę Lietuvos Respublikos strateginių prekių kontrolės įstatymo reikalavimus;
 
-10) asmenys, nurodyti šio įstatymo 35 straipsnio 1 dalies 3 punkte, neatitinka reikalavimų, keliamų išduodant leidimą dirbti ar susipažinti su įslaptinta informacija arba suteikiant teisę dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, ir jų negalima pakeisti kitais asmenimis;
+10) asmenys, nurodyti šio įstatymo 35 straipsnio 1 dalies 3 punkte, neatitinka bent vienos šio įstatymo 17 straipsnio 1 dalyje nustatytų leidimo dirbti ar susipažinti su įslaptinta informacija išdavimo sąlygų ir jų negalima pakeisti kitais asmenimis;
 
-11) tiekėjo – juridinio asmens dalyvis, turintis ne mažiau kaip 1/3 balsų dalyvių susirinkime, yra registruotas ne Europos Sąjungos ar NATO valstybėse narėse, ne valstybėse, pasirašiusiose Europos ekonominės erdvės sutartį, arba ne valstybėse, su kuriomis Lietuvos Respublika sudariusi sutartį dėl įslaptintos informacijos abipusės apsaugos, ir Paslapčių apsaugos koordinavimo komisija nepriėmė sprendimo dėl tokio tiekėjo patikimumo pažymėjimo išdavimo;
+11) tiekėjo – juridinio asmens dalyvis, turintis ne mažiau kaip 1/3 balsų dalyvių susirinkime, yra registruotas ne Europos Sąjungos ar NATO valstybėse narėse, valstybėse, nepasirašiusiose Europos ekonominės erdvės sutarties, arba valstybėse, su kuriomis Lietuvos Respublika nėra sudariusi sutarties dėl įslaptintos informacijos abipusės apsaugos, ir Paslapčių apsaugos koordinavimo komisija nepriėmė sprendimo dėl tokio tiekėjo patikimumo pažymėjimo išdavimo;
 
-12) tiekėjas nėra įvykdęs įslaptintos informacijos apsaugos užtikrinimo reikalavimų;
+12) tiekėjas nėra įvykdęs šio įstatymo 31 ir 42 straipsniuose nustatytų įslaptintos informacijos apsaugos užtikrinimo reikalavimų;
 
 13) tiekėjui dėl jo kaltės anksčiau buvo atsisakyta išduoti tiekėjo patikimumo pažymėjimą, buvo panaikintas išduotas tiekėjo patikimumo pažymėjimas ir nėra pašalintos tokio pažymėjimo neišdavimo arba panaikinimo priežastys;
 
 14) tiekėjo patikimumo vertinimo metu surinkti faktai kelia abejonių dėl tiekėjo patikimumo užtikrinant įslaptintos informacijos saugumą.
 
-2. Jeigu tiekėjas ar su juo susiję asmenys yra įtariami ar kaltinami šio įstatymo 37 straipsnio 1 dalies 4 ir 5 punktuose nurodytų nusikalstamų veikų padarymu, tiekėjo patikimumo įvertinimo procesas sustabdomas tol, kol pradėtas ikiteisminis tyrimas yra nutraukiamas, įsiteisėja teismo nuosprendis, kuriuo asmuo yra išteisinamas dėl šio įstatymo 37 straipsnio 1 dalies 4 ir 5 punktuose nurodytų nusikalstamų veikų padarymo, ar baudžiamoji byla yra nutraukiama.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-282](../../pakeitimai/2021/XIV-282.md), 2021-04-29, paskelbta TAR 2021-05-04, i. k. 2021-09684
+2. Jeigu tiekėjas ar su juo susiję asmenys yra įtariami ar kaltinami šio straipsnio 1 dalies 4 ir 5 punktuose nurodytų nusikalstamų veikų padarymu, tiekėjo patikimumo vertinimas sustabdomas tol, kol pradėtas ikiteisminis tyrimas yra nutraukiamas, įsiteisėja teismo nuosprendis, kuriuo asmuo yra išteisinamas dėl šio straipsnio 1 dalies 4 ir 5 punktuose nurodytų nusikalstamų veikų padarymo, ar baudžiamoji byla yra nutraukiama.
 
-3. Įslaptintos informacijos, žymimos slaptumo žyma „Riboto naudojimo“, apsaugos reikalavimų atitiktį patvirtinanti pažyma neišduodama, jeigu patikrinimo metu nustatoma, kad:
+3. Valstybės saugumo departamento sprendimai neišduoti tiekėjo patikimumo pažymėjimo gali būti skundžiami Lietuvos Respublikos administracinių bylų teisenos įstatymo nustatyta tvarka.
 
-1) tiekėjas yra registruotas ne Lietuvos Respublikoje;
+Straipsnio pakeitimai:
+[Nr. XV-703](../../pakeitimai/2025/XV-703.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23002
 
-2) asmenys, nurodyti šio įstatymo 35 straipsnio 1 dalies 3 punkte, neatitinka reikalavimų, keliamų suteikiant teisę dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, ir jų negalima pakeisti kitais asmenimis;
-
-3) tiekėjas nėra įvykdęs įslaptintos informacijos apsaugos užtikrinimo reikalavimų.
-
-4. Valstybės saugumo departamento sprendimai neišduoti tiekėjo patikimumo pažymėjimo ar įslaptintos informacijos, žymimos slaptumo žyma „Riboto naudojimo“, apsaugos reikalavimų atitiktį patvirtinančios pažymos gali būti skundžiami Lietuvos Respublikos administracinių bylų teisenos įstatymo nustatyta tvarka.
-
-38 straipsnis. Tiekėjo patikimumo pažymėjimo galiojimo sustabdymas, tiekėjo patikimumo pažymėjimo ar įslaptintos informacijos, žymimos slaptumo žyma „Riboto naudojimo“, apsaugos reikalavimų atitiktį patvirtinančios pažymos panaikinimas
+38 straipsnis. Tiekėjo patikimumo pažymėjimo galiojimo sustabdymas, tiekėjo patikimumo pažymėjimo panaikinimas
 
 1. Išduoto tiekėjo patikimumo pažymėjimo galiojimas sustabdomas, kai tiekėjas ar su juo susiję asmenys yra įtariami ar kaltinami šio įstatymo 37 straipsnio 1 dalies 4 ir 5 punktuose nurodytų nusikalstamų veikų padarymu.
 
-2. Išduotas tiekėjo patikimumo pažymėjimas ar įslaptintos informacijos, žymimos slaptumo žyma „Riboto naudojimo“, apsaugos reikalavimų atitiktį patvirtinanti pažyma panaikinami, kai:
+2. Išduotas tiekėjo patikimumo pažymėjimas panaikinamas, kai:
 
-1) tiekėjas ar jo darbuotojas šiurkščiai pažeidė nustatytus įslaptintos informacijos apsaugos reikalavimus ir tai lėmė tiekėjui patikėtos įslaptintos informacijos neteisėtą atskleidimą ar praradimą arba sukėlė įslaptintos informacijos praradimo ar neteisėto atskleidimo grėsmę;
+1) tiekėjas ar jo darbuotojas pažeidė nustatytus įslaptintos informacijos apsaugos reikalavimus ir tai lėmė tiekėjui patikėtos įslaptintos informacijos neteisėtą atskleidimą ar praradimą arba sukėlė įslaptintos informacijos praradimo ar neteisėto atskleidimo grėsmę;
 
-2) paaiškėja bent viena šio įstatymo 37 straipsnio 1 ar 3 dalyje nurodyta aplinkybė.
+2) paaiškėja bent viena šio įstatymo 37 straipsnio 1 dalyje nurodyta aplinkybė.
 
-3. Valstybės saugumo departamentas ne vėliau kaip per 5 darbo dienas nuo informacijos apie šio straipsnio 1 ir 2 dalyse numatytas aplinkybes gavimo ar paaiškėjimo dienos priima sprendimą sustabdyti tiekėjo patikimumo pažymėjimo ir tiekėjo darbuotojams išduotų leidimų dirbti ar susipažinti su įslaptinta informacija ar suteiktų teisių dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, galiojimą arba panaikinti tiekėjo patikimumo pažymėjimą ar įslaptintos informacijos, žymimos slaptumo žyma „Riboto naudojimo“, apsaugos reikalavimų atitiktį patvirtinančią pažymą ir apie tai informuoja tiekėją, įslaptintų sandorių saugumą užtikrinančią instituciją ir paslapčių subjektus, turinčius su tiekėju sudarytų ir nebaigtų vykdyti įslaptintų sandorių.
+3. Valstybės saugumo departamentas ne vėliau kaip per 5 darbo dienas nuo informacijos apie šio straipsnio 1 ir 2 dalyse numatytas aplinkybes gavimo ar paaiškėjimo dienos priima sprendimą sustabdyti tiekėjo patikimumo pažymėjimo ir šio įstatymo 35 straipsnio 1 dalies 3 punkte nurodytiems asmenims išduotų leidimų dirbti ar susipažinti su įslaptinta informacija galiojimą arba panaikinti tiekėjo patikimumo pažymėjimą ir apie tai informuoja tiekėją, įslaptintų sandorių saugumą užtikrinančią instituciją ir paslapčių subjektus, turinčius su tiekėju sudarytų ir nebaigtų vykdyti įslaptintų sandorių.
 
-4. Įslaptintą sandorį sudaręs paslapčių subjektas ne vėliau kaip per 15 darbo dienų nuo informacijos apie tiekėjo patikimumo pažymėjimo galiojimo sustabdymą gavimo dienos sustabdo sudaryto įslaptinto sandorio vykdymą, o gavęs informaciją apie tiekėjo patikimumo pažymėjimo ar įslaptintos informacijos, žymimos slaptumo žyma „Riboto naudojimo“, apsaugos reikalavimų atitiktį patvirtinančios pažymos panaikinimą, per šioje dalyje numatytą terminą nutraukia sudarytą įslaptintą sandorį.
+4. Įslaptintą sandorį sudaręs paslapčių subjektas ne vėliau kaip per 15 darbo dienų nuo informacijos apie tiekėjo patikimumo pažymėjimo galiojimo sustabdymą gavimo dienos sustabdo sudaryto įslaptinto sandorio vykdymą, o gavęs informaciją apie tiekėjo patikimumo pažymėjimo panaikinimą, per šioje dalyje numatytą terminą nutraukia sudarytą įslaptintą sandorį arba kreipiasi į Paslapčių apsaugos koordinavimo komisiją dėl leidimo baigti vykdyti sandorį.
 
-5. Sustabdžius tiekėjo patikimumo pažymėjimo galiojimą, panaikinus tiekėjo patikimumo pažymėjimą ar įslaptintos informacijos, žymimos slaptumo žyma „Riboto naudojimo“, apsaugos reikalavimų atitiktį patvirtinančią pažymą arba pasibaigus tiekėjo patikimumo pažymėjimo ar įslaptintos informacijos, žymimos slaptumo žyma „Riboto naudojimo“, apsaugos reikalavimų atitiktį patvirtinančios pažymos galiojimo terminui, sudaryto įslaptinto sandorio vykdymas gali būti nestabdomas arba sudarytas įslaptintas sandoris gali būti nenutraukiamas (išskyrus atvejus, kai nustatomos šio įstatymo 37 straipsnio 1 dalies 6, 7, 8, 9 punktuose nurodytos aplinkybės), jeigu įslaptintas sandoris yra vykdomas ir žala dėl įslaptinto sandorio sustabdymo ar nutraukimo būtų neproporcingai didesnė negu galima grėsmė įslaptintai informacijai. Sprendimą leisti baigti vykdyti įslaptintą sandorį, susijusį su įslaptinta informacija, žymima slaptumo žymomis „Visiškai slaptai“, „Slaptai“, „Konfidencialiai“, paslapčių subjekto teikimu priima Paslapčių apsaugos koordinavimo komisija, o įslaptintą sandorį, susijusį su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, – įslaptintų sandorių saugumą užtikrinanti institucija.
+5. Sustabdžius tiekėjo patikimumo pažymėjimo galiojimą, panaikinus tiekėjo patikimumo pažymėjimą arba pasibaigus tiekėjo patikimumo pažymėjimo galiojimo terminui, sudaryto įslaptinto sandorio vykdymas gali būti nestabdomas arba sudarytas įslaptintas sandoris gali būti nenutraukiamas (išskyrus atvejus, kai nustatoma šio įstatymo 37 straipsnio 1 dalies 6, 7, 8 ir 9 punktuose nurodytų aplinkybių), jeigu įslaptintas sandoris yra vykdomas ir žala dėl įslaptinto sandorio sustabdymo ar nutraukimo būtų neproporcingai didesnė negu galima grėsmė įslaptintai informacijai. Sprendimą leisti baigti vykdyti įslaptintą sandorį, susijusį su įslaptinta informacija, žymima slaptumo žymomis „Visiškai slaptai“, „Slaptai“ ir „Konfidencialiai“, priima ir apie tai paslapčių subjektą informuoja Paslapčių apsaugos koordinavimo komisija ne vėliau kaip per 15 darbo dienų nuo paslapčių subjekto kreipimosi dėl leidimo baigti vykdyti sandorį gavimo dienos. Šio straipsnio 4 dalyje numatytas terminas nutraukti sudarytą įslaptintą sandorį sustabdomas iki Paslapčių apsaugos koordinavimo komisijos sprendimo gavimo paslapčių subjekte dienos.
 
-6. Jeigu šio straipsnio 1 dalyje nurodytais atvejais pradėtas ikiteisminis tyrimas yra nutraukiamas, įsiteisėja teismo nuosprendis, kuriuo asmuo yra išteisinamas dėl šio įstatymo 37 straipsnio 1 dalies 4 ir 5 punktuose nurodytų nusikalstamų veikų padarymo, ar baudžiamoji byla yra nutraukiama, Valstybės saugumo departamentas ne vėliau kaip per 5 darbo dienas nuo šios informacijos gavimo ar paaiškėjimo dienos priima sprendimą atnaujinti tiekėjui išduoto tiekėjo patikimumo pažymėjimo ir tiekėjo darbuotojams išduotų leidimų dirbti ar susipažinti su įslaptinta informacija ar suteiktų teisių dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, galiojimą ir apie tai informuoja tiekėją, įslaptintų sandorių saugumą užtikrinančią instituciją ir paslapčių subjektus, turinčius su tiekėju sudarytų įslaptintų sandorių, kurių vykdymas yra sustabdytas.
+6. Jeigu šio straipsnio 1 dalyje nurodytais atvejais pradėtas ikiteisminis tyrimas nutraukiamas, įsiteisėja teismo nuosprendis, kuriuo asmuo išteisinamas dėl šio įstatymo 37 straipsnio 1 dalies 4 ir 5 punktuose nurodytų nusikalstamų veikų padarymo, ar baudžiamoji byla nutraukiama, Valstybės saugumo departamentas ne vėliau kaip per 5 darbo dienas nuo šios informacijos gavimo ar paaiškėjimo dienos priima sprendimą atnaujinti tiekėjui išduoto tiekėjo patikimumo pažymėjimo ir šio įstatymo 35 straipsnio 1 dalies 3 punkte nurodytiems asmenims išduotų leidimų dirbti ar susipažinti su įslaptinta informacija galiojimą ir apie tai informuoja tiekėją, įslaptintų sandorių saugumą užtikrinančią instituciją ir paslapčių subjektus, turinčius su tiekėju sudarytų įslaptintų sandorių, kurių vykdymas yra sustabdytas.
 
-7. Valstybės saugumo departamento sprendimai sustabdyti tiekėjui išduoto tiekėjo patikimumo pažymėjimo galiojimą, panaikinti išduotą tiekėjo patikimumo pažymėjimą ar įslaptintos informacijos, žymimos slaptumo žyma „Riboto naudojimo“, apsaugos reikalavimų atitiktį patvirtinančią pažymą gali būti skundžiami Lietuvos Respublikos administracinių bylų teisenos įstatymo nustatyta tvarka.
+7. Valstybės saugumo departamento sprendimai sustabdyti tiekėjui išduoto tiekėjo patikimumo pažymėjimo galiojimą, panaikinti išduotą tiekėjo patikimumo pažymėjimą gali būti skundžiami Lietuvos Respublikos administracinių bylų teisenos įstatymo nustatyta tvarka.
 
 Straipsnio pakeitimai:
 [Nr. XIV-282](../../pakeitimai/2021/XIV-282.md), 2021-04-29, paskelbta TAR 2021-05-04, i. k. 2021-09684
+[Nr. XV-703](../../pakeitimai/2025/XV-703.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23002
+
+381 straipsnis. Tiekėjo atitikties įslaptintos informacijos, žymimos slaptumo žyma „Riboto naudojimo“, apsaugos reikalavimams vertinimas, įslaptintų sandorių, kuriuos vykdant dirbama ar susipažįstama su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, nutraukimas
+
+1. Vertinant tiekėjo atitiktį įslaptintos informacijos, žymimos slaptumo žyma „Riboto naudojimo“, apsaugos reikalavimams, tikrinama:
+
+1) kaip įgyvendinami šio įstatymo 31 ir 42 straipsniuose nustatyti įslaptintos informacijos apsaugos reikalavimai;
+
+2) ar šio įstatymo 35 straipsnio 1 dalies 3 punkte nurodyti asmenys neatitinka šio įstatymo 16 straipsnio 2 dalyje nustatytų sąlygų.
+
+2. Įslaptintų sandorių saugumą užtikrinanti institucija, atlikdama tiekėjo atitikties įslaptintos informacijos, žymimos slaptumo žyma „Riboto naudojimo“, apsaugos reikalavimams vertinimą, turi teisę neatlygintinai gauti visą informaciją, susijusią su tiekėjo, šio įstatymo 35 straipsnio 1 dalies 3 punkte nurodytų asmenų patikimumo vertinimu, iš valstybės informacinių išteklių, valstybės, savivaldybės institucijų, kitų įmonių, įstaigų, organizacijų, juridinių ir fizinių asmenų.
+
+3. Tiekėjai, kreipdamiesi į įslaptintų sandorių saugumą užtikrinančią instituciją dėl atitikties įslaptintos informacijos, žymimos slaptumo žyma „Riboto naudojimo“, apsaugos reikalavimams vertinimo, privalo pateikti:
+
+1) šio įstatymo 35 straipsnio 1 dalies 4 ir (ar) 5 punktuose nurodytą informaciją (kai vykdant įslaptintą sandorį bus dirbama ar susipažįstama su įslaptinta informacija tiekėjo patalpose ir (ar) tiekėjo ĮIRIS);
+
+2) šio įstatymo 35 straipsnio 1 dalies 3 punkte nurodytų asmenų prašymus suteikti teisę dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, ir kitą informaciją, reikalingą tikrinimui dėl teisės dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, suteikimo atlikti.
+
+4. Teisė dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, nesuteikiama šio įstatymo 35 straipsnio 1 dalies 3 punkte nurodytiems asmenims:
+
+1) jeigu jie yra tiekėjo, kuris registruotas ne Lietuvos Respublikoje, darbuotojai;
+
+2) jeigu atliekant tikrinimą nustatoma, kad jie atitinka bent vieną iš šio įstatymo 16 straipsnio 2 dalyje nustatytų sąlygų.
+
+5. Įslaptintų sandorių saugumą užtikrinančios institucijos sprendimą dėl teisės dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, suteikimo šio įstatymo 35 straipsnio 1 dalies 3 punkte nurodytiems asmenims priima ne vėliau kaip per 30 darbo dienų nuo asmens prašymo suteikti teisę dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, gavimo dienos. Jeigu iš institucijų ar specialistų tikrinimui atlikti reikalingos informacijos ar išvadų negaunama, šis terminas įslaptintų sandorių saugumą užtikrinančios institucijos vadovo ar jo įgalioto asmens sprendimu pratęsiamas, bet ne ilgiau kaip 10 darbo dienų.
+
+6. Šio įstatymo 35 straipsnio 1 dalies 3 punkte nurodytiems asmenims teisė dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, suteikiama 5 metams.
+
+7. Įslaptintos informacijos, žymimos slaptumo žyma „Riboto naudojimo“, apsaugos reikalavimus atitinkančiu laikomas tiekėjas, kuris turi šio įstatymo 36 straipsnio 4 ir (ar) 5 dalyse nurodytus leidimus (kai vykdant įslaptintą sandorį bus dirbama ar susipažįstama su įslaptinta informacija tiekėjo patalpose ir (ar) tiekėjo ĮIRIS) ir kurio šio įstatymo 35 straipsnio 1 dalies 3 punkte nurodytiems asmenims suteikta teisė dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“.
+
+8. Šio įstatymo 35 straipsnio 1 dalies 3 punkte nurodytiems asmenims suteikta teisė dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, panaikinama, kai:
+
+1) asmuo pažeidė nustatytus įslaptintos informacijos apsaugos reikalavimus ir tai lėmė tiekėjui patikėtos įslaptintos informacijos neteisėtą atskleidimą ar praradimą arba sukėlė įslaptintos informacijos praradimo ar neteisėto atskleidimo grėsmę;
+
+2) paaiškėja, kad asmuo atitinka bent vieną šio įstatymo 16 straipsnio 2 dalyje nustatytų sąlygų.
+
+9. Įslaptintų sandorių saugumą užtikrinanti institucija ne vėliau kaip per 5 darbo dienas nuo informacijos apie šio straipsnio 8 dalyje numatytas aplinkybes gavimo ar paaiškėjimo dienos priima sprendimą panaikinti šio įstatymo 35 straipsnio 1 dalies 3 punkte nurodytiems asmenims suteiktą teisę dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, ir apie tai informuoja tiekėją ir paslapčių subjektus, turinčius su tiekėju sudarytų ir nebaigtų vykdyti įslaptintų sandorių.
+
+10. Įslaptintas sandoris, kurį vykdant dirbama ar susipažįstama su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, nutraukiamas, kai:
+
+1) bent vienam šio įstatymo 35 straipsnio 1 dalies 3 punkte nurodytų asmenų panaikinta teisė dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, neteko galios arba pasibaigė šios teisės galiojimo terminas ir to asmens negalima pakeisti kitu asmeniu;
+
+2) paaiškėja, kad, vykdydamas sandorį, tiekėjas nesilaiko šio įstatymo 36 straipsnio 4 ir (ar) 5 dalių nuostatų ir dirba su įslaptinta informacija ar tokią informaciją saugo patalpose, kuriose dirbti su įslaptinta informacija ar tokią informaciją saugoti leidimas neišduotas, ir (arba) apdoroja ar saugo įslaptintą informaciją ar tokią informaciją perduoda ĮIRIS, kurias naudoti nėra išduotas leidimas;
+
+3) tiekėjas ar jo darbuotojas pažeidė nustatytus įslaptintos informacijos apsaugos reikalavimus ir tai lėmė tiekėjui patikėtos įslaptintos informacijos neteisėtą atskleidimą ar praradimą arba sukėlė įslaptintos informacijos praradimo ar neteisėto atskleidimo grėsmę.
+
+11. Įslaptintą sandorį sudaręs paslapčių subjektas ne vėliau kaip per 15 darbo dienų nuo šio straipsnio 10 dalyje numatytų aplinkybių paaiškėjimo dienos arba nutraukia sudarytą įslaptintą sandorį, kurį vykdant dirbama ar susipažįstama su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, ir ne vėliau kaip per 15 darbo dienų nuo sandorio nutraukimo dienos informuoja apie tai įslaptintų sandorių saugumą užtikrinančią instituciją, arba kreipiasi į Paslapčių apsaugos koordinavimo komisiją dėl leidimo baigti vykdyti įslaptintą sandorį.
+
+12. Atsiradus šio straipsnio 10 dalyje numatytoms aplinkybėms, sudarytas įslaptintas sandoris gali būti nenutraukiamas, jeigu įslaptintas sandoris yra vykdomas ir žala dėl įslaptinto sandorio nutraukimo būtų neproporcingai didesnė negu galima grėsmė įslaptintai informacijai. Sprendimą leisti baigti vykdyti įslaptintą sandorį priima ir apie tai paslapčių subjektą informuoja Paslapčių apsaugos koordinavimo komisija ne vėliau kaip per 15 darbo dienų nuo paslapčių subjekto kreipimosi dėl leidimo baigti vykdyti sandorį gavimo dienos. Šio straipsnio 11 dalyje numatytas terminas nutraukti sudarytą įslaptintą sandorį sustabdomas iki Paslapčių apsaugos koordinavimo komisijos sprendimo gavimo paslapčių subjekte dienos.
+
+13. Šio straipsnio 10 dalyje nustatytais atvejais nutraukus įslaptintą sandorį, kurį vykdant dirbama ar susipažįstama su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, šio įstatymo 35 straipsnio 1 dalies 3 punkte nurodytiems asmenims suteikta teisė dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, netenka galios.
+
+14. Įslaptintų sandorių saugumą užtikrinančios institucijos sprendimai nesuteikti šio įstatymo 35 straipsnio 1 dalies 3 punkte nurodytiems asmenims teisės dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, arba panaikinti tokią jiems suteiktą teisę, gali būti skundžiami Lietuvos Respublikos administracinių bylų teisenos įstatymo nustatyta tvarka.
+
+Papildyta straipsniu:
+[Nr. XV-703](../../pakeitimai/2025/XV-703.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23002
 
 39 straipsnis. Įslaptintų sandorių sudarymas su fiziniu asmeniu
 
-1. Įslaptintus sandorius sudaryti ir vykdyti gali fizinis asmuo, kuriam yra išduotas tiekėjo leidimas dirbti ar susipažinti su įslaptinta informacija. Tiekėjo leidimas dirbti ar susipažinti su įslaptinta informacija išduodamas, jeigu asmuo atitinka šiame įstatyme nustatytas sąlygas leidimui dirbti ar susipažinti su įslaptinta informacija išduoti ar teisei dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, suteikti.
+1. Įslaptintus sandorius sudaryti ir vykdyti gali fizinis asmuo, kuriam yra išduotas tiekėjo leidimas dirbti ar susipažinti su įslaptinta informacija arba suteikta teisė dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“. Tiekėjo leidimas dirbti ar susipažinti su įslaptinta informacija išduodamas, jeigu asmuo atitinka šio įstatymo 17 straipsnio 1 dalyje nustatytas leidimo dirbti ar susipažinti su įslaptinta informacija išdavimo sąlygas, teisė dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, suteikiama, jeigu asmuo neatitinka šio įstatymo 16 straipsnio 2 dalyje nustatytų sąlygų.
 
-2. Jeigu įslaptintas sandoris bus vykdomas fiziniam asmeniui priklausančiose patalpose ir (ar) įslaptintai informacijai apdoroti ar perduoti bus naudojamos fiziniam asmeniui priklausančios ĮIRIS, taikomi šio įstatymo 36 straipsnio 4 ir 5 dalių reikalavimai.
+2. Jeigu įslaptintas sandoris bus vykdomas fiziniam asmeniui priklausančiose patalpose ir (ar) įslaptintai informacijai apdoroti ar perduoti bus naudojamos fiziniam asmeniui priklausančios ĮIRIS, taikomos šio įstatymo 36 straipsnio 4 ir 5 dalių nuostatos.
 
-3. Tiekėjo leidimą dirbti ar susipažinti su įslaptinta informacija išduoda Valstybės saugumo departamentas.
+3. Tiekėjo leidimą dirbti ar susipažinti su įslaptinta informacija išduoda arba teisę dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, suteikia Valstybės saugumo departamentas.
 
 4. Tiekėjo leidimas dirbti ar susipažinti su įslaptinta informacija išduodamas terminuotam laikotarpiui:
 
-1) 3 metams – leidimas, suteikiantis teisę sudaryti įslaptintus sandorius, kurių metu bus susipažįstama su įslaptinta informacija, žymima slaptumo žyma „Visiškai slaptai“, ar tokia informacija bus sukuriama;
+1) 3 metams – leidimas, suteikiantis teisę sudaryti įslaptintus sandorius, kuriuos vykdant susipažįstama su įslaptinta informacija, žymima slaptumo žyma „Visiškai slaptai“, ar tokia informacija sukuriama;
 
-2) 5 metams – leidimas, suteikiantis teisę sudaryti įslaptintus sandorius, kurių metu bus susipažįstama su įslaptinta informacija, žymima slaptumo žymomis „Slaptai“, „Konfidencialiai“, „Riboto naudojimo“, ar tokia informacija bus sukuriama.
+2) 5 metams – leidimas, suteikiantis teisę sudaryti įslaptintus sandorius, kuriuos vykdant susipažįstama su įslaptinta informacija, žymima slaptumo žymomis „Slaptai“ ir „Konfidencialiai“, ar tokia informacija sukuriama.
 
-5. Fiziniam asmeniui, sudariusiam įslaptintą sandorį, yra taikomi šio įstatymo 33 straipsnio 9 dalies 1, 5–8 punktų reikalavimai.
+5. Teisė dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, suteikiama 5 metams.
 
-6. Šio įstatymo nustatyta tvarka panaikinus tiekėjo leidimą dirbti ar susipažinti su įslaptinta informacija, su tokiu tiekėju sudaryti įslaptinti sandoriai nutraukiami.
+6. Fiziniam asmeniui, sudariusiam įslaptintą sandorį, yra taikomi šio įstatymo 33 straipsnio 9 dalies 1, 5–9 punktų reikalavimai.
 
-7. Valstybės saugumo departamento sprendimas panaikinti tiekėjo leidimą dirbti ar susipažinti su įslaptinta informacija gali būti skundžiamas Lietuvos Respublikos administracinių bylų teisenos įstatymo nustatyta tvarka.
+7. Tiekėjo leidimas dirbti ar susipažinti su įslaptinta informacija panaikinamas, kai nustatoma šio įstatymo 38 straipsnio 2 dalies 1 punkte nurodytų aplinkybių arba paaiškėja, kad tiekėjas neatitinka šio įstatymo 17 straipsnio 1 dalyje nustatytų leidimo dirbti ar susipažinti su įslaptinta informacija išdavimo sąlygų.
+
+8. Tiekėjui suteikta teisė dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, panaikinama, kai nustatoma šio įstatymo 381 straipsnio 8 dalies 1 punkte nurodytų aplinkybių arba paaiškėja, kad asmuo atitinka bent vieną šio įstatymo 16 straipsnio 2 dalyje nustatytų sąlygų.
+
+9. Šio įstatymo nustatyta tvarka panaikinus tiekėjo leidimą dirbti ar susipažinti su įslaptinta informacija, tiekėjui suteiktą teisę dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, įslaptintą sandorį sudaręs paslapčių subjektas ne vėliau kaip per 15 darbo dienų arba nutraukia sudarytą įslaptintą sandorį ir ne vėliau kaip per 15 darbo dienų nuo sandorio nutraukimo dienos informuoja apie tai įslaptintų sandorių saugumą užtikrinančią instituciją, arba kreipiasi į Paslapčių apsaugos koordinavimo komisiją dėl leidimo baigti vykdyti įslaptintą sandorį.
+
+10. Atsiradus šio straipsnio 9 dalyje numatytų aplinkybių sudarytas įslaptintas sandoris gali būti nenutraukiamas, jeigu įslaptintas sandoris yra vykdomas ir žala dėl įslaptinto sandorio nutraukimo būtų neproporcingai didesnė negu galima grėsmė įslaptintai informacijai. Sprendimą leisti baigti vykdyti įslaptintą sandorį priima ir apie tai paslapčių subjektą informuoja Paslapčių apsaugos koordinavimo komisija ne vėliau kaip per 15 darbo dienų nuo paslapčių subjekto kreipimosi dėl leidimo baigti vykdyti sandorį gavimo dienos. Šio straipsnio 9 dalyje numatytas terminas nutraukti sudarytą įslaptintą sandorį sustabdomas iki Paslapčių apsaugos koordinavimo komisijos sprendimo gavimo paslapčių subjekte dienos.
+
+11. Valstybės saugumo departamento sprendimas panaikinti tiekėjo leidimą dirbti ar susipažinti su įslaptinta informacija ar panaikinti teisę dirbti ar susipažinti su įslaptinta informacija, žymima slaptumo žyma „Riboto naudojimo“, gali būti skundžiamas Lietuvos Respublikos administracinių bylų teisenos įstatymo nustatyta tvarka.
+
+Straipsnio pakeitimai:
+[Nr. XV-703](../../pakeitimai/2025/XV-703.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23002
 
 AŠTUNTASIS SKIRSNIS
 ĮSLAPTINTOS INFORMACIJOS RYŠIŲ IR INFORMACINIŲ SISTEMŲ APSAUGA
@@ -1380,7 +1490,9 @@ Straipsnio dalies pakeitimai:
 
 2) įslaptinta informacija, žymima slaptumo žyma „Konfidencialiai“, – kartą per 3 metus.
 
-4. Įslaptintos informacijos, pažymėtos slaptumo žyma „Riboto naudojimo“, inventorizacijos periodiškumą nustato paslapčių subjekto vadovas ar jo įgaliotas asmuo.
+4. Įslaptintos informacijos, žymimos slaptumo žymomis „Visiškai slaptai“, „Slaptai“ ir „Konfidencialiai“, bylos įrašomos į užbaigtų įslaptintų bylų apskaitos žurnalą ir inventorizuojamos Vyriausybės nustatyta įslaptintos informacijos administravimo ir išslaptinimo tvarka ir terminais.
+Straipsnio dalies pakeitimai:
+[Nr. XV-703](../../pakeitimai/2025/XV-703.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23002
 
 5. Laikoma, kad įslaptinta informacija nėra prarasta, sugadinta, neteisėtai sunaikinta, jeigu:
 
@@ -1436,7 +1548,9 @@ Straipsnio dalies pakeitimai:
 
 2. Asmenys, atliekantys tyrimą, turi šio įstatymo 47 straipsnio 7 dalyje numatytas teises.
 
-3. Jeigu tyrimo metu nustatoma nusikalstamos veikos, administracinio teisės pažeidimo arba tarnybinio nusižengimo (drausmės pažeidimo) požymių, tyrimo išvados pateikiamos atitinkamoms valstybės institucijoms, įgaliotoms atlikti ikiteisminį tyrimą, administracinio teisės pažeidimo tyrimą arba tarnybinio nusižengimo (drausmės pažeidimo) tyrimą. Jeigu tyrimo metu pasitvirtina, kad įslaptinta informacija yra prarasta ar neteisėtai atskleista, apie tai pranešama Valstybės saugumo departamentui.
+3. Jeigu tyrimo metu nustatoma nusikalstamos veikos, administracinio nusižengimo arba tarnybinio nusižengimo (drausmės pažeidimo) požymių, tyrimo išvados pateikiamos atitinkamoms valstybės institucijoms, įgaliotoms atlikti ikiteisminį tyrimą, administracinio nusižengimo tyrimą arba tarnybinio nusižengimo (drausmės pažeidimo) tyrimą. Jeigu tyrimo metu pasitvirtina, kad įslaptinta informacija yra prarasta ar neteisėtai atskleista, apie tai pranešama Valstybės saugumo departamentui.
+Straipsnio dalies pakeitimai:
+[Nr. XV-703](../../pakeitimai/2025/XV-703.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23002
 
 4. Paaiškėjus įslaptintos informacijos apsaugos reikalavimų pažeidimams, kurie gali lemti ar lėmė įslaptintos informacijos praradimą ar neteisėtą atskleidimą, paslapčių subjekto vadovas privalo imtis visų reikiamų priemonių, siekdamas užkirsti kelią neigiamų pasekmių atsiradimui, sumažinti galimas grėsmes ar padarytą žalą.
 
@@ -1639,3 +1753,8 @@ Lietuvos Respublikos valstybės ir tarnybos paslapčių įstatymo Nr. VIII-1443 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-3006](../../pakeitimai/2024/XIV-2911.md), 2024-10-03, paskelbta TAR 2024-10-10, i. k. 2024-17770
 Lietuvos Respublikos valstybės ir tarnybos paslapčių įstatymo Nr. VIII-1443 2, 6, 7, 12, 16, 17, 18, 20, 21, 22, 35, 36, 43 straipsnių pakeitimo ir Įstatymo papildymo 21-1 straipsniu įstatymas
+
+14.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-703](../../pakeitimai/2025/XV-703.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23002
+Lietuvos Respublikos valstybės ir tarnybos paslapčių įstatymo Nr. VIII-1443 pakeitimo įstatymas
