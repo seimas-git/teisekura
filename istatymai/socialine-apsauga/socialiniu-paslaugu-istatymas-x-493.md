@@ -1029,7 +1029,9 @@ Straipsnio punkto pakeitimai:
 
 17) transporto išlaidų kompensacija (jeigu teikiamos transporto organizavimo paslaugos ar institucinė socialinė globa);
 
-18) išmoka besimokančio ar studijuojančio asmens vaiko priežiūrai, išmoka gimus vienu metu daugiau kaip vienam vaikui, išmoka privalomosios pradinės karo tarnybos kario vaikui, išmoka įvaikinus vaiką, mokamos pagal Išmokų vaikams įstatymą;
+18) išmoka vaiko priežiūrai, išmoka gimus vienu metu daugiau kaip vienam vaikui, išmoka privalomosios pradinės karo tarnybos kario vaikui, išmoka įvaikinus vaiką, mokamos pagal Išmokų vaikams įstatymą;
+Straipsnio punkto pakeitimai:
+[Nr. XV-644](../../pakeitimai/2025/XV-521.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21474
 
 19) socialinės pašalpos, mokamos pagal Lietuvos Respublikos piniginės socialinės paramos nepasiturintiems gyventojams įstatymą.
 
