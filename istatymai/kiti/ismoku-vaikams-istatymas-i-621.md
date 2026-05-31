@@ -99,7 +99,9 @@ Nustatomos šios išmokų rūšys:
 
 4) išmoka privalomosios pradinės karo tarnybos kario vaikui;
 
-5) išmoka besimokančio ar studijuojančio asmens vaiko priežiūrai;
+5) išmoka vaiko priežiūrai;
+Straipsnio punkto pakeitimai:
+[Nr. XV-642](../../pakeitimai/2025/XV-642.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21497
 
 6) vaiko priežiūros kompensacinė išmoka;
 TAR pastaba: jeigu vaiko tėvai (įtėviai) ar globėjai ir fizinis asmuo, vykdantis vaikų dienos priežiūrą Lietuvos Respublikoje pagal individualios veiklos vykdymo pažymą ar darbo sutartį, vaiko priežiūros sutartį pasirašė ir vaikas buvo prižiūrimas pagal šią sutartį iki įstatymo Nr. XIV-2448 įsigaliojimo dienos (2025-01-01), įstatymo 3 straipsnio 6 punkte nurodyta vaiko priežiūros kompensacinė išmoka skiriama ir mokama nuo įstatymo  Nr. XIV-2448 įsigaliojimo dienos (2025-01-01), jeigu vaikas, vaiko tėvai (įtėviai) ar globėjai ir vaiko priežiūros veiklą vykdantis fizinis asmuo atitinka Išmokų vaikams įstatymo 91 straipsnyje nustatytus reikalavimus.
@@ -147,18 +149,25 @@ Straipsnio dalies pakeitimai:
 [Nr. XV-642](../../pakeitimai/2025/XV-642.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21497
 
 II SKYRIUS
-VIENKARTINĖ IŠMOKA VAIKUI, IŠMOKA VAIKUI, IŠMOKA GIMUS VIENU METU DAUGIAU KAIP VIENAM VAIKUI, IŠMOKA PRIVALOMOSIOS PRADINĖS KARO TARNYBOS KARIO VAIKUI, IŠMOKA BESIMOKANČIO AR STUDIJUOJANČIO ASMENS VAIKO PRIEŽIŪRAI, VAIKO PRIEŽIŪROS KOMPENSACINĖ IŠMOKA IR VIENKARTINĖ IŠMOKA NĖŠČIAI MOTERIAI
+VIENKARTINĖ IŠMOKA VAIKUI, IŠMOKA VAIKUI, IŠMOKA GIMUS VIENU METU DAUGIAU KAIP VIENAM VAIKUI, IŠMOKA PRIVALOMOSIOS PRADINĖS KARO TARNYBOS KARIO VAIKUI, IŠMOKA VAIKO PRIEŽIŪRAI, VAIKO PRIEŽIŪROS KOMPENSACINĖ IŠMOKA IR VIENKARTINĖ IŠMOKA NĖŠČIAI MOTERIAI
 
 Pakeistas skyriaus pavadinimas:
 [Nr. XIV-2448](../../pakeitimai/2023/XIV-2448.md), 2023-12-21, paskelbta TAR 2023-12-29, i. k. 2023-25941
+[Nr. XV-642](../../pakeitimai/2025/XV-642.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21497
 
 5 straipsnis. Vienkartinė išmoka vaikui
 
-1. Kiekvienam gimusiam vaikui skiriama 11 bazinių socialinių išmokų dydžio vienkartinė išmoka vaikui.
+1. Kiekvienam gimusiam vaikui skiriama 14 bazinių socialinių išmokų dydžio vienkartinė išmoka vaikui.
+Straipsnio dalies pakeitimai:
+[Nr. XV-645](../../pakeitimai/2025/XV-645.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21475
 
-2. Įvaikintam vaikui, neatsižvelgiant į tai, ar jam gimus vienkartinė išmoka vaikui jau buvo išmokėta, skiriama 11 bazinių socialinių išmokų dydžio vienkartinė išmoka vaikui.
+2. Įvaikintam vaikui, neatsižvelgiant į tai, ar jam gimus vienkartinė išmoka vaikui jau buvo išmokėta, skiriama 14 bazinių socialinių išmokų dydžio vienkartinė išmoka vaikui.
+Straipsnio dalies pakeitimai:
+[Nr. XV-645](../../pakeitimai/2025/XV-645.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21475
 
-3. Vaikui, kuriam globa nustatyta šeimoje ar šeimynoje, iki jam sukaks pusantrų metų, skiriama 11 bazinių socialinių išmokų dydžio vienkartinė išmoka vaikui, jeigu ši išmoka nebuvo išmokėta vaikui gimus ar pirmą kartą nustačius globą.
+3. Vaikui, kuriam globa nustatyta šeimoje ar šeimynoje, iki jam sukaks pusantrų metų, skiriama 14 bazinių socialinių išmokų dydžio vienkartinė išmoka vaikui, jeigu ši išmoka nebuvo išmokėta vaikui gimus ar pirmą kartą nustačius globą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-645](../../pakeitimai/2025/XV-645.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21475
 
 4. Vienkartinė išmoka vaikui skiriama, jeigu nors vienas iš vaiko tėvų (įtėvių) ar globėjas, kai vaiko globa nustatyta šeimoje, ir vaikas atitinka šio įstatymo 1 straipsnio 2 dalies 1, 2, 7, 9 ar 10 punkto nuostatas, kai vaiko globa nustatyta šeimynoje, – jeigu vaikas atitinka šio įstatymo 1 straipsnio 2 dalies 1, 2, 7, 9 ar 10 punkto nuostatas. Ši išmoka mokama vienam iš vaiką auginančių tėvų (ar turimam vieninteliam iš tėvų) (įtėvių) ar globėjui.
 Straipsnio dalies pakeitimai:
@@ -235,41 +244,40 @@ Straipsnio dalies pakeitimai:
 
 2) globojamam vaikui.
 
-9 straipsnis. Išmoka besimokančio ar studijuojančio asmens vaiko priežiūrai
+9 straipsnis. Išmoka vaiko priežiūrai
 
-1. Auginančiam vaiką vienam iš vaiko tėvų (ar turimam vieninteliam iš tėvų) (įtėvių) ar vaiko globėjui, kai vaikas gimė, buvo įvaikintas ar vaikui nustatyta globa iki asmens mokymosi ar studijų pradžios, mokymosi ar studijų laikotarpiu ar per 12 mėnesių po mokymosi ar studijų baigimo dienos, jeigu jis mokosi (mokėsi) pagal bendrojo ugdymo programą, pagal formaliojo profesinio mokymo programą (įskaitant asmenis, kurių mokymą pagal bendrojo ugdymo programą kartu su profesinio mokymo programa vykdo profesinio mokymo teikėjai) ar studijuoja (studijavo) aukštojoje mokykloje pagal nuolatinės studijų formos programą arba doktorantūroje ar rezidentūroje (įskaitant asmenis akademinių atostogų, suteiktų dėl ligos arba nėštumo ir gimdymo ar atostogų vaikui prižiūrėti, arba atlikti privalomąją pradinę karo tarnybą, laikotarpiu) ir jeigu pagal Lietuvos Respublikos ligos ir motinystės socialinio draudimo įstatymą jis neturi (neturėjo) teisės gauti vaiko priežiūros išmokos, skiriama 6 bazinių socialinių išmokų dydžio išmoka per mėnesį. Tais atvejais, kai vaikas gimė, buvo įvaikintas ar vaikui nustatyta globa iki asmens mokymosi ar studijų pradžios, išmoka besimokančio ar studijuojančio asmens vaiko priežiūrai mokama nuo asmens mokymosi ar studijų pradžios, iki vaikui sukaks 2 metai, o kai vaikas gimė, buvo įvaikintas ar vaikui nustatyta globa asmens mokymosi ar studijų laikotarpiu ar per 12 mėnesių po mokymosi ar studijų baigimo dienos, nuo vaiko gimimo dienos, iki vaikui sukaks 2 metai.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-2490](../../pakeitimai/2019/XIII-2091--2020-01-01.md), 2019-10-17, paskelbta TAR 2019-10-29, i. k. 2019-17222
-[Nr. XIV-83](../../pakeitimai/2020/XIV-83.md), 2020-12-15, paskelbta TAR 2020-12-23, i. k. 2020-28364
-[Nr. XIV-720](../../pakeitimai/2022/XIV-720.md), 2021-12-07, paskelbta TAR 2021-12-15, i. k. 2021-25838
-[Nr. XV-642](../../pakeitimai/2025/XV-642.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21497
+1. Auginančiam vaiką vienam iš vaiko tėvų (ar turimam vieninteliam iš tėvų) (įtėvių) ar vaiko globėjui, pagal Lietuvos Respublikos ligos ir motinystės socialinio draudimo įstatymą neturinčiam teisės gauti vaiko priežiūros išmokos, skiriama 6 bazinių socialinių išmokų dydžio išmoka vaiko priežiūrai per mėnesį ir mokama nuo vaiko gimimo dienos, iki vaikui sukaks 2 metai.
 
-2. Išmoka besimokančio ar studijuojančio asmens vaiko priežiūrai skiriama, jeigu nors vienas iš vaiko tėvų (įtėvių) ar globėjas ir vaikas atitinka šio įstatymo 1 straipsnio 2 dalies 1, 2, 7, 9 ar 10 punkto nuostatas arba jeigu nors vienas iš vaiko tėvų (įtėvių) ar globėjas atitinka šio įstatymo 1 straipsnio 2 dalies 4, 5 ar 8 punkto nuostatas, o vaikui yra išduoti dokumentai, patvirtinantys teisę gyventi Lietuvos Respublikoje, arba jeigu šio įstatymo 1 straipsnio 2 dalies 6 punkto nuostatą atitinka nors vienas iš vaiko tėvų (įtėvių) ar globėjas ir vaikas gyvena Europos Sąjungos valstybėje narėje ar Europos ekonominės erdvės valstybėje, ar Šveicarijos Konfederacijoje, ar Jungtinėje Karalystėje, ir mokama vienam iš vaiką auginančių tėvų (ar turimam vieninteliam iš tėvų) (įtėvių) ar globėjui.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-2342](../../pakeitimai/2019/XIII-2342.md), 2019-07-16, paskelbta TAR 2019-07-26, i. k. 2019-12407
-[Nr. XIII-3381](../../pakeitimai/2020/XIII-3381.md), 2020-11-10, paskelbta TAR 2020-11-20, i. k. 2020-24526
+2. Išmoka vaiko priežiūrai skiriama, jeigu nors vienas iš vaiko tėvų (įtėvių) ar globėjas ir vaikas atitinka šio įstatymo 1 straipsnio 2 dalies 1, 2, 7, 9 ar 10 punkto nuostatas arba jeigu nors vienas iš vaiko tėvų (įtėvių) ar globėjas atitinka šio įstatymo 1 straipsnio 2 dalies 4, 5 ar 8 punkto nuostatas, o vaikui yra išduoti dokumentai, patvirtinantys teisę gyventi Lietuvos Respublikoje, arba jeigu šio įstatymo 1 straipsnio 2 dalies 6 punkto nuostatą atitinka nors vienas iš vaiko tėvų (įtėvių) ar globėjas ir vaikas gyvena Europos Sąjungos valstybėje narėje ar Europos ekonominės erdvės valstybėje, ar Šveicarijos Konfederacijoje, ar Jungtinėje Karalystėje, ir mokama vienam iš vaiką auginančių tėvų (ar turimam vieninteliam iš tėvų) (įtėvių) ar globėjui.
 
-3. Išmoka besimokančio ar studijuojančio asmens vaiko priežiūrai neskiriama arba jos mokėjimas nutraukiamas, jeigu:
+3. Išmoka vaiko priežiūrai neskiriama arba jos mokėjimas nutraukiamas, jeigu:
 
-1) asmuo, kuriam paskirta išmoka besimokančio ar studijuojančio asmens vaiko priežiūrai, įgyja teisę gauti vaiko priežiūros išmoką pagal Ligos ir motinystės socialinio draudimo įstatymą;
+1) asmuo, kuriam paskirta išmoka vaiko priežiūrai, įgyja teisę gauti vaiko priežiūros išmoką pagal Ligos ir motinystės socialinio draudimo įstatymą;
 
 2) kitam asmeniui, turinčiam teisę gauti vaiko priežiūros išmoką pagal Ligos ir motinystės socialinio draudimo įstatymą, už tą patį vaiką ir laikotarpį yra paskirta ir (ar) už visą priklausiusį laikotarpį buvo išmokėta vaiko priežiūros išmoka pagal Ligos ir motinystės socialinio draudimo įstatymą;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-2490](../../pakeitimai/2019/XIII-2091--2020-01-01.md), 2019-10-17, paskelbta TAR 2019-10-29, i. k. 2019-17222
-[Nr. XV-642](../../pakeitimai/2025/XV-642.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21497
 
-3) pagal šio įstatymo 14 straipsnį už tą patį vaiką paskirta išmoka įvaikinus vaiką.
+3) asmeniui, kuris kreipiasi dėl išmokos vaiko priežiūrai skyrimo ar kuriam ši išmoka paskirta, už tą patį vaiką ir laikotarpį paskirta ir (ar) buvo išmokėta motinystės ar tėvystės išmoka pagal Ligos ir motinystės socialinio draudimo įstatymą;
 
-4. Vienu metu gimus dviem ar daugiau vaikų arba įvaikinus ar globojant vienu metu gimusius du ar daugiau vaikų, išmokos besimokančio ar studijuojančio asmens vaiko priežiūrai dydis nedidinamas. Asmeniui, gaunančiam išmoką besimokančio ar studijuojančio asmens vaiko priežiūrai, įgijus teisę gauti šią išmoką dėl kito vaiko gimimo, įvaikinimo ar globos, išmoka besimokančio ar studijuojančio asmens vaiko priežiūrai už vėliau gimusį, įvaikintą ar globojamą vaiką skiriama pasibaigus paskirtos išmokos mokėjimo laikotarpiui ir mokama, iki šiam vaikui sukaks 2 metai. Įvaikinus ar nustačius globą dviem ar daugiau skirtingo amžiaus vaikų, už kurių priežiūrą asmuo turi teisę gauti išmoką besimokančio ar studijuojančio asmens vaiko priežiūrai, išmoka skiriama jauniausio pagal amžių vaiko priežiūrai ir mokama, iki jam sukaks 2 metai.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-720](../../pakeitimai/2022/XIV-720.md), 2021-12-07, paskelbta TAR 2021-12-15, i. k. 2021-25838
+4) pagal šio įstatymo 14 straipsnį už tą patį vaiką paskirta išmoka įvaikinus vaiką.
+
+4. Vienu metu gimus dviem ar daugiau vaikų arba įvaikinus ar globojant vienu metu gimusius du ar daugiau vaikų, išmokos vaiko priežiūrai dydis nedidinamas. Asmeniui, gaunančiam išmoką vaiko priežiūrai, įgijus teisę gauti šią išmoką dėl kito vaiko gimimo, įvaikinimo ar globos, išmoka vaiko priežiūrai už vėliau gimusį, įvaikintą ar globojamą vaiką skiriama pasibaigus paskirtos išmokos mokėjimo laikotarpiui ir mokama, iki šiam vaikui sukaks 2 metai. Įvaikinus ar nustačius globą dviem ar daugiau skirtingo amžiaus vaikų, už kurių priežiūrą asmuo turi teisę gauti išmoką vaiko priežiūrai, išmoka skiriama jauniausio pagal amžių vaiko priežiūrai ir mokama, iki jam sukaks 2 metai.
+
+5. Jeigu išmoka vaiko priežiūrai paskirta šio straipsnio 1 dalyje nurodytam asmeniui, kuriam už tą patį vaiką ir laikotarpį paskirta ir (ar) buvo išmokėta motinystės ar tėvystės išmoka pagal Ligos ir motinystės socialinio draudimo įstatymą, arba jam ar kitam asmeniui, turinčiam teisę gauti vaiko priežiūros išmoką pagal Ligos ir motinystės socialinio draudimo įstatymą, už tą patį vaiką ir laikotarpį paskirta ir (ar) už visą priklausiusį laikotarpį buvo išmokėta vaiko priežiūros išmoka pagal Ligos ir motinystės socialinio draudimo įstatymą, išmokėta išmoka vaiko priežiūrai grąžinama arba išskaičiuojama šio įstatymo 20 straipsnyje nustatyta tvarka už laikotarpį, už kurį paskirta vaiko priežiūros, motinystės ar tėvystės išmoka pagal Ligos ir motinystės socialinio draudimo įstatymą.
 
 Straipsnio pakeitimai:
 [Nr. XIII-1699](../../pakeitimai/2018/XIII-1699.md), 2018-12-06, paskelbta TAR 2018-12-20, i. k. 2018-20940
+[Nr. XV-642](../../pakeitimai/2025/XV-642.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21497
 
 91 straipsnis. Vaiko priežiūros kompensacinė išmoka
 
-1. Vaiko priežiūros kompensacinė išmoka – 5,2 bazinės socialinės išmokos dydžio per mėnesį – skiriama ir mokama vienam iš vaiką auginančių tėvų (ar turimam vieninteliam iš tėvų) (įtėvių) ar globėjui, kai vaiko globa nustatyta šeimoje, už kiekvieną vaiką, kuris nėra ugdomas pagal ikimokyklinio ugdymo programą valstybinėse ar savivaldybių, ar nevalstybinėse įstaigose, vykdančiose ikimokyklinio ugdymo programas, ir pagal vaiko priežiūros sutartį su vaiko tėvu (įtėviu) ar globėju (toliau – vaiko priežiūros sutartis) už atlyginimą yra prižiūrimas fizinio asmens, vykdančio vaikų dienos priežiūrą Lietuvos Respublikoje pagal individualios veiklos vykdymo pažymą ar darbo sutartį (toliau – vaiko priežiūrą vykdantis fizinis asmuo), jeigu bendrai gyvenantys asmenys arba globėjas ir su juo bendrai gyvenantys asmenys, kurie augina ir (ar) globoja vaiką, dirba pagal darbo sutartį ar darbo santykiams prilygintų teisinių santykių pagrindu arba yra savarankiškai dirbantys asmenys, išskyrus darbingo amžiaus asmenis, kuriems nustatytas 0–25 procentų dalyvumo lygis.
+1. Vaiko priežiūros kompensacinė išmoka – 5,2 bazinės socialinės išmokos dydžio per mėnesį – skiriama ir mokama vienam iš vaiką auginančių tėvų (ar turimam vieninteliam iš vaiko tėvų (įtėvių) ar globėjui, kai vaiko globa nustatyta šeimoje, už kiekvieną vaiką, kuris nėra ugdomas pagal ikimokyklinio ugdymo programą valstybinėse ar savivaldybių, ar nevalstybinėse įstaigose, vykdančiose ikimokyklinio ugdymo programas, ir pagal vaiko priežiūros sutartį su vaiko tėvu (įtėviu) ar globėju (toliau – vaiko priežiūros sutartis) už atlyginimą yra prižiūrimas fizinio asmens, vykdančio vaikų dienos priežiūrą Lietuvos Respublikoje pagal individualios veiklos vykdymo pažymą ar darbo sutartį, (toliau – vaiko priežiūrą vykdantis fizinis asmuo), jeigu bendrai gyvenantys asmenys arba globėjas ir su juo bendrai gyvenantis asmuo, kurie augina ir (ar) globoja vaiką, atitinka bent vieną iš šių reikalavimų:
+
+1) bendrai gyvenantys asmenys arba globėjas ir su juo bendrai gyvenantis asmuo, kurie augina ir (ar) globoja vaiką, dirba pagal darbo sutartį ar darbo santykiams prilygintų teisinių santykių pagrindu arba yra savarankiškai dirbantys asmenys, išskyrus darbingo amžiaus asmenis, kuriems nustatytas 0–25 procentų dalyvumo lygis;
+
+2) vienas iš bendrai gyvenančių asmenų (ar turimas vienintelis iš vaiko tėvų (įtėvių) arba globėjas ar su juo bendrai gyvenantis asmuo, kurie augina ir (ar) globoja vaiką, dirba pagal darbo sutartį ar darbo santykiams prilygintų teisinių santykių pagrindu arba yra savarankiškai dirbantis asmuo, išskyrus darbingo amžiaus asmenis, kuriems nustatytas 0–25 procentų dalyvumo lygis, o kitas (ar turimas vienintelis iš vaiko tėvų (įtėvių), globėjas) mokosi pagal bendrojo ugdymo programą, formaliojo profesinio mokymo programą kartu su bendrojo ugdymo programa ar pagal formaliojo profesinio mokymo programą arba studijuoja aukštojoje mokykloje pagal nuolatinės studijų formos programą, doktorantūroje ar rezidentūroje (įskaitant asmenis akademinių atostogų, suteiktų dėl ligos arba nėštumo ir gimdymo ar atostogų vaikui prižiūrėti, jeigu dėl vaiko priežiūros kompensacinės išmokos skyrimo kreipiamasi už kitą vaiką, negu suteiktos akademinės atostogos vaikui prižiūrėti, arba atlikti privalomąją pradinę karo tarnybą, laikotarpiu).
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-696](../../pakeitimai/2025/XV-642--2026-06-01.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22989
 
 2. Už tą patį vaiką ir laikotarpį gali būti skiriama ir mokama tik viena vaiko priežiūros kompensacinė išmoka.
 
@@ -484,9 +492,10 @@ Straipsnio pakeitimai:
 
 4. Asmuo dėl vienkartinės išmokos įsikurti turi teisę kreiptis, iki jam sukaks 25 metai.
 
-5. Dėl išmokos vaikui, išmokos gimus vienu metu daugiau kaip vienam vaikui, išmokos privalomosios pradinės karo tarnybos kario vaikui, išmokos besimokančio ar studijuojančio asmens vaiko priežiūrai, vaiko priežiūros kompensacinės išmokos, globos (rūpybos) išmokos, globos (rūpybos) išmokos tikslinio priedo ir išmokos įvaikinus vaiką asmuo turi teisę kreiptis nuo teisės gauti išmoką atsiradimo dienos.
+5. Dėl išmokos vaikui, išmokos gimus vienu metu daugiau kaip vienam vaikui, išmokos privalomosios pradinės karo tarnybos kario vaikui, išmokos vaiko priežiūrai, vaiko priežiūros kompensacinės išmokos, globos (rūpybos) išmokos, globos (rūpybos) išmokos tikslinio priedo ir išmokos įvaikinus vaiką asmuo turi teisę kreiptis nuo teisės gauti išmoką atsiradimo dienos.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2448](../../pakeitimai/2023/XIV-2448.md), 2023-12-21, paskelbta TAR 2023-12-29, i. k. 2023-25941
+[Nr. XV-642](../../pakeitimai/2025/XV-642.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21497
 
 6. Asmuo dėl vaiko laikinosios priežiūros išmokos turi teisę kreiptis pasibaigus vaiko laikinajai priežiūrai ar laikinam apgyvendinimui, bet ne vėliau kaip per 12 mėnesių nuo vaiko laikinosios priežiūros ar vaiko laikino apgyvendinimo pirmos dienos.
 Papildyta straipsnio dalimi:
@@ -503,11 +512,12 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2091](../../pakeitimai/2019/XIII-2091.md), 2019-04-26, paskelbta TAR 2019-05-07, i. k. 2019-07400
 
-3. Vienkartinės išmokos vaikui, vienkartinės išmokos nėščiai moteriai ir vienkartinės išmokos įsikurti dydis apskaičiuojamas pagal teisės į išmoką atsiradimo dieną galiojusius išmokos ir bazinės socialinės išmokos dydžius. Išmokos vaikui, išmokos gimus vienu metu daugiau kaip vienam vaikui, išmokos privalomosios pradinės karo tarnybos kario vaikui, išmokos besimokančio ar studijuojančio asmens vaiko priežiūrai, vaiko priežiūros kompensacinės išmokos, globos (rūpybos) išmokos, globos (rūpybos) išmokos tikslinio priedo, vaiko laikinosios priežiūros išmokos ir išmokos įvaikinus vaiką dydis apskaičiuojamas pagal tą mėnesį, už kurį išmoka mokama, galiojančius išmokos ir bazinės socialinės išmokos dydžius.
+3. Vienkartinės išmokos vaikui, vienkartinės išmokos nėščiai moteriai ir vienkartinės išmokos įsikurti dydis apskaičiuojamas pagal teisės į išmoką atsiradimo dieną galiojusius išmokos ir bazinės socialinės išmokos dydžius. Išmokos vaikui, išmokos gimus vienu metu daugiau kaip vienam vaikui, išmokos privalomosios pradinės karo tarnybos kario vaikui, išmokos vaiko priežiūrai, vaiko priežiūros kompensacinės išmokos, globos (rūpybos) išmokos, globos (rūpybos) išmokos tikslinio priedo, vaiko laikinosios priežiūros išmokos ir išmokos įvaikinus vaiką dydis apskaičiuojamas pagal tą mėnesį, už kurį išmoka mokama, galiojančius išmokos ir bazinės socialinės išmokos dydžius.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2091](../../pakeitimai/2019/XIII-2091.md), 2019-04-26, paskelbta TAR 2019-05-07, i. k. 2019-07400
 [Nr. XIV-720](../../pakeitimai/2022/XIV-720.md), 2021-12-07, paskelbta TAR 2021-12-15, i. k. 2021-25838
 [Nr. XIV-2448](../../pakeitimai/2023/XIV-2448.md), 2023-12-21, paskelbta TAR 2023-12-29, i. k. 2023-25941
+[Nr. XV-642](../../pakeitimai/2025/XV-642.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21497
 
 4. Išmokos, išskyrus vienkartinę išmoką vaikui, vienkartinę išmoką nėščiai moteriai, vienkartinę išmoką įsikurti ir vaiko laikinosios priežiūros išmoką, mokamos už praėjusį mėnesį iki einamojo mėnesio 25 dienos, išskyrus šio įstatymo 18 straipsnio 2 dalyje nustatytą atvejį, kai išmokos mokamos už praėjusius 12 mėnesių. Jeigu šio įstatymo nustatyta periodinė išmoka skiriama už ne visą mėnesį, jos dydis apskaičiuojamas proporcingai to mėnesio kalendorinių dienų, už kurias išmoka skiriama, skaičiui.
 Straipsnio dalies pakeitimai:
@@ -547,7 +557,9 @@ Straipsnio dalies pakeitimai:
 
 1. Vienkartinė išmoka vaikui, vienkartinė išmoka nėščiai moteriai, vaiko laikinosios priežiūros išmoka ir vienkartinė išmoka įsikurti skiriamos, jeigu dėl jų kreipiamasi šio įstatymo 16 straipsnyje nustatytais terminais.
 
-2. Išmoka vaikui, išmoka gimus vienu metu daugiau kaip vienam vaikui, išmoka privalomosios pradinės karo tarnybos kario vaikui, išmoka besimokančio ar studijuojančio asmens vaiko priežiūrai, vaiko priežiūros kompensacinė išmoka, globos (rūpybos) išmoka, globos (rūpybos) išmokos tikslinis priedas ir išmoka įvaikinus vaiką skiriami ir mokami nuo teisės gauti išmoką atsiradimo dienos, tačiau ne daugiau kaip už 12 praėjusių mėnesių nuo prašymo ir visų reikiamų dokumentų išmokai skirti pateikimo savivaldybės administracijai dienos.
+2. Išmoka vaikui, išmoka gimus vienu metu daugiau kaip vienam vaikui, išmoka privalomosios pradinės karo tarnybos kario vaikui, išmoka vaiko priežiūrai, vaiko priežiūros kompensacinė išmoka, globos (rūpybos) išmoka, globos (rūpybos) išmokos tikslinis priedas ir išmoka įvaikinus vaiką skiriami ir mokami nuo teisės gauti išmoką atsiradimo dienos, tačiau ne daugiau kaip už 12 praėjusių mėnesių nuo prašymo ir visų reikiamų dokumentų išmokai skirti pateikimo savivaldybės administracijai dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-642](../../pakeitimai/2025/XV-642.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21497
 
 3. Išmoka vaikui, nustatyta šio įstatymo 6 straipsnio 1 dalyje, ir papildomai skiriama išmoka vaikui, nustatyta šio įstatymo 6 straipsnio 2 dalies 2 punkte, skiriama ir mokama, iki vaikui sukaks 18 metų. Pasibaigus paskirtos išmokos vaikui mokėjimo laikotarpiui arba jeigu nepilnametis vaikas pripažįstamas emancipuotu, arba vaikas (asmuo) sudaro santuoką ir jeigu šie asmenys arba vyresnis kaip 18 metų asmuo ir toliau mokosi pagal bendrojo ugdymo programą (įskaitant asmenis, kurių mokymą pagal bendrojo ugdymo programą ir pagal bendrojo ugdymo programą kartu su profesinio mokymo programa vykdo profesinio mokymo teikėjai, taip pat asmenis akademinių atostogų, suteiktų dėl ligos arba nėštumo ir gimdymo ar atostogų vaikui prižiūrėti, laikotarpiu), dėl tolesnio išmokos vaikui skyrimo asmuo turi teisę kreiptis ir pateikti būtinus dokumentus išmokai gauti, iki pilnametis asmuo, emancipuotas asmuo arba susituokęs vaikas (asmuo) baigs bendrojo ugdymo programą (įskaitant asmenis, kurių mokymą pagal bendrojo ugdymo programą ir pagal bendrojo ugdymo programą kartu su profesinio mokymo programa vykdo profesinio mokymo teikėjai, taip pat asmenis akademinių atostogų, suteiktų dėl ligos arba nėštumo ir gimdymo ar atostogų vaikui prižiūrėti, laikotarpiu), bet ne ilgiau, iki jam sukaks 23 metai.
 
@@ -567,7 +579,9 @@ Straipsnio dalies pakeitimai:
 
 11. Vienkartinė išmoka įsikurti išmokos gavėjo turi būti panaudota per 24 mėnesius nuo savivaldybės administracijos sprendimo skirti išmoką priėmimo dienos.
 
-12. Kai švietimo įstaigose nustatoma vėlesnė mokslo ar studijų metų pradžia negu rugsėjo 1 diena, asmenys, tais pačiais kalendoriniais metais baigę bendrojo ugdymo programą ir įstoję mokytis pagal profesinio mokymo teikėjų vykdomą profesinio mokymo programą ar studijuoti į aukštąją mokyklą, teisę gauti išmokas, nustatytas šio įstatymo 9 ir (ar) 11 straipsnyje, ar asmenys, tais pačiais kalendoriniais metais baigę mokytis bendrojo ugdymo mokykloje ir įstoję toliau mokytis pagal bendrojo ugdymo programą ir pagal bendrojo ugdymo programą kartu su profesinio mokymo programa, kurias vykdo profesinio mokymo teikėjai, teisę gauti išmokas, nustatytas šio įstatymo 6, 9, 11 ir (ar) 12 straipsnyje, įgyja ir laikotarpiu nuo rugsėjo 1 dienos iki dienos, kurią švietimo įstaigose prasideda mokslo ar studijų metai, jeigu jie atitinka šiame įstatyme nustatytus reikalavimus išmokoms gauti.
+12. Kai švietimo įstaigose nustatoma vėlesnė mokslo ar studijų metų pradžia negu rugsėjo 1 diena, asmenys, tais pačiais kalendoriniais metais baigę bendrojo ugdymo programą ir įstoję mokytis pagal profesinio mokymo teikėjų vykdomą profesinio mokymo programą ar studijuoti į aukštąją mokyklą, teisę gauti išmoką, nustatytą šio įstatymo 11 straipsnyje, ar asmenys, tais pačiais kalendoriniais metais baigę mokytis bendrojo ugdymo mokykloje ir įstoję toliau mokytis pagal bendrojo ugdymo programą ir pagal bendrojo ugdymo programą kartu su profesinio mokymo programa, kurias vykdo profesinio mokymo teikėjai, teisę gauti išmokas, nustatytas šio įstatymo 6, 11 ir (ar) 12 straipsnyje, įgyja ir laikotarpiu nuo rugsėjo 1 dienos iki dienos, kurią švietimo įstaigose prasideda mokslo ar studijų metai, jeigu jie atitinka šiame įstatyme nustatytus reikalavimus išmokoms gauti.
+Straipsnio dalies pakeitimai:
+[Nr. XV-642](../../pakeitimai/2025/XV-642.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21497
 
 Straipsnio pakeitimai:
 [Nr. XIV-720](../../pakeitimai/2022/XIV-720.md), 2021-12-07, paskelbta TAR 2021-12-15, i. k. 2021-25838
@@ -620,7 +634,9 @@ Straipsnio punkto pakeitimai:
 
 3) vaikas, kuriam paskirta šio įstatymo 6 straipsnyje nustatyta išmoka, ar vaikas, už kurį paskirta šio įstatymo 14 straipsnyje nustatyta išmoka, pripažįstamas emancipuotu ar sudaro santuoką – nuo teismo sprendimo pripažinti nepilnametį emancipuotu įsiteisėjimo dienos ar santuokos sudarymo dienos;
 
-4) asmuo, kuriam paskirtos šio įstatymo 6 straipsnyje, 9 straipsnyje ar 11 straipsnio 2 dalyje nustatytos išmokos, nutraukia mokymąsi ar studijas – nuo mokymosi ar studijų nutraukimo dienos;
+4) asmuo, kuriam paskirtos šio įstatymo 6 straipsnyje ar 11 straipsnio 2 dalyje nustatytos išmokos, nutraukia mokymąsi ar studijas – nuo mokymosi ar studijų nutraukimo dienos;
+Straipsnio punkto pakeitimai:
+[Nr. XV-642](../../pakeitimai/2025/XV-642.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21497
 
 5) vaikas paimamas iš jo atstovų pagal įstatymą – nuo teismo nutarties leisti paimti vaiką iš jo atstovų pagal įstatymą įsiteisėjimo dienos arba nuo teismo nutartyje nurodytos datos;
 
@@ -630,7 +646,9 @@ Straipsnio punkto pakeitimai:
 
 7) vaikas (asmuo), kuriam paskirtos šio įstatymo 8 ar 13 straipsnyje nustatytos išmokos, yra išlaikomas (nemokamai gauna nakvynę, maistą ir kitas paslaugas) valstybės ar savivaldybės finansuojamoje įstaigoje – nuo faktinių aplinkybių atsiradimo dienos;
 
-8) asmuo, kuriam paskirta šio įstatymo 9 straipsnyje nustatyta išmoka, įgyja teisę gauti vaiko priežiūros išmoką pagal Ligos ir motinystės socialinio draudimo įstatymą – nuo teisės gauti vaiko priežiūros išmoką pagal Ligos ir motinystės socialinio draudimo įstatymą atsiradimo dienos;
+8) asmuo, kuriam paskirta šio įstatymo 9 straipsnyje nustatyta išmoka, įgyja teisę gauti vaiko priežiūros išmoką pagal Ligos ir motinystės socialinio draudimo įstatymą ar jam už tą patį vaiką ir laikotarpį paskirta ir (ar) buvo išmokėta motinystės ar tėvystės išmoka pagal Ligos ir motinystės socialinio draudimo įstatymą – nuo teisės gauti vaiko priežiūros išmoką pagal Ligos ir motinystės socialinio draudimo įstatymą atsiradimo dienos ar nuo motinystės ar tėvystės išmokos pagal Ligos ir motinystės socialinio draudimo įstatymą skyrimo dienos, bet ne anksčiau kaip nuo teisės gauti šio įstatymo 9 straipsnyje nustatytą išmoką atsiradimo dienos;
+Straipsnio punkto pakeitimai:
+[Nr. XV-642](../../pakeitimai/2025/XV-642.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21497
 
 9) už asmens, kuriam paskirta šio įstatymo 9 straipsnyje nustatyta išmoka, tą patį vaiką ir laikotarpį paskirta ir (ar) už visą priklausiusį laikotarpį buvo išmokėta vaiko priežiūros išmoka pagal Ligos ir motinystės socialinio draudimo įstatymą kitam asmeniui, turinčiam teisę gauti vaiko priežiūros išmoką pagal Ligos ir motinystės socialinio draudimo įstatymą, – nuo vaiko priežiūros išmokos pagal Ligos ir motinystės socialinio draudimo įstatymą skyrimo dienos;
 Straipsnio punkto pakeitimai:
@@ -676,9 +694,11 @@ Papildyta straipsnio punktu:
 Papildyta straipsnio punktu:
 [Nr. XIV-2448](../../pakeitimai/2023/XIV-2448.md), 2023-12-21, paskelbta TAR 2023-12-29, i. k. 2023-25941
 
-23) asmuo, kuriam paskirta šio įstatymo 91 straipsnyje nustatyta išmoka, ir (ar) su juo bendrai gyvenantys asmenys, kurie augina ir (ar) globoja vaiką, nedirba pagal darbo sutartį ar darbo santykiams prilygintų teisinių santykių pagrindu arba nėra savarankiškai dirbantys asmenys, išskyrus darbingo amžiaus asmenis, kuriems nustatytas 0–25 procentų dalyvumo lygis, – nuo darbo sutarties ar darbo santykiams prilygintų teisinių santykių pagrindu arba savarankiškos veiklos nutraukimo dienos.
+23) asmuo, kuriam paskirta šio įstatymo 91 straipsnyje nustatyta išmoka, ir (ar) su juo bendrai gyvenantis asmuo, kurie augina ir (ar) globoja vaiką, nedirba pagal darbo sutartį ar darbo santykiams prilygintų teisinių santykių pagrindu arba nėra savarankiškai dirbantys asmenys, išskyrus darbingo amžiaus asmenis, kuriems nustatytas 0–25 procentų dalyvumo lygis, ar nutraukia mokymąsi ar studijas – nuo darbo sutarties ar darbo santykiams prilygintų teisinių santykių pagrindu arba savarankiškos veiklos nutraukimo dienos ar nuo mokymosi ar studijų nutraukimo dienos.
 Papildyta straipsnio punktu:
 [Nr. XIV-2448](../../pakeitimai/2023/XIV-2448.md), 2023-12-21, paskelbta TAR 2023-12-29, i. k. 2023-25941
+Straipsnio punkto pakeitimai:
+[Nr. XV-696](../../pakeitimai/2025/XV-642--2026-06-01.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22989
 
 2. Savivaldybės administracija sustabdo išmokų mokėjimą, jeigu atsiranda nors viena iš šių aplinkybių:
 
@@ -1049,3 +1069,8 @@ Lietuvos Respublikos išmokų vaikams įstatymo Nr. I-621 17 ir 21 straipsnių p
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-946](../../pakeitimai/2026/XV-642--2026-05-22.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08447
 Lietuvos Respublikos išmokų vaikams įstatymo Nr. I-621 1 straipsnio pakeitimo įstatymas
+
+29.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-696](../../pakeitimai/2025/XV-642--2026-06-01.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22989
+Lietuvos Respublikos išmokų vaikams įstatymo Nr. I-621 9-1 ir 21 straipsnių pakeitimo įstatymas
