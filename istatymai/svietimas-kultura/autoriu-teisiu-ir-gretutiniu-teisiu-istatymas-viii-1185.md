@@ -47,7 +47,9 @@ Straipsnio punkto pakeitimai:
 
 7. Duomenų bazė – susistemintas ar metodiškai sutvarkytas kūrinių, duomenų arba kitokios medžiagos rinkinys, kuriuo galima individualiai naudotis elektroniniu ar kitu būdu, išskyrus kompiuterių programas, naudojamas tokių duomenų bazėms kurti ar valdyti.
 
-8. Elektroninės spaudos leidėjas – ekonominę veiklą paslaugų teikimo srityje vykdantys fizinis asmuo arba juridinis asmuo ar kita organizacija, juridinio asmens ar organizacijos filialas, kurių nuolatinė gyvenamoji vieta arba buveinė ar pagrindinė verslo buvimo vieta yra Lietuvos Respublikoje ar kitoje Europos Sąjungos valstybėje narėje ir kurių iniciatyva bei kuriems vadovaujant buvo išleistas elektroninis spaudos leidinys, įskaitant naujienų leidėjus ar naujienų agentūras, kai jie skelbia elektroninius spaudos leidinius.
+8. Elektroninės spaudos leidėjas – ekonominę veiklą paslaugų teikimo srityje vykdantys fizinis asmuo arba juridinis asmuo ar kita organizacija, juridinio asmens ar organizacijos filialas, kurių nuolatinė gyvenamoji vieta arba buveinė ar pagrindinė verslo buvimo vieta yra Lietuvos Respublikoje ar kitoje Europos ekonominės erdvės valstybėje ir kurių iniciatyva bei kuriems vadovaujant buvo išleistas elektroninis spaudos leidinys, įskaitant naujienų leidėjus ar naujienų agentūras, kai jie skelbia elektroninius spaudos leidinius.
+Straipsnio dalies pakeitimai:
+[Nr. XV-961](../../pakeitimai/2026/XV-961.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08553
 
 9. Elektroninis spaudos leidinys – elektroninėje laikmenoje įrašytas bet kurioje laikmenoje anksčiau paskelbtas bendro pobūdžio ar specializuotas laikraštis, žurnalas, įskaitant prenumeruojamus žurnalus, ar kitoks bendrą pavadinimą turintis periodinis ar reguliariai atnaujinamas daugiausia iš publicistikos kūrinių sudarytas rinkinys, taip pat žinių svetainė, kurių paskirtis yra plačiajai visuomenei teikti naujienas ir informaciją įvairiomis temomis ir kurie yra išleisti elektroninės spaudos leidėjo iniciatyva, jam prisiimant redakcinę atsakomybę ir jam kontroliuojant. Elektroninius spaudos leidinius gali sudaryti kūriniai (pvz., literatūros ar fotografijos kūriniai), gretutinių teisių objektai (pvz., vaizdo įrašai) ar sui generis teisių objektai. Moksliniais ar akademiniais tikslais skelbiami periodiniai leidiniai (įskaitant mokslo populiarinimo ir mokslo periodikos žurnalus) nelaikomi elektroniniais spaudos leidiniais.
 
@@ -67,7 +69,9 @@ Straipsnio punkto pakeitimai:
 
 17. Išleidimas – kūrinio, gretutinių teisių ar sui generis teisių objekto pakankamo pagrįstiems visuomenės poreikiams patenkinti egzempliorių kiekio pagaminimas, nesvarbu, kokiu gamybos būdu, jeigu tas kūrinys, gretutinių teisių ar sui generis teisių objektas tapo viešai prieinamas šių teisių subjektų leidimu.
 
-18. Įgaliotasis subjektas – juridinis asmuo ar kitas subjektas, kuris valstybės įgaliotas nesiekiant pelno teikti neįgaliesiems naudos gavėjams švietimo, mokymo, adaptuoto skaitymo ar susipažinimo su informacija paslaugas. Įgaliotasis subjektas taip pat gali būti viešoji įstaiga arba kitą juridinio asmens teisinę formą turinti ne pelno organizacija, kuriai šių paslaugų teikimas yra viena iš pagrindinių jos veiklos sričių, institucinių įsipareigojimų ar dalis jos viešojo intereso uždavinių (pvz., bet kokio tipo biblioteka, švietimo įstaiga, kita ne pelno organizacija).
+18. Įgaliotasis subjektas – juridinis asmuo ar kitas subjektas, kuris valstybės įgaliotas nesiekiant pelno teikti skaitymo negalią turintiems asmenims švietimo, mokymo, adaptuoto skaitymo ar susipažinimo su informacija paslaugas. Įgaliotasis subjektas taip pat gali būti viešoji įstaiga arba kitą juridinio asmens teisinę formą turinti ne pelno organizacija, kuriai šių paslaugų teikimas yra viena iš pagrindinių jos veiklos sričių, institucinių įsipareigojimų ar dalis jos viešojo intereso uždavinių.
+Straipsnio dalies pakeitimai:
+[Nr. XV-961](../../pakeitimai/2026/XV-961.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08553
 
 19. Kolektyviai administruojama daugiateritorė licencija – kolektyvinio administravimo organizacijos suteikta licencija naudoti kūrinius, galiojanti daugiau negu vienos valstybės narės teritorijoje.
 
@@ -103,7 +107,9 @@ Straipsnio punkto pakeitimai:
 
 35. Mokslinių tyrimų organizacija – universitetas (įskaitant jo bibliotekas), mokslinių tyrimų institutas, taip pat kitas pelno nesiekiantis arba visą pelną į savo mokslinius tyrimus reinvestuojantis juridinis asmuo arba su viešuoju interesu susijusius uždavinius įgyvendinantis juridinis asmuo, kurio pagrindinis tikslas yra vykdyti švietimo veiklą, apimančią ir mokslinius tyrimus. Mokslinių tyrimų organizacija nelaikoma organizacija, kuriai pelno siekiantis juridinis asmuo daro esminę, galimybe kontroliuoti pasireiškiančią įtaką, atsirandančią dėl savo kaip akcininkų ar narių vaidmens arba kitų struktūros ypatumų, galinčių suteikti pirmenybę susipažinti su mokslinių tyrimų rezultatais.
 
-36. Neįgalusis naudos gavėjas – aklasis; asmuo, dėl regėjimo sutrikimo, kurio neįmanoma sumažinti, nepajėgiantis skaityti spausdintų kūrinių iš esmės taip, kaip tokio sutrikimo neturintys asmenys; asmuo, dėl suvokimo negalios ar skaitymo sutrikimų nepajėgiantis skaityti spausdintų kūrinių iš esmės taip, kaip tokios negalios ar sutrikimų neturintys asmenys; asmuo, dėl fizinės negalios nepajėgiantis laikyti ar vartyti leidinio arba sutelkti žvilgsnio ar judinti akių taip, kad galėtų skaityti.
+36. Neteko galios nuo 2026-06-01
+Straipsnio dalies naikinimas:
+[Nr. XV-961](../../pakeitimai/2026/XV-961.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08553
 
 37. Negalia – sveikatos sutrikimas, dėl kurio asmuo negali savarankiškai naudotis tokios formos autorių teisių ir gretutinių teisių objektais, kokios jie buvo teisėtai išleisti ar viešai paskelbti. Negalia šiame Įstatyme apima visišką ir dalinę regos ar klausos negalią, galūnių negalią, varžančią galėjimą laikyti knygą ar kitą leidinį ir jais manipuliuoti, suvokimo (mokymosi) negalią.
 
@@ -115,7 +121,9 @@ Straipsnio punkto pakeitimai:
 
 41. Panauda – kūrinio, gretutinių teisių ar sui generis teisių objekto originalo ar kopijos perdavimas tam tikrą laiką neatlygintinai naudotis bibliotekose ar kitose viešai prieinamose įstaigose.
 
-42. Prieinamos formos kopija – alternatyviu būdu ar forma pateikta kūrinio ar kito objekto kopija, suteikianti galimybę neįgaliajam naudos gavėjui susipažinti su kūriniu ar kitu objektu taip, kaip su juo susipažintų negalios neturintis asmuo, bet nepažeidžianti kūrinio ar kito objekto vientisumo.
+42. Prieinamos formos kopija – alternatyviu būdu ar forma pateikta kūrinio ar kito objekto kopija, suteikianti galimybę skaitymo negalią turinčiam asmeniui susipažinti su kūriniu ar kitu objektu taip, kaip su juo susipažintų negalios neturintis asmuo, bet nepažeidžianti kūrinio ar kito objekto vientisumo.
+Straipsnio dalies pakeitimai:
+[Nr. XV-961](../../pakeitimai/2026/XV-961.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08553
 
 43. Retransliavimo paslaugos – visuomenei skirtų nesutrumpintų ir nepakeistų radijo ir (ar) televizijos programų ar atskirų jų laidų perdavimas visuomenei tuo pačiu metu, kai vyksta pirminė programų transliacija, nepriklausomai nuo techninių ir programinių perdavimo priemonių, jeigu pirminė transliacija nėra vykdoma internetu, o programas perduoda ne ta transliuojančioji organizacija, kuri vykdo pirminę transliaciją, ją prižiūri ir prisiima atsakomybę už ją. Programų perdavimas internetu laikomas retransliavimo paslauga, jeigu naudojant interneto prieigos paslaugas, kaip jos apibrėžiamos 2015 m. lapkričio 25 d. Europos Parlamento ir Tarybos reglamento (ES) 2015/2120, kuriuo nustatomos priemonės, susijusios su atvira interneto prieiga, ir kuriuo iš dalies keičiami Direktyva 2002/22/EB dėl universaliųjų paslaugų ir paslaugų gavėjų teisių, susijusių su elektroninių ryšių tinklais ir paslaugomis, ir Reglamentas (ES) Nr. 531/2012 dėl tarptinklinio ryšio per viešuosius judriojo ryšio tinklus Sąjungoje, 2 straipsnio antrosios pastraipos 2 punkte, programos yra perduodamos retransliuotojo administruojamoje aplinkoje, kurioje jis teikia saugias programų perdavimo paslaugas teisėtą prieigą turintiems naudotojams.
 
@@ -124,6 +132,10 @@ Straipsnio punkto pakeitimai:
 45. Retransliuotojas – fizinis asmuo arba juridinis asmuo ar kita organizacija, juridinio asmens ar organizacijos filialas, teikiantys retransliavimo paslaugas.
 
 46. Signalų skleidėjas – retransliuotojas, kuris perduoda savo naudotojams radijo ir (ar) televizijos programos signalus, jam tiesiogiai perduodamus transliuojančiosios organizacijos, taip suteikdamas visuomenei prieigą prie programų signalų ir sudarydamas jai galimybę žiūrėti programas ar jų klausytis.
+
+461. Skaitymo negalią turintis asmuo – neregys; asmuo, dėl regėjimo sutrikimo, kurio neįmanoma sumažinti, nepajėgiantis skaityti spausdintų kūrinių iš esmės taip, kaip tokio sutrikimo neturintys asmenys; asmuo, dėl suvokimo negalios ar skaitymo sutrikimų nepajėgiantis skaityti spausdintų kūrinių iš esmės taip, kaip tokios negalios ar sutrikimų neturintys asmenys; asmuo, dėl fizinės negalios nepajėgiantis laikyti ar vartyti leidinio arba sutelkti žvilgsnio ar judinti akių taip, kad galėtų skaityti.
+Papildyta straipsnio dalimi:
+[Nr. XV-961](../../pakeitimai/2026/XV-961.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08553
 
 47. Sui generis teisių subjektas – duomenų bazės gamintojas, kuris parinkdamas, sudarydamas, tikrindamas bei pateikdamas duomenų bazės turinį padarė esminių kokybinių ir (ar) kiekybinių (intelektinių, finansinių, organizacinių) investicijų, taip pat fizinis asmuo arba juridinis asmuo, kuriam perėjo duomenų bazių gamintojo sui generis teisės.
 
@@ -447,9 +459,10 @@ Straipsnio dalies pakeitimai:
 
 6. Perpardavimo teisės galiojimo terminams mutatis mutandis taikomos šio Įstatymo 34 straipsnio 1 dalies, 35 straipsnio 1 ir 2 dalių ir 37 straipsnio 1 dalies nuostatos.
 
-7. Šio straipsnio 1 dalyje numatyta perpardavimo teisė trečiųjų šalių autoriams ar jų teisių paveldėtojams Lietuvos Respublikoje taikoma tik tuo atveju, jeigu trečiosios šalies, kuriai priklauso autorius ar jo teisių paveldėtojas, įstatymai numato perpardavimo teisę Lietuvos Respublikos ir kitų Europos Sąjungos valstybių narių autoriams ir jų teisių paveldėtojams.
+7. Šio straipsnio 1 dalyje numatyta perpardavimo teisė trečiųjų šalių autoriams ar jų teisių paveldėtojams Lietuvos Respublikoje taikoma tik tuo atveju, jeigu trečiosios šalies, kuriai priklauso autorius ar jo teisių paveldėtojas, įstatymai numato perpardavimo teisę Lietuvos Respublikos ir kitų Europos ekonominės erdvės valstybių autoriams ir jų teisių paveldėtojams.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1460](../../pakeitimai/2014/XII-1460.md), 2014-12-16, paskelbta TAR 2014-12-31, i. k. 2014-21223
+[Nr. XV-961](../../pakeitimai/2026/XV-961.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08553
 
 Straipsnio pakeitimai:
 [Nr. X-855](../../pakeitimai/2006/X-855.md), 2006-10-12, Žin., 2006, Nr. 116-4400 (2006-10-31)
@@ -507,9 +520,10 @@ Straipsnio dalies pakeitimai:
 
 1) kai tuščios laikmenos ir įrenginiai yra įsigyti profesionalioms reikmėms. Profesionaliomis reikmėmis šiame straipsnyje laikomos transliuojančiųjų organizacijų ir asmenų, tiražuojančių audiovizualinius kūrinius ir fonogramose įrašytus kūrinius ar gretutinių teisių objektus audiovizualinių kūrinių ir fonogramų gamintojams, reikmės, susijusios su kūrinių ar gretutinių teisių objektų įrašymu, ir asmenų, kurie tuščias laikmenas ir įrenginius įsigyja akivaizdžiai kitiems tikslams negu kūrinių atgaminimas asmeniniam naudojimui, reikmės (pvz., kai kūriniai atgaminami viešojo valdymo ir gynybos įstaigose ir organizacijose, ligoninėse, švietimo įstaigose, bibliotekose ir valstybės archyvuose, muziejuose, mokslinių tyrimų įstaigose bei organizacijose ir kai kūrinių atgaminimas yra skirtas išimtinai tų įstaigų ir organizacijų veiklos reikmėms);
 
-2) kai tuščios laikmenos ir įrenginiai yra įsigyti neįgaliųjų reikmėms;
+2) kai tuščios laikmenos ir įrenginiai yra įsigyti asmenų su negalia, kaip jie suprantami pagal Lietuvos Respublikos asmens su negalia teisių apsaugos pagrindų įstatymą, reikmėms;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-1840](../../pakeitimai/2018/XIII-1612.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21868
+[Nr. XV-961](../../pakeitimai/2026/XV-961.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08553
 
 3) kai tuščios laikmenos ir įrenginiai yra išvežami iš Lietuvos Respublikos teritorijos.
 
@@ -554,9 +568,10 @@ Straipsnio dalies pakeitimai:
 
 1) kai reprografijos įrenginiai yra įsigyti profesionalioms reikmėms. Profesionaliomis reikmėmis šiame straipsnyje laikomos reprografijos paslaugas teikiančių asmenų reikmės ir asmenų, kurie reprografijos įrenginius įsigyja akivaizdžiai kitiems tikslams negu kūrinių atgaminimas asmeniniam naudojimui, reikmės (pvz., kai kūriniai atgaminami viešojo valdymo ir gynybos įstaigose ir organizacijose, ligoninėse, švietimo įstaigose, bibliotekose ir valstybės archyvuose, muziejuose, mokslinių tyrimų įstaigose bei organizacijose ir kai kūrinių atgaminimas yra skirtas išimtinai tų įstaigų ir organizacijų veiklos reikmėms);
 
-2) kai reprografijos įrenginiai yra įsigyti neįgaliųjų reikmėms;
+2) kai reprografijos įrenginiai yra įsigyti asmenų su negalia, kaip jie suprantami pagal Lietuvos Respublikos asmens su negalia teisių apsaugos pagrindų įstatymą, reikmėms;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-1840](../../pakeitimai/2018/XIII-1612.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21868
+[Nr. XV-961](../../pakeitimai/2026/XV-961.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08553
 
 3) kai reprografijos įrenginiai yra išvežami iš Lietuvos Respublikos teritorijos.
 
@@ -673,36 +688,33 @@ Straipsnio pakeitimai:
 Straipsnio pakeitimai:
 [Nr. XI-1833](../../pakeitimai/2011/XI-1833.md), 2011-12-21, Žin., 2012, Nr. 6-177 (2012-01-10)
 
-25 straipsnis. Kūrinių ar kitų objektų panaudojimas neįgaliesiems skirtais būdais
+25 straipsnis. Kūrinių ar kitų objektų panaudojimas skaitymo negalią turintiems asmenims skirtais būdais
 
-1. Be kūrinio autoriaus ar kito šio kūrinio autorių teisių subjekto leidimo ir be autorinio atlyginimo, tačiau nurodžius, jeigu tai įmanoma, naudojamą šaltinį ir autoriaus vardą, leidžiama nekomerciniais tikslais, teisėtai išleistą ar viešai paskelbtą kūrinį atgaminti, išleisti, adaptuoti ir viešai skelbti, įskaitant padarymą viešai prieinamu kompiuterių tinklais (internete), jeigu tuo kūriniu galės naudotis ir prieigą prie jo turės tik neįgalieji, kiek tai pateisinama konkrečia negalia, išskyrus atvejus, kai tie kūriniai buvo specialiai sukurti šiam tikslui.
+1. Be kūrinio autoriaus ar kito šio kūrinio autorių teisių subjekto leidimo ir be autorinio atlyginimo, tačiau nurodžius, jeigu tai įmanoma, naudojamą šaltinį ir autoriaus vardą, leidžiama nekomerciniais tikslais, teisėtai išleistą ar viešai paskelbtą kūrinį atgaminti, išleisti, adaptuoti ir viešai skelbti, įskaitant padarymą viešai prieinamo kompiuterių tinklais (internete), jeigu tuo kūriniu galės naudotis ir prieigą prie jo turės tik skaitymo negalią turintys asmenys, išskyrus atvejus, kai tie kūriniai buvo specialiai sukurti šiam tikslui.
 
-2. Lietuvos Respublikoje įsteigtiems įgaliotiesiems subjektams leidžiama šio straipsnio 1 dalyje nustatyto apribojimo tikslais atgaminti kūrinius ar kitus objektus padarant prieinamos formos kopijas ir viešai jas skelbti, įskaitant padarymą viešai prieinamomis kompiuterių tinklais (internete), platinti ir teikti panaudai neįgaliesiems naudos gavėjams ar kitiems įgaliotiesiems subjektams visose Europos Sąjungos valstybėse narėse. Lietuvos Respublikoje esantys neįgalieji naudos gavėjai ir įgaliotieji subjektai gali gauti prieinamos formos kopijos kūrinius iš bet kurioje Europos Sąjungos valstybėje narėje įsisteigusio įgaliotojo subjekto. Siekiant tikslų, nurodytų šioje dalyje, įgaliotajam subjektui leidžiama atgaminti šių kūrinių ar kitų objektų prieinamos formos kopijas – knygų, žurnalų, laikraščių, periodinių leidinių ar kito pobūdžio rašto, ženklų, įskaitant natas, formos kūrinių ir susijusių iliustracijų bet kokioje laikmenoje, įskaitant garso formą (pvz., garso knygos) ir skaitmeninę formą.
+2. Lietuvos Respublikoje įsteigtiems įgaliotiesiems subjektams leidžiama šio straipsnio 1 dalyje nustatyto apribojimo tikslais atgaminti kūrinius ar kitus objektus padarant prieinamos formos kopijas ir viešai jas skelbti, įskaitant padarymą viešai prieinamų kompiuterių tinklais (internete), platinti ir teikti panaudai skaitymo negalią turintiems asmenims ar kitiems įgaliotiesiems subjektams visose Europos ekonominės erdvės valstybėse. Lietuvos Respublikoje esantys skaitymo negalią turintys asmenys ir įgaliotieji subjektai gali gauti prieinamos formos kopijos kūrinius iš bet kurioje Europos ekonominės erdvės valstybėje įsisteigusio įgaliotojo subjekto. Siekiant tikslų, nurodytų šioje dalyje, įgaliotajam subjektui leidžiama atgaminti šių kūrinių ar kitų objektų prieinamos formos kopijas – knygų, žurnalų, laikraščių, periodinių leidinių ar kito pobūdžio rašto, ženklų, įskaitant natas, formos kūrinių ir susijusių iliustracijų bet kokioje laikmenoje, įskaitant garso formą (pvz., garsinės knygos) ir skaitmeninę formą.
 
 3. Sutartys, trukdančios atlikti šio straipsnio 2 dalyje nurodytus veiksmus, negalioja.
 
 4. Įgaliotasis subjektas, įsisteigęs Lietuvos Respublikoje ir užsiimantis šio straipsnio 2 dalyje nurodyta veikla, laikydamasis galiojančių asmens duomenų tvarkymo taisyklių, turi:
 
-1) užtikrinti prieinamos formos kopijų platinimą, viešą paskelbimą ar prieigą prie jų tik neįgaliesiems naudos gavėjams ar kitiems įgaliotiesiems subjektams;
+1) užtikrinti prieinamos formos kopijų platinimą, viešą paskelbimą ar prieigą prie jų tik skaitymo negalią turintiems asmenims ar kitiems įgaliotiesiems subjektams;
 
 2) imtis tinkamų priemonių atgrasyti nuo prieinamos formos kopijų atgaminimo, platinimo, viešo paskelbimo ar jų padarymo viešai prieinamų neturint tam leidimo;
 
-3) kruopščiai tvarkyti kūrinius ar kitus objektus ir jų prieinamos formos kopijas, fiksuojant tvarkomąjį darbą (duomenų rinkimą, įrašymą, rūšiavimą, saugojimą ir kita);
+3) kruopščiai tvarkyti kūrinius ar kitus objektus ir jų prieinamos formos kopijas, fiksuodamas tvarkomąjį darbą (duomenų rinkimą, įrašymą, rūšiavimą, saugojimą ir kita);
 
 4) savo interneto svetainėje ar kitais viešą prieigą užtikrinančiais būdais skelbti ir atnaujinti informaciją apie šios dalies 1, 2 ir 3 punktuose numatytų įsipareigojimų vykdymą;
 
-5) neįgaliųjų naudos gavėjų, kitų įgaliotųjų subjektų ar teisių turėtojų prašymu pateikti informaciją, kokias prieinamos formos kopijas ir formas jis turi, taip pat įgaliotųjų subjektų, su kuriais jis keitėsi prieinamos formos kopijomis, pavadinimus ir kontaktinius duomenis.
+5) skaitymo negalią turinčių asmenų, kitų įgaliotųjų subjektų ar teisių turėtojų prašymu pateikti informaciją, kokias prieinamos formos kopijas ir formas jis turi, taip pat įgaliotųjų subjektų, su kuriais jis keitėsi prieinamos formos kopijomis, pavadinimus ir kontaktinius duomenis.
 
-5. Vyriausybės įgaliota institucija savo interneto svetainėje viešai skelbia Lietuvos Respublikoje įsisteigusių įgaliotųjų subjektų, užsiimančių šio straipsnio 2 dalyje numatyta veikla, sąrašus. Šią informaciją Vyriausybės įgaliotos institucija taip pat teikia Europos Komisijai – viešam skelbimui centriniame informaciniame punkte.
+5. Vyriausybės įgaliota institucija savo interneto svetainėje viešai skelbia Lietuvos Respublikoje įsisteigusių įgaliotųjų subjektų, užsiimančių šio straipsnio 2 dalyje numatyta veikla, sąrašus. Šią informaciją Vyriausybės įgaliota institucija taip pat teikia Europos Komisijai – viešam skelbimui centriniame informaciniame punkte.
 
-6. Vyriausybės įgaliota institucija nustato tvarką, numatančią keitimąsi kūrinių ar kitų objektų prieinamos formos kopijomis aklų, regos sutrikimų ar kitą spausdinto teksto skaitymo negalią turinčių asmenų labui.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-970](../../pakeitimai/2022/XIV-970.md), 2022-03-24, paskelbta TAR 2022-03-30, i. k. 2022-06306
+6. Vyriausybės įgaliota institucija nustato keitimosi kūrinių ar kitų objektų prieinamos formos kopijomis skaitymo negalią turinčių asmenų labui tvarką.
 
-Straipsnio pakeitimai:
-[Nr. XI-1833](../../pakeitimai/2011/XI-1833.md), 2011-12-21, Žin., 2012, Nr. 6-177 (2012-01-10)
 Straipsnio pakeitimai:
 [Nr. XIII-1840](../../pakeitimai/2018/XIII-1612.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21868
+[Nr. XV-961](../../pakeitimai/2026/XV-961.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08553
 
 26 straipsnis. Kūrinio panaudojimas religinių apeigų metu
 
@@ -2213,11 +2225,17 @@ c) su kitomis kolektyvinio administravimo organizacijomis – dėl šio Įstatym
 
 8) tarpininkauja derybose dėl teisės teikti užsakomųjų vaizdo programų paslaugas siekiant užtikrinti audiovizualinių kūrinių prieinamumą kompiuterių tinklais (internete).
 
-4. Šio straipsnio 1 ir 2 dalyse nurodytus ginčus Komisija sprendžia pagal Vyriausybės įgaliotos institucijos tvirtinamą ikiteisminio kolektyvinio administravimo ginčų sprendimo tvarkos aprašą. Šio straipsnio 3 dalies 4–8 punktuose numatytas tarpininkavimo funkcijas Komisija atlieka pagal Vyriausybės įgaliotos institucijos tvirtinamą tarpininkavimo derybose tvarkos aprašą. Šiuose aprašuose numatytos ginčų sprendimo ir tarpininkavimo procedūros turi būti skubios, nepriklausomos ir nešališkos. Ginčo sprendimo ar tarpininkavimo derybose procesas negali trukti ilgiau kaip 30 darbo dienų, skaičiuojant nuo ginčo sprendimo ar tarpininkavimo proceso pirmojo posėdžio dienos. Komisijos nariai dalyvauja ginčo sprendimo ar tarpininkavimo procese tik pasirašę nešališkumo deklaraciją, kurioje patvirtina savo nešališkumą ir nepriklausomumą nuo ginčo ar derybų šalių.
+4. Šio straipsnio 1 ir 2 dalyse nurodytus ginčus Komisija sprendžia pagal Vyriausybės įgaliotos institucijos tvirtinamą ikiteisminio kolektyvinio administravimo ginčų sprendimo tvarkos aprašą. Šio straipsnio 3 dalies 4–8 punktuose numatytas tarpininkavimo funkcijas Komisija atlieka pagal Vyriausybės įgaliotos institucijos tvirtinamą tarpininkavimo derybose tvarkos aprašą. Šiuose aprašuose numatytos ginčų sprendimo ir tarpininkavimo procedūros turi būti skubios, nepriklausomos ir nešališkos. Ginčo sprendimo ar tarpininkavimo derybose procesas negali trukti ilgiau kaip 90 dienų, skaičiuojant nuo ginčo sprendimo ar tarpininkavimo proceso pirmojo posėdžio dienos. Šis terminas gali būti pratęstas 30 dienų, jeigu paaiškėja naujos esminės aplinkybės, kurios nebuvo ir negalėjo būti žinomos ginčo ar derybų šalims iki ginčo sprendimo ar tarpininkavimo proceso pradžios, arba į procesą įstojus naujai ginčo ar derybų šaliai, arba Komisijos narį pakeitus kitu Komisijos nariu. Komisijos nariai dalyvauja ginčo sprendimo ar tarpininkavimo procese tik pasirašę nešališkumo deklaraciją, kurioje patvirtina savo nešališkumą ir nepriklausomumą nuo ginčo ar derybų šalių.
+Straipsnio dalies pakeitimai:
+[Nr. XV-961](../../pakeitimai/2026/XV-961.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08553
 
-5. Komisija sudaroma 2 metams iš 7 narių. Komisijos nariais gali būti fiziniai asmenys, turintys teisinį arba kitą (socialinių ar humanitarinių mokslų) aukštąjį universitetinį išsilavinimą ir ne mažesnę kaip 3 metų profesinės, ekspertinės ar mokslinės veiklos patirtį autorių teisių ir gretutinių teisių srityje arba ne mažesnę kaip 3 metų civilinių ginčų taikinamojo tarpininkavimo (mediacijos) paslaugų teikimo patirtį.
+5. Komisija sudaroma 2 metams iš 7 narių. Komisijos nariais gali būti fiziniai asmenys, turintys teisinį arba kitokį (socialinių ar humanitarinių mokslų) aukštąjį universitetinį išsilavinimą ir ne mažesnę kaip 3 metų profesinės, ekspertinės ar mokslinės veiklos patirtį autorių teisių ir gretutinių teisių srityje arba ne mažesnę kaip 3 metų mediacijos paslaugų teikimo patirtį.
+Straipsnio dalies pakeitimai:
+[Nr. XV-961](../../pakeitimai/2026/XV-961.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08553
 
-6. Komisija neturi juridinio asmens statuso. Komisijos nuostatus, sudėtį ir darbo reglamentą tvirtina, jos veiklos organizacinį ir techninį aptarnavimą atlieka Vyriausybės įgaliota institucija. Komisijos narių darbas Komisijoje apmokamas Lietuvos Respublikos valstybės ir savivaldybių įstaigų darbuotojų darbo apmokėjimo ir komisijų narių atlygio už darbą įstatymo nustatyta tvarka.
+6. Komisija neturi juridinio asmens statuso. Komisijos nuostatus, sudėtį ir darbo reglamentą tvirtina, jos veiklos organizacinį ir techninį aptarnavimą atlieka Vyriausybės įgaliota institucija. Komisijos narių darbas Komisijoje apmokamas Lietuvos Respublikos biudžetinių įstaigų darbuotojų darbo apmokėjimo ir komisijų narių atlygio už darbą įstatymo nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-961](../../pakeitimai/2026/XV-961.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08553
 
 7. Komisijos sprendimai dėl kolektyvinio administravimo ginčų ir tarpininkavimo derybose pateikti pasiūlymai neatima iš ginčo ar derybų šalių teisės kreiptis į teismą.
 
@@ -2576,11 +2594,12 @@ Straipsnio dalies pakeitimai:
 
 96 straipsnis. Teisė gauti kompensaciją panaikinus nenustatytų teisių turėtojų kūrinio statusą
 
-1. Šio Įstatymo 95 straipsnio 1 dalyje nustatyta tvarka panaikinus nenustatytų teisių turėtojų kūrinio statusą, teisių turėtojai turi teisę gauti vienkartinę kompensaciją už buvusio nenustatytų teisių turėtojų kūrinio naudojimą šio Įstatymo 94 straipsnio 1 dalyje nustatytais būdais. Prašymus išmokėti šią kompensaciją teisių turėtojai pateikia Vyriausybės įgaliotai institucijai. Sprendimą dėl kompensacijos išmokėjimo ir jos dydžio Vyriausybės įgaliota institucija priima atsižvelgdama į kompensavimo už nenustatytų teisių turėtojų kūrinių ir kūrinių, kuriais nebeprekiaujama, naudojimą ekspertų komisijos (toliau – ekspertų komisija) rekomendacines išvadas. Vyriausybės įgaliotos institucijos sprendimas ir ekspertų komisijos išvados priimamos įvertinus konkretaus buvusio nenustatytų teisių turėtojų kūrinio nekomercines naudojimo sąlygas (kūrinio ar fonogramos viešą prieinamumą, naudojimo būdus, poreikį išsaugoti arba atgaminti prarastus, sunaikintus arba tapusius netinkamus naudoti egzempliorius, nenustatytų teisių turėtojų kūrinių naudotojo siekiamų viešojo intereso tikslų svarbą, galimą padarytą žalą teisių turėtojams). Ekspertų komisiją iš 7 narių – Lietuvos meno kūrėjų asociacijos, kolektyvinio administravimo organizacijų ir Vyriausybės įgaliotos institucijos atstovų – 2 metams sudaro ir jos nuostatus tvirtina Vyriausybės įgaliota institucija. Ekspertų komisijos narių darbas apmokamas Valstybės ir savivaldybių įstaigų darbuotojų darbo apmokėjimo ir komisijų narių atlygio už darbą įstatymo nustatyta tvarka.
+1. Šio Įstatymo 95 straipsnio 1 dalyje nustatyta tvarka panaikinus nenustatytų teisių turėtojų kūrinio statusą, teisių turėtojai turi teisę gauti vienkartinę kompensaciją už buvusio nenustatytų teisių turėtojų kūrinio naudojimą šio Įstatymo 94 straipsnio 1 dalyje nustatytais būdais. Prašymus išmokėti šią kompensaciją teisių turėtojai pateikia Vyriausybės įgaliotai institucijai. Sprendimą dėl kompensacijos išmokėjimo ir jos dydžio Vyriausybės įgaliota institucija priima atsižvelgdama į kompensavimo už nenustatytų teisių turėtojų kūrinių ir kūrinių, kuriais nebeprekiaujama, naudojimą ekspertų komisijos (toliau – ekspertų komisija) rekomendacines išvadas. Vyriausybės įgaliotos institucijos sprendimas ir ekspertų komisijos išvados priimamos įvertinus konkretaus buvusio nenustatytų teisių turėtojų kūrinio nekomercines naudojimo sąlygas (kūrinio ar fonogramos viešą prieinamumą, naudojimo būdus, poreikį išsaugoti arba atgaminti prarastus, sunaikintus arba tapusius netinkamus naudoti egzempliorius, nenustatytų teisių turėtojų kūrinių naudotojo siekiamų viešojo intereso tikslų svarbą, galimą padarytą žalą teisių turėtojams). Ekspertų komisiją iš 7 narių – Lietuvos meno kūrėjų asociacijos, kolektyvinio administravimo organizacijų ir Vyriausybės įgaliotos institucijos atstovų – 2 metams sudaro ir jos nuostatus tvirtina Vyriausybės įgaliota institucija. Ekspertų komisijos narių darbas apmokamas Lietuvos Respublikos biudžetinių įstaigų darbuotojų darbo apmokėjimo ir komisijų narių atlygio už darbą įstatymo nustatyta tvarka.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2708](../../pakeitimai/2016/XII-2617.md), 2016-11-03, paskelbta TAR 2016-11-16, i. k. 2016-26894
 [Nr. XIII-1758](../../pakeitimai/2018/XIII-1758.md), 2018-12-11, paskelbta TAR 2018-12-18, i. k. 2018-20739
 [Nr. XIV-970](../../pakeitimai/2022/XIV-970.md), 2022-03-24, paskelbta TAR 2022-03-30, i. k. 2022-06306
+[Nr. XV-961](../../pakeitimai/2026/XV-961.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08553
 
 2. Kompensacija už buvusio nenustatytų teisių turėtojų kūrinio naudojimą neturi viršyti 10 bazinių socialinių išmokų dydžio sumos. Ši kompensacijos suma paskirstoma ir mokama proporcingai jo teisių turėtojams. Kompensacija teisių turėtojams išmokama iki kitų metų kovo 31 dienos, pasibaigus metams, kuriais Vyriausybės įgaliota institucija, atsižvelgusi į ekspertų komisijos rekomendacines išvadas, priėmė sprendimą dėl kompensacijos mokėjimo ir jos dydžio. Kitas kompensacijos už buvusio nenustatytų teisių turėtojų kūrinio naudojimą mokėjimo sąlygas ir tvarką nustato Vyriausybės įgaliota institucija.
 
@@ -2726,7 +2745,9 @@ TURINIO DALIJIMOSI INTERNETU PASLAUGŲ TEIKĖJŲ TAM TIKRO NAUDOJIMOSI KŪRINIAI
 
 3) tinkamų ir veiksmingų priemonių prieinamumą paslaugų teikėjams ir tų priemonių sąnaudas.
 
-4. Atsakomybė pagal šio straipsnio 1 dalį netaikoma naujiems paslaugų teikėjams, kurių paslaugos viešai prieinamos Europos Sąjungos rinkoje trumpiau negu 3 metus ir kurių metinė apyvarta yra mažesnė negu 10 milijonų eurų, apskaičiuota remiantis 2003 m. gegužės 6 d. Europos Komisijos rekomendacija 2003/361/EB dėl mikroįmonių, mažųjų ir vidutinių įmonių apibrėžimo (toliau šiame straipsnyje – nauji paslaugų teikėjai), jeigu nauji paslaugų teikėjai įrodo, kad ėmėsi visų šių veiksmų:
+4. Atsakomybė pagal šio straipsnio 1 dalį netaikoma naujiems paslaugų teikėjams, kurių paslaugos viešai prieinamos Europos ekonominės erdvės rinkoje trumpiau negu 3 metus ir kurių metinė apyvarta yra mažesnė negu 10 milijonų eurų, apskaičiuota remiantis 2003 m. gegužės 6 d. Europos Komisijos rekomendacija 2003/361/EB dėl mikroįmonių, mažųjų ir vidutinių įmonių apibrėžimo, (toliau šiame straipsnyje – nauji paslaugų teikėjai), jeigu nauji paslaugų teikėjai įrodo, kad ėmėsi visų šių veiksmų:
+Straipsnio dalies pakeitimai:
+[Nr. XV-961](../../pakeitimai/2026/XV-961.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08553
 
 1) dėjo geriausias pastangas gauti leidimą, kaip nustatyta šio Įstatymo 105 straipsnio 1 dalyje;
 
@@ -3080,3 +3101,8 @@ Lietuvos Respublikos autorių teisių ir gretutinių teisių įstatymo Nr. VIII-
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2141](../../pakeitimai/2023/XIV-2141.md), 2023-06-29, paskelbta TAR 2023-07-05, i. k. 2023-14037
 Lietuvos Respublikos autorių teisių ir gretutinių teisių įstatymo Nr. VIII-1185 78 straipsnio pakeitimo įstatymas
+
+15.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-961](../../pakeitimai/2026/XV-961.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08553
+Lietuvos Respublikos autorių teisių ir gretutinių teisių įstatymo Nr. VIII-1185 2, 17, 20, 20-1, 25, 72-30, 96 ir 106 straipsnių pakeitimo įstatymas
