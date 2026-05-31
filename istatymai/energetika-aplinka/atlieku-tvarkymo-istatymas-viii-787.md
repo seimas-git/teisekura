@@ -883,15 +883,29 @@ Straipsnio pakeitimai:
 
 6 straipsnis. Leidimai
 
-1. Įmonės, ketinančios atlikti atliekų apdorojimą, perdirbančios laivus, ir įmonės, atliekų susidarymo vietoje pavojingas atliekas laikančios ilgiau kaip šešis mėnesius, o nepavojingąsias – ilgiau kaip vienus metus, turi gauti leidimus.
+1. Įmonės, ketinančios atlikti atliekų apdorojimą, perdirbančios laivus, ir įmonės, atliekų susidarymo vietoje pavojingąsias atliekas laikančios ilgiau kaip šešis mėnesius, o nepavojingąsias – ilgiau kaip vienus metus, turi gauti leidimus.
 
-2. Aplinkos ministerija, atsižvelgdama į įmonės vykdomą ekonominę veiklą, nustato atliekų apdorojimo veiklos rūšį ir nepavojingųjų atliekų, susidarančių šios įmonės ūkinės veiklos metu, rūšį ir kiekį, kuriuos ši įmonė turi teisę apdoroti be leidimo.
-Straipsnio pakeitimai:
-[Nr. IX-2214](../../pakeitimai/2004/IX-2214.md), 2004-04-29, Žin., 2004, Nr. 73-2544 (2004-04-30)
-[Nr. XI-1324](../../pakeitimai/2011/XI-1324.md), 2011-04-19, Žin., 2011, Nr. 52-2501 (2011-05-03)
+2. Aplinkos ministras konkrečioms ekonominėms veikloms nustato apdorojamų atliekų rūšis ir kiekius, kuriuos įmonė turi teisę apdoroti be leidimo, nurodyto šio straipsnio 1 dalyje. Teisė apdoroti atliekas be šio straipsnio 1 dalyje nurodyto leidimo gali būti nustatyta vykdant šias įmonių atliekų apdorojimo veiklas:
+
+1) atliekų pradinį apdorojimą;
+
+2) atliekų paruošimą naudoti pakartotinai;
+
+3) nepavojingųjų atliekų perdirbimą ir (arba) atnaujinimą, įskaitant kompostavimą ir kitus biologinio pakeitimo procesus;
+
+4) įmonės ūkinės veiklos metu susidariusių nepavojingųjų atliekų apdorojimą žemėje, naudingą žemės ūkiui ar gerinantį aplinkos būklę;
+
+5) įmonės ūkinės veiklos metu susidariusių nepavojingųjų atliekų naudojimą kurui arba kitais būdais energijai gauti;
+
+6) apdorotų nepavojingųjų atliekų panaudojimą statant statinius ar gaminant statybos produktus;
+
+7) šios dalies 1–3 ir 6 punktuose nurodytoms veikloms skirtų atliekų laikymą.
+
+3. Įmonės, apdorojančios atliekas, turi laikytis aplinkos ministro šio straipsnio 2 dalies 1–6 punktuose išvardytoms atliekų apdorojimo veikloms nustatytų reikalavimų, įskaitant reikalavimus dėl pavojingųjų medžiagų kiekio atliekose ir išmetamųjų teršalų ribinių verčių.
 
 Straipsnio pakeitimai:
 [Nr. XIII-615](../../pakeitimai/2018/XIII-615.md), 2017-07-11, paskelbta TAR 2017-07-17, i. k. 2017-12339
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
 61 straipsnis. Atliekų tvarkytojų registro informacinė sistema
 
@@ -1015,7 +1029,11 @@ Straipsnio dalies pakeitimai:
 
 112 straipsnis. Atliekų tvarkymo specialistų kompetencija
 
-1. Eksploatuoti sąvartynus, surinkti, vežti, apdoroti pavojingąsias atliekas, deginti atliekas gali tik atliekų tvarkymo įmonės, kuriose dirba šio straipsnio 2 dalyje nurodyti asmenys, išklausę atliekų tvarkymo specialistų mokymo kursus pagal aplinkos ministro patvirtintas Atliekų tvarkymo specialistų mokymo programas (toliau šiame straipsnyje – specialistai) ir gavę jų žinias atitinkamoje atliekų tvarkymo srityje patvirtinantį pažymėjimą (toliau – pažymėjimas), arba valstybės narės piliečiai, kiti fiziniai asmenys, kurie naudojasi Europos Sąjungos teisės aktų jiems suteiktomis judėjimo valstybėse narėse teisėmis, turėdami valstybės narės išduotą dokumentą, suteikiantį teisę vykdyti šioje dalyje nurodytą atliekų tvarkymo veiklą.
+1. Eksploatuoti sąvartynus, surinkti, vežti, apdoroti pavojingąsias atliekas, deginti atliekas gali tik atliekų tvarkymo įmonės, kuriose dirba šio straipsnio 2 dalyje nurodyti asmenys, kurie:
+
+1) išklausė šio straipsnio 4 dalyje nurodytus specialistų mokymo kursus (toliau šiame straipsnyje – specialistai) ir gavo jų žinias ir kompetenciją atitinkamoje atliekų tvarkymo srityje patvirtinantį pažymėjimą (toliau – pažymėjimas), arba
+
+2) yra valstybės narės piliečiai, kiti fiziniai asmenys, kurie naudojasi Europos Sąjungos teisės aktų jiems suteiktomis judėjimo valstybėse narėse teisėmis, ir turi valstybės narės kompetentingos institucijos išduotą dokumentą ar kitą atitinkamų mokymų kursų baigimą patvirtinantį dokumentą, suteikiantį teisę vykdyti šioje dalyje nurodytą atliekų tvarkymo veiklą. Valstybės narės piliečiai, kiti fiziniai asmenys, kurie naudojasi Europos Sąjungos teisės aktų jiems suteiktomis judėjimo valstybėse narėse teisėmis, neturintys šiame punkte nurodyto dokumento, turi turėti šios dalies 1 punkte nurodytą pažymėjimą.
 
 2. Pažymėjimą privalo turėti:
 
@@ -1024,15 +1042,17 @@ Straipsnio dalies pakeitimai:
 2) už pavojingųjų atliekų surinkimą, vežimą, laikymą ir apdorojimą atsakingi įmonių darbuotojai;
 
 3) už bendro atliekų deginimo įrenginio ir (ar) atliekų deginimo įrenginio eksploatavimą ir kontrolę atsakingi šių įmonių darbuotojai.
-Straipsnio punkto pakeitimai:
-[Nr. XIV-875](../../pakeitimai/2022/IX-2214--2022-05-28.md), 2021-12-23, paskelbta TAR 2022-01-06, i. k. 2022-00190
 
-3. Aplinkos ministras tvirtina Atliekų tvarkymo specialistų mokymo programas ir nustato specialistų mokymo ir kompetencijos tobulinimo tvarką.
+3. Aplinkos ministras nustato minimalius reikalavimus specialistų neformaliojo suaugusiųjų švietimo programų, kurių paskirtis – suteikti ar tobulinti žinias apie teisės aktais nustatytus reikalavimus atliekų tvarkymui ir atliekų tvarkytojams, (toliau šiame straipsnyje – mokymo programos) turiniui, mokymo programų derinimo tvarką. Aplinkos ministro įgaliota institucija aplinkos ministro nustatyta tvarka derina mokymo programas.
 
-4. Specialistai, turintys pažymėjimą, privalo ne rečiau kaip kas treji metai tobulinti kompetenciją specialistų mokymo kursuose aplinkos ministro nustatyta tvarka.
+4. Įmonės, įstaigos ir organizacijos, kurios yra parengusios ir su aplinkos ministro įgaliota institucija aplinkos ministro nustatyta tvarka suderinusios mokymo programas, Lietuvos Respublikoje gali vykdyti specialistų mokymus pagal savo parengtas mokymo programas, specialistams išduoti pažymėjimus.
 
-Įstatymas papildytas straipsniu:
-[Nr. XI-1324](../../pakeitimai/2011/XI-1324.md), 2011-04-19, Žin., 2011, Nr. 52-2501 (2011-05-03)
+5. Specialistai, turintys pažymėjimą, privalo ne rečiau kaip kas penkerius metus aplinkos ministro nustatyta tvarka tobulinti kompetenciją šio straipsnio 4 dalyje nurodytuose specialistų mokymo kursuose.
+
+6. Šio straipsnio 1 dalyje nurodytos įmonės privalo užtikrinti, kad šio straipsnio 2 dalyje nurodytą veiklą vykdytų tik šio straipsnio 1 dalyje nurodytus reikalavimus atitinkantys asmenys.
+
+Straipsnio pakeitimai:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
 Ketvirtasis skirsnis
 PAVOJINGŲ ATLIEKŲ TVARKYMO YPATUMAI
@@ -1428,15 +1448,17 @@ komunalinių atliekų tvarkymo sistemos
 
 2. Komunalinių atliekų tvarkymo sistemos administratoriaus pareiga atlikti jam pavestas funkcijas nustatoma steigimo dokumentuose, savivaldybės ir komunalinių atliekų tvarkymo sistemos administratoriaus sudarytoje sutartyje ar kitame atitinkamame administraciniame akte.
 
-3. Komunalinių atliekų tvarkymo sistemos administratorius gali atlikti šias komunalinių atliekų tvarkymo sistemos administravimo funkcijas, jeigu jas paveda savivaldybė:
+3. Komunalinių atliekų tvarkymo sistemos administratorius privalo atlikti šias komunalinių atliekų tvarkymo sistemos administravimo funkcijas, jeigu, užtikrindama šių funkcijų finansavimą vietinės rinkliavos už komunalinių atliekų ir kitų buityje susidarančių atliekų tvarkymą (toliau – rinkliava) ar kitos įmokos už komunalinių atliekų ir kitų buityje susidarančių atliekų tvarkymą (toliau – įmoka) arba kitų šaltinių lėšomis, jas paveda atlikti savivaldybė:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-875](../../pakeitimai/2022/IX-2214--2022-05-28.md), 2021-12-23, paskelbta TAR 2022-01-06, i. k. 2022-00190
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
 1) organizuoti konkursą komunalinių atliekų tvarkymo paslaugą teikiančiam atliekų tvarkytojui parinkti;
 
-2) tikrinti, kaip yra vykdomi sutartiniai įsipareigojimai tarp komunalinių atliekų tvarkymo sistemos administratoriaus ir šio straipsnio 12 dalyje nurodyto atliekų tvarkytojo;
+2) tikrinti, kaip yra vykdomi sutartiniai įsipareigojimai tarp savivaldybės ar jos įgalioto komunalinių atliekų tvarkymo sistemos administratoriaus ir šio straipsnio 12 dalyje nurodyto atliekų tvarkytojo;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-875](../../pakeitimai/2022/IX-2214--2022-05-28.md), 2021-12-23, paskelbta TAR 2022-01-06, i. k. 2022-00190
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
 3) Neteko galios nuo 2025-10-07
 Straipsnio punkto naikinimas:
@@ -1444,18 +1466,20 @@ Straipsnio punkto naikinimas:
 Papildyta straipsnio punktu:
 [Nr. XIV-875](../../pakeitimai/2022/IX-2214--2022-05-28.md), 2021-12-23, paskelbta TAR 2022-01-06, i. k. 2022-00190
 
-4) pateikti savivaldybei vietinės rinkliavos už komunalinių atliekų ir kitų buityje susidarančių atliekų tvarkymą (toliau – rinkliava) ar kitos įmokos už komunalinių atliekų ir kitų buityje susidarančių atliekų tvarkymą (toliau – įmoka) dydžio apskaičiavimą;
+4) pateikti savivaldybės tarybai rinkliavos ar įmokos dydžio apskaičiavimą; savivaldybės tarybai patvirtinus naujus rinkliavos ar įmokos dydžius, savo interneto svetainėje viešai skelbti skaičiuojant rinkliavos ar įmokos dydžius naudotą informaciją apie prognozuotas komunalinių atliekų tvarkymo paslaugos teikimo sąnaudas ir iki kiekvienų kalendorinių metų birželio 1 dienos paskelbti praėjusių kalendorinių metų faktines komunalinių atliekų tvarkymo paslaugos teikimo sąnaudas pagal regioninės kainos projekte nurodytas regioninių atliekų tvarkymo centrų sąnaudų grupes ir sąnaudų, kurias šio Įstatymo 302 straipsnio 10 dalyje nustatyta tvarka prideda savivaldybių tarybos, nustatydamos rinkliavos ar įmokos dydžius, grupes;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-875](../../pakeitimai/2022/IX-2214--2022-05-28.md), 2021-12-23, paskelbta TAR 2022-01-06, i. k. 2022-00190
 [Nr. XIV-2961](../../pakeitimai/2024/XIV-2508.md), 2024-07-18, paskelbta TAR 2024-07-25, i. k. 2024-13622
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
 5) registruoti komunalinių atliekų turėtojus;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-875](../../pakeitimai/2022/IX-2214--2022-05-28.md), 2021-12-23, paskelbta TAR 2022-01-06, i. k. 2022-00190
 
-6) rinkti, analizuoti informaciją apie komunalinių atliekų tvarkymą savivaldybės ir (ar) atliekų tvarkymo regiono teritorijoje, regiono plėtros tarybos patvirtinto regioninio ir savivaldybės tarybos patvirtinto savivaldybės atliekų prevencijos ir tvarkymo planų priemonių, užtikrinančių Valstybiniame atliekų prevencijos ir tvarkymo plane nustatytų užduočių įgyvendinimą, vykdymą;
+6) rinkti, analizuoti informaciją apie komunalinių atliekų ir kitų buityje susidarančių atliekų tvarkymą savivaldybės ir (ar) atliekų tvarkymo regiono teritorijoje, regiono plėtros tarybos patvirtinto regioninio ir savivaldybės tarybos patvirtinto savivaldybės atliekų prevencijos ir tvarkymo planų priemonių, užtikrinančių Vyriausybės tvirtinamame valstybiniame atliekų prevencijos ir tvarkymo plane nustatytų užduočių įgyvendinimą, vykdymą;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-1794](../../pakeitimai/2018/XIII-1794.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21123
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-875](../../pakeitimai/2022/IX-2214--2022-05-28.md), 2021-12-23, paskelbta TAR 2022-01-06, i. k. 2022-00190
 
@@ -1463,7 +1487,9 @@ Straipsnio punkto numeracijos pakeitimas:
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-875](../../pakeitimai/2022/IX-2214--2022-05-28.md), 2021-12-23, paskelbta TAR 2022-01-06, i. k. 2022-00190
 
-8) įgyvendinti visuomenės informavimo, švietimo ir mokymo priemones komunalinių atliekų tvarkymo srityje;
+8) įgyvendinti visuomenės informavimo, švietimo ir mokymo priemones komunalinių atliekų ir kitų buityje susidarančių atliekų tvarkymo ir prevencijos klausimais;
+Straipsnio punkto pakeitimai:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-875](../../pakeitimai/2022/IX-2214--2022-05-28.md), 2021-12-23, paskelbta TAR 2022-01-06, i. k. 2022-00190
 
@@ -1479,11 +1505,51 @@ Papildyta straipsnio punktu:
 Straipsnio punkto pakeitimai:
 [Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
-11) kitas su komunalinių atliekų tvarkymo sistemos organizavimu susijusias savivaldybių pavestas funkcijas.
+11) Neteko galios nuo 2026-06-01
+Straipsnio punkto naikinimas:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-875](../../pakeitimai/2022/IX-2214--2022-05-28.md), 2021-12-23, paskelbta TAR 2022-01-06, i. k. 2022-00190
 
-4. Komunalinių atliekų tvarkymo sistemos administratoriui nepavestas komunalinių atliekų tvarkymo sistemos organizavimo funkcijas savivaldybė atlieka įstatymų nustatyta tvarka.
+12) pasirašyti šio straipsnio 16 dalyje nurodytas sutartis su gamintojais ir (ar) importuotojais, jų organizacijomis;
+Papildyta straipsnio punktu:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
+
+13) Lietuvos Respublikos viešųjų pirkimų įstatymo ir kitų įstatymų nustatyta tvarka organizuoti komunalinių atliekų ir kitų buityje susidarančių atliekų surinkimo infrastruktūros įrengimo, priežiūros, atnaujinimo ir plėtros paslaugos teikimą;
+Papildyta straipsnio punktu:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
+
+14) Viešųjų pirkimų įstatymo ir kitų įstatymų nustatyta tvarka organizuoti šiukšlių ir atliekų, kurių turėtojo nustatyti neįmanoma arba kuris neegzistuoja, tvarkymo paslaugų teikimą;
+Papildyta straipsnio punktu:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
+
+15) kaupti ir teikti savivaldybei šio Įstatymo 28 straipsnio 8 dalyje nurodytą informaciją;
+Papildyta straipsnio punktu:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
+
+16) teikti savivaldybei ataskaitas apie pavestų funkcijų vykdymą;
+Papildyta straipsnio punktu:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
+
+17) pasibaigus finansiniams metams, iki kitų finansinių metų liepos 1 dienos savo interneto svetainėje viešai paskelbti audituotą metinę finansinę ataskaitą ir auditoriaus išvadą, kurie turi būti skelbiami toje interneto svetainėje ne trumpiau kaip 3 metus;
+Papildyta straipsnio punktu:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
+
+18) vykdyti savivaldybės tarybos, savivaldybės vykdomosios institucijos ar Vietos savivaldos įstatyme nustatyta tvarka jos įgalioto asmens sprendimus dėl komunalinių atliekų tvarkymo sistemos organizavimo, priimtus įgyvendinant šio Įstatymo ir kitų teisės aktų nuostatas;
+Papildyta straipsnio punktu:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
+
+19) teikti valstybės ir savivaldybių institucijoms informaciją, reikalingą įstatymų ir kitų teisės aktų nustatytoms pareigoms atlikti;
+Papildyta straipsnio punktu:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
+
+20) Lietuvos Respublikos viešojo administravimo įstatymo nustatyta tvarka nagrinėja komunalinių atliekų turėtojų prašymus, skundus dėl jiems nustatytos (apskaičiuotos) rinkliavos ar įmokos, rinkliavos ar įmokos lengvatų pritaikymo savivaldybės nustatyta tvarka, dėl teikiamos komunalinių atliekų tvarkymo paslaugos kokybės, tai yra surinkimo, vežimo, naudojimo ir šalinimo kokybės, komunalinių atliekų tvarkymo paslaugų teikimo organizavimo;
+Papildyta straipsnio punktu:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
+
+4. Komunalinių atliekų tvarkymo sistemos administratoriui nepavestas komunalinių atliekų tvarkymo sistemos organizavimo ir (ar) komunalinių atliekų tvarkymo sistemos administravimo funkcijas savivaldybė atlieka įstatymų nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
 5. Komunalinių atliekų tvarkymo regiono savivaldybių teritorijose susidariusios komunalinės atliekos ir kitos buityje susidarančios atliekos, kurios šalinamos nepavojingųjų atliekų sąvartyne, šalinamos tik tame komunalinių atliekų tvarkymo regione įrengtame nepavojingųjų atliekų sąvartyne. Regioniniame nepavojingųjų atliekų sąvartyne taip pat šalinamos gamybos ir kitos ūkinės veiklos metu susidarančios nepavojingosios, šalinti nepavojingųjų atliekų sąvartyne skirtos atliekos.
 Straipsnio dalies pakeitimai:
@@ -1497,36 +1563,48 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XIV-875](../../pakeitimai/2022/IX-2214--2022-05-28.md), 2021-12-23, paskelbta TAR 2022-01-06, i. k. 2022-00190
 
-7. Komunalinių atliekų tvarkymo paslaugos kokybę pagal nustatytus teisės aktų ir sudarytų sutarčių dėl komunalinių atliekų tvarkymo paslaugų reikalavimus užtikrina atliekų tvarkytojas, teikiantis šią paslaugą. Už atliekų tvarkytojo teikiamos paslaugos kokybės priežiūrą ir kontrolę, už šios paslaugos nepertraukiamą teikimą atsakinga atitinkamos savivaldybės vykdomoji institucija.
+7. Komunalinių atliekų tvarkymo paslaugos kokybę pagal nustatytus teisės aktų ir sudarytų sutarčių dėl komunalinių atliekų tvarkymo paslaugų teikimo reikalavimus užtikrina atliekų tvarkytojas, teikiantis šią paslaugą. Už atliekų tvarkytojo teikiamos paslaugos kokybės priežiūrą ir kontrolę, įskaitant komunalinių atliekų tvarkymo sistemos administratoriaus ir atliekų tvarkytojų pasirašytų sutarčių sutartinių įsipareigojimų vykdymo priežiūrą ir kontrolę, už šios paslaugos nepertraukiamą teikimą atsakinga atitinkamos savivaldybės vykdomoji institucija arba Vietos savivaldos įstatyme nustatyta tvarka jos įgaliotas asmuo.
+Straipsnio dalies pakeitimai:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
 8. Minimalius komunalinių atliekų tvarkymo paslaugos kokybės reikalavimus nustato Aplinkos ministerija.
 
 9. Savivaldybių komunalinių atliekų tvarkymo sistemose gali būti tvarkomos visos atliekos, išskyrus atliekas įmonių, kurių leidimuose nustatyti atliekų tvarkymo reikalavimai negali būti įvykdyti šiose sistemose.
 
-10. Komunalinių atliekų tvarkymas turi būti organizuojamas taip, kad skatintų atliekas paruošti naudoti pakartotinai ir perdirbti. Visiems komunalinių atliekų turėtojams, neimant papildomo mokesčio, išskyrus nustatytą vietinę rinkliavą už komunalinių atliekų surinkimą iš atliekų turėtojų ir atliekų tvarkymą (toliau – rinkliava) ar kitą įmoką už komunalinių atliekų surinkimą iš atliekų turėtojų ir komunalinių atliekų tvarkymą, turi būti:
+10. Komunalinių atliekų tvarkymo sistemose komunalinių atliekų ir kitų buityje susidarančių atliekų tvarkymas turi būti organizuojamas taip, kad skatintų atliekas paruošti naudoti pakartotinai ir perdirbti. Visiems komunalinių atliekų turėtojams turi būti:
 
 1) užtikrintas aprūpinimas mišrių komunalinių atliekų surinkimo priemonėmis;
 
-2) užtikrintas aprūpinimas biologiškai skaidžių atliekų sutvarkymo priemonėmis;
+2) užtikrintas aprūpinimas biologinių atliekų surinkimo ir (ar) sutvarkymo priemonėmis;
 
 3) užtikrintas aprūpinimas antrinių žaliavų (popieriaus ir kartono, stiklo, plastiko, metalų, įskaitant pakuočių atliekas), tekstilės atliekų rūšiavimo jų susidarymo vietose priemonėmis;
 
-4) užtikrinta galimybė atiduoti buityje susidarančias statybines atliekas ir naudotų padangų atliekas;
+4) užtikrinta galimybė atiduoti kitas buityje susidarančias atliekas (medienos, mineralines atliekas (betono, plytų, plytelių, keramikos ir kitas), metalų, stiklo, plastiko, gipso ir kitas atliekas, susidariusias gyventojui atliekant statybos darbus ūkio būdu, buityje susidarančias padangų, nepriskiriamų apmokestinamiesiems gaminiams, atliekas ir kitas);
 
-5) užtikrinta galimybė atiduoti baldų, elektros ir elektroninės įrangos, baterijų ir akumuliatorių ir kitas komunalines atliekas. Savivaldybės privalo užtikrinti, kad jų organizuojamos komunalinių atliekų tvarkymo sistemos neatsisakytų priimti baterijų ir akumuliatorių atliekų iš gyventojų;
+5) užtikrinta galimybė atiduoti baldų, buityje susidarančias elektros ir elektroninės įrangos, baterijų, akumuliatorių ir kitas komunalines atliekas;
 
-6) užtikrinta galimybė atiduoti buityje susidarančias pavojingąsias atliekas (išskyrus baterijų ir akumuliatorių atliekas). Pavojingosios atliekos turi būti tvarkomos pagal šio Įstatymo 3 ir 41 straipsnių reikalavimus, siekiant, kad pavojingosiomis atliekomis nebūtų užterštos kitos komunalinės atliekos.
+6) užtikrinta galimybė atiduoti buityje susidarančias pavojingąsias atliekas;
+
+7) užtikrinta galimybė atiduoti buityje susidarančias padangų, priskiriamų apmokestinamiesiems gaminiams, atliekas.
 
 Straipsnio dalies pakeitimai:
 [Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
+
+101. Savivaldybė ar jos pavedimu komunalinių atliekų tvarkymo sistemos administratorius, neimdamas papildomo mokesčio iš komunalinių atliekų turėtojų, turi užtikrinti jų aprūpinimą šio straipsnio 10 dalyje nurodytomis komunalinių atliekų ir kitų buityje susidarančių atliekų surinkimo ir (ar) sutvarkymo priemonėmis ir galimybes atiduoti nurodytas atliekas. Komunalinių atliekų turėtojų aprūpinimas šio straipsnio 10 dalyje nurodytomis komunalinių atliekų ir kitų buityje susidarančių atliekų surinkimo ir (ar) sutvarkymo priemonėmis ir galimybių atiduoti nurodytas atliekas užtikrinimas finansuojamas rinkliavos ar įmokos lėšomis ir (ar) pagal šio Įstatymo aštuntąjį1–aštuntąjį6 ir aštuntąjį11 skirsnius ir (ar) Pakuočių ir pakuočių atliekų tvarkymo įstatymą finansuojamas gamintojų ir (ar) importuotojų, ir (ar) jų organizacijų, ir (ar) kitų finansavimo šaltinių lėšomis.
+Papildyta straipsnio dalimi:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
 11. Savivaldybė ar savivaldybės pavedimu komunalinių atliekų tvarkymo sistemos administratorius atrenka komunalinių atliekų tvarkymo paslaugą teikiančius atliekų tvarkytojus įstatymų ir kitų teisės aktų nustatyta tvarka.
 
-12. Atliekų tvarkytojas, teikiantis komunalinių atliekų, įskaitant komunalinių atliekų sraute susidarančias pakuočių atliekas, tvarkymo paslaugą, šią veiklą savivaldybės teritorijoje gali vykdyti tik tuo atveju, jeigu jį parenka savivaldybė ar savivaldybės pavedimu komunalinių atliekų tvarkymo sistemos administratorius (netaikoma atliekų tvarkytojams, surenkantiems gaminių ir pakuočių atliekas papildančiose atliekų surinkimo sistemose). Savivaldybė ar savivaldybės pavedimu komunalinių atliekų tvarkymo sistemos administratorius, parinkęs šio straipsnio 11 dalyje nustatyta tvarka komunalinių atliekų tvarkymo paslaugą teikiančius atliekų tvarkytojus, privalo per 5 darbo dienas informuoti komunalinių atliekų turėtojus, paskelbdamas savivaldybės nustatyta tvarka šių atliekų tvarkytojų pavadinimus ir kontaktinius duomenis.
+12. Atliekų tvarkytojas, teikiantis komunalinių atliekų ir kitų buityje susidarančių atliekų, įskaitant komunalinių atliekų sraute susidarančias pakuočių atliekas, tvarkymo paslaugą, šią veiklą savivaldybės teritorijoje gali vykdyti, jeigu jį parenka savivaldybė ar savivaldybės pavedimu komunalinių atliekų tvarkymo sistemos administratorius (netaikoma atliekų tvarkytojams, surenkantiems gaminių ir pakuočių atliekas papildančiose atliekų surinkimo sistemose). Savivaldybė ar savivaldybės pavedimu komunalinių atliekų tvarkymo sistemos administratorius, parinkęs šio straipsnio 11 dalyje nustatyta tvarka komunalinių atliekų tvarkymo paslaugą teikiančius atliekų tvarkytojus, privalo per 5 darbo dienas informuoti komunalinių atliekų turėtojus, paskelbdamas savivaldybės nustatyta tvarka šių atliekų tvarkytojų pavadinimus ir kontaktinius duomenis.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
-13. Asmuo (fizinis asmuo ar Lietuvos Respublikoje įregistruotas juridinis asmuo, juridinio asmens filialas, atstovybė ar Lietuvos Respublikoje įsteigtas valstybėse narėse įsteigto juridinio asmens filialas ar atstovybė) yra komunalinių atliekų turėtojas, nepaisant jo teisinės formos ar vykdomos veiklos pobūdžio, ir turi rūšiuoti komunalines atliekas, kurias rūšiuoti nustato įstatymai ir kiti teisės aktai.
+13. Asmuo (fizinis asmuo ar Lietuvos Respublikoje įregistruotas juridinis asmuo, juridinio asmens filialas, atstovybė ar Lietuvos Respublikoje įsteigtas valstybėse narėse įsteigto juridinio asmens filialas ar atstovybė) yra komunalinių atliekų turėtojas, nepaisant jo teisinės formos ar vykdomos veiklos pobūdžio, ir turi rūšiuoti komunalines atliekas ir kitas buityje susidarančias atliekas, kurias rūšiuoti nustato įstatymai ir kiti teisės aktai.
+Straipsnio dalies pakeitimai:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
 14. Savivaldybė ar savivaldybės pavedimu komunalinių atliekų tvarkymo sistemos administratorius registruoja komunalinių atliekų turėtojus Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka.
 
@@ -1558,37 +1636,38 @@ Papildyta straipsnio dalimi:
 Papildyta straipsnio dalimi:
 [Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
 
-17. Savivaldybės privalo įgyvendinti Valstybiniame atliekų prevencijos ir tvarkymo plane joms nustatytas užduotis šiame plane nustatytais terminais ir užtikrinant plane numatytus minimalius reikalavimus:
+17. Savivaldybės privalo įgyvendinti Vyriausybės tvirtinamame valstybiniame atliekų prevencijos ir tvarkymo plane joms nustatytas užduotis šiame plane nustatytais terminais, užtikrinti šiuos komunalinių atliekų ir kitų buityje susidarančių atliekų tvarkymo organizavimo reikalavimus:
+
+1) užtikrinti, kad komunalinių atliekų tvarkymo paslauga būtų teikiama visiems komunalinių atliekų turėtojams savivaldybės teritorijoje, atitiktų aplinkos ministro nustatytus minimalius komunalinių atliekų tvarkymo paslaugos kokybės reikalavimus ir teisės aktuose, reguliuojančiuose aplinkosaugos ir visuomenės sveikatos saugos sritis, nustatytus reikalavimus;
+
+2) užtikrinti mišrių komunalinių atliekų tvarkymą visiems komunalinių atliekų turėtojams;
+
+3) užtikrinti antrinių žaliavų (popieriaus ir kartono, stiklo, plastiko, metalų, įskaitant pakuočių atliekas) rūšiavimo galimybę ir priemones visiems komunalinių atliekų turėtojams;
+
+4) užtikrinti biologinių atliekų rūšiavimo galimybę ir priemones visiems komunalinių atliekų turėtojams;
+
+5) užtikrinti tekstilės atliekų rūšiavimo galimybę ir priemones visiems komunalinių atliekų turėtojams;
+
+6) atskirai rinkti komunalinėse atliekose esančias antrines žaliavas (popieriaus ir kartono, stiklo, plastiko, metalų, įskaitant pakuočių atliekas) iš įmonių, įstaigų ir organizacijų į specialius konteinerius ir (ar) naudojant kitas surinkimo priemones;
+
+7) užtikrinti buityje susidarančių medienos, mineralinių atliekų (betono, plytų, plytelių, keramikos ir kitų), metalų, stiklo, plastiko, gipso ir kitų atliekų, susidariusių gyventojui atliekant statybos darbus ūkio būdu, baldų, elektros ir elektroninės įrangos, padangų ir kitų atliekų rūšiavimo galimybę, organizuoti šių atliekų, išskyrus padangų, priskiriamų apmokestinamiesiems gaminiams, elektros ir elektroninės įrangos atliekas, surinkimą apvažiuojant atliekų turėtojus pagal aplinkos ministro tvirtinamus minimalius komunalinių atliekų tvarkymo paslaugos kokybės reikalavimus (toliau – atliekų surinkimas apvažiuojant) ir įrengti šių atliekų surinkimo aikšteles (toliau – didelių gabaritų atliekų surinkimo aikštelės), taip pat gali organizuoti šių atliekų surinkimą kitais būdais savivaldybės nustatyta tvarka;
+
+8) užtikrinti buityje susidarančių pavojingųjų atliekų (išskyrus elektros ir elektroninės įrangos, baterijų ir akumuliatorių atliekas) atskirą surinkimą, organizuoti šių atliekų surinkimą apvažiuojant ir didelių gabaritų atliekų surinkimo aikštelėse. Taip pat gali organizuoti šių atliekų surinkimą kitais būdais savivaldybės nustatyta tvarka. Užtikrinti, kad savivaldybių organizuojamose komunalinių atliekų tvarkymo sistemose nebūtų atsisakoma iš gyventojų priimti baterijų ir akumuliatorių atliekas;
+
+9) mažinti šalinamų savivaldybės teritorijoje susidariusių komunalinių atliekų ir kitų buityje susidarančių atliekų kiekį;
+
+10) šviesti ir informuoti visuomenę apie komunalinių atliekų ir kitų buityje susidarančių atliekų tvarkymo galimybes;
+
+11) užtikrinti, kad kiekvienoje savivaldybėje ir komunalinių atliekų tvarkymo regione būtų sudarytos sąlygos apdoroti (kompostuoti ir (ar) anaerobiškai pūdyti) komunalines biologines atliekas;
+
+12) įrengti namų ūkiuose naudotų daiktų, dar netapusių atliekomis, surinkimo, atnaujinimo ir remonto ir (ar) atliekų, tinkamų paruošti pakartotinai naudoti, surinkimo ir paruošimo pakartotinai naudoti vietas.
+
 Straipsnio dalies pakeitimai:
-[Nr. XIII-1794](../../pakeitimai/2018/XIII-1794.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21123
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
-1) užtikrinti, kad komunalinių atliekų tvarkymo paslauga būtų visuotinė, geros kokybės, prieinama (įperkama) ir atitiktų aplinkosaugos, techninius-ekonominius ir visuomenės sveikatos saugos reikalavimus;
-
-2) užtikrinti antrinių žaliavų rūšiavimo galimybę ir priemones visiems komunalinių atliekų turėtojams;
-
-21) užtikrinti biologiškai skaidžių atliekų rūšiavimo galimybę ir priemones visiems komunalinių atliekų turėtojams;
-Papildyta straipsnio punktu:
-[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
-
-22) užtikrinti tekstilės atliekų rūšiavimo galimybę ir priemones visiems komunalinių atliekų turėtojams;
-Papildyta straipsnio punktu:
-[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
-
-3) atskirai rinkti antrines žaliavas (esančias komunalinėse atliekose) iš įmonių, įstaigų ir organizacijų į specialius konteinerius ir (ar) naudojant kitas surinkimo priemones;
-
-4) užtikrinti buityje susidarančių statybinių atliekų (medienos, mineralinių atliekų (pavyzdžiui, betono, plytų, keramikos ir kt.), metalų, stiklo, plastiko, gipso) rūšiavimo galimybę ir atskirą surinkimą, įrengti didelių gabaritų atliekų (baldų, statybinių, elektros ir elektroninės įrangos atliekų, naudotų padangų, pavojingųjų buitinių atliekų ir kt.) surinkimo aikšteles ir organizuoti didelių gabaritų atliekų surinkimą kitais būdais;
-Straipsnio punkto pakeitimai:
-[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
-
-5) užtikrinti buityje susidarančių pavojingų atliekų (išskyrus baterijų ir akumuliatorių atliekas) atskirą surinkimą ir kad jų organizuojamose komunalinių atliekų tvarkymo sistemose nebūtų atsisakoma iš gyventojų priimti baterijų ir akumuliatorių atliekas;
-
-6) mažinti šalinamų savivaldybės teritorijoje susidariusių komunalinių atliekų kiekį;
-
-7) šviesti ir informuoti visuomenę apie buityje susidarančių atliekų tvarkymo galimybes;
-
-8) užtikrinti, kad kiekvienoje savivaldybėje ir komunalinių atliekų tvarkymo regione būtų sudarytos sąlygos apdoroti (kompostuoti ir (ar) anaerobiškai pūdyti) komunalines biologiškai skaidžias atliekas.
-
-18. Savivaldybės privalo užtikrinti, kad sąvartynuose būtų šalinamos jų teritorijose surinktos tik po rūšiavimo likusios netinkamos naudoti komunalinės atliekos.
+18. Savivaldybės privalo užtikrinti, kad sąvartynuose būtų šalinamos jų teritorijose surinktos tik po rūšiavimo likusios netinkamos naudoti komunalinės atliekos ir kitos buityje susidarančios atliekos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
 19. Siekdamos komunalinių atliekų tvarkymo paslaugų kainodaroje vadovautis atliekų tvarkymo srityje taikomu principu „teršėjas moka“, savivaldybės (arba savivaldybių įsteigti juridiniai asmenys, kuriems pavesta administruoti komunalinių atliekų tvarkymo sistemą) privalo su gamintojais ir importuotojais, jų įsteigtomis organizacijomis kiekvienais kalendoriniais metais iki vasario 1 dienos sudaryti Pakuočių ir pakuočių atliekų tvarkymo įstatymo 72 ir 10 straipsniuose nurodytas vienkartinių plastikinių gaminių atliekų ir šiukšlių išrinkimo ir tvarkymo finansavimo sutartis. Komunalinių atliekų sraute susidarančių vienkartinių plastikinių gaminių atliekų ir šiukšlių surinkėjus, vežėjus, apdorotojus savivaldybės turi išrinkti Lietuvos Respublikos įstatymų ir kitų teisės aktų nustatyta tvarka. Aplinkos ministras tvirtina šių atliekų, išmestų į viešas surinkimo sistemas, ir šiukšlių išrinkimo, surinkimo, vežimo ir apdorojimo finansavimo kriterijų ir tokio finansavimo sutarčių sudarymo pagrindinių sąlygų rekomendacijas.
 Papildyta straipsnio dalimi:
@@ -1609,7 +1688,9 @@ Straipsnio pakeitimai:
 Pakeistas straipsnio pavadinimas:
 [Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
-1. Organizuojant komunalinių atliekų tvarkymą, sudarant komunalinių atliekų tvarkymo paslaugos teikimo sutartį arba mokant savivaldybės nustatytą rinkliavą, atliekų turėtojams atstovauja jų naudojamo nekilnojamojo turto objekto savininkas arba nekilnojamojo turto objekto savininko atstovas pagal įstatymą, arba nekilnojamojo turto objekto savininko įgaliotas asmuo, arba daugiabučio namo butų ir kitų patalpų savininkų bendrija, individualių gyvenamųjų namų savininkų bendrija, garažų savininkų bendrija, sodininkų bendrija ar kita bendrija, bendrojo naudojimo objektų administratorius, arba, esant butų arba kitų patalpų savininkų raštu įformintam susitarimui, asmenys, sudarę Civiliniame kodekse nurodytas jungtinės veiklos sutartis bendrosios dalinės nuosavybės teisei įgyvendinti (toliau – įgalioti asmenys).
+1. Organizuojant komunalinių atliekų ir kitų buityje susidarančių atliekų tvarkymą, sudarant komunalinių atliekų tvarkymo paslaugos teikimo sutartį arba mokant savivaldybės nustatytą rinkliavą, atliekų turėtojams atstovauja jų naudojamo nekilnojamojo turto objekto savininkas arba nekilnojamojo turto objekto savininko atstovas pagal įstatymą, arba nekilnojamojo turto objekto savininko įgaliotas asmuo, arba daugiabučio namo butų ir kitų patalpų savininkų bendrija, individualių gyvenamųjų namų savininkų bendrija, garažų savininkų bendrija, sodininkų bendrija ar kita bendrija, bendrojo naudojimo objektų administratorius, arba, esant butų arba kitų patalpų savininkų raštu įformintam susitarimui, asmenys, sudarę Civiliniame kodekse nurodytas jungtinės veiklos sutartis bendrosios dalinės nuosavybės teisei įgyvendinti, (toliau – įgalioti asmenys).
+Straipsnio dalies pakeitimai:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
 2. Nekilnojamojo turto objektų, kurių rūšių sąrašą nustato aplinkos ministras, savininkas arba įgalioti asmenys privalo mokėti nustatytą rinkliavą arba, jeigu rinkliava savivaldybės teritorijoje nenustatyta, sudaryti komunalinių atliekų tvarkymo paslaugos teikimo sutartį su savivaldybės, kurios teritorijoje yra nekilnojamojo turto objektas, juridiniu asmeniu, savivaldybės pavedimu atliekančiu komunalinių atliekų tvarkymo lėšų administravimą, arba savivaldybe. Tokius juridinius asmenis Lietuvos Respublikos įstatymų ir kitų teisės aktų nustatyta tvarka parenka savivaldybės. Juridinis asmuo, atliekantis komunalinių atliekų tvarkymo lėšų administravimo funkcijas, arba savivaldybė, atsižvelgdama į šio straipsnio 4 dalyje nurodytas standartines sutarčių sąlygas, raštu pateikia nekilnojamojo turto objekto savininkui arba įgaliotiems asmenims pasiūlymą sudaryti komunalinių atliekų tvarkymo paslaugos teikimo sutartį pagal individualiai aptartas paslaugos teikimo sąlygas. Paslaugos teikimo sąlygų kriterijai nustatyti savivaldybės atliekų tvarkymo taisyklėse. Nekilnojamojo turto objekto savininkas arba įgalioti asmenys, nesudarę komunalinių atliekų tvarkymo paslaugos teikimo sutarties per terminą, kuris negali būti trumpesnis kaip 45 kalendorinės dienos nuo pasiūlymo išsiuntimo dienos, laikomi sudarę sutartį pagal komunalinių atliekų tvarkymo paslaugos teikimo sutarties standartines sąlygas, kurias tvirtina Vyriausybė ar jos įgaliota institucija. Ši sąlyga turi būti nurodyta pasiūlyme sudaryti komunalinių atliekų tvarkymo paslaugos teikimo sutartį pagal individualiai aptartas sąlygas.
 
@@ -1621,7 +1702,9 @@ Pakeistas straipsnio pavadinimas:
 
 2) paslaugų teikimo tvarka ir sąlygos;
 
-3) komunalinių atliekų tvarkymo kainos nustatymo tvarka;
+3) komunalinių atliekų ir kitų buityje susidarančių atliekų tvarkymo kainos nustatymo tvarka;
+Straipsnio punkto pakeitimai:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
 4) atsiskaitymo tvarka;
 
@@ -1782,22 +1865,29 @@ Papildyta straipsniu:
 
 5) viešą informacijos teikimą apie į apskaitą įtrauktas ir išmokėtas komunalinių atliekų tvarkymo lėšas;
 
-6) komunalinių atliekų tvarkymo lėšų administravimo mažiausiomis sąnaudomis užtikrinimą.
+6) komunalinių atliekų tvarkymo lėšų administravimo mažiausiomis sąnaudomis užtikrinimą;
 
-2. Komunalinių atliekų tvarkymo lėšų administravimo sąnaudomis laikomos juridinio asmens, savivaldybės pavedimu atliekančio komunalinių atliekų tvarkymo lėšų administravimo funkcijas, sąnaudos, patirtos apskaičiuojant ir surenkant rinkliavą ar įmokas, išrašant sąskaitas už komunalinių atliekų ir kitų buityje susidarančių atliekų tvarkymą, darbuotojų atlyginimų ir biuro eksploatavimo sąnaudos, susijusios su komunalinių atliekų tvarkymo lėšų administravimo funkcijomis.
+7) rinkliavos ar įmokos permokų grąžinimo ir nepriemokų išieškojimo administravimą;
+
+8) savivaldybės vykdomosios institucijos Vietos savivaldos įstatymo nustatyta tvarka įgalioto asmens sprendimų dėl lengvatų suteikimo atliekų turėtojams, mokantiems rinkliavą ar įmoką, projektų parengimą savivaldybės tarybos nustatyta tvarka.
+
+2. Komunalinių atliekų tvarkymo lėšų administravimo sąnaudomis laikomos juridinio asmens, savivaldybės pavedimu atliekančio komunalinių atliekų tvarkymo lėšų administravimo funkcijas, sąnaudos, patirtos apskaičiuojant ir surenkant rinkliavą ar įmokas, išrašant sąskaitas už komunalinių atliekų ir kitų buityje susidarančių atliekų tvarkymą savivaldybių organizuojamose komunalinių atliekų tvarkymo sistemose, darbuotojų atlyginimų ir biuro eksploatavimo sąnaudos, susijusios su komunalinių atliekų tvarkymo lėšų administravimo funkcijomis.
 
 3. Komunalinių atliekų tvarkymo sistemos administratoriui nepavestas komunalinių atliekų tvarkymo lėšų administravimo funkcijas savivaldybė atlieka pati įstatymų nustatyta tvarka.
 
 4. Rinkliava ar įmoka, nustatyta vadovaujantis Vyriausybės tvirtinamomis rinkliavos ar įmokos dydžio nustatymo taisyklėmis ir savivaldybių rinkliavos ar įmokos dydžio nustatymo teisės aktais, privaloma visiems atliekų turėtojams.
 
-5. Rinkliavos ar įmokos lėšos gali būti naudojamos tik komunalinių atliekų ir kitų buityje susidarančių atliekų tvarkymo būtinosioms sąnaudoms, susijusioms su naudojimu, šalinimu, šių veiklų organizavimu, stebėsena, šalinimo vietų vėlesne priežiūra, finansuoti ir komunalinių atliekų tvarkymo lėšų administravimo sąnaudoms padengti.
+5. Rinkliavos ar įmokos lėšos gali būti naudojamos tik regioninės kainos būtinosioms sąnaudoms finansuoti ir šio Įstatymo 302 straipsnio 9 dalyje nurodytoms savivaldybių skaičiuojamos rinkliavos ar įmokos dalies būtinosioms sąnaudoms padengti.
 
 Straipsnio pakeitimai:
 [Nr. XIV-2961](../../pakeitimai/2024/XIV-2508.md), 2024-07-18, paskelbta TAR 2024-07-25, i. k. 2024-13622
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
 306 straipsnis. Reguliuojamosios veiklos ataskaitų ir reguliuojamosios veiklos apskaitos sistemos patikra
 
-1. Regioniniai atliekų tvarkymo centrai ir bendro atliekų deginimo įrenginio ir (ar) atliekų deginimo įrenginio valdytojai, vadovaudamiesi šiame įstatyme, kituose teisės aktuose nustatyta tvarka, užtikrina reguliuojamosios veiklos komunalinių atliekų tvarkymo sektoriuje efektyvumą ir sąnaudų pagrįstumą.
+1. Regioniniai atliekų tvarkymo centrai, vadovaudamiesi šiame įstatyme, kituose teisės aktuose nustatyta tvarka, užtikrina reguliuojamosios veiklos komunalinių atliekų ir kitų buityje susidarančių atliekų tvarkymo sektoriuje efektyvumą ir sąnaudų pagrįstumą. Bendro atliekų deginimo įrenginio ir (ar) atliekų deginimo įrenginio valdytojai, vadovaudamiesi šiame įstatyme, kituose teisės aktuose nustatyta tvarka, užtikrina reguliuojamosios veiklos komunalinių atliekų tvarkymo sektoriuje efektyvumą ir sąnaudų pagrįstumą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
 2. Regioninis atliekų tvarkymo centras ir bendro atliekų deginimo įrenginio ir (ar) atliekų deginimo įrenginio valdytojas privalo užtikrinti, kad pasibaigus kiekvieniems finansiniams metams per 4 mėnesius būtų atlikta reguliuojamosios veiklos ataskaitų patikra dėl ataskaitų atitikties Tarybos patvirtintiems apskaitos atskyrimo ir sąnaudų paskirstymo reikalavimams ir (ar) metodui, ir (ar) modeliui ir reguliuojamosios veiklos ataskaitos, reguliuojamosios veiklos ataskaitų patikros ataskaita ir (ar) išvada pateiktos Tarybai.
 
@@ -1973,7 +2063,9 @@ Papildyta straipsniu:
 
 31 straipsnis. Savivaldybių atliekų tvarkymo taisyklės
 
-1. Savivaldybių tarybos turi patvirtinti taisykles, kuriomis reglamentuojamas savivaldybės komunalinių atliekų tvarkymo sistemos organizavimas, komunalinių atliekų tvarkymo paslaugų teikimas ir užtikrinama, kad šios paslaugos atitiktų teisės aktuose, reguliuojančiuose aplinkosaugos ir visuomenės sveikatos saugos sritis, nustatytus reikalavimus ir savivaldybių bei regioninių atliekų prevencijos ir tvarkymo planų įgyvendinimą nustatančias komunalinių atliekų ir kitų buityje susidarančių atliekų tvarkymo sąlygas.
+1. Vadovaudamosi šio Įstatymo 30 straipsnio 8 dalyje nurodytais reikalavimais, savivaldybių tarybos turi patvirtinti taisykles, kuriomis reglamentuojamas savivaldybės komunalinių atliekų tvarkymo sistemos organizavimas, komunalinių atliekų tvarkymo paslaugų teikimas ir užtikrinama, kad šios paslaugos atitiktų teisės aktuose, reguliuojančiuose aplinkosaugos ir visuomenės sveikatos saugos sritis, nustatytus reikalavimus ir savivaldybių bei regioninių atliekų prevencijos ir tvarkymo planų įgyvendinimą nustatančias komunalinių atliekų ir kitų buityje susidarančių atliekų tvarkymo sąlygas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
 2. Kaip vykdomi savivaldybių atliekų tvarkymo taisyklėse nustatyti reikalavimai, kontroliuoja savivaldybių institucijos.
 
@@ -2007,33 +2099,22 @@ Papildyta skirsniu:
 SEPTINTASIS2 SKIRSNIS
 IŠANKSTINĖ GINČŲ SPRENDIMO IR SKUNDŲ NAGRINĖJIMO TVARKA
 
-312 straipsnis. Ginčų ir skundų sprendimas ne teismo tvarka
+312 straipsnis. Ginčų ir skundų nagrinėjimas
 
-1. Ginčų dėl rinkliavos ar kitos įmokos už komunalinių atliekų surinkimą iš atliekų turėtojų ir atliekų tvarkymą dydžio nustatymo sprendimas ne teismo tvarka:
+1. Atliekų turėtojų skundus dėl jiems nustatytos (apskaičiuotos) rinkliavos ar įmokos, rinkliavos ar įmokos lengvatų pritaikymo Viešojo administravimo įstatyme ir savivaldybės tarybos patvirtintose ginčų ir skundų nagrinėjimo taisyklėse nustatyta tvarka savivaldybės pavedimu pirmiausia nagrinėja komunalinių atliekų tvarkymo sistemos administratorius arba juridinis asmuo, savivaldybės pavedimu atliekantis komunalinių atliekų tvarkymo lėšų administravimo funkcijas, arba savivaldybės vykdomoji institucija. Nagrinėjami tik skundai ir ginčai, dėl kurių kreipiamasi raštu. Nesutinkant su komunalinių atliekų tvarkymo sistemos administratoriaus arba juridinio asmens, savivaldybės pavedimu atliekančio komunalinių atliekų tvarkymo lėšų administravimo funkcijas, priimtu sprendimu arba kai sprendimas per nustatytus terminus nepriimamas, gali būti kreipiamasi į savivaldybės vykdomąją instituciją arba savivaldybės vykdomosios institucijos Vietos savivaldos įstatyme nustatyta tvarka įgaliotą asmenį. Nesutinkant su savivaldybės vykdomosios institucijos arba savivaldybės vykdomosios institucijos Vietos savivaldos įstatyme nustatyta tvarka įgalioto asmens priimtu sprendimu arba kai sprendimas per nustatytus terminus nepriimamas, savivaldybės vykdomosios institucijos arba savivaldybės vykdomosios institucijos Vietos savivaldos įstatyme nustatyta tvarka įgalioto asmens sprendimas arba neveikimas gali būti skundžiamas Viešojo administravimo įstatyme nustatyta tvarka išankstinio ginčų nagrinėjimo ne teismo tvarka institucijai (Lietuvos administracinių ginčų komisijai vadovaujantis Lietuvos Respublikos ikiteisminio administracinių ginčų nagrinėjimo tvarkos įstatyme nustatyta tvarka) arba administraciniam teismui.
 
-1) ginčus dėl rinkliavos ar kitos įmokos už komunalinių atliekų surinkimą iš atliekų turėtojų ir atliekų tvarkymą dydžio bei nustatymo ir ginčus tarp atliekų turėtojo ir juridinio asmens, atliekančio viešosios paslaugos komunalinių atliekų tvarkymo lėšų administravimo funkciją, ne teismo tvarka sprendžia Lietuvos administracinių ginčų komisija;
+2. Taryba ne teismo tvarka nagrinėja bendro atliekų deginimo įrenginio ir (ar) atliekų deginimo įrenginio valdytojo ir regioninio atliekų tvarkymo centro ginčus dėl bendro atliekų deginimo įrenginio ir (ar) atliekų deginimo įrenginio valdytojo taikomų komunalinių atliekų deginimo vienos tonos įkainių. Šie ginčai nagrinėjami Tarybos patvirtintose ginčų nagrinėjimo taisyklėse nustatyta tvarka. Tarybos sprendimas dėl šioje dalyje nurodytų ginčų yra vykdomasis dokumentas. Jeigu šis sprendimas neįvykdomas, jis gali būti priverstinai vykdomas Civilinio proceso kodekse nustatyta tvarka. Tarybos sprendimus privaloma vykdyti, jeigu nė viena šalis per 30 kalendorinių dienų nuo Tarybos sprendimo dėl ginčo esmės priėmimo nepareiškia ieškinio bendrosios kompetencijos teisme Civilinio proceso kodekse nustatyta tvarka, prašydama nagrinėti ginčą iš esmės.
 
-2) atliekų tvarkytojo, juridinio asmens, atliekančio komunalinių atliekų tvarkymo lėšų administravimo funkciją, skundus dėl rinkliavos ar kitos įmokos už komunalinių atliekų surinkimą iš atliekų turėtojų ir atliekų tvarkymą dydžio bei nustatymo sprendžia savivaldybės vykdomoji institucija.
+3. Tarybos procedūriniai sprendimai, priimti nagrinėjant regioninio atliekų tvarkymo centro ir bendro atliekų deginimo įrenginio ir (ar) atliekų deginimo įrenginio valdytojo ginčą, įskaitant sprendimus atsisakyti nagrinėti ginčą, sustabdyti ar nutraukti ginčo nagrinėjimą, ir kiti sprendimai, užkertantys kelią nagrinėti ginčą, per 7 kalendorines dienas nuo sprendimo įteikimo suinteresuotam asmeniui dienos gali būti skundžiami bendrosios kompetencijos teismui. Teismo nutartys dėl šioje dalyje nurodytų sprendimų neskundžiamos.
 
-2. Taryba ne teismo tvarka nagrinėja tarp bendro atliekų deginimo įrenginio ir (ar) atliekų deginimo įrenginio valdytojo ir regioninio atliekų tvarkymo centro kylančius ginčus dėl bendro atliekų deginimo įrenginio ir (ar) atliekų deginimo įrenginio valdytojo taikomų komunalinių atliekų deginimo vienos tonos įkainių. Šie ginčai nagrinėjami pagal Tarybos patvirtintas ginčų nagrinėjimo taisykles.
+4. Atliekų turėtojų skundus ir ginčus tarp atliekų turėtojo ir regioninio atliekų tvarkymo centro, juridinio asmens, savivaldybės pavedimu atliekančio komunalinių atliekų tvarkymo lėšų administravimo funkcijas, arba komunalinių atliekų tvarkymo sistemos administratoriaus dėl teikiamos komunalinių atliekų tvarkymo paslaugos kokybės, tai yra surinkimo, vežimo, naudojimo ir šalinimo kokybės, komunalinių atliekų tvarkymo paslaugų teikimo organizavimo ne teismo tvarka nagrinėja savivaldybės vykdomoji institucija arba savivaldybės vykdomosios institucijos Vietos savivaldos įstatymo nustatyta tvarka įgaliotas asmuo. Nagrinėjami tik skundai ir ginčai, dėl kurių kreipiamasi raštu. Šioje dalyje nurodyti ginčai ir skundai nagrinėjami Viešojo administravimo įstatyme ir savivaldybės tarybos patvirtintose ginčų ir skundų nagrinėjimo taisyklėse nustatyta tvarka. Nesutinkant su savivaldybės vykdomosios institucijos Vietos savivaldos įstatyme nustatyta tvarka įgalioto asmens priimtu sprendimu arba kai sprendimas per nustatytus terminus nepriimamas, gali būti kreipiamasi į savivaldybės vykdomąją instituciją. Nesutinkant su savivaldybės vykdomosios institucijos priimtu sprendimu arba kai sprendimas per nustatytus terminus nepriimamas, savivaldybės vykdomosios institucijos sprendimas arba neveikimas gali būti skundžiamas Viešojo administravimo įstatyme nustatyta tvarka administraciniam teismui.
 
-3. Savivaldybės vykdomosios institucijos, Tarybos procedūriniai sprendimai, priimti nagrinėjant atliekų turėtojo ir regioninio atliekų tvarkymo centro ginčą ar skundą, Tarybos sprendimai, priimti išnagrinėjus regioninio atliekų tvarkymo centro ir bendro atliekų deginimo įrenginio ir (ar) atliekų deginimo įrenginio valdytojo ginčą, sprendimai atsisakyti nagrinėti ginčą ir (ar) skundą, sustabdyti ar nutraukti ginčo ar skundo nagrinėjimą, užkertantys kelią toliau nagrinėti ginčą ar skundą, per 7 kalendorines dienas nuo sprendimo įteikimo suinteresuotam asmeniui dienos gali būti skundžiami bendrosios kompetencijos teismui. Teismo nutartys dėl šioje dalyje nurodytų sprendimų neskundžiamos.
+Straipsnio pakeitimai:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
-4. Įsigaliojęs savivaldybės vykdomosios institucijos ir Tarybos sprendimas yra vykdomasis dokumentas. Jeigu šis sprendimas neįvykdomas, jis gali būti priverstinai vykdomas Civilinio proceso kodekso nustatyta tvarka.
-
-5. Atliekų turėtojas, manantis, kad netenkina teikiamos komunalinių atliekų tvarkymo paslaugos kokybė, pirmiausia privalo raštu kreiptis į savivaldybės vykdomąją instituciją ir nurodyti savo reikalavimus. Neišsprendus šių klausimų savivaldybės vykdomajai institucijai, atliekų turėtojas gali kreiptis į teismą.
-
-313 straipsnis. Skundų nagrinėjimas
-
-1. Atliekų turėtojų skundus dėl teikiamos komunalinių atliekų tvarkymo paslaugos kokybės, t. y. surinkimo, vežimo, naudojimo ir šalinimo, komunalinių atliekų tvarkymo paslaugų teikimo organizavimo nagrinėja savivaldybės vykdomoji institucija.
-
-2. Skundus dėl teikiamos komunalinių atliekų tvarkymo paslaugos, susijusios su surinkimu, vežimu, naudojimu ir šalinimu, komunalinių atliekų tvarkymo paslaugų teikimo organizavimu, kokybės tarp atliekų turėtojo ir regioninio atliekų tvarkymo centro ne teismo tvarka sprendžia savivaldybės vykdomoji institucija. Atliekų turėtojo ir juridinio asmens, savivaldybės pavedimu atliekančio komunalinių atliekų tvarkymo lėšų administravimo funkcijas, skundų nagrinėjimą organizuoja savivaldybės vykdomoji institucija teisės aktų nustatyta tvarka. Iš sutartinių santykių kylančius atliekų turėtojo ir komunalinių atliekų tvarkymo sistemos administratoriaus skundus dėl komunalinių atliekų tvarkymo paslaugos kokybės sprendžia savivaldybės vykdomoji institucija. Atliekų turėtojas, manantis, kad komunalinių atliekų tvarkymo sistemos administratorius pažeidė jo teises ar teisėtus interesus, susijusius su komunalinių atliekų tvarkymo paslauga, pirmiausia privalo raštu kreiptis į savivaldybės vykdomąją instituciją ir nurodyti savo reikalavimus, išskyrus atvejus, kai atliekų turėtojas tiesiogiai kreipiasi į teismą. Nesutinkant su savivaldybės vykdomosios institucijos priimtu sprendimu arba kai sprendimas per nustatytus terminus nepriimamas, gali būti kreipiamasi į teismą Lietuvos Respublikos teisės aktų nustatyta tvarka.
-
-3. Regioninių atliekų tvarkymo centrų skundus dėl bendro atliekų deginimo įrenginio ir (ar) atliekų deginimo įrenginio valdytojo taikomų komunalinių atliekų deginimo vienos tonos įkainių nagrinėja Taryba.
-
-4. Skundai nagrinėjami Viešojo administravimo įstatymo ir Tarybos ar savivaldybės tarybos patvirtintose taisyklėse skundų nagrinėjimo nustatyta tvarka.
-
-5. Savivaldybės vykdomosios institucijos sprendimai, priimti išnagrinėjus skundus tarp atliekų turėtojo ir juridinio asmens, savivaldybės pavedimu atliekančio komunalinių atliekų tvarkymo lėšų administravimo funkcijas, Tarybos sprendimai, priimti išnagrinėjus regioninio atliekų tvarkymo centro ir bendro atliekų deginimo įrenginio ir (ar) atliekų deginimo įrenginio valdytojo ginčus, įsigalioja ir yra privalomi vykdyti, jeigu nė viena šalis per 30 kalendorinių dienų nuo savivaldybės vykdomosios institucijos ar Tarybos sprendimo dėl sprendimo priėmimo nepareiškia ieškinio bendrosios kompetencijos teisme Civilinio proceso kodekso nustatyta tvarka, prašydama nagrinėti ginčą ar skundą iš esmės.
+313 straipsnis. Neteko galios nuo 2026-06-01
+Straipsnio naikinimas:
+[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
 Papildyta skirsniu:
 [Nr. XIV-875](../../pakeitimai/2022/IX-2214--2022-05-28.md), 2021-12-23, paskelbta TAR 2022-01-06, i. k. 2022-00190
