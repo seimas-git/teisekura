@@ -15,7 +15,12 @@ BENDROSIOS NUOSTATOS
 
 1 straipsnis. Įstatymo paskirtis
 
-Šis įstatymas nustato pagrindinius valstybės tarnautojų veiklos ir tarnybinės etikos principus, bendruosius priėmimo į valstybės tarnautojo pareigas reikalavimus, valstybės tarnautojų priėmimą į pareigas ir atleidimą iš jų, valstybės tarnautojų karjerą, atsakomybę, socialines ir kitas garantijas, susijusias su tarnybos ypatumais, valstybės tarnybos politiką formuojančias ir įgyvendinančias institucijas ir jų kompetenciją.
+1. Šis įstatymas nustato pagrindinius valstybės tarnautojų veiklos ir tarnybinės etikos principus, bendruosius priėmimo į valstybės tarnautojo pareigas reikalavimus, valstybės tarnautojų priėmimą į pareigas ir atleidimą iš jų, valstybės tarnautojų karjerą, atsakomybę, socialines ir kitas garantijas, susijusias su valstybės tarnybos ypatumais, valstybės tarnybos politiką formuojančias ir įgyvendinančias institucijas ir jų kompetenciją.
+
+2. Šio įstatymo nuostatos suderintos su Europos Sąjungos teisės aktais, nurodytais šio įstatymo 3 priede.
+
+Straipsnio pakeitimai:
+[Nr. XV-980](../../pakeitimai/2026/XV-980.md), 2026-06-02, paskelbta TAR 2026-06-02, i. k. 2026-09720
 
 2 straipsnis. Įstatymo taikymas
 
@@ -479,7 +484,9 @@ DARBO UŽMOKESTIS
 
 2. Už darbą poilsio ir švenčių dienomis, nakties ir viršvalandinį darbą, budėjimą valstybės tarnautojams mokama Darbo kodekso 144 straipsnio 1, 2, 3, 4 ir 5 dalyse nustatyta tvarka.
 
-3. Darbo apmokėjimo sistema nustatoma kolektyvinėje sutartyje. Jeigu kolektyvinės sutarties nėra, darbo apmokėjimo sistemą nustato valstybės ar savivaldybės institucijos ar įstaigos vadovas ir paskelbia viešai valstybės ar savivaldybės institucijos ar įstaigos interneto svetainėje. Darbo apmokėjimo sistema nustatoma vadovaujantis Vyriausybės patvirtintomis rekomendacijomis. Darbo apmokėjimo sistemoje, atsižvelgiant į šio įstatymo ir Darbo kodekso nuostatas, detalizuojami valstybės ar savivaldybės institucijos ar įstaigos pareigybių sąraše esančių pareigybių pareiginės algos koeficiento, viršijančio šio įstatymo 1 priede nustatytą minimalų pareiginės algos koeficientą, dydžio nustatymo kriterijai (darbo patirtis, veiklos sudėtingumas, atsakomybės lygis, papildomų įgūdžių ar žinių, svarbių einamoms pareigoms, turėjimas ir pan.) ir, atsižvelgiant į nurodytuosius kriterijus, nustatomi didžiausi pareiginės algos koeficientų dydžiai, pareiginės algos koeficientų intervalai konkrečioms pareigybėms, priemokų dydžiai ir jų skyrimo tvarka. Prieš valstybės ar savivaldybės institucijos ar įstaigos vadovui nustatant ar keičiant darbo apmokėjimo sistemą, turi būti Darbo kodekso nustatyta tvarka įvykdytos informavimo ir konsultavimo procedūros.
+3. Darbo apmokėjimo sistema nustatoma kolektyvinėje sutartyje ir taikoma visiems valstybės ar savivaldybės institucijos ar įstaigos valstybės tarnautojams. Jeigu nėra darbo apmokėjimo sistemą nustatančios kolektyvinės sutarties, darbo apmokėjimo sistemą nustato valstybės ar savivaldybės institucijos ar įstaigos vadovas. Prieš darbo apmokėjimo sistemos nustatymą ar keitimą valstybės ar savivaldybės institucijos ar įstaigos vadovas Darbo kodekso nustatyta tvarka turi atlikti informavimo ir konsultavimo procedūras. Darbo apmokėjimo sistema viešai skelbiama valstybės ar savivaldybės institucijos ar įstaigos interneto svetainėje. Darbo apmokėjimo sistema nustatoma vadovaujantis Vyriausybės tvirtinamomis rekomendacijomis. Darbo apmokėjimo sistemoje, atsižvelgiant į šio įstatymo nuostatas, nustatomi valstybės ar savivaldybės institucijos ar įstaigos pareigybių sąraše esančių pareigybių pareiginės algos koeficientai ar jų intervalai, pareiginės algos koeficientų dydžio nustatymo kriterijai (įgūdžiai (įskaitant įgūdžius, susijusius su bendravimo, bendradarbiavimo įgūdžiais, konfliktų sprendimu, gebėjimu dirbti su kitais žmonėmis ir svarbius atliekant darbo funkciją), pastangos (fizinių, protinių ir emocinių resursų kiekis, reikalingas užduotims pagal valstybės tarnautojo pareigybės aprašymą atlikti), darbo patirtis, veiklos sudėtingumas, atsakomybės lygis, papildomų įgūdžių ar žinių, svarbių einant pareigas, turėjimas, darbo sąlygos (darbo aplinka, intensyvumas, rizika, fiziniai ir psichologiniai veiksniai)) ir, jeigu tikslinga, kiti objektyvūs, lyties požiūriu neutralūs kriterijai, priemokų dydžiai, jų skyrimo tvarka. Darbo apmokėjimo sistemoje gali būti numatomos papildomos skatinimo ir socialinės garantijos, nenustatytos šiame ar kituose įstatymuose.
+Straipsnio dalies pakeitimai:
+[Nr. XV-980](../../pakeitimai/2026/XV-980.md), 2026-06-02, paskelbta TAR 2026-06-02, i. k. 2026-09720
 
 4. Valstybės tarnautojams gali būti mokama už dalyvavimą valstybės ar savivaldybės institucijos ar įstaigos, kurioje jis eina pareigas, ar kitos valstybės ar savivaldybės institucijos ar įstaigos įgyvendinamuose projektuose, taip pat veikloje, atliekamoje pagal valstybės ar savivaldybės institucijos ar įstaigos sudarytas bendradarbiavimo sutartis su tarptautinėmis ar Europos Sąjungos teisės aktais įsteigtomis institucijomis (toliau – veikla pagal bendradarbiavimo sutartis), jeigu šie projektai ar veikla turi konkrečius ir išmatuojamus tikslus, suderinamus su valstybės ar savivaldybės institucijos ar įstaigos misija ir tikslais, ir jiems yra nustatytas įgyvendinimo terminas ir numatytas atskiras biudžetas. Už dalyvavimą Europos Sąjungos, tarptautinių organizacijų, užsienio valstybių, Lietuvos arba bendrai finansuojamuose paramos teikimo ir (arba) Lietuvos vystomojo bendradarbiavimo projektuose ar veikloje pagal bendradarbiavimo sutartis iš Europos Sąjungos, tarptautinių organizacijų, užsienio valstybių lėšų mokama pagal projektų ar bendradarbiavimo sutartyse nustatytas sąlygas ir įkainius. Kai sąlygos ir įkainiai nėra nustatyti, mokėjimo už dalyvavimą įgyvendinant projektus ar veikloje pagal bendradarbiavimo sutartis įkainius nustato valstybės ar savivaldybės institucijos ar įstaigos vadovas. Už laiką, kurį valstybės tarnautojai dalyvauja įgyvendinant projektus ar veikloje pagal bendradarbiavimo sutartis, už kurį mokama, šio straipsnio 1 dalyje nustatytas darbo užmokestis iš valstybės ar savivaldybės biudžeto lėšų valstybės tarnautojams nemokamas.
 
@@ -487,7 +494,9 @@ DARBO UŽMOKESTIS
 
 1. Valstybės tarnautojų pareiginė alga nustatoma iš darbo apmokėjimo sistemoje pareigybei nustatyto pareiginės algos koeficientų intervalo. Įstaigų vadovų pareiginė alga nustatoma pagal pareigybei šio įstatymo 2 priede nustatytą pareiginės algos koeficientą arba iš pareigybei nustatyto pareiginės algos koeficientų intervalo, atsižvelgiant į valstybės ar savivaldybės institucijos ar įstaigos veiklos pobūdį, jos dydį, santykį su pavaldžiais ir nepavaldžiais subjektais, jos veiklos ir sprendimų galiojimo ribas, vadovaujantis Vyriausybės patvirtintais valstybės ir savivaldybių institucijų ir įstaigų vertinimo kriterijų įverčiais. Jeigu pareiginė alga nustatoma iš pareigybei nustatyto pareiginės algos koeficientų intervalo, pareiginės algos koeficientą nustato valstybės tarnautoją į pareigas priimantis asmuo. Valstybės tarnautojo pareiginės algos maksimalus koeficientas negali viršyti įstaigos vadovo pareiginės algos maksimalaus koeficiento dydžio, nustatyto šio įstatymo 2 priede arba kituose įstatymuose. Respublikos Prezidento priimamų politinio (asmeninio) pasitikėjimo valstybės tarnautojų pareiginės algos maksimalus koeficientas negali viršyti Respublikos Prezidento kanceliarijos kanclerio pareiginės algos koeficiento, savivaldybės mero priimamų politinio (asmeninio) pasitikėjimo valstybės tarnautojų pareiginės algos maksimalus koeficientas negali viršyti savivaldybės mero pareiginės algos koeficiento.
 
-2. Pareiginės algos koeficiento vienetas yra Lietuvos Respublikos pareiginės algos (atlyginimo) bazinio dydžio nustatymo ir asignavimų darbo užmokesčiui perskaičiavimo įstatyme nustatytas pareiginės algos (atlyginimo) bazinis dydis. Pareiginė alga apskaičiuojama pareiginės algos koeficientą dauginant iš šio bazinio dydžio.
+2. Pareiginės algos koeficiento vienetas yra Lietuvos Respublikos pareiginės algos (atlyginimo) bazinio dydžio nustatymo įstatyme nustatytas pareiginės algos (atlyginimo) bazinis dydis. Pareiginė alga apskaičiuojama pareiginės algos koeficientą dauginant iš šio bazinio dydžio.
+Straipsnio dalies pakeitimai:
+[Nr. XV-980](../../pakeitimai/2026/XV-980.md), 2026-06-02, paskelbta TAR 2026-06-02, i. k. 2026-09720
 
 3. Prieš skelbiant konkursą į valstybės tarnautojo pareigas, pareiginės algos koeficientas ar pareiginės algos koeficientų intervalas nustatomas iš darbo apmokėjimo sistemoje valstybės tarnautojo pareigybei nustatyto pareiginės algos koeficientų intervalo. Skelbiant konkursą į įstaigos vadovo pareigas, pareiginė alga ar pareiginės algos koeficientų intervalas nustatomas atitinkamai iš pareigybei šio įstatymo 2 priede nustatyto pareiginės algos koeficiento ar koeficientų intervalo. Valstybės tarnautojo pareigybei nustatytas pareiginės algos koeficientas ar koeficientų intervalas nurodomas skelbime apie konkursą.
 
@@ -1044,6 +1053,19 @@ ____________________
 
 Priedo pakeitimai:
 [Nr. XV-690](../../pakeitimai/2025/XV-690.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22980
+
+Lietuvos Respublikos
+valstybės tarnybos įstatymo
+3 priedas
+
+ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
+
+2023 m. gegužės 10 d. Europos Parlamento ir Tarybos direktyva (ES) 2023/970, kuria, nustatant darbo užmokesčio skaidrumo ir vykdymo užtikrinimo mechanizmus, griežčiau taikomas vienodo vyrų ir moterų darbo užmokesčio už vienodą arba vienodos vertės darbą principas.
+
+_________________
+
+Papildyta priedu:
+[Nr. XV-980](../../pakeitimai/2026/XV-980.md), 2026-06-02, paskelbta TAR 2026-06-02, i. k. 2026-09720
 
 Pakeitimai:
 
@@ -1888,3 +1910,8 @@ Lietuvos Respublikos valstybės tarnybos įstatymo Nr. VIII-1316 1 priedo pakeit
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-690](../../pakeitimai/2025/XV-690.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22980
 Lietuvos Respublikos valstybės tarnybos įstatymo Nr. VIII-1316 1 ir 2 priedų pakeitimo įstatymas
+
+52.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-980](../../pakeitimai/2026/XV-980.md), 2026-06-02, paskelbta TAR 2026-06-02, i. k. 2026-09720
+Lietuvos Respublikos valstybės tarnybos įstatymo Nr. VIII-1316 1, 19, 20 straipsnių pakeitimo ir Įstatymo papildymo 3 priedu įstatymas
