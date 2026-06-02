@@ -1204,6 +1204,11 @@ Straipsnio punkto pakeitimai:
 Papildyta straipsnio punktu:
 [Nr. XIV-2413](../../pakeitimai/2023/XIV-1754--2024-01-01.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25634
 
+9) turėti Darbuotojų saugos ir sveikatos įstatyme nustatyta tvarka ir sąlygomis išduodamą leidimą vykdyti statybos darbus veikiant asbestui, jeigu rangovo darbuotojai (šiame punkte darbuotojas suprantamas taip, kaip apibrėžiamas Darbuotojų saugos ir sveikatos įstatyme) vykdo statybos darbus, kuriuos atliekant ardomos ar pertvarkomos statinio konstrukcijos, kuriose yra asbesto ar asbesto turinčių medžiagų, ir (ar) pašalinamas asbestas ar asbesto turinčios medžiagos.
+TAR pastaba. Vykdant statybos darbus, kuriuos atliekant ardomos ar pertvarkomos statinio konstrukcijos, kuriose yra asbesto ar asbesto turinčių medžiagų, ir (ar) pašalinamas asbestas ar asbesto turinčios medžiagos ir kurie pradėti iki 2026 m. rugsėjo 30 d., reikalavimas turėti leidimą vykdyti statybos darbus veikiant asbestui nėra taikomas.
+Papildyta straipsnio punktu:
+[Nr. XV-983](../../pakeitimai/2026/XV-983.md), 2026-06-02, paskelbta TAR 2026-06-10, i. k. 2026-10158
+
 8. Rangovas turi teisę:
 
 1) konkurso tvarka arba savo nuožiūra pasirinkti subrangovus, jeigu to nedraudžia statybos rangos sutartis;
@@ -3774,3 +3779,8 @@ Lietuvos Respublikos statybos įstatymo Nr. I-1240 2, 11-1, 11-2, 27, 51, 53 str
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-1145](../../pakeitimai/2026/XV-1145.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11922
 Lietuvos Respublikos statybos įstatymo Nr. I-1240 2, 11-1, 12, 14, 18, 22, 24, 27, 27-1, 27-2, 28, 31, 32, 38, 39, 47, 49, 54, 55, 56, 57, 63, 64, 67 straipsnių ir 1 priedo pakeitimo įstatymas
+
+41.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-983](../../pakeitimai/2026/XV-983.md), 2026-06-02, paskelbta TAR 2026-06-10, i. k. 2026-10158
+Lietuvos Respublikos statybos įstatymo Nr. I-1240 18 straipsnio pakeitimo įstatymas
