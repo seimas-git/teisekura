@@ -1,5 +1,10 @@
 Įstatymas paskelbtas: Žin. 1996, Nr. 102-2319; Žin. 1996, Nr.103-0, i. k. 0961010ISTA00I-1571
 
+TAR pastaba. Iki  įstatymo XV-981 įsigaliojimo dienos (2026-06-13) į LRT generalinio direktoriaus pareigas paskirto asmens kadencija laikoma pirmąja kadencija
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-981](../../pakeitimai/2026/XV-981.md), 2026-06-02, paskelbta TAR 2026-06-12, i. k. 2026-10323
+Lietuvos Respublikos Lietuvos nacionalinio radijo ir televizijos įstatymo Nr. I-1571 pakeitimo įstatymas
+
 Nauja redakcija nuo 2021-01-01:
 [Nr. XIII-2929](../../pakeitimai/2020/XIII-2929.md), 2020-05-07, paskelbta TAR 2020-05-22, i. k. 2020-10874
 
@@ -23,13 +28,34 @@ BENDROSIOS NUOSTATOS
 
 LRT yra nepriklausoma viešoji įstaiga, kurios vienintelė savininkė yra valstybė.
 
+21 straipsnis. LRT misija
+
+LRT misija – užtikrinti viešąjį interesą – Lietuvos Respublikos Konstitucijoje įtvirtintą ir jos saugomą visuomenės teisę būti informuotai, nacionaliniu lygmeniu skleisti visuomenei informaciją puoselėjant konstitucines ir bendražmogiškas vertybes, ginant nacionalinius interesus, stiprinant demokratiją, ugdant pilietiškumą, patriotizmą, pagarbą teisei, visuomenės atvirumą ir toleranciją, puoselėjant kalbą ir kultūrą, užkertant kelią dezinformacijai.
+
+Papildyta straipsniu:
+[Nr. XV-981](../../pakeitimai/2026/XV-981.md), 2026-06-02, paskelbta TAR 2026-06-12, i. k. 2026-10323
+
 3 straipsnis. LRT veiklos principai
 
-1. LRT savo veiklą grindžia pagarbos žmogui ir valstybei, teisėtumo, nešališkumo, atskaitomybės, skaidrumo, efektyvumo, demokratijos, objektyvumo, politinio neutralumo, nepriklausomumo ir kitais teisinės valstybės principais. LRT užtikrina žodžio ir kūrybos laisvę.
+1. LRT nesiekia komercinės naudos. LRT savo misiją įgyvendina veikdama savarankiškai ir nešališkai, be politinės ir kitos išorinės įtakos kuriamam bei skleidžiamam turiniui ir redakciniams sprendimams
+Papildyta straipsnio dalimi:
+[Nr. XV-981](../../pakeitimai/2026/XV-981.md), 2026-06-02, paskelbta TAR 2026-06-12, i. k. 2026-10323
 
-2. LRT privalo rinkti ir skelbti informaciją apie Lietuvą ir pasaulį, supažindinti visuomenę su Europos ir pasaulio kultūros įvairove, šiuolaikinės civilizacijos pagrindais, stiprinti Lietuvos Respublikos nepriklausomybę ir demokratiją, kurti, puoselėti ir saugoti nacionalinės kultūros vertybes, ugdyti toleranciją ir humanizmą, bendradarbiavimo, mąstymo ir kalbos kultūrą, stiprinti visuomenės moralę ir pilietiškumą, ugdyti šalies ekologinę kultūrą. LRT rengiamose ir (ar) skleidžiamose (arba transliuojamose) radijo ir televizijos programose (toliau – LRT programos) ir LRT interneto svetainėje turi atsispindėti įvairios pažiūros ir įsitikinimai. LRT programose ir LRT interneto svetainėje dalyvauti ir reikšti savo pažiūras turi teisę įvairių įsitikinimų žmonės. LRT programose ir LRT interneto svetainėje turi būti gerbiamas žmogaus orumas ir jo teisės, nenusižengiama moralės ir etikos principams.
+2. LRT redakciniai sprendimai yra priimami ir grindžiami LRT Radijo ir Televizijos naujienų tarnybų vadovų ir LRT interneto portalo vyriausiojo redaktoriaus bendrai tvirtinamomis LRT redakcinės politikos gairėmis.
+Papildyta straipsnio dalimi:
+[Nr. XV-981](../../pakeitimai/2026/XV-981.md), 2026-06-02, paskelbta TAR 2026-06-12, i. k. 2026-10323
 
-3. LRT programų priėmimo zona aprėpia visą Lietuvos Respublikos teritoriją.
+3. LRT savo veiklą grindžia pagarbos žmogui ir valstybei, teisėtumo, nešališkumo, atskaitomybės, skaidrumo, efektyvumo, demokratijos, objektyvumo, politinio neutralumo, nepriklausomumo principais. LRT užtikrina žodžio ir kūrybos laisvę.
+Straipsnio dalies pakeitimai:
+[Nr. XV-981](../../pakeitimai/2026/XV-981.md), 2026-06-02, paskelbta TAR 2026-06-12, i. k. 2026-10323
+
+4. LRT privalo rinkti ir skelbti informaciją apie Lietuvą ir pasaulį, supažindinti visuomenę su Europos ir pasaulio kultūros įvairove, šiuolaikinės civilizacijos pagrindais, stiprinti Lietuvos Respublikos nepriklausomybę ir demokratiją, kurti, puoselėti ir saugoti nacionalinės kultūros vertybes, ugdyti toleranciją ir humanizmą, bendradarbiavimo, mąstymo ir kalbos kultūrą, stiprinti visuomenės moralę ir pilietiškumą, ugdyti šalies ekologinę kultūrą. LRT rengiamose ir (ar) skleidžiamose (arba transliuojamose) radijo ir televizijos programose (toliau – LRT programos) ir LRT interneto svetainėje turi atsispindėti įvairios pažiūros ir įsitikinimai. LRT programose ir LRT interneto svetainėje dalyvauti ir reikšti savo pažiūras turi teisę įvairių įsitikinimų žmonės. LRT programose ir LRT interneto svetainėje turi būti gerbiamas žmogaus orumas ir jo teisės, nenusižengiama moralės ir etikos principams.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-981](../../pakeitimai/2026/XV-981.md), 2026-06-02, paskelbta TAR 2026-06-12, i. k. 2026-10323
+
+5. LRT programų priėmimo zona aprėpia visą Lietuvos Respublikos teritoriją.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-981](../../pakeitimai/2026/XV-981.md), 2026-06-02, paskelbta TAR 2026-06-12, i. k. 2026-10323
 
 4 straipsnis. LRT programų ir LRT interneto svetainės turinio reikalavimai
 
@@ -77,7 +103,9 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1387](../../pakeitimai/2022/XIV-1387.md), 2022-07-19, paskelbta TAR 2022-07-20, i. k. 2022-15858
 
-12. LRT naudojamuose kanaluose be Tarybos leidimo neleidžiama veikti kitoms radijo ir televizijos stotims.
+12. LRT naudojamuose radijo dažniuose (kanaluose) ir LRT interneto svetainėje be Tarybos leidimo neleidžiama transliuoti, retransliuoti ar kitaip platinti kitų radijo ir (ar) televizijos programų transliuotojų programų.
+Straipsnio dalies pakeitimai:
+[Nr. XV-981](../../pakeitimai/2026/XV-981.md), 2026-06-02, paskelbta TAR 2026-06-12, i. k. 2026-10323
 
 13. LRT gali transliuoti savo programas į užsienio valstybes.
 
@@ -114,9 +142,10 @@ LRT organai yra Taryba ir LRT generalinis direktorius. LRT organų sudarymą, ko
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2695](../../pakeitimai/2024/XIV-2695.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10828
 
- 3. Į Tarybos narius gali būti skiriami tik nepriekaištingos reputacijos Lietuvos Respublikos piliečiai, įgiję aukštąjį universitetinį išsilavinimą, turintys magistro kvalifikacinį laipsnį arba jam prilygintą aukštojo mokslo kvalifikaciją ir 5 metų darbo patirtį. Asmuo nelaikomas nepriekaištingos reputacijos, jeigu jis neatitinka Lietuvos Respublikos valstybės tarnybos įstatyme įstaigų vadovams ar asmenims, pretenduojantiems tapti įstaigų vadovais, nustatytų nepriekaištingos reputacijos reikalavimų.
+3. Į Tarybos narius gali būti skiriami tik nepriekaištingos reputacijos Lietuvos Respublikos piliečiai, įgiję aukštąjį universitetinį išsilavinimą, turintys magistro kvalifikacinį laipsnį arba jam prilygintą aukštojo mokslo kvalifikaciją, mokantys ne mažiau kaip dvi Europos Sąjungos oficialiąsias kalbas ir turintys 5 metų, iš jų ne mažiau kaip 3 metų vadybos, teisės, finansų, viešojo administravimo ar kitos su LRT veikla susijusios srities, darbo patirtį. Asmuo nelaikomas nepriekaištingos reputacijos, jeigu jis neatitinka Lietuvos Respublikos valstybės tarnybos įstatyme įstaigų vadovams ar asmenims, pretenduojantiems tapti įstaigų vadovais, nustatytų nepriekaištingos reputacijos reikalavimų, taip pat jeigu asmuo yra padaręs kompetentingos institucijos nustatytą profesinės ar akademinės etikos pažeidimą, ir nuo tokio kompetentingos institucijos sprendimo nepraėjo 4 metai.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2695](../../pakeitimai/2024/XIV-2695.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10828
+[Nr. XV-981](../../pakeitimai/2026/XV-981.md), 2026-06-02, paskelbta TAR 2026-06-12, i. k. 2026-10323
 
 4. Jeigu asmuo, paskirtas Tarybos nariu, yra politinės organizacijos narys, jis privalo sustabdyti savo narystę šioje organizacijoje buvimo Tarybos nariu laikotarpiui. Tarybos nariais negali būti: Seimo, Vyriausybės, savivaldybių tarybų, Europos Parlamento, Lietuvos radijo ir televizijos komisijos nariai, meras, žurnalistų etikos inspektorius, Visuomenės informavimo etikos komisijos nariai, politinio (asmeninio) pasitikėjimo valstybės tarnautojai, LRT generalinis direktorius, generalinio direktoriaus pavaduotojas ar kitas LRT darbuotojas, asmenys, susiję su radijo ir (ar) televizijos programų transliuotojais darbo santykiais, radijo ir (ar) televizijos programų transliuotojų, informacinės visuomenės informavimo priemonių (juridinių asmenų) valdytojai ir (ar) jų dalyviai, valdymo organų nariai, auditoriai ar audito įmonių darbuotojai, dalyvaujantys ir (ar) dalyvavę atliekant LRT auditą, nuo kurio atlikimo nepraėjo 2 metai.
 Straipsnio dalies pakeitimai:
@@ -153,6 +182,10 @@ Straipsnio dalies pakeitimai:
 11. Taryba finansuojama iš LRT lėšų, gaunamų iš valstybės biudžeto. Lėšos, skirtos Tarybai, turi būti numatytos LRT metinėje pajamų ir išlaidų sąmatoje ir naudojamos tik įstatymų numatytoms Tarybos funkcijoms atlikti.
 
 12. Taryba kiekvienais metais atlieka savo veiklos analizę ir įsivertinimą; ne rečiau kaip kartą per 4 metus įsivertinimui yra pasitelkiami nepriklausomi išorės ekspertai.
+
+13. Tarybos nariai pareigas atlieka nepriklausomai, neatsižvelgdami į juos paskyrusių institucijų nurodymus ar išreikštą valią. Apie patirtą poveikį Tarybos narys informuoja Tarybą ir apie tai paskelbiama visuomenės informavimo priemonėse.
+Papildyta straipsnio dalimi:
+[Nr. XV-981](../../pakeitimai/2026/XV-981.md), 2026-06-02, paskelbta TAR 2026-06-12, i. k. 2026-10323
 
 11 straipsnis. Tarybos funkcijos, teisės ir atskaitomybė
 
@@ -219,7 +252,9 @@ Straipsnio punkto pakeitimai:
 
 5. Taryba turi teisę siųsti savo atstovus į LRT administracijos posėdžius, taip pat gauti iš LRT administracijos, LRT vidaus audito tarnybos, LRT etikos kontrolieriaus, valstybės ir savivaldybių institucijų ir įstaigų informaciją, būtiną Tarybos funkcijoms atlikti.
 
-6. Taryba kiekvienais metais iki liepos 1 dienos paskelbia ir pateikia Seimui metinę LRT veiklos ataskaitą. Šioje ataskaitoje pateikiamos pajamų ir išlaidų sąmatų vykdymo ataskaitos. Ataskaitoje privalo būti detalūs duomenys apie finansavimo šaltinių skaičių ir visų pajamų, kurios buvo gautos ne iš viešojo pobūdžio paslaugų teikimo, dydį, taip pat nurodytos išlaidos, susijusios su ne viešojo pobūdžio paslaugų teikimu. Kai LRT ištekliai naudojami ir viešosioms, ir ne viešosioms paslaugoms teikti, išlaidos turi būti paskirstytos atitinkamai kaip visų įstaigos išlaidų ir visų ne viešojo pobūdžio paslaugų teikimo išlaidų skirtumas. Tarybos pirmininkas kartą per metus už LRT veiklą atsiskaito Seimo posėdyje.
+6. Taryba kiekvienais metais iki gegužės 30 dienos paskelbia ir pateikia Seimui metinę LRT veiklos ataskaitą. Šioje ataskaitoje pateikiamos pajamų ir išlaidų sąmatų vykdymo ataskaitos. LRT veiklos ataskaitoje privalo būti detalūs duomenys apie finansavimo šaltinių skaičių ir visų pajamų, kurios buvo gautos ne iš viešojo pobūdžio paslaugų teikimo, dydį, taip pat nurodytos išlaidos, susijusios su ne viešojo pobūdžio paslaugų teikimu. Kai LRT ištekliai naudojami ir viešosioms, ir ne viešosioms paslaugoms teikti, išlaidos turi būti paskirstytos atitinkamai kaip visų įstaigos išlaidų ir visų ne viešojo pobūdžio paslaugų teikimo išlaidų skirtumas. Tarybos pirmininkas kartą per metus už LRT veiklą atsiskaito Seimo posėdyje.
+Straipsnio dalies pakeitimai:
+[Nr. XV-981](../../pakeitimai/2026/XV-981.md), 2026-06-02, paskelbta TAR 2026-06-12, i. k. 2026-10323
 
 12 straipsnis. Tarybos posėdžiai ir nutarimų priėmimas
 
@@ -231,7 +266,9 @@ Straipsnio punkto pakeitimai:
 
 4. Tarybos posėdžiai turi būti protokoluojami, išskyrus įstatymuose nustatytas išimtis.
 
-5. Tarybos darbo reglamente nustatytais atvejais gali būti rengiami vieši Tarybos posėdžiai, kurie gali būti tiesiogiai transliuojami LRT interneto svetainėje.
+5. Tarybos posėdžiai yra vieši ir tiesiogiai transliuojami LRT interneto svetainėje, išskyrus atvejus, kai posėdžiuose nagrinėjami klausimai, susiję su informacija, kurios viešinimas įstatymų nustatyta tvarka draudžiamas ar ribojamas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-981](../../pakeitimai/2026/XV-981.md), 2026-06-02, paskelbta TAR 2026-06-12, i. k. 2026-10323
 
 6. Tarybos nutarimai skelbiami LRT interneto svetainėje LRT įstatuose nustatyta tvarka.
 
@@ -239,9 +276,10 @@ Straipsnio punkto pakeitimai:
 
 1. LRT vadovauja ir jam atstovauja LRT generalinis direktorius. Generalinis direktorius atsako už LRT veiklą, LRT parengtas ir transliuojamas programas, taip pat už Tarybos nutarimų įgyvendinimą.
 
-2. LRT generalinį direktorių viešo konkurso būdu 5 metams į pareigas skiria ir iš pareigų atleidžia Taryba atviru balsavimu. Nesurinkus reikiamo balsų skaičiaus, rengiamas naujas konkursas. Generaliniu direktoriumi gali būti skiriamas tik nepriekaištingos reputacijos Lietuvos Respublikos pilietis, įgijęs aukštąjį universitetinį arba jam prilygintą išsilavinimą, turintis magistro kvalifikacinį laipsnį arba jam prilygintą aukštojo mokslo kvalifikaciją ir 5 metų vadovaujamojo darbo patirtį. Asmuo nelaikomas nepriekaištingos reputacijos, jeigu jis neatitinka Valstybės tarnybos įstatyme įstaigų vadovams ar asmenims, pretenduojantiems tapti įstaigų vadovais, nustatytų nepriekaištingos reputacijos reikalavimų.
+2. LRT generalinį direktorių viešo konkurso būdu 5 metams į pareigas skiria ir iš pareigų atleidžia Taryba. Kandidatų į LRT generalinio direktoriaus pareigas atrankos kriterijai, kandidatų sąrašas ir viešo konkurso rezultatai skelbiami viešai. Taryba privalo viešai paskelbti balsavimo rezultatus ne vėliau kaip per 5 darbo dienas nuo įvykusio balsavimo dėl LRT generalinio direktoriaus skyrimo dienos. Nesurinkus reikiamo balsų skaičiaus, rengiamas naujas konkursas. LRT generaliniu direktoriumi gali būti skiriamas tik nepriekaištingos reputacijos Lietuvos Respublikos pilietis, įgijęs aukštąjį universitetinį išsilavinimą, turintis magistro kvalifikacinį laipsnį arba jam prilygintą aukštojo mokslo kvalifikaciją ir 5 metų vadovaujamojo darbo patirtį valdymo ir administravimo, mokslo, žiniasklaidos arba kultūros srityse. Asmuo nelaikomas nepriekaištingos reputacijos, jeigu jis neatitinka Valstybės tarnybos įstatyme įstaigų vadovams ar asmenims, pretenduojantiems tapti įstaigų vadovais, nustatytų nepriekaištingos reputacijos reikalavimų. Tas pats asmuo LRT generalinio direktoriaus pareigas gali eiti ne daugiau kaip dvi kadencijas iš eilės.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2695](../../pakeitimai/2024/XIV-2695.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10828
+[Nr. XV-981](../../pakeitimai/2026/XV-981.md), 2026-06-02, paskelbta TAR 2026-06-12, i. k. 2026-10323
 
 3. LRT generalinio direktoriaus pavaduotoju gali būti skiriamas tik nepriekaištingos reputacijos Lietuvos Respublikos pilietis, įgijęs aukštąjį universitetinį arba jam prilygintą išsilavinimą, turintis magistro kvalifikacinį laipsnį arba jam prilygintą aukštojo mokslo kvalifikaciją ir 5 metų vadovaujamojo darbo patirtį. Asmuo nelaikomas nepriekaištingos reputacijos, jeigu jis neatitinka Valstybės tarnybos įstatyme valstybės tarnautojams nustatytų nepriekaištingos reputacijos reikalavimų. Generalinio direktoriaus pavaduotojai skiriami į pareigas generalinio direktoriaus kadencijos laikotarpiui.
 Straipsnio dalies pakeitimai:
@@ -251,15 +289,31 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2695](../../pakeitimai/2024/XIV-2695.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10828
 
-5. LRT generalinis direktorius dėl nepasitikėjimo juo gali būti atleistas iš pareigų nepasibaigus jo įgaliojimų laikui tik tuo atveju, jeigu Taryba pareikštą nepasitikėjimą grindžia viešuoju interesu ir jeigu už tokį nepasitikėjimą balsuoja ne mažiau kaip 2/3 visų Tarybos narių.
+5. LRT generalinis direktorius gali būti atleistas iš pareigų nepasibaigus įgaliojimų laikui ne mažiau kaip 2/3 visų Tarybos narių balsų dauguma, jeigu:
+
+1) jeigu jis nebeatitinka nepriekaištingos reputacijos reikalavimų ar šio straipsnio 4 dalyje nustatytų reikalavimų arba
+
+2) nustatoma, kad neatlikdamas šiame įstatyme jam nustatytų funkcijų arba netinkamai jas atlikdamas jis padarė šiurkštų darbo pareigų pažeidimą.
+
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2695](../../pakeitimai/2024/XIV-2695.md), 2024-06-06, paskelbta TAR 2024-06-13, i. k. 2024-10828
+[Nr. XV-981](../../pakeitimai/2026/XV-981.md), 2026-06-02, paskelbta TAR 2026-06-12, i. k. 2026-10323
 
-6. LRT generalinis direktorius gali atsistatydinti nepasibaigus jo kadencijai. Atsistatydinus generaliniam direktoriui, iš pareigų atleidžiami ir generalinio direktoriaus pavaduotojai.
+6. Sprendžiant dėl LRT generalinio direktoriaus atleidimo, generalinis direktorius privalo būti iš anksto apie tai informuotas, generaliniam direktoriui turi būti suteikiama galimybė raštu ir (arba) žodžiu pateikti paaiškinimus. Kai klausimas dėl LRT generalinio direktoriaus atleidimo sprendžiamas uždarame posėdyje, Tarybos posėdis turi būti protokoluojamas, o generalinis direktorius turi teisę susipažinti su posėdžio protokolu.
+Papildyta straipsnio dalimi:
+[Nr. XV-981](../../pakeitimai/2026/XV-981.md), 2026-06-02, paskelbta TAR 2026-06-12, i. k. 2026-10323
 
-7. Tarybai atsistatydinus in corpore, LRT generalinis direktorius, generalinio direktoriaus pavaduotojas (pavaduotojai) atleidžiami iš pareigų. Tarybai ar generaliniam direktoriui atsistatydinus arba pasibaigus generalinio direktoriaus kadencijai, jam mirus ar netekus Lietuvos Respublikos pilietybės, Taryba paveda generaliniam direktoriui ar kitam asmeniui laikinai eiti generalinio direktoriaus pareigas, iki bus paskirtas naujas generalinis direktorius.
+7. LRT generalinis direktorius gali atsistatydinti nepasibaigus jo kadencijai. Atsistatydinus generaliniam direktoriui, iš pareigų atleidžiami ir generalinio direktoriaus pavaduotojai.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-981](../../pakeitimai/2026/XV-981.md), 2026-06-02, paskelbta TAR 2026-06-12, i. k. 2026-10323
 
-8. LRT generalinio direktoriaus įgaliojimai nutrūksta, kai:
+8. Tarybai atsistatydinus in corpore, LRT generalinis direktorius, generalinio direktoriaus pavaduotojas (pavaduotojai) atleidžiami iš pareigų. Tarybai ar generaliniam direktoriui atsistatydinus arba pasibaigus generalinio direktoriaus kadencijai, jam mirus ar netekus Lietuvos Respublikos pilietybės, Taryba paveda generaliniam direktoriui ar kitam asmeniui laikinai eiti generalinio direktoriaus pareigas, iki bus paskirtas naujas generalinis direktorius.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-981](../../pakeitimai/2026/XV-981.md), 2026-06-02, paskelbta TAR 2026-06-12, i. k. 2026-10323
+
+9. LRT generalinio direktoriaus įgaliojimai nutrūksta, kai:
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-981](../../pakeitimai/2026/XV-981.md), 2026-06-02, paskelbta TAR 2026-06-12, i. k. 2026-10323
 
 1) pasibaigus jo kadencijai jis atleidžiamas iš pareigų;
 
@@ -343,7 +397,9 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XIV-2019](../../pakeitimai/2023/XIV-2019.md), 2023-05-25, paskelbta TAR 2023-05-31, i. k. 2023-10705
 
-6) atsako į LRT generalinio direktoriaus ar Tarybos pateiktus klausimus, susijusius su LRT žurnalistų profesine etika;
+6) pateikia nuomonę dėl LRT generalinio direktoriaus ar Tarybos pateiktų klausimų, susijusių su LRT žurnalistų profesine etika;
+Straipsnio punkto pakeitimai:
+[Nr. XV-981](../../pakeitimai/2026/XV-981.md), 2026-06-02, paskelbta TAR 2026-06-12, i. k. 2026-10323
 
 7) teikia siūlymus dėl LRT žurnalistų etikos kodekso pakeitimo;
 
@@ -605,3 +661,8 @@ Lietuvos Respublikos Lietuvos nacionalinio radijo ir televizijos įstatymo Nr. I
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-618](../../pakeitimai/2025/XV-618.md), 2025-11-27, paskelbta TAR 2025-12-02, i. k. 2025-20539
 Lietuvos Respublikos Lietuvos nacionalinio radijo ir televizijos įstatymo Nr. I-1571 11 ir 19 straipsnių pakeitimo įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-981](../../pakeitimai/2026/XV-981.md), 2026-06-02, paskelbta TAR 2026-06-12, i. k. 2026-10323
+Lietuvos Respublikos Lietuvos nacionalinio radijo ir televizijos įstatymo Nr. I-1571 pakeitimo įstatymas
