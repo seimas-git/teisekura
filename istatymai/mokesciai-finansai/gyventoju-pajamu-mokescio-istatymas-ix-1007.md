@@ -1142,7 +1142,10 @@ Straipsnio dalies pakeitimai:
 [Nr. XIV-2383](../../pakeitimai/2023/XIV-2383.md), 2023-12-19, paskelbta TAR 2023-12-23, i. k. 2023-25334
 [Nr. XV-32](../../pakeitimai/2024/XIV-2803.md), 2024-12-05, paskelbta TAR 2024-12-12, i. k. 2024-22084
 
-7. GMP yra lygios gyventojo mokestinio laikotarpio apmokestinamųjų pajamų, išskyrus apmokestinamąsias pajamas, kurioms taikomas šio Įstatymo 6 straipsnio 2 dalyje nustatytas mokesčio tarifas, pajamas, nuo kurių mokestis sumokėtas įsigyjant verslo liudijimą, taip pat išmokas, mokamas pasibaigus ar nutraukus gyvybės draudimo ar pensijų kaupimo sutartį, neviršijančias sumokėtų įmokų dydžio, sumai, neatėmus šio Įstatymo 21 straipsnyje nurodytų išlaidų ir gyventojui taikytino MNPD.
+7. GMP yra lygios gyventojo mokestinio laikotarpio apmokestinamųjų pajamų, išskyrus apmokestinamąsias pajamas, kurioms taikomas šio Įstatymo 6 straipsnio 7 dalyje nustatytas mokesčio tarifas, pajamas, nuo kurių mokestis sumokėtas įsigyjant verslo liudijimą, taip pat išmokas, mokamas pasibaigus ar nutraukus gyvybės draudimo ar pensijų kaupimo sutartį, neviršijančias sumokėtų įmokų dydžio, sumai, neatėmus šio Įstatymo 21 straipsnyje nurodytų išlaidų ir gyventojui taikytino MNPD.
+TAR pastaba: 20 straipsnio 7 dalies nuostatos taikomos apskaičiuojant ir deklaruojant 2026 metų mokestinio laikotarpio pajamas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-985](../../pakeitimai/2026/XV-985.md), 2026-06-04, paskelbta TAR 2026-06-10, i. k. 2026-10160
 
 8. Tais atvejais, kai su darbo santykiais arba jų esmę atitinkančiais santykiais susijusios pajamos gaunamos už laikotarpį, ilgesnį kaip vienas mokestinio laikotarpio mėnuo, su darbo santykiais arba jų esmę atitinkančiais santykiais susijusios pajamos apskaičiuojamos atskirai už kiekvieną mokestinio laikotarpio mėnesį, už kurį šios pajamos buvo apskaičiuotos išmokėti, taikant to mokestinio laikotarpio mėnesio NPD.
 
@@ -2240,3 +2243,8 @@ Lietuvos Respublikos gyventojų pajamų mokesčio įstatymo Nr. IX-1007 18, 18-1
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-838](../../pakeitimai/2026/XV-838.md), 2026-04-23, paskelbta TAR 2026-04-30, i. k. 2026-07190
 Lietuvos Respublikos gyventojų pajamų mokesčio įstatymo Nr. IX-1007 17 straipsnio pakeitimo įstatymas
+
+49.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-985](../../pakeitimai/2026/XV-985.md), 2026-06-04, paskelbta TAR 2026-06-10, i. k. 2026-10160
+Lietuvos Respublikos gyventojų pajamų mokesčio įstatymo Nr. IX-1007 20 straipsnio pakeitimo įstatymas
