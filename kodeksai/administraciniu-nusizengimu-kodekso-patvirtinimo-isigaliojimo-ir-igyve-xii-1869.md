@@ -2054,10 +2054,11 @@ Straipsnio pakeitimai:
 
 120 straipsnis. Kreditorių teisių pažeidimas
 
-1. Kreditorių teisių pažeidimas (kreditorių reikalavimų tenkinimo eilės ir tvarkos pažeidimas, pareiškimo dėl bankroto bylos iškėlimo nepateikimas ar pavėluotas pateikimas teismui, kreditorių susirinkimų nesušaukimas įstatymuose numatytais atvejais)
+1. Kreditorių teisių pažeidimas (kreditorių reikalavimų tenkinimo eilės ir tvarkos pažeidimas, kreditorių susirinkimų nesušaukimas įstatymuose numatytais atvejais)
 užtraukia baudą juridinių asmenų vadovams ar kitiems atsakingiems asmenims nuo vieno tūkstančio keturių šimtų iki trijų tūkstančių eurų.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2365](../pakeitimai/2016/XII-2365.md), 2016-05-19, paskelbta TAR 2016-05-27, i. k. 2016-14163
+[Nr. XV-988](../pakeitimai/2026/XV-988.md), 2026-06-04, paskelbta TAR 2026-06-12, i. k. 2026-10325
 
 2. Šio straipsnio 1 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
 užtraukia baudą nuo dviejų tūkstančių septynių šimtų iki šešių tūkstančių eurų.
@@ -15491,3 +15492,8 @@ Lietuvos Respublikos administracinių nusižengimų kodekso 476 straipsnio ir pr
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-970](../pakeitimai/2026/XV-782.md), 2026-05-21, paskelbta TAR 2026-05-25, i. k. 2026-08788
 Lietuvos Respublikos administracinių nusižengimų kodekso 99, 589 straipsnių ir priedo pakeitimo įstatymas
+
+286.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-988](../pakeitimai/2026/XV-988.md), 2026-06-04, paskelbta TAR 2026-06-12, i. k. 2026-10325
+Lietuvos Respublikos administracinių nusižengimų kodekso 120 straipsnio pakeitimo įstatymas
