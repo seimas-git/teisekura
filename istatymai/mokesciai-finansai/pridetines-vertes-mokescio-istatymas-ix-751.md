@@ -3404,9 +3404,13 @@ SPECIALI IMPORTO PVM DEKLARAVIMO IR MOKĖJIMO PROCEDŪRA
 
 1. Asmuo, pateikiantis prekes muitinei, kiekvienam kalendoriniam mėnesiui pasibaigus turi muitinei elektroninėmis priemonėmis pateikti ataskaitą, kurioje nurodoma informacija apie importo PVM, surinktą taikant specialią importo PVM procedūrą. Šiai ataskaitai užpildyti reikalingus duomenis, ataskaitos užpildymo ir pateikimo tvarką nustato Muitinės departamentas.
 
-2. Šio straipsnio 1 dalyje nurodytoje ataskaitoje nurodytas importo PVM sumokamas ir jo sumokėjimas užtikrinamas šio Įstatymo 94 straipsnyje nustatyta tvarka.
+2. Taikant specialią importo PVM procedūrą importo PVM sumokamas ir jo sumokėjimas užtikrinamas šio Įstatymo 94 straipsnyje nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-984](../../pakeitimai/2026/XV-984.md), 2026-06-04, paskelbta TAR 2026-06-10, i. k. 2026-10159
 
-3. Neatsižvelgiant į tai, ar asmuo, pateikiantis prekes muitinei, surinko importo PVM iš asmens, kuriam skirtos prekės, jis, laikydamasis šio Įstatymo 94 straipsnyje nustatytos importo PVM sumokėjimo tvarkos, importo PVM turi sumokėti ne vėliau kaip iki antro mėnesio, einančio po mėnesio, kurį atsirado prievolė mokėti importo PVM, pabaigos.
+3. Neteko galios nuo 2026-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-984](../../pakeitimai/2026/XV-984.md), 2026-06-04, paskelbta TAR 2026-06-10, i. k. 2026-10159
 
 4. Jeigu importo PVM nebuvo surinktas dėl to, kad prekės nebuvo įteiktos asmeniui, kuriam jos buvo skirtos, asmuo, pateikęs prekes muitinei, turi teisę pateikti prašymą muitinei muitų teisės aktų nustatyta tvarka atsisakyti išieškoti importo PVM arba, jeigu jis jau buvo sumokėtas, grąžinti šį importo PVM.
 
@@ -4274,3 +4278,8 @@ Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo Nr. IX-751 2, 15, 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-324](../../pakeitimai/2025/XV-287--2026-01-01.md), 2025-06-25, paskelbta TAR 2025-06-27, i. k. 2025-11756
 Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo Nr. IX-751 21 straipsnio pakeitimo įstatymas
+
+38.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-984](../../pakeitimai/2026/XV-984.md), 2026-06-04, paskelbta TAR 2026-06-10, i. k. 2026-10159
+Lietuvos Respublikos pridėtinės vertės mokesčio įstatymo Nr. IX-751 115-17 straipsnio pakeitimo įstatymas
