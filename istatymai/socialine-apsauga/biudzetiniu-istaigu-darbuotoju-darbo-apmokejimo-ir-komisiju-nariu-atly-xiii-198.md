@@ -41,6 +41,10 @@ Straipsnio dalies pakeitimai:
 
 3. Šio įstatymo II ir III skyriai netaikomi komisijų nariams.
 
+4. Šio įstatymo nuostatos suderintos su Europos Sąjungos teisės aktais, nurodytais šio įstatymo 3 priede.
+Papildyta straipsnio dalimi:
+[Nr. XV-972](../../pakeitimai/2026/XV-972.md), 2026-05-21, paskelbta TAR 2026-05-25, i. k. 2026-08790
+
 II SKYRIUS
 DARBUOTOJŲ PAREIGYBĖS
 
@@ -140,7 +144,9 @@ Straipsnio dalies pakeitimai:
 
 4. Kolektyvinėje sutartyje gali būti numatytos palankesnės apmokėjimo už darbą poilsio ir švenčių dienomis, nakties ir viršvalandinį darbą bei budėjimą sąlygos.
 
-5. Darbo apmokėjimo sistema nustatoma kolektyvinėje sutartyje. Jeigu nėra tai nustatančios kolektyvinės sutarties, darbo apmokėjimo sistemą privalo nustatyti ir padaryti ją prieinamą susipažinti visiems darbuotojams biudžetinės įstaigos vadovas. Darbo apmokėjimo sistema nustatoma atsižvelgiant į Vyriausybės tvirtinamas darbo apmokėjimo sistemos nustatymo rekomendacijas. Darbo apmokėjimo sistemoje, atsižvelgiant į šio įstatymo ir Darbo kodekso nuostatas, detalizuojami biudžetinės įstaigos pareigybių sąraše esančių pareigybių pareiginės algos koeficiento, viršijančio šio įstatymo 1 priede nustatytą minimalų pareiginės algos koeficientą, dydžio nustatymo kriterijai (darbo patirtis, išsilavinimas, veiklos sudėtingumas, atsakomybės ir savarankiškumo lygis, papildomų įgūdžių ar žinių, svarbių einamoms pareigoms, turėjimas, darbo sąlygos ar kiti kriterijai) ir, atsižvelgiant į juos, nustatomi didžiausi pareiginės algos koeficientų dydžiai, konkrečių pareigybių pareiginės algos koeficientų intervalai, taip pat priemokų dydžiai ir jų skyrimo tvarka, kintamosios dalies dydžiai ir jos skyrimo tvarka (jeigu tokia darbo užmokesčio sudedamoji dalis yra numatyta), piniginių išmokų dydžiai, skyrimo atvejai (už atliktą darbą ar siekiant paskatinti) ir tvarka. Savininko teises ir pareigas įgyvendinanti institucija nustato savo valdymo sričiai priskirtų biudžetinių įstaigų vadovų darbo apmokėjimo sistemą; joje detalizuojami biudžetinės įstaigos vadovo pareiginės algos koeficiento nustatymo kriterijai (biudžetinės įstaigos veiklos pobūdis, jos dydis, jos veiklos ir sprendimų galiojimo ribos ar kiti kriterijai) ir, atsižvelgiant į juos, nustatomi pareiginės algos koeficientų dydžiai ar jų intervalai, taip pat priemokų dydžiai ir jų skyrimo tvarka, kintamosios dalies dydžiai ir skyrimo tvarka (jeigu tokia darbo užmokesčio sudedamoji dalis yra numatyta), piniginių išmokų dydžiai, skyrimo atvejai (už atliktą darbą ar siekiant paskatinti) ir tvarka. Prieš biudžetinės įstaigos vadovui nustatant ar keičiant darbo apmokėjimo sistemą, Darbo kodekso nustatyta tvarka turi būti atliktos informavimo ir konsultavimo procedūros.
+5. Darbo apmokėjimo sistema nustatoma kolektyvinėje sutartyje ir taikoma visiems biudžetinės įstaigos darbuotojams. Jeigu nėra darbo apmokėjimo sistemą nustatančios kolektyvinės sutarties, darbo apmokėjimo sistemą privalo nustatyti biudžetinės įstaigos vadovas. Prieš darbo apmokėjimo sistemos nustatymą ar keitimą biudžetinės įstaigos vadovas Darbo kodekso nustatyta tvarka turi atlikti informavimo ir konsultavimo procedūras. Darbo apmokėjimo sistema viešai skelbiama biudžetinės įstaigos interneto svetainėje. Darbo apmokėjimo sistema nustatoma atsižvelgiant į Vyriausybės tvirtinamas darbo apmokėjimo sistemos nustatymo rekomendacijas. Darbo apmokėjimo sistemoje pareigybės, esančios biudžetinės įstaigos pareigybių sąraše, turi būti suskirstytos į pareigybių lygmenis (pakopas) pagal objektyvius ir lyties požiūriu neutralius kriterijus, apimančius įgūdžius (įskaitant įgūdžius, susijusius su bendravimo, bendradarbiavimo įgūdžiais, konfliktų sprendimu, gebėjimu dirbti su kitais žmonėmis ir svarbius atliekant darbo funkciją), kvalifikaciją, pastangas (fizinių, protinių ir emocinių resursų kiekis, reikalingas užduotims pagal pareigybės aprašymą atlikti), atsakomybę, darbo sąlygas (darbo aplinka, intensyvumas, rizika, fiziniai ir psichologiniai veiksniai), ir, jeigu tikslinga, kitus svarbius kriterijus. Pareigybės, kurioms priskirtas toks pats ar vienodos vertės darbas, kaip jis apibrėžiamas Darbo kodekso 140 straipsnyje, priskiriamos tam pačiam pareigybių lygmeniui (pakopai). Darbo apmokėjimo sistemoje, atsižvelgiant į šio įstatymo nuostatas, pagal objektyvius ir lyties požiūriu neutralius kriterijus (darbo patirtį, išsilavinimą, veiklos sudėtingumą, atsakomybės ir savarankiškumo lygį, papildomų įgūdžių ar žinių, svarbių einant pareigas, turėjimą, darbo sąlygas ar kitus kriterijus) turi būti nustatyti kiekvieno pareigybių lygmens (pakopos) arba kiekvienos pareigybės pareiginės algos koeficientų, viršijančių šio įstatymo 1 priede nustatytą minimalų pareiginės algos koeficientą, dydžiai ar jų intervalai (minimali ir maksimali intervalų riba), priemokų dydžiai ir jų skyrimo tvarka, kintamosios dalies dydžiai ir jos skyrimo tvarka (jeigu tokia darbo užmokesčio sudedamoji dalis numatyta), piniginių išmokų dydžiai, jų skyrimo atvejai (už atliktą darbą ar siekiant paskatinti) ir tvarka, pareiginės algos didinimo kriterijai ir tvarka. Savininko teises ir pareigas įgyvendinanti institucija nustato jos valdymo sričiai priskirtų biudžetinių įstaigų vadovų darbo apmokėjimo sistemą, kurioje biudžetinių įstaigų vadovų pareigybės turi būti suskirstytos į pareigybių lygmenis (pakopas) pagal objektyvius ir lyties požiūriu neutralius kriterijus, apimančius įgūdžius (įskaitant įgūdžius, susijusius su bendravimo, bendradarbiavimo įgūdžiais, konfliktų sprendimu, gebėjimu dirbti su kitais žmonėmis ir svarbius atliekant darbo funkciją), kvalifikaciją, pastangas (fizinių, protinių ir emocinių resursų kiekis, reikalingas užduotims pagal pareigybės aprašymą atlikti), atsakomybę, darbo sąlygas, biudžetinės įstaigos veiklos pobūdį, jos dydį, veiklos ir sprendimų galiojimo ribas, ir, jeigu tikslinga, kitus svarbius kriterijus. Šioje darbo apmokėjimo sistemoje taip pat turi būti nurodyti objektyvūs, lyties požiūriu neutralūs biudžetinės įstaigos vadovo pareigybės pareiginės algos koeficiento nustatymo kriterijai (darbo patirtis, išsilavinimas, veiklos sudėtingumas, atsakomybės ir savarankiškumo lygis, papildomų įgūdžių ir žinių, svarbių einant pareigas, turėjimas, darbo sąlygos ir kt.) ir, atsižvelgiant į juos, nustatyti pareiginės algos koeficientų dydžiai ar jų intervalai (minimali ir maksimali intervalų riba), priemokų dydžiai ir jų skyrimo tvarka, kintamosios dalies dydžiai ir jos skyrimo tvarka (jeigu tokia darbo užmokesčio sudedamoji dalis numatyta), piniginių išmokų dydžiai, jų skyrimo atvejai (už atliktą darbą ar siekiant paskatinti) ir tvarka, pareiginės algos didinimo kriterijai ir tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-972](../../pakeitimai/2026/XV-972.md), 2026-05-21, paskelbta TAR 2026-05-25, i. k. 2026-08790
 
 6 straipsnis. Pareiginė alga
 
@@ -1333,6 +1339,20 @@ Punkto pakeitimai:
 
 _____________________
 
+Lietuvos Respublikos
+biudžetinių įstaigų darbuotojų darbo apmokėjimo
+ir komisijų narių atlygio už darbą įstatymo
+3 priedas
+
+ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
+
+2023 m. gegužės 10 d. Europos Parlamento ir Tarybos direktyva (ES) 2023/970, kuria, nustatant darbo užmokesčio skaidrumo ir vykdymo užtikrinimo mechanizmus, griežčiau taikomas vienodo vyrų ir moterų darbo užmokesčio už vienodą arba vienodos vertės darbą principas.
+
+__________________
+
+Papildyta priedu:
+[Nr. XV-972](../../pakeitimai/2026/XV-972.md), 2026-05-21, paskelbta TAR 2026-05-25, i. k. 2026-08790
+
 Pakeitimai:
 
 1.
@@ -1454,3 +1474,8 @@ Lietuvos Respublikos biudžetinių įstaigų darbuotojų darbo apmokėjimo ir ko
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-682](../../pakeitimai/2025/XV-682.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22571
 Lietuvos Respublikos biudžetinių įstaigų darbuotojų darbo apmokėjimo ir komisijų narių atlygio už darbą įstatymo Nr. XIII-198 2, 4, 6, 7, 9 straipsnių ir 1, 2 priedų pakeitimo įstatymas
+
+25.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-972](../../pakeitimai/2026/XV-972.md), 2026-05-21, paskelbta TAR 2026-05-25, i. k. 2026-08790
+Lietuvos Respublikos biudžetinių įstaigų darbuotojų darbo apmokėjimo ir komisijų narių atlygio už darbą įstatymo Nr. XIII-198 1, 5 straipsnių pakeitimo ir Įstatymo papildymo 3 priedu įstatymas
