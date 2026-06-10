@@ -1453,6 +1453,9 @@ Straipsnio pakeitimai:
 2. Liudytojui, kuris be svarbios priežasties neatvyksta pas ikiteisminio tyrimo pareigūną, prokurorą ar į teismą arba be teisėto pagrindo atsisako ar vengia duoti parodymus, gali būti taikomos šio Kodekso 163 straipsnyje numatytos procesinės prievartos priemonės.
 
 3. Liudytojui, kuris be svarbios priežasties neatvyksta į teismą arba be teisėto pagrindo atsisako ar vengia duoti parodymus, teisėjas ar teismas taip pat gali paskirti šio Kodekso 163 straipsnio 1 dalyje numatytą areštą.
+TAR pastaba. Pripažinti, kad Lietuvos Respublikos bausmių vykdymo kodekso 83 straipsnio 3 punktas (2024 m. gegužės 7 d. redakcija, TAR, 2024-05-13, Nr. 8758, identifikacinis kodas 2024-08758) prieštarauja konstituciniam teisinės valstybės principui.
+Straipsnio dalies pakeitimai:
+[Nr. KT44-A-N4/2026](../pakeitimai/2026/KT44-A-N4_2026.md), 2026-06-11, paskelbta TAR 2026-06-11, i. k. 2026-10256
 
 4. Už melagingų parodymų davimą liudytojas atsako pagal Lietuvos Respublikos baudžiamojo kodekso 235 straipsnį.
 
@@ -8096,3 +8099,8 @@ Dėl Lietuvos Respublikos baudžiamojo proceso kodekso 452 straipsnio 1 dalies (
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-962](../pakeitimai/2026/XV-962.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08554
 Lietuvos Respublikos baudžiamojo proceso kodekso 310, 324 ir 385 straipsnių pakeitimo įstatymas
+
+82.
+Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
+[Nr. KT44-A-N4/2026](../pakeitimai/2026/KT44-A-N4_2026.md), 2026-06-11, paskelbta TAR 2026-06-11, i. k. 2026-10256
+Dėl Lietuvos Respublikos bausmių vykdymo kodekso 83 straipsnio 3 punkto (2024 m. gegužės 7 d. redakcija) atitikties Lietuvos Respublikos Konstitucijai
