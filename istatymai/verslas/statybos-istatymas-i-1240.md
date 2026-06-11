@@ -158,7 +158,9 @@ Straipsnio dalies pakeitimai:
 
 37. Pastatas – apdengtas stogu statinys, kurio didžiausią dalį sudaro patalpos.
 
-38. Pastato atnaujinimas (modernizavimas) – statybos darbai, kuriais atkuriamos ar pagerinamos pastato ir (ar) jo inžinerinių sistemų fizinės ir energinės savybės ir (ar) kuriais užtikrinamas iš atsinaujinančių energijos šaltinių gaunamos energijos naudojimas.
+38. Pastato atnaujinimas (modernizavimas) – Lietuvos Respublikos valstybės biudžeto lėšomis, įskaitant Europos Sąjungos ir kitos tarptautinės finansinės paramos ir bendrojo finansavimo lėšas, valstybės vardu pasiskolintomis arba valstybės garantuotų paskolų lėšomis, valstybės pinigų fondų lėšomis, savivaldybių biudžetų lėšomis finansuojami pastato projektavimo ir statybos darbai, kurie aplinkos ministro nustatyta tvarka atliekami vienu ar keliais etapais ir kuriais atkuriamos ar pagerinamos pastato ir (ar) jo inžinerinių sistemų fizinės ir energinės savybės, ir (ar) kuriais užtikrinamas iš atsinaujinančių energijos šaltinių gaunamos energijos naudojimas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1034](../../pakeitimai/2026/XV-1034.md), 2026-06-11, paskelbta TAR 2026-06-26, i. k. 2026-11111
 
 39. Pastato energinio naudingumo sertifikavimas – teisės aktų reglamentuota procedūra, apimanti pastato energijos suvartojimo nustatymą, pastato energinio naudingumo įvertinamą ir priskyrimą prie energinio naudingumo klasės, taip pat pastato energinio naudingumo sertifikato išdavimą.
 
@@ -374,13 +376,18 @@ Straipsnio dalies pakeitimai:
 
 111. Vietiniai inžineriniai tinklai – inžineriniai tinklai kartu su maitinimo šaltiniais, skirti vieno vartotojo ar grupės vartotojų poreikiams tenkinti.
 
+1111. Visai netaršus pastatas – labai didelio energinio naudingumo pastatas, kuriam reikalingas labai mažas energijos kiekis ir kuris visai neišskiria anglies dioksido iš iškastinio kuro, o jį eksploatuojant išmetamas šiltnamio efektą sukeliančių dujų kiekis yra nulinis arba labai mažas pagal aplinkos ministro tvirtinamuose normatyviniuose statybos techniniuose dokumentuose nustatytus rodiklius.
+Papildyta straipsnio dalimi:
+[Nr. XV-1034](../../pakeitimai/2026/XV-1034.md), 2026-06-11, paskelbta TAR 2026-06-26, i. k. 2026-11111
+
 112. Ženklas CE – kaip apibrėžta 2008 m. liepos 9 d. Europos Parlamento ir Tarybos reglamente (EB) Nr. 765/2008, nustatančiame su gaminių prekyba susijusius akreditavimo ir rinkos priežiūros reikalavimus ir panaikinančiame Reglamentą (EEB) Nr. 339/93.
 
-113. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Architektūros įstatyme, Lietuvos Respublikos architektų rūmų įstatyme, Lietuvos Respublikos autorių teisių ir gretutinių teisių įstatyme, Lietuvos Respublikos branduolinės energijos įstatyme, Lietuvos Respublikos elektroninių ryšių įstatyme, Lietuvos Respublikos geodezijos ir kartografijos įstatyme, Lietuvos Respublikos gynybos ir saugumo pramonės įstatyme, Lietuvos Respublikos investicijų įstatyme, Lietuvos Respublikos laisvųjų ekonominių zonų pagrindų įstatyme, Nekilnojamojo kultūros paveldo apsaugos įstatyme, Lietuvos Respublikos nekilnojamojo turto kadastro įstatyme, Lietuvos Respublikos nekilnojamojo turto registro įstatyme, Lietuvos Respublikos pajūrio juostos įstatyme, Lietuvos Respublikos paslaugų įstatyme, Lietuvos Respublikos planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatyme, Lietuvos Respublikos saugomų teritorijų įstatyme, Lietuvos Respublikos savivaldybių infrastruktūros plėtros įstatyme, Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatyme, Lietuvos Respublikos teritorijų planavimo įstatyme, Lietuvos Respublikos teritorijų planavimo ir statybos valstybinės priežiūros įstatyme, Lietuvos Respublikos ūkininko ūkio įstatyme, Lietuvos Respublikos valstybės ir tarnybos paslapčių įstatyme, Lietuvos Respublikos viešojo administravimo įstatyme, Lietuvos Respublikos žemės įstatyme.
+113. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Architektūros įstatyme, Lietuvos Respublikos architektų rūmų įstatyme, Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatyme, Lietuvos Respublikos autorių teisių ir gretutinių teisių įstatyme, Lietuvos Respublikos biudžeto sandaros įstatyme, Lietuvos Respublikos branduolinės energijos įstatyme, Lietuvos Respublikos elektroninių ryšių įstatyme, Lietuvos Respublikos geodezijos ir kartografijos įstatyme, Lietuvos Respublikos gynybos ir saugumo pramonės įstatyme, Lietuvos Respublikos investicijų įstatyme, Lietuvos Respublikos laisvųjų ekonominių zonų pagrindų įstatyme, Nekilnojamojo kultūros paveldo apsaugos įstatyme, Lietuvos Respublikos nekilnojamojo turto kadastro įstatyme, Lietuvos Respublikos nekilnojamojo turto registro įstatyme, Lietuvos Respublikos pajūrio juostos įstatyme, Lietuvos Respublikos paslaugų įstatyme, Lietuvos Respublikos planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatyme, Lietuvos Respublikos saugomų teritorijų įstatyme, Lietuvos Respublikos savivaldybių infrastruktūros plėtros įstatyme, Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatyme, Lietuvos Respublikos teritorijų planavimo įstatyme, Lietuvos Respublikos teritorijų planavimo ir statybos valstybinės priežiūros įstatyme, Lietuvos Respublikos ūkininko ūkio įstatyme, Lietuvos Respublikos valstybės iždo įstatyme, Lietuvos Respublikos valstybės ir tarnybos paslapčių įstatyme, Lietuvos Respublikos valstybės skolos įstatyme, Lietuvos Respublikos viešojo administravimo įstatyme, Lietuvos Respublikos žemės įstatyme.
 Papildyta straipsnio dalimi:
 [Nr. XIV-2413](../../pakeitimai/2023/XIV-1754--2024-01-01.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25634
 Straipsnio dalies pakeitimai:
 [Nr. XV-479](../../pakeitimai/2025/XV-479.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17634
+[Nr. XV-1034](../../pakeitimai/2026/XV-1034.md), 2026-06-11, paskelbta TAR 2026-06-26, i. k. 2026-11111
 
 3 straipsnis. Teisė būti statytoju ir šios teisės įgyvendinimas
 
@@ -620,7 +627,13 @@ Straipsnio punkto pakeitimai:
 
 11) aplinkos ministro nustatyta tvarka vertina ir stebi techninio vertinimo įstaigų veiklą, skiria techninio vertinimo įstaigas, sustabdo jų paskyrimo galiojimą, panaikina paskyrimo galiojimo sustabdymą ir paskyrimą;
 
-12) atlieka šiame ir kituose įstatymuose jai pavestas funkcijas.
+12) organizuoja su pastatų energiniu naudingumu susijusių duomenų tvarkymą, jų analizę ir viešą prieinamumą;
+Papildyta straipsnio punktu:
+[Nr. XV-1034](../../pakeitimai/2026/XV-1034.md), 2026-06-11, paskelbta TAR 2026-06-26, i. k. 2026-11111
+
+13) atlieka šiame ir kituose įstatymuose jai pavestas funkcijas.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XV-1034](../../pakeitimai/2026/XV-1034.md), 2026-06-11, paskelbta TAR 2026-06-26, i. k. 2026-11111
 
 3. Vyriausybės įgaliotos institucijos ar įstaigos funkcijos, nurodytos šio straipsnio 2 dalyje, finansuojamos valstybės biudžeto lėšomis, pajamomis, gautomis iš įstaigos vykdomos veiklos, fizinių ar juridinių asmenų teikiamos paramos, kitomis teisėtai gautomis lėšomis.
 Straipsnio dalies pakeitimai:
@@ -635,7 +648,9 @@ Papildyta straipsniu:
 
 112 straipsnis. Statinio gyvavimo ciklo skaitmeninių duomenų reglamentavimas
 
-1. Vyriausybės ar jos įgaliotos institucijos nustatytais atvejais statinio gyvavimo ciklą apibūdinantys duomenys kuriami, tvarkomi, valdomi ir viešinami skaitmenine forma.
+1. Vyriausybės ar jos įgaliotos institucijos nustatytais atvejais ir tvarka statinio gyvavimo ciklą apibūdinantys duomenys kuriami, tvarkomi, valdomi ir viešinami skaitmenine forma.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1034](../../pakeitimai/2026/XV-1034.md), 2026-06-11, paskelbta TAR 2026-06-26, i. k. 2026-11111
 
 2. Vyriausybė ar jos įgaliota institucija tvirtina Nacionalinį statybos informacijos klasifikatorių ir nustato reikalavimus, taikomus statinio gyvavimo cikle naudojamiems duomenims kurti, tvarkyti, valdyti, viešinti, duomenų struktūrai sudaryti. Nustatydama šiuos reikalavimus, Vyriausybė ar jos įgaliota institucija nurodo atvejus ir tvarką, kada skaitmeniniai duomenys kuriami, tvarkomi, valdomi taikant statinio informacinį modeliavimą ir Nacionalinį statybos informacijos klasifikatorių.
 
@@ -1667,7 +1682,9 @@ f) nesudėtingajam II grupės statiniui rekonstruoti kultūros paveldo objekto t
 
 g) rekonstruojant nesudėtingąjį statinį į neypatingąjį ar ypatingąjį statinį;
 
-3) leidimas atnaujinti (modernizuoti) pastatą;
+3) leidimas atnaujinti (modernizuoti) ypatingąjį ar neypatingąjį statinį, kai atliekamas esminis statinio išvaizdos keitimas (esminiu statinio išvaizdos keitimu laikomi pakeitimai, kurie pagal aplinkos ministro nustatytus kriterijus reikšmingai paveikia statinio architektūrinę išraišką), išskyrus vienbučius ir dvibučius gyvenamuosius namus;
+Straipsnio punkto pakeitimai:
+[Nr. XV-1034](../../pakeitimai/2026/XV-1034.md), 2026-06-11, paskelbta TAR 2026-06-26, i. k. 2026-11111
 
 4) leidimas atlikti statinio kapitalinį remontą:
 
@@ -1751,6 +1768,10 @@ Papildyta straipsnio punktu:
 [Nr. XV-382](../../pakeitimai/2025/XIV-2994--2025-11-01.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12037
 Straipsnio punkto pakeitimai:
 [Nr. XV-479](../../pakeitimai/2025/XV-479.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17634
+
+9) atnaujinant (modernizuojant) ypatingąjį ar neypatingąjį statinį, išskyrus šio straipsnio 1 dalies 3 punkte nurodytus atvejus (kai privalomas statybą leidžiantis dokumentas).
+Papildyta straipsnio punktu:
+[Nr. XV-1034](../../pakeitimai/2026/XV-1034.md), 2026-06-11, paskelbta TAR 2026-06-26, i. k. 2026-11111
 
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2522](../../pakeitimai/2024/XIV-2413.md), 2024-03-28, paskelbta TAR 2024-04-03, i. k. 2024-06309
@@ -2857,25 +2878,33 @@ Papildyta straipsnio dalimi:
 
 8) avarinės būklės pastatams, kurių atnaujinimas atsižvelgus į sąnaudas, skaičiuojant per apytikrį avarinės būklės pastatų ekonominio gyvavimo ciklą, būtų nenaudingas.
 
+9) krašto apsaugos tikslams skirtiems pastatams, išskyrus pastatus, kuriuose įrengtos gyvenamosios ir administracinės paskirties patalpos.
+Papildyta straipsnio punktu:
+[Nr. XV-1034](../../pakeitimai/2026/XV-1034.md), 2026-06-11, paskelbta TAR 2026-06-26, i. k. 2026-11111
+
 3. Pastatų energinio naudingumo sertifikavimas privalomas:
 
 1) užbaigus naujų pastatų (jų dalių) statybą. Pastato energinio naudingumo sertifikavimas atliekamas užbaigus naujo pastato (jo dalies) statybą prieš surašant statybos užbaigimo aktą arba prieš teikiant deklaraciją apie statybos užbaigimą;
 
 2) užbaigus pastatų (jų dalių) rekonstravimą, atnaujinimą (modernizavimą) ar kapitalinį remontą, kai jų rekonstravimo, atnaujinimo (modernizavimo) ar kapitalinio remonto, kuriais atkuriamos ar pagerinamos pastato atitvarų ir (ar) inžinerinių sistemų fizinės ir energinės savybės, kaina sudaro daugiau kaip 25 procentus pastato vertės, neįskaitant žemės sklypo, ant kurio stovi pastatas, vertės. Jeigu kituose Lietuvos Respublikos įstatymuose nenustatyta kitaip, pastato energinio naudingumo sertifikavimas atliekamas užbaigus pastato rekonstravimą, atnaujinimą (modernizavimą) ar kapitalinį remontą prieš surašant statybos užbaigimo aktą arba prieš teikiant deklaraciją apie statybos užbaigimą;
 
-3) parduodant ar išnuomojant pastatus ir (ar) jų dalis (butus, kitos paskirties atskiro naudojimo patalpas). Statytojas (užsakovas) ar savininkas galimam naujam nuomininkui arba galimam pirkėjui privalo pateikti susipažinti, o pirkėjui arba naujam nuomininkui perduoti galiojantį pastato ar jo dalies energinio naudingumo sertifikatą arba jo kopiją. Vyriausybės arba jos įgaliotos institucijos nustatyta tvarka skelbimuose apie parduodamus ar išnuomojamus pastatus ir (ar) jų dalis turi būti nurodomas pastato energinio naudingumo sertifikate nurodytas energinio naudingumo rodiklis. Pastato dalies energinio naudingumo sertifikatas gali būti išduodamas vadovaujantis viso pastato su bendra šildymo sistema energinio naudingumo sertifikatu; daugiabučio pastato buto energinio naudingumo sertifikatas – tokio paties buto tame pačiame daugiabučiame pastate energinio naudingumo sertifikatu arba tipiniu Vyriausybės įgaliotos institucijos parengtu ir paskelbtu energinio naudingumo sertifikatu, priskiriant žemiausią energinio naudingumo klasę;
+3) parduodant ar išnuomojant pastatus ir (ar) jų dalis (butus, kitos paskirties atskiro naudojimo patalpas). Statytojas (užsakovas) ar savininkas galimam naujam nuomininkui arba galimam pirkėjui privalo pateikti susipažinti, o pirkėjui arba naujam nuomininkui perduoti galiojantį pastato ar jo dalies energinio naudingumo sertifikatą arba jo kopiją. Vyriausybės arba jos įgaliotos institucijos nustatyta tvarka skelbimuose apie parduodamus ar išnuomojamus pastatus ir (ar) jų dalis turi būti nurodomas pastato energinio naudingumo sertifikate nurodytas energinio naudingumo rodiklis. Pastato dalies energinio naudingumo sertifikatas gali būti išduodamas vadovaujantis viso pastato su bendra šildymo sistema energinio naudingumo sertifikatu, daugiabučių ir įvairių socialinių grupių paskirties pastatų gyvenamųjų patalpų energinio naudingumo sertifikatas – tokios pačios gyvenamosios patalpos tame pačiame pastate energinio naudingumo sertifikatu arba tipiniu Vyriausybės įgaliotos institucijos parengtu ir paskelbtu energinio naudingumo sertifikatu;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-2413](../../pakeitimai/2023/XIV-1754--2024-01-01.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25634
+[Nr. XV-1034](../../pakeitimai/2026/XV-1034.md), 2026-06-11, paskelbta TAR 2026-06-26, i. k. 2026-11111
 
-4) didesniems kaip 500 kvadratinių metrų (nuo 2015 m. liepos 9 d. – didesniems kaip 250 kvadratinių metrų) naudingojo vidaus patalpų ploto viešbučių, administracinės, prekybos, paslaugų, maitinimo, transporto, kultūros, mokslo, sporto, gydymo ir poilsio paskirties pastatams. Šiuose pastatuose gerai matomoje vietoje turi būti iškabintas žmonėms gerai įžiūrimas ne senesnis kaip 10 metų pastato energinio naudingumo sertifikatas arba jo kopija. Šio punkto nuostatos taikomos ir pastatams, kurių didesnę kaip 500 kvadratinių metrų (nuo 2015 m. liepos 9 d. – didesnę kaip 250 kvadratinių metrų) naudingojo vidaus patalpų ploto dalį sudaro viešbučių, administracinės, prekybos, paslaugų, maitinimo, transporto, kultūros, mokslo, sporto, gydymo ir poilsio paskirties patalpos.
+4) didesniems kaip 500 kvadratinių metrų (nuo 2015 m. liepos 9 d. – didesniems kaip 250 kvadratinių metrų) naudingojo patalpų ploto viešbučių, administracinės, prekybos, paslaugų, maitinimo, transporto, kultūros, mokslo, sporto, gydymo ir poilsio paskirties pastatams. Šiuose pastatuose gerai matomoje vietoje turi būti iškabintas žmonėms gerai įžiūrimas ne senesnis kaip 10 metų pastato energinio naudingumo sertifikatas arba jo kopija. Šio punkto nuostatos taikomos ir pastatams, kurių didesnę kaip 500 kvadratinių metrų (nuo 2015 m. liepos 9 d. – didesnę kaip 250 kvadratinių metrų) naudingojo patalpų ploto dalį sudaro viešbučių, administracinės, prekybos, paslaugų, maitinimo, transporto, kultūros, mokslo, sporto, gydymo ir poilsio paskirties patalpos;
+Straipsnio punkto pakeitimai:
+[Nr. XV-1034](../../pakeitimai/2026/XV-1034.md), 2026-06-11, paskelbta TAR 2026-06-26, i. k. 2026-11111
 
 4. Energinio naudingumo sertifikavimas neprivalomas šio straipsnio 2 dalyje išvardytiems pastatams.
 
-5. Pastato energinio naudingumo sertifikatas galioja ne ilgiau kaip 10 metų. Minimalius privalomus pastatų energinio naudingumo reikalavimus, pastatų energinio naudingumo sertifikavimo tvarką ir sąlygas, pastatų energinio naudingumo sertifikavimo priežiūros tvarką nustato Vyriausybė arba jos įgaliota institucija. Valstybės ir savivaldybių institucijų, įstaigų ir įmonių statomi nauji, o nuo 2021 m. sausio 1 d. – visi statomi nauji pastatai turi būti energijos beveik nevartojantys pastatai, kaip jie suprantami pagal Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymą. Reikalavimus energijos beveik nevartojantiems pastatams nustato Vyriausybė arba jos įgaliotos institucijos. Pastatų energinio naudingumo sertifikatai registruojami ir sertifikavimo priežiūra atliekama naudojantis Pastatų energinio naudingumo sertifikatų ir pastatų energinio naudingumo sertifikavimo ekspertų informacine sistema. Pastatų energinio naudingumo sertifikavimo ekspertas turi sumokėti pastatų energinio naudingumo sertifikavimą prižiūrinčiai institucijai jos nustatytą įmoką, suderintą su Aplinkos ministerija, už pastato energinio naudingumo sertifikato patikrinimo procedūras kiekvieną kartą, kai šis sertifikatas teikiamas registruoti, taip pat įmoką už Pastatų energinio naudingumo sertifikatų ir pastatų energinio naudingumo sertifikavimo ekspertų informacinės sistemos tvarkymą kiekvieną kartą, kai registruojamas pastato energinio naudingumo sertifikatas. Nustatytas įmokos dydis turi padengti ekonomiškai pagrįstas paslaugos teikimo sąnaudas. Pastatų energinio naudingumo sertifikavimą prižiūrinčias institucijas ir jų funkcijas sertifikavimo priežiūros srityje nustato aplinkos ministras. Pastatų energinio naudingumo sertifikavimą prižiūrinčios institucijos funkcijas atlieka Vyriausybės įgaliota institucija ar įstaiga.
+5. Pastato energinio naudingumo sertifikatas galioja ne ilgiau kaip 10 metų. Minimalius privalomus pastatų energinio naudingumo reikalavimus, pastatų energinio naudingumo sertifikavimo tvarką ir sąlygas, pastatų energinio naudingumo sertifikavimo priežiūros tvarką nustato Vyriausybė arba jos įgaliota institucija. Valstybės ir savivaldybių institucijų, įstaigų ir įmonių statomi nauji, o nuo 2021 m. sausio 1 d. – visi statomi nauji pastatai turi būti energijos beveik nevartojantys pastatai, kaip jie suprantami pagal Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymą. Valstybės ir savivaldybių institucijų, įstaigų ir įmonių statomi nauji pastatai nuo 2028 m. sausio 1 d. turi būti visai netaršūs pastatai, o nuo 2030 m. sausio 1 d. šis reikalavimas taikomas visiems statomiems naujiems pastatams. Reikalavimus energijos beveik nevartojantiems ir visai netaršiems pastatams nustato Vyriausybė arba jos įgaliotos institucijos. Pastatų energinio naudingumo sertifikatai registruojami ir sertifikavimo priežiūra atliekama naudojantis Pastatų energinio naudingumo sertifikatų ir pastatų energinio naudingumo sertifikavimo ekspertų informacine sistema. Pastatų energinio naudingumo sertifikavimo ekspertas turi sumokėti pastatų energinio naudingumo sertifikavimą prižiūrinčiai institucijai jos nustatytą įmoką, suderintą su Aplinkos ministerija, už pastato energinio naudingumo sertifikato patikrinimo procedūras kiekvieną kartą, kai šis sertifikatas teikiamas registruoti, taip pat įmoką už Pastatų energinio naudingumo sertifikatų ir pastatų energinio naudingumo sertifikavimo ekspertų informacinės sistemos tvarkymą kiekvieną kartą, kai registruojamas pastato energinio naudingumo sertifikatas. Nustatytas įmokos dydis turi padengti ekonomiškai pagrįstas paslaugos teikimo sąnaudas. Pastatų energinio naudingumo sertifikavimą prižiūrinčias institucijas ir jų funkcijas sertifikavimo priežiūros srityje nustato aplinkos ministras. Pastatų energinio naudingumo sertifikavimą prižiūrinčios institucijos funkcijas atlieka Vyriausybės įgaliota institucija ar įstaiga.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-383](../../pakeitimai/2021/XIV-383.md), 2021-06-10, paskelbta TAR 2021-06-17, i. k. 2021-13827
 [Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 [Nr. XIV-2413](../../pakeitimai/2023/XIV-1754--2024-01-01.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25634
+[Nr. XV-1034](../../pakeitimai/2026/XV-1034.md), 2026-06-11, paskelbta TAR 2026-06-26, i. k. 2026-11111
 
 6. Pastatų energinio naudingumo sertifikavimą prižiūrinti institucija per 5 darbo dienas nuo pastato energinio naudingumo sertifikato įregistravimo dienos išsiunčia kadastro tvarkytojui pranešimą apie išduotą pastato ar jo dalies (buto, kitos paskirties atskiro naudojimo patalpos) energinio naudingumo sertifikatą. Šiame pranešime nurodoma:
 
@@ -2946,6 +2975,15 @@ Straipsnio dalies pakeitimai:
 [Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 [Nr. XIV-2413](../../pakeitimai/2023/XIV-1754--2024-01-01.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25634
 
+511 straipsnis. Konsultaciniai centrai
+
+1. Aplinkos ministro įgaliota institucija ar įstaiga steigia vieno langelio principu veikiančius centrus, kurie konsultuoja, teikia metodinę pagalbą visiems pastatų atnaujinimo (modernizavimo) procese dalyvaujantiems subjektams pastatų energinio naudingumo gerinimo klausimais, taip pat atlieka kitas aplinkos ministro nustatytas ir Direktyvos (ES) 2024/1275 18 straipsnyje nurodytas funkcijas.
+
+2. Šio straipsnio 1 dalyje nurodytų centrų teikiamų paslaugų sąrašą, veiklos organizavimo tvarką ir veiklos teritoriją nustato aplinkos ministras.
+
+Papildyta straipsniu:
+[Nr. XV-1034](../../pakeitimai/2026/XV-1034.md), 2026-06-11, paskelbta TAR 2026-06-26, i. k. 2026-11111
+
 TRYLIKTASIS SKIRSNIS
 BAIGIAMOSIOS NUOSTATOS
 
@@ -2992,9 +3030,11 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2413](../../pakeitimai/2023/XIV-1754--2024-01-01.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25634
 
-21. Duomenys apie pastatus, jų naudojimą, techninę priežiūrą, naudojimo priežiūrą, pastatų bendrojo naudojimo objektus, šių objektų valdymą ir valdymo priežiūrą teikiami į Pastatų duomenų banko informacinę sistemą aplinkos ministro tvirtinamuose Pastatų duomenų banko informacinės sistemos nuostatuose nustatyta tvarka arba kita aplinkos ministro nustatyta tvarka. Pastatų duomenų banko informacinė sistema pasiekiama ir paslaugos teikiamos tik per TPS „Vartai“. Per TPS „Vartai“ Pastatų duomenų banko informacinėje sistemoje skelbiami bendrojo naudojimo objektų valdytojų duomenys: juridinio asmens pavadinimas, kodas, atstovo vardas, pavardė, ryšio numeris ir elektroninio pašto adresas arba fizinio asmens vardas, pavardė, ryšio numeris ir elektroninio pašto adresas.
+21. Duomenis apie pastatus, jų naudojimą, techninę priežiūrą, naudojimo priežiūrą, pastatų bendrojo naudojimo objektus, šių objektų valdymą ir valdymo priežiūrą į Pastatų duomenų banko informacinę sistemą teikia pastatų techninę ir naudojimo priežiūrą atliekantys asmenys (Civilinio kodekso 4.84 straipsnyje nustatyta tvarka paskirti daugiabučių namų bendrojo naudojimo objektų administratoriai, daugiabučių namų bendrojo naudojimo objektams valdyti įsteigtų bendrijų pirmininkai ar daugiabučių namų butų ir kitų patalpų savininkų jungtinės veiklos sutartimi įgalioti asmenys, savivaldybėms nuosavybės teise priklausančių viešųjų pastatų priežiūrą pagal statinių naudojimo ir priežiūros reikalavimus atliekantys ir šių pastatų naudotojų priimtų sprendimų ir pavedimų vykdymą užtikrinantys savivaldybių vykdomųjų institucijų ar jų teisės aktų nustatyta tvarka įgalioti asmenys, statinių naudojimo priežiūrą atliekantys viešojo administravimo subjektai, pastatų techniniai prižiūrėtojai, pastatų inžinerinių sistemų techninės priežiūros ir tikrinimo paslaugas teikiantys subjektai) aplinkos ministro nustatytais atvejais ir tvarka. Pastatų duomenų banko informacinė sistema pasiekiama ir paslaugos teikiamos tik per TPS „Vartai“. Per TPS „Vartai“ Pastatų duomenų banko informacinėje sistemoje skelbiami bendrojo naudojimo objektų valdytojų duomenys: juridinio asmens pavadinimas, kodas, atstovo vardas, pavardė, telefono ryšio numeris ir elektroninio pašto adresas arba fizinio asmens vardas, pavardė, telefono ryšio numeris ir elektroninio pašto adresas.
 Papildyta straipsnio dalimi:
 [Nr. XIV-2994](../../pakeitimai/2024/XIV-2413--2024-11-01.md), 2024-10-01, paskelbta TAR 2024-10-10, i. k. 2024-17764
+Straipsnio dalies pakeitimai:
+[Nr. XV-1034](../../pakeitimai/2026/XV-1034.md), 2026-06-11, paskelbta TAR 2026-06-26, i. k. 2026-11111
 
 3. Jeigu yra šio straipsnio 2 dalyje nurodytų dokumentų duomenų ir Lietuvos Respublikos statybos leidimų ir statybos valstybinės priežiūros informacinėje sistemoje „Infostatyba“ įregistruotų šių dokumentų duomenų neatitikimų ar prieštaravimų, viršenybė teikiama Lietuvos Respublikos statybos leidimų ir statybos valstybinės priežiūros informacinėje sistemoje „Infostatyba“ paskelbtų dokumentų duomenims.
 
@@ -3260,27 +3300,22 @@ statybos įstatymo
 
 ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
-1. 1992 m. birželio 24 d. Tarybos direktyva 92/57/EEB dėl būtiniausių saugos ir sveikatos reikalavimų laikinosiose arba kilnojamosiose statybvietėse įgyvendinimo (aštuntoji atskira direktyva, kaip numatyta Direktyvos 89/391/EEB 16 straipsnio 1 dalyje) (OL 2004 m. specialusis leidimas, 5 skyrius, 2 tomas, p. 71).
+1. 1992 m. birželio 24 d. Tarybos direktyva 92/57/EEB dėl būtiniausių saugos ir sveikatos reikalavimų laikinosiose arba kilnojamosiose statybvietėse įgyvendinimo (aštuntoji atskira direktyva, kaip numatyta Direktyvos 89/391/EEB 16 straipsnio 1 dalyje).
 
-2. 2008 m. liepos 9 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 765/2008, nustatantis su gaminių prekyba susijusius akreditavimo ir rinkos priežiūros reikalavimus ir panaikinantis Reglamentą (EEB) Nr. 339/93 (OL 2008 L 218, p. 30).
+2. 2008 m. liepos 9 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 765/2008, nustatantis su gaminių prekyba susijusius akreditavimo ir rinkos priežiūros reikalavimus ir panaikinantis Reglamentą (EEB) Nr. 339/93.
 
-3. 2010 m. gegužės 19 d. Europos Parlamento ir Tarybos direktyva 2010/31/ES dėl pastatų energinio naudingumo (OL 2010 L 153, p. 13).
+3. 2011 m. gruodžio 13 d. Europos Parlamento ir Tarybos direktyva 2011/92/ES dėl tam tikrų valstybės ir privačių projektų poveikio aplinkai vertinimo su paskutiniais pakeitimais, padarytais 2014 m. balandžio 16 d. Europos Parlamento ir Tarybos direktyva 2014/52/ES.
 
-4. Neteko galios nuo 2026-01-08
-Punkto naikinimas:
-[Nr. XV-489](../../pakeitimai/2025/XV-489.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17646
+4. 2014 m. gegužės 15 d. Europos Parlamento ir Tarybos direktyva 2014/61/ES dėl priemonių sparčiojo elektroninių ryšių tinklų diegimo sąnaudoms mažinti.
 
-5. 2011 m. gruodžio 13 d. Europos Parlamento ir Tarybos direktyva 2011/92/ES dėl tam tikrų valstybės ir privačių projektų poveikio aplinkai vertinimo (OL 2012 m. specialusis leidimas, L 26, p. 1) su paskutiniais pakeitimais, padarytais 2014 m. balandžio 16 d. Europos Parlamento ir Tarybos direktyva 2014/52/ES (OL 2014 m. specialusis leidimas, L 124, p. 1).
+5. 2024 m. sausio 23 d. Komisijos deleguotasis reglamentas (ES) 2024/370, kuriuo Europos Parlamento ir Tarybos direktyva (ES) 2020/2184 papildoma nustatant gaminių, kurie liečiasi su žmonėms vartoti skirtu vandeniu, atitikties vertinimo procedūras ir tas procedūras atliekančių atitikties vertinimo įstaigų skyrimo taisykles.
 
-6. 2014 m. gegužės 15 d. Europos Parlamento ir Tarybos direktyva 2014/61/ES dėl priemonių sparčiojo elektroninių ryšių tinklų diegimo sąnaudoms mažinti (OL 2014 L 155, p. 1).
+6. 2024 m. balandžio 24 d. Europos Parlamento ir Tarybos direktyva (ES) 2024/1275 dėl pastatų energinio naudingumo.
 
-7. 2024 m. sausio 23 d. Komisijos deleguotasis reglamentas (ES) 2024/370, kuriuo Europos Parlamento ir Tarybos direktyva (ES) 2020/2184 papildoma nustatant gaminių, kurie liečiasi su žmonėms vartoti skirtu vandeniu, atitikties vertinimo procedūras ir tas procedūras atliekančių atitikties vertinimo įstaigų skyrimo taisykles.
-Papildyta straipsnio dalimi:
-[Nr. XV-489](../../pakeitimai/2025/XV-489.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17646
+7. 2024 m. lapkričio 27 d. Europos Parlamento ir Tarybos reglamentas (ES) 2024/3110, kuriuo nustatomos suderintos statybos produktų rinkodaros taisyklės ir panaikinamas Reglamentas (ES) 305/2011
 
-8. 2024 m. lapkričio 27 d. Europos Parlamento ir Tarybos reglamentas (ES) 2024/3110, kuriuo nustatomos suderintos statybos produktų rinkodaros taisyklės ir panaikinamas Reglamentas (ES) 305/2011.
-Papildyta straipsnio dalimi:
-[Nr. XV-489](../../pakeitimai/2025/XV-489.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17646
+Priedo pakeitimai:
+[Nr. XV-1034](../../pakeitimai/2026/XV-1034.md), 2026-06-11, paskelbta TAR 2026-06-26, i. k. 2026-11111
 
 Pakeitimai:
 1.
@@ -3668,3 +3703,8 @@ Lietuvos Respublikos statybos įstatymo Nr. I-1240 2, 27 ir 27-2 straipsnių pak
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-489](../../pakeitimai/2025/XV-489.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17646
 Lietuvos Respublikos statybos įstatymo Nr. I-1240 1, 2, 4, 5, 6, 8, 10, 11, 21, 34, 47, 48 straipsnių ir 2 priedo pakeitimo įstatymas
+
+39.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1034](../../pakeitimai/2026/XV-1034.md), 2026-06-11, paskelbta TAR 2026-06-26, i. k. 2026-11111
+Lietuvos Respublikos statybos įstatymo Nr. I-1240 2, 11-1, 11-2, 27, 51, 53 straipsnių, 2 priedo pakeitimo ir Įstatymo papildymo 51-1 straipsniu įstatymas
