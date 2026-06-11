@@ -155,16 +155,18 @@ Straipsnio dalies pakeitimai:
 
 3. Nepilnamečių šeimos narių turtą deklaruoja vienas iš tėvų (įtėvių).
 
-4. Vyriausybės įgaliota įstaiga iki kalendorinių metų vasario 1 dienos turi pateikti centriniam mokesčio administratoriui gyventojų, paskutiniais praėjusiais kalendoriniais metais ėjusių šio straipsnio 1 dalyje nurodytas pareigas, taip pat kandidatavusių, priimtų, išrinktų ar paskirtų į šias pareigas gyventojų, kurių duomenys yra tvarkomi Viešojo sektoriaus darbuotojų registre, vardinį sąrašą.
+4. Vyriausybės įgaliota įstaiga iki kalendorinių metų vasario 1 dienos turi pateikti centriniam mokesčio administratoriui gyventojų, paskutiniais praėjusiais kalendoriniais metais ėjusių šio straipsnio 1 dalyje nurodytas pareigas, taip pat kandidatavusių, priimtų, išrinktų ar paskirtų į šias pareigas gyventojų, kurių duomenys yra tvarkomi Viešojo sektoriaus darbuotojų registro informacinėje sistemoje, vardinį sąrašą.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2041](../../pakeitimai/2015/XII-2041.md), 2015-11-19, paskelbta TAR 2015-11-27, i. k. 2015-18855
 [Nr. XIV-1991](../../pakeitimai/2023/XIV-1991.md), 2023-05-25, paskelbta TAR 2023-06-09, i. k. 2023-11561
+[Nr. XV-1021](../../pakeitimai/2026/XV-1021.md), 2026-06-11, paskelbta TAR 2026-06-26, i. k. 2026-11102
 
-5. Įmonės, įstaigos ir organizacijos, įgaliotos tvarkyti šio straipsnio 1 dalies 5–16, 23, 29, 30, 33 punktuose nurodytų gyventojų duomenis, jeigu šie duomenys nėra tvarkomi Viešojo sektoriaus darbuotojų registre, turi pateikti centriniam mokesčio administratoriui gyventojų, paskutiniais praėjusiais kalendoriniais metais ėjusių šio straipsnio 1 dalies 5–16, 23, 29, 30, 33 punktuose nurodytas pareigas, taip pat kandidatavusių, priimtų, išrinktų ar paskirtų į šias pareigas gyventojų vardinius sąrašus.
+5. Įmonės, įstaigos ir organizacijos, įgaliotos tvarkyti šio straipsnio 1 dalies 5–16, 23, 29, 30, 33 punktuose nurodytų gyventojų duomenis, jeigu šie duomenys nėra tvarkomi Viešojo sektoriaus darbuotojų registro informacinėje sistemoje, turi pateikti centriniam mokesčio administratoriui gyventojų, paskutiniais praėjusiais kalendoriniais metais ėjusių šio straipsnio 1 dalies 5–16, 23, 29, 30, 33 punktuose nurodytas pareigas, taip pat kandidatavusių, priimtų, išrinktų ar paskirtų į šias pareigas gyventojų vardinius sąrašus.
 Papildyta straipsnio dalimi:
 [Nr. XII-2041](../../pakeitimai/2015/XII-2041.md), 2015-11-19, paskelbta TAR 2015-11-27, i. k. 2015-18855
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1991](../../pakeitimai/2023/XIV-1991.md), 2023-05-25, paskelbta TAR 2023-06-09, i. k. 2023-11561
+[Nr. XV-1021](../../pakeitimai/2026/XV-1021.md), 2026-06-11, paskelbta TAR 2026-06-26, i. k. 2026-11102
 
 6. Savininko ar dalininko teises ir pareigas įgyvendinanti valstybės ar savivaldybės institucija turi pateikti centriniam mokesčio administratoriui gyventojų, paskutiniais praėjusiais kalendoriniais metais ėjusių šio straipsnio 1 dalies 19–22, 31, 32 punktuose nurodytas pareigas, taip pat kandidatavusių, priimtų, išrinktų ar paskirtų į šias pareigas gyventojų vardinius sąrašus. Jeigu minėtos institucijos tokių duomenų netvarko, šiuos duomenis turi pateikti tokius asmens duomenis turinčios ir tvarkančios institucijos.
 Papildyta straipsnio dalimi:
@@ -233,7 +235,9 @@ Papildyta straipsnio dalimi:
 
 2. Šio Įstatymo 2 straipsnio 1 dalies 26 punkte nurodyti gyventojai privalo deklaruoti šį savo turimą turtą:
 
-1) nekilnojamąjį daiktą, įskaitant nebaigtą statyti statinį, kurių nuosavybės teisės nėra įregistruotos Lietuvos Respublikos nekilnojamojo turto registre;
+1) nekilnojamąjį daiktą, įskaitant nebaigtą statyti statinį, kurių nuosavybės teisės nėra įregistruotos Lietuvos Respublikos nekilnojamojo turto registro informacinėje sistemoje;
+Straipsnio punkto pakeitimai:
+[Nr. XV-1021](../../pakeitimai/2026/XV-1021.md), 2026-06-11, paskelbta TAR 2026-06-26, i. k. 2026-11102
 
 2) lėšas, turimas ne Lietuvos Respublikos bankuose ir kitose kredito įstaigose, jeigu jų bendra suma viršija 1 500 eurų;
 
@@ -680,3 +684,8 @@ Lietuvos Respublikos gyventojų turto deklaravimo įstatymo Nr. I-1338 2 straips
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2664](../../pakeitimai/2024/XIV-2664.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09705
 Lietuvos Respublikos gyventojų turto deklaravimo įstatymo Nr. I-1338 1, 2, 3, 6, 7-2 ir 11 straipsnių pakeitimo įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1021](../../pakeitimai/2026/XV-1021.md), 2026-06-11, paskelbta TAR 2026-06-26, i. k. 2026-11102
+Lietuvos Respublikos gyventojų turto deklaravimo įstatymo Nr. I-1338 2 ir 3 straipsnių pakeitimo įstatymas
