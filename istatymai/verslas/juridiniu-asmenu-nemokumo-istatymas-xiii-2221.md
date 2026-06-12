@@ -252,7 +252,9 @@ Straipsnio dalies pakeitimai:
 
 14 straipsnis. Asmenų, kuriems apribota teisė eiti viešojo ir (ar) privataus juridinio asmens vadovo pareigas ar būti kolegialaus valdymo organo nariu, sąrašas
 
-1. Juridinių asmenų registro tvarkytojas suinteresuotų šalių interesų apsaugai užtikrinti sudaro fizinių asmenų, kuriems šio įstatymo nustatyta tvarka apribota teisė eiti viešojo ir (ar) privataus juridinio asmens vadovo pareigas ar būti kolegialaus valdymo organo nariu, sąrašą (toliau – Asmenų, kuriems apribota teisė eiti vadovo pareigas, sąrašas).
+1. Juridinių asmenų registro duomenų tvarkytojas suinteresuotų šalių interesų apsaugai užtikrinti sudaro fizinių asmenų, kuriems šio įstatymo nustatyta tvarka apribota teisė eiti viešojo ir (ar) privataus juridinio asmens vadovo pareigas ar būti kolegialaus valdymo organo nariu, sąrašą (toliau – Asmenų, kuriems apribota teisė eiti vadovo pareigas, sąrašas).
+Straipsnio dalies pakeitimai:
+[Nr. XV-986](../../pakeitimai/2026/XV-986.md), 2026-06-04, paskelbta TAR 2026-06-12, i. k. 2026-10326
 
 2. Į Asmenų, kuriems apribota teisė eiti vadovo pareigas, sąrašą asmenys įrašomi ne vėliau kaip kitą darbo dieną nuo teismo nutarties apriboti asmens teisę eiti viešojo ir (ar) privataus juridinio asmens vadovo pareigas ar būti kolegialaus valdymo organo nariu gavimo dienos.
 
@@ -264,7 +266,9 @@ Straipsnio dalies pakeitimai:
 
 3) laikotarpis, kuriuo asmuo neturi teisės eiti viešojo ir (ar) privataus juridinio asmens vadovo pareigų ar būti kolegialaus valdymo organo nariu.
 
-4. Asmenų, kuriems apribota teisė eiti vadovo pareigas, sąrašas skelbiamas Juridinių asmenų registro tvarkytojo interneto svetainėje.
+4. Asmenų, kuriems apribota teisė eiti vadovo pareigas, sąrašas skelbiamas Juridinių asmenų registro duomenų tvarkytojo interneto svetainėje.
+Straipsnio dalies pakeitimai:
+[Nr. XV-986](../../pakeitimai/2026/XV-986.md), 2026-06-04, paskelbta TAR 2026-06-12, i. k. 2026-10326
 
 5. Šio straipsnio 3 dalyje nurodyta informacija skelbiama iki laikotarpio, kuriuo asmuo neturi teisės eiti viešojo ir (ar) privataus juridinio asmens vadovo pareigų ar būti kolegialaus valdymo organo nariu, pabaigos.
 
@@ -371,7 +375,9 @@ Juridinio asmens vadovas ar likvidatorius ne vėliau kaip kitą darbo dieną nuo
 
 4) Lietuvos bankui, jeigu nemokumo byla iškelta Lietuvos Respublikos Lietuvos banko įstatymo 42 straipsnio 1 dalyje nurodytam prižiūrimam finansų rinkos dalyviui, Finansinio tvarumo įstatymo 1 straipsnio 2 dalies 4 ir 5 punktuose nurodytiems subjektams ar juridiniam asmeniui, kuris yra Lietuvos banko pagal Atsiskaitymų baigtinumo mokėjimo ir vertybinių popierių atsiskaitymo sistemose įstatymą skelbiamame sistemų dalyvių sąraše;
 
-5) Turto arešto aktų registrui, jeigu nurodoma vykdyti mokėjimus iš areštuotos sąskaitos.
+5) Turto arešto aktų registro informacinės sistemos tvarkytojui, jeigu nurodoma vykdyti mokėjimus iš areštuotos sąskaitos;
+Straipsnio punkto pakeitimai:
+[Nr. XV-986](../../pakeitimai/2026/XV-986.md), 2026-06-04, paskelbta TAR 2026-06-12, i. k. 2026-10326
 
 4. Nuo pareiškimo teismui dėl nemokumo bylos iškėlimo priėmimo dienos kreditoriai laikomi turinčiais teisinį suinteresuotumą bylos baigtimi ir turi teisę kreiptis į teismą su prašymu įtraukti juos į bylą trečiųjų asmenų, nepareiškiančių savarankiškų reikalavimų, teisėmis. Kartu su prašymu turi būti pateikti kreditoriaus reikalavimo teisę juridiniam asmeniui patvirtinantys įrodymai.
 
@@ -381,11 +387,14 @@ Juridinio asmens vadovas ar likvidatorius ne vėliau kaip kitą darbo dieną nuo
 
 1. Teismas, priėmęs pareiškimą dėl nemokumo bylos iškėlimo, turi teisę:
 
-1) įpareigoti kreditorius, juridinio asmens dalyvius, juridinio asmens valdymo organų narius, buhalterį, kitus atsakingus darbuotojus pateikti teismui papildomus dokumentus, reikalingus juridinio asmens nemokumo bylai nagrinėti;
+1) įpareigoti kreditorius, juridinio asmens dalyvius, juridinio asmens valdymo organų narius, finansinę apskaitą tvarkantį asmenį, kitus atsakingus darbuotojus pateikti teismui papildomus dokumentus, reikalingus juridinio asmens nemokumo bylai nagrinėti;
 
-2) kviesti į teismą kreditorius, juridinio asmens dalyvius, juridinio asmens valdymo organų narius, buhalterį, kitus atsakingus darbuotojus ir reikalauti iš jų rašytinių paaiškinimų, susijusių su juridinio asmens nemokumo byla.
+2) kviesti į teismą kreditorius, juridinio asmens dalyvius, juridinio asmens valdymo organų narius, finansinę apskaitą tvarkantį asmenį, kitus atsakingus darbuotojus ir reikalauti iš jų rašytinių paaiškinimų, susijusių su juridinio asmens nemokumo byla.
 
-2. Juridinio asmens vadovas ne vėliau kaip per 5 darbo dienas nuo pranešimo apie kreditoriaus pareiškimo dėl nemokumo bylos iškėlimo priėmimą gavimo dienos pateikia teismui šio įstatymo 17 straipsnio 2 dalies 3–7 punktuose nurodytą informaciją.
+2. Juridinio asmens vadovas ne vėliau kaip per 5 darbo dienas nuo pranešimo apie kreditoriaus pareiškimo dėl nemokumo bylos iškėlimo priėmimą gavimo dienos pateikia teismui šio įstatymo 17 straipsnio 2 dalies 3–8 punktuose nurodytą informaciją.
+
+Straipsnio pakeitimai:
+[Nr. XV-986](../../pakeitimai/2026/XV-986.md), 2026-06-04, paskelbta TAR 2026-06-12, i. k. 2026-10326
 
 21 straipsnis. Nemokumo bylos iškėlimo sąlygos
 
@@ -437,11 +446,17 @@ Straipsnio punkto pakeitimai:
 
 3. Jeigu į teismo depozitinę sąskaitą nustatyta suma neįmokama, teismas ne vėliau kaip kitą darbo dieną nuo nustatyto termino įmokėti į teismo depozitinę sąskaitą teismo nustatytą sumą, reikalingą bankroto proceso administravimo išlaidoms apmokėti, pabaigos Vyriausybės patvirtintose Nemokumo administratorių atrankos taisyklėse nustatyta tvarka nemokumo administratoriams praneša apie galimybę administruoti bankroto procesą prisiimant bankroto proceso administravimo išlaidų riziką.
 
-4. Jeigu per 30 dienų nuo teismo pranešimo apie galimybę administruoti bankroto procesą prisiimant bankroto proceso administravimo išlaidų riziką pateikimo dienos nė vienas nemokumo administratorius nepateikia teismui sutikimo-deklaracijos, teismas priima nutartį atsisakyti iškelti nemokaus juridinio asmens bankroto bylą ir pavesti inicijuoti juridinio asmens likvidavimą Juridinių asmenų registro tvarkytojo iniciatyva. Ši nutartis yra neskundžiama.
+4. Jeigu per 30 dienų nuo teismo pranešimo apie galimybę administruoti bankroto procesą prisiimant bankroto proceso administravimo išlaidų riziką pateikimo dienos nė vienas nemokumo administratorius nepateikia teismui sutikimo-deklaracijos, teismas priima nutartį atsisakyti iškelti nemokaus juridinio asmens bankroto bylą ir pavesti inicijuoti juridinio asmens likvidavimą Juridinių asmenų registro duomenų tvarkytojo iniciatyva. Ši nutartis yra neskundžiama.
+Straipsnio dalies pakeitimai:
+[Nr. XV-986](../../pakeitimai/2026/XV-986.md), 2026-06-04, paskelbta TAR 2026-06-12, i. k. 2026-10326
 
-5. Teismas nutarties atsisakyti iškelti nemokaus juridinio asmens bankroto bylą ir pavesti inicijuoti juridinio asmens likvidavimą Juridinių asmenų registro tvarkytojo iniciatyva kopiją ne vėliau kaip kitą darbo dieną nuo jos priėmimo dienos išsiunčia Juridinių asmenų registro tvarkytojui ir Garantinio fondo administratoriui.
+5. Teismas nutarties atsisakyti iškelti nemokaus juridinio asmens bankroto bylą ir pavesti inicijuoti juridinio asmens likvidavimą Juridinių asmenų registro duomenų tvarkytojo iniciatyva kopiją ne vėliau kaip kitą darbo dieną nuo jos priėmimo dienos išsiunčia Juridinių asmenų registro duomenų tvarkytojui ir Garantinio fondo administratoriui.
+Straipsnio dalies pakeitimai:
+[Nr. XV-986](../../pakeitimai/2026/XV-986.md), 2026-06-04, paskelbta TAR 2026-06-12, i. k. 2026-10326
 
-6. Teismui priėmus nutartį atsisakyti iškelti nemokaus juridinio asmens bankroto bylą ir pavesti inicijuoti juridinio asmens likvidavimą Juridinių asmenų registro tvarkytojo iniciatyva, juridinio asmens darbuotojų reikalavimai tenkinami Lietuvos Respublikos garantijų darbuotojams jų darbdaviui tapus nemokiam ir ilgalaikio darbo išmokų įstatymo nustatyta tvarka.
+6. Teismui priėmus nutartį atsisakyti iškelti nemokaus juridinio asmens bankroto bylą ir pavesti inicijuoti juridinio asmens likvidavimą Juridinių asmenų registro duomenų tvarkytojo iniciatyva, juridinio asmens darbuotojų reikalavimai tenkinami Lietuvos Respublikos garantijų darbuotojams jų darbdaviui tapus nemokiam ir ilgalaikio darbo išmokų įstatymo nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-986](../../pakeitimai/2026/XV-986.md), 2026-06-04, paskelbta TAR 2026-06-12, i. k. 2026-10326
 
 7. Šiame straipsnyje nustatyta tvarka iškelta bankroto byla nagrinėjama supaprastinta tvarka, jeigu juridinis asmuo nevykdo ūkinės komercinės veiklos.
 
@@ -519,13 +534,17 @@ Papildyta straipsnio punktu:
 
 2. Teismas ne vėliau kaip kitą darbo dieną nuo nutarties iškelti nemokumo bylą įsiteisėjimo dienos jos kopiją išsiunčia:
 
-1) Juridinių asmenų registro tvarkytojui;
+1) Juridinių asmenų registro duomenų tvarkytojui;
+Straipsnio punkto pakeitimai:
+[Nr. XV-986](../../pakeitimai/2026/XV-986.md), 2026-06-04, paskelbta TAR 2026-06-12, i. k. 2026-10326
 
 2) antstoliams, kuriems yra pateikti vykdomieji dokumentai dėl išieškojimo iš šio juridinio asmens ar dėl jo turto arešto;
 
 3) kitiems teismams, nagrinėjantiems bylas, kuriose šiam juridiniam asmeniui pareikšti turtiniai reikalavimai arba kuriose turtinius reikalavimus yra pareiškęs pats juridinis asmuo;
 
-4) Turto arešto aktų registrui, jeigu nurodoma vykdyti mokėjimus iš areštuotos sąskaitos;
+4) Turto arešto aktų registro duomenų tvarkytojui, jeigu nurodoma vykdyti mokėjimus iš areštuotos sąskaitos;
+Straipsnio punkto pakeitimai:
+[Nr. XV-986](../../pakeitimai/2026/XV-986.md), 2026-06-04, paskelbta TAR 2026-06-12, i. k. 2026-10326
 
 5) ikiteisminio tyrimo įstaigoms, prokuratūrai ar teismams, jeigu baudžiamosiose bylose pareikšti juridinio asmens kreditorių civiliniai ieškiniai ar areštuotas juridinio asmens turtas;
 
@@ -551,9 +570,11 @@ Papildyta straipsnio punktu:
 
 9) paskolą administruojančiai institucijai, jeigu nemokumo byla iškelta juridiniam asmeniui, kuris yra valstybės perskolinamos paskolos arba valstybės garantuojamos paskolos gavėjas.
 
-4. Juridinių asmenų registro tvarkytojas įsiteisėjusios teismo nutarties arba, kai taikoma, skubiai vykdytinos nutarties pagrindu Juridinių asmenų registre registruoja juridinio asmens teisinį statusą, juridinio asmens nemokumo administratoriaus paskyrimo datą ir duomenis apie šį administratorių. Šios dalies nuostatos dėl duomenų registravimo mutatis mutandis taikomos šio įstatymo 40 straipsnio 10 dalies 4 punkte, 67 straipsnio 3 dalyje, 78 straipsnio 4 dalyje, 83 straipsnio 6 dalyje, 100 straipsnio 5 dalyje, 114 straipsnio 4 dalyje ir 117 straipsnio 3 dalyje nurodytais atvejais.
+4. Juridinių asmenų registro duomenų tvarkytojas įsiteisėjusios teismo nutarties arba, kai taikoma, skubiai vykdytinos nutarties pagrindu Juridinių asmenų registro informacinėje sistemoje registruoja juridinio asmens teisinį statusą, juridinio asmens nemokumo administratoriaus paskyrimo datą ir duomenis apie šį administratorių. Šios dalies nuostatos dėl duomenų registravimo mutatis mutandis taikomos šio įstatymo 40 straipsnio 10 dalies 4 punkte, 67 straipsnio 3 dalyje, 78 straipsnio 4 dalyje, 83 straipsnio 6 dalyje, 100 straipsnio 5 dalyje, 114 straipsnio 4 dalyje ir 117 straipsnio 3 dalyje nurodytais atvejais.
 Papildyta straipsnio dalimi:
 [Nr. XIV-450](../../pakeitimai/2021/XIV-450.md), 2021-06-29, paskelbta TAR 2021-07-08, i. k. 2021-15468
+Straipsnio dalies pakeitimai:
+[Nr. XV-986](../../pakeitimai/2026/XV-986.md), 2026-06-04, paskelbta TAR 2026-06-12, i. k. 2026-10326
 
 TREČIASIS SKIRSNIS
 NEMOKUMO BYLOS IŠKĖLIMO PASEKMĖS
@@ -872,9 +893,11 @@ Straipsnio dalies pakeitimai:
 
 3) juridiniam asmeniui;
 
-4) Juridinių asmenų registro tvarkytojui – tik teismo nutarties dėl nemokumo administratoriaus paskyrimo atveju.
+4) Juridinių asmenų registro duomenų tvarkytojui – tik teismo nutarties dėl nemokumo administratoriaus paskyrimo atveju.
 Papildyta straipsnio punktu:
 [Nr. XIV-450](../../pakeitimai/2021/XIV-450.md), 2021-06-29, paskelbta TAR 2021-07-08, i. k. 2021-15468
+Straipsnio punkto pakeitimai:
+[Nr. XV-986](../../pakeitimai/2026/XV-986.md), 2026-06-04, paskelbta TAR 2026-06-12, i. k. 2026-10326
 
 11. Asmeniui, trukdžiusiam paskirtam nemokumo administratoriui vykdyti nemokumo proceso administravimą, teismas gali skirti iki 10 MMA dydžio baudą.
 
@@ -897,7 +920,9 @@ Straipsnio dalies pakeitimai:
 
 6. Jeigu kreditorius nepateikia reikalavimo per nustatytą terminą, jo reikalavimo teisė pasibaigia, išskyrus šio straipsnio 4 ir 5 dalyse nustatytus atvejus.
 
-7. Savo reikalavimus pateikę kreditoriai, atvykę į administratoriaus buveinę, turi teisę susipažinti su kitų kreditorių nemokumo administratoriui pateiktais reikalavimais.
+7. Savo interesų apsaugai užtikrinti reikalavimus pateikę kreditoriai  turi teisę susipažinti su kitų reikalavimus pateikusių kreditorių sąrašu ir jų pateiktų reikalavimų sumomis, o nemokumo administratorius per 20 dienų nuo tokio prašymo gavimo dienos sudaro galimybę su šia informacija susipažinti.
+Straipsnio dalies pakeitimai:
+[Nr. XV-986](../../pakeitimai/2026/XV-986.md), 2026-06-04, paskelbta TAR 2026-06-12, i. k. 2026-10326
 
 8. Kreditoriai savo reikalavimus, atsiradusius po nemokumo bylos iškėlimo dėl nemokumo procedūrų vykdymo, gali pateikti paskirtam nemokumo administratoriui per 30 dienų nuo šių reikalavimų atsiradimo dienos šio straipsnio 1 dalyje nustatyta tvarka. Nemokumo administratorius patikrina kreditorių reikalavimo teisės pagrindimo dokumentus ir perduoda šiuos reikalavimus tvirtinti teismui šio straipsnio 2 dalyje nustatyta tvarka.
 Papildyta straipsnio dalimi:
@@ -1181,7 +1206,9 @@ BANKROTO PROCESO VYKDYMAS
 
 1) juridinio asmens valdomą ir naudojamą turtą pagal nutarties iškelti bankroto bylą įsiteisėjimo dienos duomenis;
 
-2) visus juridinio asmens dokumentus, buhalterinės apskaitos registrus ir kitą juridinio asmens informaciją, susijusią su jo veikla (toliau – juridinio asmens informacija).
+2) visus juridinio asmens dokumentus, finansinės apskaitos registrus ir kitą juridinio asmens informaciją, susijusią su jo veikla, (toliau – juridinio asmens informacija).
+Straipsnio punkto pakeitimai:
+[Nr. XV-986](../../pakeitimai/2026/XV-986.md), 2026-06-04, paskelbta TAR 2026-06-12, i. k. 2026-10326
 
 2. Jeigu bankroto byla iškelta neribotos civilinės atsakomybės juridiniam asmeniui, jo savininkas, ūkinės bendrijos tikrieji nariai per teismo nustatytą terminą privalo pateikti paskirtam nemokumo administratoriui viso savo turimo turto, įskaitant ir turtą, kuris yra bendroji jungtinė nuosavybė, sąrašą.
 
@@ -1373,11 +1400,17 @@ Pakeistas straipsnio pavadinimas:
 
 16) perduoda saugotinus juridinio asmens dokumentus archyvui;
 
-17) organizuoja juridinio asmens buhalterinės apskaitos tvarkymą;
+17) organizuoja juridinio asmens finansinės apskaitos tvarkymą;
+Straipsnio punkto pakeitimai:
+[Nr. XV-986](../../pakeitimai/2026/XV-986.md), 2026-06-04, paskelbta TAR 2026-06-12, i. k. 2026-10326
 
-18) užtikrina metinių ir tarpinių, jeigu jos sudaromos, likvidavimo pradžios ir likvidavimo pabaigos finansinių ataskaitų rinkinių sudarymą;
+18) užtikrina metinių finansinių ataskaitų rinkinio, tarpinių finansinių ataskaitų rinkinio, jeigu jis rengiamas, ir likvidavimo pabaigos finansinės ataskaitos rengimą;
+Straipsnio punkto pakeitimai:
+[Nr. XV-986](../../pakeitimai/2026/XV-986.md), 2026-06-04, paskelbta TAR 2026-06-12, i. k. 2026-10326
 
-19) teikia informaciją Juridinių asmenų registro tvarkytojui;
+19) teikia informaciją Juridinių asmenų registro duomenų tvarkytojui;
+Straipsnio punkto pakeitimai:
+[Nr. XV-986](../../pakeitimai/2026/XV-986.md), 2026-06-04, paskelbta TAR 2026-06-12, i. k. 2026-10326
 
 20) teikia informaciją šio įstatymo nustatyta tvarka;
 
@@ -1422,7 +1455,9 @@ BANKROTO PROCESAS SUPAPRASTINTA TVARKA
 
 3. Supaprastinta tvarka vykdomo bankroto proceso metu kreditorių susirinkimo kompetencijai priskirtus klausimus sprendžia teismas. Kreditorių susirinkimai nešaukiami.
 
-4. Supaprastinta tvarka vykdomo bankroto proceso metu sudaromi tik juridinio asmens likvidavimo pradžios ir likvidavimo pabaigos finansinių ataskaitų rinkiniai.
+4. Supaprastinta tvarka vykdomo bankroto proceso metu rengiama tik juridinio asmens likvidavimo pabaigos finansinė ataskaita.
+Straipsnio dalies pakeitimai:
+[Nr. XV-986](../../pakeitimai/2026/XV-986.md), 2026-06-04, paskelbta TAR 2026-06-12, i. k. 2026-10326
 
 5. Bankroto proceso supaprastinta tvarka administravimo išlaidų nustatymui mutatis mutandis taikomos šio įstatymo 75 straipsnio nuostatos. Teismo nutartis dėl bankroto proceso supaprastinta tvarka administravimo išlaidų sąmatos tvirtinimo yra neskundžiama.
 
@@ -1451,11 +1486,15 @@ TYČINIS BANKROTAS
 
 1) buvo sudaryti nuostolingi ar ekonomiškai nenaudingi juridiniam asmeniui sandoriai, įskaitant ir sandorius, susijusius su akcijų ar kito finansinio turto pirkimu, pardavimu ir (arba) perdavimu, ar priimti kiti nuostolingi ar ekonomiškai nenaudingi juridiniam asmeniui sprendimai;
 
-2) turtas buvo parduotas mažesne negu rinkos kaina, turtas perleistas neatlygintinai, atsiskaitymas už turtą atidėtas juridiniam asmeniui ekonomiškai nenaudingam laikotarpiui ar su juridiniu asmeniu atsiskaityta veiklos nevykdančių juridinių asmenų ir (arba) juridinių asmenų, nepateikusių Juridinių asmenų registro tvarkytojui finansinių ataskaitų rinkinių, akcijomis;
+2) turtas buvo parduotas mažesne negu rinkos kaina, turtas perleistas neatlygintinai, atsiskaitymas už turtą atidėtas juridiniam asmeniui ekonomiškai nenaudingam laikotarpiui ar su juridiniu asmeniu atsiskaityta veiklos nevykdančių juridinių asmenų ir (arba) juridinių asmenų, nepateikusių Juridinių asmenų registro duomenų tvarkytojui finansinių ataskaitų rinkinių, akcijomis;
+Straipsnio punkto pakeitimai:
+[Nr. XV-986](../../pakeitimai/2026/XV-986.md), 2026-06-04, paskelbta TAR 2026-06-12, i. k. 2026-10326
 
 3) kreditorių galimybės nukreipti išieškojimą į juridinio asmens skolininko turtą buvo apribotos arba panaikintos, nes juridinio asmens atsiskaitymai iki bankroto bylos iškėlimo buvo vykdomi pažeidžiant Civilinio kodekso 6.9301 straipsnyje nustatytą atsiskaitymų grynaisiais ir negrynaisiais pinigais eiliškumą;
 
-4) juridinio asmens buhalterinė apskaita buvo tvarkoma apgaulingai ar aplaidžiai, Juridinių asmenų registro tvarkytojui nepateikti ar pateikti neteisingi finansinių ataskaitų rinkiniai ir (arba) mokesčių administratoriaus patikrinimo akte nustatytas mokesčių mokėjimo vengimas;
+4) juridinio asmens finansinė apskaita buvo tvarkoma apgaulingai ar aplaidžiai, Juridinių asmenų registro duomenų tvarkytojui nepateikti ar pateikti neteisingi finansinių ataskaitų rinkiniai ir (arba) mokesčių administratoriaus patikrinimo akte nustatytas mokesčių mokėjimo vengimas;
+Straipsnio punkto pakeitimai:
+[Nr. XV-986](../../pakeitimai/2026/XV-986.md), 2026-06-04, paskelbta TAR 2026-06-12, i. k. 2026-10326
 
 5) veikla ir (ar) turtas buvo perkelti į kitą juridinį asmenį, kai finansiniai įsipareigojimai ar jų dalis liko veiklą ir (ar) turtą perdavusiame juridiniame asmenyje.
 
@@ -1500,11 +1539,15 @@ BANKROTO PROCESO IŠLAIDOS
 
 2) su darbo santykiais susijusios išmokos juridinio asmens darbuotojams (įskaitant mokesčius, apskaičiuojamus nuo susijusių su darbo santykiais išmokų), kurie dirba administruojant bankroto procesą, išskyrus darbuotojus, dalyvaujančius juridinio asmens ūkinėje komercinėje veikloje;
 
-3) juridinio asmens buhalterinės apskaitos tvarkymo, finansinių ataskaitų audito, turto ar verslo vertinimo, teisinių ir kitų ekspertų ar specialistų paslaugų atlikimo išlaidos;
+3) juridinio asmens finansinės apskaitos tvarkymo, finansinių ataskaitų audito, turto ar verslo vertinimo, teisinių ir kitų ekspertų ar specialistų paslaugų atlikimo išlaidos;
+Straipsnio punkto pakeitimai:
+[Nr. XV-986](../../pakeitimai/2026/XV-986.md), 2026-06-04, paskelbta TAR 2026-06-12, i. k. 2026-10326
 
 4) turto, išskyrus ūkinėje komercinėje veikloje naudojamą turtą, išlaikymo, paieškos, išieškojimo, saugojimo, pardavimo, perdavimo išlaidos;
 
-5) turto likvidavimo, atliekų, užteršto dirvožemio ir grunto sutvarkymo išlaidos;
+5) turto likvidavimo, nesutvarkytų atliekų, užteršto dirvožemio, grunto ir (arba) kasybos sklypo (-ų) sutvarkymo išlaidos;
+Straipsnio punkto pakeitimai:
+[Nr. XV-986](../../pakeitimai/2026/XV-986.md), 2026-06-04, paskelbta TAR 2026-06-12, i. k. 2026-10326
 
 6) juridinio asmens ir (ar) jo turto dokumentų sutvarkymo ir saugotinų juridinio asmens dokumentų perdavimo archyvui išlaidos;
 
@@ -1861,7 +1904,9 @@ Papunkčio pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-450](../../pakeitimai/2021/XIV-450.md), 2021-06-29, paskelbta TAR 2021-07-08, i. k. 2021-15468
 
-5. Šio straipsnio 2, 3 ir 4 dalyse nurodytų asmenų reikalavimai mažinami jiems sumokėtos sumos dydžiu, o dėl šios priežasties atsiradę Garantinio fondo administratoriaus ir (ar) valstybei atstovaujančių institucijų atgręžtiniai reikalavimai tenkinami antrąja eile.
+5. Šio straipsnio 2, 3 ir 4 dalyse nurodytų asmenų reikalavimai mažinami jiems paskirtos sumos dydžiu, o dėl šios priežasties atsiradę Garantinio fondo administratoriaus ir (ar) valstybei atstovaujančių institucijų atgręžtiniai reikalavimai tenkinami antrąja eile.
+Straipsnio dalies pakeitimai:
+[Nr. XV-986](../../pakeitimai/2026/XV-986.md), 2026-06-04, paskelbta TAR 2026-06-12, i. k. 2026-10326
 
 6. Šiame įstatyme numatytais juridinio asmens ir kreditoriaus priešpriešinių vienarūšių reikalavimų įskaitymo atvejais kreditoriaus reikalavimai mažinami įskaitytos sumos dydžiu kartu su priskaičiuotomis palūkanomis ir netesybomis. Jeigu įskaitomos sumos neužtenka visiems kreditoriaus reikalavimams tenkinti, pirmiausia tenkinama reikalavimo dalis be palūkanų ir netesybų.
 
@@ -1950,7 +1995,9 @@ JURIDINIO ASMENS PABAIGA
 
 3) institucijos, vykdančios aplinkos apsaugos valstybinę kontrolę, pažyma dėl atliekų, užteršto dirvožemio ir grunto sutvarkymo;
 
-4) juridinio asmens likvidavimo pradžios ir pabaigos finansinių ataskaitų rinkiniai.
+4) juridinio asmens likvidavimo pabaigos finansinė ataskaita.
+Straipsnio punkto pakeitimai:
+[Nr. XV-986](../../pakeitimai/2026/XV-986.md), 2026-06-04, paskelbta TAR 2026-06-12, i. k. 2026-10326
 
 4. Teismas ne vėliau kaip per 14 dienų nuo prašymo priimti sprendimą dėl juridinio asmens pabaigos gavimo dienos priima sprendimą dėl juridinio asmens pabaigos, išskyrus Reglamento (ES) 2015/848 48 straipsnio 2 dalyje nurodytą atvejį.
 
@@ -1958,7 +2005,12 @@ JURIDINIO ASMENS PABAIGA
 
 101 straipsnis. Juridinio asmens išregistravimas
 
-Nemokumo administratorius ne vėliau kaip per 14 dienų nuo teismo sprendimo dėl juridinio asmens pabaigos įsiteisėjimo dienos kreipiasi į Juridinių asmenų registro tvarkytoją jo veiklą reglamentuojančių teisės aktų nustatyta tvarka dėl juridinio asmens išregistravimo.
+1. Juridinių asmenų registro duomenų tvarkytojas išregistruoja juridinį asmenį vadovaudamasis teismo sprendimu dėl juridinio asmens pabaigos.
+
+2. Kai bankroto procesas vykdomas ne teismo tvarka, nemokumo administratorius ne vėliau kaip per 14 dienų nuo kreditorių susirinkimo sprendimo dėl juridinio asmens pabaigos apskundimo termino pabaigos, jeigu kreditorių susirinkimo sprendimas nebuvo apskųstas, kreipiasi į Juridinių asmenų registro duomenų tvarkytoją jo veiklą reglamentuojančių teisės aktų nustatyta tvarka dėl juridinio asmens išregistravimo.
+
+Straipsnio pakeitimai:
+[Nr. XV-986](../../pakeitimai/2026/XV-986.md), 2026-06-04, paskelbta TAR 2026-06-12, i. k. 2026-10326
 
 IV SKYRIUS
 JURIDINIO ASMENS RESTRUKTŪRIZAVIMO PROCESAS
@@ -2428,7 +2480,9 @@ Teisė administruoti nemokumo procesus suteikiama juridiniam asmeniui, jeigu jis
 
 123 straipsnis. Egzaminų komisija
 
-1. Nemokumo administratorių kvalifikacinių egzaminų komisiją (toliau – Egzaminų komisija) sudaro 5 nariai, kurių po vieną deleguoja Lietuvos Respublikos finansų ministerija, Lietuvos Respublikos teisingumo ministerija, priežiūros institucija ir du – Nemokumo administratorių rūmai.
+1. Nemokumo administratorių kvalifikacinių egzaminų komisiją (toliau – Egzaminų komisija) sudaro 5 nariai, kurių po vieną deleguoja Lietuvos Respublikos finansų ministerija, priežiūros institucija ir tris – Nemokumo administratorių rūmai.
+Straipsnio dalies pakeitimai:
+[Nr. XV-986](../../pakeitimai/2026/XV-986.md), 2026-06-04, paskelbta TAR 2026-06-12, i. k. 2026-10326
 
 2. Egzaminų komisijos personalinę sudėtį ir pirmininką tvirtina Lietuvos Respublikos finansų ministras.
 
@@ -2442,7 +2496,9 @@ Teisė administruoti nemokumo procesus suteikiama juridiniam asmeniui, jeigu jis
 
 2) tvirtina kvalifikacinių egzaminų ir profesinio tinkamumo testo rezultatus.
 
-6. Egzaminų komisiją ūkiškai ir techniškai aptarnauja Nemokumo administratorių rūmai.
+6. Egzaminų komisijos veiklos organizacinį ir techninį aptarnavimą užtikrina Nemokumo administratorių rūmai.
+Straipsnio dalies pakeitimai:
+[Nr. XV-986](../../pakeitimai/2026/XV-986.md), 2026-06-04, paskelbta TAR 2026-06-12, i. k. 2026-10326
 
 II SKYRIUS
 TEISĖS ADMINISTRUOTI NEMOKUMO PROCESUS SUTEIKIMAS IR PANAIKINIMAS
@@ -2629,23 +2685,9 @@ PRIEŽIŪROS INSTITUCIJA
 
 2. Nemokumo administratorių veiklą priežiūros institucija prižiūri ir skiria poveikio priemones vadovaudamasi Lietuvos Respublikos viešojo administravimo įstatymu, kiek šiame įstatyme nenumatyta kitaip, ir Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka.
 
-133 straipsnis. Nemokumo priežiūros komitetas
-
-1. Nemokumo priežiūros komitetas yra priežiūros institucijos kolegialus patariamasis organas nemokumo administratorių veiklos priežiūros klausimais.
-
-2. Nemokumo priežiūros komitetą sudaro 5 nariai, kurie privalo turėti ne mažesnę kaip 3 metų darbo patirtį nemokumo, teisės ir (arba) finansų srityse. Nemokumo priežiūros komiteto personalinę sudėtį tvirtina finansų ministras.
-
-3. Į Nemokumo priežiūros komitetą po vieną atstovą deleguoja Finansų ministerija, Teisingumo ministerija, Lietuvos Respublikos ekonomikos ir inovacijų ministerija, Lietuvos bankas ir Nemokumo administratorių rūmai.
-
-4. Nemokumo priežiūros komitetas priežiūros institucijai teikia nuomonę dėl:
-
-1) priežiūros institucijos priimamų teisės aktų, susijusių su nemokumo administratorių veiklos priežiūra;
-
-2) poveikio priemonių apriboti teisę būti paskirtam nemokumo administratoriumi administruojant naujų juridinių asmenų nemokumo procesus ir panaikinti teisę administruoti nemokumo procesus.
-
-5. Nemokumo priežiūros komitetas veikia vadovaudamasis šiuo įstatymu ir Vyriausybės įgaliotos institucijos patvirtintais Nemokumo priežiūros komiteto nuostatais.
-
-6. Nemokumo priežiūros komitetą ūkiškai ir techniškai aptarnauja priežiūros institucija.
+133 straipsnis. Neteko galios nuo 2026-06-13
+Straipsnio naikinimas:
+[Nr. XV-986](../../pakeitimai/2026/XV-986.md), 2026-06-04, paskelbta TAR 2026-06-12, i. k. 2026-10326
 
 134 straipsnis. Priežiūros institucijos funkcijos
 
@@ -2738,7 +2780,9 @@ POVEIKIO PRIEMONĖS
 
 5) pakartotinai per 3 metus nuo poveikio priemonės skyrimo nemokumo administratorius padaro pažeidimą, už kurį jau buvo paskirta šiame įstatyme nustatyta poveikio priemonė.
 
-4. Priežiūros institucija, prieš priimdama sprendimą skirti poveikio priemones apriboti teisę būti paskirtam nemokumo administratoriumi administruojant naujų juridinių asmenų nemokumo procesus ir (ar) panaikinti teisę administruoti nemokumo procesus, turi gauti Nemokumo priežiūros komiteto nuomonę.
+4. Neteko galios nuo 2026-06-13
+Straipsnio dalies naikinimas:
+[Nr. XV-986](../../pakeitimai/2026/XV-986.md), 2026-06-04, paskelbta TAR 2026-06-12, i. k. 2026-10326
 
 5. Priežiūros institucija apie sprendimą dėl nurodymo ar poveikio priemonės skyrimo praneša nemokumo administratoriui per 3 darbo dienas nuo sprendimo priėmimo dienos.
 
@@ -3110,3 +3154,8 @@ Lietuvos Respublikos juridinių asmenų nemokumo įstatymo Nr. XIII-2221 1 strai
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2898](../../pakeitimai/2024/XIV-2898.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13507
 Lietuvos Respublikos juridinių asmenų nemokumo įstatymo Nr. XIII-2221 1 straipsnio pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-986](../../pakeitimai/2026/XV-986.md), 2026-06-04, paskelbta TAR 2026-06-12, i. k. 2026-10326
+Lietuvos Respublikos juridinių asmenų nemokumo įstatymo Nr. XIII-2221 pakeitimo įstatymas
