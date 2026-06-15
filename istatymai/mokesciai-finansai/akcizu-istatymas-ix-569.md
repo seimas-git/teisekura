@@ -1206,7 +1206,7 @@ Straipsnio pakeitimai:
 
 1. Gazoliams, jeigu šiame straipsnyje nenustatyta kitaip, taikomas akcizų tarifas, susidedantis iš:
 
-1) pastoviosios dalies – 450 eurų už 1 000 litrų produkto;
+1) pastoviosios dalies – 500 eurų už 1 000 litrų produkto;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-1933](../../pakeitimai/2023/XIV-1933.md), 2023-05-09, paskelbta TAR 2023-05-19, i. k. 2023-09520
 [Nr. XV-811](../../pakeitimai/2026/XV-811.md), 2026-04-14, paskelbta TAR 2026-04-15, i. k. 2026-06082
@@ -1221,7 +1221,7 @@ Straipsnio punkto pakeitimai:
 
 3. Gazoliams, skirtiems naudoti žemės ūkio veiklos, įskaitant akvakultūros ar verslinės žvejybos vidaus vandenyse veiklą, subjektams žemės ūkio produktų gamybai, kaip tai apibrėžta Lietuvos Respublikos žemės ūkio, maisto ūkio ir kaimo plėtros įstatyme, taikomas akcizų tarifas, per vienus metus neviršijant Vyriausybės nustatytų gazolių kiekių, esant jų 15 ℃ temperatūrai, susidedantis iš:
 
-1) pastoviosios dalies – 10 eurų už 1 000 litrų produkto;
+1) pastoviosios dalies – 60 eurų už 1 000 litrų produkto;
 Straipsnio punkto pakeitimai:
 [Nr. XV-811](../../pakeitimai/2026/XV-811.md), 2026-04-14, paskelbta TAR 2026-04-15, i. k. 2026-06082
 
