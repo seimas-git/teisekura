@@ -45,6 +45,13 @@ BENDROSIOS NUOSTATOS
 
 3. Savanoris negali tą pačią dieną, atlikdamas tas pačias funkcijas, dirbti pagal darbo sutartį ar darbo santykiams prilygintų teisinių santykių pagrindu ir savanoriauti toje pačioje priimančiojoje arba koordinuojančiojoje organizacijoje.
 
+31 straipsnis. Savanoriškos veiklos politikos įgyvendinimas
+
+Lietuvos Respublikos Vyriausybės įgaliotos institucijos arba įstaigos įgyvendina savanoriškos veiklos politiką pagal Vyriausybės nutarime nustatytą kompetenciją.
+
+Papildyta straipsniu:
+[Nr. XV-1013](../../pakeitimai/2026/XV-1013.md), 2026-06-11, paskelbta TAR 2026-06-16, i. k. 2026-10396
+
 4 straipsnis. Savanoriškos veiklos principai
 
 Savanoriška veikla vykdoma laikantis šių principų:
@@ -279,3 +286,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2301](../../pakeitimai/2023/XIV-2301.md), 2023-12-05, paskelbta TAR 2023-12-14, i. k. 2023-24168
 Lietuvos Respublikos savanoriškos veiklos įstatymo Nr. XI-1500 pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1013](../../pakeitimai/2026/XV-1013.md), 2026-06-11, paskelbta TAR 2026-06-16, i. k. 2026-10396
+Lietuvos Respublikos savanoriškos veiklos įstatymo Nr. XI-1500 papildymo 3-1 straipsniu įstatymas
