@@ -354,9 +354,13 @@ Papildyta straipsnio punktu:
 Papildyta straipsnio punktu:
 [Nr. XIV-2882](../../pakeitimai/2024/XIV-2882.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13488
 
-24) kriptoturto paslaugos, kaip jos apibrėžtos Reglamento (ES) 2023/1114 3 straipsnio 1 dalies 16 punkte.
+24) kriptoturto paslaugos, kaip jos apibrėžtos Reglamento (ES) 2023/1114 3 straipsnio 1 dalies 16 punkte;
 Papildyta straipsnio punktu:
 [Nr. XIV-2882](../../pakeitimai/2024/XIV-2882.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13488
+
+25) skatinamojo finansavimo veikla, kaip ji apibrėžta Lietuvos Respublikos nacionalinio plėtros banko įstatyme.
+Papildyta straipsnio punktu:
+[Nr. XV-1040](../../pakeitimai/2026/XV-1040.md), 2026-06-18, paskelbta TAR 2026-07-01, i. k. 2026-11355
 
 2. Licencines finansines paslaugas nustato Lietuvos Respublikos įstatymai arba Europos Sąjungos teisės aktai.
 Straipsnio dalies pakeitimai:
@@ -1502,3 +1506,8 @@ Lietuvos Respublikos finansų įstaigų įstatymo Nr. IX-1068 3 straipsnio ir pr
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-940](../../pakeitimai/2026/XV-940.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08787
 Lietuvos Respublikos finansų įstaigų įstatymo Nr. IX-1068 10, 20, 43, 57 straipsnių ir priedo pakeitimo įstatymas
+
+35.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1040](../../pakeitimai/2026/XV-1040.md), 2026-06-18, paskelbta TAR 2026-07-01, i. k. 2026-11355
+Lietuvos Respublikos finansų įstaigų įstatymo Nr. IX-1068 3 straipsnio pakeitimo įstatymas
