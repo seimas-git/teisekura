@@ -18,7 +18,9 @@ Straipsnio dalies pakeitimai:
 [Nr. XIII-2444](../pakeitimai/2019/XIII-2444.md), 2019-09-26, paskelbta TAR 2019-10-14, i. k. 2019-16283
 [Nr. XIV-1167](../pakeitimai/2022/XIV-1167.md), 2022-06-23, paskelbta TAR 2022-07-11, i. k. 2022-15210
 
-2. Šio kodekso nuostatos suderintos su šio kodekso priede nurodytais Europos Sąjungos teisės aktais.
+2. Šio kodekso nuostatos suderintos su šio kodekso 2 priede nurodytais Europos Sąjungos teisės aktais.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1151](../pakeitimai/2026/XV-1047.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11974
 
 Straipsnio pakeitimai:
 [Nr. IX-790](../pakeitimai/2002/IX-790.md), 2002-03-19, Žin., 2002, Nr. 37-1342 (2002-04-09), i. k. 1021010ISTA00IX-790
@@ -291,7 +293,9 @@ Straipsnio pakeitimai:
 
 3) turėti galiojantį Europos Sąjungos, Europos ekonominės erdvės ar Šiaurės Atlanto sutarties organizacijos (NATO) valstybėje narėje, Šveicarijos Konfederacijoje arba Ukrainoje išduotą vairuotojo pažymėjimą, kuriuo patvirtinama asmens teisė vairuoti lengvąjį automobilį (B kategorijos motorinę transporto priemonę), ir ne mažesnį kaip 2 metų lengvojo automobilio vairavimo stažą, kai leidimo prašo ar jį yra gavęs fizinis asmuo; Ukrainoje išduotas vairuotojo pažymėjimas, kuriuo patvirtinama asmens teisė vairuoti lengvąjį automobilį (B kategorijos motorinę transporto priemonę), pripažįstamas galiojančiu tol, kol galioja 2022 m. liepos 18 d. Europos Parlamento ir Tarybos reglamentas (ES) 2022/1280, kuriuo, atsižvelgiant į Rusijos invaziją į Ukrainą, nustatomos konkrečios laikinosios priemonės, susijusios su Ukrainos pagal Ukrainos teisės aktus išduotais vairuotojų dokumentais;
 
-4) būti neskolingas (laikomas neskolingu) Lietuvos Respublikos valstybės biudžetui, savivaldybių biudžetams ar fondams, į kuriuos mokamus mokesčius administruoja Valstybinė mokesčių inspekcija, išskyrus atvejus, kai mokesčių, delspinigių, baudų mokėjimas atidėtas Lietuvos Respublikos teisės aktų nustatyta tvarka arba dėl šių mokesčių, delspinigių, baudų vyksta mokestinis ginčas;
+4) neturėti mokestinės ir (ar) nemokestinės nepriemokos ar būti laikomas neskolingu Lietuvos Respublikos valstybės biudžetui, savivaldybių biudžetams ar valstybės pinigų fondams, į kuriuos mokamus mokesčius administruoja Valstybinė mokesčių inspekcija, Valstybinės mokesčių inspekcijos prie Lietuvos Respublikos finansų ministerijos viršininko tvirtinamose mokesčių mokėtojų skolingumo nustatymo taisyklėse nustatyta tvarka;
+Straipsnio punkto pakeitimai:
+[Nr. XV-1151](../pakeitimai/2026/XV-1047.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11974
 
 5) būti Lietuvos Respublikos kelių transporto priemonių registre įregistruoto lengvojo automobilio, kuriuo vykdoma keleivių vežimo už atlygį lengvaisiais automobiliais taksi ar keleivių vežimo už atlygį lengvaisiais automobiliais pagal užsakymą veikla, savininkas arba šį lengvąjį automobilį valdyti kitu teisėtu pagrindu;
 
@@ -315,21 +319,30 @@ Straipsnio dalies pakeitimai:
 
 8. Transporto saugos administracija leidime nurodytą lengvąjį automobilį iš jo išbraukia ne vėliau kaip kitą darbo dieną, nustačiusi ar gavusi informacijos iš valstybinę kelių transporto priežiūrą atliekančių institucijų, kad leidime nurodyto lengvojo automobilio privalomoji techninė apžiūra nėra atlikta susisiekimo ministro tvirtinamame privalomosios transporto priemonių techninės apžiūros atlikimo tvarkos apraše (toliau – Aprašas) nustatytu periodiškumu arba kad lengvasis automobilis neturi transporto priemonių valdytojų civilinės atsakomybės privalomojo draudimo liudijimo (poliso), tinkančio vykdyti keleivių vežimo už atlygį lengvaisiais automobiliais veiklą. Valstybinę kelių transporto priežiūrą atliekančios institucijos šioje dalyje nurodytą informaciją pateikia Transporto saugos administracijai ne vėliau kaip per 5 darbo dienas nuo pažeidimo paaiškėjimo dienos.
 
-9. Transporto saugos administracija nedelsdama, bet ne vėliau kaip per 3 darbo dienas nuo šios dalies 1–3 punktuose nurodytų pažeidimų paaiškėjimo dienos, įspėja vežėją apie galimą leidimų galiojimo sustabdymą ir suteikia jam 5 darbo dienų terminą trūkumams pašalinti, jeigu:
+9. Transporto saugos administracija nedelsdama, bet ne vėliau kaip per 3 darbo dienas nuo šios dalies 1–4 punktuose nurodytų pažeidimų paaiškėjimo dienos įspėja vežėją ar įmonę, turinčią taksi leidimą, (toliau – taksi įmonė) apie galimą leidimų galiojimo sustabdymą ir suteikia 5 darbo dienų terminą trūkumams pašalinti, jeigu:
 
 1) vežėjas pažeidžia keleivių vežimo už atlygį lengvaisiais automobiliais reikalavimus, nurodytus šio straipsnio 15 ir 16 dalyse, kai leidime yra nurodytas vienas lengvasis automobilis;
 
 2) vežėjas nebeatitinka šio straipsnio 2 dalies 4 punkte nurodyto reikalavimo;
 
-3) atliekant valstybinę kelių transporto priežiūrą paaiškėja, kad leidime nurodyta informacija yra pasikeitusi.
+3) atliekant valstybinę kelių transporto priežiūrą paaiškėja, kad leidime nurodyta informacija yra pasikeitusi;
+
+4) taksi įmonė nevykdo šio kodekso 181 straipsnio 13 dalyje nustatytų pareigų.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-1151](../pakeitimai/2026/XV-1047.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11974
 
 10. Leidimo galiojimas sustabdomas, jeigu:
 
 1) vežėjas pateikia prašymą sustabdyti leidimo galiojimą;
 
-2) vežėjas buvo įspėtas apie galimą leidimo galiojimo sustabdymą pagal šio straipsnio 9 dalies 1 punktą, per 5 darbo dienas nepašalino nurodytų pažeidimų ir nepranešė apie jų pašalinimą Transporto saugos administracijai;
+2) vežėjas ar taksi įmonė buvo įspėtas (-a) apie galimą leidimo galiojimo sustabdymą pagal šio straipsnio 9 dalies 1 ar 4 punktą, tačiau per 5 darbo dienas nepašalino nurodytų pažeidimų ir nepranešė apie jų pašalinimą Transporto saugos administracijai;
+Straipsnio punkto pakeitimai:
+[Nr. XV-1151](../pakeitimai/2026/XV-1047.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11974
 
-3) vežėjas nebeatitinka šio straipsnio 2 dalies 1–5 punktuose nurodytų reikalavimų;
+3) vežėjas nebeatitinka bent vieno iš šio straipsnio 2 dalies 1–5 punktuose nurodytų reikalavimų;
+Straipsnio punkto pakeitimai:
+[Nr. XV-1151](../pakeitimai/2026/XV-1047.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11974
 
 4) vežėjas buvo įspėtas apie galimą leidimo galiojimo sustabdymą pagal šio straipsnio 9 dalies 3 punktą ir per 5 darbo dienas nepateikė prašymo pakeisti leidimą.
 
@@ -361,17 +374,22 @@ Straipsnio dalies pakeitimai:
 
 14. Lengvųjų automobilių, kuriais teikiamos keleivių vežimo už atlygį paslaugos, vairuotojai turi būti nepriekaištingos reputacijos. Asmuo nelaikomas nepriekaištingos reputacijos, jeigu jis:
 
-1) buvo nuteistas už sunkų ar labai sunkų nusikaltimą ir teistumas nėra išnykęs ar panaikintas;
+1) yra nuteistas bent už vieną tyčinį nusikaltimą, numatytą Lietuvos Respublikos baudžiamojo kodekso XVII, XVIII skyriuose, 144, 145 straipsniuose, XX, XXI skyriuose,  156–162 straipsniuose, XXXV skyriuje, 280, 282 straipsniuose, arba bent už vieną nusikaltimą, numatytą Baudžiamojo kodekso 281 straipsnio 2–6 dalyse, 2811 straipsnyje, ir teistumas nėra išnykęs ar panaikintas;
 
-2) buvo nuteistas už baudžiamąjį nusižengimą ir yra neatlikęs paskirtos bausmės (išskyrus atvejus, kai asmuo atleistas nuo bausmės atlikimo);
+2) yra nuteistas bent už vieną baudžiamąjį nusižengimą, numatytą Baudžiamojo kodekso XX ir XXI skyriuose, ir nėra atlikęs paskirtos bausmės, išskyrus atvejus, kai asmuo atleistas nuo bausmės atlikimo;
 
-3) piktnaudžiauja alkoholiu, narkotinėmis, psichotropinėmis ar kitomis psichiką veikiančiomis medžiagomis.
+3) neatitinka susisiekimo ministro tvirtinamose keleivių vežimo už atlygį lengvaisiais automobiliais pagal užsakymą ir lengvaisiais automobiliais taksi taisyklėse nustatytų reikalavimų dėl piktnaudžiavimo alkoholiu, narkotinėmis, psichotropinėmis ar kitomis psichiką veikiančiomis medžiagomis.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-1151](../pakeitimai/2026/XV-1047.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11974
 
 15. Taksi leidimo turėtojo lengvasis automobilis privalo:
 
 1) būti perėjęs keleiviams vežti už atlygį naudojamo lengvojo automobilio privalomąją techninę apžiūrą, kuri atliekama Apraše nustatytu periodiškumu, ir turėti transporto priemonių valdytojų civilinės atsakomybės privalomojo draudimo liudijimą (polisą), tinkantį vykdyti keleivių vežimo už atlygį lengvaisiais automobiliais taksi veiklą;
 
-2) turėti vežėjo vardu įregistruotą taksometrą, sujungtą su Valstybinės mokesčių inspekcijos prie Lietuvos Respublikos finansų ministerijos viršininko nustatytus techninius reikalavimus atitinkančiu spausdintuvu, arba taksometrą ir kasos aparatą, įrengtus pagal susisiekimo ministro tvirtinamose keleivių vežimo už atlygį lengvaisiais automobiliais pagal užsakymą ir lengvaisiais automobiliais taksi taisyklėse nustatytą tvarką; draudžiama naudoti techninę ir programinę įrangą, vietoj taksometro apskaičiuojančią kelionės kainą, kurią turėtų sumokėti keleivis už suteiktą paslaugą;
+2) turėti taksometrą, sujungtą su Valstybinės mokesčių inspekcijos prie Lietuvos Respublikos finansų ministerijos viršininko nustatytus techninius reikalavimus atitinkančiu spausdintuvu, arba taksometrą ir kasos aparatą, įrengtus pagal susisiekimo ministro tvirtinamose keleivių vežimo už atlygį lengvaisiais automobiliais pagal užsakymą ir lengvaisiais automobiliais taksi taisyklėse nustatytą tvarką; draudžiama naudoti techninę ir programinę įrangą, vietoj taksometro apskaičiuojančią kelionės kainą, kurią turėtų sumokėti keleivis už suteiktą paslaugą; taksometras turi būti vežėjo vardu įregistruotas Valstybinėje mokesčių inspekcijoje Valstybinės mokesčių inspekcijos prie Lietuvos Respublikos finansų ministerijos viršininko nustatyta tvarka;
+Straipsnio punkto pakeitimai:
+[Nr. XV-1151](../pakeitimai/2026/XV-1047.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11974
 
 3) turėti pritvirtintą taksi valstybinio registracijos numerio ženklą;
 
@@ -436,7 +454,9 @@ Straipsnio pakeitimai:
 
 6. Vežėjo vadovas, dėl kurio priimtas administracinis sprendimas dėl nepriekaištingos reputacijos praradimo, negali vykdyti vežėjo vadovo pareigų visą terminą, kuriam vežėjo vadovas yra praradęs nepriekaištingą reputaciją. Nepriekaištinga reputacija atgaunama kitą dieną pasibaigus šio straipsnio 3 dalies 2 punkte nurodytam terminui.
 
-7. Reglamento (EB) Nr. 1071/2009 6 straipsnio 1 dalyje ir Reglamento (EB) Nr. 1071/2009 IV priede nurodytų pažeidimų atitikties Lietuvos Respublikos administracinių nusižengimų kodekso ir Lietuvos Respublikos baudžiamojo kodekso straipsniams sąrašą tvirtina Transporto saugos administracija.
+7. Lietuvos Respublikos įstatymuose numatytų nusikalstamų veikų, administracinių nusižengimų ir kitų pažeidimų, kurie atitinka Reglamento (EB) Nr. 1071/2009 6 straipsnio 1 dalyje ir IV priede nurodytus pažeidimus, sąrašas nurodytas šio kodekso 1 priede.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1151](../pakeitimai/2026/XV-1047.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11974
 
 Papildyta straipsniu:
 [Nr. XIV-1167](../pakeitimai/2022/XIV-1167.md), 2022-06-23, paskelbta TAR 2022-07-11, i. k. 2022-15210
@@ -697,12 +717,13 @@ Papildyta straipsnio dalimi:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1167](../pakeitimai/2022/XIV-1167.md), 2022-06-23, paskelbta TAR 2022-07-11, i. k. 2022-15210
 
-5. Autobusų stočių valdytojai, taip pat oro uostų, kuriuose prasideda arba baigiasi priemiestinio, tarpsavivaldybinio, tolimojo ar tarptautinio susisiekimo maršrutai, valdytojai privalo sudaryti vienodas nediskriminacines sąlygas visų nuosavybės formų vežėjams, vežantiems keleivius šiais maršrutais, ir keleivių vežimo reguliariaisiais reisais organizatoriams naudotis autobusų stočių infrastruktūra ir teikiamomis paslaugomis, taip pat atitinkama oro uostų teritorijose esančia infrastruktūra ir teikiamomis paslaugomis. Autobusų stočių valdytojai privalo viešai skelbti informaciją apie galimybes naudotis savo infrastruktūra ir paslaugomis ir nedelsdamos informuoti maršrutus nustačiusius keleivių vežimo reguliariaisiais reisais organizatorius apie vežėjų nutrauktus reisus bei nukrypimus nuo reisų tvarkaraščio. Ši informacija teikiama per Transporto saugos administracijos informacinę sistemą ir skelbiama viešai susisiekimo ministro tvirtinamuose autobusų stočių veiklos nuostatuose nustatyta tvarka.
+5. Autobusų stočių valdytojai ir oro uostų, kuriuose prasideda arba baigiasi priemiestinio, tarpsavivaldybinio, tolimojo ar tarptautinio susisiekimo maršrutai, valdytojai privalo sudaryti vienodas nediskriminacines sąlygas visų nuosavybės formų vežėjams, vežantiems keleivius šiais maršrutais, ir keleivių vežimo reguliariaisiais reisais organizatoriams naudotis autobusų stočių infrastruktūra ir teikiamomis paslaugomis, taip pat atitinkama oro uostų teritorijose esančia infrastruktūra ir teikiamomis paslaugomis. Autobusų stočių valdytojai ir oro uostų, kuriuose prasideda arba baigiasi priemiestinio, tarpsavivaldybinio, tolimojo ar tarptautinio susisiekimo maršrutai, valdytojai privalo viešai skelbti informaciją apie galimybes naudotis savo infrastruktūra ir teikiamomis paslaugomis, be to, informuoti maršrutus nustačiusius keleivių vežimo reguliariaisiais reisais organizatorius apie vežėjų nutrauktus reisus bei nukrypimus nuo reisų tvarkaraščio ir viešai skelbti šią informaciją susisiekimo ministro tvirtinamuose autobusų stočių veiklos nuostatuose nustatyta tvarka. Informacija apie vežėjų nutrauktus reisus bei nukrypimus nuo reisų tvarkaraščio nedelsiant teikiama per Transporto saugos administracijos informacinę sistemą automatizuotu būdu. Kai informacija apie vežėjų nutrauktus reisus bei nukrypimus nuo reisų tvarkaraščio keleivių vežimo reguliariaisiais reisais organizatoriams negali būti pateikta per Transporto saugos administracijos informacinę sistemą automatizuotu būdu, ši informacija teikiama nedelsiant, bet ne vėliau kaip per vieną valandą nuo reisų tvarkaraštyje nustatyto išvykimo laiko arba nuo to momento, kai vežėjas apie nutrauktus reisus bei nukrypimus nuo reisų tvarkaraščio praneša autobusų stoties valdytojo, oro uosto valdytojo ir vežėjo sutartyje nustatytu būdu, o jeigu sutartyje toks būdas nenustatytas, – raštu ar kitu būdu, kuriuo galima įrodyti pranešimo perdavimo ir gavimo faktą.
 Papildyta straipsnio dalimi:
 [Nr. XIII-2444](../pakeitimai/2019/XIII-2444.md), 2019-09-26, paskelbta TAR 2019-10-14, i. k. 2019-16283
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1827](../pakeitimai/2023/XIV-1827.md), 2023-03-23, paskelbta TAR 2023-03-30, i. k. 2023-05727
 [Nr. XV-658](../pakeitimai/2025/XV-658.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22529
+[Nr. XV-1151](../pakeitimai/2026/XV-1047.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11974
 
 6. Autobusų stotys steigiamos pagal savivaldybės atstovaujamosios institucijos nustatytus kriterijus ir tvarką bei patvirtintų teritorijų planavimo dokumentų nustatytose vietose.
 Straipsnio dalies pakeitimai:
@@ -1057,7 +1078,9 @@ Straipsnio dalies pakeitimai:
 
 3) lengvojo automobilio apipavidalinimo elementuose, kitose matomose vietose nevartoti žodžio „taksi“ ar kitų jo junginių.
 
-8. Keleivių vežimo už atlygį lengvaisiais automobiliais taksi paslauga (toliau – taksi paslauga) gali būti užsakoma iš įmonės, turinčios taksi leidimą, (toliau – taksi įmonė) per taksi dispečerinę arba tiesiogiai iš savarankiškai keleivių vežimo už atlygį lengvaisiais automobiliais taksi veiklą vykdančio asmens ar taksi įmonės darbuotojo, vairuojančio lengvąjį automobilį taksi, (toliau kartu – taksi vairuotojas).
+8. Keleivių vežimo už atlygį lengvaisiais automobiliais taksi paslauga (toliau – taksi paslauga) gali būti užsakoma iš taksi įmonės per taksi dispečerinę arba tiesiogiai iš savarankiškai keleivių vežimo už atlygį lengvaisiais automobiliais taksi veiklą vykdančio asmens ar taksi įmonės darbuotojo, vairuojančio lengvąjį automobilį taksi, (toliau kartu – taksi vairuotojas).
+Straipsnio dalies pakeitimai:
+[Nr. XV-1151](../pakeitimai/2026/XV-1047.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11974
 
 9. Taksi dispečerinė užsakymo metu keleiviui privalo nurodyti:
 
@@ -1079,9 +1102,17 @@ Straipsnio dalies pakeitimai:
 
 3) užtikrinti, kad taksi paslauga būtų teikiama naudojantis navigacijos įrenginiu ir apmokestinama remiantis taksometro rodmenimis.
 
-13. Jeigu lengvasis automobilis turi atpažinimo ženklą-plafoną, kuris įrengtas, kaip numatyta susisiekimo ministro tvirtinamose keleivių vežimo už atlygį lengvaisiais automobiliais pagal užsakymą ir lengvaisiais automobiliais taksi taisyklėse, yra apipavidalintas kitais lengviesiems automobiliams taksi šiose taisyklėse nustatytais apipavidalinimo elementais, ant lengvojo automobilio ar jame bet kuria kalba pavartotas žodis „taksi“ ar kitoks jo junginys, laikoma, kad vairuotojas teikia taksi paslaugą.
+13. Taksi įmonė turi užtikrinti, kad lengvųjų automobilių, kuriais teikiamos taksi paslaugos, vairuotojai įdarbinimo metu turėtų galiojantį Europos Sąjungos, Šiaurės Atlanto sutarties organizacijos (NATO) valstybėje narėje, Europos ekonominės erdvės valstybėje, Šveicarijos Konfederacijoje arba Ukrainoje išduotą vairuotojo pažymėjimą, kuriuo patvirtinama asmens teisė vairuoti lengvąjį automobilį (B kategorijos motorinę transporto priemonę), ir ne mažesnį kaip 2 metų lengvojo automobilio vairavimo stažą ir nebūtų šio kodekso 82 straipsnio 14 dalyje nurodytų aplinkybių, dėl kurių asmuo nelaikomas nepriekaištingos reputacijos. Taksi vairuotojas privalo taksi įmonei pareikalavus pateikti vairuotojo pažymėjimą ir dokumentus, patvirtinančius, kad nėra šio kodekso 82 straipsnio 14 dalyje nurodytų aplinkybių, dėl kurių asmuo nelaikomas nepriekaištingos reputacijos, taip pat nedelsdamas informuoti taksi įmonę apie teisės vairuoti praradimą ar tokių aplinkybių atsiradimą.
+Papildyta straipsnio dalimi:
+[Nr. XV-1151](../pakeitimai/2026/XV-1047.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11974
 
-14. Taksi dispečerinė turi kaupti, saugoti ir teikti Valstybinei mokesčių inspekcijai prie Lietuvos Respublikos finansų ministerijos jos nustatytu periodiškumu ir tvarka, o teisėsaugos ir valstybinę kelių transporto priežiūrą atliekančioms institucijoms jų reikalavimu šiuos duomenis:
+14. Jeigu lengvasis automobilis turi atpažinimo ženklą-plafoną, kuris įrengtas, kaip numatyta susisiekimo ministro tvirtinamose keleivių vežimo už atlygį lengvaisiais automobiliais pagal užsakymą ir lengvaisiais automobiliais taksi taisyklėse, yra apipavidalintas kitais lengviesiems automobiliams taksi šiose taisyklėse nustatytais apipavidalinimo elementais, ant lengvojo automobilio ar jame bet kuria kalba pavartotas žodis „taksi“ ar kitoks jo junginys, laikoma, kad vairuotojas teikia taksi paslaugą.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1151](../pakeitimai/2026/XV-1047.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11974
+
+15. Taksi dispečerinė turi kaupti, saugoti ir teikti Valstybinei mokesčių inspekcijai prie Lietuvos Respublikos finansų ministerijos jos nustatytu periodiškumu ir tvarka, o teisėsaugos ir valstybinę kelių transporto priežiūrą atliekančioms institucijoms jų reikalavimu šiuos duomenis:
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1151](../pakeitimai/2026/XV-1047.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11974
 
 1) keleivių vežimo už atlygį lengvaisiais automobiliais taksi veiklą vykdančio fizinio asmens vardą, pavardę;
 
@@ -1089,13 +1120,17 @@ Straipsnio dalies pakeitimai:
 
 3) preliminarią kelionės kainą.
 
-15. Savivaldybės vykdomoji institucija gali priimti vežėjams, vykdantiems keleivių vežimo už atlygį lengvaisiais automobiliais veiklą, privalomus veiklos vykdymo sprendimus, kuriais būtų siekiama didinti eismo ir eismo dalyvių saugumą, gerinti aplinkos apsaugą ar keleivių aptarnavimo kokybę. Šie sprendimai neturi sudaryti:
+16. Savivaldybės vykdomoji institucija gali priimti vežėjams, vykdantiems keleivių vežimo už atlygį lengvaisiais automobiliais veiklą, privalomus veiklos vykdymo sprendimus, kuriais būtų siekiama didinti eismo ir eismo dalyvių saugumą, gerinti aplinkos apsaugą ar keleivių aptarnavimo kokybę. Šie sprendimai neturi sudaryti:
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1151](../pakeitimai/2026/XV-1047.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11974
 
 1) kliūčių keleivių vežimo už atlygį veiklai plėtoti;
 
 2) nevienodų konkurencijos sąlygų.
 
-16. Keleivių vežimo už atlygį lengvaisiais automobiliais veiklą galima vykdyti triratėmis ir keturratėmis transporto priemonėmis, atitinkančiomis šio kodekso 82 straipsnio 15 ir 16 dalyse nurodytus reikalavimus.
+17. Keleivių vežimo už atlygį lengvaisiais automobiliais veiklą galima vykdyti triratėmis ir keturratėmis transporto priemonėmis, atitinkančiomis šio kodekso 82 straipsnio 15 ir 16 dalyse nurodytus reikalavimus.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1151](../pakeitimai/2026/XV-1047.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11974
 
 Straipsnio pakeitimai:
 [Nr. XIV-2571](../pakeitimai/2024/XIV-2571.md), 2024-04-25, paskelbta TAR 2024-05-02, i. k. 2024-08212
@@ -1202,7 +1237,7 @@ Straipsnio punkto pakeitimai:
 
 10) vežti keleivius leidime nurodytu tolimojo susisiekimo maršrutu ne trumpiau kaip 12 mėnesių nuo leidimo išdavimo dienos;
 
-11) neperleisti suteiktos teisės vykdyti leidime nurodytą veiklą kitiems asmenims.
+11) neperleisti suteiktos teisės vykdyti leidime nurodytą veiklą kitiems asmenims;
 
 14. Vežėjo autobusas, kuriuo vykdoma leidime nurodyta veikla, veiklos vykdymo metu turi:
 
@@ -1704,7 +1739,135 @@ RESPUBLIKOS PREZIDENTAS                                                     ALGI
 
 Lietuvos Respublikos
 kelių transporto kodekso
-priedas
+1 priedas
+
+LIETUVOS RESPUBLIKOS ĮSTATYMUOSE NUMATYTŲ NUSIKALSTAMŲ VEIKŲ, ADMINISTRACINIŲ NUSIŽENGIMŲ IR KITŲ PAŽEIDIMŲ, KURIE ATITINKA REGLAMENTO (EB) NR. 1071/2009 6 STRAIPSNIO 1 DALYJE IR IV PRIEDE NURODYTUS PAŽEIDIMUS, SĄRAŠAS
+
+Lietuvos Respublikos baudžiamojo kodekso straipsniai, kuriais vadovaujantis už nustatytų nusikalstamų veikų padarymą nuteistas vežėjas, vežėjo vadovas ir (ar) transporto vadybininkas praranda nepriekaištingą reputaciją
+Lietuvos Respublikos kelių transporto kodekso nustatyta tvarka
+
+1. Baudžiamojo kodekso 147 straipsnis
+
+2. Baudžiamojo kodekso 1471 straipsnio 2 dalis
+
+3. Baudžiamojo kodekso 157 straipsnis
+
+4. Baudžiamojo kodekso 176 straipsnis
+
+5. Baudžiamojo kodekso 182 straipsnio 3 dalis
+
+6. Baudžiamojo kodekso 183 straipsnio 3 dalis
+
+7. Baudžiamojo kodekso 184 straipsnio 3 dalis
+
+8. Baudžiamojo kodekso 199 straipsnio 3 ir 4 dalys
+
+9. Baudžiamojo kodekso 1991 straipsnio 3 dalis
+
+10. Baudžiamojo kodekso 1992 straipsnio 3 ir 4 dalys
+
+11. Baudžiamojo kodekso 200 straipsnio 3 dalis
+
+12. Baudžiamojo kodekso 202 straipsnis
+
+13. Baudžiamojo kodekso 203 straipsnio 2 dalis
+
+14. Baudžiamojo kodekso 207 straipsnio 3 dalis
+
+15. Baudžiamojo kodekso 208 straipsnio 3 dalis
+
+16. Baudžiamojo kodekso 209 straipsnio 2 dalis
+
+17. Baudžiamojo kodekso 213 straipsnio 2 dalis
+
+18. Baudžiamojo kodekso 216 straipsnis
+
+19. Baudžiamojo kodekso 219 straipsnio 2 dalis
+
+20. Baudžiamojo kodekso 220 straipsnio 2 dalis
+
+21. Baudžiamojo kodekso 221 straipsnio 2 dalis
+
+22. Baudžiamojo kodekso 222 straipsnio 2 dalis
+
+23. Baudžiamojo kodekso 225 straipsnio 2 ir 3 dalys
+
+24. Baudžiamojo kodekso 226 straipsnio 3 ir 4 dalys
+
+25. Baudžiamojo kodekso 227 straipsnio 3 dalis
+
+26. Baudžiamojo kodekso 249 straipsnis
+
+27. Baudžiamojo kodekso 260 straipsnis
+
+28. Baudžiamojo kodekso 2601 straipsnio 3 ir 4 dalys
+
+29. Baudžiamojo kodekso 261 straipsnis
+
+30. Baudžiamojo kodekso 266 straipsnio 3 dalis
+
+31. Baudžiamojo kodekso 280 straipsnio 2 dalis
+
+32. Baudžiamojo kodekso 281 straipsnio 5 ir 6 dalys
+
+33. Baudžiamojo kodekso 282 straipsnio 3 ir 4 dalys
+
+34. Baudžiamojo kodekso 292 straipsnio 2, 3 ir 4 dalys
+
+35. Baudžiamojo kodekso 293 straipsnis
+
+36. Baudžiamojo kodekso 307 straipsnio 3 ir 4 dalys
+
+37. Baudžiamojo kodekso 308 straipsnio 2 ir 3 dalys
+
+Lietuvos Respublikos administracinių nusižengimų kodekso straipsniai, kuriais vadovaujantis už nustatytus administracinius nusižengimus baustas vežėjo vadovas ir (ar) transporto vadybininkas praranda nepriekaištingą reputaciją Kelių transporto kodekso nustatyta tvarka
+
+1. Administracinių nusižengimų kodekso 95 straipsnis
+
+2. Administracinių nusižengimų kodekso 99 straipsnis
+
+3. Administracinių nusižengimų kodekso 101 straipsnis
+
+4. Administracinių nusižengimų kodekso 372 straipsnio 6 ir 7 dalys
+
+5. Administracinių nusižengimų kodekso 424 straipsnio 1 dalis
+
+6. Administracinių nusižengimų kodekso 425 straipsnis
+
+7. Administracinių nusižengimų kodekso 429 straipsnis
+
+8. Administracinių nusižengimų kodekso 430 straipsnis
+
+9. Administracinių nusižengimų kodekso 436 straipsnio 4, 6, 8 ir 9 dalys
+
+10. Administracinių nusižengimų kodekso 448 straipsnis
+
+11. Administracinių nusižengimų kodekso 450 straipsnis
+
+12. Administracinių nusižengimų kodekso 453 straipsnio 10 ir 11 dalys
+
+13. Administracinių nusižengimų kodekso 454 straipsnio 11 dalis
+
+14. Administracinių nusižengimų kodekso 455 straipsnio 1, 5 ir 6 dalys
+
+15. Administracinių nusižengimų kodekso 456 straipsnis
+
+16. Administracinių nusižengimų kodekso 459 straipsnio 1, 4–7 ir 10 dalys
+
+17. Administracinių nusižengimų kodekso 505 straipsnis
+
+Lietuvos Respublikos užimtumo įstatymo straipsnis, kuriuo vadovaujantis už nustatytą pažeidimą baustas vežėjas, vežėjo vadovas ir (ar) transporto vadybininkas praranda nepriekaištingą reputaciją Kelių transporto kodekso nustatyta tvarka
+
+Užimtumo įstatymo 56 straipsnio 1 ir 4–7 dalys
+
+___________________
+
+Papildyta priedu:
+[Nr. XV-1151](../pakeitimai/2026/XV-1047.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11974
+
+Lietuvos Respublikos
+kelių transporto kodekso
+2 priedas
 
 ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
@@ -1725,8 +1888,6 @@ priedas
 8. 2014 m. vasario 4 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 165/2014 dėl kelių transporto priemonėse naudojamų tachografų, kuriuo panaikinamas Tarybos reglamentas (EEB) Nr. 3821/85 dėl kelių transporto priemonėse naudojamų tachografų ir iš dalies keičiamas Europos Parlamento ir Tarybos reglamentas (EB) Nr. 561/2006 dėl tam tikrų su kelių transportu susijusių socialinių teisės aktų suderinimo, su paskutiniais pakeitimais, padarytais 2020 m. liepos 15 d. Europos Parlamento ir Tarybos reglamentu (ES) 2020/1054.
 
 9. 1996 m. liepos 25 d. Tarybos direktyva 96/53/EB, nustatanti tam tikrų Bendrijoje nacionaliniam ir tarptautiniam vežimui naudojamų kelių transporto priemonių didžiausius leistinus matmenis ir tarptautiniam vežimui naudojamų kelių transporto priemonių didžiausią leistiną masę, su paskutiniais pakeitimais, padarytais 2019 m. birželio 20 d. Reglamentu (ES) 2019/1242.
-Punkto pakeitimai:
-[Nr. XV-289](../pakeitimai/2025/XV-289.md), 2025-06-17, paskelbta TAR 2025-06-20, i. k. 2025-11226
 
 10. 2020 m. liepos 15 d. Europos Parlamento ir Tarybos reglamentas (ES) 2020/1056 dėl elektroninės krovinių vežimo informacijos.
 
@@ -1738,6 +1899,7 @@ Priedo pakeitimai:
 [Nr. XI-1622](../pakeitimai/2011/XI-1622.md), 2011-10-21, Žin., 2011, Nr. 132-6276 (2011-11-05), i. k. 1111010ISTA0XI-1622
 [Nr. XIV-1167](../pakeitimai/2022/XIV-1167.md), 2022-06-23, paskelbta TAR 2022-07-11, i. k. 2022-15210
 [Nr. XIV-2200](../pakeitimai/2023/XIV-2200.md), 2023-10-26, paskelbta TAR 2023-11-07, i. k. 2023-21640
+[Nr. XV-1151](../pakeitimai/2026/XV-1047.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11974
 
 Pakeitimai:
 
@@ -1880,3 +2042,13 @@ Lietuvos Respublikos kelių transporto kodekso 8-1, 11, 16, 17-1, 18, 18-2 strai
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-658](../pakeitimai/2025/XV-658.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22529
 Lietuvos Respublikos kelių transporto kodekso 4, 7, 8-2, 11, 13, 16, 17-1, 18, 18-1, 18-2, 20, 21 ir 47 straipsnių pakeitimo įstatymas
+
+29.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1047](../pakeitimai/2026/XV-1047.md), 2026-06-18, paskelbta TAR 2026-07-01, i. k. 2026-11357
+Lietuvos Respublikos kelių transporto kodekso 18-2 straipsnio pakeitimo įstatymas
+
+30.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1151](../pakeitimai/2026/XV-1047.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11974
+Lietuvos Respublikos kelių transporto kodekso 1, 8-2, 8-4, 11, 18-1 straipsnių, priedo pakeitimo ir Kodekso papildymo 1 priedu įstatymas
