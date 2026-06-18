@@ -253,7 +253,9 @@ Straipsnio punkto pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1895](../../pakeitimai/2023/XIV-1895.md), 2023-04-25, paskelbta TAR 2023-05-05, i. k. 2023-08614
 
-14. Tais atvejais, kai mokėjimo paslaugos teikiamos pagal sutartis, sudarytas naudojant nuotolinio ryšio priemones, ir taikomas Lietuvos Respublikos vartotojų teisių apsaugos įstatymas, vietoj Vartotojų teisių apsaugos įstatymo 36 straipsnio 5–9 dalyse, išskyrus 36 straipsnio 7 dalies 3–8 punktus, 8 dalies 1, 4 ir 5 punktus ir 9 dalies 2 punktą, nustatytų informacijos reikalavimų taikomos šio įstatymo 13 ir 20 straipsnių nuostatos.
+14. Tais atvejais, kai mokėjimo paslaugos teikiamos pagal sutartis, sudarytas naudojant nuotolinio ryšio priemones, ir taikomas Lietuvos Respublikos vartotojų teisių apsaugos įstatymas, vietoj Vartotojų teisių apsaugos įstatymo 37 straipsnio 1 dalyje, išskyrus jos 10–14, 16, 19 ir 23 punktus, nustatytų informacijos reikalavimų taikomos šio įstatymo 13 ir 20 straipsnių nuostatos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-270](../../pakeitimai/2025/XV-270.md), 2025-06-12, paskelbta TAR 2025-06-19, i. k. 2025-11119
 
 15. Šio įstatymo nuostatos, susijusios su vartotojams teikiamais kreditais, taikomos tiek, kiek kiti įstatymai, reglamentuojantys vartotojams teikiamus kreditus, nenustato kitaip.
 
