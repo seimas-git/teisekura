@@ -287,11 +287,15 @@ Straipsnio dalies numeracijos pakeitimas:
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-2719](../../pakeitimai/2024/XIV-2719.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11242
 
-9. Kai kredito sutartis sudaroma naudojant nuotolinio ryšio priemones, laikoma, kad reikalavimai dėl informacijos teikimo kredito gavėjui, nustatyti Lietuvos Respublikos vartotojų teisių apsaugos įstatymo 36 straipsnio 5–9 ir 15 dalyse, yra įvykdyti, jeigu iki kredito sutarties sudarymo kredito gavėjui buvo pateikta standartinė informacija apie kreditą pagal šio straipsnio nuostatas.
+9. Kai sudaroma nuotolinė kredito sutartis, laikoma, kad reikalavimai dėl informacijos teikimo kredito gavėjui, nustatyti Lietuvos Respublikos vartotojų teisių apsaugos įstatymo 37 straipsnio 1 ir 2 dalyse, yra įvykdyti, jeigu iki kredito sutarties sudarymo kredito gavėjui buvo pateikta standartinė informacija apie kreditą pagal šio straipsnio nuostatas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-271](../../pakeitimai/2025/XV-271.md), 2025-06-12, paskelbta TAR 2025-06-19, i. k. 2025-11120
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-2719](../../pakeitimai/2024/XIV-2719.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11242
 
-10. Jeigu su kredito gavėju bendraujama telefonu, kaip nustatyta Vartotojų teisių apsaugos įstatymo 36 straipsnio 12 ir 13 dalyse, jam būtinai turi būti pateikta bent informacija apie pagrindinius kredito ypatumus, kredito palūkanų normą ir kitas išlaidas, kredito įmokų mokėjimo periodiškumą ir skaičių bei kiekvienos kredito įmokos sumą.
+10. Jeigu su kredito gavėju kalbama balso telefonijos ryšiu, kaip nustatyta Vartotojų teisių apsaugos įstatymo 37 straipsnio 4 ir 5 dalyse, jam būtinai turi būti pateikta bent informacija apie pagrindinius kredito ypatumus, kredito palūkanų normą ir kitas išlaidas, kredito įmokų mokėjimo periodiškumą ir skaičių bei kiekvienos kredito įmokos sumą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-271](../../pakeitimai/2025/XV-271.md), 2025-06-12, paskelbta TAR 2025-06-19, i. k. 2025-11120
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-2719](../../pakeitimai/2024/XIV-2719.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11242
 
@@ -1515,3 +1519,8 @@ Lietuvos Respublikos su nekilnojamuoju turtu susijusio kredito įstatymo Nr. XII
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-724](../../pakeitimai/2025/XV-724.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23019
 Lietuvos Respublikos su nekilnojamuoju turtu susijusio kredito įstatymo Nr. XII-2769 3 ir 39 straipsnių pakeitimo įstatymas
+
+14.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-271](../../pakeitimai/2025/XV-271.md), 2025-06-12, paskelbta TAR 2025-06-19, i. k. 2025-11120
+Lietuvos Respublikos su nekilnojamuoju turtu susijusio kredito įstatymo Nr. XII-2769 7 straipsnio pakeitimo įstatymas
